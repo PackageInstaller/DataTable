@@ -27,7 +27,7 @@ public class CampCharacterActivityEntry : CampCharacter
 
 	public override List<int> PopMsgs => null;
 
-	public void CreateByParamSetting(CharacterSlotParamSetting _1)
+	public void CreateByParamSetting(CharacterSlotParamSetting p1)
 	{
 	}
 
@@ -39,12 +39,12 @@ public class CampCharacterActivityEntry : CampCharacter
 		}
 	}
 
-	public void SetHud(GameObject _1)
+	public void SetHud(GameObject p1)
 	{
 		FestivalUtility.UpdateRedPoint();
-		m_NoticeHud = _1;
-		m_NoticeHud.SetActiveSafely(_1: true);
-		RefreshState(_1: true);
+		m_NoticeHud = p1;
+		m_NoticeHud.SetActiveSafely(p2: true);
+		RefreshState(p1: true);
 		ButtonEx component = m_NoticeHud.GetComponent<ButtonEx>();
 		if (component != null)
 		{
@@ -54,55 +54,55 @@ public class CampCharacterActivityEntry : CampCharacter
 		UpdateNoticeHud(0f);
 	}
 
-	public static bool IsSpringFestivalActivityOpen(bool _1)
+	public static bool IsSpringFestivalActivityOpen(bool p1)
 	{
-		bool flag = OperateActivityUIUtil.IsActivityOpen(GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SpringFestival));
-		if (!flag & _1)
+		bool flag = OperateActivityUIUtil.IsActivityOpen(GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_SpringFestival));
+		if (!flag & p1)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 		}
 		return flag;
 	}
 
-	public static void EnterActivity(UIIntent _1, Action _1 = null)
+	public static void EnterActivity(UIIntent p1, Action p2 = null)
 	{
-		if (IsSpringFestivalActivityOpen(_1: true))
+		if (IsSpringFestivalActivityOpen(p1: true))
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SpringFestival);
-			ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(iLBOperationalActivityBase._0024QIe().OperationalActivityParms.get_Item(0).P2);
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_SpringFestival);
+			ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(iLBOperationalActivityBase._0024Fke().OperationalActivityParms.get_Item(0).P2);
 			if (((configDataSpringFestivalInfo != null) ? configDataSpringFestivalInfo.UITaskName : "").Equals("FestivalSpUITask"))
 			{
-				FestivalSpUITask.StartUITask(_1, _1);
+				FestivalSpUITask.StartUITask(p1, p2);
 			}
 			else
 			{
-				FestivalUITask.StartUITaskWithNet(_1, _1);
+				FestivalUITask.StartUITaskWithNet(p1, p2);
 			}
 		}
 	}
 
-	public override void Update(float _1)
+	public override void Update(float p1)
 	{
-		base.Update(_1);
-		m_fRefreshTimer += _1;
+		base.Update(p1);
+		m_fRefreshTimer += p1;
 		if (m_fRefreshTimer > 5f)
 		{
-			RefreshState(_1: false);
+			RefreshState(p1: false);
 			m_fRefreshTimer = 0f;
 		}
 	}
 
-	public override void LateUpdate(float _1)
+	public override void LateUpdate(float p1)
 	{
-		base.LateUpdate(_1);
-		UpdateNoticeHud(_1);
+		base.LateUpdate(p1);
+		UpdateNoticeHud(p1);
 	}
 
-	public void UpdateNoticeHud(float _1)
+	public void UpdateNoticeHud(float p1)
 	{
 		if (m_NoticeHud == null || CampMapTask.Instance == null || CampMapTask.Instance.CampCamera == null)
 		{
-			if (_1 == 0f)
+			if (p1 == 0f)
 			{
 				bUpdateNoticeHudImm = true;
 			}
@@ -114,7 +114,7 @@ public class CampCharacterActivityEntry : CampCharacter
 				return;
 			}
 			Vector3 vector;
-			if (_1 != 0f && !bUpdateNoticeHudImm)
+			if (p1 != 0f && !bUpdateNoticeHudImm)
 			{
 				float num = 0.02f;
 				float num2 = 0.001f;
@@ -128,7 +128,7 @@ public class CampCharacterActivityEntry : CampCharacter
 							m_lerptimer = 0.2f;
 						}
 						vector = Vector3.Lerp(m_lastposition, HudRoot.position, 0.2f);
-						m_lerptimer -= _1;
+						m_lerptimer -= p1;
 					}
 					else
 					{
@@ -168,7 +168,7 @@ public class CampCharacterActivityEntry : CampCharacter
 		}
 	}
 
-	public void RefreshState(bool _1)
+	public void RefreshState(bool p1)
 	{
 		_ = m_NoticeHud == null;
 	}
@@ -177,7 +177,7 @@ public class CampCharacterActivityEntry : CampCharacter
 	{
 		if (!(m_NoticeHud == null))
 		{
-			m_NoticeHud.SetActiveSafely(_1: false);
+			m_NoticeHud.SetActiveSafely(p2: false);
 		}
 	}
 }

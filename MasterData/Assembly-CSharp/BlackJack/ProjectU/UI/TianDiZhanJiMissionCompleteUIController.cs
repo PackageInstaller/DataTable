@@ -45,9 +45,9 @@ public class TianDiZhanJiMissionCompleteUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		SetButtonClickListener("m_blackBgBtn", OnCloseBtnClick);
 		SetButtonClickListener("m_endBtn", OnCloseBtnClick);
-		m_itemCtrls[0] = UIUtility.AttachCommonItemIconCtrl(m_itemDummy1.transform, true, false);
-		m_itemCtrls[1] = UIUtility.AttachCommonItemIconCtrl(m_itemDummy2.transform, true, false);
-		m_itemCtrls[2] = UIUtility.AttachCommonItemIconCtrl(m_itemDummy3.transform, true, false);
+		m_itemCtrls[0] = UIUtility.AttachCommonItemIconCtrl(m_itemDummy1.transform, p2: true, p3: false);
+		m_itemCtrls[1] = UIUtility.AttachCommonItemIconCtrl(m_itemDummy2.transform, p2: true, p3: false);
+		m_itemCtrls[2] = UIUtility.AttachCommonItemIconCtrl(m_itemDummy3.transform, p2: true, p3: false);
 	}
 
 	public override void Clear()
@@ -55,15 +55,15 @@ public class TianDiZhanJiMissionCompleteUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void RefreshView(ILBGamePlayerProcessingMissionBase _1)
+	public void RefreshView(ILBGamePlayerProcessingMissionBase p1)
 	{
-		m_missionData = _1;
-		if (_1 == null)
+		m_missionData = p1;
+		if (p1 == null)
 		{
 			return;
 		}
 		m_items.Clear();
-		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(_1._0024sHe(), m_items);
+		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(p1._0024hje(), m_items);
 		for (int i = 0; i < m_itemCtrls.Length; i++)
 		{
 			m_itemCtrls[i].SetActiveSafely(i < m_items.Count);
@@ -75,7 +75,7 @@ public class TianDiZhanJiMissionCompleteUIController : UIControllerBase
 		}
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		if (EventOnCloseBtnClick != null)
 		{

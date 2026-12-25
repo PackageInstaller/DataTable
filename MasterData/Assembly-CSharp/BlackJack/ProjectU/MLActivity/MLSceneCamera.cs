@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.MLActivity;
 
-public class MLSceneCamera(GameObject _1) : ManualCamera(_1)
+public class MLSceneCamera(GameObject p1) : ManualCamera(p1)
 {
 	private float m_mapMaxX = 100f;
 
@@ -32,7 +32,7 @@ public class MLSceneCamera(GameObject _1) : ManualCamera(_1)
 		{
 			m_cameraZoomDollyCart.m_PathPosition = m_currentZoomValue;
 		}
-		UpdateCameraRotationValue(0f, _1: true);
+		UpdateCameraRotationValue(0f, p2: true);
 		UpdateLogicMapFieldRect();
 		base.Enable();
 	}
@@ -71,10 +71,10 @@ public class MLSceneCamera(GameObject _1) : ManualCamera(_1)
 		m_logicSceneMapField = new Rect(m_mapMinX, m_mapZLine, m_mapMaxX - m_mapMinX, 0f);
 	}
 
-	public void Init(MultiplexLinearActivityMapTask _1)
+	public void Init(MultiplexLinearActivityMapTask p1)
 	{
 		Instance = this;
-		m_task = _1;
+		m_task = p1;
 		Initialize();
 		m_cameraZoomDollyCart = m_virtualCamera.GetCinemachineComponent<CinemachineTrackedDolly>();
 		m_CameraSetting = m_root.GetOrAddComponent<MLCameraSetting>();
@@ -87,12 +87,12 @@ public class MLSceneCamera(GameObject _1) : ManualCamera(_1)
 		Enable();
 	}
 
-	public void SetPosition(Vector3 _1)
+	public void SetPosition(Vector3 p1)
 	{
-		FixLookAtPostion(ref _1);
-		if (!((double)Vector3.Distance(_1, m_position) < 0.001))
+		FixLookAtPostion(ref p1);
+		if (!((double)Vector3.Distance(p1, m_position) < 0.001))
 		{
-			m_smoothMoveTargetPosition = _1;
+			m_smoothMoveTargetPosition = p1;
 			m_smoothMoveStartPosition = m_position;
 			m_currentSmoothMoveTime = 0f;
 			m_smoothMoveTotalTime = 0f;
@@ -101,17 +101,17 @@ public class MLSceneCamera(GameObject _1) : ManualCamera(_1)
 		}
 	}
 
-	public void SetMaxRightMargin(float _1)
+	public void SetMaxRightMargin(float p1)
 	{
-		m_mapMaxX = Mathf.Max(_1 + m_fMarginSpace, m_mapMinX);
+		m_mapMaxX = Mathf.Max(p1 + m_fMarginSpace, m_mapMinX);
 		UpdateLogicMapFieldRect();
 	}
 
-	public override void Tick(float _1)
+	public override void Tick(float p1)
 	{
 		if (!(MainCamera == null))
 		{
-			base.Tick(_1);
+			base.Tick(p1);
 			Transform transform = MainCamera.transform;
 			AudioPlayUtility.Set3DListener(transform.position, transform.rotation);
 		}
@@ -137,9 +137,9 @@ public class MLSceneCamera(GameObject _1) : ManualCamera(_1)
 		m_manualMoveSpeedFactor = m_CameraSetting.m_moveSpeedFactor;
 	}
 
-	private void OnEventOnTouchTap(Vector2 _1)
+	private void OnEventOnTouchTap(Vector2 p1)
 	{
-		Vector3 position = MainCamera.ScreenToViewportPoint(new Vector3(_1.x, _1.y, 0f));
+		Vector3 position = MainCamera.ScreenToViewportPoint(new Vector3(p1.x, p1.y, 0f));
 		position.z = MainCamera.nearClipPlane;
 		Vector3 normalized = (MainCamera.ViewportToWorldPoint(position) - MainCamera.transform.position).normalized;
 		Ray ray = new Ray(MainCamera.transform.position, normalized);

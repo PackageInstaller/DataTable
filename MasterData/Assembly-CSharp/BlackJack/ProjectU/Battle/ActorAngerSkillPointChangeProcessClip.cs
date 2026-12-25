@@ -14,12 +14,12 @@ public class ActorAngerSkillPointChangeProcessClip : ProcessClip
 
 	public SkillTypeEnum m_skillType;
 
-	public static ActorAngerSkillPointChangeProcessClip Create(int _1, int _1, SkillTypeEnum _1)
+	public static ActorAngerSkillPointChangeProcessClip Create(int p1, int p2, SkillTypeEnum p3)
 	{
 		ActorAngerSkillPointChangeProcessClip actorAngerSkillPointChangeProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<ActorAngerSkillPointChangeProcessClip>();
-		actorAngerSkillPointChangeProcessClip.m_actorId = _1;
-		actorAngerSkillPointChangeProcessClip.m_skillId = _1;
-		actorAngerSkillPointChangeProcessClip.m_skillType = _1;
+		actorAngerSkillPointChangeProcessClip.m_actorId = p1;
+		actorAngerSkillPointChangeProcessClip.m_skillId = p2;
+		actorAngerSkillPointChangeProcessClip.m_skillType = p3;
 		return actorAngerSkillPointChangeProcessClip;
 	}
 
@@ -35,9 +35,9 @@ public class ActorAngerSkillPointChangeProcessClip : ProcessClip
 			End();
 			return;
 		}
-		int efxId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SkillAngerAddEffect);
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SkillAngerEffectDuration);
-		EfxOptions efxOptions = new EfxOptions
+		int efxId = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SkillAngerAddEffect);
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SkillAngerEffectDuration);
+		EfxOptions p = new EfxOptions
 		{
 			EfxId = efxId,
 			ActorId = m_actorId,
@@ -45,7 +45,7 @@ public class ActorAngerSkillPointChangeProcessClip : ProcessClip
 			AddActorContainer = false,
 			AutoRelease = true
 		};
-		Singleton<ParticleManager>.Instance._0024yob(efxOptions);
+		Singleton<ParticleManager>.Instance._0024epb(p);
 		DelayEnd((float)num / 1000f);
 	}
 }

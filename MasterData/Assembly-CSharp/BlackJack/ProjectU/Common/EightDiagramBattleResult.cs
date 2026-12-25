@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public struct EightDiagramBattleResult
 {
 	[CompilerGenerated]
-	private int _0024zeA;
+	private int _0024rEA;
 
 	[CompilerGenerated]
-	private List<BagItem> _0024ZeA;
+	private List<BagItem> _0024REA;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		readonly get
 		{
-			return _0024zeA;
+			return _0024rEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zeA = value;
+			_0024rEA = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public struct EightDiagramBattleResult
 		[CompilerGenerated]
 		readonly get
 		{
-			return _0024ZeA;
+			return _0024REA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZeA = value;
+			_0024REA = value;
 		}
 	}
 }

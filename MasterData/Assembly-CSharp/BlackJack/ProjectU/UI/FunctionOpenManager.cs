@@ -18,12 +18,12 @@ public class FunctionOpenManager : Singleton<FunctionOpenManager>
 		m_openCmpMap.Clear();
 	}
 
-	public void AddTaskToOpenManager(GameObject _1)
+	public void AddTaskToOpenManager(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			string name = _1.name;
-			List<FunctionOpenCompoment> list = _1.GetComponentsInChildren<FunctionOpenCompoment>(includeInactive: true).ToList();
+			string name = p1.name;
+			List<FunctionOpenCompoment> list = p1.GetComponentsInChildren<FunctionOpenCompoment>(includeInactive: true).ToList();
 			if (!m_openCmpMap.ContainsKey(name) && list.Count > 0)
 			{
 				m_openCmpMap.Add(name, list);
@@ -32,11 +32,11 @@ public class FunctionOpenManager : Singleton<FunctionOpenManager>
 		}
 	}
 
-	public void DelTaskFromOpenManager(GameObject _1)
+	public void DelTaskFromOpenManager(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			string name = _1.name;
+			string name = p1.name;
 			if (m_openCmpMap.ContainsKey(name))
 			{
 				m_openCmpMap.Remove(name);
@@ -44,23 +44,23 @@ public class FunctionOpenManager : Singleton<FunctionOpenManager>
 		}
 	}
 
-	public void RefreshUI(string _1)
+	public void RefreshUI(string p1)
 	{
-		if (!m_openCmpMap.ContainsKey(_1))
+		if (!m_openCmpMap.ContainsKey(p1))
 		{
 			return;
 		}
-		foreach (FunctionOpenCompoment item in m_openCmpMap.get_Item(_1))
+		foreach (FunctionOpenCompoment item in m_openCmpMap.get_Item(p1))
 		{
 			item.RefreshUI();
 		}
 	}
 
-	public void RefreshGroup(GameObject _1)
+	public void RefreshGroup(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			FunctionOpenCompoment[] componentsInChildren = _1.GetComponentsInChildren<FunctionOpenCompoment>(includeInactive: true);
+			FunctionOpenCompoment[] componentsInChildren = p1.GetComponentsInChildren<FunctionOpenCompoment>(includeInactive: true);
 			for (int i = 0; i < componentsInChildren.Length; i++)
 			{
 				componentsInChildren[i].RefreshUI();

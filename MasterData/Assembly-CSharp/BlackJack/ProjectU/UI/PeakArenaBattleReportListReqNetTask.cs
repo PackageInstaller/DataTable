@@ -19,9 +19,9 @@ public class PeakArenaBattleReportListReqNetTask : PeakArenaNetTaskBase<PeakAren
 		m_playerContext.EventOnPeakArenaBattleReportBasicDataGetAck -= OnGetReportListAck;
 	}
 
-	private void OnGetReportListAck(int _1)
+	private void OnGetReportListAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

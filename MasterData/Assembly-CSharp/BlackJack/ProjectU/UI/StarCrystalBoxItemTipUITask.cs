@@ -1,4 +1,5 @@
 using BlackJack.BJFramework.Runtime;
+using BlackJack.BJFramework.Runtime.TaskNs;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Common;
@@ -7,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class StarCrystalBoxItemTipUITask(string _1) : UITask(typeof(StarCrystalBoxItemTipUITask).Name)
+public class StarCrystalBoxItemTipUITask(string p1) : UITask(typeof(StarCrystalBoxItemTipUITask).Name)
 {
 	private StarCrystalBoxItemTipUIController m_mainCtrl;
 
@@ -36,10 +37,10 @@ public class StarCrystalBoxItemTipUITask(string _1) : UITask(typeof(StarCrystalB
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_controllers;
 
-	public static void StartUITask(int _1, UIIntent _1 = null)
+	public static void StartUITask(int p1, UIIntent p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(StarCrystalBoxItemTipUITask).Name);
-		uIIntentReturnable.SetParam("itemid", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(StarCrystalBoxItemTipUITask).Name);
+		uIIntentReturnable.SetParam("itemid", p1);
 		UIManager.Instance.StartUITask(uIIntentReturnable);
 	}
 
@@ -55,14 +56,14 @@ public class StarCrystalBoxItemTipUITask(string _1) : UITask(typeof(StarCrystalB
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView((m_currIntent as UIIntentCustom).GetStructParam<int>("itemid"));
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -72,7 +73,7 @@ public class StarCrystalBoxItemTipUITask(string _1) : UITask(typeof(StarCrystalB
 		});
 	}
 
-	private void OnUseBtnClick(UIControllerBase _1)
+	private void OnUseBtnClick(UIControllerBase p1)
 	{
 		int structParam = (m_currIntent as UIIntentCustom).GetStructParam<int>("itemid");
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(structParam);
@@ -80,7 +81,7 @@ public class StarCrystalBoxItemTipUITask(string _1) : UITask(typeof(StarCrystalB
 		{
 			return;
 		}
-		BagItem bagItem = projectUPlayerContext.GamePlayer._0024jhD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID);
+		BagItem bagItem = projectUPlayerContext.GamePlayer._0024liD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID);
 		if (bagItem == null)
 		{
 			return;
@@ -89,9 +90,9 @@ public class StarCrystalBoxItemTipUITask(string _1) : UITask(typeof(StarCrystalB
 		{
 			if (bagItem.m_count > 1)
 			{
-				CommonSelectItemCountUITask.StartUITask(bagItem.m_count, (int num) =>
+				CommonSelectItemCountUITask.StartUITask(bagItem.m_count, (int p2) =>
 				{
-					BagGiftUITask.StartUITask(bagItem, null, BagGiftUITask.ItemUseType.Bag, null, 0, num, 0, OnBagGiftTaskPause);
+					BagGiftUITask.StartUITask(bagItem, null, BagGiftUITask.ItemUseType.Bag, null, 0, p2, 0, OnBagGiftTaskPause);
 				});
 			}
 			else
@@ -101,9 +102,9 @@ public class StarCrystalBoxItemTipUITask(string _1) : UITask(typeof(StarCrystalB
 		}
 		else if (bagItem.m_count > 1)
 		{
-			CommonSelectItemCountUITask.StartUITask(bagItem.m_count, (int num) =>
+			CommonSelectItemCountUITask.StartUITask(bagItem.m_count, (int p2) =>
 			{
-				UseBoxItem(bagItem.m_itemId, num);
+				UseBoxItem(bagItem.m_itemId, p2);
 			});
 		}
 		else
@@ -112,15 +113,15 @@ public class StarCrystalBoxItemTipUITask(string _1) : UITask(typeof(StarCrystalB
 		}
 	}
 
-	private void UseBoxItem(int _1, int _1)
+	private void UseBoxItem(int p1, int p2)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
-		ItemUseNetTask netTask = new ItemUseNetTask(configDataItemInfo.ID, configDataItemInfo.ItemType, _1);
-		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_ItemLock, _1))
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
+		ItemUseNetTask netTask = new ItemUseNetTask(configDataItemInfo.ID, configDataItemInfo.ItemType, p2);
+		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_ItemLock, p1))
 		{
 			return;
 		}
-		netTask.EventOnStop += delegate
+		netTask.EventOnStop += (Task task) =>
 		{
 			if (!netTask.IsNetworkError && netTask.Result == 0)
 			{

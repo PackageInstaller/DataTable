@@ -131,17 +131,17 @@ public sealed class ProHomeTravelCharacterInfo : IMessage<ProHomeTravelCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public ProHomeTravelCharacterInfo(ProHomeTravelCharacterInfo _1)
+	public ProHomeTravelCharacterInfo(ProHomeTravelCharacterInfo p1)
 		: this()
 	{
-		CharacterId_ = _1.CharacterId_;
-		Level_ = _1.Level_;
-		Exp_ = _1.Exp_;
-		DailyMission_ = _1.DailyMission_;
-		DailyReceivedGiftCount_ = _1.DailyReceivedGiftCount_;
-		ReceivedGiftStatisticalInfo_ = _1.ReceivedGiftStatisticalInfo_.Clone();
-		ReceivedLevelRewards_ = _1.ReceivedLevelRewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharacterId_ = p1.CharacterId_;
+		Level_ = p1.Level_;
+		Exp_ = p1.Exp_;
+		DailyMission_ = p1.DailyMission_;
+		DailyReceivedGiftCount_ = p1.DailyReceivedGiftCount_;
+		ReceivedGiftStatisticalInfo_ = p1.ReceivedGiftStatisticalInfo_.Clone();
+		ReceivedLevelRewards_ = p1.ReceivedLevelRewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,51 +151,51 @@ public sealed class ProHomeTravelCharacterInfo : IMessage<ProHomeTravelCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProHomeTravelCharacterInfo);
+		return Equals(p1 as ProHomeTravelCharacterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProHomeTravelCharacterInfo _1)
+	public bool Equals(ProHomeTravelCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Exp != _1.Exp)
+		if (Exp != p1.Exp)
 		{
 			return false;
 		}
-		if (DailyMission != _1.DailyMission)
+		if (DailyMission != p1.DailyMission)
 		{
 			return false;
 		}
-		if (DailyReceivedGiftCount != _1.DailyReceivedGiftCount)
+		if (DailyReceivedGiftCount != p1.DailyReceivedGiftCount)
 		{
 			return false;
 		}
-		if (!ReceivedGiftStatisticalInfo_.Equals(_1.ReceivedGiftStatisticalInfo_))
+		if (!ReceivedGiftStatisticalInfo_.Equals(p1.ReceivedGiftStatisticalInfo_))
 		{
 			return false;
 		}
-		if (!ReceivedLevelRewards_.Equals(_1.ReceivedLevelRewards_))
+		if (!ReceivedLevelRewards_.Equals(p1.ReceivedLevelRewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,38 +238,38 @@ public sealed class ProHomeTravelCharacterInfo : IMessage<ProHomeTravelCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharacterId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Level);
 		}
 		if (Exp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Exp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Exp);
 		}
 		if (DailyMission != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DailyMission);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DailyMission);
 		}
 		if (DailyReceivedGiftCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DailyReceivedGiftCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DailyReceivedGiftCount);
 		}
-		ReceivedGiftStatisticalInfo_.WriteTo(_1, _repeated_ReceivedGiftStatisticalInfo_codec);
-		ReceivedLevelRewards_.WriteTo(_1, _repeated_ReceivedLevelRewards_codec);
+		ReceivedGiftStatisticalInfo_.WriteTo(p1, _repeated_ReceivedGiftStatisticalInfo_codec);
+		ReceivedLevelRewards_.WriteTo(p1, _repeated_ReceivedLevelRewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,68 +307,68 @@ public sealed class ProHomeTravelCharacterInfo : IMessage<ProHomeTravelCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProHomeTravelCharacterInfo _1)
+	public void MergeFrom(ProHomeTravelCharacterInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharacterId != 0)
+			if (p1.CharacterId != 0)
 			{
-				CharacterId = _1.CharacterId;
+				CharacterId = p1.CharacterId;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.Exp != 0)
+			if (p1.Exp != 0)
 			{
-				Exp = _1.Exp;
+				Exp = p1.Exp;
 			}
-			if (_1.DailyMission != 0)
+			if (p1.DailyMission != 0)
 			{
-				DailyMission = _1.DailyMission;
+				DailyMission = p1.DailyMission;
 			}
-			if (_1.DailyReceivedGiftCount != 0)
+			if (p1.DailyReceivedGiftCount != 0)
 			{
-				DailyReceivedGiftCount = _1.DailyReceivedGiftCount;
+				DailyReceivedGiftCount = p1.DailyReceivedGiftCount;
 			}
-			ReceivedGiftStatisticalInfo_.Add(_1.ReceivedGiftStatisticalInfo_);
-			ReceivedLevelRewards_.Add(_1.ReceivedLevelRewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ReceivedGiftStatisticalInfo_.Add(p1.ReceivedGiftStatisticalInfo_);
+			ReceivedLevelRewards_.Add(p1.ReceivedLevelRewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 16u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 24u:
-				Exp = _1.ReadInt32();
+				Exp = p1.ReadInt32();
 				break;
 			case 32u:
-				DailyMission = _1.ReadInt32();
+				DailyMission = p1.ReadInt32();
 				break;
 			case 40u:
-				DailyReceivedGiftCount = _1.ReadInt32();
+				DailyReceivedGiftCount = p1.ReadInt32();
 				break;
 			case 50u:
-				ReceivedGiftStatisticalInfo_.AddEntriesFrom(_1, _repeated_ReceivedGiftStatisticalInfo_codec);
+				ReceivedGiftStatisticalInfo_.AddEntriesFrom(p1, _repeated_ReceivedGiftStatisticalInfo_codec);
 				break;
 			case 56u:
 			case 58u:
-				ReceivedLevelRewards_.AddEntriesFrom(_1, _repeated_ReceivedLevelRewards_codec);
+				ReceivedLevelRewards_.AddEntriesFrom(p1, _repeated_ReceivedLevelRewards_codec);
 				break;
 			}
 		}

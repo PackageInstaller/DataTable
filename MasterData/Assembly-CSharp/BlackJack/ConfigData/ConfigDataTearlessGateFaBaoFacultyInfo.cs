@@ -117,7 +117,7 @@ public sealed class ConfigDataTearlessGateFaBaoFacultyInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateFaBaoFacultyInfo()
@@ -125,16 +125,16 @@ public sealed class ConfigDataTearlessGateFaBaoFacultyInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateFaBaoFacultyInfo(ConfigDataTearlessGateFaBaoFacultyInfo _1)
+	public ConfigDataTearlessGateFaBaoFacultyInfo(ConfigDataTearlessGateFaBaoFacultyInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MissionIds_ = _1.MissionIds_.Clone();
-		EnergyCost_ = _1.EnergyCost_;
-		Spine_ = _1.Spine_;
-		ActorSign_ = _1.ActorSign_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MissionIds_ = p1.MissionIds_.Clone();
+		EnergyCost_ = p1.EnergyCost_;
+		Spine_ = p1.Spine_;
+		ActorSign_ = p1.ActorSign_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -144,47 +144,47 @@ public sealed class ConfigDataTearlessGateFaBaoFacultyInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateFaBaoFacultyInfo);
+		return Equals(p1 as ConfigDataTearlessGateFaBaoFacultyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateFaBaoFacultyInfo _1)
+	public bool Equals(ConfigDataTearlessGateFaBaoFacultyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!MissionIds_.Equals(_1.MissionIds_))
+		if (!MissionIds_.Equals(p1.MissionIds_))
 		{
 			return false;
 		}
-		if (EnergyCost != _1.EnergyCost)
+		if (EnergyCost != p1.EnergyCost)
 		{
 			return false;
 		}
-		if (Spine != _1.Spine)
+		if (Spine != p1.Spine)
 		{
 			return false;
 		}
-		if (ActorSign != _1.ActorSign)
+		if (ActorSign != p1.ActorSign)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -226,37 +226,37 @@ public sealed class ConfigDataTearlessGateFaBaoFacultyInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		MissionIds_.WriteTo(_1, _repeated_MissionIds_codec);
+		MissionIds_.WriteTo(p1, _repeated_MissionIds_codec);
 		if (EnergyCost != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(EnergyCost);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(EnergyCost);
 		}
 		if (Spine.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Spine);
+			p1.WriteRawTag(42);
+			p1.WriteString(Spine);
 		}
 		if (ActorSign != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)ActorSign);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)ActorSign);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -293,20 +293,20 @@ public sealed class ConfigDataTearlessGateFaBaoFacultyInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateFaBaoFacultyInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateFaBaoFacultyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (MissionIds_ == CommonFields.DefaultInts)
 		{
 			MissionIds_ = CommonFields.TempInts;
-			MissionIds_.Add(_1.MissionIds_);
+			MissionIds_.Add(p1.MissionIds_);
 			if (MissionIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -318,47 +318,47 @@ public sealed class ConfigDataTearlessGateFaBaoFacultyInfo : IMessage<ConfigData
 		}
 		else
 		{
-			MissionIds_.Add(_1.MissionIds_);
+			MissionIds_.Add(p1.MissionIds_);
 		}
-		if (_1.EnergyCost != 0)
+		if (p1.EnergyCost != 0)
 		{
-			EnergyCost = _1.EnergyCost;
+			EnergyCost = p1.EnergyCost;
 		}
-		if (_1.Spine.Length != 0)
+		if (p1.Spine.Length != 0)
 		{
-			Spine = _1.Spine;
+			Spine = p1.Spine;
 		}
-		if (_1.ActorSign != ActorSign.ActorSign_Unknow)
+		if (p1.ActorSign != ActorSign.ActorSign_Unknow)
 		{
-			ActorSign = _1.ActorSign;
+			ActorSign = p1.ActorSign;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (MissionIds_ == CommonFields.DefaultInts)
 				{
 					MissionIds_ = CommonFields.TempInts;
-					MissionIds_.AddEntriesFrom(_1, _repeated_MissionIds_codec);
+					MissionIds_.AddEntriesFrom(p1, _repeated_MissionIds_codec);
 					if (MissionIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -370,20 +370,20 @@ public sealed class ConfigDataTearlessGateFaBaoFacultyInfo : IMessage<ConfigData
 				}
 				else
 				{
-					MissionIds_.AddEntriesFrom(_1, _repeated_MissionIds_codec);
+					MissionIds_.AddEntriesFrom(p1, _repeated_MissionIds_codec);
 				}
 				break;
 			case 32u:
-				EnergyCost = _1.ReadInt32();
+				EnergyCost = p1.ReadInt32();
 				break;
 			case 42u:
-				Spine = string.Intern(_1.ReadString());
+				Spine = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				ActorSign_ = (ActorSign)_1.ReadEnum();
+				ActorSign_ = (ActorSign)p1.ReadEnum();
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

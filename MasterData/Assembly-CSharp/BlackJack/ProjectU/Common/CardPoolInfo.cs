@@ -10,25 +10,25 @@ public class CardPoolInfo
 	public List<int> SelectFrontXRareCardItemsInfoIds = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024xOA;
+	private int _0024qpA;
 
 	[CompilerGenerated]
-	private int _0024XOA;
+	private int _0024QpA;
 
 	[CompilerGenerated]
-	private int _0024yOA;
+	private int _0024rpA;
 
 	[CompilerGenerated]
-	private int _0024YOA;
+	private int _0024RpA;
 
 	[CompilerGenerated]
-	private bool _0024zOA;
+	private bool _0024spA;
 
 	[CompilerGenerated]
-	private int _0024ZOA;
+	private int _0024SpA;
 
 	[CompilerGenerated]
-	private DateTime _0024apA;
+	private DateTime _0024tpA;
 
 	public Dictionary<int, int> ExchangeId2Times = new Dictionary<int, int>();
 
@@ -39,19 +39,19 @@ public class CardPoolInfo
 	public int CustomResetTimes;
 
 	[CompilerGenerated]
-	private ConfigDataCardPoolInfo _0024ApA;
+	private ConfigDataCardPoolInfo _0024TpA;
 
 	public int LastSelectRareCardItemsInfoId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024xOA;
+			return _0024qpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xOA = value;
+			_0024qpA = value;
 		}
 	}
 
@@ -60,12 +60,12 @@ public class CardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XOA;
+			return _0024QpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XOA = value;
+			_0024QpA = value;
 		}
 	}
 
@@ -74,12 +74,12 @@ public class CardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yOA;
+			return _0024rpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yOA = value;
+			_0024rpA = value;
 		}
 	}
 
@@ -88,12 +88,12 @@ public class CardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YOA;
+			return _0024RpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YOA = value;
+			_0024RpA = value;
 		}
 	}
 
@@ -102,12 +102,12 @@ public class CardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zOA;
+			return _0024spA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zOA = value;
+			_0024spA = value;
 		}
 	}
 
@@ -116,12 +116,12 @@ public class CardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZOA;
+			return _0024SpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZOA = value;
+			_0024SpA = value;
 		}
 	}
 
@@ -130,12 +130,12 @@ public class CardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024apA;
+			return _0024tpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024apA = value;
+			_0024tpA = value;
 		}
 	}
 
@@ -144,30 +144,30 @@ public class CardPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ApA;
+			return _0024TpA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ApA = value;
+			_0024TpA = value;
 		}
 	}
 
-	public CardPoolInfo(int _1)
+	public CardPoolInfo(int p1)
 	{
-		Id = _1;
+		Id = p1;
 		SingleSelectedTimes = 0;
 		TenSelectedTimes = 0;
 		IsSummonRareCharacter = false;
-		Config = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1);
+		Config = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(p1);
 	}
 
-	public int _0024OKb()
+	public int _0024Ulb()
 	{
 		return TenSelectedTimes * 10 + SingleSelectedTimes;
 	}
 
-	public bool _0024pKb()
+	public bool _0024vlb()
 	{
 		if (!Config.IsCustom)
 		{
@@ -176,22 +176,22 @@ public class CardPoolInfo
 		return true;
 	}
 
-	public IReadOnlyList<int> _0024PKb()
+	public IReadOnlyList<int> _0024Vlb()
 	{
 		return Config.CustomCandidateCardIds;
 	}
 
-	public int _0024qKb()
+	public int _0024wlb()
 	{
 		return Config.CustomCount;
 	}
 
-	public IEnumerable<int> _0024QKb()
+	public IEnumerable<int> _0024Wlb()
 	{
 		return CustomCardIds;
 	}
 
-	public bool _0024rKb()
+	public bool _0024xlb()
 	{
 		if (CustomCardIds.Count == 0 || Config.CustomSelectCountForActivePool == 0)
 		{
@@ -200,19 +200,19 @@ public class CardPoolInfo
 		return CustomCardIds.Count == Config.CustomSelectCountForActivePool;
 	}
 
-	public int _0024RKb(int _1)
+	public int _0024Xlb(int p1)
 	{
 		return 0;
 	}
 
-	public void _0024sKb(IEnumerable<int> _1)
+	public void _0024ylb(IEnumerable<int> p1)
 	{
 		CustomCardIds.Clear();
-		CustomCardIds.AddRange(_1);
+		CustomCardIds.AddRange(p1);
 		CustomCardIds.Sort();
 	}
 
-	public void _0024SKb()
+	public void _0024Ylb()
 	{
 		CustomResetTimes++;
 		CustomCardIds.Clear();
@@ -220,83 +220,83 @@ public class CardPoolInfo
 		LastSelectRareCardItemsInfoId = 0;
 	}
 
-	public int _0024tKb()
+	public int _0024zlb()
 	{
 		return CustomResetTimes;
 	}
 
-	public int _0024TKb()
+	public int _0024Zlb()
 	{
 		return Config.CustomResetTimes;
 	}
 
-	public ConfigDataCardPoolGroupInfo _0024uKb(int _1)
+	public ConfigDataCardPoolGroupInfo _0024aLb(int p1)
 	{
-		return Config.GroupInfos.get_Item(_1);
+		return Config.GroupInfos.get_Item(p1);
 	}
 
-	public void _0024UKb(CardPoolInfo _1, ConfigDataCardPoolGroupInfo _1, Dictionary<int, int> _1)
+	public void _0024ALb(CardPoolInfo p1, ConfigDataCardPoolGroupInfo p2, Dictionary<int, int> p3)
 	{
-		if (_1 == null)
+		if (p3 == null)
 		{
 			return;
 		}
-		_1.Clear();
-		foreach (KeyValuePair<int, ConfigDataCardItemsInfo> cardItemInfo in _1.CardItemInfos)
+		p3.Clear();
+		foreach (KeyValuePair<int, ConfigDataCardItemsInfo> cardItemInfo in p2.CardItemInfos)
 		{
-			_1.Add(cardItemInfo.Value.ID, _0024vKb(cardItemInfo.Value));
+			p3.Add(cardItemInfo.Value.ID, _0024bLb(cardItemInfo.Value));
 		}
-		if (!_1._0024pKb() || _1.Config.PoolType != CardPoolType.CardPoolType_CustomActive || _1.Config.PoolUpType != CardPoolUpType.CardPoolUpType_Single || !_1.IsRare)
+		if (!p1._0024vlb() || p1.Config.PoolType != CardPoolType.CardPoolType_CustomActive || p1.Config.PoolUpType != CardPoolUpType.CardPoolUpType_Single || !p2.IsRare)
 		{
 			return;
 		}
-		foreach (int customCardId in _1.CustomCardIds)
+		foreach (int customCardId in p1.CustomCardIds)
 		{
-			if (!_1.ContainsKey(customCardId))
+			if (!p3.ContainsKey(customCardId))
 			{
-				int value = _0024RKb(customCardId);
-				_1.Add(customCardId, value);
+				int value = _0024Xlb(customCardId);
+				p3.Add(customCardId, value);
 			}
 		}
 	}
 
-	private int _0024vKb(ConfigDataCardItemsInfo _1)
+	private int _0024bLb(ConfigDataCardItemsInfo p1)
 	{
 		return 0;
 	}
 
-	public List<int> _0024VKb(ConfigDataCardPoolGroupInfo _1)
+	public List<int> _0024BLb(ConfigDataCardPoolGroupInfo p1)
 	{
-		if (!_1.IsRare)
+		if (!p1.IsRare)
 		{
 			return new List<int>();
 		}
-		return _1.ChoicenessItemIds;
+		return p1.ChoicenessItemIds;
 	}
 
-	public List<int> _0024wKb(ConfigDataCardPoolGroupInfo _1)
+	public List<int> _0024cLb(ConfigDataCardPoolGroupInfo p1)
 	{
-		if (!_1.IsRare)
+		if (!p1.IsRare)
 		{
 			return new List<int>();
 		}
-		if (_0024pKb() && Config.PoolUpType != CardPoolUpType.CardPoolUpType_GuaranteeSP)
+		if (_0024vlb() && Config.PoolUpType != CardPoolUpType.CardPoolUpType_GuaranteeSP)
 		{
 			return CustomCardIds;
 		}
-		return _1.UpCardItemIds;
+		return p1.UpCardItemIds;
 	}
 
-	public bool _0024WKb(int _1)
+	public bool _0024CLb(int p1)
 	{
-		if (_0024pKb())
+		if (_0024vlb())
 		{
-			return CustomCardIds.Contains(_1);
+			return CustomCardIds.Contains(p1);
 		}
 		foreach (KeyValuePair<int, ConfigDataCardPoolGroupInfo> groupInfo in Config.GroupInfos)
 		{
 			ConfigDataCardPoolGroupInfo value = groupInfo.Value;
-			if (value != null && value.IsRare && value.UpCardItemIds.Contains(_1))
+			if (value != null && value.IsRare && value.UpCardItemIds.Contains(p1))
 			{
 				return true;
 			}
@@ -304,29 +304,29 @@ public class CardPoolInfo
 		return false;
 	}
 
-	public List<int> _0024xKb(ConfigDataCardPoolGroupInfo _1)
+	public List<int> _0024dLb(ConfigDataCardPoolGroupInfo p1)
 	{
-		if (!_1.IsRare)
+		if (!p1.IsRare)
 		{
 			return new List<int>();
 		}
-		if (_0024pKb() && Config.PoolType != CardPoolType.CardPoolType_CustomActive)
+		if (_0024vlb() && Config.PoolType != CardPoolType.CardPoolType_CustomActive)
 		{
 			return CustomCardIds;
 		}
-		return _1.FiveTimesSelect;
+		return p1.FiveTimesSelect;
 	}
 
-	public List<int> _0024XKb(CardPoolInfo _1, ConfigDataCardPoolGroupInfo _1)
+	public List<int> _0024DLb(CardPoolInfo p1, ConfigDataCardPoolGroupInfo p2)
 	{
-		if (!_1.IsRare)
+		if (!p2.IsRare)
 		{
 			return new List<int>();
 		}
-		if (_1._0024pKb())
+		if (p1._0024vlb())
 		{
 			return CustomCardIds;
 		}
-		return _1.GuaranteeSPItemIds;
+		return p2.GuaranteeSPItemIds;
 	}
 }

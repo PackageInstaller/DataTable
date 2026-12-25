@@ -124,7 +124,7 @@ public sealed class ConfigDataRefineDemonMaterialInfo : IMessage<ConfigDataRefin
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRefineDemonMaterialInfo()
@@ -132,16 +132,16 @@ public sealed class ConfigDataRefineDemonMaterialInfo : IMessage<ConfigDataRefin
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRefineDemonMaterialInfo(ConfigDataRefineDemonMaterialInfo _1)
+	public ConfigDataRefineDemonMaterialInfo(ConfigDataRefineDemonMaterialInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Type_ = _1.Type_;
-		UnlockEvent_ = _1.UnlockEvent_;
-		HeadImage_ = _1.HeadImage_;
-		HeadImage2_ = _1.HeadImage2_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Type_ = p1.Type_;
+		UnlockEvent_ = p1.UnlockEvent_;
+		HeadImage_ = p1.HeadImage_;
+		HeadImage2_ = p1.HeadImage2_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,47 +151,47 @@ public sealed class ConfigDataRefineDemonMaterialInfo : IMessage<ConfigDataRefin
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRefineDemonMaterialInfo);
+		return Equals(p1 as ConfigDataRefineDemonMaterialInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRefineDemonMaterialInfo _1)
+	public bool Equals(ConfigDataRefineDemonMaterialInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (UnlockEvent != _1.UnlockEvent)
+		if (UnlockEvent != p1.UnlockEvent)
 		{
 			return false;
 		}
-		if (HeadImage != _1.HeadImage)
+		if (HeadImage != p1.HeadImage)
 		{
 			return false;
 		}
-		if (HeadImage2 != _1.HeadImage2)
+		if (HeadImage2 != p1.HeadImage2)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -236,41 +236,41 @@ public sealed class ConfigDataRefineDemonMaterialInfo : IMessage<ConfigDataRefin
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Type != RefineDemonMaterialType.RefineDemonMaterialType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Type);
 		}
 		if (UnlockEvent != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(UnlockEvent);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(UnlockEvent);
 		}
 		if (HeadImage.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(HeadImage);
+			p1.WriteRawTag(42);
+			p1.WriteString(HeadImage);
 		}
 		if (HeadImage2.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(HeadImage2);
+			p1.WriteRawTag(50);
+			p1.WriteString(HeadImage2);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -310,66 +310,66 @@ public sealed class ConfigDataRefineDemonMaterialInfo : IMessage<ConfigDataRefin
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRefineDemonMaterialInfo _1)
+	public void MergeFrom(ConfigDataRefineDemonMaterialInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Type != RefineDemonMaterialType.RefineDemonMaterialType_Unknow)
+			if (p1.Type != RefineDemonMaterialType.RefineDemonMaterialType_Unknow)
 			{
-				Type = _1.Type;
+				Type = p1.Type;
 			}
-			if (_1.UnlockEvent != 0)
+			if (p1.UnlockEvent != 0)
 			{
-				UnlockEvent = _1.UnlockEvent;
+				UnlockEvent = p1.UnlockEvent;
 			}
-			if (_1.HeadImage.Length != 0)
+			if (p1.HeadImage.Length != 0)
 			{
-				HeadImage = _1.HeadImage;
+				HeadImage = p1.HeadImage;
 			}
-			if (_1.HeadImage2.Length != 0)
+			if (p1.HeadImage2.Length != 0)
 			{
-				HeadImage2 = _1.HeadImage2;
+				HeadImage2 = p1.HeadImage2;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Type_ = (RefineDemonMaterialType)_1.ReadEnum();
+				Type_ = (RefineDemonMaterialType)p1.ReadEnum();
 				break;
 			case 32u:
-				UnlockEvent = _1.ReadInt32();
+				UnlockEvent = p1.ReadInt32();
 				break;
 			case 42u:
-				HeadImage = string.Intern(_1.ReadString());
+				HeadImage = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				HeadImage2 = string.Intern(_1.ReadString());
+				HeadImage2 = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

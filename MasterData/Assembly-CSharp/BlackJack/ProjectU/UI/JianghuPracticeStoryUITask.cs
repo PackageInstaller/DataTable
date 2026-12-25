@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
+public class JianghuPracticeStoryUITask(string p1) : UITask(p1)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -71,21 +71,21 @@ public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static UITaskBase StartUITask(UIIntent _1, int _1, CliqueChallengeMode _1 = CliqueChallengeMode.CliqueChallengeMode_Normal, Action _1 = null)
+	public static UITaskBase StartUITask(UIIntent p1, int p2, CliqueChallengeMode p3 = CliqueChallengeMode.CliqueChallengeMode_Normal, Action p4 = null)
 	{
-		if (_1 == CliqueChallengeMode.CliqueChallengeMode_Challenge && !JianghuPracticeUtil.HasChallengeMode(_1))
+		if (p3 == CliqueChallengeMode.CliqueChallengeMode_Challenge && !JianghuPracticeUtil.HasChallengeMode(p2))
 		{
-			_1 = CliqueChallengeMode.CliqueChallengeMode_Normal;
+			p3 = CliqueChallengeMode.CliqueChallengeMode_Normal;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		uIIntentReturnable.SetParam("StoryId", _1);
-		uIIntentReturnable.SetParam("CliqueChallengeMode", _1);
-		JianghuPracticeStoryUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as JianghuPracticeStoryUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, TaskName);
+		uIIntentReturnable.SetParam("StoryId", p2);
+		uIIntentReturnable.SetParam("CliqueChallengeMode", p3);
+		JianghuPracticeStoryUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4) as JianghuPracticeStoryUITask;
 		if (obj == null)
 		{
 			Debug.LogError("JianghuPracticeStoryUITask.StartUITask start fail");
 		}
-		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(_1);
+		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(p2);
 		if (configDataCliqueChallengeCliqueInfo.EquipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
 			EquipSeparatorWrapper.SendEnterEquipSeparator(configDataCliqueChallengeCliqueInfo.EquipSeparatorType);
@@ -93,31 +93,31 @@ public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
 		return obj;
 	}
 
-	public RectTransform GetPathPoint(int _1)
+	public RectTransform GetPathPoint(int p1)
 	{
 		if (m_mainCtrl == null)
 		{
 			return null;
 		}
-		return m_mainCtrl.GetPathPoint(_1);
+		return m_mainCtrl.GetPathPoint(p1);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
 		if (m_mainCtrl != null)
 		{
 			m_mainCtrl.ClearMoveState();
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -243,7 +243,7 @@ public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
@@ -261,15 +261,15 @@ public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnFaBaoEnergyDetailButtonClick(UIControllerBase _1)
+	private void OnFaBaoEnergyDetailButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeStoryUITask.OnFaBaoEnergyDetailButtonClick");
-		int num = 0;
+		int p2 = 0;
 		if (m_faBaoEnergyActivityId != 0)
 		{
-			num = JianghuPracticeUtil.GetFaBaoEnergyIdByStoryId(m_mode, m_storyId);
+			p2 = JianghuPracticeUtil.GetFaBaoEnergyIdByStoryId(m_mode, m_storyId);
 		}
-		JianghuFaBaoEnergyTipUITask.StartUITask(num, m_mainCtrl.m_faBaoEnergyRoot.gameObject, 1);
+		JianghuFaBaoEnergyTipUITask.StartUITask(p2, m_mainCtrl.m_faBaoEnergyRoot.gameObject, 1);
 	}
 
 	private void OnAchievementButtonClick()
@@ -283,41 +283,41 @@ public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnPathPointClick(int _1)
+	private void OnPathPointClick(int p1)
 	{
 		Debug.Log("JianghuPracticeStoryUITask.OnPathPointClick");
-		if (_1 == m_curSelectLevelId)
+		if (p1 == m_curSelectLevelId)
 		{
 			m_mainCtrl.SetPathPointSelect(m_mode, m_curSelectLevelId);
 			return;
 		}
-		if (_1 > m_nextLevelId || _1 == m_curSelectLevelId)
+		if (p1 > m_nextLevelId || p1 == m_curSelectLevelId)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_JianghuChallengeTip1);
 			return;
 		}
-		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(_1);
+		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(p1);
 		if (GameStaticVar.playerContext.GetCurrServerTime() < configDataCliqueChallengeLevelInfo.StartTime)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmTimeUnlock), UIUtility.TimeSpanToString(configDataCliqueChallengeLevelInfo.StartTime - GameStaticVar.playerContext.GetCurrServerTime())));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ChasmTimeUnlock), UIUtility.TimeSpanToString(configDataCliqueChallengeLevelInfo.StartTime - GameStaticVar.playerContext.GetCurrServerTime())));
 			return;
 		}
-		m_curSelectLevelId = _1;
+		m_curSelectLevelId = p1;
 		m_mainCtrl.SetPathPointSelect(m_mode, 0);
-		m_mainCtrl.PlayActorMove(_1, () =>
+		m_mainCtrl.PlayActorMove(p1, () =>
 		{
 			EnablePipelineStateMask(PipeLineStateMaskType.ShowLevelDesc);
 			StartUpdatePipeLine();
 		});
 	}
 
-	private void OnChallengeLevelButtonClick(UIControllerBase _1)
+	private void OnChallengeLevelButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeStoryUITask.OnChallengeLevelButtonClick");
 		SwitchMode(CliqueChallengeMode.CliqueChallengeMode_Challenge);
 	}
 
-	private void OnNormalLevelButtonClick(UIControllerBase _1)
+	private void OnNormalLevelButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeStoryUITask.OnNormalLevelButtonClick");
 		SwitchMode(CliqueChallengeMode.CliqueChallengeMode_Normal);
@@ -341,9 +341,9 @@ public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
 			uIIntentCustom.SetParam("StoryId", m_storyId);
 			uIIntentCustom.SetParam("CliqueChallengeMode", m_mode);
 		}
-		NewBossChallengeRankUITask.StartJianghuRankUITask(m_currIntent, m_storyId, null, (bool flag) =>
+		NewBossChallengeRankUITask.StartJianghuRankUITask(m_currIntent, m_storyId, null, (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				Pause();
 			}
@@ -362,16 +362,16 @@ public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
 			uIIntentCustom.SetParam("StoryId", m_storyId);
 			uIIntentCustom.SetParam("CliqueChallengeMode", m_mode);
 		}
-		NewBossChallengeRankUITask.StartJianghuFuNengRankUITask(m_currIntent, m_storyId, null, (bool flag) =>
+		NewBossChallengeRankUITask.StartJianghuFuNengRankUITask(m_currIntent, m_storyId, null, (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				Pause();
 			}
 		});
 	}
 
-	private void OnEventButtonClick(UIControllerBase _1)
+	private void OnEventButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeStoryUITask.OnEventButtonClick");
 		if (ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(m_curSelectLevelId).LevelType != CliqueChallengeLevelType.CliqueChallengeLevelType_NormalEvent || JianghuPracticeUtil.IsLevelPass(m_curSelectLevelId))
@@ -381,7 +381,7 @@ public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
 		JianghuPracticeEventDetailUITask jianghuPracticeEventDetailUITask = JianghuPracticeEventDetailUITask.StartUITask(m_curSelectLevelId);
 		if (jianghuPracticeEventDetailUITask != null)
 		{
-			jianghuPracticeEventDetailUITask.EventOnDelegateOrSkip += delegate
+			jianghuPracticeEventDetailUITask.EventOnDelegateOrSkip += (bool flag) =>
 			{
 				EnablePipelineStateMask(PipeLineStateMaskType.ShowLevelDesc);
 				EnablePipelineStateMask(PipeLineStateMaskType.SelectNextLevel);
@@ -390,11 +390,11 @@ public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnChallengeButtonClick(UIControllerBase _1)
+	private void OnChallengeButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeStoryUITask.OnChallengeButtonClick");
 		ConfigDataCliqueChallengeLevelInfo levelConfig = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(m_curSelectLevelId);
-		if ((levelConfig.LevelType != CliqueChallengeLevelType.CliqueChallengeLevelType_NormalBattle && levelConfig.LevelType != CliqueChallengeLevelType.CliqueChallengeLevelType_ChallengeBattle) || (levelConfig.LevelType == CliqueChallengeLevelType.CliqueChallengeLevelType_ChallengeBattle && !JianghuPracticeUtil.IsChallengeModeUnlock(m_storyId, _1: true)))
+		if ((levelConfig.LevelType != CliqueChallengeLevelType.CliqueChallengeLevelType_NormalBattle && levelConfig.LevelType != CliqueChallengeLevelType.CliqueChallengeLevelType_ChallengeBattle) || (levelConfig.LevelType == CliqueChallengeLevelType.CliqueChallengeLevelType_ChallengeBattle && !JianghuPracticeUtil.IsChallengeModeUnlock(m_storyId, p2: true)))
 		{
 			return;
 		}
@@ -419,7 +419,7 @@ public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
 					}
 					if (num != 0)
 					{
-						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JianghuLevelNotEnough), num));
+						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_JianghuLevelNotEnough), num));
 						return;
 					}
 				}
@@ -434,7 +434,7 @@ public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
 		jianghuStartBattleNetTask.Start();
 	}
 
-	private void OnEquipSeparatorBtnClick(UIControllerBase _1)
+	private void OnEquipSeparatorBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeStoryUITask.OnEquipSeparatorBtnClick");
 		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(m_storyId);
@@ -461,7 +461,7 @@ public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeStoryUITask.OnBackButtonClick");
 		ReturnPrevUITask();
@@ -473,9 +473,9 @@ public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
 		return JianghuPracticeUtil.GetFaBaoEnergyActivityId(m_mode, m_storyId);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_storyId = uIIntentCustom.GetStructParam<int>("StoryId");
 			m_mode = uIIntentCustom.GetStructParam<CliqueChallengeMode>("CliqueChallengeMode");
@@ -495,11 +495,11 @@ public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
 		LayerDescArray[0].m_layerResPath = layerResPath;
 	}
 
-	private void SwitchMode(CliqueChallengeMode _1, bool _1 = false)
+	private void SwitchMode(CliqueChallengeMode p1, bool p2 = false)
 	{
-		if ((m_mode != _1 || _1) && (_1 != CliqueChallengeMode.CliqueChallengeMode_Challenge || (JianghuPracticeUtil.HasChallengeMode(m_storyId) && JianghuPracticeUtil.IsChallengeModeUnlock(m_storyId, _1: true))))
+		if ((m_mode != p1 || p2) && (p1 != CliqueChallengeMode.CliqueChallengeMode_Challenge || (JianghuPracticeUtil.HasChallengeMode(m_storyId) && JianghuPracticeUtil.IsChallengeModeUnlock(m_storyId, p2: true))))
 		{
-			m_mode = _1;
+			m_mode = p1;
 			if (m_mainCtrl != null)
 			{
 				m_mainCtrl.ClearMoveState();
@@ -510,14 +510,14 @@ public class JianghuPracticeStoryUITask(string _1) : UITask(_1)
 		}
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 
 	private void HandleUIAudio()

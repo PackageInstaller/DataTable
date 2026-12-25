@@ -104,7 +104,7 @@ public sealed class ConfigDataRecommendCombineInfo : IMessage<ConfigDataRecommen
 		}
 	}
 
-	public string RecReason => ConfigDataUtils._0024MGb(RecReasonStrKey);
+	public string RecReason => ConfigDataUtils._0024Shb(RecReasonStrKey);
 
 	[DebuggerNonUserCode]
 	public string SuitedPlayPatternStrKey
@@ -119,7 +119,7 @@ public sealed class ConfigDataRecommendCombineInfo : IMessage<ConfigDataRecommen
 		}
 	}
 
-	public string SuitedPlayPattern => ConfigDataUtils._0024MGb(SuitedPlayPatternStrKey);
+	public string SuitedPlayPattern => ConfigDataUtils._0024Shb(SuitedPlayPatternStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRecommendCombineInfo()
@@ -127,16 +127,16 @@ public sealed class ConfigDataRecommendCombineInfo : IMessage<ConfigDataRecommen
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRecommendCombineInfo(ConfigDataRecommendCombineInfo _1)
+	public ConfigDataRecommendCombineInfo(ConfigDataRecommendCombineInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RecHeroList_ = _1.RecHeroList_.Clone();
-		ContainHeroMinCount_ = _1.ContainHeroMinCount_;
-		RecTypeState_ = _1.RecTypeState_;
-		RecReasonStrKey_ = _1.RecReasonStrKey_;
-		SuitedPlayPatternStrKey_ = _1.SuitedPlayPatternStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RecHeroList_ = p1.RecHeroList_.Clone();
+		ContainHeroMinCount_ = p1.ContainHeroMinCount_;
+		RecTypeState_ = p1.RecTypeState_;
+		RecReasonStrKey_ = p1.RecReasonStrKey_;
+		SuitedPlayPatternStrKey_ = p1.SuitedPlayPatternStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -146,47 +146,47 @@ public sealed class ConfigDataRecommendCombineInfo : IMessage<ConfigDataRecommen
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRecommendCombineInfo);
+		return Equals(p1 as ConfigDataRecommendCombineInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRecommendCombineInfo _1)
+	public bool Equals(ConfigDataRecommendCombineInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!RecHeroList_.Equals(_1.RecHeroList_))
+		if (!RecHeroList_.Equals(p1.RecHeroList_))
 		{
 			return false;
 		}
-		if (ContainHeroMinCount != _1.ContainHeroMinCount)
+		if (ContainHeroMinCount != p1.ContainHeroMinCount)
 		{
 			return false;
 		}
-		if (RecTypeState != _1.RecTypeState)
+		if (RecTypeState != p1.RecTypeState)
 		{
 			return false;
 		}
-		if (RecReasonStrKey != _1.RecReasonStrKey)
+		if (RecReasonStrKey != p1.RecReasonStrKey)
 		{
 			return false;
 		}
-		if (SuitedPlayPatternStrKey != _1.SuitedPlayPatternStrKey)
+		if (SuitedPlayPatternStrKey != p1.SuitedPlayPatternStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -228,37 +228,37 @@ public sealed class ConfigDataRecommendCombineInfo : IMessage<ConfigDataRecommen
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		RecHeroList_.WriteTo(_1, _repeated_RecHeroList_codec);
+		RecHeroList_.WriteTo(p1, _repeated_RecHeroList_codec);
 		if (ContainHeroMinCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ContainHeroMinCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ContainHeroMinCount);
 		}
 		if (RecTypeState.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(RecTypeState);
+			p1.WriteRawTag(42);
+			p1.WriteString(RecTypeState);
 		}
 		if (RecReasonStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(RecReasonStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(RecReasonStrKey);
 		}
 		if (SuitedPlayPatternStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(SuitedPlayPatternStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(SuitedPlayPatternStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -295,20 +295,20 @@ public sealed class ConfigDataRecommendCombineInfo : IMessage<ConfigDataRecommen
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRecommendCombineInfo _1)
+	public void MergeFrom(ConfigDataRecommendCombineInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (RecHeroList_ == CommonFields.DefaultInts)
 		{
 			RecHeroList_ = CommonFields.TempInts;
-			RecHeroList_.Add(_1.RecHeroList_);
+			RecHeroList_.Add(p1.RecHeroList_);
 			if (RecHeroList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -320,47 +320,47 @@ public sealed class ConfigDataRecommendCombineInfo : IMessage<ConfigDataRecommen
 		}
 		else
 		{
-			RecHeroList_.Add(_1.RecHeroList_);
+			RecHeroList_.Add(p1.RecHeroList_);
 		}
-		if (_1.ContainHeroMinCount != 0)
+		if (p1.ContainHeroMinCount != 0)
 		{
-			ContainHeroMinCount = _1.ContainHeroMinCount;
+			ContainHeroMinCount = p1.ContainHeroMinCount;
 		}
-		if (_1.RecTypeState.Length != 0)
+		if (p1.RecTypeState.Length != 0)
 		{
-			RecTypeState = _1.RecTypeState;
+			RecTypeState = p1.RecTypeState;
 		}
-		if (_1.RecReasonStrKey.Length != 0)
+		if (p1.RecReasonStrKey.Length != 0)
 		{
-			RecReasonStrKey = _1.RecReasonStrKey;
+			RecReasonStrKey = p1.RecReasonStrKey;
 		}
-		if (_1.SuitedPlayPatternStrKey.Length != 0)
+		if (p1.SuitedPlayPatternStrKey.Length != 0)
 		{
-			SuitedPlayPatternStrKey = _1.SuitedPlayPatternStrKey;
+			SuitedPlayPatternStrKey = p1.SuitedPlayPatternStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (RecHeroList_ == CommonFields.DefaultInts)
 				{
 					RecHeroList_ = CommonFields.TempInts;
-					RecHeroList_.AddEntriesFrom(_1, _repeated_RecHeroList_codec);
+					RecHeroList_.AddEntriesFrom(p1, _repeated_RecHeroList_codec);
 					if (RecHeroList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -372,20 +372,20 @@ public sealed class ConfigDataRecommendCombineInfo : IMessage<ConfigDataRecommen
 				}
 				else
 				{
-					RecHeroList_.AddEntriesFrom(_1, _repeated_RecHeroList_codec);
+					RecHeroList_.AddEntriesFrom(p1, _repeated_RecHeroList_codec);
 				}
 				break;
 			case 32u:
-				ContainHeroMinCount = _1.ReadInt32();
+				ContainHeroMinCount = p1.ReadInt32();
 				break;
 			case 42u:
-				RecTypeState = string.Intern(_1.ReadString());
+				RecTypeState = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				RecReasonStrKey = string.Intern(_1.ReadString());
+				RecReasonStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				SuitedPlayPatternStrKey = string.Intern(_1.ReadString());
+				SuitedPlayPatternStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

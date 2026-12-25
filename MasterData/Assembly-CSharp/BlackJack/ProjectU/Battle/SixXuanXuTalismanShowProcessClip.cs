@@ -16,9 +16,9 @@ public class SixXuanXuTalismanShowProcessClip : ActionProcessClip
 
 	private ActionProcessSixXuanXuTalismanShow m_talismanShowProcess;
 
-	public void CombineOtherProcess(ActionProcess _1)
+	public void CombineOtherProcess(ActionProcess p1)
 	{
-		if (!(_1 is ActionProcessSixXuanXuTalismanShow actionProcessSixXuanXuTalismanShow) || !(m_actionProcess is ActionProcessSixXuanXuTalismanShow actionProcessSixXuanXuTalismanShow2))
+		if (!(p1 is ActionProcessSixXuanXuTalismanShow actionProcessSixXuanXuTalismanShow) || !(m_actionProcess is ActionProcessSixXuanXuTalismanShow actionProcessSixXuanXuTalismanShow2))
 		{
 			return;
 		}
@@ -62,10 +62,10 @@ public class SixXuanXuTalismanShowProcessClip : ActionProcessClip
 			return;
 		}
 		BattleBase mainBattle = BattleStaticVar.mainBattle;
-		List<int> talismanIds = mainBattle._0024NYC();
+		List<int> talismanIds = mainBattle._0024OZC();
 		if (!talismanIds.IsNullOrEmpty())
 		{
-			m_talismanShowProcess.m_talismanRateInfoList.Sort((SixXuanXuTalismanRateInfo sixXuanXuTalismanRateInfo, SixXuanXuTalismanRateInfo sixXuanXuTalismanRateInfo2) => talismanIds.IndexOf(sixXuanXuTalismanRateInfo.m_talismanId).CompareTo(talismanIds.IndexOf(sixXuanXuTalismanRateInfo2.m_talismanId)));
+			m_talismanShowProcess.m_talismanRateInfoList.Sort((SixXuanXuTalismanRateInfo p1, SixXuanXuTalismanRateInfo p2) => talismanIds.IndexOf(p1.m_talismanId).CompareTo(talismanIds.IndexOf(p2.m_talismanId)));
 		}
 		m_totalRateInfoCnt = m_talismanShowProcess.m_talismanRateInfoList.Count;
 		if (m_totalRateInfoCnt > 0)
@@ -109,9 +109,9 @@ public class SixXuanXuTalismanShowProcessClip : ActionProcessClip
 		}
 	}
 
-	private void ShowEnd(bool _1)
+	private void ShowEnd(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_totalRateInfoCnt--;
 			if (m_totalRateInfoCnt <= 0)

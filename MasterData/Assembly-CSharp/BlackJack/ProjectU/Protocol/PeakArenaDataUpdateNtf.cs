@@ -180,19 +180,19 @@ public sealed class PeakArenaDataUpdateNtf : IMessage<PeakArenaDataUpdateNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public PeakArenaDataUpdateNtf(PeakArenaDataUpdateNtf _1)
+	public PeakArenaDataUpdateNtf(PeakArenaDataUpdateNtf p1)
 		: this()
 	{
-		SeasonId_ = _1.SeasonId_;
-		PeakArenaPlayerData_ = ((_1.PeakArenaPlayerData_ != null) ? _1.PeakArenaPlayerData_.Clone() : null);
-		PeakArenaSeaonData_ = ((_1.PeakArenaSeaonData_ != null) ? _1.PeakArenaSeaonData_.Clone() : null);
-		HotChange_ = _1.HotChange_;
-		StarChange_ = _1.StarChange_;
-		StarChangeByHot_ = _1.StarChangeByHot_;
-		UseProtectItemType_ = _1.UseProtectItemType_;
-		SeasonState_ = _1.SeasonState_;
-		ExtraScore_ = _1.ExtraScore_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SeasonId_ = p1.SeasonId_;
+		PeakArenaPlayerData_ = ((p1.PeakArenaPlayerData_ != null) ? p1.PeakArenaPlayerData_.Clone() : null);
+		PeakArenaSeaonData_ = ((p1.PeakArenaSeaonData_ != null) ? p1.PeakArenaSeaonData_.Clone() : null);
+		HotChange_ = p1.HotChange_;
+		StarChange_ = p1.StarChange_;
+		StarChangeByHot_ = p1.StarChangeByHot_;
+		UseProtectItemType_ = p1.UseProtectItemType_;
+		SeasonState_ = p1.SeasonState_;
+		ExtraScore_ = p1.ExtraScore_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,59 +202,59 @@ public sealed class PeakArenaDataUpdateNtf : IMessage<PeakArenaDataUpdateNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PeakArenaDataUpdateNtf);
+		return Equals(p1 as PeakArenaDataUpdateNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PeakArenaDataUpdateNtf _1)
+	public bool Equals(PeakArenaDataUpdateNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		if (!object.Equals(PeakArenaPlayerData, _1.PeakArenaPlayerData))
+		if (!object.Equals(PeakArenaPlayerData, p1.PeakArenaPlayerData))
 		{
 			return false;
 		}
-		if (!object.Equals(PeakArenaSeaonData, _1.PeakArenaSeaonData))
+		if (!object.Equals(PeakArenaSeaonData, p1.PeakArenaSeaonData))
 		{
 			return false;
 		}
-		if (HotChange != _1.HotChange)
+		if (HotChange != p1.HotChange)
 		{
 			return false;
 		}
-		if (StarChange != _1.StarChange)
+		if (StarChange != p1.StarChange)
 		{
 			return false;
 		}
-		if (StarChangeByHot != _1.StarChangeByHot)
+		if (StarChangeByHot != p1.StarChangeByHot)
 		{
 			return false;
 		}
-		if (UseProtectItemType != _1.UseProtectItemType)
+		if (UseProtectItemType != p1.UseProtectItemType)
 		{
 			return false;
 		}
-		if (SeasonState != _1.SeasonState)
+		if (SeasonState != p1.SeasonState)
 		{
 			return false;
 		}
-		if (ExtraScore != _1.ExtraScore)
+		if (ExtraScore != p1.ExtraScore)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -311,56 +311,56 @@ public sealed class PeakArenaDataUpdateNtf : IMessage<PeakArenaDataUpdateNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SeasonId);
 		}
 		if (PeakArenaPlayerData_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(PeakArenaPlayerData);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(PeakArenaPlayerData);
 		}
 		if (PeakArenaSeaonData_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(PeakArenaSeaonData);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(PeakArenaSeaonData);
 		}
 		if (HotChange != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(HotChange);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(HotChange);
 		}
 		if (StarChange != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(StarChange);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(StarChange);
 		}
 		if (StarChangeByHot != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(StarChangeByHot);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(StarChangeByHot);
 		}
 		if (UseProtectItemType != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(UseProtectItemType);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(UseProtectItemType);
 		}
 		if (SeasonState != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SeasonState);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SeasonState);
 		}
 		if (ExtraScore != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(ExtraScore);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(ExtraScore);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -412,104 +412,104 @@ public sealed class PeakArenaDataUpdateNtf : IMessage<PeakArenaDataUpdateNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PeakArenaDataUpdateNtf _1)
+	public void MergeFrom(PeakArenaDataUpdateNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.SeasonId != 0)
+		if (p1.SeasonId != 0)
 		{
-			SeasonId = _1.SeasonId;
+			SeasonId = p1.SeasonId;
 		}
-		if (_1.PeakArenaPlayerData_ != null)
+		if (p1.PeakArenaPlayerData_ != null)
 		{
 			if (PeakArenaPlayerData_ == null)
 			{
 				PeakArenaPlayerData_ = new ProPeakArenaPlayerInfo();
 			}
-			PeakArenaPlayerData.MergeFrom(_1.PeakArenaPlayerData);
+			PeakArenaPlayerData.MergeFrom(p1.PeakArenaPlayerData);
 		}
-		if (_1.PeakArenaSeaonData_ != null)
+		if (p1.PeakArenaSeaonData_ != null)
 		{
 			if (PeakArenaSeaonData_ == null)
 			{
 				PeakArenaSeaonData_ = new ProPeakArenaSeasonInfo();
 			}
-			PeakArenaSeaonData.MergeFrom(_1.PeakArenaSeaonData);
+			PeakArenaSeaonData.MergeFrom(p1.PeakArenaSeaonData);
 		}
-		if (_1.HotChange != 0)
+		if (p1.HotChange != 0)
 		{
-			HotChange = _1.HotChange;
+			HotChange = p1.HotChange;
 		}
-		if (_1.StarChange != 0)
+		if (p1.StarChange != 0)
 		{
-			StarChange = _1.StarChange;
+			StarChange = p1.StarChange;
 		}
-		if (_1.StarChangeByHot != 0)
+		if (p1.StarChangeByHot != 0)
 		{
-			StarChangeByHot = _1.StarChangeByHot;
+			StarChangeByHot = p1.StarChangeByHot;
 		}
-		if (_1.UseProtectItemType != 0)
+		if (p1.UseProtectItemType != 0)
 		{
-			UseProtectItemType = _1.UseProtectItemType;
+			UseProtectItemType = p1.UseProtectItemType;
 		}
-		if (_1.SeasonState != 0)
+		if (p1.SeasonState != 0)
 		{
-			SeasonState = _1.SeasonState;
+			SeasonState = p1.SeasonState;
 		}
-		if (_1.ExtraScore != 0)
+		if (p1.ExtraScore != 0)
 		{
-			ExtraScore = _1.ExtraScore;
+			ExtraScore = p1.ExtraScore;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			case 18u:
 				if (PeakArenaPlayerData_ == null)
 				{
 					PeakArenaPlayerData_ = new ProPeakArenaPlayerInfo();
 				}
-				_1.ReadMessage(PeakArenaPlayerData_);
+				p1.ReadMessage(PeakArenaPlayerData_);
 				break;
 			case 26u:
 				if (PeakArenaSeaonData_ == null)
 				{
 					PeakArenaSeaonData_ = new ProPeakArenaSeasonInfo();
 				}
-				_1.ReadMessage(PeakArenaSeaonData_);
+				p1.ReadMessage(PeakArenaSeaonData_);
 				break;
 			case 32u:
-				HotChange = _1.ReadInt32();
+				HotChange = p1.ReadInt32();
 				break;
 			case 40u:
-				StarChange = _1.ReadInt32();
+				StarChange = p1.ReadInt32();
 				break;
 			case 48u:
-				StarChangeByHot = _1.ReadInt32();
+				StarChangeByHot = p1.ReadInt32();
 				break;
 			case 56u:
-				UseProtectItemType = _1.ReadInt32();
+				UseProtectItemType = p1.ReadInt32();
 				break;
 			case 64u:
-				SeasonState = _1.ReadInt32();
+				SeasonState = p1.ReadInt32();
 				break;
 			case 72u:
-				ExtraScore = _1.ReadInt32();
+				ExtraScore = p1.ReadInt32();
 				break;
 			}
 		}

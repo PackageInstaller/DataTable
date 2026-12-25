@@ -31,10 +31,10 @@ public class FaBaoSkillBufUIController : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_panelState;
 
-	public void ShowView(int _1)
+	public void ShowView(int p1)
 	{
-		m_bufId = _1;
-		gameObject.SetActiveSafely(_1: true);
+		m_bufId = p1;
+		gameObject.SetActiveSafely(p2: true);
 		m_panelState.SetToUIStateExtra("Show");
 		ShowInternal();
 	}
@@ -47,9 +47,9 @@ public class FaBaoSkillBufUIController : UIControllerBase
 			Debug.LogError("in BufDescInternalUIController, get conf error !!!");
 			return;
 		}
-		m_skillNameText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
-		m_descText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDescStrKey);
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip9);
+		m_skillNameText.text = ConfigDataUtils._0024Shb(configDataActorBufInfo.NameDescStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataActorBufInfo.BuffDescStrKey);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip9);
 		if (configDataActorBufInfo.Categories.Count != 0)
 		{
 			foreach (BufCategory category in configDataActorBufInfo.Categories)
@@ -57,10 +57,10 @@ public class FaBaoSkillBufUIController : UIControllerBase
 				switch (category)
 				{
 				case BufCategory.BufCategory_Enhance:
-					text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip1);
+					text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip1);
 					goto end_IL_009b;
 				case BufCategory.BufCategory_Weak:
-					text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip2);
+					text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip2);
 					goto end_IL_009b;
 				}
 				continue;
@@ -70,17 +70,17 @@ public class FaBaoSkillBufUIController : UIControllerBase
 		}
 		if (configDataActorBufInfo.OtherBuffFlag)
 		{
-			m_infoText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip9);
-			m_dispersedText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip4);
-			m_spreadText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip6);
-			m_stealText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip8);
+			m_infoText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip9);
+			m_dispersedText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip4);
+			m_spreadText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip6);
+			m_stealText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip8);
 		}
 		else
 		{
 			m_infoText.text = text;
-			m_dispersedText.text = (configDataActorBufInfo.CanBeDispersed ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip3) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip4));
-			m_spreadText.text = (configDataActorBufInfo.CanSpread ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip5) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip6));
-			m_stealText.text = (configDataActorBufInfo.CanSteal ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip7) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BufDescTip8));
+			m_dispersedText.text = (configDataActorBufInfo.CanBeDispersed ? ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip3) : ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip4));
+			m_spreadText.text = (configDataActorBufInfo.CanSpread ? ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip5) : ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip6));
+			m_stealText.text = (configDataActorBufInfo.CanSteal ? ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip7) : ConfigDataUtils._0024thb(StringTableId.StringTableId_BufDescTip8));
 		}
 	}
 

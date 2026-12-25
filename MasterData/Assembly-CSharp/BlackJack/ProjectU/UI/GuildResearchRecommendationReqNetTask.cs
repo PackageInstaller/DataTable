@@ -7,9 +7,9 @@ internal class GuildResearchRecommendationReqNetTask : NetWorkTaskBase
 {
 	private int m_nodeId;
 
-	public GuildResearchRecommendationReqNetTask(int _1)
+	public GuildResearchRecommendationReqNetTask(int p1)
 	{
-		m_nodeId = _1;
+		m_nodeId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,9 +32,9 @@ internal class GuildResearchRecommendationReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnGuildResearchRecommendationAck(int _1)
+	private void OnGuildResearchRecommendationAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

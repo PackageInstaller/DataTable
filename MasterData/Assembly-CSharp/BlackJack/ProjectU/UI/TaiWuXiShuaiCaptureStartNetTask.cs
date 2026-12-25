@@ -12,11 +12,11 @@ public sealed class TaiWuXiShuaiCaptureStartNetTask : NetWorkTaskBase<TaiWuXiShu
 
 	public TaiWuXiShuaiCaptureStartResult StartResult { get; private set; }
 
-	public TaiWuXiShuaiCaptureStartNetTask(int _1, int _1, int _1)
+	public TaiWuXiShuaiCaptureStartNetTask(int p1, int p2, int p3)
 	{
-		m_entryId = _1;
-		m_mapId = _1;
-		m_catchNodeId = _1;
+		m_entryId = p1;
+		m_mapId = p2;
+		m_catchNodeId = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -36,12 +36,12 @@ public sealed class TaiWuXiShuaiCaptureStartNetTask : NetWorkTaskBase<TaiWuXiShu
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnAck(int _1, TaiWuXiShuaiCaptureStartResult _1)
+	private void OnAck(int p1, TaiWuXiShuaiCaptureStartResult p2)
 	{
-		if (_1 == null || _1.EntryId == m_entryId)
+		if (p2 == null || p2.EntryId == m_entryId)
 		{
-			Result = _1;
-			StartResult = _1;
+			Result = p1;
+			StartResult = p2;
 			OnTransactionComplete();
 		}
 	}

@@ -119,29 +119,29 @@ public sealed class ConfigDataGDTribulationCreditRewardInfo : IMessage<ConfigDat
 	[DebuggerNonUserCode]
 	public RepeatedField<int> ResidentCompensation => ResidentCompensation_;
 
-	public static void RegistOneCreditReward(ConfigDataGDTribulationCreditRewardInfo _1)
+	public static void RegistOneCreditReward(ConfigDataGDTribulationCreditRewardInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (!s_groupInfo.TryGetValue(_1.GroupId, out var value))
+			if (!s_groupInfo.TryGetValue(p1.GroupId, out var value))
 			{
 				value = new List<ConfigDataGDTribulationCreditRewardInfo>();
-				s_groupInfo.set_Item(_1.GroupId, value);
+				s_groupInfo.set_Item(p1.GroupId, value);
 			}
-			value.Add(_1);
+			value.Add(p1);
 			value.Sort((ConfigDataGDTribulationCreditRewardInfo configDataGDTribulationCreditRewardInfo, ConfigDataGDTribulationCreditRewardInfo configDataGDTribulationCreditRewardInfo2) => configDataGDTribulationCreditRewardInfo.StageIndex - configDataGDTribulationCreditRewardInfo2.StageIndex);
 		}
 	}
 
-	public static ConfigDataGDTribulationCreditRewardInfo GetCreditRewardInfo(int _1, int _1)
+	public static ConfigDataGDTribulationCreditRewardInfo GetCreditRewardInfo(int p1, int p2)
 	{
-		if (!s_groupInfo.TryGetValue(_1, out var value))
+		if (!s_groupInfo.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
 		foreach (ConfigDataGDTribulationCreditRewardInfo item in value)
 		{
-			if (item.StageIndex == _1)
+			if (item.StageIndex == p2)
 			{
 				return item;
 			}
@@ -149,9 +149,9 @@ public sealed class ConfigDataGDTribulationCreditRewardInfo : IMessage<ConfigDat
 		return null;
 	}
 
-	public static IEnumerable<ConfigDataGDTribulationCreditRewardInfo> GetCreditRewards(int _1)
+	public static IEnumerable<ConfigDataGDTribulationCreditRewardInfo> GetCreditRewards(int p1)
 	{
-		if (!s_groupInfo.TryGetValue(_1, out var value))
+		if (!s_groupInfo.TryGetValue(p1, out var value))
 		{
 			yield break;
 		}
@@ -167,16 +167,16 @@ public sealed class ConfigDataGDTribulationCreditRewardInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGDTribulationCreditRewardInfo(ConfigDataGDTribulationCreditRewardInfo _1)
+	public ConfigDataGDTribulationCreditRewardInfo(ConfigDataGDTribulationCreditRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupId_ = _1.GroupId_;
-		StageIndex_ = _1.StageIndex_;
-		StageCredit_ = _1.StageCredit_;
-		DropId_ = _1.DropId_;
-		ResidentCompensation_ = _1.ResidentCompensation_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupId_ = p1.GroupId_;
+		StageIndex_ = p1.StageIndex_;
+		StageCredit_ = p1.StageCredit_;
+		DropId_ = p1.DropId_;
+		ResidentCompensation_ = p1.ResidentCompensation_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,47 +186,47 @@ public sealed class ConfigDataGDTribulationCreditRewardInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGDTribulationCreditRewardInfo);
+		return Equals(p1 as ConfigDataGDTribulationCreditRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGDTribulationCreditRewardInfo _1)
+	public bool Equals(ConfigDataGDTribulationCreditRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (StageIndex != _1.StageIndex)
+		if (StageIndex != p1.StageIndex)
 		{
 			return false;
 		}
-		if (StageCredit != _1.StageCredit)
+		if (StageCredit != p1.StageCredit)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		if (!ResidentCompensation_.Equals(_1.ResidentCompensation_))
+		if (!ResidentCompensation_.Equals(p1.ResidentCompensation_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -268,37 +268,37 @@ public sealed class ConfigDataGDTribulationCreditRewardInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupId);
 		}
 		if (StageIndex != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(StageIndex);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(StageIndex);
 		}
 		if (StageCredit != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(StageCredit);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(StageCredit);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DropId);
 		}
-		ResidentCompensation_.WriteTo(_1, _repeated_ResidentCompensation_codec);
+		ResidentCompensation_.WriteTo(p1, _repeated_ResidentCompensation_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -335,36 +335,36 @@ public sealed class ConfigDataGDTribulationCreditRewardInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGDTribulationCreditRewardInfo _1)
+	public void MergeFrom(ConfigDataGDTribulationCreditRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.GroupId != 0)
+		if (p1.GroupId != 0)
 		{
-			GroupId = _1.GroupId;
+			GroupId = p1.GroupId;
 		}
-		if (_1.StageIndex != 0)
+		if (p1.StageIndex != 0)
 		{
-			StageIndex = _1.StageIndex;
+			StageIndex = p1.StageIndex;
 		}
-		if (_1.StageCredit != 0)
+		if (p1.StageCredit != 0)
 		{
-			StageCredit = _1.StageCredit;
+			StageCredit = p1.StageCredit;
 		}
-		if (_1.DropId != 0)
+		if (p1.DropId != 0)
 		{
-			DropId = _1.DropId;
+			DropId = p1.DropId;
 		}
 		if (ResidentCompensation_ == CommonFields.DefaultInts)
 		{
 			ResidentCompensation_ = CommonFields.TempInts;
-			ResidentCompensation_.Add(_1.ResidentCompensation_);
+			ResidentCompensation_.Add(p1.ResidentCompensation_);
 			if (ResidentCompensation_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -376,43 +376,43 @@ public sealed class ConfigDataGDTribulationCreditRewardInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			ResidentCompensation_.Add(_1.ResidentCompensation_);
+			ResidentCompensation_.Add(p1.ResidentCompensation_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				StageIndex = _1.ReadInt32();
+				StageIndex = p1.ReadInt32();
 				break;
 			case 40u:
-				StageCredit = _1.ReadInt32();
+				StageCredit = p1.ReadInt32();
 				break;
 			case 48u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (ResidentCompensation_ == CommonFields.DefaultInts)
 				{
 					ResidentCompensation_ = CommonFields.TempInts;
-					ResidentCompensation_.AddEntriesFrom(_1, _repeated_ResidentCompensation_codec);
+					ResidentCompensation_.AddEntriesFrom(p1, _repeated_ResidentCompensation_codec);
 					if (ResidentCompensation_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -424,7 +424,7 @@ public sealed class ConfigDataGDTribulationCreditRewardInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					ResidentCompensation_.AddEntriesFrom(_1, _repeated_ResidentCompensation_codec);
+					ResidentCompensation_.AddEntriesFrom(p1, _repeated_ResidentCompensation_codec);
 				}
 				break;
 			}

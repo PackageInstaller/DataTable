@@ -36,25 +36,25 @@ public class TeamSelectTeamListUIController : UIControllerBase
 		m_itemPool.Init(OnItemInit);
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		TeamSelectTeamListItemUIController teamSelectTeamListItemUIController = GameObjectUtility.AddControllerToGameObject<TeamSelectTeamListItemUIController>(_1.obj);
-		_1.AddComponent(teamSelectTeamListItemUIController);
+		TeamSelectTeamListItemUIController teamSelectTeamListItemUIController = GameObjectUtility.AddControllerToGameObject<TeamSelectTeamListItemUIController>(p1.obj);
+		p1.AddComponent(teamSelectTeamListItemUIController);
 		teamSelectTeamListItemUIController.actionOnJoinBtnClicked = OnJoinBtnClicked;
 	}
 
-	public void UpdateView(List<TeamSelectTeamContext> _1, bool _1)
+	public void UpdateView(List<TeamSelectTeamContext> p1, bool p2)
 	{
 		m_itemPool.ReleaseAll();
-		if (_1 != null && _1.Count > 0)
+		if (p1 != null && p1.Count > 0)
 		{
 			m_isEmpty = false;
 			SetState(EState.Normal);
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p1.Count; i++)
 			{
 				TeamSelectTeamListItemUIController teamSelectTeamListItemUIController = m_itemPool.FetchComponent<TeamSelectTeamListItemUIController>();
-				teamSelectTeamListItemUIController.SetLargeState(_1);
-				teamSelectTeamListItemUIController.UpdateView(_1.get_Item(i));
+				teamSelectTeamListItemUIController.SetLargeState(p2);
+				teamSelectTeamListItemUIController.UpdateView(p1.get_Item(i));
 			}
 		}
 		else
@@ -69,9 +69,9 @@ public class TeamSelectTeamListUIController : UIControllerBase
 		m_scrollRect.verticalNormalizedPosition = 1f;
 	}
 
-	public void SetSearch(bool _1)
+	public void SetSearch(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			SetState(EState.Search);
 		}
@@ -85,22 +85,22 @@ public class TeamSelectTeamListUIController : UIControllerBase
 		}
 	}
 
-	public void SetState(EState _1)
+	public void SetState(EState p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(GetStateName(_1));
+		m_mainStateCtrl.SetToUIStateExtra(GetStateName(p1));
 	}
 
-	private void OnJoinBtnClicked(TeamSelectTeamContext _1)
+	private void OnJoinBtnClicked(TeamSelectTeamContext p1)
 	{
 		if (actionOnTeamJoinBtnClicked != null)
 		{
-			actionOnTeamJoinBtnClicked(_1);
+			actionOnTeamJoinBtnClicked(p1);
 		}
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.Normal => "Normal", 
 			EState.Empty => "NoTeam", 

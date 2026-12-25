@@ -109,8 +109,8 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 				m_itemInfo.Add(travelData);
 			}
 		}
-		List<ItemInfo> list = GameStaticVar.gamePlayer._0024bXd(m_itemInfo, m_ownerTask.FoodId);
-		m_currencyCtrl.RefreshAddItems(list);
+		List<ItemInfo> p = GameStaticVar.gamePlayer._0024dYd(m_itemInfo, m_ownerTask.FoodId);
+		m_currencyCtrl.RefreshAddItems(p);
 	}
 
 	public override void Clear()
@@ -119,21 +119,21 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 		m_ownerTask = null;
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void InitData(HomeXianLianTravelSetUITask _1)
+	public void InitData(HomeXianLianTravelSetUITask p1)
 	{
-		m_ownerTask = _1;
-		m_currencyCtrl.SetBelongTask(_1);
+		m_ownerTask = p1;
+		m_currencyCtrl.SetBelongTask(p1);
 	}
 
-	public void UpdateView(bool _1)
+	public void UpdateView(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_heroInTravel.Clear();
 			foreach (HomeAutoTravelData travelData in m_ownerTask.TravelDatas)
@@ -158,7 +158,7 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 		}
 		m_tipText.text = HomeUtility.GetAutoTravelTip();
 		UpdateCityInfoView();
-		UpdateHeroView(_1);
+		UpdateHeroView(p1);
 		UpdateDishData();
 		UpdatePeopleNumInfo();
 		RefreshCurrency();
@@ -173,27 +173,27 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnCityInfoClick(TravelSetCityInfoUICtrl _1)
+	private void OnCityInfoClick(TravelSetCityInfoUICtrl p1)
 	{
-		if (m_selectCityInfoCtrl == _1)
+		if (m_selectCityInfoCtrl == p1)
 		{
 			return;
 		}
-		m_selectCityInfoCtrl = _1;
+		m_selectCityInfoCtrl = p1;
 		foreach (TravelSetCityInfoUICtrl item in m_cityInfoUICtrlPool)
 		{
 			item.SetSelect(item == m_selectCityInfoCtrl);
 		}
 	}
 
-	private void OnCityInfoHeroClick(int _1, int _1)
+	private void OnCityInfoHeroClick(int p1, int p2)
 	{
-		HomeAutoTravelData travelData = GetTravelData(_1);
-		if (travelData != null && travelData.CharacterIds.Remove(_1))
+		HomeAutoTravelData travelData = GetTravelData(p1);
+		if (travelData != null && travelData.CharacterIds.Remove(p2))
 		{
-			if (m_heroInTravel.Contains(_1))
+			if (m_heroInTravel.Contains(p2))
 			{
-				m_heroInTravel.Remove(_1);
+				m_heroInTravel.Remove(p2);
 			}
 			UpdateCityInfoView();
 			UpdateHeroView();
@@ -202,11 +202,11 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 		}
 	}
 
-	private HomeAutoTravelData GetTravelData(int _1)
+	private HomeAutoTravelData GetTravelData(int p1)
 	{
 		foreach (HomeAutoTravelData travelData in m_ownerTask.TravelDatas)
 		{
-			if (travelData.CityId == _1)
+			if (travelData.CityId == p1)
 			{
 				return travelData;
 			}
@@ -214,13 +214,13 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 		return null;
 	}
 
-	private void UpdateHeroView(bool _1 = false)
+	private void UpdateHeroView(bool p1 = false)
 	{
 		m_fullLevelActors.Clear();
 		m_unFullLevelActors.Clear();
-		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024QmD())
+		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024SnD())
 		{
-			int num = item._0024MIC();
+			int num = item._0024IJC();
 			if (!m_heroInTravel.Contains(num))
 			{
 				if (m_ownerTask.TravelBuilding.IsCharacterLevelMax(num))
@@ -239,13 +239,13 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 		m_allActors.AddRange(m_unFullLevelActors);
 		m_allActors.AddRange(m_fullLevelActors);
 		m_heroScrollView.totalCount = m_allActors.Count;
-		m_heroScrollView.RefillCells((!_1) ? m_heroScrollView.StartItemIndex : 0, _1);
+		m_heroScrollView.RefillCells((!p1) ? m_heroScrollView.StartItemIndex : 0, p1);
 	}
 
-	public int SortHeroes(IStaticActor _1, IStaticActor _1)
+	public int SortHeroes(IStaticActor p1, IStaticActor p2)
 	{
-		int num = _1._0024MIC();
-		int num2 = _1._0024MIC();
+		int num = p1._0024IJC();
+		int num2 = p2._0024IJC();
 		HomeTravelCharacterInfo characterInfo = m_ownerTask.TravelBuilding.GetCharacterInfo(num);
 		if (characterInfo == null)
 		{
@@ -264,8 +264,8 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 		{
 			return -level.CompareTo(level2);
 		}
-		int num3 = (int)_1._0024EFC();
-		int num4 = (int)_1._0024EFC();
+		int num3 = (int)p1._0024aGC();
+		int num4 = (int)p2._0024aGC();
 		if (num3 != num4)
 		{
 			return -num3.CompareTo(num4);
@@ -273,26 +273,26 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 		return -num.CompareTo(num2);
 	}
 
-	private void OnActorItemCreate(string _1, GameObject _1)
+	private void OnActorItemCreate(string p1, GameObject p2)
 	{
-		TravelSetHeroUICtrl travelSetHeroUICtrl = GameObjectUtility.AddControllerToGameObject<TravelSetHeroUICtrl>(_1);
+		TravelSetHeroUICtrl travelSetHeroUICtrl = GameObjectUtility.AddControllerToGameObject<TravelSetHeroUICtrl>(p2);
 		travelSetHeroUICtrl.Init(travelSetHeroUICtrl);
 		travelSetHeroUICtrl.EventOnUIItemNeedFill = OnHeroItemNeedFill;
 		travelSetHeroUICtrl.ActionOnClick = OnHeroItemClick;
 	}
 
-	private void OnHeroItemNeedFill(UIControllerBase _1)
+	private void OnHeroItemNeedFill(UIControllerBase p1)
 	{
-		TravelSetHeroUICtrl travelSetHeroUICtrl = _1 as TravelSetHeroUICtrl;
+		TravelSetHeroUICtrl travelSetHeroUICtrl = p1 as TravelSetHeroUICtrl;
 		if (!(travelSetHeroUICtrl == null))
 		{
-			int itemIndex = _1.gameObject.GetComponent<ScrollItemBaseUIController>().ItemIndex;
-			int num = m_allActors.get_Item(itemIndex)._0024MIC();
-			travelSetHeroUICtrl.UpdateView(m_ownerTask.TravelBuilding, num, TravelSetHeroUICtrl.State.Normal);
+			int itemIndex = p1.gameObject.GetComponent<ScrollItemBaseUIController>().ItemIndex;
+			int p2 = m_allActors.get_Item(itemIndex)._0024IJC();
+			travelSetHeroUICtrl.UpdateView(m_ownerTask.TravelBuilding, p2, TravelSetHeroUICtrl.State.Normal);
 		}
 	}
 
-	private void OnHeroItemClick(int _1)
+	private void OnHeroItemClick(int p1)
 	{
 		if (m_selectCityInfoCtrl == null)
 		{
@@ -313,10 +313,10 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeTravelSetTip1);
 			return;
 		}
-		travelData.CharacterIds.Add(_1);
-		if (!m_heroInTravel.Contains(_1))
+		travelData.CharacterIds.Add(p1);
+		if (!m_heroInTravel.Contains(p1))
 		{
-			m_heroInTravel.Add(_1);
+			m_heroInTravel.Add(p1);
 		}
 		UpdateCityInfoView();
 		UpdateHeroView();
@@ -338,7 +338,7 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 	private void UpdatePeopleNumInfo()
 	{
 		int curTravelHeroNum = GetCurTravelHeroNum();
-		int num = GameStaticVar.gamePlayer._0024lBe();
+		int num = GameStaticVar.gamePlayer._0024nCe();
 		string format = "<color=#ffffff>{0}</color>/{1}";
 		if (curTravelHeroNum >= num)
 		{
@@ -350,7 +350,7 @@ public class HomeXianLianTravelSetUICtrl : UIControllerBase
 	private bool IsPeopleFull()
 	{
 		int curTravelHeroNum = GetCurTravelHeroNum();
-		int num = GameStaticVar.gamePlayer._0024lBe();
+		int num = GameStaticVar.gamePlayer._0024nCe();
 		return curTravelHeroNum >= num;
 	}
 

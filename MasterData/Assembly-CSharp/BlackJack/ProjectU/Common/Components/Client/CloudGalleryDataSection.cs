@@ -6,14 +6,14 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class CloudGalleryDataSection : CloudGalleryDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		CloudGalleryDataSectionNtf cloudGalleryDataSectionNtf = _1 as CloudGalleryDataSectionNtf;
-		_0024Kcb((ushort)cloudGalleryDataSectionNtf.Version, (ushort)cloudGalleryDataSectionNtf.Version);
+		CloudGalleryDataSectionNtf cloudGalleryDataSectionNtf = p1 as CloudGalleryDataSectionNtf;
+		_0024PCb((ushort)cloudGalleryDataSectionNtf.Version, (ushort)cloudGalleryDataSectionNtf.Version);
 		foreach (ProCloudGalleryEntryInfo entry in cloudGalleryDataSectionNtf.Entries)
 		{
-			CloudGalleryEntryInfo value = PBTransformer._0024nYb(entry);
+			CloudGalleryEntryInfo value = PBTransformer._0024Uzb(entry);
 			m_entryInfoDict.set_Item(entry.EntryId, value);
 		}
 	}

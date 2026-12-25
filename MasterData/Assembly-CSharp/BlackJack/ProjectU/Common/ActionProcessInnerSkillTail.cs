@@ -8,8 +8,8 @@ public class ActionProcessInnerSkillTail : ActionProcess
 
 	public int? m_srcBufId;
 
-	public ActionProcessInnerSkillTail(int _1)
-		: base(_1)
+	public ActionProcessInnerSkillTail(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_InnerSkillTail;
 	}

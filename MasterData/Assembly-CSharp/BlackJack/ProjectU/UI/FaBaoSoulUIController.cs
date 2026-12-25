@@ -44,26 +44,26 @@ public class FaBaoSoulUIController : UIControllerBase
 	[AutoBind("./LineGroupDummy/LineGroup1", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_lineGroup1;
 
-	public void ShowView(FaBaoActor _1)
+	public void ShowView(FaBaoActor p1)
 	{
-		m_faBaoActor = _1;
+		m_faBaoActor = p1;
 		InitGroup();
 		m_skillIconCtrl.ShowIcon(m_faBaoActor);
 		ShowList();
 	}
 
-	public FaBaoSlotBaseUIController GetSlotCtrBySlotId(int _1)
+	public FaBaoSlotBaseUIController GetSlotCtrBySlotId(int p1)
 	{
 		foreach (FaBaoSlotBigUIController item in m_bigPool.GetList())
 		{
-			if (item.m_slotId == _1)
+			if (item.m_slotId == p1)
 			{
 				return item;
 			}
 		}
 		foreach (FaBaoSlotLittleUIController item2 in m_littlePool.GetList())
 		{
-			if (item2.m_slotId == _1)
+			if (item2.m_slotId == p1)
 			{
 				return item2;
 			}
@@ -74,8 +74,8 @@ public class FaBaoSoulUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemBig.SetActiveSafely(_1: false);
-		m_itemLittle.SetActiveSafely(_1: false);
+		m_itemBig.SetActiveSafely(p2: false);
+		m_itemLittle.SetActiveSafely(p2: false);
 		m_bigPool.Setup(m_itemBig.gameObject, m_group1);
 		m_littlePool.Setup(m_itemLittle.gameObject, m_group1);
 		m_skillIconCtrl = FaBaoSkillIconUIController.CreateIcon(m_prefab.transform);
@@ -84,7 +84,7 @@ public class FaBaoSoulUIController : UIControllerBase
 
 	private void InitGroup()
 	{
-		GameObject gameObject = UIUtility.FindChildGameObject(m_groupDummy, m_faBaoActor._0024Dpd().GroupDummy);
+		GameObject gameObject = UIUtility.FindChildGameObject(m_groupDummy, m_faBaoActor._0024Fqd().GroupDummy);
 		GameObject gameObject2 = m_group1;
 		if (gameObject != null)
 		{
@@ -93,7 +93,7 @@ public class FaBaoSoulUIController : UIControllerBase
 		m_bigPool.Setup(m_itemBig.gameObject, gameObject2);
 		m_littlePool.Setup(m_itemLittle.gameObject, gameObject2);
 		UIUtility.SetGameObjectChildrenActive(m_groupDummy, 0);
-		gameObject2.SetActiveSafely(_1: true);
+		gameObject2.SetActiveSafely(p2: true);
 		m_dummyArr.Clear();
 		int childCount = gameObject2.transform.childCount;
 		for (int i = 0; i < childCount; i++)
@@ -103,25 +103,25 @@ public class FaBaoSoulUIController : UIControllerBase
 		Transform parent = m_dummyArr.get_Item(0).transform;
 		m_skillIconCtrl.transform.SetParent(parent);
 		m_skillIconCtrl.transform.localPosition = Vector3.zero;
-		GameObject gameObject3 = UIUtility.FindChildGameObject(m_lineGroupDummy, m_faBaoActor._0024Dpd().LineDummy);
-		GameObject gameObject4 = m_lineGroup1;
+		GameObject gameObject3 = UIUtility.FindChildGameObject(m_lineGroupDummy, m_faBaoActor._0024Fqd().LineDummy);
+		GameObject p = m_lineGroup1;
 		if (gameObject != null)
 		{
-			gameObject4 = gameObject3;
+			p = gameObject3;
 		}
 		UIUtility.SetGameObjectChildrenActive(m_lineGroupDummy, 0);
-		gameObject4.SetActiveSafely(_1: true);
+		p.SetActiveSafely(p2: true);
 	}
 
 	private void ShowList()
 	{
 		m_bigPool.Deactive();
 		m_littlePool.Deactive();
-		ConfigDataFaBaoInfo configDataFaBaoInfo = m_faBaoActor._0024Dpd();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = m_faBaoActor._0024Fqd();
 		int num = m_dummyArr.Count - 1;
 		for (int i = 0; i < num; i++)
 		{
-			GameObject gameObject = m_dummyArr.get_Item(i + 1);
+			GameObject p = m_dummyArr.get_Item(i + 1);
 			int valueSafely = configDataFaBaoInfo.SoulSlots.GetValueSafely(i, 0);
 			if (valueSafely == 0)
 			{
@@ -129,9 +129,9 @@ public class FaBaoSoulUIController : UIControllerBase
 				continue;
 			}
 			ConfigDataFaBaoSoulSlotInfo configDataFaBaoSoulSlotInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoSoulSlotInfo(valueSafely);
-			bool  = false;
-			FaBaoSlotBaseUIController faBaoSlotBaseUIController = ((configDataFaBaoSoulSlotInfo.SlotType != FaBaoSoulType.FaBaoSoulType_Linbao) ? ((FaBaoSlotBaseUIController)m_littlePool.Allocate(out , gameObject)) : ((FaBaoSlotBaseUIController)m_bigPool.Allocate(out , gameObject)));
-			if ()
+			bool p2 = false;
+			FaBaoSlotBaseUIController faBaoSlotBaseUIController = ((configDataFaBaoSoulSlotInfo.SlotType != FaBaoSoulType.FaBaoSoulType_Linbao) ? ((FaBaoSlotBaseUIController)m_littlePool.Allocate(out p2, p)) : ((FaBaoSlotBaseUIController)m_bigPool.Allocate(out p2, p)));
+			if (p2)
 			{
 				faBaoSlotBaseUIController.EventOnClick += CtrlOnEventOnClick;
 			}
@@ -139,19 +139,19 @@ public class FaBaoSoulUIController : UIControllerBase
 		}
 	}
 
-	private void CtrlOnEventOnClick(FaBaoSlotBaseUIController _1)
+	private void CtrlOnEventOnClick(FaBaoSlotBaseUIController p1)
 	{
-		FaBaoSlotTipUITask.StartUITask(_1.m_slotId, m_faBaoActor, _1.gameObject, null);
+		FaBaoSlotTipUITask.StartUITask(p1.m_slotId, m_faBaoActor, p1.gameObject, null);
 	}
 
-	private void OnFaBaoIcnClick(ConfigDataFaBaoInfo _1)
+	private void OnFaBaoIcnClick(ConfigDataFaBaoInfo p1)
 	{
-		FaBaoActor faBaoActor = GameStaticVar.gamePlayer._0024WsD(_1.ID) as FaBaoActor;
-		int num = faBaoActor?._0024sNC() ?? 1;
-		ConfigDataFaBaoLevelInfo levelInfo = _1.GetLevelInfo(num);
+		FaBaoActor faBaoActor = GameStaticVar.gamePlayer._0024YtD(p1.ID) as FaBaoActor;
+		int p2 = faBaoActor?._0024QOC() ?? 1;
+		ConfigDataFaBaoLevelInfo levelInfo = p1.GetLevelInfo(p2);
 		if (levelInfo == null)
 		{
-			Debug.LogError("In fabaoConf,get level error ,fabao id is " + _1.ID + "  level is" + num);
+			Debug.LogError("In fabaoConf,get level error ,fabao id is " + p1.ID + "  level is" + p2);
 			return;
 		}
 		_ = levelInfo.SkillGroup;

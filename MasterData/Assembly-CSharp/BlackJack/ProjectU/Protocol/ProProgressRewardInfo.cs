@@ -54,12 +54,12 @@ public sealed class ProProgressRewardInfo : IMessage<ProProgressRewardInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ProProgressRewardInfo(ProProgressRewardInfo _1)
+	public ProProgressRewardInfo(ProProgressRewardInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		ReceivedProgressList_ = _1.ReceivedProgressList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		ReceivedProgressList_ = p1.ReceivedProgressList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProProgressRewardInfo : IMessage<ProProgressRewardInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProProgressRewardInfo);
+		return Equals(p1 as ProProgressRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProProgressRewardInfo _1)
+	public bool Equals(ProProgressRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (!ReceivedProgressList_.Equals(_1.ReceivedProgressList_))
+		if (!ReceivedProgressList_.Equals(p1.ReceivedProgressList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProProgressRewardInfo : IMessage<ProProgressRewardInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
-		ReceivedProgressList_.WriteTo(_1, _repeated_ReceivedProgressList_codec);
+		ReceivedProgressList_.WriteTo(p1, _repeated_ReceivedProgressList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,36 +150,36 @@ public sealed class ProProgressRewardInfo : IMessage<ProProgressRewardInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProProgressRewardInfo _1)
+	public void MergeFrom(ProProgressRewardInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			ReceivedProgressList_.Add(_1.ReceivedProgressList_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ReceivedProgressList_.Add(p1.ReceivedProgressList_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				ReceivedProgressList_.AddEntriesFrom(_1, _repeated_ReceivedProgressList_codec);
+				ReceivedProgressList_.AddEntriesFrom(p1, _repeated_ReceivedProgressList_codec);
 				break;
 			}
 		}

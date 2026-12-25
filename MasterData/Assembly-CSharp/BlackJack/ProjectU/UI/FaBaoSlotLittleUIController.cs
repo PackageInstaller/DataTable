@@ -23,10 +23,10 @@ public class FaBaoSlotLittleUIController : FaBaoSlotBaseUIController
 		else
 		{
 			bool flag = false;
-			flag = GameStaticVar.gamePlayer._0024hSD(m_faBaoActor, m_slotConf.GetPointLevelInfo(m_slotInfo.PointLevel + 1).PreCondInfoList, out var _);
+			flag = GameStaticVar.gamePlayer._0024jTD(m_faBaoActor, m_slotConf.GetPointLevelInfo(m_slotInfo.PointLevel + 1).PreCondInfoList, out var _);
 			m_text.text = "0/" + m_slotConf.PointExtInfos.Count;
-			m_panelState.SetToUIStateExtra(flag ? "Gray" : "Lock", true);
-			m_imageIcon.SetActiveSafely(_1: true);
+			m_panelState.SetToUIStateExtra(flag ? "Gray" : "Lock", p2: true);
+			m_imageIcon.SetActiveSafely(p2: true);
 		}
 		if (!string.IsNullOrEmpty(m_slotConf.SlotIcon))
 		{

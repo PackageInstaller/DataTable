@@ -10,8 +10,8 @@ public class ActionProcessSemiTransparent : ActionProcess
 
 	public float m_transparentValue;
 
-	public ActionProcessSemiTransparent(int _1)
-		: base(_1)
+	public ActionProcessSemiTransparent(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_SemiTransparent;
 	}

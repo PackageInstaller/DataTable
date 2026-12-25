@@ -13,7 +13,7 @@ public class SoulPlanInfo
 
 	public bool m_isTop;
 
-	public SoulPlanInfo _0024Imb()
+	public SoulPlanInfo _0024OMb()
 	{
 		SoulPlanInfo soulPlanInfo = new SoulPlanInfo();
 		soulPlanInfo.m_instanceId = m_instanceId;

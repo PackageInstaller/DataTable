@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CTriditionalStyleType2UITask(string _1) : UITask(typeof(CTriditionalStyleType2UITask).Name)
+public class CTriditionalStyleType2UITask(string p1) : UITask(typeof(CTriditionalStyleType2UITask).Name)
 {
 	private static string ParamKey_EntryId = "EntryId";
 
@@ -39,12 +39,12 @@ public class CTriditionalStyleType2UITask(string _1) : UITask(typeof(CTriditiona
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CTriditionalStyleType2UITask StartUITask(UIIntent _1, int _1, Action _1 = null)
+	public static CTriditionalStyleType2UITask StartUITask(UIIntent p1, int p2, Action p3 = null)
 	{
 		EquipSeparatorWrapper.SendEnterEquipSeparator(OperationalActivityType.OperationalActivityType_CTriditionalStyle);
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CTriditionalStyleType2UITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
-		CTriditionalStyleType2UITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as CTriditionalStyleType2UITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CTriditionalStyleType2UITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_EntryId, p2);
+		CTriditionalStyleType2UITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) as CTriditionalStyleType2UITask;
 		if (obj == null)
 		{
 			Debug.LogError("start CTriditionalStyleType2UITask failed.");
@@ -52,25 +52,25 @@ public class CTriditionalStyleType2UITask(string _1) : UITask(typeof(CTriditiona
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -126,7 +126,7 @@ public class CTriditionalStyleType2UITask(string _1) : UITask(typeof(CTriditiona
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.UpdatePanel(m_entryId);
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
@@ -136,15 +136,15 @@ public class CTriditionalStyleType2UITask(string _1) : UITask(typeof(CTriditiona
 		CTriditionalStyleUtil.UpdateRedPoint();
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask(Pause);
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		int activityId = GetActivityId();
 		ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(activityId);
@@ -158,7 +158,7 @@ public class CTriditionalStyleType2UITask(string _1) : UITask(typeof(CTriditiona
 		}
 	}
 
-	private void OnAchievementButtonClick(UIControllerBase _1)
+	private void OnAchievementButtonClick(UIControllerBase p1)
 	{
 		ConfigDataCTriditionalStyleEntryInfo configDataCTriditionalStyleEntryInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleEntryInfo(m_entryId);
 		CommonActivityAchievementUITask.StartUITask(m_currIntent, configDataCTriditionalStyleEntryInfo.MissionIds, null, () =>
@@ -167,7 +167,7 @@ public class CTriditionalStyleType2UITask(string _1) : UITask(typeof(CTriditiona
 		});
 	}
 
-	private void OnRankButtonClick(UIControllerBase _1)
+	private void OnRankButtonClick(UIControllerBase p1)
 	{
 		CTriditionalStyleRankUITask.StartUITask(m_currIntent, m_entryId, 1, null, (bool flag) =>
 		{
@@ -178,13 +178,13 @@ public class CTriditionalStyleType2UITask(string _1) : UITask(typeof(CTriditiona
 		});
 	}
 
-	private void OnBattleButtonClick(UIControllerBase _1)
+	private void OnBattleButtonClick(UIControllerBase p1)
 	{
 		CTriditionalStyleType2SelectTreasureUITask.StartUITask(m_currIntent, m_entryId);
 		Pause();
 	}
 
-	private void OnPeizhuangClick(UIControllerBase _1)
+	private void OnPeizhuangClick(UIControllerBase p1)
 	{
 		EquipSeparatorMainUITask.StartUITask(OperationalActivityType.OperationalActivityType_CTriditionalStyle, m_currIntent, (bool flag) =>
 		{
@@ -195,14 +195,14 @@ public class CTriditionalStyleType2UITask(string _1) : UITask(typeof(CTriditiona
 		});
 	}
 
-	private void OnHeroDetailButtonClick(UIControllerBase _1)
+	private void OnHeroDetailButtonClick(UIControllerBase p1)
 	{
 		CTriditionalStyleType2CharListUITask.StartUITask(m_entryId);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 		}

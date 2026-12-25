@@ -8,11 +8,11 @@ public class YunShanUnequipGuardReqNetTask : YunShanNetTaskBase<YunShanUnequipGu
 
 	public ushort pos { get; private set; }
 
-	public YunShanUnequipGuardReqNetTask(int _1, int _1, ushort _1)
+	public YunShanUnequipGuardReqNetTask(int p1, int p2, ushort p3)
 	{
-		entryId = _1;
-		charId = _1;
-		pos = _1;
+		entryId = p1;
+		charId = p2;
+		pos = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class YunShanUnequipGuardReqNetTask : YunShanNetTaskBase<YunShanUnequipGu
 		m_playerContext.EventOnYunShanUnequipGuardAck -= OnReqYunShanUnequipGuardAck;
 	}
 
-	private void OnReqYunShanUnequipGuardAck(int _1, int _1, int _1, ushort _1)
+	private void OnReqYunShanUnequipGuardAck(int p1, int p2, int p3, ushort p4)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

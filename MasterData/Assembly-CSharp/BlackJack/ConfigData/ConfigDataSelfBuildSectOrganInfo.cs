@@ -219,7 +219,7 @@ public sealed class ConfigDataSelfBuildSectOrganInfo : IMessage<ConfigDataSelfBu
 		}
 	}
 
-	public string InvokeRangeText => ConfigDataUtils._0024MGb(InvokeRangeTextStrKey);
+	public string InvokeRangeText => ConfigDataUtils._0024Shb(InvokeRangeTextStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSelfBuildSectOrganInfo()
@@ -227,22 +227,22 @@ public sealed class ConfigDataSelfBuildSectOrganInfo : IMessage<ConfigDataSelfBu
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSelfBuildSectOrganInfo(ConfigDataSelfBuildSectOrganInfo _1)
+	public ConfigDataSelfBuildSectOrganInfo(ConfigDataSelfBuildSectOrganInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Type_ = _1.Type_;
-		DefaultUnlock_ = _1.DefaultUnlock_;
-		UnlockConditions_ = _1.UnlockConditions_.Clone();
-		Cost_ = _1.Cost_;
-		IsGiantism_ = _1.IsGiantism_;
-		DefaultMaxLevel_ = _1.DefaultMaxLevel_;
-		DefaultDefenceCount_ = _1.DefaultDefenceCount_;
-		Range_ = _1.Range_;
-		Icon_ = _1.Icon_;
-		IsDynamicInvokeRange_ = _1.IsDynamicInvokeRange_;
-		InvokeRangeTextStrKey_ = _1.InvokeRangeTextStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Type_ = p1.Type_;
+		DefaultUnlock_ = p1.DefaultUnlock_;
+		UnlockConditions_ = p1.UnlockConditions_.Clone();
+		Cost_ = p1.Cost_;
+		IsGiantism_ = p1.IsGiantism_;
+		DefaultMaxLevel_ = p1.DefaultMaxLevel_;
+		DefaultDefenceCount_ = p1.DefaultDefenceCount_;
+		Range_ = p1.Range_;
+		Icon_ = p1.Icon_;
+		IsDynamicInvokeRange_ = p1.IsDynamicInvokeRange_;
+		InvokeRangeTextStrKey_ = p1.InvokeRangeTextStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -252,71 +252,71 @@ public sealed class ConfigDataSelfBuildSectOrganInfo : IMessage<ConfigDataSelfBu
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSelfBuildSectOrganInfo);
+		return Equals(p1 as ConfigDataSelfBuildSectOrganInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSelfBuildSectOrganInfo _1)
+	public bool Equals(ConfigDataSelfBuildSectOrganInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (DefaultUnlock != _1.DefaultUnlock)
+		if (DefaultUnlock != p1.DefaultUnlock)
 		{
 			return false;
 		}
-		if (!UnlockConditions_.Equals(_1.UnlockConditions_))
+		if (!UnlockConditions_.Equals(p1.UnlockConditions_))
 		{
 			return false;
 		}
-		if (Cost != _1.Cost)
+		if (Cost != p1.Cost)
 		{
 			return false;
 		}
-		if (IsGiantism != _1.IsGiantism)
+		if (IsGiantism != p1.IsGiantism)
 		{
 			return false;
 		}
-		if (DefaultMaxLevel != _1.DefaultMaxLevel)
+		if (DefaultMaxLevel != p1.DefaultMaxLevel)
 		{
 			return false;
 		}
-		if (DefaultDefenceCount != _1.DefaultDefenceCount)
+		if (DefaultDefenceCount != p1.DefaultDefenceCount)
 		{
 			return false;
 		}
-		if (Range != _1.Range)
+		if (Range != p1.Range)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (IsDynamicInvokeRange != _1.IsDynamicInvokeRange)
+		if (IsDynamicInvokeRange != p1.IsDynamicInvokeRange)
 		{
 			return false;
 		}
-		if (InvokeRangeTextStrKey != _1.InvokeRangeTextStrKey)
+		if (InvokeRangeTextStrKey != p1.InvokeRangeTextStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -382,67 +382,67 @@ public sealed class ConfigDataSelfBuildSectOrganInfo : IMessage<ConfigDataSelfBu
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Type != SBSectOrganType.SBSectOrganType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Type);
 		}
 		if (DefaultUnlock)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(DefaultUnlock);
+			p1.WriteRawTag(32);
+			p1.WriteBool(DefaultUnlock);
 		}
-		UnlockConditions_.WriteTo(_1, _repeated_UnlockConditions_codec);
+		UnlockConditions_.WriteTo(p1, _repeated_UnlockConditions_codec);
 		if (Cost != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Cost);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Cost);
 		}
 		if (IsGiantism)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsGiantism);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsGiantism);
 		}
 		if (DefaultMaxLevel != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(DefaultMaxLevel);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(DefaultMaxLevel);
 		}
 		if (DefaultDefenceCount != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(DefaultDefenceCount);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(DefaultDefenceCount);
 		}
 		if (Range != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Range);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Range);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(90);
+			p1.WriteString(Icon);
 		}
 		if (IsDynamicInvokeRange)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteBool(IsDynamicInvokeRange);
+			p1.WriteRawTag(96);
+			p1.WriteBool(IsDynamicInvokeRange);
 		}
 		if (InvokeRangeTextStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(InvokeRangeTextStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(InvokeRangeTextStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -503,28 +503,28 @@ public sealed class ConfigDataSelfBuildSectOrganInfo : IMessage<ConfigDataSelfBu
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSelfBuildSectOrganInfo _1)
+	public void MergeFrom(ConfigDataSelfBuildSectOrganInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Type != SBSectOrganType.SBSectOrganType_None)
+		if (p1.Type != SBSectOrganType.SBSectOrganType_None)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
-		if (_1.DefaultUnlock)
+		if (p1.DefaultUnlock)
 		{
-			DefaultUnlock = _1.DefaultUnlock;
+			DefaultUnlock = p1.DefaultUnlock;
 		}
 		if (UnlockConditions_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockConditions_ = CommonFields.TempConditionInfos;
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 			if (UnlockConditions_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -536,68 +536,68 @@ public sealed class ConfigDataSelfBuildSectOrganInfo : IMessage<ConfigDataSelfBu
 		}
 		else
 		{
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 		}
-		if (_1.Cost != 0)
+		if (p1.Cost != 0)
 		{
-			Cost = _1.Cost;
+			Cost = p1.Cost;
 		}
-		if (_1.IsGiantism)
+		if (p1.IsGiantism)
 		{
-			IsGiantism = _1.IsGiantism;
+			IsGiantism = p1.IsGiantism;
 		}
-		if (_1.DefaultMaxLevel != 0)
+		if (p1.DefaultMaxLevel != 0)
 		{
-			DefaultMaxLevel = _1.DefaultMaxLevel;
+			DefaultMaxLevel = p1.DefaultMaxLevel;
 		}
-		if (_1.DefaultDefenceCount != 0)
+		if (p1.DefaultDefenceCount != 0)
 		{
-			DefaultDefenceCount = _1.DefaultDefenceCount;
+			DefaultDefenceCount = p1.DefaultDefenceCount;
 		}
-		if (_1.Range != 0)
+		if (p1.Range != 0)
 		{
-			Range = _1.Range;
+			Range = p1.Range;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.IsDynamicInvokeRange)
+		if (p1.IsDynamicInvokeRange)
 		{
-			IsDynamicInvokeRange = _1.IsDynamicInvokeRange;
+			IsDynamicInvokeRange = p1.IsDynamicInvokeRange;
 		}
-		if (_1.InvokeRangeTextStrKey.Length != 0)
+		if (p1.InvokeRangeTextStrKey.Length != 0)
 		{
-			InvokeRangeTextStrKey = _1.InvokeRangeTextStrKey;
+			InvokeRangeTextStrKey = p1.InvokeRangeTextStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Type_ = (SBSectOrganType)_1.ReadEnum();
+				Type_ = (SBSectOrganType)p1.ReadEnum();
 				break;
 			case 32u:
-				DefaultUnlock = _1.ReadBool();
+				DefaultUnlock = p1.ReadBool();
 				break;
 			case 42u:
 				if (UnlockConditions_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockConditions_ = CommonFields.TempConditionInfos;
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 					if (UnlockConditions_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -609,32 +609,32 @@ public sealed class ConfigDataSelfBuildSectOrganInfo : IMessage<ConfigDataSelfBu
 				}
 				else
 				{
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 				}
 				break;
 			case 48u:
-				Cost = _1.ReadInt32();
+				Cost = p1.ReadInt32();
 				break;
 			case 56u:
-				IsGiantism = _1.ReadBool();
+				IsGiantism = p1.ReadBool();
 				break;
 			case 64u:
-				DefaultMaxLevel = _1.ReadInt32();
+				DefaultMaxLevel = p1.ReadInt32();
 				break;
 			case 72u:
-				DefaultDefenceCount = _1.ReadInt32();
+				DefaultDefenceCount = p1.ReadInt32();
 				break;
 			case 80u:
-				Range = _1.ReadInt32();
+				Range = p1.ReadInt32();
 				break;
 			case 90u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 96u:
-				IsDynamicInvokeRange = _1.ReadBool();
+				IsDynamicInvokeRange = p1.ReadBool();
 				break;
 			case 106u:
-				InvokeRangeTextStrKey = string.Intern(_1.ReadString());
+				InvokeRangeTextStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

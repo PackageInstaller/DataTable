@@ -14,18 +14,18 @@ public class LightProbeBaker : MonoBehaviour
 
 	public int miCount;
 
-	public void _0024Sob()
+	public void _0024YOb()
 	{
 		if (LightmapSettings.lightProbes != mLightProbes)
 		{
 			LightmapSettings.lightProbes = mLightProbes;
 		}
-		_0024tob(LightmapSettings.lightProbes != null);
+		_0024zOb(LightmapSettings.lightProbes != null);
 	}
 
-	public static void _0024tob(bool _1)
+	public static void _0024zOb(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			Shader.EnableKeyword("_SHADERSH_ON");
 		}
@@ -33,14 +33,14 @@ public class LightProbeBaker : MonoBehaviour
 		{
 			Shader.DisableKeyword("_SHADERSH_ON");
 		}
-		Debug.Log("[LightProbe] Toogle Shader SH: " + _1);
+		Debug.Log("[LightProbe] Toogle Shader SH: " + p1);
 	}
 
 	private void OnEnable()
 	{
 		if (mbAutoActive && mLightProbes != null)
 		{
-			_0024Sob();
+			_0024YOb();
 		}
 	}
 
@@ -48,13 +48,13 @@ public class LightProbeBaker : MonoBehaviour
 	{
 		if (mbAutoActive && mLightProbes != null)
 		{
-			_0024Tob();
+			_0024ZOb();
 		}
 	}
 
-	public static void _0024Tob()
+	public static void _0024ZOb()
 	{
 		LightmapSettings.lightProbes = null;
-		_0024tob(_1: false);
+		_0024zOb(p1: false);
 	}
 }

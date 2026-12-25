@@ -47,26 +47,26 @@ public class ArenaKnockoutsPlayerItemUIController : UIControllerBase
 		m_templateText = m_emptyNewText.text;
 	}
 
-	public void SetPlayerInfo(bool _1)
+	public void SetPlayerInfo(bool p1)
 	{
-		if (_1 || m_knockoutsPlayerInfo.IsEmpty)
+		if (p1 || m_knockoutsPlayerInfo.IsEmpty)
 		{
 			m_knockoutsPlayerInfo = ArenaKnockoutsPlayerInfo.Create(m_knockoutsGroupType, m_matchIndexInGroup, m_playerIndexInMatch);
 			m_templateText = m_emptyNewText.text;
 		}
 	}
 
-	public void RefreshUI(bool _1)
+	public void RefreshUI(bool p1)
 	{
-		SetPlayerInfo(_1);
+		SetPlayerInfo(p1);
 		Debug.Log("StartRefreshPlayerItemUI");
 		if (m_knockoutsPlayerInfo.IsEmpty)
 		{
 			if (m_knockoutsGroupType == ArenaKnockoutsGroupType.Finals)
 			{
 				m_playerItemUIStateController.SetToUIStateExtra("EmptyNew");
-				ArenaKnockoutsGroupType arenaKnockoutsGroupType = (ArenaKnockoutsGroupType)(m_matchIndexInGroup * 2 + m_playerIndexInMatch + 1);
-				m_emptyNewText.text = string.Format(m_templateText, ArenaKnockoutsHelper.GetGroupTxt(arenaKnockoutsGroupType));
+				ArenaKnockoutsGroupType p2 = (ArenaKnockoutsGroupType)(m_matchIndexInGroup * 2 + m_playerIndexInMatch + 1);
+				m_emptyNewText.text = string.Format(m_templateText, ArenaKnockoutsHelper.GetGroupTxt(p2));
 			}
 			else
 			{
@@ -78,20 +78,20 @@ public class ArenaKnockoutsPlayerItemUIController : UIControllerBase
 			m_heroImage.sprite = m_knockoutsPlayerInfo.PlayerImg;
 			m_playerNameText.text = m_knockoutsPlayerInfo.m_playerName;
 			m_serverText.text = m_knockoutsPlayerInfo.m_serverName;
-			string text = m_knockoutsPlayerInfo.LatestPlayerUIState(m_knockoutsGroupType, out var _2);
-			m_playerItemUIStateController.SetToUIStateExtra(text);
-			SetTicketText(_2);
+			string p3 = m_knockoutsPlayerInfo.LatestPlayerUIState(m_knockoutsGroupType, out var p4);
+			m_playerItemUIStateController.SetToUIStateExtra(p3);
+			SetTicketText(p4);
 		}
 	}
 
-	private void SetTicketText(bool _1)
+	private void SetTicketText(bool p1)
 	{
-		if (!ArenaKnockoutsHelper.IsTicketFuncActive() || !_1)
+		if (!ArenaKnockoutsHelper.IsTicketFuncActive() || !p1)
 		{
-			m_ticketNumberText.SetActiveSafely(_1: false);
+			m_ticketNumberText.SetActiveSafely(p2: false);
 			return;
 		}
-		m_ticketNumberText.SetActiveSafely(_1: true);
+		m_ticketNumberText.SetActiveSafely(p2: true);
 		m_ticketNumberText.text = m_knockoutsPlayerInfo.TicketNum.ToString();
 	}
 }

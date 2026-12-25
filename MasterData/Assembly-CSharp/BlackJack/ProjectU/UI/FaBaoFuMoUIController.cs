@@ -90,7 +90,7 @@ public class FaBaoFuMoUIController : UIControllerBase
 			{
 				return 0;
 			}
-			return m_fabaoActor._0024sNC();
+			return m_fabaoActor._0024QOC();
 		}
 	}
 
@@ -99,8 +99,8 @@ public class FaBaoFuMoUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		SetButtonClickListener("m_leftBtn", OnLeftBtnClick);
 		SetButtonClickListener("m_rightBtn", OnRightBtnClick);
-		m_propertyItemPrefab.SetActiveSafely(_1: false);
-		m_careerIconPrefab.SetActiveSafely(_1: false);
+		m_propertyItemPrefab.SetActiveSafely(p2: false);
+		m_careerIconPrefab.SetActiveSafely(p2: false);
 		InitSlotCtrls();
 	}
 
@@ -120,9 +120,9 @@ public class FaBaoFuMoUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshView(FaBaoActor _1)
+	public void RefreshView(FaBaoActor p1)
 	{
-		m_fabaoActor = _1;
+		m_fabaoActor = p1;
 		UpdateData();
 		m_currShowFaBaoBuf = GetPropertyArrayIndex(currFaBaoLevel);
 		RefreshSlots();
@@ -152,52 +152,52 @@ public class FaBaoFuMoUIController : UIControllerBase
 		m_numTxt.text = $"{m_currShowFaBaoBuf + 1}/{m_fabaoBufDatas.Count}";
 		if (fabaoBufUIData != null && num < fabaoBufUIData.needFabaoLevel)
 		{
-			m_activeStateCtrl.SetActiveSafely(_1: true);
-			m_activeStateCtrl.SetToUIStateExtra("Lock", true, false);
-			m_unlockTipTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoFuMoBuffNeedLevel), UIUtility.GetComplexChineseNumber(fabaoBufUIData.needFabaoLevel));
+			m_activeStateCtrl.SetActiveSafely(p2: true);
+			m_activeStateCtrl.SetToUIStateExtra("Lock", p2: true, p3: false);
+			m_unlockTipTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_FaBaoFuMoBuffNeedLevel), UIUtility.GetComplexChineseNumber(fabaoBufUIData.needFabaoLevel));
 		}
 		else if (fabaoBufUIData != null && GetPropertyArrayIndex(num) == m_currShowFaBaoBuf)
 		{
-			m_activeStateCtrl.SetActiveSafely(_1: true);
-			m_activeStateCtrl.SetToUIStateExtra("Activate", true, false);
+			m_activeStateCtrl.SetActiveSafely(p2: true);
+			m_activeStateCtrl.SetToUIStateExtra("Activate", p2: true, p3: false);
 		}
 		else
 		{
-			m_activeStateCtrl.SetActiveSafely(_1: false);
+			m_activeStateCtrl.SetActiveSafely(p2: false);
 		}
 		SetBufUI(fabaoBufUIData);
 	}
 
-	private void SetBufUI(FabaoBufUIData _1)
+	private void SetBufUI(FabaoBufUIData p1)
 	{
-		if (_1 == null || string.IsNullOrEmpty(_1.buffDescs))
+		if (p1 == null || string.IsNullOrEmpty(p1.buffDescs))
 		{
 			for (int i = 0; i < m_propertyItemCtrls.Count; i++)
 			{
-				m_propertyItemCtrls.get_Item(i).SetActiveSafely(_1: false);
+				m_propertyItemCtrls.get_Item(i).SetActiveSafely(p2: false);
 			}
 			return;
 		}
-		string[] array = _1.buffDescs.Split(new char[1] { '#' }, StringSplitOptions.RemoveEmptyEntries);
+		string[] array = p1.buffDescs.Split(new char[1] { '#' }, StringSplitOptions.RemoveEmptyEntries);
 		int j;
 		for (j = 0; j < array.Length; j++)
 		{
 			FaBaoFuMoPropertyItemUIController orCreatePropertyCtrl = GetOrCreatePropertyCtrl(j);
-			orCreatePropertyCtrl.SetActiveSafely(_1: true);
+			orCreatePropertyCtrl.SetActiveSafely(p2: true);
 			orCreatePropertyCtrl.Refresh(array[j]);
 		}
 		for (; j < m_propertyItemCtrls.Count; j++)
 		{
-			m_propertyItemCtrls.get_Item(j).SetActiveSafely(_1: false);
+			m_propertyItemCtrls.get_Item(j).SetActiveSafely(p2: false);
 		}
 	}
 
 	private void RefreshCareerGroup()
 	{
 		List<CareerType> list = null;
-		if (m_fabaoActor != null && m_fabaoActor._0024Dpd() != null)
+		if (m_fabaoActor != null && m_fabaoActor._0024Fqd() != null)
 		{
-			list = m_fabaoActor._0024Dpd().CareerTypes;
+			list = m_fabaoActor._0024Fqd().CareerTypes;
 		}
 		int i = 0;
 		if (list != null)
@@ -206,41 +206,41 @@ public class FaBaoFuMoUIController : UIControllerBase
 			{
 				GameObject orCreateCareerIcon = GetOrCreateCareerIcon(i);
 				SetCareerIcon(orCreateCareerIcon, list.get_Item(i));
-				orCreateCareerIcon.SetActiveSafely(_1: true);
+				orCreateCareerIcon.SetActiveSafely(p2: true);
 			}
 		}
 		for (int j = i; j < m_careerIcons.Count; j++)
 		{
-			m_careerIcons.get_Item(j).SetActiveSafely(_1: false);
+			m_careerIcons.get_Item(j).SetActiveSafely(p2: false);
 		}
 	}
 
-	private void SetCareerIcon(GameObject _1, CareerType _1)
+	private void SetCareerIcon(GameObject p1, CareerType p2)
 	{
-		Image component = _1.transform.Find("IconImage").GetComponent<Image>();
+		Image component = p1.transform.Find("IconImage").GetComponent<Image>();
 		if (component != null)
 		{
-			FaBaoUtility.SetCareerIcon(component, _1);
+			FaBaoUtility.SetCareerIcon(component, p2);
 		}
 	}
 
-	private void OnEventSlotClick(FaBaoFuMoSlotItemUIController _1)
+	private void OnEventSlotClick(FaBaoFuMoSlotItemUIController p1)
 	{
-		if (_1.data != null && _1.data.state != FaBaoFuMoSlotState.Used)
+		if (p1.data != null && p1.data.state != FaBaoFuMoSlotState.Used)
 		{
-			if (_1.data.state == FaBaoFuMoSlotState.UnlockAndEmpty)
+			if (p1.data.state == FaBaoFuMoSlotState.UnlockAndEmpty)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoFuMoNeedGotoWeaponUI));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_FaBaoFuMoNeedGotoWeaponUI));
 			}
-			else if (_1.data.state == FaBaoFuMoSlotState.Locked)
+			else if (p1.data.state == FaBaoFuMoSlotState.Locked)
 			{
-				int num = ((_1.data.slotCfg != null) ? _1.data.slotCfg.FaBaoLevel : 0);
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoFuMoSlotNeedLevel), UIUtility.GetComplexChineseNumber(num)));
+				int p2 = ((p1.data.slotCfg != null) ? p1.data.slotCfg.FaBaoLevel : 0);
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_FaBaoFuMoSlotNeedLevel), UIUtility.GetComplexChineseNumber(p2)));
 			}
 		}
 	}
 
-	private void OnLeftBtnClick(UIControllerBase _1)
+	private void OnLeftBtnClick(UIControllerBase p1)
 	{
 		if (m_currShowFaBaoBuf > 0)
 		{
@@ -249,7 +249,7 @@ public class FaBaoFuMoUIController : UIControllerBase
 		}
 	}
 
-	private void OnRightBtnClick(UIControllerBase _1)
+	private void OnRightBtnClick(UIControllerBase p1)
 	{
 		if (m_currShowFaBaoBuf < m_fabaoBufDatas.Count - 1)
 		{
@@ -260,26 +260,26 @@ public class FaBaoFuMoUIController : UIControllerBase
 
 	private void InitSlotCtrls()
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_slotPrefab, m_slotDummy2.transform);
-		GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(m_slotPrefab, m_slotDummy3.transform);
+		GameObject p = GameObjectInstanteUtil.Instantiate(m_slotPrefab, m_slotDummy2.transform);
+		GameObject p2 = GameObjectInstanteUtil.Instantiate(m_slotPrefab, m_slotDummy3.transform);
 		m_slotCtrls.Clear();
 		m_slotCtrls.Add(CreateSlotCtrl(m_slotPrefab));
-		m_slotCtrls.Add(CreateSlotCtrl(gameObject));
-		m_slotCtrls.Add(CreateSlotCtrl(gameObject2));
+		m_slotCtrls.Add(CreateSlotCtrl(p));
+		m_slotCtrls.Add(CreateSlotCtrl(p2));
 	}
 
-	private FaBaoFuMoSlotItemUIController CreateSlotCtrl(GameObject _1)
+	private FaBaoFuMoSlotItemUIController CreateSlotCtrl(GameObject p1)
 	{
-		FaBaoFuMoSlotItemUIController faBaoFuMoSlotItemUIController = GameObjectUtility.AddControllerToGameObject<FaBaoFuMoSlotItemUIController>(_1);
+		FaBaoFuMoSlotItemUIController faBaoFuMoSlotItemUIController = GameObjectUtility.AddControllerToGameObject<FaBaoFuMoSlotItemUIController>(p1);
 		faBaoFuMoSlotItemUIController.EventOnClick = (Action<FaBaoFuMoSlotItemUIController>)Delegate.Combine(faBaoFuMoSlotItemUIController.EventOnClick, new Action<FaBaoFuMoSlotItemUIController>(OnEventSlotClick));
 		return faBaoFuMoSlotItemUIController;
 	}
 
-	private FaBaoFuMoPropertyItemUIController GetOrCreatePropertyCtrl(int _1)
+	private FaBaoFuMoPropertyItemUIController GetOrCreatePropertyCtrl(int p1)
 	{
-		if (_1 < m_propertyItemCtrls.Count)
+		if (p1 < m_propertyItemCtrls.Count)
 		{
-			return m_propertyItemCtrls.get_Item(_1);
+			return m_propertyItemCtrls.get_Item(p1);
 		}
 		FaBaoFuMoPropertyItemUIController faBaoFuMoPropertyItemUIController = GameObjectUtility.AddControllerToGameObject<FaBaoFuMoPropertyItemUIController>(GameObjectInstanteUtil.Instantiate(m_propertyItemPrefab, m_textGroup.transform));
 		faBaoFuMoPropertyItemUIController.Init();
@@ -287,11 +287,11 @@ public class FaBaoFuMoUIController : UIControllerBase
 		return faBaoFuMoPropertyItemUIController;
 	}
 
-	private GameObject GetOrCreateCareerIcon(int _1)
+	private GameObject GetOrCreateCareerIcon(int p1)
 	{
-		if (_1 < m_careerIcons.Count)
+		if (p1 < m_careerIcons.Count)
 		{
-			return m_careerIcons.get_Item(_1);
+			return m_careerIcons.get_Item(p1);
 		}
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_careerIconPrefab, m_careerIconRoot.transform);
 		m_careerIcons.Add(gameObject);
@@ -306,13 +306,13 @@ public class FaBaoFuMoUIController : UIControllerBase
 
 	private void UpdateSlotData()
 	{
-		if (m_fabaoActor == null || m_fabaoActor._0024Dpd() == null)
+		if (m_fabaoActor == null || m_fabaoActor._0024Fqd() == null)
 		{
 			m_slotDatas.Clear();
 		}
 		else
 		{
-			FaBaoUtility.GetFaBaoFuMoSlotDatas(m_fabaoActor._0024RNC(), m_slotDatas);
+			FaBaoUtility.GetFaBaoFuMoSlotDatas(m_fabaoActor._0024qOC(), m_slotDatas);
 		}
 	}
 
@@ -323,21 +323,21 @@ public class FaBaoFuMoUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = m_fabaoActor._0024RNC();
+		int num = m_fabaoActor._0024qOC();
 		foreach (KeyValuePair<int, ConfigDataFaBaoLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataFaBaoLevelInfo())
 		{
-			if (item.Value.FaBaoId != num || string.IsNullOrEmpty(ConfigDataUtils._0024MGb(item.Value.EnchantBufDescsStrKey)))
+			if (item.Value.FaBaoId != num || string.IsNullOrEmpty(ConfigDataUtils._0024Shb(item.Value.EnchantBufDescsStrKey)))
 			{
 				continue;
 			}
-			int num2 = m_fabaoBufDatas.FindIndex((FabaoBufUIData fabaoBufUIData2) => fabaoBufUIData2.enchantGroup == item.Value.EnchantGroup);
+			int num2 = m_fabaoBufDatas.FindIndex((FabaoBufUIData p1) => p1.enchantGroup == item.Value.EnchantGroup);
 			if (num2 >= 0)
 			{
 				if (item.Value.Level < m_fabaoBufDatas.get_Item(num2).needFabaoLevel)
 				{
 					m_fabaoBufDatas.get_Item(num2).needFabaoLevel = item.Value.Level;
 					m_fabaoBufDatas.get_Item(num2).buffIds = item.Value.EnchantBufIds;
-					m_fabaoBufDatas.get_Item(num2).buffDescs = ConfigDataUtils._0024MGb(item.Value.EnchantBufDescsStrKey);
+					m_fabaoBufDatas.get_Item(num2).buffDescs = ConfigDataUtils._0024Shb(item.Value.EnchantBufDescsStrKey);
 				}
 			}
 			else
@@ -347,30 +347,30 @@ public class FaBaoFuMoUIController : UIControllerBase
 				fabaoBufUIData.needFabaoLevel = item.Value.Level;
 				fabaoBufUIData.enchantGroup = item.Value.EnchantGroup;
 				fabaoBufUIData.buffIds = item.Value.EnchantBufIds;
-				fabaoBufUIData.buffDescs = ConfigDataUtils._0024MGb(item.Value.EnchantBufDescsStrKey);
+				fabaoBufUIData.buffDescs = ConfigDataUtils._0024Shb(item.Value.EnchantBufDescsStrKey);
 			}
 		}
 		m_fabaoBufDatas.Sort(BuffDataSorter);
 	}
 
-	private int BuffDataSorter(FabaoBufUIData _1, FabaoBufUIData _1)
+	private int BuffDataSorter(FabaoBufUIData p1, FabaoBufUIData p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return -1;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 1;
 		}
-		return _1.needFabaoLevel - _1.needFabaoLevel;
+		return p1.needFabaoLevel - p2.needFabaoLevel;
 	}
 
-	private int GetPropertyArrayIndex(int _1)
+	private int GetPropertyArrayIndex(int p1)
 	{
 		for (int num = m_fabaoBufDatas.Count - 1; num >= 0; num--)
 		{
-			if (_1 >= m_fabaoBufDatas.get_Item(num).needFabaoLevel)
+			if (p1 >= m_fabaoBufDatas.get_Item(num).needFabaoLevel)
 			{
 				return num;
 			}

@@ -35,32 +35,32 @@ public class CTriditionalStyleStoryCharacterItemUIController : UIControllerBase
 		GameObjectUtility.AddControllerToGameObject<SimpleHeroItemController>(m_heroIconObj);
 	}
 
-	public void Init(GameObjectPool<CTriditionalStyleStoryCharacterItemUIController> _1, Camera _1)
+	public void Init(GameObjectPool<CTriditionalStyleStoryCharacterItemUIController> p1, Camera p2)
 	{
-		m_ownPool = _1;
+		m_ownPool = p1;
 		GameObjectUtility.AddControllerToGameObject<SimpleHeroItemController>(m_heroIconObj);
 		m_heroItemPool.Setup(m_heroIconObj, gameObject);
-		m_heroIconObj.SetActiveSafely(_1: false);
-		m_sceneCamera = _1;
+		m_heroIconObj.SetActiveSafely(p2: false);
+		m_sceneCamera = p2;
 	}
 
-	public void ShowItem(int _1, List<int> _1, GameObject _1)
+	public void ShowItem(int p1, List<int> p2, GameObject p3)
 	{
-		m_mapPointId = _1;
-		m_hudRoot = _1;
+		m_mapPointId = p1;
+		m_hudRoot = p3;
 		m_heroItemPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			bool _2 = false;
-			SimpleHeroItemController simpleHeroItemController = m_heroItemPool.Allocate(out _2);
-			if (_2)
+			bool p4 = false;
+			SimpleHeroItemController simpleHeroItemController = m_heroItemPool.Allocate(out p4);
+			if (p4)
 			{
 				simpleHeroItemController.BindFields();
 			}
 			simpleHeroItemController.UpdateInfo(item);
 		}
-		m_stateCtrl.SetToUIStateExtra("Show", false, false);
-		m_bgStateCtrl.SetToUIStateExtra((_1.Count > 0) ? "Normal" : "Empty", false, false);
+		m_stateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
+		m_bgStateCtrl.SetToUIStateExtra((p2.Count > 0) ? "Normal" : "Empty", p2: false, p3: false);
 		CTriditionalStyleStoryUIUtil.AdjustUIPosByHud(m_sceneCamera, gameObject, m_hudRoot.transform.position);
 	}
 
@@ -69,7 +69,7 @@ public class CTriditionalStyleStoryCharacterItemUIController : UIControllerBase
 		if (gameObject.activeSelf && m_mapPointId != 0)
 		{
 			m_mapPointId = 0;
-			m_stateCtrl.SetToUIStateExtra("Close", _1: false, _1: false, delegate
+			m_stateCtrl.SetToUIStateExtra("Close", p2: false, p3: false, (bool p1) =>
 			{
 				m_hudRoot = null;
 				m_ownPool.DeactiveGoByComp(this);

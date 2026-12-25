@@ -14,7 +14,7 @@ public class CTriditionalStyleStatisticsInfo
 
 	public int TotalScore;
 
-	public CTriditionalStyleStatisticsInfo _0024Web()
+	public CTriditionalStyleStatisticsInfo _0024Cfb()
 	{
 		return new CTriditionalStyleStatisticsInfo
 		{
@@ -32,9 +32,9 @@ public class CTriditionalStyleStatisticsInfo
 		return $"TotalWave:{TotalWave} ExploreLevel:{ExploreLevel} TotalScore:{TotalScore} WeaponBufNum:{WeaponBufNum} SecretItemBufNum:{SecretItemBufNum} HighLevelBufNum:{HighLevelBufNum}";
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is CTriditionalStyleStatisticsInfo cTriditionalStyleStatisticsInfo))
+		if (!(p1 is CTriditionalStyleStatisticsInfo cTriditionalStyleStatisticsInfo))
 		{
 			return false;
 		}

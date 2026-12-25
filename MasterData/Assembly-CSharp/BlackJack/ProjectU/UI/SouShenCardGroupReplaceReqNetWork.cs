@@ -10,10 +10,10 @@ internal class SouShenCardGroupReplaceReqNetWork : NetWorkTaskBase
 
 	public int GroupId { get; private set; }
 
-	public SouShenCardGroupReplaceReqNetWork(int _1, SouShenCardGroupExportInfo _1)
+	public SouShenCardGroupReplaceReqNetWork(int p1, SouShenCardGroupExportInfo p2)
 	{
-		GroupId = _1;
-		m_exportInfo = _1;
+		GroupId = p1;
+		m_exportInfo = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -44,9 +44,9 @@ internal class SouShenCardGroupReplaceReqNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -65,16 +65,16 @@ public class SouShenPVPLoadingUIController : LoadingUIController
 		m_rightCharWrap.ClearCachedRes();
 	}
 
-	public override void ShowLoadingUI(Action<bool> _1, object _1 = null, object _1 = null)
+	public override void ShowLoadingUI(Action<bool> p1, object p2 = null, object p3 = null)
 	{
-		SouShenPVPPlayerSimpleInfoClient souShenPVPPlayerSimpleInfoClient = _1 as SouShenPVPPlayerSimpleInfoClient;
-		SouShenPVPPlayerSimpleInfoClient souShenPVPPlayerSimpleInfoClient2 = _1 as SouShenPVPPlayerSimpleInfoClient;
+		SouShenPVPPlayerSimpleInfoClient souShenPVPPlayerSimpleInfoClient = p2 as SouShenPVPPlayerSimpleInfoClient;
+		SouShenPVPPlayerSimpleInfoClient souShenPVPPlayerSimpleInfoClient2 = p3 as SouShenPVPPlayerSimpleInfoClient;
 		if (souShenPVPPlayerSimpleInfoClient == null || souShenPVPPlayerSimpleInfoClient2 == null)
 		{
-			m_uiStateController.SetToUIStateExtra("Show", _1: false, _1: false, _1);
+			m_uiStateController.SetToUIStateExtra("Show", p2: false, p3: false, p1);
 			return;
 		}
-		string text = GameStaticVar.gamePlayer._0024ojD();
+		string text = GameStaticVar.gamePlayer._0024qkD();
 		if (souShenPVPPlayerSimpleInfoClient2.UserId == text)
 		{
 			SouShenPVPPlayerSimpleInfoClient souShenPVPPlayerSimpleInfoClient3 = souShenPVPPlayerSimpleInfoClient;
@@ -100,31 +100,31 @@ public class SouShenPVPLoadingUIController : LoadingUIController
 		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(souShenPVPPlayerSimpleInfoClient.MonsterRefinerId);
 		if (configDataSouShenMonsterRefinerInfo != null)
 		{
-			int num = ((configDataSouShenMonsterRefinerInfo.CharacterId > 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId);
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
+			int p4 = ((configDataSouShenMonsterRefinerInfo.CharacterId > 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p4);
 			m_leftPlayerMonsterRefinerIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(souShenPVPPlayerSimpleInfoClient.MonsterRefinerSkinId)));
 			m_leftPlayerMonsterRefinerSpellIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataSouShenMonsterRefinerInfo.SepllIcon));
 		}
 		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo2 = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(souShenPVPPlayerSimpleInfoClient2.MonsterRefinerId);
 		if (configDataSouShenMonsterRefinerInfo2 != null)
 		{
-			int num2 = ((configDataSouShenMonsterRefinerInfo2.CharacterId > 0) ? configDataSouShenMonsterRefinerInfo2.CharacterId : configDataSouShenMonsterRefinerInfo2.NPCCharId);
-			ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num2);
+			int p5 = ((configDataSouShenMonsterRefinerInfo2.CharacterId > 0) ? configDataSouShenMonsterRefinerInfo2.CharacterId : configDataSouShenMonsterRefinerInfo2.NPCCharId);
+			ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p5);
 			m_rightPlayerMonsterRefinerIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataCharacterInfo2.GetCharacterCircleHeadIconPath(souShenPVPPlayerSimpleInfoClient2.MonsterRefinerSkinId)));
 			m_rightPlayerMonsterRefinerSpellIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataSouShenMonsterRefinerInfo2.SepllIcon));
 		}
-		m_uiStateController.SetToUIStateExtra("Show", _1: false, _1: false, _1);
+		m_uiStateController.SetToUIStateExtra("Show", p2: false, p3: false, p1);
 	}
 
-	public override void HideLoadingUI(Action<bool> _1)
+	public override void HideLoadingUI(Action<bool> p1)
 	{
 		if (!Singleton<BattleManager>.HasInstance)
 		{
-			_1(obj: true);
+			p1(obj: true);
 		}
 		else
 		{
-			m_uiStateController.SetToUIStateExtra(BattleStaticVar.HostIsFirstHand ? "LeftClose" : "RightClose", _1: false, _1: false, _1);
+			m_uiStateController.SetToUIStateExtra(BattleStaticVar.HostIsFirstHand ? "LeftClose" : "RightClose", p2: false, p3: false, p1);
 		}
 	}
 }

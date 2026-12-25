@@ -27,37 +27,37 @@ public class UIRadarChart : MaskableGraphic
 	[Range(0f, 1f)]
 	public float lineLength = 0.8f;
 
-	protected override void OnPopulateMesh(VertexHelper _1)
+	protected override void OnPopulateMesh(VertexHelper p1)
 	{
-		Vector2 vector = GetComponent<RectTransform>().rect.size / 2f;
-		_1.Clear();
+		Vector2 p2 = GetComponent<RectTransform>().rect.size / 2f;
+		p1.Clear();
 		int num = values.Length;
 		for (int i = 0; i < num; i++)
 		{
-			Vector2 vector2 = GetPoint(vector, i) * values[i];
-			Vector2 vector3 = (isFill ? Vector2.zero : (vector2 * fillPercent));
-			Vector2 vector4 = ((i + 1 >= num) ? (GetPoint(vector, 0) * values[0]) : (GetPoint(vector, i + 1) * values[i + 1]));
-			Vector2 vector5 = (isFill ? Vector2.zero : (vector4 * fillPercent));
-			_1.AddUIVertexQuad(GetQuad(vector2, vector3, vector5, vector4));
+			Vector2 vector = GetPoint(p2, i) * values[i];
+			Vector2 vector2 = (isFill ? Vector2.zero : (vector * fillPercent));
+			Vector2 vector3 = ((i + 1 >= num) ? (GetPoint(p2, 0) * values[0]) : (GetPoint(p2, i + 1) * values[i + 1]));
+			Vector2 vector4 = (isFill ? Vector2.zero : (vector3 * fillPercent));
+			p1.AddUIVertexQuad(GetQuad(vector, vector2, vector4, vector3));
 			if (useStateLine)
 			{
 				if (i != 0)
 				{
-					Vector2 vector6 = GetPoint(vector, i) * lineLength;
+					Vector2 p3 = GetPoint(p2, i) * lineLength;
 					Vector2 zero = Vector2.zero;
-					_1.AddUIVertexQuad(GetLine(zero, vector6));
+					p1.AddUIVertexQuad(GetLine(zero, p3));
 				}
 				if (i + 1 == num)
 				{
-					Vector2 vector7 = GetPoint(vector, 0) * lineLength;
+					Vector2 p4 = GetPoint(p2, 0) * lineLength;
 					Vector2 zero2 = Vector2.zero;
-					_1.AddUIVertexQuad(GetLine(zero2, vector7));
+					p1.AddUIVertexQuad(GetLine(zero2, p4));
 				}
 			}
 		}
 	}
 
-	private UIVertex[] GetLine(Vector2 _1, Vector2 _1)
+	private UIVertex[] GetLine(Vector2 p1, Vector2 p2)
 	{
 		UIVertex[] array = new UIVertex[4];
 		Vector2[] array2 = new Vector2[4]
@@ -67,16 +67,16 @@ public class UIRadarChart : MaskableGraphic
 			new Vector2(1f, 0f),
 			new Vector2(1f, 1f)
 		};
-		Vector2 vector = _1 - _1;
+		Vector2 vector = p2 - p1;
 		Vector2 vector2 = ((vector.y == 0f) ? new Vector2(0f, 1f) : new Vector2(1f, (0f - vector.x) / vector.y));
 		vector2.Normalize();
 		vector2 *= lineWidth / 2f;
 		Vector2[] array3 = new Vector2[4]
 		{
-			_1 + vector2,
-			_1 + vector2,
-			_1 - vector2,
-			_1 - vector2
+			p1 + vector2,
+			p2 + vector2,
+			p2 - vector2,
+			p1 - vector2
 		};
 		for (int i = 0; i < 4; i++)
 		{
@@ -89,16 +89,16 @@ public class UIRadarChart : MaskableGraphic
 		return array;
 	}
 
-	private Vector2 GetPoint(Vector2 _1, int _1)
+	private Vector2 GetPoint(Vector2 p1, int p2)
 	{
 		int num = values.Length;
-		float num2 = 360f / (float)num * (float)_1 + angleOffset;
+		float num2 = 360f / (float)num * (float)p2 + angleOffset;
 		float num3 = Mathf.Sin(num2 * ((float)Math.PI / 180f));
 		float num4 = Mathf.Cos(num2 * ((float)Math.PI / 180f));
-		return new Vector2(_1.x * num4, _1.y * num3);
+		return new Vector2(p1.x * num4, p1.y * num3);
 	}
 
-	private UIVertex[] GetQuad(params Vector2[] _1)
+	private UIVertex[] GetQuad(params Vector2[] p1)
 	{
 		UIVertex[] array = new UIVertex[4];
 		Vector2[] array2 = new Vector2[4]
@@ -112,7 +112,7 @@ public class UIRadarChart : MaskableGraphic
 		{
 			UIVertex simpleVert = UIVertex.simpleVert;
 			simpleVert.color = color;
-			simpleVert.position = _1[i];
+			simpleVert.position = p1[i];
 			simpleVert.uv0 = array2[i];
 			array[i] = simpleVert;
 		}

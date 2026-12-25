@@ -78,13 +78,13 @@ public sealed class AddBufInfo : IMessage<AddBufInfo>, IMessage, IEquatable<AddB
 	}
 
 	[DebuggerNonUserCode]
-	public AddBufInfo(AddBufInfo _1)
+	public AddBufInfo(AddBufInfo p1)
 		: this()
 	{
-		BufId_ = _1.BufId_;
-		FilterId_ = _1.FilterId_;
-		MaxCount_ = _1.MaxCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BufId_ = p1.BufId_;
+		FilterId_ = p1.FilterId_;
+		MaxCount_ = p1.MaxCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class AddBufInfo : IMessage<AddBufInfo>, IMessage, IEquatable<AddB
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as AddBufInfo);
+		return Equals(p1 as AddBufInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(AddBufInfo _1)
+	public bool Equals(AddBufInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (BufId != _1.BufId)
+		if (BufId != p1.BufId)
 		{
 			return false;
 		}
-		if (FilterId != _1.FilterId)
+		if (FilterId != p1.FilterId)
 		{
 			return false;
 		}
-		if (MaxCount != _1.MaxCount)
+		if (MaxCount != p1.MaxCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class AddBufInfo : IMessage<AddBufInfo>, IMessage, IEquatable<AddB
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BufId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(BufId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(BufId);
 		}
 		if (FilterId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(FilterId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(FilterId);
 		}
 		if (MaxCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MaxCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MaxCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class AddBufInfo : IMessage<AddBufInfo>, IMessage, IEquatable<AddB
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(AddBufInfo _1)
+	public void MergeFrom(AddBufInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.BufId != 0)
+			if (p1.BufId != 0)
 			{
-				BufId = _1.BufId;
+				BufId = p1.BufId;
 			}
-			if (_1.FilterId != 0)
+			if (p1.FilterId != 0)
 			{
-				FilterId = _1.FilterId;
+				FilterId = p1.FilterId;
 			}
-			if (_1.MaxCount != 0)
+			if (p1.MaxCount != 0)
 			{
-				MaxCount = _1.MaxCount;
+				MaxCount = p1.MaxCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				BufId = _1.ReadInt32();
+				BufId = p1.ReadInt32();
 				break;
 			case 16u:
-				FilterId = _1.ReadInt32();
+				FilterId = p1.ReadInt32();
 				break;
 			case 24u:
-				MaxCount = _1.ReadInt32();
+				MaxCount = p1.ReadInt32();
 				break;
 			}
 		}

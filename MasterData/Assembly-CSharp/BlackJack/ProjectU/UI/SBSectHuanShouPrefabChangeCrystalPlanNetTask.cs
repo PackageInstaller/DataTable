@@ -9,10 +9,10 @@ public sealed class SBSectHuanShouPrefabChangeCrystalPlanNetTask : NetWorkTaskBa
 
 	private int m_planId;
 
-	public SBSectHuanShouPrefabChangeCrystalPlanNetTask(int _1, int _1)
+	public SBSectHuanShouPrefabChangeCrystalPlanNetTask(int p1, int p2)
 	{
-		m_prefabIdx = _1;
-		m_planId = _1;
+		m_prefabIdx = p1;
+		m_planId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -39,9 +39,9 @@ public sealed class SBSectHuanShouPrefabChangeCrystalPlanNetTask : NetWorkTaskBa
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendSBSectHuanShouPrefabChangeCrystalPlanReq(m_prefabIdx, m_planId);
 	}
 
-	private void OnSBSectHuanShouCrystalPlanChangePlateAck(int _1, int _1, int _1)
+	private void OnSBSectHuanShouCrystalPlanChangePlateAck(int p1, int p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

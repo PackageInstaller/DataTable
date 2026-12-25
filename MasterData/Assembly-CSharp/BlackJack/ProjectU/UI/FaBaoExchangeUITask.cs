@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FaBaoExchangeUITask(string _1) : UITask(typeof(FaBaoExchangeUITask).Name)
+public class FaBaoExchangeUITask(string p1) : UITask(typeof(FaBaoExchangeUITask).Name)
 {
 	private FaBaoExchangeUIController m_mainCtrl;
 
@@ -38,22 +38,22 @@ public class FaBaoExchangeUITask(string _1) : UITask(typeof(FaBaoExchangeUITask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1)
+	public static void StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FaBaoExchangeUITask).Name);
-		_ = UIManager.Instance.StartUITask(uIIntentReturnable) is FaBaoExchangeUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(FaBaoExchangeUITask).Name);
+		_ = UIManager.Instance.StartUITask(p2) is FaBaoExchangeUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -89,12 +89,12 @@ public class FaBaoExchangeUITask(string _1) : UITask(typeof(FaBaoExchangeUITask)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdatePanel();
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		GameObjectPool<FaBaoExchangeItemUICtrl> itemLst = m_mainCtrl.m_itemLst;
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
@@ -115,14 +115,14 @@ public class FaBaoExchangeUITask(string _1) : UITask(typeof(FaBaoExchangeUITask)
 		}
 	}
 
-	protected void OnCancelClick(UIControllerBase _1)
+	protected void OnCancelClick(UIControllerBase p1)
 	{
 		Stop();
 	}
 
-	private void StartUnlockNetTask(Dictionary<int, int> _1)
+	private void StartUnlockNetTask(Dictionary<int, int> p1)
 	{
-		FaBaoExchangeNetTask faBaoExchangeNetTask = new FaBaoExchangeNetTask(_1);
+		FaBaoExchangeNetTask faBaoExchangeNetTask = new FaBaoExchangeNetTask(p1);
 		faBaoExchangeNetTask.EventOnStop += (Task task) =>
 		{
 			FaBaoExchangeNetTask faBaoExchangeNetTask2 = task as FaBaoExchangeNetTask;
@@ -135,10 +135,10 @@ public class FaBaoExchangeUITask(string _1) : UITask(typeof(FaBaoExchangeUITask)
 					ConfigDataFaBaoLinbaoFragmentExchangeInfo configDataFaBaoLinbaoFragmentExchangeInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoFragmentExchangeInfo(item2.Key);
 					num += configDataFaBaoLinbaoFragmentExchangeInfo.ExchangeNum * item2.Value;
 				}
-				int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoLinbaoMaterialId);
-				BagItem item = new BagItem(ItemType.ItemType_Material, num2, num);
+				int p2 = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_FaBaoLinbaoMaterialId);
+				BagItem item = new BagItem(ItemType.ItemType_Material, p2, num);
 				ShowRewardUITask.StartUITask(new List<BagItem> { item });
-				Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+				Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
 				Stop();
 			}
 			else
@@ -149,8 +149,8 @@ public class FaBaoExchangeUITask(string _1) : UITask(typeof(FaBaoExchangeUITask)
 		faBaoExchangeNetTask.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 }

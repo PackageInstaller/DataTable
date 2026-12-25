@@ -6,15 +6,15 @@ namespace BlackJack.ProjectU.Misc;
 
 public class FileUtility
 {
-	public static string ReadText(string _1)
+	public static string ReadText(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return string.Empty;
 		}
 		try
 		{
-			string text = File.ReadAllText(_1, Encoding.UTF8);
+			string text = File.ReadAllText(p1, Encoding.UTF8);
 			if (!string.IsNullOrEmpty(text))
 			{
 				return text;
@@ -27,15 +27,15 @@ public class FileUtility
 		return string.Empty;
 	}
 
-	public static bool WriteText(string _1, string _1)
+	public static bool WriteText(string p1, string p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return false;
 		}
 		try
 		{
-			File.WriteAllText(_1, _1, Encoding.UTF8);
+			File.WriteAllText(p1, p2, Encoding.UTF8);
 			return true;
 		}
 		catch (Exception ex)
@@ -45,15 +45,15 @@ public class FileUtility
 		return false;
 	}
 
-	public static bool AppendText(string _1, string _1)
+	public static bool AppendText(string p1, string p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return false;
 		}
 		try
 		{
-			File.AppendAllText(_1, _1, Encoding.UTF8);
+			File.AppendAllText(p1, p2, Encoding.UTF8);
 			return true;
 		}
 		catch (Exception ex)
@@ -63,15 +63,15 @@ public class FileUtility
 		return false;
 	}
 
-	public static byte[] ReadBytes(string _1)
+	public static byte[] ReadBytes(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return null;
 		}
 		try
 		{
-			return File.ReadAllBytes(_1);
+			return File.ReadAllBytes(p1);
 		}
 		catch (Exception ex)
 		{
@@ -80,19 +80,19 @@ public class FileUtility
 		return null;
 	}
 
-	public static bool WriteBytes(string _1, byte[] _1)
+	public static bool WriteBytes(string p1, byte[] p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return false;
 		}
-		if (_1 == null || _1.Length == 0)
+		if (p2 == null || p2.Length == 0)
 		{
 			return false;
 		}
 		try
 		{
-			File.WriteAllBytes(_1, _1);
+			File.WriteAllBytes(p1, p2);
 			return true;
 		}
 		catch (Exception ex)
@@ -102,19 +102,19 @@ public class FileUtility
 		return false;
 	}
 
-	public static bool WriteLines(string _1, string[] _1)
+	public static bool WriteLines(string p1, string[] p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return false;
 		}
-		if (_1 == null || _1.Length == 0)
+		if (p2 == null || p2.Length == 0)
 		{
 			return false;
 		}
 		try
 		{
-			File.WriteAllLines(_1, _1, Encoding.UTF8);
+			File.WriteAllLines(p1, p2, Encoding.UTF8);
 			return true;
 		}
 		catch (Exception ex)
@@ -124,15 +124,15 @@ public class FileUtility
 		return false;
 	}
 
-	public static bool DeleteFile(string _1)
+	public static bool DeleteFile(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return false;
 		}
 		try
 		{
-			File.Delete(_1);
+			File.Delete(p1);
 			return true;
 		}
 		catch (Exception ex)
@@ -142,15 +142,15 @@ public class FileUtility
 		return false;
 	}
 
-	public static bool IsFileExist(string _1)
+	public static bool IsFileExist(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return false;
 		}
 		try
 		{
-			return new FileInfo(_1).Exists;
+			return new FileInfo(p1).Exists;
 		}
 		catch (Exception ex)
 		{

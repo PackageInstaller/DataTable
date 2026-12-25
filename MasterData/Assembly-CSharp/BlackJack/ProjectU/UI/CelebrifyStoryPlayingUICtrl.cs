@@ -161,16 +161,16 @@ public class CelebrifyStoryPlayingUICtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_testText.SetActiveSafely(_1: false);
-		m_descPrefab.SetActiveSafely(_1: false);
+		m_testText.SetActiveSafely(p2: false);
+		m_descPrefab.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<CelebrifyStoryEventDescItem>(m_descPrefab);
 		m_eventDescIetmPool.Setup(m_descPrefab, m_descContent);
 		m_eventDescIetmPool.Deactive();
 		m_nextYearBtn.onClick.AddListener(OnNextYearBtnClick);
-		m_effectDecsText1.SetActiveSafely(_1: false);
-		m_effectDecsText2.SetActiveSafely(_1: false);
-		m_effectDecsText3.SetActiveSafely(_1: false);
-		m_effectDecsText4.SetActiveSafely(_1: false);
+		m_effectDecsText1.SetActiveSafely(p2: false);
+		m_effectDecsText2.SetActiveSafely(p2: false);
+		m_effectDecsText3.SetActiveSafely(p2: false);
+		m_effectDecsText4.SetActiveSafely(p2: false);
 		m_nextYearBtnState.SetToUIStateExtra("Next");
 		m_decorationShowStateList = new Dictionary<CelebrifyStoryOriginPropType, CommonUIStateController>
 		{
@@ -226,42 +226,42 @@ public class CelebrifyStoryPlayingUICtrl : UIControllerBase
 		m_effectDecsStateList = new List<CommonUIStateController> { m_effectDecsState1, m_effectDecsState2, m_effectDecsState3, m_effectDecsState4, m_effectDecsState5 };
 		foreach (Text effectDecsText in m_effectDecsTextList)
 		{
-			effectDecsText.SetActiveSafely(_1: false);
+			effectDecsText.SetActiveSafely(p2: false);
 		}
 		m_testEventId = -1;
 		CelebrifyStoryUtility.EventOnShowEventWeight -= UpdateEventWeightForTest;
 		CelebrifyStoryUtility.EventOnShowEventWeight += UpdateEventWeightForTest;
 	}
 
-	public void UpdateView(bool _1 = false)
+	public void UpdateView(bool p1 = false)
 	{
-		m_entryInfo = GameStaticVar.gamePlayer._0024lLD();
+		m_entryInfo = GameStaticVar.gamePlayer._0024nMD();
 		if (m_entryInfo == null)
 		{
-			m_entryInfo = GameStaticVar.gamePlayer._0024lLD();
+			m_entryInfo = GameStaticVar.gamePlayer._0024nMD();
 			if (m_entryInfo == null)
 			{
 				Debug.LogError("CelebrifyStoryPlayingUICtrl UpdateView Error");
 				return;
 			}
 		}
-		m_tiZhiText.SetTextSafely(CurGameInfo._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_TiZi));
-		m_qiYunText.SetTextSafely(CurGameInfo._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_QiYun));
-		m_genGuText.SetTextSafely(CurGameInfo._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_GengGu));
-		m_huiZhiText.SetTextSafely(CurGameInfo._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_HuiShi));
-		m_meiLiText.SetTextSafely(CurGameInfo._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_MeiLi));
-		int eventId = CurGameInfo._0024IFb().EventId;
+		m_tiZhiText.SetTextSafely(CurGameInfo._0024mgb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_TiZi));
+		m_qiYunText.SetTextSafely(CurGameInfo._0024mgb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_QiYun));
+		m_genGuText.SetTextSafely(CurGameInfo._0024mgb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_GengGu));
+		m_huiZhiText.SetTextSafely(CurGameInfo._0024mgb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_HuiShi));
+		m_meiLiText.SetTextSafely(CurGameInfo._0024mgb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_MeiLi));
+		int eventId = CurGameInfo._0024Ogb().EventId;
 		if (eventId == m_lastEventId && m_lastEventCount == CurGameInfo.EventHisInfos.Count)
 		{
-			if (GameStaticVar.gamePlayer._0024ILD(m_entryInfo.EntryId, out var _))
+			if (GameStaticVar.gamePlayer._0024KMD(m_entryInfo.EntryId, out var _))
 			{
 				m_nextYearBtn.onClick.Invoke();
 				return;
 			}
 			m_isEnd = true;
 			m_nextYearBtnState.SetToUIStateExtra("End");
-			CelebrityStoryEventInfo celebrityStoryEventInfo = CurGameInfo._0024IFb();
-			m_isGoodEnd = CelebrifyStoryUtility.IsGoodEnd(celebrityStoryEventInfo);
+			CelebrityStoryEventInfo p3 = CurGameInfo._0024Ogb();
+			m_isGoodEnd = CelebrifyStoryUtility.IsGoodEnd(p3);
 			if (m_isGoodEnd && m_isEnd)
 			{
 				AddGoodEndDesc();
@@ -269,19 +269,18 @@ public class CelebrifyStoryPlayingUICtrl : UIControllerBase
 			ScrollToBottomNextFrame();
 			return;
 		}
-		if (!_1)
+		if (!p1)
 		{
 			ConfigDataCelebrifyStoryEventInfo configDataCelebrifyStoryEventInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEventInfo(eventId);
 			if (configDataCelebrifyStoryEventInfo != null)
 			{
-				AddEventEffectInfo(CurGameInfo._0024IFb(), _1);
+				AddEventEffectInfo(CurGameInfo._0024Ogb(), p1);
 				if (m_eventDescDict.TryGetValue(eventId, out var value))
 				{
 					CelebrifyStoryEventDescItem celebrifyStoryEventDescItem = m_eventDescIetmPool.Allocate();
-					string text = (m_eventEffectDescDict.ContainsKey(eventId) ? m_eventEffectDescDict.get_Item(eventId) : null);
-					celebrifyStoryEventDescItem.UpdateItem(configDataCelebrifyStoryEventInfo.Rarity, value, text, m_isEnd && !m_isGoodEnd);
+					celebrifyStoryEventDescItem.UpdateItem(p3: m_eventEffectDescDict.ContainsKey(eventId) ? m_eventEffectDescDict.get_Item(eventId) : null, p1: configDataCelebrifyStoryEventInfo.Rarity, p2: value, p4: m_isEnd && !m_isGoodEnd);
 					m_nextYearBtn.interactable = false;
-					celebrifyStoryEventDescItem.m_uiState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+					celebrifyStoryEventDescItem.m_uiState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 					{
 						m_nextYearBtn.interactable = true;
 					});
@@ -306,7 +305,7 @@ public class CelebrifyStoryPlayingUICtrl : UIControllerBase
 				ConfigDataCelebrifyStoryEventInfo configDataCelebrifyStoryEventInfo2 = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEventInfo(eventId2);
 				if (configDataCelebrifyStoryEventInfo2 != null)
 				{
-					AddEventEffectInfo(CurGameInfo.EventHisInfos.get_Item(num), _1);
+					AddEventEffectInfo(CurGameInfo.EventHisInfos.get_Item(num), p1);
 					if (m_eventDescDict.TryGetValue(eventId, out var value2))
 					{
 						m_eventDescIetmPool.Allocate().UpdateItem(configDataCelebrifyStoryEventInfo2.Rarity, value2, null, m_isEnd);
@@ -340,7 +339,7 @@ public class CelebrifyStoryPlayingUICtrl : UIControllerBase
 		ScrollToBottomNextFrame();
 		if (GMManager.Instance.IsOpen)
 		{
-			m_testText.SetActiveSafely(_1: true);
+			m_testText.SetActiveSafely(p2: true);
 			UpdataPropForTest();
 		}
 	}
@@ -352,24 +351,24 @@ public class CelebrifyStoryPlayingUICtrl : UIControllerBase
 		m_scrollView.verticalNormalizedPosition = 0f;
 	}
 
-	private void AddEventEffectInfo(CelebrityStoryEventInfo _1, bool _1)
+	private void AddEventEffectInfo(CelebrityStoryEventInfo p1, bool p2)
 	{
-		string eventDesc = CelebrifyStoryUtility.GetEventDesc(_1);
-		eventDesc = string.Format(StringTableId.StringTableId_CelebrifyStoryEventAgeDesc.GetString(), _1.StartAge, eventDesc);
+		string eventDesc = CelebrifyStoryUtility.GetEventDesc(p1);
+		eventDesc = string.Format(StringTableId.StringTableId_CelebrifyStoryEventAgeDesc.GetString(), p1.StartAge, eventDesc);
 		if (GMManager.Instance.IsOpen)
 		{
-			string arg = string.Join(",", _1.DoneEffectIds);
-			string text = $"(EventId={_1.EventId},EffectIds={arg})";
+			string arg = string.Join(",", p1.DoneEffectIds);
+			string text = $"(EventId={p1.EventId},EffectIds={arg})";
 			eventDesc += text;
 		}
-		m_eventDescDict.set_Item(_1.EventId, eventDesc);
-		if (!_1)
+		m_eventDescDict.set_Item(p1.EventId, eventDesc);
+		if (!p2)
 		{
-			string eventEffectDesc = CelebrifyStoryUtility.GetEventEffectDesc(_1, m_oldProps, CurGameInfo.CelebrityProps);
+			string eventEffectDesc = CelebrifyStoryUtility.GetEventEffectDesc(p1, m_oldProps, CurGameInfo.CelebrityProps);
 			if (eventEffectDesc != null && eventEffectDesc.Length != 0)
 			{
 				eventEffectDesc = CelebrifyStoryUtility.ColorizeChangeString(eventEffectDesc);
-				m_eventEffectDescDict.set_Item(_1.EventId, eventEffectDesc);
+				m_eventEffectDescDict.set_Item(p1.EventId, eventEffectDesc);
 				string[] array = eventEffectDesc.Split('，');
 				for (int i = 0; i < array.Length; i++)
 				{
@@ -378,42 +377,42 @@ public class CelebrifyStoryPlayingUICtrl : UIControllerBase
 				}
 			}
 		}
-		if (!GameStaticVar.gamePlayer._0024ILD(m_entryInfo.EntryId, out var _))
+		if (!GameStaticVar.gamePlayer._0024KMD(m_entryInfo.EntryId, out var _))
 		{
 			m_isEnd = true;
 			m_nextYearBtnState.SetToUIStateExtra("End");
-			CelebrityStoryEventInfo celebrityStoryEventInfo = CurGameInfo._0024IFb();
-			m_isGoodEnd = CelebrifyStoryUtility.IsGoodEnd(celebrityStoryEventInfo);
+			CelebrityStoryEventInfo p4 = CurGameInfo._0024Ogb();
+			m_isGoodEnd = CelebrifyStoryUtility.IsGoodEnd(p4);
 		}
 	}
 
 	private void AddGoodEndDesc()
 	{
 		CelebrifyStoryEventDescItem celebrifyStoryEventDescItem = m_eventDescIetmPool.Allocate();
-		int num = CurGameInfo._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin);
+		int num = CurGameInfo._0024mgb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin);
 		int curAge = CurGameInfo.CurAge;
 		int num2 = ((num >= curAge) ? num : curAge);
-		string text = string.Format(StringTableId.StringTableId_CelebrifyStoryEventAgeDesc.GetString(), num2, StringTableId.StringTableId_CelebrifyStoryEndTip.GetString());
-		celebrifyStoryEventDescItem.UpdateItem(Rarity.Rarity_R, text, null, _1: true);
+		string p = string.Format(StringTableId.StringTableId_CelebrifyStoryEventAgeDesc.GetString(), num2, StringTableId.StringTableId_CelebrifyStoryEndTip.GetString());
+		celebrifyStoryEventDescItem.UpdateItem(Rarity.Rarity_R, p, null, p4: true);
 	}
 
 	private void UpdateDecoration()
 	{
 		foreach (CelebrifyStoryOriginPropType decorationType in m_decorationTypeList)
 		{
-			m_celebrityProps.set_Item((int)decorationType, CurGameInfo._0024gFb(decorationType));
+			m_celebrityProps.set_Item((int)decorationType, CurGameInfo._0024mgb(decorationType));
 		}
 		Dictionary<int, Rarity> decorationRarity = CelebrifyStoryUtility.GetDecorationRarity(m_celebrityProps);
 		foreach (CelebrifyStoryOriginPropType decorationType2 in m_decorationTypeList)
 		{
 			if (decorationRarity.ContainsKey((int)decorationType2) && decorationRarity.get_Item((int)decorationType2) > Rarity.Rarity_N)
 			{
-				m_decorationShowStateList.get_Item(decorationType2).SetToUIStateExtra("Show", false, false);
-				m_decorationRarityStateList.get_Item(decorationType2).SetToUIStateExtra(UIUtility.GetRarityStateName(decorationRarity.get_Item((int)decorationType2)), false, false);
+				m_decorationShowStateList.get_Item(decorationType2).SetToUIStateExtra("Show", p2: false, p3: false);
+				m_decorationRarityStateList.get_Item(decorationType2).SetToUIStateExtra(UIUtility.GetRarityStateName(decorationRarity.get_Item((int)decorationType2)), p2: false, p3: false);
 			}
 			else
 			{
-				m_decorationShowStateList.get_Item(decorationType2).SetToUIStateExtra("None", false, false);
+				m_decorationShowStateList.get_Item(decorationType2).SetToUIStateExtra("None", p2: false, p3: false);
 			}
 		}
 	}
@@ -430,31 +429,31 @@ public class CelebrifyStoryPlayingUICtrl : UIControllerBase
 	{
 		if (GMManager.Instance.IsOpen)
 		{
-			string text = $"结局{CurGameInfo.LastEndId}，寿命{CurGameInfo._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin)}，武学{CurGameInfo._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_WuLi)}，道行{CurGameInfo._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_XianLu)}，财力{CurGameInfo._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_ShangYe)}，权势{CurGameInfo._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_GuanLu)}，学识{CurGameInfo._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_WenHua)}";
-			m_testText.SetTextSafely(text);
+			string p = $"结局{CurGameInfo.LastEndId}，寿命{CurGameInfo._0024mgb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin)}，武学{CurGameInfo._0024mgb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_WuLi)}，道行{CurGameInfo._0024mgb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_XianLu)}，财力{CurGameInfo._0024mgb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_ShangYe)}，权势{CurGameInfo._0024mgb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_GuanLu)}，学识{CurGameInfo._0024mgb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_WenHua)}";
+			m_testText.SetTextSafely(p);
 			UpdateEventWeightForTest(m_testEventId);
 		}
 	}
 
-	private void UpdateEventWeightForTest(int _1)
+	private void UpdateEventWeightForTest(int p1)
 	{
-		ConfigDataCelebrifyStoryEventInfo configDataCelebrifyStoryEventInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEventInfo(_1);
+		ConfigDataCelebrifyStoryEventInfo configDataCelebrifyStoryEventInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEventInfo(p1);
 		if (m_entryInfo != null && CurGameInfo != null && configDataCelebrifyStoryEventInfo != null)
 		{
-			int num = configDataCelebrifyStoryEventInfo.EventRateBase + CurGameInfo._0024jFb(configDataCelebrifyStoryEventInfo.ID, configDataCelebrifyStoryEventInfo.RateGroupIds);
-			string text = $" eventId:{_1} rate:{num}";
+			int num = configDataCelebrifyStoryEventInfo.EventRateBase + CurGameInfo._0024pgb(configDataCelebrifyStoryEventInfo.ID, configDataCelebrifyStoryEventInfo.RateGroupIds);
+			string text = $" eventId:{p1} rate:{num}";
 			m_testText.SetTextSafely(m_testText.text + text);
-			m_testEventId = _1;
+			m_testEventId = p1;
 		}
 	}
 
-	public void CorrectionStartOldPorp(List<int> _1)
+	public void CorrectionStartOldPorp(List<int> p1)
 	{
 		if (m_oldProps == null)
 		{
 			return;
 		}
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			foreach (int originEffectId in ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryOriginInfo(item).OriginEffectIds)
 			{

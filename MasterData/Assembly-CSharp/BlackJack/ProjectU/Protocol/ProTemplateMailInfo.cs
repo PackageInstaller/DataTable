@@ -54,12 +54,12 @@ public sealed class ProTemplateMailInfo : IMessage<ProTemplateMailInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ProTemplateMailInfo(ProTemplateMailInfo _1)
+	public ProTemplateMailInfo(ProTemplateMailInfo p1)
 		: this()
 	{
-		TemplateId_ = _1.TemplateId_;
-		ContentParams_ = _1.ContentParams_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TemplateId_ = p1.TemplateId_;
+		ContentParams_ = p1.ContentParams_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProTemplateMailInfo : IMessage<ProTemplateMailInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTemplateMailInfo);
+		return Equals(p1 as ProTemplateMailInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTemplateMailInfo _1)
+	public bool Equals(ProTemplateMailInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TemplateId != _1.TemplateId)
+		if (TemplateId != p1.TemplateId)
 		{
 			return false;
 		}
-		if (!ContentParams_.Equals(_1.ContentParams_))
+		if (!ContentParams_.Equals(p1.ContentParams_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProTemplateMailInfo : IMessage<ProTemplateMailInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TemplateId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TemplateId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TemplateId);
 		}
-		ContentParams_.WriteTo(_1, _repeated_ContentParams_codec);
+		ContentParams_.WriteTo(p1, _repeated_ContentParams_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProTemplateMailInfo : IMessage<ProTemplateMailInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTemplateMailInfo _1)
+	public void MergeFrom(ProTemplateMailInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TemplateId != 0)
+			if (p1.TemplateId != 0)
 			{
-				TemplateId = _1.TemplateId;
+				TemplateId = p1.TemplateId;
 			}
-			ContentParams_.Add(_1.ContentParams_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ContentParams_.Add(p1.ContentParams_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TemplateId = _1.ReadInt32();
+				TemplateId = p1.ReadInt32();
 				break;
 			case 18u:
-				ContentParams_.AddEntriesFrom(_1, _repeated_ContentParams_codec);
+				ContentParams_.AddEntriesFrom(p1, _repeated_ContentParams_codec);
 				break;
 			}
 		}

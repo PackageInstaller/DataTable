@@ -6,34 +6,34 @@ namespace BlackJack.ProjectU.Common;
 public class CloudGalleryEntryInfo
 {
 	[CompilerGenerated]
-	private int _0024yDA;
+	private int _0024qeA;
 
 	[CompilerGenerated]
-	private int _0024YDA;
+	private int _0024QeA;
 
 	[CompilerGenerated]
-	private List<CloudGalleryLevelInfo> _0024zDA;
+	private List<CloudGalleryLevelInfo> _0024reA;
 
 	[CompilerGenerated]
-	private List<int> _0024ZDA;
+	private List<int> _0024ReA;
 
 	[CompilerGenerated]
-	private int _0024aeA;
+	private int _0024seA;
 
 	[CompilerGenerated]
-	private int _0024AeA;
+	private int _0024SeA;
 
 	public int EntryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024yDA;
+			return _0024qeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yDA = value;
+			_0024qeA = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public class CloudGalleryEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YDA;
+			return _0024QeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YDA = value;
+			_0024QeA = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public class CloudGalleryEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zDA;
+			return _0024reA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024zDA = value;
+			_0024reA = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class CloudGalleryEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZDA;
+			return _0024ReA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024ZDA = value;
+			_0024ReA = value;
 		}
 	}
 
@@ -84,12 +84,12 @@ public class CloudGalleryEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024aeA;
+			return _0024seA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aeA = value;
+			_0024seA = value;
 		}
 	}
 
@@ -98,18 +98,18 @@ public class CloudGalleryEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AeA;
+			return _0024SeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AeA = value;
+			_0024SeA = value;
 		}
 	}
 
-	public CloudGalleryEntryInfo(int _1)
+	public CloudGalleryEntryInfo(int p1)
 	{
-		EntryId = _1;
+		EntryId = p1;
 		LevelInfoList = new List<CloudGalleryLevelInfo>();
 		CompletedDifficultyIdList = new List<int>();
 	}

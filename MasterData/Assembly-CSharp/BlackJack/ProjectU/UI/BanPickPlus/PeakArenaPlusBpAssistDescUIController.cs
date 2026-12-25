@@ -31,14 +31,14 @@ public class PeakArenaPlusBpAssistDescUIController : UIControllerBase
 		m_assistHeroPool.Setup(m_heroProto, m_heroRoot);
 	}
 
-	public void ShowDescPanel(PeakArenaAssistInfo _1)
+	public void ShowDescPanel(PeakArenaAssistInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			HideDescPanel();
 			return;
 		}
-		ShowingAssistId = _1.m_configId;
+		ShowingAssistId = p1.m_configId;
 		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(ShowingAssistId);
 		m_assistHeroPool.Deactive();
 		if (configDataBattleAssistInfo == null)
@@ -51,17 +51,17 @@ public class PeakArenaPlusBpAssistDescUIController : UIControllerBase
 		if (configDataBattleAssistActiveCondGroupInfo != null)
 		{
 			BattleAssistConditionBaseItemUIController battleAssistConditionBaseItemUIController = m_assistHeroPool.Allocate();
-			battleAssistConditionBaseItemUIController.SetActiveSafely(_1: true);
+			battleAssistConditionBaseItemUIController.SetActiveSafely(p2: true);
 			battleAssistConditionBaseItemUIController.UpdateInfo(configDataBattleAssistInfo.EyeCharacter);
-			battleAssistConditionBaseItemUIController.Gray(!_1.HasEyeCharacter);
-			bool flag = _1.m_stateFlag == PeakArenaAssistInfo.StateFlag.Active;
+			battleAssistConditionBaseItemUIController.Gray(!p1.HasEyeCharacter);
+			bool flag = p1.m_stateFlag == PeakArenaAssistInfo.StateFlag.Active;
 			for (int i = 0; i < configDataBattleAssistActiveCondGroupInfo.ActiveCondList.Count; i++)
 			{
-				int num = configDataBattleAssistActiveCondGroupInfo.ActiveCondList.get_Item(i);
-				ConfigDataBattleAssistActiveCondInfo configDataBattleAssistActiveCondInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondInfo(num);
+				int p2 = configDataBattleAssistActiveCondGroupInfo.ActiveCondList.get_Item(i);
+				ConfigDataBattleAssistActiveCondInfo configDataBattleAssistActiveCondInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondInfo(p2);
 				if (configDataBattleAssistActiveCondInfo != null)
 				{
-					bool flag2 = !_1.m_condData.GetValueSafely(i).Value;
+					bool flag2 = !p1.m_condData.GetValueSafely(i).Value;
 					BattleAssistConditionBaseItemUIController battleAssistConditionBaseItemUIController2 = m_assistHeroPool.Allocate();
 					battleAssistConditionBaseItemUIController2.UpdateInfo(configDataBattleAssistActiveCondInfo);
 					battleAssistConditionBaseItemUIController2.Gray(!flag & flag2);
@@ -70,12 +70,12 @@ public class PeakArenaPlusBpAssistDescUIController : UIControllerBase
 		}
 		m_assistName.SetTextSafely(configDataBattleAssistInfo.AssistName);
 		m_assistDesc.SetTextSafely(configDataBattleAssistInfo.AssistDesc);
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 	}
 
 	public void HideDescPanel()
 	{
 		ShowingAssistId = -1;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 }

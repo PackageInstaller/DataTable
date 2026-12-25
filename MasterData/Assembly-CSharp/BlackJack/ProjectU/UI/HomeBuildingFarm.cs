@@ -56,17 +56,17 @@ public class HomeBuildingFarm : HomeBuildingActorBase
 		GameObject asset = AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/Scenes/JiaYuan01Series/Building_ABS/Prefabs/JiaYuan01_Fields_Camp_01.prefab");
 		if (asset != null)
 		{
-			m_noGrassObj = GameObjectInstanteUtil.Instantiate(asset, gameObject.transform, _1: false);
+			m_noGrassObj = GameObjectInstanteUtil.Instantiate(asset, gameObject.transform, p3: false);
 		}
 		GameObject asset2 = AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/Scenes/JiaYuan01Series/Building_ABS/Prefabs/JiaYuan01_Fields_Camp_01B.prefab");
 		if (asset != null)
 		{
-			m_smallGrassObj = GameObjectInstanteUtil.Instantiate(asset2, gameObject.transform, _1: false);
+			m_smallGrassObj = GameObjectInstanteUtil.Instantiate(asset2, gameObject.transform, p3: false);
 		}
 		GameObject asset3 = AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/Scenes/JiaYuan01Series/Building_ABS/Prefabs/JiaYuan01_Fields_Camp_01C.prefab");
 		if (asset != null)
 		{
-			m_bigGrassObj = GameObjectInstanteUtil.Instantiate(asset3, gameObject.transform, _1: false);
+			m_bigGrassObj = GameObjectInstanteUtil.Instantiate(asset3, gameObject.transform, p3: false);
 		}
 		UpdateGrassStatus();
 	}
@@ -74,22 +74,22 @@ public class HomeBuildingFarm : HomeBuildingActorBase
 	private void UpdateGrassStatus()
 	{
 		m_bubleInfo = HomeUtility.GetHomeBubbleByType(HomeBuildingType.HomeBuildingType_Plant);
-		m_bigGrassObj.SetActiveSafely(_1: false);
-		m_smallGrassObj.SetActiveSafely(_1: false);
-		m_noGrassObj.SetActiveSafely(_1: false);
+		m_bigGrassObj.SetActiveSafely(p2: false);
+		m_smallGrassObj.SetActiveSafely(p2: false);
+		m_noGrassObj.SetActiveSafely(p2: false);
 		if (m_homeBuilding.GetLevel() != 0)
 		{
 			if (m_bubleInfo.m_status == HomeBubbleStatus.Completed)
 			{
-				m_bigGrassObj.SetActiveSafely(_1: true);
+				m_bigGrassObj.SetActiveSafely(p2: true);
 			}
 			else if (m_bubleInfo.m_status == HomeBubbleStatus.LevelUp)
 			{
-				m_smallGrassObj.SetActiveSafely(_1: true);
+				m_smallGrassObj.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_noGrassObj.SetActiveSafely(_1: true);
+				m_noGrassObj.SetActiveSafely(p2: true);
 			}
 		}
 	}

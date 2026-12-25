@@ -6,18 +6,18 @@ public class ActorBufActiveCondAttackSkillGroup : ActorBufActiveCondWithActionCt
 {
 	private readonly SkillGroup _0024Qg;
 
-	public ActorBufActiveCondAttackSkillGroup(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondAttackSkillGroup(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024Qg = (SkillGroup)_1.CondParam1;
+		_0024Qg = (SkillGroup)p1.CondParam1;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (!base._0024EkC(_1))
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}
-		return _0024tj().CurrentContextSkill?._0024qCA(_0024Qg) ?? false;
+		return _0024tj().CurrentContextSkill?._0024vCA(_0024Qg) ?? false;
 	}
 }

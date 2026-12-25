@@ -21,13 +21,13 @@ public class RiftYongBingButtonUIController : UIControllerBase
 		SetButtonClickListener("m_buttonEx", OnButtonClick);
 	}
 
-	public void UpdateItemByBookId(int _1, Vector2 _1)
+	public void UpdateItemByBookId(int p1, Vector2 p2)
 	{
-		m_pivot = _1;
+		m_pivot = p2;
 		m_hasYongBing = false;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		List<int> list = new List<int>();
-		ConfigDataRiftBookInfo configDataRiftBookInfo = ConfigDataLoader.Instance.GetConfigDataRiftBookInfo(_1);
+		ConfigDataRiftBookInfo configDataRiftBookInfo = ConfigDataLoader.Instance.GetConfigDataRiftBookInfo(p1);
 		if (configDataRiftBookInfo == null)
 		{
 			return;
@@ -39,27 +39,27 @@ public class RiftYongBingButtonUIController : UIControllerBase
 			if (IsChapterHasYongBing(item))
 			{
 				m_hasYongBing = true;
-				gameObject.SetActiveSafely(_1: true);
+				gameObject.SetActiveSafely(p2: true);
 				break;
 			}
 		}
 	}
 
-	public void UpdateItemByChapterId(int _1, Vector2 _1)
+	public void UpdateItemByChapterId(int p1, Vector2 p2)
 	{
-		m_pivot = _1;
+		m_pivot = p2;
 		m_hasYongBing = false;
-		gameObject.SetActiveSafely(_1: false);
-		if (IsChapterHasYongBing(_1))
+		gameObject.SetActiveSafely(p2: false);
+		if (IsChapterHasYongBing(p1))
 		{
 			m_hasYongBing = true;
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 		}
 	}
 
-	private bool IsChapterHasYongBing(int _1)
+	private bool IsChapterHasYongBing(int p1)
 	{
-		ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(_1);
+		ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(p1);
 		if (configDataRiftChapterInfo == null)
 		{
 			return false;
@@ -75,7 +75,7 @@ public class RiftYongBingButtonUIController : UIControllerBase
 		return false;
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
 		if (m_hasYongBing)
 		{

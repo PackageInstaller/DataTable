@@ -67,61 +67,61 @@ internal class GamePlotSubEntryYiWenItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(GamePlotSubEntryYiWenDisplayItem _1)
+	public void UpdateView(GamePlotSubEntryYiWenDisplayItem p1)
 	{
-		if (_1 == null || _1.ItemInfo == null)
+		if (p1 == null || p1.ItemInfo == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		m_itemInfo = _1.ItemInfo;
-		m_catalogId = _1.CatalogInfoId;
-		UpdateTexts(_1.ItemInfo);
-		UpdateProgress(_1.CatalogInfoId);
-		RefreshRedPoint(_1.TabId);
+		m_itemInfo = p1.ItemInfo;
+		m_catalogId = p1.CatalogInfoId;
+		UpdateTexts(p1.ItemInfo);
+		UpdateProgress(p1.CatalogInfoId);
+		RefreshRedPoint(p1.TabId);
 	}
 
-	private void UpdateTexts(ConfigDataStorySumItemInfo _1)
+	private void UpdateTexts(ConfigDataStorySumItemInfo p1)
 	{
-		m_titleTagText.SetTextSafely(_1.SubBorderTag);
-		m_bottomTagText.SetTextSafely(_1.SubBottomTag);
-		int p = _1.JumpGameFunType.get_Item(0).P1;
-		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(p);
-		if (configDataCardPoolInfo != null && configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024dxD(p, out var _))
+		m_titleTagText.SetTextSafely(p1.SubBorderTag);
+		m_bottomTagText.SetTextSafely(p1.SubBottomTag);
+		int p2 = p1.JumpGameFunType.get_Item(0).P1;
+		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(p2);
+		if (configDataCardPoolInfo != null && configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024fyD(p2, out var _))
 		{
-			m_borderGroup.SetActiveSafely(_1: true);
+			m_borderGroup.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_borderGroup.SetActiveSafely(!string.IsNullOrEmpty(_1.SubBorderTag) && GameStaticVar.gamePlayer._0024zWD(p) > GameStaticVar.playerContext.GetCurrServerTime());
+			m_borderGroup.SetActiveSafely(!string.IsNullOrEmpty(p1.SubBorderTag) && GameStaticVar.gamePlayer._0024byD(p2) > GameStaticVar.playerContext.GetCurrServerTime());
 		}
-		if (m_bannerImage != null && !string.IsNullOrEmpty(_1.SubSmallBGImage))
+		if (m_bannerImage != null && !string.IsNullOrEmpty(p1.SubSmallBGImage))
 		{
-			m_bannerImage.SetSpriteSafely(AssetUtility.GetSprite(_1.SubSmallBGImage));
+			m_bannerImage.SetSpriteSafely(AssetUtility.GetSprite(p1.SubSmallBGImage));
 		}
-		if (m_greyImage != null && !string.IsNullOrEmpty(_1.SubSmallBGImage))
+		if (m_greyImage != null && !string.IsNullOrEmpty(p1.SubSmallBGImage))
 		{
-			m_greyImage.SetSpriteSafely(AssetUtility.GetSprite(_1.SubSmallBGImage));
+			m_greyImage.SetSpriteSafely(AssetUtility.GetSprite(p1.SubSmallBGImage));
 		}
 	}
 
-	private void UpdateProgress(int _1)
+	private void UpdateProgress(int p1)
 	{
-		int _2 = 0;
-		int _3 = 0;
-		GameStaticVar.gamePlayer._0024WcD(_1, out _2, out _3);
-		float num = ((_2 == 0) ? 0f : ((float)_3 / (float)_2));
+		int p2 = 0;
+		int p3 = 0;
+		GameStaticVar.gamePlayer._0024YdD(p1, out p2, out p3);
+		float num = ((p2 == 0) ? 0f : ((float)p3 / (float)p2));
 		m_progress.value = num;
 		m_progressText.SetTextSafely($"{Mathf.FloorToInt(num * 100f)}%");
 	}
 
-	private void RefreshRedPoint(int _1)
+	private void RefreshRedPoint(int p1)
 	{
 		if (m_redPoint != null)
 		{
-			m_redPoint._0024hpb(0, _1, _1: false);
-			m_redPoint._0024hpb(1, ItemInfoId, _1: false);
-			m_redPoint._0024Fpb();
+			m_redPoint._0024OPb(0, p1, p3: false);
+			m_redPoint._0024OPb(1, ItemInfoId, p3: false);
+			m_redPoint._0024nPb();
 		}
 	}
 

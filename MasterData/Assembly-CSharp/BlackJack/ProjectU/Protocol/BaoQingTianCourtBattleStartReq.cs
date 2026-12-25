@@ -44,11 +44,11 @@ public sealed class BaoQingTianCourtBattleStartReq : IMessage<BaoQingTianCourtBa
 	}
 
 	[DebuggerNonUserCode]
-	public BaoQingTianCourtBattleStartReq(BaoQingTianCourtBattleStartReq _1)
+	public BaoQingTianCourtBattleStartReq(BaoQingTianCourtBattleStartReq p1)
 		: this()
 	{
-		CaseId_ = _1.CaseId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CaseId_ = p1.CaseId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class BaoQingTianCourtBattleStartReq : IMessage<BaoQingTianCourtBa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BaoQingTianCourtBattleStartReq);
+		return Equals(p1 as BaoQingTianCourtBattleStartReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BaoQingTianCourtBattleStartReq _1)
+	public bool Equals(BaoQingTianCourtBattleStartReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CaseId != _1.CaseId)
+		if (CaseId != p1.CaseId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class BaoQingTianCourtBattleStartReq : IMessage<BaoQingTianCourtBa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CaseId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CaseId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CaseId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class BaoQingTianCourtBattleStartReq : IMessage<BaoQingTianCourtBa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BaoQingTianCourtBattleStartReq _1)
+	public void MergeFrom(BaoQingTianCourtBattleStartReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CaseId != 0)
+			if (p1.CaseId != 0)
 			{
-				CaseId = _1.CaseId;
+				CaseId = p1.CaseId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				CaseId = _1.ReadInt32();
+				CaseId = p1.ReadInt32();
 			}
 		}
 	}

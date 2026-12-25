@@ -10,10 +10,10 @@ public sealed class TaiWuXiShuaiCricketIdentifyNetTask : NetWorkTaskBase<TaiWuXi
 
 	public TaiWuXiShuaiIdentifyResult IdentifyResult { get; private set; }
 
-	public TaiWuXiShuaiCricketIdentifyNetTask(int _1, long _1)
+	public TaiWuXiShuaiCricketIdentifyNetTask(int p1, long p2)
 	{
-		m_entryId = _1;
-		m_cricketUid = _1;
+		m_entryId = p1;
+		m_cricketUid = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -33,12 +33,12 @@ public sealed class TaiWuXiShuaiCricketIdentifyNetTask : NetWorkTaskBase<TaiWuXi
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnAck(int _1, TaiWuXiShuaiIdentifyResult _1)
+	private void OnAck(int p1, TaiWuXiShuaiIdentifyResult p2)
 	{
-		if (_1 == null || (_1.EntryId == m_entryId && _1.SourceCricketUid == m_cricketUid))
+		if (p2 == null || (p2.EntryId == m_entryId && p2.SourceCricketUid == m_cricketUid))
 		{
-			Result = _1;
-			IdentifyResult = _1;
+			Result = p1;
+			IdentifyResult = p2;
 			OnTransactionComplete();
 		}
 	}

@@ -44,14 +44,14 @@ public class SoulFilterPlanRenameUIController : UIControllerBase
 		m_confirmBtn.onClick.AddListener(OnConfirmBtnClick);
 	}
 
-	public void ShowOrCloseEffect(bool _1)
+	public void ShowOrCloseEffect(bool p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Open" : "Close");
+		m_mainStateCtrl.SetToUIStateExtra(p1 ? "Open" : "Close");
 	}
 
 	private void OnCloseBtnClick()
 	{
-		ShowOrCloseEffect(_1: false);
+		ShowOrCloseEffect(p1: false);
 	}
 
 	private void OnConfirmBtnClick()
@@ -63,13 +63,13 @@ public class SoulFilterPlanRenameUIController : UIControllerBase
 		}
 	}
 
-	public void UpdatePanelInfo(string _1)
+	public void UpdatePanelInfo(string p1)
 	{
-		m_inputField.text = _1;
+		m_inputField.text = p1;
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulFilterPlanTip5);
-			m_countTxt.text = string.Format(format, projectUPlayerContext.GamePlayer._0024tcD().Count(), ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SoulFilterPlanMaxCount));
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulFilterPlanTip5);
+			m_countTxt.text = string.Format(format, projectUPlayerContext.GamePlayer._0024vdD().Count(), ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SoulFilterPlanMaxCount));
 		}
 	}
 }

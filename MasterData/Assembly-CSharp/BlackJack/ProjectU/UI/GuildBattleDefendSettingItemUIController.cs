@@ -82,7 +82,7 @@ public class GuildBattleDefendSettingItemUIController : UIControllerBase
 
 	public void Init()
 	{
-		m_scrollItemCtrl.Init(this, _1: false);
+		m_scrollItemCtrl.Init(this, p2: false);
 		EventOnSelectButtonClick = null;
 		EventOnEditButtonClick = null;
 		EventOnCancelButtonClick = null;
@@ -102,20 +102,20 @@ public class GuildBattleDefendSettingItemUIController : UIControllerBase
 		m_fetterPreviewCtrl.Init();
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollItemCtrl = m_scrollItemCtrl;
-		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, _1);
+		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, p1);
 	}
 
-	public void RefreshItem(int _1, bool _1 = true)
+	public void RefreshItem(int p1, bool p2 = true)
 	{
 		if (m_isInit)
 		{
-			bool flag = _1 == Index;
+			bool flag = p1 == Index;
 			if (m_isSelect != flag)
 			{
-				UpdateItem(m_formationInfo, m_canEditFormation, flag, m_isManagerMode, _1);
+				UpdateItem(m_formationInfo, m_canEditFormation, flag, m_isManagerMode, p2);
 			}
 		}
 	}
@@ -125,15 +125,15 @@ public class GuildBattleDefendSettingItemUIController : UIControllerBase
 		m_expansionStateCtrl.SetToUIStateExtra("Empty");
 	}
 
-	public void UpdateItem(GuildBattleDefFormationSimpleInfo _1, bool _1, bool _1, bool _1, bool _1 = true)
+	public void UpdateItem(GuildBattleDefFormationSimpleInfo p1, bool p2, bool p3, bool p4, bool p5 = true)
 	{
 		m_isInit = true;
-		m_formationInfo = _1;
-		m_selfFormation = _1 != null && _1.DeployerSummary.UserId == GameStaticVar.gamePlayer._0024ojD();
-		m_canEditFormation = _1;
-		m_isSelect = _1 && !_1;
-		m_isManagerMode = _1;
-		m_isSet = _1 != null;
+		m_formationInfo = p1;
+		m_selfFormation = p1 != null && p1.DeployerSummary.UserId == GameStaticVar.gamePlayer._0024qkD();
+		m_canEditFormation = p2;
+		m_isSelect = p3 && !p4;
+		m_isManagerMode = p4;
+		m_isSet = p1 != null;
 		bool flag = (m_isManagerMode ? m_isSet : (m_isSet && m_isSelect));
 		if (flag)
 		{
@@ -146,7 +146,7 @@ public class GuildBattleDefendSettingItemUIController : UIControllerBase
 			m_expansionStateCtrl.SetToUIStateExtra("Unselect");
 			m_foldItemCtrl.UpdateItem(Index, m_formationInfo, m_canEditFormation, m_isSelect, m_isManagerMode);
 		}
-		m_heightCtrl.ExpendItem(flag, _1, m_expansionItemObj, m_foldItemObj);
+		m_heightCtrl.ExpendItem(flag, p5, m_expansionItemObj, m_foldItemObj);
 	}
 
 	private void OnEditButtonClick()
@@ -181,11 +181,11 @@ public class GuildBattleDefendSettingItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnSwapButtonClick(bool _1)
+	private void OnSwapButtonClick(bool p1)
 	{
 		if (EventOnSwapButtonClick != null)
 		{
-			EventOnSwapButtonClick(_1, (m_formationInfo != null) ? m_formationInfo.Index : Index);
+			EventOnSwapButtonClick(p1, (m_formationInfo != null) ? m_formationInfo.Index : Index);
 		}
 	}
 

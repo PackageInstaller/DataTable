@@ -32,7 +32,7 @@ public sealed class WaitingTimeInfo : IMessage<WaitingTimeInfo>, IMessage, IEqua
 	public static MessageParser<WaitingTimeInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(228);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(233);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -95,14 +95,14 @@ public sealed class WaitingTimeInfo : IMessage<WaitingTimeInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public WaitingTimeInfo(WaitingTimeInfo _1)
+	public WaitingTimeInfo(WaitingTimeInfo p1)
 		: this()
 	{
-		WaitingTime_ = _1.WaitingTime_;
-		Min_ = _1.Min_;
-		Max_ = _1.Max_;
-		Range_ = _1.Range_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		WaitingTime_ = p1.WaitingTime_;
+		Min_ = p1.Min_;
+		Max_ = p1.Max_;
+		Range_ = p1.Range_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class WaitingTimeInfo : IMessage<WaitingTimeInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as WaitingTimeInfo);
+		return Equals(p1 as WaitingTimeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(WaitingTimeInfo _1)
+	public bool Equals(WaitingTimeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (WaitingTime != _1.WaitingTime)
+		if (WaitingTime != p1.WaitingTime)
 		{
 			return false;
 		}
-		if (Min != _1.Min)
+		if (Min != p1.Min)
 		{
 			return false;
 		}
-		if (Max != _1.Max)
+		if (Max != p1.Max)
 		{
 			return false;
 		}
-		if (Range != _1.Range)
+		if (Range != p1.Range)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class WaitingTimeInfo : IMessage<WaitingTimeInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (WaitingTime != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(WaitingTime);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(WaitingTime);
 		}
 		if (Min != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Min);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Min);
 		}
 		if (Max != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Max);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Max);
 		}
 		if (Range != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Range);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Range);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class WaitingTimeInfo : IMessage<WaitingTimeInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(WaitingTimeInfo _1)
+	public void MergeFrom(WaitingTimeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.WaitingTime != 0)
+			if (p1.WaitingTime != 0)
 			{
-				WaitingTime = _1.WaitingTime;
+				WaitingTime = p1.WaitingTime;
 			}
-			if (_1.Min != 0)
+			if (p1.Min != 0)
 			{
-				Min = _1.Min;
+				Min = p1.Min;
 			}
-			if (_1.Max != 0)
+			if (p1.Max != 0)
 			{
-				Max = _1.Max;
+				Max = p1.Max;
 			}
-			if (_1.Range != 0)
+			if (p1.Range != 0)
 			{
-				Range = _1.Range;
+				Range = p1.Range;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				WaitingTime = _1.ReadInt32();
+				WaitingTime = p1.ReadInt32();
 				break;
 			case 16u:
-				Min = _1.ReadInt32();
+				Min = p1.ReadInt32();
 				break;
 			case 24u:
-				Max = _1.ReadInt32();
+				Max = p1.ReadInt32();
 				break;
 			case 32u:
-				Range = _1.ReadInt32();
+				Range = p1.ReadInt32();
 				break;
 			}
 		}

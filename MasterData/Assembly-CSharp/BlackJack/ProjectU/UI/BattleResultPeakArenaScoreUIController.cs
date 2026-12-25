@@ -23,15 +23,15 @@ public class BattleResultPeakArenaScoreUIController : UIControllerBase
 
 	private const float m_lerpTime = 0.5f;
 
-	public void Ready(int _1)
+	public void Ready(int p1)
 	{
-		m_curScore = _1;
-		SetScoreText(_1);
+		m_curScore = p1;
+		SetScoreText(p1);
 	}
 
-	public void Play(int _1)
+	public void Play(int p1)
 	{
-		m_tarScore = _1;
+		m_tarScore = p1;
 		if (m_tarScore != m_curScore)
 		{
 			m_isStart = true;
@@ -43,9 +43,9 @@ public class BattleResultPeakArenaScoreUIController : UIControllerBase
 		}
 	}
 
-	public void SetScoreText(int _1)
+	public void SetScoreText(int p1)
 	{
-		m_text.text = _1.ToString();
+		m_text.text = p1.ToString();
 	}
 
 	private void Update()

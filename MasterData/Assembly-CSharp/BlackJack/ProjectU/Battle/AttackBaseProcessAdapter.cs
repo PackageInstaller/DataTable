@@ -165,8 +165,8 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 
 	protected override void OnPrepareGetClip()
 	{
-		int num = m_attackProcess.m_owner._0024AFC();
-		m_attacker = BattleSceneActorManager.Instance.GetSceneActor(num);
+		int p = m_attackProcess.m_owner._0024wgC();
+		m_attacker = BattleSceneActorManager.Instance.GetSceneActor(p);
 		m_skillAdapter = GetParentOf(ProcessType.ProcessType_SkillHead) as SkillProcessAdapter;
 		if (GetParentOf(ProcessType.ProcessType_SkillPipelineBegin) is SkillPipelineProcessAdapter skillPipelineProcessAdapter)
 		{
@@ -186,41 +186,41 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		m_dramaHandler.Init(this);
 	}
 
-	protected override void OnCollectStaticResources(BattleResourcePlan _1)
+	protected override void OnCollectStaticResources(BattleResourcePlan p1)
 	{
-		base.OnCollectStaticResources(_1);
-		if (_1 != null && m_attackProcess != null && m_attackProcess.m_owner != null && m_skillInfo != null)
+		base.OnCollectStaticResources(p1);
+		if (p1 != null && m_attackProcess != null && m_attackProcess.m_owner != null && m_skillInfo != null)
 		{
-			int num = m_attackProcess.m_owner._0024AFC();
+			int num = m_attackProcess.m_owner._0024wgC();
 			m_attacker = BattleSceneActorManager.Instance.GetSceneActor(num);
 			m_skillAdapter = GetParentOf(ProcessType.ProcessType_SkillHead) as SkillProcessAdapter;
 			m_skillAdapterForTarget = (GetParentOf(ProcessType.ProcessType_SkillPipelineBegin) as SkillPipelineProcessAdapter)?.skillAdapter;
 			m_dramaBehavior = GetDramaBehavior();
-			_1.SetContext(m_skillInfo.ID, num);
-			new BattleResourceCollectContext(num).AddDramaBehavior(_1, m_dramaBehavior, GetType().Name);
+			p1.SetContext(m_skillInfo.ID, num);
+			new BattleResourceCollectContext(num).AddDramaBehavior(p1, m_dramaBehavior, GetType().Name);
 		}
 	}
 
-	protected override void OnCollectRuntimeResources(BattleResourcePlan _1)
+	protected override void OnCollectRuntimeResources(BattleResourcePlan p1)
 	{
-		if (_1 != null && m_attackProcess != null && m_attackProcess.m_owner != null && (isScenePerformance || needShowAnimation))
+		if (p1 != null && m_attackProcess != null && m_attackProcess.m_owner != null && (isScenePerformance || needShowAnimation))
 		{
-			int num = m_attackProcess.m_owner._0024AFC();
-			_1.SetContext((m_skillInfo != null) ? m_skillInfo.ID : 0, num);
+			int num = m_attackProcess.m_owner._0024wgC();
+			p1.SetContext((m_skillInfo != null) ? m_skillInfo.ID : 0, num);
 			BattleResourceCollectContext battleResourceCollectContext = new BattleResourceCollectContext(num);
-			battleResourceCollectContext.AddDramaBehavior(_1, m_dramaBehavior, GetType().Name);
-			m_dramaHandler.CollectBattleResources(battleResourceCollectContext, _1);
+			battleResourceCollectContext.AddDramaBehavior(p1, m_dramaBehavior, GetType().Name);
+			m_dramaHandler.CollectBattleResources(battleResourceCollectContext, p1);
 		}
 	}
 
 	protected virtual ConfigDataDramaBehavior GetDramaBehavior()
 	{
-		ConfigDataCharacterShowInfo configDataCharacterShowInfo = null;
+		ConfigDataCharacterShowInfo p = null;
 		if (m_attacker != null && m_attacker.BattleActorInfo != null)
 		{
-			configDataCharacterShowInfo = m_attacker.BattleActorInfo.CharacterShowInfo;
+			p = m_attacker.BattleActorInfo.CharacterShowInfo;
 		}
-		m_dramaBehaviourId = BattleHelper._0024zub(configDataCharacterShowInfo, m_skillInfo, m_attackProcess.Type, m_attackProcess);
+		m_dramaBehaviourId = BattleHelper._0024Gvb(p, m_skillInfo, m_attackProcess.Type, m_attackProcess);
 		return ConfigDataLoader.Instance.GetConfigDataDramaBehavior(m_dramaBehaviourId);
 	}
 
@@ -262,7 +262,7 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		if (dramaWrap == null)
 		{
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ((m_attacker != null && m_attacker.BattleActorInfo != null) ? m_attacker.BattleActorInfo.CharacterShowInfo : null);
-			Debug.LogError($"找不到Drama: {((m_dramaBehavior != null) ? m_dramaBehavior.Animation : m_dramaBehaviourId.ToString())}, SkillId: {m_skillInfo.ID}, AttackType: {m_attackProcess.Type}, ActorId: {((m_attacker != null) ? m_attacker.ActorId : 0)}, ConfigId: {((m_attackProcess.m_owner != null) ? m_attackProcess.m_owner._0024QFC() : 0)}, CharacterShowId: {configDataCharacterShowInfo?.ID ?? 0}, ResPath: {((configDataCharacterShowInfo != null) ? configDataCharacterShowInfo.ResPath : string.Empty)}, DramaBehaviorId: {m_dramaBehaviourId}");
+			Debug.LogError($"找不到Drama: {((m_dramaBehavior != null) ? m_dramaBehavior.Animation : m_dramaBehaviourId.ToString())}, SkillId: {m_skillInfo.ID}, AttackType: {m_attackProcess.Type}, ActorId: {((m_attacker != null) ? m_attacker.ActorId : 0)}, ConfigId: {((m_attackProcess.m_owner != null) ? m_attackProcess.m_owner._0024mGC() : 0)}, CharacterShowId: {configDataCharacterShowInfo?.ID ?? 0}, ResPath: {((configDataCharacterShowInfo != null) ? configDataCharacterShowInfo.ResPath : string.Empty)}, DramaBehaviorId: {m_dramaBehaviourId}");
 			return false;
 		}
 		return !BattleStaticVar.isSkippingBattlePerformance;
@@ -299,7 +299,7 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		{
 			return null;
 		}
-		return m_attacker.DramaContainer._0024oub(m_dramaBehavior.Animation);
+		return m_attacker.DramaContainer._0024VUb(m_dramaBehavior.Animation);
 	}
 
 	protected virtual ProcessClip GetOtherProcessClip()
@@ -315,15 +315,15 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		return parallelProcessClip;
 	}
 
-	protected ProcessClip GetTriggeredProcessClip(ActionProcess _1)
+	protected ProcessClip GetTriggeredProcessClip(ActionProcess p1)
 	{
 		SequenceProcessClip sequenceProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<SequenceProcessClip>();
-		ProcessClip processClip = CreateProcessClipInternal(_1, m_attackProcess);
-		sequenceProcessClip.Add(processClip);
+		ProcessClip p2 = CreateProcessClipInternal(p1, m_attackProcess);
+		sequenceProcessClip.Add(p2);
 		ParallelProcessClip parallelProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<ParallelProcessClip>();
 		for (int i = 0; i < m_processList.Count; i++)
 		{
-			if (m_processList.get_Item(i).m_trigerByProcessId == _1.m_id)
+			if (m_processList.get_Item(i).m_trigerByProcessId == p1.m_id)
 			{
 				parallelProcessClip.Add(GetTriggeredProcessClip(m_processList.get_Item(i)));
 			}
@@ -332,10 +332,10 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		return sequenceProcessClip;
 	}
 
-	protected ProcessClip GetLastDramaFinishClip(ProcessClip _1)
+	protected ProcessClip GetLastDramaFinishClip(ProcessClip p1)
 	{
 		SequenceProcessClip sequenceProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<SequenceProcessClip>();
-		sequenceProcessClip.Add(_1);
+		sequenceProcessClip.Add(p1);
 		sequenceProcessClip.Add(GetPreEndClip());
 		sequenceProcessClip.Add(GetOtherProcessClip());
 		sequenceProcessClip.Add(GetEndProcessClip());
@@ -362,9 +362,9 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		{
 			return false;
 		}
-		BattleTeamType battleTeamType = nextAttackProcess.m_owner._0024GFC()._0024hHA();
-		BattleTeamType battleTeamType2 = FindActionProcess<ActionProcessAttackBase>().m_owner._0024GFC()._0024hHA();
-		return !TeamUtility.IsFriendTeamType(battleTeamType, battleTeamType2);
+		BattleTeamType p = nextAttackProcess.m_owner._0024cGC()._0024VHA();
+		BattleTeamType p2 = FindActionProcess<ActionProcessAttackBase>().m_owner._0024cGC()._0024VHA();
+		return !TeamUtility.IsFriendTeamType(p, p2);
 	}
 
 	protected AttackBaseProcessAdapter GetNextAttackActionProcessAdapter()
@@ -408,38 +408,38 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		return null;
 	}
 
-	public virtual float GetOnHitMoveLength(int _1)
+	public virtual float GetOnHitMoveLength(int p1)
 	{
 		return 0f;
 	}
 
-	public bool HasExpStatus(FightLogicFlag _1)
+	public bool HasExpStatus(FightLogicFlag p1)
 	{
-		if (_1 == FightLogicFlag.FightLogicFlag_NearDeath && FindActionProcessByProcessType(ProcessType.ProcessType_Dead) != null)
+		if (p1 == FightLogicFlag.FightLogicFlag_NearDeath && FindActionProcessByProcessType(ProcessType.ProcessType_Dead) != null)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public ProcessClip CreateProcessClipInternal(ActionProcess _1, ActionProcessAttackBase _1)
+	public ProcessClip CreateProcessClipInternal(ActionProcess p1, ActionProcessAttackBase p2)
 	{
 		ActionProcessClip actionProcessClip = null;
-		switch (_1.Type)
+		switch (p1.Type)
 		{
 		case ProcessType.ProcessType_Heal:
 		{
 			HealProcessClip healProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<HealProcessClip>();
-			healProcessClip.isHandledBefore = m_dramaHandler.IsProcessHandled(_1);
+			healProcessClip.isHandledBefore = m_dramaHandler.IsProcessHandled(p1);
 			actionProcessClip = healProcessClip;
 			break;
 		}
 		case ProcessType.ProcessType_OnHit:
 		{
 			OnHitProcessClip onHitProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<OnHitProcessClip>();
-			onHitProcessClip.skillId = _1.m_skillId;
+			onHitProcessClip.skillId = p2.m_skillId;
 			onHitProcessClip.skipWaitPerformance = isFastPerformance;
-			onHitProcessClip.isHandledBefore = m_dramaHandler.IsProcessHandled(_1);
+			onHitProcessClip.isHandledBefore = m_dramaHandler.IsProcessHandled(p1);
 			onHitProcessClip.attackAdapter = this;
 			actionProcessClip = onHitProcessClip;
 			break;
@@ -447,8 +447,8 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		case ProcessType.ProcessType_Dead:
 		{
 			DeadProcessClip deadProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<DeadProcessClip>();
-			deadProcessClip.skillId = _1.m_skillId;
-			deadProcessClip.attackSign = _1.m_changeedSign ?? m_skillInfo.ActorSign;
+			deadProcessClip.skillId = p2.m_skillId;
+			deadProcessClip.attackSign = p2.m_changeedSign ?? m_skillInfo.ActorSign;
 			deadProcessClip.attackAdapter = this;
 			deadProcessClip.skipHandle = m_nextAttackProcessAdapter != null;
 			actionProcessClip = deadProcessClip;
@@ -457,7 +457,7 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		case ProcessType.ProcessType_AttachBuf:
 		{
 			AttachBufProcessClip attachBufProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<AttachBufProcessClip>();
-			attachBufProcessClip.skillId = _1.m_skillId;
+			attachBufProcessClip.skillId = p2.m_skillId;
 			attachBufProcessClip.skipWaitEffect = isFastPerformance;
 			attachBufProcessClip.attackAdapter = this;
 			actionProcessClip = attachBufProcessClip;
@@ -467,35 +467,35 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		{
 			SummonProcessClip summonProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<SummonProcessClip>();
 			summonProcessClip.overrideEfxId = ((m_dramaBehavior != null) ? m_dramaBehavior.SummonEffect : 0);
-			summonProcessClip.isHandledBefore = m_dramaHandler.IsProcessHandled(_1);
+			summonProcessClip.isHandledBefore = m_dramaHandler.IsProcessHandled(p1);
 			actionProcessClip = summonProcessClip;
 			break;
 		}
 		case ProcessType.ProcessType_Teleport:
 		{
 			TeleportProcessClip teleportProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<TeleportProcessClip>();
-			teleportProcessClip.isHandledBefore = m_dramaHandler.IsProcessHandled(_1);
+			teleportProcessClip.isHandledBefore = m_dramaHandler.IsProcessHandled(p1);
 			actionProcessClip = teleportProcessClip;
 			break;
 		}
 		case ProcessType.ProcessType_PassiveMove:
 		{
 			PassiveMoveProcessClip passiveMoveProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<PassiveMoveProcessClip>();
-			passiveMoveProcessClip.isHandledBefore = m_dramaHandler.IsProcessHandled(_1);
+			passiveMoveProcessClip.isHandledBefore = m_dramaHandler.IsProcessHandled(p1);
 			actionProcessClip = passiveMoveProcessClip;
 			break;
 		}
 		case ProcessType.ProcessType_ExchangePosition:
 		{
 			ExchangePositionProcessClip exchangePositionProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<ExchangePositionProcessClip>();
-			exchangePositionProcessClip.isHandledBefore = m_dramaHandler.IsProcessHandled(_1);
+			exchangePositionProcessClip.isHandledBefore = m_dramaHandler.IsProcessHandled(p1);
 			actionProcessClip = exchangePositionProcessClip;
 			break;
 		}
 		}
 		if (actionProcessClip != null)
 		{
-			actionProcessClip.SetActionProcess(_1);
+			actionProcessClip.SetActionProcess(p1);
 			actionProcessClip.isScenePerformance = isScenePerformance;
 			if (actionProcessClip is SummonProcessClip { isHandledBefore: false } summonProcessClip2)
 			{
@@ -503,7 +503,7 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 			}
 			return actionProcessClip;
 		}
-		return ActionProcessFactory.CreateProcessClip(_1);
+		return ActionProcessFactory.CreateProcessClip(p1);
 	}
 
 	protected float GetActionsInterval()
@@ -527,7 +527,7 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 						flag = false;
 						break;
 					}
-					ProcessType processType = BattleHelper._0024Yub(actGroup2.m_actsList.get_Item(num).m_actType);
+					ProcessType processType = BattleHelper._0024gvb(actGroup2.m_actsList.get_Item(num).m_actType);
 					ActionProcessAttackBase actionProcessAttackBase = child.FindActionProcess<ActionProcessAttackBase>();
 					if (actionProcessAttackBase != null && actionProcessAttackBase.Type != ProcessType.ProcessType_CooperateAttack)
 					{
@@ -549,7 +549,7 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 			{
 				for (int i = 0; i < actGroup.m_actsList.Count; i++)
 				{
-					if (BattleHelper._0024Yub(actGroup.m_actsList.get_Item(i).m_actType) == m_attackProcess.Type)
+					if (BattleHelper._0024gvb(actGroup.m_actsList.get_Item(i).m_actType) == m_attackProcess.Type)
 					{
 						return actGroup.m_actsList.get_Item(i).m_delayTime;
 					}
@@ -559,19 +559,19 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		return 0f;
 	}
 
-	protected ProcessClip GetVoiceClip(string _1)
+	protected ProcessClip GetVoiceClip(string p1)
 	{
 		if (m_attacker == null)
 		{
 			return null;
 		}
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return null;
 		}
 		return GetCallbackClip(() =>
 		{
-			AudioPlayUtility.Play3DSound(_1, m_attacker.soundRoot);
+			AudioPlayUtility.Play3DSound(p1, m_attacker.soundRoot);
 		});
 	}
 
@@ -605,16 +605,16 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		return GetVoiceClip(text);
 	}
 
-	public void RegisterEnd(Action _1)
+	public void RegisterEnd(Action p1)
 	{
-		m_actionOnEnd = _1;
+		m_actionOnEnd = p1;
 	}
 
-	public override void TransferActionProcessByProcessType(ProcessType _1, List<ActionProcess> _1, bool _1 = false, bool _1 = false)
+	public override void TransferActionProcessByProcessType(ProcessType p1, List<ActionProcess> p2, bool p3 = false, bool p4 = false)
 	{
-		if (_1)
+		if (p4)
 		{
-			base.TransferActionProcessByProcessType(_1, _1, _1, _1: true);
+			base.TransferActionProcessByProcessType(p1, p2, p3, p4: true);
 		}
 	}
 
@@ -624,27 +624,27 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 		{
 			return;
 		}
-		m_dramaWrap = m_attacker.DramaContainer._0024oub(m_dramaBehavior.Animation);
+		m_dramaWrap = m_attacker.DramaContainer._0024VUb(m_dramaBehavior.Animation);
 		if (!(m_dramaWrap == null) || string.IsNullOrEmpty(m_dramaBehavior.Path))
 		{
 			return;
 		}
-		if (!Singleton<BattleResourceScheduler>.Instance.TryGetResource<GameObject>(m_dramaBehavior.Path, out var ))
+		if (!Singleton<BattleResourceScheduler>.Instance.TryGetResource<GameObject>(m_dramaBehavior.Path, out var p))
 		{
 			Singleton<BattleResourceScheduler>.Instance.LogSyncFallback(m_dramaBehavior.Path, "AttackBaseProcessAdapter.InitDramaWrap");
-			 = ResourceManager.Instance.LoadAssetSync<GameObject>(m_dramaBehavior.Path);
-			Singleton<BattleResourceScheduler>.Instance.RegisterSyncResource(m_dramaBehavior.Path, );
+			p = ResourceManager.Instance.LoadAssetSync<GameObject>(m_dramaBehavior.Path);
+			Singleton<BattleResourceScheduler>.Instance.RegisterSyncResource(m_dramaBehavior.Path, p);
 		}
-		if (!( != null))
+		if (!(p != null))
 		{
 			return;
 		}
 		if (string.IsNullOrEmpty(m_dramaBehavior.Animation))
 		{
-			m_dramaWrap = .GetComponent<DramaSequenceAnimationWrap>();
+			m_dramaWrap = p.GetComponent<DramaSequenceAnimationWrap>();
 			return;
 		}
-		DramaSequenceAnimationWrap[] componentsInChildren = .GetComponentsInChildren<DramaSequenceAnimationWrap>();
+		DramaSequenceAnimationWrap[] componentsInChildren = p.GetComponentsInChildren<DramaSequenceAnimationWrap>();
 		foreach (DramaSequenceAnimationWrap dramaSequenceAnimationWrap in componentsInChildren)
 		{
 			if (dramaSequenceAnimationWrap.name == m_dramaBehavior.Animation)
@@ -653,6 +653,6 @@ public class AttackBaseProcessAdapter : BlockProcessAdapter
 				break;
 			}
 		}
-		m_attacker.DramaContainer._0024Oub(m_dramaBehavior.Animation, m_dramaWrap);
+		m_attacker.DramaContainer._0024wUb(m_dramaBehavior.Animation, m_dramaWrap);
 	}
 }

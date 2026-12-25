@@ -30,27 +30,27 @@ public class AtlasFrontUIController : UIControllerBase
 	{
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshAtlasDetailToggle(EAtlasDetailToggle _1)
+	public void RefreshAtlasDetailToggle(EAtlasDetailToggle p1)
 	{
-		bool flag = _1 == EAtlasDetailToggle.HeroDetail;
-		bool flag2 = _1 == EAtlasDetailToggle.EnchantmentDetail || _1 == EAtlasDetailToggle.EnchantmentRecommandHero;
+		bool flag = p1 == EAtlasDetailToggle.HeroDetail;
+		bool flag2 = p1 == EAtlasDetailToggle.EnchantmentDetail || p1 == EAtlasDetailToggle.EnchantmentRecommandHero;
 		CommonUIStateController switchStateCtrl = m_switchStateCtrl;
-		string text;
+		string p2;
 		if (flag)
 		{
-			text = "HeroDetail";
+			p2 = "HeroDetail";
 		}
 		else
 		{
-			text = (flag2 ? "JeweryDetail" : "BookFrontImage");
+			p2 = (flag2 ? "JeweryDetail" : "BookFrontImage");
 		}
-		switchStateCtrl.SetToUIStateExtra(text, false, false);
+		switchStateCtrl.SetToUIStateExtra(p2, p2: false, p3: false);
 		m_heroDetailToggleButton.SetActiveSafely(flag);
 		m_enchantmentDetailToggleButton.SetActiveSafely(flag2);
 		m_recommandHeroToggleButton.SetActiveSafely(flag2);
@@ -60,9 +60,9 @@ public class AtlasFrontUIController : UIControllerBase
 		}
 		if (flag2)
 		{
-			m_enchantmentDetailStateCtrl.SetToUIStateExtra((_1 == EAtlasDetailToggle.EnchantmentDetail) ? "JeweryEffect" : "RecommandHero");
-			m_enchantmentDetailToggleButton.GetComponent<CommonUIStateController>().SetToUIStateExtra((_1 == EAtlasDetailToggle.EnchantmentDetail) ? "Normal" : "Unavailable");
-			m_recommandHeroToggleButton.GetComponent<CommonUIStateController>().SetToUIStateExtra((_1 == EAtlasDetailToggle.EnchantmentRecommandHero) ? "Normal" : "Unavailable");
+			m_enchantmentDetailStateCtrl.SetToUIStateExtra((p1 == EAtlasDetailToggle.EnchantmentDetail) ? "JeweryEffect" : "RecommandHero");
+			m_enchantmentDetailToggleButton.GetComponent<CommonUIStateController>().SetToUIStateExtra((p1 == EAtlasDetailToggle.EnchantmentDetail) ? "Normal" : "Unavailable");
+			m_recommandHeroToggleButton.GetComponent<CommonUIStateController>().SetToUIStateExtra((p1 == EAtlasDetailToggle.EnchantmentRecommandHero) ? "Normal" : "Unavailable");
 		}
 	}
 }

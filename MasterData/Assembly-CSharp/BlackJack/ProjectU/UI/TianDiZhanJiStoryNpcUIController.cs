@@ -46,10 +46,10 @@ public class TianDiZhanJiStoryNpcUIController : UIControllerBase
 		}
 	}
 
-	public void SetPos(Vector2 _1, int _1)
+	public void SetPos(Vector2 p1, int p2)
 	{
-		transform.localPosition = _1;
-		transform.SetLocalScaleX(-_1);
+		transform.localPosition = p1;
+		transform.SetLocalScaleX(-p2);
 	}
 
 	public Vector2 GetPos()
@@ -66,24 +66,24 @@ public class TianDiZhanJiStoryNpcUIController : UIControllerBase
 		return 1;
 	}
 
-	public void PlayAnim(string _1, bool _1 = true, Action _1 = null)
+	public void PlayAnim(string p1, bool p2 = true, Action p3 = null)
 	{
 		if ((bool)m_actor)
 		{
-			m_actor.Play(_1, 0.2f, _1, _1);
+			m_actor.Play(p1, 0.2f, p2, p3);
 		}
 	}
 
-	public void ShowBubble(int _1, GameObject _1)
+	public void ShowBubble(int p1, GameObject p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		if (m_bubbleObj == null || m_bubbleObj.name != _1.name)
+		if (m_bubbleObj == null || m_bubbleObj.name != p2.name)
 		{
 			ClearBubble();
-			m_bubbleObj = GameObjectInstanteUtil.Instantiate(_1, transform);
+			m_bubbleObj = GameObjectInstanteUtil.Instantiate(p2, transform);
 			m_bubbleStateCtrl = m_bubbleObj.GetComponent<CommonUIStateController>();
 			m_bubbleBtn = m_bubbleObj.GetComponentInChildren<Button>();
 			if ((bool)m_bubbleBtn)
@@ -105,11 +105,11 @@ public class TianDiZhanJiStoryNpcUIController : UIControllerBase
 		}
 	}
 
-	public void HideBubble(bool _1 = true)
+	public void HideBubble(bool p1 = true)
 	{
 		if ((bool)m_bubbleStateCtrl)
 		{
-			m_bubbleStateCtrl.SetToUIStateExtra("Close", !_1, _1);
+			m_bubbleStateCtrl.SetToUIStateExtra("Close", !p1, p1);
 		}
 	}
 

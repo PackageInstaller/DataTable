@@ -105,15 +105,15 @@ public sealed class ProBossChallengeExEntryInfo : IMessage<ProBossChallengeExEnt
 	}
 
 	[DebuggerNonUserCode]
-	public ProBossChallengeExEntryInfo(ProBossChallengeExEntryInfo _1)
+	public ProBossChallengeExEntryInfo(ProBossChallengeExEntryInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		SweepTimes_ = _1.SweepTimes_;
-		NormalBestResult_ = ((_1.NormalBestResult_ != null) ? _1.NormalBestResult_.Clone() : null);
-		ChallengeBestResult_ = ((_1.ChallengeBestResult_ != null) ? _1.ChallengeBestResult_.Clone() : null);
-		LevelInfos_ = _1.LevelInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		SweepTimes_ = p1.SweepTimes_;
+		NormalBestResult_ = ((p1.NormalBestResult_ != null) ? p1.NormalBestResult_.Clone() : null);
+		ChallengeBestResult_ = ((p1.ChallengeBestResult_ != null) ? p1.ChallengeBestResult_.Clone() : null);
+		LevelInfos_ = p1.LevelInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ProBossChallengeExEntryInfo : IMessage<ProBossChallengeExEnt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBossChallengeExEntryInfo);
+		return Equals(p1 as ProBossChallengeExEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBossChallengeExEntryInfo _1)
+	public bool Equals(ProBossChallengeExEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (SweepTimes != _1.SweepTimes)
+		if (SweepTimes != p1.SweepTimes)
 		{
 			return false;
 		}
-		if (!object.Equals(NormalBestResult, _1.NormalBestResult))
+		if (!object.Equals(NormalBestResult, p1.NormalBestResult))
 		{
 			return false;
 		}
-		if (!object.Equals(ChallengeBestResult, _1.ChallengeBestResult))
+		if (!object.Equals(ChallengeBestResult, p1.ChallengeBestResult))
 		{
 			return false;
 		}
-		if (!LevelInfos_.Equals(_1.LevelInfos_))
+		if (!LevelInfos_.Equals(p1.LevelInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ProBossChallengeExEntryInfo : IMessage<ProBossChallengeExEnt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (SweepTimes != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SweepTimes);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SweepTimes);
 		}
 		if (NormalBestResult_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(NormalBestResult);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(NormalBestResult);
 		}
 		if (ChallengeBestResult_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(ChallengeBestResult);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(ChallengeBestResult);
 		}
-		LevelInfos_.WriteTo(_1, _repeated_LevelInfos_codec);
+		LevelInfos_.WriteTo(p1, _repeated_LevelInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,73 +255,73 @@ public sealed class ProBossChallengeExEntryInfo : IMessage<ProBossChallengeExEnt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBossChallengeExEntryInfo _1)
+	public void MergeFrom(ProBossChallengeExEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Id != 0)
+		if (p1.Id != 0)
 		{
-			Id = _1.Id;
+			Id = p1.Id;
 		}
-		if (_1.SweepTimes != 0)
+		if (p1.SweepTimes != 0)
 		{
-			SweepTimes = _1.SweepTimes;
+			SweepTimes = p1.SweepTimes;
 		}
-		if (_1.NormalBestResult_ != null)
+		if (p1.NormalBestResult_ != null)
 		{
 			if (NormalBestResult_ == null)
 			{
 				NormalBestResult_ = new ProBossChallengeExResultInfo();
 			}
-			NormalBestResult.MergeFrom(_1.NormalBestResult);
+			NormalBestResult.MergeFrom(p1.NormalBestResult);
 		}
-		if (_1.ChallengeBestResult_ != null)
+		if (p1.ChallengeBestResult_ != null)
 		{
 			if (ChallengeBestResult_ == null)
 			{
 				ChallengeBestResult_ = new ProBossChallengeExResultInfo();
 			}
-			ChallengeBestResult.MergeFrom(_1.ChallengeBestResult);
+			ChallengeBestResult.MergeFrom(p1.ChallengeBestResult);
 		}
-		LevelInfos_.Add(_1.LevelInfos_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		LevelInfos_.Add(p1.LevelInfos_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				SweepTimes = _1.ReadInt32();
+				SweepTimes = p1.ReadInt32();
 				break;
 			case 26u:
 				if (NormalBestResult_ == null)
 				{
 					NormalBestResult_ = new ProBossChallengeExResultInfo();
 				}
-				_1.ReadMessage(NormalBestResult_);
+				p1.ReadMessage(NormalBestResult_);
 				break;
 			case 34u:
 				if (ChallengeBestResult_ == null)
 				{
 					ChallengeBestResult_ = new ProBossChallengeExResultInfo();
 				}
-				_1.ReadMessage(ChallengeBestResult_);
+				p1.ReadMessage(ChallengeBestResult_);
 				break;
 			case 42u:
-				LevelInfos_.AddEntriesFrom(_1, _repeated_LevelInfos_codec);
+				LevelInfos_.AddEntriesFrom(p1, _repeated_LevelInfos_codec);
 				break;
 			}
 		}

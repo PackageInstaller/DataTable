@@ -16,8 +16,8 @@ public class ActionProcessTimeLine : ActionProcess
 
 	public bool m_isLoopMode;
 
-	public ActionProcessTimeLine(int _1)
-		: base(_1)
+	public ActionProcessTimeLine(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_TimeLine;
 	}

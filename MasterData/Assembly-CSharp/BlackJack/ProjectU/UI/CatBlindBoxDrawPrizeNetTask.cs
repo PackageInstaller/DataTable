@@ -19,11 +19,11 @@ public class CatBlindBoxDrawPrizeNetTask : ProjectUNetWorkTansactionTask
 
 	public List<BagItem> RewardItems { get; private set; }
 
-	public CatBlindBoxDrawPrizeNetTask(int _1, int _1, int _1)
+	public CatBlindBoxDrawPrizeNetTask(int p1, int p2, int p3)
 	{
-		m_machineId = _1;
-		m_prizePoolId = _1;
-		m_count = _1;
+		m_machineId = p1;
+		m_prizePoolId = p2;
+		m_count = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -54,11 +54,11 @@ public class CatBlindBoxDrawPrizeNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnPinBallSlotMachineAck(int _1, IDictionary<int, int> _1, IList<BagItem> _1)
+	private void OnPinBallSlotMachineAck(int p1, IDictionary<int, int> p2, IList<BagItem> p3)
 	{
-		Result = _1;
-		PrizeInfos = _1;
-		RewardItems = _1.ToList();
+		Result = p1;
+		PrizeInfos = p2;
+		RewardItems = p3.ToList();
 		OnTransactionComplete();
 	}
 }

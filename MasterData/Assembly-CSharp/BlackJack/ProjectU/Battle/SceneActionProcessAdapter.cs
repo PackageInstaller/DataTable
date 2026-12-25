@@ -18,7 +18,7 @@ public class SceneActionProcessAdapter : WrapProcessAdapter
 		SequenceProcessClip sequenceProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<SequenceProcessClip>();
 		sequenceProcessClip.Add(CallbackProcessClip.Create(() =>
 		{
-			battleInstance._0024vwA(begin.m_bigBloodBossId.Value);
+			battleInstance._0024pWA(begin.m_bigBloodBossId.Value);
 		}));
 		sequenceProcessClip.Add(base.OnGetClip());
 		return sequenceProcessClip;

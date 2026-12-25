@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SoulFilterPlanExportUITask(string _1) : UITask(typeof(SoulFilterPlanExportUITask).Name)
+public class SoulFilterPlanExportUITask(string p1) : UITask(typeof(SoulFilterPlanExportUITask).Name)
 {
 	private string m_key;
 
@@ -42,29 +42,29 @@ public class SoulFilterPlanExportUITask(string _1) : UITask(typeof(SoulFilterPla
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SoulFilterPlanExportUITask StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static SoulFilterPlanExportUITask StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SoulFilterPlanExportUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as SoulFilterPlanExportUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(SoulFilterPlanExportUITask).Name);
+		return UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2) as SoulFilterPlanExportUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -97,20 +97,20 @@ public class SoulFilterPlanExportUITask(string _1) : UITask(typeof(SoulFilterPla
 		m_mainCtrl.UpdatePanelInfo(flag);
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnShareBtnClick(UIControllerBase _1)
+	private void OnShareBtnClick(UIControllerBase p1)
 	{
 		SoulFilterPlanExportNetWork soulFilterPlanExportNetWork = new SoulFilterPlanExportNetWork(m_mainCtrl.SelectIdxs);
 		soulFilterPlanExportNetWork.EventOnStop += (Task task) =>
@@ -130,16 +130,16 @@ public class SoulFilterPlanExportUITask(string _1) : UITask(typeof(SoulFilterPla
 		soulFilterPlanExportNetWork.Start();
 	}
 
-	private void OnCopyBtnClick(UIControllerBase _1)
+	private void OnCopyBtnClick(UIControllerBase p1)
 	{
 		UniClipboard.SetText(m_key);
-		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CopyToClipboard));
+		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_CopyToClipboard));
 		OnBackButtonClick(null);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()

@@ -2,18 +2,18 @@ namespace BlackJack.ProjectU.Common;
 
 public class DebugUtility
 {
-	public static void _0024qdb(string _1, params object[] _1)
+	public static void _0024VDb(string p1, params object[] p2)
 	{
-		Debug.Log(string.Format(_1, _1));
+		Debug.Log(string.Format(p1, p2));
 	}
 
-	public static void _0024Qdb(string _1, params object[] _1)
+	public static void _0024wDb(string p1, params object[] p2)
 	{
-		Debug.LogWarningFormat(_1, _1);
+		Debug.LogWarningFormat(p1, p2);
 	}
 
-	public static void _0024rdb(string _1, params object[] _1)
+	public static void _0024WDb(string p1, params object[] p2)
 	{
-		Debug.LogErrorFormat(_1, _1);
+		Debug.LogErrorFormat(p1, p2);
 	}
 }

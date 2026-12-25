@@ -95,14 +95,14 @@ public sealed class ProBotGameBattleDisplayCharInfo : IMessage<ProBotGameBattleD
 	}
 
 	[DebuggerNonUserCode]
-	public ProBotGameBattleDisplayCharInfo(ProBotGameBattleDisplayCharInfo _1)
+	public ProBotGameBattleDisplayCharInfo(ProBotGameBattleDisplayCharInfo p1)
 		: this()
 	{
-		CharId_ = _1.CharId_;
-		Damage_ = _1.Damage_;
-		BeDamaged_ = _1.BeDamaged_;
-		Heal_ = _1.Heal_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharId_ = p1.CharId_;
+		Damage_ = p1.Damage_;
+		BeDamaged_ = p1.BeDamaged_;
+		Heal_ = p1.Heal_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProBotGameBattleDisplayCharInfo : IMessage<ProBotGameBattleD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBotGameBattleDisplayCharInfo);
+		return Equals(p1 as ProBotGameBattleDisplayCharInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBotGameBattleDisplayCharInfo _1)
+	public bool Equals(ProBotGameBattleDisplayCharInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (Damage != _1.Damage)
+		if (Damage != p1.Damage)
 		{
 			return false;
 		}
-		if (BeDamaged != _1.BeDamaged)
+		if (BeDamaged != p1.BeDamaged)
 		{
 			return false;
 		}
-		if (Heal != _1.Heal)
+		if (Heal != p1.Heal)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProBotGameBattleDisplayCharInfo : IMessage<ProBotGameBattleD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharId);
 		}
 		if (Damage != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Damage);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Damage);
 		}
 		if (BeDamaged != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BeDamaged);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BeDamaged);
 		}
 		if (Heal != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Heal);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Heal);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProBotGameBattleDisplayCharInfo : IMessage<ProBotGameBattleD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBotGameBattleDisplayCharInfo _1)
+	public void MergeFrom(ProBotGameBattleDisplayCharInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.Damage != 0)
+			if (p1.Damage != 0)
 			{
-				Damage = _1.Damage;
+				Damage = p1.Damage;
 			}
-			if (_1.BeDamaged != 0)
+			if (p1.BeDamaged != 0)
 			{
-				BeDamaged = _1.BeDamaged;
+				BeDamaged = p1.BeDamaged;
 			}
-			if (_1.Heal != 0)
+			if (p1.Heal != 0)
 			{
-				Heal = _1.Heal;
+				Heal = p1.Heal;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 16u:
-				Damage = _1.ReadInt32();
+				Damage = p1.ReadInt32();
 				break;
 			case 24u:
-				BeDamaged = _1.ReadInt32();
+				BeDamaged = p1.ReadInt32();
 				break;
 			case 32u:
-				Heal = _1.ReadInt32();
+				Heal = p1.ReadInt32();
 				break;
 			}
 		}

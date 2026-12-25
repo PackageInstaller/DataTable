@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface ISouShenDataContainer : ISouShenDataContainerBase
 {
-	void _0024efD(int _1);
+	void _0024ggD(int p1);
 
-	void _0024EfD(SouShenCardGroupInfo _1);
+	void _0024GgD(SouShenCardGroupInfo p1);
 
-	bool _0024ffD(int _1, out SouShenExploreClientData _1);
+	bool _0024hgD(int p1, out SouShenExploreClientData p2);
 
-	void _0024FfD(SouShenCardPoolInfo _1);
+	void _0024HgD(SouShenCardPoolInfo p1);
 }

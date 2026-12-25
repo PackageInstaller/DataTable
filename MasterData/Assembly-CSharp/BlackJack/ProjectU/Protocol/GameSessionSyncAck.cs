@@ -88,14 +88,14 @@ public sealed class GameSessionSyncAck : IMessage<GameSessionSyncAck>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public GameSessionSyncAck(GameSessionSyncAck _1)
+	public GameSessionSyncAck(GameSessionSyncAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		GameSessionId_ = _1.GameSessionId_;
-		ServerStepNum_ = _1.ServerStepNum_;
-		ProBattleCommands_ = _1.ProBattleCommands_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		GameSessionId_ = p1.GameSessionId_;
+		ServerStepNum_ = p1.ServerStepNum_;
+		ProBattleCommands_ = p1.ProBattleCommands_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class GameSessionSyncAck : IMessage<GameSessionSyncAck>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GameSessionSyncAck);
+		return Equals(p1 as GameSessionSyncAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GameSessionSyncAck _1)
+	public bool Equals(GameSessionSyncAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (GameSessionId != _1.GameSessionId)
+		if (GameSessionId != p1.GameSessionId)
 		{
 			return false;
 		}
-		if (ServerStepNum != _1.ServerStepNum)
+		if (ServerStepNum != p1.ServerStepNum)
 		{
 			return false;
 		}
-		if (!ProBattleCommands_.Equals(_1.ProBattleCommands_))
+		if (!ProBattleCommands_.Equals(p1.ProBattleCommands_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class GameSessionSyncAck : IMessage<GameSessionSyncAck>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (GameSessionId != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteUInt64(GameSessionId);
+			p1.WriteRawTag(16);
+			p1.WriteUInt64(GameSessionId);
 		}
 		if (ServerStepNum != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ServerStepNum);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ServerStepNum);
 		}
-		ProBattleCommands_.WriteTo(_1, _repeated_ProBattleCommands_codec);
+		ProBattleCommands_.WriteTo(p1, _repeated_ProBattleCommands_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,49 +220,49 @@ public sealed class GameSessionSyncAck : IMessage<GameSessionSyncAck>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GameSessionSyncAck _1)
+	public void MergeFrom(GameSessionSyncAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.GameSessionId != 0L)
+			if (p1.GameSessionId != 0L)
 			{
-				GameSessionId = _1.GameSessionId;
+				GameSessionId = p1.GameSessionId;
 			}
-			if (_1.ServerStepNum != 0)
+			if (p1.ServerStepNum != 0)
 			{
-				ServerStepNum = _1.ServerStepNum;
+				ServerStepNum = p1.ServerStepNum;
 			}
-			ProBattleCommands_.Add(_1.ProBattleCommands_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ProBattleCommands_.Add(p1.ProBattleCommands_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				GameSessionId = _1.ReadUInt64();
+				GameSessionId = p1.ReadUInt64();
 				break;
 			case 24u:
-				ServerStepNum = _1.ReadInt32();
+				ServerStepNum = p1.ReadInt32();
 				break;
 			case 34u:
-				ProBattleCommands_.AddEntriesFrom(_1, _repeated_ProBattleCommands_codec);
+				ProBattleCommands_.AddEntriesFrom(p1, _repeated_ProBattleCommands_codec);
 				break;
 			}
 		}

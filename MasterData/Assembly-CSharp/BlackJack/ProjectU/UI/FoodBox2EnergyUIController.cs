@@ -76,20 +76,20 @@ public class FoodBox2EnergyUIController : UIControllerBase
 		m_confirmBtn.AddClickListener(OnConfirmBtnClick);
 	}
 
-	public void UpdateView(int _1 = 1)
+	public void UpdateView(int p1 = 1)
 	{
-		int num = GameStaticVar.gamePlayer._0024AID();
-		int num2 = GameStaticVar.gamePlayer._0024ziD();
+		int num = GameStaticVar.gamePlayer._0024CJD();
+		int num2 = GameStaticVar.gamePlayer._0024bJD();
 		m_foodBoxValue.SetTextSafely($"{num2}/{num}");
-		int num3 = GameStaticVar.gamePlayer._0024YiD();
-		int num4 = GameStaticVar.gamePlayer._0024aID();
+		int num3 = GameStaticVar.gamePlayer._0024AJD();
+		int num4 = GameStaticVar.gamePlayer._0024cJD();
 		m_energyValue.SetTextSafely($"{num3}/{num4}");
 		m_countSlider.minValue = 1f;
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_BoxEnergySingleMoveMax);
 		m_countSlider.maxValue = Math.Max(1, Mathf.Min(num2, configDataConfigableConstInt));
 		m_minText.SetTextSafely(1);
 		m_maxText.SetTextSafely(Math.Max(1, (int)m_countSlider.maxValue));
-		m_countSlider.value = Math.Min(_1, m_countSlider.maxValue);
+		m_countSlider.value = Math.Min(p1, m_countSlider.maxValue);
 		m_exchangeValue.SetTextSafely((int)m_countSlider.value);
 		string arg = UIUtility.TimeSpanToString(new TimeSpan(0, 0, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_EnergyBoxRegainTimeInterval)));
 		m_refreshTimeTip.SetTextSafely(string.Format(StringTableId.StringTableId_FoodBoxEnergyRefreshTip.GetString().Replace("\\n", "\n"), arg, num));
@@ -98,19 +98,19 @@ public class FoodBox2EnergyUIController : UIControllerBase
 
 	private void UpdateFlushTime()
 	{
-		int num = GameStaticVar.gamePlayer._0024AID();
-		int num2 = GameStaticVar.gamePlayer._0024ziD();
-		if (GameStaticVar.gamePlayer._0024BID() && num2 < num)
+		int num = GameStaticVar.gamePlayer._0024CJD();
+		int num2 = GameStaticVar.gamePlayer._0024bJD();
+		if (GameStaticVar.gamePlayer._0024DJD() && num2 < num)
 		{
-			DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
-			DateTime dateTime2 = GameStaticVar.gamePlayer._0024bID().AddSeconds(ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_EnergyBoxRegainTimeInterval));
+			DateTime dateTime = GameStaticVar.gamePlayer._0024PUd();
+			DateTime dateTime2 = GameStaticVar.gamePlayer._0024dJD().AddSeconds(ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_EnergyBoxRegainTimeInterval));
 			string text = ((dateTime2 > dateTime) ? UIUtility.TimeSpanToStringDay2(dateTime2 - dateTime) : "00:00:00");
 			m_nextRefreshTime.SetTextSafely(StringTableId.StringTableId_NextFoodBoxRefreshTime.GetString() + " " + text);
-			m_nextRefreshTime.SetActiveSafely(_1: true);
+			m_nextRefreshTime.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_nextRefreshTime.SetActiveSafely(_1: false);
+			m_nextRefreshTime.SetActiveSafely(p2: false);
 		}
 		int num3 = (int)Math.Ceiling(5f * (float)num2 / (float)num);
 		m_foodCountState.SetToUIStateExtra(num3.ToString());
@@ -120,7 +120,7 @@ public class FoodBox2EnergyUIController : UIControllerBase
 	public void UpdateBtnState()
 	{
 		m_maxBtnState.SetToUIStateExtra((m_countSlider.value < m_countSlider.maxValue) ? "Normal" : "Grey");
-		bool flag = (float)GameStaticVar.gamePlayer._0024ziD() >= m_countSlider.value && m_countSlider.value <= m_countSlider.maxValue;
+		bool flag = (float)GameStaticVar.gamePlayer._0024bJD() >= m_countSlider.value && m_countSlider.value <= m_countSlider.maxValue;
 		m_confirmBtnState.SetToUIStateExtra(flag ? "Normal" : "Grey");
 	}
 
@@ -137,9 +137,9 @@ public class FoodBox2EnergyUIController : UIControllerBase
 		}
 	}
 
-	private void OnSliderValueChange(float _1)
+	private void OnSliderValueChange(float p1)
 	{
-		m_exchangeValue.SetTextSafely((int)_1);
+		m_exchangeValue.SetTextSafely((int)p1);
 		UpdateBtnState();
 	}
 

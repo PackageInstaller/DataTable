@@ -61,12 +61,12 @@ public sealed class ProClimbTowerWayPointInitInfo : IMessage<ProClimbTowerWayPoi
 	}
 
 	[DebuggerNonUserCode]
-	public ProClimbTowerWayPointInitInfo(ProClimbTowerWayPointInitInfo _1)
+	public ProClimbTowerWayPointInitInfo(ProClimbTowerWayPointInitInfo p1)
 		: this()
 	{
-		WayPointId_ = _1.WayPointId_;
-		InitEventId_ = _1.InitEventId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		WayPointId_ = p1.WayPointId_;
+		InitEventId_ = p1.InitEventId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProClimbTowerWayPointInitInfo : IMessage<ProClimbTowerWayPoi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProClimbTowerWayPointInitInfo);
+		return Equals(p1 as ProClimbTowerWayPointInitInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProClimbTowerWayPointInitInfo _1)
+	public bool Equals(ProClimbTowerWayPointInitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (WayPointId != _1.WayPointId)
+		if (WayPointId != p1.WayPointId)
 		{
 			return false;
 		}
-		if (InitEventId != _1.InitEventId)
+		if (InitEventId != p1.InitEventId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProClimbTowerWayPointInitInfo : IMessage<ProClimbTowerWayPoi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (WayPointId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(WayPointId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(WayPointId);
 		}
 		if (InitEventId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(InitEventId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(InitEventId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProClimbTowerWayPointInitInfo : IMessage<ProClimbTowerWayPoi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProClimbTowerWayPointInitInfo _1)
+	public void MergeFrom(ProClimbTowerWayPointInitInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.WayPointId != 0)
+			if (p1.WayPointId != 0)
 			{
-				WayPointId = _1.WayPointId;
+				WayPointId = p1.WayPointId;
 			}
-			if (_1.InitEventId != 0)
+			if (p1.InitEventId != 0)
 			{
-				InitEventId = _1.InitEventId;
+				InitEventId = p1.InitEventId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				WayPointId = _1.ReadInt32();
+				WayPointId = p1.ReadInt32();
 				break;
 			case 16u:
-				InitEventId = _1.ReadInt32();
+				InitEventId = p1.ReadInt32();
 				break;
 			}
 		}

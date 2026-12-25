@@ -92,11 +92,11 @@ public class BuddhaAffixInBattleUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_ourAffixBtn.OnClick.AddListener(() =>
 		{
-			OnAffixToggleClick(_1: true);
+			OnAffixToggleClick(p1: true);
 		});
 		m_enemyAffixBtn.OnClick.AddListener(() =>
 		{
-			OnAffixToggleClick(_1: false);
+			OnAffixToggleClick(p1: false);
 		});
 		m_sortButton.OnClick.AddListener(() =>
 		{
@@ -104,7 +104,7 @@ public class BuddhaAffixInBattleUIController : UIControllerBase
 		});
 		m_sealButton.OnClick.AddListener(OnOpenBtnClick);
 		m_closeBtn.OnClick.AddListener(OnCloseBtnClick);
-		m_itemPrefab.SetActiveSafely(_1: false);
+		m_itemPrefab.SetActiveSafely(p2: false);
 		m_mainUIState = GetComponent<CommonUIStateController>();
 		m_itemPool = new GameObjectPool<InBattleAffixItemUIController>();
 		m_itemPool.Setup(m_itemPrefab, m_content);
@@ -114,42 +114,42 @@ public class BuddhaAffixInBattleUIController : UIControllerBase
 	{
 		m_isOpenUI = false;
 		m_isShowOurAffix = false;
-		m_currentLevelId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_currentLevelId = GameStaticVar.gamePlayer._0024KKd(0);
 		if (m_currentLevelId != 0)
 		{
-			m_buddhaLevelInfo = GameStaticVar.gamePlayer._0024OKD(m_currentLevelId);
+			m_buddhaLevelInfo = GameStaticVar.gamePlayer._0024QLD(m_currentLevelId);
 			m_isdefaultSort = true;
 			m_sortedOutAffixs = m_buddhaLevelInfo.CurSelectedOurAffixIds.ToList();
 			m_sortedEnemyAffixs = m_buddhaLevelInfo.CurSelectedEnemyAffixIds.ToList();
-			m_sortedEnemyAffixs.Sort((int num3, int num5) =>
+			m_sortedEnemyAffixs.Sort((int p1, int p2) =>
 			{
-				int num2 = BuddhaHelper._0024snB(m_currentLevelId, num3);
-				int num4 = BuddhaHelper._0024snB(m_currentLevelId, num5);
-				return Mathf.Clamp(num2 - num4, -1, 1);
+				int num2 = BuddhaHelper._0024AoB(m_currentLevelId, p1);
+				int num3 = BuddhaHelper._0024AoB(m_currentLevelId, p2);
+				return Mathf.Clamp(num2 - num3, -1, 1);
 			});
 			ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(m_currentLevelId);
 			ConfigDataBuddhaLevelGroupInfo configDataBuddhaLevelGroupInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaLevelGroupInfo(configDataBuddhaAffixLevelInfo.Group);
-			m_titleText.text = ConfigDataUtils._0024MGb(configDataBuddhaLevelGroupInfo.NameStrKey);
-			int num = BuddhaHelper._0024RnB(m_currentLevelId, m_sortedEnemyAffixs);
+			m_titleText.text = ConfigDataUtils._0024Shb(configDataBuddhaLevelGroupInfo.NameStrKey);
+			int num = BuddhaHelper._0024aoB(m_currentLevelId, m_sortedEnemyAffixs);
 			m_difficultyText.text = num.ToString();
-			m_listObj.SetActiveSafely(_1: false);
+			m_listObj.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void ShowOrHideUIByBattleUILayoutEnum(BattleUILayoutEnum _1)
+	public void ShowOrHideUIByBattleUILayoutEnum(BattleUILayoutEnum p1)
 	{
-		bool flag = _1 == BattleUILayoutEnum.BasicCommonButton || _1 == BattleUILayoutEnum.Actor_Skill;
-		this.SetActiveSafely(flag);
+		bool p2 = p1 == BattleUILayoutEnum.BasicCommonButton || p1 == BattleUILayoutEnum.Actor_Skill;
+		this.SetActiveSafely(p2);
 	}
 
-	public void ShowUI(bool _1, bool _1)
+	public void ShowUI(bool p1, bool p2)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			if (m_isOpenUI)
 			{
-				m_mainUIState.SetToUIStateExtra("Show", _1);
-				m_scrollRootUIState.SetToUIStateExtra("CloseList", _1);
+				m_mainUIState.SetToUIStateExtra("Show", p2);
+				m_scrollRootUIState.SetToUIStateExtra("CloseList", p2);
 				m_isOpenUI = false;
 			}
 			if (m_checkClick != null)
@@ -162,8 +162,8 @@ public class BuddhaAffixInBattleUIController : UIControllerBase
 		SwitchAffixTypeAndRefreshUI(m_isShowOurAffix);
 		if (!m_isOpenUI)
 		{
-			m_mainUIState.SetToUIStateExtra("Close", _1);
-			m_scrollRootUIState.SetToUIStateExtra("ShowList", _1);
+			m_mainUIState.SetToUIStateExtra("Close", p2);
+			m_scrollRootUIState.SetToUIStateExtra("ShowList", p2);
 			m_isOpenUI = true;
 		}
 		if (m_checkClick != null)
@@ -173,11 +173,11 @@ public class BuddhaAffixInBattleUIController : UIControllerBase
 		m_checkClick = StartCoroutine(CheckClickCoroutine());
 	}
 
-	private void SwitchAffixTypeAndRefreshUI(bool _1)
+	private void SwitchAffixTypeAndRefreshUI(bool p1)
 	{
 		m_itemPool.Deactive();
-		m_sortButton.SetActiveSafely(!_1);
-		m_isShowOurAffix = _1;
+		m_sortButton.SetActiveSafely(!p1);
+		m_isShowOurAffix = p1;
 		List<int> list = null;
 		if (m_isdefaultSort)
 		{
@@ -189,40 +189,40 @@ public class BuddhaAffixInBattleUIController : UIControllerBase
 		}
 		if (list.Count == 0)
 		{
-			m_tipsText.SetActiveSafely(_1: true);
+			m_tipsText.SetActiveSafely(p2: true);
 			return;
 		}
-		m_tipsText.SetActiveSafely(_1: false);
+		m_tipsText.SetActiveSafely(p2: false);
 		m_ScrollView.ScrollToTop();
 		foreach (int item in list)
 		{
-			m_itemPool.Allocate().Show(m_currentLevelId, item, _1);
+			m_itemPool.Allocate().Show(m_currentLevelId, item, p1);
 		}
 	}
 
-	private void OnAffixToggleClick(bool _1)
+	private void OnAffixToggleClick(bool p1)
 	{
-		m_ourAffixBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(_1 ? "Light" : "Normal");
-		m_enemyAffixBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(_1 ? "Normal" : "Light");
-		SwitchAffixTypeAndRefreshUI(_1);
+		m_ourAffixBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(p1 ? "Light" : "Normal");
+		m_enemyAffixBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(p1 ? "Normal" : "Light");
+		SwitchAffixTypeAndRefreshUI(p1);
 	}
 
-	private void SwitchSortType(bool _1)
+	private void SwitchSortType(bool p1)
 	{
-		m_isdefaultSort = _1;
+		m_isdefaultSort = p1;
 		SwitchAffixTypeAndRefreshUI(m_isShowOurAffix);
-		m_sortBtnText.text = (_1 ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_FuTuChengTipsSortBtnDefault) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_FuTuChengTipsSortBtnDifficulty));
+		m_sortBtnText.text = (p1 ? ConfigDataUtils._0024thb(StringTableId.StringTableId_FuTuChengTipsSortBtnDefault) : ConfigDataUtils._0024thb(StringTableId.StringTableId_FuTuChengTipsSortBtnDifficulty));
 	}
 
 	private void OnOpenBtnClick()
 	{
 		OnAffixToggleClick(m_isShowOurAffix);
-		ShowUI(true, false);
+		ShowUI(p1: true, p2: false);
 	}
 
 	private void OnCloseBtnClick()
 	{
-		ShowUI(false, false);
+		ShowUI(p1: false, p2: false);
 	}
 
 	private IEnumerator CheckClickCoroutine()
@@ -265,7 +265,7 @@ public class BuddhaAffixInBattleUIController : UIControllerBase
 			}
 			if (!flag)
 			{
-				ShowUI(false, false);
+				ShowUI(p1: false, p2: false);
 			}
 		}
 	}

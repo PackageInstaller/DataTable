@@ -6,14 +6,14 @@ namespace BlackJack.ProjectU.Guild.Client;
 
 public class GuildMissionDataSection : GuildMissionDataSectionBase, IGuildDataSection, IGuildSelfDataSectionBase
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		ProGuildMissionDSInfo proGuildMissionDSInfo = _1 as ProGuildMissionDSInfo;
+		ProGuildMissionDSInfo proGuildMissionDSInfo = p1 as ProGuildMissionDSInfo;
 		foreach (ProGuildMissionInfo missionInfo in proGuildMissionDSInfo.MissionInfos)
 		{
-			m_guildMissionInfos.Add(PBTransformer._0024kAB(missionInfo));
+			m_guildMissionInfos.Add(PBTransformer._0024RbB(missionInfo));
 		}
-		_0024Kcb((ushort)proGuildMissionDSInfo.Version, (ushort)proGuildMissionDSInfo.Version);
+		_0024PCb((ushort)proGuildMissionDSInfo.Version, (ushort)proGuildMissionDSInfo.Version);
 	}
 }

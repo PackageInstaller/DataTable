@@ -95,14 +95,14 @@ public sealed class PVPLobbyRoomJoinAck : IMessage<PVPLobbyRoomJoinAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public PVPLobbyRoomJoinAck(PVPLobbyRoomJoinAck _1)
+	public PVPLobbyRoomJoinAck(PVPLobbyRoomJoinAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		RoomId_ = _1.RoomId_;
-		RoomInfo_ = ((_1.RoomInfo_ != null) ? _1.RoomInfo_.Clone() : null);
-		BattleMode_ = _1.BattleMode_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		RoomId_ = p1.RoomId_;
+		RoomInfo_ = ((p1.RoomInfo_ != null) ? p1.RoomInfo_.Clone() : null);
+		BattleMode_ = p1.BattleMode_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class PVPLobbyRoomJoinAck : IMessage<PVPLobbyRoomJoinAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PVPLobbyRoomJoinAck);
+		return Equals(p1 as PVPLobbyRoomJoinAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PVPLobbyRoomJoinAck _1)
+	public bool Equals(PVPLobbyRoomJoinAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (RoomId != _1.RoomId)
+		if (RoomId != p1.RoomId)
 		{
 			return false;
 		}
-		if (!object.Equals(RoomInfo, _1.RoomInfo))
+		if (!object.Equals(RoomInfo, p1.RoomInfo))
 		{
 			return false;
 		}
-		if (BattleMode != _1.BattleMode)
+		if (BattleMode != p1.BattleMode)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class PVPLobbyRoomJoinAck : IMessage<PVPLobbyRoomJoinAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (RoomId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RoomId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RoomId);
 		}
 		if (RoomInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(RoomInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(RoomInfo);
 		}
 		if (BattleMode != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BattleMode);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BattleMode);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,61 +237,61 @@ public sealed class PVPLobbyRoomJoinAck : IMessage<PVPLobbyRoomJoinAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PVPLobbyRoomJoinAck _1)
+	public void MergeFrom(PVPLobbyRoomJoinAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.RoomId != 0)
+		if (p1.RoomId != 0)
 		{
-			RoomId = _1.RoomId;
+			RoomId = p1.RoomId;
 		}
-		if (_1.RoomInfo_ != null)
+		if (p1.RoomInfo_ != null)
 		{
 			if (RoomInfo_ == null)
 			{
 				RoomInfo_ = new ProPVPLobbyRoomBaseInfo();
 			}
-			RoomInfo.MergeFrom(_1.RoomInfo);
+			RoomInfo.MergeFrom(p1.RoomInfo);
 		}
-		if (_1.BattleMode != 0)
+		if (p1.BattleMode != 0)
 		{
-			BattleMode = _1.BattleMode;
+			BattleMode = p1.BattleMode;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 32u:
-				RoomId = _1.ReadInt32();
+				RoomId = p1.ReadInt32();
 				break;
 			case 42u:
 				if (RoomInfo_ == null)
 				{
 					RoomInfo_ = new ProPVPLobbyRoomBaseInfo();
 				}
-				_1.ReadMessage(RoomInfo_);
+				p1.ReadMessage(RoomInfo_);
 				break;
 			case 48u:
-				BattleMode = _1.ReadInt32();
+				BattleMode = p1.ReadInt32();
 				break;
 			}
 		}

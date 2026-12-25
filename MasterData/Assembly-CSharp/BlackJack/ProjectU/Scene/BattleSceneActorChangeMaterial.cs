@@ -67,9 +67,9 @@ public class BattleSceneActorChangeMaterial : MonoBehaviour
 
 	private ActorBase SceneActor { get; set; }
 
-	public void Init(ActorBase _1)
+	public void Init(ActorBase p1)
 	{
-		SceneActor = _1;
+		SceneActor = p1;
 		if (mMeshRenderer == null)
 		{
 			mMeshRenderer = GetComponent<Renderer>();
@@ -106,16 +106,16 @@ public class BattleSceneActorChangeMaterial : MonoBehaviour
 		EnableMeshRender();
 	}
 
-	public void EventOnChangeMaterial(SceneActorMaterialHandle.ActorMaterialType _1, float _1, params object[] _1)
+	public void EventOnChangeMaterial(SceneActorMaterialHandle.ActorMaterialType p1, float p2, params object[] p3)
 	{
 		m_oldMaterialState = m_curMaterialState;
-		m_curMaterialState = _1;
-		switch (_1)
+		m_curMaterialState = p1;
+		switch (p1)
 		{
 		case SceneActorMaterialHandle.ActorMaterialType.Normal:
 			if (m_oldMaterialState == SceneActorMaterialHandle.ActorMaterialType.Transparent)
 			{
-				ExitTransprent(_1, ImmediatelyToNormal);
+				ExitTransprent(p2, ImmediatelyToNormal);
 			}
 			else
 			{
@@ -125,7 +125,7 @@ public class BattleSceneActorChangeMaterial : MonoBehaviour
 		case SceneActorMaterialHandle.ActorMaterialType.ActionEndGray:
 			if (m_oldMaterialState == SceneActorMaterialHandle.ActorMaterialType.Transparent)
 			{
-				ExitTransprent(_1, ImmediatelyToActionEndGray);
+				ExitTransprent(p2, ImmediatelyToActionEndGray);
 			}
 			else
 			{
@@ -145,45 +145,45 @@ public class BattleSceneActorChangeMaterial : MonoBehaviour
 			ImmediatelyToSkillSelect(mcDamageColor);
 			break;
 		case SceneActorMaterialHandle.ActorMaterialType.Summon:
-			ToSummon(_1);
+			ToSummon(p2);
 			break;
 		case SceneActorMaterialHandle.ActorMaterialType.Retreat:
-			ToRetreat(_1);
+			ToRetreat(p2);
 			break;
 		case SceneActorMaterialHandle.ActorMaterialType.DeadDissolve:
-			ToDeadDissolve(_1);
+			ToDeadDissolve(p2);
 			break;
 		case SceneActorMaterialHandle.ActorMaterialType.Transparent:
-			if (_1.Length != 0)
+			if (p3.Length != 0)
 			{
-				float num = (float)_1[0];
-				SetTransparentAlpha(num, _1: true, _1);
+				float p4 = (float)p3[0];
+				SetTransparentAlpha(p4, p2: true, p2);
 			}
 			else
 			{
-				ToTransparent(_1);
+				ToTransparent(p2);
 			}
 			break;
 		case SceneActorMaterialHandle.ActorMaterialType.OnHit:
-			ImmediatelyToOnHit((ActorSign)_1[0], _1);
+			ImmediatelyToOnHit((ActorSign)p3[0], p2);
 			break;
 		case SceneActorMaterialHandle.ActorMaterialType.Black:
-			ToBlack(_1);
+			ToBlack(p2);
 			break;
 		}
-		Singleton<EventManager>.Instance._0024vNb(EventID.Character_Materail_Change);
+		Singleton<EventManager>.Instance._0024bOb(EventID.Character_Materail_Change);
 	}
 
-	public void SetTransparentAlpha(float _1, bool _1 = false, float _1 = 0f, Action _1 = null)
+	public void SetTransparentAlpha(float p1, bool p2 = false, float p3 = 0f, Action p4 = null)
 	{
 		ResetTweener(m_defaultTweener);
 		float a = mMeshRenderer.material.color.a;
-		if (_1)
+		if (p2)
 		{
 			mMeshRenderer.material = mFadeMaterial;
-			Singleton<EventManager>.Instance._0024vNb(EventID.Character_Materail_Change);
+			Singleton<EventManager>.Instance._0024bOb(EventID.Character_Materail_Change);
 		}
-		if (_1 > float.Epsilon)
+		if (p3 > float.Epsilon)
 		{
 			m_fadeColor = m_normalColor;
 			if (SceneActor != null)
@@ -196,22 +196,22 @@ public class BattleSceneActorChangeMaterial : MonoBehaviour
 			}
 			m_fadeColor.a = a;
 			mMeshRenderer.material.color = m_fadeColor;
-			m_defaultTweener = mMeshRenderer.material.DOFade(_1, _1).SetEase(Ease.InCubic).OnComplete(() =>
+			m_defaultTweener = mMeshRenderer.material.DOFade(p1, p3).SetEase(Ease.InCubic).OnComplete(() =>
 			{
 				EnableMeshRender();
-				if (_1 != null)
+				if (p4 != null)
 				{
-					_1();
+					p4();
 				}
 			});
 		}
 		else
 		{
-			m_fadeColor.a = _1;
+			m_fadeColor.a = p1;
 			mMeshRenderer.material.color = m_fadeColor;
-			if (_1 != null)
+			if (p4 != null)
 			{
-				_1();
+				p4();
 			}
 		}
 		EnableMeshRender();
@@ -222,7 +222,7 @@ public class BattleSceneActorChangeMaterial : MonoBehaviour
 		ResetTweener(m_defaultTweener);
 		RefreshMaterialAndColor(mDefaultMat, m_normalColor);
 		EnableMeshRender();
-		Singleton<EventManager>.Instance._0024vNb(EventID.Character_Materail_Change);
+		Singleton<EventManager>.Instance._0024bOb(EventID.Character_Materail_Change);
 	}
 
 	private void ImmediatelyToTransparent()
@@ -239,7 +239,7 @@ public class BattleSceneActorChangeMaterial : MonoBehaviour
 		ResetTweener(m_defaultTweener);
 		RefreshMaterialAndColor(mDefaultMat, m_actionEndGrayColor);
 		EnableMeshRender();
-		Singleton<EventManager>.Instance._0024vNb(EventID.Character_Materail_Change);
+		Singleton<EventManager>.Instance._0024bOb(EventID.Character_Materail_Change);
 	}
 
 	private void ImmediatelyToOutBattleGray()
@@ -249,77 +249,77 @@ public class BattleSceneActorChangeMaterial : MonoBehaviour
 		EnableMeshRender();
 	}
 
-	private void RefreshMaterialAndColor(Material _1, Color _1)
+	private void RefreshMaterialAndColor(Material p1, Color p2)
 	{
 		float transparentValue = TransparentValue;
 		if (transparentValue > float.Epsilon && transparentValue < 1f)
 		{
-			m_fadeColor = _1;
+			m_fadeColor = p2;
 			m_fadeColor.a = transparentValue;
 			mMeshRenderer.material = mFadeMaterial;
 			mMeshRenderer.material.color = m_fadeColor;
 		}
 		else
 		{
-			mMeshRenderer.material = _1;
-			mMeshRenderer.material.color = _1;
+			mMeshRenderer.material = p1;
+			mMeshRenderer.material.color = p2;
 		}
 	}
 
-	private void ToTransparent(float _1)
+	private void ToTransparent(float p1)
 	{
-		ResetTweener(m_defaultTweener, _1: true);
+		ResetTweener(m_defaultTweener, p2: true);
 		m_fadeColor = ((m_oldMaterialState == SceneActorMaterialHandle.ActorMaterialType.ActionEndGray) ? m_actionEndGrayColor : m_normalColor);
 		mMeshRenderer.material = mFadeMaterial;
 		mMeshRenderer.material.color = m_fadeColor;
 		m_fadeColor.a = 0f;
-		if (_1 > 0f)
+		if (p1 > 0f)
 		{
-			m_defaultTweener = mMeshRenderer.material.DOFade(0f, _1).SetEase(Ease.InCubic).OnComplete(DisableMeshRender);
+			m_defaultTweener = mMeshRenderer.material.DOFade(0f, p1).SetEase(Ease.InCubic).OnComplete(DisableMeshRender);
 			return;
 		}
 		mMeshRenderer.material.color = m_fadeColor;
 		DisableMeshRender();
 	}
 
-	private void ExitTransprent(float _1, TweenCallback _1)
+	private void ExitTransprent(float p1, TweenCallback p2)
 	{
-		ResetTweener(m_defaultTweener, _1: true);
+		ResetTweener(m_defaultTweener, p2: true);
 		mMeshRenderer.material = mFadeMaterial;
 		mMeshRenderer.material.color = m_fadeColor;
 		float transparentValue = TransparentValue;
 		m_fadeColor.a = transparentValue;
 		EnableMeshRender();
-		if (_1 > 0f)
+		if (p1 > 0f)
 		{
-			m_defaultTweener = mMeshRenderer.material.DOFade(transparentValue, _1).SetEase(Ease.InCubic).OnComplete(_1);
+			m_defaultTweener = mMeshRenderer.material.DOFade(transparentValue, p1).SetEase(Ease.InCubic).OnComplete(p2);
 			return;
 		}
 		mMeshRenderer.material.color = m_fadeColor;
-		_1?.Invoke();
+		p2?.Invoke();
 	}
 
-	private void ToSummon(float _1)
+	private void ToSummon(float p1)
 	{
-		ResetTweener(m_defaultTweener, _1: true);
+		ResetTweener(m_defaultTweener, p2: true);
 		mMeshRenderer.material = Singleton<LoaderManager>.Instance.GetResource<Material>("Assets/GameProject/RuntimeAssets/Characters/Common_ABS/Material_Effect_Summon.mat");
-		m_defaultTweener = mMeshRenderer.material.DOFade(0.5f, _1).SetEase(Ease.InCubic).OnComplete(ImmediatelyToNormal);
+		m_defaultTweener = mMeshRenderer.material.DOFade(0.5f, p1).SetEase(Ease.InCubic).OnComplete(ImmediatelyToNormal);
 	}
 
-	private void ToRetreat(float _1)
+	private void ToRetreat(float p1)
 	{
-		ResetTweener(m_defaultTweener, _1: true);
+		ResetTweener(m_defaultTweener, p2: true);
 		mMeshRenderer.material = Singleton<LoaderManager>.Instance.GetResource<Material>("Assets/GameProject/RuntimeAssets/Characters/Common_ABS/Material_Effect_Summon.mat");
-		m_defaultTweener = mMeshRenderer.material.DOFade(1f, _1).SetEase(Ease.InCubic).OnComplete(DisableMeshRender);
+		m_defaultTweener = mMeshRenderer.material.DOFade(1f, p1).SetEase(Ease.InCubic).OnComplete(DisableMeshRender);
 	}
 
-	private void ImmediatelyToSkillSelect(Color _1)
+	private void ImmediatelyToSkillSelect(Color p1)
 	{
 		mMeshRenderer.material = mOnSelMaterial;
-		mMeshRenderer.material.color = _1;
+		mMeshRenderer.material.color = p1;
 	}
 
-	private void ToDeadDissolve(float _1)
+	private void ToDeadDissolve(float p1)
 	{
 		if (mDissolveMaterial == null)
 		{
@@ -331,14 +331,14 @@ public class BattleSceneActorChangeMaterial : MonoBehaviour
 		m_defaultTweener = DOTween.To(() => mfDissolveProcess, (float num) =>
 		{
 			mfDissolveProcess = num;
-		}, 1f, _1).OnUpdate(() =>
+		}, 1f, p1).OnUpdate(() =>
 		{
 			mMeshRenderer.material.SetFloat(_Progress, mfDissolveProcess);
 		});
 		mfDissolveProcess = 0f;
 	}
 
-	private void ToBlack(float _1)
+	private void ToBlack(float p1)
 	{
 		ResetTweener(m_defaultTweener);
 		mMeshRenderer.material = mDefaultMat;
@@ -346,10 +346,10 @@ public class BattleSceneActorChangeMaterial : MonoBehaviour
 		EnableMeshRender();
 	}
 
-	private void ImmediatelyToOnHit(ActorSign _1, float _1)
+	private void ImmediatelyToOnHit(ActorSign p1, float p2)
 	{
 		Material resource;
-		switch (_1)
+		switch (p1)
 		{
 		case ActorSign.ActorSign_Ice:
 			resource = Singleton<LoaderManager>.Instance.GetResource<Material>("Assets/GameProject/RuntimeAssets/Characters/Common_ABS/Material_Effect_Ice.mat");
@@ -386,7 +386,7 @@ public class BattleSceneActorChangeMaterial : MonoBehaviour
 		mOnHitTweener = DOTween.ToAlpha(() => mOnHitColor, (Color color) =>
 		{
 			mOnHitColor = color;
-		}, 0.5f, _1).SetEase(Ease.InCubic).OnUpdate(() =>
+		}, 0.5f, p2).SetEase(Ease.InCubic).OnUpdate(() =>
 		{
 			mMeshRenderer.material.SetColor(_ColorHH, mOnHitColor);
 		})
@@ -417,7 +417,7 @@ public class BattleSceneActorChangeMaterial : MonoBehaviour
 	{
 		if (mMeshRenderer != null)
 		{
-			mMeshRenderer.gameObject.SetActiveSafely(_1: true);
+			mMeshRenderer.gameObject.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -425,15 +425,15 @@ public class BattleSceneActorChangeMaterial : MonoBehaviour
 	{
 		if (mMeshRenderer != null)
 		{
-			mMeshRenderer.gameObject.SetActiveSafely(_1: false);
+			mMeshRenderer.gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void ResetTweener(Tweener _1, bool _1 = false)
+	private void ResetTweener(Tweener p1, bool p2 = false)
 	{
-		if (_1 != null && _1.active && _1.IsPlaying())
+		if (p1 != null && p1.active && p1.IsPlaying())
 		{
-			_1.Kill(_1);
+			p1.Kill(p2);
 		}
 	}
 

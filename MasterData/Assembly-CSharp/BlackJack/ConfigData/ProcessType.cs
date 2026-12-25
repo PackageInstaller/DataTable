@@ -321,5 +321,7 @@ public enum ProcessType
 	[OriginalName("ProcessType_SixXuanXuTalismanTask")]
 	ProcessType_SixXuanXuTalismanTask,
 	[OriginalName("ProcessType_EnclosureLevel")]
-	ProcessType_EnclosureLevel
+	ProcessType_EnclosureLevel,
+	[OriginalName("ProcessType_SupplyCountUpdate")]
+	ProcessType_SupplyCountUpdate
 }

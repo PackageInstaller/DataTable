@@ -69,20 +69,20 @@ public class EntrustReadyUIController : UIControllerBase
 		InitItemSlot(m_itemDummy5);
 	}
 
-	public void UpdateView(EntrustInfo _1)
+	public void UpdateView(EntrustInfo p1)
 	{
 		m_mainStateCtrl.SetToUIStateExtra("Show");
-		m_enegryValueText.text = _1.groupItemInfo.energyCost.ToString();
-		m_titleText.text = _1.nameStr;
-		m_descText.text = _1.descStr;
-		m_targetText.text = ((_1.targetStrList != null && _1.targetStrList.Count > 0) ? _1.targetStrList.get_Item(0) : string.Empty);
-		m_levelNameText.text = $"{_1.groupItemInfo.groupInfo.name}-{string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelFormat), _1.groupItemInfo.level)}";
-		UIUtility.RefreshItemCtrlList(m_itemCtrlList, _1.itemList, true);
+		m_enegryValueText.text = p1.groupItemInfo.energyCost.ToString();
+		m_titleText.text = p1.nameStr;
+		m_descText.text = p1.descStr;
+		m_targetText.text = ((p1.targetStrList != null && p1.targetStrList.Count > 0) ? p1.targetStrList.get_Item(0) : string.Empty);
+		m_levelNameText.text = $"{p1.groupItemInfo.groupInfo.name}-{string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelFormat), p1.groupItemInfo.level)}";
+		UIUtility.RefreshItemCtrlList(m_itemCtrlList, p1.itemList, p3: true);
 	}
 
 	private void OnReturnBtnClicked()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			if (actionOnCloseEnd != null)
 			{
@@ -99,9 +99,9 @@ public class EntrustReadyUIController : UIControllerBase
 		}
 	}
 
-	private void InitItemSlot(GameObject _1)
+	private void InitItemSlot(GameObject p1)
 	{
-		CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(_1.transform, true, false);
+		CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(p1.transform, p2: true, p3: false);
 		m_itemCtrlList.Add(item);
 	}
 }

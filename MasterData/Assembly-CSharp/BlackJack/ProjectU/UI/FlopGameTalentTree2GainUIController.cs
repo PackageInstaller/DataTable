@@ -26,27 +26,27 @@ public class FlopGameTalentTree2GainUIController : UIControllerBase
 		m_pool.Setup(m_gainItemObj, m_rollScrollView.gameObject);
 	}
 
-	public void UpdatePanel(int _1, List<int> _1)
+	public void UpdatePanel(int p1, List<int> p2)
 	{
 		m_pool.Deactive();
 		m_rollScrollView.Clear();
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			bool _2 = false;
-			FlopGameTalentTree2GainItemUIController flopGameTalentTree2GainItemUIController = m_pool.Allocate(out _2);
-			if (_2)
+			bool p3 = false;
+			FlopGameTalentTree2GainItemUIController flopGameTalentTree2GainItemUIController = m_pool.Allocate(out p3);
+			if (p3)
 			{
 				flopGameTalentTree2GainItemUIController.Init();
 				flopGameTalentTree2GainItemUIController.EventOnGainItemClick += OnGainItemClick;
 			}
-			flopGameTalentTree2GainItemUIController.UpdateItem(item, _1);
+			flopGameTalentTree2GainItemUIController.UpdateItem(item, p1);
 			m_rollScrollView.m_listRollItems.Add(flopGameTalentTree2GainItemUIController);
 		}
-		m_rollScrollView.Initlize(_1.Contains(_1) ? _1.IndexOf(_1) : 0);
+		m_rollScrollView.Initlize(p2.Contains(p1) ? p2.IndexOf(p1) : 0);
 	}
 
-	private void OnGainItemClick(RollScrollItem _1)
+	private void OnGainItemClick(RollScrollItem p1)
 	{
-		m_rollScrollView.SetTargetItemIndex(_1);
+		m_rollScrollView.SetTargetItemIndex(p1);
 	}
 }

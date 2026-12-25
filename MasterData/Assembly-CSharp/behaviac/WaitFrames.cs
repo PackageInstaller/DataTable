@@ -10,40 +10,40 @@ public class WaitFrames : BehaviorNode
 
 		private int _0024GE;
 
-		public override void _0024TYc(BehaviorTask _1)
+		public override void _0024OZc(BehaviorTask p1)
 		{
-			base._0024TYc(_1);
-			WaitFramesTask waitFramesTask = (WaitFramesTask)_1;
+			base._0024OZc(p1);
+			WaitFramesTask waitFramesTask = (WaitFramesTask)p1;
 			waitFramesTask._0024gE = _0024gE;
 			waitFramesTask._0024GE = _0024GE;
 		}
 
-		public override void _0024uYc(ISerializableNode _1)
+		public override void _0024pZc(ISerializableNode p1)
 		{
-			base._0024uYc(_1);
-			CSerializationID cSerializationID = new CSerializationID("start");
-			_1._0024gYc(cSerializationID, _0024gE);
-			CSerializationID cSerializationID2 = new CSerializationID("frames");
-			_1._0024gYc(cSerializationID2, _0024GE);
+			base._0024pZc(p1);
+			CSerializationID p2 = new CSerializationID("start");
+			p1._0024bZc(p2, _0024gE);
+			CSerializationID p3 = new CSerializationID("frames");
+			p1._0024bZc(p3, _0024GE);
 		}
 
-		public override void _0024UYc(ISerializableNode _1)
+		public override void _0024PZc(ISerializableNode p1)
 		{
-			base._0024UYc(_1);
+			base._0024PZc(p1);
 		}
 
-		protected override bool _0024YYc(Agent _1)
+		protected override bool _0024TZc(Agent p1)
 		{
 			_0024gE = Workspace.Instance.FrameSinceStartup;
-			_0024GE = _0024Ie(_1);
+			_0024GE = _0024Ie(p1);
 			return _0024GE >= 0;
 		}
 
-		protected override void _0024zYc(Agent _1, EBTStatus _1)
+		protected override void _0024uZc(Agent p1, EBTStatus p2)
 		{
 		}
 
-		protected override EBTStatus _0024yYc(Agent _1, EBTStatus _1)
+		protected override EBTStatus _0024tZc(Agent p1, EBTStatus p2)
 		{
 			if (Workspace.Instance.FrameSinceStartup - _0024gE + 1 >= _0024GE)
 			{
@@ -52,20 +52,20 @@ public class WaitFrames : BehaviorNode
 			return EBTStatus.BT_RUNNING;
 		}
 
-		private int _0024Ie(Agent _1)
+		private int _0024Ie(Agent p1)
 		{
-			return ((WaitFrames)_0024rD())?._0024dzc(_1) ?? 0;
+			return ((WaitFrames)_0024rD())?._0024yZc(p1) ?? 0;
 		}
 	}
 
 	private IInstanceMember _0024FE;
 
-	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
+	protected override void _0024gZc(int p1, string p2, List<property_t> p3)
 	{
-		base._0024lYc(_1, _1, _1);
-		for (int i = 0; i < _1.Count; i++)
+		base._0024gZc(p1, p2, p3);
+		for (int i = 0; i < p3.Count; i++)
 		{
-			property_t property_t2 = _1.get_Item(i);
+			property_t property_t2 = p3.get_Item(i);
 			if (property_t2.name == "Frames")
 			{
 				if (property_t2.value.IndexOf('(') == -1)
@@ -80,16 +80,16 @@ public class WaitFrames : BehaviorNode
 		}
 	}
 
-	protected virtual int _0024dzc(Agent _1)
+	protected virtual int _0024yZc(Agent p1)
 	{
 		if (_0024FE != null)
 		{
-			return ((CInstanceMember<int>)_0024FE)._0024Tyc(_1);
+			return ((CInstanceMember<int>)_0024FE)._0024Ozc(p1);
 		}
 		return 0;
 	}
 
-	protected override BehaviorTask _0024MYc()
+	protected override BehaviorTask _0024HZc()
 	{
 		return new WaitFramesTask();
 	}

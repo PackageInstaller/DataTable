@@ -7,9 +7,9 @@ public class BusinessCardDescUpdateNetTask : NetWorkTaskBase
 {
 	private string m_desc;
 
-	public BusinessCardDescUpdateNetTask(string _1)
+	public BusinessCardDescUpdateNetTask(string p1)
 	{
-		m_desc = _1;
+		m_desc = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -27,9 +27,9 @@ public class BusinessCardDescUpdateNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnBusinessCardDescUpdateAck(int _1)
+	protected void OnBusinessCardDescUpdateAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

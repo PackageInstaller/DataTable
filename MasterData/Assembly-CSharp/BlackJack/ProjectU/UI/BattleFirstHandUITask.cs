@@ -90,48 +90,48 @@ public class BattleFirstHandUITask : UITask
 		}
 	}
 
-	public static BattleFirstHandUITask StartTask(Action<int> _1, SelectType _1 = SelectType.CardReplace, List<int> _1 = null)
+	public static BattleFirstHandUITask StartTask(Action<int> p1, SelectType p2 = SelectType.CardReplace, List<int> p3 = null)
 	{
 		bool flag = BattleStaticVar.HostIsFirstHand;
-		switch (_1)
+		switch (p2)
 		{
 		case SelectType.CardReplace:
 			Singleton<SouShenBattleClientManager>.Instance.InitHandCardData();
-			_1 = Singleton<SouShenBattleClientManager>.Instance.GetHandCardList(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId).ToList();
+			p3 = Singleton<SouShenBattleClientManager>.Instance.GetHandCardList(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId).ToList();
 			break;
 		case SelectType.CardSelect:
 			flag = true;
-			if (_1 == null)
+			if (p3 == null)
 			{
-				_1 = new List<int>();
+				p3 = new List<int>();
 			}
 			break;
 		}
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BattleFirstHandUITask).Name);
-		uIIntentCustom.SetParam("p1", _1);
-		uIIntentCustom.SetParam("p2", _1);
+		uIIntentCustom.SetParam("p1", p3);
+		uIIntentCustom.SetParam("p2", p1);
 		uIIntentCustom.SetParam("p3", flag);
-		uIIntentCustom.SetParam("p4", _1);
+		uIIntentCustom.SetParam("p4", p2);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as BattleFirstHandUITask;
 	}
 
-	public BattleFirstHandUITask(string _1)
+	public BattleFirstHandUITask(string p1)
 		: base(typeof(BattleFirstHandUITask).Name)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		BattlePerformUITask.Instance.ShowOrHideSceneBloodWithBattleEvent(false);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		BattlePerformUITask.Instance.ShowOrHideSceneBloodWithBattleEvent(p1: false);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		BattlePerformUITask.Instance.ShowOrHideSceneBloodWithBattleEvent(false);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		BattlePerformUITask.Instance.ShowOrHideSceneBloodWithBattleEvent(p1: false);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -141,14 +141,14 @@ public class BattleFirstHandUITask : UITask
 		try
 		{
 			ResumeBattleStateMachine();
-			UIManager.Instance.GlobalUIInputEnable(GetType().Name, _1: true);
+			UIManager.Instance.GlobalUIInputEnable(GetType().Name, p2: true);
 			if (m_type == SelectType.CardReplace && Singleton<BattleManager>.HasInstance)
 			{
 				Singleton<BattleManager>.Instance.ResumeBattleStateMachine(BattleStateMachine.PauseType.SouShenFirstHand);
 			}
 			if (BattlePerformUITask.HasInstance)
 			{
-				BattlePerformUITask.Instance.ShowOrHideSceneBloodWithBattleEvent(true);
+				BattlePerformUITask.Instance.ShowOrHideSceneBloodWithBattleEvent(p1: true);
 			}
 		}
 		catch (Exception ex)
@@ -160,8 +160,8 @@ public class BattleFirstHandUITask : UITask
 	protected override void InitLayerStateOnLoadAllResCompleted()
 	{
 		base.InitLayerStateOnLoadAllResCompleted();
-		int num = ((m_type == SelectType.CardSelect) ? 100 : 50);
-		UIUtility.SetLayerProperty(MainLayer, num);
+		int p = ((m_type == SelectType.CardSelect) ? 100 : 50);
+		UIUtility.SetLayerProperty(MainLayer, p);
 	}
 
 	protected override void InitAllUIControllers()
@@ -184,18 +184,18 @@ public class BattleFirstHandUITask : UITask
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024QNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, EventOnTeamFormationEnd);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Formation_OnFormationSetupEnd, EventOnFormationSetupEnd);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, EventOnReconnect);
+		Singleton<EventManager>.Instance._0024Wob<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, EventOnTeamFormationEnd);
+		Singleton<EventManager>.Instance._0024wob(EventID.Formation_OnFormationSetupEnd, EventOnFormationSetupEnd);
+		Singleton<EventManager>.Instance._0024wob(EventID.Reconnect_OnPlayerInfoInitEnd, EventOnReconnect);
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected += OnGameServerDisconnected;
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
 		base.UnregisterPlayerContextEvents();
-		Singleton<EventManager>.Instance._0024tNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, EventOnTeamFormationEnd);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Formation_OnFormationSetupEnd, EventOnFormationSetupEnd);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, EventOnReconnect);
+		Singleton<EventManager>.Instance._0024zob<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, EventOnTeamFormationEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Formation_OnFormationSetupEnd, EventOnFormationSetupEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Reconnect_OnPlayerInfoInitEnd, EventOnReconnect);
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected -= OnGameServerDisconnected;
 	}
 
@@ -204,17 +204,17 @@ public class BattleFirstHandUITask : UITask
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_selectCardInstanceIdList.Clear();
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true, m_isFirstHand, m_type != SelectType.CardSelect));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true, m_isFirstHand, m_type != SelectType.CardSelect));
 		}
 		m_mainCtrl.UpdateView(m_type, m_cardInstanceIdList, m_selectCardInstanceIdList);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_cardInstanceIdList = _1.GetClassParam<List<int>>("p1");
-		m_actionOnStop = _1.GetClassParam<Action<int>>("p2");
-		m_isFirstHand = _1.GetStructParam<bool>("p3");
-		m_type = _1.GetStructParam<SelectType>("p4");
+		m_cardInstanceIdList = p1.GetClassParam<List<int>>("p1");
+		m_actionOnStop = p1.GetClassParam<Action<int>>("p2");
+		m_isFirstHand = p1.GetStructParam<bool>("p3");
+		m_type = p1.GetStructParam<SelectType>("p4");
 		m_isPlayExchangeCardEffectEnd = false;
 		m_isMyTeamFormationEnd = false;
 		m_isConfirmClicked = false;
@@ -228,9 +228,9 @@ public class BattleFirstHandUITask : UITask
 		if (Singleton<BattleManager>.HasInstance && !m_isPauseBattleStateMachine)
 		{
 			m_isPauseBattleStateMachine = true;
-			if (!BattleHelper._0024nUb())
+			if (!BattleHelper._0024Uvb())
 			{
-				UIManager.Instance.GlobalUIInputEnable(GetType().Name, _1: false);
+				UIManager.Instance.GlobalUIInputEnable(GetType().Name, p2: false);
 			}
 			Singleton<BattleManager>.Instance.PauseBattleStateMachine(BattleStateMachine.PauseType.SouShenFirstHand);
 		}
@@ -241,42 +241,42 @@ public class BattleFirstHandUITask : UITask
 		if (Singleton<BattleManager>.HasInstance && m_isPauseBattleStateMachine)
 		{
 			m_isPauseBattleStateMachine = false;
-			if (!BattleHelper._0024nUb())
+			if (!BattleHelper._0024Uvb())
 			{
-				UIManager.Instance.GlobalUIInputEnable(GetType().Name, _1: true);
+				UIManager.Instance.GlobalUIInputEnable(GetType().Name, p2: true);
 			}
 			Singleton<BattleManager>.Instance.ResumeBattleStateMachine(BattleStateMachine.PauseType.SouShenFirstHand);
 		}
 	}
 
-	private void OnCardItemClick(int _1)
+	private void OnCardItemClick(int p1)
 	{
 		if (m_type == SelectType.CardSelect)
 		{
-			OnCardItemClick4Select(_1);
+			OnCardItemClick4Select(p1);
 		}
-		else if (BattleStaticVar.isInPrepareState && !BattleStaticVar.mainBattle._0024gXC(BattleStaticVar.hostTeamControllerId))
+		else if (BattleStaticVar.isInPrepareState && !BattleStaticVar.mainBattle._0024GYC(BattleStaticVar.hostTeamControllerId))
 		{
-			if (m_selectCardInstanceIdList.Contains(_1))
+			if (m_selectCardInstanceIdList.Contains(p1))
 			{
-				m_selectCardInstanceIdList.Remove(_1);
+				m_selectCardInstanceIdList.Remove(p1);
 			}
 			else
 			{
-				m_selectCardInstanceIdList.Add(_1);
+				m_selectCardInstanceIdList.Add(p1);
 			}
-			StartUpdatePipeLine(null, true);
+			StartUpdatePipeLine(null, p2: true);
 		}
 	}
 
-	private void OnCardItemClick4Select(int _1)
+	private void OnCardItemClick4Select(int p1)
 	{
 		m_selectCardInstanceIdList.Clear();
-		m_selectCardInstanceIdList.Add(_1);
-		StartUpdatePipeLine(null, true);
+		m_selectCardInstanceIdList.Add(p1);
+		StartUpdatePipeLine(null, p2: true);
 	}
 
-	private void OnReplaceClick(UIControllerBase _1)
+	private void OnReplaceClick(UIControllerBase p1)
 	{
 		Debug.Log("BattleFirstHandUITask OnReplaceClick");
 		if (m_type == SelectType.CardSelect)
@@ -285,11 +285,11 @@ public class BattleFirstHandUITask : UITask
 		}
 		else
 		{
-			if (m_isMyTeamFormationEnd || (BattleHelper._0024nUb() && m_isConfirmClicked))
+			if (m_isMyTeamFormationEnd || (BattleHelper._0024Uvb() && m_isConfirmClicked))
 			{
 				return;
 			}
-			if (BattleStaticVar.mainBattle._0024gXC(BattleStaticVar.hostTeamControllerId))
+			if (BattleStaticVar.mainBattle._0024GYC(BattleStaticVar.hostTeamControllerId))
 			{
 				Debug.LogError("BattleFirstHandUITask OnReplaceClick IsFormationConfirm");
 				return;
@@ -312,27 +312,27 @@ public class BattleFirstHandUITask : UITask
 			{
 				m_selectIndexList.Add(m_cardInstanceIdList.IndexOf(m_selectCardInstanceIdList.get_Item(i)));
 			}
-			if (!GameStaticVar.playerContext.ManualActionCtxExchangeHandCard(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, m_selectCardInstanceIdList, 0L, out var _2))
+			if (!GameStaticVar.playerContext.ManualActionCtxExchangeHandCard(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, m_selectCardInstanceIdList, 0L, out var p2))
 			{
-				TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+				TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			}
 		}
 	}
 
 	private void OnReplaceClick4Select()
 	{
-		if (BattleHelper._0024nUb() || !m_selectCardInstanceIdList.IsNullOrEmpty())
+		if (BattleHelper._0024Uvb() || !m_selectCardInstanceIdList.IsNullOrEmpty())
 		{
 			Close();
 		}
 	}
 
-	private void OnCardDetailBtnClick(int _1)
+	private void OnCardDetailBtnClick(int p1)
 	{
-		if (m_currentShowCardInstanceId != _1)
+		if (m_currentShowCardInstanceId != p1)
 		{
-			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024bVC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, _1);
-			BattleCardInstanceInfo battleCardInstanceInfo = ((battleSouShenCard == null) ? new BattleCardInstanceInfo(0, _1, Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId) : new BattleCardInstanceInfo(_1, battleSouShenCard._0024rLA(), Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId));
+			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024BWC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, p1);
+			BattleCardInstanceInfo battleCardInstanceInfo = ((battleSouShenCard == null) ? new BattleCardInstanceInfo(0, p1, Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId) : new BattleCardInstanceInfo(p1, battleSouShenCard._0024hmA(), Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId));
 			BattleCardDetailInfoUIBase battleCardDetailInfoUIBase = null;
 			switch (battleCardInstanceInfo.CardType)
 			{
@@ -348,21 +348,21 @@ public class BattleFirstHandUITask : UITask
 			}
 			if (!(battleCardDetailInfoUIBase == null))
 			{
-				m_currentShowCardInstanceId = _1;
+				m_currentShowCardInstanceId = p1;
 				bool flag = BattleCardGameHelper.GetCurrentTouchPosition().x > (float)Screen.width / 2f;
 				battleCardDetailInfoUIBase.RefreshUI(battleCardInstanceInfo, !flag);
-				PlayUIProcess(battleCardDetailInfoUIBase.ShowMainUI(_1: true));
+				PlayUIProcess(battleCardDetailInfoUIBase.ShowMainUI(p1: true));
 			}
 		}
 	}
 
-	private void OnCardInfoUIClose(BattleCardDetailInfoUIBase _1)
+	private void OnCardInfoUIClose(BattleCardDetailInfoUIBase p1)
 	{
-		if (_1.m_cardInstanceInfo != null)
+		if (p1.m_cardInstanceInfo != null)
 		{
-			_ = _1.m_cardInstanceInfo.CardInstanceId;
+			_ = p1.m_cardInstanceInfo.CardInstanceId;
 		}
-		PlayUIProcess(_1.ShowMainUI(_1: false), _1: false, delegate
+		PlayUIProcess(p1.ShowMainUI(p1: false), p2: false, (UIProcess uIProcess, bool flag) =>
 		{
 			m_currentShowCardInstanceId = 0;
 		});
@@ -374,8 +374,8 @@ public class BattleFirstHandUITask : UITask
 		m_isClosing = true;
 		try
 		{
-			m_mainCtrl.m_teamUIDummy.SetActiveSafely(_1: false);
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false, m_isFirstHand), _1: true, delegate
+			m_mainCtrl.m_teamUIDummy.SetActiveSafely(p2: false);
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false, m_isFirstHand), p2: true, (UIProcess p1, bool p2) =>
 			{
 				Stop();
 				if (m_actionOnStop != null)
@@ -407,28 +407,28 @@ public class BattleFirstHandUITask : UITask
 		}
 		try
 		{
-			if (BattleHelper._0024nUb())
+			if (BattleHelper._0024Uvb())
 			{
 				m_mainCtrl.m_bottomBtnState.SetToUIStateExtra("ReadyTip");
 				m_mainCtrl.m_readyTipsStateCtrl.SetToUIStateExtra("Waiting");
 			}
 			else
 			{
-				m_mainCtrl.m_bottomBtnState.SetActiveSafely(_1: false);
+				m_mainCtrl.m_bottomBtnState.SetActiveSafely(p2: false);
 			}
 			if (m_selectIndexList.Count > 0)
 			{
-				PlayUIProcess(m_mainCtrl.HideOldCardsUIProcess(m_selectIndexList), _1: true, delegate
+				PlayUIProcess(m_mainCtrl.HideOldCardsUIProcess(m_selectIndexList), p2: true, (UIProcess p1, bool p2) =>
 				{
 					Singleton<SouShenBattleClientManager>.Instance.InitHandCardData();
 					m_cardInstanceIdList.Clear();
 					m_cardInstanceIdList.AddRange(Singleton<SouShenBattleClientManager>.Instance.GetHandCardList(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId));
 					m_mainCtrl.RefreshCards(m_cardInstanceIdList);
-					PlayUIProcess(m_mainCtrl.ShowNewCardsUIProcess(m_selectIndexList), _1: true, delegate
+					PlayUIProcess(m_mainCtrl.ShowNewCardsUIProcess(m_selectIndexList), p2: true, (UIProcess uIProcess, bool flag) =>
 					{
-						if (!m_isFirstHand && BattleHelper._0024nUb())
+						if (!m_isFirstHand && BattleHelper._0024Uvb())
 						{
-							PlayUIProcess(m_mainCtrl.ShowSecondHandChangeUIProcess(), _1: true, delegate
+							PlayUIProcess(m_mainCtrl.ShowSecondHandChangeUIProcess(), p2: true, (UIProcess uIProcess2, bool flag2) =>
 							{
 								OnPlayExchangeCardEffectEnd();
 							});
@@ -447,7 +447,7 @@ public class BattleFirstHandUITask : UITask
 				OnPlayExchangeCardEffectEnd();
 				return;
 			}
-			PlayUIProcess(m_mainCtrl.ShowSecondHandChangeUIProcess(), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.ShowSecondHandChangeUIProcess(), p2: true, (UIProcess p1, bool p2) =>
 			{
 				OnPlayExchangeCardEffectEnd();
 			});
@@ -469,14 +469,14 @@ public class BattleFirstHandUITask : UITask
 		}
 	}
 
-	private void OnSkillDescBtnClick(BattleCardInstanceInfo _1, bool _1)
+	private void OnSkillDescBtnClick(BattleCardInstanceInfo p1, bool p2)
 	{
-		m_mainCtrl.m_skillDescUIController.ShowSouShenCardSkillDesc(_1, _1);
+		m_mainCtrl.m_skillDescUIController.ShowSouShenCardSkillDesc(p1, p2);
 	}
 
-	private void EventOnTeamFormationEnd(BattleTeamPlayer _1)
+	private void EventOnTeamFormationEnd(BattleTeamPlayer p1)
 	{
-		if ((!Singleton<BattleManager>.HasInstance || !Singleton<BattleManager>.Instance.isReportReplay) && !m_isMyTeamFormationEnd && _1._0024oHA() == BattleStaticVar.hostTeam._0024oHA())
+		if ((!Singleton<BattleManager>.HasInstance || !Singleton<BattleManager>.Instance.isReportReplay) && !m_isMyTeamFormationEnd && p1._0024CiA() == BattleStaticVar.hostTeam._0024CiA())
 		{
 			Debug.Log("BattleFirstHandUITask EventOnTeamFormationEnd");
 			m_isMyTeamFormationEnd = true;
@@ -497,7 +497,7 @@ public class BattleFirstHandUITask : UITask
 
 	private void EventOnPvpTimeOut()
 	{
-		if (BattleHelper._0024nUb() && !m_isNetDisconnected)
+		if (BattleHelper._0024Uvb() && !m_isNetDisconnected)
 		{
 			OnReplaceClick(m_mainCtrl);
 		}

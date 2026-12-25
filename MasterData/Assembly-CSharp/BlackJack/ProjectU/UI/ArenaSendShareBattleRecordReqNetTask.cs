@@ -6,10 +6,10 @@ public class ArenaSendShareBattleRecordReqNetTask : ArenaNetTask
 
 	public int Destination { get; private set; }
 
-	public ArenaSendShareBattleRecordReqNetTask(ulong _1, int _1)
+	public ArenaSendShareBattleRecordReqNetTask(ulong p1, int p2)
 	{
-		InstanceId = _1;
-		Destination = _1;
+		InstanceId = p1;
+		Destination = p2;
 		m_autoRetry = false;
 	}
 
@@ -31,8 +31,8 @@ public class ArenaSendShareBattleRecordReqNetTask : ArenaNetTask
 		m_playerContext.EventOnShareBattleRecordAck -= OnShareBattleRecordAck;
 	}
 
-	protected void OnShareBattleRecordAck(int _1, ulong _1, int _1)
+	protected void OnShareBattleRecordAck(int p1, ulong p2, int p3)
 	{
-		OnMessageAck(_1);
+		OnMessageAck(p1);
 	}
 }

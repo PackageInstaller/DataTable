@@ -9,9 +9,9 @@ public sealed class TearlessGateRevealGridNetTask : NetWorkTaskBase
 {
 	private Grid2D m_pos;
 
-	public TearlessGateRevealGridNetTask(Grid2D _1)
+	public TearlessGateRevealGridNetTask(Grid2D p1)
 	{
-		m_pos = _1;
+		m_pos = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -38,9 +38,9 @@ public sealed class TearlessGateRevealGridNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendTearlessGateRevealGridReq(m_pos);
 	}
 
-	private void OnTearlessGateRevealGridAck(int _1, Grid2D _1, List<TearlessGateResultInfo> _1)
+	private void OnTearlessGateRevealGridAck(int p1, Grid2D p2, List<TearlessGateResultInfo> p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

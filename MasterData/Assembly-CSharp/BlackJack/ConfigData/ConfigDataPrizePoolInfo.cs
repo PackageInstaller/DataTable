@@ -158,7 +158,7 @@ public sealed class ConfigDataPrizePoolInfo : IMessage<ConfigDataPrizePoolInfo>,
 		}
 	}
 
-	public string Remark => ConfigDataUtils._0024MGb(RemarkStrKey);
+	public string Remark => ConfigDataUtils._0024Shb(RemarkStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPrizePoolInfo()
@@ -166,18 +166,18 @@ public sealed class ConfigDataPrizePoolInfo : IMessage<ConfigDataPrizePoolInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPrizePoolInfo(ConfigDataPrizePoolInfo _1)
+	public ConfigDataPrizePoolInfo(ConfigDataPrizePoolInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PrizePoolGroupId_ = _1.PrizePoolGroupId_;
-		NextPrizePoolId_ = _1.NextPrizePoolId_;
-		IsUnlimitPool_ = _1.IsUnlimitPool_;
-		StartTimeOffset_ = _1.StartTimeOffset_;
-		EndTimeOffset_ = _1.EndTimeOffset_;
-		GrandPrizeCount_ = _1.GrandPrizeCount_;
-		RemarkStrKey_ = _1.RemarkStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PrizePoolGroupId_ = p1.PrizePoolGroupId_;
+		NextPrizePoolId_ = p1.NextPrizePoolId_;
+		IsUnlimitPool_ = p1.IsUnlimitPool_;
+		StartTimeOffset_ = p1.StartTimeOffset_;
+		EndTimeOffset_ = p1.EndTimeOffset_;
+		GrandPrizeCount_ = p1.GrandPrizeCount_;
+		RemarkStrKey_ = p1.RemarkStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -187,55 +187,55 @@ public sealed class ConfigDataPrizePoolInfo : IMessage<ConfigDataPrizePoolInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPrizePoolInfo);
+		return Equals(p1 as ConfigDataPrizePoolInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPrizePoolInfo _1)
+	public bool Equals(ConfigDataPrizePoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PrizePoolGroupId != _1.PrizePoolGroupId)
+		if (PrizePoolGroupId != p1.PrizePoolGroupId)
 		{
 			return false;
 		}
-		if (NextPrizePoolId != _1.NextPrizePoolId)
+		if (NextPrizePoolId != p1.NextPrizePoolId)
 		{
 			return false;
 		}
-		if (IsUnlimitPool != _1.IsUnlimitPool)
+		if (IsUnlimitPool != p1.IsUnlimitPool)
 		{
 			return false;
 		}
-		if (StartTimeOffset != _1.StartTimeOffset)
+		if (StartTimeOffset != p1.StartTimeOffset)
 		{
 			return false;
 		}
-		if (EndTimeOffset != _1.EndTimeOffset)
+		if (EndTimeOffset != p1.EndTimeOffset)
 		{
 			return false;
 		}
-		if (GrandPrizeCount != _1.GrandPrizeCount)
+		if (GrandPrizeCount != p1.GrandPrizeCount)
 		{
 			return false;
 		}
-		if (RemarkStrKey != _1.RemarkStrKey)
+		if (RemarkStrKey != p1.RemarkStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -288,51 +288,51 @@ public sealed class ConfigDataPrizePoolInfo : IMessage<ConfigDataPrizePoolInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PrizePoolGroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PrizePoolGroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PrizePoolGroupId);
 		}
 		if (NextPrizePoolId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(NextPrizePoolId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(NextPrizePoolId);
 		}
 		if (IsUnlimitPool)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsUnlimitPool);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsUnlimitPool);
 		}
 		if (StartTimeOffset != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(StartTimeOffset);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(StartTimeOffset);
 		}
 		if (EndTimeOffset != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(EndTimeOffset);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(EndTimeOffset);
 		}
 		if (GrandPrizeCount != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(GrandPrizeCount);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(GrandPrizeCount);
 		}
 		if (RemarkStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(RemarkStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(RemarkStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -380,80 +380,80 @@ public sealed class ConfigDataPrizePoolInfo : IMessage<ConfigDataPrizePoolInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPrizePoolInfo _1)
+	public void MergeFrom(ConfigDataPrizePoolInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.PrizePoolGroupId != 0)
+			if (p1.PrizePoolGroupId != 0)
 			{
-				PrizePoolGroupId = _1.PrizePoolGroupId;
+				PrizePoolGroupId = p1.PrizePoolGroupId;
 			}
-			if (_1.NextPrizePoolId != 0)
+			if (p1.NextPrizePoolId != 0)
 			{
-				NextPrizePoolId = _1.NextPrizePoolId;
+				NextPrizePoolId = p1.NextPrizePoolId;
 			}
-			if (_1.IsUnlimitPool)
+			if (p1.IsUnlimitPool)
 			{
-				IsUnlimitPool = _1.IsUnlimitPool;
+				IsUnlimitPool = p1.IsUnlimitPool;
 			}
-			if (_1.StartTimeOffset != 0)
+			if (p1.StartTimeOffset != 0)
 			{
-				StartTimeOffset = _1.StartTimeOffset;
+				StartTimeOffset = p1.StartTimeOffset;
 			}
-			if (_1.EndTimeOffset != 0)
+			if (p1.EndTimeOffset != 0)
 			{
-				EndTimeOffset = _1.EndTimeOffset;
+				EndTimeOffset = p1.EndTimeOffset;
 			}
-			if (_1.GrandPrizeCount != 0)
+			if (p1.GrandPrizeCount != 0)
 			{
-				GrandPrizeCount = _1.GrandPrizeCount;
+				GrandPrizeCount = p1.GrandPrizeCount;
 			}
-			if (_1.RemarkStrKey.Length != 0)
+			if (p1.RemarkStrKey.Length != 0)
 			{
-				RemarkStrKey = _1.RemarkStrKey;
+				RemarkStrKey = p1.RemarkStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				PrizePoolGroupId = _1.ReadInt32();
+				PrizePoolGroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				NextPrizePoolId = _1.ReadInt32();
+				NextPrizePoolId = p1.ReadInt32();
 				break;
 			case 40u:
-				IsUnlimitPool = _1.ReadBool();
+				IsUnlimitPool = p1.ReadBool();
 				break;
 			case 48u:
-				StartTimeOffset = _1.ReadInt32();
+				StartTimeOffset = p1.ReadInt32();
 				break;
 			case 56u:
-				EndTimeOffset = _1.ReadInt32();
+				EndTimeOffset = p1.ReadInt32();
 				break;
 			case 64u:
-				GrandPrizeCount = _1.ReadInt32();
+				GrandPrizeCount = p1.ReadInt32();
 				break;
 			case 74u:
-				RemarkStrKey = string.Intern(_1.ReadString());
+				RemarkStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

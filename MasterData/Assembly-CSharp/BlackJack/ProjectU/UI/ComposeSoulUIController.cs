@@ -56,15 +56,15 @@ public sealed class ComposeSoulUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void ShowCompose(int _1, int _1)
+	public void ShowCompose(int p1, int p2)
 	{
-		m_recipeCfg = ConfigDataLoader.Instance.GetConfigDataRecipeInfo(_1);
+		m_recipeCfg = ConfigDataLoader.Instance.GetConfigDataRecipeInfo(p1);
 		if (m_recipeCfg != null)
 		{
 			Image grayitemicon = m_grayitemicon;
-			Sprite sprite = (m_itemicon.sprite = AssetUtility.GetSprite(UIUtility.GetItemIcon(_1, ItemType.ItemType_Soul)));
+			Sprite sprite = (m_itemicon.sprite = AssetUtility.GetSprite(UIUtility.GetItemIcon(p2, ItemType.ItemType_Soul)));
 			grayitemicon.sprite = sprite;
-			switch (ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(_1)?.SoulType ?? SoulStoneType.SoulStoneType_None)
+			switch (ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(p2)?.SoulType ?? SoulStoneType.SoulStoneType_None)
 			{
 			case SoulStoneType.SoulStoneType_Desolate:
 				m_propState.SetToUIStateExtra("Huang");
@@ -80,19 +80,19 @@ public sealed class ComposeSoulUIController : UIControllerBase
 			switch (m_recipeCfg.NeedItems.Count)
 			{
 			case 3:
-				m_slotState.SetToUIStateExtra("3", true);
+				m_slotState.SetToUIStateExtra("3", p2: true);
 				break;
 			case 4:
-				m_slotState.SetToUIStateExtra("4", true);
+				m_slotState.SetToUIStateExtra("4", p2: true);
 				break;
 			case 5:
-				m_slotState.SetToUIStateExtra("5", true);
+				m_slotState.SetToUIStateExtra("5", p2: true);
 				break;
 			case 6:
-				m_slotState.SetToUIStateExtra("6", true);
+				m_slotState.SetToUIStateExtra("6", p2: true);
 				break;
 			default:
-				m_slotState.SetToUIStateExtra("6", true);
+				m_slotState.SetToUIStateExtra("6", p2: true);
 				break;
 			}
 			UpdateState();
@@ -121,7 +121,7 @@ public sealed class ComposeSoulUIController : UIControllerBase
 			}
 		}
 		m_costtxt.text = m_recipeCfg.NeedCurrencyCount.ToString();
-		if (m_recipeCfg.NeedCurrencyCount > projectUPlayerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Gold))
+		if (m_recipeCfg.NeedCurrencyCount > projectUPlayerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_Gold))
 		{
 			m_costtxt.color = Color.red;
 		}
@@ -129,8 +129,8 @@ public sealed class ComposeSoulUIController : UIControllerBase
 		{
 			m_costtxt.color = Color.white;
 		}
-		int  = 0;
-		bool flag = projectUPlayerContext.GamePlayer.CanComposeItem(m_recipeCfg.ID, 1, out );
+		int p = 0;
+		bool flag = projectUPlayerContext.GamePlayer.CanComposeItem(m_recipeCfg.ID, 1, out p);
 		m_composeButton.interactable = flag;
 		if (flag)
 		{
@@ -144,9 +144,9 @@ public sealed class ComposeSoulUIController : UIControllerBase
 
 	public void Hide()
 	{
-		m_rootState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_rootState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		});
 	}
 
@@ -158,11 +158,11 @@ public sealed class ComposeSoulUIController : UIControllerBase
 	private void OnCompose()
 	{
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		int  = 0;
-		obj.GamePlayer.CanComposeItem(m_recipeCfg.ID, 1, out );
-		if ( != 0)
+		int p = 0;
+		obj.GamePlayer.CanComposeItem(m_recipeCfg.ID, 1, out p);
+		if (p != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo();
+			CommonUtility.ShowErrorCodeStringInfo(p);
 			return;
 		}
 		ComposeItemNetTask composeItemNetTask = new ComposeItemNetTask(m_recipeCfg.ID, 1);

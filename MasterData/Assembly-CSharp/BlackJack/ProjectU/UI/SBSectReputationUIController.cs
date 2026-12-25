@@ -114,33 +114,33 @@ public class SBSectReputationUIController : UIControllerBase
 		m_reputationPool.EventOnPoolObjectCreated += OnReputationPoolObjectCreated;
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanelInfo(bool _1)
+	public void UpdatePanelInfo(bool p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
 			UpdateData();
-			m_weeklyReputationTxt.text = projectUPlayerContext.GamePlayer._0024xDe() + "/" + projectUPlayerContext.GamePlayer._0024WDe();
-			SBSectHomeUIUtil.GetReputationInfo(out var _2, out var _3, out var _4);
-			bool flag = ((SBSectHomeUIUtil.GetMaxReputationLevel() <= _2) ? true : false);
-			ConfigDataSBSectReputationInfo configDataSBSectReputationInfo = SBSectHomeUIUtil.LevelToReputationCnf(_2);
-			ConfigDataSBSectReputationInfo configDataSBSectReputationInfo2 = (flag ? configDataSBSectReputationInfo : SBSectHomeUIUtil.LevelToReputationCnf(_2 + 1));
+			m_weeklyReputationTxt.text = projectUPlayerContext.GamePlayer._0024Ffe() + "/" + projectUPlayerContext.GamePlayer._0024ffe();
+			SBSectHomeUIUtil.GetReputationInfo(out var p2, out var p3, out var p4);
+			bool flag = ((SBSectHomeUIUtil.GetMaxReputationLevel() <= p2) ? true : false);
+			ConfigDataSBSectReputationInfo configDataSBSectReputationInfo = SBSectHomeUIUtil.LevelToReputationCnf(p2);
+			ConfigDataSBSectReputationInfo configDataSBSectReputationInfo2 = (flag ? configDataSBSectReputationInfo : SBSectHomeUIUtil.LevelToReputationCnf(p2 + 1));
 			m_progressCtrl.SetToUIStateExtra(flag ? "Max" : "Level");
-			m_progress.fillAmount = (float)_3 * 1f / (float)_4;
-			m_reputationTxt.text = _3 + "/" + _4;
-			m_curLvTxt.text = string.Format("{0}·{1}", (configDataSBSectReputationInfo != null) ? ConfigDataUtils._0024MGb(configDataSBSectReputationInfo.NameStrKey) : string.Empty, (configDataSBSectReputationInfo != null) ? ConfigDataUtils._0024MGb(configDataSBSectReputationInfo.LevelNameStrKey) : "n");
-			m_nextLvTxt.text = string.Format("{0}·{1}", (configDataSBSectReputationInfo2 != null) ? ConfigDataUtils._0024MGb(configDataSBSectReputationInfo2.NameStrKey) : string.Empty, (configDataSBSectReputationInfo2 != null) ? ConfigDataUtils._0024MGb(configDataSBSectReputationInfo2.LevelNameStrKey) : "n");
+			m_progress.fillAmount = (float)p3 * 1f / (float)p4;
+			m_reputationTxt.text = p3 + "/" + p4;
+			m_curLvTxt.text = string.Format("{0}·{1}", (configDataSBSectReputationInfo != null) ? ConfigDataUtils._0024Shb(configDataSBSectReputationInfo.NameStrKey) : string.Empty, (configDataSBSectReputationInfo != null) ? ConfigDataUtils._0024Shb(configDataSBSectReputationInfo.LevelNameStrKey) : "n");
+			m_nextLvTxt.text = string.Format("{0}·{1}", (configDataSBSectReputationInfo2 != null) ? ConfigDataUtils._0024Shb(configDataSBSectReputationInfo2.NameStrKey) : string.Empty, (configDataSBSectReputationInfo2 != null) ? ConfigDataUtils._0024Shb(configDataSBSectReputationInfo2.LevelNameStrKey) : "n");
 			SBSectHomeUIUtil.AttachHallPrefab(m_hallDummy);
 			SBSectHomeUIUtil.AttachPlaquePrefab(m_plaqueDummy);
-			if (_1)
+			if (p1)
 			{
 				m_summaryScroll.totalCount = m_processingMissions.Count + m_completedMissionList.Count;
 				m_reputationScroll.totalCount = m_reputationCnfs.Count;
-				ChangeViewTo(0, _1: true);
+				ChangeViewTo(0, p2: true);
 			}
 			else
 			{
@@ -165,24 +165,24 @@ public class SBSectReputationUIController : UIControllerBase
 		}
 	}
 
-	private void ChangeViewTo(int _1, bool _1 = false)
+	private void ChangeViewTo(int p1, bool p2 = false)
 	{
-		m_curViewType = _1;
-		m_switchCtrl.SetToUIStateExtra((_1 == 0) ? "Reputation" : "Summary", _1: false, _1);
-		if (_1)
+		m_curViewType = p1;
+		m_switchCtrl.SetToUIStateExtra((p1 == 0) ? "Reputation" : "Summary", p2: false, p2);
+		if (p2)
 		{
-			m_summaryScroll.transform.parent.SetActiveSafely(_1 == 1);
-			m_reputationScroll.transform.parent.SetActiveSafely(_1 == 0);
+			m_summaryScroll.transform.parent.SetActiveSafely(p1 == 1);
+			m_reputationScroll.transform.parent.SetActiveSafely(p1 == 0);
 		}
-		m_reputationBtnCtrl.SetToUIStateExtra((_1 == 0) ? "Select" : "Normal");
-		m_summaryBtnCtrl.SetToUIStateExtra((_1 == 0) ? "Normal" : "Select");
-		if (_1 == 0)
+		m_reputationBtnCtrl.SetToUIStateExtra((p1 == 0) ? "Select" : "Normal");
+		m_summaryBtnCtrl.SetToUIStateExtra((p1 == 0) ? "Normal" : "Select");
+		if (p1 == 0)
 		{
 			ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 			float verticalNormalizedPosition = m_reputationScroll.verticalNormalizedPosition;
-			int num = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024UDe() : 0);
-			int num2 = ((!_1) ? m_reputationScroll.StartItemIndex : 0);
-			if (_1)
+			int num = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024dfe() : 0);
+			int num2 = ((!p2) ? m_reputationScroll.StartItemIndex : 0);
+			if (p2)
 			{
 				for (int i = 0; i < m_reputationCnfs.Count; i++)
 				{
@@ -204,8 +204,8 @@ public class SBSectReputationUIController : UIControllerBase
 					num2 = m_reputationCnfs.Count - 7;
 				}
 			}
-			m_reputationScroll.RefillCells(num2, _1);
-			if (!_1)
+			m_reputationScroll.RefillCells(num2, p2);
+			if (!p2)
 			{
 				m_reputationScroll.verticalNormalizedPosition = verticalNormalizedPosition;
 			}
@@ -213,25 +213,25 @@ public class SBSectReputationUIController : UIControllerBase
 		else
 		{
 			float verticalNormalizedPosition2 = m_summaryScroll.verticalNormalizedPosition;
-			m_summaryScroll.RefillCells((!_1) ? m_summaryScroll.StartItemIndex : 0, _1);
-			if (!_1)
+			m_summaryScroll.RefillCells((!p2) ? m_summaryScroll.StartItemIndex : 0, p2);
+			if (!p2)
 			{
 				m_summaryScroll.verticalNormalizedPosition = verticalNormalizedPosition2;
 			}
 		}
 	}
 
-	private void OnSummaryPoolObjectCreated(string _1, GameObject _1)
+	private void OnSummaryPoolObjectCreated(string p1, GameObject p2)
 	{
-		SBSectReputationSummaryItemUIController sBSectReputationSummaryItemUIController = GameObjectUtility.AddControllerToGameObject<SBSectReputationSummaryItemUIController>(_1);
-		sBSectReputationSummaryItemUIController.Init(sBSectReputationSummaryItemUIController, _1: false);
+		SBSectReputationSummaryItemUIController sBSectReputationSummaryItemUIController = GameObjectUtility.AddControllerToGameObject<SBSectReputationSummaryItemUIController>(p2);
+		sBSectReputationSummaryItemUIController.Init(sBSectReputationSummaryItemUIController, p2: false);
 		sBSectReputationSummaryItemUIController.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(sBSectReputationSummaryItemUIController.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnSummaryUIItemNeedFill));
 		sBSectReputationSummaryItemUIController.EventOnGetMissionReward = OnGetMissionReward;
 	}
 
-	private void OnSummaryUIItemNeedFill(UIControllerBase _1)
+	private void OnSummaryUIItemNeedFill(UIControllerBase p1)
 	{
-		SBSectReputationSummaryItemUIController sBSectReputationSummaryItemUIController = _1 as SBSectReputationSummaryItemUIController;
+		SBSectReputationSummaryItemUIController sBSectReputationSummaryItemUIController = p1 as SBSectReputationSummaryItemUIController;
 		if (sBSectReputationSummaryItemUIController.ItemIndex < m_processingMissions.Count)
 		{
 			sBSectReputationSummaryItemUIController.UpdateItem(m_processingMissions.get_Item(sBSectReputationSummaryItemUIController.ItemIndex));
@@ -242,18 +242,18 @@ public class SBSectReputationUIController : UIControllerBase
 		}
 	}
 
-	private void OnReputationPoolObjectCreated(string _1, GameObject _1)
+	private void OnReputationPoolObjectCreated(string p1, GameObject p2)
 	{
-		SBSectReputationItemUIController sBSectReputationItemUIController = GameObjectUtility.AddControllerToGameObject<SBSectReputationItemUIController>(_1);
-		sBSectReputationItemUIController.Init(sBSectReputationItemUIController, _1: false);
+		SBSectReputationItemUIController sBSectReputationItemUIController = GameObjectUtility.AddControllerToGameObject<SBSectReputationItemUIController>(p2);
+		sBSectReputationItemUIController.Init(sBSectReputationItemUIController, p2: false);
 		sBSectReputationItemUIController.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(sBSectReputationItemUIController.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnReputationUIItemNeedFill));
 		sBSectReputationItemUIController.EventOnGetReward = OnGetReputationReward;
 		sBSectReputationItemUIController.EventOnUnlockTip = OnUnlockTipClick;
 	}
 
-	private void OnReputationUIItemNeedFill(UIControllerBase _1)
+	private void OnReputationUIItemNeedFill(UIControllerBase p1)
 	{
-		SBSectReputationItemUIController sBSectReputationItemUIController = _1 as SBSectReputationItemUIController;
+		SBSectReputationItemUIController sBSectReputationItemUIController = p1 as SBSectReputationItemUIController;
 		sBSectReputationItemUIController.UpdateView(m_reputationCnfs.get_Item(sBSectReputationItemUIController.ItemIndex));
 	}
 
@@ -278,7 +278,7 @@ public class SBSectReputationUIController : UIControllerBase
 					m_reputationCnfs.Add(item.Value);
 				}
 			}
-			m_reputationCnfs.Sort((ConfigDataSBSectReputationInfo configDataSBSectReputationInfo, ConfigDataSBSectReputationInfo configDataSBSectReputationInfo2) => configDataSBSectReputationInfo.Level - configDataSBSectReputationInfo2.Level);
+			m_reputationCnfs.Sort((ConfigDataSBSectReputationInfo p1, ConfigDataSBSectReputationInfo p2) => p1.Level - p2.Level);
 		}
 		m_tmpMissionIds.AddRange(curSeasonConfig.WeeklyMissionIds);
 		m_tmpMissionIds.AddRange(curSeasonConfig.SeasonMissionIds);
@@ -287,22 +287,22 @@ public class SBSectReputationUIController : UIControllerBase
 		m_completedMissionList.Sort(SortCompleteMissionFun);
 	}
 
-	private int SortProcessingMissionsFun(ILBGamePlayerProcessingMissionBase _1, ILBGamePlayerProcessingMissionBase _1)
+	private int SortProcessingMissionsFun(ILBGamePlayerProcessingMissionBase p1, ILBGamePlayerProcessingMissionBase p2)
 	{
 		ConfigDataSelfBuildSectSeasonInfo curSeasonConfig = SBSectHomeUIUtil.GetCurSeasonConfig();
-		if (_1._0024tHe() != _1._0024tHe())
+		if (p1._0024ije() != p2._0024ije())
 		{
-			if (!_1._0024tHe())
+			if (!p1._0024ije())
 			{
 				return 1;
 			}
 			return -1;
 		}
-		int num = curSeasonConfig.WeeklyMissionIds.IndexOf(_1._0024RHe().ID);
-		int num2 = curSeasonConfig.WeeklyMissionIds.IndexOf(_1._0024RHe().ID);
+		int num = curSeasonConfig.WeeklyMissionIds.IndexOf(p1._0024Gje().ID);
+		int num2 = curSeasonConfig.WeeklyMissionIds.IndexOf(p2._0024Gje().ID);
 		if (num < 0 && num2 < 0)
 		{
-			return _1._0024RHe().SortId - _1._0024RHe().SortId;
+			return p1._0024Gje().SortId - p2._0024Gje().SortId;
 		}
 		if (num >= 0 && num2 < 0)
 		{
@@ -312,17 +312,17 @@ public class SBSectReputationUIController : UIControllerBase
 		{
 			return 1;
 		}
-		return _1._0024RHe().SortId - _1._0024RHe().SortId;
+		return p1._0024Gje().SortId - p2._0024Gje().SortId;
 	}
 
-	private int SortCompleteMissionFun(ConfigDataMissionInfo _1, ConfigDataMissionInfo _1)
+	private int SortCompleteMissionFun(ConfigDataMissionInfo p1, ConfigDataMissionInfo p2)
 	{
 		ConfigDataSelfBuildSectSeasonInfo curSeasonConfig = SBSectHomeUIUtil.GetCurSeasonConfig();
-		int num = curSeasonConfig.WeeklyMissionIds.IndexOf(_1.ID);
-		int num2 = curSeasonConfig.WeeklyMissionIds.IndexOf(_1.ID);
+		int num = curSeasonConfig.WeeklyMissionIds.IndexOf(p1.ID);
+		int num2 = curSeasonConfig.WeeklyMissionIds.IndexOf(p2.ID);
 		if (num < 0 && num2 < 0)
 		{
-			return _1.SortId - _1.SortId;
+			return p1.SortId - p2.SortId;
 		}
 		if (num >= 0 && num2 < 0)
 		{
@@ -332,27 +332,27 @@ public class SBSectReputationUIController : UIControllerBase
 		{
 			return 1;
 		}
-		return _1.SortId - _1.SortId;
+		return p1.SortId - p2.SortId;
 	}
 
-	private void OnGetReputationReward(ConfigDataSBSectReputationInfo _1)
+	private void OnGetReputationReward(ConfigDataSBSectReputationInfo p1)
 	{
-		if (SBSectHomeUIUtil.CanGetReputationLevelReward(_1) && EventOnClaimReputationReward != null)
+		if (SBSectHomeUIUtil.CanGetReputationLevelReward(p1) && EventOnClaimReputationReward != null)
 		{
 			EventOnClaimReputationReward();
 		}
 	}
 
-	private void OnUnlockTipClick(ConfigDataSBSectReputationInfo _1, GameObject _1)
+	private void OnUnlockTipClick(ConfigDataSBSectReputationInfo p1, GameObject p2)
 	{
-		if (_1 != null && !(null == _1))
+		if (p1 != null && !(null == p2))
 		{
-			Vector3 position = _1.transform.position;
+			Vector3 position = p2.transform.position;
 			Vector3 vector = m_tipTrans.transform.InverseTransformPoint(position);
 			Transform child = m_tipTrans.transform.GetChild(0);
 			m_tipTrans.SetToUIStateExtra("In");
 			child.GetComponent<RectTransform>().anchoredPosition = new Vector2(vector.x, vector.y + 90f);
-			m_tipTrans.transform.Find("Tips/Text").GetComponent<Text>().text = ConfigDataUtils._0024MGb(_1.UnlockDescStrKey);
+			m_tipTrans.transform.Find("Tips/Text").GetComponent<Text>().text = ConfigDataUtils._0024Shb(p1.UnlockDescStrKey);
 		}
 	}
 
@@ -361,11 +361,11 @@ public class SBSectReputationUIController : UIControllerBase
 		m_tipTrans.SetToUIStateExtra("Out");
 	}
 
-	private void OnGetMissionReward(int _1)
+	private void OnGetMissionReward(int p1)
 	{
 		if (EventOnClaimMissionReward != null)
 		{
-			EventOnClaimMissionReward(_1);
+			EventOnClaimMissionReward(p1);
 		}
 	}
 }

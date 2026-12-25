@@ -231,10 +231,10 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 		}
 	}
 
-	public List<int> GetEliteTaskIds(PeakArenaCharCategoryType _1)
+	public List<int> GetEliteTaskIds(PeakArenaCharCategoryType p1)
 	{
 		List<int> list = new List<int>();
-		switch (_1)
+		switch (p1)
 		{
 		case PeakArenaCharCategoryType.PeakArenaCharCategoryType_AttackChar:
 			list.AddRange(AttackEliteTasks);
@@ -258,26 +258,26 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPeakArenaCharStatisticSetupInfo(ConfigDataPeakArenaCharStatisticSetupInfo _1)
+	public ConfigDataPeakArenaCharStatisticSetupInfo(ConfigDataPeakArenaCharStatisticSetupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		AttackChars_ = _1.AttackChars_.Clone();
-		AttackEliteTasks_ = _1.AttackEliteTasks_.Clone();
-		AttackBloodGroupId_ = _1.AttackBloodGroupId_;
-		DefendChars_ = _1.DefendChars_.Clone();
-		DefendEliteTasks_ = _1.DefendEliteTasks_.Clone();
-		DefendBloodGroupId_ = _1.DefendBloodGroupId_;
-		HpChars_ = _1.HpChars_.Clone();
-		HpEliteTasks_ = _1.HpEliteTasks_.Clone();
-		HpBloodGroupId_ = _1.HpBloodGroupId_;
-		WarriorChars_ = _1.WarriorChars_.Clone();
-		WarriorEliteTasks_ = _1.WarriorEliteTasks_.Clone();
-		WarriorBloodGroupId_ = _1.WarriorBloodGroupId_;
-		EliteStartDan_ = _1.EliteStartDan_;
-		TagSlotNum_ = _1.TagSlotNum_;
-		EliteItemId_ = _1.EliteItemId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		AttackChars_ = p1.AttackChars_.Clone();
+		AttackEliteTasks_ = p1.AttackEliteTasks_.Clone();
+		AttackBloodGroupId_ = p1.AttackBloodGroupId_;
+		DefendChars_ = p1.DefendChars_.Clone();
+		DefendEliteTasks_ = p1.DefendEliteTasks_.Clone();
+		DefendBloodGroupId_ = p1.DefendBloodGroupId_;
+		HpChars_ = p1.HpChars_.Clone();
+		HpEliteTasks_ = p1.HpEliteTasks_.Clone();
+		HpBloodGroupId_ = p1.HpBloodGroupId_;
+		WarriorChars_ = p1.WarriorChars_.Clone();
+		WarriorEliteTasks_ = p1.WarriorEliteTasks_.Clone();
+		WarriorBloodGroupId_ = p1.WarriorBloodGroupId_;
+		EliteStartDan_ = p1.EliteStartDan_;
+		TagSlotNum_ = p1.TagSlotNum_;
+		EliteItemId_ = p1.EliteItemId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -287,87 +287,87 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPeakArenaCharStatisticSetupInfo);
+		return Equals(p1 as ConfigDataPeakArenaCharStatisticSetupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPeakArenaCharStatisticSetupInfo _1)
+	public bool Equals(ConfigDataPeakArenaCharStatisticSetupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!AttackChars_.Equals(_1.AttackChars_))
+		if (!AttackChars_.Equals(p1.AttackChars_))
 		{
 			return false;
 		}
-		if (!AttackEliteTasks_.Equals(_1.AttackEliteTasks_))
+		if (!AttackEliteTasks_.Equals(p1.AttackEliteTasks_))
 		{
 			return false;
 		}
-		if (AttackBloodGroupId != _1.AttackBloodGroupId)
+		if (AttackBloodGroupId != p1.AttackBloodGroupId)
 		{
 			return false;
 		}
-		if (!DefendChars_.Equals(_1.DefendChars_))
+		if (!DefendChars_.Equals(p1.DefendChars_))
 		{
 			return false;
 		}
-		if (!DefendEliteTasks_.Equals(_1.DefendEliteTasks_))
+		if (!DefendEliteTasks_.Equals(p1.DefendEliteTasks_))
 		{
 			return false;
 		}
-		if (DefendBloodGroupId != _1.DefendBloodGroupId)
+		if (DefendBloodGroupId != p1.DefendBloodGroupId)
 		{
 			return false;
 		}
-		if (!HpChars_.Equals(_1.HpChars_))
+		if (!HpChars_.Equals(p1.HpChars_))
 		{
 			return false;
 		}
-		if (!HpEliteTasks_.Equals(_1.HpEliteTasks_))
+		if (!HpEliteTasks_.Equals(p1.HpEliteTasks_))
 		{
 			return false;
 		}
-		if (HpBloodGroupId != _1.HpBloodGroupId)
+		if (HpBloodGroupId != p1.HpBloodGroupId)
 		{
 			return false;
 		}
-		if (!WarriorChars_.Equals(_1.WarriorChars_))
+		if (!WarriorChars_.Equals(p1.WarriorChars_))
 		{
 			return false;
 		}
-		if (!WarriorEliteTasks_.Equals(_1.WarriorEliteTasks_))
+		if (!WarriorEliteTasks_.Equals(p1.WarriorEliteTasks_))
 		{
 			return false;
 		}
-		if (WarriorBloodGroupId != _1.WarriorBloodGroupId)
+		if (WarriorBloodGroupId != p1.WarriorBloodGroupId)
 		{
 			return false;
 		}
-		if (EliteStartDan != _1.EliteStartDan)
+		if (EliteStartDan != p1.EliteStartDan)
 		{
 			return false;
 		}
-		if (TagSlotNum != _1.TagSlotNum)
+		if (TagSlotNum != p1.TagSlotNum)
 		{
 			return false;
 		}
-		if (EliteItemId != _1.EliteItemId)
+		if (EliteItemId != p1.EliteItemId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -428,59 +428,59 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		AttackChars_.WriteTo(_1, _repeated_AttackChars_codec);
-		AttackEliteTasks_.WriteTo(_1, _repeated_AttackEliteTasks_codec);
+		AttackChars_.WriteTo(p1, _repeated_AttackChars_codec);
+		AttackEliteTasks_.WriteTo(p1, _repeated_AttackEliteTasks_codec);
 		if (AttackBloodGroupId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(AttackBloodGroupId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(AttackBloodGroupId);
 		}
-		DefendChars_.WriteTo(_1, _repeated_DefendChars_codec);
-		DefendEliteTasks_.WriteTo(_1, _repeated_DefendEliteTasks_codec);
+		DefendChars_.WriteTo(p1, _repeated_DefendChars_codec);
+		DefendEliteTasks_.WriteTo(p1, _repeated_DefendEliteTasks_codec);
 		if (DefendBloodGroupId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(DefendBloodGroupId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(DefendBloodGroupId);
 		}
-		HpChars_.WriteTo(_1, _repeated_HpChars_codec);
-		HpEliteTasks_.WriteTo(_1, _repeated_HpEliteTasks_codec);
+		HpChars_.WriteTo(p1, _repeated_HpChars_codec);
+		HpEliteTasks_.WriteTo(p1, _repeated_HpEliteTasks_codec);
 		if (HpBloodGroupId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(HpBloodGroupId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(HpBloodGroupId);
 		}
-		WarriorChars_.WriteTo(_1, _repeated_WarriorChars_codec);
-		WarriorEliteTasks_.WriteTo(_1, _repeated_WarriorEliteTasks_codec);
+		WarriorChars_.WriteTo(p1, _repeated_WarriorChars_codec);
+		WarriorEliteTasks_.WriteTo(p1, _repeated_WarriorEliteTasks_codec);
 		if (WarriorBloodGroupId != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(WarriorBloodGroupId);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(WarriorBloodGroupId);
 		}
 		if (EliteStartDan != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(EliteStartDan);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(EliteStartDan);
 		}
 		if (TagSlotNum != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(TagSlotNum);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(TagSlotNum);
 		}
 		if (EliteItemId != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(EliteItemId);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(EliteItemId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -536,20 +536,20 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPeakArenaCharStatisticSetupInfo _1)
+	public void MergeFrom(ConfigDataPeakArenaCharStatisticSetupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (AttackChars_ == CommonFields.DefaultInts)
 		{
 			AttackChars_ = CommonFields.TempInts;
-			AttackChars_.Add(_1.AttackChars_);
+			AttackChars_.Add(p1.AttackChars_);
 			if (AttackChars_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -561,12 +561,12 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 		}
 		else
 		{
-			AttackChars_.Add(_1.AttackChars_);
+			AttackChars_.Add(p1.AttackChars_);
 		}
 		if (AttackEliteTasks_ == CommonFields.DefaultInts)
 		{
 			AttackEliteTasks_ = CommonFields.TempInts;
-			AttackEliteTasks_.Add(_1.AttackEliteTasks_);
+			AttackEliteTasks_.Add(p1.AttackEliteTasks_);
 			if (AttackEliteTasks_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -578,16 +578,16 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 		}
 		else
 		{
-			AttackEliteTasks_.Add(_1.AttackEliteTasks_);
+			AttackEliteTasks_.Add(p1.AttackEliteTasks_);
 		}
-		if (_1.AttackBloodGroupId != 0)
+		if (p1.AttackBloodGroupId != 0)
 		{
-			AttackBloodGroupId = _1.AttackBloodGroupId;
+			AttackBloodGroupId = p1.AttackBloodGroupId;
 		}
 		if (DefendChars_ == CommonFields.DefaultInts)
 		{
 			DefendChars_ = CommonFields.TempInts;
-			DefendChars_.Add(_1.DefendChars_);
+			DefendChars_.Add(p1.DefendChars_);
 			if (DefendChars_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -599,12 +599,12 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 		}
 		else
 		{
-			DefendChars_.Add(_1.DefendChars_);
+			DefendChars_.Add(p1.DefendChars_);
 		}
 		if (DefendEliteTasks_ == CommonFields.DefaultInts)
 		{
 			DefendEliteTasks_ = CommonFields.TempInts;
-			DefendEliteTasks_.Add(_1.DefendEliteTasks_);
+			DefendEliteTasks_.Add(p1.DefendEliteTasks_);
 			if (DefendEliteTasks_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -616,16 +616,16 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 		}
 		else
 		{
-			DefendEliteTasks_.Add(_1.DefendEliteTasks_);
+			DefendEliteTasks_.Add(p1.DefendEliteTasks_);
 		}
-		if (_1.DefendBloodGroupId != 0)
+		if (p1.DefendBloodGroupId != 0)
 		{
-			DefendBloodGroupId = _1.DefendBloodGroupId;
+			DefendBloodGroupId = p1.DefendBloodGroupId;
 		}
 		if (HpChars_ == CommonFields.DefaultInts)
 		{
 			HpChars_ = CommonFields.TempInts;
-			HpChars_.Add(_1.HpChars_);
+			HpChars_.Add(p1.HpChars_);
 			if (HpChars_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -637,12 +637,12 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 		}
 		else
 		{
-			HpChars_.Add(_1.HpChars_);
+			HpChars_.Add(p1.HpChars_);
 		}
 		if (HpEliteTasks_ == CommonFields.DefaultInts)
 		{
 			HpEliteTasks_ = CommonFields.TempInts;
-			HpEliteTasks_.Add(_1.HpEliteTasks_);
+			HpEliteTasks_.Add(p1.HpEliteTasks_);
 			if (HpEliteTasks_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -654,16 +654,16 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 		}
 		else
 		{
-			HpEliteTasks_.Add(_1.HpEliteTasks_);
+			HpEliteTasks_.Add(p1.HpEliteTasks_);
 		}
-		if (_1.HpBloodGroupId != 0)
+		if (p1.HpBloodGroupId != 0)
 		{
-			HpBloodGroupId = _1.HpBloodGroupId;
+			HpBloodGroupId = p1.HpBloodGroupId;
 		}
 		if (WarriorChars_ == CommonFields.DefaultInts)
 		{
 			WarriorChars_ = CommonFields.TempInts;
-			WarriorChars_.Add(_1.WarriorChars_);
+			WarriorChars_.Add(p1.WarriorChars_);
 			if (WarriorChars_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -675,12 +675,12 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 		}
 		else
 		{
-			WarriorChars_.Add(_1.WarriorChars_);
+			WarriorChars_.Add(p1.WarriorChars_);
 		}
 		if (WarriorEliteTasks_ == CommonFields.DefaultInts)
 		{
 			WarriorEliteTasks_ = CommonFields.TempInts;
-			WarriorEliteTasks_.Add(_1.WarriorEliteTasks_);
+			WarriorEliteTasks_.Add(p1.WarriorEliteTasks_);
 			if (WarriorEliteTasks_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -692,47 +692,47 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 		}
 		else
 		{
-			WarriorEliteTasks_.Add(_1.WarriorEliteTasks_);
+			WarriorEliteTasks_.Add(p1.WarriorEliteTasks_);
 		}
-		if (_1.WarriorBloodGroupId != 0)
+		if (p1.WarriorBloodGroupId != 0)
 		{
-			WarriorBloodGroupId = _1.WarriorBloodGroupId;
+			WarriorBloodGroupId = p1.WarriorBloodGroupId;
 		}
-		if (_1.EliteStartDan != 0)
+		if (p1.EliteStartDan != 0)
 		{
-			EliteStartDan = _1.EliteStartDan;
+			EliteStartDan = p1.EliteStartDan;
 		}
-		if (_1.TagSlotNum != 0)
+		if (p1.TagSlotNum != 0)
 		{
-			TagSlotNum = _1.TagSlotNum;
+			TagSlotNum = p1.TagSlotNum;
 		}
-		if (_1.EliteItemId != 0)
+		if (p1.EliteItemId != 0)
 		{
-			EliteItemId = _1.EliteItemId;
+			EliteItemId = p1.EliteItemId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (AttackChars_ == CommonFields.DefaultInts)
 				{
 					AttackChars_ = CommonFields.TempInts;
-					AttackChars_.AddEntriesFrom(_1, _repeated_AttackChars_codec);
+					AttackChars_.AddEntriesFrom(p1, _repeated_AttackChars_codec);
 					if (AttackChars_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -744,7 +744,7 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 				}
 				else
 				{
-					AttackChars_.AddEntriesFrom(_1, _repeated_AttackChars_codec);
+					AttackChars_.AddEntriesFrom(p1, _repeated_AttackChars_codec);
 				}
 				break;
 			case 32u:
@@ -752,7 +752,7 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 				if (AttackEliteTasks_ == CommonFields.DefaultInts)
 				{
 					AttackEliteTasks_ = CommonFields.TempInts;
-					AttackEliteTasks_.AddEntriesFrom(_1, _repeated_AttackEliteTasks_codec);
+					AttackEliteTasks_.AddEntriesFrom(p1, _repeated_AttackEliteTasks_codec);
 					if (AttackEliteTasks_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -764,18 +764,18 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 				}
 				else
 				{
-					AttackEliteTasks_.AddEntriesFrom(_1, _repeated_AttackEliteTasks_codec);
+					AttackEliteTasks_.AddEntriesFrom(p1, _repeated_AttackEliteTasks_codec);
 				}
 				break;
 			case 40u:
-				AttackBloodGroupId = _1.ReadInt32();
+				AttackBloodGroupId = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (DefendChars_ == CommonFields.DefaultInts)
 				{
 					DefendChars_ = CommonFields.TempInts;
-					DefendChars_.AddEntriesFrom(_1, _repeated_DefendChars_codec);
+					DefendChars_.AddEntriesFrom(p1, _repeated_DefendChars_codec);
 					if (DefendChars_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -787,7 +787,7 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 				}
 				else
 				{
-					DefendChars_.AddEntriesFrom(_1, _repeated_DefendChars_codec);
+					DefendChars_.AddEntriesFrom(p1, _repeated_DefendChars_codec);
 				}
 				break;
 			case 56u:
@@ -795,7 +795,7 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 				if (DefendEliteTasks_ == CommonFields.DefaultInts)
 				{
 					DefendEliteTasks_ = CommonFields.TempInts;
-					DefendEliteTasks_.AddEntriesFrom(_1, _repeated_DefendEliteTasks_codec);
+					DefendEliteTasks_.AddEntriesFrom(p1, _repeated_DefendEliteTasks_codec);
 					if (DefendEliteTasks_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -807,18 +807,18 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 				}
 				else
 				{
-					DefendEliteTasks_.AddEntriesFrom(_1, _repeated_DefendEliteTasks_codec);
+					DefendEliteTasks_.AddEntriesFrom(p1, _repeated_DefendEliteTasks_codec);
 				}
 				break;
 			case 64u:
-				DefendBloodGroupId = _1.ReadInt32();
+				DefendBloodGroupId = p1.ReadInt32();
 				break;
 			case 72u:
 			case 74u:
 				if (HpChars_ == CommonFields.DefaultInts)
 				{
 					HpChars_ = CommonFields.TempInts;
-					HpChars_.AddEntriesFrom(_1, _repeated_HpChars_codec);
+					HpChars_.AddEntriesFrom(p1, _repeated_HpChars_codec);
 					if (HpChars_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -830,7 +830,7 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 				}
 				else
 				{
-					HpChars_.AddEntriesFrom(_1, _repeated_HpChars_codec);
+					HpChars_.AddEntriesFrom(p1, _repeated_HpChars_codec);
 				}
 				break;
 			case 80u:
@@ -838,7 +838,7 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 				if (HpEliteTasks_ == CommonFields.DefaultInts)
 				{
 					HpEliteTasks_ = CommonFields.TempInts;
-					HpEliteTasks_.AddEntriesFrom(_1, _repeated_HpEliteTasks_codec);
+					HpEliteTasks_.AddEntriesFrom(p1, _repeated_HpEliteTasks_codec);
 					if (HpEliteTasks_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -850,18 +850,18 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 				}
 				else
 				{
-					HpEliteTasks_.AddEntriesFrom(_1, _repeated_HpEliteTasks_codec);
+					HpEliteTasks_.AddEntriesFrom(p1, _repeated_HpEliteTasks_codec);
 				}
 				break;
 			case 88u:
-				HpBloodGroupId = _1.ReadInt32();
+				HpBloodGroupId = p1.ReadInt32();
 				break;
 			case 96u:
 			case 98u:
 				if (WarriorChars_ == CommonFields.DefaultInts)
 				{
 					WarriorChars_ = CommonFields.TempInts;
-					WarriorChars_.AddEntriesFrom(_1, _repeated_WarriorChars_codec);
+					WarriorChars_.AddEntriesFrom(p1, _repeated_WarriorChars_codec);
 					if (WarriorChars_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -873,7 +873,7 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 				}
 				else
 				{
-					WarriorChars_.AddEntriesFrom(_1, _repeated_WarriorChars_codec);
+					WarriorChars_.AddEntriesFrom(p1, _repeated_WarriorChars_codec);
 				}
 				break;
 			case 104u:
@@ -881,7 +881,7 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 				if (WarriorEliteTasks_ == CommonFields.DefaultInts)
 				{
 					WarriorEliteTasks_ = CommonFields.TempInts;
-					WarriorEliteTasks_.AddEntriesFrom(_1, _repeated_WarriorEliteTasks_codec);
+					WarriorEliteTasks_.AddEntriesFrom(p1, _repeated_WarriorEliteTasks_codec);
 					if (WarriorEliteTasks_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -893,20 +893,20 @@ public sealed class ConfigDataPeakArenaCharStatisticSetupInfo : IMessage<ConfigD
 				}
 				else
 				{
-					WarriorEliteTasks_.AddEntriesFrom(_1, _repeated_WarriorEliteTasks_codec);
+					WarriorEliteTasks_.AddEntriesFrom(p1, _repeated_WarriorEliteTasks_codec);
 				}
 				break;
 			case 112u:
-				WarriorBloodGroupId = _1.ReadInt32();
+				WarriorBloodGroupId = p1.ReadInt32();
 				break;
 			case 120u:
-				EliteStartDan = _1.ReadInt32();
+				EliteStartDan = p1.ReadInt32();
 				break;
 			case 128u:
-				TagSlotNum = _1.ReadInt32();
+				TagSlotNum = p1.ReadInt32();
 				break;
 			case 136u:
-				EliteItemId = _1.ReadInt32();
+				EliteItemId = p1.ReadInt32();
 				break;
 			}
 		}

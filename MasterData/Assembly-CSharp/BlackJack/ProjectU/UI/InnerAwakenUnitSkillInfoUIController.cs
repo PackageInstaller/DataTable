@@ -55,19 +55,19 @@ public class InnerAwakenUnitSkillInfoUIController : MonoBehaviour
 		m_skillDescText.OnLinkClick.AddListener(OnContentLinkTextClick);
 	}
 
-	public void UpdateView(int _1, SkillTypeEnum _1, IStaticActor _1, SkillStatus _1)
+	public void UpdateView(int p1, SkillTypeEnum p2, IStaticActor p3, SkillStatus p4)
 	{
-		SkillUIInfo skillUIInfo = new SkillUIInfo(_1, _1);
-		UnderscoreLinkText underscoreLinkText = m_skillDescText;
-		if (ShowFormatSkillDesc(skillUIInfo))
+		SkillUIInfo p5 = new SkillUIInfo(p1, p2);
+		UnderscoreLinkText p6 = m_skillDescText;
+		if (ShowFormatSkillDesc(p5))
 		{
-			underscoreLinkText = null;
+			p6 = null;
 		}
-		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, m_costGroup, m_skillNameText, underscoreLinkText);
-		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, m_skillcdText, m_skillTypeText, m_skillRangeText, m_skillSelectRangeText);
-		string text = SkillUIInfo._0024atb(_1, _1);
-		m_skillIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetEffectSkinSkillIcon(_1, text));
-		if (_1 == SkillStatus.Learned)
+		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(p5, m_costGroup, m_skillNameText, p6);
+		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(p5, m_skillcdText, m_skillTypeText, m_skillRangeText, m_skillSelectRangeText);
+		string p7 = SkillUIInfo._0024HTb(p1, p2);
+		m_skillIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetEffectSkinSkillIcon(p3, p7));
+		if (p4 == SkillStatus.Learned)
 		{
 			UIUtility.SetImageDefault(m_skillIcon.gameObject);
 		}
@@ -77,13 +77,13 @@ public class InnerAwakenUnitSkillInfoUIController : MonoBehaviour
 		}
 	}
 
-	private bool ShowFormatSkillDesc(SkillUIInfo _1)
+	private bool ShowFormatSkillDesc(SkillUIInfo p1)
 	{
-		if (m_skillDescUIState == null || m_formatDescCtrl == null || _1 == null)
+		if (m_skillDescUIState == null || m_formatDescCtrl == null || p1 == null)
 		{
 			return false;
 		}
-		if (!m_formatDescCtrl.ShowFormatDesc(_1.m_desc, _1.m_skillType))
+		if (!m_formatDescCtrl.ShowFormatDesc(p1.m_desc, p1.m_skillType))
 		{
 			m_skillDescUIState.SetToUIStateExtra("Normal");
 			return false;
@@ -92,17 +92,17 @@ public class InnerAwakenUnitSkillInfoUIController : MonoBehaviour
 		return true;
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		if (_1.Equals("skill"))
+		if (p1.Equals("skill"))
 		{
 			float width = transform.parent.parent.GetComponent<RectTransform>().rect.width;
-			CommonSkillSimpleDescUIController.ShowSkillDesc(_1, transform.parent.parent, new Vector2(0f - width, 0f));
+			CommonSkillSimpleDescUIController.ShowSkillDesc(p2, transform.parent.parent, new Vector2(0f - width, 0f));
 		}
-		else if (_1.Equals("buff"))
+		else if (p1.Equals("buff"))
 		{
 			float width2 = transform.parent.parent.GetComponent<RectTransform>().rect.width;
-			CommonSkillSimpleDescUIController.ShowBuffDesc(_1, transform.parent.parent, new Vector2(0f - width2, 0f));
+			CommonSkillSimpleDescUIController.ShowBuffDesc(p2, transform.parent.parent, new Vector2(0f - width2, 0f));
 		}
 	}
 }

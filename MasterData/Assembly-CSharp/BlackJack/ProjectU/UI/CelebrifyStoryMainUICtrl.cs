@@ -55,15 +55,15 @@ public class CelebrifyStoryMainUICtrl : UIControllerBase
 		m_explanationBtn.onClick.AddListener(OnExplanationBntClick);
 	}
 
-	public UIProcess CreateShowUIProcess(bool _1)
+	public UIProcess CreateShowUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(CelebrityStoryEntryInfo _1)
+	public void UpdateView(CelebrityStoryEntryInfo p1)
 	{
-		SetStartGameButton(_1._0024EFb());
+		SetStartGameButton(p1._0024Kgb());
 	}
 
 	private void OnQuitBntClick()
@@ -114,9 +114,9 @@ public class CelebrifyStoryMainUICtrl : UIControllerBase
 		}
 	}
 
-	private void SetStartGameButton(bool _1)
+	private void SetStartGameButton(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_gameStartState.SetToUIStateExtra("New");
 		}

@@ -5,10 +5,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompFaBaoChallenge : GamePlayerCompFaBaoChallengeBase, IGamePlayerCompFaBaoChallenge, IGamePlayerCompFaBaoChallengeBase, IGamePlayerComp, IGamePlayerFaBaoChallengeBase, IGamePlayerFaBaoChallenge
 {
-	private IFaBaoChallengeDataContainer _0024Vdb;
+	private IFaBaoChallengeDataContainer _0024tDb;
 
-	public GamePlayerCompFaBaoChallenge(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompFaBaoChallenge(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -18,23 +18,23 @@ public sealed class GamePlayerCompFaBaoChallenge : GamePlayerCompFaBaoChallengeB
 		{
 			return false;
 		}
-		_0024Vdb = _0024fQB()._0024LQd() as IFaBaoChallengeDataContainer;
+		_0024tDb = _0024NrB()._0024NRd() as IFaBaoChallengeDataContainer;
 		return true;
 	}
 
-	public bool _0024Iwd(int _1, int _1)
+	public bool _0024Kxd(int p1, int p2)
 	{
-		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = _0024RSB(_1, _1);
+		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = _0024aTB(p1, p2);
 		if (configDataFaBaoChallengeLevelInfo == null)
 		{
 			return false;
 		}
-		int num = _0024Vdb._0024uXe(_1);
-		if (_1 > num + 1)
+		int num = _0024tDb._0024jze(p1);
+		if (p2 > num + 1)
 		{
 			return false;
 		}
-		if (!_0024uSB(configDataFaBaoChallengeLevelInfo))
+		if (!_0024CTB(configDataFaBaoChallengeLevelInfo))
 		{
 			return false;
 		}

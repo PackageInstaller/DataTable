@@ -8,15 +8,15 @@ namespace BlackJack.ProjectU.UI;
 
 public static class XYSTeamDetailHelper
 {
-	public static IEnumerable<KeyValuePair<int, int>> ClimbTowerAllTreasures(int _1)
+	public static IEnumerable<KeyValuePair<int, int>> ClimbTowerAllTreasures(int p1)
 	{
-		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024EoD(_1).GetGameTreasureCards();
+		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024GpD(p1).GetGameTreasureCards();
 	}
 
-	public static int GetHeroPropertyValueFromTreasure(int _1, int _1, PropertiesId _1)
+	public static int GetHeroPropertyValueFromTreasure(int p1, int p2, PropertiesId p3)
 	{
 		int num = 0;
-		IEnumerable<KeyValuePair<int, int>> enumerable = ClimbTowerAllTreasures(_1);
+		IEnumerable<KeyValuePair<int, int>> enumerable = ClimbTowerAllTreasures(p1);
 		if (enumerable == null)
 		{
 			return 0;
@@ -24,50 +24,50 @@ public static class XYSTeamDetailHelper
 		foreach (KeyValuePair<int, int> item in enumerable)
 		{
 			ConfigDataClimbTowerTreasureCardInfo configDataClimbTowerTreasureCardInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardInfo(item.Key);
-			if (!configDataClimbTowerTreasureCardInfo.CharId.Contains(_1) || configDataClimbTowerTreasureCardInfo.PropertiesList == null)
+			if (!configDataClimbTowerTreasureCardInfo.CharId.Contains(p2) || configDataClimbTowerTreasureCardInfo.PropertiesList == null)
 			{
 				continue;
 			}
 			foreach (CommonPropertyInfo properties in configDataClimbTowerTreasureCardInfo.PropertiesList)
 			{
-				if (properties.Id == _1)
+				if (properties.Id == p3)
 				{
-					num += ParsePropertyValue(_1, properties.Value) * item.Value;
+					num += ParsePropertyValue(p3, properties.Value) * item.Value;
 					break;
 				}
 			}
 		}
-		Debug.Log("法宝附加属性：" + _1.ToString() + "  " + num);
+		Debug.Log("法宝附加属性：" + p3.ToString() + "  " + num);
 		return num;
 	}
 
-	public static int ParsePropertyValue(PropertiesId _1, int _1)
+	public static int ParsePropertyValue(PropertiesId p1, int p2)
 	{
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1);
 		if (configDataPropertiesInfo == null)
 		{
 			return 0;
 		}
 		if (configDataPropertiesInfo.ShowType == PropertyShowType.PropertyShowType_ShowNum)
 		{
-			return _1;
+			return p2;
 		}
 		if (configDataPropertiesInfo.ShowType == PropertyShowType.PropertyShowType_ShowNunPercent)
 		{
-			return Mathf.RoundToInt((float)_1 / 100f);
+			return Mathf.RoundToInt((float)p2 / 100f);
 		}
 		if (configDataPropertiesInfo.ShowType == PropertyShowType.PropertyShowType_ShowNunTenth)
 		{
-			return Mathf.RoundToInt((float)_1 / 10f);
+			return Mathf.RoundToInt((float)p2 / 10f);
 		}
 		if (configDataPropertiesInfo.ShowType == PropertyShowType.PropertyShowType_ShowThousandred)
 		{
-			return Mathf.RoundToInt((float)_1 / 1000f);
+			return Mathf.RoundToInt((float)p2 / 1000f);
 		}
 		if (configDataPropertiesInfo.ShowType == PropertyShowType.PropertyShowType_ShowPercent)
 		{
-			return Mathf.RoundToInt((float)_1 / 100f);
+			return Mathf.RoundToInt((float)p2 / 100f);
 		}
-		return _1;
+		return p2;
 	}
 }

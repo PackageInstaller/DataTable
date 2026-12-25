@@ -241,23 +241,23 @@ public sealed class ProAbysslChallengeLevelInfo : IMessage<ProAbysslChallengeLev
 	}
 
 	[DebuggerNonUserCode]
-	public ProAbysslChallengeLevelInfo(ProAbysslChallengeLevelInfo _1)
+	public ProAbysslChallengeLevelInfo(ProAbysslChallengeLevelInfo p1)
 		: this()
 	{
-		LevelId_ = _1.LevelId_;
-		IsCompleted_ = _1.IsCompleted_;
-		TopDamage_ = _1.TopDamage_;
-		TopDamageCompletedInfo_ = ((_1.TopDamageCompletedInfo_ != null) ? _1.TopDamageCompletedInfo_.Clone() : null);
-		AffixIds_ = _1.AffixIds_.Clone();
-		StartTime_ = _1.StartTime_;
-		EndTime_ = _1.EndTime_;
-		IsOpen_ = _1.IsOpen_;
-		RewardTopStageIndex_ = _1.RewardTopStageIndex_;
-		Version_ = _1.Version_;
-		RankTopDamage_ = _1.RankTopDamage_;
-		RankIndex_ = _1.RankIndex_;
-		OldTopDamage_ = _1.OldTopDamage_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LevelId_ = p1.LevelId_;
+		IsCompleted_ = p1.IsCompleted_;
+		TopDamage_ = p1.TopDamage_;
+		TopDamageCompletedInfo_ = ((p1.TopDamageCompletedInfo_ != null) ? p1.TopDamageCompletedInfo_.Clone() : null);
+		AffixIds_ = p1.AffixIds_.Clone();
+		StartTime_ = p1.StartTime_;
+		EndTime_ = p1.EndTime_;
+		IsOpen_ = p1.IsOpen_;
+		RewardTopStageIndex_ = p1.RewardTopStageIndex_;
+		Version_ = p1.Version_;
+		RankTopDamage_ = p1.RankTopDamage_;
+		RankIndex_ = p1.RankIndex_;
+		OldTopDamage_ = p1.OldTopDamage_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -267,75 +267,75 @@ public sealed class ProAbysslChallengeLevelInfo : IMessage<ProAbysslChallengeLev
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProAbysslChallengeLevelInfo);
+		return Equals(p1 as ProAbysslChallengeLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProAbysslChallengeLevelInfo _1)
+	public bool Equals(ProAbysslChallengeLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (IsCompleted != _1.IsCompleted)
+		if (IsCompleted != p1.IsCompleted)
 		{
 			return false;
 		}
-		if (TopDamage != _1.TopDamage)
+		if (TopDamage != p1.TopDamage)
 		{
 			return false;
 		}
-		if (!object.Equals(TopDamageCompletedInfo, _1.TopDamageCompletedInfo))
+		if (!object.Equals(TopDamageCompletedInfo, p1.TopDamageCompletedInfo))
 		{
 			return false;
 		}
-		if (!AffixIds_.Equals(_1.AffixIds_))
+		if (!AffixIds_.Equals(p1.AffixIds_))
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		if (IsOpen != _1.IsOpen)
+		if (IsOpen != p1.IsOpen)
 		{
 			return false;
 		}
-		if (RewardTopStageIndex != _1.RewardTopStageIndex)
+		if (RewardTopStageIndex != p1.RewardTopStageIndex)
 		{
 			return false;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (RankTopDamage != _1.RankTopDamage)
+		if (RankTopDamage != p1.RankTopDamage)
 		{
 			return false;
 		}
-		if (RankIndex != _1.RankIndex)
+		if (RankIndex != p1.RankIndex)
 		{
 			return false;
 		}
-		if (OldTopDamage != _1.OldTopDamage)
+		if (OldTopDamage != p1.OldTopDamage)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -405,72 +405,72 @@ public sealed class ProAbysslChallengeLevelInfo : IMessage<ProAbysslChallengeLev
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(LevelId);
 		}
 		if (IsCompleted)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsCompleted);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsCompleted);
 		}
 		if (TopDamage != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(TopDamage);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(TopDamage);
 		}
 		if (TopDamageCompletedInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(TopDamageCompletedInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(TopDamageCompletedInfo);
 		}
-		AffixIds_.WriteTo(_1, _repeated_AffixIds_codec);
+		AffixIds_.WriteTo(p1, _repeated_AffixIds_codec);
 		if (StartTime != 0L)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt64(StartTime);
+			p1.WriteRawTag(56);
+			p1.WriteInt64(StartTime);
 		}
 		if (EndTime != 0L)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt64(EndTime);
+			p1.WriteRawTag(64);
+			p1.WriteInt64(EndTime);
 		}
 		if (IsOpen)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(IsOpen);
+			p1.WriteRawTag(72);
+			p1.WriteBool(IsOpen);
 		}
 		if (RewardTopStageIndex != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(RewardTopStageIndex);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(RewardTopStageIndex);
 		}
 		if (Version != 0L)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt64(Version);
+			p1.WriteRawTag(88);
+			p1.WriteInt64(Version);
 		}
 		if (RankTopDamage != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(RankTopDamage);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(RankTopDamage);
 		}
 		if (RankIndex != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(RankIndex);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(RankIndex);
 		}
 		if (OldTopDamage != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(OldTopDamage);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(OldTopDamage);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -535,122 +535,122 @@ public sealed class ProAbysslChallengeLevelInfo : IMessage<ProAbysslChallengeLev
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProAbysslChallengeLevelInfo _1)
+	public void MergeFrom(ProAbysslChallengeLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.LevelId != 0)
+		if (p1.LevelId != 0)
 		{
-			LevelId = _1.LevelId;
+			LevelId = p1.LevelId;
 		}
-		if (_1.IsCompleted)
+		if (p1.IsCompleted)
 		{
-			IsCompleted = _1.IsCompleted;
+			IsCompleted = p1.IsCompleted;
 		}
-		if (_1.TopDamage != 0)
+		if (p1.TopDamage != 0)
 		{
-			TopDamage = _1.TopDamage;
+			TopDamage = p1.TopDamage;
 		}
-		if (_1.TopDamageCompletedInfo_ != null)
+		if (p1.TopDamageCompletedInfo_ != null)
 		{
 			if (TopDamageCompletedInfo_ == null)
 			{
 				TopDamageCompletedInfo_ = new ProAbysslChallengeLevelCompletedInfo();
 			}
-			TopDamageCompletedInfo.MergeFrom(_1.TopDamageCompletedInfo);
+			TopDamageCompletedInfo.MergeFrom(p1.TopDamageCompletedInfo);
 		}
-		AffixIds_.Add(_1.AffixIds_);
-		if (_1.StartTime != 0L)
+		AffixIds_.Add(p1.AffixIds_);
+		if (p1.StartTime != 0L)
 		{
-			StartTime = _1.StartTime;
+			StartTime = p1.StartTime;
 		}
-		if (_1.EndTime != 0L)
+		if (p1.EndTime != 0L)
 		{
-			EndTime = _1.EndTime;
+			EndTime = p1.EndTime;
 		}
-		if (_1.IsOpen)
+		if (p1.IsOpen)
 		{
-			IsOpen = _1.IsOpen;
+			IsOpen = p1.IsOpen;
 		}
-		if (_1.RewardTopStageIndex != 0)
+		if (p1.RewardTopStageIndex != 0)
 		{
-			RewardTopStageIndex = _1.RewardTopStageIndex;
+			RewardTopStageIndex = p1.RewardTopStageIndex;
 		}
-		if (_1.Version != 0L)
+		if (p1.Version != 0L)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		if (_1.RankTopDamage != 0)
+		if (p1.RankTopDamage != 0)
 		{
-			RankTopDamage = _1.RankTopDamage;
+			RankTopDamage = p1.RankTopDamage;
 		}
-		if (_1.RankIndex != 0)
+		if (p1.RankIndex != 0)
 		{
-			RankIndex = _1.RankIndex;
+			RankIndex = p1.RankIndex;
 		}
-		if (_1.OldTopDamage != 0)
+		if (p1.OldTopDamage != 0)
 		{
-			OldTopDamage = _1.OldTopDamage;
+			OldTopDamage = p1.OldTopDamage;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 16u:
-				IsCompleted = _1.ReadBool();
+				IsCompleted = p1.ReadBool();
 				break;
 			case 24u:
-				TopDamage = _1.ReadInt32();
+				TopDamage = p1.ReadInt32();
 				break;
 			case 42u:
 				if (TopDamageCompletedInfo_ == null)
 				{
 					TopDamageCompletedInfo_ = new ProAbysslChallengeLevelCompletedInfo();
 				}
-				_1.ReadMessage(TopDamageCompletedInfo_);
+				p1.ReadMessage(TopDamageCompletedInfo_);
 				break;
 			case 48u:
 			case 50u:
-				AffixIds_.AddEntriesFrom(_1, _repeated_AffixIds_codec);
+				AffixIds_.AddEntriesFrom(p1, _repeated_AffixIds_codec);
 				break;
 			case 56u:
-				StartTime = _1.ReadInt64();
+				StartTime = p1.ReadInt64();
 				break;
 			case 64u:
-				EndTime = _1.ReadInt64();
+				EndTime = p1.ReadInt64();
 				break;
 			case 72u:
-				IsOpen = _1.ReadBool();
+				IsOpen = p1.ReadBool();
 				break;
 			case 80u:
-				RewardTopStageIndex = _1.ReadInt32();
+				RewardTopStageIndex = p1.ReadInt32();
 				break;
 			case 88u:
-				Version = _1.ReadInt64();
+				Version = p1.ReadInt64();
 				break;
 			case 96u:
-				RankTopDamage = _1.ReadInt32();
+				RankTopDamage = p1.ReadInt32();
 				break;
 			case 104u:
-				RankIndex = _1.ReadInt32();
+				RankIndex = p1.ReadInt32();
 				break;
 			case 112u:
-				OldTopDamage = _1.ReadInt32();
+				OldTopDamage = p1.ReadInt32();
 				break;
 			}
 		}

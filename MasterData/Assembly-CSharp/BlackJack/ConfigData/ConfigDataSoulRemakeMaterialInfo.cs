@@ -63,13 +63,13 @@ public sealed class ConfigDataSoulRemakeMaterialInfo : IMessage<ConfigDataSoulRe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSoulRemakeMaterialInfo(ConfigDataSoulRemakeMaterialInfo _1)
+	public ConfigDataSoulRemakeMaterialInfo(ConfigDataSoulRemakeMaterialInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MaterialList_ = _1.MaterialList_.Clone();
-		RedefineMaterial_ = _1.RedefineMaterial_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MaterialList_ = p1.MaterialList_.Clone();
+		RedefineMaterial_ = p1.RedefineMaterial_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ConfigDataSoulRemakeMaterialInfo : IMessage<ConfigDataSoulRe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSoulRemakeMaterialInfo);
+		return Equals(p1 as ConfigDataSoulRemakeMaterialInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSoulRemakeMaterialInfo _1)
+	public bool Equals(ConfigDataSoulRemakeMaterialInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!MaterialList_.Equals(_1.MaterialList_))
+		if (!MaterialList_.Equals(p1.MaterialList_))
 		{
 			return false;
 		}
-		if (!RedefineMaterial_.Equals(_1.RedefineMaterial_))
+		if (!RedefineMaterial_.Equals(p1.RedefineMaterial_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ConfigDataSoulRemakeMaterialInfo : IMessage<ConfigDataSoulRe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		MaterialList_.WriteTo(_1, _repeated_MaterialList_codec);
-		RedefineMaterial_.WriteTo(_1, _repeated_RedefineMaterial_codec);
+		MaterialList_.WriteTo(p1, _repeated_MaterialList_codec);
+		RedefineMaterial_.WriteTo(p1, _repeated_RedefineMaterial_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,20 +167,20 @@ public sealed class ConfigDataSoulRemakeMaterialInfo : IMessage<ConfigDataSoulRe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSoulRemakeMaterialInfo _1)
+	public void MergeFrom(ConfigDataSoulRemakeMaterialInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (MaterialList_ == CommonFields.DefaultItemInfos)
 		{
 			MaterialList_ = CommonFields.TempItemInfos;
-			MaterialList_.Add(_1.MaterialList_);
+			MaterialList_.Add(p1.MaterialList_);
 			if (MaterialList_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -192,12 +192,12 @@ public sealed class ConfigDataSoulRemakeMaterialInfo : IMessage<ConfigDataSoulRe
 		}
 		else
 		{
-			MaterialList_.Add(_1.MaterialList_);
+			MaterialList_.Add(p1.MaterialList_);
 		}
 		if (RedefineMaterial_ == CommonFields.DefaultItemInfos)
 		{
 			RedefineMaterial_ = CommonFields.TempItemInfos;
-			RedefineMaterial_.Add(_1.RedefineMaterial_);
+			RedefineMaterial_.Add(p1.RedefineMaterial_);
 			if (RedefineMaterial_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -209,30 +209,30 @@ public sealed class ConfigDataSoulRemakeMaterialInfo : IMessage<ConfigDataSoulRe
 		}
 		else
 		{
-			RedefineMaterial_.Add(_1.RedefineMaterial_);
+			RedefineMaterial_.Add(p1.RedefineMaterial_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (MaterialList_ == CommonFields.DefaultItemInfos)
 				{
 					MaterialList_ = CommonFields.TempItemInfos;
-					MaterialList_.AddEntriesFrom(_1, _repeated_MaterialList_codec);
+					MaterialList_.AddEntriesFrom(p1, _repeated_MaterialList_codec);
 					if (MaterialList_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -244,14 +244,14 @@ public sealed class ConfigDataSoulRemakeMaterialInfo : IMessage<ConfigDataSoulRe
 				}
 				else
 				{
-					MaterialList_.AddEntriesFrom(_1, _repeated_MaterialList_codec);
+					MaterialList_.AddEntriesFrom(p1, _repeated_MaterialList_codec);
 				}
 				break;
 			case 34u:
 				if (RedefineMaterial_ == CommonFields.DefaultItemInfos)
 				{
 					RedefineMaterial_ = CommonFields.TempItemInfos;
-					RedefineMaterial_.AddEntriesFrom(_1, _repeated_RedefineMaterial_codec);
+					RedefineMaterial_.AddEntriesFrom(p1, _repeated_RedefineMaterial_codec);
 					if (RedefineMaterial_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -263,7 +263,7 @@ public sealed class ConfigDataSoulRemakeMaterialInfo : IMessage<ConfigDataSoulRe
 				}
 				else
 				{
-					RedefineMaterial_.AddEntriesFrom(_1, _repeated_RedefineMaterial_codec);
+					RedefineMaterial_.AddEntriesFrom(p1, _repeated_RedefineMaterial_codec);
 				}
 				break;
 			}

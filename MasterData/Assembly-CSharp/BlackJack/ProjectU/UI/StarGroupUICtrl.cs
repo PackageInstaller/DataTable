@@ -24,13 +24,13 @@ public class StarGroupUICtrl : UIControllerBase
 	[AutoBind("./Star05/StarImage", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_star5;
 
-	public void UpdateStar(int _1)
+	public void UpdateStar(int p1)
 	{
-		m_star5.SetActiveSafely(_1 > 5);
-		m_star4.SetActiveSafely(_1 > 4);
-		m_star3.SetActiveSafely(_1 > 3);
-		m_star2.SetActiveSafely(_1 > 2);
-		m_star1.SetActiveSafely(_1 > 1);
-		m_star0.SetActiveSafely(_1 > 0);
+		m_star5.SetActiveSafely(p1 > 5);
+		m_star4.SetActiveSafely(p1 > 4);
+		m_star3.SetActiveSafely(p1 > 3);
+		m_star2.SetActiveSafely(p1 > 2);
+		m_star1.SetActiveSafely(p1 > 1);
+		m_star0.SetActiveSafely(p1 > 0);
 	}
 }

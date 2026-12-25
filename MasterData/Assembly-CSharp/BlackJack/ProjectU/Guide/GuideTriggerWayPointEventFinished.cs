@@ -11,18 +11,18 @@ public class GuideTriggerWayPointEventFinished : GuideTrigger
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.WprldMap_OnTreasureBoxOrEvent, OnEventFinished);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.WprldMap_OnTreasureBoxOrEvent, OnEventFinished);
 	}
 
 	protected override void UnregisterListener()
 	{
 		base.UnregisterListener();
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.WprldMap_OnTreasureBoxOrEvent, OnEventFinished);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.WprldMap_OnTreasureBoxOrEvent, OnEventFinished);
 	}
 
-	private void OnEventFinished(int _1)
+	private void OnEventFinished(int p1)
 	{
-		m_eventId = _1;
+		m_eventId = p1;
 		TryTrigger();
 	}
 

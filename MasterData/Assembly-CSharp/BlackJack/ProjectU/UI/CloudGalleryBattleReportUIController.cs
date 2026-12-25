@@ -42,9 +42,9 @@ public class CloudGalleryBattleReportUIController : UIControllerBase
 		m_reportItemPool.Setup(m_reportItemPrefab, m_content);
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -53,11 +53,11 @@ public class CloudGalleryBattleReportUIController : UIControllerBase
 		m_totalScoreText.text = CloudGalleryHelper.CurrentLevelListTotalScore().ToString();
 		m_scrollView.ScrollToTop();
 		m_reportItemPool.Deactive();
-		List<CloudGalleryLevelInfo> list = GameStaticVar.gamePlayer._0024fvd(CloudGalleryHelper.CurrentEntryId().Value).ToList();
+		List<CloudGalleryLevelInfo> list = GameStaticVar.gamePlayer._0024hwd(CloudGalleryHelper.CurrentEntryId().Value).ToList();
 		for (int i = 0; i < list.Count; i++)
 		{
-			CloudGalleryLevelInfo cloudGalleryLevelInfo = list.get_Item(i);
-			m_reportItemPool.Allocate().RefreshUI(cloudGalleryLevelInfo, i);
+			CloudGalleryLevelInfo p = list.get_Item(i);
+			m_reportItemPool.Allocate().RefreshUI(p, i);
 		}
 	}
 }

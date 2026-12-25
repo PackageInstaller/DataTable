@@ -95,14 +95,14 @@ public sealed class ConfigDataIntegrationActivityFuncRed : IMessage<ConfigDataIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataIntegrationActivityFuncRed(ConfigDataIntegrationActivityFuncRed _1)
+	public ConfigDataIntegrationActivityFuncRed(ConfigDataIntegrationActivityFuncRed p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityType_ = _1.ActivityType_;
-		GameFunctionType_ = _1.GameFunctionType_;
-		RedPointStr_ = _1.RedPointStr_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityType_ = p1.ActivityType_;
+		GameFunctionType_ = p1.GameFunctionType_;
+		RedPointStr_ = p1.RedPointStr_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataIntegrationActivityFuncRed : IMessage<ConfigDataIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataIntegrationActivityFuncRed);
+		return Equals(p1 as ConfigDataIntegrationActivityFuncRed);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataIntegrationActivityFuncRed _1)
+	public bool Equals(ConfigDataIntegrationActivityFuncRed p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityType != _1.ActivityType)
+		if (ActivityType != p1.ActivityType)
 		{
 			return false;
 		}
-		if (GameFunctionType != _1.GameFunctionType)
+		if (GameFunctionType != p1.GameFunctionType)
 		{
 			return false;
 		}
-		if (RedPointStr != _1.RedPointStr)
+		if (RedPointStr != p1.RedPointStr)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataIntegrationActivityFuncRed : IMessage<ConfigDataIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityType != OperationalActivityType.OperationalActivityType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)ActivityType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)ActivityType);
 		}
 		if (GameFunctionType != GameFunctionType.GameFunctionType_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)GameFunctionType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)GameFunctionType);
 		}
 		if (RedPointStr.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(RedPointStr);
+			p1.WriteRawTag(42);
+			p1.WriteString(RedPointStr);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataIntegrationActivityFuncRed : IMessage<ConfigDataIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataIntegrationActivityFuncRed _1)
+	public void MergeFrom(ConfigDataIntegrationActivityFuncRed p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ActivityType != OperationalActivityType.OperationalActivityType_None)
+			if (p1.ActivityType != OperationalActivityType.OperationalActivityType_None)
 			{
-				ActivityType = _1.ActivityType;
+				ActivityType = p1.ActivityType;
 			}
-			if (_1.GameFunctionType != GameFunctionType.GameFunctionType_None)
+			if (p1.GameFunctionType != GameFunctionType.GameFunctionType_None)
 			{
-				GameFunctionType = _1.GameFunctionType;
+				GameFunctionType = p1.GameFunctionType;
 			}
-			if (_1.RedPointStr.Length != 0)
+			if (p1.RedPointStr.Length != 0)
 			{
-				RedPointStr = _1.RedPointStr;
+				RedPointStr = p1.RedPointStr;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityType_ = (OperationalActivityType)_1.ReadEnum();
+				ActivityType_ = (OperationalActivityType)p1.ReadEnum();
 				break;
 			case 32u:
-				GameFunctionType_ = (GameFunctionType)_1.ReadEnum();
+				GameFunctionType_ = (GameFunctionType)p1.ReadEnum();
 				break;
 			case 42u:
-				RedPointStr = string.Intern(_1.ReadString());
+				RedPointStr = string.Intern(p1.ReadString());
 				break;
 			}
 		}

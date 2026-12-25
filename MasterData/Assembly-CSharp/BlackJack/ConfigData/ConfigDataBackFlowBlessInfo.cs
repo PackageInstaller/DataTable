@@ -83,14 +83,14 @@ public sealed class ConfigDataBackFlowBlessInfo : IMessage<ConfigDataBackFlowBle
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBackFlowBlessInfo(ConfigDataBackFlowBlessInfo _1)
+	public ConfigDataBackFlowBlessInfo(ConfigDataBackFlowBlessInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FunType_ = _1.FunType_;
-		AssistIds_ = _1.AssistIds_.Clone();
-		ConditionsForOpen_ = _1.ConditionsForOpen_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FunType_ = p1.FunType_;
+		AssistIds_ = p1.AssistIds_.Clone();
+		ConditionsForOpen_ = p1.ConditionsForOpen_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -100,39 +100,39 @@ public sealed class ConfigDataBackFlowBlessInfo : IMessage<ConfigDataBackFlowBle
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBackFlowBlessInfo);
+		return Equals(p1 as ConfigDataBackFlowBlessInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBackFlowBlessInfo _1)
+	public bool Equals(ConfigDataBackFlowBlessInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FunType != _1.FunType)
+		if (FunType != p1.FunType)
 		{
 			return false;
 		}
-		if (!AssistIds_.Equals(_1.AssistIds_))
+		if (!AssistIds_.Equals(p1.AssistIds_))
 		{
 			return false;
 		}
-		if (!ConditionsForOpen_.Equals(_1.ConditionsForOpen_))
+		if (!ConditionsForOpen_.Equals(p1.ConditionsForOpen_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -163,23 +163,23 @@ public sealed class ConfigDataBackFlowBlessInfo : IMessage<ConfigDataBackFlowBle
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FunType != BackFlowBlessFunType.BackFlowBlessFunType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)FunType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)FunType);
 		}
-		AssistIds_.WriteTo(_1, _repeated_AssistIds_codec);
-		ConditionsForOpen_.WriteTo(_1, _repeated_ConditionsForOpen_codec);
+		AssistIds_.WriteTo(p1, _repeated_AssistIds_codec);
+		ConditionsForOpen_.WriteTo(p1, _repeated_ConditionsForOpen_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -205,24 +205,24 @@ public sealed class ConfigDataBackFlowBlessInfo : IMessage<ConfigDataBackFlowBle
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBackFlowBlessInfo _1)
+	public void MergeFrom(ConfigDataBackFlowBlessInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.FunType != BackFlowBlessFunType.BackFlowBlessFunType_Unknow)
+		if (p1.FunType != BackFlowBlessFunType.BackFlowBlessFunType_Unknow)
 		{
-			FunType = _1.FunType;
+			FunType = p1.FunType;
 		}
 		if (AssistIds_ == CommonFields.DefaultInts)
 		{
 			AssistIds_ = CommonFields.TempInts;
-			AssistIds_.Add(_1.AssistIds_);
+			AssistIds_.Add(p1.AssistIds_);
 			if (AssistIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -234,12 +234,12 @@ public sealed class ConfigDataBackFlowBlessInfo : IMessage<ConfigDataBackFlowBle
 		}
 		else
 		{
-			AssistIds_.Add(_1.AssistIds_);
+			AssistIds_.Add(p1.AssistIds_);
 		}
 		if (ConditionsForOpen_ == CommonFields.DefaultBFBlessCondInfos)
 		{
 			ConditionsForOpen_ = CommonFields.TempBFBlessCondInfos;
-			ConditionsForOpen_.Add(_1.ConditionsForOpen_);
+			ConditionsForOpen_.Add(p1.ConditionsForOpen_);
 			if (ConditionsForOpen_.Count != 0)
 			{
 				CommonFields.TempBFBlessCondInfos = new RepeatedField<BFBlessCondInfo>();
@@ -251,34 +251,34 @@ public sealed class ConfigDataBackFlowBlessInfo : IMessage<ConfigDataBackFlowBle
 		}
 		else
 		{
-			ConditionsForOpen_.Add(_1.ConditionsForOpen_);
+			ConditionsForOpen_.Add(p1.ConditionsForOpen_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FunType_ = (BackFlowBlessFunType)_1.ReadEnum();
+				FunType_ = (BackFlowBlessFunType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (AssistIds_ == CommonFields.DefaultInts)
 				{
 					AssistIds_ = CommonFields.TempInts;
-					AssistIds_.AddEntriesFrom(_1, _repeated_AssistIds_codec);
+					AssistIds_.AddEntriesFrom(p1, _repeated_AssistIds_codec);
 					if (AssistIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -290,14 +290,14 @@ public sealed class ConfigDataBackFlowBlessInfo : IMessage<ConfigDataBackFlowBle
 				}
 				else
 				{
-					AssistIds_.AddEntriesFrom(_1, _repeated_AssistIds_codec);
+					AssistIds_.AddEntriesFrom(p1, _repeated_AssistIds_codec);
 				}
 				break;
 			case 42u:
 				if (ConditionsForOpen_ == CommonFields.DefaultBFBlessCondInfos)
 				{
 					ConditionsForOpen_ = CommonFields.TempBFBlessCondInfos;
-					ConditionsForOpen_.AddEntriesFrom(_1, _repeated_ConditionsForOpen_codec);
+					ConditionsForOpen_.AddEntriesFrom(p1, _repeated_ConditionsForOpen_codec);
 					if (ConditionsForOpen_.Count != 0)
 					{
 						CommonFields.TempBFBlessCondInfos = new RepeatedField<BFBlessCondInfo>();
@@ -309,7 +309,7 @@ public sealed class ConfigDataBackFlowBlessInfo : IMessage<ConfigDataBackFlowBle
 				}
 				else
 				{
-					ConditionsForOpen_.AddEntriesFrom(_1, _repeated_ConditionsForOpen_codec);
+					ConditionsForOpen_.AddEntriesFrom(p1, _repeated_ConditionsForOpen_codec);
 				}
 				break;
 			}

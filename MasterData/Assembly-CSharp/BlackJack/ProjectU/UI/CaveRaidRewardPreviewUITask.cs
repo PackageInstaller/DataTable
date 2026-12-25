@@ -37,11 +37,11 @@ public class CaveRaidRewardPreviewUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CaveRaidRewardPreviewUITask StartTask(CaveRaidInfo _1)
+	public static CaveRaidRewardPreviewUITask StartTask(CaveRaidInfo p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CaveRaidRewardPreviewUITask).Name);
-		uIIntentCustom.SetParam("info", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is CaveRaidRewardPreviewUITask result))
+		uIIntentCustom.SetParam("info", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is CaveRaidRewardPreviewUITask result))
 		{
 			Debug.LogError("start CaveRaidRewardPreviewUITask error! ");
 			return null;
@@ -49,26 +49,26 @@ public class CaveRaidRewardPreviewUITask : UITask
 		return result;
 	}
 
-	public CaveRaidRewardPreviewUITask(string _1)
-		: base(_1)
+	public CaveRaidRewardPreviewUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_info = _1.GetClassParam<CaveRaidInfo>("info");
+		m_info = p1.GetClassParam<CaveRaidInfo>("info");
 	}
 
 	protected override void InitAllUIControllers()

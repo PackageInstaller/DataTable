@@ -21,31 +21,31 @@ public class XiYouRogueDynamicLineController : UILineRenderer
 
 	public int EndWayPointId { get; private set; }
 
-	public Vector2 UpdateLine(int _1, int _1, Vector2 _1, Vector2 _1, System.Random _1, XiYouRogueMapParam _1, Vector2 _1)
+	public Vector2 UpdateLine(int p1, int p2, Vector2 p3, Vector2 p4, System.Random p5, XiYouRogueMapParam p6, Vector2 p7)
 	{
-		StartWayPointId = _1;
-		EndWayPointId = _1;
-		m_param = _1;
+		StartWayPointId = p1;
+		EndWayPointId = p2;
+		m_param = p6;
 		lineThickness = m_param.LineWidth;
-		float num = Mathf.Abs(_1.x - _1.x);
-		float num2 = Mathf.Abs(_1.y - _1.y);
-		Vector2 vector = (_1 + _1) / 2f;
-		_1 -= vector;
-		_1 -= vector;
+		float p8 = Mathf.Abs(p3.x - p4.x);
+		float p9 = Mathf.Abs(p3.y - p4.y);
+		Vector2 vector = (p3 + p4) / 2f;
+		p3 -= vector;
+		p4 -= vector;
 		RectTransform component = gameObject.GetComponent<RectTransform>();
 		if (component == null)
 		{
 			return Vector2.zero;
 		}
 		component.anchoredPosition = vector;
-		component.SetHeight(num2);
-		Vector2 vector2 = new Vector2(Mathf.Max(_1.x - vector.x, GetRandomX(num, 0f, _1)), GetRandomY(_1.y * m_param.LineCtrlPointPosYMinRandomRatio / 2f, _1.y * m_param.LineCtrlPointPosYMaxRandomRatio / 2f, _1));
-		Vector2 vector3 = new Vector2(Mathf.Max(_1.y - vector.x, GetRandomX(num, 0f, _1)), GetRandomY(vector2.y, _1.y * m_param.LineCtrlPointPosYMaxRandomRatio / 2f, _1));
+		component.SetHeight(p9);
+		Vector2 vector2 = new Vector2(Mathf.Max(p7.x - vector.x, GetRandomX(p8, 0f, p5)), GetRandomY(p3.y * m_param.LineCtrlPointPosYMinRandomRatio / 2f, p4.y * m_param.LineCtrlPointPosYMaxRandomRatio / 2f, p5));
+		Vector2 vector3 = new Vector2(Mathf.Max(p7.y - vector.x, GetRandomX(p8, 0f, p5)), GetRandomY(vector2.y, p4.y * m_param.LineCtrlPointPosYMaxRandomRatio / 2f, p5));
 		m_ctrPointList.Clear();
-		m_ctrPointList.Add(_1);
+		m_ctrPointList.Add(p3);
 		m_ctrPointList.Add(vector2);
 		m_ctrPointList.Add(vector3);
-		m_ctrPointList.Add(_1);
+		m_ctrPointList.Add(p4);
 		List<Vector2> list = new List<Vector2>();
 		for (int i = 0; i <= m_param.LineAccuracy; i++)
 		{
@@ -63,82 +63,82 @@ public class XiYouRogueDynamicLineController : UILineRenderer
 		return new Vector2(vector2.x + vector.x, vector3.x + vector.x);
 	}
 
-	public void RefreshLine(bool _1, bool _1, bool _1)
+	public void RefreshLine(bool p1, bool p2, bool p3)
 	{
 		CommonUIStateController component = gameObject.GetComponent<CommonUIStateController>();
 		if (!(component == null))
 		{
-			string text = "Normal";
-			if (_1 & _1)
+			string p4 = "Normal";
+			if (p3 & p1)
 			{
-				text = "Next";
+				p4 = "Next";
 			}
-			else if (_1)
+			else if (p2)
 			{
-				text = "Complete";
+				p4 = "Complete";
 			}
-			else if (!_1)
+			else if (!p1)
 			{
-				text = "Gray";
+				p4 = "Gray";
 			}
-			component.SetToUIStateExtra(text);
+			component.SetToUIStateExtra(p4);
 		}
 	}
 
-	private Vector2 GetOffSetPointVector(Vector2 _1)
+	private Vector2 GetOffSetPointVector(Vector2 p1)
 	{
 		float num = ((!relativeSize) ? 1f : rectTransform.rect.width);
 		float num2 = ((!relativeSize) ? 1f : rectTransform.rect.height);
 		float num3 = (0f - rectTransform.pivot.x) * num;
 		float num4 = (0f - rectTransform.pivot.y) * num2;
-		return new Vector2(_1.x * num + num3, _1.y * num2 + num4);
+		return new Vector2(p1.x * num + num3, p1.y * num2 + num4);
 	}
 
-	private Vector3 GetBezierPoint(float _1)
+	private Vector3 GetBezierPoint(float p1)
 	{
 		Vector3 vector = m_ctrPointList.get_Item(0);
 		Vector3 vector2 = m_ctrPointList.get_Item(1);
 		Vector3 vector3 = m_ctrPointList.get_Item(2);
 		Vector3 vector4 = m_ctrPointList.get_Item(3);
-		Vector3 vector5 = vector + (vector2 - vector) * _1;
-		Vector3 vector6 = vector2 + (vector3 - vector2) * _1;
-		Vector3 vector7 = vector3 + (vector4 - vector3) * _1;
-		Vector3 vector8 = vector5 + (vector6 - vector5) * _1;
-		Vector3 vector9 = vector6 + (vector7 - vector6) * _1;
-		return vector8 + (vector9 - vector8) * _1;
+		Vector3 vector5 = vector + (vector2 - vector) * p1;
+		Vector3 vector6 = vector2 + (vector3 - vector2) * p1;
+		Vector3 vector7 = vector3 + (vector4 - vector3) * p1;
+		Vector3 vector8 = vector5 + (vector6 - vector5) * p1;
+		Vector3 vector9 = vector6 + (vector7 - vector6) * p1;
+		return vector8 + (vector9 - vector8) * p1;
 	}
 
-	private float GetRandomX(float _1, float _1, System.Random _1)
+	private float GetRandomX(float p1, float p2, System.Random p3)
 	{
-		float num = _1 / 2f * m_param.LineCtrlPointPosXRandomRatio;
-		float t = (float)_1.Next(m_param.LineAccuracy) * 1f / (float)m_param.LineAccuracy;
-		return Mathf.Lerp(_1 - num, _1 + num, t);
+		float num = p1 / 2f * m_param.LineCtrlPointPosXRandomRatio;
+		float t = (float)p3.Next(m_param.LineAccuracy) * 1f / (float)m_param.LineAccuracy;
+		return Mathf.Lerp(p2 - num, p2 + num, t);
 	}
 
-	private float GetRandomY(float _1, float _1, System.Random _1)
+	private float GetRandomY(float p1, float p2, System.Random p3)
 	{
-		float t = (float)_1.Next(m_param.LineAccuracy) * 1f / (float)m_param.LineAccuracy;
-		return Mathf.Lerp(_1, _1, t);
+		float t = (float)p3.Next(m_param.LineAccuracy) * 1f / (float)m_param.LineAccuracy;
+		return Mathf.Lerp(p1, p2, t);
 	}
 
-	protected override UIVertex[] CreateLineSegment(Vector2 _1, Vector2 _1, SegmentType _1, UIVertex[] _1 = null)
+	protected override UIVertex[] CreateLineSegment(Vector2 p1, Vector2 p2, SegmentType p3, UIVertex[] p4 = null)
 	{
-		Vector2 vector = new Vector2(_1.y - _1.y, _1.x - _1.x).normalized * lineThickness / 2f;
+		Vector2 vector = new Vector2(p1.y - p2.y, p2.x - p1.x).normalized * lineThickness / 2f;
 		Vector2 zero = Vector2.zero;
 		Vector2 zero2 = Vector2.zero;
-		if (_1 != null)
+		if (p4 != null)
 		{
-			zero = new Vector2(_1[3].position.x, _1[3].position.y);
-			zero2 = new Vector2(_1[2].position.x, _1[2].position.y);
+			zero = new Vector2(p4[3].position.x, p4[3].position.y);
+			zero2 = new Vector2(p4[2].position.x, p4[2].position.y);
 		}
 		else
 		{
-			zero = _1 - vector;
-			zero2 = _1 + vector;
+			zero = p1 - vector;
+			zero2 = p1 + vector;
 		}
-		Vector2 vector2 = _1 + vector;
-		Vector2 vector3 = _1 - vector;
-		switch (_1)
+		Vector2 vector2 = p2 + vector;
+		Vector2 vector3 = p2 - vector;
+		switch (p3)
 		{
 		case SegmentType.Start:
 			return SetVbo(new Vector2[4] { zero, zero2, vector2, vector3 }, UILineRenderer.startUvs);
@@ -148,16 +148,16 @@ public class XiYouRogueDynamicLineController : UILineRenderer
 			return SetVbo(new Vector2[4] { zero, zero2, vector2, vector3 }, UILineRenderer.fullUvs);
 		default:
 		{
-			float t = m_curveLengthDic.get_Item(_1) / m_totalLength;
-			float t2 = m_curveLengthDic.get_Item(_1) / m_totalLength;
-			Vector2[] array = new Vector2[4]
+			float t = m_curveLengthDic.get_Item(p1) / m_totalLength;
+			float t2 = m_curveLengthDic.get_Item(p2) / m_totalLength;
+			Vector2[] p5 = new Vector2[4]
 			{
 				new Vector2(UILineRenderer.UV_TOP_CENTER_LEFT.x, Mathf.Lerp(UILineRenderer.UV_TOP_CENTER_LEFT.y, UILineRenderer.UV_BOTTOM_CENTER_LEFT.y, t)),
 				new Vector2(UILineRenderer.UV_TOP_CENTER_RIGHT.x, Mathf.Lerp(UILineRenderer.UV_TOP_CENTER_RIGHT.y, UILineRenderer.UV_BOTTOM_CENTER_RIGHT.y, t)),
 				new Vector2(UILineRenderer.UV_BOTTOM_CENTER_RIGHT.x, Mathf.Lerp(UILineRenderer.UV_TOP_CENTER_RIGHT.y, UILineRenderer.UV_BOTTOM_CENTER_RIGHT.y, t2)),
 				new Vector2(UILineRenderer.UV_BOTTOM_CENTER_LEFT.x, Mathf.Lerp(UILineRenderer.UV_TOP_CENTER_LEFT.y, UILineRenderer.UV_BOTTOM_CENTER_LEFT.y, t2))
 			};
-			return SetVbo(new Vector2[4] { zero, zero2, vector2, vector3 }, array);
+			return SetVbo(new Vector2[4] { zero, zero2, vector2, vector3 }, p5);
 		}
 		}
 	}

@@ -4,25 +4,25 @@ namespace BlackJack.ProjectU.Common;
 
 public static class CharacterExtend
 {
-	public static CharacterStargazingStepInfo _0024Igb(this CharacterStargazingStepInfo _1)
+	public static CharacterStargazingStepInfo _0024OGb(this CharacterStargazingStepInfo p1)
 	{
 		return new CharacterStargazingStepInfo
 		{
-			StepId = _1.StepId,
-			Level = _1.Level
+			StepId = p1.StepId,
+			Level = p1.Level
 		};
 	}
 
-	public static ConfigDataInnerForceRefinedTemplateStageInfo _0024jgb(ConfigDataInnerForceRefinedTemplateInfo _1, int _1, double _1)
+	public static ConfigDataInnerForceRefinedTemplateStageInfo _0024pGb(ConfigDataInnerForceRefinedTemplateInfo p1, int p2, double p3)
 	{
-		for (int num = _1.StageConfs.Count - 1; num >= 0; num--)
+		for (int num = p1.StageConfs.Count - 1; num >= 0; num--)
 		{
-			ConfigDataInnerForceRefinedTemplateStageInfo configDataInnerForceRefinedTemplateStageInfo = _1.StageConfs.get_Item(num);
-			if (_1 >= configDataInnerForceRefinedTemplateStageInfo.NeedInnerForcePoint && !(_1 < (double)configDataInnerForceRefinedTemplateStageInfo.TotalPropertiesProgress))
+			ConfigDataInnerForceRefinedTemplateStageInfo configDataInnerForceRefinedTemplateStageInfo = p1.StageConfs.get_Item(num);
+			if (p2 >= configDataInnerForceRefinedTemplateStageInfo.NeedInnerForcePoint && !(p3 < (double)configDataInnerForceRefinedTemplateStageInfo.TotalPropertiesProgress))
 			{
 				return configDataInnerForceRefinedTemplateStageInfo;
 			}
 		}
-		return _1.StageConfs.get_Item(0);
+		return p1.StageConfs.get_Item(0);
 	}
 }

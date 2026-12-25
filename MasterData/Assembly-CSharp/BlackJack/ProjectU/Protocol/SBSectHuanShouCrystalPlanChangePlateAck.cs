@@ -78,13 +78,13 @@ public sealed class SBSectHuanShouCrystalPlanChangePlateAck : IMessage<SBSectHua
 	}
 
 	[DebuggerNonUserCode]
-	public SBSectHuanShouCrystalPlanChangePlateAck(SBSectHuanShouCrystalPlanChangePlateAck _1)
+	public SBSectHuanShouCrystalPlanChangePlateAck(SBSectHuanShouCrystalPlanChangePlateAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		CrystalPlanIdx_ = _1.CrystalPlanIdx_;
-		CrystalPlateId_ = _1.CrystalPlateId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		CrystalPlanIdx_ = p1.CrystalPlanIdx_;
+		CrystalPlateId_ = p1.CrystalPlateId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class SBSectHuanShouCrystalPlanChangePlateAck : IMessage<SBSectHua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SBSectHuanShouCrystalPlanChangePlateAck);
+		return Equals(p1 as SBSectHuanShouCrystalPlanChangePlateAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SBSectHuanShouCrystalPlanChangePlateAck _1)
+	public bool Equals(SBSectHuanShouCrystalPlanChangePlateAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (CrystalPlanIdx != _1.CrystalPlanIdx)
+		if (CrystalPlanIdx != p1.CrystalPlanIdx)
 		{
 			return false;
 		}
-		if (CrystalPlateId != _1.CrystalPlateId)
+		if (CrystalPlateId != p1.CrystalPlateId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class SBSectHuanShouCrystalPlanChangePlateAck : IMessage<SBSectHua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (CrystalPlanIdx != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CrystalPlanIdx);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CrystalPlanIdx);
 		}
 		if (CrystalPlateId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CrystalPlateId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CrystalPlateId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class SBSectHuanShouCrystalPlanChangePlateAck : IMessage<SBSectHua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SBSectHuanShouCrystalPlanChangePlateAck _1)
+	public void MergeFrom(SBSectHuanShouCrystalPlanChangePlateAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.CrystalPlanIdx != 0)
+			if (p1.CrystalPlanIdx != 0)
 			{
-				CrystalPlanIdx = _1.CrystalPlanIdx;
+				CrystalPlanIdx = p1.CrystalPlanIdx;
 			}
-			if (_1.CrystalPlateId != 0)
+			if (p1.CrystalPlateId != 0)
 			{
-				CrystalPlateId = _1.CrystalPlateId;
+				CrystalPlateId = p1.CrystalPlateId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				CrystalPlanIdx = _1.ReadInt32();
+				CrystalPlanIdx = p1.ReadInt32();
 				break;
 			case 24u:
-				CrystalPlateId = _1.ReadInt32();
+				CrystalPlateId = p1.ReadInt32();
 				break;
 			}
 		}

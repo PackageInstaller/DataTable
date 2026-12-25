@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Guild.Client;
 
 public interface IGuildCompBattlePve : IGuildCompBattlePveBase, IGuildCompBase, IGuildBattlePveBase, IGuildBattlePve
 {
-	void UpdatePveLevelGroupId(int _1, int _1);
+	void UpdatePveLevelGroupId(int p1, int p2);
 }

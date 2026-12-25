@@ -34,7 +34,7 @@ public sealed class VideoSchedulerPlayableBehaviour : PlayableBehaviour
 		}
 	}
 
-	public override void ProcessFrame(Playable _1, FrameData _1, object _1)
+	public override void ProcessFrame(Playable p1, FrameData p2, object p3)
 	{
 		if (m_Clips == null)
 		{
@@ -43,7 +43,7 @@ public sealed class VideoSchedulerPlayableBehaviour : PlayableBehaviour
 		int num = 0;
 		foreach (TimelineClip clip in m_Clips)
 		{
-			VideoPlayableBehaviour behaviour = ((ScriptPlayable<VideoPlayableBehaviour>)_1.GetInput(num)).GetBehaviour();
+			VideoPlayableBehaviour behaviour = ((ScriptPlayable<VideoPlayableBehaviour>)p1.GetInput(num)).GetBehaviour();
 			if (behaviour != null)
 			{
 				double num2 = Math.Max(0.0, behaviour.preloadTime);

@@ -69,22 +69,22 @@ public class AchievementItemUIController : UIControllerBase, IBattleResultProces
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(m_attachItemRoot.transform, true, false);
+		CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(m_attachItemRoot.transform, p2: true, p3: false);
 		m_itemCtrlList.Add(item);
 		m_buffBtn.OnClick.AddListener(OnBufClick);
 	}
 
-	public void UpdateView(ConfigDataBattleAchievementInfo _1, bool _1, bool _1 = false)
+	public void UpdateView(ConfigDataBattleAchievementInfo p1, bool p2, bool p3 = false)
 	{
-		m_buffBtn.gameObject.SetActiveSafely(_1: false);
-		m_attachItemRoot.SetActiveSafely(_1: false);
-		m_config = _1;
-		m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		m_descText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
-		if (_1)
+		m_buffBtn.gameObject.SetActiveSafely(p2: false);
+		m_attachItemRoot.SetActiveSafely(p2: false);
+		m_config = p1;
+		m_nameText.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(p1.DescStrKey);
+		if (p3)
 		{
-			m_buffBtn.gameObject.SetActiveSafely(_1: true);
-			int newHardAssistId = _1.NewHardAssistId;
+			m_buffBtn.gameObject.SetActiveSafely(p2: true);
+			int newHardAssistId = p1.NewHardAssistId;
 			ConfigDataAbysslChallengeAchieveAssistInfo configDataAbysslChallengeAchieveAssistInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeAchieveAssistInfo(newHardAssistId);
 			if (configDataAbysslChallengeAchieveAssistInfo != null)
 			{
@@ -93,14 +93,14 @@ public class AchievementItemUIController : UIControllerBase, IBattleResultProces
 		}
 		else
 		{
-			m_attachItemRoot.SetActiveSafely(_1: true);
-			UpdateDropItemsView(_1);
+			m_attachItemRoot.SetActiveSafely(p2: true);
+			UpdateDropItemsView(p2);
 		}
 	}
 
-	public void SetState(EState _1, bool _1 = false)
+	public void SetState(EState p1, bool p2 = false)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(GetStateName(_1), _1);
+		m_mainStateCtrl.SetToUIStateExtra(GetStateName(p1), p2);
 	}
 
 	public void BeforeStartProcess()
@@ -121,9 +121,9 @@ public class AchievementItemUIController : UIControllerBase, IBattleResultProces
 	{
 	}
 
-	private void UpdateDropItemsView(bool _1 = false)
+	private void UpdateDropItemsView(bool p1 = false)
 	{
-		UIUtility.RefreshItemCtrlListByDropGroup(m_itemCtrlList, m_config.Reward, _1);
+		UIUtility.RefreshItemCtrlListByDropGroup(m_itemCtrlList, m_config.Reward, p1);
 	}
 
 	protected void End()
@@ -135,9 +135,9 @@ public class AchievementItemUIController : UIControllerBase, IBattleResultProces
 		}
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.Complete => "Complete", 
 			EState.Normal => "Normal", 

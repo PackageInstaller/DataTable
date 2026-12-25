@@ -9,77 +9,77 @@ public class ControllerUtility
 {
 	public static ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public static bool HasControllerPermission(ControllerId _1)
+	public static bool HasControllerPermission(ControllerId p1)
 	{
-		if (!CheckIsActiveTeam(_1))
+		if (!CheckIsActiveTeam(p1))
 		{
 			return false;
 		}
-		return CheckPermission(_1);
+		return CheckPermission(p1);
 	}
 
-	public static bool HasControllerPermission(SceneActorBase _1)
+	public static bool HasControllerPermission(SceneActorBase p1)
 	{
-		ControllerId controllerId = _1.BattleActorInfo.ControllerId;
+		ControllerId controllerId = p1.BattleActorInfo.ControllerId;
 		if (!CheckIsActiveTeam(controllerId))
 		{
 			return false;
 		}
 		if (!CheckPermission(controllerId))
 		{
-			return CheckPlayerCanControlNPCByGM(_1.BattleActorInfo.BattleActor._0024GFC());
+			return CheckPlayerCanControlNPCByGM(p1.BattleActorInfo.BattleActor._0024cGC());
 		}
 		return true;
 	}
 
-	public static bool HasControllerPermission(BattleActorInfo _1)
+	public static bool HasControllerPermission(BattleActorInfo p1)
 	{
-		ControllerId controllerId = _1.ControllerId;
+		ControllerId controllerId = p1.ControllerId;
 		if (!CheckIsActiveTeam(controllerId))
 		{
 			return false;
 		}
 		if (!CheckPermission(controllerId))
 		{
-			return CheckPlayerCanControlNPCByGM(_1.BattleActor._0024GFC());
+			return CheckPlayerCanControlNPCByGM(p1.BattleActor._0024cGC());
 		}
 		return true;
 	}
 
-	public static bool HasControllerPermission(BattleTeamBase _1)
+	public static bool HasControllerPermission(BattleTeamBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		ControllerId controllerId = _1._0024oHA();
-		if (!CheckIsActiveTeam(controllerId))
+		ControllerId p2 = p1._0024CiA();
+		if (!CheckIsActiveTeam(p2))
 		{
 			return false;
 		}
-		if (!CheckPermission(controllerId))
+		if (!CheckPermission(p2))
 		{
-			return CheckPlayerCanControlNPCByGM(_1);
+			return CheckPlayerCanControlNPCByGM(p1);
 		}
 		return true;
 	}
 
-	private static bool CheckIsActiveTeam(ControllerId _1)
+	private static bool CheckIsActiveTeam(ControllerId p1)
 	{
 		return true;
 	}
 
-	private static bool CheckPlayerCanControlNPCByGM(BattleTeamBase _1)
+	private static bool CheckPlayerCanControlNPCByGM(BattleTeamBase p1)
 	{
-		return _1._0024MHA();
+		return p1._0024biA();
 	}
 
-	private static bool CheckPermission(ControllerId _1)
+	private static bool CheckPermission(ControllerId p1)
 	{
 		if (BattleStaticVar.battleType == BattleType.BattleType_GMTest || BattleStaticVar.IsSouShenPVPTest)
 		{
 			return true;
 		}
-		return PlayerContext.GamePlayer._0024LJd(_1);
+		return PlayerContext.GamePlayer._0024NKd(p1);
 	}
 }

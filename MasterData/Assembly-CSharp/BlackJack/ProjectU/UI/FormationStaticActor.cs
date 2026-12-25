@@ -36,7 +36,7 @@ public class FormationStaticActor
 		{
 			if (m_staticActor != null)
 			{
-				return m_staticActor._0024MIC();
+				return m_staticActor._0024IJC();
 			}
 			return 0;
 		}
@@ -48,7 +48,7 @@ public class FormationStaticActor
 		{
 			if (m_staticActor != null)
 			{
-				return m_staticActor._0024dJC();
+				return m_staticActor._0024AKC();
 			}
 			return 0;
 		}
@@ -60,7 +60,7 @@ public class FormationStaticActor
 		{
 			if (m_staticActor != null)
 			{
-				return m_staticActor._0024cFC();
+				return m_staticActor._0024XgC();
 			}
 			return ActorSign.ActorSign_Unknow;
 		}
@@ -74,43 +74,43 @@ public class FormationStaticActor
 			{
 				return StaticActorSourceFromType.Character;
 			}
-			return m_staticActor._0024oLD();
+			return m_staticActor._0024qMD();
 		}
 	}
 
-	public bool IsSameActor(FormationStaticActor _1)
+	public bool IsSameActor(FormationStaticActor p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1.CharacterId == CharacterId && _1.m_userId == m_userId)
+		if (p1.CharacterId == CharacterId && p1.m_userId == m_userId)
 		{
-			return _1.m_staticActor._0024oLD() == m_staticActor._0024oLD();
+			return p1.m_staticActor._0024qMD() == m_staticActor._0024qMD();
 		}
 		return false;
 	}
 
-	public void SetState(State _1, bool _1)
+	public void SetState(State p1, bool p2)
 	{
-		if (_1 < (State)64)
+		if (p1 < (State)64)
 		{
-			if (_1)
+			if (p2)
 			{
-				m_stateBit |= (ulong)(1L << (int)_1);
+				m_stateBit |= (ulong)(1L << (int)p1);
 			}
 			else
 			{
-				m_stateBit &= (ulong)(~(1 << (int)_1));
+				m_stateBit &= (ulong)(~(1 << (int)p1));
 			}
 		}
 	}
 
-	public bool CheckByState(State _1)
+	public bool CheckByState(State p1)
 	{
-		if (_1 < (State)64)
+		if (p1 < (State)64)
 		{
-			return (m_stateBit & (ulong)(1L << (int)_1)) != 0;
+			return (m_stateBit & (ulong)(1L << (int)p1)) != 0;
 		}
 		return false;
 	}

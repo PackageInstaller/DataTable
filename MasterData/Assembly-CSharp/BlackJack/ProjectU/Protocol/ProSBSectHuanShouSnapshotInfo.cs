@@ -105,15 +105,15 @@ public sealed class ProSBSectHuanShouSnapshotInfo : IMessage<ProSBSectHuanShouSn
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectHuanShouSnapshotInfo(ProSBSectHuanShouSnapshotInfo _1)
+	public ProSBSectHuanShouSnapshotInfo(ProSBSectHuanShouSnapshotInfo p1)
 		: this()
 	{
-		SnapshotIdx_ = _1.SnapshotIdx_;
-		HuanShouId_ = _1.HuanShouId_;
-		CrystalPlateId_ = _1.CrystalPlateId_;
-		CrystalSlotSnapshots_ = _1.CrystalSlotSnapshots_.Clone();
-		SavedSeason_ = _1.SavedSeason_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SnapshotIdx_ = p1.SnapshotIdx_;
+		HuanShouId_ = p1.HuanShouId_;
+		CrystalPlateId_ = p1.CrystalPlateId_;
+		CrystalSlotSnapshots_ = p1.CrystalSlotSnapshots_.Clone();
+		SavedSeason_ = p1.SavedSeason_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ProSBSectHuanShouSnapshotInfo : IMessage<ProSBSectHuanShouSn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectHuanShouSnapshotInfo);
+		return Equals(p1 as ProSBSectHuanShouSnapshotInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectHuanShouSnapshotInfo _1)
+	public bool Equals(ProSBSectHuanShouSnapshotInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SnapshotIdx != _1.SnapshotIdx)
+		if (SnapshotIdx != p1.SnapshotIdx)
 		{
 			return false;
 		}
-		if (HuanShouId != _1.HuanShouId)
+		if (HuanShouId != p1.HuanShouId)
 		{
 			return false;
 		}
-		if (CrystalPlateId != _1.CrystalPlateId)
+		if (CrystalPlateId != p1.CrystalPlateId)
 		{
 			return false;
 		}
-		if (!CrystalSlotSnapshots_.Equals(_1.CrystalSlotSnapshots_))
+		if (!CrystalSlotSnapshots_.Equals(p1.CrystalSlotSnapshots_))
 		{
 			return false;
 		}
-		if (SavedSeason != _1.SavedSeason)
+		if (SavedSeason != p1.SavedSeason)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ProSBSectHuanShouSnapshotInfo : IMessage<ProSBSectHuanShouSn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SnapshotIdx != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SnapshotIdx);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SnapshotIdx);
 		}
 		if (HuanShouId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(HuanShouId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(HuanShouId);
 		}
 		if (CrystalPlateId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CrystalPlateId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CrystalPlateId);
 		}
-		CrystalSlotSnapshots_.WriteTo(_1, _repeated_CrystalSlotSnapshots_codec);
+		CrystalSlotSnapshots_.WriteTo(p1, _repeated_CrystalSlotSnapshots_codec);
 		if (SavedSeason != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SavedSeason);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SavedSeason);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,56 +255,56 @@ public sealed class ProSBSectHuanShouSnapshotInfo : IMessage<ProSBSectHuanShouSn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectHuanShouSnapshotInfo _1)
+	public void MergeFrom(ProSBSectHuanShouSnapshotInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SnapshotIdx != 0)
+			if (p1.SnapshotIdx != 0)
 			{
-				SnapshotIdx = _1.SnapshotIdx;
+				SnapshotIdx = p1.SnapshotIdx;
 			}
-			if (_1.HuanShouId != 0)
+			if (p1.HuanShouId != 0)
 			{
-				HuanShouId = _1.HuanShouId;
+				HuanShouId = p1.HuanShouId;
 			}
-			if (_1.CrystalPlateId != 0)
+			if (p1.CrystalPlateId != 0)
 			{
-				CrystalPlateId = _1.CrystalPlateId;
+				CrystalPlateId = p1.CrystalPlateId;
 			}
-			CrystalSlotSnapshots_.Add(_1.CrystalSlotSnapshots_);
-			if (_1.SavedSeason != 0)
+			CrystalSlotSnapshots_.Add(p1.CrystalSlotSnapshots_);
+			if (p1.SavedSeason != 0)
 			{
-				SavedSeason = _1.SavedSeason;
+				SavedSeason = p1.SavedSeason;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SnapshotIdx = _1.ReadInt32();
+				SnapshotIdx = p1.ReadInt32();
 				break;
 			case 16u:
-				HuanShouId = _1.ReadInt32();
+				HuanShouId = p1.ReadInt32();
 				break;
 			case 24u:
-				CrystalPlateId = _1.ReadInt32();
+				CrystalPlateId = p1.ReadInt32();
 				break;
 			case 34u:
-				CrystalSlotSnapshots_.AddEntriesFrom(_1, _repeated_CrystalSlotSnapshots_codec);
+				CrystalSlotSnapshots_.AddEntriesFrom(p1, _repeated_CrystalSlotSnapshots_codec);
 				break;
 			case 40u:
-				SavedSeason = _1.ReadInt32();
+				SavedSeason = p1.ReadInt32();
 				break;
 			}
 		}

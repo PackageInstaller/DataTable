@@ -25,23 +25,23 @@ public class BattleWinConditionUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_winConditionUIController = GameObjectUtility.AddControllerToGameObject<ConditionUIController>(m_winConditionGroup);
-		m_detailRoot.SetActiveSafely(_1: false);
+		m_detailRoot.SetActiveSafely(p2: false);
 	}
 
-	public void ShowBattleCondition(Action _1)
+	public void ShowBattleCondition(Action p1)
 	{
-		IBattleCompReferee battleCompReferee = Singleton<BattleManager>.Instance.mainBattle._0024UCd();
+		IBattleCompReferee battleCompReferee = Singleton<BattleManager>.Instance.mainBattle._0024WDd();
 		if (battleCompReferee != null && m_winConditionUIController != null)
 		{
-			m_winConditionUIController.UpdateView(battleCompReferee._0024Pad());
+			m_winConditionUIController.UpdateView(battleCompReferee._0024Qbd());
 		}
-		m_battleConditionStateController.SetActiveSafely(_1: true);
-		m_battleConditionStateController.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_battleConditionStateController.SetActiveSafely(p2: true);
+		m_battleConditionStateController.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			m_battleConditionStateController.SetActiveSafely(_1: false);
-			if (_1 != null)
+			m_battleConditionStateController.SetActiveSafely(p2: false);
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

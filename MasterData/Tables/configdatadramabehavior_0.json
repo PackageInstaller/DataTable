@@ -764,6 +764,19 @@
     "SkillSound": 600000010
   },
   {
+    "ID": 600000150,
+    "ReturnToIdle": true,
+    "Path": "Assets/GameProject/RuntimeAssets/Characters/Card_skill/Common/CardSkillDrama.prefab",
+    "Animation": "Card_Skill01",
+    "CastEffect": [
+      239904300
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 600000010
+  },
+  {
     "ID": 600000221,
     "ReturnToIdle": true,
     "Animation": "SkillAnnounce",
@@ -4325,22 +4338,5 @@
       100
     ],
     "SkillSound": 611020012
-  },
-  {
-    "ID": 611020013,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill03",
-    "CastEffect": [
-      102000050,
-      102000051
-    ],
-    "OnHitEffect": [
-      26800004
-    ],
-    "BloodDamageShow": [
-      100
-    ],
-    "SkillSound": 611020013
   }
 ]

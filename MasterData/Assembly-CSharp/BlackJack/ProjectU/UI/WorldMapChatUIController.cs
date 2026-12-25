@@ -47,9 +47,9 @@ public class WorldMapChatUIController : UIControllerBase
 
 	protected ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public void AddChatMsg(ChatInfo _1, ChatChannelType _1)
+	public void AddChatMsg(ChatInfo p1, ChatChannelType p2)
 	{
-		if (_1.m_contentType == ChatContentType.Text || _1.m_contentType == ChatContentType.VoiceFile)
+		if (p1.m_contentType == ChatContentType.Text || p1.m_contentType == ChatContentType.VoiceFile)
 		{
 			if (m_waitingChatNotices.Count > 50)
 			{
@@ -57,8 +57,8 @@ public class WorldMapChatUIController : UIControllerBase
 			}
 			ChatShowInfo item = new ChatShowInfo
 			{
-				m_chatInfo = _1,
-				m_channelType = _1
+				m_chatInfo = p1,
+				m_channelType = p2
 			};
 			m_waitingChatNotices.Add(item);
 			if (!m_isShowChatNotice)
@@ -73,55 +73,55 @@ public class WorldMapChatUIController : UIControllerBase
 	{
 		if (m_waitingChatNotices.Count != 0)
 		{
-			SetTextActive(_1: true);
-			ChatShowInfo chatShowInfo = m_waitingChatNotices.get_Item(0);
+			SetTextActive(p1: true);
+			ChatShowInfo p = m_waitingChatNotices.get_Item(0);
 			m_waitingChatNotices.RemoveAt(0);
-			UpdateChatContent(chatShowInfo);
+			UpdateChatContent(p);
 			NoticeShowTween();
 			m_isShowChatNotice = true;
 		}
 	}
 
-	private void UpdateChatContent(ChatShowInfo _1)
+	private void UpdateChatContent(ChatShowInfo p1)
 	{
-		if (_1 == null || _1.m_chatInfo == null)
+		if (p1 == null || p1.m_chatInfo == null)
 		{
 			return;
 		}
 		string text = string.Empty;
-		if (_1.m_chatInfo.m_contentType == ChatContentType.Text)
+		if (p1.m_chatInfo.m_contentType == ChatContentType.Text)
 		{
-			text = ((ChatContentText)_1.m_chatInfo).m_text;
+			text = ((ChatContentText)p1.m_chatInfo).m_text;
 		}
-		else if (_1.m_chatInfo.m_contentType == ChatContentType.VoiceFile)
+		else if (p1.m_chatInfo.m_contentType == ChatContentType.VoiceFile)
 		{
-			text = ((ChatContentVoiceFile)_1.m_chatInfo).m_text;
+			text = ((ChatContentVoiceFile)p1.m_chatInfo).m_text;
 		}
 		string text2 = string.Empty;
-		if (_1.m_chatInfo.m_playerInfo != null)
+		if (p1.m_chatInfo.m_playerInfo != null)
 		{
-			text2 = _1.m_chatInfo.m_playerInfo.Name;
-			if (_1.m_chatInfo.m_playerInfo.UserId == m_playerContext.GamePlayer._0024ojD())
+			text2 = p1.m_chatInfo.m_playerInfo.Name;
+			if (p1.m_chatInfo.m_playerInfo.UserId == m_playerContext.GamePlayer._0024qkD())
 			{
 				text2 = $"<color=green>{text2}</color>";
 			}
 		}
-		if (_1.m_channelType == ChatChannelType.Wisper)
+		if (p1.m_channelType == ChatChannelType.Wisper)
 		{
 			text = text2 + ":" + text;
 			m_tagStateCtrl.SetToUIStateExtra("Siliao");
 		}
-		else if (_1.m_channelType == ChatChannelType.World)
+		else if (p1.m_channelType == ChatChannelType.World)
 		{
 			text = text2 + ":" + text;
 			m_tagStateCtrl.SetToUIStateExtra("Shijie");
 		}
-		else if (_1.m_channelType == ChatChannelType.Guild)
+		else if (p1.m_channelType == ChatChannelType.Guild)
 		{
 			text = text2 + ":" + text;
 			m_tagStateCtrl.SetToUIStateExtra("Fushu");
 		}
-		else if (_1.m_channelType == ChatChannelType.System)
+		else if (p1.m_channelType == ChatChannelType.System)
 		{
 			m_tagStateCtrl.SetToUIStateExtra("Xitong");
 		}
@@ -140,7 +140,7 @@ public class WorldMapChatUIController : UIControllerBase
 		m_noticeTextInitPos = m_text.rectTransform.localPosition;
 		m_noticeTextInitShowPos = m_noticeTextInitPos;
 		m_noticeTextInitWidth = (m_text.transform.parent as RectTransform).rect.width;
-		ShowNoticeTime = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_WorldMapChatInterval);
+		ShowNoticeTime = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_WorldMapChatInterval);
 		TweenPos[] components = m_text.GetComponents<TweenPos>();
 		m_noticeMoveTween = components[0];
 	}
@@ -181,13 +181,13 @@ public class WorldMapChatUIController : UIControllerBase
 		}
 		m_showNoticeTimeId = Singleton<TimerManager>.Instance.Start(ShowNoticeTime, () =>
 		{
-			SetTextActive(_1: false);
+			SetTextActive(p1: false);
 		});
 	}
 
-	public void SetTextActive(bool _1)
+	public void SetTextActive(bool p1)
 	{
-		m_tagStateCtrl.SetActiveSafely(_1);
-		m_text.SetActiveSafely(_1);
+		m_tagStateCtrl.SetActiveSafely(p1);
+		m_text.SetActiveSafely(p1);
 	}
 }

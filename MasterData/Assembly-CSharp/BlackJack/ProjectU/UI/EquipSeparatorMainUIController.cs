@@ -90,66 +90,66 @@ public class EquipSeparatorMainUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		SetToggleValueChangedListener("m_levelToggle", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_levelToggle", (UIControllerBase p1, bool p2) =>
 		{
-			OnSelectSortType(flag, CharacterSortType.Lv);
+			OnSelectSortType(p2, CharacterSortType.Lv);
 		});
-		SetToggleValueChangedListener("m_starToggle", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_starToggle", (UIControllerBase p1, bool p2) =>
 		{
-			OnSelectSortType(flag, CharacterSortType.StarLv);
+			OnSelectSortType(p2, CharacterSortType.StarLv);
 		});
-		SetToggleValueChangedListener("m_rarityToggle", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_rarityToggle", (UIControllerBase p1, bool p2) =>
 		{
-			OnSelectSortType(flag, CharacterSortType.Rarity);
+			OnSelectSortType(p2, CharacterSortType.Rarity);
 		});
-		SetToggleValueChangedListener("m_powerToggle", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_powerToggle", (UIControllerBase p1, bool p2) =>
 		{
-			OnSelectSortType(flag, CharacterSortType.Power);
+			OnSelectSortType(p2, CharacterSortType.Power);
 		});
-		SetToggleValueChangedListener("m_professionToggle", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_professionToggle", (UIControllerBase p1, bool p2) =>
 		{
-			OnSelectSortType(flag, CharacterSortType.Professsion);
+			OnSelectSortType(p2, CharacterSortType.Professsion);
 		});
-		SetToggleValueChangedListener("m_zodiacToggle", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("m_zodiacToggle", (UIControllerBase p1, bool p2) =>
 		{
-			OnSelectSortType(flag, CharacterSortType.Property);
+			OnSelectSortType(p2, CharacterSortType.Property);
 		});
 		m_sortGroupGButton.OnClick.AddListener(CloseSortTypesPanel);
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void SetFilterBtnUI(bool _1)
+	public void SetFilterBtnUI(bool p1)
 	{
-		m_filterButtonUIState.SetToUIStateExtra(_1 ? "Orange" : "Blue", true);
+		m_filterButtonUIState.SetToUIStateExtra(p1 ? "Orange" : "Blue", p2: true);
 	}
 
-	public void ShowSortGroupPanel(CharacterSortType _1)
+	public void ShowSortGroupPanel(CharacterSortType p1)
 	{
-		m_characterSortType = _1;
-		UpdateSortToggle(_1);
+		m_characterSortType = p1;
+		UpdateSortToggle(p1);
 		m_sortGroupPanel.SetToUIStateExtra("Show");
 	}
 
-	public void SetSortOrderUI(bool _1)
+	public void SetSortOrderUI(bool p1)
 	{
-		m_ordertButtonUIState.SetToUIStateExtra(_1 ? "Down" : "Up");
+		m_ordertButtonUIState.SetToUIStateExtra(p1 ? "Down" : "Up");
 	}
 
-	public void UpdateSortToggle(CharacterSortType _1)
+	public void UpdateSortToggle(CharacterSortType p1)
 	{
-		m_sortTypeText.text = CharacterUtil.GetCharSortTypeStr(_1);
+		m_sortTypeText.text = CharacterUtil.GetCharSortTypeStr(p1);
 		m_levelToggle.ResetOffColor();
 		m_starToggle.ResetOffColor();
 		m_rarityToggle.ResetOffColor();
 		m_powerToggle.ResetOffColor();
 		m_professionToggle.ResetOffColor();
 		m_zodiacToggle.ResetOffColor();
-		switch (_1)
+		switch (p1)
 		{
 		case CharacterSortType.Lv:
 			m_levelToggle.isOn = true;
@@ -180,21 +180,21 @@ public class EquipSeparatorMainUIController : UIControllerBase
 
 	private void CloseSortTypesPanel()
 	{
-		m_sortGroupPanel.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_sortGroupPanel.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 		});
 	}
 
-	private void OnSelectSortType(bool _1, CharacterSortType _1)
+	private void OnSelectSortType(bool p1, CharacterSortType p2)
 	{
-		if (_1 && m_characterSortType != _1)
+		if (p1 && m_characterSortType != p2)
 		{
-			m_characterSortType = _1;
+			m_characterSortType = p2;
 			CloseSortTypesPanel();
-			UpdateSortToggle(_1);
+			UpdateSortToggle(p2);
 			if (EventOnChooseCharacterSortType != null)
 			{
-				EventOnChooseCharacterSortType(_1);
+				EventOnChooseCharacterSortType(p2);
 			}
 		}
 	}

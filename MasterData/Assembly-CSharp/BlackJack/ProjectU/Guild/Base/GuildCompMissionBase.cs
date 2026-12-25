@@ -22,11 +22,11 @@ public abstract class GuildCompMissionBase : GuildCompBase, IGuildCompMissionBas
 
 	protected IGuildCompMembersBase m_compMembersBase;
 
-	protected GuildCompMissionBase(IGuildCompOwner _1, IGuildMissionDataContainerBase _1, IGuildContextEnvBase _1)
-		: base(_1)
+	protected GuildCompMissionBase(IGuildCompOwner p1, IGuildMissionDataContainerBase p2, IGuildContextEnvBase p3)
+		: base(p1)
 	{
-		m_dcBase = _1;
-		m_contextEnvBase = _1;
+		m_dcBase = p2;
+		m_contextEnvBase = p3;
 	}
 
 	public override bool Init()
@@ -35,9 +35,9 @@ public abstract class GuildCompMissionBase : GuildCompBase, IGuildCompMissionBas
 		{
 			return false;
 		}
-		m_compEventPipeBase = m_owner._0024JcC();
-		m_compBasicBase = m_owner._0024hcC();
-		m_compMembersBase = m_owner._0024HcC();
+		m_compEventPipeBase = m_owner._0024EdC();
+		m_compBasicBase = m_owner._0024cdC();
+		m_compMembersBase = m_owner._0024CdC();
 		return true;
 	}
 
@@ -49,22 +49,22 @@ public abstract class GuildCompMissionBase : GuildCompBase, IGuildCompMissionBas
 		}
 		m_processingMissions.Clear();
 		List<int> list = new List<int>();
-		foreach (GuildMissionInfo item in m_dcBase._0024KdC())
+		foreach (GuildMissionInfo item in m_dcBase._0024FeC())
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataGuildMissionInfo(item.MissionId) == null)
 			{
-				DebugUtility._0024Qdb("Guild GetConfigDataGuildMissionInfo Failed,ID={0}", item.MissionId);
+				DebugUtility._0024wDb("Guild GetConfigDataGuildMissionInfo Failed,ID={0}", item.MissionId);
 				list.Add(item.MissionId);
 			}
 			else
 			{
-				ILBGuildProcessingMissionBase iLBGuildProcessingMissionBase = _0024sBC(item);
-				_0024iG(iLBGuildProcessingMissionBase);
+				ILBGuildProcessingMissionBase p = _0024nCC(item);
+				_0024iG(p);
 			}
 		}
 		foreach (int item2 in list)
 		{
-			m_dcBase._0024LdC(item2);
+			m_dcBase._0024GeC(item2);
 		}
 		return true;
 	}
@@ -74,160 +74,160 @@ public abstract class GuildCompMissionBase : GuildCompBase, IGuildCompMissionBas
 		m_tickGuildMission.Clear();
 		foreach (ILBGuildProcessingMissionBase processingMission in m_processingMissions)
 		{
-			m_tickGuildMission.Add(processingMission._0024uBC());
+			m_tickGuildMission.Add(processingMission._0024pCC());
 		}
 		foreach (int item in m_tickGuildMission)
 		{
-			_0024jG(item)?._0024xBC();
+			_0024jG(item)?._0024sCC();
 		}
 		return true;
 	}
 
-	public List<ILBGuildProcessingMissionBase> _0024PBC()
+	public List<ILBGuildProcessingMissionBase> _0024KCC()
 	{
 		return m_processingMissions;
 	}
 
-	public bool _0024qBC(string _1, int _1, bool _1, out int _1)
+	public bool _0024lCC(string p1, int p2, bool p3, out int p4)
 	{
-		_1 = 0;
-		if (ConfigDataLoader.Instance.GetConfigDataGuildMissionInfo(_1) == null)
+		p4 = 0;
+		if (ConfigDataLoader.Instance.GetConfigDataGuildMissionInfo(p2) == null)
 		{
-			_1 = -33;
+			p4 = -33;
 			return false;
 		}
-		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024FBC(_1);
+		GuildMemberInfo guildMemberInfo = m_compMembersBase._0024ACC(p1);
 		if (guildMemberInfo == null)
 		{
-			_1 = 6110;
+			p4 = 6110;
 			return false;
 		}
-		if (!_1)
+		if (!p3)
 		{
-			DateTime dateTime = m_compBasicBase._0024cbC();
+			DateTime dateTime = m_compBasicBase._0024xBC();
 			DateTime joinTime = guildMemberInfo.JoinTime;
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildMissionGetCD);
 			if (joinTime.AddMinutes(configDataConfigableConstInt) >= dateTime)
 			{
-				_1 = 6169;
+				p4 = 6169;
 				return false;
 			}
 		}
-		ILBGuildProcessingMissionBase iLBGuildProcessingMissionBase = _0024jG(_1);
+		ILBGuildProcessingMissionBase iLBGuildProcessingMissionBase = _0024jG(p2);
 		if (iLBGuildProcessingMissionBase == null)
 		{
-			_1 = 6132;
+			p4 = 6132;
 			return false;
 		}
-		if (!iLBGuildProcessingMissionBase._0024wBC())
+		if (!iLBGuildProcessingMissionBase._0024rCC())
 		{
-			_1 = 6146;
+			p4 = 6146;
 			return false;
 		}
-		if (iLBGuildProcessingMissionBase._0024WBC(_1))
+		if (iLBGuildProcessingMissionBase._0024RCC(p1))
 		{
-			_1 = 6147;
+			p4 = 6147;
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024QBC(int _1, string _1)
+	public void _0024LCC(int p1, string p2)
 	{
-		m_dcBase._0024ndC(_1, _1);
+		m_dcBase._0024ieC(p1, p2);
 	}
 
-	public bool _0024rBC(int _1, DateTime _1, int _1, int _1, out int _1, out ILBGuildProcessingMissionBase _1)
+	public bool _0024mCC(int p1, DateTime p2, int p3, int p4, out int p5, out ILBGuildProcessingMissionBase p6)
 	{
-		_1 = 0;
-		_1 = _0024jG(_1);
-		if (_1 != null)
+		p5 = 0;
+		p6 = _0024jG(p1);
+		if (p6 != null)
 		{
-			_1 = 6159;
+			p5 = 6159;
 			return false;
 		}
-		ConfigDataGuildMissionInfo configDataGuildMissionInfo = ConfigDataLoader.Instance.GetConfigDataGuildMissionInfo(_1);
+		ConfigDataGuildMissionInfo configDataGuildMissionInfo = ConfigDataLoader.Instance.GetConfigDataGuildMissionInfo(p1);
 		if (configDataGuildMissionInfo == null)
 		{
-			DebugUtility._0024rdb("Invalid MissionId:{0}", _1);
-			_1 = -33;
+			DebugUtility._0024WDb("Invalid MissionId:{0}", p1);
+			p5 = -33;
 			return false;
 		}
 		GuildMissionInfo guildMissionInfo = new GuildMissionInfo
 		{
-			MissionId = _1,
-			EndTime = _1.AddMinutes(_1),
+			MissionId = p1,
+			EndTime = p2.AddMinutes(p3),
 			IsCompleted = false,
-			FromScheduleId = _1
+			FromScheduleId = p4
 		};
 		guildMissionInfo.CompleteCondProgress.AddRange(Enumerable.Repeat(0, configDataGuildMissionInfo.CompleteCondList.Count));
-		DebugUtility._0024qdb("Guild Accept Mission, GuildId={0} ScheduleId={1} GuildMissionId={2} startTime={3} EndTime={4}", m_compBasicBase._0024wAC(), _1, _1, _1, guildMissionInfo.EndTime);
-		m_dcBase._0024ldC(guildMissionInfo);
-		_1 = _0024sBC(guildMissionInfo);
-		_0024iG(_1);
+		DebugUtility._0024VDb("Guild Accept Mission, GuildId={0} ScheduleId={1} GuildMissionId={2} startTime={3} EndTime={4}", m_compBasicBase._0024rBC(), p4, p1, p2, guildMissionInfo.EndTime);
+		m_dcBase._0024geC(guildMissionInfo);
+		p6 = _0024nCC(guildMissionInfo);
+		_0024iG(p6);
 		return true;
 	}
 
-	public bool _0024RBC(int _1, out int _1)
+	public bool _0024MCC(int p1, out int p2)
 	{
-		_1 = 0;
-		ILBGuildProcessingMissionBase iLBGuildProcessingMissionBase = _0024jG(_1);
+		p2 = 0;
+		ILBGuildProcessingMissionBase iLBGuildProcessingMissionBase = _0024jG(p1);
 		if (iLBGuildProcessingMissionBase == null)
 		{
-			_1 = 6158;
+			p2 = 6158;
 			return false;
 		}
 		_0024IG(iLBGuildProcessingMissionBase);
 		return true;
 	}
 
-	protected virtual ILBGuildProcessingMissionBase _0024sBC(GuildMissionInfo _1)
+	protected virtual ILBGuildProcessingMissionBase _0024nCC(GuildMissionInfo p1)
 	{
-		return new LBGuildProcessingMissionBase(_1, m_contextEnvBase);
+		return new LBGuildProcessingMissionBase(p1, m_contextEnvBase);
 	}
 
-	protected void _0024iG(ILBGuildProcessingMissionBase _1)
+	protected void _0024iG(ILBGuildProcessingMissionBase p1)
 	{
-		LBGuildProcessingMissionBase obj = _1 as LBGuildProcessingMissionBase;
+		LBGuildProcessingMissionBase obj = p1 as LBGuildProcessingMissionBase;
 		obj.EventOnGuildMissionCompleted += (ILBGuildProcessingMissionBase iLBGuildProcessingMissionBase) =>
 		{
-			m_dcBase._0024MdC(iLBGuildProcessingMissionBase._0024uBC());
+			m_dcBase._0024HeC(iLBGuildProcessingMissionBase._0024pCC());
 		};
-		obj.EventOnGuildMissionProgressUpdate += (ILBGuildProcessingMissionBase iLBGuildProcessingMissionBase, int num, int num2) =>
+		obj.EventOnGuildMissionProgressUpdate += (ILBGuildProcessingMissionBase iLBGuildProcessingMissionBase, int p2, int p3) =>
 		{
-			m_dcBase._0024mdC(iLBGuildProcessingMissionBase._0024uBC(), num, num2);
+			m_dcBase._0024heC(iLBGuildProcessingMissionBase._0024pCC(), p2, p3);
 		};
-		obj.EventOnGuildMissionEnd += (ILBGuildProcessingMissionBase iLBGuildProcessingMissionBase) =>
+		obj.EventOnGuildMissionEnd += (ILBGuildProcessingMissionBase p2) =>
 		{
-			_0024IG(iLBGuildProcessingMissionBase);
+			_0024IG(p2);
 		};
-		m_processingMissions.Add(_1);
+		m_processingMissions.Add(p1);
 	}
 
-	protected void _0024IG(ILBGuildProcessingMissionBase _1)
+	protected void _0024IG(ILBGuildProcessingMissionBase p1)
 	{
-		m_processingMissions.Remove(_1);
-		m_dcBase._0024LdC(_1._0024uBC());
-		m_compEventPipeBase._0024QbC(_1 as IGameEventPipeListener);
+		m_processingMissions.Remove(p1);
+		m_dcBase._0024GeC(p1._0024pCC());
+		m_compEventPipeBase._0024LcC(p1 as IGameEventPipeListener);
 	}
 
-	protected ILBGuildProcessingMissionBase _0024jG(int _1)
+	protected ILBGuildProcessingMissionBase _0024jG(int p1)
 	{
-		return m_processingMissions.Find((ILBGuildProcessingMissionBase iLBGuildProcessingMissionBase) => iLBGuildProcessingMissionBase._0024uBC() == _1);
+		return m_processingMissions.Find((ILBGuildProcessingMissionBase iLBGuildProcessingMissionBase) => iLBGuildProcessingMissionBase._0024pCC() == p1);
 	}
 
-	protected virtual void _0024SBC(ILBGuildProcessingMissionBase _1, int _1, int _1)
+	protected virtual void _0024NCC(ILBGuildProcessingMissionBase p1, int p2, int p3)
 	{
-		m_dcBase._0024mdC(_1._0024uBC(), _1, _1);
+		m_dcBase._0024heC(p1._0024pCC(), p2, p3);
 	}
 
-	protected virtual void _0024tBC(ILBGuildProcessingMissionBase _1)
+	protected virtual void _0024oCC(ILBGuildProcessingMissionBase p1)
 	{
-		m_dcBase._0024MdC(_1._0024uBC());
+		m_dcBase._0024HeC(p1._0024pCC());
 	}
 
-	protected virtual void _0024TBC(ILBGuildProcessingMissionBase _1)
+	protected virtual void _0024OCC(ILBGuildProcessingMissionBase p1)
 	{
-		_0024IG(_1);
+		_0024IG(p1);
 	}
 }

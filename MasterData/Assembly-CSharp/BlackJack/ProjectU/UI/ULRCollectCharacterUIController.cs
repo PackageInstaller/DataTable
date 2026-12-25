@@ -94,28 +94,28 @@ public class ULRCollectCharacterUIController : UIControllerBase
 		m_currencyCtrl.Init(0, null);
 		GameObjectUtility.AddControllerToGameObject<ULRCollectLevelItemUICtrl>(m_levelObj);
 		m_gaidenLevelItemCtrl = GameObjectUtility.AddControllerToGameObject<ULRCollectLevelItemUICtrl>(m_gaidenLevelRoot);
-		m_gaidenLevelItemCtrl.Init(_1: false);
+		m_gaidenLevelItemCtrl.Init(p1: false);
 		ULRCollectLevelItemUICtrl gaidenLevelItemCtrl = m_gaidenLevelItemCtrl;
 		gaidenLevelItemCtrl.EventOnFightButtonClick = (Action<bool, int, int, int>)Delegate.Combine(gaidenLevelItemCtrl.EventOnFightButtonClick, new Action<bool, int, int, int>(OnFightButtonClick));
-		m_levelObj.SetActiveSafely(_1: false);
+		m_levelObj.SetActiveSafely(p2: false);
 		m_levelPool.Setup(m_levelObj, m_levelRoot);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public UIProcess GetPageTurnUIProcess(bool _1 = false)
+	public UIProcess GetPageTurnUIProcess(bool p1 = false)
 	{
 		UIStateDesc currentUIState = m_pageStateCtrl.GetCurrentUIState();
-		string text = ((currentUIState.StateName == "Detail1Stay" || currentUIState.StateName == "2TO1") ? "1TO2" : "2TO1");
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_pageStateCtrl, text, _1, _1: true));
+		string p2 = ((currentUIState.StateName == "Detail1Stay" || currentUIState.StateName == "2TO1") ? "1TO2" : "2TO1");
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_pageStateCtrl, p2, p1, p4: true));
 	}
 
-	public void InitPanel(int _1)
+	public void InitPanel(int p1)
 	{
-		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
+		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p1);
 		if (configDataUnrealSeaLevelInfo != null && configDataUnrealSeaLevelInfo.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_ULRBox)
 		{
 			m_pageStateCtrl.SetToUIStateExtra("Detail2Stay");
@@ -125,7 +125,7 @@ public class ULRCollectCharacterUIController : UIControllerBase
 		ULRCollectLevelItemUICtrl uLRCollectLevelItemUICtrl = null;
 		foreach (ULRCollectLevelItemUICtrl levelItem in m_levelItemList)
 		{
-			if (levelItem.LevelId == _1 && levelItem.LevelId != 0)
+			if (levelItem.LevelId == p1 && levelItem.LevelId != 0)
 			{
 				uLRCollectLevelItemUICtrl = levelItem;
 				break;
@@ -147,25 +147,25 @@ public class ULRCollectCharacterUIController : UIControllerBase
 		}
 	}
 
-	public void UpdatePanel(int _1, int _1, int _1, int _1)
+	public void UpdatePanel(int p1, int p2, int p3, int p4)
 	{
-		m_boxId = _1;
-		m_storyId = _1;
-		m_unrealSeaId = _1;
-		m_activityId = _1;
+		m_boxId = p1;
+		m_storyId = p2;
+		m_unrealSeaId = p4;
+		m_activityId = p3;
 		m_currencyCtrl.Refresh();
 		UpdateLevelList();
-		ConfigDataULRBoxStoryInfo configDataULRBoxStoryInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxStoryInfo(_1);
-		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(configDataUnrealSeaSetting.ActivityID);
-		m_reviewObj.SetActiveSafely(iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()));
+		ConfigDataULRBoxStoryInfo configDataULRBoxStoryInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxStoryInfo(p2);
+		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(p4);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(configDataUnrealSeaSetting.ActivityID);
+		m_reviewObj.SetActiveSafely(iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024kke(GameStaticVar.playerContext.GetCurrServerTime()));
 		m_image.sprite = AssetUtility.GetSprite(configDataULRBoxStoryInfo.Asset);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataULRBoxStoryInfo.CharId);
 		if (configDataCharacterInfo != null)
 		{
 			m_gaidenImage.sprite = UIUtility.GetHeadIconWithSkin(configDataCharacterInfo.ID);
 			m_acticityNameText.SetTextSafely(configDataUnrealSeaSetting.Name);
-			m_gaidenText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ULRGaidenTip), configDataCharacterInfo.Name));
+			m_gaidenText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ULRGaidenTip), configDataCharacterInfo.Name));
 		}
 	}
 
@@ -173,7 +173,7 @@ public class ULRCollectCharacterUIController : UIControllerBase
 	{
 		m_levelPool.Deactive();
 		m_levelItemList.Clear();
-		m_gaidenLevelItemCtrl.SetActiveSafely(_1: false);
+		m_gaidenLevelItemCtrl.SetActiveSafely(p2: false);
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_unrealSeaId);
 		for (int i = configDataUnrealSeaSetting.StartID; i <= configDataUnrealSeaSetting.EndID; i++)
 		{
@@ -189,11 +189,11 @@ public class ULRCollectCharacterUIController : UIControllerBase
 				{
 					if (configDataUnrealSeaLevelInfo.ShowType != UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_ULRBox)
 					{
-						bool  = false;
-						ULRCollectLevelItemUICtrl uLRCollectLevelItemUICtrl = m_levelPool.Allocate(out );
-						if ()
+						bool p = false;
+						ULRCollectLevelItemUICtrl uLRCollectLevelItemUICtrl = m_levelPool.Allocate(out p);
+						if (p)
 						{
-							uLRCollectLevelItemUICtrl.Init(_1: false);
+							uLRCollectLevelItemUICtrl.Init(p1: false);
 							uLRCollectLevelItemUICtrl.EventOnFightButtonClick = (Action<bool, int, int, int>)Delegate.Combine(uLRCollectLevelItemUICtrl.EventOnFightButtonClick, new Action<bool, int, int, int>(OnFightButtonClick));
 						}
 						uLRCollectLevelItemUICtrl.UpdateBattleSectionLevelItem(m_boxId, m_activityId, configDataUnrealSeaInfo.ID, configDataUnrealSeaBattleSectionInfo.ID, configDataUnrealSeaLevelInfo.ID);
@@ -201,18 +201,18 @@ public class ULRCollectCharacterUIController : UIControllerBase
 					}
 					else if (m_gaidenLevelItemCtrl != null)
 					{
-						m_gaidenLevelItemCtrl.SetActiveSafely(_1: true);
-						m_gaidenLevelItemCtrl.UpdateBattleSectionLevelItem(m_boxId, m_activityId, configDataUnrealSeaInfo.ID, configDataUnrealSeaBattleSectionInfo.ID, configDataUnrealSeaLevelInfo.ID, _1: true);
+						m_gaidenLevelItemCtrl.SetActiveSafely(p2: true);
+						m_gaidenLevelItemCtrl.UpdateBattleSectionLevelItem(m_boxId, m_activityId, configDataUnrealSeaInfo.ID, configDataUnrealSeaBattleSectionInfo.ID, configDataUnrealSeaLevelInfo.ID, p6: true);
 					}
 				}
 			}
 			else if (configDataUnrealSeaInfo.DialogSectionId != 0)
 			{
-				bool _2 = false;
-				ULRCollectLevelItemUICtrl uLRCollectLevelItemUICtrl2 = m_levelPool.Allocate(out _2);
-				if (_2)
+				bool p2 = false;
+				ULRCollectLevelItemUICtrl uLRCollectLevelItemUICtrl2 = m_levelPool.Allocate(out p2);
+				if (p2)
 				{
-					uLRCollectLevelItemUICtrl2.Init(_1: false);
+					uLRCollectLevelItemUICtrl2.Init(p1: false);
 				}
 				uLRCollectLevelItemUICtrl2.UpdateDialogSectionItem(m_boxId, m_activityId, configDataUnrealSeaInfo.ID, configDataUnrealSeaInfo.DialogSectionId);
 				m_levelItemList.Add(uLRCollectLevelItemUICtrl2);
@@ -220,11 +220,11 @@ public class ULRCollectCharacterUIController : UIControllerBase
 		}
 	}
 
-	private void OnFightButtonClick(bool _1, int _1, int _1, int _1)
+	private void OnFightButtonClick(bool p1, int p2, int p3, int p4)
 	{
 		if (EventOnLevelItemFightButtonClick != null)
 		{
-			EventOnLevelItemFightButtonClick(_1, _1, _1, _1);
+			EventOnLevelItemFightButtonClick(p1, p2, p3, p4);
 		}
 	}
 }

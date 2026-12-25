@@ -23,13 +23,13 @@ public class WorldMapTimeItemUIController : UIControllerBase
 
 	public bool IsSelect { get; private set; }
 
-	public void ShowView(ConfigDataWorldGroupInfo _1, bool _1)
+	public void ShowView(ConfigDataWorldGroupInfo p1, bool p2)
 	{
-		ConfGroupInfo = _1;
-		IsSelect = _1;
-		m_panelState.SetToUIStateExtra(_1 ? "Selected" : "Normal");
-		m_text.text = _1.Name;
-		m_textLight.text = _1.Name;
+		ConfGroupInfo = p1;
+		IsSelect = p2;
+		m_panelState.SetToUIStateExtra(p2 ? "Selected" : "Normal");
+		m_text.text = p1.Name;
+		m_textLight.text = p1.Name;
 	}
 
 	protected override void OnBindFiledsCompleted()

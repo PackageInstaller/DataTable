@@ -9,144 +9,144 @@ namespace BlackJack.ProjectU.UI;
 
 public static class PlayerInfoHeadSuitUIUtility
 {
-	public static bool TryGetSuitByHeadPortrait(int _1, bool _1, out ConfigDataHeadFrameNameplateSuitInfo _1)
+	public static bool TryGetSuitByHeadPortrait(int p1, bool p2, out ConfigDataHeadFrameNameplateSuitInfo p3)
 	{
-		_1 = null;
-		if (_1 == 0)
+		p3 = null;
+		if (p1 == 0)
 		{
 			return false;
 		}
-		return TryFindSuitConfig((ConfigDataHeadFrameNameplateSuitInfo configDataHeadFrameNameplateSuitInfo) => (!_1) ? (configDataHeadFrameNameplateSuitInfo.CharId == _1) : (configDataHeadFrameNameplateSuitInfo.CustomCharId == _1), out _1);
+		return TryFindSuitConfig((ConfigDataHeadFrameNameplateSuitInfo configDataHeadFrameNameplateSuitInfo) => (!p2) ? (configDataHeadFrameNameplateSuitInfo.CharId == p1) : (configDataHeadFrameNameplateSuitInfo.CustomCharId == p1), out p3);
 	}
 
-	public static bool TryGetSuitByHeadFrame(int _1, out ConfigDataHeadFrameNameplateSuitInfo _1)
+	public static bool TryGetSuitByHeadFrame(int p1, out ConfigDataHeadFrameNameplateSuitInfo p2)
 	{
-		_1 = null;
-		if (_1 == 0)
+		p2 = null;
+		if (p1 == 0)
 		{
 			return false;
 		}
-		return TryFindSuitConfig((ConfigDataHeadFrameNameplateSuitInfo configDataHeadFrameNameplateSuitInfo) => configDataHeadFrameNameplateSuitInfo.HeadFrameId == _1, out _1);
+		return TryFindSuitConfig((ConfigDataHeadFrameNameplateSuitInfo configDataHeadFrameNameplateSuitInfo) => configDataHeadFrameNameplateSuitInfo.HeadFrameId == p1, out p2);
 	}
 
-	public static bool TryGetSuitByNameplate(int _1, out ConfigDataHeadFrameNameplateSuitInfo _1)
+	public static bool TryGetSuitByNameplate(int p1, out ConfigDataHeadFrameNameplateSuitInfo p2)
 	{
-		_1 = null;
-		if (_1 == 0)
+		p2 = null;
+		if (p1 == 0)
 		{
 			return false;
 		}
-		return TryFindSuitConfig((ConfigDataHeadFrameNameplateSuitInfo configDataHeadFrameNameplateSuitInfo) => configDataHeadFrameNameplateSuitInfo.NameplateId == _1, out _1);
+		return TryFindSuitConfig((ConfigDataHeadFrameNameplateSuitInfo configDataHeadFrameNameplateSuitInfo) => configDataHeadFrameNameplateSuitInfo.NameplateId == p1, out p2);
 	}
 
-	public static bool TryGetSuitHeadPortraitId(ConfigDataHeadFrameNameplateSuitInfo _1, out int _1, out bool _1)
+	public static bool TryGetSuitHeadPortraitId(ConfigDataHeadFrameNameplateSuitInfo p1, out int p2, out bool p3)
 	{
-		_1 = 0;
-		_1 = false;
-		if (_1 == null || (_1.CharId == 0 && _1.CustomCharId == 0) || (_1.CharId != 0 && _1.CustomCharId != 0))
+		p2 = 0;
+		p3 = false;
+		if (p1 == null || (p1.CharId == 0 && p1.CustomCharId == 0) || (p1.CharId != 0 && p1.CustomCharId != 0))
 		{
 			return false;
 		}
-		if (_1.CustomCharId != 0)
+		if (p1.CustomCharId != 0)
 		{
-			_1 = _1.CustomCharId;
-			_1 = true;
+			p2 = p1.CustomCharId;
+			p3 = true;
 			return true;
 		}
-		_1 = _1.CharId;
+		p2 = p1.CharId;
 		return true;
 	}
 
-	public static bool IsSuitConfigValid(ConfigDataHeadFrameNameplateSuitInfo _1)
+	public static bool IsSuitConfigValid(ConfigDataHeadFrameNameplateSuitInfo p1)
 	{
-		if (_1 != null && (_1.CharId != 0 || _1.CustomCharId != 0) && (_1.CharId == 0 || _1.CustomCharId == 0))
+		if (p1 != null && (p1.CharId != 0 || p1.CustomCharId != 0) && (p1.CharId == 0 || p1.CustomCharId == 0))
 		{
-			if (_1.HeadFrameId == 0)
+			if (p1.HeadFrameId == 0)
 			{
-				return _1.NameplateId != 0;
+				return p1.NameplateId != 0;
 			}
 			return true;
 		}
 		return false;
 	}
 
-	public static bool IsHeadPortraitAvailable(int _1, bool _1, ProjectUPlayerContext _1)
+	public static bool IsHeadPortraitAvailable(int p1, bool p2, ProjectUPlayerContext p3)
 	{
-		int _2;
-		return IsHeadPortraitAvailable(_1, _1, _1, out _2);
+		int p4;
+		return IsHeadPortraitAvailable(p1, p2, p3, out p4);
 	}
 
-	public static bool IsHeadPortraitAvailable(int _1, bool _1, ProjectUPlayerContext _1, out int _1)
+	public static bool IsHeadPortraitAvailable(int p1, bool p2, ProjectUPlayerContext p3, out int p4)
 	{
-		_1 = 0;
-		if (_1 == null || _1.GamePlayer == null || _1 == 0)
+		p4 = 0;
+		if (p3 == null || p3.GamePlayer == null || p1 == 0)
 		{
 			return false;
 		}
-		if (_1)
+		if (p2)
 		{
-			if (ConfigDataLoader.Instance.GetConfigDataCustomizedHeadInfo(_1) != null)
+			if (ConfigDataLoader.Instance.GetConfigDataCustomizedHeadInfo(p1) != null)
 			{
-				return _1.GamePlayer._0024CJD().Contains(_1);
+				return p3.GamePlayer._0024EKD().Contains(p1);
 			}
 			return false;
 		}
-		return _1.GamePlayer._0024qmD(_1) != null;
+		return p3.GamePlayer._0024snD(p1) != null;
 	}
 
-	public static bool IsHeadFrameAvailable(int _1, ProjectUPlayerContext _1)
+	public static bool IsHeadFrameAvailable(int p1, ProjectUPlayerContext p2)
 	{
-		int _2;
-		return IsHeadFrameAvailable(_1, _1, out _2);
+		int p3;
+		return IsHeadFrameAvailable(p1, p2, out p3);
 	}
 
-	public static bool IsHeadFrameAvailable(int _1, ProjectUPlayerContext _1, out int _1)
+	public static bool IsHeadFrameAvailable(int p1, ProjectUPlayerContext p2, out int p3)
 	{
-		_1 = 0;
-		if (_1 == null || _1.GamePlayer == null || _1 == 0)
+		p3 = 0;
+		if (p2 == null || p2.GamePlayer == null || p1 == 0)
 		{
 			return false;
 		}
-		if (_1.GamePlayer._0024cJD().Contains(_1))
+		if (p2.GamePlayer._0024eKD().Contains(p1))
 		{
 			return true;
 		}
-		_1 = -13;
+		p3 = -13;
 		return false;
 	}
 
-	public static bool IsNameplateAvailable(int _1, ProjectUPlayerContext _1)
+	public static bool IsNameplateAvailable(int p1, ProjectUPlayerContext p2)
 	{
-		int _2;
-		return IsNameplateAvailable(_1, _1, out _2);
+		int p3;
+		return IsNameplateAvailable(p1, p2, out p3);
 	}
 
-	public static bool IsNameplateAvailable(int _1, ProjectUPlayerContext _1, out int _1)
+	public static bool IsNameplateAvailable(int p1, ProjectUPlayerContext p2, out int p3)
 	{
-		_1 = 0;
-		if (_1 == null || _1.GamePlayer == null || _1 == 0)
+		p3 = 0;
+		if (p2 == null || p2.GamePlayer == null || p1 == 0)
 		{
 			return false;
 		}
-		if (_1.GamePlayer._0024gyD().EquipTitleId != _1)
+		if (p2.GamePlayer._0024izD().EquipTitleId != p1)
 		{
-			return _1.GamePlayer._0024hHD(_1, out _1);
+			return p2.GamePlayer._0024jID(p1, out p3);
 		}
 		return true;
 	}
 
-	public static string GetHeadPortraitName(int _1)
+	public static string GetHeadPortraitName(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return string.Empty;
 		}
-		ConfigDataCustomizedHeadInfo configDataCustomizedHeadInfo = ConfigDataLoader.Instance.GetConfigDataCustomizedHeadInfo(_1);
+		ConfigDataCustomizedHeadInfo configDataCustomizedHeadInfo = ConfigDataLoader.Instance.GetConfigDataCustomizedHeadInfo(p1);
 		if (configDataCustomizedHeadInfo != null)
 		{
 			return configDataCustomizedHeadInfo.Name;
 		}
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo != null)
 		{
 			return configDataCharacterInfo.Name;
@@ -154,9 +154,9 @@ public static class PlayerInfoHeadSuitUIUtility
 		return string.Empty;
 	}
 
-	public static string GetHeadFrameName(int _1)
+	public static string GetHeadFrameName(int p1)
 	{
-		ConfigDataHeadFrameInfo configDataHeadFrameInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(_1);
+		ConfigDataHeadFrameInfo configDataHeadFrameInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(p1);
 		if (configDataHeadFrameInfo != null)
 		{
 			return configDataHeadFrameInfo.Name;
@@ -164,9 +164,9 @@ public static class PlayerInfoHeadSuitUIUtility
 		return string.Empty;
 	}
 
-	public static string GetNameplateName(int _1)
+	public static string GetNameplateName(int p1)
 	{
-		ConfigDataNameplateInfo configDataNameplateInfo = ConfigDataLoader.Instance.GetConfigDataNameplateInfo(_1);
+		ConfigDataNameplateInfo configDataNameplateInfo = ConfigDataLoader.Instance.GetConfigDataNameplateInfo(p1);
 		if (configDataNameplateInfo != null)
 		{
 			return configDataNameplateInfo.Name;
@@ -174,31 +174,31 @@ public static class PlayerInfoHeadSuitUIUtility
 		return string.Empty;
 	}
 
-	public static void ShowUnavailableTip(int _1, StringTableId _1)
+	public static void ShowUnavailableTip(int p1, StringTableId p2)
 	{
-		if (_1 != 0 && _1 != 3002)
+		if (p1 != 0 && p1 != 3002)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_PlayerInfoHeadSuitNotOwnedTip.GetString(), _1.GetString()));
+			TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_PlayerInfoHeadSuitNotOwnedTip.GetString(), p2.GetString()));
 		}
 	}
 
-	private static bool TryFindSuitConfig(Func<ConfigDataHeadFrameNameplateSuitInfo, bool> _1, out ConfigDataHeadFrameNameplateSuitInfo _1)
+	private static bool TryFindSuitConfig(Func<ConfigDataHeadFrameNameplateSuitInfo, bool> p1, out ConfigDataHeadFrameNameplateSuitInfo p2)
 	{
-		_1 = null;
+		p2 = null;
 		Dictionary<int, ConfigDataHeadFrameNameplateSuitInfo> allConfigDataHeadFrameNameplateSuitInfo = ConfigDataLoader.Instance.GetAllConfigDataHeadFrameNameplateSuitInfo();
-		if (_1 == null || allConfigDataHeadFrameNameplateSuitInfo == null)
+		if (p1 == null || allConfigDataHeadFrameNameplateSuitInfo == null)
 		{
 			return false;
 		}
 		foreach (KeyValuePair<int, ConfigDataHeadFrameNameplateSuitInfo> item in allConfigDataHeadFrameNameplateSuitInfo)
 		{
-			if (IsSuitConfigValid(item.Value) && _1(item.Value))
+			if (IsSuitConfigValid(item.Value) && p1(item.Value))
 			{
-				_1 = item.Value;
+				p2 = item.Value;
 				return true;
 			}
 		}

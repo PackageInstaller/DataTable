@@ -40,7 +40,7 @@ public class TianDiZhanJiStoryReviewUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_itemPool.EventOnPoolObjectCreated += OnItemCreate;
 		m_itemPool.CreatePools();
-		m_itemPrefab.SetActiveSafely(_1: false);
+		m_itemPrefab.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -55,38 +55,38 @@ public class TianDiZhanJiStoryReviewUIController : UIControllerBase
 		RefreshReviewListView();
 	}
 
-	private void RefreshReviewListView(bool _1 = true)
+	private void RefreshReviewListView(bool p1 = true)
 	{
 		m_scrollView.totalCount = m_reviewDatas.Count;
-		m_scrollView.RefillCells((!_1) ? m_scrollView.StartItemIndex : 0, _1);
+		m_scrollView.RefillCells((!p1) ? m_scrollView.StartItemIndex : 0, p1);
 	}
 
-	private void OnItemCreate(string _1, GameObject _1)
+	private void OnItemCreate(string p1, GameObject p2)
 	{
-		TianDiZhanJiStoryReviewItemUIController tianDiZhanJiStoryReviewItemUIController = GameObjectUtility.AddControllerToGameObject<TianDiZhanJiStoryReviewItemUIController>(_1);
+		TianDiZhanJiStoryReviewItemUIController tianDiZhanJiStoryReviewItemUIController = GameObjectUtility.AddControllerToGameObject<TianDiZhanJiStoryReviewItemUIController>(p2);
 		tianDiZhanJiStoryReviewItemUIController.EventOnUIItemUpdate = OnItemUpdate;
 		tianDiZhanJiStoryReviewItemUIController.EventOnReviewBtnClick = OnItemReviewBtnClick;
 	}
 
-	private void OnItemUpdate(TianDiZhanJiStoryReviewItemUIController _1)
+	private void OnItemUpdate(TianDiZhanJiStoryReviewItemUIController p1)
 	{
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			_1.RefreshView(m_reviewDatas.GetValueSafely(_1.ItemIndex));
+			p1.RefreshView(m_reviewDatas.GetValueSafely(p1.ItemIndex));
 		}
 	}
 
-	private void OnItemReviewBtnClick(TianDiZhanJiStoryReviewItemUIController _1)
+	private void OnItemReviewBtnClick(TianDiZhanJiStoryReviewItemUIController p1)
 	{
-		if (_1.Data == null || _1.Data.isLocked)
+		if (p1.Data == null || p1.Data.isLocked)
 		{
 			return;
 		}
-		MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TianDiZhanJiConfirmReview), _1.Data.title), () =>
+		MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_TianDiZhanJiConfirmReview), p1.Data.title), () =>
 		{
 			if (EventOnReview != null)
 			{
-				EventOnReview(_1.Data.id);
+				EventOnReview(p1.Data.id);
 			}
 		}, null);
 	}
@@ -113,9 +113,9 @@ public class TianDiZhanJiStoryReviewUIController : UIControllerBase
 				m_reviewDatas.Add(new TianDiZhanJiStoryReviewItemData
 				{
 					id = i,
-					isLocked = !GameStaticVar.gamePlayer._0024OzD(i),
-					title = ConfigDataUtils._0024MGb(configDataUnrealSeaInfo.NameStrKey),
-					content = ConfigDataUtils._0024MGb(configDataUnrealSeaInfo.ScenarioStrKey)
+					isLocked = !GameStaticVar.gamePlayer._0024Qae(i),
+					title = ConfigDataUtils._0024Shb(configDataUnrealSeaInfo.NameStrKey),
+					content = ConfigDataUtils._0024Shb(configDataUnrealSeaInfo.ScenarioStrKey)
 				});
 			}
 		}

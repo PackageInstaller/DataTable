@@ -78,13 +78,13 @@ public sealed class ExchangeItemInfo : IMessage<ExchangeItemInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public ExchangeItemInfo(ExchangeItemInfo _1)
+	public ExchangeItemInfo(ExchangeItemInfo p1)
 		: this()
 	{
-		ItemType_ = _1.ItemType_;
-		ItemId_ = _1.ItemId_;
-		GoldRate_ = _1.GoldRate_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ItemType_ = p1.ItemType_;
+		ItemId_ = p1.ItemId_;
+		GoldRate_ = p1.GoldRate_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ExchangeItemInfo : IMessage<ExchangeItemInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ExchangeItemInfo);
+		return Equals(p1 as ExchangeItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ExchangeItemInfo _1)
+	public bool Equals(ExchangeItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ItemType != _1.ItemType)
+		if (ItemType != p1.ItemType)
 		{
 			return false;
 		}
-		if (ItemId != _1.ItemId)
+		if (ItemId != p1.ItemId)
 		{
 			return false;
 		}
-		if (GoldRate != _1.GoldRate)
+		if (GoldRate != p1.GoldRate)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ExchangeItemInfo : IMessage<ExchangeItemInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ItemType != ItemType.ItemType_Unknow)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)ItemType);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)ItemType);
 		}
 		if (ItemId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ItemId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ItemId);
 		}
 		if (GoldRate != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GoldRate);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GoldRate);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ExchangeItemInfo : IMessage<ExchangeItemInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ExchangeItemInfo _1)
+	public void MergeFrom(ExchangeItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ItemType != ItemType.ItemType_Unknow)
+			if (p1.ItemType != ItemType.ItemType_Unknow)
 			{
-				ItemType = _1.ItemType;
+				ItemType = p1.ItemType;
 			}
-			if (_1.ItemId != 0)
+			if (p1.ItemId != 0)
 			{
-				ItemId = _1.ItemId;
+				ItemId = p1.ItemId;
 			}
-			if (_1.GoldRate != 0)
+			if (p1.GoldRate != 0)
 			{
-				GoldRate = _1.GoldRate;
+				GoldRate = p1.GoldRate;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ItemType_ = (ItemType)_1.ReadEnum();
+				ItemType_ = (ItemType)p1.ReadEnum();
 				break;
 			case 16u:
-				ItemId = _1.ReadInt32();
+				ItemId = p1.ReadInt32();
 				break;
 			case 24u:
-				GoldRate = _1.ReadInt32();
+				GoldRate = p1.ReadInt32();
 				break;
 			}
 		}

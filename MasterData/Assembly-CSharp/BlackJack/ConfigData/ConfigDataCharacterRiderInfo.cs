@@ -61,12 +61,12 @@ public sealed class ConfigDataCharacterRiderInfo : IMessage<ConfigDataCharacterR
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterRiderInfo(ConfigDataCharacterRiderInfo _1)
+	public ConfigDataCharacterRiderInfo(ConfigDataCharacterRiderInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RiderId_ = _1.RiderId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RiderId_ = p1.RiderId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ConfigDataCharacterRiderInfo : IMessage<ConfigDataCharacterR
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterRiderInfo);
+		return Equals(p1 as ConfigDataCharacterRiderInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterRiderInfo _1)
+	public bool Equals(ConfigDataCharacterRiderInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (RiderId != _1.RiderId)
+		if (RiderId != p1.RiderId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ConfigDataCharacterRiderInfo : IMessage<ConfigDataCharacterR
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (RiderId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RiderId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RiderId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ConfigDataCharacterRiderInfo : IMessage<ConfigDataCharacterR
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterRiderInfo _1)
+	public void MergeFrom(ConfigDataCharacterRiderInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.RiderId != 0)
+			if (p1.RiderId != 0)
 			{
-				RiderId = _1.RiderId;
+				RiderId = p1.RiderId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				RiderId = _1.ReadInt32();
+				RiderId = p1.ReadInt32();
 				break;
 			}
 		}

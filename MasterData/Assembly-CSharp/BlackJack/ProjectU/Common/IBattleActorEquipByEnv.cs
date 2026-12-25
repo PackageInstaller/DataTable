@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorEquipByEnv
 {
-	void _0024KOC(int _1, IEnumerable<BattleActorFaBao> _1);
+	void _0024jPC(int p1, IEnumerable<BattleActorFaBao> p2);
 }

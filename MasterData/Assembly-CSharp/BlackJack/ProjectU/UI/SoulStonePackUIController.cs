@@ -48,39 +48,39 @@ public class SoulStonePackUIController : UIControllerBase
 		SetButtonClickListener("m_inspectBtn", OnInspectSoulStonePack);
 		for (int i = 0; i < 3; i++)
 		{
-			GameObject gameObject = m_soulStoneRoot.GetChild(i).GetChild(1).gameObject;
-			m_soulStoneUICtrls[i] = GameObjectUtility.AddControllerToGameObject<SoulStoneUIController>(gameObject);
+			GameObject p = m_soulStoneRoot.GetChild(i).GetChild(1).gameObject;
+			m_soulStoneUICtrls[i] = GameObjectUtility.AddControllerToGameObject<SoulStoneUIController>(p);
 			m_soulStoneUICtrls[i].Init();
 			int idx = i;
-			m_soulStoneUICtrls[i].RegisterItemClickEvent(delegate
+			m_soulStoneUICtrls[i].RegisterItemClickEvent((UIControllerBase uIControllerBase) =>
 			{
 				OnSoulStoneClick(idx);
 			});
 		}
 	}
 
-	public void UpdateSoulStonePackInfo(SoulStonePackViewInfo _1, bool _1)
+	public void UpdateSoulStonePackInfo(SoulStonePackViewInfo p1, bool p2)
 	{
-		m_soulStonePackViewInfo = _1;
-		m_selectedObj.SetActiveSafely(_1);
-		m_soulStonePackNameText.text = _1.m_soulStonePackName;
-		m_isInFormationObj.SetActiveSafely(_1.m_isInFormation);
-		m_isInUseObj.SetActiveSafely(_1.m_isInUse);
+		m_soulStonePackViewInfo = p1;
+		m_selectedObj.SetActiveSafely(p2);
+		m_soulStonePackNameText.text = p1.m_soulStonePackName;
+		m_isInFormationObj.SetActiveSafely(p1.m_isInFormation);
+		m_isInUseObj.SetActiveSafely(p1.m_isInUse);
 		for (int i = 0; i < m_soulStoneUICtrls.Length; i++)
 		{
 			SoulStoneUIController obj = m_soulStoneUICtrls[i];
-			SoulItemInfo soulItemInfo = _1.m_soulStones[i];
-			obj.UpdateSoulStoneInfo(soulItemInfo);
+			SoulItemInfo p3 = p1.m_soulStones[i];
+			obj.UpdateSoulStoneInfo(p3);
 		}
 	}
 
-	public void UpdateSelectedState(int _1)
+	public void UpdateSelectedState(int p1)
 	{
-		bool flag = _1 == m_soulStonePackViewInfo.m_soulStonePackInsId;
-		m_selectedObj.SetActiveSafely(flag);
+		bool p2 = p1 == m_soulStonePackViewInfo.m_soulStonePackInsId;
+		m_selectedObj.SetActiveSafely(p2);
 	}
 
-	private void OnSoulStonePackClick(UIControllerBase _1)
+	private void OnSoulStonePackClick(UIControllerBase p1)
 	{
 		if (EventOnSoulStonePackClick != null)
 		{
@@ -88,7 +88,7 @@ public class SoulStonePackUIController : UIControllerBase
 		}
 	}
 
-	private void OnInspectSoulStonePack(UIControllerBase _1)
+	private void OnInspectSoulStonePack(UIControllerBase p1)
 	{
 		if (EventOnInspectSoulStonePack != null)
 		{
@@ -96,11 +96,11 @@ public class SoulStonePackUIController : UIControllerBase
 		}
 	}
 
-	private void OnSoulStoneClick(int _1)
+	private void OnSoulStoneClick(int p1)
 	{
 		if (EventOnSoulStoneClick != null)
 		{
-			EventOnSoulStoneClick(m_soulStoneUICtrls[_1]);
+			EventOnSoulStoneClick(m_soulStoneUICtrls[p1]);
 		}
 	}
 }

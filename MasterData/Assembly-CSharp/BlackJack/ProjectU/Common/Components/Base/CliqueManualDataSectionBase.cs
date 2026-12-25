@@ -10,7 +10,7 @@ public class CliqueManualDataSectionBase : DataSection
 
 	public Dictionary<int, CliqueMissionInfo> m_unlockCliqueMissionInfos = new Dictionary<int, CliqueMissionInfo>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_CliqueManual;
 	}
@@ -23,57 +23,57 @@ public class CliqueManualDataSectionBase : DataSection
 		m_unlockCliqueMissionInfos.Clear();
 	}
 
-	public bool _0024jUc(int _1)
+	public bool _0024eVc(int p1)
 	{
-		return m_unlockCliqueManualIds.Contains(_1);
+		return m_unlockCliqueManualIds.Contains(p1);
 	}
 
-	public void _0024JUc(int _1)
+	public void _0024EVc(int p1)
 	{
-		m_unlockCliqueManualIds.Add(_1);
-		_0024uGd();
+		m_unlockCliqueManualIds.Add(p1);
+		_0024wHd();
 	}
 
-	public IEnumerable<int> _0024kUc()
+	public IEnumerable<int> _0024fVc()
 	{
 		return m_unlockCliqueManualIds;
 	}
 
-	public bool _0024KUc(int _1)
+	public bool _0024FVc(int p1)
 	{
-		return m_unlockCliqueCharacterIds.Contains(_1);
+		return m_unlockCliqueCharacterIds.Contains(p1);
 	}
 
-	public void _0024lUc(int _1)
+	public void _0024gVc(int p1)
 	{
-		m_unlockCliqueCharacterIds.Add(_1);
-		_0024uGd();
+		m_unlockCliqueCharacterIds.Add(p1);
+		_0024wHd();
 	}
 
-	public IEnumerable<int> _0024LUc()
+	public IEnumerable<int> _0024GVc()
 	{
 		return m_unlockCliqueCharacterIds;
 	}
 
-	public bool _0024mUc(int _1)
+	public bool _0024hVc(int p1)
 	{
-		return m_unlockCliqueMissionInfos.ContainsKey(_1);
+		return m_unlockCliqueMissionInfos.ContainsKey(p1);
 	}
 
-	public void _0024MUc(int _1, CliqueMissionState _1)
+	public void _0024HVc(int p1, CliqueMissionState p2)
 	{
-		m_unlockCliqueMissionInfos.Add(_1, new CliqueMissionInfo(_1, _1));
-		_0024uGd();
+		m_unlockCliqueMissionInfos.Add(p1, new CliqueMissionInfo(p1, p2));
+		_0024wHd();
 	}
 
-	public CliqueMissionInfo _0024nUc(int _1)
+	public CliqueMissionInfo _0024iVc(int p1)
 	{
 		CliqueMissionInfo value = null;
-		m_unlockCliqueMissionInfos.TryGetValue(_1, out value);
+		m_unlockCliqueMissionInfos.TryGetValue(p1, out value);
 		return value;
 	}
 
-	public IEnumerable<CliqueMissionInfo> _0024NUc()
+	public IEnumerable<CliqueMissionInfo> _0024IVc()
 	{
 		return m_unlockCliqueMissionInfos.Values;
 	}

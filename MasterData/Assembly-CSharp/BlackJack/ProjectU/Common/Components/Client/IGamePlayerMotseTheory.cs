@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerMotseTheory : IGamePlayerMotseTheoryBase
 {
-	void _0024Hyd(bool _1, int _1, BattleRecord _1);
+	void _0024Jzd(bool p1, int p2, BattleRecord p3);
 
-	void _0024iyd(bool _1, int _1, BattleRecord _1, int _1);
+	void _0024kzd(bool p1, int p2, BattleRecord p3, int p4);
 }

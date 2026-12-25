@@ -50,26 +50,26 @@ public class UnRealSeaCatalogUICtrl_ZhongQiuOB33 : UIControllerBase
 		}
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[UnRealSeaCatalogUICtrl_ZhongQiuOB33] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[UnRealSeaCatalogUICtrl_ZhongQiuOB33] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[UnRealSeaCatalogUICtrl_ZhongQiuOB33] {_1}");
+			Debug.Log($"[UnRealSeaCatalogUICtrl_ZhongQiuOB33] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[UnRealSeaCatalogUICtrl_ZhongQiuOB33] {_1}");
+		Debug.LogWarning($"[UnRealSeaCatalogUICtrl_ZhongQiuOB33] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[UnRealSeaCatalogUICtrl_ZhongQiuOB33] {_1}");
+		Debug.LogError($"[UnRealSeaCatalogUICtrl_ZhongQiuOB33] {p1}");
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -97,7 +97,7 @@ public class UnRealSeaCatalogUICtrl_ZhongQiuOB33 : UIControllerBase
 		{
 			m_ItemPool.CreatePools();
 			m_PrefabItem.transform.SetParent(m_ItemPool.transform);
-			m_PrefabItem.SetActiveSafely(_1: false);
+			m_PrefabItem.SetActiveSafely(p2: false);
 		}
 		GameObjectUtility.AddControllerToGameObject<UnRealSeaItemContainer_ZhongQiuOB33>(m_PrefabItem);
 	}
@@ -107,9 +107,9 @@ public class UnRealSeaCatalogUICtrl_ZhongQiuOB33 : UIControllerBase
 		StopAllCoroutines();
 	}
 
-	public void SetRootControl(UnRealSeaUICtrl_ZhongQiuOB33 _1)
+	public void SetRootControl(UnRealSeaUICtrl_ZhongQiuOB33 p1)
 	{
-		m_RootCtrl = _1;
+		m_RootCtrl = p1;
 	}
 
 	public void ClearItem()
@@ -142,16 +142,16 @@ public class UnRealSeaCatalogUICtrl_ZhongQiuOB33 : UIControllerBase
 		return unRealSeaItemContainer_ZhongQiuOB;
 	}
 
-	public int FindLatestUnlockUnrealSeaCfg(List<ConfigDataUnrealSeaInfo> _1, int _1)
+	public int FindLatestUnlockUnrealSeaCfg(List<ConfigDataUnrealSeaInfo> p1, int p2)
 	{
 		int result = -1;
-		if (_1.IsNullOrEmpty())
+		if (p1.IsNullOrEmpty())
 		{
 			return result;
 		}
-		foreach (ConfigDataUnrealSeaInfo item in _1)
+		foreach (ConfigDataUnrealSeaInfo item in p1)
 		{
-			if (PlayerContext.GamePlayer._0024PzD(_1, item.ID, out var _))
+			if (PlayerContext.GamePlayer._0024Rae(p2, item.ID, out var _))
 			{
 				result = item.ID;
 				continue;
@@ -161,13 +161,13 @@ public class UnRealSeaCatalogUICtrl_ZhongQiuOB33 : UIControllerBase
 		return result;
 	}
 
-	public void Show(int _1 = 0)
+	public void Show(int p1 = 0)
 	{
 		ClearItem();
 		ConfigDataUnrealSeaSetting settingCfg = m_RootCtrl.m_belongTask.m_SettingCfg;
 		List<ConfigDataUnrealSeaInfo> unrealSeaConfigs = MidAutumnActivityUtils.GetUnrealSeaConfigs(settingCfg);
 		int activityID = settingCfg.ActivityID;
-		Log($"Show: {settingCfg.ID}, {activityID}, {_1}");
+		Log($"Show: {settingCfg.ID}, {activityID}, {p1}");
 		int num = FindLatestUnlockUnrealSeaCfg(unrealSeaConfigs, activityID);
 		float num2 = 0f;
 		float num3 = 0f;
@@ -177,14 +177,14 @@ public class UnRealSeaCatalogUICtrl_ZhongQiuOB33 : UIControllerBase
 			ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = unrealSeaConfigs.get_Item(i);
 			int iD = configDataUnrealSeaInfo.ID;
 			UnRealSeaItemContainer_ZhongQiuOB33 unRealSeaItemContainer_ZhongQiuOB2 = CreateItem();
-			bool flag = iD != _1;
-			bool flag2 = PlayerContext.GamePlayer._0024PzD(activityID, iD, out var _);
-			bool flag3 = false;
-			bool flag4 = true;
+			bool flag = iD != p1;
+			bool flag2 = PlayerContext.GamePlayer._0024Rae(activityID, iD, out var _);
+			bool p3 = false;
+			bool flag3 = true;
 			if (configDataUnrealSeaInfo.DialogSectionId > 0)
 			{
-				flag4 = PlayerContext.GamePlayer._0024OzD(iD);
-				flag3 = flag4;
+				flag3 = PlayerContext.GamePlayer._0024Qae(iD);
+				p3 = flag3;
 			}
 			else
 			{
@@ -202,14 +202,14 @@ public class UnRealSeaCatalogUICtrl_ZhongQiuOB33 : UIControllerBase
 						{
 							break;
 						}
-						bool flag5 = PlayerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID);
-						bool flag6 = configDataBattleSceneInfo.BattleAchievementIds.Count == 0 && !configDataUnrealSeaLevelInfo.LoopStage;
-						bool flag7 = configDataBattleSceneInfo.BattleAchievementIds.Count > 0 && !configDataUnrealSeaLevelInfo.LoopStage;
+						bool flag4 = PlayerContext.GamePlayer._0024qae(configDataUnrealSeaLevelInfo.ID);
+						bool flag5 = configDataBattleSceneInfo.BattleAchievementIds.Count == 0 && !configDataUnrealSeaLevelInfo.LoopStage;
+						bool flag6 = configDataBattleSceneInfo.BattleAchievementIds.Count > 0 && !configDataUnrealSeaLevelInfo.LoopStage;
 						if (num4 == 0)
 						{
-							if (flag6)
+							if (flag5)
 							{
-								flag4 &= flag5;
+								flag3 &= flag4;
 							}
 							else
 							{
@@ -218,25 +218,25 @@ public class UnRealSeaCatalogUICtrl_ZhongQiuOB33 : UIControllerBase
 						}
 						if (num4 == 1)
 						{
-							if (!flag7)
+							if (!flag6)
 							{
 								break;
 							}
-							flag4 &= flag5;
+							flag3 &= flag4;
 							num5 += configDataBattleSceneInfo.BattleAchievementIds.Count;
-							if (flag5)
+							if (flag4)
 							{
-								int[] array = PlayerContext.GamePlayer._0024rzD(configDataUnrealSeaLevelInfo.ID).ToArray();
+								int[] array = PlayerContext.GamePlayer._0024tae(configDataUnrealSeaLevelInfo.ID).ToArray();
 								num6 += array.Length;
 							}
 						}
 					}
-					flag3 = flag4 && num6 >= num5;
+					p3 = flag3 && num6 >= num5;
 				}
 			}
 			if (num == iD)
 			{
-				if (flag4)
+				if (flag3)
 				{
 					num = -1;
 				}
@@ -245,8 +245,8 @@ public class UnRealSeaCatalogUICtrl_ZhongQiuOB33 : UIControllerBase
 			{
 				num = iD;
 			}
-			bool flag8 = num == iD;
-			unRealSeaItemContainer_ZhongQiuOB2.ShowBookCover(configDataUnrealSeaInfo, i, !flag2, flag3, flag4, flag8);
+			bool p4 = num == iD;
+			unRealSeaItemContainer_ZhongQiuOB2.ShowBookCover(configDataUnrealSeaInfo, i, !flag2, p3, flag3, p4);
 			if (!flag)
 			{
 				unRealSeaItemContainer_ZhongQiuOB2.ShowDetail(configDataUnrealSeaInfo, settingCfg);
@@ -257,18 +257,18 @@ public class UnRealSeaCatalogUICtrl_ZhongQiuOB33 : UIControllerBase
 			}
 			else
 			{
-				unRealSeaItemContainer_ZhongQiuOB2.SetExpand(_1: false);
+				unRealSeaItemContainer_ZhongQiuOB2.SetExpand(p1: false);
 				num3 += unRealSeaItemContainer_ZhongQiuOB2.m_CollapseWidth;
 			}
 		}
 		m_RootCtrl.m_detailAnimator.Rebind();
 		if (unRealSeaItemContainer_ZhongQiuOB != null)
 		{
-			unRealSeaItemContainer_ZhongQiuOB.SetExpand(_1: true);
+			unRealSeaItemContainer_ZhongQiuOB.SetExpand(p1: true);
 		}
 		num3 -= (m_ScrollRect.transform as RectTransform).rect.width;
-		float num7 = ((num2 == 0f || num3 == 0f) ? 0f : Mathf.Clamp01(num2 / num3));
-		StartCoroutine(StartScrollFit(num7));
+		float p5 = ((num2 == 0f || num3 == 0f) ? 0f : Mathf.Clamp01(num2 / num3));
+		StartCoroutine(StartScrollFit(p5));
 	}
 
 	public void PlayFadeInAnim()
@@ -284,44 +284,44 @@ public class UnRealSeaCatalogUICtrl_ZhongQiuOB33 : UIControllerBase
 		Show((m_Cfg != null) ? m_Cfg.ID : 0);
 	}
 
-	public bool CheckWhenItemSelect(ConfigDataUnrealSeaInfo _1)
+	public bool CheckWhenItemSelect(ConfigDataUnrealSeaInfo p1)
 	{
 		int activityID = m_RootCtrl.m_belongTask.m_SettingCfg.ActivityID;
-		if (!PlayerContext.GamePlayer._0024PzD(activityID, _1.ID, out var _2))
+		if (!PlayerContext.GamePlayer._0024Rae(activityID, p1.ID, out var p2))
 		{
-			if (_2 == 7310 && _1.DaysSinceFuncOpen > 0)
+			if (p2 == 7310 && p1.DaysSinceFuncOpen > 0)
 			{
-				ILBOperationalActivityBase iLBOperationalActivityBase = PlayerContext.GamePlayer._0024VYD(activityID);
+				ILBOperationalActivityBase iLBOperationalActivityBase = PlayerContext.GamePlayer._0024XZD(activityID);
 				if (iLBOperationalActivityBase != null)
 				{
 					DateTime currServerTime = PlayerContext.GetCurrServerTime();
-					int days = (iLBOperationalActivityBase._0024RIe().AddDays(_1.DaysSinceFuncOpen).Date - currServerTime.Date).Days;
+					int days = (iLBOperationalActivityBase._0024Gke().AddDays(p1.DaysSinceFuncOpen).Date - currServerTime.Date).Days;
 					if (days > 0)
 					{
-						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days));
+						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityUnLockAfterDays), days));
 						return false;
 					}
 				}
 			}
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return false;
 		}
 		return true;
 	}
 
-	public void OnSelectItem(ConfigDataUnrealSeaInfo _1)
+	public void OnSelectItem(ConfigDataUnrealSeaInfo p1)
 	{
-		if (!CheckWhenItemSelect(_1))
+		if (!CheckWhenItemSelect(p1))
 		{
 			return;
 		}
-		if (m_Cfg == _1)
+		if (m_Cfg == p1)
 		{
 			m_Cfg = null;
 		}
 		else
 		{
-			m_Cfg = _1;
+			m_Cfg = p1;
 		}
 		float num = 0f;
 		float num2 = 0f;
@@ -338,25 +338,25 @@ public class UnRealSeaCatalogUICtrl_ZhongQiuOB33 : UIControllerBase
 			}
 			else
 			{
-				unRealSeaItemContainer_ZhongQiuOB2.SetExpand(_1: false);
+				unRealSeaItemContainer_ZhongQiuOB2.SetExpand(p1: false);
 				num2 += unRealSeaItemContainer_ZhongQiuOB2.m_CollapseWidth;
 			}
 		}
 		num2 -= (m_ScrollRect.transform as RectTransform).rect.width;
 		if (unRealSeaItemContainer_ZhongQiuOB != null)
 		{
-			unRealSeaItemContainer_ZhongQiuOB.SetExpand(_1: true);
-			float num3 = ((num == 0f || num2 == 0f) ? 0f : Mathf.Clamp01(num / num2));
-			StartCoroutine(StartScrollFit(num3));
+			unRealSeaItemContainer_ZhongQiuOB.SetExpand(p1: true);
+			float p2 = ((num == 0f || num2 == 0f) ? 0f : Mathf.Clamp01(num / num2));
+			StartCoroutine(StartScrollFit(p2));
 		}
 	}
 
-	private IEnumerator StartScrollFit(float _1)
+	private IEnumerator StartScrollFit(float p1)
 	{
 		yield return null;
 		DOTween.To(() => m_ScrollRect.horizontalNormalizedPosition, (float horizontalNormalizedPosition) =>
 		{
 			m_ScrollRect.horizontalNormalizedPosition = horizontalNormalizedPosition;
-		}, _1, 0.4f);
+		}, p1, 0.4f);
 	}
 }

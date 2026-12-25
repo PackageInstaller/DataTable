@@ -1,5 +1,31 @@
 [
   {
+    "ID": 44523,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_TearlessGateAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 760030673
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:191711",
+    "AssistDescStrKey": "ST:191727"
+  },
+  {
+    "ID": 44524,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_TearlessGateAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 760030674
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:191712",
+    "AssistDescStrKey": "ST:191728"
+  },
+  {
     "ID": 44525,
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
     "AssistType": "BattleAssistType_TearlessGateAssist",
@@ -1142,31 +1168,5 @@
     "EffectCareer": "CareerType_All",
     "SceneNameStrKey": "ST:229246",
     "AssistDescStrKey": "ST:225943"
-  },
-  {
-    "ID": 45812,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
-    "AssistType": "BattleAssistType_FaBaoAssist",
-    "AssistEffect": [
-      {
-        "BuffId": 800001003
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:229247",
-    "AssistDescStrKey": "ST:225944"
-  },
-  {
-    "ID": 45820,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
-    "AssistType": "BattleAssistType_FaBaoAssist",
-    "AssistEffect": [
-      {
-        "BuffId": 800001011
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:229248",
-    "AssistDescStrKey": "ST:225945"
   }
 ]

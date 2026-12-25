@@ -6,7 +6,7 @@ public class ChangeWinCondAndDescProcessClip : ActionProcessClip
 {
 	protected override void OnStartClip()
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.BattleWinConditionChange);
+		Singleton<EventManager>.Instance._0024bOb(EventID.BattleWinConditionChange);
 		End();
 	}
 }

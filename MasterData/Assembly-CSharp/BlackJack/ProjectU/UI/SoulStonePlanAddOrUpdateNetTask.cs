@@ -8,9 +8,9 @@ public sealed class SoulStonePlanAddOrUpdateNetTask : NetWorkTaskBase
 {
 	public SoulPlanInfo m_plan;
 
-	public SoulStonePlanAddOrUpdateNetTask(SoulPlanInfo _1)
+	public SoulStonePlanAddOrUpdateNetTask(SoulPlanInfo p1)
 	{
-		m_plan = _1;
+		m_plan = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -31,10 +31,10 @@ public sealed class SoulStonePlanAddOrUpdateNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnSoulPlanUpdate(int _1, SoulPlanInfo _1)
+	private void OnSoulPlanUpdate(int p1, SoulPlanInfo p2)
 	{
-		Result = _1;
-		m_plan = _1;
+		Result = p1;
+		m_plan = p2;
 		Stop();
 	}
 

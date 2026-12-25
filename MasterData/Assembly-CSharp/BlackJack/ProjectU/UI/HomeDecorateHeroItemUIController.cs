@@ -81,26 +81,26 @@ public sealed class HomeDecorateHeroItemUIController : UIControllerBase, IPointe
 
 	public event Action<long> EventOnClick;
 
-	public void ShowItem(StaticActor _1)
+	public void ShowItem(StaticActor p1)
 	{
-		StaticActor = _1;
-		Id = _1._0024MIC();
+		StaticActor = p1;
+		Id = p1._0024IJC();
 		ObjType = HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Character;
-		UIUtility.SetSmallHeadIcon(m_iconImage, m_qualityImage, _1._0024MIC());
+		UIUtility.SetSmallHeadIcon(m_iconImage, m_qualityImage, p1._0024IJC());
 		UIUtility.SetImageDefault(m_iconImage.gameObject);
 		UIUtility.SetImageDefault(m_qualityImage.gameObject);
 		m_canDrag = true;
 	}
 
-	public void ShowItem(int _1, int _1)
+	public void ShowItem(int p1, int p2)
 	{
-		Id = _1;
-		StaticActor = GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor;
+		Id = p2;
+		StaticActor = GameStaticVar.gamePlayer._0024snD(p1) as StaticActor;
 		ObjType = HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_ShowerCharacter;
-		UIUtility.SetSmallHeadIcon(m_iconImage, m_qualityImage, _1);
-		string playerSmallHeadIconImageName = UIUtility.GetPlayerSmallHeadIconImageName(_1, _1);
+		UIUtility.SetSmallHeadIcon(m_iconImage, m_qualityImage, p1);
+		string playerSmallHeadIconImageName = UIUtility.GetPlayerSmallHeadIconImageName(p1, p2);
 		m_iconImage.sprite = AssetUtility.GetSprite(playerSmallHeadIconImageName);
-		if (StaticActor == null || !StaticActor._0024Lld().Contains(_1))
+		if (StaticActor == null || !StaticActor._0024Nmd().Contains(p2))
 		{
 			UIUtility.SetImageGray(m_iconImage.gameObject);
 			UIUtility.SetImageGray(m_qualityImage.gameObject);
@@ -114,24 +114,24 @@ public sealed class HomeDecorateHeroItemUIController : UIControllerBase, IPointe
 		}
 	}
 
-	public void ShowItem(BagItem _1)
+	public void ShowItem(BagItem p1)
 	{
 		m_canDrag = true;
-		BagItem = _1;
-		Id = _1.InstanceId;
+		BagItem = p1;
+		Id = p1.InstanceId;
 		ObjType = HomeSceneCustsomizeObjectType.HomeSceneCustsomizeObjectType_Animal;
-		UIUtility.SetCircleRarityImg((int)UIUtility.GetItemRarity(_1.m_itemId, _1.m_type), m_qualityImage);
-		UIUtility.SetItemIcon(m_iconImage, _1.m_itemId, _1.m_type);
+		UIUtility.SetCircleRarityImg((int)UIUtility.GetItemRarity(p1.m_itemId, p1.m_type), m_qualityImage);
+		UIUtility.SetItemIcon(m_iconImage, p1.m_itemId, p1.m_type);
 		UIUtility.SetImageDefault(m_iconImage.gameObject);
 		UIUtility.SetImageDefault(m_qualityImage.gameObject);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_confirm.SetActiveSafely(_1);
+		m_confirm.SetActiveSafely(p1);
 	}
 
-	public void SetRectPosition(Vector2 _1)
+	public void SetRectPosition(Vector2 p1)
 	{
 		if (m_isDisableUpdate)
 		{
@@ -143,24 +143,24 @@ public sealed class HomeDecorateHeroItemUIController : UIControllerBase, IPointe
 			{
 				m_canvasCamera = gameObject.GetComponentInParent<Camera>();
 			}
-			if (RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, _1, m_canvasCamera, out var localPoint))
+			if (RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, p1, m_canvasCamera, out var localPoint))
 			{
 				m_transform.anchoredPosition = localPoint;
 			}
 		}
 	}
 
-	public void InitDragEvent(Action<long, Vector2> _1, Action<Vector2> _1, Action<Vector2> _1, Action<long> _1)
+	public void InitDragEvent(Action<long, Vector2> p1, Action<Vector2> p2, Action<Vector2> p3, Action<long> p4)
 	{
-		EventOnDragBegin += _1;
-		EventOnDraging += _1;
-		EventOnDragEnd += _1;
-		EventOnClick += _1;
+		EventOnDragBegin += p1;
+		EventOnDraging += p2;
+		EventOnDragEnd += p3;
+		EventOnClick += p4;
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+		ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
 	public void DisableUpdate()
@@ -168,9 +168,9 @@ public sealed class HomeDecorateHeroItemUIController : UIControllerBase, IPointe
 		m_isDisableUpdate = true;
 	}
 
-	public void SetLoopRect(LoopHorizontalScrollRect _1)
+	public void SetLoopRect(LoopHorizontalScrollRect p1)
 	{
-		m_loopHorizontalRect = _1;
+		m_loopHorizontalRect = p1;
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -178,10 +178,10 @@ public sealed class HomeDecorateHeroItemUIController : UIControllerBase, IPointe
 		base.OnBindFiledsCompleted();
 	}
 
-	private void SetIconColor(Color _1)
+	private void SetIconColor(Color p1)
 	{
-		m_iconImage.color = _1;
-		m_qualityImage.color = _1;
+		m_iconImage.color = p1;
+		m_qualityImage.color = p1;
 	}
 
 	protected void Update()
@@ -218,7 +218,7 @@ public sealed class HomeDecorateHeroItemUIController : UIControllerBase, IPointe
 		return Input.mousePosition;
 	}
 
-	public void OnPointerDown(PointerEventData _1)
+	public void OnPointerDown(PointerEventData p1)
 	{
 		if (m_pointerId == int.MaxValue)
 		{
@@ -227,24 +227,24 @@ public sealed class HomeDecorateHeroItemUIController : UIControllerBase, IPointe
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeTip9);
 				return;
 			}
-			m_pointerId = _1.pointerId;
+			m_pointerId = p1.pointerId;
 			m_isPointDown = true;
 			m_isCheckDragState = true;
 			m_isDrag4Formation = false;
-			m_pointDownPos = _1.position;
+			m_pointDownPos = p1.position;
 			EventSystem.current.pixelDragThreshold = 10000;
 		}
 	}
 
-	public void OnPointerUp(PointerEventData _1)
+	public void OnPointerUp(PointerEventData p1)
 	{
-		if (m_pointerId == _1.pointerId)
+		if (m_pointerId == p1.pointerId)
 		{
 			SetIconColor(Color.white);
 			m_isPointDown = false;
 			if (m_isDrag4Formation)
 			{
-				OnDragEnd(_1.position);
+				OnDragEnd(p1.position);
 			}
 			m_isDrag4Formation = false;
 			m_pointerId = int.MaxValue;
@@ -255,11 +255,11 @@ public sealed class HomeDecorateHeroItemUIController : UIControllerBase, IPointe
 		}
 	}
 
-	public void SetScrollRectEnable(bool _1)
+	public void SetScrollRectEnable(bool p1)
 	{
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		if (!m_isDrag4Formation && EventOnClick != null)
 		{
@@ -267,31 +267,31 @@ public sealed class HomeDecorateHeroItemUIController : UIControllerBase, IPointe
 		}
 	}
 
-	private void OnDragBegin(Vector3 _1)
+	private void OnDragBegin(Vector3 p1)
 	{
 		if (!m_isLocked)
 		{
 			if (EventOnDragBegin != null)
 			{
-				EventOnDragBegin(Id, _1);
+				EventOnDragBegin(Id, p1);
 			}
 			SetIconColor(Color.gray);
 		}
 	}
 
-	private void OnDrag(Vector3 _1)
+	private void OnDrag(Vector3 p1)
 	{
 		if (!m_isLocked && EventOnDraging != null)
 		{
-			EventOnDraging(_1);
+			EventOnDraging(p1);
 		}
 	}
 
-	private void OnDragEnd(Vector3 _1)
+	private void OnDragEnd(Vector3 p1)
 	{
 		if (!m_isLocked && EventOnDragEnd != null)
 		{
-			EventOnDragEnd(_1);
+			EventOnDragEnd(p1);
 		}
 	}
 }

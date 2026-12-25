@@ -80,14 +80,14 @@ public sealed class GMCmdAck : IMessage<GMCmdAck>, IMessage, IEquatable<GMCmdAck
 	}
 
 	[DebuggerNonUserCode]
-	public GMCmdAck(GMCmdAck _1)
+	public GMCmdAck(GMCmdAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		Cmd_ = _1.Cmd_;
-		outputs_ = _1.outputs_.Clone();
-		SuccessCmd_ = _1.SuccessCmd_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		Cmd_ = p1.Cmd_;
+		outputs_ = p1.outputs_.Clone();
+		SuccessCmd_ = p1.SuccessCmd_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class GMCmdAck : IMessage<GMCmdAck>, IMessage, IEquatable<GMCmdAck
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GMCmdAck);
+		return Equals(p1 as GMCmdAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GMCmdAck _1)
+	public bool Equals(GMCmdAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (Cmd != _1.Cmd)
+		if (Cmd != p1.Cmd)
 		{
 			return false;
 		}
-		if (!outputs_.Equals(_1.outputs_))
+		if (!outputs_.Equals(p1.outputs_))
 		{
 			return false;
 		}
-		if (!SuccessCmd_.Equals(_1.SuccessCmd_))
+		if (!SuccessCmd_.Equals(p1.SuccessCmd_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class GMCmdAck : IMessage<GMCmdAck>, IMessage, IEquatable<GMCmdAck
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (Cmd.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(Cmd);
+			p1.WriteRawTag(18);
+			p1.WriteString(Cmd);
 		}
-		outputs_.WriteTo(_1, _repeated_outputs_codec);
-		SuccessCmd_.WriteTo(_1, _repeated_SuccessCmd_codec);
+		outputs_.WriteTo(p1, _repeated_outputs_codec);
+		SuccessCmd_.WriteTo(p1, _repeated_SuccessCmd_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,46 +202,46 @@ public sealed class GMCmdAck : IMessage<GMCmdAck>, IMessage, IEquatable<GMCmdAck
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GMCmdAck _1)
+	public void MergeFrom(GMCmdAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.Cmd.Length != 0)
+			if (p1.Cmd.Length != 0)
 			{
-				Cmd = _1.Cmd;
+				Cmd = p1.Cmd;
 			}
-			outputs_.Add(_1.outputs_);
-			SuccessCmd_.Add(_1.SuccessCmd_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			outputs_.Add(p1.outputs_);
+			SuccessCmd_.Add(p1.SuccessCmd_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
-				Cmd = _1.ReadString();
+				Cmd = p1.ReadString();
 				break;
 			case 26u:
-				outputs_.AddEntriesFrom(_1, _repeated_outputs_codec);
+				outputs_.AddEntriesFrom(p1, _repeated_outputs_codec);
 				break;
 			case 34u:
-				SuccessCmd_.AddEntriesFrom(_1, _repeated_SuccessCmd_codec);
+				SuccessCmd_.AddEntriesFrom(p1, _repeated_SuccessCmd_codec);
 				break;
 			}
 		}

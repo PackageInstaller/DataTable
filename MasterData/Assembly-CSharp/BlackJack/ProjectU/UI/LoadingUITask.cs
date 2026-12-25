@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class LoadingUITask(string _1) : UITask(_1)
+public class LoadingUITask(string p1) : UITask(p1)
 {
 	private LoadingType m_loadingType;
 
@@ -68,76 +68,76 @@ public class LoadingUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static LoadingUITask StartLoadingUITask(LoadingType _1, FormationPlayerInfo _1, FormationPlayerInfo _1, Action _1 = null)
+	public static LoadingUITask StartLoadingUITask(LoadingType p1, FormationPlayerInfo p2, FormationPlayerInfo p3, Action p4 = null)
 	{
-		PlayerSimpleInfo playerSimpleInfo = new ArenaPlayerSimpleInfo
+		PlayerSimpleInfo p5 = new ArenaPlayerSimpleInfo
 		{
-			HeadIcon = _1.HeadIcon,
-			BattleShowIcon = _1.BattleShowIcon,
-			Level = _1.Level,
-			Name = _1.Name,
-			EquipTitle = _1.EquipTitleId
+			HeadIcon = p2.HeadIcon,
+			BattleShowIcon = p2.BattleShowIcon,
+			Level = p2.Level,
+			Name = p2.Name,
+			EquipTitle = p2.EquipTitleId
 		};
-		PlayerSimpleInfo playerSimpleInfo2 = new ArenaPlayerSimpleInfo
+		PlayerSimpleInfo p6 = new ArenaPlayerSimpleInfo
 		{
-			HeadIcon = _1.HeadIcon,
-			BattleShowIcon = _1.BattleShowIcon,
-			Level = _1.Level,
-			Name = _1.Name,
-			EquipTitle = _1.EquipTitleId
+			HeadIcon = p3.HeadIcon,
+			BattleShowIcon = p3.BattleShowIcon,
+			Level = p3.Level,
+			Name = p3.Name,
+			EquipTitle = p3.EquipTitleId
 		};
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(LoadingUITask).Name);
 		uIIntentCustom.SetParam("LoadingTypeParam", LoadingType.EnterArenaBattleCustom);
-		uIIntentCustom.SetParam("AttackPlayerSimpleInfoParam", playerSimpleInfo);
-		uIIntentCustom.SetParam("DefendPlayerSimpleInfoParam", playerSimpleInfo2);
-		uIIntentCustom.SetParam("OnShowAnimationEndParam", _1);
+		uIIntentCustom.SetParam("AttackPlayerSimpleInfoParam", p5);
+		uIIntentCustom.SetParam("DefendPlayerSimpleInfoParam", p6);
+		uIIntentCustom.SetParam("OnShowAnimationEndParam", p4);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as LoadingUITask;
 	}
 
-	public static LoadingUITask StartLoadingUITask(LoadingType _1, PlayerSimpleInfo _1, PlayerSimpleInfo _1, Action _1 = null)
+	public static LoadingUITask StartLoadingUITask(LoadingType p1, PlayerSimpleInfo p2, PlayerSimpleInfo p3, Action p4 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(LoadingUITask).Name);
-		uIIntentCustom.SetParam("LoadingTypeParam", _1);
-		uIIntentCustom.SetParam("AttackPlayerSimpleInfoParam", _1);
-		uIIntentCustom.SetParam("DefendPlayerSimpleInfoParam", _1);
-		uIIntentCustom.SetParam("OnShowAnimationEndParam", _1);
+		uIIntentCustom.SetParam("LoadingTypeParam", p1);
+		uIIntentCustom.SetParam("AttackPlayerSimpleInfoParam", p2);
+		uIIntentCustom.SetParam("DefendPlayerSimpleInfoParam", p3);
+		uIIntentCustom.SetParam("OnShowAnimationEndParam", p4);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as LoadingUITask;
 	}
 
-	public static LoadingUITask StartLoadingUITask(LoadingType _1, int _1, Action _1 = null)
+	public static LoadingUITask StartLoadingUITask(LoadingType p1, int p2, Action p3 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(LoadingUITask).Name);
 		uIIntentCustom.SetParam("LoadingTypeParam", LoadingType.EnterBattleCustom);
-		uIIntentCustom.SetParam("SceneIDParam", _1);
-		uIIntentCustom.SetParam("OnShowAnimationEndParam", _1);
+		uIIntentCustom.SetParam("SceneIDParam", p2);
+		uIIntentCustom.SetParam("OnShowAnimationEndParam", p3);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as LoadingUITask;
 	}
 
-	public static LoadingUITask StartLoadingUITask(LoadingType _1, Action _1 = null)
+	public static LoadingUITask StartLoadingUITask(LoadingType p1, Action p2 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(LoadingUITask).Name);
-		uIIntentCustom.SetParam("LoadingTypeParam", _1);
-		uIIntentCustom.SetParam("OnShowAnimationEndParam", _1);
+		uIIntentCustom.SetParam("LoadingTypeParam", p1);
+		uIIntentCustom.SetParam("OnShowAnimationEndParam", p2);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as LoadingUITask;
 	}
 
-	public static void StopLoadingUITask(Action _1 = null)
+	public static void StopLoadingUITask(Action p1 = null)
 	{
 		if (UIManager.Instance.FindUITaskWithName(typeof(LoadingUITask).Name) is LoadingUITask loadingUITask)
 		{
-			loadingUITask.RegisterOnCloseAnimationEndAction(_1);
+			loadingUITask.RegisterOnCloseAnimationEndAction(p1);
 			loadingUITask.TryClose();
 		}
 		else
 		{
-			_1?.Invoke();
+			p1?.Invoke();
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent((UIIntentCustom)_1);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent((UIIntentCustom)p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -146,10 +146,10 @@ public class LoadingUITask(string _1) : UITask(_1)
 		base.OnStop();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent((UIIntentCustom)_1);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent((UIIntentCustom)p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -158,16 +158,16 @@ public class LoadingUITask(string _1) : UITask(_1)
 		base.OnPause();
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		RegisterOnShowAnimationEndAction(_1);
-		return base.OnNewIntent(_1, _1);
+		RegisterOnShowAnimationEndAction(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_loadingType = _1.GetStructParam<LoadingType>("LoadingTypeParam");
-		RegisterOnShowAnimationEndAction(_1);
+		m_loadingType = p1.GetStructParam<LoadingType>("LoadingTypeParam");
+		RegisterOnShowAnimationEndAction(p1);
 		switch (m_loadingType)
 		{
 		case LoadingType.Normal:
@@ -181,13 +181,13 @@ public class LoadingUITask(string _1) : UITask(_1)
 		case LoadingType.EnterBattleCustom:
 		{
 			m_battleLoadingUIConfig = null;
-			m_battleSceneId = _1.GetStructParam<int>("SceneIDParam");
+			m_battleSceneId = p1.GetStructParam<int>("SceneIDParam");
 			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(m_battleSceneId);
 			if (configDataBattleSceneInfo != null && configDataBattleSceneInfo.CustomLoadingUI.Count > 0)
 			{
 				System.Random random = new System.Random(Time.frameCount);
-				int num = configDataBattleSceneInfo.CustomLoadingUI.get_Item(random.Next(0, configDataBattleSceneInfo.CustomLoadingUI.Count));
-				m_battleLoadingUIConfig = ConfigDataLoader.Instance.GetConfigDataBattleLoadingUIInfo(num);
+				int p2 = configDataBattleSceneInfo.CustomLoadingUI.get_Item(random.Next(0, configDataBattleSceneInfo.CustomLoadingUI.Count));
+				m_battleLoadingUIConfig = ConfigDataLoader.Instance.GetConfigDataBattleLoadingUIInfo(p2);
 				m_layerDescArray[0].m_layerResPath = ConstDefine.m_commonLoadingUIResPath;
 				m_uiCtrlDescArray[0].m_ctrlTypeDNName = new TypeDNName(typeof(CustomBattleLoadingUIController).FullName);
 				m_uiCtrlDescArray[0].m_ctrlName = typeof(CustomBattleLoadingUIController).Name;
@@ -195,23 +195,23 @@ public class LoadingUITask(string _1) : UITask(_1)
 			break;
 		}
 		case LoadingType.EnterArenaBattleCustom:
-			m_arenaAttackPlayerSimpleInfo = _1.GetClassParam<PlayerSimpleInfo>("AttackPlayerSimpleInfoParam");
-			m_arenaDefendPlayerSimpleInfo = _1.GetClassParam<PlayerSimpleInfo>("DefendPlayerSimpleInfoParam");
+			m_arenaAttackPlayerSimpleInfo = p1.GetClassParam<PlayerSimpleInfo>("AttackPlayerSimpleInfoParam");
+			m_arenaDefendPlayerSimpleInfo = p1.GetClassParam<PlayerSimpleInfo>("DefendPlayerSimpleInfoParam");
 			m_layerDescArray[0].m_layerResPath = ConstDefine.m_arenaLoadingUIResPath;
 			m_uiCtrlDescArray[0].m_ctrlTypeDNName = new TypeDNName(typeof(ArenaBattleLoadingUIController).FullName);
 			m_uiCtrlDescArray[0].m_ctrlName = typeof(ArenaBattleLoadingUIController).Name;
 			break;
 		case LoadingType.EnterPeakArenaBattleCustom:
 		case LoadingType.EnterPeakArenaPlus:
-			m_arenaAttackPlayerSimpleInfo = _1.GetClassParam<PeakArenaPlayerSimpleInfo>("AttackPlayerSimpleInfoParam");
-			m_arenaDefendPlayerSimpleInfo = _1.GetClassParam<PeakArenaPlayerSimpleInfo>("DefendPlayerSimpleInfoParam");
+			m_arenaAttackPlayerSimpleInfo = p1.GetClassParam<PeakArenaPlayerSimpleInfo>("AttackPlayerSimpleInfoParam");
+			m_arenaDefendPlayerSimpleInfo = p1.GetClassParam<PeakArenaPlayerSimpleInfo>("DefendPlayerSimpleInfoParam");
 			m_layerDescArray[0].m_layerResPath = ConstDefine.m_topArenaLoadingUIResPath;
 			m_uiCtrlDescArray[0].m_ctrlTypeDNName = new TypeDNName(typeof(PeakArenaBattleLoadingUIController).FullName);
 			m_uiCtrlDescArray[0].m_ctrlName = typeof(PeakArenaBattleLoadingUIController).Name;
 			break;
 		case LoadingType.EnterSouShenPVP:
-			m_arenaAttackPlayerSimpleInfo = _1.GetClassParam<SouShenPVPPlayerSimpleInfoClient>("AttackPlayerSimpleInfoParam");
-			m_arenaDefendPlayerSimpleInfo = _1.GetClassParam<SouShenPVPPlayerSimpleInfoClient>("DefendPlayerSimpleInfoParam");
+			m_arenaAttackPlayerSimpleInfo = p1.GetClassParam<SouShenPVPPlayerSimpleInfoClient>("AttackPlayerSimpleInfoParam");
+			m_arenaDefendPlayerSimpleInfo = p1.GetClassParam<SouShenPVPPlayerSimpleInfoClient>("DefendPlayerSimpleInfoParam");
 			m_layerDescArray[0].m_layerResPath = ConstDefine.m_souShenPvpLoadingUIResPath;
 			m_uiCtrlDescArray[0].m_ctrlTypeDNName = new TypeDNName(typeof(SouShenPVPLoadingUIController).FullName);
 			m_uiCtrlDescArray[0].m_ctrlName = typeof(SouShenPVPLoadingUIController).Name;
@@ -274,7 +274,7 @@ public class LoadingUITask(string _1) : UITask(_1)
 		m_showAnimationOpenEnd = false;
 		if (!m_isOpeningUI)
 		{
-			OnShowAnimationEnd(_1: true);
+			OnShowAnimationEnd(p1: true);
 			return;
 		}
 		switch (m_loadingType)
@@ -293,15 +293,15 @@ public class LoadingUITask(string _1) : UITask(_1)
 			m_mainCtrl.ShowLoadingUI(OnShowAnimationEnd, m_arenaAttackPlayerSimpleInfo, m_arenaDefendPlayerSimpleInfo);
 			break;
 		default:
-			OnShowAnimationEnd(_1: true);
+			OnShowAnimationEnd(p1: true);
 			break;
 		}
-		AudioPlayUtility.PlayBackGroundMusic("BGM_Loading_0", false, false);
+		AudioPlayUtility.PlayBackGroundMusic("BGM_Loading_0", p2: false, p3: false);
 	}
 
-	private void RegisterOnShowAnimationEndAction(UIIntent _1)
+	private void RegisterOnShowAnimationEndAction(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			Action classParam = uIIntentCustom.GetClassParam<Action>("OnShowAnimationEndParam");
 			uIIntentCustom.SetParam("OnShowAnimationEndParam", null);
@@ -312,15 +312,15 @@ public class LoadingUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void RegisterOnCloseAnimationEndAction(Action _1)
+	private void RegisterOnCloseAnimationEndAction(Action p1)
 	{
-		if (_1 != null && !m_actionOnCloseEndList.Contains(_1))
+		if (p1 != null && !m_actionOnCloseEndList.Contains(p1))
 		{
-			m_actionOnCloseEndList.Add(_1);
+			m_actionOnCloseEndList.Add(p1);
 		}
 	}
 
-	private void OnShowAnimationEnd(bool _1)
+	private void OnShowAnimationEnd(bool p1)
 	{
 		m_showAnimationOpenEnd = true;
 		List<Action> list = new List<Action>(m_actionOnShowEndList);
@@ -335,7 +335,7 @@ public class LoadingUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnCloseAnimationEnd(bool _1)
+	private void OnCloseAnimationEnd(bool p1)
 	{
 		Stop();
 		List<Action> list = new List<Action>(m_actionOnCloseEndList);
@@ -360,7 +360,7 @@ public class LoadingUITask(string _1) : UITask(_1)
 
 	private void Close()
 	{
-		AudioPlayUtility.PlayBackGroundMusic("BGM_StopLoading", false, false);
+		AudioPlayUtility.PlayBackGroundMusic("BGM_StopLoading", p2: false, p3: false);
 		m_mainCtrl.HideLoadingUI(OnCloseAnimationEnd);
 	}
 }

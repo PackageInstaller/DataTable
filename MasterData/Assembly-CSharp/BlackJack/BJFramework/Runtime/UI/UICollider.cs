@@ -6,13 +6,13 @@ namespace BlackJack.BJFramework.Runtime.UI;
 [AddComponentMenu("UIExtend/UICollider", 16)]
 public class UICollider : Graphic
 {
-	public override bool Raycast(Vector2 _1, Camera _1)
+	public override bool Raycast(Vector2 p1, Camera p2)
 	{
 		return true;
 	}
 
-	protected override void OnPopulateMesh(VertexHelper _1)
+	protected override void OnPopulateMesh(VertexHelper p1)
 	{
-		_1.Clear();
+		p1.Clear();
 	}
 }

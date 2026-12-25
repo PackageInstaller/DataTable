@@ -1,5 +1,11 @@
 [
   {
+    "ID": 103000101,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1030/Prefab/PlayEFx_0_Hero1030_CastSkill01_Hit.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLockRotation": true
+  },
+  {
     "ID": 103000110,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1030/Prefab/PlayEFx_0_Hero1030_CastSkill02.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
@@ -525,11 +531,5 @@
     "CharacterSocketType": "CharacterSocketType_Foot",
     "IsFollow": true,
     "IsLoop": true
-  },
-  {
-    "ID": 103200130,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1032/Prefab/PlayEFx_0_Hero1032_Fear_Add.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsLockRotation": true
   }
 ]

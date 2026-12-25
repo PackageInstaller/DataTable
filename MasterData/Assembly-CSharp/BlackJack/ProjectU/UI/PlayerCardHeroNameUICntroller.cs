@@ -21,15 +21,15 @@ public class PlayerCardHeroNameUICntroller : UIControllerBase
 	[AutoBind("./TextNum", AutoBindAttribute.InitState.NotInit, false)]
 	protected Text m_textNum;
 
-	public void UpdateView(CharSimplestInfo _1)
+	public void UpdateView(CharSimplestInfo p1)
 	{
-		gameObject.SetActiveSafely(_1 != null);
-		if (_1 == null)
+		gameObject.SetActiveSafely(p1 != null);
+		if (p1 == null)
 		{
 			return;
 		}
-		m_textNum.text = _1.BattlePower.ToString();
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CharId);
+		m_textNum.text = p1.BattlePower.ToString();
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.CharId);
 		if (configDataCharacterInfo != null && !string.IsNullOrEmpty(configDataCharacterInfo.GetCharacterNameImgPath()))
 		{
 			if (m_namePrefabObj != null)

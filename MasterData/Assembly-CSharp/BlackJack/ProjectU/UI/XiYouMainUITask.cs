@@ -14,7 +14,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XiYouMainUITask(string _1) : UITask(typeof(XiYouMainUITask).Name)
+public class XiYouMainUITask(string p1) : UITask(typeof(XiYouMainUITask).Name)
 {
 	public enum XiYouShowState
 	{
@@ -89,25 +89,25 @@ public class XiYouMainUITask(string _1) : UITask(typeof(XiYouMainUITask).Name)
 		}
 	}
 
-	public static XiYouMainUITask StartUITask(UIIntent _1, XiYouShowState _1 = XiYouShowState.Open)
+	public static XiYouMainUITask StartUITask(UIIntent p1, XiYouShowState p2 = XiYouShowState.Open)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouMainUITask).Name);
-		uIIntentReturnable.SetParam("XiYouShowState", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as XiYouMainUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(XiYouMainUITask).Name);
+		uIIntentReturnable.SetParam("XiYouShowState", p2);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as XiYouMainUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -138,8 +138,8 @@ public class XiYouMainUITask(string _1) : UITask(typeof(XiYouMainUITask).Name)
 			m_mainCtrl.EventOnDragBeginInFormation -= EventOnDragBegin;
 			m_mainCtrl.EventOnDragEndInFormation -= EventOnDragEnd;
 		}
-		Singleton<EventManager>.Instance._0024tNb<DramaEventArgs>(EventID.DramaEventStart, OnShowText);
-		Singleton<EventManager>.Instance._0024SNb(EventID.DramaEventEnd, OnHideText);
+		Singleton<EventManager>.Instance._0024zob<DramaEventArgs>(EventID.DramaEventStart, OnShowText);
+		Singleton<EventManager>.Instance._0024Yob(EventID.DramaEventEnd, OnHideText);
 	}
 
 	protected override void InitAllUIControllers()
@@ -164,13 +164,13 @@ public class XiYouMainUITask(string _1) : UITask(typeof(XiYouMainUITask).Name)
 			m_mainCtrl.EventOnDragEndInFormation += EventOnDragEnd;
 		}
 		m_mainCtrl.SetBelongTask(this);
-		Singleton<EventManager>.Instance._0024QNb<DramaEventArgs>(EventID.DramaEventStart, OnShowText);
-		Singleton<EventManager>.Instance._0024qNb(EventID.DramaEventEnd, OnHideText);
+		Singleton<EventManager>.Instance._0024Wob<DramaEventArgs>(EventID.DramaEventStart, OnShowText);
+		Singleton<EventManager>.Instance._0024wob(EventID.DramaEventEnd, OnHideText);
 	}
 
-	private void OnShowText(DramaEventArgs _1)
+	private void OnShowText(DramaEventArgs p1)
 	{
-		m_mainCtrl.SetWenBenText(_1.m_param1);
+		m_mainCtrl.SetWenBenText(p1.m_param1);
 	}
 
 	private void OnHideText()
@@ -203,7 +203,7 @@ public class XiYouMainUITask(string _1) : UITask(typeof(XiYouMainUITask).Name)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.ClearCharActor();
 		m_mainCtrl.SetInfo(m_curSeaInfo, m_unitShowInfo);
@@ -213,16 +213,16 @@ public class XiYouMainUITask(string _1) : UITask(typeof(XiYouMainUITask).Name)
 		XiYouUtils.UpdateRedPoint();
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnReviewClick(UIControllerBase _1)
+	private void OnReviewClick(UIControllerBase p1)
 	{
 		if (!m_isPlayShow)
 		{
@@ -230,36 +230,36 @@ public class XiYouMainUITask(string _1) : UITask(typeof(XiYouMainUITask).Name)
 		}
 	}
 
-	protected void OnStartOpenClick(UIControllerBase _1)
+	protected void OnStartOpenClick(UIControllerBase p1)
 	{
 		StartOpenShow();
 	}
 
-	protected void OnStartShowClick(UIControllerBase _1)
+	protected void OnStartShowClick(UIControllerBase p1)
 	{
 		StartShow();
 	}
 
-	private void OnEnterSection(XiYouUnitShowInfo _1)
+	private void OnEnterSection(XiYouUnitShowInfo p1)
 	{
-		if (_1.m_lineSectionType == UnrealSeaLineSectionType.UnrealSeaLineSectionType_Dialog)
+		if (p1.m_lineSectionType == UnrealSeaLineSectionType.UnrealSeaLineSectionType_Dialog)
 		{
-			DialogUITask.StartDialogUITask(ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(_1.m_lineSectionId).DialogId, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(p1.m_lineSectionId).DialogId, DialogCallType.Normal, (int num) =>
 			{
-				OnDlgEnd(_1.m_lineSectionId);
+				OnDlgEnd(p1.m_lineSectionId);
 			});
 			OnDialogShow();
 		}
 		else
 		{
-			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.m_lineSectionId);
+			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(p1.m_lineSectionId);
 			StartLevel(ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel));
 		}
 	}
 
-	public void OnDlgEnd(int _1)
+	public void OnDlgEnd(int p1)
 	{
-		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(m_activityInfo._0024pIe(), _1);
+		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(m_activityInfo._0024eke(), p1);
 		unRealSeaDialogueFinishNetTask.EventOnUnrealSeaDlgRecRewardAck = OnGetRwdAck;
 		unRealSeaDialogueFinishNetTask.Start();
 	}
@@ -268,45 +268,45 @@ public class XiYouMainUITask(string _1) : UITask(typeof(XiYouMainUITask).Name)
 	{
 	}
 
-	private void OnGetRwdAck(int _1, int _1, List<BagItem> _1)
+	private void OnGetRwdAck(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		if (_1.Count > 0)
+		if (p3.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p3);
 		}
 		m_mainCtrl.CleanCache();
 		m_showState = XiYouShowState.Open;
 		StartUpdatePipeLine();
 	}
 
-	public static void StartLevel(ConfigDataUnrealSeaLevelInfo _1)
+	public static void StartLevel(ConfigDataUnrealSeaLevelInfo p1)
 	{
-		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, _1.BattleSceneId))
+		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, p1.BattleSceneId))
 		{
 			if (!XiYouUtils.IsActivityOpen())
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			}
-			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZiD(_1.EnergySuccess))
+			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024BJD(p1.EnergySuccess))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();
 			}
 			else
 			{
-				new UnRealSeaBattleReqNetTask(XiYouUtils.GetActivityInfo()._0024pIe(), _1).Start();
+				new UnRealSeaBattleReqNetTask(XiYouUtils.GetActivityInfo()._0024eke(), p1).Start();
 			}
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_showState = uIIntentCustom.GetStructParam<XiYouShowState>("XiYouShowState");
 		}
@@ -332,50 +332,50 @@ public class XiYouMainUITask(string _1) : UITask(typeof(XiYouMainUITask).Name)
 		AudioPlayUtility.PlayBackGroundMusic("BGM_XiYouPYX_BGM_Slow");
 	}
 
-	public void SetState(XiYouShowState _1)
+	public void SetState(XiYouShowState p1)
 	{
-		m_showState = _1;
+		m_showState = p1;
 		m_isPlayShow = false;
-		m_mainCtrl.m_openingButton.SetActiveSafely(_1: false);
-		m_mainCtrl.m_startPerformingButton.SetActiveSafely(_1: false);
-		m_mainCtrl.m_dragingRoot.SetActiveSafely(_1: true);
-		m_mainCtrl.m_plotDescriptionPanel.SetActiveSafely(_1: false);
-		m_mainCtrl.m_onlyDialogue.SetActiveSafely(_1: false);
-		m_mainCtrl.m_layoutGroup.SetActiveSafely(_1: false);
-		m_mainCtrl.m_explainButton.SetActiveSafely(_1: true);
-		m_mainCtrl.m_rightButton.SetActiveSafely(_1: true);
-		m_mainCtrl.m_leftButton.SetActiveSafely(_1: true);
+		m_mainCtrl.m_openingButton.SetActiveSafely(p2: false);
+		m_mainCtrl.m_startPerformingButton.SetActiveSafely(p2: false);
+		m_mainCtrl.m_dragingRoot.SetActiveSafely(p2: true);
+		m_mainCtrl.m_plotDescriptionPanel.SetActiveSafely(p2: false);
+		m_mainCtrl.m_onlyDialogue.SetActiveSafely(p2: false);
+		m_mainCtrl.m_layoutGroup.SetActiveSafely(p2: false);
+		m_mainCtrl.m_explainButton.SetActiveSafely(p2: true);
+		m_mainCtrl.m_rightButton.SetActiveSafely(p2: true);
+		m_mainCtrl.m_leftButton.SetActiveSafely(p2: true);
 		m_mainCtrl.ClearTimeSpine();
 		if (m_showState == XiYouShowState.Formation)
 		{
-			m_mainCtrl.m_layoutGroup.SetActiveSafely(_1: true);
+			m_mainCtrl.m_layoutGroup.SetActiveSafely(p2: true);
 			m_mainCtrl.m_curtainGroup.SetToUIStateExtra("Show");
-			m_mainCtrl.m_main.SetToUIStateExtra("PlaceShow", true);
-			m_mainCtrl.m_plotDescriptionPanel.SetActiveSafely(_1: false);
-			m_mainCtrl.m_startPerformingButton.SetActiveSafely(_1: true);
+			m_mainCtrl.m_main.SetToUIStateExtra("PlaceShow", p2: true);
+			m_mainCtrl.m_plotDescriptionPanel.SetActiveSafely(p2: false);
+			m_mainCtrl.m_startPerformingButton.SetActiveSafely(p2: true);
 			m_mainCtrl.UpdateSpine();
 			if (m_unitShowInfo != null && m_unitShowInfo.m_xiYouShowConf != null)
 			{
-				m_mainCtrl.ShowDescPanel(m_unitShowInfo.m_xiYouShowConf.Content, m_unitShowInfo.m_xiYouShowConf.ContentSound, _1: false);
+				m_mainCtrl.ShowDescPanel(m_unitShowInfo.m_xiYouShowConf.Content, m_unitShowInfo.m_xiYouShowConf.ContentSound, p3: false);
 			}
 		}
 		else if (m_showState == XiYouShowState.Open)
 		{
-			m_mainCtrl.m_curtainGroup.SetToUIStateExtra("Close", true);
-			m_mainCtrl.m_openingButton.SetActiveSafely(_1: true);
-			m_mainCtrl.m_dragingRoot.SetActiveSafely(_1: false);
+			m_mainCtrl.m_curtainGroup.SetToUIStateExtra("Close", p2: true);
+			m_mainCtrl.m_openingButton.SetActiveSafely(p2: true);
+			m_mainCtrl.m_dragingRoot.SetActiveSafely(p2: false);
 		}
 		else if (m_showState == XiYouShowState.Show)
 		{
 			AudioPlayUtility.StopAudio(BlackJack.BJFramework.Runtime.AudioType.NpcSpeech);
-			m_mainCtrl.m_curtainGroup.SetToUIStateExtra("Show", true);
-			m_mainCtrl.m_main.SetToUIStateExtra("Interpretation", true);
-			m_mainCtrl.m_dragingRoot.SetActiveSafely(_1: true);
+			m_mainCtrl.m_curtainGroup.SetToUIStateExtra("Show", p2: true);
+			m_mainCtrl.m_main.SetToUIStateExtra("Interpretation", p2: true);
+			m_mainCtrl.m_dragingRoot.SetActiveSafely(p2: true);
 			OnHideText();
-			m_mainCtrl.SetSpineActive(_1: false);
-			m_mainCtrl.m_rightButton.SetActiveSafely(_1: false);
-			m_mainCtrl.m_leftButton.SetActiveSafely(_1: false);
-			m_mainCtrl.m_explainButton.SetActiveSafely(_1: false);
+			m_mainCtrl.SetSpineActive(p1: false);
+			m_mainCtrl.m_rightButton.SetActiveSafely(p2: false);
+			m_mainCtrl.m_leftButton.SetActiveSafely(p2: false);
+			m_mainCtrl.m_explainButton.SetActiveSafely(p2: false);
 			m_isPlayShow = true;
 			m_mainCtrl.CreateTimeLineSpine();
 			AudioPlayUtility.PlayUISound("Stop_UIENV");
@@ -389,29 +389,29 @@ public class XiYouMainUITask(string _1) : UITask(typeof(XiYouMainUITask).Name)
 		else if (m_showState == XiYouShowState.ShowClose)
 		{
 			m_mainCtrl.m_curtainGroup.SetToUIStateExtra("Close");
-			m_mainCtrl.m_startPerformingButton.SetActiveSafely(_1: false);
-			m_mainCtrl.m_openingButton.SetActiveSafely(_1: false);
-			m_mainCtrl.m_dragingRoot.SetActiveSafely(_1: false);
+			m_mainCtrl.m_startPerformingButton.SetActiveSafely(p2: false);
+			m_mainCtrl.m_openingButton.SetActiveSafely(p2: false);
+			m_mainCtrl.m_dragingRoot.SetActiveSafely(p2: false);
 		}
 		else if (m_showState == XiYouShowState.ShowEnd)
 		{
-			m_mainCtrl.m_curtainGroup.SetToUIStateExtra("Show", true);
-			m_mainCtrl.m_main.SetToUIStateExtra("Interpretation", true);
-			m_mainCtrl.m_dragingRoot.SetActiveSafely(_1: true);
+			m_mainCtrl.m_curtainGroup.SetToUIStateExtra("Show", p2: true);
+			m_mainCtrl.m_main.SetToUIStateExtra("Interpretation", p2: true);
+			m_mainCtrl.m_dragingRoot.SetActiveSafely(p2: true);
 			OnHideText();
-			m_mainCtrl.SetSpineActive(_1: false);
+			m_mainCtrl.SetSpineActive(p1: false);
 			CreateShowEndSpine();
 		}
 		else if (m_showState == XiYouShowState.NotOpen)
 		{
 			int nextSeaInfoId = XiYouUtils.GetNextSeaInfoId();
-			m_mainCtrl.m_curtainGroup.SetToUIStateExtra("Close", true);
+			m_mainCtrl.m_curtainGroup.SetToUIStateExtra("Close", p2: true);
 			m_plotUIController.UpdatePanel(nextSeaInfoId);
 			if (m_curSeaInfo == null || m_unitShowInfo == null)
 			{
 				m_mainCtrl.ShowNextSeaInfo(nextSeaInfoId);
 			}
-			m_mainCtrl.m_openingButton.SetActiveSafely(_1: false);
+			m_mainCtrl.m_openingButton.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -441,7 +441,7 @@ public class XiYouMainUITask(string _1) : UITask(typeof(XiYouMainUITask).Name)
 		if (m_unitShowInfo.m_isCaiDan)
 		{
 			m_isPlayShow = false;
-			if (m_unitShowInfo.m_lineSectionId == ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_XiYouShowCloseId))
+			if (m_unitShowInfo.m_lineSectionId == ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_XiYouShowCloseId))
 			{
 				LocalUserConfig.Instance.Data.XiYouEnter = 1;
 				LocalUserConfig.Instance.Save();
@@ -475,36 +475,36 @@ public class XiYouMainUITask(string _1) : UITask(typeof(XiYouMainUITask).Name)
 		m_mainCtrl.CreateTimeLineSpine();
 		if (m_mainCtrl.m_timelineSpine != null)
 		{
-			m_mainCtrl.m_timelineSpine.Play("Caidan_2", null, 0f, _1: true);
+			m_mainCtrl.m_timelineSpine.Play("Caidan_2", null, 0f, p4: true);
 		}
 	}
 
-	private void PlayShowDrama(ConfigDataUnrealSeaXiYouShow _1, Action _1)
+	private void PlayShowDrama(ConfigDataUnrealSeaXiYouShow p1, Action p2)
 	{
 		Singleton<DramaSpineManager>.Instance.RefreshAllContainersData();
 		Singleton<TimeScaleManager>.Instance.ResetStaticTimeScale(ETimeScaleId.Global);
-		XiYouUtils.LoadXiYouDrama(_1, m_mainCtrl.m_spineTimeLineDummy.transform).Register().Start(_1);
+		XiYouUtils.LoadXiYouDrama(p1, m_mainCtrl.m_spineTimeLineDummy.transform).Register().Start(p2);
 	}
 
-	public void StartReviewShow(ConfigDataUnrealSeaInfo _1, LineSectionInfo _1)
+	public void StartReviewShow(ConfigDataUnrealSeaInfo p1, LineSectionInfo p2)
 	{
 		AudioPlayUtility.StopAudio(BlackJack.BJFramework.Runtime.AudioType.NpcSpeech);
-		m_unitShowInfo = XiYouUtils.GetCurXiYOuUnitInfoById(_1, _1);
-		m_curSeaInfo = _1;
-		m_mainCtrl.SetInfo(_1, m_unitShowInfo);
+		m_unitShowInfo = XiYouUtils.GetCurXiYOuUnitInfoById(p1, p2);
+		m_curSeaInfo = p1;
+		m_mainCtrl.SetInfo(p1, m_unitShowInfo);
 		m_mainCtrl.UpdatePanel();
 		SetState(XiYouShowState.Formation);
 	}
 
-	private void EventOnClick(int _1)
+	private void EventOnClick(int p1)
 	{
 	}
 
-	private void EventOnDragBegin(int _1)
+	private void EventOnDragBegin(int p1)
 	{
 	}
 
-	private void EventOnDragEnd(Vector2 _1)
+	private void EventOnDragEnd(Vector2 p1)
 	{
 	}
 

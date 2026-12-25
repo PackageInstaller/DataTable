@@ -6,9 +6,9 @@ public class SBSectDefenceTestFinishNetTask : NetWorkTaskBase
 {
 	private int m_cityId;
 
-	public SBSectDefenceTestFinishNetTask(int _1)
+	public SBSectDefenceTestFinishNetTask(int p1)
 	{
-		m_cityId = _1;
+		m_cityId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -28,11 +28,11 @@ public class SBSectDefenceTestFinishNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSBSectDefenceTestBattleFinishAck -= OnSBSectDefenceTestFinishAck;
 	}
 
-	private void OnSBSectDefenceTestFinishAck(int _1, int _1)
+	private void OnSBSectDefenceTestFinishAck(int p1, int p2)
 	{
-		if (m_cityId == _1)
+		if (m_cityId == p2)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

@@ -18,20 +18,20 @@ public class CameraFocusPosProcessClip : ProcessClip
 
 	protected override void OnStartClip()
 	{
-		Vector3 vector = ((lookAtTrans != null) ? lookAtTrans.position : lookAtPos);
+		Vector3 p = ((lookAtTrans != null) ? lookAtTrans.position : lookAtPos);
 		if (isInstant)
 		{
 			End();
 		}
 		else if (ImmediatelyEnd)
 		{
-			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(vector, Speed, isInstant);
+			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(p, Speed, isInstant);
 			End();
 		}
 		else
 		{
-			float num = MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(vector, Speed, isInstant, End);
-			timerId = Singleton<TimerManager>.Instance.Start(num, End);
+			float p2 = MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(p, Speed, isInstant, End);
+			timerId = Singleton<TimerManager>.Instance.Start(p2, End);
 		}
 	}
 

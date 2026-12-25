@@ -4,9 +4,9 @@ using UnityEngine;
 
 public class SoundTest : MonoBehaviour
 {
-	public void PlayBGM(string _1)
+	public void PlayBGM(string p1)
 	{
-		AudioPlayUtility.PlayBackGroundMusic(_1);
+		AudioPlayUtility.PlayBackGroundMusic(p1);
 	}
 
 	public void StopBGM()
@@ -14,23 +14,23 @@ public class SoundTest : MonoBehaviour
 		AudioPlayUtility.StopAudio(BlackJack.BJFramework.Runtime.AudioType.BGMusic);
 	}
 
-	public void PlaySound(string _1)
+	public void PlaySound(string p1)
 	{
-		AudioPlayUtility.PlaySoundIndependently(_1);
+		AudioPlayUtility.PlaySoundIndependently(p1);
 	}
 
-	public void PlaySpeech(string _1)
+	public void PlaySpeech(string p1)
 	{
-		AudioPlayUtility.PlaySpeechSound(_1);
+		AudioPlayUtility.PlaySpeechSound(p1);
 	}
 
-	public void StopSpeech(string _1)
+	public void StopSpeech(string p1)
 	{
 		AudioPlayUtility.StopAudio(BlackJack.BJFramework.Runtime.AudioType.NpcSpeech);
 	}
 
-	public void MuteSound(bool _1, bool _1, bool _1, bool _1)
+	public void MuteSound(bool p1, bool p2, bool p3, bool p4)
 	{
-		AudioPlayUtility.SetMuteState(_1, _1, _1, _1);
+		AudioPlayUtility.SetMuteState(p1, p2, p3, p4);
 	}
 }

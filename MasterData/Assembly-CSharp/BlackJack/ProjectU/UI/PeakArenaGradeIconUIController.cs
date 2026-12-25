@@ -11,19 +11,19 @@ public class PeakArenaGradeIconUIController : MonoBehaviour
 
 	private string m_path;
 
-	public void Init(string _1)
+	public void Init(string p1)
 	{
-		m_path = _1;
+		m_path = p1;
 	}
 
-	public bool IsSamePath(string _1)
+	public bool IsSamePath(string p1)
 	{
-		return m_path == _1;
+		return m_path == p1;
 	}
 
-	public void SetNumTextByGrade(int _1)
+	public void SetNumTextByGrade(int p1)
 	{
-		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(_1);
+		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(p1);
 		string numText = string.Empty;
 		if (configDataPeakArenaDanInfo != null)
 		{
@@ -32,16 +32,16 @@ public class PeakArenaGradeIconUIController : MonoBehaviour
 		SetNumText(numText);
 	}
 
-	public void SetNumText(string _1)
+	public void SetNumText(string p1)
 	{
 		if (!(m_numText == null))
 		{
-			if (string.IsNullOrEmpty(_1))
+			if (string.IsNullOrEmpty(p1))
 			{
 				m_numText.enabled = false;
 				return;
 			}
-			m_numText.text = _1;
+			m_numText.text = p1;
 			m_numText.enabled = true;
 		}
 	}

@@ -42,11 +42,11 @@ public class FarmPlantTimeDisplayUIController : UIControllerBase
 
 	private void Update()
 	{
-		if (m_curSelectedPlantInfo != null && !m_curSelectedPlantInfo.IsRipe(GameStaticVar.gamePlayer._0024NTd()))
+		if (m_curSelectedPlantInfo != null && !m_curSelectedPlantInfo.IsRipe(GameStaticVar.gamePlayer._0024PUd()))
 		{
 			Debug.Log("FarmPlantTimeDisplayUIController :: Update is ticking");
-			TimeSpan timeSpan = m_curSelectedPlantInfo.GetRipenTime() - GameStaticVar.gamePlayer._0024NTd();
-			m_remainTime.text = UIUtility.TimeSpanToStringHMS(timeSpan);
+			TimeSpan p = m_curSelectedPlantInfo.GetRipenTime() - GameStaticVar.gamePlayer._0024PUd();
+			m_remainTime.text = UIUtility.TimeSpanToStringHMS(p);
 		}
 	}
 
@@ -59,12 +59,12 @@ public class FarmPlantTimeDisplayUIController : UIControllerBase
 			m_curSelectedPlantInfo = null;
 		});
 		m_cancelButton.onClick.AddListener(OnGiveUpPlantSeed);
-		m_iconCtrl = CommonItemIconUIController.CreateItemIcon(m_iconDummy.transform, null, _1: false);
+		m_iconCtrl = CommonItemIconUIController.CreateItemIcon(m_iconDummy.transform, null, p3: false);
 	}
 
-	public void Show(GameObject _1, Camera _1, Transform _1)
+	public void Show(GameObject p1, Camera p2, Transform p3)
 	{
-		UIUtility.UpdateTargetGoPosByReferenceGo(gameObject, _1, _1 as RectTransform, _1);
+		UIUtility.UpdateTargetGoPosByReferenceGo(gameObject, p1, p3 as RectTransform, p2);
 		m_state.SetToUIStateExtra("Show");
 	}
 
@@ -73,27 +73,27 @@ public class FarmPlantTimeDisplayUIController : UIControllerBase
 		m_state.SetToUIStateExtra("Close");
 	}
 
-	public void UpdateView(PlantInfo _1)
+	public void UpdateView(PlantInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_curSelectedPlantInfo = _1;
-			ConfigDataHomeSeedInfo configDataHomeSeedInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(_1.SeedId);
+			m_curSelectedPlantInfo = p1;
+			ConfigDataHomeSeedInfo configDataHomeSeedInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(p1.SeedId);
 			if (configDataHomeSeedInfo.Produce.Count == 0)
 			{
 				ItemInfo itemInfo = FarmUtility.FindFlowerFirstDropItem(configDataHomeSeedInfo.Produce2);
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);
-				m_iconCtrl.SetItemInfo(configDataItemInfo.ItemIcon, configDataItemInfo.Rarity, 0, _1: false);
+				m_iconCtrl.SetItemInfo(configDataItemInfo.ItemIcon, configDataItemInfo.Rarity, 0, p4: false);
 				m_textNum.text = itemInfo.Count.ToString();
-				m_titleText.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
+				m_titleText.text = ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey);
 			}
 			else
 			{
 				ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataHomeSeedInfo.Produce.get_Item(0).ItemId);
-				m_iconCtrl.SetItemInfo(configDataItemInfo2.ItemIcon, configDataItemInfo2.Rarity, 0, _1: false);
-				List<ItemInfo> list = GameStaticVar.gamePlayer._0024bBe(_1.Index, _1.SeedId);
+				m_iconCtrl.SetItemInfo(configDataItemInfo2.ItemIcon, configDataItemInfo2.Rarity, 0, p4: false);
+				List<ItemInfo> list = GameStaticVar.gamePlayer._0024dCe(p1.Index, p1.SeedId);
 				m_textNum.text = list.get_Item(0).Count.ToString();
-				m_titleText.text = ConfigDataUtils._0024MGb(configDataItemInfo2.ItemNameStrKey);
+				m_titleText.text = ConfigDataUtils._0024Shb(configDataItemInfo2.ItemNameStrKey);
 			}
 		}
 	}

@@ -27,11 +27,11 @@ public class EntrustSelectUIController : UIControllerBase
 		m_pool.Init(OnItemInit);
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		EntrustSelectItemUIController entrustSelectItemUIController = GameObjectUtility.AddControllerToGameObject<EntrustSelectItemUIController>(_1.obj);
+		EntrustSelectItemUIController entrustSelectItemUIController = GameObjectUtility.AddControllerToGameObject<EntrustSelectItemUIController>(p1.obj);
 		entrustSelectItemUIController.actionOnClicked = OnItemClicked;
-		_1.AddComponent(entrustSelectItemUIController);
+		p1.AddComponent(entrustSelectItemUIController);
 	}
 
 	public void UpdateView()
@@ -45,19 +45,19 @@ public class EntrustSelectUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemClicked(EntrustInfo _1)
+	private void OnItemClicked(EntrustInfo p1)
 	{
 		if (actionOnItemClicked != null)
 		{
-			actionOnItemClicked(_1);
+			actionOnItemClicked(p1);
 		}
 	}
 
 	private void OnReturnBtnClicked()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			this.SetActiveSafely(_1: false);
+			this.SetActiveSafely(p2: false);
 		});
 	}
 }

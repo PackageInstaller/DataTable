@@ -35,7 +35,7 @@ public class HuanShouCrystalEvolveDialogUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemPrefab.SetActiveSafely(_1: false);
+		m_itemPrefab.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -43,19 +43,19 @@ public class HuanShouCrystalEvolveDialogUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(int[] _1)
+	public void RefreshView(int[] p1)
 	{
-		int num = _1?.Length ?? 0;
+		int num = p1?.Length ?? 0;
 		int num2 = num - m_itemCtrls.Count;
 		for (int i = 0; i < num2; i++)
 		{
-			HuanShouCrystalEvolveDialogItemUIController item = GameObjectUtility.AddControllerToGameObject<HuanShouCrystalEvolveDialogItemUIController>(GameObjectInstanteUtil.Instantiate(m_itemPrefab, m_scrollViewContent.transform, _1: false));
+			HuanShouCrystalEvolveDialogItemUIController item = GameObjectUtility.AddControllerToGameObject<HuanShouCrystalEvolveDialogItemUIController>(GameObjectInstanteUtil.Instantiate(m_itemPrefab, m_scrollViewContent.transform, p3: false));
 			m_itemCtrls.Add(item);
 		}
 		for (int j = 0; j < m_itemCtrls.Count; j++)
@@ -63,7 +63,7 @@ public class HuanShouCrystalEvolveDialogUIController : UIControllerBase
 			m_itemCtrls.get_Item(j).SetActiveSafely(j < num);
 			if (j < num)
 			{
-				m_itemCtrls.get_Item(j).Refresh(j, _1[j]);
+				m_itemCtrls.get_Item(j).Refresh(j, p1[j]);
 			}
 		}
 		m_scrollView.verticalNormalizedPosition = 1f;

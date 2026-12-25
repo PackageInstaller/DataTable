@@ -10,24 +10,24 @@ public struct DeadActorEffectData : IEquatable<DeadActorEffectData>
 
 	public int KillEffectId;
 
-	public bool Equals(DeadActorEffectData _1)
+	public bool Equals(DeadActorEffectData p1)
 	{
-		if (DeadActorId == _1.DeadActorId)
+		if (DeadActorId == p1.DeadActorId)
 		{
-			return KillerActorId == _1.KillerActorId;
+			return KillerActorId == p1.KillerActorId;
 		}
 		return false;
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 is DeadActorEffectData)
+		if (p1 is DeadActorEffectData)
 		{
-			return Equals((DeadActorEffectData)_1);
+			return Equals((DeadActorEffectData)p1);
 		}
 		return false;
 	}

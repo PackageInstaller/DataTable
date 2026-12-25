@@ -27,9 +27,9 @@ public class SelectedCardUnit
 	{
 	}
 
-	public SelectedCardUnit(int _1)
+	public SelectedCardUnit(int p1)
 	{
-		m_cardPoolId = _1;
+		m_cardPoolId = p1;
 	}
 
 	public override string ToString()
@@ -76,7 +76,7 @@ public class SelectedCardUnit
 		return stringBuilder.ToString();
 	}
 
-	public void _0024YKb()
+	public void _0024ELb()
 	{
 		m_cardPoolId = 0;
 		m_times = 0;

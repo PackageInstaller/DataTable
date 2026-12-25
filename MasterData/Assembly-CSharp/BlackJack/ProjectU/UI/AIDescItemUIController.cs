@@ -19,9 +19,9 @@ public class AIDescItemUIController : UIControllerBase
 		m_desc.text = string.Empty;
 	}
 
-	public void UpdateView(string _1)
+	public void UpdateView(string p1)
 	{
-		string[] array = _1.Split('@');
+		string[] array = p1.Split('@');
 		if (array.Length != 0)
 		{
 			m_title.text = array[0];
@@ -30,6 +30,6 @@ public class AIDescItemUIController : UIControllerBase
 		{
 			m_desc.text = array[1];
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 	}
 }

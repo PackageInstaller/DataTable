@@ -4,44 +4,44 @@ namespace BlackJack.ProjectU.Common;
 
 public class Battle4PVEArena : Battle4MultiPlayer
 {
-	private readonly int _0024HV;
+	private readonly int _0024yV;
 
-	private readonly bool _0024iV;
+	private readonly bool _0024YV;
 
-	public Battle4PVEArena(int _1, bool _1, IPropertiesCalculaterPool _1 = null)
-		: base(BattleType.BattleType_ArenaAttack, _1)
+	public Battle4PVEArena(int p1, bool p2, IPropertiesCalculaterPool p3 = null)
+		: base(BattleType.BattleType_ArenaAttack, p3)
 	{
-		_0024HV = _1;
-		_0024iV = _1;
+		_0024yV = p1;
+		_0024YV = p2;
 	}
 
-	protected override BattleCompRebuild _0024jCd(BattleRecord _1, bool _1, bool _1, bool _1, bool _1 = false)
+	protected override BattleCompRebuild _0024lDd(BattleRecord p1, bool p2, bool p3, bool p4, bool p5 = false)
 	{
-		return new BattleCompRebuildArenaPVE(_0024iV, this, _1, _1, _1, _1, _1);
+		return new BattleCompRebuildArenaPVE(_0024YV, this, p1, p2, p3, p4, p5);
 	}
 
-	protected override BattleCompFightBase _0024ycd()
+	protected override BattleCompFightBase _0024aDd()
 	{
 		return new BattleCompFight4PVEArena(this, m_formationConfirmTimeout);
 	}
 
-	public override bool _0024Zcd()
+	public override bool _0024BDd()
 	{
 		return true;
 	}
 
-	protected override BattleCompFormationSetupBase _0024Xcd()
+	protected override BattleCompFormationSetupBase _0024Zdd()
 	{
-		return new BattleCompFormationSetupPVEArena(this, m_playerTeamInitFormations, _0024iV);
+		return new BattleCompFormationSetupPVEArena(this, m_playerTeamInitFormations, _0024YV);
 	}
 
-	public override bool _0024iCd()
+	public override bool _0024kDd()
 	{
-		return _0024iV;
+		return _0024YV;
 	}
 
-	public int _0024VYA()
+	public int _0024aZA()
 	{
-		return _0024HV;
+		return _0024yV;
 	}
 }

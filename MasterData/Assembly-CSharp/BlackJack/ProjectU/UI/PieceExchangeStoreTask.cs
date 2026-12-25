@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class PieceExchangeStoreTask(string _1) : UITask(typeof(PieceExchangeStoreTask).Name)
+public sealed class PieceExchangeStoreTask(string p1) : UITask(typeof(PieceExchangeStoreTask).Name)
 {
 	private const string CardPoolInfo = "CardPoolInfo";
 
@@ -45,11 +45,11 @@ public sealed class PieceExchangeStoreTask(string _1) : UITask(typeof(PieceExcha
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PieceExchangeStoreTask StartTask(UIIntent _1, Action _1, ConfigDataCardPoolInfo _1 = null)
+	public static PieceExchangeStoreTask StartTask(UIIntent p1, Action p2, ConfigDataCardPoolInfo p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(PieceExchangeStoreTask).Name);
-		uIIntentReturnable.SetParam("CardPoolInfo", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is PieceExchangeStoreTask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(PieceExchangeStoreTask).Name);
+		uIIntentReturnable.SetParam("CardPoolInfo", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p2) is PieceExchangeStoreTask result))
 		{
 			Debug.LogError("start PieceExchangeStoreTask error! ");
 			return null;
@@ -57,22 +57,22 @@ public sealed class PieceExchangeStoreTask(string _1) : UITask(typeof(PieceExcha
 		return result;
 	}
 
-	public static bool HasEnoughItemToExchange(ConfigDataCardPoolInfo _1)
+	public static bool HasEnoughItemToExchange(ConfigDataCardPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		foreach (ConfigDataCardPoolExchangeInfo exchangeCfg in _1.ExchangeCfgList)
+		foreach (ConfigDataCardPoolExchangeInfo exchangeCfg in p1.ExchangeCfgList)
 		{
-			if (GameStaticVar.gamePlayer._0024bxD(exchangeCfg.ID) < exchangeCfg.ExchangeTimes && exchangeCfg.BeforeExchangeItems.All((ItemInfo itemInfo) => GameStaticVar.gamePlayer._0024Qtd(itemInfo.ItemId, itemInfo.ItemType) >= itemInfo.Count))
+			if (GameStaticVar.gamePlayer._0024dyD(exchangeCfg.ID) < exchangeCfg.ExchangeTimes && exchangeCfg.BeforeExchangeItems.All((ItemInfo itemInfo) => GameStaticVar.gamePlayer._0024Sud(itemInfo.ItemId, itemInfo.ItemType) >= itemInfo.Count))
 			{
 				return true;
 			}
 		}
-		foreach (ConfigDataCardPoolExchangeNewInfo item in _1.ExchangeCfgNew)
+		foreach (ConfigDataCardPoolExchangeNewInfo item in p1.ExchangeCfgNew)
 		{
-			if (!GameStaticVar.gamePlayer._0024ShD(item.OtherConsumeItems))
+			if (!GameStaticVar.gamePlayer._0024UiD(item.OtherConsumeItems))
 			{
 				continue;
 			}
@@ -80,15 +80,15 @@ public sealed class PieceExchangeStoreTask(string _1) : UITask(typeof(PieceExcha
 			{
 				return true;
 			}
-			CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(_1.ID);
-			List<int> list = ((!cardPoolInfo._0024pKb()) ? item.ExchangeItemIds : (from num in cardPoolInfo._0024QKb()
-				select ConfigDataLoader.Instance.GetConfigDataCardItemsInfo(num) into configDataCardItemsInfo
+			CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024cyD(p1.ID);
+			List<int> list = ((!cardPoolInfo._0024vlb()) ? item.ExchangeItemIds : (from p2 in cardPoolInfo._0024Wlb()
+				select ConfigDataLoader.Instance.GetConfigDataCardItemsInfo(p2) into configDataCardItemsInfo
 				select ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(configDataCardItemsInfo.CardItems.get_Item(0).ItemId).FragmentItem_ID).ToList());
 			foreach (int item2 in list)
 			{
 				foreach (int item3 in list)
 				{
-					if (item2 != item3 && GameStaticVar.gamePlayer._0024BxD(item.ID, item2, item3) < item.ExchangeTimes && GameStaticVar.gamePlayer._0024Qtd(item2, ItemType.ItemType_CharacterFragment) >= item.ItemNum)
+					if (item2 != item3 && GameStaticVar.gamePlayer._0024DyD(item.ID, item2, item3) < item.ExchangeTimes && GameStaticVar.gamePlayer._0024Sud(item2, ItemType.ItemType_CharacterFragment) >= item.ItemNum)
 					{
 						return true;
 					}
@@ -121,41 +121,41 @@ public sealed class PieceExchangeStoreTask(string _1) : UITask(typeof(PieceExcha
 	protected override void UpdateView()
 	{
 		m_mainCtrl.Show(m_cardPoolInfo, m_allExchangeItems);
-		PlayUIProcessSafe(m_mainCtrl.CreateShowUIProcess(_1: true));
+		PlayUIProcessSafe(m_mainCtrl.CreateShowUIProcess(p1: true));
 	}
 
-	private void PlayUIProcessSafe(UIProcess _1, Action<UIProcess, bool> _1 = null)
+	private void PlayUIProcessSafe(UIProcess p1, Action<UIProcess, bool> p2 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			PlayUIProcess(_1, _1: true, _1);
+			PlayUIProcess(p1, p2: true, p2);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitParam(_1);
-		return base.OnStart(_1, _1);
+		InitParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitParam(_1);
-		return base.OnResume(_1, _1);
+		InitParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public void InitParam(UIIntent _1)
+	public void InitParam(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom && uIIntentCustom.TryGetParam("CardPoolInfo", out var _2))
+		if (p1 is UIIntentCustom uIIntentCustom && uIIntentCustom.TryGetParam("CardPoolInfo", out var p2))
 		{
-			m_cardPoolInfo = (ConfigDataCardPoolInfo)_2;
+			m_cardPoolInfo = (ConfigDataCardPoolInfo)p2;
 			uIIntentCustom.RemoveParam("CardPoolInfo");
 		}
 	}
 
 	public void OnClose()
 	{
-		PlayUIProcessSafe(m_mainCtrl.CreateShowUIProcess(_1: false), delegate
+		PlayUIProcessSafe(m_mainCtrl.CreateShowUIProcess(p1: false), (UIProcess p1, bool p2) =>
 		{
 			Stop();
 			ReturnPrevUITask();
@@ -184,10 +184,10 @@ public sealed class PieceExchangeStoreTask(string _1) : UITask(typeof(PieceExcha
 				m_allExchangeItems.Add((item.OtherConsumeItems, item.OtherGiveItems, item.ID, true));
 				continue;
 			}
-			CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(m_cardPoolInfo.ID);
-			List<int> list = ((!cardPoolInfo._0024pKb()) ? item.ExchangeItemIds : (from num in cardPoolInfo._0024QKb()
-				select ConfigDataLoader.Instance.GetConfigDataCardItemsInfo(num) into configDataCardItemsInfo
-				select ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(configDataCardItemsInfo.CardItems.get_Item(0).ItemId).FragmentItem_ID).ToList());
+			CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024cyD(m_cardPoolInfo.ID);
+			List<int> list = ((!cardPoolInfo._0024vlb()) ? item.ExchangeItemIds : (from p1 in cardPoolInfo._0024Wlb()
+				select ConfigDataLoader.Instance.GetConfigDataCardItemsInfo(p1) into p1
+				select ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(p1.CardItems.get_Item(0).ItemId).FragmentItem_ID).ToList());
 			foreach (int item2 in list)
 			{
 				foreach (int item3 in list)

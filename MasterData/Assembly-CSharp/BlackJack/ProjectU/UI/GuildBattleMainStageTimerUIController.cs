@@ -63,44 +63,44 @@ public class GuildBattleMainStageTimerUIController : MonoBehaviour
 		m_sendGetInfoTime = (m_startTime = (m_endTime = DateTime.MinValue));
 	}
 
-	public void StartTimer(DateTime _1, DateTime _1, string _1 = null)
+	public void StartTimer(DateTime p1, DateTime p2, string p3 = null)
 	{
 		CancelTimer();
-		m_strFormat = _1;
-		m_startTime = _1;
-		m_endTime = _1;
+		m_strFormat = p3;
+		m_startTime = p1;
+		m_endTime = p2;
 		m_lightGroup = (GuildBattleMainUIUtil.isInOrAfterBattle() ? m_lightGroup1 : m_lightGroup2);
 		DateTime dateTime = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext) ? projectUPlayerContext.GetCurrServerTime() : DateTime.Now);
 		Debug.Log($"GuildBattle M StartTimer {m_startTime} {m_endTime} {dateTime} {m_sendGetInfoTime}");
 		InvokeRepeating("UpdateTimeTxt", 0f, 1f);
 	}
 
-	public void UpdateTimer(DateTime _1, DateTime _1, string _1 = null)
+	public void UpdateTimer(DateTime p1, DateTime p2, string p3 = null)
 	{
-		if (!(m_startTime == _1) || !(m_endTime == _1))
+		if (!(m_startTime == p1) || !(m_endTime == p2))
 		{
-			StartTimer(_1, _1, _1);
+			StartTimer(p1, p2, p3);
 		}
 	}
 
 	private void UpdateTimeTxt()
 	{
 		DateTime dateTime = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext) ? projectUPlayerContext.GetCurrServerTime() : DateTime.Now);
-		TimeSpan timeSpan = m_endTime - dateTime;
+		TimeSpan p = m_endTime - dateTime;
 		string empty = string.Empty;
 		if (GuildBattleMainUIUtil.isAfterMatch())
 		{
-			int num = ((!(m_endTime <= dateTime)) ? (timeSpan.Days * 24 + timeSpan.Hours) : 0);
-			int num2 = ((!(m_endTime <= dateTime)) ? timeSpan.Minutes : 0);
-			int num3 = ((!(m_endTime <= dateTime)) ? timeSpan.Seconds : 0);
+			int num = ((!(m_endTime <= dateTime)) ? (p.Days * 24 + p.Hours) : 0);
+			int num2 = ((!(m_endTime <= dateTime)) ? p.Minutes : 0);
+			int num3 = ((!(m_endTime <= dateTime)) ? p.Seconds : 0);
 			empty = $"{num:d2}:{num2:d2}:{num3:d2}";
 		}
 		else
 		{
-			empty = UIUtility.TimeSpanToString4(timeSpan);
+			empty = UIUtility.TimeSpanToString4(p);
 			if (string.IsNullOrEmpty(empty))
 			{
-				empty = "0" + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Second);
+				empty = "0" + ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Second);
 			}
 		}
 		if (null != m_timeTxt)
@@ -126,7 +126,7 @@ public class GuildBattleMainStageTimerUIController : MonoBehaviour
 				}
 				if (num4 < m_lightGroup.childCount && dateTime >= m_startTime)
 				{
-					m_lightGroup.GetChild(num4).SetActiveSafely(_1: true);
+					m_lightGroup.GetChild(num4).SetActiveSafely(p2: true);
 					m_lightGroup.GetChild(num4).GetComponent<Image>().sprite = AssetUtility.GetSprite(GuildBattleMainUIUtil.isInOrAfterBattle() ? m_curr : m_curr2);
 				}
 			}

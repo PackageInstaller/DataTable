@@ -78,13 +78,13 @@ public sealed class PeakArenaMatchingReq : IMessage<PeakArenaMatchingReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public PeakArenaMatchingReq(PeakArenaMatchingReq _1)
+	public PeakArenaMatchingReq(PeakArenaMatchingReq p1)
 		: this()
 	{
-		BattleType_ = _1.BattleType_;
-		UseProtectItem_ = _1.UseProtectItem_;
-		BattleTypeExt_ = _1.BattleTypeExt_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BattleType_ = p1.BattleType_;
+		UseProtectItem_ = p1.UseProtectItem_;
+		BattleTypeExt_ = p1.BattleTypeExt_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class PeakArenaMatchingReq : IMessage<PeakArenaMatchingReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PeakArenaMatchingReq);
+		return Equals(p1 as PeakArenaMatchingReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PeakArenaMatchingReq _1)
+	public bool Equals(PeakArenaMatchingReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (BattleType != _1.BattleType)
+		if (BattleType != p1.BattleType)
 		{
 			return false;
 		}
-		if (UseProtectItem != _1.UseProtectItem)
+		if (UseProtectItem != p1.UseProtectItem)
 		{
 			return false;
 		}
-		if (BattleTypeExt != _1.BattleTypeExt)
+		if (BattleTypeExt != p1.BattleTypeExt)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class PeakArenaMatchingReq : IMessage<PeakArenaMatchingReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BattleType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(BattleType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(BattleType);
 		}
 		if (UseProtectItem)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(UseProtectItem);
+			p1.WriteRawTag(16);
+			p1.WriteBool(UseProtectItem);
 		}
 		if (BattleTypeExt != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleTypeExt);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleTypeExt);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class PeakArenaMatchingReq : IMessage<PeakArenaMatchingReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PeakArenaMatchingReq _1)
+	public void MergeFrom(PeakArenaMatchingReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.BattleType != 0)
+			if (p1.BattleType != 0)
 			{
-				BattleType = _1.BattleType;
+				BattleType = p1.BattleType;
 			}
-			if (_1.UseProtectItem)
+			if (p1.UseProtectItem)
 			{
-				UseProtectItem = _1.UseProtectItem;
+				UseProtectItem = p1.UseProtectItem;
 			}
-			if (_1.BattleTypeExt != 0)
+			if (p1.BattleTypeExt != 0)
 			{
-				BattleTypeExt = _1.BattleTypeExt;
+				BattleTypeExt = p1.BattleTypeExt;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				BattleType = _1.ReadInt32();
+				BattleType = p1.ReadInt32();
 				break;
 			case 16u:
-				UseProtectItem = _1.ReadBool();
+				UseProtectItem = p1.ReadBool();
 				break;
 			case 24u:
-				BattleTypeExt = _1.ReadInt32();
+				BattleTypeExt = p1.ReadInt32();
 				break;
 			}
 		}

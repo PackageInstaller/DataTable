@@ -157,9 +157,9 @@ public class JianghuPracticeMainUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			if (m_bgCtrl.AnimationState == null)
 			{
@@ -168,83 +168,83 @@ public class JianghuPracticeMainUIController : UIControllerBase
 			m_bgCtrl.AnimationState.SetAnimation(0, "idle1", loop: false);
 			m_bgCtrl.AnimationState.AddAnimation(0, "idle2", loop: true, 0f);
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public UIProcess GetEnterUIProcess(int _1)
+	public UIProcess GetEnterUIProcess(int p1)
 	{
-		string text = ((m_enterStateCtrl.GetUIStateDescByName(_1.ToString()) != null) ? _1.ToString() : "1");
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_enterStateCtrl, text, false, true));
+		string p2 = ((m_enterStateCtrl.GetUIStateDescByName(p1.ToString()) != null) ? p1.ToString() : "1");
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_enterStateCtrl, p2, p3: false, p4: true));
 	}
 
-	public void UpdateMenPaiEnter(bool _1)
+	public void UpdateMenPaiEnter(bool p1)
 	{
 		int curSeasonID = SBSectHomeUIUtil.GetCurSeasonID();
 		CommonUIStateController menpaiStateCtrl = m_menpaiStateCtrl;
-		string text;
-		if (curSeasonID <= 0 || !SBSectHomeUIUtil.CheckFunctionOpen(GameFunctionType.GameFunctionType_SelfBuildSect, _1: false))
+		string p2;
+		if (curSeasonID <= 0 || !SBSectHomeUIUtil.CheckFunctionOpen(GameFunctionType.GameFunctionType_SelfBuildSect, p2: false))
 		{
-			text = "Close";
+			p2 = "Close";
 		}
 		else
 		{
-			text = (SBSectHomeUIUtil.IsOffSeason() ? "Show2" : "Show");
+			p2 = (SBSectHomeUIUtil.IsOffSeason() ? "Show2" : "Show");
 		}
-		menpaiStateCtrl.SetToUIStateExtra(text, _1: false, _1);
-		if (_1)
+		menpaiStateCtrl.SetToUIStateExtra(p2, p2: false, p1);
+		if (p1)
 		{
 			SBSectHomeUIUtil.UpdateRedMark();
 		}
 	}
 
-	public void UpdateSMatchActivity(bool _1)
+	public void UpdateSMatchActivity(bool p1)
 	{
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchOPATShow);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(currServerTime) || iLBOperationalActivityBase._0024sIe() <= currServerTime)
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchOPATShow);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024kke(currServerTime) || iLBOperationalActivityBase._0024hke() <= currServerTime)
 		{
-			m_sMatchActivityStateCtrl.SetToUIStateExtra("Close", _1: false, _1);
-			m_sMatchActivityRedPoint.SetActiveSafely(_1: false);
+			m_sMatchActivityStateCtrl.SetToUIStateExtra("Close", p2: false, p1);
+			m_sMatchActivityRedPoint.SetActiveSafely(p2: false);
 			return;
 		}
-		m_sMatchActivityStateCtrl.SetToUIStateExtra("Show", _1: false, _1);
-		m_sMatchActivityTimeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Common_Remain) + UIUtility.TimeSpanToString(iLBOperationalActivityBase._0024sIe() - currServerTime));
-		if (_1)
+		m_sMatchActivityStateCtrl.SetToUIStateExtra("Show", p2: false, p1);
+		m_sMatchActivityTimeText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_Common_Remain) + UIUtility.TimeSpanToString(iLBOperationalActivityBase._0024hke() - currServerTime));
+		if (p1)
 		{
-			m_sMatchActivityRedPoint.SetActiveSafely(_1: false);
+			m_sMatchActivityRedPoint.SetActiveSafely(p2: false);
 			JianghuPracticeUtil.UpdateSMatchActivityRedPoint(() =>
 			{
-				m_sMatchActivityRedPoint.SetActiveSafely(_1: true);
+				m_sMatchActivityRedPoint.SetActiveSafely(p2: true);
 			});
 		}
 	}
 
-	public void UpdatePanel(List<int> _1, List<int> _1, List<int> _1, List<int> _1)
+	public void UpdatePanel(List<int> p1, List<int> p2, List<int> p3, List<int> p4)
 	{
 		UpdateTop();
 		for (int i = 0; i < m_storyItemList.Count; i++)
 		{
-			m_storyItemList.get_Item(i).UpdateItem(i + 1, _1.Contains(i + 1), _1.Contains(i + 1), _1.Contains(i + 1));
+			m_storyItemList.get_Item(i).UpdateItem(i + 1, p2.Contains(i + 1), p3.Contains(i + 1), p4.Contains(i + 1));
 		}
-		m_doorWithTearItemBtn.SetActiveSafely(FlopGameUtils.CheckFlopOpen(_1: false));
-		m_main.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_FaBao, _1: false));
+		m_doorWithTearItemBtn.SetActiveSafely(FlopGameUtils.CheckFlopOpen(p1: false));
+		m_main.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_FaBao, p2: false));
 		foreach (JianghuPracticeSweepButtonUIController sweepButtonCtrl in m_sweepButtonCtrlList)
 		{
 			sweepButtonCtrl.UpdateItem();
 		}
 	}
 
-	public void UpdateFaBaoEnergyInfo(int _1)
+	public void UpdateFaBaoEnergyInfo(int p1)
 	{
-		m_faBaoEnergyActivityRoot.SetActiveSafely(_1: false);
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
+		m_faBaoEnergyActivityRoot.SetActiveSafely(p2: false);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(p1);
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024vIe(currServerTime))
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024kke(currServerTime))
 		{
-			TimeSpan timeSpan = iLBOperationalActivityBase._0024sIe() - currServerTime;
+			TimeSpan p2 = iLBOperationalActivityBase._0024hke() - currServerTime;
 			for (int i = 0; i < m_storyItemList.Count; i++)
 			{
-				m_storyItemList.get_Item(i).UpdateFaBaoEnergyTime(timeSpan);
+				m_storyItemList.get_Item(i).UpdateFaBaoEnergyTime(p2);
 			}
 		}
 	}
@@ -262,27 +262,27 @@ public class JianghuPracticeMainUIController : UIControllerBase
 		}
 	}
 
-	private void OnStoryItemClick(int _1)
+	private void OnStoryItemClick(int p1)
 	{
 		if (EventOnStoryItemClick != null)
 		{
-			EventOnStoryItemClick(_1);
+			EventOnStoryItemClick(p1);
 		}
 	}
 
-	private void OnSweepButtonClick(int _1)
+	private void OnSweepButtonClick(int p1)
 	{
 		if (EventOnSweepButtonClick != null)
 		{
-			EventOnSweepButtonClick(_1);
+			EventOnSweepButtonClick(p1);
 		}
 	}
 
-	private void OnFaBaoEnergyDetailButtonClick(int _1, GameObject _1)
+	private void OnFaBaoEnergyDetailButtonClick(int p1, GameObject p2)
 	{
 		if (EventOnFaBaoEnergyDetailButtonClick != null)
 		{
-			EventOnFaBaoEnergyDetailButtonClick(_1, _1);
+			EventOnFaBaoEnergyDetailButtonClick(p1, p2);
 		}
 	}
 }

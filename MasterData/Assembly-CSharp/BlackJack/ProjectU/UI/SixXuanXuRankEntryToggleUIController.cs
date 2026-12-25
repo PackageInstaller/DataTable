@@ -34,27 +34,27 @@ public class SixXuanXuRankEntryToggleUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void Init(Action<int> _1)
+	public void Init(Action<int> p1)
 	{
-		m_eventOnClick = _1;
+		m_eventOnClick = p1;
 	}
 
-	public void UpdateEntry(ConfigDataSixXuanXuEntryInfo _1, string _1)
+	public void UpdateEntry(ConfigDataSixXuanXuEntryInfo p1, string p2)
 	{
-		m_entryId = _1?.ID ?? 0;
-		m_titleText.SetTextSafely(_1);
-		m_selectedTitleText.SetTextSafely(_1);
+		m_entryId = p1?.ID ?? 0;
+		m_titleText.SetTextSafely(p2);
+		m_selectedTitleText.SetTextSafely(p2);
 	}
 
-	public void SetSelected(bool _1)
+	public void SetSelected(bool p1)
 	{
-		m_toggle.isOn = _1;
+		m_toggle.isOn = p1;
 		m_toggle.SetIsOn(m_toggle.isOn);
 	}
 
-	private void OnToggleUserValueChanged(bool _1)
+	private void OnToggleUserValueChanged(bool p1)
 	{
-		if (_1 && m_eventOnClick != null)
+		if (p1 && m_eventOnClick != null)
 		{
 			m_eventOnClick(m_entryId);
 		}

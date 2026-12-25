@@ -122,16 +122,16 @@ public sealed class JiuRuProBattleStartAck : IMessage<JiuRuProBattleStartAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public JiuRuProBattleStartAck(JiuRuProBattleStartAck _1)
+	public JiuRuProBattleStartAck(JiuRuProBattleStartAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		ActivityId_ = _1.ActivityId_;
-		Level_ = _1.Level_;
-		AffixIds_ = _1.AffixIds_.Clone();
-		BeginInfo_ = ((_1.BeginInfo_ != null) ? _1.BeginInfo_.Clone() : null);
-		BattleSceneId_ = _1.BattleSceneId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		ActivityId_ = p1.ActivityId_;
+		Level_ = p1.Level_;
+		AffixIds_ = p1.AffixIds_.Clone();
+		BeginInfo_ = ((p1.BeginInfo_ != null) ? p1.BeginInfo_.Clone() : null);
+		BattleSceneId_ = p1.BattleSceneId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class JiuRuProBattleStartAck : IMessage<JiuRuProBattleStartAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as JiuRuProBattleStartAck);
+		return Equals(p1 as JiuRuProBattleStartAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(JiuRuProBattleStartAck _1)
+	public bool Equals(JiuRuProBattleStartAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (!AffixIds_.Equals(_1.AffixIds_))
+		if (!AffixIds_.Equals(p1.AffixIds_))
 		{
 			return false;
 		}
-		if (!object.Equals(BeginInfo, _1.BeginInfo))
+		if (!object.Equals(BeginInfo, p1.BeginInfo))
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class JiuRuProBattleStartAck : IMessage<JiuRuProBattleStartAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ActivityId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Level);
 		}
-		AffixIds_.WriteTo(_1, _repeated_AffixIds_codec);
+		AffixIds_.WriteTo(p1, _repeated_AffixIds_codec);
 		if (BeginInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(BeginInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(BeginInfo);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,73 +290,73 @@ public sealed class JiuRuProBattleStartAck : IMessage<JiuRuProBattleStartAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(JiuRuProBattleStartAck _1)
+	public void MergeFrom(JiuRuProBattleStartAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		AffixIds_.Add(_1.AffixIds_);
-		if (_1.BeginInfo_ != null)
+		AffixIds_.Add(p1.AffixIds_);
+		if (p1.BeginInfo_ != null)
 		{
 			if (BeginInfo_ == null)
 			{
 				BeginInfo_ = new ProBattleBeginInfo();
 			}
-			BeginInfo.MergeFrom(_1.BeginInfo);
+			BeginInfo.MergeFrom(p1.BeginInfo);
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 24u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				AffixIds_.AddEntriesFrom(_1, _repeated_AffixIds_codec);
+				AffixIds_.AddEntriesFrom(p1, _repeated_AffixIds_codec);
 				break;
 			case 42u:
 				if (BeginInfo_ == null)
 				{
 					BeginInfo_ = new ProBattleBeginInfo();
 				}
-				_1.ReadMessage(BeginInfo_);
+				p1.ReadMessage(BeginInfo_);
 				break;
 			case 48u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			}
 		}

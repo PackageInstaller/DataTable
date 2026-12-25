@@ -14,12 +14,12 @@ public class CTriangleGroup
 		m_triangles = new List<CTriangle>();
 	}
 
-	public CTriangleGroup(int _1 = 20)
+	public CTriangleGroup(int p1 = 20)
 	{
-		m_triangles = new List<CTriangle>(_1);
+		m_triangles = new List<CTriangle>(p1);
 	}
 
-	public bool Merge(CTriangle _1, Vector3[] _1)
+	public bool Merge(CTriangle p1, Vector3[] p2)
 	{
 		bool flag = false;
 		if (m_triangles.Count == 0)
@@ -30,7 +30,7 @@ public class CTriangleGroup
 		{
 			foreach (CTriangle triangle in m_triangles)
 			{
-				if (triangle.IsAdj(_1, _1))
+				if (triangle.IsAdj(p1, p2))
 				{
 					flag = true;
 					break;
@@ -39,43 +39,43 @@ public class CTriangleGroup
 		}
 		if (flag)
 		{
-			m_triangles.Add(_1);
+			m_triangles.Add(p1);
 		}
 		return flag;
 	}
 
-	public bool Merge(int[] _1, Vector3[] _1)
+	public bool Merge(int[] p1, Vector3[] p2)
 	{
-		CTriangle cTriangle = new CTriangle(_1);
-		return Merge(cTriangle, _1);
+		CTriangle p3 = new CTriangle(p1);
+		return Merge(p3, p2);
 	}
 
-	public bool Merge(List<CTriangle> _1, Vector3[] _1, bool _1 = false)
+	public bool Merge(List<CTriangle> p1, Vector3[] p2, bool p3 = false)
 	{
 		bool flag = false;
-		if (_1)
+		if (p3)
 		{
-			flag = Merge(_1.get_Item(0), _1);
+			flag = Merge(p1.get_Item(0), p2);
 			if (flag)
 			{
-				_1.RemoveAt(0);
+				p1.RemoveAt(0);
 			}
 		}
 		else
 		{
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p1.Count; i++)
 			{
-				flag = Merge(_1.get_Item(i), _1);
+				flag = Merge(p1.get_Item(i), p2);
 				if (flag)
 				{
-					_1.RemoveAt(i);
+					p1.RemoveAt(i);
 					break;
 				}
 			}
 		}
 		if (flag)
 		{
-			Merge(_1, _1);
+			Merge(p1, p2);
 		}
 		return flag;
 	}

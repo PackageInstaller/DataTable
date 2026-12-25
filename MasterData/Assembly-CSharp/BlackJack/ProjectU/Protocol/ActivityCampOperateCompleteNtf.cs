@@ -54,12 +54,12 @@ public sealed class ActivityCampOperateCompleteNtf : IMessage<ActivityCampOperat
 	}
 
 	[DebuggerNonUserCode]
-	public ActivityCampOperateCompleteNtf(ActivityCampOperateCompleteNtf _1)
+	public ActivityCampOperateCompleteNtf(ActivityCampOperateCompleteNtf p1)
 		: this()
 	{
-		OperationInfo_ = ((_1.OperationInfo_ != null) ? _1.OperationInfo_.Clone() : null);
-		Rewards_ = _1.Rewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		OperationInfo_ = ((p1.OperationInfo_ != null) ? p1.OperationInfo_.Clone() : null);
+		Rewards_ = p1.Rewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ActivityCampOperateCompleteNtf : IMessage<ActivityCampOperat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ActivityCampOperateCompleteNtf);
+		return Equals(p1 as ActivityCampOperateCompleteNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ActivityCampOperateCompleteNtf _1)
+	public bool Equals(ActivityCampOperateCompleteNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(OperationInfo, _1.OperationInfo))
+		if (!object.Equals(OperationInfo, p1.OperationInfo))
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ActivityCampOperateCompleteNtf : IMessage<ActivityCampOperat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (OperationInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(OperationInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(OperationInfo);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,44 +150,44 @@ public sealed class ActivityCampOperateCompleteNtf : IMessage<ActivityCampOperat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ActivityCampOperateCompleteNtf _1)
+	public void MergeFrom(ActivityCampOperateCompleteNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.OperationInfo_ != null)
+		if (p1.OperationInfo_ != null)
 		{
 			if (OperationInfo_ == null)
 			{
 				OperationInfo_ = new ProActivityOperationInfo();
 			}
-			OperationInfo.MergeFrom(_1.OperationInfo);
+			OperationInfo.MergeFrom(p1.OperationInfo);
 		}
-		Rewards_.Add(_1.Rewards_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		Rewards_.Add(p1.Rewards_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (OperationInfo_ == null)
 				{
 					OperationInfo_ = new ProActivityOperationInfo();
 				}
-				_1.ReadMessage(OperationInfo_);
+				p1.ReadMessage(OperationInfo_);
 				break;
 			case 18u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			}
 		}

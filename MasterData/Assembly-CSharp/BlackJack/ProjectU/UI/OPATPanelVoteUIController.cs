@@ -19,15 +19,15 @@ public class OPATPanelVoteUIController : OPATPanelBaseUIController
 		m_voteUICtrl.CloseInfo();
 	}
 
-	public override void OpenInfo(ILBOperationalActivityBase _1)
+	public override void OpenInfo(ILBOperationalActivityBase p1)
 	{
-		m_voteUICtrl.OpenInfo(_1);
-		base.OpenInfo(_1);
+		m_voteUICtrl.OpenInfo(p1);
+		base.OpenInfo(p1);
 	}
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		m_voteUICtrl.UpdateInfo(_1);
+		base.UpdateInfo(p1);
+		m_voteUICtrl.UpdateInfo(p1);
 	}
 }

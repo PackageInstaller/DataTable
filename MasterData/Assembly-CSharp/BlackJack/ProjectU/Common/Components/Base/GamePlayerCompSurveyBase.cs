@@ -5,14 +5,14 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompSurveyBase : GamePlayerCompBase, IGamePlayerCompSurveyBase, IGamePlayerComp, IGamePlayerSurveyBase
 {
-	private ISurveyDataContainerBase _0024wpb;
+	private ISurveyDataContainerBase _0024TPb;
 
-	private IGamePlayerCompBasicCtxBase _0024Wpb;
+	private IGamePlayerCompBasicCtxBase _0024uPb;
 
-	private IGamePlayerCompBagBase _0024xpb;
+	private IGamePlayerCompBagBase _0024UPb;
 
-	protected GamePlayerCompSurveyBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompSurveyBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -21,44 +21,44 @@ public abstract class GamePlayerCompSurveyBase : GamePlayerCompBase, IGamePlayer
 		return "Survey";
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		_0024wpb = _0024fQB()._0024Hqd();
-		_0024Wpb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		_0024xpb = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
-		_0024Wpb.EventOnPlayerLevelUp += (int num) =>
+		_0024TPb = _0024NrB()._0024Jrd();
+		_0024uPb = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		_0024UPb = _0024NrB()._0024aQD<IGamePlayerCompBagBase>("Bag");
+		_0024uPb.EventOnPlayerLevelUp += (int p1) =>
 		{
 			List<int> list = new List<int>();
-			DateTime dateTime = _0024Wpb._0024NTd();
-			foreach (Survey item in _0024wpb._0024uiE())
+			DateTime p2 = _0024uPb._0024PUd();
+			foreach (Survey item in _0024TPb._0024KJE())
 			{
-				if (num > item.EndLevel)
+				if (p1 > item.EndLevel)
 				{
 					list.Add(item.Id);
 				}
 				else
 				{
-					_0024Ujc(item, dateTime);
+					_0024Ikc(item, p2);
 				}
 			}
 			foreach (int item2 in list)
 			{
-				_0024wpb._0024wiE(item2);
-				_0024gQB("RemoveSurvey id={0} over endlevel.", item2);
+				_0024TPb._0024MJE(item2);
+				_0024OrB("RemoveSurvey id={0} over endlevel.", item2);
 			}
 		};
 		return true;
 	}
 
-	public override void _0024DUd(uint _1)
+	public override void _0024FVd(uint p1)
 	{
 		List<int> list = new List<int>();
-		DateTime dateTime = _0024Wpb._0024NTd();
-		foreach (Survey item in _0024wpb._0024uiE())
+		DateTime dateTime = _0024uPb._0024PUd();
+		foreach (Survey item in _0024TPb._0024KJE())
 		{
 			if (dateTime > item.EndTime)
 			{
@@ -66,80 +66,80 @@ public abstract class GamePlayerCompSurveyBase : GamePlayerCompBase, IGamePlayer
 			}
 			else
 			{
-				_0024Ujc(item, dateTime);
+				_0024Ikc(item, dateTime);
 			}
 		}
 		foreach (int item2 in list)
 		{
-			_0024wpb._0024wiE(item2);
-			_0024gQB("RemoveSurvey id={0} expire.", item2);
+			_0024TPb._0024MJE(item2);
+			_0024OrB("RemoveSurvey id={0} expire.", item2);
 		}
 	}
 
-	public bool _0024pyD(int _1, out int _1)
+	public bool _0024rzD(int p1, out int p2)
 	{
-		_1 = 0;
-		Survey survey = _0024wpb._0024TiE(_1);
+		p2 = 0;
+		Survey survey = _0024TPb._0024kJE(p1);
 		if (survey == null)
 		{
-			_1 = 5301;
+			p2 = 5301;
 			return false;
 		}
 		if (survey.Status != SurveyStatus.WaitForGetReward)
 		{
-			_1 = 5304;
+			p2 = 5304;
 			return false;
 		}
-		if (_0024xpb._0024RhD())
+		if (_0024UPb._0024TiD())
 		{
-			_1 = 3001;
+			p2 = 3001;
 			return false;
 		}
 		return true;
 	}
 
-	public virtual void _0024PyD(int _1, bool _1)
+	public virtual void _0024RzD(int p1, bool p2)
 	{
-		_0024wpb._0024WiE(_1, _1);
+		_0024TPb._0024nJE(p1, p2);
 	}
 
-	protected void _0024ujc(int _1)
+	protected void _0024ikc(int p1)
 	{
-		_0024wpb._0024ViE(_1);
+		_0024TPb._0024mJE(p1);
 	}
 
-	protected void _0024Ujc(Survey _1, DateTime _1)
+	protected void _0024Ikc(Survey p1, DateTime p2)
 	{
-		if (_1 != null && _1.Status <= SurveyStatus.Locked)
+		if (p1 != null && p1.Status <= SurveyStatus.Locked)
 		{
-			int num = _0024Wpb._0024uiD();
-			if (!(_1 < _1.StartTime) && !(_1 > _1.EndTime) && num >= _1.StartLevel && num <= _1.EndLevel)
+			int num = _0024uPb._0024wjD();
+			if (!(p2 < p1.StartTime) && !(p2 > p1.EndTime) && num >= p1.StartLevel && num <= p1.EndLevel)
 			{
-				_0024wpb._0024XiE(_1.Id, SurveyStatus.WaitForGetReward);
-				_0024gQB("NewSurvey id={0}.", _1.Id);
+				_0024TPb._0024oJE(p1.Id, SurveyStatus.WaitForGetReward);
+				_0024OrB("NewSurvey id={0}.", p1.Id);
 			}
 		}
 	}
 
-	protected void _0024vjc(int _1)
+	protected void _0024jkc(int p1)
 	{
 		List<int> list = new List<int>();
-		DateTime dateTime = _0024Wpb._0024NTd();
-		foreach (Survey item in _0024wpb._0024uiE())
+		DateTime p2 = _0024uPb._0024PUd();
+		foreach (Survey item in _0024TPb._0024KJE())
 		{
-			if (_1 > item.EndLevel)
+			if (p1 > item.EndLevel)
 			{
 				list.Add(item.Id);
 			}
 			else
 			{
-				_0024Ujc(item, dateTime);
+				_0024Ikc(item, p2);
 			}
 		}
 		foreach (int item2 in list)
 		{
-			_0024wpb._0024wiE(item2);
-			_0024gQB("RemoveSurvey id={0} over endlevel.", item2);
+			_0024TPb._0024MJE(item2);
+			_0024OrB("RemoveSurvey id={0} over endlevel.", item2);
 		}
 	}
 }

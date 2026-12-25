@@ -27,18 +27,18 @@ public class CatBlindBoxRewardRecordItemController : UIControllerBase
 		GetComponent<PoolObject>().EventOnScrollCellIndex += ScrollCellIndex;
 	}
 
-	public void UpdateView(PrizeHistoryInfo _1)
+	public void UpdateView(PrizeHistoryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_nameTxt.text = $"{BagItemHelper._0024lLB(_1.RewardType, _1.RewardId)}*{_1.RewardCount}";
-			m_dateTxt.text = new DateTime(_1.RewardTime).ToString("yyyy-MM-dd HH:mm:ss");
+			m_nameTxt.text = $"{BagItemHelper._0024TmB(p1.RewardType, p1.RewardId)}*{p1.RewardCount}";
+			m_dateTxt.text = new DateTime(p1.RewardTime).ToString("yyyy-MM-dd HH:mm:ss");
 		}
 	}
 
-	private void ScrollCellIndex(int _1)
+	private void ScrollCellIndex(int p1)
 	{
-		m_itemIndex = _1;
+		m_itemIndex = p1;
 		if (EventOnUIItemUpdate != null)
 		{
 			EventOnUIItemUpdate(this);

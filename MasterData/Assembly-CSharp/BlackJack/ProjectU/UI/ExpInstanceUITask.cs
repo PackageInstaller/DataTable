@@ -38,11 +38,11 @@ public class ExpInstanceUITask : UnchartedDailyUITask
 
 	protected override SecretsCopyType secretsType => SecretsCopyType.SecretsCopyType_ExpInstance;
 
-	public static ExpInstanceUITask StartTask(UIIntent _1, ItemGetApproachData _1 = null)
+	public static ExpInstanceUITask StartTask(UIIntent p1, ItemGetApproachData p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ExpInstanceUITask).Name);
-		UnchartedDailyUITask.SetApproachData(uIIntentReturnable, _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is ExpInstanceUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(ExpInstanceUITask).Name);
+		UnchartedDailyUITask.SetApproachData(p3, p2);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true) is ExpInstanceUITask result))
 		{
 			Debug.LogError("start ExpInstanceUITask error! ");
 			return null;
@@ -50,8 +50,8 @@ public class ExpInstanceUITask : UnchartedDailyUITask
 		return result;
 	}
 
-	public ExpInstanceUITask(string _1)
-		: base(_1)
+	public ExpInstanceUITask(string p1)
+		: base(p1)
 	{
 	}
 

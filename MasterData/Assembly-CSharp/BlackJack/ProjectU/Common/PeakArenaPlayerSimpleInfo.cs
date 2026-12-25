@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaPlayerSimpleInfo : PlayerSimpleInfo
 {
 	[CompilerGenerated]
-	private int _0024KmA;
+	private int _0024DMA;
 
 	[CompilerGenerated]
-	private int _0024lmA;
+	private int _0024eMA;
 
 	[CompilerGenerated]
-	private int _0024LmA;
+	private int _0024EMA;
 
 	[CompilerGenerated]
-	private int _0024mmA;
+	private int _0024fMA;
 
 	[CompilerGenerated]
-	private int _0024MmA;
+	private int _0024FMA;
 
 	[CompilerGenerated]
-	private int _0024nmA;
+	private int _0024gMA;
 
 	public List<int> AchieveTagIds = new List<int>();
 
@@ -30,12 +30,12 @@ public class PeakArenaPlayerSimpleInfo : PlayerSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KmA;
+			return _0024DMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KmA = value;
+			_0024DMA = value;
 		}
 	}
 
@@ -44,12 +44,12 @@ public class PeakArenaPlayerSimpleInfo : PlayerSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lmA;
+			return _0024eMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lmA = value;
+			_0024eMA = value;
 		}
 	}
 
@@ -58,12 +58,12 @@ public class PeakArenaPlayerSimpleInfo : PlayerSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LmA;
+			return _0024EMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LmA = value;
+			_0024EMA = value;
 		}
 	}
 
@@ -72,12 +72,12 @@ public class PeakArenaPlayerSimpleInfo : PlayerSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mmA;
+			return _0024fMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mmA = value;
+			_0024fMA = value;
 		}
 	}
 
@@ -86,12 +86,12 @@ public class PeakArenaPlayerSimpleInfo : PlayerSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MmA;
+			return _0024FMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MmA = value;
+			_0024FMA = value;
 		}
 	}
 
@@ -100,12 +100,12 @@ public class PeakArenaPlayerSimpleInfo : PlayerSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nmA;
+			return _0024gMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nmA = value;
+			_0024gMA = value;
 		}
 	}
 }

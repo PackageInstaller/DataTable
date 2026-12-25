@@ -6,49 +6,49 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorBufSummonFacilityOnGridSelect : ActorBufSummonFacilityBySelf
 {
-	protected ActorBufSummonFacilityOnGridSelect(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufSummonFacilityOnGridSelect(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		if (!base._0024jkC())
+		if (!base._0024GlC())
 		{
 			return false;
 		}
-		BattleGrid battleGrid = _0024GT();
+		BattleGrid battleGrid = _0024iT();
 		if (battleGrid == null)
 		{
 			return false;
 		}
-		if (!_0024gT())
+		if (!_0024HT())
 		{
-			return _0024KMC(battleGrid);
+			return _0024INC(battleGrid);
 		}
-		return _0024PMC().Count > 0;
+		return _0024oNC().Count > 0;
 	}
 
-	protected override List<BattleGrid> _0024PMC()
+	protected override List<BattleGrid> _0024oNC()
 	{
-		BattleGrid battleGrid = _0024GT();
+		BattleGrid battleGrid = _0024iT();
 		if (battleGrid == null)
 		{
 			return EnumerableEmptyRefs.EmptyGrids;
 		}
-		if (!_0024gT() || _0024FT(battleGrid))
+		if (!_0024HT() || _0024hT(battleGrid))
 		{
 			return new List<BattleGrid>(1) { battleGrid };
 		}
-		return _0024fT(battleGrid);
+		return _0024GT(battleGrid);
 	}
 
-	private List<BattleGrid> _0024fT(BattleGrid _1)
+	private List<BattleGrid> _0024GT(BattleGrid p1)
 	{
 		List<BattleGrid> destGrids = new List<BattleGrid>();
-		BattleGrid[,] array = _0024El()._0024idd();
-		Grid2D grid2D = _1._0024DH();
-		GridUtility._0024ef(array, grid2D, _0024lMC(), (BattleGrid battleGrid) =>
+		BattleGrid[,] p2 = _0024El()._0024ked();
+		Grid2D p3 = p1._0024DH();
+		GridUtility._0024ef(p2, p3, _0024JNC(), (BattleGrid battleGrid) =>
 		{
 			if (battleGrid == null)
 			{
@@ -58,7 +58,7 @@ public abstract class ActorBufSummonFacilityOnGridSelect : ActorBufSummonFacilit
 			{
 				return false;
 			}
-			if (!_0024FT(battleGrid))
+			if (!_0024hT(battleGrid))
 			{
 				return false;
 			}
@@ -68,13 +68,13 @@ public abstract class ActorBufSummonFacilityOnGridSelect : ActorBufSummonFacilit
 		return destGrids;
 	}
 
-	private bool _0024FT(BattleGrid _1)
+	private bool _0024hT(BattleGrid p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		ConfigDataFacilitieInfo configDataFacilitieInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(_0024zt());
+		ConfigDataFacilitieInfo configDataFacilitieInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(_0024AT());
 		if (configDataFacilitieInfo == null || configDataFacilitieInfo.States.Count == 0)
 		{
 			return false;
@@ -84,16 +84,16 @@ public abstract class ActorBufSummonFacilityOnGridSelect : ActorBufSummonFacilit
 		{
 			return false;
 		}
-		List<BattleGrid> list = new List<BattleGrid>();
-		IBattleCompMap battleCompMap = ((IBattleCompOwner)_0024El())._0024QCd();
-		if (BattleCompActorContainer._0024ejA(BattleDir.BattleDir_Up, _1._0024DH(), configDataFacilitieInfo, configDataFacilitieStateInfo, battleCompMap, list, BattleActorSourceType.Summon, m_owner))
+		List<BattleGrid> p2 = new List<BattleGrid>();
+		IBattleCompMap p3 = ((IBattleCompOwner)_0024El())._0024SDd();
+		if (BattleCompActorContainer._0024ujA(BattleDir.BattleDir_Up, p1._0024DH(), configDataFacilitieInfo, configDataFacilitieStateInfo, p3, p2, BattleActorSourceType.Summon, m_owner))
 		{
-			return _0024KMC(_1);
+			return _0024INC(p1);
 		}
 		return false;
 	}
 
-	private bool _0024gT()
+	private bool _0024HT()
 	{
 		if (m_confInfo.FuncParams.Count > 7)
 		{
@@ -102,76 +102,76 @@ public abstract class ActorBufSummonFacilityOnGridSelect : ActorBufSummonFacilit
 		return false;
 	}
 
-	private BattleGrid _0024GT()
+	private BattleGrid _0024iT()
 	{
-		return _0024El()._0024Udd().ActiveSkill?._0024yeA();
+		return _0024El()._0024Wed().ActiveSkill?._0024CEA();
 	}
 
-	protected override bool _0024KMC(BattleGrid _1)
+	protected override bool _0024INC(BattleGrid p1)
 	{
-		BattleActorFacilitie battleActorFacilitie = _1._0024oH();
-		ConfigDataFacilitieInfo configDataFacilitieInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(_0024zt());
+		BattleActorFacilitie battleActorFacilitie = p1._0024oH();
+		ConfigDataFacilitieInfo configDataFacilitieInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(_0024AT());
 		if (battleActorFacilitie != null)
 		{
-			if (battleActorFacilitie._0024wBA(configDataFacilitieInfo))
+			if (battleActorFacilitie._0024bcA(configDataFacilitieInfo))
 			{
-				if (!_0024hT())
+				if (!_0024IT())
 				{
-					return _1._0024JH() == null;
+					return p1._0024JH() == null;
 				}
 				return true;
 			}
 			return false;
 		}
-		if (!_0024hT())
+		if (!_0024IT())
 		{
-			return _1._0024JH() == null;
+			return p1._0024JH() == null;
 		}
 		return true;
 	}
 
-	protected override int _0024lMC()
+	protected override int _0024JNC()
 	{
 		return 1;
 	}
 
-	protected override int _0024qMC()
+	protected override int _0024ONC()
 	{
 		return 0;
 	}
 
-	protected bool _0024hT()
+	protected bool _0024IT()
 	{
 		return Config.FuncParams.get_Item(1) == 1;
 	}
 
-	protected override Grid2D? _0024LMC(BattleActorBase _1)
+	protected override Grid2D? _0024kNC(BattleActorBase p1)
 	{
 		int num = Config.FuncParams.get_Item(4);
-		if (_1 == null)
+		if (p1 == null)
 		{
-			return base._0024LMC(null);
+			return base._0024kNC(null);
 		}
-		Grid2D value = _1._0024lFC();
+		Grid2D value = p1._0024GGC();
 		switch (num)
 		{
 		case 1:
-			value._0024XEb(value.X, value.Y - 1);
+			value._0024DFb(value.X, value.Y - 1);
 			break;
 		case 2:
-			value._0024XEb(value.X + 1, value.Y);
+			value._0024DFb(value.X + 1, value.Y);
 			break;
 		case 3:
-			value._0024XEb(value.X, value.Y + 1);
+			value._0024DFb(value.X, value.Y + 1);
 			break;
 		case 4:
-			value._0024XEb(value.X - 1, value.Y);
+			value._0024DFb(value.X - 1, value.Y);
 			break;
 		}
 		return value;
 	}
 
-	protected override bool _0024HMC()
+	protected override bool _0024FNC()
 	{
 		if (m_confInfo.FuncParams.Count > 5)
 		{
@@ -180,7 +180,7 @@ public abstract class ActorBufSummonFacilityOnGridSelect : ActorBufSummonFacilit
 		return false;
 	}
 
-	protected override int _0024iMC()
+	protected override int _0024gNC()
 	{
 		if (m_confInfo.FuncParams.Count > 6)
 		{

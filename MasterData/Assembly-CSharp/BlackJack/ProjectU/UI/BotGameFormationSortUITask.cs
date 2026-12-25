@@ -1,20 +1,26 @@
-using System;
 using System.Collections.Generic;
+using System.Linq;
 using BlackJack.BJFramework.Runtime;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BotGameFormationSortUITask(string _1) : UITask(typeof(BotGameFormationSortUITask).Name)
+public class BotGameFormationSortUITask(string p1) : UITask("BotGameFormationSortUITask")
 {
-	private static string ParamKey_PosInfoDic = "PosInfoDic";
+	private const string ParamKey_Formation = "Formation";
+
+	private const string ParamKey_HiddenCharIds = "HiddenCharIds";
+
+	private const string ParamKey_EntryId = "EntryId";
+
+	private Dictionary<int, int> m_formation;
+
+	private HashSet<int> m_hiddenCharIds;
+
+	private int m_entryId;
 
 	private BotGameFormationSortUIController m_mainCtrl;
-
-	private List<int> m_charList = new List<int>();
-
-	private Dictionary<int, int> m_charIndexDic = new Dictionary<int, int>();
 
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -41,34 +47,24 @@ public class BotGameFormationSortUITask(string _1) : UITask(typeof(BotGameFormat
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BotGameFormationSortUITask StartUITask(UIIntent _1, Dictionary<int, int> _1)
+	public static void StartUITask(UIIntent p1, int p2, Dictionary<int, int> p3, HashSet<int> p4)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(BotGameFormationSortUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_PosInfoDic, _1);
-		BotGameFormationSortUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable) as BotGameFormationSortUITask;
-		if (obj == null)
-		{
-			Debug.LogError("start BotGameFormationSortUITask failed.");
-		}
-		return obj;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "BotGameFormationSortUITask");
+		uIIntentReturnable.SetParam("Formation", new Dictionary<int, int>(p3));
+		uIIntentReturnable.SetParam("HiddenCharIds", new HashSet<int>(p4));
+		uIIntentReturnable.SetParam("EntryId", p2);
+		UIManager.Instance.StartUITask(uIIntentReturnable);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override void InitAllUIControllers()
 	{
-		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
-	}
-
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
-	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
-	}
-
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
-	{
-		return base.OnNewIntent(_1, _1);
+		base.InitAllUIControllers();
+		m_mainCtrl = m_uiCtrlArray[0] as BotGameFormationSortUIController;
+		m_mainCtrl.SetButtonClickListener("m_backBgButton", OnBackButtonClick);
+		m_mainCtrl.SetButtonClickListener("m_confirmButton", OnConfirmButtonClick);
+		m_mainCtrl.EventOnSwap += OnSwap;
+		m_mainCtrl.EventOnToggleHidden += OnToggleHidden;
+		m_mainCtrl.SetButtonClickListener("m_toggleAllButton", OnToggleAll);
 	}
 
 	protected override void OnStop()
@@ -77,145 +73,105 @@ public class BotGameFormationSortUITask(string _1) : UITask(typeof(BotGameFormat
 		{
 			m_mainCtrl.SetButtonClickListener("m_backBgButton", null);
 			m_mainCtrl.SetButtonClickListener("m_confirmButton", null);
-			m_mainCtrl.EventOnHeroItemClick -= OnHeroItemClick;
+			m_mainCtrl.EventOnSwap -= OnSwap;
+			m_mainCtrl.EventOnToggleHidden -= OnToggleHidden;
+			m_mainCtrl.SetButtonClickListener("m_toggleAllButton", null);
 		}
-		UnRegisterNetEvent();
+		m_formation = null;
 		base.OnStop();
-	}
-
-	protected override void InitAllUIControllers()
-	{
-		base.InitAllUIControllers();
-		if (m_uiCtrlArray.Length != 0)
-		{
-			m_mainCtrl = m_uiCtrlArray[0] as BotGameFormationSortUIController;
-		}
-		if (m_mainCtrl != null)
-		{
-			m_mainCtrl.SetButtonClickListener("m_backBgButton", OnBackButtonClick);
-			m_mainCtrl.SetButtonClickListener("m_confirmButton", OnConfirmButtonClick);
-			m_mainCtrl.EventOnHeroItemClick += OnHeroItemClick;
-		}
-	}
-
-	protected override bool IsNeedUpdateDataCache()
-	{
-		return true;
-	}
-
-	protected override void UpdateDataCache()
-	{
-		if (!m_currPipeLineCtx.m_isInitPipeLine && !m_currPipeLineCtx.m_isTaskResume)
-		{
-			return;
-		}
-		m_charList.Clear();
-		foreach (KeyValuePair<int, int> item in m_charIndexDic)
-		{
-			if (item.Value != 0 && !m_charList.Contains(item.Value))
-			{
-				m_charList.Add(item.Value);
-			}
-		}
 	}
 
 	protected override void UpdateView()
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_mainCtrl.InitPanel(m_charList);
-		}
-		m_mainCtrl.UpdatePanel(m_charIndexDic);
-		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
-		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			UIIntentCustom uIIntentCustom = (UIIntentCustom)m_currIntent;
+			m_formation = uIIntentCustom.GetClassParam<Dictionary<int, int>>("Formation");
+			m_hiddenCharIds = uIIntentCustom.GetClassParam<HashSet<int>>("HiddenCharIds");
+			m_entryId = uIIntentCustom.GetStructParam<int>("EntryId");
+			m_mainCtrl.InitPanel(m_formation.Count);
+			RefreshPanel();
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		Debug.Log("BotGameFormationSortUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
-			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
-		Debug.Log("BotGameFormationSortUITask.OnConfirmButtonClick");
-		List<int> list = new List<int>();
-		list.AddRange(m_charList);
-		for (int i = 0; i < m_charIndexDic.Count; i++)
-		{
-			if (m_charIndexDic.get_Item(i) != 0)
-			{
-				list.Remove(m_charIndexDic.get_Item(i));
-			}
-		}
-		if (list.Count > 0)
-		{
-			for (int j = 0; j < m_charIndexDic.Count; j++)
-			{
-				if (list.Count == 0)
-				{
-					break;
-				}
-				if (m_charIndexDic.get_Item(j) == 0)
-				{
-					m_charIndexDic.set_Item(j, list.get_Item(0));
-					list.RemoveAt(0);
-				}
-			}
-		}
-		Singleton<EventManager>.Instance._0024VNb(EventID.BotGame_SorFormation, m_charIndexDic);
+		Singleton<EventManager>.Instance._0024cOb(EventID.BotGame_SorFormation, m_formation, m_hiddenCharIds);
 		OnBackButtonClick(null);
 	}
 
-	private void OnHeroItemClick(int _1)
+	private void OnSwap(int p1, int p2)
 	{
-		Debug.Log("BotGameFormationSortUITask.OnHeroItemClick");
-		if (!m_charList.Contains(_1))
+		if (p1 != p2)
+		{
+			int value = m_formation.get_Item(p1);
+			m_formation.set_Item(p1, m_formation.get_Item(p2));
+			m_formation.set_Item(p2, value);
+			RefreshPanel();
+		}
+	}
+
+	private void OnToggleHidden(int p1)
+	{
+		if (CanHide())
+		{
+			if (!m_hiddenCharIds.Remove(p1))
+			{
+				m_hiddenCharIds.Add(p1);
+			}
+			RefreshPanel();
+		}
+	}
+
+	private void OnToggleAll(UIControllerBase p1)
+	{
+		if (!CanHide())
 		{
 			return;
 		}
-		bool flag = false;
-		for (int i = 0; i < m_charIndexDic.Count; i++)
+		if (AreAllHeroesHidden())
 		{
-			if (m_charIndexDic.get_Item(i) == _1)
-			{
-				flag = true;
-				m_charIndexDic.set_Item(i, 0);
-			}
+			m_hiddenCharIds.ExceptWith(m_formation.Values);
 		}
-		if (!flag)
+		else
 		{
-			for (int j = 0; j < m_charIndexDic.Count; j++)
+			foreach (int value in m_formation.Values)
 			{
-				if (m_charIndexDic.get_Item(j) == 0)
+				if (value != 0)
 				{
-					m_charIndexDic.set_Item(j, _1);
-					break;
+					m_hiddenCharIds.Add(value);
 				}
 			}
 		}
-		StartUpdatePipeLine();
+		RefreshPanel();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private bool AreAllHeroesHidden()
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		return m_formation.Values.All((int p1) => p1 == 0 || m_hiddenCharIds.Contains(p1));
+	}
+
+	private void RefreshPanel()
+	{
+		m_mainCtrl.UpdatePanel(m_formation, m_hiddenCharIds, CanHide(), AreAllHeroesHidden());
+	}
+
+	private bool CanHide()
+	{
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer?._0024WlD();
+		if (botGameGSEntryInfo != null && botGameGSEntryInfo.EntryId == m_entryId)
 		{
-			m_charIndexDic = uIIntentCustom.GetClassParam<Dictionary<int, int>>(ParamKey_PosInfoDic);
+			return botGameGSEntryInfo._0024zFb(GameStaticVar.gamePlayer._0024PUd()) == BotGameSeasonStage.MatchStage;
 		}
-	}
-
-	private void RegisterNetEvent()
-	{
-	}
-
-	private void UnRegisterNetEvent()
-	{
+		return false;
 	}
 }

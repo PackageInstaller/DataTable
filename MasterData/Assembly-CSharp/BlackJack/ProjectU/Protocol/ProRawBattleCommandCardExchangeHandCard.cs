@@ -71,13 +71,13 @@ public sealed class ProRawBattleCommandCardExchangeHandCard : IMessage<ProRawBat
 	}
 
 	[DebuggerNonUserCode]
-	public ProRawBattleCommandCardExchangeHandCard(ProRawBattleCommandCardExchangeHandCard _1)
+	public ProRawBattleCommandCardExchangeHandCard(ProRawBattleCommandCardExchangeHandCard p1)
 		: this()
 	{
-		ControllerId_ = _1.ControllerId_;
-		InstanceCardIds_ = _1.InstanceCardIds_.Clone();
-		ExecuteTime_ = _1.ExecuteTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ControllerId_ = p1.ControllerId_;
+		InstanceCardIds_ = p1.InstanceCardIds_.Clone();
+		ExecuteTime_ = p1.ExecuteTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProRawBattleCommandCardExchangeHandCard : IMessage<ProRawBat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRawBattleCommandCardExchangeHandCard);
+		return Equals(p1 as ProRawBattleCommandCardExchangeHandCard);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRawBattleCommandCardExchangeHandCard _1)
+	public bool Equals(ProRawBattleCommandCardExchangeHandCard p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ControllerId != _1.ControllerId)
+		if (ControllerId != p1.ControllerId)
 		{
 			return false;
 		}
-		if (!InstanceCardIds_.Equals(_1.InstanceCardIds_))
+		if (!InstanceCardIds_.Equals(p1.InstanceCardIds_))
 		{
 			return false;
 		}
-		if (ExecuteTime != _1.ExecuteTime)
+		if (ExecuteTime != p1.ExecuteTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProRawBattleCommandCardExchangeHandCard : IMessage<ProRawBat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ControllerId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ControllerId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ControllerId);
 		}
-		InstanceCardIds_.WriteTo(_1, _repeated_InstanceCardIds_codec);
+		InstanceCardIds_.WriteTo(p1, _repeated_InstanceCardIds_codec);
 		if (ExecuteTime != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(ExecuteTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(ExecuteTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,43 +185,43 @@ public sealed class ProRawBattleCommandCardExchangeHandCard : IMessage<ProRawBat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRawBattleCommandCardExchangeHandCard _1)
+	public void MergeFrom(ProRawBattleCommandCardExchangeHandCard p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ControllerId != 0)
+			if (p1.ControllerId != 0)
 			{
-				ControllerId = _1.ControllerId;
+				ControllerId = p1.ControllerId;
 			}
-			InstanceCardIds_.Add(_1.InstanceCardIds_);
-			if (_1.ExecuteTime != 0L)
+			InstanceCardIds_.Add(p1.InstanceCardIds_);
+			if (p1.ExecuteTime != 0L)
 			{
-				ExecuteTime = _1.ExecuteTime;
+				ExecuteTime = p1.ExecuteTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ControllerId = _1.ReadInt32();
+				ControllerId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				InstanceCardIds_.AddEntriesFrom(_1, _repeated_InstanceCardIds_codec);
+				InstanceCardIds_.AddEntriesFrom(p1, _repeated_InstanceCardIds_codec);
 				break;
 			case 24u:
-				ExecuteTime = _1.ReadInt64();
+				ExecuteTime = p1.ReadInt64();
 				break;
 			}
 		}

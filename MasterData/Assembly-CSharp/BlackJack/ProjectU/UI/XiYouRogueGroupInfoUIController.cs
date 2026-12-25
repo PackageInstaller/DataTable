@@ -65,7 +65,7 @@ public class XiYouRogueGroupInfoUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_refinerCommonCtrl = GameObjectUtility.AddControllerToGameObject<XiYouRogueRefinerInfoCommonController>(gameObject);
-		m_refinerCommonCtrl.InitRefinerTransforms(m_skillDummy, m_skillDesc, m_heroImg, m_symbolBar, m_costBar, m_cardScroll, _1: true);
+		m_refinerCommonCtrl.InitRefinerTransforms(m_skillDummy, m_skillDesc, m_heroImg, m_symbolBar, m_costBar, m_cardScroll, p7: true);
 		m_refinerCommonCtrl.EventOnCardClick = m_refinerCommonCtrl.OnCardDetailButtonClick;
 		m_relicPool = m_relicScroll.GetComponent<EasyObjectPool>();
 		if (null == m_relicPool)
@@ -87,25 +87,25 @@ public class XiYouRogueGroupInfoUIController : UIControllerBase
 		m_relicPool.EventOnPoolObjectCreated += OnRelicItemCreate;
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanelInfo(bool _1, SouShenCardGroupInfo _1, List<XiyouRelicInfo> _1)
+	public void UpdatePanelInfo(bool p1, SouShenCardGroupInfo p2, List<XiyouRelicInfo> p3)
 	{
-		m_refinerCommonCtrl.UpdatePanelInfo(_1, _1);
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ((_1 == null) ? null : ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1._0024QLb()));
+		m_refinerCommonCtrl.UpdatePanelInfo(p1, p2);
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ((p2 == null) ? null : ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(p2._0024Wmb()));
 		m_nameTxt.text = ((configDataSouShenMonsterRefinerInfo != null) ? configDataSouShenMonsterRefinerInfo.Name : "?");
-		m_cardNum.text = ((_1 != null) ? _1._0024ILb().ToString() : "0");
-		m_relicRawList = _1;
-		if (_1)
+		m_cardNum.text = ((p2 != null) ? p2._0024Omb().ToString() : "0");
+		m_relicRawList = p3;
+		if (p1)
 		{
 			m_relicList.Clear();
-			int num = _1?.Count ?? 0;
+			int num = p3?.Count ?? 0;
 			for (int i = 0; i < num; i++)
 			{
-				XiyouRelicInfo xiyouRelicInfo = _1.get_Item(i);
+				XiyouRelicInfo xiyouRelicInfo = p3.get_Item(i);
 				bool flag = true;
 				for (int j = 0; j < m_relicList.Count; j++)
 				{
@@ -123,22 +123,22 @@ public class XiYouRogueGroupInfoUIController : UIControllerBase
 			}
 		}
 		_ = m_relicScroll.normalizedPosition;
-		int value = ((!_1) ? m_relicScroll.StartItemIndex : 0);
+		int value = ((!p1) ? m_relicScroll.StartItemIndex : 0);
 		value = Mathf.Clamp(value, 0, Mathf.Max(m_relicList.Count - 1, 0));
 		m_relicScroll.totalCount = m_relicList.Count;
-		m_relicScroll.RefillCells(value, _1);
+		m_relicScroll.RefillCells(value, p1);
 	}
 
-	private void OnRelicItemCreate(string _1, GameObject _1)
+	private void OnRelicItemCreate(string p1, GameObject p2)
 	{
-		XiYouRogueGroupRelicItemController xiYouRogueGroupRelicItemController = GameObjectUtility.AddControllerToGameObject<XiYouRogueGroupRelicItemController>(_1);
+		XiYouRogueGroupRelicItemController xiYouRogueGroupRelicItemController = GameObjectUtility.AddControllerToGameObject<XiYouRogueGroupRelicItemController>(p2);
 		xiYouRogueGroupRelicItemController.Init(xiYouRogueGroupRelicItemController);
 		xiYouRogueGroupRelicItemController.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(xiYouRogueGroupRelicItemController.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnRelicItemFill));
 	}
 
-	private void OnRelicItemFill(UIControllerBase _1)
+	private void OnRelicItemFill(UIControllerBase p1)
 	{
-		XiYouRogueGroupRelicItemController xiYouRogueGroupRelicItemController = _1 as XiYouRogueGroupRelicItemController;
+		XiYouRogueGroupRelicItemController xiYouRogueGroupRelicItemController = p1 as XiYouRogueGroupRelicItemController;
 		Turple<XiyouRelicInfo, byte, byte> turple = m_relicList.get_Item(xiYouRogueGroupRelicItemController.ItemIndex);
 		xiYouRogueGroupRelicItemController.UpdateView(turple.Elem1, turple.Elem2, m_relicRawList);
 	}

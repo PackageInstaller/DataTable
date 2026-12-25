@@ -5,14 +5,14 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufClearFogInRange : ActorBufBase
 {
-	public ActorBufClearFogInRange(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufClearFogInRange(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override void _0024IkC(BattleActorChar _1)
+	public override void _0024glC(BattleActorChar p1)
 	{
-		base._0024IkC(_1);
+		base._0024glC(p1);
 		_0024sm();
 	}
 
@@ -40,27 +40,27 @@ public class ActorBufClearFogInRange : ActorBufBase
 		List<BattleGrid> list = null;
 		if (_0024Qm())
 		{
-			ActorSkillBase activeSkill = battleBase._0024Udd().ActiveSkill;
+			ActorSkillBase activeSkill = battleBase._0024Wed().ActiveSkill;
 			if (activeSkill != null)
 			{
-				list = activeSkill._0024aEA();
+				list = activeSkill._0024EEA();
 			}
 		}
 		else
 		{
-			BattleGrid battleGrid = m_owner._0024SFC();
-			SkillFormType skillFormType = _0024rm();
-			list = SkillFormHelper._0024by(battleBase, battleGrid, skillFormType);
+			BattleGrid p = m_owner._0024oGC();
+			SkillFormType p2 = _0024rm();
+			list = SkillFormHelper._0024Dy(battleBase, p, p2);
 		}
 		if (list == null || list.Count == 0)
 		{
 			return;
 		}
-		int num = battleBase._0024izC() + _0024Rm();
-		IBattleCompMap battleCompMap = battleBase._0024QCd();
+		int p3 = battleBase._0024jad() + _0024Rm();
+		IBattleCompMap battleCompMap = battleBase._0024SDd();
 		foreach (BattleGrid item in list)
 		{
-			battleCompMap._0024LeC(item, num);
+			battleCompMap._0024hfC(item, p3);
 		}
 	}
 }

@@ -5,27 +5,27 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerCloudGallery : IGamePlayerCloudGalleryBase
 {
-	void _0024Bvd(int _1);
+	void _0024Dwd(int p1);
 
-	void _0024cvd(int _1, List<int> _1);
+	void _0024ewd(int p1, List<int> p2);
 
-	void _0024Cvd(int _1, int _1);
+	void _0024Ewd(int p1, int p2);
 
-	void _0024dvd(int _1, BattleRecord _1, BattleStatisticsInfo _1, List<int> _1);
+	void _0024fwd(int p1, BattleRecord p2, BattleStatisticsInfo p3, List<int> p4);
 
-	void _0024Dvd(int _1, List<BagItem> _1);
+	void _0024Fwd(int p1, List<BagItem> p2);
 
-	int _0024evd(int _1);
+	int _0024gwd(int p1);
 
-	bool _0024Evd(int _1, out int _1);
+	bool _0024Gwd(int p1, out int p2);
 
-	IEnumerable<CloudGalleryLevelInfo> _0024fvd(int _1);
+	IEnumerable<CloudGalleryLevelInfo> _0024hwd(int p1);
 
-	bool _0024Fvd(int _1, out int _1);
+	bool _0024Hwd(int p1, out int p2);
 
-	int _0024gvd(int _1);
+	int _0024iwd(int p1);
 
-	bool _0024Gvd(int _1, int _1);
+	bool _0024Iwd(int p1, int p2);
 
-	int _0024hvd(int _1, int _1);
+	int _0024jwd(int p1, int p2);
 }

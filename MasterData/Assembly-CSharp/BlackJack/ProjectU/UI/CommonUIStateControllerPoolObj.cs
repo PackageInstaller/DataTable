@@ -15,32 +15,32 @@ public class CommonUIStateControllerPoolObj
 
 	public CommonUIStateController StateCtrl => m_stateCtrl;
 
-	public CommonUIStateControllerPoolObj(CommonUIStateController _1)
+	public CommonUIStateControllerPoolObj(CommonUIStateController p1)
 	{
 		m_isFree = true;
-		m_stateCtrl = _1;
+		m_stateCtrl = p1;
 	}
 
-	public CommonUIStateControllerPoolObj(CommonUIStateController _1, Action<CommonUIStateController> _1)
-		: this(_1)
+	public CommonUIStateControllerPoolObj(CommonUIStateController p1, Action<CommonUIStateController> p2)
+		: this(p1)
 	{
-		m_actionReset = _1;
+		m_actionReset = p2;
 		Reset();
 	}
 
-	public void PlayState(string _1)
+	public void PlayState(string p1)
 	{
 		m_isFree = false;
-		UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_stateCtrl, _1, false, true)).Start(delegate
+		UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_stateCtrl, p1, p3: false, p4: true)).Start((UIProcess uIProcess, bool flag) =>
 		{
 			Reset();
 		});
 	}
 
-	public void PlayStateRaw(string _1, bool _1 = true)
+	public void PlayStateRaw(string p1, bool p2 = true)
 	{
 		m_isFree = false;
-		m_stateCtrl.SetToUIStateExtra(_1, _1: false, _1);
+		m_stateCtrl.SetToUIStateExtra(p1, p2: false, p2);
 	}
 
 	public void Reset()

@@ -45,9 +45,9 @@ public class YunShanReviewUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<YunShanReviewLevelItemUIController>(m_levelItemObj);
 		m_levelItemPool.Setup(m_levelItemObj, m_levelItemRoot);
-		m_levelItemObj.SetActiveSafely(_1: false);
+		m_levelItemObj.SetActiveSafely(p2: false);
 		m_mapItemList.Clear();
-		List<int> curActivityAreaList = YunShanBigMapUIUtil.GetCurActivityAreaList(_1: true);
+		List<int> curActivityAreaList = YunShanBigMapUIUtil.GetCurActivityAreaList(p1: true);
 		int num = 0;
 		foreach (GameObject child in m_mapItemRoot.GetChildren())
 		{
@@ -71,53 +71,53 @@ public class YunShanReviewUIController : UIControllerBase
 	{
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1, int _1, List<int> _1)
+	public void UpdatePanel(int p1, int p2, List<int> p3)
 	{
 		m_levelContent.GetComponent<RectTransform>().anchoredPosition = Vector3.zero;
 		m_levelItemPool.Deactive();
 		m_levelItemList.Clear();
-		foreach (int item in _1)
+		foreach (int item in p3)
 		{
-			YunShanReviewLevelItemUIController yunShanReviewLevelItemUIController = m_levelItemPool.Allocate(out var _2);
-			if (_2)
+			YunShanReviewLevelItemUIController yunShanReviewLevelItemUIController = m_levelItemPool.Allocate(out var p4);
+			if (p4)
 			{
 				yunShanReviewLevelItemUIController.Init();
 				yunShanReviewLevelItemUIController.EventOnReviewButtonClick += OnReviewButtonClick;
 			}
-			yunShanReviewLevelItemUIController.UpdateItem(_1, item, _1);
+			yunShanReviewLevelItemUIController.UpdateItem(p2, item, p3);
 		}
 		foreach (YunShanReviewMapItemUIController mapItem in m_mapItemList)
 		{
-			mapItem.UpdateItem(_1);
+			mapItem.UpdateItem(p1);
 		}
 	}
 
-	private void OnReviewButtonClick(int _1)
+	private void OnReviewButtonClick(int p1)
 	{
 		if (EventOnReviewButtonClick != null)
 		{
-			EventOnReviewButtonClick(_1);
+			EventOnReviewButtonClick(p1);
 		}
 	}
 
-	private void OnAreaButtonClick(int _1)
+	private void OnAreaButtonClick(int p1)
 	{
 		if (EventOnAreaButtonClick != null)
 		{
-			EventOnAreaButtonClick(_1);
+			EventOnAreaButtonClick(p1);
 		}
 	}
 
-	private void OnPVButtonClick(int _1)
+	private void OnPVButtonClick(int p1)
 	{
 		if (EventOnPVButtonClick != null)
 		{
-			EventOnPVButtonClick(_1);
+			EventOnPVButtonClick(p1);
 		}
 	}
 }

@@ -130,12 +130,12 @@ public class CaveRaidScrollUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CaveRaidScrollUITask StartTask(UIIntent _1, bool _1, BattleResultDataCollection _1)
+	public static CaveRaidScrollUITask StartTask(UIIntent p1, bool p2, BattleResultDataCollection p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CaveRaidScrollUITask).Name);
-		uIIntentReturnable.SetParam("needJump", _1);
-		uIIntentReturnable.SetParam("collection", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is CaveRaidScrollUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CaveRaidScrollUITask).Name);
+		uIIntentReturnable.SetParam("needJump", p2);
+		uIIntentReturnable.SetParam("collection", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is CaveRaidScrollUITask result))
 		{
 			Debug.LogError("start CaveRaidScrollUITask error! ");
 			return null;
@@ -143,28 +143,28 @@ public class CaveRaidScrollUITask : UITask
 		return result;
 	}
 
-	public CaveRaidScrollUITask(string _1)
-		: base(_1)
+	public CaveRaidScrollUITask(string p1)
+		: base(p1)
 	{
 		RegisterListener();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
+		AnalyzeIntent(p1 as UIIntentCustom);
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_QianNianZhiYou");
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
+		AnalyzeIntent(p1 as UIIntentCustom);
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_QianNianZhiYou");
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -179,20 +179,20 @@ public class CaveRaidScrollUITask : UITask
 		base.OnPause();
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_QianNianZhiYou");
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_info = _1.GetClassParam<CaveRaidInfo>("info");
-		m_needJump = _1.GetStructParam<bool>("needJump");
-		m_collection = _1.GetClassParam<BattleResultDataCollection>("collection");
-		_1.SetParam("collection", null);
+		m_info = p1.GetClassParam<CaveRaidInfo>("info");
+		m_needJump = p1.GetStructParam<bool>("needJump");
+		m_collection = p1.GetClassParam<BattleResultDataCollection>("collection");
+		p1.SetParam("collection", null);
 	}
 
 	protected override void InitAllUIControllers()
@@ -312,26 +312,26 @@ public class CaveRaidScrollUITask : UITask
 
 	private void RegisterListener()
 	{
-		GameStaticVar.gamePlayer._0024mOd(OnSeasonRefresh);
-		Singleton<EventManager>.Instance._0024QNb<float>(EventID.CaveRaid_ScrollPosUpdate, OnScrollPosUpdate);
-		Singleton<EventManager>.Instance._0024qNb(EventID.CaveRaid_RefreshItemList, OnRefreshItemList);
-		Singleton<EventManager>.Instance._0024rNb<int, ItemType>(EventID.Bag_ItemUseSuccess, OnItemUseSuccess);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		GameStaticVar.gamePlayer._0024oPd(OnSeasonRefresh);
+		Singleton<EventManager>.Instance._0024Wob<float>(EventID.CaveRaid_ScrollPosUpdate, OnScrollPosUpdate);
+		Singleton<EventManager>.Instance._0024wob(EventID.CaveRaid_RefreshItemList, OnRefreshItemList);
+		Singleton<EventManager>.Instance._0024xob<int, ItemType>(EventID.Bag_ItemUseSuccess, OnItemUseSuccess);
+		Singleton<EventManager>.Instance._0024wob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void UnregisterListener()
 	{
-		GameStaticVar.gamePlayer._0024MOd(OnSeasonRefresh);
-		Singleton<EventManager>.Instance._0024tNb<float>(EventID.CaveRaid_ScrollPosUpdate, OnScrollPosUpdate);
-		Singleton<EventManager>.Instance._0024SNb(EventID.CaveRaid_RefreshItemList, OnRefreshItemList);
-		Singleton<EventManager>.Instance._0024TNb<int, ItemType>(EventID.Bag_ItemUseSuccess, OnItemUseSuccess);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		GameStaticVar.gamePlayer._0024OPd(OnSeasonRefresh);
+		Singleton<EventManager>.Instance._0024zob<float>(EventID.CaveRaid_ScrollPosUpdate, OnScrollPosUpdate);
+		Singleton<EventManager>.Instance._0024Yob(EventID.CaveRaid_RefreshItemList, OnRefreshItemList);
+		Singleton<EventManager>.Instance._0024Zob<int, ItemType>(EventID.Bag_ItemUseSuccess, OnItemUseSuccess);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	protected override void UpdateView()
 	{
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		m_info = Singleton<UnchartedManager>.Instance.GetGroupItem(GameFunctionType.GameFunctionType_Mountain, projectUPlayerContext.GamePlayer._0024Iyd()) as CaveRaidInfo;
+		m_info = Singleton<UnchartedManager>.Instance.GetGroupItem(GameFunctionType.GameFunctionType_Mountain, projectUPlayerContext.GamePlayer._0024Kzd()) as CaveRaidInfo;
 		m_processerContext.uiTask = this;
 		m_processerContext.isSkipping = m_needJump;
 		m_processerContext.collection = m_collection;
@@ -390,15 +390,15 @@ public class CaveRaidScrollUITask : UITask
 				m_sceneTask.actionOnSceneObjClicked = OnSceneObjClicked;
 				m_mainCtrl.HideBtns();
 				m_isEventBtnShow = false;
-				m_selectCtrl.SetActiveSafely(_1: false);
-				m_dialogCtrl.SetActiveSafely(_1: false);
-				m_levelCtrl.SetActiveSafely(_1: false);
-				m_lotteryCtrl.SetActiveSafely(_1: false);
-				m_battleChoiceCtrl.SetActiveSafely(_1: false);
-				m_actorListCtrl.SetActiveSafely(_1: false);
-				m_buffTipCtrl.SetActiveSafely(_1: false);
+				m_selectCtrl.SetActiveSafely(p2: false);
+				m_dialogCtrl.SetActiveSafely(p2: false);
+				m_levelCtrl.SetActiveSafely(p2: false);
+				m_lotteryCtrl.SetActiveSafely(p2: false);
+				m_battleChoiceCtrl.SetActiveSafely(p2: false);
+				m_actorListCtrl.SetActiveSafely(p2: false);
+				m_buffTipCtrl.SetActiveSafely(p2: false);
 				m_sceneTask.ClearSceneObj();
-				m_sceneTask.SetActive(_1: true);
+				m_sceneTask.SetActive(p1: true);
 				m_processerContext.isSkipping = m_needJump;
 				m_waitLoadScene = false;
 				m_mainCtrl.PlayShow();
@@ -409,59 +409,59 @@ public class CaveRaidScrollUITask : UITask
 		base.OnTick();
 	}
 
-	public void RefreshChapter(CaveRaidChapterInfo _1, int _1)
+	public void RefreshChapter(CaveRaidChapterInfo p1, int p2)
 	{
-		int num = m_info.chapterList.IndexOf(_1);
+		int p3 = m_info.chapterList.IndexOf(p1);
 		int count = m_info.chapterList.Count;
-		m_mainCtrl.RefreshChapter(_1, num, count, _1);
+		m_mainCtrl.RefreshChapter(p1, p3, count, p2);
 	}
 
-	public void SetSliderFillAmmount(CaveRaidNodeInfo _1, float _1)
+	public void SetSliderFillAmmount(CaveRaidNodeInfo p1, float p2)
 	{
-		m_mainCtrl.SetSliderFillAmmount(_1, _1);
+		m_mainCtrl.SetSliderFillAmmount(p1, p2);
 	}
 
-	public void SetSliderItemState(int _1, CaveRaidSliderItemUIController.EState _1)
+	public void SetSliderItemState(int p1, CaveRaidSliderItemUIController.EState p2)
 	{
-		m_mainCtrl.SetSliderItemState(_1, _1);
+		m_mainCtrl.SetSliderItemState(p1, p2);
 	}
 
-	public void AddSliderNode(int _1, float _1, float _1, float _1, float _1)
+	public void AddSliderNode(int p1, float p2, float p3, float p4, float p5)
 	{
-		m_mainCtrl.AddSliderNode(_1, _1, _1, _1, _1);
+		m_mainCtrl.AddSliderNode(p1, p2, p3, p4, p5);
 	}
 
-	public void ShowSelectEvent(CaveRaidEventNodeInfo _1)
-	{
-		m_actorListCtrl.PlayClose(null);
-		m_selectCtrl.UpdateView(_1);
-		m_mainCtrl.PlayHide();
-	}
-
-	public void ShowDialogEvent(CaveRaidEventNodeInfo _1, MountainEventInfo _1)
+	public void ShowSelectEvent(CaveRaidEventNodeInfo p1)
 	{
 		m_actorListCtrl.PlayClose(null);
-		m_dialogCtrl.UpdateView(_1, _1);
+		m_selectCtrl.UpdateView(p1);
 		m_mainCtrl.PlayHide();
 	}
 
-	public void ShowBattleChoice(CaveRaidBattleNodeInfo _1)
+	public void ShowDialogEvent(CaveRaidEventNodeInfo p1, MountainEventInfo p2)
 	{
 		m_actorListCtrl.PlayClose(null);
-		m_battleChoiceCtrl.PlayShow(_1);
+		m_dialogCtrl.UpdateView(p1, p2);
 		m_mainCtrl.PlayHide();
 	}
 
-	public void ShowPray(MountainEventInfo _1)
+	public void ShowBattleChoice(CaveRaidBattleNodeInfo p1)
+	{
+		m_actorListCtrl.PlayClose(null);
+		m_battleChoiceCtrl.PlayShow(p1);
+		m_mainCtrl.PlayHide();
+	}
+
+	public void ShowPray(MountainEventInfo p1)
 	{
 		m_mainCtrl.PlayHide();
-		CaveRaidPrayUITask.StartTask(_1, () =>
+		CaveRaidPrayUITask.StartTask(p1, () =>
 		{
 			m_sceneTask.PlayPray(() =>
 			{
 				m_groupProcesser.Continue("Success");
 				m_mainCtrl.RefreshItemList();
-			}, _1: false);
+			}, p2: false);
 			m_mainCtrl.PlayShow();
 		}, () =>
 		{
@@ -470,9 +470,9 @@ public class CaveRaidScrollUITask : UITask
 		});
 	}
 
-	public void ShowShop(MountainEventInfo _1)
+	public void ShowShop(MountainEventInfo p1)
 	{
-		CaveRaidShopUITask.StartTask(_1, () =>
+		CaveRaidShopUITask.StartTask(p1, () =>
 		{
 			m_groupProcesser.Continue("Success");
 		}, () =>
@@ -486,16 +486,16 @@ public class CaveRaidScrollUITask : UITask
 		m_mainCtrl.PlayShow();
 	}
 
-	public void ShowLottery(MountainEventInfo _1)
+	public void ShowLottery(MountainEventInfo p1)
 	{
-		m_lotteryCtrl.UpdateView(_1);
+		m_lotteryCtrl.UpdateView(p1);
 		m_mainCtrl.PlayHide();
 	}
 
-	public void ShowRewards(List<BagItem> _1, Action _1)
+	public void ShowRewards(List<BagItem> p1, Action p2)
 	{
 		List<BagItem> artifactList = new List<BagItem>();
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p1)
 		{
 			if (item.m_type == ItemType.ItemType_MountainArtifact)
 			{
@@ -504,26 +504,26 @@ public class CaveRaidScrollUITask : UITask
 		}
 		if (artifactList.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(_1, _1: false, () =>
+			ShowRewardUITask.StartUITask(p1, p2: false, () =>
 			{
-				CaveRaidRewardFlyUITask.StartTask(artifactList, _1);
+				CaveRaidRewardFlyUITask.StartTask(artifactList, p2);
 			});
 		}
 		else
 		{
-			ShowRewardUITask.StartUITask(_1, _1: false, _1);
+			ShowRewardUITask.StartUITask(p1, p2: false, p2);
 		}
 	}
 
-	public void ShowBattleBtn(CaveRaidBattleNodeInfo _1, Vector3 _1)
+	public void ShowBattleBtn(CaveRaidBattleNodeInfo p1, Vector3 p2)
 	{
-		m_curBattleNodeInfo = _1;
-		m_mainCtrl.ShowBattleBtn(_1, _1);
+		m_curBattleNodeInfo = p1;
+		m_mainCtrl.ShowBattleBtn(p1, p2);
 	}
 
-	public void ShowEventBtn(Vector3 _1)
+	public void ShowEventBtn(Vector3 p1)
 	{
-		m_mainCtrl.ShowEventBtn(_1);
+		m_mainCtrl.ShowEventBtn(p1);
 		m_isEventBtnShow = true;
 	}
 
@@ -534,12 +534,12 @@ public class CaveRaidScrollUITask : UITask
 
 	public void ShowLevelInfo()
 	{
-		m_mainCtrl.ShowUseItemTip(_1: true);
+		m_mainCtrl.ShowUseItemTip(p1: true);
 		m_levelCtrl.UpdateView(m_curBattleNodeInfo);
-		m_mainCtrl.ShowLevelInfo(_1: true);
+		m_mainCtrl.ShowLevelInfo(p1: true);
 	}
 
-	private void OnSeasonRefresh(DateTime _1)
+	private void OnSeasonRefresh(DateTime p1)
 	{
 		if (State == TaskState.Running)
 		{
@@ -549,15 +549,15 @@ public class CaveRaidScrollUITask : UITask
 
 	private void OnReconnectPlayerInfoInitEnd()
 	{
-		if (State == TaskState.Running && GameStaticVar.gamePlayer._0024Myd() == MountainSeasonState.NotStart)
+		if (State == TaskState.Running && GameStaticVar.gamePlayer._0024Ozd() == MountainSeasonState.NotStart)
 		{
 			HandleReturn();
 		}
 	}
 
-	private void OnScrollPosUpdate(float _1)
+	private void OnScrollPosUpdate(float p1)
 	{
-		m_mainCtrl.SetPos(_1);
+		m_mainCtrl.SetPos(p1);
 	}
 
 	private void OnRefreshItemList()
@@ -565,9 +565,9 @@ public class CaveRaidScrollUITask : UITask
 		m_mainCtrl.RefreshItemList();
 	}
 
-	private void OnItemUseSuccess(int _1, ItemType _1)
+	private void OnItemUseSuccess(int p1, ItemType p2)
 	{
-		if (_1 == ItemType.ItemType_MountainArtifact)
+		if (p2 == ItemType.ItemType_MountainArtifact)
 		{
 			m_mainCtrl.RefreshItemList();
 		}
@@ -620,36 +620,36 @@ public class CaveRaidScrollUITask : UITask
 		}
 	}
 
-	private void OnEventSelectBtnClicked(int _1)
+	private void OnEventSelectBtnClicked(int p1)
 	{
-		new MountainEventNodeSelectIndexNetTask(_1).Start(() =>
+		new MountainEventNodeSelectIndexNetTask(p1).Start(() =>
 		{
 			m_selectCtrl.PlayClose(() =>
 			{
-				m_selectCtrl.SetActiveSafely(_1: false);
+				m_selectCtrl.SetActiveSafely(p2: false);
 			});
 			m_mainCtrl.PlayShow();
 			m_groupProcesser.Continue(null);
 		});
 	}
 
-	private void OnDialogSelectBtnClicked(int _1)
+	private void OnDialogSelectBtnClicked(int p1)
 	{
-		MountainDialogFinishNetTask netTask = new MountainDialogFinishNetTask(_1);
+		MountainDialogFinishNetTask netTask = new MountainDialogFinishNetTask(p1);
 		netTask.Start(() =>
 		{
 			m_groupProcesser.Continue(netTask);
 			m_dialogCtrl.PlayClose(() =>
 			{
-				m_dialogCtrl.SetActiveSafely(_1: false);
+				m_dialogCtrl.SetActiveSafely(p2: false);
 			});
 			m_mainCtrl.PlayShow();
 		});
 	}
 
-	private void OnLevelStartBtnClicked(int _1, int _1)
+	private void OnLevelStartBtnClicked(int p1, int p2)
 	{
-		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, _1))
+		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, p1))
 		{
 			return;
 		}
@@ -676,9 +676,9 @@ public class CaveRaidScrollUITask : UITask
 		}
 		else
 		{
-			new MountainBattleStartNetTask(_1).Start(() =>
+			new MountainBattleStartNetTask(p2).Start(() =>
 			{
-				Singleton<BattleManager>.Instance.StartBattle(_1);
+				Singleton<BattleManager>.Instance.StartBattle(p1);
 			});
 		}
 	}
@@ -686,15 +686,15 @@ public class CaveRaidScrollUITask : UITask
 	private void OnLevelItemClicked()
 	{
 		m_mainCtrl.ClearSelectedItem();
-		m_mainCtrl.ShowUseItemTip(_1: true);
+		m_mainCtrl.ShowUseItemTip(p1: true);
 	}
 
 	private void OnLevelCloseEnd()
 	{
-		m_mainCtrl.ShowLevelInfo(_1: false);
+		m_mainCtrl.ShowLevelInfo(p1: false);
 		m_mainCtrl.ClearSelectedItem();
 		m_groupProcesser.Continue("Failed");
-		m_mainCtrl.ShowUseItemTip(_1: false);
+		m_mainCtrl.ShowUseItemTip(p1: false);
 	}
 
 	private void OnLotteryConfirmBtnClicked()
@@ -706,14 +706,14 @@ public class CaveRaidScrollUITask : UITask
 			m_mainCtrl.RefreshItemList();
 			m_lotteryCtrl.PlayClose(() =>
 			{
-				m_lotteryCtrl.SetActiveSafely(_1: false);
+				m_lotteryCtrl.SetActiveSafely(p2: false);
 				m_sceneTask.PlayLottery(() =>
 				{
-					ShowRewardUITask.StartUITask(task.rewardList, _1: false, () =>
+					ShowRewardUITask.StartUITask(task.rewardList, p2: false, () =>
 					{
 						m_groupProcesser.Continue("Success");
 					});
-				}, _1: false);
+				}, p2: false);
 			});
 		});
 	}
@@ -733,17 +733,17 @@ public class CaveRaidScrollUITask : UITask
 		m_mainCtrl.PlayShow();
 		m_battleChoiceCtrl.PlayClose(() =>
 		{
-			m_battleChoiceCtrl.SetActiveSafely(_1: false);
+			m_battleChoiceCtrl.SetActiveSafely(p2: false);
 			m_mainCtrl.ShowBattleBtn(m_curBattleNodeInfo);
 			m_groupProcesser.Continue("Failed");
 		});
 	}
 
-	private void OnActorListItemClicked(CaveRaidActorUIController _1)
+	private void OnActorListItemClicked(CaveRaidActorUIController p1)
 	{
-		if (GameStaticVar.gamePlayer._0024lyd().TryGetValue(_1.actorId, out var value) && ConfigDataLoader.Instance.GetConfigDataActorBufInfo(value) != null)
+		if (GameStaticVar.gamePlayer._0024nzd().TryGetValue(p1.actorId, out var value) && ConfigDataLoader.Instance.GetConfigDataActorBufInfo(value) != null)
 		{
-			m_buffTipCtrl.UpdateView(value, _1.transform as RectTransform);
+			m_buffTipCtrl.UpdateView(value, p1.transform as RectTransform);
 		}
 	}
 
@@ -753,7 +753,7 @@ public class CaveRaidScrollUITask : UITask
 		{
 			m_lotteryCtrl.PlayClose(() =>
 			{
-				m_lotteryCtrl.SetActiveSafely(_1: false);
+				m_lotteryCtrl.SetActiveSafely(p2: false);
 				m_groupProcesser.Continue("Success");
 			});
 			m_mainCtrl.PlayShow();
@@ -764,7 +764,7 @@ public class CaveRaidScrollUITask : UITask
 	{
 		m_lotteryCtrl.PlayClose(() =>
 		{
-			m_lotteryCtrl.SetActiveSafely(_1: false);
+			m_lotteryCtrl.SetActiveSafely(p2: false);
 			m_groupProcesser.Continue("Fail");
 		});
 		m_mainCtrl.PlayShow();
@@ -774,7 +774,7 @@ public class CaveRaidScrollUITask : UITask
 	{
 		m_dialogCtrl.PlayClose(() =>
 		{
-			m_dialogCtrl.SetActiveSafely(_1: false);
+			m_dialogCtrl.SetActiveSafely(p2: false);
 			m_groupProcesser.Continue("Failed");
 		});
 		m_mainCtrl.PlayShow();
@@ -785,10 +785,10 @@ public class CaveRaidScrollUITask : UITask
 		m_actorListCtrl.PlayClose(null);
 	}
 
-	private void OnItemClicked(BagItem _1)
+	private void OnItemClicked(BagItem p1)
 	{
-		m_levelCtrl.SetUseItem(_1);
-		m_mainCtrl.ShowUseItemTip(_1 == null);
+		m_levelCtrl.SetUseItem(p1);
+		m_mainCtrl.ShowUseItemTip(p1 == null);
 	}
 
 	private void OnSpeedBtnClicked()
@@ -814,7 +814,7 @@ public class CaveRaidScrollUITask : UITask
 	private void StartProcesser()
 	{
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		m_info.UpdateState(projectUPlayerContext.GamePlayer._0024myd());
+		m_info.UpdateState(projectUPlayerContext.GamePlayer._0024ozd());
 		m_groupProcesser = new CaveRaidProcesserChapterGroup();
 		m_groupProcesser.info = m_info;
 		m_groupProcesser.Start(m_processerContext, OnProcessEnd);
@@ -822,12 +822,12 @@ public class CaveRaidScrollUITask : UITask
 
 	public void HandleReturn()
 	{
-		Action action = () =>
+		Action p = () =>
 		{
 			ReturnPrevUITask();
 			CloseScrollUITask();
 		};
-		LoadingUITask.StartLoadingUITask(LoadingType.Normal, action);
+		LoadingUITask.StartLoadingUITask(LoadingType.Normal, p);
 	}
 
 	public void CloseScrollUITask()
@@ -836,7 +836,7 @@ public class CaveRaidScrollUITask : UITask
 		{
 			if (CommonUITask.Instance.EnterMapType == EnterMapType.World)
 			{
-				WorldMapTask.StartTask(_1: true);
+				WorldMapTask.StartTask(p1: true);
 			}
 			else if (CampMapTask.Instance != null)
 			{
@@ -862,9 +862,9 @@ public class CaveRaidScrollUITask : UITask
 		Pause();
 	}
 
-	private void SelectBattleChoice(MountainBattleBeforeChoice _1)
+	private void SelectBattleChoice(MountainBattleBeforeChoice p1)
 	{
-		MountainBattleBeforeSelectNetTask task = new MountainBattleBeforeSelectNetTask(_1);
+		MountainBattleBeforeSelectNetTask task = new MountainBattleBeforeSelectNetTask(p1);
 		task.Start(() =>
 		{
 			if (task.Result != 0)
@@ -875,7 +875,7 @@ public class CaveRaidScrollUITask : UITask
 			{
 				m_battleChoiceCtrl.PlayClose(() =>
 				{
-					m_battleChoiceCtrl.SetActiveSafely(_1: false);
+					m_battleChoiceCtrl.SetActiveSafely(p2: false);
 					m_groupProcesser.Continue(task);
 				});
 			}

@@ -78,13 +78,13 @@ public sealed class PVPLobbyRoomJoinReq : IMessage<PVPLobbyRoomJoinReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public PVPLobbyRoomJoinReq(PVPLobbyRoomJoinReq _1)
+	public PVPLobbyRoomJoinReq(PVPLobbyRoomJoinReq p1)
 		: this()
 	{
-		RoomId_ = _1.RoomId_;
-		RoomPwd_ = _1.RoomPwd_;
-		BattleMode_ = _1.BattleMode_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		RoomId_ = p1.RoomId_;
+		RoomPwd_ = p1.RoomPwd_;
+		BattleMode_ = p1.BattleMode_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class PVPLobbyRoomJoinReq : IMessage<PVPLobbyRoomJoinReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PVPLobbyRoomJoinReq);
+		return Equals(p1 as PVPLobbyRoomJoinReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PVPLobbyRoomJoinReq _1)
+	public bool Equals(PVPLobbyRoomJoinReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (RoomId != _1.RoomId)
+		if (RoomId != p1.RoomId)
 		{
 			return false;
 		}
-		if (RoomPwd != _1.RoomPwd)
+		if (RoomPwd != p1.RoomPwd)
 		{
 			return false;
 		}
-		if (BattleMode != _1.BattleMode)
+		if (BattleMode != p1.BattleMode)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class PVPLobbyRoomJoinReq : IMessage<PVPLobbyRoomJoinReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (RoomId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RoomId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RoomId);
 		}
 		if (RoomPwd.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(RoomPwd);
+			p1.WriteRawTag(42);
+			p1.WriteString(RoomPwd);
 		}
 		if (BattleMode != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BattleMode);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BattleMode);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class PVPLobbyRoomJoinReq : IMessage<PVPLobbyRoomJoinReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PVPLobbyRoomJoinReq _1)
+	public void MergeFrom(PVPLobbyRoomJoinReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.RoomId != 0)
+			if (p1.RoomId != 0)
 			{
-				RoomId = _1.RoomId;
+				RoomId = p1.RoomId;
 			}
-			if (_1.RoomPwd.Length != 0)
+			if (p1.RoomPwd.Length != 0)
 			{
-				RoomPwd = _1.RoomPwd;
+				RoomPwd = p1.RoomPwd;
 			}
-			if (_1.BattleMode != 0)
+			if (p1.BattleMode != 0)
 			{
-				BattleMode = _1.BattleMode;
+				BattleMode = p1.BattleMode;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 32u:
-				RoomId = _1.ReadInt32();
+				RoomId = p1.ReadInt32();
 				break;
 			case 42u:
-				RoomPwd = _1.ReadString();
+				RoomPwd = p1.ReadString();
 				break;
 			case 48u:
-				BattleMode = _1.ReadInt32();
+				BattleMode = p1.ReadInt32();
 				break;
 			}
 		}

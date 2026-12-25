@@ -216,22 +216,22 @@ public sealed class ProAppointInfo : IMessage<ProAppointInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public ProAppointInfo(ProAppointInfo _1)
+	public ProAppointInfo(ProAppointInfo p1)
 		: this()
 	{
-		AppointInfoId_ = _1.AppointInfoId_;
-		StartTime_ = _1.StartTime_;
-		LeftCompleteTimeSec_ = _1.LeftCompleteTimeSec_;
-		CompleteTimeSecPerRound_ = _1.CompleteTimeSecPerRound_;
-		LeftRound_ = _1.LeftRound_;
-		TotalRound_ = _1.TotalRound_;
-		CharIds_ = _1.CharIds_.Clone();
-		RewardList_ = _1.RewardList_.Clone();
-		OriginPlayerLevel_ = _1.OriginPlayerLevel_;
-		OriginPlayerExp_ = _1.OriginPlayerExp_;
-		State_ = _1.State_;
-		CompleteRound_ = _1.CompleteRound_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		AppointInfoId_ = p1.AppointInfoId_;
+		StartTime_ = p1.StartTime_;
+		LeftCompleteTimeSec_ = p1.LeftCompleteTimeSec_;
+		CompleteTimeSecPerRound_ = p1.CompleteTimeSecPerRound_;
+		LeftRound_ = p1.LeftRound_;
+		TotalRound_ = p1.TotalRound_;
+		CharIds_ = p1.CharIds_.Clone();
+		RewardList_ = p1.RewardList_.Clone();
+		OriginPlayerLevel_ = p1.OriginPlayerLevel_;
+		OriginPlayerExp_ = p1.OriginPlayerExp_;
+		State_ = p1.State_;
+		CompleteRound_ = p1.CompleteRound_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -241,71 +241,71 @@ public sealed class ProAppointInfo : IMessage<ProAppointInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProAppointInfo);
+		return Equals(p1 as ProAppointInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProAppointInfo _1)
+	public bool Equals(ProAppointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (AppointInfoId != _1.AppointInfoId)
+		if (AppointInfoId != p1.AppointInfoId)
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (LeftCompleteTimeSec != _1.LeftCompleteTimeSec)
+		if (LeftCompleteTimeSec != p1.LeftCompleteTimeSec)
 		{
 			return false;
 		}
-		if (CompleteTimeSecPerRound != _1.CompleteTimeSecPerRound)
+		if (CompleteTimeSecPerRound != p1.CompleteTimeSecPerRound)
 		{
 			return false;
 		}
-		if (LeftRound != _1.LeftRound)
+		if (LeftRound != p1.LeftRound)
 		{
 			return false;
 		}
-		if (TotalRound != _1.TotalRound)
+		if (TotalRound != p1.TotalRound)
 		{
 			return false;
 		}
-		if (!CharIds_.Equals(_1.CharIds_))
+		if (!CharIds_.Equals(p1.CharIds_))
 		{
 			return false;
 		}
-		if (!RewardList_.Equals(_1.RewardList_))
+		if (!RewardList_.Equals(p1.RewardList_))
 		{
 			return false;
 		}
-		if (OriginPlayerLevel != _1.OriginPlayerLevel)
+		if (OriginPlayerLevel != p1.OriginPlayerLevel)
 		{
 			return false;
 		}
-		if (OriginPlayerExp != _1.OriginPlayerExp)
+		if (OriginPlayerExp != p1.OriginPlayerExp)
 		{
 			return false;
 		}
-		if (State != _1.State)
+		if (State != p1.State)
 		{
 			return false;
 		}
-		if (CompleteRound != _1.CompleteRound)
+		if (CompleteRound != p1.CompleteRound)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -368,63 +368,63 @@ public sealed class ProAppointInfo : IMessage<ProAppointInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (AppointInfoId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(AppointInfoId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(AppointInfoId);
 		}
 		if (StartTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(StartTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(StartTime);
 		}
 		if (LeftCompleteTimeSec != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LeftCompleteTimeSec);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LeftCompleteTimeSec);
 		}
 		if (CompleteTimeSecPerRound != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CompleteTimeSecPerRound);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CompleteTimeSecPerRound);
 		}
 		if (LeftRound != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(LeftRound);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(LeftRound);
 		}
 		if (TotalRound != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TotalRound);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TotalRound);
 		}
-		CharIds_.WriteTo(_1, _repeated_CharIds_codec);
-		RewardList_.WriteTo(_1, _repeated_RewardList_codec);
+		CharIds_.WriteTo(p1, _repeated_CharIds_codec);
+		RewardList_.WriteTo(p1, _repeated_RewardList_codec);
 		if (OriginPlayerLevel != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(OriginPlayerLevel);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(OriginPlayerLevel);
 		}
 		if (OriginPlayerExp != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(OriginPlayerExp);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(OriginPlayerExp);
 		}
 		if (State != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(State);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(State);
 		}
 		if (CompleteRound != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(CompleteRound);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(CompleteRound);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -482,103 +482,103 @@ public sealed class ProAppointInfo : IMessage<ProAppointInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProAppointInfo _1)
+	public void MergeFrom(ProAppointInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.AppointInfoId != 0)
+			if (p1.AppointInfoId != 0)
 			{
-				AppointInfoId = _1.AppointInfoId;
+				AppointInfoId = p1.AppointInfoId;
 			}
-			if (_1.StartTime != 0L)
+			if (p1.StartTime != 0L)
 			{
-				StartTime = _1.StartTime;
+				StartTime = p1.StartTime;
 			}
-			if (_1.LeftCompleteTimeSec != 0)
+			if (p1.LeftCompleteTimeSec != 0)
 			{
-				LeftCompleteTimeSec = _1.LeftCompleteTimeSec;
+				LeftCompleteTimeSec = p1.LeftCompleteTimeSec;
 			}
-			if (_1.CompleteTimeSecPerRound != 0)
+			if (p1.CompleteTimeSecPerRound != 0)
 			{
-				CompleteTimeSecPerRound = _1.CompleteTimeSecPerRound;
+				CompleteTimeSecPerRound = p1.CompleteTimeSecPerRound;
 			}
-			if (_1.LeftRound != 0)
+			if (p1.LeftRound != 0)
 			{
-				LeftRound = _1.LeftRound;
+				LeftRound = p1.LeftRound;
 			}
-			if (_1.TotalRound != 0)
+			if (p1.TotalRound != 0)
 			{
-				TotalRound = _1.TotalRound;
+				TotalRound = p1.TotalRound;
 			}
-			CharIds_.Add(_1.CharIds_);
-			RewardList_.Add(_1.RewardList_);
-			if (_1.OriginPlayerLevel != 0)
+			CharIds_.Add(p1.CharIds_);
+			RewardList_.Add(p1.RewardList_);
+			if (p1.OriginPlayerLevel != 0)
 			{
-				OriginPlayerLevel = _1.OriginPlayerLevel;
+				OriginPlayerLevel = p1.OriginPlayerLevel;
 			}
-			if (_1.OriginPlayerExp != 0)
+			if (p1.OriginPlayerExp != 0)
 			{
-				OriginPlayerExp = _1.OriginPlayerExp;
+				OriginPlayerExp = p1.OriginPlayerExp;
 			}
-			if (_1.State != 0)
+			if (p1.State != 0)
 			{
-				State = _1.State;
+				State = p1.State;
 			}
-			if (_1.CompleteRound != 0)
+			if (p1.CompleteRound != 0)
 			{
-				CompleteRound = _1.CompleteRound;
+				CompleteRound = p1.CompleteRound;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				AppointInfoId = _1.ReadInt32();
+				AppointInfoId = p1.ReadInt32();
 				break;
 			case 16u:
-				StartTime = _1.ReadInt64();
+				StartTime = p1.ReadInt64();
 				break;
 			case 24u:
-				LeftCompleteTimeSec = _1.ReadInt32();
+				LeftCompleteTimeSec = p1.ReadInt32();
 				break;
 			case 32u:
-				CompleteTimeSecPerRound = _1.ReadInt32();
+				CompleteTimeSecPerRound = p1.ReadInt32();
 				break;
 			case 40u:
-				LeftRound = _1.ReadInt32();
+				LeftRound = p1.ReadInt32();
 				break;
 			case 48u:
-				TotalRound = _1.ReadInt32();
+				TotalRound = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
-				CharIds_.AddEntriesFrom(_1, _repeated_CharIds_codec);
+				CharIds_.AddEntriesFrom(p1, _repeated_CharIds_codec);
 				break;
 			case 66u:
-				RewardList_.AddEntriesFrom(_1, _repeated_RewardList_codec);
+				RewardList_.AddEntriesFrom(p1, _repeated_RewardList_codec);
 				break;
 			case 72u:
-				OriginPlayerLevel = _1.ReadInt32();
+				OriginPlayerLevel = p1.ReadInt32();
 				break;
 			case 80u:
-				OriginPlayerExp = _1.ReadInt32();
+				OriginPlayerExp = p1.ReadInt32();
 				break;
 			case 88u:
-				State = _1.ReadInt32();
+				State = p1.ReadInt32();
 				break;
 			case 96u:
-				CompleteRound = _1.ReadInt32();
+				CompleteRound = p1.ReadInt32();
 				break;
 			}
 		}

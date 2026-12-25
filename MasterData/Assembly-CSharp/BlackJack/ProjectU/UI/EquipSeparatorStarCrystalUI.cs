@@ -66,20 +66,20 @@ public class EquipSeparatorStarCrystalUI : UIControllerBase
 		SetButtonClickListener("m_godWeaponBtn", OnGodWeaponBtnClick);
 	}
 
-	public void RefreshUI(StaticActor _1)
+	public void RefreshUI(StaticActor p1)
 	{
 		try
 		{
-			m_staticActor = _1;
-			CharDivineWeaponSimpleInfo charDivineWeaponSimpleInfo = _1._0024LoB();
+			m_staticActor = p1;
+			CharDivineWeaponSimpleInfo charDivineWeaponSimpleInfo = p1._0024uOB();
 			bool flag = charDivineWeaponSimpleInfo == null || charDivineWeaponSimpleInfo.UnitIdsForUnlockStarCrystalSlot.Count <= 0;
-			m_godWeaponStateCtrl.SetToUIStateExtra(flag ? "None" : "Normal", true, false);
+			m_godWeaponStateCtrl.SetToUIStateExtra(flag ? "None" : "Normal", p2: true, p3: false);
 			if (flag)
 			{
 				return;
 			}
 			bool flag2 = charDivineWeaponSimpleInfo.SkillUnitLevel > 0;
-			m_godWeaponSlotStateCtrl.SetToUIStateExtra(flag2 ? "Normal" : "Gray", true, false);
+			m_godWeaponSlotStateCtrl.SetToUIStateExtra(flag2 ? "Normal" : "Gray", p2: true, p3: false);
 			m_godWeaponLevelTxt.transform.parent.SetActiveSafely(flag2);
 			m_godWeaponLevelTxt.text = charDivineWeaponSimpleInfo.SkillUnitLevel.ToString();
 			Sprite sprite = null;
@@ -94,7 +94,7 @@ public class EquipSeparatorStarCrystalUI : UIControllerBase
 			}
 			m_godWeaponIcon.sprite = sprite;
 			m_godWeaponGrayIcon.sprite = sprite;
-			CharInstanceStarCrystalInfo charInstanceStarCrystalInfo = _1._0024moB();
+			CharInstanceStarCrystalInfo charInstanceStarCrystalInfo = p1._0024UOB();
 			int num2 = 0;
 			foreach (KeyValuePair<int, int> item in charInstanceStarCrystalInfo.StarCrystalSlot)
 			{
@@ -105,12 +105,12 @@ public class EquipSeparatorStarCrystalUI : UIControllerBase
 					{
 						break;
 					}
-					m_starCrystalCtrlArr[num2++].RefreshView(m_staticActor._0024MIC(), item.Key, item.Value, charDivineWeaponSimpleInfo.UnitIdsForUnlockStarCrystalSlot.Contains(item.Key));
+					m_starCrystalCtrlArr[num2++].RefreshView(m_staticActor._0024IJC(), item.Key, item.Value, charDivineWeaponSimpleInfo.UnitIdsForUnlockStarCrystalSlot.Contains(item.Key));
 				}
 			}
 			for (int i = num2; i < m_starCrystalCtrlArr.Length; i++)
 			{
-				m_starCrystalCtrlArr[i].SetActiveSafely(_1: false);
+				m_starCrystalCtrlArr[i].SetActiveSafely(p2: false);
 			}
 		}
 		catch (Exception ex)
@@ -119,28 +119,28 @@ public class EquipSeparatorStarCrystalUI : UIControllerBase
 		}
 	}
 
-	private PeakArenaHeroDetailsStarCrystalUIController InitStarCrystalCtrl(GameObject _1)
+	private PeakArenaHeroDetailsStarCrystalUIController InitStarCrystalCtrl(GameObject p1)
 	{
-		PeakArenaHeroDetailsStarCrystalUIController peakArenaHeroDetailsStarCrystalUIController = GameObjectUtility.AddControllerToGameObject<PeakArenaHeroDetailsStarCrystalUIController>(_1);
+		PeakArenaHeroDetailsStarCrystalUIController peakArenaHeroDetailsStarCrystalUIController = GameObjectUtility.AddControllerToGameObject<PeakArenaHeroDetailsStarCrystalUIController>(p1);
 		peakArenaHeroDetailsStarCrystalUIController.EventOnIconClick = OnEventStarCrystalClick;
 		return peakArenaHeroDetailsStarCrystalUIController;
 	}
 
-	private void OnEventStarCrystalClick(PeakArenaHeroDetailsStarCrystalUIController _1)
+	private void OnEventStarCrystalClick(PeakArenaHeroDetailsStarCrystalUIController p1)
 	{
-		if (_1.UnitId > 0 && _1.StarCrystalId > 0)
+		if (p1.UnitId > 0 && p1.StarCrystalId > 0)
 		{
-			StarCrystalTipUITask.StartUITask(null, _1.CharId, _1.UnitId, _1.StarCrystalId, ArtifactShowType.Other);
+			StarCrystalTipUITask.StartUITask(null, p1.CharId, p1.UnitId, p1.StarCrystalId, ArtifactShowType.Other);
 		}
 	}
 
-	private void OnGodWeaponBtnClick(UIControllerBase _1)
+	private void OnGodWeaponBtnClick(UIControllerBase p1)
 	{
 		if (m_staticActor == null)
 		{
 			return;
 		}
-		CharDivineWeaponSimpleInfo charDivineWeaponSimpleInfo = m_staticActor._0024LoB();
+		CharDivineWeaponSimpleInfo charDivineWeaponSimpleInfo = m_staticActor._0024uOB();
 		if (charDivineWeaponSimpleInfo != null && charDivineWeaponSimpleInfo.SkillUnitId > 0)
 		{
 			ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = ConfigDataLoader.Instance.GetConfigDataDivineWeaponEnhanceUnitInfo(charDivineWeaponSimpleInfo.SkillUnitId);

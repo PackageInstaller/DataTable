@@ -6,127 +6,127 @@ namespace BlackJack.ProjectU.Common;
 
 public class CommonActorCompWeaponFake : CommonActorCompBase, ICommonActorCompWeapon, ICommonActorComp, ICommonActorWeapon, IBufProvider
 {
-	public CommonActorCompWeaponFake(ICommonActorCompOwner _1)
-		: base(_1)
+	public CommonActorCompWeaponFake(ICommonActorCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public WeaponInstanceInfo _0024hv()
-	{
-		return null;
-	}
-
-	public void _0024Hv()
-	{
-	}
-
-	public void _0024xnC(int _1)
-	{
-	}
-
-	public void _0024XnC()
-	{
-	}
-
-	public void _0024ynC()
-	{
-	}
-
-	public void _0024YnC()
-	{
-	}
-
-	public void _0024qiC()
-	{
-	}
-
-	public void _0024iv(long _1, SoulItemInfo _1)
-	{
-	}
-
-	public void _0024PiC(SoulItemInfo _1)
-	{
-	}
-
-	public int _0024QiC()
-	{
-		return 1;
-	}
-
-	public void _0024Iv(long _1)
-	{
-	}
-
-	public SoulItemInfo _0024znC(long _1)
+	public WeaponInstanceInfo _0024Iv()
 	{
 		return null;
 	}
 
-	public int _0024jv()
+	public void _0024jv()
+	{
+	}
+
+	public void _0024VoC(int p1)
+	{
+	}
+
+	public void _0024woC()
+	{
+	}
+
+	public void _0024WoC()
+	{
+	}
+
+	public void _0024xoC()
+	{
+	}
+
+	public void _0024mjC()
+	{
+	}
+
+	public void _0024Jv(long p1, SoulItemInfo p2)
+	{
+	}
+
+	public void _0024LjC(SoulItemInfo p1)
+	{
+	}
+
+	public int _0024MjC()
 	{
 		return 1;
 	}
 
-	public int _0024ZnC()
+	public void _0024kv(long p1)
+	{
+	}
+
+	public SoulItemInfo _0024XoC(long p1)
+	{
+		return null;
+	}
+
+	public int _0024Kv()
+	{
+		return 1;
+	}
+
+	public int _0024yoC()
 	{
 		return 0;
 	}
 
-	public bool _0024aNC(SoulItemInfo _1, int _1, out int _1)
+	public bool _0024YoC(SoulItemInfo p1, int p2, out int p3)
 	{
-		_1 = int.MinValue;
+		p3 = int.MinValue;
 		return false;
 	}
 
-	public bool _0024ANC(SoulItemInfo _1, int _1, out int _1)
+	public bool _0024zoC(SoulItemInfo p1, int p2, out int p3)
 	{
-		_1 = int.MinValue;
+		p3 = int.MinValue;
 		return false;
 	}
 
-	public void _0024bNC(SoulItemInfo _1, int _1)
+	public void _0024ZoC(SoulItemInfo p1, int p2)
 	{
 	}
 
-	public void _0024BNC(long _1)
+	public void _0024aOC(long p1)
 	{
 	}
 
-	public void _0024cNC(Action _1)
+	public void _0024AOC(Action p1)
 	{
 	}
 
-	public SoulItemInfo[] _0024riC()
+	public SoulItemInfo[] _0024njC()
 	{
 		return new SoulItemInfo[3];
 	}
 
-	public int _0024RiC()
+	public int _0024NjC()
 	{
 		return 0;
 	}
 
-	public ConfigDataWeaponGradeInfo _0024siC()
+	public ConfigDataWeaponGradeInfo _0024ojC()
 	{
 		return null;
 	}
 
-	public ConfigDataWeaponGradeInfo _0024SiC(int _1)
+	public ConfigDataWeaponGradeInfo _0024OjC(int p1)
 	{
 		return null;
 	}
 
-	public bool _0024tiC()
+	public bool _0024pjC()
 	{
 		return false;
 	}
 
-	public BufSrcType _0024KnC()
+	public BufSrcType _0024joC()
 	{
 		return BufSrcType.Weapon;
 	}
 
-	public IEnumerable<int> _0024lnC()
+	public IEnumerable<int> _0024JoC()
 	{
 		return EnumerableEmptyRefs.EmptyInts;
 	}

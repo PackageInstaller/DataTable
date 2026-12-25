@@ -4,14 +4,14 @@ public class SouShenEventStartBattleNetTask : NetWorkTaskBase<SouShenEventStartB
 {
 	private int m_eventId;
 
-	public SouShenEventStartBattleNetTask(int _1)
+	public SouShenEventStartBattleNetTask(int p1)
 	{
-		m_eventId = _1;
+		m_eventId = p1;
 	}
 
 	protected override bool StartNetWorking()
 	{
-		return m_playerContext.SendSouShenBattleStartReq(_1: false, m_eventId, 0);
+		return m_playerContext.SendSouShenBattleStartReq(p1: false, m_eventId, 0);
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -26,11 +26,11 @@ public class SouShenEventStartBattleNetTask : NetWorkTaskBase<SouShenEventStartB
 		m_playerContext.EventOnSouShenBattleStartAck -= OnBattleStartAck;
 	}
 
-	private void OnBattleStartAck(int _1, bool _1, int _1, int _1)
+	private void OnBattleStartAck(int p1, bool p2, int p3, int p4)
 	{
-		if (!_1 && m_eventId == _1)
+		if (!p2 && m_eventId == p3)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

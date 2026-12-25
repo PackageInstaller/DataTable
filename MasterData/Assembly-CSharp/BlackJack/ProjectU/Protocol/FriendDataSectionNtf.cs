@@ -174,20 +174,20 @@ public sealed class FriendDataSectionNtf : IMessage<FriendDataSectionNtf>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public FriendDataSectionNtf(FriendDataSectionNtf _1)
+	public FriendDataSectionNtf(FriendDataSectionNtf p1)
 		: this()
 	{
-		Likes_ = _1.Likes_;
-		GiveRepUsers_ = _1.GiveRepUsers_.Clone();
-		TodayGainRepCount_ = _1.TodayGainRepCount_;
-		RecvRepUsers_ = _1.RecvRepUsers_.Clone();
-		TodayReceiveRepCount_ = _1.TodayReceiveRepCount_;
-		SetInfo_ = ((_1.SetInfo_ != null) ? _1.SetInfo_.Clone() : null);
-		WordsAuspiciousInfo_ = ((_1.WordsAuspiciousInfo_ != null) ? _1.WordsAuspiciousInfo_.Clone() : null);
-		Version_ = _1.Version_;
-		FriendAidCharIds_ = _1.FriendAidCharIds_.Clone();
-		FriendAidDailyReputation_ = _1.FriendAidDailyReputation_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Likes_ = p1.Likes_;
+		GiveRepUsers_ = p1.GiveRepUsers_.Clone();
+		TodayGainRepCount_ = p1.TodayGainRepCount_;
+		RecvRepUsers_ = p1.RecvRepUsers_.Clone();
+		TodayReceiveRepCount_ = p1.TodayReceiveRepCount_;
+		SetInfo_ = ((p1.SetInfo_ != null) ? p1.SetInfo_.Clone() : null);
+		WordsAuspiciousInfo_ = ((p1.WordsAuspiciousInfo_ != null) ? p1.WordsAuspiciousInfo_.Clone() : null);
+		Version_ = p1.Version_;
+		FriendAidCharIds_ = p1.FriendAidCharIds_.Clone();
+		FriendAidDailyReputation_ = p1.FriendAidDailyReputation_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,63 +197,63 @@ public sealed class FriendDataSectionNtf : IMessage<FriendDataSectionNtf>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FriendDataSectionNtf);
+		return Equals(p1 as FriendDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FriendDataSectionNtf _1)
+	public bool Equals(FriendDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Likes != _1.Likes)
+		if (Likes != p1.Likes)
 		{
 			return false;
 		}
-		if (!GiveRepUsers_.Equals(_1.GiveRepUsers_))
+		if (!GiveRepUsers_.Equals(p1.GiveRepUsers_))
 		{
 			return false;
 		}
-		if (TodayGainRepCount != _1.TodayGainRepCount)
+		if (TodayGainRepCount != p1.TodayGainRepCount)
 		{
 			return false;
 		}
-		if (!RecvRepUsers_.Equals(_1.RecvRepUsers_))
+		if (!RecvRepUsers_.Equals(p1.RecvRepUsers_))
 		{
 			return false;
 		}
-		if (TodayReceiveRepCount != _1.TodayReceiveRepCount)
+		if (TodayReceiveRepCount != p1.TodayReceiveRepCount)
 		{
 			return false;
 		}
-		if (!object.Equals(SetInfo, _1.SetInfo))
+		if (!object.Equals(SetInfo, p1.SetInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(WordsAuspiciousInfo, _1.WordsAuspiciousInfo))
+		if (!object.Equals(WordsAuspiciousInfo, p1.WordsAuspiciousInfo))
 		{
 			return false;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!FriendAidCharIds_.Equals(_1.FriendAidCharIds_))
+		if (!FriendAidCharIds_.Equals(p1.FriendAidCharIds_))
 		{
 			return false;
 		}
-		if (FriendAidDailyReputation != _1.FriendAidDailyReputation)
+		if (FriendAidDailyReputation != p1.FriendAidDailyReputation)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -305,49 +305,49 @@ public sealed class FriendDataSectionNtf : IMessage<FriendDataSectionNtf>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Likes != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Likes);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Likes);
 		}
-		GiveRepUsers_.WriteTo(_1, _repeated_GiveRepUsers_codec);
+		GiveRepUsers_.WriteTo(p1, _repeated_GiveRepUsers_codec);
 		if (TodayGainRepCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(TodayGainRepCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(TodayGainRepCount);
 		}
-		RecvRepUsers_.WriteTo(_1, _repeated_RecvRepUsers_codec);
+		RecvRepUsers_.WriteTo(p1, _repeated_RecvRepUsers_codec);
 		if (TodayReceiveRepCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(TodayReceiveRepCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(TodayReceiveRepCount);
 		}
 		if (SetInfo_ != null)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteMessage(SetInfo);
+			p1.WriteRawTag(58);
+			p1.WriteMessage(SetInfo);
 		}
 		if (WordsAuspiciousInfo_ != null)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteMessage(WordsAuspiciousInfo);
+			p1.WriteRawTag(74);
+			p1.WriteMessage(WordsAuspiciousInfo);
 		}
 		if (Version != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(80);
+			p1.WriteUInt32(Version);
 		}
-		FriendAidCharIds_.WriteTo(_1, _repeated_FriendAidCharIds_codec);
+		FriendAidCharIds_.WriteTo(p1, _repeated_FriendAidCharIds_codec);
 		if (FriendAidDailyReputation != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(FriendAidDailyReputation);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(FriendAidDailyReputation);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -394,103 +394,103 @@ public sealed class FriendDataSectionNtf : IMessage<FriendDataSectionNtf>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FriendDataSectionNtf _1)
+	public void MergeFrom(FriendDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Likes != 0)
+		if (p1.Likes != 0)
 		{
-			Likes = _1.Likes;
+			Likes = p1.Likes;
 		}
-		GiveRepUsers_.Add(_1.GiveRepUsers_);
-		if (_1.TodayGainRepCount != 0)
+		GiveRepUsers_.Add(p1.GiveRepUsers_);
+		if (p1.TodayGainRepCount != 0)
 		{
-			TodayGainRepCount = _1.TodayGainRepCount;
+			TodayGainRepCount = p1.TodayGainRepCount;
 		}
-		RecvRepUsers_.Add(_1.RecvRepUsers_);
-		if (_1.TodayReceiveRepCount != 0)
+		RecvRepUsers_.Add(p1.RecvRepUsers_);
+		if (p1.TodayReceiveRepCount != 0)
 		{
-			TodayReceiveRepCount = _1.TodayReceiveRepCount;
+			TodayReceiveRepCount = p1.TodayReceiveRepCount;
 		}
-		if (_1.SetInfo_ != null)
+		if (p1.SetInfo_ != null)
 		{
 			if (SetInfo_ == null)
 			{
 				SetInfo_ = new ProBusinessCardInfoSet();
 			}
-			SetInfo.MergeFrom(_1.SetInfo);
+			SetInfo.MergeFrom(p1.SetInfo);
 		}
-		if (_1.WordsAuspiciousInfo_ != null)
+		if (p1.WordsAuspiciousInfo_ != null)
 		{
 			if (WordsAuspiciousInfo_ == null)
 			{
 				WordsAuspiciousInfo_ = new ProWordsAuspiciousInfo();
 			}
-			WordsAuspiciousInfo.MergeFrom(_1.WordsAuspiciousInfo);
+			WordsAuspiciousInfo.MergeFrom(p1.WordsAuspiciousInfo);
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		FriendAidCharIds_.Add(_1.FriendAidCharIds_);
-		if (_1.FriendAidDailyReputation != 0)
+		FriendAidCharIds_.Add(p1.FriendAidCharIds_);
+		if (p1.FriendAidDailyReputation != 0)
 		{
-			FriendAidDailyReputation = _1.FriendAidDailyReputation;
+			FriendAidDailyReputation = p1.FriendAidDailyReputation;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Likes = _1.ReadUInt32();
+				Likes = p1.ReadUInt32();
 				break;
 			case 18u:
-				GiveRepUsers_.AddEntriesFrom(_1, _repeated_GiveRepUsers_codec);
+				GiveRepUsers_.AddEntriesFrom(p1, _repeated_GiveRepUsers_codec);
 				break;
 			case 24u:
-				TodayGainRepCount = _1.ReadInt32();
+				TodayGainRepCount = p1.ReadInt32();
 				break;
 			case 34u:
-				RecvRepUsers_.AddEntriesFrom(_1, _repeated_RecvRepUsers_codec);
+				RecvRepUsers_.AddEntriesFrom(p1, _repeated_RecvRepUsers_codec);
 				break;
 			case 40u:
-				TodayReceiveRepCount = _1.ReadInt32();
+				TodayReceiveRepCount = p1.ReadInt32();
 				break;
 			case 58u:
 				if (SetInfo_ == null)
 				{
 					SetInfo_ = new ProBusinessCardInfoSet();
 				}
-				_1.ReadMessage(SetInfo_);
+				p1.ReadMessage(SetInfo_);
 				break;
 			case 74u:
 				if (WordsAuspiciousInfo_ == null)
 				{
 					WordsAuspiciousInfo_ = new ProWordsAuspiciousInfo();
 				}
-				_1.ReadMessage(WordsAuspiciousInfo_);
+				p1.ReadMessage(WordsAuspiciousInfo_);
 				break;
 			case 80u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 88u:
 			case 90u:
-				FriendAidCharIds_.AddEntriesFrom(_1, _repeated_FriendAidCharIds_codec);
+				FriendAidCharIds_.AddEntriesFrom(p1, _repeated_FriendAidCharIds_codec);
 				break;
 			case 96u:
-				FriendAidDailyReputation = _1.ReadInt32();
+				FriendAidDailyReputation = p1.ReadInt32();
 				break;
 			}
 		}

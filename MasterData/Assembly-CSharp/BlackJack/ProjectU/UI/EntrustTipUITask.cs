@@ -37,8 +37,8 @@ public class EntrustTipUITask : UITask
 
 	public static EntrustTipUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(EntrustTipUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is EntrustTipUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(EntrustTipUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is EntrustTipUITask result))
 		{
 			Debug.LogError("start EntrustTipUITask error! ");
 			return null;
@@ -46,25 +46,25 @@ public class EntrustTipUITask : UITask
 		return result;
 	}
 
-	public EntrustTipUITask(string _1)
-		: base(_1)
+	public EntrustTipUITask(string p1)
+		: base(p1)
 	{
 		RegisterListener();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
 	}
 
@@ -104,8 +104,8 @@ public class EntrustTipUITask : UITask
 
 	protected override void UpdateView()
 	{
-		int num = GameStaticVar.gamePlayer._0024IJd(2);
-		m_mainCtrl.UpdateView(num);
+		int p = GameStaticVar.gamePlayer._0024KKd(2);
+		m_mainCtrl.UpdateView(p);
 	}
 
 	private void OnCloseEnd()

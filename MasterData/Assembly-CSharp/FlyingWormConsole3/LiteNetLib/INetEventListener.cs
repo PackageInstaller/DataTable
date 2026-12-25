@@ -5,17 +5,17 @@ namespace FlyingWormConsole3.LiteNetLib;
 
 public interface INetEventListener
 {
-	void OnPeerConnected(NetPeer _1);
+	void OnPeerConnected(NetPeer p1);
 
-	void OnPeerDisconnected(NetPeer _1, DisconnectInfo _1);
+	void OnPeerDisconnected(NetPeer p1, DisconnectInfo p2);
 
-	void OnNetworkError(IPEndPoint _1, SocketError _1);
+	void OnNetworkError(IPEndPoint p1, SocketError p2);
 
-	void OnNetworkReceive(NetPeer _1, NetPacketReader _1, DeliveryMethod _1);
+	void OnNetworkReceive(NetPeer p1, NetPacketReader p2, DeliveryMethod p3);
 
-	void OnNetworkReceiveUnconnected(IPEndPoint _1, NetPacketReader _1, UnconnectedMessageType _1);
+	void OnNetworkReceiveUnconnected(IPEndPoint p1, NetPacketReader p2, UnconnectedMessageType p3);
 
-	void OnNetworkLatencyUpdate(NetPeer _1, int _1);
+	void OnNetworkLatencyUpdate(NetPeer p1, int p2);
 
-	void OnConnectionRequest(ConnectionRequest _1);
+	void OnConnectionRequest(ConnectionRequest p1);
 }

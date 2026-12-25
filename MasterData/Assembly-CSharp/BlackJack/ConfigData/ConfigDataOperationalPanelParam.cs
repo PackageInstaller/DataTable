@@ -105,15 +105,15 @@ public sealed class ConfigDataOperationalPanelParam : IMessage<ConfigDataOperati
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataOperationalPanelParam(ConfigDataOperationalPanelParam _1)
+	public ConfigDataOperationalPanelParam(ConfigDataOperationalPanelParam p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RedMark_ = _1.RedMark_;
-		RedMarkParam_ = _1.RedMarkParam_.Clone();
-		PanelClose_ = _1.PanelClose_;
-		TimeShow_ = _1.TimeShow_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RedMark_ = p1.RedMark_;
+		RedMarkParam_ = p1.RedMarkParam_.Clone();
+		PanelClose_ = p1.PanelClose_;
+		TimeShow_ = p1.TimeShow_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ConfigDataOperationalPanelParam : IMessage<ConfigDataOperati
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataOperationalPanelParam);
+		return Equals(p1 as ConfigDataOperationalPanelParam);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataOperationalPanelParam _1)
+	public bool Equals(ConfigDataOperationalPanelParam p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (RedMark != _1.RedMark)
+		if (RedMark != p1.RedMark)
 		{
 			return false;
 		}
-		if (!RedMarkParam_.Equals(_1.RedMarkParam_))
+		if (!RedMarkParam_.Equals(p1.RedMarkParam_))
 		{
 			return false;
 		}
-		if (PanelClose != _1.PanelClose)
+		if (PanelClose != p1.PanelClose)
 		{
 			return false;
 		}
-		if (TimeShow != _1.TimeShow)
+		if (TimeShow != p1.TimeShow)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ConfigDataOperationalPanelParam : IMessage<ConfigDataOperati
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (RedMark != OperationalRedmarkType.OperationalRedmarkType_New)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)RedMark);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)RedMark);
 		}
-		RedMarkParam_.WriteTo(_1, _repeated_RedMarkParam_codec);
+		RedMarkParam_.WriteTo(p1, _repeated_RedMarkParam_codec);
 		if (PanelClose != OperationalPanelCloseType.OperationalPanelCloseType_RewardEnd)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)PanelClose);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)PanelClose);
 		}
 		if (TimeShow != OperationalTimeShowType.OperationalTimeShowType_Show)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)TimeShow);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)TimeShow);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,24 +255,24 @@ public sealed class ConfigDataOperationalPanelParam : IMessage<ConfigDataOperati
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataOperationalPanelParam _1)
+	public void MergeFrom(ConfigDataOperationalPanelParam p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.RedMark != OperationalRedmarkType.OperationalRedmarkType_New)
+		if (p1.RedMark != OperationalRedmarkType.OperationalRedmarkType_New)
 		{
-			RedMark = _1.RedMark;
+			RedMark = p1.RedMark;
 		}
 		if (RedMarkParam_ == CommonFields.DefaultInts)
 		{
 			RedMarkParam_ = CommonFields.TempInts;
-			RedMarkParam_.Add(_1.RedMarkParam_);
+			RedMarkParam_.Add(p1.RedMarkParam_);
 			if (RedMarkParam_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -284,42 +284,42 @@ public sealed class ConfigDataOperationalPanelParam : IMessage<ConfigDataOperati
 		}
 		else
 		{
-			RedMarkParam_.Add(_1.RedMarkParam_);
+			RedMarkParam_.Add(p1.RedMarkParam_);
 		}
-		if (_1.PanelClose != OperationalPanelCloseType.OperationalPanelCloseType_RewardEnd)
+		if (p1.PanelClose != OperationalPanelCloseType.OperationalPanelCloseType_RewardEnd)
 		{
-			PanelClose = _1.PanelClose;
+			PanelClose = p1.PanelClose;
 		}
-		if (_1.TimeShow != OperationalTimeShowType.OperationalTimeShowType_Show)
+		if (p1.TimeShow != OperationalTimeShowType.OperationalTimeShowType_Show)
 		{
-			TimeShow = _1.TimeShow;
+			TimeShow = p1.TimeShow;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				RedMark_ = (OperationalRedmarkType)_1.ReadEnum();
+				RedMark_ = (OperationalRedmarkType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (RedMarkParam_ == CommonFields.DefaultInts)
 				{
 					RedMarkParam_ = CommonFields.TempInts;
-					RedMarkParam_.AddEntriesFrom(_1, _repeated_RedMarkParam_codec);
+					RedMarkParam_.AddEntriesFrom(p1, _repeated_RedMarkParam_codec);
 					if (RedMarkParam_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -331,14 +331,14 @@ public sealed class ConfigDataOperationalPanelParam : IMessage<ConfigDataOperati
 				}
 				else
 				{
-					RedMarkParam_.AddEntriesFrom(_1, _repeated_RedMarkParam_codec);
+					RedMarkParam_.AddEntriesFrom(p1, _repeated_RedMarkParam_codec);
 				}
 				break;
 			case 40u:
-				PanelClose_ = (OperationalPanelCloseType)_1.ReadEnum();
+				PanelClose_ = (OperationalPanelCloseType)p1.ReadEnum();
 				break;
 			case 48u:
-				TimeShow_ = (OperationalTimeShowType)_1.ReadEnum();
+				TimeShow_ = (OperationalTimeShowType)p1.ReadEnum();
 				break;
 			}
 		}

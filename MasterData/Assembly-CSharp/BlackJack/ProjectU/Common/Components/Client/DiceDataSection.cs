@@ -5,11 +5,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class DiceDataSection : DiceDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		DiceDataSectionNtf diceDataSectionNtf = _1 as DiceDataSectionNtf;
-		_0024Kcb((ushort)diceDataSectionNtf.Version, (ushort)diceDataSectionNtf.Version);
+		DiceDataSectionNtf diceDataSectionNtf = p1 as DiceDataSectionNtf;
+		_0024PCb((ushort)diceDataSectionNtf.Version, (ushort)diceDataSectionNtf.Version);
 		m_diceInfo.ActivityId = diceDataSectionNtf.ActivityId;
 		m_diceInfo.FreeCount = diceDataSectionNtf.FreeCount;
 		m_diceInfo.CurrentSlot = diceDataSectionNtf.CurrentSlot;

@@ -15,11 +15,11 @@ public class BackFlowActivityDailySignGetRewardNetTask : NetWorkTaskBase
 
 	public List<BagItem> RewardItems { get; private set; }
 
-	public BackFlowActivityDailySignGetRewardNetTask(ConfigDataBackFlowActivity _1, ActivityParam _1)
-		: base(10f, true, false)
+	public BackFlowActivityDailySignGetRewardNetTask(ConfigDataBackFlowActivity p1, ActivityParam p2)
+		: base(10f, p2: true, p3: false)
 	{
-		m_activityInfo = _1;
-		m_activityMissionItemInfo = _1;
+		m_activityInfo = p1;
+		m_activityMissionItemInfo = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -48,15 +48,15 @@ public class BackFlowActivityDailySignGetRewardNetTask : NetWorkTaskBase
 		LBBackFlowOperationalActivityBase backFlowActivityBase = OperateBackFlowUtil.GetBackFlowActivityBase();
 		if (projectUPlayerContext != null && missionIndex >= 0 && backFlowActivityBase != null)
 		{
-			flag |= projectUPlayerContext.SendBackFlowActivityDailySignReq(backFlowActivityBase._0024PIe(), missionIndex + 1);
+			flag |= projectUPlayerContext.SendBackFlowActivityDailySignReq(backFlowActivityBase._0024Eke(), missionIndex + 1);
 		}
 		return flag;
 	}
 
-	private void OnOperationalActivityGainRewardAck(int _1, int _1, List<BagItem> _1)
+	private void OnOperationalActivityGainRewardAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		RewardItems = _1;
+		Result = p1;
+		RewardItems = p3;
 		OnTransactionComplete();
 	}
 }

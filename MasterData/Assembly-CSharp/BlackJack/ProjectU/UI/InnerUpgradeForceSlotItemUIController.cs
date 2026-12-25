@@ -70,24 +70,24 @@ public class InnerUpgradeForceSlotItemUIController : MonoBehaviour
 		transform.GetComponent<Button>().onClick.AddListener(OnBtnClick);
 	}
 
-	public void SetSlotPrefab(Transform _1, Transform _1, Transform _1, Transform _1)
+	public void SetSlotPrefab(Transform p1, Transform p2, Transform p3, Transform p4)
 	{
-		m_availableEffectPrefab = _1;
-		m_completeEffectPrefab = _1;
-		m_resultEffectPrefab = _1;
-		m_failPrefab = _1;
+		m_availableEffectPrefab = p1;
+		m_completeEffectPrefab = p2;
+		m_resultEffectPrefab = p3;
+		m_failPrefab = p4;
 	}
 
-	public void UpdateView(int _1, int _1, ENInnerUpgradeForceUnitUIState _1, int _1)
+	public void UpdateView(int p1, int p2, ENInnerUpgradeForceUnitUIState p3, int p4)
 	{
-		m_charId = _1;
-		m_slotId = _1;
-		m_state = _1;
+		m_charId = p1;
+		m_slotId = p2;
+		m_state = p3;
 		string text = string.Empty;
 		InnerForceRefinedUnitInfo unitInfo = UnitInfo;
-		m_availableDummy.SetActiveSafely(_1 == ENInnerUpgradeForceUnitUIState.Available);
-		m_completeDummy.SetActiveSafely(_1 == ENInnerUpgradeForceUnitUIState.Complete);
-		switch (_1)
+		m_availableDummy.SetActiveSafely(p3 == ENInnerUpgradeForceUnitUIState.Available);
+		m_completeDummy.SetActiveSafely(p3 == ENInnerUpgradeForceUnitUIState.Complete);
+		switch (p3)
 		{
 		case ENInnerUpgradeForceUnitUIState.Available:
 			if (m_availableDummy.childCount < 1)
@@ -109,7 +109,7 @@ public class InnerUpgradeForceSlotItemUIController : MonoBehaviour
 			break;
 		}
 		}
-		switch (_1)
+		switch (p3)
 		{
 		case ENInnerUpgradeForceUnitUIState.Available:
 		case ENInnerUpgradeForceUnitUIState.Complete:
@@ -124,25 +124,25 @@ public class InnerUpgradeForceSlotItemUIController : MonoBehaviour
 		{
 			m_stateCtrl.SetToUIStateExtra(text);
 		}
-		gameObject.SetActiveSafely(_1 != ENInnerUpgradeForceUnitUIState.Hide);
+		gameObject.SetActiveSafely(p3 != ENInnerUpgradeForceUnitUIState.Hide);
 		if (unitInfo == null || unitInfo.Config == null)
 		{
 			return;
 		}
-		Select(unitInfo.SlotId == _1);
-		if (_1 != ENInnerUpgradeForceUnitUIState.Hide && _1 != ENInnerUpgradeForceUnitUIState.CantReach)
+		Select(unitInfo.SlotId == p4);
+		if (p3 != ENInnerUpgradeForceUnitUIState.Hide && p3 != ENInnerUpgradeForceUnitUIState.CantReach)
 		{
-			string text2 = Rarity2UIState(unitInfo.Config.Rarity);
-			m_iconColorCtrl.SetToUIStateExtra(text2);
-			m_bgColorCtrl.SetToUIStateExtra(text2);
+			string p5 = Rarity2UIState(unitInfo.Config.Rarity);
+			m_iconColorCtrl.SetToUIStateExtra(p5);
+			m_bgColorCtrl.SetToUIStateExtra(p5);
 		}
 		m_icon.sprite = AssetUtility.GetSprite(unitInfo.Config.Icon);
 		m_icon.SetNativeSize();
-		m_rateTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerForceSuccessRate), unitInfo.SuccessPercentage);
+		m_rateTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerForceSuccessRate), unitInfo.SuccessPercentage);
 		StringBuilder stringBuilder = new StringBuilder();
 		if (unitInfo.Config.InnerForcePoint > 0)
 		{
-			stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerForce)).Append("+").Append("<size=40>" + unitInfo.Config.InnerForcePoint + "</size>");
+			stringBuilder.Append(ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerForce)).Append("+").Append("<size=40>" + unitInfo.Config.InnerForcePoint + "</size>");
 		}
 		int count = unitInfo.Config.Properties.Count;
 		bool flag = count > 0;
@@ -153,8 +153,8 @@ public class InnerUpgradeForceSlotItemUIController : MonoBehaviour
 		for (int i = 0; i < count; i++)
 		{
 			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)unitInfo.Config.Properties.get_Item(i).Id);
-			flag &= CharacterInnerUIUtil.IsInnerForcePropertyMax(_1, unitInfo.Config.Properties.get_Item(i).Id);
-			stringBuilder.Append(ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey));
+			flag &= CharacterInnerUIUtil.IsInnerForcePropertyMax(p1, unitInfo.Config.Properties.get_Item(i).Id);
+			stringBuilder.Append(ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey));
 			stringBuilder.Append("+");
 			stringBuilder.Append("<size=40>" + unitInfo.Config.Properties.get_Item(i).Value + "</size>");
 			if (i != count - 1)
@@ -166,13 +166,13 @@ public class InnerUpgradeForceSlotItemUIController : MonoBehaviour
 		m_descCtrl.SetToUIStateExtra(flag ? "Grey" : "Normal");
 	}
 
-	public void GetActiveEffects(List<UIPlayingEffectInfo> _1, bool _1 = true)
+	public void GetActiveEffects(List<UIPlayingEffectInfo> p1, bool p2 = true)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		Select(_1: false);
+		Select(p1: false);
 		InnerForceRefinedUnitInfo unitInfo = UnitInfo;
 		if (unitInfo != null && unitInfo.IsLight)
 		{
@@ -183,7 +183,7 @@ public class InnerUpgradeForceSlotItemUIController : MonoBehaviour
 			CommonUIStateController component = m_resultDummy.GetChild(0).GetComponent<CommonUIStateController>();
 			if (null != component)
 			{
-				_1.Add(new UIPlayingEffectInfo(component, IsTopItem() ? "TopSuccess" : "Success", false, true));
+				p1.Add(new UIPlayingEffectInfo(component, IsTopItem() ? "TopSuccess" : "Success", p3: false, p4: true));
 			}
 		}
 		else
@@ -195,14 +195,14 @@ public class InnerUpgradeForceSlotItemUIController : MonoBehaviour
 			CommonUIStateController component2 = m_failDummy.GetChild(0).GetComponent<CommonUIStateController>();
 			if (null != component2)
 			{
-				_1.Add(new UIPlayingEffectInfo(component2, "Fail", false, true));
+				p1.Add(new UIPlayingEffectInfo(component2, "Fail", p3: false, p4: true));
 			}
 		}
 	}
 
-	public void Select(bool _1)
+	public void Select(bool p1)
 	{
-		m_rateTxt.transform.parent.SetActiveSafely(_1);
+		m_rateTxt.transform.parent.SetActiveSafely(p1);
 	}
 
 	private bool IsSelect()
@@ -228,18 +228,18 @@ public class InnerUpgradeForceSlotItemUIController : MonoBehaviour
 		return transform.parent.GetSiblingIndex() == transform.parent.parent.childCount - 1;
 	}
 
-	private string Rarity2UIState(Rarity _1)
+	private string Rarity2UIState(Rarity p1)
 	{
 		string result = "Green";
-		if (_1 == Rarity.Rarity_R)
+		if (p1 == Rarity.Rarity_R)
 		{
 			result = "Blue";
 		}
-		if (_1 == Rarity.Rarity_SR)
+		if (p1 == Rarity.Rarity_SR)
 		{
 			result = "Yellow";
 		}
-		if (_1 == Rarity.Rarity_SSR)
+		if (p1 == Rarity.Rarity_SSR)
 		{
 			result = "Colorfull";
 		}

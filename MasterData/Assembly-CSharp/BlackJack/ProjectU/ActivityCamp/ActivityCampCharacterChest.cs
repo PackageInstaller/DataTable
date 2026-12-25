@@ -33,19 +33,19 @@ public class ActivityCampCharacterChest : ActivityCampCharacter
 		{
 			componentInChildren.enabled = false;
 		}
-		RefreshState(_1: true);
+		RefreshState(p1: true);
 		UpdateNoticeHud(0f);
 	}
 
-	public void SetHud(GameObject _1)
+	public void SetHud(GameObject p1)
 	{
-		m_NoticeHud = _1;
-		RefreshState(_1: true);
+		m_NoticeHud = p1;
+		RefreshState(p1: true);
 	}
 
 	public override void OnInteraction()
 	{
-		if (!ActivityCampMapTask.Instance.CanInteractionWithScene(_1: true))
+		if (!ActivityCampMapTask.Instance.CanInteractionWithScene(p1: true))
 		{
 			return;
 		}
@@ -69,15 +69,15 @@ public class ActivityCampCharacterChest : ActivityCampCharacter
 
 	private IEnumerator OnenUICoroutine()
 	{
-		UIManager.Instance.GlobalUIInputEnable("ActivityCamp", _1: false);
-		ActivityCampMapTask.Instance.LockInteraction(_1: true);
+		UIManager.Instance.GlobalUIInputEnable("ActivityCamp", p2: false);
+		ActivityCampMapTask.Instance.LockInteraction(p1: true);
 		PlayAnimation("Open");
 		yield return new WaitForSeconds(0.5f);
 		OpenUI();
 		yield return new WaitForSeconds(0.5f);
 		PlayAnimation("Idle");
-		ActivityCampMapTask.Instance.LockInteraction(_1: false);
-		UIManager.Instance.GlobalUIInputEnable("ActivityCamp", _1: true);
+		ActivityCampMapTask.Instance.LockInteraction(p1: false);
+		UIManager.Instance.GlobalUIInputEnable("ActivityCamp", p2: true);
 	}
 
 	public void OpenUI()
@@ -102,23 +102,23 @@ public class ActivityCampCharacterChest : ActivityCampCharacter
 		return XianJianCollectionUITask.HasNewCollection(OperationalActivityType.OperationalActivityType_XianJian);
 	}
 
-	public override void Update(float _1)
+	public override void Update(float p1)
 	{
-		base.Update(_1);
-		m_fRefreshTimer += _1;
+		base.Update(p1);
+		m_fRefreshTimer += p1;
 		if (m_fRefreshTimer > 5f)
 		{
-			RefreshState(_1: false);
+			RefreshState(p1: false);
 			m_fRefreshTimer = 0f;
 		}
-		UpdateNoticeHud(_1);
+		UpdateNoticeHud(p1);
 	}
 
-	public void UpdateNoticeHud(float _1)
+	public void UpdateNoticeHud(float p1)
 	{
 		if (m_NoticeHud == null || ActivityCampMapTask.Instance == null || ActivityCampMapTask.Instance.CampCamera == null)
 		{
-			if (_1 == 0f)
+			if (p1 == 0f)
 			{
 				bUpdateNoticeHudImm = true;
 			}
@@ -130,7 +130,7 @@ public class ActivityCampCharacterChest : ActivityCampCharacter
 				return;
 			}
 			Vector3 vector;
-			if (_1 != 0f && !bUpdateNoticeHudImm)
+			if (p1 != 0f && !bUpdateNoticeHudImm)
 			{
 				float num = 0.02f;
 				float num2 = 0.001f;
@@ -144,7 +144,7 @@ public class ActivityCampCharacterChest : ActivityCampCharacter
 							m_lerptimer = 0.2f;
 						}
 						vector = Vector3.Lerp(m_lastposition, HudRoot.position, 0.2f);
-						m_lerptimer -= _1;
+						m_lerptimer -= p1;
 					}
 					else
 					{
@@ -184,7 +184,7 @@ public class ActivityCampCharacterChest : ActivityCampCharacter
 		}
 	}
 
-	public void RefreshState(bool _1)
+	public void RefreshState(bool p1)
 	{
 		if (!(m_NoticeHud == null))
 		{

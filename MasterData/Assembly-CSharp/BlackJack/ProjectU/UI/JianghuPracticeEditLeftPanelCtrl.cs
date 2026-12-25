@@ -31,21 +31,21 @@ public class JianghuPracticeEditLeftPanelCtrl : UIControllerBase
 		m_condsCtrl = GameObjectUtility.AddControllerToGameObject<JianghuPracticeEventCondPanelUICtrl>(m_listPanel);
 		m_herosCtrl = GameObjectUtility.AddControllerToGameObject<JianghuPracticeEventHeroListUICtrl>(m_heroListPanel);
 		m_herosCtrl.actionAfterActorClick += OnActorSelectionChanged;
-		Singleton<EventManager>.Instance._0024RNb<ConfigDataCliqueChallengeEventInfo, JianghuPracticeEditEventHeroGroupCtrl, List<CliqueChallengeEventInfo>>(EventID.JianghuPracticeRightPanelEventChangeClicked, OnRightPanelEventChangeClickedEvent);
-		Singleton<EventManager>.Instance._0024qNb(EventID.JianghuPracticeRightPanelEventCancelClicked, RefreshEmpty);
+		Singleton<EventManager>.Instance._0024Xob<ConfigDataCliqueChallengeEventInfo, JianghuPracticeEditEventHeroGroupCtrl, List<CliqueChallengeEventInfo>>(EventID.JianghuPracticeRightPanelEventChangeClicked, OnRightPanelEventChangeClickedEvent);
+		Singleton<EventManager>.Instance._0024wob(EventID.JianghuPracticeRightPanelEventCancelClicked, RefreshEmpty);
 	}
 
 	public void UnRegisterListener()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.JianghuPracticeRightPanelEventCancelClicked, RefreshEmpty);
-		Singleton<EventManager>.Instance._0024uNb<ConfigDataCliqueChallengeEventInfo, JianghuPracticeEditEventHeroGroupCtrl, List<CliqueChallengeEventInfo>>(EventID.JianghuPracticeRightPanelEventChangeClicked, OnRightPanelEventChangeClickedEvent);
+		Singleton<EventManager>.Instance._0024Yob(EventID.JianghuPracticeRightPanelEventCancelClicked, RefreshEmpty);
+		Singleton<EventManager>.Instance._0024aOb<ConfigDataCliqueChallengeEventInfo, JianghuPracticeEditEventHeroGroupCtrl, List<CliqueChallengeEventInfo>>(EventID.JianghuPracticeRightPanelEventChangeClicked, OnRightPanelEventChangeClickedEvent);
 		m_herosCtrl.UnRegisterListener();
 	}
 
-	public void UpdateDefaultView(JianghuPracticeDataModel _1)
+	public void UpdateDefaultView(JianghuPracticeDataModel p1)
 	{
 		m_condsCtrl.RefreshState("Empty");
-		m_model = _1;
+		m_model = p1;
 	}
 
 	public void RefreshEmpty()
@@ -53,21 +53,21 @@ public class JianghuPracticeEditLeftPanelCtrl : UIControllerBase
 		m_condsCtrl.RefreshState("Empty");
 	}
 
-	public void UpdateView(ConfigDataCliqueChallengeEventInfo _1, JianghuPracticeEditEventHeroGroupCtrl _1)
+	public void UpdateView(ConfigDataCliqueChallengeEventInfo p1, JianghuPracticeEditEventHeroGroupCtrl p2)
 	{
-		m_herosCtrl.RefreshList(_1, m_model, _1, m_model.GetCliqueChallengeOccupiedHeros(m_eventsCache, new List<int> { _1.ID }));
-		m_condsCtrl.UpdateView(_1, m_model, m_eventsCache);
+		m_herosCtrl.RefreshList(p2, m_model, p1, m_model.GetCliqueChallengeOccupiedHeros(m_eventsCache, new List<int> { p1.ID }));
+		m_condsCtrl.UpdateView(p1, m_model, m_eventsCache);
 	}
 
-	private void OnRightPanelEventChangeClickedEvent(ConfigDataCliqueChallengeEventInfo _1, JianghuPracticeEditEventHeroGroupCtrl _1, List<CliqueChallengeEventInfo> _1)
+	private void OnRightPanelEventChangeClickedEvent(ConfigDataCliqueChallengeEventInfo p1, JianghuPracticeEditEventHeroGroupCtrl p2, List<CliqueChallengeEventInfo> p3)
 	{
 		m_condsCtrl.RefreshState("Normal");
-		m_eventsCache = _1;
-		UpdateView(_1, _1);
+		m_eventsCache = p3;
+		UpdateView(p1, p2);
 	}
 
-	private void OnActorSelectionChanged(List<int> _1)
+	private void OnActorSelectionChanged(List<int> p1)
 	{
-		m_condsCtrl.SwitchCondItemStatus(_1);
+		m_condsCtrl.SwitchCondItemStatus(p1);
 	}
 }

@@ -12,8 +12,8 @@ public class ActionProcessFacilitieVanish : ActionProcess
 
 	public VanishType m_vanishType;
 
-	public ActionProcessFacilitieVanish(int _1)
-		: base(_1)
+	public ActionProcessFacilitieVanish(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_FacilitieVanish;
 	}

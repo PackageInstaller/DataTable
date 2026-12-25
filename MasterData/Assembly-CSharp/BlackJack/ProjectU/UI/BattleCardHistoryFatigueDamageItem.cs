@@ -38,14 +38,14 @@ public class BattleCardHistoryFatigueDamageItem : UIControllerBase
 		cardHistoryCardIconItemRoot = BattleSouShenHandItemRootUI.Create(m_cardItemDummy.transform);
 	}
 
-	public void RefreshUI(CardRecord _1)
+	public void RefreshUI(CardRecord p1)
 	{
-		m_cardRecord = _1;
+		m_cardRecord = p1;
 		cardHistoryCardIconItemRoot.SetAsFatigueDamageCard();
-		m_friendOrEnemyUIState.SetToUIStateExtra((_1.ControllerId == Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId) ? "Friend" : "Enemy", true);
+		m_friendOrEnemyUIState.SetToUIStateExtra((p1.ControllerId == Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId) ? "Friend" : "Enemy", p2: true);
 		m_cardNameText.text = StringTableId.StringTableId_BattleCardFatigueDamage.GetString();
 		m_friendImageColorWeakness.ChangeSprite();
 		m_desScrollView.ScrollToTop();
-		m_skillDecText.text = string.Format(StringTableId.StringTableId_BattleCardFatigueDamageDesc.GetString(), _1.P1.ToString());
+		m_skillDecText.text = string.Format(StringTableId.StringTableId_BattleCardFatigueDamageDesc.GetString(), p1.P1.ToString());
 	}
 }

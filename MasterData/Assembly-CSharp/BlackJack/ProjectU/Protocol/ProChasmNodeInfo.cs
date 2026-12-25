@@ -95,14 +95,14 @@ public sealed class ProChasmNodeInfo : IMessage<ProChasmNodeInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public ProChasmNodeInfo(ProChasmNodeInfo _1)
+	public ProChasmNodeInfo(ProChasmNodeInfo p1)
 		: this()
 	{
-		NodeId_ = _1.NodeId_;
-		IsCompleted_ = _1.IsCompleted_;
-		BossKillerUserId_ = _1.BossKillerUserId_;
-		CompletedTime_ = _1.CompletedTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		NodeId_ = p1.NodeId_;
+		IsCompleted_ = p1.IsCompleted_;
+		BossKillerUserId_ = p1.BossKillerUserId_;
+		CompletedTime_ = p1.CompletedTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProChasmNodeInfo : IMessage<ProChasmNodeInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProChasmNodeInfo);
+		return Equals(p1 as ProChasmNodeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProChasmNodeInfo _1)
+	public bool Equals(ProChasmNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (NodeId != _1.NodeId)
+		if (NodeId != p1.NodeId)
 		{
 			return false;
 		}
-		if (IsCompleted != _1.IsCompleted)
+		if (IsCompleted != p1.IsCompleted)
 		{
 			return false;
 		}
-		if (BossKillerUserId != _1.BossKillerUserId)
+		if (BossKillerUserId != p1.BossKillerUserId)
 		{
 			return false;
 		}
-		if (CompletedTime != _1.CompletedTime)
+		if (CompletedTime != p1.CompletedTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProChasmNodeInfo : IMessage<ProChasmNodeInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (NodeId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(NodeId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(NodeId);
 		}
 		if (IsCompleted)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsCompleted);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsCompleted);
 		}
 		if (BossKillerUserId.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(BossKillerUserId);
+			p1.WriteRawTag(26);
+			p1.WriteString(BossKillerUserId);
 		}
 		if (CompletedTime != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(CompletedTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(CompletedTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProChasmNodeInfo : IMessage<ProChasmNodeInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProChasmNodeInfo _1)
+	public void MergeFrom(ProChasmNodeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.NodeId != 0)
+			if (p1.NodeId != 0)
 			{
-				NodeId = _1.NodeId;
+				NodeId = p1.NodeId;
 			}
-			if (_1.IsCompleted)
+			if (p1.IsCompleted)
 			{
-				IsCompleted = _1.IsCompleted;
+				IsCompleted = p1.IsCompleted;
 			}
-			if (_1.BossKillerUserId.Length != 0)
+			if (p1.BossKillerUserId.Length != 0)
 			{
-				BossKillerUserId = _1.BossKillerUserId;
+				BossKillerUserId = p1.BossKillerUserId;
 			}
-			if (_1.CompletedTime != 0L)
+			if (p1.CompletedTime != 0L)
 			{
-				CompletedTime = _1.CompletedTime;
+				CompletedTime = p1.CompletedTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				NodeId = _1.ReadInt32();
+				NodeId = p1.ReadInt32();
 				break;
 			case 16u:
-				IsCompleted = _1.ReadBool();
+				IsCompleted = p1.ReadBool();
 				break;
 			case 26u:
-				BossKillerUserId = _1.ReadString();
+				BossKillerUserId = p1.ReadString();
 				break;
 			case 32u:
-				CompletedTime = _1.ReadInt64();
+				CompletedTime = p1.ReadInt64();
 				break;
 			}
 		}

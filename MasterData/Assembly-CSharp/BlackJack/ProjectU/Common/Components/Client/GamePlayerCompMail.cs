@@ -5,49 +5,49 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompMail : GamePlayerCompMailBase, IGamePlayerCompMail, IGamePlayerMail, IGamePlayerMailBase, IGamePlayerCompMailBase, IGamePlayerComp
 {
-	public GamePlayerCompMail(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompMail(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public void _0024tXd(List<Mail> _1)
+	public void _0024vYd(List<Mail> p1)
 	{
 		m_dcBase.ClearInitedData();
-		foreach (Mail item in _1)
+		foreach (Mail item in p1)
 		{
 			m_dcBase.AddMail(item);
 		}
-		_0024AzB();
+		_0024mZB();
 	}
 
-	public void _0024TXd()
+	public void _0024VYd()
 	{
 		foreach (Mail mail in m_dcBase.GetMails())
 		{
-			if (_0024GxD(mail.InstanceId, out var _))
+			if (_0024IyD(mail.InstanceId, out var _))
 			{
-				_0024hxD(mail.InstanceId);
+				_0024jyD(mail.InstanceId);
 			}
 		}
 	}
 
-	public bool _0024uXd(out int _1)
+	public bool _0024wYd(out int p1)
 	{
 		foreach (Mail mail in m_dcBase.GetMails())
 		{
-			if (_0024GxD(mail.InstanceId, out var _))
+			if (_0024IyD(mail.InstanceId, out var _))
 			{
-				_1 = 0;
+				p1 = 0;
 				return true;
 			}
 		}
-		_1 = 3806;
+		p1 = 3806;
 		return false;
 	}
 
-	public void _0024UXd(List<ulong> _1)
+	public void _0024WYd(List<ulong> p1)
 	{
-		foreach (ulong item in _1)
+		foreach (ulong item in p1)
 		{
 			m_dcBase.RemoveMail(item);
 		}

@@ -52,12 +52,12 @@ public class FaBaoDescUIItemController : UIControllerBase
 	[AutoBind("./Third/IncreaseGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_thirdIncreaseGroup;
 
-	public void ShowItem(ConfigDataFaBaoCarry _1, int _1, int _1, bool _1 = false)
+	public void ShowItem(ConfigDataFaBaoCarry p1, int p2, int p3, bool p4 = false)
 	{
-		m_carryInfo = _1;
-		m_hasNum = _1;
-		m_totalNum = _1;
-		m_isCur = _1;
+		m_carryInfo = p1;
+		m_hasNum = p2;
+		m_totalNum = p3;
+		m_isCur = p4;
 		ShowInternal();
 	}
 
@@ -91,9 +91,9 @@ public class FaBaoDescUIItemController : UIControllerBase
 		if (unlockConds.Count > 0)
 		{
 			int num = 0;
-			foreach (IFaBaoActor item in GameStaticVar.gamePlayer._0024wsD())
+			foreach (IFaBaoActor item in GameStaticVar.gamePlayer._0024ytD())
 			{
-				if (item._0024sNC() >= unlockConds.get_Item(0).P2)
+				if (item._0024QOC() >= unlockConds.get_Item(0).P2)
 				{
 					num++;
 				}

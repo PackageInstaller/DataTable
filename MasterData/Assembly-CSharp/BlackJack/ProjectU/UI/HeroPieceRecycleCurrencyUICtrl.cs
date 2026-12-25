@@ -91,17 +91,17 @@ public class HeroPieceRecycleCurrencyUICtrl : UIControllerBase
 		m_heroPiecePool.Deactive();
 	}
 
-	public void ShowUI(bool _1 = true)
+	public void ShowUI(bool p1 = true)
 	{
 		m_bagPieceItem.Clear();
 		m_heroPiecePool.Deactive();
-		List<int> list = GameStaticVar.gamePlayer._0024ttd().ToList();
+		List<int> list = GameStaticVar.gamePlayer._0024vud().ToList();
 		foreach (int item in list)
 		{
-			int num = ConfigDataBagInfo.CharFragmentID2CharID.get_Item(item);
-			if (!(ConfigDataLoader.Instance.GetConfigDataCharacterStarGrowInfo(num).Rarity != "SSR"))
+			int p2 = ConfigDataBagInfo.CharFragmentID2CharID.get_Item(item);
+			if (!(ConfigDataLoader.Instance.GetConfigDataCharacterStarGrowInfo(p2).Rarity != "SSR"))
 			{
-				BagItem bagItem = GameStaticVar.gamePlayer._0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, item);
+				BagItem bagItem = GameStaticVar.gamePlayer._0024liD<BagItem>(ItemType.ItemType_CharacterFragment, item);
 				if (bagItem != null)
 				{
 					m_bagPieceItem.Add(bagItem);
@@ -115,7 +115,7 @@ public class HeroPieceRecycleCurrencyUICtrl : UIControllerBase
 		{
 			HeroPieceItemUICtrl heroPieceItemUICtrl = m_heroPiecePool.Allocate();
 			heroPieceItemUICtrl.Init(heroPieceItemUICtrl);
-			heroPieceItemUICtrl.ShowHeroPiece(item2.m_itemId, item2.m_count, _1: false);
+			heroPieceItemUICtrl.ShowHeroPiece(item2.m_itemId, item2.m_count, p3: false);
 			heroPieceItemUICtrl.SetGrey(item2.m_count < MIN_CHOOSE_PIECE_COUNT);
 			heroPieceItemUICtrl.EventOnUIItemClick = OnItemClick;
 		}
@@ -125,34 +125,34 @@ public class HeroPieceRecycleCurrencyUICtrl : UIControllerBase
 		UpdateBtnState();
 		m_currencyIcon.SetSpriteSafely(UIUtility.GetItemIcon(30, ItemType.ItemType_Currency));
 		m_emptyState.SetActiveSafely(list.Count <= 0);
-		m_modState.SetToUIStateExtra("ShiZhiChen", true);
-		if (_1)
+		m_modState.SetToUIStateExtra("ShiZhiChen", p2: true);
+		if (p1)
 		{
 			m_commonUIState.SetToUIStateExtra("Show");
 		}
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_commonUIState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_commonUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}
 
-	private void OnItemClick(UIControllerBase _1)
+	private void OnItemClick(UIControllerBase p1)
 	{
-		m_chooseItemCtrl = _1 as HeroPieceItemUICtrl;
+		m_chooseItemCtrl = p1 as HeroPieceItemUICtrl;
 		if (m_chooseItemCtrl == null)
 		{
 			return;
 		}
 		if (m_chooseItemCtrl.IsSelected)
 		{
-			m_chooseItemCtrl.SetSelect(_1: false);
+			m_chooseItemCtrl.SetSelect(p1: false);
 			m_chooseItemCtrl = null;
 		}
 		else
@@ -180,12 +180,12 @@ public class HeroPieceRecycleCurrencyUICtrl : UIControllerBase
 		if (m_chooseItemCtrl == null)
 		{
 			m_costCountText.SetTextSafely("0/0");
-			m_costPieceIcon.SetActiveSafely(_1: false);
+			m_costPieceIcon.SetActiveSafely(p2: false);
 		}
 		else
 		{
 			m_costCountText.SetTextSafely($"{m_exchangeCount * EXCHANGE_BATCH_COUNT}/{m_chooseItemCtrl.PieceCount}");
-			m_costPieceIcon.SetActiveSafely(_1: true);
+			m_costPieceIcon.SetActiveSafely(p2: true);
 		}
 		m_txtCount.SetTextSafely(m_exchangeCount * EXCHANGE_BATCH_COUNT);
 	}
@@ -209,9 +209,9 @@ public class HeroPieceRecycleCurrencyUICtrl : UIControllerBase
 
 	private void OnExchangeBtnClick()
 	{
-		new DustOfTimeRecycleHeroPieceNetTask(m_chooseItemCtrl.miPieceID, m_exchangeCount).Send((DustOfTimeRecycleHeroPieceNetTask dustOfTimeRecycleHeroPieceNetTask) =>
+		new DustOfTimeRecycleHeroPieceNetTask(m_chooseItemCtrl.miPieceID, m_exchangeCount).Send((DustOfTimeRecycleHeroPieceNetTask p1) =>
 		{
-			if (dustOfTimeRecycleHeroPieceNetTask.Result == 0)
+			if (p1.Result == 0)
 			{
 				ShowRewardUITask.StartUITask(new List<BagItem>
 				{
@@ -219,10 +219,10 @@ public class HeroPieceRecycleCurrencyUICtrl : UIControllerBase
 					{
 						m_type = ItemType.ItemType_Currency,
 						m_itemId = 30,
-						m_count = (int)dustOfTimeRecycleHeroPieceNetTask.ExchangeCurrencyCount
+						m_count = (int)p1.ExchangeCurrencyCount
 					}
 				});
-				ShowUI(_1: false);
+				ShowUI(p1: false);
 			}
 		});
 	}

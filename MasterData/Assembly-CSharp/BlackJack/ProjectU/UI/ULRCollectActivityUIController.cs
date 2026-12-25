@@ -40,30 +40,30 @@ public class ULRCollectActivityUIController : UIControllerBase
 	{
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
-		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
+		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(p1);
 		m_pvButton.SetActiveSafely(configDataUnrealSeaSetting.Video != 0);
 	}
 
-	public void UpdateRedPoint(int _1, int _1, bool _1)
+	public void UpdateRedPoint(int p1, int p2, bool p3)
 	{
-		bool flag = false;
-		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
+		bool p4 = false;
+		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(p2);
 		for (int i = configDataUnrealSeaSetting.StartID; i <= configDataUnrealSeaSetting.EndID; i++)
 		{
-			if (ULRCollectLevelUtils.HasRedPoint(_1, i, _1))
+			if (ULRCollectLevelUtils.HasRedPoint(p1, i, p3))
 			{
-				flag = true;
+				p4 = true;
 				break;
 			}
 		}
-		m_readButtonRedPoint.SetActiveSafely(flag);
-		m_storeButtonRedPoint.SetActiveSafely(StrangeMazeUtil.HasExchangeNewGood(_1));
+		m_readButtonRedPoint.SetActiveSafely(p4);
+		m_storeButtonRedPoint.SetActiveSafely(StrangeMazeUtil.HasExchangeNewGood(p1));
 	}
 }

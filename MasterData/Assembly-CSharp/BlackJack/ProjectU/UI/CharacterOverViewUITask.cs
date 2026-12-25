@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CharacterOverViewUITask(string _1) : UITask(_1)
+public class CharacterOverViewUITask(string p1) : UITask(p1)
 {
 	private LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -45,24 +45,24 @@ public class CharacterOverViewUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CharacterOverViewUITask StartUITask(CharacterShowInfo _1, bool _1)
+	public static CharacterOverViewUITask StartUITask(CharacterShowInfo p1, bool p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CharacterOverViewUITask).Name);
-		uIIntentCustom.SetParam("CharacterShowInfo", _1);
-		uIIntentCustom.SetParam("isFromList", _1);
+		uIIntentCustom.SetParam("CharacterShowInfo", p1);
+		uIIntentCustom.SetParam("isFromList", p2);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as CharacterOverViewUITask;
 	}
 
-	public static void SetHeroOverViewUITaskParams(Vector2 _1, Vector2 _1, float _1 = 0f)
+	public static void SetHeroOverViewUITaskParams(Vector2 p1, Vector2 p2, float p3 = 0f)
 	{
-		m_bgSizeDelta = _1;
-		m_bgScale = _1;
-		m_animTime = _1;
+		m_bgSizeDelta = p1;
+		m_bgScale = p2;
+		m_animTime = p3;
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_characterShowInfo = uIIntentCustom.GetClassParam<CharacterShowInfo>("CharacterShowInfo");
 			m_isFromList = uIIntentCustom.GetStructParam<bool>("isFromList");
@@ -100,16 +100,16 @@ public class CharacterOverViewUITask(string _1) : UITask(_1)
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void UpdateView()
@@ -131,7 +131,7 @@ public class CharacterOverViewUITask(string _1) : UITask(_1)
 			Pause();
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.CreateClosePanelState(m_isFromList), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateClosePanelState(m_isFromList), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 		});

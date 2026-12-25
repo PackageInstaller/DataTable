@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class MidAutumnActivityEntryUITask(string _1) : ActivityEntryUITaskBase(typeof(MidAutumnActivityEntryUITask).Name)
+public class MidAutumnActivityEntryUITask(string p1) : ActivityEntryUITaskBase(typeof(MidAutumnActivityEntryUITask).Name)
 {
 	private static MidAutumnActivityEntryUITask m_instance;
 
@@ -53,13 +53,13 @@ public class MidAutumnActivityEntryUITask(string _1) : ActivityEntryUITaskBase(t
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static MidAutumnActivityEntryUITask StartUITask(int _1, Action _1)
+	public static MidAutumnActivityEntryUITask StartUITask(int p1, Action p2)
 	{
 		WorldMapTask.StopTask();
 		CampMapTask.StopTask();
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(MidAutumnActivityEntryUITask).Name);
-		uIIntentCustom.SetParam("EntryId", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, _1: true, _1: false, _1) is MidAutumnActivityEntryUITask result))
+		uIIntentCustom.SetParam("EntryId", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true, p3: false, p2) is MidAutumnActivityEntryUITask result))
 		{
 			Debug.LogError("start MidAutumnActivityEntryUITask error! ");
 			return null;
@@ -67,23 +67,23 @@ public class MidAutumnActivityEntryUITask(string _1) : ActivityEntryUITaskBase(t
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_instance = this;
 		AudioPlayUtility.ExitCurrentUIAndUnmuteEnvSound();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ShowScene(_1: true);
+		ShowScene(p1: true);
 		AudioPlayUtility.ExitCurrentUIAndUnmuteEnvSound();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnPause()
 	{
-		ShowScene(_1: false);
+		ShowScene(p1: false);
 		base.OnPause();
 	}
 
@@ -93,9 +93,9 @@ public class MidAutumnActivityEntryUITask(string _1) : ActivityEntryUITaskBase(t
 		m_instance = null;
 	}
 
-	public override void ShowScene(bool _1)
+	public override void ShowScene(bool p1)
 	{
-		base.ShowScene(_1);
+		base.ShowScene(p1);
 	}
 
 	protected override void OnTick()
@@ -104,7 +104,7 @@ public class MidAutumnActivityEntryUITask(string _1) : ActivityEntryUITaskBase(t
 		UpdateTitlePos(Time.deltaTime);
 	}
 
-	protected void UpdateTitlePos(float _1)
+	protected void UpdateTitlePos(float p1)
 	{
 		if (m_sceneCtrl == null)
 		{
@@ -121,7 +121,7 @@ public class MidAutumnActivityEntryUITask(string _1) : ActivityEntryUITaskBase(t
 			ActivityEntryFunDesc activityEntryFunDesc = funDesc.Find((ActivityEntryFunDesc activityEntryFunDesc2) => activityEntryFunDesc2.m_functionType == (int)ctrl.m_funType);
 			if (activityEntryFunDesc != null)
 			{
-				ctrl.UpdateItemPos(_1, m_sceneCtrl.CampCamera, activityEntryFunDesc.gameObject, 0f);
+				ctrl.UpdateItemPos(p1, m_sceneCtrl.CampCamera, activityEntryFunDesc.gameObject, 0f);
 			}
 		}
 	}
@@ -156,13 +156,13 @@ public class MidAutumnActivityEntryUITask(string _1) : ActivityEntryUITaskBase(t
 		}
 	}
 
-	private void MainCtrl_OnEventFunType(GameFunctionType _1)
+	private void MainCtrl_OnEventFunType(GameFunctionType p1)
 	{
-		if (!MidAutumnActivityUtils.CanActivityGameFunOpen(_1, _1: true))
+		if (!MidAutumnActivityUtils.CanActivityGameFunOpen(p1, p2: true))
 		{
 			return;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case GameFunctionType.GameFunctionType_ExchangeStore:
 			StartStore();
@@ -171,11 +171,11 @@ public class MidAutumnActivityEntryUITask(string _1) : ActivityEntryUITaskBase(t
 			MidAutumnActivityUtils.OpenWebActivity(MidAutumnActivityVersion.OB19);
 			return;
 		}
-		WindowJumpIntent windowJumpIntent = new WindowJumpIntent
+		WindowJumpIntent p2 = new WindowJumpIntent
 		{
 			m_prevIntent = CurrentIntent
 		};
-		if (WindowJump.JumpTo(_1, windowJumpIntent, true) && _1 != GameFunctionType.GameFunctionType_WebActivityJump)
+		if (WindowJump.JumpTo(p1, p2, p3: true) && p1 != GameFunctionType.GameFunctionType_WebActivityJump)
 		{
 			Pause();
 		}
@@ -199,35 +199,35 @@ public class MidAutumnActivityEntryUITask(string _1) : ActivityEntryUITaskBase(t
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			UIProcess uIProcess = m_mainCtrl.CreateUIProcess();
-			PlayUIProcess(uIProcess);
+			UIProcess p = m_mainCtrl.CreateUIProcess();
+			PlayUIProcess(p);
 			Singleton<HappeningManager>.Instance.NextHappeningStep();
 		}
 		m_mainCtrl.ShowView();
 		MidAutumnActivityUtils.UpdateRedPoint(MidAutumnActivityVersion.OB19);
 	}
 
-	private void EventOnClose(UIControllerBase _1)
+	private void EventOnClose(UIControllerBase p1)
 	{
 		Stop();
 		CommonUITask.Instance.EnterCamp();
 	}
 
-	private void OnShowMission(UIControllerBase _1)
+	private void OnShowMission(UIControllerBase p1)
 	{
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_UnrealSea);
 		if (activityInfo != null)
 		{
-			int num = activityInfo._0024pIe();
-			UnRealSeaManualUITask_V4.StartUITask(CurrentIntent, num);
+			int p2 = activityInfo._0024eke();
+			UnRealSeaManualUITask_V4.StartUITask(CurrentIntent, p2);
 			Pause();
 		}
 	}
 
-	public UnRealSeaManualUITask_V4 OpenUnRealSea(int _1, int _1 = 0)
+	public UnRealSeaManualUITask_V4 OpenUnRealSea(int p1, int p2 = 0)
 	{
 		Pause();
-		return UnRealSeaManualUITask_V4.StartUITask(CurrentIntent, _1, _1);
+		return UnRealSeaManualUITask_V4.StartUITask(CurrentIntent, p1, p2);
 	}
 
 	public void EventOnLoadingEnd()

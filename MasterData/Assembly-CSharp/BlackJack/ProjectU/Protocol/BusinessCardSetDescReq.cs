@@ -44,11 +44,11 @@ public sealed class BusinessCardSetDescReq : IMessage<BusinessCardSetDescReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public BusinessCardSetDescReq(BusinessCardSetDescReq _1)
+	public BusinessCardSetDescReq(BusinessCardSetDescReq p1)
 		: this()
 	{
-		Desc_ = _1.Desc_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Desc_ = p1.Desc_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class BusinessCardSetDescReq : IMessage<BusinessCardSetDescReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BusinessCardSetDescReq);
+		return Equals(p1 as BusinessCardSetDescReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BusinessCardSetDescReq _1)
+	public bool Equals(BusinessCardSetDescReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Desc != _1.Desc)
+		if (Desc != p1.Desc)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class BusinessCardSetDescReq : IMessage<BusinessCardSetDescReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Desc.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(Desc);
+			p1.WriteRawTag(10);
+			p1.WriteString(Desc);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class BusinessCardSetDescReq : IMessage<BusinessCardSetDescReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BusinessCardSetDescReq _1)
+	public void MergeFrom(BusinessCardSetDescReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Desc.Length != 0)
+			if (p1.Desc.Length != 0)
 			{
-				Desc = _1.Desc;
+				Desc = p1.Desc;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				Desc = _1.ReadString();
+				Desc = p1.ReadString();
 			}
 		}
 	}

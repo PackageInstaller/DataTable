@@ -12,8 +12,8 @@ public class BattleStatWithCondForActorInfo : BattleStatWithCondBaseInfo
 
 	public int m_facilitieState;
 
-	public BattleStatWithCondForActorInfo(int _1)
-		: base(_1)
+	public BattleStatWithCondForActorInfo(int p1)
+		: base(p1)
 	{
 	}
 

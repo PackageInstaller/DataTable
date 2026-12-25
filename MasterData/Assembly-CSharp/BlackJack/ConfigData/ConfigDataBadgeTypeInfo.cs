@@ -26,7 +26,7 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 
 	public const int SubTypesFieldNumber = 4;
 
-	private static readonly FieldCodec<BadgeType> _repeated_SubTypes_codec = FieldCodec.ForEnum(34u, (BadgeType result) => (int)result, (int result) => (BadgeType)result);
+	private static readonly FieldCodec<BadgeType> _repeated_SubTypes_codec = FieldCodec.ForEnum(34u, (BadgeType p1) => (int)p1, (int p1) => (BadgeType)p1);
 
 	private RepeatedField<BadgeType> SubTypes_ = CommonFields.DefaultBadgeTypes;
 
@@ -202,7 +202,7 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 		}
 	}
 
-	public string GrowName => ConfigDataUtils._0024MGb(GrowNameStrKey);
+	public string GrowName => ConfigDataUtils._0024Shb(GrowNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string CampaignNameStrKey
@@ -217,7 +217,7 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 		}
 	}
 
-	public string CampaignName => ConfigDataUtils._0024MGb(CampaignNameStrKey);
+	public string CampaignName => ConfigDataUtils._0024Shb(CampaignNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ArenaNameStrKey
@@ -232,7 +232,7 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 		}
 	}
 
-	public string ArenaName => ConfigDataUtils._0024MGb(ArenaNameStrKey);
+	public string ArenaName => ConfigDataUtils._0024Shb(ArenaNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string CollectionNameStrKey
@@ -247,7 +247,7 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 		}
 	}
 
-	public string CollectionName => ConfigDataUtils._0024MGb(CollectionNameStrKey);
+	public string CollectionName => ConfigDataUtils._0024Shb(CollectionNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ActivityNameStrKey
@@ -262,7 +262,7 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 		}
 	}
 
-	public string ActivityName => ConfigDataUtils._0024MGb(ActivityNameStrKey);
+	public string ActivityName => ConfigDataUtils._0024Shb(ActivityNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBadgeTypeInfo()
@@ -270,25 +270,25 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBadgeTypeInfo(ConfigDataBadgeTypeInfo _1)
+	public ConfigDataBadgeTypeInfo(ConfigDataBadgeTypeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MissionSets_ = _1.MissionSets_.Clone();
-		SubTypes_ = _1.SubTypes_.Clone();
-		BadgeList_ = _1.BadgeList_.Clone();
-		TotalBadge_ = _1.TotalBadge_;
-		TotalPrizeSSR_ = _1.TotalPrizeSSR_;
-		TotalPrizeSR_ = _1.TotalPrizeSR_;
-		TotalPrizeR_ = _1.TotalPrizeR_;
-		TotalPrizeN_ = _1.TotalPrizeN_;
-		MonthGap_ = _1.MonthGap_;
-		GrowNameStrKey_ = _1.GrowNameStrKey_;
-		CampaignNameStrKey_ = _1.CampaignNameStrKey_;
-		ArenaNameStrKey_ = _1.ArenaNameStrKey_;
-		CollectionNameStrKey_ = _1.CollectionNameStrKey_;
-		ActivityNameStrKey_ = _1.ActivityNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MissionSets_ = p1.MissionSets_.Clone();
+		SubTypes_ = p1.SubTypes_.Clone();
+		BadgeList_ = p1.BadgeList_.Clone();
+		TotalBadge_ = p1.TotalBadge_;
+		TotalPrizeSSR_ = p1.TotalPrizeSSR_;
+		TotalPrizeSR_ = p1.TotalPrizeSR_;
+		TotalPrizeR_ = p1.TotalPrizeR_;
+		TotalPrizeN_ = p1.TotalPrizeN_;
+		MonthGap_ = p1.MonthGap_;
+		GrowNameStrKey_ = p1.GrowNameStrKey_;
+		CampaignNameStrKey_ = p1.CampaignNameStrKey_;
+		ArenaNameStrKey_ = p1.ArenaNameStrKey_;
+		CollectionNameStrKey_ = p1.CollectionNameStrKey_;
+		ActivityNameStrKey_ = p1.ActivityNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -298,83 +298,83 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBadgeTypeInfo);
+		return Equals(p1 as ConfigDataBadgeTypeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBadgeTypeInfo _1)
+	public bool Equals(ConfigDataBadgeTypeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!MissionSets_.Equals(_1.MissionSets_))
+		if (!MissionSets_.Equals(p1.MissionSets_))
 		{
 			return false;
 		}
-		if (!SubTypes_.Equals(_1.SubTypes_))
+		if (!SubTypes_.Equals(p1.SubTypes_))
 		{
 			return false;
 		}
-		if (!BadgeList_.Equals(_1.BadgeList_))
+		if (!BadgeList_.Equals(p1.BadgeList_))
 		{
 			return false;
 		}
-		if (TotalBadge != _1.TotalBadge)
+		if (TotalBadge != p1.TotalBadge)
 		{
 			return false;
 		}
-		if (TotalPrizeSSR != _1.TotalPrizeSSR)
+		if (TotalPrizeSSR != p1.TotalPrizeSSR)
 		{
 			return false;
 		}
-		if (TotalPrizeSR != _1.TotalPrizeSR)
+		if (TotalPrizeSR != p1.TotalPrizeSR)
 		{
 			return false;
 		}
-		if (TotalPrizeR != _1.TotalPrizeR)
+		if (TotalPrizeR != p1.TotalPrizeR)
 		{
 			return false;
 		}
-		if (TotalPrizeN != _1.TotalPrizeN)
+		if (TotalPrizeN != p1.TotalPrizeN)
 		{
 			return false;
 		}
-		if (MonthGap != _1.MonthGap)
+		if (MonthGap != p1.MonthGap)
 		{
 			return false;
 		}
-		if (GrowNameStrKey != _1.GrowNameStrKey)
+		if (GrowNameStrKey != p1.GrowNameStrKey)
 		{
 			return false;
 		}
-		if (CampaignNameStrKey != _1.CampaignNameStrKey)
+		if (CampaignNameStrKey != p1.CampaignNameStrKey)
 		{
 			return false;
 		}
-		if (ArenaNameStrKey != _1.ArenaNameStrKey)
+		if (ArenaNameStrKey != p1.ArenaNameStrKey)
 		{
 			return false;
 		}
-		if (CollectionNameStrKey != _1.CollectionNameStrKey)
+		if (CollectionNameStrKey != p1.CollectionNameStrKey)
 		{
 			return false;
 		}
-		if (ActivityNameStrKey != _1.ActivityNameStrKey)
+		if (ActivityNameStrKey != p1.ActivityNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -446,74 +446,74 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		MissionSets_.WriteTo(_1, _repeated_MissionSets_codec);
-		SubTypes_.WriteTo(_1, _repeated_SubTypes_codec);
-		BadgeList_.WriteTo(_1, _repeated_BadgeList_codec);
+		MissionSets_.WriteTo(p1, _repeated_MissionSets_codec);
+		SubTypes_.WriteTo(p1, _repeated_SubTypes_codec);
+		BadgeList_.WriteTo(p1, _repeated_BadgeList_codec);
 		if (TotalBadge != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TotalBadge);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TotalBadge);
 		}
 		if (TotalPrizeSSR != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(TotalPrizeSSR);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(TotalPrizeSSR);
 		}
 		if (TotalPrizeSR != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(TotalPrizeSR);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(TotalPrizeSR);
 		}
 		if (TotalPrizeR != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(TotalPrizeR);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(TotalPrizeR);
 		}
 		if (TotalPrizeN != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(TotalPrizeN);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(TotalPrizeN);
 		}
 		if (MonthGap != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(MonthGap);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(MonthGap);
 		}
 		if (GrowNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(GrowNameStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(GrowNameStrKey);
 		}
 		if (CampaignNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(CampaignNameStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(CampaignNameStrKey);
 		}
 		if (ArenaNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(ArenaNameStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(ArenaNameStrKey);
 		}
 		if (CollectionNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(CollectionNameStrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(CollectionNameStrKey);
 		}
 		if (ActivityNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(ActivityNameStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(ActivityNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -580,20 +580,20 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBadgeTypeInfo _1)
+	public void MergeFrom(ConfigDataBadgeTypeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (MissionSets_ == CommonFields.DefaultInts)
 		{
 			MissionSets_ = CommonFields.TempInts;
-			MissionSets_.Add(_1.MissionSets_);
+			MissionSets_.Add(p1.MissionSets_);
 			if (MissionSets_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -605,12 +605,12 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 		}
 		else
 		{
-			MissionSets_.Add(_1.MissionSets_);
+			MissionSets_.Add(p1.MissionSets_);
 		}
 		if (SubTypes_ == CommonFields.DefaultBadgeTypes)
 		{
 			SubTypes_ = CommonFields.TempBadgeTypes;
-			SubTypes_.Add(_1.SubTypes_);
+			SubTypes_.Add(p1.SubTypes_);
 			if (SubTypes_.Count != 0)
 			{
 				CommonFields.TempBadgeTypes = new RepeatedField<BadgeType>();
@@ -622,12 +622,12 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 		}
 		else
 		{
-			SubTypes_.Add(_1.SubTypes_);
+			SubTypes_.Add(p1.SubTypes_);
 		}
 		if (BadgeList_ == CommonFields.DefaultInts)
 		{
 			BadgeList_ = CommonFields.TempInts;
-			BadgeList_.Add(_1.BadgeList_);
+			BadgeList_.Add(p1.BadgeList_);
 			if (BadgeList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -639,75 +639,75 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 		}
 		else
 		{
-			BadgeList_.Add(_1.BadgeList_);
+			BadgeList_.Add(p1.BadgeList_);
 		}
-		if (_1.TotalBadge != 0)
+		if (p1.TotalBadge != 0)
 		{
-			TotalBadge = _1.TotalBadge;
+			TotalBadge = p1.TotalBadge;
 		}
-		if (_1.TotalPrizeSSR != 0)
+		if (p1.TotalPrizeSSR != 0)
 		{
-			TotalPrizeSSR = _1.TotalPrizeSSR;
+			TotalPrizeSSR = p1.TotalPrizeSSR;
 		}
-		if (_1.TotalPrizeSR != 0)
+		if (p1.TotalPrizeSR != 0)
 		{
-			TotalPrizeSR = _1.TotalPrizeSR;
+			TotalPrizeSR = p1.TotalPrizeSR;
 		}
-		if (_1.TotalPrizeR != 0)
+		if (p1.TotalPrizeR != 0)
 		{
-			TotalPrizeR = _1.TotalPrizeR;
+			TotalPrizeR = p1.TotalPrizeR;
 		}
-		if (_1.TotalPrizeN != 0)
+		if (p1.TotalPrizeN != 0)
 		{
-			TotalPrizeN = _1.TotalPrizeN;
+			TotalPrizeN = p1.TotalPrizeN;
 		}
-		if (_1.MonthGap != 0)
+		if (p1.MonthGap != 0)
 		{
-			MonthGap = _1.MonthGap;
+			MonthGap = p1.MonthGap;
 		}
-		if (_1.GrowNameStrKey.Length != 0)
+		if (p1.GrowNameStrKey.Length != 0)
 		{
-			GrowNameStrKey = _1.GrowNameStrKey;
+			GrowNameStrKey = p1.GrowNameStrKey;
 		}
-		if (_1.CampaignNameStrKey.Length != 0)
+		if (p1.CampaignNameStrKey.Length != 0)
 		{
-			CampaignNameStrKey = _1.CampaignNameStrKey;
+			CampaignNameStrKey = p1.CampaignNameStrKey;
 		}
-		if (_1.ArenaNameStrKey.Length != 0)
+		if (p1.ArenaNameStrKey.Length != 0)
 		{
-			ArenaNameStrKey = _1.ArenaNameStrKey;
+			ArenaNameStrKey = p1.ArenaNameStrKey;
 		}
-		if (_1.CollectionNameStrKey.Length != 0)
+		if (p1.CollectionNameStrKey.Length != 0)
 		{
-			CollectionNameStrKey = _1.CollectionNameStrKey;
+			CollectionNameStrKey = p1.CollectionNameStrKey;
 		}
-		if (_1.ActivityNameStrKey.Length != 0)
+		if (p1.ActivityNameStrKey.Length != 0)
 		{
-			ActivityNameStrKey = _1.ActivityNameStrKey;
+			ActivityNameStrKey = p1.ActivityNameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (MissionSets_ == CommonFields.DefaultInts)
 				{
 					MissionSets_ = CommonFields.TempInts;
-					MissionSets_.AddEntriesFrom(_1, _repeated_MissionSets_codec);
+					MissionSets_.AddEntriesFrom(p1, _repeated_MissionSets_codec);
 					if (MissionSets_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -719,7 +719,7 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 				}
 				else
 				{
-					MissionSets_.AddEntriesFrom(_1, _repeated_MissionSets_codec);
+					MissionSets_.AddEntriesFrom(p1, _repeated_MissionSets_codec);
 				}
 				break;
 			case 32u:
@@ -727,7 +727,7 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 				if (SubTypes_ == CommonFields.DefaultBadgeTypes)
 				{
 					SubTypes_ = CommonFields.TempBadgeTypes;
-					SubTypes_.AddEntriesFrom(_1, _repeated_SubTypes_codec);
+					SubTypes_.AddEntriesFrom(p1, _repeated_SubTypes_codec);
 					if (SubTypes_.Count != 0)
 					{
 						CommonFields.TempBadgeTypes = new RepeatedField<BadgeType>();
@@ -739,7 +739,7 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 				}
 				else
 				{
-					SubTypes_.AddEntriesFrom(_1, _repeated_SubTypes_codec);
+					SubTypes_.AddEntriesFrom(p1, _repeated_SubTypes_codec);
 				}
 				break;
 			case 40u:
@@ -747,7 +747,7 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 				if (BadgeList_ == CommonFields.DefaultInts)
 				{
 					BadgeList_ = CommonFields.TempInts;
-					BadgeList_.AddEntriesFrom(_1, _repeated_BadgeList_codec);
+					BadgeList_.AddEntriesFrom(p1, _repeated_BadgeList_codec);
 					if (BadgeList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -759,41 +759,41 @@ public sealed class ConfigDataBadgeTypeInfo : IMessage<ConfigDataBadgeTypeInfo>,
 				}
 				else
 				{
-					BadgeList_.AddEntriesFrom(_1, _repeated_BadgeList_codec);
+					BadgeList_.AddEntriesFrom(p1, _repeated_BadgeList_codec);
 				}
 				break;
 			case 48u:
-				TotalBadge = _1.ReadInt32();
+				TotalBadge = p1.ReadInt32();
 				break;
 			case 56u:
-				TotalPrizeSSR = _1.ReadInt32();
+				TotalPrizeSSR = p1.ReadInt32();
 				break;
 			case 64u:
-				TotalPrizeSR = _1.ReadInt32();
+				TotalPrizeSR = p1.ReadInt32();
 				break;
 			case 72u:
-				TotalPrizeR = _1.ReadInt32();
+				TotalPrizeR = p1.ReadInt32();
 				break;
 			case 80u:
-				TotalPrizeN = _1.ReadInt32();
+				TotalPrizeN = p1.ReadInt32();
 				break;
 			case 88u:
-				MonthGap = _1.ReadInt32();
+				MonthGap = p1.ReadInt32();
 				break;
 			case 98u:
-				GrowNameStrKey = string.Intern(_1.ReadString());
+				GrowNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				CampaignNameStrKey = string.Intern(_1.ReadString());
+				CampaignNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				ArenaNameStrKey = string.Intern(_1.ReadString());
+				ArenaNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				CollectionNameStrKey = string.Intern(_1.ReadString());
+				CollectionNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				ActivityNameStrKey = string.Intern(_1.ReadString());
+				ActivityNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

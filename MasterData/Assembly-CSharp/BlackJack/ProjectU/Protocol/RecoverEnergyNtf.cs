@@ -95,14 +95,14 @@ public sealed class RecoverEnergyNtf : IMessage<RecoverEnergyNtf>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public RecoverEnergyNtf(RecoverEnergyNtf _1)
+	public RecoverEnergyNtf(RecoverEnergyNtf p1)
 		: this()
 	{
-		Energy_ = _1.Energy_;
-		BoxEnergy_ = _1.BoxEnergy_;
-		FlushTime_ = _1.FlushTime_;
-		BoxFlush_ = _1.BoxFlush_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Energy_ = p1.Energy_;
+		BoxEnergy_ = p1.BoxEnergy_;
+		FlushTime_ = p1.FlushTime_;
+		BoxFlush_ = p1.BoxFlush_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class RecoverEnergyNtf : IMessage<RecoverEnergyNtf>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as RecoverEnergyNtf);
+		return Equals(p1 as RecoverEnergyNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(RecoverEnergyNtf _1)
+	public bool Equals(RecoverEnergyNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Energy != _1.Energy)
+		if (Energy != p1.Energy)
 		{
 			return false;
 		}
-		if (BoxEnergy != _1.BoxEnergy)
+		if (BoxEnergy != p1.BoxEnergy)
 		{
 			return false;
 		}
-		if (FlushTime != _1.FlushTime)
+		if (FlushTime != p1.FlushTime)
 		{
 			return false;
 		}
-		if (BoxFlush != _1.BoxFlush)
+		if (BoxFlush != p1.BoxFlush)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class RecoverEnergyNtf : IMessage<RecoverEnergyNtf>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Energy != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Energy);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Energy);
 		}
 		if (BoxEnergy != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BoxEnergy);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BoxEnergy);
 		}
 		if (FlushTime != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(FlushTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(FlushTime);
 		}
 		if (BoxFlush)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(BoxFlush);
+			p1.WriteRawTag(32);
+			p1.WriteBool(BoxFlush);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class RecoverEnergyNtf : IMessage<RecoverEnergyNtf>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(RecoverEnergyNtf _1)
+	public void MergeFrom(RecoverEnergyNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Energy != 0)
+			if (p1.Energy != 0)
 			{
-				Energy = _1.Energy;
+				Energy = p1.Energy;
 			}
-			if (_1.BoxEnergy != 0)
+			if (p1.BoxEnergy != 0)
 			{
-				BoxEnergy = _1.BoxEnergy;
+				BoxEnergy = p1.BoxEnergy;
 			}
-			if (_1.FlushTime != 0L)
+			if (p1.FlushTime != 0L)
 			{
-				FlushTime = _1.FlushTime;
+				FlushTime = p1.FlushTime;
 			}
-			if (_1.BoxFlush)
+			if (p1.BoxFlush)
 			{
-				BoxFlush = _1.BoxFlush;
+				BoxFlush = p1.BoxFlush;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Energy = _1.ReadInt32();
+				Energy = p1.ReadInt32();
 				break;
 			case 16u:
-				BoxEnergy = _1.ReadInt32();
+				BoxEnergy = p1.ReadInt32();
 				break;
 			case 24u:
-				FlushTime = _1.ReadInt64();
+				FlushTime = p1.ReadInt64();
 				break;
 			case 32u:
-				BoxFlush = _1.ReadBool();
+				BoxFlush = p1.ReadBool();
 				break;
 			}
 		}

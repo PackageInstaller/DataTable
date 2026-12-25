@@ -29,20 +29,20 @@ public sealed class CharacterWeaponItemUIController : UIControllerBase
 	[AutoBind("./Detail/StarGroup", AutoBindAttribute.InitState.Inactive, false)]
 	public GameObject m_itemStarGroup;
 
-	public void ShowInfo(ConfigDataWeaponGradeInfo _1)
+	public void ShowInfo(ConfigDataWeaponGradeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("in CharacterWeaponIconUIController, get window error !");
 			return;
 		}
-		m_weaponConf = _1;
+		m_weaponConf = p1;
 		ShowIconInternal();
 	}
 
-	public void ShowFrame(bool _1)
+	public void ShowFrame(bool p1)
 	{
-		m_maskImage.gameObject.SetActiveSafely(_1);
+		m_maskImage.gameObject.SetActiveSafely(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -52,11 +52,11 @@ public sealed class CharacterWeaponItemUIController : UIControllerBase
 
 	private void ShowIconInternal()
 	{
-		m_iconNumText.gameObject.SetActiveSafely(_1: false);
+		m_iconNumText.gameObject.SetActiveSafely(p2: false);
 		string itemFrame = UIUtility.GetItemFrame(m_weaponConf.Rarity);
 		m_qualityImage.sprite = AssetUtility.GetSprite(itemFrame);
 		m_iconImage.sprite = AssetUtility.GetSprite(m_weaponConf.Icon);
-		m_emptyObj.SetActiveSafely(_1: false);
-		ShowFrame(_1: false);
+		m_emptyObj.SetActiveSafely(p2: false);
+		ShowFrame(p1: false);
 	}
 }

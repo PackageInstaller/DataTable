@@ -14,13 +14,13 @@ public class JiuRuTowerAffixInfoItemUIController : UIControllerBase
 	[AutoBind("./DetailText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_descText;
 
-	public void UpdateItem(int _1, JiuruTowerType _1 = JiuruTowerType.JiuruTowerType_Unknow)
+	public void UpdateItem(int p1, JiuruTowerType p2 = JiuruTowerType.JiuruTowerType_Unknow)
 	{
-		ConfigDataJiuruAffixInfo configDataJiuruAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuruAffixInfo(_1);
+		ConfigDataJiuruAffixInfo configDataJiuruAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuruAffixInfo(p1);
 		ConfigDataJiuruTowerInfo configDataJiuruTowerInfo;
-		if (_1 != JiuruTowerType.JiuruTowerType_Unknow)
+		if (p2 != JiuruTowerType.JiuruTowerType_Unknow)
 		{
-			configDataJiuruTowerInfo = ((configDataJiuruAffixInfo.EffectType == JiuruAffixEffectType.JiuruAffixEffectType_Common) ? JiuRuTowerUtil.GetTowerInfoByTowerType(JiuruTowerType.JiuruTowerType_Main) : JiuRuTowerUtil.GetTowerInfoByTowerType(_1));
+			configDataJiuruTowerInfo = ((configDataJiuruAffixInfo.EffectType == JiuruAffixEffectType.JiuruAffixEffectType_Common) ? JiuRuTowerUtil.GetTowerInfoByTowerType(JiuruTowerType.JiuruTowerType_Main) : JiuRuTowerUtil.GetTowerInfoByTowerType(p2));
 		}
 		else
 		{
@@ -28,28 +28,28 @@ public class JiuRuTowerAffixInfoItemUIController : UIControllerBase
 		}
 		if (configDataJiuruTowerInfo != null)
 		{
-			m_titleText.text = $"{ConfigDataUtils._0024MGb(configDataJiuruTowerInfo.NameStrKey)}·{ConfigDataUtils._0024MGb(configDataJiuruAffixInfo.NameStrKey)}";
+			m_titleText.text = $"{ConfigDataUtils._0024Shb(configDataJiuruTowerInfo.NameStrKey)}·{ConfigDataUtils._0024Shb(configDataJiuruAffixInfo.NameStrKey)}";
 		}
 		else
 		{
-			m_titleText.text = ConfigDataUtils._0024MGb(configDataJiuruAffixInfo.NameStrKey);
+			m_titleText.text = ConfigDataUtils._0024Shb(configDataJiuruAffixInfo.NameStrKey);
 		}
-		m_descText.text = ConfigDataUtils._0024MGb(configDataJiuruAffixInfo.DescStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataJiuruAffixInfo.DescStrKey);
 	}
 
-	public void UpdateCompanionItem(int _1)
+	public void UpdateCompanionItem(int p1)
 	{
-		ConfigDataJiuruCompanionAffixInfo configDataJiuruCompanionAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionAffixInfo(_1);
-		m_titleText.text = ConfigDataUtils._0024MGb(configDataJiuruCompanionAffixInfo.NameStrKey);
-		m_descText.text = ConfigDataUtils._0024MGb(configDataJiuruCompanionAffixInfo.DescStrKey);
+		ConfigDataJiuruCompanionAffixInfo configDataJiuruCompanionAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionAffixInfo(p1);
+		m_titleText.text = ConfigDataUtils._0024Shb(configDataJiuruCompanionAffixInfo.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataJiuruCompanionAffixInfo.DescStrKey);
 	}
 
-	public bool UpdateJiuRuProItem(int _1)
+	public bool UpdateJiuRuProItem(int p1)
 	{
-		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
+		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p1);
 		if (configDataBattleAssistInfo == null)
 		{
-			Debug.LogError("UpdateJiuRuProItem Error battleAssistId:" + _1);
+			Debug.LogError("UpdateJiuRuProItem Error battleAssistId:" + p1);
 			return false;
 		}
 		m_titleText.SetTextSafely(configDataBattleAssistInfo.AssistName);

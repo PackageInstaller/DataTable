@@ -11,10 +11,10 @@ public class FarmCompletePlantNetTask : NetWorkTaskBase
 
 	public List<BagItem> m_reward = new List<BagItem>();
 
-	public FarmCompletePlantNetTask(int _1, int _1)
+	public FarmCompletePlantNetTask(int p1, int p2)
 	{
-		m_buildingId = _1;
-		m_landIndex = _1;
+		m_buildingId = p1;
+		m_landIndex = p2;
 	}
 
 	protected override void UnregisterNetworkEvent()
@@ -35,10 +35,10 @@ public class FarmCompletePlantNetTask : NetWorkTaskBase
 		return m_playerContext.SendHomePlantCompleteReq(m_buildingId, m_landIndex);
 	}
 
-	private void OnHomePlantCompleteAck(int _1, List<BagItem> _1)
+	private void OnHomePlantCompleteAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		m_reward = _1;
+		Result = p1;
+		m_reward = p2;
 		OnTransactionComplete();
 	}
 }

@@ -94,7 +94,7 @@ public sealed class ConfigDataSelfBuildSectPlaqueStyleInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockDescStrKey
@@ -109,7 +109,7 @@ public sealed class ConfigDataSelfBuildSectPlaqueStyleInfo : IMessage<ConfigData
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024Shb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSelfBuildSectPlaqueStyleInfo()
@@ -117,15 +117,15 @@ public sealed class ConfigDataSelfBuildSectPlaqueStyleInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSelfBuildSectPlaqueStyleInfo(ConfigDataSelfBuildSectPlaqueStyleInfo _1)
+	public ConfigDataSelfBuildSectPlaqueStyleInfo(ConfigDataSelfBuildSectPlaqueStyleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Locked_ = _1.Locked_;
-		PlaquePath_ = _1.PlaquePath_;
-		DescStrKey_ = _1.DescStrKey_;
-		UnlockDescStrKey_ = _1.UnlockDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Locked_ = p1.Locked_;
+		PlaquePath_ = p1.PlaquePath_;
+		DescStrKey_ = p1.DescStrKey_;
+		UnlockDescStrKey_ = p1.UnlockDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -135,43 +135,43 @@ public sealed class ConfigDataSelfBuildSectPlaqueStyleInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSelfBuildSectPlaqueStyleInfo);
+		return Equals(p1 as ConfigDataSelfBuildSectPlaqueStyleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSelfBuildSectPlaqueStyleInfo _1)
+	public bool Equals(ConfigDataSelfBuildSectPlaqueStyleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Locked != _1.Locked)
+		if (Locked != p1.Locked)
 		{
 			return false;
 		}
-		if (PlaquePath != _1.PlaquePath)
+		if (PlaquePath != p1.PlaquePath)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (UnlockDescStrKey != _1.UnlockDescStrKey)
+		if (UnlockDescStrKey != p1.UnlockDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,36 +212,36 @@ public sealed class ConfigDataSelfBuildSectPlaqueStyleInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Locked != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Locked);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Locked);
 		}
 		if (PlaquePath.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(PlaquePath);
+			p1.WriteRawTag(34);
+			p1.WriteString(PlaquePath);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(DescStrKey);
 		}
 		if (UnlockDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(UnlockDescStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(UnlockDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -277,59 +277,59 @@ public sealed class ConfigDataSelfBuildSectPlaqueStyleInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSelfBuildSectPlaqueStyleInfo _1)
+	public void MergeFrom(ConfigDataSelfBuildSectPlaqueStyleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Locked != 0)
+			if (p1.Locked != 0)
 			{
-				Locked = _1.Locked;
+				Locked = p1.Locked;
 			}
-			if (_1.PlaquePath.Length != 0)
+			if (p1.PlaquePath.Length != 0)
 			{
-				PlaquePath = _1.PlaquePath;
+				PlaquePath = p1.PlaquePath;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			if (_1.UnlockDescStrKey.Length != 0)
+			if (p1.UnlockDescStrKey.Length != 0)
 			{
-				UnlockDescStrKey = _1.UnlockDescStrKey;
+				UnlockDescStrKey = p1.UnlockDescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Locked = _1.ReadInt32();
+				Locked = p1.ReadInt32();
 				break;
 			case 34u:
-				PlaquePath = string.Intern(_1.ReadString());
+				PlaquePath = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				UnlockDescStrKey = string.Intern(_1.ReadString());
+				UnlockDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

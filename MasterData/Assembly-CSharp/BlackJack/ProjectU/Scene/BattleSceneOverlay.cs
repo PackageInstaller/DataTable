@@ -166,7 +166,7 @@ public class BattleSceneOverlay : MonoBehaviour
 		InitShaderID();
 		mReserveShadowMode = QualitySettings.shadowmaskMode;
 		QualitySettings.shadowmaskMode = mShadowMode;
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.Quality_Change, OnQualityChange);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.Quality_Change, OnQualityChange);
 		if (mLightTrm != null)
 		{
 			mPreLightDir = mLightTrm.localEulerAngles;
@@ -214,8 +214,8 @@ public class BattleSceneOverlay : MonoBehaviour
 	{
 		if (Application.isPlaying)
 		{
-			Singleton<EventManager>.Instance._0024tNb<MapType>(EventID.Change_BattleScene, OnChangeScene);
-			Singleton<EventManager>.Instance._0024tNb<int>(EventID.Quality_Change, OnQualityChange);
+			Singleton<EventManager>.Instance._0024zob<MapType>(EventID.Change_BattleScene, OnChangeScene);
+			Singleton<EventManager>.Instance._0024zob<int>(EventID.Quality_Change, OnQualityChange);
 			QualitySettings.shadowmaskMode = mReserveShadowMode;
 		}
 	}
@@ -227,7 +227,7 @@ public class BattleSceneOverlay : MonoBehaviour
 	public void Init()
 	{
 		mFogReserveColor = RenderSettings.fogColor;
-		Singleton<EventManager>.Instance._0024QNb<MapType>(EventID.Change_BattleScene, OnChangeScene);
+		Singleton<EventManager>.Instance._0024Wob<MapType>(EventID.Change_BattleScene, OnChangeScene);
 	}
 
 	public void FadeIn()
@@ -236,17 +236,17 @@ public class BattleSceneOverlay : MonoBehaviour
 		{
 			m_colorTweener.Kill();
 		}
-		m_colorTweener = DOTween.To(() => mColorTick, (Color color) =>
+		m_colorTweener = DOTween.To(() => mColorTick, (Color p1) =>
 		{
-			mColorTick = color;
+			mColorTick = p1;
 		}, mDestColor * mfIntensity, mfInTime).OnUpdate(SetColorGlobalReverse).SetUpdate(isIndependentUpdate: true);
 		if (m_fogTweener != null)
 		{
 			m_fogTweener.Kill();
 		}
-		m_fogTweener = DOTween.To(() => mFogTick, (Color color) =>
+		m_fogTweener = DOTween.To(() => mFogTick, (Color p1) =>
 		{
-			mFogTick = color;
+			mFogTick = p1;
 		}, mDestFogColor, mfInTime).OnUpdate(SetFogColor).SetUpdate(isIndependentUpdate: true);
 		IsFadeIn = true;
 	}
@@ -257,17 +257,17 @@ public class BattleSceneOverlay : MonoBehaviour
 		{
 			m_colorTweener.Kill();
 		}
-		m_colorTweener = DOTween.To(() => mColorTick, (Color color) =>
+		m_colorTweener = DOTween.To(() => mColorTick, (Color p1) =>
 		{
-			mColorTick = color;
+			mColorTick = p1;
 		}, Color.white, mfOutTime).OnUpdate(SetColorGlobalReverse).SetUpdate(isIndependentUpdate: true);
 		if (m_fogTweener != null)
 		{
 			m_fogTweener.Kill();
 		}
-		m_fogTweener = DOTween.To(() => mFogTick, (Color color) =>
+		m_fogTweener = DOTween.To(() => mFogTick, (Color p1) =>
 		{
-			mFogTick = color;
+			mFogTick = p1;
 		}, mFogReserveColor, mfOutTime).OnUpdate(SetFogColor).SetUpdate(isIndependentUpdate: true);
 		IsFadeIn = false;
 	}
@@ -311,19 +311,19 @@ public class BattleSceneOverlay : MonoBehaviour
 		SetFogColor();
 	}
 
-	public void StartChangeLightDir(Vector3 _1, float _1)
+	public void StartChangeLightDir(Vector3 p1, float p2)
 	{
 		if (mLightCompo != null)
 		{
-			mLightCompo.StartChangeDir(_1, _1);
+			mLightCompo.StartChangeDir(p1, p2);
 		}
 	}
 
-	public void StartResetLightDir(Vector3 _1, float _1)
+	public void StartResetLightDir(Vector3 p1, float p2)
 	{
 		if (mLightCompo != null)
 		{
-			mLightCompo.StartResetDir(_1);
+			mLightCompo.StartResetDir(p2);
 		}
 	}
 
@@ -341,24 +341,24 @@ public class BattleSceneOverlay : MonoBehaviour
 		SetFaceLightDir(-FaceDir(mLightTrm));
 	}
 
-	private void SetGlobalLightDir(Vector3 _1)
+	private void SetGlobalLightDir(Vector3 p1)
 	{
-		Shader.SetGlobalVector(_Global_LightDir, _1);
+		Shader.SetGlobalVector(_Global_LightDir, p1);
 	}
 
-	private void SetFaceLightDir(Vector3 _1)
+	private void SetFaceLightDir(Vector3 p1)
 	{
-		Shader.SetGlobalVector(_Face_LightDir, _1);
+		Shader.SetGlobalVector(_Face_LightDir, p1);
 	}
 
-	private void OnQualityChange(int _1)
+	private void OnQualityChange(int p1)
 	{
 		QualitySettings.shadowmaskMode = mShadowMode;
 	}
 
-	private Vector3 FaceDir(Transform _1)
+	private Vector3 FaceDir(Transform p1)
 	{
-		return Quaternion.Euler(new Vector3(0f, _1.eulerAngles.y, _1.eulerAngles.z)) * Vector3.forward;
+		return Quaternion.Euler(new Vector3(0f, p1.eulerAngles.y, p1.eulerAngles.z)) * Vector3.forward;
 	}
 
 	private void SetColorGlobalReverse()
@@ -371,11 +371,11 @@ public class BattleSceneOverlay : MonoBehaviour
 		RenderSettings.fogColor = mFogTick;
 	}
 
-	private void OnChangeScene(MapType _1)
+	private void OnChangeScene(MapType p1)
 	{
-		if (meCurrentScene != _1)
+		if (meCurrentScene != p1)
 		{
-			meCurrentScene = _1;
+			meCurrentScene = p1;
 		}
 	}
 }

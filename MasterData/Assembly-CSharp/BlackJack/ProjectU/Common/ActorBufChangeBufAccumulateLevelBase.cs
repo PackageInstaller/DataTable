@@ -5,20 +5,20 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorBufChangeBufAccumulateLevelBase : ActorBufTriggerable
 {
-	protected ActorBufChangeBufAccumulateLevelBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufChangeBufAccumulateLevelBase(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		List<BufCategory> list = EnumerableEmptyRefs.EmptyBufCategoryList;
+		List<BufCategory> p = EnumerableEmptyRefs.EmptyBufCategoryList;
 		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024Fm());
 		if (configDataBufCategorySetInfo != null)
 		{
-			list = configDataBufCategorySetInfo.Categories;
+			p = configDataBufCategorySetInfo.Categories;
 		}
-		m_owner._0024oGC(list, _0024gm(), _0024Gm(), _0024hm(), _0024Hm());
+		m_owner._0024kHC(p, _0024gm(), _0024Gm(), _0024hm(), _0024Hm());
 	}
 
 	protected int _0024Fm()

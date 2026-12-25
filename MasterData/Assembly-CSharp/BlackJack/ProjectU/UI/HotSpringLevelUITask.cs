@@ -4,7 +4,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HotSpringLevelUITask(string _1) : UITask("HotSpringLevelUITask")
+public class HotSpringLevelUITask(string p1) : UITask("HotSpringLevelUITask")
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -36,10 +36,10 @@ public class HotSpringLevelUITask(string _1) : UITask("HotSpringLevelUITask")
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HotSpringLevelUITask StartUITask(UIIntent _1 = null, Action _1 = null, Action<bool> _1 = null)
+	public static HotSpringLevelUITask StartUITask(UIIntent p1 = null, Action p2 = null, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "HotSpringLevelUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1, _1) is HotSpringLevelUITask result))
+		UIIntentReturnable p4 = new UIIntentReturnable(p1, "HotSpringLevelUITask");
+		if (!(UIManager.Instance.StartUITask(p4, p2: true, p3: false, p2, p3) is HotSpringLevelUITask result))
 		{
 			Debug.LogError("start HotSpringLevelUITask failure");
 			return null;
@@ -47,10 +47,10 @@ public class HotSpringLevelUITask(string _1) : UITask("HotSpringLevelUITask")
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -59,11 +59,11 @@ public class HotSpringLevelUITask(string _1) : UITask("HotSpringLevelUITask")
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -100,9 +100,9 @@ public class HotSpringLevelUITask(string _1) : UITask("HotSpringLevelUITask")
 		m_mainUICtrl.UpdateView();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterEvent()
@@ -121,9 +121,9 @@ public class HotSpringLevelUITask(string _1) : UITask("HotSpringLevelUITask")
 		}
 	}
 
-	private void OnCloseBtnClicked(UIControllerBase _1)
+	private void OnCloseBtnClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});

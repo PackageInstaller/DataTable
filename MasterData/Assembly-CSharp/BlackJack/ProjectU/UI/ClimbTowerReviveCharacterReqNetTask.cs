@@ -9,10 +9,10 @@ public class ClimbTowerReviveCharacterReqNetTask : NetWorkTaskBase
 
 	public int m_charId { get; private set; }
 
-	public ClimbTowerReviveCharacterReqNetTask(int _1)
-		: base(10f, true, false)
+	public ClimbTowerReviveCharacterReqNetTask(int p1)
+		: base(10f, p2: true, p3: false)
 	{
-		m_towerId = _1;
+		m_towerId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -43,10 +43,10 @@ public class ClimbTowerReviveCharacterReqNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnClimbTowerReviveCharacterAck(int _1, int _1)
+	private void OnClimbTowerReviveCharacterAck(int p1, int p2)
 	{
-		Result = _1;
-		m_charId = _1;
+		Result = p1;
+		m_charId = p2;
 		OnTransactionComplete();
 	}
 }

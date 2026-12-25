@@ -5,20 +5,20 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufChangeEnclosureLifeTimeImm : ActorBufTriggerable
 {
-	public ActorBufChangeEnclosureLifeTimeImm(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufChangeEnclosureLifeTimeImm(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override void _0024IkC(BattleActorChar _1)
+	public override void _0024glC(BattleActorChar p1)
 	{
-		base._0024IkC(_1);
-		_0024tkC();
+		base._0024glC(p1);
+		_0024QlC();
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		BattleActorEnclosureBuf battleActorEnclosureBuf = _0024El()._0024Wdd();
+		BattleActorEnclosureBuf battleActorEnclosureBuf = _0024El()._0024Yed();
 		if (battleActorEnclosureBuf == null)
 		{
 			return;
@@ -29,7 +29,7 @@ public class ActorBufChangeEnclosureLifeTimeImm : ActorBufTriggerable
 			return;
 		}
 		int num2 = m_confInfo.FuncParams.get_Item(0);
-		bool flag = BattleTeamTypeRelationship._0024hyA(m_owner, battleActorEnclosureBuf);
+		bool flag = BattleTeamTypeRelationship._0024bYA(m_owner, battleActorEnclosureBuf);
 		if (num2 != 2 && !((num2 == 1) & flag) && (num2 != 0 || flag))
 		{
 			return;
@@ -51,6 +51,6 @@ public class ActorBufChangeEnclosureLifeTimeImm : ActorBufTriggerable
 				}
 			}
 		}
-		battleActorEnclosureBuf._0024MBA(num3, _1: true);
+		battleActorEnclosureBuf._0024RBA(num3, p2: true);
 	}
 }

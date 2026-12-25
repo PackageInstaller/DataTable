@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BaoQingTianClueNoteUITask(string _1) : UITask(_1)
+public class BaoQingTianClueNoteUITask(string p1) : UITask(p1)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -55,14 +55,14 @@ public class BaoQingTianClueNoteUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static UITaskBase StartUITask(UIIntent _1)
+	public static UITaskBase StartUITask(UIIntent p1)
 	{
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_BaoQingTianClueNote, _1: false))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_BaoQingTianClueNote, p2: false))
 		{
 			Debug.Log("BaoQingTianClueNoteUITask.StartUITask function gmt close");
 			return null;
 		}
-		if (GameStaticVar.gamePlayer._0024niD() == 0)
+		if (GameStaticVar.gamePlayer._0024pjD() == 0)
 		{
 			Debug.Log("BaoQingTianClueNoteUITask.StartUITask no activity");
 			return null;
@@ -74,9 +74,9 @@ public class BaoQingTianClueNoteUITask(string _1) : UITask(_1)
 			TipWindowUITask.ShowTipWindow(11000, TipWindowUITask.TipType.Normal);
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, TaskName);
 		uIIntentReturnable.SetParam("CaseId", curCase);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is BaoQingTianClueNoteUITask result))
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is BaoQingTianClueNoteUITask result))
 		{
 			Debug.LogError("BaoQingTianClueNoteUITask.StartUITask start fail");
 			return null;
@@ -84,16 +84,16 @@ public class BaoQingTianClueNoteUITask(string _1) : UITask(_1)
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -132,7 +132,7 @@ public class BaoQingTianClueNoteUITask(string _1) : UITask(_1)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			ConfigDataBaoQingTianActivityInfo configDataBaoQingTianActivityInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianActivityInfo(m_playerContext.GamePlayer._0024niD());
+			ConfigDataBaoQingTianActivityInfo configDataBaoQingTianActivityInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianActivityInfo(m_playerContext.GamePlayer._0024pjD());
 			m_caseIdList = ((configDataBaoQingTianActivityInfo != null) ? configDataBaoQingTianActivityInfo.CaseList : new List<int>());
 		}
 		if (!IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ChangeCase))
@@ -159,7 +159,7 @@ public class BaoQingTianClueNoteUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdateCluePanel(m_caseId, m_pageIndex, m_clueProcess);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 			{
 				m_mainCtrl.PlayUnlockAni();
 			});
@@ -176,40 +176,40 @@ public class BaoQingTianClueNoteUITask(string _1) : UITask(_1)
 		StartUpdatePipeLine();
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BaoQingTianClueNoteUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BaoQingTianClueNoteUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_ClimbTowerTalent);
 	}
 
-	private void OnClueItemClick(int _1)
+	private void OnClueItemClick(int p1)
 	{
 		Debug.Log("BaoQingTianClueNoteUITask.OnClueItemClick");
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			DialogUITask.StartDialogUITask(_1);
+			DialogUITask.StartDialogUITask(p1);
 		}
 	}
 
-	private void OnCaseItemClick(int _1)
+	private void OnCaseItemClick(int p1)
 	{
 		Debug.Log("BaoQingTianClueNoteUITask.OnCaseItemClick");
-		m_caseId = _1;
+		m_caseId = p1;
 		EnablePipelineStateMask(PipeLineStateMaskType.ChangeCase);
 		StartUpdatePipeLine();
 	}
 
-	private void OnNextPageButtonClick(UIControllerBase _1)
+	private void OnNextPageButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BaoQingTianClueNoteUITask.OnNextPageButtonClick");
 		if (m_mainCtrl.CanChangePage(1))
@@ -220,7 +220,7 @@ public class BaoQingTianClueNoteUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnPrePageButtonClick(UIControllerBase _1)
+	private void OnPrePageButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BaoQingTianClueNoteUITask.OnPrePageButtonClick");
 		if (m_mainCtrl.CanChangePage(-1))
@@ -231,7 +231,7 @@ public class BaoQingTianClueNoteUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnRatiocinateButtonClick(UIControllerBase _1)
+	private void OnRatiocinateButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BaoQingTianClueNoteUITask.OnRatiocinateButtonClick");
 		UIIntentReturnable uIIntentReturnable = m_currIntent as UIIntentReturnable;
@@ -240,9 +240,9 @@ public class BaoQingTianClueNoteUITask(string _1) : UITask(_1)
 		{
 			OnBackButtonClick(null);
 		}
-		else if (GameStaticVar.gamePlayer._0024NiD(m_caseId) != null && GameStaticVar.gamePlayer._0024NiD(m_caseId).QuestionInfos.Count > 0)
+		else if (GameStaticVar.gamePlayer._0024PjD(m_caseId) != null && GameStaticVar.gamePlayer._0024PjD(m_caseId).QuestionInfos.Count > 0)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				BaoQingTianJudgeUITask.StartTask(m_currIntent, m_caseId);
 				Pause();
@@ -254,19 +254,19 @@ public class BaoQingTianClueNoteUITask(string _1) : UITask(_1)
 		}
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_caseId = uIIntentCustom.GetStructParam<int>("CaseId");
 		}

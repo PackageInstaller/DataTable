@@ -44,11 +44,11 @@ public sealed class SBSectHuanShouCrystalGainFragRewardReq : IMessage<SBSectHuan
 	}
 
 	[DebuggerNonUserCode]
-	public SBSectHuanShouCrystalGainFragRewardReq(SBSectHuanShouCrystalGainFragRewardReq _1)
+	public SBSectHuanShouCrystalGainFragRewardReq(SBSectHuanShouCrystalGainFragRewardReq p1)
 		: this()
 	{
-		RewardIdx_ = _1.RewardIdx_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		RewardIdx_ = p1.RewardIdx_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class SBSectHuanShouCrystalGainFragRewardReq : IMessage<SBSectHuan
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SBSectHuanShouCrystalGainFragRewardReq);
+		return Equals(p1 as SBSectHuanShouCrystalGainFragRewardReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SBSectHuanShouCrystalGainFragRewardReq _1)
+	public bool Equals(SBSectHuanShouCrystalGainFragRewardReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (RewardIdx != _1.RewardIdx)
+		if (RewardIdx != p1.RewardIdx)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class SBSectHuanShouCrystalGainFragRewardReq : IMessage<SBSectHuan
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (RewardIdx != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(RewardIdx);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(RewardIdx);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class SBSectHuanShouCrystalGainFragRewardReq : IMessage<SBSectHuan
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SBSectHuanShouCrystalGainFragRewardReq _1)
+	public void MergeFrom(SBSectHuanShouCrystalGainFragRewardReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.RewardIdx != 0)
+			if (p1.RewardIdx != 0)
 			{
-				RewardIdx = _1.RewardIdx;
+				RewardIdx = p1.RewardIdx;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				RewardIdx = _1.ReadInt32();
+				RewardIdx = p1.ReadInt32();
 			}
 		}
 	}

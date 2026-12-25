@@ -57,17 +57,17 @@ public class SelectCardToggle : RollScrollItem
 	[AutoBind("./MustComeGroup/Text1", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_mustGetCountText;
 
-	public void Show(ConfigDataCardPoolInfo _1, Action<ConfigDataCardPoolInfo> _1)
+	public void Show(ConfigDataCardPoolInfo p1, Action<ConfigDataCardPoolInfo> p2)
 	{
 		Text lightnametxt = m_lightnametxt;
 		Text lightnametxt2 = m_lightnametxt2;
-		string text = (m_darknametxt.text = ConfigDataUtils._0024MGb(_1.NameStrKey));
+		string text = (m_darknametxt.text = ConfigDataUtils._0024Shb(p1.NameStrKey));
 		string text3 = (lightnametxt2.text = text);
 		lightnametxt.text = text3;
-		if (!string.IsNullOrEmpty(_1.ToggleClickImage))
+		if (!string.IsNullOrEmpty(p1.ToggleClickImage))
 		{
 			Image darkpatternimg = m_darkpatternimg;
-			Sprite sprite = (m_patternimg.sprite = AssetUtility.GetAsset<Sprite>(_1.ToggleClickImage));
+			Sprite sprite = (m_patternimg.sprite = AssetUtility.GetAsset<Sprite>(p1.ToggleClickImage));
 			darkpatternimg.sprite = sprite;
 		}
 		else
@@ -76,9 +76,9 @@ public class SelectCardToggle : RollScrollItem
 			Sprite sprite = (m_patternimg.overrideSprite = null);
 			darkpatternimg2.sprite = sprite;
 		}
-		config = _1;
-		m_redTagObj.SetActiveSafely(_1: false);
-		m_noticeObj.SetActiveSafely(_1: false);
+		config = p1;
+		m_redTagObj.SetActiveSafely(p2: false);
+		m_noticeObj.SetActiveSafely(p2: false);
 		if (!string.IsNullOrEmpty(config.SpecialTagState))
 		{
 			m_noticeObj.SetToUIStateExtra(config.SpecialTagState);
@@ -91,7 +91,7 @@ public class SelectCardToggle : RollScrollItem
 		{
 			if (config.ExchangeCfgNew.Count > 0)
 			{
-				m_redTagObj.SetActiveSafely(_1: true);
+				m_redTagObj.SetActiveSafely(p2: true);
 				m_redTagText.SetTextSafely(StringTableId.StringTableId_CardPoolBannerTag_ShiZhiSha.GetString());
 			}
 			if (config.HeroPreview.Count == 1)
@@ -101,15 +101,15 @@ public class SelectCardToggle : RollScrollItem
 			}
 			if (config.NeedManualUnlock)
 			{
-				m_redTagObj.SetActiveSafely(_1: true);
+				m_redTagObj.SetActiveSafely(p2: true);
 				m_redTagText.SetTextSafely(StringTableId.StringTableId_CardPoolBannerTag_XianShiWeiYi.GetString());
 			}
 		}
-		onSelect = _1;
+		onSelect = p2;
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		m_timetxt.text = "";
-		m_endTime = playerContext.GamePlayer._0024zWD(_1.ID);
-		UpdateRemainTime(_1: true);
+		m_endTime = playerContext.GamePlayer._0024byD(p1.ID);
+		UpdateRemainTime(p1: true);
 		Transform transform = base.transform.Find("RedMark");
 		if (transform != null)
 		{
@@ -117,7 +117,7 @@ public class SelectCardToggle : RollScrollItem
 		}
 		if (config.PoolUpType == CardPoolUpType.CardPoolUpType_GuaranteeSP)
 		{
-			CardGuaranteeTimesInfo cardGuaranteeTimesInfo = GameStaticVar.gamePlayer._0024baD(config.ID);
+			CardGuaranteeTimesInfo cardGuaranteeTimesInfo = GameStaticVar.gamePlayer._0024dbD(config.ID);
 			if (cardGuaranteeTimesInfo != null)
 			{
 				m_mustGetCountText.SetTextSafely(cardGuaranteeTimesInfo.GuaranteedTimes - cardGuaranteeTimesInfo.CurSelectedTimes);
@@ -125,42 +125,42 @@ public class SelectCardToggle : RollScrollItem
 		}
 	}
 
-	public override void SetSelectState(bool _1)
+	public override void SetSelectState(bool p1)
 	{
-		base.SetSelectState(_1);
-		SetSelected(_1);
+		base.SetSelectState(p1);
+		SetSelected(p1);
 	}
 
-	public void SetSelected(bool _1)
+	public void SetSelected(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			CommonUIStateController state = m_state;
-			string text;
+			string p2;
 			if (config.PoolUpType == CardPoolUpType.CardPoolUpType_GuaranteeSP)
 			{
-				text = "Select1";
+				p2 = "Select1";
 			}
 			else
 			{
-				text = ((config.Collection > 0) ? "Select" : "NormalSelect");
+				p2 = ((config.Collection > 0) ? "Select" : "NormalSelect");
 			}
-			state.SetToUIStateExtra(text);
+			state.SetToUIStateExtra(p2);
 			onSelect(config);
 		}
 		else
 		{
 			CommonUIStateController state2 = m_state;
-			string text2;
+			string p3;
 			if (config.PoolUpType == CardPoolUpType.CardPoolUpType_GuaranteeSP)
 			{
-				text2 = "Unselect1";
+				p3 = "Unselect1";
 			}
 			else
 			{
-				text2 = ((config.Collection > 0) ? "Unselect" : "NormalUnselect");
+				p3 = ((config.Collection > 0) ? "Unselect" : "NormalUnselect");
 			}
-			state2.SetToUIStateExtra(text2);
+			state2.SetToUIStateExtra(p3);
 		}
 	}
 
@@ -169,9 +169,9 @@ public class SelectCardToggle : RollScrollItem
 		UpdateRemainTime();
 	}
 
-	private void UpdateRemainTime(bool _1 = false)
+	private void UpdateRemainTime(bool p1 = false)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			if (Mathf.Abs(m_lastUpdateTime - float.MinValue) < float.Epsilon)
 			{
@@ -188,10 +188,10 @@ public class SelectCardToggle : RollScrollItem
 			return;
 		}
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		TimeSpan timeSpan = m_endTime - currServerTime;
-		if (timeSpan.Ticks > 0)
+		TimeSpan p2 = m_endTime - currServerTime;
+		if (p2.Ticks > 0)
 		{
-			if (timeSpan.Days > 0 || timeSpan.Hours > 1)
+			if (p2.Days > 0 || p2.Hours > 1)
 			{
 				m_lastUpdateTime = float.MinValue;
 			}
@@ -199,8 +199,8 @@ public class SelectCardToggle : RollScrollItem
 			{
 				m_lastUpdateTime = 0f;
 			}
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Common_Remain);
-			m_timetxt.text = text + UIUtility.TimeSpanToString6(timeSpan);
+			string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Common_Remain);
+			m_timetxt.text = text + UIUtility.TimeSpanToString6(p2);
 		}
 		else
 		{

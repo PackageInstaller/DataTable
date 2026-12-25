@@ -71,13 +71,13 @@ public sealed class ProGuildBattleDefFormationDetailInfo : IMessage<ProGuildBatt
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleDefFormationDetailInfo(ProGuildBattleDefFormationDetailInfo _1)
+	public ProGuildBattleDefFormationDetailInfo(ProGuildBattleDefFormationDetailInfo p1)
 		: this()
 	{
-		SimpleInfo_ = ((_1.SimpleInfo_ != null) ? _1.SimpleInfo_.Clone() : null);
-		BattleAssistId_ = _1.BattleAssistId_;
-		ActorDetailInfos_ = _1.ActorDetailInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SimpleInfo_ = ((p1.SimpleInfo_ != null) ? p1.SimpleInfo_.Clone() : null);
+		BattleAssistId_ = p1.BattleAssistId_;
+		ActorDetailInfos_ = p1.ActorDetailInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProGuildBattleDefFormationDetailInfo : IMessage<ProGuildBatt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleDefFormationDetailInfo);
+		return Equals(p1 as ProGuildBattleDefFormationDetailInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleDefFormationDetailInfo _1)
+	public bool Equals(ProGuildBattleDefFormationDetailInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(SimpleInfo, _1.SimpleInfo))
+		if (!object.Equals(SimpleInfo, p1.SimpleInfo))
 		{
 			return false;
 		}
-		if (BattleAssistId != _1.BattleAssistId)
+		if (BattleAssistId != p1.BattleAssistId)
 		{
 			return false;
 		}
-		if (!ActorDetailInfos_.Equals(_1.ActorDetailInfos_))
+		if (!ActorDetailInfos_.Equals(p1.ActorDetailInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProGuildBattleDefFormationDetailInfo : IMessage<ProGuildBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SimpleInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(SimpleInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(SimpleInfo);
 		}
 		if (BattleAssistId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BattleAssistId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BattleAssistId);
 		}
-		ActorDetailInfos_.WriteTo(_1, _repeated_ActorDetailInfos_codec);
+		ActorDetailInfos_.WriteTo(p1, _repeated_ActorDetailInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,51 +185,51 @@ public sealed class ProGuildBattleDefFormationDetailInfo : IMessage<ProGuildBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleDefFormationDetailInfo _1)
+	public void MergeFrom(ProGuildBattleDefFormationDetailInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.SimpleInfo_ != null)
+		if (p1.SimpleInfo_ != null)
 		{
 			if (SimpleInfo_ == null)
 			{
 				SimpleInfo_ = new ProGuildBattleDefFormationSimpleInfo();
 			}
-			SimpleInfo.MergeFrom(_1.SimpleInfo);
+			SimpleInfo.MergeFrom(p1.SimpleInfo);
 		}
-		if (_1.BattleAssistId != 0)
+		if (p1.BattleAssistId != 0)
 		{
-			BattleAssistId = _1.BattleAssistId;
+			BattleAssistId = p1.BattleAssistId;
 		}
-		ActorDetailInfos_.Add(_1.ActorDetailInfos_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		ActorDetailInfos_.Add(p1.ActorDetailInfos_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (SimpleInfo_ == null)
 				{
 					SimpleInfo_ = new ProGuildBattleDefFormationSimpleInfo();
 				}
-				_1.ReadMessage(SimpleInfo_);
+				p1.ReadMessage(SimpleInfo_);
 				break;
 			case 16u:
-				BattleAssistId = _1.ReadInt32();
+				BattleAssistId = p1.ReadInt32();
 				break;
 			case 26u:
-				ActorDetailInfos_.AddEntriesFrom(_1, _repeated_ActorDetailInfos_codec);
+				ActorDetailInfos_.AddEntriesFrom(p1, _repeated_ActorDetailInfos_codec);
 				break;
 			}
 		}

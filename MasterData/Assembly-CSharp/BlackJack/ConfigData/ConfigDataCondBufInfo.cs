@@ -117,7 +117,7 @@ public sealed class ConfigDataCondBufInfo : IMessage<ConfigDataCondBufInfo>, IMe
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCondBufInfo()
@@ -125,16 +125,16 @@ public sealed class ConfigDataCondBufInfo : IMessage<ConfigDataCondBufInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCondBufInfo(ConfigDataCondBufInfo _1)
+	public ConfigDataCondBufInfo(ConfigDataCondBufInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Param1_ = _1.Param1_;
-		Param2_ = _1.Param2_;
-		Param3_ = _1.Param3_;
-		BuffList_ = _1.BuffList_.Clone();
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Param1_ = p1.Param1_;
+		Param2_ = p1.Param2_;
+		Param3_ = p1.Param3_;
+		BuffList_ = p1.BuffList_.Clone();
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -144,47 +144,47 @@ public sealed class ConfigDataCondBufInfo : IMessage<ConfigDataCondBufInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCondBufInfo);
+		return Equals(p1 as ConfigDataCondBufInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCondBufInfo _1)
+	public bool Equals(ConfigDataCondBufInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Param1 != _1.Param1)
+		if (Param1 != p1.Param1)
 		{
 			return false;
 		}
-		if (Param2 != _1.Param2)
+		if (Param2 != p1.Param2)
 		{
 			return false;
 		}
-		if (Param3 != _1.Param3)
+		if (Param3 != p1.Param3)
 		{
 			return false;
 		}
-		if (!BuffList_.Equals(_1.BuffList_))
+		if (!BuffList_.Equals(p1.BuffList_))
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -226,37 +226,37 @@ public sealed class ConfigDataCondBufInfo : IMessage<ConfigDataCondBufInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Param1 != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Param1);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Param1);
 		}
 		if (Param2 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Param2);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Param2);
 		}
 		if (Param3 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Param3);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Param3);
 		}
-		BuffList_.WriteTo(_1, _repeated_BuffList_codec);
+		BuffList_.WriteTo(p1, _repeated_BuffList_codec);
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -293,32 +293,32 @@ public sealed class ConfigDataCondBufInfo : IMessage<ConfigDataCondBufInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCondBufInfo _1)
+	public void MergeFrom(ConfigDataCondBufInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Param1 != 0)
+		if (p1.Param1 != 0)
 		{
-			Param1 = _1.Param1;
+			Param1 = p1.Param1;
 		}
-		if (_1.Param2 != 0)
+		if (p1.Param2 != 0)
 		{
-			Param2 = _1.Param2;
+			Param2 = p1.Param2;
 		}
-		if (_1.Param3 != 0)
+		if (p1.Param3 != 0)
 		{
-			Param3 = _1.Param3;
+			Param3 = p1.Param3;
 		}
 		if (BuffList_ == CommonFields.DefaultInts)
 		{
 			BuffList_ = CommonFields.TempInts;
-			BuffList_.Add(_1.BuffList_);
+			BuffList_.Add(p1.BuffList_);
 			if (BuffList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -330,44 +330,44 @@ public sealed class ConfigDataCondBufInfo : IMessage<ConfigDataCondBufInfo>, IMe
 		}
 		else
 		{
-			BuffList_.Add(_1.BuffList_);
+			BuffList_.Add(p1.BuffList_);
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Param1 = _1.ReadInt32();
+				Param1 = p1.ReadInt32();
 				break;
 			case 32u:
-				Param2 = _1.ReadInt32();
+				Param2 = p1.ReadInt32();
 				break;
 			case 40u:
-				Param3 = _1.ReadInt32();
+				Param3 = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (BuffList_ == CommonFields.DefaultInts)
 				{
 					BuffList_ = CommonFields.TempInts;
-					BuffList_.AddEntriesFrom(_1, _repeated_BuffList_codec);
+					BuffList_.AddEntriesFrom(p1, _repeated_BuffList_codec);
 					if (BuffList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -379,11 +379,11 @@ public sealed class ConfigDataCondBufInfo : IMessage<ConfigDataCondBufInfo>, IMe
 				}
 				else
 				{
-					BuffList_.AddEntriesFrom(_1, _repeated_BuffList_codec);
+					BuffList_.AddEntriesFrom(p1, _repeated_BuffList_codec);
 				}
 				break;
 			case 58u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

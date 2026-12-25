@@ -52,33 +52,33 @@ public class GDTribulationFaBaoResetUIController : UIControllerBase
 		m_bgCloseBtn.AddClickListener(OnBgCloseBtnClick);
 	}
 
-	public void ShowUI(int _1, int _1, int _1, int _1)
+	public void ShowUI(int p1, int p2, int p3, int p4)
 	{
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 		m_slotPointResetToggle.isOn = false;
 		m_strengthPointResetToggle.isOn = false;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo != null)
 		{
 			m_slotPointItemIcon.SetSpriteSafely(configDataItemInfo.ItemIcon);
-			m_slotPointAddCount.SetTextSafely("+" + _1);
+			m_slotPointAddCount.SetTextSafely("+" + p2);
 		}
-		ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(p3);
 		if (configDataItemInfo2 != null)
 		{
 			m_strengthPointItemIcon.SetSpriteSafely(configDataItemInfo2.ItemIcon);
-			m_strengthPointAddCount.SetTextSafely("+" + _1);
+			m_strengthPointAddCount.SetTextSafely("+" + p4);
 		}
 		OnToggleValueChanged();
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}
@@ -107,7 +107,7 @@ public class GDTribulationFaBaoResetUIController : UIControllerBase
 		CloseUI();
 	}
 
-	private void OnToggleValueChanged(bool _1 = false)
+	private void OnToggleValueChanged(bool p1 = false)
 	{
 		bool flag = m_slotPointResetToggle.isOn || m_strengthPointResetToggle.isOn;
 		m_resetBtnState.SetToUIStateExtra(flag ? "Common" : "Grey");

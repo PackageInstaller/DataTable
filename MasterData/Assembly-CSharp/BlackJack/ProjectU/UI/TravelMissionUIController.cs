@@ -95,21 +95,21 @@ public class TravelMissionUIController : UIControllerBase
 		m_easyObjectPool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("MissonItem" != _1))
+		if (!("MissonItem" != p1))
 		{
-			TravelMissionItemUIController component = _1.GetComponent<TravelMissionItemUIController>();
-			component.Init(_1: false);
+			TravelMissionItemUIController component = p2.GetComponent<TravelMissionItemUIController>();
+			component.Init(p1: false);
 			component.RegisterItemNeedFillEvent(OnRewardItemFill);
 			component.EventOnGetMissionReward = (Action<UIControllerBase>)Delegate.Combine(component.EventOnGetMissionReward, new Action<UIControllerBase>(OnMissionGetRewardButtonClick));
 			component.EventOnGotoButtonClick = (Action<int>)Delegate.Combine(component.EventOnGotoButtonClick, new Action<int>(OnMissionGotoButtonClick));
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
 	public void InitActiveTask()
@@ -119,9 +119,9 @@ public class TravelMissionUIController : UIControllerBase
 		m_activeItemPool.Deactive();
 		foreach (ConfigDataSouShenActiveTaskRewardInfo value in ConfigDataLoader.Instance.GetAllConfigDataSouShenActiveTaskRewardInfo().Values)
 		{
-			bool  = false;
-			TravelMissionActiveItemUIController travelMissionActiveItemUIController = m_activeItemPool.Allocate(out );
-			if ()
+			bool p = false;
+			TravelMissionActiveItemUIController travelMissionActiveItemUIController = m_activeItemPool.Allocate(out p);
+			if (p)
 			{
 				travelMissionActiveItemUIController.Init();
 				travelMissionActiveItemUIController.EventOnButtonClick += OnActiveItemButtonClick;
@@ -139,71 +139,71 @@ public class TravelMissionUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateActiveTask(int _1, int _1)
+	public void UpdateActiveTask(int p1, int p2)
 	{
-		m_curActiveNum = _1;
+		m_curActiveNum = p2;
 		foreach (TravelMissionActiveItemUIController activeItem in m_activeItemList)
 		{
-			activeItem.RefreshItem(_1, _1);
+			activeItem.RefreshItem(p1, p2);
 		}
-		m_activeProcessImage.fillAmount = (float)_1 * 1f / (float)m_maxActiveNum;
+		m_activeProcessImage.fillAmount = (float)p2 * 1f / (float)m_maxActiveNum;
 		m_maxActiveText.SetTextSafely(m_maxActiveNum);
-		m_curActiveText.SetTextSafely(_1);
+		m_curActiveText.SetTextSafely(p2);
 	}
 
-	public void UpdateTime(DateTime _1)
+	public void UpdateTime(DateTime p1)
 	{
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		if (_1 > currServerTime)
+		if (p1 > currServerTime)
 		{
-			m_timeTip.SetActiveSafely(_1: true);
-			m_remainTime.SetTextSafely(UIUtility.TimeSpanToString(_1 - currServerTime));
+			m_timeTip.SetActiveSafely(p2: true);
+			m_remainTime.SetTextSafely(UIUtility.TimeSpanToString(p1 - currServerTime));
 		}
 		else
 		{
-			m_timeTip.SetActiveSafely(_1: false);
-			m_remainTime.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityEnded));
+			m_timeTip.SetActiveSafely(p2: false);
+			m_remainTime.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityEnded));
 		}
 	}
 
-	public void UpdateMissionList(List<ILBGamePlayerProcessingMissionBase> _1, List<ConfigDataMissionInfo> _1, bool _1)
+	public void UpdateMissionList(List<ILBGamePlayerProcessingMissionBase> p1, List<ConfigDataMissionInfo> p2, bool p3)
 	{
-		m_processingMissionList = _1;
-		m_completedMissionList = _1;
+		m_processingMissionList = p1;
+		m_completedMissionList = p2;
 		m_scrollRect.totalCount = m_processingMissionList.Count + m_completedMissionList.Count;
-		m_scrollRect.RefillCells((!_1) ? m_scrollRect.StartItemIndex : 0, _1);
+		m_scrollRect.RefillCells((!p3) ? m_scrollRect.StartItemIndex : 0, p3);
 	}
 
-	public void PlayGetEffect(UIControllerBase _1, Action _1, int _1 = -1, int _1 = -1)
+	public void PlayGetEffect(UIControllerBase p1, Action p2, int p3 = -1, int p4 = -1)
 	{
 		m_activeEffectCtrl.SetToUIStateExtra("Show");
-		TravelMissionItemUIController travelMissionItemUIController = _1 as TravelMissionItemUIController;
+		TravelMissionItemUIController travelMissionItemUIController = p1 as TravelMissionItemUIController;
 		if (travelMissionItemUIController != null)
 		{
-			travelMissionItemUIController.PlayGetEffect(m_activeGroup, _1);
+			travelMissionItemUIController.PlayGetEffect(m_activeGroup, p2);
 		}
-		StartCoroutine(PlayProgressGrowEffect((_1 < 0) ? m_curActiveNum : _1, (_1 < 0) ? GameStaticVar.gamePlayer._0024HBD() : _1));
+		StartCoroutine(PlayProgressGrowEffect((p3 < 0) ? m_curActiveNum : p3, (p4 < 0) ? GameStaticVar.gamePlayer._0024JCD() : p4));
 	}
 
-	private IEnumerator PlayProgressGrowEffect(int _1, int _1)
+	private IEnumerator PlayProgressGrowEffect(int p1, int p2)
 	{
 		float totalTime = 1f;
 		float time = 0f;
 		while (time <= totalTime)
 		{
 			time += Time.deltaTime;
-			float num = Mathf.Lerp(_1, _1, time);
+			float num = Mathf.Lerp(p1, p2, time);
 			m_activeProcessImage.fillAmount = num * 1f / (float)m_maxActiveNum;
 			m_curActiveText.SetTextSafely((int)num);
 			yield return null;
 		}
-		m_curActiveText.SetTextSafely(_1);
-		m_activeProcessImage.fillAmount = (float)_1 * 1f / (float)m_maxActiveNum;
+		m_curActiveText.SetTextSafely(p2);
+		m_activeProcessImage.fillAmount = (float)p2 * 1f / (float)m_maxActiveNum;
 	}
 
-	private void OnRewardItemFill(UIControllerBase _1)
+	private void OnRewardItemFill(UIControllerBase p1)
 	{
-		TravelMissionItemUIController travelMissionItemUIController = _1 as TravelMissionItemUIController;
+		TravelMissionItemUIController travelMissionItemUIController = p1 as TravelMissionItemUIController;
 		if (!(travelMissionItemUIController == null))
 		{
 			int index = travelMissionItemUIController.GetIndex();
@@ -219,27 +219,27 @@ public class TravelMissionUIController : UIControllerBase
 		}
 	}
 
-	private void OnMissionGetRewardButtonClick(UIControllerBase _1)
+	private void OnMissionGetRewardButtonClick(UIControllerBase p1)
 	{
 		if (EventOnMissionGetRewardButtonClick != null)
 		{
-			EventOnMissionGetRewardButtonClick(_1);
+			EventOnMissionGetRewardButtonClick(p1);
 		}
 	}
 
-	private void OnMissionGotoButtonClick(int _1)
+	private void OnMissionGotoButtonClick(int p1)
 	{
 		if (EventOnMissionGotoButtonClick != null)
 		{
-			EventOnMissionGotoButtonClick(_1);
+			EventOnMissionGotoButtonClick(p1);
 		}
 	}
 
-	private void OnActiveItemButtonClick(int _1, GameObject _1)
+	private void OnActiveItemButtonClick(int p1, GameObject p2)
 	{
 		if (EventOnActiveItemButtonClick != null)
 		{
-			EventOnActiveItemButtonClick(_1, _1);
+			EventOnActiveItemButtonClick(p1, p2);
 		}
 	}
 }

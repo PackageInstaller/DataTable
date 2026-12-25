@@ -5,8 +5,8 @@ namespace BlackJack.BJFramework.Runtime.Prefab;
 [AttributeUsage(AttributeTargets.Field)]
 public class AutoBindWithParentAttribute : AutoBindAttribute
 {
-	public AutoBindWithParentAttribute(string _1, InitState _1 = InitState.NotInit, bool _1 = false)
-		: base(_1, _1: true, _1, _1)
+	public AutoBindWithParentAttribute(string p1, InitState p2 = InitState.NotInit, bool p3 = false)
+		: base(p1, p2: true, p2, p3)
 	{
 	}
 }

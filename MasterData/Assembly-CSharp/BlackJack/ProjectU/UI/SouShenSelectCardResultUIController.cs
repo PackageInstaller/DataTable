@@ -73,12 +73,12 @@ public class SouShenSelectCardResultUIController : UIControllerBase
 		m_jumpBtn.AddClickListener(JumpAnim);
 	}
 
-	public void ShowUI(SouShenCardPoolInfo _1, int _1, List<int> _1, List<int> _1, int _1)
+	public void ShowUI(SouShenCardPoolInfo p1, int p2, List<int> p3, List<int> p4, int p5)
 	{
-		m_cardPoolId = _1.Id;
-		m_drawCount = _1;
-		m_drawTicketCount.SetTextSafely("x" + _1.Conf.TicketNum * _1);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.Conf.Ticket);
+		m_cardPoolId = p1.Id;
+		m_drawCount = p2;
+		m_drawTicketCount.SetTextSafely("x" + p1.Conf.TicketNum * p2);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.Conf.Ticket);
 		if (configDataItemInfo != null && !string.IsNullOrEmpty(configDataItemInfo.ItemIcon))
 		{
 			m_drawTicketIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
@@ -87,40 +87,40 @@ public class SouShenSelectCardResultUIController : UIControllerBase
 		m_cardItemPool.Deactive();
 		m_showCardIds.Clear();
 		m_cardCtrlList.Clear();
-		foreach (int item in _1)
+		foreach (int item in p4)
 		{
-			_1.Remove(item);
+			p3.Remove(item);
 		}
 		m_pureCardIds.Clear();
-		m_pureCardIds.AddRange(_1);
-		bool _2;
-		foreach (int item2 in _1)
+		m_pureCardIds.AddRange(p3);
+		bool p6;
+		foreach (int item2 in p3)
 		{
-			SouShenCardItemUIController souShenCardItemUIController = m_cardItemPool.Allocate(out _2);
-			if (_2)
+			SouShenCardItemUIController souShenCardItemUIController = m_cardItemPool.Allocate(out p6);
+			if (p6)
 			{
 				souShenCardItemUIController.Init();
 				souShenCardItemUIController.EventOnClick = OnCardClick;
 			}
-			souShenCardItemUIController.UpdateItem(num, item2, false, 1, IsCardNew(item2, _1), false);
+			souShenCardItemUIController.UpdateItem(num, item2, p3: false, 1, IsCardNew(item2, p3), p6: false);
 			num++;
 			m_cardCtrlList.Add(souShenCardItemUIController);
 		}
 		List<int> decomposeCardIdx = new List<int>();
-		foreach (int item3 in _1)
+		foreach (int item3 in p4)
 		{
-			SouShenCardItemUIController souShenCardItemUIController2 = m_cardItemPool.Allocate(out _2);
-			if (_2)
+			SouShenCardItemUIController souShenCardItemUIController2 = m_cardItemPool.Allocate(out p6);
+			if (p6)
 			{
 				souShenCardItemUIController2.Init();
 				souShenCardItemUIController2.EventOnClick = OnCardClick;
 			}
-			souShenCardItemUIController2.UpdateItem(num, item3, false, 1, false, false);
+			souShenCardItemUIController2.UpdateItem(num, item3, p3: false, 1, p5: false, p6: false);
 			decomposeCardIdx.Add(num);
 			num++;
 			m_cardCtrlList.Add(souShenCardItemUIController2);
 		}
-		m_mainState.SetToUIStateExtra("Show", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
@@ -130,28 +130,28 @@ public class SouShenSelectCardResultUIController : UIControllerBase
 		m_btnGroupState.SetToUIStateExtra("Ani");
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void ShowCardAnim(List<int> _1, bool _1 = false)
+	private void ShowCardAnim(List<int> p1, bool p2 = false)
 	{
 		foreach (SouShenCardItemUIController cardCtrl in m_cardCtrlList)
 		{
 			SouShenCardItemUIController animCardCtrl = cardCtrl;
-			cardCtrl.SetTurn2(_1: true, _1: true, _1, () =>
+			cardCtrl.SetTurn2(p1: true, p2: true, p2, () =>
 			{
-				if (_1.Contains(animCardCtrl.CardIndex))
+				if (p1.Contains(animCardCtrl.CardIndex))
 				{
 					ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(animCardCtrl.CardId);
-					animCardCtrl.ShowFixedFragmentAni(configDataSouShenCardInfo.DecomposeGetItemNum, _1, () =>
+					animCardCtrl.ShowFixedFragmentAni(configDataSouShenCardInfo.DecomposeGetItemNum, p2, () =>
 					{
 						OnCardAnimEnd(animCardCtrl.CardId);
 					});
@@ -164,9 +164,9 @@ public class SouShenSelectCardResultUIController : UIControllerBase
 		}
 	}
 
-	private void OnCardAnimEnd(int _1)
+	private void OnCardAnimEnd(int p1)
 	{
-		m_showCardIds.Add(_1);
+		m_showCardIds.Add(p1);
 		if (m_showCardIds.Count == m_cardCtrlList.Count)
 		{
 			OnFinallyAnim();
@@ -175,7 +175,7 @@ public class SouShenSelectCardResultUIController : UIControllerBase
 
 	private void OnFinallyAnim()
 	{
-		bool flag = GameStaticVar.gamePlayer._0024oEe(m_cardPoolId, m_drawCount, out var _);
+		bool flag = GameStaticVar.gamePlayer._0024WFe(m_cardPoolId, m_drawCount, out var _);
 		m_drawBtnState.SetToUIStateExtra(flag ? "Normal" : "Grey");
 		m_btnGroupState.SetToUIStateExtra("Normal");
 		if (ActionOnDrawAnimEnd != null)
@@ -187,7 +187,7 @@ public class SouShenSelectCardResultUIController : UIControllerBase
 	private void JumpAnim()
 	{
 		m_showCardIds.Clear();
-		ShowCardAnim(m_pureCardIds, _1: true);
+		ShowCardAnim(m_pureCardIds, p2: true);
 	}
 
 	private void OnDrawContinueClick()
@@ -198,22 +198,22 @@ public class SouShenSelectCardResultUIController : UIControllerBase
 		}
 	}
 
-	private void OnCardClick(int _1, int _1)
+	private void OnCardClick(int p1, int p2)
 	{
 		int count = m_cardCtrlList.Count;
 		int num = count >> 1;
-		bool flag = _1 > num;
+		bool p3 = p1 > num;
 		if (count % 2 == 0)
 		{
-			flag = _1 >= num;
+			p3 = p1 >= num;
 		}
-		SouShenCardDetailUITask.StartUITask(null, 0, _1, _1: false, flag);
+		SouShenCardDetailUITask.StartUITask(null, 0, p2, p4: false, p3);
 	}
 
-	private bool IsCardNew(int _1, List<int> _1)
+	private bool IsCardNew(int p1, List<int> p2)
 	{
-		int num = GameStaticVar.gamePlayer._0024kbD(_1);
-		int num2 = Enumerable.Count(_1, (int num3) => num3 == _1);
+		int num = GameStaticVar.gamePlayer._0024mcD(p1);
+		int num2 = Enumerable.Count(p2, (int num3) => num3 == p1);
 		return num == num2;
 	}
 }

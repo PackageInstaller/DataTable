@@ -8,22 +8,22 @@ public class TianDiZhanJiChallengeLevelDetailScoreInfo
 	public List<TianDiZhanJiChallengeLevelCharacterScoreInfo> CharacterScoreInfos = new List<TianDiZhanJiChallengeLevelCharacterScoreInfo>();
 
 	[CompilerGenerated]
-	private int _0024gUA;
+	private int _0024zUA;
 
 	[CompilerGenerated]
-	private int _0024GUA;
+	private int _0024ZUA;
 
 	public int KillMonsterScore
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024gUA;
+			return _0024zUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gUA = value;
+			_0024zUA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class TianDiZhanJiChallengeLevelDetailScoreInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GUA;
+			return _0024ZUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GUA = value;
+			_0024ZUA = value;
 		}
 	}
 }

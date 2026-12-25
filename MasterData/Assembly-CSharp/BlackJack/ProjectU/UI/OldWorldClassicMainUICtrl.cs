@@ -91,9 +91,9 @@ public class OldWorldClassicMainUICtrl : UIControllerBase
 		}
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
@@ -109,64 +109,64 @@ public class OldWorldClassicMainUICtrl : UIControllerBase
 			m_playerCurrency.UpdateAllCountText();
 		}
 		StoreUITask.UpdateRedPoint();
-		m_storeRedPoint._0024Fpb();
+		m_storeRedPoint._0024nPb();
 	}
 
 	private void RefreshRewardState()
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		bool flag = gamePlayer._0024JCe();
+		bool flag = gamePlayer._0024sDe();
 		m_rewardState.SetToUIStateExtra(flag ? "Got" : "Get");
-		gamePlayer._0024kCe(out var , out var _2, out var _);
-		if (.Count > 0)
+		gamePlayer._0024SDe(out var p, out var p2, out var _);
+		if (p.Count > 0)
 		{
-			m_rewardTxt1.SetTextSafely(.get_Item(0).Count);
+			m_rewardTxt1.SetTextSafely(p.get_Item(0).Count);
 		}
 		else
 		{
 			m_rewardTxt1.SetTextSafely(0);
 		}
-		if (.Count > 1)
+		if (p.Count > 1)
 		{
-			m_rewardTxt2.SetTextSafely(.get_Item(1).Count);
+			m_rewardTxt2.SetTextSafely(p.get_Item(1).Count);
 		}
 		else
 		{
 			m_rewardTxt2.SetTextSafely(0);
 		}
-		m_rewardEnergyCostTxt.SetTextSafely(_2);
+		m_rewardEnergyCostTxt.SetTextSafely(p2);
 		if (flag)
 		{
-			m_rewardBtnState.SetActiveSafely(_1: false);
+			m_rewardBtnState.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_rewardBtnState.SetToUIStateExtra((_2 == 0) ? "Gray" : "Normal");
+			m_rewardBtnState.SetToUIStateExtra((p2 == 0) ? "Gray" : "Normal");
 		}
 	}
 
-	private void OnItemClick(GameFunctionType _1)
+	private void OnItemClick(GameFunctionType p1)
 	{
 		if (ActionOnClick != null)
 		{
-			ActionOnClick(_1);
+			ActionOnClick(p1);
 		}
 	}
 
-	private void OnItemRewardClick(GameFunctionType _1, GameObject _1)
+	private void OnItemRewardClick(GameFunctionType p1, GameObject p2)
 	{
-		bool flag = GameStaticVar.gamePlayer._0024KCe(_1, out var _2);
-		if (_2 == 2005 && _1 == GameFunctionType.GameFunctionType_Mountain)
+		bool flag = GameStaticVar.gamePlayer._0024tDe(p1, out var p3);
+		if (p3 == 2005 && p1 == GameFunctionType.GameFunctionType_Mountain)
 		{
 			flag = true;
 		}
 		if (!flag)
 		{
-			m_popPanelCtrl?.Show(_1, _1);
+			m_popPanelCtrl?.Show(p2, p1);
 		}
 		else if (ActionOnRewardClick != null)
 		{
-			ActionOnRewardClick(_1);
+			ActionOnRewardClick(p1);
 		}
 	}
 

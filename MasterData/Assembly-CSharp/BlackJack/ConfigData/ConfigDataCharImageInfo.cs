@@ -180,19 +180,19 @@ public sealed class ConfigDataCharImageInfo : IMessage<ConfigDataCharImageInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharImageInfo(ConfigDataCharImageInfo _1)
+	public ConfigDataCharImageInfo(ConfigDataCharImageInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		Spine_ = _1.Spine_;
-		HeroPainting_ = _1.HeroPainting_;
-		Image_ = _1.Image_;
-		Direction_ = _1.Direction_;
-		BattleDialogScale_ = _1.BattleDialogScale_;
-		BattleDialogXOffset_ = _1.BattleDialogXOffset_;
-		BattleDialogYOffset_ = _1.BattleDialogYOffset_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		Spine_ = p1.Spine_;
+		HeroPainting_ = p1.HeroPainting_;
+		Image_ = p1.Image_;
+		Direction_ = p1.Direction_;
+		BattleDialogScale_ = p1.BattleDialogScale_;
+		BattleDialogXOffset_ = p1.BattleDialogXOffset_;
+		BattleDialogYOffset_ = p1.BattleDialogYOffset_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,59 +202,59 @@ public sealed class ConfigDataCharImageInfo : IMessage<ConfigDataCharImageInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharImageInfo);
+		return Equals(p1 as ConfigDataCharImageInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharImageInfo _1)
+	public bool Equals(ConfigDataCharImageInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (Spine != _1.Spine)
+		if (Spine != p1.Spine)
 		{
 			return false;
 		}
-		if (HeroPainting != _1.HeroPainting)
+		if (HeroPainting != p1.HeroPainting)
 		{
 			return false;
 		}
-		if (Image != _1.Image)
+		if (Image != p1.Image)
 		{
 			return false;
 		}
-		if (Direction != _1.Direction)
+		if (Direction != p1.Direction)
 		{
 			return false;
 		}
-		if (BattleDialogScale != _1.BattleDialogScale)
+		if (BattleDialogScale != p1.BattleDialogScale)
 		{
 			return false;
 		}
-		if (BattleDialogXOffset != _1.BattleDialogXOffset)
+		if (BattleDialogXOffset != p1.BattleDialogXOffset)
 		{
 			return false;
 		}
-		if (BattleDialogYOffset != _1.BattleDialogYOffset)
+		if (BattleDialogYOffset != p1.BattleDialogYOffset)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -311,56 +311,56 @@ public sealed class ConfigDataCharImageInfo : IMessage<ConfigDataCharImageInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (Spine.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Spine);
+			p1.WriteRawTag(34);
+			p1.WriteString(Spine);
 		}
 		if (HeroPainting.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(HeroPainting);
+			p1.WriteRawTag(42);
+			p1.WriteString(HeroPainting);
 		}
 		if (Image.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Image);
+			p1.WriteRawTag(50);
+			p1.WriteString(Image);
 		}
 		if (Direction != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Direction);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Direction);
 		}
 		if (BattleDialogScale != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BattleDialogScale);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BattleDialogScale);
 		}
 		if (BattleDialogXOffset != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(BattleDialogXOffset);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(BattleDialogXOffset);
 		}
 		if (BattleDialogYOffset != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(BattleDialogYOffset);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(BattleDialogYOffset);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -412,87 +412,87 @@ public sealed class ConfigDataCharImageInfo : IMessage<ConfigDataCharImageInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharImageInfo _1)
+	public void MergeFrom(ConfigDataCharImageInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			if (_1.Spine.Length != 0)
+			if (p1.Spine.Length != 0)
 			{
-				Spine = _1.Spine;
+				Spine = p1.Spine;
 			}
-			if (_1.HeroPainting.Length != 0)
+			if (p1.HeroPainting.Length != 0)
 			{
-				HeroPainting = _1.HeroPainting;
+				HeroPainting = p1.HeroPainting;
 			}
-			if (_1.Image.Length != 0)
+			if (p1.Image.Length != 0)
 			{
-				Image = _1.Image;
+				Image = p1.Image;
 			}
-			if (_1.Direction != 0)
+			if (p1.Direction != 0)
 			{
-				Direction = _1.Direction;
+				Direction = p1.Direction;
 			}
-			if (_1.BattleDialogScale != 0)
+			if (p1.BattleDialogScale != 0)
 			{
-				BattleDialogScale = _1.BattleDialogScale;
+				BattleDialogScale = p1.BattleDialogScale;
 			}
-			if (_1.BattleDialogXOffset != 0)
+			if (p1.BattleDialogXOffset != 0)
 			{
-				BattleDialogXOffset = _1.BattleDialogXOffset;
+				BattleDialogXOffset = p1.BattleDialogXOffset;
 			}
-			if (_1.BattleDialogYOffset != 0)
+			if (p1.BattleDialogYOffset != 0)
 			{
-				BattleDialogYOffset = _1.BattleDialogYOffset;
+				BattleDialogYOffset = p1.BattleDialogYOffset;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				Spine = string.Intern(_1.ReadString());
+				Spine = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				HeroPainting = string.Intern(_1.ReadString());
+				HeroPainting = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				Image = string.Intern(_1.ReadString());
+				Image = string.Intern(p1.ReadString());
 				break;
 			case 56u:
-				Direction = _1.ReadInt32();
+				Direction = p1.ReadInt32();
 				break;
 			case 64u:
-				BattleDialogScale = _1.ReadInt32();
+				BattleDialogScale = p1.ReadInt32();
 				break;
 			case 72u:
-				BattleDialogXOffset = _1.ReadInt32();
+				BattleDialogXOffset = p1.ReadInt32();
 				break;
 			case 80u:
-				BattleDialogYOffset = _1.ReadInt32();
+				BattleDialogYOffset = p1.ReadInt32();
 				break;
 			}
 		}

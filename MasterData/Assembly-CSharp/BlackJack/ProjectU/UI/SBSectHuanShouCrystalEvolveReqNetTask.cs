@@ -11,10 +11,10 @@ public class SBSectHuanShouCrystalEvolveReqNetTask : PeakArenaNetTaskBase<SBSect
 
 	public SBSectHuanShouCrystalTermInfo termInfo { get; private set; }
 
-	public SBSectHuanShouCrystalEvolveReqNetTask(long _1, List<int> _1)
+	public SBSectHuanShouCrystalEvolveReqNetTask(long p1, List<int> p2)
 	{
-		crystalInstanceId = _1;
-		removeTerms = _1;
+		crystalInstanceId = p1;
+		removeTerms = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -34,10 +34,10 @@ public class SBSectHuanShouCrystalEvolveReqNetTask : PeakArenaNetTaskBase<SBSect
 		m_playerContext.EventOnSBSectHuanShouCrystalUpgradeAck -= OnReqEvolveAck;
 	}
 
-	private void OnReqEvolveAck(int _1, long _1, SBSectHuanShouCrystalTermInfo _1)
+	private void OnReqEvolveAck(int p1, long p2, SBSectHuanShouCrystalTermInfo p3)
 	{
-		Result = _1;
-		termInfo = _1;
+		Result = p1;
+		termInfo = p3;
 		OnTransactionComplete();
 	}
 }

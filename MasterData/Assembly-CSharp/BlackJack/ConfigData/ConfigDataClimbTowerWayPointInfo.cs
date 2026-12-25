@@ -157,19 +157,19 @@ public sealed class ConfigDataClimbTowerWayPointInfo : IMessage<ConfigDataClimbT
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataClimbTowerWayPointInfo(ConfigDataClimbTowerWayPointInfo _1)
+	public ConfigDataClimbTowerWayPointInfo(ConfigDataClimbTowerWayPointInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Desc_ = _1.Desc_;
-		LinkedPoints_ = _1.LinkedPoints_.Clone();
-		EventList_ = _1.EventList_.Clone();
-		EventRatioList_ = _1.EventRatioList_.Clone();
-		Energy_ = _1.Energy_;
-		Area_ = _1.Area_;
-		Level_ = _1.Level_;
-		Plies_ = _1.Plies_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Desc_ = p1.Desc_;
+		LinkedPoints_ = p1.LinkedPoints_.Clone();
+		EventList_ = p1.EventList_.Clone();
+		EventRatioList_ = p1.EventRatioList_.Clone();
+		Energy_ = p1.Energy_;
+		Area_ = p1.Area_;
+		Level_ = p1.Level_;
+		Plies_ = p1.Plies_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -179,59 +179,59 @@ public sealed class ConfigDataClimbTowerWayPointInfo : IMessage<ConfigDataClimbT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataClimbTowerWayPointInfo);
+		return Equals(p1 as ConfigDataClimbTowerWayPointInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataClimbTowerWayPointInfo _1)
+	public bool Equals(ConfigDataClimbTowerWayPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Desc != _1.Desc)
+		if (Desc != p1.Desc)
 		{
 			return false;
 		}
-		if (!LinkedPoints_.Equals(_1.LinkedPoints_))
+		if (!LinkedPoints_.Equals(p1.LinkedPoints_))
 		{
 			return false;
 		}
-		if (!EventList_.Equals(_1.EventList_))
+		if (!EventList_.Equals(p1.EventList_))
 		{
 			return false;
 		}
-		if (!EventRatioList_.Equals(_1.EventRatioList_))
+		if (!EventRatioList_.Equals(p1.EventRatioList_))
 		{
 			return false;
 		}
-		if (Energy != _1.Energy)
+		if (Energy != p1.Energy)
 		{
 			return false;
 		}
-		if (Area != _1.Area)
+		if (Area != p1.Area)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Plies != _1.Plies)
+		if (Plies != p1.Plies)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -279,44 +279,44 @@ public sealed class ConfigDataClimbTowerWayPointInfo : IMessage<ConfigDataClimbT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Desc.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Desc);
+			p1.WriteRawTag(26);
+			p1.WriteString(Desc);
 		}
-		LinkedPoints_.WriteTo(_1, _repeated_LinkedPoints_codec);
-		EventList_.WriteTo(_1, _repeated_EventList_codec);
-		EventRatioList_.WriteTo(_1, _repeated_EventRatioList_codec);
+		LinkedPoints_.WriteTo(p1, _repeated_LinkedPoints_codec);
+		EventList_.WriteTo(p1, _repeated_EventList_codec);
+		EventRatioList_.WriteTo(p1, _repeated_EventRatioList_codec);
 		if (Energy != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Energy);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Energy);
 		}
 		if (Area != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(Area);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(Area);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(Level);
 		}
 		if (Plies != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Plies);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Plies);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -359,24 +359,24 @@ public sealed class ConfigDataClimbTowerWayPointInfo : IMessage<ConfigDataClimbT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataClimbTowerWayPointInfo _1)
+	public void MergeFrom(ConfigDataClimbTowerWayPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Desc.Length != 0)
+		if (p1.Desc.Length != 0)
 		{
-			Desc = _1.Desc;
+			Desc = p1.Desc;
 		}
 		if (LinkedPoints_ == CommonFields.DefaultInts)
 		{
 			LinkedPoints_ = CommonFields.TempInts;
-			LinkedPoints_.Add(_1.LinkedPoints_);
+			LinkedPoints_.Add(p1.LinkedPoints_);
 			if (LinkedPoints_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -388,12 +388,12 @@ public sealed class ConfigDataClimbTowerWayPointInfo : IMessage<ConfigDataClimbT
 		}
 		else
 		{
-			LinkedPoints_.Add(_1.LinkedPoints_);
+			LinkedPoints_.Add(p1.LinkedPoints_);
 		}
 		if (EventList_ == CommonFields.DefaultInts)
 		{
 			EventList_ = CommonFields.TempInts;
-			EventList_.Add(_1.EventList_);
+			EventList_.Add(p1.EventList_);
 			if (EventList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -405,12 +405,12 @@ public sealed class ConfigDataClimbTowerWayPointInfo : IMessage<ConfigDataClimbT
 		}
 		else
 		{
-			EventList_.Add(_1.EventList_);
+			EventList_.Add(p1.EventList_);
 		}
 		if (EventRatioList_ == CommonFields.DefaultInts)
 		{
 			EventRatioList_ = CommonFields.TempInts;
-			EventRatioList_.Add(_1.EventRatioList_);
+			EventRatioList_.Add(p1.EventRatioList_);
 			if (EventRatioList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -422,50 +422,50 @@ public sealed class ConfigDataClimbTowerWayPointInfo : IMessage<ConfigDataClimbT
 		}
 		else
 		{
-			EventRatioList_.Add(_1.EventRatioList_);
+			EventRatioList_.Add(p1.EventRatioList_);
 		}
-		if (_1.Energy != 0)
+		if (p1.Energy != 0)
 		{
-			Energy = _1.Energy;
+			Energy = p1.Energy;
 		}
-		if (_1.Area != 0)
+		if (p1.Area != 0)
 		{
-			Area = _1.Area;
+			Area = p1.Area;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.Plies != 0)
+		if (p1.Plies != 0)
 		{
-			Plies = _1.Plies;
+			Plies = p1.Plies;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Desc = string.Intern(_1.ReadString());
+				Desc = string.Intern(p1.ReadString());
 				break;
 			case 32u:
 			case 34u:
 				if (LinkedPoints_ == CommonFields.DefaultInts)
 				{
 					LinkedPoints_ = CommonFields.TempInts;
-					LinkedPoints_.AddEntriesFrom(_1, _repeated_LinkedPoints_codec);
+					LinkedPoints_.AddEntriesFrom(p1, _repeated_LinkedPoints_codec);
 					if (LinkedPoints_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -477,7 +477,7 @@ public sealed class ConfigDataClimbTowerWayPointInfo : IMessage<ConfigDataClimbT
 				}
 				else
 				{
-					LinkedPoints_.AddEntriesFrom(_1, _repeated_LinkedPoints_codec);
+					LinkedPoints_.AddEntriesFrom(p1, _repeated_LinkedPoints_codec);
 				}
 				break;
 			case 40u:
@@ -485,7 +485,7 @@ public sealed class ConfigDataClimbTowerWayPointInfo : IMessage<ConfigDataClimbT
 				if (EventList_ == CommonFields.DefaultInts)
 				{
 					EventList_ = CommonFields.TempInts;
-					EventList_.AddEntriesFrom(_1, _repeated_EventList_codec);
+					EventList_.AddEntriesFrom(p1, _repeated_EventList_codec);
 					if (EventList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -497,7 +497,7 @@ public sealed class ConfigDataClimbTowerWayPointInfo : IMessage<ConfigDataClimbT
 				}
 				else
 				{
-					EventList_.AddEntriesFrom(_1, _repeated_EventList_codec);
+					EventList_.AddEntriesFrom(p1, _repeated_EventList_codec);
 				}
 				break;
 			case 48u:
@@ -505,7 +505,7 @@ public sealed class ConfigDataClimbTowerWayPointInfo : IMessage<ConfigDataClimbT
 				if (EventRatioList_ == CommonFields.DefaultInts)
 				{
 					EventRatioList_ = CommonFields.TempInts;
-					EventRatioList_.AddEntriesFrom(_1, _repeated_EventRatioList_codec);
+					EventRatioList_.AddEntriesFrom(p1, _repeated_EventRatioList_codec);
 					if (EventRatioList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -517,20 +517,20 @@ public sealed class ConfigDataClimbTowerWayPointInfo : IMessage<ConfigDataClimbT
 				}
 				else
 				{
-					EventRatioList_.AddEntriesFrom(_1, _repeated_EventRatioList_codec);
+					EventRatioList_.AddEntriesFrom(p1, _repeated_EventRatioList_codec);
 				}
 				break;
 			case 56u:
-				Energy = _1.ReadInt32();
+				Energy = p1.ReadInt32();
 				break;
 			case 64u:
-				Area = _1.ReadInt32();
+				Area = p1.ReadInt32();
 				break;
 			case 72u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 80u:
-				Plies = _1.ReadInt32();
+				Plies = p1.ReadInt32();
 				break;
 			}
 		}

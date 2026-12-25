@@ -25,11 +25,11 @@ public class GDBattleFinishNetTask : NetWorkTaskBase<GDBattleFinishNetTask>
 
 	public List<int> AchievementIds => m_achievementIds;
 
-	public GDBattleFinishNetTask(int _1, int _1, BattleRecord _1)
+	public GDBattleFinishNetTask(int p1, int p2, BattleRecord p3)
 	{
-		m_entryId = _1;
-		m_levelId = _1;
-		m_battleRecord = _1;
+		m_entryId = p1;
+		m_levelId = p2;
+		m_battleRecord = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -49,19 +49,19 @@ public class GDBattleFinishNetTask : NetWorkTaskBase<GDBattleFinishNetTask>
 		m_playerContext.EventOnGDTribulationBattleFinishAck -= OnAck;
 	}
 
-	private void OnAck(int _1, List<int> _1, List<BagItem> _1)
+	private void OnAck(int p1, List<int> p2, List<BagItem> p3)
 	{
-		Result = _1;
+		Result = p1;
 		m_completedRewards.Clear();
-		if (_1 != null)
+		if (p3 != null)
 		{
-			m_completedRewards.AddRange(_1);
+			m_completedRewards.AddRange(p3);
 		}
 		m_achievementIds.Clear();
 		m_achievementRewardRewards.Clear();
-		if (_1 != null)
+		if (p2 != null)
 		{
-			m_achievementIds.AddRange(_1);
+			m_achievementIds.AddRange(p2);
 			foreach (int achievementId in m_achievementIds)
 			{
 				ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(achievementId);

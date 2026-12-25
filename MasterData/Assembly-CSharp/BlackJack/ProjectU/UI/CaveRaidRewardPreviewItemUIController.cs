@@ -41,28 +41,28 @@ public class CaveRaidRewardPreviewItemUIController : UIControllerBase
 		InitItemCtrl(m_itemDummy3);
 	}
 
-	public void UpdateView(int _1, CaveRaidChapterInfo _1)
+	public void UpdateView(int p1, CaveRaidChapterInfo p2)
 	{
-		ConfigDataMountainChapterInfo config = _1.config;
-		ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(_1 + 1);
+		ConfigDataMountainChapterInfo config = p2.config;
+		ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(p1 + 1);
 		m_indexText.text = configDataNumberInfo.Complex;
 		UIUtility.RefreshItemCtrlListByDropGroup(m_itemCtrlList, config.Preview);
 	}
 
-	public void SetState(EState _1)
+	public void SetState(EState p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(GetStateName(_1));
+		m_mainStateCtrl.SetToUIStateExtra(GetStateName(p1));
 	}
 
-	private void InitItemCtrl(GameObject _1)
+	private void InitItemCtrl(GameObject p1)
 	{
-		CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(_1.transform, true, false);
+		CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(p1.transform, p2: true, p3: false);
 		m_itemCtrlList.Add(item);
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.Normal => "White", 
 			EState.Empty => "Empty", 

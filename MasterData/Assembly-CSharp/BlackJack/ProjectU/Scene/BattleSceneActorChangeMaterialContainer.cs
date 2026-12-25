@@ -7,14 +7,14 @@ public class BattleSceneActorChangeMaterialContainer : MonoBehaviour
 {
 	private readonly List<BattleSceneActorChangeMaterial> m_changeMaterials = new List<BattleSceneActorChangeMaterial>();
 
-	public void Init(ActorBase _1)
+	public void Init(ActorBase p1)
 	{
 		m_changeMaterials.Clear();
 		BattleSceneActorChangeMaterial[] componentsInChildren = GetComponentsInChildren<BattleSceneActorChangeMaterial>();
 		BattleSceneActorChangeMaterial[] array = componentsInChildren;
 		for (int i = 0; i < array.Length; i++)
 		{
-			array[i].Init(_1);
+			array[i].Init(p1);
 		}
 		m_changeMaterials.AddRange(componentsInChildren);
 	}
@@ -28,11 +28,11 @@ public class BattleSceneActorChangeMaterialContainer : MonoBehaviour
 		m_changeMaterials.Clear();
 	}
 
-	public void AddChangeMaterial(BattleSceneActorChangeMaterial _1)
+	public void AddChangeMaterial(BattleSceneActorChangeMaterial p1)
 	{
-		if (!m_changeMaterials.Contains(_1))
+		if (!m_changeMaterials.Contains(p1))
 		{
-			m_changeMaterials.Add(_1);
+			m_changeMaterials.Add(p1);
 		}
 	}
 }

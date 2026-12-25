@@ -9,13 +9,13 @@ public abstract class AssignCharacterP2CountCliqueConditionInfo : CliqueChalleng
 		AddParamInfo(ECliqueConditionParamType.CharacterName);
 	}
 
-	protected sealed override void OnAnalyzeParams(DelegateAcceptCondInfo _1)
+	protected sealed override void OnAnalyzeParams(DelegateAcceptCondInfo p1)
 	{
-		AddParam(_1.P1);
+		AddParam(p1.P1);
 	}
 
-	public sealed override int GetMaxCount(DelegateAcceptCondInfo _1)
+	public sealed override int GetMaxCount(DelegateAcceptCondInfo p1)
 	{
-		return _1.P2;
+		return p1.P2;
 	}
 }

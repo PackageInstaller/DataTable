@@ -60,13 +60,13 @@ public class BattleCtriditionalStyleUICtrl : UIControllerBase
 		m_dengJiButton.onClick.AddListener(OnCtriditionalBtnClick);
 		m_curActionTotalScore = 0;
 		m_scoreTxt.SetTextSafely(0);
-		m_textStateCtrl.SetToUIStateExtra("Close", true);
+		m_textStateCtrl.SetToUIStateExtra("Close", p2: true);
 	}
 
-	public void UpdateView(bool _1 = false)
+	public void UpdateView(bool p1 = false)
 	{
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
-		int num = mainBattle._0024eEd();
+		int num = mainBattle._0024gFd();
 		ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleExploerLevelUpInfo(num);
 		ConfigDataCTriditionalStyleExploerLevelUpInfo configDataCTriditionalStyleExploerLevelUpInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleExploerLevelUpInfo(num + 1);
 		if (num != m_lastLv)
@@ -74,35 +74,35 @@ public class BattleCtriditionalStyleUICtrl : UIControllerBase
 			m_lastLv = num;
 			m_lvTxt.text = num.ToString();
 		}
-		int num2 = mainBattle._0024EEd();
+		int num2 = mainBattle._0024GFd();
 		int num3 = configDataCTriditionalStyleExploerLevelUpInfo?.Exp ?? 0;
 		lvProgress.fillAmount = ((num3 == 0) ? 1f : ((float)num2 / (float)num3));
-		m_waveTxt.SetTextSafely(mainBattle._0024FEd());
-		if (_1)
+		m_waveTxt.SetTextSafely(mainBattle._0024HFd());
+		if (p1)
 		{
-			m_scoreTxt.SetTextSafely(mainBattle._0024fEd());
+			m_scoreTxt.SetTextSafely(mainBattle._0024hFd());
 			m_textStateCtrl.SetToUIStateExtra("Close");
-			m_deltaText.SetActiveSafely(_1: false);
+			m_deltaText.SetActiveSafely(p2: false);
 			m_curActionTotalScore = 0;
 		}
 	}
 
-	public void PlayExpAni(ActionProcessGetKillExp _1, Action _1)
+	public void PlayExpAni(ActionProcessGetKillExp p1, Action p2)
 	{
-		if (_1 != null && _1.m_exp != 0)
+		if (p1 != null && p1.m_exp != 0)
 		{
 			if (m_effectEndAction != null)
 			{
 				m_effectEndAction();
 			}
-			m_isUpgrade = _1.m_isUpgrade;
-			m_effectEndAction = _1;
-			AdjustEffectPos(_1.m_location);
+			m_isUpgrade = p1.m_isUpgrade;
+			m_effectEndAction = p2;
+			AdjustEffectPos(p1.m_location);
 			m_dengJiUIState.SetToUIStateExtra("LoopFX");
 			SplineEffectPlayer component = GameObjectUtility.CloneGameObject(m_effectPrefab, m_effectPrefab.transform.parent).GetComponent<SplineEffectPlayer>();
 			if (!(component == null))
 			{
-				component._0024pPb(PlayEffectEnd, _1: true);
+				component._0024Wqb(PlayEffectEnd, p2: true);
 				m_effectPlayers.Enqueue(component);
 			}
 		}
@@ -132,13 +132,13 @@ public class BattleCtriditionalStyleUICtrl : UIControllerBase
 		}
 	}
 
-	private void AdjustEffectPos(Grid2D? _1)
+	private void AdjustEffectPos(Grid2D? p1)
 	{
-		if (!_1.HasValue)
+		if (!p1.HasValue)
 		{
 			return;
 		}
-		Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(_1.Value);
+		Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(p1.Value);
 		Camera mainCamera = MonoSingleton<BattleSceneCameraManager>.Instance.MainCamera;
 		if (mainCamera == null)
 		{
@@ -169,13 +169,13 @@ public class BattleCtriditionalStyleUICtrl : UIControllerBase
 		}
 	}
 
-	public void PlayScoreAni(ActionProcessGetKillExp _1)
+	public void PlayScoreAni(ActionProcessGetKillExp p1)
 	{
-		if (_1 != null && _1.m_score != 0)
+		if (p1 != null && p1.m_score != 0)
 		{
-			m_curActionTotalScore += _1.m_score;
+			m_curActionTotalScore += p1.m_score;
 			m_textStateCtrl.SetToUIStateExtra("Show");
-			m_deltaText.SetActiveSafely(_1: true);
+			m_deltaText.SetActiveSafely(p2: true);
 			m_deltaText.SetTextSafely("+" + m_curActionTotalScore);
 		}
 	}

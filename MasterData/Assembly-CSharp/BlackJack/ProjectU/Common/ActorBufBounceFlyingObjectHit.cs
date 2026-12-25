@@ -9,83 +9,83 @@ public class ActorBufBounceFlyingObjectHit : ActorBufTriggerable
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	private BounceFlyingObjectHit _0024nH;
+	private BounceFlyingObjectHit _0024NH;
 
 	protected DefaultSkillDamageFactorProvider m_skillDamageFactorProvider = new DefaultSkillDamageFactorProvider();
 
-	public ActorBufBounceFlyingObjectHit(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufBounceFlyingObjectHit(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
-		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_Attack, m_confInfo.FuncParams.get_Item(17));
-		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_Spirit, m_confInfo.FuncParams.get_Item(18));
-		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_PhysicDefend, m_confInfo.FuncParams.get_Item(19));
-		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_MagicDefend, m_confInfo.FuncParams.get_Item(20));
-		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_DestHpMax, m_confInfo.FuncParams.get_Item(21));
-		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_DestCurHp, m_confInfo.FuncParams.get_Item(22));
-		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_DestLostHp, m_confInfo.FuncParams.get_Item(23));
+		m_skillDamageFactorProvider._0024mhA(SkillDamageFactorType.SkillDamageFactorType_Attack, m_confInfo.FuncParams.get_Item(17));
+		m_skillDamageFactorProvider._0024mhA(SkillDamageFactorType.SkillDamageFactorType_Spirit, m_confInfo.FuncParams.get_Item(18));
+		m_skillDamageFactorProvider._0024mhA(SkillDamageFactorType.SkillDamageFactorType_PhysicDefend, m_confInfo.FuncParams.get_Item(19));
+		m_skillDamageFactorProvider._0024mhA(SkillDamageFactorType.SkillDamageFactorType_MagicDefend, m_confInfo.FuncParams.get_Item(20));
+		m_skillDamageFactorProvider._0024mhA(SkillDamageFactorType.SkillDamageFactorType_DestHpMax, m_confInfo.FuncParams.get_Item(21));
+		m_skillDamageFactorProvider._0024mhA(SkillDamageFactorType.SkillDamageFactorType_DestCurHp, m_confInfo.FuncParams.get_Item(22));
+		m_skillDamageFactorProvider._0024mhA(SkillDamageFactorType.SkillDamageFactorType_DestLostHp, m_confInfo.FuncParams.get_Item(23));
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
 		if (m_bufEffectTargetsCollector != null)
 		{
-			return m_bufEffectTargetsCollector._0024vlC();
+			return m_bufEffectTargetsCollector._0024SmC();
 		}
 		return EnumerableEmptyRefs.EmptyActorList;
 	}
 
-	protected override List<Grid2D> _0024kkC()
+	protected override List<Grid2D> _0024HlC()
 	{
 		if (m_bufEffectTargetsCollector != null)
 		{
-			return m_bufEffectTargetsCollector._0024ZkC();
+			return m_bufEffectTargetsCollector._0024xlC();
 		}
 		return EnumerableEmptyRefs.EmptyGrid2DList;
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
 		if (m_bufEffectTargetsCollector != null)
 		{
-			m_bufEffectTargetsCollector._0024RkC();
-			m_bufEffectTargetsCollector._0024UlC();
+			m_bufEffectTargetsCollector._0024plC();
+			m_bufEffectTargetsCollector._0024smC();
 		}
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		return _0024JkC().Count > 0;
+		return _0024hlC().Count > 0;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		ActorSkillBase actorSkillBase = m_owner._0024VIC(8053, this);
-		actorSkillBase._0024FdA(_0024FL());
+		ActorSkillBase actorSkillBase = m_owner._0024RJC(8053, this);
+		actorSkillBase._0024KdA(_0024FL());
 		Fix64 fix = (Formula.Fix64_10000 + new Fix64(m_confInfo.LevelPropertiesMulti * (m_level - 1))) / Formula.Fix64_10000;
-		actorSkillBase._0024gdA(_0024gL());
-		actorSkillBase._0024GdA((int)(long)(new Fix64(_0024GL()) * fix * _0024jL()));
-		actorSkillBase._0024IdA(_0024hL());
-		actorSkillBase._0024jdA(_0024HL());
+		actorSkillBase._0024ldA(_0024gL());
+		actorSkillBase._0024LdA((int)(long)(new Fix64(_0024GL()) * fix * _0024jL()));
+		actorSkillBase._0024NdA(_0024hL());
+		actorSkillBase._0024odA(_0024HL());
 		for (int i = 0; i < 8; i++)
 		{
-			actorSkillBase._0024idA((SkillDamageFactorType)i, (int)(long)(new Fix64(_0024JL((SkillDamageFactorType)i)) * fix * _0024jL()));
+			actorSkillBase._0024ndA((SkillDamageFactorType)i, (int)(long)(new Fix64(_0024JL((SkillDamageFactorType)i)) * fix * _0024jL()));
 		}
 		ActorSkillNonNormalAttackBase actorSkillNonNormalAttackBase = actorSkillBase as ActorSkillNonNormalAttackBase;
-		_0024nH = new BounceFlyingObjectHit(_0024PKC(), m_owner, _0024iL(), _0024kL(), _0024qKC(), _0024QKC(), IsBreakWhenOwnerIsDead, _0024rKC());
-		_0024nH._0024dGA(actorSkillNonNormalAttackBase, _0024JkC(), _1: false, _1: false, _0024EL());
-		_0024nH._0024STC(_0024IL());
-		_0024nH._0024tTC(_1: true);
-		actorSkillNonNormalAttackBase._0024UdA(_0024nH);
-		actorSkillBase._0024SSC(null, _0024JkC());
+		_0024NH = new BounceFlyingObjectHit(_0024nLC(), m_owner, _0024iL(), _0024kL(), _0024NLC(), _0024oLC(), IsBreakWhenOwnerIsDead, _0024OLC());
+		_0024NH._0024RGA(actorSkillNonNormalAttackBase, _0024hlC(), p3: false, p4: false, _0024EL());
+		_0024NH._0024tUC(_0024IL());
+		_0024NH._0024TUC(p1: true);
+		actorSkillNonNormalAttackBase._0024ZdA(_0024NH);
+		actorSkillBase._0024sTC(null, _0024hlC());
 	}
 
-	public override void _0024IkC(BattleActorChar _1)
+	public override void _0024glC(BattleActorChar p1)
 	{
-		base._0024IkC(_1);
-		_0024tkC();
+		base._0024glC(p1);
+		_0024QlC();
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024EL(), _0024fL(), 1);
 	}
@@ -100,22 +100,22 @@ public class ActorBufBounceFlyingObjectHit : ActorBufTriggerable
 		return m_confInfo.FuncParams.get_Item(12);
 	}
 
-	protected virtual List<int> _0024PKC()
+	protected virtual List<int> _0024nLC()
 	{
 		return m_confInfo.FuncParams;
 	}
 
-	protected virtual bool _0024qKC()
+	protected virtual bool _0024NLC()
 	{
 		return false;
 	}
 
-	protected virtual bool _0024QKC()
+	protected virtual bool _0024oLC()
 	{
 		return true;
 	}
 
-	protected virtual bool _0024rKC()
+	protected virtual bool _0024OLC()
 	{
 		if (m_confInfo.FuncParams.Count > 30)
 		{
@@ -134,12 +134,12 @@ public class ActorBufBounceFlyingObjectHit : ActorBufTriggerable
 		return (ActorSign)m_confInfo.FuncParams.get_Item(14);
 	}
 
-	public override bool _0024ykC()
+	public override bool _0024VlC()
 	{
 		return m_confInfo.FuncParams.get_Item(15) == 1;
 	}
 
-	public override bool _0024YkC()
+	public override bool _0024wlC()
 	{
 		if (m_confInfo.FuncParams.Count > 26)
 		{
@@ -194,9 +194,9 @@ public class ActorBufBounceFlyingObjectHit : ActorBufTriggerable
 		return Fix64.One;
 	}
 
-	public int _0024JL(SkillDamageFactorType _1)
+	public int _0024JL(SkillDamageFactorType p1)
 	{
-		return m_skillDamageFactorProvider._0024blC(_1);
+		return m_skillDamageFactorProvider._0024YLC(p1);
 	}
 
 	protected BattleActorChar _0024kL()

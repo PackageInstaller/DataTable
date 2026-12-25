@@ -40,10 +40,10 @@ public class BattleActorDetailDivineUIController : BattleActorDetailUIController
 		SetButtonClickListener("m_divineWeaponSkillButton", OnDivineWeaponSkillButtonClick);
 	}
 
-	public override void UpdateAndShowActorDetailUI(BattleActorInfo _1)
+	public override void UpdateAndShowActorDetailUI(BattleActorInfo p1)
 	{
-		UpdateAndShowActorDetailUIInternal(_1, 10);
-		if (BattleCardGameHelper.IsSouShenMonsterWithEffect(_1.BattleActor, out var _))
+		UpdateAndShowActorDetailUIInternal(p1, 10);
+		if (BattleCardGameHelper.IsSouShenMonsterWithEffect(p1.BattleActor, out var _))
 		{
 			SouShenMonsterEffectInfoUpdate();
 		}
@@ -53,13 +53,13 @@ public class BattleActorDetailDivineUIController : BattleActorDetailUIController
 		}
 		if (m_descUIController != null)
 		{
-			m_descUIController.SetActiveSafely(_1: false);
+			m_descUIController.SetActiveSafely(p2: false);
 		}
 	}
 
 	private void DivineWeaponInfoUpdate()
 	{
-		m_levelGroup.SetActiveSafely(_1: true);
+		m_levelGroup.SetActiveSafely(p2: true);
 		m_title.text = StringTableId.StringTableId_SouShenShenBing.GetString();
 		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterBaseInfo(m_battleActorInfo.CharacterId);
 		ConfigDataDivineWeaponInfo divineWeaponInfo = configDataCharacterBaseInfo.Weapon.DivineWeaponInfo;
@@ -68,7 +68,7 @@ public class BattleActorDetailDivineUIController : BattleActorDetailUIController
 			return;
 		}
 		int skillUnitId = configDataCharacterBaseInfo.Weapon.DivineWeaponInfo.SkillUnitId;
-		int num = m_battleActorInfo.BattleActor._0024mI().m_divineWeaponUnitInfo._0024yFb();
+		int num = m_battleActorInfo.BattleActor._0024mI().m_divineWeaponUnitInfo._0024eGb();
 		m_divineWeaponGradeText.text = UIUtility.GetChineseNumbers(num);
 		foreach (KeyValuePair<int, ConfigDataDivineWeaponEnhanceUnitLevelInfo> item in ConfigDataHelper.ConfigDataLoader.GetAllConfigDataDivineWeaponEnhanceUnitLevelInfo())
 		{
@@ -84,11 +84,11 @@ public class BattleActorDetailDivineUIController : BattleActorDetailUIController
 		}
 	}
 
-	private int CheckDivineSkillCD(ConfigDataDivineWeaponEnhanceUnitLevelInfo _1)
+	private int CheckDivineSkillCD(ConfigDataDivineWeaponEnhanceUnitLevelInfo p1)
 	{
-		foreach (int skillBufId in _1.SkillBufIds)
+		foreach (int skillBufId in p1.SkillBufIds)
 		{
-			ActorBufBase actorBufBase = m_battleActorInfo.BattleActor._0024mgC(skillBufId);
+			ActorBufBase actorBufBase = m_battleActorInfo.BattleActor._0024ihC(skillBufId);
 			if (actorBufBase != null && actorBufBase._0024ml() > 0)
 			{
 				return actorBufBase._0024ml();
@@ -97,17 +97,17 @@ public class BattleActorDetailDivineUIController : BattleActorDetailUIController
 		return 0;
 	}
 
-	private void OnDivineWeaponSkillButtonClick(UIControllerBase _1)
+	private void OnDivineWeaponSkillButtonClick(UIControllerBase p1)
 	{
 		if (m_descUIController == null)
 		{
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(base.gameObject.GetComponent<PrefabResourceContainer>().GetAsset<GameObject>("SkillDescUIPrefab"), transform);
-			m_descUIController = GameObjectUtility.AddControllerToGameObject<SkillDescUIController>(gameObject);
+			GameObject p2 = GameObjectInstanteUtil.Instantiate(gameObject.GetComponent<PrefabResourceContainer>().GetAsset<GameObject>("SkillDescUIPrefab"), transform);
+			m_descUIController = GameObjectUtility.AddControllerToGameObject<SkillDescUIController>(p2);
 		}
-		m_descUIController.SetActiveSafely(_1: true);
-		if (BattleCardGameHelper.IsSouShenMonsterWithEffect(m_battleActorInfo.BattleActor, out var _2))
+		m_descUIController.SetActiveSafely(p2: true);
+		if (BattleCardGameHelper.IsSouShenMonsterWithEffect(m_battleActorInfo.BattleActor, out var p3))
 		{
-			m_descUIController.SouShenMonsterEffectDescShow(_2);
+			m_descUIController.SouShenMonsterEffectDescShow(p3);
 		}
 		else
 		{
@@ -117,8 +117,8 @@ public class BattleActorDetailDivineUIController : BattleActorDetailUIController
 
 	private void SouShenMonsterEffectInfoUpdate()
 	{
-		m_cdStateCtrl.SetToUIStateExtra("Normal", true);
-		m_levelGroup.SetActiveSafely(_1: false);
+		m_cdStateCtrl.SetToUIStateExtra("Normal", p2: true);
+		m_levelGroup.SetActiveSafely(p2: false);
 		string stringValue = ConfigDataLoader.Instance.GetConfigDataConfigableConst(674).StringValue;
 		m_divineWeaponIcon.sprite = AssetUtility.GetSprite(stringValue);
 		m_title.text = StringTableId.StringTableId_SouShenHunHe.GetString();

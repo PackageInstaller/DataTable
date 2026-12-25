@@ -415,9 +415,9 @@ public sealed class CharacterListUIController : UIControllerBase
 
 	public event Action EventOnSearchFilterOpen;
 
-	public UIProcess CreateShowPanelState(string _1)
+	public UIProcess CreateShowPanelState(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1, false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -438,22 +438,22 @@ public sealed class CharacterListUIController : UIControllerBase
 		return null;
 	}
 
-	public void UpdateHeroList(List<CharacterShowInfo> _1, List<CharacterShowInfo> _1, CharacterListMode _1 = CharacterListMode.ListMode, CharacterMode _1 = CharacterMode.MyCharacter, CharacterSortType _1 = CharacterSortType.Lv, int _1 = 0, CharFiltrateInfo _1 = null)
+	public void UpdateHeroList(List<CharacterShowInfo> p1, List<CharacterShowInfo> p2, CharacterListMode p3 = CharacterListMode.ListMode, CharacterMode p4 = CharacterMode.MyCharacter, CharacterSortType p5 = CharacterSortType.Lv, int p6 = 0, CharFiltrateInfo p7 = null)
 	{
-		m_curMode = _1;
-		m_characterSortType = _1;
-		m_characterMode = _1;
-		SetCurCharacterList(_1, _1);
-		m_curHeroIndex = CalCurHeroIndex(_1);
-		m_filtrateInfo = _1;
+		m_curMode = p3;
+		m_characterSortType = p5;
+		m_characterMode = p4;
+		SetCurCharacterList(p1, p2);
+		m_curHeroIndex = CalCurHeroIndex(p6);
+		m_filtrateInfo = p7;
 		UpdateIsLockHero();
 	}
 
-	public void UpdateView(bool _1 = true)
+	public void UpdateView(bool p1 = true)
 	{
 		if (GetCurHeroInfo() != null)
 		{
-			UpdateListGroup(_1);
+			UpdateListGroup(p1);
 			UpdateRightCharacterInfo();
 			UpdateSortInfo();
 			UpdateStausByCharaterMode();
@@ -462,37 +462,37 @@ public sealed class CharacterListUIController : UIControllerBase
 		}
 		else
 		{
-			UpdateListGroup(_1);
+			UpdateListGroup(p1);
 			Debug.LogError("UpdateView , UpdateView error !!!");
 		}
 	}
 
-	public void SetCharacterInfoList(List<CharacterShowInfo> _1, List<CharacterShowInfo> _1, int _1 = 0)
+	public void SetCharacterInfoList(List<CharacterShowInfo> p1, List<CharacterShowInfo> p2, int p3 = 0)
 	{
-		SetCurCharacterList(_1, _1);
-		m_curHeroIndex = CalCurHeroIndex(_1);
+		SetCurCharacterList(p1, p2);
+		m_curHeroIndex = CalCurHeroIndex(p3);
 		UpdateIsLockHero();
 	}
 
-	public void SetCurCharacterList(List<CharacterShowInfo> _1, List<CharacterShowInfo> _1)
+	public void SetCurCharacterList(List<CharacterShowInfo> p1, List<CharacterShowInfo> p2)
 	{
-		m_unLockedHeroList = _1;
-		m_lockedHeroList = _1;
+		m_unLockedHeroList = p1;
+		m_lockedHeroList = p2;
 	}
 
-	public int CalCurHeroIndex(int _1)
+	public int CalCurHeroIndex(int p1)
 	{
 		int result = 0;
 		for (int i = 0; i < m_unLockedHeroList.Count; i++)
 		{
-			if (_1 == m_unLockedHeroList.get_Item(i).m_confInfo.ID)
+			if (p1 == m_unLockedHeroList.get_Item(i).m_confInfo.ID)
 			{
 				return i;
 			}
 		}
 		for (int j = 0; j < m_lockedHeroList.Count; j++)
 		{
-			if (_1 == m_lockedHeroList.get_Item(j).m_confInfo.ID)
+			if (p1 == m_lockedHeroList.get_Item(j).m_confInfo.ID)
 			{
 				return j + m_unLockedHeroList.Count;
 			}
@@ -505,9 +505,9 @@ public sealed class CharacterListUIController : UIControllerBase
 		m_heroCtrlPool.Destroy();
 	}
 
-	public void UpdateListGroup(bool _1 = true)
+	public void UpdateListGroup(bool p1 = true)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			return;
 		}
@@ -515,11 +515,11 @@ public sealed class CharacterListUIController : UIControllerBase
 		DeactiveDummy();
 		for (int i = 0; i < m_unLockedHeroList.Count; i++)
 		{
-			CharacterListItemUIController characterListItemUIController = AllocateCharController(i, out var _2);
+			CharacterListItemUIController characterListItemUIController = AllocateCharController(i, out var p2);
 			if (characterListItemUIController != null)
 			{
 				characterListItemUIController.InitializeCharacter(m_unLockedHeroList.get_Item(i), i, m_curHeroIndex);
-				if (_2)
+				if (p2)
 				{
 					characterListItemUIController.EventOnHeroItemClick = (Action<CharacterListItemUIController>)Delegate.Combine(characterListItemUIController.EventOnHeroItemClick, new Action<CharacterListItemUIController>(HeroIconClick));
 				}
@@ -528,11 +528,11 @@ public sealed class CharacterListUIController : UIControllerBase
 		}
 		for (int j = 0; j < m_lockedHeroList.Count; j++)
 		{
-			CharacterListItemUIController characterListItemUIController2 = AllocateCharController(j + m_unLockedHeroList.Count, out var _3, m_noGetlistContent.gameObject);
+			CharacterListItemUIController characterListItemUIController2 = AllocateCharController(j + m_unLockedHeroList.Count, out var p3, m_noGetlistContent.gameObject);
 			if (characterListItemUIController2 != null)
 			{
 				characterListItemUIController2.InitializeCharacter(m_lockedHeroList.get_Item(j), j + m_unLockedHeroList.Count, m_curHeroIndex);
-				if (_3)
+				if (p3)
 				{
 					characterListItemUIController2.EventOnHeroItemClick = (Action<CharacterListItemUIController>)Delegate.Combine(characterListItemUIController2.EventOnHeroItemClick, new Action<CharacterListItemUIController>(HeroIconClick));
 				}
@@ -541,7 +541,7 @@ public sealed class CharacterListUIController : UIControllerBase
 		OnUpdateListGroupEnd4Dummy();
 	}
 
-	public GameObject GetHeroIconObj(int _1)
+	public GameObject GetHeroIconObj(int p1)
 	{
 		if (m_heroCtrlPool == null)
 		{
@@ -549,7 +549,7 @@ public sealed class CharacterListUIController : UIControllerBase
 		}
 		foreach (CharacterListItemUIController item in m_heroCtrlPool.GetList())
 		{
-			if (item.ShowInfo != null && item.ShowInfo.m_confInfo != null && item.ShowInfo.m_confInfo.ID == _1)
+			if (item.ShowInfo != null && item.ShowInfo.m_confInfo != null && item.ShowInfo.m_confInfo.ID == p1)
 			{
 				return item.gameObject;
 			}
@@ -560,7 +560,7 @@ public sealed class CharacterListUIController : UIControllerBase
 	public void ShowSortGroupPanel()
 	{
 		m_sortUIState.SetToUIStateExtra("Show");
-		m_returnSortBtn.SetActiveSafely(_1: true);
+		m_returnSortBtn.SetActiveSafely(p2: true);
 		UpdateSortToggle();
 	}
 
@@ -612,29 +612,29 @@ public sealed class CharacterListUIController : UIControllerBase
 			return;
 		}
 		StaticActor info = curHeroInfo.m_info;
-		Rarity rarity = curHeroInfo.m_confInfo.Rarity;
-		int num = curHeroInfo.m_confInfo.CharacterShowId;
-		double num2 = 0.0;
+		Rarity p = curHeroInfo.m_confInfo.Rarity;
+		int p2 = curHeroInfo.m_confInfo.CharacterShowId;
+		double num = 0.0;
 		if (info != null)
 		{
-			rarity = info._0024EFC();
-			num = info._0024NIC();
-			num2 = curHeroInfo.m_info._0024hmd();
+			p = info._0024aGC();
+			p2 = info._0024JJC();
+			num = curHeroInfo.m_info._0024jnd();
 		}
-		m_heroWrap.SetActor(num, EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
+		m_heroWrap.SetActor(p2, EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
 		m_heroWrap.SetNormalColor();
 		m_heroWrap.Stop(0f);
-		m_heroWrap.SetParticleActive(_1: true);
+		m_heroWrap.SetParticleActive(p1: true);
 		int characterShowId = curHeroInfo.m_confInfo.CharacterShowId;
-		characterShowId = info?._0024NIC() ?? characterShowId;
+		characterShowId = info?._0024JJC() ?? characterShowId;
 		m_dialogUICtrl.InitDialog(characterShowId, CharacterDialogUIController.DialogShowState.All, m_heroWrap);
 		if (!m_isUnLockHero)
 		{
 			m_heroWrap.SetColor(m_blackColor);
-			m_heroWrap.Play("idle_Normal_UI", 0f, _1: true, () =>
+			m_heroWrap.Play("idle_Normal_UI", 0f, p3: true, () =>
 			{
 			});
-			m_heroWrap.SetParticleActive(_1: false);
+			m_heroWrap.SetParticleActive(p1: false);
 		}
 		if (!string.IsNullOrEmpty(curHeroInfo.m_confInfo.GetCharacterNameImgPath()))
 		{
@@ -653,9 +653,9 @@ public sealed class CharacterListUIController : UIControllerBase
 		if (characterShowInfo != null)
 		{
 			m_nameText.text = characterShowInfo.NamePingYing;
-			m_cVText.text = ConfigDataUtils._0024MGb(characterShowInfo.CVNameStrKey);
+			m_cVText.text = ConfigDataUtils._0024Shb(characterShowInfo.CVNameStrKey);
 		}
-		UIUtility.SetRareImg(m_qualityIcon, rarity, curHeroInfo.m_confInfo.ID);
+		UIUtility.SetRareImg(m_qualityIcon, p, curHeroInfo.m_confInfo.ID);
 		m_infoBtn.gameObject.SetActive(value: false);
 		if (m_isUnLockHero && m_curMode == CharacterListMode.ListMode)
 		{
@@ -663,37 +663,37 @@ public sealed class CharacterListUIController : UIControllerBase
 		}
 		UpdateForwardBtn();
 		ShowStarUpOrComposeInfo();
-		m_wuNeiCtrl.SetToUIStateExtra((num2 > 0.0) ? "Neili" : "WithoutNeili");
-		m_wuneiBarImage.fillAmount = (float)num2;
-		if (info == null || ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(info.GetCharacterId()) == null || num2 <= 0.0)
+		m_wuNeiCtrl.SetToUIStateExtra((num > 0.0) ? "Neili" : "WithoutNeili");
+		m_wuneiBarImage.fillAmount = (float)num;
+		if (info == null || ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(info.GetCharacterId()) == null || num <= 0.0)
 		{
-			m_3CFullItem.SetToUIStateExtra((num2 >= 1.0) ? "Full" : "UnFull");
-			m_3CItem1.gameObject.SetActiveSafely(_1: false);
-			m_3CItem2.gameObject.SetActiveSafely(_1: false);
-			m_3CItem3.gameObject.SetActiveSafely(_1: false);
+			m_3CFullItem.SetToUIStateExtra((num >= 1.0) ? "Full" : "UnFull");
+			m_3CItem1.gameObject.SetActiveSafely(p2: false);
+			m_3CItem2.gameObject.SetActiveSafely(p2: false);
+			m_3CItem3.gameObject.SetActiveSafely(p2: false);
 			return;
 		}
 		int characterId = info.GetCharacterId();
 		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(characterId);
 		List<CommonUIStateController> list = new List<CommonUIStateController> { m_3CItem1, m_3CItem2, m_3CItem3 };
 		bool flag = true;
-		for (int num3 = 0; num3 < list.Count; num3++)
+		for (int num2 = 0; num2 < list.Count; num2++)
 		{
-			if (num3 < configDataInnerForceCharacterInfo.ArcaneSkills.Count)
+			if (num2 < configDataInnerForceCharacterInfo.ArcaneSkills.Count)
 			{
-				list.get_Item(num3).gameObject.SetActiveSafely(_1: true);
-				ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(characterId, configDataInnerForceCharacterInfo.ArcaneSkills.get_Item(num3));
+				list.get_Item(num2).gameObject.SetActiveSafely(p2: true);
+				ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(characterId, configDataInnerForceCharacterInfo.ArcaneSkills.get_Item(num2));
 				bool flag2 = configDataInnerForceArcaneSkillInfo != null && CharacterInnerUIUtil.HaveLearnedArcaneSkillIdByActor(curHeroInfo.m_info, configDataInnerForceArcaneSkillInfo.Skill1);
 				bool flag3 = configDataInnerForceArcaneSkillInfo != null && CharacterInnerUIUtil.HaveLearnedArcaneSkillIdByActor(curHeroInfo.m_info, configDataInnerForceArcaneSkillInfo.Skill2);
-				list.get_Item(num3).SetToUIStateExtra(flag2 ? "Light" : "Normal");
+				list.get_Item(num2).SetToUIStateExtra(flag2 ? "Light" : "Normal");
 				flag &= flag3;
 			}
 			else
 			{
-				list.get_Item(num3).gameObject.SetActiveSafely(_1: false);
+				list.get_Item(num2).gameObject.SetActiveSafely(p2: false);
 			}
 		}
-		flag &= num2 >= 1.0;
+		flag &= num >= 1.0;
 		m_3CFullItem.SetToUIStateExtra(flag ? "Full" : "UnFull");
 	}
 
@@ -701,14 +701,14 @@ public sealed class CharacterListUIController : UIControllerBase
 	{
 		if (m_curMode != CharacterListMode.ListMode)
 		{
-			m_reviewButton.SetActiveSafely(_1: true);
-			m_forwardButton.SetActiveSafely(_1: true);
+			m_reviewButton.SetActiveSafely(p2: true);
+			m_forwardButton.SetActiveSafely(p2: true);
 		}
 		bool flag = m_characterMode == CharacterMode.MyCharacter;
 		if (m_unLockedHeroList.Count == 1 && !flag)
 		{
-			m_reviewButton.SetActiveSafely(_1: false);
-			m_forwardButton.SetActiveSafely(_1: false);
+			m_reviewButton.SetActiveSafely(p2: false);
+			m_forwardButton.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -718,7 +718,7 @@ public sealed class CharacterListUIController : UIControllerBase
 		if (curHeroInfo != null)
 		{
 			int characterShowId = curHeroInfo.m_confInfo.CharacterShowId;
-			characterShowId = ((curHeroInfo.m_info != null) ? curHeroInfo.m_info._0024NIC() : characterShowId);
+			characterShowId = ((curHeroInfo.m_info != null) ? curHeroInfo.m_info._0024JJC() : characterShowId);
 			m_dialogUICtrl.InitDialog(characterShowId, CharacterDialogUIController.DialogShowState.All, m_heroWrap);
 		}
 	}
@@ -731,7 +731,7 @@ public sealed class CharacterListUIController : UIControllerBase
 			return;
 		}
 		int iD = curHeroInfo.m_confInfo.ID;
-		IEnumerable<IStaticActor> enumerable = m_playerContext.GamePlayer._0024QmD();
+		IEnumerable<IStaticActor> enumerable = m_playerContext.GamePlayer._0024SnD();
 		if (m_characterMode == CharacterMode.MyCharacter)
 		{
 			foreach (IStaticActor item in enumerable)
@@ -746,18 +746,18 @@ public sealed class CharacterListUIController : UIControllerBase
 				CharacterUtil.UpdateOtherRedPoint(unLockedHero.m_info);
 			}
 		}
-		m_infoRedPointComponent._0024hpb(0, curHeroInfo.m_confInfo.ID);
-		m_infoRedPointComponent._0024Fpb();
-		m_breakRedPointComponent._0024hpb(0, curHeroInfo.m_confInfo.ID);
-		m_breakRedPointComponent._0024Fpb();
-		m_equiptToggleRedPointComponent._0024hpb(0, iD);
-		m_equiptToggleRedPointComponent._0024Fpb();
-		m_weaponToggleRedPointComponent._0024hpb(0, iD);
-		m_weaponToggleRedPointComponent._0024Fpb();
-		m_wuNeiRedPointComponent._0024hpb(0, iD);
-		m_wuNeiRedPointComponent._0024Fpb();
-		m_wuNeiYellPointComponent._0024hpb(0, iD);
-		m_wuNeiYellPointComponent._0024Fpb();
+		m_infoRedPointComponent._0024OPb(0, curHeroInfo.m_confInfo.ID);
+		m_infoRedPointComponent._0024nPb();
+		m_breakRedPointComponent._0024OPb(0, curHeroInfo.m_confInfo.ID);
+		m_breakRedPointComponent._0024nPb();
+		m_equiptToggleRedPointComponent._0024OPb(0, iD);
+		m_equiptToggleRedPointComponent._0024nPb();
+		m_weaponToggleRedPointComponent._0024OPb(0, iD);
+		m_weaponToggleRedPointComponent._0024nPb();
+		m_wuNeiRedPointComponent._0024OPb(0, iD);
+		m_wuNeiRedPointComponent._0024nPb();
+		m_wuNeiYellPointComponent._0024OPb(0, iD);
+		m_wuNeiYellPointComponent._0024nPb();
 	}
 
 	private void ShowStarUpOrComposeInfo()
@@ -778,7 +778,7 @@ public sealed class CharacterListUIController : UIControllerBase
 		int num3 = 0;
 		int num4 = 0;
 		int composeAndUpStarItemId = curHeroInfo.m_growInfo.ComposeAndUpStarItemId;
-		BagItem bagItem = m_playerContext.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, composeAndUpStarItemId);
+		BagItem bagItem = m_playerContext.GamePlayer._0024liD<BagItem>(ItemType.ItemType_CharacterFragment, composeAndUpStarItemId);
 		if (bagItem != null)
 		{
 			num2 = bagItem.m_count;
@@ -788,13 +788,13 @@ public sealed class CharacterListUIController : UIControllerBase
 		{
 			num4 = commonFragBagItem.m_count;
 		}
-		m_fragmentBg.SetActiveSafely(_1: true);
+		m_fragmentBg.SetActiveSafely(p2: true);
 		if (m_isUnLockHero && info != null)
 		{
-			if (info._0024BFC() <= curHeroInfo.m_growInfo.UpStarCounts.Count)
+			if (info._0024xgC() <= curHeroInfo.m_growInfo.UpStarCounts.Count)
 			{
-				num3 = curHeroInfo.m_growInfo.UpStarCounts.get_Item(info._0024BFC() - 1);
-				num = info._0024BFC();
+				num3 = curHeroInfo.m_growInfo.UpStarCounts.get_Item(info._0024xgC() - 1);
+				num = info._0024xgC();
 				if (num2 >= num3)
 				{
 					m_breakAndSummyBtnState.SetToUIStateExtra("CanBreak");
@@ -811,7 +811,7 @@ public sealed class CharacterListUIController : UIControllerBase
 			else
 			{
 				num3 = 0;
-				num = info._0024BFC();
+				num = info._0024xgC();
 				m_breakAndSummyBtnState.SetToUIStateExtra("ExChange");
 			}
 		}
@@ -836,7 +836,7 @@ public sealed class CharacterListUIController : UIControllerBase
 
 	private void UpdateCommonFragMat()
 	{
-		m_universalGroup.SetActiveSafely(_1: false);
+		m_universalGroup.SetActiveSafely(p2: false);
 		if (m_characterMode != CharacterMode.MyCharacter)
 		{
 			return;
@@ -846,12 +846,12 @@ public sealed class CharacterListUIController : UIControllerBase
 		{
 			if (CharacterUtil.CanUserCommonFrag(curHeroInfo.m_info))
 			{
-				m_universalGroup.SetActiveSafely(_1: true);
+				m_universalGroup.SetActiveSafely(p2: true);
 			}
-			ConfigDataItemInfo value = ConfigDataLoader.Instance.GetAllConfigDataItemInfo().FirstOrDefault((KeyValuePair<int, ConfigDataItemInfo> keyValuePair) => keyValuePair.Value.ItemType == ItemType.ItemType_CommonCharacterFrag).Value;
+			ConfigDataItemInfo value = ConfigDataLoader.Instance.GetAllConfigDataItemInfo().FirstOrDefault((KeyValuePair<int, ConfigDataItemInfo> p1) => p1.Value.ItemType == ItemType.ItemType_CommonCharacterFrag).Value;
 			if (value != null)
 			{
-				int num = m_playerContext.GamePlayer._0024Qtd(value.ID, value.ItemType);
+				int num = m_playerContext.GamePlayer._0024Sud(value.ID, value.ItemType);
 				m_pieceImage.sprite = AssetUtility.GetSprite(value.ItemIcon);
 				m_valueText.text = num.ToString();
 			}
@@ -868,8 +868,8 @@ public sealed class CharacterListUIController : UIControllerBase
 		StaticActor info = curHeroInfo.m_info;
 		if (info != null)
 		{
-			m_fightGroup.SetActiveSafely(_1: true);
-			int num = info._0024dJC();
+			m_fightGroup.SetActiveSafely(p2: true);
+			int num = info._0024AKC();
 			if (m_curPowerValue == 0 || m_characterMode != CharacterMode.MyCharacter)
 			{
 				m_fightNumText.StopCoroutines();
@@ -883,7 +883,7 @@ public sealed class CharacterListUIController : UIControllerBase
 		}
 		else
 		{
-			m_fightGroup.SetActiveSafely(_1: false);
+			m_fightGroup.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -914,7 +914,7 @@ public sealed class CharacterListUIController : UIControllerBase
 		{
 			array[i].group = m_statusToggleGroup;
 		}
-		m_sortUIState.SetActiveSafely(_1: false);
+		m_sortUIState.SetActiveSafely(p2: false);
 	}
 
 	public void UpdateStausByCharaterMode()
@@ -933,46 +933,46 @@ public sealed class CharacterListUIController : UIControllerBase
 		}
 		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ((curHeroInfo != null) ? ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(curHeroInfo.m_confInfo.ID) : null);
 		m_skinChangeButton.SetActiveSafely(m_curMode != CharacterListMode.ListMode && configDataCharacterBaseInfo != null);
-		bool flag3 = ((m_curMode != CharacterListMode.ListMode) & flag) && curHeroInfo != null && curHeroInfo.m_info != null && CharacterFastUpgradeUtil.CanOpenFastUpgrade(curHeroInfo.m_info._0024MIC());
-		m_fastUpgradeBtn.SetActiveSafely(flag3);
+		bool p = ((m_curMode != CharacterListMode.ListMode) & flag) && curHeroInfo != null && curHeroInfo.m_info != null && CharacterFastUpgradeUtil.CanOpenFastUpgrade(curHeroInfo.m_info._0024IJC());
+		m_fastUpgradeBtn.SetActiveSafely(p);
 		m_rankBtn.SetActiveSafely(flag && curHeroInfo != null && curHeroInfo.m_info != null);
 		m_strategyBtn.SetActiveSafely(flag && curHeroInfo != null && curHeroInfo.m_info != null);
 		m_setUpButton.SetActiveSafely(flag && curHeroInfo != null && curHeroInfo.m_info != null);
-		bool flag4 = flag && curHeroInfo != null && curHeroInfo.m_info != null && curHeroInfo.m_info._0024wld() && ArtifactUtils.IsStaryCryOpen(curHeroInfo.m_info);
-		m_godWeaponToggle.SetActiveSafely(flag4);
-		m_godWeaponToggleBg.SetActiveSafely(flag4);
+		bool p2 = flag && curHeroInfo != null && curHeroInfo.m_info != null && curHeroInfo.m_info._0024ymd() && ArtifactUtils.IsStaryCryOpen(curHeroInfo.m_info);
+		m_godWeaponToggle.SetActiveSafely(p2);
+		m_godWeaponToggleBg.SetActiveSafely(p2);
 		m_strarryButton.SetActiveSafely(flag && curHeroInfo != null && curHeroInfo.m_info != null && CharacterUtil.CheckCharacterDestinyOpen(curHeroInfo.m_info));
 		m_rateBtn.SetActiveSafely(IsRateVisible());
 		UpdateDestinyBtn();
 		m_mainButton.SetActiveSafely(flag);
-		m_itemButton.SetActiveSafely(flag && curHeroInfo != null && curHeroInfo.m_info != null && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Shenlinjindan, _1: false));
-		bool flag5 = (curHeroInfo != null && m_isUnLockHero) & flag;
-		m_collectButton.SetActiveSafely(flag5);
-		if (flag5)
+		m_itemButton.SetActiveSafely(flag && curHeroInfo != null && curHeroInfo.m_info != null && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Shenlinjindan, p2: false));
+		bool flag3 = (curHeroInfo != null && m_isUnLockHero) & flag;
+		m_collectButton.SetActiveSafely(flag3);
+		if (flag3)
 		{
-			m_collectButtonStateCtrl.SetToUIStateExtra(GameStaticVar.gamePlayer._0024MMD().Contains(GetCurHeroInfo().m_confInfo.ID) ? "Normal" : "Gray");
+			m_collectButtonStateCtrl.SetToUIStateExtra(GameStaticVar.gamePlayer._0024OND().Contains(GetCurHeroInfo().m_confInfo.ID) ? "Normal" : "Gray");
 		}
 		UpdateExclusiveMaterialBtnState(flag, curHeroInfo);
-		m_collectionButton.SetActiveSafely(flag5 && CharacterUtil.IsURBoxValid(GameStaticVar.gamePlayer._0024fDD(GetCurHeroInfo().m_confInfo.ID)));
+		m_collectionButton.SetActiveSafely(flag3 && CharacterUtil.IsURBoxValid(GameStaticVar.gamePlayer._0024hED(GetCurHeroInfo().m_confInfo.ID)));
 	}
 
-	private void UpdateExclusiveMaterialBtnState(bool _1, CharacterShowInfo _1)
+	private void UpdateExclusiveMaterialBtnState(bool p1, CharacterShowInfo p2)
 	{
 		UIStateDesc currentUIState = m_panelState.GetCurrentUIState();
-		if (_1 && _1 != null && currentUIState != null && (currentUIState.StateName.Equals("ListToDetail") || currentUIState.StateName.Equals("StartDetail")) && SpecificMaterialUtility.HaveExclusiveMaterial(_1.m_confInfo.ID))
+		if (p1 && p2 != null && currentUIState != null && (currentUIState.StateName.Equals("ListToDetail") || currentUIState.StateName.Equals("StartDetail")) && SpecificMaterialUtility.HaveExclusiveMaterial(p2.m_confInfo.ID))
 		{
-			m_materialBtn.SetActiveSafely(_1: true);
+			m_materialBtn.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_materialBtn.SetActiveSafely(_1: false);
+			m_materialBtn.SetActiveSafely(p2: false);
 		}
 	}
 
 	public void SetToggleToInfo()
 	{
-		m_statePanel.SetActiveSafely(_1: true);
-		SetTogleIndexOn(m_stateToggle, _1: true);
+		m_statePanel.SetActiveSafely(p2: true);
+		SetTogleIndexOn(m_stateToggle, p2: true);
 	}
 
 	public void SetToggleToWeapon()
@@ -990,21 +990,21 @@ public sealed class CharacterListUIController : UIControllerBase
 		SetTogleIndexOn(m_godWeaponToggle);
 	}
 
-	private void SetTogleIndexOn(ToggleEx _1, bool _1 = false)
+	private void SetTogleIndexOn(ToggleEx p1, bool p2 = false)
 	{
 		ToggleEx[] array = new ToggleEx[4] { m_stateToggle, m_weaponToggle, m_equiptToggle, m_godWeaponToggle };
 		foreach (ToggleEx toggleEx in array)
 		{
-			if (toggleEx == _1)
+			if (toggleEx == p1)
 			{
 				toggleEx.isOn = true;
 			}
-			else if (_1)
+			else if (p2)
 			{
 				toggleEx.isOn = false;
 			}
 		}
-		_1.UpdateShowOrHideObj();
+		p1.UpdateShowOrHideObj();
 	}
 
 	private void UpdateSortInfo()
@@ -1017,7 +1017,7 @@ public sealed class CharacterListUIController : UIControllerBase
 		m_orderUIState.SetToUIStateExtra((m_isAscend == 1) ? "Down" : "Up");
 	}
 
-	public void ShowSkillDesc(int _1, SkillTypeEnum _1)
+	public void ShowSkillDesc(int p1, SkillTypeEnum p2)
 	{
 		CommonSkillDescUIControllder commonSkillDescUIControllder = null;
 		for (int i = 0; i < m_skillDetailPanel.transform.childCount; i++)
@@ -1034,10 +1034,10 @@ public sealed class CharacterListUIController : UIControllerBase
 			commonSkillDescUIControllder = GameObjectUtility.AddControllerToGameObject<CommonSkillDescUIControllder>(gameObject);
 			gameObject.transform.SetParent(m_skillDetailPanel.transform, worldPositionStays: false);
 		}
-		commonSkillDescUIControllder.ShowSkillDesc(_1, _1);
+		commonSkillDescUIControllder.ShowSkillDesc(p1, p2);
 	}
 
-	public void ShowBuf(int _1)
+	public void ShowBuf(int p1)
 	{
 		CommonSkillDescUIControllder commonSkillDescUIControllder = null;
 		for (int i = 0; i < m_skillDetailPanel.transform.childCount; i++)
@@ -1054,22 +1054,22 @@ public sealed class CharacterListUIController : UIControllerBase
 			commonSkillDescUIControllder = GameObjectUtility.AddControllerToGameObject<CommonSkillDescUIControllder>(gameObject);
 			gameObject.transform.SetParent(m_skillDetailPanel.transform, worldPositionStays: false);
 		}
-		commonSkillDescUIControllder.ShowSingleBufDesc(_1);
+		commonSkillDescUIControllder.ShowSingleBufDesc(p1);
 	}
 
 	public UIProcess CreateOpenSlotSuccess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_weaponOpenSlotSuccessState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_weaponOpenSlotSuccessState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateWeaponGradeSuccess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_weaponGradeSuccessState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_weaponGradeSuccessState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ShowWeaponGradeSuccess(WeaponInfo _1)
+	public void ShowWeaponGradeSuccess(WeaponInfo p1)
 	{
 		m_weaponGradeDesc.text = "";
 	}
@@ -1085,7 +1085,7 @@ public sealed class CharacterListUIController : UIControllerBase
 		m_returnSortBtn.onClick.AddListener(CloseSortTypesPanel);
 		m_commentButton.GetComponent<Image>().enabled = false;
 		m_dialogUICtrl = GameObjectUtility.AddControllerToGameObject<CharacterDialogUIController>(m_dialogObj);
-		m_summonEffect.SetActiveSafely(_1: false);
+		m_summonEffect.SetActiveSafely(p2: false);
 		m_godWeaponToggle.OnClickBefore = OnClickBefore;
 		SearchFilterCtrl = CharacterSearchFilterUIController.Bind(m_searchPanel);
 		SearchFilterCtrl.EventOnTriggerSearch += OnSearchKeyFilter;
@@ -1121,7 +1121,7 @@ public sealed class CharacterListUIController : UIControllerBase
 	private bool OnClickBefore()
 	{
 		CharacterShowInfo curHeroInfo = GetCurHeroInfo();
-		if (curHeroInfo == null || curHeroInfo.m_info._0024uld() == null)
+		if (curHeroInfo == null || curHeroInfo.m_info._0024wmd() == null)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_DivineWeaponTip4);
 			return false;
@@ -1134,7 +1134,7 @@ public sealed class CharacterListUIController : UIControllerBase
 		return true;
 	}
 
-	private void OnActorClick(FlatActorWrap _1)
+	private void OnActorClick(FlatActorWrap p1)
 	{
 		if (m_curHeroIndex < m_unLockedHeroList.Count)
 		{
@@ -1149,23 +1149,23 @@ public sealed class CharacterListUIController : UIControllerBase
 		{
 			EventOnUpdateGMStatus(obj: true);
 		}
-		m_sortUIState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_sortUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			m_returnSortBtn.SetActiveSafely(_1: false);
-			m_sortUIState.SetActiveSafely(_1: false);
+			m_returnSortBtn.SetActiveSafely(p2: false);
+			m_sortUIState.SetActiveSafely(p2: false);
 		});
 	}
 
-	private void HeroIconClick(CharacterListItemUIController _1)
+	private void HeroIconClick(CharacterListItemUIController p1)
 	{
 		CharacterListItemUIController charControllerByIdx = GetCharControllerByIdx(m_curHeroIndex);
 		if (null != charControllerByIdx)
 		{
-			charControllerByIdx.SetSelect(_1: false);
+			charControllerByIdx.SetSelect(p1: false);
 		}
-		CharacterShowInfo showInfo = _1.ShowInfo;
-		m_curHeroIndex = _1.IndexCtrl;
-		_1.SetSelect(_1: true);
+		CharacterShowInfo showInfo = p1.ShowInfo;
+		m_curHeroIndex = p1.IndexCtrl;
+		p1.SetSelect(p1: true);
 		UpdateIsLockHero();
 		if (EventOnUpdateViewInListAndDetail != null)
 		{
@@ -1178,7 +1178,7 @@ public sealed class CharacterListUIController : UIControllerBase
 		UpdateReinforceInfo();
 		if (GetCurHeroInfo() != null && GetCurHeroInfo().m_info != null)
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.Gm_CharSelected, GetCurHeroInfo().m_info._0024MIC());
+			Singleton<EventManager>.Instance._0024BOb(EventID.Gm_CharSelected, GetCurHeroInfo().m_info._0024IJC());
 		}
 	}
 
@@ -1196,7 +1196,7 @@ public sealed class CharacterListUIController : UIControllerBase
 
 	private bool IsRateVisible()
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterEvaluate, _1: false))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterEvaluate, p2: false))
 		{
 			return false;
 		}
@@ -1204,7 +1204,7 @@ public sealed class CharacterListUIController : UIControllerBase
 		CharacterShowInfo curHeroInfo = GetCurHeroInfo();
 		if (flag && curHeroInfo != null && curHeroInfo.m_info != null)
 		{
-			return CharacterUtil.GetCharacterEvaluateInfoById(curHeroInfo.m_info._0024MIC()) != null;
+			return CharacterUtil.GetCharacterEvaluateInfoById(curHeroInfo.m_info._0024IJC()) != null;
 		}
 		return false;
 	}
@@ -1220,14 +1220,14 @@ public sealed class CharacterListUIController : UIControllerBase
 		{
 			return;
 		}
-		m_highLightImage.SetActiveSafely(_1: false);
+		m_highLightImage.SetActiveSafely(p2: false);
 		int num = 0;
 		Image[] array = new Image[7] { m_destinypointImage1, m_destinypointImage2, m_destinypointImage3, m_destinypointImage4, m_destinypointImage5, m_destinypointImage6, m_destinypointImageBig };
-		if (DestinyUIUtility.GetStarGazingInfoCfgByCharID(curHeroInfo.m_info._0024MIC()) == null)
+		if (DestinyUIUtility.GetStarGazingInfoCfgByCharID(curHeroInfo.m_info._0024IJC()) == null)
 		{
 			return;
 		}
-		IEnumerable<CharacterStargazingStepInfo> enumerable = curHeroInfo.m_info._0024DNC();
+		IEnumerable<CharacterStargazingStepInfo> enumerable = curHeroInfo.m_info._0024cOC();
 		int num2 = 0;
 		foreach (CharacterStargazingStepInfo item in enumerable)
 		{
@@ -1243,7 +1243,7 @@ public sealed class CharacterListUIController : UIControllerBase
 			}
 			num2++;
 		}
-		IEnumerable<CharacterStargazingStepInfo> enumerable2 = curHeroInfo.m_info._0024ENC();
+		IEnumerable<CharacterStargazingStepInfo> enumerable2 = curHeroInfo.m_info._0024dOC();
 		bool flag2 = true;
 		foreach (CharacterStargazingStepInfo item2 in enumerable2)
 		{
@@ -1257,14 +1257,14 @@ public sealed class CharacterListUIController : UIControllerBase
 		m_highLightImage.SetActiveSafely((num >= 7) & flag2);
 	}
 
-	public void ShowInnerSuccess(StaticActor _1, float _1 = 0f)
+	public void ShowInnerSuccess(StaticActor p1, float p2 = 0f)
 	{
 	}
 
 	private void UpdateReinforceInfo()
 	{
-		m_reinforceState.SetActiveSafely(_1: false);
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_ReInforceSystem, out var _))
+		m_reinforceState.SetActiveSafely(p2: false);
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_ReInforceSystem, out var _))
 		{
 			return;
 		}
@@ -1274,14 +1274,14 @@ public sealed class CharacterListUIController : UIControllerBase
 			return;
 		}
 		StaticActor info = curHeroInfo.m_info;
-		if (info != null && info._0024hmd() >= 1.0)
+		if (info != null && info._0024jnd() >= 1.0)
 		{
-			if (!info._0024ChC())
+			if (!info._0024YHC())
 			{
 				m_reinforceState.SetToUIStateExtra("None");
 				return;
 			}
-			bool flag = info._0024ehC().Any();
+			bool flag = info._0024aiC().Any();
 			m_reinforceState.SetToUIStateExtra(flag ? "Studied" : "Studying");
 		}
 	}
@@ -1331,21 +1331,21 @@ public sealed class CharacterListUIController : UIControllerBase
 		UpdateItemsNumOfOnePage();
 	}
 
-	private CharacterListItemUIController AllocateCharController(int _1, out bool _1, GameObject _1 = null)
+	private CharacterListItemUIController AllocateCharController(int p1, out bool p2, GameObject p3 = null)
 	{
-		if (null == _1)
+		if (null == p3)
 		{
-			_1 = m_listContent.gameObject;
+			p3 = m_listContent.gameObject;
 		}
-		if (_1 < m_itemsOfOnePage)
+		if (p1 < m_itemsOfOnePage)
 		{
-			return m_heroCtrlPool.Allocate(out _1, _1);
+			return m_heroCtrlPool.Allocate(out p2, p3);
 		}
-		m_heroDummyPool.Allocate(out _1, _1);
+		m_heroDummyPool.Allocate(out p2, p3);
 		return null;
 	}
 
-	private void OnScrollValueChange(Vector2 _1)
+	private void OnScrollValueChange(Vector2 p1)
 	{
 		if (!m_isSwitching && m_unLockedHeroList.Count + m_lockedHeroList.Count > m_itemsOfOnePage)
 		{
@@ -1456,12 +1456,12 @@ public sealed class CharacterListUIController : UIControllerBase
 		m_isSwitching = false;
 	}
 
-	private CharacterListItemUIController GetCharControllerByIdx(int _1)
+	private CharacterListItemUIController GetCharControllerByIdx(int p1)
 	{
 		List<CharacterListItemUIController> list = m_heroCtrlPool.GetList();
 		for (int i = 0; i < list.Count; i++)
 		{
-			if (list.get_Item(i).IndexCtrl == _1)
+			if (list.get_Item(i).IndexCtrl == p1)
 			{
 				return list.get_Item(i);
 			}

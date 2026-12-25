@@ -22,16 +22,16 @@ public class CooperateAttachDebuffProcessAdapter : CooperateBaseProcessAdapter
 		}
 		sequenceProcessClip.Add(CameraStartSceneOverlayProcessClip.Create(0.2f, 0.1f, SceneOverlayType.Cooperate));
 		sequenceProcessClip.Add(GetCallbackClip(ShowActor));
-		DramaTimeline handledDrama = GetHandledDrama("Cooperate_In01", _1: false, null);
+		DramaTimeline handledDrama = GetHandledDrama("Cooperate_In01", p2: false, null);
 		if (handledDrama != null)
 		{
 			sequenceProcessClip.Add(WaitDramaTimelineProcessClip.Create(handledDrama));
 		}
-		sequenceProcessClip.Add(m_dramaHandler.GetDramaTimelineProcessClip(out var ));
-		handledDrama = GetHandledDrama("Cooperate_Out01", _1: false, null);
+		sequenceProcessClip.Add(m_dramaHandler.GetDramaTimelineProcessClip(out var p));
+		handledDrama = GetHandledDrama("Cooperate_Out01", p2: false, null);
 		if (handledDrama != null)
 		{
-			sequenceProcessClip.Add(WaitDramaTimelineProcessClip.Create(GetHandledDrama("Cooperate_Out01", _1: false, null), _1: false, HandleEnd));
+			sequenceProcessClip.Add(WaitDramaTimelineProcessClip.Create(GetHandledDrama("Cooperate_Out01", p2: false, null), p2: false, HandleEnd));
 		}
 		else
 		{
@@ -39,7 +39,7 @@ public class CooperateAttachDebuffProcessAdapter : CooperateBaseProcessAdapter
 		}
 		ParallelProcessClip parallelProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<ParallelProcessClip>();
 		parallelProcessClip.Add(sequenceProcessClip);
-		parallelProcessClip.Add(GetLastDramaFinishClip());
+		parallelProcessClip.Add(GetLastDramaFinishClip(p));
 		return parallelProcessClip;
 	}
 
@@ -56,9 +56,9 @@ public class CooperateAttachDebuffProcessAdapter : CooperateBaseProcessAdapter
 	{
 		Singleton<BattleSceneManager>.Instance.FinishSceneOverlay(0.5f, SceneOverlayType.Cooperate);
 		attacker.SetAnimatorTrigger(attacker.AnimCtrl.cutIdleImmTriggerName);
-		attacker.ResumeActorNormalPosition(_1: true);
+		attacker.ResumeActorNormalPosition(p1: true);
 		attacker.SceneActorMaterialHandle.Transparent = SceneActorMaterialHandle.TransparentStruct.ImmediatelyHide;
 		attacker.SceneActorMaterialHandle.IsSwitch2Combat = SceneActorMaterialHandle.Switch2CombatState.Switch2BattleScene;
-		attacker.ShowOrHideActor(false, false);
+		attacker.ShowOrHideActor(p1: false);
 	}
 }

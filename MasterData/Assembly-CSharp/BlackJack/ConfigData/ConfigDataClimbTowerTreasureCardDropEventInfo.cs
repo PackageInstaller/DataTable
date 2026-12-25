@@ -97,15 +97,15 @@ public sealed class ConfigDataClimbTowerTreasureCardDropEventInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataClimbTowerTreasureCardDropEventInfo(ConfigDataClimbTowerTreasureCardDropEventInfo _1)
+	public ConfigDataClimbTowerTreasureCardDropEventInfo(ConfigDataClimbTowerTreasureCardDropEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ProduceCount_ = _1.ProduceCount_;
-		TreasureCardPool_ = _1.TreasureCardPool_.Clone();
-		TreasureCardRatio_ = _1.TreasureCardRatio_.Clone();
-		IsCurse_ = _1.IsCurse_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ProduceCount_ = p1.ProduceCount_;
+		TreasureCardPool_ = p1.TreasureCardPool_.Clone();
+		TreasureCardRatio_ = p1.TreasureCardRatio_.Clone();
+		IsCurse_ = p1.IsCurse_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class ConfigDataClimbTowerTreasureCardDropEventInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataClimbTowerTreasureCardDropEventInfo);
+		return Equals(p1 as ConfigDataClimbTowerTreasureCardDropEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataClimbTowerTreasureCardDropEventInfo _1)
+	public bool Equals(ConfigDataClimbTowerTreasureCardDropEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ProduceCount != _1.ProduceCount)
+		if (ProduceCount != p1.ProduceCount)
 		{
 			return false;
 		}
-		if (!TreasureCardPool_.Equals(_1.TreasureCardPool_))
+		if (!TreasureCardPool_.Equals(p1.TreasureCardPool_))
 		{
 			return false;
 		}
-		if (!TreasureCardRatio_.Equals(_1.TreasureCardRatio_))
+		if (!TreasureCardRatio_.Equals(p1.TreasureCardRatio_))
 		{
 			return false;
 		}
-		if (IsCurse != _1.IsCurse)
+		if (IsCurse != p1.IsCurse)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class ConfigDataClimbTowerTreasureCardDropEventInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ProduceCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ProduceCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ProduceCount);
 		}
-		TreasureCardPool_.WriteTo(_1, _repeated_TreasureCardPool_codec);
-		TreasureCardRatio_.WriteTo(_1, _repeated_TreasureCardRatio_codec);
+		TreasureCardPool_.WriteTo(p1, _repeated_TreasureCardPool_codec);
+		TreasureCardRatio_.WriteTo(p1, _repeated_TreasureCardRatio_codec);
 		if (IsCurse)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsCurse);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsCurse);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,24 +237,24 @@ public sealed class ConfigDataClimbTowerTreasureCardDropEventInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataClimbTowerTreasureCardDropEventInfo _1)
+	public void MergeFrom(ConfigDataClimbTowerTreasureCardDropEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ProduceCount != 0)
+		if (p1.ProduceCount != 0)
 		{
-			ProduceCount = _1.ProduceCount;
+			ProduceCount = p1.ProduceCount;
 		}
 		if (TreasureCardPool_ == CommonFields.DefaultInts)
 		{
 			TreasureCardPool_ = CommonFields.TempInts;
-			TreasureCardPool_.Add(_1.TreasureCardPool_);
+			TreasureCardPool_.Add(p1.TreasureCardPool_);
 			if (TreasureCardPool_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -266,12 +266,12 @@ public sealed class ConfigDataClimbTowerTreasureCardDropEventInfo : IMessage<Con
 		}
 		else
 		{
-			TreasureCardPool_.Add(_1.TreasureCardPool_);
+			TreasureCardPool_.Add(p1.TreasureCardPool_);
 		}
 		if (TreasureCardRatio_ == CommonFields.DefaultInts)
 		{
 			TreasureCardRatio_ = CommonFields.TempInts;
-			TreasureCardRatio_.Add(_1.TreasureCardRatio_);
+			TreasureCardRatio_.Add(p1.TreasureCardRatio_);
 			if (TreasureCardRatio_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -283,38 +283,38 @@ public sealed class ConfigDataClimbTowerTreasureCardDropEventInfo : IMessage<Con
 		}
 		else
 		{
-			TreasureCardRatio_.Add(_1.TreasureCardRatio_);
+			TreasureCardRatio_.Add(p1.TreasureCardRatio_);
 		}
-		if (_1.IsCurse)
+		if (p1.IsCurse)
 		{
-			IsCurse = _1.IsCurse;
+			IsCurse = p1.IsCurse;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ProduceCount = _1.ReadInt32();
+				ProduceCount = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (TreasureCardPool_ == CommonFields.DefaultInts)
 				{
 					TreasureCardPool_ = CommonFields.TempInts;
-					TreasureCardPool_.AddEntriesFrom(_1, _repeated_TreasureCardPool_codec);
+					TreasureCardPool_.AddEntriesFrom(p1, _repeated_TreasureCardPool_codec);
 					if (TreasureCardPool_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -326,7 +326,7 @@ public sealed class ConfigDataClimbTowerTreasureCardDropEventInfo : IMessage<Con
 				}
 				else
 				{
-					TreasureCardPool_.AddEntriesFrom(_1, _repeated_TreasureCardPool_codec);
+					TreasureCardPool_.AddEntriesFrom(p1, _repeated_TreasureCardPool_codec);
 				}
 				break;
 			case 40u:
@@ -334,7 +334,7 @@ public sealed class ConfigDataClimbTowerTreasureCardDropEventInfo : IMessage<Con
 				if (TreasureCardRatio_ == CommonFields.DefaultInts)
 				{
 					TreasureCardRatio_ = CommonFields.TempInts;
-					TreasureCardRatio_.AddEntriesFrom(_1, _repeated_TreasureCardRatio_codec);
+					TreasureCardRatio_.AddEntriesFrom(p1, _repeated_TreasureCardRatio_codec);
 					if (TreasureCardRatio_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -346,11 +346,11 @@ public sealed class ConfigDataClimbTowerTreasureCardDropEventInfo : IMessage<Con
 				}
 				else
 				{
-					TreasureCardRatio_.AddEntriesFrom(_1, _repeated_TreasureCardRatio_codec);
+					TreasureCardRatio_.AddEntriesFrom(p1, _repeated_TreasureCardRatio_codec);
 				}
 				break;
 			case 48u:
-				IsCurse = _1.ReadBool();
+				IsCurse = p1.ReadBool();
 				break;
 			}
 		}

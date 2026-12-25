@@ -40,7 +40,7 @@ public class SceneEclipseProcessClip : ActionProcessClip
 		m_style = actionProcessSceneEclipse.m_eclipseStyle + 1;
 	}
 
-	protected override void OnUpdate(float _1)
+	protected override void OnUpdate(float p1)
 	{
 		if (!m_enable)
 		{
@@ -48,16 +48,16 @@ public class SceneEclipseProcessClip : ActionProcessClip
 		}
 		if (m_duration > 0f)
 		{
-			m_duration -= _1;
+			m_duration -= p1;
 			if (m_eclipseDestroy)
 			{
-				m_radius += (float)m_speed * _1;
+				m_radius += (float)m_speed * p1;
 			}
 			else
 			{
-				m_radius -= (float)m_speed * _1;
+				m_radius -= (float)m_speed * p1;
 			}
-			Singleton<BattleSceneManager>.Instance.UpdateSceneEclipse(m_eclipseOriginPos, m_radius, _1: true, m_style);
+			Singleton<BattleSceneManager>.Instance.UpdateSceneEclipse(m_eclipseOriginPos, m_radius, p3: true, m_style);
 		}
 		else
 		{

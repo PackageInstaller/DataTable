@@ -47,7 +47,7 @@ public class SouShenPvpSelectCardGroupItemUIController : UIControllerBase
 
 	public void Init()
 	{
-		m_scrollItemCtrl.Init(this, _1: false);
+		m_scrollItemCtrl.Init(this, p2: false);
 		m_button.onClick.RemoveListener(OnClick);
 		m_button.onClick.AddListener(OnClick);
 		m_normalItemCtrl = GameObjectUtility.AddControllerToGameObject<SouShenPvpSelectCardGroupItemInfoUIController>(m_normalRoot);
@@ -58,26 +58,26 @@ public class SouShenPvpSelectCardGroupItemUIController : UIControllerBase
 		return m_scrollItemCtrl.ItemIndex;
 	}
 
-	public void UpdateItem(SouShenPVPCardGroupSelectType _1, int _1, int _1)
+	public void UpdateItem(SouShenPVPCardGroupSelectType p1, int p2, int p3)
 	{
-		m_param = _1;
-		bool flag = _1 == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ServerSelectPreCardGroup;
-		UpdateItemData(_1, _1);
-		UpdateItemInfo(m_param == _1);
-		m_selectStateCtrl.SetToUIStateExtra((m_param == _1 && !flag) ? "Selected" : "Normal");
+		m_param = p2;
+		bool flag = p1 == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ServerSelectPreCardGroup;
+		UpdateItemData(p1, p2);
+		UpdateItemInfo(m_param == p3);
+		m_selectStateCtrl.SetToUIStateExtra((m_param == p3 && !flag) ? "Selected" : "Normal");
 	}
 
-	public void UpdateItemData(SouShenPVPCardGroupSelectType _1, int _1)
+	public void UpdateItemData(SouShenPVPCardGroupSelectType p1, int p2)
 	{
-		if (_1 == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup)
+		if (p1 == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup)
 		{
-			SouShenCardGroupInfo souShenCardGroupInfo = GameStaticVar.gamePlayer._0024aEe(_1);
+			SouShenCardGroupInfo souShenCardGroupInfo = GameStaticVar.gamePlayer._0024IFe(p2);
 			m_groupName = SouShenCardGroupEditUtil.GetGroupName(souShenCardGroupInfo);
 			m_monsterRefinerId = souShenCardGroupInfo.MonsterRefinerId;
 			m_cardCount = SouShenCardGroupEditUtil.GetGroupCardCount(souShenCardGroupInfo);
 			return;
 		}
-		ConfigDataSouShenMonsterRefinerNPCInfo configDataSouShenMonsterRefinerNPCInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerNPCInfo(_1);
+		ConfigDataSouShenMonsterRefinerNPCInfo configDataSouShenMonsterRefinerNPCInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerNPCInfo(p2);
 		m_groupName = configDataSouShenMonsterRefinerNPCInfo.Name;
 		m_monsterRefinerId = configDataSouShenMonsterRefinerNPCInfo.MonsterRefiner;
 		m_cardCount = 0;
@@ -93,15 +93,15 @@ public class SouShenPvpSelectCardGroupItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItemInfo(bool _1)
+	public void UpdateItemInfo(bool p1)
 	{
 		m_normalItemCtrl.UpdateItemInfo(m_monsterRefinerId, m_groupName, m_cardCount);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollItemCtrl = m_scrollItemCtrl;
-		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, _1);
+		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, p1);
 	}
 
 	public void OnClick()

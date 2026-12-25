@@ -8,25 +8,25 @@ internal sealed class TaiWuXiShuaiMainTreasureNodeUIController : TaiWuXiShuaiMai
 	[AutoBind("./RedMark", AutoBindAttribute.InitState.NotInit, true)]
 	public GameObject m_redMark;
 
-	protected override bool IsVisible(TaiWuXiShuaiMainNodeViewData _1, TaiWuXiShuaiMainNodeDisplayState _1)
+	protected override bool IsVisible(TaiWuXiShuaiMainNodeViewData p1, TaiWuXiShuaiMainNodeDisplayState p2)
 	{
-		if (_1 != TaiWuXiShuaiMainNodeDisplayState.Locked)
+		if (p2 != TaiWuXiShuaiMainNodeDisplayState.Locked)
 		{
-			return _1 != TaiWuXiShuaiMainNodeDisplayState.Completed;
+			return p2 != TaiWuXiShuaiMainNodeDisplayState.Completed;
 		}
 		return false;
 	}
 
-	protected override bool IsInteractable(TaiWuXiShuaiMainNodeDisplayState _1)
+	protected override bool IsInteractable(TaiWuXiShuaiMainNodeDisplayState p1)
 	{
-		return _1 == TaiWuXiShuaiMainNodeDisplayState.Receivable;
+		return p1 == TaiWuXiShuaiMainNodeDisplayState.Receivable;
 	}
 
-	protected override void RefreshInternal(TaiWuXiShuaiMainNodeViewData _1, TaiWuXiShuaiMainNodeDisplayState _1, bool _1)
+	protected override void RefreshInternal(TaiWuXiShuaiMainNodeViewData p1, TaiWuXiShuaiMainNodeDisplayState p2, bool p3)
 	{
 		if (m_redMark != null)
 		{
-			m_redMark.SetActiveSafely(_1 == TaiWuXiShuaiMainNodeDisplayState.Receivable);
+			m_redMark.SetActiveSafely(p2 == TaiWuXiShuaiMainNodeDisplayState.Receivable);
 		}
 	}
 }

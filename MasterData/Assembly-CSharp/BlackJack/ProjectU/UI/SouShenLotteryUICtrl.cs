@@ -62,44 +62,44 @@ public class SouShenLotteryUICtrl : UIControllerBase
 		m_jumpOverButton.onClick.AddListener(OnJumpPlayClick);
 	}
 
-	public UIProcess CreateUIProcess(bool _1, bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1, bool p2 = true)
 	{
 		CommonUIStateController mainStateCtrl = m_mainStateCtrl;
-		string text;
-		if (_1)
+		string p3;
+		if (p1)
 		{
-			text = (_1 ? "Show1" : "Show");
+			p3 = (p2 ? "Show1" : "Show");
 		}
 		else
 		{
-			text = "Close";
+			p3 = "Close";
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(mainStateCtrl, text);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(mainStateCtrl, p3);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(List<int> _1, List<int> _1, bool _1)
+	public void UpdateView(List<int> p1, List<int> p2, bool p3)
 	{
-		m_cards = _1;
+		m_cards = p2;
 		m_selectCardDic.Clear();
-		m_btnState = ((!_1) ? BtnStateEnum.over : BtnStateEnum.jump);
+		m_btnState = ((!p3) ? BtnStateEnum.over : BtnStateEnum.jump);
 		m_cardItemPool.Deactive();
 		m_cardCtrlList.Clear();
 		int num = 0;
-		bool flag = !_1;
-		foreach (int item in _1)
+		bool p4 = !p3;
+		foreach (int item in p1)
 		{
-			SouShenCardItemUIController souShenCardItemUIController = m_cardItemPool.Allocate(out var _2);
-			if (_2)
+			SouShenCardItemUIController souShenCardItemUIController = m_cardItemPool.Allocate(out var p5);
+			if (p5)
 			{
 				souShenCardItemUIController.Init();
 				souShenCardItemUIController.EventOnClick = OnCardItemClick;
 			}
-			if (!_1)
+			if (!p3)
 			{
-				flag = IsCardNew(item);
+				p4 = IsCardNew(item);
 			}
-			souShenCardItemUIController.UpdateItem(num, item, true, 1, flag, false);
+			souShenCardItemUIController.UpdateItem(num, item, p3: true, 1, p4, p6: false);
 			num++;
 			m_cardCtrlList.Add(souShenCardItemUIController);
 		}
@@ -124,12 +124,12 @@ public class SouShenLotteryUICtrl : UIControllerBase
 		int count = m_cardCtrlList.Count;
 		for (int i = 0; i < count; i++)
 		{
-			Action action = null;
+			Action p = null;
 			if (i == count - 1)
 			{
-				action = CardGroupUpset;
+				p = CardGroupUpset;
 			}
-			m_cardCtrlList.get_Item(i).SetTurn(_1: false, _1: true, _1: false, action);
+			m_cardCtrlList.get_Item(i).SetTurn(p1: false, p2: true, p3: false, p);
 		}
 	}
 
@@ -141,10 +141,10 @@ public class SouShenLotteryUICtrl : UIControllerBase
 	private void OnJumpPlayClick()
 	{
 		m_btnState = BtnStateEnum.select;
-		m_cardGroupState.SetToUIStateExtra("JumpOver", true);
+		m_cardGroupState.SetToUIStateExtra("JumpOver", p2: true);
 		foreach (SouShenCardItemUIController cardCtrl in m_cardCtrlList)
 		{
-			cardCtrl.SetGuideState(_1: true);
+			cardCtrl.SetGuideState(p1: true);
 		}
 		UpdateBtnState();
 	}
@@ -155,9 +155,9 @@ public class SouShenLotteryUICtrl : UIControllerBase
 		{
 			return;
 		}
-		m_cardGroupState.SetToUIStateExtra("Upset", _1: false, _1: true, (bool flag) =>
+		m_cardGroupState.SetToUIStateExtra("Upset", p2: false, p3: true, (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				foreach (SouShenCardItemUIController cardCtrl in m_cardCtrlList)
 				{
@@ -169,21 +169,21 @@ public class SouShenLotteryUICtrl : UIControllerBase
 		});
 	}
 
-	private void OnCardItemClick(int _1, int _1)
+	private void OnCardItemClick(int p1, int p2)
 	{
 		if (m_btnState == BtnStateEnum.jump)
 		{
 			return;
 		}
-		if (m_selectCardDic.ContainsKey(_1))
+		if (m_selectCardDic.ContainsKey(p1))
 		{
 			if (BattleStaticVar.mainBattle == null)
 			{
-				SouShenCardDetailUITask.StartUITask(null, 0, m_selectCardDic.get_Item(_1));
+				SouShenCardDetailUITask.StartUITask(null, 0, m_selectCardDic.get_Item(p1));
 			}
 			else
 			{
-				SouShenCardDetailUITask.StartUITask(null, m_selectCardDic.get_Item(_1), _1: false);
+				SouShenCardDetailUITask.StartUITask(null, m_selectCardDic.get_Item(p1), p3: false);
 			}
 			return;
 		}
@@ -197,16 +197,16 @@ public class SouShenLotteryUICtrl : UIControllerBase
 		}
 		int count = m_selectCardDic.Count;
 		int newCardId = m_cards.GetValueSafely(count, 0);
-		SouShenCardItemUIController ctrl = m_cardCtrlList.get_Item(_1);
+		SouShenCardItemUIController ctrl = m_cardCtrlList.get_Item(p1);
 		if (ctrl != null)
 		{
-			ctrl.UpdateItem(_1, newCardId, false, 1, false, false);
-			ctrl.SetTurn(_1: true, _1: true, _1: false, () =>
+			ctrl.UpdateItem(p1, newCardId, p3: false, 1, p5: false, p6: false);
+			ctrl.SetTurn(p1: true, p2: true, p3: false, () =>
 			{
-				ctrl.UpdateItem(_1, newCardId, true, 1, IsCardNew(newCardId), false);
+				ctrl.UpdateItem(p1, newCardId, p3: true, 1, IsCardNew(newCardId), p6: false);
 			});
 		}
-		m_selectCardDic.set_Item(_1, newCardId);
+		m_selectCardDic.set_Item(p1, newCardId);
 		if (m_selectCardDic.Count >= m_cards.Count)
 		{
 			m_btnState = BtnStateEnum.over;
@@ -224,7 +224,7 @@ public class SouShenLotteryUICtrl : UIControllerBase
 		case BtnStateEnum.select:
 		{
 			m_buttonGroupState.SetToUIStateExtra("Extract");
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShouShenLotteryInfo);
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_ShouShenLotteryInfo);
 			m_text.text = string.Format(format, m_cards.Count - m_selectCardDic.Count);
 			break;
 		}
@@ -234,10 +234,10 @@ public class SouShenLotteryUICtrl : UIControllerBase
 		}
 	}
 
-	private bool IsCardNew(int _1)
+	private bool IsCardNew(int p1)
 	{
-		int num = GameStaticVar.gamePlayer._0024kbD(_1);
-		int num2 = Enumerable.Count(m_cards, (int num3) => num3 == _1);
+		int num = GameStaticVar.gamePlayer._0024mcD(p1);
+		int num2 = Enumerable.Count(m_cards, (int num3) => num3 == p1);
 		return num == num2;
 	}
 }

@@ -15,11 +15,11 @@ public class BattleResultTianDiZhanJiActorScoreUIController : UIControllerBase
 	[AutoBind("./ScoreText", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_scoreText;
 
-	public void UpdateView(int _1, int _1)
+	public void UpdateView(int p1, int p2)
 	{
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TianDiZhanJiChallengeRecordTurn);
-		string singleChineseNumber = UIUtility.GetSingleChineseNumber(_1);
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_TianDiZhanJiChallengeRecordTurn);
+		string singleChineseNumber = UIUtility.GetSingleChineseNumber(p1);
 		m_turnText.text = string.Format(format, singleChineseNumber);
-		m_scoreText.text = _1.ToString();
+		m_scoreText.text = p2.ToString();
 	}
 }

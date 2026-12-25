@@ -57,70 +57,70 @@ public class CharacterSearchFilterUIController : UIControllerBase
 
 	public event Action EventOnOpen;
 
-	public static CharacterSearchFilterUIController Bind(GameObject _1)
+	public static CharacterSearchFilterUIController Bind(GameObject p1)
 	{
-		if (null == _1)
+		if (null == p1)
 		{
 			return null;
 		}
-		CharacterSearchFilterUIController component = _1.GetComponent<CharacterSearchFilterUIController>();
+		CharacterSearchFilterUIController component = p1.GetComponent<CharacterSearchFilterUIController>();
 		if (null != component)
 		{
 			return component;
 		}
-		return GameObjectUtility.AddControllerToGameObject<CharacterSearchFilterUIController>(_1);
+		return GameObjectUtility.AddControllerToGameObject<CharacterSearchFilterUIController>(p1);
 	}
 
-	public static string FilterSearchKey(string _1)
+	public static string FilterSearchKey(string p1)
 	{
-		return DeleteSpecialSymbol(string.IsNullOrEmpty(_1) ? string.Empty : _1.ToUpper());
+		return DeleteSpecialSymbol(string.IsNullOrEmpty(p1) ? string.Empty : p1.ToUpper());
 	}
 
-	public static List<StaticActor> FilterStaticActors(string _1, bool _1 = true)
+	public static List<StaticActor> FilterStaticActors(string p1, bool p2 = true)
 	{
-		_1 = FilterSearchKey(_1);
+		p1 = FilterSearchKey(p1);
 		List<StaticActor> list = new List<StaticActor>();
-		if (_1.Length < m_minCharLength && IsNotChinese(_1))
+		if (p1.Length < m_minCharLength && IsNotChinese(p1))
 		{
-			if (_1)
+			if (p2)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CharacterSearchInputShort);
 			}
 			return list;
 		}
-		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024QmD();
+		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024SnD();
 		foreach (IStaticActor item in enumerable)
 		{
-			if (AccurateMatch(item._0024MIC(), _1))
+			if (AccurateMatch(item._0024IJC(), p1))
 			{
 				list.Add(item as StaticActor);
 			}
 		}
 		if (list.Count < 1)
 		{
-			List<string> vagueMatchKeyList = GetVagueMatchKeyList(_1);
+			List<string> vagueMatchKeyList = GetVagueMatchKeyList(p1);
 			foreach (IStaticActor item2 in enumerable)
 			{
-				if (VagueMatch(item2._0024MIC(), vagueMatchKeyList))
+				if (VagueMatch(item2._0024IJC(), vagueMatchKeyList))
 				{
 					list.Add(item2 as StaticActor);
 				}
 			}
 		}
-		if (list.Count == 0 && _1)
+		if (list.Count == 0 && p2)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CharacterSearchFail);
 		}
 		return list;
 	}
 
-	public static List<ConfigDataCharacterBaseInfo> FilterChars(string _1, bool _1 = true)
+	public static List<ConfigDataCharacterBaseInfo> FilterChars(string p1, bool p2 = true)
 	{
-		_1 = FilterSearchKey(_1);
+		p1 = FilterSearchKey(p1);
 		List<ConfigDataCharacterBaseInfo> list = new List<ConfigDataCharacterBaseInfo>();
-		if (_1.Length < m_minCharLength && IsNotChinese(_1))
+		if (p1.Length < m_minCharLength && IsNotChinese(p1))
 		{
-			if (_1)
+			if (p2)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CharacterSearchInputShort);
 			}
@@ -130,14 +130,14 @@ public class CharacterSearchFilterUIController : UIControllerBase
 		Dictionary<int, ConfigDataCharacterAtlasInfo> allConfigDataCharacterAtlasInfo = ConfigDataLoader.Instance.GetAllConfigDataCharacterAtlasInfo();
 		foreach (ConfigDataCharacterBaseInfo item in values)
 		{
-			if (allConfigDataCharacterAtlasInfo.ContainsKey(item.ID) && allConfigDataCharacterAtlasInfo.get_Item(item.ID).AtlasPriority > 0 && AccurateMatch(item.ID, _1))
+			if (allConfigDataCharacterAtlasInfo.ContainsKey(item.ID) && allConfigDataCharacterAtlasInfo.get_Item(item.ID).AtlasPriority > 0 && AccurateMatch(item.ID, p1))
 			{
 				list.Add(item);
 			}
 		}
 		if (list.Count < 1)
 		{
-			List<string> vagueMatchKeyList = GetVagueMatchKeyList(_1);
+			List<string> vagueMatchKeyList = GetVagueMatchKeyList(p1);
 			foreach (ConfigDataCharacterBaseInfo item2 in values)
 			{
 				if (allConfigDataCharacterAtlasInfo.ContainsKey(item2.ID) && allConfigDataCharacterAtlasInfo.get_Item(item2.ID).AtlasPriority > 0 && VagueMatch(item2.ID, vagueMatchKeyList))
@@ -146,77 +146,77 @@ public class CharacterSearchFilterUIController : UIControllerBase
 				}
 			}
 		}
-		if (list.Count == 0 && _1)
+		if (list.Count == 0 && p2)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CharacterSearchFail);
 		}
 		return list;
 	}
 
-	public void FilterCharacters(ref List<CharacterShowInfo> _1, ref List<CharacterShowInfo> _1, bool _1 = true)
+	public void FilterCharacters(ref List<CharacterShowInfo> p1, ref List<CharacterShowInfo> p2, bool p3 = true)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = new List<CharacterShowInfo>();
+			p1 = new List<CharacterShowInfo>();
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
-			_1 = new List<CharacterShowInfo>();
+			p2 = new List<CharacterShowInfo>();
 		}
-		_1.Clear();
-		_1.Clear();
+		p1.Clear();
+		p2.Clear();
 		string curSearchKey = m_curSearchKey;
-		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024QmD();
+		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024SnD();
 		foreach (IStaticActor item7 in enumerable)
 		{
-			if (AccurateMatch(item7._0024MIC(), curSearchKey))
+			if (AccurateMatch(item7._0024IJC(), curSearchKey))
 			{
 				CharacterShowInfo item = new CharacterShowInfo(item7 as StaticActor);
-				_1.Add(item);
+				p1.Add(item);
 			}
 		}
 		Dictionary<int, ConfigDataCharacterStarGrowInfo> allConfigDataCharacterStarGrowInfo = ConfigDataHelper.ConfigDataLoader.GetAllConfigDataCharacterStarGrowInfo();
 		foreach (KeyValuePair<int, ConfigDataCharacterStarGrowInfo> item2 in allConfigDataCharacterStarGrowInfo)
 		{
-			if (!enumerable.Any((IStaticActor staticActor) => staticActor._0024Old().ID == item2.Key))
+			if (!enumerable.Any((IStaticActor staticActor) => staticActor._0024Qmd().ID == item2.Key))
 			{
 				ConfigDataCharacterStarGrowInfo value = item2.Value;
-				BagItem bagItem = GameStaticVar.gamePlayer._0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, value.ComposeAndUpStarItemId);
+				BagItem bagItem = GameStaticVar.gamePlayer._0024liD<BagItem>(ItemType.ItemType_CharacterFragment, value.ComposeAndUpStarItemId);
 				if (bagItem != null && bagItem.m_count > 0 && AccurateMatch(item2.Value.ID, curSearchKey))
 				{
 					CharacterShowInfo item3 = new CharacterShowInfo(item2.Value);
-					_1.Add(item3);
+					p2.Add(item3);
 				}
 			}
 		}
-		if (_1.Count < 1 && _1.Count < 1)
+		if (p2.Count < 1 && p1.Count < 1)
 		{
 			List<string> vagueMatchKeyList = GetVagueMatchKeyList(curSearchKey);
 			foreach (IStaticActor item8 in enumerable)
 			{
-				if (VagueMatch(item8._0024MIC(), vagueMatchKeyList))
+				if (VagueMatch(item8._0024IJC(), vagueMatchKeyList))
 				{
 					CharacterShowInfo item4 = new CharacterShowInfo(item8 as StaticActor);
-					_1.Add(item4);
+					p1.Add(item4);
 				}
 			}
 			foreach (KeyValuePair<int, ConfigDataCharacterStarGrowInfo> item5 in allConfigDataCharacterStarGrowInfo)
 			{
-				if (!enumerable.Any((IStaticActor staticActor) => staticActor._0024Old().ID == item5.Key))
+				if (!enumerable.Any((IStaticActor staticActor) => staticActor._0024Qmd().ID == item5.Key))
 				{
 					ConfigDataCharacterStarGrowInfo value2 = item5.Value;
-					BagItem bagItem2 = GameStaticVar.gamePlayer._0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, value2.ComposeAndUpStarItemId);
+					BagItem bagItem2 = GameStaticVar.gamePlayer._0024liD<BagItem>(ItemType.ItemType_CharacterFragment, value2.ComposeAndUpStarItemId);
 					if (bagItem2 != null && bagItem2.m_count > 0 && VagueMatch(item5.Value.ID, vagueMatchKeyList))
 					{
 						CharacterShowInfo item6 = new CharacterShowInfo(item5.Value);
-						_1.Add(item6);
+						p2.Add(item6);
 					}
 				}
 			}
 		}
-		if (_1.Count == 0 && _1.Count == 0)
+		if (p1.Count == 0 && p2.Count == 0)
 		{
-			MatchFail(_1);
+			MatchFail(p3);
 		}
 		else
 		{
@@ -224,9 +224,9 @@ public class CharacterSearchFilterUIController : UIControllerBase
 		}
 	}
 
-	public void Close(bool _1 = false)
+	public void Close(bool p1 = false)
 	{
-		ClosePanel(_1);
+		ClosePanel(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -244,16 +244,16 @@ public class CharacterSearchFilterUIController : UIControllerBase
 		}
 	}
 
-	private void TriggerSearch(string _1)
+	private void TriggerSearch(string p1)
 	{
-		string text = (m_curSearchKey = FilterSearchKey(_1));
+		string text = (m_curSearchKey = FilterSearchKey(p1));
 		m_input.text = text;
 		if (!string.IsNullOrEmpty(text))
 		{
 			if (text.Length < m_minCharLength && IsNotChinese(text))
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CharacterSearchInputShort);
-				MatchFail(_1: false);
+				MatchFail(p1: false);
 			}
 			else if (EventOnTriggerSearch != null)
 			{
@@ -262,39 +262,39 @@ public class CharacterSearchFilterUIController : UIControllerBase
 		}
 	}
 
-	private static string DeleteSpecialSymbol(string _1, string _1 = "")
+	private static string DeleteSpecialSymbol(string p1, string p2 = "")
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return string.Empty;
 		}
-		return new Regex("[^\\u4e00-\\u9fa5a-zA-Z0-9]").Replace(_1, _1);
+		return new Regex("[^\\u4e00-\\u9fa5a-zA-Z0-9]").Replace(p1, p2);
 	}
 
-	private static bool IsNotChinese(string _1)
+	private static bool IsNotChinese(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return true;
 		}
 		string pattern = "[^\\u4e00-\\u9fa5]";
 		new Regex(pattern);
-		return Regex.IsMatch(_1, pattern);
+		return Regex.IsMatch(p1, pattern);
 	}
 
 	private void OnCloseBtnClick()
 	{
-		ClosePanel(_1: true);
+		ClosePanel(p1: true);
 	}
 
-	private void ClosePanel(bool _1)
+	private void ClosePanel(bool p1)
 	{
 		if (IsShowingUI)
 		{
 			m_input.text = string.Empty;
 			m_curSearchKey = string.Empty;
-			PlayUIState(_1: false);
-			if (_1 && EventOnClose != null)
+			PlayUIState(p1: false);
+			if (p1 && EventOnClose != null)
 			{
 				EventOnClose();
 			}
@@ -303,10 +303,10 @@ public class CharacterSearchFilterUIController : UIControllerBase
 
 	private void OnSearchBtnClick()
 	{
-		m_historyView.SetActiveSafely(_1: false);
+		m_historyView.SetActiveSafely(p2: false);
 		if (!IsShowingUI)
 		{
-			PlayUIState(_1: true);
+			PlayUIState(p1: true);
 			UpdateHistroyView();
 			if (EventOnOpen != null)
 			{
@@ -319,60 +319,60 @@ public class CharacterSearchFilterUIController : UIControllerBase
 		}
 	}
 
-	private void PlayUIState(bool _1)
+	private void PlayUIState(bool p1)
 	{
-		m_historyView.SetActiveSafely(_1: false);
+		m_historyView.SetActiveSafely(p2: false);
 		if (m_mainStateCtrl != null)
 		{
-			UIManager.Instance.GlobalUIInputEnable("CharacterSearchFilterUIController", _1: false);
-			m_mainStateCtrl.SetToUIStateExtra(_1 ? "Search" : "Common", _1: false, _1: true, delegate
+			UIManager.Instance.GlobalUIInputEnable("CharacterSearchFilterUIController", p2: false);
+			m_mainStateCtrl.SetToUIStateExtra(p1 ? "Search" : "Common", p2: false, p3: true, (bool flag) =>
 			{
-				UIManager.Instance.GlobalUIInputEnable("CharacterSearchFilterUIController", _1: true);
+				UIManager.Instance.GlobalUIInputEnable("CharacterSearchFilterUIController", p2: true);
 			});
 		}
 	}
 
-	private static bool AccurateMatch(int _1, string _1)
+	private static bool AccurateMatch(int p1, string p2)
 	{
-		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterBaseInfo(_1);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterBaseInfo(p1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(p1);
 		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ((configDataCharacterInfo != null) ? ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId) : null);
 		if (configDataCharacterBaseInfo == null || configDataCharacterInfo == null || configDataCharacterShowInfo == null)
 		{
 			return false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterLock, configDataCharacterBaseInfo.ID, false))
+		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterLock, configDataCharacterBaseInfo.ID, p3: false))
 		{
 			return false;
 		}
-		if (configDataCharacterInfo.Name.Contains(_1))
+		if (configDataCharacterInfo.Name.Contains(p2))
 		{
 			return true;
 		}
-		if (configDataCharacterShowInfo.NamePingYing.Contains(_1))
+		if (configDataCharacterShowInfo.NamePingYing.Contains(p2))
 		{
 			return true;
 		}
-		if (configDataCharacterBaseInfo.SearchKey.Contains(_1))
+		if (configDataCharacterBaseInfo.SearchKey.Contains(p2))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	private static bool VagueMatch(int _1, List<string> _1)
+	private static bool VagueMatch(int p1, List<string> p2)
 	{
-		if (_1 == null || _1.Count < 1)
+		if (p2 == null || p2.Count < 1)
 		{
 			return false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterLock, _1, false))
+		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterLock, p1, p3: false))
 		{
 			return false;
 		}
-		foreach (string item in _1)
+		foreach (string item in p2)
 		{
-			if (AccurateMatch(_1, item))
+			if (AccurateMatch(p1, item))
 			{
 				return true;
 			}
@@ -380,15 +380,15 @@ public class CharacterSearchFilterUIController : UIControllerBase
 		return false;
 	}
 
-	private static List<string> GetVagueMatchKeyList(string _1)
+	private static List<string> GetVagueMatchKeyList(string p1)
 	{
 		m_vagueKeyList.Clear();
-		if (_1.Length < m_minCharLength && IsNotChinese(_1))
+		if (p1.Length < m_minCharLength && IsNotChinese(p1))
 		{
 			return m_vagueKeyList;
 		}
 		string pattern = "[\\u4e00-\\u9fa5]";
-		MatchCollection matchCollection = Regex.Matches(_1, pattern);
+		MatchCollection matchCollection = Regex.Matches(p1, pattern);
 		int num = 0;
 		List<Match> list = new List<Match>();
 		foreach (Match item in matchCollection)
@@ -402,29 +402,29 @@ public class CharacterSearchFilterUIController : UIControllerBase
 			m_vagueKeyList.Add(match.Value);
 			if (num < match.Index && match.Index - num >= m_minCharLength)
 			{
-				m_vagueKeyList.Add(_1.Substring(num, match.Index - num));
+				m_vagueKeyList.Add(p1.Substring(num, match.Index - num));
 			}
 			num = match.Index + match.Length;
 		}
-		if (_1.Length - num >= m_minCharLength)
+		if (p1.Length - num >= m_minCharLength)
 		{
-			m_vagueKeyList.Add(_1.Substring(num, _1.Length - num));
+			m_vagueKeyList.Add(p1.Substring(num, p1.Length - num));
 		}
 		return m_vagueKeyList;
 	}
 
-	private void MatchFail(bool _1)
+	private void MatchFail(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CharacterSearchFail);
 		}
 		m_curSearchKey = string.Empty;
 	}
 
-	private void MatchSucc(string _1)
+	private void MatchSucc(string p1)
 	{
-		LocalUserConfig.Instance.AddCharacterSearchKey(_1);
+		LocalUserConfig.Instance.AddCharacterSearchKey(p1);
 		UpdateHistroyView();
 	}
 
@@ -440,8 +440,8 @@ public class CharacterSearchFilterUIController : UIControllerBase
 		for (int num3 = num - 1; num3 >= 0; num3--)
 		{
 			string text = characterSearchKeyList.get_Item(num3);
-			GameObject obj = m_histroyPool.Refresh(num2++, out var );
-			if ()
+			GameObject obj = m_histroyPool.Refresh(num2++, out var p);
+			if (p)
 			{
 				obj.GetComponent<ButtonEx>().onClick.AddListener(() =>
 				{
@@ -453,14 +453,14 @@ public class CharacterSearchFilterUIController : UIControllerBase
 		m_histroyPool.DeactiveFrom(num);
 	}
 
-	private void OnHistoryItemClick(GameObject _1)
+	private void OnHistoryItemClick(GameObject p1)
 	{
 		List<string> characterSearchKeyList = LocalUserConfig.Instance.Data.m_characterSearchKeyList;
 		int num = characterSearchKeyList?.Count ?? 0;
-		int num2 = m_histroyPool.GetList().IndexOf(_1);
+		int num2 = m_histroyPool.GetList().IndexOf(p1);
 		if (num2 >= 0 && num2 < num)
 		{
-			m_historyView.SetActiveSafely(_1: false);
+			m_historyView.SetActiveSafely(p2: false);
 			TriggerSearch(characterSearchKeyList.get_Item(num - 1 - num2));
 		}
 	}

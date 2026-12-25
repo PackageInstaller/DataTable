@@ -8,9 +8,9 @@ public class SBSectDefenseExportNetTask : NetWorkTaskBase
 
 	public string StringKey { get; private set; }
 
-	public SBSectDefenseExportNetTask(int _1)
+	public SBSectDefenseExportNetTask(int p1)
 	{
-		CityId = _1;
+		CityId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -30,10 +30,10 @@ public class SBSectDefenseExportNetTask : NetWorkTaskBase
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnSBSectCityDefenceExportAck(int _1, int _1, string _1)
+	private void OnSBSectCityDefenceExportAck(int p1, int p2, string p3)
 	{
-		Result = _1;
-		StringKey = _1;
+		Result = p1;
+		StringKey = p3;
 		OnTransactionComplete();
 	}
 }

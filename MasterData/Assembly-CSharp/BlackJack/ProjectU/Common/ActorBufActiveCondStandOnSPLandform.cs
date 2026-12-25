@@ -4,13 +4,13 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufActiveCondStandOnSPLandform : ActorBufActiveCondStandOnSPLandformBase
 {
-	public ActorBufActiveCondStandOnSPLandform(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondStandOnSPLandform(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
 	}
 
-	protected override BattleActorBase _0024hkC(ActorBufBase _1)
+	protected override BattleActorBase _0024ElC(ActorBufBase p1)
 	{
-		return _1._0024al();
+		return p1._0024al();
 	}
 }

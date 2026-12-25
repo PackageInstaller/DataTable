@@ -54,7 +54,7 @@ public class SoulFilterPlanExportUIController : UIControllerBase
 	[AutoBind("./exportGroup/Detail/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_keyCodeTxt;
 
-	private int MaxCount => ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SoulFilterPlanMaxExportCount);
+	private int MaxCount => ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SoulFilterPlanMaxExportCount);
 
 	public List<int> SelectIdxs => m_selectIdxs;
 
@@ -63,34 +63,34 @@ public class SoulFilterPlanExportUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_planItemPool.CreatePools();
 		m_planItemPool.EventOnPoolObjectCreated += OnPlanItemPoolObjectCreate;
-		m_toggleAll.onValueChanged.AddListener((bool flag) =>
+		m_toggleAll.onValueChanged.AddListener((bool p1) =>
 		{
-			OnToggleAllStateChange(flag);
+			OnToggleAllStateChange(p1);
 		});
 		m_closeExportBtn.OnClick.AddListener(CloseShareGroup);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanelInfo(bool _1)
+	public void UpdatePanelInfo(bool p1)
 	{
-		m_exportGroupStateCtrl.SetActiveSafely(_1: false);
-		if (_1)
+		m_exportGroupStateCtrl.SetActiveSafely(p2: false);
+		if (p1)
 		{
 			m_selectIdxs.Clear();
 			m_toggleAll.isOn = false;
 		}
 		UpdateSelectInfo();
-		UpdateLeftScrollView(_1);
+		UpdateLeftScrollView(p1);
 	}
 
-	public void ShowExportKey(string _1)
+	public void ShowExportKey(string p1)
 	{
 		m_exportGroupStateCtrl.SetToUIStateExtra("Show");
-		m_keyCodeTxt.text = _1;
+		m_keyCodeTxt.text = p1;
 	}
 
 	private void CloseShareGroup()
@@ -98,41 +98,41 @@ public class SoulFilterPlanExportUIController : UIControllerBase
 		m_exportGroupStateCtrl.SetToUIStateExtra("Close");
 	}
 
-	private void UpdateLeftScrollView(bool _1)
+	private void UpdateLeftScrollView(bool p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			int totalCount = projectUPlayerContext.GamePlayer._0024tcD().Count();
+			int totalCount = projectUPlayerContext.GamePlayer._0024vdD().Count();
 			m_planScrollView.totalCount = totalCount;
-			if (_1)
+			if (p1)
 			{
 				m_planScrollView.RefillCells();
 				m_planScrollView.normalizedPosition = Vector2.one;
 				return;
 			}
 			Vector2 normalizedPosition = m_planScrollView.normalizedPosition;
-			int num = ((m_planScrollView.StartItemIndex < m_planScrollView.totalCount) ? m_planScrollView.StartItemIndex : 0);
-			m_planScrollView.RefillCells(num, _1: false);
+			int p2 = ((m_planScrollView.StartItemIndex < m_planScrollView.totalCount) ? m_planScrollView.StartItemIndex : 0);
+			m_planScrollView.RefillCells(p2, p2: false);
 			m_planScrollView.normalizedPosition = normalizedPosition;
 		}
 	}
 
-	private void OnPlanItemPoolObjectCreate(string _1, GameObject _1)
+	private void OnPlanItemPoolObjectCreate(string p1, GameObject p2)
 	{
-		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = GameObjectUtility.AddControllerToGameObject<SoulFilterPlanSimpleItemUIController>(_1);
+		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = GameObjectUtility.AddControllerToGameObject<SoulFilterPlanSimpleItemUIController>(p2);
 		soulFilterPlanSimpleItemUIController.Init(soulFilterPlanSimpleItemUIController);
 		soulFilterPlanSimpleItemUIController.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(soulFilterPlanSimpleItemUIController.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnPlanSimpleItemFill));
 		soulFilterPlanSimpleItemUIController.EventOnToggleClick += OnPlanSimpleToggleClick;
 	}
 
-	private void OnPlanSimpleToggleClick(bool _1, UIControllerBase _1)
+	private void OnPlanSimpleToggleClick(bool p1, UIControllerBase p2)
 	{
-		OnPlanSimpleItemClick(_1);
+		OnPlanSimpleItemClick(p2);
 	}
 
-	private void OnPlanSimpleItemClick(UIControllerBase _1)
+	private void OnPlanSimpleItemClick(UIControllerBase p1)
 	{
-		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = _1 as SoulFilterPlanSimpleItemUIController;
+		SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = p1 as SoulFilterPlanSimpleItemUIController;
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null })
 		{
 			if (m_selectIdxs.Contains(soulFilterPlanSimpleItemUIController.ItemIndex))
@@ -147,14 +147,14 @@ public class SoulFilterPlanExportUIController : UIControllerBase
 		}
 	}
 
-	private void OnPlanSimpleItemFill(UIControllerBase _1)
+	private void OnPlanSimpleItemFill(UIControllerBase p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			IEnumerable<SoulFilterPlanInfo> source = projectUPlayerContext.GamePlayer._0024tcD();
-			SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = _1 as SoulFilterPlanSimpleItemUIController;
+			IEnumerable<SoulFilterPlanInfo> source = projectUPlayerContext.GamePlayer._0024vdD();
+			SoulFilterPlanSimpleItemUIController soulFilterPlanSimpleItemUIController = p1 as SoulFilterPlanSimpleItemUIController;
 			soulFilterPlanSimpleItemUIController.UpdateView(source.ElementAt(soulFilterPlanSimpleItemUIController.ItemIndex));
-			soulFilterPlanSimpleItemUIController.UpdateToggleState(m_selectIdxs.Contains(soulFilterPlanSimpleItemUIController.ItemIndex), _1: true);
+			soulFilterPlanSimpleItemUIController.UpdateToggleState(m_selectIdxs.Contains(soulFilterPlanSimpleItemUIController.ItemIndex), p2: true);
 		}
 	}
 
@@ -164,22 +164,22 @@ public class SoulFilterPlanExportUIController : UIControllerBase
 		for (int i = 0; i < m_planScrollView.content.childCount; i++)
 		{
 			SoulFilterPlanSimpleItemUIController component = m_planScrollView.content.GetChild(i).GetComponent<SoulFilterPlanSimpleItemUIController>();
-			component.UpdateToggleState(m_selectIdxs.Contains(component.ItemIndex), _1: true);
+			component.UpdateToggleState(m_selectIdxs.Contains(component.ItemIndex), p2: true);
 		}
 	}
 
-	private void OnToggleAllStateChange(bool _1)
+	private void OnToggleAllStateChange(bool p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		int num = projectUPlayerContext.GamePlayer._0024tcD()?.Count() ?? 0;
-		if ((_1 && m_selectIdxs.Count >= num) || (!_1 && m_selectIdxs.Count == 0))
+		int num = projectUPlayerContext.GamePlayer._0024vdD()?.Count() ?? 0;
+		if ((p1 && m_selectIdxs.Count >= num) || (!p1 && m_selectIdxs.Count == 0))
 		{
 			return;
 		}
-		if (!_1)
+		if (!p1)
 		{
 			m_selectIdxs.Clear();
 		}
@@ -199,7 +199,7 @@ public class SoulFilterPlanExportUIController : UIControllerBase
 	{
 		string text = "<color=#FF0000FF>{0}</color>";
 		string text2 = "<color=#FFFFFFFF>{0}</color>";
-		string arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulFilterPlanTip9), m_selectIdxs.Count, MaxCount);
+		string arg = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulFilterPlanTip9), m_selectIdxs.Count, MaxCount);
 		m_valueTxt.text = string.Format((m_selectIdxs.Count >= MaxCount) ? text : text2, arg);
 	}
 }

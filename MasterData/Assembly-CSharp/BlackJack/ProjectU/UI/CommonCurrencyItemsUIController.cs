@@ -32,12 +32,12 @@ public class CommonCurrencyItemsUIController : UIControllerBase
 
 	private event Action<int, ItemType> m_eventOnItemClick;
 
-	public void Init(int _1, List<int> _1, bool _1 = false)
+	public void Init(int p1, List<int> p2, bool p3 = false)
 	{
 		m_currencyCtrl.Clear();
 		m_energyCtrl = null;
 		int num = 0;
-		for (int i = 0; i < _1; i++)
+		for (int i = 0; i < p1; i++)
 		{
 			Transform transform = base.transform.Find("Currency" + (i + 1));
 			if (transform != null)
@@ -47,9 +47,9 @@ public class CommonCurrencyItemsUIController : UIControllerBase
 				num++;
 			}
 		}
-		if (_1 && m_currencyCtrl.Count > 0)
+		if (p3 && m_currencyCtrl.Count > 0)
 		{
-			for (int j = 0; j < _1 - num; j++)
+			for (int j = 0; j < p1 - num; j++)
 			{
 				CurrencyItemUIController component = GameObjectInstanteUtil.Instantiate(m_currencyCtrl.get_Item(0).gameObject, base.transform).GetComponent<CurrencyItemUIController>();
 				component.BindFields();
@@ -61,27 +61,27 @@ public class CommonCurrencyItemsUIController : UIControllerBase
 		{
 			m_energyCtrl = GameObjectUtility.AddControllerToGameObject<CurrencyItemUIController>(transform2.gameObject);
 		}
-		m_showItems = _1;
+		m_showItems = p2;
 	}
 
-	public void RegisterItemClick(Action<int, ItemType> _1)
+	public void RegisterItemClick(Action<int, ItemType> p1)
 	{
-		m_eventOnItemClick = _1;
+		m_eventOnItemClick = p1;
 	}
 
-	public void RefreshItems(List<int> _1, bool _1 = false, bool _1 = true)
+	public void RefreshItems(List<int> p1, bool p2 = false, bool p3 = true)
 	{
-		if (_1.Count > m_currencyCtrl.Count)
+		if (p1.Count > m_currencyCtrl.Count)
 		{
-			Init(_1.Count, _1, _1: true);
+			Init(p1.Count, p1, p3: true);
 		}
-		m_showItems = _1;
-		Refresh(_1, _1);
+		m_showItems = p1;
+		Refresh(p2, p3);
 	}
 
-	public void Refresh(bool _1 = false, bool _1 = true)
+	public void Refresh(bool p1 = false, bool p2 = true)
 	{
-		if (_1 && !gameObject.activeSelf)
+		if (p2 && !gameObject.activeSelf)
 		{
 			Debug.LogWarning("in CommonCurrencyItemsUIController, refresh ");
 			return;
@@ -91,12 +91,12 @@ public class CommonCurrencyItemsUIController : UIControllerBase
 			CurrencyItemUIController currencyItemUIController = m_currencyCtrl.get_Item(i);
 			if (m_showItems != null && i < m_showItems.Count)
 			{
-				currencyItemUIController.SetActiveSafely(_1: true);
-				currencyItemUIController.ShowItem(m_showItems.get_Item(i), _1, m_eventOnItemClick);
+				currencyItemUIController.SetActiveSafely(p2: true);
+				currencyItemUIController.ShowItem(m_showItems.get_Item(i), p1, m_eventOnItemClick);
 			}
 			else
 			{
-				currencyItemUIController.SetActiveSafely(_1: false);
+				currencyItemUIController.SetActiveSafely(p2: false);
 			}
 		}
 		if ((bool)m_energyCtrl)
@@ -105,12 +105,12 @@ public class CommonCurrencyItemsUIController : UIControllerBase
 		}
 	}
 
-	public void ResetEnergy(CurrencyItemUIController _1)
+	public void ResetEnergy(CurrencyItemUIController p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			m_energyCtrl = _1;
-			_1.ShowEnergy();
+			m_energyCtrl = p1;
+			p1.ShowEnergy();
 		}
 	}
 
@@ -118,10 +118,10 @@ public class CommonCurrencyItemsUIController : UIControllerBase
 	{
 		if (m_playerContext != null)
 		{
-			m_playerContext.GamePlayer._0024lod(PlayerContext_OnEnergyChange);
+			m_playerContext.GamePlayer._0024npd(PlayerContext_OnEnergyChange);
 			m_playerContext.EventOnPlayerInfoInitEnd += UpdatePlayerResource;
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, UpdatePlayerResource);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, UpdatePlayerResource);
 	}
 
 	protected override void OnDestroy()
@@ -136,10 +136,10 @@ public class CommonCurrencyItemsUIController : UIControllerBase
 	{
 		if (m_playerContext != null)
 		{
-			m_playerContext.GamePlayer._0024Lod(PlayerContext_OnEnergyChange);
+			m_playerContext.GamePlayer._0024Npd(PlayerContext_OnEnergyChange);
 			m_playerContext.EventOnPlayerInfoInitEnd -= UpdatePlayerResource;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, UpdatePlayerResource);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, UpdatePlayerResource);
 	}
 
 	private void UpdatePlayerResource()
@@ -147,7 +147,7 @@ public class CommonCurrencyItemsUIController : UIControllerBase
 		Refresh();
 	}
 
-	private void PlayerContext_OnEnergyChange(int _1, int _1)
+	private void PlayerContext_OnEnergyChange(int p1, int p2)
 	{
 		Refresh();
 	}

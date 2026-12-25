@@ -9,10 +9,10 @@ public sealed class SoulStonePlanEquipNetTask : NetWorkTaskBase
 
 	public int m_chrId;
 
-	public SoulStonePlanEquipNetTask(int _1, int _1)
+	public SoulStonePlanEquipNetTask(int p1, int p2)
 	{
-		m_instanceId = _1;
-		m_chrId = _1;
+		m_instanceId = p1;
+		m_chrId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +33,9 @@ public sealed class SoulStonePlanEquipNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnSoulPlanApply(int _1)
+	private void OnSoulPlanApply(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

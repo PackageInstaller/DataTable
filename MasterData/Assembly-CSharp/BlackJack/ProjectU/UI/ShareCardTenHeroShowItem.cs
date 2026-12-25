@@ -24,14 +24,14 @@ public class ShareCardTenHeroShowItem : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Show(ConfigDataCharacterInfo _1)
+	public void Show(ConfigDataCharacterInfo p1)
 	{
-		GameObject asset = AssetUtility.GetAsset<GameObject>(_1.GetCharacterShowInfo().HeroPainting);
+		GameObject asset = AssetUtility.GetAsset<GameObject>(p1.GetCharacterShowInfo().HeroPainting);
 		if (asset != null)
 		{
 			GameObjectInstanteUtil.Instantiate(asset).transform.SetParent(m_heroRoot.transform, worldPositionStays: false);
 		}
-		m_txtName.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		UIUtility.SetRareImg(m_qualityImg, _1.Rarity, _1.ID);
+		m_txtName.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		UIUtility.SetRareImg(m_qualityImg, p1.Rarity, p1.ID);
 	}
 }

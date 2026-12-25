@@ -32,7 +32,7 @@ public class PlayVideoProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.PlayVideo, _1: false);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.PlayVideo, p3: false);
 		videoCtrl.CanSkip = actionProcessPlayVideo.m_canSkip;
 		videoCtrl.StartPlayVideo(configDataCutInVideo, PlayEnd);
 		if (actionProcessPlayVideo.m_immEndEvent == 1)
@@ -43,7 +43,7 @@ public class PlayVideoProcessClip : ActionProcessClip
 
 	private void PlayEnd()
 	{
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.PlayVideo, _1: true);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.PlayVideo, p3: true);
 		End();
 	}
 }

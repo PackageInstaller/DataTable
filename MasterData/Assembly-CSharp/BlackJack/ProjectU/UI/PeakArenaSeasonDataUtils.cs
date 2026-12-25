@@ -17,16 +17,16 @@ public class PeakArenaSeasonDataUtils
 
 	private static Dictionary<int, List<ConfigDataPeakArenaBloodTitleInfo>> m_bloodTitleInfosByGroupId;
 
-	public static bool UpdateAnySeasonHeroDataRedPoint(bool _1 = true)
+	public static bool UpdateAnySeasonHeroDataRedPoint(bool p1 = true)
 	{
 		bool flag = false;
-		foreach (PeakArenaCharacterTotalInfo item in GameStaticVar.gamePlayer._0024HXD())
+		foreach (PeakArenaCharacterTotalInfo item in GameStaticVar.gamePlayer._0024JYD())
 		{
 			if (UpdateSeasonHeroDataRedPoint(item.CharId))
 			{
 				flag = true;
 			}
-			if (_1 & flag)
+			if (p1 & flag)
 			{
 				return true;
 			}
@@ -34,26 +34,26 @@ public class PeakArenaSeasonDataUtils
 		return flag;
 	}
 
-	public static bool UpdateSeasonHeroDataRedPoint(int _1)
+	public static bool UpdateSeasonHeroDataRedPoint(int p1)
 	{
-		bool flag = HasSeasonHeroDataRedPoint(_1);
-		string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA_SEASONDATA_HERO_ITEM), _1);
-		Singleton<RedPointSystem>.Instance._0024ppb(text, flag ? 1 : 0);
+		bool flag = HasSeasonHeroDataRedPoint(p1);
+		string p2 = string.Format(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA_SEASONDATA_HERO_ITEM), p1);
+		Singleton<RedPointSystem>.Instance._0024WPb(p2, flag ? 1 : 0);
 		return flag;
 	}
 
-	public static bool HasHistorySeasonHeroDataRedPoint(int _1)
+	public static bool HasHistorySeasonHeroDataRedPoint(int p1)
 	{
-		IEnumerable<PeakArenaPlayerSeasonInfo> enumerable = GameStaticVar.gamePlayer._0024GXD();
+		IEnumerable<PeakArenaPlayerSeasonInfo> enumerable = GameStaticVar.gamePlayer._0024IYD();
 		if (enumerable == null)
 		{
 			return false;
 		}
-		Dictionary<int, PeakArenaCharacterSeasonInfo> dictionary = GameStaticVar.gamePlayer._0024hXD(_1)?.CharInfos;
+		Dictionary<int, PeakArenaCharacterSeasonInfo> dictionary = GameStaticVar.gamePlayer._0024jYD(p1)?.CharInfos;
 		HashSet<int> hashSet = null;
 		foreach (PeakArenaPlayerSeasonInfo item in enumerable)
 		{
-			if (item == null || item.SeasonId == _1 || item.CharInfos == null)
+			if (item == null || item.SeasonId == p1 || item.CharInfos == null)
 			{
 				continue;
 			}
@@ -81,9 +81,9 @@ public class PeakArenaSeasonDataUtils
 		return false;
 	}
 
-	private static bool HasSeasonHeroDataRedPoint(int _1)
+	private static bool HasSeasonHeroDataRedPoint(int p1)
 	{
-		PeakArenaCharacterTotalInfo charShowInfo = GameStaticVar.gamePlayer._0024iXD(_1);
+		PeakArenaCharacterTotalInfo charShowInfo = GameStaticVar.gamePlayer._0024kYD(p1);
 		if (charShowInfo == null)
 		{
 			return false;
@@ -93,7 +93,7 @@ public class PeakArenaSeasonDataUtils
 		{
 			return false;
 		}
-		int bloodGroupId = GetBloodGroupId(_1, charStatisticSetupInfo);
+		int bloodGroupId = GetBloodGroupId(p1, charStatisticSetupInfo);
 		if (bloodGroupId <= 0)
 		{
 			return false;
@@ -120,10 +120,10 @@ public class PeakArenaSeasonDataUtils
 		return m_charStatisticSetupInfo;
 	}
 
-	private static List<ConfigDataPeakArenaBloodTitleInfo> GetBloodTitleInfos(int _1)
+	private static List<ConfigDataPeakArenaBloodTitleInfo> GetBloodTitleInfos(int p1)
 	{
 		EnsureBloodTitleInfoCache();
-		if (!m_bloodTitleInfosByGroupId.TryGetValue(_1, out var value))
+		if (!m_bloodTitleInfosByGroupId.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
@@ -152,80 +152,80 @@ public class PeakArenaSeasonDataUtils
 		}
 		foreach (KeyValuePair<int, List<ConfigDataPeakArenaBloodTitleInfo>> item2 in m_bloodTitleInfosByGroupId)
 		{
-			item2.Value.Sort((ConfigDataPeakArenaBloodTitleInfo configDataPeakArenaBloodTitleInfo, ConfigDataPeakArenaBloodTitleInfo configDataPeakArenaBloodTitleInfo2) =>
+			item2.Value.Sort((ConfigDataPeakArenaBloodTitleInfo p1, ConfigDataPeakArenaBloodTitleInfo p2) =>
 			{
-				int num = configDataPeakArenaBloodTitleInfo.NeedElitePoints.CompareTo(configDataPeakArenaBloodTitleInfo2.NeedElitePoints);
-				return (num == 0) ? configDataPeakArenaBloodTitleInfo.ID.CompareTo(configDataPeakArenaBloodTitleInfo2.ID) : num;
+				int num = p1.NeedElitePoints.CompareTo(p2.NeedElitePoints);
+				return (num == 0) ? p1.ID.CompareTo(p2.ID) : num;
 			});
 		}
 	}
 
-	public static int GetBloodGroupId(int _1, ConfigDataPeakArenaCharStatisticSetupInfo _1)
+	public static int GetBloodGroupId(int p1, ConfigDataPeakArenaCharStatisticSetupInfo p2)
 	{
-		return ConfigDataLoader.Instance.GetPeakArenaCharCategory(_1) switch
+		return ConfigDataLoader.Instance.GetPeakArenaCharCategory(p1) switch
 		{
-			PeakArenaCharCategoryType.PeakArenaCharCategoryType_AttackChar => _1.AttackBloodGroupId, 
-			PeakArenaCharCategoryType.PeakArenaCharCategoryType_DefendChar => _1.DefendBloodGroupId, 
-			PeakArenaCharCategoryType.PeakArenaCharCategoryType_HpChar => _1.HpBloodGroupId, 
-			PeakArenaCharCategoryType.PeakArenaCharCategoryType_WarriorChar => _1.WarriorBloodGroupId, 
+			PeakArenaCharCategoryType.PeakArenaCharCategoryType_AttackChar => p2.AttackBloodGroupId, 
+			PeakArenaCharCategoryType.PeakArenaCharCategoryType_DefendChar => p2.DefendBloodGroupId, 
+			PeakArenaCharCategoryType.PeakArenaCharCategoryType_HpChar => p2.HpBloodGroupId, 
+			PeakArenaCharCategoryType.PeakArenaCharCategoryType_WarriorChar => p2.WarriorBloodGroupId, 
 			_ => 0, 
 		};
 	}
 
-	public static List<int> GetTaskIds(int _1, ConfigDataPeakArenaCharStatisticSetupInfo _1)
+	public static List<int> GetTaskIds(int p1, ConfigDataPeakArenaCharStatisticSetupInfo p2)
 	{
-		return ConfigDataLoader.Instance.GetPeakArenaCharCategory(_1) switch
+		return ConfigDataLoader.Instance.GetPeakArenaCharCategory(p1) switch
 		{
-			PeakArenaCharCategoryType.PeakArenaCharCategoryType_AttackChar => _1.AttackEliteTasks, 
-			PeakArenaCharCategoryType.PeakArenaCharCategoryType_DefendChar => _1.DefendEliteTasks, 
-			PeakArenaCharCategoryType.PeakArenaCharCategoryType_HpChar => _1.HpEliteTasks, 
-			PeakArenaCharCategoryType.PeakArenaCharCategoryType_WarriorChar => _1.WarriorEliteTasks, 
+			PeakArenaCharCategoryType.PeakArenaCharCategoryType_AttackChar => p2.AttackEliteTasks, 
+			PeakArenaCharCategoryType.PeakArenaCharCategoryType_DefendChar => p2.DefendEliteTasks, 
+			PeakArenaCharCategoryType.PeakArenaCharCategoryType_HpChar => p2.HpEliteTasks, 
+			PeakArenaCharCategoryType.PeakArenaCharCategoryType_WarriorChar => p2.WarriorEliteTasks, 
 			_ => new List<int>(0), 
 		};
 	}
 
-	public static string GetCharSortTypeStr(PeakArenaSeasonDataHeroSortPanelUIController.SeasonDataHeroSortType _1)
+	public static string GetCharSortTypeStr(PeakArenaSeasonDataHeroSortPanelUIController.SeasonDataHeroSortType p1)
 	{
 		string result = string.Empty;
-		switch (_1)
+		switch (p1)
 		{
 		case PeakArenaSeasonDataHeroSortPanelUIController.SeasonDataHeroSortType.Lv:
-			result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Level);
+			result = ConfigDataUtils._0024thb(StringTableId.StringTableId_Character_Level);
 			break;
 		case PeakArenaSeasonDataHeroSortPanelUIController.SeasonDataHeroSortType.Professsion:
-			result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditTypeCareer);
+			result = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditTypeCareer);
 			break;
 		case PeakArenaSeasonDataHeroSortPanelUIController.SeasonDataHeroSortType.Property:
-			result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Property);
+			result = ConfigDataUtils._0024thb(StringTableId.StringTableId_Character_Property);
 			break;
 		case PeakArenaSeasonDataHeroSortPanelUIController.SeasonDataHeroSortType.battleTimes:
-			result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaStatistic_BattleTotal);
+			result = ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaStatistic_BattleTotal);
 			break;
 		case PeakArenaSeasonDataHeroSortPanelUIController.SeasonDataHeroSortType.win:
-			result = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaStatistic_WinRate);
+			result = ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaStatistic_WinRate);
 			break;
 		}
 		return result;
 	}
 
-	public static IStaticActor GetPeakArenaPublicBoxStaticActorWithPast(int _1)
+	public static IStaticActor GetPeakArenaPublicBoxStaticActorWithPast(int p1)
 	{
-		IStaticActor value = GameStaticVar.gamePlayer._0024YZD(_1);
-		if (value == null && !m_publicStaticActors.TryGetValue(_1, out value))
+		IStaticActor value = GameStaticVar.gamePlayer._0024Abe(p1);
+		if (value == null && !m_publicStaticActors.TryGetValue(p1, out value))
 		{
-			int num = ((GamePlayer)GameStaticVar.gamePlayer)._0024wkB();
-			value = StaticActor.Builder._0024ooB(_1, num, StaticActorSourceFromType.PresetLevelActorPool);
-			m_publicStaticActors.Add(_1, value);
+			int p2 = ((GamePlayer)GameStaticVar.gamePlayer)._0024ElB();
+			value = StaticActor.Builder._0024WOB(p1, p2, StaticActorSourceFromType.PresetLevelActorPool);
+			m_publicStaticActors.Add(p1, value);
 		}
 		return value;
 	}
 
-	public static CharacterListItemUIController CreateCharacterListItemCtrl(GameObject _1)
+	public static CharacterListItemUIController CreateCharacterListItemCtrl(GameObject p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		return GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(ConstDefine.m_characterItemResPath), _1.transform).AddPrefabController<CharacterListItemUIController>();
+		return GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(ConstDefine.m_characterItemResPath), p1.transform).AddPrefabController<CharacterListItemUIController>();
 	}
 }

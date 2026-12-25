@@ -11,12 +11,12 @@ public class ClimbTowerBuyTreasureCardReqNetTask : NetWorkTaskBase
 
 	public int m_storeItemId { get; private set; }
 
-	public ClimbTowerBuyTreasureCardReqNetTask(int _1, int _1, int _1)
-		: base(10f, true, false)
+	public ClimbTowerBuyTreasureCardReqNetTask(int p1, int p2, int p3)
+		: base(10f, p2: true, p3: false)
 	{
-		m_towerId = _1;
-		m_eventId = _1;
-		m_storeItemId = _1;
+		m_towerId = p1;
+		m_eventId = p2;
+		m_storeItemId = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -47,9 +47,9 @@ public class ClimbTowerBuyTreasureCardReqNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnClimbTowerBuyTreasureCardAck(int _1)
+	private void OnClimbTowerBuyTreasureCardAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -7,8 +7,8 @@ namespace BlackJack.ProjectU.UI;
 
 public class VirtualActor : StaticActor
 {
-	public VirtualActor(CharacterInfo _1, IGamePlayerActorEnv _1, IStaticActorCharacterDCProvider _1, StaticActorSourceFromType _1 = StaticActorSourceFromType.Character)
-		: base(_1, _1, _1, null, _1)
+	public VirtualActor(CharacterInfo p1, IGamePlayerActorEnv p2, IStaticActorCharacterDCProvider p3, StaticActorSourceFromType p4 = StaticActorSourceFromType.Character)
+		: base(p1, p2, p3, null, p4)
 	{
 	}
 
@@ -26,19 +26,19 @@ public class VirtualActor : StaticActor
 		return num;
 	}
 
-	public static int GetMaxStar(int _1)
+	public static int GetMaxStar(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataCharacterStarGrowInfo(_1)?.UpStarCounts.Count ?? 1;
+		return ConfigDataLoader.Instance.GetConfigDataCharacterStarGrowInfo(p1)?.UpStarCounts.Count ?? 1;
 	}
 
-	public static VirtualActor Create(int _1)
+	public static VirtualActor Create(int p1)
 	{
-		StaticActor.Builder._0024NoB(_1);
-		CharacterInfo characterInfo = new CharacterInfo(_1);
-		characterInfo._0024Jgb();
+		StaticActor.Builder._0024wOB(p1);
+		CharacterInfo characterInfo = new CharacterInfo(p1);
+		characterInfo._0024PGb();
 		characterInfo.Level = GetMaxLevel();
-		characterInfo.Star = GetMaxStar(_1);
-		StaticActorCharacterDCProvider staticActorCharacterDCProvider = new StaticActorCharacterDCProvider(new StaticActorCharacterDataContainer(characterInfo, new SoulItemInfo[3], new Dictionary<CharacterEquipType, InstanceBagItem>()));
-		return new VirtualActor(characterInfo, null, staticActorCharacterDCProvider);
+		characterInfo.Star = GetMaxStar(p1);
+		StaticActorCharacterDCProvider p2 = new StaticActorCharacterDCProvider(new StaticActorCharacterDataContainer(characterInfo, new SoulItemInfo[3], new Dictionary<CharacterEquipType, InstanceBagItem>()));
+		return new VirtualActor(characterInfo, null, p2);
 	}
 }

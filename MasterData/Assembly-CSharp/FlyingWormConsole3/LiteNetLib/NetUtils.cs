@@ -10,41 +10,41 @@ public static class NetUtils
 {
 	private static readonly List<string> IpList = new List<string>();
 
-	public static IPEndPoint MakeEndPoint(string _1, int _1)
+	public static IPEndPoint MakeEndPoint(string p1, int p2)
 	{
-		return new IPEndPoint(ResolveAddress(_1), _1);
+		return new IPEndPoint(ResolveAddress(p1), p2);
 	}
 
-	public static IPAddress ResolveAddress(string _1)
+	public static IPAddress ResolveAddress(string p1)
 	{
-		if (_1 == "localhost")
+		if (p1 == "localhost")
 		{
 			return IPAddress.Loopback;
 		}
-		if (!IPAddress.TryParse(_1, out var address))
+		if (!IPAddress.TryParse(p1, out var address))
 		{
 			if (NetSocket.IPv6Support)
 			{
-				address = ResolveAddress(_1, AddressFamily.InterNetworkV6);
+				address = ResolveAddress(p1, AddressFamily.InterNetworkV6);
 			}
 			if (address == null)
 			{
-				address = ResolveAddress(_1, AddressFamily.InterNetwork);
+				address = ResolveAddress(p1, AddressFamily.InterNetwork);
 			}
 		}
 		if (address == null)
 		{
-			throw new ArgumentException("Invalid address: " + _1);
+			throw new ArgumentException("Invalid address: " + p1);
 		}
 		return address;
 	}
 
-	public static IPAddress ResolveAddress(string _1, AddressFamily _1)
+	public static IPAddress ResolveAddress(string p1, AddressFamily p2)
 	{
-		IPAddress[] addressList = Dns.GetHostEntry(_1).AddressList;
+		IPAddress[] addressList = Dns.GetHostEntry(p1).AddressList;
 		foreach (IPAddress iPAddress in addressList)
 		{
-			if (iPAddress.AddressFamily == _1)
+			if (iPAddress.AddressFamily == p2)
 			{
 				return iPAddress;
 			}
@@ -52,17 +52,17 @@ public static class NetUtils
 		return null;
 	}
 
-	public static List<string> GetLocalIpList(LocalAddrType _1)
+	public static List<string> GetLocalIpList(LocalAddrType p1)
 	{
 		List<string> list = new List<string>();
-		GetLocalIpList(list, _1);
+		GetLocalIpList(list, p1);
 		return list;
 	}
 
-	public static void GetLocalIpList(IList<string> _1, LocalAddrType _1)
+	public static void GetLocalIpList(IList<string> p1, LocalAddrType p2)
 	{
-		bool flag = (_1 & LocalAddrType.IPv4) == LocalAddrType.IPv4;
-		bool flag2 = (_1 & LocalAddrType.IPv6) == LocalAddrType.IPv6;
+		bool flag = (p2 & LocalAddrType.IPv4) == LocalAddrType.IPv4;
+		bool flag2 = (p2 & LocalAddrType.IPv6) == LocalAddrType.IPv6;
 		try
 		{
 			NetworkInterface[] allNetworkInterfaces = NetworkInterface.GetAllNetworkInterfaces();
@@ -82,7 +82,7 @@ public static class NetUtils
 					IPAddress address = unicastAddress.Address;
 					if ((flag && address.AddressFamily == AddressFamily.InterNetwork) || (flag2 && address.AddressFamily == AddressFamily.InterNetworkV6))
 					{
-						_1.Add(address.ToString());
+						p1.Add(address.ToString());
 					}
 				}
 			}
@@ -90,36 +90,36 @@ public static class NetUtils
 		catch
 		{
 		}
-		if (_1.Count == 0)
+		if (p1.Count == 0)
 		{
 			IPAddress[] addressList = Dns.GetHostEntry(Dns.GetHostName()).AddressList;
 			foreach (IPAddress iPAddress in addressList)
 			{
 				if ((flag && iPAddress.AddressFamily == AddressFamily.InterNetwork) || (flag2 && iPAddress.AddressFamily == AddressFamily.InterNetworkV6))
 				{
-					_1.Add(iPAddress.ToString());
+					p1.Add(iPAddress.ToString());
 				}
 			}
 		}
-		if (_1.Count == 0)
+		if (p1.Count == 0)
 		{
 			if (flag)
 			{
-				_1.Add("127.0.0.1");
+				p1.Add("127.0.0.1");
 			}
 			if (flag2)
 			{
-				_1.Add("::1");
+				p1.Add("::1");
 			}
 		}
 	}
 
-	public static string GetLocalIp(LocalAddrType _1)
+	public static string GetLocalIp(LocalAddrType p1)
 	{
 		lock (IpList)
 		{
 			IpList.Clear();
-			GetLocalIpList(IpList, _1);
+			GetLocalIpList(IpList, p1);
 			return (IpList.Count == 0) ? string.Empty : IpList.get_Item(0);
 		}
 	}
@@ -146,8 +146,8 @@ public static class NetUtils
 		}
 	}
 
-	internal static int RelativeSequenceNumber(int _1, int _1)
+	internal static int RelativeSequenceNumber(int p1, int p2)
 	{
-		return (_1 - _1 + 32768 + 16384) % 32768 - 16384;
+		return (p1 - p2 + 32768 + 16384) % 32768 - 16384;
 	}
 }

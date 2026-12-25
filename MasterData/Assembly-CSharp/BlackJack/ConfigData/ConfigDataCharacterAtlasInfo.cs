@@ -88,14 +88,14 @@ public sealed class ConfigDataCharacterAtlasInfo : IMessage<ConfigDataCharacterA
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterAtlasInfo(ConfigDataCharacterAtlasInfo _1)
+	public ConfigDataCharacterAtlasInfo(ConfigDataCharacterAtlasInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		AtlasPriority_ = _1.AtlasPriority_;
-		Locations_ = _1.Locations_.Clone();
-		Origin_ = _1.Origin_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		AtlasPriority_ = p1.AtlasPriority_;
+		Locations_ = p1.Locations_.Clone();
+		Origin_ = p1.Origin_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataCharacterAtlasInfo : IMessage<ConfigDataCharacterA
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterAtlasInfo);
+		return Equals(p1 as ConfigDataCharacterAtlasInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterAtlasInfo _1)
+	public bool Equals(ConfigDataCharacterAtlasInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (AtlasPriority != _1.AtlasPriority)
+		if (AtlasPriority != p1.AtlasPriority)
 		{
 			return false;
 		}
-		if (!Locations_.Equals(_1.Locations_))
+		if (!Locations_.Equals(p1.Locations_))
 		{
 			return false;
 		}
-		if (Origin != _1.Origin)
+		if (Origin != p1.Origin)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataCharacterAtlasInfo : IMessage<ConfigDataCharacterA
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (AtlasPriority != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(AtlasPriority);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(AtlasPriority);
 		}
-		Locations_.WriteTo(_1, _repeated_Locations_codec);
+		Locations_.WriteTo(p1, _repeated_Locations_codec);
 		if (Origin != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Origin);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Origin);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,24 +220,24 @@ public sealed class ConfigDataCharacterAtlasInfo : IMessage<ConfigDataCharacterA
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterAtlasInfo _1)
+	public void MergeFrom(ConfigDataCharacterAtlasInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.AtlasPriority != 0)
+		if (p1.AtlasPriority != 0)
 		{
-			AtlasPriority = _1.AtlasPriority;
+			AtlasPriority = p1.AtlasPriority;
 		}
 		if (Locations_ == CommonFields.DefaultInts)
 		{
 			Locations_ = CommonFields.TempInts;
-			Locations_.Add(_1.Locations_);
+			Locations_.Add(p1.Locations_);
 			if (Locations_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -249,38 +249,38 @@ public sealed class ConfigDataCharacterAtlasInfo : IMessage<ConfigDataCharacterA
 		}
 		else
 		{
-			Locations_.Add(_1.Locations_);
+			Locations_.Add(p1.Locations_);
 		}
-		if (_1.Origin != 0)
+		if (p1.Origin != 0)
 		{
-			Origin = _1.Origin;
+			Origin = p1.Origin;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				AtlasPriority = _1.ReadInt32();
+				AtlasPriority = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (Locations_ == CommonFields.DefaultInts)
 				{
 					Locations_ = CommonFields.TempInts;
-					Locations_.AddEntriesFrom(_1, _repeated_Locations_codec);
+					Locations_.AddEntriesFrom(p1, _repeated_Locations_codec);
 					if (Locations_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -292,11 +292,11 @@ public sealed class ConfigDataCharacterAtlasInfo : IMessage<ConfigDataCharacterA
 				}
 				else
 				{
-					Locations_.AddEntriesFrom(_1, _repeated_Locations_codec);
+					Locations_.AddEntriesFrom(p1, _repeated_Locations_codec);
 				}
 				break;
 			case 40u:
-				Origin = _1.ReadInt32();
+				Origin = p1.ReadInt32();
 				break;
 			}
 		}

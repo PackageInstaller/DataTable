@@ -53,37 +53,37 @@ public class SBSectActorListItemUIController : ScrollItemBaseUIController, IBegi
 
 	public event Action<SBSectActorListItemUIController> EventOnDragEnd;
 
-	public void SetParentScrollRect(LoopScrollRect _1)
+	public void SetParentScrollRect(LoopScrollRect p1)
 	{
-		m_parentScrollRect = _1;
+		m_parentScrollRect = p1;
 	}
 
-	public void UpdateView(StaticActor _1, bool _1)
+	public void UpdateView(StaticActor p1, bool p2)
 	{
-		Actor = _1;
-		IsCanSelect = _1;
+		Actor = p1;
+		IsCanSelect = p2;
 		if (Actor == null)
 		{
 			return;
 		}
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Grey", false, false);
-		m_rarityStateCtrl.SetToUIStateExtra(UIUtility.GetRarityStateName(Actor._0024EFC()), false, false);
-		ConfigDataDivineWeaponInfo configDataDivineWeaponInfo = (Actor._0024wld() ? Actor._0024uld() : null);
+		m_stateCtrl.SetToUIStateExtra(p2 ? "Normal" : "Grey", p2: false, p3: false);
+		m_rarityStateCtrl.SetToUIStateExtra(UIUtility.GetRarityStateName(Actor._0024aGC()), p2: false, p3: false);
+		ConfigDataDivineWeaponInfo configDataDivineWeaponInfo = (Actor._0024ymd() ? Actor._0024wmd() : null);
 		if (configDataDivineWeaponInfo == null || configDataDivineWeaponInfo.IsFake)
 		{
-			m_godWeaponStateCtrl.SetActiveSafely(_1: false);
+			m_godWeaponStateCtrl.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_godWeaponStateCtrl.SetActiveSafely(_1: true);
-			m_godWeaponStateCtrl.SetToUIStateExtra((Actor._0024coC() > 0) ? "Light" : "Gray", true, false);
+			m_godWeaponStateCtrl.SetActiveSafely(p2: true);
+			m_godWeaponStateCtrl.SetToUIStateExtra((Actor._0024ApC() > 0) ? "Light" : "Gray", p2: true, p3: false);
 		}
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(Actor._0024MIC());
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(Actor._0024IJC());
 		if (configDataCharacterInfo != null)
 		{
-			UIUtility.SetGameObjectChildrenActive(m_starGroup, Actor._0024BFC());
-			m_heroIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(Actor._0024NIC()));
-			m_levelTxt.text = Actor._0024bFC().ToString();
+			UIUtility.SetGameObjectChildrenActive(m_starGroup, Actor._0024xgC());
+			m_heroIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(Actor._0024JJC()));
+			m_levelTxt.text = Actor._0024WgC().ToString();
 			m_propertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertyPath(configDataCharacterInfo.ActorSign, configDataCharacterInfo.ID));
 			CharacterUIUtility.ShowSign(configDataCharacterInfo.ActorSign, m_propertyStateCtrl);
 			ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)configDataCharacterInfo.Career);
@@ -96,19 +96,19 @@ public class SBSectActorListItemUIController : ScrollItemBaseUIController, IBegi
 		}
 	}
 
-	public void SetStateOnDrag(bool _1)
+	public void SetStateOnDrag(bool p1)
 	{
-		m_stateCtrl.SetToUIStateExtra((!_1) ? "Normal" : "Grey", false, false);
+		m_stateCtrl.SetToUIStateExtra((!p1) ? "Normal" : "Grey", p2: false, p3: false);
 		if (Actor != null)
 		{
-			UIUtility.SetGameObjectChildrenActive(m_starGroup, Actor._0024BFC());
-			CharacterUIUtility.ShowSign(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(Actor._0024MIC()).ActorSign, m_propertyStateCtrl);
+			UIUtility.SetGameObjectChildrenActive(m_starGroup, Actor._0024xgC());
+			CharacterUIUtility.ShowSign(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(Actor._0024IJC()).ActorSign, m_propertyStateCtrl);
 		}
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
-		if (EventOnDragBegin != null && IsCanSelect && (m_parentScrollRect == null || Vector2.Angle(Vector2.right, _1.position - _1.pressPosition) < 60f))
+		if (EventOnDragBegin != null && IsCanSelect && (m_parentScrollRect == null || Vector2.Angle(Vector2.right, p1.position - p1.pressPosition) < 60f))
 		{
 			m_isDraggingSelf = true;
 			EventOnDragBegin(this);
@@ -117,26 +117,26 @@ public class SBSectActorListItemUIController : ScrollItemBaseUIController, IBegi
 		m_isDraggingSelf = false;
 		if (m_parentScrollRect != null)
 		{
-			m_parentScrollRect.OnBeginDrag(_1);
+			m_parentScrollRect.OnBeginDrag(p1);
 		}
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
 		if (m_isDraggingSelf)
 		{
 			if (EventOnDrag != null && IsCanSelect)
 			{
-				EventOnDrag(this, _1.position);
+				EventOnDrag(this, p1.position);
 			}
 		}
 		else if (m_parentScrollRect != null)
 		{
-			m_parentScrollRect.OnDrag(_1);
+			m_parentScrollRect.OnDrag(p1);
 		}
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		if (m_isDraggingSelf)
 		{
@@ -147,7 +147,7 @@ public class SBSectActorListItemUIController : ScrollItemBaseUIController, IBegi
 		}
 		else if (m_parentScrollRect != null)
 		{
-			m_parentScrollRect.OnEndDrag(_1);
+			m_parentScrollRect.OnEndDrag(p1);
 		}
 	}
 }

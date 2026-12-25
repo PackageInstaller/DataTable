@@ -8,8 +8,8 @@ public class ActionProcessResetOverrideAnim : ActionProcess
 
 	public string m_originAnimClipName;
 
-	public ActionProcessResetOverrideAnim(int _1)
-		: base(_1)
+	public ActionProcessResetOverrideAnim(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ResetOverrideAnim;
 	}

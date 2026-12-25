@@ -46,26 +46,26 @@ public class TravelSetHeroUICtrl : ScrollItemBaseUIController
 		m_clickBtn.onClick.AddListener(OnClick);
 	}
 
-	public void UpdateView(TravelHomeBuilding _1, int _1, State _1)
+	public void UpdateView(TravelHomeBuilding p1, int p2, State p3)
 	{
-		m_state = _1;
-		m_charId = _1;
+		m_state = p3;
+		m_charId = p2;
 		if (m_state != State.Blank)
 		{
-			UIUtility.SetHeadIcon(m_charImage, _1);
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+			UIUtility.SetHeadIcon(m_charImage, p2);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p2);
 			if (staticActor == null)
 			{
-				UIUtility.SetCircleRarityImg((int)ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1).Rarity, m_rarityImage);
+				UIUtility.SetCircleRarityImg((int)ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2).Rarity, m_rarityImage);
 			}
 			else
 			{
-				staticActor._0024EFC();
+				staticActor._0024aGC();
 			}
-			HomeTravelCharacterInfo characterInfo = _1.GetCharacterInfo(_1);
+			HomeTravelCharacterInfo characterInfo = p1.GetCharacterInfo(p2);
 			m_lvlText.text = characterInfo.Level.ToString();
 		}
-		m_mainStateCtrl.SetToUIStateExtra((_1 == State.Blank) ? "Add" : "Normal");
+		m_mainStateCtrl.SetToUIStateExtra((p3 == State.Blank) ? "Add" : "Normal");
 	}
 
 	private void OnClick()

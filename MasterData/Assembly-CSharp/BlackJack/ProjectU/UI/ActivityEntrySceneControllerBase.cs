@@ -37,15 +37,15 @@ public class ActivityEntrySceneControllerBase : UIControllerBase
 
 	public Camera CampCamera { get; private set; }
 
-	public void Init(UnitySceneLayer _1, List<int> _1)
+	public void Init(UnitySceneLayer p1, List<int> p2)
 	{
 		m_funList.Clear();
 		m_dummysTra.Clear();
-		m_sceneLayer = _1;
-		m_entryCharIds = _1;
-		if (_1 != null)
+		m_sceneLayer = p1;
+		m_entryCharIds = p2;
+		if (p1 != null)
 		{
-			foreach (GameObject unitySceneRootObj in _1.UnitySceneRootObjs)
+			foreach (GameObject unitySceneRootObj in p1.UnitySceneRootObjs)
 			{
 				if (unitySceneRootObj.name.Equals("CampMapCinemachineCamera"))
 				{
@@ -141,10 +141,10 @@ public class ActivityEntrySceneControllerBase : UIControllerBase
 		foreach (ActivityCharSlotSetting charSlotSetting in m_charSlotSettings)
 		{
 			int iD = charSlotSetting.ConfCharInfo.ID;
-			if (GameStaticVar.gamePlayer._0024aPD(charSlotSetting.ConfCharInfo.Condition, out var ))
+			if (GameStaticVar.gamePlayer._0024cQD(charSlotSetting.ConfCharInfo.Condition, out var p))
 			{
 				RepeatedField<ConditionInfo> disappearCondition = charSlotSetting.ConfCharInfo.DisappearCondition;
-				if (disappearCondition.Count == 0 || !GameStaticVar.gamePlayer._0024aPD(disappearCondition, out ))
+				if (disappearCondition.Count == 0 || !GameStaticVar.gamePlayer._0024cQD(disappearCondition, out p))
 				{
 					ActivityCharActorBase item = AddActor(iD, 0, 0, charSlotSetting.transform, charSlotSetting);
 					m_normalSceneActors.Add(item);
@@ -172,12 +172,12 @@ public class ActivityEntrySceneControllerBase : UIControllerBase
 		m_newCharacterManager.RemoveAll();
 	}
 
-	private ActivityCharActorBase AddActor(int _1, int _1, int _1, Transform _1, ActivityCharSlotSetting _1)
+	private ActivityCharActorBase AddActor(int p1, int p2, int p3, Transform p4, ActivityCharSlotSetting p5)
 	{
-		ActivityCharActorBase activityCharActorBase = ActivityCharActorBase.Create(_1, _1, _1);
+		ActivityCharActorBase activityCharActorBase = ActivityCharActorBase.Create(p1, p5, p2);
 		activityCharActorBase.transform.localPosition = Vector3.zero;
 		activityCharActorBase.transform.localRotation = Quaternion.Euler(Vector3.zero);
-		m_newCharacterManager.AddActor(_1, activityCharActorBase.gameObject);
+		m_newCharacterManager.AddActor(p1, activityCharActorBase.gameObject);
 		return activityCharActorBase;
 	}
 }

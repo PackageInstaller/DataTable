@@ -53,19 +53,19 @@ public class FengShenLearnSkillItemUIController : UIControllerBase
 		m_selectBtn.onClick.AddListener(OnClick);
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		m_nodeId = _1;
-		m_treeId = _1;
+		m_nodeId = p1;
+		m_treeId = p2;
 		int addTeamExp = ConfigDataLoader.Instance.GetConfigDataFengShenPracticeNodeInfo(m_nodeId).AddTeamExp;
-		m_numText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTip4), "+" + addTeamExp);
+		m_numText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_FengShenTip4), "+" + addTeamExp);
 		m_typeCtrl.SetToUIStateExtra("LeftPanel");
 		UpdateIconInfo();
-		if (FengShenGameUtil.CanPracticeTargetNode(_1))
+		if (FengShenGameUtil.CanPracticeTargetNode(p1))
 		{
 			m_stateCtrl.SetToUIStateExtra("CanGet");
 		}
-		else if (FengShenGameUtil.IsLearnedPracticeNode(_1))
+		else if (FengShenGameUtil.IsLearnedPracticeNode(p1))
 		{
 			m_stateCtrl.SetToUIStateExtra("Gotten");
 		}
@@ -75,15 +75,15 @@ public class FengShenLearnSkillItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateSidePanelItem(int _1, int _1)
+	public void UpdateSidePanelItem(int p1, int p2)
 	{
-		m_nodeId = _1;
-		m_treeId = _1;
+		m_nodeId = p1;
+		m_treeId = p2;
 		ConfigDataFengShenPracticeNodeInfo configDataFengShenPracticeNodeInfo = ConfigDataLoader.Instance.GetConfigDataFengShenPracticeNodeInfo(m_nodeId);
-		m_numText.text = ConfigDataUtils._0024MGb(configDataFengShenPracticeNodeInfo.NameStrKey);
+		m_numText.text = ConfigDataUtils._0024Shb(configDataFengShenPracticeNodeInfo.NameStrKey);
 		m_typeCtrl.SetToUIStateExtra("RightPanel");
 		UpdateIconInfo();
-		if (FengShenGameUtil.IsLearnedPracticeNode(_1))
+		if (FengShenGameUtil.IsLearnedPracticeNode(p1))
 		{
 			m_stateCtrl.SetToUIStateExtra("Gotten");
 		}
@@ -93,17 +93,17 @@ public class FengShenLearnSkillItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItemSelectState(int _1)
+	public void UpdateItemSelectState(int p1)
 	{
 		if (gameObject.activeSelf)
 		{
-			m_selectCtrl.SetToUIStateExtra((m_nodeId == _1) ? "Select" : "Normal");
+			m_selectCtrl.SetToUIStateExtra((m_nodeId == p1) ? "Select" : "Normal");
 		}
 	}
 
-	public void PlayActiveState(int _1)
+	public void PlayActiveState(int p1)
 	{
-		if (gameObject.activeSelf && m_nodeId == _1)
+		if (gameObject.activeSelf && m_nodeId == p1)
 		{
 			m_activeCtrl.SetToUIStateExtra("Get");
 		}
@@ -141,30 +141,30 @@ public class FengShenLearnSkillItemUIController : UIControllerBase
 		}
 	}
 
-	private bool IsCenterNode(int _1, int _1)
+	private bool IsCenterNode(int p1, int p2)
 	{
-		ConfigDataFengShenPracticeTree configDataFengShenPracticeTree = ConfigDataLoader.Instance.GetConfigDataFengShenPracticeTree(_1);
+		ConfigDataFengShenPracticeTree configDataFengShenPracticeTree = ConfigDataLoader.Instance.GetConfigDataFengShenPracticeTree(p2);
 		if (configDataFengShenPracticeTree == null)
 		{
 			return false;
 		}
 		for (int i = 0; i < configDataFengShenPracticeTree.Line12Nodes.Count; i++)
 		{
-			if (configDataFengShenPracticeTree.Line12Nodes.get_Item(i).NodeId == _1)
+			if (configDataFengShenPracticeTree.Line12Nodes.get_Item(i).NodeId == p1)
 			{
 				return true;
 			}
 		}
 		for (int j = 0; j < configDataFengShenPracticeTree.Line34Nodes.Count; j++)
 		{
-			if (configDataFengShenPracticeTree.Line34Nodes.get_Item(j).NodeId == _1)
+			if (configDataFengShenPracticeTree.Line34Nodes.get_Item(j).NodeId == p1)
 			{
 				return true;
 			}
 		}
 		for (int k = 0; k < configDataFengShenPracticeTree.Line1234Nodes.Count; k++)
 		{
-			if (configDataFengShenPracticeTree.Line1234Nodes.get_Item(k).NodeId == _1)
+			if (configDataFengShenPracticeTree.Line1234Nodes.get_Item(k).NodeId == p1)
 			{
 				return true;
 			}

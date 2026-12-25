@@ -28,9 +28,9 @@ public class YunShanMapItemUIController : UIControllerBase
 
 	public event Action<YunShanMapItemUIController> EventOnClick;
 
-	public virtual void Init(YunShanBigMapAreaPointParam _1)
+	public virtual void Init(YunShanBigMapAreaPointParam p1)
 	{
-		m_param = _1;
+		m_param = p1;
 		m_areaId = m_param.AreaId;
 		EventOnClick = null;
 		if (m_button != null)
@@ -39,16 +39,16 @@ public class YunShanMapItemUIController : UIControllerBase
 		}
 	}
 
-	public virtual void UpdateItem(int _1)
+	public virtual void UpdateItem(int p1)
 	{
 		ConfigDataYunShanAreaInfo configDataYunShanAreaInfo = ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(m_areaId);
 		if (configDataYunShanAreaInfo != null)
 		{
-			m_stateCtrl.SetToUIStateExtra(GameStaticVar.gamePlayer._0024OFe(m_areaId) ? "Normal" : "Lock");
-			m_selectStateCtrl.SetToUIStateExtra((m_areaId == _1) ? "Live" : "Empty");
+			m_stateCtrl.SetToUIStateExtra(GameStaticVar.gamePlayer._0024zGe(m_areaId) ? "Normal" : "Lock");
+			m_selectStateCtrl.SetToUIStateExtra((m_areaId == p1) ? "Live" : "Empty");
 			if (configDataYunShanAreaInfo.Type == YunShanAreaType.YunShanAreaType_Repeat)
 			{
-				gameObject.SetActiveSafely(GameStaticVar.gamePlayer._0024OFe(m_areaId));
+				gameObject.SetActiveSafely(GameStaticVar.gamePlayer._0024zGe(m_areaId));
 			}
 		}
 	}

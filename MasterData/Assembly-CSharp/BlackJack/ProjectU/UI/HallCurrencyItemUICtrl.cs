@@ -26,11 +26,11 @@ public class HallCurrencyItemUICtrl : UIControllerBase
 
 	public CurrencyItemType CurrencyItemType { get; private set; }
 
-	public void ShowItem(int _1, bool _1 = false)
+	public void ShowItem(int p1, bool p2 = false)
 	{
-		m_isShowMaxCount = _1;
-		ItemId = _1;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		m_isShowMaxCount = p2;
+		ItemId = p1;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		ItemType = configDataItemInfo.ItemType;
 		CurrencyItemType = CurrencyItemType.Item;
 		ShowImpl();
@@ -41,7 +41,7 @@ public class HallCurrencyItemUICtrl : UIControllerBase
 		UIUtility.SetItemIcon(m_iconImage, ItemId, ItemType);
 		if ((bool)m_text)
 		{
-			m_text.text = (m_isShowMaxCount ? $"{BagUtilty.GetItemNum(ItemId, ItemType)}/{GameStaticVar.gamePlayer._0024GHD(ItemType, ItemId)}" : BagUtilty.GetItemNum(ItemId, ItemType).ToString());
+			m_text.text = (m_isShowMaxCount ? $"{BagUtilty.GetItemNum(ItemId, ItemType)}/{GameStaticVar.gamePlayer._0024IID(ItemType, ItemId)}" : BagUtilty.GetItemNum(ItemId, ItemType).ToString());
 		}
 	}
 

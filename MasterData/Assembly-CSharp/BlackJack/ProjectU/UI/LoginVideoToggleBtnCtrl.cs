@@ -28,11 +28,11 @@ public class LoginVideoToggleBtnCtrl : UIControllerBase
 		m_toggleButton.onClick.AddListener(OnToggleClick);
 	}
 
-	public void UpdateView(int _1, int _1, bool _1)
+	public void UpdateView(int p1, int p2, bool p3)
 	{
-		m_index = _1;
-		m_toggleState.SetToUIStateExtra(_1 ? "Enable" : "Toggle");
-		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(_1);
+		m_index = p1;
+		m_toggleState.SetToUIStateExtra(p3 ? "Enable" : "Toggle");
+		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(p2);
 		if (configDataCutInVideo != null)
 		{
 			m_bGImage.SetSpriteSafely(AssetUtility.GetSprite(configDataCutInVideo.Preview));

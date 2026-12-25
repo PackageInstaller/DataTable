@@ -105,15 +105,15 @@ public sealed class ConfigDataHomeAutoProductFoodRate : IMessage<ConfigDataHomeA
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHomeAutoProductFoodRate(ConfigDataHomeAutoProductFoodRate _1)
+	public ConfigDataHomeAutoProductFoodRate(ConfigDataHomeAutoProductFoodRate p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PlantLevel_ = _1.PlantLevel_;
-		CookLevel_ = _1.CookLevel_;
-		RateProduct_ = _1.RateProduct_.Clone();
-		ProductIntervalTime_ = _1.ProductIntervalTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PlantLevel_ = p1.PlantLevel_;
+		CookLevel_ = p1.CookLevel_;
+		RateProduct_ = p1.RateProduct_.Clone();
+		ProductIntervalTime_ = p1.ProductIntervalTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ConfigDataHomeAutoProductFoodRate : IMessage<ConfigDataHomeA
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHomeAutoProductFoodRate);
+		return Equals(p1 as ConfigDataHomeAutoProductFoodRate);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHomeAutoProductFoodRate _1)
+	public bool Equals(ConfigDataHomeAutoProductFoodRate p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PlantLevel != _1.PlantLevel)
+		if (PlantLevel != p1.PlantLevel)
 		{
 			return false;
 		}
-		if (CookLevel != _1.CookLevel)
+		if (CookLevel != p1.CookLevel)
 		{
 			return false;
 		}
-		if (!RateProduct_.Equals(_1.RateProduct_))
+		if (!RateProduct_.Equals(p1.RateProduct_))
 		{
 			return false;
 		}
-		if (ProductIntervalTime != _1.ProductIntervalTime)
+		if (ProductIntervalTime != p1.ProductIntervalTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ConfigDataHomeAutoProductFoodRate : IMessage<ConfigDataHomeA
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PlantLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PlantLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PlantLevel);
 		}
 		if (CookLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CookLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CookLevel);
 		}
-		RateProduct_.WriteTo(_1, _repeated_RateProduct_codec);
+		RateProduct_.WriteTo(p1, _repeated_RateProduct_codec);
 		if (ProductIntervalTime != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ProductIntervalTime);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ProductIntervalTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,28 +255,28 @@ public sealed class ConfigDataHomeAutoProductFoodRate : IMessage<ConfigDataHomeA
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHomeAutoProductFoodRate _1)
+	public void MergeFrom(ConfigDataHomeAutoProductFoodRate p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.PlantLevel != 0)
+		if (p1.PlantLevel != 0)
 		{
-			PlantLevel = _1.PlantLevel;
+			PlantLevel = p1.PlantLevel;
 		}
-		if (_1.CookLevel != 0)
+		if (p1.CookLevel != 0)
 		{
-			CookLevel = _1.CookLevel;
+			CookLevel = p1.CookLevel;
 		}
 		if (RateProduct_ == CommonFields.DefaultItemInfos)
 		{
 			RateProduct_ = CommonFields.TempItemInfos;
-			RateProduct_.Add(_1.RateProduct_);
+			RateProduct_.Add(p1.RateProduct_);
 			if (RateProduct_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -288,40 +288,40 @@ public sealed class ConfigDataHomeAutoProductFoodRate : IMessage<ConfigDataHomeA
 		}
 		else
 		{
-			RateProduct_.Add(_1.RateProduct_);
+			RateProduct_.Add(p1.RateProduct_);
 		}
-		if (_1.ProductIntervalTime != 0)
+		if (p1.ProductIntervalTime != 0)
 		{
-			ProductIntervalTime = _1.ProductIntervalTime;
+			ProductIntervalTime = p1.ProductIntervalTime;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				PlantLevel = _1.ReadInt32();
+				PlantLevel = p1.ReadInt32();
 				break;
 			case 32u:
-				CookLevel = _1.ReadInt32();
+				CookLevel = p1.ReadInt32();
 				break;
 			case 42u:
 				if (RateProduct_ == CommonFields.DefaultItemInfos)
 				{
 					RateProduct_ = CommonFields.TempItemInfos;
-					RateProduct_.AddEntriesFrom(_1, _repeated_RateProduct_codec);
+					RateProduct_.AddEntriesFrom(p1, _repeated_RateProduct_codec);
 					if (RateProduct_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -333,11 +333,11 @@ public sealed class ConfigDataHomeAutoProductFoodRate : IMessage<ConfigDataHomeA
 				}
 				else
 				{
-					RateProduct_.AddEntriesFrom(_1, _repeated_RateProduct_codec);
+					RateProduct_.AddEntriesFrom(p1, _repeated_RateProduct_codec);
 				}
 				break;
 			case 48u:
-				ProductIntervalTime = _1.ReadInt32();
+				ProductIntervalTime = p1.ReadInt32();
 				break;
 			}
 		}

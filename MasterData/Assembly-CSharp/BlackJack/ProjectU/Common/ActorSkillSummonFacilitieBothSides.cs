@@ -5,11 +5,11 @@ using ProjectU.LogicBase.Utility;
 
 namespace BlackJack.ProjectU.Common;
 
-public class ActorSkillSummonFacilitieBothSides(ConfigDataSkillInfo _1, ISkillEnv _1) : ActorSkillNonNormalAttackBase(_1, _1)
+public class ActorSkillSummonFacilitieBothSides(ConfigDataSkillInfo p1, ISkillEnv p2) : ActorSkillNonNormalAttackBase(p1, p2)
 {
 	protected List<BattleGrid> m_summonDestGrids = new List<BattleGrid>();
 
-	private List<BattleActorFacilitie> _0024ep = new List<BattleActorFacilitie>();
+	private List<BattleActorFacilitie> _0024op = new List<BattleActorFacilitie>();
 
 	protected int SummonFacilitieActorId => m_conf.FuncParams.get_Item(0);
 
@@ -19,13 +19,13 @@ public class ActorSkillSummonFacilitieBothSides(ConfigDataSkillInfo _1, ISkillEn
 
 	private int _0024A => m_conf.FuncParams.get_Item(4);
 
-	public override List<BattleGridInfo4Attack> _0024HSC(BattleGrid _1, bool _1 = false, bool _1 = false, BattleGrid _1 = null, SkillFormType? _1 = null)
+	public override List<BattleGridInfo4Attack> _0024gTC(BattleGrid p1, bool p2 = false, bool p3 = false, BattleGrid p4 = null, SkillFormType? p5 = null)
 	{
-		_0024kgA(_1);
+		_0024YgA(p1);
 		List<BattleGridInfo4Attack> list = new List<BattleGridInfo4Attack>();
 		foreach (BattleGrid summonDestGrid in m_summonDestGrids)
 		{
-			if (summonDestGrid._0024cH() != GridType.GridType_Invalid || !_0024ktC())
+			if (summonDestGrid._0024cH() != GridType.GridType_Invalid || !_0024kuC())
 			{
 				list.Add(new BattleGridInfo4Attack
 				{
@@ -33,40 +33,40 @@ public class ActorSkillSummonFacilitieBothSides(ConfigDataSkillInfo _1, ISkillEn
 				});
 			}
 		}
-		_0024jEA(list);
-		ActorSkillBase._0024xeA(list, _1);
+		_0024oEA(list);
+		ActorSkillBase._0024BEA(list, p1);
 		return list;
 	}
 
-	protected override void _0024tSC()
+	protected override void _0024tTC()
 	{
 	}
 
-	protected override bool _0024JSC(BattleGrid _1, BattleGrid _1, IEnumerable<BattleActorBase> _1)
+	protected override bool _0024iTC(BattleGrid p1, BattleGrid p2, IEnumerable<BattleActorBase> p3)
 	{
-		if (!base._0024JSC(_1, _1, _1))
+		if (!base._0024iTC(p1, p2, p3))
 		{
 			return false;
 		}
-		_0024kgA(m_skillPipeSelectGrid);
+		_0024YgA(m_skillPipeSelectGrid);
 		return true;
 	}
 
-	protected override void _0024kSC(bool _1 = false)
+	protected override void _0024ITC(bool p1 = false)
 	{
-		base._0024kSC(_1);
-		_0024LgA();
-		_0024ep.Clear();
+		base._0024ITC(p1);
+		_0024aGA();
+		_0024op.Clear();
 	}
 
-	public override bool _0024ktC()
+	public override bool _0024kuC()
 	{
 		return false;
 	}
 
-	public override bool _0024CSC(out int _1, List<int> _1 = null)
+	public override bool _0024bTC(out int p1, List<int> p2 = null)
 	{
-		if (!base._0024CSC(out _1, _1))
+		if (!base._0024bTC(out p1, p2))
 		{
 			return false;
 		}
@@ -77,16 +77,16 @@ public class ActorSkillSummonFacilitieBothSides(ConfigDataSkillInfo _1, ISkillEn
 			return true;
 		case 1:
 		{
-			for (int num = _0024ep.Count - 1; num >= 0; num--)
+			for (int num = _0024op.Count - 1; num >= 0; num--)
 			{
-				if (_0024ep.get_Item(num) == null || (_0024ep.get_Item(num)._0024MFC() && _0024ep.get_Item(num)._0024ojC()))
+				if (_0024op.get_Item(num) == null || (_0024op.get_Item(num)._0024iGC() && _0024op.get_Item(num)._0024kkC()))
 				{
-					_0024ep.RemoveAt(num);
+					_0024op.RemoveAt(num);
 				}
 			}
-			if (_0024ep.Count > 0)
+			if (_0024op.Count > 0)
 			{
-				_1 = 1033;
+				p1 = 1033;
 				return false;
 			}
 			break;
@@ -95,9 +95,9 @@ public class ActorSkillSummonFacilitieBothSides(ConfigDataSkillInfo _1, ISkillEn
 		return true;
 	}
 
-	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024eTC(BattleGrid p1, bool p2 = false, List<int> p3 = null)
 	{
-		ActionProcessAttackBase actionProcessAttackBase = _0024TtC();
+		ActionProcessAttackBase actionProcessAttackBase = _0024TuC();
 		ConfigDataFacilitieInfo facInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(SummonFacilitieActorId);
 		if (facInfo == null || facInfo.States.Count == 0)
 		{
@@ -108,15 +108,15 @@ public class ActorSkillSummonFacilitieBothSides(ConfigDataSkillInfo _1, ISkillEn
 		{
 			return;
 		}
-		IBattleCompMap map = ((IBattleCompOwner)((IBattleActorCharCompOwner)m_owner)._0024qsC())._0024QCd();
-		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceStart);
+		IBattleCompMap map = ((IBattleCompOwner)((IBattleActorCharCompOwner)m_owner)._0024OtC())._0024SDd();
+		m_owner._0024tAb(m_owner, ProcessType.ProcessType_SummonOnceStart);
 		foreach (BattleGrid summonDestGrid in m_summonDestGrids)
 		{
-			BattleGrid[,] array = _0024rdA()._0024idd();
-			Grid2D grid2D = summonDestGrid._0024DH();
+			BattleGrid[,] p4 = _0024wdA()._0024ked();
+			Grid2D p5 = summonDestGrid._0024DH();
 			List<BattleGrid> destGrids = new List<BattleGrid>();
 			List<BattleGrid> occGrids = new List<BattleGrid>();
-			GridUtility._0024ef(array, grid2D, 1, (BattleGrid battleGrid) =>
+			GridUtility._0024ef(p4, p5, 1, (BattleGrid battleGrid) =>
 			{
 				if (battleGrid == null)
 				{
@@ -126,7 +126,7 @@ public class ActorSkillSummonFacilitieBothSides(ConfigDataSkillInfo _1, ISkillEn
 				{
 					return false;
 				}
-				if (!BattleCompActorContainer._0024ejA(BattleDir.BattleDir_Up, battleGrid._0024DH(), facInfo, stateInfo, map, occGrids, BattleActorSourceType.Summon, m_owner))
+				if (!BattleCompActorContainer._0024ujA(BattleDir.BattleDir_Up, battleGrid._0024DH(), facInfo, stateInfo, map, occGrids, BattleActorSourceType.Summon, m_owner))
 				{
 					return false;
 				}
@@ -135,116 +135,116 @@ public class ActorSkillSummonFacilitieBothSides(ConfigDataSkillInfo _1, ISkillEn
 			});
 			foreach (BattleGrid item in destGrids)
 			{
-				BattleActorBase battleActorBase = _0024JgA(item);
+				BattleActorBase battleActorBase = _0024ygA(item);
 				if (battleActorBase != null)
 				{
-					m_owner._0024mab(m_owner, battleActorBase, actionProcessAttackBase.m_id);
-					battleActorBase._0024eEC();
+					m_owner._0024QAb(m_owner, battleActorBase, actionProcessAttackBase.m_id);
+					battleActorBase._0024ZfC();
 				}
 			}
 		}
-		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
-		_0024rdA()._0024Lfd();
+		m_owner._0024tAb(m_owner, ProcessType.ProcessType_SummonOnceEnd);
+		_0024wdA()._0024Ngd();
 	}
 
-	protected override ActionProcessAttackBase _0024TtC()
+	protected override ActionProcessAttackBase _0024TuC()
 	{
 		if (SummonType == 2)
 		{
-			for (int i = 0; i < _0024ep.Count; i++)
+			for (int i = 0; i < _0024op.Count; i++)
 			{
-				if (_0024ep.get_Item(i) != null && (!_0024ep.get_Item(i)._0024MFC() || !_0024ep.get_Item(i)._0024ojC()))
+				if (_0024op.get_Item(i) != null && (!_0024op.get_Item(i)._0024iGC() || !_0024op.get_Item(i)._0024kkC()))
 				{
-					_0024ep.get_Item(i)._0024OjC();
-					_0024ep.get_Item(i)._0024Pab(_0024ep.get_Item(i), true);
+					_0024op.get_Item(i)._0024KkC();
+					_0024op.get_Item(i)._0024uAb(_0024op.get_Item(i), p3: true);
 				}
 			}
-			_0024ep.Clear();
+			_0024op.Clear();
 		}
-		return base._0024TtC();
+		return base._0024TuC();
 	}
 
-	protected BattleActorBase _0024JgA(BattleGrid _1)
+	protected BattleActorBase _0024ygA(BattleGrid p1)
 	{
 		BattleActorChar battleActorChar = m_owner as BattleActorChar;
-		bool flag = _0024oTC();
-		Dictionary<PropertiesId, Fix64> _2 = null;
-		PropertyUtil._0024Rf(out _2, m_charOwner, _0024OTC());
-		if (m_env._0024gQC()._0024efd(SummonFacilitieActorId, 0, 10000, (int)m_charOwner._0024gFC(), m_charOwner._0024FFC(), _1._0024DH().m_x, _1._0024DH().m_y, 0, out var _3, out var _, battleActorChar, flag, _2))
+		bool p2 = _0024OUC();
+		Dictionary<PropertiesId, Fix64> p3 = null;
+		PropertyUtil._0024Rf(out p3, m_charOwner, _0024pUC());
+		if (m_env._0024ERC()._0024ggd(SummonFacilitieActorId, 0, 10000, (int)m_charOwner._0024BGC(), m_charOwner._0024bGC(), p1._0024DH().m_x, p1._0024DH().m_y, 0, out var p4, out var _, battleActorChar, p2, p3))
 		{
-			(_3 as BattleActorFacilitie)._0024OBA(battleActorChar);
-			_0024ep.Add(_3 as BattleActorFacilitie);
-			return _3;
+			(p4 as BattleActorFacilitie)._0024TBA(battleActorChar);
+			_0024op.Add(p4 as BattleActorFacilitie);
+			return p4;
 		}
 		return null;
 	}
 
-	public void _0024kgA(BattleGrid _1)
+	public void _0024YgA(BattleGrid p1)
 	{
 		m_summonDestGrids.Clear();
 		if (_0024a == 0)
 		{
-			Grid2D grid2D = new Grid2D(0, _0024A);
-			Grid2D grid2D2 = new Grid2D(0, -_0024A);
-			_0024KgA(_1, grid2D, grid2D2);
+			Grid2D p2 = new Grid2D(0, _0024A);
+			Grid2D p3 = new Grid2D(0, -_0024A);
+			_0024zgA(p1, p2, p3);
 		}
 		else if (_0024a == 1)
 		{
-			Grid2D grid2D3 = new Grid2D(_0024A, 0);
-			Grid2D grid2D4 = new Grid2D(-_0024A, 0);
-			_0024KgA(_1, grid2D3, grid2D4);
+			Grid2D p4 = new Grid2D(_0024A, 0);
+			Grid2D p5 = new Grid2D(-_0024A, 0);
+			_0024zgA(p1, p4, p5);
 		}
 		else if (_0024a == 2)
 		{
-			Grid2D grid2D5 = Grid2D._0024Efb(_1._0024DH(), m_owner._0024SFC()._0024DH());
-			if (grid2D5.m_x == 0 && grid2D5.m_y != 0)
+			Grid2D grid2D = Grid2D._0024KFb(p1._0024DH(), m_owner._0024oGC()._0024DH());
+			if (grid2D.m_x == 0 && grid2D.m_y != 0)
 			{
-				Grid2D grid2D6 = new Grid2D(_0024A, 0);
-				Grid2D grid2D7 = new Grid2D(-_0024A, 0);
-				_0024KgA(_1, grid2D6, grid2D7);
+				Grid2D p6 = new Grid2D(_0024A, 0);
+				Grid2D p7 = new Grid2D(-_0024A, 0);
+				_0024zgA(p1, p6, p7);
 			}
-			else if (grid2D5.m_y == 0 && grid2D5.m_x != 0)
+			else if (grid2D.m_y == 0 && grid2D.m_x != 0)
 			{
-				Grid2D grid2D8 = new Grid2D(0, _0024A);
-				Grid2D grid2D9 = new Grid2D(0, -_0024A);
-				_0024KgA(_1, grid2D8, grid2D9);
+				Grid2D p8 = new Grid2D(0, _0024A);
+				Grid2D p9 = new Grid2D(0, -_0024A);
+				_0024zgA(p1, p8, p9);
 			}
 		}
 	}
 
-	public void _0024KgA(BattleGrid _1, Grid2D _1, Grid2D _1)
+	public void _0024zgA(BattleGrid p1, Grid2D p2, Grid2D p3)
 	{
-		BattleGrid battleGrid = m_env._0024gQC()._0024tEd(Grid2D._0024efb(_1._0024DH(), _1));
+		BattleGrid battleGrid = m_env._0024ERC()._0024vFd(Grid2D._0024kFb(p1._0024DH(), p2));
 		if (battleGrid != null)
 		{
 			m_summonDestGrids.Add(battleGrid);
 		}
 		else
 		{
-			m_summonDestGrids.Add(_1);
+			m_summonDestGrids.Add(p1);
 		}
-		battleGrid = m_env._0024gQC()._0024tEd(Grid2D._0024efb(_1._0024DH(), _1));
+		battleGrid = m_env._0024ERC()._0024vFd(Grid2D._0024kFb(p1._0024DH(), p3));
 		if (battleGrid != null)
 		{
 			m_summonDestGrids.Add(battleGrid);
 		}
 		else
 		{
-			m_summonDestGrids.Add(_1);
+			m_summonDestGrids.Add(p1);
 		}
 	}
 
-	public List<BattleGrid> _0024lgA()
+	public List<BattleGrid> _0024ZgA()
 	{
 		return m_summonDestGrids;
 	}
 
-	public void _0024LgA()
+	public void _0024aGA()
 	{
 		m_summonDestGrids.Clear();
 	}
 
-	protected virtual bool _0024oTC()
+	protected virtual bool _0024OUC()
 	{
 		if (m_conf.FuncParams.Count > 5)
 		{
@@ -253,7 +253,7 @@ public class ActorSkillSummonFacilitieBothSides(ConfigDataSkillInfo _1, ISkillEn
 		return true;
 	}
 
-	protected virtual int _0024OTC()
+	protected virtual int _0024pUC()
 	{
 		if (m_conf.FuncParams.Count > 6)
 		{

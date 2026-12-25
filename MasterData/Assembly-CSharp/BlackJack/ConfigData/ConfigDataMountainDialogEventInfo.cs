@@ -134,7 +134,7 @@ public sealed class ConfigDataMountainDialogEventInfo : IMessage<ConfigDataMount
 		}
 	}
 
-	public string Text => ConfigDataUtils._0024MGb(TextStrKey);
+	public string Text => ConfigDataUtils._0024Shb(TextStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMountainDialogEventInfo()
@@ -142,17 +142,17 @@ public sealed class ConfigDataMountainDialogEventInfo : IMessage<ConfigDataMount
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMountainDialogEventInfo(ConfigDataMountainDialogEventInfo _1)
+	public ConfigDataMountainDialogEventInfo(ConfigDataMountainDialogEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Type_ = _1.Type_;
-		Weight_ = _1.Weight_;
-		Group_ = _1.Group_;
-		Dialogs_ = _1.Dialogs_.Clone();
-		ModelId_ = _1.ModelId_;
-		TextStrKey_ = _1.TextStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Type_ = p1.Type_;
+		Weight_ = p1.Weight_;
+		Group_ = p1.Group_;
+		Dialogs_ = p1.Dialogs_.Clone();
+		ModelId_ = p1.ModelId_;
+		TextStrKey_ = p1.TextStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -162,51 +162,51 @@ public sealed class ConfigDataMountainDialogEventInfo : IMessage<ConfigDataMount
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMountainDialogEventInfo);
+		return Equals(p1 as ConfigDataMountainDialogEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMountainDialogEventInfo _1)
+	public bool Equals(ConfigDataMountainDialogEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		if (Group != _1.Group)
+		if (Group != p1.Group)
 		{
 			return false;
 		}
-		if (!Dialogs_.Equals(_1.Dialogs_))
+		if (!Dialogs_.Equals(p1.Dialogs_))
 		{
 			return false;
 		}
-		if (ModelId != _1.ModelId)
+		if (ModelId != p1.ModelId)
 		{
 			return false;
 		}
-		if (TextStrKey != _1.TextStrKey)
+		if (TextStrKey != p1.TextStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -252,42 +252,42 @@ public sealed class ConfigDataMountainDialogEventInfo : IMessage<ConfigDataMount
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Type != MountainEventNodeType.MountainEventNodeType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Type);
 		}
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Weight);
 		}
 		if (Group != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Group);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Group);
 		}
-		Dialogs_.WriteTo(_1, _repeated_Dialogs_codec);
+		Dialogs_.WriteTo(p1, _repeated_Dialogs_codec);
 		if (ModelId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(ModelId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(ModelId);
 		}
 		if (TextStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(TextStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(TextStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -328,32 +328,32 @@ public sealed class ConfigDataMountainDialogEventInfo : IMessage<ConfigDataMount
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMountainDialogEventInfo _1)
+	public void MergeFrom(ConfigDataMountainDialogEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Type != MountainEventNodeType.MountainEventNodeType_Unknow)
+		if (p1.Type != MountainEventNodeType.MountainEventNodeType_Unknow)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
-		if (_1.Weight != 0)
+		if (p1.Weight != 0)
 		{
-			Weight = _1.Weight;
+			Weight = p1.Weight;
 		}
-		if (_1.Group != 0)
+		if (p1.Group != 0)
 		{
-			Group = _1.Group;
+			Group = p1.Group;
 		}
 		if (Dialogs_ == CommonFields.DefaultMountainDialogInfos)
 		{
 			Dialogs_ = CommonFields.TempMountainDialogInfos;
-			Dialogs_.Add(_1.Dialogs_);
+			Dialogs_.Add(p1.Dialogs_);
 			if (Dialogs_.Count != 0)
 			{
 				CommonFields.TempMountainDialogInfos = new RepeatedField<MountainDialogInfo>();
@@ -365,47 +365,47 @@ public sealed class ConfigDataMountainDialogEventInfo : IMessage<ConfigDataMount
 		}
 		else
 		{
-			Dialogs_.Add(_1.Dialogs_);
+			Dialogs_.Add(p1.Dialogs_);
 		}
-		if (_1.ModelId != 0)
+		if (p1.ModelId != 0)
 		{
-			ModelId = _1.ModelId;
+			ModelId = p1.ModelId;
 		}
-		if (_1.TextStrKey.Length != 0)
+		if (p1.TextStrKey.Length != 0)
 		{
-			TextStrKey = _1.TextStrKey;
+			TextStrKey = p1.TextStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Type_ = (MountainEventNodeType)_1.ReadEnum();
+				Type_ = (MountainEventNodeType)p1.ReadEnum();
 				break;
 			case 32u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			case 40u:
-				Group = _1.ReadInt32();
+				Group = p1.ReadInt32();
 				break;
 			case 50u:
 				if (Dialogs_ == CommonFields.DefaultMountainDialogInfos)
 				{
 					Dialogs_ = CommonFields.TempMountainDialogInfos;
-					Dialogs_.AddEntriesFrom(_1, _repeated_Dialogs_codec);
+					Dialogs_.AddEntriesFrom(p1, _repeated_Dialogs_codec);
 					if (Dialogs_.Count != 0)
 					{
 						CommonFields.TempMountainDialogInfos = new RepeatedField<MountainDialogInfo>();
@@ -417,14 +417,14 @@ public sealed class ConfigDataMountainDialogEventInfo : IMessage<ConfigDataMount
 				}
 				else
 				{
-					Dialogs_.AddEntriesFrom(_1, _repeated_Dialogs_codec);
+					Dialogs_.AddEntriesFrom(p1, _repeated_Dialogs_codec);
 				}
 				break;
 			case 56u:
-				ModelId = _1.ReadInt32();
+				ModelId = p1.ReadInt32();
 				break;
 			case 66u:
-				TextStrKey = string.Intern(_1.ReadString());
+				TextStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

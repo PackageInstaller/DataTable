@@ -29,15 +29,15 @@ public class FlopGameTalentTree2LevelUIController : UIControllerBase
 		m_pool.Setup(m_levelItemObj, m_rollScrollView.gameObject);
 	}
 
-	public void UpdatePanel(int _1, List<int> _1)
+	public void UpdatePanel(int p1, List<int> p2)
 	{
 		m_pool.Deactive();
 		m_rollScrollView.Clear();
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			bool _2 = false;
-			FlopGameTalentTree2LevelItemUIController flopGameTalentTree2LevelItemUIController = m_pool.Allocate(out _2);
-			if (_2)
+			bool p3 = false;
+			FlopGameTalentTree2LevelItemUIController flopGameTalentTree2LevelItemUIController = m_pool.Allocate(out p3);
+			if (p3)
 			{
 				flopGameTalentTree2LevelItemUIController.Init();
 				flopGameTalentTree2LevelItemUIController.EventOnLevelItemClick += OnLevelItemClick;
@@ -46,19 +46,19 @@ public class FlopGameTalentTree2LevelUIController : UIControllerBase
 			flopGameTalentTree2LevelItemUIController.UpdateItem(item);
 			m_rollScrollView.m_listRollItems.Add(flopGameTalentTree2LevelItemUIController);
 		}
-		m_rollScrollView.Initlize(_1.Contains(_1) ? _1.IndexOf(_1) : (_1.Count - 1));
+		m_rollScrollView.Initlize(p2.Contains(p1) ? p2.IndexOf(p1) : (p2.Count - 1));
 	}
 
-	private void OnLevelItemReardButtonClick(int _1, GameObject _1)
+	private void OnLevelItemReardButtonClick(int p1, GameObject p2)
 	{
 		if (EventOnLevelRewardButtonClick != null)
 		{
-			EventOnLevelRewardButtonClick(_1, _1);
+			EventOnLevelRewardButtonClick(p1, p2);
 		}
 	}
 
-	private void OnLevelItemClick(RollScrollItem _1)
+	private void OnLevelItemClick(RollScrollItem p1)
 	{
-		m_rollScrollView.SetTargetItemIndex(_1);
+		m_rollScrollView.SetTargetItemIndex(p1);
 	}
 }

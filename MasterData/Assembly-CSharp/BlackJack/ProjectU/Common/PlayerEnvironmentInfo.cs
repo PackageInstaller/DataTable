@@ -8,22 +8,22 @@ public class PlayerEnvironmentInfo
 	public class BuffInfo
 	{
 		[CompilerGenerated]
-		private int _0024Jz;
+		private int _0024aZ;
 
 		[CompilerGenerated]
-		private BufSrcType _0024kz;
+		private BufSrcType _0024AZ;
 
 		public int BuffId
 		{
 			[CompilerGenerated]
 			get
 			{
-				return _0024Jz;
+				return _0024aZ;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024Jz = value;
+				_0024aZ = value;
 			}
 		}
 
@@ -32,18 +32,18 @@ public class PlayerEnvironmentInfo
 			[CompilerGenerated]
 			get
 			{
-				return _0024kz;
+				return _0024AZ;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024kz = value;
+				_0024AZ = value;
 			}
 		}
 
-		public override bool Equals(object _1)
+		public override bool Equals(object p1)
 		{
-			if (!(_1 is BuffInfo buffInfo))
+			if (!(p1 is BuffInfo buffInfo))
 			{
 				return false;
 			}
@@ -61,7 +61,7 @@ public class PlayerEnvironmentInfo
 	}
 
 	[CompilerGenerated]
-	private string _0024jz;
+	private string _0024Zz;
 
 	public List<BuffInfo> EnvBuffs = new List<BuffInfo>();
 
@@ -74,16 +74,16 @@ public class PlayerEnvironmentInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jz;
+			return _0024Zz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jz = value;
+			_0024Zz = value;
 		}
 	}
 
-	public PlayerEnvironmentInfo _0024neb()
+	public PlayerEnvironmentInfo _0024SEb()
 	{
 		PlayerEnvironmentInfo playerEnvironmentInfo = new PlayerEnvironmentInfo
 		{

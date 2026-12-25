@@ -95,7 +95,7 @@ public sealed class ConfigDataXiyouWayPointGroupInfo : IMessage<ConfigDataXiyouW
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouWayPointGroupInfo()
@@ -103,15 +103,15 @@ public sealed class ConfigDataXiyouWayPointGroupInfo : IMessage<ConfigDataXiyouW
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXiyouWayPointGroupInfo(ConfigDataXiyouWayPointGroupInfo _1)
+	public ConfigDataXiyouWayPointGroupInfo(ConfigDataXiyouWayPointGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Type_ = _1.Type_;
-		WayPointWeightItemList_ = _1.WayPointWeightItemList_.Clone();
-		RewardDroupGroupList_ = _1.RewardDroupGroupList_.Clone();
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Type_ = p1.Type_;
+		WayPointWeightItemList_ = p1.WayPointWeightItemList_.Clone();
+		RewardDroupGroupList_ = p1.RewardDroupGroupList_.Clone();
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -121,43 +121,43 @@ public sealed class ConfigDataXiyouWayPointGroupInfo : IMessage<ConfigDataXiyouW
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXiyouWayPointGroupInfo);
+		return Equals(p1 as ConfigDataXiyouWayPointGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXiyouWayPointGroupInfo _1)
+	public bool Equals(ConfigDataXiyouWayPointGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (!WayPointWeightItemList_.Equals(_1.WayPointWeightItemList_))
+		if (!WayPointWeightItemList_.Equals(p1.WayPointWeightItemList_))
 		{
 			return false;
 		}
-		if (!RewardDroupGroupList_.Equals(_1.RewardDroupGroupList_))
+		if (!RewardDroupGroupList_.Equals(p1.RewardDroupGroupList_))
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -192,28 +192,28 @@ public sealed class ConfigDataXiyouWayPointGroupInfo : IMessage<ConfigDataXiyouW
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Type != XiyouWayPointType.XiyouWayPointType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Type);
 		}
-		WayPointWeightItemList_.WriteTo(_1, _repeated_WayPointWeightItemList_codec);
-		RewardDroupGroupList_.WriteTo(_1, _repeated_RewardDroupGroupList_codec);
+		WayPointWeightItemList_.WriteTo(p1, _repeated_WayPointWeightItemList_codec);
+		RewardDroupGroupList_.WriteTo(p1, _repeated_RewardDroupGroupList_codec);
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -243,24 +243,24 @@ public sealed class ConfigDataXiyouWayPointGroupInfo : IMessage<ConfigDataXiyouW
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXiyouWayPointGroupInfo _1)
+	public void MergeFrom(ConfigDataXiyouWayPointGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Type != XiyouWayPointType.XiyouWayPointType_None)
+		if (p1.Type != XiyouWayPointType.XiyouWayPointType_None)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
 		if (WayPointWeightItemList_ == CommonFields.DefaultXiyouWeightItems)
 		{
 			WayPointWeightItemList_ = CommonFields.TempXiyouWeightItems;
-			WayPointWeightItemList_.Add(_1.WayPointWeightItemList_);
+			WayPointWeightItemList_.Add(p1.WayPointWeightItemList_);
 			if (WayPointWeightItemList_.Count != 0)
 			{
 				CommonFields.TempXiyouWeightItems = new RepeatedField<XiyouWeightItem>();
@@ -272,12 +272,12 @@ public sealed class ConfigDataXiyouWayPointGroupInfo : IMessage<ConfigDataXiyouW
 		}
 		else
 		{
-			WayPointWeightItemList_.Add(_1.WayPointWeightItemList_);
+			WayPointWeightItemList_.Add(p1.WayPointWeightItemList_);
 		}
 		if (RewardDroupGroupList_ == CommonFields.DefaultInts)
 		{
 			RewardDroupGroupList_ = CommonFields.TempInts;
-			RewardDroupGroupList_.Add(_1.RewardDroupGroupList_);
+			RewardDroupGroupList_.Add(p1.RewardDroupGroupList_);
 			if (RewardDroupGroupList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -289,37 +289,37 @@ public sealed class ConfigDataXiyouWayPointGroupInfo : IMessage<ConfigDataXiyouW
 		}
 		else
 		{
-			RewardDroupGroupList_.Add(_1.RewardDroupGroupList_);
+			RewardDroupGroupList_.Add(p1.RewardDroupGroupList_);
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Type_ = (XiyouWayPointType)_1.ReadEnum();
+				Type_ = (XiyouWayPointType)p1.ReadEnum();
 				break;
 			case 34u:
 				if (WayPointWeightItemList_ == CommonFields.DefaultXiyouWeightItems)
 				{
 					WayPointWeightItemList_ = CommonFields.TempXiyouWeightItems;
-					WayPointWeightItemList_.AddEntriesFrom(_1, _repeated_WayPointWeightItemList_codec);
+					WayPointWeightItemList_.AddEntriesFrom(p1, _repeated_WayPointWeightItemList_codec);
 					if (WayPointWeightItemList_.Count != 0)
 					{
 						CommonFields.TempXiyouWeightItems = new RepeatedField<XiyouWeightItem>();
@@ -331,7 +331,7 @@ public sealed class ConfigDataXiyouWayPointGroupInfo : IMessage<ConfigDataXiyouW
 				}
 				else
 				{
-					WayPointWeightItemList_.AddEntriesFrom(_1, _repeated_WayPointWeightItemList_codec);
+					WayPointWeightItemList_.AddEntriesFrom(p1, _repeated_WayPointWeightItemList_codec);
 				}
 				break;
 			case 40u:
@@ -339,7 +339,7 @@ public sealed class ConfigDataXiyouWayPointGroupInfo : IMessage<ConfigDataXiyouW
 				if (RewardDroupGroupList_ == CommonFields.DefaultInts)
 				{
 					RewardDroupGroupList_ = CommonFields.TempInts;
-					RewardDroupGroupList_.AddEntriesFrom(_1, _repeated_RewardDroupGroupList_codec);
+					RewardDroupGroupList_.AddEntriesFrom(p1, _repeated_RewardDroupGroupList_codec);
 					if (RewardDroupGroupList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -351,11 +351,11 @@ public sealed class ConfigDataXiyouWayPointGroupInfo : IMessage<ConfigDataXiyouW
 				}
 				else
 				{
-					RewardDroupGroupList_.AddEntriesFrom(_1, _repeated_RewardDroupGroupList_codec);
+					RewardDroupGroupList_.AddEntriesFrom(p1, _repeated_RewardDroupGroupList_codec);
 				}
 				break;
 			case 50u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

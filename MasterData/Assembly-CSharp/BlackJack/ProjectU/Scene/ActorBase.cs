@@ -128,16 +128,16 @@ public class ActorBase : MonoBehaviour
 		UnInitialize();
 	}
 
-	public void Initialize(int _1, int _1, int _1, int _1 = 0)
+	public void Initialize(int p1, int p2, int p3, int p4 = 0)
 	{
-		CharacterId = _1;
-		WeaponGrade = _1;
-		SkinGrade = _1;
+		CharacterId = p1;
+		WeaponGrade = p2;
+		SkinGrade = p4;
 		m_initScale = gameObject.transform.localScale;
 		CharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(CharacterId);
 		if (SkinGrade == 0)
 		{
-			SkinGrade = _1;
+			SkinGrade = p3;
 		}
 		if (SkinGrade == 0)
 		{
@@ -155,11 +155,11 @@ public class ActorBase : MonoBehaviour
 		AddTrailEffectHelper(GetComponent<TrailEffectHelper>());
 	}
 
-	public void Initialize(int _1, int _1)
+	public void Initialize(int p1, int p2)
 	{
-		WeaponGrade = _1;
+		WeaponGrade = p2;
 		m_initScale = gameObject.transform.localScale;
-		CharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(_1);
+		CharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(p1);
 		InitActorBoneBinder();
 		InitWeaponWithEffect();
 		InitMaterialHandle();
@@ -192,33 +192,33 @@ public class ActorBase : MonoBehaviour
 		UnInitActorAnimator();
 	}
 
-	public void SetActorPosition(Vector3 _1, bool _1 = true, bool _1 = false)
+	public void SetActorPosition(Vector3 p1, bool p2 = true, bool p3 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			transform.position = _1;
+			transform.position = p1;
 		}
 		else
 		{
-			transform.localPosition = _1;
+			transform.localPosition = p1;
 		}
-		if (_1)
+		if (p3)
 		{
 			for (int i = 0; i < m_trailEffectHelperList.Count; i++)
 			{
-				m_trailEffectHelperList.get_Item(i)._0024ySb();
+				m_trailEffectHelperList.get_Item(i)._0024FTb();
 			}
 		}
 	}
 
-	public virtual void SetActorDirection(Vector3 _1)
+	public virtual void SetActorDirection(Vector3 p1)
 	{
-		transform.forward = _1;
+		transform.forward = p1;
 	}
 
-	public float PlayAnimation(string _1, bool _1 = false, float _1 = 0f, float _1 = 0f)
+	public float PlayAnimation(string p1, bool p2 = false, float p3 = 0f, float p4 = 0f)
 	{
-		return AnimCtrl.PlayState(_1, _1, _1, _1);
+		return AnimCtrl.PlayState(p1, p2, p3, p4);
 	}
 
 	protected virtual AnimController CreateAnimController()
@@ -252,27 +252,27 @@ public class ActorBase : MonoBehaviour
 	{
 		if (BoneBinder != null)
 		{
-			BoneBinder._0024Iub();
+			BoneBinder._0024qUb();
 			BoneBinder = null;
 		}
 	}
 
-	protected CharacterBoneBinder InitActorBoneBinder(GameObject _1)
+	protected CharacterBoneBinder InitActorBoneBinder(GameObject p1)
 	{
-		CharacterBoneBinder component = _1.GetComponent<CharacterBoneBinder>();
+		CharacterBoneBinder component = p1.GetComponent<CharacterBoneBinder>();
 		if (component != null)
 		{
-			component._0024iub(this);
+			component._0024PUb(this);
 		}
 		return component;
 	}
 
-	protected void UnInitActorBoneBinder(ref CharacterBoneBinder _1)
+	protected void UnInitActorBoneBinder(ref CharacterBoneBinder p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1._0024Iub();
-			_1 = null;
+			p1._0024qUb();
+			p1 = null;
 		}
 	}
 
@@ -315,8 +315,8 @@ public class ActorBase : MonoBehaviour
 		ParticleActor[] componentsInChildren = gameObject.GetComponentsInChildren<ParticleActor>(includeInactive: true);
 		foreach (ParticleActor particleActor in componentsInChildren)
 		{
-			particleActor.SetActiveSafely(_1: true);
-			particleActor._0024uob(this);
+			particleActor.SetActiveSafely(p2: true);
+			particleActor._0024apb(this);
 			ActorParticleContainer.AddParticle(particleActor);
 		}
 	}
@@ -329,9 +329,9 @@ public class ActorBase : MonoBehaviour
 		}
 		else if (CharacterShowInfo.WeaponShowType == 2)
 		{
-			InitDynamicWeaponContainer(CharacterShowInfo, BoneBinder, out var , out var _2, PrimaryWeaponObject, SecondaryWeaponObject);
-			PrimaryWeaponObject = ;
-			SecondaryWeaponObject = _2;
+			InitDynamicWeaponContainer(CharacterShowInfo, BoneBinder, out var p, out var p2, PrimaryWeaponObject, SecondaryWeaponObject);
+			PrimaryWeaponObject = p;
+			SecondaryWeaponObject = p2;
 		}
 	}
 
@@ -376,62 +376,62 @@ public class ActorBase : MonoBehaviour
 		}
 	}
 
-	protected virtual void InitDynamicWeaponContainer(ConfigDataCharacterShowInfo _1, CharacterBoneBinder _1, out GameObject _1, out GameObject _1, GameObject _1, GameObject _1)
+	protected virtual void InitDynamicWeaponContainer(ConfigDataCharacterShowInfo p1, CharacterBoneBinder p2, out GameObject p3, out GameObject p4, GameObject p5, GameObject p6)
 	{
-		_1 = null;
-		_1 = null;
-		ConfigDataWeaponInfo configDataWeaponInfo = ConfigDataLoader.Instance.GetConfigDataWeaponInfo(_1.GetCharWeaponInfoId(WeaponGrade));
+		p3 = null;
+		p4 = null;
+		ConfigDataWeaponInfo configDataWeaponInfo = ConfigDataLoader.Instance.GetConfigDataWeaponInfo(p1.GetCharWeaponInfoId(WeaponGrade));
 		if (configDataWeaponInfo != null)
 		{
-			InitDynamicWeaponContainer(configDataWeaponInfo.ResPath1, configDataWeaponInfo.SocketType1, _1, out _1, _1);
-			InitDynamicWeaponContainer(configDataWeaponInfo.ResPath2, configDataWeaponInfo.SocketType2, _1, out _1, _1);
+			InitDynamicWeaponContainer(configDataWeaponInfo.ResPath1, configDataWeaponInfo.SocketType1, p2, out p3, p5);
+			InitDynamicWeaponContainer(configDataWeaponInfo.ResPath2, configDataWeaponInfo.SocketType2, p2, out p4, p6);
 		}
 	}
 
-	protected void InitDynamicWeaponContainer(string _1, CharacterSocketType _1, CharacterBoneBinder _1, out GameObject _1, GameObject _1)
+	protected void InitDynamicWeaponContainer(string p1, CharacterSocketType p2, CharacterBoneBinder p3, out GameObject p4, GameObject p5)
 	{
-		_1 = _1;
-		if (!string.IsNullOrEmpty(_1) && null == _1)
+		p4 = p5;
+		if (!string.IsNullOrEmpty(p1) && null == p4)
 		{
-			GameObject gameObject = Singleton<LoaderManager>.Instance.GetResource(_1) as GameObject;
+			GameObject gameObject = Singleton<LoaderManager>.Instance.GetResource(p1) as GameObject;
 			if (gameObject != null)
 			{
-				_1 = GameObjectInstanteUtil.Instantiate(gameObject);
+				p4 = GameObjectInstanteUtil.Instantiate(gameObject);
 			}
 			else
 			{
-				Debug.LogError("加载武器Prefab失败，path：" + _1);
+				Debug.LogError("加载武器Prefab失败，path：" + p1);
 			}
-			if (null == _1)
+			if (null == p4)
 			{
-				Debug.LogError($"GameObjectInstanteUtil.Instantiate武器失败，path：{_1}");
+				Debug.LogError($"GameObjectInstanteUtil.Instantiate武器失败，path：{p1}");
 			}
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
-			AddTrailEffectHelper(_1.GetComponent<TrailEffectHelper>());
-			if (_1 != null)
+			AddTrailEffectHelper(p4.GetComponent<TrailEffectHelper>());
+			if (p3 != null)
 			{
-				_1._0024jub(_1, _1);
+				p3._0024QUb(p2, p4);
 			}
-			WeaponDynamicSpineSupport component = _1.GetComponent<WeaponDynamicSpineSupport>();
+			WeaponDynamicSpineSupport component = p4.GetComponent<WeaponDynamicSpineSupport>();
 			if (component != null)
 			{
 				component.OnAttach();
-				base.gameObject.SetActiveSafely(_1: false);
-				base.gameObject.SetActiveSafely(_1: true);
+				base.gameObject.SetActiveSafely(p2: false);
+				base.gameObject.SetActiveSafely(p2: true);
 			}
 		}
 	}
 
-	protected StaticWeaponContainer InitStaticWeaponContainer(GameObject _1)
+	protected StaticWeaponContainer InitStaticWeaponContainer(GameObject p1)
 	{
-		StaticWeaponContainer component = _1.GetComponent<StaticWeaponContainer>();
+		StaticWeaponContainer component = p1.GetComponent<StaticWeaponContainer>();
 		if (component == null)
 		{
 			if (CharacterInfo != null)
 			{
-				Debug.LogError($"[Weapon] 角色{ConfigDataUtils._0024MGb(CharacterInfo.NameStrKey)}没有绑定静态武器库StaticWeaponContainer, 角色id: {CharacterId}");
+				Debug.LogError($"[Weapon] 角色{ConfigDataUtils._0024Shb(CharacterInfo.NameStrKey)}没有绑定静态武器库StaticWeaponContainer, 角色id: {CharacterId}");
 			}
 			else
 			{
@@ -443,19 +443,19 @@ public class ActorBase : MonoBehaviour
 		return component;
 	}
 
-	protected void AddTrailEffectHelper(TrailEffectHelper _1)
+	protected void AddTrailEffectHelper(TrailEffectHelper p1)
 	{
-		if (_1 != null && !m_trailEffectHelperList.Contains(_1))
+		if (p1 != null && !m_trailEffectHelperList.Contains(p1))
 		{
-			m_trailEffectHelperList.Add(_1);
+			m_trailEffectHelperList.Add(p1);
 		}
 	}
 
-	public virtual void AddSocketParticle(CharacterSocketType _1, Transform _1)
+	public virtual void AddSocketParticle(CharacterSocketType p1, Transform p2)
 	{
 	}
 
-	public virtual void RemoveSocketParticle(Transform _1)
+	public virtual void RemoveSocketParticle(Transform p1)
 	{
 	}
 

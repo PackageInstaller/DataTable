@@ -37,49 +37,49 @@ public class GreenSnakeSpineContentController : UIControllerBase
 	[AutoBind("./SpinePassBg", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_spineDummyPassBg;
 
-	public void PlayChapterAnimation(int _1, Action _1 = null)
+	public void PlayChapterAnimation(int p1, Action p2 = null)
 	{
-		ConfigDataGreenSnakeUIAction conf = ConfigDataLoader.Instance.GetConfigDataGreenSnakeUIAction(_1);
+		ConfigDataGreenSnakeUIAction conf = ConfigDataLoader.Instance.GetConfigDataGreenSnakeUIAction(p1);
 		if (conf != null)
 		{
 			Debug.LogWarning("Animation :" + conf.BgAnimation + "_01");
-			m_spineBg.Play(conf.BgAnimation + "_01", 0f, _1: false, () =>
+			m_spineBg.Play(conf.BgAnimation + "_01", 0f, p3: false, () =>
 			{
 				Debug.LogWarning("Animation :" + conf.BgAnimation + "_02");
-				m_spineBg.Play(conf.BgAnimation + "_02", 0f, _1: true, _1);
+				m_spineBg.Play(conf.BgAnimation + "_02", 0f, p3: true, p2);
 			});
-			m_spineFront.Play(conf.FontAnimation + "_01", 0f, _1: false, () =>
+			m_spineFront.Play(conf.FontAnimation + "_01", 0f, p3: false, () =>
 			{
-				m_spineFront.Play(conf.FontAnimation + "_02", 0f, true);
+				m_spineFront.Play(conf.FontAnimation + "_02", 0f, p3: true);
 			});
 		}
 	}
 
-	public void PlayChapterOutAnimation(int _1, Action _1 = null)
+	public void PlayChapterOutAnimation(int p1, Action p2 = null)
 	{
-		ConfigDataGreenSnakeUIAction configDataGreenSnakeUIAction = ConfigDataLoader.Instance.GetConfigDataGreenSnakeUIAction(_1);
+		ConfigDataGreenSnakeUIAction configDataGreenSnakeUIAction = ConfigDataLoader.Instance.GetConfigDataGreenSnakeUIAction(p1);
 		if (configDataGreenSnakeUIAction != null)
 		{
 			Debug.LogWarning("Out Spine is :" + configDataGreenSnakeUIAction.BgAnimation + "_03");
-			m_spineBg.Play(configDataGreenSnakeUIAction.BgAnimation + "_03", 0f, _1: false, _1);
-			m_spineFront.Play(configDataGreenSnakeUIAction.FontAnimation + "_03", 0f, false);
+			m_spineBg.Play(configDataGreenSnakeUIAction.BgAnimation + "_03", 0f, p3: false, p2);
+			m_spineFront.Play(configDataGreenSnakeUIAction.FontAnimation + "_03", 0f, p3: false);
 		}
 	}
 
-	public void PlayPassAnimation(Action _1)
+	public void PlayPassAnimation(Action p1)
 	{
-		m_spinePass.SetActiveSafely(_1: true);
-		m_spinePass.Play("idle", 0f, _1: false, _1);
+		m_spinePass.SetActiveSafely(p2: true);
+		m_spinePass.Play("idle", 0f, p3: false, p1);
 	}
 
-	public void SetPassSpineActive(bool _1)
+	public void SetPassSpineActive(bool p1)
 	{
-		m_spinePass.SetActiveSafely(_1);
+		m_spinePass.SetActiveSafely(p1);
 	}
 
-	public void CreateActorSpine(int _1)
+	public void CreateActorSpine(int p1)
 	{
-		ConfigDataGreenSnakeUIAction configDataGreenSnakeUIAction = ConfigDataLoader.Instance.GetConfigDataGreenSnakeUIAction(_1);
+		ConfigDataGreenSnakeUIAction configDataGreenSnakeUIAction = ConfigDataLoader.Instance.GetConfigDataGreenSnakeUIAction(p1);
 		if (configDataGreenSnakeUIAction != null)
 		{
 			ClearCharActor();
@@ -121,17 +121,17 @@ public class GreenSnakeSpineContentController : UIControllerBase
 		m_spineBg = CreateSpine("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/Baisheillation_ABS/Baisheillation_post_Graphic_Prefab.prefab", m_spineDummyBg.gameObject);
 		m_spineFront = CreateSpine("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/Baisheillation_ABS/Baisheillation_front_Graphic_Prefab.prefab", m_spineDummyFont.gameObject);
 		m_spinePass = CreateSpine("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/Baisheillation_ABS/Baisheillation_Transition_Graphic_Prefab.prefab", m_spineDummyPassBg.gameObject);
-		m_spinePass.SetActiveSafely(_1: false);
+		m_spinePass.SetActiveSafely(p2: false);
 	}
 
-	private SpineActor CreateSpine(string _1, GameObject _1)
+	private SpineActor CreateSpine(string p1, GameObject p2)
 	{
-		if (_1 == null || string.IsNullOrEmpty(_1))
+		if (p2 == null || string.IsNullOrEmpty(p1))
 		{
 			Debug.LogWarning("In CreateSpine, get spine error !!!");
 			return null;
 		}
-		SpineActor orAddComponent = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(_1), _1.transform).GetOrAddComponent<SpineActor>();
+		SpineActor orAddComponent = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(p1), p2.transform).GetOrAddComponent<SpineActor>();
 		orAddComponent.Init();
 		return orAddComponent;
 	}

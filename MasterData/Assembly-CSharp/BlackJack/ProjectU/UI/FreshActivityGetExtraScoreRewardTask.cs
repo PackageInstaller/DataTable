@@ -11,10 +11,10 @@ public class FreshActivityGetExtraScoreRewardTask : NetWorkTaskBase
 
 	private int m_igrpId;
 
-	public FreshActivityGetExtraScoreRewardTask(int _1, int _1)
+	public FreshActivityGetExtraScoreRewardTask(int p1, int p2)
 	{
-		m_rwdStage = _1;
-		m_igrpId = _1;
+		m_rwdStage = p2;
+		m_igrpId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,9 +32,9 @@ public class FreshActivityGetExtraScoreRewardTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnAck(int _1, List<BagItem> _1)
+	protected void OnAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

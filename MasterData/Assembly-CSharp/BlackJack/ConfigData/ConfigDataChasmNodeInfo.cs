@@ -160,7 +160,7 @@ public sealed class ConfigDataChasmNodeInfo : IMessage<ConfigDataChasmNodeInfo>,
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -175,7 +175,7 @@ public sealed class ConfigDataChasmNodeInfo : IMessage<ConfigDataChasmNodeInfo>,
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string BossNameStrKey
@@ -190,7 +190,7 @@ public sealed class ConfigDataChasmNodeInfo : IMessage<ConfigDataChasmNodeInfo>,
 		}
 	}
 
-	public string BossName => ConfigDataUtils._0024MGb(BossNameStrKey);
+	public string BossName => ConfigDataUtils._0024Shb(BossNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataChasmNodeInfo()
@@ -198,21 +198,21 @@ public sealed class ConfigDataChasmNodeInfo : IMessage<ConfigDataChasmNodeInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataChasmNodeInfo(ConfigDataChasmNodeInfo _1)
+	public ConfigDataChasmNodeInfo(ConfigDataChasmNodeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NodeType_ = _1.NodeType_;
-		NodeParam_ = _1.NodeParam_.Clone();
-		ChasmNodeOpenCond_ = _1.ChasmNodeOpenCond_.Clone();
-		EffectList_ = _1.EffectList_.Clone();
-		DropId_ = _1.DropId_;
-		ProgressIcon_ = _1.ProgressIcon_;
-		BossIcon_ = _1.BossIcon_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		BossNameStrKey_ = _1.BossNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NodeType_ = p1.NodeType_;
+		NodeParam_ = p1.NodeParam_.Clone();
+		ChasmNodeOpenCond_ = p1.ChasmNodeOpenCond_.Clone();
+		EffectList_ = p1.EffectList_.Clone();
+		DropId_ = p1.DropId_;
+		ProgressIcon_ = p1.ProgressIcon_;
+		BossIcon_ = p1.BossIcon_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		BossNameStrKey_ = p1.BossNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -222,67 +222,67 @@ public sealed class ConfigDataChasmNodeInfo : IMessage<ConfigDataChasmNodeInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataChasmNodeInfo);
+		return Equals(p1 as ConfigDataChasmNodeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataChasmNodeInfo _1)
+	public bool Equals(ConfigDataChasmNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (NodeType != _1.NodeType)
+		if (NodeType != p1.NodeType)
 		{
 			return false;
 		}
-		if (!NodeParam_.Equals(_1.NodeParam_))
+		if (!NodeParam_.Equals(p1.NodeParam_))
 		{
 			return false;
 		}
-		if (!ChasmNodeOpenCond_.Equals(_1.ChasmNodeOpenCond_))
+		if (!ChasmNodeOpenCond_.Equals(p1.ChasmNodeOpenCond_))
 		{
 			return false;
 		}
-		if (!EffectList_.Equals(_1.EffectList_))
+		if (!EffectList_.Equals(p1.EffectList_))
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		if (ProgressIcon != _1.ProgressIcon)
+		if (ProgressIcon != p1.ProgressIcon)
 		{
 			return false;
 		}
-		if (BossIcon != _1.BossIcon)
+		if (BossIcon != p1.BossIcon)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (BossNameStrKey != _1.BossNameStrKey)
+		if (BossNameStrKey != p1.BossNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -338,54 +338,54 @@ public sealed class ConfigDataChasmNodeInfo : IMessage<ConfigDataChasmNodeInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (NodeType != ChasmNodeType.ChasmNodeType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)NodeType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)NodeType);
 		}
-		NodeParam_.WriteTo(_1, _repeated_NodeParam_codec);
-		ChasmNodeOpenCond_.WriteTo(_1, _repeated_ChasmNodeOpenCond_codec);
-		EffectList_.WriteTo(_1, _repeated_EffectList_codec);
+		NodeParam_.WriteTo(p1, _repeated_NodeParam_codec);
+		ChasmNodeOpenCond_.WriteTo(p1, _repeated_ChasmNodeOpenCond_codec);
+		EffectList_.WriteTo(p1, _repeated_EffectList_codec);
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(DropId);
 		}
 		if (ProgressIcon.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(ProgressIcon);
+			p1.WriteRawTag(66);
+			p1.WriteString(ProgressIcon);
 		}
 		if (BossIcon.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(BossIcon);
+			p1.WriteRawTag(74);
+			p1.WriteString(BossIcon);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(DescStrKey);
 		}
 		if (BossNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(BossNameStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(BossNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -436,24 +436,24 @@ public sealed class ConfigDataChasmNodeInfo : IMessage<ConfigDataChasmNodeInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataChasmNodeInfo _1)
+	public void MergeFrom(ConfigDataChasmNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.NodeType != ChasmNodeType.ChasmNodeType_None)
+		if (p1.NodeType != ChasmNodeType.ChasmNodeType_None)
 		{
-			NodeType = _1.NodeType;
+			NodeType = p1.NodeType;
 		}
 		if (NodeParam_ == CommonFields.DefaultInts)
 		{
 			NodeParam_ = CommonFields.TempInts;
-			NodeParam_.Add(_1.NodeParam_);
+			NodeParam_.Add(p1.NodeParam_);
 			if (NodeParam_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -465,12 +465,12 @@ public sealed class ConfigDataChasmNodeInfo : IMessage<ConfigDataChasmNodeInfo>,
 		}
 		else
 		{
-			NodeParam_.Add(_1.NodeParam_);
+			NodeParam_.Add(p1.NodeParam_);
 		}
 		if (ChasmNodeOpenCond_ == CommonFields.DefaultChasmNodeInfoChasmNodeOpenConds)
 		{
 			ChasmNodeOpenCond_ = CommonFields.TempChasmNodeInfoChasmNodeOpenConds;
-			ChasmNodeOpenCond_.Add(_1.ChasmNodeOpenCond_);
+			ChasmNodeOpenCond_.Add(p1.ChasmNodeOpenCond_);
 			if (ChasmNodeOpenCond_.Count != 0)
 			{
 				CommonFields.TempChasmNodeInfoChasmNodeOpenConds = new RepeatedField<ChasmNodeInfoChasmNodeOpenCond>();
@@ -482,12 +482,12 @@ public sealed class ConfigDataChasmNodeInfo : IMessage<ConfigDataChasmNodeInfo>,
 		}
 		else
 		{
-			ChasmNodeOpenCond_.Add(_1.ChasmNodeOpenCond_);
+			ChasmNodeOpenCond_.Add(p1.ChasmNodeOpenCond_);
 		}
 		if (EffectList_ == CommonFields.DefaultInts)
 		{
 			EffectList_ = CommonFields.TempInts;
-			EffectList_.Add(_1.EffectList_);
+			EffectList_.Add(p1.EffectList_);
 			if (EffectList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -499,58 +499,58 @@ public sealed class ConfigDataChasmNodeInfo : IMessage<ConfigDataChasmNodeInfo>,
 		}
 		else
 		{
-			EffectList_.Add(_1.EffectList_);
+			EffectList_.Add(p1.EffectList_);
 		}
-		if (_1.DropId != 0)
+		if (p1.DropId != 0)
 		{
-			DropId = _1.DropId;
+			DropId = p1.DropId;
 		}
-		if (_1.ProgressIcon.Length != 0)
+		if (p1.ProgressIcon.Length != 0)
 		{
-			ProgressIcon = _1.ProgressIcon;
+			ProgressIcon = p1.ProgressIcon;
 		}
-		if (_1.BossIcon.Length != 0)
+		if (p1.BossIcon.Length != 0)
 		{
-			BossIcon = _1.BossIcon;
+			BossIcon = p1.BossIcon;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.BossNameStrKey.Length != 0)
+		if (p1.BossNameStrKey.Length != 0)
 		{
-			BossNameStrKey = _1.BossNameStrKey;
+			BossNameStrKey = p1.BossNameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				NodeType_ = (ChasmNodeType)_1.ReadEnum();
+				NodeType_ = (ChasmNodeType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (NodeParam_ == CommonFields.DefaultInts)
 				{
 					NodeParam_ = CommonFields.TempInts;
-					NodeParam_.AddEntriesFrom(_1, _repeated_NodeParam_codec);
+					NodeParam_.AddEntriesFrom(p1, _repeated_NodeParam_codec);
 					if (NodeParam_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -562,14 +562,14 @@ public sealed class ConfigDataChasmNodeInfo : IMessage<ConfigDataChasmNodeInfo>,
 				}
 				else
 				{
-					NodeParam_.AddEntriesFrom(_1, _repeated_NodeParam_codec);
+					NodeParam_.AddEntriesFrom(p1, _repeated_NodeParam_codec);
 				}
 				break;
 			case 42u:
 				if (ChasmNodeOpenCond_ == CommonFields.DefaultChasmNodeInfoChasmNodeOpenConds)
 				{
 					ChasmNodeOpenCond_ = CommonFields.TempChasmNodeInfoChasmNodeOpenConds;
-					ChasmNodeOpenCond_.AddEntriesFrom(_1, _repeated_ChasmNodeOpenCond_codec);
+					ChasmNodeOpenCond_.AddEntriesFrom(p1, _repeated_ChasmNodeOpenCond_codec);
 					if (ChasmNodeOpenCond_.Count != 0)
 					{
 						CommonFields.TempChasmNodeInfoChasmNodeOpenConds = new RepeatedField<ChasmNodeInfoChasmNodeOpenCond>();
@@ -581,7 +581,7 @@ public sealed class ConfigDataChasmNodeInfo : IMessage<ConfigDataChasmNodeInfo>,
 				}
 				else
 				{
-					ChasmNodeOpenCond_.AddEntriesFrom(_1, _repeated_ChasmNodeOpenCond_codec);
+					ChasmNodeOpenCond_.AddEntriesFrom(p1, _repeated_ChasmNodeOpenCond_codec);
 				}
 				break;
 			case 48u:
@@ -589,7 +589,7 @@ public sealed class ConfigDataChasmNodeInfo : IMessage<ConfigDataChasmNodeInfo>,
 				if (EffectList_ == CommonFields.DefaultInts)
 				{
 					EffectList_ = CommonFields.TempInts;
-					EffectList_.AddEntriesFrom(_1, _repeated_EffectList_codec);
+					EffectList_.AddEntriesFrom(p1, _repeated_EffectList_codec);
 					if (EffectList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -601,26 +601,26 @@ public sealed class ConfigDataChasmNodeInfo : IMessage<ConfigDataChasmNodeInfo>,
 				}
 				else
 				{
-					EffectList_.AddEntriesFrom(_1, _repeated_EffectList_codec);
+					EffectList_.AddEntriesFrom(p1, _repeated_EffectList_codec);
 				}
 				break;
 			case 56u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			case 66u:
-				ProgressIcon = string.Intern(_1.ReadString());
+				ProgressIcon = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				BossIcon = string.Intern(_1.ReadString());
+				BossIcon = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				BossNameStrKey = string.Intern(_1.ReadString());
+				BossNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

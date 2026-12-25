@@ -17,19 +17,19 @@ public class TravelSnapshot
 	{
 	}
 
-	public TravelSnapshot(int _1, int[] _1, int[] _1)
+	public TravelSnapshot(int p1, int[] p2, int[] p3)
 	{
-		City = _1;
-		Chars = _1;
-		Foods = _1;
+		City = p1;
+		Chars = p2;
+		Foods = p3;
 		GenerateTimestamp();
 	}
 
-	public TravelSnapshot(HomeTravelHistoryInfo _1)
+	public TravelSnapshot(HomeTravelHistoryInfo p1)
 	{
-		City = _1.CityId;
-		Chars = _1.CharacterIds.ToArray();
-		Foods = _1.FoodIds.ToArray();
+		City = p1.CityId;
+		Chars = p1.CharacterIds.ToArray();
+		Foods = p1.FoodIds.ToArray();
 		GenerateTimestamp();
 	}
 

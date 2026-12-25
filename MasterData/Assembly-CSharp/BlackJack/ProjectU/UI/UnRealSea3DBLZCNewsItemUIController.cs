@@ -51,46 +51,46 @@ public class UnRealSea3DBLZCNewsItemUIController : UIControllerBase
 		m_rewardBtn.onClick.AddListener(OnRewardBtnClick);
 	}
 
-	public void UpdateInfo(int _1, ConfigDataUnrealSeaAnniversaryNewsInfo _1)
+	public void UpdateInfo(int p1, ConfigDataUnrealSeaAnniversaryNewsInfo p2)
 	{
-		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
-		if (configDataUnrealSeaSetting == null || _1 == null)
+		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(p1);
+		if (configDataUnrealSeaSetting == null || p2 == null)
 		{
-			Debug.LogError("UnRealSea3DBLZCNewsItemUIController UpdateInfo settingCnf is null,id:" + _1);
+			Debug.LogError("UnRealSea3DBLZCNewsItemUIController UpdateInfo settingCnf is null,id:" + p1);
 			return;
 		}
-		bool flag = GameStaticVar.gamePlayer._0024WzD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _2);
-		bool flag2 = _2 == 7327;
-		bool flag3 = m_newsCnf == _1;
+		bool flag = GameStaticVar.gamePlayer._0024Yae(configDataUnrealSeaSetting.ActivityID, p2.ID, out var p3);
+		bool flag2 = p3 == 7327;
+		bool flag3 = m_newsCnf == p2;
 		CommonUIStateController mainStateController = m_mainStateController;
-		string text;
+		string p4;
 		if (flag2)
 		{
-			text = "Collected";
+			p4 = "Collected";
 		}
 		else
 		{
-			text = (flag ? "Receive" : "UnCollected");
+			p4 = (flag ? "Receive" : "UnCollected");
 		}
-		mainStateController.SetToUIStateExtra(text);
-		m_newsCnf = _1;
-		m_nameTxt.text = _1.Name;
-		m_descTxt.text = _1.Descprition;
-		m_icon.sprite = AssetUtility.GetSprite(_1.ICON);
+		mainStateController.SetToUIStateExtra(p4);
+		m_newsCnf = p2;
+		m_nameTxt.text = p2.Name;
+		m_descTxt.text = p2.Descprition;
+		m_icon.sprite = AssetUtility.GetSprite(p2.ICON);
 		if (flag3)
 		{
 			return;
 		}
-		CommonLogicUtil.ConvertDropIdToBagItemBase(m_newsCnf.DropId, out var _3);
-		int num = Mathf.Min(m_rewardItemTrans.Count, _3.Count);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(m_newsCnf.DropId, out var p5);
+		int num = Mathf.Min(m_rewardItemTrans.Count, p5.Count);
 		for (int i = 0; i < num; i++)
 		{
-			BagItem bagItem = _3.get_Item(i);
+			BagItem bagItem = p5.get_Item(i);
 			GameObject gameObject = m_rewardItemTrans.get_Item(i);
 			CommonItemIconUIController componentInChildren = gameObject.gameObject.GetComponentInChildren<CommonItemIconUIController>();
 			if (null == componentInChildren)
 			{
-				componentInChildren = CommonItemIconUIController.CreateItemIcon(gameObject.transform, bagItem, true, true);
+				componentInChildren = CommonItemIconUIController.CreateItemIcon(gameObject.transform, bagItem, p3: true, p4: true);
 			}
 			else
 			{
@@ -99,7 +99,7 @@ public class UnRealSea3DBLZCNewsItemUIController : UIControllerBase
 		}
 		for (int j = num; j < m_rewardItemTrans.Count; j++)
 		{
-			m_rewardItemTrans.get_Item(j).SetActiveSafely(_1: false);
+			m_rewardItemTrans.get_Item(j).SetActiveSafely(p2: false);
 		}
 	}
 

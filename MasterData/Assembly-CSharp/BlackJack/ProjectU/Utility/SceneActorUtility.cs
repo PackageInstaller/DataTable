@@ -8,13 +8,13 @@ namespace BlackJack.ProjectU.Utility;
 
 public class SceneActorUtility
 {
-	public static GameObject CreateBattleSceneActorObject(int _1, int _1, Transform _1)
+	public static GameObject CreateBattleSceneActorObject(int p1, int p2, Transform p3)
 	{
 		string text = string.Empty;
-		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ((_1 > 0) ? ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(_1) : null);
+		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ((p2 > 0) ? ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(p2) : null);
 		if (configDataCharacterShowInfo == null)
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 			if (configDataCharacterInfo != null)
 			{
 				configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
@@ -27,22 +27,22 @@ public class SceneActorUtility
 		GameObject gameObject = Singleton<LoaderManager>.Instance.GetResource(text) as GameObject;
 		if (gameObject == null)
 		{
-			Debug.LogError($"[SceneActorUtility] 加载资源失败 ResPath: [{text}], charId: [{_1}],");
-			return CreatePrimitive($"{_1}_{_1}", _1).gameObject;
+			Debug.LogError($"[SceneActorUtility] 加载资源失败 ResPath: [{text}], charId: [{p1}],");
+			return CreatePrimitive($"{p1}_{p2}", p3).gameObject;
 		}
-		GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(gameObject, _1);
+		GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(gameObject, p3);
 		Util.RemoveCloneFromGameObjectName(gameObject2);
 		return gameObject2;
 	}
 
-	public static Transform CreateNormalSceneActorGameObject(int _1, int _1, Transform _1, bool _1 = true, bool _1 = false)
+	public static Transform CreateNormalSceneActorGameObject(int p1, int p2, Transform p3, bool p4 = true, bool p5 = false)
 	{
 		string text = string.Empty;
 		string text2 = string.Empty;
-		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ((_1 > 0) ? ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(_1) : null);
+		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ((p2 > 0) ? ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(p2) : null);
 		if (configDataCharacterShowInfo == null)
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 			if (configDataCharacterInfo != null)
 			{
 				configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
@@ -50,7 +50,7 @@ public class SceneActorUtility
 		}
 		if (configDataCharacterShowInfo != null)
 		{
-			if (_1 && configDataCharacterShowInfo.CharacterIDInDoor > 0)
+			if (p5 && configDataCharacterShowInfo.CharacterIDInDoor > 0)
 			{
 				ConfigDataCharacterShowInfo configDataCharacterShowInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterShowInfo.CharacterIDInDoor);
 				configDataCharacterShowInfo = ((configDataCharacterShowInfo2 != null) ? configDataCharacterShowInfo2 : configDataCharacterShowInfo);
@@ -61,36 +61,36 @@ public class SceneActorUtility
 		GameObject gameObject = Singleton<LoaderManager>.Instance.GetResource(text) as GameObject;
 		if (gameObject == null)
 		{
-			Debug.LogError($"[SceneActorUtility] 加载资源失败 simpleResPath: [{text}], charId: [{_1}],");
+			Debug.LogError($"[SceneActorUtility] 加载资源失败 simpleResPath: [{text}], charId: [{p1}],");
 			gameObject = Singleton<LoaderManager>.Instance.GetResource(text2) as GameObject;
 		}
 		Transform transform;
 		if (gameObject == null)
 		{
-			Debug.LogError($"[SceneActorUtility] 加载资源失败 ResPath: [{text2}], charId: [{_1}],");
-			transform = CreatePrimitive($"{_1}_{_1}", _1);
+			Debug.LogError($"[SceneActorUtility] 加载资源失败 ResPath: [{text2}], charId: [{p1}],");
+			transform = CreatePrimitive($"{p1}_{p2}", p3);
 		}
 		else
 		{
-			transform = MonoSingleton<CharacterPrefabPoolManager>.Instance.Spawn(text2, gameObject.transform, _1, CharResType.NormalCharacter);
+			transform = MonoSingleton<CharacterPrefabPoolManager>.Instance.Spawn(text2, gameObject.transform, p3, CharResType.NormalCharacter);
 			DynamicBoneGroupController componentInChildren = transform.GetComponentInChildren<DynamicBoneGroupController>();
 			if ((bool)componentInChildren)
 			{
-				componentInChildren.SetStandByEnable(_1: false);
+				componentInChildren.SetStandByEnable(p1: false);
 			}
 		}
 		return transform;
 	}
 
-	public static NormalSceneActor CreateNormalSceneActor(int _1, int _1, int _1, Transform _1, bool _1 = false)
+	public static NormalSceneActor CreateNormalSceneActor(int p1, int p2, int p3, Transform p4, bool p5 = false)
 	{
 		Transform transform = null;
 		string text = string.Empty;
 		string text2 = string.Empty;
-		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ((_1 > 0) ? ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(_1) : null);
+		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ((p3 > 0) ? ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(p3) : null);
 		if (configDataCharacterShowInfo == null)
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 			if (configDataCharacterInfo != null)
 			{
 				configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
@@ -98,7 +98,7 @@ public class SceneActorUtility
 		}
 		if (configDataCharacterShowInfo != null)
 		{
-			if (_1 && configDataCharacterShowInfo.CharacterIDInDoor > 0)
+			if (p5 && configDataCharacterShowInfo.CharacterIDInDoor > 0)
 			{
 				ConfigDataCharacterShowInfo configDataCharacterShowInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterShowInfo.CharacterIDInDoor);
 				configDataCharacterShowInfo = ((configDataCharacterShowInfo2 != null) ? configDataCharacterShowInfo2 : configDataCharacterShowInfo);
@@ -109,39 +109,39 @@ public class SceneActorUtility
 		GameObject gameObject = Singleton<LoaderManager>.Instance.GetResource(text) as GameObject;
 		if (gameObject == null)
 		{
-			Debug.LogError($"[SceneActorUtility] 加载资源失败 simpleResPath: [{text}], charId: [{_1}],");
+			Debug.LogError($"[SceneActorUtility] 加载资源失败 simpleResPath: [{text}], charId: [{p1}],");
 			gameObject = Singleton<LoaderManager>.Instance.GetResource(text2) as GameObject;
 		}
 		if (gameObject == null)
 		{
-			Debug.LogError($"[SceneActorUtility] 加载资源失败 ResPath: [{text2}], charId: [{_1}],");
-			transform = CreatePrimitive($"{_1}_{_1}", _1);
+			Debug.LogError($"[SceneActorUtility] 加载资源失败 ResPath: [{text2}], charId: [{p1}],");
+			transform = CreatePrimitive($"{p1}_{p3}", p4);
 		}
 		else
 		{
-			transform = MonoSingleton<CharacterPrefabPoolManager>.Instance.Spawn(text2, gameObject.transform, _1, CharResType.NormalCharacter);
+			transform = MonoSingleton<CharacterPrefabPoolManager>.Instance.Spawn(text2, gameObject.transform, p4, CharResType.NormalCharacter);
 		}
 		NormalSceneActor orAddComponent = transform.gameObject.GetOrAddComponent<NormalSceneActor>();
-		orAddComponent.Initialize(_1, _1, _1);
+		orAddComponent.Initialize(p1, p2, p3);
 		return orAddComponent;
 	}
 
-	public static void RemoveNormalSceneActor(NormalSceneActor _1)
+	public static void RemoveNormalSceneActor(NormalSceneActor p1)
 	{
-		_1.UnInitialize();
-		Object.Destroy(_1.gameObject);
+		p1.UnInitialize();
+		Object.Destroy(p1.gameObject);
 	}
 
-	public static void DespawnTransform(Transform _1)
+	public static void DespawnTransform(Transform p1)
 	{
-		MonoSingleton<CharacterPrefabPoolManager>.Instance.DeSpawn(_1);
+		MonoSingleton<CharacterPrefabPoolManager>.Instance.DeSpawn(p1);
 	}
 
-	private static Transform CreatePrimitive(string _1, Transform _1)
+	private static Transform CreatePrimitive(string p1, Transform p2)
 	{
 		GameObject gameObject = GameObject.CreatePrimitive(PrimitiveType.Capsule);
-		gameObject.SetParent(_1.gameObject);
-		gameObject.name = _1;
+		gameObject.SetParent(p2.gameObject);
+		gameObject.name = p1;
 		return gameObject.transform;
 	}
 }

@@ -155,52 +155,52 @@ public class UIManager
 		Debug.Log("UIManager.Uninitlize");
 	}
 
-	public UITaskBase StartUITask(UIIntent _1, bool _1 = false, bool _1 = false, Action _1 = null, Action<bool> _1 = null)
+	public UITaskBase StartUITask(UIIntent p1, bool p2 = false, bool p3 = false, Action p4 = null, Action<bool> p5 = null)
 	{
-		Debug.Log($"StartUITask task={_1.TargetTaskName}");
-		if (!m_uiTaskRegDict.ContainsKey(_1.TargetTaskName))
+		Debug.Log($"StartUITask task={p1.TargetTaskName}");
+		if (!m_uiTaskRegDict.ContainsKey(p1.TargetTaskName))
 		{
-			Debug.LogError($"StartUITask fail for Unregisted TargetTaskName={_1.TargetTaskName}");
+			Debug.LogError($"StartUITask fail for Unregisted TargetTaskName={p1.TargetTaskName}");
 			return null;
 		}
-		UITaskBase orCreateUITask = GetOrCreateUITask(_1.TargetTaskName);
+		UITaskBase orCreateUITask = GetOrCreateUITask(p1.TargetTaskName);
 		if (orCreateUITask == null)
 		{
-			Debug.LogError($"StartUITask fail for GetOrCreateUITask null TargetTaskName={_1.TargetTaskName}");
+			Debug.LogError($"StartUITask fail for GetOrCreateUITask null TargetTaskName={p1.TargetTaskName}");
 			return null;
 		}
-		if (_1)
+		if (p3)
 		{
 			m_uiIntentStack.Clear();
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
-			orCreateUITask.RedirectPipLineOnAllResReady(_1);
+			orCreateUITask.RedirectPipLineOnAllResReady(p4);
 		}
-		if (!StartUITaskInternal(orCreateUITask, _1, _1, _1))
+		if (!StartUITaskInternal(orCreateUITask, p1, p2, p5))
 		{
-			Debug.LogError($"StartUITask fail for StartUITaskInternal fail TargetTaskName={_1.TargetTaskName}");
+			Debug.LogError($"StartUITask fail for StartUITaskInternal fail TargetTaskName={p1.TargetTaskName}");
 			return null;
 		}
 		return orCreateUITask;
 	}
 
-	public void StartUITaskWithPrepare(UIIntent _1, Action<bool> _1, bool _1 = false, Action<bool> _1 = null, Action _1 = null)
+	public void StartUITaskWithPrepare(UIIntent p1, Action<bool> p2, bool p3 = false, Action<bool> p4 = null, Action p5 = null)
 	{
-		Debug.Log($"StartUITaskWithPrepare task={_1.TargetTaskName}");
-		if (!m_uiTaskRegDict.ContainsKey(_1.TargetTaskName))
+		Debug.Log($"StartUITaskWithPrepare task={p1.TargetTaskName}");
+		if (!m_uiTaskRegDict.ContainsKey(p1.TargetTaskName))
 		{
-			Debug.LogError($"StartUITask fail for Unregisted TargetTaskName={_1.TargetTaskName}");
-			if (_1 != null)
+			Debug.LogError($"StartUITask fail for Unregisted TargetTaskName={p1.TargetTaskName}");
+			if (p2 != null)
 			{
-				_1(obj: false);
+				p2(obj: false);
 			}
 			return;
 		}
-		UITaskBase targetTask = GetOrCreateUITask(_1.TargetTaskName);
+		UITaskBase targetTask = GetOrCreateUITask(p1.TargetTaskName);
 		m_isTaskStopDuringPrepare = false;
 		targetTask.EventOnStop += OnUITaskStopDuringPrepare;
-		targetTask.PrepareForStartOrResume(_1, (bool flag) =>
+		targetTask.PrepareForStartOrResume(p1, (bool flag) =>
 		{
 			targetTask.EventOnStop -= OnUITaskStopDuringPrepare;
 			if (m_isTaskStopDuringPrepare)
@@ -209,9 +209,9 @@ public class UIManager
 			}
 			if (!flag)
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(obj: false);
+					p2(obj: false);
 				}
 				if (targetTask.State == Task.TaskState.Init)
 				{
@@ -220,43 +220,43 @@ public class UIManager
 			}
 			else
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(obj: true);
+					p2(obj: true);
 				}
-				if (_1 != null)
+				if (p5 != null)
 				{
-					targetTask.RedirectPipLineOnAllResReady(_1);
+					targetTask.RedirectPipLineOnAllResReady(p5);
 				}
-				StartUITaskInternal(targetTask, _1, _1, _1);
+				StartUITaskInternal(targetTask, p1, p3, p4);
 			}
 		});
 	}
 
-	public UITaskBase ReturnUITask(UIIntent _1, Action<bool> _1 = null)
+	public UITaskBase ReturnUITask(UIIntent p1, Action<bool> p2 = null)
 	{
-		Debug.Log($"ReturnUITask task={_1.TargetTaskName}");
-		UITaskBase uITaskBase = GetOrCreateUITask(_1.TargetTaskName);
-		if (!PopIntentUntilReturnTarget(_1))
+		Debug.Log($"ReturnUITask task={p1.TargetTaskName}");
+		UITaskBase uITaskBase = GetOrCreateUITask(p1.TargetTaskName);
+		if (!PopIntentUntilReturnTarget(p1))
 		{
-			Debug.LogError($"ReturnUITask fail intent not in stack task={_1.TargetTaskName}");
-			_1?.Invoke(obj: false);
+			Debug.LogError($"ReturnUITask fail intent not in stack task={p1.TargetTaskName}");
+			p2?.Invoke(obj: false);
 			return null;
 		}
-		if (!StartUITaskInternal(uITaskBase, _1, _1: false, _1))
+		if (!StartUITaskInternal(uITaskBase, p1, p3: false, p2))
 		{
 			uITaskBase = null;
 		}
 		return uITaskBase;
 	}
 
-	public UITaskBase ReturnUITaskWithTaskName(string _1)
+	public UITaskBase ReturnUITaskWithTaskName(string p1)
 	{
-		Debug.Log($"ReturnToUITaskWithName task={_1}");
+		Debug.Log($"ReturnToUITaskWithName task={p1}");
 		UIIntent uIIntent = null;
 		for (int num = m_uiIntentStack.Count - 1; num >= 0; num--)
 		{
-			if (m_uiIntentStack.get_Item(num).TargetTaskName == _1)
+			if (m_uiIntentStack.get_Item(num).TargetTaskName == p1)
 			{
 				uIIntent = m_uiIntentStack.get_Item(num);
 				break;
@@ -264,7 +264,7 @@ public class UIManager
 		}
 		if (uIIntent == null)
 		{
-			Debug.LogError($"ReturnUITaskWithTaskName fail intent not in stack task={_1}");
+			Debug.LogError($"ReturnUITaskWithTaskName fail intent not in stack task={p1}");
 			return null;
 		}
 		return ReturnUITask(uIIntent);
@@ -275,87 +275,87 @@ public class UIManager
 		return ReturnUITaskByStackIndex(-1);
 	}
 
-	public UITaskBase ReturnUITaskByStackIndex(int _1)
+	public UITaskBase ReturnUITaskByStackIndex(int p1)
 	{
-		Debug.Log($"ReturnUITaskByStackIndex index={_1}");
+		Debug.Log($"ReturnUITaskByStackIndex index={p1}");
 		if (m_uiIntentStack.Count <= 0)
 		{
 			Debug.LogError("ReturnUITaskByStackIndex IntentStack is empty");
 			return null;
 		}
-		if (m_uiIntentStack.Count - 1 + _1 < 0)
+		if (m_uiIntentStack.Count - 1 + p1 < 0)
 		{
 			return null;
 		}
-		UIIntent uIIntent = m_uiIntentStack.get_Item(m_uiIntentStack.Count - 1 + _1);
+		UIIntent uIIntent = m_uiIntentStack.get_Item(m_uiIntentStack.Count - 1 + p1);
 		if (uIIntent == null)
 		{
-			Debug.LogError($"ReturnUITaskByStackIndex fail intent not in stack index={_1}");
+			Debug.LogError($"ReturnUITaskByStackIndex fail intent not in stack index={p1}");
 			return null;
 		}
 		return ReturnUITask(uIIntent);
 	}
 
-	public void ReturnUITaskWithPrepare(UIIntent _1, Action<bool> _1)
+	public void ReturnUITaskWithPrepare(UIIntent p1, Action<bool> p2)
 	{
-		Debug.Log($"ReturnUITaskWithPrepare task={_1.TargetTaskName}");
-		UITaskBase targetTask = GetOrCreateUITask(_1.TargetTaskName);
-		targetTask.PrepareForStartOrResume(_1, (bool flag) =>
+		Debug.Log($"ReturnUITaskWithPrepare task={p1.TargetTaskName}");
+		UITaskBase targetTask = GetOrCreateUITask(p1.TargetTaskName);
+		targetTask.PrepareForStartOrResume(p1, (bool flag) =>
 		{
 			if (!flag)
 			{
-				_1(obj: false);
+				p2(obj: false);
 			}
 			else
 			{
-				_1(obj: true);
-				if (!PopIntentUntilReturnTarget(_1))
+				p2(obj: true);
+				if (!PopIntentUntilReturnTarget(p1))
 				{
-					Debug.LogError($"ReturnUITask fail intent not in stack task={_1.TargetTaskName}");
-					_1(obj: false);
+					Debug.LogError($"ReturnUITask fail intent not in stack task={p1.TargetTaskName}");
+					p2(obj: false);
 				}
 				else
 				{
-					StartUITaskInternal(targetTask, _1, false);
+					StartUITaskInternal(targetTask, p1, p3: false);
 				}
 			}
 		});
 	}
 
-	public void PauseUITask(string _1)
+	public void PauseUITask(string p1)
 	{
-		UITaskBase uITaskBase = FindUITaskWithName(_1);
+		UITaskBase uITaskBase = FindUITaskWithName(p1);
 		if (uITaskBase != null)
 		{
-			Debug.Log($"PauseUITask task={_1}");
+			Debug.Log($"PauseUITask task={p1}");
 			uITaskBase.Pause();
 		}
 	}
 
-	public void StopUITask(string _1)
+	public void StopUITask(string p1)
 	{
-		UITaskBase uITaskBase = FindUITaskWithName(_1);
+		UITaskBase uITaskBase = FindUITaskWithName(p1);
 		if (uITaskBase != null)
 		{
-			Debug.Log($"StopUITask task={_1}");
+			Debug.Log($"StopUITask task={p1}");
 			uITaskBase.Stop();
 		}
 	}
 
-	private UITaskBase GetOrCreateUITask(string _1)
+	private UITaskBase GetOrCreateUITask(string p1)
 	{
-		if (m_uiTaskDict.TryGetValue(_1, out var value))
+		if (m_uiTaskDict.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
-		if (!m_uiTaskRegDict.TryGetValue(_1, out var value2))
+		if (!m_uiTaskRegDict.TryGetValue(p1, out var value2))
 		{
-			Debug.LogError($"GetOrCreateUITask fail taskName={_1} not registed");
+			Debug.LogError($"GetOrCreateUITask fail taskName={p1} not registed");
 			return null;
 		}
-		if (!(ClassLoader.Instance.CreateInstance(value2.m_taskTypeDnName, _1) is UITaskBase uITaskBase))
+		if (!(ClassLoader.Instance.CreateInstance(value2.m_taskTypeDnName, p1) is UITaskBase uITaskBase))
 		{
-			Debug.LogError($"GetOrCreateUITask CreateInstance fail taskName={_1}");
+			Debug.LogError($"GetOrCreateUITask CreateInstance fail taskName={p1}");
 			return null;
 		}
 		GameObjectInstanteUtil.AddGameObjectToCache(uITaskBase);
@@ -367,67 +367,67 @@ public class UIManager
 			}
 		}
 		uITaskBase.InitlizeBeforeManagerStartIt();
-		m_uiTaskDict.set_Item(_1, uITaskBase);
+		m_uiTaskDict.set_Item(p1, uITaskBase);
 		return uITaskBase;
 	}
 
-	public UITaskBase FindUITaskWithName(string _1, bool _1 = true)
+	public UITaskBase FindUITaskWithName(string p1, bool p2 = true)
 	{
-		if (!m_uiTaskDict.TryGetValue(_1, out var value))
+		if (!m_uiTaskDict.TryGetValue(p1, out var value))
 		{
-			if (_1)
+			if (p2)
 			{
-				Debug.Log($"FindUITaskWithName Fail task={_1}");
+				Debug.Log($"FindUITaskWithName Fail task={p1}");
 			}
 			return null;
 		}
 		return value;
 	}
 
-	private bool StartUITaskInternal<TTaskType>(TTaskType _1, UIIntent _1, bool _1, Action<bool> _1 = null) where TTaskType : UITaskBase
+	private bool StartUITaskInternal<TTaskType>(TTaskType p1, UIIntent p2, bool p3, Action<bool> p4 = null) where TTaskType : UITaskBase
 	{
-		CloseAllConflictUITask(_1.TargetTaskName);
-		if (_1)
+		CloseAllConflictUITask(p2.TargetTaskName);
+		if (p3)
 		{
-			m_uiIntentStack.Add(_1);
+			m_uiIntentStack.Add(p2);
 		}
-		if (!StartOrResumeTask(_1, _1, _1))
+		if (!StartOrResumeTask(p1, p2, p4))
 		{
-			Debug.LogError($"StartUITask fail task={_1.Name}");
+			Debug.LogError($"StartUITask fail task={p1.Name}");
 			return false;
 		}
 		return true;
 	}
 
-	private bool StartOrResumeTask(UITaskBase _1, UIIntent _1, Action<bool> _1)
+	private bool StartOrResumeTask(UITaskBase p1, UIIntent p2, Action<bool> p3)
 	{
-		switch (_1.State)
+		switch (p1.State)
 		{
 		case Task.TaskState.Init:
-			_1.EventOnStop += OnUITaskStop;
-			return _1.Start(_1, _1);
+			p1.EventOnStop += OnUITaskStop;
+			return p1.Start(p2, p3);
 		case Task.TaskState.Running:
-			return _1.OnNewIntent(_1, _1);
+			return p1.OnNewIntent(p2, p3);
 		case Task.TaskState.Paused:
-			return _1.Resume(_1, _1);
+			return p1.Resume(p2, p3);
 		case Task.TaskState.Stopped:
-			Debug.LogError($"StartOrResumeTask fail in TaskState.Stopped task={_1.Name}");
+			Debug.LogError($"StartOrResumeTask fail in TaskState.Stopped task={p1.Name}");
 			return false;
 		default:
 			return false;
 		}
 	}
 
-	private bool PopIntentUntilReturnTarget(UIIntent _1)
+	private bool PopIntentUntilReturnTarget(UIIntent p1)
 	{
-		if (!m_uiIntentStack.Contains(_1))
+		if (!m_uiIntentStack.Contains(p1))
 		{
 			return false;
 		}
 		for (int num = m_uiIntentStack.Count - 1; num >= 0; num--)
 		{
 			UIIntent uIIntent = m_uiIntentStack.get_Item(num);
-			if (uIIntent == _1)
+			if (uIIntent == p1)
 			{
 				break;
 			}
@@ -436,11 +436,11 @@ public class UIManager
 		return true;
 	}
 
-	public void RemoveIntentFromStack(UIIntent _1)
+	public void RemoveIntentFromStack(UIIntent p1)
 	{
 		foreach (UIIntent item in m_uiIntentStack)
 		{
-			if (item == _1)
+			if (item == p1)
 			{
 				m_uiIntentStack.Remove(item);
 				break;
@@ -448,35 +448,35 @@ public class UIManager
 		}
 	}
 
-	private void OnUITaskStop(Task _1)
+	private void OnUITaskStop(Task p1)
 	{
-		Debug.Log("UIManager::OnUITaskStop " + _1.Name);
-		if (m_uiTaskDict.ContainsKey(_1.Name))
+		Debug.Log("UIManager::OnUITaskStop " + p1.Name);
+		if (m_uiTaskDict.ContainsKey(p1.Name))
 		{
-			m_uiTaskDict.Remove(_1.Name);
+			m_uiTaskDict.Remove(p1.Name);
 		}
 	}
 
-	private void OnUITaskStopDuringPrepare(Task _1)
+	private void OnUITaskStopDuringPrepare(Task p1)
 	{
 		m_isTaskStopDuringPrepare = true;
-		if (m_uiTaskDict.ContainsKey(_1.Name))
+		if (m_uiTaskDict.ContainsKey(p1.Name))
 		{
-			m_uiTaskDict.Remove(_1.Name);
+			m_uiTaskDict.Remove(p1.Name);
 		}
 	}
 
-	public void OnUITaskNotify(UITaskBase _1, UITaskNotifyType _1, string _1)
+	public void OnUITaskNotify(UITaskBase p1, UITaskNotifyType p2, string p3)
 	{
 		if (EventOnUITaskNotify != null)
 		{
-			EventOnUITaskNotify(_1, _1.ToString(), _1);
+			EventOnUITaskNotify(p1, p2.ToString(), p3);
 		}
 	}
 
-	private void CloseAllConflictUITask(string _1)
+	private void CloseAllConflictUITask(string p1)
 	{
-		if (!m_uiTaskRegDict.TryGetValue(_1, out var value))
+		if (!m_uiTaskRegDict.TryGetValue(p1, out var value))
 		{
 			return;
 		}
@@ -512,11 +512,11 @@ public class UIManager
 		m_taskList4Stop.Clear();
 	}
 
-	public void StopUITaskByGroup(int _1)
+	public void StopUITaskByGroup(int p1)
 	{
 		foreach (KeyValuePair<string, UITaskBase> item in m_uiTaskDict)
 		{
-			if (m_uiTaskRegDict.TryGetValue(item.Value.Name, out var value) && value.m_taskGroup == _1)
+			if (m_uiTaskRegDict.TryGetValue(item.Value.Name, out var value) && value.m_taskGroup == p1)
 			{
 				m_taskList4Stop.Add(item.Value);
 			}
@@ -532,11 +532,11 @@ public class UIManager
 		m_taskList4Stop.Clear();
 	}
 
-	public void PauseUITaskByGroup(int _1)
+	public void PauseUITaskByGroup(int p1)
 	{
 		foreach (KeyValuePair<string, UITaskBase> item in m_uiTaskDict)
 		{
-			if (m_uiTaskRegDict.TryGetValue(item.Value.Name, out var value) && value.m_taskGroup == _1)
+			if (m_uiTaskRegDict.TryGetValue(item.Value.Name, out var value) && value.m_taskGroup == p1)
 			{
 				m_taskList4Stop.Add(item.Value);
 			}
@@ -552,18 +552,18 @@ public class UIManager
 		m_taskList4Stop.Clear();
 	}
 
-	public void PauseUITaskByTag(string _1, bool _1 = false)
+	public void PauseUITaskByTag(string p1, bool p2 = false)
 	{
 		foreach (KeyValuePair<string, UITaskBase> item in m_uiTaskDict)
 		{
-			if (!_1)
+			if (!p2)
 			{
-				if (item.Value.HasTag(_1))
+				if (item.Value.HasTag(p1))
 				{
 					m_taskList4Stop.Add(item.Value);
 				}
 			}
-			else if (!item.Value.HasTag(_1))
+			else if (!item.Value.HasTag(p1))
 			{
 				m_taskList4Stop.Add(item.Value);
 			}
@@ -579,18 +579,18 @@ public class UIManager
 		m_taskList4Stop.Clear();
 	}
 
-	public void StopUITaskByTag(string _1, bool _1)
+	public void StopUITaskByTag(string p1, bool p2)
 	{
 		foreach (KeyValuePair<string, UITaskBase> item in m_uiTaskDict)
 		{
-			if (!_1)
+			if (!p2)
 			{
-				if (item.Value.HasTag(_1))
+				if (item.Value.HasTag(p1))
 				{
 					m_taskList4Stop.Add(item.Value);
 				}
 			}
-			else if (!item.Value.HasTag(_1))
+			else if (!item.Value.HasTag(p1))
 			{
 				m_taskList4Stop.Add(item.Value);
 			}
@@ -606,53 +606,53 @@ public class UIManager
 		m_taskList4Stop.Clear();
 	}
 
-	public void RegisterUITaskWithGroup(string _1, TypeDNName _1, int _1, string _1 = null)
+	public void RegisterUITaskWithGroup(string p1, TypeDNName p2, int p3, string p4 = null)
 	{
-		if (!m_uiTaskRegDict.TryGetValue(_1, out var value))
+		if (!m_uiTaskRegDict.TryGetValue(p1, out var value))
 		{
 			value = new UITaskRegItem();
-			m_uiTaskRegDict.Add(_1, value);
+			m_uiTaskRegDict.Add(p1, value);
 		}
-		value.m_taskName = _1;
-		value.m_taskTypeDnName = _1;
-		value.m_taskGroup = _1;
-		value.m_luaModuleName = _1;
+		value.m_taskName = p1;
+		value.m_taskTypeDnName = p2;
+		value.m_taskGroup = p3;
+		value.m_luaModuleName = p4;
 	}
 
-	public void RegisterUITaskTag(string _1, string _1)
+	public void RegisterUITaskTag(string p1, string p2)
 	{
-		if (!m_uiTaskRegDict.TryGetValue(_1, out var value))
+		if (!m_uiTaskRegDict.TryGetValue(p1, out var value))
 		{
 			value = new UITaskRegItem();
-			value.m_taskName = _1;
-			m_uiTaskRegDict.Add(_1, value);
+			value.m_taskName = p1;
+			m_uiTaskRegDict.Add(p1, value);
 			Debug.LogWarning("<color=red>UIManager::RegisterUITaskTag-Not Find UITaskRegItem, Get A New !</color>");
 		}
 		else if (value.m_tagList != null)
 		{
-			value.m_tagList.Add(_1);
+			value.m_tagList.Add(p2);
 		}
 		else
 		{
 			value.m_tagList = new List<string>();
-			value.m_tagList.Add(_1);
+			value.m_tagList.Add(p2);
 		}
 	}
 
-	public void SetUITaskGroupConflict(uint _1, uint _1)
+	public void SetUITaskGroupConflict(uint p1, uint p2)
 	{
-		if (_1 != _1)
+		if (p1 != p2)
 		{
-			while (m_uiTaskGroupConflictList.Count < _1 + 1)
+			while (m_uiTaskGroupConflictList.Count < p1 + 1)
 			{
 				m_uiTaskGroupConflictList.Add(new List<int>());
 			}
-			while (m_uiTaskGroupConflictList.Count < _1 + 1)
+			while (m_uiTaskGroupConflictList.Count < p2 + 1)
 			{
 				m_uiTaskGroupConflictList.Add(new List<int>());
 			}
-			m_uiTaskGroupConflictList.get_Item((int)_1).Add((int)_1);
-			m_uiTaskGroupConflictList.get_Item((int)_1).Add((int)_1);
+			m_uiTaskGroupConflictList.get_Item((int)p1).Add((int)p2);
+			m_uiTaskGroupConflictList.get_Item((int)p2).Add((int)p1);
 		}
 	}
 
@@ -670,57 +670,57 @@ public class UIManager
 		return m_globalUIInputBlockDict.Count == 0;
 	}
 
-	public void GlobalUIInputEnable(string _1, bool _1)
+	public void GlobalUIInputEnable(string p1, bool p2)
 	{
 		int value2;
-		if (_1)
+		if (p2)
 		{
-			if (m_globalUIInputBlockDict.TryGetValue(_1, out var value))
+			if (m_globalUIInputBlockDict.TryGetValue(p1, out var value))
 			{
 				if (value == 1)
 				{
-					m_globalUIInputBlockDict.Remove(_1);
-					Debug.Log($"UITaskBase::GlobalUIInputEnable, enableInput ,srcName = {_1}, count = 0");
+					m_globalUIInputBlockDict.Remove(p1);
+					Debug.Log($"UITaskBase::GlobalUIInputEnable, enableInput ,srcName = {p1}, count = 0");
 				}
 				else
 				{
-					m_globalUIInputBlockDict.set_Item(_1, value - 1);
-					Debug.Log($"UITaskBase::GlobalUIInputEnable, enableInput, srcName = {_1}, count = {(value - 1).ToString()}");
+					m_globalUIInputBlockDict.set_Item(p1, value - 1);
+					Debug.Log($"UITaskBase::GlobalUIInputEnable, enableInput, srcName = {p1}, count = {(value - 1).ToString()}");
 				}
 			}
 		}
-		else if (m_globalUIInputBlockDict.TryGetValue(_1, out value2))
+		else if (m_globalUIInputBlockDict.TryGetValue(p1, out value2))
 		{
-			m_globalUIInputBlockDict.set_Item(_1, value2 + 1);
-			Debug.Log($"UITaskBase::GlobalUIInputEnable, disableInput, srcName = {_1}, count = {(value2 + 1).ToString()}");
+			m_globalUIInputBlockDict.set_Item(p1, value2 + 1);
+			Debug.Log($"UITaskBase::GlobalUIInputEnable, disableInput, srcName = {p1}, count = {(value2 + 1).ToString()}");
 		}
 		else
 		{
-			m_globalUIInputBlockDict.set_Item(_1, 1);
-			Debug.Log($"UITaskBase::GlobalUIInputEnable, disableInput, srcName = {_1}, count = 1");
+			m_globalUIInputBlockDict.set_Item(p1, 1);
+			Debug.Log($"UITaskBase::GlobalUIInputEnable, disableInput, srcName = {p1}, count = 1");
 		}
 		SceneManager.Instance.EnableEventSystem(IsGlobalUIInputEnable());
 	}
 
-	public void GlobalUIInputBlockClear(string _1)
+	public void GlobalUIInputBlockClear(string p1)
 	{
-		m_globalUIInputBlockDict.Remove(_1);
+		m_globalUIInputBlockDict.Remove(p1);
 		SceneManager.Instance.EnableEventSystem(IsGlobalUIInputEnable());
 	}
 
 	public void GlobalUIInputClearForReLogin()
 	{
 		m_globalUIInputBlockDict.Clear();
-		SceneManager.Instance.EnableEventSystem(_1: true);
+		SceneManager.Instance.EnableEventSystem(p1: true);
 	}
 
-	public void GlobalUIInputBlockForTicks(int _1)
+	public void GlobalUIInputBlockForTicks(int p1)
 	{
-		GlobalUIInputEnable(GetType().Name, _1: false);
+		GlobalUIInputEnable(GetType().Name, p2: false);
 		m_delayExecHelper.DelayExec(() =>
 		{
-			GlobalUIInputEnable(GetType().Name, _1: true);
-		}, _1, (uint)Timer.m_currTick);
+			GlobalUIInputEnable(GetType().Name, p2: true);
+		}, p1, (uint)Timer.m_currTick);
 	}
 
 	public void Tick()
@@ -763,7 +763,7 @@ public class UIManager
 		foreach (KeyValuePair<string, UITaskBase> item in m_uiTaskDict)
 		{
 			UITaskBase task = item.Value;
-			if (task.IsNeedPauseTimeOut && task.State == Task.TaskState.Paused && task.PauseStartTime <= dateTime && m_uiIntentStack.Find((UIIntent uIIntent) => uIIntent.TargetTaskName == task.Name) == null)
+			if (task.IsNeedPauseTimeOut && task.State == Task.TaskState.Paused && task.PauseStartTime <= dateTime && m_uiIntentStack.Find((UIIntent p1) => p1.TargetTaskName == task.Name) == null)
 			{
 				m_taskList4Stop.Add(item.Value);
 			}
@@ -803,11 +803,11 @@ public class UIManager
 		m_nextPrintBlockStateTime = Timer.m_currTime.AddMilliseconds(15000.0);
 	}
 
-	public bool StartFullScreenAction(Action _1, Action<Action> _1, FullScreenActionPriority _1)
+	public bool StartFullScreenAction(Action p1, Action<Action> p2, FullScreenActionPriority p3)
 	{
 		if (m_inFullScreenAction)
 		{
-			if (m_currFullScreenActionPriority > _1)
+			if (m_currFullScreenActionPriority > p3)
 			{
 				return false;
 			}
@@ -817,14 +817,14 @@ public class UIManager
 			}
 			m_currFullScreenActionOnInterrupt(() =>
 			{
-				StartFullScreenAction(_1, _1, _1);
+				StartFullScreenAction(p1, p2, p3);
 			});
 			return true;
 		}
 		m_inFullScreenAction = true;
-		m_currFullScreenActionPriority = _1;
-		m_currFullScreenActionOnInterrupt = _1;
-		_1();
+		m_currFullScreenActionPriority = p3;
+		m_currFullScreenActionOnInterrupt = p2;
+		p1();
 		return true;
 	}
 
@@ -840,20 +840,20 @@ public class UIManager
 		m_currFullScreenActionOnInterrupt = null;
 	}
 
-	public void RegisterUIAction(UIActionQueueItem _1)
+	public void RegisterUIAction(UIActionQueueItem p1)
 	{
-		m_uiActionQueue.Add(_1);
-		if (_1.m_waitTimeOut != 0)
+		m_uiActionQueue.Add(p1);
+		if (p1.m_waitTimeOut != 0)
 		{
-			_1.m_waitTimeOutTime = Timer.m_currTime.AddMilliseconds(_1.m_waitTimeOut);
+			p1.m_waitTimeOutTime = Timer.m_currTime.AddMilliseconds(p1.m_waitTimeOut);
 		}
 		m_uiActionQueue.Sort(UIActionQueueComparsion);
 		UpdateBlockGlobalUIInputForActionQueue();
 	}
 
-	public void UnregisterUIAction(UIActionQueueItem _1)
+	public void UnregisterUIAction(UIActionQueueItem p1)
 	{
-		if (m_uiActionQueue.Remove(_1))
+		if (m_uiActionQueue.Remove(p1))
 		{
 			UpdateBlockGlobalUIInputForActionQueue();
 		}
@@ -928,7 +928,7 @@ public class UIManager
 						m_currRuningUIAction.m_cbOnStart();
 						if (m_currRuningUIAction != null && m_currRuningUIAction.m_blockGlobalUIInputForProcessing)
 						{
-							GlobalUIInputEnable(m_currRuningUIAction.ToString(), _1: false);
+							GlobalUIInputEnable(m_currRuningUIAction.ToString(), p2: false);
 						}
 						break;
 					}
@@ -941,16 +941,16 @@ public class UIManager
 		}
 	}
 
-	protected void OnUIActionEnd(UIActionQueueItem _1)
+	protected void OnUIActionEnd(UIActionQueueItem p1)
 	{
-		if (m_currRuningUIAction == _1)
+		if (m_currRuningUIAction == p1)
 		{
 			m_currRuningUIAction = null;
 			m_currRuningUIActionTimeOut = null;
 		}
-		if (_1.m_blockGlobalUIInputForProcessing)
+		if (p1.m_blockGlobalUIInputForProcessing)
 		{
-			GlobalUIInputEnable(_1.ToString(), _1: true);
+			GlobalUIInputEnable(p1.ToString(), p2: true);
 		}
 		UpdateBlockGlobalUIInputForActionQueue();
 	}
@@ -969,30 +969,30 @@ public class UIManager
 		if (flag && !m_blockGlobalUIInputForWaitingItem)
 		{
 			m_blockGlobalUIInputForWaitingItem = true;
-			GlobalUIInputEnable("UpdateBlockGlobalUIInputForActionQueue", _1: false);
+			GlobalUIInputEnable("UpdateBlockGlobalUIInputForActionQueue", p2: false);
 		}
 		else if (!flag && m_blockGlobalUIInputForWaitingItem)
 		{
 			m_blockGlobalUIInputForWaitingItem = false;
-			GlobalUIInputEnable("UpdateBlockGlobalUIInputForActionQueue", _1: true);
+			GlobalUIInputEnable("UpdateBlockGlobalUIInputForActionQueue", p2: true);
 		}
 		bool flag2 = m_currRuningUIAction != null && m_currRuningUIAction.m_ignoreBlockGlobalUIInputForWaitingInProcessing;
 		if (m_blockGlobalUIInputForWaitingItem & flag2)
 		{
 			m_blockGlobalUIInputForWaitingItem = false;
-			GlobalUIInputEnable("UpdateBlockGlobalUIInputForActionQueue", _1: true);
+			GlobalUIInputEnable("UpdateBlockGlobalUIInputForActionQueue", p2: true);
 		}
 	}
 
-	public bool IsUIActionQueueItemExist(string _1)
+	public bool IsUIActionQueueItemExist(string p1)
 	{
-		if (m_currRuningUIAction != null && m_currRuningUIAction.m_name == _1)
+		if (m_currRuningUIAction != null && m_currRuningUIAction.m_name == p1)
 		{
 			return true;
 		}
 		foreach (UIActionQueueItem item in m_uiActionQueue)
 		{
-			if (item.m_name == _1)
+			if (item.m_name == p1)
 			{
 				return true;
 			}
@@ -1000,13 +1000,13 @@ public class UIManager
 		return false;
 	}
 
-	private static int UIActionQueueComparsion(UIActionQueueItem _1, UIActionQueueItem _1)
+	private static int UIActionQueueComparsion(UIActionQueueItem p1, UIActionQueueItem p2)
 	{
-		if (_1.m_priority < _1.m_priority)
+		if (p1.m_priority < p2.m_priority)
 		{
 			return -1;
 		}
-		if (_1.m_priority == _1.m_priority)
+		if (p1.m_priority == p2.m_priority)
 		{
 			return 0;
 		}

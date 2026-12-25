@@ -39,17 +39,17 @@ public class UnRealSeaMiniGameAchievementUIController : UIControllerBase
 
 	public event Action<int> EventOnRewardBtnClick;
 
-	public void UpdateView(List<ILBGamePlayerProcessingMissionBase> _1, List<int> _1)
+	public void UpdateView(List<ILBGamePlayerProcessingMissionBase> p1, List<int> p2)
 	{
 		m_achievementItemPool.ReleaseAll();
 		m_completedCanRewardMissions.Clear();
 		m_processingMissions.Clear();
 		m_completedMissionInfos.Clear();
-		foreach (ILBGamePlayerProcessingMissionBase item in _1)
+		foreach (ILBGamePlayerProcessingMissionBase item in p1)
 		{
-			if (item._0024tHe() || !item._0024RHe().IsClientHide)
+			if (item._0024ije() || !item._0024Gje().IsClientHide)
 			{
-				if (item._0024tHe())
+				if (item._0024ije())
 				{
 					m_completedCanRewardMissions.Add(item);
 				}
@@ -59,7 +59,7 @@ public class UnRealSeaMiniGameAchievementUIController : UIControllerBase
 				}
 			}
 		}
-		foreach (int item2 in _1)
+		foreach (int item2 in p2)
 		{
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item2);
 			if (configDataMissionInfo != null && configDataMissionInfo.MissionType == MissionType.MissionType_ShilipoGame)
@@ -82,47 +82,47 @@ public class UnRealSeaMiniGameAchievementUIController : UIControllerBase
 		AddMissionByConfigInfo(m_completedMissionInfos);
 	}
 
-	private void AddMissionByMissionInfo(List<ILBGamePlayerProcessingMissionBase> _1)
+	private void AddMissionByMissionInfo(List<ILBGamePlayerProcessingMissionBase> p1)
 	{
-		foreach (ILBGamePlayerProcessingMissionBase item in _1)
+		foreach (ILBGamePlayerProcessingMissionBase item in p1)
 		{
 			CreateAchievementItemUI(item).transform.SetParent(m_scrollViewContent.transform);
 		}
 	}
 
-	private void AddMissionByConfigInfo(List<ConfigDataMissionInfo> _1)
+	private void AddMissionByConfigInfo(List<ConfigDataMissionInfo> p1)
 	{
-		foreach (ConfigDataMissionInfo item in _1)
+		foreach (ConfigDataMissionInfo item in p1)
 		{
 			CreateAchievementItemUI(item).transform.SetParent(m_scrollViewContent.transform);
 		}
 	}
 
-	private UnRealSeaMiniGameAchievementItemUIController CreateAchievementItemUI(ILBGamePlayerProcessingMissionBase _1)
+	private UnRealSeaMiniGameAchievementItemUIController CreateAchievementItemUI(ILBGamePlayerProcessingMissionBase p1)
 	{
 		UnRealSeaMiniGameAchievementItemUIController component = m_achievementItemPool.Fetch().obj.GetComponent<UnRealSeaMiniGameAchievementItemUIController>();
-		component.UpdateView(_1);
+		component.UpdateView(p1);
 		component.m_goToButton.OnClick.RemoveAllListeners();
 		component.m_goToButton.OnClick.AddListener(() =>
 		{
 			if (EventOnRewardBtnClick != null)
 			{
-				EventOnRewardBtnClick(_1._0024SHe());
+				EventOnRewardBtnClick(p1._0024Hje());
 			}
 		});
 		return component;
 	}
 
-	private UnRealSeaMiniGameAchievementItemUIController CreateAchievementItemUI(ConfigDataMissionInfo _1)
+	private UnRealSeaMiniGameAchievementItemUIController CreateAchievementItemUI(ConfigDataMissionInfo p1)
 	{
 		UnRealSeaMiniGameAchievementItemUIController component = m_achievementItemPool.Fetch().obj.GetComponent<UnRealSeaMiniGameAchievementItemUIController>();
-		component.UpdateView(_1);
+		component.UpdateView(p1);
 		component.m_goToButton.OnClick.RemoveAllListeners();
 		component.m_goToButton.OnClick.AddListener(() =>
 		{
 			if (EventOnRewardBtnClick != null)
 			{
-				EventOnRewardBtnClick(_1.ID);
+				EventOnRewardBtnClick(p1.ID);
 			}
 		});
 		return component;
@@ -137,10 +137,10 @@ public class UnRealSeaMiniGameAchievementUIController : UIControllerBase
 	private void InitAchievementItemPool()
 	{
 		m_achievementItemPool = gameObject.AddComponent<GameObjectPool>();
-		m_missionItemPrefab.SetActiveSafely(_1: true);
+		m_missionItemPrefab.SetActiveSafely(p2: true);
 		GameObjectUtility.AddControllerToGameObject<UnRealSeaMiniGameAchievementItemUIController>(m_missionItemPrefab).InitController();
 		m_achievementItemPool.Init(m_missionItemPrefab);
-		m_missionItemPrefab.SetActiveSafely(_1: false);
+		m_missionItemPrefab.SetActiveSafely(p2: false);
 		Debug.Log("初始化成就UI池");
 	}
 }

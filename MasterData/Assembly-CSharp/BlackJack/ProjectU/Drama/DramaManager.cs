@@ -32,23 +32,23 @@ public class DramaManager : MonoSingleton<DramaManager>
 		return DramaTimelineActor.Create();
 	}
 
-	public bool Register(DramaTimeline _1)
+	public bool Register(DramaTimeline p1)
 	{
-		if (m_timelineMap.ContainsKey(_1.Id))
+		if (m_timelineMap.ContainsKey(p1.Id))
 		{
 			return false;
 		}
-		m_timelineMap.set_Item(_1.Id, _1);
-		m_timelineList.Add(_1);
+		m_timelineMap.set_Item(p1.Id, p1);
+		m_timelineList.Add(p1);
 		return true;
 	}
 
-	public void UnRegister(DramaTimelineTaskBase _1)
+	public void UnRegister(DramaTimelineTaskBase p1)
 	{
-		if (m_timelineMap.ContainsKey(_1.Id))
+		if (m_timelineMap.ContainsKey(p1.Id))
 		{
-			m_timelineList.Remove(m_timelineMap.get_Item(_1.Id));
-			m_timelineMap.Remove(_1.Id);
+			m_timelineList.Remove(m_timelineMap.get_Item(p1.Id));
+			m_timelineMap.Remove(p1.Id);
 		}
 	}
 
@@ -59,30 +59,30 @@ public class DramaManager : MonoSingleton<DramaManager>
 		return dummyTimelineId;
 	}
 
-	public void PlayTimeline(DramaTimeline _1, Action _1)
+	public void PlayTimeline(DramaTimeline p1, Action p2)
 	{
-		_1.Start(_1);
+		p1.Start(p2);
 	}
 
-	public DramaTimeline FindTimeline(ulong _1)
+	public DramaTimeline FindTimeline(ulong p1)
 	{
-		if (m_timelineMap.ContainsKey(_1))
+		if (m_timelineMap.ContainsKey(p1))
 		{
-			return m_timelineMap.get_Item(_1);
+			return m_timelineMap.get_Item(p1);
 		}
-		Debug.LogError("[DramaSystem]Timeline is not existed: " + _1);
+		Debug.LogError("[DramaSystem]Timeline is not existed: " + p1);
 		return null;
 	}
 
-	public void StopTimeline(ulong _1)
+	public void StopTimeline(ulong p1)
 	{
-		if (m_timelineMap.ContainsKey(_1))
+		if (m_timelineMap.ContainsKey(p1))
 		{
-			m_timelineMap.get_Item(_1).Stop();
+			m_timelineMap.get_Item(p1).Stop();
 		}
 		else
 		{
-			Debug.LogError("[DramaSystem]Timeline is not existed: " + _1);
+			Debug.LogError("[DramaSystem]Timeline is not existed: " + p1);
 		}
 	}
 
@@ -128,8 +128,8 @@ public class DramaManager : MonoSingleton<DramaManager>
 		m_timelineList4TickLoop.Clear();
 	}
 
-	public DramaBase FindDramaBase(ulong _1, string _1)
+	public DramaBase FindDramaBase(ulong p1, string p2)
 	{
-		return FindTimeline(_1)?.FindDramaBase(_1);
+		return FindTimeline(p1)?.FindDramaBase(p2);
 	}
 }

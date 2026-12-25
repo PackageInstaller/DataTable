@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using BlackJack.BJFramework.Runtime;
+using BlackJack.BJFramework.Runtime.TaskNs;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Common;
@@ -9,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).Name)
+public class CrosswordMapUITask(string p1) : UITask(typeof(CrosswordMapUITask).Name)
 {
 	public class WordInsInfo
 	{
@@ -29,17 +30,17 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 
 		public int BelongLevelId => m_belongLevelId;
 
-		public WordInsInfo(int _1, int _1, bool _1)
+		public WordInsInfo(int p1, int p2, bool p3)
 		{
 			m_index = -1;
-			m_wordId = _1;
-			m_unlock = _1;
-			m_belongLevelId = _1;
+			m_wordId = p1;
+			m_unlock = p3;
+			m_belongLevelId = p2;
 		}
 
-		public void SetIndex(int _1)
+		public void SetIndex(int p1)
 		{
-			m_index = _1;
+			m_index = p1;
 		}
 	}
 
@@ -103,12 +104,12 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CrosswordMapUITask StartUITask(UIIntent _1, int _1, int _1, Action<bool> _1)
+	public static CrosswordMapUITask StartUITask(UIIntent p1, int p2, int p3, Action<bool> p4)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CrosswordMapUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_ActivityId, _1);
-		uIIntentReturnable.SetParam(ParamKey_MapId, _1);
-		CrosswordMapUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as CrosswordMapUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CrosswordMapUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_ActivityId, p2);
+		uIIntentReturnable.SetParam(ParamKey_MapId, p3);
+		CrosswordMapUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p4) as CrosswordMapUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start CrosswordMapUITask failed.");
@@ -116,22 +117,22 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -197,7 +198,7 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 			}
 			foreach (int defaultUnlockWord in ConfigDataLoader.Instance.GetConfigDataCrosswordMapInfo(m_mapId).DefaultUnlockWordList)
 			{
-				m_allWordIdList.Add(new WordInsInfo(defaultUnlockWord, 0, _1: true));
+				m_allWordIdList.Add(new WordInsInfo(defaultUnlockWord, 0, p3: true));
 			}
 			foreach (ConfigDataCrosswordLevelInfo value2 in ConfigDataLoader.Instance.GetAllConfigDataCrosswordLevelInfo().Values)
 			{
@@ -207,9 +208,9 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 				}
 				foreach (CrosswordUnlockInfo unlockWord in value2.UnlockWordList)
 				{
-					bool flag = GameStaticVar.gamePlayer._0024wJd(unlockWord.AchieveId);
-					m_allWordIdList.Add(new WordInsInfo(unlockWord.Word1, value2.ID, flag));
-					m_allWordIdList.Add(new WordInsInfo(unlockWord.Word2, value2.ID, flag));
+					bool p = GameStaticVar.gamePlayer._0024yKd(unlockWord.AchieveId);
+					m_allWordIdList.Add(new WordInsInfo(unlockWord.Word1, value2.ID, p));
+					m_allWordIdList.Add(new WordInsInfo(unlockWord.Word2, value2.ID, p));
 				}
 			}
 			m_allWordIdList.Sort((WordInsInfo wordInsInfo, WordInsInfo wordInsInfo2) =>
@@ -300,8 +301,8 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 		m_compAnswerNodeInfoList.Clear();
 		foreach (ConfigDataCrosswordAnswerInfo answerInfo2 in m_answerInfoList)
 		{
+			bool flag = true;
 			bool flag2 = true;
-			bool flag3 = true;
 			List<CrosswordAnswerInfo> list2 = new List<CrosswordAnswerInfo>();
 			foreach (CrosswordAnswerInfo answer2 in answerInfo2.AnswerList)
 			{
@@ -314,20 +315,20 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 				CrosswordAnswerInfo answerNodeInfo3 = GetAnswerNodeInfo(answer2.PosX, answer2.PosY);
 				if (answerNodeInfo3 == null || answerNodeInfo3.WordId < 0 || m_allWordIdList.get_Item(answerNodeInfo3.WordId).WordId != answer2.WordId)
 				{
-					flag2 = false;
+					flag = false;
 				}
 				if (answerNodeInfo3 == null || answerNodeInfo3.WordId < 0)
 				{
-					flag3 = false;
+					flag2 = false;
 				}
 				list2.Add(answerNodeInfo3);
 			}
-			if (flag2)
+			if (flag)
 			{
 				m_rightNodeInfoList.AddRange(list2);
 				m_rightAnswerIdList.Add(answerInfo2.ID);
 			}
-			if (flag3)
+			if (flag2)
 			{
 				m_compAnswerNodeInfoList.AddRange(list2);
 			}
@@ -373,7 +374,7 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
@@ -385,7 +386,7 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 			return;
 		}
 		CrosswordAnswerCompNetTask crosswordAnswerCompNetTask = new CrosswordAnswerCompNetTask(m_mapId, m_rightAnswerIdList);
-		crosswordAnswerCompNetTask.EventOnStop += delegate
+		crosswordAnswerCompNetTask.EventOnStop += (Task p1) =>
 		{
 			if (m_mainCtrl != null)
 			{
@@ -414,35 +415,35 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 		LocalUserConfig.Instance.Save();
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CrosswordMapUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CrosswordMapUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Crossword);
 	}
 
-	private void OnWordDicPanelCloseButtonClick(UIControllerBase _1)
+	private void OnWordDicPanelCloseButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CrosswordMapUITask.OnWordDicPanelCloseButtonClick");
 		if (m_draggingIndex == -1 && !IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.SaveAnswerInfo))
 		{
-			m_mainCtrl.ShowOrCloseDicPanel(false, false);
+			m_mainCtrl.ShowOrCloseDicPanel(p1: false, p2: false);
 		}
 	}
 
-	private void OnRewardPanelButtonClick(UIControllerBase _1)
+	private void OnRewardPanelButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CrosswordMapUITask.OnRewardPanelButtonClick");
-		if (!CrosswordUtil.IsRewardPanelOpen(_1: true))
+		if (!CrosswordUtil.IsRewardPanelOpen(p1: true))
 		{
 			return;
 		}
@@ -455,17 +456,17 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 		});
 	}
 
-	private void OnNodeItemClick(int _1)
+	private void OnNodeItemClick(int p1)
 	{
 		Debug.Log("CrosswordMapUITask.OnNodeItemClick");
-		m_selectNodeId = _1;
-		m_mainCtrl.ShowOrCloseDicPanel(_1: true, _1: false, _1);
+		m_selectNodeId = p1;
+		m_mainCtrl.ShowOrCloseDicPanel(p1: true, p2: false, p1);
 	}
 
-	private void OnDicItemClick(int _1)
+	private void OnDicItemClick(int p1)
 	{
 		Debug.Log("CrosswordMapUITask.OnDicItemClick");
-		if (m_selectNodeId == 0 || !CheckWordValid(_1))
+		if (m_selectNodeId == 0 || !CheckWordValid(p1))
 		{
 			return;
 		}
@@ -473,7 +474,7 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 		CrosswordAnswerInfo crosswordAnswerInfo = null;
 		foreach (CrosswordAnswerInfo rightNodeInfo in m_rightNodeInfoList)
 		{
-			if (rightNodeInfo.WordId == _1 || (rightNodeInfo.PosX == nodeConfig.PosX && rightNodeInfo.PosY == nodeConfig.PosY))
+			if (rightNodeInfo.WordId == p1 || (rightNodeInfo.PosX == nodeConfig.PosX && rightNodeInfo.PosY == nodeConfig.PosY))
 			{
 				crosswordAnswerInfo = rightNodeInfo;
 				break;
@@ -485,16 +486,16 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 			{
 				if (answerNodeInfo.PosX == nodeConfig.PosX && answerNodeInfo.PosY == nodeConfig.PosY)
 				{
-					if (answerNodeInfo.WordId == _1)
+					if (answerNodeInfo.WordId == p1)
 					{
 						answerNodeInfo.WordId = -1;
 					}
 					else
 					{
-						answerNodeInfo.WordId = _1;
+						answerNodeInfo.WordId = p1;
 					}
 				}
-				else if (answerNodeInfo.WordId == _1)
+				else if (answerNodeInfo.WordId == p1)
 				{
 					answerNodeInfo.WordId = -1;
 				}
@@ -516,32 +517,32 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 		}
 	}
 
-	private void OnWordDragStart(int _1)
+	private void OnWordDragStart(int p1)
 	{
 		Debug.Log("CrosswordMapUITask.OnWordDragStart");
-		if (CheckWordValid(_1))
+		if (CheckWordValid(p1))
 		{
-			m_draggingIndex = _1;
+			m_draggingIndex = p1;
 			StartUpdateView();
 		}
 	}
 
-	private void OnWordDragging(Vector2 _1)
+	private void OnWordDragging(Vector2 p1)
 	{
 		if (m_draggingIndex >= 0)
 		{
-			m_mainCtrl.UpdateDragItemPos(_1);
+			m_mainCtrl.UpdateDragItemPos(p1);
 		}
 	}
 
-	private void OnWordDragEnd(Vector2 _1)
+	private void OnWordDragEnd(Vector2 p1)
 	{
 		Debug.Log("CrosswordMapUITask.OnWordDragEnd");
 		if (m_draggingIndex < 0)
 		{
 			return;
 		}
-		CrosswordMapNodeItemUIController dragCrashItem = m_mainCtrl.GetDragCrashItem(_1);
+		CrosswordMapNodeItemUIController dragCrashItem = m_mainCtrl.GetDragCrashItem(p1);
 		ConfigDataCrosswordMapNodeInfo nodeConfig = ((dragCrashItem != null) ? ConfigDataLoader.Instance.GetConfigDataCrosswordMapNodeInfo(dragCrashItem.NodeId) : null);
 		CrosswordAnswerInfo crosswordAnswerInfo = null;
 		foreach (CrosswordAnswerInfo rightNodeInfo in m_rightNodeInfoList)
@@ -600,19 +601,19 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 		}
 	}
 
-	private bool CheckWordValid(int _1)
+	private bool CheckWordValid(int p1)
 	{
-		if (_1 < 0 || _1 >= m_allWordIdList.Count)
+		if (p1 < 0 || p1 >= m_allWordIdList.Count)
 		{
 			return false;
 		}
-		if (!m_allWordIdList.get_Item(_1).Unlock)
+		if (!m_allWordIdList.get_Item(p1).Unlock)
 		{
-			if (CrosswordUtil.IsLevelUnlock(m_allWordIdList.get_Item(_1).BelongLevelId))
+			if (CrosswordUtil.IsLevelUnlock(m_allWordIdList.get_Item(p1).BelongLevelId))
 			{
 				MessageBox.Show(StringTableId.StringTableId_CrosswordGetLockWordTip, () =>
 				{
-					CrosswordLevelUITask.StartUITask(m_currIntent, m_mapId, m_allWordIdList.get_Item(_1).BelongLevelId);
+					CrosswordLevelUITask.StartUITask(m_currIntent, m_mapId, m_allWordIdList.get_Item(p1).BelongLevelId);
 					Pause();
 				}, () =>
 				{
@@ -637,11 +638,11 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 		}, 1uL);
 	}
 
-	private CrosswordAnswerInfo GetAnswerNodeInfo(int _1, int _1)
+	private CrosswordAnswerInfo GetAnswerNodeInfo(int p1, int p2)
 	{
 		foreach (CrosswordAnswerInfo answerNodeInfo in m_answerNodeInfoList)
 		{
-			if (answerNodeInfo.PosX == _1 && answerNodeInfo.PosY == _1)
+			if (answerNodeInfo.PosX == p1 && answerNodeInfo.PosY == p2)
 			{
 				return answerNodeInfo;
 			}
@@ -649,11 +650,11 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 		return null;
 	}
 
-	private CrosswordAnswerInfo GetFixNodeInfo(int _1, int _1)
+	private CrosswordAnswerInfo GetFixNodeInfo(int p1, int p2)
 	{
 		foreach (CrosswordAnswerInfo fixedNodeInfo in m_fixedNodeInfoList)
 		{
-			if (fixedNodeInfo.PosX == _1 && fixedNodeInfo.PosY == _1)
+			if (fixedNodeInfo.PosX == p1 && fixedNodeInfo.PosY == p2)
 			{
 				return fixedNodeInfo;
 			}
@@ -661,9 +662,9 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 		return null;
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_activityId = uIIntentCustom.GetStructParam<int>(ParamKey_ActivityId);
 			m_mapId = uIIntentCustom.GetStructParam<int>(ParamKey_MapId);
@@ -678,13 +679,13 @@ public class CrosswordMapUITask(string _1) : UITask(typeof(CrosswordMapUITask).N
 	{
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

@@ -8,11 +8,11 @@ public class SendPVPLobbyRoomIgnoreCharReqNetTask : NetWorkTaskBase<SendPVPLobby
 
 	public List<int> HeroIds { get; private set; }
 
-	public SendPVPLobbyRoomIgnoreCharReqNetTask(int _1, List<int> _1)
+	public SendPVPLobbyRoomIgnoreCharReqNetTask(int p1, List<int> p2)
 	{
 		m_autoRetry = false;
-		RoomId = _1;
-		HeroIds = _1;
+		RoomId = p1;
+		HeroIds = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class SendPVPLobbyRoomIgnoreCharReqNetTask : NetWorkTaskBase<SendPVPLobby
 		m_playerContext.EventOnPVPLobbyRoomIgnoreCharAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

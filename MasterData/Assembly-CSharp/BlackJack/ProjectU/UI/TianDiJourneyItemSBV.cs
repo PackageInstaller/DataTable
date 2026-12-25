@@ -29,33 +29,33 @@ public class TianDiJourneyItemSBV : TianDiJourneyUIDetailItemBase
 	[AutoBind("./BorderImage/Text", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_scoreText;
 
-	public override void UpdateView(TianDiJourneyMilestoneItem _1)
+	public override void UpdateView(TianDiJourneyMilestoneItem p1)
 	{
-		UpdateTimeText(_1, m_timeTxt);
-		TianDiJourneyMilestoneItem_SelfBuildSectRecord tianDiJourneyMilestoneItem_SelfBuildSectRecord = _1 as TianDiJourneyMilestoneItem_SelfBuildSectRecord;
-		ConfigDataTianDiJourneyMilestoneTypeInfo configDataTianDiJourneyMilestoneTypeInfo = ConfigDataLoader.Instance.GetConfigDataTianDiJourneyMilestoneTypeInfo((int)_1.MilestoneItemType);
-		ConfigDataSelfBuildSectSeasonInfo configDataSelfBuildSectSeasonInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectSeasonInfo(_1.KeyId);
+		UpdateTimeText(p1, m_timeTxt);
+		TianDiJourneyMilestoneItem_SelfBuildSectRecord tianDiJourneyMilestoneItem_SelfBuildSectRecord = p1 as TianDiJourneyMilestoneItem_SelfBuildSectRecord;
+		ConfigDataTianDiJourneyMilestoneTypeInfo configDataTianDiJourneyMilestoneTypeInfo = ConfigDataLoader.Instance.GetConfigDataTianDiJourneyMilestoneTypeInfo((int)p1.MilestoneItemType);
+		ConfigDataSelfBuildSectSeasonInfo configDataSelfBuildSectSeasonInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectSeasonInfo(p1.KeyId);
 		if (configDataTianDiJourneyMilestoneTypeInfo != null)
 		{
-			m_nameText.text = ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey);
+			m_nameText.text = ConfigDataUtils._0024Shb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey);
 		}
-		switch (_1.MilestoneItemType)
+		switch (p1.MilestoneItemType)
 		{
 		case TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_SelfBuildSect_SeasonStart:
 			m_openObj.SetActive(value: true);
 			m_rankObj.SetActive(value: false);
-			m_rankingText.transform.parent.SetActiveSafely(_1: false);
+			m_rankingText.transform.parent.SetActiveSafely(p2: false);
 			m_seasonIndexText.text = ((configDataSelfBuildSectSeasonInfo != null) ? configDataSelfBuildSectSeasonInfo.PlayOffSeasonNum.ToString() : string.Empty);
 			break;
 		case TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_SelfBuildSect_SeasonEnd:
 			m_openObj.SetActive(value: false);
 			m_rankObj.SetActive(value: true);
-			m_rankingText.transform.parent.SetActiveSafely(_1: true);
+			m_rankingText.transform.parent.SetActiveSafely(p2: true);
 			if (tianDiJourneyMilestoneItem_SelfBuildSectRecord != null)
 			{
 				m_seasonIndexText.text = ((configDataSelfBuildSectSeasonInfo != null) ? configDataSelfBuildSectSeasonInfo.PlayOffSeasonNum.ToString() : string.Empty);
 				m_scoreText.text = tianDiJourneyMilestoneItem_SelfBuildSectRecord.Score.ToString();
-				m_rankingText.text = ((tianDiJourneyMilestoneItem_SelfBuildSectRecord.Rank <= 0 || tianDiJourneyMilestoneItem_SelfBuildSectRecord.Rank >= int.MaxValue) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotInRank) : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaRankNum), tianDiJourneyMilestoneItem_SelfBuildSectRecord.Rank.ToString()));
+				m_rankingText.text = ((tianDiJourneyMilestoneItem_SelfBuildSectRecord.Rank <= 0 || tianDiJourneyMilestoneItem_SelfBuildSectRecord.Rank >= int.MaxValue) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_NotInRank) : string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ArenaRankNum), tianDiJourneyMilestoneItem_SelfBuildSectRecord.Rank.ToString()));
 			}
 			break;
 		}

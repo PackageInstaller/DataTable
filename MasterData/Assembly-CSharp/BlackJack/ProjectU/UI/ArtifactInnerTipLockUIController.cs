@@ -14,10 +14,10 @@ public class ArtifactInnerTipLockUIController : UIControllerBase
 	[AutoBind("./LvNum/Text", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_text;
 
-	public void ShowItem(ConfigDataDivineWeaponEnhanceUnitInfo _1, bool _1)
+	public void ShowItem(ConfigDataDivineWeaponEnhanceUnitInfo p1, bool p2)
 	{
-		m_lvNum.SetToUIStateExtra(_1 ? "Normal" : "Red");
-		m_text.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_WeaponDivineTip1) + ConfigDataUtils._0024MGb(_1.NameStrKey);
+		m_lvNum.SetToUIStateExtra(p2 ? "Normal" : "Red");
+		m_text.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_WeaponDivineTip1) + ConfigDataUtils._0024Shb(p1.NameStrKey);
 	}
 
 	protected override void OnBindFiledsCompleted()

@@ -45,26 +45,26 @@ public class MaterialItemUIController : UIControllerBase
 		m_itemBtn.AddClickListener(OnItemIconLick);
 	}
 
-	public void FillInfo(int _1 = 0, int _1 = 0, bool _1 = true, bool _1 = false, bool _1 = false)
+	public void FillInfo(int p1 = 0, int p2 = 0, bool p3 = true, bool p4 = false, bool p5 = false)
 	{
-		m_itemId = _1;
-		m_itemCount = _1;
+		m_itemId = p1;
+		m_itemCount = p2;
 		m_itemType = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_itemId)?.ItemType ?? ItemType.ItemType_Unknow;
-		m_itemCountText.SetTextSafely(_1);
-		UIUtility.SetItemIcon(m_itemIcon, _1, m_itemType);
-		m_priorityTag.SetActiveSafely(_1);
-		m_zhuanshuTag.SetActiveSafely(_1);
-		if (!SpecificMaterialUtility.IsTimeLimitItem(m_itemId, out var _, out var _3))
+		m_itemCountText.SetTextSafely(p2);
+		UIUtility.SetItemIcon(m_itemIcon, p1, m_itemType);
+		m_priorityTag.SetActiveSafely(p4);
+		m_zhuanshuTag.SetActiveSafely(p5);
+		if (!SpecificMaterialUtility.IsTimeLimitItem(m_itemId, out var _, out var p7))
 		{
-			m_timeLimitState.SetActiveSafely(_1: false);
+			m_timeLimitState.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_timeLimitState.SetActiveSafely(_1: true);
-			m_timeLimitState.SetToUIStateExtra(_3);
+			m_timeLimitState.SetActiveSafely(p2: true);
+			m_timeLimitState.SetToUIStateExtra(p7);
 		}
-		m_availableState.SetToUIStateExtra(_1 ? "Normal" : "Grey");
-		m_desc.SetTextSafely(UIUtility.GetItemDesc(_1, m_itemType));
+		m_availableState.SetToUIStateExtra(p3 ? "Normal" : "Grey");
+		m_desc.SetTextSafely(UIUtility.GetItemDesc(p1, m_itemType));
 	}
 
 	private void OnItemIconLick()

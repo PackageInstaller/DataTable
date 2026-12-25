@@ -129,16 +129,16 @@ public sealed class ProFriendAidBattleInfo : IMessage<ProFriendAidBattleInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProFriendAidBattleInfo(ProFriendAidBattleInfo _1)
+	public ProFriendAidBattleInfo(ProFriendAidBattleInfo p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		UserName_ = _1.UserName_;
-		IsFriend_ = _1.IsFriend_;
-		CharInfo_ = ((_1.CharInfo_ != null) ? _1.CharInfo_.Clone() : null);
-		IsConfirm_ = _1.IsConfirm_;
-		HeadIcon_ = _1.HeadIcon_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		UserName_ = p1.UserName_;
+		IsFriend_ = p1.IsFriend_;
+		CharInfo_ = ((p1.CharInfo_ != null) ? p1.CharInfo_.Clone() : null);
+		IsConfirm_ = p1.IsConfirm_;
+		HeadIcon_ = p1.HeadIcon_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ProFriendAidBattleInfo : IMessage<ProFriendAidBattleInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProFriendAidBattleInfo);
+		return Equals(p1 as ProFriendAidBattleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProFriendAidBattleInfo _1)
+	public bool Equals(ProFriendAidBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (UserName != _1.UserName)
+		if (UserName != p1.UserName)
 		{
 			return false;
 		}
-		if (IsFriend != _1.IsFriend)
+		if (IsFriend != p1.IsFriend)
 		{
 			return false;
 		}
-		if (!object.Equals(CharInfo, _1.CharInfo))
+		if (!object.Equals(CharInfo, p1.CharInfo))
 		{
 			return false;
 		}
-		if (IsConfirm != _1.IsConfirm)
+		if (IsConfirm != p1.IsConfirm)
 		{
 			return false;
 		}
-		if (HeadIcon != _1.HeadIcon)
+		if (HeadIcon != p1.HeadIcon)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ProFriendAidBattleInfo : IMessage<ProFriendAidBattleInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (UserName.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(UserName);
+			p1.WriteRawTag(18);
+			p1.WriteString(UserName);
 		}
 		if (IsFriend)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsFriend);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsFriend);
 		}
 		if (CharInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(CharInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(CharInfo);
 		}
 		if (IsConfirm)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsConfirm);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsConfirm);
 		}
 		if (HeadIcon != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt64(HeadIcon);
+			p1.WriteRawTag(48);
+			p1.WriteInt64(HeadIcon);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,75 +307,75 @@ public sealed class ProFriendAidBattleInfo : IMessage<ProFriendAidBattleInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProFriendAidBattleInfo _1)
+	public void MergeFrom(ProFriendAidBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.UserId.Length != 0)
+		if (p1.UserId.Length != 0)
 		{
-			UserId = _1.UserId;
+			UserId = p1.UserId;
 		}
-		if (_1.UserName.Length != 0)
+		if (p1.UserName.Length != 0)
 		{
-			UserName = _1.UserName;
+			UserName = p1.UserName;
 		}
-		if (_1.IsFriend)
+		if (p1.IsFriend)
 		{
-			IsFriend = _1.IsFriend;
+			IsFriend = p1.IsFriend;
 		}
-		if (_1.CharInfo_ != null)
+		if (p1.CharInfo_ != null)
 		{
 			if (CharInfo_ == null)
 			{
 				CharInfo_ = new ProCharInstanceInfo();
 			}
-			CharInfo.MergeFrom(_1.CharInfo);
+			CharInfo.MergeFrom(p1.CharInfo);
 		}
-		if (_1.IsConfirm)
+		if (p1.IsConfirm)
 		{
-			IsConfirm = _1.IsConfirm;
+			IsConfirm = p1.IsConfirm;
 		}
-		if (_1.HeadIcon != 0L)
+		if (p1.HeadIcon != 0L)
 		{
-			HeadIcon = _1.HeadIcon;
+			HeadIcon = p1.HeadIcon;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 18u:
-				UserName = _1.ReadString();
+				UserName = p1.ReadString();
 				break;
 			case 24u:
-				IsFriend = _1.ReadBool();
+				IsFriend = p1.ReadBool();
 				break;
 			case 34u:
 				if (CharInfo_ == null)
 				{
 					CharInfo_ = new ProCharInstanceInfo();
 				}
-				_1.ReadMessage(CharInfo_);
+				p1.ReadMessage(CharInfo_);
 				break;
 			case 40u:
-				IsConfirm = _1.ReadBool();
+				IsConfirm = p1.ReadBool();
 				break;
 			case 48u:
-				HeadIcon = _1.ReadInt64();
+				HeadIcon = p1.ReadInt64();
 				break;
 			}
 		}

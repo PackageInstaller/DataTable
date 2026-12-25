@@ -20,7 +20,7 @@ public class SoulPackSetConfirmItem : UIControllerBase
 	[AutoBind("./CharImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_imgChr;
 
-	public void Show(long _1, int _1, CharacterDetailDataType _1)
+	public void Show(long p1, int p2, CharacterDetailDataType p3)
 	{
 		if (mItemCtrl == null)
 		{
@@ -34,10 +34,10 @@ public class SoulPackSetConfirmItem : UIControllerBase
 		if (mItemCtrl != null)
 		{
 			ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-			SoulItemInfo soulItemInfo = obj.GamePlayer._0024JhD<SoulItemInfo>(_1);
-			mItemCtrl.SetItemInfo(soulItemInfo, _1: false, _1);
-			IStaticActor staticActor = obj.GamePlayer._0024qmD(_1);
-			m_imgChr.sprite = AssetUtility.GetAsset<Sprite>(staticActor._0024Old().GetCharacterHeadIconPath(staticActor._0024NIC()));
+			SoulItemInfo p4 = obj.GamePlayer._0024LiD<SoulItemInfo>(p1);
+			mItemCtrl.SetItemInfo(p4, p2: false, p3);
+			IStaticActor staticActor = obj.GamePlayer._0024snD(p2);
+			m_imgChr.sprite = AssetUtility.GetAsset<Sprite>(staticActor._0024Qmd().GetCharacterHeadIconPath(staticActor._0024JJC()));
 		}
 	}
 }

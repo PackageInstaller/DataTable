@@ -54,12 +54,12 @@ public sealed class ProTaiWuXiShuaiBattleCalcResult : IMessage<ProTaiWuXiShuaiBa
 	}
 
 	[DebuggerNonUserCode]
-	public ProTaiWuXiShuaiBattleCalcResult(ProTaiWuXiShuaiBattleCalcResult _1)
+	public ProTaiWuXiShuaiBattleCalcResult(ProTaiWuXiShuaiBattleCalcResult p1)
 		: this()
 	{
-		SettlementResult_ = ((_1.SettlementResult_ != null) ? _1.SettlementResult_.Clone() : null);
-		SelfCricketUids_ = _1.SelfCricketUids_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SettlementResult_ = ((p1.SettlementResult_ != null) ? p1.SettlementResult_.Clone() : null);
+		SelfCricketUids_ = p1.SelfCricketUids_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProTaiWuXiShuaiBattleCalcResult : IMessage<ProTaiWuXiShuaiBa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTaiWuXiShuaiBattleCalcResult);
+		return Equals(p1 as ProTaiWuXiShuaiBattleCalcResult);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTaiWuXiShuaiBattleCalcResult _1)
+	public bool Equals(ProTaiWuXiShuaiBattleCalcResult p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(SettlementResult, _1.SettlementResult))
+		if (!object.Equals(SettlementResult, p1.SettlementResult))
 		{
 			return false;
 		}
-		if (!SelfCricketUids_.Equals(_1.SelfCricketUids_))
+		if (!SelfCricketUids_.Equals(p1.SelfCricketUids_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProTaiWuXiShuaiBattleCalcResult : IMessage<ProTaiWuXiShuaiBa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SettlementResult_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(SettlementResult);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(SettlementResult);
 		}
-		SelfCricketUids_.WriteTo(_1, _repeated_SelfCricketUids_codec);
+		SelfCricketUids_.WriteTo(p1, _repeated_SelfCricketUids_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,45 +150,45 @@ public sealed class ProTaiWuXiShuaiBattleCalcResult : IMessage<ProTaiWuXiShuaiBa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTaiWuXiShuaiBattleCalcResult _1)
+	public void MergeFrom(ProTaiWuXiShuaiBattleCalcResult p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.SettlementResult_ != null)
+		if (p1.SettlementResult_ != null)
 		{
 			if (SettlementResult_ == null)
 			{
 				SettlementResult_ = new ProTaiWuXiShuaiBattleSettlementResult();
 			}
-			SettlementResult.MergeFrom(_1.SettlementResult);
+			SettlementResult.MergeFrom(p1.SettlementResult);
 		}
-		SelfCricketUids_.Add(_1.SelfCricketUids_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		SelfCricketUids_.Add(p1.SelfCricketUids_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (SettlementResult_ == null)
 				{
 					SettlementResult_ = new ProTaiWuXiShuaiBattleSettlementResult();
 				}
-				_1.ReadMessage(SettlementResult_);
+				p1.ReadMessage(SettlementResult_);
 				break;
 			case 16u:
 			case 18u:
-				SelfCricketUids_.AddEntriesFrom(_1, _repeated_SelfCricketUids_codec);
+				SelfCricketUids_.AddEntriesFrom(p1, _repeated_SelfCricketUids_codec);
 				break;
 			}
 		}

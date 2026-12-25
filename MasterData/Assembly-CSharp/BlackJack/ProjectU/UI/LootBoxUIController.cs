@@ -30,47 +30,47 @@ public class LootBoxUIController : UIControllerBase
 		SetButtonClickListener("m_returnBtn", OnReturnBtnClicked);
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		_1.AddComponent(GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(_1.obj));
+		p1.AddComponent(GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(p1.obj));
 	}
 
-	public void UpdateView(List<ItemInfo> _1)
+	public void UpdateView(List<ItemInfo> p1)
 	{
-		m_stateCtrl.SetToUIStateExtra("Open", false, false);
+		m_stateCtrl.SetToUIStateExtra("Open", p2: false, p3: false);
 		m_pool.ReleaseAll();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p1.Count; i++)
 			{
 				CommonItemIconUIController commonItemIconUIController = m_pool.FetchComponent<CommonItemIconUIController>();
-				commonItemIconUIController.SetItemInfo(_1.get_Item(i), _1.get_Item(i).Count > 0);
+				commonItemIconUIController.SetItemInfo(p1.get_Item(i), p1.get_Item(i).Count > 0);
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}
 		}
 	}
 
-	public void UpdateView(List<BagItem> _1)
+	public void UpdateView(List<BagItem> p1)
 	{
-		m_stateCtrl.SetToUIStateExtra("Open", false, false);
+		m_stateCtrl.SetToUIStateExtra("Open", p2: false, p3: false);
 		m_pool.ReleaseAll();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p1.Count; i++)
 			{
 				CommonItemIconUIController commonItemIconUIController = m_pool.FetchComponent<CommonItemIconUIController>();
-				commonItemIconUIController.SetItemInfo(_1.get_Item(i), _1.get_Item(i).m_count > 0);
+				commonItemIconUIController.SetItemInfo(p1.get_Item(i), p1.get_Item(i).m_count > 0);
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}
 		}
 	}
 
-	private void OnReturnBtnClicked(UIControllerBase _1)
+	private void OnReturnBtnClicked(UIControllerBase p1)
 	{
-		m_stateCtrl.SetToUIStateExtra("Close", _1: false, _1: false, OnCloseAnimFinished);
+		m_stateCtrl.SetToUIStateExtra("Close", p2: false, p3: false, OnCloseAnimFinished);
 	}
 
-	private void OnCloseAnimFinished(bool _1)
+	private void OnCloseAnimFinished(bool p1)
 	{
 		if (actionOnReturnBtnClicked != null)
 		{

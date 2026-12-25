@@ -16,15 +16,15 @@ public class FengShenTrainRecordEventTipUIController : UIControllerBase
 	[AutoBind("./Detail/ClickButton", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_backButton;
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
-		ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(_1);
+		ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(p1);
 		m_titleText.SetTextSafely(configDataFengShenTrainingInstructionInfo.Name);
 	}
 
-	public void ShowOrClosePanel(bool _1, bool _1)
+	public void ShowOrClosePanel(bool p1, bool p2)
 	{
-		m_stateController.SetToUIStateExtra(_1 ? "Show" : "Close", _1);
+		m_stateController.SetToUIStateExtra(p1 ? "Show" : "Close", p2);
 	}
 
 	public bool IsShowing()

@@ -104,7 +104,7 @@ public sealed class ConfigDataSBSectActorAiTacticInfo : IMessage<ConfigDataSBSec
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -119,7 +119,7 @@ public sealed class ConfigDataSBSectActorAiTacticInfo : IMessage<ConfigDataSBSec
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSBSectActorAiTacticInfo()
@@ -127,16 +127,16 @@ public sealed class ConfigDataSBSectActorAiTacticInfo : IMessage<ConfigDataSBSec
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSBSectActorAiTacticInfo(ConfigDataSBSectActorAiTacticInfo _1)
+	public ConfigDataSBSectActorAiTacticInfo(ConfigDataSBSectActorAiTacticInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BtName_ = _1.BtName_;
-		AiType_ = _1.AiType_;
-		AiTypeParam_ = _1.AiTypeParam_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BtName_ = p1.BtName_;
+		AiType_ = p1.AiType_;
+		AiTypeParam_ = p1.AiTypeParam_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -146,47 +146,47 @@ public sealed class ConfigDataSBSectActorAiTacticInfo : IMessage<ConfigDataSBSec
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSBSectActorAiTacticInfo);
+		return Equals(p1 as ConfigDataSBSectActorAiTacticInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSBSectActorAiTacticInfo _1)
+	public bool Equals(ConfigDataSBSectActorAiTacticInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BtName != _1.BtName)
+		if (BtName != p1.BtName)
 		{
 			return false;
 		}
-		if (AiType != _1.AiType)
+		if (AiType != p1.AiType)
 		{
 			return false;
 		}
-		if (!AiTypeParam_.Equals(_1.AiTypeParam_))
+		if (!AiTypeParam_.Equals(p1.AiTypeParam_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -228,37 +228,37 @@ public sealed class ConfigDataSBSectActorAiTacticInfo : IMessage<ConfigDataSBSec
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BtName != BtName.BtName_Null)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)BtName);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)BtName);
 		}
 		if (AiType != TeamMemberAIType.TeamMemberAIType_Default)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)AiType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)AiType);
 		}
-		AiTypeParam_.WriteTo(_1, _repeated_AiTypeParam_codec);
+		AiTypeParam_.WriteTo(p1, _repeated_AiTypeParam_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -295,28 +295,28 @@ public sealed class ConfigDataSBSectActorAiTacticInfo : IMessage<ConfigDataSBSec
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSBSectActorAiTacticInfo _1)
+	public void MergeFrom(ConfigDataSBSectActorAiTacticInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.BtName != BtName.BtName_Null)
+		if (p1.BtName != BtName.BtName_Null)
 		{
-			BtName = _1.BtName;
+			BtName = p1.BtName;
 		}
-		if (_1.AiType != TeamMemberAIType.TeamMemberAIType_Default)
+		if (p1.AiType != TeamMemberAIType.TeamMemberAIType_Default)
 		{
-			AiType = _1.AiType;
+			AiType = p1.AiType;
 		}
 		if (AiTypeParam_ == CommonFields.DefaultInts)
 		{
 			AiTypeParam_ = CommonFields.TempInts;
-			AiTypeParam_.Add(_1.AiTypeParam_);
+			AiTypeParam_.Add(p1.AiTypeParam_);
 			if (AiTypeParam_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -328,45 +328,45 @@ public sealed class ConfigDataSBSectActorAiTacticInfo : IMessage<ConfigDataSBSec
 		}
 		else
 		{
-			AiTypeParam_.Add(_1.AiTypeParam_);
+			AiTypeParam_.Add(p1.AiTypeParam_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BtName_ = (BtName)_1.ReadEnum();
+				BtName_ = (BtName)p1.ReadEnum();
 				break;
 			case 32u:
-				AiType_ = (TeamMemberAIType)_1.ReadEnum();
+				AiType_ = (TeamMemberAIType)p1.ReadEnum();
 				break;
 			case 40u:
 			case 42u:
 				if (AiTypeParam_ == CommonFields.DefaultInts)
 				{
 					AiTypeParam_ = CommonFields.TempInts;
-					AiTypeParam_.AddEntriesFrom(_1, _repeated_AiTypeParam_codec);
+					AiTypeParam_.AddEntriesFrom(p1, _repeated_AiTypeParam_codec);
 					if (AiTypeParam_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -378,14 +378,14 @@ public sealed class ConfigDataSBSectActorAiTacticInfo : IMessage<ConfigDataSBSec
 				}
 				else
 				{
-					AiTypeParam_.AddEntriesFrom(_1, _repeated_AiTypeParam_codec);
+					AiTypeParam_.AddEntriesFrom(p1, _repeated_AiTypeParam_codec);
 				}
 				break;
 			case 50u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

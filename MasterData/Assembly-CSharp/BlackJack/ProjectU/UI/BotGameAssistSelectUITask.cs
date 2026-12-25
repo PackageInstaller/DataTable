@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BotGameAssistSelectUITask(string _1) : UITask(typeof(BotGameAssistSelectUITask).Name)
+public class BotGameAssistSelectUITask(string p1) : UITask(typeof(BotGameAssistSelectUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -61,8 +61,8 @@ public class BotGameAssistSelectUITask(string _1) : UITask(typeof(BotGameAssistS
 
 	public static BotGameAssistSelectUITask StartUITask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BotGameAssistSelectUITask).Name);
-		BotGameAssistSelectUITask obj = UIManager.Instance.StartUITask(uIIntentCustom) as BotGameAssistSelectUITask;
+		UIIntentCustom p = new UIIntentCustom(typeof(BotGameAssistSelectUITask).Name);
+		BotGameAssistSelectUITask obj = UIManager.Instance.StartUITask(p) as BotGameAssistSelectUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start BotGameAssistSelectUITask failed.");
@@ -73,7 +73,7 @@ public class BotGameAssistSelectUITask(string _1) : UITask(typeof(BotGameAssistS
 	public static void StopTask()
 	{
 		string name = typeof(BotGameAssistSelectUITask).Name;
-		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(name, _1: false);
+		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(name, p2: false);
 		if (uITaskBase != null)
 		{
 			Debug.Log($"StopUITask task={name}");
@@ -127,7 +127,7 @@ public class BotGameAssistSelectUITask(string _1) : UITask(typeof(BotGameAssistS
 			}
 			EnablePipelineStateMask(PipeLineStateMaskType.InitList);
 		}
-		m_aidList = GameStaticVar.gamePlayer._0024Mkd(_1: false);
+		m_aidList = GameStaticVar.gamePlayer._0024Old(p1: false);
 	}
 
 	protected override void UpdateView()
@@ -141,10 +141,10 @@ public class BotGameAssistSelectUITask(string _1) : UITask(typeof(BotGameAssistS
 		{
 			m_mainCtrl.UpdateHelperSelectPanel(m_entryId, m_charList, m_userDic, m_aidList, IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.InitList));
 		}
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 	}
 
-	private void OnSwitchBtnClick(UIControllerBase _1)
+	private void OnSwitchBtnClick(UIControllerBase p1)
 	{
 		if (EventOnBotGameAssistSelect != null)
 		{
@@ -156,9 +156,9 @@ public class BotGameAssistSelectUITask(string _1) : UITask(typeof(BotGameAssistS
 		}
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			if (EventOnBotGameAssistSelect != null)
@@ -172,28 +172,28 @@ public class BotGameAssistSelectUITask(string _1) : UITask(typeof(BotGameAssistS
 		});
 	}
 
-	private void OnActorDetailShow(BotGameAssistCharInfo _1)
+	private void OnActorDetailShow(BotGameAssistCharInfo p1)
 	{
-		Debug.Log($"[BotGameAssistSelectUITask] OnActorDetailShow, {_1 != null}, {_1 != null}");
-		BotGameAssistUserInfo botGameAssistUserInfo = m_userDic.get_Item(_1.UserId);
-		if (_1 != null && botGameAssistUserInfo != null)
+		Debug.Log($"[BotGameAssistSelectUITask] OnActorDetailShow, {p1 != null}, {p1 != null}");
+		BotGameAssistUserInfo botGameAssistUserInfo = m_userDic.get_Item(p1.UserId);
+		if (p1 != null && botGameAssistUserInfo != null)
 		{
-			BotGameAssistCharacterInfoUITask.StartUITask(m_entryId, botGameAssistUserInfo, _1._0024Zfb());
+			BotGameAssistCharacterInfoUITask.StartUITask(m_entryId, botGameAssistUserInfo, p1._0024Fgb());
 		}
 	}
 
-	private void OnBatchChangeBtnClick(UIControllerBase _1)
+	private void OnBatchChangeBtnClick(UIControllerBase p1)
 	{
 		UpdateSelectableCharList();
 	}
 
-	private void OnFriendHelperSelect(string _1, string _1, int _1)
+	private void OnFriendHelperSelect(string p1, string p2, int p3)
 	{
-		if (m_charList.Find((BotGameAssistCharInfo botGameAssistCharInfo) => botGameAssistCharInfo._0024Zfb() == _1 && botGameAssistCharInfo.UserId == _1) == null)
+		if (m_charList.Find((BotGameAssistCharInfo botGameAssistCharInfo) => botGameAssistCharInfo._0024Fgb() == p3 && botGameAssistCharInfo.UserId == p1) == null)
 		{
 			return;
 		}
-		if (m_aidList.Find((BotGameAidBattleInfo botGameAidBattleInfo) => botGameAidBattleInfo.UserId == _1 && botGameAidBattleInfo._0024bFb() == _1) == null)
+		if (m_aidList.Find((BotGameAidBattleInfo botGameAidBattleInfo) => botGameAidBattleInfo.UserId == p1 && botGameAidBattleInfo._0024hgb() == p3) == null)
 		{
 			if (m_aidList.Count >= 2)
 			{
@@ -201,18 +201,18 @@ public class BotGameAssistSelectUITask(string _1) : UITask(typeof(BotGameAssistS
 			}
 			else
 			{
-				SelectChar(_1, _1);
+				SelectChar(p1, p3);
 			}
 		}
 		else
 		{
-			RemoveChar(_1, _1);
+			RemoveChar(p1, p3);
 		}
 	}
 
-	private void SelectChar(string _1, int _1)
+	private void SelectChar(string p1, int p2)
 	{
-		BotGameAssistSelectCharNetTask botGameAssistSelectCharNetTask = new BotGameAssistSelectCharNetTask(_1, _1);
+		BotGameAssistSelectCharNetTask botGameAssistSelectCharNetTask = new BotGameAssistSelectCharNetTask(p2, p1);
 		botGameAssistSelectCharNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is BotGameAssistSelectCharNetTask botGameAssistSelectCharNetTask2)
@@ -230,9 +230,9 @@ public class BotGameAssistSelectUITask(string _1) : UITask(typeof(BotGameAssistS
 		botGameAssistSelectCharNetTask.Start();
 	}
 
-	private void RemoveChar(string _1, int _1)
+	private void RemoveChar(string p1, int p2)
 	{
-		BotGameAssistRemoveCharNetTask botGameAssistRemoveCharNetTask = new BotGameAssistRemoveCharNetTask(_1, _1);
+		BotGameAssistRemoveCharNetTask botGameAssistRemoveCharNetTask = new BotGameAssistRemoveCharNetTask(p2, p1);
 		botGameAssistRemoveCharNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is BotGameAssistRemoveCharNetTask botGameAssistRemoveCharNetTask2)
@@ -255,21 +255,21 @@ public class BotGameAssistSelectUITask(string _1) : UITask(typeof(BotGameAssistS
 		m_charList.Clear();
 		m_userDic.Clear();
 		BotGameAssistGetGetCharsNetTask botGameAssistGetGetCharsNetTask = new BotGameAssistGetGetCharsNetTask();
-		botGameAssistGetGetCharsNetTask.EventOnStop += (Task task) =>
+		botGameAssistGetGetCharsNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is BotGameAssistGetGetCharsNetTask botGameAssistGetGetCharsNetTask2)
+			if (p1 is BotGameAssistGetGetCharsNetTask botGameAssistGetGetCharsNetTask2)
 			{
 				if (botGameAssistGetGetCharsNetTask2.Result == 0)
 				{
 					m_charList.AddRange(botGameAssistGetGetCharsNetTask2.CharList);
 					foreach (BotGameAssistUserInfo user in botGameAssistGetGetCharsNetTask2.UserList)
 					{
-						m_userDic.set_Item(user._0024yfb(), user);
+						m_userDic.set_Item(user._0024egb(), user);
 					}
 					if (m_currPipeLineCtx.m_isRuning)
 					{
-						m_aidList = GameStaticVar.gamePlayer._0024Mkd(_1: false);
-						m_mainCtrl.UpdateHelperSelectPanel(m_entryId, m_charList, m_userDic, m_aidList, _1: true);
+						m_aidList = GameStaticVar.gamePlayer._0024Old(p1: false);
+						m_mainCtrl.UpdateHelperSelectPanel(m_entryId, m_charList, m_userDic, m_aidList, p5: true);
 					}
 					else
 					{
@@ -279,20 +279,20 @@ public class BotGameAssistSelectUITask(string _1) : UITask(typeof(BotGameAssistS
 				}
 				else
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(botGameAssistGetGetCharsNetTask2.Result));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(botGameAssistGetGetCharsNetTask2.Result));
 				}
 			}
 		};
 		botGameAssistGetGetCharsNetTask.Start();
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

@@ -13,7 +13,7 @@ using ProjectU.LogicComp.DataStruct;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name)
+public sealed class RiftMapUITask(string p1) : UITask(typeof(RiftMapUITask).Name)
 {
 	private enum PipeLineStateMaskType
 	{
@@ -76,28 +76,28 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static RiftMapUITask StartTaskWithCheck(UIIntent _1, ConfigDataRiftSectionInfo _1, bool _1 = false, Action _1 = null)
+	public static RiftMapUITask StartTaskWithCheck(UIIntent p1, ConfigDataRiftSectionInfo p2, bool p3 = false, Action p4 = null)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext))
 		{
 			return null;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024pWD(_1.ID, out var _2))
+		if (!projectUPlayerContext.GamePlayer._0024rXD(p2.ID, out var p5))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p5);
 			return null;
 		}
-		return StartTaskAndOpenStageInfoPanel(_1, _1.ChapterInfo, _1);
+		return StartTaskAndOpenStageInfoPanel(p1, p2.ChapterInfo, p2);
 	}
 
-	public static RiftMapUITask StartTask(UIIntent _1, ConfigDataRiftChapterInfo _1, ConfigDataRiftSectionInfo _1 = null, bool _1 = false, Action _1 = null, bool _1 = false)
+	public static RiftMapUITask StartTask(UIIntent p1, ConfigDataRiftChapterInfo p2, ConfigDataRiftSectionInfo p3 = null, bool p4 = false, Action p5 = null, bool p6 = false)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(RiftMapUITask).Name);
-		uIIntentReturnable.SetParam("ConfigDataRiftChapterInfo", _1);
-		uIIntentReturnable.SetParam("ConfigDataRiftSectionInfo", _1);
-		uIIntentReturnable.SetParam("ReturnToRift", _1);
-		uIIntentReturnable.SetParam("showDesc", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is RiftMapUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(RiftMapUITask).Name);
+		uIIntentReturnable.SetParam("ConfigDataRiftChapterInfo", p2);
+		uIIntentReturnable.SetParam("ConfigDataRiftSectionInfo", p3);
+		uIIntentReturnable.SetParam("ReturnToRift", p4);
+		uIIntentReturnable.SetParam("showDesc", p6);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p5) is RiftMapUITask result))
 		{
 			Debug.LogError("start RiftMapUITask erroe! ");
 			return null;
@@ -105,16 +105,16 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 		return result;
 	}
 
-	public static RiftMapUITask StartTaskAndOpenStageInfoPanel(UIIntent _1, ConfigDataRiftChapterInfo _1, ConfigDataRiftSectionInfo _1)
+	public static RiftMapUITask StartTaskAndOpenStageInfoPanel(UIIntent p1, ConfigDataRiftChapterInfo p2, ConfigDataRiftSectionInfo p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(RiftMapUITask).Name);
-		uIIntentReturnable.SetParam("ConfigDataRiftChapterInfo", _1);
-		uIIntentReturnable.SetParam("ConfigDataRiftSectionInfo", _1);
-		if (_1 != null)
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(RiftMapUITask).Name);
+		uIIntentReturnable.SetParam("ConfigDataRiftChapterInfo", p2);
+		uIIntentReturnable.SetParam("ConfigDataRiftSectionInfo", p3);
+		if (p3 != null)
 		{
 			uIIntentReturnable.SetParam("OpenStateInfoPanel", true);
 		}
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is RiftMapUITask result))
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is RiftMapUITask result))
 		{
 			Debug.LogError("start RiftMapUITask erroe! ");
 			return null;
@@ -122,14 +122,14 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 		return result;
 	}
 
-	public static RiftMapUITask StartTaskFromItemGetApproach(UIIntent _1, ConfigDataRiftChapterInfo _1, ConfigDataRiftSectionInfo _1, ItemGetApproachData _1)
+	public static RiftMapUITask StartTaskFromItemGetApproach(UIIntent p1, ConfigDataRiftChapterInfo p2, ConfigDataRiftSectionInfo p3, ItemGetApproachData p4)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(RiftMapUITask).Name);
-		uIIntentReturnable.SetParam("ConfigDataRiftChapterInfo", _1);
-		uIIntentReturnable.SetParam("ConfigDataRiftSectionInfo", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(RiftMapUITask).Name);
+		uIIntentReturnable.SetParam("ConfigDataRiftChapterInfo", p2);
+		uIIntentReturnable.SetParam("ConfigDataRiftSectionInfo", p3);
 		uIIntentReturnable.SetParam("OpenStateInfoPanel", true);
-		uIIntentReturnable.SetParam("ApproachGetDataInfo", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is RiftMapUITask result))
+		uIIntentReturnable.SetParam("ApproachGetDataInfo", p4);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is RiftMapUITask result))
 		{
 			Debug.LogError("start RiftMapUITask erroe! ");
 			return null;
@@ -137,16 +137,16 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1 as UIIntentCustom);
+		InitFromIntent(p1 as UIIntentCustom);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_ShiZhiXi_0");
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.Rift_OnSectionTypeDialogEnd, RiftMap_OnSectionTypeDialogEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Rift_OnSectionTypeDialogEnd, RiftMap_OnSectionTypeDialogEnd);
 		base.OnStop();
 	}
 
@@ -155,17 +155,17 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1 as UIIntentCustom);
+		InitFromIntent(p1 as UIIntentCustom);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_ShiZhiXi_0");
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.PlayBackGroundMusic("BGM_ShiZhiXi_0");
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -200,8 +200,8 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 			{
 				continue;
 			}
-			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataRiftSectionInfo.RiftLevelInfo.DropId, out var );
-			foreach (BagItem item in )
+			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataRiftSectionInfo.RiftLevelInfo.DropId, out var p);
+			foreach (BagItem item in p)
 			{
 				string itemIcon = UIUtility.GetItemIcon(item.m_itemId, item.m_type);
 				if (string.IsNullOrEmpty(itemIcon))
@@ -251,7 +251,7 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 			m_riftLevelDesc.EventOnRaidRiftLevel += RiftMap_OntBattleSectionRaid;
 			m_riftLevelDesc.EventOnAttackCb += RiftLevelDescUIController_OnEnterBtnCb;
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.Rift_OnSectionTypeDialogEnd, RiftMap_OnSectionTypeDialogEnd);
+		Singleton<EventManager>.Instance._0024wob(EventID.Rift_OnSectionTypeDialogEnd, RiftMap_OnSectionTypeDialogEnd);
 		m_playerCurrency = m_uiCtrlArray[2] as PlayerCurrencyUIController;
 		if (null != m_playerCurrency)
 		{
@@ -266,12 +266,12 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 		m_playerContext.EventOnDailyRefreshNtf += OnDailyRefreshNtf;
 		m_playerContext.EventOnAddNewOperationalActivityNtf += OnAddNewOperationalActivity;
 		m_playerContext.EventOnOperationalActivityUpdateNtf += OnUpdateOperationalActivity;
-		m_playerContext.GamePlayer._0024qOd(OnRemoveOperationalActivity);
+		m_playerContext.GamePlayer._0024sPd(OnRemoveOperationalActivity);
 	}
 
-	private void RiftMap_OnShowStarReward(List<BagItem> _1)
+	private void RiftMap_OnShowStarReward(List<BagItem> p1)
 	{
-		PreviewRewardUITask.StartUITask(m_currIntent, _1);
+		PreviewRewardUITask.StartUITask(m_currIntent, p1);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -297,44 +297,44 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 		m_playerContext.EventOnDailyRefreshNtf -= OnDailyRefreshNtf;
 		m_playerContext.EventOnAddNewOperationalActivityNtf -= OnAddNewOperationalActivity;
 		m_playerContext.EventOnOperationalActivityUpdateNtf -= OnUpdateOperationalActivity;
-		m_playerContext.GamePlayer._0024QOd(OnRemoveOperationalActivity);
+		m_playerContext.GamePlayer._0024SPd(OnRemoveOperationalActivity);
 	}
 
 	protected override void UpdateView()
 	{
 		UpdateFromIntent(m_currIntent as UIIntentCustom);
-		RiftChapterBehavieInfo riftChapterBehavieInfo = m_playerContext.GamePlayer._0024RZd(m_chapterInfo.ID);
+		RiftChapterBehavieInfo p = m_playerContext.GamePlayer._0024TAD(m_chapterInfo.ID);
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
 			m_riftLevelDesc.HideDescView();
 			m_mainCtrl.UpdateYongBingButton(m_chapterInfo.ID);
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(), _1: true, UIProcessEnd);
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(), p2: true, UIProcessEnd);
 		}
 		if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.SectionDialogTypeEnd))
 		{
-			m_mainCtrl.UpdateAftListUpdate(m_chapterInfo, riftChapterBehavieInfo, m_sectionInfo);
-			UIProcessEnd(null, _1: true);
+			m_mainCtrl.UpdateAftListUpdate(m_chapterInfo, p, m_sectionInfo);
+			UIProcessEnd(null, p2: true);
 		}
 		else if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.GradeReward))
 		{
-			m_mainCtrl.SetRiftMapInfo(m_chapterInfo, riftChapterBehavieInfo);
+			m_mainCtrl.SetRiftMapInfo(m_chapterInfo, p);
 			m_mainCtrl.UpdateTitle();
 			m_mainCtrl.UpdateReward();
 		}
 		else if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ScetionRaid))
 		{
-			m_mainCtrl.SetRiftMapInfo(m_chapterInfo, riftChapterBehavieInfo);
+			m_mainCtrl.SetRiftMapInfo(m_chapterInfo, p);
 			ShowDescView();
 		}
 		else if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ShowSectionAndSectionInfo))
 		{
-			m_mainCtrl.UpdateView(m_chapterInfo, riftChapterBehavieInfo, m_sectionInfo);
+			m_mainCtrl.UpdateView(m_chapterInfo, p, m_sectionInfo);
 			RiftLevelDescUIController_OnEnterBtnCb(m_sectionInfo.ID, m_sectionInfo.SectionContentType);
 			ShowDescView();
 		}
 		else
 		{
-			m_mainCtrl.UpdateView(m_chapterInfo, riftChapterBehavieInfo, m_sectionInfo);
+			m_mainCtrl.UpdateView(m_chapterInfo, p, m_sectionInfo);
 		}
 		m_mainCtrl.UpdateMultiDropMark();
 		if (null != m_playerCurrency)
@@ -347,15 +347,15 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 	{
 	}
 
-	private void UIProcessEnd(UIProcess _1, bool _1)
+	private void UIProcessEnd(UIProcess p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
 			NewEventHintUIUtil.ShowRiftNewEvent(m_chapterInfo);
 		}
 	}
 
-	private void OnQuitBtnCb(UIControllerBase _1)
+	private void OnQuitBtnCb(UIControllerBase p1)
 	{
 		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(RiftUITask).Name);
 		bool structParam = (m_currIntent as UIIntentCustom).GetStructParam<bool>("ReturnToRift");
@@ -371,17 +371,17 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 		}
 	}
 
-	private void OnExplainBtnCb(UIControllerBase _1)
+	private void OnExplainBtnCb(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_RiftChapter);
 	}
 
-	private void OnQuickCb(UIControllerBase _1)
+	private void OnQuickCb(UIControllerBase p1)
 	{
 		QuickEnterUITask.SetBelongUITask(this);
 	}
 
-	private void RiftLevelDescUIController_OnEnterBtnCb(int _1, RiftSectionContentType _1)
+	private void RiftLevelDescUIController_OnEnterBtnCb(int p1, RiftSectionContentType p2)
 	{
 		if (m_mainCtrl.CurRiftSectionInfo == null)
 		{
@@ -393,24 +393,24 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 			{
 				return;
 			}
-			int _2 = 0;
-			if (!RiftUtils.IsNeedShowLevelDesc(_1, out _2))
+			int p3 = 0;
+			if (!RiftUtils.IsNeedShowLevelDesc(p1, out p3))
 			{
-				if (RiftUnrealSeaUtil.IsNewChapterActivityChapter(_1) && _2 == 3311)
+				if (RiftUnrealSeaUtil.IsNewChapterActivityChapter(p1) && p3 == 3311)
 				{
-					ConfigDataRiftSectionExtInfo configDataRiftSectionExtInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionExtInfo(_1);
+					ConfigDataRiftSectionExtInfo configDataRiftSectionExtInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionExtInfo(p1);
 					ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(configDataRiftSectionExtInfo.PreSection);
-					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CommonLevelUnlockTip), configDataRiftSectionInfo.Name));
+					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_CommonLevelUnlockTip), configDataRiftSectionInfo.Name));
 				}
 				else
 				{
-					CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
+					CommonUtility.ShowErroCodesStringInfoAndSpecial(p3);
 				}
 			}
-			else if (_1 == RiftSectionContentType.RiftSectionContentType_Dialog)
+			else if (p2 == RiftSectionContentType.RiftSectionContentType_Dialog)
 			{
 				(m_currIntent as UIIntentCustom).SetParam("ConfigDataRiftSectionInfo", m_mainCtrl.CurRiftSectionInfo);
-				Singleton<HappeningManager>.Instance.StartBattleHappening(BattleType.BattleType_Rift, _1);
+				Singleton<HappeningManager>.Instance.StartBattleHappening(BattleType.BattleType_Rift, p1);
 			}
 			else
 			{
@@ -428,11 +428,11 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 		}
 	}
 
-	private void OnAddNewOperationalActivity(ILBOperationalActivityBase _1)
+	private void OnAddNewOperationalActivity(ILBOperationalActivityBase p1)
 	{
-		if (_1 != null && _1._0024QIe() != null && _1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (p1 != null && p1._0024Fke() != null && p1._0024fke() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"RiftMapUITask.OnAddNewOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
+			Debug.Log($"RiftMapUITask.OnAddNewOperationalActivity, id: {p1._0024eke()}, type: MultiDrop");
 			if (m_mainCtrl != null)
 			{
 				m_mainCtrl.UpdateMultiDropMark();
@@ -440,11 +440,11 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 		}
 	}
 
-	private void OnUpdateOperationalActivity(ILBOperationalActivityBase _1)
+	private void OnUpdateOperationalActivity(ILBOperationalActivityBase p1)
 	{
-		if (_1 != null && _1._0024QIe() != null && _1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (p1 != null && p1._0024Fke() != null && p1._0024fke() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"RiftMapUITask.OnUpdateOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
+			Debug.Log($"RiftMapUITask.OnUpdateOperationalActivity, id: {p1._0024eke()}, type: MultiDrop");
 			if (m_mainCtrl != null)
 			{
 				m_mainCtrl.UpdateMultiDropMark();
@@ -452,11 +452,11 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 		}
 	}
 
-	private void OnRemoveOperationalActivity(ILBOperationalActivityBase _1)
+	private void OnRemoveOperationalActivity(ILBOperationalActivityBase p1)
 	{
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"RiftMapUITask.OnRemoveOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
+			Debug.Log($"RiftMapUITask.OnRemoveOperationalActivity, id: {p1._0024eke()}, type: MultiDrop");
 			if (m_mainCtrl != null)
 			{
 				m_mainCtrl.UpdateMultiDropMark();
@@ -478,37 +478,37 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 		}
 	}
 
-	private void UpdateFromIntent(UIIntentCustom _1)
+	private void UpdateFromIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			m_currPipeLineCtx = GetPipeLineCtx();
-			m_chapterInfo = _1.GetClassParam<ConfigDataRiftChapterInfo>("ConfigDataRiftChapterInfo");
-			m_sectionInfo = _1.GetClassParam<ConfigDataRiftSectionInfo>("ConfigDataRiftSectionInfo");
-			if (_1.GetStructParam<bool>("OpenStateInfoPanel"))
+			m_chapterInfo = p1.GetClassParam<ConfigDataRiftChapterInfo>("ConfigDataRiftChapterInfo");
+			m_sectionInfo = p1.GetClassParam<ConfigDataRiftSectionInfo>("ConfigDataRiftSectionInfo");
+			if (p1.GetStructParam<bool>("OpenStateInfoPanel"))
 			{
 				EnablePipelineStateMask(PipeLineStateMaskType.ShowSectionAndSectionInfo);
-				_1.SetParam("OpenStateInfoPanel", null);
+				p1.SetParam("OpenStateInfoPanel", null);
 			}
 		}
 	}
 
-	private void InitFromIntent(UIIntentCustom _1)
+	private void InitFromIntent(UIIntentCustom p1)
 	{
-		UpdateFromIntent(_1);
+		UpdateFromIntent(p1);
 	}
 
-	private void ChangeChapter(ConfigDataRiftChapterInfo _1)
+	private void ChangeChapter(ConfigDataRiftChapterInfo p1)
 	{
-		int _2 = 0;
-		int num = _1?.ID ?? 0;
-		if (!m_playerContext.GamePlayer._0024PWD(num, out _2))
+		int p2 = 0;
+		int p3 = p1?.ID ?? 0;
+		if (!m_playerContext.GamePlayer._0024RXD(p3, out p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 		}
 		else if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
-			uIIntentCustom.SetParam("ConfigDataRiftChapterInfo", _1);
+			uIIntentCustom.SetParam("ConfigDataRiftChapterInfo", p1);
 			StartUpdatePipeLine();
 		}
 	}
@@ -519,17 +519,17 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 		StartUpdatePipeLine();
 	}
 
-	private void RiftMap_OnGradeReward(int _1, int _1)
+	private void RiftMap_OnGradeReward(int p1, int p2)
 	{
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024NWD(_1, _1, out _2))
+		int p3 = 0;
+		if (!m_playerContext.GamePlayer._0024PXD(p1, p2, out p3))
 		{
 			EnablePipelineStateMask(PipeLineStateMaskType.GradeReward);
 			StartUpdatePipeLine();
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p3);
 			return;
 		}
-		RiftChapterRewardGainNetTask riftChapterRewardGainNetTask = new RiftChapterRewardGainNetTask(_1, _1);
+		RiftChapterRewardGainNetTask riftChapterRewardGainNetTask = new RiftChapterRewardGainNetTask(p1, p2);
 		riftChapterRewardGainNetTask.EventOnStop += (Task task) =>
 		{
 			RiftChapterRewardGainNetTask riftChapterRewardGainNetTask2 = task as RiftChapterRewardGainNetTask;
@@ -549,23 +549,23 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 		riftChapterRewardGainNetTask.Start();
 	}
 
-	private void RiftMap_OntBattleSectionRaid(int _1, int _1)
+	private void RiftMap_OntBattleSectionRaid(int p1, int p2)
 	{
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024OWD(_1, _1, out _2))
+		int p3 = 0;
+		if (!m_playerContext.GamePlayer._0024QXD(p1, p2, out p3))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p3);
 		}
 		else
 		{
-			StartRiftBattleSectionRaidNetTask(_1, _1);
+			StartRiftBattleSectionRaidNetTask(p1, p2);
 		}
 	}
 
-	private void StartRiftBattleSectionRaidNetTask(int _1, int _1)
+	private void StartRiftBattleSectionRaidNetTask(int p1, int p2)
 	{
-		ItemGetApproachData itemGetApproachData = ((m_currIntent is UIIntentCustom uIIntentCustom) ? uIIntentCustom.GetClassParam<ItemGetApproachData>("ApproachGetDataInfo") : null);
-		RiftUtils.StartRiftBattleSectionRaidNetTask(_1, _1, SweepSuccessCallBack, itemGetApproachData);
+		ItemGetApproachData p3 = ((m_currIntent is UIIntentCustom uIIntentCustom) ? uIIntentCustom.GetClassParam<ItemGetApproachData>("ApproachGetDataInfo") : null);
+		RiftUtils.StartRiftBattleSectionRaidNetTask(p1, p2, SweepSuccessCallBack, p3);
 	}
 
 	private void SweepSuccessCallBack()
@@ -574,13 +574,13 @@ public sealed class RiftMapUITask(string _1) : UITask(typeof(RiftMapUITask).Name
 		StartUpdatePipeLine();
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 }

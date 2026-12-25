@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CookingGameAchievementUITask(string _1) : UITask(_1)
+public class CookingGameAchievementUITask(string p1) : UITask(p1)
 {
 	private readonly LayerDesc[] m_descArray = new LayerDesc[1]
 	{
@@ -39,10 +39,10 @@ public class CookingGameAchievementUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrlDescArray;
 
-	public static void StartUITask(UIIntent _1)
+	public static void StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CookingGameAchievementUITask).Name);
-		if (UIManager.Instance.StartUITask(uIIntentReturnable) == null)
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(CookingGameAchievementUITask).Name);
+		if (UIManager.Instance.StartUITask(p2) == null)
 		{
 			Debug.LogError("CookingGameAchievementUITask is failed");
 		}
@@ -58,28 +58,28 @@ public class CookingGameAchievementUITask(string _1) : UITask(_1)
 
 	protected override void UpdateView()
 	{
-		List<ILBGamePlayerProcessingMissionBase> list = GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_HomeCooking).ToList();
-		List<ConfigDataMissionInfo> receivedMissionInfosByType = CommonLogicUtil.GetReceivedMissionInfosByType(GameStaticVar.gamePlayer._0024LxD(), MissionType.MissionType_HomeCooking);
-		m_controller.UpdateView(list, receivedMissionInfosByType);
+		List<ILBGamePlayerProcessingMissionBase> p = GameStaticVar.gamePlayer._0024nyD(MissionType.MissionType_HomeCooking).ToList();
+		List<ConfigDataMissionInfo> receivedMissionInfosByType = CommonLogicUtil.GetReceivedMissionInfosByType(GameStaticVar.gamePlayer._0024NyD(), MissionType.MissionType_HomeCooking);
+		m_controller.UpdateView(p, receivedMissionInfosByType);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			PlayUIProcess(m_controller.CreateUIProcess("Show"));
 		}
 	}
 
-	private void OnCloseBtnClicked(UIControllerBase _1)
+	private void OnCloseBtnClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_controller.CreateUIProcess("Close"), _1: true, delegate
+		PlayUIProcess(m_controller.CreateUIProcess("Close"), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnRewardBtnClicked(int _1)
+	private void OnRewardBtnClicked(int p1)
 	{
-		Debug.Log($"点击领取任务ID:{_1.ToString()}");
-		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(_1);
+		Debug.Log($"点击领取任务ID:{p1.ToString()}");
+		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(p1);
 		missionCompletedConfirmReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2))
@@ -92,7 +92,7 @@ public class CookingGameAchievementUITask(string _1) : UITask(_1)
 			}
 			else if (missionCompletedConfirmReqNetTask2.Result == 0)
 			{
-				Singleton<EventManager>.Instance._0024vNb(EventID.HomeCooking_UpdateAchievementRedPoint);
+				Singleton<EventManager>.Instance._0024bOb(EventID.HomeCooking_UpdateAchievementRedPoint);
 				StartUpdatePipeLine();
 				ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask2.Rewards);
 			}

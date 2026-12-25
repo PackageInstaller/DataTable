@@ -13,27 +13,27 @@ public class CharacterResourceManager : MonoSingleton<CharacterResourceManager>
 		RemoveAllCharacter();
 	}
 
-	public void AddCharacter(int _1, Dictionary<string, Object> _1)
+	public void AddCharacter(int p1, Dictionary<string, Object> p2)
 	{
-		CharacterResource characterResourceItem = GetCharacterResourceItem(_1);
+		CharacterResource characterResourceItem = GetCharacterResourceItem(p1);
 		if (characterResourceItem != null)
 		{
-			characterResourceItem.UpdateCharacterResource(_1);
+			characterResourceItem.UpdateCharacterResource(p2);
 			return;
 		}
-		characterResourceItem = new CharacterResource(_1, _1);
+		characterResourceItem = new CharacterResource(p1, p2);
 		m_characterResources.Add(characterResourceItem);
 	}
 
-	public bool ContainCharacter(int _1)
+	public bool ContainCharacter(int p1)
 	{
-		return GetCharacterResourceItem(_1) != null;
+		return GetCharacterResourceItem(p1) != null;
 	}
 
-	public void RemoveCharacter(int _1)
+	public void RemoveCharacter(int p1)
 	{
-		Debug.Log($"RemoveCharacter characterShowId:{_1}");
-		CharacterResource characterResourceItem = GetCharacterResourceItem(_1);
+		Debug.Log($"RemoveCharacter characterShowId:{p1}");
+		CharacterResource characterResourceItem = GetCharacterResourceItem(p1);
 		if (characterResourceItem != null)
 		{
 			characterResourceItem.Clear();
@@ -50,12 +50,12 @@ public class CharacterResourceManager : MonoSingleton<CharacterResourceManager>
 		m_characterResources.Clear();
 	}
 
-	public T GetResource<T>(string _1) where T : Object
+	public T GetResource<T>(string p1) where T : Object
 	{
 		T result = null;
 		foreach (CharacterResource characterResource in m_characterResources)
 		{
-			T resource = characterResource.GetResource<T>(_1);
+			T resource = characterResource.GetResource<T>(p1);
 			if (resource != null)
 			{
 				result = resource;
@@ -70,12 +70,12 @@ public class CharacterResourceManager : MonoSingleton<CharacterResourceManager>
 		return m_characterResources;
 	}
 
-	public CharacterResource GetCharacterResourceItem(int _1)
+	public CharacterResource GetCharacterResourceItem(int p1)
 	{
 		CharacterResource result = null;
 		foreach (CharacterResource characterResource in m_characterResources)
 		{
-			if (characterResource.CharacterShowId == _1)
+			if (characterResource.CharacterShowId == p1)
 			{
 				result = characterResource;
 				break;

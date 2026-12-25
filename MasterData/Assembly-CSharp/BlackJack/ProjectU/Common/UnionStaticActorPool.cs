@@ -6,45 +6,45 @@ namespace BlackJack.ProjectU.Common;
 
 public class UnionStaticActorPool : StaticActorPoolBase
 {
-	private readonly List<IStaticActorPool> _0024zZA = new List<IStaticActorPool>();
+	private readonly List<IStaticActorPool> _0024Wab = new List<IStaticActorPool>();
 
-	public UnionStaticActorPool(IGamePlayerCharacterBase _1, IEnumerable<int> _1, int _1)
+	public UnionStaticActorPool(IGamePlayerCharacterBase p1, IEnumerable<int> p2, int p3)
 	{
-		foreach (int item2 in _1)
+		foreach (int item2 in p2)
 		{
-			IStaticActorPool item = _1._0024EMD(item2, _1);
-			_0024zZA.Add(item);
+			IStaticActorPool item = p1._0024GND(item2, p3);
+			_0024Wab.Add(item);
 		}
 	}
 
-	public override IEnumerable<IStaticActor> _0024OPd()
+	public override IEnumerable<IStaticActor> _0024QQd()
 	{
-		foreach (IStaticActorPool item in _0024zZA)
+		foreach (IStaticActorPool item in _0024Wab)
 		{
-			foreach (IStaticActor item2 in item._0024OPd())
+			foreach (IStaticActor item2 in item._0024QQd())
 			{
 				yield return item2;
 			}
 		}
 	}
 
-	public override bool _0024qPd(out EquipSeparatorType _1)
+	public override bool _0024sQd(out EquipSeparatorType p1)
 	{
-		foreach (IStaticActorPool item in _0024zZA)
+		foreach (IStaticActorPool item in _0024Wab)
 		{
-			if (item._0024qPd(out _1))
+			if (item._0024sQd(out p1))
 			{
 				return true;
 			}
 		}
-		return base._0024qPd(out _1);
+		return base._0024sQd(out p1);
 	}
 
-	public override bool _0024pPd(StaticActorPoolType _1)
+	public override bool _0024rQd(StaticActorPoolType p1)
 	{
-		foreach (IStaticActorPool item in _0024zZA)
+		foreach (IStaticActorPool item in _0024Wab)
 		{
-			if (item._0024pPd(_1))
+			if (item._0024rQd(p1))
 			{
 				return true;
 			}
@@ -52,11 +52,11 @@ public class UnionStaticActorPool : StaticActorPoolBase
 		return false;
 	}
 
-	public override IStaticActor _0024PPd(int _1)
+	public override IStaticActor _0024RQd(int p1)
 	{
-		foreach (IStaticActorPool item in _0024zZA)
+		foreach (IStaticActorPool item in _0024Wab)
 		{
-			IStaticActor staticActor = item._0024PPd(_1);
+			IStaticActor staticActor = item._0024RQd(p1);
 			if (staticActor != null)
 			{
 				return staticActor;

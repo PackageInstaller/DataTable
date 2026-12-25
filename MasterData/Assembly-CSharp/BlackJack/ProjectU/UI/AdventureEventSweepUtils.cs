@@ -9,46 +9,46 @@ public static class AdventureEventSweepUtils
 {
 	private static Dictionary<int, int> s_cashDir = new Dictionary<int, int>();
 
-	public static bool CanSweepAdventure(RandomEvent _1, out int _1)
+	public static bool CanSweepAdventure(RandomEvent p1, out int p2)
 	{
 		s_cashDir.Clear();
-		s_cashDir.set_Item(_1.WayPointId, _1.EventId);
-		return GameStaticVar.gamePlayer._0024mWD(s_cashDir, out _1);
+		s_cashDir.set_Item(p1.WayPointId, p1.EventId);
+		return GameStaticVar.gamePlayer._0024oXD(s_cashDir, out p2);
 	}
 
-	public static bool CanSweepAdventure(List<RandomEvent> _1, out int _1)
+	public static bool CanSweepAdventure(List<RandomEvent> p1, out int p2)
 	{
-		if (_1 == null || _1.Count <= 0)
+		if (p1 == null || p1.Count <= 0)
 		{
-			_1 = 0;
+			p2 = 0;
 			return false;
 		}
 		s_cashDir.Clear();
-		foreach (RandomEvent item in _1)
+		foreach (RandomEvent item in p1)
 		{
 			s_cashDir.set_Item(item.WayPointId, item.EventId);
 		}
-		return GameStaticVar.gamePlayer._0024mWD(s_cashDir, out _1);
+		return GameStaticVar.gamePlayer._0024oXD(s_cashDir, out p2);
 	}
 
-	public static string CheckAdventureWayPointEventBagFull(List<AdventureEventSweepItemUIController> _1)
+	public static string CheckAdventureWayPointEventBagFull(List<AdventureEventSweepItemUIController> p1)
 	{
-		foreach (AdventureEventSweepItemUIController item in _1)
+		foreach (AdventureEventSweepItemUIController item in p1)
 		{
 			List<int> list = CommonLogicUtil.CheckAdventureWayPointEventBagFull(item.Config.RewardDropId);
 			if (list.Count > 0)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(list.get_Item(0));
-				return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_WayPointEventItemFullTip), ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey), ConfigDataUtils._0024MGb(item.Config.NameStrKey), ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey));
+				return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_WayPointEventItemFullTip), ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey), ConfigDataUtils._0024Shb(item.Config.NameStrKey), ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey));
 			}
 		}
 		return string.Empty;
 	}
 
-	public static Dictionary<int, int> GetSweepAdventureNetParam(List<AdventureEventSweepItemUIController> _1)
+	public static Dictionary<int, int> GetSweepAdventureNetParam(List<AdventureEventSweepItemUIController> p1)
 	{
 		s_cashDir.Clear();
-		foreach (AdventureEventSweepItemUIController item in _1)
+		foreach (AdventureEventSweepItemUIController item in p1)
 		{
 			if (item.RandEvt != null)
 			{
@@ -60,13 +60,13 @@ public static class AdventureEventSweepUtils
 
 	public static List<RandomEvent> GetSweepList()
 	{
-		List<RandomEvent> list = GameStaticVar.gamePlayer._0024ODD();
+		List<RandomEvent> list = GameStaticVar.gamePlayer._0024QED();
 		List<RandomEvent> list2 = new List<RandomEvent>();
 		list2.Clear();
-		int  = 0;
+		int p = 0;
 		foreach (RandomEvent item in list)
 		{
-			if (CanSweepAdventure(item, out ) ||  == 2005)
+			if (CanSweepAdventure(item, out p) || p == 2005)
 			{
 				list2.Add(item);
 			}
@@ -74,17 +74,17 @@ public static class AdventureEventSweepUtils
 		return list2;
 	}
 
-	public static bool isFuncOpen(bool _1)
+	public static bool isFuncOpen(bool p1)
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_WorldMapFortuitous, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_WorldMapFortuitous, p1))
 		{
 			return false;
 		}
-		if (GameStaticVar.gamePlayer._0024ODD().Count > 0)
+		if (GameStaticVar.gamePlayer._0024QED().Count > 0)
 		{
 			return true;
 		}
-		if (_1)
+		if (p1)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_NoAdventureEvent);
 		}
@@ -97,7 +97,7 @@ public static class AdventureEventSweepUtils
 		{
 			return 0;
 		}
-		List<RandomEvent> list = GameStaticVar.gamePlayer._0024ODD();
+		List<RandomEvent> list = GameStaticVar.gamePlayer._0024QED();
 		int num = list.Count;
 		if (IsNiLunZhiHuangFull())
 		{
@@ -114,19 +114,19 @@ public static class AdventureEventSweepUtils
 
 	public static bool IsNiLunZhiHuangFull()
 	{
-		int num = 402060006;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
-		int num2 = GameStaticVar.gamePlayer._0024Qtd(num, configDataItemInfo.ItemType);
+		int p = 402060006;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p);
+		int num = GameStaticVar.gamePlayer._0024Sud(p, configDataItemInfo.ItemType);
 		int bagMaxCount = configDataItemInfo.BagMaxCount;
-		return num2 >= bagMaxCount;
+		return num >= bagMaxCount;
 	}
 
-	public static bool isShiLunZhiYuTask(ConfigDataWayPointEventInfo _1)
+	public static bool isShiLunZhiYuTask(ConfigDataWayPointEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		return _1.FuncTypeParam2 == 101;
+		return p1.FuncTypeParam2 == 101;
 	}
 }

@@ -39,24 +39,24 @@ public class SeasonDataEliteItemUIController : UIControllerBase
 		m_decorateBtn.AddClickListener(OnDecorateBtnClick);
 	}
 
-	public void FillInfo(ConfigDataPeakArenaBloodTitleInfo _1, int _1, bool _1)
+	public void FillInfo(ConfigDataPeakArenaBloodTitleInfo p1, int p2, bool p3)
 	{
-		m_bloodTitleId = _1.ID;
-		m_isUnlock = _1;
-		m_decorateValue.SetTextSafely(_1.NeedElitePoints);
-		m_canGet = _1 >= _1.NeedElitePoints;
+		m_bloodTitleId = p1.ID;
+		m_isUnlock = p3;
+		m_decorateValue.SetTextSafely(p1.NeedElitePoints);
+		m_canGet = p2 >= p1.NeedElitePoints;
 		CommonUIStateController decorateState = m_decorateState;
-		string text;
-		if (_1)
+		string p4;
+		if (p3)
 		{
-			text = "Got";
+			p4 = "Got";
 		}
 		else
 		{
-			text = (m_canGet ? "CanGot" : "Normal");
+			p4 = (m_canGet ? "CanGot" : "Normal");
 		}
-		decorateState.SetToUIStateExtra(text);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
+		decorateState.SetToUIStateExtra(p4);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.ItemId);
 		if (configDataItemInfo != null)
 		{
 			m_decorateImg.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));

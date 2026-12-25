@@ -11,11 +11,11 @@ public class CinemachineVirtualCameraContainer : MonoBehaviour
 	[HideInInspector]
 	public List<CinemachineTrackedDolly> m_virtualCameraDollyPaths = new List<CinemachineTrackedDolly>();
 
-	public CinemachineVirtualCamera this[int _1]
+	public CinemachineVirtualCamera this[int p1]
 	{
 		get
 		{
-			CurrentIndex = _1;
+			CurrentIndex = p1;
 			if (CurrentIndex >= m_virtualCameras.Count)
 			{
 				return m_virtualCameras.get_Item(0);

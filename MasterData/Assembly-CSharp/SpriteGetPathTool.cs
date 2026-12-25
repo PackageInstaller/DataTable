@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class SpriteGetPathTool : MonoBehaviour
 {
-	public void PrintPfrfabImagePath(string _1, string _1)
+	public void PrintPfrfabImagePath(string p1, string p2)
 	{
 	}
 }

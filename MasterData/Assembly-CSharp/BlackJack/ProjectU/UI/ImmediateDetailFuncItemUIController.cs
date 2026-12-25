@@ -30,20 +30,20 @@ public class ImmediateDetailFuncItemUIController : UIControllerBase
 
 	public FuncItemInfo FunInfo { get; private set; }
 
-	public void ShowItem(FuncItemInfo _1)
+	public void ShowItem(FuncItemInfo p1)
 	{
-		FunInfo = _1;
-		m_titleText.text = _1.m_showNameStr;
-		m_numText1.text = _1.m_curValue.ToString();
-		m_numText2.text = _1.m_aimValue.ToString();
-		if (_1.m_functionType == GameFunctionType.GameFunctionType_EquipEnhance)
+		FunInfo = p1;
+		m_titleText.text = p1.m_showNameStr;
+		m_numText1.text = p1.m_curValue.ToString();
+		m_numText2.text = p1.m_aimValue.ToString();
+		if (p1.m_functionType == GameFunctionType.GameFunctionType_EquipEnhance)
 		{
-			m_numText1.text = "+" + (_1.m_curValue - 1);
-			m_numText2.text = "+" + (_1.m_aimValue - 1);
+			m_numText1.text = "+" + (p1.m_curValue - 1);
+			m_numText2.text = "+" + (p1.m_aimValue - 1);
 		}
-		ImmediateGradeUtils.SetELvState(m_text, _1.m_evaluateLv);
-		m_iconImage1.SetActiveSafely(_1.m_showEvaluateLv);
-		m_iconImage2.SetActiveSafely(_1.m_showEvaluateLv);
-		ImmediateGradeUtils.SetELvState(m_text2, _1.m_nextEvaluateLv);
+		ImmediateGradeUtils.SetELvState(m_text, p1.m_evaluateLv);
+		m_iconImage1.SetActiveSafely(p1.m_showEvaluateLv);
+		m_iconImage2.SetActiveSafely(p1.m_showEvaluateLv);
+		ImmediateGradeUtils.SetELvState(m_text2, p1.m_nextEvaluateLv);
 	}
 }

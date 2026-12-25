@@ -24,11 +24,11 @@ public class CharacterMotion
 
 	public float SuitDistance => (m_maxDistance + m_minDistance) / 2f;
 
-	public bool _0024Btb(float _1)
+	public bool _0024jTb(float p1)
 	{
-		if (_1 >= m_minDistance)
+		if (p1 >= m_minDistance)
 		{
-			return _1 <= m_maxDistance;
+			return p1 <= m_maxDistance;
 		}
 		return false;
 	}

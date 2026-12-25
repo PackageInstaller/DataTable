@@ -30,15 +30,15 @@ public class BattleLoader
 
 	public bool isComplete => m_isComplete;
 
-	public void Load(BattleBase _1, Action _1)
+	public void Load(BattleBase p1, Action p2)
 	{
 		if (m_isComplete)
 		{
 			LoadEnd();
 			return;
 		}
-		m_battleBase = _1;
-		m_actionOnEnd = _1;
+		m_battleBase = p1;
+		m_actionOnEnd = p2;
 		Action action = () =>
 		{
 			m_coroutine.StartCorutine(LoadStart());
@@ -55,24 +55,24 @@ public class BattleLoader
 				}
 				else
 				{
-					LoadingUITask.StartLoadingUITask(LoadingType.EnterBattleCustom, _1._0024gdd().ID, action);
+					LoadingUITask.StartLoadingUITask(LoadingType.EnterBattleCustom, p1._0024ied().ID, action);
 				}
 			}
 			else
 			{
-				PlayerSimpleInfo playerSimpleInfo = new ArenaPlayerSimpleInfo
+				PlayerSimpleInfo p3 = new ArenaPlayerSimpleInfo
 				{
-					HeadIcon = GameStaticVar.gamePlayer._0024wiD(),
-					BattleShowIcon = GameStaticVar.gamePlayer._0024XiD(),
-					Level = GameStaticVar.gamePlayer._0024uiD(),
-					Name = GameStaticVar.gamePlayer._0024tiD(),
-					EquipTitle = GameStaticVar.gamePlayer._0024iyD()
+					HeadIcon = GameStaticVar.gamePlayer._0024yjD(),
+					BattleShowIcon = GameStaticVar.gamePlayer._0024ZjD(),
+					Level = GameStaticVar.gamePlayer._0024wjD(),
+					Name = GameStaticVar.gamePlayer._0024vjD(),
+					EquipTitle = GameStaticVar.gamePlayer._0024kzD()
 				};
-				PlayerSimpleInfo playerInfo = GameStaticVar.gamePlayer._0024fGD().Snapshot.PlayerInfo;
-				LoadingUITask.StartLoadingUITask(LoadingType.EnterArenaBattleCustom, playerSimpleInfo, playerInfo, action);
+				PlayerSimpleInfo playerInfo = GameStaticVar.gamePlayer._0024hHD().Snapshot.PlayerInfo;
+				LoadingUITask.StartLoadingUITask(LoadingType.EnterArenaBattleCustom, p3, playerInfo, action);
 			}
 		}
-		else if (BattleHelper._0024NUb(_1: false))
+		else if (BattleHelper._0024vvb(p1: false))
 		{
 			if (Singleton<BattleManager>.Instance.replayContext != null)
 			{
@@ -81,8 +81,8 @@ public class BattleLoader
 				LoadingUITask.StartLoadingUITask(LoadingType.EnterPeakArenaBattleCustom, attackerInfo2, defenderInfo2, action);
 				return;
 			}
-			FormationPlayerInfo formationPlayerInfo = m_battleBase._0024UxC(ControllerId.ControllerId_AttackPlayer0);
-			FormationPlayerInfo formationPlayerInfo2 = m_battleBase._0024UxC(ControllerId.ControllerId_DefendPlayer0);
+			FormationPlayerInfo formationPlayerInfo = m_battleBase._0024vyC(ControllerId.ControllerId_AttackPlayer0);
+			FormationPlayerInfo formationPlayerInfo2 = m_battleBase._0024vyC(ControllerId.ControllerId_DefendPlayer0);
 			PeakArenaPlayerSimpleInfo peakArenaPlayerSimpleInfo = new PeakArenaPlayerSimpleInfo
 			{
 				UserId = formationPlayerInfo.UserId,
@@ -101,8 +101,8 @@ public class BattleLoader
 				Name = formationPlayerInfo2.Name,
 				EquipTitle = formationPlayerInfo2.EquipTitleId
 			};
-			IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024QTd();
-			GameSessionControllerInfo gameSessionControllerInfo = clientGameSession._0024Ajd(formationPlayerInfo.UserId)._0024cjd();
+			IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024SUd();
+			GameSessionControllerInfo gameSessionControllerInfo = clientGameSession._0024Ckd(formationPlayerInfo.UserId)._0024ekd();
 			RawPeakArenaExtraInfo rawPeakArenaExtraInfo = ((gameSessionControllerInfo.ExtraInfoType == 1) ? (gameSessionControllerInfo.ExtraInfo as RawPeakArenaExtraInfo) : null);
 			if (rawPeakArenaExtraInfo != null)
 			{
@@ -111,7 +111,7 @@ public class BattleLoader
 				peakArenaPlayerSimpleInfo.Score = rawPeakArenaExtraInfo.Score;
 				peakArenaPlayerSimpleInfo.AchieveTagIds = rawPeakArenaExtraInfo.AchieveTagIds;
 			}
-			gameSessionControllerInfo = clientGameSession._0024Ajd(formationPlayerInfo2.UserId)._0024cjd();
+			gameSessionControllerInfo = clientGameSession._0024Ckd(formationPlayerInfo2.UserId)._0024ekd();
 			rawPeakArenaExtraInfo = ((gameSessionControllerInfo.ExtraInfoType == 1) ? (gameSessionControllerInfo.ExtraInfo as RawPeakArenaExtraInfo) : null);
 			if (rawPeakArenaExtraInfo != null)
 			{
@@ -155,8 +155,8 @@ public class BattleLoader
 			}
 			else
 			{
-				FormationPlayerInfo formationPlayerInfo3 = m_battleBase._0024UxC(ControllerId.ControllerId_AttackPlayer0);
-				FormationPlayerInfo formationPlayerInfo4 = m_battleBase._0024UxC(ControllerId.ControllerId_DefendPlayer0);
+				FormationPlayerInfo formationPlayerInfo3 = m_battleBase._0024vyC(ControllerId.ControllerId_AttackPlayer0);
+				FormationPlayerInfo formationPlayerInfo4 = m_battleBase._0024vyC(ControllerId.ControllerId_DefendPlayer0);
 				peakArenaPlayerSimpleInfo3 = new PeakArenaPlayerSimpleInfo
 				{
 					UserId = formationPlayerInfo3.UserId,
@@ -175,10 +175,10 @@ public class BattleLoader
 					Name = formationPlayerInfo4.Name,
 					EquipTitle = formationPlayerInfo4.EquipTitleId
 				};
-				IClientGameSession clientGameSession2 = GameStaticVar.gamePlayer._0024QTd();
+				IClientGameSession clientGameSession2 = GameStaticVar.gamePlayer._0024SUd();
 				if (clientGameSession2 != null)
 				{
-					GameSessionControllerInfo gameSessionControllerInfo2 = clientGameSession2._0024Ajd(formationPlayerInfo3.UserId)._0024cjd();
+					GameSessionControllerInfo gameSessionControllerInfo2 = clientGameSession2._0024Ckd(formationPlayerInfo3.UserId)._0024ekd();
 					RawPeakArenaLobbyExtraInfo rawPeakArenaLobbyExtraInfo = ((gameSessionControllerInfo2.ExtraInfoType == 2) ? (gameSessionControllerInfo2.ExtraInfo as RawPeakArenaLobbyExtraInfo) : null);
 					if (rawPeakArenaLobbyExtraInfo != null)
 					{
@@ -187,7 +187,7 @@ public class BattleLoader
 						peakArenaPlayerSimpleInfo3.Score = rawPeakArenaLobbyExtraInfo.Score;
 						peakArenaPlayerSimpleInfo3.Star = rawPeakArenaLobbyExtraInfo.Star;
 					}
-					gameSessionControllerInfo2 = clientGameSession2._0024Ajd(formationPlayerInfo4.UserId)._0024cjd();
+					gameSessionControllerInfo2 = clientGameSession2._0024Ckd(formationPlayerInfo4.UserId)._0024ekd();
 					rawPeakArenaLobbyExtraInfo = ((gameSessionControllerInfo2.ExtraInfoType == 2) ? (gameSessionControllerInfo2.ExtraInfo as RawPeakArenaLobbyExtraInfo) : null);
 					if (rawPeakArenaLobbyExtraInfo != null)
 					{
@@ -200,11 +200,11 @@ public class BattleLoader
 			}
 			LoadingUITask.StartLoadingUITask(LoadingType.EnterPeakArenaBattleCustom, peakArenaPlayerSimpleInfo3, peakArenaPlayerSimpleInfo4, action);
 		}
-		else if (BattleHelper._0024nUb())
+		else if (BattleHelper._0024Uvb())
 		{
-			PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = m_battleBase._0024vXC(ControllerId.ControllerId_AttackPlayer0);
-			PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2 = m_battleBase._0024vXC(ControllerId.ControllerId_DefendPlayer0);
-			SouShenPVPPlayerSimpleInfoClient souShenPVPPlayerSimpleInfoClient = new SouShenPVPPlayerSimpleInfoClient
+			PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = m_battleBase._0024VYC(ControllerId.ControllerId_AttackPlayer0);
+			PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2 = m_battleBase._0024VYC(ControllerId.ControllerId_DefendPlayer0);
+			SouShenPVPPlayerSimpleInfoClient p4 = new SouShenPVPPlayerSimpleInfoClient
 			{
 				UserId = playerTeamBattleFormationInfo.m_playerInfo.UserId,
 				HeadIcon = playerTeamBattleFormationInfo.m_playerInfo.HeadIcon,
@@ -212,10 +212,10 @@ public class BattleLoader
 				Level = playerTeamBattleFormationInfo.m_playerInfo.Level,
 				Name = playerTeamBattleFormationInfo.m_playerInfo.Name,
 				EquipTitle = playerTeamBattleFormationInfo.m_playerInfo.EquipTitleId,
-				MonsterRefinerId = playerTeamBattleFormationInfo.m_cardGroupInfo._0024QLb(),
+				MonsterRefinerId = playerTeamBattleFormationInfo.m_cardGroupInfo._0024Wmb(),
 				MonsterRefinerSkinId = playerTeamBattleFormationInfo.m_cardGroupInfo.MonsterRefinerSkinId
 			};
-			SouShenPVPPlayerSimpleInfoClient souShenPVPPlayerSimpleInfoClient2 = new SouShenPVPPlayerSimpleInfoClient
+			SouShenPVPPlayerSimpleInfoClient p5 = new SouShenPVPPlayerSimpleInfoClient
 			{
 				UserId = playerTeamBattleFormationInfo2.m_playerInfo.UserId,
 				HeadIcon = playerTeamBattleFormationInfo2.m_playerInfo.HeadIcon,
@@ -223,20 +223,20 @@ public class BattleLoader
 				Level = playerTeamBattleFormationInfo2.m_playerInfo.Level,
 				Name = playerTeamBattleFormationInfo2.m_playerInfo.Name,
 				EquipTitle = playerTeamBattleFormationInfo2.m_playerInfo.EquipTitleId,
-				MonsterRefinerId = playerTeamBattleFormationInfo2.m_cardGroupInfo._0024QLb(),
+				MonsterRefinerId = playerTeamBattleFormationInfo2.m_cardGroupInfo._0024Wmb(),
 				MonsterRefinerSkinId = playerTeamBattleFormationInfo2.m_cardGroupInfo.MonsterRefinerSkinId
 			};
-			LoadingUITask.StartLoadingUITask(LoadingType.EnterSouShenPVP, souShenPVPPlayerSimpleInfoClient, souShenPVPPlayerSimpleInfoClient2, action);
+			LoadingUITask.StartLoadingUITask(LoadingType.EnterSouShenPVP, p4, p5, action);
 		}
-		else if (BattleHelper._0024MUb())
+		else if (BattleHelper._0024uvb())
 		{
-			FormationPlayerInfo formationPlayerInfo5 = m_battleBase._0024UxC(ControllerId.ControllerId_AttackPlayer0);
-			FormationPlayerInfo formationPlayerInfo6 = m_battleBase._0024UxC(ControllerId.ControllerId_DefendPlayer0);
-			LoadingUITask.StartLoadingUITask(LoadingType.EnterArenaBattleCustom, formationPlayerInfo5, formationPlayerInfo6, action);
+			FormationPlayerInfo p6 = m_battleBase._0024vyC(ControllerId.ControllerId_AttackPlayer0);
+			FormationPlayerInfo p7 = m_battleBase._0024vyC(ControllerId.ControllerId_DefendPlayer0);
+			LoadingUITask.StartLoadingUITask(LoadingType.EnterArenaBattleCustom, p6, p7, action);
 		}
 		else
 		{
-			LoadingUITask.StartLoadingUITask(LoadingType.EnterBattleCustom, _1._0024gdd().ID, action);
+			LoadingUITask.StartLoadingUITask(LoadingType.EnterBattleCustom, p1._0024ied().ID, action);
 		}
 	}
 
@@ -260,7 +260,7 @@ public class BattleLoader
 
 	private IEnumerator GCForLowMemory()
 	{
-		if (DeviceInfoRatingHelper._0024mNb())
+		if (DeviceInfoRatingHelper._0024sob())
 		{
 			Debug.Log("[BattleLoader] GCForLowMemory");
 			for (int i = 0; i < 6; i++)
@@ -287,7 +287,7 @@ public class BattleLoader
 	{
 		Singleton<GuideManager>.Instance.RestartAllTrigger();
 		yield return null;
-		Singleton<EventManager>.Instance._0024vNb(EventID.StopOutOfBattleUITaskBeforeEntryBattle);
+		Singleton<EventManager>.Instance._0024bOb(EventID.StopOutOfBattleUITaskBeforeEntryBattle);
 		UIManager.Instance.StopUITaskByGroup(4);
 		Singleton<EZ_PoolManager>.DestroyInstance();
 		Singleton<EquipSeparatorDataManager>.DestroyInstance();
@@ -298,7 +298,7 @@ public class BattleLoader
 		MonoSingleton<CharacterResourceManager>.Instance.RemoveAllCharacter();
 		DialogUITask.ActorWrapClear();
 		WorldMapTask.StopTask();
-		MonoSingleton<UITaskPoolManager>.Instance._0024Cqb();
+		MonoSingleton<UITaskPoolManager>.Instance._0024kQb();
 		CampMapTask.StopTask();
 		BaoQingTianMapTask.StopTask();
 		TeamCampSceneTask.StopTask();
@@ -311,7 +311,7 @@ public class BattleLoader
 	{
 		Debug.Log("[BattleLoader] LoadScene");
 		bool isSceneManagerInitOver = false;
-		int iD = m_battleBase._0024gdd().ID;
+		int iD = m_battleBase._0024ied().ID;
 		Singleton<BattleSceneManager>.Instance.Start(iD, SceneType.Battle, () =>
 		{
 			isSceneManagerInitOver = true;
@@ -329,27 +329,27 @@ public class BattleLoader
 	{
 		Debug.Log("[BattleLoader] LoadUI");
 		BattlePerformUITask.StartUITask(null);
-		yield return WaitUITask._0024Etb(BattlePerformUITask.Instance, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024mTb(BattlePerformUITask.Instance, WaitUITaskNtfType.LoadComplete);
 		BattleUITask.StartUITask(null);
-		yield return WaitUITask._0024Etb(BattleUITask.GetUITask(), WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024mTb(BattleUITask.GetUITask(), WaitUITaskNtfType.LoadComplete);
 		if (Singleton<BattleManager>.Instance.isReportReplay)
 		{
 			ReplayReportUITask.StartTask(null);
-			yield return WaitUITask._0024Etb(UIManager.Instance.FindUITaskWithName(typeof(ReplayReportUITask).Name), WaitUITaskNtfType.LoadComplete);
+			yield return WaitUITask._0024mTb(UIManager.Instance.FindUITaskWithName(typeof(ReplayReportUITask).Name), WaitUITaskNtfType.LoadComplete);
 		}
 	}
 
 	private IEnumerator LoadOther()
 	{
 		Debug.Log("[BattleLoader] LoadOther");
-		GuideUITask guideUITask = GuideUITask.StartTask(null);
-		yield return WaitUITask._0024Etb(guideUITask, WaitUITaskNtfType.LoadComplete);
+		GuideUITask p = GuideUITask.StartTask(null);
+		yield return WaitUITask._0024mTb(p, WaitUITaskNtfType.LoadComplete);
 	}
 
 	private IEnumerator WaitOther()
 	{
 		Debug.Log("[BattleLoader] WaitOther");
-		if (BattleStaticVar.isOnlineBattle && (BattleHelper._0024NUb() || BattleHelper._0024nUb()))
+		if (BattleStaticVar.isOnlineBattle && (BattleHelper._0024vvb() || BattleHelper._0024Uvb()))
 		{
 			yield return new WaitOtherPlayerLoadOk();
 		}

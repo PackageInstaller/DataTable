@@ -9,10 +9,10 @@ public class FaBaoSoulSlotLevelUpNetTask : NetWorkTaskBase
 
 	public int m_slotId;
 
-	public FaBaoSoulSlotLevelUpNetTask(int _1, int _1)
+	public FaBaoSoulSlotLevelUpNetTask(int p1, int p2)
 	{
-		m_faBaoId = _1;
-		m_slotId = _1;
+		m_faBaoId = p1;
+		m_slotId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -30,9 +30,9 @@ public class FaBaoSoulSlotLevelUpNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnItemUserAck(int _1, int _1, int _1)
+	protected void OnItemUserAck(int p1, int p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

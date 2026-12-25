@@ -146,17 +146,17 @@ public sealed class ConfigDataAbysslChallengeDamageInfo : IMessage<ConfigDataAby
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAbysslChallengeDamageInfo(ConfigDataAbysslChallengeDamageInfo _1)
+	public ConfigDataAbysslChallengeDamageInfo(ConfigDataAbysslChallengeDamageInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		DamageGroupId_ = _1.DamageGroupId_;
-		StageIndex_ = _1.StageIndex_;
-		StageDamage_ = _1.StageDamage_;
-		FirstCompletedDropId_ = _1.FirstCompletedDropId_;
-		DropId_ = _1.DropId_;
-		DamageEvaluate_ = _1.DamageEvaluate_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		DamageGroupId_ = p1.DamageGroupId_;
+		StageIndex_ = p1.StageIndex_;
+		StageDamage_ = p1.StageDamage_;
+		FirstCompletedDropId_ = p1.FirstCompletedDropId_;
+		DropId_ = p1.DropId_;
+		DamageEvaluate_ = p1.DamageEvaluate_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ConfigDataAbysslChallengeDamageInfo : IMessage<ConfigDataAby
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAbysslChallengeDamageInfo);
+		return Equals(p1 as ConfigDataAbysslChallengeDamageInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAbysslChallengeDamageInfo _1)
+	public bool Equals(ConfigDataAbysslChallengeDamageInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (DamageGroupId != _1.DamageGroupId)
+		if (DamageGroupId != p1.DamageGroupId)
 		{
 			return false;
 		}
-		if (StageIndex != _1.StageIndex)
+		if (StageIndex != p1.StageIndex)
 		{
 			return false;
 		}
-		if (StageDamage != _1.StageDamage)
+		if (StageDamage != p1.StageDamage)
 		{
 			return false;
 		}
-		if (FirstCompletedDropId != _1.FirstCompletedDropId)
+		if (FirstCompletedDropId != p1.FirstCompletedDropId)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		if (DamageEvaluate != _1.DamageEvaluate)
+		if (DamageEvaluate != p1.DamageEvaluate)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,46 +259,46 @@ public sealed class ConfigDataAbysslChallengeDamageInfo : IMessage<ConfigDataAby
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (DamageGroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(DamageGroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(DamageGroupId);
 		}
 		if (StageIndex != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(StageIndex);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(StageIndex);
 		}
 		if (StageDamage != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(StageDamage);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(StageDamage);
 		}
 		if (FirstCompletedDropId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(FirstCompletedDropId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(FirstCompletedDropId);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(DropId);
 		}
 		if (DamageEvaluate.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DamageEvaluate);
+			p1.WriteRawTag(66);
+			p1.WriteString(DamageEvaluate);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,73 +342,73 @@ public sealed class ConfigDataAbysslChallengeDamageInfo : IMessage<ConfigDataAby
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAbysslChallengeDamageInfo _1)
+	public void MergeFrom(ConfigDataAbysslChallengeDamageInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.DamageGroupId != 0)
+			if (p1.DamageGroupId != 0)
 			{
-				DamageGroupId = _1.DamageGroupId;
+				DamageGroupId = p1.DamageGroupId;
 			}
-			if (_1.StageIndex != 0)
+			if (p1.StageIndex != 0)
 			{
-				StageIndex = _1.StageIndex;
+				StageIndex = p1.StageIndex;
 			}
-			if (_1.StageDamage != 0)
+			if (p1.StageDamage != 0)
 			{
-				StageDamage = _1.StageDamage;
+				StageDamage = p1.StageDamage;
 			}
-			if (_1.FirstCompletedDropId != 0)
+			if (p1.FirstCompletedDropId != 0)
 			{
-				FirstCompletedDropId = _1.FirstCompletedDropId;
+				FirstCompletedDropId = p1.FirstCompletedDropId;
 			}
-			if (_1.DropId != 0)
+			if (p1.DropId != 0)
 			{
-				DropId = _1.DropId;
+				DropId = p1.DropId;
 			}
-			if (_1.DamageEvaluate.Length != 0)
+			if (p1.DamageEvaluate.Length != 0)
 			{
-				DamageEvaluate = _1.DamageEvaluate;
+				DamageEvaluate = p1.DamageEvaluate;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				DamageGroupId = _1.ReadInt32();
+				DamageGroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				StageIndex = _1.ReadInt32();
+				StageIndex = p1.ReadInt32();
 				break;
 			case 40u:
-				StageDamage = _1.ReadInt32();
+				StageDamage = p1.ReadInt32();
 				break;
 			case 48u:
-				FirstCompletedDropId = _1.ReadInt32();
+				FirstCompletedDropId = p1.ReadInt32();
 				break;
 			case 56u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			case 66u:
-				DamageEvaluate = string.Intern(_1.ReadString());
+				DamageEvaluate = string.Intern(p1.ReadString());
 				break;
 			}
 		}

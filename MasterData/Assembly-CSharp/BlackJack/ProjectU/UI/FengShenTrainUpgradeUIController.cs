@@ -48,43 +48,43 @@ public class FengShenTrainUpgradeUIController : UIControllerBase
 		m_itemPool.Setup(m_commandItemTrans, m_commandTrans);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(FengShenTrainingInfo _1, int _1)
+	public void UpdatePanel(FengShenTrainingInfo p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		m_attributeCtrl.UpdatePanel(_1.Properties);
+		m_attributeCtrl.UpdatePanel(p1.Properties);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(FengShenGameUtil.GetEntryInfo().CurrencyId);
 		m_goldIconImage.sprite = AssetUtility.GetAsset<Sprite>(configDataItemInfo.ItemIcon);
-		m_goldTxt.text = _1.ToString();
+		m_goldTxt.text = p2.ToString();
 		int num = 0;
-		foreach (FengShenTrainingInstructionInfo instructionInfo in _1.InstructionInfos)
+		foreach (FengShenTrainingInstructionInfo instructionInfo in p1.InstructionInfos)
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(instructionInfo.Id).Type == FengShenTrainingInstructionType.FengShenTrainingInstructionType_Normal)
 			{
-				FengShenTrainUpgradeItemUIController fengShenTrainUpgradeItemUIController = m_itemPool.Refresh(num, out var _2);
-				if (_2)
+				FengShenTrainUpgradeItemUIController fengShenTrainUpgradeItemUIController = m_itemPool.Refresh(num, out var p3);
+				if (p3)
 				{
 					fengShenTrainUpgradeItemUIController.OnLevelUpClick += OnLevelUpBtnClick;
 				}
-				fengShenTrainUpgradeItemUIController.UpdateItem(instructionInfo, _1);
+				fengShenTrainUpgradeItemUIController.UpdateItem(instructionInfo, p2);
 				num++;
 			}
 		}
 		m_itemPool.DeactiveFrom(num);
 	}
 
-	private void OnLevelUpBtnClick(int _1)
+	private void OnLevelUpBtnClick(int p1)
 	{
 		if (OnLevelUpClick != null)
 		{
-			OnLevelUpClick(_1);
+			OnLevelUpClick(p1);
 		}
 	}
 }

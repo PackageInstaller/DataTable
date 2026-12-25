@@ -32,23 +32,23 @@ public class GDChallengeRankRecordHeroTipUIController : UIControllerBase
 		m_bgBtn.AddClickListener(OnBGBtnClick);
 	}
 
-	public void ShowUI(int _1)
+	public void ShowUI(int p1)
 	{
 		m_stateCtrl.SetToUIStateExtra("Show");
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
 		m_heroHeadImg.sprite = AssetUtility.GetSprite(configDataCharacterShowInfo.Head);
 		m_heroName.SetTextSafely(configDataCharacterInfo.Name);
 		m_heroDesc.SetTextSafely(configDataCharacterInfo.CharacterDesc);
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_stateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_stateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}

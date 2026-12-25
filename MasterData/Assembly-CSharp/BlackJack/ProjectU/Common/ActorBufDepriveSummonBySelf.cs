@@ -7,48 +7,48 @@ public abstract class ActorBufDepriveSummonBySelf : ActorBufTriggerable
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	protected ActorBufDepriveSummonBySelf(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufDepriveSummonBySelf(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected override List<Grid2D> _0024kkC()
+	protected override List<Grid2D> _0024HlC()
 	{
-		return m_bufEffectTargetsCollector._0024ZkC();
+		return m_bufEffectTargetsCollector._0024xlC();
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		return _0024JkC().Count > 0;
+		return _0024hlC().Count > 0;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 		int num = 0;
 		int num2 = _0024ao();
-		BattleTeamBase battleTeamBase = m_owner._0024GFC();
-		foreach (BattleActorBase item in _0024JkC())
+		BattleTeamBase p = m_owner._0024cGC();
+		foreach (BattleActorBase item in _0024hlC())
 		{
 			if (item.MasterID > 0)
 			{
 				item._0024zi(m_owner);
-				item._0024ii(battleTeamBase);
-				item._0024JAb(item);
+				item._0024ii(p);
+				item._0024Obb(item);
 				num++;
 				if (num2 > 0)
 				{
-					ActorBufTriggerHelper._0024Xu(item, num2, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
+					ActorBufTriggerHelper._0024zu(item, num2, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
 				}
 			}
 		}
@@ -57,12 +57,12 @@ public abstract class ActorBufDepriveSummonBySelf : ActorBufTriggerable
 			num2 = _0024Ao();
 			if (num2 > 0)
 			{
-				ActorBufTriggerHelper._0024Xu(m_owner, num2, num, -1, BufSrcType.BuffApply, m_owner, null, this);
+				ActorBufTriggerHelper._0024zu(m_owner, num2, num, -1, BufSrcType.BuffApply, m_owner, null, this);
 			}
 		}
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorByTarget(this, _0024YN(), _0024zN(), _0024ZN());
 	}

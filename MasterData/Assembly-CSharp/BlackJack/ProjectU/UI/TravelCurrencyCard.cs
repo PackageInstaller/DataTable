@@ -37,26 +37,26 @@ public class TravelCurrencyCard : UIControllerBase
 		}
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
-	public void SetRootBtnClickListener(Action<UIControllerBase> _1)
+	public void SetRootBtnClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btnRoot", _1);
+		SetButtonClickListener("m_btnRoot", p1);
 	}
 
-	public void SetAmountText(string _1)
+	public void SetAmountText(string p1)
 	{
-		m_txtAmount.SetTextSafely(_1);
+		m_txtAmount.SetTextSafely(p1);
 	}
 
-	public void SetIcon(ConfigDataItemInfo _1)
+	public void SetIcon(ConfigDataItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			SetIcon(_1.ItemIcon);
+			SetIcon(p1.ItemIcon);
 			return;
 		}
 		Debug.LogWarning("TravelCurrencyCard SetIcon failed! itemInfo is null");
@@ -64,14 +64,14 @@ public class TravelCurrencyCard : UIControllerBase
 		m_imgIcon.SetAlpha(0f);
 	}
 
-	public void SetIcon(string _1)
+	public void SetIcon(string p1)
 	{
-		Sprite sprite = AssetUtility.GetSprite(_1);
+		Sprite sprite = AssetUtility.GetSprite(p1);
 		m_imgIcon.sprite = sprite;
 		m_imgIcon.SetAlpha((sprite == null) ? 0f : 1f);
 	}
 
-	public void ShowGMAddItemView(int _1)
+	public void ShowGMAddItemView(int p1)
 	{
 	}
 }

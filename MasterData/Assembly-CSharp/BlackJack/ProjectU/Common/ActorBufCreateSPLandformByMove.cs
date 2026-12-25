@@ -5,58 +5,58 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufCreateSPLandformByMove : ActorBufTriggerable
 {
-	public ActorBufCreateSPLandformByMove(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufCreateSPLandformByMove(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		List<BattleGrid> list = _0024El()._0024vdd().m_path;
+		List<BattleGrid> list = _0024El()._0024xed().m_path;
 		if (list.Count == 0 && _0024lM())
 		{
 			list = new List<BattleGrid>();
-			BattleGrid item = m_owner._0024SFC();
+			BattleGrid item = m_owner._0024oGC();
 			list.Add(item);
 		}
-		BattleActorBase  = null;
-		int num = (int)m_owner._0024gFC();
-		int num2 = m_owner._0024FFC();
+		BattleActorBase p = null;
+		int p2 = (int)m_owner._0024BGC();
+		int p3 = m_owner._0024bGC();
 		if (_0024KM())
 		{
 			BattleActorChar battleActorChar = _0024bl();
 			if (battleActorChar != null)
 			{
-				num = (int)battleActorChar._0024gFC();
-				num2 = battleActorChar._0024FFC();
+				p2 = (int)battleActorChar._0024BGC();
+				p3 = battleActorChar._0024bGC();
 			}
 		}
-		m_owner._0024Cab();
-		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupStart);
+		m_owner._0024hAb();
+		m_owner._0024tAb(m_owner, ProcessType.ProcessType_SummonGroupStart);
 		foreach (BattleGrid item2 in list)
 		{
 			if (_0024kM())
 			{
 				BattleActorGroundBuf battleActorGroundBuf = item2._0024OH();
-				if (battleActorGroundBuf != null && battleActorGroundBuf.Config.ID == _0024JM() && battleActorGroundBuf.MasterID == m_owner._0024AFC())
+				if (battleActorGroundBuf != null && battleActorGroundBuf.Config.ID == _0024JM() && battleActorGroundBuf.MasterID == m_owner._0024wgC())
 				{
 					continue;
 				}
 			}
-			m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceStart);
-			if (_0024El()._0024Efd(_0024JM(), num, num2, item2._0024DH().m_x, item2._0024DH().m_y, 0, out , out var _, m_owner))
+			m_owner._0024tAb(m_owner, ProcessType.ProcessType_SummonOnceStart);
+			if (_0024El()._0024Ggd(_0024JM(), p2, p3, item2._0024DH().m_x, item2._0024DH().m_y, 0, out p, out var _, m_owner))
 			{
-				if ( is BattleActorGroundBuf battleActorGroundBuf2)
+				if (p is BattleActorGroundBuf battleActorGroundBuf2)
 				{
-					battleActorGroundBuf2._0024dcA(m_owner._0024AFC());
+					battleActorGroundBuf2._0024icA(m_owner._0024wgC());
 				}
-				m_owner._0024mab(m_owner, );
+				m_owner._0024QAb(m_owner, p);
 			}
-			m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
+			m_owner._0024tAb(m_owner, ProcessType.ProcessType_SummonOnceEnd);
 		}
-		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupEnd);
-		m_owner._0024Cab();
-		_0024El()._0024Lfd();
+		m_owner._0024tAb(m_owner, ProcessType.ProcessType_SummonGroupEnd);
+		m_owner._0024hAb();
+		_0024El()._0024Ngd();
 	}
 
 	protected int _0024JM()

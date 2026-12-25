@@ -48,14 +48,14 @@ public class AddTicketUIController : UIControllerBase
 		m_addBtn.onClick.AddListener(OnAddBtnClicked);
 	}
 
-	public void UpdateView(AddTicketContext _1)
+	public void UpdateView(AddTicketContext p1)
 	{
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TimeTip);
-		m_leftItemCountText.text = string.Format(format, _1.leftItemCount);
-		m_needItemCountText.text = _1.needItemCount.ToString();
-		m_ticketCountText.text = _1.changeTicketCount.ToString();
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_TimeTip);
+		m_leftItemCountText.text = string.Format(format, p1.leftItemCount);
+		m_needItemCountText.text = p1.needItemCount.ToString();
+		m_ticketCountText.text = p1.changeTicketCount.ToString();
 		string text = string.Empty;
-		switch (_1.secretsType)
+		switch (p1.secretsType)
 		{
 		case SecretsCopyType.SecretsCopyType_CreateLife:
 			text = "Monster";
@@ -68,7 +68,7 @@ public class AddTicketUIController : UIControllerBase
 		{
 			m_typeStateCtrl.SetToUIStateExtra(text);
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.itemId);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.itemId);
 		Sprite sprite = null;
 		if (configDataItemInfo != null)
 		{
@@ -87,19 +87,19 @@ public class AddTicketUIController : UIControllerBase
 
 	public void PlayShow()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 		{
 			m_canClick = true;
 		});
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

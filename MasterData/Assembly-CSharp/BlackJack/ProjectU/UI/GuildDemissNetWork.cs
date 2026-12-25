@@ -7,9 +7,9 @@ public class GuildDemissNetWork : NetWorkTaskBase
 {
 	private string m_targetUserid;
 
-	public GuildDemissNetWork(string _1)
+	public GuildDemissNetWork(string p1)
 	{
-		m_targetUserid = _1;
+		m_targetUserid = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,9 +40,9 @@ public class GuildDemissNetWork : NetWorkTaskBase
 		return result;
 	}
 
-	private void OnGuildDemise(int _1, string _1)
+	private void OnGuildDemise(int p1, string p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

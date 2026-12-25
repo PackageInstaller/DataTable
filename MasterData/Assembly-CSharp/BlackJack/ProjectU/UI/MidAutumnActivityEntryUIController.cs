@@ -27,9 +27,9 @@ public class MidAutumnActivityEntryUIController : ActivityEntryUIControllerBase
 
 	public event Action<GameFunctionType> EventFunType;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -50,11 +50,11 @@ public class MidAutumnActivityEntryUIController : ActivityEntryUIControllerBase
 		}
 	}
 
-	private void OnClickCb(GameFunctionType _1)
+	private void OnClickCb(GameFunctionType p1)
 	{
 		if (EventFunType != null)
 		{
-			EventFunType(_1);
+			EventFunType(p1);
 		}
 	}
 

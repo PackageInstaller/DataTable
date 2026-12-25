@@ -179,7 +179,7 @@ public sealed class ConfigDataDistrictInfo : IMessage<ConfigDataDistrictInfo>, I
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -194,7 +194,7 @@ public sealed class ConfigDataDistrictInfo : IMessage<ConfigDataDistrictInfo>, I
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDistrictInfo()
@@ -202,20 +202,20 @@ public sealed class ConfigDataDistrictInfo : IMessage<ConfigDataDistrictInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDistrictInfo(ConfigDataDistrictInfo _1)
+	public ConfigDataDistrictInfo(ConfigDataDistrictInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ChasmId_ = _1.ChasmId_;
-		DistrictSortId_ = _1.DistrictSortId_;
-		IconPath_ = _1.IconPath_;
-		NamePath_ = _1.NamePath_;
-		OpenID_ = _1.OpenID_;
-		BackgroundPath_ = _1.BackgroundPath_;
-		HasPrestige_ = _1.HasPrestige_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ChasmId_ = p1.ChasmId_;
+		DistrictSortId_ = p1.DistrictSortId_;
+		IconPath_ = p1.IconPath_;
+		NamePath_ = p1.NamePath_;
+		OpenID_ = p1.OpenID_;
+		BackgroundPath_ = p1.BackgroundPath_;
+		HasPrestige_ = p1.HasPrestige_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -225,63 +225,63 @@ public sealed class ConfigDataDistrictInfo : IMessage<ConfigDataDistrictInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDistrictInfo);
+		return Equals(p1 as ConfigDataDistrictInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDistrictInfo _1)
+	public bool Equals(ConfigDataDistrictInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ChasmId != _1.ChasmId)
+		if (ChasmId != p1.ChasmId)
 		{
 			return false;
 		}
-		if (DistrictSortId != _1.DistrictSortId)
+		if (DistrictSortId != p1.DistrictSortId)
 		{
 			return false;
 		}
-		if (IconPath != _1.IconPath)
+		if (IconPath != p1.IconPath)
 		{
 			return false;
 		}
-		if (NamePath != _1.NamePath)
+		if (NamePath != p1.NamePath)
 		{
 			return false;
 		}
-		if (OpenID != _1.OpenID)
+		if (OpenID != p1.OpenID)
 		{
 			return false;
 		}
-		if (BackgroundPath != _1.BackgroundPath)
+		if (BackgroundPath != p1.BackgroundPath)
 		{
 			return false;
 		}
-		if (HasPrestige != _1.HasPrestige)
+		if (HasPrestige != p1.HasPrestige)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -342,61 +342,61 @@ public sealed class ConfigDataDistrictInfo : IMessage<ConfigDataDistrictInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ChasmId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ChasmId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ChasmId);
 		}
 		if (DistrictSortId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DistrictSortId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DistrictSortId);
 		}
 		if (IconPath.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(IconPath);
+			p1.WriteRawTag(42);
+			p1.WriteString(IconPath);
 		}
 		if (NamePath.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(NamePath);
+			p1.WriteRawTag(50);
+			p1.WriteString(NamePath);
 		}
 		if (OpenID != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(OpenID);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(OpenID);
 		}
 		if (BackgroundPath.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(BackgroundPath);
+			p1.WriteRawTag(66);
+			p1.WriteString(BackgroundPath);
 		}
 		if (HasPrestige)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(HasPrestige);
+			p1.WriteRawTag(72);
+			p1.WriteBool(HasPrestige);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -452,94 +452,94 @@ public sealed class ConfigDataDistrictInfo : IMessage<ConfigDataDistrictInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDistrictInfo _1)
+	public void MergeFrom(ConfigDataDistrictInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ChasmId != 0)
+			if (p1.ChasmId != 0)
 			{
-				ChasmId = _1.ChasmId;
+				ChasmId = p1.ChasmId;
 			}
-			if (_1.DistrictSortId != 0)
+			if (p1.DistrictSortId != 0)
 			{
-				DistrictSortId = _1.DistrictSortId;
+				DistrictSortId = p1.DistrictSortId;
 			}
-			if (_1.IconPath.Length != 0)
+			if (p1.IconPath.Length != 0)
 			{
-				IconPath = _1.IconPath;
+				IconPath = p1.IconPath;
 			}
-			if (_1.NamePath.Length != 0)
+			if (p1.NamePath.Length != 0)
 			{
-				NamePath = _1.NamePath;
+				NamePath = p1.NamePath;
 			}
-			if (_1.OpenID != 0)
+			if (p1.OpenID != 0)
 			{
-				OpenID = _1.OpenID;
+				OpenID = p1.OpenID;
 			}
-			if (_1.BackgroundPath.Length != 0)
+			if (p1.BackgroundPath.Length != 0)
 			{
-				BackgroundPath = _1.BackgroundPath;
+				BackgroundPath = p1.BackgroundPath;
 			}
-			if (_1.HasPrestige)
+			if (p1.HasPrestige)
 			{
-				HasPrestige = _1.HasPrestige;
+				HasPrestige = p1.HasPrestige;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ChasmId = _1.ReadInt32();
+				ChasmId = p1.ReadInt32();
 				break;
 			case 32u:
-				DistrictSortId = _1.ReadInt32();
+				DistrictSortId = p1.ReadInt32();
 				break;
 			case 42u:
-				IconPath = string.Intern(_1.ReadString());
+				IconPath = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				NamePath = string.Intern(_1.ReadString());
+				NamePath = string.Intern(p1.ReadString());
 				break;
 			case 56u:
-				OpenID = _1.ReadInt32();
+				OpenID = p1.ReadInt32();
 				break;
 			case 66u:
-				BackgroundPath = string.Intern(_1.ReadString());
+				BackgroundPath = string.Intern(p1.ReadString());
 				break;
 			case 72u:
-				HasPrestige = _1.ReadBool();
+				HasPrestige = p1.ReadBool();
 				break;
 			case 82u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

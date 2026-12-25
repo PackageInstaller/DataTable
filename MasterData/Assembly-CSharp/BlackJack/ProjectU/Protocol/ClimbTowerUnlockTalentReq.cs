@@ -44,11 +44,11 @@ public sealed class ClimbTowerUnlockTalentReq : IMessage<ClimbTowerUnlockTalentR
 	}
 
 	[DebuggerNonUserCode]
-	public ClimbTowerUnlockTalentReq(ClimbTowerUnlockTalentReq _1)
+	public ClimbTowerUnlockTalentReq(ClimbTowerUnlockTalentReq p1)
 		: this()
 	{
-		TalentId_ = _1.TalentId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TalentId_ = p1.TalentId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class ClimbTowerUnlockTalentReq : IMessage<ClimbTowerUnlockTalentR
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ClimbTowerUnlockTalentReq);
+		return Equals(p1 as ClimbTowerUnlockTalentReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ClimbTowerUnlockTalentReq _1)
+	public bool Equals(ClimbTowerUnlockTalentReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TalentId != _1.TalentId)
+		if (TalentId != p1.TalentId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class ClimbTowerUnlockTalentReq : IMessage<ClimbTowerUnlockTalentR
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TalentId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TalentId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TalentId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class ClimbTowerUnlockTalentReq : IMessage<ClimbTowerUnlockTalentR
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ClimbTowerUnlockTalentReq _1)
+	public void MergeFrom(ClimbTowerUnlockTalentReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TalentId != 0)
+			if (p1.TalentId != 0)
 			{
-				TalentId = _1.TalentId;
+				TalentId = p1.TalentId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				TalentId = _1.ReadInt32();
+				TalentId = p1.ReadInt32();
 			}
 		}
 	}

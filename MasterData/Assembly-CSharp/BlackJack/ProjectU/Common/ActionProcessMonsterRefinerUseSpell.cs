@@ -8,8 +8,8 @@ public class ActionProcessMonsterRefinerUseSpell : ActionProcess
 
 	public CardRecord m_record;
 
-	public ActionProcessMonsterRefinerUseSpell(int _1)
-		: base(_1)
+	public ActionProcessMonsterRefinerUseSpell(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_MonsterRefinerUseSpell;
 	}

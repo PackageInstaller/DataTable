@@ -62,103 +62,103 @@ public class GuideGMItemUIController : UIControllerBase
 		}
 	}
 
-	public void SetInfo(GuideGroupInfo _1)
+	public void SetInfo(GuideGroupInfo p1)
 	{
-		m_groupInfo = _1;
+		m_groupInfo = p1;
 		m_stepInfo = null;
-		m_idText.text = _1.id.ToString();
-		m_nameText.text = _1.descStr;
-		m_state = GetState(_1);
+		m_idText.text = p1.id.ToString();
+		m_nameText.text = p1.descStr;
+		m_state = GetState(p1);
 		switch (state)
 		{
 		case EState.Normal:
 		{
-			string text4 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Unfinished);
+			string text4 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Unfinished);
 			m_stateText.text = text4;
 			break;
 		}
 		case EState.Lock:
 		{
-			string text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotUnlocked);
+			string text3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_NotUnlocked);
 			m_stateText.text = text3;
 			break;
 		}
 		case EState.Complete:
 		{
-			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AlreadyFinished);
+			string text2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_AlreadyFinished);
 			m_stateText.text = text2;
 			break;
 		}
 		case EState.Running:
 		{
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Executing);
+			string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Executing);
 			m_stateText.text = text;
 			break;
 		}
 		}
 	}
 
-	public void SetInfo(GuideStepInfo _1)
+	public void SetInfo(GuideStepInfo p1)
 	{
 		m_groupInfo = null;
-		m_stepInfo = _1;
-		m_idText.text = _1.id.ToString();
-		m_nameText.text = ConfigDataUtils._0024MGb(_1.config.DescStrKey);
-		m_state = GetState(_1);
+		m_stepInfo = p1;
+		m_idText.text = p1.id.ToString();
+		m_nameText.text = ConfigDataUtils._0024Shb(p1.config.DescStrKey);
+		m_state = GetState(p1);
 		switch (state)
 		{
 		case EState.Normal:
 		{
-			string text4 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Unfinished);
+			string text4 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Unfinished);
 			m_stateText.text = text4;
 			break;
 		}
 		case EState.Lock:
 		{
-			string text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotUnlocked);
+			string text3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_NotUnlocked);
 			m_stateText.text = text3;
 			break;
 		}
 		case EState.Complete:
 		{
-			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AlreadyFinished);
+			string text2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_AlreadyFinished);
 			m_stateText.text = text2;
 			break;
 		}
 		case EState.Running:
 		{
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Executing);
+			string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Executing);
 			m_stateText.text = text;
 			break;
 		}
 		}
 	}
 
-	public void SetHighlight(bool _1)
+	public void SetHighlight(bool p1)
 	{
-		m_highlight.SetActiveSafely(_1);
+		m_highlight.SetActiveSafely(p1);
 	}
 
-	private EState GetState(GuideGroupInfo _1)
+	private EState GetState(GuideGroupInfo p1)
 	{
-		if (Singleton<GuideManager>.Instance.CheckStepGroupRunning(_1.id))
+		if (Singleton<GuideManager>.Instance.CheckStepGroupRunning(p1.id))
 		{
 			return EState.Running;
 		}
-		if (Singleton<GuideManager>.Instance.CheckStepGroupComplete(_1.id, _1: false))
+		if (Singleton<GuideManager>.Instance.CheckStepGroupComplete(p1.id, p2: false))
 		{
 			return EState.Complete;
 		}
-		if (!_1.enabled)
+		if (!p1.enabled)
 		{
 			return EState.Lock;
 		}
 		return EState.Normal;
 	}
 
-	private EState GetState(GuideStepInfo _1)
+	private EState GetState(GuideStepInfo p1)
 	{
-		return Singleton<GuideManager>.Instance.GetStepState(_1.id) switch
+		return Singleton<GuideManager>.Instance.GetStepState(p1.id) switch
 		{
 			-1 => EState.Complete, 
 			0 => EState.Running, 

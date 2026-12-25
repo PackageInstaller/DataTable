@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompFaBaoChallengeBase : GamePlayerCompBase, IGamePlayerCompFaBaoChallengeBase, IGamePlayerComp, IGamePlayerFaBaoChallengeBase, IGameEventPipeListener, ICustomizedProviderForBattle, ICustomizedFaBaoProviderForBattle
 {
-	private IFaBaoChallengeDataContainerBase _0024lkb;
+	private IFaBaoChallengeDataContainerBase _0024IKb;
 
 	protected IGamePlayerCompOperationalActivityBase m_compOperationalActivityBase;
 
@@ -27,14 +27,14 @@ public abstract class GamePlayerCompFaBaoChallengeBase : GamePlayerCompBase, IGa
 
 	protected IGamePlayerCompCharacterBase m_compCharacterBase;
 
-	private static readonly List<GameEventIdDefine> _0024Lkb = new List<GameEventIdDefine>
+	private static readonly List<GameEventIdDefine> _0024jKb = new List<GameEventIdDefine>
 	{
 		GameEventIdDefine.OperationalActivityAdded,
 		GameEventIdDefine.OperationalActivityRemoved
 	};
 
-	protected GamePlayerCompFaBaoChallengeBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompFaBaoChallengeBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -49,221 +49,221 @@ public abstract class GamePlayerCompFaBaoChallengeBase : GamePlayerCompBase, IGa
 		{
 			return false;
 		}
-		_0024lkb = _0024fQB()._0024LQd();
-		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
-		m_compConditionBase = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
-		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compMissionBase = _0024fQB()._0024ypD<IGamePlayerCompMissionBase>("Mission");
-		m_compEventPipe = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
-		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
-		m_compEventPipe._0024PsD(this);
+		_0024IKb = _0024NrB()._0024NRd();
+		m_compOperationalActivityBase = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compBattleBase = _0024NrB()._0024aQD<IGamePlayerCompBattleBase>("Battle");
+		m_compConditionBase = _0024NrB()._0024aQD<IGamePlayerCompConditionBase>("Condition");
+		m_compEventPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compMissionBase = _0024NrB()._0024aQD<IGamePlayerCompMissionBase>("Mission");
+		m_compEventPipe = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compCharacterBase = _0024NrB()._0024aQD<IGamePlayerCompCharacterBase>("Character");
+		m_operateLog = _0024NrB()._0024bQD().GetOperateLog();
+		m_compEventPipe._0024RtD(this);
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		_0024SSB(_0024sSB());
-		m_compBattleBase._0024Ikd(this);
-		m_compBattleBase._0024Kkd(this);
+		_0024bTB(_0024ATB());
+		m_compBattleBase._0024Kld(this);
+		m_compBattleBase._0024Mld(this);
 		return true;
 	}
 
-	public bool _0024rSD(int _1, int _1, out int _1)
+	public bool _0024tTD(int p1, int p2, out int p3)
 	{
-		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = _0024RSB(_1, _1);
+		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = _0024aTB(p1, p2);
 		if (configDataFaBaoChallengeLevelInfo == null)
 		{
-			_1 = 14730;
+			p3 = 14730;
 			return false;
 		}
-		int num = _0024lkb._0024uXe(_1);
-		if (_1 > num + 1)
+		int num = _0024IKb._0024jze(p1);
+		if (p2 > num + 1)
 		{
-			_1 = 14731;
+			p3 = 14731;
 			return false;
 		}
-		if (!_0024uSB(configDataFaBaoChallengeLevelInfo))
+		if (!_0024CTB(configDataFaBaoChallengeLevelInfo))
 		{
-			_1 = 14732;
+			p3 = 14732;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public void _0024RSD(int _1, int _1)
+	public void _0024TTD(int p1, int p2)
 	{
-		m_compBattleBase._0024JJd(BattleType.BattleType_FaBaoChallenge, _1, _1);
-		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = _0024RSB(_1, _1);
+		m_compBattleBase._0024LKd(BattleType.BattleType_FaBaoChallenge, p1, p2);
+		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = _0024aTB(p1, p2);
 		m_operateLog.OutputFightOperateLog(configDataFaBaoChallengeLevelInfo.BattleSceneId, BattleType.BattleType_FaBaoChallenge, BattleControlType.BattleControlType_Mone, BattleResult.Start);
 	}
 
-	public void _0024sSD(int _1, int _1, List<int> _1, List<int> _1)
+	public void _0024uTD(int p1, int p2, List<int> p3, List<int> p4)
 	{
-		FaBaoChallengeDifficultyInfo faBaoChallengeDifficultyInfo = _0024lkb._0024SXe(_1);
-		bool flag = _1 > faBaoChallengeDifficultyInfo.HighestNumber;
-		_0024PSB(_1, _1);
-		if (_1 != null)
+		FaBaoChallengeDifficultyInfo faBaoChallengeDifficultyInfo = _0024IKb._0024Hze(p1);
+		bool flag = p2 > faBaoChallengeDifficultyInfo.HighestNumber;
+		_0024ytB(p1, p2);
+		if (p3 != null)
 		{
-			foreach (int item in _1)
+			foreach (int item in p3)
 			{
-				_0024QSB(item);
+				_0024ztB(item);
 			}
 		}
-		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = _0024RSB(_1, _1);
-		string text = $"{_1}_{_1}";
+		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = _0024aTB(p1, p2);
+		string text = $"{p1}_{p2}";
 		int num = (flag ? configDataFaBaoChallengeLevelInfo.FirstEnergySuccess : configDataFaBaoChallengeLevelInfo.EnergySuccess);
 		if (num > 0)
 		{
-			m_compBasicCtxBase._0024BjD(-num, GameFunctionType.GameFunctionType_FaBaoChallenge, _1: true, text);
+			m_compBasicCtxBase._0024DkD(-num, GameFunctionType.GameFunctionType_FaBaoChallenge, p3: true, text);
 		}
 		int num2 = (flag ? configDataFaBaoChallengeLevelInfo.FirstPlayerExp : configDataFaBaoChallengeLevelInfo.PlayerExp);
 		if (num2 > 0)
 		{
-			m_compBasicCtxBase._0024bjD(num2, GameFunctionType.GameFunctionType_FaBaoChallenge, text);
+			m_compBasicCtxBase._0024dkD(num2, GameFunctionType.GameFunctionType_FaBaoChallenge, text);
 		}
 		int num3 = (flag ? configDataFaBaoChallengeLevelInfo.FirstCharacterExpReward : configDataFaBaoChallengeLevelInfo.CharacterExpReward);
-		if (num3 > 0 && _1 != null && _1.Count > 0)
+		if (num3 > 0 && p4 != null && p4.Count > 0)
 		{
-			foreach (int item2 in _1)
+			foreach (int item2 in p4)
 			{
-				m_compCharacterBase._0024smD(item2, num3, GameFunctionType.GameFunctionType_FaBaoChallenge);
+				m_compCharacterBase._0024unD(item2, num3, GameFunctionType.GameFunctionType_FaBaoChallenge);
 			}
 		}
-		_0024qSB(_1, _1, _1);
-		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.FaBaoChallengeBattleFinished));
+		_0024YtB(p1, p2, p3);
+		m_compEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.FaBaoChallengeBattleFinished));
 	}
 
-	public int _0024SSD(int _1)
+	public int _0024UTD(int p1)
 	{
-		List<int> list = _0024TSB();
+		List<int> list = _0024cTB();
 		if (list.Count == 0)
 		{
 			return 0;
 		}
-		if (_1 != 0 && !list.Contains(_1))
+		if (p1 != 0 && !list.Contains(p1))
 		{
 			return 0;
 		}
 		int num = 0;
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			foreach (int item in list)
 			{
-				num += _0024USB(item);
+				num += _0024dTB(item);
 			}
 		}
 		else
 		{
-			num = _0024USB(_1);
+			num = _0024dTB(p1);
 		}
 		return num;
 	}
 
-	public FaBaoChallengeDifficultyInfo _0024tSD(int _1)
+	public FaBaoChallengeDifficultyInfo _0024vTD(int p1)
 	{
-		return _0024lkb._0024SXe(_1);
+		return _0024IKb._0024Hze(p1);
 	}
 
-	public bool _0024TSD(int _1)
+	public bool _0024VTD(int p1)
 	{
-		if (!_0024TSB().Contains(_1))
+		if (!_0024cTB().Contains(p1))
 		{
 			return false;
 		}
-		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(_1);
-		return _0024lkb._0024uXe(configDataFaBaoChallengeLevelInfo.LevelDifficulty) >= configDataFaBaoChallengeLevelInfo.LevelNumber;
+		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(p1);
+		return _0024IKb._0024jze(configDataFaBaoChallengeLevelInfo.LevelDifficulty) >= configDataFaBaoChallengeLevelInfo.LevelNumber;
 	}
 
-	protected void _0024PSB(int _1, int _1)
+	protected void _0024ytB(int p1, int p2)
 	{
-		FaBaoChallengeDifficultyInfo faBaoChallengeDifficultyInfo = _0024lkb._0024SXe(_1);
-		if (_1 > faBaoChallengeDifficultyInfo.HighestNumber)
+		FaBaoChallengeDifficultyInfo faBaoChallengeDifficultyInfo = _0024IKb._0024Hze(p1);
+		if (p2 > faBaoChallengeDifficultyInfo.HighestNumber)
 		{
-			_0024lkb._0024UXe(_1, _1);
+			_0024IKb._0024Jze(p1, p2);
 		}
-		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = _0024RSB(_1, _1);
-		int val = _0024vSB();
+		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = _0024aTB(p1, p2);
+		int val = _0024DTB();
 		val = Math.Max(val, configDataFaBaoChallengeLevelInfo.FaBaoLevel);
-		foreach (FaBaoChallengeDifficultyInfo item in _0024lkb._0024sXe())
+		foreach (FaBaoChallengeDifficultyInfo item in _0024IKb._0024hze())
 		{
 			if (item.FaBaoLevel < val)
 			{
-				_0024lkb._0024VXe(item.LevelDifficulty, val);
+				_0024IKb._0024Kze(item.LevelDifficulty, val);
 			}
 		}
 	}
 
-	protected void _0024qSB(int _1, int _1, List<int> _1)
+	protected void _0024YtB(int p1, int p2, List<int> p3)
 	{
-		int battleSceneId = _0024RSB(_1, _1).BattleSceneId;
+		int battleSceneId = _0024aTB(p1, p2).BattleSceneId;
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(battleSceneId);
 		List<int> list = new List<int>();
 		for (int i = 0; i < configDataBattleSceneInfo.BattleAchievementIds.Count; i++)
 		{
-			if (_1.Contains(configDataBattleSceneInfo.BattleAchievementIds.get_Item(i)))
+			if (p3.Contains(configDataBattleSceneInfo.BattleAchievementIds.get_Item(i)))
 			{
 				list.Add(i);
 			}
 		}
-		foreach (FaBaoChallengeDifficultyInfo item in _0024lkb._0024sXe())
+		foreach (FaBaoChallengeDifficultyInfo item in _0024IKb._0024hze())
 		{
-			if (item.LevelDifficulty >= _1)
+			if (item.LevelDifficulty >= p1)
 			{
 				continue;
 			}
-			_0024PSB(item.LevelDifficulty, _1);
-			ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = _0024RSB(item.LevelDifficulty, _1);
+			_0024ytB(item.LevelDifficulty, p2);
+			ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = _0024aTB(item.LevelDifficulty, p2);
 			configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataFaBaoChallengeLevelInfo.BattleSceneId);
 			foreach (int item2 in list)
 			{
 				if (item2 < configDataBattleSceneInfo.BattleAchievementIds.Count)
 				{
-					_0024QSB(configDataBattleSceneInfo.BattleAchievementIds.get_Item(item2));
+					_0024ztB(configDataBattleSceneInfo.BattleAchievementIds.get_Item(item2));
 				}
 			}
 		}
 	}
 
-	protected void _0024QSB(int _1)
+	protected void _0024ztB(int p1)
 	{
-		if (!m_compBattleBase._0024wJd(_1))
+		if (!m_compBattleBase._0024yKd(p1))
 		{
-			m_compBattleBase._0024WJd(_1);
-			m_operateLog.OutputAchievementOperateLog(AchievementType.AchievementType_FaBaoChallenge, _1);
+			m_compBattleBase._0024YKd(p1);
+			m_operateLog.OutputAchievementOperateLog(AchievementType.AchievementType_FaBaoChallenge, p1);
 		}
 	}
 
-	public int _0024rSB()
+	public int _0024ZtB()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024VYD(_0024sSB());
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024XZD(_0024ATB());
 		if (iLBOperationalActivityBase == null)
 		{
 			return 0;
 		}
-		DateTime dateTime = iLBOperationalActivityBase._0024RIe();
-		dateTime = UnnaturalTimeCalculator._0024vMb(dateTime);
-		DateTime dateTime2 = UnnaturalTimeCalculator._0024vMb(m_compBasicCtxBase._0024NTd());
-		if (dateTime2 < dateTime)
+		DateTime p = iLBOperationalActivityBase._0024Gke();
+		p = UnnaturalTimeCalculator._0024bNb(p);
+		DateTime dateTime = UnnaturalTimeCalculator._0024bNb(m_compBasicCtxBase._0024PUd());
+		if (dateTime < p)
 		{
 			return 0;
 		}
-		return (int)(dateTime2 - dateTime).TotalDays + 1;
+		return (int)(dateTime - p).TotalDays + 1;
 	}
 
-	protected ConfigDataFaBaoChallengeLevelInfo _0024RSB(int _1, int _1)
+	protected ConfigDataFaBaoChallengeLevelInfo _0024aTB(int p1, int p2)
 	{
-		foreach (int item in _0024TSB())
+		foreach (int item in _0024cTB())
 		{
 			ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(item);
-			if (configDataFaBaoChallengeLevelInfo.LevelDifficulty == _1 && configDataFaBaoChallengeLevelInfo.LevelNumber == _1)
+			if (configDataFaBaoChallengeLevelInfo.LevelDifficulty == p1 && configDataFaBaoChallengeLevelInfo.LevelNumber == p2)
 			{
 				return configDataFaBaoChallengeLevelInfo;
 			}
@@ -271,72 +271,72 @@ public abstract class GamePlayerCompFaBaoChallengeBase : GamePlayerCompBase, IGa
 		return null;
 	}
 
-	private int _0024sSB()
+	private int _0024ATB()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024xYD(OperationalActivityType.OperationalActivityType_FaBaoChallenge);
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024tIe(m_compBasicCtxBase._0024NTd()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024zZD(OperationalActivityType.OperationalActivityType_FaBaoChallenge);
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024ike(m_compBasicCtxBase._0024PUd()))
 		{
-			return iLBOperationalActivityBase._0024pIe();
+			return iLBOperationalActivityBase._0024eke();
 		}
 		return 0;
 	}
 
-	private void _0024SSB(int _1)
+	private void _0024bTB(int p1)
 	{
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1);
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(p1);
 		if (configDataOperationalActivityInfo == null || configDataOperationalActivityInfo.ActivityType != OperationalActivityType.OperationalActivityType_FaBaoChallenge)
 		{
 			return;
 		}
 		HashSet<int> hashSet = new HashSet<int>();
-		foreach (int item in _0024TSB(_1))
+		foreach (int item in _0024cTB(p1))
 		{
 			ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(item);
 			hashSet.Add(configDataFaBaoChallengeLevelInfo.LevelDifficulty);
 		}
 		foreach (int item2 in hashSet)
 		{
-			if (_0024lkb._0024SXe(item2) == null)
+			if (_0024IKb._0024Hze(item2) == null)
 			{
 				FaBaoChallengeDifficultyInfo faBaoChallengeDifficultyInfo = new FaBaoChallengeDifficultyInfo();
 				faBaoChallengeDifficultyInfo.LevelDifficulty = item2;
 				faBaoChallengeDifficultyInfo.HighestNumber = 0;
 				faBaoChallengeDifficultyInfo.FaBaoLevel = 1;
-				_0024lkb._0024tXe(faBaoChallengeDifficultyInfo);
+				_0024IKb._0024ize(faBaoChallengeDifficultyInfo);
 			}
 		}
 	}
 
-	private void _0024tSB(int _1)
+	private void _0024BTB(int p1)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1).ActivityType != OperationalActivityType.OperationalActivityType_FaBaoChallenge)
+		if (ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(p1).ActivityType != OperationalActivityType.OperationalActivityType_FaBaoChallenge)
 		{
 			return;
 		}
-		_0024lkb._0024TXe();
-		ConfigDataFaBaoChallengeActivityInfo configDataFaBaoChallengeActivityInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeActivityInfo(_1);
+		_0024IKb._0024Ize();
+		ConfigDataFaBaoChallengeActivityInfo configDataFaBaoChallengeActivityInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeActivityInfo(p1);
 		if (configDataFaBaoChallengeActivityInfo == null)
 		{
 			return;
 		}
 		foreach (int missionId in configDataFaBaoChallengeActivityInfo.MissionIds)
 		{
-			m_compMissionBase._0024uhe(missionId);
+			m_compMissionBase._0024jIe(missionId);
 		}
 		foreach (int levelId in configDataFaBaoChallengeActivityInfo.LevelIds)
 		{
 			ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(levelId);
-			m_compBattleBase._0024XJd(configDataFaBaoChallengeLevelInfo.BattleSceneId, _1: false);
+			m_compBattleBase._0024ZKd(configDataFaBaoChallengeLevelInfo.BattleSceneId, p2: false);
 		}
 	}
 
-	protected List<int> _0024TSB(int _1 = 0)
+	protected List<int> _0024cTB(int p1 = 0)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			_1 = _0024sSB();
+			p1 = _0024ATB();
 		}
-		ConfigDataFaBaoChallengeActivityInfo configDataFaBaoChallengeActivityInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeActivityInfo(_1);
+		ConfigDataFaBaoChallengeActivityInfo configDataFaBaoChallengeActivityInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeActivityInfo(p1);
 		if (configDataFaBaoChallengeActivityInfo == null)
 		{
 			return EnumerableEmptyRefs.EmptyListInts;
@@ -344,14 +344,14 @@ public abstract class GamePlayerCompFaBaoChallengeBase : GamePlayerCompBase, IGa
 		return configDataFaBaoChallengeActivityInfo.LevelIds;
 	}
 
-	protected bool _0024uSB(ConfigDataFaBaoChallengeLevelInfo _1)
+	protected bool _0024CTB(ConfigDataFaBaoChallengeLevelInfo p1)
 	{
-		return _0024rSB() > _1.UnlockDay;
+		return _0024ZtB() > p1.UnlockDay;
 	}
 
-	protected int _0024USB(int _1)
+	protected int _0024dTB(int p1)
 	{
-		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(_1);
+		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(p1);
 		if (configDataFaBaoChallengeLevelInfo == null)
 		{
 			return 0;
@@ -359,7 +359,7 @@ public abstract class GamePlayerCompFaBaoChallengeBase : GamePlayerCompBase, IGa
 		int num = 0;
 		foreach (int battleAchievementId in ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataFaBaoChallengeLevelInfo.BattleSceneId).BattleAchievementIds)
 		{
-			if (m_compBattleBase._0024wJd(battleAchievementId))
+			if (m_compBattleBase._0024yKd(battleAchievementId))
 			{
 				num++;
 			}
@@ -367,10 +367,10 @@ public abstract class GamePlayerCompFaBaoChallengeBase : GamePlayerCompBase, IGa
 		return num;
 	}
 
-	protected int _0024vSB()
+	protected int _0024DTB()
 	{
 		int num = 0;
-		foreach (FaBaoChallengeDifficultyInfo item in _0024lkb._0024sXe())
+		foreach (FaBaoChallengeDifficultyInfo item in _0024IKb._0024hze())
 		{
 			if (num < item.FaBaoLevel)
 			{
@@ -382,290 +382,290 @@ public abstract class GamePlayerCompFaBaoChallengeBase : GamePlayerCompBase, IGa
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
+		return EventPipeHelper._0024KHb()._0024mHb(GetSupportEventIds());
 	}
 
-	public void OnEvent(GameEvent _1)
+	public void OnEvent(GameEvent p1)
 	{
-		switch (_1.m_eventId)
+		switch (p1.m_eventId)
 		{
 		case GameEventIdDefine.OperationalActivityStarted:
-			_0024SSB(((GameEventDefault)_1).m_p1);
+			_0024bTB(((GameEventDefault)p1).m_p1);
 			break;
 		case GameEventIdDefine.OperationalActivityRemoved:
-			_0024tSB(((GameEventDefault)_1).m_p1);
+			_0024BTB(((GameEventDefault)p1).m_p1);
 			break;
 		}
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
 	{
-		return _0024Lkb;
+		return _0024jKb;
 	}
 
-	public IEnumerable<BattleType> _0024Pkd()
+	public IEnumerable<BattleType> _0024Rld()
 	{
 		yield return BattleType.BattleType_FaBaoChallenge;
 	}
 
-	private bool _0024uSD(BattleType _1, out int _1)
+	private bool _0024wTD(BattleType p1, out int p2)
 	{
-		_1 = 4181;
+		p2 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024sld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $uSD
-		return this._0024uSD(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $wTD
+		return this._0024wTD(p1, out p2);
 	}
 
-	private IEnumerable<int> _0024USD(BattleType _1)
+	private IEnumerable<int> _0024WTD(BattleType p1)
 	{
 		return null;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Sld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $USD
-		return this._0024USD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $WTD
+		return this._0024WTD(p1);
 	}
 
-	private BattleBase _0024vSD(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024xTD(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		return new Battle4SinglePlayer(_1);
+		return new Battle4SinglePlayer(p2);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024tld(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $vSD
-		return this._0024vSD(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $xTD
+		return this._0024xTD(p1, p2);
 	}
 
-	private void _0024VSD(BattleType _1)
+	private void _0024XTD(BattleType p1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Tld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $VSD
-		this._0024VSD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $XTD
+		this._0024XTD(p1);
 	}
 
-	private void _0024wSD(BattleType _1, out int _1)
+	private void _0024yTD(BattleType p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024uld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $wSD
-		this._0024wSD(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $yTD
+		this._0024yTD(p1, out p2);
 	}
 
-	private BattleCamp _0024WSD(BattleType _1)
+	private BattleCamp _0024YTD(BattleType p1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Uld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $WSD
-		return this._0024WSD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $YTD
+		return this._0024YTD(p1);
 	}
 
-	private bool _0024xSD(BattleType _1)
-	{
-		return false;
-	}
-
-	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $xSD
-		return this._0024xSD(_1);
-	}
-
-	private bool _0024XSD(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
-	{
-		throw new NotImplementedException();
-	}
-
-	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $XSD
-		return this._0024XSD(_1, _1, out _1);
-	}
-
-	public bool _0024wjd(BattleType _1)
+	private bool _0024zTD(BattleType p1)
 	{
 		return false;
 	}
 
-	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	bool ICustomizedProviderForBattle._0024vld(BattleType p1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $zTD
+		return this._0024zTD(p1);
+	}
+
+	private bool _0024ZTD(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024ySD(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	bool ICustomizedProviderForBattle._0024Vld(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $ZTD
+		return this._0024ZTD(p1, p2, out p3);
+	}
+
+	public bool _0024ykd(BattleType p1)
+	{
+		return false;
+	}
+
+	public bool _0024Ykd(BattleType p1, int p2, out int p3)
+	{
+		throw new NotImplementedException();
+	}
+
+	private void _0024auD(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024wld(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ySD
-		this._0024ySD(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $auD
+		this._0024auD(p1, ref p2, ref p3, ref p4, ref p5);
 	}
 
-	private void _0024YSD(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
-	{
-	}
-
-	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $YSD
-		this._0024YSD(_1, ref _1, ref _1, _1);
-	}
-
-	private void _0024zSD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	private void _0024AuD(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	void ICustomizedProviderForBattle._0024Wld(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $zSD
-		this._0024zSD(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $AuD
+		this._0024AuD(p1, ref p2, ref p3, p4);
 	}
 
-	private void _0024ZSD(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024buD(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ZSD
-		this._0024ZSD(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $buD
+		this._0024buD(p1, p2, ref p3, ref p4);
 	}
 
-	private IEnumerable<int> _0024atD(BattleType _1)
+	private void _0024BuD(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
+	{
+	}
+
+	void ICustomizedProviderForBattle._0024Xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $BuD
+		this._0024BuD(p1, p2, ref p3, ref p4);
+	}
+
+	private IEnumerable<int> _0024cuD(BattleType p1)
 	{
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024yld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $atD
-		return this._0024atD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $cuD
+		return this._0024cuD(p1);
 	}
 
-	private IEnumerable<BattleType> _0024AtD()
+	private IEnumerable<BattleType> _0024CuD()
 	{
 		yield return BattleType.BattleType_FaBaoChallenge;
 	}
 
-	IEnumerable<BattleType> ICustomizedFaBaoProviderForBattle._0024aKd()
+	IEnumerable<BattleType> ICustomizedFaBaoProviderForBattle._0024cLd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $AtD
-		return this._0024AtD();
+		//ILSpy generated this explicit interface implementation from .override directive in $CuD
+		return this._0024CuD();
 	}
 
-	private bool _0024btD(BattleType _1)
+	private bool _0024duD(BattleType p1)
 	{
-		if (_1 == BattleType.BattleType_FaBaoChallenge)
+		if (p1 == BattleType.BattleType_FaBaoChallenge)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	bool ICustomizedFaBaoProviderForBattle._0024AKd(BattleType _1)
+	bool ICustomizedFaBaoProviderForBattle._0024CLd(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $btD
-		return this._0024btD(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $duD
+		return this._0024duD(p1);
 	}
 
-	private void _0024BtD(BattleType _1, PlayerTeamBattleFormationInfo _1)
+	private void _0024DuD(BattleType p1, PlayerTeamBattleFormationInfo p2)
 	{
-		if (_1 != BattleType.BattleType_FaBaoChallenge)
+		if (p1 != BattleType.BattleType_FaBaoChallenge)
 		{
 			return;
 		}
-		PlayerTeamBattleFormationInfo.FaBaoItem faBaoItem = _0024VSB();
+		PlayerTeamBattleFormationInfo.FaBaoItem faBaoItem = _0024eTB();
 		if (faBaoItem != null)
 		{
-			_1.m_fabaoItems.Add(faBaoItem);
-			ConfigDataFaBaoChallengeActivityInfo configDataFaBaoChallengeActivityInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeActivityInfo(_0024sSB());
+			p2.m_fabaoItems.Add(faBaoItem);
+			ConfigDataFaBaoChallengeActivityInfo configDataFaBaoChallengeActivityInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeActivityInfo(_0024ATB());
 			if (configDataFaBaoChallengeActivityInfo != null)
 			{
-				_1.m_fabaoRuleId = configDataFaBaoChallengeActivityInfo.RuleId;
+				p2.m_fabaoRuleId = configDataFaBaoChallengeActivityInfo.RuleId;
 			}
 		}
 	}
 
-	void ICustomizedFaBaoProviderForBattle._0024bKd(BattleType _1, PlayerTeamBattleFormationInfo _1)
+	void ICustomizedFaBaoProviderForBattle._0024dLd(BattleType p1, PlayerTeamBattleFormationInfo p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $BtD
-		this._0024BtD(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $DuD
+		this._0024DuD(p1, p2);
 	}
 
-	private bool _0024ctD(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	private bool _0024euD(BattleType p1, PlayerTeamBattleFormationInfo p2, out int p3)
 	{
-		_1 = 0;
-		if (_1 == BattleType.BattleType_FaBaoChallenge)
+		p3 = 0;
+		if (p1 == BattleType.BattleType_FaBaoChallenge)
 		{
-			if (_1.m_fabaoItems.Count != 1)
+			if (p2.m_fabaoItems.Count != 1)
 			{
-				_1 = 14734;
+				p3 = 14734;
 				return false;
 			}
-			PlayerTeamBattleFormationInfo.FaBaoItem faBaoItem = _1.m_fabaoItems.get_Item(0);
+			PlayerTeamBattleFormationInfo.FaBaoItem faBaoItem = p2.m_fabaoItems.get_Item(0);
 			if (faBaoItem.m_faBaoInstanceInfo == null)
 			{
-				_1 = 14734;
+				p3 = 14734;
 				return false;
 			}
-			PlayerTeamBattleFormationInfo.FaBaoItem faBaoItem2 = _0024VSB();
+			PlayerTeamBattleFormationInfo.FaBaoItem faBaoItem2 = _0024eTB();
 			if (faBaoItem2 == null || !faBaoItem.m_faBaoInstanceInfo.Equals(faBaoItem2.m_faBaoInstanceInfo))
 			{
-				_1 = 14734;
+				p3 = 14734;
 				return false;
 			}
 			int num = 0;
-			ConfigDataFaBaoChallengeActivityInfo configDataFaBaoChallengeActivityInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeActivityInfo(_0024sSB());
+			ConfigDataFaBaoChallengeActivityInfo configDataFaBaoChallengeActivityInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeActivityInfo(_0024ATB());
 			if (configDataFaBaoChallengeActivityInfo != null)
 			{
 				num = configDataFaBaoChallengeActivityInfo.RuleId;
 			}
-			if (num != _1.m_fabaoRuleId)
+			if (num != p2.m_fabaoRuleId)
 			{
-				_1 = 14734;
+				p3 = 14734;
 				return false;
 			}
-			if (_1.m_fabaoCarryId != 0)
+			if (p2.m_fabaoCarryId != 0)
 			{
-				_1 = 13037;
+				p3 = 13037;
 				return false;
 			}
 		}
 		return true;
 	}
 
-	bool ICustomizedFaBaoProviderForBattle._0024BKd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	bool ICustomizedFaBaoProviderForBattle._0024DLd(BattleType p1, PlayerTeamBattleFormationInfo p2, out int p3)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ctD
-		return this._0024ctD(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $euD
+		return this._0024euD(p1, p2, out p3);
 	}
 
-	private PlayerTeamBattleFormationInfo.FaBaoItem _0024VSB()
+	private PlayerTeamBattleFormationInfo.FaBaoItem _0024eTB()
 	{
-		int num = m_compBattleBase._0024IJd(0);
-		int num2 = m_compBattleBase._0024IJd(1);
-		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = _0024RSB(num, num2);
+		int p = m_compBattleBase._0024KKd(0);
+		int p2 = m_compBattleBase._0024KKd(1);
+		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = _0024aTB(p, p2);
 		if (configDataFaBaoChallengeLevelInfo == null)
 		{
 			return null;
 		}
 		FaBaoInstanceInfo faBaoInstanceInfo = new FaBaoInstanceInfo(configDataFaBaoChallengeLevelInfo.FaBaoId);
-		int level = _0024lkb._0024vXe(num);
+		int level = _0024IKb._0024kze(p);
 		faBaoInstanceInfo.CurLevel = new FaBaoLevelInfo
 		{
 			Level = level

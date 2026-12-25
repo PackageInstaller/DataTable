@@ -11,18 +11,18 @@ internal class GuildBattlePveDataSection : GuildBattlePveDataSectionBase, IGuild
 	{
 	}
 
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
 	}
 
-	public void UpdateGuildBattleInfoFromPB(ProGuildBattleEntityInfo _1)
+	public void UpdateGuildBattleInfoFromPB(ProGuildBattleEntityInfo p1)
 	{
-		if (_1 != null && _1.DynamicInfo != null && _1.DynamicInfo.PveUserInfo != null)
+		if (p1 != null && p1.DynamicInfo != null && p1.DynamicInfo.PveUserInfo != null)
 		{
-			for (int i = 0; i < _1.DynamicInfo.PveUserInfo.UserLevelGroupInfo.Count; i++)
+			for (int i = 0; i < p1.DynamicInfo.PveUserInfo.UserLevelGroupInfo.Count; i++)
 			{
-				CurPVELevelGroupIds[i] = _1.DynamicInfo.PveUserInfo.UserLevelGroupInfo.get_Item(i);
+				CurPVELevelGroupIds[i] = p1.DynamicInfo.PveUserInfo.UserLevelGroupInfo.get_Item(i);
 			}
 		}
 	}

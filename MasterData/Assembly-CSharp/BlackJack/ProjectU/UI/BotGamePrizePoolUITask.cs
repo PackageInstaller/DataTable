@@ -44,44 +44,44 @@ public class BotGamePrizePoolUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BotGamePrizePoolUITask StartTask(UIIntent _1 = null)
+	public static BotGamePrizePoolUITask StartTask(UIIntent p1 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "BotGamePrizePoolUITask");
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as BotGamePrizePoolUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, "BotGamePrizePoolUITask");
+		return UIManager.Instance.StartUITask(p2, p2: true) as BotGamePrizePoolUITask;
 	}
 
 	public static bool UpdateRedPoint()
 	{
 		int num = 0;
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
 		if (botGameGSEntryInfo?.Conf.BattleRewardInfo != null)
 		{
-			int currMaxScore = GameStaticVar.gamePlayer._0024Bud();
-			int num2 = botGameGSEntryInfo.Conf.BattleRewardInfo.OrderByDescending((BotBattleRewardInfo botBattleRewardInfo) => botBattleRewardInfo.Score).FirstOrDefault((BotBattleRewardInfo botBattleRewardInfo) => currMaxScore >= botBattleRewardInfo.Score)?.Score ?? 0;
-			if (GameStaticVar.gamePlayer._0024ykD(num2, out var _))
+			int currMaxScore = GameStaticVar.gamePlayer._0024Dvd();
+			int p = botGameGSEntryInfo.Conf.BattleRewardInfo.OrderByDescending((BotBattleRewardInfo botBattleRewardInfo) => botBattleRewardInfo.Score).FirstOrDefault((BotBattleRewardInfo botBattleRewardInfo) => currMaxScore >= botBattleRewardInfo.Score)?.Score ?? 0;
+			if (GameStaticVar.gamePlayer._0024aLD(p, out var _))
 			{
 				num = 1;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_BotGame_Prize_Reward_Battle_Damage, num);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_BotGame_Prize_Reward_Battle_Damage, num);
 		return num > 0;
 	}
 
-	public BotGamePrizePoolUITask(string _1)
+	public BotGamePrizePoolUITask(string p1)
 		: base("BotGamePrizePoolUITask")
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -99,15 +99,15 @@ public class BotGamePrizePoolUITask : UITask
 	{
 		m_totalBonus = 0;
 		m_isNotBot = true;
-		new BotGamePreviewBotNetTask().Send((BotGamePreviewBotNetTask botGamePreviewBotNetTask) =>
+		new BotGamePreviewBotNetTask().Send((BotGamePreviewBotNetTask p1) =>
 		{
-			if (botGamePreviewBotNetTask.Result == 0)
+			if (p1.Result == 0)
 			{
-				foreach (BotGamePreviewBotItemInfo previewInfo in botGamePreviewBotNetTask.PreviewInfos)
+				foreach (BotGamePreviewBotItemInfo previewInfo in p1.PreviewInfos)
 				{
 					m_totalBonus += previewInfo.GetBotBonus;
 				}
-				if (botGamePreviewBotNetTask.PreviewInfos != null && botGamePreviewBotNetTask.PreviewInfos.Count > 0)
+				if (p1.PreviewInfos != null && p1.PreviewInfos.Count > 0)
 				{
 					m_isNotBot = false;
 				}
@@ -141,15 +141,15 @@ public class BotGamePrizePoolUITask : UITask
 		bool isInit = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
 		if (isInit)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_totalBonus);
-		m_actionOnNetUpdate = (int num) =>
+		m_actionOnNetUpdate = (int p2) =>
 		{
-			m_mainCtrl.UpdateView(num);
+			m_mainCtrl.UpdateView(p2);
 			m_actionOnNetUpdate = null;
 		};
-		Action<bool> action = (bool flag) =>
+		Action<bool> p = (bool flag) =>
 		{
 			if (flag)
 			{
@@ -163,7 +163,7 @@ public class BotGamePrizePoolUITask : UITask
 				}
 			}
 		};
-		ManualSimpleSceneTask.UpdateTask("BotGameMainEntryBattleSceneTask", BotGameMainEntryUITask.m_sceneBattlePaths.get_Item(0), action);
+		ManualSimpleSceneTask.UpdateTask("BotGameMainEntryBattleSceneTask", BotGameMainEntryUITask.m_sceneBattlePaths.get_Item(0), p);
 	}
 
 	protected override void OnTick()
@@ -175,13 +175,13 @@ public class BotGamePrizePoolUITask : UITask
 		}
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -191,9 +191,9 @@ public class BotGamePrizePoolUITask : UITask
 		});
 	}
 
-	private void OnZhangBenClick(UIControllerBase _1)
+	private void OnZhangBenClick(UIControllerBase p1)
 	{
-		BotGameBetRankUITask.StartUITask(m_currIntent, GameStaticVar.gamePlayer._0024RkD(), null, (bool flag) =>
+		BotGameBetRankUITask.StartUITask(m_currIntent, GameStaticVar.gamePlayer._0024TlD(), null, (bool flag) =>
 		{
 			if (flag)
 			{
@@ -202,15 +202,15 @@ public class BotGamePrizePoolUITask : UITask
 		});
 	}
 
-	private void OnShopClick(UIControllerBase _1)
+	private void OnShopClick(UIControllerBase p1)
 	{
-		List<ILBOperationalActivityBase> list = m_playerContext.GamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_BotGame).ToList();
+		List<ILBOperationalActivityBase> list = m_playerContext.GamePlayer._0024VZD(OperationalActivityType.OperationalActivityType_BotGame).ToList();
 		if (list.Count == 0)
 		{
 			Debug.LogError("in OnShopCb,, OperationalActivityType_BaoQingTian isnull ");
 			return;
 		}
-		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(list.get_Item(0)._0024pIe());
+		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(list.get_Item(0)._0024eke());
 		if (!recycleStoreInstanceId.HasValue)
 		{
 			Debug.LogError("ActivityStoreExchangeUITask storeId is null !");
@@ -220,7 +220,7 @@ public class BotGamePrizePoolUITask : UITask
 		Pause();
 	}
 
-	private void OnRewardClick(UIControllerBase _1)
+	private void OnRewardClick(UIControllerBase p1)
 	{
 		new BotGameGetMyBotNetTask().Send((BotGameGetMyBotNetTask botGameGetMyBotNetTask) =>
 		{
@@ -230,35 +230,35 @@ public class BotGamePrizePoolUITask : UITask
 			}
 			else
 			{
-				BotGameBattleDamageRewardUITask.StartUITask(_1: false, botGameGetMyBotNetTask.BottedInfo, CurrentIntent, OnRewardUIOpenEnd);
+				BotGameBattleDamageRewardUITask.StartUITask(p1: false, botGameGetMyBotNetTask.BottedInfo, CurrentIntent, OnRewardUIOpenEnd);
 			}
 		});
 	}
 
-	private void OnRewardUIOpenEnd(bool _1)
+	private void OnRewardUIOpenEnd(bool p1)
 	{
-		int currMaxScore = GameStaticVar.gamePlayer._0024Bud();
-		int num = GameStaticVar.gamePlayer._0024UkD().Conf.BattleRewardInfo.OrderByDescending((BotBattleRewardInfo botBattleRewardInfo) => botBattleRewardInfo.Score).FirstOrDefault((BotBattleRewardInfo botBattleRewardInfo) => currMaxScore >= botBattleRewardInfo.Score)?.Score ?? 0;
-		if (!GameStaticVar.gamePlayer._0024ykD(num, out var _))
+		int currMaxScore = GameStaticVar.gamePlayer._0024Dvd();
+		int p2 = GameStaticVar.gamePlayer._0024WlD().Conf.BattleRewardInfo.OrderByDescending((BotBattleRewardInfo botBattleRewardInfo) => botBattleRewardInfo.Score).FirstOrDefault((BotBattleRewardInfo botBattleRewardInfo) => currMaxScore >= botBattleRewardInfo.Score)?.Score ?? 0;
+		if (!GameStaticVar.gamePlayer._0024aLD(p2, out var _))
 		{
 			return;
 		}
-		new BotGameBattleRewardNetTask(num).Send((BotGameBattleRewardNetTask botGameBattleRewardNetTask) =>
+		new BotGameBattleRewardNetTask(p2).Send((BotGameBattleRewardNetTask botGameBattleRewardNetTask) =>
 		{
 			if (botGameBattleRewardNetTask.Result == 0)
 			{
 				ShowRewardUITask.StartUITask(botGameBattleRewardNetTask.BattleRewards);
-				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_BotGame_Prize_Reward_Battle_Damage, 0);
+				Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_BotGame_Prize_Reward_Battle_Damage, 0);
 			}
 		});
 	}
 
-	private void OnExplainClick(UIControllerBase _1)
+	private void OnExplainClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_BotGame_PrizePool);
 	}
 
-	private void OnMyBonusClick(UIControllerBase _1)
+	private void OnMyBonusClick(UIControllerBase p1)
 	{
 		if (!m_isNotBot)
 		{

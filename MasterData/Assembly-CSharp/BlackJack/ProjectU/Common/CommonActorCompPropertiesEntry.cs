@@ -5,102 +5,102 @@ namespace BlackJack.ProjectU.Common;
 
 public class CommonActorCompPropertiesEntry : CommonActorCompBase, ICommonActorCompPropertiesEntry, ICommonActorPropertiesEntry, ICommonActorComp
 {
-	private IActorCompPropertiesCalc _0024dk;
+	private IActorCompPropertiesCalc _0024Dk;
 
-	public CommonActorCompPropertiesEntry(ICommonActorCompOwner _1)
-		: base(_1)
+	public CommonActorCompPropertiesEntry(ICommonActorCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
-		_0024dk = m_owner._0024QGd();
+		_0024Dk = m_owner._0024SHd();
 		return true;
 	}
 
-	public Fix64 _0024WoC()
+	public Fix64 _0024vpC()
 	{
-		return _0024dk._0024qFC(PropertiesId.PropertiesId_HpMax_F);
+		return _0024Dk._0024LGC(PropertiesId.PropertiesId_HpMax_F);
 	}
 
 	public Fix64 GetAttack()
 	{
-		return _0024dk._0024qFC(PropertiesId.PropertiesId_Attack_F);
+		return _0024Dk._0024LGC(PropertiesId.PropertiesId_Attack_F);
 	}
 
 	public Fix64 GetSpirit()
 	{
-		return _0024dk._0024qFC(PropertiesId.PropertiesId_Spirit_F);
+		return _0024Dk._0024LGC(PropertiesId.PropertiesId_Spirit_F);
 	}
 
-	public Fix64 _0024RfC()
+	public Fix64 _0024ngC()
 	{
-		return _0024dk._0024qFC(PropertiesId.PropertiesId_Speed_F);
+		return _0024Dk._0024LGC(PropertiesId.PropertiesId_Speed_F);
 	}
 
-	public Fix64 _0024sfC()
+	public Fix64 _0024NgC()
 	{
-		return _0024dk._0024qFC(PropertiesId.PropertiesId_DodgeRate_F);
+		return _0024Dk._0024LGC(PropertiesId.PropertiesId_DodgeRate_F);
 	}
 
-	public Fix64 _0024SfC()
+	public Fix64 _0024ogC()
 	{
-		return _0024dk._0024qFC(PropertiesId.PropertiesId_PhysicDefend_F);
+		return _0024Dk._0024LGC(PropertiesId.PropertiesId_PhysicDefend_F);
 	}
 
-	public Fix64 _0024tfC()
+	public Fix64 _0024OgC()
 	{
-		return _0024dk._0024qFC(PropertiesId.PropertiesId_PhysicDamageSub_F);
+		return _0024Dk._0024LGC(PropertiesId.PropertiesId_PhysicDamageSub_F);
 	}
 
-	public Fix64 _0024TfC()
+	public Fix64 _0024pgC()
 	{
-		return _0024dk._0024qFC(PropertiesId.PropertiesId_MagicDefend_F);
+		return _0024Dk._0024LGC(PropertiesId.PropertiesId_MagicDefend_F);
 	}
 
-	public Fix64 _0024ufC()
+	public Fix64 _0024PgC()
 	{
-		return _0024dk._0024qFC(PropertiesId.PropertiesId_MagicDamageSub_F);
+		return _0024Dk._0024LGC(PropertiesId.PropertiesId_MagicDamageSub_F);
 	}
 
-	public Fix64 _0024UfC()
-	{
-		return Fix64.Zero;
-	}
-
-	public Fix64 _0024vfC()
+	public Fix64 _0024qgC()
 	{
 		return Fix64.Zero;
 	}
 
-	public Fix64 _0024zv()
+	public Fix64 _0024QgC()
 	{
-		return _0024dk._0024qFC(PropertiesId.PropertiesId_CriticalRateBase_S);
+		return Fix64.Zero;
 	}
 
-	public Fix64 _0024VfC()
+	public Fix64 _0024AV()
 	{
-		return _0024dk._0024qFC(PropertiesId.PropertiesId_CriticalRate_F);
+		return _0024Dk._0024LGC(PropertiesId.PropertiesId_CriticalRateBase_S);
 	}
 
-	public Fix64 _0024wfC()
+	public Fix64 _0024rgC()
 	{
-		return _0024dk._0024qFC(PropertiesId.PropertiesId_OugiPowerPointMax_F);
+		return _0024Dk._0024LGC(PropertiesId.PropertiesId_CriticalRate_F);
 	}
 
-	public Fix64 _0024xfC()
+	public Fix64 _0024RgC()
 	{
-		return _0024dk._0024qFC(PropertiesId.PropertiesId_MovePointMax_F);
+		return _0024Dk._0024LGC(PropertiesId.PropertiesId_OugiPowerPointMax_F);
 	}
 
-	public Fix64 _0024WfC()
+	public Fix64 _0024SgC()
 	{
-		Fix64 fix = _0024xfC() + _0024dk._0024qFC(PropertiesId.PropertiesId_MovePointBonus_D);
-		Fix64 fix2 = _0024dk._0024qFC(PropertiesId.PropertiesId_MovePointMax_D);
+		return _0024Dk._0024LGC(PropertiesId.PropertiesId_MovePointMax_F);
+	}
+
+	public Fix64 _0024sgC()
+	{
+		Fix64 fix = _0024SgC() + _0024Dk._0024LGC(PropertiesId.PropertiesId_MovePointBonus_D);
+		Fix64 fix2 = _0024Dk._0024LGC(PropertiesId.PropertiesId_MovePointMax_D);
 		if (fix2 == Fix64.Zero)
 		{
 			return fix;
@@ -108,18 +108,18 @@ public class CommonActorCompPropertiesEntry : CommonActorCompBase, ICommonActorC
 		return Fix64.Min(fix2, fix);
 	}
 
-	public int _0024XfC()
+	public int _0024tgC()
 	{
-		return (int)(long)_0024dk._0024qFC(PropertiesId.PropertiesId_AdditionalCommonSkillSelectRange_D);
+		return (int)(long)_0024Dk._0024LGC(PropertiesId.PropertiesId_AdditionalCommonSkillSelectRange_D);
 	}
 
-	public int _0024yfC()
+	public int _0024TgC()
 	{
-		return (int)(long)_0024dk._0024qFC(PropertiesId.PropertiesId_AdditionalSkillSelectRange_D);
+		return (int)(long)_0024Dk._0024LGC(PropertiesId.PropertiesId_AdditionalSkillSelectRange_D);
 	}
 
-	public int _0024YfC()
+	public int _0024ugC()
 	{
-		return (int)(long)_0024dk._0024qFC(PropertiesId.PropertiesId_AdditionalSkillEffectRange_D);
+		return (int)(long)_0024Dk._0024LGC(PropertiesId.PropertiesId_AdditionalSkillEffectRange_D);
 	}
 }

@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class BagUseDescUITask(string _1) : UITask(typeof(BagUseDescUITask).Name)
+public sealed class BagUseDescUITask(string p1) : UITask(typeof(BagUseDescUITask).Name)
 {
 	private Action OnConfirm;
 
@@ -51,27 +51,27 @@ public sealed class BagUseDescUITask(string _1) : UITask(typeof(BagUseDescUITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BagUseDescUITask StartUITask(BagItem _1, BagItem _1, BagGiftUITask.ItemUseType _1, Action _1 = null, List<int> _1 = null, int _1 = 1)
+	public static BagUseDescUITask StartUITask(BagItem p1, BagItem p2, BagGiftUITask.ItemUseType p3, Action p4 = null, List<int> p5 = null, int p6 = 1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BagUseDescUITask).Name);
-		uIIntentCustom.SetParam("BagItem", _1);
-		uIIntentCustom.SetParam("BoxItem", _1);
-		uIIntentCustom.SetParam("ItemUseType", _1);
-		uIIntentCustom.SetParam("FuncParams", _1);
-		uIIntentCustom.SetParam("BoxItemCount", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is BagUseDescUITask bagUseDescUITask))
+		uIIntentCustom.SetParam("BagItem", p1);
+		uIIntentCustom.SetParam("BoxItem", p2);
+		uIIntentCustom.SetParam("ItemUseType", p3);
+		uIIntentCustom.SetParam("FuncParams", p5);
+		uIIntentCustom.SetParam("BoxItemCount", p6);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is BagUseDescUITask bagUseDescUITask))
 		{
 			Debug.LogError("start BagUseDescUITask error! ");
 			return null;
 		}
-		bagUseDescUITask.OnConfirm = _1;
+		bagUseDescUITask.OnConfirm = p4;
 		return bagUseDescUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -84,10 +84,10 @@ public sealed class BagUseDescUITask(string _1) : UITask(typeof(BagUseDescUITask
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -177,23 +177,23 @@ public sealed class BagUseDescUITask(string _1) : UITask(typeof(BagUseDescUITask
 			return;
 		}
 		ItemUseNetTask itemUseNetTask = new ItemUseNetTask(m_boxItem.m_itemId, m_boxItem.m_type, m_boxItemCount, 0, m_params);
-		itemUseNetTask.EventOnStop += (Task task) =>
+		itemUseNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is ItemUseNetTask { IsNetworkError: false } itemUseNetTask2)
+			if (p1 is ItemUseNetTask { IsNetworkError: false } itemUseNetTask2)
 			{
 				if (itemUseNetTask2.Result == 0)
 				{
 					Pause();
 					UIManager.Instance.FindUITaskWithName(typeof(BagGiftUITask).Name)?.Pause();
 					List<BagItem> items = itemUseNetTask2.Items;
-					ShowRewardUITask.StartUITask(items, _1: false, () =>
+					ShowRewardUITask.StartUITask(items, p2: false, () =>
 					{
 						if (items.Any((BagItem bagItem) => bagItem.m_type == ItemType.ItemType_Soul))
 						{
 							BagUtilty.TryShowBagSoulFullWarning(CurrentIntent);
 						}
 					});
-					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
 				}
 				else
 				{
@@ -216,15 +216,15 @@ public sealed class BagUseDescUITask(string _1) : UITask(typeof(BagUseDescUITask
 		}
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_bagItem = _1.GetClassParam<BagItem>("BagItem");
-			m_boxItem = _1.GetClassParam<BagItem>("BoxItem");
-			m_userType = _1.GetStructParam<BagGiftUITask.ItemUseType>("ItemUseType");
-			m_params = _1.GetClassParam<List<int>>("FuncParams");
-			m_boxItemCount = _1.GetStructParam<int>("BoxItemCount");
+			m_bagItem = p1.GetClassParam<BagItem>("BagItem");
+			m_boxItem = p1.GetClassParam<BagItem>("BoxItem");
+			m_userType = p1.GetStructParam<BagGiftUITask.ItemUseType>("ItemUseType");
+			m_params = p1.GetClassParam<List<int>>("FuncParams");
+			m_boxItemCount = p1.GetStructParam<int>("BoxItemCount");
 		}
 	}
 }

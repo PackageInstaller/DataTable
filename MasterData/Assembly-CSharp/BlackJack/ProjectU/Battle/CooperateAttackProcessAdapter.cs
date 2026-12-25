@@ -33,15 +33,15 @@ public class CooperateAttackProcessAdapter : CooperateBaseProcessAdapter
 		}
 		sequenceProcessClip.Add(CameraStartSceneOverlayProcessClip.Create(0.2f, 0.1f, SceneOverlayType.Cooperate));
 		sequenceProcessClip.Add(GetCallbackClip(ShowActor));
-		DramaTimeline handledDrama = GetHandledDrama("Cooperate_In01", _1: false, null);
+		DramaTimeline handledDrama = GetHandledDrama("Cooperate_In01", p2: false, null);
 		if (handledDrama != null)
 		{
 			sequenceProcessClip.Add(WaitDramaTimelineProcessClip.Create(handledDrama));
 		}
-		sequenceProcessClip.Add(m_dramaHandler.GetDramaTimelineProcessClip(out var ));
+		sequenceProcessClip.Add(m_dramaHandler.GetDramaTimelineProcessClip(out var p));
 		ParallelProcessClip parallelProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<ParallelProcessClip>();
 		parallelProcessClip.Add(sequenceProcessClip);
-		parallelProcessClip.Add(GetLastDramaFinishClip());
+		parallelProcessClip.Add(GetLastDramaFinishClip(p));
 		return parallelProcessClip;
 	}
 
@@ -75,7 +75,7 @@ public class CooperateAttackProcessAdapter : CooperateBaseProcessAdapter
 			m_isHandleEndOver = true;
 			Singleton<BattleSceneManager>.Instance.FinishSceneOverlay(0.5f, SceneOverlayType.Cooperate);
 			attacker.SetAnimatorTrigger(attacker.AnimCtrl.cutIdleImmTriggerName);
-			attacker.ResumeActorNormalPosition(_1: true);
+			attacker.ResumeActorNormalPosition(p1: true);
 			attacker.SceneActorMaterialHandle.IsSwitch2Combat = SceneActorMaterialHandle.Switch2CombatState.Switch2BattleScene;
 			MonoSingleton<TimelineManager>.Instance.StopTimeline();
 		}
@@ -83,7 +83,7 @@ public class CooperateAttackProcessAdapter : CooperateBaseProcessAdapter
 
 	protected ProcessClip GetLoopDrama()
 	{
-		DramaTimeline handledDrama = GetHandledDrama("Cooperate_Skill01_Loop", _1: true, null);
+		DramaTimeline handledDrama = GetHandledDrama("Cooperate_Skill01_Loop", p2: true, null);
 		if (handledDrama == null)
 		{
 			return null;

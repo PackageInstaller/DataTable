@@ -26,30 +26,30 @@ public class HomeXianLinStoreItemCtrl : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_btn;
 
-	public void ShowItem(HomeAutoData _1)
+	public void ShowItem(HomeAutoData p1)
 	{
-		if (_1.IsAuto)
+		if (p1.IsAuto)
 		{
-			DateTime startTime = _1.StartTime;
-			if (!_1.IsAutoDataFull())
+			DateTime startTime = p1.StartTime;
+			if (!p1.IsAutoDataFull())
 			{
-				string text = UIUtility.TimeSpanToString(startTime.AddHours(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeAutoFullHours)) - GameStaticVar.playerContext.GetCurrServerTime()) + ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTravelSetTip7);
+				string text = UIUtility.TimeSpanToString(startTime.AddHours(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_HomeAutoFullHours)) - GameStaticVar.playerContext.GetCurrServerTime()) + ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeTravelSetTip7);
 				m_timeText.text = text;
-				m_timeGroup.SetActiveSafely(_1: true);
-				DateTime dateTime = startTime.AddSeconds(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeAutoProductIntervalTime));
+				m_timeGroup.SetActiveSafely(p2: true);
+				DateTime dateTime = startTime.AddSeconds(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_HomeAutoProductIntervalTime));
 				bool flag = GameStaticVar.playerContext.GetCurrServerTime() > dateTime;
 				m_buildingCtrl.SetToUIStateExtra(flag ? "NotFull" : "Empty");
 			}
 			else
 			{
 				m_buildingCtrl.SetToUIStateExtra("Full");
-				m_timeGroup.SetActiveSafely(_1: false);
+				m_timeGroup.SetActiveSafely(p2: false);
 			}
 		}
 		else
 		{
-			m_buildingCtrl.SetToUIStateExtra("Empty", true);
-			m_timeGroup.SetActiveSafely(_1: false);
+			m_buildingCtrl.SetToUIStateExtra("Empty", p2: true);
+			m_timeGroup.SetActiveSafely(p2: false);
 		}
 	}
 

@@ -8,7 +8,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CharacterBuffDescUITask(string _1) : UITask(typeof(CharacterBuffDescUITask).Name)
+public sealed class CharacterBuffDescUITask(string p1) : UITask(typeof(CharacterBuffDescUITask).Name)
 {
 	public enum CharacterAssistTip
 	{
@@ -43,12 +43,12 @@ public sealed class CharacterBuffDescUITask(string _1) : UITask(typeof(Character
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CharacterBuffDescUITask StartTask(GameObject _1, int _1)
+	public static CharacterBuffDescUITask StartTask(GameObject p1, int p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CharacterBuffDescUITask).Name);
-		uIIntentCustom.SetParam("BuffId", _1);
-		uIIntentCustom.SetParam("GameObject", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is CharacterBuffDescUITask result))
+		uIIntentCustom.SetParam("BuffId", p2);
+		uIIntentCustom.SetParam("GameObject", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is CharacterBuffDescUITask result))
 		{
 			Debug.LogError("start CharacterBuffDescUITask error! ");
 			return null;
@@ -56,13 +56,13 @@ public sealed class CharacterBuffDescUITask(string _1) : UITask(typeof(Character
 		return result;
 	}
 
-	public static CharacterBuffDescUITask StartTask(GameObject _1, string _1, string _1)
+	public static CharacterBuffDescUITask StartTask(GameObject p1, string p2, string p3)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CharacterBuffDescUITask).Name);
-		uIIntentCustom.SetParam("Title", _1);
-		uIIntentCustom.SetParam("Desc", _1);
-		uIIntentCustom.SetParam("GameObject", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is CharacterBuffDescUITask result))
+		uIIntentCustom.SetParam("Title", p2);
+		uIIntentCustom.SetParam("Desc", p3);
+		uIIntentCustom.SetParam("GameObject", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is CharacterBuffDescUITask result))
 		{
 			Debug.LogError("start CharacterBuffDescUITask error! ");
 			return null;
@@ -70,9 +70,9 @@ public sealed class CharacterBuffDescUITask(string _1) : UITask(typeof(Character
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -85,9 +85,9 @@ public sealed class CharacterBuffDescUITask(string _1) : UITask(typeof(Character
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -170,7 +170,7 @@ public sealed class CharacterBuffDescUITask(string _1) : UITask(typeof(Character
 
 	private void CharacterBuffDescUIController_OnBack()
 	{
-		PlayUIProcess(m_mainCtrl.CreateTip1State(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateTip1State(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 		});

@@ -193,23 +193,23 @@ public class TravelDispatchDetailUIController : UIControllerBase
 		m_detailPageState = DetailPageState.None;
 	}
 
-	public void Init(TravelDispatchUIController _1)
+	public void Init(TravelDispatchUIController p1)
 	{
-		InitSelectedHeroItems(_1.m_prefabHeroItem);
-		InitCurrentTravelingHeroIcon(_1.m_prefabHeroItem);
+		InitSelectedHeroItems(p1.m_prefabHeroItem);
+		InitCurrentTravelingHeroIcon(p1.m_prefabHeroItem);
 		InitDetailPageII();
 	}
 
-	public void ShowDetailPageI(ConfigDataHomeTravelCityInfo _1, TravelHomeBuilding _1, RectTransform _1, Camera _1, TravelWayPointViewBillboardSetting _1)
+	public void ShowDetailPageI(ConfigDataHomeTravelCityInfo p1, TravelHomeBuilding p2, RectTransform p3, Camera p4, TravelWayPointViewBillboardSetting p5)
 	{
-		SetBlackCoverPos(_1.position);
-		SetBlackCoverAndroidBackClickPos(_1);
-		if (_1 != null)
+		SetBlackCoverPos(p3.position);
+		SetBlackCoverAndroidBackClickPos(p5);
+		if (p4 != null)
 		{
-			Vector3 vector = _1.WorldToViewportPoint(_1.position);
+			Vector3 vector = p4.WorldToViewportPoint(p3.position);
 			float num = 0.5f;
 			float num2 = 0.5f;
-			DetailLocation detailLocation = _1.m_loc;
+			DetailLocation detailLocation = p5.m_loc;
 			switch (detailLocation)
 			{
 			case DetailLocation.Auto:
@@ -239,55 +239,55 @@ public class TravelDispatchDetailUIController : UIControllerBase
 			}
 			m_detailPanelStateCtrl.SetToUIStateExtra(detailLocation.ToString());
 			SetDetailPageState(DetailPageState.ShowFirst);
-			SetDetailPos(_1.position, new Vector2(_1.m_anchoredOffsetX, 0f));
+			SetDetailPos(p3.position, new Vector2(p5.m_anchoredOffsetX, 0f));
 		}
-		m_txtCityName.text = _1.GetLocName();
-		m_imgCityBanner.sprite = AssetUtility.GetSprite(_1.BannerImg);
-		m_txtLockDesc.text = _1.GetLocUnlockDesc();
+		m_txtCityName.text = p1.GetLocName();
+		m_imgCityBanner.sprite = AssetUtility.GetSprite(p1.BannerImg);
+		m_txtLockDesc.text = p1.GetLocUnlockDesc();
 	}
 
-	public void HideDetail(Action _1)
+	public void HideDetail(Action p1)
 	{
-		StartCoroutine(DelayHideDetail(_1));
+		StartCoroutine(DelayHideDetail(p1));
 	}
 
-	public IEnumerator DelayHideDetail(Action _1)
+	public IEnumerator DelayHideDetail(Action p1)
 	{
 		if (m_detailPageState == DetailPageState.ShowFirst)
 		{
-			_1?.Invoke();
+			p1?.Invoke();
 		}
 		else if (m_detailPageState == DetailPageState.ShowSecond)
 		{
 			SetDetailPageState(DetailPageState.CloseBoth);
 			yield return new WaitForSeconds(0.1f);
-			_1?.Invoke();
+			p1?.Invoke();
 		}
 	}
 
-	public void SetDetailPageState(DetailPageState _1, Action _1 = null)
+	public void SetDetailPageState(DetailPageState p1, Action p2 = null)
 	{
-		if (m_detailPageState == _1)
+		if (m_detailPageState == p1)
 		{
 			return;
 		}
-		m_detailPageState = _1;
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_detailPanelPageStateCtrl, _1.ToString(), false, true);
-		UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo).Start(delegate
+		m_detailPageState = p1;
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_detailPanelPageStateCtrl, p1.ToString(), p3: false, p4: true);
+		UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo).Start((UIProcess uIProcess, bool flag) =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public void SetDetailFirstPageState(DetailFirstPageState _1)
+	public void SetDetailFirstPageState(DetailFirstPageState p1)
 	{
-		m_detailPanelFirstPageStateCtrl.SetToUIStateExtra(_1.ToString());
+		m_detailPanelFirstPageStateCtrl.SetToUIStateExtra(p1.ToString());
 	}
 
-	public void AdjustDetailPanelPosForHeroSelection(TravelWayPointViewBillboardSetting _1)
+	public void AdjustDetailPanelPosForHeroSelection(TravelWayPointViewBillboardSetting p1)
 	{
 		float height = (transform.parent as RectTransform).rect.height;
 		float height2 = m_detailPanel.rect.height;
@@ -296,22 +296,22 @@ public class TravelDispatchDetailUIController : UIControllerBase
 		{
 			m_detailPanel.DOLocalMoveY(num, 0.485f);
 		}
-		if (Mathf.Abs(_1.m_openDetailPageIIMovingX) > float.Epsilon)
+		if (Mathf.Abs(p1.m_openDetailPageIIMovingX) > float.Epsilon)
 		{
-			m_detailPanel.DOLocalMoveX(m_detailPanel.anchoredPosition.x + _1.m_openDetailPageIIMovingX, 0.3f);
+			m_detailPanel.DOLocalMoveX(m_detailPanel.anchoredPosition.x + p1.m_openDetailPageIIMovingX, 0.3f);
 		}
 	}
 
-	public void SetDetailPos(Vector3 _1, Vector2 _1)
+	public void SetDetailPos(Vector3 p1, Vector2 p2)
 	{
-		m_detailPanel.position = _1;
-		SetDetailAnchoredPos(m_detailPanel.anchoredPosition + _1);
+		m_detailPanel.position = p1;
+		SetDetailAnchoredPos(m_detailPanel.anchoredPosition + p2);
 		CheckDetailAnchoredPos();
 	}
 
-	public void SetDetailAnchoredPos(Vector2 _1)
+	public void SetDetailAnchoredPos(Vector2 p1)
 	{
-		m_detailPanel.anchoredPosition = _1;
+		m_detailPanel.anchoredPosition = p1;
 		CheckDetailAnchoredPos();
 	}
 
@@ -351,46 +351,46 @@ public class TravelDispatchDetailUIController : UIControllerBase
 		}
 	}
 
-	public void SetBlackCoverPos(Vector3 _1)
+	public void SetBlackCoverPos(Vector3 p1)
 	{
-		m_blackCover.position = _1;
+		m_blackCover.position = p1;
 	}
 
-	public void SetBlackCoverAndroidBackClickPos(TravelWayPointViewBillboardSetting _1)
+	public void SetBlackCoverAndroidBackClickPos(TravelWayPointViewBillboardSetting p1)
 	{
 		AndroidBackEventListener component = m_blackCover.GetComponent<AndroidBackEventListener>();
-		if (component != null && _1 != null)
+		if (component != null && p1 != null)
 		{
-			component.m_suitableClickPosition = _1.m_suitableClickPosition;
+			component.m_suitableClickPosition = p1.m_suitableClickPosition;
 		}
 	}
 
-	public void SetCityLevelView(int _1)
+	public void SetCityLevelView(int p1)
 	{
-		m_txtLevel.text = _1.ToString();
+		m_txtLevel.text = p1.ToString();
 	}
 
-	public void SetCityExpText(string _1)
+	public void SetCityExpText(string p1)
 	{
-		m_txtExp.SetTextSafely(_1);
+		m_txtExp.SetTextSafely(p1);
 	}
 
-	public void SetCityExpView(int _1, int _1)
+	public void SetCityExpView(int p1, int p2)
 	{
-		SetCityExpText(_1 + "/" + _1);
-		m_sliderExp.value = (((float)_1 > 0f) ? (1f * (float)_1 / (float)_1) : 1f);
+		SetCityExpText(p1 + "/" + p2);
+		m_sliderExp.value = (((float)p2 > 0f) ? (1f * (float)p1 / (float)p2) : 1f);
 	}
 
 	public void SetCityExpViewAsMaxLevel()
 	{
-		SetCityExpText(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTravelLoc11));
+		SetCityExpText(ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeTravelLoc11));
 		m_sliderExp.value = 1f;
 	}
 
-	public void SetCityEventView(ConfigDataHomeTravelCityDailyEventInfo _1)
+	public void SetCityEventView(ConfigDataHomeTravelCityDailyEventInfo p1)
 	{
-		m_cityEventStateCtrl.SetToUIStateExtra((_1 == null) ? "None" : "Event");
-		m_txtCityEvent.text = ((_1 == null) ? string.Empty : _1.GetLocName());
+		m_cityEventStateCtrl.SetToUIStateExtra((p1 == null) ? "None" : "Event");
+		m_txtCityEvent.text = ((p1 == null) ? string.Empty : p1.GetLocName());
 	}
 
 	public void InitDetailPageII()
@@ -404,40 +404,40 @@ public class TravelDispatchDetailUIController : UIControllerBase
 		InitFoodSlots();
 	}
 
-	public void SetTravelTimeText(double _1)
+	public void SetTravelTimeText(double p1)
 	{
-		m_txtTravelTime.SetTextSafely(TravelUIUtility.GetFormatTravelTime(_1));
+		m_txtTravelTime.SetTextSafely(TravelUIUtility.GetFormatTravelTime(p1));
 	}
 
-	public void SetConsumeText(string _1)
+	public void SetConsumeText(string p1)
 	{
-		m_txtConsume.SetTextSafely(_1);
+		m_txtConsume.SetTextSafely(p1);
 		Color color = m_txtConsume.color;
 		ColorUtility.TryParseHtmlString("#78624DFF", out color);
 		m_txtConsume.SetColorSafely(color);
 	}
 
-	public void SetConsumeText(int _1, int _1)
+	public void SetConsumeText(int p1, int p2)
 	{
-		SetConsumeText(_1.ToString());
+		SetConsumeText(p1.ToString());
 		Color color = m_txtConsume.color;
-		ColorUtility.TryParseHtmlString((_1 >= _1) ? "#78624DFF" : "#FF1919FF", out color);
+		ColorUtility.TryParseHtmlString((p2 >= p1) ? "#78624DFF" : "#FF1919FF", out color);
 		m_txtConsume.SetColorSafely(color);
 	}
 
-	public void SetConsumeIcon(ItemInfo _1)
+	public void SetConsumeIcon(ItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_imgConsume.SetActiveSafely(_1: false);
+			m_imgConsume.SetActiveSafely(p2: false);
 			return;
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.ItemId);
 		m_imgConsume.SetSpriteSafely((configDataItemInfo == null) ? null : AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
-		m_imgConsume.SetActiveSafely(_1: true);
+		m_imgConsume.SetActiveSafely(p2: true);
 	}
 
-	private void InitSelectedHeroItems(GameObject _1)
+	private void InitSelectedHeroItems(GameObject p1)
 	{
 		for (int i = 0; i < 3; i++)
 		{
@@ -463,11 +463,11 @@ public class TravelDispatchDetailUIController : UIControllerBase
 				}
 				rectTransform = m_heroItemDummy3;
 			}
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(_1, rectTransform);
+			GameObject gameObject = GameObjectInstanteUtil.Instantiate(p1, rectTransform);
 			gameObject.transform.localScale = Vector3.one;
 			gameObject.transform.localPosition = Vector3.zero;
 			TravelDispatchDetailHeroSlotItem travelDispatchDetailHeroSlotItem = GameObjectUtility.AddControllerToGameObject<TravelDispatchDetailHeroSlotItem>(gameObject);
-			travelDispatchDetailHeroSlotItem.Initlize("TravelDispatchDetailHeroSlotItem", _1: true);
+			travelDispatchDetailHeroSlotItem.Initlize("TravelDispatchDetailHeroSlotItem", p2: true);
 			travelDispatchDetailHeroSlotItem.Init(num);
 			m_detailHeroSlotItems.Add(travelDispatchDetailHeroSlotItem);
 		}
@@ -478,51 +478,51 @@ public class TravelDispatchDetailUIController : UIControllerBase
 	{
 		foreach (TravelDispatchDetailHeroSlotItem detailHeroSlotItem in m_detailHeroSlotItems)
 		{
-			detailHeroSlotItem.SetActive(_1: false);
+			detailHeroSlotItem.SetActive(p1: false);
 		}
 	}
 
-	public void HideSelectedHeroItem(int _1)
+	public void HideSelectedHeroItem(int p1)
 	{
-		if (m_detailHeroSlotItems.IsIndexValid(_1))
+		if (m_detailHeroSlotItems.IsIndexValid(p1))
 		{
-			m_detailHeroSlotItems.get_Item(_1).SetActive(_1: false);
+			m_detailHeroSlotItems.get_Item(p1).SetActive(p1: false);
 		}
 	}
 
-	public void ShowSelectedHeroItems(Dictionary<int, int> _1)
+	public void ShowSelectedHeroItems(Dictionary<int, int> p1)
 	{
 		for (int i = 0; i < 3; i++)
 		{
 			int slot = i;
 			TravelDispatchDetailHeroSlotItem travelDispatchDetailHeroSlotItem = m_detailHeroSlotItems.get_Item(slot);
-			if (_1.ContainsKey(slot))
+			if (p1.ContainsKey(slot))
 			{
-				int num = _1.get_Item(slot);
-				UIUtility.SetSmallHeadIcon(travelDispatchDetailHeroSlotItem.m_imgIcon, travelDispatchDetailHeroSlotItem.m_imgQualityBg, num);
-				travelDispatchDetailHeroSlotItem.SetButtonClickListener("m_btnSlotItem", delegate
+				int p2 = p1.get_Item(slot);
+				UIUtility.SetSmallHeadIcon(travelDispatchDetailHeroSlotItem.m_imgIcon, travelDispatchDetailHeroSlotItem.m_imgQualityBg, p2);
+				travelDispatchDetailHeroSlotItem.SetButtonClickListener("m_btnSlotItem", (UIControllerBase uIControllerBase) =>
 				{
 					if (EventOnHeroSlotItemClicked != null)
 					{
 						EventOnHeroSlotItemClicked(slot);
 					}
 				});
-				travelDispatchDetailHeroSlotItem.SetActive(_1: true);
+				travelDispatchDetailHeroSlotItem.SetActive(p1: true);
 			}
 			else
 			{
-				travelDispatchDetailHeroSlotItem.SetActive(_1: false);
+				travelDispatchDetailHeroSlotItem.SetActive(p1: false);
 			}
 		}
 	}
 
-	public void RefreshSelectedHeroLeaderTags(Dictionary<int, int> _1)
+	public void RefreshSelectedHeroLeaderTags(Dictionary<int, int> p1)
 	{
 		int key = 0;
-		if (_1.ContainsKey(key))
+		if (p1.ContainsKey(key))
 		{
-			int num = _1.get_Item(key);
-			ConfigDataHomeTravelCharacterInfo configDataHomeTravelCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataHomeTravelCharacterInfo(num);
+			int p2 = p1.get_Item(key);
+			ConfigDataHomeTravelCharacterInfo configDataHomeTravelCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataHomeTravelCharacterInfo(p2);
 			TravelUIUtility.SetHeroTags(m_heroTagsRoot, configDataHomeTravelCharacterInfo?.Tags);
 		}
 		else
@@ -536,11 +536,11 @@ public class TravelDispatchDetailUIController : UIControllerBase
 		TravelUIUtility.SetHeroTags(m_heroTagsRoot, (List<HomeTravelCharacterTagType>)null);
 	}
 
-	private void InitCurrentTravelingHeroIcon(GameObject _1)
+	private void InitCurrentTravelingHeroIcon(GameObject p1)
 	{
 		if (m_currentTravelingHeroIcon == null)
 		{
-			m_currentTravelingHeroIcon = GameObjectInstanteUtil.Instantiate(_1, m_dummyCurrentTravelingHeroIcon);
+			m_currentTravelingHeroIcon = GameObjectInstanteUtil.Instantiate(p1, m_dummyCurrentTravelingHeroIcon);
 			m_currentTravelingHeroIcon.transform.localScale = Vector3.one;
 			m_currentTravelingHeroIcon.transform.localPosition = Vector3.zero;
 			Button component = m_currentTravelingHeroIcon.GetComponent<Button>();
@@ -562,14 +562,14 @@ public class TravelDispatchDetailUIController : UIControllerBase
 		}
 	}
 
-	public void ShowCurrentTravelingHeroIcon(int _1)
+	public void ShowCurrentTravelingHeroIcon(int p1)
 	{
 		if (m_currentTravelingHeroIcon != null)
 		{
-			m_currentTravelingHeroIcon.SetActiveSafely(_1: true);
+			m_currentTravelingHeroIcon.SetActiveSafely(p2: true);
 			Image component = m_currentTravelingHeroIcon.transform.Find("IconImage").GetComponent<Image>();
 			Image component2 = m_currentTravelingHeroIcon.transform.Find("QualityImage").GetComponent<Image>();
-			UIUtility.SetSmallHeadIcon(component, component2, _1);
+			UIUtility.SetSmallHeadIcon(component, component2, p1);
 		}
 	}
 
@@ -588,31 +588,31 @@ public class TravelDispatchDetailUIController : UIControllerBase
 			if (!m_detailFoodSlotItems.IsIndexValid(i))
 			{
 				travelDispatchFoodTinyCard = GameObjectUtility.AddControllerToGameObject<TravelDispatchFoodTinyCard>(GameObjectInstanteUtil.Instantiate(m_foodPrefab, m_foodLayout.transform));
-				travelDispatchFoodTinyCard.Initlize("TravelDispatchFoodTinyCard", _1: true);
+				travelDispatchFoodTinyCard.Initlize("TravelDispatchFoodTinyCard", p2: true);
 				m_detailFoodSlotItems.Add(travelDispatchFoodTinyCard);
 			}
 			else
 			{
 				travelDispatchFoodTinyCard = m_detailFoodSlotItems.get_Item(i);
 			}
-			travelDispatchFoodTinyCard.SetActive(_1: true);
+			travelDispatchFoodTinyCard.SetActive(p1: true);
 			travelDispatchFoodTinyCard.SetState(TravelDispatchFoodTinyCard.State.Lock);
 			travelDispatchFoodTinyCard.SetCardClickListener(null);
 		}
 	}
 
-	public void ShowPreviewItems(List<BagItem> _1)
+	public void ShowPreviewItems(List<BagItem> p1)
 	{
 		HidePreviewItems();
-		int num = _1?.Count ?? 0;
+		int num = p1?.Count ?? 0;
 		int num2 = 3;
 		if (num > num2)
 		{
-			TravelUITask.Log($"“概率产出”预览目前最多显示{num2}个！省略{num - num2}个", _1: true);
+			TravelUITask.Log($"“概率产出”预览目前最多显示{num2}个！省略{num - num2}个", p2: true);
 		}
 		for (int i = 0; i < num && i < num2; i++)
 		{
-			BagItem bagItem = _1.get_Item(i);
+			BagItem p2 = p1.get_Item(i);
 			CommonItemIconUIController commonItemIconUIController;
 			if (m_previewItems.IsIndexValid(i))
 			{
@@ -620,14 +620,14 @@ public class TravelDispatchDetailUIController : UIControllerBase
 			}
 			else
 			{
-				RectTransform rectTransform;
+				RectTransform p3;
 				if (i == 0)
 				{
-					rectTransform = m_dummyPreviewRoot1;
+					p3 = m_dummyPreviewRoot1;
 				}
 				else if (i == 1)
 				{
-					rectTransform = m_dummyPreviewRoot2;
+					p3 = m_dummyPreviewRoot2;
 				}
 				else
 				{
@@ -635,13 +635,13 @@ public class TravelDispatchDetailUIController : UIControllerBase
 					{
 						continue;
 					}
-					rectTransform = m_dummyPreviewRoot3;
+					p3 = m_dummyPreviewRoot3;
 				}
-				commonItemIconUIController = CommonItemIconUIController.CreateItemIcon(rectTransform, null, false, true);
+				commonItemIconUIController = CommonItemIconUIController.CreateItemIcon(p3, null, p3: false, p4: true);
 				m_previewItems.Add(commonItemIconUIController);
 			}
-			commonItemIconUIController.SetItemInfo(bagItem, _1: false, CharacterDetailDataType.Normal);
-			commonItemIconUIController.SetActiveSafely(_1: true);
+			commonItemIconUIController.SetItemInfo(p2, p2: false);
+			commonItemIconUIController.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -649,7 +649,7 @@ public class TravelDispatchDetailUIController : UIControllerBase
 	{
 		foreach (CommonItemIconUIController previewItem in m_previewItems)
 		{
-			previewItem.SetActiveSafely(_1: false);
+			previewItem.SetActiveSafely(p2: false);
 		}
 	}
 }

@@ -57,34 +57,34 @@ public class DunHuangColorTipUIController : UIControllerBase
 		m_mainUiState = GetComponent<CommonUIStateController>();
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUiState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUiState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void RefreshUI(int _1, int _1)
+	public void RefreshUI(int p1, int p2)
 	{
-		Debug.Log($"RefreshUI colorConfigId:{_1} areaId:{_1}");
+		Debug.Log($"RefreshUI colorConfigId:{p1} areaId:{p2}");
 		m_scrollRect.ScrollToTop();
-		m_colorConfigId = _1;
-		m_areaId = _1;
-		ConfigDataDunHuangMuralColorInfo configDataDunHuangMuralColorInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralColorInfo(_1);
+		m_colorConfigId = p1;
+		m_areaId = p2;
+		ConfigDataDunHuangMuralColorInfo configDataDunHuangMuralColorInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralColorInfo(p1);
 		if (configDataDunHuangMuralColorInfo == null)
 		{
-			Debug.LogError($"colorConfig==null colorConfigId:{_1}");
+			Debug.LogError($"colorConfig==null colorConfigId:{p1}");
 			return;
 		}
-		string text = ConfigDataUtils._0024MGb(configDataDunHuangMuralColorInfo.ColorNameStrKey);
+		string text = ConfigDataUtils._0024Shb(configDataDunHuangMuralColorInfo.ColorNameStrKey);
 		if (text.Length == 2)
 		{
-			m_colorNameUIState.SetToUIStateExtra("Two", true);
+			m_colorNameUIState.SetToUIStateExtra("Two", p2: true);
 			m_twoText1.text = text.get_Chars(0).ToString();
 			m_twoText2.text = text.get_Chars(1).ToString();
 		}
 		else if (text.Length == 3)
 		{
-			m_colorNameUIState.SetToUIStateExtra("Three", true);
+			m_colorNameUIState.SetToUIStateExtra("Three", p2: true);
 			m_threeText1.text = text.get_Chars(0).ToString();
 			m_threeText2.text = text.get_Chars(1).ToString();
 			m_threeText3.text = text.get_Chars(2).ToString();
@@ -93,7 +93,7 @@ public class DunHuangColorTipUIController : UIControllerBase
 		{
 			Debug.LogError("colorName.Length error! colorName:" + text);
 		}
-		m_colorDesTxt.text = ConfigDataUtils._0024MGb(configDataDunHuangMuralColorInfo.ColorDescStrKey);
+		m_colorDesTxt.text = ConfigDataUtils._0024Shb(configDataDunHuangMuralColorInfo.ColorDescStrKey);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataDunHuangMuralColorInfo.UnlockItem);
 		UIUtility.SetItemIcon(m_iconImage, configDataItemInfo.ID, configDataItemInfo.ItemType);
 	}

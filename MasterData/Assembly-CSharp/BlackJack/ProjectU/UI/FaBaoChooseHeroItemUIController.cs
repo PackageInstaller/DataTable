@@ -55,29 +55,29 @@ public class FaBaoChooseHeroItemUIController : UIControllerBase
 		m_data = null;
 	}
 
-	public void Refresh(FaBaoChooseHeroUIController.HeroUIData _1)
+	public void Refresh(FaBaoChooseHeroUIController.HeroUIData p1)
 	{
-		m_data = _1;
-		if (_1 != null)
+		m_data = p1;
+		if (p1 != null)
 		{
-			m_selectImg.SetActiveSafely(_1.isSelect);
-			m_heroBgImg.sprite = AssetUtility.GetSprite(UIUtility.GetItemFrame(_1.sActor._0024EFC()));
-			m_heroImg.sprite = ((_1.m_heroCfg != null) ? AssetUtility.GetSprite(_1.m_heroCfg.GetCharacterCircleHeadIconPath(_1.sActor._0024NIC())) : null);
-			m_levelTxt.text = _1.sActor._0024bFC().ToString();
-			ActorSignCareerCtrl.SetInfo(_1.sActor, m_propertyDummy);
+			m_selectImg.SetActiveSafely(p1.isSelect);
+			m_heroBgImg.sprite = AssetUtility.GetSprite(UIUtility.GetItemFrame(p1.sActor._0024aGC()));
+			m_heroImg.sprite = ((p1.m_heroCfg != null) ? AssetUtility.GetSprite(p1.m_heroCfg.GetCharacterCircleHeadIconPath(p1.sActor._0024JJC())) : null);
+			m_levelTxt.text = p1.sActor._0024WgC().ToString();
+			ActorSignCareerCtrl.SetInfo(p1.sActor, m_propertyDummy);
 		}
 	}
 
-	private void ScrollCellIndex(int _1)
+	private void ScrollCellIndex(int p1)
 	{
-		m_itemIndex = _1;
+		m_itemIndex = p1;
 		if (EventOnItemUpdate != null)
 		{
 			EventOnItemUpdate(this);
 		}
 	}
 
-	private void OnItemBtnClick(UIControllerBase _1)
+	private void OnItemBtnClick(UIControllerBase p1)
 	{
 		if (EventOnClick != null)
 		{

@@ -10,13 +10,13 @@ public class RawPeakArenaLobbyExtraInfo
 	public List<int> AchieveTagIds = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024ShA;
+	private int _0024KHA;
 
 	[CompilerGenerated]
-	private int _0024thA;
+	private int _0024lHA;
 
 	[CompilerGenerated]
-	private int _0024ThA;
+	private int _0024LHA;
 
 	public List<int> IgnoreCharIds = new List<int>();
 
@@ -25,12 +25,12 @@ public class RawPeakArenaLobbyExtraInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ShA;
+			return _0024KHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ShA = value;
+			_0024KHA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class RawPeakArenaLobbyExtraInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024thA;
+			return _0024lHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024thA = value;
+			_0024lHA = value;
 		}
 	}
 
@@ -53,12 +53,12 @@ public class RawPeakArenaLobbyExtraInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ThA;
+			return _0024LHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ThA = value;
+			_0024LHA = value;
 		}
 	}
 }

@@ -1,5 +1,29 @@
 [
   {
+    "ID": 7139,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 755001390
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:94132"
+  },
+  {
+    "ID": 7140,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 755001400
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:94132"
+  },
+  {
     "ID": 7141,
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
     "AssistType": "BattleAssistType_MountainAssist",
@@ -1050,30 +1074,6 @@
     "AssistEffect": [
       {
         "BuffId": 755008250
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:94132"
-  },
-  {
-    "ID": 7826,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
-    "AssistType": "BattleAssistType_MountainAssist",
-    "AssistEffect": [
-      {
-        "BuffId": 755008260
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:94132"
-  },
-  {
-    "ID": 7827,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
-    "AssistType": "BattleAssistType_MountainAssist",
-    "AssistEffect": [
-      {
-        "BuffId": 755008270
       }
     ],
     "EffectCareer": "CareerType_All",

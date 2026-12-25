@@ -68,11 +68,11 @@ public class HomeBubbleTipItemUIController : UIControllerBase
 
 	public bool IsShow { get; private set; }
 
-	public void ShowView(HomeBuildingType _1, GameObject _1, HomeMainUITask _1)
+	public void ShowView(HomeBuildingType p1, GameObject p2, HomeMainUITask p3)
 	{
-		m_buildingType = _1;
-		m_bindObj = _1;
-		MainUITask = _1;
+		m_buildingType = p1;
+		m_bindObj = p2;
+		MainUITask = p3;
 		m_id = 0;
 		RectTransform rectTransform = gameObject.transform.parent.transform as RectTransform;
 		m_halfWidth = rectTransform.rect.width / 2f - GetRectSize().width / 2f;
@@ -86,7 +86,7 @@ public class HomeBubbleTipItemUIController : UIControllerBase
 		return (gameObject.transform as RectTransform).rect;
 	}
 
-	public void Tick(float _1, Camera _1)
+	public void Tick(float p1, Camera p2)
 	{
 		if (m_bubleInfo.m_status == HomeBubbleStatus.LevelUp)
 		{
@@ -96,7 +96,7 @@ public class HomeBubbleTipItemUIController : UIControllerBase
 			}
 			else if (m_bubleInfo.m_buildingType == HomeBuildingType.HomeBuildingType_Plant)
 			{
-				m_tick += _1;
+				m_tick += p1;
 				if (m_tick > 0.5f)
 				{
 					m_tick = 0f;
@@ -104,7 +104,7 @@ public class HomeBubbleTipItemUIController : UIControllerBase
 				}
 			}
 		}
-		CheckBubblePos(_1);
+		CheckBubblePos(p2);
 		if (IsShow)
 		{
 			SetAnchorPos(m_pos);
@@ -113,7 +113,7 @@ public class HomeBubbleTipItemUIController : UIControllerBase
 		else
 		{
 			m_id = 0;
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -125,9 +125,9 @@ public class HomeBubbleTipItemUIController : UIControllerBase
 		m_fertilizeButton.onClick.AddListener(OnBubbleClick);
 	}
 
-	private void SetAnchorPos(Vector3 _1)
+	private void SetAnchorPos(Vector3 p1)
 	{
-		(gameObject.transform as RectTransform).anchoredPosition = _1;
+		(gameObject.transform as RectTransform).anchoredPosition = p1;
 	}
 
 	private void ShowInternal()
@@ -148,18 +148,18 @@ public class HomeBubbleTipItemUIController : UIControllerBase
 	{
 		if (!IsShow)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		if (m_bubleInfo.m_status == HomeBubbleStatus.Completed)
 		{
-			m_stateCtrl.SetToUIStateExtra("White", false, false);
+			m_stateCtrl.SetToUIStateExtra("White", p2: false, p3: false);
 			UpdateUICtrl(m_whiteCtrl, m_posDir);
 		}
 		else if (m_bubleInfo.m_status == HomeBubbleStatus.InSeedEvent)
 		{
-			m_stateCtrl.SetToUIStateExtra("FertilizeButton", false, false);
+			m_stateCtrl.SetToUIStateExtra("FertilizeButton", p2: false, p3: false);
 			CommonUIStateController component = m_fertilizeButton.GetComponent<CommonUIStateController>();
 			if (component != null)
 			{
@@ -173,31 +173,31 @@ public class HomeBubbleTipItemUIController : UIControllerBase
 		}
 		else
 		{
-			m_stateCtrl.SetToUIStateExtra("Black", false, false);
+			m_stateCtrl.SetToUIStateExtra("Black", p2: false, p3: false);
 			UpdateUICtrl(m_blackCtrl, m_posDir);
 		}
 	}
 
-	private void UpdateUICtrl(CommonUIStateController _1, BindPosDirEnum _1)
+	private void UpdateUICtrl(CommonUIStateController p1, BindPosDirEnum p2)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case BindPosDirEnum.up:
-			_1.SetToUIStateExtra("Up", false, false);
+			p1.SetToUIStateExtra("Up", p2: false, p3: false);
 			break;
 		case BindPosDirEnum.down:
-			_1.SetToUIStateExtra("Down", false, false);
+			p1.SetToUIStateExtra("Down", p2: false, p3: false);
 			break;
 		case BindPosDirEnum.left:
-			_1.SetToUIStateExtra("Left", false, false);
+			p1.SetToUIStateExtra("Left", p2: false, p3: false);
 			break;
 		case BindPosDirEnum.right:
-			_1.SetToUIStateExtra("Right", false, false);
+			p1.SetToUIStateExtra("Right", p2: false, p3: false);
 			break;
 		}
 	}
 
-	private void CheckBubblePos(Camera _1)
+	private void CheckBubblePos(Camera p1)
 	{
 		IsShow = false;
 		m_pos = Vector3.zero;
@@ -205,9 +205,9 @@ public class HomeBubbleTipItemUIController : UIControllerBase
 		{
 			return;
 		}
-		Vector2 _2 = Vector2.zero;
-		bool bindPos = GetBindPos(_1, ref _2);
-		Vector2 vector = _2 - new Vector2(0f, 100f);
+		Vector2 p2 = Vector2.zero;
+		bool bindPos = GetBindPos(p1, ref p2);
+		Vector2 vector = p2 - new Vector2(0f, 100f);
 		if (bindPos || (!((double)Mathf.Abs(vector.x) > (double)m_halfWidth + (double)GetRectSize().width * 0.2) && (!(vector.y > 0f) || !(vector.y > m_halfHeight)) && (!(vector.y < 0f) || !(Mathf.Abs(vector.y) > m_halfHeight + GetRectSize().height))))
 		{
 			return;
@@ -239,14 +239,14 @@ public class HomeBubbleTipItemUIController : UIControllerBase
 		}
 	}
 
-	public bool GetBindPos(Camera _1, ref Vector2 _1)
+	public bool GetBindPos(Camera p1, ref Vector2 p2)
 	{
 		if (m_bindObj == null)
 		{
 			return false;
 		}
 		Vector3 vector = m_bindObj.gameObject.transform.position + new Vector3(0f, 1.2f, 0f);
-		Vector3 vector2 = _1.WorldToScreenPoint(vector);
+		Vector3 vector2 = p1.WorldToScreenPoint(vector);
 		if (m_parentTransform == null)
 		{
 			m_parentTransform = gameObject.transform.parent.transform as RectTransform;
@@ -257,7 +257,7 @@ public class HomeBubbleTipItemUIController : UIControllerBase
 		}
 		bool flag = RectTransformUtility.RectangleContainsScreenPoint(m_parentTransform, vector2);
 		RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, vector2, m_canvasCamera, out var localPoint);
-		_1 = localPoint;
+		p2 = localPoint;
 		if (!flag)
 		{
 			HomeMainUITask mainUITask = MainUITask;
@@ -270,13 +270,13 @@ public class HomeBubbleTipItemUIController : UIControllerBase
 			Vector3 vector4 = vector - vector3;
 			if (m_buildingType != HomeBuildingType.HomeBuildingType_Travel)
 			{
-				if (vector4.z < -9f && _1.y > m_halfHeight)
+				if (vector4.z < -9f && p2.y > m_halfHeight)
 				{
-					_1.y = 0f - m_halfHeight;
+					p2.y = 0f - m_halfHeight;
 				}
-				if (vector4.z > 10f && _1.y < 0f - m_halfHeight)
+				if (vector4.z > 10f && p2.y < 0f - m_halfHeight)
 				{
-					_1.y = m_halfHeight;
+					p2.y = m_halfHeight;
 				}
 			}
 		}
@@ -285,6 +285,6 @@ public class HomeBubbleTipItemUIController : UIControllerBase
 
 	private void OnBubbleClick()
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_BubbleTipClick, m_buildingType);
+		Singleton<EventManager>.Instance._0024BOb(EventID.HomeBuilding_BubbleTipClick, m_buildingType);
 	}
 }

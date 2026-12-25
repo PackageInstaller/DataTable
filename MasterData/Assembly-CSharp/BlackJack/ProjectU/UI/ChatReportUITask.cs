@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ChatReportUITask(string _1) : UITask(_1)
+public sealed class ChatReportUITask(string p1) : UITask(p1)
 {
 	private ChatReportUIController m_mainCtrl;
 
@@ -41,11 +41,11 @@ public sealed class ChatReportUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ChatReportUITask StartUITask(string _1)
+	public static ChatReportUITask StartUITask(string p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(ChatReportUITask).Name);
-		uIIntentCustom.SetParam(PlayerUserIdKey, _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is ChatReportUITask result))
+		uIIntentCustom.SetParam(PlayerUserIdKey, p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is ChatReportUITask result))
 		{
 			Debug.LogError("start ChatReportUITask error! ");
 			return null;
@@ -53,16 +53,16 @@ public sealed class ChatReportUITask(string _1) : UITask(_1)
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		m_playerUserId = ((UIIntentCustom)_1).GetClassParam<string>(PlayerUserIdKey);
-		return base.OnStart(_1, _1);
+		m_playerUserId = ((UIIntentCustom)p1).GetClassParam<string>(PlayerUserIdKey);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		m_playerUserId = ((UIIntentCustom)_1).GetClassParam<string>(PlayerUserIdKey);
-		return base.OnResume(_1, _1);
+		m_playerUserId = ((UIIntentCustom)p1).GetClassParam<string>(PlayerUserIdKey);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
@@ -87,24 +87,24 @@ public sealed class ChatReportUITask(string _1) : UITask(_1)
 	protected override void UpdateView()
 	{
 		m_mainCtrl.UpdateInfo();
-		m_mainCtrl.ShowOrHidePanel(_1: true);
+		m_mainCtrl.ShowOrHidePanel(p1: true);
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
-		m_mainCtrl.ShowOrHidePanel(_1: false);
+		m_mainCtrl.ShowOrHidePanel(p1: false);
 		Pause();
 	}
 
-	private void OnConfimButtonClick(UIControllerBase _1)
+	private void OnConfimButtonClick(UIControllerBase p1)
 	{
-		m_mainCtrl.GetComplaintReason(out var _2, out var _3);
-		int _4;
-		if (_2 == -1)
+		m_mainCtrl.GetComplaintReason(out var p2, out var p3);
+		int p4;
+		if (p2 == -1)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ComplaintReasonIsNullTip);
 		}
-		else if (!m_playerContext.GamePlayer._0024mUd(out _4))
+		else if (!m_playerContext.GamePlayer._0024oVd(out p4))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ComplaintSendFrequentlyTip);
 		}
@@ -114,13 +114,13 @@ public sealed class ChatReportUITask(string _1) : UITask(_1)
 		}
 		else
 		{
-			SendChatReportReq(_2, _3);
+			SendChatReportReq(p2, p3);
 		}
 	}
 
-	private void SendChatReportReq(int _1, string _1)
+	private void SendChatReportReq(int p1, string p2)
 	{
-		SendChatReportReqNetTask sendChatReportReqNetTask = new SendChatReportReqNetTask(m_playerUserId, _1, _1);
+		SendChatReportReqNetTask sendChatReportReqNetTask = new SendChatReportReqNetTask(m_playerUserId, p1, p2);
 		sendChatReportReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is SendChatReportReqNetTask sendChatReportReqNetTask2))
@@ -134,7 +134,7 @@ public sealed class ChatReportUITask(string _1) : UITask(_1)
 			else if (sendChatReportReqNetTask2.Result == 0)
 			{
 				LocalConfig.Instance.AddChatComplaint(sendChatReportReqNetTask2.UserId);
-				m_mainCtrl.ShowOrHidePanel(_1: false);
+				m_mainCtrl.ShowOrHidePanel(p1: false);
 				Pause();
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ComplaintSendSuccessTip);
 			}

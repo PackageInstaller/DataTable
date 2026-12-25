@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerRankingList : IGamePlayerRankingListBase
 {
-	bool _0024Kzd(string _1);
+	bool _0024MaD(string p1);
 
-	void _0024lzd(RankingListInfo _1);
+	void _0024naD(RankingListInfo p1);
 
-	RankingListInfo _0024Lzd(string _1);
+	RankingListInfo _0024NaD(string p1);
 }

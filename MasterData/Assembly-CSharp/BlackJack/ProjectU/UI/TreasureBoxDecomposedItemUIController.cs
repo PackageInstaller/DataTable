@@ -25,11 +25,11 @@ public class TreasureBoxDecomposedItemUIController : UIControllerBase
 		m_itemBtn.AddClickListener(OnItemClick);
 	}
 
-	public void FillInfo(ItemInfo _1)
+	public void FillInfo(ItemInfo p1)
 	{
-		m_decomposedItem = _1;
-		UIUtility.SetItemIcon(m_itemIcon, _1.ItemId, _1.ItemType);
-		m_itemCount.SetTextSafely(_1.Count.ToString());
+		m_decomposedItem = p1;
+		UIUtility.SetItemIcon(m_itemIcon, p1.ItemId, p1.ItemType);
+		m_itemCount.SetTextSafely(p1.Count.ToString());
 	}
 
 	private void OnItemClick()

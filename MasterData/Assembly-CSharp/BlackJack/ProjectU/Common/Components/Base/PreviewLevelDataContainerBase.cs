@@ -2,21 +2,21 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class PreviewLevelDataContainerBase : IPreviewLevelDataContainerBase
 {
-	private PreviewLevelDataSectionBase _0024zsb;
+	private PreviewLevelDataSectionBase _0024VSb;
 
-	public virtual void _0024TED(PreviewLevelDataSectionBase _1)
+	public virtual void _0024VFD(PreviewLevelDataSectionBase p1)
 	{
-		_0024zsb = _1;
+		_0024VSb = p1;
 	}
 
-	public void _0024dEE(int _1)
+	public void _0024TFE(int p1)
 	{
-		_0024zsb.PassLevelIdSet.Add(_1);
-		_0024zsb._0024uGd();
+		_0024VSb.PassLevelIdSet.Add(p1);
+		_0024VSb._0024wHd();
 	}
 
-	public bool _0024DEE(int _1)
+	public bool _0024uFE(int p1)
 	{
-		return _0024zsb.PassLevelIdSet.Contains(_1);
+		return _0024VSb.PassLevelIdSet.Contains(p1);
 	}
 }

@@ -83,14 +83,14 @@ public sealed class ConfigDataDunHuangMuralPaintInfo : IMessage<ConfigDataDunHua
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDunHuangMuralPaintInfo(ConfigDataDunHuangMuralPaintInfo _1)
+	public ConfigDataDunHuangMuralPaintInfo(ConfigDataDunHuangMuralPaintInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PaintUnlock_ = _1.PaintUnlock_.Clone();
-		NeedColorInfos_ = _1.NeedColorInfos_.Clone();
-		PrefabLabel_ = _1.PrefabLabel_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PaintUnlock_ = p1.PaintUnlock_.Clone();
+		NeedColorInfos_ = p1.NeedColorInfos_.Clone();
+		PrefabLabel_ = p1.PrefabLabel_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -100,39 +100,39 @@ public sealed class ConfigDataDunHuangMuralPaintInfo : IMessage<ConfigDataDunHua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDunHuangMuralPaintInfo);
+		return Equals(p1 as ConfigDataDunHuangMuralPaintInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDunHuangMuralPaintInfo _1)
+	public bool Equals(ConfigDataDunHuangMuralPaintInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!PaintUnlock_.Equals(_1.PaintUnlock_))
+		if (!PaintUnlock_.Equals(p1.PaintUnlock_))
 		{
 			return false;
 		}
-		if (!NeedColorInfos_.Equals(_1.NeedColorInfos_))
+		if (!NeedColorInfos_.Equals(p1.NeedColorInfos_))
 		{
 			return false;
 		}
-		if (PrefabLabel != _1.PrefabLabel)
+		if (PrefabLabel != p1.PrefabLabel)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -163,23 +163,23 @@ public sealed class ConfigDataDunHuangMuralPaintInfo : IMessage<ConfigDataDunHua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		PaintUnlock_.WriteTo(_1, _repeated_PaintUnlock_codec);
-		NeedColorInfos_.WriteTo(_1, _repeated_NeedColorInfos_codec);
+		PaintUnlock_.WriteTo(p1, _repeated_PaintUnlock_codec);
+		NeedColorInfos_.WriteTo(p1, _repeated_NeedColorInfos_codec);
 		if (PrefabLabel.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(PrefabLabel);
+			p1.WriteRawTag(42);
+			p1.WriteString(PrefabLabel);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -205,20 +205,20 @@ public sealed class ConfigDataDunHuangMuralPaintInfo : IMessage<ConfigDataDunHua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDunHuangMuralPaintInfo _1)
+	public void MergeFrom(ConfigDataDunHuangMuralPaintInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (PaintUnlock_ == CommonFields.DefaultDunHuangPaintUnlockInfos)
 		{
 			PaintUnlock_ = CommonFields.TempDunHuangPaintUnlockInfos;
-			PaintUnlock_.Add(_1.PaintUnlock_);
+			PaintUnlock_.Add(p1.PaintUnlock_);
 			if (PaintUnlock_.Count != 0)
 			{
 				CommonFields.TempDunHuangPaintUnlockInfos = new RepeatedField<DunHuangPaintUnlockInfo>();
@@ -230,12 +230,12 @@ public sealed class ConfigDataDunHuangMuralPaintInfo : IMessage<ConfigDataDunHua
 		}
 		else
 		{
-			PaintUnlock_.Add(_1.PaintUnlock_);
+			PaintUnlock_.Add(p1.PaintUnlock_);
 		}
 		if (NeedColorInfos_ == CommonFields.DefaultInts)
 		{
 			NeedColorInfos_ = CommonFields.TempInts;
-			NeedColorInfos_.Add(_1.NeedColorInfos_);
+			NeedColorInfos_.Add(p1.NeedColorInfos_);
 			if (NeedColorInfos_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -247,34 +247,34 @@ public sealed class ConfigDataDunHuangMuralPaintInfo : IMessage<ConfigDataDunHua
 		}
 		else
 		{
-			NeedColorInfos_.Add(_1.NeedColorInfos_);
+			NeedColorInfos_.Add(p1.NeedColorInfos_);
 		}
-		if (_1.PrefabLabel.Length != 0)
+		if (p1.PrefabLabel.Length != 0)
 		{
-			PrefabLabel = _1.PrefabLabel;
+			PrefabLabel = p1.PrefabLabel;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (PaintUnlock_ == CommonFields.DefaultDunHuangPaintUnlockInfos)
 				{
 					PaintUnlock_ = CommonFields.TempDunHuangPaintUnlockInfos;
-					PaintUnlock_.AddEntriesFrom(_1, _repeated_PaintUnlock_codec);
+					PaintUnlock_.AddEntriesFrom(p1, _repeated_PaintUnlock_codec);
 					if (PaintUnlock_.Count != 0)
 					{
 						CommonFields.TempDunHuangPaintUnlockInfos = new RepeatedField<DunHuangPaintUnlockInfo>();
@@ -286,7 +286,7 @@ public sealed class ConfigDataDunHuangMuralPaintInfo : IMessage<ConfigDataDunHua
 				}
 				else
 				{
-					PaintUnlock_.AddEntriesFrom(_1, _repeated_PaintUnlock_codec);
+					PaintUnlock_.AddEntriesFrom(p1, _repeated_PaintUnlock_codec);
 				}
 				break;
 			case 32u:
@@ -294,7 +294,7 @@ public sealed class ConfigDataDunHuangMuralPaintInfo : IMessage<ConfigDataDunHua
 				if (NeedColorInfos_ == CommonFields.DefaultInts)
 				{
 					NeedColorInfos_ = CommonFields.TempInts;
-					NeedColorInfos_.AddEntriesFrom(_1, _repeated_NeedColorInfos_codec);
+					NeedColorInfos_.AddEntriesFrom(p1, _repeated_NeedColorInfos_codec);
 					if (NeedColorInfos_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -306,11 +306,11 @@ public sealed class ConfigDataDunHuangMuralPaintInfo : IMessage<ConfigDataDunHua
 				}
 				else
 				{
-					NeedColorInfos_.AddEntriesFrom(_1, _repeated_NeedColorInfos_codec);
+					NeedColorInfos_.AddEntriesFrom(p1, _repeated_NeedColorInfos_codec);
 				}
 				break;
 			case 42u:
-				PrefabLabel = string.Intern(_1.ReadString());
+				PrefabLabel = string.Intern(p1.ReadString());
 				break;
 			}
 		}

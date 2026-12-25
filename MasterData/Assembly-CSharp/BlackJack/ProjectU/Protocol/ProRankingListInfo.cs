@@ -148,18 +148,18 @@ public sealed class ProRankingListInfo : IMessage<ProRankingListInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ProRankingListInfo(ProRankingListInfo _1)
+	public ProRankingListInfo(ProRankingListInfo p1)
 		: this()
 	{
-		RankingListType_ = _1.RankingListType_;
-		P1_ = _1.P1_;
-		Score_ = _1.Score_;
-		CurrRank_ = _1.CurrRank_;
-		LastRank_ = _1.LastRank_;
-		PlayerList_ = _1.PlayerList_.Clone();
-		GuildList_ = _1.GuildList_.Clone();
-		RankCount_ = _1.RankCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		RankingListType_ = p1.RankingListType_;
+		P1_ = p1.P1_;
+		Score_ = p1.Score_;
+		CurrRank_ = p1.CurrRank_;
+		LastRank_ = p1.LastRank_;
+		PlayerList_ = p1.PlayerList_.Clone();
+		GuildList_ = p1.GuildList_.Clone();
+		RankCount_ = p1.RankCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -169,55 +169,55 @@ public sealed class ProRankingListInfo : IMessage<ProRankingListInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRankingListInfo);
+		return Equals(p1 as ProRankingListInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRankingListInfo _1)
+	public bool Equals(ProRankingListInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (RankingListType != _1.RankingListType)
+		if (RankingListType != p1.RankingListType)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (CurrRank != _1.CurrRank)
+		if (CurrRank != p1.CurrRank)
 		{
 			return false;
 		}
-		if (LastRank != _1.LastRank)
+		if (LastRank != p1.LastRank)
 		{
 			return false;
 		}
-		if (!PlayerList_.Equals(_1.PlayerList_))
+		if (!PlayerList_.Equals(p1.PlayerList_))
 		{
 			return false;
 		}
-		if (!GuildList_.Equals(_1.GuildList_))
+		if (!GuildList_.Equals(p1.GuildList_))
 		{
 			return false;
 		}
-		if (RankCount != _1.RankCount)
+		if (RankCount != p1.RankCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -264,43 +264,43 @@ public sealed class ProRankingListInfo : IMessage<ProRankingListInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (RankingListType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(RankingListType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(RankingListType);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(P1);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Score);
 		}
 		if (CurrRank != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CurrRank);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CurrRank);
 		}
 		if (LastRank != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(LastRank);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(LastRank);
 		}
-		PlayerList_.WriteTo(_1, _repeated_PlayerList_codec);
-		GuildList_.WriteTo(_1, _repeated_GuildList_codec);
+		PlayerList_.WriteTo(p1, _repeated_PlayerList_codec);
+		GuildList_.WriteTo(p1, _repeated_GuildList_codec);
 		if (RankCount != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(RankCount);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(RankCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,74 +342,74 @@ public sealed class ProRankingListInfo : IMessage<ProRankingListInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRankingListInfo _1)
+	public void MergeFrom(ProRankingListInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.RankingListType != 0)
+			if (p1.RankingListType != 0)
 			{
-				RankingListType = _1.RankingListType;
+				RankingListType = p1.RankingListType;
 			}
-			if (_1.P1 != 0)
+			if (p1.P1 != 0)
 			{
-				P1 = _1.P1;
+				P1 = p1.P1;
 			}
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			if (_1.CurrRank != 0)
+			if (p1.CurrRank != 0)
 			{
-				CurrRank = _1.CurrRank;
+				CurrRank = p1.CurrRank;
 			}
-			if (_1.LastRank != 0)
+			if (p1.LastRank != 0)
 			{
-				LastRank = _1.LastRank;
+				LastRank = p1.LastRank;
 			}
-			PlayerList_.Add(_1.PlayerList_);
-			GuildList_.Add(_1.GuildList_);
-			if (_1.RankCount != 0)
+			PlayerList_.Add(p1.PlayerList_);
+			GuildList_.Add(p1.GuildList_);
+			if (p1.RankCount != 0)
 			{
-				RankCount = _1.RankCount;
+				RankCount = p1.RankCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				RankingListType = _1.ReadInt32();
+				RankingListType = p1.ReadInt32();
 				break;
 			case 16u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 24u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 32u:
-				CurrRank = _1.ReadInt32();
+				CurrRank = p1.ReadInt32();
 				break;
 			case 40u:
-				LastRank = _1.ReadInt32();
+				LastRank = p1.ReadInt32();
 				break;
 			case 50u:
-				PlayerList_.AddEntriesFrom(_1, _repeated_PlayerList_codec);
+				PlayerList_.AddEntriesFrom(p1, _repeated_PlayerList_codec);
 				break;
 			case 58u:
-				GuildList_.AddEntriesFrom(_1, _repeated_GuildList_codec);
+				GuildList_.AddEntriesFrom(p1, _repeated_GuildList_codec);
 				break;
 			case 64u:
-				RankCount = _1.ReadInt32();
+				RankCount = p1.ReadInt32();
 				break;
 			}
 		}

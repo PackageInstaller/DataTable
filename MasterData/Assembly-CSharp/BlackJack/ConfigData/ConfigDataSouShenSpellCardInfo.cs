@@ -36,7 +36,7 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 
 	public const int GridSelectCondsFieldNumber = 6;
 
-	private static readonly FieldCodec<SouShenCardSelectGridType> _repeated_GridSelectConds_codec = FieldCodec.ForEnum(50u, (SouShenCardSelectGridType result) => (int)result, (int result) => (SouShenCardSelectGridType)result);
+	private static readonly FieldCodec<SouShenCardSelectGridType> _repeated_GridSelectConds_codec = FieldCodec.ForEnum(50u, (SouShenCardSelectGridType p1) => (int)p1, (int p1) => (SouShenCardSelectGridType)p1);
 
 	private RepeatedField<SouShenCardSelectGridType> GridSelectConds_ = CommonFields.DefaultSouShenCardSelectGridTypes;
 
@@ -139,7 +139,7 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 		}
 	}
 
-	public string EffectTypeName => ConfigDataUtils._0024MGb(EffectTypeNameStrKey);
+	public string EffectTypeName => ConfigDataUtils._0024Shb(EffectTypeNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string EffectNameStrKey
@@ -154,7 +154,7 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 		}
 	}
 
-	public string EffectName => ConfigDataUtils._0024MGb(EffectNameStrKey);
+	public string EffectName => ConfigDataUtils._0024Shb(EffectNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string EffectDescStrKey
@@ -169,7 +169,7 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 		}
 	}
 
-	public string EffectDesc => ConfigDataUtils._0024MGb(EffectDescStrKey);
+	public string EffectDesc => ConfigDataUtils._0024Shb(EffectDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string RangeDescStrKey
@@ -184,7 +184,7 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 		}
 	}
 
-	public string RangeDesc => ConfigDataUtils._0024MGb(RangeDescStrKey);
+	public string RangeDesc => ConfigDataUtils._0024Shb(RangeDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenSpellCardInfo()
@@ -192,21 +192,21 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenSpellCardInfo(ConfigDataSouShenSpellCardInfo _1)
+	public ConfigDataSouShenSpellCardInfo(ConfigDataSouShenSpellCardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CardEffects_ = _1.CardEffects_.Clone();
-		HandBufs_ = _1.HandBufs_.Clone();
-		UseCardSelectCond_ = _1.UseCardSelectCond_;
-		GridSelectConds_ = _1.GridSelectConds_.Clone();
-		SelectTargetConds_ = _1.SelectTargetConds_.Clone();
-		InitTag_ = _1.InitTag_;
-		EffectTypeNameStrKey_ = _1.EffectTypeNameStrKey_;
-		EffectNameStrKey_ = _1.EffectNameStrKey_;
-		EffectDescStrKey_ = _1.EffectDescStrKey_;
-		RangeDescStrKey_ = _1.RangeDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CardEffects_ = p1.CardEffects_.Clone();
+		HandBufs_ = p1.HandBufs_.Clone();
+		UseCardSelectCond_ = p1.UseCardSelectCond_;
+		GridSelectConds_ = p1.GridSelectConds_.Clone();
+		SelectTargetConds_ = p1.SelectTargetConds_.Clone();
+		InitTag_ = p1.InitTag_;
+		EffectTypeNameStrKey_ = p1.EffectTypeNameStrKey_;
+		EffectNameStrKey_ = p1.EffectNameStrKey_;
+		EffectDescStrKey_ = p1.EffectDescStrKey_;
+		RangeDescStrKey_ = p1.RangeDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -216,67 +216,67 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenSpellCardInfo);
+		return Equals(p1 as ConfigDataSouShenSpellCardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenSpellCardInfo _1)
+	public bool Equals(ConfigDataSouShenSpellCardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!CardEffects_.Equals(_1.CardEffects_))
+		if (!CardEffects_.Equals(p1.CardEffects_))
 		{
 			return false;
 		}
-		if (!HandBufs_.Equals(_1.HandBufs_))
+		if (!HandBufs_.Equals(p1.HandBufs_))
 		{
 			return false;
 		}
-		if (UseCardSelectCond != _1.UseCardSelectCond)
+		if (UseCardSelectCond != p1.UseCardSelectCond)
 		{
 			return false;
 		}
-		if (!GridSelectConds_.Equals(_1.GridSelectConds_))
+		if (!GridSelectConds_.Equals(p1.GridSelectConds_))
 		{
 			return false;
 		}
-		if (!SelectTargetConds_.Equals(_1.SelectTargetConds_))
+		if (!SelectTargetConds_.Equals(p1.SelectTargetConds_))
 		{
 			return false;
 		}
-		if (InitTag != _1.InitTag)
+		if (InitTag != p1.InitTag)
 		{
 			return false;
 		}
-		if (EffectTypeNameStrKey != _1.EffectTypeNameStrKey)
+		if (EffectTypeNameStrKey != p1.EffectTypeNameStrKey)
 		{
 			return false;
 		}
-		if (EffectNameStrKey != _1.EffectNameStrKey)
+		if (EffectNameStrKey != p1.EffectNameStrKey)
 		{
 			return false;
 		}
-		if (EffectDescStrKey != _1.EffectDescStrKey)
+		if (EffectDescStrKey != p1.EffectDescStrKey)
 		{
 			return false;
 		}
-		if (RangeDescStrKey != _1.RangeDescStrKey)
+		if (RangeDescStrKey != p1.RangeDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -329,50 +329,50 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		CardEffects_.WriteTo(_1, _repeated_CardEffects_codec);
-		HandBufs_.WriteTo(_1, _repeated_HandBufs_codec);
+		CardEffects_.WriteTo(p1, _repeated_CardEffects_codec);
+		HandBufs_.WriteTo(p1, _repeated_HandBufs_codec);
 		if (UseCardSelectCond)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(UseCardSelectCond);
+			p1.WriteRawTag(40);
+			p1.WriteBool(UseCardSelectCond);
 		}
-		GridSelectConds_.WriteTo(_1, _repeated_GridSelectConds_codec);
-		SelectTargetConds_.WriteTo(_1, _repeated_SelectTargetConds_codec);
+		GridSelectConds_.WriteTo(p1, _repeated_GridSelectConds_codec);
+		SelectTargetConds_.WriteTo(p1, _repeated_SelectTargetConds_codec);
 		if (InitTag != SouShenTag.SouShenTag_None)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)InitTag);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)InitTag);
 		}
 		if (EffectTypeNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(EffectTypeNameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(EffectTypeNameStrKey);
 		}
 		if (EffectNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(EffectNameStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(EffectNameStrKey);
 		}
 		if (EffectDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(EffectDescStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(EffectDescStrKey);
 		}
 		if (RangeDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(RangeDescStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(RangeDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -420,20 +420,20 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenSpellCardInfo _1)
+	public void MergeFrom(ConfigDataSouShenSpellCardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (CardEffects_ == CommonFields.DefaultInts)
 		{
 			CardEffects_ = CommonFields.TempInts;
-			CardEffects_.Add(_1.CardEffects_);
+			CardEffects_.Add(p1.CardEffects_);
 			if (CardEffects_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -445,12 +445,12 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 		}
 		else
 		{
-			CardEffects_.Add(_1.CardEffects_);
+			CardEffects_.Add(p1.CardEffects_);
 		}
 		if (HandBufs_ == CommonFields.DefaultInts)
 		{
 			HandBufs_ = CommonFields.TempInts;
-			HandBufs_.Add(_1.HandBufs_);
+			HandBufs_.Add(p1.HandBufs_);
 			if (HandBufs_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -462,16 +462,16 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 		}
 		else
 		{
-			HandBufs_.Add(_1.HandBufs_);
+			HandBufs_.Add(p1.HandBufs_);
 		}
-		if (_1.UseCardSelectCond)
+		if (p1.UseCardSelectCond)
 		{
-			UseCardSelectCond = _1.UseCardSelectCond;
+			UseCardSelectCond = p1.UseCardSelectCond;
 		}
 		if (GridSelectConds_ == CommonFields.DefaultSouShenCardSelectGridTypes)
 		{
 			GridSelectConds_ = CommonFields.TempSouShenCardSelectGridTypes;
-			GridSelectConds_.Add(_1.GridSelectConds_);
+			GridSelectConds_.Add(p1.GridSelectConds_);
 			if (GridSelectConds_.Count != 0)
 			{
 				CommonFields.TempSouShenCardSelectGridTypes = new RepeatedField<SouShenCardSelectGridType>();
@@ -483,12 +483,12 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 		}
 		else
 		{
-			GridSelectConds_.Add(_1.GridSelectConds_);
+			GridSelectConds_.Add(p1.GridSelectConds_);
 		}
 		if (SelectTargetConds_ == CommonFields.DefaultSpellCardSelectTargetCondInfos)
 		{
 			SelectTargetConds_ = CommonFields.TempSpellCardSelectTargetCondInfos;
-			SelectTargetConds_.Add(_1.SelectTargetConds_);
+			SelectTargetConds_.Add(p1.SelectTargetConds_);
 			if (SelectTargetConds_.Count != 0)
 			{
 				CommonFields.TempSpellCardSelectTargetCondInfos = new RepeatedField<SpellCardSelectTargetCondInfo>();
@@ -500,51 +500,51 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 		}
 		else
 		{
-			SelectTargetConds_.Add(_1.SelectTargetConds_);
+			SelectTargetConds_.Add(p1.SelectTargetConds_);
 		}
-		if (_1.InitTag != SouShenTag.SouShenTag_None)
+		if (p1.InitTag != SouShenTag.SouShenTag_None)
 		{
-			InitTag = _1.InitTag;
+			InitTag = p1.InitTag;
 		}
-		if (_1.EffectTypeNameStrKey.Length != 0)
+		if (p1.EffectTypeNameStrKey.Length != 0)
 		{
-			EffectTypeNameStrKey = _1.EffectTypeNameStrKey;
+			EffectTypeNameStrKey = p1.EffectTypeNameStrKey;
 		}
-		if (_1.EffectNameStrKey.Length != 0)
+		if (p1.EffectNameStrKey.Length != 0)
 		{
-			EffectNameStrKey = _1.EffectNameStrKey;
+			EffectNameStrKey = p1.EffectNameStrKey;
 		}
-		if (_1.EffectDescStrKey.Length != 0)
+		if (p1.EffectDescStrKey.Length != 0)
 		{
-			EffectDescStrKey = _1.EffectDescStrKey;
+			EffectDescStrKey = p1.EffectDescStrKey;
 		}
-		if (_1.RangeDescStrKey.Length != 0)
+		if (p1.RangeDescStrKey.Length != 0)
 		{
-			RangeDescStrKey = _1.RangeDescStrKey;
+			RangeDescStrKey = p1.RangeDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (CardEffects_ == CommonFields.DefaultInts)
 				{
 					CardEffects_ = CommonFields.TempInts;
-					CardEffects_.AddEntriesFrom(_1, _repeated_CardEffects_codec);
+					CardEffects_.AddEntriesFrom(p1, _repeated_CardEffects_codec);
 					if (CardEffects_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -556,7 +556,7 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 				}
 				else
 				{
-					CardEffects_.AddEntriesFrom(_1, _repeated_CardEffects_codec);
+					CardEffects_.AddEntriesFrom(p1, _repeated_CardEffects_codec);
 				}
 				break;
 			case 32u:
@@ -564,7 +564,7 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 				if (HandBufs_ == CommonFields.DefaultInts)
 				{
 					HandBufs_ = CommonFields.TempInts;
-					HandBufs_.AddEntriesFrom(_1, _repeated_HandBufs_codec);
+					HandBufs_.AddEntriesFrom(p1, _repeated_HandBufs_codec);
 					if (HandBufs_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -576,18 +576,18 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 				}
 				else
 				{
-					HandBufs_.AddEntriesFrom(_1, _repeated_HandBufs_codec);
+					HandBufs_.AddEntriesFrom(p1, _repeated_HandBufs_codec);
 				}
 				break;
 			case 40u:
-				UseCardSelectCond = _1.ReadBool();
+				UseCardSelectCond = p1.ReadBool();
 				break;
 			case 48u:
 			case 50u:
 				if (GridSelectConds_ == CommonFields.DefaultSouShenCardSelectGridTypes)
 				{
 					GridSelectConds_ = CommonFields.TempSouShenCardSelectGridTypes;
-					GridSelectConds_.AddEntriesFrom(_1, _repeated_GridSelectConds_codec);
+					GridSelectConds_.AddEntriesFrom(p1, _repeated_GridSelectConds_codec);
 					if (GridSelectConds_.Count != 0)
 					{
 						CommonFields.TempSouShenCardSelectGridTypes = new RepeatedField<SouShenCardSelectGridType>();
@@ -599,14 +599,14 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 				}
 				else
 				{
-					GridSelectConds_.AddEntriesFrom(_1, _repeated_GridSelectConds_codec);
+					GridSelectConds_.AddEntriesFrom(p1, _repeated_GridSelectConds_codec);
 				}
 				break;
 			case 58u:
 				if (SelectTargetConds_ == CommonFields.DefaultSpellCardSelectTargetCondInfos)
 				{
 					SelectTargetConds_ = CommonFields.TempSpellCardSelectTargetCondInfos;
-					SelectTargetConds_.AddEntriesFrom(_1, _repeated_SelectTargetConds_codec);
+					SelectTargetConds_.AddEntriesFrom(p1, _repeated_SelectTargetConds_codec);
 					if (SelectTargetConds_.Count != 0)
 					{
 						CommonFields.TempSpellCardSelectTargetCondInfos = new RepeatedField<SpellCardSelectTargetCondInfo>();
@@ -618,23 +618,23 @@ public sealed class ConfigDataSouShenSpellCardInfo : IMessage<ConfigDataSouShenS
 				}
 				else
 				{
-					SelectTargetConds_.AddEntriesFrom(_1, _repeated_SelectTargetConds_codec);
+					SelectTargetConds_.AddEntriesFrom(p1, _repeated_SelectTargetConds_codec);
 				}
 				break;
 			case 64u:
-				InitTag_ = (SouShenTag)_1.ReadEnum();
+				InitTag_ = (SouShenTag)p1.ReadEnum();
 				break;
 			case 74u:
-				EffectTypeNameStrKey = string.Intern(_1.ReadString());
+				EffectTypeNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				EffectNameStrKey = string.Intern(_1.ReadString());
+				EffectNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				EffectDescStrKey = string.Intern(_1.ReadString());
+				EffectDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				RangeDescStrKey = string.Intern(_1.ReadString());
+				RangeDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

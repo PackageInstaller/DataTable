@@ -7,59 +7,59 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IHomeDataContainerBase
 {
-	void _0024aAE(HomeBuilding _1);
+	void _0024pBE(HomeBuilding p1);
 
-	IEnumerable<HomeBuilding> _0024AAE();
+	IEnumerable<HomeBuilding> _0024PBE();
 
-	HomeBuilding _0024bAE(int _1);
+	HomeBuilding _0024qBE(int p1);
 
-	void _0024BAE(int _1, DateTime _1);
+	void _0024QBE(int p1, DateTime p2);
 
-	void _0024cAE(int _1);
+	void _0024rBE(int p1);
 
-	void _0024CAE(int _1);
+	void _0024RBE(int p1);
 
-	void _0024dAE(int _1, int _1, bool _1);
+	void _0024sBE(int p1, int p2, bool p3);
 
-	void _0024DAE(int _1);
+	void _0024SBE(int p1);
 
-	void _0024eAE(HomeSceneCustsomizePosType _1, HomeSceneCustsomizeObjectInfo _1);
+	void _0024tBE(HomeSceneCustsomizePosType p1, HomeSceneCustsomizeObjectInfo p2);
 
-	void _0024EAE(HomeSceneCustsomizePosType _1);
+	void _0024TBE(HomeSceneCustsomizePosType p1);
 
-	HomeSceneCustsomizeObjectInfo _0024fAE(HomeSceneCustsomizePosType _1);
+	HomeSceneCustsomizeObjectInfo _0024uBE(HomeSceneCustsomizePosType p1);
 
-	IEnumerable<KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo>> _0024FAE();
+	IEnumerable<KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo>> _0024UBE();
 
-	void _0024gAE(HomeSceneCustsomizePosType _1, bool _1);
+	void _0024vBE(HomeSceneCustsomizePosType p1, bool p2);
 
-	void _0024GAE(int _1, int _1);
+	void _0024VBE(int p1, int p2);
 
-	MusicGameSongInfo _0024hAE(int _1);
+	MusicGameSongInfo _0024wBE(int p1);
 
-	List<int> _0024HAE();
+	List<int> _0024WBE();
 
-	bool _0024iAE(int _1);
+	bool _0024xBE(int p1);
 
-	void _0024IAE(int _1);
+	void _0024XBE(int p1);
 
-	int _0024jAE();
+	int _0024yBE();
 
-	List<int> _0024JAE();
+	List<int> _0024YBE();
 
-	bool _0024kAE(int _1);
+	bool _0024zBE(int p1);
 
-	bool _0024KAE();
+	bool _0024ZBE();
 
-	void _0024lAE(bool _1);
+	void _0024acE(bool p1);
 
-	HomeAutoData _0024LAE();
+	HomeAutoData _0024AcE();
 
-	void _0024mAE(HomeAutoData _1);
+	void _0024bcE(HomeAutoData p1);
 
-	void _0024MAE(DateTime _1);
+	void _0024BcE(DateTime p1);
 
-	void _0024nAE(int _1);
+	void _0024ccE(int p1);
 
-	List<int> _0024NAE();
+	List<int> _0024CcE();
 }

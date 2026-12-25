@@ -76,9 +76,9 @@ public class AudioManager4Unity : IAudioManager, ITickable
 		return m_instance;
 	}
 
-	public IEnumerator Start(Action<bool> _1, params object[] _1)
+	public IEnumerator Start(Action<bool> p1, params object[] p2)
 	{
-		string text = (string)_1[0];
+		string text = (string)p2[0];
 		Debug.Log("AudioManager.Start");
 		m_audioRoot = new GameObject("AudioRoot", typeof(AudioSource), typeof(AudioListener));
 		m_backGroundAudioSource1 = m_audioRoot.GetComponent<AudioSource>();
@@ -98,19 +98,19 @@ public class AudioManager4Unity : IAudioManager, ITickable
 		m_speechAudioSource.playOnAwake = false;
 		if (!string.IsNullOrEmpty(text))
 		{
-			yield return CreateMainAudioMixer(_1, text);
+			yield return CreateMainAudioMixer(p1, text);
 		}
 		else
 		{
-			_1(obj: true);
+			p1(obj: true);
 		}
 	}
 
-	public void EnableDefaultAudioListener(bool _1)
+	public void EnableDefaultAudioListener(bool p1)
 	{
 		if (MainAudioListener != null)
 		{
-			MainAudioListener.enabled = _1;
+			MainAudioListener.enabled = p1;
 		}
 	}
 
@@ -144,49 +144,49 @@ public class AudioManager4Unity : IAudioManager, ITickable
 	{
 	}
 
-	private float GetRealSoundAudioSourceVolume(float _1)
+	private float GetRealSoundAudioSourceVolume(float p1)
 	{
 		if (m_mainAudioMixer != null)
 		{
-			return _1;
+			return p1;
 		}
-		return m_soundVolume * _1;
+		return m_soundVolume * p1;
 	}
 
-	private float GetPlayerVoiceAudioSourceVolume(float _1)
+	private float GetPlayerVoiceAudioSourceVolume(float p1)
 	{
 		if (m_mainAudioMixer != null)
 		{
-			return _1;
+			return p1;
 		}
-		return m_playerVoiceVolume * _1;
+		return m_playerVoiceVolume * p1;
 	}
 
-	private void PlaySoundIndependently(string _1, AudioClip _1 = null, bool _1 = false, float _1 = 1f)
+	private void PlaySoundIndependently(string p1, AudioClip p2 = null, bool p3 = false, float p4 = 1f)
 	{
 		if (m_muteSound)
 		{
 			return;
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
-			m_soundAudioSource.PlayOneShot(_1, GetRealSoundAudioSourceVolume(_1));
+			m_soundAudioSource.PlayOneShot(p2, GetRealSoundAudioSourceVolume(p4));
 		}
-		else if (!string.IsNullOrEmpty(_1))
+		else if (!string.IsNullOrEmpty(p1))
 		{
-			IEnumerator enumerator = ResourceManager.Instance.LoadAsset(_1, (string text, AudioClip clip) =>
+			IEnumerator p5 = ResourceManager.Instance.LoadAsset(p1, (string text, AudioClip clip) =>
 			{
-				m_soundAudioSource.PlayOneShot(clip, GetRealSoundAudioSourceVolume(_1));
+				m_soundAudioSource.PlayOneShot(clip, GetRealSoundAudioSourceVolume(p4));
 			});
-			m_corutineHelper.StartCorutine(enumerator);
+			m_corutineHelper.StartCorutine(p5);
 		}
 	}
 
-	private void PlaySoundDodgeSame(string _1, AudioClip _1 = null, bool _1 = false, float _1 = 1f)
+	private void PlaySoundDodgeSame(string p1, AudioClip p2 = null, bool p3 = false, float p4 = 1f)
 	{
 	}
 
-	private void PlaySoundReplaceSame(string _1, AudioClip _1 = null, bool _1 = false, float _1 = 1f)
+	private void PlaySoundReplaceSame(string p1, AudioClip p2 = null, bool p3 = false, float p4 = 1f)
 	{
 	}
 
@@ -215,12 +215,12 @@ public class AudioManager4Unity : IAudioManager, ITickable
 		m_corutineHelper.CancelAll();
 	}
 
-	public void SetVolumeToZero(bool _1, bool _1, bool _1, bool _1)
+	public void SetVolumeToZero(bool p1, bool p2, bool p3, bool p4)
 	{
-		m_muteSpeech = _1;
-		m_mutePlayerVoice = _1;
-		m_muteSound = _1;
-		m_muteBackGroundMusic = _1;
+		m_muteSpeech = p4;
+		m_mutePlayerVoice = p3;
+		m_muteSound = p2;
+		m_muteBackGroundMusic = p1;
 		if (m_mainAudioMixer != null)
 		{
 			SetMuteByAudioMixer();
@@ -231,30 +231,30 @@ public class AudioManager4Unity : IAudioManager, ITickable
 		}
 	}
 
-	public void SetMuteState(bool _1, bool _1, bool _1, bool _1)
+	public void SetMuteState(bool p1, bool p2, bool p3, bool p4)
 	{
-		m_backGroundAudioSource1.enabled = !_1;
-		m_backGroundAudioSource2.enabled = !_1;
-		m_soundAudioSource.enabled = !_1;
-		m_playerVoiceAudioSource.enabled = !_1;
-		m_speechAudioSource.enabled = !_1;
+		m_backGroundAudioSource1.enabled = !p1;
+		m_backGroundAudioSource2.enabled = !p1;
+		m_soundAudioSource.enabled = !p2;
+		m_playerVoiceAudioSource.enabled = !p3;
+		m_speechAudioSource.enabled = !p4;
 	}
 
-	public void SetVolume(AudioType _1, float _1)
+	public void SetVolume(AudioType p1, float p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case AudioType.NpcSpeech:
-			m_speechVolume = _1;
+			m_speechVolume = p2;
 			break;
 		case AudioType.PlayerVoice:
-			m_playerVoiceVolume = _1;
+			m_playerVoiceVolume = p2;
 			break;
 		case AudioType.Sound:
-			m_soundVolume = _1;
+			m_soundVolume = p2;
 			break;
 		case AudioType.BGMusic:
-			m_backGroundMusicVolume = _1;
+			m_backGroundMusicVolume = p2;
 			break;
 		}
 		if (m_mainAudioMixer != null)
@@ -267,9 +267,9 @@ public class AudioManager4Unity : IAudioManager, ITickable
 		}
 	}
 
-	public void PlayBackGroundMusic(string _1, bool _1)
+	public void PlayBackGroundMusic(string p1, bool p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			Debug.LogError("AudioManager4Unity.PlayBackGroundMusic failed!, music name is empty!");
 			return;
@@ -279,7 +279,7 @@ public class AudioManager4Unity : IAudioManager, ITickable
 			m_currBackGroundAudioSource = m_backGroundAudioSource1;
 			m_oldBackGroundAudioSource = m_backGroundAudioSource2;
 		}
-		IEnumerator enumerator = ResourceManager.Instance.LoadAsset(_1, (string text, AudioClip audioClip) =>
+		IEnumerator p3 = ResourceManager.Instance.LoadAsset(p1, (string text, AudioClip audioClip) =>
 		{
 			if (audioClip != null)
 			{
@@ -302,31 +302,31 @@ public class AudioManager4Unity : IAudioManager, ITickable
 				}
 			}
 		});
-		m_corutineHelper.StartCorutine(enumerator);
+		m_corutineHelper.StartCorutine(p3);
 	}
 
-	public void PlaySound(string _1, object _1, PlaySoundOption _1, bool _1 = false, float _1 = 1f)
+	public void PlaySound(string p1, object p2, PlaySoundOption p3, bool p4 = false, float p5 = 1f)
 	{
-		switch (_1)
+		switch (p3)
 		{
 		case PlaySoundOption.Immediately:
-			PlaySoundIndependently(_1, _1 as AudioClip, _1, _1);
+			PlaySoundIndependently(p1, p2 as AudioClip, p4, p5);
 			break;
 		case PlaySoundOption.DodgeSameSound:
-			PlaySoundDodgeSame(_1, _1 as AudioClip, _1, _1);
+			PlaySoundDodgeSame(p1, p2 as AudioClip, p4, p5);
 			break;
 		case PlaySoundOption.ReplaceSameSound:
-			PlaySoundReplaceSame(_1, _1 as AudioClip, _1, _1);
+			PlaySoundReplaceSame(p1, p2 as AudioClip, p4, p5);
 			break;
 		}
 	}
 
-	public void StopAudio(AudioType _1, string _1 = null)
+	public void StopAudio(AudioType p1, string p2 = null)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case AudioType.Sound:
-			if (!string.IsNullOrEmpty(_1))
+			if (!string.IsNullOrEmpty(p2))
 			{
 				throw new NotImplementedException();
 			}
@@ -340,7 +340,7 @@ public class AudioManager4Unity : IAudioManager, ITickable
 			}
 			break;
 		case AudioType.NpcSpeech:
-			if (!string.IsNullOrEmpty(_1))
+			if (!string.IsNullOrEmpty(p2))
 			{
 				throw new NotImplementedException();
 			}
@@ -376,14 +376,14 @@ public class AudioManager4Unity : IAudioManager, ITickable
 		}
 	}
 
-	public void PlaySpeech(string _1, float _1 = 1f, Action _1 = null)
+	public void PlaySpeech(string p1, float p2 = 1f, Action p3 = null)
 	{
-		if (m_muteSpeech || string.IsNullOrEmpty(_1))
+		if (m_muteSpeech || string.IsNullOrEmpty(p1))
 		{
 			return;
 		}
-		SetVolume(AudioType.NpcSpeech, _1);
-		IEnumerator enumerator = ResourceManager.Instance.LoadAsset(_1, (string text, AudioClip audioClip) =>
+		SetVolume(AudioType.NpcSpeech, p2);
+		IEnumerator p4 = ResourceManager.Instance.LoadAsset(p1, (string text, AudioClip audioClip) =>
 		{
 			if (audioClip != null)
 			{
@@ -391,25 +391,25 @@ public class AudioManager4Unity : IAudioManager, ITickable
 				m_speechAudioSource.Play();
 			}
 		});
-		m_corutineHelper.StartCorutine(enumerator);
+		m_corutineHelper.StartCorutine(p4);
 	}
 
-	public void PlayPlayerVoice(AudioClip _1, float _1 = 1f)
+	public void PlayPlayerVoice(AudioClip p1, float p2 = 1f)
 	{
-		if (!m_mutePlayerVoice && !(_1 == null))
+		if (!m_mutePlayerVoice && !(p1 == null))
 		{
-			m_playerVoiceAudioSource.PlayOneShot(_1, GetPlayerVoiceAudioSourceVolume(_1));
+			m_playerVoiceAudioSource.PlayOneShot(p1, GetPlayerVoiceAudioSourceVolume(p2));
 		}
 	}
 
-	public bool IsAudioPlaying(AudioType _1, string _1 = null)
+	public bool IsAudioPlaying(AudioType p1, string p2 = null)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case AudioType.BGMusic:
 			return m_currBackGroundAudioSource.isPlaying;
 		case AudioType.NpcSpeech:
-			if (string.IsNullOrEmpty(_1))
+			if (string.IsNullOrEmpty(p2))
 			{
 				return m_speechAudioSource.isPlaying;
 			}
@@ -417,7 +417,7 @@ public class AudioManager4Unity : IAudioManager, ITickable
 		case AudioType.PlayerVoice:
 			return m_playerVoiceAudioSource.isPlaying;
 		case AudioType.Sound:
-			if (string.IsNullOrEmpty(_1))
+			if (string.IsNullOrEmpty(p2))
 			{
 				return m_soundAudioSource.isPlaying;
 			}
@@ -427,7 +427,7 @@ public class AudioManager4Unity : IAudioManager, ITickable
 		}
 	}
 
-	public void SetSoundParameter(string _1, float _1, GameObject _1 = null)
+	public void SetSoundParameter(string p1, float p2, GameObject p3 = null)
 	{
 	}
 
@@ -436,24 +436,24 @@ public class AudioManager4Unity : IAudioManager, ITickable
 		Debug.Log("AudioManager4Unity::ClearSpeechSheetDesc");
 	}
 
-	public void SetLocalization(string _1)
+	public void SetLocalization(string p1)
 	{
-		Debug.Log("AudioManager4Unity::SetLocalization - " + _1);
+		Debug.Log("AudioManager4Unity::SetLocalization - " + p1);
 	}
 
-	public void EnableAudioPlugin(bool _1)
+	public void EnableAudioPlugin(bool p1)
 	{
-		Debug.Log("AudioManager4Unity::EnableAudioPlugin - " + _1);
+		Debug.Log("AudioManager4Unity::EnableAudioPlugin - " + p1);
 	}
 
-	private IEnumerator CreateMainAudioMixer(Action<bool> _1, string _1)
+	private IEnumerator CreateMainAudioMixer(Action<bool> p1, string p2)
 	{
-		yield return ResourceManager.Instance.LoadAsset(_1, (string text, AudioMixer audioMixer) =>
+		yield return ResourceManager.Instance.LoadAsset(p2, (string text, AudioMixer audioMixer) =>
 		{
 			if (audioMixer == null)
 			{
-				Debug.LogError($"AudioManager.Start load AudioMixer fail path={_1}");
-				_1(obj: false);
+				Debug.LogError($"AudioManager.Start load AudioMixer fail path={p2}");
+				p1(obj: false);
 			}
 			m_mainAudioMixer = audioMixer;
 		});
@@ -485,7 +485,7 @@ public class AudioManager4Unity : IAudioManager, ITickable
 				Debug.LogError($"AudioManager.Start find AudioMixerSpeechGroup fail subpath = {gameClientSetting.AudioSetting.AudioMixerSpeechGroupSubPath}");
 			}
 			m_speechAudioSource.outputAudioMixerGroup = audioMixerGroupBySubPathName4;
-			_1(obj: true);
+			p1(obj: true);
 		}
 	}
 
@@ -541,9 +541,9 @@ public class AudioManager4Unity : IAudioManager, ITickable
 		m_mainAudioMixer.SetFloat(gameClientSetting.AudioSetting.AudioMixerPlayerVoiceVolumeParamName, TransformNormalizeVolumeToRealAudioMixerGroupVolume(0f));
 	}
 
-	private float TransformNormalizeVolumeToRealAudioMixerGroupVolume(float _1)
+	private float TransformNormalizeVolumeToRealAudioMixerGroupVolume(float p1)
 	{
-		float num = 100f * _1 - 80f;
+		float num = 100f * p1 - 80f;
 		if (num < -80f)
 		{
 			num = -80f;
@@ -555,9 +555,9 @@ public class AudioManager4Unity : IAudioManager, ITickable
 		return num;
 	}
 
-	private AudioMixerGroup GetAudioMixerGroupBySubPathName(AudioMixer _1, string _1)
+	private AudioMixerGroup GetAudioMixerGroupBySubPathName(AudioMixer p1, string p2)
 	{
-		AudioMixerGroup[] array = _1.FindMatchingGroups(_1);
+		AudioMixerGroup[] array = p1.FindMatchingGroups(p2);
 		if (array != null && array.Length != 0)
 		{
 			return array[0];

@@ -4,20 +4,20 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufAttachBufAfterCastSkillByDamage : ActorBufAttachBuf
 {
-	public ActorBufAttachBufAfterCastSkillByDamage(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAttachBufAfterCastSkillByDamage(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		if (_0024mkC() == 0)
+		if (_0024JlC() == 0)
 		{
 			m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelfByDamage(m_owner);
 		}
 		else
 		{
-			m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorByDamage(this, _0024MkC(), _0024nkC());
+			m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorByDamage(this, _0024klC(), _0024KlC());
 		}
 	}
 }

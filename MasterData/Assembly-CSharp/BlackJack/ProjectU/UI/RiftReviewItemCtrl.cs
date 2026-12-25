@@ -63,32 +63,32 @@ public class RiftReviewItemCtrl : UIControllerBase
 		SetButtonClickListener("m_itemButton", OnChapterItemClick);
 	}
 
-	public void Initialize(ConfigDataRiftReviewSectionInfo _1, int _1)
+	public void Initialize(ConfigDataRiftReviewSectionInfo p1, int p2)
 	{
-		m_sectionConf = _1;
-		m_index = _1;
-		int _2 = 0;
-		m_isUnLock = GameStaticVar.gamePlayer._0024Nce(_1.ID, out _2);
+		m_sectionConf = p1;
+		m_index = p2;
+		int p3 = 0;
+		m_isUnLock = GameStaticVar.gamePlayer._0024Pde(p1.ID, out p3);
 		UpdateInfo();
 	}
 
 	private void UpdateInfo()
 	{
-		m_darkText.text = ConfigDataUtils._0024MGb(m_sectionConf.NameStrKey);
-		m_text.text = ConfigDataUtils._0024MGb(m_sectionConf.NameStrKey);
+		m_darkText.text = ConfigDataUtils._0024Shb(m_sectionConf.NameStrKey);
+		m_text.text = ConfigDataUtils._0024Shb(m_sectionConf.NameStrKey);
 		m_uiStateController.SetToUIStateExtra(m_isUnLock ? "Normal" : "Lock");
 		RepeatedField<RiftShowReward> maxReward = m_sectionConf.MaxReward;
-		m_tagGroup.SetActiveSafely(_1: false);
+		m_tagGroup.SetActiveSafely(p2: false);
 		if (maxReward != null && maxReward.Count > 0)
 		{
 			m_tagGroup.SetActiveSafely(m_isUnLock);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(maxReward.get_Item(0).ItemId);
 			m_tagImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			ItemInfo  = null;
-			GameStaticVar.gamePlayer._0024uZd(m_sectionConf.ID, out , out var _2, out var _3);
-			m_valText.text = _2 + "/" + _3;
+			ItemInfo p = null;
+			GameStaticVar.gamePlayer._0024wAD(m_sectionConf.ID, out p, out var p2, out var p3);
+			m_valText.text = p2 + "/" + p3;
 		}
-		bool flag = GameStaticVar.gamePlayer._0024oce(m_sectionConf.ID);
+		bool flag = GameStaticVar.gamePlayer._0024qde(m_sectionConf.ID);
 		m_clearText.SetActiveSafely(flag);
 		TimeSpan leftOpenTime = RiftReviewUtils.GetLeftOpenTime(ChapterConfInfo);
 		if (!leftOpenTime.Equals(TimeSpan.Zero))
@@ -98,21 +98,21 @@ public class RiftReviewItemCtrl : UIControllerBase
 				_ = leftOpenTime.Days;
 			}
 			string arg = UIUtility.TimeSpanToString(leftOpenTime);
-			arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziUnlockTimeInfo), arg);
+			arg = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MoziUnlockTimeInfo), arg);
 			m_tipsText.text = arg;
 		}
 		else
 		{
 			m_tipsText.text = StringTableId.StringTableId_OldRegionTip1.GetString();
 		}
-		m_redMark.SetActiveSafely(_1: false);
+		m_redMark.SetActiveSafely(p2: false);
 		if (m_isUnLock && !flag && !RiftReviewUtils.IsRiftLevelInRecord(m_sectionConf.ID))
 		{
-			m_redMark.SetActiveSafely(_1: true);
+			m_redMark.SetActiveSafely(p2: true);
 		}
 	}
 
-	private void OnChapterItemClick(UIControllerBase _1)
+	private void OnChapterItemClick(UIControllerBase p1)
 	{
 		if (EventOnChapterItemClick != null)
 		{
@@ -120,7 +120,7 @@ public class RiftReviewItemCtrl : UIControllerBase
 		}
 	}
 
-	public void SetSelectState(bool _1)
+	public void SetSelectState(bool p1)
 	{
 		UpdateInfo();
 	}

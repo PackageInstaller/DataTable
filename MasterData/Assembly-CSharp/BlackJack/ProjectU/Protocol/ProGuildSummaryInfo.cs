@@ -265,24 +265,24 @@ public sealed class ProGuildSummaryInfo : IMessage<ProGuildSummaryInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildSummaryInfo(ProGuildSummaryInfo _1)
+	public ProGuildSummaryInfo(ProGuildSummaryInfo p1)
 		: this()
 	{
-		GuildId_ = _1.GuildId_;
-		GuildName_ = _1.GuildName_;
-		Fight_ = _1.Fight_;
-		LastWeekActivities_ = _1.LastWeekActivities_;
-		Announcement_ = _1.Announcement_;
-		Chairman_ = ((_1.Chairman_ != null) ? _1.Chairman_.Clone() : null);
-		HaveSendJoinReq_ = _1.HaveSendJoinReq_;
-		MemberCount_ = _1.MemberCount_;
-		AutoJoin_ = _1.AutoJoin_;
-		IsMemberFlowFrequently_ = _1.IsMemberFlowFrequently_;
-		LastWeekMemberActivity_ = _1.LastWeekMemberActivity_;
-		LastRecruitTime_ = _1.LastRecruitTime_;
-		CompleteExpeditionCount_ = _1.CompleteExpeditionCount_;
-		GuildBattleGradeScore_ = _1.GuildBattleGradeScore_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GuildId_ = p1.GuildId_;
+		GuildName_ = p1.GuildName_;
+		Fight_ = p1.Fight_;
+		LastWeekActivities_ = p1.LastWeekActivities_;
+		Announcement_ = p1.Announcement_;
+		Chairman_ = ((p1.Chairman_ != null) ? p1.Chairman_.Clone() : null);
+		HaveSendJoinReq_ = p1.HaveSendJoinReq_;
+		MemberCount_ = p1.MemberCount_;
+		AutoJoin_ = p1.AutoJoin_;
+		IsMemberFlowFrequently_ = p1.IsMemberFlowFrequently_;
+		LastWeekMemberActivity_ = p1.LastWeekMemberActivity_;
+		LastRecruitTime_ = p1.LastRecruitTime_;
+		CompleteExpeditionCount_ = p1.CompleteExpeditionCount_;
+		GuildBattleGradeScore_ = p1.GuildBattleGradeScore_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -292,79 +292,79 @@ public sealed class ProGuildSummaryInfo : IMessage<ProGuildSummaryInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildSummaryInfo);
+		return Equals(p1 as ProGuildSummaryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildSummaryInfo _1)
+	public bool Equals(ProGuildSummaryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GuildId != _1.GuildId)
+		if (GuildId != p1.GuildId)
 		{
 			return false;
 		}
-		if (GuildName != _1.GuildName)
+		if (GuildName != p1.GuildName)
 		{
 			return false;
 		}
-		if (Fight != _1.Fight)
+		if (Fight != p1.Fight)
 		{
 			return false;
 		}
-		if (LastWeekActivities != _1.LastWeekActivities)
+		if (LastWeekActivities != p1.LastWeekActivities)
 		{
 			return false;
 		}
-		if (Announcement != _1.Announcement)
+		if (Announcement != p1.Announcement)
 		{
 			return false;
 		}
-		if (!object.Equals(Chairman, _1.Chairman))
+		if (!object.Equals(Chairman, p1.Chairman))
 		{
 			return false;
 		}
-		if (HaveSendJoinReq != _1.HaveSendJoinReq)
+		if (HaveSendJoinReq != p1.HaveSendJoinReq)
 		{
 			return false;
 		}
-		if (MemberCount != _1.MemberCount)
+		if (MemberCount != p1.MemberCount)
 		{
 			return false;
 		}
-		if (AutoJoin != _1.AutoJoin)
+		if (AutoJoin != p1.AutoJoin)
 		{
 			return false;
 		}
-		if (IsMemberFlowFrequently != _1.IsMemberFlowFrequently)
+		if (IsMemberFlowFrequently != p1.IsMemberFlowFrequently)
 		{
 			return false;
 		}
-		if (LastWeekMemberActivity != _1.LastWeekMemberActivity)
+		if (LastWeekMemberActivity != p1.LastWeekMemberActivity)
 		{
 			return false;
 		}
-		if (LastRecruitTime != _1.LastRecruitTime)
+		if (LastRecruitTime != p1.LastRecruitTime)
 		{
 			return false;
 		}
-		if (CompleteExpeditionCount != _1.CompleteExpeditionCount)
+		if (CompleteExpeditionCount != p1.CompleteExpeditionCount)
 		{
 			return false;
 		}
-		if (GuildBattleGradeScore != _1.GuildBattleGradeScore)
+		if (GuildBattleGradeScore != p1.GuildBattleGradeScore)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -441,81 +441,81 @@ public sealed class ProGuildSummaryInfo : IMessage<ProGuildSummaryInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GuildId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(GuildId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(GuildId);
 		}
 		if (GuildName.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(GuildName);
+			p1.WriteRawTag(18);
+			p1.WriteString(GuildName);
 		}
 		if (Fight != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Fight);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Fight);
 		}
 		if (LastWeekActivities != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(LastWeekActivities);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(LastWeekActivities);
 		}
 		if (Announcement.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Announcement);
+			p1.WriteRawTag(50);
+			p1.WriteString(Announcement);
 		}
 		if (Chairman_ != null)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteMessage(Chairman);
+			p1.WriteRawTag(58);
+			p1.WriteMessage(Chairman);
 		}
 		if (HaveSendJoinReq)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(HaveSendJoinReq);
+			p1.WriteRawTag(64);
+			p1.WriteBool(HaveSendJoinReq);
 		}
 		if (MemberCount != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(MemberCount);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(MemberCount);
 		}
 		if (AutoJoin)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteBool(AutoJoin);
+			p1.WriteRawTag(80);
+			p1.WriteBool(AutoJoin);
 		}
 		if (IsMemberFlowFrequently)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteBool(IsMemberFlowFrequently);
+			p1.WriteRawTag(88);
+			p1.WriteBool(IsMemberFlowFrequently);
 		}
 		if (LastWeekMemberActivity != 0L)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt64(LastWeekMemberActivity);
+			p1.WriteRawTag(96);
+			p1.WriteInt64(LastWeekMemberActivity);
 		}
 		if (LastRecruitTime != 0L)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt64(LastRecruitTime);
+			p1.WriteRawTag(104);
+			p1.WriteInt64(LastRecruitTime);
 		}
 		if (CompleteExpeditionCount != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(CompleteExpeditionCount);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(CompleteExpeditionCount);
 		}
 		if (GuildBattleGradeScore != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(GuildBattleGradeScore);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(GuildBattleGradeScore);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -587,131 +587,131 @@ public sealed class ProGuildSummaryInfo : IMessage<ProGuildSummaryInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildSummaryInfo _1)
+	public void MergeFrom(ProGuildSummaryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.GuildId != 0L)
+		if (p1.GuildId != 0L)
 		{
-			GuildId = _1.GuildId;
+			GuildId = p1.GuildId;
 		}
-		if (_1.GuildName.Length != 0)
+		if (p1.GuildName.Length != 0)
 		{
-			GuildName = _1.GuildName;
+			GuildName = p1.GuildName;
 		}
-		if (_1.Fight != 0)
+		if (p1.Fight != 0)
 		{
-			Fight = _1.Fight;
+			Fight = p1.Fight;
 		}
-		if (_1.LastWeekActivities != 0)
+		if (p1.LastWeekActivities != 0)
 		{
-			LastWeekActivities = _1.LastWeekActivities;
+			LastWeekActivities = p1.LastWeekActivities;
 		}
-		if (_1.Announcement.Length != 0)
+		if (p1.Announcement.Length != 0)
 		{
-			Announcement = _1.Announcement;
+			Announcement = p1.Announcement;
 		}
-		if (_1.Chairman_ != null)
+		if (p1.Chairman_ != null)
 		{
 			if (Chairman_ == null)
 			{
 				Chairman_ = new ProGuildMemberInfo();
 			}
-			Chairman.MergeFrom(_1.Chairman);
+			Chairman.MergeFrom(p1.Chairman);
 		}
-		if (_1.HaveSendJoinReq)
+		if (p1.HaveSendJoinReq)
 		{
-			HaveSendJoinReq = _1.HaveSendJoinReq;
+			HaveSendJoinReq = p1.HaveSendJoinReq;
 		}
-		if (_1.MemberCount != 0)
+		if (p1.MemberCount != 0)
 		{
-			MemberCount = _1.MemberCount;
+			MemberCount = p1.MemberCount;
 		}
-		if (_1.AutoJoin)
+		if (p1.AutoJoin)
 		{
-			AutoJoin = _1.AutoJoin;
+			AutoJoin = p1.AutoJoin;
 		}
-		if (_1.IsMemberFlowFrequently)
+		if (p1.IsMemberFlowFrequently)
 		{
-			IsMemberFlowFrequently = _1.IsMemberFlowFrequently;
+			IsMemberFlowFrequently = p1.IsMemberFlowFrequently;
 		}
-		if (_1.LastWeekMemberActivity != 0L)
+		if (p1.LastWeekMemberActivity != 0L)
 		{
-			LastWeekMemberActivity = _1.LastWeekMemberActivity;
+			LastWeekMemberActivity = p1.LastWeekMemberActivity;
 		}
-		if (_1.LastRecruitTime != 0L)
+		if (p1.LastRecruitTime != 0L)
 		{
-			LastRecruitTime = _1.LastRecruitTime;
+			LastRecruitTime = p1.LastRecruitTime;
 		}
-		if (_1.CompleteExpeditionCount != 0)
+		if (p1.CompleteExpeditionCount != 0)
 		{
-			CompleteExpeditionCount = _1.CompleteExpeditionCount;
+			CompleteExpeditionCount = p1.CompleteExpeditionCount;
 		}
-		if (_1.GuildBattleGradeScore != 0)
+		if (p1.GuildBattleGradeScore != 0)
 		{
-			GuildBattleGradeScore = _1.GuildBattleGradeScore;
+			GuildBattleGradeScore = p1.GuildBattleGradeScore;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GuildId = _1.ReadUInt64();
+				GuildId = p1.ReadUInt64();
 				break;
 			case 18u:
-				GuildName = _1.ReadString();
+				GuildName = p1.ReadString();
 				break;
 			case 24u:
-				Fight = _1.ReadInt32();
+				Fight = p1.ReadInt32();
 				break;
 			case 40u:
-				LastWeekActivities = _1.ReadInt32();
+				LastWeekActivities = p1.ReadInt32();
 				break;
 			case 50u:
-				Announcement = _1.ReadString();
+				Announcement = p1.ReadString();
 				break;
 			case 58u:
 				if (Chairman_ == null)
 				{
 					Chairman_ = new ProGuildMemberInfo();
 				}
-				_1.ReadMessage(Chairman_);
+				p1.ReadMessage(Chairman_);
 				break;
 			case 64u:
-				HaveSendJoinReq = _1.ReadBool();
+				HaveSendJoinReq = p1.ReadBool();
 				break;
 			case 72u:
-				MemberCount = _1.ReadInt32();
+				MemberCount = p1.ReadInt32();
 				break;
 			case 80u:
-				AutoJoin = _1.ReadBool();
+				AutoJoin = p1.ReadBool();
 				break;
 			case 88u:
-				IsMemberFlowFrequently = _1.ReadBool();
+				IsMemberFlowFrequently = p1.ReadBool();
 				break;
 			case 96u:
-				LastWeekMemberActivity = _1.ReadInt64();
+				LastWeekMemberActivity = p1.ReadInt64();
 				break;
 			case 104u:
-				LastRecruitTime = _1.ReadInt64();
+				LastRecruitTime = p1.ReadInt64();
 				break;
 			case 112u:
-				CompleteExpeditionCount = _1.ReadInt32();
+				CompleteExpeditionCount = p1.ReadInt32();
 				break;
 			case 120u:
-				GuildBattleGradeScore = _1.ReadInt32();
+				GuildBattleGradeScore = p1.ReadInt32();
 				break;
 			}
 		}

@@ -4,10 +4,10 @@ public abstract class GuildCompBattlePveBase : GuildCompBase, IGuildCompBattlePv
 {
 	protected IGuildBattlePveDataContainerBase m_dcBase;
 
-	protected GuildCompBattlePveBase(IGuildCompOwner _1, IGuildBattlePveDataContainerBase _1)
-		: base(_1)
+	protected GuildCompBattlePveBase(IGuildCompOwner p1, IGuildBattlePveDataContainerBase p2)
+		: base(p1)
 	{
-		m_dcBase = _1;
+		m_dcBase = p2;
 	}
 
 	public override bool Init()

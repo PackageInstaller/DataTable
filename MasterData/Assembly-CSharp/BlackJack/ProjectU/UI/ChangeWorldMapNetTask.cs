@@ -9,9 +9,9 @@ public class ChangeWorldMapNetTask : NetWorkTaskBase
 
 	public int WorldMapId => m_worldMapId;
 
-	public ChangeWorldMapNetTask(int _1)
+	public ChangeWorldMapNetTask(int p1)
 	{
-		m_worldMapId = _1;
+		m_worldMapId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,10 +32,10 @@ public class ChangeWorldMapNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendChangeWorldMapReq(m_worldMapId);
 	}
 
-	private void OnEventOnChangeWorld(int _1, int _1)
+	private void OnEventOnChangeWorld(int p1, int p2)
 	{
-		Result = _1;
-		m_worldMapId = _1;
+		Result = p1;
+		m_worldMapId = p2;
 		Stop();
 	}
 }

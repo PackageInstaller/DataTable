@@ -104,49 +104,49 @@ public class JianghuPracticeEditEventCtrl : UIControllerBase
 		});
 	}
 
-	public void InitView(CliqueChallengeEventInfo _1)
+	public void InitView(CliqueChallengeEventInfo p1)
 	{
-		m_eventInfo = _1;
-		m_eventCfg = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeEventInfo(_1.LevelId);
+		m_eventInfo = p1;
+		m_eventCfg = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeEventInfo(p1.LevelId);
 		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(m_eventCfg.BattleAssistId);
-		m_descText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
-		m_nameText.text = ConfigDataUtils._0024MGb(m_eventCfg.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataBattleAssistInfo.AssistDescStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(m_eventCfg.NameStrKey);
 		SwitchEventState(m_eventCfg.CliqueEventType);
 		SwitchButtonState(EventEditState.Enter);
-		m_heroGroupCtrl.InitSlots(_1.CharIds, m_eventCfg.FormationCount);
-		m_failureTag.SetActiveSafely(m_eventCfg.CliqueEventType == CliqueChallengeEventType.CliqueChallengeEventType_Debuff && _1.IsComplete);
-		m_completedTag.SetActiveSafely(_1.IsComplete);
-		SetBlackCover(_1: false);
+		m_heroGroupCtrl.InitSlots(p1.CharIds, m_eventCfg.FormationCount);
+		m_failureTag.SetActiveSafely(m_eventCfg.CliqueEventType == CliqueChallengeEventType.CliqueChallengeEventType_Debuff && p1.IsComplete);
+		m_completedTag.SetActiveSafely(p1.IsComplete);
+		SetBlackCover(p1: false);
 	}
 
-	public void RefreshDynamicPart(EventEditState _1, List<int> _1, CliqueChallengeEventInfo _1)
+	public void RefreshDynamicPart(EventEditState p1, List<int> p2, CliqueChallengeEventInfo p3)
 	{
-		SwitchButtonState(_1);
-		m_heroGroupCtrl.InitSlots(_1, m_eventCfg.FormationCount);
-		m_failureTag.SetActiveSafely(m_eventCfg.CliqueEventType == CliqueChallengeEventType.CliqueChallengeEventType_Debuff && _1.IsComplete);
-		m_completedTag.SetActiveSafely(_1.IsComplete);
+		SwitchButtonState(p1);
+		m_heroGroupCtrl.InitSlots(p2, m_eventCfg.FormationCount);
+		m_failureTag.SetActiveSafely(m_eventCfg.CliqueEventType == CliqueChallengeEventType.CliqueChallengeEventType_Debuff && p3.IsComplete);
+		m_completedTag.SetActiveSafely(p3.IsComplete);
 	}
 
-	public void RevertEventGroupStatus(EventEditState _1)
+	public void RevertEventGroupStatus(EventEditState p1)
 	{
-		RefreshDynamicPart(_1, m_prevActorList, m_eventInfo);
+		RefreshDynamicPart(p1, m_prevActorList, m_eventInfo);
 	}
 
-	public void RevertEventGroupStatusToOriginalEvent(EventEditState _1)
+	public void RevertEventGroupStatusToOriginalEvent(EventEditState p1)
 	{
 		CliqueChallengeEventInfo eventInfo = Singleton<JianghuPracticeDataModel>.Instance.GetEventInfo(m_eventCfg.ID);
-		RefreshDynamicPart(_1, eventInfo.CharIds, eventInfo);
+		RefreshDynamicPart(p1, eventInfo.CharIds, eventInfo);
 	}
 
-	public void UpdateLoadStatus(EventEditState _1)
+	public void UpdateLoadStatus(EventEditState p1)
 	{
-		m_heroGroupCtrl.UpdateLoadStatus(_1 == EventEditState.ChangeButtonClicked);
+		m_heroGroupCtrl.UpdateLoadStatus(p1 == EventEditState.ChangeButtonClicked);
 	}
 
-	public void SwitchButtonState(EventEditState _1)
+	public void SwitchButtonState(EventEditState p1)
 	{
 		Debug.Log(m_eventInfo.LevelId);
-		switch (_1)
+		switch (p1)
 		{
 		case EventEditState.Enter:
 			m_state.SetToUIStateExtra("OffClick1");
@@ -160,9 +160,9 @@ public class JianghuPracticeEditEventCtrl : UIControllerBase
 		}
 	}
 
-	public void SwitchEventState(CliqueChallengeEventType _1)
+	public void SwitchEventState(CliqueChallengeEventType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case CliqueChallengeEventType.CliqueChallengeEventType_Buff:
 			m_switchState.SetToUIStateExtra("Buff1");
@@ -176,12 +176,12 @@ public class JianghuPracticeEditEventCtrl : UIControllerBase
 		}
 	}
 
-	public void SetBlackCover(bool _1)
+	public void SetBlackCover(bool p1)
 	{
-		m_blackCover.SetActiveSafely(_1);
+		m_blackCover.SetActiveSafely(p1);
 		if (m_completedTag.IsActive())
 		{
-			m_completedTagState.SetToUIStateExtra(_1 ? "Gray" : "Normal");
+			m_completedTagState.SetToUIStateExtra(p1 ? "Gray" : "Normal");
 		}
 	}
 

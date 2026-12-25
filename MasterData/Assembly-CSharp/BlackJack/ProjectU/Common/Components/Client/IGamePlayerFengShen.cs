@@ -6,39 +6,39 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerFengShen : IGamePlayerFengShenBase
 {
-	FengShenRoundInfo _0024jwd();
+	FengShenRoundInfo _0024lxd();
 
-	IStaticActor _0024Jwd(int _1, int _1, int _1);
+	IStaticActor _0024Lxd(int p1, int p2, int p3);
 
-	int _0024kwd(int _1);
+	int _0024mxd(int p1);
 
-	void _0024Kwd(int _1, int _1);
+	void _0024Mxd(int p1, int p2);
 
-	void _0024lwd(out FengShenFinalStatisticsInfo _1);
+	void _0024nxd(out FengShenFinalStatisticsInfo p1);
 
-	void _0024Lwd(int _1);
+	void _0024Nxd(int p1);
 
-	void _0024mwd(int _1, int _1, bool _1);
+	void _0024oxd(int p1, int p2, bool p3);
 
-	void _0024Mwd(int _1, int _1, bool _1);
+	void _0024Oxd(int p1, int p2, bool p3);
 
-	void _0024nwd(int _1);
+	void _0024pxd(int p1);
 
-	void _0024Nwd(FengShenTrainingInfo _1, IEnumerable<FengShenMapEventInfo> _1);
+	void _0024Pxd(FengShenTrainingInfo p1, IEnumerable<FengShenMapEventInfo> p2);
 
-	void _0024owd(List<int> _1);
+	void _0024qxd(List<int> p1);
 
-	void _0024Owd(int _1);
+	void _0024Qxd(int p1);
 
-	void _0024pwd(int _1, bool _1, out FengShenFinalStatisticsInfo _1);
+	void _0024rxd(int p1, bool p2, out FengShenFinalStatisticsInfo p3);
 
-	void _0024Pwd(FengShenTrainingInfo _1);
+	void _0024Rxd(FengShenTrainingInfo p1);
 
-	Dictionary<FengShenTrainingPropertyType, int> _0024qwd(FengShenTrainingInfo _1, List<int> _1);
+	Dictionary<FengShenTrainingPropertyType, int> _0024sxd(FengShenTrainingInfo p1, List<int> p2);
 
-	FengShenTrainingEffectMultipleResultInfo _0024Qwd(FengShenTrainingInfo _1, FengShenTrainingExecInstructionInfo _1);
+	FengShenTrainingEffectMultipleResultInfo _0024Sxd(FengShenTrainingInfo p1, FengShenTrainingExecInstructionInfo p2);
 
-	IEnumerable<PlayerTeamBattleFormationInfo.Item> _0024Rwd(int _1);
+	IEnumerable<PlayerTeamBattleFormationInfo.Item> _0024Txd(int p1);
 
-	void _0024rwd(FengShenTrainingInfo _1);
+	void _0024txd(FengShenTrainingInfo p1);
 }

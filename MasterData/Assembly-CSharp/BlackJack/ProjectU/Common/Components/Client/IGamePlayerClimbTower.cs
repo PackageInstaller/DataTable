@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerClimbTower : IGamePlayerClimbTowerBase
 {
-	void _0024pUd(int _1, ClimbTowerEventInfo _1);
+	void _0024rVd(int p1, ClimbTowerEventInfo p2);
 
-	IStaticActor _0024PUd(int _1, int _1);
+	IStaticActor _0024RVd(int p1, int p2);
 
-	bool _0024qUd(int _1, int _1);
+	bool _0024sVd(int p1, int p2);
 
-	int _0024QUd();
+	int _0024SVd();
 
-	int _0024rUd();
+	int _0024tVd();
 
-	bool _0024RUd(int _1);
+	bool _0024TVd(int p1);
 }

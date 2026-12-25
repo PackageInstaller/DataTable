@@ -7,9 +7,9 @@ public class OldRegionSingleEnterNetTask : NetWorkTaskBase
 {
 	private int m_levelId;
 
-	public OldRegionSingleEnterNetTask(int _1)
+	public OldRegionSingleEnterNetTask(int p1)
 	{
-		m_levelId = _1;
+		m_levelId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -27,10 +27,10 @@ public class OldRegionSingleEnterNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnOldRegionBattleStartAck(int _1, int _1)
+	protected void OnOldRegionBattleStartAck(int p1, int p2)
 	{
-		Result = _1;
-		m_levelId = _1;
+		Result = p1;
+		m_levelId = p2;
 		OnTransactionComplete();
 	}
 

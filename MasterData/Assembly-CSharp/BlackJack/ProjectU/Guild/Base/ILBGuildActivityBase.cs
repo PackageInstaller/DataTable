@@ -5,23 +5,23 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface ILBGuildActivityBase
 {
-	ulong _0024KAC();
+	ulong _0024FBC();
 
-	GuildActivityType _0024lAC();
+	GuildActivityType _0024gBC();
 
-	int _0024LAC();
+	int _0024GBC();
 
-	DateTime _0024mAC();
+	DateTime _0024hBC();
 
-	DateTime _0024MAC();
+	DateTime _0024HBC();
 
-	bool _0024nAC();
+	bool _0024iBC();
 
-	bool _0024NAC();
+	bool _0024IBC();
 
-	void _0024IAC();
+	void _0024DBC();
 
-	void _0024iAC();
+	void _0024dBC();
 
-	bool _0024HAC();
+	bool _0024CBC();
 }

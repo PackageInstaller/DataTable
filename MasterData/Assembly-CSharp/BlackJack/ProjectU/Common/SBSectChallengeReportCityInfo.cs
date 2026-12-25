@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectChallengeReportCityInfo
 {
 	[CompilerGenerated]
-	private int _0024jQA;
+	private int _0024crA;
 
 	[CompilerGenerated]
-	private bool _0024JQA;
+	private bool _0024CrA;
 
 	[CompilerGenerated]
-	private ulong _0024kQA;
+	private ulong _0024drA;
 
 	public int CityId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024jQA;
+			return _0024crA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jQA = value;
+			_0024crA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class SBSectChallengeReportCityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JQA;
+			return _0024CrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JQA = value;
+			_0024CrA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class SBSectChallengeReportCityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kQA;
+			return _0024drA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kQA = value;
+			_0024drA = value;
 		}
 	}
 }

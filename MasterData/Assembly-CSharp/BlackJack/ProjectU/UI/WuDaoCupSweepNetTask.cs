@@ -13,10 +13,10 @@ public class WuDaoCupSweepNetTask : NetWorkTaskBase<WuDaoCupSweepNetTask>
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public WuDaoCupSweepNetTask(int _1, int _1)
+	public WuDaoCupSweepNetTask(int p1, int p2)
 	{
-		m_entryId = _1;
-		m_levelId = _1;
+		m_entryId = p1;
+		m_levelId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -36,11 +36,11 @@ public class WuDaoCupSweepNetTask : NetWorkTaskBase<WuDaoCupSweepNetTask>
 		m_playerContext.EventOnWuDaoCupSweepAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1, List<BagItem> _1)
+	private void OnAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		LevelId = _1;
-		Rewards = _1;
+		Result = p1;
+		LevelId = p2;
+		Rewards = p3;
 		OnTransactionComplete();
 	}
 }

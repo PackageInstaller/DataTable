@@ -6,31 +6,31 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiJourneyGDTribulationBossRecord
 {
 	[CompilerGenerated]
-	private int _0024ZuA;
+	private int _0024SUA;
 
 	[CompilerGenerated]
-	private int _0024aUA;
+	private int _0024tUA;
 
 	[CompilerGenerated]
-	private int _0024AUA;
+	private int _0024TUA;
 
 	[CompilerGenerated]
-	private DateTime _0024bUA;
+	private DateTime _0024uUA;
 
 	[CompilerGenerated]
-	private DateTime _0024BUA;
+	private DateTime _0024UUA;
 
 	public int EntryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZuA;
+			return _0024SUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZuA = value;
+			_0024SUA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class TianDiJourneyGDTribulationBossRecord
 		[CompilerGenerated]
 		get
 		{
-			return _0024aUA;
+			return _0024tUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aUA = value;
+			_0024tUA = value;
 		}
 	}
 
@@ -53,12 +53,12 @@ public class TianDiJourneyGDTribulationBossRecord
 		[CompilerGenerated]
 		get
 		{
-			return _0024AUA;
+			return _0024TUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AUA = value;
+			_0024TUA = value;
 		}
 	}
 
@@ -67,12 +67,12 @@ public class TianDiJourneyGDTribulationBossRecord
 		[CompilerGenerated]
 		get
 		{
-			return _0024bUA;
+			return _0024uUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bUA = value;
+			_0024uUA = value;
 		}
 	}
 
@@ -81,12 +81,12 @@ public class TianDiJourneyGDTribulationBossRecord
 		[CompilerGenerated]
 		get
 		{
-			return _0024BUA;
+			return _0024UUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BUA = value;
+			_0024UUA = value;
 		}
 	}
 }

@@ -71,13 +71,13 @@ public sealed class ProGuildBattleEntityGroupInfo : IMessage<ProGuildBattleEntit
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleEntityGroupInfo(ProGuildBattleEntityGroupInfo _1)
+	public ProGuildBattleEntityGroupInfo(ProGuildBattleEntityGroupInfo p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		GroupId_ = _1.GroupId_;
-		EntityList_ = _1.EntityList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		GroupId_ = p1.GroupId_;
+		EntityList_ = p1.EntityList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProGuildBattleEntityGroupInfo : IMessage<ProGuildBattleEntit
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleEntityGroupInfo);
+		return Equals(p1 as ProGuildBattleEntityGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleEntityGroupInfo _1)
+	public bool Equals(ProGuildBattleEntityGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (!EntityList_.Equals(_1.EntityList_))
+		if (!EntityList_.Equals(p1.EntityList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProGuildBattleEntityGroupInfo : IMessage<ProGuildBattleEntit
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Version);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(GroupId);
 		}
-		EntityList_.WriteTo(_1, _repeated_EntityList_codec);
+		EntityList_.WriteTo(p1, _repeated_EntityList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProGuildBattleEntityGroupInfo : IMessage<ProGuildBattleEntit
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleEntityGroupInfo _1)
+	public void MergeFrom(ProGuildBattleEntityGroupInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.GroupId != 0)
+			if (p1.GroupId != 0)
 			{
-				GroupId = _1.GroupId;
+				GroupId = p1.GroupId;
 			}
-			EntityList_.Add(_1.EntityList_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			EntityList_.Add(p1.EntityList_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 16u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 26u:
-				EntityList_.AddEntriesFrom(_1, _repeated_EntityList_codec);
+				EntityList_.AddEntriesFrom(p1, _repeated_EntityList_codec);
 				break;
 			}
 		}

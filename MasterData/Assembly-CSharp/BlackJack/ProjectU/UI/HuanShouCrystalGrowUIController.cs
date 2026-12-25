@@ -99,41 +99,41 @@ public class HuanShouCrystalGrowUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
-		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_leftTopStateCtrl, _1 ? "Show" : "Close", false, true);
-		UIPlayingEffectInfo uIPlayingEffectInfo3 = new UIPlayingEffectInfo(m_leftGroupStateCtrl, _1 ? "In" : "Out", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
+		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_leftTopStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
+		UIPlayingEffectInfo uIPlayingEffectInfo3 = new UIPlayingEffectInfo(m_leftGroupStateCtrl, p1 ? "In" : "Out", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo, uIPlayingEffectInfo2, uIPlayingEffectInfo3);
 	}
 
-	public void RefreshView(HuanShouCrystalGrowUITab _1, bool _1)
+	public void RefreshView(HuanShouCrystalGrowUITab p1, bool p2)
 	{
-		m_currUITab = _1;
-		RefreshTab(_1);
-		RefreshCenterBg(_1, _1);
-		RefreshCenterItem(_1);
+		m_currUITab = p1;
+		RefreshTab(p1);
+		RefreshCenterBg(p1, p2);
+		RefreshCenterItem(p1);
 	}
 
-	public void SetTabActive(bool _1)
+	public void SetTabActive(bool p1)
 	{
-		m_leftTabPanel.SetActiveSafely(_1);
-		m_bagBtnStateCtrl.SetToUIStateExtra(_1 ? "Inactivate" : "Activate");
-		m_explainBtn.SetActiveSafely(_1);
+		m_leftTabPanel.SetActiveSafely(p1);
+		m_bagBtnStateCtrl.SetToUIStateExtra(p1 ? "Inactivate" : "Activate");
+		m_explainBtn.SetActiveSafely(p1);
 	}
 
-	public void RefreshTab(HuanShouCrystalGrowUITab _1)
+	public void RefreshTab(HuanShouCrystalGrowUITab p1)
 	{
-		m_strengthenTabBtnStateCtrl.SetToUIStateExtra((_1 == HuanShouCrystalGrowUITab.Strengthen) ? "Activate" : "Inactivate", false, false);
-		m_smeltTabBtnStateCtrl.SetToUIStateExtra((_1 == HuanShouCrystalGrowUITab.Smelt) ? "Activate" : "Inactivate", false, false);
-		m_decomposeTabBtnStateCtrl.SetToUIStateExtra((_1 == HuanShouCrystalGrowUITab.Decompose) ? "Activate" : "Inactivate", false, false);
+		m_strengthenTabBtnStateCtrl.SetToUIStateExtra((p1 == HuanShouCrystalGrowUITab.Strengthen) ? "Activate" : "Inactivate", p2: false, p3: false);
+		m_smeltTabBtnStateCtrl.SetToUIStateExtra((p1 == HuanShouCrystalGrowUITab.Smelt) ? "Activate" : "Inactivate", p2: false, p3: false);
+		m_decomposeTabBtnStateCtrl.SetToUIStateExtra((p1 == HuanShouCrystalGrowUITab.Decompose) ? "Activate" : "Inactivate", p2: false, p3: false);
 	}
 
-	public void RefreshCenterBg(HuanShouCrystalGrowUITab _1, bool _1)
+	public void RefreshCenterBg(HuanShouCrystalGrowUITab p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case HuanShouCrystalGrowUITab.Strengthen:
 				m_centerBgStateCtrl.SetToUIStateExtra("State2");
@@ -148,13 +148,13 @@ public class HuanShouCrystalGrowUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshCenterItem(HuanShouCrystalGrowUITab _1)
+	public void RefreshCenterItem(HuanShouCrystalGrowUITab p1)
 	{
-		m_crystalObj.transform.localScale = ((_1 != HuanShouCrystalGrowUITab.Decompose) ? Vector3.one : Vector3.zero);
-		m_decomposeObj.transform.localScale = ((_1 == HuanShouCrystalGrowUITab.Decompose) ? Vector3.one : Vector3.zero);
+		m_crystalObj.transform.localScale = ((p1 != HuanShouCrystalGrowUITab.Decompose) ? Vector3.one : Vector3.zero);
+		m_decomposeObj.transform.localScale = ((p1 == HuanShouCrystalGrowUITab.Decompose) ? Vector3.one : Vector3.zero);
 	}
 
-	private void OnStrengthenTabClick(UIControllerBase _1)
+	private void OnStrengthenTabClick(UIControllerBase p1)
 	{
 		if (m_currUITab != HuanShouCrystalGrowUITab.Strengthen)
 		{
@@ -174,7 +174,7 @@ public class HuanShouCrystalGrowUIController : UIControllerBase
 		}
 	}
 
-	private void OnSmeltTabClick(UIControllerBase _1)
+	private void OnSmeltTabClick(UIControllerBase p1)
 	{
 		if (m_currUITab != HuanShouCrystalGrowUITab.Smelt)
 		{
@@ -194,7 +194,7 @@ public class HuanShouCrystalGrowUIController : UIControllerBase
 		}
 	}
 
-	private void OnDecomposeTabClick(UIControllerBase _1)
+	private void OnDecomposeTabClick(UIControllerBase p1)
 	{
 		if (m_currUITab != HuanShouCrystalGrowUITab.Decompose)
 		{
@@ -214,11 +214,11 @@ public class HuanShouCrystalGrowUIController : UIControllerBase
 		}
 	}
 
-	private void OnFilterBtnClick(UIControllerBase _1)
+	private void OnFilterBtnClick(UIControllerBase p1)
 	{
 	}
 
-	private void OnSortBtnClick(UIControllerBase _1)
+	private void OnSortBtnClick(UIControllerBase p1)
 	{
 	}
 }

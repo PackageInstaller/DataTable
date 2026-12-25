@@ -8,9 +8,9 @@ public class LoopGenerator<T>
 
 	private IList<T> m_inputSource;
 
-	public LoopGenerator(IList<T> _1)
+	public LoopGenerator(IList<T> p1)
 	{
-		m_inputSource = _1;
+		m_inputSource = p1;
 		m_index = 0;
 	}
 

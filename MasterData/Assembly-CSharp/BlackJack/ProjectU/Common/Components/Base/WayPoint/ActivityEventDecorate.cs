@@ -5,11 +5,11 @@ namespace BlackJack.ProjectU.Common.Components.Base.WayPoint;
 
 public class ActivityEventDecorate : EventDecorateBase
 {
-	private ILBOperationalActivityBase _0024QTb;
+	private ILBOperationalActivityBase _0024nub;
 
-	public static bool _0024lwc(int _1)
+	public static bool _0024gxc(int p1)
 	{
-		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1);
+		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p1);
 		if (configDataWayPointEventInfo.Groups == null || configDataWayPointEventInfo.Groups.Count == 0)
 		{
 			return false;
@@ -17,72 +17,72 @@ public class ActivityEventDecorate : EventDecorateBase
 		return configDataWayPointEventInfo.Groups.FindIndex((ConfigDataWayPointEventGroupInfo configDataWayPointEventGroupInfo) => configDataWayPointEventGroupInfo.ActivityId > 0) > -1;
 	}
 
-	public ActivityEventDecorate(IPointEvent _1)
-		: base(_1)
+	public ActivityEventDecorate(IPointEvent p1)
+		: base(p1)
 	{
-		_0024QTb = _0024Lwc();
+		_0024nub = _0024Gxc();
 	}
 
-	public override bool _0024jME(out int _1, int _1 = 0)
+	public override bool _0024AoE(out int p1, int p2 = 0)
 	{
-		if (_0024QTb == null)
+		if (_0024nub == null)
 		{
-			_0024QTb = _0024Lwc();
-			if (_0024QTb == null)
+			_0024nub = _0024Gxc();
+			if (_0024nub == null)
 			{
-				_1 = 6906;
+				p1 = 6906;
 				return false;
 			}
 		}
-		DateTime dateTime = _0024NME()._0024IME()._0024Hqe();
-		if (dateTime < _0024QTb._0024RIe())
+		DateTime dateTime = _0024foE()._0024aoE()._0024Wre();
+		if (dateTime < _0024nub._0024Gke())
 		{
-			_1 = 6915;
+			p1 = 6915;
 			return false;
 		}
-		if (dateTime > _0024QTb._0024sIe())
+		if (dateTime > _0024nub._0024hke())
 		{
-			_1 = 6916;
+			p1 = 6916;
 			return false;
 		}
-		return base._0024jME(out _1, _1);
+		return base._0024AoE(out p1, p2);
 	}
 
-	public override bool _0024kME(byte _1 = 0)
+	public override bool _0024BoE(byte p1 = 0)
 	{
-		if (_0024QTb == null)
+		if (_0024nub == null)
 		{
-			_0024QTb = _0024Lwc();
-			if (_0024QTb == null)
+			_0024nub = _0024Gxc();
+			if (_0024nub == null)
 			{
 				return false;
 			}
 		}
-		DateTime dateTime = _0024NME()._0024IME()._0024Hqe();
-		if (dateTime < _0024QTb._0024RIe())
+		DateTime dateTime = _0024foE()._0024aoE()._0024Wre();
+		if (dateTime < _0024nub._0024Gke())
 		{
 			return false;
 		}
-		if (dateTime > _0024QTb._0024sIe())
+		if (dateTime > _0024nub._0024hke())
 		{
 			return true;
 		}
-		return base._0024kME(_1);
+		return base._0024BoE(p1);
 	}
 
-	public ILBOperationalActivityBase _0024Lwc()
+	public ILBOperationalActivityBase _0024Gxc()
 	{
-		if (_0024mME().Groups != null)
+		if (_0024DoE().Groups != null)
 		{
-			foreach (ConfigDataWayPointEventGroupInfo group in _0024mME().Groups)
+			foreach (ConfigDataWayPointEventGroupInfo group in _0024DoE().Groups)
 			{
 				if (group.ActivityId > 0)
 				{
-					_0024QTb = _0024NME()._0024IME()._0024Jqe(group.ActivityId);
+					_0024nub = _0024foE()._0024aoE()._0024Yre(group.ActivityId);
 					break;
 				}
 			}
 		}
-		return _0024QTb;
+		return _0024nub;
 	}
 }

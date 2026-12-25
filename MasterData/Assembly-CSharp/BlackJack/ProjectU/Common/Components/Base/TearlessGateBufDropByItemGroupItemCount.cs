@@ -4,18 +4,18 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TearlessGateBufDropByItemGroupItemCount : TearlessGateBufTriggerable
 {
-	public TearlessGateBufDropByItemGroupItemCount(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1)
-		: base(_1, _1, _1)
+	public TearlessGateBufDropByItemGroupItemCount(int p1, IGamePlayerTearlessGateEnv p2, ITearlessGateBufOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	protected override void _0024cpe()
+	protected override void _0024rqe()
 	{
-		int num = _0024BMc() / Config.P1;
-		m_env._0024Doe(Config.ID, Config.P3, num);
+		int p = _0024Pnc() / Config.P1;
+		m_env._0024Spe(Config.ID, Config.P3, p);
 	}
 
-	private int _0024BMc()
+	private int _0024Pnc()
 	{
 		int p = Config.P2;
 		ConfigDataTearlessGateItemGroupInfo configDataTearlessGateItemGroupInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemGroupInfo(p);
@@ -26,7 +26,7 @@ public class TearlessGateBufDropByItemGroupItemCount : TearlessGateBufTriggerabl
 		int num = 0;
 		foreach (int item in configDataTearlessGateItemGroupInfo.Items)
 		{
-			num += m_env._0024cOe(item);
+			num += m_env._0024rPe(item);
 		}
 		return num;
 	}

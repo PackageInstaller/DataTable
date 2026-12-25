@@ -15,16 +15,16 @@ public class SweepRewardItemUICtrl : UIControllerBase
 
 	public void Init()
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_rewardItemWithTagResPath), m_dummy.transform);
-		m_itemCtrl = GameObjectUtility.AddControllerToGameObject<RewardItemWithTagUIController>(gameObject);
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_rewardItemWithTagResPath), m_dummy.transform);
+		m_itemCtrl = GameObjectUtility.AddControllerToGameObject<RewardItemWithTagUIController>(p);
 		m_itemCtrl.Init();
 		m_itemCtrl.ItemCtrl.RegisterDefaultItemClick();
 	}
 
-	public void UpdateItemInfo(BagItem _1, RewardItemWithTagUIController.ERewardState _1, bool _1)
+	public void UpdateItemInfo(BagItem p1, RewardItemWithTagUIController.ERewardState p2, bool p3)
 	{
-		m_itemCtrl.SetItemInfo(_1);
-		m_itemCtrl.SetRewardState(_1);
-		m_itemCtrl.ItemCtrl.SetItemCountStr(_1 ? $"<color=#C59E65FF>{_1.m_count}</color>" : _1.m_count.ToString());
+		m_itemCtrl.SetItemInfo(p1);
+		m_itemCtrl.SetRewardState(p2);
+		m_itemCtrl.ItemCtrl.SetItemCountStr(p3 ? $"<color=#C59E65FF>{p1.m_count}</color>" : p1.m_count.ToString());
 	}
 }

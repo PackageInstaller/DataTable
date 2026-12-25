@@ -36,9 +36,9 @@ public sealed class CampSectManualUIController : UIControllerBase
 	[AutoBind("./ExplainButton", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_btnExplain;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -55,30 +55,30 @@ public sealed class CampSectManualUIController : UIControllerBase
 			gameObject.name = "SecretUIPrefab";
 		}
 		m_SecretUICtrl = GameObjectUtility.AddControllerToGameObject<CliqueSecretUICtrl>(transform.gameObject);
-		m_SecretUICtrl.SetActiveSafely(_1: false);
+		m_SecretUICtrl.SetActiveSafely(p2: false);
 		m_SecretUICtrl.SetButtonClickListener("m_btnClose", CloseSecretUI);
 		m_SecretUICtrl.SetButtonClickListener("m_btnBack", CloseSecretUI);
 		m_RwdUICtrl = GameObjectUtility.AddControllerToGameObject<CliqueRewardCtrl>(m_RwdUICtrlObj);
 	}
 
-	public void ShowCliqueList(int _1 = 0)
+	public void ShowCliqueList(int p1 = 0)
 	{
 		if (m_SecretUICtrl != null)
 		{
-			m_SecretUICtrl.SetActiveSafely(_1: false);
+			m_SecretUICtrl.SetActiveSafely(p2: false);
 		}
-		m_CatalogueUICtrl.Show(_1);
+		m_CatalogueUICtrl.Show(p1);
 	}
 
-	public void ShowCliqueSecret(ConfigDataCliqueManual _1)
+	public void ShowCliqueSecret(ConfigDataCliqueManual p1)
 	{
 		if (m_SecretUICtrl != null)
 		{
-			m_SecretUICtrl.Show(_1);
+			m_SecretUICtrl.Show(p1);
 		}
 	}
 
-	private void CloseSecretUI(UIControllerBase _1)
+	private void CloseSecretUI(UIControllerBase p1)
 	{
 		m_SecretUICtrl.Hide();
 		if (m_CatalogueUICtrl != null)

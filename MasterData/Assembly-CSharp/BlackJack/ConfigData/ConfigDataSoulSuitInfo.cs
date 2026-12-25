@@ -267,7 +267,7 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -282,7 +282,7 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string TweDesStrKey
@@ -297,7 +297,7 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 		}
 	}
 
-	public string TwoDes => ConfigDataUtils._0024MGb(TweDesStrKey);
+	public string TwoDes => ConfigDataUtils._0024Shb(TweDesStrKey);
 
 	[DebuggerNonUserCode]
 	public string ThreeDesStrKey
@@ -312,7 +312,7 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 		}
 	}
 
-	public string ThreeDes => ConfigDataUtils._0024MGb(ThreeDesStrKey);
+	public string ThreeDes => ConfigDataUtils._0024Shb(ThreeDesStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSoulSuitInfo()
@@ -320,29 +320,29 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSoulSuitInfo(ConfigDataSoulSuitInfo _1)
+	public ConfigDataSoulSuitInfo(ConfigDataSoulSuitInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Group_ = _1.Group_;
-		Rarity_ = _1.Rarity_;
-		SoulIds_ = _1.SoulIds_.Clone();
-		TwoBuffIds_ = _1.TwoBuffIds_.Clone();
-		TwoProperties_ = _1.TwoProperties_.Clone();
-		TwoBattlePower_ = _1.TwoBattlePower_;
-		ThreeBuffIds_ = _1.ThreeBuffIds_.Clone();
-		ThreeProperties_ = _1.ThreeProperties_.Clone();
-		ThreeBattlePower_ = _1.ThreeBattlePower_;
-		SortPriority_ = _1.SortPriority_;
-		Category_ = _1.Category_;
-		Icon_ = _1.Icon_;
-		IsHide_ = _1.IsHide_;
-		SmallIcon_ = _1.SmallIcon_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		TweDesStrKey_ = _1.TweDesStrKey_;
-		ThreeDesStrKey_ = _1.ThreeDesStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Group_ = p1.Group_;
+		Rarity_ = p1.Rarity_;
+		SoulIds_ = p1.SoulIds_.Clone();
+		TwoBuffIds_ = p1.TwoBuffIds_.Clone();
+		TwoProperties_ = p1.TwoProperties_.Clone();
+		TwoBattlePower_ = p1.TwoBattlePower_;
+		ThreeBuffIds_ = p1.ThreeBuffIds_.Clone();
+		ThreeProperties_ = p1.ThreeProperties_.Clone();
+		ThreeBattlePower_ = p1.ThreeBattlePower_;
+		SortPriority_ = p1.SortPriority_;
+		Category_ = p1.Category_;
+		Icon_ = p1.Icon_;
+		IsHide_ = p1.IsHide_;
+		SmallIcon_ = p1.SmallIcon_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		TweDesStrKey_ = p1.TweDesStrKey_;
+		ThreeDesStrKey_ = p1.ThreeDesStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -352,99 +352,99 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSoulSuitInfo);
+		return Equals(p1 as ConfigDataSoulSuitInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSoulSuitInfo _1)
+	public bool Equals(ConfigDataSoulSuitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Group != _1.Group)
+		if (Group != p1.Group)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (!SoulIds_.Equals(_1.SoulIds_))
+		if (!SoulIds_.Equals(p1.SoulIds_))
 		{
 			return false;
 		}
-		if (!TwoBuffIds_.Equals(_1.TwoBuffIds_))
+		if (!TwoBuffIds_.Equals(p1.TwoBuffIds_))
 		{
 			return false;
 		}
-		if (!TwoProperties_.Equals(_1.TwoProperties_))
+		if (!TwoProperties_.Equals(p1.TwoProperties_))
 		{
 			return false;
 		}
-		if (TwoBattlePower != _1.TwoBattlePower)
+		if (TwoBattlePower != p1.TwoBattlePower)
 		{
 			return false;
 		}
-		if (!ThreeBuffIds_.Equals(_1.ThreeBuffIds_))
+		if (!ThreeBuffIds_.Equals(p1.ThreeBuffIds_))
 		{
 			return false;
 		}
-		if (!ThreeProperties_.Equals(_1.ThreeProperties_))
+		if (!ThreeProperties_.Equals(p1.ThreeProperties_))
 		{
 			return false;
 		}
-		if (ThreeBattlePower != _1.ThreeBattlePower)
+		if (ThreeBattlePower != p1.ThreeBattlePower)
 		{
 			return false;
 		}
-		if (SortPriority != _1.SortPriority)
+		if (SortPriority != p1.SortPriority)
 		{
 			return false;
 		}
-		if (Category != _1.Category)
+		if (Category != p1.Category)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (IsHide != _1.IsHide)
+		if (IsHide != p1.IsHide)
 		{
 			return false;
 		}
-		if (SmallIcon != _1.SmallIcon)
+		if (SmallIcon != p1.SmallIcon)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (TweDesStrKey != _1.TweDesStrKey)
+		if (TweDesStrKey != p1.TweDesStrKey)
 		{
 			return false;
 		}
-		if (ThreeDesStrKey != _1.ThreeDesStrKey)
+		if (ThreeDesStrKey != p1.ThreeDesStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -526,86 +526,86 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Group != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Group);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Group);
 		}
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)Rarity);
 		}
-		SoulIds_.WriteTo(_1, _repeated_SoulIds_codec);
-		TwoBuffIds_.WriteTo(_1, _repeated_TwoBuffIds_codec);
-		TwoProperties_.WriteTo(_1, _repeated_TwoProperties_codec);
+		SoulIds_.WriteTo(p1, _repeated_SoulIds_codec);
+		TwoBuffIds_.WriteTo(p1, _repeated_TwoBuffIds_codec);
+		TwoProperties_.WriteTo(p1, _repeated_TwoProperties_codec);
 		if (TwoBattlePower != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(TwoBattlePower);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(TwoBattlePower);
 		}
-		ThreeBuffIds_.WriteTo(_1, _repeated_ThreeBuffIds_codec);
-		ThreeProperties_.WriteTo(_1, _repeated_ThreeProperties_codec);
+		ThreeBuffIds_.WriteTo(p1, _repeated_ThreeBuffIds_codec);
+		ThreeProperties_.WriteTo(p1, _repeated_ThreeProperties_codec);
 		if (ThreeBattlePower != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(ThreeBattlePower);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(ThreeBattlePower);
 		}
 		if (SortPriority != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(SortPriority);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(SortPriority);
 		}
 		if (Category != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(Category);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(Category);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(114);
+			p1.WriteString(Icon);
 		}
 		if (IsHide)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteBool(IsHide);
+			p1.WriteRawTag(120);
+			p1.WriteBool(IsHide);
 		}
 		if (SmallIcon.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(SmallIcon);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(SmallIcon);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(DescStrKey);
 		}
 		if (TweDesStrKey.Length != 0)
 		{
-			_1.WriteRawTag(154, 1);
-			_1.WriteString(TweDesStrKey);
+			p1.WriteRawTag(154, 1);
+			p1.WriteString(TweDesStrKey);
 		}
 		if (ThreeDesStrKey.Length != 0)
 		{
-			_1.WriteRawTag(162, 1);
-			_1.WriteString(ThreeDesStrKey);
+			p1.WriteRawTag(162, 1);
+			p1.WriteString(ThreeDesStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -682,28 +682,28 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSoulSuitInfo _1)
+	public void MergeFrom(ConfigDataSoulSuitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Group != 0)
+		if (p1.Group != 0)
 		{
-			Group = _1.Group;
+			Group = p1.Group;
 		}
-		if (_1.Rarity != Rarity.Rarity_None)
+		if (p1.Rarity != Rarity.Rarity_None)
 		{
-			Rarity = _1.Rarity;
+			Rarity = p1.Rarity;
 		}
 		if (SoulIds_ == CommonFields.DefaultInts)
 		{
 			SoulIds_ = CommonFields.TempInts;
-			SoulIds_.Add(_1.SoulIds_);
+			SoulIds_.Add(p1.SoulIds_);
 			if (SoulIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -715,12 +715,12 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 		}
 		else
 		{
-			SoulIds_.Add(_1.SoulIds_);
+			SoulIds_.Add(p1.SoulIds_);
 		}
 		if (TwoBuffIds_ == CommonFields.DefaultInts)
 		{
 			TwoBuffIds_ = CommonFields.TempInts;
-			TwoBuffIds_.Add(_1.TwoBuffIds_);
+			TwoBuffIds_.Add(p1.TwoBuffIds_);
 			if (TwoBuffIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -732,12 +732,12 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 		}
 		else
 		{
-			TwoBuffIds_.Add(_1.TwoBuffIds_);
+			TwoBuffIds_.Add(p1.TwoBuffIds_);
 		}
 		if (TwoProperties_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			TwoProperties_ = CommonFields.TempCommonPropertyInfos;
-			TwoProperties_.Add(_1.TwoProperties_);
+			TwoProperties_.Add(p1.TwoProperties_);
 			if (TwoProperties_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -749,16 +749,16 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 		}
 		else
 		{
-			TwoProperties_.Add(_1.TwoProperties_);
+			TwoProperties_.Add(p1.TwoProperties_);
 		}
-		if (_1.TwoBattlePower != 0)
+		if (p1.TwoBattlePower != 0)
 		{
-			TwoBattlePower = _1.TwoBattlePower;
+			TwoBattlePower = p1.TwoBattlePower;
 		}
 		if (ThreeBuffIds_ == CommonFields.DefaultInts)
 		{
 			ThreeBuffIds_ = CommonFields.TempInts;
-			ThreeBuffIds_.Add(_1.ThreeBuffIds_);
+			ThreeBuffIds_.Add(p1.ThreeBuffIds_);
 			if (ThreeBuffIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -770,12 +770,12 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 		}
 		else
 		{
-			ThreeBuffIds_.Add(_1.ThreeBuffIds_);
+			ThreeBuffIds_.Add(p1.ThreeBuffIds_);
 		}
 		if (ThreeProperties_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			ThreeProperties_ = CommonFields.TempCommonPropertyInfos;
-			ThreeProperties_.Add(_1.ThreeProperties_);
+			ThreeProperties_.Add(p1.ThreeProperties_);
 			if (ThreeProperties_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -787,77 +787,77 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 		}
 		else
 		{
-			ThreeProperties_.Add(_1.ThreeProperties_);
+			ThreeProperties_.Add(p1.ThreeProperties_);
 		}
-		if (_1.ThreeBattlePower != 0)
+		if (p1.ThreeBattlePower != 0)
 		{
-			ThreeBattlePower = _1.ThreeBattlePower;
+			ThreeBattlePower = p1.ThreeBattlePower;
 		}
-		if (_1.SortPriority != 0)
+		if (p1.SortPriority != 0)
 		{
-			SortPriority = _1.SortPriority;
+			SortPriority = p1.SortPriority;
 		}
-		if (_1.Category != 0)
+		if (p1.Category != 0)
 		{
-			Category = _1.Category;
+			Category = p1.Category;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.IsHide)
+		if (p1.IsHide)
 		{
-			IsHide = _1.IsHide;
+			IsHide = p1.IsHide;
 		}
-		if (_1.SmallIcon.Length != 0)
+		if (p1.SmallIcon.Length != 0)
 		{
-			SmallIcon = _1.SmallIcon;
+			SmallIcon = p1.SmallIcon;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.TweDesStrKey.Length != 0)
+		if (p1.TweDesStrKey.Length != 0)
 		{
-			TweDesStrKey = _1.TweDesStrKey;
+			TweDesStrKey = p1.TweDesStrKey;
 		}
-		if (_1.ThreeDesStrKey.Length != 0)
+		if (p1.ThreeDesStrKey.Length != 0)
 		{
-			ThreeDesStrKey = _1.ThreeDesStrKey;
+			ThreeDesStrKey = p1.ThreeDesStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Group = _1.ReadInt32();
+				Group = p1.ReadInt32();
 				break;
 			case 32u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 40u:
 			case 42u:
 				if (SoulIds_ == CommonFields.DefaultInts)
 				{
 					SoulIds_ = CommonFields.TempInts;
-					SoulIds_.AddEntriesFrom(_1, _repeated_SoulIds_codec);
+					SoulIds_.AddEntriesFrom(p1, _repeated_SoulIds_codec);
 					if (SoulIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -869,7 +869,7 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 				}
 				else
 				{
-					SoulIds_.AddEntriesFrom(_1, _repeated_SoulIds_codec);
+					SoulIds_.AddEntriesFrom(p1, _repeated_SoulIds_codec);
 				}
 				break;
 			case 48u:
@@ -877,7 +877,7 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 				if (TwoBuffIds_ == CommonFields.DefaultInts)
 				{
 					TwoBuffIds_ = CommonFields.TempInts;
-					TwoBuffIds_.AddEntriesFrom(_1, _repeated_TwoBuffIds_codec);
+					TwoBuffIds_.AddEntriesFrom(p1, _repeated_TwoBuffIds_codec);
 					if (TwoBuffIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -889,14 +889,14 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 				}
 				else
 				{
-					TwoBuffIds_.AddEntriesFrom(_1, _repeated_TwoBuffIds_codec);
+					TwoBuffIds_.AddEntriesFrom(p1, _repeated_TwoBuffIds_codec);
 				}
 				break;
 			case 58u:
 				if (TwoProperties_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					TwoProperties_ = CommonFields.TempCommonPropertyInfos;
-					TwoProperties_.AddEntriesFrom(_1, _repeated_TwoProperties_codec);
+					TwoProperties_.AddEntriesFrom(p1, _repeated_TwoProperties_codec);
 					if (TwoProperties_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -908,18 +908,18 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 				}
 				else
 				{
-					TwoProperties_.AddEntriesFrom(_1, _repeated_TwoProperties_codec);
+					TwoProperties_.AddEntriesFrom(p1, _repeated_TwoProperties_codec);
 				}
 				break;
 			case 64u:
-				TwoBattlePower = _1.ReadInt32();
+				TwoBattlePower = p1.ReadInt32();
 				break;
 			case 72u:
 			case 74u:
 				if (ThreeBuffIds_ == CommonFields.DefaultInts)
 				{
 					ThreeBuffIds_ = CommonFields.TempInts;
-					ThreeBuffIds_.AddEntriesFrom(_1, _repeated_ThreeBuffIds_codec);
+					ThreeBuffIds_.AddEntriesFrom(p1, _repeated_ThreeBuffIds_codec);
 					if (ThreeBuffIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -931,14 +931,14 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 				}
 				else
 				{
-					ThreeBuffIds_.AddEntriesFrom(_1, _repeated_ThreeBuffIds_codec);
+					ThreeBuffIds_.AddEntriesFrom(p1, _repeated_ThreeBuffIds_codec);
 				}
 				break;
 			case 82u:
 				if (ThreeProperties_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					ThreeProperties_ = CommonFields.TempCommonPropertyInfos;
-					ThreeProperties_.AddEntriesFrom(_1, _repeated_ThreeProperties_codec);
+					ThreeProperties_.AddEntriesFrom(p1, _repeated_ThreeProperties_codec);
 					if (ThreeProperties_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -950,38 +950,38 @@ public sealed class ConfigDataSoulSuitInfo : IMessage<ConfigDataSoulSuitInfo>, I
 				}
 				else
 				{
-					ThreeProperties_.AddEntriesFrom(_1, _repeated_ThreeProperties_codec);
+					ThreeProperties_.AddEntriesFrom(p1, _repeated_ThreeProperties_codec);
 				}
 				break;
 			case 88u:
-				ThreeBattlePower = _1.ReadInt32();
+				ThreeBattlePower = p1.ReadInt32();
 				break;
 			case 96u:
-				SortPriority = _1.ReadInt32();
+				SortPriority = p1.ReadInt32();
 				break;
 			case 104u:
-				Category = _1.ReadInt32();
+				Category = p1.ReadInt32();
 				break;
 			case 114u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 120u:
-				IsHide = _1.ReadBool();
+				IsHide = p1.ReadBool();
 				break;
 			case 130u:
-				SmallIcon = string.Intern(_1.ReadString());
+				SmallIcon = string.Intern(p1.ReadString());
 				break;
 			case 138u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 146u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 154u:
-				TweDesStrKey = string.Intern(_1.ReadString());
+				TweDesStrKey = string.Intern(p1.ReadString());
 				break;
 			case 162u:
-				ThreeDesStrKey = string.Intern(_1.ReadString());
+				ThreeDesStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

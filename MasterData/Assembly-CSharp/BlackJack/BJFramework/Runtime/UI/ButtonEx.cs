@@ -223,9 +223,9 @@ public class ButtonEx : Button
 		}
 	}
 
-	public void SetCanTriggerLongPress(bool _1)
+	public void SetCanTriggerLongPress(bool p1)
 	{
-		m_canTriggerLongPress = _1;
+		m_canTriggerLongPress = p1;
 	}
 
 	public void SetNormalState()
@@ -243,77 +243,77 @@ public class ButtonEx : Button
 		DoStateTransition(SelectionState.Disabled, false);
 	}
 
-	public override void OnPointerDown(PointerEventData _1)
+	public override void OnPointerDown(PointerEventData p1)
 	{
-		if (_1.button == PointerEventData.InputButton.Left)
+		if (p1.button == PointerEventData.InputButton.Left)
 		{
 			m_isPointerDown = true;
 			m_timeFromPressStarted = Time.unscaledTime;
 			m_isLongPressTriggered = false;
-			PlayPointerDownTween(_1: true);
-			base.OnPointerDown(_1);
+			PlayPointerDownTween(p1: true);
+			base.OnPointerDown(p1);
 		}
 	}
 
-	public override void OnPointerUp(PointerEventData _1)
+	public override void OnPointerUp(PointerEventData p1)
 	{
-		if (_1.button == PointerEventData.InputButton.Left)
+		if (p1.button == PointerEventData.InputButton.Left)
 		{
 			m_isPointerDown = false;
 			if (m_isPointerInside)
 			{
-				PlayPointerDownTween(_1: false);
+				PlayPointerDownTween(p1: false);
 			}
 			if (m_isLongPressTriggered)
 			{
 				m_OnLongPressEnd.Invoke();
 			}
-			base.OnPointerUp(_1);
+			base.OnPointerUp(p1);
 		}
 	}
 
-	public override void OnPointerEnter(PointerEventData _1)
+	public override void OnPointerEnter(PointerEventData p1)
 	{
 		m_isPointerInside = true;
-		base.OnPointerEnter(_1);
+		base.OnPointerEnter(p1);
 	}
 
-	public override void OnPointerExit(PointerEventData _1)
+	public override void OnPointerExit(PointerEventData p1)
 	{
 		m_isPointerInside = false;
 		if (m_isPointerDown)
 		{
-			PlayPointerDownTween(_1: false);
+			PlayPointerDownTween(p1: false);
 			m_isPointerDown = false;
 			if (m_isLongPressTriggered)
 			{
 				m_OnLongPressEnd.Invoke();
 			}
 		}
-		base.OnPointerExit(_1);
+		base.OnPointerExit(p1);
 	}
 
-	public override void OnPointerClick(PointerEventData _1)
+	public override void OnPointerClick(PointerEventData p1)
 	{
 		if (!m_isLongPressTriggered && CheckAndUpdateCurrFrameButtonClickStateInfo())
 		{
-			base.OnPointerClick(_1);
+			base.OnPointerClick(p1);
 		}
 	}
 
-	public virtual void SetBaseColorList(Dictionary<GameObject, Color> _1)
+	public virtual void SetBaseColorList(Dictionary<GameObject, Color> p1)
 	{
-		m_baseColorList = _1;
+		m_baseColorList = p1;
 	}
 
-	protected override void DoStateTransition(SelectionState _1, bool _1)
+	protected override void DoStateTransition(SelectionState p1, bool p2)
 	{
-		base.DoStateTransition(_1, _1);
+		base.DoStateTransition(p1, p2);
 		if (!gameObject.activeInHierarchy)
 		{
 			return;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case SelectionState.Normal:
 		case SelectionState.Highlighted:
@@ -343,18 +343,18 @@ public class ButtonEx : Button
 		SetButtonComponentColor(m_disableStateColorList);
 	}
 
-	protected void SetButtonComponentColor(List<Color> _1)
+	protected void SetButtonComponentColor(List<Color> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		for (int i = 0; i < m_buttonComponent.Count && i < _1.Count; i++)
+		for (int i = 0; i < m_buttonComponent.Count && i < p1.Count; i++)
 		{
 			GameObject gameObject = m_buttonComponent.get_Item(i);
 			if (!(gameObject == null))
 			{
-				SetGameObjectColor(gameObject, _1.get_Item(i));
+				SetGameObjectColor(gameObject, p1.get_Item(i));
 			}
 		}
 	}
@@ -372,47 +372,47 @@ public class ButtonEx : Button
 		}
 	}
 
-	protected Color GetBaseStateColor(GameObject _1, int _1)
+	protected Color GetBaseStateColor(GameObject p1, int p2)
 	{
 		Color value = Color.clear;
-		if (m_baseColorList.TryGetValue(_1, out value))
+		if (m_baseColorList.TryGetValue(p1, out value))
 		{
 			return value;
 		}
-		if (_1 >= m_normalStateColorList.Count)
+		if (p2 >= m_normalStateColorList.Count)
 		{
 			return Color.clear;
 		}
-		return m_normalStateColorList.get_Item(_1);
+		return m_normalStateColorList.get_Item(p2);
 	}
 
-	protected void PlayPointerDownTween(bool _1)
+	protected void PlayPointerDownTween(bool p1)
 	{
 		foreach (TweenMain pointerDownTween in m_pointerDownTweenList)
 		{
 			if (pointerDownTween != null)
 			{
-				pointerDownTween.Play(localPlay: true, !_1, resetTime: false);
+				pointerDownTween.Play(localPlay: true, !p1, resetTime: false);
 			}
 		}
 	}
 
-	protected void SetGameObjectColor(GameObject _1, Color _1)
+	protected void SetGameObjectColor(GameObject p1, Color p2)
 	{
-		if (_1 == Color.clear)
+		if (p2 == Color.clear)
 		{
 			return;
 		}
-		Image component = _1.GetComponent<Image>();
+		Image component = p1.GetComponent<Image>();
 		if (component != null)
 		{
-			component.color = _1;
+			component.color = p2;
 			return;
 		}
-		Text component2 = _1.GetComponent<Text>();
+		Text component2 = p1.GetComponent<Text>();
 		if (component2 != null)
 		{
-			component2.color = _1;
+			component2.color = p2;
 		}
 	}
 
@@ -437,10 +437,10 @@ public class ButtonEx : Button
 
 	protected void PlayClickSound()
 	{
-		string text = ((PressedAudioName.Length != 0) ? PressedAudioName : AudioUtil.GetDefaultButtonClickSoundName());
+		string p = ((PressedAudioName.Length != 0) ? PressedAudioName : AudioUtil.GetDefaultButtonClickSoundName());
 		if (WwiseAudioManager != null)
 		{
-			WwiseAudioManager.PlayUISound(text, gameObject);
+			WwiseAudioManager.PlayUISound(p, gameObject);
 		}
 	}
 

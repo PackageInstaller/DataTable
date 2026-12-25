@@ -67,35 +67,35 @@ public class FlopGameTreasureHandbookSeriesUIController : UIControllerBase
 		m_itemCtrls.Clear();
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActive(_1);
-		m_layoutGroup.SetActiveSafely(_1);
+		gameObject.SetActive(p1);
+		m_layoutGroup.SetActiveSafely(p1);
 	}
 
-	public void SetSiblingIndex(int _1)
+	public void SetSiblingIndex(int p1)
 	{
-		transform.SetSiblingIndex(2 * _1);
+		transform.SetSiblingIndex(2 * p1);
 		if ((bool)m_layoutGroup)
 		{
-			m_layoutGroup.transform.SetSiblingIndex(2 * _1 + 1);
+			m_layoutGroup.transform.SetSiblingIndex(2 * p1 + 1);
 		}
 	}
 
-	public void SetSelectItem(int _1)
+	public void SetSelectItem(int p1)
 	{
 		for (int i = 0; i < m_itemCtrls.Count; i++)
 		{
 			if (m_itemCtrls.get_Item(i).gameObject.activeSelf)
 			{
-				m_itemCtrls.get_Item(i).SetSelect(_1);
+				m_itemCtrls.get_Item(i).SetSelect(p1);
 			}
 		}
 	}
 
-	public void Refresh(FlopGameTreasureHandbookSeriesData _1)
+	public void Refresh(FlopGameTreasureHandbookSeriesData p1)
 	{
-		m_seriesData = _1;
+		m_seriesData = p1;
 		RefreshTitle();
 		RefreshItemGroup();
 	}
@@ -123,20 +123,20 @@ public class FlopGameTreasureHandbookSeriesUIController : UIControllerBase
 		switch ((m_seriesData != null) ? m_seriesData.rewardState : FlopGameRewardState.CanNotGet)
 		{
 		case FlopGameRewardState.CanGet:
-			m_boxStateCtrl.SetToUIStateExtra("CanOpen", true, false);
+			m_boxStateCtrl.SetToUIStateExtra("CanOpen", p2: true, p3: false);
 			break;
 		case FlopGameRewardState.HasGot:
-			m_boxStateCtrl.SetToUIStateExtra("Open", true, false);
+			m_boxStateCtrl.SetToUIStateExtra("Open", p2: true, p3: false);
 			break;
 		default:
-			m_boxStateCtrl.SetToUIStateExtra("Normal", true, false);
+			m_boxStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
 			break;
 		}
 	}
 
 	private void RefreshItemGroup()
 	{
-		int  = 0;
+		int p = 0;
 		if (m_seriesData != null && m_seriesData.items != null)
 		{
 			for (int i = 0; i < m_seriesData.items.Count; i++)
@@ -144,36 +144,36 @@ public class FlopGameTreasureHandbookSeriesUIController : UIControllerBase
 				FlopGameTreasureHandbookItemData flopGameTreasureHandbookItemData = m_seriesData.items.get_Item(i);
 				if (flopGameTreasureHandbookItemData != null)
 				{
-					GetOrCreateItem(ref ).Refresh(flopGameTreasureHandbookItemData);
+					GetOrCreateItem(ref p).Refresh(flopGameTreasureHandbookItemData);
 				}
 			}
 		}
-		for (int j = ; j < m_itemCtrls.Count; j++)
+		for (int j = p; j < m_itemCtrls.Count; j++)
 		{
-			m_itemCtrls.get_Item(j).SetActiveSafely(_1: false);
+			m_itemCtrls.get_Item(j).SetActiveSafely(p2: false);
 		}
 	}
 
-	private FlopGameTreasureHandbookItemUIController GetOrCreateItem(ref int _1)
+	private FlopGameTreasureHandbookItemUIController GetOrCreateItem(ref int p1)
 	{
-		int num = _1 - m_itemCtrls.Count + 1;
+		int num = p1 - m_itemCtrls.Count + 1;
 		for (int i = 0; i < num; i++)
 		{
 			m_itemCtrls.Add(CreateItem());
 		}
-		m_itemCtrls.get_Item(_1).SetActiveSafely(_1: true);
-		return m_itemCtrls.get_Item(_1++);
+		m_itemCtrls.get_Item(p1).SetActiveSafely(p2: true);
+		return m_itemCtrls.get_Item(p1++);
 	}
 
 	private FlopGameTreasureHandbookItemUIController CreateItem()
 	{
-		FlopGameTreasureHandbookItemUIController flopGameTreasureHandbookItemUIController = GameObjectUtility.AddControllerToGameObject<FlopGameTreasureHandbookItemUIController>(GameObjectInstanteUtil.Instantiate(m_itemPrefab, m_layoutGroup.transform, _1: false));
+		FlopGameTreasureHandbookItemUIController flopGameTreasureHandbookItemUIController = GameObjectUtility.AddControllerToGameObject<FlopGameTreasureHandbookItemUIController>(GameObjectInstanteUtil.Instantiate(m_itemPrefab, m_layoutGroup.transform, p3: false));
 		flopGameTreasureHandbookItemUIController.OnCreate();
 		flopGameTreasureHandbookItemUIController.EventOnItemClick = OnHandbookItemClick;
 		return flopGameTreasureHandbookItemUIController;
 	}
 
-	private void OnBoxRewardBtnClick(UIControllerBase _1)
+	private void OnBoxRewardBtnClick(UIControllerBase p1)
 	{
 		if (EventOnBoxRewardBtnClick != null)
 		{
@@ -181,11 +181,11 @@ public class FlopGameTreasureHandbookSeriesUIController : UIControllerBase
 		}
 	}
 
-	private void OnHandbookItemClick(FlopGameTreasureHandbookItemUIController _1)
+	private void OnHandbookItemClick(FlopGameTreasureHandbookItemUIController p1)
 	{
 		if (EventOnItemClick != null)
 		{
-			EventOnItemClick(_1, m_seriesData);
+			EventOnItemClick(p1, m_seriesData);
 		}
 	}
 }

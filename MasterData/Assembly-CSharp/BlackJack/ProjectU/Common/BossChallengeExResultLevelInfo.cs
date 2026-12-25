@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class BossChallengeExResultLevelInfo
 {
 	[CompilerGenerated]
-	private int _0024SaA;
+	private int _0024KAA;
 
 	[CompilerGenerated]
-	private int _0024taA;
+	private int _0024lAA;
 
 	public List<CharSimpleInfo> UsedCharSimpleInfos = new List<CharSimpleInfo>();
 
@@ -18,12 +18,12 @@ public class BossChallengeExResultLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SaA;
+			return _0024KAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SaA = value;
+			_0024KAA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class BossChallengeExResultLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024taA;
+			return _0024lAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024taA = value;
+			_0024lAA = value;
 		}
 	}
 }

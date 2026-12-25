@@ -7,10 +7,10 @@ namespace BlackJack.ProjectU.Common;
 
 public static class BattleAssistHelper
 {
-	public static bool _0024XDb(int _1, List<CharAssistUint> _1, out List<int> _1)
+	public static bool _0024dEb(int p1, List<CharAssistUint> p2, out List<int> p3)
 	{
-		_1 = new List<int>();
-		ConfigDataBattleAssistInfo config = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
+		p3 = new List<int>();
+		ConfigDataBattleAssistInfo config = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p1);
 		if (config == null)
 		{
 			return false;
@@ -19,12 +19,12 @@ public static class BattleAssistHelper
 		{
 			if (config.EyeCharacter > 0)
 			{
-				CharAssistUint charAssistUint = _1.Find((CharAssistUint charAssistUint2) => charAssistUint2.m_charId == config.EyeCharacter);
+				CharAssistUint charAssistUint = p2.Find((CharAssistUint charAssistUint2) => charAssistUint2.m_charId == config.EyeCharacter);
 				if (charAssistUint == null)
 				{
 					return false;
 				}
-				_1.Remove(charAssistUint);
+				p2.Remove(charAssistUint);
 			}
 			if (config.AssistActiveCondGroup > 0)
 			{
@@ -36,39 +36,39 @@ public static class BattleAssistHelper
 				}
 				for (int num2 = 0; num2 < configDataBattleAssistActiveCondGroupInfo.ActiveCondList.Count; num2++)
 				{
-					if (!_0024yDb(configDataBattleAssistActiveCondGroupInfo.ActiveCondList.get_Item(num2), num2, list, _1))
+					if (!_0024DEb(configDataBattleAssistActiveCondGroupInfo.ActiveCondList.get_Item(num2), num2, list, p2))
 					{
 						return false;
 					}
 				}
-				List<CharAssistUint> _2 = null;
-				_0024zDb(list, 0, null, ref _2);
-				if (_2 == null)
+				List<CharAssistUint> p4 = null;
+				_0024EEb(list, 0, null, ref p4);
+				if (p4 == null)
 				{
 					return false;
 				}
-				_1.Add(config.EyeCharacter);
-				foreach (CharAssistUint item in _2)
+				p3.Add(config.EyeCharacter);
+				foreach (CharAssistUint item in p4)
 				{
-					_1.Add(item.m_charId);
+					p3.Add(item.m_charId);
 				}
 			}
 		}
 		return true;
 	}
 
-	private static bool _0024yDb(int _1, int _1, List<List<CharAssistUint>> _1, List<CharAssistUint> _1)
+	private static bool _0024DEb(int p1, int p2, List<List<CharAssistUint>> p3, List<CharAssistUint> p4)
 	{
-		ConfigDataBattleAssistActiveCondInfo configDataBattleAssistActiveCondInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondInfo(_1);
+		ConfigDataBattleAssistActiveCondInfo configDataBattleAssistActiveCondInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondInfo(p1);
 		if (configDataBattleAssistActiveCondInfo == null)
 		{
 			return false;
 		}
-		List<CharAssistUint> list = _1.get_Item(_1);
+		List<CharAssistUint> list = p3.get_Item(p2);
 		switch (configDataBattleAssistActiveCondInfo.ActiveCondType)
 		{
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_Career:
-			foreach (CharAssistUint item in _1)
+			foreach (CharAssistUint item in p4)
 			{
 				ConfigDataCharacterInfo configDataCharacterInfo3 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(item.m_charId);
 				if (configDataCharacterInfo3 != null && configDataCharacterInfo3.Career == (CareerType)configDataBattleAssistActiveCondInfo.CondParam1)
@@ -78,7 +78,7 @@ public static class BattleAssistHelper
 			}
 			break;
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_Sign:
-			foreach (CharAssistUint item2 in _1)
+			foreach (CharAssistUint item2 in p4)
 			{
 				ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(item2.m_charId);
 				if (configDataCharacterInfo2 != null && configDataCharacterInfo2.ActorSign == (ActorSign)configDataBattleAssistActiveCondInfo.CondParam1)
@@ -88,7 +88,7 @@ public static class BattleAssistHelper
 			}
 			break;
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_Gender:
-			foreach (CharAssistUint item3 in _1)
+			foreach (CharAssistUint item3 in p4)
 			{
 				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(item3.m_charId);
 				if (configDataCharacterInfo != null && configDataCharacterInfo.Gender == (ActorGender)configDataBattleAssistActiveCondInfo.CondParam1)
@@ -98,7 +98,7 @@ public static class BattleAssistHelper
 			}
 			break;
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_SpecifiedCharacter:
-			foreach (CharAssistUint item4 in _1)
+			foreach (CharAssistUint item4 in p4)
 			{
 				if (item4.m_charId == configDataBattleAssistActiveCondInfo.CondParam1 || CharacterHelper.GetRelationalBasicCharacterId(item4.m_charId) == configDataBattleAssistActiveCondInfo.CondParam1)
 				{
@@ -107,9 +107,9 @@ public static class BattleAssistHelper
 			}
 			break;
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_EyeCharacter:
-			foreach (CharAssistUint item5 in _1)
+			foreach (CharAssistUint item5 in p4)
 			{
-				if (_0024YDb(item5.m_charId))
+				if (_0024eEb(item5.m_charId))
 				{
 					list.Add(item5);
 				}
@@ -118,7 +118,7 @@ public static class BattleAssistHelper
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_CombineOr:
 			foreach (int item6 in new List<int> { configDataBattleAssistActiveCondInfo.CondParam1, configDataBattleAssistActiveCondInfo.CondParam2, configDataBattleAssistActiveCondInfo.CondParam3 })
 			{
-				_0024yDb(item6, _1, _1, _1);
+				_0024DEb(item6, p2, p3, p4);
 			}
 			break;
 		}
@@ -129,11 +129,11 @@ public static class BattleAssistHelper
 		return true;
 	}
 
-	public static bool _0024YDb(int _1)
+	public static bool _0024eEb(int p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataBattleAssistInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBattleAssistInfo())
 		{
-			if (item.Value.AssistType == BattleAssistType.BattleAssistType_PlayerAssist && item.Value.EyeCharacter == _1)
+			if (item.Value.AssistType == BattleAssistType.BattleAssistType_PlayerAssist && item.Value.EyeCharacter == p1)
 			{
 				return true;
 			}
@@ -141,36 +141,36 @@ public static class BattleAssistHelper
 		return false;
 	}
 
-	private static void _0024zDb(List<List<CharAssistUint>> _1, int _1, List<CharAssistUint> _1, ref List<CharAssistUint> _1)
+	private static void _0024EEb(List<List<CharAssistUint>> p1, int p2, List<CharAssistUint> p3, ref List<CharAssistUint> p4)
 	{
-		List<CharAssistUint> list = _1.get_Item(_1);
+		List<CharAssistUint> list = p1.get_Item(p2);
 		for (int i = 0; i < list.Count; i++)
 		{
-			if (_1 != null)
+			if (p4 != null)
 			{
 				break;
 			}
-			if (_1 == 0)
+			if (p2 == 0)
 			{
-				_1 = new List<CharAssistUint>();
-				_1.AddRange(Enumerable.Repeat<CharAssistUint>(null, _1.Count));
+				p3 = new List<CharAssistUint>();
+				p3.AddRange(Enumerable.Repeat<CharAssistUint>(null, p1.Count));
 			}
 			CharAssistUint charAssistUint = list.get_Item(i);
-			if (_1.Contains(charAssistUint))
+			if (p3.Contains(charAssistUint))
 			{
 				continue;
 			}
-			_1.set_Item(_1, charAssistUint);
-			if (_1 == _1.Count - 1)
+			p3.set_Item(p2, charAssistUint);
+			if (p2 == p1.Count - 1)
 			{
-				if (!_1.Contains(null))
+				if (!p3.Contains(null))
 				{
-					_1 = _1;
+					p4 = p3;
 				}
 			}
 			else
 			{
-				_0024zDb(_1, _1 + 1, _1, ref _1);
+				_0024EEb(p1, p2 + 1, p3, ref p4);
 			}
 		}
 	}

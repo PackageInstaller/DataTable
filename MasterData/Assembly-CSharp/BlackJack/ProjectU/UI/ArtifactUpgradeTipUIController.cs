@@ -21,24 +21,24 @@ public sealed class ArtifactUpgradeTipUIController : UIControllerBase
 	[AutoBind("./TipsGroup/Detail/Slot2/Slot1", AutoBindAttribute.InitState.NotInit, false)]
 	private GameObject m_slot2;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataDivineWeaponEnhanceUnitLevelInfo _1, ConfigDataDivineWeaponEnhanceUnitLevelInfo _1)
+	public void UpdateView(ConfigDataDivineWeaponEnhanceUnitLevelInfo p1, ConfigDataDivineWeaponEnhanceUnitLevelInfo p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_oldTipCtrl.SetActiveSafely(_1: false);
+			m_oldTipCtrl.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_oldTipCtrl.SetActiveSafely(_1: true);
-			m_oldTipCtrl.ShowItem(_1);
+			m_oldTipCtrl.SetActiveSafely(p2: true);
+			m_oldTipCtrl.ShowItem(p1);
 		}
-		m_newTipCtrl.ShowItem(_1);
+		m_newTipCtrl.ShowItem(p2);
 	}
 
 	protected override void OnBindFiledsCompleted()

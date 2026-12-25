@@ -6,7 +6,7 @@ public abstract class JiuRuProDataSectionBase : DataSection
 {
 	public Dictionary<int, JiuRuProEntryInfo> m_entryInfos = new Dictionary<int, JiuRuProEntryInfo>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_JiuRuPro;
 	}

@@ -39,20 +39,20 @@ public class ArenaLevelUpUIController : UIControllerBase
 		m_closeBtn.onClick.AddListener(OnCloseBtnClicked);
 	}
 
-	public void UpdateView(int _1, int _1, int _1)
+	public void UpdateView(int p1, int p2, int p3)
 	{
-		UpdateIconAndText(m_preLevelIcon, m_preLevelText, _1, _1);
-		UpdateIconAndText(m_postLevelIcon, m_postLevelText, _1, _1);
+		UpdateIconAndText(m_preLevelIcon, m_preLevelText, p1, p2);
+		UpdateIconAndText(m_postLevelIcon, m_postLevelText, p1, p3);
 	}
 
-	private void UpdateIconAndText(Image _1, Text _1, int _1, int _1)
+	private void UpdateIconAndText(Image p1, Text p2, int p3, int p4)
 	{
 		foreach (KeyValuePair<int, ConfigDataArenaSeasonLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataArenaSeasonLevelInfo())
 		{
-			if (item.Value.Season == _1 && item.Value.Level == _1)
+			if (item.Value.Season == p3 && item.Value.Level == p4)
 			{
-				_1.text = ConfigDataUtils._0024MGb(item.Value.LevelTextStrKey);
-				_1.sprite = AssetUtility.GetSprite(item.Value.Icon);
+				p2.text = ConfigDataUtils._0024Shb(item.Value.LevelTextStrKey);
+				p1.sprite = AssetUtility.GetSprite(item.Value.Icon);
 				break;
 			}
 		}
@@ -60,19 +60,19 @@ public class ArenaLevelUpUIController : UIControllerBase
 
 	public void PlayShow()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 		{
 			m_canClick = true;
 		});
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

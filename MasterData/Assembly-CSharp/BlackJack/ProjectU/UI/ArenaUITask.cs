@@ -17,7 +17,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class ArenaUITask(string _1) : UITask(_1)
+public class ArenaUITask(string p1) : UITask(p1)
 {
 	public enum PipeLineUpdateMode
 	{
@@ -195,15 +195,15 @@ public class ArenaUITask(string _1) : UITask(_1)
 		}
 	};
 
-	private ArenaPlayerInfo ArenaPlayerInfo => m_playerContext.GamePlayer._0024jGD();
+	private ArenaPlayerInfo ArenaPlayerInfo => m_playerContext.GamePlayer._0024lHD();
 
 	protected override LayerDesc[] LayerDescArray => m_layerDescArray;
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
+		AnalyzeIntent(p1 as UIIntentCustom);
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		if (CampMapTask.IsActive)
@@ -215,12 +215,12 @@ public class ArenaUITask(string _1) : UITask(_1)
 			WorldMapTask.Instance().PlayBgMusic();
 		}
 		RegisterEvents();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
+		AnalyzeIntent(p1 as UIIntentCustom);
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		if (CampMapTask.IsActive)
@@ -232,7 +232,7 @@ public class ArenaUITask(string _1) : UITask(_1)
 			WorldMapTask.Instance().PlayBgMusic();
 		}
 		RegisterEvents();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -247,9 +247,9 @@ public class ArenaUITask(string _1) : UITask(_1)
 		base.OnStop();
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
+		AnalyzeIntent(p1 as UIIntentCustom);
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		if (CampMapTask.IsActive)
@@ -260,14 +260,14 @@ public class ArenaUITask(string _1) : UITask(_1)
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
 		m_hasGotArenaIntegralRankList = false;
 		m_hasGotBattleReportList = false;
-		_1.GetStructParam<ArenaPanelType>(PanelType);
+		p1.GetStructParam<ArenaPanelType>(PanelType);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -499,19 +499,19 @@ public class ArenaUITask(string _1) : UITask(_1)
 		if (IsNeedUpdatePipeLine(PipeLineUpdateMode.ShowOpponent3DCharacter))
 		{
 			m_isNeedUnLoadAsset = true;
-			ArenaPlayerSimpleInfo arenaPlayerSimpleInfo;
+			ArenaPlayerSimpleInfo p;
 			bool flag;
 			if (m_isRevenge)
 			{
-				arenaPlayerSimpleInfo = m_arenaRevengePlayerSimpleInfo;
+				p = m_arenaRevengePlayerSimpleInfo;
 				flag = false;
 			}
 			else
 			{
-				arenaPlayerSimpleInfo = ArenaPlayerInfo.Opponents.get_Item(m_curOpponenetPlayerIndex);
+				p = ArenaPlayerInfo.Opponents.get_Item(m_curOpponenetPlayerIndex);
 				flag = m_curOpponenetPlayerIndex == 0;
 			}
-			m_opponentFormationUIController.UpdateOpponentFormationInfo(arenaPlayerSimpleInfo, m_arenaBattleMapId, flag);
+			m_opponentFormationUIController.UpdateOpponentFormationInfo(p, m_arenaBattleMapId, flag);
 			m_opponentFormation3DController.Update3DInfo(m_charInsInfos, flag);
 			PlayUIProcess(m_opponentFormationUIController.CreateShowUIProcess());
 		}
@@ -531,10 +531,10 @@ public class ArenaUITask(string _1) : UITask(_1)
 		m_playerContext.EventOnArenaFlushOpponentsNtf += EventOnArenaFlushOpponentsNtf;
 		m_playerContext.EventOnInitArenaSeasonNtf += EventOnInitArenaSeasonNtf;
 		m_playerContext.EventOnPlayerInfoInitEnd += OnPlayerInfoInitEnd;
-		m_playerContext.GamePlayer._0024jod(PlayerContext_OnCurrencyChange);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Arena_SweepResultUpdate, EventOnArenaSweepResultUpdate);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Arena_PauseCurrencyChange, OnPauseCurrencyChange);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Arena_ResumeCurrencyChange, OnResumeCurrencyChange);
+		m_playerContext.GamePlayer._0024lpd(PlayerContext_OnCurrencyChange);
+		Singleton<EventManager>.Instance._0024wob(EventID.Arena_SweepResultUpdate, EventOnArenaSweepResultUpdate);
+		Singleton<EventManager>.Instance._0024wob(EventID.Arena_PauseCurrencyChange, OnPauseCurrencyChange);
+		Singleton<EventManager>.Instance._0024wob(EventID.Arena_ResumeCurrencyChange, OnResumeCurrencyChange);
 	}
 
 	protected void UnregisterEvents()
@@ -543,15 +543,15 @@ public class ArenaUITask(string _1) : UITask(_1)
 		m_playerContext.EventOnArenaFlushOpponentsNtf -= EventOnArenaFlushOpponentsNtf;
 		m_playerContext.EventOnInitArenaSeasonNtf -= EventOnInitArenaSeasonNtf;
 		m_playerContext.EventOnPlayerInfoInitEnd -= OnPlayerInfoInitEnd;
-		m_playerContext.GamePlayer._0024Jod(PlayerContext_OnCurrencyChange);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Arena_SweepResultUpdate, EventOnArenaSweepResultUpdate);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Arena_PauseCurrencyChange, OnPauseCurrencyChange);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Arena_ResumeCurrencyChange, OnResumeCurrencyChange);
+		m_playerContext.GamePlayer._0024Lpd(PlayerContext_OnCurrencyChange);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Arena_SweepResultUpdate, EventOnArenaSweepResultUpdate);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Arena_PauseCurrencyChange, OnPauseCurrencyChange);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Arena_ResumeCurrencyChange, OnResumeCurrencyChange);
 	}
 
-	private bool IsNeedUpdatePipeLine(PipeLineUpdateMode _1)
+	private bool IsNeedUpdatePipeLine(PipeLineUpdateMode p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
 	protected override void OnTick()
@@ -565,16 +565,16 @@ public class ArenaUITask(string _1) : UITask(_1)
 		}
 	}
 
-	public static ArenaUITask StartUITask(ArenaPanelType _1 = ArenaPanelType.None, Action _1 = null, UIIntent _1 = null)
+	public static ArenaUITask StartUITask(ArenaPanelType p1 = ArenaPanelType.None, Action p2 = null, UIIntent p3 = null)
 	{
-		if (!ArenaHelper._0024iDb())
+		if (!ArenaHelper._0024Neb())
 		{
-			_1?.Invoke();
+			p2?.Invoke();
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ArenaUITask).Name);
-		uIIntentReturnable.SetParam(PanelType, _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as ArenaUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, typeof(ArenaUITask).Name);
+		uIIntentReturnable.SetParam(PanelType, p1);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p2) as ArenaUITask;
 	}
 
 	public void RefreshTopInfo()
@@ -593,9 +593,9 @@ public class ArenaUITask(string _1) : UITask(_1)
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer != null)
 		{
-			m_arenaCurrencyUIController.UpdateHonor(gamePlayer._0024ajD(CurrencyType.CurrencyType_OldWorldCoin2));
-			m_arenaCurrencyUIController.UpdateCrystal(gamePlayer._0024ajD(CurrencyType.CurrencyType_Crystal));
-			m_arenaCurrencyUIController.UpdateArenaTicket(gamePlayer._0024MGD());
+			m_arenaCurrencyUIController.UpdateHonor(gamePlayer._0024ckD(CurrencyType.CurrencyType_OldWorldCoin2));
+			m_arenaCurrencyUIController.UpdateCrystal(gamePlayer._0024ckD(CurrencyType.CurrencyType_Crystal));
+			m_arenaCurrencyUIController.UpdateArenaTicket(gamePlayer._0024OHD());
 		}
 	}
 
@@ -605,7 +605,7 @@ public class ArenaUITask(string _1) : UITask(_1)
 		UpdateActorInfo();
 	}
 
-	private void PlayerContext_OnCurrencyChange(CurrencyType _1, long _1)
+	private void PlayerContext_OnCurrencyChange(CurrencyType p1, long p2)
 	{
 		if (!m_isPauseCurrencyChange)
 		{
@@ -624,12 +624,12 @@ public class ArenaUITask(string _1) : UITask(_1)
 		UpdateTopCurrency();
 	}
 
-	private void TryBuyArenaTicket(bool _1 = true)
+	private void TryBuyArenaTicket(bool p1 = true)
 	{
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaTicketBuyNums);
-		if (m_playerContext.GamePlayer._0024jGD().BoughtTicketTimes >= num)
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ArenaTicketBuyNums);
+		if (m_playerContext.GamePlayer._0024lHD().BoughtTicketTimes >= num)
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ArenaBuyTicketLimitTip);
 			}
@@ -645,12 +645,12 @@ public class ArenaUITask(string _1) : UITask(_1)
 		UpdateActorInfo();
 	}
 
-	private void OnPathCb(ItemType _1, int _1)
+	private void OnPathCb(ItemType p1, int p2)
 	{
-		ItemGetApproachUITask.StartFromCurrency(_1, _1, m_currIntent);
+		ItemGetApproachUITask.StartFromCurrency(p1, p2, m_currIntent);
 	}
 
-	private void OnArenaCloseButtonClick(UIControllerBase _1)
+	private void OnArenaCloseButtonClick(UIControllerBase p1)
 	{
 		if (m_isNeedUnLoadAsset)
 		{
@@ -671,38 +671,38 @@ public class ArenaUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnArenaExplainButtonClick(UIControllerBase _1)
+	private void OnArenaExplainButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Arena);
 	}
 
-	private void OnArenaReportButtonClick(UIControllerBase _1)
+	private void OnArenaReportButtonClick(UIControllerBase p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
 			if (!m_hasGotBattleReportList)
 			{
 				OnArenaReportListReq();
 				return;
 			}
-			m_arenaBattleReportUIController.UpdateArenaDefendRewardInfo(m_playerContext.GamePlayer._0024vGD());
-			m_arenaBattleReportUIController.UpdateReportItemList(m_playerContext.GamePlayer._0024BGD().ToList());
+			m_arenaBattleReportUIController.UpdateArenaDefendRewardInfo(m_playerContext.GamePlayer._0024xHD());
+			m_arenaBattleReportUIController.UpdateReportItemList(m_playerContext.GamePlayer._0024DHD().ToList());
 		}
 	}
 
-	private void OnArenaAchievementButtonClick(UIControllerBase _1)
+	private void OnArenaAchievementButtonClick(UIControllerBase p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
-			List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024lxD(MissionType.MissionType_ArenaChallenge).ToList();
-			List<int> list2 = m_playerContext.GamePlayer._0024LxD().ToList();
-			m_arenaAchievementUIController.UpdateView(list, list2, MissionType.MissionType_ArenaChallenge);
+			List<ILBGamePlayerProcessingMissionBase> p2 = m_playerContext.GamePlayer._0024nyD(MissionType.MissionType_ArenaChallenge).ToList();
+			List<int> p3 = m_playerContext.GamePlayer._0024NyD().ToList();
+			m_arenaAchievementUIController.UpdateView(p2, p3, MissionType.MissionType_ArenaChallenge);
 		}
 	}
 
-	private void OnArenaRankButtonClick(UIControllerBase _1)
+	private void OnArenaRankButtonClick(UIControllerBase p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
 			if (!m_hasGotArenaIntegralRankList)
 			{
@@ -715,184 +715,184 @@ public class ArenaUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnArenaRefreshButtonClick(UIControllerBase _1)
+	private void OnArenaRefreshButtonClick(UIControllerBase p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
 			m_refreshTimer = 0f;
-			m_mainCtrl.ShowOrHideRefreshOpponentBox(ArenaPlayerInfo, _1: true);
+			m_mainCtrl.ShowOrHideRefreshOpponentBox(ArenaPlayerInfo, p2: true);
 		}
 	}
 
-	private void OnArenaSweepButtonClick(UIControllerBase _1)
+	private void OnArenaSweepButtonClick(UIControllerBase p1)
 	{
-		if (ArenaHelper._0024IDb())
+		if (ArenaHelper._0024oeb())
 		{
 			m_arenaSweepUIController.UpdateInfo(ArenaPlayerInfo);
 		}
 	}
 
-	private void OnArenaRefreshConfirmButtonClick(UIControllerBase _1)
+	private void OnArenaRefreshConfirmButtonClick(UIControllerBase p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
-			OnArenaFlushOpponentsReq(_1: false);
-			m_mainCtrl.ShowOrHideRefreshOpponentBox(null, _1: false);
+			OnArenaFlushOpponentsReq(p1: false);
+			m_mainCtrl.ShowOrHideRefreshOpponentBox(null, p2: false);
 		}
 	}
 
-	private void OnArenaRefreshCancelButtonClick(UIControllerBase _1)
+	private void OnArenaRefreshCancelButtonClick(UIControllerBase p1)
 	{
-		m_mainCtrl.ShowOrHideRefreshOpponentBox(null, _1: false);
+		m_mainCtrl.ShowOrHideRefreshOpponentBox(null, p2: false);
 	}
 
-	private void OnArenaDefendMapButtonClick(UIControllerBase _1)
+	private void OnArenaDefendMapButtonClick(UIControllerBase p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
-			m_arenaDefendMapUIController.UpdateDefendMapItemList(ArenaPlayerInfo, _1: true);
+			m_arenaDefendMapUIController.UpdateDefendMapItemList(ArenaPlayerInfo, p2: true);
 		}
 	}
 
-	private void OnArenaShopButtonClick(UIControllerBase _1)
+	private void OnArenaShopButtonClick(UIControllerBase p1)
 	{
 		WindowJump.JumpToStore(StoreId.StoreId_OldWorldClassic, 0, CurrentIntent);
 	}
 
-	private void OnArenaRewardButtonClick(UIControllerBase _1)
+	private void OnArenaRewardButtonClick(UIControllerBase p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
 			ArenaRewardUITask.StartUITask();
 		}
 	}
 
-	private void OnArenaAttackLeftOpponentButtonClick(UIControllerBase _1)
+	private void OnArenaAttackLeftOpponentButtonClick(UIControllerBase p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
 			m_curOpponenetPlayerIndex = 2;
 			OnArenaOpponentViewReq(m_curOpponenetPlayerIndex);
 		}
 	}
 
-	private void OnArenaAttackMysteryOpponentButtonClick(UIControllerBase _1)
+	private void OnArenaAttackMysteryOpponentButtonClick(UIControllerBase p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
 			m_curOpponenetPlayerIndex = 0;
 			OnArenaOpponentViewReq(m_curOpponenetPlayerIndex);
 		}
 	}
 
-	private void OnArenaAttackRightOpponentButtonClick(UIControllerBase _1)
+	private void OnArenaAttackRightOpponentButtonClick(UIControllerBase p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
 			m_curOpponenetPlayerIndex = 1;
 			OnArenaOpponentViewReq(m_curOpponenetPlayerIndex);
 		}
 	}
 
-	private void OnQuickCb(UIControllerBase _1)
+	private void OnQuickCb(UIControllerBase p1)
 	{
 		QuickEnterUITask.SetBelongUITask(this);
 	}
 
-	private void OnReportRevengeButtonClick(ulong _1)
+	private void OnReportRevengeButtonClick(ulong p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
-			if (!ArenaHelper._0024pDb())
+			if (!ArenaHelper._0024Ueb())
 			{
-				TryBuyArenaTicket(_1: false);
+				TryBuyArenaTicket(p1: false);
 				TipWindowUITask.ShowTipWindow(4510, TipWindowUITask.TipType.Normal);
 			}
 			else
 			{
-				m_curReportRevengeInstance = _1;
+				m_curReportRevengeInstance = p1;
 				OnArenaOpponentRevengeViewReq(m_curReportRevengeInstance);
 			}
 		}
 	}
 
-	private void OnReportShareButtonClick(ulong _1)
+	private void OnReportShareButtonClick(ulong p1)
 	{
-		if (!ArenaHelper._0024iDb())
+		if (!ArenaHelper._0024Neb())
 		{
 			return;
 		}
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaShareBattleRecordTimesDaily);
-		if (m_playerContext.GamePlayer._0024Jtd() < num)
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ArenaShareBattleRecordTimesDaily);
+		if (m_playerContext.GamePlayer._0024Lud() < num)
 		{
-			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaBattleReportShareMessage), num - m_playerContext.GamePlayer._0024Jtd()), () =>
+			MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ArenaBattleReportShareMessage), num - m_playerContext.GamePlayer._0024Lud()), () =>
 			{
-				StartSendShareBattleRecord(_1);
+				StartSendShareBattleRecord(p1);
 			}, null);
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaBattleReportShareTimesNotEnoughTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_ArenaBattleReportShareTimesNotEnoughTip));
 		}
 	}
 
-	private void OnReportReviewButtonClick(ArenaBattleReportInfo _1)
+	private void OnReportReviewButtonClick(ArenaBattleReportInfo p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
-			OnArenBattleReportPlayBackDataReq(_1);
+			OnArenBattleReportPlayBackDataReq(p1);
 		}
 	}
 
-	private void OnOpponentFormationCloseButtonClick(UIControllerBase _1)
+	private void OnOpponentFormationCloseButtonClick(UIControllerBase p1)
 	{
-		m_opponentFormationUIController.ShowOrHideOpponentUIPanel(_1: false);
+		m_opponentFormationUIController.ShowOrHideOpponentUIPanel(p1: false);
 		m_opponentFormation3DController.CloseOpponent3DInfoPanel();
 	}
 
-	private void OnAutoBattleButtonClick(UIControllerBase _1)
+	private void OnAutoBattleButtonClick(UIControllerBase p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
-			if (!ArenaHelper._0024pDb())
+			if (!ArenaHelper._0024Ueb())
 			{
-				TryBuyArenaTicket(_1: false);
+				TryBuyArenaTicket(p1: false);
 				TipWindowUITask.ShowTipWindow(4510, TipWindowUITask.TipType.Normal);
 			}
 			else if (m_isRevenge)
 			{
-				OnArenaOpponentRevengeReq(m_curReportRevengeInstance, _1: true);
+				OnArenaOpponentRevengeReq(m_curReportRevengeInstance, p2: true);
 			}
 			else
 			{
-				OnArenaOpponentAttackReq(_1: true);
+				OnArenaOpponentAttackReq(p1: true);
 			}
 		}
 	}
 
-	private void OnManualBattleButtonClick(UIControllerBase _1)
+	private void OnManualBattleButtonClick(UIControllerBase p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
-			if (!ArenaHelper._0024pDb())
+			if (!ArenaHelper._0024Ueb())
 			{
-				TryBuyArenaTicket(_1: false);
+				TryBuyArenaTicket(p1: false);
 				TipWindowUITask.ShowTipWindow(4510, TipWindowUITask.TipType.Normal);
 			}
 			else if (m_isRevenge)
 			{
-				OnArenaOpponentRevengeReq(m_curReportRevengeInstance, _1: false);
+				OnArenaOpponentRevengeReq(m_curReportRevengeInstance, p2: false);
 			}
 			else
 			{
-				OnArenaOpponentAttackReq(_1: false);
+				OnArenaOpponentAttackReq(p1: false);
 			}
 		}
 	}
 
-	private void OnDefendMapReplaceMapConfirmButtonClick(UIControllerBase _1)
+	private void OnDefendMapReplaceMapConfirmButtonClick(UIControllerBase p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
 			if (ArenaPlayerInfo.CurDefensiveBattleMapId != m_arenaDefendMapUIController.CurrentSelectMapId)
 			{
@@ -905,60 +905,60 @@ public class ArenaUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnDefendButtonClick(int _1)
+	private void OnDefendButtonClick(int p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
-			ArenaHelper._0024FDb(_1, UIManager.Instance.FindUITaskWithName(typeof(ArenaUITask).Name));
+			ArenaHelper._0024leb(p1, UIManager.Instance.FindUITaskWithName(typeof(ArenaUITask).Name));
 		}
 	}
 
-	private void OnDefendMapItemClick(int _1)
+	private void OnDefendMapItemClick(int p1)
 	{
-		if (m_playerContext.GamePlayer._0024Uzd(GameFunctionType.GameFunctionType_ArenaDefendMap, _1))
+		if (m_playerContext.GamePlayer._0024WaD(GameFunctionType.GameFunctionType_ArenaDefendMap, p1))
 		{
 			m_mainCtrl.UpdateRedPoint();
 		}
 	}
 
-	private void OnBuyCrystalButtonClick(UIControllerBase _1)
+	private void OnBuyCrystalButtonClick(UIControllerBase p1)
 	{
 		StoreUITask.StartUITask(StoreId.StoreId_Recharge);
 	}
 
-	private void OnBuyTicketButtonClick(UIControllerBase _1)
+	private void OnBuyTicketButtonClick(UIControllerBase p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
 			TryBuyArenaTicket();
 		}
 	}
 
-	private void OnComfirmBuyTicketButtonClick(UIControllerBase _1)
+	private void OnComfirmBuyTicketButtonClick(UIControllerBase p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
-			m_buyChallengeTicketUIController.ClosePanel(_1: true);
+			m_buyChallengeTicketUIController.ClosePanel(p1: true);
 			OnBuyChallengeTickReq();
 		}
 	}
 
-	private void OnDefendRewardButtonClick(UIControllerBase _1)
+	private void OnDefendRewardButtonClick(UIControllerBase p1)
 	{
-		if (ArenaHelper._0024iDb())
+		if (ArenaHelper._0024Neb())
 		{
 			OnGetDefendRewardReq();
 		}
 	}
 
-	private void OnArenaSweepExplainButtonClick(UIControllerBase _1)
+	private void OnArenaSweepExplainButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_ArenaSweep);
 	}
 
-	private void OnArenaSweepConfirmButtonClick(UIControllerBase _1)
+	private void OnArenaSweepConfirmButtonClick(UIControllerBase p1)
 	{
-		ArenaSweepUIController arenaSweepUIController = _1 as ArenaSweepUIController;
+		ArenaSweepUIController arenaSweepUIController = p1 as ArenaSweepUIController;
 		if (arenaSweepUIController != null && arenaSweepUIController.CanSweep)
 		{
 			OnArenaBattleSweepReq(arenaSweepUIController.ReportInstanceId);
@@ -968,9 +968,9 @@ public class ArenaUITask(string _1) : UITask(_1)
 	private void GetArenaPlayerInfo()
 	{
 		ArenaPlayerInfoGetNetTask arenaPlayerInfoGetNetTask = new ArenaPlayerInfoGetNetTask();
-		arenaPlayerInfoGetNetTask.EventOnStop += (Task task) =>
+		arenaPlayerInfoGetNetTask.EventOnStop += (Task p1) =>
 		{
-			if (!(task is ArenaPlayerInfoGetNetTask arenaPlayerInfoGetNetTask2))
+			if (!(p1 is ArenaPlayerInfoGetNetTask arenaPlayerInfoGetNetTask2))
 			{
 				Debug.LogError("ArenaPlayerInfoGetNetTask == null");
 			}
@@ -986,9 +986,9 @@ public class ArenaUITask(string _1) : UITask(_1)
 		arenaPlayerInfoGetNetTask.Start();
 	}
 
-	private void OnArenaOpponentViewReq(int _1)
+	private void OnArenaOpponentViewReq(int p1)
 	{
-		ArenaOpponentViewNetTask arenaOpponentViewNetTask = new ArenaOpponentViewNetTask(_1);
+		ArenaOpponentViewNetTask arenaOpponentViewNetTask = new ArenaOpponentViewNetTask(p1);
 		arenaOpponentViewNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is ArenaOpponentViewNetTask arenaOpponentViewNetTask2))
@@ -1012,14 +1012,14 @@ public class ArenaUITask(string _1) : UITask(_1)
 		arenaOpponentViewNetTask.Start();
 	}
 
-	private void OnArenaOpponentAttackReq(bool _1)
+	private void OnArenaOpponentAttackReq(bool p1)
 	{
 		if (m_charInsInfos.Count == 0)
 		{
 			Debug.LogError("[Arena] 对手阵容获取失败，不能开始战斗！");
 			return;
 		}
-		ArenaOpponentAttackReqNetTask arenaOpponentAttackReqNetTask = new ArenaOpponentAttackReqNetTask(_1);
+		ArenaOpponentAttackReqNetTask arenaOpponentAttackReqNetTask = new ArenaOpponentAttackReqNetTask(p1);
 		arenaOpponentAttackReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is ArenaOpponentAttackReqNetTask arenaOpponentAttackReqNetTask2))
@@ -1032,22 +1032,22 @@ public class ArenaUITask(string _1) : UITask(_1)
 			}
 			else if (arenaOpponentAttackReqNetTask2.Result == 0)
 			{
-				int num = m_playerContext.GamePlayer._0024IJd(0);
-				ConfigDataArenaBattleInfo configDataArenaBattleInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(num);
-				Singleton<BattleManager>.Instance.StartBattle(configDataArenaBattleInfo.BattleSceneId, false, true);
+				int p2 = m_playerContext.GamePlayer._0024KKd(0);
+				ConfigDataArenaBattleInfo configDataArenaBattleInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(p2);
+				Singleton<BattleManager>.Instance.StartBattle(configDataArenaBattleInfo.BattleSceneId, p2: false, p3: true);
 			}
 		};
 		arenaOpponentAttackReqNetTask.Start();
 	}
 
-	private void OnArenaOpponentRevengeReq(ulong _1, bool _1)
+	private void OnArenaOpponentRevengeReq(ulong p1, bool p2)
 	{
 		if (m_charInsInfos.Count == 0)
 		{
 			Debug.Log("[Arena] 复仇对手阵容初始化失败，不能开始战斗！");
 			return;
 		}
-		ArenaOpponentRevengeReqNetTask arenaOpponentRevengeReqNetTask = new ArenaOpponentRevengeReqNetTask(_1, _1);
+		ArenaOpponentRevengeReqNetTask arenaOpponentRevengeReqNetTask = new ArenaOpponentRevengeReqNetTask(p1, p2);
 		arenaOpponentRevengeReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is ArenaOpponentRevengeReqNetTask arenaOpponentRevengeReqNetTask2))
@@ -1060,9 +1060,9 @@ public class ArenaUITask(string _1) : UITask(_1)
 			}
 			else if (arenaOpponentRevengeReqNetTask2.Result == 0)
 			{
-				int num = m_playerContext.GamePlayer._0024IJd(0);
-				ConfigDataArenaBattleInfo configDataArenaBattleInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(num);
-				Singleton<BattleManager>.Instance.StartBattle(configDataArenaBattleInfo.BattleSceneId, false, true);
+				int p3 = m_playerContext.GamePlayer._0024KKd(0);
+				ConfigDataArenaBattleInfo configDataArenaBattleInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(p3);
+				Singleton<BattleManager>.Instance.StartBattle(configDataArenaBattleInfo.BattleSceneId, p2: false, p3: true);
 			}
 		};
 		arenaOpponentRevengeReqNetTask.Start();
@@ -1071,9 +1071,9 @@ public class ArenaUITask(string _1) : UITask(_1)
 	private void OnArenaRankListReq()
 	{
 		ArenaRankListReqNetTask arenaRankListReqNetTask = new ArenaRankListReqNetTask();
-		arenaRankListReqNetTask.EventOnStop += (Task task) =>
+		arenaRankListReqNetTask.EventOnStop += (Task p1) =>
 		{
-			if (!(task is ArenaRankListReqNetTask arenaRankListReqNetTask2))
+			if (!(p1 is ArenaRankListReqNetTask arenaRankListReqNetTask2))
 			{
 				Debug.LogError("ArenaRankListReqNetTask == null");
 			}
@@ -1093,9 +1093,9 @@ public class ArenaUITask(string _1) : UITask(_1)
 	private void OnArenaReportListReq()
 	{
 		ArenaReportListReqNetTask arenaReportListReqNetTask = new ArenaReportListReqNetTask();
-		arenaReportListReqNetTask.EventOnStop += (Task task) =>
+		arenaReportListReqNetTask.EventOnStop += (Task p1) =>
 		{
-			if (!(task is ArenaReportListReqNetTask arenaReportListReqNetTask2))
+			if (!(p1 is ArenaReportListReqNetTask arenaReportListReqNetTask2))
 			{
 				Debug.LogError("ArenaReportListReqNetTask == null");
 			}
@@ -1106,16 +1106,16 @@ public class ArenaUITask(string _1) : UITask(_1)
 			else if (arenaReportListReqNetTask2.Result == 0)
 			{
 				m_hasGotBattleReportList = true;
-				m_arenaBattleReportUIController.UpdateArenaDefendRewardInfo(m_playerContext.GamePlayer._0024vGD());
-				m_arenaBattleReportUIController.UpdateReportItemList(m_playerContext.GamePlayer._0024BGD().ToList());
+				m_arenaBattleReportUIController.UpdateArenaDefendRewardInfo(m_playerContext.GamePlayer._0024xHD());
+				m_arenaBattleReportUIController.UpdateReportItemList(m_playerContext.GamePlayer._0024DHD().ToList());
 			}
 		};
 		arenaReportListReqNetTask.Start();
 	}
 
-	private void OnArenaFlushOpponentsReq(bool _1)
+	private void OnArenaFlushOpponentsReq(bool p1)
 	{
-		ArenaFlushOpponentsReqNetTask arenaFlushOpponentsReqNetTask = new ArenaFlushOpponentsReqNetTask(_1);
+		ArenaFlushOpponentsReqNetTask arenaFlushOpponentsReqNetTask = new ArenaFlushOpponentsReqNetTask(p1);
 		arenaFlushOpponentsReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is ArenaFlushOpponentsReqNetTask arenaFlushOpponentsReqNetTask2))
@@ -1135,9 +1135,9 @@ public class ArenaUITask(string _1) : UITask(_1)
 		arenaFlushOpponentsReqNetTask.Start();
 	}
 
-	private void OnArenaOpponentRevengeViewReq(ulong _1)
+	private void OnArenaOpponentRevengeViewReq(ulong p1)
 	{
-		ArenaOpponentRevengeViewNetTask arenaOpponentRevengeViewNetTask = new ArenaOpponentRevengeViewNetTask(_1);
+		ArenaOpponentRevengeViewNetTask arenaOpponentRevengeViewNetTask = new ArenaOpponentRevengeViewNetTask(p1);
 		arenaOpponentRevengeViewNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is ArenaOpponentRevengeViewNetTask arenaOpponentRevengeViewNetTask2))
@@ -1162,9 +1162,9 @@ public class ArenaUITask(string _1) : UITask(_1)
 		arenaOpponentRevengeViewNetTask.Start();
 	}
 
-	private void OnArenBattleReportPlayBackDataReq(ArenaBattleReportInfo _1)
+	private void OnArenBattleReportPlayBackDataReq(ArenaBattleReportInfo p1)
 	{
-		ArenaBattleReportPlayBackDataReqNetTask arenaBattleReportPlayBackDataReqNetTask = new ArenaBattleReportPlayBackDataReqNetTask(_1.InstanceId);
+		ArenaBattleReportPlayBackDataReqNetTask arenaBattleReportPlayBackDataReqNetTask = new ArenaBattleReportPlayBackDataReqNetTask(p1.InstanceId);
 		arenaBattleReportPlayBackDataReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is ArenaBattleReportPlayBackDataReqNetTask arenaBattleReportPlayBackDataReqNetTask2))
@@ -1177,7 +1177,7 @@ public class ArenaUITask(string _1) : UITask(_1)
 			}
 			else if (arenaBattleReportPlayBackDataReqNetTask2.Result == 0)
 			{
-				ArenaHelper._0024EDb(arenaBattleReportPlayBackDataReqNetTask2.Report, _1: true);
+				ArenaHelper._0024keb(arenaBattleReportPlayBackDataReqNetTask2.Report, p2: true);
 			}
 		};
 		arenaBattleReportPlayBackDataReqNetTask.Start();
@@ -1186,9 +1186,9 @@ public class ArenaUITask(string _1) : UITask(_1)
 	private void OnBuyChallengeTickReq()
 	{
 		BuyChallengeTicketReqNetTask buyChallengeTicketReqNetTask = new BuyChallengeTicketReqNetTask();
-		buyChallengeTicketReqNetTask.EventOnStop += (Task task) =>
+		buyChallengeTicketReqNetTask.EventOnStop += (Task p1) =>
 		{
-			if (!(task is BuyChallengeTicketReqNetTask buyChallengeTicketReqNetTask2))
+			if (!(p1 is BuyChallengeTicketReqNetTask buyChallengeTicketReqNetTask2))
 			{
 				Debug.LogError("BuyChallengeTicketReqNetTask == null");
 			}
@@ -1204,9 +1204,9 @@ public class ArenaUITask(string _1) : UITask(_1)
 		buyChallengeTicketReqNetTask.Start();
 	}
 
-	private void SelectDefendBattleMapReq(int _1)
+	private void SelectDefendBattleMapReq(int p1)
 	{
-		SelectDefendBattleMapReqNetTask selectDefendBattleMapReqNetTask = new SelectDefendBattleMapReqNetTask(_1);
+		SelectDefendBattleMapReqNetTask selectDefendBattleMapReqNetTask = new SelectDefendBattleMapReqNetTask(p1);
 		selectDefendBattleMapReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is SelectDefendBattleMapReqNetTask selectDefendBattleMapReqNetTask2))
@@ -1220,7 +1220,7 @@ public class ArenaUITask(string _1) : UITask(_1)
 			else if (selectDefendBattleMapReqNetTask2.Result == 0)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SaveArenaDefendMapSucceed);
-				m_arenaDefendMapUIController.UpdateDefendMapItemList(ArenaPlayerInfo, _1: false);
+				m_arenaDefendMapUIController.UpdateDefendMapItemList(ArenaPlayerInfo, p2: false);
 			}
 		};
 		selectDefendBattleMapReqNetTask.Start();
@@ -1229,9 +1229,9 @@ public class ArenaUITask(string _1) : UITask(_1)
 	private void OnGetDefendRewardReq()
 	{
 		DefendRewardReqNetTask defendRewardReqNetTask = new DefendRewardReqNetTask();
-		defendRewardReqNetTask.EventOnStop += (Task task) =>
+		defendRewardReqNetTask.EventOnStop += (Task p1) =>
 		{
-			if (!(task is DefendRewardReqNetTask defendRewardReqNetTask2))
+			if (!(p1 is DefendRewardReqNetTask defendRewardReqNetTask2))
 			{
 				Debug.LogError("DefendRewardReqNetTask == null");
 			}
@@ -1249,13 +1249,13 @@ public class ArenaUITask(string _1) : UITask(_1)
 		defendRewardReqNetTask.Start();
 	}
 
-	private void StartSendShareBattleRecord(ulong _1)
+	private void StartSendShareBattleRecord(ulong p1)
 	{
-		if (!ArenaHelper._0024iDb())
+		if (!ArenaHelper._0024Neb())
 		{
 			return;
 		}
-		ArenaSendShareBattleRecordReqNetTask arenaSendShareBattleRecordReqNetTask = new ArenaSendShareBattleRecordReqNetTask(_1, 0);
+		ArenaSendShareBattleRecordReqNetTask arenaSendShareBattleRecordReqNetTask = new ArenaSendShareBattleRecordReqNetTask(p1, 0);
 		arenaSendShareBattleRecordReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is ArenaSendShareBattleRecordReqNetTask arenaSendShareBattleRecordReqNetTask2))
@@ -1268,24 +1268,24 @@ public class ArenaUITask(string _1) : UITask(_1)
 			}
 			else if (arenaSendShareBattleRecordReqNetTask2.Result == 0)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaBattleReportShareSuccess));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_ArenaBattleReportShareSuccess));
 			}
 		};
 		arenaSendShareBattleRecordReqNetTask.Start();
 	}
 
-	private void EventOnGetAchievementReward(int _1)
+	private void EventOnGetAchievementReward(int p1)
 	{
-		if (!ArenaHelper._0024iDb())
+		if (!ArenaHelper._0024Neb())
 		{
 			return;
 		}
-		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_MissionLock, _1, false))
+		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_MissionLock, p1, p3: false))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_GMTMissionLockTip);
 			return;
 		}
-		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(_1);
+		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(p1);
 		missionCompletedConfirmReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2))
@@ -1299,18 +1299,18 @@ public class ArenaUITask(string _1) : UITask(_1)
 			else if (missionCompletedConfirmReqNetTask2.Result == 0)
 			{
 				m_mainCtrl.UpdateRedPoint();
-				List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024lxD(MissionType.MissionType_ArenaChallenge).ToList();
-				List<int> list2 = m_playerContext.GamePlayer._0024LxD().ToList();
-				m_arenaAchievementUIController.UpdateView(list, list2, MissionType.MissionType_ArenaChallenge);
+				List<ILBGamePlayerProcessingMissionBase> p2 = m_playerContext.GamePlayer._0024nyD(MissionType.MissionType_ArenaChallenge).ToList();
+				List<int> p3 = m_playerContext.GamePlayer._0024NyD().ToList();
+				m_arenaAchievementUIController.UpdateView(p2, p3, MissionType.MissionType_ArenaChallenge);
 				ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask2.Rewards);
 			}
 		};
 		missionCompletedConfirmReqNetTask.Start();
 	}
 
-	private void EventOnGetMapDefendAchievementReward(int _1, int _1)
+	private void EventOnGetMapDefendAchievementReward(int p1, int p2)
 	{
-		ArenaDefendAchievementRewardReqNetTask arenaDefendAchievementRewardReqNetTask = new ArenaDefendAchievementRewardReqNetTask(_1);
+		ArenaDefendAchievementRewardReqNetTask arenaDefendAchievementRewardReqNetTask = new ArenaDefendAchievementRewardReqNetTask(p2);
 		arenaDefendAchievementRewardReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is ArenaDefendAchievementRewardReqNetTask arenaDefendAchievementRewardReqNetTask2))
@@ -1323,7 +1323,7 @@ public class ArenaUITask(string _1) : UITask(_1)
 			}
 			else if (arenaDefendAchievementRewardReqNetTask2.Result == 0)
 			{
-				m_arenaDefendMapUIController.UpdateDefendMapItemList(ArenaPlayerInfo, _1: false);
+				m_arenaDefendMapUIController.UpdateDefendMapItemList(ArenaPlayerInfo, p2: false);
 				m_mainCtrl.UpdateRedPoint();
 				ShowRewardUITask.StartUITask(arenaDefendAchievementRewardReqNetTask2.Rewards);
 			}
@@ -1331,12 +1331,12 @@ public class ArenaUITask(string _1) : UITask(_1)
 		arenaDefendAchievementRewardReqNetTask.Start();
 	}
 
-	private void OnArenaBattleSweepReq(ulong _1)
+	private void OnArenaBattleSweepReq(ulong p1)
 	{
 		BattleResultDataCollection collection = new BattleResultDataCollection();
 		collection.Init();
 		collection.CollectFromGamePlayer();
-		ArenaBattleSweepReqNetTask arenaBattleSweepReqNetTask = new ArenaBattleSweepReqNetTask(_1);
+		ArenaBattleSweepReqNetTask arenaBattleSweepReqNetTask = new ArenaBattleSweepReqNetTask(p1);
 		arenaBattleSweepReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is ArenaBattleSweepReqNetTask arenaBattleSweepReqNetTask2)
@@ -1367,7 +1367,7 @@ public class ArenaUITask(string _1) : UITask(_1)
 
 	private void EventOnInitArenaSeasonNtf()
 	{
-		m_playerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_ArenaDefendMap);
+		m_playerContext.GamePlayer._0024yaD(GameFunctionType.GameFunctionType_ArenaDefendMap);
 		UpdateActorInfo();
 		m_arenaIntegralRankUIController.UpdateStaticItemInfo();
 		if (m_arenaIntegralRankUIController.IsEnable)
@@ -1376,26 +1376,26 @@ public class ArenaUITask(string _1) : UITask(_1)
 		}
 		if (m_arenaDefendMapUIController.IsEnable)
 		{
-			m_arenaDefendMapUIController.UpdateDefendMapItemList(ArenaPlayerInfo, _1: false);
+			m_arenaDefendMapUIController.UpdateDefendMapItemList(ArenaPlayerInfo, p2: false);
 		}
 		if (m_arenaBattleReportUIController.IsEnable)
 		{
-			m_arenaBattleReportUIController.UpdateArenaDefendRewardInfo(m_playerContext.GamePlayer._0024vGD());
-			m_arenaBattleReportUIController.UpdateReportItemList(m_playerContext.GamePlayer._0024BGD().ToList());
+			m_arenaBattleReportUIController.UpdateArenaDefendRewardInfo(m_playerContext.GamePlayer._0024xHD());
+			m_arenaBattleReportUIController.UpdateReportItemList(m_playerContext.GamePlayer._0024DHD().ToList());
 		}
 		if (m_mainCtrl != null)
 		{
 			m_mainCtrl.UpdateOpponentListInfo(ArenaPlayerInfo.Opponents);
-			m_mainCtrl.ShowOrHideRefreshOpponentBox(ArenaPlayerInfo, _1: false);
+			m_mainCtrl.ShowOrHideRefreshOpponentBox(ArenaPlayerInfo, p2: false);
 			m_mainCtrl.UpdateRedPoint();
 		}
 	}
 
-	private void EventOnArenaReceiveLevelReward(int _1, int _1, List<BagItem> _1)
+	private void EventOnArenaReceiveLevelReward(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 != 0)
+		if (p2 != 0)
 		{
-			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_ArenaDefendMap, _1);
+			m_playerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_ArenaDefendMap, p2);
 		}
 		m_mainCtrl.UpdateRedPoint();
 	}

@@ -190,20 +190,20 @@ public sealed class DiceRollAck : IMessage<DiceRollAck>, IMessage, IEquatable<Di
 	}
 
 	[DebuggerNonUserCode]
-	public DiceRollAck(DiceRollAck _1)
+	public DiceRollAck(DiceRollAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		ActivityId_ = _1.ActivityId_;
-		IsTen_ = _1.IsTen_;
-		StopSlot_ = _1.StopSlot_;
-		DiceRound_ = _1.DiceRound_;
-		LuckyValue_ = _1.LuckyValue_;
-		RollNum_ = _1.RollNum_;
-		IsLucky_ = _1.IsLucky_;
-		Rewards_ = _1.Rewards_.Clone();
-		RewardTicks_ = _1.RewardTicks_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		ActivityId_ = p1.ActivityId_;
+		IsTen_ = p1.IsTen_;
+		StopSlot_ = p1.StopSlot_;
+		DiceRound_ = p1.DiceRound_;
+		LuckyValue_ = p1.LuckyValue_;
+		RollNum_ = p1.RollNum_;
+		IsLucky_ = p1.IsLucky_;
+		Rewards_ = p1.Rewards_.Clone();
+		RewardTicks_ = p1.RewardTicks_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -213,63 +213,63 @@ public sealed class DiceRollAck : IMessage<DiceRollAck>, IMessage, IEquatable<Di
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as DiceRollAck);
+		return Equals(p1 as DiceRollAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(DiceRollAck _1)
+	public bool Equals(DiceRollAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (IsTen != _1.IsTen)
+		if (IsTen != p1.IsTen)
 		{
 			return false;
 		}
-		if (StopSlot != _1.StopSlot)
+		if (StopSlot != p1.StopSlot)
 		{
 			return false;
 		}
-		if (DiceRound != _1.DiceRound)
+		if (DiceRound != p1.DiceRound)
 		{
 			return false;
 		}
-		if (LuckyValue != _1.LuckyValue)
+		if (LuckyValue != p1.LuckyValue)
 		{
 			return false;
 		}
-		if (RollNum != _1.RollNum)
+		if (RollNum != p1.RollNum)
 		{
 			return false;
 		}
-		if (IsLucky != _1.IsLucky)
+		if (IsLucky != p1.IsLucky)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		if (RewardTicks != _1.RewardTicks)
+		if (RewardTicks != p1.RewardTicks)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -327,57 +327,57 @@ public sealed class DiceRollAck : IMessage<DiceRollAck>, IMessage, IEquatable<Di
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ActivityId);
 		}
 		if (IsTen)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsTen);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsTen);
 		}
 		if (StopSlot != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(StopSlot);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(StopSlot);
 		}
 		if (DiceRound != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DiceRound);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DiceRound);
 		}
 		if (LuckyValue != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(LuckyValue);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(LuckyValue);
 		}
 		if (RollNum != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(RollNum);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(RollNum);
 		}
 		if (IsLucky)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(IsLucky);
+			p1.WriteRawTag(64);
+			p1.WriteBool(IsLucky);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
 		if (RewardTicks != 0L)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt64(RewardTicks);
+			p1.WriteRawTag(80);
+			p1.WriteInt64(RewardTicks);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -430,91 +430,91 @@ public sealed class DiceRollAck : IMessage<DiceRollAck>, IMessage, IEquatable<Di
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(DiceRollAck _1)
+	public void MergeFrom(DiceRollAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.ActivityId != 0)
+			if (p1.ActivityId != 0)
 			{
-				ActivityId = _1.ActivityId;
+				ActivityId = p1.ActivityId;
 			}
-			if (_1.IsTen)
+			if (p1.IsTen)
 			{
-				IsTen = _1.IsTen;
+				IsTen = p1.IsTen;
 			}
-			if (_1.StopSlot != 0)
+			if (p1.StopSlot != 0)
 			{
-				StopSlot = _1.StopSlot;
+				StopSlot = p1.StopSlot;
 			}
-			if (_1.DiceRound != 0)
+			if (p1.DiceRound != 0)
 			{
-				DiceRound = _1.DiceRound;
+				DiceRound = p1.DiceRound;
 			}
-			if (_1.LuckyValue != 0)
+			if (p1.LuckyValue != 0)
 			{
-				LuckyValue = _1.LuckyValue;
+				LuckyValue = p1.LuckyValue;
 			}
-			if (_1.RollNum != 0)
+			if (p1.RollNum != 0)
 			{
-				RollNum = _1.RollNum;
+				RollNum = p1.RollNum;
 			}
-			if (_1.IsLucky)
+			if (p1.IsLucky)
 			{
-				IsLucky = _1.IsLucky;
+				IsLucky = p1.IsLucky;
 			}
-			Rewards_.Add(_1.Rewards_);
-			if (_1.RewardTicks != 0L)
+			Rewards_.Add(p1.Rewards_);
+			if (p1.RewardTicks != 0L)
 			{
-				RewardTicks = _1.RewardTicks;
+				RewardTicks = p1.RewardTicks;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 24u:
-				IsTen = _1.ReadBool();
+				IsTen = p1.ReadBool();
 				break;
 			case 32u:
-				StopSlot = _1.ReadInt32();
+				StopSlot = p1.ReadInt32();
 				break;
 			case 40u:
-				DiceRound = _1.ReadInt32();
+				DiceRound = p1.ReadInt32();
 				break;
 			case 48u:
-				LuckyValue = _1.ReadInt32();
+				LuckyValue = p1.ReadInt32();
 				break;
 			case 56u:
-				RollNum = _1.ReadInt32();
+				RollNum = p1.ReadInt32();
 				break;
 			case 64u:
-				IsLucky = _1.ReadBool();
+				IsLucky = p1.ReadBool();
 				break;
 			case 74u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			case 80u:
-				RewardTicks = _1.ReadInt64();
+				RewardTicks = p1.ReadInt64();
 				break;
 			}
 		}

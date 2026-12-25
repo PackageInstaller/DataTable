@@ -4,13 +4,13 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerFaBaoChallengeBase
 {
-	bool _0024rSD(int _1, int _1, out int _1);
+	bool _0024tTD(int p1, int p2, out int p3);
 
-	void _0024RSD(int _1, int _1);
+	void _0024TTD(int p1, int p2);
 
-	void _0024sSD(int _1, int _1, List<int> _1, List<int> _1);
+	void _0024uTD(int p1, int p2, List<int> p3, List<int> p4);
 
-	int _0024SSD(int _1);
+	int _0024UTD(int p1);
 
-	FaBaoChallengeDifficultyInfo _0024tSD(int _1);
+	FaBaoChallengeDifficultyInfo _0024vTD(int p1);
 }

@@ -28,11 +28,11 @@ public class GuildRecruitUIController : UIControllerBase
 		m_okBtn.OnClick.AddListener(OnOKBtnClick);
 	}
 
-	public void Show(int _1, Action _1)
+	public void Show(int p1, Action p2)
 	{
 		m_stateCtrl.SetToUIStateExtra("Show");
-		m_okCallBack = _1;
-		m_numTxt.text = _1.ToString();
+		m_okCallBack = p2;
+		m_numTxt.text = p1.ToString();
 	}
 
 	private void OnCancelBtnClick()

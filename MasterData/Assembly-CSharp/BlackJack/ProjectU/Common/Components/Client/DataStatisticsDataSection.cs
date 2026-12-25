@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class DataStatisticsDataSection : DataStatisticsDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
-		DataStatisticsDataSectionNtf dataStatisticsDataSectionNtf = _1 as DataStatisticsDataSectionNtf;
-		_0024Kcb((ushort)dataStatisticsDataSectionNtf.Version, (ushort)dataStatisticsDataSectionNtf.Version);
+		DataStatisticsDataSectionNtf dataStatisticsDataSectionNtf = p1 as DataStatisticsDataSectionNtf;
+		_0024PCb((ushort)dataStatisticsDataSectionNtf.Version, (ushort)dataStatisticsDataSectionNtf.Version);
 		ClearInitedData();
 		foreach (ProStatisticalData data in dataStatisticsDataSectionNtf.Datas)
 		{

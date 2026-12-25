@@ -8,8 +8,8 @@ public class ActionProcessMorphAnimationQueue : ActionProcess
 
 	public string m_eventStr;
 
-	public ActionProcessMorphAnimationQueue(int _1)
-		: base(_1)
+	public ActionProcessMorphAnimationQueue(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_MorphAnimationQueue;
 	}

@@ -95,13 +95,13 @@ public sealed class ConfigDataSouShenCardMixInfo : IMessage<ConfigDataSouShenCar
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenCardMixInfo(ConfigDataSouShenCardMixInfo _1)
+	public ConfigDataSouShenCardMixInfo(ConfigDataSouShenCardMixInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CardIds_ = _1.CardIds_.Clone();
-		MixedCardId_ = _1.MixedCardId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CardIds_ = p1.CardIds_.Clone();
+		MixedCardId_ = p1.MixedCardId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -111,35 +111,35 @@ public sealed class ConfigDataSouShenCardMixInfo : IMessage<ConfigDataSouShenCar
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenCardMixInfo);
+		return Equals(p1 as ConfigDataSouShenCardMixInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenCardMixInfo _1)
+	public bool Equals(ConfigDataSouShenCardMixInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!CardIds_.Equals(_1.CardIds_))
+		if (!CardIds_.Equals(p1.CardIds_))
 		{
 			return false;
 		}
-		if (MixedCardId != _1.MixedCardId)
+		if (MixedCardId != p1.MixedCardId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -169,22 +169,22 @@ public sealed class ConfigDataSouShenCardMixInfo : IMessage<ConfigDataSouShenCar
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		CardIds_.WriteTo(_1, _repeated_CardIds_codec);
+		CardIds_.WriteTo(p1, _repeated_CardIds_codec);
 		if (MixedCardId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MixedCardId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MixedCardId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -209,20 +209,20 @@ public sealed class ConfigDataSouShenCardMixInfo : IMessage<ConfigDataSouShenCar
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenCardMixInfo _1)
+	public void MergeFrom(ConfigDataSouShenCardMixInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (CardIds_ == CommonFields.DefaultInts)
 		{
 			CardIds_ = CommonFields.TempInts;
-			CardIds_.Add(_1.CardIds_);
+			CardIds_.Add(p1.CardIds_);
 			if (CardIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -234,35 +234,35 @@ public sealed class ConfigDataSouShenCardMixInfo : IMessage<ConfigDataSouShenCar
 		}
 		else
 		{
-			CardIds_.Add(_1.CardIds_);
+			CardIds_.Add(p1.CardIds_);
 		}
-		if (_1.MixedCardId != 0)
+		if (p1.MixedCardId != 0)
 		{
-			MixedCardId = _1.MixedCardId;
+			MixedCardId = p1.MixedCardId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (CardIds_ == CommonFields.DefaultInts)
 				{
 					CardIds_ = CommonFields.TempInts;
-					CardIds_.AddEntriesFrom(_1, _repeated_CardIds_codec);
+					CardIds_.AddEntriesFrom(p1, _repeated_CardIds_codec);
 					if (CardIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -274,11 +274,11 @@ public sealed class ConfigDataSouShenCardMixInfo : IMessage<ConfigDataSouShenCar
 				}
 				else
 				{
-					CardIds_.AddEntriesFrom(_1, _repeated_CardIds_codec);
+					CardIds_.AddEntriesFrom(p1, _repeated_CardIds_codec);
 				}
 				break;
 			case 32u:
-				MixedCardId = _1.ReadInt32();
+				MixedCardId = p1.ReadInt32();
 				break;
 			}
 		}

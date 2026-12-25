@@ -12,15 +12,15 @@ public class SBSectMoraleLevelGroupUI : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_mainUIState;
 
-	public void RefreshUI(int _1)
+	public void RefreshUI(int p1)
 	{
-		if (_1 < 0)
+		if (p1 < 0)
 		{
-			m_forceText.text = $"{_1.ToString()}";
+			m_forceText.text = $"{p1.ToString()}";
 		}
 		else
 		{
-			m_forceText.text = $"+{_1.ToString()}";
+			m_forceText.text = $"+{p1.ToString()}";
 		}
 	}
 }

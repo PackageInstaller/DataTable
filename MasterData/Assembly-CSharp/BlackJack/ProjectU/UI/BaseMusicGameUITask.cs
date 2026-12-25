@@ -13,7 +13,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
+public abstract class BaseMusicGameUITask(string p1) : UITask(p1)
 {
 	public MusicGameUIController m_uiCtrl;
 
@@ -68,12 +68,12 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 
 	public MusicGameScoreManager m_scoreMgr = new MusicGameScoreManager();
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		Debug.Log(_1 ? $"<color=#FF3535>{_1}</color>" : _1);
+		Debug.Log(p2 ? $"<color=#FF3535>{p1}</color>" : p1);
 	}
 
-	public static void LogJson(object _1, bool _1 = false)
+	public static void LogJson(object p1, bool p2 = false)
 	{
 	}
 
@@ -83,27 +83,27 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 
 	public abstract string GetTitleText();
 
-	public abstract bool IsSongUnlock(int _1);
+	public abstract bool IsSongUnlock(int p1);
 
-	public abstract int GetEasySongHighestScore(MusicalSongType _1, out ConfigDataMusicalSongInfo _1);
+	public abstract int GetEasySongHighestScore(MusicalSongType p1, out ConfigDataMusicalSongInfo p2);
 
-	public abstract int GetHardSongHighestScore(MusicalSongType _1, out ConfigDataMusicalSongInfo _1);
+	public abstract int GetHardSongHighestScore(MusicalSongType p1, out ConfigDataMusicalSongInfo p2);
 
-	protected abstract bool CheckOnCardClick(SpringMusicCardController _1);
+	protected abstract bool CheckOnCardClick(SpringMusicCardController p1);
 
 	public abstract List<ConfigDataMusicalSongInfo> GetAllSongInfosForShow();
 
 	public abstract void RefreshRedPoint();
 
-	public abstract void MarkRedPointsAsRead(List<int> _1);
+	public abstract void MarkRedPointsAsRead(List<int> p1);
 
-	public abstract void HandleCompleteNetTask(MusicalEvaluateType _1);
+	public abstract void HandleCompleteNetTask(MusicalEvaluateType p1);
 
-	public abstract void HandleGuideScript(GuideObjectBinder _1);
+	public abstract void HandleGuideScript(GuideObjectBinder p1);
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1);
+		InitData(p1);
 		MusicGameHelper.TheoreticalMaxScoreCache.Clear();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
@@ -112,7 +112,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.MusicGame);
 			Log("OnStart LockTeamInvite by MusicGame");
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -137,9 +137,9 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1);
+		InitData(p1);
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		if (CommonUITask.Instance != null)
@@ -147,7 +147,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.MusicGame);
 			Log("OnResume LockTeamInvite by MusicGame");
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -197,20 +197,20 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 			m_scoreMgr.OnScoreChanged += m_uiCtrl.SetScoreText;
 			m_scoreMgr.OnEvaluateChanged += OnEventEvaluateChanged;
 			EventTriggerListener eventTriggerListener = EventTriggerListener.Get(m_uiCtrl.m_btnLeftArea.gameObject);
-			eventTriggerListener.onDown = delegate
+			eventTriggerListener.onDown = (GameObject p1) =>
 			{
 				OnLeftAreaPointerDown();
 			};
-			eventTriggerListener.onUp = delegate
+			eventTriggerListener.onUp = (GameObject p1) =>
 			{
 				OnLeftAreaPointerUp();
 			};
 			EventTriggerListener eventTriggerListener2 = EventTriggerListener.Get(m_uiCtrl.m_btnRightArea.gameObject);
-			eventTriggerListener2.onDown = delegate
+			eventTriggerListener2.onDown = (GameObject p1) =>
 			{
 				OnRightAreaPointerDown();
 			};
-			eventTriggerListener2.onUp = delegate
+			eventTriggerListener2.onUp = (GameObject p1) =>
 			{
 				OnRightAreaPointerUp();
 			};
@@ -232,7 +232,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		m_playerContext.EventOnGameServerDisconnected += OnGameSetverDisconnected;
 		m_playerContext.EventOnApplicationNotFocusNtf += OnApplicationNotFocus;
 		m_playerContext.EventOnApplicationFocusNtf += OnApplicationFocus;
-		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnect);
+		Singleton<EventManager>.Instance._0024wob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnect);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -241,7 +241,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		m_playerContext.EventOnGameServerDisconnected -= OnGameSetverDisconnected;
 		m_playerContext.EventOnApplicationNotFocusNtf -= OnApplicationNotFocus;
 		m_playerContext.EventOnApplicationFocusNtf -= OnApplicationFocus;
-		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnect);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnect);
 		if ((bool)m_uiCtrl)
 		{
 			m_scoreMgr.OnComboChanged -= m_uiCtrl.TryShowComboTips;
@@ -262,7 +262,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			SwitchPanel(m_curPanel, _1: true);
+			SwitchPanel(m_curPanel, p2: true);
 		}
 	}
 
@@ -330,21 +330,21 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 	{
 	}
 
-	public void OnAutoGame(bool _1)
+	public void OnAutoGame(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			OnLeftAreaPointerUp();
 			OnRightAreaPointerUp();
 		}
 	}
 
-	public void OnExplainButtonClick(UIControllerBase _1)
+	public void OnExplainButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GetGameFunctionType());
 	}
 
-	public void OnBackButtonClick(UIControllerBase _1)
+	public void OnBackButtonClick(UIControllerBase p1)
 	{
 		if (m_curPanel == eMusicGamePanelType.SelectionPanel)
 		{
@@ -364,19 +364,19 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		}
 	}
 
-	public void OnEasyButtonClick(UIControllerBase _1)
+	public void OnEasyButtonClick(UIControllerBase p1)
 	{
 		m_curDifficulty = MusicalDifficultyType.MusicalDifficultyType_Easy;
 		RefreshPanel(m_curPanel);
 	}
 
-	public void OnHardButtonClick(UIControllerBase _1)
+	public void OnHardButtonClick(UIControllerBase p1)
 	{
 		m_curDifficulty = MusicalDifficultyType.MusicalDifficultyType_Hard;
 		RefreshPanel(m_curPanel);
 	}
 
-	public void OnAchievementButtonClick(UIControllerBase _1)
+	public void OnAchievementButtonClick(UIControllerBase p1)
 	{
 		CommonActivityAchievementUITask.StartUITask(m_currIntent, GetAchievementType(), RefreshRedPoint, RefreshRedPoint);
 	}
@@ -388,7 +388,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 			m_isLeftAreaPointerDown = true;
 			if (m_gameState == eMusicGameState.Running)
 			{
-				OnAreaPointerDown(_1: true);
+				OnAreaPointerDown(p1: true);
 			}
 		}
 	}
@@ -400,15 +400,15 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 			m_isRightAreaPointerDown = true;
 			if (m_gameState == eMusicGameState.Running)
 			{
-				OnAreaPointerDown(_1: false);
+				OnAreaPointerDown(p1: false);
 			}
 		}
 	}
 
-	public void OnAreaPointerDown(bool _1)
+	public void OnAreaPointerDown(bool p1)
 	{
-		MusicalNoteMediator musicalNoteMediator = FindNearestMusicalNote(_1);
-		if (_1)
+		MusicalNoteMediator musicalNoteMediator = FindNearestMusicalNote(p1);
+		if (p1)
 		{
 			m_pointerDownTargetLeft = musicalNoteMediator;
 		}
@@ -422,7 +422,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		}
 		MusicalNoteType musicalNoteType = musicalNoteMediator.noteInfo.GetMusicalNoteType();
 		bool flag = MusicGameHelper.IsHitMusicalNote(musicalNoteType);
-		if ((!CheckLocation(musicalNoteType, _1) && musicalNoteType != MusicalNoteType.MusicalNoteType_Pair && !flag) || !CheckIsInCheckRange(musicalNoteMediator))
+		if ((!CheckLocation(musicalNoteType, p1) && musicalNoteType != MusicalNoteType.MusicalNoteType_Pair && !flag) || !CheckIsInCheckRange(musicalNoteMediator))
 		{
 			return;
 		}
@@ -457,11 +457,11 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		if (!flag2)
 		{
 			CheckClickCounterForEndLife(musicalNoteMediator);
-			SetTargetToNull(_1);
+			SetTargetToNull(p1);
 			return;
 		}
 		CommonUIStateControllerPoolObj commonUIStateControllerPoolObj = m_uiCtrl.ShowSerialEffect(musicalNoteType);
-		if (_1)
+		if (p1)
 		{
 			m_leftLongPressEffect = commonUIStateControllerPoolObj;
 		}
@@ -478,7 +478,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 			m_isLeftAreaPointerDown = false;
 			if (m_gameState == eMusicGameState.Running)
 			{
-				OnAreaPointerUp(_1: true);
+				OnAreaPointerUp(p1: true);
 				AudioPlayUtility.PlayUISound("UI_SpringMusic_Detail2_StateGroup_Lt");
 			}
 		}
@@ -491,66 +491,66 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 			m_isRightAreaPointerDown = false;
 			if (m_gameState == eMusicGameState.Running)
 			{
-				OnAreaPointerUp(_1: false);
+				OnAreaPointerUp(p1: false);
 				AudioPlayUtility.PlayUISound("UI_SpringMusic_Detail2_StateGroup_Rt");
 			}
 		}
 	}
 
-	public void OnAreaPointerUp(bool _1)
+	public void OnAreaPointerUp(bool p1)
 	{
-		MusicalNoteMediator musicalNoteMediator = (_1 ? m_pointerDownTargetLeft : m_pointerDownTargetRight);
+		MusicalNoteMediator musicalNoteMediator = (p1 ? m_pointerDownTargetLeft : m_pointerDownTargetRight);
 		if (musicalNoteMediator != null)
 		{
 			MusicalNoteType musicalNoteType = musicalNoteMediator.noteInfo.GetMusicalNoteType();
-			if (MusicGameHelper.IsLongPressMusicalNote(musicalNoteType) && !musicalNoteMediator.isEnd && CheckLocation(musicalNoteType, _1) && CheckIsInCheckRange(musicalNoteMediator) && musicalNoteMediator.clickCounter < 2)
+			if (MusicGameHelper.IsLongPressMusicalNote(musicalNoteType) && !musicalNoteMediator.isEnd && CheckLocation(musicalNoteType, p1) && CheckIsInCheckRange(musicalNoteMediator) && musicalNoteMediator.clickCounter < 2)
 			{
-				Vector2 longMusicalNoteFootPos = GetLongMusicalNoteFootPos(musicalNoteMediator, _1);
+				Vector2 longMusicalNoteFootPos = GetLongMusicalNoteFootPos(musicalNoteMediator, p1);
 				musicalNoteMediator.clickCounter++;
 				MusicalEvaluateType musicalEvaluateType = CheckEvaluate(longMusicalNoteFootPos);
 				m_scoreMgr.AddEvaluate(musicalNoteType, MusicGamePointerEvt.Up, musicalNoteMediator.clickCounter, musicalEvaluateType);
 				m_scoreMgr.AddScoreGeneral(musicalNoteType, musicalEvaluateType, musicalNoteMediator.clickCounter);
 				CheckClickCombo(musicalNoteType, musicalNoteMediator.clickCounter, musicalEvaluateType);
 				CheckClickCounterForEndLife(musicalNoteMediator);
-				SetTargetToNull(_1);
-				ReleaseLongEffect(_1);
+				SetTargetToNull(p1);
+				ReleaseLongEffect(p1);
 			}
 		}
 	}
 
-	public void OnCardClick(SpringMusicCardController _1)
+	public void OnCardClick(SpringMusicCardController p1)
 	{
-		LogJson(_1.m_songInfo);
-		if (m_selectionSongIndex == _1.m_dataIndex && CheckOnCardClick(_1))
+		LogJson(p1.m_songInfo);
+		if (m_selectionSongIndex == p1.m_dataIndex && CheckOnCardClick(p1))
 		{
-			m_curGameSong = _1.m_songInfo;
+			m_curGameSong = p1.m_songInfo;
 			m_songDuration = m_curGameSong.GetSongDuration();
 			m_speed.Value = m_curGameSong.Speed;
 			SwitchPanel(eMusicGamePanelType.GamePanel);
 		}
 	}
 
-	public virtual void OnCardSelect(SpringMusicCardController _1, bool _1)
+	public virtual void OnCardSelect(SpringMusicCardController p1, bool p2)
 	{
-		ConfigDataMusicalSongInfo songInfo = _1.m_songInfo;
+		ConfigDataMusicalSongInfo songInfo = p1.m_songInfo;
 		bool flag = IsSongUnlock(songInfo.ID);
 		MusicalEvaluateType musicalEvaluateType = MusicalEvaluateType.MusicalEvaluateType_Miss;
 		MusicalEvaluateType musicalEvaluateType2 = MusicalEvaluateType.MusicalEvaluateType_Miss;
-		int easySongHighestScore = GetEasySongHighestScore(songInfo.SongType, out var _2);
+		int easySongHighestScore = GetEasySongHighestScore(songInfo.SongType, out var p3);
 		if (easySongHighestScore > 0)
 		{
-			List<MusicGameMarkerData> musicGameMarkerInfos = MusicGameHelper.GetMusicGameMarkerInfos(_2.ID);
-			musicalEvaluateType = MusicGameHelper.CalculateSongEvaluate(_2.ID, _2.BPM, musicGameMarkerInfos, easySongHighestScore, out var _);
+			List<MusicGameMarkerData> musicGameMarkerInfos = MusicGameHelper.GetMusicGameMarkerInfos(p3.ID);
+			musicalEvaluateType = MusicGameHelper.CalculateSongEvaluate(p3.ID, p3.BPM, musicGameMarkerInfos, easySongHighestScore, out var _);
 		}
-		int hardSongHighestScore = GetHardSongHighestScore(songInfo.SongType, out var _4);
+		int hardSongHighestScore = GetHardSongHighestScore(songInfo.SongType, out var p5);
 		if (hardSongHighestScore > 0)
 		{
-			List<MusicGameMarkerData> musicGameMarkerInfos2 = MusicGameHelper.GetMusicGameMarkerInfos(_4.ID);
-			musicalEvaluateType2 = MusicGameHelper.CalculateSongEvaluate(_4.ID, _4.BPM, musicGameMarkerInfos2, hardSongHighestScore, out var _);
+			List<MusicGameMarkerData> musicGameMarkerInfos2 = MusicGameHelper.GetMusicGameMarkerInfos(p5.ID);
+			musicalEvaluateType2 = MusicGameHelper.CalculateSongEvaluate(p5.ID, p5.BPM, musicGameMarkerInfos2, hardSongHighestScore, out var _);
 		}
-		if (_1)
+		if (p2)
 		{
-			m_selectionSongIndex = _1.m_dataIndex;
+			m_selectionSongIndex = p1.m_dataIndex;
 			m_uiCtrl.SwitchTopStyle(flag);
 			m_uiCtrl.SetEasyBestScore(easySongHighestScore, musicalEvaluateType);
 			m_uiCtrl.SetHardBestScore(hardSongHighestScore, musicalEvaluateType2);
@@ -570,15 +570,15 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 				}
 			}
 		}
-		_1.RefreshCardStyle(songInfo.Difficulty, flag, (songInfo.Difficulty == MusicalDifficultyType.MusicalDifficultyType_Easy) ? easySongHighestScore : hardSongHighestScore, (songInfo.Difficulty == MusicalDifficultyType.MusicalDifficultyType_Easy) ? musicalEvaluateType : musicalEvaluateType2);
+		p1.RefreshCardStyle(songInfo.Difficulty, flag, (songInfo.Difficulty == MusicalDifficultyType.MusicalDifficultyType_Easy) ? easySongHighestScore : hardSongHighestScore, (songInfo.Difficulty == MusicalDifficultyType.MusicalDifficultyType_Easy) ? musicalEvaluateType : musicalEvaluateType2);
 		m_uiCtrl.m_hardDifficultyFog.SetActiveSafely(m_curDifficulty == MusicalDifficultyType.MusicalDifficultyType_Hard);
 	}
 
-	public void OnEventEvaluateChanged(MusicalEvaluateType _1, MusicalNoteType _1, int _1, int _1, MusicGamePointerEvt _1)
+	public void OnEventEvaluateChanged(MusicalEvaluateType p1, MusicalNoteType p2, int p3, int p4, MusicGamePointerEvt p5)
 	{
-		m_uiCtrl.SetEvaluateText(_1, _1, _1, _1);
-		m_uiCtrl.ShowEvaluateTips(_1);
-		PlayNoteSound(_1, _1);
+		m_uiCtrl.SetEvaluateText(p1, p2, p3, p4);
+		m_uiCtrl.ShowEvaluateTips(p1);
+		PlayNoteSound(p2, p5);
 	}
 
 	public virtual void Quit()
@@ -587,33 +587,33 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		ReturnPrevUITask();
 	}
 
-	public void PlayNoteSound(MusicalNoteType _1, MusicGamePointerEvt _1)
+	public void PlayNoteSound(MusicalNoteType p1, MusicGamePointerEvt p2)
 	{
-		MusicGameUIUtils.PlayNoteSound(m_curGameSong, _1, _1);
+		MusicGameUIUtils.PlayNoteSound(m_curGameSong, p1, p2);
 	}
 
-	public void SwitchPanel(eMusicGamePanelType _1, bool _1 = false, bool _1 = true)
+	public void SwitchPanel(eMusicGamePanelType p1, bool p2 = false, bool p3 = true)
 	{
-		if (m_curPanel != _1 || _1)
+		if (m_curPanel != p1 || p2)
 		{
 			eMusicGamePanelType curPanel = m_curPanel;
-			m_curPanel = _1;
+			m_curPanel = p1;
 			InitGameData();
-			if (_1)
+			if (p3)
 			{
-				PlayUIProcess(m_uiCtrl.CreateSwitchPanelProcess(_1, curPanel));
+				PlayUIProcess(m_uiCtrl.CreateSwitchPanelProcess(p1, curPanel));
 			}
 			m_uiCtrl.StopLoopPlayMusicGameMusic();
 			AudioPlayUtility.StopMusicGameMusic();
-			RefreshPanel(_1);
+			RefreshPanel(p1);
 		}
 	}
 
-	protected void OnDebug(bool _1)
+	protected void OnDebug(bool p1)
 	{
 		try
 		{
-			if (_1)
+			if (p1)
 			{
 				Log($"innerCircle width: {m_uiCtrl.m_innerCircle.rect.width}, half: {m_uiCtrl.m_innerCircle.rect.width * 0.5f}");
 				Log($"outerCircle width: {m_uiCtrl.m_outerCircle.rect.width}, half: {m_uiCtrl.m_outerCircle.rect.width * 0.5f}");
@@ -640,11 +640,11 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		}
 		catch (Exception ex)
 		{
-			Log(ex.ToString(), _1: true);
+			Log(ex.ToString(), p2: true);
 		}
 	}
 
-	public void InitData(UIIntent _1)
+	public void InitData(UIIntent p1)
 	{
 		InitSongData();
 		InitGameData();
@@ -669,9 +669,9 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		m_allNotes.Clear();
 	}
 
-	public void RefreshPanel(eMusicGamePanelType _1)
+	public void RefreshPanel(eMusicGamePanelType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case eMusicGamePanelType.SelectionPanel:
 			ShowSelectionPanel();
@@ -693,37 +693,37 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		m_uiCtrl.ResetAllSerialEffects();
 		ReleaseAllLongEffects();
 		m_spineActorCtrl.Hide();
-		m_paperActorCtrl.Hide(_1: false);
+		m_paperActorCtrl.Hide(p1: false);
 		m_fireworksCtrl.ShowFireworksI(eMusicGamePanelType.SelectionPanel);
-		m_fireworksCtrl.HideFireworksII(_1: false);
+		m_fireworksCtrl.HideFireworksII(p1: false);
 		List<ConfigDataMusicalSongInfo> allSongInfosForShow = GetAllSongInfosForShow();
-		List<ConfigDataMusicalSongInfo> list = allSongInfosForShow.FindAll((ConfigDataMusicalSongInfo configDataMusicalSongInfo) => configDataMusicalSongInfo.Difficulty == m_curDifficulty);
-		ShowCards(list);
+		List<ConfigDataMusicalSongInfo> p = allSongInfosForShow.FindAll((ConfigDataMusicalSongInfo configDataMusicalSongInfo) => configDataMusicalSongInfo.Difficulty == m_curDifficulty);
+		ShowCards(p);
 		m_uiCtrl.m_hardDifficultyFog.SetActiveSafely(m_curDifficulty == MusicalDifficultyType.MusicalDifficultyType_Hard);
-		List<int> list2 = (from configDataMusicalSongInfo in allSongInfosForShow.FindAll((ConfigDataMusicalSongInfo configDataMusicalSongInfo) => IsSongUnlock(configDataMusicalSongInfo.ID))
+		List<int> p2 = (from configDataMusicalSongInfo in allSongInfosForShow.FindAll((ConfigDataMusicalSongInfo configDataMusicalSongInfo) => IsSongUnlock(configDataMusicalSongInfo.ID))
 			select configDataMusicalSongInfo.ID).ToList();
-		MarkRedPointsAsRead(list2);
+		MarkRedPointsAsRead(p2);
 	}
 
-	public void ShowCards(List<ConfigDataMusicalSongInfo> _1)
+	public void ShowCards(List<ConfigDataMusicalSongInfo> p1)
 	{
-		if (!_1.IsIndexValid(m_selectionSongIndex))
+		if (!p1.IsIndexValid(m_selectionSongIndex))
 		{
 			m_selectionSongIndex = 0;
 		}
 		m_uiCtrl.CardPool.Deactive();
 		m_uiCtrl.m_enhanceScrollView.listEnhanceItems.Clear();
-		int num = _1?.Count ?? 0;
+		int num = p1?.Count ?? 0;
 		for (int i = 0; i < num; i++)
 		{
-			ConfigDataMusicalSongInfo configDataMusicalSongInfo = _1.get_Item(i);
+			ConfigDataMusicalSongInfo configDataMusicalSongInfo = p1.get_Item(i);
 			int highestScore = GetHighestScore(configDataMusicalSongInfo.SongType, configDataMusicalSongInfo.Difficulty);
 			List<MusicGameMarkerData> musicGameMarkerInfos = MusicGameHelper.GetMusicGameMarkerInfos(configDataMusicalSongInfo.ID);
-			MusicalEvaluateType musicalEvaluateType = MusicGameHelper.CalculateSongEvaluate(configDataMusicalSongInfo.ID, configDataMusicalSongInfo.BPM, musicGameMarkerInfos, highestScore, out var _);
-			bool flag = IsSongUnlock(configDataMusicalSongInfo.ID);
+			MusicalEvaluateType p2 = MusicGameHelper.CalculateSongEvaluate(configDataMusicalSongInfo.ID, configDataMusicalSongInfo.BPM, musicGameMarkerInfos, highestScore, out var _);
+			bool p4 = IsSongUnlock(configDataMusicalSongInfo.ID);
 			SpringMusicCardController card = m_uiCtrl.CardPool.Allocate();
-			card.Inflate(i, configDataMusicalSongInfo, highestScore, musicalEvaluateType, flag);
-			card.SetCardClickListener(delegate
+			card.Inflate(i, configDataMusicalSongInfo, highestScore, p2, p4);
+			card.SetCardClickListener((UIControllerBase uIControllerBase) =>
 			{
 				if (!card.IsInDrag())
 				{
@@ -740,7 +740,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		}
 		else
 		{
-			Log("暂无曲目", _1: true);
+			Log("暂无曲目", p2: true);
 		}
 	}
 
@@ -782,17 +782,17 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		m_gameState = eMusicGameState.Ready;
 		AudioPlayUtility.StopMusicGameMusic();
 		m_uiCtrl.FitSpawnPoint();
-		m_uiCtrl.m_txtSongName.SetTextSafely(ConfigDataUtils._0024MGb(m_curGameSong.NameLocKey));
+		m_uiCtrl.m_txtSongName.SetTextSafely(ConfigDataUtils._0024Shb(m_curGameSong.NameLocKey));
 		m_uiCtrl.m_difficultyStateGroup.SetToUIStateExtra((m_curGameSong.Difficulty == MusicalDifficultyType.MusicalDifficultyType_Easy) ? "Easy" : "Hard");
 		m_uiCtrl.HideComboTips();
 		m_uiCtrl.ResetAllSerialEffects();
 		ReleaseAllLongEffects();
 		m_spineActorCtrl.Show(m_curGameSong.BPM);
-		m_paperActorCtrl.Hide(_1: false);
+		m_paperActorCtrl.Hide(p1: false);
 		m_fireworksCtrl.ShowFireworksI(eMusicGamePanelType.GamePanel);
-		m_fireworksCtrl.HideFireworksII(_1: false);
+		m_fireworksCtrl.HideFireworksII(p1: false);
 		m_fireworksCtrl.ShowFloorFireworksI();
-		m_fireworksCtrl.HideFloorFireworksII(_1: false);
+		m_fireworksCtrl.HideFloorFireworksII(p1: false);
 		CancelAllTinyCorutine();
 		PrepareMusicalNoteMediators();
 		Log($"曲目时长：{m_songDuration}s", m_songDuration <= 0f);
@@ -830,7 +830,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		string musicRes = m_curGameSong.MusicRes;
 		if (string.IsNullOrEmpty(musicRes) || m_songDuration <= 0f)
 		{
-			Log($"无法播放游戏曲目：{musicRes}，时长：{m_songDuration}s", _1: true);
+			Log($"无法播放游戏曲目：{musicRes}，时长：{m_songDuration}s", p2: true);
 		}
 		else
 		{
@@ -841,7 +841,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 	}
 
 	[Obsolete]
-	public void OnPlayingSongCallback(object _1, AkCallbackType _1, AkCallbackInfo _1)
+	public void OnPlayingSongCallback(object p1, AkCallbackType p2, AkCallbackInfo p3)
 	{
 	}
 
@@ -909,7 +909,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 			OnContinue = ContinueGame,
 			OnRetry = () =>
 			{
-				SwitchPanel(eMusicGamePanelType.GamePanel, true, false);
+				SwitchPanel(eMusicGamePanelType.GamePanel, p2: true, p3: false);
 			},
 			OnQuit = () =>
 			{
@@ -937,8 +937,8 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		m_gameState = eMusicGameState.Finish;
 		m_cheatChecker.Stop();
 		AudioPlayUtility.StopMusicGameMusic();
-		MusicalEvaluateType songEvaluate = MusicGameHelper.CalculateSongEvaluate(m_curGameSong.ID, m_curGameSong.BPM, m_allNotes, m_scoreMgr.Score, out var );
-		Log($"<color=#00BB00>FinishGame!</color> 曲目{m_curGameSong.ID} {MusicGameHelper.DifficultyTypeToString(m_curGameSong.Difficulty)} 最终评价：{MusicGameHelper.EvaluateTypeToString(songEvaluate)}，最终得分：{m_scoreMgr.Score}，理论最高分：{}");
+		MusicalEvaluateType songEvaluate = MusicGameHelper.CalculateSongEvaluate(m_curGameSong.ID, m_curGameSong.BPM, m_allNotes, m_scoreMgr.Score, out var p);
+		Log($"<color=#00BB00>FinishGame!</color> 曲目{m_curGameSong.ID} {MusicGameHelper.DifficultyTypeToString(m_curGameSong.Difficulty)} 最终评价：{MusicGameHelper.EvaluateTypeToString(songEvaluate)}，最终得分：{m_scoreMgr.Score}，理论最高分：{p}");
 		if (m_cheatChecker.CheckCheating(m_songDuration))
 		{
 			m_corutineHelper.StartCorutine(HandleCheating);
@@ -950,7 +950,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		});
 	}
 
-	public void OpenResultUI(int _1, MusicalEvaluateType _1, List<BagItem> _1 = null)
+	public void OpenResultUI(int p1, MusicalEvaluateType p2, List<BagItem> p3 = null)
 	{
 		UIManager.Instance.StopUITask(typeof(FunctionDescUITask).Name);
 		SpringMusicResultUITask.StartTask(new SpringMusicResultUIParam
@@ -961,7 +961,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 			},
 			OnRetry = () =>
 			{
-				SwitchPanel(eMusicGamePanelType.GamePanel, true, false);
+				SwitchPanel(eMusicGamePanelType.GamePanel, p2: true, p3: false);
 			},
 			OnQuit = () =>
 			{
@@ -973,9 +973,9 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 			GoodCount = m_scoreMgr.GetEvaluateCount(MusicalEvaluateType.MusicalEvaluateType_Good),
 			MissCount = m_scoreMgr.GetEvaluateCount(MusicalEvaluateType.MusicalEvaluateType_Miss),
 			ComboMaxCount = m_scoreMgr.ComboMax,
-			Score = Mathf.Max(_1, 0),
+			Score = Mathf.Max(p1, 0),
 			BestScore = GetHighestScore(m_curGameSong.SongType, m_curGameSong.Difficulty),
-			SongEvaluate = _1
+			SongEvaluate = p2
 		});
 	}
 
@@ -1087,20 +1087,20 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		}
 	}
 
-	protected void Auto(MusicalNoteMediator _1, byte _1)
+	protected void Auto(MusicalNoteMediator p1, byte p2)
 	{
 		if (!MusicGameDebugUIController.IsEnableAutoGame)
 		{
 			return;
 		}
-		MusicalNoteType musicalNoteType = _1.noteInfo.GetMusicalNoteType();
+		MusicalNoteType musicalNoteType = p1.noteInfo.GetMusicalNoteType();
 		bool flag = MusicGameHelper.IsLongPressMusicalNote(musicalNoteType);
 		bool flag2 = MusicGameHelper.IsHitMusicalNote(musicalNoteType);
 		bool musicalNoteLocation = MusicGameHelper.GetMusicalNoteLocation(musicalNoteType);
-		switch (_1)
+		switch (p2)
 		{
 		case 1:
-			if (_1.isArrived && !flag2)
+			if (p1.isArrived && !flag2)
 			{
 				break;
 			}
@@ -1150,59 +1150,59 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		}
 	}
 
-	public void DoMoving(MusicalNoteMediator _1)
+	public void DoMoving(MusicalNoteMediator p1)
 	{
-		_1.pos = Vector2.MoveTowards(_1.pos, Vector2.zero, m_speed.Value * Time.deltaTime);
-		if (_1.isSpawned)
+		p1.pos = Vector2.MoveTowards(p1.pos, Vector2.zero, m_speed.Value * Time.deltaTime);
+		if (p1.isSpawned)
 		{
-			if (_1.view != null)
+			if (p1.view != null)
 			{
-				_1.view.anchoredPosition = _1.pos;
+				p1.view.anchoredPosition = p1.pos;
 			}
-			if (_1.noteInfo.GetMusicalNoteType() == MusicalNoteType.MusicalNoteType_Pair && _1.pair != null)
+			if (p1.noteInfo.GetMusicalNoteType() == MusicalNoteType.MusicalNoteType_Pair && p1.pair != null)
 			{
-				_1.pair.anchoredPosition = new Vector2(0f - _1.pos.x, _1.pos.y);
+				p1.pair.anchoredPosition = new Vector2(0f - p1.pos.x, p1.pos.y);
 			}
 		}
 	}
 
-	public void EndLife(MusicalNoteMediator _1)
+	public void EndLife(MusicalNoteMediator p1)
 	{
-		_1.isEnd = true;
-		if (MusicGameHelper.IsHitMusicalNote(_1.noteInfo.GetMusicalNoteType()))
+		p1.isEnd = true;
+		if (MusicGameHelper.IsHitMusicalNote(p1.noteInfo.GetMusicalNoteType()))
 		{
-			if (_1.clickCounter > 0)
+			if (p1.clickCounter > 0)
 			{
-				m_scoreMgr.AddScoreForHit(_1.clickCounter, m_curGameSong.BPM);
+				m_scoreMgr.AddScoreForHit(p1.clickCounter, m_curGameSong.BPM);
 			}
-			m_uiCtrl.PlayHitMusicalNoteBurstAnim(_1.view);
-			m_paperActorCtrl.Hide(_1: true);
+			m_uiCtrl.PlayHitMusicalNoteBurstAnim(p1.view);
+			m_paperActorCtrl.Hide(p1: true);
 			return;
 		}
-		if (_1.view != null)
+		if (p1.view != null)
 		{
-			_1.view.gameObject.SetActiveSafely(_1: false);
+			p1.view.gameObject.SetActiveSafely(p2: false);
 		}
-		if (_1.pair != null)
+		if (p1.pair != null)
 		{
-			_1.pair.gameObject.SetActiveSafely(_1: false);
+			p1.pair.gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
-	public float CalculateSpawnTs(float _1, float _1)
+	public float CalculateSpawnTs(float p1, float p2)
 	{
-		return _1 - GetHalfWayDuration(_1);
+		return p1 - GetHalfWayDuration(p2);
 	}
 
-	public float GetHalfWayDuration(float _1)
+	public float GetHalfWayDuration(float p1)
 	{
-		return Mathf.Abs(m_uiCtrl.m_leftSpawnPoint.anchoredPosition.x) / _1;
+		return Mathf.Abs(m_uiCtrl.m_leftSpawnPoint.anchoredPosition.x) / p1;
 	}
 
-	public Vector2 GetSpawnPos(MusicalNoteType _1, float _1, float _1)
+	public Vector2 GetSpawnPos(MusicalNoteType p1, float p2, float p3)
 	{
 		Vector2 zero = Vector2.zero;
-		switch (_1)
+		switch (p1)
 		{
 		case MusicalNoteType.MusicalNoteType_Left:
 		case MusicalNoteType.MusicalNoteType_LeftLong:
@@ -1218,37 +1218,37 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		}
 	}
 
-	public void GenerateMediatorView(MusicalNoteMediator _1)
+	public void GenerateMediatorView(MusicalNoteMediator p1)
 	{
-		_1.isSpawned = true;
-		if (_1.view == null)
+		p1.isSpawned = true;
+		if (p1.view == null)
 		{
-			_1.view = Generate(_1.pos, _1.noteInfo, _1);
+			p1.view = Generate(p1.pos, p1.noteInfo, p1);
 		}
-		_1.view.gameObject.SetActiveSafely(_1: true);
-		if (_1.noteInfo.GetMusicalNoteType() == MusicalNoteType.MusicalNoteType_Pair)
+		p1.view.gameObject.SetActiveSafely(p2: true);
+		if (p1.noteInfo.GetMusicalNoteType() == MusicalNoteType.MusicalNoteType_Pair)
 		{
-			if (_1.pair == null)
+			if (p1.pair == null)
 			{
-				_1.pair = Generate(new Vector2(0f - _1.pos.x, _1.pos.y), _1.noteInfo, _1);
+				p1.pair = Generate(new Vector2(0f - p1.pos.x, p1.pos.y), p1.noteInfo, p1);
 			}
-			_1.pair.gameObject.SetActiveSafely(_1: true);
+			p1.pair.gameObject.SetActiveSafely(p2: true);
 		}
 	}
 
-	public RectTransform Generate(Vector2 _1, MusicGameMarkerData _1, MusicalNoteMediator _1)
+	public RectTransform Generate(Vector2 p1, MusicGameMarkerData p2, MusicalNoteMediator p3)
 	{
-		MusicalNoteType musicalNoteType = _1.GetMusicalNoteType();
+		MusicalNoteType musicalNoteType = p2.GetMusicalNoteType();
 		MusicalNoteView musicalNoteView = m_uiCtrl.MusicalNotePools.get_Item(musicalNoteType).Allocate();
-		musicalNoteView.SetData(_1);
-		musicalNoteView.gameObject.name = $"{MusicGameHelper.NoteTypeToString(musicalNoteType)}: spawn {_1.spawnTs}s, arrive {_1.arrivedTs}s, duration {_1.noteInfo.length}s";
-		musicalNoteView.gameObject.SetActiveSafely(_1: true);
+		musicalNoteView.SetData(p3);
+		musicalNoteView.gameObject.name = $"{MusicGameHelper.NoteTypeToString(musicalNoteType)}: spawn {p3.spawnTs}s, arrive {p3.arrivedTs}s, duration {p3.noteInfo.length}s";
+		musicalNoteView.gameObject.SetActiveSafely(p2: true);
 		musicalNoteView.transform.SetAsFirstSibling();
 		RectTransform rectTransform = musicalNoteView.transform as RectTransform;
-		rectTransform.anchoredPosition = _1;
+		rectTransform.anchoredPosition = p1;
 		if (MusicGameHelper.IsLongPressMusicalNote(musicalNoteType))
 		{
-			SetLongMusicalNoteBodyWidth(rectTransform, CalculateLongBodyMaxWidth(_1, m_speed.Value));
+			SetLongMusicalNoteBodyWidth(rectTransform, CalculateLongBodyMaxWidth(p2, m_speed.Value));
 		}
 		if (MusicGameHelper.IsHitMusicalNote(musicalNoteType))
 		{
@@ -1257,13 +1257,13 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		return rectTransform;
 	}
 
-	public void SetLongMusicalNoteBodyWidth(RectTransform _1, float _1)
+	public void SetLongMusicalNoteBodyWidth(RectTransform p1, float p2)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			return;
 		}
-		Transform transform = _1.Find("body");
+		Transform transform = p1.Find("body");
 		if ((bool)transform)
 		{
 			RectTransform rectTransform = transform as RectTransform;
@@ -1271,15 +1271,15 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 			{
 				rectTransform.localScale = Vector3.one;
 			}
-			rectTransform.SetWidth((_1.localScale.x == 0f) ? 0f : (_1 / _1.localScale.x));
+			rectTransform.SetWidth((p1.localScale.x == 0f) ? 0f : (p2 / p1.localScale.x));
 		}
 	}
 
-	public float GetLongMusicalNoteBodyWidth(RectTransform _1)
+	public float GetLongMusicalNoteBodyWidth(RectTransform p1)
 	{
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			Transform transform = _1.Find("body");
+			Transform transform = p1.Find("body");
 			if ((bool)transform)
 			{
 				RectTransform rectTransform = transform as RectTransform;
@@ -1287,32 +1287,32 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 				{
 					rectTransform.localScale = Vector3.one;
 				}
-				return rectTransform.sizeDelta.x * _1.localScale.x;
+				return rectTransform.sizeDelta.x * p1.localScale.x;
 			}
 		}
 		return 0f;
 	}
 
-	public float CalculateLongBodyMaxWidth(MusicGameMarkerData _1, float _1)
+	public float CalculateLongBodyMaxWidth(MusicGameMarkerData p1, float p2)
 	{
-		if (!MusicGameHelper.IsLongPressMusicalNote(_1.GetMusicalNoteType()))
+		if (!MusicGameHelper.IsLongPressMusicalNote(p1.GetMusicalNoteType()))
 		{
 			return 0f;
 		}
-		return _1 * _1.GetDuration();
+		return p2 * p1.GetDuration();
 	}
 
-	public float CalculateLongBodyCurrentWidth(MusicalNoteMediator _1, float _1, float _1)
+	public float CalculateLongBodyCurrentWidth(MusicalNoteMediator p1, float p2, float p3)
 	{
-		float num = CalculateLongBodyMaxWidth(_1.noteInfo, _1);
-		return MathUtility.Mapping(_1, _1.arrivedTs, _1.endLifeTs, num, 0f);
+		float p4 = CalculateLongBodyMaxWidth(p1.noteInfo, p3);
+		return MathUtility.Mapping(p2, p1.arrivedTs, p1.endLifeTs, p4, 0f);
 	}
 
-	public Vector2 GetLongMusicalNoteFootPos(MusicalNoteMediator _1, bool _1)
+	public Vector2 GetLongMusicalNoteFootPos(MusicalNoteMediator p1, bool p2)
 	{
-		float longMusicalNoteBodyWidth = GetLongMusicalNoteBodyWidth(_1.view);
-		Vector2 pos = _1.pos;
-		if (_1)
+		float longMusicalNoteBodyWidth = GetLongMusicalNoteBodyWidth(p1.view);
+		Vector2 pos = p1.pos;
+		if (p2)
 		{
 			pos.x -= longMusicalNoteBodyWidth;
 		}
@@ -1323,7 +1323,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		return pos;
 	}
 
-	public MusicalNoteMediator FindNearestMusicalNote(bool _1)
+	public MusicalNoteMediator FindNearestMusicalNote(bool p1)
 	{
 		MusicalNoteMediator result = null;
 		float num = float.MaxValue;
@@ -1334,7 +1334,7 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 				continue;
 			}
 			MusicalNoteType musicalNoteType = musicalNoteMediator.noteInfo.GetMusicalNoteType();
-			if (CheckLocation(musicalNoteType, _1) || musicalNoteType == MusicalNoteType.MusicalNoteType_Pair || MusicGameHelper.IsHitMusicalNote(musicalNoteType))
+			if (CheckLocation(musicalNoteType, p1) || musicalNoteType == MusicalNoteType.MusicalNoteType_Pair || MusicGameHelper.IsHitMusicalNote(musicalNoteType))
 			{
 				float num2 = Mathf.Abs(musicalNoteMediator.pos.x);
 				if (num2 < num)
@@ -1347,48 +1347,48 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		return result;
 	}
 
-	public bool CheckIsInCheckRange(MusicalNoteMediator _1)
+	public bool CheckIsInCheckRange(MusicalNoteMediator p1)
 	{
 		float width = m_uiCtrl.m_outerCircle.rect.width;
-		if (!_1.pos.IsNearlySamePosition(Vector2.zero, width * 0.5f, out var _))
+		if (!p1.pos.IsNearlySamePosition(Vector2.zero, width * 0.5f, out var _))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public MusicalEvaluateType CheckEvaluate(MusicalNoteMediator _1)
+	public MusicalEvaluateType CheckEvaluate(MusicalNoteMediator p1)
 	{
-		return CheckEvaluate(_1.pos);
+		return CheckEvaluate(p1.pos);
 	}
 
-	public MusicalEvaluateType CheckEvaluate(Vector2 _1)
+	public MusicalEvaluateType CheckEvaluate(Vector2 p1)
 	{
-		return CheckEvaluate(_1, Vector2.zero);
+		return CheckEvaluate(p1, Vector2.zero);
 	}
 
-	public MusicalEvaluateType CheckEvaluate(Vector2 _1, Vector2 _1)
+	public MusicalEvaluateType CheckEvaluate(Vector2 p1, Vector2 p2)
 	{
 		MusicalEvaluateType musicalEvaluateType = MusicalEvaluateType.MusicalEvaluateType_Miss;
-		if (_1.IsNearlySamePosition(_1, GetErrorRange(MusicalEvaluateType.MusicalEvaluateType_Excellent), out var _2))
+		if (p1.IsNearlySamePosition(p2, GetErrorRange(MusicalEvaluateType.MusicalEvaluateType_Excellent), out var p3))
 		{
 			return MusicalEvaluateType.MusicalEvaluateType_Excellent;
 		}
-		if (_1.IsNearlySamePosition(_1, GetErrorRange(MusicalEvaluateType.MusicalEvaluateType_Perfect), out _2))
+		if (p1.IsNearlySamePosition(p2, GetErrorRange(MusicalEvaluateType.MusicalEvaluateType_Perfect), out p3))
 		{
 			return MusicalEvaluateType.MusicalEvaluateType_Perfect;
 		}
-		if (_1.IsNearlySamePosition(_1, GetErrorRange(MusicalEvaluateType.MusicalEvaluateType_Good), out _2))
+		if (p1.IsNearlySamePosition(p2, GetErrorRange(MusicalEvaluateType.MusicalEvaluateType_Good), out p3))
 		{
 			return MusicalEvaluateType.MusicalEvaluateType_Good;
 		}
 		return MusicalEvaluateType.MusicalEvaluateType_Miss;
 	}
 
-	public float GetErrorRange(MusicalEvaluateType _1)
+	public float GetErrorRange(MusicalEvaluateType p1)
 	{
-		float num = m_uiCtrl.m_outerCircle.rect.width * 0.5f;
-		return MusicGameHelper.GetEvaluateJudgeDistance(_1, num);
+		float p2 = m_uiCtrl.m_outerCircle.rect.width * 0.5f;
+		return MusicGameHelper.GetEvaluateJudgeDistance(p1, p2);
 	}
 
 	public float GetReactionDuration()
@@ -1396,22 +1396,22 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		return m_uiCtrl.m_reaction;
 	}
 
-	public bool CheckLocation(MusicalNoteType _1, bool _1)
+	public bool CheckLocation(MusicalNoteType p1, bool p2)
 	{
-		return MusicGameHelper.GetMusicalNoteLocation(_1) == _1;
+		return MusicGameHelper.GetMusicalNoteLocation(p1) == p2;
 	}
 
-	public void CheckClickCombo(MusicalNoteType _1, int _1, MusicalEvaluateType _1)
+	public void CheckClickCombo(MusicalNoteType p1, int p2, MusicalEvaluateType p3)
 	{
-		if (MusicGameHelper.IsComboEvaluate(_1))
+		if (MusicGameHelper.IsComboEvaluate(p3))
 		{
-			if (MusicGameHelper.IsHitMusicalNote(_1))
+			if (MusicGameHelper.IsHitMusicalNote(p1))
 			{
-				if (_1 == 1)
+				if (p2 == 1)
 				{
 					m_scoreMgr.AddCombo();
 				}
-				else if (_1 > 1)
+				else if (p2 > 1)
 				{
 					m_scoreMgr.AddHit();
 				}
@@ -1427,37 +1427,37 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		}
 	}
 
-	public void CheckClickCounterForEndLife(MusicalNoteMediator _1)
+	public void CheckClickCounterForEndLife(MusicalNoteMediator p1)
 	{
-		MusicalNoteType musicalNoteType = _1.noteInfo.GetMusicalNoteType();
+		MusicalNoteType musicalNoteType = p1.noteInfo.GetMusicalNoteType();
 		if (MusicGameHelper.IsHitMusicalNote(musicalNoteType))
 		{
-			int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MusicalHitMaxClickCount);
+			int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_MusicalHitMaxClickCount);
 			if (num <= 0)
 			{
 				Debug.LogError("请策划检查 '常量.xlsx - 常量枚举' 的字段 'MusicalHitMaxClickCount' 值！");
 			}
-			if (_1.clickCounter >= num)
+			if (p1.clickCounter >= num)
 			{
-				EndLife(_1);
+				EndLife(p1);
 			}
 		}
 		else if (MusicGameHelper.IsLongPressMusicalNote(musicalNoteType))
 		{
-			if (_1.clickCounter >= 2 && m_musicTimer >= _1.endLifeTs)
+			if (p1.clickCounter >= 2 && m_musicTimer >= p1.endLifeTs)
 			{
-				EndLife(_1);
+				EndLife(p1);
 			}
 		}
-		else if (_1.clickCounter >= 1)
+		else if (p1.clickCounter >= 1)
 		{
-			EndLife(_1);
+			EndLife(p1);
 		}
 	}
 
-	public void SetTargetToNull(bool _1)
+	public void SetTargetToNull(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_pointerDownTargetLeft = null;
 		}
@@ -1467,14 +1467,14 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		}
 	}
 
-	public void ReleaseLongEffect(bool _1)
+	public void ReleaseLongEffect(bool p1)
 	{
-		if (_1 && m_leftLongPressEffect != null)
+		if (p1 && m_leftLongPressEffect != null)
 		{
 			m_leftLongPressEffect.Reset();
 			m_leftLongPressEffect = null;
 		}
-		else if (!_1 && m_rightLongPressEffect != null)
+		else if (!p1 && m_rightLongPressEffect != null)
 		{
 			m_rightLongPressEffect.Reset();
 			m_rightLongPressEffect = null;
@@ -1501,13 +1501,13 @@ public abstract class BaseMusicGameUITask(string _1) : UITask(_1)
 		}
 	}
 
-	public int GetHighestScore(MusicalSongType _1, MusicalDifficultyType _1)
+	public int GetHighestScore(MusicalSongType p1, MusicalDifficultyType p2)
 	{
-		ConfigDataMusicalSongInfo _2 = null;
-		return _1 switch
+		ConfigDataMusicalSongInfo p3 = null;
+		return p2 switch
 		{
-			MusicalDifficultyType.MusicalDifficultyType_Easy => GetEasySongHighestScore(_1, out _2), 
-			MusicalDifficultyType.MusicalDifficultyType_Hard => GetHardSongHighestScore(_1, out _2), 
+			MusicalDifficultyType.MusicalDifficultyType_Easy => GetEasySongHighestScore(p1, out p3), 
+			MusicalDifficultyType.MusicalDifficultyType_Hard => GetHardSongHighestScore(p1, out p3), 
 			_ => 0, 
 		};
 	}

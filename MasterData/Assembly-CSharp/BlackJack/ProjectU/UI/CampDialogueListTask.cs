@@ -39,22 +39,22 @@ public class CampDialogueListTask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CampDialogueListTask Start(CampCharacter _1)
+	public static CampDialogueListTask Start(CampCharacter p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CampDialogueListTask).Name);
-		uIIntentCustom.SetParam("Chr", _1);
+		uIIntentCustom.SetParam("Chr", p1);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as CampDialogueListTask;
 	}
 
-	public static CampDialogueListTask Start(ActivityCampCharacter _1)
+	public static CampDialogueListTask Start(ActivityCampCharacter p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CampDialogueListTask).Name);
-		uIIntentCustom.SetParam("ActivityChr", _1);
+		uIIntentCustom.SetParam("ActivityChr", p1);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as CampDialogueListTask;
 	}
 
-	public CampDialogueListTask(string _1)
-		: base(_1)
+	public CampDialogueListTask(string p1)
+		: base(p1)
 	{
 	}
 
@@ -63,19 +63,19 @@ public class CampDialogueListTask : UITask
 		base.InitAllUIControllers();
 		m_ctrl = m_uiCtrlArray[0] as CampDialogueListUICtrl;
 		m_ctrl.SetButtonClickListener("m_btnQuit", OnDlgQuit);
-		m_ctrl.SetButtonClickListener("m_Option1", delegate
+		m_ctrl.SetButtonClickListener("m_Option1", (UIControllerBase p1) =>
 		{
 			OnOption(0);
 		});
-		m_ctrl.SetButtonClickListener("m_Option2", delegate
+		m_ctrl.SetButtonClickListener("m_Option2", (UIControllerBase p1) =>
 		{
 			OnOption(1);
 		});
-		m_ctrl.SetButtonClickListener("m_Option3", delegate
+		m_ctrl.SetButtonClickListener("m_Option3", (UIControllerBase p1) =>
 		{
 			OnOption(2);
 		});
-		m_ctrl.SetButtonClickListener("m_Option4", delegate
+		m_ctrl.SetButtonClickListener("m_Option4", (UIControllerBase p1) =>
 		{
 			OnOption(3);
 		});
@@ -100,17 +100,17 @@ public class CampDialogueListTask : UITask
 		}
 	}
 
-	private void PlayUIProcessSafe(UIProcess _1, Action<UIProcess, bool> _1 = null)
+	private void PlayUIProcessSafe(UIProcess p1, Action<UIProcess, bool> p2 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			PlayUIProcess(_1, _1: true, _1);
+			PlayUIProcess(p1, p2: true, p2);
 		}
 	}
 
-	private void OnDlgQuit(UIControllerBase _1)
+	private void OnDlgQuit(UIControllerBase p1)
 	{
-		PlayUIProcessSafe(m_ctrl.CreateCloseUIProcess(), delegate
+		PlayUIProcessSafe(m_ctrl.CreateCloseUIProcess(), (UIProcess uIProcess, bool flag) =>
 		{
 			if (m_Chr != null)
 			{
@@ -125,19 +125,19 @@ public class CampDialogueListTask : UITask
 		});
 	}
 
-	private void OnOption(int _1)
+	private void OnOption(int p1)
 	{
-		PlayUIProcessSafe(m_ctrl.CreateCloseUIProcess(), delegate
+		PlayUIProcessSafe(m_ctrl.CreateCloseUIProcess(), (UIProcess uIProcess, bool flag) =>
 		{
 			if (m_Chr != null)
 			{
 				CampMapTask.Instance.StopDlgListTask();
-				m_Chr.OnDlgSelectRet(_1);
+				m_Chr.OnDlgSelectRet(p1);
 			}
 			else if (m_ActivityChr != null)
 			{
 				ActivityCampMapTask.Instance.StopDlgListTask();
-				m_ActivityChr.OnDlgSelectRet(_1);
+				m_ActivityChr.OnDlgSelectRet(p1);
 			}
 		});
 	}

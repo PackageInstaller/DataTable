@@ -45,11 +45,11 @@ public sealed class CharacterUniqueSkillUIController : UIControllerBase
 
 	public event Action<int, bool, int> EventLearnSkill;
 
-	public void UpdateView(StaticActor _1)
+	public void UpdateView(StaticActor p1)
 	{
-		m_characterInfo = _1;
+		m_characterInfo = p1;
 		m_curSkillItemCtrl = null;
-		m_skillDescCtrl.SetActiveSafely(_1: false);
+		m_skillDescCtrl.SetActiveSafely(p2: false);
 		ShowList();
 		ShowRestCost();
 	}
@@ -61,7 +61,7 @@ public sealed class CharacterUniqueSkillUIController : UIControllerBase
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillDescResPath));
 		m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<CommonSkillDescUIControllder>(gameObject);
 		gameObject.transform.SetParent(m_skillDescDummy.transform, worldPositionStays: false);
-		m_skillDescCtrl.SetActiveSafely(_1: false);
+		m_skillDescCtrl.SetActiveSafely(p2: false);
 		m_skillDescCtrl.EventOnClose += CloseSkillDesc;
 		m_skillDescCtrl.EventOnLearnSkill += LearnSkillCb;
 		GameObject asset = AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillItemResPath);
@@ -72,7 +72,7 @@ public sealed class CharacterUniqueSkillUIController : UIControllerBase
 	{
 	}
 
-	private void OnSkillItemClick(CharacterSkillItemUIController _1)
+	private void OnSkillItemClick(CharacterSkillItemUIController p1)
 	{
 	}
 
@@ -89,18 +89,18 @@ public sealed class CharacterUniqueSkillUIController : UIControllerBase
 		}
 		else if (EventLearnSkill != null)
 		{
-			EventLearnSkill(m_characterInfo._0024MIC(), m_curSkillItemCtrl.SkillType == SkillTypeEnum.PositiveSkill, m_curSkillItemCtrl.SkillId);
+			EventLearnSkill(m_characterInfo._0024IJC(), m_curSkillItemCtrl.SkillType == SkillTypeEnum.PositiveSkill, m_curSkillItemCtrl.SkillId);
 		}
 	}
 
 	private void ShowRestCost()
 	{
-		m_restCostValueText.text = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ResetSkillCurrencyCount).ToString();
+		m_restCostValueText.text = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ResetSkillCurrencyCount).ToString();
 		if (m_costColor == Color.clear)
 		{
 			m_costColor = m_restCostValueText.color;
 		}
-		if (!GameStaticVar.gamePlayer._0024PjD(CurrencyType.CurrencyType_Gold, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ResetSkillCurrencyCount)))
+		if (!GameStaticVar.gamePlayer._0024RkD(CurrencyType.CurrencyType_Gold, ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ResetSkillCurrencyCount)))
 		{
 			m_restCostValueText.color = Color.red;
 		}
@@ -114,7 +114,7 @@ public sealed class CharacterUniqueSkillUIController : UIControllerBase
 	{
 		if (EventResetSkill != null)
 		{
-			EventResetSkill(m_characterInfo._0024MIC());
+			EventResetSkill(m_characterInfo._0024IJC());
 		}
 	}
 }

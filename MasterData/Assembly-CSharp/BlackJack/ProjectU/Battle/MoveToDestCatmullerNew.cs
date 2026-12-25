@@ -8,7 +8,7 @@ namespace BlackJack.ProjectU.Battle;
 
 public class MoveToDestCatmullerNew
 {
-	private delegate bool DelegateTick(Vector3 _1, EDir _1, float _1, out Vector3 _1, out Vector3 _1, out float _1);
+	private delegate bool DelegateTick(Vector3 p1, EDir p2, float p3, out Vector3 p4, out Vector3 p5, out float p6);
 
 	private enum EDir
 	{
@@ -40,18 +40,18 @@ public class MoveToDestCatmullerNew
 		{
 		}
 
-		public bool Tick(float _1, out Vector3 _1, out Vector3 _1, out float _1)
+		public bool Tick(float p1, out Vector3 p2, out Vector3 p3, out float p4)
 		{
 			isStarted = true;
 			if (actionOnTick == null)
 			{
-				_1 = Vector3.zero;
-				_1 = Vector3.zero;
-				_1 = 0f;
+				p2 = Vector3.zero;
+				p3 = Vector3.zero;
+				p4 = 0f;
 				return false;
 			}
-			curTime += _1;
-			return actionOnTick(gridCenterPos, dir, curTime, out _1, out _1, out _1);
+			curTime += p1;
+			return actionOnTick(gridCenterPos, dir, curTime, out p2, out p3, out p4);
 		}
 	}
 
@@ -82,32 +82,32 @@ public class MoveToDestCatmullerNew
 		m_list.Clear();
 	}
 
-	public void Init(BattleSceneActor _1, IList<Grid2D> _1, List<List<BattleGrid>> _1, float _1, bool _1, Action _1)
+	public void Init(BattleSceneActor p1, IList<Grid2D> p2, List<List<BattleGrid>> p3, float p4, bool p5, Action p6)
 	{
-		m_actionOnEnd = _1;
-		m_sceneActor = _1;
-		m_isContinueMove = _1;
-		m_speed = _1;
+		m_actionOnEnd = p6;
+		m_sceneActor = p1;
+		m_isContinueMove = p5;
+		m_speed = p4;
 		m_isRunning = true;
 		m_curIndex = 0;
-		if (_1.Count <= 1)
+		if (p2.Count <= 1)
 		{
 			return;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p2.Count; i++)
 		{
-			Grid2D grid2D = _1.get_Item(i);
+			Grid2D grid2D = p2.get_Item(i);
 			bool flag = i != 0;
-			bool flag2 = i < _1.Count - 1;
-			Grid2D grid2D2 = default;
-			Grid2D grid2D3 = default;
+			bool flag2 = i < p2.Count - 1;
+			Grid2D p7 = default;
+			Grid2D p8 = default;
 			if (flag)
 			{
-				grid2D3 = _1.get_Item(i - 1);
+				p8 = p2.get_Item(i - 1);
 			}
 			if (flag2)
 			{
-				grid2D2 = _1.get_Item(i + 1);
+				p7 = p2.get_Item(i + 1);
 			}
 			DelegateTick delegateTick = null;
 			EDir eDir = EDir.None;
@@ -115,14 +115,14 @@ public class MoveToDestCatmullerNew
 			{
 				if (flag2)
 				{
-					eDir = GetDir(grid2D, grid2D2);
+					eDir = GetDir(grid2D, p7);
 					delegateTick = TickMoveHalfLineStart;
 				}
 			}
 			else if (flag2)
 			{
-				eDir = GetDir(grid2D3, grid2D);
-				EDir dir = GetDir(grid2D, grid2D2);
+				eDir = GetDir(p8, grid2D);
+				EDir dir = GetDir(grid2D, p7);
 				if (dir == eDir)
 				{
 					delegateTick = TickMoveWholeLine;
@@ -138,7 +138,7 @@ public class MoveToDestCatmullerNew
 			}
 			else
 			{
-				eDir = GetDir(grid2D3, grid2D);
+				eDir = GetDir(p8, grid2D);
 				delegateTick = TickMoveHalfLineEnd;
 			}
 			if (eDir == EDir.None || delegateTick == null)
@@ -151,13 +151,13 @@ public class MoveToDestCatmullerNew
 			gridTickInfo.actionOnTick = delegateTick;
 			gridTickInfo.grid = grid2D;
 			gridTickInfo.gridCenterPos = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(grid2D);
-			gridTickInfo.showPath = _1.GetValueSafely(i - 1);
+			gridTickInfo.showPath = p3.GetValueSafely(i - 1);
 			gridTickInfo.curTime = 0f;
 			m_list.Add(gridTickInfo);
 		}
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (!m_isRunning)
 		{
@@ -168,7 +168,7 @@ public class MoveToDestCatmullerNew
 			StopRunning();
 			return;
 		}
-		float _2 = _1;
+		float p2 = p1;
 		for (int i = m_curIndex; i < m_list.Count; i++)
 		{
 			GridTickInfo gridTickInfo = m_list.get_Item(i);
@@ -178,9 +178,9 @@ public class MoveToDestCatmullerNew
 				{
 					_ = m_curIndex;
 				}
-				bool flag = gridTickInfo.Tick(_2, out var _3, out var _4, out _2);
-				m_sceneActor.UpdateActorPhysicalDir(_4, 0, _1: true);
-				m_sceneActor.transform.position = _3;
+				bool flag = gridTickInfo.Tick(p2, out var p3, out var p4, out p2);
+				m_sceneActor.UpdateActorPhysicalDir(p4, 0, p3: true);
+				m_sceneActor.transform.position = p3;
 				m_sceneActor.AdjustActorPhysicsHeight();
 				m_curIndex = i;
 				if (!flag)
@@ -194,7 +194,7 @@ public class MoveToDestCatmullerNew
 					Singleton<BattleSceneGridManager>.Instance.ShowGuidePath(valueSafely.showPath);
 					m_sceneActor.BattleActorInfo.RawLocation = valueSafely.grid;
 					BattleSceneActorManager.Instance.UpdateSceneActorInFogState(m_sceneActor.ActorId);
-					Singleton<EventManager>.Instance._0024wNb(EventID.PreviewSceneActorRideShiChange, m_sceneActor.ActorId, (valueSafely.showPath != null) ? valueSafely.showPath.Count : 0);
+					Singleton<EventManager>.Instance._0024cOb(EventID.PreviewSceneActorRideShiChange, m_sceneActor.ActorId, (valueSafely.showPath != null) ? valueSafely.showPath.Count : 0);
 				}
 			}
 		}
@@ -218,26 +218,26 @@ public class MoveToDestCatmullerNew
 		}
 	}
 
-	private EDir GetDir(Grid2D _1, Grid2D _1)
+	private EDir GetDir(Grid2D p1, Grid2D p2)
 	{
-		if (_1.m_x == _1.m_x)
+		if (p1.m_x == p2.m_x)
 		{
-			if (_1.m_y == _1.m_y + 1)
+			if (p2.m_y == p1.m_y + 1)
 			{
 				return EDir.PositiveY;
 			}
-			if (_1.m_y == _1.m_y - 1)
+			if (p2.m_y == p1.m_y - 1)
 			{
 				return EDir.NegativeY;
 			}
 		}
-		else if (_1.m_y == _1.m_y)
+		else if (p1.m_y == p2.m_y)
 		{
-			if (_1.m_x == _1.m_x + 1)
+			if (p2.m_x == p1.m_x + 1)
 			{
 				return EDir.PositiveX;
 			}
-			if (_1.m_x == _1.m_x - 1)
+			if (p2.m_x == p1.m_x - 1)
 			{
 				return EDir.NegativeX;
 			}
@@ -245,133 +245,133 @@ public class MoveToDestCatmullerNew
 		return EDir.None;
 	}
 
-	private bool TickMoveHalfLineStart(Vector3 _1, EDir _1, float _1, out Vector3 _1, out Vector3 _1, out float _1)
+	private bool TickMoveHalfLineStart(Vector3 p1, EDir p2, float p3, out Vector3 p4, out Vector3 p5, out float p6)
 	{
-		float num = m_gridHalfSize / m_speed;
-		Vector3 moveVecNormalized = GetMoveVecNormalized(_1);
-		Vector3 vector = _1 + moveVecNormalized * m_gridHalfSize;
-		return TickMoveLine(_1, vector, _1, num, out _1, out _1, out _1);
+		float p7 = m_gridHalfSize / m_speed;
+		Vector3 moveVecNormalized = GetMoveVecNormalized(p2);
+		Vector3 p8 = p1 + moveVecNormalized * m_gridHalfSize;
+		return TickMoveLine(p1, p8, p3, p7, out p4, out p5, out p6);
 	}
 
-	private bool TickMoveHalfLineEnd(Vector3 _1, EDir _1, float _1, out Vector3 _1, out Vector3 _1, out float _1)
+	private bool TickMoveHalfLineEnd(Vector3 p1, EDir p2, float p3, out Vector3 p4, out Vector3 p5, out float p6)
 	{
-		float num = m_gridHalfSize / m_speed;
-		Vector3 moveVecNormalized = GetMoveVecNormalized(_1);
-		Vector3 vector = _1 - moveVecNormalized * m_gridHalfSize;
-		return TickMoveLine(vector, _1, _1, num, out _1, out _1, out _1);
+		float p7 = m_gridHalfSize / m_speed;
+		Vector3 moveVecNormalized = GetMoveVecNormalized(p2);
+		Vector3 p8 = p1 - moveVecNormalized * m_gridHalfSize;
+		return TickMoveLine(p8, p1, p3, p7, out p4, out p5, out p6);
 	}
 
-	private bool TickMoveWholeLine(Vector3 _1, EDir _1, float _1, out Vector3 _1, out Vector3 _1, out float _1)
+	private bool TickMoveWholeLine(Vector3 p1, EDir p2, float p3, out Vector3 p4, out Vector3 p5, out float p6)
 	{
-		float num = m_gridSize / m_speed;
-		Vector3 moveVecNormalized = GetMoveVecNormalized(_1);
-		Vector3 vector = _1 - moveVecNormalized * m_gridHalfSize;
-		Vector3 vector2 = _1 + moveVecNormalized * m_gridHalfSize;
-		return TickMoveLine(vector, vector2, _1, num, out _1, out _1, out _1);
+		float p7 = m_gridSize / m_speed;
+		Vector3 moveVecNormalized = GetMoveVecNormalized(p2);
+		Vector3 p8 = p1 - moveVecNormalized * m_gridHalfSize;
+		Vector3 p9 = p1 + moveVecNormalized * m_gridHalfSize;
+		return TickMoveLine(p8, p9, p3, p7, out p4, out p5, out p6);
 	}
 
-	private bool TickMoveClock(Vector3 _1, EDir _1, float _1, out Vector3 _1, out Vector3 _1, out float _1)
+	private bool TickMoveClock(Vector3 p1, EDir p2, float p3, out Vector3 p4, out Vector3 p5, out float p6)
 	{
-		float num = (float)Math.PI * 2f * m_gridHalfSize / 4f / m_speed;
-		GetClockParam(_1, out var _2, out var _3, out var _4);
-		return TickMoveCircle(_1 + _2, _3, _4, _1, num, _1: true, out _1, out _1, out _1);
+		float p7 = (float)Math.PI * 2f * m_gridHalfSize / 4f / m_speed;
+		GetClockParam(p2, out var p8, out var p9, out var p10);
+		return TickMoveCircle(p1 + p8, p9, p10, p3, p7, p6: true, out p4, out p5, out p6);
 	}
 
-	private bool TickMoveAntiClock(Vector3 _1, EDir _1, float _1, out Vector3 _1, out Vector3 _1, out float _1)
+	private bool TickMoveAntiClock(Vector3 p1, EDir p2, float p3, out Vector3 p4, out Vector3 p5, out float p6)
 	{
-		float num = (float)Math.PI * 2f * m_gridHalfSize / 4f / m_speed;
-		GetAntiClockParam(_1, out var _2, out var _3, out var _4);
-		return TickMoveCircle(_1 + _2, _3, _4, _1, num, _1: false, out _1, out _1, out _1);
+		float p7 = (float)Math.PI * 2f * m_gridHalfSize / 4f / m_speed;
+		GetAntiClockParam(p2, out var p8, out var p9, out var p10);
+		return TickMoveCircle(p1 + p8, p9, p10, p3, p7, p6: false, out p4, out p5, out p6);
 	}
 
-	private void GetClockParam(EDir _1, out Vector3 _1, out float _1, out float _1)
+	private void GetClockParam(EDir p1, out Vector3 p2, out float p3, out float p4)
 	{
-		_1 = Vector3.zero;
-		_1 = 0f;
-		_1 = 0f;
-		switch (_1)
+		p2 = Vector3.zero;
+		p3 = 0f;
+		p4 = 0f;
+		switch (p1)
 		{
 		case EDir.PositiveX:
-			_1 = new Vector3(-1f, 0f, -1f);
-			_1 = 0.5f;
-			_1 = 0f;
+			p2 = new Vector3(-1f, 0f, -1f);
+			p3 = 0.5f;
+			p4 = 0f;
 			break;
 		case EDir.PositiveY:
-			_1 = new Vector3(1f, 0f, -1f);
-			_1 = 1f;
-			_1 = 0.5f;
+			p2 = new Vector3(1f, 0f, -1f);
+			p3 = 1f;
+			p4 = 0.5f;
 			break;
 		case EDir.NegativeX:
-			_1 = new Vector3(1f, 0f, 1f);
-			_1 = 1.5f;
-			_1 = 1f;
+			p2 = new Vector3(1f, 0f, 1f);
+			p3 = 1.5f;
+			p4 = 1f;
 			break;
 		case EDir.NegativeY:
-			_1 = new Vector3(-1f, 0f, 1f);
-			_1 = 2f;
-			_1 = 1.5f;
+			p2 = new Vector3(-1f, 0f, 1f);
+			p3 = 2f;
+			p4 = 1.5f;
 			break;
 		}
-		_1 /= 2f;
-		_1 *= (float)Math.PI;
-		_1 *= (float)Math.PI;
+		p2 /= 2f;
+		p3 *= (float)Math.PI;
+		p4 *= (float)Math.PI;
 	}
 
-	private void GetAntiClockParam(EDir _1, out Vector3 _1, out float _1, out float _1)
+	private void GetAntiClockParam(EDir p1, out Vector3 p2, out float p3, out float p4)
 	{
-		_1 = Vector3.zero;
-		_1 = 0f;
-		_1 = 0f;
-		switch (_1)
+		p2 = Vector3.zero;
+		p3 = 0f;
+		p4 = 0f;
+		switch (p1)
 		{
 		case EDir.PositiveX:
-			_1 = new Vector3(-1f, 0f, 1f);
-			_1 = 1.5f;
-			_1 = 2f;
+			p2 = new Vector3(-1f, 0f, 1f);
+			p3 = 1.5f;
+			p4 = 2f;
 			break;
 		case EDir.PositiveY:
-			_1 = new Vector3(-1f, 0f, -1f);
-			_1 = 0f;
-			_1 = 0.5f;
+			p2 = new Vector3(-1f, 0f, -1f);
+			p3 = 0f;
+			p4 = 0.5f;
 			break;
 		case EDir.NegativeX:
-			_1 = new Vector3(1f, 0f, -1f);
-			_1 = 0.5f;
-			_1 = 1f;
+			p2 = new Vector3(1f, 0f, -1f);
+			p3 = 0.5f;
+			p4 = 1f;
 			break;
 		case EDir.NegativeY:
-			_1 = new Vector3(1f, 0f, 1f);
-			_1 = 1f;
-			_1 = 1.5f;
+			p2 = new Vector3(1f, 0f, 1f);
+			p3 = 1f;
+			p4 = 1.5f;
 			break;
 		}
-		_1 /= 2f;
-		_1 *= (float)Math.PI;
-		_1 *= (float)Math.PI;
+		p2 /= 2f;
+		p3 *= (float)Math.PI;
+		p4 *= (float)Math.PI;
 	}
 
-	private bool TickMoveCircle(Vector3 _1, float _1, float _1, float _1, float _1, bool _1, out Vector3 _1, out Vector3 _1, out float _1)
+	private bool TickMoveCircle(Vector3 p1, float p2, float p3, float p4, float p5, bool p6, out Vector3 p7, out Vector3 p8, out float p9)
 	{
-		_1 -= _1;
-		float t = Mathf.Clamp01(_1 / _1);
-		float num = Mathf.Lerp(_1, _1, t);
+		p9 = p4 - p5;
+		float t = Mathf.Clamp01(p4 / p5);
+		float num = Mathf.Lerp(p2, p3, t);
 		float num2 = num;
-		num2 = ((!_1) ? (num2 + (float)Math.PI / 2f) : (num2 - (float)Math.PI / 2f));
-		_1 += new Vector3(Mathf.Cos(num), 0f, Mathf.Sin(num)) * m_gridHalfSize;
-		_1 = new Vector3(Mathf.Cos(num2), 0f, Mathf.Sin(num2));
-		if (_1 < 0f)
+		num2 = ((!p6) ? (num2 + (float)Math.PI / 2f) : (num2 - (float)Math.PI / 2f));
+		p7 = p1 + new Vector3(Mathf.Cos(num), 0f, Mathf.Sin(num)) * m_gridHalfSize;
+		p8 = new Vector3(Mathf.Cos(num2), 0f, Mathf.Sin(num2));
+		if (p9 < 0f)
 		{
-			_1 = 0f;
+			p9 = 0f;
 			return false;
 		}
 		return true;
 	}
 
-	private Vector3 GetMoveVecNormalized(EDir _1)
+	private Vector3 GetMoveVecNormalized(EDir p1)
 	{
 		Vector3 zero = Vector3.zero;
-		bool flag = (int)_1 % 2 == 0;
-		bool flag2 = (int)_1 / 2 == 0;
+		bool flag = (int)p1 % 2 == 0;
+		bool flag2 = (int)p1 / 2 == 0;
 		if (flag)
 		{
 			zero.x = (flag2 ? 1 : (-1));
@@ -383,15 +383,15 @@ public class MoveToDestCatmullerNew
 		return zero;
 	}
 
-	private bool TickMoveLine(Vector3 _1, Vector3 _1, float _1, float _1, out Vector3 _1, out Vector3 _1, out float _1)
+	private bool TickMoveLine(Vector3 p1, Vector3 p2, float p3, float p4, out Vector3 p5, out Vector3 p6, out float p7)
 	{
-		_1 -= _1;
-		float t = Mathf.Clamp01(_1 / _1);
-		_1 = Vector3.Lerp(_1, _1, t);
-		_1 -= _1;
-		if (_1 < 0f)
+		p7 = p3 - p4;
+		float t = Mathf.Clamp01(p3 / p4);
+		p5 = Vector3.Lerp(p1, p2, t);
+		p6 = p2 - p1;
+		if (p7 < 0f)
 		{
-			_1 = 0f;
+			p7 = 0f;
 			return false;
 		}
 		return true;

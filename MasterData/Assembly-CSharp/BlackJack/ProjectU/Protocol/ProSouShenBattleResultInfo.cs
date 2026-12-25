@@ -149,19 +149,19 @@ public sealed class ProSouShenBattleResultInfo : IMessage<ProSouShenBattleResult
 	}
 
 	[DebuggerNonUserCode]
-	public ProSouShenBattleResultInfo(ProSouShenBattleResultInfo _1)
+	public ProSouShenBattleResultInfo(ProSouShenBattleResultInfo p1)
 		: this()
 	{
-		FromGuildHall_ = _1.FromGuildHall_;
-		Param1_ = _1.Param1_;
-		Param2_ = _1.Param2_;
-		IsWin_ = _1.IsWin_;
-		Rewards_ = _1.Rewards_.Clone();
-		RollCardIds_ = _1.RollCardIds_.Clone();
-		BattleDamage_ = _1.BattleDamage_;
-		DamageRewards_ = _1.DamageRewards_.Clone();
-		GainAchievementIds_ = _1.GainAchievementIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		FromGuildHall_ = p1.FromGuildHall_;
+		Param1_ = p1.Param1_;
+		Param2_ = p1.Param2_;
+		IsWin_ = p1.IsWin_;
+		Rewards_ = p1.Rewards_.Clone();
+		RollCardIds_ = p1.RollCardIds_.Clone();
+		BattleDamage_ = p1.BattleDamage_;
+		DamageRewards_ = p1.DamageRewards_.Clone();
+		GainAchievementIds_ = p1.GainAchievementIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,59 +171,59 @@ public sealed class ProSouShenBattleResultInfo : IMessage<ProSouShenBattleResult
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSouShenBattleResultInfo);
+		return Equals(p1 as ProSouShenBattleResultInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSouShenBattleResultInfo _1)
+	public bool Equals(ProSouShenBattleResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (FromGuildHall != _1.FromGuildHall)
+		if (FromGuildHall != p1.FromGuildHall)
 		{
 			return false;
 		}
-		if (Param1 != _1.Param1)
+		if (Param1 != p1.Param1)
 		{
 			return false;
 		}
-		if (Param2 != _1.Param2)
+		if (Param2 != p1.Param2)
 		{
 			return false;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		if (!RollCardIds_.Equals(_1.RollCardIds_))
+		if (!RollCardIds_.Equals(p1.RollCardIds_))
 		{
 			return false;
 		}
-		if (BattleDamage != _1.BattleDamage)
+		if (BattleDamage != p1.BattleDamage)
 		{
 			return false;
 		}
-		if (!DamageRewards_.Equals(_1.DamageRewards_))
+		if (!DamageRewards_.Equals(p1.DamageRewards_))
 		{
 			return false;
 		}
-		if (!GainAchievementIds_.Equals(_1.GainAchievementIds_))
+		if (!GainAchievementIds_.Equals(p1.GainAchievementIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -268,40 +268,40 @@ public sealed class ProSouShenBattleResultInfo : IMessage<ProSouShenBattleResult
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (FromGuildHall)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteBool(FromGuildHall);
+			p1.WriteRawTag(8);
+			p1.WriteBool(FromGuildHall);
 		}
 		if (Param1 != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Param1);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Param1);
 		}
 		if (Param2 != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Param2);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Param2);
 		}
 		if (IsWin)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsWin);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
-		RollCardIds_.WriteTo(_1, _repeated_RollCardIds_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
+		RollCardIds_.WriteTo(p1, _repeated_RollCardIds_codec);
 		if (BattleDamage != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(BattleDamage);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(BattleDamage);
 		}
-		DamageRewards_.WriteTo(_1, _repeated_DamageRewards_codec);
-		GainAchievementIds_.WriteTo(_1, _repeated_GainAchievementIds_codec);
+		DamageRewards_.WriteTo(p1, _repeated_DamageRewards_codec);
+		GainAchievementIds_.WriteTo(p1, _repeated_GainAchievementIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -341,78 +341,78 @@ public sealed class ProSouShenBattleResultInfo : IMessage<ProSouShenBattleResult
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSouShenBattleResultInfo _1)
+	public void MergeFrom(ProSouShenBattleResultInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.FromGuildHall)
+			if (p1.FromGuildHall)
 			{
-				FromGuildHall = _1.FromGuildHall;
+				FromGuildHall = p1.FromGuildHall;
 			}
-			if (_1.Param1 != 0)
+			if (p1.Param1 != 0)
 			{
-				Param1 = _1.Param1;
+				Param1 = p1.Param1;
 			}
-			if (_1.Param2 != 0)
+			if (p1.Param2 != 0)
 			{
-				Param2 = _1.Param2;
+				Param2 = p1.Param2;
 			}
-			if (_1.IsWin)
+			if (p1.IsWin)
 			{
-				IsWin = _1.IsWin;
+				IsWin = p1.IsWin;
 			}
-			Rewards_.Add(_1.Rewards_);
-			RollCardIds_.Add(_1.RollCardIds_);
-			if (_1.BattleDamage != 0)
+			Rewards_.Add(p1.Rewards_);
+			RollCardIds_.Add(p1.RollCardIds_);
+			if (p1.BattleDamage != 0)
 			{
-				BattleDamage = _1.BattleDamage;
+				BattleDamage = p1.BattleDamage;
 			}
-			DamageRewards_.Add(_1.DamageRewards_);
-			GainAchievementIds_.Add(_1.GainAchievementIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			DamageRewards_.Add(p1.DamageRewards_);
+			GainAchievementIds_.Add(p1.GainAchievementIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				FromGuildHall = _1.ReadBool();
+				FromGuildHall = p1.ReadBool();
 				break;
 			case 16u:
-				Param1 = _1.ReadInt32();
+				Param1 = p1.ReadInt32();
 				break;
 			case 24u:
-				Param2 = _1.ReadInt32();
+				Param2 = p1.ReadInt32();
 				break;
 			case 32u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			case 42u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			case 48u:
 			case 50u:
-				RollCardIds_.AddEntriesFrom(_1, _repeated_RollCardIds_codec);
+				RollCardIds_.AddEntriesFrom(p1, _repeated_RollCardIds_codec);
 				break;
 			case 56u:
-				BattleDamage = _1.ReadInt32();
+				BattleDamage = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
-				DamageRewards_.AddEntriesFrom(_1, _repeated_DamageRewards_codec);
+				DamageRewards_.AddEntriesFrom(p1, _repeated_DamageRewards_codec);
 				break;
 			case 72u:
 			case 74u:
-				GainAchievementIds_.AddEntriesFrom(_1, _repeated_GainAchievementIds_codec);
+				GainAchievementIds_.AddEntriesFrom(p1, _repeated_GainAchievementIds_codec);
 				break;
 			}
 		}

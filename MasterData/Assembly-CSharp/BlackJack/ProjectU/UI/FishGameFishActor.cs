@@ -62,24 +62,24 @@ public class FishGameFishActor : UIControllerBase
 
 	private FishMoveType MoveType => m_curMoveInfo.MoveType;
 
-	public static FishGameFishActor CreateFishActor(ConfigDataFishInfo _1, Transform _1)
+	public static FishGameFishActor CreateFishActor(ConfigDataFishInfo p1, Transform p2)
 	{
 		return null;
 	}
 
-	public void Init(ConfigDataFishInfo _1)
+	public void Init(ConfigDataFishInfo p1)
 	{
-		m_fishConf = _1;
-		string text = "Fish1";
+		m_fishConf = p1;
+		string p2 = "Fish1";
 		if (m_fishConf.Rarity == Rarity.Rarity_SSR)
 		{
-			text = "Fish3";
+			p2 = "Fish3";
 		}
 		else if (m_fishConf.Rarity == Rarity.Rarity_SR)
 		{
-			text = "Fish2";
+			p2 = "Fish2";
 		}
-		m_ctrl.SetToUIStateExtra(text);
+		m_ctrl.SetToUIStateExtra(p2);
 		m_random = new System.Random(Time.frameCount);
 		m_weightDic.Clear();
 		foreach (FishBehavior actionWeight in m_fishConf.ActionWeightList)
@@ -110,19 +110,19 @@ public class FishGameFishActor : UIControllerBase
 		m_isStart = false;
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
-		OnTick(_1);
+		OnTick(p1);
 	}
 
-	private void OnTick(float _1)
+	private void OnTick(float p1)
 	{
 		if (m_isStart && m_curMoveInfo != null)
 		{
-			m_curMoveTime += _1;
+			m_curMoveTime += p1;
 			if (m_curMoveTime <= m_curMoveInfoTotalTime)
 			{
-				UpdatePos(_1);
+				UpdatePos(p1);
 			}
 			else
 			{
@@ -131,23 +131,23 @@ public class FishGameFishActor : UIControllerBase
 		}
 	}
 
-	private void UpdatePos(float _1)
+	private void UpdatePos(float p1)
 	{
 		if (MoveType == FishMoveType.FishMoveType_Accelerate)
 		{
-			UpdateAccelerateMove(_1);
+			UpdateAccelerateMove(p1);
 		}
 		else if (MoveType == FishMoveType.FishMoveType_Wander)
 		{
-			UpdateWanderMove(_1);
+			UpdateWanderMove(p1);
 		}
 	}
 
-	private void UpdateWanderMove(float _1)
+	private void UpdateWanderMove(float p1)
 	{
 		if (m_moveStep == MoveStep.Move)
 		{
-			m_curMoveStepTime += _1;
+			m_curMoveStepTime += p1;
 			if (m_curMoveStepTime < m_curMoveInfoMoveTime)
 			{
 				switch (IsInRect())
@@ -159,7 +159,7 @@ public class FishGameFishActor : UIControllerBase
 					m_moveDir = 1;
 					break;
 				}
-				m_deltaPos.y = m_speed * _1 * (float)m_moveDir;
+				m_deltaPos.y = m_speed * p1 * (float)m_moveDir;
 				m_transform.localPosition += m_deltaPos;
 			}
 			else
@@ -170,7 +170,7 @@ public class FishGameFishActor : UIControllerBase
 		}
 		else
 		{
-			m_curMoveStepTime += _1;
+			m_curMoveStepTime += p1;
 			if (m_curMoveStepTime >= m_curMoveInfoCoolTime)
 			{
 				m_moveStep = MoveStep.Move;
@@ -180,11 +180,11 @@ public class FishGameFishActor : UIControllerBase
 		}
 	}
 
-	private void UpdateAccelerateMove(float _1)
+	private void UpdateAccelerateMove(float p1)
 	{
 		if (m_moveStep == MoveStep.Move)
 		{
-			m_curMoveStepTime += _1;
+			m_curMoveStepTime += p1;
 			if (m_curMoveStepTime < m_curMoveInfoMoveTime)
 			{
 				switch (IsInRect())
@@ -196,8 +196,8 @@ public class FishGameFishActor : UIControllerBase
 					m_moveDir = 1;
 					break;
 				}
-				m_speed += m_addSpeed * _1;
-				m_deltaPos.y = m_speed * _1 * (float)m_moveDir;
+				m_speed += m_addSpeed * p1;
+				m_deltaPos.y = m_speed * p1 * (float)m_moveDir;
 				m_transform.localPosition += m_deltaPos;
 			}
 			else
@@ -208,7 +208,7 @@ public class FishGameFishActor : UIControllerBase
 		}
 		else
 		{
-			m_curMoveStepTime += _1;
+			m_curMoveStepTime += p1;
 			if (m_curMoveStepTime >= m_curMoveInfoCoolTime)
 			{
 				m_moveStep = MoveStep.Move;

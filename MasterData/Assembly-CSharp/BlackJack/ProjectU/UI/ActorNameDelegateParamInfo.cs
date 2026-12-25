@@ -5,12 +5,12 @@ namespace BlackJack.ProjectU.UI;
 
 public class ActorNameDelegateParamInfo : DelegateConditionParamInfo
 {
-	public override string GetString(int _1)
+	public override string GetString(int p1)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo != null)
 		{
-			return ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+			return ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
 		}
 		return string.Empty;
 	}

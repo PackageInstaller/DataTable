@@ -5,7 +5,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FaBaoSkillUITask(string _1) : UITask(typeof(FaBaoSkillUITask).Name)
+public class FaBaoSkillUITask(string p1) : UITask(typeof(FaBaoSkillUITask).Name)
 {
 	private FaBaoSkillUIController m_mainCtrl;
 
@@ -38,24 +38,24 @@ public class FaBaoSkillUITask(string _1) : UITask(typeof(FaBaoSkillUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FaBaoSkillUITask StartUITask(int _1, FaBaoActor _1, UIIntent _1)
+	public static FaBaoSkillUITask StartUITask(int p1, FaBaoActor p2, UIIntent p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FaBaoSkillUITask).Name);
-		uIIntentReturnable.SetParam("SkillId", _1);
-		uIIntentReturnable.SetParam("FaBaoActor", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as FaBaoSkillUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, typeof(FaBaoSkillUITask).Name);
+		uIIntentReturnable.SetParam("SkillId", p1);
+		uIIntentReturnable.SetParam("FaBaoActor", p2);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as FaBaoSkillUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -77,7 +77,7 @@ public class FaBaoSkillUITask(string _1) : UITask(typeof(FaBaoSkillUITask).Name)
 		}
 	}
 
-	private void OnCloseCb(UIControllerBase _1)
+	private void OnCloseCb(UIControllerBase p1)
 	{
 		Stop();
 	}
@@ -95,7 +95,7 @@ public class FaBaoSkillUITask(string _1) : UITask(typeof(FaBaoSkillUITask).Name)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 			{
 				m_mainCtrl.ResetScrollRect();
 			});
@@ -103,18 +103,18 @@ public class FaBaoSkillUITask(string _1) : UITask(typeof(FaBaoSkillUITask).Name)
 		m_mainCtrl.UpdatePanel(m_skillId, m_faBaoActor);
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_skillId = uIIntentCustom.GetStructParam<int>("SkillId");
 			m_faBaoActor = uIIntentCustom.GetClassParam<FaBaoActor>("FaBaoActor");

@@ -79,30 +79,30 @@ public class ArenaResultUIController : BattleResultProcessUIController
 		m_fillCtrl.funcOnGetMaxValue = OnGetMaxValue;
 		m_fillCtrl.actionOnIdChanged = OnLevelChanged;
 		m_fillCtrl.actionOnEnd = OnExpChangeEnd;
-		ArenaPlayerInfo arenaPlayerInfo = GameStaticVar.gamePlayer._0024jGD();
+		ArenaPlayerInfo arenaPlayerInfo = GameStaticVar.gamePlayer._0024lHD();
 		if (arenaPlayerInfo != null)
 		{
 			m_seasonId = arenaPlayerInfo.Season;
 		}
 	}
 
-	private int OnGetMaxValue(int _1)
+	private int OnGetMaxValue(int p1)
 	{
-		return LevelExpUtility.GetArenaLevelExp(m_seasonId, _1);
+		return LevelExpUtility.GetArenaLevelExp(m_seasonId, p1);
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		_1.AddComponent(GameObjectUtility.AddControllerToGameObject<ArenaResultActorItemUIController>(_1.obj));
+		p1.AddComponent(GameObjectUtility.AddControllerToGameObject<ArenaResultActorItemUIController>(p1.obj));
 	}
 
 	protected override void OnStartProcess()
 	{
 		gameObject.SetActive(value: true);
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, OnShowStateEnded);
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, OnShowStateEnded);
 	}
 
-	private void OnLevelChanged(bool _1)
+	private void OnLevelChanged(bool p1)
 	{
 		SetLevel(m_preLevelIcon, m_preLevelText, m_seasonId, m_fillCtrl.curId - 1);
 		SetLevel(m_nextLevelIcon, m_nextLevelText, m_seasonId, m_fillCtrl.curId);
@@ -133,17 +133,17 @@ public class ArenaResultUIController : BattleResultProcessUIController
 		}
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
 		m_canClickBtn = true;
-		m_preLevel = _1.preArenaLevel;
-		m_postLevel = GameStaticVar.gamePlayer._0024ktd();
-		m_remainTimeText.text = ArenaHelper._0024hDb(m_seasonId);
+		m_preLevel = p1.preArenaLevel;
+		m_postLevel = GameStaticVar.gamePlayer._0024mud();
+		m_remainTimeText.text = ArenaHelper._0024Meb(m_seasonId);
 		SetLevel(m_preLevelIcon, m_preLevelText, m_seasonId, m_preLevel);
-		m_fillCtrl.Ready(m_preLevel, _1.preArenaExp, m_postLevel, GameStaticVar.gamePlayer._0024jtd(), LevelExpUtility.GetMaxArenaLevel(m_seasonId));
-		int num = GameStaticVar.gamePlayer._0024itd() - _1.preVictoryPoint;
+		m_fillCtrl.Ready(m_preLevel, p1.preArenaExp, m_postLevel, GameStaticVar.gamePlayer._0024lud(), LevelExpUtility.GetMaxArenaLevel(m_seasonId));
+		int num = GameStaticVar.gamePlayer._0024kud() - p1.preVictoryPoint;
 		m_winPointAddText.text = ((num >= 0) ? ("+" + num) : num.ToString());
-		int num2 = _1.reputationValue - _1.preReputationValue;
+		int num2 = p1.reputationValue - p1.preReputationValue;
 		string text;
 		if (num2 < 0)
 		{
@@ -155,16 +155,16 @@ public class ArenaResultUIController : BattleResultProcessUIController
 			text = $"(+{num2})";
 		}
 		m_reputationAddText.text = text;
-		m_reputationValueText.text = _1.reputationValue.ToString();
-		m_autoRoot.SetActiveSafely(_1.isAuto);
+		m_reputationValueText.text = p1.reputationValue.ToString();
+		m_autoRoot.SetActiveSafely(p1.isAuto);
 		m_pool.ReleaseAll();
-		for (int i = 0; i < _1.actorInfoList.Count; i++)
+		for (int i = 0; i < p1.actorInfoList.Count; i++)
 		{
-			m_pool.FetchComponent<ArenaResultActorItemUIController>().SetInfo(_1.actorInfoList.get_Item(i));
+			m_pool.FetchComponent<ArenaResultActorItemUIController>().SetInfo(p1.actorInfoList.get_Item(i));
 		}
 	}
 
-	private void OnShowStateEnded(bool _1)
+	private void OnShowStateEnded(bool p1)
 	{
 		m_fillCtrl.Play(1f);
 	}
@@ -174,19 +174,19 @@ public class ArenaResultUIController : BattleResultProcessUIController
 		if (m_canClickBtn)
 		{
 			m_canClickBtn = false;
-			m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 			{
 				End();
 			});
 		}
 	}
 
-	private void SetLevel(Image _1, Text _1, int _1, int _1)
+	private void SetLevel(Image p1, Text p2, int p3, int p4)
 	{
 		ConfigDataArenaSeasonLevelInfo configDataArenaSeasonLevelInfo = null;
 		foreach (KeyValuePair<int, ConfigDataArenaSeasonLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataArenaSeasonLevelInfo())
 		{
-			if (item.Value.Season == _1 && item.Value.Level == _1)
+			if (item.Value.Season == p3 && item.Value.Level == p4)
 			{
 				configDataArenaSeasonLevelInfo = item.Value;
 				break;
@@ -194,13 +194,13 @@ public class ArenaResultUIController : BattleResultProcessUIController
 		}
 		if (configDataArenaSeasonLevelInfo != null)
 		{
-			_1.text = ConfigDataUtils._0024MGb(configDataArenaSeasonLevelInfo.LevelTextStrKey);
-			_1.sprite = AssetUtility.GetSprite(configDataArenaSeasonLevelInfo.Icon);
+			p2.text = ConfigDataUtils._0024Shb(configDataArenaSeasonLevelInfo.LevelTextStrKey);
+			p1.sprite = AssetUtility.GetSprite(configDataArenaSeasonLevelInfo.Icon);
 		}
 		else
 		{
-			_1.text = string.Empty;
-			_1.sprite = null;
+			p2.text = string.Empty;
+			p1.sprite = null;
 		}
 	}
 }

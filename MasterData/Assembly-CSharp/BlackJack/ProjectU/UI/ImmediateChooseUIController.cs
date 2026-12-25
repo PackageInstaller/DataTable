@@ -39,15 +39,15 @@ public class ImmediateChooseUIController : UIControllerBase
 
 	public event Action<StaticActor, BagItem> EventOnLookAt;
 
-	public UIProcess CreateShowPanelState(bool _1)
+	public UIProcess CreateShowPanelState(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Open" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Open" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_actor = m_playerContext.GamePlayer._0024qmD(_1) as StaticActor;
+		m_actor = m_playerContext.GamePlayer._0024snD(p1) as StaticActor;
 		ShowList();
 	}
 
@@ -55,12 +55,12 @@ public class ImmediateChooseUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_pool.Setup(m_item1, m_content);
-		m_item1.SetActiveSafely(_1: false);
+		m_item1.SetActiveSafely(p2: false);
 	}
 
 	private void ShowList()
 	{
-		List<BagItem> list = m_playerContext.GamePlayer._0024khD<BagItem>(ItemType.ItemType_Shenlinjindan).ToList();
+		List<BagItem> list = m_playerContext.GamePlayer._0024miD<BagItem>(ItemType.ItemType_Shenlinjindan).ToList();
 		ConfigDataShenlinjindanInfo confSeven = ImmediateGradeUtils.GetLevelShenlinInfo(70);
 		if (list.Find((BagItem bagItem) => bagItem.m_itemId == confSeven.ID) == null)
 		{
@@ -73,11 +73,11 @@ public class ImmediateChooseUIController : UIControllerBase
 			ConfigDataShenlinjindanInfo configDataShenlinjindanInfo = ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(item2.m_itemId);
 			if (configDataShenlinjindanInfo.UseConditions.Count > 0)
 			{
-				if (configDataShenlinjindanInfo.IsSpecificForCharacter(m_actor._0024MIC()))
+				if (configDataShenlinjindanInfo.IsSpecificForCharacter(m_actor._0024IJC()))
 				{
 					list2.Add(item2);
 				}
-				else if (configDataShenlinjindanInfo.IsSpecificForActorSign(m_actor._0024cFC()))
+				else if (configDataShenlinjindanInfo.IsSpecificForActorSign(m_actor._0024XgC()))
 				{
 					list2.Add(item2);
 				}
@@ -91,23 +91,23 @@ public class ImmediateChooseUIController : UIControllerBase
 		m_pool.Deactive();
 		foreach (BagItem item3 in list2)
 		{
-			ImmediateChooseItemUIController immediateChooseItemUIController = m_pool.Allocate(out var );
+			ImmediateChooseItemUIController immediateChooseItemUIController = m_pool.Allocate(out var p);
 			immediateChooseItemUIController.ShowItem(m_actor, item3);
-			if ()
+			if (p)
 			{
 				immediateChooseItemUIController.EventOnLookAt += OnEventOnLookAt;
 			}
 		}
 	}
 
-	private int SortItem(BagItem _1, BagItem _1)
+	private int SortItem(BagItem p1, BagItem p2)
 	{
-		ConfigDataShenlinjindanInfo configDataShenlinjindanInfo = ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(_1.m_itemId);
-		ConfigDataShenlinjindanInfo configDataShenlinjindanInfo2 = ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(_1.m_itemId);
-		int num = (configDataShenlinjindanInfo.IsSpecificForCharacter(m_actor._0024MIC()) ? 1 : 0);
-		int num2 = (configDataShenlinjindanInfo2.IsSpecificForCharacter(m_actor._0024MIC()) ? 1 : 0);
-		int num3 = (configDataShenlinjindanInfo.IsSpecificForActorSign(m_actor._0024cFC()) ? 1 : 0);
-		int num4 = (configDataShenlinjindanInfo2.IsSpecificForActorSign(m_actor._0024cFC()) ? 1 : 0);
+		ConfigDataShenlinjindanInfo configDataShenlinjindanInfo = ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(p1.m_itemId);
+		ConfigDataShenlinjindanInfo configDataShenlinjindanInfo2 = ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(p2.m_itemId);
+		int num = (configDataShenlinjindanInfo.IsSpecificForCharacter(m_actor._0024IJC()) ? 1 : 0);
+		int num2 = (configDataShenlinjindanInfo2.IsSpecificForCharacter(m_actor._0024IJC()) ? 1 : 0);
+		int num3 = (configDataShenlinjindanInfo.IsSpecificForActorSign(m_actor._0024XgC()) ? 1 : 0);
+		int num4 = (configDataShenlinjindanInfo2.IsSpecificForActorSign(m_actor._0024XgC()) ? 1 : 0);
 		int num5 = num2 - num;
 		if (num5 != 0)
 		{
@@ -120,11 +120,11 @@ public class ImmediateChooseUIController : UIControllerBase
 		return configDataShenlinjindanInfo2.CharLevel - configDataShenlinjindanInfo.CharLevel;
 	}
 
-	private void OnEventOnLookAt(StaticActor _1, BagItem _1)
+	private void OnEventOnLookAt(StaticActor p1, BagItem p2)
 	{
 		if (EventOnLookAt != null)
 		{
-			EventOnLookAt(m_actor, _1);
+			EventOnLookAt(m_actor, p2);
 		}
 	}
 }

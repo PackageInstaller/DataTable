@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Common.Components.Base;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CharacterEvaluateUITask(string _1) : UITask(typeof(CharacterEvaluateUITask).Name)
+public sealed class CharacterEvaluateUITask(string p1) : UITask(typeof(CharacterEvaluateUITask).Name)
 {
 	private CharacterEvaluateUIController m_mainCtrl;
 
@@ -39,12 +39,12 @@ public sealed class CharacterEvaluateUITask(string _1) : UITask(typeof(Character
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CharacterEvaluateUITask StartTask(UIIntent _1, List<int> _1, Action _1)
+	public static CharacterEvaluateUITask StartTask(UIIntent p1, List<int> p2, Action p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CharacterEvaluateUITask).Name);
-		uIIntentReturnable.SetParam("CharIds", _1);
-		uIIntentReturnable.SetParam("cultivationAction", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is CharacterEvaluateUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CharacterEvaluateUITask).Name);
+		uIIntentReturnable.SetParam("CharIds", p2);
+		uIIntentReturnable.SetParam("cultivationAction", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is CharacterEvaluateUITask result))
 		{
 			Debug.LogError("start CharacterEvaluateUITask error! ");
 			return null;
@@ -52,10 +52,10 @@ public sealed class CharacterEvaluateUITask(string _1) : UITask(typeof(Character
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalysisParams(_1);
-		return base.OnStart(_1, _1);
+		AnalysisParams(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -68,15 +68,15 @@ public sealed class CharacterEvaluateUITask(string _1) : UITask(typeof(Character
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalysisParams(_1);
-		return base.OnResume(_1, _1);
+		AnalysisParams(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalysisParams(UIIntent _1)
+	private void AnalysisParams(UIIntent p1)
 	{
-		UIIntentCustom uIIntentCustom = _1 as UIIntentCustom;
+		UIIntentCustom uIIntentCustom = p1 as UIIntentCustom;
 		m_cultivationClickAction = uIIntentCustom.GetClassParam<Action>("cultivationAction");
 	}
 
@@ -103,10 +103,10 @@ public sealed class CharacterEvaluateUITask(string _1) : UITask(typeof(Character
 		List<string> list = new List<string>();
 		foreach (int item in (m_currIntent as UIIntentCustom).GetClassParam<List<int>>("CharIds"))
 		{
-			IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(item);
+			IStaticActor staticActor = m_playerContext.GamePlayer._0024snD(item);
 			if (staticActor != null)
 			{
-				ConfigDataCharacterShowInfo characterShowInfo = staticActor._0024Old().GetCharacterShowInfo(staticActor._0024NIC());
+				ConfigDataCharacterShowInfo characterShowInfo = staticActor._0024Qmd().GetCharacterShowInfo(staticActor._0024JJC());
 				list.Add(characterShowInfo.EyesImage);
 			}
 		}
@@ -148,22 +148,22 @@ public sealed class CharacterEvaluateUITask(string _1) : UITask(typeof(Character
 
 	public void UIController_OnClose()
 	{
-		PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 		});
 	}
 
-	public void UIController_OnClickActor(int _1)
+	public void UIController_OnClickActor(int p1)
 	{
 		Pause();
 		bool flag = !BattleStaticVar.isTeamUpMode;
-		CharacterEvaluateTipUITask.StartTask(m_currIntent, _1, flag ? m_cultivationClickAction : null);
+		CharacterEvaluateTipUITask.StartTask(m_currIntent, p1, flag ? m_cultivationClickAction : null);
 	}
 
-	private void OnCharCultivationClick(int _1)
+	private void OnCharCultivationClick(int p1)
 	{
-		BattleStaticVar.CultivationCharId = _1;
+		BattleStaticVar.CultivationCharId = p1;
 		if (m_cultivationClickAction != null)
 		{
 			m_cultivationClickAction();
@@ -176,7 +176,7 @@ public sealed class CharacterEvaluateUITask(string _1) : UITask(typeof(Character
 		{
 			if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 			{
-				PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: true));
+				PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: true));
 			}
 			List<int> classParam = uIIntentCustom.GetClassParam<List<int>>("CharIds");
 			m_mainCtrl.UpdateView(classParam);

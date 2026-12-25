@@ -132,24 +132,24 @@ public sealed class OldRegionTeamUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataOldRegionCopyInfo _1, ConfigDataOldRegionLevelInfo _1, bool _1)
+	public void UpdateView(ConfigDataOldRegionCopyInfo p1, ConfigDataOldRegionLevelInfo p2, bool p3)
 	{
-		m_singleCopyInfo = _1;
-		m_curOldLevelInfo = _1;
+		m_singleCopyInfo = p1;
+		m_curOldLevelInfo = p2;
 		if (m_curOldLevelInfo.m_showMonsterfos.Count != 0)
 		{
 			m_curMonsterIndex = 0;
 		}
-		RefreshView(_1);
+		RefreshView(p3);
 	}
 
-	public void RefreshView(bool _1)
+	public void RefreshView(bool p1)
 	{
 		if (CurMonsterInfo == null)
 		{
@@ -160,33 +160,33 @@ public sealed class OldRegionTeamUIController : UIControllerBase
 		UpdateTeamGroup();
 		ShowDropReward();
 		UpdateRecommanChar();
-		UpdateSweep(_1);
+		UpdateSweep(p1);
 	}
 
-	public void SetSweepBtnActive(bool _1, bool _1)
+	public void SetSweepBtnActive(bool p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			m_sweepButtonStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1: false, _1: true, delegate
+			m_sweepButtonStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2: false, p3: true, (bool flag) =>
 			{
-				m_sweepButton.SetActiveSafely(_1);
+				m_sweepButton.SetActiveSafely(p1);
 			});
 		}
 		else
 		{
-			m_sweepButton.SetActiveSafely(_1);
+			m_sweepButton.SetActiveSafely(p1);
 		}
 	}
 
-	public bool UpdateSweep(bool _1)
+	public bool UpdateSweep(bool p1)
 	{
 		bool flag = CanShowSweep();
 		if (flag)
 		{
-			SetSweepBtnActive(_1: true, _1);
+			SetSweepBtnActive(p1: true, p1);
 			return flag;
 		}
-		SetSweepBtnActive(false, false);
+		SetSweepBtnActive(p1: false, p2: false);
 		return flag;
 	}
 
@@ -197,8 +197,8 @@ public sealed class OldRegionTeamUIController : UIControllerBase
 			return false;
 		}
 		int iD = m_curOldLevelInfo.ID;
-		bool flag = m_playerContext.GamePlayer._0024Qyd(iD, out var _, out var _2);
-		Debug.Log($"[OldRegionTeamUICtrl] CanShowSweep {flag}, {_2}");
+		bool flag = m_playerContext.GamePlayer._0024Szd(iD, out var _, out var p2);
+		Debug.Log($"[OldRegionTeamUICtrl] CanShowSweep {flag}, {p2}");
 		return flag;
 	}
 
@@ -208,10 +208,10 @@ public sealed class OldRegionTeamUIController : UIControllerBase
 		GameObject asset = AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath);
 		m_itemListPool.Setup(asset, m_content);
 		m_itemdotIns.Setup(m_dot1, m_content);
-		m_dot1.SetActiveSafely(_1: false);
+		m_dot1.SetActiveSafely(p2: false);
 		m_leftButton.onClick.AddListener(OnLeftBtnCb);
 		m_rightButton.onClick.AddListener(OnRightBtnCb);
-		m_secretStoryButton.SetActiveSafely(_1: false);
+		m_secretStoryButton.SetActiveSafely(p2: false);
 		GameObject[] array = new GameObject[3] { m_hero1, m_hero2, m_hero3 };
 		for (int i = 0; i < array.Length; i++)
 		{
@@ -221,17 +221,17 @@ public sealed class OldRegionTeamUIController : UIControllerBase
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillDescResPath));
 		m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<CommonSkillDescUIControllder>(gameObject);
 		gameObject.transform.SetParent(m_skillDescDummy.transform, worldPositionStays: false);
-		m_skillDescCtrl.SetNeedExcuteEvent(_1: false);
-		m_skillDescCtrl.SetActiveSafely(_1: false);
+		m_skillDescCtrl.SetNeedExcuteEvent(p1: false);
+		m_skillDescCtrl.SetActiveSafely(p2: false);
 	}
 
 	private void UpdateLeft()
 	{
-		m_bossNameText.text = ConfigDataUtils._0024MGb(m_curOldLevelInfo.NameStrKey);
+		m_bossNameText.text = ConfigDataUtils._0024Shb(m_curOldLevelInfo.NameStrKey);
 		m_levelText.text = m_curOldLevelInfo.MonsterLevel.ToString();
-		m_partText.text = ConfigDataUtils._0024MGb(CurMonsterInfo.NameStrKey);
+		m_partText.text = ConfigDataUtils._0024Shb(CurMonsterInfo.NameStrKey);
 		int num = ((CurMonsterInfo.StarSkillIdList.Count > 0) ? CurMonsterInfo.StarSkillIdList.get_Item(0) : 0);
-		m_featureText.text = ConfigDataUtils._0024MGb(m_curOldLevelInfo.AttributeDescStrKey);
+		m_featureText.text = ConfigDataUtils._0024Shb(m_curOldLevelInfo.AttributeDescStrKey);
 		if (num != 0)
 		{
 			UpdateSkillIcon(m_button1, num, SkillTypeEnum.PassiveSkill);
@@ -266,42 +266,42 @@ public sealed class OldRegionTeamUIController : UIControllerBase
 		}
 		if (m_curOldLevelInfo.m_showMonsterfos.Count == 1)
 		{
-			m_arrowButtonGroup.SetActiveSafely(_1: false);
-			m_partText.SetActiveSafely(_1: false);
+			m_arrowButtonGroup.SetActiveSafely(p2: false);
+			m_partText.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_arrowButtonGroup.SetActiveSafely(_1: true);
-			m_partText.SetActiveSafely(_1: true);
+			m_arrowButtonGroup.SetActiveSafely(p2: true);
+			m_partText.SetActiveSafely(p2: true);
 		}
 	}
 
-	private void UpdateSkillIcon(Button _1, int _1, SkillTypeEnum _1)
+	private void UpdateSkillIcon(Button p1, int p2, SkillTypeEnum p3)
 	{
-		if (_1 != 0)
+		if (p2 != 0)
 		{
-			_1.SetActiveSafely(_1: true);
-			Transform transform = _1.transform.Find("SkillIconImage");
+			p1.SetActiveSafely(p2: true);
+			Transform transform = p1.transform.Find("SkillIconImage");
 			if (transform != null && (bool)transform.GetComponent<Image>())
 			{
-				SkillUIInfo skillUIInfo = new SkillUIInfo(_1, _1);
+				SkillUIInfo skillUIInfo = new SkillUIInfo(p2, p3);
 				transform.GetComponent<Image>().sprite = AssetUtility.GetSprite(skillUIInfo.m_icon);
 			}
-			_1.onClick.RemoveAllListeners();
-			_1.onClick.AddListener(() =>
+			p1.onClick.RemoveAllListeners();
+			p1.onClick.AddListener(() =>
 			{
-				OnSkillItemClick(_1, _1);
+				OnSkillItemClick(p2, p3);
 			});
 		}
 		else
 		{
-			_1.SetActiveSafely(_1: false);
+			p1.SetActiveSafely(p2: false);
 		}
 	}
 
 	private void UpdateTeamGroup()
 	{
-		bool flag = m_playerContext.GamePlayer._0024Nae(m_curOldLevelInfo.ID);
+		bool flag = m_playerContext.GamePlayer._0024Pbe(m_curOldLevelInfo.ID);
 		m_costValueText.text = (flag ? m_curOldLevelInfo.EnergySuccess.ToString() : m_curOldLevelInfo.FirstEnergySuccess.ToString());
 	}
 
@@ -309,14 +309,14 @@ public sealed class OldRegionTeamUIController : UIControllerBase
 	{
 		m_itemListPool.Deactive();
 		m_itemdotIns.Deactive();
-		CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024Nae(m_curOldLevelInfo.ID) ? m_curOldLevelInfo.DropId : m_curOldLevelInfo.FirstRewardDropId, out var );
-		for (int i = 0; i < .Count; i++)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024Pbe(m_curOldLevelInfo.ID) ? m_curOldLevelInfo.DropId : m_curOldLevelInfo.FirstRewardDropId, out var p);
+		for (int i = 0; i < p.Count; i++)
 		{
-			bool _2 = false;
-			CommonItemIconUIController commonItemIconUIController = m_itemListPool.Allocate(out _2);
-			commonItemIconUIController.SetItemInfo(.get_Item(i), .get_Item(i).m_count > 0);
+			bool p2 = false;
+			CommonItemIconUIController commonItemIconUIController = m_itemListPool.Allocate(out p2);
+			commonItemIconUIController.SetItemInfo(p.get_Item(i), p.get_Item(i).m_count > 0);
 			commonItemIconUIController.RegisterDefaultItemClick();
-			m_itemdotIns.Allocate(out _2);
+			m_itemdotIns.Allocate(out p2);
 		}
 	}
 
@@ -328,21 +328,21 @@ public sealed class OldRegionTeamUIController : UIControllerBase
 			OldRegionTeamRecCharUIController oldRegionTeamRecCharUIController = m_listRecommandCharLst.get_Item(i);
 			if (i < recommandCharInfos.Count)
 			{
-				oldRegionTeamRecCharUIController.SetActiveSafely(_1: true);
+				oldRegionTeamRecCharUIController.SetActiveSafely(p2: true);
 				oldRegionTeamRecCharUIController.UpdateCharInfo(recommandCharInfos.get_Item(i));
 			}
 			else
 			{
-				oldRegionTeamRecCharUIController.SetActiveSafely(_1: false);
+				oldRegionTeamRecCharUIController.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	private void OnSkillItemClick(int _1, SkillTypeEnum _1)
+	private void OnSkillItemClick(int p1, SkillTypeEnum p2)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			m_skillDescCtrl.ShowSkillDesc(_1, _1);
+			m_skillDescCtrl.ShowSkillDesc(p1, p2);
 		}
 	}
 
@@ -351,7 +351,7 @@ public sealed class OldRegionTeamUIController : UIControllerBase
 		if (m_curMonsterIndex > 0)
 		{
 			m_curMonsterIndex--;
-			RefreshView(_1: false);
+			RefreshView(p1: false);
 		}
 	}
 
@@ -360,7 +360,7 @@ public sealed class OldRegionTeamUIController : UIControllerBase
 		if (m_curMonsterIndex < m_curOldLevelInfo.m_showMonsterfos.Count - 1)
 		{
 			m_curMonsterIndex++;
-			RefreshView(_1: false);
+			RefreshView(p1: false);
 		}
 	}
 }

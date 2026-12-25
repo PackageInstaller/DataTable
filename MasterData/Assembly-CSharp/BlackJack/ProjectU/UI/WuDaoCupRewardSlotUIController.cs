@@ -21,65 +21,65 @@ public class WuDaoCupRewardSlotUIController : UIControllerBase
 	[AutoBind("./Lock/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_lockText;
 
-	public void UpdateSlot(WuDaoCupRewardSlotData _1)
+	public void UpdateSlot(WuDaoCupRewardSlotData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		UpdateState(_1);
-		UpdateLockText(_1.Difficulty);
-		UpdateItemIcon(_1);
+		UpdateState(p1);
+		UpdateLockText(p1.Difficulty);
+		UpdateItemIcon(p1);
 	}
 
-	private void UpdateState(WuDaoCupRewardSlotData _1)
+	private void UpdateState(WuDaoCupRewardSlotData p1)
 	{
 		if (!(m_stateCtrl == null))
 		{
-			switch (_1.State)
+			switch (p1.State)
 			{
 			case WuDaoCupRewardState.Received:
-				m_stateCtrl.SetToUIStateExtra("Got", true);
+				m_stateCtrl.SetToUIStateExtra("Got", p2: true);
 				break;
 			case WuDaoCupRewardState.Locked:
-				m_stateCtrl.SetToUIStateExtra("Lock", true);
+				m_stateCtrl.SetToUIStateExtra("Lock", p2: true);
 				break;
 			default:
-				m_stateCtrl.SetToUIStateExtra("Normal", true);
+				m_stateCtrl.SetToUIStateExtra("Normal", p2: true);
 				break;
 			}
 		}
 	}
 
-	private void UpdateLockText(int _1)
+	private void UpdateLockText(int p1)
 	{
-		ConfigDataWuDaoCupDifficultyInfo configDataWuDaoCupDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupDifficultyInfo(_1);
-		m_lockText.SetTextSafely((configDataWuDaoCupDifficultyInfo != null) ? configDataWuDaoCupDifficultyInfo.Name : _1.ToString());
+		ConfigDataWuDaoCupDifficultyInfo configDataWuDaoCupDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupDifficultyInfo(p1);
+		m_lockText.SetTextSafely((configDataWuDaoCupDifficultyInfo != null) ? configDataWuDaoCupDifficultyInfo.Name : p1.ToString());
 	}
 
-	private void UpdateItemIcon(WuDaoCupRewardSlotData _1)
+	private void UpdateItemIcon(WuDaoCupRewardSlotData p1)
 	{
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.DropId, out var _2);
-		BagItem bagItem = ((_2 != null && _2.Count > 0) ? _2.get_Item(0) : null);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1.DropId, out var p2);
+		BagItem bagItem = ((p2 != null && p2.Count > 0) ? p2.get_Item(0) : null);
 		if (bagItem == null)
 		{
 			if (m_itemIconCtrl != null)
 			{
-				m_itemIconCtrl.SetActiveSafely(_1: false);
+				m_itemIconCtrl.SetActiveSafely(p2: false);
 			}
 			return;
 		}
 		if (m_itemIconCtrl == null)
 		{
-			m_itemIconCtrl = CommonItemIconUIController.CreateItemIcon(m_itemDummy, bagItem, true, true);
+			m_itemIconCtrl = CommonItemIconUIController.CreateItemIcon(m_itemDummy, bagItem, p3: true, p4: true);
 		}
 		else
 		{
-			m_itemIconCtrl.SetActiveSafely(_1: true);
+			m_itemIconCtrl.SetActiveSafely(p2: true);
 			m_itemIconCtrl.SetItemInfo(bagItem);
 		}
-		if (_1.State == WuDaoCupRewardState.Locked)
+		if (p1.State == WuDaoCupRewardState.Locked)
 		{
 			m_itemIconCtrl.ShowGreyState();
 		}

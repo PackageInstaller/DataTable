@@ -46,48 +46,48 @@ public class WuDaoCupDifficultySelectionUIController : UIControllerBase
 		AddItemController(m_challengeItemRoot);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
 		if (m_mainStateCtrl == null)
 		{
 			return null;
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdatePanel(int _1, int _1, List<int> _1)
+	public void UpdatePanel(int p1, int p2, List<int> p3)
 	{
-		if (_1 == null)
+		if (p3 == null)
 		{
 			return;
 		}
 		for (int i = 0; i < m_itemCtrlList.Count; i++)
 		{
-			bool flag = i < _1.Count;
+			bool flag = i < p3.Count;
 			m_itemCtrlList.get_Item(i).SetActiveSafely(flag);
 			if (flag)
 			{
-				m_itemCtrlList.get_Item(i).UpdateItem(_1.get_Item(i), _1, _1);
+				m_itemCtrlList.get_Item(i).UpdateItem(p3.get_Item(i), p1, p2);
 			}
 		}
 	}
 
-	private void AddItemController(Transform _1)
+	private void AddItemController(Transform p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			WuDaoCupDifficultyItemUIController wuDaoCupDifficultyItemUIController = GameObjectUtility.AddControllerToGameObject<WuDaoCupDifficultyItemUIController>(_1.gameObject);
+			WuDaoCupDifficultyItemUIController wuDaoCupDifficultyItemUIController = GameObjectUtility.AddControllerToGameObject<WuDaoCupDifficultyItemUIController>(p1.gameObject);
 			wuDaoCupDifficultyItemUIController.EventOnClick += OnDifficultyClick;
 			m_itemCtrlList.Add(wuDaoCupDifficultyItemUIController);
 		}
 	}
 
-	private void OnDifficultyClick(int _1)
+	private void OnDifficultyClick(int p1)
 	{
 		if (EventOnDifficultyClick != null)
 		{
-			EventOnDifficultyClick(_1);
+			EventOnDifficultyClick(p1);
 		}
 	}
 }

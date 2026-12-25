@@ -62,14 +62,14 @@ public class CriManaMixerBehaviour : PlayableBehaviour
 
 	private static bool IsEditMode => false;
 
-	private void KeepAudioVolume(bool _1)
+	private void KeepAudioVolume(bool p1)
 	{
-		m_originalAudioVolume = (_1 ? m_boundMovieMaterial.player.GetVolume() : float.NaN);
-		m_originalSubAudioVolume = (_1 ? m_boundMovieMaterial.player.GetSubAudioVolume() : float.NaN);
-		m_originalExtraAudioVolume = (_1 ? m_boundMovieMaterial.player.GetExtraAudioVolume() : float.NaN);
+		m_originalAudioVolume = (p1 ? m_boundMovieMaterial.player.GetVolume() : float.NaN);
+		m_originalSubAudioVolume = (p1 ? m_boundMovieMaterial.player.GetSubAudioVolume() : float.NaN);
+		m_originalExtraAudioVolume = (p1 ? m_boundMovieMaterial.player.GetExtraAudioVolume() : float.NaN);
 	}
 
-	private bool PlayMovie(CriManaClip _1, int _1, double _1)
+	private bool PlayMovie(CriManaClip p1, int p2, double p3)
 	{
 		if (m_boundMovieMaterial == null || m_boundMovieMaterial.player == null || m_boundMovieMaterial.player.status == Player.Status.StopProcessing || m_boundMovieMaterial.player.status == Player.Status.Error)
 		{
@@ -104,79 +104,79 @@ public class CriManaMixerBehaviour : PlayableBehaviour
 				}
 			}
 		}
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Guid guid = _1.guid;
+			Guid guid = p1.guid;
 			Guid? lastClipId = m_lastClipId;
 			if (guid != lastClipId)
 			{
-				if (_1.m_movieData != null)
+				if (p1.m_movieData != null)
 				{
-					if (!_1.gcHandle.IsAllocated)
+					if (!p1.gcHandle.IsAllocated)
 					{
 						Debug.LogError("[CRIWARE] GCHandle is not Allocated!");
 						return false;
 					}
-					m_boundMovieMaterial.player.SetData(_1.gcHandle.AddrOfPinnedObject(), _1.m_movieData.bytes.LongLength);
+					m_boundMovieMaterial.player.SetData(p1.gcHandle.AddrOfPinnedObject(), p1.m_movieData.bytes.LongLength);
 				}
 				else
 				{
 					string videoPath;
-					if (string.IsNullOrEmpty(videoPath = GetVideoPath(_1.m_moviePath)))
+					if (string.IsNullOrEmpty(videoPath = GetVideoPath(p1.m_moviePath)))
 					{
 						return false;
 					}
 					m_boundMovieMaterial.player.SetFile(null, videoPath);
 				}
-				m_boundMovieMaterial.player.Loop(_1.m_loopWithinClip);
-				m_lastClipId = _1.guid;
+				m_boundMovieMaterial.player.Loop(p1.m_loopWithinClip);
+				m_lastClipId = p1.guid;
 			}
-			if (_1 > 0)
+			if (p2 > 0)
 			{
-				m_boundMovieMaterial.player.SetSeekPosition(_1);
+				m_boundMovieMaterial.player.SetSeekPosition(p2);
 			}
 			else
 			{
 				m_boundMovieMaterial.player.SetSeekPosition(0);
-				KeepAudioVolume(_1.m_fadeAudio);
+				KeepAudioVolume(p1.m_fadeAudio);
 			}
 		}
 		m_boundMovieMaterial.timerType = (m_frameSync ? Player.TimerType.User : Player.TimerType.Audio);
 		m_boundMovieMaterial.player.Start();
-		startTime = _1;
+		startTime = p3;
 		m_isPlayerPaused = m_boundMovieMaterial.player.IsPaused();
 		return true;
 	}
 
-	private bool PrepareMovie(CriManaClip _1)
+	private bool PrepareMovie(CriManaClip p1)
 	{
 		if (m_boundMovieMaterial == null || m_boundMovieMaterial.player == null || m_boundMovieMaterial.player.status != Player.Status.Stop)
 		{
 			return false;
 		}
-		if (_1.m_movieData != null)
+		if (p1.m_movieData != null)
 		{
-			if (!_1.gcHandle.IsAllocated)
+			if (!p1.gcHandle.IsAllocated)
 			{
 				Debug.LogError("[CRIWARE] GCHandle is not Allocated!");
 				return false;
 			}
-			m_boundMovieMaterial.player.SetData(_1.gcHandle.AddrOfPinnedObject(), _1.m_movieData.bytes.LongLength);
+			m_boundMovieMaterial.player.SetData(p1.gcHandle.AddrOfPinnedObject(), p1.m_movieData.bytes.LongLength);
 		}
 		else
 		{
 			string videoPath;
-			if (string.IsNullOrEmpty(videoPath = GetVideoPath(_1.m_moviePath)))
+			if (string.IsNullOrEmpty(videoPath = GetVideoPath(p1.m_moviePath)))
 			{
 				return false;
 			}
 			m_boundMovieMaterial.player.SetFile(null, videoPath);
 		}
-		m_boundMovieMaterial.player.Loop(_1.m_loopWithinClip);
+		m_boundMovieMaterial.player.Loop(p1.m_loopWithinClip);
 		m_boundMovieMaterial.player.SetSeekPosition(0);
-		m_lastClipId = _1.guid;
+		m_lastClipId = p1.guid;
 		m_boundMovieMaterial.player.Prepare();
-		KeepAudioVolume(_1.m_fadeAudio);
+		KeepAudioVolume(p1.m_fadeAudio);
 		return true;
 	}
 
@@ -208,9 +208,9 @@ public class CriManaMixerBehaviour : PlayableBehaviour
 		return true;
 	}
 
-	private static bool IsPlayerPreparing(Player _1)
+	private static bool IsPlayerPreparing(Player p1)
 	{
-		Player.Status status = _1.status;
+		Player.Status status = p1.status;
 		if (status != Player.Status.Dechead && status != Player.Status.Prep)
 		{
 			return status == Player.Status.WaitPrep;
@@ -218,65 +218,65 @@ public class CriManaMixerBehaviour : PlayableBehaviour
 		return true;
 	}
 
-	private static bool IsPlayerStopped(Player _1)
+	private static bool IsPlayerStopped(Player p1)
 	{
-		return _1.status == Player.Status.Stop;
+		return p1.status == Player.Status.Stop;
 	}
 
-	private static bool IsPlayerError(Player _1)
+	private static bool IsPlayerError(Player p1)
 	{
-		return _1.status == Player.Status.Error;
+		return p1.status == Player.Status.Error;
 	}
 
-	private static bool IsPlayerReadyOrPlaying(Player _1)
+	private static bool IsPlayerReadyOrPlaying(Player p1)
 	{
-		if (_1.status != Player.Status.Ready && _1.status != Player.Status.ReadyForRendering)
+		if (p1.status != Player.Status.Ready && p1.status != Player.Status.ReadyForRendering)
 		{
-			return _1.status == Player.Status.Playing;
+			return p1.status == Player.Status.Playing;
 		}
 		return true;
 	}
 
-	private IEnumerator ProcessFrameOnSeeking(TimelineClip _1, CriManaClip _1, double _1)
+	private IEnumerator ProcessFrameOnSeeking(TimelineClip p1, CriManaClip p2, double p3)
 	{
-		if (m_boundMovieMaterial == null || m_boundMovieMaterial.player == null || _1 == null || _1 == null)
+		if (m_boundMovieMaterial == null || m_boundMovieMaterial.player == null || p1 == null || p2 == null)
 		{
 			yield break;
 		}
-		m_currentSeekingFrameTime = _1;
+		m_currentSeekingFrameTime = p3;
 		yield return null;
-		if (m_currentSeekingFrameTime != _1 || m_boundMovieMaterial.player == null)
+		if (m_currentSeekingFrameTime != p3 || m_boundMovieMaterial.player == null)
 		{
 			yield break;
 		}
 		ForceSyncedStop();
-		if (_1.m_movieData != null)
+		if (p2.m_movieData != null)
 		{
-			if (!_1.gcHandle.IsAllocated)
+			if (!p2.gcHandle.IsAllocated)
 			{
 				Debug.LogError("[CRIWARE] GCHandle is not Allocated!");
 				yield break;
 			}
-			if (_1.gcHandle.Target == null)
+			if (p2.gcHandle.Target == null)
 			{
 				yield break;
 			}
-			m_boundMovieMaterial.player.SetData(_1.gcHandle.AddrOfPinnedObject(), _1.m_movieData.bytes.LongLength);
+			m_boundMovieMaterial.player.SetData(p2.gcHandle.AddrOfPinnedObject(), p2.m_movieData.bytes.LongLength);
 		}
 		else
 		{
 			string videoPath;
-			if (string.IsNullOrEmpty(videoPath = GetVideoPath(_1.m_moviePath)))
+			if (string.IsNullOrEmpty(videoPath = GetVideoPath(p2.m_moviePath)))
 			{
 				yield break;
 			}
 			m_boundMovieMaterial.player.SetFile(null, videoPath);
 		}
-		int seekFrame = _1.GetSeekFrame(_1 - _1.start, _1.m_loopWithinClip);
+		int seekFrame = p2.GetSeekFrame(p3 - p1.start, p2.m_loopWithinClip);
 		m_boundMovieMaterial.player.SetSeekPosition(seekFrame);
-		PausePlayer(_1: true);
+		PausePlayer(p1: true);
 		m_boundMovieMaterial.player.Start();
-		m_lastClipId = _1.guid;
+		m_lastClipId = p2.guid;
 		bool movieInfoReplaced = false;
 		while (IsPlayerPreparing(m_boundMovieMaterial.player) || !m_boundMovieMaterial.player.HasRenderedNewFrame())
 		{
@@ -285,7 +285,7 @@ public class CriManaMixerBehaviour : PlayableBehaviour
 			{
 				yield break;
 			}
-			if (m_currentSeekingFrameTime != _1)
+			if (m_currentSeekingFrameTime != p3)
 			{
 				break;
 			}
@@ -293,7 +293,7 @@ public class CriManaMixerBehaviour : PlayableBehaviour
 			m_boundMovieMaterial.player.OnWillRenderObject(m_boundMovieMaterial);
 			if (!movieInfoReplaced && IsPlayerReadyOrPlaying(m_boundMovieMaterial.player))
 			{
-				_1.ReplaceMovieInfo(m_boundMovieMaterial.player.movieInfo);
+				p2.ReplaceMovieInfo(m_boundMovieMaterial.player.movieInfo);
 				movieInfoReplaced = true;
 			}
 			if (IsPlayerError(m_boundMovieMaterial.player))
@@ -302,14 +302,14 @@ public class CriManaMixerBehaviour : PlayableBehaviour
 				break;
 			}
 		}
-		ForceSyncedStop(_1: true);
+		ForceSyncedStop(p1: true);
 	}
 
-	private void ForceSyncedStop(bool _1 = false)
+	private void ForceSyncedStop(bool p1 = false)
 	{
 		if (m_boundMovieMaterial.player != null)
 		{
-			if (_1)
+			if (p1)
 			{
 				m_boundMovieMaterial.player.StopForSeek();
 			}
@@ -326,19 +326,19 @@ public class CriManaMixerBehaviour : PlayableBehaviour
 		}
 	}
 
-	public override void ProcessFrame(Playable _1, FrameData _1, object _1)
+	public override void ProcessFrame(Playable p1, FrameData p2, object p3)
 	{
-		if (_1.GetInputCount() <= 0 || _1 == null)
+		if (p1.GetInputCount() <= 0 || p3 == null)
 		{
 			return;
 		}
 		if (m_PlayableDirector.state == PlayState.Paused)
 		{
-			PausePlayer(_1: true);
+			PausePlayer(p1: true);
 		}
 		else
 		{
-			PausePlayer(_1: false);
+			PausePlayer(p1: false);
 		}
 		double time = m_PlayableDirector.time;
 		ClipState clipState = ClipState.Idle;
@@ -525,30 +525,30 @@ public class CriManaMixerBehaviour : PlayableBehaviour
 		}
 	}
 
-	public override void OnBehaviourPlay(Playable _1, FrameData _1)
+	public override void OnBehaviourPlay(Playable p1, FrameData p2)
 	{
-		base.OnBehaviourPlay(_1, _1);
-		PausePlayer(_1: false);
+		base.OnBehaviourPlay(p1, p2);
+		PausePlayer(p1: false);
 	}
 
-	public override void OnBehaviourPause(Playable _1, FrameData _1)
+	public override void OnBehaviourPause(Playable p1, FrameData p2)
 	{
-		base.OnBehaviourPause(_1, _1);
-		PausePlayer(_1: true);
+		base.OnBehaviourPause(p1, p2);
+		PausePlayer(p1: true);
 	}
 
-	private void PausePlayer(bool _1)
+	private void PausePlayer(bool p1)
 	{
-		if (!(m_boundMovieMaterial == null) && m_boundMovieMaterial.player != null && m_isPlayerPaused != _1)
+		if (!(m_boundMovieMaterial == null) && m_boundMovieMaterial.player != null && m_isPlayerPaused != p1)
 		{
-			m_boundMovieMaterial.player.Pause(_1);
-			m_isPlayerPaused = _1;
+			m_boundMovieMaterial.player.Pause(p1);
+			m_isPlayerPaused = p1;
 		}
 	}
 
-	public override void OnGraphStart(Playable _1)
+	public override void OnGraphStart(Playable p1)
 	{
-		base.OnGraphStart(_1);
+		base.OnGraphStart(p1);
 		if (IsEditMode && m_boundMovieMaterial != null)
 		{
 			m_boundMovieMaterial.PlayerManualInitialize();
@@ -574,9 +574,9 @@ public class CriManaMixerBehaviour : PlayableBehaviour
 		}
 	}
 
-	public override void OnGraphStop(Playable _1)
+	public override void OnGraphStop(Playable p1)
 	{
-		base.OnGraphStop(_1);
+		base.OnGraphStop(p1);
 		if (IsEditMode)
 		{
 			if (StopMovie())
@@ -595,9 +595,9 @@ public class CriManaMixerBehaviour : PlayableBehaviour
 		}
 	}
 
-	public override void OnPlayableCreate(Playable _1)
+	public override void OnPlayableCreate(Playable p1)
 	{
-		base.OnPlayableCreate(_1);
+		base.OnPlayableCreate(p1);
 		if (IsEditMode)
 		{
 			Debug.LogError("[CriManaMixerBehaviour] Is Initialized:" + CriManaPlugin.IsLibraryInitialized());
@@ -620,9 +620,9 @@ public class CriManaMixerBehaviour : PlayableBehaviour
 		m_movieMixerState = MovieMixerState.Stopped;
 	}
 
-	public override void OnPlayableDestroy(Playable _1)
+	public override void OnPlayableDestroy(Playable p1)
 	{
-		base.OnPlayableDestroy(_1);
+		base.OnPlayableDestroy(p1);
 		if (!IsEditMode)
 		{
 			StopMovie();
@@ -638,13 +638,13 @@ public class CriManaMixerBehaviour : PlayableBehaviour
 	{
 	}
 
-	private void StartCorutine(IEnumerator _1)
+	private void StartCorutine(IEnumerator p1)
 	{
 	}
 
-	public static string GetVideoPath(string _1)
+	public static string GetVideoPath(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return "";
 		}
@@ -660,18 +660,18 @@ public class CriManaMixerBehaviour : PlayableBehaviour
 		string text = "";
 		if (Application.isEditor && gameClientSetting.ResourcesSetting.DisableAssetBundle)
 		{
-			text = $"{Application.dataPath}/{gameClientSetting.AudioSetting.CRIVideoAssetPathRootForEditor}/{_1}.usm";
+			text = $"{Application.dataPath}/{gameClientSetting.AudioSetting.CRIVideoAssetPathRootForEditor}/{p1}.usm";
 			if (File.Exists(text))
 			{
 				return text;
 			}
 			return "";
 		}
-		text = $"{Application.persistentDataPath}/{gameClientSetting.ResourcesSetting.ResaveFileDestDir}/{gameClientSetting.AudioSetting.CRIVideoAssetPathRoot}/{_1}.usm";
+		text = $"{Application.persistentDataPath}/{gameClientSetting.ResourcesSetting.ResaveFileDestDir}/{gameClientSetting.AudioSetting.CRIVideoAssetPathRoot}/{p1}.usm";
 		if (File.Exists(text))
 		{
 			return text;
 		}
-		return $"{gameClientSetting.ResourcesSetting.ResaveFileDestDir}/{gameClientSetting.AudioSetting.CRIVideoAssetPathRoot}/{_1}.usm";
+		return $"{gameClientSetting.ResourcesSetting.ResaveFileDestDir}/{gameClientSetting.AudioSetting.CRIVideoAssetPathRoot}/{p1}.usm";
 	}
 }

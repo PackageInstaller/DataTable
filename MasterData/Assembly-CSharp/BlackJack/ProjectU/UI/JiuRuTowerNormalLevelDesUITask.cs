@@ -5,7 +5,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JiuRuTowerNormalLevelDesUITask(string _1) : JiuRuTowerLevelDescBaseUITask(_1)
+public class JiuRuTowerNormalLevelDesUITask(string p1) : JiuRuTowerLevelDescBaseUITask(p1)
 {
 	private JiuRuTowerNormalLevelDesUIController m_mainCtrl;
 
@@ -36,7 +36,7 @@ public class JiuRuTowerNormalLevelDesUITask(string _1) : JiuRuTowerLevelDescBase
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(JiuruTowerType _1, int _1)
+	public static void StartUITask(JiuruTowerType p1, int p2)
 	{
 		if (!JiuRuTowerUtil.IsJiuRuTowerOpen())
 		{
@@ -44,24 +44,24 @@ public class JiuRuTowerNormalLevelDesUITask(string _1) : JiuRuTowerLevelDescBase
 			return;
 		}
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, TaskName);
-		uIIntentReturnable.SetParam("LevelId", _1);
-		uIIntentReturnable.SetParam("TowerType", _1);
+		uIIntentReturnable.SetParam("LevelId", p2);
+		uIIntentReturnable.SetParam("TowerType", p1);
 		if (!(UIManager.Instance.StartUITask(uIIntentReturnable) is JiuRuTowerNormalLevelDesUITask))
 		{
 			Debug.LogError("JiuRuTowerNormalLevelDesUITask.StartUITask start fail");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -101,21 +101,21 @@ public class JiuRuTowerNormalLevelDesUITask(string _1) : JiuRuTowerLevelDescBase
 		m_mainCtrl.UpdateAffixDescPanel(configDataJiuruTowerLevelInfo.AffixIdList, m_towerType);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_baseCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_baseCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	protected override void OnBattleButtonClick(UIControllerBase _1)
+	protected override void OnBattleButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuTowerLevelDescBaseUITask.OnBattleButtonClick");
 		SendBattleStartNetTask(m_towerType, m_curLevelId, 0, m_curLevelInfo.BattleSceneId);
 	}
 
-	protected new virtual void InitPipeLineCtx(UIIntent _1)
+	protected new virtual void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom)
+		if (p1 is UIIntentCustom)
 		{
-			base.InitPipeLineCtx(_1);
+			base.InitPipeLineCtx(p1);
 		}
 	}
 }

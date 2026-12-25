@@ -25,7 +25,7 @@ public class ShowCombatUIPanelProcessClip : ProcessClip
 		}
 		if (sceneActor != null && sceneActor2 != null)
 		{
-			CombatActorWrap combatActorWrap = new CombatActorWrap
+			CombatActorWrap p = new CombatActorWrap
 			{
 				attackerId = srcId,
 				cooperateAttackerId = cooperateActorId,
@@ -33,7 +33,7 @@ public class ShowCombatUIPanelProcessClip : ProcessClip
 				skillId = skillId,
 				onEnd = End
 			};
-			Singleton<EventManager>.Instance._0024VNb(EventID.CombatFlow_OnShowCombatUIPanel, combatActorWrap);
+			Singleton<EventManager>.Instance._0024BOb(EventID.CombatFlow_OnShowCombatUIPanel, p);
 		}
 		else
 		{

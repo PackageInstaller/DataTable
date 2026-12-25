@@ -35,21 +35,21 @@ public class BattleTeamActiveProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		Singleton<EventManager>.Instance._0024WNb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, actionProcessTeamActive.m_team, isInstant, EndTeamActiveEvent);
-		if (!BattleCardGameHelper.IsCardGame() || !BattleStaticVar.activeTeam._0024VHA())
+		Singleton<EventManager>.Instance._0024COb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, actionProcessTeamActive.m_team, isInstant, EndTeamActiveEvent);
+		if (!BattleCardGameHelper.IsCardGame() || !BattleStaticVar.activeTeam._0024kiA())
 		{
 			EndCameraFocus();
 			return;
 		}
-		BattleActorInfo refinerActorInfo = BattleActorInfoManager.Instance.GetRefinerActorInfo(BattleStaticVar.activeTeam._0024oHA());
+		BattleActorInfo refinerActorInfo = BattleActorInfoManager.Instance.GetRefinerActorInfo(BattleStaticVar.activeTeam._0024CiA());
 		if (refinerActorInfo != null)
 		{
 			if (BattleStaticVar.IsSouShenPVPTest)
 			{
-				Singleton<SouShenBattleClientManager>.Instance.SetActiveHandCardController(BattleStaticVar.activeTeam._0024oHA());
+				Singleton<SouShenBattleClientManager>.Instance.SetActiveHandCardController(BattleStaticVar.activeTeam._0024CiA());
 				BattleStaticVar.hostTeam = BattleStaticVar.activeTeam;
 			}
-			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(refinerActorInfo.RawLocation, _1: true, _1: false, EndCameraFocus);
+			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(refinerActorInfo.RawLocation, p2: true, p3: false, EndCameraFocus);
 		}
 		else
 		{
@@ -71,7 +71,7 @@ public class BattleTeamActiveProcessClip : ActionProcessClip
 
 	private void TrySaveSnapShot()
 	{
-		if (!BattleHelper._0024WUb() || BattleStaticVar.activeTeam._0024oHA() != BattleStaticVar.hostTeamControllerId)
+		if (!BattleHelper._0024eVb() || BattleStaticVar.activeTeam._0024CiA() != BattleStaticVar.hostTeamControllerId)
 		{
 			m_endSaveSnapShot = true;
 			TryEnd();

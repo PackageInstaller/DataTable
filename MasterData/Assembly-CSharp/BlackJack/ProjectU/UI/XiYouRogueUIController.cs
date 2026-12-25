@@ -58,29 +58,29 @@ public class XiYouRogueUIController : UIControllerBase
 		m_currencyCtrl = GameObjectUtility.AddControllerToGameObject<CurrencyItemUIController>(m_currencyRoot);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(XiyouGameInfo _1, bool _1)
+	public void UpdatePanel(XiyouGameInfo p1, bool p2)
 	{
-		PlayerInfoCtrl.UpdatePlayerInfo(_1, _1);
+		PlayerInfoCtrl.UpdatePlayerInfo(p1, p2);
 		if (ConfigDataLoader.Instance.GetConfigDataItemInfo(XiYouRogueUIUtil.ConstInfo.GoldItemId) != null)
 		{
 			m_currencyCtrl.ShowItem(XiYouRogueUIUtil.ConstInfo.GoldItemId);
 		}
-		m_currencyCtrl.m_text.text = _1.Gold.ToString();
-		if (m_goldCount < _1.Gold && !_1)
+		m_currencyCtrl.m_text.text = p1.Gold.ToString();
+		if (m_goldCount < p1.Gold && !p2)
 		{
 			m_currencyGetEffectStateCtrl.SetToUIStateExtra("Show");
 		}
-		m_goldCount = _1.Gold;
-		ConfigDataXiyouDifficultyEffectInfo configDataXiyouDifficultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouDifficultyEffectInfo(_1.DifficultyConfId);
+		m_goldCount = p1.Gold;
+		ConfigDataXiyouDifficultyEffectInfo configDataXiyouDifficultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouDifficultyEffectInfo(p1.DifficultyConfId);
 		m_hardText.text = configDataXiyouDifficultyEffectInfo.Name;
-		m_shopCoinCount.SetTextSafely(_1.CardShopInfo.PackCoinCount);
+		m_shopCoinCount.SetTextSafely(p1.CardShopInfo.PackCoinCount);
 		bool flag = false;
-		foreach (KeyValuePair<int, int> item in _1.CardShopInfo.PackId2Count)
+		foreach (KeyValuePair<int, int> item in p1.CardShopInfo.PackId2Count)
 		{
 			if (item.Value > 0)
 			{

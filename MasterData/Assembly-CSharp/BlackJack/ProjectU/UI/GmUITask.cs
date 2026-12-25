@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class GmUITask(string _1) : UITask(_1)
+public sealed class GmUITask(string p1) : UITask(p1)
 {
 	private GmUIController m_mainCtrl;
 
@@ -51,10 +51,10 @@ public sealed class GmUITask(string _1) : UITask(_1)
 		UIUtility.SetLayerProperty(MainLayer, 100);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterEvents();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -63,10 +63,10 @@ public sealed class GmUITask(string _1) : UITask(_1)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterEvents();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -105,17 +105,17 @@ public sealed class GmUITask(string _1) : UITask(_1)
 		PlayerCtx.EventOnSelectCardStatistics -= EventOnSelectCardStatistics;
 	}
 
-	private void EventOnOutputBagItem(List<BagItem> _1)
+	private void EventOnOutputBagItem(List<BagItem> p1)
 	{
-		m_mainCtrl.ShowOutputBagItem(_1);
+		m_mainCtrl.ShowOutputBagItem(p1);
 	}
 
-	private void EventOnSelectCardStatistics(Dictionary<int, SelectedPoolStatistics> _1, List<SelectedCardUnit> _1)
+	private void EventOnSelectCardStatistics(Dictionary<int, SelectedPoolStatistics> p1, List<SelectedCardUnit> p2)
 	{
-		m_mainCtrl.ShowSelectCardStatisticsInfo(_1, _1);
+		m_mainCtrl.ShowSelectCardStatisticsInfo(p1, p2);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
@@ -124,7 +124,7 @@ public sealed class GmUITask(string _1) : UITask(_1)
 		}, FadeStyle.Black, -1f, 0f);
 	}
 
-	private void OnShowLevel(UIControllerBase _1)
+	private void OnShowLevel(UIControllerBase p1)
 	{
 		LevelUITask.StartLevelUITask();
 	}
@@ -137,8 +137,8 @@ public sealed class GmUITask(string _1) : UITask(_1)
 
 	public static GmUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(GmUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom) is GmUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(GmUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p) is GmUITask result))
 		{
 			Debug.LogError("start GmUITask error");
 			return null;

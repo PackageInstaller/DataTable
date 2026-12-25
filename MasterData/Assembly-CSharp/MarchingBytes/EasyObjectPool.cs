@@ -59,52 +59,52 @@ public class EasyObjectPool : MonoBehaviour
 		}
 	}
 
-	public GameObject GetObjectFromPool(string _1, Vector3 _1, Quaternion _1)
+	public GameObject GetObjectFromPool(string p1, Vector3 p2, Quaternion p3)
 	{
 		GameObject gameObject = null;
-		if (poolDictionary.ContainsKey(_1))
+		if (poolDictionary.ContainsKey(p1))
 		{
-			gameObject = poolDictionary.get_Item(_1).NextAvailableObject(_1, _1);
+			gameObject = poolDictionary.get_Item(p1).NextAvailableObject(p2, p3);
 			if (gameObject == null)
 			{
-				Debug.LogWarning("No object available in pool. Consider setting fixedSize to false.: " + _1);
+				Debug.LogWarning("No object available in pool. Consider setting fixedSize to false.: " + p1);
 			}
 		}
 		else
 		{
-			Debug.LogError("Invalid pool name specified: " + _1);
+			Debug.LogError("Invalid pool name specified: " + p1);
 		}
 		return gameObject;
 	}
 
-	public GameObject GetObjectFromPool(string _1)
+	public GameObject GetObjectFromPool(string p1)
 	{
 		GameObject gameObject = null;
-		if (poolDictionary.ContainsKey(_1))
+		if (poolDictionary.ContainsKey(p1))
 		{
-			gameObject = poolDictionary.get_Item(_1).NextAvailableObject();
+			gameObject = poolDictionary.get_Item(p1).NextAvailableObject();
 			if (gameObject == null)
 			{
-				Debug.LogWarning("No object available in pool. Consider setting fixedSize to false.: " + _1);
+				Debug.LogWarning("No object available in pool. Consider setting fixedSize to false.: " + p1);
 			}
 		}
 		else
 		{
-			Debug.LogError("Invalid pool name specified: " + _1);
+			Debug.LogError("Invalid pool name specified: " + p1);
 		}
 		return gameObject;
 	}
 
-	public void ReturnObjectToPool(GameObject _1, bool _1 = true)
+	public void ReturnObjectToPool(GameObject p1, bool p2 = true)
 	{
-		PoolObject component = _1.GetComponent<PoolObject>();
+		PoolObject component = p1.GetComponent<PoolObject>();
 		if (component == null)
 		{
-			Debug.LogWarning("Specified object is not a pooled instance: " + _1.name);
+			Debug.LogWarning("Specified object is not a pooled instance: " + p1.name);
 		}
 		else if (poolDictionary.ContainsKey(component.poolName))
 		{
-			poolDictionary.get_Item(component.poolName).ReturnObjectToPool(component, _1);
+			poolDictionary.get_Item(component.poolName).ReturnObjectToPool(component, p2);
 		}
 		else
 		{
@@ -112,22 +112,22 @@ public class EasyObjectPool : MonoBehaviour
 		}
 	}
 
-	public Stack<PoolObject> GetObjectPoolByName(string _1)
+	public Stack<PoolObject> GetObjectPoolByName(string p1)
 	{
 		Pool value = null;
-		if (poolDictionary.TryGetValue(_1, out value))
+		if (poolDictionary.TryGetValue(p1, out value))
 		{
 			return value.GetObjectPoolStack();
 		}
 		return null;
 	}
 
-	public PoolInfo GetPoolInfoByName(string _1)
+	public PoolInfo GetPoolInfoByName(string p1)
 	{
 		PoolInfo[] array = this.poolInfo;
 		foreach (PoolInfo poolInfo in array)
 		{
-			if (poolInfo.poolName == _1)
+			if (poolInfo.poolName == p1)
 			{
 				return poolInfo;
 			}
@@ -136,14 +136,14 @@ public class EasyObjectPool : MonoBehaviour
 	}
 
 	[Obsolete("为维护统一使用风格，请使用手动添加PoolInfo[]")]
-	public void AddPool(GameObject _1, int _1 = 3, bool _1 = false)
+	public void AddPool(GameObject p1, int p2 = 3, bool p3 = false)
 	{
 		PoolInfo item = new PoolInfo
 		{
-			prefab = _1,
-			poolSize = _1,
-			poolName = _1.name,
-			fixedSize = _1
+			prefab = p1,
+			poolSize = p2,
+			poolName = p1.name,
+			fixedSize = p3
 		};
 		List<PoolInfo> list = poolInfo.ToList();
 		if (!list.Contains(item))
@@ -153,11 +153,11 @@ public class EasyObjectPool : MonoBehaviour
 		poolInfo = list.ToArray();
 	}
 
-	protected void OnPoolObjectCreated(string _1, GameObject _1)
+	protected void OnPoolObjectCreated(string p1, GameObject p2)
 	{
 		if (EventOnPoolObjectCreated != null)
 		{
-			EventOnPoolObjectCreated(_1, _1);
+			EventOnPoolObjectCreated(p1, p2);
 		}
 	}
 }

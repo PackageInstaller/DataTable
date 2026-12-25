@@ -70,16 +70,16 @@ public class GuildApplyListUIController : UIControllerBase
 		m_scrollPool.CreatePools();
 	}
 
-	public void Show(IGuild _1, IEnumerable<UserSummary> _1)
+	public void Show(IGuild p1, IEnumerable<UserSummary> p2)
 	{
 		m_stateCtrl.SetToUIStateExtra("Show");
-		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, true, true);
-		m_bAutoJoin = _1?._0024YAC() ?? false;
+		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, p2: true);
+		m_bAutoJoin = p1?._0024TBC() ?? false;
 		m_autoButton.gameObject.GetComponent<CommonUIStateController>().SetToUIStateExtra(m_bAutoJoin ? "Selected" : "Normal");
 		m_userList.Clear();
-		if (_1 != null && _1.Count() > 0)
+		if (p2 != null && p2.Count() > 0)
 		{
-			m_userList.AddRange(_1);
+			m_userList.AddRange(p2);
 		}
 		m_scrollView.totalCount = m_userList.Count;
 		m_scrollView.RefillCells();
@@ -87,26 +87,26 @@ public class GuildApplyListUIController : UIControllerBase
 
 	public void Close()
 	{
-		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, false, true);
+		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, p2: false);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		GuildApplyItemUIController component = _1.GetComponent<GuildApplyItemUIController>();
+		GuildApplyItemUIController component = p2.GetComponent<GuildApplyItemUIController>();
 		component.Init(component);
 		component.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnUIItemNeedFill));
 		component.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemClick, new Action<UIControllerBase>(OnUIItemClick));
 		component.EventOnApplyClick += OnApplyItemClick;
 	}
 
-	private void OnUIItemNeedFill(UIControllerBase _1)
+	private void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		GuildApplyItemUIController guildApplyItemUIController = _1 as GuildApplyItemUIController;
-		UserSummary userSummary = ((m_userList != null && m_userList.Count > guildApplyItemUIController.ItemIndex) ? m_userList.get_Item(guildApplyItemUIController.ItemIndex) : null);
-		guildApplyItemUIController.UpdateInfo(userSummary);
+		GuildApplyItemUIController guildApplyItemUIController = p1 as GuildApplyItemUIController;
+		UserSummary p2 = ((m_userList != null && m_userList.Count > guildApplyItemUIController.ItemIndex) ? m_userList.get_Item(guildApplyItemUIController.ItemIndex) : null);
+		guildApplyItemUIController.UpdateInfo(p2);
 	}
 
-	private void OnUIItemClick(UIControllerBase _1)
+	private void OnUIItemClick(UIControllerBase p1)
 	{
 	}
 
@@ -136,15 +136,15 @@ public class GuildApplyListUIController : UIControllerBase
 		}
 	}
 
-	private void OnApplyItemClick(UserSummary _1, bool _1)
+	private void OnApplyItemClick(UserSummary p1, bool p2)
 	{
-		if (_1 && EventOnApproveClick != null)
+		if (p2 && EventOnApproveClick != null)
 		{
-			EventOnApproveClick(_1);
+			EventOnApproveClick(p1);
 		}
-		if (!_1 && EventOnRefuseClick != null)
+		if (!p2 && EventOnRefuseClick != null)
 		{
-			EventOnRefuseClick(_1);
+			EventOnRefuseClick(p1);
 		}
 	}
 

@@ -42,7 +42,7 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 
 	public const int NeedSeasoningSequqnceFieldNumber = 7;
 
-	private static readonly FieldCodec<HomeCookingSeasoningType> _repeated_NeedSeasoningSequqnce_codec = FieldCodec.ForEnum(58u, (HomeCookingSeasoningType result) => (int)result, (int result) => (HomeCookingSeasoningType)result);
+	private static readonly FieldCodec<HomeCookingSeasoningType> _repeated_NeedSeasoningSequqnce_codec = FieldCodec.ForEnum(58u, (HomeCookingSeasoningType p1) => (int)p1, (int p1) => (HomeCookingSeasoningType)p1);
 
 	private RepeatedField<HomeCookingSeasoningType> NeedSeasoningSequqnce_ = CommonFields.DefaultHomeCookingSeasoningTypes;
 
@@ -78,7 +78,7 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 
 	public const int AppearSeasoningsFieldNumber = 15;
 
-	private static readonly FieldCodec<HomeCookingSeasoningType> _repeated_AppearSeasonings_codec = FieldCodec.ForEnum(122u, (HomeCookingSeasoningType result) => (int)result, (int result) => (HomeCookingSeasoningType)result);
+	private static readonly FieldCodec<HomeCookingSeasoningType> _repeated_AppearSeasonings_codec = FieldCodec.ForEnum(122u, (HomeCookingSeasoningType p1) => (int)p1, (int p1) => (HomeCookingSeasoningType)p1);
 
 	private RepeatedField<HomeCookingSeasoningType> AppearSeasonings_ = CommonFields.DefaultHomeCookingSeasoningTypes;
 
@@ -244,7 +244,7 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 		}
 	}
 
-	public string DishName => ConfigDataUtils._0024MGb(DishNameStrKey);
+	public string DishName => ConfigDataUtils._0024Shb(DishNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string SecretDishDescriptionStrKey
@@ -259,7 +259,7 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 		}
 	}
 
-	public string SecretDishDescription => ConfigDataUtils._0024MGb(SecretDishDescriptionStrKey);
+	public string SecretDishDescription => ConfigDataUtils._0024Shb(SecretDishDescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFoodInfo()
@@ -267,26 +267,26 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFoodInfo(ConfigDataFoodInfo _1)
+	public ConfigDataFoodInfo(ConfigDataFoodInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Materials_ = _1.Materials_.Clone();
-		FoodQuality_ = _1.FoodQuality_.Clone();
-		KnackCount_ = _1.KnackCount_;
-		DeliciousFoodId_ = _1.DeliciousFoodId_;
-		NeedSeasoningSequqnce_ = _1.NeedSeasoningSequqnce_.Clone();
-		NormalEnergyVal_ = _1.NormalEnergyVal_;
-		SignalGameMaxKnack_ = _1.SignalGameMaxKnack_;
-		MaxKnack_ = _1.MaxKnack_;
-		SolidFoodId_ = _1.SolidFoodId_;
-		Favorability_ = _1.Favorability_;
-		TargetKnackCount_ = _1.TargetKnackCount_;
-		JammingIngredients_ = _1.JammingIngredients_.Clone();
-		AppearSeasonings_ = _1.AppearSeasonings_.Clone();
-		DishNameStrKey_ = _1.DishNameStrKey_;
-		SecretDishDescriptionStrKey_ = _1.SecretDishDescriptionStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Materials_ = p1.Materials_.Clone();
+		FoodQuality_ = p1.FoodQuality_.Clone();
+		KnackCount_ = p1.KnackCount_;
+		DeliciousFoodId_ = p1.DeliciousFoodId_;
+		NeedSeasoningSequqnce_ = p1.NeedSeasoningSequqnce_.Clone();
+		NormalEnergyVal_ = p1.NormalEnergyVal_;
+		SignalGameMaxKnack_ = p1.SignalGameMaxKnack_;
+		MaxKnack_ = p1.MaxKnack_;
+		SolidFoodId_ = p1.SolidFoodId_;
+		Favorability_ = p1.Favorability_;
+		TargetKnackCount_ = p1.TargetKnackCount_;
+		JammingIngredients_ = p1.JammingIngredients_.Clone();
+		AppearSeasonings_ = p1.AppearSeasonings_.Clone();
+		DishNameStrKey_ = p1.DishNameStrKey_;
+		SecretDishDescriptionStrKey_ = p1.SecretDishDescriptionStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -296,87 +296,87 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFoodInfo);
+		return Equals(p1 as ConfigDataFoodInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFoodInfo _1)
+	public bool Equals(ConfigDataFoodInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Materials_.Equals(_1.Materials_))
+		if (!Materials_.Equals(p1.Materials_))
 		{
 			return false;
 		}
-		if (!FoodQuality_.Equals(_1.FoodQuality_))
+		if (!FoodQuality_.Equals(p1.FoodQuality_))
 		{
 			return false;
 		}
-		if (KnackCount != _1.KnackCount)
+		if (KnackCount != p1.KnackCount)
 		{
 			return false;
 		}
-		if (DeliciousFoodId != _1.DeliciousFoodId)
+		if (DeliciousFoodId != p1.DeliciousFoodId)
 		{
 			return false;
 		}
-		if (!NeedSeasoningSequqnce_.Equals(_1.NeedSeasoningSequqnce_))
+		if (!NeedSeasoningSequqnce_.Equals(p1.NeedSeasoningSequqnce_))
 		{
 			return false;
 		}
-		if (NormalEnergyVal != _1.NormalEnergyVal)
+		if (NormalEnergyVal != p1.NormalEnergyVal)
 		{
 			return false;
 		}
-		if (SignalGameMaxKnack != _1.SignalGameMaxKnack)
+		if (SignalGameMaxKnack != p1.SignalGameMaxKnack)
 		{
 			return false;
 		}
-		if (MaxKnack != _1.MaxKnack)
+		if (MaxKnack != p1.MaxKnack)
 		{
 			return false;
 		}
-		if (SolidFoodId != _1.SolidFoodId)
+		if (SolidFoodId != p1.SolidFoodId)
 		{
 			return false;
 		}
-		if (Favorability != _1.Favorability)
+		if (Favorability != p1.Favorability)
 		{
 			return false;
 		}
-		if (TargetKnackCount != _1.TargetKnackCount)
+		if (TargetKnackCount != p1.TargetKnackCount)
 		{
 			return false;
 		}
-		if (!JammingIngredients_.Equals(_1.JammingIngredients_))
+		if (!JammingIngredients_.Equals(p1.JammingIngredients_))
 		{
 			return false;
 		}
-		if (!AppearSeasonings_.Equals(_1.AppearSeasonings_))
+		if (!AppearSeasonings_.Equals(p1.AppearSeasonings_))
 		{
 			return false;
 		}
-		if (DishNameStrKey != _1.DishNameStrKey)
+		if (DishNameStrKey != p1.DishNameStrKey)
 		{
 			return false;
 		}
-		if (SecretDishDescriptionStrKey != _1.SecretDishDescriptionStrKey)
+		if (SecretDishDescriptionStrKey != p1.SecretDishDescriptionStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -446,71 +446,71 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Materials_.WriteTo(_1, _repeated_Materials_codec);
-		FoodQuality_.WriteTo(_1, _repeated_FoodQuality_codec);
+		Materials_.WriteTo(p1, _repeated_Materials_codec);
+		FoodQuality_.WriteTo(p1, _repeated_FoodQuality_codec);
 		if (KnackCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(KnackCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(KnackCount);
 		}
 		if (DeliciousFoodId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DeliciousFoodId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DeliciousFoodId);
 		}
-		NeedSeasoningSequqnce_.WriteTo(_1, _repeated_NeedSeasoningSequqnce_codec);
+		NeedSeasoningSequqnce_.WriteTo(p1, _repeated_NeedSeasoningSequqnce_codec);
 		if (NormalEnergyVal != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(NormalEnergyVal);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(NormalEnergyVal);
 		}
 		if (SignalGameMaxKnack != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SignalGameMaxKnack);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SignalGameMaxKnack);
 		}
 		if (MaxKnack != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(MaxKnack);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(MaxKnack);
 		}
 		if (SolidFoodId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(SolidFoodId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(SolidFoodId);
 		}
 		if (Favorability != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(Favorability);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(Favorability);
 		}
 		if (TargetKnackCount != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(TargetKnackCount);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(TargetKnackCount);
 		}
-		JammingIngredients_.WriteTo(_1, _repeated_JammingIngredients_codec);
-		AppearSeasonings_.WriteTo(_1, _repeated_AppearSeasonings_codec);
+		JammingIngredients_.WriteTo(p1, _repeated_JammingIngredients_codec);
+		AppearSeasonings_.WriteTo(p1, _repeated_AppearSeasonings_codec);
 		if (DishNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(DishNameStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(DishNameStrKey);
 		}
 		if (SecretDishDescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(SecretDishDescriptionStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(SecretDishDescriptionStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -575,20 +575,20 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFoodInfo _1)
+	public void MergeFrom(ConfigDataFoodInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Materials_ == CommonFields.DefaultItemInfos)
 		{
 			Materials_ = CommonFields.TempItemInfos;
-			Materials_.Add(_1.Materials_);
+			Materials_.Add(p1.Materials_);
 			if (Materials_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -600,12 +600,12 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 		}
 		else
 		{
-			Materials_.Add(_1.Materials_);
+			Materials_.Add(p1.Materials_);
 		}
 		if (FoodQuality_ == CommonFields.DefaultCount2EnergyVals)
 		{
 			FoodQuality_ = CommonFields.TempCount2EnergyVals;
-			FoodQuality_.Add(_1.FoodQuality_);
+			FoodQuality_.Add(p1.FoodQuality_);
 			if (FoodQuality_.Count != 0)
 			{
 				CommonFields.TempCount2EnergyVals = new RepeatedField<Count2EnergyVal>();
@@ -617,20 +617,20 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 		}
 		else
 		{
-			FoodQuality_.Add(_1.FoodQuality_);
+			FoodQuality_.Add(p1.FoodQuality_);
 		}
-		if (_1.KnackCount != 0)
+		if (p1.KnackCount != 0)
 		{
-			KnackCount = _1.KnackCount;
+			KnackCount = p1.KnackCount;
 		}
-		if (_1.DeliciousFoodId != 0)
+		if (p1.DeliciousFoodId != 0)
 		{
-			DeliciousFoodId = _1.DeliciousFoodId;
+			DeliciousFoodId = p1.DeliciousFoodId;
 		}
 		if (NeedSeasoningSequqnce_ == CommonFields.DefaultHomeCookingSeasoningTypes)
 		{
 			NeedSeasoningSequqnce_ = CommonFields.TempHomeCookingSeasoningTypes;
-			NeedSeasoningSequqnce_.Add(_1.NeedSeasoningSequqnce_);
+			NeedSeasoningSequqnce_.Add(p1.NeedSeasoningSequqnce_);
 			if (NeedSeasoningSequqnce_.Count != 0)
 			{
 				CommonFields.TempHomeCookingSeasoningTypes = new RepeatedField<HomeCookingSeasoningType>();
@@ -642,36 +642,36 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 		}
 		else
 		{
-			NeedSeasoningSequqnce_.Add(_1.NeedSeasoningSequqnce_);
+			NeedSeasoningSequqnce_.Add(p1.NeedSeasoningSequqnce_);
 		}
-		if (_1.NormalEnergyVal != 0)
+		if (p1.NormalEnergyVal != 0)
 		{
-			NormalEnergyVal = _1.NormalEnergyVal;
+			NormalEnergyVal = p1.NormalEnergyVal;
 		}
-		if (_1.SignalGameMaxKnack != 0)
+		if (p1.SignalGameMaxKnack != 0)
 		{
-			SignalGameMaxKnack = _1.SignalGameMaxKnack;
+			SignalGameMaxKnack = p1.SignalGameMaxKnack;
 		}
-		if (_1.MaxKnack != 0)
+		if (p1.MaxKnack != 0)
 		{
-			MaxKnack = _1.MaxKnack;
+			MaxKnack = p1.MaxKnack;
 		}
-		if (_1.SolidFoodId != 0)
+		if (p1.SolidFoodId != 0)
 		{
-			SolidFoodId = _1.SolidFoodId;
+			SolidFoodId = p1.SolidFoodId;
 		}
-		if (_1.Favorability != 0)
+		if (p1.Favorability != 0)
 		{
-			Favorability = _1.Favorability;
+			Favorability = p1.Favorability;
 		}
-		if (_1.TargetKnackCount != 0)
+		if (p1.TargetKnackCount != 0)
 		{
-			TargetKnackCount = _1.TargetKnackCount;
+			TargetKnackCount = p1.TargetKnackCount;
 		}
 		if (JammingIngredients_ == CommonFields.DefaultInts)
 		{
 			JammingIngredients_ = CommonFields.TempInts;
-			JammingIngredients_.Add(_1.JammingIngredients_);
+			JammingIngredients_.Add(p1.JammingIngredients_);
 			if (JammingIngredients_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -683,12 +683,12 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 		}
 		else
 		{
-			JammingIngredients_.Add(_1.JammingIngredients_);
+			JammingIngredients_.Add(p1.JammingIngredients_);
 		}
 		if (AppearSeasonings_ == CommonFields.DefaultHomeCookingSeasoningTypes)
 		{
 			AppearSeasonings_ = CommonFields.TempHomeCookingSeasoningTypes;
-			AppearSeasonings_.Add(_1.AppearSeasonings_);
+			AppearSeasonings_.Add(p1.AppearSeasonings_);
 			if (AppearSeasonings_.Count != 0)
 			{
 				CommonFields.TempHomeCookingSeasoningTypes = new RepeatedField<HomeCookingSeasoningType>();
@@ -700,38 +700,38 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 		}
 		else
 		{
-			AppearSeasonings_.Add(_1.AppearSeasonings_);
+			AppearSeasonings_.Add(p1.AppearSeasonings_);
 		}
-		if (_1.DishNameStrKey.Length != 0)
+		if (p1.DishNameStrKey.Length != 0)
 		{
-			DishNameStrKey = _1.DishNameStrKey;
+			DishNameStrKey = p1.DishNameStrKey;
 		}
-		if (_1.SecretDishDescriptionStrKey.Length != 0)
+		if (p1.SecretDishDescriptionStrKey.Length != 0)
 		{
-			SecretDishDescriptionStrKey = _1.SecretDishDescriptionStrKey;
+			SecretDishDescriptionStrKey = p1.SecretDishDescriptionStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (Materials_ == CommonFields.DefaultItemInfos)
 				{
 					Materials_ = CommonFields.TempItemInfos;
-					Materials_.AddEntriesFrom(_1, _repeated_Materials_codec);
+					Materials_.AddEntriesFrom(p1, _repeated_Materials_codec);
 					if (Materials_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -743,14 +743,14 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 				}
 				else
 				{
-					Materials_.AddEntriesFrom(_1, _repeated_Materials_codec);
+					Materials_.AddEntriesFrom(p1, _repeated_Materials_codec);
 				}
 				break;
 			case 34u:
 				if (FoodQuality_ == CommonFields.DefaultCount2EnergyVals)
 				{
 					FoodQuality_ = CommonFields.TempCount2EnergyVals;
-					FoodQuality_.AddEntriesFrom(_1, _repeated_FoodQuality_codec);
+					FoodQuality_.AddEntriesFrom(p1, _repeated_FoodQuality_codec);
 					if (FoodQuality_.Count != 0)
 					{
 						CommonFields.TempCount2EnergyVals = new RepeatedField<Count2EnergyVal>();
@@ -762,21 +762,21 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 				}
 				else
 				{
-					FoodQuality_.AddEntriesFrom(_1, _repeated_FoodQuality_codec);
+					FoodQuality_.AddEntriesFrom(p1, _repeated_FoodQuality_codec);
 				}
 				break;
 			case 40u:
-				KnackCount = _1.ReadInt32();
+				KnackCount = p1.ReadInt32();
 				break;
 			case 48u:
-				DeliciousFoodId = _1.ReadInt32();
+				DeliciousFoodId = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (NeedSeasoningSequqnce_ == CommonFields.DefaultHomeCookingSeasoningTypes)
 				{
 					NeedSeasoningSequqnce_ = CommonFields.TempHomeCookingSeasoningTypes;
-					NeedSeasoningSequqnce_.AddEntriesFrom(_1, _repeated_NeedSeasoningSequqnce_codec);
+					NeedSeasoningSequqnce_.AddEntriesFrom(p1, _repeated_NeedSeasoningSequqnce_codec);
 					if (NeedSeasoningSequqnce_.Count != 0)
 					{
 						CommonFields.TempHomeCookingSeasoningTypes = new RepeatedField<HomeCookingSeasoningType>();
@@ -788,33 +788,33 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 				}
 				else
 				{
-					NeedSeasoningSequqnce_.AddEntriesFrom(_1, _repeated_NeedSeasoningSequqnce_codec);
+					NeedSeasoningSequqnce_.AddEntriesFrom(p1, _repeated_NeedSeasoningSequqnce_codec);
 				}
 				break;
 			case 64u:
-				NormalEnergyVal = _1.ReadInt32();
+				NormalEnergyVal = p1.ReadInt32();
 				break;
 			case 72u:
-				SignalGameMaxKnack = _1.ReadInt32();
+				SignalGameMaxKnack = p1.ReadInt32();
 				break;
 			case 80u:
-				MaxKnack = _1.ReadInt32();
+				MaxKnack = p1.ReadInt32();
 				break;
 			case 88u:
-				SolidFoodId = _1.ReadInt32();
+				SolidFoodId = p1.ReadInt32();
 				break;
 			case 96u:
-				Favorability = _1.ReadInt32();
+				Favorability = p1.ReadInt32();
 				break;
 			case 104u:
-				TargetKnackCount = _1.ReadInt32();
+				TargetKnackCount = p1.ReadInt32();
 				break;
 			case 112u:
 			case 114u:
 				if (JammingIngredients_ == CommonFields.DefaultInts)
 				{
 					JammingIngredients_ = CommonFields.TempInts;
-					JammingIngredients_.AddEntriesFrom(_1, _repeated_JammingIngredients_codec);
+					JammingIngredients_.AddEntriesFrom(p1, _repeated_JammingIngredients_codec);
 					if (JammingIngredients_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -826,7 +826,7 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 				}
 				else
 				{
-					JammingIngredients_.AddEntriesFrom(_1, _repeated_JammingIngredients_codec);
+					JammingIngredients_.AddEntriesFrom(p1, _repeated_JammingIngredients_codec);
 				}
 				break;
 			case 120u:
@@ -834,7 +834,7 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 				if (AppearSeasonings_ == CommonFields.DefaultHomeCookingSeasoningTypes)
 				{
 					AppearSeasonings_ = CommonFields.TempHomeCookingSeasoningTypes;
-					AppearSeasonings_.AddEntriesFrom(_1, _repeated_AppearSeasonings_codec);
+					AppearSeasonings_.AddEntriesFrom(p1, _repeated_AppearSeasonings_codec);
 					if (AppearSeasonings_.Count != 0)
 					{
 						CommonFields.TempHomeCookingSeasoningTypes = new RepeatedField<HomeCookingSeasoningType>();
@@ -846,14 +846,14 @@ public sealed class ConfigDataFoodInfo : IMessage<ConfigDataFoodInfo>, IMessage,
 				}
 				else
 				{
-					AppearSeasonings_.AddEntriesFrom(_1, _repeated_AppearSeasonings_codec);
+					AppearSeasonings_.AddEntriesFrom(p1, _repeated_AppearSeasonings_codec);
 				}
 				break;
 			case 130u:
-				DishNameStrKey = string.Intern(_1.ReadString());
+				DishNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 138u:
-				SecretDishDescriptionStrKey = string.Intern(_1.ReadString());
+				SecretDishDescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

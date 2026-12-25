@@ -18,8 +18,8 @@ public class CharacterWeaponFaBaoBuffItemUIController : UIControllerBase
 	{
 	}
 
-	public void Refresh(string _1)
+	public void Refresh(string p1)
 	{
-		m_descTxt.text = _1;
+		m_descTxt.text = p1;
 	}
 }

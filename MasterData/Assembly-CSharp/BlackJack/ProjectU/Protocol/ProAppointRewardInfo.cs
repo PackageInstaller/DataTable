@@ -54,12 +54,12 @@ public sealed class ProAppointRewardInfo : IMessage<ProAppointRewardInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProAppointRewardInfo(ProAppointRewardInfo _1)
+	public ProAppointRewardInfo(ProAppointRewardInfo p1)
 		: this()
 	{
-		Rewards_ = _1.Rewards_.Clone();
-		IsDailyReward_ = _1.IsDailyReward_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Rewards_ = p1.Rewards_.Clone();
+		IsDailyReward_ = p1.IsDailyReward_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProAppointRewardInfo : IMessage<ProAppointRewardInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProAppointRewardInfo);
+		return Equals(p1 as ProAppointRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProAppointRewardInfo _1)
+	public bool Equals(ProAppointRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		if (IsDailyReward != _1.IsDailyReward)
+		if (IsDailyReward != p1.IsDailyReward)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProAppointRewardInfo : IMessage<ProAppointRewardInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
 		if (IsDailyReward)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsDailyReward);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsDailyReward);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProAppointRewardInfo : IMessage<ProAppointRewardInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProAppointRewardInfo _1)
+	public void MergeFrom(ProAppointRewardInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Rewards_.Add(_1.Rewards_);
-			if (_1.IsDailyReward)
+			Rewards_.Add(p1.Rewards_);
+			if (p1.IsDailyReward)
 			{
-				IsDailyReward = _1.IsDailyReward;
+				IsDailyReward = p1.IsDailyReward;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			case 16u:
-				IsDailyReward = _1.ReadBool();
+				IsDailyReward = p1.ReadBool();
 				break;
 			}
 		}

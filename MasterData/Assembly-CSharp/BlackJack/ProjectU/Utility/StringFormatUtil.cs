@@ -2,27 +2,27 @@ namespace BlackJack.ProjectU.Utility;
 
 public class StringFormatUtil
 {
-	public static string ConvertCountToUnitString(long _1, DigitFormatUtil.DigitFormatType _1 = DigitFormatUtil.DigitFormatType.None)
+	public static string ConvertCountToUnitString(long p1, DigitFormatUtil.DigitFormatType p2 = DigitFormatUtil.DigitFormatType.None)
 	{
-		return DigitFormatUtil.GetDigitFormatResult(_1, ref _1);
+		return DigitFormatUtil.GetDigitFormatResult(p2, ref p1);
 	}
 
-	public static string GetItemCountStringWithColor(int _1, int _1, DigitFormatUtil.DigitFormatType _1 = DigitFormatUtil.DigitFormatType.None)
+	public static string GetItemCountStringWithColor(int p1, int p2, DigitFormatUtil.DigitFormatType p3 = DigitFormatUtil.DigitFormatType.None)
 	{
-		if (_1 < _1)
+		if (p2 < p1)
 		{
-			return $"<color=#EC673EFF>{ConvertCountToUnitString(_1, _1)}</color>/{ConvertCountToUnitString(_1, _1)}";
+			return $"<color=#EC673EFF>{ConvertCountToUnitString(p2, p3)}</color>/{ConvertCountToUnitString(p1, p3)}";
 		}
-		return $"<color=white>{ConvertCountToUnitString(_1, _1)}</color>/{ConvertCountToUnitString(_1, _1)}";
+		return $"<color=white>{ConvertCountToUnitString(p2, p3)}</color>/{ConvertCountToUnitString(p1, p3)}";
 	}
 
-	public static string GetStringWithCarriageReturn(string _1)
+	public static string GetStringWithCarriageReturn(string p1)
 	{
 		string text = "&";
-		if (_1.Contains(text))
+		if (p1.Contains(text))
 		{
-			_1 = _1.Replace(text, "\n");
+			p1 = p1.Replace(text, "\n");
 		}
-		return _1;
+		return p1;
 	}
 }

@@ -37,38 +37,38 @@ public class SoulAbyssNewHardDamageAchievementController : UIControllerBase
 		m_achievementItems.Create(m_itemPool, m_itemPool.transform, m_itemProto, 5);
 	}
 
-	public void FillItems(AbyssChallengeRoundInfo _1)
+	public void FillItems(AbyssChallengeRoundInfo p1)
 	{
 		m_achievementItems.ClearItem();
 		m_damagePanelState.SetToUIStateExtra("Normal");
-		long num = _1.SecondTopDamage;
-		ConfigDataAbysslChallengeDamageInfo curTopStageConfig = GetCurTopStageConfig(num);
-		int num2 = curTopStageConfig?.StageIndex ?? (-1);
+		long p2 = p1.SecondTopDamage;
+		ConfigDataAbysslChallengeDamageInfo curTopStageConfig = GetCurTopStageConfig(p2);
+		int num = curTopStageConfig?.StageIndex ?? (-1);
 		List<ConfigDataAbysslChallengeDamageInfo> list = new List<ConfigDataAbysslChallengeDamageInfo>();
 		list.AddRange(ConfigDataAbysslChallengeExtInfo.Default.DamageGroupInfo);
 		list.Sort((ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo2, ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo) => configDataAbysslChallengeDamageInfo.StageIndex - configDataAbysslChallengeDamageInfo2.StageIndex);
 		foreach (ConfigDataAbysslChallengeDamageInfo item in list)
 		{
 			SoulAbyssDamageAchievementItemController soulAbyssDamageAchievementItemController = m_achievementItems.CreateItem();
-			CommonLogicUtil.ConvertDropIdToBagItemBase(item.FirstCompletedDropId, out var _2);
-			soulAbyssDamageAchievementItemController.FillItem(_2, item.StageIndex <= num2, item.StageDamage, item.DamageEvaluate);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(item.FirstCompletedDropId, out var p3);
+			soulAbyssDamageAchievementItemController.FillItem(p3, item.StageIndex <= num, item.StageDamage, item.DamageEvaluate);
 		}
-		string formatDamageNum = SoulAbyssUtility.GetFormatDamageNum(num);
+		string formatDamageNum = SoulAbyssUtility.GetFormatDamageNum(p2);
 		m_maxDamageNum.SetTextSafely(formatDamageNum);
 		if (curTopStageConfig == null)
 		{
-			m_maxDamageLevelState.SetActiveSafely(_1: false);
+			m_maxDamageLevelState.SetActiveSafely(p2: false);
 			m_damageScroll.verticalNormalizedPosition = 0f;
 		}
 		else
 		{
-			m_maxDamageLevelState.SetActiveSafely(_1: true);
+			m_maxDamageLevelState.SetActiveSafely(p2: true);
 			m_maxDamageLevelState.SetToUIStateExtra(curTopStageConfig.DamageEvaluate);
 		}
-		m_damageScroll.verticalNormalizedPosition = 1f * (float)num2 / (float)(list.Count - 1);
+		m_damageScroll.verticalNormalizedPosition = 1f * (float)num / (float)(list.Count - 1);
 	}
 
-	private ConfigDataAbysslChallengeDamageInfo GetCurTopStageConfig(long _1)
+	private ConfigDataAbysslChallengeDamageInfo GetCurTopStageConfig(long p1)
 	{
 		ConfigDataAbysslChallengeDamageInfo result = null;
 		List<ConfigDataAbysslChallengeDamageInfo> list = new List<ConfigDataAbysslChallengeDamageInfo>();
@@ -76,7 +76,7 @@ public class SoulAbyssNewHardDamageAchievementController : UIControllerBase
 		list.Sort((ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo, ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo2) => configDataAbysslChallengeDamageInfo.StageIndex - configDataAbysslChallengeDamageInfo2.StageIndex);
 		foreach (ConfigDataAbysslChallengeDamageInfo item in list)
 		{
-			if (item.StageDamage <= _1)
+			if (item.StageDamage <= p1)
 			{
 				result = item;
 			}

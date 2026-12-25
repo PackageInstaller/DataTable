@@ -929,7 +929,7 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DetailDescStrKey
@@ -944,7 +944,7 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 		}
 	}
 
-	public string DetailDesc => ConfigDataUtils._0024MGb(DetailDescStrKey);
+	public string DetailDesc => ConfigDataUtils._0024Shb(DetailDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string CardPoolDescExtraTipStrKey
@@ -959,7 +959,7 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 		}
 	}
 
-	public string CardPoolDescExtraTip => ConfigDataUtils._0024MGb(CardPoolDescExtraTipStrKey);
+	public string CardPoolDescExtraTip => ConfigDataUtils._0024Shb(CardPoolDescExtraTipStrKey);
 
 	[DebuggerNonUserCode]
 	public string CollectionDescTIpStrKey
@@ -974,7 +974,7 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 		}
 	}
 
-	public string CollectionDescTIp => ConfigDataUtils._0024MGb(CollectionDescTIpStrKey);
+	public string CollectionDescTIp => ConfigDataUtils._0024Shb(CollectionDescTIpStrKey);
 
 	public bool CanExchange()
 	{
@@ -996,68 +996,68 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCardPoolInfo(ConfigDataCardPoolInfo _1)
+	public ConfigDataCardPoolInfo(ConfigDataCardPoolInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PoolType_ = _1.PoolType_;
-		PoolUpType_ = _1.PoolUpType_;
-		SpecialTagState_ = _1.SpecialTagState_;
-		IsCustom_ = _1.IsCustom_;
-		CustomCount_ = _1.CustomCount_;
-		CustomResetTimes_ = _1.CustomResetTimes_;
-		CustomCandidateCardIds_ = _1.CustomCandidateCardIds_.Clone();
-		CustomSelectCountForActivePool_ = _1.CustomSelectCountForActivePool_;
-		CustomActivePool_ = _1.CustomActivePool_.Clone();
-		GuaranteeRateGroupId_ = _1.GuaranteeRateGroupId_;
-		IsGuarantee_ = _1.IsGuarantee_;
-		Ticket_ = _1.Ticket_;
-		TicketPrice_ = _1.TicketPrice_;
-		Groups_ = _1.Groups_.Clone();
-		SortId_ = _1.SortId_;
-		StartTimeStr_ = _1.StartTimeStr_;
-		EndTimeStr_ = _1.EndTimeStr_;
-		DailyFirstFree_ = _1.DailyFirstFree_;
-		SingleSelectTimesMax_ = _1.SingleSelectTimesMax_;
-		TenSelectTimesMax_ = _1.TenSelectTimesMax_;
-		GuaranteeGroupID_ = _1.GuaranteeGroupID_;
-		CardGuaranteeTimesId_ = _1.CardGuaranteeTimesId_;
-		AdsImage_ = _1.AdsImage_;
-		AdsVideo_ = _1.AdsVideo_;
-		HeroPreview_ = _1.HeroPreview_.Clone();
-		SelectCardPreview_ = _1.SelectCardPreview_.Clone();
-		AdsPreview_ = _1.AdsPreview_.Clone();
-		ToggleClickImage_ = _1.ToggleClickImage_;
-		ToggleUnClickImage_ = _1.ToggleUnClickImage_;
-		StateDesc_ = _1.StateDesc_;
-		ChooseTitleState_ = _1.ChooseTitleState_;
-		WishPoolTitle_ = _1.WishPoolTitle_;
-		WishPoolBGImg_ = _1.WishPoolBGImg_;
-		BannerPrefab_ = _1.BannerPrefab_;
-		WishSelectPanelPrefab_ = _1.WishSelectPanelPrefab_;
-		BannerVideoPrefab_ = _1.BannerVideoPrefab_;
-		BannerImageLeft_ = _1.BannerImageLeft_;
-		BannerImageRight_ = _1.BannerImageRight_;
-		IsOnce_ = _1.IsOnce_;
-		SelectMaxStarUpCharacterExtraDropId_ = _1.SelectMaxStarUpCharacterExtraDropId_;
-		PresentDropId_ = _1.PresentDropId_;
-		PresentShareGroupId_ = _1.PresentShareGroupId_;
-		UpHeroExtraDropId_ = _1.UpHeroExtraDropId_;
-		ComHeroExtraDropId_ = _1.ComHeroExtraDropId_;
-		UnLockCondition_ = _1.UnLockCondition_.Clone();
-		Duration_ = _1.Duration_;
-		SpecialTickets_ = _1.SpecialTickets_.Clone();
-		DisableRecommendCombine_ = _1.DisableRecommendCombine_;
-		NeedManualUnlock_ = _1.NeedManualUnlock_;
-		Collection_ = _1.Collection_;
-		TeXuanFengLiGroupId_ = _1.TeXuanFengLiGroupId_;
-		TeXuanFengLiTriggerTimes_ = _1.TeXuanFengLiTriggerTimes_;
-		TeXuanFengLiId_ = _1.TeXuanFengLiId_;
-		NameStrKey_ = _1.NameStrKey_;
-		DetailDescStrKey_ = _1.DetailDescStrKey_;
-		CardPoolDescExtraTipStrKey_ = _1.CardPoolDescExtraTipStrKey_;
-		CollectionDescTIpStrKey_ = _1.CollectionDescTIpStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PoolType_ = p1.PoolType_;
+		PoolUpType_ = p1.PoolUpType_;
+		SpecialTagState_ = p1.SpecialTagState_;
+		IsCustom_ = p1.IsCustom_;
+		CustomCount_ = p1.CustomCount_;
+		CustomResetTimes_ = p1.CustomResetTimes_;
+		CustomCandidateCardIds_ = p1.CustomCandidateCardIds_.Clone();
+		CustomSelectCountForActivePool_ = p1.CustomSelectCountForActivePool_;
+		CustomActivePool_ = p1.CustomActivePool_.Clone();
+		GuaranteeRateGroupId_ = p1.GuaranteeRateGroupId_;
+		IsGuarantee_ = p1.IsGuarantee_;
+		Ticket_ = p1.Ticket_;
+		TicketPrice_ = p1.TicketPrice_;
+		Groups_ = p1.Groups_.Clone();
+		SortId_ = p1.SortId_;
+		StartTimeStr_ = p1.StartTimeStr_;
+		EndTimeStr_ = p1.EndTimeStr_;
+		DailyFirstFree_ = p1.DailyFirstFree_;
+		SingleSelectTimesMax_ = p1.SingleSelectTimesMax_;
+		TenSelectTimesMax_ = p1.TenSelectTimesMax_;
+		GuaranteeGroupID_ = p1.GuaranteeGroupID_;
+		CardGuaranteeTimesId_ = p1.CardGuaranteeTimesId_;
+		AdsImage_ = p1.AdsImage_;
+		AdsVideo_ = p1.AdsVideo_;
+		HeroPreview_ = p1.HeroPreview_.Clone();
+		SelectCardPreview_ = p1.SelectCardPreview_.Clone();
+		AdsPreview_ = p1.AdsPreview_.Clone();
+		ToggleClickImage_ = p1.ToggleClickImage_;
+		ToggleUnClickImage_ = p1.ToggleUnClickImage_;
+		StateDesc_ = p1.StateDesc_;
+		ChooseTitleState_ = p1.ChooseTitleState_;
+		WishPoolTitle_ = p1.WishPoolTitle_;
+		WishPoolBGImg_ = p1.WishPoolBGImg_;
+		BannerPrefab_ = p1.BannerPrefab_;
+		WishSelectPanelPrefab_ = p1.WishSelectPanelPrefab_;
+		BannerVideoPrefab_ = p1.BannerVideoPrefab_;
+		BannerImageLeft_ = p1.BannerImageLeft_;
+		BannerImageRight_ = p1.BannerImageRight_;
+		IsOnce_ = p1.IsOnce_;
+		SelectMaxStarUpCharacterExtraDropId_ = p1.SelectMaxStarUpCharacterExtraDropId_;
+		PresentDropId_ = p1.PresentDropId_;
+		PresentShareGroupId_ = p1.PresentShareGroupId_;
+		UpHeroExtraDropId_ = p1.UpHeroExtraDropId_;
+		ComHeroExtraDropId_ = p1.ComHeroExtraDropId_;
+		UnLockCondition_ = p1.UnLockCondition_.Clone();
+		Duration_ = p1.Duration_;
+		SpecialTickets_ = p1.SpecialTickets_.Clone();
+		DisableRecommendCombine_ = p1.DisableRecommendCombine_;
+		NeedManualUnlock_ = p1.NeedManualUnlock_;
+		Collection_ = p1.Collection_;
+		TeXuanFengLiGroupId_ = p1.TeXuanFengLiGroupId_;
+		TeXuanFengLiTriggerTimes_ = p1.TeXuanFengLiTriggerTimes_;
+		TeXuanFengLiId_ = p1.TeXuanFengLiId_;
+		NameStrKey_ = p1.NameStrKey_;
+		DetailDescStrKey_ = p1.DetailDescStrKey_;
+		CardPoolDescExtraTipStrKey_ = p1.CardPoolDescExtraTipStrKey_;
+		CollectionDescTIpStrKey_ = p1.CollectionDescTIpStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -1067,255 +1067,255 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCardPoolInfo);
+		return Equals(p1 as ConfigDataCardPoolInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCardPoolInfo _1)
+	public bool Equals(ConfigDataCardPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PoolType != _1.PoolType)
+		if (PoolType != p1.PoolType)
 		{
 			return false;
 		}
-		if (PoolUpType != _1.PoolUpType)
+		if (PoolUpType != p1.PoolUpType)
 		{
 			return false;
 		}
-		if (SpecialTagState != _1.SpecialTagState)
+		if (SpecialTagState != p1.SpecialTagState)
 		{
 			return false;
 		}
-		if (IsCustom != _1.IsCustom)
+		if (IsCustom != p1.IsCustom)
 		{
 			return false;
 		}
-		if (CustomCount != _1.CustomCount)
+		if (CustomCount != p1.CustomCount)
 		{
 			return false;
 		}
-		if (CustomResetTimes != _1.CustomResetTimes)
+		if (CustomResetTimes != p1.CustomResetTimes)
 		{
 			return false;
 		}
-		if (!CustomCandidateCardIds_.Equals(_1.CustomCandidateCardIds_))
+		if (!CustomCandidateCardIds_.Equals(p1.CustomCandidateCardIds_))
 		{
 			return false;
 		}
-		if (CustomSelectCountForActivePool != _1.CustomSelectCountForActivePool)
+		if (CustomSelectCountForActivePool != p1.CustomSelectCountForActivePool)
 		{
 			return false;
 		}
-		if (!CustomActivePool_.Equals(_1.CustomActivePool_))
+		if (!CustomActivePool_.Equals(p1.CustomActivePool_))
 		{
 			return false;
 		}
-		if (GuaranteeRateGroupId != _1.GuaranteeRateGroupId)
+		if (GuaranteeRateGroupId != p1.GuaranteeRateGroupId)
 		{
 			return false;
 		}
-		if (IsGuarantee != _1.IsGuarantee)
+		if (IsGuarantee != p1.IsGuarantee)
 		{
 			return false;
 		}
-		if (Ticket != _1.Ticket)
+		if (Ticket != p1.Ticket)
 		{
 			return false;
 		}
-		if (TicketPrice != _1.TicketPrice)
+		if (TicketPrice != p1.TicketPrice)
 		{
 			return false;
 		}
-		if (!Groups_.Equals(_1.Groups_))
+		if (!Groups_.Equals(p1.Groups_))
 		{
 			return false;
 		}
-		if (SortId != _1.SortId)
+		if (SortId != p1.SortId)
 		{
 			return false;
 		}
-		if (StartTimeStr != _1.StartTimeStr)
+		if (StartTimeStr != p1.StartTimeStr)
 		{
 			return false;
 		}
-		if (EndTimeStr != _1.EndTimeStr)
+		if (EndTimeStr != p1.EndTimeStr)
 		{
 			return false;
 		}
-		if (DailyFirstFree != _1.DailyFirstFree)
+		if (DailyFirstFree != p1.DailyFirstFree)
 		{
 			return false;
 		}
-		if (SingleSelectTimesMax != _1.SingleSelectTimesMax)
+		if (SingleSelectTimesMax != p1.SingleSelectTimesMax)
 		{
 			return false;
 		}
-		if (TenSelectTimesMax != _1.TenSelectTimesMax)
+		if (TenSelectTimesMax != p1.TenSelectTimesMax)
 		{
 			return false;
 		}
-		if (GuaranteeGroupID != _1.GuaranteeGroupID)
+		if (GuaranteeGroupID != p1.GuaranteeGroupID)
 		{
 			return false;
 		}
-		if (CardGuaranteeTimesId != _1.CardGuaranteeTimesId)
+		if (CardGuaranteeTimesId != p1.CardGuaranteeTimesId)
 		{
 			return false;
 		}
-		if (AdsImage != _1.AdsImage)
+		if (AdsImage != p1.AdsImage)
 		{
 			return false;
 		}
-		if (AdsVideo != _1.AdsVideo)
+		if (AdsVideo != p1.AdsVideo)
 		{
 			return false;
 		}
-		if (!HeroPreview_.Equals(_1.HeroPreview_))
+		if (!HeroPreview_.Equals(p1.HeroPreview_))
 		{
 			return false;
 		}
-		if (!SelectCardPreview_.Equals(_1.SelectCardPreview_))
+		if (!SelectCardPreview_.Equals(p1.SelectCardPreview_))
 		{
 			return false;
 		}
-		if (!AdsPreview_.Equals(_1.AdsPreview_))
+		if (!AdsPreview_.Equals(p1.AdsPreview_))
 		{
 			return false;
 		}
-		if (ToggleClickImage != _1.ToggleClickImage)
+		if (ToggleClickImage != p1.ToggleClickImage)
 		{
 			return false;
 		}
-		if (ToggleUnClickImage != _1.ToggleUnClickImage)
+		if (ToggleUnClickImage != p1.ToggleUnClickImage)
 		{
 			return false;
 		}
-		if (StateDesc != _1.StateDesc)
+		if (StateDesc != p1.StateDesc)
 		{
 			return false;
 		}
-		if (ChooseTitleState != _1.ChooseTitleState)
+		if (ChooseTitleState != p1.ChooseTitleState)
 		{
 			return false;
 		}
-		if (WishPoolTitle != _1.WishPoolTitle)
+		if (WishPoolTitle != p1.WishPoolTitle)
 		{
 			return false;
 		}
-		if (WishPoolBGImg != _1.WishPoolBGImg)
+		if (WishPoolBGImg != p1.WishPoolBGImg)
 		{
 			return false;
 		}
-		if (BannerPrefab != _1.BannerPrefab)
+		if (BannerPrefab != p1.BannerPrefab)
 		{
 			return false;
 		}
-		if (WishSelectPanelPrefab != _1.WishSelectPanelPrefab)
+		if (WishSelectPanelPrefab != p1.WishSelectPanelPrefab)
 		{
 			return false;
 		}
-		if (BannerVideoPrefab != _1.BannerVideoPrefab)
+		if (BannerVideoPrefab != p1.BannerVideoPrefab)
 		{
 			return false;
 		}
-		if (BannerImageLeft != _1.BannerImageLeft)
+		if (BannerImageLeft != p1.BannerImageLeft)
 		{
 			return false;
 		}
-		if (BannerImageRight != _1.BannerImageRight)
+		if (BannerImageRight != p1.BannerImageRight)
 		{
 			return false;
 		}
-		if (IsOnce != _1.IsOnce)
+		if (IsOnce != p1.IsOnce)
 		{
 			return false;
 		}
-		if (SelectMaxStarUpCharacterExtraDropId != _1.SelectMaxStarUpCharacterExtraDropId)
+		if (SelectMaxStarUpCharacterExtraDropId != p1.SelectMaxStarUpCharacterExtraDropId)
 		{
 			return false;
 		}
-		if (PresentDropId != _1.PresentDropId)
+		if (PresentDropId != p1.PresentDropId)
 		{
 			return false;
 		}
-		if (PresentShareGroupId != _1.PresentShareGroupId)
+		if (PresentShareGroupId != p1.PresentShareGroupId)
 		{
 			return false;
 		}
-		if (UpHeroExtraDropId != _1.UpHeroExtraDropId)
+		if (UpHeroExtraDropId != p1.UpHeroExtraDropId)
 		{
 			return false;
 		}
-		if (ComHeroExtraDropId != _1.ComHeroExtraDropId)
+		if (ComHeroExtraDropId != p1.ComHeroExtraDropId)
 		{
 			return false;
 		}
-		if (!UnLockCondition_.Equals(_1.UnLockCondition_))
+		if (!UnLockCondition_.Equals(p1.UnLockCondition_))
 		{
 			return false;
 		}
-		if (Duration != _1.Duration)
+		if (Duration != p1.Duration)
 		{
 			return false;
 		}
-		if (!SpecialTickets_.Equals(_1.SpecialTickets_))
+		if (!SpecialTickets_.Equals(p1.SpecialTickets_))
 		{
 			return false;
 		}
-		if (DisableRecommendCombine != _1.DisableRecommendCombine)
+		if (DisableRecommendCombine != p1.DisableRecommendCombine)
 		{
 			return false;
 		}
-		if (NeedManualUnlock != _1.NeedManualUnlock)
+		if (NeedManualUnlock != p1.NeedManualUnlock)
 		{
 			return false;
 		}
-		if (Collection != _1.Collection)
+		if (Collection != p1.Collection)
 		{
 			return false;
 		}
-		if (TeXuanFengLiGroupId != _1.TeXuanFengLiGroupId)
+		if (TeXuanFengLiGroupId != p1.TeXuanFengLiGroupId)
 		{
 			return false;
 		}
-		if (TeXuanFengLiTriggerTimes != _1.TeXuanFengLiTriggerTimes)
+		if (TeXuanFengLiTriggerTimes != p1.TeXuanFengLiTriggerTimes)
 		{
 			return false;
 		}
-		if (TeXuanFengLiId != _1.TeXuanFengLiId)
+		if (TeXuanFengLiId != p1.TeXuanFengLiId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DetailDescStrKey != _1.DetailDescStrKey)
+		if (DetailDescStrKey != p1.DetailDescStrKey)
 		{
 			return false;
 		}
-		if (CardPoolDescExtraTipStrKey != _1.CardPoolDescExtraTipStrKey)
+		if (CardPoolDescExtraTipStrKey != p1.CardPoolDescExtraTipStrKey)
 		{
 			return false;
 		}
-		if (CollectionDescTIpStrKey != _1.CollectionDescTIpStrKey)
+		if (CollectionDescTIpStrKey != p1.CollectionDescTIpStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -1544,269 +1544,269 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PoolType != CardPoolType.CardPoolType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)PoolType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)PoolType);
 		}
 		if (PoolUpType != CardPoolUpType.CardPoolUpType_Normal)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)PoolUpType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)PoolUpType);
 		}
 		if (SpecialTagState.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(SpecialTagState);
+			p1.WriteRawTag(42);
+			p1.WriteString(SpecialTagState);
 		}
 		if (IsCustom)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsCustom);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsCustom);
 		}
 		if (CustomCount != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CustomCount);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CustomCount);
 		}
 		if (CustomResetTimes != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CustomResetTimes);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CustomResetTimes);
 		}
-		CustomCandidateCardIds_.WriteTo(_1, _repeated_CustomCandidateCardIds_codec);
+		CustomCandidateCardIds_.WriteTo(p1, _repeated_CustomCandidateCardIds_codec);
 		if (CustomSelectCountForActivePool != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(CustomSelectCountForActivePool);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(CustomSelectCountForActivePool);
 		}
-		CustomActivePool_.WriteTo(_1, _repeated_CustomActivePool_codec);
+		CustomActivePool_.WriteTo(p1, _repeated_CustomActivePool_codec);
 		if (GuaranteeRateGroupId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(GuaranteeRateGroupId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(GuaranteeRateGroupId);
 		}
 		if (IsGuarantee)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteBool(IsGuarantee);
+			p1.WriteRawTag(104);
+			p1.WriteBool(IsGuarantee);
 		}
 		if (Ticket != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(Ticket);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(Ticket);
 		}
 		if (TicketPrice != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(TicketPrice);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(TicketPrice);
 		}
-		Groups_.WriteTo(_1, _repeated_Groups_codec);
+		Groups_.WriteTo(p1, _repeated_Groups_codec);
 		if (SortId != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(SortId);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(SortId);
 		}
 		if (StartTimeStr.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(StartTimeStr);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(StartTimeStr);
 		}
 		if (EndTimeStr.Length != 0)
 		{
-			_1.WriteRawTag(154, 1);
-			_1.WriteString(EndTimeStr);
+			p1.WriteRawTag(154, 1);
+			p1.WriteString(EndTimeStr);
 		}
 		if (DailyFirstFree)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteBool(DailyFirstFree);
+			p1.WriteRawTag(160, 1);
+			p1.WriteBool(DailyFirstFree);
 		}
 		if (SingleSelectTimesMax != 0)
 		{
-			_1.WriteRawTag(168, 1);
-			_1.WriteInt32(SingleSelectTimesMax);
+			p1.WriteRawTag(168, 1);
+			p1.WriteInt32(SingleSelectTimesMax);
 		}
 		if (TenSelectTimesMax != 0)
 		{
-			_1.WriteRawTag(176, 1);
-			_1.WriteInt32(TenSelectTimesMax);
+			p1.WriteRawTag(176, 1);
+			p1.WriteInt32(TenSelectTimesMax);
 		}
 		if (GuaranteeGroupID != 0)
 		{
-			_1.WriteRawTag(184, 1);
-			_1.WriteInt32(GuaranteeGroupID);
+			p1.WriteRawTag(184, 1);
+			p1.WriteInt32(GuaranteeGroupID);
 		}
 		if (CardGuaranteeTimesId != 0)
 		{
-			_1.WriteRawTag(192, 1);
-			_1.WriteInt32(CardGuaranteeTimesId);
+			p1.WriteRawTag(192, 1);
+			p1.WriteInt32(CardGuaranteeTimesId);
 		}
 		if (AdsImage.Length != 0)
 		{
-			_1.WriteRawTag(202, 1);
-			_1.WriteString(AdsImage);
+			p1.WriteRawTag(202, 1);
+			p1.WriteString(AdsImage);
 		}
 		if (AdsVideo.Length != 0)
 		{
-			_1.WriteRawTag(210, 1);
-			_1.WriteString(AdsVideo);
+			p1.WriteRawTag(210, 1);
+			p1.WriteString(AdsVideo);
 		}
-		HeroPreview_.WriteTo(_1, _repeated_HeroPreview_codec);
-		SelectCardPreview_.WriteTo(_1, _repeated_SelectCardPreview_codec);
-		AdsPreview_.WriteTo(_1, _repeated_AdsPreview_codec);
+		HeroPreview_.WriteTo(p1, _repeated_HeroPreview_codec);
+		SelectCardPreview_.WriteTo(p1, _repeated_SelectCardPreview_codec);
+		AdsPreview_.WriteTo(p1, _repeated_AdsPreview_codec);
 		if (ToggleClickImage.Length != 0)
 		{
-			_1.WriteRawTag(242, 1);
-			_1.WriteString(ToggleClickImage);
+			p1.WriteRawTag(242, 1);
+			p1.WriteString(ToggleClickImage);
 		}
 		if (ToggleUnClickImage.Length != 0)
 		{
-			_1.WriteRawTag(250, 1);
-			_1.WriteString(ToggleUnClickImage);
+			p1.WriteRawTag(250, 1);
+			p1.WriteString(ToggleUnClickImage);
 		}
 		if (StateDesc.Length != 0)
 		{
-			_1.WriteRawTag(130, 2);
-			_1.WriteString(StateDesc);
+			p1.WriteRawTag(130, 2);
+			p1.WriteString(StateDesc);
 		}
 		if (ChooseTitleState.Length != 0)
 		{
-			_1.WriteRawTag(138, 2);
-			_1.WriteString(ChooseTitleState);
+			p1.WriteRawTag(138, 2);
+			p1.WriteString(ChooseTitleState);
 		}
 		if (WishPoolTitle.Length != 0)
 		{
-			_1.WriteRawTag(146, 2);
-			_1.WriteString(WishPoolTitle);
+			p1.WriteRawTag(146, 2);
+			p1.WriteString(WishPoolTitle);
 		}
 		if (WishPoolBGImg.Length != 0)
 		{
-			_1.WriteRawTag(154, 2);
-			_1.WriteString(WishPoolBGImg);
+			p1.WriteRawTag(154, 2);
+			p1.WriteString(WishPoolBGImg);
 		}
 		if (BannerPrefab.Length != 0)
 		{
-			_1.WriteRawTag(162, 2);
-			_1.WriteString(BannerPrefab);
+			p1.WriteRawTag(162, 2);
+			p1.WriteString(BannerPrefab);
 		}
 		if (WishSelectPanelPrefab.Length != 0)
 		{
-			_1.WriteRawTag(170, 2);
-			_1.WriteString(WishSelectPanelPrefab);
+			p1.WriteRawTag(170, 2);
+			p1.WriteString(WishSelectPanelPrefab);
 		}
 		if (BannerVideoPrefab.Length != 0)
 		{
-			_1.WriteRawTag(178, 2);
-			_1.WriteString(BannerVideoPrefab);
+			p1.WriteRawTag(178, 2);
+			p1.WriteString(BannerVideoPrefab);
 		}
 		if (BannerImageLeft.Length != 0)
 		{
-			_1.WriteRawTag(186, 2);
-			_1.WriteString(BannerImageLeft);
+			p1.WriteRawTag(186, 2);
+			p1.WriteString(BannerImageLeft);
 		}
 		if (BannerImageRight.Length != 0)
 		{
-			_1.WriteRawTag(194, 2);
-			_1.WriteString(BannerImageRight);
+			p1.WriteRawTag(194, 2);
+			p1.WriteString(BannerImageRight);
 		}
 		if (IsOnce)
 		{
-			_1.WriteRawTag(200, 2);
-			_1.WriteBool(IsOnce);
+			p1.WriteRawTag(200, 2);
+			p1.WriteBool(IsOnce);
 		}
 		if (SelectMaxStarUpCharacterExtraDropId != 0)
 		{
-			_1.WriteRawTag(208, 2);
-			_1.WriteInt32(SelectMaxStarUpCharacterExtraDropId);
+			p1.WriteRawTag(208, 2);
+			p1.WriteInt32(SelectMaxStarUpCharacterExtraDropId);
 		}
 		if (PresentDropId != 0)
 		{
-			_1.WriteRawTag(216, 2);
-			_1.WriteInt32(PresentDropId);
+			p1.WriteRawTag(216, 2);
+			p1.WriteInt32(PresentDropId);
 		}
 		if (PresentShareGroupId != 0)
 		{
-			_1.WriteRawTag(224, 2);
-			_1.WriteInt32(PresentShareGroupId);
+			p1.WriteRawTag(224, 2);
+			p1.WriteInt32(PresentShareGroupId);
 		}
 		if (UpHeroExtraDropId != 0)
 		{
-			_1.WriteRawTag(232, 2);
-			_1.WriteInt32(UpHeroExtraDropId);
+			p1.WriteRawTag(232, 2);
+			p1.WriteInt32(UpHeroExtraDropId);
 		}
 		if (ComHeroExtraDropId != 0)
 		{
-			_1.WriteRawTag(240, 2);
-			_1.WriteInt32(ComHeroExtraDropId);
+			p1.WriteRawTag(240, 2);
+			p1.WriteInt32(ComHeroExtraDropId);
 		}
-		UnLockCondition_.WriteTo(_1, _repeated_UnLockCondition_codec);
+		UnLockCondition_.WriteTo(p1, _repeated_UnLockCondition_codec);
 		if (Duration != 0)
 		{
-			_1.WriteRawTag(128, 3);
-			_1.WriteInt32(Duration);
+			p1.WriteRawTag(128, 3);
+			p1.WriteInt32(Duration);
 		}
-		SpecialTickets_.WriteTo(_1, _repeated_SpecialTickets_codec);
+		SpecialTickets_.WriteTo(p1, _repeated_SpecialTickets_codec);
 		if (DisableRecommendCombine)
 		{
-			_1.WriteRawTag(144, 3);
-			_1.WriteBool(DisableRecommendCombine);
+			p1.WriteRawTag(144, 3);
+			p1.WriteBool(DisableRecommendCombine);
 		}
 		if (NeedManualUnlock)
 		{
-			_1.WriteRawTag(152, 3);
-			_1.WriteBool(NeedManualUnlock);
+			p1.WriteRawTag(152, 3);
+			p1.WriteBool(NeedManualUnlock);
 		}
 		if (Collection != 0)
 		{
-			_1.WriteRawTag(160, 3);
-			_1.WriteInt32(Collection);
+			p1.WriteRawTag(160, 3);
+			p1.WriteInt32(Collection);
 		}
 		if (TeXuanFengLiGroupId != 0)
 		{
-			_1.WriteRawTag(168, 3);
-			_1.WriteInt32(TeXuanFengLiGroupId);
+			p1.WriteRawTag(168, 3);
+			p1.WriteInt32(TeXuanFengLiGroupId);
 		}
 		if (TeXuanFengLiTriggerTimes != 0)
 		{
-			_1.WriteRawTag(176, 3);
-			_1.WriteInt32(TeXuanFengLiTriggerTimes);
+			p1.WriteRawTag(176, 3);
+			p1.WriteInt32(TeXuanFengLiTriggerTimes);
 		}
 		if (TeXuanFengLiId != 0)
 		{
-			_1.WriteRawTag(184, 3);
-			_1.WriteInt32(TeXuanFengLiId);
+			p1.WriteRawTag(184, 3);
+			p1.WriteInt32(TeXuanFengLiId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(194, 3);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(194, 3);
+			p1.WriteString(NameStrKey);
 		}
 		if (DetailDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(202, 3);
-			_1.WriteString(DetailDescStrKey);
+			p1.WriteRawTag(202, 3);
+			p1.WriteString(DetailDescStrKey);
 		}
 		if (CardPoolDescExtraTipStrKey.Length != 0)
 		{
-			_1.WriteRawTag(210, 3);
-			_1.WriteString(CardPoolDescExtraTipStrKey);
+			p1.WriteRawTag(210, 3);
+			p1.WriteString(CardPoolDescExtraTipStrKey);
 		}
 		if (CollectionDescTIpStrKey.Length != 0)
 		{
-			_1.WriteRawTag(218, 3);
-			_1.WriteString(CollectionDescTIpStrKey);
+			p1.WriteRawTag(218, 3);
+			p1.WriteString(CollectionDescTIpStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -2030,44 +2030,44 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCardPoolInfo _1)
+	public void MergeFrom(ConfigDataCardPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.PoolType != CardPoolType.CardPoolType_Unknow)
+		if (p1.PoolType != CardPoolType.CardPoolType_Unknow)
 		{
-			PoolType = _1.PoolType;
+			PoolType = p1.PoolType;
 		}
-		if (_1.PoolUpType != CardPoolUpType.CardPoolUpType_Normal)
+		if (p1.PoolUpType != CardPoolUpType.CardPoolUpType_Normal)
 		{
-			PoolUpType = _1.PoolUpType;
+			PoolUpType = p1.PoolUpType;
 		}
-		if (_1.SpecialTagState.Length != 0)
+		if (p1.SpecialTagState.Length != 0)
 		{
-			SpecialTagState = _1.SpecialTagState;
+			SpecialTagState = p1.SpecialTagState;
 		}
-		if (_1.IsCustom)
+		if (p1.IsCustom)
 		{
-			IsCustom = _1.IsCustom;
+			IsCustom = p1.IsCustom;
 		}
-		if (_1.CustomCount != 0)
+		if (p1.CustomCount != 0)
 		{
-			CustomCount = _1.CustomCount;
+			CustomCount = p1.CustomCount;
 		}
-		if (_1.CustomResetTimes != 0)
+		if (p1.CustomResetTimes != 0)
 		{
-			CustomResetTimes = _1.CustomResetTimes;
+			CustomResetTimes = p1.CustomResetTimes;
 		}
 		if (CustomCandidateCardIds_ == CommonFields.DefaultInts)
 		{
 			CustomCandidateCardIds_ = CommonFields.TempInts;
-			CustomCandidateCardIds_.Add(_1.CustomCandidateCardIds_);
+			CustomCandidateCardIds_.Add(p1.CustomCandidateCardIds_);
 			if (CustomCandidateCardIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -2079,16 +2079,16 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 		}
 		else
 		{
-			CustomCandidateCardIds_.Add(_1.CustomCandidateCardIds_);
+			CustomCandidateCardIds_.Add(p1.CustomCandidateCardIds_);
 		}
-		if (_1.CustomSelectCountForActivePool != 0)
+		if (p1.CustomSelectCountForActivePool != 0)
 		{
-			CustomSelectCountForActivePool = _1.CustomSelectCountForActivePool;
+			CustomSelectCountForActivePool = p1.CustomSelectCountForActivePool;
 		}
 		if (CustomActivePool_ == CommonFields.DefaultInts)
 		{
 			CustomActivePool_ = CommonFields.TempInts;
-			CustomActivePool_.Add(_1.CustomActivePool_);
+			CustomActivePool_.Add(p1.CustomActivePool_);
 			if (CustomActivePool_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -2100,28 +2100,28 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 		}
 		else
 		{
-			CustomActivePool_.Add(_1.CustomActivePool_);
+			CustomActivePool_.Add(p1.CustomActivePool_);
 		}
-		if (_1.GuaranteeRateGroupId != 0)
+		if (p1.GuaranteeRateGroupId != 0)
 		{
-			GuaranteeRateGroupId = _1.GuaranteeRateGroupId;
+			GuaranteeRateGroupId = p1.GuaranteeRateGroupId;
 		}
-		if (_1.IsGuarantee)
+		if (p1.IsGuarantee)
 		{
-			IsGuarantee = _1.IsGuarantee;
+			IsGuarantee = p1.IsGuarantee;
 		}
-		if (_1.Ticket != 0)
+		if (p1.Ticket != 0)
 		{
-			Ticket = _1.Ticket;
+			Ticket = p1.Ticket;
 		}
-		if (_1.TicketPrice != 0)
+		if (p1.TicketPrice != 0)
 		{
-			TicketPrice = _1.TicketPrice;
+			TicketPrice = p1.TicketPrice;
 		}
 		if (Groups_ == CommonFields.DefaultIntPairs)
 		{
 			Groups_ = CommonFields.TempIntPairs;
-			Groups_.Add(_1.Groups_);
+			Groups_.Add(p1.Groups_);
 			if (Groups_.Count != 0)
 			{
 				CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -2133,52 +2133,52 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 		}
 		else
 		{
-			Groups_.Add(_1.Groups_);
+			Groups_.Add(p1.Groups_);
 		}
-		if (_1.SortId != 0)
+		if (p1.SortId != 0)
 		{
-			SortId = _1.SortId;
+			SortId = p1.SortId;
 		}
-		if (_1.StartTimeStr.Length != 0)
+		if (p1.StartTimeStr.Length != 0)
 		{
-			StartTimeStr = _1.StartTimeStr;
+			StartTimeStr = p1.StartTimeStr;
 		}
-		if (_1.EndTimeStr.Length != 0)
+		if (p1.EndTimeStr.Length != 0)
 		{
-			EndTimeStr = _1.EndTimeStr;
+			EndTimeStr = p1.EndTimeStr;
 		}
-		if (_1.DailyFirstFree)
+		if (p1.DailyFirstFree)
 		{
-			DailyFirstFree = _1.DailyFirstFree;
+			DailyFirstFree = p1.DailyFirstFree;
 		}
-		if (_1.SingleSelectTimesMax != 0)
+		if (p1.SingleSelectTimesMax != 0)
 		{
-			SingleSelectTimesMax = _1.SingleSelectTimesMax;
+			SingleSelectTimesMax = p1.SingleSelectTimesMax;
 		}
-		if (_1.TenSelectTimesMax != 0)
+		if (p1.TenSelectTimesMax != 0)
 		{
-			TenSelectTimesMax = _1.TenSelectTimesMax;
+			TenSelectTimesMax = p1.TenSelectTimesMax;
 		}
-		if (_1.GuaranteeGroupID != 0)
+		if (p1.GuaranteeGroupID != 0)
 		{
-			GuaranteeGroupID = _1.GuaranteeGroupID;
+			GuaranteeGroupID = p1.GuaranteeGroupID;
 		}
-		if (_1.CardGuaranteeTimesId != 0)
+		if (p1.CardGuaranteeTimesId != 0)
 		{
-			CardGuaranteeTimesId = _1.CardGuaranteeTimesId;
+			CardGuaranteeTimesId = p1.CardGuaranteeTimesId;
 		}
-		if (_1.AdsImage.Length != 0)
+		if (p1.AdsImage.Length != 0)
 		{
-			AdsImage = _1.AdsImage;
+			AdsImage = p1.AdsImage;
 		}
-		if (_1.AdsVideo.Length != 0)
+		if (p1.AdsVideo.Length != 0)
 		{
-			AdsVideo = _1.AdsVideo;
+			AdsVideo = p1.AdsVideo;
 		}
 		if (HeroPreview_ == CommonFields.DefaultInts)
 		{
 			HeroPreview_ = CommonFields.TempInts;
-			HeroPreview_.Add(_1.HeroPreview_);
+			HeroPreview_.Add(p1.HeroPreview_);
 			if (HeroPreview_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -2190,12 +2190,12 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 		}
 		else
 		{
-			HeroPreview_.Add(_1.HeroPreview_);
+			HeroPreview_.Add(p1.HeroPreview_);
 		}
 		if (SelectCardPreview_ == CommonFields.DefaultItemInfos)
 		{
 			SelectCardPreview_ = CommonFields.TempItemInfos;
-			SelectCardPreview_.Add(_1.SelectCardPreview_);
+			SelectCardPreview_.Add(p1.SelectCardPreview_);
 			if (SelectCardPreview_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -2207,12 +2207,12 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 		}
 		else
 		{
-			SelectCardPreview_.Add(_1.SelectCardPreview_);
+			SelectCardPreview_.Add(p1.SelectCardPreview_);
 		}
 		if (AdsPreview_ == CommonFields.DefaultInts)
 		{
 			AdsPreview_ = CommonFields.TempInts;
-			AdsPreview_.Add(_1.AdsPreview_);
+			AdsPreview_.Add(p1.AdsPreview_);
 			if (AdsPreview_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -2224,80 +2224,80 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 		}
 		else
 		{
-			AdsPreview_.Add(_1.AdsPreview_);
+			AdsPreview_.Add(p1.AdsPreview_);
 		}
-		if (_1.ToggleClickImage.Length != 0)
+		if (p1.ToggleClickImage.Length != 0)
 		{
-			ToggleClickImage = _1.ToggleClickImage;
+			ToggleClickImage = p1.ToggleClickImage;
 		}
-		if (_1.ToggleUnClickImage.Length != 0)
+		if (p1.ToggleUnClickImage.Length != 0)
 		{
-			ToggleUnClickImage = _1.ToggleUnClickImage;
+			ToggleUnClickImage = p1.ToggleUnClickImage;
 		}
-		if (_1.StateDesc.Length != 0)
+		if (p1.StateDesc.Length != 0)
 		{
-			StateDesc = _1.StateDesc;
+			StateDesc = p1.StateDesc;
 		}
-		if (_1.ChooseTitleState.Length != 0)
+		if (p1.ChooseTitleState.Length != 0)
 		{
-			ChooseTitleState = _1.ChooseTitleState;
+			ChooseTitleState = p1.ChooseTitleState;
 		}
-		if (_1.WishPoolTitle.Length != 0)
+		if (p1.WishPoolTitle.Length != 0)
 		{
-			WishPoolTitle = _1.WishPoolTitle;
+			WishPoolTitle = p1.WishPoolTitle;
 		}
-		if (_1.WishPoolBGImg.Length != 0)
+		if (p1.WishPoolBGImg.Length != 0)
 		{
-			WishPoolBGImg = _1.WishPoolBGImg;
+			WishPoolBGImg = p1.WishPoolBGImg;
 		}
-		if (_1.BannerPrefab.Length != 0)
+		if (p1.BannerPrefab.Length != 0)
 		{
-			BannerPrefab = _1.BannerPrefab;
+			BannerPrefab = p1.BannerPrefab;
 		}
-		if (_1.WishSelectPanelPrefab.Length != 0)
+		if (p1.WishSelectPanelPrefab.Length != 0)
 		{
-			WishSelectPanelPrefab = _1.WishSelectPanelPrefab;
+			WishSelectPanelPrefab = p1.WishSelectPanelPrefab;
 		}
-		if (_1.BannerVideoPrefab.Length != 0)
+		if (p1.BannerVideoPrefab.Length != 0)
 		{
-			BannerVideoPrefab = _1.BannerVideoPrefab;
+			BannerVideoPrefab = p1.BannerVideoPrefab;
 		}
-		if (_1.BannerImageLeft.Length != 0)
+		if (p1.BannerImageLeft.Length != 0)
 		{
-			BannerImageLeft = _1.BannerImageLeft;
+			BannerImageLeft = p1.BannerImageLeft;
 		}
-		if (_1.BannerImageRight.Length != 0)
+		if (p1.BannerImageRight.Length != 0)
 		{
-			BannerImageRight = _1.BannerImageRight;
+			BannerImageRight = p1.BannerImageRight;
 		}
-		if (_1.IsOnce)
+		if (p1.IsOnce)
 		{
-			IsOnce = _1.IsOnce;
+			IsOnce = p1.IsOnce;
 		}
-		if (_1.SelectMaxStarUpCharacterExtraDropId != 0)
+		if (p1.SelectMaxStarUpCharacterExtraDropId != 0)
 		{
-			SelectMaxStarUpCharacterExtraDropId = _1.SelectMaxStarUpCharacterExtraDropId;
+			SelectMaxStarUpCharacterExtraDropId = p1.SelectMaxStarUpCharacterExtraDropId;
 		}
-		if (_1.PresentDropId != 0)
+		if (p1.PresentDropId != 0)
 		{
-			PresentDropId = _1.PresentDropId;
+			PresentDropId = p1.PresentDropId;
 		}
-		if (_1.PresentShareGroupId != 0)
+		if (p1.PresentShareGroupId != 0)
 		{
-			PresentShareGroupId = _1.PresentShareGroupId;
+			PresentShareGroupId = p1.PresentShareGroupId;
 		}
-		if (_1.UpHeroExtraDropId != 0)
+		if (p1.UpHeroExtraDropId != 0)
 		{
-			UpHeroExtraDropId = _1.UpHeroExtraDropId;
+			UpHeroExtraDropId = p1.UpHeroExtraDropId;
 		}
-		if (_1.ComHeroExtraDropId != 0)
+		if (p1.ComHeroExtraDropId != 0)
 		{
-			ComHeroExtraDropId = _1.ComHeroExtraDropId;
+			ComHeroExtraDropId = p1.ComHeroExtraDropId;
 		}
 		if (UnLockCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			UnLockCondition_ = CommonFields.TempConditionInfos;
-			UnLockCondition_.Add(_1.UnLockCondition_);
+			UnLockCondition_.Add(p1.UnLockCondition_);
 			if (UnLockCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -2309,16 +2309,16 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 		}
 		else
 		{
-			UnLockCondition_.Add(_1.UnLockCondition_);
+			UnLockCondition_.Add(p1.UnLockCondition_);
 		}
-		if (_1.Duration != 0)
+		if (p1.Duration != 0)
 		{
-			Duration = _1.Duration;
+			Duration = p1.Duration;
 		}
 		if (SpecialTickets_ == CommonFields.DefaultSpecialTicketInfos)
 		{
 			SpecialTickets_ = CommonFields.TempSpecialTicketInfos;
-			SpecialTickets_.Add(_1.SpecialTickets_);
+			SpecialTickets_.Add(p1.SpecialTickets_);
 			if (SpecialTickets_.Count != 0)
 			{
 				CommonFields.TempSpecialTicketInfos = new RepeatedField<SpecialTicketInfo>();
@@ -2330,89 +2330,89 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 		}
 		else
 		{
-			SpecialTickets_.Add(_1.SpecialTickets_);
+			SpecialTickets_.Add(p1.SpecialTickets_);
 		}
-		if (_1.DisableRecommendCombine)
+		if (p1.DisableRecommendCombine)
 		{
-			DisableRecommendCombine = _1.DisableRecommendCombine;
+			DisableRecommendCombine = p1.DisableRecommendCombine;
 		}
-		if (_1.NeedManualUnlock)
+		if (p1.NeedManualUnlock)
 		{
-			NeedManualUnlock = _1.NeedManualUnlock;
+			NeedManualUnlock = p1.NeedManualUnlock;
 		}
-		if (_1.Collection != 0)
+		if (p1.Collection != 0)
 		{
-			Collection = _1.Collection;
+			Collection = p1.Collection;
 		}
-		if (_1.TeXuanFengLiGroupId != 0)
+		if (p1.TeXuanFengLiGroupId != 0)
 		{
-			TeXuanFengLiGroupId = _1.TeXuanFengLiGroupId;
+			TeXuanFengLiGroupId = p1.TeXuanFengLiGroupId;
 		}
-		if (_1.TeXuanFengLiTriggerTimes != 0)
+		if (p1.TeXuanFengLiTriggerTimes != 0)
 		{
-			TeXuanFengLiTriggerTimes = _1.TeXuanFengLiTriggerTimes;
+			TeXuanFengLiTriggerTimes = p1.TeXuanFengLiTriggerTimes;
 		}
-		if (_1.TeXuanFengLiId != 0)
+		if (p1.TeXuanFengLiId != 0)
 		{
-			TeXuanFengLiId = _1.TeXuanFengLiId;
+			TeXuanFengLiId = p1.TeXuanFengLiId;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DetailDescStrKey.Length != 0)
+		if (p1.DetailDescStrKey.Length != 0)
 		{
-			DetailDescStrKey = _1.DetailDescStrKey;
+			DetailDescStrKey = p1.DetailDescStrKey;
 		}
-		if (_1.CardPoolDescExtraTipStrKey.Length != 0)
+		if (p1.CardPoolDescExtraTipStrKey.Length != 0)
 		{
-			CardPoolDescExtraTipStrKey = _1.CardPoolDescExtraTipStrKey;
+			CardPoolDescExtraTipStrKey = p1.CardPoolDescExtraTipStrKey;
 		}
-		if (_1.CollectionDescTIpStrKey.Length != 0)
+		if (p1.CollectionDescTIpStrKey.Length != 0)
 		{
-			CollectionDescTIpStrKey = _1.CollectionDescTIpStrKey;
+			CollectionDescTIpStrKey = p1.CollectionDescTIpStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				PoolType_ = (CardPoolType)_1.ReadEnum();
+				PoolType_ = (CardPoolType)p1.ReadEnum();
 				break;
 			case 32u:
-				PoolUpType_ = (CardPoolUpType)_1.ReadEnum();
+				PoolUpType_ = (CardPoolUpType)p1.ReadEnum();
 				break;
 			case 42u:
-				SpecialTagState = string.Intern(_1.ReadString());
+				SpecialTagState = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				IsCustom = _1.ReadBool();
+				IsCustom = p1.ReadBool();
 				break;
 			case 56u:
-				CustomCount = _1.ReadInt32();
+				CustomCount = p1.ReadInt32();
 				break;
 			case 64u:
-				CustomResetTimes = _1.ReadInt32();
+				CustomResetTimes = p1.ReadInt32();
 				break;
 			case 72u:
 			case 74u:
 				if (CustomCandidateCardIds_ == CommonFields.DefaultInts)
 				{
 					CustomCandidateCardIds_ = CommonFields.TempInts;
-					CustomCandidateCardIds_.AddEntriesFrom(_1, _repeated_CustomCandidateCardIds_codec);
+					CustomCandidateCardIds_.AddEntriesFrom(p1, _repeated_CustomCandidateCardIds_codec);
 					if (CustomCandidateCardIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -2424,18 +2424,18 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 				}
 				else
 				{
-					CustomCandidateCardIds_.AddEntriesFrom(_1, _repeated_CustomCandidateCardIds_codec);
+					CustomCandidateCardIds_.AddEntriesFrom(p1, _repeated_CustomCandidateCardIds_codec);
 				}
 				break;
 			case 80u:
-				CustomSelectCountForActivePool = _1.ReadInt32();
+				CustomSelectCountForActivePool = p1.ReadInt32();
 				break;
 			case 88u:
 			case 90u:
 				if (CustomActivePool_ == CommonFields.DefaultInts)
 				{
 					CustomActivePool_ = CommonFields.TempInts;
-					CustomActivePool_.AddEntriesFrom(_1, _repeated_CustomActivePool_codec);
+					CustomActivePool_.AddEntriesFrom(p1, _repeated_CustomActivePool_codec);
 					if (CustomActivePool_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -2447,26 +2447,26 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 				}
 				else
 				{
-					CustomActivePool_.AddEntriesFrom(_1, _repeated_CustomActivePool_codec);
+					CustomActivePool_.AddEntriesFrom(p1, _repeated_CustomActivePool_codec);
 				}
 				break;
 			case 96u:
-				GuaranteeRateGroupId = _1.ReadInt32();
+				GuaranteeRateGroupId = p1.ReadInt32();
 				break;
 			case 104u:
-				IsGuarantee = _1.ReadBool();
+				IsGuarantee = p1.ReadBool();
 				break;
 			case 112u:
-				Ticket = _1.ReadInt32();
+				Ticket = p1.ReadInt32();
 				break;
 			case 120u:
-				TicketPrice = _1.ReadInt32();
+				TicketPrice = p1.ReadInt32();
 				break;
 			case 130u:
 				if (Groups_ == CommonFields.DefaultIntPairs)
 				{
 					Groups_ = CommonFields.TempIntPairs;
-					Groups_.AddEntriesFrom(_1, _repeated_Groups_codec);
+					Groups_.AddEntriesFrom(p1, _repeated_Groups_codec);
 					if (Groups_.Count != 0)
 					{
 						CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -2478,45 +2478,45 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 				}
 				else
 				{
-					Groups_.AddEntriesFrom(_1, _repeated_Groups_codec);
+					Groups_.AddEntriesFrom(p1, _repeated_Groups_codec);
 				}
 				break;
 			case 136u:
-				SortId = _1.ReadInt32();
+				SortId = p1.ReadInt32();
 				break;
 			case 146u:
-				StartTimeStr = string.Intern(_1.ReadString());
+				StartTimeStr = string.Intern(p1.ReadString());
 				break;
 			case 154u:
-				EndTimeStr = string.Intern(_1.ReadString());
+				EndTimeStr = string.Intern(p1.ReadString());
 				break;
 			case 160u:
-				DailyFirstFree = _1.ReadBool();
+				DailyFirstFree = p1.ReadBool();
 				break;
 			case 168u:
-				SingleSelectTimesMax = _1.ReadInt32();
+				SingleSelectTimesMax = p1.ReadInt32();
 				break;
 			case 176u:
-				TenSelectTimesMax = _1.ReadInt32();
+				TenSelectTimesMax = p1.ReadInt32();
 				break;
 			case 184u:
-				GuaranteeGroupID = _1.ReadInt32();
+				GuaranteeGroupID = p1.ReadInt32();
 				break;
 			case 192u:
-				CardGuaranteeTimesId = _1.ReadInt32();
+				CardGuaranteeTimesId = p1.ReadInt32();
 				break;
 			case 202u:
-				AdsImage = string.Intern(_1.ReadString());
+				AdsImage = string.Intern(p1.ReadString());
 				break;
 			case 210u:
-				AdsVideo = string.Intern(_1.ReadString());
+				AdsVideo = string.Intern(p1.ReadString());
 				break;
 			case 216u:
 			case 218u:
 				if (HeroPreview_ == CommonFields.DefaultInts)
 				{
 					HeroPreview_ = CommonFields.TempInts;
-					HeroPreview_.AddEntriesFrom(_1, _repeated_HeroPreview_codec);
+					HeroPreview_.AddEntriesFrom(p1, _repeated_HeroPreview_codec);
 					if (HeroPreview_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -2528,14 +2528,14 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 				}
 				else
 				{
-					HeroPreview_.AddEntriesFrom(_1, _repeated_HeroPreview_codec);
+					HeroPreview_.AddEntriesFrom(p1, _repeated_HeroPreview_codec);
 				}
 				break;
 			case 226u:
 				if (SelectCardPreview_ == CommonFields.DefaultItemInfos)
 				{
 					SelectCardPreview_ = CommonFields.TempItemInfos;
-					SelectCardPreview_.AddEntriesFrom(_1, _repeated_SelectCardPreview_codec);
+					SelectCardPreview_.AddEntriesFrom(p1, _repeated_SelectCardPreview_codec);
 					if (SelectCardPreview_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -2547,7 +2547,7 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 				}
 				else
 				{
-					SelectCardPreview_.AddEntriesFrom(_1, _repeated_SelectCardPreview_codec);
+					SelectCardPreview_.AddEntriesFrom(p1, _repeated_SelectCardPreview_codec);
 				}
 				break;
 			case 232u:
@@ -2555,7 +2555,7 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 				if (AdsPreview_ == CommonFields.DefaultInts)
 				{
 					AdsPreview_ = CommonFields.TempInts;
-					AdsPreview_.AddEntriesFrom(_1, _repeated_AdsPreview_codec);
+					AdsPreview_.AddEntriesFrom(p1, _repeated_AdsPreview_codec);
 					if (AdsPreview_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -2567,65 +2567,65 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 				}
 				else
 				{
-					AdsPreview_.AddEntriesFrom(_1, _repeated_AdsPreview_codec);
+					AdsPreview_.AddEntriesFrom(p1, _repeated_AdsPreview_codec);
 				}
 				break;
 			case 242u:
-				ToggleClickImage = string.Intern(_1.ReadString());
+				ToggleClickImage = string.Intern(p1.ReadString());
 				break;
 			case 250u:
-				ToggleUnClickImage = string.Intern(_1.ReadString());
+				ToggleUnClickImage = string.Intern(p1.ReadString());
 				break;
 			case 258u:
-				StateDesc = string.Intern(_1.ReadString());
+				StateDesc = string.Intern(p1.ReadString());
 				break;
 			case 266u:
-				ChooseTitleState = string.Intern(_1.ReadString());
+				ChooseTitleState = string.Intern(p1.ReadString());
 				break;
 			case 274u:
-				WishPoolTitle = string.Intern(_1.ReadString());
+				WishPoolTitle = string.Intern(p1.ReadString());
 				break;
 			case 282u:
-				WishPoolBGImg = string.Intern(_1.ReadString());
+				WishPoolBGImg = string.Intern(p1.ReadString());
 				break;
 			case 290u:
-				BannerPrefab = string.Intern(_1.ReadString());
+				BannerPrefab = string.Intern(p1.ReadString());
 				break;
 			case 298u:
-				WishSelectPanelPrefab = string.Intern(_1.ReadString());
+				WishSelectPanelPrefab = string.Intern(p1.ReadString());
 				break;
 			case 306u:
-				BannerVideoPrefab = string.Intern(_1.ReadString());
+				BannerVideoPrefab = string.Intern(p1.ReadString());
 				break;
 			case 314u:
-				BannerImageLeft = string.Intern(_1.ReadString());
+				BannerImageLeft = string.Intern(p1.ReadString());
 				break;
 			case 322u:
-				BannerImageRight = string.Intern(_1.ReadString());
+				BannerImageRight = string.Intern(p1.ReadString());
 				break;
 			case 328u:
-				IsOnce = _1.ReadBool();
+				IsOnce = p1.ReadBool();
 				break;
 			case 336u:
-				SelectMaxStarUpCharacterExtraDropId = _1.ReadInt32();
+				SelectMaxStarUpCharacterExtraDropId = p1.ReadInt32();
 				break;
 			case 344u:
-				PresentDropId = _1.ReadInt32();
+				PresentDropId = p1.ReadInt32();
 				break;
 			case 352u:
-				PresentShareGroupId = _1.ReadInt32();
+				PresentShareGroupId = p1.ReadInt32();
 				break;
 			case 360u:
-				UpHeroExtraDropId = _1.ReadInt32();
+				UpHeroExtraDropId = p1.ReadInt32();
 				break;
 			case 368u:
-				ComHeroExtraDropId = _1.ReadInt32();
+				ComHeroExtraDropId = p1.ReadInt32();
 				break;
 			case 378u:
 				if (UnLockCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					UnLockCondition_ = CommonFields.TempConditionInfos;
-					UnLockCondition_.AddEntriesFrom(_1, _repeated_UnLockCondition_codec);
+					UnLockCondition_.AddEntriesFrom(p1, _repeated_UnLockCondition_codec);
 					if (UnLockCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -2637,17 +2637,17 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 				}
 				else
 				{
-					UnLockCondition_.AddEntriesFrom(_1, _repeated_UnLockCondition_codec);
+					UnLockCondition_.AddEntriesFrom(p1, _repeated_UnLockCondition_codec);
 				}
 				break;
 			case 384u:
-				Duration = _1.ReadInt32();
+				Duration = p1.ReadInt32();
 				break;
 			case 394u:
 				if (SpecialTickets_ == CommonFields.DefaultSpecialTicketInfos)
 				{
 					SpecialTickets_ = CommonFields.TempSpecialTicketInfos;
-					SpecialTickets_.AddEntriesFrom(_1, _repeated_SpecialTickets_codec);
+					SpecialTickets_.AddEntriesFrom(p1, _repeated_SpecialTickets_codec);
 					if (SpecialTickets_.Count != 0)
 					{
 						CommonFields.TempSpecialTicketInfos = new RepeatedField<SpecialTicketInfo>();
@@ -2659,38 +2659,38 @@ public sealed class ConfigDataCardPoolInfo : IMessage<ConfigDataCardPoolInfo>, I
 				}
 				else
 				{
-					SpecialTickets_.AddEntriesFrom(_1, _repeated_SpecialTickets_codec);
+					SpecialTickets_.AddEntriesFrom(p1, _repeated_SpecialTickets_codec);
 				}
 				break;
 			case 400u:
-				DisableRecommendCombine = _1.ReadBool();
+				DisableRecommendCombine = p1.ReadBool();
 				break;
 			case 408u:
-				NeedManualUnlock = _1.ReadBool();
+				NeedManualUnlock = p1.ReadBool();
 				break;
 			case 416u:
-				Collection = _1.ReadInt32();
+				Collection = p1.ReadInt32();
 				break;
 			case 424u:
-				TeXuanFengLiGroupId = _1.ReadInt32();
+				TeXuanFengLiGroupId = p1.ReadInt32();
 				break;
 			case 432u:
-				TeXuanFengLiTriggerTimes = _1.ReadInt32();
+				TeXuanFengLiTriggerTimes = p1.ReadInt32();
 				break;
 			case 440u:
-				TeXuanFengLiId = _1.ReadInt32();
+				TeXuanFengLiId = p1.ReadInt32();
 				break;
 			case 450u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 458u:
-				DetailDescStrKey = string.Intern(_1.ReadString());
+				DetailDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 466u:
-				CardPoolDescExtraTipStrKey = string.Intern(_1.ReadString());
+				CardPoolDescExtraTipStrKey = string.Intern(p1.ReadString());
 				break;
 			case 474u:
-				CollectionDescTIpStrKey = string.Intern(_1.ReadString());
+				CollectionDescTIpStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

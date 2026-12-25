@@ -18,12 +18,12 @@ public class ShowRewardListInfo
 		m_showItems = new List<BagItem>();
 	}
 
-	public ShowRewardListInfo(List<BagItem> _1, string _1, bool _1, int _1)
+	public ShowRewardListInfo(List<BagItem> p1, string p2, bool p3, int p4)
 	{
 		m_showItems = new List<BagItem>();
-		m_showItems.AddRange(_1);
-		m_title = _1;
-		m_isReceive = _1;
-		m_level = _1;
+		m_showItems.AddRange(p1);
+		m_title = p2;
+		m_isReceive = p3;
+		m_level = p4;
 	}
 }

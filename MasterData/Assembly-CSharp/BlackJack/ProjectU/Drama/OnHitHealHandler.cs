@@ -13,8 +13,8 @@ public class OnHitHealHandler : OnHitBaseHandler
 
 	public new int targetId;
 
-	public OnHitHealHandler(DramaBase _1)
-		: base(_1)
+	public OnHitHealHandler(DramaBase p1)
+		: base(p1)
 	{
 	}
 
@@ -36,7 +36,7 @@ public class OnHitHealHandler : OnHitBaseHandler
 			IsEnd = true;
 			return;
 		}
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024oub(ConstDefine.m_hitAnimationClipName);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024VUb(ConstDefine.m_hitAnimationClipName);
 		if (dramaSequenceAnimationWrap == null)
 		{
 			IsEnd = true;
@@ -44,25 +44,25 @@ public class OnHitHealHandler : OnHitBaseHandler
 			return;
 		}
 		DramaTimeline dramaTimeline = dramaSequenceAnimationWrap.Register(sceneActor);
-		dramaTimeline.FindDramas<DramaCallFunction>().ForEach((DramaCallFunction dramaCallFunction) =>
+		dramaTimeline.FindDramas<DramaCallFunction>().ForEach((DramaCallFunction p1) =>
 		{
-			dramaCallFunction.Set("mute", _1: true);
-			dramaCallFunction.ParseData();
+			p1.Set("mute", p2: true);
+			p1.ParseData();
 		});
-		dramaTimeline.FindDramas<DramaScaleTime>().ForEach((DramaScaleTime dramaScaleTime) =>
+		dramaTimeline.FindDramas<DramaScaleTime>().ForEach((DramaScaleTime p1) =>
 		{
-			dramaScaleTime.Set("mute", _1: true);
-			dramaScaleTime.ParseData();
+			p1.Set("mute", p2: true);
+			p1.ParseData();
 		});
-		dramaTimeline.FindDramas<DramaPlayAnimation>().ForEach((DramaPlayAnimation dramaPlayAnimation) =>
+		dramaTimeline.FindDramas<DramaPlayAnimation>().ForEach((DramaPlayAnimation p1) =>
 		{
-			dramaPlayAnimation.Set("mute", _1: true);
-			dramaPlayAnimation.ParseData();
+			p1.Set("mute", p2: true);
+			p1.ParseData();
 		});
-		dramaTimeline.FindDramas<DramaPlaySound>().ForEach((DramaPlaySound dramaPlaySound) =>
+		dramaTimeline.FindDramas<DramaPlaySound>().ForEach((DramaPlaySound p1) =>
 		{
-			dramaPlaySound.Set("mute", _1: true);
-			dramaPlaySound.ParseData();
+			p1.Set("mute", p2: true);
+			p1.ParseData();
 		});
 		DramaPlayEfx dramaPlayEfx = dramaTimeline.FindDrama<DramaPlayEfx>();
 		if (dramaPlayEfx != null)
@@ -76,7 +76,7 @@ public class OnHitHealHandler : OnHitBaseHandler
 			{
 				dramaPlayEfx.isScenePerformance = isScenePerformance;
 				dramaPlayEfx.Set("efxId", hitBehaviourInfo.hitEffect);
-				dramaPlayEfx.Set("addActorContainer", _1: false);
+				dramaPlayEfx.Set("addActorContainer", p2: false);
 				dramaPlayEfx.AddActorId(targetId);
 				dramaPlayEfx.ParseData();
 			}

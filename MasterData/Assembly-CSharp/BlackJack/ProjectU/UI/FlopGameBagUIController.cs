@@ -109,17 +109,17 @@ public sealed class FlopGameBagUIController : UIControllerBase
 
 	public event Action<BagItem> EventOnItemClick;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(List<BagItem> _1)
+	public void UpdateView(List<BagItem> p1)
 	{
 		m_bagItems.Clear();
-		m_bagItems.AddRange(_1);
-		ShowList(_1: false);
+		m_bagItems.AddRange(p1);
+		ShowList(p1: false);
 		UpdateLeftInfo();
 		ShowProp();
 	}
@@ -129,7 +129,7 @@ public sealed class FlopGameBagUIController : UIControllerBase
 		m_curBagItem = null;
 	}
 
-	private void ShowList(bool _1)
+	private void ShowList(bool p1)
 	{
 		if (m_bagItems.Count > 0 && m_curBagItem == null)
 		{
@@ -142,13 +142,13 @@ public sealed class FlopGameBagUIController : UIControllerBase
 		if (m_curBagItem != null && m_curBagItem != m_bagItems.get_Item(0) && m_bagItems.Count != 0)
 		{
 			_ = m_loopScrollView.normalizedPosition;
-			m_loopScrollView.RefillCells((!_1) ? m_loopScrollView.StartItemIndex : 0, _1);
+			m_loopScrollView.RefillCells((!p1) ? m_loopScrollView.StartItemIndex : 0, p1);
 		}
 		else
 		{
 			m_loopScrollView.RefillCells();
 		}
-		if ((m_curBagItem == null) | _1)
+		if ((m_curBagItem == null) | p1)
 		{
 			ResetScrollViewToTop();
 		}
@@ -167,7 +167,7 @@ public sealed class FlopGameBagUIController : UIControllerBase
 		m_recomandScore.AddClickListener(ShowScoreDesc);
 		m_explainButton.AddClickListener(ShowScoreDesc);
 		m_clickArea.AddClickListener(HideScoreDesc);
-		m_descPrefab.SetActiveSafely(_1: false);
+		m_descPrefab.SetActiveSafely(p2: false);
 	}
 
 	private void InitLoopScrollViewRect()
@@ -175,29 +175,29 @@ public sealed class FlopGameBagUIController : UIControllerBase
 		m_listItemPool.GetPoolInfoByName("bagItem");
 		m_listItemPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_listItemPool.CreatePools();
-		m_item1.SetActiveSafely(_1: false);
+		m_item1.SetActiveSafely(p2: false);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		FlopGameBagItemUIController flopGameBagItemUIController = GameObjectUtility.AddControllerToGameObject<FlopGameBagItemUIController>(_1);
+		FlopGameBagItemUIController flopGameBagItemUIController = GameObjectUtility.AddControllerToGameObject<FlopGameBagItemUIController>(p2);
 		flopGameBagItemUIController.Init();
 		flopGameBagItemUIController.EventOnClick = OnBagItemClick;
 		flopGameBagItemUIController.RegisterItemNeedFillEvent(OnBagItemNeedFill);
 		m_itemCtrlList.Add(flopGameBagItemUIController);
 	}
 
-	private void OnBagItemNeedFill(UIControllerBase _1)
+	private void OnBagItemNeedFill(UIControllerBase p1)
 	{
-		FlopGameBagItemUIController flopGameBagItemUIController = _1 as FlopGameBagItemUIController;
+		FlopGameBagItemUIController flopGameBagItemUIController = p1 as FlopGameBagItemUIController;
 		if (!(flopGameBagItemUIController == null))
 		{
 			int itemIndex = flopGameBagItemUIController.ScrollItemCtrl.ItemIndex;
 			if (itemIndex < m_bagItems.Count)
 			{
-				BagItem bagItem = m_bagItems.get_Item(itemIndex);
-				flopGameBagItemUIController.ShowItem(bagItem);
-				flopGameBagItemUIController.SetActiveSafely(_1: true);
+				BagItem p2 = m_bagItems.get_Item(itemIndex);
+				flopGameBagItemUIController.ShowItem(p2);
+				flopGameBagItemUIController.SetActiveSafely(p2: true);
 				flopGameBagItemUIController.ShowFrame(m_curBagItem == m_bagItems.get_Item(itemIndex));
 			}
 			else
@@ -212,18 +212,18 @@ public sealed class FlopGameBagUIController : UIControllerBase
 		m_loopScrollView.normalizedPosition = Vector2.one;
 	}
 
-	private void OnBagItemClick(UIControllerBase _1)
+	private void OnBagItemClick(UIControllerBase p1)
 	{
-		FlopGameBagItemUIController flopGameBagItemUIController = _1 as FlopGameBagItemUIController;
+		FlopGameBagItemUIController flopGameBagItemUIController = p1 as FlopGameBagItemUIController;
 		if (flopGameBagItemUIController == null || flopGameBagItemUIController.BagItem == null)
 		{
 			return;
 		}
 		foreach (FlopGameBagItemUIController itemCtrl in m_itemCtrlList)
 		{
-			itemCtrl.ShowFrame(_1: false);
+			itemCtrl.ShowFrame(p1: false);
 		}
-		flopGameBagItemUIController.ShowFrame(_1: true);
+		flopGameBagItemUIController.ShowFrame(p1: true);
 		m_curBagItem = flopGameBagItemUIController.BagItem;
 		UpdateLeftInfo();
 		if (EventOnItemClick != null)
@@ -237,12 +237,12 @@ public sealed class FlopGameBagUIController : UIControllerBase
 		if (m_curBagItem == null)
 		{
 			m_leftGroup.SetToUIStateExtra("None");
-			m_image.SetActiveSafely(_1: false);
+			m_image.SetActiveSafely(p2: false);
 			return;
 		}
 		m_leftGroup.SetToUIStateExtra("Normal");
-		m_image.SetActiveSafely(_1: true);
-		m_nameText.text = ConfigDataUtils._0024MGb(m_curBagItem.ItemConfig.ItemNameStrKey);
+		m_image.SetActiveSafely(p2: true);
+		m_nameText.text = ConfigDataUtils._0024Shb(m_curBagItem.ItemConfig.ItemNameStrKey);
 		m_descText.text = FlopGameUtils.GetArtifactDesc(m_curBagItem.m_itemId);
 		m_numText.text = m_curBagItem.m_count.ToString();
 		m_image.sprite = AssetUtility.GetSprite(m_curBagItem.ItemConfig.ItemIcon);
@@ -302,7 +302,7 @@ public sealed class FlopGameBagUIController : UIControllerBase
 	private void ShowScoreDesc()
 	{
 		m_descPrefab.SetToUIStateExtra("Show");
-		m_detailText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateBagTip1);
+		m_detailText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_TearlessGateBagTip1);
 	}
 
 	private void HideScoreDesc()

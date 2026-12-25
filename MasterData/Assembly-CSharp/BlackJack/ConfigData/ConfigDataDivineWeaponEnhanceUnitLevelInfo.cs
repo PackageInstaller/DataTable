@@ -196,7 +196,7 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitLevelInfo : IMessage<Config
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockDescStrKey
@@ -211,7 +211,7 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitLevelInfo : IMessage<Config
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024Shb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -226,7 +226,7 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitLevelInfo : IMessage<Config
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDivineWeaponEnhanceUnitLevelInfo()
@@ -234,23 +234,23 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitLevelInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDivineWeaponEnhanceUnitLevelInfo(ConfigDataDivineWeaponEnhanceUnitLevelInfo _1)
+	public ConfigDataDivineWeaponEnhanceUnitLevelInfo(ConfigDataDivineWeaponEnhanceUnitLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		UnitId_ = _1.UnitId_;
-		Level_ = _1.Level_;
-		Icon_ = _1.Icon_;
-		OutIcon_ = _1.OutIcon_;
-		Properties_ = _1.Properties_.Clone();
-		SkillBufIds_ = _1.SkillBufIds_.Clone();
-		NeedItems_ = _1.NeedItems_.Clone();
-		BattlePower_ = _1.BattlePower_;
-		NameStrKey_ = _1.NameStrKey_;
-		UnlockDescStrKey_ = _1.UnlockDescStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		UnitId_ = p1.UnitId_;
+		Level_ = p1.Level_;
+		Icon_ = p1.Icon_;
+		OutIcon_ = p1.OutIcon_;
+		Properties_ = p1.Properties_.Clone();
+		SkillBufIds_ = p1.SkillBufIds_.Clone();
+		NeedItems_ = p1.NeedItems_.Clone();
+		BattlePower_ = p1.BattlePower_;
+		NameStrKey_ = p1.NameStrKey_;
+		UnlockDescStrKey_ = p1.UnlockDescStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -260,75 +260,75 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitLevelInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDivineWeaponEnhanceUnitLevelInfo);
+		return Equals(p1 as ConfigDataDivineWeaponEnhanceUnitLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDivineWeaponEnhanceUnitLevelInfo _1)
+	public bool Equals(ConfigDataDivineWeaponEnhanceUnitLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (UnitId != _1.UnitId)
+		if (UnitId != p1.UnitId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (OutIcon != _1.OutIcon)
+		if (OutIcon != p1.OutIcon)
 		{
 			return false;
 		}
-		if (!Properties_.Equals(_1.Properties_))
+		if (!Properties_.Equals(p1.Properties_))
 		{
 			return false;
 		}
-		if (!SkillBufIds_.Equals(_1.SkillBufIds_))
+		if (!SkillBufIds_.Equals(p1.SkillBufIds_))
 		{
 			return false;
 		}
-		if (!NeedItems_.Equals(_1.NeedItems_))
+		if (!NeedItems_.Equals(p1.NeedItems_))
 		{
 			return false;
 		}
-		if (BattlePower != _1.BattlePower)
+		if (BattlePower != p1.BattlePower)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (UnlockDescStrKey != _1.UnlockDescStrKey)
+		if (UnlockDescStrKey != p1.UnlockDescStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -392,64 +392,64 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitLevelInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (UnitId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(UnitId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(UnitId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Level);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(50);
+			p1.WriteString(Icon);
 		}
 		if (OutIcon.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(OutIcon);
+			p1.WriteRawTag(58);
+			p1.WriteString(OutIcon);
 		}
-		Properties_.WriteTo(_1, _repeated_Properties_codec);
-		SkillBufIds_.WriteTo(_1, _repeated_SkillBufIds_codec);
-		NeedItems_.WriteTo(_1, _repeated_NeedItems_codec);
+		Properties_.WriteTo(p1, _repeated_Properties_codec);
+		SkillBufIds_.WriteTo(p1, _repeated_SkillBufIds_codec);
+		NeedItems_.WriteTo(p1, _repeated_NeedItems_codec);
 		if (BattlePower != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(BattlePower);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(BattlePower);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(NameStrKey);
 		}
 		if (UnlockDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(UnlockDescStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(UnlockDescStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -508,40 +508,40 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitLevelInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDivineWeaponEnhanceUnitLevelInfo _1)
+	public void MergeFrom(ConfigDataDivineWeaponEnhanceUnitLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.UnitId != 0)
+		if (p1.UnitId != 0)
 		{
-			UnitId = _1.UnitId;
+			UnitId = p1.UnitId;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.OutIcon.Length != 0)
+		if (p1.OutIcon.Length != 0)
 		{
-			OutIcon = _1.OutIcon;
+			OutIcon = p1.OutIcon;
 		}
 		if (Properties_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			Properties_ = CommonFields.TempCommonPropertyInfos;
-			Properties_.Add(_1.Properties_);
+			Properties_.Add(p1.Properties_);
 			if (Properties_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -553,12 +553,12 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitLevelInfo : IMessage<Config
 		}
 		else
 		{
-			Properties_.Add(_1.Properties_);
+			Properties_.Add(p1.Properties_);
 		}
 		if (SkillBufIds_ == CommonFields.DefaultInts)
 		{
 			SkillBufIds_ = CommonFields.TempInts;
-			SkillBufIds_.Add(_1.SkillBufIds_);
+			SkillBufIds_.Add(p1.SkillBufIds_);
 			if (SkillBufIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -570,12 +570,12 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitLevelInfo : IMessage<Config
 		}
 		else
 		{
-			SkillBufIds_.Add(_1.SkillBufIds_);
+			SkillBufIds_.Add(p1.SkillBufIds_);
 		}
 		if (NeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			NeedItems_ = CommonFields.TempItemInfos;
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 			if (NeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -587,61 +587,61 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitLevelInfo : IMessage<Config
 		}
 		else
 		{
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 		}
-		if (_1.BattlePower != 0)
+		if (p1.BattlePower != 0)
 		{
-			BattlePower = _1.BattlePower;
+			BattlePower = p1.BattlePower;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.UnlockDescStrKey.Length != 0)
+		if (p1.UnlockDescStrKey.Length != 0)
 		{
-			UnlockDescStrKey = _1.UnlockDescStrKey;
+			UnlockDescStrKey = p1.UnlockDescStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				UnitId = _1.ReadInt32();
+				UnitId = p1.ReadInt32();
 				break;
 			case 40u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 50u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				OutIcon = string.Intern(_1.ReadString());
+				OutIcon = string.Intern(p1.ReadString());
 				break;
 			case 66u:
 				if (Properties_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					Properties_ = CommonFields.TempCommonPropertyInfos;
-					Properties_.AddEntriesFrom(_1, _repeated_Properties_codec);
+					Properties_.AddEntriesFrom(p1, _repeated_Properties_codec);
 					if (Properties_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -653,7 +653,7 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitLevelInfo : IMessage<Config
 				}
 				else
 				{
-					Properties_.AddEntriesFrom(_1, _repeated_Properties_codec);
+					Properties_.AddEntriesFrom(p1, _repeated_Properties_codec);
 				}
 				break;
 			case 72u:
@@ -661,7 +661,7 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitLevelInfo : IMessage<Config
 				if (SkillBufIds_ == CommonFields.DefaultInts)
 				{
 					SkillBufIds_ = CommonFields.TempInts;
-					SkillBufIds_.AddEntriesFrom(_1, _repeated_SkillBufIds_codec);
+					SkillBufIds_.AddEntriesFrom(p1, _repeated_SkillBufIds_codec);
 					if (SkillBufIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -673,14 +673,14 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitLevelInfo : IMessage<Config
 				}
 				else
 				{
-					SkillBufIds_.AddEntriesFrom(_1, _repeated_SkillBufIds_codec);
+					SkillBufIds_.AddEntriesFrom(p1, _repeated_SkillBufIds_codec);
 				}
 				break;
 			case 82u:
 				if (NeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					NeedItems_ = CommonFields.TempItemInfos;
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 					if (NeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -692,20 +692,20 @@ public sealed class ConfigDataDivineWeaponEnhanceUnitLevelInfo : IMessage<Config
 				}
 				else
 				{
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 				}
 				break;
 			case 88u:
-				BattlePower = _1.ReadInt32();
+				BattlePower = p1.ReadInt32();
 				break;
 			case 98u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				UnlockDescStrKey = string.Intern(_1.ReadString());
+				UnlockDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

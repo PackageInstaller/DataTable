@@ -22,17 +22,17 @@ public class BotGameFormationEnumItemUIController : UIControllerBase
 		SetButtonClickListener("m_button", OnButtonClick);
 	}
 
-	public void Init(int _1)
+	public void Init(int p1)
 	{
-		m_enumType = _1;
+		m_enumType = p1;
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_stateController.SetToUIStateExtra((_1 == m_enumType) ? "Selected" : "Normal");
+		m_stateController.SetToUIStateExtra((p1 == m_enumType) ? "Selected" : "Normal");
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
 		if (EventOnItemClick != null)
 		{

@@ -5,5 +5,5 @@ namespace BlackJack.ProjectU.UI;
 
 public interface ChasmBossPanelItemUIInterface
 {
-	void UpdateNode(ConfigDataChasmNodeInfo _1, Action<ConfigDataChasmNodeInfo> _1);
+	void UpdateNode(ConfigDataChasmNodeInfo p1, Action<ConfigDataChasmNodeInfo> p2);
 }

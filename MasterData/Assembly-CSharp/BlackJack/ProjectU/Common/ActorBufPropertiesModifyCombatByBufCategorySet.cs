@@ -5,42 +5,42 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufPropertiesModifyCombatByBufCategorySet : ActorBufPropertiesModifyCombat
 {
-	public ActorBufPropertiesModifyCombatByBufCategorySet(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufPropertiesModifyCombatByBufCategorySet(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override bool _0024jKC(PropertiesId _1, out Fix64 _1)
+	protected override bool _0024GLC(PropertiesId p1, out Fix64 p2)
 	{
-		if (base._0024jKC(_1, out var _2))
+		if (base._0024GLC(p1, out var p3))
 		{
-			_1 = _2 * new Fix64(_0024Yq());
+			p2 = p3 * new Fix64(_0024Zq());
 			return true;
 		}
-		_1 = Fix64.Zero;
+		p2 = Fix64.Zero;
 		return false;
 	}
 
-	protected int _0024Yq()
+	protected int _0024Zq()
 	{
-		int num = m_owner.BattleActorBufContainer._0024DGC(_0024zq());
-		if (_0024Zq() == -1)
+		int num = m_owner.BattleActorBufContainer._0024ZhC(_0024aQ());
+		if (_0024AQ() == -1)
 		{
 			return num;
 		}
-		if (num >= _0024Zq())
+		if (num >= _0024AQ())
 		{
-			return _0024Zq();
+			return _0024AQ();
 		}
 		return num;
 	}
 
-	private int _0024zq()
+	private int _0024aQ()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	private int _0024Zq()
+	private int _0024AQ()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

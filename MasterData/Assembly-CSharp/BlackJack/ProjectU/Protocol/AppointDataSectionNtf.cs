@@ -131,17 +131,17 @@ public sealed class AppointDataSectionNtf : IMessage<AppointDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public AppointDataSectionNtf(AppointDataSectionNtf _1)
+	public AppointDataSectionNtf(AppointDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		AppointInfo_ = ((_1.AppointInfo_ != null) ? _1.AppointInfo_.Clone() : null);
-		AutoUseEnergyFishCount_ = _1.AutoUseEnergyFishCount_;
-		UseDailyRewardTimesFunctionTypeList_ = _1.UseDailyRewardTimesFunctionTypeList_.Clone();
-		PreferUseDailyRewardTimesFunctionType_ = _1.PreferUseDailyRewardTimesFunctionType_;
-		UniqueLevelId2PassRound_ = _1.UniqueLevelId2PassRound_.Clone();
-		AutoUseBoxEnergyCount_ = _1.AutoUseBoxEnergyCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		AppointInfo_ = ((p1.AppointInfo_ != null) ? p1.AppointInfo_.Clone() : null);
+		AutoUseEnergyFishCount_ = p1.AutoUseEnergyFishCount_;
+		UseDailyRewardTimesFunctionTypeList_ = p1.UseDailyRewardTimesFunctionTypeList_.Clone();
+		PreferUseDailyRewardTimesFunctionType_ = p1.PreferUseDailyRewardTimesFunctionType_;
+		UniqueLevelId2PassRound_ = p1.UniqueLevelId2PassRound_.Clone();
+		AutoUseBoxEnergyCount_ = p1.AutoUseBoxEnergyCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,51 +151,51 @@ public sealed class AppointDataSectionNtf : IMessage<AppointDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as AppointDataSectionNtf);
+		return Equals(p1 as AppointDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(AppointDataSectionNtf _1)
+	public bool Equals(AppointDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!object.Equals(AppointInfo, _1.AppointInfo))
+		if (!object.Equals(AppointInfo, p1.AppointInfo))
 		{
 			return false;
 		}
-		if (AutoUseEnergyFishCount != _1.AutoUseEnergyFishCount)
+		if (AutoUseEnergyFishCount != p1.AutoUseEnergyFishCount)
 		{
 			return false;
 		}
-		if (!UseDailyRewardTimesFunctionTypeList_.Equals(_1.UseDailyRewardTimesFunctionTypeList_))
+		if (!UseDailyRewardTimesFunctionTypeList_.Equals(p1.UseDailyRewardTimesFunctionTypeList_))
 		{
 			return false;
 		}
-		if (PreferUseDailyRewardTimesFunctionType != _1.PreferUseDailyRewardTimesFunctionType)
+		if (PreferUseDailyRewardTimesFunctionType != p1.PreferUseDailyRewardTimesFunctionType)
 		{
 			return false;
 		}
-		if (!UniqueLevelId2PassRound.Equals(_1.UniqueLevelId2PassRound))
+		if (!UniqueLevelId2PassRound.Equals(p1.UniqueLevelId2PassRound))
 		{
 			return false;
 		}
-		if (AutoUseBoxEnergyCount != _1.AutoUseBoxEnergyCount)
+		if (AutoUseBoxEnergyCount != p1.AutoUseBoxEnergyCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,38 +238,38 @@ public sealed class AppointDataSectionNtf : IMessage<AppointDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (AppointInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(AppointInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(AppointInfo);
 		}
 		if (AutoUseEnergyFishCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(AutoUseEnergyFishCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(AutoUseEnergyFishCount);
 		}
-		UseDailyRewardTimesFunctionTypeList_.WriteTo(_1, _repeated_UseDailyRewardTimesFunctionTypeList_codec);
+		UseDailyRewardTimesFunctionTypeList_.WriteTo(p1, _repeated_UseDailyRewardTimesFunctionTypeList_codec);
 		if (PreferUseDailyRewardTimesFunctionType != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PreferUseDailyRewardTimesFunctionType);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PreferUseDailyRewardTimesFunctionType);
 		}
-		UniqueLevelId2PassRound_.WriteTo(_1, _map_UniqueLevelId2PassRound_codec);
+		UniqueLevelId2PassRound_.WriteTo(p1, _map_UniqueLevelId2PassRound_codec);
 		if (AutoUseBoxEnergyCount != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(AutoUseBoxEnergyCount);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(AutoUseBoxEnergyCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,77 +307,77 @@ public sealed class AppointDataSectionNtf : IMessage<AppointDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(AppointDataSectionNtf _1)
+	public void MergeFrom(AppointDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		if (_1.AppointInfo_ != null)
+		if (p1.AppointInfo_ != null)
 		{
 			if (AppointInfo_ == null)
 			{
 				AppointInfo_ = new ProAppointInfo();
 			}
-			AppointInfo.MergeFrom(_1.AppointInfo);
+			AppointInfo.MergeFrom(p1.AppointInfo);
 		}
-		if (_1.AutoUseEnergyFishCount != 0)
+		if (p1.AutoUseEnergyFishCount != 0)
 		{
-			AutoUseEnergyFishCount = _1.AutoUseEnergyFishCount;
+			AutoUseEnergyFishCount = p1.AutoUseEnergyFishCount;
 		}
-		UseDailyRewardTimesFunctionTypeList_.Add(_1.UseDailyRewardTimesFunctionTypeList_);
-		if (_1.PreferUseDailyRewardTimesFunctionType != 0)
+		UseDailyRewardTimesFunctionTypeList_.Add(p1.UseDailyRewardTimesFunctionTypeList_);
+		if (p1.PreferUseDailyRewardTimesFunctionType != 0)
 		{
-			PreferUseDailyRewardTimesFunctionType = _1.PreferUseDailyRewardTimesFunctionType;
+			PreferUseDailyRewardTimesFunctionType = p1.PreferUseDailyRewardTimesFunctionType;
 		}
-		UniqueLevelId2PassRound_.Add(_1.UniqueLevelId2PassRound_);
-		if (_1.AutoUseBoxEnergyCount != 0)
+		UniqueLevelId2PassRound_.Add(p1.UniqueLevelId2PassRound_);
+		if (p1.AutoUseBoxEnergyCount != 0)
 		{
-			AutoUseBoxEnergyCount = _1.AutoUseBoxEnergyCount;
+			AutoUseBoxEnergyCount = p1.AutoUseBoxEnergyCount;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
 				if (AppointInfo_ == null)
 				{
 					AppointInfo_ = new ProAppointInfo();
 				}
-				_1.ReadMessage(AppointInfo_);
+				p1.ReadMessage(AppointInfo_);
 				break;
 			case 24u:
-				AutoUseEnergyFishCount = _1.ReadInt32();
+				AutoUseEnergyFishCount = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				UseDailyRewardTimesFunctionTypeList_.AddEntriesFrom(_1, _repeated_UseDailyRewardTimesFunctionTypeList_codec);
+				UseDailyRewardTimesFunctionTypeList_.AddEntriesFrom(p1, _repeated_UseDailyRewardTimesFunctionTypeList_codec);
 				break;
 			case 40u:
-				PreferUseDailyRewardTimesFunctionType = _1.ReadInt32();
+				PreferUseDailyRewardTimesFunctionType = p1.ReadInt32();
 				break;
 			case 50u:
-				UniqueLevelId2PassRound_.AddEntriesFrom(_1, _map_UniqueLevelId2PassRound_codec);
+				UniqueLevelId2PassRound_.AddEntriesFrom(p1, _map_UniqueLevelId2PassRound_codec);
 				break;
 			case 56u:
-				AutoUseBoxEnergyCount = _1.ReadInt32();
+				AutoUseBoxEnergyCount = p1.ReadInt32();
 				break;
 			}
 		}

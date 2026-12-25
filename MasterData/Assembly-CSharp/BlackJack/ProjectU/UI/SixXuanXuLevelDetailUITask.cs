@@ -49,29 +49,29 @@ public class SixXuanXuLevelDetailUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, int _1, int _1, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, int p2, int p3, Action<bool> p4 = null, Action<bool> p5 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SixXuanXuLevelDetailUITask).Name);
-		uIIntentReturnable.SetParam("EntryId", _1);
-		uIIntentReturnable.SetParam("LevelId", _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SixXuanXuLevelDetailUITask).Name);
+		uIIntentReturnable.SetParam("EntryId", p2);
+		uIIntentReturnable.SetParam("LevelId", p3);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p5);
 	}
 
-	public SixXuanXuLevelDetailUITask(string _1)
-		: base(_1)
+	public SixXuanXuLevelDetailUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -123,14 +123,14 @@ public class SixXuanXuLevelDetailUITask : UITask
 			m_mainCtrl.UpdateView(m_entryId, m_levelInfo, m_recordInfo);
 			if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 			{
-				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 			}
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>("EntryId");
 			m_levelId = uIIntentCustom.GetStructParam<int>("LevelId");
@@ -143,9 +143,9 @@ public class SixXuanXuLevelDetailUITask : UITask
 		m_recordInfo = SixXuanXuUtil.GetLevelRecord(m_entryId, m_levelId);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -155,16 +155,16 @@ public class SixXuanXuLevelDetailUITask : UITask
 		});
 	}
 
-	private void OnFightButtonClick(UIControllerBase _1)
+	private void OnFightButtonClick(UIControllerBase p1)
 	{
 		if (m_levelInfo == null)
 		{
 			return;
 		}
-		int _2 = int.MinValue;
-		if (GameStaticVar.gamePlayer == null || !GameStaticVar.gamePlayer._0024nee(m_entryId, m_levelInfo.ID, out _2))
+		int p2 = int.MinValue;
+		if (GameStaticVar.gamePlayer == null || !GameStaticVar.gamePlayer._0024Vfe(m_entryId, m_levelInfo.ID, out p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 		}
 		else
 		{
@@ -190,16 +190,16 @@ public class SixXuanXuLevelDetailUITask : UITask
 		}
 	}
 
-	private void OnResetButtonClick(UIControllerBase _1)
+	private void OnResetButtonClick(UIControllerBase p1)
 	{
 		if (m_levelInfo == null || !SixXuanXuUtil.IsChallengeLevel(m_levelInfo))
 		{
 			return;
 		}
-		int _2 = int.MinValue;
-		if (GameStaticVar.gamePlayer == null || !GameStaticVar.gamePlayer._0024oee(m_entryId, m_levelInfo.ID, out _2))
+		int p2 = int.MinValue;
+		if (GameStaticVar.gamePlayer == null || !GameStaticVar.gamePlayer._0024Wfe(m_entryId, m_levelInfo.ID, out p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		MessageBox.Show(StringTableId.StringTableId_JiuRuCompanionResetTip, () =>
@@ -222,11 +222,11 @@ public class SixXuanXuLevelDetailUITask : UITask
 		}, null);
 	}
 
-	private void OnHeroItemClick(CharSimpleInfo _1)
+	private void OnHeroItemClick(CharSimpleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			CharacterSinlgeDetailUITask.StartUITask(_1, null, false);
+			CharacterSinlgeDetailUITask.StartUITask(p1, null, p3: false);
 		}
 	}
 }

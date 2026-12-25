@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorCompWeapon : ICommonActorComp, IStaticActorWeapon
 {
-	void _0024JMd(ConfigDataShenlinjindanInfo _1);
+	void _0024LNd(ConfigDataShenlinjindanInfo p1);
 }

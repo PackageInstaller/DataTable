@@ -22,9 +22,9 @@ public class PhantomSpawner : MonoBehaviour
 		}
 	}
 
-	public void CreatePhantom(float _1)
+	public void CreatePhantom(float p1)
 	{
-		if (m_skinnedMeshRenderers == null || m_material == null || m_phantomPrefab == null || _1 < 0.01f)
+		if (m_skinnedMeshRenderers == null || m_material == null || m_phantomPrefab == null || p1 < 0.01f)
 		{
 			Debug.LogError("CreatePhantom Error: " + gameObject.name);
 			return;
@@ -35,7 +35,7 @@ public class PhantomSpawner : MonoBehaviour
 			PhantomParticle component = EZ_PoolManager.Spawn(m_phantomPrefab.transform, skinnedMeshRenderer.transform.position, skinnedMeshRenderer.transform.rotation).GetComponent<PhantomParticle>();
 			Mesh mesh = new Mesh();
 			skinnedMeshRenderer.BakeMesh(mesh);
-			component.SetData(mesh, m_material, _1);
+			component.SetData(mesh, m_material, p1);
 		}
 	}
 }

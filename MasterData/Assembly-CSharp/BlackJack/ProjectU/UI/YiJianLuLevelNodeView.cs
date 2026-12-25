@@ -69,25 +69,25 @@ public class YiJianLuLevelNodeView : UIControllerBase
 		SetButtonClickListener("m_yongBingButton", OnYongBingButtonClick);
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
-		if (!_1)
+		gameObject.SetActiveSafely(p1);
+		if (!p1)
 		{
 			NodeVO = null;
 			SetOnClickListener(null);
 		}
 	}
 
-	public void SetOnClickListener(Action<UIControllerBase> _1)
+	public void SetOnClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btn", _1);
+		SetButtonClickListener("m_btn", p1);
 	}
 
-	public void Inflate(YiJianLuLevelNodeVO _1, YiJianLuLevelNodeManager _1, bool _1)
+	public void Inflate(YiJianLuLevelNodeVO p1, YiJianLuLevelNodeManager p2, bool p3)
 	{
-		NodeVO = _1;
-		ConfigDataSwordCompetitionPointInfo levelInfo = _1.LevelInfo;
+		NodeVO = p1;
+		ConfigDataSwordCompetitionPointInfo levelInfo = p1.LevelInfo;
 		YiJianLuLevelNodeViewType nodeViewType = levelInfo.GetNodeViewType();
 		bool flag = YiJianLuHelper.IsLevelUnlock(levelInfo);
 		bool flag2 = YiJianLuHelper.IsLevelCompleted(levelInfo);
@@ -97,92 +97,92 @@ public class YiJianLuLevelNodeView : UIControllerBase
 		m_txtName.SetTextSafely(levelInfo.GetLocName());
 		RefreshBg(nodeViewType);
 		SetUnlockState(flag);
-		SetSelectState(_1, _1: true);
+		SetSelectState(p3, p2: true);
 		SetCompleteState(flag2 & flag);
-		YiJianLuLevelNodeConnectorDir connectorDirsData = GetConnectorDirsData(_1, _1, out var _2);
-		RefreshConnectors(connectorDirsData, _2, nodeViewType);
+		YiJianLuLevelNodeConnectorDir connectorDirsData = GetConnectorDirsData(p1, p2, out var p4);
+		RefreshConnectors(connectorDirsData, p4, nodeViewType);
 		RefreshDebugText();
 		m_yongBingButton.SetActiveSafely(HasYongBingPool());
 	}
 
-	public YiJianLuLevelNodeConnectorDir GetConnectorDirsData(YiJianLuLevelNodeVO _1, YiJianLuLevelNodeManager _1, out YiJianLuLevelNodeConnectorDir _1)
+	public YiJianLuLevelNodeConnectorDir GetConnectorDirsData(YiJianLuLevelNodeVO p1, YiJianLuLevelNodeManager p2, out YiJianLuLevelNodeConnectorDir p3)
 	{
 		YiJianLuLevelNodeConnectorDir yiJianLuLevelNodeConnectorDir = YiJianLuLevelNodeConnectorDir.None;
-		_1 = YiJianLuLevelNodeConnectorDir.None;
-		ConfigDataSwordCompetitionPointInfo levelInfo = _1.LevelInfo;
+		p3 = YiJianLuLevelNodeConnectorDir.None;
+		ConfigDataSwordCompetitionPointInfo levelInfo = p1.LevelInfo;
 		YiJianLuLevelNodeViewType nodeViewType = levelInfo.GetNodeViewType();
-		YiJianLuLevelNodeVO yiJianLuLevelNodeVO = _1.TryGetBottomNeighbor(_1);
+		YiJianLuLevelNodeVO yiJianLuLevelNodeVO = p2.TryGetBottomNeighbor(p1);
 		if (yiJianLuLevelNodeVO != null && levelInfo.UnlockPointIds.Contains(yiJianLuLevelNodeVO.LevelInfo.ID))
 		{
 			yiJianLuLevelNodeConnectorDir |= YiJianLuLevelNodeConnectorDir.Bottom;
 			if (YiJianLuHelper.IsLevelUnlock(yiJianLuLevelNodeVO.LevelInfo))
 			{
-				_1 |= YiJianLuLevelNodeConnectorDir.Bottom;
+				p3 |= YiJianLuLevelNodeConnectorDir.Bottom;
 			}
 		}
 		if (nodeViewType == YiJianLuLevelNodeViewType.Main)
 		{
-			YiJianLuLevelNodeVO yiJianLuLevelNodeVO2 = _1.TryGetLeftNeighbor(_1);
+			YiJianLuLevelNodeVO yiJianLuLevelNodeVO2 = p2.TryGetLeftNeighbor(p1);
 			if (yiJianLuLevelNodeVO2 != null && levelInfo.UnlockPointIds.Contains(yiJianLuLevelNodeVO2.LevelInfo.ID))
 			{
 				yiJianLuLevelNodeConnectorDir |= YiJianLuLevelNodeConnectorDir.Left;
 				if (YiJianLuHelper.IsLevelUnlock(yiJianLuLevelNodeVO2.LevelInfo))
 				{
-					_1 |= YiJianLuLevelNodeConnectorDir.Left;
+					p3 |= YiJianLuLevelNodeConnectorDir.Left;
 				}
 			}
-			YiJianLuLevelNodeVO yiJianLuLevelNodeVO3 = _1.TryGetRightNeighbor(_1);
+			YiJianLuLevelNodeVO yiJianLuLevelNodeVO3 = p2.TryGetRightNeighbor(p1);
 			if (yiJianLuLevelNodeVO3 != null && levelInfo.UnlockPointIds.Contains(yiJianLuLevelNodeVO3.LevelInfo.ID))
 			{
 				yiJianLuLevelNodeConnectorDir |= YiJianLuLevelNodeConnectorDir.Right;
 				if (YiJianLuHelper.IsLevelUnlock(yiJianLuLevelNodeVO3.LevelInfo))
 				{
-					_1 |= YiJianLuLevelNodeConnectorDir.Right;
+					p3 |= YiJianLuLevelNodeConnectorDir.Right;
 				}
 			}
 		}
 		return yiJianLuLevelNodeConnectorDir;
 	}
 
-	public void RefreshBg(YiJianLuLevelNodeViewType _1)
+	public void RefreshBg(YiJianLuLevelNodeViewType p1)
 	{
-		string imgBgRes = GetImgBgRes(_1);
+		string imgBgRes = GetImgBgRes(p1);
 		m_imgBg.SetSpriteSafely(AssetUtility.GetSprite(imgBgRes));
 	}
 
-	public void RefreshConnectors(YiJianLuLevelNodeConnectorDir _1, YiJianLuLevelNodeConnectorDir _1, YiJianLuLevelNodeViewType _1)
+	public void RefreshConnectors(YiJianLuLevelNodeConnectorDir p1, YiJianLuLevelNodeConnectorDir p2, YiJianLuLevelNodeViewType p3)
 	{
-		bool flag = YiJianLuHelper.HasLeftConnectorFlag(_1);
+		bool flag = YiJianLuHelper.HasLeftConnectorFlag(p1);
 		if (flag)
 		{
-			bool flag2 = YiJianLuHelper.HasLeftConnectorFlag(_1);
-			SetConnerctorState(_1, YiJianLuLevelNodeConnectorDir.Left, flag2);
+			bool p4 = YiJianLuHelper.HasLeftConnectorFlag(p2);
+			SetConnerctorState(p3, YiJianLuLevelNodeConnectorDir.Left, p4);
 		}
 		m_lineLeft.SetActiveSafely(flag);
-		bool flag3 = YiJianLuHelper.HasRightConnectorFlag(_1);
+		bool flag2 = YiJianLuHelper.HasRightConnectorFlag(p1);
+		if (flag2)
+		{
+			bool p5 = YiJianLuHelper.HasRightConnectorFlag(p2);
+			SetConnerctorState(p3, YiJianLuLevelNodeConnectorDir.Right, p5);
+		}
+		m_lineRight.SetActiveSafely(flag2);
+		bool flag3 = YiJianLuHelper.HasBottomConnectorFlag(p1);
 		if (flag3)
 		{
-			bool flag4 = YiJianLuHelper.HasRightConnectorFlag(_1);
-			SetConnerctorState(_1, YiJianLuLevelNodeConnectorDir.Right, flag4);
+			bool p6 = YiJianLuHelper.HasBottomConnectorFlag(p2);
+			SetConnerctorState(p3, YiJianLuLevelNodeConnectorDir.Bottom, p6);
 		}
-		m_lineRight.SetActiveSafely(flag3);
-		bool flag5 = YiJianLuHelper.HasBottomConnectorFlag(_1);
-		if (flag5)
-		{
-			bool flag6 = YiJianLuHelper.HasBottomConnectorFlag(_1);
-			SetConnerctorState(_1, YiJianLuLevelNodeConnectorDir.Bottom, flag6);
-		}
-		m_lineBottom.SetActiveSafely(flag5);
+		m_lineBottom.SetActiveSafely(flag3);
 	}
 
-	public void SetSelectState(bool _1, bool _1)
+	public void SetSelectState(bool p1, bool p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_selectStateCtrl.SetToUIStateExtra(_1 ? "SelectedLoop" : "SelectedAni");
-			m_imgSelected.SetActiveSafely(_1: true);
+			m_selectStateCtrl.SetToUIStateExtra(p2 ? "SelectedLoop" : "SelectedAni");
+			m_imgSelected.SetActiveSafely(p2: true);
 			m_imgSelected.SetAlpha(1f);
-			if (_1)
+			if (p2)
 			{
 				m_imgSelected.GetComponent<CanvasGroup>().SetAlpha(1f);
 			}
@@ -190,42 +190,42 @@ public class YiJianLuLevelNodeView : UIControllerBase
 		else
 		{
 			m_selectStateCtrl.SetToUIStateExtra("None");
-			m_imgSelected.SetActiveSafely(_1: false);
+			m_imgSelected.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void SetUnlockState(bool _1)
+	public void SetUnlockState(bool p1)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Lock");
+		m_stateCtrl.SetToUIStateExtra(p1 ? "Normal" : "Lock");
 	}
 
-	public void SetCompleteState(bool _1)
+	public void SetCompleteState(bool p1)
 	{
-		m_imgComplete.SetActiveSafely(_1);
+		m_imgComplete.SetActiveSafely(p1);
 	}
 
-	public void SetConnerctorState(YiJianLuLevelNodeViewType _1, YiJianLuLevelNodeConnectorDir _1, bool _1)
+	public void SetConnerctorState(YiJianLuLevelNodeViewType p1, YiJianLuLevelNodeConnectorDir p2, bool p3)
 	{
-		string connectorStateName = GetConnectorStateName(_1);
-		switch (_1)
+		string connectorStateName = GetConnectorStateName(p1);
+		switch (p2)
 		{
 		case YiJianLuLevelNodeConnectorDir.Left:
-			m_lineLeft.SetToUIStateExtra(_1 ? connectorStateName : "Lock");
+			m_lineLeft.SetToUIStateExtra(p3 ? connectorStateName : "Lock");
 			break;
 		case YiJianLuLevelNodeConnectorDir.Right:
-			m_lineRight.SetToUIStateExtra(_1 ? connectorStateName : "Lock");
+			m_lineRight.SetToUIStateExtra(p3 ? connectorStateName : "Lock");
 			break;
 		case YiJianLuLevelNodeConnectorDir.Bottom:
-			m_lineBottom.SetToUIStateExtra(_1 ? connectorStateName : "Lock");
+			m_lineBottom.SetToUIStateExtra(p3 ? connectorStateName : "Lock");
 			break;
 		case YiJianLuLevelNodeConnectorDir.Left | YiJianLuLevelNodeConnectorDir.Right:
 			break;
 		}
 	}
 
-	private string GetImgBgRes(YiJianLuLevelNodeViewType _1)
+	private string GetImgBgRes(YiJianLuLevelNodeViewType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			YiJianLuLevelNodeViewType.Main => "Assets/GameProject/RuntimeAssets/UI/UIImage/YiJianLu_ABS/Border_Ditu_08.png@Border_Ditu_08", 
 			YiJianLuLevelNodeViewType.Branch => "Assets/GameProject/RuntimeAssets/UI/UIImage/YiJianLu_ABS/Border_Ditu_07.png@Border_Ditu_07", 
@@ -234,9 +234,9 @@ public class YiJianLuLevelNodeView : UIControllerBase
 		};
 	}
 
-	private string GetConnectorStateName(YiJianLuLevelNodeViewType _1)
+	private string GetConnectorStateName(YiJianLuLevelNodeViewType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			YiJianLuLevelNodeViewType.Main => "Yellow", 
 			YiJianLuLevelNodeViewType.Branch => "Green", 
@@ -249,7 +249,7 @@ public class YiJianLuLevelNodeView : UIControllerBase
 	{
 		if (!YiJianLuLevelGraphUICtrl.EnableShowDebugInfo)
 		{
-			m_txtDebug.SetActiveSafely(_1: false);
+			m_txtDebug.SetActiveSafely(p2: false);
 			return;
 		}
 		if (m_txtDebug == null)
@@ -300,10 +300,10 @@ public class YiJianLuLevelNodeView : UIControllerBase
 			}
 			m_txtDebug.SetTextSafely(stringBuilder.ToString());
 		}
-		m_txtDebug.SetActiveSafely(_1: true);
+		m_txtDebug.SetActiveSafely(p2: true);
 	}
 
-	private void OnYongBingButtonClick(UIControllerBase _1)
+	private void OnYongBingButtonClick(UIControllerBase p1)
 	{
 		if (HasYongBingPool())
 		{

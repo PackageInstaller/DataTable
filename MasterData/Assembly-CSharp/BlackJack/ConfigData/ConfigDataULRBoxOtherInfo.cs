@@ -316,27 +316,27 @@ public sealed class ConfigDataULRBoxOtherInfo : IMessage<ConfigDataULRBoxOtherIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataULRBoxOtherInfo(ConfigDataULRBoxOtherInfo _1)
+	public ConfigDataULRBoxOtherInfo(ConfigDataULRBoxOtherInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BoxAsset_ = _1.BoxAsset_;
-		SetOfSetupAsset_ = _1.SetOfSetupAsset_;
-		HangPaintAsset_ = _1.HangPaintAsset_;
-		ULRClayAsset_ = _1.ULRClayAsset_;
-		HeroCardAsset_ = _1.HeroCardAsset_;
-		CdAsset_ = _1.CdAsset_;
-		ULRBadgeAset_ = _1.ULRBadgeAset_;
-		UnlockHeadFrame_ = _1.UnlockHeadFrame_;
-		HeroDisplayAsset_ = _1.HeroDisplayAsset_;
-		EntryBoxAsset_ = _1.EntryBoxAsset_;
-		TimeLineAsset_ = _1.TimeLineAsset_;
-		StartTimeLineAsset_ = _1.StartTimeLineAsset_;
-		SetOfSetupImage_ = _1.SetOfSetupImage_;
-		HangPaintImageLeft_ = _1.HangPaintImageLeft_;
-		HangPaintImageRight_ = _1.HangPaintImageRight_;
-		MinRaotate_ = _1.MinRaotate_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BoxAsset_ = p1.BoxAsset_;
+		SetOfSetupAsset_ = p1.SetOfSetupAsset_;
+		HangPaintAsset_ = p1.HangPaintAsset_;
+		ULRClayAsset_ = p1.ULRClayAsset_;
+		HeroCardAsset_ = p1.HeroCardAsset_;
+		CdAsset_ = p1.CdAsset_;
+		ULRBadgeAset_ = p1.ULRBadgeAset_;
+		UnlockHeadFrame_ = p1.UnlockHeadFrame_;
+		HeroDisplayAsset_ = p1.HeroDisplayAsset_;
+		EntryBoxAsset_ = p1.EntryBoxAsset_;
+		TimeLineAsset_ = p1.TimeLineAsset_;
+		StartTimeLineAsset_ = p1.StartTimeLineAsset_;
+		SetOfSetupImage_ = p1.SetOfSetupImage_;
+		HangPaintImageLeft_ = p1.HangPaintImageLeft_;
+		HangPaintImageRight_ = p1.HangPaintImageRight_;
+		MinRaotate_ = p1.MinRaotate_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -346,91 +346,91 @@ public sealed class ConfigDataULRBoxOtherInfo : IMessage<ConfigDataULRBoxOtherIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataULRBoxOtherInfo);
+		return Equals(p1 as ConfigDataULRBoxOtherInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataULRBoxOtherInfo _1)
+	public bool Equals(ConfigDataULRBoxOtherInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BoxAsset != _1.BoxAsset)
+		if (BoxAsset != p1.BoxAsset)
 		{
 			return false;
 		}
-		if (SetOfSetupAsset != _1.SetOfSetupAsset)
+		if (SetOfSetupAsset != p1.SetOfSetupAsset)
 		{
 			return false;
 		}
-		if (HangPaintAsset != _1.HangPaintAsset)
+		if (HangPaintAsset != p1.HangPaintAsset)
 		{
 			return false;
 		}
-		if (ULRClayAsset != _1.ULRClayAsset)
+		if (ULRClayAsset != p1.ULRClayAsset)
 		{
 			return false;
 		}
-		if (HeroCardAsset != _1.HeroCardAsset)
+		if (HeroCardAsset != p1.HeroCardAsset)
 		{
 			return false;
 		}
-		if (CdAsset != _1.CdAsset)
+		if (CdAsset != p1.CdAsset)
 		{
 			return false;
 		}
-		if (ULRBadgeAset != _1.ULRBadgeAset)
+		if (ULRBadgeAset != p1.ULRBadgeAset)
 		{
 			return false;
 		}
-		if (UnlockHeadFrame != _1.UnlockHeadFrame)
+		if (UnlockHeadFrame != p1.UnlockHeadFrame)
 		{
 			return false;
 		}
-		if (HeroDisplayAsset != _1.HeroDisplayAsset)
+		if (HeroDisplayAsset != p1.HeroDisplayAsset)
 		{
 			return false;
 		}
-		if (EntryBoxAsset != _1.EntryBoxAsset)
+		if (EntryBoxAsset != p1.EntryBoxAsset)
 		{
 			return false;
 		}
-		if (TimeLineAsset != _1.TimeLineAsset)
+		if (TimeLineAsset != p1.TimeLineAsset)
 		{
 			return false;
 		}
-		if (StartTimeLineAsset != _1.StartTimeLineAsset)
+		if (StartTimeLineAsset != p1.StartTimeLineAsset)
 		{
 			return false;
 		}
-		if (SetOfSetupImage != _1.SetOfSetupImage)
+		if (SetOfSetupImage != p1.SetOfSetupImage)
 		{
 			return false;
 		}
-		if (HangPaintImageLeft != _1.HangPaintImageLeft)
+		if (HangPaintImageLeft != p1.HangPaintImageLeft)
 		{
 			return false;
 		}
-		if (HangPaintImageRight != _1.HangPaintImageRight)
+		if (HangPaintImageRight != p1.HangPaintImageRight)
 		{
 			return false;
 		}
-		if (MinRaotate != _1.MinRaotate)
+		if (MinRaotate != p1.MinRaotate)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -519,96 +519,96 @@ public sealed class ConfigDataULRBoxOtherInfo : IMessage<ConfigDataULRBoxOtherIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BoxAsset.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(BoxAsset);
+			p1.WriteRawTag(26);
+			p1.WriteString(BoxAsset);
 		}
 		if (SetOfSetupAsset.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(SetOfSetupAsset);
+			p1.WriteRawTag(34);
+			p1.WriteString(SetOfSetupAsset);
 		}
 		if (HangPaintAsset.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(HangPaintAsset);
+			p1.WriteRawTag(42);
+			p1.WriteString(HangPaintAsset);
 		}
 		if (ULRClayAsset.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(ULRClayAsset);
+			p1.WriteRawTag(50);
+			p1.WriteString(ULRClayAsset);
 		}
 		if (HeroCardAsset.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(HeroCardAsset);
+			p1.WriteRawTag(58);
+			p1.WriteString(HeroCardAsset);
 		}
 		if (CdAsset.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(CdAsset);
+			p1.WriteRawTag(66);
+			p1.WriteString(CdAsset);
 		}
 		if (ULRBadgeAset.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(ULRBadgeAset);
+			p1.WriteRawTag(74);
+			p1.WriteString(ULRBadgeAset);
 		}
 		if (UnlockHeadFrame != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(UnlockHeadFrame);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(UnlockHeadFrame);
 		}
 		if (HeroDisplayAsset.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(HeroDisplayAsset);
+			p1.WriteRawTag(90);
+			p1.WriteString(HeroDisplayAsset);
 		}
 		if (EntryBoxAsset.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(EntryBoxAsset);
+			p1.WriteRawTag(98);
+			p1.WriteString(EntryBoxAsset);
 		}
 		if (TimeLineAsset.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(TimeLineAsset);
+			p1.WriteRawTag(106);
+			p1.WriteString(TimeLineAsset);
 		}
 		if (StartTimeLineAsset.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(StartTimeLineAsset);
+			p1.WriteRawTag(114);
+			p1.WriteString(StartTimeLineAsset);
 		}
 		if (SetOfSetupImage.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(SetOfSetupImage);
+			p1.WriteRawTag(122);
+			p1.WriteString(SetOfSetupImage);
 		}
 		if (HangPaintImageLeft.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(HangPaintImageLeft);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(HangPaintImageLeft);
 		}
 		if (HangPaintImageRight.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(HangPaintImageRight);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(HangPaintImageRight);
 		}
 		if (MinRaotate != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(MinRaotate);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(MinRaotate);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -692,143 +692,143 @@ public sealed class ConfigDataULRBoxOtherInfo : IMessage<ConfigDataULRBoxOtherIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataULRBoxOtherInfo _1)
+	public void MergeFrom(ConfigDataULRBoxOtherInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.BoxAsset.Length != 0)
+			if (p1.BoxAsset.Length != 0)
 			{
-				BoxAsset = _1.BoxAsset;
+				BoxAsset = p1.BoxAsset;
 			}
-			if (_1.SetOfSetupAsset.Length != 0)
+			if (p1.SetOfSetupAsset.Length != 0)
 			{
-				SetOfSetupAsset = _1.SetOfSetupAsset;
+				SetOfSetupAsset = p1.SetOfSetupAsset;
 			}
-			if (_1.HangPaintAsset.Length != 0)
+			if (p1.HangPaintAsset.Length != 0)
 			{
-				HangPaintAsset = _1.HangPaintAsset;
+				HangPaintAsset = p1.HangPaintAsset;
 			}
-			if (_1.ULRClayAsset.Length != 0)
+			if (p1.ULRClayAsset.Length != 0)
 			{
-				ULRClayAsset = _1.ULRClayAsset;
+				ULRClayAsset = p1.ULRClayAsset;
 			}
-			if (_1.HeroCardAsset.Length != 0)
+			if (p1.HeroCardAsset.Length != 0)
 			{
-				HeroCardAsset = _1.HeroCardAsset;
+				HeroCardAsset = p1.HeroCardAsset;
 			}
-			if (_1.CdAsset.Length != 0)
+			if (p1.CdAsset.Length != 0)
 			{
-				CdAsset = _1.CdAsset;
+				CdAsset = p1.CdAsset;
 			}
-			if (_1.ULRBadgeAset.Length != 0)
+			if (p1.ULRBadgeAset.Length != 0)
 			{
-				ULRBadgeAset = _1.ULRBadgeAset;
+				ULRBadgeAset = p1.ULRBadgeAset;
 			}
-			if (_1.UnlockHeadFrame != 0)
+			if (p1.UnlockHeadFrame != 0)
 			{
-				UnlockHeadFrame = _1.UnlockHeadFrame;
+				UnlockHeadFrame = p1.UnlockHeadFrame;
 			}
-			if (_1.HeroDisplayAsset.Length != 0)
+			if (p1.HeroDisplayAsset.Length != 0)
 			{
-				HeroDisplayAsset = _1.HeroDisplayAsset;
+				HeroDisplayAsset = p1.HeroDisplayAsset;
 			}
-			if (_1.EntryBoxAsset.Length != 0)
+			if (p1.EntryBoxAsset.Length != 0)
 			{
-				EntryBoxAsset = _1.EntryBoxAsset;
+				EntryBoxAsset = p1.EntryBoxAsset;
 			}
-			if (_1.TimeLineAsset.Length != 0)
+			if (p1.TimeLineAsset.Length != 0)
 			{
-				TimeLineAsset = _1.TimeLineAsset;
+				TimeLineAsset = p1.TimeLineAsset;
 			}
-			if (_1.StartTimeLineAsset.Length != 0)
+			if (p1.StartTimeLineAsset.Length != 0)
 			{
-				StartTimeLineAsset = _1.StartTimeLineAsset;
+				StartTimeLineAsset = p1.StartTimeLineAsset;
 			}
-			if (_1.SetOfSetupImage.Length != 0)
+			if (p1.SetOfSetupImage.Length != 0)
 			{
-				SetOfSetupImage = _1.SetOfSetupImage;
+				SetOfSetupImage = p1.SetOfSetupImage;
 			}
-			if (_1.HangPaintImageLeft.Length != 0)
+			if (p1.HangPaintImageLeft.Length != 0)
 			{
-				HangPaintImageLeft = _1.HangPaintImageLeft;
+				HangPaintImageLeft = p1.HangPaintImageLeft;
 			}
-			if (_1.HangPaintImageRight.Length != 0)
+			if (p1.HangPaintImageRight.Length != 0)
 			{
-				HangPaintImageRight = _1.HangPaintImageRight;
+				HangPaintImageRight = p1.HangPaintImageRight;
 			}
-			if (_1.MinRaotate != 0)
+			if (p1.MinRaotate != 0)
 			{
-				MinRaotate = _1.MinRaotate;
+				MinRaotate = p1.MinRaotate;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				BoxAsset = string.Intern(_1.ReadString());
+				BoxAsset = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				SetOfSetupAsset = string.Intern(_1.ReadString());
+				SetOfSetupAsset = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				HangPaintAsset = string.Intern(_1.ReadString());
+				HangPaintAsset = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				ULRClayAsset = string.Intern(_1.ReadString());
+				ULRClayAsset = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				HeroCardAsset = string.Intern(_1.ReadString());
+				HeroCardAsset = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				CdAsset = string.Intern(_1.ReadString());
+				CdAsset = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				ULRBadgeAset = string.Intern(_1.ReadString());
+				ULRBadgeAset = string.Intern(p1.ReadString());
 				break;
 			case 80u:
-				UnlockHeadFrame = _1.ReadInt32();
+				UnlockHeadFrame = p1.ReadInt32();
 				break;
 			case 90u:
-				HeroDisplayAsset = string.Intern(_1.ReadString());
+				HeroDisplayAsset = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				EntryBoxAsset = string.Intern(_1.ReadString());
+				EntryBoxAsset = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				TimeLineAsset = string.Intern(_1.ReadString());
+				TimeLineAsset = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				StartTimeLineAsset = string.Intern(_1.ReadString());
+				StartTimeLineAsset = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				SetOfSetupImage = string.Intern(_1.ReadString());
+				SetOfSetupImage = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				HangPaintImageLeft = string.Intern(_1.ReadString());
+				HangPaintImageLeft = string.Intern(p1.ReadString());
 				break;
 			case 138u:
-				HangPaintImageRight = string.Intern(_1.ReadString());
+				HangPaintImageRight = string.Intern(p1.ReadString());
 				break;
 			case 144u:
-				MinRaotate = _1.ReadInt32();
+				MinRaotate = p1.ReadInt32();
 				break;
 			}
 		}

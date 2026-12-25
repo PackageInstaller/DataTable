@@ -86,32 +86,32 @@ public class GDTribulationBossChallengeLevelUIController : UIControllerBase
 		m_passItemPool.Setup(m_passItemObj, m_itemRoot);
 		m_unlockItemPool.Setup(m_unlockItemObj, m_itemRoot);
 		m_lockItemPool.Setup(m_lockItemObj, m_itemRoot);
-		m_passItemObj.SetActiveSafely(_1: false);
-		m_unlockItemObj.SetActiveSafely(_1: false);
-		m_lockItemObj.SetActiveSafely(_1: false);
-		m_heroItemObj.SetActiveSafely(_1: false);
+		m_passItemObj.SetActiveSafely(p2: false);
+		m_unlockItemObj.SetActiveSafely(p2: false);
+		m_lockItemObj.SetActiveSafely(p2: false);
+		m_heroItemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public UIProcess GetItemsShowOrCloseUIProcess(bool _1)
+	public UIProcess GetItemsShowOrCloseUIProcess(bool p1)
 	{
 		UIProcess uIProcess = null;
 		foreach (GDTribulationBossChallengeLevelPassItemUIController item in m_passItemPool.GetList())
 		{
 			if (item.gameObject.activeSelf)
 			{
-				UIProcess showOrCloseUIProcess = item.GetShowOrCloseUIProcess(_1);
+				UIProcess showOrCloseUIProcess = item.GetShowOrCloseUIProcess(p1);
 				if (uIProcess == null)
 				{
 					uIProcess = showOrCloseUIProcess;
 				}
 				else
 				{
-					uIProcess.AddChild(item.GetShowOrCloseUIProcess(_1));
+					uIProcess.AddChild(item.GetShowOrCloseUIProcess(p1));
 				}
 			}
 		}
@@ -119,14 +119,14 @@ public class GDTribulationBossChallengeLevelUIController : UIControllerBase
 		{
 			if (item2.gameObject.activeSelf)
 			{
-				UIProcess showOrCloseUIProcess2 = item2.GetShowOrCloseUIProcess(_1);
+				UIProcess showOrCloseUIProcess2 = item2.GetShowOrCloseUIProcess(p1);
 				if (uIProcess == null)
 				{
 					uIProcess = showOrCloseUIProcess2;
 				}
 				else
 				{
-					uIProcess.AddChild(item2.GetShowOrCloseUIProcess(_1));
+					uIProcess.AddChild(item2.GetShowOrCloseUIProcess(p1));
 				}
 			}
 		}
@@ -134,30 +134,30 @@ public class GDTribulationBossChallengeLevelUIController : UIControllerBase
 		{
 			if (item3.gameObject.activeSelf)
 			{
-				UIProcess showOrCloseUIProcess3 = item3.GetShowOrCloseUIProcess(_1);
+				UIProcess showOrCloseUIProcess3 = item3.GetShowOrCloseUIProcess(p1);
 				if (uIProcess == null)
 				{
 					uIProcess = showOrCloseUIProcess3;
 				}
 				else
 				{
-					uIProcess.AddChild(item3.GetShowOrCloseUIProcess(_1));
+					uIProcess.AddChild(item3.GetShowOrCloseUIProcess(p1));
 				}
 			}
 		}
 		return uIProcess;
 	}
 
-	public void UpdatePanel(int _1, int _1)
+	public void UpdatePanel(int p1, int p2)
 	{
-		ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
-		GDTribulationLevelInfo gDTribulationLevelInfo = GDTribulationMainUtil.GetGDTribulationLevelInfo(_1);
-		ConfigDataGDTribulationBossBattleInfo configDataGDTribulationBossBattleInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationBossBattleInfo(_1);
+		ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1);
+		GDTribulationLevelInfo gDTribulationLevelInfo = GDTribulationMainUtil.GetGDTribulationLevelInfo(p2);
+		ConfigDataGDTribulationBossBattleInfo configDataGDTribulationBossBattleInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationBossBattleInfo(p2);
 		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)configDataGDTribulationBossBattleInfo.BossActorSign);
 		m_bossNameText.SetTextSafely(configDataGDTribulationBossBattleInfo.BossName);
 		m_bossImage.sprite = AssetUtility.GetSprite(configDataGDTribulationBossBattleInfo.BossResPath);
 		m_actorSignImage.sprite = AssetUtility.GetSprite(configDataActorSignInfo.NormalSignIconPath);
-		m_scoreText.SetTextSafely(gDTribulationLevelInfo._0024zib());
+		m_scoreText.SetTextSafely(gDTribulationLevelInfo._0024fjb());
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataGDTribulationBossBattleInfo.HardBattleID);
 		if (configDataBattleSceneInfo != null && configDataBattleSceneInfo.BattleAchievementIds != null && configDataBattleSceneInfo.BattleAchievementIds.Count > 0)
 		{
@@ -165,7 +165,7 @@ public class GDTribulationBossChallengeLevelUIController : UIControllerBase
 			int num = 0;
 			foreach (int battleAchievementId in configDataBattleSceneInfo.BattleAchievementIds)
 			{
-				if (GameStaticVar.gamePlayer._0024wJd(battleAchievementId))
+				if (GameStaticVar.gamePlayer._0024yKd(battleAchievementId))
 				{
 					num++;
 				}
@@ -182,33 +182,33 @@ public class GDTribulationBossChallengeLevelUIController : UIControllerBase
 		int num2 = ((gDTribulationLevelInfo.BattleRecordInfos != null) ? gDTribulationLevelInfo.BattleRecordInfos.Count : 0);
 		for (int i = 0; i < configDataGDTribulationBossBattleInfo.BattleRecordNum; i++)
 		{
-			bool _2 = false;
+			bool p3 = false;
 			if (i < num2)
 			{
-				GDTribulationBossChallengeLevelPassItemUIController gDTribulationBossChallengeLevelPassItemUIController = m_passItemPool.Allocate(out _2);
-				if (_2)
+				GDTribulationBossChallengeLevelPassItemUIController gDTribulationBossChallengeLevelPassItemUIController = m_passItemPool.Allocate(out p3);
+				if (p3)
 				{
 					gDTribulationBossChallengeLevelPassItemUIController.Init(m_heroItemObj);
 					gDTribulationBossChallengeLevelPassItemUIController.EventOnResetButtonClick += OnLevelItemRecordResetButtonClick;
 				}
-				gDTribulationBossChallengeLevelPassItemUIController.UpdateItem(_1, _1, i, gDTribulationLevelInfo.BattleRecordInfos.get_Item(i));
+				gDTribulationBossChallengeLevelPassItemUIController.UpdateItem(p1, p2, i, gDTribulationLevelInfo.BattleRecordInfos.get_Item(i));
 				gDTribulationBossChallengeLevelPassItemUIController.gameObject.transform.SetAsLastSibling();
 			}
 			else if (i == num2)
 			{
-				GDTribulationBossChallengeLevelUnlockItemUIController gDTribulationBossChallengeLevelUnlockItemUIController = m_unlockItemPool.Allocate(out _2);
-				if (_2)
+				GDTribulationBossChallengeLevelUnlockItemUIController gDTribulationBossChallengeLevelUnlockItemUIController = m_unlockItemPool.Allocate(out p3);
+				if (p3)
 				{
 					gDTribulationBossChallengeLevelUnlockItemUIController.Init();
 					gDTribulationBossChallengeLevelUnlockItemUIController.EventOnNormalBattleButtonClick += OnLevelItemNormalBattleButtonClick;
 					gDTribulationBossChallengeLevelUnlockItemUIController.EventOnChallengeBattleButtonClick += OnLevelItemChallengeBattleButtonClick;
 				}
-				gDTribulationBossChallengeLevelUnlockItemUIController.UpdateItem(_1, _1);
+				gDTribulationBossChallengeLevelUnlockItemUIController.UpdateItem(p1, p2);
 				gDTribulationBossChallengeLevelUnlockItemUIController.gameObject.transform.SetAsLastSibling();
 			}
 			else
 			{
-				GDTribulationBossChallengeLevelLockItemUIController gDTribulationBossChallengeLevelLockItemUIController = m_lockItemPool.Allocate(out _2);
+				GDTribulationBossChallengeLevelLockItemUIController gDTribulationBossChallengeLevelLockItemUIController = m_lockItemPool.Allocate(out p3);
 				gDTribulationBossChallengeLevelLockItemUIController.UpdateItem(i);
 				gDTribulationBossChallengeLevelLockItemUIController.gameObject.transform.SetAsLastSibling();
 			}
@@ -216,33 +216,33 @@ public class GDTribulationBossChallengeLevelUIController : UIControllerBase
 		m_itemScroll.verticalNormalizedPosition = 1f;
 	}
 
-	public void UpdateLevelChangeButton(bool _1)
+	public void UpdateLevelChangeButton(bool p1)
 	{
-		m_preLevelButton.SetActiveSafely(_1);
-		m_nextLevelButton.SetActiveSafely(_1);
+		m_preLevelButton.SetActiveSafely(p1);
+		m_nextLevelButton.SetActiveSafely(p1);
 	}
 
-	private void OnLevelItemRecordResetButtonClick(int _1, int _1)
+	private void OnLevelItemRecordResetButtonClick(int p1, int p2)
 	{
 		if (EventOnLevelItemResetButtonClick != null)
 		{
-			EventOnLevelItemResetButtonClick(_1, _1);
+			EventOnLevelItemResetButtonClick(p1, p2);
 		}
 	}
 
-	private void OnLevelItemNormalBattleButtonClick(int _1)
+	private void OnLevelItemNormalBattleButtonClick(int p1)
 	{
 		if (EventOnLevelItemNormalBattleButtonClick != null)
 		{
-			EventOnLevelItemNormalBattleButtonClick(_1);
+			EventOnLevelItemNormalBattleButtonClick(p1);
 		}
 	}
 
-	private void OnLevelItemChallengeBattleButtonClick(int _1)
+	private void OnLevelItemChallengeBattleButtonClick(int p1)
 	{
 		if (EventOnLevelItemChallengeBattleButtonClick != null)
 		{
-			EventOnLevelItemChallengeBattleButtonClick(_1);
+			EventOnLevelItemChallengeBattleButtonClick(p1);
 		}
 	}
 }

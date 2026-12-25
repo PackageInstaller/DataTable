@@ -9,9 +9,9 @@ public class CloudGalleryReceiveScoreRewardsReqNetTask : NetWorkTaskBase<CloudGa
 
 	public List<BagItem> m_rewardItems;
 
-	public CloudGalleryReceiveScoreRewardsReqNetTask(int _1)
+	public CloudGalleryReceiveScoreRewardsReqNetTask(int p1)
 	{
-		m_rewardId = _1;
+		m_rewardId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,10 +32,10 @@ public class CloudGalleryReceiveScoreRewardsReqNetTask : NetWorkTaskBase<CloudGa
 		return GameStaticVar.playerContext.SendCloudGalleryReceiveScoreRewardsReq(m_rewardId);
 	}
 
-	protected void OnNetWorkAck(int _1, int _1, List<BagItem> _1)
+	protected void OnNetWorkAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		m_rewardItems = _1;
+		Result = p1;
+		m_rewardItems = p3;
 		OnTransactionComplete();
 	}
 }

@@ -14,7 +14,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMainUITask).Name)
+public class BotGameAssistMainUITask(string p1) : UITask(typeof(BotGameAssistMainUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -75,7 +75,7 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action _1 = null)
+	public static void StartUITask(UIIntent p1, Action p2 = null)
 	{
 		if (!BotGameAssistUIUtil.IsFuncOpen())
 		{
@@ -88,14 +88,14 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 			CommonUITask.Instance.HideFadeOutLoadingFadeIn();
 			return;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(BotGameAssistMainUITask).Name);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(BotGameAssistMainUITask).Name);
 		uIIntentReturnable.SetParam(ParamKey_ActivityInfo, activityInfo);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, null, _1: true, null, _1);
+		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, null, p3: true, null, p2);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		UIIntentCustom customIntent = _1 as UIIntentCustom;
+		UIIntentCustom customIntent = p1 as UIIntentCustom;
 		if (customIntent == null)
 		{
 			return;
@@ -108,39 +108,39 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 			{
 				CommonUtility.ShowErroCodesStringInfoAndSpecial(botGameAssistGetUserListNetTask2.Result);
 				CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(obj: false);
+					p2(obj: false);
 				}
 			}
 			else
 			{
 				customIntent.SetParam(ParamKey_UserList, botGameAssistGetUserListNetTask2.UserList);
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(obj: true);
+					p2(obj: true);
 				}
 			}
 		};
 		botGameAssistGetUserListNetTask.Start();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -215,7 +215,7 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 			{
 				m_userList = new List<BotGameAssistUserInfo>();
 			}
-			m_userList.Sort((BotGameAssistUserInfo botGameAssistUserInfo, BotGameAssistUserInfo botGameAssistUserInfo2) => botGameAssistUserInfo.Rank - botGameAssistUserInfo2.Rank);
+			m_userList.Sort((BotGameAssistUserInfo p1, BotGameAssistUserInfo p2) => p1.Rank - p2.Rank);
 			m_selectUserInfo = m_userList.GetValueSafely(0);
 			m_selectUserHeroIndex = 0;
 			m_entryId = ConfigDataBotGameBattleHelperSetupInfo.Setup.EntryId;
@@ -231,7 +231,7 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 		if (m_selectUserInfo != null)
 		{
 			m_charList.AddRange(m_selectUserInfo.DisplayInfo.FormationPosInfos);
-			m_charList.Sort((CharSimplestInfo charSimplestInfo2, CharSimplestInfo charSimplestInfo) => charSimplestInfo.BattlePower - charSimplestInfo2.BattlePower);
+			m_charList.Sort((CharSimplestInfo p1, CharSimplestInfo p2) => p2.BattlePower - p1.BattlePower);
 		}
 	}
 
@@ -252,16 +252,16 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 		m_sceneCtrl.UpdateSceneOverlay();
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
 	protected override void PostUpdateView()
 	{
 		base.PostUpdateView();
-		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_BotGameAssistance, 0);
+		GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_BotGameAssistance, 0);
 		ILBOperationalActivityBase activityInfo = BotGameAssistUIUtil.GetActivityInfo();
-		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_BotGameAssistance, 0, activityInfo?._0024pIe() ?? 0);
+		GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_BotGameAssistance, 0, activityInfo?._0024eke() ?? 0);
 		BotGameAssistUIUtil.UpdateRedPoint();
 	}
 
@@ -280,10 +280,10 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 			{
 				UIManager.Instance.FindUITaskWithName(typeof(FunctionDescUITask).Name)?.Pause();
 				UIManager.Instance.FindUITaskWithName(typeof(BotGameAssistCharacterInfoUITask).Name)?.Pause();
-				EnableUIInput(false, true);
+				EnableUIInput(p1: false, p2: true);
 				CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 				{
-					EnableUIInput(true, true);
+					EnableUIInput(p1: true, p2: true);
 					ReturnPrevUITask();
 					Stop();
 					CommonUITask.Instance.HideFadeOutLoadingFadeIn();
@@ -297,15 +297,15 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 		}
 	}
 
-	private void OnCharacterDrag(Vector3 _1)
+	private void OnCharacterDrag(Vector3 p1)
 	{
-		m_sceneCtrl.UpdateRaoation(_1);
+		m_sceneCtrl.UpdateRaoation(p1);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameAssistMainUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
@@ -319,10 +319,10 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameAssistMainUITask.OnDescButtonClick");
-		ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(m_activityInfo._0024pIe());
+		ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(m_activityInfo._0024eke());
 		if (configDataOperationalActivityDescription != null)
 		{
 			FunctionDescUITask.StartTask(configDataOperationalActivityDescription);
@@ -333,7 +333,7 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 		}
 	}
 
-	private void OnPreButtonClick(UIControllerBase _1)
+	private void OnPreButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameAssistMainUITask.OnPreButtonClick");
 		if (m_selectUserInfo != null && m_selectUserHeroIndex > 0)
@@ -344,7 +344,7 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 		}
 	}
 
-	private void OnNextButtonClick(UIControllerBase _1)
+	private void OnNextButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameAssistMainUITask.OnNextButtonClick");
 		if (m_selectUserInfo != null && m_selectUserHeroIndex < m_charList.Count - 1)
@@ -355,7 +355,7 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 		}
 	}
 
-	private void OnCharDetailButtonClick(UIControllerBase _1)
+	private void OnCharDetailButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameAssistMainUITask.OnCharDetailButtonClick");
 		CharSimplestInfo valueSafely = m_charList.GetValueSafely(m_selectUserHeroIndex);
@@ -365,15 +365,15 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 		}
 	}
 
-	private void OnBubbleBtnClick(UIControllerBase _1)
+	private void OnBubbleBtnClick(UIControllerBase p1)
 	{
 		BotGameAssistLogUITask.StartTask();
 	}
 
-	private void OnUserItemClick(string _1)
+	private void OnUserItemClick(string p1)
 	{
 		Debug.Log("BotGameAssistMainUITask.OnUserItemClick");
-		BotGameAssistUserInfo botGameAssistUserInfo = m_userList.Find((BotGameAssistUserInfo botGameAssistUserInfo2) => botGameAssistUserInfo2._0024yfb() == _1);
+		BotGameAssistUserInfo botGameAssistUserInfo = m_userList.Find((BotGameAssistUserInfo botGameAssistUserInfo2) => botGameAssistUserInfo2._0024egb() == p1);
 		if (botGameAssistUserInfo != null)
 		{
 			m_selectUserInfo = botGameAssistUserInfo;
@@ -384,9 +384,9 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_activityInfo = uIIntentCustom.GetClassParam<ILBOperationalActivityBase>(ParamKey_ActivityInfo);
 			m_userList = uIIntentCustom.GetClassParam<List<BotGameAssistUserInfo>>(ParamKey_UserList);
@@ -401,13 +401,13 @@ public class BotGameAssistMainUITask(string _1) : UITask(typeof(BotGameAssistMai
 	{
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

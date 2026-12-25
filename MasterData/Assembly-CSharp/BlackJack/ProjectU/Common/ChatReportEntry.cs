@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class ChatReportEntry
 {
 	[CompilerGenerated]
-	private string _0024ydA;
+	private string _0024qDA;
 
 	[CompilerGenerated]
-	private int _0024YdA;
+	private int _0024QDA;
 
 	[CompilerGenerated]
-	private string _0024zdA;
+	private string _0024rDA;
 
 	[CompilerGenerated]
-	private DateTime _0024ZdA;
+	private DateTime _0024RDA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ydA;
+			return _0024qDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ydA = value;
+			_0024qDA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class ChatReportEntry
 		[CompilerGenerated]
 		get
 		{
-			return _0024YdA;
+			return _0024QDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YdA = value;
+			_0024QDA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class ChatReportEntry
 		[CompilerGenerated]
 		get
 		{
-			return _0024zdA;
+			return _0024rDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zdA = value;
+			_0024rDA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class ChatReportEntry
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZdA;
+			return _0024RDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZdA = value;
+			_0024RDA = value;
 		}
 	}
 }

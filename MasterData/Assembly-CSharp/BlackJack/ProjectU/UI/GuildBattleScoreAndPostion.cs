@@ -12,11 +12,11 @@ public class GuildBattleScoreAndPostion
 
 	public int m_rank;
 
-	public void SetScore(int _1, int _1, int _1)
+	public void SetScore(int p1, int p2, int p3)
 	{
-		m_score = _1;
-		m_initIdx = _1;
-		m_rank = _1;
+		m_score = p1;
+		m_initIdx = p2;
+		m_rank = p3;
 		m_position = Vector2.zero;
 	}
 

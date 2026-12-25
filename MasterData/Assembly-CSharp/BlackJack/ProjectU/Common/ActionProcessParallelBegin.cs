@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActionProcessParallelBegin : ActionProcess
 {
-	public ActionProcessParallelBegin(int _1)
-		: base(_1)
+	public ActionProcessParallelBegin(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ProcessParallelBegin;
 	}

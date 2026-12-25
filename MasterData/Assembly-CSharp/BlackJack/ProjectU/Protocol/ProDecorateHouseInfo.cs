@@ -61,12 +61,12 @@ public sealed class ProDecorateHouseInfo : IMessage<ProDecorateHouseInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProDecorateHouseInfo(ProDecorateHouseInfo _1)
+	public ProDecorateHouseInfo(ProDecorateHouseInfo p1)
 		: this()
 	{
-		FestiveValue_ = _1.FestiveValue_;
-		FestiveLevel_ = _1.FestiveLevel_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		FestiveValue_ = p1.FestiveValue_;
+		FestiveLevel_ = p1.FestiveLevel_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProDecorateHouseInfo : IMessage<ProDecorateHouseInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProDecorateHouseInfo);
+		return Equals(p1 as ProDecorateHouseInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProDecorateHouseInfo _1)
+	public bool Equals(ProDecorateHouseInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (FestiveValue != _1.FestiveValue)
+		if (FestiveValue != p1.FestiveValue)
 		{
 			return false;
 		}
-		if (FestiveLevel != _1.FestiveLevel)
+		if (FestiveLevel != p1.FestiveLevel)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProDecorateHouseInfo : IMessage<ProDecorateHouseInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (FestiveValue != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(FestiveValue);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(FestiveValue);
 		}
 		if (FestiveLevel != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(FestiveLevel);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(FestiveLevel);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProDecorateHouseInfo : IMessage<ProDecorateHouseInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProDecorateHouseInfo _1)
+	public void MergeFrom(ProDecorateHouseInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.FestiveValue != 0)
+			if (p1.FestiveValue != 0)
 			{
-				FestiveValue = _1.FestiveValue;
+				FestiveValue = p1.FestiveValue;
 			}
-			if (_1.FestiveLevel != 0)
+			if (p1.FestiveLevel != 0)
 			{
-				FestiveLevel = _1.FestiveLevel;
+				FestiveLevel = p1.FestiveLevel;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				FestiveValue = _1.ReadInt32();
+				FestiveValue = p1.ReadInt32();
 				break;
 			case 16u:
-				FestiveLevel = _1.ReadInt32();
+				FestiveLevel = p1.ReadInt32();
 				break;
 			}
 		}

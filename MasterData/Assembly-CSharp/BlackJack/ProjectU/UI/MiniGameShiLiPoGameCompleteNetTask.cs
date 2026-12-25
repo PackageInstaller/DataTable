@@ -10,10 +10,10 @@ public class MiniGameShiLiPoGameCompleteNetTask : NetWorkTaskBase
 
 	private long m_instanceId;
 
-	public MiniGameShiLiPoGameCompleteNetTask(Dictionary<int, int> _1, long _1)
+	public MiniGameShiLiPoGameCompleteNetTask(Dictionary<int, int> p1, long p2)
 	{
-		m_enemy2CountDic = _1;
-		m_instanceId = _1;
+		m_enemy2CountDic = p1;
+		m_instanceId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -37,9 +37,9 @@ public class MiniGameShiLiPoGameCompleteNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendShilipoGameCompleteReq(m_enemy2CountDic, m_instanceId);
 	}
 
-	protected void OnCompleteGameAck(int _1)
+	protected void OnCompleteGameAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

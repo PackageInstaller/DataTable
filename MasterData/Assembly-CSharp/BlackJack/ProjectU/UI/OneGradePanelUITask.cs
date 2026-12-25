@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanelUITask).Name)
+public sealed class OneGradePanelUITask(string p1) : UITask(typeof(OneGradePanelUITask).Name)
 {
 	public enum CharOneGradePanelType
 	{
@@ -51,13 +51,13 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static OneGradePanelUITask StartUITask(CharOneGradePanelType _1, int _1, CharacterEquipType _1 = CharacterEquipType.CharacterEquipType_Cuirass)
+	public static OneGradePanelUITask StartUITask(CharOneGradePanelType p1, int p2, CharacterEquipType p3 = CharacterEquipType.CharacterEquipType_Cuirass)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("OneGradePanelUITask");
-		uIIntentCustom.SetParam("CharId", _1);
-		uIIntentCustom.SetParam("CharOneGradePanelType", _1);
-		uIIntentCustom.SetParam("CharacterEquipType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is OneGradePanelUITask result))
+		uIIntentCustom.SetParam("CharId", p2);
+		uIIntentCustom.SetParam("CharOneGradePanelType", p1);
+		uIIntentCustom.SetParam("CharacterEquipType", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is OneGradePanelUITask result))
 		{
 			Debug.LogError("start OneGradePanelUITask error! ");
 			return null;
@@ -65,10 +65,10 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1);
-		return base.OnStart(_1, _1);
+		InitIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -81,9 +81,9 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -131,12 +131,12 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 				m_mainCtrl.m_oneKeyCompletionView.EventOneKeyCompletionDone += OnEventOneKeyCompletionDone;
 			}
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
-	private void MainCtrlOnOnEquipChg(CharacterEquipType _1)
+	private void MainCtrlOnOnEquipChg(CharacterEquipType p1)
 	{
-		m_equipType = _1;
+		m_equipType = p1;
 	}
 
 	private void OnItemChangeCb()
@@ -155,7 +155,7 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 		{
 			m_mainCtrl.m_oneKeyCompletionView.EventOneKeyCompletionDone -= OnEventOneKeyCompletionDone;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
 		base.ClearAllContextAndRes();
 	}
 
@@ -177,12 +177,12 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 		base.OnReconnectInitEnd();
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		Stop();
 	}
 
-	private void OnConfirmCb(UIControllerBase _1)
+	private void OnConfirmCb(UIControllerBase p1)
 	{
 		if (m_panelType == CharOneGradePanelType.Weapon)
 		{
@@ -196,17 +196,17 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 
 	private void WeaponOneClickEnhance()
 	{
-		int  = 0;
+		int p = 0;
 		int curLevel = m_mainCtrl.m_curLevel;
-		if (!m_playerContext.GamePlayer._0024hND(m_charId, curLevel, out ))
+		if (!m_playerContext.GamePlayer._0024jOD(m_charId, curLevel, out p))
 		{
-			if ( == 3002)
+			if (p == 3002)
 			{
 				CharacterUIUtility.ShowLackItem(m_mainCtrl.m_confItems, m_currIntent);
 			}
 			else
 			{
-				CommonUtility.ShowErrorCodeStringInfo();
+				CommonUtility.ShowErrorCodeStringInfo(p);
 			}
 			return;
 		}
@@ -219,7 +219,7 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 			{
 				int openSlotIndex = characterWeaponEnhanceNetTask2.m_openSlotIndex;
 				Stop();
-				Singleton<EventManager>.Instance._0024wNb(EventID.CharcaterOneClickWeaponEnhance, lastIndex, openSlotIndex);
+				Singleton<EventManager>.Instance._0024cOb(EventID.CharcaterOneClickWeaponEnhance, lastIndex, openSlotIndex);
 			}
 			else
 			{
@@ -231,7 +231,7 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 
 	private int GetLastWeaponSlotIndex()
 	{
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = (GameStaticVar.gamePlayer._0024qmD(m_charId) as StaticActor)._0024gMd();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = (GameStaticVar.gamePlayer._0024snD(m_charId) as StaticActor)._0024iNd();
 		int result = -1;
 		for (int i = 0; i < array.Length; i++)
 		{
@@ -245,20 +245,20 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 
 	private void EquipOneClick()
 	{
-		if (!GameStaticVar.gamePlayer._0024ShD(m_mainCtrl.m_confItems))
+		if (!GameStaticVar.gamePlayer._0024UiD(m_mainCtrl.m_confItems))
 		{
 			CharacterUIUtility.ShowLackItem(m_mainCtrl.m_confItems, m_currIntent);
 			return;
 		}
 		int curLevel = m_mainCtrl.m_curLevel;
 		CharacterEquipOneClickEnhanceNetTask characterEquipOneClickEnhanceNetTask = new CharacterEquipOneClickEnhanceNetTask(m_charId, m_mainCtrl.m_equipInfo.EquipType, curLevel);
-		characterEquipOneClickEnhanceNetTask.EventOnStop += (Task task) =>
+		characterEquipOneClickEnhanceNetTask.EventOnStop += (Task p1) =>
 		{
-			CharacterEquipOneClickEnhanceNetTask characterEquipOneClickEnhanceNetTask2 = task as CharacterEquipOneClickEnhanceNetTask;
+			CharacterEquipOneClickEnhanceNetTask characterEquipOneClickEnhanceNetTask2 = p1 as CharacterEquipOneClickEnhanceNetTask;
 			if (characterEquipOneClickEnhanceNetTask2.Result == 0)
 			{
 				Stop();
-				Singleton<EventManager>.Instance._0024VNb(EventID.CharcaterOneClickEquip, characterEquipOneClickEnhanceNetTask2.m_equipType);
+				Singleton<EventManager>.Instance._0024BOb(EventID.CharcaterOneClickEquip, characterEquipOneClickEnhanceNetTask2.m_equipType);
 			}
 			else
 			{
@@ -268,13 +268,13 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 		characterEquipOneClickEnhanceNetTask.Start();
 	}
 
-	private void OnEventOneKeyCompletionDone(OneKeyCompletionView _1, int _1)
+	private void OnEventOneKeyCompletionDone(OneKeyCompletionView p1, int p2)
 	{
 	}
 
-	private void InitIntent(UIIntent _1)
+	private void InitIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_charId = uIIntentCustom.GetStructParam<int>("CharId");
 			m_panelType = uIIntentCustom.GetStructParam<CharOneGradePanelType>("CharOneGradePanelType");
@@ -283,10 +283,10 @@ public sealed class OneGradePanelUITask(string _1) : UITask(typeof(OneGradePanel
 		}
 	}
 
-	private void Character_OnPathCb(ItemType _1, int _1, int _1)
+	private void Character_OnPathCb(ItemType p1, int p2, int p3)
 	{
 		SaveIntent();
-		ItemGetApproachUITask.StartUITask(_1, _1, m_currIntent, _1);
+		ItemGetApproachUITask.StartUITask(p1, p2, m_currIntent, p3);
 	}
 
 	private void SaveIntent()

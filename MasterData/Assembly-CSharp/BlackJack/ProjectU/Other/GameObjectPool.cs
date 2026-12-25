@@ -5,9 +5,9 @@ namespace BlackJack.ProjectU.Other;
 
 public class GameObjectPool : MonoBehaviour
 {
-	public delegate void ActionObjHolder(PoolObjHolder _1);
+	public delegate void ActionObjHolder(PoolObjHolder p1);
 
-	public delegate void ActionObjFuncInt(PoolObjHolder _1, int _1);
+	public delegate void ActionObjFuncInt(PoolObjHolder p1, int p2);
 
 	public class PoolObjHolder
 	{
@@ -68,30 +68,30 @@ public class GameObjectPool : MonoBehaviour
 			return val;
 		}
 
-		public void AddComponent(Component _1)
+		public void AddComponent(Component p1)
 		{
-			if (!m_componentList.Contains(_1))
+			if (!m_componentList.Contains(p1))
 			{
-				m_componentList.Add(_1);
+				m_componentList.Add(p1);
 			}
 		}
 
-		public void FetchTo(GameObject _1)
+		public void FetchTo(GameObject p1)
 		{
 			m_isReleasing = false;
 			m_isUsed = true;
-			m_obj.SetParent(_1);
-			m_obj.SetActiveSafely(_1: true);
+			m_obj.SetParent(p1);
+			m_obj.SetActiveSafely(p2: true);
 		}
 
-		public void ReleaseTo(GameObject _1, bool _1)
+		public void ReleaseTo(GameObject p1, bool p2)
 		{
-			if (_1)
+			if (p2)
 			{
 				m_isReleasing = false;
 				m_isUsed = false;
-				m_obj.SetActiveSafely(_1: false);
-				m_obj.SetParent(_1);
+				m_obj.SetActiveSafely(p2: false);
+				m_obj.SetParent(p1);
 			}
 			else
 			{
@@ -137,51 +137,51 @@ public class GameObjectPool : MonoBehaviour
 		}
 	}
 
-	public void Init(GameObject _1, ActionObjHolder _1 = null)
+	public void Init(GameObject p1, ActionObjHolder p2 = null)
 	{
-		m_dynamicObj = _1;
-		Init(_1);
+		m_dynamicObj = p1;
+		Init(p2);
 	}
 
-	public void Init(GameObject _1, ActionObjHolder _1, ActionObjHolder _1, ActionObjHolder _1)
+	public void Init(GameObject p1, ActionObjHolder p2, ActionObjHolder p3, ActionObjHolder p4)
 	{
-		m_dynamicObj = _1;
-		Init(_1, _1, _1);
+		m_dynamicObj = p1;
+		Init(p2, p3, p4);
 	}
 
-	public void Init(ActionObjHolder _1 = null)
+	public void Init(ActionObjHolder p1 = null)
 	{
 		if (m_dynamicObj != null && transform != m_dynamicObj.transform.parent)
 		{
 			m_dynamicObj = GameObjectInstanteUtil.Instantiate(m_dynamicObj, transform);
 		}
-		m_dynamicObj.SetActiveSafely(_1: false);
-		m_actionOnInit = _1;
+		m_dynamicObj.SetActiveSafely(p2: false);
+		m_actionOnInit = p1;
 		capacity = m_capacity;
 	}
 
-	public void Init(ActionObjHolder _1, ActionObjHolder _1, ActionObjHolder _1)
+	public void Init(ActionObjHolder p1, ActionObjHolder p2, ActionObjHolder p3)
 	{
-		Init(_1);
-		m_actionOnFetch = _1;
-		m_actionOnRelease = _1;
+		Init(p1);
+		m_actionOnFetch = p2;
+		m_actionOnRelease = p3;
 	}
 
-	public PoolObjHolder Fetch(GameObject _1 = null)
+	public PoolObjHolder Fetch(GameObject p1 = null)
 	{
 		PoolObjHolder holder = GetHolder();
 		if (holder != null)
 		{
-			GameObject gameObject;
-			if (_1 != null)
+			GameObject p2;
+			if (p1 != null)
 			{
-				gameObject = _1;
+				p2 = p1;
 			}
 			else
 			{
-				gameObject = ((m_apearRoot != null) ? m_apearRoot : base.gameObject);
+				p2 = ((m_apearRoot != null) ? m_apearRoot : gameObject);
 			}
-			holder.FetchTo(gameObject);
+			holder.FetchTo(p2);
 			if (m_actionOnFetch != null)
 			{
 				m_actionOnFetch(holder);
@@ -191,9 +191,9 @@ public class GameObjectPool : MonoBehaviour
 		return null;
 	}
 
-	public T FetchComponent<T>(GameObject _1 = null) where T : Component
+	public T FetchComponent<T>(GameObject p1 = null) where T : Component
 	{
-		PoolObjHolder poolObjHolder = Fetch(_1);
+		PoolObjHolder poolObjHolder = Fetch(p1);
 		if (poolObjHolder != null)
 		{
 			return poolObjHolder.GetComponent<T>();
@@ -201,31 +201,31 @@ public class GameObjectPool : MonoBehaviour
 		return null;
 	}
 
-	public void Release(GameObject _1, bool _1 = false, bool _1 = false)
+	public void Release(GameObject p1, bool p2 = false, bool p3 = false)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		for (int i = 0; i < m_holderList.Count; i++)
 		{
-			if (m_holderList.get_Item(i).obj == _1)
+			if (m_holderList.get_Item(i).obj == p1)
 			{
 				if (m_actionOnRelease != null)
 				{
 					m_actionOnRelease(m_holderList.get_Item(i));
 				}
-				m_holderList.get_Item(i).ReleaseTo(gameObject, _1);
+				m_holderList.get_Item(i).ReleaseTo(gameObject, p2);
 				return;
 			}
 		}
-		if (!_1)
+		if (!p3)
 		{
-			UnityEngine.Debug.LogError(_1.name + "is Not in Pool, But Trying Release this");
+			UnityEngine.Debug.LogError(p1.name + "is Not in Pool, But Trying Release this");
 		}
 	}
 
-	public void ReleaseAll(bool _1 = false)
+	public void ReleaseAll(bool p1 = false)
 	{
 		for (int i = 0; i < m_holderList.Count; i++)
 		{
@@ -233,15 +233,15 @@ public class GameObjectPool : MonoBehaviour
 			{
 				m_actionOnRelease(m_holderList.get_Item(i));
 			}
-			m_holderList.get_Item(i).ReleaseTo(gameObject, _1);
+			m_holderList.get_Item(i).ReleaseTo(gameObject, p1);
 		}
 	}
 
-	public void HandleFunc(ActionObjFuncInt _1, int _1)
+	public void HandleFunc(ActionObjFuncInt p1, int p2)
 	{
 		for (int i = 0; i < m_holderList.Count; i++)
 		{
-			_1?.Invoke(m_holderList.get_Item(i), _1);
+			p1?.Invoke(m_holderList.get_Item(i), p2);
 		}
 	}
 
@@ -287,7 +287,7 @@ public class GameObjectPool : MonoBehaviour
 		{
 			if (m_holderList.get_Item(i).isReleasing)
 			{
-				m_holderList.get_Item(i).ReleaseTo(gameObject, _1: true);
+				m_holderList.get_Item(i).ReleaseTo(gameObject, p2: true);
 			}
 		}
 	}

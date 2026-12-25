@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompCrosswordBase : IGamePlayerComp, IGamePlayerCrosswordBase
 {
-	void _0024DPD();
+	void _0024FQD();
 }

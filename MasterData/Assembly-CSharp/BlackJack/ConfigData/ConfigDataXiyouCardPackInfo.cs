@@ -220,7 +220,7 @@ public sealed class ConfigDataXiyouCardPackInfo : IMessage<ConfigDataXiyouCardPa
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -235,7 +235,7 @@ public sealed class ConfigDataXiyouCardPackInfo : IMessage<ConfigDataXiyouCardPa
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouCardPackInfo()
@@ -243,23 +243,23 @@ public sealed class ConfigDataXiyouCardPackInfo : IMessage<ConfigDataXiyouCardPa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXiyouCardPackInfo(ConfigDataXiyouCardPackInfo _1)
+	public ConfigDataXiyouCardPackInfo(ConfigDataXiyouCardPackInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CardWeightItemList_ = _1.CardWeightItemList_.Clone();
-		TotalCount_ = _1.TotalCount_;
-		SelectCount_ = _1.SelectCount_;
-		LuckyTotalCount_ = _1.LuckyTotalCount_;
-		LuckySelectCount_ = _1.LuckySelectCount_;
-		LuckyProbability_ = _1.LuckyProbability_;
-		LuckyCardWeightItemList_ = _1.LuckyCardWeightItemList_.Clone();
-		PackShopCoinCount_ = _1.PackShopCoinCount_;
-		IconRes_ = _1.IconRes_;
-		SpineRes_ = _1.SpineRes_;
-		DescStrKey_ = _1.DescStrKey_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CardWeightItemList_ = p1.CardWeightItemList_.Clone();
+		TotalCount_ = p1.TotalCount_;
+		SelectCount_ = p1.SelectCount_;
+		LuckyTotalCount_ = p1.LuckyTotalCount_;
+		LuckySelectCount_ = p1.LuckySelectCount_;
+		LuckyProbability_ = p1.LuckyProbability_;
+		LuckyCardWeightItemList_ = p1.LuckyCardWeightItemList_.Clone();
+		PackShopCoinCount_ = p1.PackShopCoinCount_;
+		IconRes_ = p1.IconRes_;
+		SpineRes_ = p1.SpineRes_;
+		DescStrKey_ = p1.DescStrKey_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -269,75 +269,75 @@ public sealed class ConfigDataXiyouCardPackInfo : IMessage<ConfigDataXiyouCardPa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXiyouCardPackInfo);
+		return Equals(p1 as ConfigDataXiyouCardPackInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXiyouCardPackInfo _1)
+	public bool Equals(ConfigDataXiyouCardPackInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!CardWeightItemList_.Equals(_1.CardWeightItemList_))
+		if (!CardWeightItemList_.Equals(p1.CardWeightItemList_))
 		{
 			return false;
 		}
-		if (TotalCount != _1.TotalCount)
+		if (TotalCount != p1.TotalCount)
 		{
 			return false;
 		}
-		if (SelectCount != _1.SelectCount)
+		if (SelectCount != p1.SelectCount)
 		{
 			return false;
 		}
-		if (LuckyTotalCount != _1.LuckyTotalCount)
+		if (LuckyTotalCount != p1.LuckyTotalCount)
 		{
 			return false;
 		}
-		if (LuckySelectCount != _1.LuckySelectCount)
+		if (LuckySelectCount != p1.LuckySelectCount)
 		{
 			return false;
 		}
-		if (LuckyProbability != _1.LuckyProbability)
+		if (LuckyProbability != p1.LuckyProbability)
 		{
 			return false;
 		}
-		if (!LuckyCardWeightItemList_.Equals(_1.LuckyCardWeightItemList_))
+		if (!LuckyCardWeightItemList_.Equals(p1.LuckyCardWeightItemList_))
 		{
 			return false;
 		}
-		if (PackShopCoinCount != _1.PackShopCoinCount)
+		if (PackShopCoinCount != p1.PackShopCoinCount)
 		{
 			return false;
 		}
-		if (IconRes != _1.IconRes)
+		if (IconRes != p1.IconRes)
 		{
 			return false;
 		}
-		if (SpineRes != _1.SpineRes)
+		if (SpineRes != p1.SpineRes)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -404,68 +404,68 @@ public sealed class ConfigDataXiyouCardPackInfo : IMessage<ConfigDataXiyouCardPa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		CardWeightItemList_.WriteTo(_1, _repeated_CardWeightItemList_codec);
+		CardWeightItemList_.WriteTo(p1, _repeated_CardWeightItemList_codec);
 		if (TotalCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TotalCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TotalCount);
 		}
 		if (SelectCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SelectCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SelectCount);
 		}
 		if (LuckyTotalCount != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(LuckyTotalCount);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(LuckyTotalCount);
 		}
 		if (LuckySelectCount != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(LuckySelectCount);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(LuckySelectCount);
 		}
 		if (LuckyProbability != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(LuckyProbability);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(LuckyProbability);
 		}
-		LuckyCardWeightItemList_.WriteTo(_1, _repeated_LuckyCardWeightItemList_codec);
+		LuckyCardWeightItemList_.WriteTo(p1, _repeated_LuckyCardWeightItemList_codec);
 		if (PackShopCoinCount != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(PackShopCoinCount);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(PackShopCoinCount);
 		}
 		if (IconRes.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(IconRes);
+			p1.WriteRawTag(90);
+			p1.WriteString(IconRes);
 		}
 		if (SpineRes.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(SpineRes);
+			p1.WriteRawTag(98);
+			p1.WriteString(SpineRes);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(DescStrKey);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -527,20 +527,20 @@ public sealed class ConfigDataXiyouCardPackInfo : IMessage<ConfigDataXiyouCardPa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXiyouCardPackInfo _1)
+	public void MergeFrom(ConfigDataXiyouCardPackInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (CardWeightItemList_ == CommonFields.DefaultXiyouWeightItems)
 		{
 			CardWeightItemList_ = CommonFields.TempXiyouWeightItems;
-			CardWeightItemList_.Add(_1.CardWeightItemList_);
+			CardWeightItemList_.Add(p1.CardWeightItemList_);
 			if (CardWeightItemList_.Count != 0)
 			{
 				CommonFields.TempXiyouWeightItems = new RepeatedField<XiyouWeightItem>();
@@ -552,32 +552,32 @@ public sealed class ConfigDataXiyouCardPackInfo : IMessage<ConfigDataXiyouCardPa
 		}
 		else
 		{
-			CardWeightItemList_.Add(_1.CardWeightItemList_);
+			CardWeightItemList_.Add(p1.CardWeightItemList_);
 		}
-		if (_1.TotalCount != 0)
+		if (p1.TotalCount != 0)
 		{
-			TotalCount = _1.TotalCount;
+			TotalCount = p1.TotalCount;
 		}
-		if (_1.SelectCount != 0)
+		if (p1.SelectCount != 0)
 		{
-			SelectCount = _1.SelectCount;
+			SelectCount = p1.SelectCount;
 		}
-		if (_1.LuckyTotalCount != 0)
+		if (p1.LuckyTotalCount != 0)
 		{
-			LuckyTotalCount = _1.LuckyTotalCount;
+			LuckyTotalCount = p1.LuckyTotalCount;
 		}
-		if (_1.LuckySelectCount != 0)
+		if (p1.LuckySelectCount != 0)
 		{
-			LuckySelectCount = _1.LuckySelectCount;
+			LuckySelectCount = p1.LuckySelectCount;
 		}
-		if (_1.LuckyProbability != 0)
+		if (p1.LuckyProbability != 0)
 		{
-			LuckyProbability = _1.LuckyProbability;
+			LuckyProbability = p1.LuckyProbability;
 		}
 		if (LuckyCardWeightItemList_ == CommonFields.DefaultXiyouWeightItems)
 		{
 			LuckyCardWeightItemList_ = CommonFields.TempXiyouWeightItems;
-			LuckyCardWeightItemList_.Add(_1.LuckyCardWeightItemList_);
+			LuckyCardWeightItemList_.Add(p1.LuckyCardWeightItemList_);
 			if (LuckyCardWeightItemList_.Count != 0)
 			{
 				CommonFields.TempXiyouWeightItems = new RepeatedField<XiyouWeightItem>();
@@ -589,50 +589,50 @@ public sealed class ConfigDataXiyouCardPackInfo : IMessage<ConfigDataXiyouCardPa
 		}
 		else
 		{
-			LuckyCardWeightItemList_.Add(_1.LuckyCardWeightItemList_);
+			LuckyCardWeightItemList_.Add(p1.LuckyCardWeightItemList_);
 		}
-		if (_1.PackShopCoinCount != 0)
+		if (p1.PackShopCoinCount != 0)
 		{
-			PackShopCoinCount = _1.PackShopCoinCount;
+			PackShopCoinCount = p1.PackShopCoinCount;
 		}
-		if (_1.IconRes.Length != 0)
+		if (p1.IconRes.Length != 0)
 		{
-			IconRes = _1.IconRes;
+			IconRes = p1.IconRes;
 		}
-		if (_1.SpineRes.Length != 0)
+		if (p1.SpineRes.Length != 0)
 		{
-			SpineRes = _1.SpineRes;
+			SpineRes = p1.SpineRes;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (CardWeightItemList_ == CommonFields.DefaultXiyouWeightItems)
 				{
 					CardWeightItemList_ = CommonFields.TempXiyouWeightItems;
-					CardWeightItemList_.AddEntriesFrom(_1, _repeated_CardWeightItemList_codec);
+					CardWeightItemList_.AddEntriesFrom(p1, _repeated_CardWeightItemList_codec);
 					if (CardWeightItemList_.Count != 0)
 					{
 						CommonFields.TempXiyouWeightItems = new RepeatedField<XiyouWeightItem>();
@@ -644,29 +644,29 @@ public sealed class ConfigDataXiyouCardPackInfo : IMessage<ConfigDataXiyouCardPa
 				}
 				else
 				{
-					CardWeightItemList_.AddEntriesFrom(_1, _repeated_CardWeightItemList_codec);
+					CardWeightItemList_.AddEntriesFrom(p1, _repeated_CardWeightItemList_codec);
 				}
 				break;
 			case 32u:
-				TotalCount = _1.ReadInt32();
+				TotalCount = p1.ReadInt32();
 				break;
 			case 40u:
-				SelectCount = _1.ReadInt32();
+				SelectCount = p1.ReadInt32();
 				break;
 			case 48u:
-				LuckyTotalCount = _1.ReadInt32();
+				LuckyTotalCount = p1.ReadInt32();
 				break;
 			case 56u:
-				LuckySelectCount = _1.ReadInt32();
+				LuckySelectCount = p1.ReadInt32();
 				break;
 			case 64u:
-				LuckyProbability = _1.ReadInt32();
+				LuckyProbability = p1.ReadInt32();
 				break;
 			case 74u:
 				if (LuckyCardWeightItemList_ == CommonFields.DefaultXiyouWeightItems)
 				{
 					LuckyCardWeightItemList_ = CommonFields.TempXiyouWeightItems;
-					LuckyCardWeightItemList_.AddEntriesFrom(_1, _repeated_LuckyCardWeightItemList_codec);
+					LuckyCardWeightItemList_.AddEntriesFrom(p1, _repeated_LuckyCardWeightItemList_codec);
 					if (LuckyCardWeightItemList_.Count != 0)
 					{
 						CommonFields.TempXiyouWeightItems = new RepeatedField<XiyouWeightItem>();
@@ -678,23 +678,23 @@ public sealed class ConfigDataXiyouCardPackInfo : IMessage<ConfigDataXiyouCardPa
 				}
 				else
 				{
-					LuckyCardWeightItemList_.AddEntriesFrom(_1, _repeated_LuckyCardWeightItemList_codec);
+					LuckyCardWeightItemList_.AddEntriesFrom(p1, _repeated_LuckyCardWeightItemList_codec);
 				}
 				break;
 			case 80u:
-				PackShopCoinCount = _1.ReadInt32();
+				PackShopCoinCount = p1.ReadInt32();
 				break;
 			case 90u:
-				IconRes = string.Intern(_1.ReadString());
+				IconRes = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				SpineRes = string.Intern(_1.ReadString());
+				SpineRes = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

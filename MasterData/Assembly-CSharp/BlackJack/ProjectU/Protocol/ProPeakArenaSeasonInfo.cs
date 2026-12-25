@@ -157,19 +157,19 @@ public sealed class ProPeakArenaSeasonInfo : IMessage<ProPeakArenaSeasonInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaSeasonInfo(ProPeakArenaSeasonInfo _1)
+	public ProPeakArenaSeasonInfo(ProPeakArenaSeasonInfo p1)
 		: this()
 	{
-		WeekFirstWinDate_ = _1.WeekFirstWinDate_;
-		WeekFirstWinRewardStatus_ = _1.WeekFirstWinRewardStatus_;
-		LeisureMatch_ = ((_1.LeisureMatch_ != null) ? _1.LeisureMatch_.Clone() : null);
-		RankingMatch_ = ((_1.RankingMatch_ != null) ? _1.RankingMatch_.Clone() : null);
-		WeekGradeRewardAcquired_ = _1.WeekGradeRewardAcquired_.Clone();
-		ReachGradeRewardAcquired_ = _1.ReachGradeRewardAcquired_.Clone();
-		HistoricalScoreInfos_ = _1.HistoricalScoreInfos_.Clone();
-		BetInfo_ = ((_1.BetInfo_ != null) ? _1.BetInfo_.Clone() : null);
-		ProtectItemUseCount_ = _1.ProtectItemUseCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		WeekFirstWinDate_ = p1.WeekFirstWinDate_;
+		WeekFirstWinRewardStatus_ = p1.WeekFirstWinRewardStatus_;
+		LeisureMatch_ = ((p1.LeisureMatch_ != null) ? p1.LeisureMatch_.Clone() : null);
+		RankingMatch_ = ((p1.RankingMatch_ != null) ? p1.RankingMatch_.Clone() : null);
+		WeekGradeRewardAcquired_ = p1.WeekGradeRewardAcquired_.Clone();
+		ReachGradeRewardAcquired_ = p1.ReachGradeRewardAcquired_.Clone();
+		HistoricalScoreInfos_ = p1.HistoricalScoreInfos_.Clone();
+		BetInfo_ = ((p1.BetInfo_ != null) ? p1.BetInfo_.Clone() : null);
+		ProtectItemUseCount_ = p1.ProtectItemUseCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -179,59 +179,59 @@ public sealed class ProPeakArenaSeasonInfo : IMessage<ProPeakArenaSeasonInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaSeasonInfo);
+		return Equals(p1 as ProPeakArenaSeasonInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaSeasonInfo _1)
+	public bool Equals(ProPeakArenaSeasonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (WeekFirstWinDate != _1.WeekFirstWinDate)
+		if (WeekFirstWinDate != p1.WeekFirstWinDate)
 		{
 			return false;
 		}
-		if (WeekFirstWinRewardStatus != _1.WeekFirstWinRewardStatus)
+		if (WeekFirstWinRewardStatus != p1.WeekFirstWinRewardStatus)
 		{
 			return false;
 		}
-		if (!object.Equals(LeisureMatch, _1.LeisureMatch))
+		if (!object.Equals(LeisureMatch, p1.LeisureMatch))
 		{
 			return false;
 		}
-		if (!object.Equals(RankingMatch, _1.RankingMatch))
+		if (!object.Equals(RankingMatch, p1.RankingMatch))
 		{
 			return false;
 		}
-		if (!WeekGradeRewardAcquired_.Equals(_1.WeekGradeRewardAcquired_))
+		if (!WeekGradeRewardAcquired_.Equals(p1.WeekGradeRewardAcquired_))
 		{
 			return false;
 		}
-		if (!ReachGradeRewardAcquired_.Equals(_1.ReachGradeRewardAcquired_))
+		if (!ReachGradeRewardAcquired_.Equals(p1.ReachGradeRewardAcquired_))
 		{
 			return false;
 		}
-		if (!HistoricalScoreInfos_.Equals(_1.HistoricalScoreInfos_))
+		if (!HistoricalScoreInfos_.Equals(p1.HistoricalScoreInfos_))
 		{
 			return false;
 		}
-		if (!object.Equals(BetInfo, _1.BetInfo))
+		if (!object.Equals(BetInfo, p1.BetInfo))
 		{
 			return false;
 		}
-		if (ProtectItemUseCount != _1.ProtectItemUseCount)
+		if (ProtectItemUseCount != p1.ProtectItemUseCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -279,44 +279,44 @@ public sealed class ProPeakArenaSeasonInfo : IMessage<ProPeakArenaSeasonInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (WeekFirstWinDate != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(WeekFirstWinDate);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(WeekFirstWinDate);
 		}
 		if (WeekFirstWinRewardStatus != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(WeekFirstWinRewardStatus);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(WeekFirstWinRewardStatus);
 		}
 		if (LeisureMatch_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(LeisureMatch);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(LeisureMatch);
 		}
 		if (RankingMatch_ != null)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteMessage(RankingMatch);
+			p1.WriteRawTag(58);
+			p1.WriteMessage(RankingMatch);
 		}
-		WeekGradeRewardAcquired_.WriteTo(_1, _repeated_WeekGradeRewardAcquired_codec);
-		ReachGradeRewardAcquired_.WriteTo(_1, _repeated_ReachGradeRewardAcquired_codec);
-		HistoricalScoreInfos_.WriteTo(_1, _repeated_HistoricalScoreInfos_codec);
+		WeekGradeRewardAcquired_.WriteTo(p1, _repeated_WeekGradeRewardAcquired_codec);
+		ReachGradeRewardAcquired_.WriteTo(p1, _repeated_ReachGradeRewardAcquired_codec);
+		HistoricalScoreInfos_.WriteTo(p1, _repeated_HistoricalScoreInfos_codec);
 		if (BetInfo_ != null)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteMessage(BetInfo);
+			p1.WriteRawTag(90);
+			p1.WriteMessage(BetInfo);
 		}
 		if (ProtectItemUseCount != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(ProtectItemUseCount);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(ProtectItemUseCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -359,104 +359,104 @@ public sealed class ProPeakArenaSeasonInfo : IMessage<ProPeakArenaSeasonInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaSeasonInfo _1)
+	public void MergeFrom(ProPeakArenaSeasonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.WeekFirstWinDate != 0L)
+		if (p1.WeekFirstWinDate != 0L)
 		{
-			WeekFirstWinDate = _1.WeekFirstWinDate;
+			WeekFirstWinDate = p1.WeekFirstWinDate;
 		}
-		if (_1.WeekFirstWinRewardStatus != 0)
+		if (p1.WeekFirstWinRewardStatus != 0)
 		{
-			WeekFirstWinRewardStatus = _1.WeekFirstWinRewardStatus;
+			WeekFirstWinRewardStatus = p1.WeekFirstWinRewardStatus;
 		}
-		if (_1.LeisureMatch_ != null)
+		if (p1.LeisureMatch_ != null)
 		{
 			if (LeisureMatch_ == null)
 			{
 				LeisureMatch_ = new ProPeakArenaMatchStats();
 			}
-			LeisureMatch.MergeFrom(_1.LeisureMatch);
+			LeisureMatch.MergeFrom(p1.LeisureMatch);
 		}
-		if (_1.RankingMatch_ != null)
+		if (p1.RankingMatch_ != null)
 		{
 			if (RankingMatch_ == null)
 			{
 				RankingMatch_ = new ProPeakArenaMatchStats();
 			}
-			RankingMatch.MergeFrom(_1.RankingMatch);
+			RankingMatch.MergeFrom(p1.RankingMatch);
 		}
-		WeekGradeRewardAcquired_.Add(_1.WeekGradeRewardAcquired_);
-		ReachGradeRewardAcquired_.Add(_1.ReachGradeRewardAcquired_);
-		HistoricalScoreInfos_.Add(_1.HistoricalScoreInfos_);
-		if (_1.BetInfo_ != null)
+		WeekGradeRewardAcquired_.Add(p1.WeekGradeRewardAcquired_);
+		ReachGradeRewardAcquired_.Add(p1.ReachGradeRewardAcquired_);
+		HistoricalScoreInfos_.Add(p1.HistoricalScoreInfos_);
+		if (p1.BetInfo_ != null)
 		{
 			if (BetInfo_ == null)
 			{
 				BetInfo_ = new ProPeakArenaBetInfo();
 			}
-			BetInfo.MergeFrom(_1.BetInfo);
+			BetInfo.MergeFrom(p1.BetInfo);
 		}
-		if (_1.ProtectItemUseCount != 0)
+		if (p1.ProtectItemUseCount != 0)
 		{
-			ProtectItemUseCount = _1.ProtectItemUseCount;
+			ProtectItemUseCount = p1.ProtectItemUseCount;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 32u:
-				WeekFirstWinDate = _1.ReadInt64();
+				WeekFirstWinDate = p1.ReadInt64();
 				break;
 			case 40u:
-				WeekFirstWinRewardStatus = _1.ReadInt32();
+				WeekFirstWinRewardStatus = p1.ReadInt32();
 				break;
 			case 50u:
 				if (LeisureMatch_ == null)
 				{
 					LeisureMatch_ = new ProPeakArenaMatchStats();
 				}
-				_1.ReadMessage(LeisureMatch_);
+				p1.ReadMessage(LeisureMatch_);
 				break;
 			case 58u:
 				if (RankingMatch_ == null)
 				{
 					RankingMatch_ = new ProPeakArenaMatchStats();
 				}
-				_1.ReadMessage(RankingMatch_);
+				p1.ReadMessage(RankingMatch_);
 				break;
 			case 66u:
-				WeekGradeRewardAcquired_.AddEntriesFrom(_1, _repeated_WeekGradeRewardAcquired_codec);
+				WeekGradeRewardAcquired_.AddEntriesFrom(p1, _repeated_WeekGradeRewardAcquired_codec);
 				break;
 			case 72u:
 			case 74u:
-				ReachGradeRewardAcquired_.AddEntriesFrom(_1, _repeated_ReachGradeRewardAcquired_codec);
+				ReachGradeRewardAcquired_.AddEntriesFrom(p1, _repeated_ReachGradeRewardAcquired_codec);
 				break;
 			case 82u:
-				HistoricalScoreInfos_.AddEntriesFrom(_1, _repeated_HistoricalScoreInfos_codec);
+				HistoricalScoreInfos_.AddEntriesFrom(p1, _repeated_HistoricalScoreInfos_codec);
 				break;
 			case 90u:
 				if (BetInfo_ == null)
 				{
 					BetInfo_ = new ProPeakArenaBetInfo();
 				}
-				_1.ReadMessage(BetInfo_);
+				p1.ReadMessage(BetInfo_);
 				break;
 			case 96u:
-				ProtectItemUseCount = _1.ReadInt32();
+				ProtectItemUseCount = p1.ReadInt32();
 				break;
 			}
 		}

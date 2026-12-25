@@ -46,18 +46,18 @@ public class EightDiagramDetailUITask : UITask
 		}
 	};
 
-	public EightDiagramDetailUITask(string _1)
+	public EightDiagramDetailUITask(string p1)
 		: base("EightDiagramDetailUITask")
 	{
 	}
 
-	public static EightDiagramDetailUITask StartUITask(ConfigDataEightDiagramAssistInfo _1, bool _1 = false, GameObject _1 = null)
+	public static EightDiagramDetailUITask StartUITask(ConfigDataEightDiagramAssistInfo p1, bool p2 = false, GameObject p3 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("EightDiagramDetailUITask");
-		uIIntentCustom.SetParam("MountObject", _1);
-		uIIntentCustom.SetParam("EightDiagramAssistInfo", _1);
-		uIIntentCustom.SetParam("IsDiagramAssistLocked", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is EightDiagramDetailUITask result))
+		uIIntentCustom.SetParam("MountObject", p3);
+		uIIntentCustom.SetParam("EightDiagramAssistInfo", p1);
+		uIIntentCustom.SetParam("IsDiagramAssistLocked", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is EightDiagramDetailUITask result))
 		{
 			Debug.LogError("start EightDiagramDetailUITask failure");
 			return null;
@@ -65,10 +65,10 @@ public class EightDiagramDetailUITask : UITask
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -77,11 +77,11 @@ public class EightDiagramDetailUITask : UITask
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -118,9 +118,9 @@ public class EightDiagramDetailUITask : UITask
 		m_mainUICtrl.UpdateView(m_mountObject, m_diagramAssistInfo, m_isDiagramAssistLocked);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_mountObject = uIIntentCustom.GetClassParam<GameObject>("MountObject");
 			m_diagramAssistInfo = uIIntentCustom.GetClassParam<ConfigDataEightDiagramAssistInfo>("EightDiagramAssistInfo");
@@ -144,9 +144,9 @@ public class EightDiagramDetailUITask : UITask
 		}
 	}
 
-	private void OnCloseBtnClicked(UIControllerBase _1)
+	private void OnCloseBtnClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});

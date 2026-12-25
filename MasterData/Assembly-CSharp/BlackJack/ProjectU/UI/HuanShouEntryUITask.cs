@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HuanShouEntryUITask(string _1) : UITask(typeof(HuanShouEntryUITask).Name)
+public class HuanShouEntryUITask(string p1) : UITask(typeof(HuanShouEntryUITask).Name)
 {
 	private HuanShouEntryUIController m_mainCtrl;
 
@@ -39,22 +39,22 @@ public class HuanShouEntryUITask(string _1) : UITask(typeof(HuanShouEntryUITask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HuanShouEntryUITask StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static HuanShouEntryUITask StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HuanShouEntryUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as HuanShouEntryUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(HuanShouEntryUITask).Name);
+		return UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2) as HuanShouEntryUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -79,16 +79,16 @@ public class HuanShouEntryUITask(string _1) : UITask(typeof(HuanShouEntryUITask)
 			m_mainCtrl.SetButtonClickListener("m_befallButton", OnJiangShiCb);
 			m_mainCtrl.SetButtonClickListener("m_crystalButton", OnCryStalCb);
 		}
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.HuanShou_PrefabChangeBase, OnHuanShouChg);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.HuanShou_PrefabChangeBase, OnHuanShouChg);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.HuanShou_PrefabChangeBase, OnHuanShouChg);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.HuanShou_PrefabChangeBase, OnHuanShouChg);
 	}
 
-	private void OnHuanShouChg(int _1)
+	private void OnHuanShouChg(int p1)
 	{
 		if (State != TaskState.Running)
 		{
@@ -117,27 +117,27 @@ public class HuanShouEntryUITask(string _1) : UITask(typeof(HuanShouEntryUITask)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		HuanShouUtils.UpdateRedPoint();
 		m_mainCtrl.UpdatePanel();
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		Stop();
 		ReturnPrevUITask();
 	}
 
-	private void OnCallCb(UIControllerBase _1)
+	private void OnCallCb(UIControllerBase p1)
 	{
 		if (SBSectHomeUIUtil.IsOffSeason())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HuanShouTip6);
 			return;
 		}
-		List<SBSectHuanShouPrefabInstance> list = GameStaticVar.gamePlayer._0024Ude();
-		List<SBSectHuanShouPrefabInstance> list2 = ((list != null) ? list.FindAll((SBSectHuanShouPrefabInstance sBSectHuanShouPrefabInstance) => sBSectHuanShouPrefabInstance != null && sBSectHuanShouPrefabInstance._0024qme() > 0) : new List<SBSectHuanShouPrefabInstance>());
+		List<SBSectHuanShouPrefabInstance> list = GameStaticVar.gamePlayer._0024dEe();
+		List<SBSectHuanShouPrefabInstance> list2 = ((list != null) ? list.FindAll((SBSectHuanShouPrefabInstance sBSectHuanShouPrefabInstance) => sBSectHuanShouPrefabInstance != null && sBSectHuanShouPrefabInstance._0024fNe() > 0) : new List<SBSectHuanShouPrefabInstance>());
 		if (SBSectHomeUIUtil.IsInReward() && list2.Count == 0)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HuanShouTip12);
@@ -158,7 +158,7 @@ public class HuanShouEntryUITask(string _1) : UITask(typeof(HuanShouEntryUITask)
 		});
 	}
 
-	private void OnHookCb(UIControllerBase _1)
+	private void OnHookCb(UIControllerBase p1)
 	{
 		if (!SBSectHomeUIUtil.IsOnSeason())
 		{
@@ -175,7 +175,7 @@ public class HuanShouEntryUITask(string _1) : UITask(typeof(HuanShouEntryUITask)
 		});
 	}
 
-	private void OnHuanShouJieJinCb(UIControllerBase _1)
+	private void OnHuanShouJieJinCb(UIControllerBase p1)
 	{
 		if (SBSectHomeUIUtil.IsOffSeason())
 		{
@@ -183,7 +183,7 @@ public class HuanShouEntryUITask(string _1) : UITask(typeof(HuanShouEntryUITask)
 		}
 		else
 		{
-			if (!HuanShouUtils.CheckJieJinCanIn(_1: true))
+			if (!HuanShouUtils.CheckJieJinCanIn(p1: true))
 			{
 				return;
 			}
@@ -198,7 +198,7 @@ public class HuanShouEntryUITask(string _1) : UITask(typeof(HuanShouEntryUITask)
 		}
 	}
 
-	private void OnJiangShiCb(UIControllerBase _1)
+	private void OnJiangShiCb(UIControllerBase p1)
 	{
 		if (!SBSectHomeUIUtil.IsOffSeason() && !SBSectHomeUIUtil.IsInReward())
 		{
@@ -215,7 +215,7 @@ public class HuanShouEntryUITask(string _1) : UITask(typeof(HuanShouEntryUITask)
 		});
 	}
 
-	private void OnCryStalCb(UIControllerBase _1)
+	private void OnCryStalCb(UIControllerBase p1)
 	{
 		if (!SBSectHomeUIUtil.IsOnSeason())
 		{
@@ -230,8 +230,8 @@ public class HuanShouEntryUITask(string _1) : UITask(typeof(HuanShouEntryUITask)
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 }

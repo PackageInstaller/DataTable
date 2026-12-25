@@ -71,13 +71,13 @@ public sealed class ConfigDataBuddhaAffixUnlockDependGroupInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBuddhaAffixUnlockDependGroupInfo(ConfigDataBuddhaAffixUnlockDependGroupInfo _1)
+	public ConfigDataBuddhaAffixUnlockDependGroupInfo(ConfigDataBuddhaAffixUnlockDependGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockAffixId_ = _1.UnlockAffixId_;
-		OwnedAffixIds_ = _1.OwnedAffixIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockAffixId_ = p1.UnlockAffixId_;
+		OwnedAffixIds_ = p1.OwnedAffixIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ConfigDataBuddhaAffixUnlockDependGroupInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBuddhaAffixUnlockDependGroupInfo);
+		return Equals(p1 as ConfigDataBuddhaAffixUnlockDependGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBuddhaAffixUnlockDependGroupInfo _1)
+	public bool Equals(ConfigDataBuddhaAffixUnlockDependGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UnlockAffixId != _1.UnlockAffixId)
+		if (UnlockAffixId != p1.UnlockAffixId)
 		{
 			return false;
 		}
-		if (!OwnedAffixIds_.Equals(_1.OwnedAffixIds_))
+		if (!OwnedAffixIds_.Equals(p1.OwnedAffixIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ConfigDataBuddhaAffixUnlockDependGroupInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UnlockAffixId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(UnlockAffixId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(UnlockAffixId);
 		}
-		OwnedAffixIds_.WriteTo(_1, _repeated_OwnedAffixIds_codec);
+		OwnedAffixIds_.WriteTo(p1, _repeated_OwnedAffixIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,24 +185,24 @@ public sealed class ConfigDataBuddhaAffixUnlockDependGroupInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBuddhaAffixUnlockDependGroupInfo _1)
+	public void MergeFrom(ConfigDataBuddhaAffixUnlockDependGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.UnlockAffixId != 0)
+		if (p1.UnlockAffixId != 0)
 		{
-			UnlockAffixId = _1.UnlockAffixId;
+			UnlockAffixId = p1.UnlockAffixId;
 		}
 		if (OwnedAffixIds_ == CommonFields.DefaultInts)
 		{
 			OwnedAffixIds_ = CommonFields.TempInts;
-			OwnedAffixIds_.Add(_1.OwnedAffixIds_);
+			OwnedAffixIds_.Add(p1.OwnedAffixIds_);
 			if (OwnedAffixIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -214,34 +214,34 @@ public sealed class ConfigDataBuddhaAffixUnlockDependGroupInfo : IMessage<Config
 		}
 		else
 		{
-			OwnedAffixIds_.Add(_1.OwnedAffixIds_);
+			OwnedAffixIds_.Add(p1.OwnedAffixIds_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				UnlockAffixId = _1.ReadInt32();
+				UnlockAffixId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (OwnedAffixIds_ == CommonFields.DefaultInts)
 				{
 					OwnedAffixIds_ = CommonFields.TempInts;
-					OwnedAffixIds_.AddEntriesFrom(_1, _repeated_OwnedAffixIds_codec);
+					OwnedAffixIds_.AddEntriesFrom(p1, _repeated_OwnedAffixIds_codec);
 					if (OwnedAffixIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -253,7 +253,7 @@ public sealed class ConfigDataBuddhaAffixUnlockDependGroupInfo : IMessage<Config
 				}
 				else
 				{
-					OwnedAffixIds_.AddEntriesFrom(_1, _repeated_OwnedAffixIds_codec);
+					OwnedAffixIds_.AddEntriesFrom(p1, _repeated_OwnedAffixIds_codec);
 				}
 				break;
 			}

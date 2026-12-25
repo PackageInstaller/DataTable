@@ -15,87 +15,87 @@ public class CInstanceMember<T> : IInstanceMember
 		_indexMember = null;
 	}
 
-	public CInstanceMember(string _1, IInstanceMember _1)
+	public CInstanceMember(string p1, IInstanceMember p2)
 	{
-		_instance = _1;
-		_indexMember = _1;
+		_instance = p1;
+		_indexMember = p2;
 	}
 
-	public CInstanceMember(CInstanceMember<T> _1)
+	public CInstanceMember(CInstanceMember<T> p1)
 	{
-		_instance = _1._instance;
-		_indexMember = _1._indexMember;
+		_instance = p1._instance;
+		_indexMember = p1._indexMember;
 	}
 
-	public int _0024Myc(Agent _1)
+	public int _0024Hzc(Agent p1)
 	{
-		return ((IList)_0024Nyc(_1))?.Count ?? 0;
+		return ((IList)_0024Izc(p1))?.Count ?? 0;
 	}
 
-	public void _0024nyc(Agent _1, IInstanceMember _1, int _1)
+	public void _0024izc(Agent p1, IInstanceMember p2, int p3)
 	{
-		T val = ((List<T>)(IList)_1._0024Nyc(_1)).get_Item(_1);
-		_0024oyc(_1, val);
+		T p4 = ((List<T>)(IList)p2._0024Izc(p1)).get_Item(p3);
+		_0024jzc(p1, p4);
 	}
 
-	public virtual T _0024Tyc(Agent _1)
+	public virtual T _0024Ozc(Agent p1)
 	{
 		return default;
 	}
 
-	public object _0024Nyc(Agent _1)
+	public object _0024Izc(Agent p1)
 	{
-		return _0024Tyc(_1);
+		return _0024Ozc(p1);
 	}
 
-	public virtual void _0024oyc(Agent _1, T _1)
+	public virtual void _0024jzc(Agent p1, T p2)
 	{
 	}
 
-	public void _0024oyc(Agent _1, object _1)
+	public void _0024jzc(Agent p1, object p2)
 	{
-		_0024oyc(_1, (T)_1);
+		_0024jzc(p1, (T)p2);
 	}
 
-	public void _0024pyc(Agent _1, IInstanceMember _1)
+	public void _0024kzc(Agent p1, IInstanceMember p2)
 	{
 		if (typeof(T).IsValueType)
 		{
-			T val = (T)Convert.ChangeType(_1._0024Nyc(_1), typeof(T));
-			_0024oyc(_1, val);
+			T p3 = (T)Convert.ChangeType(p2._0024Izc(p1), typeof(T));
+			_0024jzc(p1, p3);
 		}
 		else
 		{
-			object obj = _1._0024Nyc(_1);
-			_0024oyc(_1, obj);
+			object p4 = p2._0024Izc(p1);
+			_0024jzc(p1, p4);
 		}
 	}
 
-	public void _0024Oyc(Agent _1, IInstanceMember _1)
+	public void _0024Jzc(Agent p1, IInstanceMember p2)
 	{
-		_0024BB(_1, (CInstanceMember<T>)_1);
+		_0024BB(p1, (CInstanceMember<T>)p2);
 	}
 
-	public void _0024BB(Agent _1, CInstanceMember<T> _1)
+	public void _0024BB(Agent p1, CInstanceMember<T> p2)
 	{
-		_0024oyc(_1, _1._0024Tyc(_1));
+		_0024jzc(p1, p2._0024Ozc(p1));
 	}
 
-	public bool _0024Pyc(Agent _1, IInstanceMember _1, EOperatorType _1)
+	public bool _0024Kzc(Agent p1, IInstanceMember p2, EOperatorType p3)
 	{
-		T val = _0024Tyc(_1);
-		T val2 = ((CInstanceMember<T>)_1)._0024Tyc(_1);
-		return OperationUtils._0024Rc(val, val2, _1);
+		T p4 = _0024Ozc(p1);
+		T p5 = ((CInstanceMember<T>)p2)._0024Ozc(p1);
+		return OperationUtils._0024Rc(p4, p5, p3);
 	}
 
-	public void _0024qyc(Agent _1, IInstanceMember _1, IInstanceMember _1, EOperatorType _1)
+	public void _0024lzc(Agent p1, IInstanceMember p2, IInstanceMember p3, EOperatorType p4)
 	{
-		T val = ((CInstanceMember<T>)_1)._0024Tyc(_1);
-		T val2 = ((CInstanceMember<T>)_1)._0024Tyc(_1);
-		_0024oyc(_1, OperationUtils._0024sc(val, val2, _1));
+		T p5 = ((CInstanceMember<T>)p2)._0024Ozc(p1);
+		T p6 = ((CInstanceMember<T>)p3)._0024Ozc(p1);
+		_0024jzc(p1, OperationUtils._0024sc(p5, p6, p4));
 	}
 
-	public virtual void _0024Iyc(Agent _1)
+	public virtual void _0024Dzc(Agent p1)
 	{
 	}
 }

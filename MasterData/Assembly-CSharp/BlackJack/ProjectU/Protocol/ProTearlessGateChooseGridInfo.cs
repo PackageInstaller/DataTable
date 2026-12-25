@@ -44,11 +44,11 @@ public sealed class ProTearlessGateChooseGridInfo : IMessage<ProTearlessGateChoo
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateChooseGridInfo(ProTearlessGateChooseGridInfo _1)
+	public ProTearlessGateChooseGridInfo(ProTearlessGateChooseGridInfo p1)
 		: this()
 	{
-		ChosenIdx_ = _1.ChosenIdx_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ChosenIdx_ = p1.ChosenIdx_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class ProTearlessGateChooseGridInfo : IMessage<ProTearlessGateChoo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateChooseGridInfo);
+		return Equals(p1 as ProTearlessGateChooseGridInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateChooseGridInfo _1)
+	public bool Equals(ProTearlessGateChooseGridInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ChosenIdx != _1.ChosenIdx)
+		if (ChosenIdx != p1.ChosenIdx)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class ProTearlessGateChooseGridInfo : IMessage<ProTearlessGateChoo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ChosenIdx != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ChosenIdx);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ChosenIdx);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class ProTearlessGateChooseGridInfo : IMessage<ProTearlessGateChoo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateChooseGridInfo _1)
+	public void MergeFrom(ProTearlessGateChooseGridInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ChosenIdx != 0)
+			if (p1.ChosenIdx != 0)
 			{
-				ChosenIdx = _1.ChosenIdx;
+				ChosenIdx = p1.ChosenIdx;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				ChosenIdx = _1.ReadInt32();
+				ChosenIdx = p1.ReadInt32();
 			}
 		}
 	}

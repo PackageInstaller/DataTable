@@ -11,25 +11,25 @@ public class BagItemEventManager
 	private class ItemEventUnit
 	{
 		[CompilerGenerated]
-		private ItemType _0024OHb;
+		private ItemType _0024mib;
 
 		[CompilerGenerated]
-		private int _0024pHb;
+		private int _0024Mib;
 
 		[CompilerGenerated]
-		private Action<BagItem> _0024PHb;
+		private Action<BagItem> _0024nib;
 
 		private ItemType _0024a
 		{
 			[CompilerGenerated]
 			get
 			{
-				return _0024OHb;
+				return _0024mib;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024OHb = value;
+				_0024mib = value;
 			}
 		}
 
@@ -38,12 +38,12 @@ public class BagItemEventManager
 			[CompilerGenerated]
 			get
 			{
-				return _0024pHb;
+				return _0024Mib;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024pHb = value;
+				_0024Mib = value;
 			}
 		}
 
@@ -52,110 +52,110 @@ public class BagItemEventManager
 			[CompilerGenerated]
 			add
 			{
-				Action<BagItem> action = _0024PHb;
+				Action<BagItem> action = _0024nib;
 				Action<BagItem> action2;
 				do
 				{
 					action2 = action;
 					Action<BagItem> value2 = (Action<BagItem>)Delegate.Combine(action2, value);
-					action = Interlocked.CompareExchange(ref _0024PHb, value2, action2);
+					action = Interlocked.CompareExchange(ref _0024nib, value2, action2);
 				}
 				while ((object)action != action2);
 			}
 			[CompilerGenerated]
 			remove
 			{
-				Action<BagItem> action = _0024PHb;
+				Action<BagItem> action = _0024nib;
 				Action<BagItem> action2;
 				do
 				{
 					action2 = action;
 					Action<BagItem> value2 = (Action<BagItem>)Delegate.Remove(action2, value);
-					action = Interlocked.CompareExchange(ref _0024PHb, value2, action2);
+					action = Interlocked.CompareExchange(ref _0024nib, value2, action2);
 				}
 				while ((object)action != action2);
 			}
 		}
 
-		public ItemEventUnit(ItemType _1, int _1)
+		public ItemEventUnit(ItemType p1, int p2)
 		{
-			_0024a = _1;
-			ItemId = _1;
+			_0024a = p1;
+			ItemId = p2;
 		}
 
-		public void _0024eLB(BagItem _1)
+		public void _0024MmB(BagItem p1)
 		{
-			if (_0024PHb != null)
+			if (_0024nib != null)
 			{
-				_0024PHb(_1);
+				_0024nib(p1);
 			}
 		}
 	}
 
-	private readonly Dictionary<ItemType, Dictionary<int, ItemEventUnit>> _0024nHb = new Dictionary<ItemType, Dictionary<int, ItemEventUnit>>();
+	private readonly Dictionary<ItemType, Dictionary<int, ItemEventUnit>> _0024Kib = new Dictionary<ItemType, Dictionary<int, ItemEventUnit>>();
 
-	private Dictionary<ItemType, Dictionary<int, ItemEventUnit>> _0024NHb = new Dictionary<ItemType, Dictionary<int, ItemEventUnit>>();
+	private Dictionary<ItemType, Dictionary<int, ItemEventUnit>> _0024lib = new Dictionary<ItemType, Dictionary<int, ItemEventUnit>>();
 
-	private const int _0024oHb = 0;
+	private const int _0024Lib = 0;
 
-	public void _0024BLB(ItemType _1, Action<BagItem> _1, int _1 = 0)
+	public void _0024kmB(ItemType p1, Action<BagItem> p2, int p3 = 0)
 	{
-		if (!_0024nHb.ContainsKey(_1))
+		if (!_0024Kib.ContainsKey(p1))
 		{
-			_0024nHb.set_Item(_1, new Dictionary<int, ItemEventUnit>());
+			_0024Kib.set_Item(p1, new Dictionary<int, ItemEventUnit>());
 		}
-		if (!_0024nHb.get_Item(_1).ContainsKey(_1))
+		if (!_0024Kib.get_Item(p1).ContainsKey(p3))
 		{
-			_0024nHb.get_Item(_1).set_Item(_1, new ItemEventUnit(_1, _1));
+			_0024Kib.get_Item(p1).set_Item(p3, new ItemEventUnit(p1, p3));
 		}
-		_0024nHb.get_Item(_1).get_Item(_1).EventOnChange += _1;
+		_0024Kib.get_Item(p1).get_Item(p3).EventOnChange += p2;
 	}
 
-	public void _0024cLB(ItemType _1, Action<BagItem> _1, int _1 = 0)
+	public void _0024KmB(ItemType p1, Action<BagItem> p2, int p3 = 0)
 	{
-		if (_0024nHb.ContainsKey(_1) && _0024nHb.get_Item(_1).ContainsKey(_1))
+		if (_0024Kib.ContainsKey(p1) && _0024Kib.get_Item(p1).ContainsKey(p3))
 		{
-			_0024nHb.get_Item(_1).get_Item(_1).EventOnChange -= _1;
+			_0024Kib.get_Item(p1).get_Item(p3).EventOnChange -= p2;
 		}
 	}
 
-	public void _0024CLB(ItemType _1, int _1, int _1)
+	public void _0024lmB(ItemType p1, int p2, int p3)
 	{
-		if (_0024nHb.ContainsKey(_1))
+		if (_0024Kib.ContainsKey(p1))
 		{
-			_0024dLB(new BagItem
+			_0024LmB(new BagItem
 			{
-				m_type = _1,
-				m_itemId = _1,
-				m_count = _1
+				m_type = p1,
+				m_itemId = p2,
+				m_count = p3
 			});
 		}
 	}
 
-	public void _0024dLB(BagItem _1)
+	public void _0024LmB(BagItem p1)
 	{
-		if (_1 != null && _1.m_count != 0 && _0024nHb.ContainsKey(_1.m_type))
+		if (p1 != null && p1.m_count != 0 && _0024Kib.ContainsKey(p1.m_type))
 		{
-			if (_0024nHb.get_Item(_1.m_type).ContainsKey(0))
+			if (_0024Kib.get_Item(p1.m_type).ContainsKey(0))
 			{
-				_0024nHb.get_Item(_1.m_type).get_Item(0)._0024eLB(_1);
+				_0024Kib.get_Item(p1.m_type).get_Item(0)._0024MmB(p1);
 			}
-			if (_0024nHb.get_Item(_1.m_type).ContainsKey(_1.m_itemId))
+			if (_0024Kib.get_Item(p1.m_type).ContainsKey(p1.m_itemId))
 			{
-				_0024nHb.get_Item(_1.m_type).get_Item(_1.m_itemId)._0024eLB(_1);
+				_0024Kib.get_Item(p1.m_type).get_Item(p1.m_itemId)._0024MmB(p1);
 			}
 		}
 	}
 
-	public void _0024DLB(List<BagItem> _1)
+	public void _0024mmB(List<BagItem> p1)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return;
 		}
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p1)
 		{
-			_0024dLB(item);
+			_0024LmB(item);
 		}
 	}
 }

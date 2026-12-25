@@ -5,219 +5,221 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IDataContainerProvider
 {
-	IPlayerBasicInfoDataContainerBase _0024UPd();
+	IPlayerBasicInfoDataContainerBase _0024WQd();
 
-	IWorldMapDataContainerBase _0024vPd();
+	IWorldMapDataContainerBase _0024xQd();
 
-	ICharacterDataContainerBase _0024VPd();
+	ICharacterDataContainerBase _0024XQd();
 
-	IBagDataContainerBase _0024wPd();
+	IBagDataContainerBase _0024yQd();
 
-	IRiftDataContainerBase _0024WPd();
+	IRiftDataContainerBase _0024YQd();
 
-	IBattleDataContainerBase _0024xPd();
+	IBattleDataContainerBase _0024zQd();
 
-	ISelectCardDataContainerBase _0024XPd();
+	ISelectCardDataContainerBase _0024ZQd();
 
-	IMailDataContainerBase _0024yPd();
+	IMailDataContainerBase _0024ard();
 
-	IChatDataContainerBase _0024YPd();
+	IChatDataContainerBase _0024Ard();
 
-	IFriendDataContainerBase _0024zPd();
+	IFriendDataContainerBase _0024brd();
 
-	IDelegateMissionDataContainerBase _0024ZPd();
+	IDelegateMissionDataContainerBase _0024Brd();
 
-	IPrestigeDataContainerBase _0024aqd();
+	IPrestigeDataContainerBase _0024crd();
 
-	IEveryDaySignDataContainerBase _0024Aqd();
+	IEveryDaySignDataContainerBase _0024Crd();
 
-	IArenaDataContainerBase _0024bqd();
+	IArenaDataContainerBase _0024drd();
 
-	IPeakArenaDataContainerBase _0024Bqd();
+	IPeakArenaDataContainerBase _0024Drd();
 
-	IPushDataContainerBase _0024cqd();
+	IPushDataContainerBase _0024erd();
 
-	IMissionDataContainerBase _0024Cqd();
+	IMissionDataContainerBase _0024Erd();
 
-	IDataStatisticsDataContainerBase _0024dqd();
+	IDataStatisticsDataContainerBase _0024frd();
 
-	IFixedStoresDataContainerBase _0024Dqd();
+	IFixedStoresDataContainerBase _0024Frd();
 
-	IRandomStoresDataContainerBase _0024eqd();
+	IRandomStoresDataContainerBase _0024grd();
 
-	ISecretsDailyCopyDataContainerBase _0024Eqd();
+	ISecretsDailyCopyDataContainerBase _0024Grd();
 
-	ISummaryDataContainerBase _0024fqd();
+	ISummaryDataContainerBase _0024hrd();
 
-	IBusinessCardDataContainerBase _0024Fqd();
+	IBusinessCardDataContainerBase _0024Hrd();
 
-	IUserSimpleInfoDataContainerBase _0024gqd();
+	IUserSimpleInfoDataContainerBase _0024ird();
 
-	ICharSimpleInfoDataContainerBase _0024Gqd();
+	ICharSimpleInfoDataContainerBase _0024Ird();
 
-	IComposeDataContainerBase _0024hqd();
+	IComposeDataContainerBase _0024jrd();
 
-	ISurveyDataContainerBase _0024Hqd();
+	ISurveyDataContainerBase _0024Jrd();
 
-	ICampsiteDataContainerBase _0024iqd();
+	ICampsiteDataContainerBase _0024krd();
 
-	IDanmakuDataContainerBase _0024Iqd();
+	IDanmakuDataContainerBase _0024Krd();
 
-	IGuildDataContainerBase _0024jqd();
+	IGuildDataContainerBase _0024lrd();
 
-	ICommentDataContainerBase _0024Jqd();
+	ICommentDataContainerBase _0024Lrd();
 
-	IMountainDataContainerBase _0024kqd();
+	IMountainDataContainerBase _0024mrd();
 
-	ICliqueManualDataContainerBase _0024Kqd();
+	ICliqueManualDataContainerBase _0024Mrd();
 
-	IShrineDataContainerBase _0024lqd();
+	IShrineDataContainerBase _0024nrd();
 
-	IHalloweenDataContainerBase _0024Lqd();
+	IHalloweenDataContainerBase _0024Nrd();
 
-	IOperationalActivityDataContainerBase _0024mqd();
+	IOperationalActivityDataContainerBase _0024ord();
 
-	IShareBookDataContainerBase _0024Mqd();
+	IShareBookDataContainerBase _0024Ord();
 
-	IRankingListDataContainerBase _0024nqd();
+	IRankingListDataContainerBase _0024prd();
 
-	IResourceDataContainerBase _0024Nqd();
+	IResourceDataContainerBase _0024Prd();
 
-	IGiftStoreDataContainerBase _0024oqd();
+	IGiftStoreDataContainerBase _0024qrd();
 
-	IRechargeStoreDataContainerBase _0024Oqd();
+	IRechargeStoreDataContainerBase _0024Qrd();
 
-	IUnrealSeaDataContainerBase _0024pqd();
+	IUnrealSeaDataContainerBase _0024rrd();
 
-	ITeamDataContainerBase _0024Pqd();
+	ITeamDataContainerBase _0024Rrd();
 
-	IMotseTheoryDataContainerBase _0024qqd();
+	IMotseTheoryDataContainerBase _0024srd();
 
-	IExchangeStoreDataContainerBase _0024Qqd();
+	IExchangeStoreDataContainerBase _0024Srd();
 
-	IChasmDataContainerBase _0024rqd();
+	IChasmDataContainerBase _0024trd();
 
-	IOldRegionDataContainerBase _0024Rqd();
+	IOldRegionDataContainerBase _0024Trd();
 
-	IBuddhaDataContainerBase _0024sqd();
+	IBuddhaDataContainerBase _0024urd();
 
-	ISoulPlanDataContainerBase _0024Sqd();
+	ISoulPlanDataContainerBase _0024Urd();
 
-	IActivityCampDataContainerBase _0024tqd();
+	IActivityCampDataContainerBase _0024vrd();
 
-	IShilipoGameDataContainerBase _0024Tqd();
+	IShilipoGameDataContainerBase _0024Vrd();
 
-	IBossChallengeDataContainerBase _0024uqd();
+	IBossChallengeDataContainerBase _0024wrd();
 
-	IBattlePassDataContainerBase _0024Uqd();
+	IBattlePassDataContainerBase _0024Wrd();
 
-	IDiceDataContainerBase _0024vqd();
+	IDiceDataContainerBase _0024xrd();
 
-	IClimbTowerDataContainerBase _0024Vqd();
+	IClimbTowerDataContainerBase _0024Xrd();
 
-	IJiuruTowerDataContainerBase _0024wqd();
+	IJiuruTowerDataContainerBase _0024yrd();
 
-	IFundDataContainerBase _0024Wqd();
+	IFundDataContainerBase _0024Yrd();
 
-	IGuildBattleDataContainerBase _0024xqd();
+	IGuildBattleDataContainerBase _0024zrd();
 
-	IHomeDataContainerBase _0024Xqd();
+	IHomeDataContainerBase _0024Zrd();
 
-	IBaoQingTianDataContainerBase _0024yqd();
+	IBaoQingTianDataContainerBase _0024aRd();
 
-	IBossChallengeExDataContainerBase _0024Yqd();
+	IBossChallengeExDataContainerBase _0024ARd();
 
-	ICliqueChallengeDataContainerBase _0024zqd();
+	ICliqueChallengeDataContainerBase _0024bRd();
 
-	IAbysslChallengeDataContainerBase _0024Zqd();
+	IAbysslChallengeDataContainerBase _0024BRd();
 
-	ISwordCompetitionDataContainerBase _0024aQd();
+	ISwordCompetitionDataContainerBase _0024cRd();
 
-	IRaffleDataContainerBase _0024AQd();
+	IRaffleDataContainerBase _0024CRd();
 
-	IJewelryPlanDataContainerBase _0024bQd();
+	IJewelryPlanDataContainerBase _0024dRd();
 
-	ITianDiZhanJiDataContainerBase _0024BQd();
+	ITianDiZhanJiDataContainerBase _0024DRd();
 
-	ITianDiJourneyDataContainerBase _0024cQd();
+	ITianDiJourneyDataContainerBase _0024eRd();
 
-	ITearlessGateDataContainerBase _0024CQd();
+	ITearlessGateDataContainerBase _0024ERd();
 
-	IDunHuangMuralDataContainerBase _0024dQd();
+	IDunHuangMuralDataContainerBase _0024fRd();
 
-	IFaBaoDataContainerBase _0024eQd();
+	IFaBaoDataContainerBase _0024gRd();
 
-	IYunShanDataContainerBase _0024EQd();
+	IYunShanDataContainerBase _0024GRd();
 
-	IBackFlowDataContainerBase _0024fQd();
+	IBackFlowDataContainerBase _0024hRd();
 
-	IFishDataContainerBase _0024DQd();
+	IFishDataContainerBase _0024FRd();
 
-	IProgressRewardDataContainerBase _0024FQd();
+	IProgressRewardDataContainerBase _0024HRd();
 
-	ICustomizedCharacterDataContainerBase _0024gQd();
+	ICustomizedCharacterDataContainerBase _0024iRd();
 
-	ISelfBuildSectDataContainerBase _0024GQd();
+	ISelfBuildSectDataContainerBase _0024IRd();
 
-	IPreviewLevelDataContainerBase _0024hQd();
+	IPreviewLevelDataContainerBase _0024jRd();
 
-	ISouShenDataContainerBase _0024HQd();
+	ISouShenDataContainerBase _0024JRd();
 
-	IAppointDataContainerBase _0024iQd();
+	IAppointDataContainerBase _0024kRd();
 
-	IXiyouDataContainerBase _0024IQd();
+	IXiyouDataContainerBase _0024KRd();
 
-	IEquipSeparatorDataContainerBase _0024jQd();
+	IEquipSeparatorDataContainerBase _0024lRd();
 
-	IStarShiftDataContainerBase _0024JQd();
+	IStarShiftDataContainerBase _0024LRd();
 
-	IRiftReviewDataContainerBase _0024kQd();
+	IRiftReviewDataContainerBase _0024mRd();
 
-	IJiuruCompanionDataContainerBase _0024KQd();
+	IJiuruCompanionDataContainerBase _0024MRd();
 
-	IULRBoxDataContainerBase _0024lQd();
+	IULRBoxDataContainerBase _0024nRd();
 
-	IFaBaoChallengeDataContainerBase _0024LQd();
+	IFaBaoChallengeDataContainerBase _0024NRd();
 
-	IEightDiagramDataContainerBase _0024mQd();
+	IEightDiagramDataContainerBase _0024oRd();
 
-	IAbyssReappearDataContainerBase _0024MQd();
+	IAbyssReappearDataContainerBase _0024ORd();
 
-	ICloudGalleryDataContainerBase _0024nQd();
+	ICloudGalleryDataContainerBase _0024pRd();
 
-	IFengShenDataContainerBase _0024NQd();
+	IFengShenDataContainerBase _0024PRd();
 
-	ICrosswordDataContainerBase _0024oQd();
+	ICrosswordDataContainerBase _0024qRd();
 
-	IHotSpringDataContainerBase _0024OQd();
+	IHotSpringDataContainerBase _0024QRd();
 
-	ISelectWishJewelryDataContainerBase _0024pQd();
+	ISelectWishJewelryDataContainerBase _0024rRd();
 
-	IGDTribulationDataContainerBase _0024PQd();
+	IGDTribulationDataContainerBase _0024RRd();
 
-	IRelicBattleDataContainerBase _0024qQd();
+	IRelicBattleDataContainerBase _0024sRd();
 
-	ICTriditionalStyleDataContainerBase _0024QQd();
+	ICTriditionalStyleDataContainerBase _0024SRd();
 
-	IBotGameDataContainerBase _0024rQd();
+	IBotGameDataContainerBase _0024tRd();
 
-	IVoteDataContainerBase _0024RQd();
+	IVoteDataContainerBase _0024TRd();
 
-	IJiuRuProDataContainerBase _0024sQd();
+	IJiuRuProDataContainerBase _0024uRd();
 
-	ICelebrityStoryDataContainerBase _0024SQd();
+	ICelebrityStoryDataContainerBase _0024URd();
 
-	IStorySummaryDataContainerBase _0024tQd();
+	IStorySummaryDataContainerBase _0024vRd();
 
-	IOldWorldClassicDataContainerBase _0024TQd();
+	IOldWorldClassicDataContainerBase _0024VRd();
 
-	IRedPointDataContainerBase _0024uQd();
+	IRedPointDataContainerBase _0024wRd();
 
-	ISimulationGameDataContainerBase _0024UQd();
+	ISimulationGameDataContainerBase _0024WRd();
 
-	IWuDaoCupDataContainerBase _0024vQd();
+	IWuDaoCupDataContainerBase _0024xRd();
 
-	ISixXuanXuDataContainerBase _0024VQd();
+	ISixXuanXuDataContainerBase _0024XRd();
 
-	ITaiWuXiShuaiDataContainerBase _0024wQd();
+	ITaiWuXiShuaiDataContainerBase _0024yRd();
+
+	IMajorBattleFieldDataContainerBase _0024zRd();
 }

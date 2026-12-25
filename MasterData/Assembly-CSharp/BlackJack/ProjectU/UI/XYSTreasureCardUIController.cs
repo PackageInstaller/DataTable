@@ -113,22 +113,22 @@ public class XYSTreasureCardUIController : UIControllerBase
 
 	public UIProcess CreateOrderBtnUpUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_orderBtnUIStateController, "UP", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_orderBtnUIStateController, "UP", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateOrderBtnDownUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_orderBtnUIStateController, "Down", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_orderBtnUIStateController, "Down", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(TreasureToggleType _1, List<XYSTreasureItem> _1, bool _1, XYSTreasureItem _1)
+	public void UpdateView(TreasureToggleType p1, List<XYSTreasureItem> p2, bool p3, XYSTreasureItem p4)
 	{
-		m_toggleType = _1;
-		m_treasureItemCache = _1;
-		m_currentTreasureItem = _1;
-		UpdateTreasureItemOrder(_1);
+		m_toggleType = p1;
+		m_treasureItemCache = p2;
+		m_currentTreasureItem = p4;
+		UpdateTreasureItemOrder(p3);
 		ToggleUpdate();
 		UpdateTreasureListUI();
 		SetTreasureDetailView();
@@ -173,7 +173,7 @@ public class XYSTreasureCardUIController : UIControllerBase
 		_ = m_currentTreasureItem.m_treasureItemConfigId;
 		foreach (XYSTreasureCardItemUIController treasureUIController in m_treasureUIControllers)
 		{
-			treasureUIController.SetSelectImage(_1: false);
+			treasureUIController.SetSelectImage(p1: false);
 		}
 		if (m_currentTreasureItem.m_treasureItemConfigId == 0)
 		{
@@ -220,7 +220,7 @@ public class XYSTreasureCardUIController : UIControllerBase
 		RepeatedField<int> unlockConds = m_currentTreasureItem.m_treasureConfig.UnlockConds;
 		if (unlockConds != null && unlockConds.Count >= 1)
 		{
-			string text = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardUnlockCondInfo(unlockConds.get_Item(0)).UnlockDescriptStrKey);
+			string text = ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardUnlockCondInfo(unlockConds.get_Item(0)).UnlockDescriptStrKey);
 			m_treasureUnlockText.text = text;
 		}
 		else
@@ -241,7 +241,7 @@ public class XYSTreasureCardUIController : UIControllerBase
 		UpdateQualityImageByRarity(m_currentTreasureItem.m_treasureConfig.Rarity);
 	}
 
-	private void UpdateTreasureItemOrder(bool _1)
+	private void UpdateTreasureItemOrder(bool p1)
 	{
 		m_treasureItemCache.Sort((XYSTreasureItem xYSTreasureItem, XYSTreasureItem xYSTreasureItem2) =>
 		{
@@ -249,7 +249,7 @@ public class XYSTreasureCardUIController : UIControllerBase
 			int num2 = 0;
 			num = ((xYSTreasureItem.m_isOwn != xYSTreasureItem2.m_isOwn) ? (xYSTreasureItem.m_isOwn ? (-2) : 2) : 0);
 			num2 = ((xYSTreasureItem.m_treasureItemConfigId > xYSTreasureItem2.m_treasureItemConfigId) ? (-1) : ((xYSTreasureItem.m_treasureItemConfigId < xYSTreasureItem2.m_treasureItemConfigId) ? 1 : 0));
-			num2 = (_1 ? num2 : (-num2));
+			num2 = (p1 ? num2 : (-num2));
 			return num2 + num;
 		});
 	}
@@ -264,9 +264,9 @@ public class XYSTreasureCardUIController : UIControllerBase
 		m_treasurePool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		XYSTreasureCardItemUIController ctrl = _1.GetComponent<XYSTreasureCardItemUIController>();
+		XYSTreasureCardItemUIController ctrl = p2.GetComponent<XYSTreasureCardItemUIController>();
 		ctrl.Init();
 		ctrl.m_treasureIconBtn.OnClick.RemoveAllListeners();
 		ctrl.m_treasureIconBtn.OnClick.AddListener(() =>
@@ -277,16 +277,16 @@ public class XYSTreasureCardUIController : UIControllerBase
 		m_treasureUIControllers.Add(ctrl);
 	}
 
-	private void SetSelectIcon(XYSTreasureCardItemUIController _1)
+	private void SetSelectIcon(XYSTreasureCardItemUIController p1)
 	{
 		foreach (XYSTreasureCardItemUIController treasureUIController in m_treasureUIControllers)
 		{
-			treasureUIController.SetSelectImage(_1: false);
+			treasureUIController.SetSelectImage(p1: false);
 		}
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.SetSelectImage(_1: true);
-			m_currentTreasureItem = _1.m_treasureItem;
+			p1.SetSelectImage(p1: true);
+			m_currentTreasureItem = p1.m_treasureItem;
 			m_treasureCardUITask.m_currentTreasureItem = m_currentTreasureItem;
 		}
 		else
@@ -296,18 +296,18 @@ public class XYSTreasureCardUIController : UIControllerBase
 		SetTreasureDetailView();
 	}
 
-	private void OnTreasureIconClick(UIControllerBase _1)
+	private void OnTreasureIconClick(UIControllerBase p1)
 	{
-		XYSTreasureCardItemUIController xYSTreasureCardItemUIController = _1 as XYSTreasureCardItemUIController;
+		XYSTreasureCardItemUIController xYSTreasureCardItemUIController = p1 as XYSTreasureCardItemUIController;
 		if (!(xYSTreasureCardItemUIController == null) && xYSTreasureCardItemUIController.m_treasureItem.m_treasureItemConfigId != 0 && m_currentTreasureItem.m_treasureItemConfigId != xYSTreasureCardItemUIController.m_treasureItem.m_treasureItemConfigId)
 		{
 			SetSelectIcon(xYSTreasureCardItemUIController);
 		}
 	}
 
-	private void OnTreasureIconNeedFill(UIControllerBase _1)
+	private void OnTreasureIconNeedFill(UIControllerBase p1)
 	{
-		XYSTreasureCardItemUIController xYSTreasureCardItemUIController = _1 as XYSTreasureCardItemUIController;
+		XYSTreasureCardItemUIController xYSTreasureCardItemUIController = p1 as XYSTreasureCardItemUIController;
 		if (xYSTreasureCardItemUIController == null)
 		{
 			Debug.LogError("法宝IconUIController不存在！");
@@ -326,7 +326,7 @@ public class XYSTreasureCardUIController : UIControllerBase
 		}
 		else
 		{
-			xYSTreasureCardItemUIController.SetEmptyItem(_1: false);
+			xYSTreasureCardItemUIController.SetEmptyItem(p1: false);
 		}
 	}
 
@@ -349,9 +349,9 @@ public class XYSTreasureCardUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateQualityImageByRarity(int _1)
+	private void UpdateQualityImageByRarity(int p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 1:
 			m_qualityUIStateController.SetToUIStateExtra("R");

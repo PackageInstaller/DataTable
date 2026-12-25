@@ -5887,6 +5887,270 @@
     "SignRestraint": -2
   },
   {
+    "ID": 203410,
+    "CastTargetFilterType": 1,
+    "InCurrentContextSkillAffectTargets": 1,
+    "IgnoreDead": true,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203411,
+    "CastTargetFilterType": 1,
+    "Compare2Target": [
+      3,
+      1,
+      10000
+    ],
+    "InCurrentContextSkillAffectTargets": 1,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203412,
+    "CastTargetFilterType": 1,
+    "Compare2Target": [
+      3,
+      1,
+      10000,
+      4
+    ],
+    "InCurrentContextSkillAffectTargets": 1,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203413,
+    "CastTargetFilterType": 1,
+    "SortProp": 9,
+    "SortOrder": 2,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203414,
+    "CastTargetFilterType": 1,
+    "ContainsBufCategory": [
+      203401,
+      1
+    ],
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203415,
+    "IsIncludeSelf": true,
+    "TargetIsSrcActorOfThisBuff": 1,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203416,
+    "CastTargetFilterType": 2,
+    "IsIncludeSelf": true,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203417,
+    "IsIncludeSelf": true,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203418,
+    "CastTargetFilterType": 1,
+    "InCurrentContextSkillExtraLogicAffectTargets": 1,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203419,
+    "CastTargetFilterType": 1,
+    "Compare2Target": [
+      3,
+      1,
+      10000,
+      4
+    ],
+    "UnContainBufID": 742034427,
+    "InCurrentContextSkillAffectTargets": 1,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203420,
+    "CastTargetFilterType": 1,
+    "ContainsBufCategory": [
+      203403,
+      1
+    ],
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203421,
+    "CastTargetFilterType": 1,
+    "TargetIsSrcActorOfThisBuff": 1,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203450,
+    "CastTargetFilterType": 4,
+    "ContainBufID": 742034200,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203451,
+    "CastTargetFilterType": 2,
+    "IsIncludeSelf": true,
+    "InCurrentContextSkillAffectTargets": 1,
+    "TargetIsSrcActorOfThisBuff": 1,
+    "IgnoreDead": true,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203452,
+    "CastTargetFilterType": 4,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_MySummons"
+    ],
+    "ContainBufID": 742034200,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203480,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_IncludeCharList"
+    ],
+    "CastTargetFilterTypeParamList": [
+      152073317
+    ],
+    "IsIncludeSelf": true,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203481,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_IncludeCharList"
+    ],
+    "CastTargetFilterTypeParamList": [
+      152073356
+    ],
+    "IsIncludeSelf": true,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203482,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_IncludeCharList"
+    ],
+    "CastTargetFilterTypeParamList": [
+      152073390
+    ],
+    "IsIncludeSelf": true,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203483,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_IncludeCharList"
+    ],
+    "CastTargetFilterTypeParamList": [
+      152073420
+    ],
+    "IsIncludeSelf": true,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203484,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_IncludeCharList"
+    ],
+    "CastTargetFilterTypeParamList": [
+      152133020
+    ],
+    "IsIncludeSelf": true,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203485,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_IncludeCharList"
+    ],
+    "CastTargetFilterTypeParamList": [
+      152133060
+    ],
+    "IsIncludeSelf": true,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203486,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_IncludeCharList"
+    ],
+    "CastTargetFilterTypeParamList": [
+      152133080
+    ],
+    "IsIncludeSelf": true,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203487,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_IncludeCharList"
+    ],
+    "CastTargetFilterTypeParamList": [
+      153010691
+    ],
+    "IsIncludeSelf": true,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203488,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_IncludeCharList"
+    ],
+    "CastTargetFilterTypeParamList": [
+      153010694
+    ],
+    "IsIncludeSelf": true,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203489,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_IncludeCharList"
+    ],
+    "CastTargetFilterTypeParamList": [
+      153010715
+    ],
+    "IsIncludeSelf": true,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203610,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_NotFriendly"
+    ],
+    "ContainsBufCategory": [
+      203601,
+      1
+    ],
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203620,
+    "IsIncludeSelf": true,
+    "ContainBufID": 742036231,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203621,
+    "CastTargetFilterType": 1,
+    "ContainsBufCategory": [
+      203608,
+      1
+    ],
+    "InCurrentContextSkillAffectTargets": 1,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 203622,
+    "CastTargetFilterType": 1,
+    "UnContainBufID": 742036054,
+    "SignRestraint": -2
+  },
+  {
     "ID": 241401,
     "CastTargetFilterType": 2,
     "ContainsBufCategory": [
@@ -11655,6 +11919,54 @@
     "SignRestraint": -2
   },
   {
+    "ID": 763208610,
+    "IsIncludeSelf": true,
+    "ContainBufID": 763208500,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763208611,
+    "IsIncludeSelf": true,
+    "ContainBufID": 763208501,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763208612,
+    "IsIncludeSelf": true,
+    "ContainBufID": 763208502,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763208613,
+    "IsIncludeSelf": true,
+    "ContainBufID": 763208503,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763208614,
+    "IsIncludeSelf": true,
+    "ContainBufID": 763208504,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763208830,
+    "CastTargetFilterType": 2,
+    "ContainBufID": 763208832,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763208831,
+    "ContainBufID": 763208503,
+    "SortProp": 10,
+    "SortOrder": 1,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763208832,
+    "ContainBufID": 763208503,
+    "SignRestraint": -2
+  },
+  {
     "ID": 763250060,
     "CastTargetFilterTypeList": [
       "BufTargetFilterTargetType_Facilitie"
@@ -11712,6 +12024,289 @@
     "CastTargetFilterTypeParamList": [
       1818
     ],
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250430,
+    "CastTargetFilterType": 2,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_AnySummons"
+    ],
+    "IsIncludeSelf": true,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250431,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_Friendly",
+      "BufTargetFilterTargetType_PlayerOrNPC"
+    ],
+    "IsIncludeSelf": true,
+    "ContainBufID": 763250950,
+    "UnContainBufID": 763250389,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250432,
+    "CastTargetFilterType": 1,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_NotFriendly",
+      "BufTargetFilterTargetType_PlayerOrNPC"
+    ],
+    "UnContainBufID": 763250389,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250433,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_Friendly"
+    ],
+    "IsIncludeSelf": true,
+    "CharPropCompare2Target": [
+      4,
+      1
+    ],
+    "ContainBufID": 763250950,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250434,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_Friendly",
+      "BufTargetFilterTargetType_PlayerOrNPC"
+    ],
+    "IsIncludeSelf": true,
+    "ContainBufID": 763250418,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250485,
+    "CastTargetFilterType": 1,
+    "ContainsBufCategory": [
+      2,
+      4,
+      1
+    ],
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250486,
+    "CastTargetFilterType": 1,
+    "ContainBufIDAndIsAttachBySelf": 763250474,
+    "IsCheckTargetBeAttackDamageFlag": true,
+    "TargetBeAttackDamageFlagCond": 32,
+    "TargetBeAttackDamageSkillSrc": 1,
+    "IgnoreDead": true,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250534,
+    "CastTargetFilterType": 2,
+    "IsIncludeSelf": true,
+    "UnContainBufID": 763250530,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250548,
+    "CastTargetFilterType": -1,
+    "TargetIsSrcActorOfThisBuff": 1,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250570,
+    "CastTargetFilterType": 2,
+    "IsIncludeSelf": true,
+    "ContainBufID": 763250554,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250571,
+    "CastTargetFilterType": 2,
+    "IsIncludeSelf": true,
+    "ContainBufID": 763250555,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250572,
+    "CastTargetFilterType": 2,
+    "IsIncludeSelf": true,
+    "ContainBufID": 763250556,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250573,
+    "CastTargetFilterType": 2,
+    "IsIncludeSelf": true,
+    "ContainBufID": 763250554,
+    "UnContainBufID": 763250389,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250574,
+    "CastTargetFilterType": 2,
+    "IsIncludeSelf": true,
+    "ContainBufID": 763250555,
+    "UnContainBufID": 763250389,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250575,
+    "CastTargetFilterType": 2,
+    "IsIncludeSelf": true,
+    "ContainBufID": 763250556,
+    "UnContainBufID": 763250389,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250576,
+    "CastTargetFilterType": 2,
+    "IsIncludeSelf": true,
+    "ContainBufID": 999999999,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250577,
+    "ContainBufID": 763250571,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250578,
+    "CastTargetFilterType": 1,
+    "UnContainsBufCategory": [
+      763250721,
+      1,
+      0
+    ],
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250579,
+    "CastTargetFilterType": 1,
+    "ContainBufID": 763250578,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250610,
+    "CastTargetFilterType": 1,
+    "UnContainBufID": 763250610,
+    "SortProp": 10,
+    "SortOrder": 1,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250631,
+    "CastTargetFilterType": 2,
+    "MoveType": 4,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250721,
+    "CastTargetFilterType": 1,
+    "ContainBufID": 763250721,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250726,
+    "CastTargetFilterType": 1,
+    "ContainBufID": 763250726,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250755,
+    "ContainBufID": 763250755,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250900,
+    "CastTargetFilterType": 2,
+    "ContainBufID": 763250900,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250901,
+    "CastTargetFilterType": 2,
+    "ContainBufID": 763250901,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250902,
+    "CastTargetFilterType": 2,
+    "ContainBufID": 763250902,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250903,
+    "CastTargetFilterType": 2,
+    "ContainBufID": 763250903,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250904,
+    "CastTargetFilterType": 2,
+    "ContainBufID": 763250904,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250905,
+    "CastTargetFilterType": 2,
+    "ContainBufID": 763250905,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250920,
+    "CastTargetFilterType": 2,
+    "IsIncludeSelf": true,
+    "ContainBufID": 763250554,
+    "UnContainBufID": 763250919,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250921,
+    "CastTargetFilterType": 2,
+    "IsIncludeSelf": true,
+    "ContainBufID": 763250555,
+    "UnContainBufID": 763250919,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250922,
+    "CastTargetFilterType": 2,
+    "IsIncludeSelf": true,
+    "ContainBufID": 763250556,
+    "UnContainBufID": 763250919,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250923,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_Friendly",
+      "BufTargetFilterTargetType_PlayerOrNPC"
+    ],
+    "IsIncludeSelf": true,
+    "ContainBufID": 763250934,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250924,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_Friendly",
+      "BufTargetFilterTargetType_PlayerOrNPC"
+    ],
+    "IsIncludeSelf": true,
+    "ActorSign": [
+      "ActorSign_Shadow"
+    ],
+    "IsActionInitiator": 1,
+    "SignRestraint": -2
+  },
+  {
+    "ID": 763250925,
+    "CastTargetFilterTypeList": [
+      "BufTargetFilterTargetType_Friendly",
+      "BufTargetFilterTargetType_PlayerOrNPC"
+    ],
+    "IsIncludeSelf": true,
+    "ContainBufID": 763250937,
     "SignRestraint": -2
   },
   {

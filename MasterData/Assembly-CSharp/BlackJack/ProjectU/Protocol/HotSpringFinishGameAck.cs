@@ -78,13 +78,13 @@ public sealed class HotSpringFinishGameAck : IMessage<HotSpringFinishGameAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public HotSpringFinishGameAck(HotSpringFinishGameAck _1)
+	public HotSpringFinishGameAck(HotSpringFinishGameAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		LevelId_ = _1.LevelId_;
-		Statistic_ = ((_1.Statistic_ != null) ? _1.Statistic_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		LevelId_ = p1.LevelId_;
+		Statistic_ = ((p1.Statistic_ != null) ? p1.Statistic_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class HotSpringFinishGameAck : IMessage<HotSpringFinishGameAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as HotSpringFinishGameAck);
+		return Equals(p1 as HotSpringFinishGameAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(HotSpringFinishGameAck _1)
+	public bool Equals(HotSpringFinishGameAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (!object.Equals(Statistic, _1.Statistic))
+		if (!object.Equals(Statistic, p1.Statistic))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class HotSpringFinishGameAck : IMessage<HotSpringFinishGameAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LevelId);
 		}
 		if (Statistic_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(Statistic);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(Statistic);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class HotSpringFinishGameAck : IMessage<HotSpringFinishGameAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(HotSpringFinishGameAck _1)
+	public void MergeFrom(HotSpringFinishGameAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.LevelId != 0)
+		if (p1.LevelId != 0)
 		{
-			LevelId = _1.LevelId;
+			LevelId = p1.LevelId;
 		}
-		if (_1.Statistic_ != null)
+		if (p1.Statistic_ != null)
 		{
 			if (Statistic_ == null)
 			{
 				Statistic_ = new ProHotSpringGameStatisticInfo();
 			}
-			Statistic.MergeFrom(_1.Statistic);
+			Statistic.MergeFrom(p1.Statistic);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 26u:
 				if (Statistic_ == null)
 				{
 					Statistic_ = new ProHotSpringGameStatisticInfo();
 				}
-				_1.ReadMessage(Statistic_);
+				p1.ReadMessage(Statistic_);
 				break;
 			}
 		}

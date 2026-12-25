@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class TaiWuXiShuaiDuelChooseUITask(string _1) : UITask(_1)
+public sealed class TaiWuXiShuaiDuelChooseUITask(string p1) : UITask(p1)
 {
 	private const int SlotCount = 3;
 
@@ -62,13 +62,13 @@ public sealed class TaiWuXiShuaiDuelChooseUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static TaiWuXiShuaiDuelChooseUITask StartUITask(int _1, List<long> _1, int _1, Action<List<long>> _1)
+	public static TaiWuXiShuaiDuelChooseUITask StartUITask(int p1, List<long> p2, int p3, Action<List<long>> p4)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(TaiWuXiShuaiDuelChooseUITask).Name);
-		uIIntentCustom.SetParam("EntryId", _1);
-		uIIntentCustom.SetParam("SelectedCricketUids", (_1 == null) ? new List<long>() : new List<long>(_1));
-		uIIntentCustom.SetParam("ActiveSlot", _1);
-		uIIntentCustom.SetParam("ActionOnMounted", _1);
+		uIIntentCustom.SetParam("EntryId", p1);
+		uIIntentCustom.SetParam("SelectedCricketUids", (p2 == null) ? new List<long>() : new List<long>(p2));
+		uIIntentCustom.SetParam("ActiveSlot", p3);
+		uIIntentCustom.SetParam("ActionOnMounted", p4);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as TaiWuXiShuaiDuelChooseUITask;
 	}
 
@@ -131,32 +131,32 @@ public sealed class TaiWuXiShuaiDuelChooseUITask(string _1) : UITask(_1)
 		base.ClearContextOnPause();
 	}
 
-	private void OnSlotClick(int _1)
+	private void OnSlotClick(int p1)
 	{
-		if (_1 >= 0 && _1 < 3)
+		if (p1 >= 0 && p1 < 3)
 		{
-			m_activeSlot = _1;
+			m_activeSlot = p1;
 			RefreshController();
 		}
 	}
 
-	private void OnCricketPreview(long _1)
+	private void OnCricketPreview(long p1)
 	{
-		if (ContainsCricket(_1))
+		if (ContainsCricket(p1))
 		{
-			int num = m_selectedCricketUids.IndexOf(_1);
+			int num = m_selectedCricketUids.IndexOf(p1);
 			if (num >= 0 && num != m_activeSlot)
 			{
 				m_selectedCricketUids.set_Item(num, m_selectedCricketUids.get_Item(m_activeSlot));
 			}
-			m_selectedCricketUids.set_Item(m_activeSlot, _1);
+			m_selectedCricketUids.set_Item(m_activeSlot, p1);
 			RefreshController();
 		}
 	}
 
 	private void OnMount()
 	{
-		if (m_selectedCricketUids.Any((long num) => !ContainsCricket(num)))
+		if (m_selectedCricketUids.Any((long p1) => !ContainsCricket(p1)))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_TaiWuXiShuaiMsg34);
 			return;
@@ -165,11 +165,11 @@ public sealed class TaiWuXiShuaiDuelChooseUITask(string _1) : UITask(_1)
 		Close();
 	}
 
-	private void OnShowDetail(TaiWuXiShuaiCricketInfo _1, GameObject _1)
+	private void OnShowDetail(TaiWuXiShuaiCricketInfo p1, GameObject p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			TaiWuXiShuaiDescUITask.StartUITask(_1, _1);
+			TaiWuXiShuaiDescUITask.StartUITask(p1, p2);
 		}
 	}
 
@@ -185,13 +185,13 @@ public sealed class TaiWuXiShuaiDuelChooseUITask(string _1) : UITask(_1)
 
 	private void RefreshCricketData()
 	{
-		m_entryInfo = GameStaticVar.gamePlayer._0024afe(m_entryId);
+		m_entryInfo = GameStaticVar.gamePlayer._0024Ige(m_entryId);
 		m_availableCrickets.Clear();
 		if (m_entryInfo?.CricketInfos != null)
 		{
-			m_availableCrickets.AddRange(from taiWuXiShuaiCricketInfo in m_entryInfo.CricketInfos.Values
-				orderby taiWuXiShuaiCricketInfo.Grade descending, taiWuXiShuaiCricketInfo.CricketUid
-				select taiWuXiShuaiCricketInfo);
+			m_availableCrickets.AddRange(from p1 in m_entryInfo.CricketInfos.Values
+				orderby p1.Grade descending, p1.CricketUid
+				select p1);
 		}
 	}
 
@@ -210,11 +210,11 @@ public sealed class TaiWuXiShuaiDuelChooseUITask(string _1) : UITask(_1)
 		return m_selectedCricketCache;
 	}
 
-	private bool ContainsCricket(long _1)
+	private bool ContainsCricket(long p1)
 	{
 		if (m_entryInfo?.CricketInfos != null)
 		{
-			return m_entryInfo.CricketInfos.ContainsKey(_1);
+			return m_entryInfo.CricketInfos.ContainsKey(p1);
 		}
 		return false;
 	}

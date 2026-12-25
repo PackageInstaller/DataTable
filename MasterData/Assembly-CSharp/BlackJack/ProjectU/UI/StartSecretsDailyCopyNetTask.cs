@@ -19,11 +19,11 @@ public class StartSecretsDailyCopyNetTask : ProjectUNetWorkTansactionTask
 
 	public int id => m_id;
 
-	public StartSecretsDailyCopyNetTask(SecretsCopyType _1, int _1, int _1)
+	public StartSecretsDailyCopyNetTask(SecretsCopyType p1, int p2, int p3)
 	{
-		m_copyType = _1;
-		m_sectionId = _1;
-		m_entrustId = _1;
+		m_copyType = p1;
+		m_sectionId = p2;
+		m_entrustId = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -54,11 +54,11 @@ public class StartSecretsDailyCopyNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnSecretsDailyCopyStartAck(int _1, SecretsCopyType _1, int _1)
+	private void OnSecretsDailyCopyStartAck(int p1, SecretsCopyType p2, int p3)
 	{
-		m_result = _1;
-		m_copyType = _1;
-		m_id = _1;
+		m_result = p1;
+		m_copyType = p2;
+		m_id = p3;
 		OnTransactionComplete();
 	}
 }

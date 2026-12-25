@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IClientGameSessionController
 {
-	GameSessionControllerInfo _0024cjd();
+	GameSessionControllerInfo _0024ekd();
 
-	void _0024Cjd();
+	void _0024Ekd();
 
-	void _0024djd(IRawBattleCommand _1);
+	void _0024fkd(IRawBattleCommand p1);
 
-	int _0024Djd();
+	int _0024Fkd();
 
-	void _0024ejd(IBattleCommand _1);
+	void _0024gkd(IBattleCommand p1);
 
-	void _0024Ejd(IEnumerable<IBattleCommand> _1);
+	void _0024Gkd(IEnumerable<IBattleCommand> p1);
 }

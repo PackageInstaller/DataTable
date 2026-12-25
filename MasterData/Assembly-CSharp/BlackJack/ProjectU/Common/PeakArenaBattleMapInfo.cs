@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaBattleMapInfo
 {
 	[CompilerGenerated]
-	private int _0024HnA;
+	private int _0024ANA;
 
 	[CompilerGenerated]
-	private int _0024inA;
+	private int _0024bNA;
 
 	[CompilerGenerated]
-	private int _0024InA;
+	private int _0024BNA;
 
 	public int MapId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024HnA;
+			return _0024ANA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HnA = value;
+			_0024ANA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class PeakArenaBattleMapInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024inA;
+			return _0024bNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024inA = value;
+			_0024bNA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class PeakArenaBattleMapInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024InA;
+			return _0024BNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024InA = value;
+			_0024BNA = value;
 		}
 	}
 }

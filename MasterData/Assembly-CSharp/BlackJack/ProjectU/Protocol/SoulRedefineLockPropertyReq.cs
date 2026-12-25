@@ -61,12 +61,12 @@ public sealed class SoulRedefineLockPropertyReq : IMessage<SoulRedefineLockPrope
 	}
 
 	[DebuggerNonUserCode]
-	public SoulRedefineLockPropertyReq(SoulRedefineLockPropertyReq _1)
+	public SoulRedefineLockPropertyReq(SoulRedefineLockPropertyReq p1)
 		: this()
 	{
-		SoulStoneInsId_ = _1.SoulStoneInsId_;
-		LockPropertyId_ = _1.LockPropertyId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SoulStoneInsId_ = p1.SoulStoneInsId_;
+		LockPropertyId_ = p1.LockPropertyId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class SoulRedefineLockPropertyReq : IMessage<SoulRedefineLockPrope
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SoulRedefineLockPropertyReq);
+		return Equals(p1 as SoulRedefineLockPropertyReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SoulRedefineLockPropertyReq _1)
+	public bool Equals(SoulRedefineLockPropertyReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SoulStoneInsId != _1.SoulStoneInsId)
+		if (SoulStoneInsId != p1.SoulStoneInsId)
 		{
 			return false;
 		}
-		if (LockPropertyId != _1.LockPropertyId)
+		if (LockPropertyId != p1.LockPropertyId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class SoulRedefineLockPropertyReq : IMessage<SoulRedefineLockPrope
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SoulStoneInsId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt64(SoulStoneInsId);
+			p1.WriteRawTag(8);
+			p1.WriteInt64(SoulStoneInsId);
 		}
 		if (LockPropertyId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LockPropertyId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LockPropertyId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class SoulRedefineLockPropertyReq : IMessage<SoulRedefineLockPrope
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SoulRedefineLockPropertyReq _1)
+	public void MergeFrom(SoulRedefineLockPropertyReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SoulStoneInsId != 0L)
+			if (p1.SoulStoneInsId != 0L)
 			{
-				SoulStoneInsId = _1.SoulStoneInsId;
+				SoulStoneInsId = p1.SoulStoneInsId;
 			}
-			if (_1.LockPropertyId != 0)
+			if (p1.LockPropertyId != 0)
 			{
-				LockPropertyId = _1.LockPropertyId;
+				LockPropertyId = p1.LockPropertyId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SoulStoneInsId = _1.ReadInt64();
+				SoulStoneInsId = p1.ReadInt64();
 				break;
 			case 16u:
-				LockPropertyId = _1.ReadInt32();
+				LockPropertyId = p1.ReadInt32();
 				break;
 			}
 		}

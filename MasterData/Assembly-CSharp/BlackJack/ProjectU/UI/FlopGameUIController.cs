@@ -208,23 +208,23 @@ public class FlopGameUIController : UIControllerBase
 
 	public RewardToastUIManager RewardToastUIManager => m_rewardToastUIManager;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void SetContext(FlopGameContext _1)
+	public void SetContext(FlopGameContext p1)
 	{
 		foreach (FlopGameGridUIController item in m_gridCtrlLst)
 		{
-			item.SetContext(_1);
+			item.SetContext(p1);
 		}
-		m_context = _1;
+		m_context = p1;
 	}
 
-	public void UpdatePanel(FlopGameContext _1)
+	public void UpdatePanel(FlopGameContext p1)
 	{
-		m_context = _1;
+		m_context = p1;
 		UpdateTitle();
 		UpdateGridInfo();
 		UpdateBagInfo();
@@ -232,7 +232,7 @@ public class FlopGameUIController : UIControllerBase
 		UpdateButtons();
 		UpdateBg();
 		UpdateSkipState();
-		m_fatigueAni.SetActiveSafely(_1: false);
+		m_fatigueAni.SetActiveSafely(p2: false);
 	}
 
 	public void ClearItem()
@@ -243,47 +243,47 @@ public class FlopGameUIController : UIControllerBase
 		}
 	}
 
-	public void GetGridByGridInfo(Grid2D _1, out FlopGameGridItemUIBaseController _1, out FlopGameActorController _1)
+	public void GetGridByGridInfo(Grid2D p1, out FlopGameGridItemUIBaseController p2, out FlopGameActorController p3)
 	{
 		FlopGameGridUIController curGridCtrl = GetCurGridCtrl();
 		if ((bool)curGridCtrl)
 		{
-			curGridCtrl.GetGridByGridInfo(_1, out _1, out _1);
+			curGridCtrl.GetGridByGridInfo(p1, out p2, out p3);
 			return;
 		}
-		_1 = null;
-		_1 = null;
+		p2 = null;
+		p3 = null;
 	}
 
-	public void ShowClearAni(Action _1, List<BagItem> _1)
+	public void ShowClearAni(Action p1, List<BagItem> p2)
 	{
 		LockUITask.ShowLockUI(LockUIType.GameLock);
-		ShowClearReward(_1);
+		ShowClearReward(p2);
 		CommonUIStateController doorAni = m_itemDoorAni;
 		if (!m_context.IsNor())
 		{
 			doorAni = m_itemDoorOriginAni;
 		}
-		doorAni.SetToUIStateExtra((_1.Count == 0) ? "Show" : "ShowReward", _1: false, _1: true, delegate
+		doorAni.SetToUIStateExtra((p2.Count == 0) ? "Show" : "ShowReward", p2: false, p3: true, (bool flag) =>
 		{
 			LockUITask.HideLockUI();
-			doorAni.SetActiveSafely(_1: false);
-			if (_1 != null)
+			doorAni.SetActiveSafely(p2: false);
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
-			_1 = null;
+			p1 = null;
 		});
 	}
 
-	private void ShowClearReward(List<BagItem> _1)
+	private void ShowClearReward(List<BagItem> p1)
 	{
-		m_reward.SetActiveSafely(_1: true);
-		m_rewardOrange.SetActiveSafely(_1: true);
-		if (_1.Count == 0)
+		m_reward.SetActiveSafely(p2: true);
+		m_rewardOrange.SetActiveSafely(p2: true);
+		if (p1.Count == 0)
 		{
-			m_reward.SetActiveSafely(_1: false);
-			m_rewardOrange.SetActiveSafely(_1: false);
+			m_reward.SetActiveSafely(p2: false);
+			m_rewardOrange.SetActiveSafely(p2: false);
 			return;
 		}
 		m_rewardPool.Setup(m_rewardItem, m_reward);
@@ -292,10 +292,10 @@ public class FlopGameUIController : UIControllerBase
 			m_rewardPool.Setup(m_rewardItemOrange, m_rewardOrange);
 		}
 		m_rewardPool.Deactive();
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p1)
 		{
-			bool _2 = false;
-			m_rewardPool.Allocate(out _2).ShowItem(item);
+			bool p2 = false;
+			m_rewardPool.Allocate(out p2).ShowItem(item);
 		}
 	}
 
@@ -314,30 +314,30 @@ public class FlopGameUIController : UIControllerBase
 		}
 	}
 
-	public void SetAllMonsterActorSelect(bool _1, ConfigDataTearlessGateItemInfo _1)
+	public void SetAllMonsterActorSelect(bool p1, ConfigDataTearlessGateItemInfo p2)
 	{
 		FlopGameGridUIController curGridCtrl = GetCurGridCtrl();
 		if (curGridCtrl != null)
 		{
-			curGridCtrl.SetAllMonsterActorSelect(_1, _1);
+			curGridCtrl.SetAllMonsterActorSelect(p1, p2);
 		}
 	}
 
-	public void SetGridChoose(bool _1, Grid2D _1, ConfigDataTearlessGateItemInfo _1)
+	public void SetGridChoose(bool p1, Grid2D p2, ConfigDataTearlessGateItemInfo p3)
 	{
 		FlopGameGridUIController curGridCtrl = GetCurGridCtrl();
 		if (curGridCtrl != null)
 		{
-			curGridCtrl.SetGridChoose(_1, _1, _1);
+			curGridCtrl.SetGridChoose(p1, p2, p3);
 		}
 	}
 
-	public void SetAllMonsterSignRestraint(ActorSign _1)
+	public void SetAllMonsterSignRestraint(ActorSign p1)
 	{
 		FlopGameGridUIController curGridCtrl = GetCurGridCtrl();
 		if ((bool)curGridCtrl)
 		{
-			curGridCtrl.SetAllMonsterSignRestraint(_1);
+			curGridCtrl.SetAllMonsterSignRestraint(p1);
 		}
 	}
 
@@ -358,13 +358,13 @@ public class FlopGameUIController : UIControllerBase
 		return null;
 	}
 
-	public void UpdateCurrencyCtrl(bool _1 = false)
+	public void UpdateCurrencyCtrl(bool p1 = false)
 	{
 		List<int> list = new List<int>();
-		int item = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_TearlessGateFishCoin);
+		int item = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_TearlessGateFishCoin);
 		list.Add(item);
 		m_itemCtrl.RefreshItems(list);
-		if (_1)
+		if (p1)
 		{
 			m_currencyTextNum.SetToUIStateExtra("Show");
 		}
@@ -375,31 +375,31 @@ public class FlopGameUIController : UIControllerBase
 		ConfigDataTearlessGateGameInfo confTearlessGateGameInfo = m_context.ConfTearlessGateGameInfo;
 		m_storeButton.SetActiveSafely(confTearlessGateGameInfo?.OpenLevelShop ?? false);
 		m_missionButton.SetActiveSafely(!m_context.IsNor());
-		bool flag = m_context.IsNor();
-		SetBtnState(m_rewardButton, flag);
-		SetBtnState(m_teamButton, flag);
-		SetBtnState(m_storeButton, flag);
-		SetBtnState(m_endButton, flag);
-		SetBtnState(m_missionButton, flag);
+		bool p = m_context.IsNor();
+		SetBtnState(m_rewardButton, p);
+		SetBtnState(m_teamButton, p);
+		SetBtnState(m_storeButton, p);
+		SetBtnState(m_endButton, p);
+		SetBtnState(m_missionButton, p);
 	}
 
-	private void SetBtnState(Button _1, bool _1)
+	private void SetBtnState(Button p1, bool p2)
 	{
-		CommonUIStateController component = _1.GetComponent<CommonUIStateController>();
-		if (_1.gameObject.activeSelf && component != null)
+		CommonUIStateController component = p1.GetComponent<CommonUIStateController>();
+		if (p1.gameObject.activeSelf && component != null)
 		{
-			component.SetToUIStateExtra(_1 ? "1.0" : "2.0");
+			component.SetToUIStateExtra(p2 ? "1.0" : "2.0");
 		}
 	}
 
-	public void ShowEffTipCtrl(BagItem _1)
+	public void ShowEffTipCtrl(BagItem p1)
 	{
-		m_effectTipCtrl.ShowView(_1);
+		m_effectTipCtrl.ShowView(p1);
 	}
 
-	public void ShowFaBaoTipCtrl(ConfigDataTearlessGateFaBaoFacultyInfo _1)
+	public void ShowFaBaoTipCtrl(ConfigDataTearlessGateFaBaoFacultyInfo p1)
 	{
-		m_effectTipCtrl.ShowView(_1);
+		m_effectTipCtrl.ShowView(p1);
 	}
 
 	public void HideEffTipCtrl()
@@ -408,9 +408,9 @@ public class FlopGameUIController : UIControllerBase
 		HideBufTip();
 	}
 
-	public void ShowBufTip(BagItem _1)
+	public void ShowBufTip(BagItem p1)
 	{
-		m_itemBufCtrl.ShowView(_1);
+		m_itemBufCtrl.ShowView(p1);
 	}
 
 	public void HideBufTip()
@@ -418,20 +418,20 @@ public class FlopGameUIController : UIControllerBase
 		m_itemBufCtrl.HideView();
 	}
 
-	public void ShowFatigueAni(int _1, Action _1 = null)
+	public void ShowFatigueAni(int p1, Action p2 = null)
 	{
-		m_fatigueAni.SetToUIStateExtra((_1 > 0) ? "ShowGreen" : "ShowRed", _1: false, _1: true, delegate
+		m_fatigueAni.SetToUIStateExtra((p1 > 0) ? "ShowGreen" : "ShowRed", p2: false, p3: true, (bool flag) =>
 		{
 			UpdateTitle();
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
-		m_fatigueChgTxt.text = ((_1 > 0) ? ("+" + _1) : _1.ToString());
-		float num = (float)m_context.m_gateGameInfo.FatigueValue / (float)m_context.m_gateGameInfo.MaxFatigueValue;
+		m_fatigueChgTxt.text = ((p1 > 0) ? ("+" + p1) : p1.ToString());
+		float p3 = (float)m_context.m_gateGameInfo.FatigueValue / (float)m_context.m_gateGameInfo.MaxFatigueValue;
 		StopAllCoroutines();
-		StartCoroutine(UIUtility.AddProgressBar(m_fatigueValueImg, m_fatigueValueImg.fillAmount, num, 0, 0.2f, UpdateTitle));
+		StartCoroutine(UIUtility.AddProgressBar(m_fatigueValueImg, m_fatigueValueImg.fillAmount, p3, 0, 0.2f, UpdateTitle));
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -443,14 +443,14 @@ public class FlopGameUIController : UIControllerBase
 		AddGridCtrl(m_44Group, 4, 4);
 		AddGridCtrl(m_54Group, 5, 4);
 		AddGridCtrl(m_66Group, 6, 6);
-		m_prefab.SetActiveSafely(_1: true);
-		m_item.SetActiveSafely(_1: false);
-		m_item2.SetActiveSafely(_1: false);
-		m_itemDoor.SetActiveSafely(_1: false);
-		m_itemDoorRed.SetActiveSafely(_1: false);
-		m_itemDoorOrange.SetActiveSafely(_1: false);
-		m_itemDoorAni.SetActiveSafely(_1: false);
-		m_itemDoorOriginAni.SetActiveSafely(_1: false);
+		m_prefab.SetActiveSafely(p2: true);
+		m_item.SetActiveSafely(p2: false);
+		m_item2.SetActiveSafely(p2: false);
+		m_itemDoor.SetActiveSafely(p2: false);
+		m_itemDoorRed.SetActiveSafely(p2: false);
+		m_itemDoorOrange.SetActiveSafely(p2: false);
+		m_itemDoorAni.SetActiveSafely(p2: false);
+		m_itemDoorOriginAni.SetActiveSafely(p2: false);
 		m_bagCtrl = GameObjectUtility.AddControllerToGameObject<FlopGameLeftBagUIController>(m_leftGroup);
 		m_bagCtrl.EventOnLongClick = OnLongClick;
 		m_bagCtrl.EventOnItemClick = OnItemClick;
@@ -463,10 +463,10 @@ public class FlopGameUIController : UIControllerBase
 		m_effectTipCtrl = GameObjectUtility.AddControllerToGameObject<FlopGameItemEffectTipUIController>(m_tipLong.gameObject);
 		m_effectTipCtrl.EventOnBuffClick += EffectTipCtrlOnEventOnBuffClick;
 		m_itemBufCtrl = GameObjectUtility.AddControllerToGameObject<FlopGameItemBuffUIController>(m_tipBuff.gameObject);
-		m_itemTipCtrl.SetActiveSafely(_1: false);
-		m_effectTipCtrl.SetActiveSafely(_1: false);
-		m_tipBuff.SetActiveSafely(_1: false);
-		m_faBaoItemTipCtrl.SetActiveSafely(_1: false);
+		m_itemTipCtrl.SetActiveSafely(p2: false);
+		m_effectTipCtrl.SetActiveSafely(p2: false);
+		m_tipBuff.SetActiveSafely(p2: false);
+		m_faBaoItemTipCtrl.SetActiveSafely(p2: false);
 		m_itemCtrl = GameObjectUtility.AddControllerToGameObject<CommonCurrencyItemsUIController>(m_playerCurrency);
 		m_rewardToastUIManager = RewardToastUIManager.Create(m_detailPanel.transform, "RewardToastUIManager");
 		m_rewardToastUIManager.transform.SetSiblingIndex(m_main.transform.GetSiblingIndex() + 1);
@@ -475,26 +475,26 @@ public class FlopGameUIController : UIControllerBase
 		m_backBtn.onClick.AddListener(HideFatigueDesc);
 		m_explainButton.onClick.AddListener(() =>
 		{
-			GameFunctionType gameFunctionType = GameFunctionType.GameFunctionType_TearlessGateContent;
+			GameFunctionType p = GameFunctionType.GameFunctionType_TearlessGateContent;
 			if (m_context.m_gateGameInfo.GameConfId == 2)
 			{
-				gameFunctionType = GameFunctionType.GameFunctionType_TearlessGateContent2;
+				p = GameFunctionType.GameFunctionType_TearlessGateContent2;
 			}
-			FunctionDescUITask.StartTask(gameFunctionType);
+			FunctionDescUITask.StartTask(p);
 		});
-		m_tipFatigueV.SetActiveSafely(_1: false);
+		m_tipFatigueV.SetActiveSafely(p2: false);
 		m_rewardPool.Setup(m_rewardItem, m_reward);
 		m_clickAreaButton.onClick.AddListener(OnSkipClick);
 	}
 
-	private void AddGridCtrl(GameObject _1, int _1, int _1)
+	private void AddGridCtrl(GameObject p1, int p2, int p3)
 	{
-		FlopGameGridUIController flopGameGridUIController = GameObjectUtility.AddControllerToGameObject<FlopGameGridUIController>(_1);
-		flopGameGridUIController.Init(m_item.gameObject, m_item2.gameObject, m_itemDoor.gameObject, m_itemDoorRed.gameObject, m_itemDoorOrange.gameObject, m_itemDummy, _1, _1);
+		FlopGameGridUIController flopGameGridUIController = GameObjectUtility.AddControllerToGameObject<FlopGameGridUIController>(p1);
+		flopGameGridUIController.Init(m_item.gameObject, m_item2.gameObject, m_itemDoor.gameObject, m_itemDoorRed.gameObject, m_itemDoorOrange.gameObject, m_itemDummy, p2, p3);
 		m_gridCtrlLst.Add(flopGameGridUIController);
 	}
 
-	private void EffectTipCtrlOnEventOnBuffClick(BagItem _1)
+	private void EffectTipCtrlOnEventOnBuffClick(BagItem p1)
 	{
 		if (m_itemBufCtrl.gameObject.activeSelf)
 		{
@@ -502,42 +502,42 @@ public class FlopGameUIController : UIControllerBase
 		}
 		else
 		{
-			m_itemBufCtrl.ShowView(_1);
+			m_itemBufCtrl.ShowView(p1);
 		}
 	}
 
-	private void OnItemClick(FlopGameLeftBagItemUIController _1)
+	private void OnItemClick(FlopGameLeftBagItemUIController p1)
 	{
 		if (EventOnItemClick != null)
 		{
-			EventOnItemClick(_1);
+			EventOnItemClick(p1);
 		}
 	}
 
-	private void OnFaBaoItemClick(FlopGameLeftFaBaoItemUIController _1)
+	private void OnFaBaoItemClick(FlopGameLeftFaBaoItemUIController p1)
 	{
 		if (EventOnFaBaoItemClick != null)
 		{
-			EventOnFaBaoItemClick(_1);
+			EventOnFaBaoItemClick(p1);
 		}
 	}
 
-	private void OnLongClick(BagItem _1)
+	private void OnLongClick(BagItem p1)
 	{
-		m_itemTipCtrl.ShowView(_1);
+		m_itemTipCtrl.ShowView(p1);
 	}
 
-	private void OnItemLongEnd(BagItem _1)
+	private void OnItemLongEnd(BagItem p1)
 	{
 		m_itemTipCtrl.Hide();
 	}
 
-	private void OnFaBaoLongClick(ConfigDataTearlessGateFaBaoFacultyInfo _1)
+	private void OnFaBaoLongClick(ConfigDataTearlessGateFaBaoFacultyInfo p1)
 	{
-		m_faBaoItemTipCtrl.ShowView(_1);
+		m_faBaoItemTipCtrl.ShowView(p1);
 	}
 
-	private void OnFaBaoLongEnd(ConfigDataTearlessGateFaBaoFacultyInfo _1)
+	private void OnFaBaoLongEnd(ConfigDataTearlessGateFaBaoFacultyInfo p1)
 	{
 		m_faBaoItemTipCtrl.Hide();
 	}
@@ -550,13 +550,13 @@ public class FlopGameUIController : UIControllerBase
 			return;
 		}
 		ConfigDataTearlessGateLevelInfo configDataTearlessGateLevelInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateLevelInfo(m_context.m_levelInfo.LevelConfId);
-		m_textLayerNum.text = ConfigDataUtils._0024MGb(configDataTearlessGateLevelInfo.NameStrKey);
+		m_textLayerNum.text = ConfigDataUtils._0024Shb(configDataTearlessGateLevelInfo.NameStrKey);
 		m_fatigueValueNun.text = m_context.m_gateGameInfo.FatigueValue + "/" + m_context.m_gateGameInfo.MaxFatigueValue;
 		m_fatigueValueImg.fillAmount = (float)m_context.m_gateGameInfo.FatigueValue / (float)m_context.m_gateGameInfo.MaxFatigueValue;
-		m_fatigueValueImg.color = ((m_context.m_gateGameInfo.FatigueValue <= ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_TearlessGateFatigueValueChg)) ? m_redColor : Color.yellow);
+		m_fatigueValueImg.color = ((m_context.m_gateGameInfo.FatigueValue <= ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_TearlessGateFatigueValueChg)) ? m_redColor : Color.yellow);
 		if (m_context.m_gateGameInfo != null && m_context.m_gateGameInfo.StatInfo != null)
 		{
-			int num = m_context.m_gateGameInfo.StatInfo._0024QMb(TearlessGateStatType.AddItem, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateWeeklyPoint));
+			int num = m_context.m_gateGameInfo.StatInfo._0024Wnb(TearlessGateStatType.AddItem, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateWeeklyPoint));
 			m_pointNumText.text = num.ToString();
 		}
 		else
@@ -569,12 +569,12 @@ public class FlopGameUIController : UIControllerBase
 	{
 		if (m_bgObj == null)
 		{
-			string text = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/DoorWithoutTearPrefab_ABS/DoorWithBGImage1.0Prefab.prefab";
+			string p = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/DoorWithoutTearPrefab_ABS/DoorWithBGImage1.0Prefab.prefab";
 			if (m_context.m_gateGameInfo.GameConfId == 2)
 			{
-				text = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/DoorWithoutTearPrefab_ABS/DoorWithBGImage2.0Prefab.prefab";
+				p = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/DoorWithoutTearPrefab_ABS/DoorWithBGImage2.0Prefab.prefab";
 			}
-			GameObject asset = AssetUtility.GetAsset<GameObject>(text);
+			GameObject asset = AssetUtility.GetAsset<GameObject>(p);
 			m_bgObj = GameObjectUtility.CreateObject(asset, m_bGImageDummy.transform);
 		}
 		if (m_context.ConfTearlessGateLevelInfo != null && !string.IsNullOrEmpty(m_context.ConfTearlessGateLevelInfo.Bg))
@@ -612,7 +612,7 @@ public class FlopGameUIController : UIControllerBase
 		{
 			if (item.Value.Group == fatigueRuleGroup && item.Value.FatigueValue == m_context.m_gateGameInfo.FatigueValue)
 			{
-				text = ConfigDataUtils._0024MGb(item.Value.DescStrKey);
+				text = ConfigDataUtils._0024Shb(item.Value.DescStrKey);
 				break;
 			}
 		}

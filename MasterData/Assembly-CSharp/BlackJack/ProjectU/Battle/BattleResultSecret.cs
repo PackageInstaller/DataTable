@@ -19,14 +19,14 @@ public abstract class BattleResultSecret : BattleResultLocal
 
 	protected override bool IsLevelCompleted()
 	{
-		return GameStaticVar.gamePlayer._0024YXD(secretsType, m_sectionId);
+		return GameStaticVar.gamePlayer._0024AzD(secretsType, m_sectionId);
 	}
 
 	protected override void OnInit()
 	{
-		m_sectionId = GameStaticVar.gamePlayer._0024IJd(0);
-		m_battleSceneId = GameStaticVar.gamePlayer._0024IJd(1);
-		m_entrustId = GameStaticVar.gamePlayer._0024IJd(2);
+		m_sectionId = GameStaticVar.gamePlayer._0024KKd(0);
+		m_battleSceneId = GameStaticVar.gamePlayer._0024KKd(1);
+		m_entrustId = GameStaticVar.gamePlayer._0024KKd(2);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -48,9 +48,9 @@ public abstract class BattleResultSecret : BattleResultLocal
 		return true;
 	}
 
-	protected virtual void OnNetTaskEnd(Task _1)
+	protected virtual void OnNetTaskEnd(Task p1)
 	{
-		StartSecretsDailyCopyNetTask startSecretsDailyCopyNetTask = _1 as StartSecretsDailyCopyNetTask;
+		StartSecretsDailyCopyNetTask startSecretsDailyCopyNetTask = p1 as StartSecretsDailyCopyNetTask;
 		HandleRestartBattleNetTask(startSecretsDailyCopyNetTask.IsNetworkError, startSecretsDailyCopyNetTask.Result);
 	}
 }

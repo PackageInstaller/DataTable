@@ -26,56 +26,56 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 
 	public event Action OnEndAction;
 
-	private void SetUIState(NotificationMessage _1)
+	private void SetUIState(NotificationMessage p1)
 	{
-		NotificationMessageType messageType = _1.MessageType;
-		string text = "ChallengeMission";
+		NotificationMessageType messageType = p1.MessageType;
+		string p2 = "ChallengeMission";
 		switch (messageType)
 		{
 		case NotificationMessageType.NotificationMessageType_ChallengeMissionComplete:
-			text = "ChallengeMission";
+			p2 = "ChallengeMission";
 			break;
 		case NotificationMessageType.NotificationMessageType_ArenaChallengeMissionComplete:
-			text = "ArenaChallengeMission";
+			p2 = "ArenaChallengeMission";
 			break;
 		case NotificationMessageType.NotificationMessageType_AchievementMissionComplete:
-			text = "Achievement";
+			p2 = "Achievement";
 			break;
 		case NotificationMessageType.NotificationMessageType_CliqueMissionComplete:
-			text = "CliqueMission";
+			p2 = "CliqueMission";
 			break;
 		case NotificationMessageType.NotificationMessageType_RiftComplete:
-			text = "ShiZhiXi";
+			p2 = "ShiZhiXi";
 			break;
 		case NotificationMessageType.NotificationMessageType_RecipeGain:
-			text = "RecipeGain";
+			p2 = "RecipeGain";
 			break;
 		case NotificationMessageType.NotificationMessageType_weaponReceipt:
-			text = "Atlas";
+			p2 = "Atlas";
 			break;
 		case NotificationMessageType.NotificationMessageType_PictureAlbumUnLock:
-			text = "ShareBook";
+			p2 = "ShareBook";
 			break;
 		case NotificationMessageType.NotificationMessageType_CampDiaryScenarioGroupUnlock:
-			text = "Plot";
+			p2 = "Plot";
 			break;
 		case NotificationMessageType.NotificationMessageType_RiftChapterUnLock:
-			text = "ShiZhiXi";
+			p2 = "ShiZhiXi";
 			break;
 		case NotificationMessageType.NotificationMessageType_FootprintAchievementComplete:
-			text = "Footprint";
+			p2 = "Footprint";
 			break;
 		case NotificationMessageType.NotificationMessageType_CharacterFooterGroupUp:
-			text = "Fetters";
+			p2 = "Fetters";
 			break;
 		case NotificationMessageType.NotificationMessageType_SelectCardUnlock:
-			text = "Summon";
+			p2 = "Summon";
 			break;
 		case NotificationMessageType.NotificationMessageType_CourseMissionComplete:
-			text = "FuChenBeiKE";
+			p2 = "FuChenBeiKE";
 			break;
 		}
-		m_panelState.SetToUIStateExtra(text, _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra(p2, p2: false, p3: true, (bool flag) =>
 		{
 			if (OnEndAction != null)
 			{
@@ -84,10 +84,10 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 		});
 	}
 
-	public void UpdateView(NotificationMessage _1)
+	public void UpdateView(NotificationMessage p1)
 	{
-		SetUIState(_1);
-		SetTipStr(_1);
+		SetUIState(p1);
+		SetTipStr(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -95,95 +95,95 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	private void SetTipStr(NotificationMessage _1)
+	private void SetTipStr(NotificationMessage p1)
 	{
-		NotificationMessageType messageType = _1.MessageType;
-		int messageType2 = (int)_1.MessageType;
-		string text = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataNotificationTemplate(messageType2).TemplateDescStrKey);
+		NotificationMessageType messageType = p1.MessageType;
+		int messageType2 = (int)p1.MessageType;
+		string text = ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataNotificationTemplate(messageType2).TemplateDescStrKey);
 		switch (messageType)
 		{
 		case NotificationMessageType.NotificationMessageType_AchievementMissionComplete:
 		case NotificationMessageType.NotificationMessageType_ChallengeMissionComplete:
 		case NotificationMessageType.NotificationMessageType_ArenaChallengeMissionComplete:
 		{
-			int num4 = Convert.ToInt32(_1.MessageParams.get_Item(0));
-			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(num4);
+			int p5 = Convert.ToInt32(p1.MessageParams.get_Item(0));
+			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p5);
 			if (configDataMissionInfo != null)
 			{
-				text = string.Format(text, ConfigDataUtils._0024MGb(configDataMissionInfo.TitleStrKey));
+				text = string.Format(text, ConfigDataUtils._0024Shb(configDataMissionInfo.TitleStrKey));
 			}
 			break;
 		}
 		case NotificationMessageType.NotificationMessageType_CliqueMissionComplete:
 		{
-			int num2 = (int)_1.MessageParams.get_Item(0);
-			ConfigDataCliqueMission configDataCliqueMission = ConfigDataLoader.Instance.GetConfigDataCliqueMission(num2);
+			int p3 = (int)p1.MessageParams.get_Item(0);
+			ConfigDataCliqueMission configDataCliqueMission = ConfigDataLoader.Instance.GetConfigDataCliqueMission(p3);
 			if (configDataCliqueMission != null)
 			{
 				ConfigDataCliqueManual configDataCliqueManual = ConfigDataLoader.Instance.GetConfigDataCliqueManual(configDataCliqueMission.CliqueId);
-				text = string.Format(text, ConfigDataUtils._0024MGb(configDataCliqueManual.NameStrKey), ConfigDataUtils._0024MGb(configDataCliqueMission.NameStrKey));
+				text = string.Format(text, ConfigDataUtils._0024Shb(configDataCliqueManual.NameStrKey), ConfigDataUtils._0024Shb(configDataCliqueMission.NameStrKey));
 			}
 			break;
 		}
 		case NotificationMessageType.NotificationMessageType_RiftComplete:
 		{
-			int num3 = (int)_1.MessageParams.get_Item(0);
-			ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(num3);
+			int p4 = (int)p1.MessageParams.get_Item(0);
+			ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(p4);
 			if (configDataRiftChapterInfo != null)
 			{
-				text = string.Format(text, ConfigDataUtils._0024MGb(configDataRiftChapterInfo.NameStrKey));
+				text = string.Format(text, ConfigDataUtils._0024Shb(configDataRiftChapterInfo.NameStrKey));
 			}
 			break;
 		}
 		case NotificationMessageType.NotificationMessageType_RecipeGain:
 		{
-			int num = (int)_1.MessageParams.get_Item(0);
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
+			int p2 = (int)p1.MessageParams.get_Item(0);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
 			if (configDataItemInfo != null)
 			{
-				text = string.Format(text, ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey));
+				text = string.Format(text, ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey));
 			}
 			break;
 		}
 		case NotificationMessageType.NotificationMessageType_weaponReceipt:
-			text = GetWeaponReceiptDesc(_1);
+			text = GetWeaponReceiptDesc(p1);
 			break;
 		case NotificationMessageType.NotificationMessageType_PictureAlbumUnLock:
-			text = GetPictureAlbumDesc(_1);
+			text = GetPictureAlbumDesc(p1);
 			break;
 		case NotificationMessageType.NotificationMessageType_CampDiaryScenarioGroupUnlock:
-			text = GetCampDiaryScenarioGroupUnlockDesc(_1);
+			text = GetCampDiaryScenarioGroupUnlockDesc(p1);
 			break;
 		case NotificationMessageType.NotificationMessageType_RiftChapterUnLock:
-			text = GetRiftChapterUnLockDesc(_1);
+			text = GetRiftChapterUnLockDesc(p1);
 			break;
 		case NotificationMessageType.NotificationMessageType_FootprintAchievementComplete:
-			text = GetFootprintAchievementCompleteDesc(_1);
+			text = GetFootprintAchievementCompleteDesc(p1);
 			break;
 		case NotificationMessageType.NotificationMessageType_CharacterFooterGroupUp:
-			text = GetFootprintCharacterFooterGroupUDesc(_1);
+			text = GetFootprintCharacterFooterGroupUDesc(p1);
 			break;
 		case NotificationMessageType.NotificationMessageType_SelectCardUnlock:
-			text = GetSelectCardDesc(_1);
+			text = GetSelectCardDesc(p1);
 			SetSelectCardDesc(text);
 			break;
 		case NotificationMessageType.NotificationMessageType_CourseMissionComplete:
-			text = GetTrophyDesc(_1);
+			text = GetTrophyDesc(p1);
 			break;
 		}
 		m_descText.text = text;
 	}
 
-	private string GetWeaponReceiptDesc(NotificationMessage _1)
+	private string GetWeaponReceiptDesc(NotificationMessage p1)
 	{
-		int messageType = (int)_1.MessageType;
+		int messageType = (int)p1.MessageType;
 		ConfigDataNotificationTemplate configDataNotificationTemplate = ConfigDataLoader.Instance.GetConfigDataNotificationTemplate(messageType);
 		if (configDataNotificationTemplate == null)
 		{
 			return "";
 		}
-		string text = ConfigDataUtils._0024MGb(configDataNotificationTemplate.TemplateDescStrKey);
-		int num = (int)_1.MessageParams.get_Item(0);
+		string text = ConfigDataUtils._0024Shb(configDataNotificationTemplate.TemplateDescStrKey);
+		int num = (int)p1.MessageParams.get_Item(0);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
 		if (configDataItemInfo != null)
 		{
@@ -200,143 +200,143 @@ public sealed class FunctionAchTipUIController : UIControllerBase
 			string arg = "";
 			if (num2 != 0)
 			{
-				arg = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num2).NameStrKey);
+				arg = ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num2).NameStrKey);
 			}
-			return string.Format(text, arg, ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey));
+			return string.Format(text, arg, ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey));
 		}
 		return text;
 	}
 
-	private string GetPictureAlbumDesc(NotificationMessage _1)
+	private string GetPictureAlbumDesc(NotificationMessage p1)
 	{
-		int messageType = (int)_1.MessageType;
+		int messageType = (int)p1.MessageType;
 		ConfigDataNotificationTemplate configDataNotificationTemplate = ConfigDataLoader.Instance.GetConfigDataNotificationTemplate(messageType);
 		if (configDataNotificationTemplate == null)
 		{
 			return "";
 		}
-		string text = ConfigDataUtils._0024MGb(configDataNotificationTemplate.TemplateDescStrKey);
-		int num = (int)_1.MessageParams.get_Item(0);
-		ConfigDataPictureAlbumOpenInfo configDataPictureAlbumOpenInfo = ConfigDataLoader.Instance.GetConfigDataPictureAlbumOpenInfo(num);
+		string text = ConfigDataUtils._0024Shb(configDataNotificationTemplate.TemplateDescStrKey);
+		int p2 = (int)p1.MessageParams.get_Item(0);
+		ConfigDataPictureAlbumOpenInfo configDataPictureAlbumOpenInfo = ConfigDataLoader.Instance.GetConfigDataPictureAlbumOpenInfo(p2);
 		if (configDataPictureAlbumOpenInfo != null)
 		{
-			text = string.Format(text, ConfigDataUtils._0024MGb(configDataPictureAlbumOpenInfo.NameStrKey));
+			text = string.Format(text, ConfigDataUtils._0024Shb(configDataPictureAlbumOpenInfo.NameStrKey));
 		}
 		return text;
 	}
 
-	private string GetCampDiaryScenarioGroupUnlockDesc(NotificationMessage _1)
+	private string GetCampDiaryScenarioGroupUnlockDesc(NotificationMessage p1)
 	{
-		int messageType = (int)_1.MessageType;
+		int messageType = (int)p1.MessageType;
 		ConfigDataNotificationTemplate configDataNotificationTemplate = ConfigDataLoader.Instance.GetConfigDataNotificationTemplate(messageType);
 		if (configDataNotificationTemplate == null)
 		{
 			return "";
 		}
-		string text = ConfigDataUtils._0024MGb(configDataNotificationTemplate.TemplateDescStrKey);
-		int num = (int)_1.MessageParams.get_Item(0);
-		ConfigDataCampDiaryScenarioGroup configDataCampDiaryScenarioGroup = ConfigDataLoader.Instance.GetConfigDataCampDiaryScenarioGroup(num);
+		string text = ConfigDataUtils._0024Shb(configDataNotificationTemplate.TemplateDescStrKey);
+		int p2 = (int)p1.MessageParams.get_Item(0);
+		ConfigDataCampDiaryScenarioGroup configDataCampDiaryScenarioGroup = ConfigDataLoader.Instance.GetConfigDataCampDiaryScenarioGroup(p2);
 		if (configDataCampDiaryScenarioGroup != null)
 		{
-			text = string.Format(text, ConfigDataUtils._0024MGb(configDataCampDiaryScenarioGroup.NameStrKey));
+			text = string.Format(text, ConfigDataUtils._0024Shb(configDataCampDiaryScenarioGroup.NameStrKey));
 		}
 		return text;
 	}
 
-	private string GetRiftChapterUnLockDesc(NotificationMessage _1)
+	private string GetRiftChapterUnLockDesc(NotificationMessage p1)
 	{
-		int messageType = (int)_1.MessageType;
+		int messageType = (int)p1.MessageType;
 		ConfigDataNotificationTemplate configDataNotificationTemplate = ConfigDataLoader.Instance.GetConfigDataNotificationTemplate(messageType);
 		if (configDataNotificationTemplate == null)
 		{
 			return "";
 		}
-		string text = ConfigDataUtils._0024MGb(configDataNotificationTemplate.TemplateDescStrKey);
-		int num = (int)_1.MessageParams.get_Item(0);
-		ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(num);
+		string text = ConfigDataUtils._0024Shb(configDataNotificationTemplate.TemplateDescStrKey);
+		int p2 = (int)p1.MessageParams.get_Item(0);
+		ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(p2);
 		if (configDataRiftChapterInfo != null)
 		{
-			text = string.Format(text, ConfigDataUtils._0024MGb(configDataRiftChapterInfo.ChapterIndexStrKey) + ConfigDataUtils._0024MGb(configDataRiftChapterInfo.NameStrKey), "");
+			text = string.Format(text, ConfigDataUtils._0024Shb(configDataRiftChapterInfo.ChapterIndexStrKey) + ConfigDataUtils._0024Shb(configDataRiftChapterInfo.NameStrKey), "");
 		}
 		return text;
 	}
 
-	private string GetFootprintAchievementCompleteDesc(NotificationMessage _1)
+	private string GetFootprintAchievementCompleteDesc(NotificationMessage p1)
 	{
-		int messageType = (int)_1.MessageType;
+		int messageType = (int)p1.MessageType;
 		ConfigDataNotificationTemplate configDataNotificationTemplate = ConfigDataLoader.Instance.GetConfigDataNotificationTemplate(messageType);
 		if (configDataNotificationTemplate == null)
 		{
 			return "";
 		}
-		string text = ConfigDataUtils._0024MGb(configDataNotificationTemplate.TemplateDescStrKey);
-		int num = (int)_1.MessageParams.get_Item(0);
-		int num2 = (int)_1.MessageParams.get_Item(1);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
-		ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(num2);
+		string text = ConfigDataUtils._0024Shb(configDataNotificationTemplate.TemplateDescStrKey);
+		int p2 = (int)p1.MessageParams.get_Item(0);
+		int p3 = (int)p1.MessageParams.get_Item(1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2);
+		ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(p3);
 		if (configDataCharacterAchievementInfo != null)
 		{
-			text = string.Format(text, ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey), ConfigDataUtils._0024MGb(configDataCharacterAchievementInfo.NameStrKey));
+			text = string.Format(text, ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey), ConfigDataUtils._0024Shb(configDataCharacterAchievementInfo.NameStrKey));
 		}
 		return text;
 	}
 
-	private string GetFootprintCharacterFooterGroupUDesc(NotificationMessage _1)
+	private string GetFootprintCharacterFooterGroupUDesc(NotificationMessage p1)
 	{
-		int messageType = (int)_1.MessageType;
+		int messageType = (int)p1.MessageType;
 		ConfigDataNotificationTemplate configDataNotificationTemplate = ConfigDataLoader.Instance.GetConfigDataNotificationTemplate(messageType);
 		if (configDataNotificationTemplate == null)
 		{
 			return "";
 		}
-		string text = ConfigDataUtils._0024MGb(configDataNotificationTemplate.TemplateDescStrKey);
-		int num = (int)_1.MessageParams.get_Item(0);
-		int num2 = (int)_1.MessageParams.get_Item(1) + 1;
-		ConfigDataCharacterFettersGroupInfo configDataCharacterFettersGroupInfo = ConfigDataLoader.Instance.GetConfigDataCharacterFettersGroupInfo(num);
+		string text = ConfigDataUtils._0024Shb(configDataNotificationTemplate.TemplateDescStrKey);
+		int p2 = (int)p1.MessageParams.get_Item(0);
+		int num = (int)p1.MessageParams.get_Item(1) + 1;
+		ConfigDataCharacterFettersGroupInfo configDataCharacterFettersGroupInfo = ConfigDataLoader.Instance.GetConfigDataCharacterFettersGroupInfo(p2);
 		if (configDataCharacterFettersGroupInfo != null)
 		{
-			text = string.Format(text, ConfigDataUtils._0024MGb(configDataCharacterFettersGroupInfo.NameStrKey), num2);
+			text = string.Format(text, ConfigDataUtils._0024Shb(configDataCharacterFettersGroupInfo.NameStrKey), num);
 		}
 		return text;
 	}
 
-	private string GetSelectCardDesc(NotificationMessage _1)
+	private string GetSelectCardDesc(NotificationMessage p1)
 	{
-		int messageType = (int)_1.MessageType;
+		int messageType = (int)p1.MessageType;
 		ConfigDataNotificationTemplate configDataNotificationTemplate = ConfigDataLoader.Instance.GetConfigDataNotificationTemplate(messageType);
 		if (configDataNotificationTemplate == null)
 		{
 			return "";
 		}
-		string text = ConfigDataUtils._0024MGb(configDataNotificationTemplate.TemplateDescStrKey);
-		int num = (int)_1.MessageParams.get_Item(0);
-		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(num);
+		string text = ConfigDataUtils._0024Shb(configDataNotificationTemplate.TemplateDescStrKey);
+		int p2 = (int)p1.MessageParams.get_Item(0);
+		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(p2);
 		if (configDataCardPoolInfo != null)
 		{
-			text = string.Format(text, ConfigDataUtils._0024MGb(configDataCardPoolInfo.NameStrKey));
+			text = string.Format(text, ConfigDataUtils._0024Shb(configDataCardPoolInfo.NameStrKey));
 		}
 		return text;
 	}
 
-	private void SetSelectCardDesc(string _1)
+	private void SetSelectCardDesc(string p1)
 	{
-		m_summonText.text = _1;
+		m_summonText.text = p1;
 	}
 
-	private string GetTrophyDesc(NotificationMessage _1)
+	private string GetTrophyDesc(NotificationMessage p1)
 	{
-		int messageType = (int)_1.MessageType;
+		int messageType = (int)p1.MessageType;
 		ConfigDataNotificationTemplate configDataNotificationTemplate = ConfigDataLoader.Instance.GetConfigDataNotificationTemplate(messageType);
 		if (configDataNotificationTemplate == null)
 		{
 			return "";
 		}
-		string text = ConfigDataUtils._0024MGb(configDataNotificationTemplate.TemplateDescStrKey);
-		int num = (int)_1.MessageParams.get_Item(0);
-		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(num);
+		string text = ConfigDataUtils._0024Shb(configDataNotificationTemplate.TemplateDescStrKey);
+		int p2 = (int)p1.MessageParams.get_Item(0);
+		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p2);
 		if (configDataMissionInfo != null)
 		{
-			text = string.Format(text, ConfigDataUtils._0024MGb(configDataMissionInfo.DescStrKey));
+			text = string.Format(text, ConfigDataUtils._0024Shb(configDataMissionInfo.DescStrKey));
 		}
 		return text;
 	}

@@ -113,15 +113,15 @@ public class SBVBeastSelectDescUI : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_crystalTermPool = gameObject.AddComponent<GameObjectPool>();
 		m_crystalTermPool.Init(m_crystalTermItemPrefab.gameObject);
-		m_crystalTermItemPrefab.SetActiveSafely(_1: false);
+		m_crystalTermItemPrefab.SetActiveSafely(p2: false);
 	}
 
-	public void RefreshAndShowUI(SBSectHuanShouPrefabInstance _1, int _1)
+	public void RefreshAndShowUI(SBSectHuanShouPrefabInstance p1, int p2)
 	{
-		m_huanShouPrefabInstance = _1;
-		m_currentSelectIndex = _1;
+		m_huanShouPrefabInstance = p1;
+		m_currentSelectIndex = p2;
 		RefreshUI();
-		this.SetActiveSafely(_1: true);
+		this.SetActiveSafely(p2: true);
 	}
 
 	public void RefreshUI()
@@ -132,7 +132,7 @@ public class SBVBeastSelectDescUI : UIControllerBase
 			RefreshActorSign();
 			RefreshFightProperty();
 			RefreshPlateInfo();
-			m_changeBeastConfirmButton.SetActiveSafely(m_huanShouPrefabInstance._0024yhc() != m_currentSelectIndex);
+			m_changeBeastConfirmButton.SetActiveSafely(m_huanShouPrefabInstance._0024mic() != m_currentSelectIndex);
 		}
 		catch (Exception ex)
 		{
@@ -142,62 +142,62 @@ public class SBVBeastSelectDescUI : UIControllerBase
 
 	public void HideUI()
 	{
-		this.SetActiveSafely(_1: false);
+		this.SetActiveSafely(p2: false);
 	}
 
 	private void RefreshBaseInfo()
 	{
-		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(m_huanShouPrefabInstance._0024qme());
+		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(m_huanShouPrefabInstance._0024fNe());
 		if (configDataSBSectHuanShouBaseInfo == null)
 		{
-			Debug.LogError("huanshouConfig==null id:" + m_huanShouPrefabInstance._0024qme());
+			Debug.LogError("huanshouConfig==null id:" + m_huanShouPrefabInstance._0024fNe());
 		}
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataSBSectHuanShouBaseInfo.CharId);
 		m_headIconImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath());
-		m_levelValueText.text = m_huanShouPrefabInstance._0024Sme().ToString();
+		m_levelValueText.text = m_huanShouPrefabInstance._0024HNe().ToString();
 		m_moveValueText.text = m_huanShouPrefabInstance.HuanShouMoveRange().ToString();
 		m_rangeValueText.text = m_huanShouPrefabInstance.HuanShouAttackRangeValue().ToString();
-		m_beastNameText.text = HuanShouUtils.GetPrefabName(m_huanShouPrefabInstance._0024Pme(), m_huanShouPrefabInstance._0024yhc());
+		m_beastNameText.text = HuanShouUtils.GetPrefabName(m_huanShouPrefabInstance._0024ENe(), m_huanShouPrefabInstance._0024mic());
 	}
 
 	private void RefreshActorSign()
 	{
-		m_fireProperty.text = m_huanShouPrefabInstance._0024AMe(ActorSign.ActorSign_Fire).ToString();
-		m_electricityProperty.text = m_huanShouPrefabInstance._0024AMe(ActorSign.ActorSign_Electricity).ToString();
-		m_iceProperty.text = m_huanShouPrefabInstance._0024AMe(ActorSign.ActorSign_Ice).ToString();
-		m_lightProperty.text = m_huanShouPrefabInstance._0024AMe(ActorSign.ActorSign_Light).ToString();
-		m_shadowProperty.text = m_huanShouPrefabInstance._0024AMe(ActorSign.ActorSign_Shadow).ToString();
-		m_duskProperty.text = m_huanShouPrefabInstance._0024AMe(ActorSign.ActorSign_Dusk).ToString();
+		m_fireProperty.text = m_huanShouPrefabInstance._0024PNe(ActorSign.ActorSign_Fire).ToString();
+		m_electricityProperty.text = m_huanShouPrefabInstance._0024PNe(ActorSign.ActorSign_Electricity).ToString();
+		m_iceProperty.text = m_huanShouPrefabInstance._0024PNe(ActorSign.ActorSign_Ice).ToString();
+		m_lightProperty.text = m_huanShouPrefabInstance._0024PNe(ActorSign.ActorSign_Light).ToString();
+		m_shadowProperty.text = m_huanShouPrefabInstance._0024PNe(ActorSign.ActorSign_Shadow).ToString();
+		m_duskProperty.text = m_huanShouPrefabInstance._0024PNe(ActorSign.ActorSign_Dusk).ToString();
 	}
 
 	private void RefreshFightProperty()
 	{
-		m_hpvalueText.text = m_huanShouPrefabInstance._0024vme().ToString();
-		m_atValueText.text = m_huanShouPrefabInstance._0024wme().ToString();
-		m_mgValueText.text = m_huanShouPrefabInstance._0024yme().ToString();
-		m_dfValueText.text = m_huanShouPrefabInstance._0024xme().ToString();
-		m_mdValueText.text = m_huanShouPrefabInstance._0024zme().ToString();
-		m_crValueText.text = ((int)((float)(int)(long)m_huanShouPrefabInstance._0024aMe() / 10f)).ToString(CultureInfo.CurrentCulture);
+		m_hpvalueText.text = m_huanShouPrefabInstance._0024kNe().ToString();
+		m_atValueText.text = m_huanShouPrefabInstance._0024lNe().ToString();
+		m_mgValueText.text = m_huanShouPrefabInstance._0024nNe().ToString();
+		m_dfValueText.text = m_huanShouPrefabInstance._0024mNe().ToString();
+		m_mdValueText.text = m_huanShouPrefabInstance._0024oNe().ToString();
+		m_crValueText.text = ((int)((float)(int)(long)m_huanShouPrefabInstance._0024pNe() / 10f)).ToString(CultureInfo.CurrentCulture);
 	}
 
 	private void RefreshPlateInfo()
 	{
 		try
 		{
-			int num = ((m_plateInfo != null) ? m_plateInfo.ID : 0);
-			m_crystalTermPool.ReleaseAll(_1: true);
-			int num2 = m_huanShouPrefabInstance._0024rme();
-			if (num2 == 0)
+			int p = ((m_plateInfo != null) ? m_plateInfo.ID : 0);
+			m_crystalTermPool.ReleaseAll(p1: true);
+			int num = m_huanShouPrefabInstance._0024gNe();
+			if (num == 0)
 			{
-				m_plateUiState.SetToUIStateExtra("Empty", true);
+				m_plateUiState.SetToUIStateExtra("Empty", p2: true);
 				return;
 			}
-			m_plateUiState.SetToUIStateExtra(m_huanShouPrefabInstance._0024sme() ? "Activate" : "Unactivate", true);
-			m_plateInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(num2);
+			m_plateUiState.SetToUIStateExtra(m_huanShouPrefabInstance._0024hNe() ? "Activate" : "Unactivate", p2: true);
+			m_plateInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(num);
 			m_plateIcon.sprite = AssetUtility.GetSprite(m_plateInfo.Icon);
 			m_plateDescText.text = m_plateInfo.FeatureTermStr;
 			RefreshWords();
-			RefreshPlateUI(num);
+			RefreshPlateUI(p);
 		}
 		catch (Exception ex)
 		{
@@ -207,16 +207,16 @@ public class SBVBeastSelectDescUI : UIControllerBase
 
 	private void RefreshWords()
 	{
-		HuanShouUtils.GetCombineTerms(m_huanShouPrefabInstance._0024bMe(), ref m_outTermLst);
+		HuanShouUtils.GetCombineTerms(m_huanShouPrefabInstance._0024qNe(), ref m_outTermLst);
 		foreach (Turple<int, int, int> item in m_outTermLst)
 		{
 			ConfigDataSBSectHuanShouCrystalTermInfo configDataSBSectHuanShouCrystalTermInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermInfo(item.Elem2);
 			PropertiesId value = PropertiesId.PropertiesId_Level;
 			SelfBuildHelper4HuanShou.s_TermFuncType2Property.TryGetValue(configDataSBSectHuanShouCrystalTermInfo.TermFuncType, out value);
-			string format = ConfigDataUtils._0024MGb(configDataSBSectHuanShouCrystalTermInfo.DescForNumStrKey);
+			string format = ConfigDataUtils._0024Shb(configDataSBSectHuanShouCrystalTermInfo.DescForNumStrKey);
 			if (configDataSBSectHuanShouCrystalTermInfo.TermGroup == SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Top && configDataSBSectHuanShouCrystalTermInfo.m_rarity2EffectDict.TryGetValue((SBSectHuanShouCrystalTermRarity)item.Elem3, out var value2))
 			{
-				format = ConfigDataUtils._0024MGb(value2.DescStrKey);
+				format = ConfigDataUtils._0024Shb(value2.DescStrKey);
 			}
 			format = string.Format(format, CharacterUtil.GetPropertyValueById((int)value, item.Elem3));
 			m_crystalTermPool.Fetch(m_termScrollcontent).GetComponent<Text>().text = format;
@@ -225,7 +225,7 @@ public class SBVBeastSelectDescUI : UIControllerBase
 
 	private void RefreshValueWords()
 	{
-		foreach (KeyValuePair<int, int> item in m_huanShouPrefabInstance._0024bMe())
+		foreach (KeyValuePair<int, int> item in m_huanShouPrefabInstance._0024qNe())
 		{
 			ConfigDataSBSectHuanShouCrystalTermInfo configDataSBSectHuanShouCrystalTermInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermInfo(item.Key);
 			if (configDataSBSectHuanShouCrystalTermInfo.TermFuncType != SBSectHuanShouCrystalTermFuncType.SBSectHuanShouCrystalTermFuncType_AddBuff)
@@ -237,25 +237,25 @@ public class SBVBeastSelectDescUI : UIControllerBase
 
 	private void RefreshEffectWords()
 	{
-		foreach (KeyValuePair<int, int> item in m_huanShouPrefabInstance._0024bMe())
+		foreach (KeyValuePair<int, int> item in m_huanShouPrefabInstance._0024qNe())
 		{
 			ConfigDataSBSectHuanShouCrystalTermInfo configDataSBSectHuanShouCrystalTermInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermInfo(item.Key);
 			if (configDataSBSectHuanShouCrystalTermInfo.TermFuncType == SBSectHuanShouCrystalTermFuncType.SBSectHuanShouCrystalTermFuncType_AddBuff)
 			{
-				int num = 0;
+				int p = 0;
 				switch ((Rarity)item.Value)
 				{
 				case Rarity.Rarity_R:
-					num = configDataSBSectHuanShouCrystalTermInfo.LevelEffectList.get_Item(0);
+					p = configDataSBSectHuanShouCrystalTermInfo.LevelEffectList.get_Item(0);
 					break;
 				case Rarity.Rarity_SR:
-					num = configDataSBSectHuanShouCrystalTermInfo.LevelEffectList.get_Item(1);
+					p = configDataSBSectHuanShouCrystalTermInfo.LevelEffectList.get_Item(1);
 					break;
 				case Rarity.Rarity_SSR:
-					num = configDataSBSectHuanShouCrystalTermInfo.LevelEffectList.get_Item(2);
+					p = configDataSBSectHuanShouCrystalTermInfo.LevelEffectList.get_Item(2);
 					break;
 				}
-				ConfigDataSBSectHuanShouCrystalTermEffectInfo configDataSBSectHuanShouCrystalTermEffectInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermEffectInfo(num);
+				ConfigDataSBSectHuanShouCrystalTermEffectInfo configDataSBSectHuanShouCrystalTermEffectInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermEffectInfo(p);
 				if (configDataSBSectHuanShouCrystalTermEffectInfo != null)
 				{
 					m_crystalTermPool.Fetch(m_termScrollcontent).GetComponent<Text>().text = configDataSBSectHuanShouCrystalTermEffectInfo.Desc;
@@ -264,11 +264,11 @@ public class SBVBeastSelectDescUI : UIControllerBase
 		}
 	}
 
-	private void RefreshPlateUI(int _1)
+	private void RefreshPlateUI(int p1)
 	{
 		if (m_plateInfo != null)
 		{
-			if (m_plateInfo.ID != _1 && m_plateUI != null)
+			if (m_plateInfo.ID != p1 && m_plateUI != null)
 			{
 				UnityEngine.Object.Destroy(m_plateUI.gameObject);
 				m_plateUI = null;
@@ -277,9 +277,9 @@ public class SBVBeastSelectDescUI : UIControllerBase
 			{
 				m_plateUI = HuanShouPlateUIController.CreateItemIcon(m_plateDummy.transform, m_plateInfo);
 			}
-			SBSectHuanShouCrystalPlanInfo valueSafely = GameStaticVar.gamePlayer._0024ude().GetValueSafely(m_huanShouPrefabInstance._0024Qme());
-			m_plateUI.ShowView(valueSafely, _1: false);
-			m_plateUI.SetAllAddVisible(_1: false);
+			SBSectHuanShouCrystalPlanInfo valueSafely = GameStaticVar.gamePlayer._0024CEe().GetValueSafely(m_huanShouPrefabInstance._0024FNe());
+			m_plateUI.ShowView(valueSafely, p2: false);
+			m_plateUI.SetAllAddVisible(p1: false);
 		}
 	}
 }

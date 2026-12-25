@@ -18,16 +18,16 @@ public class BattleResultFriendPopularityUIController : UIControllerBase
 	[AutoBind("./Text/NumText", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_totalText;
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		if (_1.friendAidRewardInfo == null)
+		if (p1.friendAidRewardInfo == null)
 		{
-			this.SetActiveSafely(_1: false);
+			this.SetActiveSafely(p2: false);
 			return;
 		}
-		m_numText.text = _1.friendAidRewardInfo.Reputation.ToString();
-		long num = GameStaticVar.gamePlayer._0024GJD(CurrencyType.CurrencyType_OldWorldCoin2);
-		long num2 = GameStaticVar.gamePlayer._0024fID(CurrencyType.CurrencyType_OldWorldCoin2) + GameStaticVar.gamePlayer._0024GJD(CurrencyType.CurrencyType_OldWorldCoin2);
+		m_numText.text = p1.friendAidRewardInfo.Reputation.ToString();
+		long num = GameStaticVar.gamePlayer._0024IKD(CurrencyType.CurrencyType_OldWorldCoin2);
+		long num2 = GameStaticVar.gamePlayer._0024hJD(CurrencyType.CurrencyType_OldWorldCoin2) + GameStaticVar.gamePlayer._0024IKD(CurrencyType.CurrencyType_OldWorldCoin2);
 		m_totalText.text = $"{num}/{num2}";
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}

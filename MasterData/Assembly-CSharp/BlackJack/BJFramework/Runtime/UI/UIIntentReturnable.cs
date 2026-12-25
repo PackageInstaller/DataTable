@@ -8,23 +8,23 @@ public class UIIntentReturnable : UIIntentCustom
 
 	public UIIntent PrevTaskIntent { get; set; }
 
-	public UIIntentReturnable(UIIntent _1, string _1, string _1 = null)
-		: base(_1, _1)
+	public UIIntentReturnable(UIIntent p1, string p2, string p3 = null)
+		: base(p2, p3)
 	{
-		PrevTaskIntent = _1;
+		PrevTaskIntent = p1;
 		taskStack.Clear();
 		CollapseRetIntent(taskStack);
 	}
 
-	public void CollapseRetIntent(List<string> _1)
+	public void CollapseRetIntent(List<string> p1)
 	{
-		_1.Add(TargetTaskName);
-		if (_1.Count > 10)
+		p1.Add(TargetTaskName);
+		if (p1.Count > 10)
 		{
 			return;
 		}
 		int num = 10;
-		while (PrevTaskIntent != null && num > 0 && _1.IndexOf(PrevTaskIntent.TargetTaskName) >= 0)
+		while (PrevTaskIntent != null && num > 0 && p1.IndexOf(PrevTaskIntent.TargetTaskName) >= 0)
 		{
 			if (PrevTaskIntent is UIIntentReturnable uIIntentReturnable)
 			{
@@ -38,7 +38,7 @@ public class UIIntentReturnable : UIIntentCustom
 		}
 		if (PrevTaskIntent != null && PrevTaskIntent is UIIntentReturnable uIIntentReturnable2)
 		{
-			uIIntentReturnable2.CollapseRetIntent(_1);
+			uIIntentReturnable2.CollapseRetIntent(p1);
 		}
 	}
 }

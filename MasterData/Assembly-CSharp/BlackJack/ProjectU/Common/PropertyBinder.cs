@@ -6,55 +6,55 @@ namespace BlackJack.ProjectU.Common;
 
 public class PropertyBinder<T> where T : class
 {
-	private delegate void BindHandler(T _1);
+	private delegate void BindHandler(T p1);
 
-	private delegate void UnBindHandler(T _1);
+	private delegate void UnBindHandler(T p1);
 
-	private readonly List<BindHandler> _0024QXA = new List<BindHandler>();
+	private readonly List<BindHandler> _0024oyA = new List<BindHandler>();
 
-	private readonly List<UnBindHandler> _0024rXA = new List<UnBindHandler>();
+	private readonly List<UnBindHandler> _0024OyA = new List<UnBindHandler>();
 
-	public void _0024iOb<TProperty>(string _1, BindableProperty<TProperty>.ValueChangedHandler _1, BindingFlags _1) where TProperty : IEquatable<TProperty>
+	public void _0024Ppb<TProperty>(string p1, BindableProperty<TProperty>.ValueChangedHandler p2, BindingFlags p3) where TProperty : IEquatable<TProperty>
 	{
-		FieldInfo fieldInfo = typeof(T).GetField(_1, BindingFlags.Instance | _1);
+		FieldInfo fieldInfo = typeof(T).GetField(p1, BindingFlags.Instance | p3);
 		if (fieldInfo == null)
 		{
-			throw new Exception($"Unable to find BindableProperty field \"{typeof(T).Name}.{_1}\"");
+			throw new Exception($"Unable to find BindableProperty field \"{typeof(T).Name}.{p1}\"");
 		}
-		_0024QXA.Add((T val) =>
+		_0024oyA.Add((T p4) =>
 		{
-			_0024JOb<TProperty>(_1, val, fieldInfo).OnValueChanged += _1;
+			_0024rpb<TProperty>(p1, p4, fieldInfo).OnValueChanged += p2;
 		});
-		_0024rXA.Add((T val) =>
+		_0024OyA.Add((T p4) =>
 		{
-			_0024JOb<TProperty>(_1, val, fieldInfo).OnValueChanged -= _1;
+			_0024rpb<TProperty>(p1, p4, fieldInfo).OnValueChanged -= p2;
 		});
 	}
 
-	public void _0024IOb(T _1)
+	public void _0024qpb(T p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_0024QXA.ForEach((BindHandler bindHandler) =>
+			_0024oyA.ForEach((BindHandler bindHandler) =>
 			{
-				bindHandler(_1);
+				bindHandler(p1);
 			});
 		}
 	}
 
-	public void _0024jOb(T _1)
+	public void _0024Qpb(T p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_0024rXA.ForEach((UnBindHandler unBindHandler) =>
+			_0024OyA.ForEach((UnBindHandler unBindHandler) =>
 			{
-				unBindHandler(_1);
+				unBindHandler(p1);
 			});
 		}
 	}
 
-	private BindableProperty<TProperty> _0024JOb<TProperty>(string _1, T _1, FieldInfo _1) where TProperty : IEquatable<TProperty>
+	private BindableProperty<TProperty> _0024rpb<TProperty>(string p1, T p2, FieldInfo p3) where TProperty : IEquatable<TProperty>
 	{
-		return (_1.GetValue(_1) as BindableProperty<TProperty>) ?? throw new Exception($"Illegal bindableproperty field \"{typeof(T).Name}.{_1}\"");
+		return (p3.GetValue(p2) as BindableProperty<TProperty>) ?? throw new Exception($"Illegal bindableproperty field \"{typeof(T).Name}.{p1}\"");
 	}
 }

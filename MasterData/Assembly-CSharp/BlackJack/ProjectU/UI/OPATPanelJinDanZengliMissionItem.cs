@@ -53,8 +53,8 @@ public class OPATPanelJinDanZengliMissionItem : UIControllerBase
 		base.OnBindFiledsCompleted();
 		if (m_items.Count == 0)
 		{
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_rewardItemWithTagResPath), m_itemDummyParent1);
-			m_items.Add(GameObjectUtility.AddControllerToGameObject<RewardItemWithTagUIController>(gameObject));
+			GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_rewardItemWithTagResPath), m_itemDummyParent1);
+			m_items.Add(GameObjectUtility.AddControllerToGameObject<RewardItemWithTagUIController>(p));
 			m_items.ForEach((RewardItemWithTagUIController rewardItemWithTagUIController) =>
 			{
 				rewardItemWithTagUIController.Init();
@@ -65,10 +65,10 @@ public class OPATPanelJinDanZengliMissionItem : UIControllerBase
 		m_gotoBtn.onClick.AddListener(OnBtnClick);
 	}
 
-	public void UpdateView(ConfigDataJinDanZengLiInfo _1)
+	public void UpdateView(ConfigDataJinDanZengLiInfo p1)
 	{
-		m_missionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1.MissionId);
-		m_jindanConf = _1;
+		m_missionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p1.MissionId);
+		m_jindanConf = p1;
 		UpdateInfo();
 	}
 
@@ -79,43 +79,43 @@ public class OPATPanelJinDanZengliMissionItem : UIControllerBase
 		{
 			return;
 		}
-		bool flag = gamePlayer._0024rxD(m_missionInfo.ID);
-		bool flag2 = gamePlayer._0024RxD(m_missionInfo.ID);
+		bool flag = gamePlayer._0024tyD(m_missionInfo.ID);
+		bool flag2 = gamePlayer._0024TyD(m_missionInfo.ID);
 		CommonUIStateController getStateCtrl = m_getStateCtrl;
-		string text;
+		string p;
 		if (flag)
 		{
-			text = "Received";
+			p = "Received";
 		}
 		else
 		{
-			text = (flag2 ? "Receive" : "GoTo");
+			p = (flag2 ? "Receive" : "GoTo");
 		}
-		getStateCtrl.SetToUIStateExtra(text);
+		getStateCtrl.SetToUIStateExtra(p);
 		if (m_gotoBtn.gameObject.activeSelf && m_missionInfo.GoToFunction == GameFunctionType.GameFunctionType_None)
 		{
-			m_gotoBtn.SetActiveSafely(_1: false);
+			m_gotoBtn.SetActiveSafely(p2: false);
 		}
-		m_titleText.text = ConfigDataUtils._0024MGb(m_missionInfo.TitleStrKey);
-		m_descText.text = ConfigDataUtils._0024MGb(m_missionInfo.DescStrKey);
-		m_jindanText.text = ConfigDataUtils._0024MGb(m_jindanConf.ContentStrKey);
+		m_titleText.text = ConfigDataUtils._0024Shb(m_missionInfo.TitleStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(m_missionInfo.DescStrKey);
+		m_jindanText.text = ConfigDataUtils._0024Shb(m_jindanConf.ContentStrKey);
 		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_jindanConf.ActorSign);
 		m_jindanSign.SetActiveSafely(configDataActorSignInfo != null);
 		m_jindanSign.sprite = ((configDataActorSignInfo != null) ? AssetUtility.GetSprite(configDataActorSignInfo.NormalSignIconPath) : null);
 		m_jindanImage.sprite = AssetUtility.GetSprite(m_jindanConf.HeadImage);
-		int num = GameStaticVar.gamePlayer._0024SXD(m_jindanConf.MissionId);
-		int num2 = 0;
-		CommonLogicUtil.ConvertDropIdToBagItemBase(num, out var );
-		foreach (BagItem item in )
+		int p2 = GameStaticVar.gamePlayer._0024UYD(m_jindanConf.MissionId);
+		int num = 0;
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p2, out var p3);
+		foreach (BagItem item in p3)
 		{
-			if (m_items.Count > num2)
+			if (m_items.Count > num)
 			{
-				m_items.get_Item(num2).SetActiveSafely(_1: true);
-				m_items.get_Item(num2).SetItemInfo(item, _1: false);
-				m_items.get_Item(num2).SetRewardState(RewardItemWithTagUIController.ERewardState.None);
-				m_items.get_Item(num2).ItemCtrl.m_qualityImage.SetActiveSafely(_1: false);
-				m_items.get_Item(num2).ItemCtrl.m_bgImage.SetActiveSafely(_1: false);
-				num2++;
+				m_items.get_Item(num).SetActiveSafely(p2: true);
+				m_items.get_Item(num).SetItemInfo(item, p2: false);
+				m_items.get_Item(num).SetRewardState(RewardItemWithTagUIController.ERewardState.None);
+				m_items.get_Item(num).ItemCtrl.m_qualityImage.SetActiveSafely(p2: false);
+				m_items.get_Item(num).ItemCtrl.m_bgImage.SetActiveSafely(p2: false);
+				num++;
 			}
 		}
 	}

@@ -41,19 +41,19 @@ public class HeroPieceItemUICtrl : ScrollItemBaseUIController
 
 	public bool IsSelected { get; private set; }
 
-	public void ShowHeroPiece(int _1, int _1, bool _1)
+	public void ShowHeroPiece(int p1, int p2, bool p3)
 	{
-		miPieceID = _1;
-		mIsLocked = _1;
-		PieceCount = _1;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		miPieceID = p1;
+		mIsLocked = p3;
+		PieceCount = p2;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo != null)
 		{
 			m_imgPiece.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
-			m_txtPieceCount.text = _1.ToString();
+			m_txtPieceCount.text = p2.ToString();
 			SetLock(mIsLocked);
-			m_goPiece.SetActiveSafely(_1: true);
-			m_goElse.SetActiveSafely(_1: true);
+			m_goPiece.SetActiveSafely(p2: true);
+			m_goElse.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -61,39 +61,39 @@ public class HeroPieceItemUICtrl : ScrollItemBaseUIController
 	{
 		miPieceID = -1;
 		m_uiStateCtrl.SetToUIStateExtra("Unselect");
-		m_goPiece.SetActiveSafely(_1: false);
-		m_goElse.SetActiveSafely(_1: true);
+		m_goPiece.SetActiveSafely(p2: false);
+		m_goElse.SetActiveSafely(p2: true);
 	}
 
 	public void ShowJustBk()
 	{
 		miPieceID = -1;
 		m_uiStateCtrl.SetToUIStateExtra("Unselect");
-		m_goPiece.SetActiveSafely(_1: false);
-		m_goElse.SetActiveSafely(_1: false);
-		m_goDot.SetActiveSafely(_1: false);
+		m_goPiece.SetActiveSafely(p2: false);
+		m_goElse.SetActiveSafely(p2: false);
+		m_goDot.SetActiveSafely(p2: false);
 	}
 
-	public void ShowDot(bool _1)
+	public void ShowDot(bool p1)
 	{
-		m_goDot.SetActiveSafely(_1);
+		m_goDot.SetActiveSafely(p1);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		IsSelected = _1;
-		m_uiStateCtrl.SetToUIStateExtra(_1 ? "Select" : "Unselect");
+		IsSelected = p1;
+		m_uiStateCtrl.SetToUIStateExtra(p1 ? "Select" : "Unselect");
 	}
 
-	public void SetLock(bool _1)
+	public void SetLock(bool p1)
 	{
-		mIsLocked = _1;
-		m_lockImg.SetActiveSafely(_1);
-		SetSelect(_1: false);
+		mIsLocked = p1;
+		m_lockImg.SetActiveSafely(p1);
+		SetSelect(p1: false);
 	}
 
-	public void SetGrey(bool _1)
+	public void SetGrey(bool p1)
 	{
-		m_greyStateCtrl.SetToUIStateExtra(_1 ? "Gray" : "Normal");
+		m_greyStateCtrl.SetToUIStateExtra(p1 ? "Gray" : "Normal");
 	}
 }

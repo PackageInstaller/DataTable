@@ -103,9 +103,9 @@ public class SpineActor : FlatActor
 		}
 	}
 
-	protected override void OnInit(object _1)
+	protected override void OnInit(object p1)
 	{
-		base.OnInit(_1);
+		base.OnInit(p1);
 		m_soundChecker.Init(OnPlayMouthAnimBySoundChecker);
 		m_sGraphic = GetComponentInChildren<SkeletonGraphic>();
 		m_mat = m_sGraphic.material;
@@ -122,29 +122,29 @@ public class SpineActor : FlatActor
 
 	protected override void OnClear()
 	{
-		Blur(_1: false);
+		Blur(p1: false);
 		m_sGraphic.Clear();
 		m_emotionInfoList.Clear();
 		m_sGraphic = null;
 	}
 
-	public override void SetColor(Color _1)
+	public override void SetColor(Color p1)
 	{
 		try
 		{
-			m_sGraphic.color = _1;
+			m_sGraphic.color = p1;
 		}
 		catch
 		{
 		}
 	}
 
-	public override void Play(string _1, string _1, float _1, bool _1)
+	public override void Play(string p1, string p2, float p3, bool p4)
 	{
 		SpineEmotionInfo spineEmotionInfo = null;
 		for (int i = 0; i < m_emotionInfoList.Count; i++)
 		{
-			if (m_emotionInfoList.get_Item(i).emotionName == _1)
+			if (m_emotionInfoList.get_Item(i).emotionName == p2)
 			{
 				spineEmotionInfo = m_emotionInfoList.get_Item(i);
 				break;
@@ -153,22 +153,22 @@ public class SpineActor : FlatActor
 		if (spineEmotionInfo == null)
 		{
 			spineEmotionInfo = new SpineEmotionInfo();
-			spineEmotionInfo.emotionName = _1;
-			spineEmotionInfo.eyeIdle = _1 + "_eye_still";
-			spineEmotionInfo.eyePlay = _1 + "_eye";
-			spineEmotionInfo.mouthIdle = _1 + "_mouth_still";
-			spineEmotionInfo.mouthPlay = _1 + "_mouth";
+			spineEmotionInfo.emotionName = p2;
+			spineEmotionInfo.eyeIdle = p2 + "_eye_still";
+			spineEmotionInfo.eyePlay = p2 + "_eye";
+			spineEmotionInfo.mouthIdle = p2 + "_mouth_still";
+			spineEmotionInfo.mouthPlay = p2 + "_mouth";
 			m_emotionInfoList.Add(spineEmotionInfo);
 		}
-		if (spineEmotionInfo == m_curEmotionInfo && m_curMotionName == _1)
+		if (spineEmotionInfo == m_curEmotionInfo && m_curMotionName == p1)
 		{
 			return;
 		}
 		m_curEmotionInfo = spineEmotionInfo;
-		m_curMotionName = _1;
-		PlayInternal(_1, true, 0, _1, true);
-		PlayInternal(spineEmotionInfo.eyeIdle, true, 1, _1, true);
-		PlayInternal(spineEmotionInfo.mouthIdle, true, 2, _1, true);
+		m_curMotionName = p1;
+		PlayInternal(p1, p2: true, 0, p3, p5: true);
+		PlayInternal(spineEmotionInfo.eyeIdle, p2: true, 1, p3, p5: true);
+		PlayInternal(spineEmotionInfo.mouthIdle, p2: true, 2, p3, p5: true);
 		try
 		{
 			m_sGraphic.Update();
@@ -178,19 +178,19 @@ public class SpineActor : FlatActor
 		}
 	}
 
-	public override void Play(string _1, float _1, bool _1, Action _1 = null)
+	public override void Play(string p1, float p2, bool p3, Action p4 = null)
 	{
-		if (defaultAnimName == _1)
+		if (defaultAnimName == p1)
 		{
-			PlayInternal(_1, true, 0, _1, true);
+			PlayInternal(p1, p2: true, 0, p2, p5: true);
 		}
-		else if (_1 != null)
+		else if (p4 != null)
 		{
-			PlayInternal(_1, _1, 0, _1, _1: false, _1);
+			PlayInternal(p1, p3, 0, p2, p5: false, p4);
 		}
 		else
 		{
-			PlayInternal(_1, _1, 0, _1, _1: false, () =>
+			PlayInternal(p1, p3, 0, p2, p5: false, () =>
 			{
 				Stop(0f);
 			});
@@ -204,19 +204,19 @@ public class SpineActor : FlatActor
 		}
 	}
 
-	public override void Stop(float _1)
+	public override void Stop(float p1)
 	{
 		StopEyeBlink();
 		StopMouthOpenClose();
-		PlayInternal(defaultAnimName, true, 0, _1, true);
+		PlayInternal(defaultAnimName, p2: true, 0, p1, p5: true);
 		m_curMotionName = string.Empty;
 		m_curEmotionInfo = null;
 		try
 		{
 			if (m_sGraphic != null)
 			{
-				m_sGraphic.AnimationState.SetEmptyAnimation(1, _1);
-				m_sGraphic.AnimationState.SetEmptyAnimation(2, _1);
+				m_sGraphic.AnimationState.SetEmptyAnimation(1, p1);
+				m_sGraphic.AnimationState.SetEmptyAnimation(2, p1);
 				m_sGraphic.Update();
 			}
 		}
@@ -226,11 +226,11 @@ public class SpineActor : FlatActor
 		m_isWatingPlayAnimEnd = false;
 	}
 
-	public bool PlayInternal(string _1, bool _1, int _1, float _1, bool _1, Action _1 = null)
+	public bool PlayInternal(string p1, bool p2, int p3, float p4, bool p5, Action p6 = null)
 	{
-		if (m_sGraphic == null || string.IsNullOrEmpty(_1))
+		if (m_sGraphic == null || string.IsNullOrEmpty(p1))
 		{
-			_1?.Invoke();
+			p6?.Invoke();
 			return false;
 		}
 		AnimationStateData animationStateData = null;
@@ -243,20 +243,20 @@ public class SpineActor : FlatActor
 			Debug.LogError(gameObject.name + "的Spine有错误(trycatch)");
 			Debug.LogError(ex.Message + ex.StackTrace);
 		}
-		Spine.Animation animation = GetAnimation(animationStateData, _1);
+		Spine.Animation animation = GetAnimation(animationStateData, p1);
 		if (animation != null)
 		{
 			TrackEntry trackEntry = null;
 			try
 			{
-				trackEntry = m_sGraphic.AnimationState.GetCurrent(_1);
+				trackEntry = m_sGraphic.AnimationState.GetCurrent(p3);
 			}
 			catch
 			{
 			}
-			if ((trackEntry != null && trackEntry.Animation == animation) & _1)
+			if ((trackEntry != null && trackEntry.Animation == animation) & p5)
 			{
-				_1?.Invoke();
+				p6?.Invoke();
 				return false;
 			}
 			TrackEntry trackEntry2 = null;
@@ -264,7 +264,7 @@ public class SpineActor : FlatActor
 			{
 				try
 				{
-					animationStateData.SetMix(trackEntry.Animation.Name, animation.Name, _1);
+					animationStateData.SetMix(trackEntry.Animation.Name, animation.Name, p4);
 				}
 				catch
 				{
@@ -272,7 +272,7 @@ public class SpineActor : FlatActor
 			}
 			try
 			{
-				trackEntry2 = m_sGraphic.AnimationState.SetAnimation(_1, animation, _1);
+				trackEntry2 = m_sGraphic.AnimationState.SetAnimation(p3, animation, p2);
 			}
 			catch
 			{
@@ -281,10 +281,10 @@ public class SpineActor : FlatActor
 			{
 				trackEntry2.TimeScale = 1f;
 			}
-			if (_1 != null && trackEntry2 != null)
+			if (p6 != null && trackEntry2 != null)
 			{
 				m_isWatingPlayAnimEnd = true;
-				m_actionOnEnd = _1;
+				m_actionOnEnd = p6;
 				m_curWatingTime = trackEntry2.AnimationEnd;
 			}
 			else
@@ -294,21 +294,21 @@ public class SpineActor : FlatActor
 			}
 			return true;
 		}
-		_1?.Invoke();
+		p6?.Invoke();
 		return false;
 	}
 
-	public void PauseTrack(int _1)
+	public void PauseTrack(int p1)
 	{
-		SetTimeScale(_1, 0f);
+		SetTimeScale(p1, 0f);
 	}
 
-	public void ResumeTrack(int _1)
+	public void ResumeTrack(int p1)
 	{
-		SetTimeScale(_1, 1f);
+		SetTimeScale(p1, 1f);
 	}
 
-	public override void SetParticleActive(bool _1)
+	public override void SetParticleActive(bool p1)
 	{
 		if (!m_particleSystems.Any())
 		{
@@ -316,25 +316,25 @@ public class SpineActor : FlatActor
 		}
 		foreach (ParticleSystem particleSystem in m_particleSystems)
 		{
-			particleSystem.SetActiveSafely(_1);
+			particleSystem.SetActiveSafely(p1);
 		}
 	}
 
-	private void SetTimeScale(int _1, float _1)
+	private void SetTimeScale(int p1, float p2)
 	{
 		if (!(m_sGraphic == null))
 		{
 			TrackEntry trackEntry = null;
 			try
 			{
-				trackEntry = m_sGraphic.AnimationState.GetCurrent(_1);
+				trackEntry = m_sGraphic.AnimationState.GetCurrent(p1);
 			}
 			catch
 			{
 			}
 			if (trackEntry != null)
 			{
-				trackEntry.TimeScale = _1;
+				trackEntry.TimeScale = p2;
 			}
 		}
 	}
@@ -343,7 +343,7 @@ public class SpineActor : FlatActor
 	{
 		if (m_curEmotionInfo != null)
 		{
-			PlayInternal(m_curEmotionInfo.eyeIdle, true, 1, 0f, true);
+			PlayInternal(m_curEmotionInfo.eyeIdle, p2: true, 1, 0f, p5: true);
 		}
 		base.StopEyeBlink();
 	}
@@ -352,15 +352,15 @@ public class SpineActor : FlatActor
 	{
 		if (m_curEmotionInfo != null)
 		{
-			PlayInternal(m_curEmotionInfo.eyePlay, false, 1, 0f, false);
+			PlayInternal(m_curEmotionInfo.eyePlay, p2: false, 1, 0f, p5: false);
 		}
 	}
 
-	public override void StartMouthOpenClose(float _1, float _1, float _1, float _1, bool _1)
+	public override void StartMouthOpenClose(float p1, float p2, float p3, float p4, bool p5)
 	{
-		m_ignoreSound = _1;
+		m_ignoreSound = p5;
 		m_isMouthOpenCloseAnimPlaying = true;
-		StartMounthAnim(_1: true);
+		StartMounthAnim(p1: true);
 		if (!m_ignoreSound)
 		{
 			m_soundChecker.Start();
@@ -372,7 +372,7 @@ public class SpineActor : FlatActor
 		m_isMouthOpenCloseAnimPlaying = false;
 		m_soundChecker.Stop();
 		m_fIndex = 0;
-		StartMounthAnim(_1: false);
+		StartMounthAnim(p1: false);
 	}
 
 	protected override void Update()
@@ -389,21 +389,21 @@ public class SpineActor : FlatActor
 		m_soundChecker.Tick(Time.deltaTime);
 	}
 
-	private void StartMounthAnim(bool _1)
+	private void StartMounthAnim(bool p1)
 	{
-		if (m_isMouthStarted != _1)
+		if (m_isMouthStarted != p1)
 		{
-			m_isMouthStarted = _1;
+			m_isMouthStarted = p1;
 			if (m_curEmotionInfo != null)
 			{
-				PlayInternal(_1 ? m_curEmotionInfo.mouthPlay : m_curEmotionInfo.mouthIdle, true, 2, 0f, true);
+				PlayInternal(p1 ? m_curEmotionInfo.mouthPlay : m_curEmotionInfo.mouthIdle, p2: true, 2, 0f, p5: true);
 			}
 		}
 	}
 
-	private void OnPlayMouthAnimBySoundChecker(bool _1)
+	private void OnPlayMouthAnimBySoundChecker(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			ResumeTrack(2);
 		}
@@ -423,31 +423,31 @@ public class SpineActor : FlatActor
 		m_sGraphic.freeze = false;
 	}
 
-	public void Blur(bool _1)
+	public void Blur(bool p1)
 	{
 		if (m_sGraphic != null)
 		{
-			m_sGraphic.material.SetFloat("_MipLevel", _1 ? 3 : 0);
+			m_sGraphic.material.SetFloat("_MipLevel", p1 ? 3 : 0);
 		}
 	}
 
-	private Spine.Animation GetAnimation(AnimationStateData _1, string _1)
+	private Spine.Animation GetAnimation(AnimationStateData p1, string p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
 		Spine.Animation animation = null;
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p2))
 		{
 			if (transform.lossyScale.x < 0f)
 			{
-				string animationName = $"{_1}_Inverse";
-				animation = _1.SkeletonData.FindAnimation(animationName);
+				string animationName = $"{p2}_Inverse";
+				animation = p1.SkeletonData.FindAnimation(animationName);
 			}
 			if (animation == null)
 			{
-				animation = _1.SkeletonData.FindAnimation(_1);
+				animation = p1.SkeletonData.FindAnimation(p2);
 			}
 		}
 		return animation;

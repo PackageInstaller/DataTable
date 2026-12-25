@@ -37,11 +37,11 @@ public sealed class ProPeakArenaBattleDateItemInfo : IMessage<ProPeakArenaBattle
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaBattleDateItemInfo(ProPeakArenaBattleDateItemInfo _1)
+	public ProPeakArenaBattleDateItemInfo(ProPeakArenaBattleDateItemInfo p1)
 		: this()
 	{
-		Datas_ = _1.Datas_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Datas_ = p1.Datas_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class ProPeakArenaBattleDateItemInfo : IMessage<ProPeakArenaBattle
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaBattleDateItemInfo);
+		return Equals(p1 as ProPeakArenaBattleDateItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaBattleDateItemInfo _1)
+	public bool Equals(ProPeakArenaBattleDateItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!Datas.Equals(_1.Datas))
+		if (!Datas.Equals(p1.Datas))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class ProPeakArenaBattleDateItemInfo : IMessage<ProPeakArenaBattle
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		Datas_.WriteTo(_1, _map_Datas_codec);
+		Datas_.WriteTo(p1, _map_Datas_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class ProPeakArenaBattleDateItemInfo : IMessage<ProPeakArenaBattle
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaBattleDateItemInfo _1)
+	public void MergeFrom(ProPeakArenaBattleDateItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Datas_.Add(_1.Datas_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Datas_.Add(p1.Datas_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				Datas_.AddEntriesFrom(_1, _map_Datas_codec);
+				Datas_.AddEntriesFrom(p1, _map_Datas_codec);
 			}
 		}
 	}

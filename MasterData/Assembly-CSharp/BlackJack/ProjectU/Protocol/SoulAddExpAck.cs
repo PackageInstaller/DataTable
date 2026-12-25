@@ -80,14 +80,14 @@ public sealed class SoulAddExpAck : IMessage<SoulAddExpAck>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public SoulAddExpAck(SoulAddExpAck _1)
+	public SoulAddExpAck(SoulAddExpAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		PrincipalSoul_ = ((_1.PrincipalSoul_ != null) ? _1.PrincipalSoul_.Clone() : null);
-		CommonMaterials_ = _1.CommonMaterials_.Clone();
-		SoulMaterialInstanceIds_ = _1.SoulMaterialInstanceIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		PrincipalSoul_ = ((p1.PrincipalSoul_ != null) ? p1.PrincipalSoul_.Clone() : null);
+		CommonMaterials_ = p1.CommonMaterials_.Clone();
+		SoulMaterialInstanceIds_ = p1.SoulMaterialInstanceIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class SoulAddExpAck : IMessage<SoulAddExpAck>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SoulAddExpAck);
+		return Equals(p1 as SoulAddExpAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SoulAddExpAck _1)
+	public bool Equals(SoulAddExpAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!object.Equals(PrincipalSoul, _1.PrincipalSoul))
+		if (!object.Equals(PrincipalSoul, p1.PrincipalSoul))
 		{
 			return false;
 		}
-		if (!CommonMaterials_.Equals(_1.CommonMaterials_))
+		if (!CommonMaterials_.Equals(p1.CommonMaterials_))
 		{
 			return false;
 		}
-		if (!SoulMaterialInstanceIds_.Equals(_1.SoulMaterialInstanceIds_))
+		if (!SoulMaterialInstanceIds_.Equals(p1.SoulMaterialInstanceIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class SoulAddExpAck : IMessage<SoulAddExpAck>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (PrincipalSoul_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(PrincipalSoul);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(PrincipalSoul);
 		}
-		CommonMaterials_.WriteTo(_1, _repeated_CommonMaterials_codec);
-		SoulMaterialInstanceIds_.WriteTo(_1, _repeated_SoulMaterialInstanceIds_codec);
+		CommonMaterials_.WriteTo(p1, _repeated_CommonMaterials_codec);
+		SoulMaterialInstanceIds_.WriteTo(p1, _repeated_SoulMaterialInstanceIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,56 +202,56 @@ public sealed class SoulAddExpAck : IMessage<SoulAddExpAck>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SoulAddExpAck _1)
+	public void MergeFrom(SoulAddExpAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.PrincipalSoul_ != null)
+		if (p1.PrincipalSoul_ != null)
 		{
 			if (PrincipalSoul_ == null)
 			{
 				PrincipalSoul_ = new ProBagItemInfo();
 			}
-			PrincipalSoul.MergeFrom(_1.PrincipalSoul);
+			PrincipalSoul.MergeFrom(p1.PrincipalSoul);
 		}
-		CommonMaterials_.Add(_1.CommonMaterials_);
-		SoulMaterialInstanceIds_.Add(_1.SoulMaterialInstanceIds_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		CommonMaterials_.Add(p1.CommonMaterials_);
+		SoulMaterialInstanceIds_.Add(p1.SoulMaterialInstanceIds_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
 				if (PrincipalSoul_ == null)
 				{
 					PrincipalSoul_ = new ProBagItemInfo();
 				}
-				_1.ReadMessage(PrincipalSoul_);
+				p1.ReadMessage(PrincipalSoul_);
 				break;
 			case 26u:
-				CommonMaterials_.AddEntriesFrom(_1, _repeated_CommonMaterials_codec);
+				CommonMaterials_.AddEntriesFrom(p1, _repeated_CommonMaterials_codec);
 				break;
 			case 32u:
 			case 34u:
-				SoulMaterialInstanceIds_.AddEntriesFrom(_1, _repeated_SoulMaterialInstanceIds_codec);
+				SoulMaterialInstanceIds_.AddEntriesFrom(p1, _repeated_SoulMaterialInstanceIds_codec);
 				break;
 			}
 		}

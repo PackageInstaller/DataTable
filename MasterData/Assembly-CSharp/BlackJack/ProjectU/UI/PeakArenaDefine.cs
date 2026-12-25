@@ -69,7 +69,7 @@ public static class PeakArenaDefine
 
 	public static void LoadSeasonConfigParam()
 	{
-		int num = GameStaticVar.gamePlayer._0024OZD();
+		int num = GameStaticVar.gamePlayer._0024QAe();
 		if (num > 0)
 		{
 			ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(num);
@@ -92,10 +92,10 @@ public static class PeakArenaDefine
 		}
 		else
 		{
-			TeamOldWorldHeroNum = (TeamHeroNum = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaMaxTeamMember));
-			SpareHeroNum = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaMaxBackupTeamMember);
-			MercenaryMaxNum = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaMaxMercenary);
-			TeamPlusHeroNum = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaPlusMaxTeamMember);
+			TeamOldWorldHeroNum = (TeamHeroNum = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PeakArenaMaxTeamMember));
+			SpareHeroNum = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PeakArenaMaxBackupTeamMember);
+			MercenaryMaxNum = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PeakArenaMaxMercenary);
+			TeamPlusHeroNum = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PeakArenaPlusMaxTeamMember);
 		}
 	}
 }

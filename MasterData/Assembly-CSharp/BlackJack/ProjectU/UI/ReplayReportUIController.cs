@@ -78,48 +78,48 @@ public class ReplayReportUIController : UIControllerBase
 		m_nextTurnBtn.onClick.AddListener(OnNextTurnBtnClicked);
 	}
 
-	public void SetState(EState _1)
+	public void SetState(EState p1)
 	{
-		string text = string.Empty;
+		string p2 = string.Empty;
 		if (m_state == EState.None)
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case EState.Normal:
-				text = "Normal";
+				p2 = "Normal";
 				break;
 			case EState.Pause:
-				text = "Pause";
+				p2 = "Pause";
 				break;
 			}
 		}
 		else
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case EState.Normal:
-				text = "PauseToNormal";
+				p2 = "PauseToNormal";
 				break;
 			case EState.Pause:
-				text = "NormalToPause";
+				p2 = "NormalToPause";
 				break;
 			}
 		}
-		m_state = _1;
+		m_state = p1;
 		m_canClick = false;
-		m_mainStateCtrl.SetToUIStateExtra(text, _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra(p2, p2: false, p3: true, (bool flag) =>
 		{
 			m_canClick = true;
 		});
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

@@ -80,7 +80,7 @@ public class PriviledgeShortCutUIControl : UIControllerBase
 
 	public void Refresh()
 	{
-		m_goTipPanel.SetActiveSafely(_1: false);
+		m_goTipPanel.SetActiveSafely(p2: false);
 		Dictionary<int, ConfigDataMonthCardInfo> allConfigDataMonthCardInfo = ConfigDataLoader.Instance.GetAllConfigDataMonthCardInfo();
 		giftcfgs.Clear();
 		foreach (KeyValuePair<int, ConfigDataMonthCardInfo> item in allConfigDataMonthCardInfo)
@@ -91,10 +91,10 @@ public class PriviledgeShortCutUIControl : UIControllerBase
 				giftcfgs.Add(configDataGiftStoreItemInfo);
 			}
 		}
-		giftcfgs.Sort((ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo2, ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo3) =>
+		giftcfgs.Sort((ConfigDataGiftStoreItemInfo p1, ConfigDataGiftStoreItemInfo p2) =>
 		{
-			int num = configDataGiftStoreItemInfo2.Sort - configDataGiftStoreItemInfo3.Sort;
-			return (num != 0) ? num : (configDataGiftStoreItemInfo2.ID - configDataGiftStoreItemInfo3.ID);
+			int num = p1.Sort - p2.Sort;
+			return (num != 0) ? num : (p1.ID - p2.ID);
 		});
 		if (giftcfgs.Count > 0)
 		{
@@ -118,45 +118,45 @@ public class PriviledgeShortCutUIControl : UIControllerBase
 	{
 		m_commonUIState.SetToUIStateExtra("Show");
 		Refresh();
-		PlayerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_MonthCard);
-		PlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_MonthCard, PlayerContext.GetCurrServerTime().DayOfYear);
-		PlayerContext.GamePlayer._0024aZd(GameFunctionType.GameFunctionType_MonthCard);
-		PlayerContext.GamePlayer._0024AZd(GameFunctionType.GameFunctionType_MonthCard, 0, new List<int>(ConfigDataLoader.Instance.GetAllConfigDataMonthCardInfo().Keys));
+		PlayerContext.GamePlayer._0024yaD(GameFunctionType.GameFunctionType_MonthCard);
+		PlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_MonthCard, PlayerContext.GetCurrServerTime().DayOfYear);
+		PlayerContext.GamePlayer._0024cAD(GameFunctionType.GameFunctionType_MonthCard);
+		PlayerContext.GamePlayer._0024CAD(GameFunctionType.GameFunctionType_MonthCard, 0, new List<int>(ConfigDataLoader.Instance.GetAllConfigDataMonthCardInfo().Keys));
 		StoreUITask.UpdatePrivilegeRedPoint();
 	}
 
-	public void OnClose(Action _1)
+	public void OnClose(Action p1)
 	{
-		m_commonUIState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_commonUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			_1();
+			p1();
 		});
 	}
 
-	public void OnBuy(ConfigDataGiftStoreItemInfo _1)
+	public void OnBuy(ConfigDataGiftStoreItemInfo p1)
 	{
 		if (OnBuyConfirm != null)
 		{
-			OnBuyConfirm(_1);
+			OnBuyConfirm(p1);
 		}
 	}
 
-	public void OnClick(ConfigDataGiftStoreItemInfo _1, GameObject _1)
+	public void OnClick(ConfigDataGiftStoreItemInfo p1, GameObject p2)
 	{
-		m_stateTipPanel.GetComponent<RectTransform>().anchoredPosition = _1.GetComponent<RectTransform>().anchoredPosition;
+		m_stateTipPanel.GetComponent<RectTransform>().anchoredPosition = p2.GetComponent<RectTransform>().anchoredPosition;
 		m_stateTipPanel.SetToUIStateExtra("Show");
-		ConfigDataMonthCardInfo configDataMonthCardInfo = ConfigDataLoader.Instance.GetConfigDataMonthCardInfo(_1.ID);
+		ConfigDataMonthCardInfo configDataMonthCardInfo = ConfigDataLoader.Instance.GetConfigDataMonthCardInfo(p1.ID);
 		if (configDataMonthCardInfo != null)
 		{
-			m_txtDes.text = ConfigDataUtils._0024MGb(configDataMonthCardInfo.DescStrKey);
+			m_txtDes.text = ConfigDataUtils._0024Shb(configDataMonthCardInfo.DescStrKey);
 		}
 	}
 
 	public void OnCloseTip()
 	{
-		m_stateTipPanel.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_stateTipPanel.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			m_goTipPanel.SetActiveSafely(_1: false);
+			m_goTipPanel.SetActiveSafely(p2: false);
 		});
 	}
 }

@@ -23,7 +23,7 @@ public sealed class ConfigDataTerrainBufInfo : IMessage<ConfigDataTerrainBufInfo
 
 	public const int ConfilcGridTypeFieldNumber = 4;
 
-	private static readonly FieldCodec<GridType> _repeated_ConfilcGridType_codec = FieldCodec.ForEnum(34u, (GridType result) => (int)result, (int result) => (GridType)result);
+	private static readonly FieldCodec<GridType> _repeated_ConfilcGridType_codec = FieldCodec.ForEnum(34u, (GridType p1) => (int)p1, (int p1) => (GridType)p1);
 
 	private RepeatedField<GridType> ConfilcGridType_ = CommonFields.DefaultGridTypes;
 
@@ -80,14 +80,14 @@ public sealed class ConfigDataTerrainBufInfo : IMessage<ConfigDataTerrainBufInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTerrainBufInfo(ConfigDataTerrainBufInfo _1)
+	public ConfigDataTerrainBufInfo(ConfigDataTerrainBufInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LifePeriodTurnCount_ = _1.LifePeriodTurnCount_;
-		ConfilcGridType_ = _1.ConfilcGridType_.Clone();
-		EventHandlerList_ = _1.EventHandlerList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LifePeriodTurnCount_ = p1.LifePeriodTurnCount_;
+		ConfilcGridType_ = p1.ConfilcGridType_.Clone();
+		EventHandlerList_ = p1.EventHandlerList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class ConfigDataTerrainBufInfo : IMessage<ConfigDataTerrainBufInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTerrainBufInfo);
+		return Equals(p1 as ConfigDataTerrainBufInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTerrainBufInfo _1)
+	public bool Equals(ConfigDataTerrainBufInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (LifePeriodTurnCount != _1.LifePeriodTurnCount)
+		if (LifePeriodTurnCount != p1.LifePeriodTurnCount)
 		{
 			return false;
 		}
-		if (!ConfilcGridType_.Equals(_1.ConfilcGridType_))
+		if (!ConfilcGridType_.Equals(p1.ConfilcGridType_))
 		{
 			return false;
 		}
-		if (!EventHandlerList_.Equals(_1.EventHandlerList_))
+		if (!EventHandlerList_.Equals(p1.EventHandlerList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class ConfigDataTerrainBufInfo : IMessage<ConfigDataTerrainBufInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (LifePeriodTurnCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LifePeriodTurnCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LifePeriodTurnCount);
 		}
-		ConfilcGridType_.WriteTo(_1, _repeated_ConfilcGridType_codec);
-		EventHandlerList_.WriteTo(_1, _repeated_EventHandlerList_codec);
+		ConfilcGridType_.WriteTo(p1, _repeated_ConfilcGridType_codec);
+		EventHandlerList_.WriteTo(p1, _repeated_EventHandlerList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,24 +202,24 @@ public sealed class ConfigDataTerrainBufInfo : IMessage<ConfigDataTerrainBufInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTerrainBufInfo _1)
+	public void MergeFrom(ConfigDataTerrainBufInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.LifePeriodTurnCount != 0)
+		if (p1.LifePeriodTurnCount != 0)
 		{
-			LifePeriodTurnCount = _1.LifePeriodTurnCount;
+			LifePeriodTurnCount = p1.LifePeriodTurnCount;
 		}
 		if (ConfilcGridType_ == CommonFields.DefaultGridTypes)
 		{
 			ConfilcGridType_ = CommonFields.TempGridTypes;
-			ConfilcGridType_.Add(_1.ConfilcGridType_);
+			ConfilcGridType_.Add(p1.ConfilcGridType_);
 			if (ConfilcGridType_.Count != 0)
 			{
 				CommonFields.TempGridTypes = new RepeatedField<GridType>();
@@ -231,12 +231,12 @@ public sealed class ConfigDataTerrainBufInfo : IMessage<ConfigDataTerrainBufInfo
 		}
 		else
 		{
-			ConfilcGridType_.Add(_1.ConfilcGridType_);
+			ConfilcGridType_.Add(p1.ConfilcGridType_);
 		}
 		if (EventHandlerList_ == CommonFields.DefaultInts)
 		{
 			EventHandlerList_ = CommonFields.TempInts;
-			EventHandlerList_.Add(_1.EventHandlerList_);
+			EventHandlerList_.Add(p1.EventHandlerList_);
 			if (EventHandlerList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -248,34 +248,34 @@ public sealed class ConfigDataTerrainBufInfo : IMessage<ConfigDataTerrainBufInfo
 		}
 		else
 		{
-			EventHandlerList_.Add(_1.EventHandlerList_);
+			EventHandlerList_.Add(p1.EventHandlerList_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				LifePeriodTurnCount = _1.ReadInt32();
+				LifePeriodTurnCount = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (ConfilcGridType_ == CommonFields.DefaultGridTypes)
 				{
 					ConfilcGridType_ = CommonFields.TempGridTypes;
-					ConfilcGridType_.AddEntriesFrom(_1, _repeated_ConfilcGridType_codec);
+					ConfilcGridType_.AddEntriesFrom(p1, _repeated_ConfilcGridType_codec);
 					if (ConfilcGridType_.Count != 0)
 					{
 						CommonFields.TempGridTypes = new RepeatedField<GridType>();
@@ -287,7 +287,7 @@ public sealed class ConfigDataTerrainBufInfo : IMessage<ConfigDataTerrainBufInfo
 				}
 				else
 				{
-					ConfilcGridType_.AddEntriesFrom(_1, _repeated_ConfilcGridType_codec);
+					ConfilcGridType_.AddEntriesFrom(p1, _repeated_ConfilcGridType_codec);
 				}
 				break;
 			case 40u:
@@ -295,7 +295,7 @@ public sealed class ConfigDataTerrainBufInfo : IMessage<ConfigDataTerrainBufInfo
 				if (EventHandlerList_ == CommonFields.DefaultInts)
 				{
 					EventHandlerList_ = CommonFields.TempInts;
-					EventHandlerList_.AddEntriesFrom(_1, _repeated_EventHandlerList_codec);
+					EventHandlerList_.AddEntriesFrom(p1, _repeated_EventHandlerList_codec);
 					if (EventHandlerList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -307,7 +307,7 @@ public sealed class ConfigDataTerrainBufInfo : IMessage<ConfigDataTerrainBufInfo
 				}
 				else
 				{
-					EventHandlerList_.AddEntriesFrom(_1, _repeated_EventHandlerList_codec);
+					EventHandlerList_.AddEntriesFrom(p1, _repeated_EventHandlerList_codec);
 				}
 				break;
 			}

@@ -7,10 +7,10 @@ namespace BlackJack.ProjectU.Common;
 public class StorySummaryCataLogOfClientInfo
 {
 	[CompilerGenerated]
-	private readonly List<StorySummaryCataLogOfClientInfo> _0024pSA;
+	private readonly List<StorySummaryCataLogOfClientInfo> _0024itA;
 
 	[CompilerGenerated]
-	private ConfigDataStorySumCatalogInfo _0024PSA;
+	private ConfigDataStorySumCatalogInfo _0024ItA;
 
 	public int CataLogId => Conf.ID;
 
@@ -19,7 +19,7 @@ public class StorySummaryCataLogOfClientInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pSA;
+			return _0024itA;
 		}
 	}
 
@@ -28,18 +28,18 @@ public class StorySummaryCataLogOfClientInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PSA;
+			return _0024ItA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PSA = value;
+			_0024ItA = value;
 		}
 	}
 
-	public StorySummaryCataLogOfClientInfo(int _1)
+	public StorySummaryCataLogOfClientInfo(int p1)
 	{
-		_0024pSA = new List<StorySummaryCataLogOfClientInfo>();
-		Conf = ConfigDataLoader.Instance.GetConfigDataStorySumCatalogInfo(_1);
+		_0024itA = new List<StorySummaryCataLogOfClientInfo>();
+		Conf = ConfigDataLoader.Instance.GetConfigDataStorySumCatalogInfo(p1);
 	}
 }

@@ -2,23 +2,23 @@ namespace behaviac;
 
 public class ComputeValueInt : IComputeValue<int>, IComputeValue
 {
-	public int _0024dYc(int _1, int _1)
+	public int _0024yzc(int p1, int p2)
 	{
-		return _1 + _1;
+		return p1 + p2;
 	}
 
-	public int _0024DYc(int _1, int _1)
+	public int _0024Yzc(int p1, int p2)
 	{
-		return _1 - _1;
+		return p1 - p2;
 	}
 
-	public int _0024eYc(int _1, int _1)
+	public int _0024zzc(int p1, int p2)
 	{
-		return _1 * _1;
+		return p1 * p2;
 	}
 
-	public int _0024EYc(int _1, int _1)
+	public int _0024Zzc(int p1, int p2)
 	{
-		return _1 / _1;
+		return p1 / p2;
 	}
 }

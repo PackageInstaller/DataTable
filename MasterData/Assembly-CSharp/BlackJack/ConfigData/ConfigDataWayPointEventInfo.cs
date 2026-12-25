@@ -793,7 +793,7 @@ public sealed class ConfigDataWayPointEventInfo : IMessage<ConfigDataWayPointEve
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -808,7 +808,7 @@ public sealed class ConfigDataWayPointEventInfo : IMessage<ConfigDataWayPointEve
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	public int GetWayPointId()
 	{
@@ -825,58 +825,58 @@ public sealed class ConfigDataWayPointEventInfo : IMessage<ConfigDataWayPointEve
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWayPointEventInfo(ConfigDataWayPointEventInfo _1)
+	public ConfigDataWayPointEventInfo(ConfigDataWayPointEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		EventType_ = _1.EventType_;
-		FuncType_ = _1.FuncType_;
-		FuncTypeParam_ = _1.FuncTypeParam_;
-		FuncTypeParam2_ = _1.FuncTypeParam2_;
-		EventShowType_ = _1.EventShowType_;
-		WayPointIds_ = _1.WayPointIds_.Clone();
-		CharImageId_ = _1.CharImageId_;
-		MotionName_ = _1.MotionName_;
-		EmotionName_ = _1.EmotionName_;
-		Model_ = _1.Model_;
-		CharId_ = _1.CharId_;
-		MapIcon_ = _1.MapIcon_;
-		MapIconY_ = _1.MapIconY_;
-		TipIcon_ = _1.TipIcon_;
-		TipIconY_ = _1.TipIconY_;
-		ItemIcon_ = _1.ItemIcon_;
-		IsDanger_ = _1.IsDanger_;
-		IsTreasure_ = _1.IsTreasure_;
-		DialogEvent_ = _1.DialogEvent_;
-		DialogBeforeId_ = _1.DialogBeforeId_;
-		DialogAfterId_ = _1.DialogAfterId_;
-		CutInVideoIdBefore_ = _1.CutInVideoIdBefore_;
-		CutInVideoId_ = _1.CutInVideoId_;
-		DisplayCondition_ = _1.DisplayCondition_.Clone();
-		UnlockCondition_ = _1.UnlockCondition_.Clone();
-		DisappearCondition_ = _1.DisappearCondition_.Clone();
-		FirstPlayerExpReward_ = _1.FirstPlayerExpReward_;
-		PlayerExpReward_ = _1.PlayerExpReward_;
-		FirstCharacterExpReward_ = _1.FirstCharacterExpReward_;
-		CharacterExpReward_ = _1.CharacterExpReward_;
-		FirstEnergySuccess_ = _1.FirstEnergySuccess_;
-		EnergySuccess_ = _1.EnergySuccess_;
-		EnergyFail_ = _1.EnergyFail_;
-		FirstRewardDropId_ = _1.FirstRewardDropId_;
-		RewardDropId_ = _1.RewardDropId_;
-		ToCamp_ = _1.ToCamp_;
-		CombatIdle_ = _1.CombatIdle_;
-		DisplayShowStateId_ = _1.DisplayShowStateId_;
-		UnLockShowStateId_ = _1.UnLockShowStateId_;
-		CompleteShowStateId_ = _1.CompleteShowStateId_;
-		FindPathSkip_ = _1.FindPathSkip_;
-		CompleteBackToWorld_ = _1.CompleteBackToWorld_;
-		WinBuffId_ = _1.WinBuffId_;
-		ShowStageCharId_ = _1.ShowStageCharId_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		EventType_ = p1.EventType_;
+		FuncType_ = p1.FuncType_;
+		FuncTypeParam_ = p1.FuncTypeParam_;
+		FuncTypeParam2_ = p1.FuncTypeParam2_;
+		EventShowType_ = p1.EventShowType_;
+		WayPointIds_ = p1.WayPointIds_.Clone();
+		CharImageId_ = p1.CharImageId_;
+		MotionName_ = p1.MotionName_;
+		EmotionName_ = p1.EmotionName_;
+		Model_ = p1.Model_;
+		CharId_ = p1.CharId_;
+		MapIcon_ = p1.MapIcon_;
+		MapIconY_ = p1.MapIconY_;
+		TipIcon_ = p1.TipIcon_;
+		TipIconY_ = p1.TipIconY_;
+		ItemIcon_ = p1.ItemIcon_;
+		IsDanger_ = p1.IsDanger_;
+		IsTreasure_ = p1.IsTreasure_;
+		DialogEvent_ = p1.DialogEvent_;
+		DialogBeforeId_ = p1.DialogBeforeId_;
+		DialogAfterId_ = p1.DialogAfterId_;
+		CutInVideoIdBefore_ = p1.CutInVideoIdBefore_;
+		CutInVideoId_ = p1.CutInVideoId_;
+		DisplayCondition_ = p1.DisplayCondition_.Clone();
+		UnlockCondition_ = p1.UnlockCondition_.Clone();
+		DisappearCondition_ = p1.DisappearCondition_.Clone();
+		FirstPlayerExpReward_ = p1.FirstPlayerExpReward_;
+		PlayerExpReward_ = p1.PlayerExpReward_;
+		FirstCharacterExpReward_ = p1.FirstCharacterExpReward_;
+		CharacterExpReward_ = p1.CharacterExpReward_;
+		FirstEnergySuccess_ = p1.FirstEnergySuccess_;
+		EnergySuccess_ = p1.EnergySuccess_;
+		EnergyFail_ = p1.EnergyFail_;
+		FirstRewardDropId_ = p1.FirstRewardDropId_;
+		RewardDropId_ = p1.RewardDropId_;
+		ToCamp_ = p1.ToCamp_;
+		CombatIdle_ = p1.CombatIdle_;
+		DisplayShowStateId_ = p1.DisplayShowStateId_;
+		UnLockShowStateId_ = p1.UnLockShowStateId_;
+		CompleteShowStateId_ = p1.CompleteShowStateId_;
+		FindPathSkip_ = p1.FindPathSkip_;
+		CompleteBackToWorld_ = p1.CompleteBackToWorld_;
+		WinBuffId_ = p1.WinBuffId_;
+		ShowStageCharId_ = p1.ShowStageCharId_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -886,215 +886,215 @@ public sealed class ConfigDataWayPointEventInfo : IMessage<ConfigDataWayPointEve
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWayPointEventInfo);
+		return Equals(p1 as ConfigDataWayPointEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWayPointEventInfo _1)
+	public bool Equals(ConfigDataWayPointEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (EventType != _1.EventType)
+		if (EventType != p1.EventType)
 		{
 			return false;
 		}
-		if (FuncType != _1.FuncType)
+		if (FuncType != p1.FuncType)
 		{
 			return false;
 		}
-		if (FuncTypeParam != _1.FuncTypeParam)
+		if (FuncTypeParam != p1.FuncTypeParam)
 		{
 			return false;
 		}
-		if (FuncTypeParam2 != _1.FuncTypeParam2)
+		if (FuncTypeParam2 != p1.FuncTypeParam2)
 		{
 			return false;
 		}
-		if (EventShowType != _1.EventShowType)
+		if (EventShowType != p1.EventShowType)
 		{
 			return false;
 		}
-		if (!WayPointIds_.Equals(_1.WayPointIds_))
+		if (!WayPointIds_.Equals(p1.WayPointIds_))
 		{
 			return false;
 		}
-		if (CharImageId != _1.CharImageId)
+		if (CharImageId != p1.CharImageId)
 		{
 			return false;
 		}
-		if (MotionName != _1.MotionName)
+		if (MotionName != p1.MotionName)
 		{
 			return false;
 		}
-		if (EmotionName != _1.EmotionName)
+		if (EmotionName != p1.EmotionName)
 		{
 			return false;
 		}
-		if (Model != _1.Model)
+		if (Model != p1.Model)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (MapIcon != _1.MapIcon)
+		if (MapIcon != p1.MapIcon)
 		{
 			return false;
 		}
-		if (MapIconY != _1.MapIconY)
+		if (MapIconY != p1.MapIconY)
 		{
 			return false;
 		}
-		if (TipIcon != _1.TipIcon)
+		if (TipIcon != p1.TipIcon)
 		{
 			return false;
 		}
-		if (TipIconY != _1.TipIconY)
+		if (TipIconY != p1.TipIconY)
 		{
 			return false;
 		}
-		if (ItemIcon != _1.ItemIcon)
+		if (ItemIcon != p1.ItemIcon)
 		{
 			return false;
 		}
-		if (IsDanger != _1.IsDanger)
+		if (IsDanger != p1.IsDanger)
 		{
 			return false;
 		}
-		if (IsTreasure != _1.IsTreasure)
+		if (IsTreasure != p1.IsTreasure)
 		{
 			return false;
 		}
-		if (DialogEvent != _1.DialogEvent)
+		if (DialogEvent != p1.DialogEvent)
 		{
 			return false;
 		}
-		if (DialogBeforeId != _1.DialogBeforeId)
+		if (DialogBeforeId != p1.DialogBeforeId)
 		{
 			return false;
 		}
-		if (DialogAfterId != _1.DialogAfterId)
+		if (DialogAfterId != p1.DialogAfterId)
 		{
 			return false;
 		}
-		if (CutInVideoIdBefore != _1.CutInVideoIdBefore)
+		if (CutInVideoIdBefore != p1.CutInVideoIdBefore)
 		{
 			return false;
 		}
-		if (CutInVideoId != _1.CutInVideoId)
+		if (CutInVideoId != p1.CutInVideoId)
 		{
 			return false;
 		}
-		if (!DisplayCondition_.Equals(_1.DisplayCondition_))
+		if (!DisplayCondition_.Equals(p1.DisplayCondition_))
 		{
 			return false;
 		}
-		if (!UnlockCondition_.Equals(_1.UnlockCondition_))
+		if (!UnlockCondition_.Equals(p1.UnlockCondition_))
 		{
 			return false;
 		}
-		if (!DisappearCondition_.Equals(_1.DisappearCondition_))
+		if (!DisappearCondition_.Equals(p1.DisappearCondition_))
 		{
 			return false;
 		}
-		if (FirstPlayerExpReward != _1.FirstPlayerExpReward)
+		if (FirstPlayerExpReward != p1.FirstPlayerExpReward)
 		{
 			return false;
 		}
-		if (PlayerExpReward != _1.PlayerExpReward)
+		if (PlayerExpReward != p1.PlayerExpReward)
 		{
 			return false;
 		}
-		if (FirstCharacterExpReward != _1.FirstCharacterExpReward)
+		if (FirstCharacterExpReward != p1.FirstCharacterExpReward)
 		{
 			return false;
 		}
-		if (CharacterExpReward != _1.CharacterExpReward)
+		if (CharacterExpReward != p1.CharacterExpReward)
 		{
 			return false;
 		}
-		if (FirstEnergySuccess != _1.FirstEnergySuccess)
+		if (FirstEnergySuccess != p1.FirstEnergySuccess)
 		{
 			return false;
 		}
-		if (EnergySuccess != _1.EnergySuccess)
+		if (EnergySuccess != p1.EnergySuccess)
 		{
 			return false;
 		}
-		if (EnergyFail != _1.EnergyFail)
+		if (EnergyFail != p1.EnergyFail)
 		{
 			return false;
 		}
-		if (FirstRewardDropId != _1.FirstRewardDropId)
+		if (FirstRewardDropId != p1.FirstRewardDropId)
 		{
 			return false;
 		}
-		if (RewardDropId != _1.RewardDropId)
+		if (RewardDropId != p1.RewardDropId)
 		{
 			return false;
 		}
-		if (ToCamp != _1.ToCamp)
+		if (ToCamp != p1.ToCamp)
 		{
 			return false;
 		}
-		if (CombatIdle != _1.CombatIdle)
+		if (CombatIdle != p1.CombatIdle)
 		{
 			return false;
 		}
-		if (DisplayShowStateId != _1.DisplayShowStateId)
+		if (DisplayShowStateId != p1.DisplayShowStateId)
 		{
 			return false;
 		}
-		if (UnLockShowStateId != _1.UnLockShowStateId)
+		if (UnLockShowStateId != p1.UnLockShowStateId)
 		{
 			return false;
 		}
-		if (CompleteShowStateId != _1.CompleteShowStateId)
+		if (CompleteShowStateId != p1.CompleteShowStateId)
 		{
 			return false;
 		}
-		if (FindPathSkip != _1.FindPathSkip)
+		if (FindPathSkip != p1.FindPathSkip)
 		{
 			return false;
 		}
-		if (CompleteBackToWorld != _1.CompleteBackToWorld)
+		if (CompleteBackToWorld != p1.CompleteBackToWorld)
 		{
 			return false;
 		}
-		if (WinBuffId != _1.WinBuffId)
+		if (WinBuffId != p1.WinBuffId)
 		{
 			return false;
 		}
-		if (!ShowStageCharId_.Equals(_1.ShowStageCharId_))
+		if (!ShowStageCharId_.Equals(p1.ShowStageCharId_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -1292,231 +1292,231 @@ public sealed class ConfigDataWayPointEventInfo : IMessage<ConfigDataWayPointEve
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (EventType != WayPointEventType.WayPointEventType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)EventType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)EventType);
 		}
 		if (FuncType != WayPointEventFuncType.WayPointEventFuncType_Unknow)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)FuncType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)FuncType);
 		}
 		if (FuncTypeParam != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(FuncTypeParam);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(FuncTypeParam);
 		}
 		if (FuncTypeParam2 != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(FuncTypeParam2);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(FuncTypeParam2);
 		}
 		if (EventShowType != WayPointEventShowType.WayPointEventShowType_UnKnown)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)EventShowType);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)EventShowType);
 		}
-		WayPointIds_.WriteTo(_1, _repeated_WayPointIds_codec);
+		WayPointIds_.WriteTo(p1, _repeated_WayPointIds_codec);
 		if (CharImageId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(CharImageId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(CharImageId);
 		}
 		if (MotionName.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(MotionName);
+			p1.WriteRawTag(90);
+			p1.WriteString(MotionName);
 		}
 		if (EmotionName.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(EmotionName);
+			p1.WriteRawTag(98);
+			p1.WriteString(EmotionName);
 		}
 		if (Model.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(Model);
+			p1.WriteRawTag(106);
+			p1.WriteString(Model);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(CharId);
 		}
 		if (MapIcon.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(MapIcon);
+			p1.WriteRawTag(122);
+			p1.WriteString(MapIcon);
 		}
 		if (MapIconY != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(MapIconY);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(MapIconY);
 		}
 		if (TipIcon.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(TipIcon);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(TipIcon);
 		}
 		if (TipIconY != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(TipIconY);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(TipIconY);
 		}
 		if (ItemIcon.Length != 0)
 		{
-			_1.WriteRawTag(154, 1);
-			_1.WriteString(ItemIcon);
+			p1.WriteRawTag(154, 1);
+			p1.WriteString(ItemIcon);
 		}
 		if (IsDanger)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteBool(IsDanger);
+			p1.WriteRawTag(160, 1);
+			p1.WriteBool(IsDanger);
 		}
 		if (IsTreasure)
 		{
-			_1.WriteRawTag(168, 1);
-			_1.WriteBool(IsTreasure);
+			p1.WriteRawTag(168, 1);
+			p1.WriteBool(IsTreasure);
 		}
 		if (DialogEvent != 0)
 		{
-			_1.WriteRawTag(176, 1);
-			_1.WriteInt32(DialogEvent);
+			p1.WriteRawTag(176, 1);
+			p1.WriteInt32(DialogEvent);
 		}
 		if (DialogBeforeId != 0)
 		{
-			_1.WriteRawTag(184, 1);
-			_1.WriteInt32(DialogBeforeId);
+			p1.WriteRawTag(184, 1);
+			p1.WriteInt32(DialogBeforeId);
 		}
 		if (DialogAfterId != 0)
 		{
-			_1.WriteRawTag(192, 1);
-			_1.WriteInt32(DialogAfterId);
+			p1.WriteRawTag(192, 1);
+			p1.WriteInt32(DialogAfterId);
 		}
 		if (CutInVideoIdBefore != 0)
 		{
-			_1.WriteRawTag(200, 1);
-			_1.WriteInt32(CutInVideoIdBefore);
+			p1.WriteRawTag(200, 1);
+			p1.WriteInt32(CutInVideoIdBefore);
 		}
 		if (CutInVideoId != 0)
 		{
-			_1.WriteRawTag(208, 1);
-			_1.WriteInt32(CutInVideoId);
+			p1.WriteRawTag(208, 1);
+			p1.WriteInt32(CutInVideoId);
 		}
-		DisplayCondition_.WriteTo(_1, _repeated_DisplayCondition_codec);
-		UnlockCondition_.WriteTo(_1, _repeated_UnlockCondition_codec);
-		DisappearCondition_.WriteTo(_1, _repeated_DisappearCondition_codec);
+		DisplayCondition_.WriteTo(p1, _repeated_DisplayCondition_codec);
+		UnlockCondition_.WriteTo(p1, _repeated_UnlockCondition_codec);
+		DisappearCondition_.WriteTo(p1, _repeated_DisappearCondition_codec);
 		if (FirstPlayerExpReward != 0)
 		{
-			_1.WriteRawTag(240, 1);
-			_1.WriteInt32(FirstPlayerExpReward);
+			p1.WriteRawTag(240, 1);
+			p1.WriteInt32(FirstPlayerExpReward);
 		}
 		if (PlayerExpReward != 0)
 		{
-			_1.WriteRawTag(248, 1);
-			_1.WriteInt32(PlayerExpReward);
+			p1.WriteRawTag(248, 1);
+			p1.WriteInt32(PlayerExpReward);
 		}
 		if (FirstCharacterExpReward != 0)
 		{
-			_1.WriteRawTag(128, 2);
-			_1.WriteInt32(FirstCharacterExpReward);
+			p1.WriteRawTag(128, 2);
+			p1.WriteInt32(FirstCharacterExpReward);
 		}
 		if (CharacterExpReward != 0)
 		{
-			_1.WriteRawTag(136, 2);
-			_1.WriteInt32(CharacterExpReward);
+			p1.WriteRawTag(136, 2);
+			p1.WriteInt32(CharacterExpReward);
 		}
 		if (FirstEnergySuccess != 0)
 		{
-			_1.WriteRawTag(144, 2);
-			_1.WriteInt32(FirstEnergySuccess);
+			p1.WriteRawTag(144, 2);
+			p1.WriteInt32(FirstEnergySuccess);
 		}
 		if (EnergySuccess != 0)
 		{
-			_1.WriteRawTag(152, 2);
-			_1.WriteInt32(EnergySuccess);
+			p1.WriteRawTag(152, 2);
+			p1.WriteInt32(EnergySuccess);
 		}
 		if (EnergyFail != 0)
 		{
-			_1.WriteRawTag(160, 2);
-			_1.WriteInt32(EnergyFail);
+			p1.WriteRawTag(160, 2);
+			p1.WriteInt32(EnergyFail);
 		}
 		if (FirstRewardDropId != 0)
 		{
-			_1.WriteRawTag(168, 2);
-			_1.WriteInt32(FirstRewardDropId);
+			p1.WriteRawTag(168, 2);
+			p1.WriteInt32(FirstRewardDropId);
 		}
 		if (RewardDropId != 0)
 		{
-			_1.WriteRawTag(176, 2);
-			_1.WriteInt32(RewardDropId);
+			p1.WriteRawTag(176, 2);
+			p1.WriteInt32(RewardDropId);
 		}
 		if (ToCamp)
 		{
-			_1.WriteRawTag(184, 2);
-			_1.WriteBool(ToCamp);
+			p1.WriteRawTag(184, 2);
+			p1.WriteBool(ToCamp);
 		}
 		if (CombatIdle)
 		{
-			_1.WriteRawTag(192, 2);
-			_1.WriteBool(CombatIdle);
+			p1.WriteRawTag(192, 2);
+			p1.WriteBool(CombatIdle);
 		}
 		if (DisplayShowStateId != 0)
 		{
-			_1.WriteRawTag(200, 2);
-			_1.WriteInt32(DisplayShowStateId);
+			p1.WriteRawTag(200, 2);
+			p1.WriteInt32(DisplayShowStateId);
 		}
 		if (UnLockShowStateId != 0)
 		{
-			_1.WriteRawTag(208, 2);
-			_1.WriteInt32(UnLockShowStateId);
+			p1.WriteRawTag(208, 2);
+			p1.WriteInt32(UnLockShowStateId);
 		}
 		if (CompleteShowStateId != 0)
 		{
-			_1.WriteRawTag(216, 2);
-			_1.WriteInt32(CompleteShowStateId);
+			p1.WriteRawTag(216, 2);
+			p1.WriteInt32(CompleteShowStateId);
 		}
 		if (FindPathSkip)
 		{
-			_1.WriteRawTag(224, 2);
-			_1.WriteBool(FindPathSkip);
+			p1.WriteRawTag(224, 2);
+			p1.WriteBool(FindPathSkip);
 		}
 		if (CompleteBackToWorld)
 		{
-			_1.WriteRawTag(232, 2);
-			_1.WriteBool(CompleteBackToWorld);
+			p1.WriteRawTag(232, 2);
+			p1.WriteBool(CompleteBackToWorld);
 		}
 		if (WinBuffId != 0)
 		{
-			_1.WriteRawTag(240, 2);
-			_1.WriteInt32(WinBuffId);
+			p1.WriteRawTag(240, 2);
+			p1.WriteInt32(WinBuffId);
 		}
-		ShowStageCharId_.WriteTo(_1, _repeated_ShowStageCharId_codec);
+		ShowStageCharId_.WriteTo(p1, _repeated_ShowStageCharId_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 3);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(130, 3);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 3);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(138, 3);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -1709,44 +1709,44 @@ public sealed class ConfigDataWayPointEventInfo : IMessage<ConfigDataWayPointEve
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWayPointEventInfo _1)
+	public void MergeFrom(ConfigDataWayPointEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.EventType != WayPointEventType.WayPointEventType_Unknow)
+		if (p1.EventType != WayPointEventType.WayPointEventType_Unknow)
 		{
-			EventType = _1.EventType;
+			EventType = p1.EventType;
 		}
-		if (_1.FuncType != WayPointEventFuncType.WayPointEventFuncType_Unknow)
+		if (p1.FuncType != WayPointEventFuncType.WayPointEventFuncType_Unknow)
 		{
-			FuncType = _1.FuncType;
+			FuncType = p1.FuncType;
 		}
-		if (_1.FuncTypeParam != 0)
+		if (p1.FuncTypeParam != 0)
 		{
-			FuncTypeParam = _1.FuncTypeParam;
+			FuncTypeParam = p1.FuncTypeParam;
 		}
-		if (_1.FuncTypeParam2 != 0)
+		if (p1.FuncTypeParam2 != 0)
 		{
-			FuncTypeParam2 = _1.FuncTypeParam2;
+			FuncTypeParam2 = p1.FuncTypeParam2;
 		}
-		if (_1.EventShowType != WayPointEventShowType.WayPointEventShowType_UnKnown)
+		if (p1.EventShowType != WayPointEventShowType.WayPointEventShowType_UnKnown)
 		{
-			EventShowType = _1.EventShowType;
+			EventShowType = p1.EventShowType;
 		}
 		if (WayPointIds_ == CommonFields.DefaultInts)
 		{
 			WayPointIds_ = CommonFields.TempInts;
-			WayPointIds_.Add(_1.WayPointIds_);
+			WayPointIds_.Add(p1.WayPointIds_);
 			if (WayPointIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1758,80 +1758,80 @@ public sealed class ConfigDataWayPointEventInfo : IMessage<ConfigDataWayPointEve
 		}
 		else
 		{
-			WayPointIds_.Add(_1.WayPointIds_);
+			WayPointIds_.Add(p1.WayPointIds_);
 		}
-		if (_1.CharImageId != 0)
+		if (p1.CharImageId != 0)
 		{
-			CharImageId = _1.CharImageId;
+			CharImageId = p1.CharImageId;
 		}
-		if (_1.MotionName.Length != 0)
+		if (p1.MotionName.Length != 0)
 		{
-			MotionName = _1.MotionName;
+			MotionName = p1.MotionName;
 		}
-		if (_1.EmotionName.Length != 0)
+		if (p1.EmotionName.Length != 0)
 		{
-			EmotionName = _1.EmotionName;
+			EmotionName = p1.EmotionName;
 		}
-		if (_1.Model.Length != 0)
+		if (p1.Model.Length != 0)
 		{
-			Model = _1.Model;
+			Model = p1.Model;
 		}
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			CharId = _1.CharId;
+			CharId = p1.CharId;
 		}
-		if (_1.MapIcon.Length != 0)
+		if (p1.MapIcon.Length != 0)
 		{
-			MapIcon = _1.MapIcon;
+			MapIcon = p1.MapIcon;
 		}
-		if (_1.MapIconY != 0)
+		if (p1.MapIconY != 0)
 		{
-			MapIconY = _1.MapIconY;
+			MapIconY = p1.MapIconY;
 		}
-		if (_1.TipIcon.Length != 0)
+		if (p1.TipIcon.Length != 0)
 		{
-			TipIcon = _1.TipIcon;
+			TipIcon = p1.TipIcon;
 		}
-		if (_1.TipIconY != 0)
+		if (p1.TipIconY != 0)
 		{
-			TipIconY = _1.TipIconY;
+			TipIconY = p1.TipIconY;
 		}
-		if (_1.ItemIcon.Length != 0)
+		if (p1.ItemIcon.Length != 0)
 		{
-			ItemIcon = _1.ItemIcon;
+			ItemIcon = p1.ItemIcon;
 		}
-		if (_1.IsDanger)
+		if (p1.IsDanger)
 		{
-			IsDanger = _1.IsDanger;
+			IsDanger = p1.IsDanger;
 		}
-		if (_1.IsTreasure)
+		if (p1.IsTreasure)
 		{
-			IsTreasure = _1.IsTreasure;
+			IsTreasure = p1.IsTreasure;
 		}
-		if (_1.DialogEvent != 0)
+		if (p1.DialogEvent != 0)
 		{
-			DialogEvent = _1.DialogEvent;
+			DialogEvent = p1.DialogEvent;
 		}
-		if (_1.DialogBeforeId != 0)
+		if (p1.DialogBeforeId != 0)
 		{
-			DialogBeforeId = _1.DialogBeforeId;
+			DialogBeforeId = p1.DialogBeforeId;
 		}
-		if (_1.DialogAfterId != 0)
+		if (p1.DialogAfterId != 0)
 		{
-			DialogAfterId = _1.DialogAfterId;
+			DialogAfterId = p1.DialogAfterId;
 		}
-		if (_1.CutInVideoIdBefore != 0)
+		if (p1.CutInVideoIdBefore != 0)
 		{
-			CutInVideoIdBefore = _1.CutInVideoIdBefore;
+			CutInVideoIdBefore = p1.CutInVideoIdBefore;
 		}
-		if (_1.CutInVideoId != 0)
+		if (p1.CutInVideoId != 0)
 		{
-			CutInVideoId = _1.CutInVideoId;
+			CutInVideoId = p1.CutInVideoId;
 		}
 		if (DisplayCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			DisplayCondition_ = CommonFields.TempConditionInfos;
-			DisplayCondition_.Add(_1.DisplayCondition_);
+			DisplayCondition_.Add(p1.DisplayCondition_);
 			if (DisplayCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1843,12 +1843,12 @@ public sealed class ConfigDataWayPointEventInfo : IMessage<ConfigDataWayPointEve
 		}
 		else
 		{
-			DisplayCondition_.Add(_1.DisplayCondition_);
+			DisplayCondition_.Add(p1.DisplayCondition_);
 		}
 		if (UnlockCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockCondition_ = CommonFields.TempConditionInfos;
-			UnlockCondition_.Add(_1.UnlockCondition_);
+			UnlockCondition_.Add(p1.UnlockCondition_);
 			if (UnlockCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1860,12 +1860,12 @@ public sealed class ConfigDataWayPointEventInfo : IMessage<ConfigDataWayPointEve
 		}
 		else
 		{
-			UnlockCondition_.Add(_1.UnlockCondition_);
+			UnlockCondition_.Add(p1.UnlockCondition_);
 		}
 		if (DisappearCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			DisappearCondition_ = CommonFields.TempConditionInfos;
-			DisappearCondition_.Add(_1.DisappearCondition_);
+			DisappearCondition_.Add(p1.DisappearCondition_);
 			if (DisappearCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1877,80 +1877,80 @@ public sealed class ConfigDataWayPointEventInfo : IMessage<ConfigDataWayPointEve
 		}
 		else
 		{
-			DisappearCondition_.Add(_1.DisappearCondition_);
+			DisappearCondition_.Add(p1.DisappearCondition_);
 		}
-		if (_1.FirstPlayerExpReward != 0)
+		if (p1.FirstPlayerExpReward != 0)
 		{
-			FirstPlayerExpReward = _1.FirstPlayerExpReward;
+			FirstPlayerExpReward = p1.FirstPlayerExpReward;
 		}
-		if (_1.PlayerExpReward != 0)
+		if (p1.PlayerExpReward != 0)
 		{
-			PlayerExpReward = _1.PlayerExpReward;
+			PlayerExpReward = p1.PlayerExpReward;
 		}
-		if (_1.FirstCharacterExpReward != 0)
+		if (p1.FirstCharacterExpReward != 0)
 		{
-			FirstCharacterExpReward = _1.FirstCharacterExpReward;
+			FirstCharacterExpReward = p1.FirstCharacterExpReward;
 		}
-		if (_1.CharacterExpReward != 0)
+		if (p1.CharacterExpReward != 0)
 		{
-			CharacterExpReward = _1.CharacterExpReward;
+			CharacterExpReward = p1.CharacterExpReward;
 		}
-		if (_1.FirstEnergySuccess != 0)
+		if (p1.FirstEnergySuccess != 0)
 		{
-			FirstEnergySuccess = _1.FirstEnergySuccess;
+			FirstEnergySuccess = p1.FirstEnergySuccess;
 		}
-		if (_1.EnergySuccess != 0)
+		if (p1.EnergySuccess != 0)
 		{
-			EnergySuccess = _1.EnergySuccess;
+			EnergySuccess = p1.EnergySuccess;
 		}
-		if (_1.EnergyFail != 0)
+		if (p1.EnergyFail != 0)
 		{
-			EnergyFail = _1.EnergyFail;
+			EnergyFail = p1.EnergyFail;
 		}
-		if (_1.FirstRewardDropId != 0)
+		if (p1.FirstRewardDropId != 0)
 		{
-			FirstRewardDropId = _1.FirstRewardDropId;
+			FirstRewardDropId = p1.FirstRewardDropId;
 		}
-		if (_1.RewardDropId != 0)
+		if (p1.RewardDropId != 0)
 		{
-			RewardDropId = _1.RewardDropId;
+			RewardDropId = p1.RewardDropId;
 		}
-		if (_1.ToCamp)
+		if (p1.ToCamp)
 		{
-			ToCamp = _1.ToCamp;
+			ToCamp = p1.ToCamp;
 		}
-		if (_1.CombatIdle)
+		if (p1.CombatIdle)
 		{
-			CombatIdle = _1.CombatIdle;
+			CombatIdle = p1.CombatIdle;
 		}
-		if (_1.DisplayShowStateId != 0)
+		if (p1.DisplayShowStateId != 0)
 		{
-			DisplayShowStateId = _1.DisplayShowStateId;
+			DisplayShowStateId = p1.DisplayShowStateId;
 		}
-		if (_1.UnLockShowStateId != 0)
+		if (p1.UnLockShowStateId != 0)
 		{
-			UnLockShowStateId = _1.UnLockShowStateId;
+			UnLockShowStateId = p1.UnLockShowStateId;
 		}
-		if (_1.CompleteShowStateId != 0)
+		if (p1.CompleteShowStateId != 0)
 		{
-			CompleteShowStateId = _1.CompleteShowStateId;
+			CompleteShowStateId = p1.CompleteShowStateId;
 		}
-		if (_1.FindPathSkip)
+		if (p1.FindPathSkip)
 		{
-			FindPathSkip = _1.FindPathSkip;
+			FindPathSkip = p1.FindPathSkip;
 		}
-		if (_1.CompleteBackToWorld)
+		if (p1.CompleteBackToWorld)
 		{
-			CompleteBackToWorld = _1.CompleteBackToWorld;
+			CompleteBackToWorld = p1.CompleteBackToWorld;
 		}
-		if (_1.WinBuffId != 0)
+		if (p1.WinBuffId != 0)
 		{
-			WinBuffId = _1.WinBuffId;
+			WinBuffId = p1.WinBuffId;
 		}
 		if (ShowStageCharId_ == CommonFields.DefaultInts)
 		{
 			ShowStageCharId_ = CommonFields.TempInts;
-			ShowStageCharId_.Add(_1.ShowStageCharId_);
+			ShowStageCharId_.Add(p1.ShowStageCharId_);
 			if (ShowStageCharId_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1962,57 +1962,57 @@ public sealed class ConfigDataWayPointEventInfo : IMessage<ConfigDataWayPointEve
 		}
 		else
 		{
-			ShowStageCharId_.Add(_1.ShowStageCharId_);
+			ShowStageCharId_.Add(p1.ShowStageCharId_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				EventType_ = (WayPointEventType)_1.ReadEnum();
+				EventType_ = (WayPointEventType)p1.ReadEnum();
 				break;
 			case 40u:
-				FuncType_ = (WayPointEventFuncType)_1.ReadEnum();
+				FuncType_ = (WayPointEventFuncType)p1.ReadEnum();
 				break;
 			case 48u:
-				FuncTypeParam = _1.ReadInt32();
+				FuncTypeParam = p1.ReadInt32();
 				break;
 			case 56u:
-				FuncTypeParam2 = _1.ReadInt32();
+				FuncTypeParam2 = p1.ReadInt32();
 				break;
 			case 64u:
-				EventShowType_ = (WayPointEventShowType)_1.ReadEnum();
+				EventShowType_ = (WayPointEventShowType)p1.ReadEnum();
 				break;
 			case 72u:
 			case 74u:
 				if (WayPointIds_ == CommonFields.DefaultInts)
 				{
 					WayPointIds_ = CommonFields.TempInts;
-					WayPointIds_.AddEntriesFrom(_1, _repeated_WayPointIds_codec);
+					WayPointIds_.AddEntriesFrom(p1, _repeated_WayPointIds_codec);
 					if (WayPointIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -2024,65 +2024,65 @@ public sealed class ConfigDataWayPointEventInfo : IMessage<ConfigDataWayPointEve
 				}
 				else
 				{
-					WayPointIds_.AddEntriesFrom(_1, _repeated_WayPointIds_codec);
+					WayPointIds_.AddEntriesFrom(p1, _repeated_WayPointIds_codec);
 				}
 				break;
 			case 80u:
-				CharImageId = _1.ReadInt32();
+				CharImageId = p1.ReadInt32();
 				break;
 			case 90u:
-				MotionName = string.Intern(_1.ReadString());
+				MotionName = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				EmotionName = string.Intern(_1.ReadString());
+				EmotionName = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				Model = string.Intern(_1.ReadString());
+				Model = string.Intern(p1.ReadString());
 				break;
 			case 112u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 122u:
-				MapIcon = string.Intern(_1.ReadString());
+				MapIcon = string.Intern(p1.ReadString());
 				break;
 			case 128u:
-				MapIconY = _1.ReadInt32();
+				MapIconY = p1.ReadInt32();
 				break;
 			case 138u:
-				TipIcon = string.Intern(_1.ReadString());
+				TipIcon = string.Intern(p1.ReadString());
 				break;
 			case 144u:
-				TipIconY = _1.ReadInt32();
+				TipIconY = p1.ReadInt32();
 				break;
 			case 154u:
-				ItemIcon = string.Intern(_1.ReadString());
+				ItemIcon = string.Intern(p1.ReadString());
 				break;
 			case 160u:
-				IsDanger = _1.ReadBool();
+				IsDanger = p1.ReadBool();
 				break;
 			case 168u:
-				IsTreasure = _1.ReadBool();
+				IsTreasure = p1.ReadBool();
 				break;
 			case 176u:
-				DialogEvent = _1.ReadInt32();
+				DialogEvent = p1.ReadInt32();
 				break;
 			case 184u:
-				DialogBeforeId = _1.ReadInt32();
+				DialogBeforeId = p1.ReadInt32();
 				break;
 			case 192u:
-				DialogAfterId = _1.ReadInt32();
+				DialogAfterId = p1.ReadInt32();
 				break;
 			case 200u:
-				CutInVideoIdBefore = _1.ReadInt32();
+				CutInVideoIdBefore = p1.ReadInt32();
 				break;
 			case 208u:
-				CutInVideoId = _1.ReadInt32();
+				CutInVideoId = p1.ReadInt32();
 				break;
 			case 218u:
 				if (DisplayCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					DisplayCondition_ = CommonFields.TempConditionInfos;
-					DisplayCondition_.AddEntriesFrom(_1, _repeated_DisplayCondition_codec);
+					DisplayCondition_.AddEntriesFrom(p1, _repeated_DisplayCondition_codec);
 					if (DisplayCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -2094,14 +2094,14 @@ public sealed class ConfigDataWayPointEventInfo : IMessage<ConfigDataWayPointEve
 				}
 				else
 				{
-					DisplayCondition_.AddEntriesFrom(_1, _repeated_DisplayCondition_codec);
+					DisplayCondition_.AddEntriesFrom(p1, _repeated_DisplayCondition_codec);
 				}
 				break;
 			case 226u:
 				if (UnlockCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockCondition_ = CommonFields.TempConditionInfos;
-					UnlockCondition_.AddEntriesFrom(_1, _repeated_UnlockCondition_codec);
+					UnlockCondition_.AddEntriesFrom(p1, _repeated_UnlockCondition_codec);
 					if (UnlockCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -2113,14 +2113,14 @@ public sealed class ConfigDataWayPointEventInfo : IMessage<ConfigDataWayPointEve
 				}
 				else
 				{
-					UnlockCondition_.AddEntriesFrom(_1, _repeated_UnlockCondition_codec);
+					UnlockCondition_.AddEntriesFrom(p1, _repeated_UnlockCondition_codec);
 				}
 				break;
 			case 234u:
 				if (DisappearCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					DisappearCondition_ = CommonFields.TempConditionInfos;
-					DisappearCondition_.AddEntriesFrom(_1, _repeated_DisappearCondition_codec);
+					DisappearCondition_.AddEntriesFrom(p1, _repeated_DisappearCondition_codec);
 					if (DisappearCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -2132,66 +2132,66 @@ public sealed class ConfigDataWayPointEventInfo : IMessage<ConfigDataWayPointEve
 				}
 				else
 				{
-					DisappearCondition_.AddEntriesFrom(_1, _repeated_DisappearCondition_codec);
+					DisappearCondition_.AddEntriesFrom(p1, _repeated_DisappearCondition_codec);
 				}
 				break;
 			case 240u:
-				FirstPlayerExpReward = _1.ReadInt32();
+				FirstPlayerExpReward = p1.ReadInt32();
 				break;
 			case 248u:
-				PlayerExpReward = _1.ReadInt32();
+				PlayerExpReward = p1.ReadInt32();
 				break;
 			case 256u:
-				FirstCharacterExpReward = _1.ReadInt32();
+				FirstCharacterExpReward = p1.ReadInt32();
 				break;
 			case 264u:
-				CharacterExpReward = _1.ReadInt32();
+				CharacterExpReward = p1.ReadInt32();
 				break;
 			case 272u:
-				FirstEnergySuccess = _1.ReadInt32();
+				FirstEnergySuccess = p1.ReadInt32();
 				break;
 			case 280u:
-				EnergySuccess = _1.ReadInt32();
+				EnergySuccess = p1.ReadInt32();
 				break;
 			case 288u:
-				EnergyFail = _1.ReadInt32();
+				EnergyFail = p1.ReadInt32();
 				break;
 			case 296u:
-				FirstRewardDropId = _1.ReadInt32();
+				FirstRewardDropId = p1.ReadInt32();
 				break;
 			case 304u:
-				RewardDropId = _1.ReadInt32();
+				RewardDropId = p1.ReadInt32();
 				break;
 			case 312u:
-				ToCamp = _1.ReadBool();
+				ToCamp = p1.ReadBool();
 				break;
 			case 320u:
-				CombatIdle = _1.ReadBool();
+				CombatIdle = p1.ReadBool();
 				break;
 			case 328u:
-				DisplayShowStateId = _1.ReadInt32();
+				DisplayShowStateId = p1.ReadInt32();
 				break;
 			case 336u:
-				UnLockShowStateId = _1.ReadInt32();
+				UnLockShowStateId = p1.ReadInt32();
 				break;
 			case 344u:
-				CompleteShowStateId = _1.ReadInt32();
+				CompleteShowStateId = p1.ReadInt32();
 				break;
 			case 352u:
-				FindPathSkip = _1.ReadBool();
+				FindPathSkip = p1.ReadBool();
 				break;
 			case 360u:
-				CompleteBackToWorld = _1.ReadBool();
+				CompleteBackToWorld = p1.ReadBool();
 				break;
 			case 368u:
-				WinBuffId = _1.ReadInt32();
+				WinBuffId = p1.ReadInt32();
 				break;
 			case 376u:
 			case 378u:
 				if (ShowStageCharId_ == CommonFields.DefaultInts)
 				{
 					ShowStageCharId_ = CommonFields.TempInts;
-					ShowStageCharId_.AddEntriesFrom(_1, _repeated_ShowStageCharId_codec);
+					ShowStageCharId_.AddEntriesFrom(p1, _repeated_ShowStageCharId_codec);
 					if (ShowStageCharId_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -2203,14 +2203,14 @@ public sealed class ConfigDataWayPointEventInfo : IMessage<ConfigDataWayPointEve
 				}
 				else
 				{
-					ShowStageCharId_.AddEntriesFrom(_1, _repeated_ShowStageCharId_codec);
+					ShowStageCharId_.AddEntriesFrom(p1, _repeated_ShowStageCharId_codec);
 				}
 				break;
 			case 386u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 394u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

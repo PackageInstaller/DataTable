@@ -4,12 +4,15 @@ using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Common;
 using BlackJack.ProjectU.Utility;
+using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
 public class SixXuanXuMainUITask : UITask
 {
 	public const string ParamKey_EntryId = "EntryId";
+
+	private const string ParamKey_IsFromPeriodList = "IsFromPeriodList";
 
 	private readonly RankingListType m_rankType = RankingListType.RankingListType_SixXueXuScore;
 
@@ -44,30 +47,32 @@ public class SixXuanXuMainUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SixXuanXuMainUITask StartUITask(UIIntent _1, int _1, Action<bool> _1 = null)
+	public static SixXuanXuMainUITask StartUITask(UIIntent p1, int p2, Action<bool> p3 = null, bool p4 = false)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SixXuanXuMainUITask).Name);
-		uIIntentReturnable.SetParam("EntryId", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as SixXuanXuMainUITask;
+		UnityEngine.Debug.Log($"SixXuanXuMainUITask.StartUITask entryId={p2}, isFromPeriodList={p4}");
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SixXuanXuMainUITask).Name);
+		uIIntentReturnable.SetParam("EntryId", p2);
+		uIIntentReturnable.SetParam("IsFromPeriodList", p4);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3) as SixXuanXuMainUITask;
 	}
 
-	public SixXuanXuMainUITask(string _1)
-		: base(_1)
+	public SixXuanXuMainUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -85,6 +90,7 @@ public class SixXuanXuMainUITask : UITask
 			m_mainCtrl.SetButtonClickListener("m_taskButton", OnTaskButtonClick);
 			m_mainCtrl.SetButtonClickListener("m_rankButton", OnRankButtonClick);
 			m_mainCtrl.SetButtonClickListener("m_enterButton", OnEnterButtonClick);
+			m_mainCtrl.SetButtonClickListener("m_entryButton", OnEntryButtonClick);
 		}
 	}
 
@@ -98,6 +104,7 @@ public class SixXuanXuMainUITask : UITask
 			m_mainCtrl.SetButtonClickListener("m_taskButton", null);
 			m_mainCtrl.SetButtonClickListener("m_rankButton", null);
 			m_mainCtrl.SetButtonClickListener("m_enterButton", null);
+			m_mainCtrl.SetButtonClickListener("m_entryButton", null);
 		}
 		base.OnStop();
 	}
@@ -125,18 +132,20 @@ public class SixXuanXuMainUITask : UITask
 		if (!(m_mainCtrl == null))
 		{
 			m_mainCtrl.UpdateEntryView(m_entryConfig);
+			UIIntentCustom uIIntentCustom = m_currIntent as UIIntentCustom;
+			m_mainCtrl.UpdateEntryButton(uIIntentCustom == null || !uIIntentCustom.GetStructParam<bool>("IsFromPeriodList"));
 			if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 			{
 				m_mainCtrl.UpdateRankSummary(null);
-				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(m_entryId, _1: true));
+				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(m_entryId, p2: true));
 			}
 			RefreshRankSummaryAsync();
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>("EntryId");
 		}
@@ -148,40 +157,56 @@ public class SixXuanXuMainUITask : UITask
 		{
 			return;
 		}
-		CommonActivityRankUITask.SendRankingListReq(m_rankType, m_entryId, (bool flag) =>
+		CommonActivityRankUITask.SendRankingListReq(m_rankType, m_entryId, (bool p1) =>
 		{
-			if (flag && !(m_mainCtrl == null) && GameStaticVar.gamePlayer != null)
+			if (p1 && !(m_mainCtrl == null) && GameStaticVar.gamePlayer != null)
 			{
-				string text = RankingListHelper._0024Ykb(m_rankType, m_entryId);
-				RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+				string p2 = RankingListHelper._0024Elb(m_rankType, m_entryId);
+				RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p2);
 				m_mainCtrl.UpdateRankSummary(rankingListInfo?.PlayerList);
 			}
-		}, false, true);
+		}, p4: false, p5: true);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(m_entryId, _1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(m_entryId, p2: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
-				Pause();
-				ReturnPrevUITask();
+				ReturnPrevUITask((bool flag2) =>
+				{
+					if (flag2)
+					{
+						Pause();
+					}
+				});
 			}
 		});
 	}
 
-	private void OnHelpButtonClick(UIControllerBase _1)
+	private void OnEntryButtonClick(UIControllerBase p1)
+	{
+		SixXuanXuPeriodListUITask.StartUITask(m_currIntent, (bool flag) =>
+		{
+			if (flag)
+			{
+				Pause();
+			}
+		});
+	}
+
+	private void OnHelpButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SixXuanXu);
 	}
 
-	private void OnTalismanButtonClick(UIControllerBase _1)
+	private void OnTalismanButtonClick(UIControllerBase p1)
 	{
 		SixXuanXuTalismanListUITask.StartUITask(m_currIntent, m_entryId);
 	}
 
-	private void OnTaskButtonClick(UIControllerBase _1)
+	private void OnTaskButtonClick(UIControllerBase p1)
 	{
 		SixXuanXuTaskUITask.StartUITask(m_currIntent, m_entryId, null, RefreshTaskRedPoint);
 	}
@@ -198,12 +223,12 @@ public class SixXuanXuMainUITask : UITask
 		}
 	}
 
-	private void OnRankButtonClick(UIControllerBase _1)
+	private void OnRankButtonClick(UIControllerBase p1)
 	{
 		SixXuanXuRankUITask.StartUITask(m_currIntent, m_entryId);
 	}
 
-	private void OnEnterButtonClick(UIControllerBase _1)
+	private void OnEnterButtonClick(UIControllerBase p1)
 	{
 		SixXuanXuLevelUITask.StartUITask(m_currIntent, m_entryId, 0, null, (bool flag) =>
 		{

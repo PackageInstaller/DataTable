@@ -4,39 +4,39 @@ namespace BlackJack.UtilityTools;
 
 public static class DateTimeExtensions
 {
-	public static bool InRange(this DateTime _1, DateTime _1, DateTime _1)
+	public static bool InRange(this DateTime p1, DateTime p2, DateTime p3)
 	{
-		if (_1 > _1)
+		if (p2 > p3)
 		{
 			throw new ArgumentException("start >= end");
 		}
-		if (_1 >= _1)
+		if (p1 >= p2)
 		{
-			return _1 < _1;
+			return p1 < p3;
 		}
 		return false;
 	}
 
-	public static bool InRange(this DateTime _1, DateRange _1)
+	public static bool InRange(this DateTime p1, DateRange p2)
 	{
-		return _1.Includes(_1);
+		return p2.Includes(p1);
 	}
 
-	public static bool IsAfter(this DateTime _1, DateRange _1)
+	public static bool IsAfter(this DateTime p1, DateRange p2)
 	{
-		return _1 > _1.End;
+		return p1 > p2.End;
 	}
 
-	public static bool IsBefore(this DateTime _1, DateRange _1)
+	public static bool IsBefore(this DateTime p1, DateRange p2)
 	{
-		return _1 < _1.Start;
+		return p1 < p2.Start;
 	}
 
-	public static bool EqualsYearMonthDay(this DateTime _1, DateTime _1)
+	public static bool EqualsYearMonthDay(this DateTime p1, DateTime p2)
 	{
-		if (_1.Year == _1.Year && _1.Month == _1.Month)
+		if (p1.Year == p2.Year && p1.Month == p2.Month)
 		{
-			return _1.Day == _1.Day;
+			return p1.Day == p2.Day;
 		}
 		return false;
 	}

@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorBufProviderPassiveSkill
 {
-	IEnumerable<ActorPassiveSkill> _0024qqC();
+	IEnumerable<ActorPassiveSkill> _0024OrC();
 }

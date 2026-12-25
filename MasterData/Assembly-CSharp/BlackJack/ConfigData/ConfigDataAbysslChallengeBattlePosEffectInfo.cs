@@ -94,7 +94,7 @@ public sealed class ConfigDataAbysslChallengeBattlePosEffectInfo : IMessage<Conf
 		}
 	}
 
-	public string Buf1Desc => ConfigDataUtils._0024MGb(Buf1DescStrKey);
+	public string Buf1Desc => ConfigDataUtils._0024Shb(Buf1DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string Buf2DescStrKey
@@ -109,7 +109,7 @@ public sealed class ConfigDataAbysslChallengeBattlePosEffectInfo : IMessage<Conf
 		}
 	}
 
-	public string Buf2Desc => ConfigDataUtils._0024MGb(Buf2DescStrKey);
+	public string Buf2Desc => ConfigDataUtils._0024Shb(Buf2DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataAbysslChallengeBattlePosEffectInfo()
@@ -117,15 +117,15 @@ public sealed class ConfigDataAbysslChallengeBattlePosEffectInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAbysslChallengeBattlePosEffectInfo(ConfigDataAbysslChallengeBattlePosEffectInfo _1)
+	public ConfigDataAbysslChallengeBattlePosEffectInfo(ConfigDataAbysslChallengeBattlePosEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BufId1_ = _1.BufId1_;
-		BufId2_ = _1.BufId2_;
-		Buf1DescStrKey_ = _1.Buf1DescStrKey_;
-		Buf2DescStrKey_ = _1.Buf2DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BufId1_ = p1.BufId1_;
+		BufId2_ = p1.BufId2_;
+		Buf1DescStrKey_ = p1.Buf1DescStrKey_;
+		Buf2DescStrKey_ = p1.Buf2DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -135,43 +135,43 @@ public sealed class ConfigDataAbysslChallengeBattlePosEffectInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAbysslChallengeBattlePosEffectInfo);
+		return Equals(p1 as ConfigDataAbysslChallengeBattlePosEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAbysslChallengeBattlePosEffectInfo _1)
+	public bool Equals(ConfigDataAbysslChallengeBattlePosEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BufId1 != _1.BufId1)
+		if (BufId1 != p1.BufId1)
 		{
 			return false;
 		}
-		if (BufId2 != _1.BufId2)
+		if (BufId2 != p1.BufId2)
 		{
 			return false;
 		}
-		if (Buf1DescStrKey != _1.Buf1DescStrKey)
+		if (Buf1DescStrKey != p1.Buf1DescStrKey)
 		{
 			return false;
 		}
-		if (Buf2DescStrKey != _1.Buf2DescStrKey)
+		if (Buf2DescStrKey != p1.Buf2DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,36 +212,36 @@ public sealed class ConfigDataAbysslChallengeBattlePosEffectInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BufId1 != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BufId1);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BufId1);
 		}
 		if (BufId2 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BufId2);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BufId2);
 		}
 		if (Buf1DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Buf1DescStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(Buf1DescStrKey);
 		}
 		if (Buf2DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Buf2DescStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(Buf2DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -277,59 +277,59 @@ public sealed class ConfigDataAbysslChallengeBattlePosEffectInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAbysslChallengeBattlePosEffectInfo _1)
+	public void MergeFrom(ConfigDataAbysslChallengeBattlePosEffectInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.BufId1 != 0)
+			if (p1.BufId1 != 0)
 			{
-				BufId1 = _1.BufId1;
+				BufId1 = p1.BufId1;
 			}
-			if (_1.BufId2 != 0)
+			if (p1.BufId2 != 0)
 			{
-				BufId2 = _1.BufId2;
+				BufId2 = p1.BufId2;
 			}
-			if (_1.Buf1DescStrKey.Length != 0)
+			if (p1.Buf1DescStrKey.Length != 0)
 			{
-				Buf1DescStrKey = _1.Buf1DescStrKey;
+				Buf1DescStrKey = p1.Buf1DescStrKey;
 			}
-			if (_1.Buf2DescStrKey.Length != 0)
+			if (p1.Buf2DescStrKey.Length != 0)
 			{
-				Buf2DescStrKey = _1.Buf2DescStrKey;
+				Buf2DescStrKey = p1.Buf2DescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BufId1 = _1.ReadInt32();
+				BufId1 = p1.ReadInt32();
 				break;
 			case 32u:
-				BufId2 = _1.ReadInt32();
+				BufId2 = p1.ReadInt32();
 				break;
 			case 42u:
-				Buf1DescStrKey = string.Intern(_1.ReadString());
+				Buf1DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				Buf2DescStrKey = string.Intern(_1.ReadString());
+				Buf2DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

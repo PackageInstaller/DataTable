@@ -49,29 +49,29 @@ public class BattleTalismanItemUICtrl : UIControllerBase
 		}
 	}
 
-	public void UpdateView(ConfigDataSixXuanXuTalismanInfo _1, int _1, bool _1)
+	public void UpdateView(ConfigDataSixXuanXuTalismanInfo p1, int p2, bool p3)
 	{
-		gameObject.SetActiveSafely(_1 != null);
-		if (_1 != null)
+		gameObject.SetActiveSafely(p1 != null);
+		if (p1 != null)
 		{
-			m_config = _1;
-			m_IconCtrl.SetToUIStateExtra(UIUtility.GetRarityStateName(_1.Rarity));
+			m_config = p1;
+			m_IconCtrl.SetToUIStateExtra(UIUtility.GetRarityStateName(p1.Rarity));
 			ResetTaskState();
-			UpdateTaskCount(_1);
-			if (_1)
+			UpdateTaskCount(p2);
+			if (p3)
 			{
 				ShowDerivedTalisman();
 			}
 		}
 	}
 
-	public void UpdateTaskCount(int _1)
+	public void UpdateTaskCount(int p1)
 	{
-		bool flag = m_config != null && m_config.ShowCount && _1 > 0;
+		bool flag = m_config != null && m_config.ShowCount && p1 > 0;
 		m_countText.transform.parent.SetActiveSafely(flag);
 		if (flag)
 		{
-			m_countText.SetTextSafely(_1.ToString());
+			m_countText.SetTextSafely(p1.ToString());
 		}
 	}
 
@@ -81,58 +81,58 @@ public class BattleTalismanItemUICtrl : UIControllerBase
 		{
 			UpdateTaskCount(0);
 			m_taskIsComplete = true;
-			m_addBackStateCtrl.SetToUIStateExtra(UIUtility.GetRarityStateName(m_config.Rarity), true);
+			m_addBackStateCtrl.SetToUIStateExtra(UIUtility.GetRarityStateName(m_config.Rarity), p2: true);
 		}
 	}
 
 	public void ResetTaskState()
 	{
 		m_taskIsComplete = false;
-		m_addBackStateCtrl.SetActiveSafely(_1: false);
-		m_countText.transform.parent.SetActiveSafely(_1: false);
-		m_stateCtrl.SetToUIStateExtra("Normal", true);
+		m_addBackStateCtrl.SetActiveSafely(p2: false);
+		m_countText.transform.parent.SetActiveSafely(p2: false);
+		m_stateCtrl.SetToUIStateExtra("Normal", p2: true);
 	}
 
-	public void ShowPredictHighLight(bool _1)
+	public void ShowPredictHighLight(bool p1)
 	{
-		if (!_1 || m_config != null)
+		if (!p1 || m_config != null)
 		{
-			m_highLightGo.SetActiveSafely(_1);
+			m_highLightGo.SetActiveSafely(p1);
 		}
 	}
 
-	public void ShowNotice(int _1, Action<bool> _1)
+	public void ShowNotice(int p1, Action<bool> p2)
 	{
-		m_endAction = _1;
-		if (_1 > 0)
+		m_endAction = p2;
+		if (p1 > 0)
 		{
 			m_rateTxtState.SetToUIStateExtra("Show");
-			m_rateText.SetTextSafely($"+{(float)_1 / 10000f:F1}");
+			m_rateText.SetTextSafely($"+{(float)p1 / 10000f:F1}");
 		}
-		m_stateCtrl.SetToUIStateExtra("Notice", _1: false, _1: true, ShowEnd);
+		m_stateCtrl.SetToUIStateExtra("Notice", p2: false, p3: true, ShowEnd);
 	}
 
-	private void ShowEnd(bool _1)
+	private void ShowEnd(bool p1)
 	{
-		m_rateText.SetActiveSafely(_1: false);
+		m_rateText.SetActiveSafely(p2: false);
 		Action<bool> endAction = m_endAction;
 		m_endAction = null;
 		endAction?.Invoke(obj: true);
 	}
 
-	public bool IsThisTalisman(int _1)
+	public bool IsThisTalisman(int p1)
 	{
 		if (m_config == null)
 		{
 			return false;
 		}
-		if (m_config.ID == _1)
+		if (m_config.ID == p1)
 		{
 			return true;
 		}
 		if (m_taskIsComplete)
 		{
-			return m_config.DeriveTalisman == _1;
+			return m_config.DeriveTalisman == p1;
 		}
 		return false;
 	}

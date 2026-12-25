@@ -9,7 +9,7 @@ public interface IHomeBuilding
 
 	bool IsInLevelUp();
 
-	bool IsLevelUpTimeEnd(DateTime _1);
+	bool IsLevelUpTimeEnd(DateTime p1);
 
 	DateTime GetLevelUpEndTime();
 
@@ -17,7 +17,7 @@ public interface IHomeBuilding
 
 	HomeBuildingType GetBuildingType();
 
-	HomeBuildingState GetState(DateTime _1);
+	HomeBuildingState GetState(DateTime p1);
 
 	bool IsBuildingLevelMax();
 

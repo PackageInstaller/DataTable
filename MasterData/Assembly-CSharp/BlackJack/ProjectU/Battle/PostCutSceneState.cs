@@ -11,13 +11,13 @@ public class PostCutSceneState : CutSceneState
 		return new PostCutSceneLoader();
 	}
 
-	protected override void OnPostEnter(object[] _1)
+	protected override void OnPostEnter(object[] p1)
 	{
 		if (!BattleLocalManager.Instance.IsReplaying && !BattleStaticVar.isOnlineBattle)
 		{
 			BattleLocalManager.Instance.Save2Local();
 		}
 		BattleLocalManager.Instance.IsReplaying = false;
-		base.OnPostEnter(_1);
+		base.OnPostEnter(p1);
 	}
 }

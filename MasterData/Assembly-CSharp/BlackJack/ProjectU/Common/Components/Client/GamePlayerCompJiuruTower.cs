@@ -6,76 +6,76 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompJiuruTower : GamePlayerCompJiuruTowerBase, IGamePlayerCompJiuruTower, IGamePlayerCompJiuruTowerBase, IGamePlayerComp, IGamePlayerJiuruTowerBase, IGamePlayerJiuruTower
 {
-	public GamePlayerCompJiuruTower(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompJiuruTower(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public int _0024QXd()
+	public int _0024SYd()
 	{
 		return 0;
 	}
 
-	public void _0024rXd(JiuruTowerType _1, int _1, int _1)
+	public void _0024tYd(JiuruTowerType p1, int p2, int p3)
 	{
-		_0024VYB(_1, _1, _1);
+		_0024hZB(p1, p2, p3);
 	}
 
-	public void _0024RXd(JiuruTowerType _1, int _1, int _1, BattleRecord _1, bool _1, List<int> _1, List<BagItem> _1, out JiuruTowerBattleFinishInterfaceInfo _1)
+	public void _0024TYd(JiuruTowerType p1, int p2, int p3, BattleRecord p4, bool p5, List<int> p6, List<BagItem> p7, out JiuruTowerBattleFinishInterfaceInfo p8)
 	{
 		IGamePlayerCompBattle gamePlayerCompBattle = m_compBattleBase as IGamePlayerCompBattle;
-		BattleResultStatInfo battleResultStatInfo = gamePlayerCompBattle._0024OTd();
-		BattleType battleType = m_compBattleBase._0024iJd();
-		_1 = new JiuruTowerBattleFinishInterfaceInfo();
-		_1.TowerType = _1;
-		_1.LevelId = _1;
-		_1.SubLevelId = _1;
-		_1.IsWin = _1;
-		_1.GainAchievements.AddRange(_1);
-		if (_1 != null)
+		BattleResultStatInfo battleResultStatInfo = gamePlayerCompBattle._0024QUd();
+		BattleType p9 = m_compBattleBase._0024kKd();
+		p8 = new JiuruTowerBattleFinishInterfaceInfo();
+		p8.TowerType = p1;
+		p8.LevelId = p2;
+		p8.SubLevelId = p3;
+		p8.IsWin = p5;
+		p8.GainAchievements.AddRange(p6);
+		if (p7 != null)
 		{
-			_1.CompletedRewards.AddRange(_1);
+			p8.CompletedRewards.AddRange(p7);
 		}
-		if (_1 != null && _1.m_battleState > 4)
+		if (p4 != null && p4.m_battleState > 4)
 		{
-			string key = m_compBasicCtxBase._0024ojD();
+			string key = m_compBasicCtxBase._0024qkD();
 			List<int> value = null;
-			if ((battleResultStatInfo != null) & _1)
+			if ((battleResultStatInfo != null) & p5)
 			{
 				battleResultStatInfo.m_userId2FormationCharIds.TryGetValue(key, out value);
 			}
-			_0024wYB(_1, _1, _1, _1, value, _1);
+			_0024HZB(p1, p2, p3, p5, value, p6);
 			IGamePlayerCompBag gamePlayerCompBag = m_compBagBase as IGamePlayerCompBag;
-			if (_1 != null && _1.Count > 0)
+			if (p7 != null && p7.Count > 0)
 			{
-				gamePlayerCompBag._0024Ptd(_1);
+				gamePlayerCompBag._0024Rud(p7);
 			}
-			if (_1 && battleResultStatInfo != null)
+			if (p5 && battleResultStatInfo != null)
 			{
-				gamePlayerCompBattle._0024Ckd(battleType, _1, battleResultStatInfo._0024MEb());
+				gamePlayerCompBattle._0024Eld(p9, p4, battleResultStatInfo._0024Sfb());
 			}
 		}
 	}
 
-	public void _0024sXd(int _1)
+	public void _0024uYd(int p1)
 	{
-		_0024WYB(_1);
+		_0024iZB(p1);
 	}
 
-	public void _0024SXd(JiuruTowerType _1, int _1, List<BagItem> _1, out JiuruTowerSweepInterfaceInfo _1)
+	public void _0024UYd(JiuruTowerType p1, int p2, List<BagItem> p3, out JiuruTowerSweepInterfaceInfo p4)
 	{
-		_1 = new JiuruTowerSweepInterfaceInfo();
-		_1.TowerType = _1;
-		_1.MaterialIdx = _1;
-		if (_1 != null)
+		p4 = new JiuruTowerSweepInterfaceInfo();
+		p4.TowerType = p1;
+		p4.MaterialIdx = p2;
+		if (p3 != null)
 		{
-			_1.CompletedRewards.AddRange(_1);
+			p4.CompletedRewards.AddRange(p3);
 		}
-		_0024xYB(_1, _1);
+		_0024IZB(p1, p2);
 		IGamePlayerCompBag gamePlayerCompBag = m_compBagBase as IGamePlayerCompBag;
-		if (_1 != null && _1.Count > 0)
+		if (p3 != null && p3.Count > 0)
 		{
-			gamePlayerCompBag._0024Ptd(_1);
+			gamePlayerCompBag._0024Rud(p3);
 		}
 	}
 }

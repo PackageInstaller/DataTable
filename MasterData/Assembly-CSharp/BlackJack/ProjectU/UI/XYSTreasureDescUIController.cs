@@ -32,20 +32,20 @@ public class XYSTreasureDescUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_backButton.onClick.AddListener(() =>
 		{
-			m_uiStateController.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_uiStateController.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 			{
-				this.SetActiveSafely(_1: false);
+				this.SetActiveSafely(p2: false);
 			});
 		});
 	}
 
-	public void UpdateView(XYSTreasureItem _1)
+	public void UpdateView(XYSTreasureItem p1)
 	{
-		m_iconImage.sprite = _1.TreasureIconImage;
-		m_qualityImage.sprite = _1.TreasureQualityImage;
-		m_desText.text = _1.TreasureDes;
-		m_nameText.text = _1.TreasureName;
-		m_storyText.text = _1.TreasureStory;
+		m_iconImage.sprite = p1.TreasureIconImage;
+		m_qualityImage.sprite = p1.TreasureQualityImage;
+		m_desText.text = p1.TreasureDes;
+		m_nameText.text = p1.TreasureName;
+		m_storyText.text = p1.TreasureStory;
 		m_uiStateController.SetToUIStateExtra("Show");
 	}
 }

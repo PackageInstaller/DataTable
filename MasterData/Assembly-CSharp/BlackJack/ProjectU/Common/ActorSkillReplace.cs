@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillReplace : ActorSkillNonNormalAttackBase
 {
-	private BattleActorChar _0024Bp;
+	private BattleActorChar _0024kp;
 
 	protected int InheritProperty
 	{
@@ -21,85 +21,85 @@ public class ActorSkillReplace : ActorSkillNonNormalAttackBase
 		}
 	}
 
-	public ActorSkillReplace(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillReplace(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	public override bool _0024CSC(out int _1, List<int> _1 = null)
+	public override bool _0024bTC(out int p1, List<int> p2 = null)
 	{
-		if (!base._0024CSC(out _1, _1))
+		if (!base._0024bTC(out p1, p2))
 		{
 			return false;
 		}
-		if (!_0024hTC(m_owner._0024SFC()))
+		if (!_0024HUC(m_owner._0024oGC()))
 		{
-			_1 = 1033;
+			p1 = 1033;
 			return false;
 		}
 		return true;
 	}
 
-	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024eTC(BattleGrid p1, bool p2 = false, List<int> p3 = null)
 	{
-		ActionProcessAttackBase actionProcessAttackBase = _0024TtC();
-		m_charOwner._0024OjC();
-		m_charOwner._0024Pab(m_charOwner, false);
-		BattleGrid battleGrid = m_charOwner._0024SFC();
-		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceStart);
-		BattleActorBase battleActorBase = _0024GTC(battleGrid);
+		ActionProcessAttackBase actionProcessAttackBase = _0024TuC();
+		m_charOwner._0024KkC();
+		m_charOwner._0024uAb(m_charOwner, p3: false);
+		BattleGrid p4 = m_charOwner._0024oGC();
+		m_owner._0024tAb(m_owner, ProcessType.ProcessType_SummonOnceStart);
+		BattleActorBase battleActorBase = _0024hUC(p4);
 		if (battleActorBase != null)
 		{
-			_0024Bp = battleActorBase as BattleActorChar;
-			m_owner._0024mab(m_owner, battleActorBase, actionProcessAttackBase.m_id);
-			battleActorBase._0024eEC();
-			if (!_0024xFA())
+			_0024kp = battleActorBase as BattleActorChar;
+			m_owner._0024QAb(m_owner, battleActorBase, actionProcessAttackBase.m_id);
+			battleActorBase._0024ZfC();
+			if (!_0024jgA())
 			{
-				battleActorBase._0024zfC(0);
+				battleActorBase._0024UgC(0);
 			}
 		}
-		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonOnceEnd);
-		_0024rdA()._0024Lfd();
+		m_owner._0024tAb(m_owner, ProcessType.ProcessType_SummonOnceEnd);
+		_0024wdA()._0024Ngd();
 	}
 
-	protected virtual BattleActorBase _0024GTC(BattleGrid _1)
+	protected virtual BattleActorBase _0024hUC(BattleGrid p1)
 	{
-		Dictionary<PropertiesId, Fix64> _2 = null;
-		PropertyUtil._0024Rf(out _2, _0024WFA(), InheritProperty);
-		BattleActorBase battleActorBase = (_0024XFA() ? m_owner.Master : null);
-		if (m_env._0024gQC()._0024dfd(_0024VFA(), m_charOwner._0024bFC(), _0024wFA(), (int)m_charOwner._0024gFC(), m_charOwner._0024FFC(), _1._0024DH().m_x, _1._0024DH().m_y, _2, out var _3, out var _, battleActorBase))
+		Dictionary<PropertiesId, Fix64> p2 = null;
+		PropertyUtil._0024Rf(out p2, _0024IgA(), InheritProperty);
+		BattleActorBase p3 = (_0024JgA() ? m_owner.Master : null);
+		if (m_env._0024ERC()._0024fgd(_0024HgA(), m_charOwner._0024WgC(), _0024igA(), (int)m_charOwner._0024BGC(), m_charOwner._0024bGC(), p1._0024DH().m_x, p1._0024DH().m_y, p2, out var p4, out var _, p3))
 		{
-			m_charOwner._0024IiC(_3 as BattleActorChar);
-			return _3;
+			m_charOwner._0024EjC(p4 as BattleActorChar);
+			return p4;
 		}
 		return null;
 	}
 
-	protected override bool _0024GSC(BattleGrid _1)
+	protected override bool _0024fTC(BattleGrid p1)
 	{
-		if (!base._0024GSC(_1))
+		if (!base._0024fTC(p1))
 		{
 			return false;
 		}
-		return _0024hTC(_1);
+		return _0024HUC(p1);
 	}
 
-	protected virtual bool _0024hTC(BattleGrid _1)
+	protected virtual bool _0024HUC(BattleGrid p1)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_0024VFA());
-		if (!_1._0024gH(configDataCharacterInfo.MoveType))
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_0024HgA());
+		if (!p1._0024gH(configDataCharacterInfo.MoveType))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected int _0024VFA()
+	protected int _0024HgA()
 	{
 		return m_conf.FuncParams.get_Item(0);
 	}
 
-	protected int _0024wFA()
+	protected int _0024igA()
 	{
 		if (m_conf.FuncParams.Count > 2)
 		{
@@ -115,7 +115,7 @@ public class ActorSkillReplace : ActorSkillNonNormalAttackBase
 		return 10000;
 	}
 
-	protected BattleActorChar _0024WFA()
+	protected BattleActorChar _0024IgA()
 	{
 		if (m_conf.FuncParams.Count > 4 && m_conf.FuncParams.get_Item(4) != 0 && m_charOwner.Master != null)
 		{
@@ -124,7 +124,7 @@ public class ActorSkillReplace : ActorSkillNonNormalAttackBase
 		return m_charOwner;
 	}
 
-	protected bool _0024xFA()
+	protected bool _0024jgA()
 	{
 		if (m_conf.FuncParams.Count > 5 && m_conf.FuncParams.get_Item(5) != 0)
 		{
@@ -133,7 +133,7 @@ public class ActorSkillReplace : ActorSkillNonNormalAttackBase
 		return true;
 	}
 
-	protected bool _0024XFA()
+	protected bool _0024JgA()
 	{
 		if (m_conf.FuncParams.Count > 6 && m_conf.FuncParams.get_Item(6) != 0)
 		{

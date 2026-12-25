@@ -78,13 +78,13 @@ public sealed class GameSessionSyncReq : IMessage<GameSessionSyncReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public GameSessionSyncReq(GameSessionSyncReq _1)
+	public GameSessionSyncReq(GameSessionSyncReq p1)
 		: this()
 	{
-		GameSessionId_ = _1.GameSessionId_;
-		ControllerId_ = _1.ControllerId_;
-		ClientStepNum_ = _1.ClientStepNum_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GameSessionId_ = p1.GameSessionId_;
+		ControllerId_ = p1.ControllerId_;
+		ClientStepNum_ = p1.ClientStepNum_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class GameSessionSyncReq : IMessage<GameSessionSyncReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GameSessionSyncReq);
+		return Equals(p1 as GameSessionSyncReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GameSessionSyncReq _1)
+	public bool Equals(GameSessionSyncReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GameSessionId != _1.GameSessionId)
+		if (GameSessionId != p1.GameSessionId)
 		{
 			return false;
 		}
-		if (ControllerId != _1.ControllerId)
+		if (ControllerId != p1.ControllerId)
 		{
 			return false;
 		}
-		if (ClientStepNum != _1.ClientStepNum)
+		if (ClientStepNum != p1.ClientStepNum)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class GameSessionSyncReq : IMessage<GameSessionSyncReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GameSessionId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(GameSessionId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(GameSessionId);
 		}
 		if (ControllerId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ControllerId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ControllerId);
 		}
 		if (ClientStepNum != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ClientStepNum);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ClientStepNum);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class GameSessionSyncReq : IMessage<GameSessionSyncReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GameSessionSyncReq _1)
+	public void MergeFrom(GameSessionSyncReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GameSessionId != 0L)
+			if (p1.GameSessionId != 0L)
 			{
-				GameSessionId = _1.GameSessionId;
+				GameSessionId = p1.GameSessionId;
 			}
-			if (_1.ControllerId != 0)
+			if (p1.ControllerId != 0)
 			{
-				ControllerId = _1.ControllerId;
+				ControllerId = p1.ControllerId;
 			}
-			if (_1.ClientStepNum != 0)
+			if (p1.ClientStepNum != 0)
 			{
-				ClientStepNum = _1.ClientStepNum;
+				ClientStepNum = p1.ClientStepNum;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GameSessionId = _1.ReadUInt64();
+				GameSessionId = p1.ReadUInt64();
 				break;
 			case 16u:
-				ControllerId = _1.ReadInt32();
+				ControllerId = p1.ReadInt32();
 				break;
 			case 24u:
-				ClientStepNum = _1.ReadInt32();
+				ClientStepNum = p1.ReadInt32();
 				break;
 			}
 		}

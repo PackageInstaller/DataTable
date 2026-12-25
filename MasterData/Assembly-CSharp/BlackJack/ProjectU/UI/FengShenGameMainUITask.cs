@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FengShenGameMainUITask(string _1) : UITask(_1)
+public class FengShenGameMainUITask(string p1) : UITask(p1)
 {
 	private FengShenGameMainUIController m_mainCtrl;
 
@@ -41,45 +41,45 @@ public class FengShenGameMainUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
 		if (!FengShenGameUtil.CanOpen())
 		{
-			_1?.Invoke(obj: false);
+			p2?.Invoke(obj: false);
 		}
 		else
 		{
-			FengShenGameTaskSequenceUtil.StartTaskSequence(_1, _1);
+			FengShenGameTaskSequenceUtil.StartTaskSequence(p1, p2);
 		}
 	}
 
-	public static void StartUITaskAfterBattle(UIIntent _1, FengShenFinalStatisticsInfo _1, Action<bool> _1 = null)
+	public static void StartUITaskAfterBattle(UIIntent p1, FengShenFinalStatisticsInfo p2, Action<bool> p3 = null)
 	{
 		FengShenRoundInfo roundInfo = FengShenGameUtil.GetRoundInfo();
 		if (roundInfo == null)
 		{
-			FengShenRoundResultUITask.StartUITask(_1, _1, _1);
+			FengShenRoundResultUITask.StartUITask(p1, p2, p3);
 		}
 		else
 		{
-			StartUITask(_1, _1);
+			StartUITask(p1, p3);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -135,37 +135,37 @@ public class FengShenGameMainUITask(string _1) : UITask(_1)
 		FengShenGameTaskSequenceUtil.StartTaskSequenceInMain();
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdatePanel(m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnExplianButtonClick(UIControllerBase _1)
+	private void OnExplianButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_FengShen);
 	}
 
-	private void OnAchieveButtonClick(UIControllerBase _1)
+	private void OnAchieveButtonClick(UIControllerBase p1)
 	{
 		if (FengShenGameUtil.CanOpen())
 		{
 			FengShenMissionUITask.StartUITask(m_currIntent, () =>
 			{
 				m_mainCtrl.UpdateMissionRedMark();
-			}, null, null, _1: true);
+			}, null, null, p5: true);
 		}
 	}
 
-	private void OnTeamButtonClick(UIControllerBase _1)
+	private void OnTeamButtonClick(UIControllerBase p1)
 	{
 		if (!FengShenGameUtil.CanOpen())
 		{
@@ -180,7 +180,7 @@ public class FengShenGameMainUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnJunXieButtonClick(UIControllerBase _1)
+	private void OnJunXieButtonClick(UIControllerBase p1)
 	{
 		if (FengShenGameUtil.CanOpen())
 		{
@@ -188,7 +188,7 @@ public class FengShenGameMainUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnSkillButtonClick(UIControllerBase _1)
+	private void OnSkillButtonClick(UIControllerBase p1)
 	{
 		if (!FengShenGameUtil.CanOpen())
 		{
@@ -203,7 +203,7 @@ public class FengShenGameMainUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnResetButtonClick(UIControllerBase _1)
+	private void OnResetButtonClick(UIControllerBase p1)
 	{
 		if (!FengShenGameUtil.CanOpen())
 		{
@@ -214,10 +214,10 @@ public class FengShenGameMainUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		int _2 = 0;
-		if (!gamePlayer._0024JtD(out _2))
+		int p2 = 0;
+		if (!gamePlayer._0024LuD(out p2))
 		{
-			CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
+			CommonUtility.ShowErroCodesStringInfoAndSpecial(p2);
 			return;
 		}
 		if (null == m_resetCtrl)
@@ -225,10 +225,10 @@ public class FengShenGameMainUITask(string _1) : UITask(_1)
 			m_resetCtrl = CommonConfirmUIController.CreateCtrl(MainLayer.LayerPrefabRoot.transform);
 			m_resetCtrl.EventOnConfirm += OnResetConfirmBtnClick;
 		}
-		m_resetCtrl.ShowOrCloseEffect(_1: true);
+		m_resetCtrl.ShowOrCloseEffect(p1: true);
 	}
 
-	private void OnBattleBtnClick(UIControllerBase _1)
+	private void OnBattleBtnClick(UIControllerBase p1)
 	{
 		if (!FengShenGameUtil.CanOpen())
 		{
@@ -243,7 +243,7 @@ public class FengShenGameMainUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnGotoBtnClick(UIControllerBase _1)
+	private void OnGotoBtnClick(UIControllerBase p1)
 	{
 		if (!FengShenGameUtil.CanOpen())
 		{
@@ -268,7 +268,7 @@ public class FengShenGameMainUITask(string _1) : UITask(_1)
 			int firstUnFinishEventId = FengShenGameUtil.GetFirstUnFinishEventId();
 			if (firstUnFinishEventId > 0)
 			{
-				m_mainCtrl.SetUIState(_1: false);
+				m_mainCtrl.SetUIState(p1: false);
 				FengShenEventUtil.ShowEvent(firstUnFinishEventId, FengShenEventUtil.GetLocation(firstUnFinishEventId), OnEventEnd);
 			}
 			break;
@@ -280,10 +280,10 @@ public class FengShenGameMainUITask(string _1) : UITask(_1)
 			{
 				break;
 			}
-			int _2 = 0;
-			if (!gamePlayer._0024mtD(out _2))
+			int p2 = 0;
+			if (!gamePlayer._0024ouD(out p2))
 			{
-				CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
+				CommonUtility.ShowErroCodesStringInfoAndSpecial(p2);
 				break;
 			}
 			m_mainCtrl.ResetViewData();
@@ -299,23 +299,23 @@ public class FengShenGameMainUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnEventEnd(int _1, int _1)
+	private void OnEventEnd(int p1, int p2)
 	{
 		if (State == TaskState.Running)
 		{
-			m_mainCtrl.SetUIState(_1: true);
+			m_mainCtrl.SetUIState(p1: true);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnLianBingButtonClick(UIControllerBase _1)
+	private void OnLianBingButtonClick(UIControllerBase p1)
 	{
 		if (FengShenGameUtil.CanOpen())
 		{
 			FengShenTrainingInfo trainingInfo = FengShenEventUtil.GetTrainingInfo();
 			if (trainingInfo != null && trainingInfo.ExecInstructionInfos != null && trainingInfo.ExecInstructionInfos.Count > 0)
 			{
-				FengShenTrainRecordUITask.StartUITask(m_currIntent, _1: true, null);
+				FengShenTrainRecordUITask.StartUITask(m_currIntent, p2: true, null);
 			}
 			else
 			{
@@ -324,16 +324,16 @@ public class FengShenGameMainUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnEventButtonClick(string _1)
+	private void OnEventButtonClick(string p1)
 	{
 		if (FengShenGameUtil.CanOpen())
 		{
 			int result = 0;
-			int.TryParse(_1, out result);
+			int.TryParse(p1, out result);
 			int firstUnFinishEventId = FengShenGameUtil.GetFirstUnFinishEventId(result - 1);
 			if (firstUnFinishEventId > 0)
 			{
-				m_mainCtrl.SetUIState(_1: false);
+				m_mainCtrl.SetUIState(p1: false);
 				FengShenEventUtil.ShowEvent(firstUnFinishEventId, FengShenEventUtil.GetLocation(firstUnFinishEventId), OnEventEnd);
 			}
 		}
@@ -341,9 +341,9 @@ public class FengShenGameMainUITask(string _1) : UITask(_1)
 
 	private void OnResetConfirmBtnClick()
 	{
-		new FengShenGiveUpRoundReqNetWork().Send((FengShenGiveUpRoundReqNetWork fengShenGiveUpRoundReqNetWork) =>
+		new FengShenGiveUpRoundReqNetWork().Send((FengShenGiveUpRoundReqNetWork p1) =>
 		{
-			if (fengShenGiveUpRoundReqNetWork.Result == 0)
+			if (p1.Result == 0)
 			{
 				if (FengShenGameUtil.GetRoundInfo() != null)
 				{
@@ -363,15 +363,15 @@ public class FengShenGameMainUITask(string _1) : UITask(_1)
 			}
 			else
 			{
-				CommonUtility.ShowErroCodesStringInfoAndSpecial(fengShenGiveUpRoundReqNetWork.Result);
+				CommonUtility.ShowErroCodesStringInfoAndSpecial(p1.Result);
 				StartUpdatePipeLine();
 			}
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()

@@ -83,9 +83,9 @@ public class PeakArenaTeamShowUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 		for (int i = 0; i < 5; i++)
 		{
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_itemTemplate, m_itemTemplate.transform.parent);
-			gameObject.SetActiveSafely(_1: false);
-			PeakArenaTeamMemberUICtrl item = gameObject.AddPrefabController<PeakArenaTeamMemberUICtrl>();
+			GameObject p = GameObjectInstanteUtil.Instantiate(m_itemTemplate, m_itemTemplate.transform.parent);
+			p.SetActiveSafely(p2: false);
+			PeakArenaTeamMemberUICtrl item = p.AddPrefabController<PeakArenaTeamMemberUICtrl>();
 			m_itemList.Add(item);
 		}
 		m_levelCtrl = GameObjectUtility.AddControllerToGameObject<BattleResultPeakArenaLevelUIController>(m_levelRoot);
@@ -96,19 +96,19 @@ public class PeakArenaTeamShowUICtrl : UIControllerBase
 		m_scrollCtrl.actionOnEnd = OnScrollCtrlEnd;
 	}
 
-	public UIProcess CreateUIProcess(bool _1, bool _1)
+	public UIProcess CreateUIProcess(bool p1, bool p2)
 	{
 		CommonUIStateController mainState = m_mainState;
-		string text;
-		if (_1)
+		string p3;
+		if (p1)
 		{
-			text = (_1 ? "Win" : "Lose");
+			p3 = (p2 ? "Win" : "Lose");
 		}
 		else
 		{
-			text = (_1 ? "WinClose" : "LoseClose");
+			p3 = (p2 ? "WinClose" : "LoseClose");
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(mainState, text);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(mainState, p3);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -120,51 +120,51 @@ public class PeakArenaTeamShowUICtrl : UIControllerBase
 		UpdateHubPositions();
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		m_collection = _1;
-		if (_1 != null)
+		m_collection = p1;
+		if (p1 != null)
 		{
-			BattleResultDataCollection.PeakArenaResultFeatureData peakArenaResultFeatureData = _1.peakArenaResultFeatureData;
+			BattleResultDataCollection.PeakArenaResultFeatureData peakArenaResultFeatureData = p1.peakArenaResultFeatureData;
 			List<PeakArenaTeamCharInfo> peakArenaTeamDisplayActors = peakArenaResultFeatureData.peakArenaTeamDisplayActors;
 			PeakArenaMvpInfo peakArenaMvpInfo = peakArenaResultFeatureData.peakArenaMvpInfo;
 			for (int i = 0; i < m_itemList.Count; i++)
 			{
-				PeakArenaTeamCharInfo peakArenaTeamCharInfo = ((i < peakArenaTeamDisplayActors.Count) ? peakArenaTeamDisplayActors.get_Item(i) : null);
-				m_itemList.get_Item(i).UpdateView(peakArenaTeamCharInfo, peakArenaMvpInfo);
+				PeakArenaTeamCharInfo p2 = ((i < peakArenaTeamDisplayActors.Count) ? peakArenaTeamDisplayActors.get_Item(i) : null);
+				m_itemList.get_Item(i).UpdateView(p2, peakArenaMvpInfo);
 			}
-			RefreshRankInfo(_1);
-			RefreshBo3Info(_1);
+			RefreshRankInfo(p1);
+			RefreshBo3Info(p1);
 		}
 	}
 
-	public void SetReturnButtonInteractable(bool _1)
+	public void SetReturnButtonInteractable(bool p1)
 	{
-		m_returnButton.interactable = _1;
+		m_returnButton.interactable = p1;
 	}
 
-	public void SetHubTransforms(List<Transform> _1, Camera _1)
+	public void SetHubTransforms(List<Transform> p1, Camera p2)
 	{
-		m_hubTransforms = _1;
-		m_sceneCamera = _1;
+		m_hubTransforms = p1;
+		m_sceneCamera = p2;
 	}
 
-	public void StartBo3CountDown(int _1)
+	public void StartBo3CountDown(int p1)
 	{
-		m_countdownGroup.SetActiveSafely(_1: true);
-		UpdateBo3CountDown(_1);
+		m_countdownGroup.SetActiveSafely(p2: true);
+		UpdateBo3CountDown(p1);
 	}
 
-	public void UpdateBo3CountDown(int _1)
+	public void UpdateBo3CountDown(int p1)
 	{
-		_1 = Mathf.Max(0, _1);
-		string arg = $"{_1}{StringTableId.StringTableId_Time_Second.GetString()}";
+		p1 = Mathf.Max(0, p1);
+		string arg = $"{p1}{StringTableId.StringTableId_Time_Second.GetString()}";
 		arg = string.Format(StringTableId.StringTableId_OperationalActivityRemainTime.GetString(), arg);
 		m_countDownText.SetTextSafely(arg);
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
-			m_countdownGroup.SetActiveSafely(_1: false);
-			SetReturnButtonInteractable(_1: true);
+			m_countdownGroup.SetActiveSafely(p2: false);
+			SetReturnButtonInteractable(p1: true);
 		}
 	}
 
@@ -237,9 +237,9 @@ public class PeakArenaTeamShowUICtrl : UIControllerBase
 		}
 	}
 
-	private float GetHubTopScreenY(Transform _1)
+	private float GetHubTopScreenY(Transform p1)
 	{
-		PeakArenaResultRoleCtrl componentInParent = _1.GetComponentInParent<PeakArenaResultRoleCtrl>();
+		PeakArenaResultRoleCtrl componentInParent = p1.GetComponentInParent<PeakArenaResultRoleCtrl>();
 		GameObject gameObject = ((componentInParent != null) ? GameObjectUtility.FindChildGameObject_R(componentInParent.gameObject, "Skin") : null);
 		if (gameObject == null)
 		{
@@ -275,65 +275,65 @@ public class PeakArenaTeamShowUICtrl : UIControllerBase
 		}
 	}
 
-	private void RefreshRankInfo(BattleResultDataCollection _1)
+	private void RefreshRankInfo(BattleResultDataCollection p1)
 	{
-		if (_1.peakArenaResultFeatureData.isPeakArenaBo3)
+		if (p1.peakArenaResultFeatureData.isPeakArenaBo3)
 		{
-			SetReturnButtonInteractable(_1: true);
+			SetReturnButtonInteractable(p1: true);
 			return;
 		}
-		SetReturnButtonInteractable(_1: false);
+		SetReturnButtonInteractable(p1: false);
 		m_isScrolling = false;
-		ReadyRankInfo(_1);
+		ReadyRankInfo(p1);
 		RefreshRankProtectUI(m_collection);
-		m_extraScoreText.SetActiveSafely(_1: false);
-		if (m_collection.GetIntParam("extraScore", out var _2) && _2 > 0)
+		m_extraScoreText.SetActiveSafely(p2: false);
+		if (m_collection.GetIntParam("extraScore", out var p2) && p2 > 0)
 		{
-			m_extraScoreText.SetActiveSafely(_1: true);
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TopArenaExtraScoreContent);
-			format = string.Format(format, _2);
+			m_extraScoreText.SetActiveSafely(p2: true);
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_TopArenaExtraScoreContent);
+			format = string.Format(format, p2);
 			m_extraScoreText.SetTextSafely(format);
 		}
 	}
 
-	private void ReadyRankInfo(BattleResultDataCollection _1)
+	private void ReadyRankInfo(BattleResultDataCollection p1)
 	{
-		BattleResultDataCollection.PeakArenaResultFeatureData peakArenaResultFeatureData = _1.peakArenaResultFeatureData;
+		BattleResultDataCollection.PeakArenaResultFeatureData peakArenaResultFeatureData = p1.peakArenaResultFeatureData;
 		Debug.Log($"ReadyRankInfo peakArenaWinData {peakArenaResultFeatureData.prePeakArenaGrade}, {peakArenaResultFeatureData.prePeakArenaStar}, {peakArenaResultFeatureData.prePeakArenaScore}");
 		Debug.Log($"ReadyRankInfo peakArenaWinData2 {peakArenaResultFeatureData.prePeakArenaHotExp}, {peakArenaResultFeatureData.curPeakArenaHotExp}, {peakArenaResultFeatureData.deltaPeakArenaHotExp}, {peakArenaResultFeatureData.peakArenaHotExpLevelUp}");
 		m_levelCtrl.Ready(peakArenaResultFeatureData.prePeakArenaGrade, peakArenaResultFeatureData.prePeakArenaStar, peakArenaResultFeatureData.prePeakArenaScore);
 		m_scrollCtrl.Ready(peakArenaResultFeatureData.prePeakArenaGrade, peakArenaResultFeatureData.prePeakArenaHotExp, peakArenaResultFeatureData.curPeakArenaHotExp, peakArenaResultFeatureData.deltaPeakArenaHotExp, peakArenaResultFeatureData.peakArenaHotExpLevelUp);
 	}
 
-	private void RefreshBo3Info(BattleResultDataCollection _1)
+	private void RefreshBo3Info(BattleResultDataCollection p1)
 	{
-		if (!_1.peakArenaResultFeatureData.isPeakArenaBo3)
+		if (!p1.peakArenaResultFeatureData.isPeakArenaBo3)
 		{
-			m_roundGroup.SetActiveSafely(_1: false);
-			m_countdownGroup.SetActiveSafely(_1: false);
-			m_rankGroup.SetActiveSafely(_1: true);
+			m_roundGroup.SetActiveSafely(p2: false);
+			m_countdownGroup.SetActiveSafely(p2: false);
+			m_rankGroup.SetActiveSafely(p2: true);
 			return;
 		}
-		m_rankGroup.SetActiveSafely(_1: false);
-		m_roundGroup.SetActiveSafely(_1: true);
-		m_countdownGroup.SetActiveSafely(_1: false);
-		BattleResultPlayerInfo selfPlayerInfo = GetSelfPlayerInfo(_1);
+		m_rankGroup.SetActiveSafely(p2: false);
+		m_roundGroup.SetActiveSafely(p2: true);
+		m_countdownGroup.SetActiveSafely(p2: false);
+		BattleResultPlayerInfo selfPlayerInfo = GetSelfPlayerInfo(p1);
 		if (selfPlayerInfo != null)
 		{
 			int num = Mathf.Min(2, selfPlayerInfo.winCount);
-			m_round1State?.SetToUIStateExtra((num >= 1) ? "Active" : "Inactive", true);
-			m_round2State?.SetToUIStateExtra((num >= 2) ? "Active" : "Inactive", true);
+			m_round1State?.SetToUIStateExtra((num >= 1) ? "Active" : "Inactive", p2: true);
+			m_round2State?.SetToUIStateExtra((num >= 2) ? "Active" : "Inactive", p2: true);
 		}
 	}
 
-	private BattleResultPlayerInfo GetSelfPlayerInfo(BattleResultDataCollection _1)
+	private BattleResultPlayerInfo GetSelfPlayerInfo(BattleResultDataCollection p1)
 	{
-		if (_1?.playerInfoList == null)
+		if (p1?.playerInfoList == null)
 		{
 			return null;
 		}
-		string text = GameStaticVar.gamePlayer._0024ojD();
-		foreach (BattleResultPlayerInfo playerInfo in _1.playerInfoList)
+		string text = GameStaticVar.gamePlayer._0024qkD();
+		foreach (BattleResultPlayerInfo playerInfo in p1.playerInfoList)
 		{
 			if (playerInfo != null && playerInfo.userId == text)
 			{
@@ -343,28 +343,28 @@ public class PeakArenaTeamShowUICtrl : UIControllerBase
 		return null;
 	}
 
-	private void OnLevelCtrlEnd(bool _1)
+	private void OnLevelCtrlEnd(bool p1)
 	{
-		if (m_isScrolling & _1)
+		if (m_isScrolling & p1)
 		{
 			m_scrollCtrl.Resume();
 		}
-		else if (_1)
+		else if (p1)
 		{
 			m_isScrolling = true;
 			m_scrollCtrl.Play();
 		}
 		else
 		{
-			SetReturnButtonInteractable(_1: true);
+			SetReturnButtonInteractable(p1: true);
 		}
 	}
 
-	private void OnGradeChange(int _1, int _1)
+	private void OnGradeChange(int p1, int p2)
 	{
-		if (_1 > _1)
+		if (p2 > p1)
 		{
-			PeakArenaGradeUpUITask.StartTask(_1, () =>
+			PeakArenaGradeUpUITask.StartTask(p2, () =>
 			{
 				m_levelCtrl.Continue();
 			});
@@ -383,17 +383,17 @@ public class PeakArenaTeamShowUICtrl : UIControllerBase
 
 	private void OnScrollCtrlEnd()
 	{
-		SetReturnButtonInteractable(_1: true);
+		SetReturnButtonInteractable(p1: true);
 	}
 
-	private void RefreshRankProtectUI(BattleResultDataCollection _1)
+	private void RefreshRankProtectUI(BattleResultDataCollection p1)
 	{
-		if (_1.isWin || GameStaticVar.gamePlayer._0024bXD() == 0)
+		if (p1.isWin || GameStaticVar.gamePlayer._0024dYD() == 0)
 		{
-			m_portectText.SetActiveSafely(_1: false);
+			m_portectText.SetActiveSafely(p2: false);
 			return;
 		}
 		m_portectText.text = StringTableId.StringTableId_CourseArenaCardProtected.GetString();
-		m_portectText.SetActiveSafely(_1: true);
+		m_portectText.SetActiveSafely(p2: true);
 	}
 }

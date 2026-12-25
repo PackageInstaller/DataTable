@@ -24,10 +24,10 @@ public class AppointCancelRewardItemUICtrl : UIControllerBase
 
 	public ScrollItemBaseUIController ScrollItemCtrl => m_scrollItemCtrl;
 
-	public void SetItemInfo(BagItem _1, bool _1)
+	public void SetItemInfo(BagItem p1, bool p2)
 	{
-		m_iconCtrl.SetItemInfo(_1);
-		m_text.SetActiveSafely(_1);
+		m_iconCtrl.SetItemInfo(p1);
+		m_text.SetActiveSafely(p2);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -37,9 +37,9 @@ public class AppointCancelRewardItemUICtrl : UIControllerBase
 		m_iconCtrl.RegisterDefaultItemClick();
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemNeedFill = _1;
+		m_scrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
 	public void Init()

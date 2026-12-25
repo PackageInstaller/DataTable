@@ -35,8 +35,8 @@ public static class SBSectHomeUIUtil
 		{
 			return null;
 		}
-		int num = projectUPlayerContext.GamePlayer._0024QDe();
-		return ConfigDataLoader.Instance.GetConfigDataSelfBuildSectSeasonInfo(num);
+		int p = projectUPlayerContext.GamePlayer._0024zEe();
+		return ConfigDataLoader.Instance.GetConfigDataSelfBuildSectSeasonInfo(p);
 	}
 
 	public static int GetCurSeasonID()
@@ -45,7 +45,7 @@ public static class SBSectHomeUIUtil
 		{
 			return 0;
 		}
-		return projectUPlayerContext.GamePlayer._0024QDe();
+		return projectUPlayerContext.GamePlayer._0024zEe();
 	}
 
 	public static bool IsOnSeason()
@@ -54,7 +54,7 @@ public static class SBSectHomeUIUtil
 		{
 			return false;
 		}
-		return projectUPlayerContext.GamePlayer._0024oDe();
+		return projectUPlayerContext.GamePlayer._0024WEe();
 	}
 
 	public static bool IsInReward()
@@ -63,9 +63,9 @@ public static class SBSectHomeUIUtil
 		{
 			return false;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024oDe())
+		if (!projectUPlayerContext.GamePlayer._0024WEe())
 		{
-			return projectUPlayerContext.GamePlayer._0024ODe();
+			return projectUPlayerContext.GamePlayer._0024xEe();
 		}
 		return false;
 	}
@@ -79,115 +79,115 @@ public static class SBSectHomeUIUtil
 		return false;
 	}
 
-	public static bool CheckFunctionOnSeason(GameFunctionType _1, bool _1 = true)
+	public static bool CheckFunctionOnSeason(GameFunctionType p1, bool p2 = true)
 	{
-		if (!CheckFunctionOpen(_1, _1))
+		if (!CheckFunctionOpen(p1, p2))
 		{
 			return false;
 		}
 		bool result = IsOnSeason();
 		bool flag = IsInReward();
 		bool flag2 = IsOffSeason();
-		if (flag & _1)
+		if (flag & p2)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SBSectSeasonReward);
 			return result;
 		}
-		if (flag2 & _1)
+		if (flag2 & p2)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SBSectSeasonOff);
 		}
 		return result;
 	}
 
-	public static bool CheckFunctionIsOff(GameFunctionType _1, bool _1 = true)
+	public static bool CheckFunctionIsOff(GameFunctionType p1, bool p2 = true)
 	{
-		if (!CheckFunctionOpen(_1, _1))
+		if (!CheckFunctionOpen(p1, p2))
 		{
 			return true;
 		}
 		bool flag = IsOffSeason();
-		if (flag & _1)
+		if (flag & p2)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SBSectSeasonOff);
 		}
 		return flag;
 	}
 
-	public static bool CheckRankOpen(bool _1 = true)
+	public static bool CheckRankOpen(bool p1 = true)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		if (!CheckFunctionOpen(GameFunctionType.GameFunctionType_SelfBuildSect, _1))
+		if (!CheckFunctionOpen(GameFunctionType.GameFunctionType_SelfBuildSect, p1))
 		{
 			return false;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024ADe(out var _2))
+		if (!projectUPlayerContext.GamePlayer._0024jEe(out var p2))
 		{
-			if (_1)
+			if (p1)
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_2);
+				CommonUtility.ShowErrorCodeStringInfo(p2);
 			}
 			return false;
 		}
 		return true;
 	}
 
-	public static bool CheckChuanGongOpen(bool _1 = true)
+	public static bool CheckChuanGongOpen(bool p1 = true)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		if (!CheckFunctionOpen(GameFunctionType.GameFunctionType_SelfBuildShiTu, _1))
+		if (!CheckFunctionOpen(GameFunctionType.GameFunctionType_SelfBuildShiTu, p1))
 		{
 			return false;
 		}
-		bool flag = projectUPlayerContext.GamePlayer._0024CDe(out var _2);
-		if (!flag & _1)
+		bool flag = projectUPlayerContext.GamePlayer._0024lEe(out var p2);
+		if (!flag & p1)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 		}
 		return flag;
 	}
 
-	public static bool CheckQiecuoOpen(bool _1 = true)
+	public static bool CheckQiecuoOpen(bool p1 = true)
 	{
-		return CheckFunctionOnSeason(GameFunctionType.GameFunctionType_SelfBuildSect, _1);
+		return CheckFunctionOnSeason(GameFunctionType.GameFunctionType_SelfBuildSect, p1);
 	}
 
-	public static bool CheckFunctionOpen(GameFunctionType _1, bool _1 = true)
+	public static bool CheckFunctionOpen(GameFunctionType p1, bool p2 = true)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024bUD(_1, out var _))
+		if (!projectUPlayerContext.GamePlayer._0024dVD(p1, out var _))
 		{
-			if (_1)
+			if (p2)
 			{
-				CommonUtility.ShoGameFunctionOpenMessage(_1);
+				CommonUtility.ShoGameFunctionOpenMessage(p1);
 			}
 			return false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SelfBuildSect, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SelfBuildSect, p2))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static string GetHallPrefabPath(int _1 = -10)
+	public static string GetHallPrefabPath(int p1 = -10)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return string.Empty;
 		}
-		_1 = ((_1 == -10) ? projectUPlayerContext.GamePlayer._0024hDe() : _1);
-		_1 = ((_1 == 0) ? GetHallPrefabDefaultId() : _1);
-		ConfigDataSelfBuildSectHomeStyleInfo configDataSelfBuildSectHomeStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectHomeStyleInfo(_1);
+		p1 = ((p1 == -10) ? projectUPlayerContext.GamePlayer._0024PEe() : p1);
+		p1 = ((p1 == 0) ? GetHallPrefabDefaultId() : p1);
+		ConfigDataSelfBuildSectHomeStyleInfo configDataSelfBuildSectHomeStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectHomeStyleInfo(p1);
 		if (configDataSelfBuildSectHomeStyleInfo == null)
 		{
 			return string.Empty;
@@ -195,15 +195,15 @@ public static class SBSectHomeUIUtil
 		return configDataSelfBuildSectHomeStyleInfo.HomePath;
 	}
 
-	public static string GetPlaquePrefabPath(int _1 = -10)
+	public static string GetPlaquePrefabPath(int p1 = -10)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return string.Empty;
 		}
-		_1 = ((_1 == -10) ? projectUPlayerContext.GamePlayer._0024iDe() : _1);
-		_1 = ((_1 == 0) ? GetPlaquePrefabDefaultId() : _1);
-		ConfigDataSelfBuildSectPlaqueStyleInfo configDataSelfBuildSectPlaqueStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectPlaqueStyleInfo(_1);
+		p1 = ((p1 == -10) ? projectUPlayerContext.GamePlayer._0024QEe() : p1);
+		p1 = ((p1 == 0) ? GetPlaquePrefabDefaultId() : p1);
+		ConfigDataSelfBuildSectPlaqueStyleInfo configDataSelfBuildSectPlaqueStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectPlaqueStyleInfo(p1);
 		if (configDataSelfBuildSectPlaqueStyleInfo == null)
 		{
 			return string.Empty;
@@ -235,91 +235,91 @@ public static class SBSectHomeUIUtil
 		return 0;
 	}
 
-	public static GameObject AttachHallPrefab(Transform _1, int _1 = -10, bool _1 = true)
+	public static GameObject AttachHallPrefab(Transform p1, int p2 = -10, bool p3 = true)
 	{
-		if (null == _1)
+		if (null == p1)
 		{
 			return null;
 		}
-		return AttachAndCheck(GetHallPrefabPath(_1), _1);
+		return AttachAndCheck(GetHallPrefabPath(p2), p1);
 	}
 
-	public static GameObject AttachPlaquePrefab(Transform _1, int _1 = -10, bool _1 = true)
+	public static GameObject AttachPlaquePrefab(Transform p1, int p2 = -10, bool p3 = true)
 	{
-		if (null == _1)
+		if (null == p1)
 		{
 			return null;
 		}
-		return AttachAndCheck(GetPlaquePrefabPath(_1), _1);
+		return AttachAndCheck(GetPlaquePrefabPath(p2), p1);
 	}
 
-	private static GameObject AttachAndCheck(string _1, Transform _1, bool _1 = true)
+	private static GameObject AttachAndCheck(string p1, Transform p2, bool p3 = true)
 	{
-		if (null == _1)
+		if (null == p2)
 		{
 			return null;
 		}
-		int num = _1.LastIndexOf("/");
-		int num2 = _1.LastIndexOf(".");
+		int num = p1.LastIndexOf("/");
+		int num2 = p1.LastIndexOf(".");
 		if (-1 == num || -1 == num2)
 		{
 			return null;
 		}
-		string value = _1.Substring(num + 1, num2 - num - 1) + "(Clone)";
-		for (int num3 = _1.childCount - 1; num3 >= 0; num3--)
+		string value = p1.Substring(num + 1, num2 - num - 1) + "(Clone)";
+		for (int num3 = p2.childCount - 1; num3 >= 0; num3--)
 		{
-			Transform child = _1.GetChild(num3);
+			Transform child = p2.GetChild(num3);
 			if (child.name.Contains("(Clone)"))
 			{
 				if (child.name.Equals(value))
 				{
 					return child.gameObject;
 				}
-				if (_1)
+				if (p3)
 				{
 					UnityEngine.Object.Destroy(child.gameObject);
 				}
 			}
 		}
-		return GameObjectUtility.CloneGameObject(AssetUtility.GetAsset<GameObject>(_1), _1);
+		return GameObjectUtility.CloneGameObject(AssetUtility.GetAsset<GameObject>(p1), p2);
 	}
 
-	public static void GetReputationInfo(out int _1, out int _1, out int _1)
+	public static void GetReputationInfo(out int p1, out int p2, out int p3)
 	{
-		_1 = (_1 = (_1 = 0));
+		p1 = (p2 = (p3 = 0));
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		projectUPlayerContext.GamePlayer._0024wDe(out _1, out _1);
-		_1 = _1;
+		projectUPlayerContext.GamePlayer._0024Efe(out p1, out p2);
+		p3 = p2;
 		ConfigDataSelfBuildSectSeasonInfo curSeasonConfig = GetCurSeasonConfig();
 		if (curSeasonConfig != null)
 		{
 			ConfigDataSBSectReputationSeasonInfo sBSectReputationSeasonInfo = ConfigDataSBSectReputationInfo.GetSBSectReputationSeasonInfo(curSeasonConfig.ID);
-			if (sBSectReputationSeasonInfo != null && sBSectReputationSeasonInfo.MaxLevelReputationInfo != null && _1 >= sBSectReputationSeasonInfo.MaxLevelReputationInfo.Level)
+			if (sBSectReputationSeasonInfo != null && sBSectReputationSeasonInfo.MaxLevelReputationInfo != null && p1 >= sBSectReputationSeasonInfo.MaxLevelReputationInfo.Level)
 			{
-				_1 = (_1 = sBSectReputationSeasonInfo.MaxLevelReputationInfo.Exp);
-				_1 = sBSectReputationSeasonInfo.MaxLevelReputationInfo.Level;
+				p2 = (p3 = sBSectReputationSeasonInfo.MaxLevelReputationInfo.Exp);
+				p1 = sBSectReputationSeasonInfo.MaxLevelReputationInfo.Level;
 			}
-			else if (sBSectReputationSeasonInfo != null && sBSectReputationSeasonInfo.ReputationLevelInfoMap.ContainsKey(_1))
+			else if (sBSectReputationSeasonInfo != null && sBSectReputationSeasonInfo.ReputationLevelInfoMap.ContainsKey(p1))
 			{
-				_1 = sBSectReputationSeasonInfo.ReputationLevelInfoMap.get_Item(_1).Exp;
+				p3 = sBSectReputationSeasonInfo.ReputationLevelInfoMap.get_Item(p1).Exp;
 			}
 		}
 	}
 
-	public static bool CanGetReputationLevelReward(ConfigDataSBSectReputationInfo _1)
+	public static bool CanGetReputationLevelReward(ConfigDataSBSectReputationInfo p1)
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || _1 == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || p1 == null)
 		{
 			return false;
 		}
-		int num = projectUPlayerContext.GamePlayer._0024UDe();
-		GetReputationInfo(out var _2, out var _, out var _);
-		if (num < _1.Level)
+		int num = projectUPlayerContext.GamePlayer._0024dfe();
+		GetReputationInfo(out var p2, out var _, out var _);
+		if (num < p1.Level)
 		{
-			return _1.Level <= _2;
+			return p1.Level <= p2;
 		}
 		return false;
 	}
@@ -327,9 +327,9 @@ public static class SBSectHomeUIUtil
 	public static void CheckAndPopReputationLevelUpTip()
 	{
 		int lastReputationLevel = GetLastReputationLevel();
-		GetReputationInfo(out var , out var _, out var _);
+		GetReputationInfo(out var p, out var _, out var _);
 		UpdateLastReputationLevel();
-		if (lastReputationLevel <  && lastReputationLevel < GetMaxReputationLevel())
+		if (lastReputationLevel < p && lastReputationLevel < GetMaxReputationLevel())
 		{
 			SBSectReputationLevelUpUITask.StartUITask(lastReputationLevel);
 		}
@@ -341,7 +341,7 @@ public static class SBSectHomeUIUtil
 		{
 			return int.MaxValue;
 		}
-		if (m_lastUserId != projectUPlayerContext.GamePlayer._0024ojD())
+		if (m_lastUserId != projectUPlayerContext.GamePlayer._0024qkD())
 		{
 			return int.MaxValue;
 		}
@@ -352,9 +352,9 @@ public static class SBSectHomeUIUtil
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			GetReputationInfo(out var , out var _, out var _);
-			m_lastUserId = projectUPlayerContext.GamePlayer._0024ojD();
-			m_lastReputationLevel = ;
+			GetReputationInfo(out var p, out var _, out var _);
+			m_lastUserId = projectUPlayerContext.GamePlayer._0024qkD();
+			m_lastReputationLevel = p;
 		}
 	}
 
@@ -369,45 +369,45 @@ public static class SBSectHomeUIUtil
 		return configDataSBSectReputationSeasonInfo.MaxLevelReputationInfo.Level;
 	}
 
-	public static ConfigDataSBSectReputationInfo LevelToReputationCnf(int _1)
+	public static ConfigDataSBSectReputationInfo LevelToReputationCnf(int p1)
 	{
 		ConfigDataSBSectReputationSeasonInfo sBSectReputationSeasonInfo = ConfigDataSBSectReputationInfo.GetSBSectReputationSeasonInfo(GetCurSeasonConfig()?.ID ?? 1);
-		if (sBSectReputationSeasonInfo != null && sBSectReputationSeasonInfo.ReputationLevelInfoMap != null && sBSectReputationSeasonInfo.ReputationLevelInfoMap.ContainsKey(_1))
+		if (sBSectReputationSeasonInfo != null && sBSectReputationSeasonInfo.ReputationLevelInfoMap != null && sBSectReputationSeasonInfo.ReputationLevelInfoMap.ContainsKey(p1))
 		{
-			return sBSectReputationSeasonInfo.ReputationLevelInfoMap.get_Item(_1);
+			return sBSectReputationSeasonInfo.ReputationLevelInfoMap.get_Item(p1);
 		}
 		return null;
 	}
 
-	public static void UpdateReputationIconInfo(Transform _1, ConfigDataSBSectReputationInfo _1)
+	public static void UpdateReputationIconInfo(Transform p1, ConfigDataSBSectReputationInfo p2)
 	{
-		if (!(null == _1) && _1 != null)
+		if (!(null == p1) && p2 != null)
 		{
-			Transform transform = _1.Find("QuantityBg");
-			Transform transform2 = _1.Find("TitleText");
-			Transform transform3 = _1.Find("ValueText");
+			Transform transform = p1.Find("QuantityBg");
+			Transform transform2 = p1.Find("TitleText");
+			Transform transform3 = p1.Find("ValueText");
 			CommonUIStateController commonUIStateController = ((null != transform) ? transform.GetComponent<CommonUIStateController>() : null);
 			Text text = ((null != transform2) ? transform2.GetComponent<Text>() : null);
 			Text text2 = ((null != transform3) ? transform3.GetComponent<Text>() : null);
 			if (null != commonUIStateController)
 			{
-				commonUIStateController.SetToUIStateExtra(_1.Quality);
+				commonUIStateController.SetToUIStateExtra(p2.Quality);
 			}
 			if (null != text)
 			{
-				text.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+				text.text = ConfigDataUtils._0024Shb(p2.NameStrKey);
 			}
 			if (null != text2)
 			{
-				text2.text = ConfigDataUtils._0024MGb(_1.LevelNameStrKey);
+				text2.text = ConfigDataUtils._0024Shb(p2.LevelNameStrKey);
 			}
 		}
 	}
 
-	public static void UpdateReputationIconInfo(Transform _1, int _1)
+	public static void UpdateReputationIconInfo(Transform p1, int p2)
 	{
-		ConfigDataSBSectReputationInfo configDataSBSectReputationInfo = LevelToReputationCnf(_1);
-		UpdateReputationIconInfo(_1, configDataSBSectReputationInfo);
+		ConfigDataSBSectReputationInfo p3 = LevelToReputationCnf(p2);
+		UpdateReputationIconInfo(p1, p3);
 	}
 
 	public static void UpdateRedMark()
@@ -424,7 +424,7 @@ public static class SBSectHomeUIUtil
 			SBSectMechanismUIUtil.UpdateRedPoint();
 			SBSectAttackDefenseUtility.UpdateCityDefenseRedPoint();
 			HuanShouUtils.UpdateRedPoint();
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_JIANGHU_SBSECT, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_JIANGHU_SBSECT, 0);
 		}
 	}
 
@@ -434,16 +434,16 @@ public static class SBSectHomeUIUtil
 		{
 			return;
 		}
-		IEnumerable<int> enumerable = projectUPlayerContext.GamePlayer._0024HDe();
-		projectUPlayerContext.GamePlayer._0024BZd(GameFunctionType.GameFunctionType_SelfBuildPlaque, 3, out var );
+		IEnumerable<int> enumerable = projectUPlayerContext.GamePlayer._0024qEe();
+		projectUPlayerContext.GamePlayer._0024DAD(GameFunctionType.GameFunctionType_SelfBuildPlaque, 3, out var p);
 		foreach (int item in enumerable)
 		{
 			ConfigDataSelfBuildSectHomeStyleInfo configDataSelfBuildSectHomeStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectHomeStyleInfo(item);
-			bool flag = item == projectUPlayerContext.GamePlayer._0024hDe();
-			flag |= ?.Contains(item) ?? false;
+			bool flag = item == projectUPlayerContext.GamePlayer._0024PEe();
+			flag |= p?.Contains(item) ?? false;
 			flag |= configDataSelfBuildSectHomeStyleInfo != null && configDataSelfBuildSectHomeStyleInfo.IsTimeLimited() && !configDataSelfBuildSectHomeStyleInfo.IsTimeValid(projectUPlayerContext.GetCurrServerTime());
-			string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_SBSECT_HALL_HALL_ITEM), item.ToString());
-			Singleton<RedPointSystem>.Instance._0024ppb(text, (!flag) ? 1 : 0);
+			string p2 = string.Format(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_SBSECT_HALL_HALL_ITEM), item.ToString());
+			Singleton<RedPointSystem>.Instance._0024WPb(p2, (!flag) ? 1 : 0);
 		}
 	}
 
@@ -453,13 +453,13 @@ public static class SBSectHomeUIUtil
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_SelfBuildSect, 1, out var ) || .IsNullOrEmpty())
+		if (!GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_SelfBuildSect, 1, out var p) || p.IsNullOrEmpty())
 		{
 			ClearMemberListRedMark();
 			return;
 		}
 		bool flag = false;
-		if (CheckChuanGongOpen(_1: false))
+		if (CheckChuanGongOpen(p1: false))
 		{
 			foreach (ConfigDataSelfBuildSectTuDiInfo item in ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectTuDiInfoEx())
 			{
@@ -470,7 +470,7 @@ public static class SBSectHomeUIUtil
 				}
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SBSECT_MEMBERLIST, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_SBSECT_MEMBERLIST, flag ? 1 : 0);
 	}
 
 	public static void ClearMemberListRedMark()
@@ -483,37 +483,37 @@ public static class SBSectHomeUIUtil
 		{
 			if (HasMemberListSlotRedMark(item.ID))
 			{
-				projectUPlayerContext.GamePlayer._0024cZd(GameFunctionType.GameFunctionType_SelfBuildSect, 1, item.ID);
+				projectUPlayerContext.GamePlayer._0024eAD(GameFunctionType.GameFunctionType_SelfBuildSect, 1, item.ID);
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SBSECT_MEMBERLIST, 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_SBSECT_MEMBERLIST, 0);
 	}
 
-	public static bool HasMemberListSlotRedMark(int _1)
+	public static bool HasMemberListSlotRedMark(int p1)
 	{
-		if (GameStaticVar.gamePlayer._0024JDe(_1))
+		if (GameStaticVar.gamePlayer._0024sEe(p1))
 		{
-			return !GameStaticVar.gamePlayer._0024CZd(GameFunctionType.GameFunctionType_SelfBuildSect, 1, _1);
+			return !GameStaticVar.gamePlayer._0024EAD(GameFunctionType.GameFunctionType_SelfBuildSect, 1, p1);
 		}
 		return false;
 	}
 
-	public static void UpdateHallLocalData(int _1)
+	public static void UpdateHallLocalData(int p1)
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !projectUPlayerContext.GamePlayer._0024HDe().Contains(_1))
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !projectUPlayerContext.GamePlayer._0024qEe().Contains(p1))
 		{
 			return;
 		}
-		projectUPlayerContext.GamePlayer._0024BZd(GameFunctionType.GameFunctionType_SelfBuildPlaque, 3, out var _2);
-		if (_2 == null || !_2.Contains(_1))
+		projectUPlayerContext.GamePlayer._0024DAD(GameFunctionType.GameFunctionType_SelfBuildPlaque, 3, out var p2);
+		if (p2 == null || !p2.Contains(p1))
 		{
-			if (_2 == null)
+			if (p2 == null)
 			{
-				_2 = new List<int>();
+				p2 = new List<int>();
 			}
-			_2.Add(_1);
-			projectUPlayerContext.GamePlayer._0024bZd(GameFunctionType.GameFunctionType_SelfBuildPlaque, 3);
-			projectUPlayerContext.GamePlayer._0024AZd(GameFunctionType.GameFunctionType_SelfBuildPlaque, 3, _2);
+			p2.Add(p1);
+			projectUPlayerContext.GamePlayer._0024dAD(GameFunctionType.GameFunctionType_SelfBuildPlaque, 3);
+			projectUPlayerContext.GamePlayer._0024CAD(GameFunctionType.GameFunctionType_SelfBuildPlaque, 3, p2);
 		}
 	}
 
@@ -523,33 +523,33 @@ public static class SBSectHomeUIUtil
 		{
 			return;
 		}
-		IEnumerable<int> enumerable = projectUPlayerContext.GamePlayer._0024IDe();
-		projectUPlayerContext.GamePlayer._0024BZd(GameFunctionType.GameFunctionType_SelfBuildPlaque, 4, out var );
+		IEnumerable<int> enumerable = projectUPlayerContext.GamePlayer._0024rEe();
+		projectUPlayerContext.GamePlayer._0024DAD(GameFunctionType.GameFunctionType_SelfBuildPlaque, 4, out var p);
 		foreach (int item in enumerable)
 		{
-			bool flag = item == projectUPlayerContext.GamePlayer._0024iDe();
-			flag |= ?.Contains(item) ?? false;
-			string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_SBSECT_HALL_PLAQUE_ITEM), item.ToString());
-			Singleton<RedPointSystem>.Instance._0024ppb(text, (!flag) ? 1 : 0);
+			bool flag = item == projectUPlayerContext.GamePlayer._0024QEe();
+			flag |= p?.Contains(item) ?? false;
+			string p2 = string.Format(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_SBSECT_HALL_PLAQUE_ITEM), item.ToString());
+			Singleton<RedPointSystem>.Instance._0024WPb(p2, (!flag) ? 1 : 0);
 		}
 	}
 
-	public static void UpdatePlaqueLocalData(int _1)
+	public static void UpdatePlaqueLocalData(int p1)
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !projectUPlayerContext.GamePlayer._0024IDe().Contains(_1))
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !projectUPlayerContext.GamePlayer._0024rEe().Contains(p1))
 		{
 			return;
 		}
-		projectUPlayerContext.GamePlayer._0024BZd(GameFunctionType.GameFunctionType_SelfBuildPlaque, 4, out var _2);
-		if (_2 == null || !_2.Contains(_1))
+		projectUPlayerContext.GamePlayer._0024DAD(GameFunctionType.GameFunctionType_SelfBuildPlaque, 4, out var p2);
+		if (p2 == null || !p2.Contains(p1))
 		{
-			if (_2 == null)
+			if (p2 == null)
 			{
-				_2 = new List<int>();
+				p2 = new List<int>();
 			}
-			_2.Add(_1);
-			projectUPlayerContext.GamePlayer._0024bZd(GameFunctionType.GameFunctionType_SelfBuildPlaque, 4);
-			projectUPlayerContext.GamePlayer._0024AZd(GameFunctionType.GameFunctionType_SelfBuildPlaque, 4, _2);
+			p2.Add(p1);
+			projectUPlayerContext.GamePlayer._0024dAD(GameFunctionType.GameFunctionType_SelfBuildPlaque, 4);
+			projectUPlayerContext.GamePlayer._0024CAD(GameFunctionType.GameFunctionType_SelfBuildPlaque, 4, p2);
 		}
 	}
 
@@ -561,38 +561,38 @@ public static class SBSectHomeUIUtil
 		{
 			return;
 		}
-		bool flag = !CheckFunctionIsOff(GameFunctionType.GameFunctionType_SelfBuildSect, _1: false);
+		bool flag = !CheckFunctionIsOff(GameFunctionType.GameFunctionType_SelfBuildSect, p2: false);
 		int num = 0;
 		if (curSeasonConfig != null)
 		{
 			foreach (int seasonMissionId in curSeasonConfig.SeasonMissionIds)
 			{
-				ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(seasonMissionId);
-				if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
+				ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024oyD(seasonMissionId);
+				if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024ije())
 				{
 					num++;
 				}
 			}
 			foreach (int weeklyMissionId in curSeasonConfig.WeeklyMissionIds)
 			{
-				ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2 = projectUPlayerContext.GamePlayer._0024mxD(weeklyMissionId);
-				if (iLBGamePlayerProcessingMissionBase2 != null && iLBGamePlayerProcessingMissionBase2._0024tHe())
+				ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2 = projectUPlayerContext.GamePlayer._0024oyD(weeklyMissionId);
+				if (iLBGamePlayerProcessingMissionBase2 != null && iLBGamePlayerProcessingMissionBase2._0024ije())
 				{
 					num++;
 				}
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SBSECT_REPUTATION_MISSION, ((num > 0) & flag) ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_SBSECT_REPUTATION_MISSION, ((num > 0) & flag) ? 1 : 0);
 	}
 
 	public static void UpdateReputationRedMark()
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			bool flag = !CheckFunctionIsOff(GameFunctionType.GameFunctionType_SelfBuildSect, _1: false);
-			int num = projectUPlayerContext.GamePlayer._0024UDe();
-			GetReputationInfo(out var , out var _, out var _);
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SBSECT_REPUTATION_LEVEL, (( > num) & flag) ? 1 : 0);
+			bool flag = !CheckFunctionIsOff(GameFunctionType.GameFunctionType_SelfBuildSect, p2: false);
+			int num = projectUPlayerContext.GamePlayer._0024dfe();
+			GetReputationInfo(out var p, out var _, out var _);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_SBSECT_REPUTATION_LEVEL, ((p > num) & flag) ? 1 : 0);
 		}
 	}
 
@@ -600,16 +600,16 @@ public static class SBSectHomeUIUtil
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			int  = 0;
-			projectUPlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_SelfBuildSect, 6, out );
+			int p = 0;
+			projectUPlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_SelfBuildSect, 6, out p);
 			int num = GetCurSeasonConfig()?.ID ?? 0;
-			if ( != num && num != 0)
+			if (p != num && num != 0)
 			{
 				Debug.Log("UpdateSeasonIdLocalData clear all reddata");
-				projectUPlayerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_SelfBuildSect);
-				projectUPlayerContext.GamePlayer._0024yzd(GameFunctionType.GameFunctionType_SelfBuildSect);
-				projectUPlayerContext.GamePlayer._0024aZd(GameFunctionType.GameFunctionType_SelfBuildSect);
-				projectUPlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_SelfBuildSect, 6, num);
+				projectUPlayerContext.GamePlayer._0024yaD(GameFunctionType.GameFunctionType_SelfBuildSect);
+				projectUPlayerContext.GamePlayer._0024aAD(GameFunctionType.GameFunctionType_SelfBuildSect);
+				projectUPlayerContext.GamePlayer._0024cAD(GameFunctionType.GameFunctionType_SelfBuildSect);
+				projectUPlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_SelfBuildSect, 6, num);
 			}
 		}
 	}
@@ -620,13 +620,13 @@ public static class SBSectHomeUIUtil
 		{
 			return;
 		}
-		projectUPlayerContext.GamePlayer._0024BZd(GameFunctionType.GameFunctionType_SelfBuildSect, 5, out var );
-		DateTime dateTime = projectUPlayerContext.GamePlayer._0024yaD();
+		projectUPlayerContext.GamePlayer._0024DAD(GameFunctionType.GameFunctionType_SelfBuildSect, 5, out var p);
+		DateTime dateTime = projectUPlayerContext.GamePlayer._0024aBD();
 		bool flag = dateTime == DateTime.MinValue;
 		bool flag2 = false;
-		if ( != null)
+		if (p != null)
 		{
-			DateTime dateTime2 = new DateTime(.get_Item(0), .get_Item(1), .get_Item(2), .get_Item(3), .get_Item(4), .get_Item(5));
+			DateTime dateTime2 = new DateTime(p.get_Item(0), p.get_Item(1), p.get_Item(2), p.get_Item(3), p.get_Item(4), p.get_Item(5));
 			DateTime dateTime3 = new DateTime(dateTime.Year, dateTime.Month, dateTime.Day, dateTime.Hour, dateTime.Minute, dateTime.Second);
 			if (dateTime2 == dateTime3)
 			{
@@ -635,19 +635,19 @@ public static class SBSectHomeUIUtil
 		}
 		if (!(flag2 | flag))
 		{
-			if ( == null)
+			if (p == null)
 			{
-				 = new List<int>();
+				p = new List<int>();
 			}
-			.Clear();
-			.Add(dateTime.Year);
-			.Add(dateTime.Month);
-			.Add(dateTime.Day);
-			.Add(dateTime.Hour);
-			.Add(dateTime.Minute);
-			.Add(dateTime.Second);
-			projectUPlayerContext.GamePlayer._0024bZd(GameFunctionType.GameFunctionType_SelfBuildSect, 5);
-			projectUPlayerContext.GamePlayer._0024AZd(GameFunctionType.GameFunctionType_SelfBuildSect, 5, );
+			p.Clear();
+			p.Add(dateTime.Year);
+			p.Add(dateTime.Month);
+			p.Add(dateTime.Day);
+			p.Add(dateTime.Hour);
+			p.Add(dateTime.Minute);
+			p.Add(dateTime.Second);
+			projectUPlayerContext.GamePlayer._0024dAD(GameFunctionType.GameFunctionType_SelfBuildSect, 5);
+			projectUPlayerContext.GamePlayer._0024CAD(GameFunctionType.GameFunctionType_SelfBuildSect, 5, p);
 		}
 	}
 
@@ -657,18 +657,18 @@ public static class SBSectHomeUIUtil
 		{
 			return;
 		}
-		projectUPlayerContext.GamePlayer._0024BZd(GameFunctionType.GameFunctionType_SelfBuildSect, 5, out var );
-		DateTime dateTime = projectUPlayerContext.GamePlayer._0024yaD();
+		projectUPlayerContext.GamePlayer._0024DAD(GameFunctionType.GameFunctionType_SelfBuildSect, 5, out var p);
+		DateTime dateTime = projectUPlayerContext.GamePlayer._0024aBD();
 		bool flag = dateTime != DateTime.MinValue;
-		if ( != null)
+		if (p != null)
 		{
-			DateTime dateTime2 = new DateTime(.get_Item(0), .get_Item(1), .get_Item(2), .get_Item(3), .get_Item(4), .get_Item(5));
+			DateTime dateTime2 = new DateTime(p.get_Item(0), p.get_Item(1), p.get_Item(2), p.get_Item(3), p.get_Item(4), p.get_Item(5));
 			DateTime dateTime3 = new DateTime(dateTime.Year, dateTime.Month, dateTime.Day, dateTime.Hour, dateTime.Minute, dateTime.Second);
 			if (dateTime2 >= dateTime3)
 			{
 				flag = false;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SBSECT_REPORT, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_SBSECT_REPORT, flag ? 1 : 0);
 	}
 }

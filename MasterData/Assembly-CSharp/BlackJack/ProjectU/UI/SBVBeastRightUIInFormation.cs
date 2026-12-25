@@ -76,14 +76,14 @@ public class SBVBeastRightUIInFormation : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_prefabs.SetActiveSafely(_1: false);
-		m_panItem.SetActiveSafely(_1: false);
-		m_beastItem.SetActiveSafely(_1: false);
+		m_prefabs.SetActiveSafely(p2: false);
+		m_panItem.SetActiveSafely(p2: false);
+		m_beastItem.SetActiveSafely(p2: false);
 		m_panItem = UnityEngine.Object.Instantiate(m_panItemPrefab, m_panContent);
 		m_crystalRoot = UnityEngine.Object.Instantiate(m_crystalRootPrefab, m_panContent);
 		m_beastItemPool = new GameObjectPool<SBVBeastScrollItemUIInFormation>();
 		m_beastItemPool.Setup(m_beastItem, gameObject);
-		ShowBeastScrollView(false, true);
+		ShowBeastScrollView(p1: false, p2: true);
 	}
 
 	public void RefreshUI()
@@ -99,30 +99,30 @@ public class SBVBeastRightUIInFormation : UIControllerBase
 		}
 	}
 
-	public void SetSelectBeastScrollItem(int _1)
+	public void SetSelectBeastScrollItem(int p1)
 	{
 		foreach (SBVBeastScrollItemUIInFormation item in m_beastItemPool.GetList())
 		{
 			if (item.gameObject.activeSelf)
 			{
-				item.SetSelect(item.m_huanShouPrefabInstance._0024yhc() == _1);
+				item.SetSelect(item.m_huanShouPrefabInstance._0024mic() == p1);
 			}
 		}
-		m_activeSelectBeastItemIndex = _1;
+		m_activeSelectBeastItemIndex = p1;
 	}
 
 	public UIProcess AutoSwitchBeastScrollView()
 	{
-		return ShowBeastScrollView(!m_isShowBeastScroll, false, true);
+		return ShowBeastScrollView(!m_isShowBeastScroll, p2: false, p3: true);
 	}
 
-	public UIProcess ShowBeastScrollView(bool _1, bool _1 = false, bool _1 = false, int _1 = -1)
+	public UIProcess ShowBeastScrollView(bool p1, bool p2 = false, bool p3 = false, int p4 = -1)
 	{
-		m_isShowBeastScroll = _1;
-		if (_1)
+		m_isShowBeastScroll = p1;
+		if (p1)
 		{
 			RefreshScrollViewState();
-			SetSelectBeastScrollItem(_1);
+			SetSelectBeastScrollItem(p4);
 		}
 		else
 		{
@@ -130,16 +130,16 @@ public class SBVBeastRightUIInFormation : UIControllerBase
 		}
 		bool flag = m_beastItemPool.GetList().Count > 9;
 		CommonUIStateController commonUIStateController = (flag ? m_buttonGroupScroll : m_buttonGroupNoScroll);
-		if (_1 & flag & _1)
+		if (p1 & flag & p3)
 		{
 			m_beastScrollRect.ScrollToBottom();
 		}
-		if (_1)
+		if (p2)
 		{
-			commonUIStateController.SetToUIStateExtra(_1 ? "Show" : "Close", true);
+			commonUIStateController.SetToUIStateExtra(p1 ? "Show" : "Close", p2: true);
 			return null;
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(commonUIStateController, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(commonUIStateController, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -153,34 +153,34 @@ public class SBVBeastRightUIInFormation : UIControllerBase
 
 	private void RefreshBeastList()
 	{
-		m_beastList = GameStaticVar.gamePlayer._0024Ude();
-		int num = GameStaticVar.gamePlayer._0024mAD();
-		m_selectedInstance = SBVBeastHelper.GetPlayerHuanShouPrefabInstance(num);
-		int num2 = 0;
+		m_beastList = GameStaticVar.gamePlayer._0024dEe();
+		int p = GameStaticVar.gamePlayer._0024oBD();
+		m_selectedInstance = SBVBeastHelper.GetPlayerHuanShouPrefabInstance(p);
+		int num = 0;
 		foreach (SBSectHuanShouPrefabInstance beast in m_beastList)
 		{
 			if (beast != null)
 			{
-				num2++;
+				num++;
 			}
 		}
-		bool flag = num2 > 9;
-		FillBeastScrollUI(flag);
+		bool p2 = num > 9;
+		FillBeastScrollUI(p2);
 	}
 
-	private void FillBeastScrollUI(bool _1)
+	private void FillBeastScrollUI(bool p1)
 	{
 		m_beastItemPool.Deactive();
-		GameObject gameObject = (_1 ? m_buttonGroupScroll.gameObject : m_buttonGroupNoScroll.gameObject);
+		GameObject p2 = (p1 ? m_buttonGroupScroll.gameObject : m_buttonGroupNoScroll.gameObject);
 		foreach (SBSectHuanShouPrefabInstance beast in m_beastList)
 		{
 			if (beast == null)
 			{
 				continue;
 			}
-			bool _2 = false;
-			SBVBeastScrollItemUIInFormation item = m_beastItemPool.Allocate(out _2, gameObject);
-			if (_2)
+			bool p3 = false;
+			SBVBeastScrollItemUIInFormation item = m_beastItemPool.Allocate(out p3, p2);
+			if (p3)
 			{
 				item.m_btn.OnClick.AddListener(() =>
 				{
@@ -191,7 +191,7 @@ public class SBVBeastRightUIInFormation : UIControllerBase
 				});
 			}
 			item.RefreshUI(beast);
-			item.SetSelect(_1: false);
+			item.SetSelect(p1: false);
 		}
 	}
 
@@ -199,23 +199,23 @@ public class SBVBeastRightUIInFormation : UIControllerBase
 	{
 		try
 		{
-			int num = ((m_plateInfo != null) ? m_plateInfo.ID : 0);
-			ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(m_selectedInstance._0024qme());
+			int p = ((m_plateInfo != null) ? m_plateInfo.ID : 0);
+			ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(m_selectedInstance._0024fNe());
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataSBSectHuanShouBaseInfo.CharId);
 			m_activeBeasticon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath());
-			int num2 = m_selectedInstance._0024rme();
+			int num = m_selectedInstance._0024gNe();
 			Image component = m_panItem.transform.Find("IconImage").GetComponent<Image>();
-			if (num2 == 0)
+			if (num == 0)
 			{
-				component.SetActiveSafely(_1: false);
+				component.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				component.SetActiveSafely(_1: true);
-				m_plateInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(num2);
+				component.SetActiveSafely(p2: true);
+				m_plateInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(num);
 				component.sprite = AssetUtility.GetSprite(m_plateInfo.Icon);
 			}
-			RefreshPlateUI(num);
+			RefreshPlateUI(p);
 		}
 		catch (Exception ex)
 		{
@@ -223,11 +223,11 @@ public class SBVBeastRightUIInFormation : UIControllerBase
 		}
 	}
 
-	private void RefreshPlateUI(int _1)
+	private void RefreshPlateUI(int p1)
 	{
 		if (m_plateInfo != null)
 		{
-			if (m_plateInfo.ID != _1 && m_plateUI != null)
+			if (m_plateInfo.ID != p1 && m_plateUI != null)
 			{
 				UnityEngine.Object.Destroy(m_plateUI.gameObject);
 				m_plateUI = null;
@@ -236,9 +236,9 @@ public class SBVBeastRightUIInFormation : UIControllerBase
 			{
 				m_plateUI = HuanShouPlateUIController.CreateItemIcon(m_crystalRoot, m_plateInfo);
 			}
-			SBSectHuanShouCrystalPlanInfo valueSafely = GameStaticVar.gamePlayer._0024ude().GetValueSafely(m_selectedInstance._0024Qme());
-			m_plateUI.ShowView(valueSafely, _1: false);
-			m_plateUI.SetAllAddVisible(_1: false);
+			SBSectHuanShouCrystalPlanInfo valueSafely = GameStaticVar.gamePlayer._0024CEe().GetValueSafely(m_selectedInstance._0024FNe());
+			m_plateUI.ShowView(valueSafely, p2: false);
+			m_plateUI.SetAllAddVisible(p1: false);
 		}
 	}
 
@@ -246,6 +246,6 @@ public class SBVBeastRightUIInFormation : UIControllerBase
 	{
 		bool flag = m_beastItemPool.GetList().Count > 9;
 		Debug.Log("RefreshScrollViewState " + flag);
-		m_scrollViewOrGroupUIState.SetToUIStateExtra(flag ? "ScrollView" : "Normal", true);
+		m_scrollViewOrGroupUIState.SetToUIStateExtra(flag ? "ScrollView" : "Normal", p2: true);
 	}
 }

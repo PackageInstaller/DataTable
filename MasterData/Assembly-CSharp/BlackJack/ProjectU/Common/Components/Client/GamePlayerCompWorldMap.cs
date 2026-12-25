@@ -10,16 +10,16 @@ public class GamePlayerCompWorldMap : GamePlayerCompWorldMapBase, IGamePlayerCom
 {
 	protected IWorldMapDataContainer m_dc;
 
-	private GamePlayerCompBattle _0024gFb;
+	private GamePlayerCompBattle _0024Dgb;
 
-	private IGamePlayerCompCampsiteBase _0024GFb;
+	private IGamePlayerCompCampsiteBase _0024egb;
 
-	private IGamePlayerCompBag _0024hFb;
+	private IGamePlayerCompBag _0024Egb;
 
-	private HashSet<int> _0024HFb;
+	private HashSet<int> _0024fgb;
 
-	public GamePlayerCompWorldMap(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompWorldMap(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -30,20 +30,20 @@ public class GamePlayerCompWorldMap : GamePlayerCompWorldMapBase, IGamePlayerCom
 			return false;
 		}
 		m_dc = m_dcBase as IWorldMapDataContainer;
-		_0024gFb = m_compBattleBase as GamePlayerCompBattle;
-		_0024hFb = m_compBagBase as IGamePlayerCompBag;
-		_0024GFb = _0024fQB()._0024ypD<IGamePlayerCompCampsiteBase>("Campsite");
-		_0024HFb = new HashSet<int>();
+		_0024Dgb = m_compBattleBase as GamePlayerCompBattle;
+		_0024Egb = m_compBagBase as IGamePlayerCompBag;
+		_0024egb = _0024NrB()._0024aQD<IGamePlayerCompCampsiteBase>("Campsite");
+		_0024fgb = new HashSet<int>();
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		_0024HkB();
+		_0024qKB();
 		return true;
 	}
 
@@ -55,102 +55,102 @@ public class GamePlayerCompWorldMap : GamePlayerCompWorldMapBase, IGamePlayerCom
 		return supportEventIds;
 	}
 
-	public override void OnEvent(GameEvent _1)
+	public override void OnEvent(GameEvent p1)
 	{
-		base.OnEvent(_1);
-		if (_1 is GameEventDefault { m_eventId: var eventId } gameEventDefault)
+		base.OnEvent(p1);
+		if (p1 is GameEventDefault { m_eventId: var eventId } gameEventDefault)
 		{
 			switch (eventId)
 			{
 			case GameEventIdDefine.CompleteWayPointEvent:
 			{
-				int p2 = gameEventDefault.m_p1;
-				_0024FkB(p2);
+				int p3 = gameEventDefault.m_p1;
+				_0024oKB(p3);
 				break;
 			}
 			case GameEventIdDefine.CampDialogComplete:
 			{
-				int p = gameEventDefault.m_p1;
-				_0024gkB(p);
+				int p2 = gameEventDefault.m_p1;
+				_0024OKB(p2);
 				break;
 			}
 			}
 		}
 	}
 
-	private void _0024FkB(int _1)
+	private void _0024oKB(int p1)
 	{
-		_0024ikB();
+		_0024QKB();
 	}
 
-	private void _0024gkB(int _1)
+	private void _0024OKB(int p1)
 	{
-		_0024ikB();
+		_0024QKB();
 	}
 
-	public WayPointInfo _0024jDD()
+	public WayPointInfo _0024lED()
 	{
-		int num = m_dcBase._0024VAE(m_dc._0024WAE());
-		return _0024cWD(num);
+		int p = m_dcBase._0024KcE(m_dc._0024LcE());
+		return _0024eXD(p);
 	}
 
-	public WayPointInfo _0024JDD(int _1)
+	public WayPointInfo _0024LED(int p1)
 	{
-		int num = m_dcBase._0024VAE(_1);
-		return _0024cWD(num);
+		int p2 = m_dcBase._0024KcE(p1);
+		return _0024eXD(p2);
 	}
 
-	public int _0024kDD()
+	public int _0024mED()
 	{
-		return m_dc._0024WAE();
+		return m_dc._0024LcE();
 	}
 
-	public int _0024KDD()
+	public int _0024MED()
 	{
-		int num = _0024LDD();
-		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(num);
+		int p = _0024NED();
+		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(p);
 		if (configDataWayPointChapterInfo == null)
 		{
 			return -1;
 		}
-		int num2 = int.MaxValue;
+		int num = int.MaxValue;
 		foreach (int keyEventId in configDataWayPointChapterInfo.KeyEventIds)
 		{
-			if (!_0024dWD(keyEventId) && keyEventId < num2)
+			if (!_0024fXD(keyEventId) && keyEventId < num)
 			{
-				num2 = keyEventId;
+				num = keyEventId;
 			}
 		}
-		return ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(num2)?.GetWayPointId() ?? (-1);
+		return ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(num)?.GetWayPointId() ?? (-1);
 	}
 
-	public int _0024lDD(int _1)
+	public int _0024nED(int p1)
 	{
-		int num = _0024mDD(_1);
-		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(num);
+		int p2 = _0024oED(p1);
+		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(p2);
 		if (configDataWayPointChapterInfo == null)
 		{
 			return -1;
 		}
-		int num2 = int.MaxValue;
+		int num = int.MaxValue;
 		foreach (int keyEventId in configDataWayPointChapterInfo.KeyEventIds)
 		{
-			if (!_0024dWD(keyEventId) && keyEventId < num2)
+			if (!_0024fXD(keyEventId) && keyEventId < num)
 			{
-				num2 = keyEventId;
+				num = keyEventId;
 			}
 		}
-		return ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(num2)?.GetWayPointId() ?? (-1);
+		return ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(num)?.GetWayPointId() ?? (-1);
 	}
 
-	public int _0024LDD()
+	public int _0024NED()
 	{
 		foreach (KeyValuePair<int, Chapter> item in m_chapterId2Info)
 		{
-			if (item.Value._0024fME() == WorldChapterState.Unlock)
+			if (item.Value._0024WNE() == WorldChapterState.Unlock)
 			{
 				ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(item.Key);
-				if (ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(configDataWayPointChapterInfo.WorldMapID).Type._0024Jnb())
+				if (ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(configDataWayPointChapterInfo.WorldMapID).Type._0024PNb())
 				{
 					return item.Key;
 				}
@@ -159,11 +159,11 @@ public class GamePlayerCompWorldMap : GamePlayerCompWorldMapBase, IGamePlayerCom
 		return 0;
 	}
 
-	public int _0024mDD(int _1)
+	public int _0024oED(int p1)
 	{
 		foreach (KeyValuePair<int, Chapter> item in m_chapterId2Info)
 		{
-			if (item.Value._0024fME() == WorldChapterState.Unlock && ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(item.Key).WorldMapID == _1)
+			if (item.Value._0024WNE() == WorldChapterState.Unlock && ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(item.Key).WorldMapID == p1)
 			{
 				return item.Key;
 			}
@@ -171,118 +171,118 @@ public class GamePlayerCompWorldMap : GamePlayerCompWorldMapBase, IGamePlayerCom
 		return 0;
 	}
 
-	public void _0024MDD(ref int _1)
+	public void _0024OED(ref int p1)
 	{
-		_0024iqc(_1);
+		_0024crc(p1);
 	}
 
-	public void _0024nDD(int _1, int _1, int _1)
+	public void _0024pED(int p1, int p2, int p3)
 	{
-		_0024Iqc(_1, _1, _1);
+		_0024Crc(p1, p2, p3);
 	}
 
-	public void _0024NDD(int _1, int _1, int _1, bool _1, List<int> _1, List<int> _1, BattleRecord _1, int _1, bool _1)
+	public void _0024PED(int p1, int p2, int p3, bool p4, List<int> p5, List<int> p6, BattleRecord p7, int p8, bool p9)
 	{
-		BattleResultStatInfo battleResultStatInfo = _0024gFb._0024OTd();
-		string key = m_compBasicBase._0024ojD();
+		BattleResultStatInfo battleResultStatInfo = _0024Dgb._0024QUd();
+		string key = m_compBasicBase._0024qkD();
 		List<int> value = new List<int>();
 		if (battleResultStatInfo == null || !battleResultStatInfo.m_userId2FormationCharIds.TryGetValue(key, out value))
 		{
 			value = new List<int>();
 		}
-		BattleStatisticsInfo battleStatisticsInfo = null;
+		BattleStatisticsInfo p10 = null;
 		if (battleResultStatInfo != null)
 		{
-			battleStatisticsInfo = battleResultStatInfo._0024MEb();
+			p10 = battleResultStatInfo._0024Sfb();
 		}
-		if (_1 != 0)
+		if (p8 != 0)
 		{
-			value.Remove(_1);
+			value.Remove(p8);
 		}
-		if (_1)
+		if (p9)
 		{
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_WorldRiftBattleTicketId);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataConfigableConstInt);
-			_0024hFb._0024MhD(configDataItemInfo.ItemType, configDataItemInfo.ID, 1, GameFunctionType.GameFunctionType_None);
+			_0024Egb._0024OiD(configDataItemInfo.ItemType, configDataItemInfo.ID, 1, GameFunctionType.GameFunctionType_None);
 		}
-		_0024Gqc(_1, _1, _1, _1, value, _1, battleStatisticsInfo);
-		_0024GkB(_1);
-		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1);
+		_0024Arc(p1, p2, p3, p4, value, p7, p10);
+		_0024pKB(p5);
+		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p2);
 		if (configDataWayPointEventInfo != null && configDataWayPointEventInfo.EventType != WayPointEventType.WayPointEventType_Fortuitous)
 		{
-			_0024hkB(_1);
+			_0024PKB(p6);
 		}
 	}
 
-	public void _0024oDD(IDictionary<int, int> _1)
+	public void _0024qED(IDictionary<int, int> p1)
 	{
-		foreach (KeyValuePair<int, int> item in _1)
+		foreach (KeyValuePair<int, int> item in p1)
 		{
-			_0024Gqc(item.Key, item.Value, 0, _1: true, null, null, null);
+			_0024Arc(item.Key, item.Value, 0, p4: true, null, null, null);
 		}
 	}
 
-	private void _0024GkB(List<int> _1)
+	private void _0024pKB(List<int> p1)
 	{
-		if (_1 != null && _1.Count != 0)
+		if (p1 != null && p1.Count != 0)
 		{
-			_1.ForEach((int num) =>
+			p1.ForEach((int p2) =>
 			{
-				m_compBattleBase._0024WJd(num);
+				m_compBattleBase._0024YKd(p2);
 			});
 		}
 	}
 
-	private void _0024hkB(List<int> _1)
+	private void _0024PKB(List<int> p1)
 	{
-		if (_1 != null && _1.Count != 0)
+		if (p1 != null && p1.Count != 0)
 		{
-			_1.ForEach((int num) =>
+			p1.ForEach((int p2) =>
 			{
-				m_compBattleBase._0024zJd(num);
+				m_compBattleBase._0024bld(p2);
 			});
 		}
 	}
 
-	public List<RandomEvent> _0024ODD()
+	public List<RandomEvent> _0024QED()
 	{
-		return m_dc._0024hbE();
+		return m_dc._0024wcE();
 	}
 
-	public RandomEvent _0024pDD(int _1, int _1)
+	public RandomEvent _0024rED(int p1, int p2)
 	{
-		return m_dc._0024GbE(_1, _1);
+		return m_dc._0024VcE(p1, p2);
 	}
 
-	public List<KeyValuePair<int, int>> _0024PDD(int _1)
+	public List<KeyValuePair<int, int>> _0024RED(int p1)
 	{
 		List<KeyValuePair<int, int>> list = new List<KeyValuePair<int, int>>();
-		if (!m_worldGroupId2EventCompleteSequence.ContainsKey(_1))
+		if (!m_worldGroupId2EventCompleteSequence.ContainsKey(p1))
 		{
 			return list;
 		}
-		foreach (int item in m_worldGroupId2EventCompleteSequence.get_Item(_1))
+		foreach (int item in m_worldGroupId2EventCompleteSequence.get_Item(p1))
 		{
-			int value = m_dc._0024XAE(item);
+			int value = m_dc._0024McE(item);
 			list.Add(new KeyValuePair<int, int>(item, value));
 		}
 		return list;
 	}
 
-	private void _0024HkB()
+	private void _0024qKB()
 	{
 		foreach (KeyValuePair<int, ConfigDataCampDiaryScenarioGroup> item in ConfigDataLoader.Instance.GetAllConfigDataCampDiaryScenarioGroup())
 		{
-			if (_0024QDD(item.Key))
+			if (_0024SED(item.Key))
 			{
-				_0024HFb.Add(item.Key);
+				_0024fgb.Add(item.Key);
 			}
 		}
 	}
 
-	public bool _0024qDD(int _1)
+	public bool _0024sED(int p1)
 	{
-		ConfigDataCampDiaryScenarioGroup configDataCampDiaryScenarioGroup = ConfigDataLoader.Instance.GetConfigDataCampDiaryScenarioGroup(_1);
+		ConfigDataCampDiaryScenarioGroup configDataCampDiaryScenarioGroup = ConfigDataLoader.Instance.GetConfigDataCampDiaryScenarioGroup(p1);
 		if (configDataCampDiaryScenarioGroup == null)
 		{
 			return false;
@@ -291,12 +291,12 @@ public class GamePlayerCompWorldMap : GamePlayerCompWorldMapBase, IGamePlayerCom
 		{
 			if (item.CondType == CampDiaryScenarioType.CampDiaryScenarioType_Event)
 			{
-				if (!_0024dWD(item.P1))
+				if (!_0024fXD(item.P1))
 				{
 					return false;
 				}
 			}
-			else if (item.CondType == CampDiaryScenarioType.CampDiaryScenarioType_CampOperation && !_0024GFb._0024ALD(item.P1))
+			else if (item.CondType == CampDiaryScenarioType.CampDiaryScenarioType_CampOperation && !_0024egb._0024CMD(item.P1))
 			{
 				return false;
 			}
@@ -304,9 +304,9 @@ public class GamePlayerCompWorldMap : GamePlayerCompWorldMapBase, IGamePlayerCom
 		return true;
 	}
 
-	public bool _0024QDD(int _1)
+	public bool _0024SED(int p1)
 	{
-		ConfigDataCampDiaryScenarioGroup configDataCampDiaryScenarioGroup = ConfigDataLoader.Instance.GetConfigDataCampDiaryScenarioGroup(_1);
+		ConfigDataCampDiaryScenarioGroup configDataCampDiaryScenarioGroup = ConfigDataLoader.Instance.GetConfigDataCampDiaryScenarioGroup(p1);
 		if (configDataCampDiaryScenarioGroup == null)
 		{
 			return false;
@@ -315,12 +315,12 @@ public class GamePlayerCompWorldMap : GamePlayerCompWorldMapBase, IGamePlayerCom
 		{
 			if (item.CondType == CampDiaryScenarioType.CampDiaryScenarioType_Event)
 			{
-				if (_0024dWD(item.P1))
+				if (_0024fXD(item.P1))
 				{
 					return true;
 				}
 			}
-			else if (item.CondType == CampDiaryScenarioType.CampDiaryScenarioType_CampOperation && _0024GFb._0024ALD(item.P1))
+			else if (item.CondType == CampDiaryScenarioType.CampDiaryScenarioType_CampOperation && _0024egb._0024CMD(item.P1))
 			{
 				return true;
 			}
@@ -328,61 +328,61 @@ public class GamePlayerCompWorldMap : GamePlayerCompWorldMapBase, IGamePlayerCom
 		return false;
 	}
 
-	public int _0024rDD(int _1)
+	public int _0024tED(int p1)
 	{
-		return m_dcBase._0024tKE(_1);
+		return m_dcBase._0024KmE(p1);
 	}
 
-	public void _0024RDD(int _1, int _1, int _1)
+	public void _0024TED(int p1, int p2, int p3)
 	{
-		ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(_1);
+		ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(p2);
 		if (configDataWayPointEventLogicFuncInfo == null)
 		{
 			return;
 		}
-		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1);
+		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p2);
 		if (configDataWayPointEventInfo != null)
 		{
-			GameFunctionType gameFunctionType = GameFunctionType.GameFunctionType_WorldMapEvent;
+			GameFunctionType p4 = GameFunctionType.GameFunctionType_WorldMapEvent;
 			if (configDataWayPointEventInfo.EventType == WayPointEventType.WayPointEventType_Fortuitous)
 			{
-				gameFunctionType = GameFunctionType.GameFunctionType_WorldMapFortuitous;
+				p4 = GameFunctionType.GameFunctionType_WorldMapFortuitous;
 			}
-			_0024hFb._0024MhD(ItemType.ItemType_Item, configDataWayPointEventLogicFuncInfo.ItemId, 1, gameFunctionType);
-			_0024jqc(_1, _1, _1, new List<int>());
+			_0024Egb._0024OiD(ItemType.ItemType_Item, configDataWayPointEventLogicFuncInfo.ItemId, 1, p4);
+			_0024drc(p1, p2, p3, new List<int>());
 		}
 	}
 
-	public bool _0024sDD()
+	public bool _0024uED()
 	{
-		if (m_compBattleBase._0024iJd() != BattleType.BattleType_WayPointEvent)
+		if (m_compBattleBase._0024kKd() != BattleType.BattleType_WayPointEvent)
 		{
 			return false;
 		}
-		int num = m_compBattleBase._0024IJd(0);
-		int num2 = m_compBattleBase._0024IJd(1);
-		int num3 = m_compBattleBase._0024IJd(2);
-		IPointNode pointNode = _0024jWD(num);
+		int p = m_compBattleBase._0024KKd(0);
+		int p2 = m_compBattleBase._0024KKd(1);
+		int p3 = m_compBattleBase._0024KKd(2);
+		IPointNode pointNode = _0024lXD(p);
 		if (pointNode == null)
 		{
 			return false;
 		}
-		IPointEvent pointEvent = pointNode._0024WME(num2);
-		if (pointEvent == null || pointEvent._0024mME() == null)
+		IPointEvent pointEvent = pointNode._0024ooE(p2);
+		if (pointEvent == null || pointEvent._0024DoE() == null)
 		{
 			return false;
 		}
-		ConfigDataWayPointEventInfo configDataWayPointEventInfo = pointEvent._0024mME();
+		ConfigDataWayPointEventInfo configDataWayPointEventInfo = pointEvent._0024DoE();
 		if (configDataWayPointEventInfo.EventType != WayPointEventType.WayPointEventType_Master && configDataWayPointEventInfo.EventType != WayPointEventType.WayPointEventType_Branch)
 		{
 			return false;
 		}
-		if (pointEvent._0024kME(0))
+		if (pointEvent._0024BoE(0))
 		{
-			List<int>  = null;
-			List<int> _2 = null;
-			_0024Kqc(num3, _1: false, out , out _2);
-			if (.Count == 0 && _2.Count == 0)
+			List<int> p4 = null;
+			List<int> p5 = null;
+			_0024Erc(p3, p2: false, out p4, out p5);
+			if (p4.Count == 0 && p5.Count == 0)
 			{
 				return false;
 			}
@@ -390,27 +390,27 @@ public class GamePlayerCompWorldMap : GamePlayerCompWorldMapBase, IGamePlayerCom
 		return true;
 	}
 
-	private void _0024ikB()
+	private void _0024QKB()
 	{
 		foreach (KeyValuePair<int, ConfigDataCampDiaryScenarioGroup> item in ConfigDataLoader.Instance.GetAllConfigDataCampDiaryScenarioGroup())
 		{
 			int key = item.Key;
-			if (!_0024HFb.Contains(key) && _0024QDD(key))
+			if (!_0024fgb.Contains(key) && _0024SED(key))
 			{
-				_0024HFb.Add(key);
-				GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.CampDiaryScenarioGroupUnlock, key);
-				m_compPipeBase._0024QsD(gameEventDefault);
+				_0024fgb.Add(key);
+				GameEventDefault p = new GameEventDefault(GameEventIdDefine.CampDiaryScenarioGroupUnlock, key);
+				m_compPipeBase._0024StD(p);
 			}
 		}
 	}
 
-	public override bool _0024SDD(int _1, int _1, int _1, out int _1, List<BagItem> _1, out int _1)
+	public override bool _0024UED(int p1, int p2, int p3, out int p4, List<BagItem> p5, out int p6)
 	{
-		if (!base._0024SDD(_1, _1, _1, out _1, _1, out _1))
+		if (!base._0024UED(p1, p2, p3, out p4, p5, out p6))
 		{
 			return false;
 		}
-		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1);
+		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p2);
 		if (configDataWayPointEventInfo.FuncType == WayPointEventFuncType.WayPointEventFuncType_Dialog)
 		{
 			return true;
@@ -420,10 +420,10 @@ public class GamePlayerCompWorldMap : GamePlayerCompWorldMapBase, IGamePlayerCom
 		{
 			return true;
 		}
-		_0024GkB(configDataBattleSceneInfo.BattleAchievementIds);
+		_0024pKB(configDataBattleSceneInfo.BattleAchievementIds);
 		if (configDataWayPointEventInfo.EventType != WayPointEventType.WayPointEventType_Fortuitous)
 		{
-			_0024hkB(configDataBattleSceneInfo.BattleTreasureBoxIds);
+			_0024PKB(configDataBattleSceneInfo.BattleTreasureBoxIds);
 		}
 		return true;
 	}

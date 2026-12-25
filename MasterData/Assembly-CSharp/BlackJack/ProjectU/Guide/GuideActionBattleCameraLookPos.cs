@@ -13,7 +13,7 @@ public class GuideActionBattleCameraLookPos : GuideAction
 		int param2 = GetParam<int>(1);
 		bool param3 = GetParam<bool>(2);
 		Debug.Log($"StartGuide: BattleCameraLookPos ({param}, {param2}), {param3}");
-		MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(new Grid2D(param, param2), param3, _1: false, () =>
+		MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(new Grid2D(param, param2), param3, p3: false, () =>
 		{
 			StartTimer(0f, End);
 		});

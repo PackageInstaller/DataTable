@@ -35,11 +35,11 @@ public class JianghuPracticeEditStarButtonCtrl : UIControllerBase
 		});
 	}
 
-	public void InitView(JianghuPracticeDataModel _1, CliqueChallengeCliqueType _1)
+	public void InitView(JianghuPracticeDataModel p1, CliqueChallengeCliqueType p2)
 	{
-		m_model = _1;
+		m_model = p1;
 		m_state.SetToUIStateExtra("Normal");
-		m_cliqueType = _1;
+		m_cliqueType = p2;
 	}
 
 	public void ResetPanelState()

@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMainEntryUITask).Name)
+public sealed class BotGameMainEntryUITask(string p1) : UITask(typeof(BotGameMainEntryUITask).Name)
 {
 	public const string m_sceneCtrlRootName = "Environment";
 
@@ -96,29 +96,30 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
 	[ConsoleMethod("botgame4ready", "下注玩法主界面", new string[] { })]
-	public static void StartUITask(BotGameSeasonStage _1 = BotGameSeasonStage.MatchStage, UIIntent _1 = null)
+	public static void StartUITask(BotGameSeasonStage p1 = BotGameSeasonStage.MatchStage, UIIntent p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "BotGameMainEntryUITask");
-		uIIntentReturnable.SetParam("BotGameSeasonStage", _1);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, null, true);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, "BotGameMainEntryUITask");
+		uIIntentReturnable.SetParam("BotGameSeasonStage", p1);
+		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, null, p3: true);
 	}
 
-	private void ExtractIntentParam(UIIntentCustom _1)
+	private void ExtractIntentParam(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_stage = _1.GetStructParam<BotGameSeasonStage>("BotGameSeasonStage");
-			m_showMissionId = _1.GetStructParam<int>("ShowMissionId");
-			m_openDamageRewardUITask = _1.GetStructParam<bool>("OpenDamageRewardUITask");
-			_1.RemoveParam("OpenDamageRewardUITask");
-			_1.RemoveParam("ShowMissionId");
+			m_stage = p1.GetStructParam<BotGameSeasonStage>("BotGameSeasonStage");
+			m_showMissionId = p1.GetStructParam<int>("ShowMissionId");
+			m_openDamageRewardUITask = p1.GetStructParam<bool>("OpenDamageRewardUITask");
+			p1.RemoveParam("OpenDamageRewardUITask");
+			p1.RemoveParam("ShowMissionId");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractIntentParam(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		ExtractIntentParam(p1 as UIIntentCustom);
+		HandleUIAudio();
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -132,16 +133,18 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractIntentParam(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		ExtractIntentParam(p1 as UIIntentCustom);
+		HandleUIAudio();
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		ExtractIntentParam(_1 as UIIntentCustom);
-		return base.OnNewIntent(_1, _1);
+		ExtractIntentParam(p1 as UIIntentCustom);
+		HandleUIAudio();
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -149,24 +152,24 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 		return true;
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		base.PrepareForStartOrResume(_1, _1);
-		new BotGameGetMyBotNetTask().Send(delegate
+		base.PrepareForStartOrResume(p1, p2);
+		new BotGameGetMyBotNetTask().Send((BotGameGetMyBotNetTask botGameGetMyBotNetTask) =>
 		{
-			_1(obj: true);
+			p2(obj: true);
 		});
 	}
 
 	protected override void UpdateDataCache()
 	{
 		EquipSeparatorWrapper.SendEnterEquipSeparator(BotGameUtility.GetCurEquipSeparatorType());
-		m_curEntryInfo = GameStaticVar.gamePlayer._0024UkD();
-		new BotGameSeasonInfoNetTask().Send((BotGameSeasonInfoNetTask botGameSeasonInfoNetTask) =>
+		m_curEntryInfo = GameStaticVar.gamePlayer._0024WlD();
+		new BotGameSeasonInfoNetTask().Send((BotGameSeasonInfoNetTask p1) =>
 		{
-			if (botGameSeasonInfoNetTask.Result == 0)
+			if (p1.Result == 0)
 			{
-				m_seasonInfo = botGameSeasonInfoNetTask.SeasonInfo;
+				m_seasonInfo = p1.SeasonInfo;
 				m_actionOnSeasonInfoUpdate?.Invoke(m_seasonInfo);
 			}
 		});
@@ -218,39 +221,39 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 
 	protected override void UpdateView()
 	{
-		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
-		UpdateSceneTask(flag);
+		bool p = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
+		UpdateSceneTask(p);
 		if (m_stage <= BotGameSeasonStage.MatchStage)
 		{
-			ShowOrHideLayer(_1: true, m_layerArray[0]);
-			ShowOrHideLayer(_1: false, m_layerArray[1]);
-			ShowOrHideLayer(_1: false, m_layerArray[2]);
+			ShowOrHideLayer(p1: true, m_layerArray[0]);
+			ShowOrHideLayer(p1: false, m_layerArray[1]);
+			ShowOrHideLayer(p1: false, m_layerArray[2]);
 			m_mainEntry4ReadyStageCtrl.ShowUI(m_curEntryInfo?.EntryId ?? 1);
 		}
 		else if (m_stage == BotGameSeasonStage.BattleStage)
 		{
-			ShowOrHideLayer(_1: false, m_layerArray[0]);
-			ShowOrHideLayer(_1: true, m_layerArray[1]);
-			ShowOrHideLayer(_1: false, m_layerArray[2]);
+			ShowOrHideLayer(p1: false, m_layerArray[0]);
+			ShowOrHideLayer(p1: true, m_layerArray[1]);
+			ShowOrHideLayer(p1: false, m_layerArray[2]);
 			m_mainEntry4BattleStageCtrl.ShowUI(m_curEntryInfo?.EntryId ?? 1);
 		}
 		else
 		{
-			ShowOrHideLayer(_1: false, m_layerArray[0]);
-			ShowOrHideLayer(_1: false, m_layerArray[1]);
-			ShowOrHideLayer(_1: true, m_layerArray[2]);
+			ShowOrHideLayer(p1: false, m_layerArray[0]);
+			ShowOrHideLayer(p1: false, m_layerArray[1]);
+			ShowOrHideLayer(p1: true, m_layerArray[2]);
 			m_mainEntry4ReviewStageCtrl.ShowUI(m_curEntryInfo?.EntryId ?? 1);
 		}
 	}
 
-	private void UpdateSceneTask(bool _1)
+	private void UpdateSceneTask(bool p1)
 	{
 		List<string> scenePaths = GetScenePaths();
 		if (scenePaths == null || scenePaths.Count <= 0)
 		{
 			return;
 		}
-		Action<bool> action = (bool flag) =>
+		Action<bool> p2 = (bool flag) =>
 		{
 			if (flag)
 			{
@@ -258,7 +261,7 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 				if (m_stage == BotGameSeasonStage.MatchStage)
 				{
 					BotGameMainSceneMatchUIController orAddCtrl = task.GetOrAddCtrl<BotGameMainSceneMatchUIController>("Environment");
-					if (_1)
+					if (p1)
 					{
 						task.SetCameraToSameHorizontal(27f, 27f);
 						orAddCtrl.EventOnMissionClick = OnMissionPreview;
@@ -268,16 +271,16 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 				else if (m_stage == BotGameSeasonStage.BattleStage || m_stage == BotGameSeasonStage.RewardStage)
 				{
 					BotGameMainSceneBattleUIController orAddCtrl2 = task.GetOrAddCtrl<BotGameMainSceneBattleUIController>("Environment");
-					if (_1)
+					if (p1)
 					{
 						orAddCtrl2.EventOnMissionClick = OnMissionPreview;
 						task.SetCameraToSameHorizontal(27f, 27f);
 					}
-					orAddCtrl2.UpdateMainView((m_curEntryInfo == null) ? 1 : m_curEntryInfo.EntryId, _1, m_stage);
+					orAddCtrl2.UpdateMainView((m_curEntryInfo == null) ? 1 : m_curEntryInfo.EntryId, p1, m_stage);
 				}
 			}
 		};
-		ManualSimpleSceneTask.UpdateTask(GetSceneTaskName(), scenePaths.get_Item(0), action);
+		ManualSimpleSceneTask.UpdateTask(GetSceneTaskName(), scenePaths.get_Item(0), p2);
 	}
 
 	protected override void PostUpdateView()
@@ -291,7 +294,7 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 				EnterMissionDetail(m_showMissionId);
 				return;
 			}
-			m_actionOnSeasonInfoUpdate = delegate
+			m_actionOnSeasonInfoUpdate = (BotGameSeasonRedisInfo p1) =>
 			{
 				EnterMissionDetail(m_showMissionId);
 				m_actionOnSeasonInfoUpdate = null;
@@ -336,22 +339,22 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 
 	private void OnJoinMatch()
 	{
-		if (GameStaticVar.gamePlayer._0024uiD() < GameStaticVar.gamePlayer._0024UiD())
+		if (GameStaticVar.gamePlayer._0024wjD() < GameStaticVar.gamePlayer._0024WjD())
 		{
 			MessageBox.Show(StringTableId.StringTableId_BotGameJoinMatchConditionTip.GetString(), () =>
 			{
 			});
 			return;
 		}
-		BotGameFormationUITask.StartUITask(CurrentIntent, _1: true);
+		BotGameFormationUITask.StartUITask(CurrentIntent, p2: true);
 		Pause();
 	}
 
 	private void OnJoinBetting()
 	{
-		BotGameBetListUITask.StartUITask(CurrentIntent, (bool flag) =>
+		BotGameBetListUITask.StartUITask(CurrentIntent, (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				Pause();
 			}
@@ -362,9 +365,9 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 	{
 		MessageBox.Show(StringTableId.StringTableId_BotGameDemoLevelTip.GetString(), () =>
 		{
-			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
 			BattleStaticVar.SetReviewBattle();
-			m_playerContext.GamePlayer._0024JJd(BattleType.BattleType_BotGamePreview);
+			m_playerContext.GamePlayer._0024LKd(BattleType.BattleType_BotGamePreview);
 			Singleton<BattleManager>.Instance.StartBattleLocal(BattleType.BattleType_BotGamePreview, botGameGSEntryInfo.Conf.DemoLevelID);
 			BattleStaticVar.PreIntent = CurrentIntent;
 		}, null);
@@ -372,7 +375,7 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 
 	private void OnRewardPreview()
 	{
-		BotGameBattleDamageRewardUITask.StartUITask(_1: true, null, CurrentIntent);
+		BotGameBattleDamageRewardUITask.StartUITask(p1: true, null, CurrentIntent);
 	}
 
 	private void OnPrizeDetail()
@@ -383,83 +386,83 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 
 	private void OnBattleRecord()
 	{
-		BotGameRankingListUITask.StartUITask(CurrentIntent, m_curEntryInfo.EntryId, null, (bool flag) =>
+		BotGameRankingListUITask.StartUITask(CurrentIntent, m_curEntryInfo.EntryId, null, (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				Pause();
 			}
 		});
 	}
 
-	private void OnMissionPreview(int _1)
+	private void OnMissionPreview(int p1)
 	{
-		int _2;
+		int p2;
 		if (m_seasonInfo == null)
 		{
 			Debug.LogError("m_seasonInfo == null");
 		}
-		else if (m_stage < BotGameSeasonStage.BattleStage && GameStaticVar.gamePlayer._0024xkD(_1, out _2))
+		else if (m_stage < BotGameSeasonStage.BattleStage && GameStaticVar.gamePlayer._0024zlD(p1, out p2))
 		{
-			new BotGameGetMissionRewardNetTask(_1).Send((BotGameGetMissionRewardNetTask botGameGetMissionRewardNetTask) =>
+			new BotGameGetMissionRewardNetTask(p1).Send((BotGameGetMissionRewardNetTask botGameGetMissionRewardNetTask) =>
 			{
 				if (botGameGetMissionRewardNetTask.Result == 0)
 				{
-					ShowRewardUITask.StartUITask(botGameGetMissionRewardNetTask.RewardItems, _1: false, () =>
+					ShowRewardUITask.StartUITask(botGameGetMissionRewardNetTask.RewardItems, p2: false, () =>
 					{
-						EnterMissionDetail(_1);
+						EnterMissionDetail(p1);
 						UpdateView();
 					});
 				}
 				else
 				{
-					EnterMissionDetail(_1);
+					EnterMissionDetail(p1);
 				}
 			});
 		}
-		else if (m_stage > BotGameSeasonStage.MatchStage && GameStaticVar.gamePlayer._0024YkD(_1, out _2))
+		else if (m_stage > BotGameSeasonStage.MatchStage && GameStaticVar.gamePlayer._0024ALD(p1, out p2))
 		{
-			new BotGameGetBattleMissionRewardNetTask(_1).Send((BotGameGetBattleMissionRewardNetTask botGameGetBattleMissionRewardNetTask) =>
+			new BotGameGetBattleMissionRewardNetTask(p1).Send((BotGameGetBattleMissionRewardNetTask botGameGetBattleMissionRewardNetTask) =>
 			{
 				if (botGameGetBattleMissionRewardNetTask.Result == 0)
 				{
-					ShowRewardUITask.StartUITask(botGameGetBattleMissionRewardNetTask.RewardItems, _1: false, () =>
+					ShowRewardUITask.StartUITask(botGameGetBattleMissionRewardNetTask.RewardItems, p2: false, () =>
 					{
-						EnterMissionDetail(_1);
+						EnterMissionDetail(p1);
 						UpdateView();
 					});
 				}
 				else
 				{
-					EnterMissionDetail(_1);
+					EnterMissionDetail(p1);
 				}
 			});
 		}
 		else
 		{
-			EnterMissionDetail(_1);
+			EnterMissionDetail(p1);
 		}
 	}
 
-	private void EnterMissionDetail(int _1)
+	private void EnterMissionDetail(int p1)
 	{
-		int num = 0;
+		int p2 = 0;
 		List<string> list = new List<string>();
 		BotGameBattleMissionRedisInfo value2;
 		if (m_stage <= BotGameSeasonStage.MatchStage)
 		{
-			if (m_seasonInfo.GlobalMissionInfs.TryGetValue(_1, out var value))
+			if (m_seasonInfo.GlobalMissionInfs.TryGetValue(p1, out var value))
 			{
 				list.AddRange(value.UserIds);
-				num = value.TotalUsers;
+				p2 = value.TotalUsers;
 			}
 		}
-		else if (m_seasonInfo.BattleMissionInfos.TryGetValue(_1, out value2))
+		else if (m_seasonInfo.BattleMissionInfos.TryGetValue(p1, out value2))
 		{
 			list.AddRange(value2.UserIds);
-			num = value2.UserIds.Count;
+			p2 = value2.UserIds.Count;
 		}
-		BotGameMissionDetailUITask.StartUITask(_1, list, num, m_stage < BotGameSeasonStage.BattleStage, CurrentIntent);
+		BotGameMissionDetailUITask.StartUITask(p1, list, p2, m_stage < BotGameSeasonStage.BattleStage, CurrentIntent);
 	}
 
 	private void OnJoinBattle()
@@ -490,12 +493,12 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 		{
 			MessageBox.Show(StringTableId.StringTableId_BotGameReBattleTip2, () =>
 			{
-				new BotGameReBattleStartNetTask().Send((BotGameReBattleStartNetTask botGameReBattleStartNetTask) =>
+				new BotGameReBattleStartNetTask().Send((BotGameReBattleStartNetTask p1) =>
 				{
-					if (botGameReBattleStartNetTask.Result == 0)
+					if (p1.Result == 0)
 					{
-						int num = GameStaticVar.gamePlayer._0024RkD();
-						ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(num);
+						int p2 = GameStaticVar.gamePlayer._0024TlD();
+						ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(p2);
 						Singleton<BattleManager>.Instance.StartBattle(configDataBotGameEntryInfo.RewardBattleSceneId);
 						BattleStaticVar.PreIntent = CurrentIntent;
 					}
@@ -527,6 +530,8 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 	{
 		UIUtility.StopUITask("BotGameBetListUITask");
 		UIUtility.StopUITask("BotGameChampionsListUITask");
+		UIUtility.StopUITask("BotGamePopularityWinnersUITask");
+		UIUtility.StopUITask("BotGameFormationSortUITask");
 		UIUtility.StopUITask("BotGameRankingListUITask");
 		UIUtility.StopUITask("BotGamePrizePoolUITask");
 		UIUtility.StopUITask("BotGameMissionDetailUITask");
@@ -534,7 +539,7 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 		UIUtility.StopUITask("BotGameFormationUITask");
 	}
 
-	private void OnResidentRwdClick(UIControllerBase _1)
+	private void OnResidentRwdClick(UIControllerBase p1)
 	{
 		GDTribulationResidentRewardUITask.StartUITask(m_curEntryInfo?.EntryId ?? 1, m_currIntent, (bool flag) =>
 		{
@@ -545,7 +550,7 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 		}, GDTribulationResidentRewardUITask.UIType.BotGame);
 	}
 
-	private void OnOldWorldTipClick(UIControllerBase _1)
+	private void OnOldWorldTipClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_BotGameOldWorld);
 	}
@@ -569,6 +574,11 @@ public sealed class BotGameMainEntryUITask(string _1) : UITask(typeof(BotGameMai
 			m_mainEntry4ReviewStageCtrl.UpdateTime();
 			m_timeTicker = 1f;
 		}
+	}
+
+	private void HandleUIAudio()
+	{
+		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_DianCang");
 	}
 
 	public List<string> GetScenePaths()

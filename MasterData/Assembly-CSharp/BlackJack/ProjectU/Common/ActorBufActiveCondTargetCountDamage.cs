@@ -6,15 +6,15 @@ public class ActorBufActiveCondTargetCountDamage : ActorBufActiveCondWithActionC
 {
 	private readonly int _0024Uh;
 
-	public ActorBufActiveCondTargetCountDamage(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondTargetCountDamage(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024Uh = _1.CondParam1;
+		_0024Uh = p1.CondParam1;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (!base._0024EkC(_1))
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}
@@ -24,7 +24,7 @@ public class ActorBufActiveCondTargetCountDamage : ActorBufActiveCondWithActionC
 			return false;
 		}
 		int num = 0;
-		foreach (AttackEffectInfo item in fightCtx.ActiveSkillAttackInfo._0024wyA())
+		foreach (AttackEffectInfo item in fightCtx.ActiveSkillAttackInfo._0024qYA())
 		{
 			if (item.m_damageInfo != null && item.m_damageInfo.AllDamage != 0)
 			{

@@ -158,7 +158,7 @@ public sealed class ConfigDataPrestigeLevelInfo : IMessage<ConfigDataPrestigeLev
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPrestigeLevelInfo()
@@ -166,18 +166,18 @@ public sealed class ConfigDataPrestigeLevelInfo : IMessage<ConfigDataPrestigeLev
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPrestigeLevelInfo(ConfigDataPrestigeLevelInfo _1)
+	public ConfigDataPrestigeLevelInfo(ConfigDataPrestigeLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PrestigeLevel_ = _1.PrestigeLevel_;
-		MinValue_ = _1.MinValue_;
-		MaxValue_ = _1.MaxValue_;
-		ColorR_ = _1.ColorR_;
-		ColorG_ = _1.ColorG_;
-		ColorB_ = _1.ColorB_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PrestigeLevel_ = p1.PrestigeLevel_;
+		MinValue_ = p1.MinValue_;
+		MaxValue_ = p1.MaxValue_;
+		ColorR_ = p1.ColorR_;
+		ColorG_ = p1.ColorG_;
+		ColorB_ = p1.ColorB_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -187,55 +187,55 @@ public sealed class ConfigDataPrestigeLevelInfo : IMessage<ConfigDataPrestigeLev
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPrestigeLevelInfo);
+		return Equals(p1 as ConfigDataPrestigeLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPrestigeLevelInfo _1)
+	public bool Equals(ConfigDataPrestigeLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PrestigeLevel != _1.PrestigeLevel)
+		if (PrestigeLevel != p1.PrestigeLevel)
 		{
 			return false;
 		}
-		if (MinValue != _1.MinValue)
+		if (MinValue != p1.MinValue)
 		{
 			return false;
 		}
-		if (MaxValue != _1.MaxValue)
+		if (MaxValue != p1.MaxValue)
 		{
 			return false;
 		}
-		if (ColorR != _1.ColorR)
+		if (ColorR != p1.ColorR)
 		{
 			return false;
 		}
-		if (ColorG != _1.ColorG)
+		if (ColorG != p1.ColorG)
 		{
 			return false;
 		}
-		if (ColorB != _1.ColorB)
+		if (ColorB != p1.ColorB)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -288,51 +288,51 @@ public sealed class ConfigDataPrestigeLevelInfo : IMessage<ConfigDataPrestigeLev
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PrestigeLevel != PrestigeLevel.PrestigeLevel_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)PrestigeLevel);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)PrestigeLevel);
 		}
 		if (MinValue != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MinValue);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MinValue);
 		}
 		if (MaxValue != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(MaxValue);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(MaxValue);
 		}
 		if (ColorR != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ColorR);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ColorR);
 		}
 		if (ColorG != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(ColorG);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(ColorG);
 		}
 		if (ColorB != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(ColorB);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(ColorB);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -380,80 +380,80 @@ public sealed class ConfigDataPrestigeLevelInfo : IMessage<ConfigDataPrestigeLev
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPrestigeLevelInfo _1)
+	public void MergeFrom(ConfigDataPrestigeLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.PrestigeLevel != PrestigeLevel.PrestigeLevel_None)
+			if (p1.PrestigeLevel != PrestigeLevel.PrestigeLevel_None)
 			{
-				PrestigeLevel = _1.PrestigeLevel;
+				PrestigeLevel = p1.PrestigeLevel;
 			}
-			if (_1.MinValue != 0)
+			if (p1.MinValue != 0)
 			{
-				MinValue = _1.MinValue;
+				MinValue = p1.MinValue;
 			}
-			if (_1.MaxValue != 0)
+			if (p1.MaxValue != 0)
 			{
-				MaxValue = _1.MaxValue;
+				MaxValue = p1.MaxValue;
 			}
-			if (_1.ColorR != 0)
+			if (p1.ColorR != 0)
 			{
-				ColorR = _1.ColorR;
+				ColorR = p1.ColorR;
 			}
-			if (_1.ColorG != 0)
+			if (p1.ColorG != 0)
 			{
-				ColorG = _1.ColorG;
+				ColorG = p1.ColorG;
 			}
-			if (_1.ColorB != 0)
+			if (p1.ColorB != 0)
 			{
-				ColorB = _1.ColorB;
+				ColorB = p1.ColorB;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				PrestigeLevel_ = (PrestigeLevel)_1.ReadEnum();
+				PrestigeLevel_ = (PrestigeLevel)p1.ReadEnum();
 				break;
 			case 32u:
-				MinValue = _1.ReadInt32();
+				MinValue = p1.ReadInt32();
 				break;
 			case 40u:
-				MaxValue = _1.ReadInt32();
+				MaxValue = p1.ReadInt32();
 				break;
 			case 48u:
-				ColorR = _1.ReadInt32();
+				ColorR = p1.ReadInt32();
 				break;
 			case 56u:
-				ColorG = _1.ReadInt32();
+				ColorG = p1.ReadInt32();
 				break;
 			case 64u:
-				ColorB = _1.ReadInt32();
+				ColorB = p1.ReadInt32();
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -19,7 +19,7 @@ public sealed class ConfigDataAbysslChallengeFormationSetInfo : IMessage<ConfigD
 
 	public const int FirstHalfSignsFieldNumber = 3;
 
-	private static readonly FieldCodec<ActorSign> _repeated_FirstHalfSigns_codec = FieldCodec.ForEnum(26u, (ActorSign result) => (int)result, (int result) => (ActorSign)result);
+	private static readonly FieldCodec<ActorSign> _repeated_FirstHalfSigns_codec = FieldCodec.ForEnum(26u, (ActorSign p1) => (int)p1, (int p1) => (ActorSign)p1);
 
 	private RepeatedField<ActorSign> FirstHalfSigns_ = CommonFields.DefaultActorSigns;
 
@@ -80,14 +80,14 @@ public sealed class ConfigDataAbysslChallengeFormationSetInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAbysslChallengeFormationSetInfo(ConfigDataAbysslChallengeFormationSetInfo _1)
+	public ConfigDataAbysslChallengeFormationSetInfo(ConfigDataAbysslChallengeFormationSetInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FirstHalfSigns_ = _1.FirstHalfSigns_.Clone();
-		SecondHalfFormationMax_ = _1.SecondHalfFormationMax_;
-		SecondHalfPos_ = _1.SecondHalfPos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FirstHalfSigns_ = p1.FirstHalfSigns_.Clone();
+		SecondHalfFormationMax_ = p1.SecondHalfFormationMax_;
+		SecondHalfPos_ = p1.SecondHalfPos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class ConfigDataAbysslChallengeFormationSetInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAbysslChallengeFormationSetInfo);
+		return Equals(p1 as ConfigDataAbysslChallengeFormationSetInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAbysslChallengeFormationSetInfo _1)
+	public bool Equals(ConfigDataAbysslChallengeFormationSetInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!FirstHalfSigns_.Equals(_1.FirstHalfSigns_))
+		if (!FirstHalfSigns_.Equals(p1.FirstHalfSigns_))
 		{
 			return false;
 		}
-		if (SecondHalfFormationMax != _1.SecondHalfFormationMax)
+		if (SecondHalfFormationMax != p1.SecondHalfFormationMax)
 		{
 			return false;
 		}
-		if (!SecondHalfPos_.Equals(_1.SecondHalfPos_))
+		if (!SecondHalfPos_.Equals(p1.SecondHalfPos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class ConfigDataAbysslChallengeFormationSetInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		FirstHalfSigns_.WriteTo(_1, _repeated_FirstHalfSigns_codec);
+		FirstHalfSigns_.WriteTo(p1, _repeated_FirstHalfSigns_codec);
 		if (SecondHalfFormationMax != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SecondHalfFormationMax);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SecondHalfFormationMax);
 		}
-		SecondHalfPos_.WriteTo(_1, _repeated_SecondHalfPos_codec);
+		SecondHalfPos_.WriteTo(p1, _repeated_SecondHalfPos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,20 +202,20 @@ public sealed class ConfigDataAbysslChallengeFormationSetInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAbysslChallengeFormationSetInfo _1)
+	public void MergeFrom(ConfigDataAbysslChallengeFormationSetInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (FirstHalfSigns_ == CommonFields.DefaultActorSigns)
 		{
 			FirstHalfSigns_ = CommonFields.TempActorSigns;
-			FirstHalfSigns_.Add(_1.FirstHalfSigns_);
+			FirstHalfSigns_.Add(p1.FirstHalfSigns_);
 			if (FirstHalfSigns_.Count != 0)
 			{
 				CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -227,16 +227,16 @@ public sealed class ConfigDataAbysslChallengeFormationSetInfo : IMessage<ConfigD
 		}
 		else
 		{
-			FirstHalfSigns_.Add(_1.FirstHalfSigns_);
+			FirstHalfSigns_.Add(p1.FirstHalfSigns_);
 		}
-		if (_1.SecondHalfFormationMax != 0)
+		if (p1.SecondHalfFormationMax != 0)
 		{
-			SecondHalfFormationMax = _1.SecondHalfFormationMax;
+			SecondHalfFormationMax = p1.SecondHalfFormationMax;
 		}
 		if (SecondHalfPos_ == CommonFields.DefaultSHalfPosInfos)
 		{
 			SecondHalfPos_ = CommonFields.TempSHalfPosInfos;
-			SecondHalfPos_.Add(_1.SecondHalfPos_);
+			SecondHalfPos_.Add(p1.SecondHalfPos_);
 			if (SecondHalfPos_.Count != 0)
 			{
 				CommonFields.TempSHalfPosInfos = new RepeatedField<SHalfPosInfo>();
@@ -248,31 +248,31 @@ public sealed class ConfigDataAbysslChallengeFormationSetInfo : IMessage<ConfigD
 		}
 		else
 		{
-			SecondHalfPos_.Add(_1.SecondHalfPos_);
+			SecondHalfPos_.Add(p1.SecondHalfPos_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (FirstHalfSigns_ == CommonFields.DefaultActorSigns)
 				{
 					FirstHalfSigns_ = CommonFields.TempActorSigns;
-					FirstHalfSigns_.AddEntriesFrom(_1, _repeated_FirstHalfSigns_codec);
+					FirstHalfSigns_.AddEntriesFrom(p1, _repeated_FirstHalfSigns_codec);
 					if (FirstHalfSigns_.Count != 0)
 					{
 						CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -284,17 +284,17 @@ public sealed class ConfigDataAbysslChallengeFormationSetInfo : IMessage<ConfigD
 				}
 				else
 				{
-					FirstHalfSigns_.AddEntriesFrom(_1, _repeated_FirstHalfSigns_codec);
+					FirstHalfSigns_.AddEntriesFrom(p1, _repeated_FirstHalfSigns_codec);
 				}
 				break;
 			case 32u:
-				SecondHalfFormationMax = _1.ReadInt32();
+				SecondHalfFormationMax = p1.ReadInt32();
 				break;
 			case 42u:
 				if (SecondHalfPos_ == CommonFields.DefaultSHalfPosInfos)
 				{
 					SecondHalfPos_ = CommonFields.TempSHalfPosInfos;
-					SecondHalfPos_.AddEntriesFrom(_1, _repeated_SecondHalfPos_codec);
+					SecondHalfPos_.AddEntriesFrom(p1, _repeated_SecondHalfPos_codec);
 					if (SecondHalfPos_.Count != 0)
 					{
 						CommonFields.TempSHalfPosInfos = new RepeatedField<SHalfPosInfo>();
@@ -306,7 +306,7 @@ public sealed class ConfigDataAbysslChallengeFormationSetInfo : IMessage<ConfigD
 				}
 				else
 				{
-					SecondHalfPos_.AddEntriesFrom(_1, _repeated_SecondHalfPos_codec);
+					SecondHalfPos_.AddEntriesFrom(p1, _repeated_SecondHalfPos_codec);
 				}
 				break;
 			}

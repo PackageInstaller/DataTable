@@ -56,12 +56,12 @@ public class BaoQingTianQuestionUIController : UIControllerBase
 	{
 		get
 		{
-			BaoQingTianCaseInfo baoQingTianCaseInfo = GameStaticVar.gamePlayer._0024NiD(m_config.CaseId);
+			BaoQingTianCaseInfo baoQingTianCaseInfo = GameStaticVar.gamePlayer._0024PjD(m_config.CaseId);
 			if (baoQingTianCaseInfo == null)
 			{
 				return false;
 			}
-			return baoQingTianCaseInfo._0024WDb(m_config.ID) != null;
+			return baoQingTianCaseInfo._0024cEb(m_config.ID) != null;
 		}
 	}
 
@@ -82,16 +82,16 @@ public class BaoQingTianQuestionUIController : UIControllerBase
 	{
 		get
 		{
-			BaoQingTianCaseInfo baoQingTianCaseInfo = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024NiD(m_config.CaseId) : null);
+			BaoQingTianCaseInfo baoQingTianCaseInfo = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024PjD(m_config.CaseId) : null);
 			if (baoQingTianCaseInfo == null)
 			{
 				return false;
 			}
-			if (baoQingTianCaseInfo._0024WDb(m_config.ID) == null)
+			if (baoQingTianCaseInfo._0024cEb(m_config.ID) == null)
 			{
 				return false;
 			}
-			return baoQingTianCaseInfo._0024WDb(m_config.ID).IsCompleted;
+			return baoQingTianCaseInfo._0024cEb(m_config.ID).IsCompleted;
 		}
 	}
 
@@ -102,26 +102,26 @@ public class BaoQingTianQuestionUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public UIProcess CreateQuestionRightOrFalseEffect(bool _1)
+	public UIProcess CreateQuestionRightOrFalseEffect(bool p1)
 	{
-		UIPlayingEffectInfo[] array = new UIPlayingEffectInfo[1]
+		UIPlayingEffectInfo[] p2 = new UIPlayingEffectInfo[1]
 		{
-			new UIPlayingEffectInfo(m_processGroup, _1 ? "Right" : "False")
+			new UIPlayingEffectInfo(m_processGroup, p1 ? "Right" : "False")
 		};
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, array);
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, p2);
 	}
 
-	public void UpdateItem(bool _1)
+	public void UpdateItem(bool p1)
 	{
 		if (IsUnlock)
 		{
-			m_commonUIStateController.SetToUIStateExtra(_1 ? ("Light" + m_randomIndex) : ("Dark" + m_randomIndex));
+			m_commonUIStateController.SetToUIStateExtra(p1 ? ("Light" + m_randomIndex) : ("Dark" + m_randomIndex));
 			if (IsComplete)
 			{
 				m_processGroup.SetToUIStateExtra("Fixed");
 				m_clue.Clear();
 			}
-			else if (_1)
+			else if (p1)
 			{
 				m_processGroup.SetToUIStateExtra("Normal");
 			}
@@ -136,16 +136,16 @@ public class BaoQingTianQuestionUIController : UIControllerBase
 			}
 			for (; i < AnswerNum; i++)
 			{
-				m_commonUIStateControllerList.get_Item(i).SetToUIStateExtra(_1 ? "Light" : "Dark");
+				m_commonUIStateControllerList.get_Item(i).SetToUIStateExtra(p1 ? "Light" : "Dark");
 			}
 		}
 	}
 
-	public void InitItem(ConfigDataBaoQingTianQuestionInfo _1)
+	public void InitItem(ConfigDataBaoQingTianQuestionInfo p1)
 	{
-		m_config = _1;
-		m_text.text = ConfigDataUtils._0024MGb(_1.ContentStrKey);
-		m_answerText.text = ConfigDataUtils._0024MGb(_1.SuccessedStrKey);
+		m_config = p1;
+		m_text.text = ConfigDataUtils._0024Shb(p1.ContentStrKey);
+		m_answerText.text = ConfigDataUtils._0024Shb(p1.SuccessedStrKey);
 		m_randomIndex = (Random.Range(0, 10) % 2).ToString();
 		m_clue.Clear();
 		m_commonUIStateControllerList.Clear();
@@ -154,36 +154,36 @@ public class BaoQingTianQuestionUIController : UIControllerBase
 		m_commonUIStateControllerList.Add(m_taskPoint3);
 		for (int i = 0; i < m_commonUIStateControllerList.Count; i++)
 		{
-			m_commonUIStateControllerList.get_Item(i).gameObject.SetActiveSafely(_1: false);
+			m_commonUIStateControllerList.get_Item(i).gameObject.SetActiveSafely(p2: false);
 		}
-		for (int j = 0; j < _1.AnswerList.Count && j < m_commonUIStateControllerList.Count; j++)
+		for (int j = 0; j < p1.AnswerList.Count && j < m_commonUIStateControllerList.Count; j++)
 		{
-			m_commonUIStateControllerList.get_Item(j).gameObject.SetActiveSafely(_1: true);
+			m_commonUIStateControllerList.get_Item(j).gameObject.SetActiveSafely(p2: true);
 			m_commonUIStateControllerList.get_Item(j).SetToUIStateExtra("Dark");
 		}
 	}
 
-	public bool IsContainsOption(BaoQingTianOptionUIController _1)
+	public bool IsContainsOption(BaoQingTianOptionUIController p1)
 	{
-		return m_clue.Contains(_1);
+		return m_clue.Contains(p1);
 	}
 
-	public void AddOption(BaoQingTianOptionUIController _1)
+	public void AddOption(BaoQingTianOptionUIController p1)
 	{
-		if (!IsComplete && !m_clue.Contains(_1) && m_config.AnswerList.Count > m_clue.Count)
+		if (!IsComplete && !m_clue.Contains(p1) && m_config.AnswerList.Count > m_clue.Count)
 		{
-			m_clue.Add(_1);
-			_1.OnClick(_1: true, IsComplete);
+			m_clue.Add(p1);
+			p1.OnClick(p1: true, IsComplete);
 			m_commonUIStateControllerList.get_Item(m_clue.Count - 1).SetToUIStateExtra("Fixed");
 		}
 	}
 
-	public void RemoveOption(BaoQingTianOptionUIController _1)
+	public void RemoveOption(BaoQingTianOptionUIController p1)
 	{
-		if (!IsComplete && m_clue.Contains(_1))
+		if (!IsComplete && m_clue.Contains(p1))
 		{
-			m_clue.Remove(_1);
-			_1.OnClick(_1: false, IsComplete);
+			m_clue.Remove(p1);
+			p1.OnClick(p1: false, IsComplete);
 			m_commonUIStateControllerList.get_Item(m_clue.Count).SetToUIStateExtra("Light");
 		}
 	}
@@ -192,7 +192,7 @@ public class BaoQingTianQuestionUIController : UIControllerBase
 	{
 		foreach (BaoQingTianOptionUIController item in m_clue)
 		{
-			item.OnClick(false, false);
+			item.OnClick(p1: false, p2: false);
 		}
 		m_clue.Clear();
 		for (int i = 0; i < AnswerNum; i++)
@@ -201,9 +201,9 @@ public class BaoQingTianQuestionUIController : UIControllerBase
 		}
 	}
 
-	private bool IsQuestionUnlock(ConfigDataBaoQingTianQuestionInfo _1)
+	private bool IsQuestionUnlock(ConfigDataBaoQingTianQuestionInfo p1)
 	{
-		int _2 = 0;
-		return (byte)(1u & (GameStaticVar.gamePlayer._0024aPD(_1.UnlockCond, out _2) ? 1u : 0u)) != 0;
+		int p2 = 0;
+		return (byte)(1u & (GameStaticVar.gamePlayer._0024cQD(p1.UnlockCond, out p2) ? 1u : 0u)) != 0;
 	}
 }

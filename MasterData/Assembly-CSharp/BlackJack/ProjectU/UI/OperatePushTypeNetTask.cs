@@ -9,10 +9,10 @@ public class OperatePushTypeNetTask : NetWorkTaskBase
 
 	private int m_pushType;
 
-	public OperatePushTypeNetTask(bool _1, int _1)
+	public OperatePushTypeNetTask(bool p1, int p2)
 	{
-		m_isOpenOperate = _1;
-		m_pushType = _1;
+		m_isOpenOperate = p1;
+		m_pushType = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -43,9 +43,9 @@ public class OperatePushTypeNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	protected void OnOperatePushTypeAck(int _1)
+	protected void OnOperatePushTypeAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

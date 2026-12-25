@@ -30,15 +30,15 @@ public class BattleStoreRecipeItemUI : UIControllerBase
 	[AutoBind("./IconImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_currencyIconImage;
 
-	public void RefreshUI(int _1, int _1)
+	public void RefreshUI(int p1, int p2)
 	{
-		m_goodId = _1;
-		m_index = _1;
-		ConfigDataBattleStoreItemInfo configDataBattleStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataBattleStoreItemInfo(_1);
+		m_goodId = p1;
+		m_index = p2;
+		ConfigDataBattleStoreItemInfo configDataBattleStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataBattleStoreItemInfo(p1);
 		m_itemIconImage.sprite = AssetUtility.GetSprite(configDataBattleStoreItemInfo.Icon);
 		m_nameText.text = configDataBattleStoreItemInfo.Name;
 		m_itemCostText.text = configDataBattleStoreItemInfo.NeedBufLevel.ToString();
-		m_qualityUIState.SetToUIStateExtra(UIUtility.GetRarityStateName(configDataBattleStoreItemInfo.Rarity), true);
+		m_qualityUIState.SetToUIStateExtra(UIUtility.GetRarityStateName(configDataBattleStoreItemInfo.Rarity), p2: true);
 		m_currencyIconImage.sprite = AssetUtility.GetSprite(BattleStoreHelper.GetBattleStoreCurrencyIcon());
 	}
 }

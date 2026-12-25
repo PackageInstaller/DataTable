@@ -36,9 +36,9 @@ public class RiftMapItemController : RiftMapItemBaseController
 	[AutoBind("./InfoGroup/StageLevelText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_stageLevelText;
 
-	public override void Initialize(ConfigDataRiftSectionInfo _1, int _1, RiftSectionBehavieInfo _1 = null)
+	public override void Initialize(ConfigDataRiftSectionInfo p1, int p2, RiftSectionBehavieInfo p3 = null)
 	{
-		base.Initialize(_1, _1, _1);
+		base.Initialize(p1, p2, p3);
 		m_type = 0;
 		UpdateInfo();
 	}
@@ -50,18 +50,18 @@ public class RiftMapItemController : RiftMapItemBaseController
 
 	private void UpdateInfo()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		UpdateLevelTag();
 		UpdatePanelState();
-		ShowStarGroup(_1: false, 0);
-		m_nameText.text = ConfigDataUtils._0024MGb(m_info.NameStrKey);
+		ShowStarGroup(p1: false, 0);
+		m_nameText.text = ConfigDataUtils._0024Shb(m_info.NameStrKey);
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		int  = 0;
-		obj.GamePlayer._0024pWD(m_info.ID, out );
+		int p = 0;
+		obj.GamePlayer._0024rXD(m_info.ID, out p);
 		m_lockText.text = m_nameText.text;
 		if (m_info.RiftLevelInfo != null)
 		{
-			m_stageLevelText.text = ConfigDataUtils._0024MGb(m_info.NameNumStrKey);
+			m_stageLevelText.text = ConfigDataUtils._0024Shb(m_info.NameNumStrKey);
 			RiftSectionBehavieType sectionBehavieType = m_info.SectionBehavieType;
 			m_stageLevelText.SetActiveSafely(IsMainBattle(m_info));
 			m_infoGroup.SetActiveSafely(IsMainBattle(m_info) || m_sectionBehavieInfo.m_isUnlock);
@@ -81,19 +81,19 @@ public class RiftMapItemController : RiftMapItemBaseController
 		else
 		{
 			UIUtility.SetGameObjectChildrenActive(m_infoGroup, 0);
-			m_nameText.SetActiveSafely(_1: true);
+			m_nameText.SetActiveSafely(p2: true);
 		}
 	}
 
-	private void ShowAchBg(bool _1)
+	private void ShowAchBg(bool p1)
 	{
-		m_achValueIcon.SetActiveSafely(_1);
-		m_achValueText.SetActiveSafely(_1);
+		m_achValueIcon.SetActiveSafely(p1);
+		m_achValueText.SetActiveSafely(p1);
 	}
 
-	private void ShowBoxBg(bool _1)
+	private void ShowBoxBg(bool p1)
 	{
-		m_chestValueIcon.SetActiveSafely(_1);
-		m_chestValutText.SetActiveSafely(_1);
+		m_chestValueIcon.SetActiveSafely(p1);
+		m_chestValutText.SetActiveSafely(p1);
 	}
 }

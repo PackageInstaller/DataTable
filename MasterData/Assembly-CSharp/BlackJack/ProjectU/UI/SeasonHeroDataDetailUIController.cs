@@ -126,28 +126,28 @@ public class SeasonHeroDataDetailUIController : UIControllerBase
 		m_eliteCtrls.Add(m_decorateItem3.AddPrefabController<SeasonDataEliteItemUIController>());
 	}
 
-	public void ShowUI(int _1, int _1)
+	public void ShowUI(int p1, int p2)
 	{
 		m_mainState.SetToUIStateExtra("Show");
-		m_charId = _1;
-		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(_1);
-		string text = ((_1 > 0) ? string.Format(StringTableId.StringTableId_PeakArenaSeasonNumber.GetString(), UIUtility.GetChineseNumbers(configDataPeakArenaSeasonInfo.PlayOffSeasonNum)) : StringTableId.StringTableId_PeakArenaHistorySeason.GetString());
-		m_seasonTitle.SetTextSafely(text);
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+		m_charId = p2;
+		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(p1);
+		string p3 = ((p1 > 0) ? string.Format(StringTableId.StringTableId_PeakArenaSeasonNumber.GetString(), UIUtility.GetChineseNumbers(configDataPeakArenaSeasonInfo.PlayOffSeasonNum)) : StringTableId.StringTableId_PeakArenaHistorySeason.GetString());
+		m_seasonTitle.SetTextSafely(p3);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p2);
 		if (staticActor == null)
 		{
-			staticActor = PeakArenaSeasonDataUtils.GetPeakArenaPublicBoxStaticActorWithPast(_1) as StaticActor;
+			staticActor = PeakArenaSeasonDataUtils.GetPeakArenaPublicBoxStaticActorWithPast(p2) as StaticActor;
 		}
 		m_heroItemCtrl.Initialize(new CharacterShowInfo(staticActor as StaticActor), -1, CharacterListItemUIController.CharacterListItemType.PVPSeasonData);
-		m_heroItemCtrl.SetSelect(_1: true);
-		FillStaticsInfos(_1, _1);
-		FillMissionInfos(_1);
-		FillHistoryInfos(_1);
+		m_heroItemCtrl.SetSelect(p1: true);
+		FillStaticsInfos(p1, p2);
+		FillMissionInfos(p2);
+		FillHistoryInfos(p2);
 	}
 
-	private void FillStaticsInfos(int _1, int _1)
+	private void FillStaticsInfos(int p1, int p2)
 	{
-		PeakArenaCharCategoryType peakArenaCharCategory = ConfigDataLoader.Instance.GetPeakArenaCharCategory(_1);
+		PeakArenaCharCategoryType peakArenaCharCategory = ConfigDataLoader.Instance.GetPeakArenaCharCategory(p2);
 		switch (peakArenaCharCategory)
 		{
 		case PeakArenaCharCategoryType.PeakArenaCharCategoryType_AttackChar:
@@ -174,70 +174,70 @@ public class SeasonHeroDataDetailUIController : UIControllerBase
 		int num2;
 		float num3;
 		float num4;
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo = GameStaticVar.gamePlayer._0024hXD(_1);
-			if (!peakArenaPlayerSeasonInfo.CharInfos.TryGetValue(_1, out var value))
+			PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo = GameStaticVar.gamePlayer._0024jYD(p1);
+			if (!peakArenaPlayerSeasonInfo.CharInfos.TryGetValue(p2, out var value))
 			{
 				return;
 			}
-			int num = value._0024ZJb(PeakArenaStaticsQueryType.Statistic_WinTotal);
-			num2 = value._0024ZJb(PeakArenaStaticsQueryType.Statistic_BattleTotal);
+			int num = value._0024FKb(PeakArenaStaticsQueryType.Statistic_WinTotal);
+			num2 = value._0024FKb(PeakArenaStaticsQueryType.Statistic_BattleTotal);
 			num3 = ((num2 > 0) ? (1f * (float)num / (float)num2) : 0f);
 			num4 = ((peakArenaPlayerSeasonInfo.TotalBattles > 0) ? (1f * (float)num2 / (float)peakArenaPlayerSeasonInfo.TotalBattles) : 0f);
 			switch (peakArenaCharCategory)
 			{
 			case PeakArenaCharCategoryType.PeakArenaCharCategoryType_AttackChar:
-				m_value4.SetTextSafely(value._0024ZJb(PeakArenaStaticsQueryType.Statistic_AttackDamageMax));
-				m_value5.SetTextSafely(value._0024ZJb(PeakArenaStaticsQueryType.Statistic_KillMax));
-				m_value6.SetTextSafely(value._0024ZJb(PeakArenaStaticsQueryType.Statistic_KillTotal));
+				m_value4.SetTextSafely(value._0024FKb(PeakArenaStaticsQueryType.Statistic_AttackDamageMax));
+				m_value5.SetTextSafely(value._0024FKb(PeakArenaStaticsQueryType.Statistic_KillMax));
+				m_value6.SetTextSafely(value._0024FKb(PeakArenaStaticsQueryType.Statistic_KillTotal));
 				break;
 			case PeakArenaCharCategoryType.PeakArenaCharCategoryType_DefendChar:
-				m_value4.SetTextSafely(value._0024ZJb(PeakArenaStaticsQueryType.Statistic_DefendDamageMax));
-				m_value5.SetTextSafely(value._0024ZJb(PeakArenaStaticsQueryType.Statistic_DefendMax));
-				m_value6.SetTextSafely(value._0024ZJb(PeakArenaStaticsQueryType.Statistic_DefendTotal));
+				m_value4.SetTextSafely(value._0024FKb(PeakArenaStaticsQueryType.Statistic_DefendDamageMax));
+				m_value5.SetTextSafely(value._0024FKb(PeakArenaStaticsQueryType.Statistic_DefendMax));
+				m_value6.SetTextSafely(value._0024FKb(PeakArenaStaticsQueryType.Statistic_DefendTotal));
 				break;
 			case PeakArenaCharCategoryType.PeakArenaCharCategoryType_HpChar:
-				m_value4.SetTextSafely(value._0024ZJb(PeakArenaStaticsQueryType.Statistic_HpMax));
-				m_value5.SetTextSafely(value._0024ZJb(PeakArenaStaticsQueryType.Statistic_HealMax));
-				m_value6.SetTextSafely(value._0024ZJb(PeakArenaStaticsQueryType.Statistic_HealTotal));
+				m_value4.SetTextSafely(value._0024FKb(PeakArenaStaticsQueryType.Statistic_HpMax));
+				m_value5.SetTextSafely(value._0024FKb(PeakArenaStaticsQueryType.Statistic_HealMax));
+				m_value6.SetTextSafely(value._0024FKb(PeakArenaStaticsQueryType.Statistic_HealTotal));
 				break;
 			case PeakArenaCharCategoryType.PeakArenaCharCategoryType_WarriorChar:
-				m_value4.SetTextSafely(value._0024ZJb(PeakArenaStaticsQueryType.Statistic_AttackDamageMax));
-				m_value5.SetTextSafely(value._0024ZJb(PeakArenaStaticsQueryType.Statistic_DefendDamageMax));
-				m_value6.SetTextSafely(value._0024ZJb(PeakArenaStaticsQueryType.Statistic_KillTotal));
+				m_value4.SetTextSafely(value._0024FKb(PeakArenaStaticsQueryType.Statistic_AttackDamageMax));
+				m_value5.SetTextSafely(value._0024FKb(PeakArenaStaticsQueryType.Statistic_DefendDamageMax));
+				m_value6.SetTextSafely(value._0024FKb(PeakArenaStaticsQueryType.Statistic_KillTotal));
 				break;
 			}
 		}
 		else
 		{
-			List<PeakArenaPlayerSeasonInfo> source = GameStaticVar.gamePlayer._0024GXD().ToList();
-			List<PeakArenaPlayerSeasonInfo> source2 = source.Where((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.ContainsKey(_1)).ToList();
-			int num = source2.Sum((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(_1)._0024ZJb(PeakArenaStaticsQueryType.Statistic_WinTotal));
-			num2 = source2.Sum((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(_1)._0024ZJb(PeakArenaStaticsQueryType.Statistic_BattleTotal));
+			List<PeakArenaPlayerSeasonInfo> source = GameStaticVar.gamePlayer._0024IYD().ToList();
+			List<PeakArenaPlayerSeasonInfo> source2 = source.Where((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.ContainsKey(p2)).ToList();
+			int num = source2.Sum((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(p2)._0024FKb(PeakArenaStaticsQueryType.Statistic_WinTotal));
+			num2 = source2.Sum((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(p2)._0024FKb(PeakArenaStaticsQueryType.Statistic_BattleTotal));
 			num3 = ((num2 > 0) ? (1f * (float)num / (float)num2) : 0f);
 			num4 = ((source.Sum((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.TotalBattles) > 0) ? (1f * (float)num2 / (float)source.Sum((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.TotalBattles)) : 0f);
 			switch (peakArenaCharCategory)
 			{
 			case PeakArenaCharCategoryType.PeakArenaCharCategoryType_AttackChar:
-				m_value4.SetTextSafely(source2.Max((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(_1)._0024ZJb(PeakArenaStaticsQueryType.Statistic_AttackDamageMax)));
-				m_value5.SetTextSafely(source2.Max((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(_1)._0024ZJb(PeakArenaStaticsQueryType.Statistic_KillMax)));
-				m_value6.SetTextSafely(source2.Sum((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(_1)._0024ZJb(PeakArenaStaticsQueryType.Statistic_KillTotal)));
+				m_value4.SetTextSafely(source2.Max((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(p2)._0024FKb(PeakArenaStaticsQueryType.Statistic_AttackDamageMax)));
+				m_value5.SetTextSafely(source2.Max((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(p2)._0024FKb(PeakArenaStaticsQueryType.Statistic_KillMax)));
+				m_value6.SetTextSafely(source2.Sum((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(p2)._0024FKb(PeakArenaStaticsQueryType.Statistic_KillTotal)));
 				break;
 			case PeakArenaCharCategoryType.PeakArenaCharCategoryType_DefendChar:
-				m_value4.SetTextSafely(source2.Max((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(_1)._0024ZJb(PeakArenaStaticsQueryType.Statistic_DefendDamageMax)));
-				m_value5.SetTextSafely(source2.Max((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(_1)._0024ZJb(PeakArenaStaticsQueryType.Statistic_DefendMax)));
-				m_value6.SetTextSafely(source2.Sum((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(_1)._0024ZJb(PeakArenaStaticsQueryType.Statistic_DefendTotal)));
+				m_value4.SetTextSafely(source2.Max((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(p2)._0024FKb(PeakArenaStaticsQueryType.Statistic_DefendDamageMax)));
+				m_value5.SetTextSafely(source2.Max((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(p2)._0024FKb(PeakArenaStaticsQueryType.Statistic_DefendMax)));
+				m_value6.SetTextSafely(source2.Sum((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(p2)._0024FKb(PeakArenaStaticsQueryType.Statistic_DefendTotal)));
 				break;
 			case PeakArenaCharCategoryType.PeakArenaCharCategoryType_HpChar:
-				m_value4.SetTextSafely(source2.Max((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(_1)._0024ZJb(PeakArenaStaticsQueryType.Statistic_HpMax)));
-				m_value5.SetTextSafely(source2.Max((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(_1)._0024ZJb(PeakArenaStaticsQueryType.Statistic_HealMax)));
-				m_value6.SetTextSafely(source2.Sum((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(_1)._0024ZJb(PeakArenaStaticsQueryType.Statistic_HealTotal)));
+				m_value4.SetTextSafely(source2.Max((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(p2)._0024FKb(PeakArenaStaticsQueryType.Statistic_HpMax)));
+				m_value5.SetTextSafely(source2.Max((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(p2)._0024FKb(PeakArenaStaticsQueryType.Statistic_HealMax)));
+				m_value6.SetTextSafely(source2.Sum((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(p2)._0024FKb(PeakArenaStaticsQueryType.Statistic_HealTotal)));
 				break;
 			case PeakArenaCharCategoryType.PeakArenaCharCategoryType_WarriorChar:
-				m_value4.SetTextSafely(source2.Max((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(_1)._0024ZJb(PeakArenaStaticsQueryType.Statistic_AttackDamageMax)));
-				m_value5.SetTextSafely(source2.Max((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(_1)._0024ZJb(PeakArenaStaticsQueryType.Statistic_DefendDamageMax)));
-				m_value6.SetTextSafely(source2.Sum((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(_1)._0024ZJb(PeakArenaStaticsQueryType.Statistic_KillTotal)));
+				m_value4.SetTextSafely(source2.Max((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(p2)._0024FKb(PeakArenaStaticsQueryType.Statistic_AttackDamageMax)));
+				m_value5.SetTextSafely(source2.Max((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(p2)._0024FKb(PeakArenaStaticsQueryType.Statistic_DefendDamageMax)));
+				m_value6.SetTextSafely(source2.Sum((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.CharInfos.get_Item(p2)._0024FKb(PeakArenaStaticsQueryType.Statistic_KillTotal)));
 				break;
 			}
 		}
@@ -249,11 +249,11 @@ public class SeasonHeroDataDetailUIController : UIControllerBase
 		m_value3.SetTextSafely(num4.ToString("P1"));
 	}
 
-	private void FillMissionInfos(int _1)
+	private void FillMissionInfos(int p1)
 	{
-		PeakArenaCharacterTotalInfo charShowInfo = GameStaticVar.gamePlayer._0024iXD(_1);
+		PeakArenaCharacterTotalInfo charShowInfo = GameStaticVar.gamePlayer._0024kYD(p1);
 		ConfigDataPeakArenaCharStatisticSetupInfo value = ConfigDataLoader.Instance.GetAllConfigDataPeakArenaCharStatisticSetupInfo().LastOrDefault().Value;
-		int bloodGroupId = PeakArenaSeasonDataUtils.GetBloodGroupId(_1, value);
+		int bloodGroupId = PeakArenaSeasonDataUtils.GetBloodGroupId(p1, value);
 		List<ConfigDataPeakArenaBloodTitleInfo> list = (from keyValuePair in ConfigDataLoader.Instance.GetAllConfigDataPeakArenaBloodTitleInfo()
 			where keyValuePair.Value.GroupID == bloodGroupId
 			select keyValuePair.Value into configDataPeakArenaBloodTitleInfo
@@ -309,22 +309,22 @@ public class SeasonHeroDataDetailUIController : UIControllerBase
 			}
 		}
 		m_progressBar.fillAmount = fillAmount;
-		List<int> taskIds = PeakArenaSeasonDataUtils.GetTaskIds(_1, value);
+		List<int> taskIds = PeakArenaSeasonDataUtils.GetTaskIds(p1, value);
 		m_missionItemPool.Deactive();
 		foreach (int item in taskIds)
 		{
-			m_missionItemPool.Allocate().FillInfo(item, _1, value.EliteItemId);
+			m_missionItemPool.Allocate().FillInfo(item, p1, value.EliteItemId);
 		}
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(value.EliteItemId);
 		m_decorateImg.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
 	}
 
-	private void FillHistoryInfos(int _1)
+	private void FillHistoryInfos(int p1)
 	{
 		m_historyItemPool.Deactive();
-		int currentSeasonId = GameStaticVar.gamePlayer._0024OZD();
-		List<PeakArenaPlayerSeasonInfo> list = (from peakArenaPlayerSeasonInfo in GameStaticVar.gamePlayer._0024GXD()
-			where peakArenaPlayerSeasonInfo.SeasonId != currentSeasonId && peakArenaPlayerSeasonInfo.CharInfos.TryGetValue(_1, out var value2) && value2._0024ZJb(PeakArenaStaticsQueryType.Statistic_BattleTotal) > 0
+		int currentSeasonId = GameStaticVar.gamePlayer._0024QAe();
+		List<PeakArenaPlayerSeasonInfo> list = (from peakArenaPlayerSeasonInfo in GameStaticVar.gamePlayer._0024IYD()
+			where peakArenaPlayerSeasonInfo.SeasonId != currentSeasonId && peakArenaPlayerSeasonInfo.CharInfos.TryGetValue(p1, out var value2) && value2._0024FKb(PeakArenaStaticsQueryType.Statistic_BattleTotal) > 0
 			orderby peakArenaPlayerSeasonInfo.SeasonId descending
 			select peakArenaPlayerSeasonInfo).ToList();
 		if (list.Count == 0)
@@ -334,40 +334,40 @@ public class SeasonHeroDataDetailUIController : UIControllerBase
 		}
 		foreach (PeakArenaPlayerSeasonInfo item in list)
 		{
-			item.CharInfos.TryGetValue(_1, out var value);
-			int num = value?._0024ZJb(PeakArenaStaticsQueryType.Statistic_BattleTotal) ?? 0;
+			item.CharInfos.TryGetValue(p1, out var value);
+			int num = value?._0024FKb(PeakArenaStaticsQueryType.Statistic_BattleTotal) ?? 0;
 			if (num != 0)
 			{
-				int num2 = value?._0024ZJb(PeakArenaStaticsQueryType.Statistic_WinTotal) ?? 0;
-				m_historyItemPool.Allocate().FillInfo(item.SeasonId, num, num2);
+				int p2 = value?._0024FKb(PeakArenaStaticsQueryType.Statistic_WinTotal) ?? 0;
+				m_historyItemPool.Allocate().FillInfo(item.SeasonId, num, p2);
 			}
 		}
 		m_historyState.SetToUIStateExtra("Normal");
 	}
 
-	public void CloseUI(Action _1)
+	public void CloseUI(Action p1)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}
 
-	private void OnDecorateBtnClick(int _1)
+	private void OnDecorateBtnClick(int p1)
 	{
-		new PeakArenaBloodTitleUnlockReqNetTask(m_charId, _1).Send((PeakArenaBloodTitleUnlockReqNetTask peakArenaBloodTitleUnlockReqNetTask) =>
+		new PeakArenaBloodTitleUnlockReqNetTask(m_charId, p1).Send((PeakArenaBloodTitleUnlockReqNetTask peakArenaBloodTitleUnlockReqNetTask) =>
 		{
 			if (peakArenaBloodTitleUnlockReqNetTask != null && peakArenaBloodTitleUnlockReqNetTask.Result == 0)
 			{
-				ConfigDataPeakArenaBloodTitleInfo configDataPeakArenaBloodTitleInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaBloodTitleInfo(_1);
+				ConfigDataPeakArenaBloodTitleInfo configDataPeakArenaBloodTitleInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaBloodTitleInfo(p1);
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataPeakArenaBloodTitleInfo.ItemId);
 				ShowRewardUITask.StartUITask(new List<BagItem>
 				{
 					new BagItem(configDataItemInfo.ItemType, configDataItemInfo.ID, 1)
-				}, _1: false, () =>
+				}, p2: false, () =>
 				{
 					FillMissionInfos(m_charId);
 				});

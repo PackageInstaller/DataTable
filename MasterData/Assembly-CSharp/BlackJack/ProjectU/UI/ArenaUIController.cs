@@ -163,94 +163,94 @@ public class ArenaUIController : UIControllerBase
 
 	public UIProcess CreateShowUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdatePlayerInfo(ArenaPlayerInfo _1)
+	public void UpdatePlayerInfo(ArenaPlayerInfo p1)
 	{
-		ConfigDataArenaSeasonLevelInfo configDataArenaSeasonLevelInfo = ConfigDataLoader.Instance.GetConfigDataArenaSeasonLevelInfo(_1.Level);
+		ConfigDataArenaSeasonLevelInfo configDataArenaSeasonLevelInfo = ConfigDataLoader.Instance.GetConfigDataArenaSeasonLevelInfo(p1.Level);
 		if (configDataArenaSeasonLevelInfo != null)
 		{
-			m_levelText.text = ConfigDataUtils._0024MGb(configDataArenaSeasonLevelInfo.LevelTextStrKey);
+			m_levelText.text = ConfigDataUtils._0024Shb(configDataArenaSeasonLevelInfo.LevelTextStrKey);
 		}
-		m_fiveActorPowerText.text = PlayerContext.GamePlayer._0024GMD().ToString();
-		m_integralValueText.text = _1.Points.ToString();
-		m_winTimesText.text = _1.ThisWeekVictoryTimes.ToString();
-		m_loseTimesText.text = (_1.ThisWeekTotalBattleTimes - _1.ThisWeekVictoryTimes).ToString();
-		if (_1.ThisWeekTotalBattleTimes > 0)
+		m_fiveActorPowerText.text = PlayerContext.GamePlayer._0024IND().ToString();
+		m_integralValueText.text = p1.Points.ToString();
+		m_winTimesText.text = p1.ThisWeekVictoryTimes.ToString();
+		m_loseTimesText.text = (p1.ThisWeekTotalBattleTimes - p1.ThisWeekVictoryTimes).ToString();
+		if (p1.ThisWeekTotalBattleTimes > 0)
 		{
-			m_winRateValueText.text = $"{Mathf.FloorToInt((float)_1.ThisWeekVictoryTimes * 100f / (float)_1.ThisWeekTotalBattleTimes)}%";
+			m_winRateValueText.text = $"{Mathf.FloorToInt((float)p1.ThisWeekVictoryTimes * 100f / (float)p1.ThisWeekTotalBattleTimes)}%";
 		}
 		else
 		{
 			m_winRateValueText.text = "0%";
 		}
-		m_arenaWinPointRewardUIController.UpdatePointRewardPanel(_1);
-		m_rankValueText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ArenaRankNum), _1.MineRank);
-		UpdateOpponentListInfo(_1.Opponents);
-		m_sweepButton.SetActiveSafely(ArenaHelper._0024IDb(_1: false));
+		m_arenaWinPointRewardUIController.UpdatePointRewardPanel(p1);
+		m_rankValueText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ArenaRankNum), p1.MineRank);
+		UpdateOpponentListInfo(p1.Opponents);
+		m_sweepButton.SetActiveSafely(ArenaHelper._0024oeb(p1: false));
 	}
 
-	public void UpdateOpponentListInfo(List<ArenaPlayerSimpleInfo> _1)
+	public void UpdateOpponentListInfo(List<ArenaPlayerSimpleInfo> p1)
 	{
-		if (_1.Count < 3)
+		if (p1.Count < 3)
 		{
 			Debug.LogError("[Arena] 竞技场进攻对手初始化失败");
-			m_playerGroup.SetActiveSafely(_1: false);
+			m_playerGroup.SetActiveSafely(p2: false);
 			return;
 		}
-		m_playerGroup.SetActiveSafely(_1: true);
+		m_playerGroup.SetActiveSafely(p2: true);
 		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(9999970);
 		m_mysteryHeadIcon.sprite = ((configDataCharacterShowInfo != null) ? AssetUtility.GetSprite(configDataCharacterShowInfo.Head) : null);
-		m_rightOpponentHeadIcon.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(_1.get_Item(1).HeadIcon, _1.get_Item(1).BattleShowIcon));
-		m_rightOpponentIntegralText.text = _1.get_Item(1).ArenaPoints.ToString();
-		m_rightOpponentPowerText.text = _1.get_Item(1).DefensiveBattlePower.ToString();
-		m_rightOpponentLevelText.text = _1.get_Item(1).Level.ToString();
-		m_rightOpponentNameText.text = _1.get_Item(1).Name;
-		m_leftOpponentHeadIcon.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(_1.get_Item(2).HeadIcon, _1.get_Item(2).BattleShowIcon));
-		m_leftOpponentIntegralText.text = _1.get_Item(2).ArenaPoints.ToString();
-		m_leftOpponentPowerText.text = _1.get_Item(2).DefensiveBattlePower.ToString();
-		m_leftOpponentLevelText.text = _1.get_Item(2).Level.ToString();
-		m_leftOpponentNameText.text = _1.get_Item(2).Name;
+		m_rightOpponentHeadIcon.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(p1.get_Item(1).HeadIcon, p1.get_Item(1).BattleShowIcon));
+		m_rightOpponentIntegralText.text = p1.get_Item(1).ArenaPoints.ToString();
+		m_rightOpponentPowerText.text = p1.get_Item(1).DefensiveBattlePower.ToString();
+		m_rightOpponentLevelText.text = p1.get_Item(1).Level.ToString();
+		m_rightOpponentNameText.text = p1.get_Item(1).Name;
+		m_leftOpponentHeadIcon.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(p1.get_Item(2).HeadIcon, p1.get_Item(2).BattleShowIcon));
+		m_leftOpponentIntegralText.text = p1.get_Item(2).ArenaPoints.ToString();
+		m_leftOpponentPowerText.text = p1.get_Item(2).DefensiveBattlePower.ToString();
+		m_leftOpponentLevelText.text = p1.get_Item(2).Level.ToString();
+		m_leftOpponentNameText.text = p1.get_Item(2).Name;
 	}
 
-	public void ShowOrHideRefreshOpponentBox(ArenaPlayerInfo _1, bool _1)
+	public void ShowOrHideRefreshOpponentBox(ArenaPlayerInfo p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
 			m_refreshBoxIsShow = true;
-			UpdateRefreshTime(_1);
-			m_refreshOpponentCoinNum.text = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaFlushOpponentPrice).ToString();
-			int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaOpponentManualFlushMaxNums);
-			int num2 = num - _1.ManualFlushOpponentTimes;
+			UpdateRefreshTime(p1);
+			m_refreshOpponentCoinNum.text = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ArenaFlushOpponentPrice).ToString();
+			int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ArenaOpponentManualFlushMaxNums);
+			int num2 = num - p1.ManualFlushOpponentTimes;
 			m_refreshOpponentRemainNum.text = string.Format((num2 == 0) ? "<color=#FF4040FF>{0}</color>/{1}" : "{0}/{1}", num2, num);
 			m_refreshOpponentUIState.SetToUIStateExtra("Show");
-			m_refreshOpponentUIState.SetActiveSafely(_1: true);
+			m_refreshOpponentUIState.SetActiveSafely(p2: true);
 		}
 		else
 		{
 			m_refreshBoxIsShow = false;
-			m_refreshOpponentUIState.SetActiveSafely(_1: false);
+			m_refreshOpponentUIState.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void UpdateRefreshTime(ArenaPlayerInfo _1)
+	public void UpdateRefreshTime(ArenaPlayerInfo p1)
 	{
-		if (m_refreshBoxIsShow && _1 != null)
+		if (m_refreshBoxIsShow && p1 != null)
 		{
-			TimeSpan timeSpan = _1.NextFlushOpponentTime - GameStaticVar.gamePlayer._0024NTd();
-			m_refreshOpponentTimeText.text = UIUtility.TimeSpanToString3(timeSpan);
+			TimeSpan p2 = p1.NextFlushOpponentTime - GameStaticVar.gamePlayer._0024PUd();
+			m_refreshOpponentTimeText.text = UIUtility.TimeSpanToString3(p2);
 		}
 	}
 
 	public void UpdateRedPoint()
 	{
-		ArenaPlayerInfo arenaPlayerInfo = PlayerContext.GamePlayer._0024jGD();
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_ARENA_REWARD_LEVEL, ArenaHelper._0024jDb(arenaPlayerInfo) ? 1 : 0);
-		ArenaHelper._0024LDb(arenaPlayerInfo);
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_ARENA_REPORT, ArenaHelper._0024JDb(arenaPlayerInfo) ? 1 : 0);
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_ARENA_ACHIEVEMENT, ArenaHelper._0024KDb(arenaPlayerInfo) ? 1 : 0);
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_ARENA_DEFEND, (ArenaHelper._0024MDb(arenaPlayerInfo) || ArenaHelper._0024oDb(arenaPlayerInfo)) ? 1 : 0);
+		ArenaPlayerInfo p = PlayerContext.GamePlayer._0024lHD();
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_ARENA_REWARD_LEVEL, ArenaHelper._0024Oeb(p) ? 1 : 0);
+		ArenaHelper._0024reb(p);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_ARENA_REPORT, ArenaHelper._0024peb(p) ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_ARENA_ACHIEVEMENT, ArenaHelper._0024qeb(p) ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_ARENA_DEFEND, (ArenaHelper._0024seb(p) || ArenaHelper._0024Teb(p)) ? 1 : 0);
 	}
 }

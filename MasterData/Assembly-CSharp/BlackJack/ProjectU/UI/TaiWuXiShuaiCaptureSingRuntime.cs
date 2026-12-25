@@ -52,44 +52,44 @@ internal sealed class TaiWuXiShuaiCaptureSingRuntime
 
 	private readonly Dictionary<int, SingSchedule> m_schedules = new Dictionary<int, SingSchedule>();
 
-	public TaiWuXiShuaiCaptureSingRuntime(TaiWuXiShuaiCaptureSessionInfo _1, ConfigDataTaiWuXiShuaiCaptureSingInfo _1)
+	public TaiWuXiShuaiCaptureSingRuntime(TaiWuXiShuaiCaptureSessionInfo p1, ConfigDataTaiWuXiShuaiCaptureSingInfo p2)
 	{
-		m_config = _1;
-		if (_1 != null && _1.GridInfos != null)
+		m_config = p2;
+		if (p1 != null && p1.GridInfos != null)
 		{
-			System.Random random = new System.Random((int)(_1.SessionId ^ (_1.SessionId >> 32)));
-			List<TaiWuXiShuaiCaptureGridInfo> list = new List<TaiWuXiShuaiCaptureGridInfo>(_1.GridInfos);
-			Shuffle(random, list);
+			System.Random p3 = new System.Random((int)(p1.SessionId ^ (p1.SessionId >> 32)));
+			List<TaiWuXiShuaiCaptureGridInfo> list = new List<TaiWuXiShuaiCaptureGridInfo>(p1.GridInfos);
+			Shuffle(p3, list);
 			List<TaiWuXiShuaiCaptureGridInfo> list2 = list.FindAll((TaiWuXiShuaiCaptureGridInfo taiWuXiShuaiCaptureGridInfo2) => taiWuXiShuaiCaptureGridInfo2 != null && !taiWuXiShuaiCaptureGridInfo2.IsKingGrid);
-			Shuffle(random, list2);
-			int num = Mathf.Min(list2.Count, NextInclusive(random, _1?.SilentCountMin ?? 2, _1?.SilentCountMax ?? 3));
+			Shuffle(p3, list2);
+			int num = Mathf.Min(list2.Count, NextInclusive(p3, p2?.SilentCountMin ?? 2, p2?.SilentCountMax ?? 3));
 			HashSet<int> silentGridIndexes = new HashSet<int>();
 			for (int num2 = 0; num2 < num; num2++)
 			{
 				silentGridIndexes.Add(list2.get_Item(num2).GridIndex);
 			}
 			List<TaiWuXiShuaiCaptureGridInfo> list3 = list.FindAll((TaiWuXiShuaiCaptureGridInfo taiWuXiShuaiCaptureGridInfo2) => taiWuXiShuaiCaptureGridInfo2 != null && !silentGridIndexes.Contains(taiWuXiShuaiCaptureGridInfo2.GridIndex));
-			Shuffle(random, list3);
-			int num3 = Mathf.Min(list3.Count, NextInclusive(random, _1?.EarlySingerMin ?? 3, _1?.EarlySingerMax ?? 6));
+			Shuffle(p3, list3);
+			int num3 = Mathf.Min(list3.Count, NextInclusive(p3, p2?.EarlySingerMin ?? 3, p2?.EarlySingerMax ?? 6));
 			for (int num4 = 0; num4 < list3.Count; num4++)
 			{
 				TaiWuXiShuaiCaptureGridInfo taiWuXiShuaiCaptureGridInfo = list3.get_Item(num4);
-				int num5 = ((num4 >= num3) ? (_1?.LateStartTimeMinMs ?? 15000) : 0);
-				int num6 = ((num4 < num3) ? (_1?.EarlyStartTimeMaxMs ?? 7500) : (_1?.LateStartTimeMaxMs ?? 30000));
-				float num7 = (float)NextInclusive(random, num5, num6) / 1000f;
-				m_schedules.set_Item(taiWuXiShuaiCaptureGridInfo.GridIndex, BuildSchedule(random, taiWuXiShuaiCaptureGridInfo, num7));
+				int p4 = ((num4 >= num3) ? (p2?.LateStartTimeMinMs ?? 15000) : 0);
+				int p5 = ((num4 < num3) ? (p2?.EarlyStartTimeMaxMs ?? 7500) : (p2?.LateStartTimeMaxMs ?? 30000));
+				float p6 = (float)NextInclusive(p3, p4, p5) / 1000f;
+				m_schedules.set_Item(taiWuXiShuaiCaptureGridInfo.GridIndex, BuildSchedule(p3, taiWuXiShuaiCaptureGridInfo, p6));
 			}
 		}
 	}
 
-	public bool GetState(TaiWuXiShuaiCaptureGridInfo _1, float _1, float _1, out int _1, out float _1, out float _1, out float _1, out int _1)
+	public bool GetState(TaiWuXiShuaiCaptureGridInfo p1, float p2, float p3, out int p4, out float p5, out float p6, out float p7, out int p8)
 	{
-		_1 = 0;
-		_1 = 1f;
-		_1 = 0f;
-		_1 = 0f;
-		_1 = -1;
-		if (_1 == null || !m_schedules.TryGetValue(_1.GridIndex, out var value))
+		p4 = 0;
+		p5 = 1f;
+		p6 = 0f;
+		p7 = 0f;
+		p8 = -1;
+		if (p1 == null || !m_schedules.TryGetValue(p1.GridIndex, out var value))
 		{
 			return false;
 		}
@@ -98,96 +98,96 @@ internal sealed class TaiWuXiShuaiCaptureSingRuntime
 		for (int i = 0; i < value.Pulses.Count; i++)
 		{
 			SingPulse singPulse = value.Pulses.get_Item(i);
-			if (!(_1 < singPulse.StartTime) && !(_1 >= singPulse.EndTime))
+			if (!(p2 < singPulse.StartTime) && !(p2 >= singPulse.EndTime))
 			{
-				if (_1 >= num && value.ForcedLoudSegments.Add(singPulse.SegmentIndex) && singPulse.Level < num2)
+				if (p3 >= num && value.ForcedLoudSegments.Add(singPulse.SegmentIndex) && singPulse.Level < num2)
 				{
-					EnterForcedLoudState(value, i, _1, num2);
+					EnterForcedLoudState(value, i, p2, num2);
 				}
-				_1 = singPulse.Level;
-				_1 = value.Pitch;
-				_1 = value.Size;
-				_1 = singPulse.EndTime - singPulse.StartTime;
-				_1 = singPulse.Index;
+				p4 = singPulse.Level;
+				p5 = value.Pitch;
+				p6 = value.Size;
+				p7 = singPulse.EndTime - singPulse.StartTime;
+				p8 = singPulse.Index;
 				return true;
 			}
 		}
 		return false;
 	}
 
-	private void EnterForcedLoudState(SingSchedule _1, int _1, float _1, int _1)
+	private void EnterForcedLoudState(SingSchedule p1, int p2, float p3, int p4)
 	{
-		SingPulse singPulse = _1.Pulses.get_Item(_1);
+		SingPulse singPulse = p1.Pulses.get_Item(p2);
 		float num = singPulse.EndTime - singPulse.StartTime + 0.67f;
-		float num2 = _1 + num - singPulse.EndTime;
+		float num2 = p3 + num - singPulse.EndTime;
 		singPulse.Index = m_nextPulseIndex++;
-		singPulse.StartTime = _1;
-		singPulse.EndTime = _1 + num;
-		singPulse.Level = _1;
-		for (int i = _1 + 1; i < _1.Pulses.Count; i++)
+		singPulse.StartTime = p3;
+		singPulse.EndTime = p3 + num;
+		singPulse.Level = p4;
+		for (int i = p2 + 1; i < p1.Pulses.Count; i++)
 		{
-			_1.Pulses.get_Item(i).StartTime += num2;
-			_1.Pulses.get_Item(i).EndTime += num2;
+			p1.Pulses.get_Item(i).StartTime += num2;
+			p1.Pulses.get_Item(i).EndTime += num2;
 		}
 	}
 
-	private SingSchedule BuildSchedule(System.Random _1, TaiWuXiShuaiCaptureGridInfo _1, float _1)
+	private SingSchedule BuildSchedule(System.Random p1, TaiWuXiShuaiCaptureGridInfo p2, float p3)
 	{
-		int cricketSingGradeParam = TaiWuXiShuaiUIUtility.GetCricketSingGradeParam((_1.CricketInfo == null) ? 1 : _1.CricketInfo.Grade);
-		int num = NextInclusive(_1, (m_config == null) ? 1 : m_config.SegmentCountMin, (m_config == null) ? 3 : m_config.SegmentCountMax);
+		int cricketSingGradeParam = TaiWuXiShuaiUIUtility.GetCricketSingGradeParam((p2.CricketInfo == null) ? 1 : p2.CricketInfo.Grade);
+		int num = NextInclusive(p1, (m_config == null) ? 1 : m_config.SegmentCountMin, (m_config == null) ? 3 : m_config.SegmentCountMax);
 		float pitch = 1f;
 		float size = 0.5f;
-		if (TaiWuXiShuaiUIUtility.TryGetSingParams(_1.CricketInfo, out var _2, out var _3))
+		if (TaiWuXiShuaiUIUtility.TryGetSingParams(p2.CricketInfo, out var p4, out var p5))
 		{
-			pitch = TaiWuXiShuaiUIUtility.CalcTaiWuCricketCallingPitch(_2);
-			size = TaiWuXiShuaiUIUtility.CalcTaiWuCricketCallingSize(_3);
+			pitch = TaiWuXiShuaiUIUtility.CalcTaiWuCricketCallingPitch(p4);
+			size = TaiWuXiShuaiUIUtility.CalcTaiWuCricketCallingSize(p5);
 		}
 		SingSchedule singSchedule = new SingSchedule
 		{
 			Pitch = pitch,
 			Size = size
 		};
-		float num2 = _1;
+		float num2 = p3;
 		for (int i = 0; i < num; i++)
 		{
 			if (i > 0)
 			{
-				num2 += NextFloat(_1, 0.6f, 1.8f);
+				num2 += NextFloat(p1, 0.6f, 1.8f);
 			}
-			int num3 = (cricketSingGradeParam + 1) * 2;
-			int num4 = (cricketSingGradeParam + 1) * 4 - 1;
-			int num5 = NextInclusive(_1, num3, num4);
+			int p6 = (cricketSingGradeParam + 1) * 2;
+			int p7 = (cricketSingGradeParam + 1) * 4 - 1;
+			int num3 = NextInclusive(p1, p6, p7);
 			for (int j = 0; j < 12; j++)
 			{
-				if (num5 <= 0)
+				if (num3 <= 0)
 				{
 					break;
 				}
-				float num6 = NextFloat(_1, (float)cricketSingGradeParam * 0.1f + 0.67f, (float)cricketSingGradeParam * 0.1f + 1f);
-				if (num5 >= 80)
+				float num4 = NextFloat(p1, (float)cricketSingGradeParam * 0.1f + 0.67f, (float)cricketSingGradeParam * 0.1f + 1f);
+				if (num3 >= 80)
 				{
-					num6 += 0.67f;
+					num4 += 0.67f;
 				}
 				singSchedule.Pulses.Add(new SingPulse
 				{
 					Index = m_nextPulseIndex++,
 					SegmentIndex = i,
 					StartTime = num2,
-					EndTime = num2 + num6,
-					Level = Mathf.Clamp(num5, 1, 100)
+					EndTime = num2 + num4,
+					Level = Mathf.Clamp(num3, 1, 100)
 				});
-				num2 += num6;
-				num5 = GetNextLevel(_1, num5, cricketSingGradeParam);
+				num2 += num4;
+				num3 = GetNextLevel(p1, num3, cricketSingGradeParam);
 			}
 		}
 		return singSchedule;
 	}
 
-	private static int GetNextLevel(System.Random _1, int _1, int _1)
+	private static int GetNextLevel(System.Random p1, int p2, int p3)
 	{
-		int num = _1 * 2 + 10;
-		double num2 = _1.NextDouble();
-		if (_1 < 80)
+		int num = p3 * 2 + 10;
+		double num2 = p1.NextDouble();
+		if (p2 < 80)
 		{
 			if (num2 < 0.1)
 			{
@@ -195,9 +195,9 @@ internal sealed class TaiWuXiShuaiCaptureSingRuntime
 			}
 			if (!(num2 < 0.8))
 			{
-				return Mathf.Max(0, _1 - num);
+				return Mathf.Max(0, p2 - num);
 			}
-			return Mathf.Min(100, _1 + num);
+			return Mathf.Min(100, p2 + num);
 		}
 		if (num2 < 0.1)
 		{
@@ -205,45 +205,45 @@ internal sealed class TaiWuXiShuaiCaptureSingRuntime
 		}
 		if (!(num2 < 0.8))
 		{
-			return Mathf.Min(100, _1 + num);
+			return Mathf.Min(100, p2 + num);
 		}
-		return Mathf.Max(0, _1 - num);
+		return Mathf.Max(0, p2 - num);
 	}
 
-	private static void Shuffle<T>(System.Random _1, List<T> _1)
+	private static void Shuffle<T>(System.Random p1, List<T> p2)
 	{
-		for (int num = _1.Count - 1; num > 0; num--)
+		for (int num = p2.Count - 1; num > 0; num--)
 		{
-			int index = _1.Next(num + 1);
-			T value = _1.get_Item(num);
-			_1.set_Item(num, _1.get_Item(index));
-			_1.set_Item(index, value);
+			int index = p1.Next(num + 1);
+			T value = p2.get_Item(num);
+			p2.set_Item(num, p2.get_Item(index));
+			p2.set_Item(index, value);
 		}
 	}
 
-	private static int NextInclusive(System.Random _1, int _1, int _1)
+	private static int NextInclusive(System.Random p1, int p2, int p3)
 	{
-		if (_1 < _1)
+		if (p3 < p2)
 		{
-			int num = _1;
-			_1 = _1;
-			_1 = num;
+			int num = p2;
+			p2 = p3;
+			p3 = num;
 		}
-		if (_1 != _1)
+		if (p2 != p3)
 		{
-			return _1.Next(_1, _1 + 1);
+			return p1.Next(p2, p3 + 1);
 		}
-		return _1;
+		return p2;
 	}
 
-	private static float NextFloat(System.Random _1, float _1, float _1)
+	private static float NextFloat(System.Random p1, float p2, float p3)
 	{
-		if (_1 < _1)
+		if (p3 < p2)
 		{
-			float num = _1;
-			_1 = _1;
-			_1 = num;
+			float num = p2;
+			p2 = p3;
+			p3 = num;
 		}
-		return _1 + (_1 - _1) * (float)_1.NextDouble();
+		return p2 + (p3 - p2) * (float)p1.NextDouble();
 	}
 }

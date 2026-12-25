@@ -20,7 +20,7 @@ public class RankingListToggleChildItemController : MonoBehaviour
 
 	public int RankingParam { get; protected set; }
 
-	public void InitRankingListType(RankingListType _1, Action<RankingListType, int> _1)
+	public void InitRankingListType(RankingListType p1, Action<RankingListType, int> p2)
 	{
 		if (null == ToggleUI)
 		{
@@ -28,10 +28,10 @@ public class RankingListToggleChildItemController : MonoBehaviour
 			text1 = transform.Find("TextItem").GetComponent<Text>();
 			text2 = transform.Find("TextItemSelacted").GetComponent<Text>();
 		}
-		RankingListType = _1;
-		m_onSelectRankingList = _1;
-		text1.SetTextSafely(RankingListUIUtil.RankingListType2Str(_1));
-		text2.SetTextSafely(RankingListUIUtil.RankingListType2Str(_1));
+		RankingListType = p1;
+		m_onSelectRankingList = p2;
+		text1.SetTextSafely(RankingListUIUtil.RankingListType2Str(p1));
+		text2.SetTextSafely(RankingListUIUtil.RankingListType2Str(p1));
 		ToggleUI.onValueChanged.RemoveListener(OnSelectRankingListType);
 		ToggleUI.onValueChanged.AddListener(OnSelectRankingListType);
 	}
@@ -44,12 +44,12 @@ public class RankingListToggleChildItemController : MonoBehaviour
 		}
 	}
 
-	protected void OnSelectRankingListType(bool _1)
+	protected void OnSelectRankingListType(bool p1)
 	{
-		if (_1 && m_onSelectRankingList != null)
+		if (p1 && m_onSelectRankingList != null)
 		{
 			m_onSelectRankingList(RankingListType, RankingParam);
 		}
-		ToggleUI.interactable = !_1;
+		ToggleUI.interactable = !p1;
 	}
 }

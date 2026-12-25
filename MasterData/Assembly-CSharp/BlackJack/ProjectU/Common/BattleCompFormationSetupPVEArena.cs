@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompFormationSetupPVEArena : BattleCompFormationSetup4MultiPlayerPVE
 {
-	public BattleCompFormationSetupPVEArena(IBattleCompOwner _1, List<PlayerTeamBattleFormationInfo> _1, bool _1)
-		: base(_1, _1, _1)
+	public BattleCompFormationSetupPVEArena(IBattleCompOwner p1, List<PlayerTeamBattleFormationInfo> p2, bool p3)
+		: base(p1, p2, p3)
 	{
 	}
 }

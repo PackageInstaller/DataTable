@@ -45,17 +45,17 @@ public class SpriteTextFont : ScriptableObject
 		}
 	}
 
-	public bool TryGetCharactorInfo(char _1, out CharacterInfo _1)
+	public bool TryGetCharactorInfo(char p1, out CharacterInfo p2)
 	{
 		for (int i = 0; i < m_charInfos.Length; i++)
 		{
-			if (m_charInfos[i].ch == _1)
+			if (m_charInfos[i].ch == p1)
 			{
-				_1 = m_charInfos[i];
+				p2 = m_charInfos[i];
 				return true;
 			}
 		}
-		_1 = default;
+		p2 = default;
 		return false;
 	}
 }

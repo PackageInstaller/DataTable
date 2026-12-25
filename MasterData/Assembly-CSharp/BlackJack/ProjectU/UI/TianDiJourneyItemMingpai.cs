@@ -33,22 +33,22 @@ public class TianDiJourneyItemMingpai : TianDiJourneyUIDetailItemBase
 		m_clickBtn.OnClick.AddListener(OnBtnClick);
 	}
 
-	public override void UpdateView(TianDiJourneyMilestoneItem _1)
+	public override void UpdateView(TianDiJourneyMilestoneItem p1)
 	{
-		UpdateTimeText(_1, m_timeTxt);
-		TianDiJourneyMilestoneItem_Collect tianDiJourneyMilestoneItem_Collect = (m_collectData = _1 as TianDiJourneyMilestoneItem_Collect);
+		UpdateTimeText(p1, m_timeTxt);
+		TianDiJourneyMilestoneItem_Collect tianDiJourneyMilestoneItem_Collect = (m_collectData = p1 as TianDiJourneyMilestoneItem_Collect);
 		m_gotIndex.text = tianDiJourneyMilestoneItem_Collect.CollectCount.ToString();
-		if (_1.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Collect_MingPai)
+		if (p1.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Collect_MingPai)
 		{
-			ConfigDataTianDiJourneyMilestoneTypeInfo configDataTianDiJourneyMilestoneTypeInfo = ConfigDataLoader.Instance.GetConfigDataTianDiJourneyMilestoneTypeInfo((int)_1.MilestoneItemType);
-			ConfigDataNameplateInfo configDataNameplateInfo = ConfigDataLoader.Instance.GetConfigDataNameplateInfo(_1.KeyId);
+			ConfigDataTianDiJourneyMilestoneTypeInfo configDataTianDiJourneyMilestoneTypeInfo = ConfigDataLoader.Instance.GetConfigDataTianDiJourneyMilestoneTypeInfo((int)p1.MilestoneItemType);
+			ConfigDataNameplateInfo configDataNameplateInfo = ConfigDataLoader.Instance.GetConfigDataNameplateInfo(p1.KeyId);
 			if (configDataNameplateInfo == null)
 			{
-				Debug.LogError("TianDiJourneyItemMingpai petCnf is null " + _1.KeyId);
+				Debug.LogError("TianDiJourneyItemMingpai petCnf is null " + p1.KeyId);
 				return;
 			}
-			UIUtility.SetPlayerNameplate(m_nameBorderDummy, _1.KeyId);
-			m_nameText.text = string.Format(ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024MGb(configDataNameplateInfo.NameStrKey));
+			UIUtility.SetPlayerNameplate(m_nameBorderDummy, p1.KeyId);
+			m_nameText.text = string.Format(ConfigDataUtils._0024Shb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024Shb(configDataNameplateInfo.NameStrKey));
 		}
 	}
 

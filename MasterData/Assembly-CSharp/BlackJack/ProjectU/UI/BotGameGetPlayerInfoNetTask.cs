@@ -18,9 +18,9 @@ public class BotGameGetPlayerInfoNetTask : NetWorkTaskBase<BotGameGetPlayerInfoN
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public BotGameGetPlayerInfoNetTask(List<string> _1)
+	public BotGameGetPlayerInfoNetTask(List<string> p1)
 	{
-		m_userIds = _1;
+		m_userIds = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -40,12 +40,12 @@ public class BotGameGetPlayerInfoNetTask : NetWorkTaskBase<BotGameGetPlayerInfoN
 		m_playerContext.EventOnBotGamePlayerInfoGetAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, List<string> _1, List<BotGameDisplayInfo> _1, Dictionary<string, ulong> _1)
+	private void OnNetAck(int p1, List<string> p2, List<BotGameDisplayInfo> p3, Dictionary<string, ulong> p4)
 	{
-		Result = _1;
-		UserIds = _1;
-		DisplayInfos = _1;
-		UserReportIds = _1;
+		Result = p1;
+		UserIds = p2;
+		DisplayInfos = p3;
+		UserReportIds = p4;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

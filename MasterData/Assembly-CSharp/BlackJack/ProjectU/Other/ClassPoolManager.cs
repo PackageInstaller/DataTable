@@ -26,27 +26,27 @@ public class ClassPoolManager : Singleton<ClassPoolManager>
 		return GetPool(typeof(T)).Fetch() as T;
 	}
 
-	public object Fetch(Type _1)
+	public object Fetch(Type p1)
 	{
-		return GetPool(_1).Fetch();
+		return GetPool(p1).Fetch();
 	}
 
-	public void Release(object _1, bool _1)
+	public void Release(object p1, bool p2)
 	{
-		GetPool(_1.GetType()).Release(_1, _1);
+		GetPool(p1.GetType()).Release(p1, p2);
 	}
 
-	public void ReleaseCollection(IEnumerable _1, bool _1)
+	public void ReleaseCollection(IEnumerable p1, bool p2)
 	{
 		ClassPool classPool = null;
-		foreach (object item in _1)
+		foreach (object item in p1)
 		{
 			Type type = item.GetType();
 			if (classPool == null || classPool.classType != type)
 			{
 				classPool = GetPool(item.GetType());
 			}
-			classPool.Release(item, _1);
+			classPool.Release(item, p2);
 		}
 	}
 
@@ -58,43 +58,43 @@ public class ClassPoolManager : Singleton<ClassPoolManager>
 		}
 	}
 
-	public void SetCapacity(Type _1, int _1)
+	public void SetCapacity(Type p1, int p2)
 	{
-		GetPool(_1).capacity = _1;
+		GetPool(p1).capacity = p2;
 	}
 
-	public void RegisterOnFetch(Type _1, ClassPool.DelegateObject _1)
+	public void RegisterOnFetch(Type p1, ClassPool.DelegateObject p2)
 	{
-		GetPool(_1).actionOnFetch += _1;
+		GetPool(p1).actionOnFetch += p2;
 	}
 
-	public void UnregisterOnFetch(Type _1, ClassPool.DelegateObject _1)
+	public void UnregisterOnFetch(Type p1, ClassPool.DelegateObject p2)
 	{
-		GetPool(_1).actionOnFetch -= _1;
+		GetPool(p1).actionOnFetch -= p2;
 	}
 
-	public void RegisterOnRelease(Type _1, ClassPool.DelegateObject _1)
+	public void RegisterOnRelease(Type p1, ClassPool.DelegateObject p2)
 	{
-		GetPool(_1).actionOnRelease += _1;
+		GetPool(p1).actionOnRelease += p2;
 	}
 
-	public void UnregisterOnRelease(Type _1, ClassPool.DelegateObject _1)
+	public void UnregisterOnRelease(Type p1, ClassPool.DelegateObject p2)
 	{
-		GetPool(_1).actionOnRelease -= _1;
+		GetPool(p1).actionOnRelease -= p2;
 	}
 
-	private ClassPool GetPool(Type _1)
+	private ClassPool GetPool(Type p1)
 	{
 		ClassPool value = null;
-		if (!m_poolMap.TryGetValue(_1, out value))
+		if (!m_poolMap.TryGetValue(p1, out value))
 		{
-			value = new ClassPool(_1);
-			m_poolMap.Add(_1, value);
+			value = new ClassPool(p1);
+			m_poolMap.Add(p1, value);
 		}
 		return value;
 	}
 
-	private void OnTick(float _1)
+	private void OnTick(float p1)
 	{
 		foreach (KeyValuePair<Type, ClassPool> item in m_poolMap)
 		{

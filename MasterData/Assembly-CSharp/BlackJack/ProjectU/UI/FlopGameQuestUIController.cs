@@ -66,9 +66,9 @@ public class FlopGameQuestUIController : UIControllerBase
 	[AutoBind("./Root/RightGroup/DetailInformation/FinishAchievementGroup/LayoutGroup/Label1", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_label1;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close"));
 	}
 
 	public void UpdatePanel()

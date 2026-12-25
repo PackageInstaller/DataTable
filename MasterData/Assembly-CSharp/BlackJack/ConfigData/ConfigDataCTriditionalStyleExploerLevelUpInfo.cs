@@ -78,13 +78,13 @@ public sealed class ConfigDataCTriditionalStyleExploerLevelUpInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCTriditionalStyleExploerLevelUpInfo(ConfigDataCTriditionalStyleExploerLevelUpInfo _1)
+	public ConfigDataCTriditionalStyleExploerLevelUpInfo(ConfigDataCTriditionalStyleExploerLevelUpInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Exp_ = _1.Exp_;
-		ExtraKillScorePercent_ = _1.ExtraKillScorePercent_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Exp_ = p1.Exp_;
+		ExtraKillScorePercent_ = p1.ExtraKillScorePercent_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ConfigDataCTriditionalStyleExploerLevelUpInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCTriditionalStyleExploerLevelUpInfo);
+		return Equals(p1 as ConfigDataCTriditionalStyleExploerLevelUpInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCTriditionalStyleExploerLevelUpInfo _1)
+	public bool Equals(ConfigDataCTriditionalStyleExploerLevelUpInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Exp != _1.Exp)
+		if (Exp != p1.Exp)
 		{
 			return false;
 		}
-		if (ExtraKillScorePercent != _1.ExtraKillScorePercent)
+		if (ExtraKillScorePercent != p1.ExtraKillScorePercent)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ConfigDataCTriditionalStyleExploerLevelUpInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Exp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Exp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Exp);
 		}
 		if (ExtraKillScorePercent != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ExtraKillScorePercent);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ExtraKillScorePercent);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ConfigDataCTriditionalStyleExploerLevelUpInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCTriditionalStyleExploerLevelUpInfo _1)
+	public void MergeFrom(ConfigDataCTriditionalStyleExploerLevelUpInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Exp != 0)
+			if (p1.Exp != 0)
 			{
-				Exp = _1.Exp;
+				Exp = p1.Exp;
 			}
-			if (_1.ExtraKillScorePercent != 0)
+			if (p1.ExtraKillScorePercent != 0)
 			{
-				ExtraKillScorePercent = _1.ExtraKillScorePercent;
+				ExtraKillScorePercent = p1.ExtraKillScorePercent;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Exp = _1.ReadInt32();
+				Exp = p1.ReadInt32();
 				break;
 			case 32u:
-				ExtraKillScorePercent = _1.ReadInt32();
+				ExtraKillScorePercent = p1.ReadInt32();
 				break;
 			}
 		}

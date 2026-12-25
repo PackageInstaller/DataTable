@@ -4,31 +4,31 @@ namespace BlackJack.ProjectU.Common;
 
 public class CharacterBigStarStepPropertiesProvider : CommonPropertiesProvider
 {
-	private readonly int _0024zw;
+	private readonly int _0024PW;
 
-	private CharacterStargazingStepInfo _0024Zw;
+	private CharacterStargazingStepInfo _0024qW;
 
-	private int _0024aW;
+	private int _0024QW;
 
-	public CharacterBigStarStepPropertiesProvider(int _1, CharacterStargazingStepInfo _1, int _1)
+	public CharacterBigStarStepPropertiesProvider(int p1, CharacterStargazingStepInfo p2, int p3)
 	{
-		_0024zw = _1;
-		_0024Zw = _1;
-		_0024aW = _1;
+		_0024PW = p1;
+		_0024qW = p2;
+		_0024QW = p3;
 	}
 
-	public void _0024MAb()
+	public void _0024Rbb()
 	{
-		_0024rbb();
-		if (_0024Zw != null)
+		_0024wBb();
+		if (_0024qW != null)
 		{
-			int stepId = _0024Zw.StepId;
-			int level = _0024Zw.Level;
+			int stepId = _0024qW.StepId;
+			int level = _0024qW.Level;
 			if (level > 0)
 			{
 				foreach (CommonPropertyInfo property in ConfigDataLoader.Instance.GetCharacterStargazingLevelInfo(stepId, level).Properties)
 				{
-					_0024Pbb(new CommonPropertyInfo
+					_0024UBb(new CommonPropertyInfo
 					{
 						Id = property.Id,
 						Value = property.Value
@@ -36,17 +36,17 @@ public class CharacterBigStarStepPropertiesProvider : CommonPropertiesProvider
 				}
 			}
 		}
-		if (_0024aW > 0)
+		if (_0024QW > 0)
 		{
-			foreach (ConfigDataStarStepTemplateInfo item in ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(_0024zw).StarLevelTemplateInfo)
+			foreach (ConfigDataStarStepTemplateInfo item in ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(_0024PW).StarLevelTemplateInfo)
 			{
-				if (_0024aW < item.Level)
+				if (_0024QW < item.Level)
 				{
 					continue;
 				}
 				foreach (CommonPropertyInfo property2 in item.Properties)
 				{
-					_0024Pbb(new CommonPropertyInfo
+					_0024UBb(new CommonPropertyInfo
 					{
 						Id = property2.Id,
 						Value = property2.Value
@@ -54,37 +54,37 @@ public class CharacterBigStarStepPropertiesProvider : CommonPropertiesProvider
 				}
 			}
 		}
-		_0024pbb();
+		_0024uBb();
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 		}
 	}
 
-	public void _0024nAb(CharacterStargazingStepInfo _1)
+	public void _0024sbb(CharacterStargazingStepInfo p1)
 	{
-		_0024Zw = _1;
+		_0024qW = p1;
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 		}
-		_0024MAb();
+		_0024Rbb();
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 		}
 	}
 
-	public void _0024NAb(int _1)
+	public void _0024Sbb(int p1)
 	{
-		if (_0024aW != _1)
+		if (_0024QW != p1)
 		{
-			_0024aW = _1;
+			_0024QW = p1;
 			if (EventOnPropertiesGroupDirty != null)
 			{
 				EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 			}
-			_0024MAb();
+			_0024Rbb();
 			if (EventOnPropertiesGroupDirty != null)
 			{
 				EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);

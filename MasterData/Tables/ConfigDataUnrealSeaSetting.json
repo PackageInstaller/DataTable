@@ -678,6 +678,8 @@
     "ID": 61,
     "VideoEnd": 306511,
     "ActivityType": "OperationalActivityType_UnrealSea",
+    "Scene": "266802",
+    "BGM": "BGM_Theme_QianQiuYiNuo_BanZou",
     "ActivityID": 266801,
     "StartID": 6101,
     "EndID": 6112,
@@ -685,6 +687,7 @@
     "RewardEndID": 6105,
     "StoreID": 163,
     "UI": "UnrealSeaUI_SanGuoXHCM",
+    "PrefabResPath": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/SanGuoOB68Prefab_ABS/SanGuoMainOB68UIPrefab.prefab",
     "NameStrKey": "ST:258981"
   },
   {
@@ -822,5 +825,32 @@
     "StartID": 7701,
     "EndID": 7708,
     "NameStrKey": "ST:167178"
+  },
+  {
+    "ID": 78,
+    "VideoEnd": 306511,
+    "ActivityType": "OperationalActivityType_UnrealSea",
+    "Scene": "267530",
+    "BGM": "BGM_Theme_QianQiuYiNuo_BanZou",
+    "ActivityID": 267524,
+    "StartID": 7801,
+    "EndID": 7812,
+    "RewardStartID": 7801,
+    "RewardEndID": 7807,
+    "StoreID": 180,
+    "UI": "UnrealSeaUI_SanGuoXHCM",
+    "PrefabResPath": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/OB75SanGuoPrefab_ABS/OB75SanGuoMainUIPrefab.prefab",
+    "NameStrKey": "ST:274788"
+  },
+  {
+    "ID": 79,
+    "Video": 300248,
+    "ActivityType": "OperationalActivityType_UnrealSea",
+    "ActivityID": 267519,
+    "StartID": 7901,
+    "EndID": 7909,
+    "StoreID": 181,
+    "UI": "UnrealSeaUI_CTriditionalStyle",
+    "NameStrKey": "ST:237805"
   }
 ]

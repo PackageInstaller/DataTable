@@ -197,20 +197,20 @@ public sealed class ConfigDataMusicalNoteSoundEffectVO : IMessage<ConfigDataMusi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMusicalNoteSoundEffectVO(ConfigDataMusicalNoteSoundEffectVO _1)
+	public ConfigDataMusicalNoteSoundEffectVO(ConfigDataMusicalNoteSoundEffectVO p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Left_ = _1.Left_;
-		Right_ = _1.Right_;
-		Pair_ = _1.Pair_;
-		ComboLeft_ = _1.ComboLeft_;
-		ComboRight_ = _1.ComboRight_;
-		LeftLongDown_ = _1.LeftLongDown_;
-		LeftLongUp_ = _1.LeftLongUp_;
-		RightLongDown_ = _1.RightLongDown_;
-		RightLongUp_ = _1.RightLongUp_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Left_ = p1.Left_;
+		Right_ = p1.Right_;
+		Pair_ = p1.Pair_;
+		ComboLeft_ = p1.ComboLeft_;
+		ComboRight_ = p1.ComboRight_;
+		LeftLongDown_ = p1.LeftLongDown_;
+		LeftLongUp_ = p1.LeftLongUp_;
+		RightLongDown_ = p1.RightLongDown_;
+		RightLongUp_ = p1.RightLongUp_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -220,63 +220,63 @@ public sealed class ConfigDataMusicalNoteSoundEffectVO : IMessage<ConfigDataMusi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMusicalNoteSoundEffectVO);
+		return Equals(p1 as ConfigDataMusicalNoteSoundEffectVO);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMusicalNoteSoundEffectVO _1)
+	public bool Equals(ConfigDataMusicalNoteSoundEffectVO p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Left != _1.Left)
+		if (Left != p1.Left)
 		{
 			return false;
 		}
-		if (Right != _1.Right)
+		if (Right != p1.Right)
 		{
 			return false;
 		}
-		if (Pair != _1.Pair)
+		if (Pair != p1.Pair)
 		{
 			return false;
 		}
-		if (ComboLeft != _1.ComboLeft)
+		if (ComboLeft != p1.ComboLeft)
 		{
 			return false;
 		}
-		if (ComboRight != _1.ComboRight)
+		if (ComboRight != p1.ComboRight)
 		{
 			return false;
 		}
-		if (LeftLongDown != _1.LeftLongDown)
+		if (LeftLongDown != p1.LeftLongDown)
 		{
 			return false;
 		}
-		if (LeftLongUp != _1.LeftLongUp)
+		if (LeftLongUp != p1.LeftLongUp)
 		{
 			return false;
 		}
-		if (RightLongDown != _1.RightLongDown)
+		if (RightLongDown != p1.RightLongDown)
 		{
 			return false;
 		}
-		if (RightLongUp != _1.RightLongUp)
+		if (RightLongUp != p1.RightLongUp)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -337,61 +337,61 @@ public sealed class ConfigDataMusicalNoteSoundEffectVO : IMessage<ConfigDataMusi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Left.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Left);
+			p1.WriteRawTag(26);
+			p1.WriteString(Left);
 		}
 		if (Right.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Right);
+			p1.WriteRawTag(34);
+			p1.WriteString(Right);
 		}
 		if (Pair.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Pair);
+			p1.WriteRawTag(42);
+			p1.WriteString(Pair);
 		}
 		if (ComboLeft.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(ComboLeft);
+			p1.WriteRawTag(50);
+			p1.WriteString(ComboLeft);
 		}
 		if (ComboRight.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(ComboRight);
+			p1.WriteRawTag(58);
+			p1.WriteString(ComboRight);
 		}
 		if (LeftLongDown.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(LeftLongDown);
+			p1.WriteRawTag(66);
+			p1.WriteString(LeftLongDown);
 		}
 		if (LeftLongUp.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(LeftLongUp);
+			p1.WriteRawTag(74);
+			p1.WriteString(LeftLongUp);
 		}
 		if (RightLongDown.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(RightLongDown);
+			p1.WriteRawTag(82);
+			p1.WriteString(RightLongDown);
 		}
 		if (RightLongUp.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(RightLongUp);
+			p1.WriteRawTag(90);
+			p1.WriteString(RightLongUp);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -447,94 +447,94 @@ public sealed class ConfigDataMusicalNoteSoundEffectVO : IMessage<ConfigDataMusi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMusicalNoteSoundEffectVO _1)
+	public void MergeFrom(ConfigDataMusicalNoteSoundEffectVO p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Left.Length != 0)
+			if (p1.Left.Length != 0)
 			{
-				Left = _1.Left;
+				Left = p1.Left;
 			}
-			if (_1.Right.Length != 0)
+			if (p1.Right.Length != 0)
 			{
-				Right = _1.Right;
+				Right = p1.Right;
 			}
-			if (_1.Pair.Length != 0)
+			if (p1.Pair.Length != 0)
 			{
-				Pair = _1.Pair;
+				Pair = p1.Pair;
 			}
-			if (_1.ComboLeft.Length != 0)
+			if (p1.ComboLeft.Length != 0)
 			{
-				ComboLeft = _1.ComboLeft;
+				ComboLeft = p1.ComboLeft;
 			}
-			if (_1.ComboRight.Length != 0)
+			if (p1.ComboRight.Length != 0)
 			{
-				ComboRight = _1.ComboRight;
+				ComboRight = p1.ComboRight;
 			}
-			if (_1.LeftLongDown.Length != 0)
+			if (p1.LeftLongDown.Length != 0)
 			{
-				LeftLongDown = _1.LeftLongDown;
+				LeftLongDown = p1.LeftLongDown;
 			}
-			if (_1.LeftLongUp.Length != 0)
+			if (p1.LeftLongUp.Length != 0)
 			{
-				LeftLongUp = _1.LeftLongUp;
+				LeftLongUp = p1.LeftLongUp;
 			}
-			if (_1.RightLongDown.Length != 0)
+			if (p1.RightLongDown.Length != 0)
 			{
-				RightLongDown = _1.RightLongDown;
+				RightLongDown = p1.RightLongDown;
 			}
-			if (_1.RightLongUp.Length != 0)
+			if (p1.RightLongUp.Length != 0)
 			{
-				RightLongUp = _1.RightLongUp;
+				RightLongUp = p1.RightLongUp;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Left = string.Intern(_1.ReadString());
+				Left = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				Right = string.Intern(_1.ReadString());
+				Right = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				Pair = string.Intern(_1.ReadString());
+				Pair = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				ComboLeft = string.Intern(_1.ReadString());
+				ComboLeft = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				ComboRight = string.Intern(_1.ReadString());
+				ComboRight = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				LeftLongDown = string.Intern(_1.ReadString());
+				LeftLongDown = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				LeftLongUp = string.Intern(_1.ReadString());
+				LeftLongUp = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				RightLongDown = string.Intern(_1.ReadString());
+				RightLongDown = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				RightLongUp = string.Intern(_1.ReadString());
+				RightLongUp = string.Intern(p1.ReadString());
 				break;
 			}
 		}

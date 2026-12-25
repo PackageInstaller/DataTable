@@ -2,18 +2,18 @@ namespace BlackJack.ProjectU.Common.Components.Base.WayPoint;
 
 public class DependEventDecorate : EventDecorateBase
 {
-	public DependEventDecorate(IPointEvent _1)
-		: base(_1)
+	public DependEventDecorate(IPointEvent p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024jME(out int _1, int _1 = 0)
+	public override bool _0024AoE(out int p1, int p2 = 0)
 	{
-		if (!base._0024jME(out _1, _1))
+		if (!base._0024AoE(out p1, p2))
 		{
 			return false;
 		}
-		IPointEvent pointEvent = _0024NME()._0024IME()._0024Iqe(m_logicData.DependEvent);
+		IPointEvent pointEvent = _0024foE()._0024aoE()._0024Xre(m_logicData.DependEvent);
 		if (pointEvent == null)
 		{
 			return true;
@@ -22,14 +22,14 @@ public class DependEventDecorate : EventDecorateBase
 		{
 			return true;
 		}
-		TimesLimitEventDecorate timesLimitEventDecorate = eventDecorateBase._0024oME<TimesLimitEventDecorate>();
-		if (timesLimitEventDecorate != null && timesLimitEventDecorate._0024swc())
+		TimesLimitEventDecorate timesLimitEventDecorate = eventDecorateBase._0024FoE<TimesLimitEventDecorate>();
+		if (timesLimitEventDecorate != null && timesLimitEventDecorate._0024nxc())
 		{
-			_1 = 3120;
+			p1 = 3120;
 			return false;
 		}
-		OptionEventDecorate optionEventDecorate = eventDecorateBase._0024oME<OptionEventDecorate>();
-		if (optionEventDecorate != null && optionEventDecorate._0024owc())
+		OptionEventDecorate optionEventDecorate = eventDecorateBase._0024FoE<OptionEventDecorate>();
+		if (optionEventDecorate != null && optionEventDecorate._0024jxc())
 		{
 			return false;
 		}

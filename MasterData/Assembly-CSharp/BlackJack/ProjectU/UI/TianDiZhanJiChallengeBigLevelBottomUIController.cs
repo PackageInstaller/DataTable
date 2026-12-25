@@ -100,11 +100,11 @@ public class TianDiZhanJiChallengeBigLevelBottomUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_levelItem.SetActiveSafely(_1: false);
+		m_levelItem.SetActiveSafely(p2: false);
 		m_levelItemPool.Setup(m_levelItem, m_levelGroup);
-		m_affixItem.SetActiveSafely(_1: false);
+		m_affixItem.SetActiveSafely(p2: false);
 		m_affixItemPool.Setup(m_affixItem, m_affixGroup);
-		m_affixDescItem.SetActiveSafely(_1: false);
+		m_affixDescItem.SetActiveSafely(p2: false);
 		m_affixDescItemPool.Setup(m_affixDescItem, m_affixDescGroup);
 		m_levelDescUICtrl = GameObjectUtility.AddControllerToGameObject<TianDiZhanJiChallengeLevelDescUIController>(m_levelDescGroup);
 		m_recordScoreUICtrl = GameObjectUtility.AddControllerToGameObject<TianDiZhanJiChallengeRecordScoreUIController>(m_scoreGroup);
@@ -131,14 +131,14 @@ public class TianDiZhanJiChallengeBigLevelBottomUIController : UIControllerBase
 		UpdateTotalScore();
 	}
 
-	public void Refresh4SelectNewLevel(int _1, int _1)
+	public void Refresh4SelectNewLevel(int p1, int p2)
 	{
 		m_mode = Mode.Detail;
 		UpdateView4ModeChange();
 		m_affixIdList.Clear();
-		m_levelId = _1;
-		m_level = _1;
-		ConfigDataTianDiZhanJiChallengeLevelInfo configDataTianDiZhanJiChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiChallengeLevelInfo(_1);
+		m_levelId = p1;
+		m_level = p2;
+		ConfigDataTianDiZhanJiChallengeLevelInfo configDataTianDiZhanJiChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiChallengeLevelInfo(p1);
 		UpdateLevelOption(configDataTianDiZhanJiChallengeLevelInfo);
 		UpdateAffixOption(configDataTianDiZhanJiChallengeLevelInfo);
 		UpdateSelectedAffix();
@@ -149,57 +149,57 @@ public class TianDiZhanJiChallengeBigLevelBottomUIController : UIControllerBase
 		(m_affixDescGroup.transform as RectTransform).SetAnchoredPositionY(0f);
 	}
 
-	public void SelectLevel(int _1)
+	public void SelectLevel(int p1)
 	{
-		if (_1 != m_level)
+		if (p1 != m_level)
 		{
-			m_level = _1;
+			m_level = p1;
 			UpdateSelectedLevel();
 			UpdateLevelDesc();
 			UpdateTotalScore();
 		}
 	}
 
-	public void SelectAffix(int _1)
+	public void SelectAffix(int p1)
 	{
-		if (!m_affixIdList.Contains(_1))
+		if (!m_affixIdList.Contains(p1))
 		{
-			m_affixIdList.Add(_1);
+			m_affixIdList.Add(p1);
 			UpdateAffixDesc();
 			UpdateSelectedAffix();
 			UpdateTotalScore();
 		}
 	}
 
-	public void UnselectAffix(int _1)
+	public void UnselectAffix(int p1)
 	{
-		if (m_affixIdList.Contains(_1))
+		if (m_affixIdList.Contains(p1))
 		{
-			m_affixIdList.Remove(_1);
+			m_affixIdList.Remove(p1);
 			UpdateAffixDesc();
 			UpdateSelectedAffix();
 			UpdateTotalScore();
 		}
 	}
 
-	public void SetSelectedAffix(IEnumerable<int> _1)
+	public void SetSelectedAffix(IEnumerable<int> p1)
 	{
 		m_affixIdList.Clear();
-		m_affixIdList.AddRange(_1);
+		m_affixIdList.AddRange(p1);
 		UpdateAffixDesc();
 		UpdateSelectedAffix();
 		UpdateTotalScore();
 	}
 
-	private void UpdateLevelOption(ConfigDataTianDiZhanJiChallengeLevelInfo _1)
+	private void UpdateLevelOption(ConfigDataTianDiZhanJiChallengeLevelInfo p1)
 	{
 		m_levelItemList.Clear();
 		m_levelItemPool.Deactive();
-		foreach (IntPair item in _1.Battle)
+		foreach (IntPair item in p1.Battle)
 		{
 			int key = item.Key;
-			TianDiZhanJiChallengeLevelItemUIController tianDiZhanJiChallengeLevelItemUIController = m_levelItemPool.Allocate(out var _2);
-			if (_2)
+			TianDiZhanJiChallengeLevelItemUIController tianDiZhanJiChallengeLevelItemUIController = m_levelItemPool.Allocate(out var p2);
+			if (p2)
 			{
 				tianDiZhanJiChallengeLevelItemUIController.SetButtonClickListener("m_selectBtn", OnClickLevel);
 			}
@@ -218,7 +218,7 @@ public class TianDiZhanJiChallengeBigLevelBottomUIController : UIControllerBase
 		}
 		else if (m_mode == Mode.Record)
 		{
-			num = GameStaticVar.gamePlayer._0024WBe(m_levelId).BattleSceneLevel;
+			num = GameStaticVar.gamePlayer._0024YCe(m_levelId).BattleSceneLevel;
 		}
 		foreach (TianDiZhanJiChallengeLevelItemUIController levelItem in m_levelItemList)
 		{
@@ -231,14 +231,14 @@ public class TianDiZhanJiChallengeBigLevelBottomUIController : UIControllerBase
 		m_levelDescUICtrl.RefreshView(m_level);
 	}
 
-	private void UpdateAffixOption(ConfigDataTianDiZhanJiChallengeLevelInfo _1)
+	private void UpdateAffixOption(ConfigDataTianDiZhanJiChallengeLevelInfo p1)
 	{
 		m_affixItemList.Clear();
 		m_affixItemPool.Deactive();
-		foreach (int item in _1.AffixIdPool)
+		foreach (int item in p1.AffixIdPool)
 		{
-			TianDiZhanJiChallengeAffixItemUIController tianDiZhanJiChallengeAffixItemUIController = m_affixItemPool.Allocate(out var _2);
-			if (_2)
+			TianDiZhanJiChallengeAffixItemUIController tianDiZhanJiChallengeAffixItemUIController = m_affixItemPool.Allocate(out var p2);
+			if (p2)
 			{
 				tianDiZhanJiChallengeAffixItemUIController.SetButtonClickListener("m_selectBtn", OnClickAffix);
 			}
@@ -257,7 +257,7 @@ public class TianDiZhanJiChallengeBigLevelBottomUIController : UIControllerBase
 		}
 		else if (m_mode == Mode.Record)
 		{
-			list = GameStaticVar.gamePlayer._0024WBe(m_levelId).AffixIds;
+			list = GameStaticVar.gamePlayer._0024YCe(m_levelId).AffixIds;
 		}
 		if (list == null)
 		{
@@ -281,8 +281,8 @@ public class TianDiZhanJiChallengeBigLevelBottomUIController : UIControllerBase
 
 	private void UpdateRecordPanel()
 	{
-		TianDiZhanJiChallengeLevelInfo tianDiZhanJiChallengeLevelInfo = GameStaticVar.gamePlayer._0024WBe(m_levelId);
-		m_recordScoreUICtrl.RefreshView(tianDiZhanJiChallengeLevelInfo);
+		TianDiZhanJiChallengeLevelInfo p = GameStaticVar.gamePlayer._0024YCe(m_levelId);
+		m_recordScoreUICtrl.RefreshView(p);
 	}
 
 	private void UpdateView4ModeChange()
@@ -313,17 +313,17 @@ public class TianDiZhanJiChallengeBigLevelBottomUIController : UIControllerBase
 				return;
 			}
 			int num2 = 0;
-			foreach (int affixId2 in GameStaticVar.gamePlayer._0024WBe(m_levelId).AffixIds)
+			foreach (int affixId2 in GameStaticVar.gamePlayer._0024YCe(m_levelId).AffixIds)
 			{
 				num2 += ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiAffixScoreInfo(affixId2).ScoreMulti / 100;
 			}
-			int battleSceneLevel = GameStaticVar.gamePlayer._0024WBe(m_levelId).BattleSceneLevel;
+			int battleSceneLevel = GameStaticVar.gamePlayer._0024YCe(m_levelId).BattleSceneLevel;
 			num2 += ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiLevelScoreInfo(battleSceneLevel).ScoreMulti / 100;
 			m_totalScoreText.text = $"+{num2}%";
 		}
 	}
 
-	private void OnClickDetailTab(UIControllerBase _1)
+	private void OnClickDetailTab(UIControllerBase p1)
 	{
 		if (EventOnClickDetailTab != null)
 		{
@@ -331,7 +331,7 @@ public class TianDiZhanJiChallengeBigLevelBottomUIController : UIControllerBase
 		}
 	}
 
-	private void OnClickRecordTab(UIControllerBase _1)
+	private void OnClickRecordTab(UIControllerBase p1)
 	{
 		if (EventOnClickRecordTab != null)
 		{
@@ -339,11 +339,11 @@ public class TianDiZhanJiChallengeBigLevelBottomUIController : UIControllerBase
 		}
 	}
 
-	private void OnClickLevel(UIControllerBase _1)
+	private void OnClickLevel(UIControllerBase p1)
 	{
 		if (m_mode != Mode.Record)
 		{
-			TianDiZhanJiChallengeLevelItemUIController tianDiZhanJiChallengeLevelItemUIController = _1 as TianDiZhanJiChallengeLevelItemUIController;
+			TianDiZhanJiChallengeLevelItemUIController tianDiZhanJiChallengeLevelItemUIController = p1 as TianDiZhanJiChallengeLevelItemUIController;
 			if (EventOnClickLevel != null)
 			{
 				EventOnClickLevel(tianDiZhanJiChallengeLevelItemUIController.GetLevel());
@@ -351,11 +351,11 @@ public class TianDiZhanJiChallengeBigLevelBottomUIController : UIControllerBase
 		}
 	}
 
-	private void OnClickAffix(UIControllerBase _1)
+	private void OnClickAffix(UIControllerBase p1)
 	{
 		if (m_mode != Mode.Record)
 		{
-			TianDiZhanJiChallengeAffixItemUIController tianDiZhanJiChallengeAffixItemUIController = _1 as TianDiZhanJiChallengeAffixItemUIController;
+			TianDiZhanJiChallengeAffixItemUIController tianDiZhanJiChallengeAffixItemUIController = p1 as TianDiZhanJiChallengeAffixItemUIController;
 			if (EventOnClickAffix != null)
 			{
 				EventOnClickAffix(tianDiZhanJiChallengeAffixItemUIController.GetAffixId());

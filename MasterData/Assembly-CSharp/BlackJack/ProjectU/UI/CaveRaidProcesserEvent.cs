@@ -39,11 +39,11 @@ public class CaveRaidProcesserEvent : CaveRaidProcesserNode
 
 	protected CaveRaidEventNodeInfo m_nodeInfo;
 
-	private int selectedIndex => (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Kyd().NodeSelectIndex;
+	private int selectedIndex => (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Mzd().NodeSelectIndex;
 
-	public override void SetNodeInfo(CaveRaidNodeInfo _1)
+	public override void SetNodeInfo(CaveRaidNodeInfo p1)
 	{
-		m_nodeInfo = _1 as CaveRaidEventNodeInfo;
+		m_nodeInfo = p1 as CaveRaidEventNodeInfo;
 	}
 
 	protected override void OnStart()
@@ -51,19 +51,19 @@ public class CaveRaidProcesserEvent : CaveRaidProcesserNode
 		SetState(EState.Move1);
 	}
 
-	private void SetState(EState _1)
+	private void SetState(EState p1)
 	{
-		m_curState = _1;
-		switch (_1)
+		m_curState = p1;
+		switch (p1)
 		{
 		case EState.Move1:
 		{
 			float pos = sceneTask.GetPos();
-			float num2 = pos + 7f;
+			float num = pos + 7f;
 			bool flag = nodeIndex == 0;
-			sceneTask.ShowDoor(num2);
-			uiTask.AddSliderNode(nodeIndex, pos, num2, 0f, 0.5f);
-			sceneTask.ActorMove(num2, !flag, () =>
+			sceneTask.ShowDoor(num);
+			uiTask.AddSliderNode(nodeIndex, pos, num, 0f, 0.5f);
+			sceneTask.ActorMove(num, !flag, () =>
 			{
 				SetState(EState.Select);
 			}, isSkipping);
@@ -85,18 +85,18 @@ public class CaveRaidProcesserEvent : CaveRaidProcesserNode
 			m_selctedEventInfo = m_nodeInfo.eventList.GetValueSafely(selectedIndex);
 			if (isSkipping)
 			{
-				sceneTask.ActorExit(null, _1: true);
+				sceneTask.ActorExit(null, p2: true);
 				SetState(EState.Enter);
 				break;
 			}
 			sceneTask.ActorExit(() =>
 			{
-				Action action = () =>
+				Action p4 = () =>
 				{
 					SetState(EState.Enter);
 					AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_QianNianZhiYou");
 				};
-				LoadingUITask.StartLoadingUITask(LoadingType.Black, action);
+				LoadingUITask.StartLoadingUITask(LoadingType.Black, p4);
 			});
 			break;
 		case EState.Enter:
@@ -104,7 +104,7 @@ public class CaveRaidProcesserEvent : CaveRaidProcesserNode
 			CreateSceneObj();
 			if (isSkipping)
 			{
-				sceneTask.ActorEnter(null, _1: true);
+				sceneTask.ActorEnter(null, p2: true);
 				SetState(EState.Move2);
 				break;
 			}
@@ -120,9 +120,9 @@ public class CaveRaidProcesserEvent : CaveRaidProcesserNode
 		case EState.Move2:
 		{
 			float pos2 = sceneTask.GetPos();
-			float num3 = pos2 + 7f;
-			uiTask.AddSliderNode(nodeIndex, pos2, num3, 0.5f, 1f);
-			sceneTask.ActorMove(num3, _1: true, () =>
+			float num2 = pos2 + 7f;
+			uiTask.AddSliderNode(nodeIndex, pos2, num2, 0.5f, 1f);
+			sceneTask.ActorMove(num2, p2: true, () =>
 			{
 				SetState(EState.ShowEventBtn);
 			}, isSkipping);
@@ -132,12 +132,12 @@ public class CaveRaidProcesserEvent : CaveRaidProcesserNode
 		{
 			uiTask.SetSliderItemState(nodeIndex, CaveRaidSliderItemUIController.EState.Arrived);
 			StopSkip();
-			Vector3 vector = Vector3.zero;
+			Vector3 p3 = Vector3.zero;
 			if (sceneObj != null)
 			{
-				vector = sceneObj.transform.position + Vector3.up * sceneObjConfig.Height;
+				p3 = sceneObj.transform.position + Vector3.up * sceneObjConfig.Height;
 			}
-			uiTask.ShowEventBtn(vector);
+			uiTask.ShowEventBtn(p3);
 			break;
 		}
 		case EState.Handle:
@@ -157,8 +157,8 @@ public class CaveRaidProcesserEvent : CaveRaidProcesserNode
 			break;
 		case EState.Move3:
 		{
-			float num = sceneTask.GetPos() + 2f;
-			sceneTask.ActorMove(num, _1: true, () =>
+			float p2 = sceneTask.GetPos() + 2f;
+			sceneTask.ActorMove(p2, p2: true, () =>
 			{
 				SetState(EState.Pick);
 			}, isSkipping);
@@ -173,7 +173,7 @@ public class CaveRaidProcesserEvent : CaveRaidProcesserNode
 					{
 						sceneTask.ClearSceneObj();
 					}
-					Singleton<EventManager>.Instance._0024vNb(EventID.CaveRaid_RefreshItemList);
+					Singleton<EventManager>.Instance._0024bOb(EventID.CaveRaid_RefreshItemList);
 					sceneTask.ActorPickUp(End);
 				});
 			});
@@ -181,7 +181,7 @@ public class CaveRaidProcesserEvent : CaveRaidProcesserNode
 		}
 	}
 
-	protected override void OnContinue(object _1)
+	protected override void OnContinue(object p1)
 	{
 		if (m_curState == EState.Select)
 		{
@@ -193,9 +193,9 @@ public class CaveRaidProcesserEvent : CaveRaidProcesserNode
 		}
 		else if (m_curState == EState.HandleLottery || m_curState == EState.HandlePray || m_curState == EState.HandleShop)
 		{
-			if (_1 is string)
+			if (p1 is string)
 			{
-				string text = (string)_1;
+				string text = (string)p1;
 				if (text == "Success")
 				{
 					uiTask.SetSliderItemState(nodeIndex, CaveRaidSliderItemUIController.EState.Completed);
@@ -217,10 +217,10 @@ public class CaveRaidProcesserEvent : CaveRaidProcesserNode
 			{
 				return;
 			}
-			if (_1 is MountainDialogFinishNetTask)
+			if (p1 is MountainDialogFinishNetTask)
 			{
 				uiTask.SetSliderItemState(nodeIndex, CaveRaidSliderItemUIController.EState.Completed);
-				MountainDialogFinishNetTask mountainDialogFinishNetTask = _1 as MountainDialogFinishNetTask;
+				MountainDialogFinishNetTask mountainDialogFinishNetTask = p1 as MountainDialogFinishNetTask;
 				if (mountainDialogFinishNetTask.rewardList.Count > 0)
 				{
 					ConfigDataMountainDialogEventInfo configDataMountainDialogEventInfo = ConfigDataLoader.Instance.GetConfigDataMountainDialogEventInfo(m_selctedEventInfo.EventId);
@@ -232,7 +232,7 @@ public class CaveRaidProcesserEvent : CaveRaidProcesserNode
 							int dialogId = configDataMountainDialogEventInfo.Dialogs.get_Item(mountainDialogFinishNetTask.index).DialogId;
 							if (ConfigDataLoader.Instance.GetConfigDataDialogueInfo(dialogId) != null)
 							{
-								DialogUITask.StartDialogUITask(dialogId, DialogCallType.Normal, delegate
+								DialogUITask.StartDialogUITask(dialogId, DialogCallType.Normal, (int num) =>
 								{
 									SetState(EState.Move3);
 								});
@@ -257,9 +257,9 @@ public class CaveRaidProcesserEvent : CaveRaidProcesserNode
 					End();
 				}
 			}
-			else if (_1 is string)
+			else if (p1 is string)
 			{
-				if ((string)_1 == "Failed")
+				if ((string)p1 == "Failed")
 				{
 					SetState(EState.ShowEventBtn);
 				}

@@ -7,9 +7,9 @@ public class TeamInviteNetTask : ProjectUNetWorkTansactionTask
 {
 	private List<string> m_userIds;
 
-	public TeamInviteNetTask(List<string> _1)
+	public TeamInviteNetTask(List<string> p1)
 	{
-		m_userIds = _1;
+		m_userIds = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,9 +40,9 @@ public class TeamInviteNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnTeamInviteAck(int _1)
+	private void OnTeamInviteAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

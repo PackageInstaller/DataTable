@@ -10,12 +10,12 @@ public class YunShanUnequipSkillReqNetTask : YunShanNetTaskBase<YunShanUnequipSk
 
 	public bool isActiveSkill { get; private set; }
 
-	public YunShanUnequipSkillReqNetTask(int _1, int _1, int _1, bool _1)
+	public YunShanUnequipSkillReqNetTask(int p1, int p2, int p3, bool p4)
 	{
-		EntryId = _1;
-		charId = _1;
-		skillId = _1;
-		isActiveSkill = _1;
+		EntryId = p1;
+		charId = p2;
+		skillId = p3;
+		isActiveSkill = p4;
 	}
 
 	protected override bool StartNetWorking()
@@ -35,9 +35,9 @@ public class YunShanUnequipSkillReqNetTask : YunShanNetTaskBase<YunShanUnequipSk
 		m_playerContext.EventOnYunShanUnequipSkill -= OnReqYunShanUnequipSkillAck;
 	}
 
-	private void OnReqYunShanUnequipSkillAck(int _1, int _1, int _1, int _1, bool _1)
+	private void OnReqYunShanUnequipSkillAck(int p1, int p2, int p3, int p4, bool p5)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

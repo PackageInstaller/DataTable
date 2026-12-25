@@ -41,13 +41,13 @@ public class OPATPanelGDChallengeUIController : OPATPanelBaseUIController
 	{
 		base.OnInit();
 		m_rankItemProto = transform.Find("ScrollView/Viewport/Content/Item").gameObject;
-		m_rankItemProto.SetActiveSafely(_1: false);
+		m_rankItemProto.SetActiveSafely(p2: false);
 		m_gotoBtn = transform.Find("GotoButton")?.GetComponent<ButtonEx>();
 		m_gotoBtn?.onClick.RemoveListener(OnGotoBtnClick);
 		m_gotoBtn?.onClick.AddListener(OnGotoBtnClick);
 		m_rankItemPool.Setup(m_rankItemProto, m_rankItemProto.transform.parent.gameObject);
 		m_rewardItemPrefab = transform.Find("BottomGorup/ItemGroup/Item1").gameObject;
-		m_rewardItemPrefab.SetActiveSafely(_1: false);
+		m_rewardItemPrefab.SetActiveSafely(p2: false);
 		m_rewardItemsParent = transform.Find("BottomGorup/ItemGroup").gameObject;
 		m_timeText = transform.Find("TextGroup/TimeText")?.GetComponent<Text>();
 		m_timeTextReward = transform.Find("TextGroup/TimeTextReward")?.GetComponent<Text>();
@@ -57,17 +57,17 @@ public class OPATPanelGDChallengeUIController : OPATPanelBaseUIController
 		m_progress = transform.Find("BottomGorup/ItemGroup/ProgressBroup/ProgressBar")?.GetComponent<Image>();
 	}
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		int p = _1._0024QIe().OperationalActivityParms.get_Item(0).P1;
-		ConfigDataGDTribulationChallengeInfo challengeConf = ConfigDataLoader.Instance.GetConfigDataGDTribulationChallengeInfo(p);
-		string passKey = RankingListHelper._0024Ykb(RankingListType.RankingListType_GDTribulationChallengeLS, challengeConf.JoinLevelId);
-		string rewardKey = RankingListHelper._0024Ykb(RankingListType.RankingListType_GDTribulationChallengeLS2, challengeConf.JoinLevelId);
-		RankingListInfo rewardRankInfo = GameStaticVar.gamePlayer._0024Lzd(rewardKey);
-		RankingListInfo passRankInfo = GameStaticVar.gamePlayer._0024Lzd(passKey);
+		base.UpdateInfo(p1);
+		int p2 = p1._0024Fke().OperationalActivityParms.get_Item(0).P1;
+		ConfigDataGDTribulationChallengeInfo challengeConf = ConfigDataLoader.Instance.GetConfigDataGDTribulationChallengeInfo(p2);
+		string passKey = RankingListHelper._0024Elb(RankingListType.RankingListType_GDTribulationChallengeLS, challengeConf.JoinLevelId);
+		string rewardKey = RankingListHelper._0024Elb(RankingListType.RankingListType_GDTribulationChallengeLS2, challengeConf.JoinLevelId);
+		RankingListInfo rewardRankInfo = GameStaticVar.gamePlayer._0024NaD(rewardKey);
+		RankingListInfo passRankInfo = GameStaticVar.gamePlayer._0024NaD(passKey);
 		RefreshRankList(passRankInfo);
-		RefreshRewardList(_1, rewardRankInfo?.RankCount ?? 0);
+		RefreshRewardList(p1, rewardRankInfo?.RankCount ?? 0);
 		if (passRankInfo != null)
 		{
 			return;
@@ -76,7 +76,7 @@ public class OPATPanelGDChallengeUIController : OPATPanelBaseUIController
 		{
 			if (flag)
 			{
-				passRankInfo = GameStaticVar.gamePlayer._0024Lzd(passKey);
+				passRankInfo = GameStaticVar.gamePlayer._0024NaD(passKey);
 				RefreshRankList(passRankInfo);
 			}
 			if (rewardRankInfo == null)
@@ -85,19 +85,19 @@ public class OPATPanelGDChallengeUIController : OPATPanelBaseUIController
 				{
 					if (flag2)
 					{
-						rewardRankInfo = GameStaticVar.gamePlayer._0024Lzd(rewardKey);
-						RefreshRewardList(_1, rewardRankInfo?.RankCount ?? 0);
+						rewardRankInfo = GameStaticVar.gamePlayer._0024NaD(rewardKey);
+						RefreshRewardList(p1, rewardRankInfo?.RankCount ?? 0);
 					}
 				});
 			}
 		});
 	}
 
-	private void RefreshRankList(RankingListInfo _1)
+	private void RefreshRankList(RankingListInfo p1)
 	{
-		string text = GameStaticVar.gamePlayer._0024ojD();
+		string text = GameStaticVar.gamePlayer._0024qkD();
 		m_rankItemPool.Deactive();
-		List<RankingListPlayerInfo> list = _1?.PlayerList.Take(10).ToList() ?? new List<RankingListPlayerInfo>();
+		List<RankingListPlayerInfo> list = p1?.PlayerList.Take(10).ToList() ?? new List<RankingListPlayerInfo>();
 		while (list.Count < 10)
 		{
 			list.Add(null);
@@ -112,21 +112,21 @@ public class OPATPanelGDChallengeUIController : OPATPanelBaseUIController
 				oPATPanelGDChallengeRankItem.ShowEmptyState(i + 1);
 				continue;
 			}
-			string text2 = LoginUITask.ServerList.Find((LoginUIServerInfo.ServerInfo serverInfo) => serverInfo.m_channelId == rankPlayer.UserSummary.CurrChannelId)?.m_serverName ?? "";
-			int num = 99999 - rankPlayer.Score;
-			oPATPanelGDChallengeRankItem.UpdateInfo(rankPlayer.UserSummary, i + 1, text2, num, rankPlayer.UserSummary.UserId == text);
+			string p2 = LoginUITask.ServerList.Find((LoginUIServerInfo.ServerInfo serverInfo) => serverInfo.m_channelId == rankPlayer.UserSummary.CurrChannelId)?.m_serverName ?? "";
+			int p3 = 99999 - rankPlayer.Score;
+			oPATPanelGDChallengeRankItem.UpdateInfo(rankPlayer.UserSummary, i + 1, p2, p3, rankPlayer.UserSummary.UserId == text);
 		}
 	}
 
-	private void RefreshRewardList(ILBOperationalActivityBase _1, int _1)
+	private void RefreshRewardList(ILBOperationalActivityBase p1, int p2)
 	{
-		int p = _1._0024QIe().OperationalActivityParms.get_Item(0).P1;
-		m_challengeConf = ConfigDataLoader.Instance.GetConfigDataGDTribulationChallengeInfo(p);
-		DateTime dateTime = _1._0024RIe();
+		int p3 = p1._0024Fke().OperationalActivityParms.get_Item(0).P1;
+		m_challengeConf = ConfigDataLoader.Instance.GetConfigDataGDTribulationChallengeInfo(p3);
+		DateTime dateTime = p1._0024Gke();
 		if (null != m_timeText)
 		{
 			DateTime dateTime2 = dateTime.AddDays(m_challengeConf.JoinDays);
-			DateTime dateTime3 = GameStaticVar.gamePlayer._0024NTd();
+			DateTime dateTime3 = GameStaticVar.gamePlayer._0024PUd();
 			if (dateTime3 > dateTime2)
 			{
 				m_timeText.text = StringTableId.StringTableId_GDRankEndTime.GetString() + StringTableId.StringTableId_GuildBattleStageEndTip.GetString();
@@ -138,32 +138,32 @@ public class OPATPanelGDChallengeUIController : OPATPanelBaseUIController
 		}
 		if (null != m_timeTextReward)
 		{
-			m_timeTextReward.text = OperateActivityUIUtil.GetRewardTimeStr(_1);
+			m_timeTextReward.text = OperateActivityUIUtil.GetRewardTimeStr(p1);
 		}
-		bool flag = _1 >= m_challengeConf.Rewards.LastOrDefault()?.UserNum;
+		bool flag = p2 >= m_challengeConf.Rewards.LastOrDefault()?.UserNum;
 		m_rankCountFinishState.SetToUIStateExtra(flag ? "Finish" : "Normal");
-		m_totalRankCoutText.SetTextSafely(flag ? StringTableId.StringTableId_AlreadyFinished.GetString() : _1.ToString());
+		m_totalRankCoutText.SetTextSafely(flag ? StringTableId.StringTableId_AlreadyFinished.GetString() : p2.ToString());
 		int count = m_challengeConf.Rewards.Count;
-		int num = m_challengeConf.Rewards.FindLastIndex((GDCRewardItem gDCRewardItem2) => gDCRewardItem2.UserNum <= _1);
+		int num = m_challengeConf.Rewards.FindLastIndex((GDCRewardItem gDCRewardItem) => gDCRewardItem.UserNum <= p2);
 		int num2 = ((num >= 0) ? m_challengeConf.Rewards.get_Item(num).UserNum : 0);
-		float fillAmount = ((num + 1 < count) ? (1f * (float)(_1 - num2) / (float)(m_challengeConf.Rewards.get_Item(num + 1).UserNum - num2)) : 0f) / (float)count + 1f * (float)(num + 1) / (float)count;
+		float fillAmount = ((num + 1 < count) ? (1f * (float)(p2 - num2) / (float)(m_challengeConf.Rewards.get_Item(num + 1).UserNum - num2)) : 0f) / (float)count + 1f * (float)(num + 1) / (float)count;
 		m_progress.fillAmount = fillAmount;
 		m_missionRewardPool.Deactive();
 		for (int num3 = 0; num3 < m_challengeConf.Rewards.Count; num3++)
 		{
-			GDCRewardItem gDCRewardItem = m_challengeConf.Rewards.get_Item(num3);
+			GDCRewardItem p4 = m_challengeConf.Rewards.get_Item(num3);
 			OPATPanelGDChallengeRewardUIController oPATPanelGDChallengeRewardUIController = m_missionRewardPool.Allocate();
-			GDCRewardState gDCRewardState = GDCRewardState.HighLight;
-			if (!GameStaticVar.gamePlayer._0024LUD(num3 + 1, _1, out var _2))
+			GDCRewardState p5 = GDCRewardState.HighLight;
+			if (!GameStaticVar.gamePlayer._0024NVD(num3 + 1, p2, out var p6))
 			{
-				gDCRewardState = _2 switch
+				p5 = p6 switch
 				{
 					15287 => GDCRewardState.Got, 
 					15288 => GDCRewardState.Normal, 
 					_ => GDCRewardState.Normal, 
 				};
 			}
-			oPATPanelGDChallengeRewardUIController.UpdateInfo(gDCRewardItem, gDCRewardState);
+			oPATPanelGDChallengeRewardUIController.UpdateInfo(p4, p5);
 			int rwdIdx = num3;
 			oPATPanelGDChallengeRewardUIController.ActionOnGetRewardClick = () =>
 			{
@@ -172,22 +172,22 @@ public class OPATPanelGDChallengeUIController : OPATPanelBaseUIController
 		}
 	}
 
-	private void OnRankItemClick(string _1)
+	private void OnRankItemClick(string p1)
 	{
-		GDChallengeRankRecordUITask.StartTask(GDTribulationMainUtil.GetCurEntryId(), _1, m_challengeConf.JoinLevelId);
+		GDChallengeRankRecordUITask.StartTask(GDTribulationMainUtil.GetCurEntryId(), p1, m_challengeConf.JoinLevelId);
 	}
 
 	private void OnGotoBtnClick()
 	{
-		ILBOperationalActivityBase arg = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_GDTribulation);
+		ILBOperationalActivityBase arg = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_GDTribulation);
 		m_onPanelItemClickCb?.Invoke(arg, null);
 	}
 
-	private void OnMissionItemClick(int _1)
+	private void OnMissionItemClick(int p1)
 	{
 		m_onPanelItemClickCb?.Invoke(ActivityInfo, new ActivityParam
 		{
-			P1 = _1 + 1
+			P1 = p1 + 1
 		});
 	}
 }

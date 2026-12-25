@@ -106,16 +106,16 @@ public sealed class ConfigDataSouShenBattlePlayerCardActionInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenBattlePlayerCardActionInfo(ConfigDataSouShenBattlePlayerCardActionInfo _1)
+	public ConfigDataSouShenBattlePlayerCardActionInfo(ConfigDataSouShenBattlePlayerCardActionInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActionType_ = _1.ActionType_;
-		PosParam_ = _1.PosParam_.Clone();
-		Param1_ = _1.Param1_.Clone();
-		Param2_ = _1.Param2_.Clone();
-		PosSelectType_ = _1.PosSelectType_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActionType_ = p1.ActionType_;
+		PosParam_ = p1.PosParam_.Clone();
+		Param1_ = p1.Param1_.Clone();
+		Param2_ = p1.Param2_.Clone();
+		PosSelectType_ = p1.PosSelectType_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -125,47 +125,47 @@ public sealed class ConfigDataSouShenBattlePlayerCardActionInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenBattlePlayerCardActionInfo);
+		return Equals(p1 as ConfigDataSouShenBattlePlayerCardActionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenBattlePlayerCardActionInfo _1)
+	public bool Equals(ConfigDataSouShenBattlePlayerCardActionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActionType != _1.ActionType)
+		if (ActionType != p1.ActionType)
 		{
 			return false;
 		}
-		if (!PosParam_.Equals(_1.PosParam_))
+		if (!PosParam_.Equals(p1.PosParam_))
 		{
 			return false;
 		}
-		if (!Param1_.Equals(_1.Param1_))
+		if (!Param1_.Equals(p1.Param1_))
 		{
 			return false;
 		}
-		if (!Param2_.Equals(_1.Param2_))
+		if (!Param2_.Equals(p1.Param2_))
 		{
 			return false;
 		}
-		if (PosSelectType != _1.PosSelectType)
+		if (PosSelectType != p1.PosSelectType)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -201,29 +201,29 @@ public sealed class ConfigDataSouShenBattlePlayerCardActionInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActionType != SouShenBattlePlayerCardActionType.SouShenBattlePlayerCardActionType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)ActionType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)ActionType);
 		}
-		PosParam_.WriteTo(_1, _repeated_PosParam_codec);
-		Param1_.WriteTo(_1, _repeated_Param1_codec);
-		Param2_.WriteTo(_1, _repeated_Param2_codec);
+		PosParam_.WriteTo(p1, _repeated_PosParam_codec);
+		Param1_.WriteTo(p1, _repeated_Param1_codec);
+		Param2_.WriteTo(p1, _repeated_Param2_codec);
 		if (PosSelectType != SouShenCardEffectSelectType.SouShenCardEffectSelectType_None)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteEnum((int)PosSelectType);
+			p1.WriteRawTag(56);
+			p1.WriteEnum((int)PosSelectType);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -254,24 +254,24 @@ public sealed class ConfigDataSouShenBattlePlayerCardActionInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenBattlePlayerCardActionInfo _1)
+	public void MergeFrom(ConfigDataSouShenBattlePlayerCardActionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActionType != SouShenBattlePlayerCardActionType.SouShenBattlePlayerCardActionType_None)
+		if (p1.ActionType != SouShenBattlePlayerCardActionType.SouShenBattlePlayerCardActionType_None)
 		{
-			ActionType = _1.ActionType;
+			ActionType = p1.ActionType;
 		}
 		if (PosParam_ == CommonFields.DefaultGridPositions)
 		{
 			PosParam_ = CommonFields.TempGridPositions;
-			PosParam_.Add(_1.PosParam_);
+			PosParam_.Add(p1.PosParam_);
 			if (PosParam_.Count != 0)
 			{
 				CommonFields.TempGridPositions = new RepeatedField<GridPosition>();
@@ -283,12 +283,12 @@ public sealed class ConfigDataSouShenBattlePlayerCardActionInfo : IMessage<Confi
 		}
 		else
 		{
-			PosParam_.Add(_1.PosParam_);
+			PosParam_.Add(p1.PosParam_);
 		}
 		if (Param1_ == CommonFields.DefaultInts)
 		{
 			Param1_ = CommonFields.TempInts;
-			Param1_.Add(_1.Param1_);
+			Param1_.Add(p1.Param1_);
 			if (Param1_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -300,12 +300,12 @@ public sealed class ConfigDataSouShenBattlePlayerCardActionInfo : IMessage<Confi
 		}
 		else
 		{
-			Param1_.Add(_1.Param1_);
+			Param1_.Add(p1.Param1_);
 		}
 		if (Param2_ == CommonFields.DefaultInts)
 		{
 			Param2_ = CommonFields.TempInts;
-			Param2_.Add(_1.Param2_);
+			Param2_.Add(p1.Param2_);
 			if (Param2_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -317,37 +317,37 @@ public sealed class ConfigDataSouShenBattlePlayerCardActionInfo : IMessage<Confi
 		}
 		else
 		{
-			Param2_.Add(_1.Param2_);
+			Param2_.Add(p1.Param2_);
 		}
-		if (_1.PosSelectType != SouShenCardEffectSelectType.SouShenCardEffectSelectType_None)
+		if (p1.PosSelectType != SouShenCardEffectSelectType.SouShenCardEffectSelectType_None)
 		{
-			PosSelectType = _1.PosSelectType;
+			PosSelectType = p1.PosSelectType;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActionType_ = (SouShenBattlePlayerCardActionType)_1.ReadEnum();
+				ActionType_ = (SouShenBattlePlayerCardActionType)p1.ReadEnum();
 				break;
 			case 34u:
 				if (PosParam_ == CommonFields.DefaultGridPositions)
 				{
 					PosParam_ = CommonFields.TempGridPositions;
-					PosParam_.AddEntriesFrom(_1, _repeated_PosParam_codec);
+					PosParam_.AddEntriesFrom(p1, _repeated_PosParam_codec);
 					if (PosParam_.Count != 0)
 					{
 						CommonFields.TempGridPositions = new RepeatedField<GridPosition>();
@@ -359,7 +359,7 @@ public sealed class ConfigDataSouShenBattlePlayerCardActionInfo : IMessage<Confi
 				}
 				else
 				{
-					PosParam_.AddEntriesFrom(_1, _repeated_PosParam_codec);
+					PosParam_.AddEntriesFrom(p1, _repeated_PosParam_codec);
 				}
 				break;
 			case 40u:
@@ -367,7 +367,7 @@ public sealed class ConfigDataSouShenBattlePlayerCardActionInfo : IMessage<Confi
 				if (Param1_ == CommonFields.DefaultInts)
 				{
 					Param1_ = CommonFields.TempInts;
-					Param1_.AddEntriesFrom(_1, _repeated_Param1_codec);
+					Param1_.AddEntriesFrom(p1, _repeated_Param1_codec);
 					if (Param1_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -379,7 +379,7 @@ public sealed class ConfigDataSouShenBattlePlayerCardActionInfo : IMessage<Confi
 				}
 				else
 				{
-					Param1_.AddEntriesFrom(_1, _repeated_Param1_codec);
+					Param1_.AddEntriesFrom(p1, _repeated_Param1_codec);
 				}
 				break;
 			case 48u:
@@ -387,7 +387,7 @@ public sealed class ConfigDataSouShenBattlePlayerCardActionInfo : IMessage<Confi
 				if (Param2_ == CommonFields.DefaultInts)
 				{
 					Param2_ = CommonFields.TempInts;
-					Param2_.AddEntriesFrom(_1, _repeated_Param2_codec);
+					Param2_.AddEntriesFrom(p1, _repeated_Param2_codec);
 					if (Param2_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -399,11 +399,11 @@ public sealed class ConfigDataSouShenBattlePlayerCardActionInfo : IMessage<Confi
 				}
 				else
 				{
-					Param2_.AddEntriesFrom(_1, _repeated_Param2_codec);
+					Param2_.AddEntriesFrom(p1, _repeated_Param2_codec);
 				}
 				break;
 			case 56u:
-				PosSelectType_ = (SouShenCardEffectSelectType)_1.ReadEnum();
+				PosSelectType_ = (SouShenCardEffectSelectType)p1.ReadEnum();
 				break;
 			}
 		}

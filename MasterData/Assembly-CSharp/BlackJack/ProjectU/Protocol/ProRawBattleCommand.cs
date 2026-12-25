@@ -61,12 +61,12 @@ public sealed class ProRawBattleCommand : IMessage<ProRawBattleCommand>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ProRawBattleCommand(ProRawBattleCommand _1)
+	public ProRawBattleCommand(ProRawBattleCommand p1)
 		: this()
 	{
-		CommandId_ = _1.CommandId_;
-		CommandBody_ = _1.CommandBody_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CommandId_ = p1.CommandId_;
+		CommandBody_ = p1.CommandBody_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProRawBattleCommand : IMessage<ProRawBattleCommand>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRawBattleCommand);
+		return Equals(p1 as ProRawBattleCommand);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRawBattleCommand _1)
+	public bool Equals(ProRawBattleCommand p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CommandId != _1.CommandId)
+		if (CommandId != p1.CommandId)
 		{
 			return false;
 		}
-		if (CommandBody != _1.CommandBody)
+		if (CommandBody != p1.CommandBody)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProRawBattleCommand : IMessage<ProRawBattleCommand>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CommandId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CommandId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CommandId);
 		}
 		if (CommandBody.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteBytes(CommandBody);
+			p1.WriteRawTag(18);
+			p1.WriteBytes(CommandBody);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProRawBattleCommand : IMessage<ProRawBattleCommand>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRawBattleCommand _1)
+	public void MergeFrom(ProRawBattleCommand p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CommandId != 0)
+			if (p1.CommandId != 0)
 			{
-				CommandId = _1.CommandId;
+				CommandId = p1.CommandId;
 			}
-			if (_1.CommandBody.Length != 0)
+			if (p1.CommandBody.Length != 0)
 			{
-				CommandBody = _1.CommandBody;
+				CommandBody = p1.CommandBody;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CommandId = _1.ReadInt32();
+				CommandId = p1.ReadInt32();
 				break;
 			case 18u:
-				CommandBody = _1.ReadBytes();
+				CommandBody = p1.ReadBytes();
 				break;
 			}
 		}

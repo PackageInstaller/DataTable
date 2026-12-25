@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SoulDissolveUITask(string _1) : UITask(typeof(SoulDissolveUITask).Name)
+public sealed class SoulDissolveUITask(string p1) : UITask(typeof(SoulDissolveUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -42,10 +42,10 @@ public sealed class SoulDissolveUITask(string _1) : UITask(typeof(SoulDissolveUI
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SoulDissolveUITask StartTask(UIIntent _1)
+	public static SoulDissolveUITask StartTask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SoulDissolveUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is SoulDissolveUITask result))
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(SoulDissolveUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p2, p2: true) is SoulDissolveUITask result))
 		{
 			Debug.LogError("start SoulDissolveUITask error! ");
 			return null;
@@ -53,21 +53,21 @@ public sealed class SoulDissolveUITask(string _1) : UITask(typeof(SoulDissolveUI
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterEvent();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -131,16 +131,16 @@ public sealed class SoulDissolveUITask(string _1) : UITask(typeof(SoulDissolveUI
 		}
 	}
 
-	public void OnClose(UIControllerBase _1)
+	public void OnClose(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateCloseUIProcess(), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateCloseUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			ReturnPrevUITask();
 		});
 	}
 
-	public void OnConfirm(UIControllerBase _1)
+	public void OnConfirm(UIControllerBase p1)
 	{
 		List<Rarity> setflag = new List<Rarity>();
 		int num = 0;
@@ -160,26 +160,26 @@ public sealed class SoulDissolveUITask(string _1) : UITask(typeof(SoulDissolveUI
 			num |= 4;
 		}
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		obj.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_SoulDecompose, 0);
-		obj.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_SoulDecompose, 0, num);
+		obj.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_SoulDecompose, 0);
+		obj.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_SoulDecompose, 0, num);
 		if (setflag.Count == 0 && !includediscard)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_DissolveSoulTip1);
 			return;
 		}
 		new List<BagItem>();
-		if (!m_playerContext.GamePlayer.CanSoulDecompose(setflag, includediscard, out var _2))
+		if (!m_playerContext.GamePlayer.CanSoulDecompose(setflag, includediscard, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		List<SoulItemInfo> canDecomposeSouls = m_playerContext.GamePlayer.GetCanDecomposeSouls(setflag, includediscard);
-		List<BagItem> list = m_playerContext.GamePlayer.CalcSoulDecomposeOutput(setflag, includediscard);
+		List<BagItem> p3 = m_playerContext.GamePlayer.CalcSoulDecomposeOutput(setflag, includediscard);
 		int num2 = 0;
-		list = BagItemHelper._0024MLB(list);
-		if (list.Count > 0)
+		p3 = BagItemHelper._0024vmB(p3);
+		if (p3.Count > 0)
 		{
-			num2 = list.get_Item(0).m_count;
+			num2 = p3.get_Item(0).m_count;
 		}
 		int num3 = 0;
 		int num4 = 0;
@@ -206,16 +206,16 @@ public sealed class SoulDissolveUITask(string _1) : UITask(typeof(SoulDissolveUI
 				}
 			}
 		}
-		string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DissolveSoulTip2), canDecomposeSouls.Count, num2);
+		string text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_DissolveSoulTip2), canDecomposeSouls.Count, num2);
 		if (num3 > 0)
 		{
 			text += "\n\r";
-			text += string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DissolveSoulTip3), num3);
+			text += string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_DissolveSoulTip3), num3);
 		}
 		if (soulItemInfo != null)
 		{
 			text += "\n\r";
-			text += string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DissolveSoulTip4), num4, soulItemInfo.Level, ConfigDataUtils._0024MGb(soulItemInfo.ItemConfig.ItemNameStrKey));
+			text += string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_DissolveSoulTip4), num4, soulItemInfo.Level, ConfigDataUtils._0024Shb(soulItemInfo.ItemConfig.ItemNameStrKey));
 		}
 		MessageBox.Show(text, () =>
 		{
@@ -225,9 +225,9 @@ public sealed class SoulDissolveUITask(string _1) : UITask(typeof(SoulDissolveUI
 		});
 	}
 
-	private void SoulDissolveReq(List<Rarity> _1, bool _1)
+	private void SoulDissolveReq(List<Rarity> p1, bool p2)
 	{
-		SoulStoneDissolveNetTask soulStoneDissolveNetTask = new SoulStoneDissolveNetTask(_1, _1);
+		SoulStoneDissolveNetTask soulStoneDissolveNetTask = new SoulStoneDissolveNetTask(p1, p2);
 		soulStoneDissolveNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is SoulStoneDissolveNetTask { IsNetworkError: false } soulStoneDissolveNetTask2)
@@ -236,7 +236,7 @@ public sealed class SoulDissolveUITask(string _1) : UITask(typeof(SoulDissolveUI
 				{
 					if (soulStoneDissolveNetTask2.m_rwd.Count > 0)
 					{
-						ShowRewardUITask.StartUITask(BagItemHelper._0024MLB(soulStoneDissolveNetTask2.m_rwd));
+						ShowRewardUITask.StartUITask(BagItemHelper._0024vmB(soulStoneDissolveNetTask2.m_rwd));
 					}
 					OnClose(null);
 				}
@@ -244,7 +244,7 @@ public sealed class SoulDissolveUITask(string _1) : UITask(typeof(SoulDissolveUI
 				{
 					CommonUtility.ShowErrorCodeStringInfo(soulStoneDissolveNetTask2.Result);
 				}
-				Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+				Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
 			}
 			else
 			{

@@ -16,13 +16,13 @@ public class SoulStonePackViewInfo
 
 	public bool m_isInUse;
 
-	public SoulStonePackViewInfo(string _1, int _1, SoulItemInfo[] _1, int[] _1, bool _1, bool _1)
+	public SoulStonePackViewInfo(string p1, int p2, SoulItemInfo[] p3, int[] p4, bool p5, bool p6)
 	{
-		m_soulStonePackName = _1;
-		m_soulStonePackInsId = _1;
-		m_soulStones = _1;
-		m_hostCharIds = _1;
-		m_isInFormation = _1;
-		m_isInUse = _1;
+		m_soulStonePackName = p1;
+		m_soulStonePackInsId = p2;
+		m_soulStones = p3;
+		m_hostCharIds = p4;
+		m_isInFormation = p5;
+		m_isInUse = p6;
 	}
 }

@@ -11,16 +11,16 @@ public class ChangeCampNetTask : NetWorkTaskBase
 
 	private bool m_isMusicRequest;
 
-	public ChangeCampNetTask(int _1)
+	public ChangeCampNetTask(int p1)
 	{
-		m_campId = _1;
+		m_campId = p1;
 		m_isMusicRequest = false;
 	}
 
-	public ChangeCampNetTask(int _1, bool _1)
+	public ChangeCampNetTask(int p1, bool p2)
 	{
-		m_musicId = _1;
-		m_isMusicRequest = _1;
+		m_musicId = p1;
+		m_isMusicRequest = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -53,17 +53,17 @@ public class ChangeCampNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnItemUserAck(int _1, int _1)
+	protected void OnItemUserAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 
-	protected void OnCampMusicSelectAck(int _1, int _1)
+	protected void OnCampMusicSelectAck(int p1, int p2)
 	{
-		if (_1 == m_musicId)
+		if (p2 == m_musicId)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

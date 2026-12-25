@@ -8,14 +8,14 @@ public static class GamePlotUtil
 {
 	public static readonly Dictionary<int, int> StorySumItemId2EntryId = new Dictionary<int, int>();
 
-	public static int GetTabCatalogInfoIdByTabIdx(int _1)
+	public static int GetTabCatalogInfoIdByTabIdx(int p1)
 	{
-		return ConfigDataLoader.Instance.GetAllConfigDataStorySumEntryInfo().Values.ElementAtOrDefault(_1).ID;
+		return ConfigDataLoader.Instance.GetAllConfigDataStorySumEntryInfo().Values.ElementAtOrDefault(p1).ID;
 	}
 
-	public static int GetEntryIdByStorySumItemId(int _1)
+	public static int GetEntryIdByStorySumItemId(int p1)
 	{
-		if (!StorySumItemId2EntryId.ContainsKey(_1))
+		if (!StorySumItemId2EntryId.ContainsKey(p1))
 		{
 			foreach (ConfigDataStorySumEntryInfo entryInfo in ConfigDataLoader.Instance.GetAllConfigDataStorySumEntryInfo().Values)
 			{
@@ -50,7 +50,7 @@ public static class GamePlotUtil
 				}
 			}
 		}
-		StorySumItemId2EntryId.TryGetValue(_1, out var value);
+		StorySumItemId2EntryId.TryGetValue(p1, out var value);
 		return value;
 	}
 }

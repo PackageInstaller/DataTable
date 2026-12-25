@@ -148,51 +148,51 @@ public class QuShuiLiuShangUICtrl : UIControllerBase
 		HideAllCupViews();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void SetCurrValueText(string _1)
+	public void SetCurrValueText(string p1)
 	{
-		m_txtCurrValue.SetTextSafely(_1);
+		m_txtCurrValue.SetTextSafely(p1);
 	}
 
-	public void SetTimeText(string _1)
+	public void SetTimeText(string p1)
 	{
-		m_txtTime.SetTextSafely(_1);
-		m_txtTime.SetActiveSafely(!string.IsNullOrEmpty(_1));
-		m_txtTimeTitle.SetActiveSafely(!string.IsNullOrEmpty(_1));
+		m_txtTime.SetTextSafely(p1);
+		m_txtTime.SetActiveSafely(!string.IsNullOrEmpty(p1));
+		m_txtTimeTitle.SetActiveSafely(!string.IsNullOrEmpty(p1));
 	}
 
-	public void SetTimeText(DateTime _1, DateTime _1)
+	public void SetTimeText(DateTime p1, DateTime p2)
 	{
-		SetTimeText(string.Format("{0}-{1}", _1.ToString("yyyy.MM.dd HH:mm"), _1.ToString("yyyy.MM.dd HH:mm")));
+		SetTimeText(string.Format("{0}-{1}", p1.ToString("yyyy.MM.dd HH:mm"), p2.ToString("yyyy.MM.dd HH:mm")));
 	}
 
-	public void RefreshShareBtn(ILBShareOperationalActivityBase _1)
+	public void RefreshShareBtn(ILBShareOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_btnShare.SetActiveSafely(_1: false);
+			m_btnShare.SetActiveSafely(p2: false);
 			return;
 		}
-		m_btnShare.SetActiveSafely(_1: true);
+		m_btnShare.SetActiveSafely(p2: true);
 		m_btnShareStateCtrl.SetToUIStateExtra("baocun");
-		bool flag = OperationalNoticeUtil.NeedShowNoticeReward(_1);
-		m_btnShareRemind.SetActiveSafely(flag);
-		RefreshShareReward(_1._0024QIe());
+		bool p2 = OperationalNoticeUtil.NeedShowNoticeReward(p1);
+		m_btnShareRemind.SetActiveSafely(p2);
+		RefreshShareReward(p1._0024Fke());
 	}
 
-	public void RefreshShareReward(ConfigDataOperationalActivityInfo _1)
+	public void RefreshShareReward(ConfigDataOperationalActivityInfo p1)
 	{
 		m_txtShareRewardAmount.SetTextSafely(string.Empty);
-		if (_1 == null || !_1.OperationalActivityParms.IsIndexValid(0))
+		if (p1 == null || !p1.OperationalActivityParms.IsIndexValid(0))
 		{
 			return;
 		}
-		ConfigDataShareActivityInfo configDataShareActivityInfo = ConfigDataLoader.Instance.GetConfigDataShareActivityInfo(_1.OperationalActivityParms.get_Item(0).P1);
+		ConfigDataShareActivityInfo configDataShareActivityInfo = ConfigDataLoader.Instance.GetConfigDataShareActivityInfo(p1.OperationalActivityParms.get_Item(0).P1);
 		if (configDataShareActivityInfo == null)
 		{
 			return;
@@ -213,7 +213,7 @@ public class QuShuiLiuShangUICtrl : UIControllerBase
 	public QuShuiCupView CreateCupView()
 	{
 		QuShuiCupView quShuiCupView = GameObjectUtility.AddControllerToGameObject<QuShuiCupView>(GameObjectInstanteUtil.Instantiate(m_prefabCup, m_cupLayout.transform));
-		quShuiCupView.Initlize("QuShuiCupView", _1: true);
+		quShuiCupView.Initlize("QuShuiCupView", p2: true);
 		m_cupViews.Add(quShuiCupView);
 		return quShuiCupView;
 	}
@@ -222,30 +222,30 @@ public class QuShuiLiuShangUICtrl : UIControllerBase
 	{
 		if (!m_cupViews.IsNullOrEmpty())
 		{
-			m_cupViews.ForEach((QuShuiCupView quShuiCupView) =>
+			m_cupViews.ForEach((QuShuiCupView p1) =>
 			{
-				quShuiCupView.SetActive(_1: false);
+				p1.SetActive(p1: false);
 			});
 		}
 	}
 
-	public void ShowCupViews(List<ConfigDataMissionInfo> _1)
+	public void ShowCupViews(List<ConfigDataMissionInfo> p1)
 	{
-		int num = _1?.Count ?? 0;
+		int num = p1?.Count ?? 0;
 		Log("ShowCupViews " + num);
 		QuShuiCupView.GlobalFloatAnimIndex = 0;
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			ConfigDataMissionInfo configDataMissionInfo = _1.get_Item(i);
+			ConfigDataMissionInfo p2 = p1.get_Item(i);
 			float innerPosY = CupYCfgs[i % CupYCfgs.Length];
 			QuShuiCupView quShuiCupView = (m_cupViews.IsIndexValid(i) ? m_cupViews.get_Item(i) : CreateCupView());
 			quShuiCupView.name = "QuShuiCupView_" + i;
-			quShuiCupView.SetInnerPosY(innerPosY).SetClickListener(OnCupViewClick).SetActive(_1: true)
-				.Refresh(i, configDataMissionInfo);
+			quShuiCupView.SetInnerPosY(innerPosY).SetClickListener(OnCupViewClick).SetActive(p1: true)
+				.Refresh(i, p2);
 		}
 		for (int j = num; j < m_cupViews.Count; j++)
 		{
-			m_cupViews.get_Item(j).SetActive(_1: false);
+			m_cupViews.get_Item(j).SetActive(p1: false);
 		}
 	}
 
@@ -257,20 +257,20 @@ public class QuShuiLiuShangUICtrl : UIControllerBase
 		}
 		RectTransform rectTransform = m_cupLayout.transform as RectTransform;
 		float layoutX = rectTransform.anchoredPosition.x;
-		return m_cupViews.FindIndex((QuShuiCupView quShuiCupView) =>
+		return m_cupViews.FindIndex((QuShuiCupView p1) =>
 		{
-			float x = (quShuiCupView.transform as RectTransform).sizeDelta.x;
-			float x2 = (quShuiCupView.transform as RectTransform).anchoredPosition.x;
+			float x = (p1.transform as RectTransform).sizeDelta.x;
+			float x2 = (p1.transform as RectTransform).anchoredPosition.x;
 			return layoutX + x2 + x >= 0f;
 		});
 	}
 
-	public void ScrollToFirstCupViewByRewardState(QuShuiCupView.GetRewardState _1, bool _1, bool _1 = false)
+	public void ScrollToFirstCupViewByRewardState(QuShuiCupView.GetRewardState p1, bool p2, bool p3 = false)
 	{
-		ScrollToFirstCupViewByCondition((QuShuiCupView quShuiCupView) => quShuiCupView.m_rewardState == _1, _1, _1);
+		ScrollToFirstCupViewByCondition((QuShuiCupView quShuiCupView) => quShuiCupView.m_rewardState == p1, p2, p3);
 	}
 
-	public void ScrollToFirstCupViewByCondition(Predicate<QuShuiCupView> _1, bool _1, bool _1 = false)
+	public void ScrollToFirstCupViewByCondition(Predicate<QuShuiCupView> p1, bool p2, bool p3 = false)
 	{
 		if (m_cupViews.IsNullOrEmpty())
 		{
@@ -284,7 +284,7 @@ public class QuShuiLiuShangUICtrl : UIControllerBase
 		{
 			return;
 		}
-		QuShuiCupView quShuiCupView = m_cupViews.Find(_1);
+		QuShuiCupView quShuiCupView = m_cupViews.Find(p1);
 		if (!quShuiCupView)
 		{
 			return;
@@ -295,7 +295,7 @@ public class QuShuiLiuShangUICtrl : UIControllerBase
 		num += ScrollOffsetX;
 		num = Mathf.Clamp(num, min, 0f);
 		m_cupScrollRect.StopMovement();
-		if (_1)
+		if (p2)
 		{
 			float fromX = layoutRectTrans.anchoredPosition.x;
 			float num2 = Mathf.Abs(fromX - num);
@@ -303,13 +303,13 @@ public class QuShuiLiuShangUICtrl : UIControllerBase
 			{
 				float value = num2 / ScrollSpeed;
 				value = Mathf.Clamp(value, ScrollDurationMin, ScrollDurationMax);
-				TweenerCore<float, float, FloatOptions> t = DOTween.To(() => fromX, (float num3) =>
+				TweenerCore<float, float, FloatOptions> t = DOTween.To(() => fromX, (float p4) =>
 				{
 					m_cupScrollRect.horizontal = false;
-					layoutRectTrans.SetAnchoredPositionX(num3);
+					layoutRectTrans.SetAnchoredPositionX(p4);
 				}, num, value);
 				t.SetEase(ScrollEase);
-				if (_1)
+				if (p3)
 				{
 					t.SetDelay(ScrollDalay);
 				}
@@ -325,9 +325,9 @@ public class QuShuiLiuShangUICtrl : UIControllerBase
 		}
 	}
 
-	public void OnCupViewClick(UIControllerBase _1)
+	public void OnCupViewClick(UIControllerBase p1)
 	{
-		QuShuiCupView quShuiCupView = _1 as QuShuiCupView;
+		QuShuiCupView quShuiCupView = p1 as QuShuiCupView;
 		if ((bool)quShuiCupView)
 		{
 			Log("Click " + quShuiCupView.name);
@@ -338,25 +338,25 @@ public class QuShuiLiuShangUICtrl : UIControllerBase
 		}
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[QuShuiLiuShangUICtrl] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[QuShuiLiuShangUICtrl] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[QuShuiLiuShangUICtrl] {_1}");
+			Debug.Log($"[QuShuiLiuShangUICtrl] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[QuShuiLiuShangUICtrl] {_1}");
+		Debug.LogWarning($"[QuShuiLiuShangUICtrl] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[QuShuiLiuShangUICtrl] {_1}");
+		Debug.LogError($"[QuShuiLiuShangUICtrl] {p1}");
 	}
 }

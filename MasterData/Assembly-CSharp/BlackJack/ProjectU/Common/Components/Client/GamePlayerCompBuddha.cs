@@ -7,12 +7,12 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompBuddha : GamePlayerCompBuddhaBase, IGamePlayerCompBuddha, IGamePlayerCompBuddhaBase, IGamePlayerComp, IGamePlayerBuddhaBase, IGamePlayerBuddha
 {
-	private IBuddhaDataContainer _0024rCb;
+	private IBuddhaDataContainer _0024Odb;
 
-	private IGamePlayerCompBattle _0024RCb;
+	private IGamePlayerCompBattle _0024pdb;
 
-	public GamePlayerCompBuddha(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompBuddha(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -22,52 +22,52 @@ public sealed class GamePlayerCompBuddha : GamePlayerCompBuddhaBase, IGamePlayer
 		{
 			return false;
 		}
-		_0024rCb = _0024fQB()._0024sqd() as IBuddhaDataContainer;
-		_0024RCb = _0024fQB()._0024ypD<IGamePlayerCompBattle>("Battle");
+		_0024Odb = _0024NrB()._0024urd() as IBuddhaDataContainer;
+		_0024pdb = _0024NrB()._0024aQD<IGamePlayerCompBattle>("Battle");
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024Dud(int _1, bool _1, int _1)
+	public void _0024Fvd(int p1, bool p2, int p3)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			BattleResultStatInfo battleResultStatInfo = _0024RCb._0024OTd();
+			BattleResultStatInfo battleResultStatInfo = _0024pdb._0024QUd();
 			foreach (int completedAchievementId in battleResultStatInfo.m_completedAchievementIds)
 			{
-				_0024RCb._0024WJd(completedAchievementId);
+				_0024pdb._0024YKd(completedAchievementId);
 			}
 			foreach (int gainedTreasureBoxId in battleResultStatInfo.m_gainedTreasureBoxIds)
 			{
-				_0024RCb._0024zJd(gainedTreasureBoxId);
+				_0024pdb._0024bld(gainedTreasureBoxId);
 			}
-			List<int> list = _0024rCb._0024Sue(_1);
-			List<int> list2 = _0024rCb._0024Tue(_1);
-			int num = _0024fNB(_1, list, list2);
-			if (_0024rCb._0024rue(_1) < num)
+			List<int> p4 = _0024Odb._0024HVe(p3);
+			List<int> p5 = _0024Odb._0024IVe(p3);
+			int num = _0024NoB(p3, p4, p5);
+			if (_0024Odb._0024gVe(p3) < num)
 			{
-				_0024rCb._0024Que(_1, num);
+				_0024Odb._0024FVe(p3, num);
 			}
-			_0024INB(_1, num);
-			_0024LKD(_1, _1, battleResultStatInfo, num);
+			_0024roB(p3, num);
+			_0024NLD(p3, p2, battleResultStatInfo, num);
 		}
 		else
 		{
-			m_compBattleBase._0024pJd();
+			m_compBattleBase._0024rKd();
 		}
 	}
 
-	public int _0024eud(int _1)
+	public int _0024gvd(int p1)
 	{
-		ConfigDataBuddhaCityInfo configDataBuddhaCityInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaCityInfo(_1);
+		ConfigDataBuddhaCityInfo configDataBuddhaCityInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaCityInfo(p1);
 		ConfigDataBuddhaLevelGroupInfo configDataBuddhaLevelGroupInfo = null;
 		ConfigDataBuddhaLevelGroupInfo configDataBuddhaLevelGroupInfo2 = null;
 		foreach (ConfigDataBuddhaLevelGroupInfo dailyGroup in configDataBuddhaCityInfo.DailyGroups)
@@ -81,39 +81,39 @@ public sealed class GamePlayerCompBuddha : GamePlayerCompBuddhaBase, IGamePlayer
 				configDataBuddhaLevelGroupInfo2 = dailyGroup;
 			}
 		}
-		DateTime dateTime = m_compBasicBase._0024NTd();
-		ILBOperationalActivityBase iLBOperationalActivityBase = _0024sKD(_1);
+		DateTime p2 = m_compBasicBase._0024PUd();
+		ILBOperationalActivityBase iLBOperationalActivityBase = _0024uLD(p1);
 		if (iLBOperationalActivityBase == null)
 		{
 			return configDataBuddhaLevelGroupInfo.ID;
 		}
-		if (iLBOperationalActivityBase._0024tIe(dateTime))
+		if (iLBOperationalActivityBase._0024ike(p2))
 		{
-			return _0024rCb._0024Xue(_1);
+			return _0024Odb._0024MVe(p1);
 		}
 		return -1;
 	}
 
-	public void _0024Eud(int _1)
+	public void _0024Gvd(int p1)
 	{
-		OldRegionCopyBattleType oldRegionCopyBattleType = _0024bNB(_1);
-		BuddhaHighestInfo buddhaHighestInfo = _0024rCb._0024AUe(oldRegionCopyBattleType);
-		if (_0024rCb._0024rue(_1) < buddhaHighestInfo.Difficulty)
+		OldRegionCopyBattleType p2 = _0024JoB(p1);
+		BuddhaHighestInfo buddhaHighestInfo = _0024Odb._0024PVe(p2);
+		if (_0024Odb._0024gVe(p1) < buddhaHighestInfo.Difficulty)
 		{
-			_0024rCb._0024Que(_1, buddhaHighestInfo.Difficulty);
+			_0024Odb._0024FVe(p1, buddhaHighestInfo.Difficulty);
 		}
-		foreach (int item in _0024dNB(_1, buddhaHighestInfo.BattleAchievementIndexes))
+		foreach (int item in _0024LoB(p1, buddhaHighestInfo.BattleAchievementIndexes))
 		{
-			if (!_0024RCb._0024wJd(item))
+			if (!_0024pdb._0024yKd(item))
 			{
-				_0024RCb._0024WJd(item);
+				_0024pdb._0024YKd(item);
 			}
 		}
-		foreach (int item2 in _0024DNB(_1, buddhaHighestInfo.MissionIndexes))
+		foreach (int item2 in _0024moB(p1, buddhaHighestInfo.MissionIndexes))
 		{
-			if (!m_compMissionBase._0024RxD(item2))
+			if (!m_compMissionBase._0024TyD(item2))
 			{
-				m_compMissionBase._0024pxD(item2, out var _);
+				m_compMissionBase._0024ryD(item2, out var _);
 			}
 		}
 	}

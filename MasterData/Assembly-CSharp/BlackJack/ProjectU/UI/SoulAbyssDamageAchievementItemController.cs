@@ -31,17 +31,17 @@ internal class SoulAbyssDamageAchievementItemController : UIControllerBase
 		m_rewardState = gameObject.GetComponent<CommonUIStateController>();
 	}
 
-	public void FillItem(List<BagItem> _1, bool _1, int _1, string _1, bool _1 = false)
+	public void FillItem(List<BagItem> p1, bool p2, int p3, string p4, bool p5 = false)
 	{
 		m_rewardItemCtrl.RegisterDefaultItemClick();
-		string formatDamageNum = SoulAbyssUtility.GetFormatDamageNum(_1);
+		string formatDamageNum = SoulAbyssUtility.GetFormatDamageNum(p3);
 		m_achievementNumText.SetTextSafely(formatDamageNum);
-		m_levelGroup.SetToUIStateExtra(_1);
-		if (_1.Count == 0 || _1.Count > 1)
+		m_levelGroup.SetToUIStateExtra(p4);
+		if (p1.Count == 0 || p1.Count > 1)
 		{
 			Debug.LogWarning("rewardItems.Count is 0 or larger than 1!");
 		}
-		m_rewardItemCtrl.SetItemInfo(_1.get_Item(0), _1);
-		m_rewardState.SetToUIStateExtra(_1 ? "Complete" : "Normal");
+		m_rewardItemCtrl.SetItemInfo(p1.get_Item(0), p5);
+		m_rewardState.SetToUIStateExtra(p2 ? "Complete" : "Normal");
 	}
 }

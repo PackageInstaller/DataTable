@@ -148,18 +148,18 @@ public sealed class ProBotGameCSSSeasonInfo : IMessage<ProBotGameCSSSeasonInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ProBotGameCSSSeasonInfo(ProBotGameCSSSeasonInfo _1)
+	public ProBotGameCSSSeasonInfo(ProBotGameCSSSeasonInfo p1)
 		: this()
 	{
-		GlobalMissionInfos_ = _1.GlobalMissionInfos_.Clone();
-		BattleMissionInfos_ = _1.BattleMissionInfos_.Clone();
-		EntryId_ = _1.EntryId_;
-		CurStage_ = _1.CurStage_;
-		MatchStartTime_ = _1.MatchStartTime_;
-		SeasonEndTime_ = _1.SeasonEndTime_;
-		TotalBotPoints_ = _1.TotalBotPoints_;
-		SeasonReward_ = _1.SeasonReward_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GlobalMissionInfos_ = p1.GlobalMissionInfos_.Clone();
+		BattleMissionInfos_ = p1.BattleMissionInfos_.Clone();
+		EntryId_ = p1.EntryId_;
+		CurStage_ = p1.CurStage_;
+		MatchStartTime_ = p1.MatchStartTime_;
+		SeasonEndTime_ = p1.SeasonEndTime_;
+		TotalBotPoints_ = p1.TotalBotPoints_;
+		SeasonReward_ = p1.SeasonReward_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -169,55 +169,55 @@ public sealed class ProBotGameCSSSeasonInfo : IMessage<ProBotGameCSSSeasonInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBotGameCSSSeasonInfo);
+		return Equals(p1 as ProBotGameCSSSeasonInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBotGameCSSSeasonInfo _1)
+	public bool Equals(ProBotGameCSSSeasonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!GlobalMissionInfos.Equals(_1.GlobalMissionInfos))
+		if (!GlobalMissionInfos.Equals(p1.GlobalMissionInfos))
 		{
 			return false;
 		}
-		if (!BattleMissionInfos.Equals(_1.BattleMissionInfos))
+		if (!BattleMissionInfos.Equals(p1.BattleMissionInfos))
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (CurStage != _1.CurStage)
+		if (CurStage != p1.CurStage)
 		{
 			return false;
 		}
-		if (MatchStartTime != _1.MatchStartTime)
+		if (MatchStartTime != p1.MatchStartTime)
 		{
 			return false;
 		}
-		if (SeasonEndTime != _1.SeasonEndTime)
+		if (SeasonEndTime != p1.SeasonEndTime)
 		{
 			return false;
 		}
-		if (TotalBotPoints != _1.TotalBotPoints)
+		if (TotalBotPoints != p1.TotalBotPoints)
 		{
 			return false;
 		}
-		if (SeasonReward != _1.SeasonReward)
+		if (SeasonReward != p1.SeasonReward)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -264,43 +264,43 @@ public sealed class ProBotGameCSSSeasonInfo : IMessage<ProBotGameCSSSeasonInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		GlobalMissionInfos_.WriteTo(_1, _map_GlobalMissionInfos_codec);
-		BattleMissionInfos_.WriteTo(_1, _map_BattleMissionInfos_codec);
+		GlobalMissionInfos_.WriteTo(p1, _map_GlobalMissionInfos_codec);
+		BattleMissionInfos_.WriteTo(p1, _map_BattleMissionInfos_codec);
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EntryId);
 		}
 		if (CurStage != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CurStage);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CurStage);
 		}
 		if (MatchStartTime != 0L)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt64(MatchStartTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt64(MatchStartTime);
 		}
 		if (SeasonEndTime != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt64(SeasonEndTime);
+			p1.WriteRawTag(48);
+			p1.WriteInt64(SeasonEndTime);
 		}
 		if (TotalBotPoints != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(TotalBotPoints);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(TotalBotPoints);
 		}
 		if (SeasonReward)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(SeasonReward);
+			p1.WriteRawTag(64);
+			p1.WriteBool(SeasonReward);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,74 +342,74 @@ public sealed class ProBotGameCSSSeasonInfo : IMessage<ProBotGameCSSSeasonInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBotGameCSSSeasonInfo _1)
+	public void MergeFrom(ProBotGameCSSSeasonInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			GlobalMissionInfos_.Add(_1.GlobalMissionInfos_);
-			BattleMissionInfos_.Add(_1.BattleMissionInfos_);
-			if (_1.EntryId != 0)
+			GlobalMissionInfos_.Add(p1.GlobalMissionInfos_);
+			BattleMissionInfos_.Add(p1.BattleMissionInfos_);
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.CurStage != 0)
+			if (p1.CurStage != 0)
 			{
-				CurStage = _1.CurStage;
+				CurStage = p1.CurStage;
 			}
-			if (_1.MatchStartTime != 0L)
+			if (p1.MatchStartTime != 0L)
 			{
-				MatchStartTime = _1.MatchStartTime;
+				MatchStartTime = p1.MatchStartTime;
 			}
-			if (_1.SeasonEndTime != 0L)
+			if (p1.SeasonEndTime != 0L)
 			{
-				SeasonEndTime = _1.SeasonEndTime;
+				SeasonEndTime = p1.SeasonEndTime;
 			}
-			if (_1.TotalBotPoints != 0)
+			if (p1.TotalBotPoints != 0)
 			{
-				TotalBotPoints = _1.TotalBotPoints;
+				TotalBotPoints = p1.TotalBotPoints;
 			}
-			if (_1.SeasonReward)
+			if (p1.SeasonReward)
 			{
-				SeasonReward = _1.SeasonReward;
+				SeasonReward = p1.SeasonReward;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				GlobalMissionInfos_.AddEntriesFrom(_1, _map_GlobalMissionInfos_codec);
+				GlobalMissionInfos_.AddEntriesFrom(p1, _map_GlobalMissionInfos_codec);
 				break;
 			case 18u:
-				BattleMissionInfos_.AddEntriesFrom(_1, _map_BattleMissionInfos_codec);
+				BattleMissionInfos_.AddEntriesFrom(p1, _map_BattleMissionInfos_codec);
 				break;
 			case 24u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 32u:
-				CurStage = _1.ReadInt32();
+				CurStage = p1.ReadInt32();
 				break;
 			case 40u:
-				MatchStartTime = _1.ReadInt64();
+				MatchStartTime = p1.ReadInt64();
 				break;
 			case 48u:
-				SeasonEndTime = _1.ReadInt64();
+				SeasonEndTime = p1.ReadInt64();
 				break;
 			case 56u:
-				TotalBotPoints = _1.ReadInt32();
+				TotalBotPoints = p1.ReadInt32();
 				break;
 			case 64u:
-				SeasonReward = _1.ReadBool();
+				SeasonReward = p1.ReadBool();
 				break;
 			}
 		}

@@ -6,125 +6,129 @@ namespace ProjectU.BT;
 
 public interface ICastSkillAIAgent
 {
-	void _0024LZc(ref List<SkillCastPreview> _1);
+	bool FilterSkillCastPreviewsByHealAndConvertSummonFriendlyTargets(ActorSkillBase p1, ref List<SkillCastPreview> p2);
 
-	void _0024mZc(ref List<SkillCastPreview> _1);
+	bool FilterSkillCastPreviewsByConvertibleSummon(ActorSkillBase p1, ref List<SkillCastPreview> p2);
 
-	void _0024MZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByHealthPercentHighest(ref List<SkillCastPreview> p1);
 
-	void _0024nZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByEffectableActorsExistsDebuffCountMax(ref List<SkillCastPreview> p1);
 
-	void _0024NZc(int _1, ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByEffectableActorsExistsBuffCountMax(ref List<SkillCastPreview> p1);
 
-	void _0024oZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByEffectableActorsCountMax(ref List<SkillCastPreview> p1);
 
-	void _0024OZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByEffectableActorsHealthPercentLessCountMax(int p1, ref List<SkillCastPreview> p2);
 
-	void _0024pZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByEffectableActorsExceptSelfCountMax(ref List<SkillCastPreview> p1);
 
-	void _0024PZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByEffectableActorsCountMin(ref List<SkillCastPreview> p1);
 
-	void _0024qZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByActorArmorLowest(ref List<SkillCastPreview> p1);
 
-	void _0024QZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByActorArmorHighest(ref List<SkillCastPreview> p1);
 
-	void _0024rZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByActorAttackHighest(ref List<SkillCastPreview> p1);
 
-	void _0024RZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByActorPhysicAttackHighest(ref List<SkillCastPreview> p1);
 
-	void _0024sZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByActorSpiritAttackHighest(ref List<SkillCastPreview> p1);
 
-	void _0024SZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByActorDistanceShortest(ref List<SkillCastPreview> p1);
 
-	void _0024tZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByActorDistanceLongest(ref List<SkillCastPreview> p1);
 
-	void _0024TZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByActorDebuffCountMax(ref List<SkillCastPreview> p1);
 
-	void _0024uZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByActorBuffCountMax(ref List<SkillCastPreview> p1);
 
-	void _0024UZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByActorRestraint(ref List<SkillCastPreview> p1);
 
-	void _0024vZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByActorHpValueMin(ref List<SkillCastPreview> p1);
 
-	void _0024VZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByActorHpValueMax(ref List<SkillCastPreview> p1);
 
-	bool _0024wZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByExceptSelf(ref List<SkillCastPreview> p1);
 
-	bool _0024WZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsBySelectGridNearestThenNearestEnemyActor(ref List<SkillCastPreview> p1);
 
-	void _0024xZc(List<CareerType> _1, ref List<SkillCastPreview> _1);
+	bool FilterSkillCastPreviewsBySelectGridMostEnemyNearestFriendlyActor(ref List<SkillCastPreview> p1);
 
-	string _0024XZc();
+	bool FilterSkillCastPreviewsBySelectGridMostFriendlyNearestEnemyActor(ref List<SkillCastPreview> p1);
 
-	void _0024yZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByCareerTypes(List<CareerType> p1, ref List<SkillCastPreview> p2);
 
-	void _0024YZc(ref List<SkillCastPreview> _1);
+	string GetCurrentBtName();
 
-	void _0024zZc(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsBySpecialRestraint(ref List<SkillCastPreview> p1);
 
-	void _0024ZZc(int _1, ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByStayGridMostFriendlyActorNearestEnemy(ref List<SkillCastPreview> p1);
 
-	void _0024aaC(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByStayGridMostFriendlyActorNearestFriendly(ref List<SkillCastPreview> p1);
 
-	void _0024AaC(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByStayGridExistsFacilitie(int p1, ref List<SkillCastPreview> p2);
 
-	void _0024baC(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByStayGridMoveGridCountMax(ref List<SkillCastPreview> p1);
 
-	void _0024BaC(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByStayGridNearestTheNearestEnemyActor(ref List<SkillCastPreview> p1);
 
-	void _0024caC(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByStayGridNearestTheNearestTeammateActor(ref List<SkillCastPreview> p1);
 
-	void _0024CaC(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByStayGridNearestThenNearestFriendlyActor(ref List<SkillCastPreview> p1);
 
-	void _0024daC(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByStayGridFarthestNormalAttack2EnemyActor(ref List<SkillCastPreview> p1);
 
-	void _0024DaC(ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByStayGridFarthestTheNearestEnemyActor(ref List<SkillCastPreview> p1);
 
-	int _0024eaC();
+	void FilterSkillCastPreviewsByNonFightBack(ref List<SkillCastPreview> p1);
 
-	int _0024EaC(ActorSkillBase _1);
+	void FilterSkillCastPreviewsByNonActorRestraint(ref List<SkillCastPreview> p1);
 
-	AITargetFlag _0024faC(ActorSkillBase _1);
+	int GetCurrHealthPercent();
 
-	bool _0024FaC(bool _1, ref List<SkillCastPreview> _1);
+	int GetSkillId(ActorSkillBase p1);
 
-	void _0024gaC(ref List<SkillCastPreview> _1);
+	AITargetFlag GetSkillAITargetFlag(ActorSkillBase p1);
 
-	bool _0024GaC(bool _1, ref List<SkillCastPreview> _1);
+	bool FilterSkillCastPreviewsByKillActor(bool p1, ref List<SkillCastPreview> p2);
 
-	bool _0024haC(bool _1, ref List<SkillCastPreview> _1);
+	void FilterSkillCastPreviewsByActorHealthPercentLowest(ref List<SkillCastPreview> p1);
 
-	bool _0024HaC(bool _1, ref List<SkillCastPreview> _1);
+	bool FilterSkillCastPreviewsByActorExistsCoolDownSkill(bool p1, ref List<SkillCastPreview> p2);
 
-	bool _0024iaC(int _1, bool _1, ref List<SkillCastPreview> _1);
+	bool FilterSkillCastPreviewsByActorExistsDebuff(bool p1, ref List<SkillCastPreview> p2);
 
-	bool _0024IaC(int _1, bool _1, ref List<SkillCastPreview> _1);
+	bool FilterSkillCastPreviewsByActorExistsBuff(bool p1, ref List<SkillCastPreview> p2);
 
-	bool _0024jaC(int _1, bool _1, ref List<SkillCastPreview> _1);
+	bool FilterSkillCastPreviewsByEffectableActorCountGreaterThan(int p1, bool p2, ref List<SkillCastPreview> p3);
 
-	bool _0024JaC(int _1, bool _1, ref List<SkillCastPreview> _1);
+	bool FilterSkillCastPreviewsByEffectableActorExistSkillInCDCountGreaterThan(int p1, bool p2, ref List<SkillCastPreview> p3);
 
-	bool _0024kaC(bool _1, int _1, ref List<SkillCastPreview> _1);
+	bool FilterSkillCastPreviewsByEffectableActorExistDebuffCountGreaterThan(int p1, bool p2, ref List<SkillCastPreview> p3);
 
-	bool _0024KaC(ActorSkillBase _1, SkillGroup _1);
+	bool FilterSkillCastPreviewsByEffectableActorExistBuffCountGreaterThan(int p1, bool p2, ref List<SkillCastPreview> p3);
 
-	bool _0024laC(int _1, int _1, bool _1, ref List<SkillCastPreview> _1);
+	bool FilterSkillCastPreviewsByEffectableActorsCountLess(bool p1, int p2, ref List<SkillCastPreview> p3);
 
-	bool _0024LaC(int _1, bool _1, ref List<SkillCastPreview> _1);
+	bool IsSkillGroup(ActorSkillBase p1, SkillGroup p2);
 
-	bool _0024maC(int _1, bool _1, ref List<SkillCastPreview> _1);
+	bool FilterSkillCastPreviewsByEffectableActorHealthPercentLessThanCountGreaterThan(int p1, int p2, bool p3, ref List<SkillCastPreview> p4);
 
-	bool _0024MaC(ref List<SkillCastPreview> _1);
+	bool FilterSkillCastPreviewsByActorHealthPercentLess(int p1, bool p2, ref List<SkillCastPreview> p3);
 
-	void _0024naC(ref List<SkillCastPreview> _1);
+	bool FilterSkillCastPreviewsByInEnemyNormalAttackRangeActorCountGreaterThan(int p1, bool p2, ref List<SkillCastPreview> p3);
 
-	void _0024NaC(ref List<SkillCastPreview> _1);
+	bool _0024HbC(ref List<SkillCastPreview> p1);
 
-	void _0024oaC();
+	void FilterSkillCastPreviewsNotSelf(ref List<SkillCastPreview> p1);
 
-	TeamAIType _0024OaC();
+	void FilterSkillCastPreviewsBySelectGrid2MostFriendlyActorNearestEnemy(ref List<SkillCastPreview> p1);
 
-	TeamMemberAIType _0024paC();
+	void ResetSkillForEach();
 
-	bool _0024PaC(List<SkillCastPreview> _1);
+	TeamAIType GetTeamAIType();
+
+	TeamMemberAIType GetTeamMemberAIType();
+
+	bool GenerateSkillCastCmd(List<SkillCastPreview> p1);
 }

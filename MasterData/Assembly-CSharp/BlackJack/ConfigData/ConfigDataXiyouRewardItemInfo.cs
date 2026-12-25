@@ -134,7 +134,7 @@ public sealed class ConfigDataXiyouRewardItemInfo : IMessage<ConfigDataXiyouRewa
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouRewardItemInfo()
@@ -142,17 +142,17 @@ public sealed class ConfigDataXiyouRewardItemInfo : IMessage<ConfigDataXiyouRewa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXiyouRewardItemInfo(ConfigDataXiyouRewardItemInfo _1)
+	public ConfigDataXiyouRewardItemInfo(ConfigDataXiyouRewardItemInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RewardType_ = _1.RewardType_;
-		Probability_ = _1.Probability_;
-		P1_ = _1.P1_;
-		P2_ = _1.P2_;
-		P3_ = _1.P3_.Clone();
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RewardType_ = p1.RewardType_;
+		Probability_ = p1.Probability_;
+		P1_ = p1.P1_;
+		P2_ = p1.P2_;
+		P3_ = p1.P3_.Clone();
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -162,51 +162,51 @@ public sealed class ConfigDataXiyouRewardItemInfo : IMessage<ConfigDataXiyouRewa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXiyouRewardItemInfo);
+		return Equals(p1 as ConfigDataXiyouRewardItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXiyouRewardItemInfo _1)
+	public bool Equals(ConfigDataXiyouRewardItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (RewardType != _1.RewardType)
+		if (RewardType != p1.RewardType)
 		{
 			return false;
 		}
-		if (Probability != _1.Probability)
+		if (Probability != p1.Probability)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (P2 != _1.P2)
+		if (P2 != p1.P2)
 		{
 			return false;
 		}
-		if (!P3_.Equals(_1.P3_))
+		if (!P3_.Equals(p1.P3_))
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -252,42 +252,42 @@ public sealed class ConfigDataXiyouRewardItemInfo : IMessage<ConfigDataXiyouRewa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (RewardType != XiyouRewardType.XiyouRewardType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)RewardType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)RewardType);
 		}
 		if (Probability != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Probability);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Probability);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(P1);
 		}
 		if (P2 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(P2);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(P2);
 		}
-		P3_.WriteTo(_1, _repeated_P3_codec);
+		P3_.WriteTo(p1, _repeated_P3_codec);
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -328,36 +328,36 @@ public sealed class ConfigDataXiyouRewardItemInfo : IMessage<ConfigDataXiyouRewa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXiyouRewardItemInfo _1)
+	public void MergeFrom(ConfigDataXiyouRewardItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.RewardType != XiyouRewardType.XiyouRewardType_None)
+		if (p1.RewardType != XiyouRewardType.XiyouRewardType_None)
 		{
-			RewardType = _1.RewardType;
+			RewardType = p1.RewardType;
 		}
-		if (_1.Probability != 0)
+		if (p1.Probability != 0)
 		{
-			Probability = _1.Probability;
+			Probability = p1.Probability;
 		}
-		if (_1.P1 != 0)
+		if (p1.P1 != 0)
 		{
-			P1 = _1.P1;
+			P1 = p1.P1;
 		}
-		if (_1.P2 != 0)
+		if (p1.P2 != 0)
 		{
-			P2 = _1.P2;
+			P2 = p1.P2;
 		}
 		if (P3_ == CommonFields.DefaultInts)
 		{
 			P3_ = CommonFields.TempInts;
-			P3_.Add(_1.P3_);
+			P3_.Add(p1.P3_);
 			if (P3_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -369,47 +369,47 @@ public sealed class ConfigDataXiyouRewardItemInfo : IMessage<ConfigDataXiyouRewa
 		}
 		else
 		{
-			P3_.Add(_1.P3_);
+			P3_.Add(p1.P3_);
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				RewardType_ = (XiyouRewardType)_1.ReadEnum();
+				RewardType_ = (XiyouRewardType)p1.ReadEnum();
 				break;
 			case 32u:
-				Probability = _1.ReadInt32();
+				Probability = p1.ReadInt32();
 				break;
 			case 40u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 48u:
-				P2 = _1.ReadInt32();
+				P2 = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (P3_ == CommonFields.DefaultInts)
 				{
 					P3_ = CommonFields.TempInts;
-					P3_.AddEntriesFrom(_1, _repeated_P3_codec);
+					P3_.AddEntriesFrom(p1, _repeated_P3_codec);
 					if (P3_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -421,11 +421,11 @@ public sealed class ConfigDataXiyouRewardItemInfo : IMessage<ConfigDataXiyouRewa
 				}
 				else
 				{
-					P3_.AddEntriesFrom(_1, _repeated_P3_codec);
+					P3_.AddEntriesFrom(p1, _repeated_P3_codec);
 				}
 				break;
 			case 66u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

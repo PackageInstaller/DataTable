@@ -6,15 +6,15 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class ExchangeStoreDataSection : ExchangeStoreDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		ExchangeStoreDataSectionNtf exchangeStoreDataSectionNtf = _1 as ExchangeStoreDataSectionNtf;
-		_0024Kcb((ushort)exchangeStoreDataSectionNtf.Version, (ushort)exchangeStoreDataSectionNtf.Version);
-		foreach (ProExchangeStoreInfo exchangeStore2 in exchangeStoreDataSectionNtf.ExchangeStores)
+		ExchangeStoreDataSectionNtf exchangeStoreDataSectionNtf = p1 as ExchangeStoreDataSectionNtf;
+		_0024PCb((ushort)exchangeStoreDataSectionNtf.Version, (ushort)exchangeStoreDataSectionNtf.Version);
+		foreach (ProExchangeStoreInfo exchangeStore in exchangeStoreDataSectionNtf.ExchangeStores)
 		{
-			ExchangeStore exchangeStore = PBTransformer._0024ozb(exchangeStore2);
-			_0024avc(exchangeStore);
+			ExchangeStore p2 = PBTransformer._0024VZb(exchangeStore);
+			_0024vVc(p2);
 		}
 	}
 }

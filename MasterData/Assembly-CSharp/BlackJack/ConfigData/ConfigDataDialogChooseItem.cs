@@ -103,7 +103,7 @@ public sealed class ConfigDataDialogChooseItem : IMessage<ConfigDataDialogChoose
 		}
 	}
 
-	public string Words => ConfigDataUtils._0024MGb(WordsStrKey);
+	public string Words => ConfigDataUtils._0024Shb(WordsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDialogChooseItem()
@@ -111,15 +111,15 @@ public sealed class ConfigDataDialogChooseItem : IMessage<ConfigDataDialogChoose
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDialogChooseItem(ConfigDataDialogChooseItem _1)
+	public ConfigDataDialogChooseItem(ConfigDataDialogChooseItem p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		IsFireDialog_ = _1.IsFireDialog_;
-		DialogId_ = _1.DialogId_;
-		SceneActionIdList_ = _1.SceneActionIdList_.Clone();
-		WordsStrKey_ = _1.WordsStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		IsFireDialog_ = p1.IsFireDialog_;
+		DialogId_ = p1.DialogId_;
+		SceneActionIdList_ = p1.SceneActionIdList_.Clone();
+		WordsStrKey_ = p1.WordsStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,43 +129,43 @@ public sealed class ConfigDataDialogChooseItem : IMessage<ConfigDataDialogChoose
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDialogChooseItem);
+		return Equals(p1 as ConfigDataDialogChooseItem);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDialogChooseItem _1)
+	public bool Equals(ConfigDataDialogChooseItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (IsFireDialog != _1.IsFireDialog)
+		if (IsFireDialog != p1.IsFireDialog)
 		{
 			return false;
 		}
-		if (DialogId != _1.DialogId)
+		if (DialogId != p1.DialogId)
 		{
 			return false;
 		}
-		if (!SceneActionIdList_.Equals(_1.SceneActionIdList_))
+		if (!SceneActionIdList_.Equals(p1.SceneActionIdList_))
 		{
 			return false;
 		}
-		if (WordsStrKey != _1.WordsStrKey)
+		if (WordsStrKey != p1.WordsStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -203,32 +203,32 @@ public sealed class ConfigDataDialogChooseItem : IMessage<ConfigDataDialogChoose
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (IsFireDialog)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsFireDialog);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsFireDialog);
 		}
 		if (DialogId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DialogId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DialogId);
 		}
-		SceneActionIdList_.WriteTo(_1, _repeated_SceneActionIdList_codec);
+		SceneActionIdList_.WriteTo(p1, _repeated_SceneActionIdList_codec);
 		if (WordsStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(WordsStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(WordsStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -261,28 +261,28 @@ public sealed class ConfigDataDialogChooseItem : IMessage<ConfigDataDialogChoose
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDialogChooseItem _1)
+	public void MergeFrom(ConfigDataDialogChooseItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.IsFireDialog)
+		if (p1.IsFireDialog)
 		{
-			IsFireDialog = _1.IsFireDialog;
+			IsFireDialog = p1.IsFireDialog;
 		}
-		if (_1.DialogId != 0)
+		if (p1.DialogId != 0)
 		{
-			DialogId = _1.DialogId;
+			DialogId = p1.DialogId;
 		}
 		if (SceneActionIdList_ == CommonFields.DefaultInts)
 		{
 			SceneActionIdList_ = CommonFields.TempInts;
-			SceneActionIdList_.Add(_1.SceneActionIdList_);
+			SceneActionIdList_.Add(p1.SceneActionIdList_);
 			if (SceneActionIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -294,41 +294,41 @@ public sealed class ConfigDataDialogChooseItem : IMessage<ConfigDataDialogChoose
 		}
 		else
 		{
-			SceneActionIdList_.Add(_1.SceneActionIdList_);
+			SceneActionIdList_.Add(p1.SceneActionIdList_);
 		}
-		if (_1.WordsStrKey.Length != 0)
+		if (p1.WordsStrKey.Length != 0)
 		{
-			WordsStrKey = _1.WordsStrKey;
+			WordsStrKey = p1.WordsStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				IsFireDialog = _1.ReadBool();
+				IsFireDialog = p1.ReadBool();
 				break;
 			case 32u:
-				DialogId = _1.ReadInt32();
+				DialogId = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (SceneActionIdList_ == CommonFields.DefaultInts)
 				{
 					SceneActionIdList_ = CommonFields.TempInts;
-					SceneActionIdList_.AddEntriesFrom(_1, _repeated_SceneActionIdList_codec);
+					SceneActionIdList_.AddEntriesFrom(p1, _repeated_SceneActionIdList_codec);
 					if (SceneActionIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -340,11 +340,11 @@ public sealed class ConfigDataDialogChooseItem : IMessage<ConfigDataDialogChoose
 				}
 				else
 				{
-					SceneActionIdList_.AddEntriesFrom(_1, _repeated_SceneActionIdList_codec);
+					SceneActionIdList_.AddEntriesFrom(p1, _repeated_SceneActionIdList_codec);
 				}
 				break;
 			case 50u:
-				WordsStrKey = string.Intern(_1.ReadString());
+				WordsStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

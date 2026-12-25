@@ -95,14 +95,14 @@ public sealed class ProActivityCampInfo : IMessage<ProActivityCampInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ProActivityCampInfo(ProActivityCampInfo _1)
+	public ProActivityCampInfo(ProActivityCampInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		Level_ = _1.Level_;
-		Exp_ = _1.Exp_;
-		LastLevelRank_ = _1.LastLevelRank_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		Level_ = p1.Level_;
+		Exp_ = p1.Exp_;
+		LastLevelRank_ = p1.LastLevelRank_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProActivityCampInfo : IMessage<ProActivityCampInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProActivityCampInfo);
+		return Equals(p1 as ProActivityCampInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProActivityCampInfo _1)
+	public bool Equals(ProActivityCampInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Exp != _1.Exp)
+		if (Exp != p1.Exp)
 		{
 			return false;
 		}
-		if (LastLevelRank != _1.LastLevelRank)
+		if (LastLevelRank != p1.LastLevelRank)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProActivityCampInfo : IMessage<ProActivityCampInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Level);
 		}
 		if (Exp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Exp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Exp);
 		}
 		if (LastLevelRank != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(LastLevelRank);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(LastLevelRank);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProActivityCampInfo : IMessage<ProActivityCampInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProActivityCampInfo _1)
+	public void MergeFrom(ProActivityCampInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.Exp != 0)
+			if (p1.Exp != 0)
 			{
-				Exp = _1.Exp;
+				Exp = p1.Exp;
 			}
-			if (_1.LastLevelRank != 0)
+			if (p1.LastLevelRank != 0)
 			{
-				LastLevelRank = _1.LastLevelRank;
+				LastLevelRank = p1.LastLevelRank;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 24u:
-				Exp = _1.ReadInt32();
+				Exp = p1.ReadInt32();
 				break;
 			case 32u:
-				LastLevelRank = _1.ReadInt32();
+				LastLevelRank = p1.ReadInt32();
 				break;
 			}
 		}

@@ -38,32 +38,32 @@ public class CrosswordLevelUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(List<int> _1)
+	public void UpdatePanel(List<int> p1)
 	{
 		for (int i = 0; i < m_levelItemList.Count; i++)
 		{
-			if (i < _1.Count)
+			if (i < p1.Count)
 			{
-				m_levelItemList.get_Item(i).SetActiveSafely(_1: true);
-				m_levelItemList.get_Item(i).UpdateItem(_1.get_Item(i));
+				m_levelItemList.get_Item(i).SetActiveSafely(p2: true);
+				m_levelItemList.get_Item(i).UpdateItem(p1.get_Item(i));
 			}
 			else
 			{
-				m_levelItemList.get_Item(i).SetActiveSafely(_1: false);
+				m_levelItemList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	private void OnLevelItemClick(int _1)
+	private void OnLevelItemClick(int p1)
 	{
 		if (EventOnLevelItemClick != null)
 		{
-			EventOnLevelItemClick(_1);
+			EventOnLevelItemClick(p1);
 		}
 	}
 }

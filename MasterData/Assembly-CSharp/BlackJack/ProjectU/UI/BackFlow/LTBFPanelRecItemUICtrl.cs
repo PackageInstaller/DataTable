@@ -58,32 +58,32 @@ public class LTBFPanelRecItemUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_recItemChangeBtn.AddClickListener(OnRecItemChangeClick);
 		m_itemPool.Setup(m_recItemPrefab, m_recItemPrefabRoot);
-		m_recItemPrefab.SetActiveSafely(_1: false);
+		m_recItemPrefab.SetActiveSafely(p2: false);
 	}
 
-	public virtual void UpdateRecItemInfo(BackFlowRecommendItemInfo _1)
+	public virtual void UpdateRecItemInfo(BackFlowRecommendItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("recItemInfo is null!");
 			return;
 		}
-		ConfigDataBackFlowRecommendItemInfo recConfigInfo = ConfigDataLoader.Instance.GetConfigDataBackFlowRecommendItemInfo(_1.Id);
+		ConfigDataBackFlowRecommendItemInfo recConfigInfo = ConfigDataLoader.Instance.GetConfigDataBackFlowRecommendItemInfo(p1.Id);
 		if (recConfigInfo == null || !m_recTypeStateMapping.TryGetValue(recConfigInfo.Type, out var value))
 		{
-			Debug.Log("StateName not found:" + _1.Id);
+			Debug.Log("StateName not found:" + p1.Id);
 			return;
 		}
-		m_recTypeState.SetToUIStateExtra(value, _1: false, _1: true, delegate
+		m_recTypeState.SetToUIStateExtra(value, p2: false, p3: true, (bool flag) =>
 		{
-			m_recItemTitle.SetTextSafely(ConfigDataUtils._0024MGb(recConfigInfo.TitleStrKey));
-			m_recItemSubTitle.SetTextSafely(ConfigDataUtils._0024MGb(recConfigInfo.SubTitleStrKey));
-			m_recItemDesc.SetTextSafely(ConfigDataUtils._0024MGb(recConfigInfo.DescriptionStrKey));
+			m_recItemTitle.SetTextSafely(ConfigDataUtils._0024Shb(recConfigInfo.TitleStrKey));
+			m_recItemSubTitle.SetTextSafely(ConfigDataUtils._0024Shb(recConfigInfo.SubTitleStrKey));
+			m_recItemDesc.SetTextSafely(ConfigDataUtils._0024Shb(recConfigInfo.DescriptionStrKey));
 		});
 		m_itemPool.Deactive();
-		if (_1 is BackFlowRecommendPowerItemInfo)
+		if (p1 is BackFlowRecommendPowerItemInfo)
 		{
-			foreach (int characterId in ((BackFlowRecommendPowerItemInfo)_1).CharacterIds)
+			foreach (int characterId in ((BackFlowRecommendPowerItemInfo)p1).CharacterIds)
 			{
 				m_itemPool.Allocate().ShowHeroIcon(characterId, recConfigInfo.ID);
 			}
@@ -99,7 +99,7 @@ public class LTBFPanelRecItemUICtrl : UIControllerBase
 				}
 			}
 		}
-		m_recItemInfo = _1;
+		m_recItemInfo = p1;
 	}
 
 	protected virtual void OnRecItemChangeClick()

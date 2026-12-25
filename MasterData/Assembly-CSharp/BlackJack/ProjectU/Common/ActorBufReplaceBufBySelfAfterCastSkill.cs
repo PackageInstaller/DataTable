@@ -4,17 +4,17 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufReplaceBufBySelfAfterCastSkill : ActorBufReplaceBuf
 {
-	public ActorBufReplaceBufBySelfAfterCastSkill(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufReplaceBufBySelfAfterCastSkill(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024Vr(), _0024pr(), _0024Pr());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024Wr(), _0024qr(), _0024Qr());
 	}
 
-	protected int _0024Vr()
+	protected int _0024Wr()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}

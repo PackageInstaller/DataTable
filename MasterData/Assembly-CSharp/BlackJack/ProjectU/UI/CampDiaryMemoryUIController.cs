@@ -60,11 +60,11 @@ public class CampDiaryMemoryUIController : UIControllerBase
 
 	public void UpdateView()
 	{
-		int num = m_playerContext.GamePlayer._0024LDD();
+		int num = m_playerContext.GamePlayer._0024NED();
 		int num2 = 0;
 		foreach (KeyValuePair<int, ConfigDataCampDiaryMemory> item in ConfigDataLoader.Instance.GetAllConfigDataCampDiaryMemory())
 		{
-			if (m_playerContext.GamePlayer._0024CLD(item.Value.ID) && item.Value.ID > num2)
+			if (m_playerContext.GamePlayer._0024EMD(item.Value.ID) && item.Value.ID > num2)
 			{
 				num2 = item.Value.ID;
 			}
@@ -85,15 +85,15 @@ public class CampDiaryMemoryUIController : UIControllerBase
 	private void UpdateMainRoleIdsBtn()
 	{
 		RepeatedField<int> mainRoleIds = m_diaryMemory.MainRoleIds;
-		Button[] array = new Button[3] { m_mainRole1Btn, m_mainRole2Btn, m_mainRole3Btn };
-		UpdateBtnLst(mainRoleIds, array, MemoryBtnType.MainRole);
+		Button[] p = new Button[3] { m_mainRole1Btn, m_mainRole2Btn, m_mainRole3Btn };
+		UpdateBtnLst(mainRoleIds, p, MemoryBtnType.MainRole);
 	}
 
 	private void UpdateHeroIdsBtn()
 	{
 		RepeatedField<int> scenarioIds = m_diaryMemory.ScenarioIds;
-		Button[] array = new Button[6] { m_heroRole1Btn, m_heroRole2Btn, m_heroRole3Btn, m_heroRole4Btn, m_heroRole5Btn, m_heroRole6Btn };
-		UpdateBtnLst(scenarioIds, array, MemoryBtnType.ScenarioId);
+		Button[] p = new Button[6] { m_heroRole1Btn, m_heroRole2Btn, m_heroRole3Btn, m_heroRole4Btn, m_heroRole5Btn, m_heroRole6Btn };
+		UpdateBtnLst(scenarioIds, p, MemoryBtnType.ScenarioId);
 	}
 
 	private void UpdateOtherBtn()
@@ -105,15 +105,15 @@ public class CampDiaryMemoryUIController : UIControllerBase
 		UpdateOtherItemBtn(m_diaryMemory.memoryIds, m_memoryBtn, MemoryBtnType.MemoryId);
 	}
 
-	private void UpdateOtherItemBtn(List<int> _1, Button _1, MemoryBtnType _1)
+	private void UpdateOtherItemBtn(List<int> p1, Button p2, MemoryBtnType p3)
 	{
 		List<ConfigDataOperationInCamp> list = new List<ConfigDataOperationInCamp>();
-		List<ConfigDataOperationInCamp> _2 = new List<ConfigDataOperationInCamp>();
+		List<ConfigDataOperationInCamp> p4 = new List<ConfigDataOperationInCamp>();
 		list.Clear();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			CampDiaryUtils.GetOperationsByCharId(ref _2, item);
-			foreach (ConfigDataOperationInCamp item2 in _2)
+			CampDiaryUtils.GetOperationsByCharId(ref p4, item);
+			foreach (ConfigDataOperationInCamp item2 in p4)
 			{
 				if (list.Count == 0 || !list.Contains(item2))
 				{
@@ -122,28 +122,28 @@ public class CampDiaryMemoryUIController : UIControllerBase
 			}
 		}
 		list.Sort(CampDiaryUtils.SortOperationInCamp);
-		ShowOtherItemBtn(_1, list, _1);
-		if (m_otherOperationLst.ContainsKey(_1))
+		ShowOtherItemBtn(p2, list, p3);
+		if (m_otherOperationLst.ContainsKey(p3))
 		{
-			m_otherOperationLst.set_Item(_1, list);
+			m_otherOperationLst.set_Item(p3, list);
 		}
 		else
 		{
-			m_otherOperationLst.Add(_1, list);
+			m_otherOperationLst.Add(p3, list);
 		}
 	}
 
-	private void UpdateBtnLst(List<int> _1, Button[] _1, MemoryBtnType _1)
+	private void UpdateBtnLst(List<int> p1, Button[] p2, MemoryBtnType p3)
 	{
-		for (int i = 0; i < _1.Length; i++)
+		for (int i = 0; i < p2.Length; i++)
 		{
-			if (i < _1.Count)
+			if (i < p1.Count)
 			{
-				UpdateItemBtn(_1[i], _1.get_Item(i), _1);
+				UpdateItemBtn(p2[i], p1.get_Item(i), p3);
 			}
 			else
 			{
-				UpdateItemBtn(_1[i], 0, _1);
+				UpdateItemBtn(p2[i], 0, p3);
 			}
 		}
 	}
@@ -153,48 +153,48 @@ public class CampDiaryMemoryUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	private void ShowOtherList(MemoryBtnType _1)
+	private void ShowOtherList(MemoryBtnType p1)
 	{
-		if (m_otherOperationLst.ContainsKey(_1) && EventOnShowList != null)
+		if (m_otherOperationLst.ContainsKey(p1) && EventOnShowList != null)
 		{
-			EventOnShowList(m_otherOperationLst.get_Item(_1), _1);
+			EventOnShowList(m_otherOperationLst.get_Item(p1), p1);
 		}
 	}
 
-	private void ShowOtherItemBtn(Button _1, List<ConfigDataOperationInCamp> _1, MemoryBtnType _1)
+	private void ShowOtherItemBtn(Button p1, List<ConfigDataOperationInCamp> p2, MemoryBtnType p3)
 	{
-		CommonUIStateController component = _1.GetComponent<CommonUIStateController>();
-		CommonUIStateController component2 = GameObjectUtility.FindChildGameObject_R(_1.gameObject, "LabelRoot").GetComponent<CommonUIStateController>();
-		Text component3 = GameObjectUtility.FindChildGameObject_R(GameObjectUtility.FindChildGameObject_R(_1.gameObject, "NumBGImage").gameObject, "Text").GetComponent<Text>();
-		GameObject gameObject = GameObjectUtility.FindChildGameObject_R(_1.gameObject, "CharImage");
-		GameObject gameObject2 = GameObjectUtility.FindChildGameObject_R(_1.gameObject, "CharBgImage");
-		Image image = ((gameObject != null) ? gameObject.GetComponent<Image>() : null);
-		Image image2 = ((gameObject2 != null) ? gameObject2.GetComponent<Image>() : null);
-		_1.onClick.RemoveAllListeners();
-		if (_1.Count > 0)
+		CommonUIStateController component = p1.GetComponent<CommonUIStateController>();
+		CommonUIStateController component2 = GameObjectUtility.FindChildGameObject_R(p1.gameObject, "LabelRoot").GetComponent<CommonUIStateController>();
+		Text component3 = GameObjectUtility.FindChildGameObject_R(GameObjectUtility.FindChildGameObject_R(p1.gameObject, "NumBGImage").gameObject, "Text").GetComponent<Text>();
+		GameObject gameObject = GameObjectUtility.FindChildGameObject_R(p1.gameObject, "CharImage");
+		GameObject gameObject2 = GameObjectUtility.FindChildGameObject_R(p1.gameObject, "CharBgImage");
+		Image p4 = ((gameObject != null) ? gameObject.GetComponent<Image>() : null);
+		Image p5 = ((gameObject2 != null) ? gameObject2.GetComponent<Image>() : null);
+		p1.onClick.RemoveAllListeners();
+		if (p2.Count > 0)
 		{
-			_1.SetActiveSafely(_1: true);
-			_1.onClick.AddListener(() =>
+			p1.SetActiveSafely(p2: true);
+			p1.onClick.AddListener(() =>
 			{
-				ShowOtherList(_1);
+				ShowOtherList(p3);
 			});
 			component.SetToUIStateExtra("Hero");
 			if ((bool)component3)
 			{
-				component3.text = _1.FindAll((ConfigDataOperationInCamp configDataOperationInCamp) => m_playerContext.GamePlayer._0024ALD(configDataOperationInCamp.ID)).Count + "/" + _1.Count;
+				component3.text = p2.FindAll((ConfigDataOperationInCamp configDataOperationInCamp) => m_playerContext.GamePlayer._0024CMD(configDataOperationInCamp.ID)).Count + "/" + p2.Count;
 			}
-			int charInCampId = _1.get_Item(0).CharInCampId;
+			int charInCampId = p2.get_Item(0).CharInCampId;
 			ConfigDataCharacterInCamp configDataCharacterInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(charInCampId);
-			UIUtility.SetSmallHeadIcon(image, image2, configDataCharacterInCamp.CharacterID);
-			if (_1 == MemoryBtnType.HeroId)
+			UIUtility.SetSmallHeadIcon(p4, p5, configDataCharacterInCamp.CharacterID);
+			if (p3 == MemoryBtnType.HeroId)
 			{
 				component2.SetToUIStateExtra("Hero");
 			}
-			else if (_1 == MemoryBtnType.MemoryId)
+			else if (p3 == MemoryBtnType.MemoryId)
 			{
 				component2.SetToUIStateExtra("Memery");
 			}
-			else if (_1 == MemoryBtnType.PassengerId)
+			else if (p3 == MemoryBtnType.PassengerId)
 			{
 				component2.SetToUIStateExtra("Passersby");
 			}
@@ -205,25 +205,25 @@ public class CampDiaryMemoryUIController : UIControllerBase
 		}
 		else
 		{
-			component.SetToUIStateExtra("Empty", true);
-			_1.SetActiveSafely(_1: false);
+			component.SetToUIStateExtra("Empty", p2: true);
+			p1.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void UpdateItemBtn(Button _1, int _1, MemoryBtnType _1)
+	public void UpdateItemBtn(Button p1, int p2, MemoryBtnType p3)
 	{
 		List<ConfigDataOperationInCamp> mList = new List<ConfigDataOperationInCamp>();
-		CampDiaryUtils.GetOperationsByCharId(ref mList, _1);
-		CommonUIStateController component = _1.GetComponent<CommonUIStateController>();
-		GameObject gameObject = GameObjectUtility.FindChildGameObject_R(_1.gameObject, "CharImage");
-		GameObject gameObject2 = GameObjectUtility.FindChildGameObject_R(_1.gameObject, "CharBgImage");
-		GameObject gameObject3 = GameObjectUtility.FindChildGameObject_R(_1.gameObject, "LabelRoot");
-		Text component2 = GameObjectUtility.FindChildGameObject_R(_1.gameObject, "Text1").GetComponent<Text>();
-		Text component3 = GameObjectUtility.FindChildGameObject_R(GameObjectUtility.FindChildGameObject_R(_1.gameObject, "NumBGImage").gameObject, "Text").GetComponent<Text>();
-		Image image = ((gameObject != null) ? gameObject.GetComponent<Image>() : null);
-		Image image2 = ((gameObject2 != null) ? gameObject2.GetComponent<Image>() : null);
+		CampDiaryUtils.GetOperationsByCharId(ref mList, p2);
+		CommonUIStateController component = p1.GetComponent<CommonUIStateController>();
+		GameObject gameObject = GameObjectUtility.FindChildGameObject_R(p1.gameObject, "CharImage");
+		GameObject gameObject2 = GameObjectUtility.FindChildGameObject_R(p1.gameObject, "CharBgImage");
+		GameObject p4 = GameObjectUtility.FindChildGameObject_R(p1.gameObject, "LabelRoot");
+		Text component2 = GameObjectUtility.FindChildGameObject_R(p1.gameObject, "Text1").GetComponent<Text>();
+		Text component3 = GameObjectUtility.FindChildGameObject_R(GameObjectUtility.FindChildGameObject_R(p1.gameObject, "NumBGImage").gameObject, "Text").GetComponent<Text>();
+		Image p5 = ((gameObject != null) ? gameObject.GetComponent<Image>() : null);
+		Image p6 = ((gameObject2 != null) ? gameObject2.GetComponent<Image>() : null);
 		CommonUIStateController commonUIStateController = ((gameObject != null) ? gameObject.GetComponent<CommonUIStateController>() : null);
-		if (_1 == 0)
+		if (p2 == 0)
 		{
 			if ((bool)gameObject)
 			{
@@ -235,31 +235,31 @@ public class CampDiaryMemoryUIController : UIControllerBase
 		{
 			component2.text = "";
 		}
-		_1.onClick.RemoveAllListeners();
+		p1.onClick.RemoveAllListeners();
 		if (mList.Count > 0)
 		{
-			_1.SetActiveSafely(_1: true);
+			p1.SetActiveSafely(p2: true);
 			component.SetToUIStateExtra("Hero");
-			gameObject3.SetActiveSafely(_1: false);
-			if (_1 <= 0)
+			p4.SetActiveSafely(p2: false);
+			if (p2 <= 0)
 			{
 				return;
 			}
 			if ((bool)component3)
 			{
-				component3.text = mList.FindAll((ConfigDataOperationInCamp configDataOperationInCamp) => m_playerContext.GamePlayer._0024ALD(configDataOperationInCamp.ID)).Count + "/" + mList.Count;
+				component3.text = mList.FindAll((ConfigDataOperationInCamp configDataOperationInCamp) => m_playerContext.GamePlayer._0024CMD(configDataOperationInCamp.ID)).Count + "/" + mList.Count;
 			}
-			UIUtility.SetSmallHeadIcon(image, image2, _1);
+			UIUtility.SetSmallHeadIcon(p5, p6, p2);
 			if ((bool)commonUIStateController)
 			{
 				commonUIStateController.SetToUIStateExtra("Normal");
 			}
-			_1.onClick.AddListener(() =>
+			p1.onClick.AddListener(() =>
 			{
-				ShowList(mList, _1);
+				ShowList(mList, p3);
 			});
 		}
-		else if (_1 > 0)
+		else if (p2 > 0)
 		{
 			if ((bool)gameObject)
 			{
@@ -269,11 +269,11 @@ public class CampDiaryMemoryUIController : UIControllerBase
 		}
 	}
 
-	private void ShowList(List<ConfigDataOperationInCamp> _1, MemoryBtnType _1)
+	private void ShowList(List<ConfigDataOperationInCamp> p1, MemoryBtnType p2)
 	{
 		if (EventOnShowList != null)
 		{
-			EventOnShowList(_1, _1);
+			EventOnShowList(p1, p2);
 		}
 	}
 }

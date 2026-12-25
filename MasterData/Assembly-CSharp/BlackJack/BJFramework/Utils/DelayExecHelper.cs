@@ -8,7 +8,7 @@ public class DelayExecHelper
 {
 	public interface IDelayExecItem
 	{
-		IDelayExecItem ContinueWith(Action _1, int _1);
+		IDelayExecItem ContinueWith(Action p1, int p2);
 	}
 
 	[Serializable]
@@ -20,57 +20,57 @@ public class DelayExecHelper
 
 		public DelayExecItem m_continueItem;
 
-		IDelayExecItem IDelayExecItem.ContinueWith(Action _1, int _1)
+		IDelayExecItem IDelayExecItem.ContinueWith(Action p1, int p2)
 		{
 			m_continueItem = new DelayExecItem();
-			m_continueItem.m_action = _1;
-			m_continueItem.m_execTime = m_execTime + (uint)_1;
+			m_continueItem.m_action = p1;
+			m_continueItem.m_execTime = m_execTime + (uint)p2;
 			return m_continueItem;
 		}
 	}
 
 	private List<DelayExecItem> m_delayExecList = new List<DelayExecItem>();
 
-	public IDelayExecItem DelayExec(Action _1, int _1, uint _1)
+	public IDelayExecItem DelayExec(Action p1, int p2, uint p3)
 	{
-		if (_1 <= 0)
+		if (p2 <= 0)
 		{
-			_1();
+			p1();
 			return null;
 		}
-		uint num = (uint)(_1 + _1);
+		uint num = (uint)(p3 + p2);
 		DelayExecItem delayExecItem = new DelayExecItem();
-		delayExecItem.m_action = _1;
+		delayExecItem.m_action = p1;
 		delayExecItem.m_execTime = num;
 		DelayExec(num, delayExecItem);
 		return delayExecItem;
 	}
 
-	private void DelayExec(uint _1, DelayExecItem _1)
+	private void DelayExec(uint p1, DelayExecItem p2)
 	{
 		bool flag = false;
 		for (int i = 0; i < m_delayExecList.Count; i++)
 		{
-			if (m_delayExecList.get_Item(i).m_execTime > _1)
+			if (m_delayExecList.get_Item(i).m_execTime > p1)
 			{
 				flag = true;
-				m_delayExecList.Insert(i, _1);
+				m_delayExecList.Insert(i, p2);
 				break;
 			}
 		}
 		if (!flag)
 		{
-			m_delayExecList.Add(_1);
+			m_delayExecList.Add(p2);
 		}
 	}
 
-	public void Tick(uint _1)
+	public void Tick(uint p1)
 	{
 		int num = 0;
 		while (num < m_delayExecList.Count)
 		{
 			DelayExecItem delayExecItem = m_delayExecList.get_Item(num);
-			if (delayExecItem.m_execTime < _1)
+			if (delayExecItem.m_execTime < p1)
 			{
 				m_delayExecList.Remove(delayExecItem);
 				num--;

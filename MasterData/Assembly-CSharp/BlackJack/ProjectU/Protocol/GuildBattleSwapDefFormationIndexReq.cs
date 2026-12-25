@@ -61,12 +61,12 @@ public sealed class GuildBattleSwapDefFormationIndexReq : IMessage<GuildBattleSw
 	}
 
 	[DebuggerNonUserCode]
-	public GuildBattleSwapDefFormationIndexReq(GuildBattleSwapDefFormationIndexReq _1)
+	public GuildBattleSwapDefFormationIndexReq(GuildBattleSwapDefFormationIndexReq p1)
 		: this()
 	{
-		FromIndex_ = _1.FromIndex_;
-		ToIndex_ = _1.ToIndex_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		FromIndex_ = p1.FromIndex_;
+		ToIndex_ = p1.ToIndex_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class GuildBattleSwapDefFormationIndexReq : IMessage<GuildBattleSw
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildBattleSwapDefFormationIndexReq);
+		return Equals(p1 as GuildBattleSwapDefFormationIndexReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildBattleSwapDefFormationIndexReq _1)
+	public bool Equals(GuildBattleSwapDefFormationIndexReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (FromIndex != _1.FromIndex)
+		if (FromIndex != p1.FromIndex)
 		{
 			return false;
 		}
-		if (ToIndex != _1.ToIndex)
+		if (ToIndex != p1.ToIndex)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class GuildBattleSwapDefFormationIndexReq : IMessage<GuildBattleSw
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (FromIndex != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(FromIndex);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(FromIndex);
 		}
 		if (ToIndex != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ToIndex);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ToIndex);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class GuildBattleSwapDefFormationIndexReq : IMessage<GuildBattleSw
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildBattleSwapDefFormationIndexReq _1)
+	public void MergeFrom(GuildBattleSwapDefFormationIndexReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.FromIndex != 0)
+			if (p1.FromIndex != 0)
 			{
-				FromIndex = _1.FromIndex;
+				FromIndex = p1.FromIndex;
 			}
-			if (_1.ToIndex != 0)
+			if (p1.ToIndex != 0)
 			{
-				ToIndex = _1.ToIndex;
+				ToIndex = p1.ToIndex;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				FromIndex = _1.ReadInt32();
+				FromIndex = p1.ReadInt32();
 				break;
 			case 16u:
-				ToIndex = _1.ReadInt32();
+				ToIndex = p1.ReadInt32();
 				break;
 			}
 		}

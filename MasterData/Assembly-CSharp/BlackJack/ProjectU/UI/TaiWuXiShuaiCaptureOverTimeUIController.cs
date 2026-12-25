@@ -34,21 +34,21 @@ public sealed class TaiWuXiShuaiCaptureOverTimeUIController : UIControllerBase
 
 	internal void ResetView()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
-	internal void SetInputEnabled(bool _1)
+	internal void SetInputEnabled(bool p1)
 	{
-		m_closeButton.interactable = _1;
+		m_closeButton.interactable = p1;
 	}
 
-	internal UIProcess CreateUIProcess(bool _1)
+	internal UIProcess CreateUIProcess(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainState, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainState, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
 	private void OnCloseButtonClick()

@@ -5,7 +5,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public class UnRealSea3DBLZCVoiceUITask(string _1) : UITask(_1)
+public class UnRealSea3DBLZCVoiceUITask(string p1) : UITask(p1)
 {
 	private UnRealSea3DBLZCVoiceUIController m_mainCtrl;
 
@@ -38,10 +38,10 @@ public class UnRealSea3DBLZCVoiceUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, int _1)
+	public static void StartUITask(UIIntent p1, int p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(UnRealSea3DBLZCVoiceUITask).Name);
-		uIIntentReturnable.SetParam("id", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(UnRealSea3DBLZCVoiceUITask).Name);
+		uIIntentReturnable.SetParam("id", p2);
 		UIManager.Instance.StartUITask(uIIntentReturnable);
 	}
 
@@ -85,15 +85,15 @@ public class UnRealSea3DBLZCVoiceUITask(string _1) : UITask(_1)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateInfo(m_settingId, m_list);
 		UnRealSea3DBLZCUtil.UpdateVoiceLocalData(ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_settingId)?.ActivityID ?? 0);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetCloseUIProcess(), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetCloseUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

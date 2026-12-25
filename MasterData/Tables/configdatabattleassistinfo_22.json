@@ -1,5 +1,33 @@
 [
   {
+    "ID": 57002,
+    "VersionTag": 57,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763158802
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:240588",
+    "AssistDescStrKey": "ST:240599"
+  },
+  {
+    "ID": 57003,
+    "VersionTag": 57,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763158804
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:240589",
+    "AssistDescStrKey": "ST:240600"
+  },
+  {
     "ID": 58001,
     "VersionTag": 58,
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
@@ -1221,33 +1249,5 @@
     "EffectCareer": "CareerType_All",
     "SceneNameStrKey": "ST:264446",
     "AssistDescStrKey": "ST:270738"
-  },
-  {
-    "ID": 73006,
-    "VersionTag": 73,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
-    "AssistType": "BattleAssistType_SixXuanXu",
-    "AssistEffect": [
-      {
-        "BuffId": 763207017
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:264446",
-    "AssistDescStrKey": "ST:270739"
-  },
-  {
-    "ID": 73007,
-    "VersionTag": 73,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
-    "AssistType": "BattleAssistType_SixXuanXu",
-    "AssistEffect": [
-      {
-        "BuffId": 763207018
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:264446",
-    "AssistDescStrKey": "ST:270740"
   }
 ]

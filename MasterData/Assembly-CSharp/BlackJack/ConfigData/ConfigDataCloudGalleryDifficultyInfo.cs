@@ -118,9 +118,9 @@ public sealed class ConfigDataCloudGalleryDifficultyInfo : IMessage<ConfigDataCl
 		}
 	}
 
-	public void SetEntryInfo(ConfigDataCloudGalleryEntryInfo _1)
+	public void SetEntryInfo(ConfigDataCloudGalleryEntryInfo p1)
 	{
-		m_entryInfo = _1;
+		m_entryInfo = p1;
 	}
 
 	public ConfigDataCloudGalleryEntryInfo GetEntryInfo()
@@ -135,16 +135,16 @@ public sealed class ConfigDataCloudGalleryDifficultyInfo : IMessage<ConfigDataCl
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCloudGalleryDifficultyInfo(ConfigDataCloudGalleryDifficultyInfo _1)
+	public ConfigDataCloudGalleryDifficultyInfo(ConfigDataCloudGalleryDifficultyInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Difficulty_ = _1.Difficulty_;
-		Level_ = _1.Level_;
-		LevelIdList_ = _1.LevelIdList_.Clone();
-		BasicScore_ = _1.BasicScore_;
-		RandomLevelNum_ = _1.RandomLevelNum_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Difficulty_ = p1.Difficulty_;
+		Level_ = p1.Level_;
+		LevelIdList_ = p1.LevelIdList_.Clone();
+		BasicScore_ = p1.BasicScore_;
+		RandomLevelNum_ = p1.RandomLevelNum_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -154,47 +154,47 @@ public sealed class ConfigDataCloudGalleryDifficultyInfo : IMessage<ConfigDataCl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCloudGalleryDifficultyInfo);
+		return Equals(p1 as ConfigDataCloudGalleryDifficultyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCloudGalleryDifficultyInfo _1)
+	public bool Equals(ConfigDataCloudGalleryDifficultyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Difficulty != _1.Difficulty)
+		if (Difficulty != p1.Difficulty)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (!LevelIdList_.Equals(_1.LevelIdList_))
+		if (!LevelIdList_.Equals(p1.LevelIdList_))
 		{
 			return false;
 		}
-		if (BasicScore != _1.BasicScore)
+		if (BasicScore != p1.BasicScore)
 		{
 			return false;
 		}
-		if (RandomLevelNum != _1.RandomLevelNum)
+		if (RandomLevelNum != p1.RandomLevelNum)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -236,37 +236,37 @@ public sealed class ConfigDataCloudGalleryDifficultyInfo : IMessage<ConfigDataCl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Difficulty != CloudGalleryDifficultyType.CloudGalleryDifficultyType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Difficulty);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Difficulty);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
-		LevelIdList_.WriteTo(_1, _repeated_LevelIdList_codec);
+		LevelIdList_.WriteTo(p1, _repeated_LevelIdList_codec);
 		if (BasicScore != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BasicScore);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BasicScore);
 		}
 		if (RandomLevelNum != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(RandomLevelNum);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(RandomLevelNum);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -303,28 +303,28 @@ public sealed class ConfigDataCloudGalleryDifficultyInfo : IMessage<ConfigDataCl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCloudGalleryDifficultyInfo _1)
+	public void MergeFrom(ConfigDataCloudGalleryDifficultyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Difficulty != CloudGalleryDifficultyType.CloudGalleryDifficultyType_Unknow)
+		if (p1.Difficulty != CloudGalleryDifficultyType.CloudGalleryDifficultyType_Unknow)
 		{
-			Difficulty = _1.Difficulty;
+			Difficulty = p1.Difficulty;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
 		if (LevelIdList_ == CommonFields.DefaultInts)
 		{
 			LevelIdList_ = CommonFields.TempInts;
-			LevelIdList_.Add(_1.LevelIdList_);
+			LevelIdList_.Add(p1.LevelIdList_);
 			if (LevelIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -336,45 +336,45 @@ public sealed class ConfigDataCloudGalleryDifficultyInfo : IMessage<ConfigDataCl
 		}
 		else
 		{
-			LevelIdList_.Add(_1.LevelIdList_);
+			LevelIdList_.Add(p1.LevelIdList_);
 		}
-		if (_1.BasicScore != 0)
+		if (p1.BasicScore != 0)
 		{
-			BasicScore = _1.BasicScore;
+			BasicScore = p1.BasicScore;
 		}
-		if (_1.RandomLevelNum != 0)
+		if (p1.RandomLevelNum != 0)
 		{
-			RandomLevelNum = _1.RandomLevelNum;
+			RandomLevelNum = p1.RandomLevelNum;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Difficulty_ = (CloudGalleryDifficultyType)_1.ReadEnum();
+				Difficulty_ = (CloudGalleryDifficultyType)p1.ReadEnum();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (LevelIdList_ == CommonFields.DefaultInts)
 				{
 					LevelIdList_ = CommonFields.TempInts;
-					LevelIdList_.AddEntriesFrom(_1, _repeated_LevelIdList_codec);
+					LevelIdList_.AddEntriesFrom(p1, _repeated_LevelIdList_codec);
 					if (LevelIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -386,14 +386,14 @@ public sealed class ConfigDataCloudGalleryDifficultyInfo : IMessage<ConfigDataCl
 				}
 				else
 				{
-					LevelIdList_.AddEntriesFrom(_1, _repeated_LevelIdList_codec);
+					LevelIdList_.AddEntriesFrom(p1, _repeated_LevelIdList_codec);
 				}
 				break;
 			case 48u:
-				BasicScore = _1.ReadInt32();
+				BasicScore = p1.ReadInt32();
 				break;
 			case 56u:
-				RandomLevelNum = _1.ReadInt32();
+				RandomLevelNum = p1.ReadInt32();
 				break;
 			}
 		}

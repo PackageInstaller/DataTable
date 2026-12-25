@@ -12,11 +12,11 @@ public class DramaPlayAnimationWrap : DramaBase
 
 	private DramaTimeline m_dramaTimeline;
 
-	public void SetAniamtionWrap(DramaSequenceAnimationWrap _1, Action _1 = null, Action _1 = null)
+	public void SetAniamtionWrap(DramaSequenceAnimationWrap p1, Action p2 = null, Action p3 = null)
 	{
-		mWrap = _1;
-		mOnStart = _1;
-		mOnEnd = _1;
+		mWrap = p1;
+		mOnStart = p2;
+		mOnEnd = p3;
 	}
 
 	protected override void OnStart()
@@ -30,7 +30,7 @@ public class DramaPlayAnimationWrap : DramaBase
 		base.OnStart();
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		mbCheckEnd = true;
 	}

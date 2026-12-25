@@ -36,36 +36,36 @@ public class GDChallengeRankCompleteTeamUICtrl : UIControllerBase
 		m_heroPool.Setup(m_teamHeroProto, m_teamHeroRoot);
 	}
 
-	public void UpdateView(GDTribulationBattleRecordInfo _1, int _1)
+	public void UpdateView(GDTribulationBattleRecordInfo p1, int p2)
 	{
 		m_heroPool.Deactive();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			for (int i = 0; i < _1.CharInfos.Count; i++)
+			for (int i = 0; i < p1.CharInfos.Count; i++)
 			{
-				CharSimpleInfo charSimpleInfo = _1.CharInfos.get_Item(i);
+				CharSimpleInfo charSimpleInfo = p1.CharInfos.get_Item(i);
 				GDChallengeRankCompleteTeamHeroUICtrl gDChallengeRankCompleteTeamHeroUICtrl = m_heroPool.Allocate();
-				gDChallengeRankCompleteTeamHeroUICtrl.UpdateView(charSimpleInfo, _1.SPCharIds.ContainsKey(charSimpleInfo.CharId));
+				gDChallengeRankCompleteTeamHeroUICtrl.UpdateView(charSimpleInfo, p1.SPCharIds.ContainsKey(charSimpleInfo.CharId));
 				gDChallengeRankCompleteTeamHeroUICtrl.ActionOnHeroHeadClick = OnHeroHeadClick;
 			}
-			m_teamIndexState.SetToUIStateExtra(_1.ToString());
-			m_roundCountText.SetTextSafely(string.Format(StringTableId.StringTableId_GDTurnCont.GetString(), _1.TurnCount));
+			m_teamIndexState.SetToUIStateExtra(p2.ToString());
+			m_roundCountText.SetTextSafely(string.Format(StringTableId.StringTableId_GDTurnCont.GetString(), p1.TurnCount));
 			CommonUIStateController battleDiffState = m_battleDiffState;
-			string text;
-			if (_1.Difficulty == 1)
+			string p3;
+			if (p1.Difficulty == 1)
 			{
-				text = "Normal";
+				p3 = "Normal";
 			}
 			else
 			{
-				text = ((_1.Difficulty == 2) ? "Hard" : "Challenge");
+				p3 = ((p1.Difficulty == 2) ? "Hard" : "Challenge");
 			}
-			battleDiffState.SetToUIStateExtra(text);
+			battleDiffState.SetToUIStateExtra(p3);
 		}
 	}
 
-	private void OnHeroHeadClick(int _1)
+	private void OnHeroHeadClick(int p1)
 	{
-		ActionOnHeroHeadClick?.Invoke(_1);
+		ActionOnHeroHeadClick?.Invoke(p1);
 	}
 }

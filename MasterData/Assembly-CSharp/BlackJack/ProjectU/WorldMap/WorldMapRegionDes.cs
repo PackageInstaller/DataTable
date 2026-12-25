@@ -8,9 +8,9 @@ public class WorldMapRegionDes : MonoBehaviour
 	[Header("区域ID")]
 	public int m_id;
 
-	public void Initlize(int _1)
+	public void Initlize(int p1)
 	{
-		m_id = _1;
+		m_id = p1;
 	}
 
 	private void OnDrawGizmos()

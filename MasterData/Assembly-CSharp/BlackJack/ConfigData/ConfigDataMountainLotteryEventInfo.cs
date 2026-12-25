@@ -122,16 +122,16 @@ public sealed class ConfigDataMountainLotteryEventInfo : IMessage<ConfigDataMoun
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMountainLotteryEventInfo(ConfigDataMountainLotteryEventInfo _1)
+	public ConfigDataMountainLotteryEventInfo(ConfigDataMountainLotteryEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Price_ = _1.Price_.Clone();
-		Prize_ = _1.Prize_;
-		Weight_ = _1.Weight_;
-		Group_ = _1.Group_;
-		ModelId_ = _1.ModelId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Price_ = p1.Price_.Clone();
+		Prize_ = p1.Prize_;
+		Weight_ = p1.Weight_;
+		Group_ = p1.Group_;
+		ModelId_ = p1.ModelId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ConfigDataMountainLotteryEventInfo : IMessage<ConfigDataMoun
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMountainLotteryEventInfo);
+		return Equals(p1 as ConfigDataMountainLotteryEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMountainLotteryEventInfo _1)
+	public bool Equals(ConfigDataMountainLotteryEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Price_.Equals(_1.Price_))
+		if (!Price_.Equals(p1.Price_))
 		{
 			return false;
 		}
-		if (Prize != _1.Prize)
+		if (Prize != p1.Prize)
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		if (Group != _1.Group)
+		if (Group != p1.Group)
 		{
 			return false;
 		}
-		if (ModelId != _1.ModelId)
+		if (ModelId != p1.ModelId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ConfigDataMountainLotteryEventInfo : IMessage<ConfigDataMoun
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Price_.WriteTo(_1, _repeated_Price_codec);
+		Price_.WriteTo(p1, _repeated_Price_codec);
 		if (Prize != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Prize);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Prize);
 		}
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Weight);
 		}
 		if (Group != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Group);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Group);
 		}
 		if (ModelId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(ModelId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(ModelId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,20 +290,20 @@ public sealed class ConfigDataMountainLotteryEventInfo : IMessage<ConfigDataMoun
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMountainLotteryEventInfo _1)
+	public void MergeFrom(ConfigDataMountainLotteryEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Price_ == CommonFields.DefaultItemInfos)
 		{
 			Price_ = CommonFields.TempItemInfos;
-			Price_.Add(_1.Price_);
+			Price_.Add(p1.Price_);
 			if (Price_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -315,46 +315,46 @@ public sealed class ConfigDataMountainLotteryEventInfo : IMessage<ConfigDataMoun
 		}
 		else
 		{
-			Price_.Add(_1.Price_);
+			Price_.Add(p1.Price_);
 		}
-		if (_1.Prize != 0)
+		if (p1.Prize != 0)
 		{
-			Prize = _1.Prize;
+			Prize = p1.Prize;
 		}
-		if (_1.Weight != 0)
+		if (p1.Weight != 0)
 		{
-			Weight = _1.Weight;
+			Weight = p1.Weight;
 		}
-		if (_1.Group != 0)
+		if (p1.Group != 0)
 		{
-			Group = _1.Group;
+			Group = p1.Group;
 		}
-		if (_1.ModelId != 0)
+		if (p1.ModelId != 0)
 		{
-			ModelId = _1.ModelId;
+			ModelId = p1.ModelId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (Price_ == CommonFields.DefaultItemInfos)
 				{
 					Price_ = CommonFields.TempItemInfos;
-					Price_.AddEntriesFrom(_1, _repeated_Price_codec);
+					Price_.AddEntriesFrom(p1, _repeated_Price_codec);
 					if (Price_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -366,20 +366,20 @@ public sealed class ConfigDataMountainLotteryEventInfo : IMessage<ConfigDataMoun
 				}
 				else
 				{
-					Price_.AddEntriesFrom(_1, _repeated_Price_codec);
+					Price_.AddEntriesFrom(p1, _repeated_Price_codec);
 				}
 				break;
 			case 32u:
-				Prize = _1.ReadInt32();
+				Prize = p1.ReadInt32();
 				break;
 			case 40u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			case 48u:
-				Group = _1.ReadInt32();
+				Group = p1.ReadInt32();
 				break;
 			case 56u:
-				ModelId = _1.ReadInt32();
+				ModelId = p1.ReadInt32();
 				break;
 			}
 		}

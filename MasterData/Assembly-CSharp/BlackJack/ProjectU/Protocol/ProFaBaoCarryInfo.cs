@@ -54,12 +54,12 @@ public sealed class ProFaBaoCarryInfo : IMessage<ProFaBaoCarryInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProFaBaoCarryInfo(ProFaBaoCarryInfo _1)
+	public ProFaBaoCarryInfo(ProFaBaoCarryInfo p1)
 		: this()
 	{
-		CarryId_ = _1.CarryId_;
-		FaBaoIds_ = _1.FaBaoIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CarryId_ = p1.CarryId_;
+		FaBaoIds_ = p1.FaBaoIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProFaBaoCarryInfo : IMessage<ProFaBaoCarryInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProFaBaoCarryInfo);
+		return Equals(p1 as ProFaBaoCarryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProFaBaoCarryInfo _1)
+	public bool Equals(ProFaBaoCarryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CarryId != _1.CarryId)
+		if (CarryId != p1.CarryId)
 		{
 			return false;
 		}
-		if (!FaBaoIds_.Equals(_1.FaBaoIds_))
+		if (!FaBaoIds_.Equals(p1.FaBaoIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProFaBaoCarryInfo : IMessage<ProFaBaoCarryInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CarryId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CarryId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CarryId);
 		}
-		FaBaoIds_.WriteTo(_1, _repeated_FaBaoIds_codec);
+		FaBaoIds_.WriteTo(p1, _repeated_FaBaoIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,36 +150,36 @@ public sealed class ProFaBaoCarryInfo : IMessage<ProFaBaoCarryInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProFaBaoCarryInfo _1)
+	public void MergeFrom(ProFaBaoCarryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CarryId != 0)
+			if (p1.CarryId != 0)
 			{
-				CarryId = _1.CarryId;
+				CarryId = p1.CarryId;
 			}
-			FaBaoIds_.Add(_1.FaBaoIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			FaBaoIds_.Add(p1.FaBaoIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CarryId = _1.ReadInt32();
+				CarryId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				FaBaoIds_.AddEntriesFrom(_1, _repeated_FaBaoIds_codec);
+				FaBaoIds_.AddEntriesFrom(p1, _repeated_FaBaoIds_codec);
 				break;
 			}
 		}

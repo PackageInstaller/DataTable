@@ -155,7 +155,7 @@ public sealed class ConfigDataCliqueChallengeEventInfo : IMessage<ConfigDataCliq
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -170,7 +170,7 @@ public sealed class ConfigDataCliqueChallengeEventInfo : IMessage<ConfigDataCliq
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCliqueChallengeEventInfo()
@@ -178,19 +178,19 @@ public sealed class ConfigDataCliqueChallengeEventInfo : IMessage<ConfigDataCliq
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCliqueChallengeEventInfo(ConfigDataCliqueChallengeEventInfo _1)
+	public ConfigDataCliqueChallengeEventInfo(ConfigDataCliqueChallengeEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CliqueType_ = _1.CliqueType_;
-		CliqueEventType_ = _1.CliqueEventType_;
-		CompleteCondList_ = _1.CompleteCondList_.Clone();
-		FormationCount_ = _1.FormationCount_;
-		BattleAssistId_ = _1.BattleAssistId_;
-		StarGroupId_ = _1.StarGroupId_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CliqueType_ = p1.CliqueType_;
+		CliqueEventType_ = p1.CliqueEventType_;
+		CompleteCondList_ = p1.CompleteCondList_.Clone();
+		FormationCount_ = p1.FormationCount_;
+		BattleAssistId_ = p1.BattleAssistId_;
+		StarGroupId_ = p1.StarGroupId_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -200,59 +200,59 @@ public sealed class ConfigDataCliqueChallengeEventInfo : IMessage<ConfigDataCliq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCliqueChallengeEventInfo);
+		return Equals(p1 as ConfigDataCliqueChallengeEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCliqueChallengeEventInfo _1)
+	public bool Equals(ConfigDataCliqueChallengeEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CliqueType != _1.CliqueType)
+		if (CliqueType != p1.CliqueType)
 		{
 			return false;
 		}
-		if (CliqueEventType != _1.CliqueEventType)
+		if (CliqueEventType != p1.CliqueEventType)
 		{
 			return false;
 		}
-		if (!CompleteCondList_.Equals(_1.CompleteCondList_))
+		if (!CompleteCondList_.Equals(p1.CompleteCondList_))
 		{
 			return false;
 		}
-		if (FormationCount != _1.FormationCount)
+		if (FormationCount != p1.FormationCount)
 		{
 			return false;
 		}
-		if (BattleAssistId != _1.BattleAssistId)
+		if (BattleAssistId != p1.BattleAssistId)
 		{
 			return false;
 		}
-		if (StarGroupId != _1.StarGroupId)
+		if (StarGroupId != p1.StarGroupId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -306,52 +306,52 @@ public sealed class ConfigDataCliqueChallengeEventInfo : IMessage<ConfigDataCliq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CliqueType != CliqueChallengeCliqueType.CliqueChallengeCliqueType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)CliqueType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)CliqueType);
 		}
 		if (CliqueEventType != CliqueChallengeEventType.CliqueChallengeEventType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)CliqueEventType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)CliqueEventType);
 		}
-		CompleteCondList_.WriteTo(_1, _repeated_CompleteCondList_codec);
+		CompleteCondList_.WriteTo(p1, _repeated_CompleteCondList_codec);
 		if (FormationCount != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(FormationCount);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(FormationCount);
 		}
 		if (BattleAssistId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(BattleAssistId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(BattleAssistId);
 		}
 		if (StarGroupId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(StarGroupId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(StarGroupId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -400,28 +400,28 @@ public sealed class ConfigDataCliqueChallengeEventInfo : IMessage<ConfigDataCliq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCliqueChallengeEventInfo _1)
+	public void MergeFrom(ConfigDataCliqueChallengeEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CliqueType != CliqueChallengeCliqueType.CliqueChallengeCliqueType_Unknow)
+		if (p1.CliqueType != CliqueChallengeCliqueType.CliqueChallengeCliqueType_Unknow)
 		{
-			CliqueType = _1.CliqueType;
+			CliqueType = p1.CliqueType;
 		}
-		if (_1.CliqueEventType != CliqueChallengeEventType.CliqueChallengeEventType_Unknow)
+		if (p1.CliqueEventType != CliqueChallengeEventType.CliqueChallengeEventType_Unknow)
 		{
-			CliqueEventType = _1.CliqueEventType;
+			CliqueEventType = p1.CliqueEventType;
 		}
 		if (CompleteCondList_ == CommonFields.DefaultInts)
 		{
 			CompleteCondList_ = CommonFields.TempInts;
-			CompleteCondList_.Add(_1.CompleteCondList_);
+			CompleteCondList_.Add(p1.CompleteCondList_);
 			if (CompleteCondList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -433,57 +433,57 @@ public sealed class ConfigDataCliqueChallengeEventInfo : IMessage<ConfigDataCliq
 		}
 		else
 		{
-			CompleteCondList_.Add(_1.CompleteCondList_);
+			CompleteCondList_.Add(p1.CompleteCondList_);
 		}
-		if (_1.FormationCount != 0)
+		if (p1.FormationCount != 0)
 		{
-			FormationCount = _1.FormationCount;
+			FormationCount = p1.FormationCount;
 		}
-		if (_1.BattleAssistId != 0)
+		if (p1.BattleAssistId != 0)
 		{
-			BattleAssistId = _1.BattleAssistId;
+			BattleAssistId = p1.BattleAssistId;
 		}
-		if (_1.StarGroupId != 0)
+		if (p1.StarGroupId != 0)
 		{
-			StarGroupId = _1.StarGroupId;
+			StarGroupId = p1.StarGroupId;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CliqueType_ = (CliqueChallengeCliqueType)_1.ReadEnum();
+				CliqueType_ = (CliqueChallengeCliqueType)p1.ReadEnum();
 				break;
 			case 32u:
-				CliqueEventType_ = (CliqueChallengeEventType)_1.ReadEnum();
+				CliqueEventType_ = (CliqueChallengeEventType)p1.ReadEnum();
 				break;
 			case 40u:
 			case 42u:
 				if (CompleteCondList_ == CommonFields.DefaultInts)
 				{
 					CompleteCondList_ = CommonFields.TempInts;
-					CompleteCondList_.AddEntriesFrom(_1, _repeated_CompleteCondList_codec);
+					CompleteCondList_.AddEntriesFrom(p1, _repeated_CompleteCondList_codec);
 					if (CompleteCondList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -495,23 +495,23 @@ public sealed class ConfigDataCliqueChallengeEventInfo : IMessage<ConfigDataCliq
 				}
 				else
 				{
-					CompleteCondList_.AddEntriesFrom(_1, _repeated_CompleteCondList_codec);
+					CompleteCondList_.AddEntriesFrom(p1, _repeated_CompleteCondList_codec);
 				}
 				break;
 			case 48u:
-				FormationCount = _1.ReadInt32();
+				FormationCount = p1.ReadInt32();
 				break;
 			case 56u:
-				BattleAssistId = _1.ReadInt32();
+				BattleAssistId = p1.ReadInt32();
 				break;
 			case 64u:
-				StarGroupId = _1.ReadInt32();
+				StarGroupId = p1.ReadInt32();
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

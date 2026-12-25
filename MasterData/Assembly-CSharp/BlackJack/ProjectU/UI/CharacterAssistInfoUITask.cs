@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CharacterAssistInfoUITask(string _1) : UITask(typeof(CharacterAssistInfoUITask).Name)
+public sealed class CharacterAssistInfoUITask(string p1) : UITask(typeof(CharacterAssistInfoUITask).Name)
 {
 	private CharacterAssistInfoUIController m_mainCtrl;
 
@@ -34,11 +34,11 @@ public sealed class CharacterAssistInfoUITask(string _1) : UITask(typeof(Charact
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CharacterAssistInfoUITask StartTask(UIIntent _1, int _1 = 0, Action _1 = null)
+	public static CharacterAssistInfoUITask StartTask(UIIntent p1, int p2 = 0, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CharacterAssistInfoUITask).Name);
-		uIIntentReturnable.SetParam("CharId", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is CharacterAssistInfoUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CharacterAssistInfoUITask).Name);
+		uIIntentReturnable.SetParam("CharId", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) is CharacterAssistInfoUITask result))
 		{
 			Debug.LogError("start CharacterAssistInfoUITask error! ");
 			return null;
@@ -46,9 +46,9 @@ public sealed class CharacterAssistInfoUITask(string _1) : UITask(typeof(Charact
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -61,9 +61,9 @@ public sealed class CharacterAssistInfoUITask(string _1) : UITask(typeof(Charact
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -130,7 +130,7 @@ public sealed class CharacterAssistInfoUITask(string _1) : UITask(typeof(Charact
 		int charId = uIIntentCustom.GetStructParam<int>("CharId");
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowPanelState(), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateShowPanelState(), p2: true, (UIProcess p1, bool p2) =>
 			{
 				m_mainCtrl.ResetToTop(charId);
 			});

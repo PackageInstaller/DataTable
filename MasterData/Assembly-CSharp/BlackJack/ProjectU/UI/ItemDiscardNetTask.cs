@@ -11,18 +11,18 @@ public class ItemDiscardNetTask : NetWorkTaskBase
 
 	public bool m_isDiscard;
 
-	public ItemDiscardNetTask(long _1, bool _1)
+	public ItemDiscardNetTask(long p1, bool p2)
 	{
 		m_instanceId.Clear();
-		m_instanceId.Add(_1);
-		m_isDiscard = _1;
+		m_instanceId.Add(p1);
+		m_isDiscard = p2;
 	}
 
-	public ItemDiscardNetTask(List<long> _1, bool _1)
+	public ItemDiscardNetTask(List<long> p1, bool p2)
 	{
 		m_instanceId.Clear();
-		m_instanceId.AddRange(_1);
-		m_isDiscard = _1;
+		m_instanceId.AddRange(p1);
+		m_isDiscard = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,11 +40,11 @@ public class ItemDiscardNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnSetItemPreDiscardAck(int _1, IEnumerable<long> _1, bool _1)
+	protected void OnSetItemPreDiscardAck(int p1, IEnumerable<long> p2, bool p3)
 	{
-		Result = _1;
-		m_instanceId = _1.ToList();
-		m_isDiscard = _1;
+		Result = p1;
+		m_instanceId = p2.ToList();
+		m_isDiscard = p3;
 		OnTransactionComplete();
 	}
 

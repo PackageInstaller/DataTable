@@ -27,11 +27,11 @@ public class MidAutumnMapState : MapBaseState
 		m_state = WorldMapOrEnterBattleState.MidAutumnMap;
 	}
 
-	public void SetParam(int _1, int _1 = 1, Action _1 = null)
+	public void SetParam(int p1, int p2 = 1, Action p3 = null)
 	{
-		m_activityID = _1;
-		m_activitySceneEntryID = _1;
-		m_enterEndAction = _1;
+		m_activityID = p1;
+		m_activitySceneEntryID = p2;
+		m_enterEndAction = p3;
 	}
 
 	public override void OnEnter()
@@ -39,7 +39,7 @@ public class MidAutumnMapState : MapBaseState
 		base.OnEnter();
 		if (CommonUITask.Instance != null)
 		{
-			CommonUITask.Instance.ShowFade(_1: true);
+			CommonUITask.Instance.ShowFade(p1: true);
 		}
 		m_corutineHelper.StartCorutine(CoroutineEntry());
 	}
@@ -97,10 +97,10 @@ public class MidAutumnMapState : MapBaseState
 
 	private IEnumerator LoadPreUI()
 	{
-		LoadingUITask loadingUITask = LoadingUITask.StartLoadingUITask(LoadingType.Normal);
-		yield return WaitUITask._0024Etb(loadingUITask, WaitUITaskNtfType.LoadComplete);
-		GuideUITask guideUITask = GuideUITask.StartTask(null);
-		yield return WaitUITask._0024Etb(guideUITask, WaitUITaskNtfType.LoadComplete);
+		LoadingUITask p = LoadingUITask.StartLoadingUITask(LoadingType.Normal);
+		yield return WaitUITask._0024mTb(p, WaitUITaskNtfType.LoadComplete);
+		GuideUITask p2 = GuideUITask.StartTask(null);
+		yield return WaitUITask._0024mTb(p2, WaitUITaskNtfType.LoadComplete);
 	}
 
 	private IEnumerator ReleaseAsset()
@@ -121,17 +121,17 @@ public class MidAutumnMapState : MapBaseState
 	private IEnumerator LoadMidAutumnScene()
 	{
 		MidAutumnActivityEntryUITask sceneTask = MidAutumnActivityEntryUITask.StartUITask(m_activitySceneEntryID, null);
-		yield return WaitUITask._0024Etb(sceneTask, WaitUITaskNtfType.LoadComplete);
+		yield return WaitUITask._0024mTb(sceneTask, WaitUITaskNtfType.LoadComplete);
 		Singleton<HappeningManager>.Instance.NextHappeningStep();
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.HideItemDescView();
-			CommonUITask.Instance.ShowFade(_1: false);
+			CommonUITask.Instance.ShowFade(p1: false);
 			if (CommonUITask.Instance.InitShowSubTask != null)
 			{
 				UITaskBase initShowSubTask = CommonUITask.Instance.InitShowSubTask;
 				CommonUITask.Instance.InitShowSubTask = null;
-				yield return WaitUITask._0024Etb(initShowSubTask, WaitUITaskNtfType.LoadComplete);
+				yield return WaitUITask._0024mTb(initShowSubTask, WaitUITaskNtfType.LoadComplete);
 			}
 			yield return null;
 		}
@@ -146,9 +146,9 @@ public class MidAutumnMapState : MapBaseState
 			return false;
 		}
 		ProjectUPlayerContext playerContext = GameStaticVar.playerContext;
-		if (!playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSea, m_activityID))
+		if (!playerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_UnrealSea, m_activityID))
 		{
-			playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSea, m_activityID);
+			playerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_UnrealSea, m_activityID);
 			return true;
 		}
 		return false;

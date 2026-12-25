@@ -26,7 +26,7 @@ public class EquipItemUICtrl
 
 	private Action<EquipItemUICtrl> ItemCallBack;
 
-	public void Initialize(Action<EquipItemUICtrl> _1)
+	public void Initialize(Action<EquipItemUICtrl> p1)
 	{
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_equiptItemResPath));
 		PrefabControllerCreater.CreateAllControllers(gameObject);
@@ -36,35 +36,35 @@ public class EquipItemUICtrl
 		{
 			EquipItemCtrl = GameObjectUtility.AddControllerToGameObject<CharacterEquipmentItemUIController>(gameObject);
 		}
-		ItemCallBack = _1;
+		ItemCallBack = p1;
 		EquipItemCtrl.EventOnEquiptIconClick += OnClick;
 		RedMark = ItemDummyRoot.Find("RedMark");
-		RedMark.SetActiveSafely(_1: false);
+		RedMark.SetActiveSafely(p2: false);
 		if (RedMark != null)
 		{
 			RedMark.SetAsLastSibling();
 		}
 	}
 
-	public void SetEquip(CharacterEquipType _1, CharacterEquipInfo _1)
+	public void SetEquip(CharacterEquipType p1, CharacterEquipInfo p2)
 	{
-		if (CharacterUtil.GetConfEquipRarityInfo(_1) != null)
+		if (CharacterUtil.GetConfEquipRarityInfo(p2) != null)
 		{
-			_1._0024Qgb(out var _);
-			CharacterUtil.GetCurSectionByRaraty(_1);
-			EquipItemCtrl.ShowScrollInfo(_1);
+			p2._0024WGb(out var _);
+			CharacterUtil.GetCurSectionByRaraty(p2);
+			EquipItemCtrl.ShowScrollInfo(p2);
 		}
-		EquipInfo = _1;
-		EquipType = _1;
-		RedMark.SetActiveSafely(CharacterUtil.HasAvailableEnchantItem(EquipInfo, _1));
+		EquipInfo = p2;
+		EquipType = p1;
+		RedMark.SetActiveSafely(CharacterUtil.HasAvailableEnchantItem(EquipInfo, p1));
 	}
 
-	public void Selected(bool _1)
+	public void Selected(bool p1)
 	{
-		EquipItemCtrl.ShowFrame(_1);
+		EquipItemCtrl.ShowFrame(p1);
 	}
 
-	public void OnClick(CharacterEquipmentItemUIController _1)
+	public void OnClick(CharacterEquipmentItemUIController p1)
 	{
 		ItemCallBack(this);
 	}

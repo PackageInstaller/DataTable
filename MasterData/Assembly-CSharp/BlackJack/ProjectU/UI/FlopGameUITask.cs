@@ -14,7 +14,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
+public class FlopGameUITask(string p1) : UITask(typeof(FlopGameUITask).Name)
 {
 	private enum PipeLineStateMaskType
 	{
@@ -92,41 +92,41 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void CheckStartUITask(int _1, List<int> _1, UIIntent _1, Action _1 = null)
+	public static void CheckStartUITask(int p1, List<int> p2, UIIntent p3, Action p4 = null)
 	{
-		if (GameStaticVar.gamePlayer._0024pCD() != null)
+		if (GameStaticVar.gamePlayer._0024rDD() != null)
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
-				StartUITask(_1, () =>
+				StartUITask(p3, () =>
 				{
 					UIUtility.UITaskLoadAllResCompleted(typeof(FlopGameUITask));
 				});
-				if (_1 != null)
+				if (p4 != null)
 				{
-					_1();
+					p4();
 				}
 			});
 		}
 		else
 		{
-			StartUITaskWithNet(_1, _1, _1, _1);
+			StartUITaskWithNet(p1, p2, p3, p4);
 		}
 	}
 
-	public static void StartUITaskWithNet(int _1, List<int> _1, UIIntent _1, Action _1 = null)
+	public static void StartUITaskWithNet(int p1, List<int> p2, UIIntent p3, Action p4 = null)
 	{
-		TearlessGateGameStartNetTask tearlessGateGameStartNetTask = new TearlessGateGameStartNetTask(_1, _1);
+		TearlessGateGameStartNetTask tearlessGateGameStartNetTask = new TearlessGateGameStartNetTask(p1, p2);
 		tearlessGateGameStartNetTask.EventOnStop += (Task task) =>
 		{
 			TearlessGateGameStartNetTask tearlessGateGameStartNetTask2 = task as TearlessGateGameStartNetTask;
 			if (tearlessGateGameStartNetTask2.Result == 0)
 			{
-				StartUITask(_1, () =>
+				StartUITask(p3, () =>
 				{
-					if (_1 != null)
+					if (p4 != null)
 					{
-						_1();
+						p4();
 					}
 					UIUtility.UITaskLoadAllResCompleted(typeof(FlopGameUITask));
 				}, tearlessGateGameStartNetTask2.m_result);
@@ -140,25 +140,25 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		tearlessGateGameStartNetTask.Start();
 	}
 
-	public static FlopGameUITask StartUITask(UIIntent _1, Action _1 = null, List<TearlessGateResultInfo> _1 = null)
+	public static FlopGameUITask StartUITask(UIIntent p1, Action p2 = null, List<TearlessGateResultInfo> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FlopGameUITask).Name);
-		uIIntentReturnable.SetParam("TearlessGateResultInfo", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as FlopGameUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(FlopGameUITask).Name);
+		uIIntentReturnable.SetParam("TearlessGateResultInfo", p3);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p2) as FlopGameUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -223,15 +223,15 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 			m_mainCtrl.EventOnFaBaoItemClick = OnFaBaoItemClick;
 		}
 		m_mainCtrl.SetContext(m_context);
-		Singleton<EventManager>.Instance._0024QNb<TearlessGateGridInfo>(EventID.FlopGame_ClickGrid, OnGridClick);
-		Singleton<EventManager>.Instance._0024QNb<TearlessGateGridInfo>(EventID.FlopGame_CharClick, OnActorClick);
-		Singleton<EventManager>.Instance._0024qNb(EventID.FlopGame_CharMaskClick, CharMaskClick);
-		Singleton<EventManager>.Instance._0024QNb<TearlessGateGridInfo>(EventID.FlopGame_ChooseEventEnd, OnChooseEventEnd);
-		Singleton<EventManager>.Instance._0024RNb<string, Vector3, List<BagItem>>(EventID.FlopGame_ShowRewardTips, OnEventShowRewardTips);
-		Singleton<EventManager>.Instance._0024sNb<string, Vector3, M_FatigueType, int>(EventID.FlopGame_ShowFatigueTips, OnEventShowFatigueTips);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
-		Singleton<EventManager>.Instance._0024qNb(EventID.FlopGame_GridBgMainClick, MainBtnClick);
-		Singleton<EventManager>.Instance._0024qNb(EventID.FlopGame_Mask1Click, CharMaskClick);
+		Singleton<EventManager>.Instance._0024Wob<TearlessGateGridInfo>(EventID.FlopGame_ClickGrid, OnGridClick);
+		Singleton<EventManager>.Instance._0024Wob<TearlessGateGridInfo>(EventID.FlopGame_CharClick, OnActorClick);
+		Singleton<EventManager>.Instance._0024wob(EventID.FlopGame_CharMaskClick, CharMaskClick);
+		Singleton<EventManager>.Instance._0024Wob<TearlessGateGridInfo>(EventID.FlopGame_ChooseEventEnd, OnChooseEventEnd);
+		Singleton<EventManager>.Instance._0024Xob<string, Vector3, List<BagItem>>(EventID.FlopGame_ShowRewardTips, OnEventShowRewardTips);
+		Singleton<EventManager>.Instance._0024yob<string, Vector3, M_FatigueType, int>(EventID.FlopGame_ShowFatigueTips, OnEventShowFatigueTips);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024wob(EventID.FlopGame_GridBgMainClick, MainBtnClick);
+		Singleton<EventManager>.Instance._0024wob(EventID.FlopGame_Mask1Click, CharMaskClick);
 		m_playerContext.EventOnTearlessGateSyncDataNtf += OnRegUpdateView;
 		m_cutInCtrl = m_uiCtrlArray[1] as FlopGameUICutInUIController;
 		_ = m_cutInCtrl != null;
@@ -239,7 +239,7 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		m_processHandle.Init(this);
 	}
 
-	private void OnChooseEventEnd(TearlessGateGridInfo _1)
+	private void OnChooseEventEnd(TearlessGateGridInfo p1)
 	{
 		OnRegUpdateView();
 	}
@@ -254,15 +254,15 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 
 	protected override void ClearAllContextAndRes()
 	{
-		Singleton<EventManager>.Instance._0024tNb<TearlessGateGridInfo>(EventID.FlopGame_ClickGrid, OnGridClick);
-		Singleton<EventManager>.Instance._0024tNb<TearlessGateGridInfo>(EventID.FlopGame_CharClick, OnActorClick);
-		Singleton<EventManager>.Instance._0024SNb(EventID.FlopGame_CharMaskClick, CharMaskClick);
-		Singleton<EventManager>.Instance._0024tNb<TearlessGateGridInfo>(EventID.FlopGame_ChooseEventEnd, OnChooseEventEnd);
-		Singleton<EventManager>.Instance._0024uNb<string, Vector3, List<BagItem>>(EventID.FlopGame_ShowRewardTips, OnEventShowRewardTips);
-		Singleton<EventManager>.Instance._0024UNb<string, Vector3, M_FatigueType, int>(EventID.FlopGame_ShowFatigueTips, OnEventShowFatigueTips);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
-		Singleton<EventManager>.Instance._0024SNb(EventID.FlopGame_GridBgMainClick, MainBtnClick);
-		Singleton<EventManager>.Instance._0024SNb(EventID.FlopGame_Mask1Click, CharMaskClick);
+		Singleton<EventManager>.Instance._0024zob<TearlessGateGridInfo>(EventID.FlopGame_ClickGrid, OnGridClick);
+		Singleton<EventManager>.Instance._0024zob<TearlessGateGridInfo>(EventID.FlopGame_CharClick, OnActorClick);
+		Singleton<EventManager>.Instance._0024Yob(EventID.FlopGame_CharMaskClick, CharMaskClick);
+		Singleton<EventManager>.Instance._0024zob<TearlessGateGridInfo>(EventID.FlopGame_ChooseEventEnd, OnChooseEventEnd);
+		Singleton<EventManager>.Instance._0024aOb<string, Vector3, List<BagItem>>(EventID.FlopGame_ShowRewardTips, OnEventShowRewardTips);
+		Singleton<EventManager>.Instance._0024AOb<string, Vector3, M_FatigueType, int>(EventID.FlopGame_ShowFatigueTips, OnEventShowFatigueTips);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024Yob(EventID.FlopGame_GridBgMainClick, MainBtnClick);
+		Singleton<EventManager>.Instance._0024Yob(EventID.FlopGame_Mask1Click, CharMaskClick);
 		m_playerContext.EventOnTearlessGateSyncDataNtf -= OnRegUpdateView;
 		base.ClearAllContextAndRes();
 	}
@@ -283,7 +283,7 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			flag = true;
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.SetContext(m_context);
 		m_mainCtrl.UpdatePanel(m_context);
@@ -292,11 +292,11 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 			ShowRevealGrid();
 		}
 		CancelItemUseStatus();
-		float num = (flag ? 0.5f : 0f);
-		m_corutineHelper.StartCorutine(CheckWaitForComplete(num));
+		float p = (flag ? 0.5f : 0f);
+		m_corutineHelper.StartCorutine(CheckWaitForComplete(p));
 	}
 
-	private IEnumerator CheckWaitForComplete(float _1)
+	private IEnumerator CheckWaitForComplete(float p1)
 	{
 		yield return new WaitForSeconds(0.3f);
 		yield return Singleton<GuideManager>.Instance.isGuiding;
@@ -336,9 +336,9 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		return m_mainCtrl.GetCurGridCtrl();
 	}
 
-	public void ShowClearAni(Action _1, List<BagItem> _1)
+	public void ShowClearAni(Action p1, List<BagItem> p2)
 	{
-		m_mainCtrl.ShowClearAni(_1, _1);
+		m_mainCtrl.ShowClearAni(p1, p2);
 	}
 
 	public void UpdateCurrency()
@@ -346,13 +346,13 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		m_mainCtrl.UpdateCurrencyCtrl();
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		Stop();
 		ReturnPrevUITask();
 	}
 
-	private void OnHeroCb(UIControllerBase _1)
+	private void OnHeroCb(UIControllerBase p1)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
@@ -364,12 +364,12 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		});
 	}
 
-	private void OnBagCb(UIControllerBase _1)
+	private void OnBagCb(UIControllerBase p1)
 	{
 		FlopGameBagUITask.StartUITask(m_currIntent);
 	}
 
-	private void OnEndCb(UIControllerBase _1)
+	private void OnEndCb(UIControllerBase p1)
 	{
 		MessageBox.Show(StringTableId.StringTableId_TearlessGateTip1, () =>
 		{
@@ -377,24 +377,24 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		}, null);
 	}
 
-	private void OnConstStoreCb(UIControllerBase _1)
+	private void OnConstStoreCb(UIControllerBase p1)
 	{
 		FlopGameConstStoreUITask.StartUITask(m_currIntent);
 	}
 
-	private void OnEventShowRewardTips(string _1, Vector3 _1, List<BagItem> _1)
+	private void OnEventShowRewardTips(string p1, Vector3 p2, List<BagItem> p3)
 	{
 		if ((bool)m_mainCtrl && m_mainCtrl.gameObject.activeSelf && (bool)m_mainCtrl.RewardToastUIManager)
 		{
-			m_mainCtrl.RewardToastUIManager.ShowRewards(_1, _1, _1);
+			m_mainCtrl.RewardToastUIManager.ShowRewards(p2, p3, p1);
 		}
 	}
 
-	private void OnEventShowFatigueTips(string _1, Vector3 _1, M_FatigueType _1, int _1)
+	private void OnEventShowFatigueTips(string p1, Vector3 p2, M_FatigueType p3, int p4)
 	{
 		if ((bool)m_mainCtrl && m_mainCtrl.gameObject.activeSelf && (bool)m_mainCtrl.RewardToastUIManager)
 		{
-			m_mainCtrl.RewardToastUIManager.ShowFatigue(_1, _1, _1, _1);
+			m_mainCtrl.RewardToastUIManager.ShowFatigue(p2, p4, p3, p1);
 		}
 	}
 
@@ -412,17 +412,17 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		CancelItemUseStatus();
 	}
 
-	private void OnGridMainCb(UIControllerBase _1)
+	private void OnGridMainCb(UIControllerBase p1)
 	{
 		MainBtnClick();
 	}
 
-	private void OnMissionCb(UIControllerBase _1)
+	private void OnMissionCb(UIControllerBase p1)
 	{
 		FlopGameFaBaoMissionCheckUITask.StartTask(null);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
 		if (m_context == null)
 		{
@@ -433,33 +433,33 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 			m_context.UpdateData();
 		}
 		m_context.m_flopGameState = FlopGameState.Start;
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void ShowRevealGrid()
 	{
-		m_mainCtrl.GetGridByGridInfo(m_revealGridPos, out var , out var actorCtrl);
-		if ( != null)
+		m_mainCtrl.GetGridByGridInfo(m_revealGridPos, out var p, out var actorCtrl);
+		if (p != null)
 		{
-			.ShowOpenAni(() =>
+			p.ShowOpenAni(() =>
 			{
-				actorCtrl.SetActiveSafely(_1: true);
+				actorCtrl.SetActiveSafely(p2: true);
 			});
 		}
 		else
 		{
-			actorCtrl.SetActiveSafely(_1: true);
+			actorCtrl.SetActiveSafely(p2: true);
 		}
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 
 	private void HandleUIAudio()
@@ -482,17 +482,17 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		base.OnTick();
 	}
 
-	public void ShowDoorOpen(Action _1)
+	public void ShowDoorOpen(Action p1)
 	{
 		UpdateView();
-		_1?.Invoke();
+		p1?.Invoke();
 	}
 
-	private void CheckStartGridEvent(TearlessGateGridInfo _1)
+	private void CheckStartGridEvent(TearlessGateGridInfo p1)
 	{
-		if (_1.GridType == TearlessGateGridType.Empty || _1.GridType == TearlessGateGridType.Invalid)
+		if (p1.GridType == TearlessGateGridType.Empty || p1.GridType == TearlessGateGridType.Invalid)
 		{
-			if (IsGridInBossRange(_1))
+			if (IsGridInBossRange(p1))
 			{
 				TearlessGateGridInfo bossGridInfo = m_context.GetBossGridInfo();
 				StartGridEvent(bossGridInfo);
@@ -500,71 +500,71 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		}
 		else
 		{
-			StartGridEvent(_1);
+			StartGridEvent(p1);
 		}
 	}
 
-	private bool IsGridInBossRange(TearlessGateGridInfo _1)
+	private bool IsGridInBossRange(TearlessGateGridInfo p1)
 	{
 		TearlessGateGridInfo bossGridInfo = m_context.GetBossGridInfo();
 		if (bossGridInfo == null)
 		{
 			return false;
 		}
-		if (Grid2D._0024afb(_1.Pos, bossGridInfo.Pos) <= 2 && Math.Abs(_1.Pos.m_x - bossGridInfo.Pos.m_x) < 2 && Math.Abs(_1.Pos.m_y - bossGridInfo.Pos.m_y) < 2)
+		if (Grid2D._0024gFb(p1.Pos, bossGridInfo.Pos) <= 2 && Math.Abs(p1.Pos.m_x - bossGridInfo.Pos.m_x) < 2 && Math.Abs(p1.Pos.m_y - bossGridInfo.Pos.m_y) < 2)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	private void StartGridEvent(TearlessGateGridInfo _1)
+	private void StartGridEvent(TearlessGateGridInfo p1)
 	{
-		TearlessGateGridType gridType = _1.GridType;
-		if (_1 is TearlessGateBattleGridInfo && (_1 as TearlessGateBattleGridInfo)._0024Zmb())
+		TearlessGateGridType gridType = p1.GridType;
+		if (p1 is TearlessGateBattleGridInfo && (p1 as TearlessGateBattleGridInfo)._0024Fnb())
 		{
-			StartEventActionInternal(_1);
+			StartEventActionInternal(p1);
 			return;
 		}
 		switch (gridType)
 		{
 		case TearlessGateGridType.Battle:
-			if ((_1 as TearlessGateBattleGridInfo).Hp <= 0)
+			if ((p1 as TearlessGateBattleGridInfo).Hp <= 0)
 			{
 				Debug.LogError("in StartGridEvent, hp is zero !!!");
 			}
 			else
 			{
-				FlopGameEnterLevelUITask.StartUITask(m_currIntent, _1 as TearlessGateBattleGridInfo);
+				FlopGameEnterLevelUITask.StartUITask(m_currIntent, p1 as TearlessGateBattleGridInfo);
 			}
 			break;
 		case TearlessGateGridType.Destination:
-			StartDestinationEvent(_1);
+			StartDestinationEvent(p1);
 			break;
 		case TearlessGateGridType.Shop:
-			FlopGameRandomStoreUITask.StartUITask(m_currIntent, _1, null);
+			FlopGameRandomStoreUITask.StartUITask(m_currIntent, p1, null);
 			break;
 		case TearlessGateGridType.Choose:
-			StartChooseEvent(_1);
+			StartChooseEvent(p1);
 			break;
 		case TearlessGateGridType.EnterHiddenLevel:
-			StartEnterHiddenLevel(_1);
+			StartEnterHiddenLevel(p1);
 			break;
 		case TearlessGateGridType.ExitHiddenLevel:
-			StartExitHiddenLevel(_1);
+			StartExitHiddenLevel(p1);
 			break;
 		case TearlessGateGridType.Drop:
 		case TearlessGateGridType.Dialog:
 		case TearlessGateGridType.Cost:
-			StartEventActionInternal(_1);
+			StartEventActionInternal(p1);
 			break;
 		case TearlessGateGridType.Block:
-			FlopGameUtils.ShowEventCode(_1.EventId, 0);
+			FlopGameUtils.ShowEventCode(p1.EventId, 0);
 			break;
 		case TearlessGateGridType.ChangeFabaoEnergy:
 		case TearlessGateGridType.ChangeItemRarity:
 		case TearlessGateGridType.AttachBuf:
-			StartEventActionInternal(_1);
+			StartEventActionInternal(p1);
 			break;
 		default:
 			Debug.LogError("StartGridEvent , GridType is " + gridType);
@@ -572,9 +572,9 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		}
 	}
 
-	private void StartDestinationEvent(TearlessGateGridInfo _1)
+	private void StartDestinationEvent(TearlessGateGridInfo p1)
 	{
-		if (!FlopGameUtils.CanStartEvent(_1, 0, _1: true))
+		if (!FlopGameUtils.CanStartEvent(p1, 0, p3: true))
 		{
 			return;
 		}
@@ -582,42 +582,42 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		{
 			MessageBox.Show(StringTableId.StringTableId_TearlessGateTip2, () =>
 			{
-				StartEventActionInternal(_1);
+				StartEventActionInternal(p1);
 			}, null);
 		}
 		else
 		{
-			StartEventActionInternal(_1);
+			StartEventActionInternal(p1);
 		}
 	}
 
-	private void StartChooseEvent(TearlessGateGridInfo _1)
+	private void StartChooseEvent(TearlessGateGridInfo p1)
 	{
-		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1.EventId);
+		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p1.EventId);
 		if (configDataTearlessGateEventInfo.PreDialogId != 0 && !LocalUserConfig.Instance.Data.m_flopSkipDialgue)
 		{
-			DialogUITask.StartDialogUITask(configDataTearlessGateEventInfo.PreDialogId, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(configDataTearlessGateEventInfo.PreDialogId, DialogCallType.Normal, (int num) =>
 			{
-				FlopGameChooseUITask.StartUITask(m_currIntent, _1);
-			}, true);
+				FlopGameChooseUITask.StartUITask(m_currIntent, p1);
+			}, p4: true);
 		}
 		else
 		{
-			FlopGameChooseUITask.StartUITask(m_currIntent, _1);
+			FlopGameChooseUITask.StartUITask(m_currIntent, p1);
 		}
 	}
 
-	private void StartEventActionInternal(TearlessGateGridInfo _1)
+	private void StartEventActionInternal(TearlessGateGridInfo p1)
 	{
-		if (FlopGameUtils.CanStartEvent(_1, 0, _1: true))
+		if (FlopGameUtils.CanStartEvent(p1, 0, p3: true))
 		{
-			m_processHandle.StartEvent(_1, OnEventEndCb, 0, m_context.m_flopGameSkip);
+			m_processHandle.StartEvent(p1, OnEventEndCb, 0, m_context.m_flopGameSkip);
 		}
 	}
 
-	private void StartEnterHiddenLevel(TearlessGateGridInfo _1)
+	private void StartEnterHiddenLevel(TearlessGateGridInfo p1)
 	{
-		TearlessGateEnterHiddenLevelNetTask tearlessGateEnterHiddenLevelNetTask = new TearlessGateEnterHiddenLevelNetTask(_1.Pos);
+		TearlessGateEnterHiddenLevelNetTask tearlessGateEnterHiddenLevelNetTask = new TearlessGateEnterHiddenLevelNetTask(p1.Pos);
 		tearlessGateEnterHiddenLevelNetTask.EventOnStop += (Task task) =>
 		{
 			TearlessGateEnterHiddenLevelNetTask tearlessGateEnterHiddenLevelNetTask2 = task as TearlessGateEnterHiddenLevelNetTask;
@@ -626,7 +626,7 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 				m_mainCtrl.ClearItem();
 				EnablePipelineStateMask(PipeLineStateMaskType.EnterOrExitHideLevel);
 				StartUpdatePipeLine();
-				m_processHandle.StartResultAction(_1, 0, tearlessGateEnterHiddenLevelNetTask2.m_resultInfos, OnUserItemEnd);
+				m_processHandle.StartResultAction(p1, 0, tearlessGateEnterHiddenLevelNetTask2.m_resultInfos, OnUserItemEnd);
 			}
 			else
 			{
@@ -636,9 +636,9 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		tearlessGateEnterHiddenLevelNetTask.Start();
 	}
 
-	private void StartExitHiddenLevel(TearlessGateGridInfo _1)
+	private void StartExitHiddenLevel(TearlessGateGridInfo p1)
 	{
-		TearlessGateExitHiddenLevelNetTask tearlessGateExitHiddenLevelNetTask = new TearlessGateExitHiddenLevelNetTask(_1.Pos);
+		TearlessGateExitHiddenLevelNetTask tearlessGateExitHiddenLevelNetTask = new TearlessGateExitHiddenLevelNetTask(p1.Pos);
 		tearlessGateExitHiddenLevelNetTask.EventOnStop += (Task task) =>
 		{
 			TearlessGateExitHiddenLevelNetTask tearlessGateExitHiddenLevelNetTask2 = task as TearlessGateExitHiddenLevelNetTask;
@@ -656,7 +656,7 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		tearlessGateExitHiddenLevelNetTask.Start();
 	}
 
-	private void OnActorClick(TearlessGateGridInfo _1)
+	private void OnActorClick(TearlessGateGridInfo p1)
 	{
 		if (m_context.m_flopGameState == FlopGameState.UseItem)
 		{
@@ -667,7 +667,7 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 			}
 			else
 			{
-				UseItem(curBagItem, _1);
+				UseItem(curBagItem, p1);
 			}
 		}
 		else if (m_context.m_flopGameState == FlopGameState.UseFaBao)
@@ -679,81 +679,81 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 			}
 			else if (m_useItemShow == E_UseItemShow.Grid)
 			{
-				if (Grid2D._0024bfb(m_clickPos, Grid2D.Null) || !m_clickPos.Equals(_1.Pos))
+				if (Grid2D._0024hFb(m_clickPos, Grid2D.Null) || !m_clickPos.Equals(p1.Pos))
 				{
-					m_clickPos = _1.Pos;
-					m_mainCtrl.SetGridChoose(_1: true, m_clickPos, m_mainCtrl.LeftBagCtrl.CurFaBaoItemCtrl.m_gateItemInfo);
+					m_clickPos = p1.Pos;
+					m_mainCtrl.SetGridChoose(p1: true, m_clickPos, m_mainCtrl.LeftBagCtrl.CurFaBaoItemCtrl.m_gateItemInfo);
 				}
 				else
 				{
-					UseFaBao(faBaoConf, _1);
+					UseFaBao(faBaoConf, p1);
 				}
 			}
 			else
 			{
-				UseFaBao(faBaoConf, _1);
+				UseFaBao(faBaoConf, p1);
 			}
 		}
 		else
 		{
-			OnGridClick(_1);
+			OnGridClick(p1);
 		}
 	}
 
-	private void OnGridClick(TearlessGateGridInfo _1)
+	private void OnGridClick(TearlessGateGridInfo p1)
 	{
 		if (m_processHandle.IsRunning)
 		{
 			Debug.LogError("m_process is running ~~~");
 		}
-		else if (_1.GridState == TearlessGateGridState.Init)
+		else if (p1.GridState == TearlessGateGridState.Init)
 		{
-			RevealGrid(_1);
+			RevealGrid(p1);
 		}
-		else if (_1.GridState == TearlessGateGridState.Reveal)
+		else if (p1.GridState == TearlessGateGridState.Reveal)
 		{
 			if (m_useItemShow == E_UseItemShow.Grid)
 			{
-				OnFaBaoUsedGridClick(_1);
+				OnFaBaoUsedGridClick(p1);
 			}
 			else
 			{
-				CheckStartGridEvent(_1);
+				CheckStartGridEvent(p1);
 			}
 		}
-		else if (_1.GridState == TearlessGateGridState.Complete && m_useItemShow == E_UseItemShow.Grid)
+		else if (p1.GridState == TearlessGateGridState.Complete && m_useItemShow == E_UseItemShow.Grid)
 		{
-			OnFaBaoUsedGridClick(_1);
+			OnFaBaoUsedGridClick(p1);
 		}
 	}
 
-	private void OnFaBaoUsedGridClick(TearlessGateGridInfo _1)
+	private void OnFaBaoUsedGridClick(TearlessGateGridInfo p1)
 	{
-		if (!_1.Pos.Equals(m_clickPos))
+		if (!p1.Pos.Equals(m_clickPos))
 		{
-			m_clickPos = _1.Pos;
-			m_mainCtrl.SetGridChoose(_1: true, m_clickPos, m_mainCtrl.LeftBagCtrl.CurFaBaoItemCtrl.m_gateItemInfo);
+			m_clickPos = p1.Pos;
+			m_mainCtrl.SetGridChoose(p1: true, m_clickPos, m_mainCtrl.LeftBagCtrl.CurFaBaoItemCtrl.m_gateItemInfo);
 		}
-		else if (FlopGameUtils.HasMonster(_1, m_mainCtrl.LeftBagCtrl.CurFaBaoItemCtrl.m_gateItemInfo))
+		else if (FlopGameUtils.HasMonster(p1, m_mainCtrl.LeftBagCtrl.CurFaBaoItemCtrl.m_gateItemInfo))
 		{
-			UseFaBao(m_mainCtrl.LeftBagCtrl.CurFaBaoItemCtrl.m_faBaoConf, _1);
+			UseFaBao(m_mainCtrl.LeftBagCtrl.CurFaBaoItemCtrl.m_faBaoConf, p1);
 		}
 	}
 
-	private void OnEventEndCb(TearlessGateGridInfo _1)
+	private void OnEventEndCb(TearlessGateGridInfo p1)
 	{
 		OnRegUpdateView();
 	}
 
-	private void RevealGrid(TearlessGateGridInfo _1)
+	private void RevealGrid(TearlessGateGridInfo p1)
 	{
-		TearlessGateRevealGridNetTask tearlessGateRevealGridNetTask = new TearlessGateRevealGridNetTask(_1.Pos);
+		TearlessGateRevealGridNetTask tearlessGateRevealGridNetTask = new TearlessGateRevealGridNetTask(p1.Pos);
 		tearlessGateRevealGridNetTask.EventOnStop += (Task task) =>
 		{
 			TearlessGateRevealGridNetTask tearlessGateRevealGridNetTask2 = task as TearlessGateRevealGridNetTask;
 			if (tearlessGateRevealGridNetTask2.Result == 0)
 			{
-				m_revealGridPos = _1.Pos;
+				m_revealGridPos = p1.Pos;
 				EnablePipelineStateMask(PipeLineStateMaskType.RevealGrid);
 				StartUpdatePipeLine();
 			}
@@ -765,16 +765,16 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		tearlessGateRevealGridNetTask.Start();
 	}
 
-	public void StartEndGameTask(Action<int> _1 = null)
+	public void StartEndGameTask(Action<int> p1 = null)
 	{
 		int entryId = m_context.m_gateGameInfo.GameConfId;
 		TearlessGateGameEndNetTask tearlessGateGameEndNetTask = new TearlessGateGameEndNetTask();
 		tearlessGateGameEndNetTask.EventOnStop += (Task task) =>
 		{
 			TearlessGateGameEndNetTask tearlessGateGameEndNetTask2 = task as TearlessGateGameEndNetTask;
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1(tearlessGateGameEndNetTask2.Result);
+				p1(tearlessGateGameEndNetTask2.Result);
 			}
 			if (tearlessGateGameEndNetTask2.Result == 0)
 			{
@@ -797,11 +797,11 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		tearlessGateGameEndNetTask.Start();
 	}
 
-	private void OnItemClick(FlopGameLeftBagItemUIController _1)
+	private void OnItemClick(FlopGameLeftBagItemUIController p1)
 	{
 		if (m_mainCtrl.LeftBagCtrl.CurBagItem != null)
 		{
-			ConfigDataTearlessGateItemInfo confGateItemInfo = _1.ConfGateItemInfo;
+			ConfigDataTearlessGateItemInfo confGateItemInfo = p1.ConfGateItemInfo;
 			if (confGateItemInfo == null || confGateItemInfo.Effects.Count == 0)
 			{
 				Debug.LogError("in OnItemClick, OnItemClick OnItemClick~~~ ");
@@ -809,21 +809,21 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 			}
 			m_mainCtrl.LeftBagCtrl.CurFaBaoItemCtrl = null;
 			StateChgOnFabaoItemUse();
-			int num = confGateItemInfo.Effects.get_Item(0);
-			ConfigDataTearlessGateEffectInfo configDataTearlessGateEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEffectInfo(num);
+			int p2 = confGateItemInfo.Effects.get_Item(0);
+			ConfigDataTearlessGateEffectInfo configDataTearlessGateEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEffectInfo(p2);
 			if (configDataTearlessGateEffectInfo.EffectType == TearlessGateItemEffectType.TearlessGateItemEffectType_Event)
 			{
 				FlopGameBagUseUITask.StartUITask(m_mainCtrl.LeftBagCtrl.CurBagItem, m_currIntent);
 				return;
 			}
-			m_mainCtrl.ShowEffTipCtrl(_1.BagItem);
+			m_mainCtrl.ShowEffTipCtrl(p1.BagItem);
 			BagItem curBagItem = m_mainCtrl.LeftBagCtrl.CurBagItem;
 			ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(curBagItem.m_itemId);
 			ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(configDataTearlessGateEffectInfo.P1);
 			m_useItemShow = E_UseItemShow.Single;
 			if (configDataTearlessGateDamageInfo.SelectType == TearlessGateTargetSelectModeType.TearlessGateTargetSelectModeType_Specific)
 			{
-				m_mainCtrl.SetAllMonsterActorSelect(_1: true, configDataTearlessGateItemInfo);
+				m_mainCtrl.SetAllMonsterActorSelect(p1: true, configDataTearlessGateItemInfo);
 			}
 			else if (configDataTearlessGateDamageInfo.SelectType == TearlessGateTargetSelectModeType.TearlessGateTargetSelectModeType_Grid)
 			{
@@ -844,21 +844,21 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		}
 	}
 
-	private void ItemClickGridShow(E_UseItemShow _1)
+	private void ItemClickGridShow(E_UseItemShow p1)
 	{
 		FlopGameGridUIController curGridCtrl = m_mainCtrl.GetCurGridCtrl();
 		m_mainCtrl.HideBufTip();
-		curGridCtrl.SetGridMaskActive(_1: false);
-		curGridCtrl.SetButtonMain(_1: false);
-		curGridCtrl.SetGridMaskActive(_1: true);
-		switch (_1)
+		curGridCtrl.SetGridMaskActive(p1: false);
+		curGridCtrl.SetButtonMain(p1: false);
+		curGridCtrl.SetGridMaskActive(p1: true);
+		switch (p1)
 		{
 		case E_UseItemShow.All:
-			curGridCtrl.SetButtonMain(_1: true);
+			curGridCtrl.SetButtonMain(p1: true);
 			break;
 		case E_UseItemShow.Grid:
-			curGridCtrl.SetGridMaskActive(_1: false);
-			curGridCtrl.SetBottomMask(_1: true);
+			curGridCtrl.SetGridMaskActive(p1: false);
+			curGridCtrl.SetBottomMask(p1: true);
 			break;
 		}
 	}
@@ -884,27 +884,27 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		CancelItemUseStatus();
 	}
 
-	public void UseItem(BagItem _1, TearlessGateGridInfo _1)
+	public void UseItem(BagItem p1, TearlessGateGridInfo p2)
 	{
-		Grid2D grid2D = ((_1 != null) ? _1.Pos : Grid2D.Null);
-		ConfigDataTearlessGateDamageInfo damageConf = FlopGameUtils.GetDamageConf(_1.m_itemId);
+		Grid2D p3 = ((p2 != null) ? p2.Pos : Grid2D.Null);
+		ConfigDataTearlessGateDamageInfo damageConf = FlopGameUtils.GetDamageConf(p1.m_itemId);
 		if (damageConf != null && damageConf.SelectType != TearlessGateTargetSelectModeType.TearlessGateTargetSelectModeType_Specific)
 		{
-			grid2D = Grid2D.Null;
+			p3 = Grid2D.Null;
 		}
-		if (!GameStaticVar.gamePlayer._0024vCD(_1.m_itemId, grid2D, out var _2))
+		if (!GameStaticVar.gamePlayer._0024xDD(p1.m_itemId, p3, out var p4))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p4);
 			return;
 		}
-		TearlessGateUseItemNetTask tearlessGateUseItemNetTask = new TearlessGateUseItemNetTask(_1, grid2D);
+		TearlessGateUseItemNetTask tearlessGateUseItemNetTask = new TearlessGateUseItemNetTask(p1, p3);
 		tearlessGateUseItemNetTask.EventOnStop += (Task task) =>
 		{
 			TearlessGateUseItemNetTask tearlessGateUseItemNetTask2 = task as TearlessGateUseItemNetTask;
 			if (tearlessGateUseItemNetTask2.Result == 0)
 			{
 				m_context.m_flopGameState = FlopGameState.Start;
-				m_processHandle.StartResultAction(_1, _1.m_itemId, tearlessGateUseItemNetTask2.m_resultInfo, OnUserItemEnd);
+				m_processHandle.StartResultAction(p2, p1.m_itemId, tearlessGateUseItemNetTask2.m_resultInfo, OnUserItemEnd);
 				CancelItemUseStatus();
 			}
 			else
@@ -915,7 +915,7 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		tearlessGateUseItemNetTask.Start();
 	}
 
-	private void OnUserItemEnd(TearlessGateGridInfo _1)
+	private void OnUserItemEnd(TearlessGateGridInfo p1)
 	{
 		StartUpdatePipeLine();
 	}
@@ -927,41 +927,41 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		m_clickPos = Grid2D.Null;
 		m_mainCtrl.LeftBagCtrl.CurBagItem = null;
 		m_mainCtrl.LeftBagCtrl.CurFaBaoItemCtrl = null;
-		m_mainCtrl.SetAllMonsterActorSelect(_1: false, null);
-		m_mainCtrl.SetGridChoose(_1: false, Grid2D.Null, null);
+		m_mainCtrl.SetAllMonsterActorSelect(p1: false, null);
+		m_mainCtrl.SetGridChoose(p1: false, Grid2D.Null, null);
 		m_mainCtrl.SetAllMonsterSignRestraint(ActorSign.ActorSign_None);
 		m_mainCtrl.HideEffTipCtrl();
 		m_mainCtrl.UpdateBagInfo();
 		FlopGameGridUIController curGridCtrl = m_mainCtrl.GetCurGridCtrl();
 		if ((bool)curGridCtrl)
 		{
-			curGridCtrl.SetGridMaskActive(_1: false);
-			curGridCtrl.SetButtonMain(_1: false);
-			curGridCtrl.SetBottomMask(_1: false);
+			curGridCtrl.SetGridMaskActive(p1: false);
+			curGridCtrl.SetButtonMain(p1: false);
+			curGridCtrl.SetBottomMask(p1: false);
 		}
 	}
 
 	private void StateChgOnFabaoItemUse()
 	{
 		m_clickPos = Grid2D.Null;
-		m_mainCtrl.SetAllMonsterActorSelect(_1: false, null);
-		m_mainCtrl.SetGridChoose(_1: false, Grid2D.Null, null);
+		m_mainCtrl.SetAllMonsterActorSelect(p1: false, null);
+		m_mainCtrl.SetGridChoose(p1: false, Grid2D.Null, null);
 		m_mainCtrl.SetAllMonsterSignRestraint(ActorSign.ActorSign_None);
 		m_mainCtrl.UpdateBagInfo();
 		FlopGameGridUIController curGridCtrl = m_mainCtrl.GetCurGridCtrl();
 		if ((bool)curGridCtrl)
 		{
-			curGridCtrl.SetGridMaskActive(_1: false);
-			curGridCtrl.SetButtonMain(_1: false);
-			curGridCtrl.SetBottomMask(_1: false);
+			curGridCtrl.SetGridMaskActive(p1: false);
+			curGridCtrl.SetButtonMain(p1: false);
+			curGridCtrl.SetBottomMask(p1: false);
 		}
 	}
 
-	private void OnFaBaoItemClick(FlopGameLeftFaBaoItemUIController _1)
+	private void OnFaBaoItemClick(FlopGameLeftFaBaoItemUIController p1)
 	{
 		if (m_mainCtrl.LeftBagCtrl.CurFaBaoItemCtrl != null)
 		{
-			ConfigDataTearlessGateFaBaoFacultyInfo faBaoConf = _1.m_faBaoConf;
+			ConfigDataTearlessGateFaBaoFacultyInfo faBaoConf = p1.m_faBaoConf;
 			if (faBaoConf == null)
 			{
 				Debug.LogError("in OnFaBaoItemClick,~ ");
@@ -970,12 +970,12 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 			m_mainCtrl.LeftBagCtrl.CurBagItem = null;
 			StateChgOnFabaoItemUse();
 			m_useItemShow = E_UseItemShow.Single;
-			int num = GameStaticVar.gamePlayer._0024kce(faBaoConf.ID);
-			ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(num);
-			ConfigDataTearlessGateDamageInfo gateDamageInfo = FlopGameUtils.GetGateDamageInfo(num);
+			int p2 = GameStaticVar.gamePlayer._0024mde(faBaoConf.ID);
+			ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p2);
+			ConfigDataTearlessGateDamageInfo gateDamageInfo = FlopGameUtils.GetGateDamageInfo(p2);
 			if (gateDamageInfo.SelectType == TearlessGateTargetSelectModeType.TearlessGateTargetSelectModeType_Specific)
 			{
-				m_mainCtrl.SetAllMonsterActorSelect(_1: true, configDataTearlessGateItemInfo);
+				m_mainCtrl.SetAllMonsterActorSelect(p1: true, configDataTearlessGateItemInfo);
 			}
 			else if (gateDamageInfo.SelectType == TearlessGateTargetSelectModeType.TearlessGateTargetSelectModeType_Grid)
 			{
@@ -996,17 +996,17 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		}
 	}
 
-	public void UseFaBao(ConfigDataTearlessGateFaBaoFacultyInfo _1, TearlessGateGridInfo _1)
+	public void UseFaBao(ConfigDataTearlessGateFaBaoFacultyInfo p1, TearlessGateGridInfo p2)
 	{
-		Grid2D grid2D = ((_1 != null) ? _1.Pos : Grid2D.Null);
-		TearlessGateUseFaBaoItemNetTask tearlessGateUseFaBaoItemNetTask = new TearlessGateUseFaBaoItemNetTask(_1.ID, grid2D);
+		Grid2D p3 = ((p2 != null) ? p2.Pos : Grid2D.Null);
+		TearlessGateUseFaBaoItemNetTask tearlessGateUseFaBaoItemNetTask = new TearlessGateUseFaBaoItemNetTask(p1.ID, p3);
 		tearlessGateUseFaBaoItemNetTask.EventOnStop += (Task task) =>
 		{
 			TearlessGateUseFaBaoItemNetTask tearlessGateUseFaBaoItemNetTask2 = task as TearlessGateUseFaBaoItemNetTask;
 			if (tearlessGateUseFaBaoItemNetTask2.Result == 0)
 			{
 				m_context.m_flopGameState = FlopGameState.Start;
-				m_processHandle.StartFaBaoResultAction(_1, _1, tearlessGateUseFaBaoItemNetTask2.m_resultInfo, OnUserItemEnd);
+				m_processHandle.StartFaBaoResultAction(p2, p1, tearlessGateUseFaBaoItemNetTask2.m_resultInfo, OnUserItemEnd);
 				CancelItemUseStatus();
 			}
 			else
@@ -1017,50 +1017,50 @@ public class FlopGameUITask(string _1) : UITask(typeof(FlopGameUITask).Name)
 		tearlessGateUseFaBaoItemNetTask.Start();
 	}
 
-	public void ShowDamageInfo(TearlessGateDamageViewInfo _1, int _1, FlopDamageClientInfo _1, Action _1)
+	public void ShowDamageInfo(TearlessGateDamageViewInfo p1, int p2, FlopDamageClientInfo p3, Action p4)
 	{
-		m_mainCtrl.GetGridByGridInfo(_1.Damage.Target, out var _, out var _3);
+		m_mainCtrl.GetGridByGridInfo(p1.Damage.Target, out var _, out var p6);
 		m_context.UpdateData();
-		if (_3 == null)
+		if (p6 == null)
 		{
-			_1?.Invoke();
+			p4?.Invoke();
 			Debug.LogError("ShowDamageInfo , grid is null ~~~~ ");
 		}
 		else
 		{
-			_3.OnHit(_1, _1, _1);
+			p6.OnHit(p1, p3, p4);
 			CancelItemUseStatus();
 		}
 	}
 
-	public void ShowHealInfo(TearlessGateHealViewInfo _1, int _1, Action _1)
+	public void ShowHealInfo(TearlessGateHealViewInfo p1, int p2, Action p3)
 	{
-		m_mainCtrl.GetGridByGridInfo(_1.HealInfo.DestGrid, out var _, out var _3);
+		m_mainCtrl.GetGridByGridInfo(p1.HealInfo.DestGrid, out var _, out var p5);
 		m_context.UpdateData();
-		if (_3 == null)
+		if (p5 == null)
 		{
-			_1?.Invoke();
+			p3?.Invoke();
 			Debug.LogError("ShowDamageInfo , grid is null ~~~~ ");
 		}
 		else
 		{
-			ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1);
-			_3.OnHeal(_1, _1);
+			ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p2);
+			p5.OnHeal(p1, p3);
 			CancelItemUseStatus();
 		}
 	}
 
-	public void OnFatigueShow(int _1, Action _1)
+	public void OnFatigueShow(int p1, Action p2)
 	{
-		m_mainCtrl.ShowFatigueAni(_1, _1);
+		m_mainCtrl.ShowFatigueAni(p1, p2);
 	}
 
-	public void ShowFaBaoCutIn(ConfigDataTearlessGateFaBaoFacultyInfo _1, Action _1)
+	public void ShowFaBaoCutIn(ConfigDataTearlessGateFaBaoFacultyInfo p1, Action p2)
 	{
-		ShowOrHideLayer(_1: true, m_cutInLayer);
-		m_cutInCtrl.Show(_1, () =>
+		ShowOrHideLayer(p1: true, m_cutInLayer);
+		m_cutInCtrl.Show(p1, () =>
 		{
-			ShowOrHideLayer(_1: false, m_cutInLayer);
+			ShowOrHideLayer(p1: false, m_cutInLayer);
 		});
 	}
 }

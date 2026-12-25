@@ -318,7 +318,7 @@ public sealed class ConfigDataFacilitieInfo : IMessage<ConfigDataFacilitieInfo>,
 		}
 	}
 
-	public string NameDesc => ConfigDataUtils._0024MGb(NameDescStrKey);
+	public string NameDesc => ConfigDataUtils._0024Shb(NameDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string BuffDescStrKey
@@ -333,7 +333,7 @@ public sealed class ConfigDataFacilitieInfo : IMessage<ConfigDataFacilitieInfo>,
 		}
 	}
 
-	public string BuffDesc => ConfigDataUtils._0024MGb(BuffDescStrKey);
+	public string BuffDesc => ConfigDataUtils._0024Shb(BuffDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFacilitieInfo()
@@ -341,30 +341,30 @@ public sealed class ConfigDataFacilitieInfo : IMessage<ConfigDataFacilitieInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFacilitieInfo(ConfigDataFacilitieInfo _1)
+	public ConfigDataFacilitieInfo(ConfigDataFacilitieInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		States_ = _1.States_.Clone();
-		Priority_ = _1.Priority_;
-		Category_ = _1.Category_;
-		ElapseTurn_ = _1.ElapseTurn_;
-		SizeX_ = _1.SizeX_;
-		SizeY_ = _1.SizeY_;
-		GenerateAnchorType_ = _1.GenerateAnchorType_;
-		CharacterID_ = _1.CharacterID_;
-		ValidGridTypes_ = _1.ValidGridTypes_.Clone();
-		CanNotOverrite_ = _1.CanNotOverrite_;
-		CanNotGrowAtTheFootOfChar_ = _1.CanNotGrowAtTheFootOfChar_;
-		DeadEffect_ = _1.DeadEffect_.Clone();
-		InVisible_ = _1.InVisible_;
-		CanDeleteByBufCamp_ = _1.CanDeleteByBufCamp_;
-		SouShenSpellEffects_ = _1.SouShenSpellEffects_.Clone();
-		CanRotate_ = _1.CanRotate_;
-		DisableOtherSkillStageBufs_ = _1.DisableOtherSkillStageBufs_;
-		NameDescStrKey_ = _1.NameDescStrKey_;
-		BuffDescStrKey_ = _1.BuffDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		States_ = p1.States_.Clone();
+		Priority_ = p1.Priority_;
+		Category_ = p1.Category_;
+		ElapseTurn_ = p1.ElapseTurn_;
+		SizeX_ = p1.SizeX_;
+		SizeY_ = p1.SizeY_;
+		GenerateAnchorType_ = p1.GenerateAnchorType_;
+		CharacterID_ = p1.CharacterID_;
+		ValidGridTypes_ = p1.ValidGridTypes_.Clone();
+		CanNotOverrite_ = p1.CanNotOverrite_;
+		CanNotGrowAtTheFootOfChar_ = p1.CanNotGrowAtTheFootOfChar_;
+		DeadEffect_ = p1.DeadEffect_.Clone();
+		InVisible_ = p1.InVisible_;
+		CanDeleteByBufCamp_ = p1.CanDeleteByBufCamp_;
+		SouShenSpellEffects_ = p1.SouShenSpellEffects_.Clone();
+		CanRotate_ = p1.CanRotate_;
+		DisableOtherSkillStageBufs_ = p1.DisableOtherSkillStageBufs_;
+		NameDescStrKey_ = p1.NameDescStrKey_;
+		BuffDescStrKey_ = p1.BuffDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -374,103 +374,103 @@ public sealed class ConfigDataFacilitieInfo : IMessage<ConfigDataFacilitieInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFacilitieInfo);
+		return Equals(p1 as ConfigDataFacilitieInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFacilitieInfo _1)
+	public bool Equals(ConfigDataFacilitieInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!States_.Equals(_1.States_))
+		if (!States_.Equals(p1.States_))
 		{
 			return false;
 		}
-		if (Priority != _1.Priority)
+		if (Priority != p1.Priority)
 		{
 			return false;
 		}
-		if (Category != _1.Category)
+		if (Category != p1.Category)
 		{
 			return false;
 		}
-		if (ElapseTurn != _1.ElapseTurn)
+		if (ElapseTurn != p1.ElapseTurn)
 		{
 			return false;
 		}
-		if (SizeX != _1.SizeX)
+		if (SizeX != p1.SizeX)
 		{
 			return false;
 		}
-		if (SizeY != _1.SizeY)
+		if (SizeY != p1.SizeY)
 		{
 			return false;
 		}
-		if (GenerateAnchorType != _1.GenerateAnchorType)
+		if (GenerateAnchorType != p1.GenerateAnchorType)
 		{
 			return false;
 		}
-		if (CharacterID != _1.CharacterID)
+		if (CharacterID != p1.CharacterID)
 		{
 			return false;
 		}
-		if (!ValidGridTypes_.Equals(_1.ValidGridTypes_))
+		if (!ValidGridTypes_.Equals(p1.ValidGridTypes_))
 		{
 			return false;
 		}
-		if (CanNotOverrite != _1.CanNotOverrite)
+		if (CanNotOverrite != p1.CanNotOverrite)
 		{
 			return false;
 		}
-		if (CanNotGrowAtTheFootOfChar != _1.CanNotGrowAtTheFootOfChar)
+		if (CanNotGrowAtTheFootOfChar != p1.CanNotGrowAtTheFootOfChar)
 		{
 			return false;
 		}
-		if (!DeadEffect_.Equals(_1.DeadEffect_))
+		if (!DeadEffect_.Equals(p1.DeadEffect_))
 		{
 			return false;
 		}
-		if (InVisible != _1.InVisible)
+		if (InVisible != p1.InVisible)
 		{
 			return false;
 		}
-		if (CanDeleteByBufCamp != _1.CanDeleteByBufCamp)
+		if (CanDeleteByBufCamp != p1.CanDeleteByBufCamp)
 		{
 			return false;
 		}
-		if (!SouShenSpellEffects_.Equals(_1.SouShenSpellEffects_))
+		if (!SouShenSpellEffects_.Equals(p1.SouShenSpellEffects_))
 		{
 			return false;
 		}
-		if (CanRotate != _1.CanRotate)
+		if (CanRotate != p1.CanRotate)
 		{
 			return false;
 		}
-		if (DisableOtherSkillStageBufs != _1.DisableOtherSkillStageBufs)
+		if (DisableOtherSkillStageBufs != p1.DisableOtherSkillStageBufs)
 		{
 			return false;
 		}
-		if (NameDescStrKey != _1.NameDescStrKey)
+		if (NameDescStrKey != p1.NameDescStrKey)
 		{
 			return false;
 		}
-		if (BuffDescStrKey != _1.BuffDescStrKey)
+		if (BuffDescStrKey != p1.BuffDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -559,95 +559,95 @@ public sealed class ConfigDataFacilitieInfo : IMessage<ConfigDataFacilitieInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		States_.WriteTo(_1, _repeated_States_codec);
+		States_.WriteTo(p1, _repeated_States_codec);
 		if (Priority != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Priority);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Priority);
 		}
 		if (Category != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Category);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Category);
 		}
 		if (ElapseTurn != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ElapseTurn);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ElapseTurn);
 		}
 		if (SizeX != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(SizeX);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(SizeX);
 		}
 		if (SizeY != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SizeY);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SizeY);
 		}
 		if (GenerateAnchorType != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(GenerateAnchorType);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(GenerateAnchorType);
 		}
 		if (CharacterID != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(CharacterID);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(CharacterID);
 		}
-		ValidGridTypes_.WriteTo(_1, _repeated_ValidGridTypes_codec);
+		ValidGridTypes_.WriteTo(p1, _repeated_ValidGridTypes_codec);
 		if (CanNotOverrite != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(CanNotOverrite);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(CanNotOverrite);
 		}
 		if (CanNotGrowAtTheFootOfChar != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(CanNotGrowAtTheFootOfChar);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(CanNotGrowAtTheFootOfChar);
 		}
-		DeadEffect_.WriteTo(_1, _repeated_DeadEffect_codec);
+		DeadEffect_.WriteTo(p1, _repeated_DeadEffect_codec);
 		if (InVisible)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteBool(InVisible);
+			p1.WriteRawTag(120);
+			p1.WriteBool(InVisible);
 		}
 		if (CanDeleteByBufCamp != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(CanDeleteByBufCamp);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(CanDeleteByBufCamp);
 		}
-		SouShenSpellEffects_.WriteTo(_1, _repeated_SouShenSpellEffects_codec);
+		SouShenSpellEffects_.WriteTo(p1, _repeated_SouShenSpellEffects_codec);
 		if (CanRotate)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteBool(CanRotate);
+			p1.WriteRawTag(144, 1);
+			p1.WriteBool(CanRotate);
 		}
 		if (DisableOtherSkillStageBufs)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteBool(DisableOtherSkillStageBufs);
+			p1.WriteRawTag(152, 1);
+			p1.WriteBool(DisableOtherSkillStageBufs);
 		}
 		if (NameDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(162, 1);
-			_1.WriteString(NameDescStrKey);
+			p1.WriteRawTag(162, 1);
+			p1.WriteString(NameDescStrKey);
 		}
 		if (BuffDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(170, 1);
-			_1.WriteString(BuffDescStrKey);
+			p1.WriteRawTag(170, 1);
+			p1.WriteString(BuffDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -731,20 +731,20 @@ public sealed class ConfigDataFacilitieInfo : IMessage<ConfigDataFacilitieInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFacilitieInfo _1)
+	public void MergeFrom(ConfigDataFacilitieInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (States_ == CommonFields.DefaultInts)
 		{
 			States_ = CommonFields.TempInts;
-			States_.Add(_1.States_);
+			States_.Add(p1.States_);
 			if (States_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -756,40 +756,40 @@ public sealed class ConfigDataFacilitieInfo : IMessage<ConfigDataFacilitieInfo>,
 		}
 		else
 		{
-			States_.Add(_1.States_);
+			States_.Add(p1.States_);
 		}
-		if (_1.Priority != 0)
+		if (p1.Priority != 0)
 		{
-			Priority = _1.Priority;
+			Priority = p1.Priority;
 		}
-		if (_1.Category != 0)
+		if (p1.Category != 0)
 		{
-			Category = _1.Category;
+			Category = p1.Category;
 		}
-		if (_1.ElapseTurn != 0)
+		if (p1.ElapseTurn != 0)
 		{
-			ElapseTurn = _1.ElapseTurn;
+			ElapseTurn = p1.ElapseTurn;
 		}
-		if (_1.SizeX != 0)
+		if (p1.SizeX != 0)
 		{
-			SizeX = _1.SizeX;
+			SizeX = p1.SizeX;
 		}
-		if (_1.SizeY != 0)
+		if (p1.SizeY != 0)
 		{
-			SizeY = _1.SizeY;
+			SizeY = p1.SizeY;
 		}
-		if (_1.GenerateAnchorType != 0)
+		if (p1.GenerateAnchorType != 0)
 		{
-			GenerateAnchorType = _1.GenerateAnchorType;
+			GenerateAnchorType = p1.GenerateAnchorType;
 		}
-		if (_1.CharacterID != 0)
+		if (p1.CharacterID != 0)
 		{
-			CharacterID = _1.CharacterID;
+			CharacterID = p1.CharacterID;
 		}
 		if (ValidGridTypes_ == CommonFields.DefaultInts)
 		{
 			ValidGridTypes_ = CommonFields.TempInts;
-			ValidGridTypes_.Add(_1.ValidGridTypes_);
+			ValidGridTypes_.Add(p1.ValidGridTypes_);
 			if (ValidGridTypes_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -801,20 +801,20 @@ public sealed class ConfigDataFacilitieInfo : IMessage<ConfigDataFacilitieInfo>,
 		}
 		else
 		{
-			ValidGridTypes_.Add(_1.ValidGridTypes_);
+			ValidGridTypes_.Add(p1.ValidGridTypes_);
 		}
-		if (_1.CanNotOverrite != 0)
+		if (p1.CanNotOverrite != 0)
 		{
-			CanNotOverrite = _1.CanNotOverrite;
+			CanNotOverrite = p1.CanNotOverrite;
 		}
-		if (_1.CanNotGrowAtTheFootOfChar != 0)
+		if (p1.CanNotGrowAtTheFootOfChar != 0)
 		{
-			CanNotGrowAtTheFootOfChar = _1.CanNotGrowAtTheFootOfChar;
+			CanNotGrowAtTheFootOfChar = p1.CanNotGrowAtTheFootOfChar;
 		}
 		if (DeadEffect_ == CommonFields.DefaultInts)
 		{
 			DeadEffect_ = CommonFields.TempInts;
-			DeadEffect_.Add(_1.DeadEffect_);
+			DeadEffect_.Add(p1.DeadEffect_);
 			if (DeadEffect_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -826,20 +826,20 @@ public sealed class ConfigDataFacilitieInfo : IMessage<ConfigDataFacilitieInfo>,
 		}
 		else
 		{
-			DeadEffect_.Add(_1.DeadEffect_);
+			DeadEffect_.Add(p1.DeadEffect_);
 		}
-		if (_1.InVisible)
+		if (p1.InVisible)
 		{
-			InVisible = _1.InVisible;
+			InVisible = p1.InVisible;
 		}
-		if (_1.CanDeleteByBufCamp != 0)
+		if (p1.CanDeleteByBufCamp != 0)
 		{
-			CanDeleteByBufCamp = _1.CanDeleteByBufCamp;
+			CanDeleteByBufCamp = p1.CanDeleteByBufCamp;
 		}
 		if (SouShenSpellEffects_ == CommonFields.DefaultInts)
 		{
 			SouShenSpellEffects_ = CommonFields.TempInts;
-			SouShenSpellEffects_.Add(_1.SouShenSpellEffects_);
+			SouShenSpellEffects_.Add(p1.SouShenSpellEffects_);
 			if (SouShenSpellEffects_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -851,47 +851,47 @@ public sealed class ConfigDataFacilitieInfo : IMessage<ConfigDataFacilitieInfo>,
 		}
 		else
 		{
-			SouShenSpellEffects_.Add(_1.SouShenSpellEffects_);
+			SouShenSpellEffects_.Add(p1.SouShenSpellEffects_);
 		}
-		if (_1.CanRotate)
+		if (p1.CanRotate)
 		{
-			CanRotate = _1.CanRotate;
+			CanRotate = p1.CanRotate;
 		}
-		if (_1.DisableOtherSkillStageBufs)
+		if (p1.DisableOtherSkillStageBufs)
 		{
-			DisableOtherSkillStageBufs = _1.DisableOtherSkillStageBufs;
+			DisableOtherSkillStageBufs = p1.DisableOtherSkillStageBufs;
 		}
-		if (_1.NameDescStrKey.Length != 0)
+		if (p1.NameDescStrKey.Length != 0)
 		{
-			NameDescStrKey = _1.NameDescStrKey;
+			NameDescStrKey = p1.NameDescStrKey;
 		}
-		if (_1.BuffDescStrKey.Length != 0)
+		if (p1.BuffDescStrKey.Length != 0)
 		{
-			BuffDescStrKey = _1.BuffDescStrKey;
+			BuffDescStrKey = p1.BuffDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (States_ == CommonFields.DefaultInts)
 				{
 					States_ = CommonFields.TempInts;
-					States_.AddEntriesFrom(_1, _repeated_States_codec);
+					States_.AddEntriesFrom(p1, _repeated_States_codec);
 					if (States_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -903,36 +903,36 @@ public sealed class ConfigDataFacilitieInfo : IMessage<ConfigDataFacilitieInfo>,
 				}
 				else
 				{
-					States_.AddEntriesFrom(_1, _repeated_States_codec);
+					States_.AddEntriesFrom(p1, _repeated_States_codec);
 				}
 				break;
 			case 32u:
-				Priority = _1.ReadInt32();
+				Priority = p1.ReadInt32();
 				break;
 			case 40u:
-				Category = _1.ReadInt32();
+				Category = p1.ReadInt32();
 				break;
 			case 48u:
-				ElapseTurn = _1.ReadInt32();
+				ElapseTurn = p1.ReadInt32();
 				break;
 			case 56u:
-				SizeX = _1.ReadInt32();
+				SizeX = p1.ReadInt32();
 				break;
 			case 64u:
-				SizeY = _1.ReadInt32();
+				SizeY = p1.ReadInt32();
 				break;
 			case 72u:
-				GenerateAnchorType = _1.ReadInt32();
+				GenerateAnchorType = p1.ReadInt32();
 				break;
 			case 80u:
-				CharacterID = _1.ReadInt32();
+				CharacterID = p1.ReadInt32();
 				break;
 			case 88u:
 			case 90u:
 				if (ValidGridTypes_ == CommonFields.DefaultInts)
 				{
 					ValidGridTypes_ = CommonFields.TempInts;
-					ValidGridTypes_.AddEntriesFrom(_1, _repeated_ValidGridTypes_codec);
+					ValidGridTypes_.AddEntriesFrom(p1, _repeated_ValidGridTypes_codec);
 					if (ValidGridTypes_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -944,21 +944,21 @@ public sealed class ConfigDataFacilitieInfo : IMessage<ConfigDataFacilitieInfo>,
 				}
 				else
 				{
-					ValidGridTypes_.AddEntriesFrom(_1, _repeated_ValidGridTypes_codec);
+					ValidGridTypes_.AddEntriesFrom(p1, _repeated_ValidGridTypes_codec);
 				}
 				break;
 			case 96u:
-				CanNotOverrite = _1.ReadInt32();
+				CanNotOverrite = p1.ReadInt32();
 				break;
 			case 104u:
-				CanNotGrowAtTheFootOfChar = _1.ReadInt32();
+				CanNotGrowAtTheFootOfChar = p1.ReadInt32();
 				break;
 			case 112u:
 			case 114u:
 				if (DeadEffect_ == CommonFields.DefaultInts)
 				{
 					DeadEffect_ = CommonFields.TempInts;
-					DeadEffect_.AddEntriesFrom(_1, _repeated_DeadEffect_codec);
+					DeadEffect_.AddEntriesFrom(p1, _repeated_DeadEffect_codec);
 					if (DeadEffect_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -970,21 +970,21 @@ public sealed class ConfigDataFacilitieInfo : IMessage<ConfigDataFacilitieInfo>,
 				}
 				else
 				{
-					DeadEffect_.AddEntriesFrom(_1, _repeated_DeadEffect_codec);
+					DeadEffect_.AddEntriesFrom(p1, _repeated_DeadEffect_codec);
 				}
 				break;
 			case 120u:
-				InVisible = _1.ReadBool();
+				InVisible = p1.ReadBool();
 				break;
 			case 128u:
-				CanDeleteByBufCamp = _1.ReadInt32();
+				CanDeleteByBufCamp = p1.ReadInt32();
 				break;
 			case 136u:
 			case 138u:
 				if (SouShenSpellEffects_ == CommonFields.DefaultInts)
 				{
 					SouShenSpellEffects_ = CommonFields.TempInts;
-					SouShenSpellEffects_.AddEntriesFrom(_1, _repeated_SouShenSpellEffects_codec);
+					SouShenSpellEffects_.AddEntriesFrom(p1, _repeated_SouShenSpellEffects_codec);
 					if (SouShenSpellEffects_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -996,20 +996,20 @@ public sealed class ConfigDataFacilitieInfo : IMessage<ConfigDataFacilitieInfo>,
 				}
 				else
 				{
-					SouShenSpellEffects_.AddEntriesFrom(_1, _repeated_SouShenSpellEffects_codec);
+					SouShenSpellEffects_.AddEntriesFrom(p1, _repeated_SouShenSpellEffects_codec);
 				}
 				break;
 			case 144u:
-				CanRotate = _1.ReadBool();
+				CanRotate = p1.ReadBool();
 				break;
 			case 152u:
-				DisableOtherSkillStageBufs = _1.ReadBool();
+				DisableOtherSkillStageBufs = p1.ReadBool();
 				break;
 			case 162u:
-				NameDescStrKey = string.Intern(_1.ReadString());
+				NameDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 170u:
-				BuffDescStrKey = string.Intern(_1.ReadString());
+				BuffDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -49,27 +49,27 @@ public class BotGameDamageAchievementController : UIControllerBase
 		m_achievementItems.Create(m_itemPool, m_itemPool.transform, m_itemProto, 5);
 	}
 
-	public void FillItems(List<BotBattleRewardInfo> _1, long _1 = 0L)
+	public void FillItems(List<BotBattleRewardInfo> p1, long p2 = 0L)
 	{
-		m_damagePanelState.SetToUIStateExtra("Boss", true);
+		m_damagePanelState.SetToUIStateExtra("Boss", p2: true);
 		m_achievementItems.ClearItem();
-		List<BotBattleRewardInfo> list = _1.OrderByDescending((BotBattleRewardInfo botBattleRewardInfo) => botBattleRewardInfo.Score).ToList();
-		int num = list.FindIndex((BotBattleRewardInfo botBattleRewardInfo) => _1 >= botBattleRewardInfo.Score);
+		List<BotBattleRewardInfo> list = p1.OrderByDescending((BotBattleRewardInfo botBattleRewardInfo) => botBattleRewardInfo.Score).ToList();
+		int num = list.FindIndex((BotBattleRewardInfo botBattleRewardInfo) => p2 >= botBattleRewardInfo.Score);
 		foreach (BotBattleRewardInfo item in list)
 		{
 			SoulAbyssDamageAchievementItemController soulAbyssDamageAchievementItemController = m_achievementItems.CreateItem();
-			CommonLogicUtil.ConvertDropIdToBagItemBase(item.DropId, out var _2);
-			soulAbyssDamageAchievementItemController.FillItem(_2, item.Score <= _1, item.Score, m_rarityStateDict.get_Item((int)item.Rarity), _1: true);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(item.DropId, out var p3);
+			soulAbyssDamageAchievementItemController.FillItem(p3, item.Score <= p2, item.Score, m_rarityStateDict.get_Item((int)item.Rarity), p5: true);
 		}
-		string formatDamageNum = SoulAbyssUtility.GetFormatDamageNum(_1);
+		string formatDamageNum = SoulAbyssUtility.GetFormatDamageNum(p2);
 		m_maxDamageNum.SetTextSafely(formatDamageNum);
 		if (num < 0)
 		{
-			m_maxDamageLevelState.SetActiveSafely(_1: false);
+			m_maxDamageLevelState.SetActiveSafely(p2: false);
 			m_damageScroll.verticalNormalizedPosition = 0f;
 			return;
 		}
-		m_maxDamageLevelState.SetActiveSafely(_1: true);
+		m_maxDamageLevelState.SetActiveSafely(p2: true);
 		m_rarityStateDict.TryGetValue((int)list.get_Item(num).Rarity, out var value);
 		m_maxDamageLevelState.SetToUIStateExtra(value);
 		m_damageScroll.verticalNormalizedPosition = 1f - 1f * (float)num / (float)(list.Count - 1);

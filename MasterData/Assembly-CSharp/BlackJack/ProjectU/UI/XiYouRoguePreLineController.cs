@@ -16,16 +16,16 @@ public class XiYouRoguePreLineController : UIControllerBase
 
 	public int EndWayPointId { get; private set; }
 
-	public void UpdateLine(int _1, int _1, Vector2 _1, Vector2 _1)
+	public void UpdateLine(int p1, int p2, Vector2 p3, Vector2 p4)
 	{
-		StartWayPointId = _1;
-		EndWayPointId = _1;
-		Vector2 to = _1 - _1;
+		StartWayPointId = p1;
+		EndWayPointId = p2;
+		Vector2 to = p4 - p3;
 		float num = Mathf.Sqrt((to.sqrMagnitude - m_rect.rect.width * m_rect.rect.width) / (m_rect.rect.height * m_rect.rect.height));
 		int num2 = ((to.x > 0f) ? 1 : (-1));
 		Vector2 vector = new Vector2(m_rect.rect.width * (float)num2, num * m_rect.rect.height);
 		float num3 = Vector2.Angle(vector, to);
-		m_rect.anchoredPosition = _1;
+		m_rect.anchoredPosition = p3;
 		int num4 = ((!(vector.y > to.y)) ? 1 : (-1));
 		Vector2 vector2 = new Vector2((to.x > 0f) ? 1 : (-1), num);
 		Quaternion rotation = Quaternion.Euler(0f, 0f, num3 * (float)num4 * (float)num2);
@@ -33,21 +33,21 @@ public class XiYouRoguePreLineController : UIControllerBase
 		m_rect.rotation = rotation;
 	}
 
-	public void RefreshLine(bool _1, bool _1, bool _1)
+	public void RefreshLine(bool p1, bool p2, bool p3)
 	{
-		string text = "Normal";
-		if (_1 & _1)
+		string p4 = "Normal";
+		if (p3 & p1)
 		{
-			text = "Next";
+			p4 = "Next";
 		}
-		else if (_1)
+		else if (p2)
 		{
-			text = "Complete";
+			p4 = "Complete";
 		}
-		else if (!_1)
+		else if (!p1)
 		{
-			text = "Gray";
+			p4 = "Gray";
 		}
-		m_stateCtrl.SetToUIStateExtra(text);
+		m_stateCtrl.SetToUIStateExtra(p4);
 	}
 }

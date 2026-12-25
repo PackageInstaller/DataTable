@@ -26,9 +26,9 @@ public static class BaoQTUtilty
 		{
 			return false;
 		}
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_BaoQingTian, _1: false) && activityInfo._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_BaoQingTian, p2: false) && activityInfo._0024kke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			return !UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_BaoQingTianClueNote, _1: false);
+			return !UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_BaoQingTianClueNote, p2: false);
 		}
 		return false;
 	}
@@ -37,7 +37,7 @@ public static class BaoQTUtilty
 	{
 		XianJianChallengeUtils.UpdateChallengeRedPoint();
 		bool flag = HasCaseCanJudge() || HasCaseCanOpenBattle() || IsBaoQingTianNew();
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_BAOQING_TIAN, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_BAOQING_TIAN, flag ? 1 : 0);
 	}
 
 	public static bool IsBaoQingTianNew()
@@ -48,20 +48,20 @@ public static class BaoQTUtilty
 			return false;
 		}
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_BaoQingTian);
-		if (activityInfo == null || OperateActivityUIUtil.IsPastActivity(activityInfo._0024pIe()))
+		if (activityInfo == null || OperateActivityUIUtil.IsPastActivity(activityInfo._0024eke()))
 		{
 			return false;
 		}
-		int num = activityInfo._0024pIe();
+		int p = activityInfo._0024eke();
 		int dayOfYear = playerContext.GetCurrServerTime().DayOfYear;
-		int  = 0;
-		if (playerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BaoQingTian, num, out ))
+		int p2 = 0;
+		if (playerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_BaoQingTian, p, out p2))
 		{
-			if ( == 0)
+			if (p2 == 0)
 			{
 				return true;
 			}
-			return  != dayOfYear;
+			return p2 != dayOfYear;
 		}
 		return true;
 	}
@@ -76,17 +76,17 @@ public static class BaoQTUtilty
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_BaoQingTian);
 		if (activityInfo != null)
 		{
-			int num = activityInfo._0024pIe();
+			int p = activityInfo._0024eke();
 			int dayOfYear = playerContext.GetCurrServerTime().DayOfYear;
-			int  = 0;
-			if (playerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BaoQingTian, num, out ))
+			int p2 = 0;
+			if (playerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_BaoQingTian, p, out p2))
 			{
-				playerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_BaoQingTian, num);
-				playerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_BaoQingTian, num, dayOfYear);
+				playerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_BaoQingTian, p);
+				playerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_BaoQingTian, p, dayOfYear);
 			}
 			else
 			{
-				playerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_BaoQingTian, num, dayOfYear);
+				playerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_BaoQingTian, p, dayOfYear);
 			}
 		}
 	}
@@ -102,7 +102,7 @@ public static class BaoQTUtilty
 
 	public static bool HasNewClueRedPoint()
 	{
-		int num = GameStaticVar.gamePlayer._0024niD();
+		int num = GameStaticVar.gamePlayer._0024pjD();
 		if (num == 0)
 		{
 			return false;
@@ -128,7 +128,7 @@ public static class BaoQTUtilty
 
 	public static bool HasCaseCanJudge()
 	{
-		int num = GameStaticVar.gamePlayer._0024niD();
+		int num = GameStaticVar.gamePlayer._0024pjD();
 		if (num == 0)
 		{
 			return false;
@@ -153,7 +153,7 @@ public static class BaoQTUtilty
 
 	public static bool HasCaseCanOpenBattle()
 	{
-		int num = GameStaticVar.gamePlayer._0024niD();
+		int num = GameStaticVar.gamePlayer._0024pjD();
 		if (num == 0)
 		{
 			return false;
@@ -166,7 +166,7 @@ public static class BaoQTUtilty
 		List<int> list = new List<int>();
 		foreach (int @case in configDataBaoQingTianActivityInfo.CaseList)
 		{
-			if (!GameStaticVar.gamePlayer._0024qiD(@case))
+			if (!GameStaticVar.gamePlayer._0024sjD(@case))
 			{
 				list.Add(@case);
 			}
@@ -181,7 +181,7 @@ public static class BaoQTUtilty
 			}
 			foreach (ConfigDataBaoQingTianQuestionInfo questionConf in caseInfo.Config.QuestionConfs)
 			{
-				BaoQingTianQuestionInfo baoQingTianQuestionInfo = caseInfo._0024WDb(questionConf.ID);
+				BaoQingTianQuestionInfo baoQingTianQuestionInfo = caseInfo._0024cEb(questionConf.ID);
 				if (baoQingTianQuestionInfo == null)
 				{
 					flag = false;
@@ -201,31 +201,31 @@ public static class BaoQTUtilty
 
 	public static bool IsNewActivity()
 	{
-		int num = GameStaticVar.gamePlayer._0024niD();
-		int  = 0;
-		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_BaoQingTian, 0, out );
-		if (num != 0 &&  != num)
+		int num = GameStaticVar.gamePlayer._0024pjD();
+		int p = 0;
+		GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_BaoQingTian, 0, out p);
+		if (num != 0 && p != num)
 		{
-			GameStaticVar.gamePlayer._0024aZd(GameFunctionType.GameFunctionType_BaoQingTian);
-			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_BaoQingTian, 0, num);
+			GameStaticVar.gamePlayer._0024cAD(GameFunctionType.GameFunctionType_BaoQingTian);
+			GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_BaoQingTian, 0, num);
 			return true;
 		}
 		return false;
 	}
 
-	public static BaoQingTianCaseInfo GetCaseInfo(int _1)
+	public static BaoQingTianCaseInfo GetCaseInfo(int p1)
 	{
-		BaoQingTianCaseInfo baoQingTianCaseInfo = GameStaticVar.gamePlayer._0024NiD(_1);
+		BaoQingTianCaseInfo baoQingTianCaseInfo = GameStaticVar.gamePlayer._0024PjD(p1);
 		if (baoQingTianCaseInfo == null)
 		{
-			baoQingTianCaseInfo = new BaoQingTianCaseInfo(_1);
+			baoQingTianCaseInfo = new BaoQingTianCaseInfo(p1);
 		}
 		return baoQingTianCaseInfo;
 	}
 
-	public static List<int> GetCaseNoteIdList(int _1)
+	public static List<int> GetCaseNoteIdList(int p1)
 	{
-		BaoQingTianCaseInfo caseInfo = GetCaseInfo(_1);
+		BaoQingTianCaseInfo caseInfo = GetCaseInfo(p1);
 		List<int> list = new List<int>();
 		foreach (int noteId in caseInfo.NoteIds)
 		{
@@ -238,15 +238,15 @@ public static class BaoQTUtilty
 		return list;
 	}
 
-	public static List<int> GetCaseDesList(int _1)
+	public static List<int> GetCaseDesList(int p1)
 	{
 		List<int> list = new List<int>();
-		ConfigDataBaoQingTianCaseInfo configDataBaoQingTianCaseInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCaseInfo(_1);
+		ConfigDataBaoQingTianCaseInfo configDataBaoQingTianCaseInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCaseInfo(p1);
 		if (configDataBaoQingTianCaseInfo != null)
 		{
 			foreach (ConfigDataBaoQingTianCaseDescriptInfo descriptConf in configDataBaoQingTianCaseInfo.DescriptConfs)
 			{
-				if (GameStaticVar.gamePlayer._0024aPD(descriptConf.UnlockCond, out var _))
+				if (GameStaticVar.gamePlayer._0024cQD(descriptConf.UnlockCond, out var _))
 				{
 					list.Add(descriptConf.ID);
 				}
@@ -257,7 +257,7 @@ public static class BaoQTUtilty
 
 	public static int GetFistUnlockCase()
 	{
-		int num = GameStaticVar.gamePlayer._0024niD();
+		int num = GameStaticVar.gamePlayer._0024pjD();
 		if (num == 0)
 		{
 			return 0;
@@ -270,7 +270,7 @@ public static class BaoQTUtilty
 		foreach (int @case in configDataBaoQingTianActivityInfo.CaseList)
 		{
 			ConfigDataBaoQingTianCaseInfo configDataBaoQingTianCaseInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCaseInfo(@case);
-			if (GameStaticVar.gamePlayer._0024aPD(configDataBaoQingTianCaseInfo.UnlockCond, out var ))
+			if (GameStaticVar.gamePlayer._0024cQD(configDataBaoQingTianCaseInfo.UnlockCond, out var p))
 			{
 				return @case;
 			}
@@ -280,7 +280,7 @@ public static class BaoQTUtilty
 			}
 			foreach (ConfigDataBaoQingTianCaseDescriptInfo descriptConf in configDataBaoQingTianCaseInfo.DescriptConfs)
 			{
-				if (GameStaticVar.gamePlayer._0024aPD(descriptConf.UnlockCond, out ))
+				if (GameStaticVar.gamePlayer._0024cQD(descriptConf.UnlockCond, out p))
 				{
 					return configDataBaoQingTianCaseInfo.ID;
 				}
@@ -292,7 +292,7 @@ public static class BaoQTUtilty
 	public static int GetCurCase()
 	{
 		int result = 0;
-		int num = GameStaticVar.gamePlayer._0024niD();
+		int num = GameStaticVar.gamePlayer._0024pjD();
 		if (num == 0)
 		{
 			return 0;
@@ -305,7 +305,7 @@ public static class BaoQTUtilty
 		foreach (int @case in configDataBaoQingTianActivityInfo.CaseList)
 		{
 			ConfigDataBaoQingTianCaseInfo configDataBaoQingTianCaseInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCaseInfo(@case);
-			if (GameStaticVar.gamePlayer._0024aPD(configDataBaoQingTianCaseInfo.UnlockCond, out var _))
+			if (GameStaticVar.gamePlayer._0024cQD(configDataBaoQingTianCaseInfo.UnlockCond, out var _))
 			{
 				result = @case;
 			}
@@ -313,19 +313,19 @@ public static class BaoQTUtilty
 		return result;
 	}
 
-	private static List<int> GetReadList(int _1)
+	private static List<int> GetReadList(int p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_BaoQingTian, _1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_BaoQingTian, p1, out var p2))
 		{
 			return new List<int>();
 		}
-		return _2;
+		return p2;
 	}
 
-	public static void SetReadList(int _1, List<int> _1)
+	public static void SetReadList(int p1, List<int> p2)
 	{
-		GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_BaoQingTian, _1);
-		GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_BaoQingTian, _1, _1);
+		GameStaticVar.gamePlayer._0024dAD(GameFunctionType.GameFunctionType_BaoQingTian, p1);
+		GameStaticVar.gamePlayer._0024CAD(GameFunctionType.GameFunctionType_BaoQingTian, p1, p2);
 	}
 
 	public static List<int> GetBookDialogueReadList()
@@ -333,14 +333,14 @@ public static class BaoQTUtilty
 		return GetReadList(97);
 	}
 
-	public static void SetBookDialogueReadList(List<int> _1)
+	public static void SetBookDialogueReadList(List<int> p1)
 	{
-		SetReadList(97, _1);
+		SetReadList(97, p1);
 	}
 
 	public static bool HasCaseDescRedPoint()
 	{
-		ConfigDataBaoQingTianActivityInfo configDataBaoQingTianActivityInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianActivityInfo(GameStaticVar.gamePlayer._0024niD());
+		ConfigDataBaoQingTianActivityInfo configDataBaoQingTianActivityInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianActivityInfo(GameStaticVar.gamePlayer._0024pjD());
 		if (configDataBaoQingTianActivityInfo == null)
 		{
 			return false;
@@ -357,7 +357,7 @@ public static class BaoQTUtilty
 
 	public static bool HasCharacterRedPoint()
 	{
-		ConfigDataBaoQingTianActivityInfo configDataBaoQingTianActivityInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianActivityInfo(GameStaticVar.gamePlayer._0024niD());
+		ConfigDataBaoQingTianActivityInfo configDataBaoQingTianActivityInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianActivityInfo(GameStaticVar.gamePlayer._0024pjD());
 		if (configDataBaoQingTianActivityInfo == null)
 		{
 			return false;
@@ -373,7 +373,7 @@ public static class BaoQTUtilty
 		foreach (int item2 in list)
 		{
 			ConfigDataBaoQingTianCharacterInfo configDataBaoQingTianCharacterInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCharacterInfo(item2);
-			if (!characterReadList.Contains(configDataBaoQingTianCharacterInfo.ID) && GameStaticVar.gamePlayer._0024aPD(configDataBaoQingTianCharacterInfo.UnlockCond, out var _))
+			if (!characterReadList.Contains(configDataBaoQingTianCharacterInfo.ID) && GameStaticVar.gamePlayer._0024cQD(configDataBaoQingTianCharacterInfo.UnlockCond, out var _))
 			{
 				return true;
 			}
@@ -386,9 +386,9 @@ public static class BaoQTUtilty
 		return GetReadList(98);
 	}
 
-	public static List<int> GetCaseDescReadList(int _1)
+	public static List<int> GetCaseDescReadList(int p1)
 	{
-		return GetReadList(_1 + 100);
+		return GetReadList(p1 + 100);
 	}
 
 	public static List<int> GetCharacterReadList()
@@ -396,23 +396,23 @@ public static class BaoQTUtilty
 		return GetReadList(99);
 	}
 
-	public static void SetCharacterReadList(List<int> _1)
+	public static void SetCharacterReadList(List<int> p1)
 	{
-		SetReadList(99, _1);
+		SetReadList(99, p1);
 	}
 
-	public static void SetCaseDescReadList(int _1, List<int> _1)
+	public static void SetCaseDescReadList(int p1, List<int> p2)
 	{
-		SetReadList(_1 + 100, _1);
+		SetReadList(p1 + 100, p2);
 	}
 
-	public static void SetClueReadList(List<int> _1)
+	public static void SetClueReadList(List<int> p1)
 	{
-		SetReadList(98, _1);
+		SetReadList(98, p1);
 	}
 
 	public static int GetActivityId()
 	{
-		return OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_BaoQingTian)?._0024pIe() ?? 0;
+		return OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_BaoQingTian)?._0024eke() ?? 0;
 	}
 }

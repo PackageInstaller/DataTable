@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IArenaDataContainer : IArenaDataContainerBase
 {
-	void _0024ueD(ArenaBattleReportInfo _1);
+	void _0024wfD(ArenaBattleReportInfo p1);
 
-	void _0024UeD(ArenaPlayerInfo _1);
+	void _0024WfD(ArenaPlayerInfo p1);
 }

@@ -20,13 +20,13 @@ public class XiYouCardShopCardItemUIController : UIControllerBase
 		SimpleItemCtrl = SouShenCardSimpleItemUIController.CreateUIController(m_cardDummy);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		SimpleItemCtrl.UpdateItem(_1, _1: false, _1: true, XiYouRogueUIUtil.GetXiYouCardFinalCost(_1));
+		SimpleItemCtrl.UpdateItem(p1, p2: false, p3: true, XiYouRogueUIUtil.GetXiYouCardFinalCost(p1));
 	}
 
-	public void SetSelected(bool _1)
+	public void SetSelected(bool p1)
 	{
-		m_selectObj.SetActiveSafely(_1);
+		m_selectObj.SetActiveSafely(p1);
 	}
 }

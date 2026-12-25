@@ -26,9 +26,9 @@ public class CTriditionalStyleRankingListItemController : RankingListItemControl
 	{
 	}
 
-	public override void Init(UIControllerBase _1, bool _1 = true)
+	public override void Init(UIControllerBase p1, bool p2 = true)
 	{
-		base.Init(_1, _1);
+		base.Init(p1, p2);
 		StrongCharBtn.onClick.RemoveAllListeners();
 		m_formationButton.onClick.AddListener(OnFormationButtonClick);
 		m_charRoot.gameObject.GetOrAddComponent<EmptyImage>();
@@ -36,33 +36,33 @@ public class CTriditionalStyleRankingListItemController : RankingListItemControl
 		m_charButton.onClick.AddListener(OnStrongCharBtnClick);
 	}
 
-	public void SetSelfDefaultScore(string _1)
+	public void SetSelfDefaultScore(string p1)
 	{
 		Text resultTextSelf = ResultTextSelf;
-		string text = (ReputationTextSelf.text = _1);
+		string text = (ReputationTextSelf.text = p1);
 		resultTextSelf.text = text;
 	}
 
-	public override void ShowSelfInfo(RankingListType _1, RankingListInfo _1)
+	public override void ShowSelfInfo(RankingListType p1, RankingListInfo p2)
 	{
-		base.ShowSelfInfo(_1, _1);
-		m_userSummary = GameStaticVar.gamePlayer._0024gyD();
-		if (_1 != null)
+		base.ShowSelfInfo(p1, p2);
+		m_userSummary = GameStaticVar.gamePlayer._0024izD();
+		if (p2 != null)
 		{
 			Text resultTextSelf = ResultTextSelf;
-			string text = (ReputationTextSelf.text = _1.Score.ToString());
+			string text = (ReputationTextSelf.text = p2.Score.ToString());
 			resultTextSelf.text = text;
 		}
 	}
 
-	protected override void ShowPlayerInfoImp(UserSummary _1, RankingListType _1, int _1, string _1)
+	protected override void ShowPlayerInfoImp(UserSummary p1, RankingListType p2, int p3, string p4)
 	{
-		m_userSummary = _1;
-		base.ShowPlayerInfoImp(_1, _1, _1, _1);
-		StrongCharBtn.SetActiveSafely(_1: true);
+		m_userSummary = p1;
+		base.ShowPlayerInfoImp(p1, p2, p3, p4);
+		StrongCharBtn.SetActiveSafely(p2: true);
 		Text magnifierText = MagnifierText;
 		Text resultText = ResultText;
-		string text = (ReputationText.text = _1.ToString());
+		string text = (ReputationText.text = p3.ToString());
 		string text3 = (resultText.text = text);
 		magnifierText.text = text3;
 	}

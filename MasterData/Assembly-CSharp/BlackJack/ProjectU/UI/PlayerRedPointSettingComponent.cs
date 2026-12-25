@@ -17,7 +17,7 @@ public class PlayerRedPointSettingComponent : MonoBehaviour
 
 	private void Awake()
 	{
-		m_playerRedPointInfo = GameStaticVar.gamePlayer._0024UjD();
+		m_playerRedPointInfo = GameStaticVar.gamePlayer._0024WkD();
 		if (m_redMark == null)
 		{
 			m_redMark = gameObject.transform.Find("RedMark");
@@ -61,25 +61,25 @@ public class PlayerRedPointSettingComponent : MonoBehaviour
 			{
 				if (!IsJiangHuRedPointActive())
 				{
-					redPointComponent.m_redMark.SetActiveSafely(_1: false);
+					redPointComponent.m_redMark.SetActiveSafely(p2: false);
 				}
 			}
-			else if (!m_playerRedPointInfo._0024skb(redPointComponent.m_redPointType))
+			else if (!m_playerRedPointInfo._0024yKb(redPointComponent.m_redPointType))
 			{
-				redPointComponent.m_redMark.SetActiveSafely(_1: false);
+				redPointComponent.m_redMark.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
 	public static bool IsJiangHuRedPointActive()
 	{
-		if (m_playerRedPointInfo._0024skb(RedPointType.RedPointType_Society))
+		if (m_playerRedPointInfo._0024yKb(RedPointType.RedPointType_Society))
 		{
 			return true;
 		}
-		if (m_playerRedPointInfo._0024skb(RedPointType.RedPointType_SocietyReward))
+		if (m_playerRedPointInfo._0024yKb(RedPointType.RedPointType_SocietyReward))
 		{
-			return Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_JIANGHU_SWEEP) + Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_JIANGHU_COLLECT) > 0;
+			return Singleton<RedPointSystem>.Instance._0024XPb(RedPointSystem.E_UIList.E_MAIN_JIANGHU_SWEEP) + Singleton<RedPointSystem>.Instance._0024XPb(RedPointSystem.E_UIList.E_MAIN_JIANGHU_COLLECT) > 0;
 		}
 		return false;
 	}

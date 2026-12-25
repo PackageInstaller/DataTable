@@ -148,9 +148,9 @@ public class SBSectOrganDecsUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_levelImage.SetActiveSafely(_1: false);
-		m_organLevelText.SetActiveSafely(_1: false);
-		m_shieldLefeTimeText.SetActiveSafely(_1: false);
+		m_levelImage.SetActiveSafely(p2: false);
+		m_organLevelText.SetActiveSafely(p2: false);
+		m_shieldLefeTimeText.SetActiveSafely(p2: false);
 		m_mainUIState = GetComponent<CommonUIStateController>();
 		GameObject asset = AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillItemResPath);
 		for (int i = 0; i < 3; i++)
@@ -160,21 +160,21 @@ public class SBSectOrganDecsUIController : UIControllerBase
 			m_skillItemList.Add(characterSkillItemUIController);
 		}
 		EventOnSkillBtnClick += OnSkillBtnClick;
-		GameObject gameObject = UnityEngine.Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SkillDescListUIPrefab.prefab"), transform);
-		m_skillDescUIController = GameObjectUtility.AddControllerToGameObject<SkillDescUIController>(gameObject);
+		GameObject p = UnityEngine.Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SkillDescListUIPrefab.prefab"), transform);
+		m_skillDescUIController = GameObjectUtility.AddControllerToGameObject<SkillDescUIController>(p);
 		m_skillDescUIController.EventOnSkillDescCloseBtnClick += OnSkillDescClose;
-		m_skillDescUIController.SetActiveSafely(_1: false);
-		m_mainUIState.SetToUIStateExtra("Close", true);
+		m_skillDescUIController.SetActiveSafely(p2: false);
+		m_mainUIState.SetToUIStateExtra("Close", p2: true);
 		m_skillDetailUIController = GameObjectUtility.AddControllerToGameObject<BattleSkillDescItemUIController>(m_skillDetailRoot.gameObject);
-		m_skillDetailBgImage.SetActiveSafely(_1: false);
+		m_skillDetailBgImage.SetActiveSafely(p2: false);
 		m_buffDetailUIController = GameObjectUtility.AddControllerToGameObject<BuffDescItemUIController>(m_buffDetailRoot.gameObject);
-		m_organDescText.OnLinkClick.AddListener((string text, string s) =>
+		m_organDescText.OnLinkClick.AddListener((string p2, string s) =>
 		{
-			OnSkillLinkTextClickCallBack(text, int.Parse(s));
+			OnSkillLinkTextClickCallBack(p2, int.Parse(s));
 		});
 	}
 
-	private void OnSkillItemClick(CharacterSkillItemUIController _1, IStaticActor _1)
+	private void OnSkillItemClick(CharacterSkillItemUIController p1, IStaticActor p2)
 	{
 		if (EventOnSkillBtnClick != null)
 		{
@@ -182,45 +182,45 @@ public class SBSectOrganDecsUIController : UIControllerBase
 		}
 	}
 
-	public void ShowAndUpdateUIByConfig(int _1, Vector2? _1 = null)
+	public void ShowAndUpdateUIByConfig(int p1, Vector2? p2 = null)
 	{
-		int num = 0;
-		m_organLevelInfoConfig = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganLevelInfo(_1);
+		int p3 = 0;
+		m_organLevelInfoConfig = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganLevelInfo(p1);
 		if (m_organLevelInfoConfig.CharacterId != 0)
 		{
-			num = m_organLevelInfoConfig.CharacterId;
+			p3 = m_organLevelInfoConfig.CharacterId;
 		}
 		else
 		{
 			ConfigDataFacilitieInfo configDataFacilitieInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(m_organLevelInfoConfig.FacilitieId);
 			if (configDataFacilitieInfo != null)
 			{
-				num = configDataFacilitieInfo.CharacterID;
+				p3 = configDataFacilitieInfo.CharacterID;
 			}
 		}
-		m_characterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
-		SetOrganData(_1, _1: true);
-		m_detailUIState.SetToUIStateExtra((m_organLevelInfoConfig.CharacterId != 0) ? "Organ" : "Trap", true);
-		HandleScreenPos(_1);
-		ShowUI(true, false);
+		m_characterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p3);
+		SetOrganData(p1, p2: true);
+		m_detailUIState.SetToUIStateExtra((m_organLevelInfoConfig.CharacterId != 0) ? "Organ" : "Trap", p2: true);
+		HandleScreenPos(p2);
+		ShowUI(p1: true, p2: false);
 	}
 
-	public void ShowAndUpdateUIByActor(BattleActorChar _1, Vector2? _1 = null)
+	public void ShowAndUpdateUIByActor(BattleActorChar p1, Vector2? p2 = null)
 	{
-		m_battleActor = _1 as BattleActorNpc;
-		if (!_1._0024ZJC())
+		m_battleActor = p1 as BattleActorNpc;
+		if (!p1._0024xKC())
 		{
-			Debug.LogError($"actor 不是门派机关陷阱 actorId:{_1._0024AFC()}");
+			Debug.LogError($"actor 不是门派机关陷阱 actorId:{p1._0024wgC()}");
 			return;
 		}
 		try
 		{
-			ConfigDataSelfBuildSectOrganLevelInfo organLevelInfoByIdLevel = ConfigDataSelfBuildSectOrganLevelInfo.GetOrganLevelInfoByIdLevel(_1._0024akC(), _1._0024AkC());
-			m_characterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1._0024MIC());
-			SetOrganData(organLevelInfoByIdLevel.ID, _1: false);
-			m_detailUIState.SetToUIStateExtra((m_organLevelInfoConfig.CharacterId != 0) ? "Organ" : "Trap", true);
-			HandleScreenPos(_1);
-			ShowUI(true, false);
+			ConfigDataSelfBuildSectOrganLevelInfo organLevelInfoByIdLevel = ConfigDataSelfBuildSectOrganLevelInfo.GetOrganLevelInfoByIdLevel(p1._0024XKC(), p1._0024yKC());
+			m_characterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1._0024IJC());
+			SetOrganData(organLevelInfoByIdLevel.ID, p2: false);
+			m_detailUIState.SetToUIStateExtra((m_organLevelInfoConfig.CharacterId != 0) ? "Organ" : "Trap", p2: true);
+			HandleScreenPos(p2);
+			ShowUI(p1: true, p2: false);
 		}
 		catch (Exception ex)
 		{
@@ -228,11 +228,11 @@ public class SBSectOrganDecsUIController : UIControllerBase
 		}
 	}
 
-	private void HandleScreenPos(Vector2? _1)
+	private void HandleScreenPos(Vector2? p1)
 	{
-		if (_1.HasValue)
+		if (p1.HasValue)
 		{
-			m_positionIsLeft = _1.Value.x < (float)Screen.width / 2f;
+			m_positionIsLeft = p1.Value.x < (float)Screen.width / 2f;
 		}
 		else
 		{
@@ -245,10 +245,10 @@ public class SBSectOrganDecsUIController : UIControllerBase
 		m_sideState.SetToUIStateExtra(m_positionIsLeft ? "Left" : "Right");
 	}
 
-	private void SetOrganData(int _1, bool _1)
+	private void SetOrganData(int p1, bool p2)
 	{
-		m_organLevelInfoId = _1;
-		m_isShowByConfig = _1;
+		m_organLevelInfoId = p1;
+		m_isShowByConfig = p2;
 		m_organLevelInfoConfig = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganLevelInfo(m_organLevelInfoId);
 		m_organInfoConfig = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(m_organLevelInfoConfig.OrganId);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_organLevelInfoConfig.CharacterId);
@@ -256,13 +256,13 @@ public class SBSectOrganDecsUIController : UIControllerBase
 		m_facilitieInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(m_organLevelInfoConfig.FacilitieId);
 	}
 
-	public void ShowUI(bool _1, bool _1)
+	public void ShowUI(bool p1, bool p2)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			if (m_isOpenUI)
 			{
-				m_mainUIState.SetToUIStateExtra("Close", _1);
+				m_mainUIState.SetToUIStateExtra("Close", p2);
 				m_isOpenUI = false;
 			}
 			if (m_checkClick != null)
@@ -283,7 +283,7 @@ public class SBSectOrganDecsUIController : UIControllerBase
 		m_organDescScrollView.ScrollToTop();
 		if (!m_isOpenUI)
 		{
-			m_mainUIState.SetToUIStateExtra("Show", _1);
+			m_mainUIState.SetToUIStateExtra("Show", p2);
 			m_isOpenUI = true;
 		}
 		if (m_checkClick != null)
@@ -383,7 +383,7 @@ public class SBSectOrganDecsUIController : UIControllerBase
 			}
 			if (!flag)
 			{
-				ShowUI(false, false);
+				ShowUI(p1: false, p2: false);
 			}
 		}
 	}
@@ -402,13 +402,13 @@ public class SBSectOrganDecsUIController : UIControllerBase
 			m_hPValueProgress.fillAmount = 1f;
 			if (GetPropertyValue(PropertiesId.PropertiesId_ShieldHpBaseMax) > 0)
 			{
-				m_shieldGroupRoot.SetActiveSafely(_1: true);
+				m_shieldGroupRoot.SetActiveSafely(p2: true);
 				m_sheildValueText.text = $"{GetPropertyValue(PropertiesId.PropertiesId_ShieldHpBaseMax).ToString()}/{GetPropertyValue(PropertiesId.PropertiesId_ShieldHpBaseMax).ToString()}";
 				m_sheildProgress.fillAmount = 1f;
 			}
 			else
 			{
-				m_shieldGroupRoot.SetActiveSafely(_1: false);
+				m_shieldGroupRoot.SetActiveSafely(p2: false);
 			}
 			m_aTProperty.transform.GetChild(3).GetComponent<Text>().text = GetPropertyValue(PropertiesId.PropertiesId_AttackBase).ToString();
 			m_mGProperty.transform.GetChild(3).GetComponent<Text>().text = GetPropertyValue(PropertiesId.PropertiesId_SpiritBase).ToString();
@@ -419,29 +419,29 @@ public class SBSectOrganDecsUIController : UIControllerBase
 
 	private void RefreshPropertyUIByActor()
 	{
-		m_hpValueText.text = $"{m_battleActor._0024zFC()}/{m_battleActor._0024zFC()}";
+		m_hpValueText.text = $"{m_battleActor._0024UGC()}/{m_battleActor._0024UGC()}";
 		m_hPValueProgress.fillAmount = 1f;
-		if (m_battleActor._0024VjC())
+		if (m_battleActor._0024TkC())
 		{
-			m_shieldGroupRoot.SetActiveSafely(_1: true);
-			m_sheildValueText.text = $"{m_battleActor._0024zjC()}/{m_battleActor._0024zjC()}";
+			m_shieldGroupRoot.SetActiveSafely(p2: true);
+			m_sheildValueText.text = $"{m_battleActor._0024xkC()}/{m_battleActor._0024xkC()}";
 			m_sheildProgress.fillAmount = 1f;
 		}
 		else
 		{
-			m_shieldGroupRoot.SetActiveSafely(_1: false);
+			m_shieldGroupRoot.SetActiveSafely(p2: false);
 		}
 		m_aTProperty.transform.GetChild(3).GetComponent<Text>().text = m_battleActor.GetAttack().ToString();
 		m_mGProperty.transform.GetChild(3).GetComponent<Text>().text = m_battleActor.GetSpirit().ToString();
-		m_dFProperty.transform.GetChild(3).GetComponent<Text>().text = m_battleActor._0024SfC().ToString();
-		m_mDProperty.transform.GetChild(3).GetComponent<Text>().text = m_battleActor._0024TfC().ToString();
+		m_dFProperty.transform.GetChild(3).GetComponent<Text>().text = m_battleActor._0024ogC().ToString();
+		m_mDProperty.transform.GetChild(3).GetComponent<Text>().text = m_battleActor._0024pgC().ToString();
 	}
 
-	private int GetPropertyValue(PropertiesId _1)
+	private int GetPropertyValue(PropertiesId p1)
 	{
 		foreach (CommonPropertyInfo properties in m_charPropTemplateInfo.PropertiesList)
 		{
-			if (properties.Id == _1)
+			if (properties.Id == p1)
 			{
 				return properties.Value;
 			}
@@ -453,13 +453,13 @@ public class SBSectOrganDecsUIController : UIControllerBase
 	{
 		foreach (CharacterSkillItemUIController skillItem in m_skillItemList)
 		{
-			skillItem.SetActiveSafely(_1: false);
+			skillItem.SetActiveSafely(p2: false);
 		}
 		for (int i = 0; i < m_organLevelInfoConfig.SkillIdList.Count && i <= 2; i++)
 		{
-			int num = m_organLevelInfoConfig.SkillIdList.get_Item(i);
-			m_skillItemList.get_Item(i).SetActiveSafely(_1: true);
-			m_skillItemList.get_Item(i).ShowSkillItemInfo(num, SBSectMechanismUIUtil.GetSkillType(num));
+			int p = m_organLevelInfoConfig.SkillIdList.get_Item(i);
+			m_skillItemList.get_Item(i).SetActiveSafely(p2: true);
+			m_skillItemList.get_Item(i).ShowSkillItemInfo(p, SBSectMechanismUIUtil.GetSkillType(p));
 		}
 	}
 
@@ -470,8 +470,8 @@ public class SBSectOrganDecsUIController : UIControllerBase
 			StopCoroutine(m_checkClick);
 			m_checkClick = null;
 		}
-		m_skillDescUIController.SetActiveSafely(_1: true);
-		m_skillDescUIController.ShowOrganSkillDesc(m_organLevelInfoConfig, _1: true, m_positionIsLeft);
+		m_skillDescUIController.SetActiveSafely(p2: true);
+		m_skillDescUIController.ShowOrganSkillDesc(m_organLevelInfoConfig, p2: true, m_positionIsLeft);
 	}
 
 	private void OnSkillDescClose()
@@ -479,19 +479,19 @@ public class SBSectOrganDecsUIController : UIControllerBase
 		m_checkClick = StartCoroutine(CheckClickCoroutine());
 	}
 
-	private void OnSkillLinkTextClickCallBack(string _1, int _1)
+	private void OnSkillLinkTextClickCallBack(string p1, int p2)
 	{
-		if (_1.Equals("skill"))
+		if (p1.Equals("skill"))
 		{
 			if (m_skillDetailUIController != null)
 			{
-				m_skillDetailUIController.UpdateSkillInfoWithId(_1, SkillTypeEnum.PositiveSkill, m_characterInfo.IsGiantism);
+				m_skillDetailUIController.UpdateSkillInfoWithId(p2, SkillTypeEnum.PositiveSkill, m_characterInfo.IsGiantism);
 				m_skillPosLeftRightState.SetToUIStateExtra((!m_positionIsLeft) ? "Left" : "Right");
 			}
 		}
-		else if (_1.Equals("buff") && m_buffDetailUIController != null)
+		else if (p1.Equals("buff") && m_buffDetailUIController != null)
 		{
-			m_buffDetailUIController.UpdateAndShow(_1);
+			m_buffDetailUIController.UpdateAndShow(p2);
 			m_buffPosLeftRightState.SetToUIStateExtra((!m_positionIsLeft) ? "Left" : "Right");
 		}
 	}

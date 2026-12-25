@@ -95,14 +95,14 @@ public sealed class XiyouStartGameReq : IMessage<XiyouStartGameReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public XiyouStartGameReq(XiyouStartGameReq _1)
+	public XiyouStartGameReq(XiyouStartGameReq p1)
 		: this()
 	{
-		GameId_ = _1.GameId_;
-		MonsterRefinerId_ = _1.MonsterRefinerId_;
-		InitRelidId_ = _1.InitRelidId_;
-		DifficultyId_ = _1.DifficultyId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GameId_ = p1.GameId_;
+		MonsterRefinerId_ = p1.MonsterRefinerId_;
+		InitRelidId_ = p1.InitRelidId_;
+		DifficultyId_ = p1.DifficultyId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class XiyouStartGameReq : IMessage<XiyouStartGameReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as XiyouStartGameReq);
+		return Equals(p1 as XiyouStartGameReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(XiyouStartGameReq _1)
+	public bool Equals(XiyouStartGameReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GameId != _1.GameId)
+		if (GameId != p1.GameId)
 		{
 			return false;
 		}
-		if (MonsterRefinerId != _1.MonsterRefinerId)
+		if (MonsterRefinerId != p1.MonsterRefinerId)
 		{
 			return false;
 		}
-		if (InitRelidId != _1.InitRelidId)
+		if (InitRelidId != p1.InitRelidId)
 		{
 			return false;
 		}
-		if (DifficultyId != _1.DifficultyId)
+		if (DifficultyId != p1.DifficultyId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class XiyouStartGameReq : IMessage<XiyouStartGameReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GameId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(GameId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(GameId);
 		}
 		if (MonsterRefinerId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(MonsterRefinerId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(MonsterRefinerId);
 		}
 		if (InitRelidId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(InitRelidId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(InitRelidId);
 		}
 		if (DifficultyId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DifficultyId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DifficultyId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class XiyouStartGameReq : IMessage<XiyouStartGameReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(XiyouStartGameReq _1)
+	public void MergeFrom(XiyouStartGameReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GameId != 0)
+			if (p1.GameId != 0)
 			{
-				GameId = _1.GameId;
+				GameId = p1.GameId;
 			}
-			if (_1.MonsterRefinerId != 0)
+			if (p1.MonsterRefinerId != 0)
 			{
-				MonsterRefinerId = _1.MonsterRefinerId;
+				MonsterRefinerId = p1.MonsterRefinerId;
 			}
-			if (_1.InitRelidId != 0)
+			if (p1.InitRelidId != 0)
 			{
-				InitRelidId = _1.InitRelidId;
+				InitRelidId = p1.InitRelidId;
 			}
-			if (_1.DifficultyId != 0)
+			if (p1.DifficultyId != 0)
 			{
-				DifficultyId = _1.DifficultyId;
+				DifficultyId = p1.DifficultyId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GameId = _1.ReadInt32();
+				GameId = p1.ReadInt32();
 				break;
 			case 16u:
-				MonsterRefinerId = _1.ReadInt32();
+				MonsterRefinerId = p1.ReadInt32();
 				break;
 			case 24u:
-				InitRelidId = _1.ReadInt32();
+				InitRelidId = p1.ReadInt32();
 				break;
 			case 32u:
-				DifficultyId = _1.ReadInt32();
+				DifficultyId = p1.ReadInt32();
 				break;
 			}
 		}

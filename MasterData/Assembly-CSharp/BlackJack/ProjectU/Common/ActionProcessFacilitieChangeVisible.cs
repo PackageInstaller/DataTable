@@ -6,8 +6,8 @@ public class ActionProcessFacilitieChangeVisible : ActionProcess
 {
 	public bool IsVisible;
 
-	public ActionProcessFacilitieChangeVisible(int _1)
-		: base(_1)
+	public ActionProcessFacilitieChangeVisible(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_FacilitieChangeVisible;
 	}

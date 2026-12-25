@@ -63,13 +63,13 @@ public sealed class SelectCardStatisticsNtf : IMessage<SelectCardStatisticsNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public SelectCardStatisticsNtf(SelectCardStatisticsNtf _1)
+	public SelectCardStatisticsNtf(SelectCardStatisticsNtf p1)
 		: this()
 	{
-		StartIndex_ = _1.StartIndex_;
-		Statistics_ = _1.Statistics_.Clone();
-		Units_ = _1.Units_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		StartIndex_ = p1.StartIndex_;
+		Statistics_ = p1.Statistics_.Clone();
+		Units_ = p1.Units_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class SelectCardStatisticsNtf : IMessage<SelectCardStatisticsNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SelectCardStatisticsNtf);
+		return Equals(p1 as SelectCardStatisticsNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SelectCardStatisticsNtf _1)
+	public bool Equals(SelectCardStatisticsNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (StartIndex != _1.StartIndex)
+		if (StartIndex != p1.StartIndex)
 		{
 			return false;
 		}
-		if (!Statistics_.Equals(_1.Statistics_))
+		if (!Statistics_.Equals(p1.Statistics_))
 		{
 			return false;
 		}
-		if (!Units_.Equals(_1.Units_))
+		if (!Units_.Equals(p1.Units_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class SelectCardStatisticsNtf : IMessage<SelectCardStatisticsNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (StartIndex != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(StartIndex);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(StartIndex);
 		}
-		Statistics_.WriteTo(_1, _repeated_Statistics_codec);
-		Units_.WriteTo(_1, _repeated_Units_codec);
+		Statistics_.WriteTo(p1, _repeated_Statistics_codec);
+		Units_.WriteTo(p1, _repeated_Units_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,39 +167,39 @@ public sealed class SelectCardStatisticsNtf : IMessage<SelectCardStatisticsNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SelectCardStatisticsNtf _1)
+	public void MergeFrom(SelectCardStatisticsNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.StartIndex != 0)
+			if (p1.StartIndex != 0)
 			{
-				StartIndex = _1.StartIndex;
+				StartIndex = p1.StartIndex;
 			}
-			Statistics_.Add(_1.Statistics_);
-			Units_.Add(_1.Units_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Statistics_.Add(p1.Statistics_);
+			Units_.Add(p1.Units_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				StartIndex = _1.ReadInt32();
+				StartIndex = p1.ReadInt32();
 				break;
 			case 18u:
-				Statistics_.AddEntriesFrom(_1, _repeated_Statistics_codec);
+				Statistics_.AddEntriesFrom(p1, _repeated_Statistics_codec);
 				break;
 			case 26u:
-				Units_.AddEntriesFrom(_1, _repeated_Units_codec);
+				Units_.AddEntriesFrom(p1, _repeated_Units_codec);
 				break;
 			}
 		}

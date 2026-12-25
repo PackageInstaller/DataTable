@@ -156,18 +156,18 @@ public sealed class ConfigDataGlobalEventEffectInfo : IMessage<ConfigDataGlobalE
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGlobalEventEffectInfo(ConfigDataGlobalEventEffectInfo _1)
+	public ConfigDataGlobalEventEffectInfo(ConfigDataGlobalEventEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EffectType_ = _1.EffectType_;
-		P1_ = _1.P1_;
-		P2_ = _1.P2_;
-		P3_ = _1.P3_;
-		P4_ = _1.P4_.Clone();
-		ReplaceRule_ = _1.ReplaceRule_;
-		Priority_ = _1.Priority_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EffectType_ = p1.EffectType_;
+		P1_ = p1.P1_;
+		P2_ = p1.P2_;
+		P3_ = p1.P3_;
+		P4_ = p1.P4_.Clone();
+		ReplaceRule_ = p1.ReplaceRule_;
+		Priority_ = p1.Priority_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -177,55 +177,55 @@ public sealed class ConfigDataGlobalEventEffectInfo : IMessage<ConfigDataGlobalE
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGlobalEventEffectInfo);
+		return Equals(p1 as ConfigDataGlobalEventEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGlobalEventEffectInfo _1)
+	public bool Equals(ConfigDataGlobalEventEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (EffectType != _1.EffectType)
+		if (EffectType != p1.EffectType)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (P2 != _1.P2)
+		if (P2 != p1.P2)
 		{
 			return false;
 		}
-		if (P3 != _1.P3)
+		if (P3 != p1.P3)
 		{
 			return false;
 		}
-		if (!P4_.Equals(_1.P4_))
+		if (!P4_.Equals(p1.P4_))
 		{
 			return false;
 		}
-		if (ReplaceRule != _1.ReplaceRule)
+		if (ReplaceRule != p1.ReplaceRule)
 		{
 			return false;
 		}
-		if (Priority != _1.Priority)
+		if (Priority != p1.Priority)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -275,47 +275,47 @@ public sealed class ConfigDataGlobalEventEffectInfo : IMessage<ConfigDataGlobalE
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (EffectType != GlobalEventEffectType.GlobalEventEffectType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)EffectType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)EffectType);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(P1);
 		}
 		if (P2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(P2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(P2);
 		}
 		if (P3.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(P3);
+			p1.WriteRawTag(50);
+			p1.WriteString(P3);
 		}
-		P4_.WriteTo(_1, _repeated_P4_codec);
+		P4_.WriteTo(p1, _repeated_P4_codec);
 		if (ReplaceRule != GlobalEventEffectReplaceRule.GlobalEventEffectReplaceRule_Overlap)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)ReplaceRule);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)ReplaceRule);
 		}
 		if (Priority != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(Priority);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(Priority);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -360,36 +360,36 @@ public sealed class ConfigDataGlobalEventEffectInfo : IMessage<ConfigDataGlobalE
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGlobalEventEffectInfo _1)
+	public void MergeFrom(ConfigDataGlobalEventEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.EffectType != GlobalEventEffectType.GlobalEventEffectType_None)
+		if (p1.EffectType != GlobalEventEffectType.GlobalEventEffectType_None)
 		{
-			EffectType = _1.EffectType;
+			EffectType = p1.EffectType;
 		}
-		if (_1.P1 != 0)
+		if (p1.P1 != 0)
 		{
-			P1 = _1.P1;
+			P1 = p1.P1;
 		}
-		if (_1.P2 != 0)
+		if (p1.P2 != 0)
 		{
-			P2 = _1.P2;
+			P2 = p1.P2;
 		}
-		if (_1.P3.Length != 0)
+		if (p1.P3.Length != 0)
 		{
-			P3 = _1.P3;
+			P3 = p1.P3;
 		}
 		if (P4_ == CommonFields.DefaultInts)
 		{
 			P4_ = CommonFields.TempInts;
-			P4_.Add(_1.P4_);
+			P4_.Add(p1.P4_);
 			if (P4_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -401,51 +401,51 @@ public sealed class ConfigDataGlobalEventEffectInfo : IMessage<ConfigDataGlobalE
 		}
 		else
 		{
-			P4_.Add(_1.P4_);
+			P4_.Add(p1.P4_);
 		}
-		if (_1.ReplaceRule != GlobalEventEffectReplaceRule.GlobalEventEffectReplaceRule_Overlap)
+		if (p1.ReplaceRule != GlobalEventEffectReplaceRule.GlobalEventEffectReplaceRule_Overlap)
 		{
-			ReplaceRule = _1.ReplaceRule;
+			ReplaceRule = p1.ReplaceRule;
 		}
-		if (_1.Priority != 0)
+		if (p1.Priority != 0)
 		{
-			Priority = _1.Priority;
+			Priority = p1.Priority;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				EffectType_ = (GlobalEventEffectType)_1.ReadEnum();
+				EffectType_ = (GlobalEventEffectType)p1.ReadEnum();
 				break;
 			case 32u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 40u:
-				P2 = _1.ReadInt32();
+				P2 = p1.ReadInt32();
 				break;
 			case 50u:
-				P3 = string.Intern(_1.ReadString());
+				P3 = string.Intern(p1.ReadString());
 				break;
 			case 56u:
 			case 58u:
 				if (P4_ == CommonFields.DefaultInts)
 				{
 					P4_ = CommonFields.TempInts;
-					P4_.AddEntriesFrom(_1, _repeated_P4_codec);
+					P4_.AddEntriesFrom(p1, _repeated_P4_codec);
 					if (P4_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -457,14 +457,14 @@ public sealed class ConfigDataGlobalEventEffectInfo : IMessage<ConfigDataGlobalE
 				}
 				else
 				{
-					P4_.AddEntriesFrom(_1, _repeated_P4_codec);
+					P4_.AddEntriesFrom(p1, _repeated_P4_codec);
 				}
 				break;
 			case 64u:
-				ReplaceRule_ = (GlobalEventEffectReplaceRule)_1.ReadEnum();
+				ReplaceRule_ = (GlobalEventEffectReplaceRule)p1.ReadEnum();
 				break;
 			case 72u:
-				Priority = _1.ReadInt32();
+				Priority = p1.ReadInt32();
 				break;
 			}
 		}

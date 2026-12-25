@@ -105,15 +105,15 @@ public sealed class ProChasmInfo : IMessage<ProChasmInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public ProChasmInfo(ProChasmInfo _1)
+	public ProChasmInfo(ProChasmInfo p1)
 		: this()
 	{
-		ChasmId_ = _1.ChasmId_;
-		CurrentPoint_ = _1.CurrentPoint_;
-		Nodes_ = _1.Nodes_.Clone();
-		StartTime_ = _1.StartTime_;
-		EndTime_ = _1.EndTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ChasmId_ = p1.ChasmId_;
+		CurrentPoint_ = p1.CurrentPoint_;
+		Nodes_ = p1.Nodes_.Clone();
+		StartTime_ = p1.StartTime_;
+		EndTime_ = p1.EndTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ProChasmInfo : IMessage<ProChasmInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProChasmInfo);
+		return Equals(p1 as ProChasmInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProChasmInfo _1)
+	public bool Equals(ProChasmInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ChasmId != _1.ChasmId)
+		if (ChasmId != p1.ChasmId)
 		{
 			return false;
 		}
-		if (CurrentPoint != _1.CurrentPoint)
+		if (CurrentPoint != p1.CurrentPoint)
 		{
 			return false;
 		}
-		if (!Nodes_.Equals(_1.Nodes_))
+		if (!Nodes_.Equals(p1.Nodes_))
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ProChasmInfo : IMessage<ProChasmInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ChasmId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ChasmId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ChasmId);
 		}
 		if (CurrentPoint != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(CurrentPoint);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(CurrentPoint);
 		}
-		Nodes_.WriteTo(_1, _repeated_Nodes_codec);
+		Nodes_.WriteTo(p1, _repeated_Nodes_codec);
 		if (StartTime != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(StartTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(StartTime);
 		}
 		if (EndTime != 0L)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt64(EndTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt64(EndTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,56 +255,56 @@ public sealed class ProChasmInfo : IMessage<ProChasmInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProChasmInfo _1)
+	public void MergeFrom(ProChasmInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ChasmId != 0)
+			if (p1.ChasmId != 0)
 			{
-				ChasmId = _1.ChasmId;
+				ChasmId = p1.ChasmId;
 			}
-			if (_1.CurrentPoint != 0L)
+			if (p1.CurrentPoint != 0L)
 			{
-				CurrentPoint = _1.CurrentPoint;
+				CurrentPoint = p1.CurrentPoint;
 			}
-			Nodes_.Add(_1.Nodes_);
-			if (_1.StartTime != 0L)
+			Nodes_.Add(p1.Nodes_);
+			if (p1.StartTime != 0L)
 			{
-				StartTime = _1.StartTime;
+				StartTime = p1.StartTime;
 			}
-			if (_1.EndTime != 0L)
+			if (p1.EndTime != 0L)
 			{
-				EndTime = _1.EndTime;
+				EndTime = p1.EndTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ChasmId = _1.ReadInt32();
+				ChasmId = p1.ReadInt32();
 				break;
 			case 16u:
-				CurrentPoint = _1.ReadInt64();
+				CurrentPoint = p1.ReadInt64();
 				break;
 			case 26u:
-				Nodes_.AddEntriesFrom(_1, _repeated_Nodes_codec);
+				Nodes_.AddEntriesFrom(p1, _repeated_Nodes_codec);
 				break;
 			case 32u:
-				StartTime = _1.ReadInt64();
+				StartTime = p1.ReadInt64();
 				break;
 			case 40u:
-				EndTime = _1.ReadInt64();
+				EndTime = p1.ReadInt64();
 				break;
 			}
 		}

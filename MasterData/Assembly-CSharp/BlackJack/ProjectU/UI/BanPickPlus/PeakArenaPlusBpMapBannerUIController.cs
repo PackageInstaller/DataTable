@@ -27,9 +27,9 @@ public class PeakArenaPlusBpMapBannerUIController : UIControllerBase
 
 	public void ShowMapBanner()
 	{
-		PeakArenaBanPickUIController.GetMapInfo(Singleton<PeakArenaManager>.Instance.currentProcess.battleSceneID, out var , out var _2);
-		m_mapImg.SetSpriteSafely(string.IsNullOrEmpty(_2) ? null : AssetUtility.GetSprite(_2));
-		m_mapName.SetTextSafely();
+		PeakArenaBanPickUIController.GetMapInfo(Singleton<PeakArenaManager>.Instance.currentProcess.battleSceneID, out var p, out var p2);
+		m_mapImg.SetSpriteSafely(string.IsNullOrEmpty(p2) ? null : AssetUtility.GetSprite(p2));
+		m_mapName.SetTextSafely(p);
 		m_mapState.SetToUIStateExtra("Show");
 	}
 

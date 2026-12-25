@@ -11,179 +11,179 @@ public class LBOperationalActivityBase : ILBOperationalActivityBase
 
 	protected readonly ConfigDataOperationalActivityInfo m_config;
 
-	public LBOperationalActivityBase(OperationalActivityInfoBase _1, ILBOperationalActivityEnv _1)
+	public LBOperationalActivityBase(OperationalActivityInfoBase p1, ILBOperationalActivityEnv p2)
 	{
-		m_readOnlyBase = _1;
-		m_config = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1.ActivityId);
-		m_env = _1;
+		m_readOnlyBase = p1;
+		m_config = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(p1.ActivityId);
+		m_env = p2;
 	}
 
-	public virtual void _0024OIe()
+	public virtual void _0024Dke()
 	{
-		_0024Ydc();
+		_0024Mec();
 	}
 
-	public int _0024pIe()
+	public int _0024eke()
 	{
 		return m_readOnlyBase.ActivityId;
 	}
 
-	public ulong _0024PIe()
+	public ulong _0024Eke()
 	{
 		return m_readOnlyBase.InstanceId;
 	}
 
-	public OperationalActivityType _0024qIe()
+	public OperationalActivityType _0024fke()
 	{
 		return m_config.ActivityType;
 	}
 
-	public ConfigDataOperationalActivityInfo _0024QIe()
+	public ConfigDataOperationalActivityInfo _0024Fke()
 	{
 		return m_config;
 	}
 
-	public DateTime _0024rIe()
+	public DateTime _0024gke()
 	{
 		return m_readOnlyBase.OperationShowTime;
 	}
 
-	public DateTime _0024RIe()
+	public DateTime _0024Gke()
 	{
 		return m_readOnlyBase.OperationStartTime;
 	}
 
-	public DateTime _0024sIe()
+	public DateTime _0024hke()
 	{
 		return m_readOnlyBase.OperationEndTime;
 	}
 
-	public DateTime _0024SIe()
+	public DateTime _0024Hke()
 	{
 		return m_readOnlyBase.GainRewardEndTime;
 	}
 
-	public bool _0024tIe(DateTime _1)
+	public bool _0024ike(DateTime p1)
 	{
-		if (_0024RIe() <= _1)
+		if (_0024Gke() <= p1)
 		{
-			return _1 < _0024sIe();
+			return p1 < _0024hke();
 		}
 		return false;
 	}
 
-	public bool _0024TIe(DateTime _1)
+	public bool _0024Ike(DateTime p1)
 	{
-		if (_0024RIe() <= _1)
+		if (_0024Gke() <= p1)
 		{
-			return _1 < _0024SIe();
+			return p1 < _0024Hke();
 		}
 		return false;
 	}
 
-	public bool _0024uIe(DateTime _1)
+	public bool _0024jke(DateTime p1)
 	{
-		return _1 >= _0024sIe();
+		return p1 >= _0024hke();
 	}
 
-	public bool _0024UIe(DateTime _1)
+	public bool _0024Jke(DateTime p1)
 	{
-		return _1 >= _0024SIe();
+		return p1 >= _0024Hke();
 	}
 
-	public bool _0024vIe(DateTime _1)
+	public bool _0024kke(DateTime p1)
 	{
-		return _1 >= _0024rIe();
+		return p1 >= _0024gke();
 	}
 
-	public bool _0024VIe(DateTime _1)
+	public bool _0024Kke(DateTime p1)
 	{
-		return _1 >= _0024RIe();
+		return p1 >= _0024Gke();
 	}
 
-	public virtual void _0024wIe()
+	public virtual void _0024lke()
 	{
 		if (m_readOnlyBase.TriggerStatus < OperationalActivityEventTriggerStatus.Started)
 		{
-			DateTime dateTime = m_env._0024ake();
-			if (_0024VIe(dateTime))
+			DateTime p = m_env._0024ple();
+			if (_0024Kke(p))
 			{
-				_0024eje();
+				_0024tke();
 			}
 		}
 		else if (m_readOnlyBase.TriggerStatus < OperationalActivityEventTriggerStatus.EndReminded)
 		{
-			_0024zdc();
+			_0024nec();
 		}
 	}
 
-	public bool _0024WIe()
+	public bool _0024Lke()
 	{
-		return OperationalActivityHelper._0024vjb(m_config);
+		return OperationalActivityHelper._0024bkb(m_config);
 	}
 
-	public bool _0024xIe()
+	public bool _0024mke()
 	{
 		return m_readOnlyBase.IsGMTLock;
 	}
 
-	public bool _0024XIe()
+	public bool _0024Mke()
 	{
 		return m_readOnlyBase.IsOpen;
 	}
 
-	public virtual bool _0024yIe(int _1, out int _1)
+	public virtual bool _0024nke(int p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public virtual void _0024YIe()
+	public virtual void _0024Nke()
 	{
 	}
 
-	public OperationalActivityInfoBase _0024ydc()
+	public OperationalActivityInfoBase _0024mec()
 	{
 		return m_readOnlyBase;
 	}
 
-	protected virtual void _0024eje()
+	protected virtual void _0024tke()
 	{
-		m_env._0024MJe(this, OperationalActivityEventTriggerStatus.Started);
-		m_env._0024nJe(this);
-		DebugUtility._0024qdb("AcitivityStart ID={0} Now={1}", _0024pIe(), m_env._0024ake());
+		m_env._0024Ble(this, OperationalActivityEventTriggerStatus.Started);
+		m_env._0024cle(this);
+		DebugUtility._0024VDb("AcitivityStart ID={0} Now={1}", _0024eke(), m_env._0024ple());
 	}
 
-	private void _0024Ydc()
+	private void _0024Mec()
 	{
 		if (m_readOnlyBase.TriggerStatus == OperationalActivityEventTriggerStatus.Invalid)
 		{
 			if (!m_readOnlyBase.IsOpen)
 			{
-				m_env._0024MJe(this, OperationalActivityEventTriggerStatus.Init);
+				m_env._0024Ble(this, OperationalActivityEventTriggerStatus.Init);
 				return;
 			}
-			OperationalActivityEventTriggerStatus operationalActivityEventTriggerStatus = ((m_env._0024ake() >= m_readOnlyBase.OperationStartTime) ? OperationalActivityEventTriggerStatus.Started : OperationalActivityEventTriggerStatus.Init);
-			m_env._0024MJe(this, operationalActivityEventTriggerStatus);
+			OperationalActivityEventTriggerStatus p = ((m_env._0024ple() >= m_readOnlyBase.OperationStartTime) ? OperationalActivityEventTriggerStatus.Started : OperationalActivityEventTriggerStatus.Init);
+			m_env._0024Ble(this, p);
 		}
 	}
 
-	private void _0024zdc()
+	private void _0024nec()
 	{
 		ConfigDataActivityEndRemindInfo configDataActivityEndRemindInfo = ConfigDataLoader.Instance.GetConfigDataActivityEndRemindInfo(m_readOnlyBase.ActivityId);
 		if (configDataActivityEndRemindInfo == null)
 		{
 			return;
 		}
-		DateTime dateTime = m_env._0024ake();
+		DateTime dateTime = m_env._0024ple();
 		if (!(dateTime >= m_readOnlyBase.OperationEndTime))
 		{
 			int num = (int)Math.Ceiling((m_readOnlyBase.OperationEndTime - dateTime).TotalHours);
 			if (configDataActivityEndRemindInfo.BeginTime >= num && num > configDataActivityEndRemindInfo.EndTime)
 			{
-				m_env._0024MJe(this, OperationalActivityEventTriggerStatus.EndReminded);
-				m_env._0024NJe(this, configDataActivityEndRemindInfo.MailTemplateId);
-				DebugUtility._0024qdb("MailReminded ID={0} Now={1}", _0024pIe(), dateTime);
+				m_env._0024Ble(this, OperationalActivityEventTriggerStatus.EndReminded);
+				m_env._0024Cle(this, configDataActivityEndRemindInfo.MailTemplateId);
+				DebugUtility._0024VDb("MailReminded ID={0} Now={1}", _0024eke(), dateTime);
 			}
 		}
 	}

@@ -20,9 +20,9 @@ public class RiftMapItemSmallController : RiftMapItemBaseController
 	[AutoBind("./LevelTag/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_typeText;
 
-	public override void Initialize(ConfigDataRiftSectionInfo _1, int _1, RiftSectionBehavieInfo _1 = null)
+	public override void Initialize(ConfigDataRiftSectionInfo p1, int p2, RiftSectionBehavieInfo p3 = null)
 	{
-		base.Initialize(_1, _1, _1);
+		base.Initialize(p1, p2, p3);
 		m_type = 0;
 		UpdateInfo();
 	}
@@ -34,11 +34,11 @@ public class RiftMapItemSmallController : RiftMapItemBaseController
 
 	private void UpdateInfo()
 	{
-		gameObject.SetActiveSafely(_1: true);
-		m_itemUIState.SetToUIStateExtra("Normal", true);
-		SetSelectActive(_1: false);
+		gameObject.SetActiveSafely(p2: true);
+		m_itemUIState.SetToUIStateExtra("Normal", p2: true);
+		SetSelectActive(p1: false);
 		m_levelText.text = "";
-		m_nameText.text = ConfigDataUtils._0024MGb(m_info.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(m_info.NameStrKey);
 		m_nameText.gameObject.SetActive(value: true);
 		if (m_sectionBehavieInfo != null)
 		{
@@ -48,12 +48,12 @@ public class RiftMapItemSmallController : RiftMapItemBaseController
 			}
 			if (!m_sectionBehavieInfo.m_isUnlock)
 			{
-				m_itemUIState.SetToUIStateExtra("LockedNormal", true);
-				m_nameText.gameObject.SetActiveSafely(_1: true);
+				m_itemUIState.SetToUIStateExtra("LockedNormal", p2: true);
+				m_nameText.gameObject.SetActiveSafely(p2: true);
 			}
 			else if (m_sectionBehavieInfo.m_isCompleted)
 			{
-				m_itemUIState.SetToUIStateExtra("DoneNormal", true);
+				m_itemUIState.SetToUIStateExtra("DoneNormal", p2: true);
 			}
 			else
 			{

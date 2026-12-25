@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SpecificMaterialListUITask(string _1) : UITask(typeof(SpecificMaterialListUITask).Name)
+public sealed class SpecificMaterialListUITask(string p1) : UITask(typeof(SpecificMaterialListUITask).Name)
 {
 	private int m_charId;
 
@@ -38,20 +38,20 @@ public sealed class SpecificMaterialListUITask(string _1) : UITask(typeof(Specif
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SpecificMaterialListUITask StartUITask(int _1, SpecificMaterialType _1, UIIntent _1 = null, Action<bool> _1 = null)
+	public static SpecificMaterialListUITask StartUITask(int p1, SpecificMaterialType p2, UIIntent p3 = null, Action<bool> p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SpecificMaterialListUITask).Name);
-		uIIntentReturnable.SetParam("charId", _1);
-		uIIntentReturnable.SetParam("specificMaterialType", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: false, _1: false, null, _1) as SpecificMaterialListUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, typeof(SpecificMaterialListUITask).Name);
+		uIIntentReturnable.SetParam("charId", p1);
+		uIIntentReturnable.SetParam("specificMaterialType", p2);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: false, p3: false, null, p4) as SpecificMaterialListUITask;
 	}
 
-	private void ExtractParamsFromIntent(UIIntentCustom _1)
+	private void ExtractParamsFromIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_charId = _1.GetStructParam<int>("charId");
-			m_specificMaterialType = _1.GetStructParam<SpecificMaterialType>("specificMaterialType");
+			m_charId = p1.GetStructParam<int>("charId");
+			m_specificMaterialType = p1.GetStructParam<SpecificMaterialType>("specificMaterialType");
 			if (m_specificMaterialType == SpecificMaterialType.UnKnow)
 			{
 				m_specificMaterialType = SpecificMaterialType.YunShi;
@@ -59,10 +59,10 @@ public sealed class SpecificMaterialListUITask(string _1) : UITask(typeof(Specif
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParamsFromIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		ExtractParamsFromIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -75,10 +75,10 @@ public sealed class SpecificMaterialListUITask(string _1) : UITask(typeof(Specif
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParamsFromIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		ExtractParamsFromIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()

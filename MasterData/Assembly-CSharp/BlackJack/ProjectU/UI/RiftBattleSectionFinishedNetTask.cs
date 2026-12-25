@@ -36,12 +36,12 @@ public sealed class RiftBattleSectionFinishedNetTask : NetWorkTaskBase
 
 	public List<int> Achievements => m_achievementIds;
 
-	public RiftBattleSectionFinishedNetTask(int _1, BattleRecord _1, bool _1 = false)
+	public RiftBattleSectionFinishedNetTask(int p1, BattleRecord p2, bool p3 = false)
 	{
-		m_sectionId = _1;
-		m_battleReport = _1;
+		m_sectionId = p1;
+		m_battleReport = p2;
 		m_autoRetry = true;
-		m_useWorldRiftTicket = _1;
+		m_useWorldRiftTicket = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -62,18 +62,18 @@ public sealed class RiftBattleSectionFinishedNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnRiftBattleSectionFinished(int _1, int _1, int _1, List<int> _1, List<int> _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1, ProFriendAidRewardInfo _1)
+	private void OnRiftBattleSectionFinished(int p1, int p2, int p3, List<int> p4, List<int> p5, List<BagItem> p6, List<BagItem> p7, List<BagItem> p8, List<BagItem> p9, ProFriendAidRewardInfo p10)
 	{
-		Result = _1;
-		m_sectionId = _1;
-		m_starCount = _1;
-		m_achievementIds = _1;
-		m_battleTreasures = _1;
-		m_rewardBagItems = _1;
-		m_treasureRewards = _1;
-		m_achievementRewards = _1;
-		m_noviceSpeedRewards = _1;
-		m_friendAidRewardInfo = _1;
+		Result = p1;
+		m_sectionId = p2;
+		m_starCount = p3;
+		m_achievementIds = p4;
+		m_battleTreasures = p5;
+		m_rewardBagItems = p6;
+		m_treasureRewards = p7;
+		m_achievementRewards = p8;
+		m_noviceSpeedRewards = p9;
+		m_friendAidRewardInfo = p10;
 		Stop();
 	}
 

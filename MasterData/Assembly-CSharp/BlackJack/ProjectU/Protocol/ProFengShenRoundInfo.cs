@@ -270,28 +270,28 @@ public sealed class ProFengShenRoundInfo : IMessage<ProFengShenRoundInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProFengShenRoundInfo(ProFengShenRoundInfo _1)
+	public ProFengShenRoundInfo(ProFengShenRoundInfo p1)
 		: this()
 	{
-		Round_ = _1.Round_;
-		Loop_ = _1.Loop_;
-		Schedule_ = _1.Schedule_;
-		ChiefId_ = _1.ChiefId_;
-		AssistId_ = _1.AssistId_;
-		TeamLevel_ = _1.TeamLevel_;
-		Exp_ = _1.Exp_;
-		IsBattleWin_ = _1.IsBattleWin_;
-		Actors_ = _1.Actors_.Clone();
-		SelectedFaBao_ = _1.SelectedFaBao_.Clone();
-		GainedFaBao_ = _1.GainedFaBao_.Clone();
-		LearnedPracticeNodes_ = _1.LearnedPracticeNodes_.Clone();
-		Gold_ = _1.Gold_;
-		DailyExtraAddGoldInfos_ = _1.DailyExtraAddGoldInfos_.Clone();
-		TrainingInfo_ = ((_1.TrainingInfo_ != null) ? _1.TrainingInfo_.Clone() : null);
-		BattleScheduleEvents_ = _1.BattleScheduleEvents_.Clone();
-		SelectedAssists_ = _1.SelectedAssists_.Clone();
-		MapEvents_ = _1.MapEvents_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Round_ = p1.Round_;
+		Loop_ = p1.Loop_;
+		Schedule_ = p1.Schedule_;
+		ChiefId_ = p1.ChiefId_;
+		AssistId_ = p1.AssistId_;
+		TeamLevel_ = p1.TeamLevel_;
+		Exp_ = p1.Exp_;
+		IsBattleWin_ = p1.IsBattleWin_;
+		Actors_ = p1.Actors_.Clone();
+		SelectedFaBao_ = p1.SelectedFaBao_.Clone();
+		GainedFaBao_ = p1.GainedFaBao_.Clone();
+		LearnedPracticeNodes_ = p1.LearnedPracticeNodes_.Clone();
+		Gold_ = p1.Gold_;
+		DailyExtraAddGoldInfos_ = p1.DailyExtraAddGoldInfos_.Clone();
+		TrainingInfo_ = ((p1.TrainingInfo_ != null) ? p1.TrainingInfo_.Clone() : null);
+		BattleScheduleEvents_ = p1.BattleScheduleEvents_.Clone();
+		SelectedAssists_ = p1.SelectedAssists_.Clone();
+		MapEvents_ = p1.MapEvents_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -301,95 +301,95 @@ public sealed class ProFengShenRoundInfo : IMessage<ProFengShenRoundInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProFengShenRoundInfo);
+		return Equals(p1 as ProFengShenRoundInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProFengShenRoundInfo _1)
+	public bool Equals(ProFengShenRoundInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Round != _1.Round)
+		if (Round != p1.Round)
 		{
 			return false;
 		}
-		if (Loop != _1.Loop)
+		if (Loop != p1.Loop)
 		{
 			return false;
 		}
-		if (Schedule != _1.Schedule)
+		if (Schedule != p1.Schedule)
 		{
 			return false;
 		}
-		if (ChiefId != _1.ChiefId)
+		if (ChiefId != p1.ChiefId)
 		{
 			return false;
 		}
-		if (AssistId != _1.AssistId)
+		if (AssistId != p1.AssistId)
 		{
 			return false;
 		}
-		if (TeamLevel != _1.TeamLevel)
+		if (TeamLevel != p1.TeamLevel)
 		{
 			return false;
 		}
-		if (Exp != _1.Exp)
+		if (Exp != p1.Exp)
 		{
 			return false;
 		}
-		if (IsBattleWin != _1.IsBattleWin)
+		if (IsBattleWin != p1.IsBattleWin)
 		{
 			return false;
 		}
-		if (!Actors_.Equals(_1.Actors_))
+		if (!Actors_.Equals(p1.Actors_))
 		{
 			return false;
 		}
-		if (!SelectedFaBao_.Equals(_1.SelectedFaBao_))
+		if (!SelectedFaBao_.Equals(p1.SelectedFaBao_))
 		{
 			return false;
 		}
-		if (!GainedFaBao_.Equals(_1.GainedFaBao_))
+		if (!GainedFaBao_.Equals(p1.GainedFaBao_))
 		{
 			return false;
 		}
-		if (!LearnedPracticeNodes_.Equals(_1.LearnedPracticeNodes_))
+		if (!LearnedPracticeNodes_.Equals(p1.LearnedPracticeNodes_))
 		{
 			return false;
 		}
-		if (Gold != _1.Gold)
+		if (Gold != p1.Gold)
 		{
 			return false;
 		}
-		if (!DailyExtraAddGoldInfos_.Equals(_1.DailyExtraAddGoldInfos_))
+		if (!DailyExtraAddGoldInfos_.Equals(p1.DailyExtraAddGoldInfos_))
 		{
 			return false;
 		}
-		if (!object.Equals(TrainingInfo, _1.TrainingInfo))
+		if (!object.Equals(TrainingInfo, p1.TrainingInfo))
 		{
 			return false;
 		}
-		if (!BattleScheduleEvents_.Equals(_1.BattleScheduleEvents_))
+		if (!BattleScheduleEvents_.Equals(p1.BattleScheduleEvents_))
 		{
 			return false;
 		}
-		if (!SelectedAssists_.Equals(_1.SelectedAssists_))
+		if (!SelectedAssists_.Equals(p1.SelectedAssists_))
 		{
 			return false;
 		}
-		if (!MapEvents_.Equals(_1.MapEvents_))
+		if (!MapEvents_.Equals(p1.MapEvents_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -458,69 +458,69 @@ public sealed class ProFengShenRoundInfo : IMessage<ProFengShenRoundInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Round != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Round);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Round);
 		}
 		if (Loop != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Loop);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Loop);
 		}
 		if (Schedule != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Schedule);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Schedule);
 		}
 		if (ChiefId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ChiefId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ChiefId);
 		}
 		if (AssistId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(AssistId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(AssistId);
 		}
 		if (TeamLevel != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TeamLevel);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TeamLevel);
 		}
 		if (Exp != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Exp);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Exp);
 		}
 		if (IsBattleWin)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(IsBattleWin);
+			p1.WriteRawTag(64);
+			p1.WriteBool(IsBattleWin);
 		}
-		Actors_.WriteTo(_1, _repeated_Actors_codec);
-		SelectedFaBao_.WriteTo(_1, _repeated_SelectedFaBao_codec);
-		GainedFaBao_.WriteTo(_1, _repeated_GainedFaBao_codec);
-		LearnedPracticeNodes_.WriteTo(_1, _repeated_LearnedPracticeNodes_codec);
+		Actors_.WriteTo(p1, _repeated_Actors_codec);
+		SelectedFaBao_.WriteTo(p1, _repeated_SelectedFaBao_codec);
+		GainedFaBao_.WriteTo(p1, _repeated_GainedFaBao_codec);
+		LearnedPracticeNodes_.WriteTo(p1, _repeated_LearnedPracticeNodes_codec);
 		if (Gold != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(Gold);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(Gold);
 		}
-		DailyExtraAddGoldInfos_.WriteTo(_1, _repeated_DailyExtraAddGoldInfos_codec);
+		DailyExtraAddGoldInfos_.WriteTo(p1, _repeated_DailyExtraAddGoldInfos_codec);
 		if (TrainingInfo_ != null)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteMessage(TrainingInfo);
+			p1.WriteRawTag(122);
+			p1.WriteMessage(TrainingInfo);
 		}
-		BattleScheduleEvents_.WriteTo(_1, _repeated_BattleScheduleEvents_codec);
-		SelectedAssists_.WriteTo(_1, _repeated_SelectedAssists_codec);
-		MapEvents_.WriteTo(_1, _repeated_MapEvents_codec);
+		BattleScheduleEvents_.WriteTo(p1, _repeated_BattleScheduleEvents_codec);
+		SelectedAssists_.WriteTo(p1, _repeated_SelectedAssists_codec);
+		MapEvents_.WriteTo(p1, _repeated_MapEvents_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -584,139 +584,139 @@ public sealed class ProFengShenRoundInfo : IMessage<ProFengShenRoundInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProFengShenRoundInfo _1)
+	public void MergeFrom(ProFengShenRoundInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Round != 0)
+		if (p1.Round != 0)
 		{
-			Round = _1.Round;
+			Round = p1.Round;
 		}
-		if (_1.Loop != 0)
+		if (p1.Loop != 0)
 		{
-			Loop = _1.Loop;
+			Loop = p1.Loop;
 		}
-		if (_1.Schedule != 0)
+		if (p1.Schedule != 0)
 		{
-			Schedule = _1.Schedule;
+			Schedule = p1.Schedule;
 		}
-		if (_1.ChiefId != 0)
+		if (p1.ChiefId != 0)
 		{
-			ChiefId = _1.ChiefId;
+			ChiefId = p1.ChiefId;
 		}
-		if (_1.AssistId != 0)
+		if (p1.AssistId != 0)
 		{
-			AssistId = _1.AssistId;
+			AssistId = p1.AssistId;
 		}
-		if (_1.TeamLevel != 0)
+		if (p1.TeamLevel != 0)
 		{
-			TeamLevel = _1.TeamLevel;
+			TeamLevel = p1.TeamLevel;
 		}
-		if (_1.Exp != 0)
+		if (p1.Exp != 0)
 		{
-			Exp = _1.Exp;
+			Exp = p1.Exp;
 		}
-		if (_1.IsBattleWin)
+		if (p1.IsBattleWin)
 		{
-			IsBattleWin = _1.IsBattleWin;
+			IsBattleWin = p1.IsBattleWin;
 		}
-		Actors_.Add(_1.Actors_);
-		SelectedFaBao_.Add(_1.SelectedFaBao_);
-		GainedFaBao_.Add(_1.GainedFaBao_);
-		LearnedPracticeNodes_.Add(_1.LearnedPracticeNodes_);
-		if (_1.Gold != 0)
+		Actors_.Add(p1.Actors_);
+		SelectedFaBao_.Add(p1.SelectedFaBao_);
+		GainedFaBao_.Add(p1.GainedFaBao_);
+		LearnedPracticeNodes_.Add(p1.LearnedPracticeNodes_);
+		if (p1.Gold != 0)
 		{
-			Gold = _1.Gold;
+			Gold = p1.Gold;
 		}
-		DailyExtraAddGoldInfos_.Add(_1.DailyExtraAddGoldInfos_);
-		if (_1.TrainingInfo_ != null)
+		DailyExtraAddGoldInfos_.Add(p1.DailyExtraAddGoldInfos_);
+		if (p1.TrainingInfo_ != null)
 		{
 			if (TrainingInfo_ == null)
 			{
 				TrainingInfo_ = new ProFengShenTrainingInfo();
 			}
-			TrainingInfo.MergeFrom(_1.TrainingInfo);
+			TrainingInfo.MergeFrom(p1.TrainingInfo);
 		}
-		BattleScheduleEvents_.Add(_1.BattleScheduleEvents_);
-		SelectedAssists_.Add(_1.SelectedAssists_);
-		MapEvents_.Add(_1.MapEvents_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		BattleScheduleEvents_.Add(p1.BattleScheduleEvents_);
+		SelectedAssists_.Add(p1.SelectedAssists_);
+		MapEvents_.Add(p1.MapEvents_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Round = _1.ReadInt32();
+				Round = p1.ReadInt32();
 				break;
 			case 16u:
-				Loop = _1.ReadInt32();
+				Loop = p1.ReadInt32();
 				break;
 			case 24u:
-				Schedule = _1.ReadInt32();
+				Schedule = p1.ReadInt32();
 				break;
 			case 32u:
-				ChiefId = _1.ReadInt32();
+				ChiefId = p1.ReadInt32();
 				break;
 			case 40u:
-				AssistId = _1.ReadInt32();
+				AssistId = p1.ReadInt32();
 				break;
 			case 48u:
-				TeamLevel = _1.ReadInt32();
+				TeamLevel = p1.ReadInt32();
 				break;
 			case 56u:
-				Exp = _1.ReadInt32();
+				Exp = p1.ReadInt32();
 				break;
 			case 64u:
-				IsBattleWin = _1.ReadBool();
+				IsBattleWin = p1.ReadBool();
 				break;
 			case 74u:
-				Actors_.AddEntriesFrom(_1, _repeated_Actors_codec);
+				Actors_.AddEntriesFrom(p1, _repeated_Actors_codec);
 				break;
 			case 80u:
 			case 82u:
-				SelectedFaBao_.AddEntriesFrom(_1, _repeated_SelectedFaBao_codec);
+				SelectedFaBao_.AddEntriesFrom(p1, _repeated_SelectedFaBao_codec);
 				break;
 			case 88u:
 			case 90u:
-				GainedFaBao_.AddEntriesFrom(_1, _repeated_GainedFaBao_codec);
+				GainedFaBao_.AddEntriesFrom(p1, _repeated_GainedFaBao_codec);
 				break;
 			case 96u:
 			case 98u:
-				LearnedPracticeNodes_.AddEntriesFrom(_1, _repeated_LearnedPracticeNodes_codec);
+				LearnedPracticeNodes_.AddEntriesFrom(p1, _repeated_LearnedPracticeNodes_codec);
 				break;
 			case 104u:
-				Gold = _1.ReadInt32();
+				Gold = p1.ReadInt32();
 				break;
 			case 114u:
-				DailyExtraAddGoldInfos_.AddEntriesFrom(_1, _repeated_DailyExtraAddGoldInfos_codec);
+				DailyExtraAddGoldInfos_.AddEntriesFrom(p1, _repeated_DailyExtraAddGoldInfos_codec);
 				break;
 			case 122u:
 				if (TrainingInfo_ == null)
 				{
 					TrainingInfo_ = new ProFengShenTrainingInfo();
 				}
-				_1.ReadMessage(TrainingInfo_);
+				p1.ReadMessage(TrainingInfo_);
 				break;
 			case 130u:
-				BattleScheduleEvents_.AddEntriesFrom(_1, _repeated_BattleScheduleEvents_codec);
+				BattleScheduleEvents_.AddEntriesFrom(p1, _repeated_BattleScheduleEvents_codec);
 				break;
 			case 136u:
 			case 138u:
-				SelectedAssists_.AddEntriesFrom(_1, _repeated_SelectedAssists_codec);
+				SelectedAssists_.AddEntriesFrom(p1, _repeated_SelectedAssists_codec);
 				break;
 			case 146u:
-				MapEvents_.AddEntriesFrom(_1, _repeated_MapEvents_codec);
+				MapEvents_.AddEntriesFrom(p1, _repeated_MapEvents_codec);
 				break;
 			}
 		}

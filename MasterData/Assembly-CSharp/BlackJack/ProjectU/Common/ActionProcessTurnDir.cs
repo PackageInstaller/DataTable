@@ -12,8 +12,8 @@ public class ActionProcessTurnDir : ActionProcess
 
 	public bool m_immediatelyEnd;
 
-	public ActionProcessTurnDir(int _1)
-		: base(_1)
+	public ActionProcessTurnDir(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_TurnDir;
 	}

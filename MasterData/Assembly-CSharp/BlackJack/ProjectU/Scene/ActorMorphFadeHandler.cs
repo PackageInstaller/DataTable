@@ -34,24 +34,24 @@ public class ActorMorphFadeHandler : ClassPoolObj
 
 	public float curValue => m_curValue;
 
-	public void Start(int _1, float _1, float _1, float _1)
+	public void Start(int p1, float p2, float p3, float p4)
 	{
-		m_index = _1;
+		m_index = p1;
 		m_curTime = 0f;
-		m_handleTime = _1;
-		m_startValue = _1;
-		m_curValue = _1;
-		m_endValue = _1;
+		m_handleTime = p4;
+		m_startValue = p2;
+		m_curValue = p2;
+		m_endValue = p3;
 		m_isRunning = true;
 		m_isEndValueConst = true;
 	}
 
-	public void Start(int _1, float _1, float _1)
+	public void Start(int p1, float p2, float p3)
 	{
-		m_index = _1;
+		m_index = p1;
 		m_curTime = 0f;
-		m_handleTime = _1;
-		m_startValue = _1;
+		m_handleTime = p3;
+		m_startValue = p2;
 		m_isRunning = true;
 		m_isEndValueConst = false;
 	}
@@ -61,9 +61,9 @@ public class ActorMorphFadeHandler : ClassPoolObj
 		m_isRunning = false;
 	}
 
-	public void Update(float _1)
+	public void Update(float p1)
 	{
-		m_curTime += _1;
+		m_curTime += p1;
 		bool flag = m_curTime > m_handleTime;
 		if (flag)
 		{

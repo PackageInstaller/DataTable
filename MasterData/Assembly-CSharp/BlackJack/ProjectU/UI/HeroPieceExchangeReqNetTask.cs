@@ -11,10 +11,10 @@ public class HeroPieceExchangeReqNetTask : NetWorkTaskBase
 
 	private List<int> mExchangeFrags = new List<int>();
 
-	public HeroPieceExchangeReqNetTask(List<int> _1)
+	public HeroPieceExchangeReqNetTask(List<int> p1)
 	{
 		mExchangeFrags.Clear();
-		mExchangeFrags.AddRange(_1);
+		mExchangeFrags.AddRange(p1);
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,12 +32,12 @@ public class HeroPieceExchangeReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnExchangeFragmentAck(int _1, long _1)
+	private void OnExchangeFragmentAck(int p1, long p2)
 	{
 		Stop();
 		if (EventOnExchangeAck != null)
 		{
-			EventOnExchangeAck(_1, _1);
+			EventOnExchangeAck(p1, p2);
 		}
 	}
 

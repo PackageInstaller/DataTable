@@ -9,15 +9,15 @@ namespace ProjectU.LogicComp.DS.Client;
 
 public class ChasmDataSection : ChasmDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
-		ChasmDataSectionNtf chasmDataSectionNtf = _1 as ChasmDataSectionNtf;
+		ChasmDataSectionNtf chasmDataSectionNtf = p1 as ChasmDataSectionNtf;
 		ClearInitedData();
 		foreach (KeyValuePair<int, ProSelfChasmInfo> chasmInfo in chasmDataSectionNtf.ChasmInfos)
 		{
-			SelfChasmInfo value = PBTransformer._0024hyb(chasmInfo.Value);
+			SelfChasmInfo value = PBTransformer._0024OYb(chasmInfo.Value);
 			m_chasm.Add(chasmInfo.Key, value);
 		}
-		_0024Kcb((ushort)chasmDataSectionNtf.Version, (ushort)chasmDataSectionNtf.Version);
+		_0024PCb((ushort)chasmDataSectionNtf.Version, (ushort)chasmDataSectionNtf.Version);
 	}
 }

@@ -44,9 +44,9 @@ public class BattleResultCloudGalleryRecActorUIController : BattleResultProcessU
 		End();
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		CloudGalleryBattleFinishAck cloudGalleryBattleFinishAck = _1.m_cloudGalleryBattleFinishAck;
+		CloudGalleryBattleFinishAck cloudGalleryBattleFinishAck = p1.m_cloudGalleryBattleFinishAck;
 		int entryIdByDifficultyId = CloudGalleryHelper.GetEntryIdByDifficultyId(cloudGalleryBattleFinishAck.DifficultyId);
 		ConfigDataCloudGalleryEntryInfo entryConfig = ConfigDataLoader.Instance.GetConfigDataCloudGalleryEntryInfo(entryIdByDifficultyId);
 		if (entryConfig == null)

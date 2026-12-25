@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common;
 public class CustomizedCharacterInfo
 {
 	[CompilerGenerated]
-	private int _0024jeA;
+	private int _0024bEA;
 
 	public List<int> SelectedActiveSkillIds = new List<int>();
 
@@ -22,16 +22,16 @@ public class CustomizedCharacterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jeA;
+			return _0024bEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jeA = value;
+			_0024bEA = value;
 		}
 	}
 
-	public EquipSeparatorCharacterInfo _0024PGb()
+	public EquipSeparatorCharacterInfo _0024Vhb()
 	{
 		EquipSeparatorCharacterInfo equipSeparatorCharacterInfo = new EquipSeparatorCharacterInfo(CharId);
 		equipSeparatorCharacterInfo.ActiveSkillIds.AddRange(SelectedActiveSkillIds);
@@ -44,7 +44,7 @@ public class CustomizedCharacterInfo
 		return equipSeparatorCharacterInfo;
 	}
 
-	public int _0024qGb()
+	public int _0024whb()
 	{
 		return SelectedActiveSkillIds.Count + SelectedPassiveSkillIds.Count;
 	}

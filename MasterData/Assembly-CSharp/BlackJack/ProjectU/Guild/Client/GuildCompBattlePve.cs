@@ -6,10 +6,10 @@ public class GuildCompBattlePve : GuildCompBattlePveBase, IGuildCompBattlePve, I
 {
 	protected IGuildBattlePveDataContainer m_dc;
 
-	public GuildCompBattlePve(IGuildCompOwner _1, IGuildBattlePveDataContainer _1)
-		: base(_1, _1)
+	public GuildCompBattlePve(IGuildCompOwner p1, IGuildBattlePveDataContainer p2)
+		: base(p1, p2)
 	{
-		m_dc = _1;
+		m_dc = p2;
 	}
 
 	public override bool Init()
@@ -30,20 +30,20 @@ public class GuildCompBattlePve : GuildCompBattlePveBase, IGuildCompBattlePve, I
 		return true;
 	}
 
-	public int GetCurPveLevelGroupId(int _1)
+	public int GetCurPveLevelGroupId(int p1)
 	{
-		if (_1 < 1 || _1 > 2)
+		if (p1 < 1 || p1 > 2)
 		{
 			return -1;
 		}
-		return m_dc.GetLevelGroupInfo(_1);
+		return m_dc.GetLevelGroupInfo(p1);
 	}
 
-	public void UpdatePveLevelGroupId(int _1, int _1)
+	public void UpdatePveLevelGroupId(int p1, int p2)
 	{
-		if (_1 >= 1 && _1 <= 2)
+		if (p1 >= 1 && p1 <= 2)
 		{
-			m_dc.UpdateLevelGroupId(_1, _1);
+			m_dc.UpdateLevelGroupId(p1, p2);
 		}
 	}
 }

@@ -9,17 +9,17 @@ public class ActorBufActiveCondActiveSkillCastDistance : ActorBufActiveCondWithA
 
 	private readonly int _0024Mg;
 
-	public ActorBufActiveCondActiveSkillCastDistance(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondActiveSkillCastDistance(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024mg = _1.CondParam1;
-		_0024Mg = _1.CondParam2;
+		_0024mg = p1.CondParam1;
+		_0024Mg = p1.CondParam2;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		_1._0024al();
-		if (!base._0024EkC(_1))
+		p1._0024al();
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}
@@ -33,9 +33,9 @@ public class ActorBufActiveCondActiveSkillCastDistance : ActorBufActiveCondWithA
 			return false;
 		}
 		BattleActorChar battleActorChar = null;
-		if (activeSkill._0024XeA().Count > 0)
+		if (activeSkill._0024cEA().Count > 0)
 		{
-			battleActorChar = activeSkill._0024LeA();
+			battleActorChar = activeSkill._0024qeA();
 		}
 		if (battleActorChar == null)
 		{
@@ -44,13 +44,13 @@ public class ActorBufActiveCondActiveSkillCastDistance : ActorBufActiveCondWithA
 		int num = 0;
 		BattleActorChar battleActorChar2 = null;
 		BattleActorChar battleActorChar3 = null;
-		if (_1._0024El()._0024Jfd() != battleActorChar)
+		if (p1._0024El()._0024Lgd() != battleActorChar)
 		{
 			battleActorChar2 = battleActorChar;
 		}
 		else
 		{
-			BattleActorChar battleActorChar4 = activeSkill._0024LDA();
+			BattleActorChar battleActorChar4 = activeSkill._0024qDA();
 			if (battleActorChar4 != null)
 			{
 				battleActorChar2 = battleActorChar4;
@@ -60,26 +60,26 @@ public class ActorBufActiveCondActiveSkillCastDistance : ActorBufActiveCondWithA
 		{
 			return false;
 		}
-		if (!(activeSkill._0024ysC() is BattleActorChar battleActorChar5))
+		if (!(activeSkill._0024WtC() is BattleActorChar battleActorChar5))
 		{
 			return false;
 		}
-		BattleGrid battleGrid = battleActorChar2._0024SFC();
-		BattleGrid battleGrid2 = activeSkill._0024mSC();
+		BattleGrid battleGrid = battleActorChar2._0024oGC();
+		BattleGrid battleGrid2 = activeSkill._0024KTC();
 		if (battleGrid2 == null)
 		{
-			battleGrid2 = battleActorChar5._0024SFC();
+			battleGrid2 = battleActorChar5._0024oGC();
 		}
 		if (battleGrid == null || battleGrid2 == null)
 		{
 			return false;
 		}
-		num = _0024fkC(battleGrid2, battleGrid);
+		num = _0024ClC(battleGrid2, battleGrid);
 		return PropertyCompare._0024Mf((PropertyCompare.CompareOperator)_0024mg, num, _0024Mg);
 	}
 
-	public virtual int _0024fkC(BattleGrid _1, BattleGrid _1)
+	public virtual int _0024ClC(BattleGrid p1, BattleGrid p2)
 	{
-		return _1._0024Cf(_1);
+		return p2._0024Cf(p1);
 	}
 }

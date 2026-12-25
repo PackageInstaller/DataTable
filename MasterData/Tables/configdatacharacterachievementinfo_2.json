@@ -1385,6 +1385,28 @@
     "AchieveDescStrKey": "ST:122177"
   },
   {
+    "ID": 54067,
+    "Type": "CharacterAchievementType_Footprint",
+    "CompleteType": "CharacterAchievementCompleteType_AccUseSkill",
+    "P1": 61203460,
+    "P2": 9,
+    "DropReward": 311000101,
+    "SkipTicketNum": 1,
+    "NameStrKey": "ST:69767",
+    "AchieveDescStrKey": "ST:274041"
+  },
+  {
+    "ID": 54068,
+    "Type": "CharacterAchievementType_Footprint",
+    "CompleteType": "CharacterAchievementCompleteType_AccUseSkill",
+    "P1": 61203610,
+    "P2": 9,
+    "DropReward": 311000101,
+    "SkipTicketNum": 1,
+    "NameStrKey": "ST:69767",
+    "AchieveDescStrKey": "ST:274042"
+  },
+  {
     "ID": 100001,
     "Type": "CharacterAchievementType_DivineWeapon",
     "CompleteType": "CharacterAchievementCompleteType_AchievementComplete",
@@ -2981,24 +3003,5 @@
     "GoToFunctionP1": 6,
     "NameStrKey": "ST:116284",
     "AchieveDescStrKey": "ST:119550"
-  },
-  {
-    "ID": 103704,
-    "Type": "CharacterAchievementType_DivineWeapon",
-    "CompleteType": "CharacterAchievementCompleteType_WeaponGrade",
-    "P1": 4,
-    "GoToFunction": "GameFunctionType_ItemCompose",
-    "GoToFunctionP1": 2,
-    "GoToFunctionP2": 4,
-    "NameStrKey": "ST:116285",
-    "AchieveDescStrKey": "ST:144011"
-  },
-  {
-    "ID": 103705,
-    "Type": "CharacterAchievementType_DivineWeapon",
-    "CompleteType": "CharacterAchievementCompleteType_WeaponGrade",
-    "P1": 6,
-    "NameStrKey": "ST:116286",
-    "AchieveDescStrKey": "ST:120419"
   }
 ]

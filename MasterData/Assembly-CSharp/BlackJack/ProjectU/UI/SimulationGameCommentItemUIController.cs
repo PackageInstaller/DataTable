@@ -35,10 +35,10 @@ public sealed class SimulationGameCommentItemUIController : ScrollItemBaseUICont
 	[AutoBind("./RightGroup/Done/ValueText", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_doneValueText;
 
-	public void UpdateItem(SimulationGameCommentData _1, int _1)
+	public void UpdateItem(SimulationGameCommentData p1, int p2)
 	{
-		m_commentId = _1.CommentId;
-		ConfigDataSimulationGameCommentInfo conf = _1.Conf;
+		m_commentId = p1.CommentId;
+		ConfigDataSimulationGameCommentInfo conf = p1.Conf;
 		if (conf != null)
 		{
 			if (conf.CharId > 0)
@@ -51,9 +51,9 @@ public sealed class SimulationGameCommentItemUIController : ScrollItemBaseUICont
 			m_doneValueText.SetTextSafely(conf.RewardInCome);
 			if (m_bgImage != null)
 			{
-				m_bgImage.SetActiveSafely(_1 % 2 == 0);
+				m_bgImage.SetActiveSafely(p2 % 2 == 0);
 			}
-			m_itemState?.SetToUIStateExtra(_1.IsLiked ? "Done" : "Tip");
+			m_itemState?.SetToUIStateExtra(p1.IsLiked ? "Done" : "Tip");
 		}
 	}
 

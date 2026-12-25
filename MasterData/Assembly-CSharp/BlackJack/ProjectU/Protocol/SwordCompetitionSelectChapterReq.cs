@@ -44,11 +44,11 @@ public sealed class SwordCompetitionSelectChapterReq : IMessage<SwordCompetition
 	}
 
 	[DebuggerNonUserCode]
-	public SwordCompetitionSelectChapterReq(SwordCompetitionSelectChapterReq _1)
+	public SwordCompetitionSelectChapterReq(SwordCompetitionSelectChapterReq p1)
 		: this()
 	{
-		ChapterId_ = _1.ChapterId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ChapterId_ = p1.ChapterId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class SwordCompetitionSelectChapterReq : IMessage<SwordCompetition
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SwordCompetitionSelectChapterReq);
+		return Equals(p1 as SwordCompetitionSelectChapterReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SwordCompetitionSelectChapterReq _1)
+	public bool Equals(SwordCompetitionSelectChapterReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ChapterId != _1.ChapterId)
+		if (ChapterId != p1.ChapterId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class SwordCompetitionSelectChapterReq : IMessage<SwordCompetition
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ChapterId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ChapterId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ChapterId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class SwordCompetitionSelectChapterReq : IMessage<SwordCompetition
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SwordCompetitionSelectChapterReq _1)
+	public void MergeFrom(SwordCompetitionSelectChapterReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ChapterId != 0)
+			if (p1.ChapterId != 0)
 			{
-				ChapterId = _1.ChapterId;
+				ChapterId = p1.ChapterId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				ChapterId = _1.ReadInt32();
+				ChapterId = p1.ReadInt32();
 			}
 		}
 	}

@@ -76,7 +76,7 @@ public class YunShanHeroInfoHuJiaItemUIController : UIControllerBase
 		{
 			m_heroImg = m_heroGroup.Find("HeroImage").GetComponent<Image>();
 		}
-		m_debugTxt.SetActiveSafely(_1: false);
+		m_debugTxt.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -86,13 +86,13 @@ public class YunShanHeroInfoHuJiaItemUIController : UIControllerBase
 		EventOnItemClick = null;
 	}
 
-	public void RefreshView(int _1, int _1 = 0, int _1 = 0)
+	public void RefreshView(int p1, int p2 = 0, int p3 = 0)
 	{
-		m_huJiaId = _1;
-		m_charId = _1;
-		m_instanceId = _1;
-		m_rootStateCtrl.SetToUIStateExtra("Normal", true, false);
-		ConfigDataYunShanGuardInfo configDataYunShanGuardInfo = ConfigDataLoader.Instance.GetConfigDataYunShanGuardInfo(_1);
+		m_huJiaId = p1;
+		m_charId = p2;
+		m_instanceId = p3;
+		m_rootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+		ConfigDataYunShanGuardInfo configDataYunShanGuardInfo = ConfigDataLoader.Instance.GetConfigDataYunShanGuardInfo(p1);
 		if (configDataYunShanGuardInfo != null)
 		{
 			m_hujiaImg.sprite = AssetUtility.GetSprite(configDataYunShanGuardInfo.Icon);
@@ -101,22 +101,22 @@ public class YunShanHeroInfoHuJiaItemUIController : UIControllerBase
 		{
 			m_hujiaImg.sprite = null;
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo != null)
 		{
 			SetQuality(configDataItemInfo.Rarity);
-			m_qualityGroup.SetActiveSafely(_1: true);
+			m_qualityGroup.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_qualityGroup.SetActiveSafely(_1: false);
+			m_qualityGroup.SetActiveSafely(p2: false);
 		}
-		SetHero(_1);
+		SetHero(p2);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectObj.SetActiveSafely(_1);
+		m_selectObj.SetActiveSafely(p1);
 	}
 
 	public void SetEmpty()
@@ -124,49 +124,49 @@ public class YunShanHeroInfoHuJiaItemUIController : UIControllerBase
 		m_huJiaId = 0;
 		m_charId = 0;
 		m_instanceId = 0;
-		m_rootStateCtrl.SetToUIStateExtra("Available", true, false);
-		m_qualityGroup.SetActiveSafely(_1: false);
+		m_rootStateCtrl.SetToUIStateExtra("Available", p2: true, p3: false);
+		m_qualityGroup.SetActiveSafely(p2: false);
 		if (m_debugTxt != null)
 		{
 			m_debugTxt.text = "";
 		}
 	}
 
-	private void SetHero(int _1)
+	private void SetHero(int p1)
 	{
 		if (!(m_heroImg == null))
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ((_1 > 0) ? ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1) : null);
+			ConfigDataCharacterInfo configDataCharacterInfo = ((p1 > 0) ? ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1) : null);
 			if (configDataCharacterInfo != null)
 			{
-				m_heroGroup.SetActiveSafely(_1: true);
+				m_heroGroup.SetActiveSafely(p2: true);
 				m_heroImg.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(configDataCharacterInfo.CharacterShowId));
 			}
 			else
 			{
-				m_heroGroup.SetActiveSafely(_1: false);
+				m_heroGroup.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	private void SetQuality(Rarity _1)
+	private void SetQuality(Rarity p1)
 	{
 		if (m_qualityImg != null)
 		{
-			UIUtility.SetRareImg(m_qualityImg, _1);
+			UIUtility.SetRareImg(m_qualityImg, p1);
 		}
 	}
 
-	private void ScrollCellIndex(int _1)
+	private void ScrollCellIndex(int p1)
 	{
-		m_itemIndex = _1;
+		m_itemIndex = p1;
 		if (EventOnItemUpdate != null)
 		{
 			EventOnItemUpdate(this);
 		}
 	}
 
-	private void OnItemClick(UIControllerBase _1)
+	private void OnItemClick(UIControllerBase p1)
 	{
 		if (EventOnItemClick != null)
 		{

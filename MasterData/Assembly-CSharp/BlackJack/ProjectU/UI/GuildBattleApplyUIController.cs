@@ -86,15 +86,15 @@ public class GuildBattleApplyUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close"));
 	}
 
 	public void UpdateView()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024mxd() : null);
+		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024oyd() : null);
 		if (projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || guild == null)
 		{
 			return;
@@ -108,16 +108,16 @@ public class GuildBattleApplyUIController : UIControllerBase
 		bool flag3 = !num & flag;
 		UIUtility.SetPlayerHead(GuildUIUtil.GetChairmanSummaryInfo(), m_head, m_rarity, m_headFrame);
 		GuildBattleMainUIUtil.ShowGuildBattleGrade(m_starGroup, m_starBGGroup, m_icon, m_levelName);
-		m_guildName.text = guild._0024WAC();
+		m_guildName.text = guild._0024RBC();
 		m_nextSeasonCtrl.SetToUIStateExtra(flag ? "Season" : "NoSeason");
 		CancelInvoke();
 		if (flag)
 		{
 			m_endTime = GuildBattleMainUIUtil.GetNextSeasonStartTime();
-			TimeSpan timeSpan = m_endTime - currServerTime;
-			if (timeSpan.TotalHours > 1.0)
+			TimeSpan p = m_endTime - currServerTime;
+			if (p.TotalHours > 1.0)
 			{
-				m_timeTxt.text = UIUtility.TimeSpanToString4(timeSpan);
+				m_timeTxt.text = UIUtility.TimeSpanToString4(p);
 			}
 			else
 			{
@@ -130,7 +130,7 @@ public class GuildBattleApplyUIController : UIControllerBase
 		}
 		else
 		{
-			m_noticeCtrl.SetActiveSafely(_1: false);
+			m_noticeCtrl.SetActiveSafely(p2: false);
 		}
 		if (flag2)
 		{
@@ -165,12 +165,12 @@ public class GuildBattleApplyUIController : UIControllerBase
 	private void UpdateTimeTxt()
 	{
 		DateTime dateTime = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext) ? projectUPlayerContext.GetCurrServerTime() : DateTime.Now);
-		TimeSpan timeSpan = m_endTime - dateTime;
+		TimeSpan p = m_endTime - dateTime;
 		string empty = string.Empty;
-		empty = UIUtility.TimeSpanToString4(timeSpan);
+		empty = UIUtility.TimeSpanToString4(p);
 		if (string.IsNullOrEmpty(empty))
 		{
-			empty = "0" + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Second);
+			empty = "0" + ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Second);
 		}
 		if (null != m_timeTxt)
 		{

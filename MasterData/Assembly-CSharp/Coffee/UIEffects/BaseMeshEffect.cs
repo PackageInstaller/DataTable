@@ -44,16 +44,16 @@ public abstract class BaseMeshEffect : UIBehaviour, IMeshModifier
 		}
 	}
 
-	public virtual void ModifyMesh(Mesh _1)
+	public virtual void ModifyMesh(Mesh p1)
 	{
 	}
 
-	public virtual void ModifyMesh(VertexHelper _1)
+	public virtual void ModifyMesh(VertexHelper p1)
 	{
-		ModifyMesh(_1, graphic);
+		ModifyMesh(p1, graphic);
 	}
 
-	public virtual void ModifyMesh(VertexHelper _1, Graphic _1)
+	public virtual void ModifyMesh(VertexHelper p1, Graphic p2)
 	{
 	}
 

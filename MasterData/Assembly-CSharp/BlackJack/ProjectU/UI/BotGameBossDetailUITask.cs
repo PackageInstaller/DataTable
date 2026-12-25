@@ -34,11 +34,11 @@ public class BotGameBossDetailUITask : UITask
 
 	public static BotGameBossDetailUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom("BotGameBossDetailUITask");
-		return UIManager.Instance.StartUITask(uIIntentCustom) as BotGameBossDetailUITask;
+		UIIntentCustom p = new UIIntentCustom("BotGameBossDetailUITask");
+		return UIManager.Instance.StartUITask(p) as BotGameBossDetailUITask;
 	}
 
-	public BotGameBossDetailUITask(string _1)
+	public BotGameBossDetailUITask(string p1)
 		: base("BotGameBossDetailUITask")
 	{
 	}
@@ -63,14 +63,14 @@ public class BotGameBossDetailUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView();
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

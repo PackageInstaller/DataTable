@@ -27,19 +27,19 @@ public class XiYouRelicTipUIController : UIControllerBase
 		m_infoCtrl = GameObjectUtility.AddControllerToGameObject<XiYouRelicTipInfoUIController>(m_itemRoot);
 	}
 
-	public void UpdateInstance(XiyouRelicInfo _1, List<XiyouRelicInfo> _1)
+	public void UpdateInstance(XiyouRelicInfo p1, List<XiyouRelicInfo> p2)
 	{
-		m_infoCtrl.UpdateInstance(_1, _1);
+		m_infoCtrl.UpdateInstance(p1, p2);
 	}
 
-	public void UpdateConfig(int _1, List<XiyouRelicInfo> _1)
+	public void UpdateConfig(int p1, List<XiyouRelicInfo> p2)
 	{
-		m_infoCtrl.UpdateConfig(_1, _1);
+		m_infoCtrl.UpdateConfig(p1, p2);
 	}
 
-	public void UpdatePos(GameObject _1)
+	public void UpdatePos(GameObject p1)
 	{
-		Vector3 position = _1.transform.position;
+		Vector3 position = p1.transform.position;
 		m_itemRoot.gameObject.transform.position = position;
 		RectTransform rectTransform = gameObject.transform as RectTransform;
 		RectTransform rectTransform2 = m_itemRoot.gameObject.transform as RectTransform;
@@ -53,9 +53,9 @@ public class XiYouRelicTipUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
 	private RectTransform GetBgTramsform()

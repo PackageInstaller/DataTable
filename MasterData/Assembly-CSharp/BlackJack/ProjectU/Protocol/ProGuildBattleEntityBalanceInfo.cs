@@ -112,15 +112,15 @@ public sealed class ProGuildBattleEntityBalanceInfo : IMessage<ProGuildBattleEnt
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleEntityBalanceInfo(ProGuildBattleEntityBalanceInfo _1)
+	public ProGuildBattleEntityBalanceInfo(ProGuildBattleEntityBalanceInfo p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		LastSeasonRank_ = _1.LastSeasonRank_;
-		LastSeasonGradeScore_ = _1.LastSeasonGradeScore_;
-		GetRewardState_ = _1.GetRewardState_;
-		GradeProtectUseTimes_ = _1.GradeProtectUseTimes_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		LastSeasonRank_ = p1.LastSeasonRank_;
+		LastSeasonGradeScore_ = p1.LastSeasonGradeScore_;
+		GetRewardState_ = p1.GetRewardState_;
+		GradeProtectUseTimes_ = p1.GradeProtectUseTimes_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProGuildBattleEntityBalanceInfo : IMessage<ProGuildBattleEnt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleEntityBalanceInfo);
+		return Equals(p1 as ProGuildBattleEntityBalanceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleEntityBalanceInfo _1)
+	public bool Equals(ProGuildBattleEntityBalanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (LastSeasonRank != _1.LastSeasonRank)
+		if (LastSeasonRank != p1.LastSeasonRank)
 		{
 			return false;
 		}
-		if (LastSeasonGradeScore != _1.LastSeasonGradeScore)
+		if (LastSeasonGradeScore != p1.LastSeasonGradeScore)
 		{
 			return false;
 		}
-		if (GetRewardState != _1.GetRewardState)
+		if (GetRewardState != p1.GetRewardState)
 		{
 			return false;
 		}
-		if (GradeProtectUseTimes != _1.GradeProtectUseTimes)
+		if (GradeProtectUseTimes != p1.GradeProtectUseTimes)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProGuildBattleEntityBalanceInfo : IMessage<ProGuildBattleEnt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Version);
 		}
 		if (LastSeasonRank != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LastSeasonRank);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LastSeasonRank);
 		}
 		if (LastSeasonGradeScore != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LastSeasonGradeScore);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LastSeasonGradeScore);
 		}
 		if (GetRewardState != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(GetRewardState);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(GetRewardState);
 		}
 		if (GradeProtectUseTimes != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(GradeProtectUseTimes);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(GradeProtectUseTimes);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ProGuildBattleEntityBalanceInfo : IMessage<ProGuildBattleEnt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleEntityBalanceInfo _1)
+	public void MergeFrom(ProGuildBattleEntityBalanceInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.LastSeasonRank != 0)
+			if (p1.LastSeasonRank != 0)
 			{
-				LastSeasonRank = _1.LastSeasonRank;
+				LastSeasonRank = p1.LastSeasonRank;
 			}
-			if (_1.LastSeasonGradeScore != 0)
+			if (p1.LastSeasonGradeScore != 0)
 			{
-				LastSeasonGradeScore = _1.LastSeasonGradeScore;
+				LastSeasonGradeScore = p1.LastSeasonGradeScore;
 			}
-			if (_1.GetRewardState != 0)
+			if (p1.GetRewardState != 0)
 			{
-				GetRewardState = _1.GetRewardState;
+				GetRewardState = p1.GetRewardState;
 			}
-			if (_1.GradeProtectUseTimes != 0)
+			if (p1.GradeProtectUseTimes != 0)
 			{
-				GradeProtectUseTimes = _1.GradeProtectUseTimes;
+				GradeProtectUseTimes = p1.GradeProtectUseTimes;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 16u:
-				LastSeasonRank = _1.ReadInt32();
+				LastSeasonRank = p1.ReadInt32();
 				break;
 			case 24u:
-				LastSeasonGradeScore = _1.ReadInt32();
+				LastSeasonGradeScore = p1.ReadInt32();
 				break;
 			case 32u:
-				GetRewardState = _1.ReadInt32();
+				GetRewardState = p1.ReadInt32();
 				break;
 			case 40u:
-				GradeProtectUseTimes = _1.ReadInt32();
+				GradeProtectUseTimes = p1.ReadInt32();
 				break;
 			}
 		}

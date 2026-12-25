@@ -10,336 +10,336 @@ namespace BlackJack.ProjectU.Common;
 
 public class StaticActorCompDivineWeapon : StaticActorCompBase, IStaticActorCompDivineWeapon, ICommonActorComp, IStaticActorDivineWeapon
 {
-	private readonly IStaticActorDivineWeaponDataContainer _0024gzA;
+	private readonly IStaticActorDivineWeaponDataContainer _0024DZA;
 
-	private ConfigDataDivineWeaponInfo _0024GzA;
+	private ConfigDataDivineWeaponInfo _0024eZA;
 
-	private ICommonActorCompBasic _0024hzA;
+	private ICommonActorCompBasic _0024EZA;
 
-	private IStaticActorCompAchievement _0024HzA;
+	private IStaticActorCompAchievement _0024fZA;
 
-	private IStaticActorCompWeapon _0024izA;
+	private IStaticActorCompWeapon _0024FZA;
 
-	private ICommonActorCompWeapon _0024IzA;
+	private ICommonActorCompWeapon _0024gZA;
 
-	private ICommonActorCompDivineWeapon _0024jzA;
+	private ICommonActorCompDivineWeapon _0024GZA;
 
-	private IStaticActorCompEventDispatcher _0024JzA;
+	private IStaticActorCompEventDispatcher _0024hZA;
 
-	private ICommonActorCompStarCrystal _0024kzA;
+	private ICommonActorCompStarCrystal _0024HZA;
 
 	[CompilerGenerated]
-	private Action<int, int, int> _0024KzA;
+	private Action<int, int, int> _0024iZA;
 
 	public event Action<int, int, int> EventOnDivineWeaponSkillLevelChange
 	{
 		[CompilerGenerated]
 		add
 		{
-			Action<int, int, int> action = _0024KzA;
+			Action<int, int, int> action = _0024iZA;
 			Action<int, int, int> action2;
 			do
 			{
 				action2 = action;
 				Action<int, int, int> value2 = (Action<int, int, int>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024KzA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024iZA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int, int, int> action = _0024KzA;
+			Action<int, int, int> action = _0024iZA;
 			Action<int, int, int> action2;
 			do
 			{
 				action2 = action;
 				Action<int, int, int> value2 = (Action<int, int, int>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024KzA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024iZA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 	}
 
-	public StaticActorCompDivineWeapon(IStaticActorCompOwner _1, IStaticActorDivineWeaponDataContainer _1)
-		: base(_1)
+	public StaticActorCompDivineWeapon(IStaticActorCompOwner p1, IStaticActorDivineWeaponDataContainer p2)
+		: base(p1)
 	{
-		_0024gzA = _1;
+		_0024DZA = p2;
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		_0024hzA = m_owner._0024SGd();
-		_0024HzA = m_owner._0024pNd();
-		_0024izA = m_owner._0024SNd();
-		_0024IzA = m_owner._0024sGd();
-		_0024jzA = m_owner._0024gfC();
-		_0024JzA = m_owner._0024QNd();
-		_0024kzA = m_owner._0024ofC();
-		_0024GzA = _0024gzA._0024xMd().Config;
+		_0024EZA = m_owner._0024UHd();
+		_0024fZA = m_owner._0024rOd();
+		_0024FZA = m_owner._0024UOd();
+		_0024gZA = m_owner._0024uHd();
+		_0024GZA = m_owner._0024BgC();
+		_0024hZA = m_owner._0024SOd();
+		_0024HZA = m_owner._0024JgC();
+		_0024eZA = _0024DZA._0024zNd().Config;
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
-		if (!_0024Rld())
+		if (!_0024Tmd())
 		{
-			_0024JzA._0024QLd((int num) =>
+			_0024hZA._0024SMd((int num) =>
 			{
 				// Found self-referencing delegate construction. Abort transformation to avoid stack overflow.
-				if (_0024WQb())
+				if (_0024eRb())
 				{
-					_0024xQb();
-					_0024JzA._0024rLd(_0024zQb);
-					_0024Wrb("StaticActorCompDivineWeapon.OnWeaponEnhance DivineWeapon Unlock. charId:{0} divineWeaponId:{1} weaponEnhanceLevel:{2} userId:{3}", _0024hzA._0024MIC(), _0024GzA.ID, num, m_env._0024mNd());
+					_0024ERb();
+					_0024hZA._0024tMd(_0024GRb);
+					_0024esb("StaticActorCompDivineWeapon.OnWeaponEnhance DivineWeapon Unlock. charId:{0} divineWeaponId:{1} weaponEnhanceLevel:{2} userId:{3}", _0024EZA._0024IJC(), _0024eZA.ID, num, m_env._0024oOd());
 				}
 			});
 		}
-		if (_0024wld() && !_0024xld())
+		if (_0024ymd() && !_0024zmd())
 		{
-			_0024JzA._0024NLd((int num, int num2) =>
+			_0024hZA._0024PMd((int num, int num2) =>
 			{
-				if (_0024wld() && num == _0024hzA._0024MIC())
+				if (_0024ymd() && num == _0024EZA._0024IJC())
 				{
-					RepeatedField<int> achievements = _0024GzA.Achievements;
+					RepeatedField<int> achievements = _0024eZA.Achievements;
 					for (int i = 0; i < achievements.Count; i++)
 					{
 						if (achievements.get_Item(i) == num2)
 						{
 							if (ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(num2).DropReward == 0)
 							{
-								_0024yQb(num2);
+								_0024FRb(num2);
 							}
 							break;
 						}
 					}
 				}
 			});
-			_0024JzA._0024OLd((int num, int num2) =>
+			_0024hZA._0024QMd((int num, int p3) =>
 			{
-				if (_0024wld() && num == _0024hzA._0024MIC())
+				if (_0024ymd() && num == _0024EZA._0024IJC())
 				{
-					_0024yQb(num2);
+					_0024FRb(p3);
 				}
 			});
 		}
-		_0024JzA._0024RLd((int num, int num2, int num3) =>
+		_0024hZA._0024TMd((int num, int num2, int num3) =>
 		{
-			if (_0024Rld() && num == _0024hzA._0024MIC())
+			if (_0024Tmd() && num == _0024EZA._0024IJC())
 			{
-				int _3 = 0;
-				int _4 = 0;
-				if (_0024YQb(out _3, out _4))
+				int p3 = 0;
+				int p4 = 0;
+				if (_0024gRb(out p3, out p4))
 				{
-					_0024gzA._0024WMd(DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill, 0, _4);
-					_0024jzA._0024EoC();
-					_0024brb(_3, _4);
+					_0024DZA._0024YNd(DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill, 0, p4);
+					_0024GZA._0024dpC();
+					_0024IRb(p3, p4);
 				}
 			}
 		});
-		_0024wQb();
-		int  = 0;
-		int _2 = 0;
-		if (_0024YQb(out , out _2))
+		_0024DRb();
+		int p = 0;
+		int p2 = 0;
+		if (_0024gRb(out p, out p2))
 		{
-			_0024gzA._0024WMd(DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill, 0, _2);
+			_0024DZA._0024YNd(DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill, 0, p2);
 		}
 		return true;
 	}
 
-	protected void _0024wQb()
+	protected void _0024DRb()
 	{
-		if (!_0024wld() || !_0024Rld() || _0024xld())
+		if (!_0024ymd() || !_0024Tmd() || _0024zmd())
 		{
 			return;
 		}
-		RepeatedField<int> achievements = _0024GzA.Achievements;
+		RepeatedField<int> achievements = _0024eZA.Achievements;
 		for (int i = 0; i < achievements.Count; i++)
 		{
-			if (_0024HzA._0024kKd(achievements.get_Item(i)) == null)
+			if (_0024fZA._0024mLd(achievements.get_Item(i)) == null)
 			{
-				_0024HzA._0024MKd(achievements.get_Item(i));
+				_0024fZA._0024OLd(achievements.get_Item(i));
 				break;
 			}
-			if (!_0024Xld(achievements.get_Item(i)))
+			if (!_0024Zmd(achievements.get_Item(i)))
 			{
 				break;
 			}
 		}
 	}
 
-	public ConfigDataDivineWeaponInfo _0024uld()
+	public ConfigDataDivineWeaponInfo _0024wmd()
 	{
-		return _0024GzA;
+		return _0024eZA;
 	}
 
-	public bool _0024Rld()
+	public bool _0024Tmd()
 	{
-		return _0024WQb();
+		return _0024eRb();
 	}
 
-	public bool _0024sld(DivineWeaponEnhanceGroupType _1, int _1, out int _1, bool _1 = true)
+	public bool _0024umd(DivineWeaponEnhanceGroupType p1, int p2, out int p3, bool p4 = true)
 	{
-		_1 = 0;
-		if (!_0024Rld())
+		p3 = 0;
+		if (!_0024Tmd())
 		{
-			_1 = 10300;
+			p3 = 10300;
 			return false;
 		}
-		if (!_0024xld())
+		if (!_0024zmd())
 		{
-			_1 = 10301;
+			p3 = 10301;
 			return false;
 		}
-		if (_0024IzA._0024RiC() < _0024GzA.WeaponGrade)
+		if (_0024gZA._0024NjC() < _0024eZA.WeaponGrade)
 		{
-			_1 = 10306;
+			p3 = 10306;
 			return false;
 		}
-		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = _0024gzA._0024XMd(_1, _1);
+		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = _0024DZA._0024ZNd(p1, p2);
 		if (characterDivineWeaponEnhanceUnitInfo == null)
 		{
-			_1 = 10304;
+			p3 = 10304;
 			return false;
 		}
-		if (_1 && !_0024Vld(characterDivineWeaponEnhanceUnitInfo))
+		if (p4 && !_0024Xmd(characterDivineWeaponEnhanceUnitInfo))
 		{
-			_1 = 10302;
+			p3 = 10302;
 			return false;
 		}
-		if (_0024Wld(characterDivineWeaponEnhanceUnitInfo))
+		if (_0024Ymd(characterDivineWeaponEnhanceUnitInfo))
 		{
-			_1 = 10303;
+			p3 = 10303;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024Sld(DivineWeaponEnhanceGroupType _1, int _1, out int _1)
+	public bool _0024Umd(DivineWeaponEnhanceGroupType p1, int p2, out int p3)
 	{
-		if (!_0024sld(_1, _1, out _1))
+		if (!_0024umd(p1, p2, out p3))
 		{
 			return false;
 		}
-		_0024gzA._0024VMd(_1, _1);
-		int _2 = 0;
-		int _3 = 0;
-		if (_0024YQb(out _2, out _3))
+		_0024DZA._0024XNd(p1, p2);
+		int p4 = 0;
+		int p5 = 0;
+		if (_0024gRb(out p4, out p5))
 		{
-			_0024gzA._0024WMd(DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill, 0, _3);
+			_0024DZA._0024YNd(DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill, 0, p5);
 		}
-		_0024jzA._0024CoC(_0024gzA._0024XMd(_1, _1));
-		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.DivineWeaponEnhance, _0024hzA._0024MIC(), (int)_1, _1);
-		m_env._0024FNd(gameEventDefault);
-		if (_1 == DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill)
+		_0024GZA._0024bpC(_0024DZA._0024ZNd(p1, p2));
+		GameEventDefault p6 = new GameEventDefault(GameEventIdDefine.DivineWeaponEnhance, _0024EZA._0024IJC(), (int)p1, p2);
+		m_env._0024HOd(p6);
+		if (p1 == DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill)
 		{
-			_0024brb(0, _0024gzA._0024eRC());
+			_0024IRb(0, _0024DZA._0024CSC());
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public void _0024tld(int _1, int _1)
+	public void _0024vmd(int p1, int p2)
 	{
-		_0024gzA._0024wMd(_1, _1);
-		int _2 = 0;
-		int _3 = 0;
-		if (_0024YQb(out _2, out _3))
+		_0024DZA._0024yNd(p1, p2);
+		int p3 = 0;
+		int p4 = 0;
+		if (_0024gRb(out p3, out p4))
 		{
-			_0024gzA._0024WMd(DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill, 0, _3);
+			_0024DZA._0024YNd(DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill, 0, p4);
 		}
-		_0024gzA._0024zMd(_1, out var _4, out var _5);
-		_0024jzA._0024CoC(_0024gzA._0024XMd(_5, _4));
-		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.DivineWeaponEnhance, _0024hzA._0024MIC(), (int)_5, _4);
-		m_env._0024FNd(gameEventDefault);
-		if (_5 == DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill)
+		_0024DZA._0024bod(p1, out var p5, out var p6);
+		_0024GZA._0024bpC(_0024DZA._0024ZNd(p6, p5));
+		GameEventDefault p7 = new GameEventDefault(GameEventIdDefine.DivineWeaponEnhance, _0024EZA._0024IJC(), (int)p6, p5);
+		m_env._0024HOd(p7);
+		if (p6 == DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill)
 		{
-			_0024brb(0, _0024gzA._0024eRC());
+			_0024IRb(0, _0024DZA._0024CSC());
 		}
 	}
 
-	public CharacterDivineWeaponEnhanceUnitInfo _0024Tld(int _1)
+	public CharacterDivineWeaponEnhanceUnitInfo _0024Vmd(int p1)
 	{
-		return _0024gzA._0024yMd(_1);
+		return _0024DZA._0024aod(p1);
 	}
 
-	public ConfigDataDivineWeaponEnhanceUnitLevelInfo _0024Uld(DivineWeaponEnhanceGroupType _1, int _1)
+	public ConfigDataDivineWeaponEnhanceUnitLevelInfo _0024Wmd(DivineWeaponEnhanceGroupType p1, int p2)
 	{
-		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = _0024gzA._0024XMd(_1, _1);
+		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = _0024DZA._0024ZNd(p1, p2);
 		if (characterDivineWeaponEnhanceUnitInfo == null)
 		{
 			return null;
 		}
-		if (_0024Wld(characterDivineWeaponEnhanceUnitInfo))
+		if (_0024Ymd(characterDivineWeaponEnhanceUnitInfo))
 		{
 			return null;
 		}
 		return characterDivineWeaponEnhanceUnitInfo.GetLevelConf(characterDivineWeaponEnhanceUnitInfo.Level + 1);
 	}
 
-	public bool _0024vld(int _1, out int _1)
+	public bool _0024xmd(int p1, out int p2)
 	{
-		_1 = 0;
-		if (!_0024Rld())
+		p2 = 0;
+		if (!_0024Tmd())
 		{
-			_1 = 10300;
+			p2 = 10300;
 			return false;
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(p1) == null)
 		{
-			_1 = 4405;
+			p2 = 4405;
 			return false;
 		}
-		if (!_0024XQb(_1))
+		if (!_0024fRb(p1))
 		{
-			_1 = 10309;
+			p2 = 10309;
 			return false;
 		}
-		for (int i = 0; i < _0024GzA.Achievements.Count; i++)
+		for (int i = 0; i < _0024eZA.Achievements.Count; i++)
 		{
-			int num = _0024GzA.Achievements.get_Item(i);
-			ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = _0024HzA._0024kKd(num);
+			int num = _0024eZA.Achievements.get_Item(i);
+			ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = _0024fZA._0024mLd(num);
 			if (iLBStaticActorProcessingAchievement == null)
 			{
-				_1 = 10308;
+				p2 = 10308;
 				return false;
 			}
-			if (num == _1)
+			if (num == p1)
 			{
-				if (iLBStaticActorProcessingAchievement._0024EKd())
+				if (iLBStaticActorProcessingAchievement._0024GLd())
 				{
-					_1 = 10307;
+					p2 = 10307;
 					return false;
 				}
 				return true;
 			}
-			if (!_0024Xld(num))
+			if (!_0024Zmd(num))
 			{
-				_1 = 10308;
+				p2 = 10308;
 				return false;
 			}
 		}
-		_1 = int.MinValue;
+		p2 = int.MinValue;
 		return false;
 	}
 
-	public bool _0024Vld(CharacterDivineWeaponEnhanceUnitInfo _1)
+	public bool _0024Xmd(CharacterDivineWeaponEnhanceUnitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		foreach (DivineWeaponEnhanceUnitUnlockCond unlockCondition in _1.Config.UnlockConditions)
+		foreach (DivineWeaponEnhanceUnitUnlockCond unlockCondition in p1.Config.UnlockConditions)
 		{
-			CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = _0024gzA._0024yMd(unlockCondition.UnitId);
+			CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = _0024DZA._0024aod(unlockCondition.UnitId);
 			if (characterDivineWeaponEnhanceUnitInfo == null || characterDivineWeaponEnhanceUnitInfo.Level < unlockCondition.Level)
 			{
 				return false;
@@ -348,17 +348,17 @@ public class StaticActorCompDivineWeapon : StaticActorCompBase, IStaticActorComp
 		return true;
 	}
 
-	public Dictionary<int, bool> _0024bLd()
+	public Dictionary<int, bool> _0024dMd()
 	{
 		Dictionary<int, bool> dictionary = new Dictionary<int, bool>();
-		foreach (KeyValuePair<DivineWeaponEnhanceGroupType, List<ConfigDataDivineWeaponEnhanceUnitInfo>> item in _0024GzA.EnhanceGroupInfoDic)
+		foreach (KeyValuePair<DivineWeaponEnhanceGroupType, List<ConfigDataDivineWeaponEnhanceUnitInfo>> item in _0024eZA.EnhanceGroupInfoDic)
 		{
 			for (int i = 0; i < item.Value.Count; i++)
 			{
 				ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = item.Value.get_Item(i);
 				if (configDataDivineWeaponEnhanceUnitInfo.UnitType == DivineWeaponEnhanceUnitType.DivineWeaponEnhanceUnitType_StarCrystalUnit)
 				{
-					CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = _0024gzA._0024XMd(item.Key, i);
+					CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = _0024DZA._0024ZNd(item.Key, i);
 					dictionary.set_Item(configDataDivineWeaponEnhanceUnitInfo.ID, characterDivineWeaponEnhanceUnitInfo != null && characterDivineWeaponEnhanceUnitInfo.Level > 0);
 				}
 			}
@@ -366,20 +366,20 @@ public class StaticActorCompDivineWeapon : StaticActorCompBase, IStaticActorComp
 		return dictionary;
 	}
 
-	public bool _0024wld()
+	public bool _0024ymd()
 	{
-		if (_0024GzA == null || !_0024gzA._0024xMd().HaveDivineWeapon())
+		if (_0024eZA == null || !_0024DZA._0024zNd().HaveDivineWeapon())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024xld()
+	public bool _0024zmd()
 	{
-		for (int i = 0; i < _0024GzA.Achievements.Count; i++)
+		for (int i = 0; i < _0024eZA.Achievements.Count; i++)
 		{
-			if (!_0024Xld(_0024GzA.Achievements.get_Item(i)))
+			if (!_0024Zmd(_0024eZA.Achievements.get_Item(i)))
 			{
 				return false;
 			}
@@ -387,32 +387,32 @@ public class StaticActorCompDivineWeapon : StaticActorCompBase, IStaticActorComp
 		return true;
 	}
 
-	public bool _0024Xld(int _1)
+	public bool _0024Zmd(int p1)
 	{
-		if (!_0024XQb(_1))
+		if (!_0024fRb(p1))
 		{
 			return false;
 		}
-		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = _0024HzA._0024kKd(_1);
-		if (iLBStaticActorProcessingAchievement == null || !iLBStaticActorProcessingAchievement._0024EKd())
+		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = _0024fZA._0024mLd(p1);
+		if (iLBStaticActorProcessingAchievement == null || !iLBStaticActorProcessingAchievement._0024GLd())
 		{
 			return false;
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(_1).DropReward != 0 && !iLBStaticActorProcessingAchievement._0024fKd())
+		if (ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(p1).DropReward != 0 && !iLBStaticActorProcessingAchievement._0024hLd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public CharacterDivineWeaponInfo _0024yld()
+	public CharacterDivineWeaponInfo _0024aMd()
 	{
-		return _0024gzA._0024xMd();
+		return _0024DZA._0024zNd();
 	}
 
-	public bool _0024Yld(DivineWeaponEnhanceGroupType _1, int _1)
+	public bool _0024AMd(DivineWeaponEnhanceGroupType p1, int p2)
 	{
-		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = _0024gzA._0024XMd(_1, _1);
+		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = _0024DZA._0024ZNd(p1, p2);
 		if (characterDivineWeaponEnhanceUnitInfo == null)
 		{
 			return false;
@@ -420,257 +420,257 @@ public class StaticActorCompDivineWeapon : StaticActorCompBase, IStaticActorComp
 		return characterDivineWeaponEnhanceUnitInfo.Level > 0;
 	}
 
-	public bool _0024zld()
+	public bool _0024bMd()
 	{
-		int  = 0;
-		int _2 = 0;
-		if (_0024YQb(out , out _2))
+		int p = 0;
+		int p2 = 0;
+		if (_0024gRb(out p, out p2))
 		{
-			_0024gzA._0024WMd(DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill, 0, _2);
+			_0024DZA._0024YNd(DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill, 0, p2);
 			return true;
 		}
 		return false;
 	}
 
-	public bool _0024Wld(CharacterDivineWeaponEnhanceUnitInfo _1)
+	public bool _0024Ymd(CharacterDivineWeaponEnhanceUnitInfo p1)
 	{
-		if (_1.Config.GroupType == DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill)
+		if (p1.Config.GroupType == DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill)
 		{
-			return _1.Level > 0;
+			return p1.Level > 0;
 		}
-		return _1.GetLevelConf(_1.Level + 1) == null;
+		return p1.GetLevelConf(p1.Level + 1) == null;
 	}
 
-	protected bool _0024WQb()
+	protected bool _0024eRb()
 	{
-		if (!_0024wld())
+		if (!_0024ymd())
 		{
 			return false;
 		}
-		if (_0024izA._0024HMd().EnhanceLevel < _0024GzA.UnlockWeaponEnhanceLevel)
+		if (_0024FZA._0024JNd().EnhanceLevel < _0024eZA.UnlockWeaponEnhanceLevel)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024xQb()
+	protected void _0024ERb()
 	{
-		if (_0024GzA.Achievements.Count > 0)
+		if (_0024eZA.Achievements.Count > 0)
 		{
-			_0024HzA._0024MKd(_0024GzA.Achievements.get_Item(0));
+			_0024fZA._0024OLd(_0024eZA.Achievements.get_Item(0));
 		}
 	}
 
-	protected bool _0024XQb(int _1)
+	protected bool _0024fRb(int p1)
 	{
-		if (!_0024wld())
+		if (!_0024ymd())
 		{
 			return false;
 		}
-		return _0024GzA.Achievements.Contains(_1);
+		return _0024eZA.Achievements.Contains(p1);
 	}
 
-	protected void _0024yQb(int _1)
+	protected void _0024FRb(int p1)
 	{
-		if (!_0024wld())
+		if (!_0024ymd())
 		{
 			return;
 		}
-		RepeatedField<int> achievements = _0024GzA.Achievements;
+		RepeatedField<int> achievements = _0024eZA.Achievements;
 		for (int i = 0; i < achievements.Count; i++)
 		{
-			if (achievements.get_Item(i) != _1)
+			if (achievements.get_Item(i) != p1)
 			{
 				continue;
 			}
 			if (i >= achievements.Count - 1)
 			{
-				_0024JzA._0024oLd((int num, int num2) =>
+				_0024hZA._0024qMd((int num, int num2) =>
 				{
-					if (_0024wld() && num == _0024hzA._0024MIC())
+					if (_0024ymd() && num == _0024EZA._0024IJC())
 					{
-						RepeatedField<int> achievements2 = _0024GzA.Achievements;
+						RepeatedField<int> achievements2 = _0024eZA.Achievements;
 						for (int j = 0; j < achievements2.Count; j++)
 						{
 							if (achievements2.get_Item(j) == num2)
 							{
 								if (ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(num2).DropReward == 0)
 								{
-									_0024yQb(num2);
+									_0024FRb(num2);
 								}
 								break;
 							}
 						}
 					}
 				});
-				_0024JzA._0024pLd((int num, int num2) =>
+				_0024hZA._0024rMd((int num, int p2) =>
 				{
-					if (_0024wld() && num == _0024hzA._0024MIC())
+					if (_0024ymd() && num == _0024EZA._0024IJC())
 					{
-						_0024yQb(num2);
+						_0024FRb(p2);
 					}
 				});
-				_0024Wrb("StaticActorCompDivineWeapon achievement allComplete. charId:{0} achId:{1} userId:{2}", _0024hzA._0024MIC(), _1, m_env._0024mNd());
+				_0024esb("StaticActorCompDivineWeapon achievement allComplete. charId:{0} achId:{1} userId:{2}", _0024EZA._0024IJC(), p1, m_env._0024oOd());
 			}
 			else
 			{
-				_0024HzA._0024MKd(achievements.get_Item(i + 1));
+				_0024fZA._0024OLd(achievements.get_Item(i + 1));
 			}
 			break;
 		}
 	}
 
-	protected bool _0024YQb(out int _1, out int _1)
+	protected bool _0024gRb(out int p1, out int p2)
 	{
-		_1 = _0024gzA._0024eRC();
-		_1 = 0;
-		if (!_0024Rld())
+		p1 = _0024DZA._0024CSC();
+		p2 = 0;
+		if (!_0024Tmd())
 		{
 			return false;
 		}
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return false;
 		}
-		_1 = 1;
-		int num = _0024kzA._0024EOC();
+		p2 = 1;
+		int num = _0024HZA._0024dPC();
 		foreach (KeyValuePair<int, ConfigDataDivineWeaponSkillLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataDivineWeaponSkillLevelInfo())
 		{
 			if (num >= item.Value.NeedStarCrystalLevelSum)
 			{
-				_1 = Math.Max(_1, item.Key);
+				p2 = Math.Max(p2, item.Key);
 			}
 		}
-		return _1 != _1;
+		return p1 != p2;
 	}
 
-	protected void _0024zQb(int _1)
+	protected void _0024GRb(int p1)
 	{
 		// Found self-referencing delegate construction. Abort transformation to avoid stack overflow.
-		if (_0024WQb())
+		if (_0024eRb())
 		{
-			_0024xQb();
-			_0024JzA._0024rLd(_0024zQb);
-			_0024Wrb("StaticActorCompDivineWeapon.OnWeaponEnhance DivineWeapon Unlock. charId:{0} divineWeaponId:{1} weaponEnhanceLevel:{2} userId:{3}", _0024hzA._0024MIC(), _0024GzA.ID, _1, m_env._0024mNd());
+			_0024ERb();
+			_0024hZA._0024tMd(_0024GRb);
+			_0024esb("StaticActorCompDivineWeapon.OnWeaponEnhance DivineWeapon Unlock. charId:{0} divineWeaponId:{1} weaponEnhanceLevel:{2} userId:{3}", _0024EZA._0024IJC(), _0024eZA.ID, p1, m_env._0024oOd());
 		}
 	}
 
-	protected void _0024ZQb(int _1, int _1)
+	protected void _0024hRb(int p1, int p2)
 	{
-		if (!_0024wld() || _1 != _0024hzA._0024MIC())
+		if (!_0024ymd() || p1 != _0024EZA._0024IJC())
 		{
 			return;
 		}
-		RepeatedField<int> achievements = _0024GzA.Achievements;
+		RepeatedField<int> achievements = _0024eZA.Achievements;
 		for (int i = 0; i < achievements.Count; i++)
 		{
-			if (achievements.get_Item(i) == _1)
+			if (achievements.get_Item(i) == p2)
 			{
-				if (ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(_1).DropReward == 0)
+				if (ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(p2).DropReward == 0)
 				{
-					_0024yQb(_1);
+					_0024FRb(p2);
 				}
 				break;
 			}
 		}
 	}
 
-	protected void _0024arb(int _1, int _1)
+	protected void _0024HRb(int p1, int p2)
 	{
-		if (_0024wld() && _1 == _0024hzA._0024MIC())
+		if (_0024ymd() && p1 == _0024EZA._0024IJC())
 		{
-			_0024yQb(_1);
+			_0024FRb(p2);
 		}
 	}
 
-	protected void _0024Arb(int _1, int _1, int _1)
+	protected void _0024iRb(int p1, int p2, int p3)
 	{
-		if (_0024Rld() && _1 == _0024hzA._0024MIC())
+		if (_0024Tmd() && p1 == _0024EZA._0024IJC())
 		{
-			int _2 = 0;
-			int _3 = 0;
-			if (_0024YQb(out _2, out _3))
+			int p4 = 0;
+			int p5 = 0;
+			if (_0024gRb(out p4, out p5))
 			{
-				_0024gzA._0024WMd(DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill, 0, _3);
-				_0024jzA._0024EoC();
-				_0024brb(_2, _3);
+				_0024DZA._0024YNd(DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill, 0, p5);
+				_0024GZA._0024dpC();
+				_0024IRb(p4, p5);
 			}
 		}
 	}
 
-	protected void _0024brb(int _1, int _1)
+	protected void _0024IRb(int p1, int p2)
 	{
-		if (_0024KzA != null)
+		if (_0024iZA != null)
 		{
-			_0024KzA(_0024hzA._0024MIC(), _1, _1);
+			_0024iZA(_0024EZA._0024IJC(), p1, p2);
 		}
 	}
 
-	public void _0024Zld(DivineWeaponEnhanceGroupType _1, int _1, int _1)
+	public void _0024BMd(DivineWeaponEnhanceGroupType p1, int p2, int p3)
 	{
-		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = _0024gzA._0024XMd(_1, _1);
+		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = _0024DZA._0024ZNd(p1, p2);
 		if (characterDivineWeaponEnhanceUnitInfo != null)
 		{
-			_1 = Math.Max(0, _1);
-			_1 = Math.Min(_1, characterDivineWeaponEnhanceUnitInfo.Config.UnitLevelInfos.Count);
-			if (_1 == DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill)
+			p3 = Math.Max(0, p3);
+			p3 = Math.Min(p3, characterDivineWeaponEnhanceUnitInfo.Config.UnitLevelInfos.Count);
+			if (p1 == DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Skill)
 			{
-				_1 = 1;
+				p3 = 1;
 			}
-			_0024gzA._0024WMd(_1, _1, _1);
-			_0024jzA._0024CoC(characterDivineWeaponEnhanceUnitInfo);
+			_0024DZA._0024YNd(p1, p2, p3);
+			_0024GZA._0024bpC(characterDivineWeaponEnhanceUnitInfo);
 		}
 	}
 
-	public void _0024aLd()
+	public void _0024cMd()
 	{
-		_0024gzA._0024YMd();
-		foreach (KeyValuePair<DivineWeaponEnhanceGroupType, List<CharacterDivineWeaponEnhanceUnitInfo>> item in _0024gzA._0024xMd().GroupTypeUnitInfosDict)
+		_0024DZA._0024Aod();
+		foreach (KeyValuePair<DivineWeaponEnhanceGroupType, List<CharacterDivineWeaponEnhanceUnitInfo>> item in _0024DZA._0024zNd().GroupTypeUnitInfosDict)
 		{
 			for (int i = 0; i < item.Value.Count; i++)
 			{
-				_0024jzA._0024CoC(item.Value.get_Item(i));
+				_0024GZA._0024bpC(item.Value.get_Item(i));
 			}
 		}
 	}
 
-	public void _0024ALd(int _1)
+	public void _0024CMd(int p1)
 	{
-		if (!_0024wld())
+		if (!_0024ymd())
 		{
 			return;
 		}
-		int weaponGrade = _0024GzA.WeaponGrade;
-		while (_0024izA._0024HMd().Grade < weaponGrade)
+		int weaponGrade = _0024eZA.WeaponGrade;
+		while (_0024FZA._0024JNd().Grade < weaponGrade)
 		{
-			_0024izA._0024dMd();
+			_0024FZA._0024fNd();
 		}
-		int _2 = 0;
-		int _3 = 0;
-		if (_0024IzA._0024QiC() < ConfigDataWeaponEnhanceInfo.WeaponEnhanceMaxLv)
+		int p2 = 0;
+		int p3 = 0;
+		if (_0024gZA._0024MjC() < ConfigDataWeaponEnhanceInfo.WeaponEnhanceMaxLv)
 		{
-			_0024izA._0024bMd(ConfigDataWeaponEnhanceInfo.WeaponEnhanceMaxLv, ref _2, out _3);
+			_0024FZA._0024dNd(ConfigDataWeaponEnhanceInfo.WeaponEnhanceMaxLv, ref p2, out p3);
 		}
-		foreach (int achievement in _0024GzA.Achievements)
+		foreach (int achievement in _0024eZA.Achievements)
 		{
-			_0024HzA._0024MKd(achievement);
-			if (!_0024Xld(achievement))
+			_0024fZA._0024OLd(achievement);
+			if (!_0024Zmd(achievement))
 			{
-				_0024HzA._0024lKd(achievement);
-				_0024HzA._0024qKd(achievement);
+				_0024fZA._0024nLd(achievement);
+				_0024fZA._0024sLd(achievement);
 			}
 		}
-		_0024aLd();
-		if (_1 == 0)
+		_0024cMd();
+		if (p1 == 0)
 		{
 			return;
 		}
-		foreach (KeyValuePair<DivineWeaponEnhanceGroupType, List<CharacterDivineWeaponEnhanceUnitInfo>> item in _0024gzA._0024xMd().GroupTypeUnitInfosDict)
+		foreach (KeyValuePair<DivineWeaponEnhanceGroupType, List<CharacterDivineWeaponEnhanceUnitInfo>> item in _0024DZA._0024zNd().GroupTypeUnitInfosDict)
 		{
 			for (int i = 0; i < item.Value.Count; i++)
 			{
-				_0024Zld(item.Key, i, 99);
+				_0024BMd(item.Key, i, 99);
 			}
 		}
 	}

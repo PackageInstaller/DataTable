@@ -25,10 +25,10 @@ public class CaveRaidDialogSelectionItemUIController : UIControllerBase
 		m_btn.onClick.AddListener(OnClicked);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_id = _1;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		m_id = p1;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		this.SetActiveSafely(configDataItemInfo != null);
 		if (configDataItemInfo != null)
 		{

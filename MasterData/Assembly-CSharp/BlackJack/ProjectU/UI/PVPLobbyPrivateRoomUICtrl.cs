@@ -40,9 +40,9 @@ public class PVPLobbyPrivateRoomUICtrl : UIControllerBase
 		m_idInput.onValueChanged.AddListener(OnIdInputValueChange);
 	}
 
-	public UIProcess CreateShowUIProcess(bool _1)
+	public UIProcess CreateShowUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -72,35 +72,35 @@ public class PVPLobbyPrivateRoomUICtrl : UIControllerBase
 		m_pwdInput.text = "";
 	}
 
-	private void OnIdInputValueChange(string _1)
+	private void OnIdInputValueChange(string p1)
 	{
 		string text = "";
-		for (int i = 0; i < _1.Length; i++)
+		for (int i = 0; i < p1.Length; i++)
 		{
-			char c = _1.get_Chars(i);
+			char c = p1.get_Chars(i);
 			if (c >= '0' && c <= '9')
 			{
 				text += c;
 			}
 		}
-		if (text != _1)
+		if (text != p1)
 		{
 			m_idInput.text = text;
 		}
 	}
 
-	private void OnPwdInputValueChange(string _1)
+	private void OnPwdInputValueChange(string p1)
 	{
 		string text = "";
-		for (int i = 0; i < _1.Length; i++)
+		for (int i = 0; i < p1.Length; i++)
 		{
-			char c = _1.get_Chars(i);
+			char c = p1.get_Chars(i);
 			if (c >= '0' && c <= '9')
 			{
 				text += c;
 			}
 		}
-		if (text != _1)
+		if (text != p1)
 		{
 			m_pwdInput.text = text;
 		}

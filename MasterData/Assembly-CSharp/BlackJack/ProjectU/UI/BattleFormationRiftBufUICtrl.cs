@@ -18,9 +18,9 @@ public class BattleFormationRiftBufUICtrl : UIControllerBase
 	[AutoBind("./DetailPanel/SkillImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_skillImage;
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1);
+		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p1);
 		if (configDataActorBufInfo != null)
 		{
 			m_nameText.text = configDataActorBufInfo.NameDesc;

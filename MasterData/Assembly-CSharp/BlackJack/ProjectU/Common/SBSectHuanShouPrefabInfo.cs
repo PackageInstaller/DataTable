@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectHuanShouPrefabInfo
 {
 	[CompilerGenerated]
-	private int _0024WQA;
+	private int _0024PrA;
 
 	[CompilerGenerated]
-	private string _0024xQA;
+	private string _0024qrA;
 
 	[CompilerGenerated]
-	private int _0024XQA;
+	private int _0024QrA;
 
 	[CompilerGenerated]
-	private int _0024yQA;
+	private int _0024rrA;
 
 	[CompilerGenerated]
-	private bool _0024YQA;
+	private bool _0024RrA;
 
 	public int PrefabIdx
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024WQA;
+			return _0024PrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WQA = value;
+			_0024PrA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class SBSectHuanShouPrefabInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xQA;
+			return _0024qrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xQA = value;
+			_0024qrA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class SBSectHuanShouPrefabInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XQA;
+			return _0024QrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XQA = value;
+			_0024QrA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class SBSectHuanShouPrefabInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yQA;
+			return _0024rrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yQA = value;
+			_0024rrA = value;
 		}
 	}
 
@@ -80,18 +80,18 @@ public class SBSectHuanShouPrefabInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YQA;
+			return _0024RrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YQA = value;
+			_0024RrA = value;
 		}
 	}
 
-	public SBSectHuanShouPrefabInfo(int _1)
+	public SBSectHuanShouPrefabInfo(int p1)
 	{
-		PrefabIdx = _1;
+		PrefabIdx = p1;
 		PrefabName = string.Empty;
 		HuanShouId = 0;
 		CrystalPlanIdx = 0;

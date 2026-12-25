@@ -41,11 +41,11 @@ public class ImmediateChooseItemUIController : UIControllerBase
 
 	public event Action<StaticActor, BagItem> EventOnLookAt;
 
-	public void ShowItem(StaticActor _1, BagItem _1)
+	public void ShowItem(StaticActor p1, BagItem p2)
 	{
-		m_actor = _1;
-		m_bagItem = _1;
-		m_configDataSJInfo = ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(_1.m_itemId);
+		m_actor = p1;
+		m_bagItem = p2;
+		m_configDataSJInfo = ConfigDataLoader.Instance.GetConfigDataShenlinjindanInfo(p2.m_itemId);
 		ShowInternal();
 	}
 
@@ -58,25 +58,25 @@ public class ImmediateChooseItemUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = m_actor._0024Old();
+		ConfigDataCharacterInfo configDataCharacterInfo = m_actor._0024Qmd();
 		m_iconImage.sprite = AssetUtility.GetSprite(m_bagItem.ItemConfig.ItemIcon);
-		m_text.text = ConfigDataUtils._0024MGb(m_bagItem.ItemConfig.ItemNameStrKey);
-		m_currentHaveText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTip9), m_bagItem.m_count);
-		bool flag = m_configDataSJInfo.IsSpecificForCharacter(m_actor._0024MIC());
-		bool flag2 = m_configDataSJInfo.IsSpecificForActorSign(m_actor._0024cFC());
+		m_text.text = ConfigDataUtils._0024Shb(m_bagItem.ItemConfig.ItemNameStrKey);
+		m_currentHaveText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ShenlinTip9), m_bagItem.m_count);
+		bool flag = m_configDataSJInfo.IsSpecificForCharacter(m_actor._0024IJC());
+		bool flag2 = m_configDataSJInfo.IsSpecificForActorSign(m_actor._0024XgC());
 		m_heroName.SetActiveSafely(flag | flag2);
 		if (flag)
 		{
-			m_heroText.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+			m_heroText.text = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
 		}
 		else if (flag2)
 		{
-			ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_actor._0024cFC());
-			m_heroText.text = ConfigDataUtils._0024MGb(configDataActorSignInfo.NameStrKey) + ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditTypeSign);
+			ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_actor._0024XgC());
+			m_heroText.text = ConfigDataUtils._0024Shb(configDataActorSignInfo.NameStrKey) + ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditTypeSign);
 		}
-		m_shieldButton.SetActiveSafely(_1: false);
-		m_checkButton.SetActiveSafely(_1: false);
-		if (GameStaticVar.gamePlayer._0024aMD(m_actor._0024MIC(), m_bagItem.m_itemId, out var ) ||  == 3024)
+		m_shieldButton.SetActiveSafely(p2: false);
+		m_checkButton.SetActiveSafely(p2: false);
+		if (GameStaticVar.gamePlayer._0024cND(m_actor._0024IJC(), m_bagItem.m_itemId, out var p) || p == 3024)
 		{
 			m_checkButton.SetActiveSafely(m_bagItem.m_count == 0);
 			m_shieldButton.SetActiveSafely(m_bagItem.m_count > 0);

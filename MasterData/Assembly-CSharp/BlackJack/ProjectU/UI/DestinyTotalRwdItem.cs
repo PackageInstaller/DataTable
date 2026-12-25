@@ -47,10 +47,10 @@ public class DestinyTotalRwdItem : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Show(StargazingLevelRewardInfo _1, IStaticActor _1)
+	public void Show(StargazingLevelRewardInfo p1, IStaticActor p2)
 	{
-		m_cfg = _1;
-		m_staticActor = _1;
+		m_cfg = p1;
+		m_staticActor = p2;
 		Refresh();
 	}
 
@@ -60,9 +60,9 @@ public class DestinyTotalRwdItem : UIControllerBase
 		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		m_btnExchange.interactable = false;
 		m_txtValue.text = m_cfg.TotalLevel.ToString();
-		if (!m_staticActor._0024xKd(m_cfg.TotalLevel))
+		if (!m_staticActor._0024zLd(m_cfg.TotalLevel))
 		{
-			if (m_cfg.TotalLevel > m_staticActor._0024wKd())
+			if (m_cfg.TotalLevel > m_staticActor._0024yLd())
 			{
 				m_btnState.SetToUIStateExtra("Grey");
 			}
@@ -77,10 +77,10 @@ public class DestinyTotalRwdItem : UIControllerBase
 		{
 			m_btnState.SetToUIStateExtra("Got");
 		}
-		CommonLogicUtil.ConvertDropIdToBagItemBase(m_cfg.RewardDropId, out var );
-		if (.Count > 0)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(m_cfg.RewardDropId, out var p);
+		if (p.Count > 0)
 		{
-			m_itemRwdCtrl.SetItemInfo(.get_Item(0), .get_Item(0).m_count > 0);
+			m_itemRwdCtrl.SetItemInfo(p.get_Item(0), p.get_Item(0).m_count > 0);
 			m_itemRwdCtrl.Init();
 			m_itemRwdCtrl.RegisterDefaultItemClick();
 		}
@@ -93,24 +93,24 @@ public class DestinyTotalRwdItem : UIControllerBase
 	private void OnExchange()
 	{
 		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		if (!m_staticActor._0024xKd(m_cfg.TotalLevel) && m_cfg.TotalLevel <= m_staticActor._0024wKd())
+		if (!m_staticActor._0024zLd(m_cfg.TotalLevel) && m_cfg.TotalLevel <= m_staticActor._0024yLd())
 		{
-			DestinyCharacterGetTotalRwdNetTask destinyCharacterGetTotalRwdNetTask = new DestinyCharacterGetTotalRwdNetTask(m_staticActor._0024MIC(), m_cfg.TotalLevel);
+			DestinyCharacterGetTotalRwdNetTask destinyCharacterGetTotalRwdNetTask = new DestinyCharacterGetTotalRwdNetTask(m_staticActor._0024IJC(), m_cfg.TotalLevel);
 			destinyCharacterGetTotalRwdNetTask.EventOnGetCharacterRwdTotalLvRewardAck = OnCharacterTotalLevelRewardAck;
 			destinyCharacterGetTotalRwdNetTask.Start();
 		}
 	}
 
-	private void OnCharacterTotalLevelRewardAck(int _1, int _1, int _1, List<BagItem> _1)
+	private void OnCharacterTotalLevelRewardAck(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 			return;
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p4);
 		}
 		if (onExchange != null)
 		{

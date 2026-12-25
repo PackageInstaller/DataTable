@@ -4,12 +4,12 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, IActorBufPassiveMoveActionProcess
 {
-	protected ActorBufPassiveMoveOnStageBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufPassiveMoveOnStageBase(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override bool _0024DmC()
+	protected override bool _0024bnC()
 	{
 		if (m_confInfo.FuncParams.Count > 9)
 		{
@@ -18,12 +18,12 @@ public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, 
 		return false;
 	}
 
-	protected override PassiveMoveType _0024uKC()
+	protected override PassiveMoveType _0024RLC()
 	{
 		return (PassiveMoveType)m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int _0024emC()
+	protected override int _0024BnC()
 	{
 		if (m_confInfo.FuncParams.Count < 2)
 		{
@@ -32,12 +32,12 @@ public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, 
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override int? _0024UKC()
+	protected override int? _0024sLC()
 	{
-		return _0024Eq(2);
+		return _0024fq(2);
 	}
 
-	protected override PositveMoveType _0024EmC()
+	protected override PositveMoveType _0024cnC()
 	{
 		if (m_confInfo.FuncParams.Count < 4)
 		{
@@ -46,7 +46,7 @@ public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, 
 		return (PositveMoveType)m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int _0024fmC()
+	protected override int _0024CnC()
 	{
 		if (m_confInfo.FuncParams.Count < 5)
 		{
@@ -55,7 +55,7 @@ public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, 
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	protected override bool _0024FmC()
+	protected override bool _0024dnC()
 	{
 		if (m_confInfo.FuncParams.Count < 6)
 		{
@@ -64,7 +64,7 @@ public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, 
 		return m_confInfo.FuncParams.get_Item(5) == 1;
 	}
 
-	protected override int? _0024gmC()
+	protected override int? _0024DnC()
 	{
 		if (m_confInfo.FuncParams.Count > 6)
 		{
@@ -73,7 +73,7 @@ public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, 
 		return -1;
 	}
 
-	protected override bool _0024GmC()
+	protected override bool _0024enC()
 	{
 		if (m_confInfo.FuncParams.Count > 7)
 		{
@@ -82,7 +82,7 @@ public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, 
 		return false;
 	}
 
-	public int _0024dmC()
+	public int _0024AnC()
 	{
 		if (m_confInfo.FuncParams.Count > 8 && m_confInfo.FuncParams.get_Item(8) > 0)
 		{
@@ -91,8 +91,8 @@ public abstract class ActorBufPassiveMoveOnStageBase : ActorBufPassiveMoveBase, 
 		return 0;
 	}
 
-	protected override int? _0024hmC()
+	protected override int? _0024EnC()
 	{
-		return _0024Eq(10);
+		return _0024fq(10);
 	}
 }

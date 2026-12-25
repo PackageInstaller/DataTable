@@ -48,26 +48,26 @@ public class FlopGameTalentTreeUICtrl : UIControllerBase
 
 	public event Action<FlopGameTalentTreeNodeView> EventOnNodeViewClick;
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[FlopGameTalentTreeUICtrl] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[FlopGameTalentTreeUICtrl] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[FlopGameTalentTreeUICtrl] {_1}");
+			Debug.Log($"[FlopGameTalentTreeUICtrl] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[FlopGameTalentTreeUICtrl] {_1}");
+		Debug.LogWarning($"[FlopGameTalentTreeUICtrl] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[FlopGameTalentTreeUICtrl] {_1}");
+		Debug.LogError($"[FlopGameTalentTreeUICtrl] {p1}");
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -86,7 +86,7 @@ public class FlopGameTalentTreeUICtrl : UIControllerBase
 	public void InitCurrencyViews()
 	{
 		m_currencyItemIds.Clear();
-		m_currencyItemIds.Add(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_TearlessGateTalentMaterial));
+		m_currencyItemIds.Add(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_TearlessGateTalentMaterial));
 		m_currencyItemsUICtrl = GameObjectUtility.AddControllerToGameObject<CommonCurrencyItemsUIController>(m_currencyRoot);
 	}
 
@@ -113,18 +113,18 @@ public class FlopGameTalentTreeUICtrl : UIControllerBase
 		FlopGameTalentTreeHelper.CheckNodeViewsCfg(m_layout);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void SetLevelText(string _1)
+	public void SetLevelText(string p1)
 	{
-		m_txtLevel.SetTextSafely(_1);
+		m_txtLevel.SetTextSafely(p1);
 	}
 
-	public void RefreshLevelLine(int _1)
+	public void RefreshLevelLine(int p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataTearlessGateTalentTreeUILevelLine> item in ConfigDataLoader.Instance.GetAllConfigDataTearlessGateTalentTreeUILevelLine())
 		{
@@ -141,7 +141,7 @@ public class FlopGameTalentTreeUICtrl : UIControllerBase
 			CommonUIStateController component = transform.GetComponent<CommonUIStateController>();
 			if ((bool)component)
 			{
-				string text = ((_1 >= value.ID) ? value.LightStateName : value.GreyStateName);
+				string text = ((p1 >= value.ID) ? value.LightStateName : value.GreyStateName);
 				if (!string.IsNullOrEmpty(text))
 				{
 					component.SetToUIStateExtra(text);
@@ -155,15 +155,15 @@ public class FlopGameTalentTreeUICtrl : UIControllerBase
 		m_currencyItemsUICtrl.RefreshItems(m_currencyItemIds);
 	}
 
-	public FlopGameTalentTreeNodeView FindNodeViewById(int _1)
+	public FlopGameTalentTreeNodeView FindNodeViewById(int p1)
 	{
-		m_nodeViewsDict.TryGetValue(_1, out var value);
+		m_nodeViewsDict.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public void OnNodeViewClick(UIControllerBase _1)
+	public void OnNodeViewClick(UIControllerBase p1)
 	{
-		FlopGameTalentTreeNodeView flopGameTalentTreeNodeView = _1 as FlopGameTalentTreeNodeView;
+		FlopGameTalentTreeNodeView flopGameTalentTreeNodeView = p1 as FlopGameTalentTreeNodeView;
 		if ((bool)flopGameTalentTreeNodeView && EventOnNodeViewClick != null)
 		{
 			Log("Click node FacultyId " + flopGameTalentTreeNodeView.FacultyId);

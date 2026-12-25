@@ -52,9 +52,9 @@ internal sealed class TaiWuXiShuaiMainMapLayer : TaiWuMapLayerBase
 
 	public override RectTransform RolesRoot => m_rolesRoot;
 
-	public bool SwitchXiShuaiMap(int _1)
+	public bool SwitchXiShuaiMap(int p1)
 	{
-		if (!TryPrepareLinkageMap(_1, out var _2) || !base.SwitchMap(_2))
+		if (!TryPrepareLinkageMap(p1, out var p2) || !base.SwitchMap(p2))
 		{
 			ClearObjectComponentData();
 			return false;
@@ -63,22 +63,22 @@ internal sealed class TaiWuXiShuaiMainMapLayer : TaiWuMapLayerBase
 		return true;
 	}
 
-	public void RefreshMapObjects(int _1, IReadOnlyList<TaiWuXiShuaiMainNodeViewData> _1, int _1)
+	public void RefreshMapObjects(int p1, IReadOnlyList<TaiWuXiShuaiMainNodeViewData> p2, int p3)
 	{
-		GetXiShuaiMapObjectComponent()?.UpdateInfo(_1, _1, _1);
-		GetPositionComponent()?.UpdateInfo(_1);
+		GetXiShuaiMapObjectComponent()?.UpdateInfo(p1, p2, p3);
+		GetPositionComponent()?.UpdateInfo(p2);
 		UpdateMapObject();
 	}
 
-	public bool TryGetMapAnchoredPosition(out Vector2 _1)
+	public bool TryGetMapAnchoredPosition(out Vector2 p1)
 	{
-		_1 = Vector2.zero;
-		return GetPositionComponent()?.TryGetMapAnchoredPosition(out _1) ?? false;
+		p1 = Vector2.zero;
+		return GetPositionComponent()?.TryGetMapAnchoredPosition(out p1) ?? false;
 	}
 
-	public bool RestoreMapAnchoredPosition(Vector2 _1)
+	public bool RestoreMapAnchoredPosition(Vector2 p1)
 	{
-		return GetPositionComponent()?.RestoreMapAnchoredPosition(_1) ?? false;
+		return GetPositionComponent()?.RestoreMapAnchoredPosition(p1) ?? false;
 	}
 
 	public bool FocusFirstUnlockedNode()
@@ -86,9 +86,9 @@ internal sealed class TaiWuXiShuaiMainMapLayer : TaiWuMapLayerBase
 		return GetPositionComponent()?.FocusFirstUnlockedNode() ?? false;
 	}
 
-	internal void RaiseNodeClick(TaiWuXiShuaiMainNodeViewData _1)
+	internal void RaiseNodeClick(TaiWuXiShuaiMainNodeViewData p1)
 	{
-		EventOnNodeClick?.Invoke(_1);
+		EventOnNodeClick?.Invoke(p1);
 	}
 
 	public override void ClearMap()
@@ -113,23 +113,23 @@ internal sealed class TaiWuXiShuaiMainMapLayer : TaiWuMapLayerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	private bool TryPrepareLinkageMap(int _1, out int _1)
+	private bool TryPrepareLinkageMap(int p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 		if (m_mapDummyRoot == null)
 		{
 			return false;
 		}
-		ConfigDataTaiWuXiShuaiMapInfo configDataTaiWuXiShuaiMapInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiMapInfo(_1);
+		ConfigDataTaiWuXiShuaiMapInfo configDataTaiWuXiShuaiMapInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiMapInfo(p1);
 		if (configDataTaiWuXiShuaiMapInfo == null || configDataTaiWuXiShuaiMapInfo.LinkageMapClientId <= 0)
 		{
 			return false;
 		}
-		_1 = configDataTaiWuXiShuaiMapInfo.LinkageMapClientId;
-		if (!m_registeredLinkageMapIds.Contains(_1))
+		p2 = configDataTaiWuXiShuaiMapInfo.LinkageMapClientId;
+		if (!m_registeredLinkageMapIds.Contains(p2))
 		{
-			GetMapComponent<TaiWuMapLoaderComponent>()?.RegisterMap(_1, m_mapDummyRoot);
-			m_registeredLinkageMapIds.Add(_1);
+			GetMapComponent<TaiWuMapLoaderComponent>()?.RegisterMap(p2, m_mapDummyRoot);
+			m_registeredLinkageMapIds.Add(p2);
 		}
 		return true;
 	}

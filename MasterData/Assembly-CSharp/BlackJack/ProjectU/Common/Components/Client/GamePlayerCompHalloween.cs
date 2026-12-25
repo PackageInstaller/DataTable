@@ -5,24 +5,24 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompHalloween : GamePlayerCompHalloweenBase, IGamePlayerCompHalloween, IGamePlayerHalloween, IGamePlayerHalloweenBase, IGamePlayerCompHalloweenBase, IGamePlayerComp
 {
-	public GamePlayerCompHalloween(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompHalloween(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public HashSet<int> _0024Uxd()
+	public HashSet<int> _0024Wyd()
 	{
-		return m_dcBase._0024zaE();
+		return m_dcBase._0024oBE();
 	}
 
-	public void _0024Txd(bool _1, int _1, BattleRecord _1)
+	public void _0024Vyd(bool p1, int p2, BattleRecord p3)
 	{
-		BattleResultStatInfo battleResultStatInfo = (m_compBattleBase as IGamePlayerCompBattle)._0024OTd();
-		_0024RYD(_1, _1, _1, battleResultStatInfo._0024MEb());
+		BattleResultStatInfo battleResultStatInfo = (m_compBattleBase as IGamePlayerCompBattle)._0024QUd();
+		_0024TZD(p1, p2, p3, battleResultStatInfo._0024Sfb());
 	}
 
-	public HashSet<int> _0024uxd()
+	public HashSet<int> _0024wyd()
 	{
-		return m_dcBase._0024yaE();
+		return m_dcBase._0024nBE();
 	}
 }

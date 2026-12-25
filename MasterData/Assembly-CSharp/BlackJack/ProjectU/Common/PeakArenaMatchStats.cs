@@ -6,31 +6,31 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaMatchStats
 {
 	[CompilerGenerated]
-	private int _0024oLA;
+	private int _0024hmA;
 
 	[CompilerGenerated]
-	private int _0024OLA;
+	private int _0024HmA;
 
 	[CompilerGenerated]
-	private int _0024pLA;
+	private int _0024imA;
 
 	[CompilerGenerated]
-	private List<bool> _0024PLA;
+	private List<bool> _0024ImA;
 
 	[CompilerGenerated]
-	private List<string> _0024qLA;
+	private List<string> _0024jmA;
 
 	public int Matches
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024oLA;
+			return _0024hmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oLA = value;
+			_0024hmA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class PeakArenaMatchStats
 		[CompilerGenerated]
 		get
 		{
-			return _0024OLA;
+			return _0024HmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OLA = value;
+			_0024HmA = value;
 		}
 	}
 
@@ -53,12 +53,12 @@ public class PeakArenaMatchStats
 		[CompilerGenerated]
 		get
 		{
-			return _0024pLA;
+			return _0024imA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pLA = value;
+			_0024imA = value;
 		}
 	}
 
@@ -67,12 +67,12 @@ public class PeakArenaMatchStats
 		[CompilerGenerated]
 		get
 		{
-			return _0024PLA;
+			return _0024ImA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PLA = value;
+			_0024ImA = value;
 		}
 	}
 
@@ -81,12 +81,12 @@ public class PeakArenaMatchStats
 		[CompilerGenerated]
 		get
 		{
-			return _0024qLA;
+			return _0024jmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qLA = value;
+			_0024jmA = value;
 		}
 	}
 

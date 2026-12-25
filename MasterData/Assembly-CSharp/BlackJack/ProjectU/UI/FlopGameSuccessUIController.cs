@@ -67,15 +67,15 @@ public class FlopGameSuccessUIController : UIControllerBase
 	[AutoBind("./Root/RightGroup/DetailInformation/FinishAchievementGroup/LayoutGroup/Label1", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_label1;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(TearlessGateFinishStatInfo _1)
+	public void UpdatePanel(TearlessGateFinishStatInfo p1)
 	{
 		UpdateBottomUI();
-		UpdateScore(_1);
+		UpdateScore(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -87,48 +87,48 @@ public class FlopGameSuccessUIController : UIControllerBase
 		AddRwdCtrl(m_slot4.gameObject);
 	}
 
-	private void AddRwdCtrl(GameObject _1)
+	private void AddRwdCtrl(GameObject p1)
 	{
-		FlopGameEntryRwdBoxUIController flopGameEntryRwdBoxUIController = GameObjectUtility.AddControllerToGameObject<FlopGameEntryRwdBoxUIController>(_1);
+		FlopGameEntryRwdBoxUIController flopGameEntryRwdBoxUIController = GameObjectUtility.AddControllerToGameObject<FlopGameEntryRwdBoxUIController>(p1);
 		flopGameEntryRwdBoxUIController.OnClickReward = OnClickReward;
 		m_rwdCtrls.Add(flopGameEntryRwdBoxUIController);
 	}
 
-	private void OnClickReward(ConfigDataTearlessGateWeeklyRewardRuleInfo _1)
+	private void OnClickReward(ConfigDataTearlessGateWeeklyRewardRuleInfo p1)
 	{
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.RewardId, out var _2);
-		PreviewRewardUITask.StartUITask(null, _2);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1.RewardId, out var p2);
+		PreviewRewardUITask.StartUITask(null, p2);
 	}
 
-	private void UpdateScore(TearlessGateFinishStatInfo _1)
+	private void UpdateScore(TearlessGateFinishStatInfo p1)
 	{
-		m_FinalScoreNumText.text = _1.TotalScore.ToString();
-		m_highLevelNumText.text = _1.HighestLevelScore.ToString();
-		m_enemyKillNumText.text = _1.KillMonsterScore.ToString();
-		m_killBosssNumText.text = _1.KillBossScore.ToString();
-		m_finishEventNumText.text = _1.CompleteEventScore.ToString();
-		m_currencyNumText.text = _1.GotCurrencyScore.ToString();
+		m_FinalScoreNumText.text = p1.TotalScore.ToString();
+		m_highLevelNumText.text = p1.HighestLevelScore.ToString();
+		m_enemyKillNumText.text = p1.KillMonsterScore.ToString();
+		m_killBosssNumText.text = p1.KillBossScore.ToString();
+		m_finishEventNumText.text = p1.CompleteEventScore.ToString();
+		m_currencyNumText.text = p1.GotCurrencyScore.ToString();
 	}
 
 	private void UpdateBottomUI()
 	{
 		foreach (FlopGameEntryRwdBoxUIController rwdCtrl in m_rwdCtrls)
 		{
-			rwdCtrl.SetActiveSafely(_1: false);
+			rwdCtrl.SetActiveSafely(p2: false);
 		}
 		Dictionary<int, ConfigDataTearlessGateWeeklyRewardRuleInfo> allConfigDataTearlessGateWeeklyRewardRuleInfo = ConfigDataLoader.Instance.GetAllConfigDataTearlessGateWeeklyRewardRuleInfo();
 		int num = 0;
-		m_numText.text = GameStaticVar.gamePlayer._0024Ece().ToString();
+		m_numText.text = GameStaticVar.gamePlayer._0024Gde().ToString();
 		int num2 = 0;
 		foreach (KeyValuePair<int, ConfigDataTearlessGateWeeklyRewardRuleInfo> item in allConfigDataTearlessGateWeeklyRewardRuleInfo)
 		{
 			FlopGameEntryRwdBoxUIController flopGameEntryRwdBoxUIController = m_rwdCtrls.get_Item(num2);
 			flopGameEntryRwdBoxUIController.ShowView(item.Value);
-			flopGameEntryRwdBoxUIController.SetActiveSafely(_1: true);
+			flopGameEntryRwdBoxUIController.SetActiveSafely(p2: true);
 			num = item.Value.MinScore;
 			num2++;
 		}
-		float num3 = (float)GameStaticVar.gamePlayer._0024Ece() / (float)num;
+		float num3 = (float)GameStaticVar.gamePlayer._0024Gde() / (float)num;
 		num3 = ((num3 > 1f) ? 1f : num3);
 		m_progessBar.fillAmount = num3;
 	}

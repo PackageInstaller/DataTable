@@ -13,59 +13,59 @@ public class UICameraManager : Singleton<UICameraManager>
 {
 	protected int m_showTaskCount;
 
-	private HashSet<string> _0024jYA = new HashSet<string>();
+	private HashSet<string> _0024GzA = new HashSet<string>();
 
-	public void _0024zPb(string _1)
+	public void _0024GQb(string p1)
 	{
-		if (!_0024jYA.Contains(_1))
+		if (!_0024GzA.Contains(p1))
 		{
 			m_showTaskCount++;
-			_0024jYA.Add(_1);
+			_0024GzA.Add(p1);
 		}
-		_0024cqb();
+		_0024JQb();
 	}
 
-	public void _0024ZPb(string _1)
+	public void _0024hQb(string p1)
 	{
-		if (_0024jYA.Contains(_1))
+		if (_0024GzA.Contains(p1))
 		{
-			_0024jYA.Remove(_1);
+			_0024GzA.Remove(p1);
 			m_showTaskCount--;
 		}
-		_0024cqb();
+		_0024JQb();
 	}
 
-	public bool _0024aqb(string _1)
+	public bool _0024HQb(string p1)
 	{
-		if (_0024jYA != null)
+		if (_0024GzA != null)
 		{
-			return _0024jYA.Contains(_1);
+			return _0024GzA.Contains(p1);
 		}
 		return false;
 	}
 
-	public void _0024Aqb()
+	public void _0024iQb()
 	{
-		_0024cqb();
+		_0024JQb();
 	}
 
-	private void _0024bqb(string _1)
+	private void _0024IQb(string p1)
 	{
-		if (UIManager.Instance.FindUITaskWithName(_1) is UITask uITask && !(uITask.GetMainLayer() == null) && !(uITask.GetMainLayer().GetComponentInChildren<UICameraRecordDesc>(includeInactive: true) != null))
+		if (UIManager.Instance.FindUITaskWithName(p1) is UITask uITask && !(uITask.GetMainLayer() == null) && !(uITask.GetMainLayer().GetComponentInChildren<UICameraRecordDesc>(includeInactive: true) != null))
 		{
-			_0024zPb(_1);
+			_0024GQb(p1);
 		}
 	}
 
-	private void _0024Bqb(string _1)
+	private void _0024jQb(string p1)
 	{
-		_0024ZPb(_1);
+		_0024hQb(p1);
 	}
 
-	private void _0024cqb()
+	private void _0024JQb()
 	{
 		bool cameraEnable = m_showTaskCount <= 0;
-		Debug.Log("UITaskpool Mnanager CheckSceneCamera  ," + m_showTaskCount + "disableCameraTasks:" + _0024jYA.FirstOrDefault());
+		Debug.Log("UITaskpool Mnanager CheckSceneCamera  ," + m_showTaskCount + "disableCameraTasks:" + _0024GzA.FirstOrDefault());
 		if (CampMapTask.IsActive)
 		{
 			CampMapTask.Instance.SetCameraEnable(cameraEnable);
@@ -87,42 +87,42 @@ public class UICameraManager : Singleton<UICameraManager>
 
 	protected override void Init()
 	{
-		Singleton<EventManager>.Instance._0024QNb(EventID.UITask_OnInitOrResumeUpdateView, (string text) =>
+		Singleton<EventManager>.Instance._0024Wob(EventID.UITask_OnInitOrResumeUpdateView, (string p1) =>
 		{
-			if (UIManager.Instance.FindUITaskWithName(text) is UITask uITask && !(uITask.GetMainLayer() == null) && !(uITask.GetMainLayer().GetComponentInChildren<UICameraRecordDesc>(includeInactive: true) != null))
+			if (UIManager.Instance.FindUITaskWithName(p1) is UITask uITask && !(uITask.GetMainLayer() == null) && !(uITask.GetMainLayer().GetComponentInChildren<UICameraRecordDesc>(includeInactive: true) != null))
 			{
-				_0024zPb(text);
+				_0024GQb(p1);
 			}
 		});
-		_0024jYA.Clear();
-		Singleton<EventManager>.Instance._0024QNb(EventID.UITask_OnStop, (string text) =>
+		_0024GzA.Clear();
+		Singleton<EventManager>.Instance._0024Wob(EventID.UITask_OnStop, (string p1) =>
 		{
-			_0024ZPb(text);
+			_0024hQb(p1);
 		});
-		Singleton<EventManager>.Instance._0024QNb(EventID.UITask_OnPause, (string text) =>
+		Singleton<EventManager>.Instance._0024Wob(EventID.UITask_OnPause, (string p1) =>
 		{
-			_0024ZPb(text);
+			_0024hQb(p1);
 		});
 		m_showTaskCount = 0;
 	}
 
 	protected override void UnInit()
 	{
-		Singleton<EventManager>.Instance._0024tNb(EventID.UITask_OnInitOrResumeUpdateView, (string text) =>
+		Singleton<EventManager>.Instance._0024zob(EventID.UITask_OnInitOrResumeUpdateView, (string p1) =>
 		{
-			if (UIManager.Instance.FindUITaskWithName(text) is UITask uITask && !(uITask.GetMainLayer() == null) && !(uITask.GetMainLayer().GetComponentInChildren<UICameraRecordDesc>(includeInactive: true) != null))
+			if (UIManager.Instance.FindUITaskWithName(p1) is UITask uITask && !(uITask.GetMainLayer() == null) && !(uITask.GetMainLayer().GetComponentInChildren<UICameraRecordDesc>(includeInactive: true) != null))
 			{
-				_0024zPb(text);
+				_0024GQb(p1);
 			}
 		});
-		_0024jYA.Clear();
-		Singleton<EventManager>.Instance._0024tNb(EventID.UITask_OnStop, (string text) =>
+		_0024GzA.Clear();
+		Singleton<EventManager>.Instance._0024zob(EventID.UITask_OnStop, (string p1) =>
 		{
-			_0024ZPb(text);
+			_0024hQb(p1);
 		});
-		Singleton<EventManager>.Instance._0024tNb(EventID.UITask_OnPause, (string text) =>
+		Singleton<EventManager>.Instance._0024zob(EventID.UITask_OnPause, (string p1) =>
 		{
-			_0024ZPb(text);
+			_0024hQb(p1);
 		});
 		m_showTaskCount = 0;
 	}

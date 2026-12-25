@@ -46,20 +46,20 @@ public sealed class PlayerInfoHeadFrameItemUIController : UIControllerBase
 		m_frameButton.onClick.AddListener(OnSelectToggleValueChanged);
 	}
 
-	public void UpdateItemInfo(int _1, bool _1, bool _1)
+	public void UpdateItemInfo(int p1, bool p2, bool p3)
 	{
-		HeadFrameId = _1;
-		m_isSelect = _1;
-		m_selectImage.SetActiveSafely(_1);
-		UIUtility.SetPlayerHeadFrame(m_headDummy.transform, _1, _1 ? "Normal" : "Lock");
-		m_wearObj.SetActiveSafely(HeadFrameId == m_playerContext.GamePlayer._0024xiD());
-		m_borderImage.SetActiveSafely(_1 == ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DefaultHeadFrameId));
+		HeadFrameId = p1;
+		m_isSelect = p3;
+		m_selectImage.SetActiveSafely(p3);
+		UIUtility.SetPlayerHeadFrame(m_headDummy.transform, p1, p2 ? "Normal" : "Lock");
+		m_wearObj.SetActiveSafely(HeadFrameId == m_playerContext.GamePlayer._0024zjD());
+		m_borderImage.SetActiveSafely(p1 == ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_DefaultHeadFrameId));
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_isSelect = _1;
-		m_selectImage.SetActiveSafely(_1);
+		m_isSelect = p1;
+		m_selectImage.SetActiveSafely(p1);
 	}
 
 	private void OnSelectToggleValueChanged()
@@ -80,14 +80,14 @@ public sealed class PlayerInfoHeadFrameItemUIController : UIControllerBase
 		}
 	}
 
-	public void RegisterItemClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemClickEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemClick = _1;
+		m_scrollItemCtrl.EventOnUIItemClick = p1;
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemNeedFill = _1;
+		m_scrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
 	public int ItemIndex()

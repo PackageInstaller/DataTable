@@ -61,12 +61,12 @@ public sealed class ProTearlessGateEventResultInfo : IMessage<ProTearlessGateEve
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateEventResultInfo(ProTearlessGateEventResultInfo _1)
+	public ProTearlessGateEventResultInfo(ProTearlessGateEventResultInfo p1)
 		: this()
 	{
-		BasicResultInfo_ = ((_1.BasicResultInfo_ != null) ? _1.BasicResultInfo_.Clone() : null);
-		EventId_ = _1.EventId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BasicResultInfo_ = ((p1.BasicResultInfo_ != null) ? p1.BasicResultInfo_.Clone() : null);
+		EventId_ = p1.EventId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProTearlessGateEventResultInfo : IMessage<ProTearlessGateEve
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateEventResultInfo);
+		return Equals(p1 as ProTearlessGateEventResultInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateEventResultInfo _1)
+	public bool Equals(ProTearlessGateEventResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(BasicResultInfo, _1.BasicResultInfo))
+		if (!object.Equals(BasicResultInfo, p1.BasicResultInfo))
 		{
 			return false;
 		}
-		if (EventId != _1.EventId)
+		if (EventId != p1.EventId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProTearlessGateEventResultInfo : IMessage<ProTearlessGateEve
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BasicResultInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(BasicResultInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(BasicResultInfo);
 		}
 		if (EventId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EventId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EventId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,47 +167,47 @@ public sealed class ProTearlessGateEventResultInfo : IMessage<ProTearlessGateEve
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateEventResultInfo _1)
+	public void MergeFrom(ProTearlessGateEventResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.BasicResultInfo_ != null)
+		if (p1.BasicResultInfo_ != null)
 		{
 			if (BasicResultInfo_ == null)
 			{
 				BasicResultInfo_ = new ProTearlessGateResultInfo();
 			}
-			BasicResultInfo.MergeFrom(_1.BasicResultInfo);
+			BasicResultInfo.MergeFrom(p1.BasicResultInfo);
 		}
-		if (_1.EventId != 0)
+		if (p1.EventId != 0)
 		{
-			EventId = _1.EventId;
+			EventId = p1.EventId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (BasicResultInfo_ == null)
 				{
 					BasicResultInfo_ = new ProTearlessGateResultInfo();
 				}
-				_1.ReadMessage(BasicResultInfo_);
+				p1.ReadMessage(BasicResultInfo_);
 				break;
 			case 16u:
-				EventId = _1.ReadInt32();
+				EventId = p1.ReadInt32();
 				break;
 			}
 		}

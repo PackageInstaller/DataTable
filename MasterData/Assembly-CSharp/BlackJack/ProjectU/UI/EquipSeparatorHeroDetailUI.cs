@@ -94,9 +94,9 @@ public class EquipSeparatorHeroDetailUI : UIControllerBase
 		InitUIGroup();
 	}
 
-	public void RefreshUI(StaticActor _1, bool _1 = false)
+	public void RefreshUI(StaticActor p1, bool p2 = false)
 	{
-		m_staticActor = _1;
+		m_staticActor = p1;
 		RefreshTopUI();
 		RefreshPropertyUI();
 		RefreshHunLianGroup();
@@ -105,7 +105,7 @@ public class EquipSeparatorHeroDetailUI : UIControllerBase
 		m_accessoriesUI.RefreshUI(m_staticActor);
 		m_starCrystalUI.RefreshUI(m_staticActor);
 		m_starSoulUI.RefreshUI(m_staticActor);
-		if (_1)
+		if (p2)
 		{
 			m_scrollRect.ScrollToTop();
 		}
@@ -115,20 +115,20 @@ public class EquipSeparatorHeroDetailUI : UIControllerBase
 	{
 		try
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_staticActor._0024MIC());
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_staticActor._0024IJC());
 			if (m_staticActor != null && configDataCharacterInfo != null)
 			{
 				ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)configDataCharacterInfo.Career);
 				m_jobNameText.SetTextSafely(configDataCareerInfo.Name);
-				m_LevelNumText.text = m_staticActor._0024bFC().ToString();
+				m_LevelNumText.text = m_staticActor._0024WgC().ToString();
 				ActorSignCareerCtrl.SetInfo(m_staticActor, m_propertyDummy);
-				ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_staticActor._0024Smd();
+				ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_staticActor._0024Und();
 				if (configDataSkillRangeInfo != null)
 				{
-					m_attackTypeText.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.AttackTypeNameStrKey);
-					m_attackRangeText.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
-					m_moveNumText.text = ((int)(long)m_staticActor._0024WfC() / 1000).ToString();
-					m_moveTypeText.text = UIUtility.GetMoveTypeStr(m_staticActor._0024MIC());
+					m_attackTypeText.text = ConfigDataUtils._0024Shb(configDataSkillRangeInfo.AttackTypeNameStrKey);
+					m_attackRangeText.text = ConfigDataUtils._0024Shb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
+					m_moveNumText.text = ((int)(long)m_staticActor._0024sgC() / 1000).ToString();
+					m_moveTypeText.text = UIUtility.GetMoveTypeStr(m_staticActor._0024IJC());
 				}
 			}
 		}
@@ -152,7 +152,7 @@ public class EquipSeparatorHeroDetailUI : UIControllerBase
 
 	private void RefreshHunLianGroup()
 	{
-		bool flag = m_staticActor != null && GodDemonUIUtil.IsGodDemon(m_staticActor._0024cFC());
+		bool flag = m_staticActor != null && GodDemonUIUtil.IsGodDemon(m_staticActor._0024XgC());
 		m_hunLianPanel.SetActiveSafely(flag);
 		if (flag)
 		{
@@ -165,11 +165,11 @@ public class EquipSeparatorHeroDetailUI : UIControllerBase
 		}
 	}
 
-	private void OnHunLianSlotClick(int _1, int _1)
+	private void OnHunLianSlotClick(int p1, int p2)
 	{
 		if (EventOnHunLianSlotClick != null)
 		{
-			EventOnHunLianSlotClick(_1, _1);
+			EventOnHunLianSlotClick(p1, p2);
 		}
 	}
 

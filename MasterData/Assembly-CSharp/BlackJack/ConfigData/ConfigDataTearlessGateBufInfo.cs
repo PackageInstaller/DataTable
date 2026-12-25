@@ -283,7 +283,7 @@ public sealed class ConfigDataTearlessGateBufInfo : IMessage<ConfigDataTearlessG
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -298,7 +298,7 @@ public sealed class ConfigDataTearlessGateBufInfo : IMessage<ConfigDataTearlessG
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateBufInfo()
@@ -306,27 +306,27 @@ public sealed class ConfigDataTearlessGateBufInfo : IMessage<ConfigDataTearlessG
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateBufInfo(ConfigDataTearlessGateBufInfo _1)
+	public ConfigDataTearlessGateBufInfo(ConfigDataTearlessGateBufInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FuncType_ = _1.FuncType_;
-		ActiveCondIds_ = _1.ActiveCondIds_.Clone();
-		StageType_ = _1.StageType_;
-		P1_ = _1.P1_;
-		P2_ = _1.P2_;
-		P3_ = _1.P3_;
-		P4_ = _1.P4_;
-		P5_ = _1.P5_;
-		PropertiesList_ = _1.PropertiesList_.Clone();
-		RemoveAfterTrigger_ = _1.RemoveAfterTrigger_;
-		Icon_ = _1.Icon_;
-		IconBg_ = _1.IconBg_;
-		BufSpine_ = _1.BufSpine_;
-		BufSpineProperty_ = _1.BufSpineProperty_;
-		DescStrKey_ = _1.DescStrKey_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FuncType_ = p1.FuncType_;
+		ActiveCondIds_ = p1.ActiveCondIds_.Clone();
+		StageType_ = p1.StageType_;
+		P1_ = p1.P1_;
+		P2_ = p1.P2_;
+		P3_ = p1.P3_;
+		P4_ = p1.P4_;
+		P5_ = p1.P5_;
+		PropertiesList_ = p1.PropertiesList_.Clone();
+		RemoveAfterTrigger_ = p1.RemoveAfterTrigger_;
+		Icon_ = p1.Icon_;
+		IconBg_ = p1.IconBg_;
+		BufSpine_ = p1.BufSpine_;
+		BufSpineProperty_ = p1.BufSpineProperty_;
+		DescStrKey_ = p1.DescStrKey_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -336,91 +336,91 @@ public sealed class ConfigDataTearlessGateBufInfo : IMessage<ConfigDataTearlessG
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateBufInfo);
+		return Equals(p1 as ConfigDataTearlessGateBufInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateBufInfo _1)
+	public bool Equals(ConfigDataTearlessGateBufInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FuncType != _1.FuncType)
+		if (FuncType != p1.FuncType)
 		{
 			return false;
 		}
-		if (!ActiveCondIds_.Equals(_1.ActiveCondIds_))
+		if (!ActiveCondIds_.Equals(p1.ActiveCondIds_))
 		{
 			return false;
 		}
-		if (StageType != _1.StageType)
+		if (StageType != p1.StageType)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (P2 != _1.P2)
+		if (P2 != p1.P2)
 		{
 			return false;
 		}
-		if (P3 != _1.P3)
+		if (P3 != p1.P3)
 		{
 			return false;
 		}
-		if (P4 != _1.P4)
+		if (P4 != p1.P4)
 		{
 			return false;
 		}
-		if (P5 != _1.P5)
+		if (P5 != p1.P5)
 		{
 			return false;
 		}
-		if (!PropertiesList_.Equals(_1.PropertiesList_))
+		if (!PropertiesList_.Equals(p1.PropertiesList_))
 		{
 			return false;
 		}
-		if (RemoveAfterTrigger != _1.RemoveAfterTrigger)
+		if (RemoveAfterTrigger != p1.RemoveAfterTrigger)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (IconBg != _1.IconBg)
+		if (IconBg != p1.IconBg)
 		{
 			return false;
 		}
-		if (BufSpine != _1.BufSpine)
+		if (BufSpine != p1.BufSpine)
 		{
 			return false;
 		}
-		if (BufSpineProperty != _1.BufSpineProperty)
+		if (BufSpineProperty != p1.BufSpineProperty)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -503,88 +503,88 @@ public sealed class ConfigDataTearlessGateBufInfo : IMessage<ConfigDataTearlessG
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FuncType != TearlessGateBufFuncType.TearlessGateBufFuncType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)FuncType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)FuncType);
 		}
-		ActiveCondIds_.WriteTo(_1, _repeated_ActiveCondIds_codec);
+		ActiveCondIds_.WriteTo(p1, _repeated_ActiveCondIds_codec);
 		if (StageType != TearlessGateStageType.TearlessGateStageType_None)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)StageType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)StageType);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(P1);
 		}
 		if (P2 != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(P2);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(P2);
 		}
 		if (P3 != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(P3);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(P3);
 		}
 		if (P4 != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(P4);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(P4);
 		}
 		if (P5 != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(P5);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(P5);
 		}
-		PropertiesList_.WriteTo(_1, _repeated_PropertiesList_codec);
+		PropertiesList_.WriteTo(p1, _repeated_PropertiesList_codec);
 		if (RemoveAfterTrigger)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteBool(RemoveAfterTrigger);
+			p1.WriteRawTag(96);
+			p1.WriteBool(RemoveAfterTrigger);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(106);
+			p1.WriteString(Icon);
 		}
 		if (IconBg.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(IconBg);
+			p1.WriteRawTag(114);
+			p1.WriteString(IconBg);
 		}
 		if (BufSpine.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(BufSpine);
+			p1.WriteRawTag(122);
+			p1.WriteString(BufSpine);
 		}
 		if (BufSpineProperty != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(BufSpineProperty);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(BufSpineProperty);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(DescStrKey);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -662,24 +662,24 @@ public sealed class ConfigDataTearlessGateBufInfo : IMessage<ConfigDataTearlessG
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateBufInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateBufInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.FuncType != TearlessGateBufFuncType.TearlessGateBufFuncType_None)
+		if (p1.FuncType != TearlessGateBufFuncType.TearlessGateBufFuncType_None)
 		{
-			FuncType = _1.FuncType;
+			FuncType = p1.FuncType;
 		}
 		if (ActiveCondIds_ == CommonFields.DefaultInts)
 		{
 			ActiveCondIds_ = CommonFields.TempInts;
-			ActiveCondIds_.Add(_1.ActiveCondIds_);
+			ActiveCondIds_.Add(p1.ActiveCondIds_);
 			if (ActiveCondIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -691,36 +691,36 @@ public sealed class ConfigDataTearlessGateBufInfo : IMessage<ConfigDataTearlessG
 		}
 		else
 		{
-			ActiveCondIds_.Add(_1.ActiveCondIds_);
+			ActiveCondIds_.Add(p1.ActiveCondIds_);
 		}
-		if (_1.StageType != TearlessGateStageType.TearlessGateStageType_None)
+		if (p1.StageType != TearlessGateStageType.TearlessGateStageType_None)
 		{
-			StageType = _1.StageType;
+			StageType = p1.StageType;
 		}
-		if (_1.P1 != 0)
+		if (p1.P1 != 0)
 		{
-			P1 = _1.P1;
+			P1 = p1.P1;
 		}
-		if (_1.P2 != 0)
+		if (p1.P2 != 0)
 		{
-			P2 = _1.P2;
+			P2 = p1.P2;
 		}
-		if (_1.P3 != 0)
+		if (p1.P3 != 0)
 		{
-			P3 = _1.P3;
+			P3 = p1.P3;
 		}
-		if (_1.P4 != 0)
+		if (p1.P4 != 0)
 		{
-			P4 = _1.P4;
+			P4 = p1.P4;
 		}
-		if (_1.P5 != 0)
+		if (p1.P5 != 0)
 		{
-			P5 = _1.P5;
+			P5 = p1.P5;
 		}
 		if (PropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			PropertiesList_ = CommonFields.TempCommonPropertyInfos;
-			PropertiesList_.Add(_1.PropertiesList_);
+			PropertiesList_.Add(p1.PropertiesList_);
 			if (PropertiesList_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -732,62 +732,62 @@ public sealed class ConfigDataTearlessGateBufInfo : IMessage<ConfigDataTearlessG
 		}
 		else
 		{
-			PropertiesList_.Add(_1.PropertiesList_);
+			PropertiesList_.Add(p1.PropertiesList_);
 		}
-		if (_1.RemoveAfterTrigger)
+		if (p1.RemoveAfterTrigger)
 		{
-			RemoveAfterTrigger = _1.RemoveAfterTrigger;
+			RemoveAfterTrigger = p1.RemoveAfterTrigger;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.IconBg.Length != 0)
+		if (p1.IconBg.Length != 0)
 		{
-			IconBg = _1.IconBg;
+			IconBg = p1.IconBg;
 		}
-		if (_1.BufSpine.Length != 0)
+		if (p1.BufSpine.Length != 0)
 		{
-			BufSpine = _1.BufSpine;
+			BufSpine = p1.BufSpine;
 		}
-		if (_1.BufSpineProperty != 0)
+		if (p1.BufSpineProperty != 0)
 		{
-			BufSpineProperty = _1.BufSpineProperty;
+			BufSpineProperty = p1.BufSpineProperty;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FuncType_ = (TearlessGateBufFuncType)_1.ReadEnum();
+				FuncType_ = (TearlessGateBufFuncType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (ActiveCondIds_ == CommonFields.DefaultInts)
 				{
 					ActiveCondIds_ = CommonFields.TempInts;
-					ActiveCondIds_.AddEntriesFrom(_1, _repeated_ActiveCondIds_codec);
+					ActiveCondIds_.AddEntriesFrom(p1, _repeated_ActiveCondIds_codec);
 					if (ActiveCondIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -799,32 +799,32 @@ public sealed class ConfigDataTearlessGateBufInfo : IMessage<ConfigDataTearlessG
 				}
 				else
 				{
-					ActiveCondIds_.AddEntriesFrom(_1, _repeated_ActiveCondIds_codec);
+					ActiveCondIds_.AddEntriesFrom(p1, _repeated_ActiveCondIds_codec);
 				}
 				break;
 			case 40u:
-				StageType_ = (TearlessGateStageType)_1.ReadEnum();
+				StageType_ = (TearlessGateStageType)p1.ReadEnum();
 				break;
 			case 48u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 56u:
-				P2 = _1.ReadInt32();
+				P2 = p1.ReadInt32();
 				break;
 			case 64u:
-				P3 = _1.ReadInt32();
+				P3 = p1.ReadInt32();
 				break;
 			case 72u:
-				P4 = _1.ReadInt32();
+				P4 = p1.ReadInt32();
 				break;
 			case 80u:
-				P5 = _1.ReadInt32();
+				P5 = p1.ReadInt32();
 				break;
 			case 90u:
 				if (PropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					PropertiesList_ = CommonFields.TempCommonPropertyInfos;
-					PropertiesList_.AddEntriesFrom(_1, _repeated_PropertiesList_codec);
+					PropertiesList_.AddEntriesFrom(p1, _repeated_PropertiesList_codec);
 					if (PropertiesList_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -836,29 +836,29 @@ public sealed class ConfigDataTearlessGateBufInfo : IMessage<ConfigDataTearlessG
 				}
 				else
 				{
-					PropertiesList_.AddEntriesFrom(_1, _repeated_PropertiesList_codec);
+					PropertiesList_.AddEntriesFrom(p1, _repeated_PropertiesList_codec);
 				}
 				break;
 			case 96u:
-				RemoveAfterTrigger = _1.ReadBool();
+				RemoveAfterTrigger = p1.ReadBool();
 				break;
 			case 106u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				IconBg = string.Intern(_1.ReadString());
+				IconBg = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				BufSpine = string.Intern(_1.ReadString());
+				BufSpine = string.Intern(p1.ReadString());
 				break;
 			case 128u:
-				BufSpineProperty = _1.ReadInt32();
+				BufSpineProperty = p1.ReadInt32();
 				break;
 			case 138u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 146u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

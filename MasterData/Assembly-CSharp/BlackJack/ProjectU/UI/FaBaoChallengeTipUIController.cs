@@ -27,13 +27,13 @@ public class FaBaoChallengeTipUIController : UIControllerBase
 		m_closeSelfUI.AddSelfUIFromRoot(gameObject);
 		m_closeSelfUI.EventOnCloseUI += () =>
 		{
-			m_descGroup.SetActiveSafely(_1: false);
+			m_descGroup.SetActiveSafely(p2: false);
 		};
 		m_btn.OnClick.AddListener(() =>
 		{
 			if (!m_closeSelfUI.m_isOpen)
 			{
-				m_descGroup.SetActiveSafely(_1: true);
+				m_descGroup.SetActiveSafely(p2: true);
 				m_closeSelfUI.OpenUI();
 			}
 		});
@@ -41,8 +41,8 @@ public class FaBaoChallengeTipUIController : UIControllerBase
 
 	public void Init()
 	{
-		m_descGroup.SetActiveSafely(_1: false);
-		BattleActorFaBao battleActorFaBao = BattleHelper._0024yUb();
+		m_descGroup.SetActiveSafely(p2: false);
+		BattleActorFaBao battleActorFaBao = BattleHelper._0024FVb();
 		ConfigDataFaBaoLevelInfo levelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(battleActorFaBao._0024Hj()).GetLevelInfo(battleActorFaBao._0024hj().CurLevel.Level);
 		ConfigDataFaBaoChallengeFabaoLevelInfo configDataFaBaoChallengeFabaoLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeFabaoLevelInfo(levelInfo.ID);
 		if (configDataFaBaoChallengeFabaoLevelInfo != null)

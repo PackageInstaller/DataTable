@@ -7,9 +7,9 @@ public sealed class FlowerPoolNodeUnlockNetTask : NetWorkTaskBase
 {
 	private int m_nodeId;
 
-	public FlowerPoolNodeUnlockNetTask(int _1)
+	public FlowerPoolNodeUnlockNetTask(int p1)
 	{
-		m_nodeId = _1;
+		m_nodeId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,9 +36,9 @@ public sealed class FlowerPoolNodeUnlockNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendUnlockFlowerPoolNodeReq(m_nodeId);
 	}
 
-	private void OnUnlockFlowerPoolNodeAck(int _1)
+	private void OnUnlockFlowerPoolNodeAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

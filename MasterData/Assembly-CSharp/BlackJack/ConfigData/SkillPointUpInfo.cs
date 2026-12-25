@@ -24,7 +24,7 @@ public sealed class SkillPointUpInfo : IMessage<SkillPointUpInfo>, IMessage, IEq
 	public static MessageParser<SkillPointUpInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(190);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(193);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class SkillPointUpInfo : IMessage<SkillPointUpInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public SkillPointUpInfo(SkillPointUpInfo _1)
+	public SkillPointUpInfo(SkillPointUpInfo p1)
 		: this()
 	{
-		Cost_ = _1.Cost_;
-		SPNum_ = _1.SPNum_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Cost_ = p1.Cost_;
+		SPNum_ = p1.SPNum_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class SkillPointUpInfo : IMessage<SkillPointUpInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SkillPointUpInfo);
+		return Equals(p1 as SkillPointUpInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SkillPointUpInfo _1)
+	public bool Equals(SkillPointUpInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Cost != _1.Cost)
+		if (Cost != p1.Cost)
 		{
 			return false;
 		}
-		if (SPNum != _1.SPNum)
+		if (SPNum != p1.SPNum)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class SkillPointUpInfo : IMessage<SkillPointUpInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Cost != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Cost);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Cost);
 		}
 		if (SPNum != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SPNum);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SPNum);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class SkillPointUpInfo : IMessage<SkillPointUpInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SkillPointUpInfo _1)
+	public void MergeFrom(SkillPointUpInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Cost != 0)
+			if (p1.Cost != 0)
 			{
-				Cost = _1.Cost;
+				Cost = p1.Cost;
 			}
-			if (_1.SPNum != 0)
+			if (p1.SPNum != 0)
 			{
-				SPNum = _1.SPNum;
+				SPNum = p1.SPNum;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Cost = _1.ReadInt32();
+				Cost = p1.ReadInt32();
 				break;
 			case 16u:
-				SPNum = _1.ReadInt32();
+				SPNum = p1.ReadInt32();
 				break;
 			}
 		}

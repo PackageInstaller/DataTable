@@ -124,6 +124,9 @@ public class StoreUICtrl : UIControllerBase
 	[AutoBind("./BottomTabGroup/MonthCardAndPackageBottomGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_goGiftTab;
 
+	[AutoBind("./BottomTabGroup/MonthCardAndPackageBottomGroup/TabScrollView", AutoBindAttribute.InitState.NotInit, false)]
+	private ScrollRect m_scrollGiftTab;
+
 	[AutoBind("./BottomTabGroup/MonthCardAndPackageBottomGroup/TabScrollView/Viewport/Content", AutoBindAttribute.InitState.NotInit, false)]
 	public Transform m_goGiftTabRoot;
 
@@ -183,9 +186,9 @@ public class StoreUICtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		SetButtonClickListener("m_toggleRecharge", (UIControllerBase uIControllerBase) =>
+		SetButtonClickListener("m_toggleRecharge", (UIControllerBase p2) =>
 		{
-			ShowRechargeShop(StoreId.StoreId_Recharge, uIControllerBase);
+			ShowRechargeShop(StoreId.StoreId_Recharge, p2);
 		});
 		SetButtonClickListener("m_toggleGift", ShowGiftShop);
 		SetButtonClickListener("m_toggleShop", ShowGoldShop);
@@ -239,7 +242,7 @@ public class StoreUICtrl : UIControllerBase
 		m_giftandpri.giftPanel.BuyOperation = OnBuyGiftGoods;
 		m_giftandpri.privilegePanel.BuyOperation = OnBuyPrivilegeGoods;
 		m_btnChr.onClick.AddListener(OnNPCClick);
-		m_uiStateDlg.SetToUIStateExtra("Close", true);
+		m_uiStateDlg.SetToUIStateExtra("Close", p2: true);
 		m_skinTabBtns = m_goSkinTab.GetComponentsInChildren<ButtonEx>();
 		for (int num = 0; num < m_skinTabBtns.Length; num++)
 		{
@@ -250,8 +253,8 @@ public class StoreUICtrl : UIControllerBase
 				OnSkinTabBtnClick(tabIdx);
 			});
 			obj.GetComponent<CommonUIStateController>().SetToUIStateExtra((tabIdx == 0) ? "Select" : "Unselect");
-			int num2 = ((num < m_filterSubTabIds.Length) ? m_filterSubTabIds[num] : 0);
-			obj.GetComponent<RedPointComponent>()._0024hpb(0, num2);
+			int p = ((num < m_filterSubTabIds.Length) ? m_filterSubTabIds[num] : 0);
+			obj.GetComponent<RedPointComponent>()._0024OPb(0, p);
 		}
 	}
 
@@ -265,22 +268,22 @@ public class StoreUICtrl : UIControllerBase
 	{
 		if (m_commonUIState != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 		}
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: true);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
 	public UIProcess CreateHideUIProcess()
 	{
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: false);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
@@ -288,68 +291,70 @@ public class StoreUICtrl : UIControllerBase
 	{
 		foreach (GameObject child in m_panelUIState.gameObject.GetChildren())
 		{
-			child.SetActiveSafely(_1: false);
+			child.SetActiveSafely(p2: false);
 		}
 		m_giftandpri.ResetGiftFilter();
 	}
 
-	public void OnShowEnd(int _1, StoreId _1)
+	public void OnShowEnd(int p1, StoreId p2)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return;
 		}
-		if (m_goldStoreCtrl.isActiveAndEnabled && _1 > 0)
+		if (m_goldStoreCtrl.isActiveAndEnabled && p1 > 0)
 		{
-			if (!m_goldStoreCtrl.TrySelectGoods(_1) && _1 == StoreId.StoreId_OldWorldClassic && m_taskBelong != null && m_taskBelong.TryGetInitStoreNeedInfo(out var _2, out var _))
+			if (!m_goldStoreCtrl.TrySelectGoods(p1) && p2 == StoreId.StoreId_OldWorldClassic && m_taskBelong != null && m_taskBelong.TryGetInitStoreNeedInfo(out var p3, out var _))
 			{
-				m_goldStoreCtrl.TrySelectGoodsByItemId(_2);
+				m_goldStoreCtrl.TrySelectGoodsByItemId(p3);
 			}
 		}
 		else if (m_giftandpri.giftPanel.isActiveAndEnabled)
 		{
-			if (_1 > 0)
+			if (p1 > 0)
 			{
-				m_giftandpri.giftPanel.SelectGoods(_1);
+				m_giftandpri.giftPanel.SelectGoods(p1);
 			}
-			else if (StoreGiftUtility.ShowFilterStoreIds.Contains(_1))
+			else if (StoreGiftUtility.ShowFilterStoreIds.Contains(p2))
 			{
-				int num = StoreGiftUtility.GetFilterIndexWhichContainItem(Math.Abs(_1)) + 1;
-				m_giftFilterUICtrl.UpdateFilter(_1: true, _1: true, num);
+				int num = StoreGiftUtility.GetFilterIndexWhichContainItem(Math.Abs(p1)) + 1;
+				m_giftFilterUICtrl.UpdateFilter(p1: true, p2: true, num);
 				if (num > 0)
 				{
-					OnGiftStoreFilter(new HashSet<int> { Math.Abs(_1) });
+					OnGiftStoreFilter(new HashSet<int> { Math.Abs(p1) });
 				}
 			}
 		}
-		else if (m_exchangeStoreCtrl.isActiveAndEnabled && _1 > 0)
+		else if (m_exchangeStoreCtrl.isActiveAndEnabled && p1 > 0)
 		{
-			m_exchangeStoreCtrl.SelectGoods(_1);
+			m_exchangeStoreCtrl.SelectGoods(p1);
 		}
 	}
 
-	public void ShowStore(StoreId _1, bool _1 = false, int _1 = 0)
+	public void ShowStore(StoreId p1, bool p2 = false, int p3 = 0)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case StoreId.StoreId_Gift:
 		case StoreId.StoreId_Privilege:
 		case StoreId.StoreId_SpGift:
 		case StoreId.StoreId_BackGift:
+		case StoreId.StoreId_GiftFree:
 		case StoreId.StoreId_LevelGift:
 		case StoreId.StoreId_LevelGiftFree:
 		case StoreId.StoreId_NewPlayerLimitGiftFree:
 		case StoreId.StoreId_NewPlayerLimitGift:
-			ShowGiftShop(_1, _1);
+		case StoreId.StoreId_EveryStore:
+			ShowGiftShop(p1, p2);
 			break;
 		case StoreId.StoreId_Recharge:
 		case StoreId.StoreId_RechargeActivity:
-			ShowRechargeShop(_1, null);
+			ShowRechargeShop(p1, null);
 			break;
 		case StoreId.StoreId_SkinHero:
-			if (_1)
+			if (p2)
 			{
-				m_subTabId = _1;
+				m_subTabId = p3;
 			}
 			else
 			{
@@ -358,67 +363,71 @@ public class StoreUICtrl : UIControllerBase
 			ShowSkinShop(null);
 			break;
 		default:
-			if (StoreExchangePanel2.ContainStoreType.Contains(_1))
+			if (StoreExchangePanel2.ContainStoreType.Contains(p1))
 			{
-				ShowExchangeShop(_1);
+				ShowExchangeShop(p1);
 			}
 			else
 			{
-				ShowGoldShop(_1);
+				ShowGoldShop(p1);
 			}
 			break;
 		}
-		m_prevBagSoulCount = GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count();
+		m_prevBagSoulCount = GameStaticVar.gamePlayer._0024niD<SoulItemInfo>().Count();
 	}
 
-	public UIProcess CreatePanelUIProcess(string _1, bool _1 = false)
+	public UIProcess CreatePanelUIProcess(string p1, bool p2 = false)
 	{
 		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Parallel, (Action<bool> action) =>
 		{
-			m_giftFilterUICtrl.UpdateFilter(false);
+			m_giftFilterUICtrl.UpdateFilter(p1: false);
 			action(obj: true);
-		}, (Action<bool> action) =>
+		}, (Action<bool> p3) =>
 		{
-			m_panelUIState.SetToUIStateExtra(_1, _1, _1: true, action);
+			m_panelUIState.SetToUIStateExtra(p1, p2, p3: true, p3);
 		});
 	}
 
-	private void ShowRechargeShop(StoreId _1, UIControllerBase _1)
+	private void ShowRechargeShop(StoreId p1, UIControllerBase p2)
 	{
-		if (!(_1 != null) || !(m_curToggle == m_toggleRecharge))
+		if (!(p2 != null) || !(m_curToggle == m_toggleRecharge))
 		{
-			m_taskBelong.PlayUIProcessSafe(CreatePanelUIProcess("Recharge"), false);
-			m_rechargeStoreCtrl.Show(_1);
+			m_taskBelong.PlayUIProcessSafe(CreatePanelUIProcess("Recharge"), p2: false);
+			m_rechargeStoreCtrl.Show(p1);
 			m_toggleRecharge.GetComponent<CommonUIStateController>().SetToUIStateExtra("Select");
 			m_toggleGift.GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselect");
 			m_toggleShop.GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselect");
 			m_toggleSkin.GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselect");
 			m_curToggle = m_toggleRecharge;
-			m_goShopTab.SetActiveSafely(_1: false);
-			m_goGiftTab.SetActiveSafely(_1: false);
-			m_goSkinTab.SetActiveSafely(_1: false);
-			m_storeCurrencyCtrl.Show(null, _1: true);
+			m_goShopTab.SetActiveSafely(p2: false);
+			m_goGiftTab.SetActiveSafely(p2: false);
+			m_goSkinTab.SetActiveSafely(p2: false);
+			m_storeCurrencyCtrl.Show(null, p2: true);
 		}
 	}
 
-	private void ShowGiftShop(UIControllerBase _1)
+	private void ShowGiftShop(UIControllerBase p1)
 	{
-		if (!(_1 != null) || !(m_curToggle == m_toggleGift))
+		if (!(p1 != null) || !(m_curToggle == m_toggleGift))
 		{
 			ShowGiftShop(StoreId.StoreId_SpGift);
 		}
 	}
 
-	private void ShowGiftShop(StoreId _1, bool _1 = false)
+	private void ShowGiftShop(StoreId p1, bool p2 = false)
 	{
-		m_giftandpri.UpdateContent(_1);
+		if (p1 == StoreId.StoreId_GiftFree)
+		{
+			p1 = StoreId.StoreId_EveryStore;
+		}
+		m_giftandpri.UpdateContent(p1);
 		if (m_giftandpri.m_showStoreId != StoreId.StoreId_Privilege)
 		{
-			m_taskBelong.PlayUIProcessSafe(CreatePanelUIProcess("Package"), false);
+			m_taskBelong.PlayUIProcessSafe(CreatePanelUIProcess("Package"), p2: false);
 			bool flag = StoreUtil.IsNewVersion();
 			int num = (flag ? (-1) : 0);
-			_1 = flag | _1;
-			m_giftFilterUICtrl.UpdateFilter(_1: true, _1, num);
+			p2 = flag | p2;
+			m_giftFilterUICtrl.UpdateFilter(StoreGiftUtility.ShowFilterStoreIds.Contains(m_giftandpri.m_showStoreId), p2, num);
 			if (num < 0)
 			{
 				StoreUtil.ClearNewVersion();
@@ -426,85 +435,88 @@ public class StoreUICtrl : UIControllerBase
 		}
 		else
 		{
-			m_taskBelong.PlayUIProcessSafe(CreatePanelUIProcess("MonthCard"), false);
+			m_taskBelong.PlayUIProcessSafe(CreatePanelUIProcess("MonthCard"), p2: false);
 		}
 		m_toggleRecharge.GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselect");
 		m_toggleGift.GetComponent<CommonUIStateController>().SetToUIStateExtra("Select");
 		m_toggleShop.GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselect");
 		m_toggleSkin.GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselect");
 		m_curToggle = m_toggleGift;
-		m_goShopTab.SetActiveSafely(_1: false);
-		m_goGiftTab.SetActiveSafely(_1: true);
-		m_goRechargeTab.SetActiveSafely(_1: false);
-		m_goSkinTab.SetActiveSafely(_1: false);
-		m_storeCurrencyCtrl.Show(null, _1: true);
+		m_goShopTab.SetActiveSafely(p2: false);
+		m_goGiftTab.SetActiveSafely(p2: true);
+		m_goRechargeTab.SetActiveSafely(p2: false);
+		m_goSkinTab.SetActiveSafely(p2: false);
+		Canvas.ForceUpdateCanvases();
+		m_scrollGiftTab.StopMovement();
+		m_scrollGiftTab.horizontalNormalizedPosition = 0f;
+		m_storeCurrencyCtrl.Show(null, p2: true);
 	}
 
-	private void ShowGoldShop(UIControllerBase _1)
+	private void ShowGoldShop(UIControllerBase p1)
 	{
-		if (!(_1 != null) || !(m_curToggle == m_toggleShop))
+		if (!(p1 != null) || !(m_curToggle == m_toggleShop))
 		{
 			ShowGoldShop(StoreId.StoreId_Crystal);
 		}
 	}
 
-	private void ShowGoldShop(StoreId _1)
+	private void ShowGoldShop(StoreId p1)
 	{
-		m_taskBelong.PlayUIProcessSafe(CreatePanelUIProcess("Shop", m_exchangeStoreCtrl.isActiveAndEnabled), false);
-		m_goldStoreCtrl.UpdateContent(_1);
+		m_taskBelong.PlayUIProcessSafe(CreatePanelUIProcess("Shop", m_exchangeStoreCtrl.isActiveAndEnabled), p2: false);
+		m_goldStoreCtrl.UpdateContent(p1);
 		m_toggleRecharge.GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselect");
 		m_toggleGift.GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselect");
 		m_toggleShop.GetComponent<CommonUIStateController>().SetToUIStateExtra("Select");
 		m_toggleSkin.GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselect");
 		m_curToggle = m_toggleShop;
-		m_goShopTab.SetActiveSafely(_1: true);
-		m_goGiftTab.SetActiveSafely(_1: false);
-		m_goRechargeTab.SetActiveSafely(_1: false);
-		m_goSkinTab.SetActiveSafely(_1: false);
+		m_goShopTab.SetActiveSafely(p2: true);
+		m_goGiftTab.SetActiveSafely(p2: false);
+		m_goRechargeTab.SetActiveSafely(p2: false);
+		m_goSkinTab.SetActiveSafely(p2: false);
 		m_storeCurrencyCtrl.Show(m_goldStoreCtrl.useCurrency);
 	}
 
-	private void ShowExchangeShop(StoreId _1)
+	private void ShowExchangeShop(StoreId p1)
 	{
-		m_taskBelong.PlayUIProcessSafe(CreatePanelUIProcess("Exchange", m_goldStoreCtrl.isActiveAndEnabled), false);
-		m_exchangeStoreCtrl.UpdateContent(_1);
+		m_taskBelong.PlayUIProcessSafe(CreatePanelUIProcess("Exchange", m_goldStoreCtrl.isActiveAndEnabled), p2: false);
+		m_exchangeStoreCtrl.UpdateContent(p1);
 		m_toggleRecharge.GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselect");
 		m_toggleGift.GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselect");
 		m_toggleShop.GetComponent<CommonUIStateController>().SetToUIStateExtra("Select");
 		m_toggleSkin.GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselect");
 		m_curToggle = m_toggleShop;
-		m_goShopTab.SetActiveSafely(_1: true);
-		m_goGiftTab.SetActiveSafely(_1: false);
-		m_goRechargeTab.SetActiveSafely(_1: false);
-		m_goSkinTab.SetActiveSafely(_1: false);
+		m_goShopTab.SetActiveSafely(p2: true);
+		m_goGiftTab.SetActiveSafely(p2: false);
+		m_goRechargeTab.SetActiveSafely(p2: false);
+		m_goSkinTab.SetActiveSafely(p2: false);
 		m_storeCurrencyCtrl.ShowItems(m_exchangeStoreCtrl.UseItemList);
 	}
 
-	private void ShowSkinShop(UIControllerBase _1)
+	private void ShowSkinShop(UIControllerBase p1)
 	{
-		if (!(_1 != null) || !(m_curToggle == m_toggleSkin))
+		if (!(p1 != null) || !(m_curToggle == m_toggleSkin))
 		{
-			m_taskBelong.PlayUIProcessSafe(CreatePanelUIProcess("Skin"), false);
-			int num;
-			if (_1 == null)
+			m_taskBelong.PlayUIProcessSafe(CreatePanelUIProcess("Skin"), p2: false);
+			int p2;
+			if (p1 == null)
 			{
-				num = ((m_subTabId.HasValue && m_filterSubTabIds.Contains(m_subTabId.Value)) ? m_subTabId.Value : m_skinStoreCtrl.filterTabId);
+				p2 = ((m_subTabId.HasValue && m_filterSubTabIds.Contains(m_subTabId.Value)) ? m_subTabId.Value : m_skinStoreCtrl.filterTabId);
 			}
 			else
 			{
-				num = m_filterSubTabIds.FirstOrDefault();
+				p2 = m_filterSubTabIds.FirstOrDefault();
 			}
-			num = UpdateSkinTabSelectState(num, _1: true);
-			m_skinStoreCtrl.UpdateContent(num);
+			p2 = UpdateSkinTabSelectState(p2, p2: true);
+			m_skinStoreCtrl.UpdateContent(p2);
 			m_toggleRecharge.GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselect");
 			m_toggleGift.GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselect");
 			m_toggleShop.GetComponent<CommonUIStateController>().SetToUIStateExtra("Unselect");
 			m_toggleSkin.GetComponent<CommonUIStateController>().SetToUIStateExtra("Select");
 			m_curToggle = m_toggleSkin;
-			m_goShopTab.SetActiveSafely(_1: false);
-			m_goGiftTab.SetActiveSafely(_1: false);
-			m_goRechargeTab.SetActiveSafely(_1: false);
-			m_goSkinTab.SetActiveSafely(_1: true);
+			m_goShopTab.SetActiveSafely(p2: false);
+			m_goGiftTab.SetActiveSafely(p2: false);
+			m_goRechargeTab.SetActiveSafely(p2: false);
+			m_goSkinTab.SetActiveSafely(p2: true);
 			m_storeCurrencyCtrl.Show(new List<CurrencyType>
 			{
 				CurrencyType.CurrencyType_SkinTicket,
@@ -524,12 +536,12 @@ public class StoreUICtrl : UIControllerBase
 		m_storeCurrencyCtrl.ShowItems(m_exchangeStoreCtrl.UseItemList);
 	}
 
-	private void OnChangeShowStore(StoreId _1)
+	private void OnChangeShowStore(StoreId p1)
 	{
-		ShowStore(_1);
+		ShowStore(p1);
 	}
 
-	private int UpdateSkinTabSelectState(int _1, bool _1 = false)
+	private int UpdateSkinTabSelectState(int p1, bool p2 = false)
 	{
 		for (int i = 0; i < m_skinTabBtns.Length; i++)
 		{
@@ -539,21 +551,21 @@ public class StoreUICtrl : UIControllerBase
 			}
 			int num = m_filterSubTabIds[i];
 			ButtonEx buttonEx = m_skinTabBtns[i];
-			if (_1 && !StoreSkinPanel.HasAnyValidGoods(num))
+			if (p2 && !StoreSkinPanel.HasAnyValidGoods(num))
 			{
-				buttonEx.SetActiveSafely(_1: false);
-				if (num == _1)
+				buttonEx.SetActiveSafely(p2: false);
+				if (num == p1)
 				{
-					_1 = 0;
+					p1 = 0;
 				}
 			}
 			else
 			{
-				buttonEx.SetActiveSafely(_1: true);
-				buttonEx.GetComponent<CommonUIStateController>().SetToUIStateExtra((num == _1) ? "Select" : "Unselect");
+				buttonEx.SetActiveSafely(p2: true);
+				buttonEx.GetComponent<CommonUIStateController>().SetToUIStateExtra((num == p1) ? "Select" : "Unselect");
 			}
 		}
-		return _1;
+		return p1;
 	}
 
 	public void Refresh()
@@ -567,42 +579,42 @@ public class StoreUICtrl : UIControllerBase
 		StoreUITask.UpdateRedPoint();
 	}
 
-	private void OnGiftStoreFilter(HashSet<int> _1)
+	private void OnGiftStoreFilter(HashSet<int> p1)
 	{
-		m_giftandpri.RefreshGiftPanelWithFilter(_1);
+		m_giftandpri.RefreshGiftPanelWithFilter(p1);
 	}
 
-	private void OnRandStoreItemBuyAck(int _1, List<BagItem> _1)
+	private void OnRandStoreItemBuyAck(int p1, List<BagItem> p2)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		Refresh();
-		if (_1 != null && _1.Count > 0)
+		if (p2 != null && p2.Count > 0)
 		{
-			bool rewardContainSoulStone = _1.Any((BagItem bagItem) => bagItem.m_type == ItemType.ItemType_Soul);
-			ShowRewardUITask.StartUITask(_1, _1: false, () =>
+			bool rewardContainSoulStone = p2.Any((BagItem bagItem) => bagItem.m_type == ItemType.ItemType_Soul);
+			ShowRewardUITask.StartUITask(p2, p2: false, () =>
 			{
 				CheckBagSoulFull(rewardContainSoulStone);
 			});
 		}
 	}
 
-	private void OnFixedStoreBuytemAck(int _1, int _1, int _1, List<BagItem> _1)
+	private void OnFixedStoreBuytemAck(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			StoreUITask.HandleNetError(_1, _1, _1);
+			StoreUITask.HandleNetError(p2, p3, p1);
 			return;
 		}
-		Debug.Log("OnBuyItemAck:" + _1);
+		Debug.Log("OnBuyItemAck:" + p1);
 		Refresh();
-		if (_1 != null && _1.Count > 0)
+		if (p4 != null && p4.Count > 0)
 		{
-			bool rewardContainSoulStone = _1.Any((BagItem bagItem) => bagItem.m_type == ItemType.ItemType_Soul);
-			ShowRewardUITask.StartUITask(_1, _1: false, () =>
+			bool rewardContainSoulStone = p4.Any((BagItem bagItem) => bagItem.m_type == ItemType.ItemType_Soul);
+			ShowRewardUITask.StartUITask(p4, p2: false, () =>
 			{
 				CheckBagSoulFull(rewardContainSoulStone);
 			});
@@ -613,31 +625,31 @@ public class StoreUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnBuyGoldGoods(int _1, GoldWareItemData _1)
+	private void OnBuyGoldGoods(int p1, GoldWareItemData p2)
 	{
-		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(_1);
+		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(p1);
 		if (configDataStoreInfo == null)
 		{
-			Debug.Log("Miss Store:" + _1);
+			Debug.Log("Miss Store:" + p1);
 			return;
 		}
 		if (configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 		{
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD(_1);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024fvD(p1);
 			if (fixedStore == null)
 			{
-				Debug.Log("Miss FixedStore:" + _1);
+				Debug.Log("Miss FixedStore:" + p1);
 				return;
 			}
-			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1.storeitemId);
+			FixedStoreItem fixedStoreItem = fixedStore._0024rIb(p2.storeitemId);
 			if (fixedStoreItem == null)
 			{
-				Debug.Log("Miss StoreItem:" + _1.storeitemId);
+				Debug.Log("Miss StoreItem:" + p2.storeitemId);
 				return;
 			}
-			if (fixedStoreItem._0024wHb())
+			if (fixedStoreItem._0024cIb())
 			{
-				Debug.Log("SelOut StoreItem:" + _1.storeitemId);
+				Debug.Log("SelOut StoreItem:" + p2.storeitemId);
 				return;
 			}
 			if (fixedStoreItem.LockType == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel)
@@ -652,168 +664,168 @@ public class StoreUICtrl : UIControllerBase
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeStoreLevelWarning1);
 			}
-			ItemInfo itemInfo = fixedStoreItem._0024MHb();
+			ItemInfo itemInfo = fixedStoreItem._0024Sib();
 			if (UIUtility.GetItemFunType(itemInfo.ItemId, itemInfo.ItemType) == ItemFunType.ItemFunType_SelfSelectedBox)
 			{
 				BagItem bagit = new BagItem(itemInfo.ItemType, itemInfo.ItemId, 1);
 				BuyFuncParam.Clear();
-				BuyFuncParam.Add(_1);
-				BuyFuncParam.Add(_1);
-				bagGiftTask = BagGiftUITask.StartUITask(bagit, OnSelectTreasureItem, BagGiftUITask.ItemUseType.Store, null, 0, 1, 0, null, delegate
+				BuyFuncParam.Add(p1);
+				BuyFuncParam.Add(p2);
+				bagGiftTask = BagGiftUITask.StartUITask(bagit, OnSelectTreasureItem, BagGiftUITask.ItemUseType.Store, null, 0, 1, 0, null, (bool flag) =>
 				{
-					TrySelectTreasureItem(_1.storeitemId, bagit);
+					TrySelectTreasureItem(p2.storeitemId, bagit);
 				});
 			}
 			else
 			{
-				GoldItemBuyReq(_1, _1);
+				GoldItemBuyReq(p1, p2);
 			}
 			return;
 		}
-		PlayerContext.GamePlayer._0024kzd(_1, out var _2, out var _);
-		if (_2 == null)
+		PlayerContext.GamePlayer._0024maD(p1, out var p3, out var _);
+		if (p3 == null)
 		{
-			Debug.Log("Miss RStore" + _1);
+			Debug.Log("Miss RStore" + p1);
 			return;
 		}
-		RandomStoreItem randomStoreItem = _2._0024Tkb(_1.storeitemIdx);
+		RandomStoreItem randomStoreItem = p3._0024ZKb(p2.storeitemIdx);
 		if (randomStoreItem == null)
 		{
-			Debug.Log("Miss RStoreItem" + _1.storeitemIdx);
+			Debug.Log("Miss RStoreItem" + p2.storeitemIdx);
 			return;
 		}
 		if (randomStoreItem.Bought)
 		{
-			Debug.Log("Bought RStoreItem" + _1.storeitemIdx);
+			Debug.Log("Bought RStoreItem" + p2.storeitemIdx);
 			return;
 		}
-		ItemInfo itemInfo2 = randomStoreItem._0024ykb();
+		ItemInfo itemInfo2 = randomStoreItem._0024elb();
 		if (UIUtility.GetItemFunType(itemInfo2.ItemId, itemInfo2.ItemType) == ItemFunType.ItemFunType_SelfSelectedBox)
 		{
 			BuyFuncParam.Clear();
-			BuyFuncParam.Add(_1);
-			BuyFuncParam.Add(_1);
+			BuyFuncParam.Add(p1);
+			BuyFuncParam.Add(p2);
 			BagItem bagit2 = new BagItem(itemInfo2.ItemType, itemInfo2.ItemId, 1);
-			bagGiftTask = BagGiftUITask.StartUITask(bagit2, OnSelectTreasureItem, BagGiftUITask.ItemUseType.Store, null, 0, 1, 0, null, delegate
+			bagGiftTask = BagGiftUITask.StartUITask(bagit2, OnSelectTreasureItem, BagGiftUITask.ItemUseType.Store, null, 0, 1, 0, null, (bool flag) =>
 			{
-				TrySelectTreasureItem(_1.storeitemId, bagit2);
+				TrySelectTreasureItem(p2.storeitemId, bagit2);
 			});
 		}
 		else
 		{
-			GoldItemBuyReq(_1, _1);
+			GoldItemBuyReq(p1, p2);
 		}
 	}
 
-	private void OnBuyExchangeGoods(int _1, StoreExchangeItemData2 _1)
+	private void OnBuyExchangeGoods(int p1, StoreExchangeItemData2 p2)
 	{
-		if (_1.useItem)
+		if (p2.useItem)
 		{
-			PlayerContext.GamePlayer._0024duD(_1);
+			PlayerContext.GamePlayer._0024fvD(p1);
 			BuyFuncParam.Clear();
-			BuyFuncParam.Add(_1);
-			BuyFuncParam.Add(_1);
-			int maxExchangeCount = GetMaxExchangeCount(_1.itemfix);
-			ExchangeItemBuyUITask.StartTask(_1.itemfix, maxExchangeCount, OnBuyCtrlRet);
+			BuyFuncParam.Add(p1);
+			BuyFuncParam.Add(p2);
+			int maxExchangeCount = GetMaxExchangeCount(p2.itemfix);
+			ExchangeItemBuyUITask.StartTask(p2.itemfix, maxExchangeCount, OnBuyCtrlRet);
 			return;
 		}
-		FixedStoreItem itemfix = _1.itemfix;
-		GoldWareItemData goldWareItemData = new GoldWareItemData
+		FixedStoreItem itemfix = p2.itemfix;
+		GoldWareItemData p3 = new GoldWareItemData
 		{
-			currencyType = itemfix._0024nHb(),
-			info = itemfix._0024MHb(),
-			price = itemfix._0024NHb(GameStaticVar.gamePlayer._0024NTd()),
-			storeitemId = itemfix._0024mHb(),
-			storeitemIdx = _1.index,
-			showrefresh = itemfix._0024XHb(),
-			refreshTime = itemfix._0024yHb(),
-			limittimes = itemfix._0024THb(),
-			maxtimes = itemfix._0024uHb(),
+			currencyType = itemfix._0024tib(),
+			info = itemfix._0024Sib(),
+			price = itemfix._0024Tib(GameStaticVar.gamePlayer._0024PUd()),
+			storeitemId = itemfix._0024sib(),
+			storeitemIdx = p2.index,
+			showrefresh = itemfix._0024DIb(),
+			refreshTime = itemfix._0024eIb(),
+			limittimes = itemfix._0024Zib(),
+			maxtimes = itemfix._0024aIb(),
 			refreshType = itemfix.RefreshType,
 			resetParam = itemfix.ResetParam,
 			lockedType = itemfix.LockType,
-			lockParam1 = itemfix._0024dib(),
-			lockLevel = itemfix._0024Dib(),
-			normalprice = itemfix._0024tHb(),
-			hasdiscount = itemfix._0024PHb(GameStaticVar.gamePlayer._0024NTd()),
+			lockParam1 = itemfix._0024jIb(),
+			lockLevel = itemfix._0024JIb(),
+			normalprice = itemfix._0024zib(),
+			hasdiscount = itemfix._0024Vib(GameStaticVar.gamePlayer._0024PUd()),
 			itemrandom = null,
 			itemfix = itemfix
 		};
-		OnBuyGoldGoods(_1, goldWareItemData);
+		OnBuyGoldGoods(p1, p3);
 	}
 
-	private int GetMaxExchangeCount(FixedStoreItem _1)
+	private int GetMaxExchangeCount(FixedStoreItem p1)
 	{
-		long num = ((_1._0024uHb() == 0) ? int.MaxValue : _1._0024uHb());
-		foreach (ItemInfo item in _1._0024sHb())
+		long num = ((p1._0024aIb() == 0) ? int.MaxValue : p1._0024aIb());
+		foreach (ItemInfo item in p1._0024yib())
 		{
 			num = Math.Min(BagUtilty.GetItemNum(item.ItemId, item.ItemType) / item.Count, num);
 		}
 		return (int)num;
 	}
 
-	private void OnBuyGiftGoods(GiftWareItemData _1)
+	private void OnBuyGiftGoods(GiftWareItemData p1)
 	{
-		if (!_1.CanBuy)
+		if (!p1.CanBuy)
 		{
 			return;
 		}
-		if (_1.IsLevelGift || _1.IsNewPlayerLimitGift)
+		if (p1.IsLevelGift || p1.IsNewPlayerLimitGift)
 		{
-			int num = PlayerContext.GamePlayer._0024uiD();
-			int playerBuyMinLevel = _1.PlayerBuyMinLevel;
+			int num = PlayerContext.GamePlayer._0024wjD();
+			int playerBuyMinLevel = p1.PlayerBuyMinLevel;
 			if (num < playerBuyMinLevel)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_LevelGiftStore1, TipWindowUITask.TipType.Normal, playerBuyMinLevel);
 				return;
 			}
 		}
-		if (_1.IsFixStoreItem)
+		if (p1.IsFixStoreItem)
 		{
-			if (UIUtility.GetItemFunType(_1.ItemGold.info.ItemId, _1.ItemGold.info.ItemType) == ItemFunType.ItemFunType_SelfSelectedBox)
+			if (UIUtility.GetItemFunType(p1.ItemGold.info.ItemId, p1.ItemGold.info.ItemType) == ItemFunType.ItemFunType_SelfSelectedBox)
 			{
-				BagItem bagItem = new BagItem(_1.ItemGold.info.ItemType, _1.ItemGold.info.ItemId, 1);
+				BagItem p2 = new BagItem(p1.ItemGold.info.ItemType, p1.ItemGold.info.ItemId, 1);
 				BuyFuncParam.Clear();
 				BuyFuncParam.Add(28);
-				BuyFuncParam.Add(_1.ItemGold);
-				bagGiftTask = BagGiftUITask.StartUITask(bagItem, OnSelectTreasureItem, BagGiftUITask.ItemUseType.Store);
+				BuyFuncParam.Add(p1.ItemGold);
+				bagGiftTask = BagGiftUITask.StartUITask(p2, OnSelectTreasureItem, BagGiftUITask.ItemUseType.Store);
 				return;
 			}
-			StoreId storeId = _1.ItemGold.itemfix.Cfg.StoreID;
+			StoreId storeId = p1.ItemGold.itemfix.Cfg.StoreID;
 			ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetAllConfigDataStoreInfo().Values.FirstOrDefault((ConfigDataStoreInfo configDataStoreInfo2) => configDataStoreInfo2.StoreID == storeId);
 			if (configDataStoreInfo != null)
 			{
-				GoldItemBuyReq(configDataStoreInfo.ID, _1.ItemGold);
+				GoldItemBuyReq(configDataStoreInfo.ID, p1.ItemGold);
 			}
 		}
 		else
 		{
 			BuyFuncParam.Clear();
 			BuyFuncParam.Add(0);
-			BuyFuncParam.Add(_1);
-			if (_1.ItemCfg.GiftType == GiftType.GiftType_Collection)
+			BuyFuncParam.Add(p1);
+			if (p1.ItemCfg.GiftType == GiftType.GiftType_Collection)
 			{
-				StoreCusGiftBuyUITask.StartTask(_1, null, OnBuyCusGiftRet);
+				StoreCusGiftBuyUITask.StartTask(p1, null, OnBuyCusGiftRet);
 			}
 			else
 			{
-				itemBuyTask = StoreItemBuyUITask.StartTask(_1, null, OnBuyCtrlRet);
+				itemBuyTask = StoreItemBuyUITask.StartTask(p1, null, OnBuyCtrlRet);
 			}
 		}
 	}
 
-	private void OnBuyPrivilegeGoods(StorePrivilegeWareItem _1)
+	private void OnBuyPrivilegeGoods(StorePrivilegeWareItem p1)
 	{
 		BuyFuncParam.Clear();
 		BuyFuncParam.Add(0);
-		BuyFuncParam.Add(_1.m_data);
-		itemBuyTask = StoreItemBuyUITask.StartTask(_1.m_data, null, OnBuyCtrlRet);
+		BuyFuncParam.Add(p1.m_data);
+		itemBuyTask = StoreItemBuyUITask.StartTask(p1.m_data, null, OnBuyCtrlRet);
 	}
 
-	private bool OnBuySkinGoods(StoreSkinWareItem _1)
+	private bool OnBuySkinGoods(StoreSkinWareItem p1)
 	{
-		int num = 5;
-		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(num);
+		int p2 = 5;
+		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(p2);
 		if (configDataStoreInfo == null)
 		{
 			Debug.Log("Miss Store: StoreId_SkinHero");
@@ -821,124 +833,124 @@ public class StoreUICtrl : UIControllerBase
 		}
 		if (configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 		{
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD(num);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024fvD(p2);
 			if (fixedStore == null)
 			{
-				Debug.Log("Miss FixedStore:" + num);
+				Debug.Log("Miss FixedStore:" + p2);
 				return false;
 			}
-			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1.m_data.GoldItemDt.storeitemId);
+			FixedStoreItem fixedStoreItem = fixedStore._0024rIb(p1.m_data.GoldItemDt.storeitemId);
 			if (fixedStoreItem == null)
 			{
-				Debug.Log("Miss StoreItem:" + _1.m_data.GoldItemDt.storeitemId);
+				Debug.Log("Miss StoreItem:" + p1.m_data.GoldItemDt.storeitemId);
 				return false;
 			}
-			if (fixedStoreItem._0024wHb())
+			if (fixedStoreItem._0024cIb())
 			{
-				Debug.Log("SelOut StoreItem:" + _1.m_data.GoldItemDt.storeitemId);
+				Debug.Log("SelOut StoreItem:" + p1.m_data.GoldItemDt.storeitemId);
 				return false;
 			}
-			fixedStoreItem._0024MHb();
-			int _2 = int.MinValue;
-			if (PlayerContext.GamePlayer._0024ywd(fixedStore, fixedStoreItem, 1, out _2))
+			fixedStoreItem._0024Sib();
+			int p3 = int.MinValue;
+			if (PlayerContext.GamePlayer._0024aXd(fixedStore, fixedStoreItem, 1, out p3))
 			{
-				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask(num, _1.m_data.GoldItemDt.storeitemId, -1, 1);
+				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask(p2, p1.m_data.GoldItemDt.storeitemId, -1, 1);
 				storeBuyFixItemNetTask.OnAck = OnFixedStoreBuytemAck;
 				storeBuyFixItemNetTask.Start();
 				return true;
 			}
-			OnStoreError(_2, fixedStoreItem);
+			OnStoreError(p3, fixedStoreItem);
 		}
 		return false;
 	}
 
-	private void OnSelectTreasureItem(BagItem _1, BagItem _1, int _1)
+	private void OnSelectTreasureItem(BagItem p1, BagItem p2, int p3)
 	{
 		if (BuyFuncParam.Count > 1)
 		{
 			if (BuyFuncParam.Count > 2)
 			{
-				BuyFuncParam.set_Item(2, (object)_1);
+				BuyFuncParam.set_Item(2, (object)p3);
 			}
 			else
 			{
-				BuyFuncParam.Add(_1);
+				BuyFuncParam.Add(p3);
 			}
-			itemBuyTask = StoreItemBuyUITask.StartTask(BuyFuncParam.get_Item(1), _1, OnBuyCtrlRet, _1.m_count);
+			itemBuyTask = StoreItemBuyUITask.StartTask(BuyFuncParam.get_Item(1), p2, OnBuyCtrlRet, p1.m_count);
 		}
 	}
 
-	private void TrySelectTreasureItem(int _1, BagItem _1)
+	private void TrySelectTreasureItem(int p1, BagItem p2)
 	{
-		if (_1.ItemConfig.FunType != ItemFunType.ItemFunType_SelfSelectedBox || !m_taskBelong.TryConsumeInitStoreNeedInfo(_1, out var materialId, out var _2))
+		if (p2.ItemConfig.FunType != ItemFunType.ItemFunType_SelfSelectedBox || !m_taskBelong.TryConsumeInitStoreNeedInfo(p1, out var materialId, out var p3))
 		{
 			return;
 		}
-		List<BagItem> _3 = new List<BagItem>();
-		if (_1.ItemConfig.FunParams.Count > 0)
+		List<BagItem> p4 = new List<BagItem>();
+		if (p2.ItemConfig.FunParams.Count > 0)
 		{
-			ConfigDataSelfSelectedBoxInfo configDataSelfSelectedBoxInfo = ConfigDataLoader.Instance.GetConfigDataSelfSelectedBoxInfo(_1.ItemConfig.FunParams.get_Item(0));
+			ConfigDataSelfSelectedBoxInfo configDataSelfSelectedBoxInfo = ConfigDataLoader.Instance.GetConfigDataSelfSelectedBoxInfo(p2.ItemConfig.FunParams.get_Item(0));
 			if (configDataSelfSelectedBoxInfo != null)
 			{
-				CommonLogicUtil.ConvertItemsToBagItemBase(configDataSelfSelectedBoxInfo.InnerItems, out _3);
+				CommonLogicUtil.ConvertItemsToBagItemBase(configDataSelfSelectedBoxInfo.InnerItems, out p4);
 			}
 		}
-		if (_3 != null && _3.Count != 0)
+		if (p4 != null && p4.Count != 0)
 		{
-			BagItem bagItem = _3.Find((BagItem bagItem2) => bagItem2.m_itemId == materialId);
+			BagItem bagItem = p4.Find((BagItem bagItem2) => bagItem2.m_itemId == materialId);
 			if (bagItem != null && bagItem.m_count > 0)
 			{
-				int num = Mathf.Max(0, _2 - GameStaticVar.gamePlayer._0024rtd(bagItem.m_type, bagItem.m_itemId));
+				int num = Mathf.Max(0, p3 - GameStaticVar.gamePlayer._0024tud(bagItem.m_type, bagItem.m_itemId));
 				int b = ((num <= 0) ? 1 : ((num + bagItem.m_count - 1) / bagItem.m_count));
-				_1.m_count = Mathf.Max(1, b);
-				OnSelectTreasureItem(_1, bagItem, _3.IndexOf(bagItem));
+				p2.m_count = Mathf.Max(1, b);
+				OnSelectTreasureItem(p2, bagItem, p4.IndexOf(bagItem));
 			}
 		}
 	}
 
-	private int GetAutoBuyCountFromGetPath(int _1, GoldWareItemData _1)
+	private int GetAutoBuyCountFromGetPath(int p1, GoldWareItemData p2)
 	{
-		if (_1 != 158 || _1.itemfix == null)
+		if (p1 != 158 || p2.itemfix == null)
 		{
 			return 1;
 		}
-		if (m_taskBelong == null || !m_taskBelong.TryGetInitStoreNeedInfo(out var _2, out var _3))
+		if (m_taskBelong == null || !m_taskBelong.TryGetInitStoreNeedInfo(out var p3, out var p4))
 		{
 			return 1;
 		}
-		ItemInfo info = _1.info;
-		if (info == null || info.ItemId != _2 || info.Count <= 0)
+		ItemInfo info = p2.info;
+		if (info == null || info.ItemId != p3 || info.Count <= 0)
 		{
 			return 1;
 		}
 		m_taskBelong.ClearInitStoreNeedInfo();
-		long num = ((info.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ajD((CurrencyType)info.ItemId) : GameStaticVar.gamePlayer._0024rtd(info.ItemType, info.ItemId));
-		long num2 = Math.Max(0L, _3 - num);
+		long num = ((info.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ckD((CurrencyType)info.ItemId) : GameStaticVar.gamePlayer._0024tud(info.ItemType, info.ItemId));
+		long num2 = Math.Max(0L, p4 - num);
 		if (num2 <= 0)
 		{
 			return 1;
 		}
-		int num3 = (int)Math.Min(2147483647L, (num2 + info.Count - 1) / info.Count);
-		return ClampAutoBuyCount(_1, _1.itemfix, num3);
+		int p5 = (int)Math.Min(2147483647L, (num2 + info.Count - 1) / info.Count);
+		return ClampAutoBuyCount(p1, p2.itemfix, p5);
 	}
 
-	private int ClampAutoBuyCount(int _1, FixedStoreItem _1, int _1)
+	private int ClampAutoBuyCount(int p1, FixedStoreItem p2, int p3)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return 1;
 		}
-		int val = ((_1._0024UHb() <= 0) ? 1 : _1._0024UHb());
-		int val2 = ((_1._0024uHb() > 0) ? (_1._0024uHb() - _1._0024THb()) : int.MaxValue);
-		int num = Math.Max(1, Math.Min(_1, Math.Min(val, val2)));
-		FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD(_1);
+		int val = ((p2._0024AIb() <= 0) ? 1 : p2._0024AIb());
+		int val2 = ((p2._0024aIb() > 0) ? (p2._0024aIb() - p2._0024Zib()) : int.MaxValue);
+		int num = Math.Max(1, Math.Min(p3, Math.Min(val, val2)));
+		FixedStore fixedStore = GameStaticVar.gamePlayer._0024fvD(p1);
 		if (fixedStore == null)
 		{
 			return num;
 		}
 		for (int num2 = num; num2 >= 1; num2--)
 		{
-			if (GameStaticVar.gamePlayer._0024ywd(fixedStore, _1, num2, out var _))
+			if (GameStaticVar.gamePlayer._0024aXd(fixedStore, p2, num2, out var _))
 			{
 				return num2;
 			}
@@ -946,122 +958,122 @@ public class StoreUICtrl : UIControllerBase
 		return 1;
 	}
 
-	public void GoldItemBuyReq(int _1, GoldWareItemData _1)
+	public void GoldItemBuyReq(int p1, GoldWareItemData p2)
 	{
-		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(_1);
+		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(p1);
 		if (configDataStoreInfo == null)
 		{
 			return;
 		}
 		if (configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 		{
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD(_1);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024fvD(p1);
 			if (fixedStore != null)
 			{
-				FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1.storeitemId);
-				if (fixedStoreItem != null && !fixedStoreItem._0024wHb())
+				FixedStoreItem fixedStoreItem = fixedStore._0024rIb(p2.storeitemId);
+				if (fixedStoreItem != null && !fixedStoreItem._0024cIb())
 				{
 					BuyFuncParam.Clear();
-					BuyFuncParam.Add(_1);
-					BuyFuncParam.Add(_1);
-					int autoBuyCountFromGetPath = GetAutoBuyCountFromGetPath(_1, _1);
-					itemBuyTask = StoreItemBuyUITask.StartTask(_1, null, OnBuyCtrlRet, autoBuyCountFromGetPath);
+					BuyFuncParam.Add(p1);
+					BuyFuncParam.Add(p2);
+					int autoBuyCountFromGetPath = GetAutoBuyCountFromGetPath(p1, p2);
+					itemBuyTask = StoreItemBuyUITask.StartTask(p2, null, OnBuyCtrlRet, autoBuyCountFromGetPath);
 				}
 			}
 			return;
 		}
-		PlayerContext.GamePlayer._0024kzd(_1, out var _2, out var _);
-		if (_2 != null)
+		PlayerContext.GamePlayer._0024maD(p1, out var p3, out var _);
+		if (p3 != null)
 		{
-			RandomStoreItem randomStoreItem = _2._0024Tkb(_1.storeitemIdx);
+			RandomStoreItem randomStoreItem = p3._0024ZKb(p2.storeitemIdx);
 			if (randomStoreItem != null && !randomStoreItem.Bought)
 			{
 				BuyFuncParam.Clear();
-				BuyFuncParam.Add(_1);
-				BuyFuncParam.Add(_1);
-				itemBuyTask = StoreItemBuyUITask.StartTask(_1, null, OnBuyCtrlRet);
+				BuyFuncParam.Add(p1);
+				BuyFuncParam.Add(p2);
+				itemBuyTask = StoreItemBuyUITask.StartTask(p2, null, OnBuyCtrlRet);
 			}
 		}
 	}
 
-	public static void OnStoreError(int _1, FixedStoreItem _1)
+	public static void OnStoreError(int p1, FixedStoreItem p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 2006:
 		case 3001:
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 			break;
 		case 5002:
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)_1._0024nHb());
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)p2._0024tib());
 			if (configDataItemInfo != null)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotEnough), ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_NotEnough), ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey)));
 			}
 			else
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_1);
+				CommonUtility.ShowErrorCodeStringInfo(p1);
 			}
 			break;
 		}
 		default:
-			StoreUITask.HandleNetError(_1, _1);
+			StoreUITask.HandleNetError(p2, p1);
 			break;
 		}
 	}
 
-	public static void OnStoreError(int _1, RandomStoreItem _1)
+	public static void OnStoreError(int p1, RandomStoreItem p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 2006:
 		case 3001:
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 			break;
 		case 5002:
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)_1._0024xkb());
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)p2._0024dlb());
 			if (configDataItemInfo != null)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotEnough), ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_NotEnough), ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey)));
 			}
 			else
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_1);
+				CommonUtility.ShowErrorCodeStringInfo(p1);
 			}
 			break;
 		}
 		default:
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 			break;
 		}
 	}
 
-	public bool OnBuyCtrlRet(int _1)
+	public bool OnBuyCtrlRet(int p1)
 	{
 		bool flag = true;
 		if (BuyFuncParam.Count > 1)
 		{
-			int num = (int)BuyFuncParam.get_Item(0);
+			int p2 = (int)BuyFuncParam.get_Item(0);
 			object obj = BuyFuncParam.get_Item(1);
-			int num2 = -1;
+			int p3 = -1;
 			if (BuyFuncParam.Count > 2)
 			{
-				num2 = (int)BuyFuncParam.get_Item(2);
+				p3 = (int)BuyFuncParam.get_Item(2);
 			}
 			if (obj is GoldWareItemData goldWareItemData)
 			{
-				flag = OnGoldBuyConfirm(num, goldWareItemData.storeitemId, goldWareItemData.storeitemIdx, num2, _1);
+				flag = OnGoldBuyConfirm(p2, goldWareItemData.storeitemId, goldWareItemData.storeitemIdx, p3, p1);
 			}
 			else if (obj is GiftWareItemData giftWareItemData)
 			{
-				if (_1 > 1)
+				if (p1 > 1)
 				{
-					(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LzD(giftWareItemData.ItemCfg.ID, out var _2);
-					if (_2 != 0)
+					(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Nae(giftWareItemData.ItemCfg.ID, out var p4);
+					if (p4 != 0)
 					{
-						CommonUtility.ShowErrorCodeStringInfo(_2);
+						CommonUtility.ShowErrorCodeStringInfo(p4);
 						flag = false;
 					}
 					else
@@ -1080,7 +1092,7 @@ public class StoreUICtrl : UIControllerBase
 				}
 				else
 				{
-					flag = GameDoPay.GiftStoreBuyReq(giftWareItemData.ItemCfg, _1);
+					flag = GameDoPay.GiftStoreBuyReq(giftWareItemData.ItemCfg, p1);
 				}
 			}
 			else if (obj is PrivilegeWareItemData)
@@ -1094,10 +1106,10 @@ public class StoreUICtrl : UIControllerBase
 				{
 					ConfigDataMonthCardInfo monthCardConfig = ConfigDataLoader.Instance.GetConfigDataMonthCardInfo(privilegeItem.ItemCfg.GiftParams1);
 					ItemInfo itemInfo = monthCardConfig.NeedItems.First();
-					int _3 = int.MinValue;
-					if (GameStaticVar.gamePlayer._0024nzD(privilegeItem.ItemCfg.ID, out _3))
+					int p5 = int.MinValue;
+					if (GameStaticVar.gamePlayer._0024pae(privilegeItem.ItemCfg.ID, out p5))
 					{
-						MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MonthCardBuyTip), itemInfo?.Count ?? 0, monthCardConfig.Name), () =>
+						MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MonthCardBuyTip), itemInfo?.Count ?? 0, monthCardConfig.Name), () =>
 						{
 							GiftStoreItemExchangeNetTask giftStoreItemExchangeNetTask = new GiftStoreItemExchangeNetTask(privilegeItem.ItemCfg.ID);
 							giftStoreItemExchangeNetTask.EventOnStop += (Task task) =>
@@ -1107,12 +1119,12 @@ public class StoreUICtrl : UIControllerBase
 									if (giftStoreItemExchangeNetTask2.RewardList != null && giftStoreItemExchangeNetTask2.RewardList.Count > 0)
 									{
 										bool rewardContainSoulStone = giftStoreItemExchangeNetTask2.RewardList.Any((BagItem bagItem) => bagItem.m_type == ItemType.ItemType_Soul);
-										ShowRewardUITask.StartUITask(giftStoreItemExchangeNetTask2.RewardList, _1: false, () =>
+										ShowRewardUITask.StartUITask(giftStoreItemExchangeNetTask2.RewardList, p2: false, () =>
 										{
 											CheckBagSoulFull(rewardContainSoulStone);
 										});
 									}
-									TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MonthCardGetTip), monthCardConfig.Name));
+									TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MonthCardGetTip), monthCardConfig.Name));
 									Refresh();
 								}
 							};
@@ -1122,7 +1134,7 @@ public class StoreUICtrl : UIControllerBase
 					else
 					{
 						flag = false;
-						if (_3 == 5002)
+						if (p5 == 5002)
 						{
 							ItemGetApproachUITask.NotEnoughToPay(ItemType.ItemType_Currency, (CurrencyType)itemInfo.ItemId, m_taskBelong.CurrentIntent, CloseWndBuy);
 						}
@@ -1131,11 +1143,11 @@ public class StoreUICtrl : UIControllerBase
 			}
 			else if (obj is StoreExchangeItemData storeExchangeItemData)
 			{
-				flag = OnGoldBuyConfirm(num, storeExchangeItemData.itemfix._0024mHb(), 0, num2, _1);
+				flag = OnGoldBuyConfirm(p2, storeExchangeItemData.itemfix._0024sib(), 0, p3, p1);
 			}
 			else if (obj is StoreExchangeItemData2 storeExchangeItemData2)
 			{
-				flag = OnGoldBuyConfirm(num, storeExchangeItemData2.itemfix._0024mHb(), 0, num2, _1);
+				flag = OnGoldBuyConfirm(p2, storeExchangeItemData2.itemfix._0024sib(), 0, p3, p1);
 			}
 		}
 		if (flag && bagGiftTask != null)
@@ -1146,9 +1158,9 @@ public class StoreUICtrl : UIControllerBase
 		return flag;
 	}
 
-	public bool OnBuyCusGiftRet(int[] _1, bool _1, string _1)
+	public bool OnBuyCusGiftRet(int[] p1, bool p2, string p3)
 	{
-		if (!_1)
+		if (!p2)
 		{
 			return true;
 		}
@@ -1158,7 +1170,7 @@ public class StoreUICtrl : UIControllerBase
 			_ = (int)BuyFuncParam.get_Item(0);
 			if (BuyFuncParam.get_Item(1) is GiftWareItemData giftWareItemData)
 			{
-				int[] array = (from result2 in _1
+				int[] array = (from result2 in p1
 					where result2 >= 0
 					select (result2)).ToArray();
 				GiftStoreCollectionItemCustomParams giftStoreCollectionItemCustomParams = new GiftStoreCollectionItemCustomParams();
@@ -1167,70 +1179,70 @@ public class StoreUICtrl : UIControllerBase
 				{
 					giftStoreCollectionItemCustomParams.SelectIndexes.Add(item);
 				}
-				giftStoreCollectionItemCustomParams.chargeId = _1;
-				string text = JsonConvert.SerializeObject(giftStoreCollectionItemCustomParams);
-				result = GameDoPay.GiftStoreBuyReq(giftWareItemData.ItemCfg, 1, text);
+				giftStoreCollectionItemCustomParams.chargeId = p3;
+				string p4 = JsonConvert.SerializeObject(giftStoreCollectionItemCustomParams);
+				result = GameDoPay.GiftStoreBuyReq(giftWareItemData.ItemCfg, 1, p4);
 			}
 		}
 		return result;
 	}
 
-	private bool OnGoldBuyConfirm(int _1, int _1, int _1, int _1 = -1, int _1 = 1)
+	private bool OnGoldBuyConfirm(int p1, int p2, int p3, int p4 = -1, int p5 = 1)
 	{
-		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(_1);
+		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(p1);
 		if (configDataStoreInfo == null)
 		{
 			return false;
 		}
 		if (configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 		{
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD(_1);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024fvD(p1);
 			if (fixedStore == null)
 			{
 				return false;
 			}
-			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1);
+			FixedStoreItem fixedStoreItem = fixedStore._0024rIb(p2);
 			if (fixedStoreItem == null)
 			{
 				return false;
 			}
-			int _2 = int.MinValue;
-			if (PlayerContext.GamePlayer._0024ywd(fixedStore, fixedStoreItem, _1, out _2))
+			int p6 = int.MinValue;
+			if (PlayerContext.GamePlayer._0024aXd(fixedStore, fixedStoreItem, p5, out p6))
 			{
-				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask(_1, _1, _1, _1);
+				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask(p1, p2, p4, p5);
 				storeBuyFixItemNetTask.OnAck = OnFixedStoreBuytemAck;
 				storeBuyFixItemNetTask.Start();
 				return true;
 			}
-			OnStoreError(_2, fixedStoreItem);
-			if (_2 == 5002)
+			OnStoreError(p6, fixedStoreItem);
+			if (p6 == 5002)
 			{
-				ItemGetApproachUITask.NotEnoughToPay(ItemType.ItemType_Currency, fixedStoreItem._0024nHb(), m_taskBelong.CurrentIntent, CloseWndBuy);
+				ItemGetApproachUITask.NotEnoughToPay(ItemType.ItemType_Currency, fixedStoreItem._0024tib(), m_taskBelong.CurrentIntent, CloseWndBuy);
 			}
 		}
 		else
 		{
-			PlayerContext.GamePlayer._0024kzd(_1, out var _3, out var _4);
-			if (_3 == null)
+			PlayerContext.GamePlayer._0024maD(p1, out var p7, out var p8);
+			if (p7 == null)
 			{
 				return false;
 			}
-			RandomStoreItem randomStoreItem = _3._0024Tkb(_1);
+			RandomStoreItem randomStoreItem = p7._0024ZKb(p3);
 			if (randomStoreItem == null)
 			{
 				return false;
 			}
-			if (PlayerContext.GamePlayer._0024UXD(randomStoreItem, out _4))
+			if (PlayerContext.GamePlayer._0024WYD(randomStoreItem, out p8))
 			{
-				StoreBuyRandomItemNetTask storeBuyRandomItemNetTask = new StoreBuyRandomItemNetTask(_1, _1, _1);
+				StoreBuyRandomItemNetTask storeBuyRandomItemNetTask = new StoreBuyRandomItemNetTask(p1, p3, p4);
 				storeBuyRandomItemNetTask.OnAck = OnRandStoreItemBuyAck;
 				storeBuyRandomItemNetTask.Start();
 				return true;
 			}
-			OnStoreError(_4, randomStoreItem);
-			if (_4 == 5002)
+			OnStoreError(p8, randomStoreItem);
+			if (p8 == 5002)
 			{
-				ItemGetApproachUITask.NotEnoughToPay(ItemType.ItemType_Currency, randomStoreItem._0024xkb(), m_taskBelong.CurrentIntent, CloseWndBuy);
+				ItemGetApproachUITask.NotEnoughToPay(ItemType.ItemType_Currency, randomStoreItem._0024dlb(), m_taskBelong.CurrentIntent, CloseWndBuy);
 			}
 		}
 		return false;
@@ -1238,34 +1250,34 @@ public class StoreUICtrl : UIControllerBase
 
 	public static void CloseWndBuy()
 	{
-		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(StoreItemBuyUITask).Name, _1: false);
+		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(StoreItemBuyUITask).Name, p2: false);
 		if (uITaskBase != null && uITaskBase.State == Task.TaskState.Running)
 		{
 			uITaskBase.Pause();
 		}
-		uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(BagGiftUITask).Name, _1: false);
+		uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(BagGiftUITask).Name, p2: false);
 		if (uITaskBase != null && uITaskBase.State == Task.TaskState.Running)
 		{
 			uITaskBase.Pause();
 		}
 	}
 
-	public void OnShowStoreEnd(IStore _1)
+	public void OnShowStoreEnd(IStore p1)
 	{
-		m_taskBelong.m_curStoreId = _1.GetStoreID();
-		if (_1.GoodsCount() > 0)
+		m_taskBelong.m_curStoreId = p1.GetStoreID();
+		if (p1.GoodsCount() > 0)
 		{
-			m_goNoneGroupState.SetActiveSafely(_1: false);
-			m_noFilterResult.SetActiveSafely(_1: false);
+			m_goNoneGroupState.SetActiveSafely(p2: false);
+			m_noFilterResult.SetActiveSafely(p2: false);
 			return;
 		}
 		if (m_goNoneGroupState != null)
 		{
 			m_goNoneGroupState.SetToUIStateExtra("Show");
 		}
-		if (StoreGiftUtility.ShowFilterStoreIds.Contains(_1.GetStoreID()))
+		if (StoreGiftUtility.ShowFilterStoreIds.Contains(p1.GetStoreID()))
 		{
-			m_noFilterResult.SetActiveSafely(_1: true);
+			m_noFilterResult.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -1273,11 +1285,11 @@ public class StoreUICtrl : UIControllerBase
 	{
 	}
 
-	public void CheckBagSoulFull(bool _1 = false)
+	public void CheckBagSoulFull(bool p1 = false)
 	{
-		if (_1 || m_taskBelong.m_curStoreId == StoreId.StoreId_SoulStone)
+		if (p1 || m_taskBelong.m_curStoreId == StoreId.StoreId_SoulStone)
 		{
-			int num = GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count();
+			int num = GameStaticVar.gamePlayer._0024niD<SoulItemInfo>().Count();
 			if (num > m_prevBagSoulCount)
 			{
 				BagUtilty.TryShowBagSoulFullWarning(m_taskBelong.CurrentIntent);
@@ -1286,18 +1298,18 @@ public class StoreUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnSkinTabBtnClick(int _1)
+	private void OnSkinTabBtnClick(int p1)
 	{
 		for (int i = 0; i < m_skinTabBtns.Length; i++)
 		{
 			ButtonEx buttonEx = m_skinTabBtns[i];
-			bool flag = _1 == i;
+			bool flag = p1 == i;
 			if (buttonEx.gameObject.activeSelf)
 			{
 				buttonEx.GetComponent<CommonUIStateController>().SetToUIStateExtra(flag ? "Select" : "Unselect");
-				if (flag && _1 < m_filterSubTabIds.Length)
+				if (flag && p1 < m_filterSubTabIds.Length)
 				{
-					m_skinStoreCtrl.UpdateContent(m_filterSubTabIds[_1]);
+					m_skinStoreCtrl.UpdateContent(m_filterSubTabIds[p1]);
 				}
 			}
 		}
@@ -1305,7 +1317,7 @@ public class StoreUICtrl : UIControllerBase
 
 	private void LateUpdate()
 	{
-		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(CharacterSkinUITask).Name, _1: false);
+		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(CharacterSkinUITask).Name, p2: false);
 		if (uITaskBase == null || uITaskBase.State != Task.TaskState.Running)
 		{
 			Singleton<GuideManager>.Instance.CheckConditionTriggerableByUiTaskStart(m_taskBelong);

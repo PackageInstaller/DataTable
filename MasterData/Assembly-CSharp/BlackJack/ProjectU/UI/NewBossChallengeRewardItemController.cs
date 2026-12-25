@@ -26,10 +26,10 @@ public class NewBossChallengeRewardItemController : UIControllerBase
 	[AutoBind("./ItemDummy", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_itemDummy;
 
-	public void ShowView(int _1, BagItem _1)
+	public void ShowView(int p1, BagItem p2)
 	{
-		m_rank = _1;
-		m_bagItem = _1;
+		m_rank = p1;
+		m_bagItem = p2;
 		ShowInternal();
 	}
 

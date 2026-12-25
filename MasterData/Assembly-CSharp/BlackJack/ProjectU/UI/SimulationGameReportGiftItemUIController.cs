@@ -17,14 +17,14 @@ public class SimulationGameReportGiftItemUIController : UIControllerBase
 	[AutoBind("./DialogText", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_dialogText;
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		ConfigDataSimulationGameGiftHeadInfo configDataSimulationGameGiftHeadInfo = ConfigDataLoader.Instance.GetConfigDataSimulationGameGiftHeadInfo(_1);
+		ConfigDataSimulationGameGiftHeadInfo configDataSimulationGameGiftHeadInfo = ConfigDataLoader.Instance.GetConfigDataSimulationGameGiftHeadInfo(p1);
 		if (m_headIconImage != null && configDataSimulationGameGiftHeadInfo != null && configDataSimulationGameGiftHeadInfo.HeadIcon != "")
 		{
 			m_headIconImage.sprite = AssetUtility.GetSprite(configDataSimulationGameGiftHeadInfo.HeadIcon);
 		}
-		m_valueText.SetTextSafely($"{_1}");
+		m_valueText.SetTextSafely($"{p2}");
 		if (configDataSimulationGameGiftHeadInfo != null)
 		{
 			m_dialogText.SetTextSafely(configDataSimulationGameGiftHeadInfo.SayInfo);

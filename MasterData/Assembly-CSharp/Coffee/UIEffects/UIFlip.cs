@@ -47,17 +47,17 @@ public class UIFlip : BaseMeshEffect
 		}
 	}
 
-	public override void ModifyMesh(VertexHelper _1, Graphic _1)
+	public override void ModifyMesh(VertexHelper p1, Graphic p2)
 	{
 		if (isActiveAndEnabled)
 		{
 			UIVertex vertex = default;
-			for (int i = 0; i < _1.currentVertCount; i++)
+			for (int i = 0; i < p1.currentVertCount; i++)
 			{
-				_1.PopulateUIVertex(ref vertex, i);
+				p1.PopulateUIVertex(ref vertex, i);
 				Vector3 position = vertex.position;
 				vertex.position = new Vector3(m_Horizontal ? (0f - position.x) : position.x, m_Veritical ? (0f - position.y) : position.y);
-				_1.SetUIVertex(vertex, i);
+				p1.SetUIVertex(vertex, i);
 			}
 		}
 	}

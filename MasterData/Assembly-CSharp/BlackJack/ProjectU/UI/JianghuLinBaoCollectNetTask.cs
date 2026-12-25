@@ -29,10 +29,10 @@ public class JianghuLinBaoCollectNetTask : NetWorkTaskBase
 		m_playerContext.EventOnCliqueChallengeLinBaoMatCollectAck -= OnSweepAck;
 	}
 
-	private void OnSweepAck(int _1, List<BagItem> _1)
+	private void OnSweepAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		RewardList = new List<BagItem>(_1);
+		Result = p1;
+		RewardList = new List<BagItem>(p2);
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

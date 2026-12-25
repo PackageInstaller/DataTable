@@ -4,7 +4,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class InnerUpgradeForceOpenResultUITask(string _1) : UITask(_1)
+public class InnerUpgradeForceOpenResultUITask(string p1) : UITask(p1)
 {
 	private int m_charId;
 
@@ -35,23 +35,23 @@ public class InnerUpgradeForceOpenResultUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_controllerArray;
 
-	public static void StartTask(int _1, UIIntent _1 = null)
+	public static void StartTask(int p1, UIIntent p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "InnerUpgradeForceOpenResultUITask");
-		uIIntentReturnable.SetParam("charId", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, "InnerUpgradeForceOpenResultUITask");
+		uIIntentReturnable.SetParam("charId", p1);
 		UIManager.Instance.StartUITask(uIIntentReturnable);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeline(_1);
-		return base.OnResume(_1, _1);
+		InitPipeline(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeline(_1);
-		return base.OnStart(_1, _1);
+		InitPipeline(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void UpdateView()
@@ -59,7 +59,7 @@ public class InnerUpgradeForceOpenResultUITask(string _1) : UITask(_1)
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.ResetCountText(m_charId);
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 			m_mainCtrl.StartCountAni(m_charId);
 		}
 	}
@@ -71,13 +71,13 @@ public class InnerUpgradeForceOpenResultUITask(string _1) : UITask(_1)
 		m_mainCtrl.SetButtonClickListener("m_closeBtn", OnCloseBtnClick);
 	}
 
-	private void InitPipeline(UIIntent _1)
+	private void InitPipeline(UIIntent p1)
 	{
-		UIIntentCustom uIIntentCustom = _1 as UIIntentCustom;
+		UIIntentCustom uIIntentCustom = p1 as UIIntentCustom;
 		m_charId = uIIntentCustom.GetStructParam<int>("charId");
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		_ = m_currIntent;
 		Pause();

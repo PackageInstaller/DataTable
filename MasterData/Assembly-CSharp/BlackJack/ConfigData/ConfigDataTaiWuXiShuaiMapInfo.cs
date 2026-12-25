@@ -89,15 +89,15 @@ public sealed class ConfigDataTaiWuXiShuaiMapInfo : IMessage<ConfigDataTaiWuXiSh
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTaiWuXiShuaiMapInfo(ConfigDataTaiWuXiShuaiMapInfo _1)
+	public ConfigDataTaiWuXiShuaiMapInfo(ConfigDataTaiWuXiShuaiMapInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CatchNodeIds_ = _1.CatchNodeIds_.Clone();
-		OtherNodeIds_ = _1.OtherNodeIds_.Clone();
-		UnlockConditionList_ = _1.UnlockConditionList_.Clone();
-		LinkageMapClientId_ = _1.LinkageMapClientId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CatchNodeIds_ = p1.CatchNodeIds_.Clone();
+		OtherNodeIds_ = p1.OtherNodeIds_.Clone();
+		UnlockConditionList_ = p1.UnlockConditionList_.Clone();
+		LinkageMapClientId_ = p1.LinkageMapClientId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -107,43 +107,43 @@ public sealed class ConfigDataTaiWuXiShuaiMapInfo : IMessage<ConfigDataTaiWuXiSh
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTaiWuXiShuaiMapInfo);
+		return Equals(p1 as ConfigDataTaiWuXiShuaiMapInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTaiWuXiShuaiMapInfo _1)
+	public bool Equals(ConfigDataTaiWuXiShuaiMapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!CatchNodeIds_.Equals(_1.CatchNodeIds_))
+		if (!CatchNodeIds_.Equals(p1.CatchNodeIds_))
 		{
 			return false;
 		}
-		if (!OtherNodeIds_.Equals(_1.OtherNodeIds_))
+		if (!OtherNodeIds_.Equals(p1.OtherNodeIds_))
 		{
 			return false;
 		}
-		if (!UnlockConditionList_.Equals(_1.UnlockConditionList_))
+		if (!UnlockConditionList_.Equals(p1.UnlockConditionList_))
 		{
 			return false;
 		}
-		if (LinkageMapClientId != _1.LinkageMapClientId)
+		if (LinkageMapClientId != p1.LinkageMapClientId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -175,24 +175,24 @@ public sealed class ConfigDataTaiWuXiShuaiMapInfo : IMessage<ConfigDataTaiWuXiSh
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		CatchNodeIds_.WriteTo(_1, _repeated_CatchNodeIds_codec);
-		OtherNodeIds_.WriteTo(_1, _repeated_OtherNodeIds_codec);
-		UnlockConditionList_.WriteTo(_1, _repeated_UnlockConditionList_codec);
+		CatchNodeIds_.WriteTo(p1, _repeated_CatchNodeIds_codec);
+		OtherNodeIds_.WriteTo(p1, _repeated_OtherNodeIds_codec);
+		UnlockConditionList_.WriteTo(p1, _repeated_UnlockConditionList_codec);
 		if (LinkageMapClientId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(LinkageMapClientId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(LinkageMapClientId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -219,20 +219,20 @@ public sealed class ConfigDataTaiWuXiShuaiMapInfo : IMessage<ConfigDataTaiWuXiSh
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTaiWuXiShuaiMapInfo _1)
+	public void MergeFrom(ConfigDataTaiWuXiShuaiMapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (CatchNodeIds_ == CommonFields.DefaultInts)
 		{
 			CatchNodeIds_ = CommonFields.TempInts;
-			CatchNodeIds_.Add(_1.CatchNodeIds_);
+			CatchNodeIds_.Add(p1.CatchNodeIds_);
 			if (CatchNodeIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -244,12 +244,12 @@ public sealed class ConfigDataTaiWuXiShuaiMapInfo : IMessage<ConfigDataTaiWuXiSh
 		}
 		else
 		{
-			CatchNodeIds_.Add(_1.CatchNodeIds_);
+			CatchNodeIds_.Add(p1.CatchNodeIds_);
 		}
 		if (OtherNodeIds_ == CommonFields.DefaultInts)
 		{
 			OtherNodeIds_ = CommonFields.TempInts;
-			OtherNodeIds_.Add(_1.OtherNodeIds_);
+			OtherNodeIds_.Add(p1.OtherNodeIds_);
 			if (OtherNodeIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -261,12 +261,12 @@ public sealed class ConfigDataTaiWuXiShuaiMapInfo : IMessage<ConfigDataTaiWuXiSh
 		}
 		else
 		{
-			OtherNodeIds_.Add(_1.OtherNodeIds_);
+			OtherNodeIds_.Add(p1.OtherNodeIds_);
 		}
 		if (UnlockConditionList_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockConditionList_ = CommonFields.TempConditionInfos;
-			UnlockConditionList_.Add(_1.UnlockConditionList_);
+			UnlockConditionList_.Add(p1.UnlockConditionList_);
 			if (UnlockConditionList_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -278,35 +278,35 @@ public sealed class ConfigDataTaiWuXiShuaiMapInfo : IMessage<ConfigDataTaiWuXiSh
 		}
 		else
 		{
-			UnlockConditionList_.Add(_1.UnlockConditionList_);
+			UnlockConditionList_.Add(p1.UnlockConditionList_);
 		}
-		if (_1.LinkageMapClientId != 0)
+		if (p1.LinkageMapClientId != 0)
 		{
-			LinkageMapClientId = _1.LinkageMapClientId;
+			LinkageMapClientId = p1.LinkageMapClientId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (CatchNodeIds_ == CommonFields.DefaultInts)
 				{
 					CatchNodeIds_ = CommonFields.TempInts;
-					CatchNodeIds_.AddEntriesFrom(_1, _repeated_CatchNodeIds_codec);
+					CatchNodeIds_.AddEntriesFrom(p1, _repeated_CatchNodeIds_codec);
 					if (CatchNodeIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -318,7 +318,7 @@ public sealed class ConfigDataTaiWuXiShuaiMapInfo : IMessage<ConfigDataTaiWuXiSh
 				}
 				else
 				{
-					CatchNodeIds_.AddEntriesFrom(_1, _repeated_CatchNodeIds_codec);
+					CatchNodeIds_.AddEntriesFrom(p1, _repeated_CatchNodeIds_codec);
 				}
 				break;
 			case 32u:
@@ -326,7 +326,7 @@ public sealed class ConfigDataTaiWuXiShuaiMapInfo : IMessage<ConfigDataTaiWuXiSh
 				if (OtherNodeIds_ == CommonFields.DefaultInts)
 				{
 					OtherNodeIds_ = CommonFields.TempInts;
-					OtherNodeIds_.AddEntriesFrom(_1, _repeated_OtherNodeIds_codec);
+					OtherNodeIds_.AddEntriesFrom(p1, _repeated_OtherNodeIds_codec);
 					if (OtherNodeIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -338,14 +338,14 @@ public sealed class ConfigDataTaiWuXiShuaiMapInfo : IMessage<ConfigDataTaiWuXiSh
 				}
 				else
 				{
-					OtherNodeIds_.AddEntriesFrom(_1, _repeated_OtherNodeIds_codec);
+					OtherNodeIds_.AddEntriesFrom(p1, _repeated_OtherNodeIds_codec);
 				}
 				break;
 			case 42u:
 				if (UnlockConditionList_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockConditionList_ = CommonFields.TempConditionInfos;
-					UnlockConditionList_.AddEntriesFrom(_1, _repeated_UnlockConditionList_codec);
+					UnlockConditionList_.AddEntriesFrom(p1, _repeated_UnlockConditionList_codec);
 					if (UnlockConditionList_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -357,11 +357,11 @@ public sealed class ConfigDataTaiWuXiShuaiMapInfo : IMessage<ConfigDataTaiWuXiSh
 				}
 				else
 				{
-					UnlockConditionList_.AddEntriesFrom(_1, _repeated_UnlockConditionList_codec);
+					UnlockConditionList_.AddEntriesFrom(p1, _repeated_UnlockConditionList_codec);
 				}
 				break;
 			case 48u:
-				LinkageMapClientId = _1.ReadInt32();
+				LinkageMapClientId = p1.ReadInt32();
 				break;
 			}
 		}

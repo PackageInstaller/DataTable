@@ -47,29 +47,29 @@ public class BattleCardShowUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BattleCardShowUITask StartTask(CardRecord _1, Action _1)
+	public static BattleCardShowUITask StartTask(CardRecord p1, Action p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BattleCardShowUITask).Name);
-		uIIntentCustom.SetParam("p1", _1);
-		uIIntentCustom.SetParam("p0", _1);
+		uIIntentCustom.SetParam("p1", p2);
+		uIIntentCustom.SetParam("p0", p1);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as BattleCardShowUITask;
 	}
 
-	public BattleCardShowUITask(string _1)
+	public BattleCardShowUITask(string p1)
 		: base(typeof(BattleCardShowUITask).Name)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -91,28 +91,28 @@ public class BattleCardShowUITask : UITask
 
 	protected override void UpdateView()
 	{
-		m_mainCtrl.RefreshUI(m_cards, _1: true);
-		PlayUIProcess(m_mainCtrl.ShowMainUI(true, true));
+		m_mainCtrl.RefreshUI(m_cards, p2: true);
+		PlayUIProcess(m_mainCtrl.ShowMainUI(p1: true, p2: true));
 		Singleton<TimerManager>.Instance.Start(2f, PlayCloseEffect);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_endAction = _1.GetClassParam<Action>("p1");
-		m_cardRecord = _1.GetClassParam<CardRecord>("p0");
+		m_endAction = p1.GetClassParam<Action>("p1");
+		m_cardRecord = p1.GetClassParam<CardRecord>("p0");
 		m_cards.Clear();
 		m_cards.Add(m_cardRecord);
-		_1.RemoveParam("p1");
-		_1.RemoveParam("p0");
+		p1.RemoveParam("p1");
+		p1.RemoveParam("p0");
 	}
 
 	private void PlayCloseEffect()
 	{
-		PlayUIProcess(m_mainCtrl.ShowMainUI(false, true), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.ShowMainUI(p1: false, p2: true), p2: true, (UIProcess p1, bool p2) =>
 		{
-			m_mainCtrl.m_splineEffectPlayer._0024pPb(() =>
+			m_mainCtrl.m_splineEffectPlayer._0024Wqb(() =>
 			{
-				Singleton<EventManager>.Instance._0024VNb(EventID.SouShenBattleHistoryCloseEnd, _1: true);
+				Singleton<EventManager>.Instance._0024BOb(EventID.SouShenBattleHistoryCloseEnd, p2: true);
 				OnClose();
 			});
 		});

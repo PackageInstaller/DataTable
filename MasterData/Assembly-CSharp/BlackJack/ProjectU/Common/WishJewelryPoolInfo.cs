@@ -8,55 +8,55 @@ namespace BlackJack.ProjectU.Common;
 public class WishJewelryPoolInfo
 {
 	[CompilerGenerated]
-	private int _0024MpA;
+	private int _0024FPA;
 
 	[CompilerGenerated]
-	private int _0024npA;
+	private int _0024gPA;
 
 	[CompilerGenerated]
-	private int _0024NpA;
+	private int _0024GPA;
 
 	[CompilerGenerated]
-	private int _0024opA;
+	private int _0024hPA;
 
 	[CompilerGenerated]
-	private int _0024OpA;
+	private int _0024HPA;
 
 	[CompilerGenerated]
-	private int _0024ppA;
+	private int _0024iPA;
 
 	[CompilerGenerated]
-	private int _0024PpA;
+	private int _0024IPA;
 
 	[CompilerGenerated]
-	private List<int> _0024qpA;
+	private List<int> _0024jPA;
 
 	[CompilerGenerated]
-	private List<int> _0024QpA;
+	private List<int> _0024JPA;
 
 	[CompilerGenerated]
-	private List<WishJewelrySelectRecordInfo> _0024rpA;
+	private List<WishJewelrySelectRecordInfo> _0024kPA;
 
 	[CompilerGenerated]
-	private DateTime _0024RpA;
+	private DateTime _0024KPA;
 
 	[CompilerGenerated]
-	private bool _0024spA;
+	private bool _0024lPA;
 
 	[CompilerGenerated]
-	private ConfigDataWishJewelryPoolInfo _0024SpA;
+	private ConfigDataWishJewelryPoolInfo _0024LPA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024MpA;
+			return _0024FPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MpA = value;
+			_0024FPA = value;
 		}
 	}
 
@@ -65,12 +65,12 @@ public class WishJewelryPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024npA;
+			return _0024gPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024npA = value;
+			_0024gPA = value;
 		}
 	}
 
@@ -79,12 +79,12 @@ public class WishJewelryPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NpA;
+			return _0024GPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NpA = value;
+			_0024GPA = value;
 		}
 	}
 
@@ -93,12 +93,12 @@ public class WishJewelryPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024opA;
+			return _0024hPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024opA = value;
+			_0024hPA = value;
 		}
 	}
 
@@ -107,12 +107,12 @@ public class WishJewelryPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OpA;
+			return _0024HPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OpA = value;
+			_0024HPA = value;
 		}
 	}
 
@@ -121,12 +121,12 @@ public class WishJewelryPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ppA;
+			return _0024iPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ppA = value;
+			_0024iPA = value;
 		}
 	}
 
@@ -135,12 +135,12 @@ public class WishJewelryPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PpA;
+			return _0024IPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PpA = value;
+			_0024IPA = value;
 		}
 	}
 
@@ -149,12 +149,12 @@ public class WishJewelryPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qpA;
+			return _0024jPA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024qpA = value;
+			_0024jPA = value;
 		}
 	}
 
@@ -163,12 +163,12 @@ public class WishJewelryPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QpA;
+			return _0024JPA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024QpA = value;
+			_0024JPA = value;
 		}
 	}
 
@@ -177,12 +177,12 @@ public class WishJewelryPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rpA;
+			return _0024kPA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024rpA = value;
+			_0024kPA = value;
 		}
 	}
 
@@ -191,12 +191,12 @@ public class WishJewelryPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RpA;
+			return _0024KPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RpA = value;
+			_0024KPA = value;
 		}
 	}
 
@@ -205,12 +205,12 @@ public class WishJewelryPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024spA;
+			return _0024lPA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024spA = value;
+			_0024lPA = value;
 		}
 	}
 
@@ -219,18 +219,18 @@ public class WishJewelryPoolInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SpA;
+			return _0024LPA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024SpA = value;
+			_0024LPA = value;
 		}
 	}
 
-	public WishJewelryPoolInfo(int _1)
+	public WishJewelryPoolInfo(int p1)
 	{
-		Id = _1;
+		Id = p1;
 		SingleSelectedTimes = 0;
 		FiveSelectedTimes = 0;
 		CurGuaranteedTimes = 0;
@@ -242,10 +242,10 @@ public class WishJewelryPoolInfo
 		SelectedRecordInfos = new List<WishJewelrySelectRecordInfo>();
 		LastSelectedTime = DateTime.MinValue;
 		IsClosed = false;
-		Config = ConfigDataLoader.Instance.GetConfigDataWishJewelryPoolInfo(_1);
+		Config = ConfigDataLoader.Instance.GetConfigDataWishJewelryPoolInfo(p1);
 	}
 
-	public bool _0024Elb()
+	public bool _0024KLb()
 	{
 		return CurGuaranteedTimes >= Config.GuaranteeTimes;
 	}

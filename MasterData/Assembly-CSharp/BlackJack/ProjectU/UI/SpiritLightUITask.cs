@@ -40,12 +40,12 @@ public class SpiritLightUITask : UnchartedDailyUITask
 
 	protected override SecretsCopyType secretsType => SecretsCopyType.SecretsCopyType_SpiritLight;
 
-	public static SpiritLightUITask StartTask(UIIntent _1, int _1 = 0, ItemGetApproachData _1 = null)
+	public static SpiritLightUITask StartTask(UIIntent p1, int p2 = 0, ItemGetApproachData p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SpiritLightUITask).Name);
-		UnchartedDailyUITask.SetApproachData(uIIntentReturnable, _1);
-		uIIntentReturnable.SetParam("groupId", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is SpiritLightUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SpiritLightUITask).Name);
+		UnchartedDailyUITask.SetApproachData(uIIntentReturnable, p3);
+		uIIntentReturnable.SetParam("groupId", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is SpiritLightUITask result))
 		{
 			Debug.LogError("start SpiritLightUITask error! ");
 			return null;
@@ -53,15 +53,15 @@ public class SpiritLightUITask : UnchartedDailyUITask
 		return result;
 	}
 
-	public SpiritLightUITask(string _1)
-		: base(_1)
+	public SpiritLightUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override void AnalyseParam(UIIntentCustom _1)
+	protected override void AnalyseParam(UIIntentCustom p1)
 	{
-		base.AnalyseParam(_1);
-		int structParam = _1.GetStructParam<int>("groupId");
+		base.AnalyseParam(p1);
+		int structParam = p1.GetStructParam<int>("groupId");
 		if (structParam > 0)
 		{
 			m_groupId = structParam;
@@ -128,7 +128,7 @@ public class SpiritLightUITask : UnchartedDailyUITask
 		}
 	}
 
-	private void OnSweepClick(UIControllerBase _1)
+	private void OnSweepClick(UIControllerBase p1)
 	{
 		if (GetCurGroupInfo() is SpiritLightGroupInfo spiritLightGroupInfo)
 		{
@@ -140,7 +140,7 @@ public class SpiritLightUITask : UnchartedDailyUITask
 	{
 		if (GetCurGroupInfo() is SpiritLightGroupInfo spiritLightGroupInfo)
 		{
-			if (GameStaticVar.gamePlayer._0024YiD() < spiritLightGroupInfo.config.SweepEnergy)
+			if (GameStaticVar.gamePlayer._0024AJD() < spiritLightGroupInfo.config.SweepEnergy)
 			{
 				BuyEnergyUITask.StartUITask();
 			}

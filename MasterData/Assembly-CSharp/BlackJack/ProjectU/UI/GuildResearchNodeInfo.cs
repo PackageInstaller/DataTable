@@ -55,9 +55,9 @@ internal class GuildResearchNodeInfo
 
 	public int MaxLevel => m_configDataInfo.LevelExp.Count;
 
-	public GuildResearchNodeInfo(ConfigDataGuildTalentTree _1)
+	public GuildResearchNodeInfo(ConfigDataGuildTalentTree p1)
 	{
-		m_configDataInfo = _1;
+		m_configDataInfo = p1;
 		UpdateType();
 	}
 
@@ -68,13 +68,13 @@ internal class GuildResearchNodeInfo
 			return;
 		}
 		m_nodeId = m_configDataInfo.ID;
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024oyd() == null)
 		{
 			return;
 		}
-		IGuild guild = projectUPlayerContext.GamePlayer._0024mxd();
-		m_guildTalentStatusInfo = guild._0024WbC(m_nodeId);
-		m_isRecommend = guild._0024XbC() == m_nodeId;
+		IGuild guild = projectUPlayerContext.GamePlayer._0024oyd();
+		m_guildTalentStatusInfo = guild._0024RcC(m_nodeId);
+		m_isRecommend = guild._0024ScC() == m_nodeId;
 		if (guild.CheckTalentLevelFull(m_nodeId))
 		{
 			m_statusType = GuildResearchSkillTreeItemStateType.FullLevel;

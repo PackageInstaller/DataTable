@@ -44,11 +44,11 @@ public sealed class BotGameBattleRewardGetReq : IMessage<BotGameBattleRewardGetR
 	}
 
 	[DebuggerNonUserCode]
-	public BotGameBattleRewardGetReq(BotGameBattleRewardGetReq _1)
+	public BotGameBattleRewardGetReq(BotGameBattleRewardGetReq p1)
 		: this()
 	{
-		RewardScore_ = _1.RewardScore_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		RewardScore_ = p1.RewardScore_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class BotGameBattleRewardGetReq : IMessage<BotGameBattleRewardGetR
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BotGameBattleRewardGetReq);
+		return Equals(p1 as BotGameBattleRewardGetReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BotGameBattleRewardGetReq _1)
+	public bool Equals(BotGameBattleRewardGetReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (RewardScore != _1.RewardScore)
+		if (RewardScore != p1.RewardScore)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class BotGameBattleRewardGetReq : IMessage<BotGameBattleRewardGetR
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (RewardScore != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(RewardScore);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(RewardScore);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class BotGameBattleRewardGetReq : IMessage<BotGameBattleRewardGetR
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BotGameBattleRewardGetReq _1)
+	public void MergeFrom(BotGameBattleRewardGetReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.RewardScore != 0)
+			if (p1.RewardScore != 0)
 			{
-				RewardScore = _1.RewardScore;
+				RewardScore = p1.RewardScore;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 16)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				RewardScore = _1.ReadInt32();
+				RewardScore = p1.ReadInt32();
 			}
 		}
 	}

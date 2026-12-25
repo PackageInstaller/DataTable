@@ -77,19 +77,19 @@ public class RelicBattleHistoryItemUIController : UIControllerBase
 
 	public void Init()
 	{
-		m_scrollItemCtrl.Init(this, _1: false);
+		m_scrollItemCtrl.Init(this, p2: false);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollItemCtrl = m_scrollItemCtrl;
-		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, _1);
+		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, p1);
 	}
 
-	public void UpdateItem(RelicBattleEntryInfo _1)
+	public void UpdateItem(RelicBattleEntryInfo p1)
 	{
-		m_titleText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RelicBattleSeasonTip), UIUtility.GetChineseNumbers(Index + 1)));
-		int relicIdByDifficulty = RelicBattleMainUtil.GetRelicIdByDifficulty(_1.Id, _1.Config.Difficuties.LastOrDefault());
+		m_titleText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_RelicBattleSeasonTip), UIUtility.GetChineseNumbers(Index + 1)));
+		int relicIdByDifficulty = RelicBattleMainUtil.GetRelicIdByDifficulty(p1.Id, p1.Config.Difficuties.LastOrDefault());
 		ConfigDataRelicBattleRelicInfo configDataRelicBattleRelicInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleRelicInfo(relicIdByDifficulty);
 		m_relicNameText.SetTextSafely(configDataRelicBattleRelicInfo.Name);
 		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo(44);
@@ -98,57 +98,57 @@ public class RelicBattleHistoryItemUIController : UIControllerBase
 		m_rank1NameText.SetTextSafely(configDataRankingListInfo.Name);
 		m_rank2NameText.SetTextSafely(configDataRankingListInfo2.Name);
 		m_rank3NameText.SetTextSafely(configDataRankingListInfo3.Name);
-		m_rank1NumText.SetTextSafely(_1.HisTotalDamageRank);
-		m_rank2NumText.SetTextSafely(_1.HisDamageRank);
-		m_rank3NumText.SetTextSafely(_1.HisSkillRank);
-		m_rank1ScoreText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(_1._0024jKb(_1.Config.RankDifficulty)));
-		m_rank2ScoreText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(_1._0024JKb(_1.Config.RankDifficulty)));
-		m_rank3ScoreText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(_1._0024kKb(_1.Config.RankDifficulty)));
-		m_rank1StateCtrl.SetToUIStateExtra((_1.HisTotalDamageRank > 0) ? "Normal" : "Empty");
-		m_rank2StateCtrl.SetToUIStateExtra((_1.HisDamageRank > 0) ? "Normal" : "Empty");
-		m_rank3StateCtrl.SetToUIStateExtra((_1.HisSkillRank > 0) ? "Normal" : "Empty");
-		Sprite headIconWithSkin = UIUtility.GetHeadIconWithSkin(_1.HisDamageRankCharId, _1: false);
+		m_rank1NumText.SetTextSafely(p1.HisTotalDamageRank);
+		m_rank2NumText.SetTextSafely(p1.HisDamageRank);
+		m_rank3NumText.SetTextSafely(p1.HisSkillRank);
+		m_rank1ScoreText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(p1._0024plb(p1.Config.RankDifficulty)));
+		m_rank2ScoreText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(p1._0024Plb(p1.Config.RankDifficulty)));
+		m_rank3ScoreText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(p1._0024qlb(p1.Config.RankDifficulty)));
+		m_rank1StateCtrl.SetToUIStateExtra((p1.HisTotalDamageRank > 0) ? "Normal" : "Empty");
+		m_rank2StateCtrl.SetToUIStateExtra((p1.HisDamageRank > 0) ? "Normal" : "Empty");
+		m_rank3StateCtrl.SetToUIStateExtra((p1.HisSkillRank > 0) ? "Normal" : "Empty");
+		Sprite headIconWithSkin = UIUtility.GetHeadIconWithSkin(p1.HisDamageRankCharId, p2: false);
 		if (headIconWithSkin != null)
 		{
 			m_rank2HeroIcon.sprite = headIconWithSkin;
-			m_rank2HeroIcon.SetActiveSafely(_1: true);
-			m_rank2HeroGrayIcon.SetActiveSafely(_1: false);
+			m_rank2HeroIcon.SetActiveSafely(p2: true);
+			m_rank2HeroGrayIcon.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_rank2HeroIcon.SetActiveSafely(_1: false);
-			m_rank2HeroGrayIcon.SetActiveSafely(_1: true);
+			m_rank2HeroIcon.SetActiveSafely(p2: false);
+			m_rank2HeroGrayIcon.SetActiveSafely(p2: true);
 		}
-		headIconWithSkin = UIUtility.GetHeadIconWithSkin(_1.HisSkillRankCharId, _1: false);
+		headIconWithSkin = UIUtility.GetHeadIconWithSkin(p1.HisSkillRankCharId, p2: false);
 		if (headIconWithSkin != null)
 		{
 			m_rank3HeroIcon.sprite = headIconWithSkin;
-			m_rank3HeroIcon.SetActiveSafely(_1: true);
-			m_rank3HeroGrayIcon.SetActiveSafely(_1: false);
+			m_rank3HeroIcon.SetActiveSafely(p2: true);
+			m_rank3HeroGrayIcon.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_rank3HeroIcon.SetActiveSafely(_1: false);
-			m_rank3HeroGrayIcon.SetActiveSafely(_1: true);
+			m_rank3HeroIcon.SetActiveSafely(p2: false);
+			m_rank3HeroGrayIcon.SetActiveSafely(p2: true);
 		}
-		if (_1.StartTime != DateTime.MinValue)
+		if (p1.StartTime != DateTime.MinValue)
 		{
-			string timeStr = GetTimeStr(_1.StartTime);
-			string timeStr2 = GetTimeStr(_1.EndTime);
-			m_timeText.SetActiveSafely(_1: true);
-			m_timeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTime), timeStr, timeStr2));
+			string timeStr = GetTimeStr(p1.StartTime);
+			string timeStr2 = GetTimeStr(p1.EndTime);
+			m_timeText.SetActiveSafely(p2: true);
+			m_timeText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityTime), timeStr, timeStr2));
 		}
 		else
 		{
-			m_timeText.SetActiveSafely(_1: false);
+			m_timeText.SetActiveSafely(p2: false);
 		}
 	}
 
-	private string GetTimeStr(DateTime _1)
+	private string GetTimeStr(DateTime p1)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XFormat_X_Year), _1.Year);
-		stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), _1.Month, _1.Day);
+		stringBuilder.AppendFormat(ConfigDataUtils._0024thb(StringTableId.StringTableId_XFormat_X_Year), p1.Year);
+		stringBuilder.AppendFormat(ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), p1.Month, p1.Day);
 		return stringBuilder.ToString();
 	}
 }

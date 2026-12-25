@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FarmUITask(string _1) : UITask(typeof(FarmUITask).Name)
+public class FarmUITask(string p1) : UITask(typeof(FarmUITask).Name)
 {
 	private PlantHomeBuilding m_plantBuilding;
 
@@ -48,11 +48,11 @@ public class FarmUITask(string _1) : UITask(typeof(FarmUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool StartTask(UIIntent _1, Action _1 = null)
+	public static bool StartTask(UIIntent p1, Action p2 = null)
 	{
 		string name = typeof(FarmUITask).Name;
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is FarmUITask))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is FarmUITask))
 		{
 			Debug.LogError($"start {name} error!");
 			return false;
@@ -60,14 +60,14 @@ public class FarmUITask(string _1) : UITask(typeof(FarmUITask).Name)
 		return true;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -86,7 +86,7 @@ public class FarmUITask(string _1) : UITask(typeof(FarmUITask).Name)
 		if (Time.time > m_totalTime && m_uiCtrl != null)
 		{
 			m_totalTime = Time.time + m_interval;
-			m_uiCtrl.UpdateAllLands(GameStaticVar.gamePlayer._0024zAe<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant));
+			m_uiCtrl.UpdateAllLands(GameStaticVar.gamePlayer._0024bce<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant));
 		}
 	}
 
@@ -135,22 +135,22 @@ public class FarmUITask(string _1) : UITask(typeof(FarmUITask).Name)
 			m_uiCtrl.EventOnPlantAllLandWithOneSeed += OnPlantAllEmptyLandWithOneSeed;
 		}
 		m_btnCtrl = HomeUpgradeBtnUIController.CreateItemIcon(m_uiCtrl.m_buttonDummy.transform, m_currIntent, HomeBuildingType.HomeBuildingType_Plant, null);
-		Singleton<EventManager>.Instance._0024QNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgrade);
+		Singleton<EventManager>.Instance._0024Wob<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgrade);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
-		Singleton<EventManager>.Instance._0024tNb<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgrade);
+		Singleton<EventManager>.Instance._0024zob<HomeBuildingType>(EventID.HomeBuilding_Upgrade, OnHomeBuildingUpgrade);
 	}
 
 	protected override void UpdateView()
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: true));
 		}
-		m_plantBuilding = GameStaticVar.gamePlayer._0024zAe<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
+		m_plantBuilding = GameStaticVar.gamePlayer._0024bce<PlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant);
 		m_uiCtrl.UpdateView(m_plantBuilding);
 		m_btnCtrl.SetInfo(m_currIntent, HomeBuildingType.HomeBuildingType_Plant);
 	}
@@ -159,18 +159,18 @@ public class FarmUITask(string _1) : UITask(typeof(FarmUITask).Name)
 	{
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnPlantAllEmptyLandWithOneSeed(int _1)
+	private void OnPlantAllEmptyLandWithOneSeed(int p1)
 	{
-		FarmBatchPlantNetTask farmBatchPlantNetTask = new FarmBatchPlantNetTask(m_plantBuilding.Id, _1);
+		FarmBatchPlantNetTask farmBatchPlantNetTask = new FarmBatchPlantNetTask(m_plantBuilding.Id, p1);
 		farmBatchPlantNetTask.EventOnStop += (Task task) =>
 		{
 			FarmBatchPlantNetTask farmBatchPlantNetTask2 = task as FarmBatchPlantNetTask;
@@ -187,9 +187,9 @@ public class FarmUITask(string _1) : UITask(typeof(FarmUITask).Name)
 		farmBatchPlantNetTask.Start();
 	}
 
-	private void OnHarvestAllButtonClicked(UIControllerBase _1)
+	private void OnHarvestAllButtonClicked(UIControllerBase p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024DBe())
+		if (!GameStaticVar.gamePlayer._0024FCe())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeTip17);
 			return;
@@ -216,14 +216,14 @@ public class FarmUITask(string _1) : UITask(typeof(FarmUITask).Name)
 		farmBatchCompleteNetTask.Start();
 	}
 
-	private void OnExplainButtonClicked(UIControllerBase _1)
+	private void OnExplainButtonClicked(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_HomePlant);
 	}
 
-	private void OnConfirmPlantRequest(int _1, int _1)
+	private void OnConfirmPlantRequest(int p1, int p2)
 	{
-		FarmStartPlantNetTask farmStartPlantNetTask = new FarmStartPlantNetTask(m_plantBuilding.Id, _1, _1);
+		FarmStartPlantNetTask farmStartPlantNetTask = new FarmStartPlantNetTask(m_plantBuilding.Id, p1, p2);
 		farmStartPlantNetTask.EventOnStop += (Task task) =>
 		{
 			FarmStartPlantNetTask farmStartPlantNetTask2 = task as FarmStartPlantNetTask;
@@ -240,11 +240,11 @@ public class FarmUITask(string _1) : UITask(typeof(FarmUITask).Name)
 		farmStartPlantNetTask.Start();
 	}
 
-	private void OnCancelPlantSeedRequest(int _1)
+	private void OnCancelPlantSeedRequest(int p1)
 	{
 		MessageBox.Show(StringTableId.StringTableId_StringTable_FarmCancelPlantTip, () =>
 		{
-			FarmCancelPlaneNetTask farmCancelPlaneNetTask = new FarmCancelPlaneNetTask(m_plantBuilding.Id, _1);
+			FarmCancelPlaneNetTask farmCancelPlaneNetTask = new FarmCancelPlaneNetTask(m_plantBuilding.Id, p1);
 			farmCancelPlaneNetTask.EventOnStop += (Task task) =>
 			{
 				FarmCancelPlaneNetTask farmCancelPlaneNetTask2 = task as FarmCancelPlaneNetTask;
@@ -266,9 +266,9 @@ public class FarmUITask(string _1) : UITask(typeof(FarmUITask).Name)
 		}, null);
 	}
 
-	private void OnCompletePlantSeedRequest(int _1)
+	private void OnCompletePlantSeedRequest(int p1)
 	{
-		FarmCompletePlantNetTask farmCompletePlantNetTask = new FarmCompletePlantNetTask(m_plantBuilding.Id, _1);
+		FarmCompletePlantNetTask farmCompletePlantNetTask = new FarmCompletePlantNetTask(m_plantBuilding.Id, p1);
 		farmCompletePlantNetTask.EventOnStop += (Task task) =>
 		{
 			FarmCompletePlantNetTask farmCompletePlantNetTask2 = task as FarmCompletePlantNetTask;
@@ -287,15 +287,15 @@ public class FarmUITask(string _1) : UITask(typeof(FarmUITask).Name)
 		farmCompletePlantNetTask.Start();
 	}
 
-	private void OnCompleteSeedeventRequest(int _1, int _1)
+	private void OnCompleteSeedeventRequest(int p1, int p2)
 	{
-		FarmCompleteSeedEventNetTask netTask = new FarmCompleteSeedEventNetTask(_1, _1);
-		Debug.LogWarningFormat("landIndex : {0}, seedEventId: {1}", _1, _1);
+		FarmCompleteSeedEventNetTask netTask = new FarmCompleteSeedEventNetTask(p1, p2);
+		Debug.LogWarningFormat("landIndex : {0}, seedEventId: {1}", p1, p2);
 		netTask.EventOnStop += (Task task) =>
 		{
 			if ((task as FarmCompleteSeedEventNetTask).Result == 0)
 			{
-				m_uiCtrl.DisplayCertainLandYieldUp(_1, _1);
+				m_uiCtrl.DisplayCertainLandYieldUp(p1, p2);
 			}
 			else
 			{
@@ -305,7 +305,7 @@ public class FarmUITask(string _1) : UITask(typeof(FarmUITask).Name)
 		netTask.Start();
 	}
 
-	private void OnHomeBuildingUpgrade(HomeBuildingType _1)
+	private void OnHomeBuildingUpgrade(HomeBuildingType p1)
 	{
 		m_btnCtrl.UpdateStatus();
 	}

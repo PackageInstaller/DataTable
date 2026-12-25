@@ -135,7 +135,7 @@ public sealed class ConfigDataWishJewelryPoolInfo : IMessage<ConfigDataWishJewel
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataWishJewelryPoolInfo()
@@ -143,18 +143,18 @@ public sealed class ConfigDataWishJewelryPoolInfo : IMessage<ConfigDataWishJewel
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWishJewelryPoolInfo(ConfigDataWishJewelryPoolInfo _1)
+	public ConfigDataWishJewelryPoolInfo(ConfigDataWishJewelryPoolInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockConditions_ = _1.UnlockConditions_.Clone();
-		FillGroups_ = _1.FillGroups_.Clone();
-		CoreGroupID_ = _1.CoreGroupID_;
-		GuaranteeTimes_ = _1.GuaranteeTimes_;
-		TrackUpTimes_ = _1.TrackUpTimes_;
-		SingleConsumeItems_ = _1.SingleConsumeItems_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockConditions_ = p1.UnlockConditions_.Clone();
+		FillGroups_ = p1.FillGroups_.Clone();
+		CoreGroupID_ = p1.CoreGroupID_;
+		GuaranteeTimes_ = p1.GuaranteeTimes_;
+		TrackUpTimes_ = p1.TrackUpTimes_;
+		SingleConsumeItems_ = p1.SingleConsumeItems_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,55 +164,55 @@ public sealed class ConfigDataWishJewelryPoolInfo : IMessage<ConfigDataWishJewel
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWishJewelryPoolInfo);
+		return Equals(p1 as ConfigDataWishJewelryPoolInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWishJewelryPoolInfo _1)
+	public bool Equals(ConfigDataWishJewelryPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!UnlockConditions_.Equals(_1.UnlockConditions_))
+		if (!UnlockConditions_.Equals(p1.UnlockConditions_))
 		{
 			return false;
 		}
-		if (!FillGroups_.Equals(_1.FillGroups_))
+		if (!FillGroups_.Equals(p1.FillGroups_))
 		{
 			return false;
 		}
-		if (CoreGroupID != _1.CoreGroupID)
+		if (CoreGroupID != p1.CoreGroupID)
 		{
 			return false;
 		}
-		if (GuaranteeTimes != _1.GuaranteeTimes)
+		if (GuaranteeTimes != p1.GuaranteeTimes)
 		{
 			return false;
 		}
-		if (TrackUpTimes != _1.TrackUpTimes)
+		if (TrackUpTimes != p1.TrackUpTimes)
 		{
 			return false;
 		}
-		if (!SingleConsumeItems_.Equals(_1.SingleConsumeItems_))
+		if (!SingleConsumeItems_.Equals(p1.SingleConsumeItems_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -256,39 +256,39 @@ public sealed class ConfigDataWishJewelryPoolInfo : IMessage<ConfigDataWishJewel
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		UnlockConditions_.WriteTo(_1, _repeated_UnlockConditions_codec);
-		FillGroups_.WriteTo(_1, _repeated_FillGroups_codec);
+		UnlockConditions_.WriteTo(p1, _repeated_UnlockConditions_codec);
+		FillGroups_.WriteTo(p1, _repeated_FillGroups_codec);
 		if (CoreGroupID != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CoreGroupID);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CoreGroupID);
 		}
 		if (GuaranteeTimes != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(GuaranteeTimes);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(GuaranteeTimes);
 		}
 		if (TrackUpTimes != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(TrackUpTimes);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(TrackUpTimes);
 		}
-		SingleConsumeItems_.WriteTo(_1, _repeated_SingleConsumeItems_codec);
+		SingleConsumeItems_.WriteTo(p1, _repeated_SingleConsumeItems_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -327,20 +327,20 @@ public sealed class ConfigDataWishJewelryPoolInfo : IMessage<ConfigDataWishJewel
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWishJewelryPoolInfo _1)
+	public void MergeFrom(ConfigDataWishJewelryPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (UnlockConditions_ == CommonFields.DefaultPoolUnlockInfos)
 		{
 			UnlockConditions_ = CommonFields.TempPoolUnlockInfos;
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 			if (UnlockConditions_.Count != 0)
 			{
 				CommonFields.TempPoolUnlockInfos = new RepeatedField<PoolUnlockInfo>();
@@ -352,12 +352,12 @@ public sealed class ConfigDataWishJewelryPoolInfo : IMessage<ConfigDataWishJewel
 		}
 		else
 		{
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 		}
 		if (FillGroups_ == CommonFields.DefaultInts)
 		{
 			FillGroups_ = CommonFields.TempInts;
-			FillGroups_.Add(_1.FillGroups_);
+			FillGroups_.Add(p1.FillGroups_);
 			if (FillGroups_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -369,24 +369,24 @@ public sealed class ConfigDataWishJewelryPoolInfo : IMessage<ConfigDataWishJewel
 		}
 		else
 		{
-			FillGroups_.Add(_1.FillGroups_);
+			FillGroups_.Add(p1.FillGroups_);
 		}
-		if (_1.CoreGroupID != 0)
+		if (p1.CoreGroupID != 0)
 		{
-			CoreGroupID = _1.CoreGroupID;
+			CoreGroupID = p1.CoreGroupID;
 		}
-		if (_1.GuaranteeTimes != 0)
+		if (p1.GuaranteeTimes != 0)
 		{
-			GuaranteeTimes = _1.GuaranteeTimes;
+			GuaranteeTimes = p1.GuaranteeTimes;
 		}
-		if (_1.TrackUpTimes != 0)
+		if (p1.TrackUpTimes != 0)
 		{
-			TrackUpTimes = _1.TrackUpTimes;
+			TrackUpTimes = p1.TrackUpTimes;
 		}
 		if (SingleConsumeItems_ == CommonFields.DefaultItemInfos)
 		{
 			SingleConsumeItems_ = CommonFields.TempItemInfos;
-			SingleConsumeItems_.Add(_1.SingleConsumeItems_);
+			SingleConsumeItems_.Add(p1.SingleConsumeItems_);
 			if (SingleConsumeItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -398,34 +398,34 @@ public sealed class ConfigDataWishJewelryPoolInfo : IMessage<ConfigDataWishJewel
 		}
 		else
 		{
-			SingleConsumeItems_.Add(_1.SingleConsumeItems_);
+			SingleConsumeItems_.Add(p1.SingleConsumeItems_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (UnlockConditions_ == CommonFields.DefaultPoolUnlockInfos)
 				{
 					UnlockConditions_ = CommonFields.TempPoolUnlockInfos;
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 					if (UnlockConditions_.Count != 0)
 					{
 						CommonFields.TempPoolUnlockInfos = new RepeatedField<PoolUnlockInfo>();
@@ -437,7 +437,7 @@ public sealed class ConfigDataWishJewelryPoolInfo : IMessage<ConfigDataWishJewel
 				}
 				else
 				{
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 				}
 				break;
 			case 32u:
@@ -445,7 +445,7 @@ public sealed class ConfigDataWishJewelryPoolInfo : IMessage<ConfigDataWishJewel
 				if (FillGroups_ == CommonFields.DefaultInts)
 				{
 					FillGroups_ = CommonFields.TempInts;
-					FillGroups_.AddEntriesFrom(_1, _repeated_FillGroups_codec);
+					FillGroups_.AddEntriesFrom(p1, _repeated_FillGroups_codec);
 					if (FillGroups_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -457,23 +457,23 @@ public sealed class ConfigDataWishJewelryPoolInfo : IMessage<ConfigDataWishJewel
 				}
 				else
 				{
-					FillGroups_.AddEntriesFrom(_1, _repeated_FillGroups_codec);
+					FillGroups_.AddEntriesFrom(p1, _repeated_FillGroups_codec);
 				}
 				break;
 			case 40u:
-				CoreGroupID = _1.ReadInt32();
+				CoreGroupID = p1.ReadInt32();
 				break;
 			case 48u:
-				GuaranteeTimes = _1.ReadInt32();
+				GuaranteeTimes = p1.ReadInt32();
 				break;
 			case 56u:
-				TrackUpTimes = _1.ReadInt32();
+				TrackUpTimes = p1.ReadInt32();
 				break;
 			case 66u:
 				if (SingleConsumeItems_ == CommonFields.DefaultItemInfos)
 				{
 					SingleConsumeItems_ = CommonFields.TempItemInfos;
-					SingleConsumeItems_.AddEntriesFrom(_1, _repeated_SingleConsumeItems_codec);
+					SingleConsumeItems_.AddEntriesFrom(p1, _repeated_SingleConsumeItems_codec);
 					if (SingleConsumeItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -485,11 +485,11 @@ public sealed class ConfigDataWishJewelryPoolInfo : IMessage<ConfigDataWishJewel
 				}
 				else
 				{
-					SingleConsumeItems_.AddEntriesFrom(_1, _repeated_SingleConsumeItems_codec);
+					SingleConsumeItems_.AddEntriesFrom(p1, _repeated_SingleConsumeItems_codec);
 				}
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

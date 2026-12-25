@@ -11,9 +11,9 @@ public class NewBossChallengeSweepNetTask : NetWorkTaskBase
 
 	public List<BagItem> m_reward;
 
-	public NewBossChallengeSweepNetTask(int _1)
+	public NewBossChallengeSweepNetTask(int p1)
 	{
-		m_levelId = _1;
+		m_levelId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -31,11 +31,11 @@ public class NewBossChallengeSweepNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnOldRegionBattleSweepAck(int _1, int _1, List<BagItem> _1)
+	protected void OnOldRegionBattleSweepAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		m_levelId = _1;
-		m_reward = _1;
+		Result = p1;
+		m_levelId = p2;
+		m_reward = p3;
 		OnTransactionComplete();
 	}
 

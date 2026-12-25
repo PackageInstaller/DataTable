@@ -27,9 +27,9 @@ public class PeakArenaResultTest : MonoBehaviour
 	{
 		ClassLoader classLoader = ClassLoader.CreateClassLoader();
 		Assembly[] assemblies = AppDomain.CurrentDomain.GetAssemblies();
-		foreach (Assembly assembly in assemblies)
+		foreach (Assembly p in assemblies)
 		{
-			classLoader.AddAssembly(assembly);
+			classLoader.AddAssembly(p);
 		}
 		m_mainCtrl = GameObjectUtility.AddControllerToGameObject<BattleResultPeakArenaRewardUIController>(gameObject);
 	}

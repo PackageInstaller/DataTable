@@ -88,7 +88,7 @@ public class SoulFilterItemCtrl : UIControllerBase, IPointerClickHandler, IEvent
 		}
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		if ((m_iCount != 0 || IsCount0Clickable) && onsel != null)
 		{
@@ -96,21 +96,21 @@ public class SoulFilterItemCtrl : UIControllerBase, IPointerClickHandler, IEvent
 		}
 	}
 
-	public void Show(WeaponInfo _1, ConfigDataSoulSuitInfo _1, List<SoulItemInfo> _1)
+	public void Show(WeaponInfo p1, ConfigDataSoulSuitInfo p2, List<SoulItemInfo> p3)
 	{
-		m_NameTxt.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		m_suitTxt1.text = ConfigDataUtils._0024MGb(_1.TweDesStrKey);
-		m_suitTxt2.text = ConfigDataUtils._0024MGb(_1.ThreeDesStrKey);
-		m_imgItem.sprite = AssetUtility.GetAsset<Sprite>(_1.Icon);
-		m_suHunGroup.SetActiveSafely(_1: false);
+		m_NameTxt.text = ConfigDataUtils._0024Shb(p2.NameStrKey);
+		m_suitTxt1.text = ConfigDataUtils._0024Shb(p2.TweDesStrKey);
+		m_suitTxt2.text = ConfigDataUtils._0024Shb(p2.ThreeDesStrKey);
+		m_imgItem.sprite = AssetUtility.GetAsset<Sprite>(p2.Icon);
+		m_suHunGroup.SetActiveSafely(p2: false);
 		m_templateIds.Clear();
 		_ = GameManager.Instance.PlayerContext;
 		m_iCount = 0;
-		if (_1 != null)
+		if (p3 != null)
 		{
-			foreach (SoulItemInfo item in _1)
+			foreach (SoulItemInfo item in p3)
 			{
-				if (SoulItemListFilterController.IsMatchSoulName(item, _1))
+				if (SoulItemListFilterController.IsMatchSoulName(item, p2))
 				{
 					if (!m_templateIds.Contains(item.Config.BaseTemplateId))
 					{
@@ -121,7 +121,7 @@ public class SoulFilterItemCtrl : UIControllerBase, IPointerClickHandler, IEvent
 			}
 		}
 		m_CountTxt.text = m_iCount.ToString();
-		Cfg = _1;
+		Cfg = p2;
 		if (m_iCount == 0)
 		{
 			m_state.SetToUIStateExtra("Grey");
@@ -130,10 +130,10 @@ public class SoulFilterItemCtrl : UIControllerBase, IPointerClickHandler, IEvent
 		{
 			m_state.SetToUIStateExtra("Normal");
 		}
-		m_matImg.SetActiveSafely(_1: false);
-		if (_1 != null)
+		m_matImg.SetActiveSafely(p2: false);
+		if (p1 != null)
 		{
-			switch (SoulUIUtil.GetSoulItemState(_1, _1))
+			switch (SoulUIUtil.GetSoulItemState(p1, p2))
 			{
 			case SoulUIUtil.SoulsItemState.Tong:
 				m_itemstate.SetToUIStateExtra("Tong");
@@ -148,10 +148,10 @@ public class SoulFilterItemCtrl : UIControllerBase, IPointerClickHandler, IEvent
 		}
 	}
 
-	public void Select(bool _1, bool _1)
+	public void Select(bool p1, bool p2)
 	{
-		m_preChooseImg.SetActiveSafely(_1);
-		m_chooseImg.SetActiveSafely(_1);
+		m_preChooseImg.SetActiveSafely(p1);
+		m_chooseImg.SetActiveSafely(p2);
 	}
 
 	public void ShowSuhunReplaceMaterial()
@@ -183,7 +183,7 @@ public class SoulFilterItemCtrl : UIControllerBase, IPointerClickHandler, IEvent
 				}
 			}
 		}
-		m_replaceItems.Sort((ConfigDataSoulSuhunMaterialReplaceInfo configDataSoulSuhunMaterialReplaceInfo2, ConfigDataSoulSuhunMaterialReplaceInfo configDataSoulSuhunMaterialReplaceInfo) => configDataSoulSuhunMaterialReplaceInfo.Priority - configDataSoulSuhunMaterialReplaceInfo2.Priority);
+		m_replaceItems.Sort((ConfigDataSoulSuhunMaterialReplaceInfo p1, ConfigDataSoulSuhunMaterialReplaceInfo p2) => p2.Priority - p1.Priority);
 		int count = m_replaceItems.Count;
 		int num = 0;
 		for (int num2 = 0; num2 < 2 && num2 < count; num2++)

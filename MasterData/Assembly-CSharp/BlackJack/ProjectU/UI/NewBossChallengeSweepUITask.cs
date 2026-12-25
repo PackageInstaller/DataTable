@@ -8,7 +8,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class NewBossChallengeSweepUITask(string _1) : UITask(typeof(NewBossChallengeSweepUITask).Name)
+public class NewBossChallengeSweepUITask(string p1) : UITask(typeof(NewBossChallengeSweepUITask).Name)
 {
 	private NewBossChallengeSweepUIController m_mainCtrl;
 
@@ -41,28 +41,28 @@ public class NewBossChallengeSweepUITask(string _1) : UITask(typeof(NewBossChall
 
 	private event Action EventOnConfirmButtonClick;
 
-	public static NewBossChallengeSweepUITask StartSweepUITask(BossChallengeExEntryInfo _1, UIIntent _1, Action _1 = null)
+	public static NewBossChallengeSweepUITask StartSweepUITask(BossChallengeExEntryInfo p1, UIIntent p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(NewBossChallengeSweepUITask).Name);
-		uIIntentReturnable.SetParam("BossChallengeExEntryInfo", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(NewBossChallengeSweepUITask).Name);
+		uIIntentReturnable.SetParam("BossChallengeExEntryInfo", p1);
 		NewBossChallengeSweepUITask newBossChallengeSweepUITask = UIManager.Instance.StartUITask(uIIntentReturnable) as NewBossChallengeSweepUITask;
 		if (newBossChallengeSweepUITask != null)
 		{
-			newBossChallengeSweepUITask.EventOnConfirmButtonClick += _1;
+			newBossChallengeSweepUITask.EventOnConfirmButtonClick += p3;
 		}
 		return newBossChallengeSweepUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -113,28 +113,28 @@ public class NewBossChallengeSweepUITask(string _1) : UITask(typeof(NewBossChall
 		m_mainCtrl.UpdateView(m_exEntryInfo);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Stop();
 	}
 
-	private void OnEventSweep(BossChallengeExLevelInfo _1)
+	private void OnEventSweep(BossChallengeExLevelInfo p1)
 	{
-		StartBossLevelSweepNetTask(_1.Id);
+		StartBossLevelSweepNetTask(p1.Id);
 	}
 
-	private void StartBossLevelSweepNetTask(int _1, Action _1 = null, ItemGetApproachData _1 = null)
+	private void StartBossLevelSweepNetTask(int p1, Action p2 = null, ItemGetApproachData p3 = null)
 	{
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024ekD(_1, out _2))
+		int p4 = 0;
+		if (!m_playerContext.GamePlayer._0024glD(p1, out p4))
 		{
-			WorldMapUtil.HanleEnterLevelError(_2);
+			WorldMapUtil.HanleEnterLevelError(p4);
 			return;
 		}
 		BattleResultDataCollection collection = new BattleResultDataCollection();
 		collection.Init();
 		collection.CollectFromGamePlayer();
-		NewBossChallengeSweepNetTask newBossChallengeSweepNetTask = new NewBossChallengeSweepNetTask(_1);
+		NewBossChallengeSweepNetTask newBossChallengeSweepNetTask = new NewBossChallengeSweepNetTask(p1);
 		newBossChallengeSweepNetTask.EventOnStop += (Task task) =>
 		{
 			NewBossChallengeSweepNetTask newBossChallengeSweepNetTask2 = task as NewBossChallengeSweepNetTask;
@@ -143,9 +143,9 @@ public class NewBossChallengeSweepUITask(string _1) : UITask(typeof(NewBossChall
 				if (State == TaskState.Running)
 				{
 					collection.CollectFromTaskAfterReceive(task);
-					SweepResultUITask.StartTaskBossChallengeEx(_1, collection, _1, delegate
+					SweepResultUITask.StartTaskBossChallengeEx(p1, collection, p3, (bool flag) =>
 					{
-						Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+						Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
 					});
 				}
 			}
@@ -157,9 +157,9 @@ public class NewBossChallengeSweepUITask(string _1) : UITask(typeof(NewBossChall
 		newBossChallengeSweepNetTask.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_exEntryInfo = uIIntentCustom.GetClassParam<BossChallengeExEntryInfo>("BossChallengeExEntryInfo");
 		}

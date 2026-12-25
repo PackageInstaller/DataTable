@@ -35,16 +35,16 @@ public class BuddhaOldRegionSweepUICtrl : UIControllerBase
 		SetButtonClickListener("m_btnSweep", OnSweepBtnClicked);
 	}
 
-	private void OnCloseBtnClicked(UIControllerBase _1)
+	private void OnCloseBtnClicked(UIControllerBase p1)
 	{
-		SetActive(false, true);
+		SetActive(p1: false, p2: true);
 		if (EventOnCloseBtnClicked != null)
 		{
 			EventOnCloseBtnClicked();
 		}
 	}
 
-	private void OnSweepBtnClicked(UIControllerBase _1)
+	private void OnSweepBtnClicked(UIControllerBase p1)
 	{
 		if (EventOnSweepBtnClicked != null)
 		{
@@ -52,36 +52,36 @@ public class BuddhaOldRegionSweepUICtrl : UIControllerBase
 		}
 	}
 
-	public BuddhaOldRegionSweepUICtrl SetActive(bool _1, bool _1)
+	public BuddhaOldRegionSweepUICtrl SetActive(bool p1, bool p2)
 	{
-		if (_1 && gameObject.activeSelf == _1)
+		if (p2 && gameObject.activeSelf == p1)
 		{
-			_1 = false;
+			p2 = false;
 		}
-		if (_1)
+		if (p2)
 		{
-			m_panelStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1: false, _1: true, delegate
+			m_panelStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2: false, p3: true, (bool flag) =>
 			{
-				gameObject.SetActiveSafely(_1);
+				gameObject.SetActiveSafely(p1);
 			});
 		}
 		else
 		{
-			m_panelStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", true);
-			gameObject.SetActiveSafely(_1);
+			m_panelStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2: true);
+			gameObject.SetActiveSafely(p1);
 		}
 		return this;
 	}
 
-	public BuddhaOldRegionSweepUICtrl SetAchievementText(int _1, int _1)
+	public BuddhaOldRegionSweepUICtrl SetAchievementText(int p1, int p2)
 	{
-		m_txtAchievement.SetTextSafely($"{_1}/{_1}");
+		m_txtAchievement.SetTextSafely($"{p1}/{p2}");
 		return this;
 	}
 
-	public BuddhaOldRegionSweepUICtrl SetHighestScoreText(int _1)
+	public BuddhaOldRegionSweepUICtrl SetHighestScoreText(int p1)
 	{
-		m_txtHighestScore.SetTextSafely(_1);
+		m_txtHighestScore.SetTextSafely(p1);
 		return this;
 	}
 }

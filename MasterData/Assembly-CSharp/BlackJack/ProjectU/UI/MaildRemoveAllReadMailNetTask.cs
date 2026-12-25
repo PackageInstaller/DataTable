@@ -26,9 +26,9 @@ public class MaildRemoveAllReadMailNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendRemoveAllReadMailReq();
 	}
 
-	private void OnRemoveAllReadMailAck(int _1)
+	private void OnRemoveAllReadMailAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

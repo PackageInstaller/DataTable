@@ -42,9 +42,9 @@ public class UnRealSeaUIController_V5 : UIControllerBase
 
 	private ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -63,22 +63,22 @@ public class UnRealSeaUIController_V5 : UIControllerBase
 		base.Clear();
 	}
 
-	public void SetBelongUITask(UnRealSeaManualUITask_V5 _1)
+	public void SetBelongUITask(UnRealSeaManualUITask_V5 p1)
 	{
-		m_belongtask = _1;
-		m_currencyCtrl.m_belongTask = _1;
+		m_belongtask = p1;
+		m_currencyCtrl.m_belongTask = p1;
 	}
 
-	public void Show(int _1, int _1 = 0)
+	public void Show(int p1, int p2 = 0)
 	{
-		m_CatalogueUICtrl.Show(_1);
+		m_CatalogueUICtrl.Show(p2);
 		m_CatalogueUICtrl.PlayShowUIState();
 		ConfigDataUnrealSeaSetting cfg = m_belongtask.m_Cfg;
 		if (cfg != null && OperateActivityUIUtil.GetActivityInfo(cfg.ActivityID) == null)
 		{
-			m_goGMGroup.SetActiveSafely(_1: false);
+			m_goGMGroup.SetActiveSafely(p2: false);
 		}
-		ConfigDataTianDiCollectXunTianJiInfo configDataTianDiCollectXunTianJiInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectXunTianJiInfo(_1);
+		ConfigDataTianDiCollectXunTianJiInfo configDataTianDiCollectXunTianJiInfo = ConfigDataLoader.Instance.GetConfigDataTianDiCollectXunTianJiInfo(p1);
 		m_titleText.SetTextSafely(configDataTianDiCollectXunTianJiInfo.SectionName);
 		m_titleText2.SetTextSafely(configDataTianDiCollectXunTianJiInfo.SectionName);
 	}
@@ -89,7 +89,7 @@ public class UnRealSeaUIController_V5 : UIControllerBase
 		ConfigDataUnrealSeaSetting cfg = m_belongtask.m_Cfg;
 		if (cfg != null && OperateActivityUIUtil.GetActivityInfo(cfg.ActivityID) == null)
 		{
-			m_goGMGroup.SetActiveSafely(_1: false);
+			m_goGMGroup.SetActiveSafely(p2: false);
 		}
 	}
 }

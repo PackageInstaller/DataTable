@@ -95,14 +95,14 @@ public sealed class ConfigDataFengShenTrainingMoraleMultipleInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFengShenTrainingMoraleMultipleInfo(ConfigDataFengShenTrainingMoraleMultipleInfo _1)
+	public ConfigDataFengShenTrainingMoraleMultipleInfo(ConfigDataFengShenTrainingMoraleMultipleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LeftEndPoint_ = _1.LeftEndPoint_;
-		RightEndPoint_ = _1.RightEndPoint_;
-		Multiple_ = _1.Multiple_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LeftEndPoint_ = p1.LeftEndPoint_;
+		RightEndPoint_ = p1.RightEndPoint_;
+		Multiple_ = p1.Multiple_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataFengShenTrainingMoraleMultipleInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFengShenTrainingMoraleMultipleInfo);
+		return Equals(p1 as ConfigDataFengShenTrainingMoraleMultipleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFengShenTrainingMoraleMultipleInfo _1)
+	public bool Equals(ConfigDataFengShenTrainingMoraleMultipleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (LeftEndPoint != _1.LeftEndPoint)
+		if (LeftEndPoint != p1.LeftEndPoint)
 		{
 			return false;
 		}
-		if (RightEndPoint != _1.RightEndPoint)
+		if (RightEndPoint != p1.RightEndPoint)
 		{
 			return false;
 		}
-		if (Multiple != _1.Multiple)
+		if (Multiple != p1.Multiple)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataFengShenTrainingMoraleMultipleInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (LeftEndPoint != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LeftEndPoint);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LeftEndPoint);
 		}
 		if (RightEndPoint != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RightEndPoint);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RightEndPoint);
 		}
 		if (Multiple != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Multiple);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Multiple);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataFengShenTrainingMoraleMultipleInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFengShenTrainingMoraleMultipleInfo _1)
+	public void MergeFrom(ConfigDataFengShenTrainingMoraleMultipleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.LeftEndPoint != 0)
+			if (p1.LeftEndPoint != 0)
 			{
-				LeftEndPoint = _1.LeftEndPoint;
+				LeftEndPoint = p1.LeftEndPoint;
 			}
-			if (_1.RightEndPoint != 0)
+			if (p1.RightEndPoint != 0)
 			{
-				RightEndPoint = _1.RightEndPoint;
+				RightEndPoint = p1.RightEndPoint;
 			}
-			if (_1.Multiple != 0)
+			if (p1.Multiple != 0)
 			{
-				Multiple = _1.Multiple;
+				Multiple = p1.Multiple;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				LeftEndPoint = _1.ReadInt32();
+				LeftEndPoint = p1.ReadInt32();
 				break;
 			case 32u:
-				RightEndPoint = _1.ReadInt32();
+				RightEndPoint = p1.ReadInt32();
 				break;
 			case 40u:
-				Multiple = _1.ReadInt32();
+				Multiple = p1.ReadInt32();
 				break;
 			}
 		}

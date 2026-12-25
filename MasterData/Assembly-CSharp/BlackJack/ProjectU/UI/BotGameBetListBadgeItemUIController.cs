@@ -62,29 +62,29 @@ public class BotGameBetListBadgeItemUIController : UIControllerBase
 
 	public virtual void Init()
 	{
-		m_scrollCtrl.Init(this, _1: false);
+		m_scrollCtrl.Init(this, p2: false);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollCtrl = m_scrollCtrl;
-		scrollCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollCtrl.EventOnUIItemNeedFill, _1);
+		scrollCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollCtrl.EventOnUIItemNeedFill, p1);
 	}
 
-	public void UpdateItem(int _1, int _1, int _1, int _1)
+	public void UpdateItem(int p1, int p2, int p3, int p4)
 	{
-		m_modeId = _1;
-		m_rankParam = _1;
-		m_rank = _1;
-		m_resInfo = ConfigDataLoader.Instance.GetConfigDataBotGameJoinModeResInfo(_1);
+		m_modeId = p1;
+		m_rankParam = p2;
+		m_rank = p3;
+		m_resInfo = ConfigDataLoader.Instance.GetConfigDataBotGameJoinModeResInfo(p4);
 		if (m_resInfo == null)
 		{
 			return;
 		}
-		ConfigDataBotGameJoinModeInfo configDataBotGameJoinModeInfo = ConfigDataLoader.Instance.GetConfigDataBotGameJoinModeInfo(_1);
+		ConfigDataBotGameJoinModeInfo configDataBotGameJoinModeInfo = ConfigDataLoader.Instance.GetConfigDataBotGameJoinModeInfo(p1);
 		FrameImage.sprite = AssetUtility.GetSprite(m_resInfo.FrameResPath);
 		IconImage.sprite = AssetUtility.GetSprite(m_resInfo.ImageResPath);
-		m_rankText.SetTextSafely($"{_1}位");
+		m_rankText.SetTextSafely($"{p3}位");
 		m_nameText.SetTextSafely(m_resInfo.Name);
 		switch (m_resInfo.Type)
 		{
@@ -92,8 +92,8 @@ public class BotGameBetListBadgeItemUIController : UIControllerBase
 			if (configDataBotGameJoinModeInfo.JoinMode == BotGameJoinModeType.BotGameJoinModeType_PeakArena)
 			{
 				m_stateCtrl.SetToUIStateExtra("Season");
-				ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(_1);
-				m_seasonText.SetTextSafely(configDataPeakArenaSeasonInfo?.PlayOffSeasonNum ?? _1);
+				ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(p2);
+				m_seasonText.SetTextSafely(configDataPeakArenaSeasonInfo?.PlayOffSeasonNum ?? p2);
 			}
 			else if (configDataBotGameJoinModeInfo.JoinMode == BotGameJoinModeType.BotGameJoinModeType_CliqueChallenge)
 			{

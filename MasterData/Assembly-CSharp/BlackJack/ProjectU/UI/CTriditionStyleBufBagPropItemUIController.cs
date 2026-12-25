@@ -10,9 +10,9 @@ public class CTriditionStyleBufBagPropItemUIController : UIControllerBase
 	[AutoBind("./Text (1)", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_propValue;
 
-	public void UpdateItem(PropertiesId _1, int _1)
+	public void UpdateItem(PropertiesId p1, int p2)
 	{
-		string propertyValueById = CharacterUtil.GetPropertyValueById((int)_1, _1);
-		m_propValue.text = ((_1 >= 0) ? ("+ " + propertyValueById) : propertyValueById);
+		string propertyValueById = CharacterUtil.GetPropertyValueById((int)p1, p2);
+		m_propValue.text = ((p2 >= 0) ? ("+ " + propertyValueById) : propertyValueById);
 	}
 }

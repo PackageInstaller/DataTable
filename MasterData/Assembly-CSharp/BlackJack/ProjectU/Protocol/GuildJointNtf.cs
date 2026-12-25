@@ -44,11 +44,11 @@ public sealed class GuildJointNtf : IMessage<GuildJointNtf>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public GuildJointNtf(GuildJointNtf _1)
+	public GuildJointNtf(GuildJointNtf p1)
 		: this()
 	{
-		Guild_ = ((_1.Guild_ != null) ? _1.Guild_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Guild_ = ((p1.Guild_ != null) ? p1.Guild_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class GuildJointNtf : IMessage<GuildJointNtf>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildJointNtf);
+		return Equals(p1 as GuildJointNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildJointNtf _1)
+	public bool Equals(GuildJointNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(Guild, _1.Guild))
+		if (!object.Equals(Guild, p1.Guild))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class GuildJointNtf : IMessage<GuildJointNtf>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Guild_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(Guild);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(Guild);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class GuildJointNtf : IMessage<GuildJointNtf>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildJointNtf _1)
+	public void MergeFrom(GuildJointNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Guild_ != null)
+		if (p1.Guild_ != null)
 		{
 			if (Guild_ == null)
 			{
 				Guild_ = new ProGuildInfo();
 			}
-			Guild.MergeFrom(_1.Guild);
+			Guild.MergeFrom(p1.Guild);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (Guild_ == null)
 			{
 				Guild_ = new ProGuildInfo();
 			}
-			_1.ReadMessage(Guild_);
+			p1.ReadMessage(Guild_);
 		}
 	}
 }

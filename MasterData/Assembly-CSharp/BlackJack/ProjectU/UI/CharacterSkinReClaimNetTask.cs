@@ -11,9 +11,9 @@ public class CharacterSkinReClaimNetTask : NetWorkTaskBase<CharacterSkinReClaimN
 
 	public List<BagItem> RewardItems { get; private set; }
 
-	public CharacterSkinReClaimNetTask(ulong _1)
+	public CharacterSkinReClaimNetTask(ulong p1)
 	{
-		m_instanceId = _1;
+		m_instanceId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -44,10 +44,10 @@ public class CharacterSkinReClaimNetTask : NetWorkTaskBase<CharacterSkinReClaimN
 		return flag;
 	}
 
-	private void CharacterSkinReClaimGetAck(int _1, List<BagItem> _1)
+	private void CharacterSkinReClaimGetAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		RewardItems = _1;
+		Result = p1;
+		RewardItems = p2;
 		OnTransactionComplete();
 	}
 }

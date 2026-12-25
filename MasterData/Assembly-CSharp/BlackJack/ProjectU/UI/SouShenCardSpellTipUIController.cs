@@ -93,25 +93,25 @@ public class SouShenCardSpellTipUIController : UIControllerBase
 		m_skillDesText.OnLinkClick.RemoveAllListeners();
 		m_skillDesText.OnLinkClick.AddListener(OnClickLinkText);
 		m_skillDetailUIController = BattleSkillDescItemUIController.Create(m_dummy1.transform);
-		m_skillDetailUIController.SetActiveSafely(_1: false);
+		m_skillDetailUIController.SetActiveSafely(p2: false);
 		m_buffDetailUIController = BuffDescItemUIController.Create(m_dummy1.transform);
-		m_buffDetailUIController.SetActiveSafely(_1: false);
+		m_buffDetailUIController.SetActiveSafely(p2: false);
 		m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(m_skillDetailUIController.gameObject);
 		m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(m_buffDetailUIController.gameObject);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_closeSelfUIWhenClickOut.OpenUI();
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdateRefinerPanel(int _1)
+	public void UpdateRefinerPanel(int p1)
 	{
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1);
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(p1);
 		if (configDataSouShenMonsterRefinerInfo != null)
 		{
 			m_nameText.text = configDataSouShenMonsterRefinerInfo.SpellEffectName;
@@ -121,16 +121,16 @@ public class SouShenCardSpellTipUIController : UIControllerBase
 			m_manaCostText.SetActiveSafely(!flag);
 			m_skillNameText.text = StringTableId.StringTableId_SouShenSkillTitle.GetString();
 			m_cardIcon.sprite = AssetUtility.GetSprite(configDataSouShenMonsterRefinerInfo.SepllIcon);
-			SouShenUIUtility.ShowRefinerSkillDescByInfoTool(_1, m_durationValue, m_CategoryValue, m_skillRangeValue, m_AttackRangeValue, m_durationRoot, m_CategoryRoot, m_skillRangeRoot, m_AttackRangeRoot);
+			SouShenUIUtility.ShowRefinerSkillDescByInfoTool(p1, m_durationValue, m_CategoryValue, m_skillRangeValue, m_AttackRangeValue, m_durationRoot, m_CategoryRoot, m_skillRangeRoot, m_AttackRangeRoot);
 			m_skillDesScrollView.ScrollToTop();
 			m_passiveTag.SetActiveSafely(flag);
 		}
 	}
 
-	public void UpdatePanel(bool _1)
+	public void UpdatePanel(bool p1)
 	{
-		m_selfIsRight = _1;
-		m_leftRightUiState.SetToUIStateExtra(_1 ? "Right" : "Left", true);
+		m_selfIsRight = p1;
+		m_leftRightUiState.SetToUIStateExtra(p1 ? "Right" : "Left", p2: true);
 		m_teamTypeUIState.SetToUIStateExtra("We");
 		m_skillDesScrollView.ScrollToTop();
 		UpdateLinkUIDummy();
@@ -152,15 +152,15 @@ public class SouShenCardSpellTipUIController : UIControllerBase
 		m_buffDetailUIController.transform.localPosition = Vector3.zero;
 	}
 
-	private void OnClickLinkText(string _1, string _1)
+	private void OnClickLinkText(string p1, string p2)
 	{
-		if (int.TryParse(_1, out var result))
+		if (int.TryParse(p2, out var result))
 		{
-			if (_1 == "skill")
+			if (p1 == "skill")
 			{
-				m_skillDetailUIController.UpdateSkillInfoWithId(result, SkillTypeEnum.PositiveSkill, _1: false);
+				m_skillDetailUIController.UpdateSkillInfoWithId(result, SkillTypeEnum.PositiveSkill, p3: false);
 			}
-			else if (_1 == "buff")
+			else if (p1 == "buff")
 			{
 				m_buffDetailUIController.UpdateAndShow(result);
 			}

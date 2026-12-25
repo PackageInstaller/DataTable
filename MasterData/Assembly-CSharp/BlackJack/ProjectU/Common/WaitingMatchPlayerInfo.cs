@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class WaitingMatchPlayerInfo
 {
 	[CompilerGenerated]
-	private TeamSummary _0024ZSA;
+	private TeamSummary _0024StA;
 
 	[CompilerGenerated]
-	private JoinTeamInfo _0024atA;
+	private JoinTeamInfo _0024ttA;
 
 	public TeamSummary Summary
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZSA;
+			return _0024StA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZSA = value;
+			_0024StA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class WaitingMatchPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024atA;
+			return _0024ttA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024atA = value;
+			_0024ttA = value;
 		}
 	}
 }

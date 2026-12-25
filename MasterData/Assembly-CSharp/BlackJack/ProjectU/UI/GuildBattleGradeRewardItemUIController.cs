@@ -41,18 +41,18 @@ public class GuildBattleGradeRewardItemUIController : UIControllerBase
 		}
 	}
 
-	public void Init(Action<GuildBattleGrade, int> _1)
+	public void Init(Action<GuildBattleGrade, int> p1)
 	{
 		EventOnItemClick = null;
-		EventOnItemClick += _1;
+		EventOnItemClick += p1;
 	}
 
-	public void UpdateItem(int _1, ConfigDataGuildBattleGradeInfo _1)
+	public void UpdateItem(int p1, ConfigDataGuildBattleGradeInfo p2)
 	{
-		m_grade = _1.Grade;
-		m_bgStateCtrl.SetToUIStateExtra((_1 % 2 == 0) ? "White" : "Normal");
-		m_gradeIcon.sprite = AssetUtility.GetSprite(_1.ResPath);
-		m_gradeName.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		m_grade = p2.Grade;
+		m_bgStateCtrl.SetToUIStateExtra((p1 % 2 == 0) ? "White" : "Normal");
+		m_gradeIcon.sprite = AssetUtility.GetSprite(p2.ResPath);
+		m_gradeName.text = ConfigDataUtils._0024Shb(p2.NameStrKey);
 		for (int i = 0; i < m_itemList.Count; i++)
 		{
 			m_itemList.get_Item(i).Init(OnItemClick);
@@ -60,11 +60,11 @@ public class GuildBattleGradeRewardItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemClick(int _1)
+	private void OnItemClick(int p1)
 	{
 		if (EventOnItemClick != null)
 		{
-			EventOnItemClick(m_grade, _1);
+			EventOnItemClick(m_grade, p1);
 		}
 	}
 }

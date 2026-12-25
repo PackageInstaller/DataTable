@@ -32,18 +32,18 @@ public sealed class CampDiaryLevelUpUIController : UIControllerBase
 
 	public event Action EventOnClose;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public void ShowView()
 	{
-		string headIconNameByHeadIcon = UIUtility.GetHeadIconNameByHeadIcon(m_playerContext.GamePlayer._0024wiD(), 0L);
+		string headIconNameByHeadIcon = UIUtility.GetHeadIconNameByHeadIcon(m_playerContext.GamePlayer._0024yjD(), 0L);
 		m_charImage.sprite = AssetUtility.GetSprite(headIconNameByHeadIcon);
-		m_beforeText.text = (m_playerContext.GamePlayer._0024ulD() - 1).ToString();
-		m_afterText.text = m_playerContext.GamePlayer._0024ulD().ToString();
+		m_beforeText.text = (m_playerContext.GamePlayer._0024wmD() - 1).ToString();
+		m_afterText.text = m_playerContext.GamePlayer._0024wmD().ToString();
 	}
 
 	protected override void OnBindFiledsCompleted()

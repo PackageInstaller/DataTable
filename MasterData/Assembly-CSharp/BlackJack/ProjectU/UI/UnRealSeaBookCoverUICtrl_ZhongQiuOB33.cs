@@ -64,45 +64,45 @@ public class UnRealSeaBookCoverUICtrl_ZhongQiuOB33 : UIControllerBase
 		}
 	}
 
-	public void Show(ConfigDataUnrealSeaInfo _1, int _1, bool _1, bool _1, bool _1, bool _1)
+	public void Show(ConfigDataUnrealSeaInfo p1, int p2, bool p3, bool p4, bool p5, bool p6)
 	{
-		UnrealSeaCfg = _1;
-		SetTitles(_1);
-		SetMoonState(_1);
-		SetStampState(_1);
-		SetMainState(_1, _1);
+		UnrealSeaCfg = p1;
+		SetTitles(p1);
+		SetMoonState(p2);
+		SetStampState(p1);
+		SetMainState(p3, p4);
 	}
 
-	private void SetTitles(ConfigDataUnrealSeaInfo _1)
+	private void SetTitles(ConfigDataUnrealSeaInfo p1)
 	{
 		string text = string.Empty;
 		string text2 = string.Empty;
-		if (_1 != null)
+		if (p1 != null)
 		{
-			text2 = ConfigDataUtils._0024MGb(_1.NameStrKey);
-			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.BattleSectionId);
+			text2 = ConfigDataUtils._0024Shb(p1.NameStrKey);
+			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(p1.BattleSectionId);
 			if (configDataUnrealSeaBattleSectionInfo != null)
 			{
-				text = ConfigDataUtils._0024MGb(configDataUnrealSeaBattleSectionInfo.NameStrKey);
+				text = ConfigDataUtils._0024Shb(configDataUnrealSeaBattleSectionInfo.NameStrKey);
 			}
 		}
 		m_txtTitle.text = text;
 		m_txtSubTitle.text = text2;
 	}
 
-	private void SetMoonState(int _1)
+	private void SetMoonState(int p1)
 	{
-		string text = Mathf.Clamp(_1 + 1, 1, 8).ToString();
-		m_moonStateCtrl.SetToUIStateExtra(text, true);
+		string p2 = Mathf.Clamp(p1 + 1, 1, 8).ToString();
+		m_moonStateCtrl.SetToUIStateExtra(p2, p2: true);
 	}
 
-	private void SetStampState(ConfigDataUnrealSeaInfo _1)
+	private void SetStampState(ConfigDataUnrealSeaInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		ConfigDataZhongQiuUIComplement configDataZhongQiuUIComplement = ConfigDataLoader.Instance.GetConfigDataZhongQiuUIComplement(_1.ID);
+		ConfigDataZhongQiuUIComplement configDataZhongQiuUIComplement = ConfigDataLoader.Instance.GetConfigDataZhongQiuUIComplement(p1.ID);
 		if (configDataZhongQiuUIComplement != null)
 		{
 			Sprite sprite = AssetUtility.GetSprite(configDataZhongQiuUIComplement.StampIcon);
@@ -113,19 +113,19 @@ public class UnRealSeaBookCoverUICtrl_ZhongQiuOB33 : UIControllerBase
 		}
 	}
 
-	private void SetMainState(bool _1, bool _1)
+	private void SetMainState(bool p1, bool p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_uiState.SetToUIStateExtra("Grey", true);
+			m_uiState.SetToUIStateExtra("Grey", p2: true);
 		}
-		else if (_1)
+		else if (p2)
 		{
-			m_uiState.SetToUIStateExtra("Compeleted", true);
+			m_uiState.SetToUIStateExtra("Compeleted", p2: true);
 		}
 		else
 		{
-			m_uiState.SetToUIStateExtra("Normal", true);
+			m_uiState.SetToUIStateExtra("Normal", p2: true);
 		}
 	}
 
@@ -134,7 +134,7 @@ public class UnRealSeaBookCoverUICtrl_ZhongQiuOB33 : UIControllerBase
 		StopAllCoroutines();
 	}
 
-	private void OnClick(UIControllerBase _1)
+	private void OnClick(UIControllerBase p1)
 	{
 		if (OnSelect != null)
 		{

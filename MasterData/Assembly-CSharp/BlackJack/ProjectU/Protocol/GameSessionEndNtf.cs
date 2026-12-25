@@ -115,17 +115,17 @@ public sealed class GameSessionEndNtf : IMessage<GameSessionEndNtf>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public GameSessionEndNtf(GameSessionEndNtf _1)
+	public GameSessionEndNtf(GameSessionEndNtf p1)
 		: this()
 	{
-		GameSessionId_ = _1.GameSessionId_;
-		CompletedReward_ = _1.CompletedReward_.Clone();
-		DailyReward_ = _1.DailyReward_.Clone();
-		TeamPlusReward_ = _1.TeamPlusReward_.Clone();
-		Result_ = _1.Result_;
-		StatisticsInfo_ = ((_1.StatisticsInfo_ != null) ? _1.StatisticsInfo_.Clone() : null);
-		NoviceSpeedRewards_ = _1.NoviceSpeedRewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GameSessionId_ = p1.GameSessionId_;
+		CompletedReward_ = p1.CompletedReward_.Clone();
+		DailyReward_ = p1.DailyReward_.Clone();
+		TeamPlusReward_ = p1.TeamPlusReward_.Clone();
+		Result_ = p1.Result_;
+		StatisticsInfo_ = ((p1.StatisticsInfo_ != null) ? p1.StatisticsInfo_.Clone() : null);
+		NoviceSpeedRewards_ = p1.NoviceSpeedRewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -135,51 +135,51 @@ public sealed class GameSessionEndNtf : IMessage<GameSessionEndNtf>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GameSessionEndNtf);
+		return Equals(p1 as GameSessionEndNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GameSessionEndNtf _1)
+	public bool Equals(GameSessionEndNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GameSessionId != _1.GameSessionId)
+		if (GameSessionId != p1.GameSessionId)
 		{
 			return false;
 		}
-		if (!CompletedReward_.Equals(_1.CompletedReward_))
+		if (!CompletedReward_.Equals(p1.CompletedReward_))
 		{
 			return false;
 		}
-		if (!DailyReward_.Equals(_1.DailyReward_))
+		if (!DailyReward_.Equals(p1.DailyReward_))
 		{
 			return false;
 		}
-		if (!TeamPlusReward_.Equals(_1.TeamPlusReward_))
+		if (!TeamPlusReward_.Equals(p1.TeamPlusReward_))
 		{
 			return false;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!object.Equals(StatisticsInfo, _1.StatisticsInfo))
+		if (!object.Equals(StatisticsInfo, p1.StatisticsInfo))
 		{
 			return false;
 		}
-		if (!NoviceSpeedRewards_.Equals(_1.NoviceSpeedRewards_))
+		if (!NoviceSpeedRewards_.Equals(p1.NoviceSpeedRewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -216,30 +216,30 @@ public sealed class GameSessionEndNtf : IMessage<GameSessionEndNtf>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GameSessionId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(GameSessionId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(GameSessionId);
 		}
-		CompletedReward_.WriteTo(_1, _repeated_CompletedReward_codec);
-		DailyReward_.WriteTo(_1, _repeated_DailyReward_codec);
-		TeamPlusReward_.WriteTo(_1, _repeated_TeamPlusReward_codec);
+		CompletedReward_.WriteTo(p1, _repeated_CompletedReward_codec);
+		DailyReward_.WriteTo(p1, _repeated_DailyReward_codec);
+		TeamPlusReward_.WriteTo(p1, _repeated_TeamPlusReward_codec);
 		if (Result != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Result);
 		}
 		if (StatisticsInfo_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(StatisticsInfo);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(StatisticsInfo);
 		}
-		NoviceSpeedRewards_.WriteTo(_1, _repeated_NoviceSpeedRewards_codec);
+		NoviceSpeedRewards_.WriteTo(p1, _repeated_NoviceSpeedRewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -271,70 +271,70 @@ public sealed class GameSessionEndNtf : IMessage<GameSessionEndNtf>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GameSessionEndNtf _1)
+	public void MergeFrom(GameSessionEndNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.GameSessionId != 0L)
+		if (p1.GameSessionId != 0L)
 		{
-			GameSessionId = _1.GameSessionId;
+			GameSessionId = p1.GameSessionId;
 		}
-		CompletedReward_.Add(_1.CompletedReward_);
-		DailyReward_.Add(_1.DailyReward_);
-		TeamPlusReward_.Add(_1.TeamPlusReward_);
-		if (_1.Result != 0)
+		CompletedReward_.Add(p1.CompletedReward_);
+		DailyReward_.Add(p1.DailyReward_);
+		TeamPlusReward_.Add(p1.TeamPlusReward_);
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.StatisticsInfo_ != null)
+		if (p1.StatisticsInfo_ != null)
 		{
 			if (StatisticsInfo_ == null)
 			{
 				StatisticsInfo_ = new ProBattleStatisticsInfo();
 			}
-			StatisticsInfo.MergeFrom(_1.StatisticsInfo);
+			StatisticsInfo.MergeFrom(p1.StatisticsInfo);
 		}
-		NoviceSpeedRewards_.Add(_1.NoviceSpeedRewards_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		NoviceSpeedRewards_.Add(p1.NoviceSpeedRewards_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GameSessionId = _1.ReadUInt64();
+				GameSessionId = p1.ReadUInt64();
 				break;
 			case 18u:
-				CompletedReward_.AddEntriesFrom(_1, _repeated_CompletedReward_codec);
+				CompletedReward_.AddEntriesFrom(p1, _repeated_CompletedReward_codec);
 				break;
 			case 26u:
-				DailyReward_.AddEntriesFrom(_1, _repeated_DailyReward_codec);
+				DailyReward_.AddEntriesFrom(p1, _repeated_DailyReward_codec);
 				break;
 			case 34u:
-				TeamPlusReward_.AddEntriesFrom(_1, _repeated_TeamPlusReward_codec);
+				TeamPlusReward_.AddEntriesFrom(p1, _repeated_TeamPlusReward_codec);
 				break;
 			case 40u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 50u:
 				if (StatisticsInfo_ == null)
 				{
 					StatisticsInfo_ = new ProBattleStatisticsInfo();
 				}
-				_1.ReadMessage(StatisticsInfo_);
+				p1.ReadMessage(StatisticsInfo_);
 				break;
 			case 58u:
-				NoviceSpeedRewards_.AddEntriesFrom(_1, _repeated_NoviceSpeedRewards_codec);
+				NoviceSpeedRewards_.AddEntriesFrom(p1, _repeated_NoviceSpeedRewards_codec);
 				break;
 			}
 		}

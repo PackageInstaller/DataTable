@@ -56,12 +56,12 @@ public class GDTribulationMapType2UIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_prefabRoot.SetActiveSafely(_1: false);
+		m_prefabRoot.SetActiveSafely(p2: false);
 	}
 
-	public void InitMap(int _1)
+	public void InitMap(int p1)
 	{
-		EntryId = _1;
+		EntryId = p1;
 		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(EntryId);
 		Dictionary<string, int> dictionary = new Dictionary<string, int>();
 		Dictionary<string, int> dictionary2 = new Dictionary<string, int>();
@@ -89,29 +89,29 @@ public class GDTribulationMapType2UIController : UIControllerBase
 		{
 			if (child.name.Contains("Dummy"))
 			{
-				GameObject gameObject3 = GameObjectInstanteUtil.Instantiate(gameObject, m_mapElementRoot.transform);
-				int num2 = (dictionary.ContainsKey(child.name) ? dictionary.get_Item(child.name) : 0);
-				ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(num2);
+				GameObject p2 = GameObjectInstanteUtil.Instantiate(gameObject, m_mapElementRoot.transform);
+				int p3 = (dictionary.ContainsKey(child.name) ? dictionary.get_Item(child.name) : 0);
+				ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(p3);
 				GDTribulationMapPathPointUIController gDTribulationMapPathPointUIController = null;
 				if (configDataGDTribulationLevelInfo2 != null && configDataGDTribulationLevelInfo2.LevelType == GDTribulationLevelType.GDTribulationLevelType_ChallengeBattle)
 				{
-					gDTribulationMapPathPointUIController = GameObjectUtility.AddControllerToGameObject<GDTribulationMapChallengePathPointType2UIController>(gameObject3);
+					gDTribulationMapPathPointUIController = GameObjectUtility.AddControllerToGameObject<GDTribulationMapChallengePathPointType2UIController>(p2);
 				}
 				else if (configDataGDTribulationLevelInfo2 != null && configDataGDTribulationLevelInfo2.LevelType == GDTribulationLevelType.GDTribulationLevelType_BossBattle)
 				{
-					gDTribulationMapPathPointUIController = GameObjectUtility.AddControllerToGameObject<GDTribulationMapBossPathPointType2UIController>(gameObject3);
+					gDTribulationMapPathPointUIController = GameObjectUtility.AddControllerToGameObject<GDTribulationMapBossPathPointType2UIController>(p2);
 				}
 				else if (num == 0)
 				{
-					gDTribulationMapPathPointUIController = GameObjectUtility.AddControllerToGameObject<GDTribulationMapStartPathPointUIController>(gameObject3);
+					gDTribulationMapPathPointUIController = GameObjectUtility.AddControllerToGameObject<GDTribulationMapStartPathPointUIController>(p2);
 					(gDTribulationMapPathPointUIController as GDTribulationMapStartPathPointUIController).EventOnStartButtonClick += OnStartPointClick;
 				}
 				else
 				{
-					gDTribulationMapPathPointUIController = GameObjectUtility.AddControllerToGameObject<GDTribulationMapPathPointUIController>(gameObject3);
+					gDTribulationMapPathPointUIController = GameObjectUtility.AddControllerToGameObject<GDTribulationMapPathPointUIController>(p2);
 				}
-				GameObject gameObject4 = GameObjectInstanteUtil.Instantiate(gameObject2, m_mapElementRoot.transform);
-				gDTribulationMapPathPointUIController.Init(num2, child.GetOrAddComponent<JianghuStoryMapPathPointParam>(), gameObject4, child.gameObject.transform.localPosition);
+				GameObject p4 = GameObjectInstanteUtil.Instantiate(gameObject2, m_mapElementRoot.transform);
+				gDTribulationMapPathPointUIController.Init(p3, child.GetOrAddComponent<JianghuStoryMapPathPointParam>(), p4, child.gameObject.transform.localPosition);
 				gDTribulationMapPathPointUIController.EventOnButtonClick += OnPathPointClick;
 				m_pathPointCtrlList.Add(gDTribulationMapPathPointUIController);
 				num++;
@@ -121,13 +121,13 @@ public class GDTribulationMapType2UIController : UIControllerBase
 		{
 			if (child2.name.Contains("Dummy"))
 			{
-				int num3 = (dictionary2.ContainsKey(child2.name) ? dictionary2.get_Item(child2.name) : 0);
-				ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo3 = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(num3);
+				int p5 = (dictionary2.ContainsKey(child2.name) ? dictionary2.get_Item(child2.name) : 0);
+				ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo3 = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(p5);
 				if (configDataGDTribulationLevelInfo3 != null && configDataGDTribulationLevelInfo3.LevelType == GDTribulationLevelType.GDTribulationLevelType_Dialog)
 				{
-					GameObject gameObject5 = GameObjectInstanteUtil.Instantiate(gameObject2, m_mapElementRoot.transform);
+					GameObject p6 = GameObjectInstanteUtil.Instantiate(gameObject2, m_mapElementRoot.transform);
 					GDTribulationMapEventPathPointUIController gDTribulationMapEventPathPointUIController = GameObjectUtility.AddControllerToGameObject<GDTribulationMapEventPathPointUIController>(GameObjectInstanteUtil.Instantiate(gameObject, m_mapElementRoot.transform));
-					gDTribulationMapEventPathPointUIController.Init(num3, child2.GetOrAddComponent<JianghuStoryMapPathPointParam>(), gameObject5, child2.gameObject.transform.localPosition);
+					gDTribulationMapEventPathPointUIController.Init(p5, child2.GetOrAddComponent<JianghuStoryMapPathPointParam>(), p6, child2.gameObject.transform.localPosition);
 					gDTribulationMapEventPathPointUIController.EventOnButtonClick += OnPathPointClick;
 					m_eventPointCtrlList.Add(gDTribulationMapEventPathPointUIController);
 				}
@@ -135,7 +135,7 @@ public class GDTribulationMapType2UIController : UIControllerBase
 		}
 		UnityEngine.Object.Destroy(gameObject);
 		UnityEngine.Object.Destroy(gameObject2);
-		int mapFxGroupId = ConfigDataGDTribulationEntryInfo.GetMapFxGroupId(_1);
+		int mapFxGroupId = ConfigDataGDTribulationEntryInfo.GetMapFxGroupId(p1);
 		m_fxItemCtrlList.Clear();
 		List<GameObject> list = new List<GameObject>();
 		foreach (GameObject child3 in m_fxRoot.GetChildren())
@@ -151,19 +151,19 @@ public class GDTribulationMapType2UIController : UIControllerBase
 			{
 				continue;
 			}
-			GameObject gameObject6 = null;
+			GameObject gameObject3 = null;
 			foreach (GameObject item in list)
 			{
 				Transform transform = item.transform.FindChild(value.RootName);
 				if (transform != null)
 				{
-					gameObject6 = transform.gameObject;
+					gameObject3 = transform.gameObject;
 					break;
 				}
 			}
-			if (gameObject6 != null)
+			if (gameObject3 != null)
 			{
-				GDTribulationMapFxItemUIController gDTribulationMapFxItemUIController = GameObjectUtility.AddControllerToGameObject<GDTribulationMapFxItemUIController>(gameObject6.gameObject);
+				GDTribulationMapFxItemUIController gDTribulationMapFxItemUIController = GameObjectUtility.AddControllerToGameObject<GDTribulationMapFxItemUIController>(gameObject3.gameObject);
 				gDTribulationMapFxItemUIController.InitItem(value.ID);
 				if (!m_fxItemCtrlList.Contains(gDTribulationMapFxItemUIController))
 				{
@@ -173,43 +173,43 @@ public class GDTribulationMapType2UIController : UIControllerBase
 		}
 	}
 
-	public void UpdateMap(int _1, int _1, bool _1)
+	public void UpdateMap(int p1, int p2, bool p3)
 	{
 		foreach (GDTribulationMapPathPointUIController pathPointCtrl in m_pathPointCtrlList)
 		{
-			pathPointCtrl.UpdateItem(EntryId, _1);
+			pathPointCtrl.UpdateItem(EntryId, p2);
 		}
-		if (_1)
+		if (p3)
 		{
-			UpdateFxState(_1: true, null);
+			UpdateFxState(p1: true, null);
 		}
 	}
 
-	public void UpdateSpInfo(int _1)
+	public void UpdateSpInfo(int p1)
 	{
 		foreach (GDTribulationMapPathPointUIController pathPointCtrl in m_pathPointCtrlList)
 		{
 			if (pathPointCtrl is GDTribulationMapStartPathPointUIController)
 			{
-				(pathPointCtrl as GDTribulationMapStartPathPointUIController).UpdateItem(EntryId, _1);
+				(pathPointCtrl as GDTribulationMapStartPathPointUIController).UpdateItem(EntryId, p1);
 			}
 		}
 	}
 
-	public void RefreshEventPoint(int _1)
+	public void RefreshEventPoint(int p1)
 	{
 		foreach (GDTribulationMapEventPathPointUIController eventPointCtrl in m_eventPointCtrlList)
 		{
-			eventPointCtrl.UpdateItem(EntryId, _1);
+			eventPointCtrl.UpdateItem(EntryId, p1);
 		}
 	}
 
-	public void UpdateFxState(bool _1, Action _1)
+	public void UpdateFxState(bool p1, Action p2)
 	{
-		m_fxStateEndAction = _1;
+		m_fxStateEndAction = p2;
 		foreach (GDTribulationMapFxItemUIController fxItemCtrl in m_fxItemCtrlList)
 		{
-			fxItemCtrl.UpdateItem(_1, OnFxStateEnd);
+			fxItemCtrl.UpdateItem(p1, OnFxStateEnd);
 		}
 	}
 
@@ -228,11 +228,11 @@ public class GDTribulationMapType2UIController : UIControllerBase
 		}
 	}
 
-	public int GetPathIndexByPathPos(Vector3 _1)
+	public int GetPathIndexByPathPos(Vector3 p1)
 	{
 		for (int i = 0; i <= m_pathPointCtrlList.Count; i++)
 		{
-			if (_1 == m_pathPointCtrlList.get_Item(i).GetPlayerDummyPos())
+			if (p1 == m_pathPointCtrlList.get_Item(i).GetPlayerDummyPos())
 			{
 				return i;
 			}
@@ -240,19 +240,19 @@ public class GDTribulationMapType2UIController : UIControllerBase
 		return 0;
 	}
 
-	public JianghuStoryMapPathPointParam.MoveType GetMoveTypeByPathPos(Vector3 _1, Vector3 _1)
+	public JianghuStoryMapPathPointParam.MoveType GetMoveTypeByPathPos(Vector3 p1, Vector3 p2)
 	{
-		int pathIndexByPathPos = GetPathIndexByPathPos(_1);
-		int pathIndexByPathPos2 = GetPathIndexByPathPos(_1);
+		int pathIndexByPathPos = GetPathIndexByPathPos(p1);
+		int pathIndexByPathPos2 = GetPathIndexByPathPos(p2);
 		int index = Mathf.Min(pathIndexByPathPos, pathIndexByPathPos2);
 		return m_pathPointCtrlList.get_Item(index).NextPointMoveType;
 	}
 
-	public RectTransform GetPathPoint(int _1)
+	public RectTransform GetPathPoint(int p1)
 	{
 		foreach (GDTribulationMapPathPointUIController pathPointCtrl in m_pathPointCtrlList)
 		{
-			if (pathPointCtrl.ConfigId == _1)
+			if (pathPointCtrl.ConfigId == p1)
 			{
 				return pathPointCtrl.GetComponent<RectTransform>();
 			}
@@ -260,11 +260,11 @@ public class GDTribulationMapType2UIController : UIControllerBase
 		return null;
 	}
 
-	private void OnPathPointClick(int _1)
+	private void OnPathPointClick(int p1)
 	{
 		if (EventOnPathPointClick != null)
 		{
-			EventOnPathPointClick(_1);
+			EventOnPathPointClick(p1);
 		}
 	}
 

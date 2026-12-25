@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Guild.Client;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GuildBattleStageSettleUITask(string _1) : UITask(_1)
+public class GuildBattleStageSettleUITask(string p1) : UITask(p1)
 {
 	private bool m_isCustom;
 
@@ -75,39 +75,39 @@ public class GuildBattleStageSettleUITask(string _1) : UITask(_1)
 
 	private event Action EventOnClose;
 
-	public static void ShowLastStageRank(UIIntent _1)
+	public static void ShowLastStageRank(UIIntent p1)
 	{
 		if (m_AllowBattleStageList.Contains(GuildBattleMainUIUtil.GetStage() - 1))
 		{
-			StartUITask(_1, 0, GuildBattleStage.Battle_1, 0, 0, null, _1: false);
+			StartUITask(p1, 0, GuildBattleStage.Battle_1, 0, 0, null, p7: false);
 		}
 	}
 
-	public static void StartUITask(UIIntent _1, int _1, GuildBattleStage _1, int _1, int _1, Action _1 = null, bool _1 = true, bool _1 = false)
+	public static void StartUITask(UIIntent p1, int p2, GuildBattleStage p3, int p4, int p5, Action p6 = null, bool p7 = true, bool p8 = false)
 	{
-		if (!m_AllowBattleStageList.Contains(_1))
+		if (!m_AllowBattleStageList.Contains(p3))
 		{
 			Debug.Log("GuildBattleStageSettleUITask.StartUITask not invalid stage");
 			return;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		uIIntentReturnable.SetParam(ParamKey_EventOnClose, _1);
-		uIIntentReturnable.SetParam(ParamKey_RankIndex, _1);
-		uIIntentReturnable.SetParam(ParamKey_GuildBattleGrade, _1);
-		uIIntentReturnable.SetParam(ParamKey_Distance, _1);
-		uIIntentReturnable.SetParam(ParamKey_DefendDistance, _1);
-		uIIntentReturnable.SetParam(ParamKey_IsCustom, _1);
-		uIIntentReturnable.SetParam(ParamKey_IsFinalRank, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, TaskName);
+		uIIntentReturnable.SetParam(ParamKey_EventOnClose, p6);
+		uIIntentReturnable.SetParam(ParamKey_RankIndex, p2);
+		uIIntentReturnable.SetParam(ParamKey_GuildBattleGrade, p3);
+		uIIntentReturnable.SetParam(ParamKey_Distance, p4);
+		uIIntentReturnable.SetParam(ParamKey_DefendDistance, p5);
+		uIIntentReturnable.SetParam(ParamKey_IsCustom, p7);
+		uIIntentReturnable.SetParam(ParamKey_IsFinalRank, p8);
 		if (!(UIManager.Instance.StartUITask(uIIntentReturnable) is GuildBattleStageSettleUITask))
 		{
 			Debug.LogError("GuildBattleStageSettleUITask.StartUITask start fail");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -126,10 +126,10 @@ public class GuildBattleStageSettleUITask(string _1) : UITask(_1)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -177,7 +177,7 @@ public class GuildBattleStageSettleUITask(string _1) : UITask(_1)
 			return;
 		}
 		m_isFinalRank = false;
-		IGuild guild = m_playerContext.GamePlayer._0024mxd();
+		IGuild guild = m_playerContext.GamePlayer._0024oyd();
 		GuildBattleEntityScoreInfo guildBattleEntityScoreInfo = guild?.GetGuildBattleEntityDynamicInfo().ScoreInfo;
 		int defendDistance = guildBattleEntityScoreInfo?.LastBattleStageDistanceAddByFormation ?? 0;
 		int num = guildBattleEntityScoreInfo?.LastBattleStageRank ?? 0;
@@ -185,8 +185,8 @@ public class GuildBattleStageSettleUITask(string _1) : UITask(_1)
 		{
 			m_isFinalRank = true;
 			num = 1;
-			using List<GuildBattleEntityGroupInfo.EntitySummary>.Enumerator enumerator = GuildBattleUtil.GetGuildBattleRankList(_1: true).GetEnumerator();
-			while (enumerator.MoveNext() && enumerator.Current.GuildId != guild._0024wAC())
+			using List<GuildBattleEntityGroupInfo.EntitySummary>.Enumerator enumerator = GuildBattleUtil.GetGuildBattleRankList(p1: true).GetEnumerator();
+			while (enumerator.MoveNext() && enumerator.Current.GuildId != guild._0024rBC())
 			{
 				num++;
 			}
@@ -202,18 +202,18 @@ public class GuildBattleStageSettleUITask(string _1) : UITask(_1)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_mainCtrl.SetShowEndButtonShowOrHide(_1: true);
+			m_mainCtrl.SetShowEndButtonShowOrHide(p1: true);
 			m_mainCtrl.UpdatePanel(m_rankIndex, m_stage, m_distance, m_defendDistance, m_isFinalRank);
-			m_mainCtrl.SetMainState(_1: true, m_isFinalRank, () =>
+			m_mainCtrl.SetMainState(p1: true, m_isFinalRank, () =>
 			{
-				m_mainCtrl.SetShowEndButtonShowOrHide(_1: false);
+				m_mainCtrl.SetShowEndButtonShowOrHide(p1: false);
 			});
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			EventOnClose = null;
 			Action classParam = uIIntentCustom.GetClassParam<Action>(ParamKey_EventOnClose);
@@ -230,10 +230,10 @@ public class GuildBattleStageSettleUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GuildBattleStageSettleUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrHideUIProcess(_1: false, m_isFinalRank), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrHideUIProcess(p1: false, m_isFinalRank), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -243,12 +243,12 @@ public class GuildBattleStageSettleUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnShowEndButtonClick(UIControllerBase _1)
+	private void OnShowEndButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GuildBattleStageSettleUITask.OnShowEndButtonClick");
 		m_mainCtrl.SetShowEndState(() =>
 		{
-			m_mainCtrl.SetShowEndButtonShowOrHide(_1: false);
+			m_mainCtrl.SetShowEndButtonShowOrHide(p1: false);
 		}, m_isFinalRank);
 	}
 }

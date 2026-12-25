@@ -15,7 +15,7 @@ public class ChatDataSectionBase : DataSection
 
 	public List<string> m_recentChatPlayerList = new List<string>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_Chat;
 	}

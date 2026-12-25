@@ -6,8 +6,8 @@ public class ListUsePool<T> : List<T>
 {
 	public ListPool<T> BelongPool;
 
-	public ListUsePool(int _1)
-		: base(_1)
+	public ListUsePool(int p1)
+		: base(p1)
 	{
 	}
 
@@ -19,10 +19,10 @@ public class ListUsePool<T> : List<T>
 		}
 	}
 
-	public void _0024If(ListPool<T> _1)
+	public void _0024If(ListPool<T> p1)
 	{
 		Clear();
-		BelongPool = _1;
+		BelongPool = p1;
 	}
 
 	public void _0024jf()

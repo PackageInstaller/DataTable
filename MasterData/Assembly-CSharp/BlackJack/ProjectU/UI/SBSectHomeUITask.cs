@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SBSectHomeUITask(string _1) : UITask(typeof(SBSectHomeUITask).Name)
+public class SBSectHomeUITask(string p1) : UITask(typeof(SBSectHomeUITask).Name)
 {
 	private SBSectHomeUIController m_mainCtrl;
 
@@ -37,37 +37,37 @@ public class SBSectHomeUITask(string _1) : UITask(typeof(SBSectHomeUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectHomeUITask).Name);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, (bool flag) =>
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(SBSectHomeUITask).Name);
+		UIManager.Instance.StartUITaskWithPrepare(p3, (bool flag) =>
 		{
-			if (!flag && _1 != null)
+			if (!flag && p2 != null)
 			{
-				_1(obj: false);
+				p2(obj: false);
 			}
-		}, _1: true, _1);
+		}, p3: true, p2);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -76,7 +76,7 @@ public class SBSectHomeUITask(string _1) : UITask(typeof(SBSectHomeUITask).Name)
 		base.OnStop();
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
 		SBSectCharacterEnterReqTask sBSectCharacterEnterReqTask = new SBSectCharacterEnterReqTask();
 		sBSectCharacterEnterReqTask.EventOnStop += (Task task) =>
@@ -86,9 +86,9 @@ public class SBSectHomeUITask(string _1) : UITask(typeof(SBSectHomeUITask).Name)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(sBSectCharacterEnterReqTask2.Result);
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(sBSectCharacterEnterReqTask2.Result == 0);
+				p2(sBSectCharacterEnterReqTask2.Result == 0);
 			}
 		};
 		sBSectCharacterEnterReqTask.Start();
@@ -138,31 +138,31 @@ public class SBSectHomeUITask(string _1) : UITask(typeof(SBSectHomeUITask).Name)
 		m_mainCtrl.UpdatePanelInfo(flag);
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectHomeUITask OnBackButtonClick");
 		ClearCharacterCache();
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnBuzhenButtonClick(UIControllerBase _1)
+	private void OnBuzhenButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectHomeUITask OnBuzhenButtonClick");
 		if (SBSectHomeUIUtil.CheckFunctionOnSeason(GameFunctionType.GameFunctionType_SelfBuildSect))
 		{
-			SBSectPrepareDefenseAttackUITask.StartUITask(_1: true, null, CurrentIntent, Pause);
+			SBSectPrepareDefenseAttackUITask.StartUITask(p1: true, null, CurrentIntent, Pause);
 		}
 	}
 
-	private void OnRankButtonClick(UIControllerBase _1)
+	private void OnRankButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectHomeUITask OnRankButtonClick");
 		if (SBSectHomeUIUtil.CheckRankOpen())
@@ -171,7 +171,7 @@ public class SBSectHomeUITask(string _1) : UITask(typeof(SBSectHomeUITask).Name)
 		}
 	}
 
-	private void OnReputationButtonClick(UIControllerBase _1)
+	private void OnReputationButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectHomeUITask OnReputationButtonClick");
 		if (!SBSectHomeUIUtil.CheckFunctionIsOff(GameFunctionType.GameFunctionType_SelfBuildSect))
@@ -180,7 +180,7 @@ public class SBSectHomeUITask(string _1) : UITask(typeof(SBSectHomeUITask).Name)
 		}
 	}
 
-	private void OnReportButtonClick(UIControllerBase _1)
+	private void OnReportButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectHomeUITask OnReportButtonClick");
 		if (SBSectHomeUIUtil.CheckFunctionOpen(GameFunctionType.GameFunctionType_SelfBuildSect))
@@ -198,16 +198,16 @@ public class SBSectHomeUITask(string _1) : UITask(typeof(SBSectHomeUITask).Name)
 		}
 	}
 
-	private void OnShenshouButtonClick(UIControllerBase _1)
+	private void OnShenshouButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectHomeUITask OnShenshouButtonClick");
-		HuanShouEntryUITask.StartUITask(m_currIntent, delegate
+		HuanShouEntryUITask.StartUITask(m_currIntent, (bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnShenshouGuajiButtonClick(UIControllerBase _1)
+	private void OnShenshouGuajiButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectHomeUITask OnShenshouGuajiButtonClick");
 		HuanShouHangUpUtil.TaskAllResourcePoint((bool flag) =>
@@ -220,7 +220,7 @@ public class SBSectHomeUITask(string _1) : UITask(typeof(SBSectHomeUITask).Name)
 		});
 	}
 
-	private void OnJiguanButtonClick(UIControllerBase _1)
+	private void OnJiguanButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectHomeUITask OnJiguanButtonClick");
 		if (SBSectHomeUIUtil.CheckFunctionOnSeason(GameFunctionType.GameFunctionType_SelfBuildSectOrgan) && SBSectMechanismUITask.StartUITask(m_currIntent) != null)
@@ -229,7 +229,7 @@ public class SBSectHomeUITask(string _1) : UITask(typeof(SBSectHomeUITask).Name)
 		}
 	}
 
-	private void OnQiecuoButtonClick(UIControllerBase _1)
+	private void OnQiecuoButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectHomeUITask OnQiecuoButtonClick");
 		if (!SBSectHomeUIUtil.CheckQiecuoOpen())
@@ -239,10 +239,10 @@ public class SBSectHomeUITask(string _1) : UITask(typeof(SBSectHomeUITask).Name)
 		SBSectChallengeInfo matchedValidChallenge = SBSectAttackDefenseUtility.GetMatchedValidChallenge();
 		if (matchedValidChallenge != null)
 		{
-			SBSectPrepareDefenseAttackUITask.StartUITask(_1: false, matchedValidChallenge, CurrentIntent, Pause);
+			SBSectPrepareDefenseAttackUITask.StartUITask(p1: false, matchedValidChallenge, CurrentIntent, Pause);
 			return;
 		}
-		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
+		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ife();
 		if (sBSectChallengeInfo != null && sBSectChallengeInfo.Status == SBSectChallengeStatus.WaitMatchConfirm)
 		{
 			AttackMatchData result = Singleton<SBSectAttackMatchLocalDataManager>.Instance.GetResult();
@@ -252,8 +252,8 @@ public class SBSectHomeUITask(string _1) : UITask(typeof(SBSectHomeUITask).Name)
 				DateTime dateTime = new DateTime(result.MatchEndTime);
 				if (currServerTime < dateTime)
 				{
-					SBSectMatchUserSummary sBSectMatchUserSummary = new SBSectMatchUserSummary(sBSectChallengeInfo.DefenderInfo.PlayerInfo, sBSectChallengeInfo.DefenderSummaryInfo);
-					SBSectPVPMatchUITask.StartUITask(result.ChallengeInstanceId, result.MatchEndTime, sBSectMatchUserSummary, CurrentIntent, () =>
+					SBSectMatchUserSummary p2 = new SBSectMatchUserSummary(sBSectChallengeInfo.DefenderInfo.PlayerInfo, sBSectChallengeInfo.DefenderSummaryInfo);
+					SBSectPVPMatchUITask.StartUITask(result.ChallengeInstanceId, result.MatchEndTime, p2, CurrentIntent, () =>
 					{
 						UIManager.Instance.FindUITaskWithName(typeof(SBSectPVPMatchUITask).Name)?.ReturnFromRedirectPipLineOnLoadAllResCompleted();
 					});
@@ -261,21 +261,21 @@ public class SBSectHomeUITask(string _1) : UITask(typeof(SBSectHomeUITask).Name)
 				}
 			}
 		}
-		if (!GameStaticVar.gamePlayer._0024rDe(out var _2, out var _) && _2 != 13527 && _2 != 13526)
+		if (!GameStaticVar.gamePlayer._0024ZEe(out var p3, out var _) && p3 != 13527 && p3 != 13526)
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p3, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		SBSectAttackDefenseUtility.RequestSBSectUserRank(GameStaticVar.gamePlayer._0024ojD(), (int num) =>
+		SBSectAttackDefenseUtility.RequestSBSectUserRank(GameStaticVar.gamePlayer._0024qkD(), (int p5) =>
 		{
-			SBSectPreparePVPMatchUITask.StartUITask(num, CurrentIntent);
-		}, (int num) =>
+			SBSectPreparePVPMatchUITask.StartUITask(p5, CurrentIntent);
+		}, (int p5) =>
 		{
-			TipWindowUITask.ShowTipWindow(num, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p5, TipWindowUITask.TipType.Normal);
 		});
 	}
 
-	private void OnChuanGongButtonClick(UIControllerBase _1)
+	private void OnChuanGongButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectHomeUITask OnChuanGongButtonClick");
 		if (!SBSectHomeUIUtil.CheckChuanGongOpen())
@@ -284,29 +284,29 @@ public class SBSectHomeUITask(string _1) : UITask(typeof(SBSectHomeUITask).Name)
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			SBSectMemberListUITask.StartUITask(m_currIntent, delegate
+			SBSectMemberListUITask.StartUITask(m_currIntent, (bool flag) =>
 			{
 				CommonUITask.Instance.HideFadeOutLoadingFadeIn();
 			});
 		});
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectHomeUITask OnExplainBtnClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SelfBuildSect);
 	}
 
-	private void OnExplainInstructBtnClick(UIControllerBase _1)
+	private void OnExplainInstructBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectHomeUITask OnExplainInstructBtnClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SelfBuildSectInstructions);
 	}
 
-	private void OnQuickCb(UIControllerBase _1)
+	private void OnQuickCb(UIControllerBase p1)
 	{
 		Debug.Log("SBSectHomeUITask OnQuickCb");
-		QuickEnterUITask.SetBelongUITask(this, _1: true, () =>
+		QuickEnterUITask.SetBelongUITask(this, p2: true, () =>
 		{
 			Pause();
 			ClearCharacterCache();
@@ -318,9 +318,9 @@ public class SBSectHomeUITask(string _1) : UITask(typeof(SBSectHomeUITask).Name)
 		new SBSectCharacterLeaveReqNetTask().Send(null);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()

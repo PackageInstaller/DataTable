@@ -24,7 +24,7 @@ public sealed class WDCPropRewardInfo : IMessage<WDCPropRewardInfo>, IMessage, I
 	public static MessageParser<WDCPropRewardInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(230);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(235);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class WDCPropRewardInfo : IMessage<WDCPropRewardInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public WDCPropRewardInfo(WDCPropRewardInfo _1)
+	public WDCPropRewardInfo(WDCPropRewardInfo p1)
 		: this()
 	{
-		DifficultyId_ = _1.DifficultyId_;
-		DropId_ = _1.DropId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		DifficultyId_ = p1.DifficultyId_;
+		DropId_ = p1.DropId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class WDCPropRewardInfo : IMessage<WDCPropRewardInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as WDCPropRewardInfo);
+		return Equals(p1 as WDCPropRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(WDCPropRewardInfo _1)
+	public bool Equals(WDCPropRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (DifficultyId != _1.DifficultyId)
+		if (DifficultyId != p1.DifficultyId)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class WDCPropRewardInfo : IMessage<WDCPropRewardInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (DifficultyId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(DifficultyId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(DifficultyId);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(DropId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class WDCPropRewardInfo : IMessage<WDCPropRewardInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(WDCPropRewardInfo _1)
+	public void MergeFrom(WDCPropRewardInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.DifficultyId != 0)
+			if (p1.DifficultyId != 0)
 			{
-				DifficultyId = _1.DifficultyId;
+				DifficultyId = p1.DifficultyId;
 			}
-			if (_1.DropId != 0)
+			if (p1.DropId != 0)
 			{
-				DropId = _1.DropId;
+				DropId = p1.DropId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				DifficultyId = _1.ReadInt32();
+				DifficultyId = p1.ReadInt32();
 				break;
 			case 16u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			}
 		}

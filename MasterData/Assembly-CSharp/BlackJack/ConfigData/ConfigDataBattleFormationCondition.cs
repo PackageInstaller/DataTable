@@ -95,14 +95,14 @@ public sealed class ConfigDataBattleFormationCondition : IMessage<ConfigDataBatt
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleFormationCondition(ConfigDataBattleFormationCondition _1)
+	public ConfigDataBattleFormationCondition(ConfigDataBattleFormationCondition p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CondType_ = _1.CondType_;
-		Param1_ = _1.Param1_;
-		Param2_ = _1.Param2_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CondType_ = p1.CondType_;
+		Param1_ = p1.Param1_;
+		Param2_ = p1.Param2_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataBattleFormationCondition : IMessage<ConfigDataBatt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleFormationCondition);
+		return Equals(p1 as ConfigDataBattleFormationCondition);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleFormationCondition _1)
+	public bool Equals(ConfigDataBattleFormationCondition p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CondType != _1.CondType)
+		if (CondType != p1.CondType)
 		{
 			return false;
 		}
-		if (Param1 != _1.Param1)
+		if (Param1 != p1.Param1)
 		{
 			return false;
 		}
-		if (Param2 != _1.Param2)
+		if (Param2 != p1.Param2)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataBattleFormationCondition : IMessage<ConfigDataBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CondType != BattleFormationConditionType.BattleFormationConditionType_Gender)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)CondType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)CondType);
 		}
 		if (Param1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Param1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Param1);
 		}
 		if (Param2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Param2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Param2);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataBattleFormationCondition : IMessage<ConfigDataBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleFormationCondition _1)
+	public void MergeFrom(ConfigDataBattleFormationCondition p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.CondType != BattleFormationConditionType.BattleFormationConditionType_Gender)
+			if (p1.CondType != BattleFormationConditionType.BattleFormationConditionType_Gender)
 			{
-				CondType = _1.CondType;
+				CondType = p1.CondType;
 			}
-			if (_1.Param1 != 0)
+			if (p1.Param1 != 0)
 			{
-				Param1 = _1.Param1;
+				Param1 = p1.Param1;
 			}
-			if (_1.Param2 != 0)
+			if (p1.Param2 != 0)
 			{
-				Param2 = _1.Param2;
+				Param2 = p1.Param2;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CondType_ = (BattleFormationConditionType)_1.ReadEnum();
+				CondType_ = (BattleFormationConditionType)p1.ReadEnum();
 				break;
 			case 32u:
-				Param1 = _1.ReadInt32();
+				Param1 = p1.ReadInt32();
 				break;
 			case 40u:
-				Param2 = _1.ReadInt32();
+				Param2 = p1.ReadInt32();
 				break;
 			}
 		}

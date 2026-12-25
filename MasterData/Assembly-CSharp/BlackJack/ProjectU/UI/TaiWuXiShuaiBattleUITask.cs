@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class TaiWuXiShuaiBattleUITask(string _1) : UITask(_1)
+public sealed class TaiWuXiShuaiBattleUITask(string p1) : UITask(p1)
 {
 	private enum BattleUIState
 	{
@@ -89,14 +89,14 @@ public sealed class TaiWuXiShuaiBattleUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static TaiWuXiShuaiBattleUITask StartUITask(int _1, int _1, int _1, UIIntent _1, Action<bool> _1 = null)
+	public static TaiWuXiShuaiBattleUITask StartUITask(int p1, int p2, int p3, UIIntent p4, Action<bool> p5 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(TaiWuXiShuaiBattleUITask).Name);
-		uIIntentReturnable.SetParam("EntryId", _1);
-		uIIntentReturnable.SetParam("MapId", _1);
-		uIIntentReturnable.SetParam("MasterNodeId", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p4, typeof(TaiWuXiShuaiBattleUITask).Name);
+		uIIntentReturnable.SetParam("EntryId", p1);
+		uIIntentReturnable.SetParam("MapId", p2);
+		uIIntentReturnable.SetParam("MasterNodeId", p3);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_TWHJ_DouQuQu");
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: false, _1: false, null, _1) as TaiWuXiShuaiBattleUITask;
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: false, p3: false, null, p5) as TaiWuXiShuaiBattleUITask;
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -125,7 +125,7 @@ public sealed class TaiWuXiShuaiBattleUITask(string _1) : UITask(_1)
 				m_selectedCricketUids.Add(0L);
 			}
 		}
-		IReadOnlyList<long> readOnlyList = GameStaticVar.gamePlayer._0024Afe(m_entryId);
+		IReadOnlyList<long> readOnlyList = GameStaticVar.gamePlayer._0024jge(m_entryId);
 		for (int j = 0; j < 3; j++)
 		{
 			if (j >= readOnlyList.Count)
@@ -215,7 +215,7 @@ public sealed class TaiWuXiShuaiBattleUITask(string _1) : UITask(_1)
 
 	private void CachePrepareData()
 	{
-		m_entryInfo = GameStaticVar.gamePlayer._0024afe(m_entryId);
+		m_entryInfo = GameStaticVar.gamePlayer._0024Ige(m_entryId);
 		m_masterConfig = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiMasterNodeInfo(m_masterNodeId);
 		m_battleConstConfig = ((m_masterConfig == null) ? null : ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiBattleConstInfo(m_masterConfig.ConstId));
 		m_enemyCrickets.Clear();
@@ -226,19 +226,19 @@ public sealed class TaiWuXiShuaiBattleUITask(string _1) : UITask(_1)
 		int num = Math.Min(3, m_masterConfig.BattleCrickets.Count);
 		for (int i = 0; i < num; i++)
 		{
-			TaiWuXSBattleCricketInfo taiWuXSBattleCricketInfo = m_masterConfig.BattleCrickets.get_Item(i);
-			if (!TaiWuXiShuaiHelper.Instance._0024qJc(taiWuXSBattleCricketInfo, out var , out var _))
+			TaiWuXSBattleCricketInfo p = m_masterConfig.BattleCrickets.get_Item(i);
+			if (!TaiWuXiShuaiHelper.Instance._0024eKc(p, out var p2, out var _))
 			{
 				m_enemyCrickets.Add(null);
 				continue;
 			}
 			m_enemyCrickets.Add(new TaiWuXiShuaiCricketInfo
 			{
-				CricketType = .CricketType,
-				ColorId = .ColorId,
-				PartId = .PartId,
-				SpecialId = .SpecialId,
-				Grade = .Core.Grade,
+				CricketType = p2.CricketType,
+				ColorId = p2.ColorId,
+				PartId = p2.PartId,
+				SpecialId = p2.SpecialId,
+				Grade = p2.Core.Grade,
 				Identified = true
 			});
 		}
@@ -292,24 +292,24 @@ public sealed class TaiWuXiShuaiBattleUITask(string _1) : UITask(_1)
 		return true;
 	}
 
-	private void OnSlotClick(int _1)
+	private void OnSlotClick(int p1)
 	{
-		if (m_state == BattleUIState.Prepare && _1 >= 0 && _1 < 3)
+		if (m_state == BattleUIState.Prepare && p1 >= 0 && p1 < 3)
 		{
-			TaiWuXiShuaiDuelChooseUITask.StartUITask(m_entryId, m_selectedCricketUids, _1, OnLineupMounted);
+			TaiWuXiShuaiDuelChooseUITask.StartUITask(m_entryId, m_selectedCricketUids, p1, OnLineupMounted);
 		}
 	}
 
-	private void OnLineupMounted(List<long> _1)
+	private void OnLineupMounted(List<long> p1)
 	{
-		if (m_state != BattleUIState.Prepare || _1 == null || _1.Count < 3 || m_entryInfo?.CricketInfos == null)
+		if (m_state != BattleUIState.Prepare || p1 == null || p1.Count < 3 || m_entryInfo?.CricketInfos == null)
 		{
 			return;
 		}
 		HashSet<long> hashSet = new HashSet<long>();
 		for (int i = 0; i < 3; i++)
 		{
-			long num = _1.get_Item(i);
+			long num = p1.get_Item(i);
 			if (num < 0 || (num > 0 && (!hashSet.Add(num) || !m_entryInfo.CricketInfos.ContainsKey(num))))
 			{
 				return;
@@ -318,7 +318,7 @@ public sealed class TaiWuXiShuaiBattleUITask(string _1) : UITask(_1)
 		m_selectedCricketUids.Clear();
 		for (int j = 0; j < 3; j++)
 		{
-			m_selectedCricketUids.Add(_1.get_Item(j));
+			m_selectedCricketUids.Add(p1.get_Item(j));
 		}
 		RefreshPrepareLineup();
 	}
@@ -335,9 +335,9 @@ public sealed class TaiWuXiShuaiBattleUITask(string _1) : UITask(_1)
 		{
 			list.Add(m_entryInfo.CricketInfos.get_Item(m_selectedCricketUids.get_Item(i)));
 		}
-		if (!GameStaticVar.gamePlayer._0024Dfe(list, m_masterConfig, out var , out var _2))
+		if (!GameStaticVar.gamePlayer._0024mge(list, m_masterConfig, out var p, out var p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
 		m_flow = new TaiWuXiShuaiDuelFlowContext
@@ -346,9 +346,9 @@ public sealed class TaiWuXiShuaiBattleUITask(string _1) : UITask(_1)
 			MapId = m_mapId,
 			MasterNodeId = m_masterNodeId,
 			SelectedCricketUids = new List<long>(m_selectedCricketUids),
-			BattleCalcResult = 
+			BattleCalcResult = p
 		};
-		m_mainCtrl?.SetPrepareLineupInteractable(_1: false);
+		m_mainCtrl?.SetPrepareLineupInteractable(p1: false);
 		BeginReplay();
 	}
 
@@ -363,11 +363,11 @@ public sealed class TaiWuXiShuaiBattleUITask(string _1) : UITask(_1)
 		m_mainCtrl?.ShowReplay(m_replay, m_masterConfig);
 	}
 
-	private void OnSpeedChanged(int _1)
+	private void OnSpeedChanged(int p1)
 	{
 		if (m_state == BattleUIState.Playing)
 		{
-			m_speed = Mathf.Clamp(_1, 1, 3);
+			m_speed = Mathf.Clamp(p1, 1, 3);
 			m_mainCtrl?.SetSpeed(m_speed);
 		}
 	}
@@ -404,23 +404,23 @@ public sealed class TaiWuXiShuaiBattleUITask(string _1) : UITask(_1)
 			return;
 		}
 		m_state = BattleUIState.Requesting;
-		new TaiWuXiShuaiMasterChallengeNetTask(m_entryId, m_mapId, m_masterNodeId, m_flow.BattleCalcResult).Send((TaiWuXiShuaiMasterChallengeNetTask taiWuXiShuaiMasterChallengeNetTask) =>
+		new TaiWuXiShuaiMasterChallengeNetTask(m_entryId, m_mapId, m_masterNodeId, m_flow.BattleCalcResult).Send((TaiWuXiShuaiMasterChallengeNetTask p1) =>
 		{
 			if (m_state == BattleUIState.Requesting)
 			{
-				if (taiWuXiShuaiMasterChallengeNetTask.Result != 0)
+				if (p1.Result != 0)
 				{
 					m_state = BattleUIState.Prepare;
 					m_flow = null;
 					m_replay = null;
 					ShowPrepareView();
-					m_mainCtrl?.SetPrepareLineupInteractable(_1: true);
-					CommonUtility.ShowErrorCodeStringInfo(taiWuXiShuaiMasterChallengeNetTask.Result);
+					m_mainCtrl?.SetPrepareLineupInteractable(p1: true);
+					CommonUtility.ShowErrorCodeStringInfo(p1.Result);
 				}
 				else
 				{
-					m_flow.IsFirstPass = taiWuXiShuaiMasterChallengeNetTask.IsFirstPass;
-					m_flow.Rewards = taiWuXiShuaiMasterChallengeNetTask.Rewards;
+					m_flow.IsFirstPass = p1.IsFirstPass;
+					m_flow.Rewards = p1.Rewards;
 					m_state = BattleUIState.Finished;
 					TaiWuXiShuaiBattleResultUITask.StartUITask(m_flow, OnBattleResultClosed);
 				}

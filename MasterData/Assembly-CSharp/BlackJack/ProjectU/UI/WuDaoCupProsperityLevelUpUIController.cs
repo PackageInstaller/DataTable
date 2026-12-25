@@ -17,27 +17,27 @@ public class WuDaoCupProsperityLevelUpUIController : UIControllerBase
 	[AutoBind("./Detail/Root/Level/After", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_afterStateCtrl;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
 		if (m_mainStateCtrl == null)
 		{
 			return null;
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdatePanel(int _1, int _1)
+	public void UpdatePanel(int p1, int p2)
 	{
-		SetProsperityState(m_beforeStateCtrl, _1);
-		SetProsperityState(m_afterStateCtrl, _1);
+		SetProsperityState(m_beforeStateCtrl, p1);
+		SetProsperityState(m_afterStateCtrl, p2);
 	}
 
-	private void SetProsperityState(CommonUIStateController _1, int _1)
+	private void SetProsperityState(CommonUIStateController p1, int p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			int num = _1;
+			int num = p2;
 			if (num <= 0)
 			{
 				num = 1;
@@ -46,7 +46,7 @@ public class WuDaoCupProsperityLevelUpUIController : UIControllerBase
 			{
 				num = 6;
 			}
-			_1.SetToUIStateExtra($"Title_{num:00}", true);
+			p1.SetToUIStateExtra($"Title_{num:00}", p2: true);
 		}
 	}
 }

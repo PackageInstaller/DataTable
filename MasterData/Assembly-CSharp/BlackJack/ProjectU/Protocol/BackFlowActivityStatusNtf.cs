@@ -44,11 +44,11 @@ public sealed class BackFlowActivityStatusNtf : IMessage<BackFlowActivityStatusN
 	}
 
 	[DebuggerNonUserCode]
-	public BackFlowActivityStatusNtf(BackFlowActivityStatusNtf _1)
+	public BackFlowActivityStatusNtf(BackFlowActivityStatusNtf p1)
 		: this()
 	{
-		Closed_ = _1.Closed_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Closed_ = p1.Closed_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class BackFlowActivityStatusNtf : IMessage<BackFlowActivityStatusN
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BackFlowActivityStatusNtf);
+		return Equals(p1 as BackFlowActivityStatusNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BackFlowActivityStatusNtf _1)
+	public bool Equals(BackFlowActivityStatusNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Closed != _1.Closed)
+		if (Closed != p1.Closed)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class BackFlowActivityStatusNtf : IMessage<BackFlowActivityStatusN
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Closed)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteBool(Closed);
+			p1.WriteRawTag(8);
+			p1.WriteBool(Closed);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class BackFlowActivityStatusNtf : IMessage<BackFlowActivityStatusN
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BackFlowActivityStatusNtf _1)
+	public void MergeFrom(BackFlowActivityStatusNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Closed)
+			if (p1.Closed)
 			{
-				Closed = _1.Closed;
+				Closed = p1.Closed;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				Closed = _1.ReadBool();
+				Closed = p1.ReadBool();
 			}
 		}
 	}

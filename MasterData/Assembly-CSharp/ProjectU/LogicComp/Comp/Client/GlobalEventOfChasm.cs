@@ -9,19 +9,18 @@ public class GlobalEventOfChasm : GlobalEventOfChasmBaseBase, IGlobalEventOfChas
 {
 	private Queue<ChasmSubmitInfo> m_submitCaches = new Queue<ChasmSubmitInfo>();
 
-	public void UpdateGlobalEventOfChasm(ProChasmInfo _1)
+	public void UpdateGlobalEventOfChasm(ProChasmInfo p1)
 	{
-		m_currentPoint = _1.CurrentPoint;
-		m_chasmId = _1.ChasmId;
+		m_currentPoint = p1.CurrentPoint;
+		m_chasmId = p1.ChasmId;
 		m_nodes.Clear();
-		foreach (ProChasmNodeInfo node in _1.Nodes)
+		foreach (ProChasmNodeInfo node in p1.Nodes)
 		{
-			DateTime dateTime = new DateTime(node.CompletedTime);
-			IChasmNodeBase item = _0024DGb(node.NodeId, node.IsCompleted, dateTime, node.BossKillerUserId);
+			IChasmNodeBase item = _0024Jhb(p3: new DateTime(node.CompletedTime), p1: node.NodeId, p2: node.IsCompleted, p4: node.BossKillerUserId);
 			m_nodes.Add(item);
 		}
-		m_startTime = new DateTime(_1.StartTime);
-		m_endTime = new DateTime(_1.EndTime);
+		m_startTime = new DateTime(p1.StartTime);
+		m_endTime = new DateTime(p1.EndTime);
 	}
 
 	public IEnumerable<ChasmSubmitInfo> GetChasmSubmitItemInfos()
@@ -29,9 +28,9 @@ public class GlobalEventOfChasm : GlobalEventOfChasmBaseBase, IGlobalEventOfChas
 		return m_submitCaches;
 	}
 
-	public void AddChasmSubmitItemInfo(ChasmSubmitInfo _1)
+	public void AddChasmSubmitItemInfo(ChasmSubmitInfo p1)
 	{
-		m_submitCaches.Enqueue(_1);
+		m_submitCaches.Enqueue(p1);
 		if (m_submitCaches.Count >= 100)
 		{
 			m_submitCaches.Dequeue();
@@ -45,6 +44,6 @@ public class GlobalEventOfChasm : GlobalEventOfChasmBaseBase, IGlobalEventOfChas
 
 	public bool IsShowDoubleSubmitPoint()
 	{
-		return m_currentPoint >= _0024BHd().ShowDoublePoint;
+		return m_currentPoint >= _0024DId().ShowDoublePoint;
 	}
 }

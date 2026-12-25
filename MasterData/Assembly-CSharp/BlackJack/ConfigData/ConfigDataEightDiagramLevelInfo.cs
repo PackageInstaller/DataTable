@@ -283,7 +283,7 @@ public sealed class ConfigDataEightDiagramLevelInfo : IMessage<ConfigDataEightDi
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -298,11 +298,11 @@ public sealed class ConfigDataEightDiagramLevelInfo : IMessage<ConfigDataEightDi
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
-	public void SetEntryInfo(ConfigDataEightDiagramEntryInfo _1)
+	public void SetEntryInfo(ConfigDataEightDiagramEntryInfo p1)
 	{
-		m_entryInfo = _1;
+		m_entryInfo = p1;
 	}
 
 	public ConfigDataEightDiagramEntryInfo GetEntryInfo()
@@ -317,26 +317,26 @@ public sealed class ConfigDataEightDiagramLevelInfo : IMessage<ConfigDataEightDi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataEightDiagramLevelInfo(ConfigDataEightDiagramLevelInfo _1)
+	public ConfigDataEightDiagramLevelInfo(ConfigDataEightDiagramLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Boss_ = _1.Boss_;
-		ActorSign_ = _1.ActorSign_;
-		NormalSceneId_ = _1.NormalSceneId_;
-		NormalDropId_ = _1.NormalDropId_;
-		HardSceneId_ = _1.HardSceneId_;
-		HardDropId_ = _1.HardDropId_;
-		CostEnergy_ = _1.CostEnergy_;
-		PlayerExp_ = _1.PlayerExp_;
-		CharacterExp_ = _1.CharacterExp_;
-		BosImage_ = _1.BosImage_;
-		RewardBossImage_ = _1.RewardBossImage_;
-		OriginPrefab_ = _1.OriginPrefab_;
-		CompletePrefabNoAssist_ = _1.CompletePrefabNoAssist_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Boss_ = p1.Boss_;
+		ActorSign_ = p1.ActorSign_;
+		NormalSceneId_ = p1.NormalSceneId_;
+		NormalDropId_ = p1.NormalDropId_;
+		HardSceneId_ = p1.HardSceneId_;
+		HardDropId_ = p1.HardDropId_;
+		CostEnergy_ = p1.CostEnergy_;
+		PlayerExp_ = p1.PlayerExp_;
+		CharacterExp_ = p1.CharacterExp_;
+		BosImage_ = p1.BosImage_;
+		RewardBossImage_ = p1.RewardBossImage_;
+		OriginPrefab_ = p1.OriginPrefab_;
+		CompletePrefabNoAssist_ = p1.CompletePrefabNoAssist_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -346,87 +346,87 @@ public sealed class ConfigDataEightDiagramLevelInfo : IMessage<ConfigDataEightDi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataEightDiagramLevelInfo);
+		return Equals(p1 as ConfigDataEightDiagramLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataEightDiagramLevelInfo _1)
+	public bool Equals(ConfigDataEightDiagramLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Boss != _1.Boss)
+		if (Boss != p1.Boss)
 		{
 			return false;
 		}
-		if (ActorSign != _1.ActorSign)
+		if (ActorSign != p1.ActorSign)
 		{
 			return false;
 		}
-		if (NormalSceneId != _1.NormalSceneId)
+		if (NormalSceneId != p1.NormalSceneId)
 		{
 			return false;
 		}
-		if (NormalDropId != _1.NormalDropId)
+		if (NormalDropId != p1.NormalDropId)
 		{
 			return false;
 		}
-		if (HardSceneId != _1.HardSceneId)
+		if (HardSceneId != p1.HardSceneId)
 		{
 			return false;
 		}
-		if (HardDropId != _1.HardDropId)
+		if (HardDropId != p1.HardDropId)
 		{
 			return false;
 		}
-		if (CostEnergy != _1.CostEnergy)
+		if (CostEnergy != p1.CostEnergy)
 		{
 			return false;
 		}
-		if (PlayerExp != _1.PlayerExp)
+		if (PlayerExp != p1.PlayerExp)
 		{
 			return false;
 		}
-		if (CharacterExp != _1.CharacterExp)
+		if (CharacterExp != p1.CharacterExp)
 		{
 			return false;
 		}
-		if (BosImage != _1.BosImage)
+		if (BosImage != p1.BosImage)
 		{
 			return false;
 		}
-		if (RewardBossImage != _1.RewardBossImage)
+		if (RewardBossImage != p1.RewardBossImage)
 		{
 			return false;
 		}
-		if (OriginPrefab != _1.OriginPrefab)
+		if (OriginPrefab != p1.OriginPrefab)
 		{
 			return false;
 		}
-		if (CompletePrefabNoAssist != _1.CompletePrefabNoAssist)
+		if (CompletePrefabNoAssist != p1.CompletePrefabNoAssist)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -511,91 +511,91 @@ public sealed class ConfigDataEightDiagramLevelInfo : IMessage<ConfigDataEightDi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Boss)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(Boss);
+			p1.WriteRawTag(24);
+			p1.WriteBool(Boss);
 		}
 		if (ActorSign != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)ActorSign);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)ActorSign);
 		}
 		if (NormalSceneId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(NormalSceneId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(NormalSceneId);
 		}
 		if (NormalDropId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(NormalDropId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(NormalDropId);
 		}
 		if (HardSceneId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(HardSceneId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(HardSceneId);
 		}
 		if (HardDropId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(HardDropId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(HardDropId);
 		}
 		if (CostEnergy != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(CostEnergy);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(CostEnergy);
 		}
 		if (PlayerExp != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(PlayerExp);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(PlayerExp);
 		}
 		if (CharacterExp != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(CharacterExp);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(CharacterExp);
 		}
 		if (BosImage.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(BosImage);
+			p1.WriteRawTag(98);
+			p1.WriteString(BosImage);
 		}
 		if (RewardBossImage.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(RewardBossImage);
+			p1.WriteRawTag(106);
+			p1.WriteString(RewardBossImage);
 		}
 		if (OriginPrefab.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(OriginPrefab);
+			p1.WriteRawTag(114);
+			p1.WriteString(OriginPrefab);
 		}
 		if (CompletePrefabNoAssist.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(CompletePrefabNoAssist);
+			p1.WriteRawTag(122);
+			p1.WriteString(CompletePrefabNoAssist);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -675,136 +675,136 @@ public sealed class ConfigDataEightDiagramLevelInfo : IMessage<ConfigDataEightDi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataEightDiagramLevelInfo _1)
+	public void MergeFrom(ConfigDataEightDiagramLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Boss)
+			if (p1.Boss)
 			{
-				Boss = _1.Boss;
+				Boss = p1.Boss;
 			}
-			if (_1.ActorSign != ActorSign.ActorSign_Unknow)
+			if (p1.ActorSign != ActorSign.ActorSign_Unknow)
 			{
-				ActorSign = _1.ActorSign;
+				ActorSign = p1.ActorSign;
 			}
-			if (_1.NormalSceneId != 0)
+			if (p1.NormalSceneId != 0)
 			{
-				NormalSceneId = _1.NormalSceneId;
+				NormalSceneId = p1.NormalSceneId;
 			}
-			if (_1.NormalDropId != 0)
+			if (p1.NormalDropId != 0)
 			{
-				NormalDropId = _1.NormalDropId;
+				NormalDropId = p1.NormalDropId;
 			}
-			if (_1.HardSceneId != 0)
+			if (p1.HardSceneId != 0)
 			{
-				HardSceneId = _1.HardSceneId;
+				HardSceneId = p1.HardSceneId;
 			}
-			if (_1.HardDropId != 0)
+			if (p1.HardDropId != 0)
 			{
-				HardDropId = _1.HardDropId;
+				HardDropId = p1.HardDropId;
 			}
-			if (_1.CostEnergy != 0)
+			if (p1.CostEnergy != 0)
 			{
-				CostEnergy = _1.CostEnergy;
+				CostEnergy = p1.CostEnergy;
 			}
-			if (_1.PlayerExp != 0)
+			if (p1.PlayerExp != 0)
 			{
-				PlayerExp = _1.PlayerExp;
+				PlayerExp = p1.PlayerExp;
 			}
-			if (_1.CharacterExp != 0)
+			if (p1.CharacterExp != 0)
 			{
-				CharacterExp = _1.CharacterExp;
+				CharacterExp = p1.CharacterExp;
 			}
-			if (_1.BosImage.Length != 0)
+			if (p1.BosImage.Length != 0)
 			{
-				BosImage = _1.BosImage;
+				BosImage = p1.BosImage;
 			}
-			if (_1.RewardBossImage.Length != 0)
+			if (p1.RewardBossImage.Length != 0)
 			{
-				RewardBossImage = _1.RewardBossImage;
+				RewardBossImage = p1.RewardBossImage;
 			}
-			if (_1.OriginPrefab.Length != 0)
+			if (p1.OriginPrefab.Length != 0)
 			{
-				OriginPrefab = _1.OriginPrefab;
+				OriginPrefab = p1.OriginPrefab;
 			}
-			if (_1.CompletePrefabNoAssist.Length != 0)
+			if (p1.CompletePrefabNoAssist.Length != 0)
 			{
-				CompletePrefabNoAssist = _1.CompletePrefabNoAssist;
+				CompletePrefabNoAssist = p1.CompletePrefabNoAssist;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Boss = _1.ReadBool();
+				Boss = p1.ReadBool();
 				break;
 			case 32u:
-				ActorSign_ = (ActorSign)_1.ReadEnum();
+				ActorSign_ = (ActorSign)p1.ReadEnum();
 				break;
 			case 40u:
-				NormalSceneId = _1.ReadInt32();
+				NormalSceneId = p1.ReadInt32();
 				break;
 			case 48u:
-				NormalDropId = _1.ReadInt32();
+				NormalDropId = p1.ReadInt32();
 				break;
 			case 56u:
-				HardSceneId = _1.ReadInt32();
+				HardSceneId = p1.ReadInt32();
 				break;
 			case 64u:
-				HardDropId = _1.ReadInt32();
+				HardDropId = p1.ReadInt32();
 				break;
 			case 72u:
-				CostEnergy = _1.ReadInt32();
+				CostEnergy = p1.ReadInt32();
 				break;
 			case 80u:
-				PlayerExp = _1.ReadInt32();
+				PlayerExp = p1.ReadInt32();
 				break;
 			case 88u:
-				CharacterExp = _1.ReadInt32();
+				CharacterExp = p1.ReadInt32();
 				break;
 			case 98u:
-				BosImage = string.Intern(_1.ReadString());
+				BosImage = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				RewardBossImage = string.Intern(_1.ReadString());
+				RewardBossImage = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				OriginPrefab = string.Intern(_1.ReadString());
+				OriginPrefab = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				CompletePrefabNoAssist = string.Intern(_1.ReadString());
+				CompletePrefabNoAssist = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 138u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -50,7 +50,7 @@ public class DefaultActionActorActiveProcessClip : ProcessClip
 			Singleton<BattleAutoCastSkillManager>.Instance.Next();
 			return;
 		}
-		actor?._0024ntb();
+		actor?._0024UTb();
 		if (isInstant)
 		{
 			End();
@@ -65,31 +65,31 @@ public class DefaultActionActorActiveProcessClip : ProcessClip
 		}
 	}
 
-	private void HandleInSouShenCardBattle(BattleActorInfo _1)
+	private void HandleInSouShenCardBattle(BattleActorInfo p1)
 	{
 		if (Singleton<BattleWithdrawManager>.Instance.isWithdrawing)
 		{
-			HandleInNormalBattle(_1);
+			HandleInNormalBattle(p1);
 			return;
 		}
 		if (BattleStaticVar.ActiveTeamControllerId != BattleStaticVar.hostTeamControllerId)
 		{
-			HandleInNormalBattle(_1);
+			HandleInNormalBattle(p1);
 			return;
 		}
 		if (isForceActiveInSouShen)
 		{
-			HandleInNormalBattle(_1);
+			HandleInNormalBattle(p1);
 			return;
 		}
-		Singleton<EventManager>.Instance._0024vNb(EventID.SouShenBattleRefreshFinishBtn);
+		Singleton<EventManager>.Instance._0024bOb(EventID.SouShenBattleRefreshFinishBtn);
 		BattleUITask.GetUITask().RefreshAllHandCardData();
-		if (_1 != null && _1._0024aTb())
+		if (p1 != null && p1._0024Hub())
 		{
 			BattleUITask uITask = BattleUITask.GetUITask();
-			uITask.SetSouShenUI(BattleCardUIMask.None, true);
-			uITask.SetSouShenUI(BattleCardUIMask.HandUI | BattleCardUIMask.CardHistoryBtn, true);
-			BattleCardGameHelper.SetSkipNextActorActiveProcess(_1: false);
+			uITask.SetSouShenUI(BattleCardUIMask.None, p2: true);
+			uITask.SetSouShenUI(BattleCardUIMask.HandUI | BattleCardUIMask.CardHistoryBtn, p2: true);
+			BattleCardGameHelper.SetSkipNextActorActiveProcess(p1: false);
 			BattleUITask.GetUITask().SetCommonButtonState(BattleUILayoutEnum.SouShenHandCard);
 			if (BattleCardGameHelper.HasCanDoActionsInSouShen())
 			{
@@ -97,30 +97,30 @@ public class DefaultActionActorActiveProcessClip : ProcessClip
 			}
 			else
 			{
-				MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(_1.RawLocation, _1: false, _1: false, End);
+				MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(p1.RawLocation, p2: false, p3: false, End);
 			}
 		}
 		else if (!BattleCardGameHelper.CanPlayCardOrRefinerSkill())
 		{
-			BattleCardGameHelper.SetSkipNextActorActiveProcess(_1: false);
-			HandleInNormalBattle(_1);
+			BattleCardGameHelper.SetSkipNextActorActiveProcess(p1: false);
+			HandleInNormalBattle(p1);
 		}
 		else if (BattleCardGameHelper.IsNeedSkipActorActive() && BattleStaticVar.ActiveTeamControllerId == BattleStaticVar.hostTeamControllerId)
 		{
-			if (_1 == null)
+			if (p1 == null)
 			{
 				End();
 				return;
 			}
 			if (BattleCardGameHelper.PlayerHasCanMoveActorsInSouShen())
 			{
-				BattleCardGameHelper.SetSkipNextActorActiveProcess(_1: false);
+				BattleCardGameHelper.SetSkipNextActorActiveProcess(p1: false);
 				End();
 				return;
 			}
 			BattleUITask uITask2 = BattleUITask.GetUITask();
-			uITask2.SetSouShenUI(BattleCardUIMask.None, true);
-			uITask2.SetSouShenUI(BattleCardUIMask.HandUI | BattleCardUIMask.CardHistoryBtn, true);
+			uITask2.SetSouShenUI(BattleCardUIMask.None, p2: true);
+			uITask2.SetSouShenUI(BattleCardUIMask.HandUI | BattleCardUIMask.CardHistoryBtn, p2: true);
 			BattleUITask.GetUITask().SetCommonButtonState(BattleUILayoutEnum.SouShenHandCard);
 			if (BattleCardGameHelper.HasCanDoActionsInSouShen())
 			{
@@ -128,132 +128,132 @@ public class DefaultActionActorActiveProcessClip : ProcessClip
 			}
 			else
 			{
-				MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(_1.RawLocation, _1: false, _1: false, End);
+				MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(p1.RawLocation, p2: false, p3: false, End);
 			}
 		}
 		else
 		{
-			HandleInNormalBattle(_1);
+			HandleInNormalBattle(p1);
 		}
 	}
 
-	private void HandleInNormalBattle(BattleActorInfo _1)
+	private void HandleInNormalBattle(BattleActorInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			if (MonoSingleton<BattleSceneCameraManager>.Instance.GetGrid2DByScreenPosition(new Vector2((float)Screen.width / 2f, (float)Screen.height / 2f), out var _2))
+			if (MonoSingleton<BattleSceneCameraManager>.Instance.GetGrid2DByScreenPosition(new Vector2((float)Screen.width / 2f, (float)Screen.height / 2f), out var p2))
 			{
 				List<BattleActorInfo> allActorByTeam = BattleActorInfoManager.Instance.GetAllActorByTeam(TeamUtility.GetHostTeam());
 				int num = -1;
-				Grid2D grid2D = default;
+				Grid2D p3 = default;
 				for (int i = 0; i < allActorByTeam.Count; i++)
 				{
 					BattleActorInfo battleActorInfo = allActorByTeam.get_Item(i);
-					if (battleActorInfo._0024wtb() && battleActorInfo._0024Vtb() && !battleActorInfo._0024xtb() && (num < 0 || Grid2D._0024afb(battleActorInfo.Location, _2) < Grid2D._0024afb(grid2D, _2)))
+					if (battleActorInfo._0024Dub() && battleActorInfo._0024dub() && !battleActorInfo._0024Eub() && (num < 0 || Grid2D._0024gFb(battleActorInfo.Location, p2) < Grid2D._0024gFb(p3, p2)))
 					{
 						num = battleActorInfo.ActorId;
-						grid2D = battleActorInfo.Location;
+						p3 = battleActorInfo.Location;
 					}
 				}
 				if (num > 0)
 				{
-					_1 = BattleActorInfoManager.Instance.GetActor(num);
+					p1 = BattleActorInfoManager.Instance.GetActor(num);
 				}
 			}
 		}
-		else if (!_1.IsVisible)
+		else if (!p1.IsVisible)
 		{
 			End();
 			return;
 		}
-		float num2 = 0.01f;
-		if (!Singleton<BattleManager>.Instance.mainBattle._0024IXA())
+		float p4 = 0.01f;
+		if (!Singleton<BattleManager>.Instance.mainBattle._0024CyA())
 		{
 			Singleton<BattleModeHandler>.Instance.Reset();
-			if (_1 != null)
+			if (p1 != null)
 			{
-				num2 = ProcessNormal(_1);
-				Singleton<EventManager>.Instance._0024VNb(EventID.BattleActorSelect, _1.ActorId);
+				p4 = ProcessNormal(p1);
+				Singleton<EventManager>.Instance._0024BOb(EventID.BattleActorSelect, p1.ActorId);
 			}
 			else
 			{
 				Debug.LogError("ActionProcessDefaultActionActorActive m_actor == null");
 			}
 		}
-		DelayEnd(num2);
+		DelayEnd(p4);
 	}
 
-	private float ProcessNormal(BattleActorInfo _1)
+	private float ProcessNormal(BattleActorInfo p1)
 	{
-		bool flag = TeamUtility.IsHostTeamActor(_1);
+		bool flag = TeamUtility.IsHostTeamActor(p1);
 		bool needAnnounceSound = isNeedAnnounceSound;
-		bool isCanActiveActor = CheckIsCanActiveActor(_1);
+		bool isCanActiveActor = CheckIsCanActiveActor(p1);
 		Action action = () =>
 		{
 			if (isCanActiveActor)
 			{
 				if (BattleStaticVar.isPlayerTurnEnd)
 				{
-					ActorActionEnd(_1);
+					ActorActionEnd(p1);
 				}
 				else
 				{
-					Singleton<BattleModeHandler>.Instance.SetUIState2MoveActor(_1, isNeedAnnounce, needAnnounceSound, 0);
+					Singleton<BattleModeHandler>.Instance.SetUIState2MoveActor(p1, isNeedAnnounce, needAnnounceSound, 0);
 				}
 			}
 		};
 		float result;
-		if (!IsNeedCameraFocus(_1))
+		if (!IsNeedCameraFocus(p1))
 		{
 			result = 0f;
 			action();
 		}
 		else
 		{
-			result = MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(_1.RawLocation, !flag, isCameraImmediately, action);
+			result = MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(p1.RawLocation, !flag, isCameraImmediately, action);
 		}
 		return result;
 	}
 
-	private bool CheckIsCanActiveActor(BattleActorInfo _1)
+	private bool CheckIsCanActiveActor(BattleActorInfo p1)
 	{
 		BattleTeamBase activeTeam = BattleStaticVar.activeTeam;
-		if (_1.BattleActor._0024bGC(FightLogicFlag.FightLogicFlag_OutOfControl))
+		if (p1.BattleActor._0024xhC(FightLogicFlag.FightLogicFlag_OutOfControl))
 		{
 			return false;
 		}
-		if (_1._0024Wtb() || activeTeam == null || (activeTeam._0024uub() && !activeTeam._0024MHA()) || !ControllerUtility.HasControllerPermission(_1) || BattleLocalManager.Instance.IsReplaying)
+		if (p1._0024eub() || activeTeam == null || (activeTeam._0024Bvb() && !activeTeam._0024biA()) || !ControllerUtility.HasControllerPermission(p1) || BattleLocalManager.Instance.IsReplaying)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private void ActorActionEnd(BattleActorInfo _1)
+	private void ActorActionEnd(BattleActorInfo p1)
 	{
-		if (_1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && Singleton<BattleManager>.Instance.mainBattle._0024GWA(_1.ControllerId, _1.ActorId))
+		if (p1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && Singleton<BattleManager>.Instance.mainBattle._0024AxA(p1.ControllerId, p1.ActorId))
 		{
 			Singleton<BattleModeHandler>.Instance.ActionEnd();
-			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1.ActorId);
+			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p1.ActorId);
 			if (sceneActor != null)
 			{
 				sceneActor.SaveActorCurrentDir();
 			}
-			projectUPlayerContext.ManualActionCtxMakeWait(_1.ControllerId, _1.ActorId, _1.RawLocation, _1: false, out var _);
+			projectUPlayerContext.ManualActionCtxMakeWait(p1.ControllerId, p1.ActorId, p1.RawLocation, p4: false, out var _);
 		}
 	}
 
-	private bool IsNeedCameraFocus(BattleActorInfo _1)
+	private bool IsNeedCameraFocus(BattleActorInfo p1)
 	{
-		if (_1.BattleActor._0024kIC())
+		if (p1.BattleActor._0024gJC())
 		{
 			return false;
 		}
-		if (_1._0024ETb(FightLogicFlag.FightLogicFlag_BanCameraFocusActiveActor))
+		if (p1._0024mub(FightLogicFlag.FightLogicFlag_BanCameraFocusActiveActor))
 		{
 			return false;
 		}
-		if (!_1.IsVisible)
+		if (!p1.IsVisible)
 		{
 			return false;
 		}

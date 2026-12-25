@@ -113,53 +113,53 @@ public sealed class ConfigDataSelfBuildSectBattleSettlementRule : IMessage<Confi
 		}
 	}
 
-	public static void AddRule(ConfigDataSelfBuildSectBattleSettlementRule _1)
+	public static void AddRule(ConfigDataSelfBuildSectBattleSettlementRule p1)
 	{
 		if (m_sortedRule == null)
 		{
 			m_sortedRule = new List<ConfigDataSelfBuildSectBattleSettlementRule>();
 		}
-		m_sortedRule.Add(_1);
+		m_sortedRule.Add(p1);
 	}
 
 	public static void SortAll()
 	{
 		if (m_sortedRule != null)
 		{
-			m_sortedRule.Sort((ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule, ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule2) => (configDataSelfBuildSectBattleSettlementRule.MinForce != configDataSelfBuildSectBattleSettlementRule2.MinForce) ? (configDataSelfBuildSectBattleSettlementRule.MinForce - configDataSelfBuildSectBattleSettlementRule2.MinForce) : (configDataSelfBuildSectBattleSettlementRule.MinMorale - configDataSelfBuildSectBattleSettlementRule2.MinMorale));
+			m_sortedRule.Sort((ConfigDataSelfBuildSectBattleSettlementRule p1, ConfigDataSelfBuildSectBattleSettlementRule p2) => (p1.MinForce != p2.MinForce) ? (p1.MinForce - p2.MinForce) : (p1.MinMorale - p2.MinMorale));
 		}
 	}
 
-	public static ConfigDataSelfBuildSectBattleSettlementRule FindRule(int _1, int _1)
+	public static ConfigDataSelfBuildSectBattleSettlementRule FindRule(int p1, int p2)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectBattleSettlementRule();
 		if (m_sortedRule == null)
 		{
 			return null;
 		}
-		return m_sortedRule.FindLast((ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule) => configDataSelfBuildSectBattleSettlementRule.MinForce <= _1 && configDataSelfBuildSectBattleSettlementRule.MinMorale <= _1);
+		return m_sortedRule.FindLast((ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule) => configDataSelfBuildSectBattleSettlementRule.MinForce <= p1 && configDataSelfBuildSectBattleSettlementRule.MinMorale <= p2);
 	}
 
-	public static List<ConfigDataSelfBuildSectBattleSettlementRule> FindRules(int _1)
+	public static List<ConfigDataSelfBuildSectBattleSettlementRule> FindRules(int p1)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectBattleSettlementRule();
 		if (m_sortedRule == null)
 		{
 			return null;
 		}
-		ConfigDataSelfBuildSectBattleSettlementRule anchorRule = m_sortedRule.FindLast((ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule) => configDataSelfBuildSectBattleSettlementRule.MinForce <= _1);
+		ConfigDataSelfBuildSectBattleSettlementRule anchorRule = m_sortedRule.FindLast((ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule) => configDataSelfBuildSectBattleSettlementRule.MinForce <= p1);
 		return m_sortedRule.FindAll((ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule) => configDataSelfBuildSectBattleSettlementRule.MinForce == anchorRule.MinForce);
 	}
 
-	public static int[] FindMoraleRange(int _1)
+	public static int[] FindMoraleRange(int p1)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectBattleSettlementRule();
 		if (m_sortedRule == null)
 		{
 			return null;
 		}
-		ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule = m_sortedRule.Find((ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule3) => configDataSelfBuildSectBattleSettlementRule3.MinForce <= _1);
-		ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule2 = m_sortedRule.FindLast((ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule3) => configDataSelfBuildSectBattleSettlementRule3.MinForce <= _1);
+		ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule = m_sortedRule.Find((ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule3) => configDataSelfBuildSectBattleSettlementRule3.MinForce <= p1);
+		ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule2 = m_sortedRule.FindLast((ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule3) => configDataSelfBuildSectBattleSettlementRule3.MinForce <= p1);
 		return new int[2]
 		{
 			configDataSelfBuildSectBattleSettlementRule?.MinMorale ?? 0,
@@ -167,7 +167,7 @@ public sealed class ConfigDataSelfBuildSectBattleSettlementRule : IMessage<Confi
 		};
 	}
 
-	public static int[] FindForceSignChangeRange(int _1)
+	public static int[] FindForceSignChangeRange(int p1)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectBattleSettlementRule();
 		if (m_sortedRule == null)
@@ -183,7 +183,7 @@ public sealed class ConfigDataSelfBuildSectBattleSettlementRule : IMessage<Confi
 		};
 	}
 
-	public static int GetLowestWinBattleMoraleByForce(int _1)
+	public static int GetLowestWinBattleMoraleByForce(int p1)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectBattleSettlementRule();
 		if (m_sortedRule == null)
@@ -193,7 +193,7 @@ public sealed class ConfigDataSelfBuildSectBattleSettlementRule : IMessage<Confi
 		for (int num = m_sortedRule.Count - 1; num >= 0; num--)
 		{
 			ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule = m_sortedRule.get_Item(num);
-			if (configDataSelfBuildSectBattleSettlementRule.MinForce <= _1 && !configDataSelfBuildSectBattleSettlementRule.IsWin && num + 1 < m_sortedRule.Count && m_sortedRule.get_Item(num + 1).IsWin)
+			if (configDataSelfBuildSectBattleSettlementRule.MinForce <= p1 && !configDataSelfBuildSectBattleSettlementRule.IsWin && num + 1 < m_sortedRule.Count && m_sortedRule.get_Item(num + 1).IsWin)
 			{
 				return m_sortedRule.get_Item(num + 1).MinMorale;
 			}
@@ -213,15 +213,15 @@ public sealed class ConfigDataSelfBuildSectBattleSettlementRule : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSelfBuildSectBattleSettlementRule(ConfigDataSelfBuildSectBattleSettlementRule _1)
+	public ConfigDataSelfBuildSectBattleSettlementRule(ConfigDataSelfBuildSectBattleSettlementRule p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MinForce_ = _1.MinForce_;
-		MinMorale_ = _1.MinMorale_;
-		BaseForce_ = _1.BaseForce_;
-		IsWin_ = _1.IsWin_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MinForce_ = p1.MinForce_;
+		MinMorale_ = p1.MinMorale_;
+		BaseForce_ = p1.BaseForce_;
+		IsWin_ = p1.IsWin_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -231,43 +231,43 @@ public sealed class ConfigDataSelfBuildSectBattleSettlementRule : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSelfBuildSectBattleSettlementRule);
+		return Equals(p1 as ConfigDataSelfBuildSectBattleSettlementRule);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSelfBuildSectBattleSettlementRule _1)
+	public bool Equals(ConfigDataSelfBuildSectBattleSettlementRule p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MinForce != _1.MinForce)
+		if (MinForce != p1.MinForce)
 		{
 			return false;
 		}
-		if (MinMorale != _1.MinMorale)
+		if (MinMorale != p1.MinMorale)
 		{
 			return false;
 		}
-		if (BaseForce != _1.BaseForce)
+		if (BaseForce != p1.BaseForce)
 		{
 			return false;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -308,36 +308,36 @@ public sealed class ConfigDataSelfBuildSectBattleSettlementRule : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MinForce != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MinForce);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MinForce);
 		}
 		if (MinMorale != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MinMorale);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MinMorale);
 		}
 		if (BaseForce != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(BaseForce);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(BaseForce);
 		}
 		if (IsWin)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsWin);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -373,59 +373,59 @@ public sealed class ConfigDataSelfBuildSectBattleSettlementRule : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSelfBuildSectBattleSettlementRule _1)
+	public void MergeFrom(ConfigDataSelfBuildSectBattleSettlementRule p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.MinForce != 0)
+			if (p1.MinForce != 0)
 			{
-				MinForce = _1.MinForce;
+				MinForce = p1.MinForce;
 			}
-			if (_1.MinMorale != 0)
+			if (p1.MinMorale != 0)
 			{
-				MinMorale = _1.MinMorale;
+				MinMorale = p1.MinMorale;
 			}
-			if (_1.BaseForce != 0)
+			if (p1.BaseForce != 0)
 			{
-				BaseForce = _1.BaseForce;
+				BaseForce = p1.BaseForce;
 			}
-			if (_1.IsWin)
+			if (p1.IsWin)
 			{
-				IsWin = _1.IsWin;
+				IsWin = p1.IsWin;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				MinForce = _1.ReadInt32();
+				MinForce = p1.ReadInt32();
 				break;
 			case 32u:
-				MinMorale = _1.ReadInt32();
+				MinMorale = p1.ReadInt32();
 				break;
 			case 40u:
-				BaseForce = _1.ReadInt32();
+				BaseForce = p1.ReadInt32();
 				break;
 			case 48u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			}
 		}

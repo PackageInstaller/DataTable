@@ -30,8 +30,8 @@ public class ArrestWarrantInfo : UnchartedDailyGroupItemInfo
 
 	public override int openedLevel => config.OpenPlayerLevel;
 
-	public void Init(ConfigDataArrestWarrantLevelInfo _1)
+	public void Init(ConfigDataArrestWarrantLevelInfo p1)
 	{
-		config = _1;
+		config = p1;
 	}
 }

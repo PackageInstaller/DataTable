@@ -13,8 +13,8 @@ public class PeakArenaPlusBpAssistHeroUIController : UIControllerBase
 	[AutoBind("./QualityImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_heroBgImage;
 
-	public void FillInfo(int _1)
+	public void FillInfo(int p1)
 	{
-		UIUtility.SetSmallHeadIcon(m_heroImage, m_heroBgImage, _1, false);
+		UIUtility.SetSmallHeadIcon(m_heroImage, m_heroBgImage, p1, p4: false);
 	}
 }

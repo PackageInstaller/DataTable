@@ -6,23 +6,23 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorBufDamageBySpecialActor : ActorBufDamage2Targets
 {
-	protected ActorBufDamageBySpecialActor(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufDamageBySpecialActor(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
-		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_Attack, m_confInfo.FuncParams.get_Item(7));
-		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_Spirit, m_confInfo.FuncParams.get_Item(8));
-		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_PhysicDefend, m_confInfo.FuncParams.get_Item(9));
-		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_MagicDefend, m_confInfo.FuncParams.get_Item(10));
-		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_DestHpMax, m_confInfo.FuncParams.get_Item(11));
-		m_skillDamageFactorProvider._0024XGA(SkillDamageFactorType.SkillDamageFactorType_DestCurHp, m_confInfo.FuncParams.get_Item(12));
+		m_skillDamageFactorProvider._0024mhA(SkillDamageFactorType.SkillDamageFactorType_Attack, m_confInfo.FuncParams.get_Item(7));
+		m_skillDamageFactorProvider._0024mhA(SkillDamageFactorType.SkillDamageFactorType_Spirit, m_confInfo.FuncParams.get_Item(8));
+		m_skillDamageFactorProvider._0024mhA(SkillDamageFactorType.SkillDamageFactorType_PhysicDefend, m_confInfo.FuncParams.get_Item(9));
+		m_skillDamageFactorProvider._0024mhA(SkillDamageFactorType.SkillDamageFactorType_MagicDefend, m_confInfo.FuncParams.get_Item(10));
+		m_skillDamageFactorProvider._0024mhA(SkillDamageFactorType.SkillDamageFactorType_DestHpMax, m_confInfo.FuncParams.get_Item(11));
+		m_skillDamageFactorProvider._0024mhA(SkillDamageFactorType.SkillDamageFactorType_DestCurHp, m_confInfo.FuncParams.get_Item(12));
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySpecialActorIncludeFacilitie(this, _0024tn(), _0024Rn(), _0024sn(), _0024Sn());
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 		m_centerEfxGridForSeveralAoeSkill = Grid2D.Null;
 		if (_0024un() == 1)
@@ -37,20 +37,20 @@ public abstract class ActorBufDamageBySpecialActor : ActorBufDamage2Targets
 		{
 			m_centerEfxGridForSeveralAoeSkill = Grid2D.Null;
 		}
-		base._0024ikC();
+		base._0024FlC();
 	}
 
-	protected override void _0024AlC(IEnumerable<BattleActorBase> _1)
+	protected override void _0024yLC(IEnumerable<BattleActorBase> p1)
 	{
-		int num = _0024dlC();
+		int num = _0024AmC();
 		if (num > 0 && m_bufEffectTargetsCollector is ActorBufEffectTargetsCollectorBySpecialActorIncludeFacilitie actorBufEffectTargetsCollectorBySpecialActorIncludeFacilitie)
 		{
-			Grid2D grid2D = actorBufEffectTargetsCollectorBySpecialActorIncludeFacilitie._0024eO().First()._0024DH();
-			m_owner._0024jab(m_owner, grid2D, _1: true, num);
+			Grid2D p2 = actorBufEffectTargetsCollectorBySpecialActorIncludeFacilitie._0024eO().First()._0024DH();
+			m_owner._0024NAb(m_owner, p2, p4: true, num);
 		}
 	}
 
-	protected override bool _0024BlC()
+	protected override bool _0024zLC()
 	{
 		return _0024Tn();
 	}
@@ -70,37 +70,37 @@ public abstract class ActorBufDamageBySpecialActor : ActorBufDamage2Targets
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override SkillDamageType _0024XKC()
+	protected override SkillDamageType _0024vLC()
 	{
 		return (SkillDamageType)m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override ActorSign _0024yKC()
+	protected override ActorSign _0024VLC()
 	{
 		return (ActorSign)m_confInfo.FuncParams.get_Item(4);
 	}
 
-	public override bool _0024ykC()
+	public override bool _0024VlC()
 	{
 		return m_confInfo.FuncParams.get_Item(5) == 1;
 	}
 
-	protected override int _0024YKC()
+	protected override int _0024wLC()
 	{
 		return m_confInfo.FuncParams.get_Item(6);
 	}
 
-	protected override int _0024zKC()
+	protected override int _0024WLC()
 	{
 		return m_confInfo.FuncParams.get_Item(13);
 	}
 
-	protected override int _0024ZKC()
+	protected override int _0024xLC()
 	{
 		return m_confInfo.FuncParams.get_Item(14);
 	}
 
-	protected override int _0024dlC()
+	protected override int _0024AmC()
 	{
 		if (m_confInfo.FuncParams.Count > 17)
 		{

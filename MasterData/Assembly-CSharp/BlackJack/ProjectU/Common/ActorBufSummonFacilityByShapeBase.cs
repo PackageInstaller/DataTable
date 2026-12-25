@@ -6,19 +6,19 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufSummonFacilityByShapeBase : ActorBufSummonFacilityOnStageBase
 {
-	public ActorBufSummonFacilityByShapeBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufSummonFacilityByShapeBase(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected int _0024IT()
+	protected int _0024kT()
 	{
 		return m_confInfo.FuncParams.get_Item(10);
 	}
 
-	protected override List<SummonGridInfo> _0024JMC()
+	protected override List<SummonGridInfo> _0024HNC()
 	{
-		ConfigDataFacilitieInfo facInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(_0024zt());
+		ConfigDataFacilitieInfo facInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(_0024AT());
 		if (facInfo == null || facInfo.States.Count == 0)
 		{
 			return ActorBufSummonFacility.EmptySummonGridInfos;
@@ -28,14 +28,14 @@ public class ActorBufSummonFacilityByShapeBase : ActorBufSummonFacilityOnStageBa
 		{
 			return ActorBufSummonFacility.EmptySummonGridInfos;
 		}
-		int num = _0024IT();
-		ConfigDataBufRangeToForm configDataBufRangeToForm = ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(num);
+		int p = _0024kT();
+		ConfigDataBufRangeToForm configDataBufRangeToForm = ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(p);
 		if (configDataBufRangeToForm == null)
 		{
 			return ActorBufSummonFacility.EmptySummonGridInfos;
 		}
-		BattleGrid battleGrid = _0024al()._0024SFC();
-		ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024by(_0024El(), battleGrid, configDataBufRangeToForm.FormType);
+		BattleGrid p2 = _0024al()._0024oGC();
+		ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024Dy(_0024El(), p2, configDataBufRangeToForm.FormType);
 		List<BattleGrid> list = new List<BattleGrid>();
 		foreach (BattleGrid item in listUsePool)
 		{
@@ -45,28 +45,28 @@ public class ActorBufSummonFacilityByShapeBase : ActorBufSummonFacilityOnStageBa
 			}
 		}
 		listUsePool._0024if();
-		BattleGrid[,] array = _0024El()._0024idd();
+		BattleGrid[,] p3 = _0024El()._0024ked();
 		List<SummonGridInfo> destGrids = new List<SummonGridInfo>();
 		List<BattleGrid> destGridRefs = new List<BattleGrid>();
-		IBattleCompMap map = ((IBattleCompOwner)_0024El())._0024QCd();
+		IBattleCompMap map = ((IBattleCompOwner)_0024El())._0024SDd();
 		foreach (BattleGrid centerGrid in list)
 		{
-			GridUtility._0024ef(array, centerGrid._0024DH(), 1, (BattleGrid battleGrid2) =>
+			GridUtility._0024ef(p3, centerGrid._0024DH(), 1, (BattleGrid battleGrid) =>
 			{
-				if (battleGrid2 == null)
+				if (battleGrid == null)
 				{
 					return false;
 				}
-				if (destGridRefs.Contains(battleGrid2))
+				if (destGridRefs.Contains(battleGrid))
 				{
 					return false;
 				}
-				if (!BattleCompActorContainer._0024ejA(BattleDir.BattleDir_Up, battleGrid2._0024DH(), facInfo, stateInfo, map, null, BattleActorSourceType.Summon, m_owner))
+				if (!BattleCompActorContainer._0024ujA(BattleDir.BattleDir_Up, battleGrid._0024DH(), facInfo, stateInfo, map, null, BattleActorSourceType.Summon, m_owner))
 				{
 					return false;
 				}
-				destGridRefs.Add(battleGrid2);
-				destGrids.Add(new SummonGridInfo(battleGrid2, centerGrid));
+				destGridRefs.Add(battleGrid);
+				destGrids.Add(new SummonGridInfo(battleGrid, centerGrid));
 				return true;
 			});
 		}

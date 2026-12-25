@@ -31,57 +31,57 @@ public class ActorBufEffectTargetsCollector : IActorBufEffectTargetsCollector
 
 	protected List<Grid2D> m_targetGrids = new List<Grid2D>();
 
-	public ActorBufEffectTargetsCollector(ActorBufBase _1, int _1 = 0, int _1 = 0)
+	public ActorBufEffectTargetsCollector(ActorBufBase p1, int p2 = 0, int p3 = 0)
 	{
-		m_buf = _1;
-		m_targetFilterId = _1;
-		m_targetCountMaxLimit = _1;
+		m_buf = p1;
+		m_targetFilterId = p2;
+		m_targetCountMaxLimit = p3;
 	}
 
-	public virtual void _0024RkC()
+	public virtual void _0024plC()
 	{
-		ActorSkillBase currentContextSkill = m_buf._0024al()._0024kgC().CurrentContextSkill;
+		ActorSkillBase currentContextSkill = m_buf._0024al()._0024ghC().CurrentContextSkill;
 		if (currentContextSkill != null)
 		{
-			if (currentContextSkill._0024ysC() == m_buf._0024al())
+			if (currentContextSkill._0024WtC() == m_buf._0024al())
 			{
-				_0024zo(m_buf._0024al()._0024kgC().CurrentAffectTargets);
+				_0024zo(m_buf._0024al()._0024ghC().CurrentAffectTargets);
 			}
 			else
 			{
-				_0024Zo(currentContextSkill._0024ysC());
+				_0024Zo(currentContextSkill._0024WtC());
 			}
 		}
 		else
 		{
-			_0024zo(m_buf._0024al()._0024kgC().CurrentAffectTargets);
+			_0024zo(m_buf._0024al()._0024ghC().CurrentAffectTargets);
 		}
 	}
 
-	protected void _0024zo(List<BattleActorBase> _1)
+	protected void _0024zo(List<BattleActorBase> p1)
 	{
-		if (_1 != null && !_0024bO(_1))
+		if (p1 != null && !_0024bO(p1))
 		{
 			m_srcTargets.Clear();
-			m_srcTargets.AddRange(_1);
+			m_srcTargets.AddRange(p1);
 		}
 	}
 
-	protected void _0024Zo(BattleActorBase _1)
+	protected void _0024Zo(BattleActorBase p1)
 	{
 		m_srcTargets.Clear();
-		m_srcTargets.Add(_1);
+		m_srcTargets.Add(p1);
 	}
 
 	private void _0024aO()
 	{
 		if (m_srcTargets.Count != 0)
 		{
-			BattleActorCollector._0024ucb(m_buf._0024al(), m_buf._0024El(), m_srcTargets, m_targetFilterId, m_targetCountMaxLimit);
+			BattleActorCollector._0024zCb(m_buf._0024al(), m_buf._0024El(), m_srcTargets, m_targetFilterId, m_targetCountMaxLimit);
 		}
 	}
 
-	public virtual void _0024UlC()
+	public virtual void _0024smC()
 	{
 		m_targets.Clear();
 		_0024aO();
@@ -95,24 +95,24 @@ public class ActorBufEffectTargetsCollector : IActorBufEffectTargetsCollector
 		}
 	}
 
-	public List<BattleActorBase> _0024vlC()
+	public List<BattleActorBase> _0024SmC()
 	{
 		return m_targets;
 	}
 
-	public virtual List<Grid2D> _0024ZkC()
+	public virtual List<Grid2D> _0024xlC()
 	{
 		m_targetGrids.Clear();
 		foreach (BattleActorBase target in m_targets)
 		{
-			m_targetGrids.Add(target._0024lFC());
+			m_targetGrids.Add(target._0024GGC());
 		}
 		return m_targetGrids;
 	}
 
-	protected virtual bool _0024VlC(BattleActorBase _1)
+	protected virtual bool _0024tmC(BattleActorBase p1)
 	{
-		if (_1._0024MFC())
+		if (p1._0024iGC())
 		{
 			if (m_targetFilterId != 0)
 			{
@@ -127,37 +127,37 @@ public class ActorBufEffectTargetsCollector : IActorBufEffectTargetsCollector
 		return true;
 	}
 
-	protected bool _0024AO(BattleActorBase _1)
+	protected bool _0024AO(BattleActorBase p1)
 	{
-		if (m_targets.Contains(_1))
+		if (m_targets.Contains(p1))
 		{
 			return true;
 		}
-		if (m_targetFilterId != 0 && !ActorBufTargetFilter._0024vT(m_buf._0024al(), _1, m_targetFilterId, m_buf))
+		if (m_targetFilterId != 0 && !ActorBufTargetFilter._0024vx(m_buf._0024al(), p1, m_targetFilterId, m_buf))
 		{
 			return false;
 		}
-		if (!_0024VlC(_1))
+		if (!_0024tmC(p1))
 		{
 			return false;
 		}
-		m_targets.Add(_1);
+		m_targets.Add(p1);
 		return true;
 	}
 
-	private bool _0024bO(List<BattleActorBase> _1)
+	private bool _0024bO(List<BattleActorBase> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1.Count != m_srcTargets.Count)
+		if (p1.Count != m_srcTargets.Count)
 		{
 			return false;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			if (m_srcTargets.get_Item(i) != _1.get_Item(i))
+			if (m_srcTargets.get_Item(i) != p1.get_Item(i))
 			{
 				return false;
 			}

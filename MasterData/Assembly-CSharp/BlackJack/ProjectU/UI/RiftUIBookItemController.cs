@@ -42,10 +42,10 @@ public class RiftUIBookItemController : EnhanceItem
 		SetButtonClickListener("m_itemButton", OnChapterItemClick);
 	}
 
-	public void Initialize(ConfigDataRiftBookInfo _1, int _1)
+	public void Initialize(ConfigDataRiftBookInfo p1, int p2)
 	{
-		m_index = _1;
-		m_riftBookConf = _1;
+		m_index = p2;
+		m_riftBookConf = p1;
 		m_isCenter = false;
 		UpdateInfo();
 	}
@@ -60,7 +60,7 @@ public class RiftUIBookItemController : EnhanceItem
 		m_selImage.SetActiveSafely(m_isCenter);
 	}
 
-	private void OnChapterItemClick(UIControllerBase _1)
+	private void OnChapterItemClick(UIControllerBase p1)
 	{
 		if (EventOnBookItemClick != null)
 		{
@@ -68,13 +68,13 @@ public class RiftUIBookItemController : EnhanceItem
 		}
 	}
 
-	public override void SetSelectState(bool _1)
+	public override void SetSelectState(bool p1)
 	{
-		if (_1 != m_isCenter)
+		if (p1 != m_isCenter)
 		{
-			m_isCenter = _1;
+			m_isCenter = p1;
 			UpdateInfo();
-			if (_1 && EventOnBookItemSelect != null)
+			if (p1 && EventOnBookItemSelect != null)
 			{
 				EventOnBookItemSelect(this);
 			}

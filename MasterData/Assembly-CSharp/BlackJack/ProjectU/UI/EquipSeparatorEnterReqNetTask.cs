@@ -9,9 +9,9 @@ public class EquipSeparatorEnterReqNetTask : NetWorkTaskBase<EquipSeparatorEnter
 
 	protected override bool IsAutoShowErrorCode => false;
 
-	public EquipSeparatorEnterReqNetTask(EquipSeparatorType _1)
+	public EquipSeparatorEnterReqNetTask(EquipSeparatorType p1)
 	{
-		m_equipSeparatorType = _1;
+		m_equipSeparatorType = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,9 +32,9 @@ public class EquipSeparatorEnterReqNetTask : NetWorkTaskBase<EquipSeparatorEnter
 		return GameStaticVar.playerContext.SendEquipSeparatorEnterReq(m_equipSeparatorType);
 	}
 
-	protected void OnEquipSeparatorEnterAck(int _1)
+	protected void OnEquipSeparatorEnterAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

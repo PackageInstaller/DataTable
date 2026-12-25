@@ -15,10 +15,10 @@ public class DestinyCharacterSelectBigStarNetTask : NetWorkTaskBase
 
 	private int m_StepID;
 
-	public DestinyCharacterSelectBigStarNetTask(int _1, int _1)
+	public DestinyCharacterSelectBigStarNetTask(int p1, int p2)
 	{
-		m_ChrID = _1;
-		m_StepID = _1;
+		m_ChrID = p1;
+		m_StepID = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,13 +36,13 @@ public class DestinyCharacterSelectBigStarNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnBigStarSelectAck(int _1)
+	private void OnBigStarSelectAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 		}
 	}
 

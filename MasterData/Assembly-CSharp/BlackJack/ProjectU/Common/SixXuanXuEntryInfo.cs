@@ -6,37 +6,37 @@ namespace BlackJack.ProjectU.Common;
 public class SixXuanXuEntryInfo
 {
 	[CompilerGenerated]
-	private int _0024QrA;
+	private int _0024JRA;
 
 	[CompilerGenerated]
-	private HashSet<int> _0024rrA;
+	private HashSet<int> _0024kRA;
 
 	[CompilerGenerated]
-	private Dictionary<int, SixXuanXuLevelRecordInfo> _0024RrA;
+	private Dictionary<int, SixXuanXuLevelRecordInfo> _0024KRA;
 
 	[CompilerGenerated]
-	private HashSet<int> _0024srA;
+	private HashSet<int> _0024lRA;
 
 	[CompilerGenerated]
-	private List<int> _0024SrA;
+	private List<int> _0024LRA;
 
 	[CompilerGenerated]
-	private HashSet<int> _0024trA;
+	private HashSet<int> _0024mRA;
 
 	[CompilerGenerated]
-	private int _0024TrA;
+	private int _0024MRA;
 
 	public int EntryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024QrA;
+			return _0024JRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QrA = value;
+			_0024JRA = value;
 		}
 	}
 
@@ -45,12 +45,12 @@ public class SixXuanXuEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rrA;
+			return _0024kRA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024rrA = value;
+			_0024kRA = value;
 		}
 	}
 
@@ -59,12 +59,12 @@ public class SixXuanXuEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RrA;
+			return _0024KRA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024RrA = value;
+			_0024KRA = value;
 		}
 	}
 
@@ -73,12 +73,12 @@ public class SixXuanXuEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024srA;
+			return _0024lRA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024srA = value;
+			_0024lRA = value;
 		}
 	}
 
@@ -87,12 +87,12 @@ public class SixXuanXuEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SrA;
+			return _0024LRA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024SrA = value;
+			_0024LRA = value;
 		}
 	}
 
@@ -101,12 +101,12 @@ public class SixXuanXuEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024trA;
+			return _0024mRA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024trA = value;
+			_0024mRA = value;
 		}
 	}
 
@@ -115,12 +115,12 @@ public class SixXuanXuEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TrA;
+			return _0024MRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TrA = value;
+			_0024MRA = value;
 		}
 	}
 

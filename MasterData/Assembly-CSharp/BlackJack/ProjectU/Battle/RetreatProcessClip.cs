@@ -17,16 +17,16 @@ public class RetreatProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		if (actionProcessRetreat.m_owner is BattleActorEnclosureBuf battleActorEnclosureBuf)
+		if (actionProcessRetreat.m_owner is BattleActorEnclosureBuf p)
 		{
 			if (!isInstant)
 			{
-				Singleton<EventManager>.Instance._0024VNb(EventID.BattleEvent_EnclosureSkillRetreat, battleActorEnclosureBuf);
+				Singleton<EventManager>.Instance._0024BOb(EventID.BattleEvent_EnclosureSkillRetreat, p);
 			}
 			End();
 			return;
 		}
-		int actorId = actionProcessRetreat.m_owner._0024AFC();
+		int actorId = actionProcessRetreat.m_owner._0024wgC();
 		if (isInstant)
 		{
 			RemoveSceneActor(actorId);
@@ -47,17 +47,17 @@ public class RetreatProcessClip : ActionProcessClip
 			if (actionProcessRetreat.m_isHaveEffect)
 			{
 				sceneActor.SceneActorMaterialHandle.IsRetreat = true;
-				int efxId = ((actionProcessRetreat.m_effectId != 0) ? actionProcessRetreat.m_effectId : ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CommonRetreatEffectId));
+				int efxId = ((actionProcessRetreat.m_effectId != 0) ? actionProcessRetreat.m_effectId : ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_CommonRetreatEffectId));
 				if (sceneActor.ActorType == ActorType.Actor)
 				{
-					EfxOptions efxOptions = new EfxOptions
+					EfxOptions p2 = new EfxOptions
 					{
 						EfxId = efxId,
 						ActorId = actorId,
 						Offset = Vector3.zero,
 						AddActorContainer = true
 					};
-					Singleton<ParticleManager>.Instance._0024yob(efxOptions);
+					Singleton<ParticleManager>.Instance._0024epb(p2);
 				}
 				Singleton<TimerManager>.Instance.Start(0.6f, () =>
 				{
@@ -73,19 +73,19 @@ public class RetreatProcessClip : ActionProcessClip
 		}
 	}
 
-	private void RemoveSceneActor(int _1)
+	private void RemoveSceneActor(int p1)
 	{
-		BattleSceneActorManager.Instance.RemoveSceneActor(_1);
-		BattleActorInfoManager.Instance.RemoveBattleActorInfo(_1);
+		BattleSceneActorManager.Instance.RemoveSceneActor(p1);
+		BattleActorInfoManager.Instance.RemoveBattleActorInfo(p1);
 	}
 
-	private bool PlayDrama(SceneActorBase _1)
+	private bool PlayDrama(SceneActorBase p1)
 	{
 		DramaTimeline dramaTimeline = null;
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = _1.DramaContainer._0024oub("Retreat");
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = p1.DramaContainer._0024VUb("Retreat");
 		if (dramaSequenceAnimationWrap != null)
 		{
-			dramaTimeline = dramaSequenceAnimationWrap.Register(_1);
+			dramaTimeline = dramaSequenceAnimationWrap.Register(p1);
 		}
 		if (dramaTimeline == null)
 		{
@@ -103,19 +103,19 @@ public class RetreatProcessClip : ActionProcessClip
 		{
 			DramaPlayEfx dramaPlayEfx = list.get_Item(i);
 			dramaPlayEfx.isScenePerformance = isScenePerformance;
-			DramaAttachType _2 = DramaAttachType.Self;
-			dramaPlayEfx.TryGet("attachType", ref _2);
-			if (_2 == DramaAttachType.Self)
+			DramaAttachType p2 = DramaAttachType.Self;
+			dramaPlayEfx.TryGet("attachType", ref p2);
+			if (p2 == DramaAttachType.Self)
 			{
-				dramaPlayEfx.AddActorId(_1.ActorId);
+				dramaPlayEfx.AddActorId(p1.ActorId);
 			}
 			else
 			{
-				dramaPlayEfx.Set("mute", _1: true);
+				dramaPlayEfx.Set("mute", p2: true);
 			}
 			dramaPlayEfx.ParseData();
 		}
-		dramaPlayAnimation.actor = _1;
+		dramaPlayAnimation.actor = p1;
 		dramaPlayAnimation.path = ConstDefine.m_dummyStateName;
 		dramaTimeline.Start(OnDramaEnd);
 		return true;
@@ -125,8 +125,8 @@ public class RetreatProcessClip : ActionProcessClip
 	{
 		if (m_actionProcess is ActionProcessRetreat actionProcessRetreat)
 		{
-			int num = actionProcessRetreat.m_owner._0024AFC();
-			RemoveSceneActor(num);
+			int p = actionProcessRetreat.m_owner._0024wgC();
+			RemoveSceneActor(p);
 		}
 		End();
 	}

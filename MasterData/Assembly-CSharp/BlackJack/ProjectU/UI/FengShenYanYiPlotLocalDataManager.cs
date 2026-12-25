@@ -14,19 +14,19 @@ public class FengShenYanYiPlotLocalDataManager : SingletonLocalDataManager<FengS
 
 	protected override string GetRealPrefKey()
 	{
-		string arg = GameStaticVar.gamePlayer._0024ojD();
+		string arg = GameStaticVar.gamePlayer._0024qkD();
 		return $"FengShenYanYiPlot_{arg}";
 	}
 
-	public void SetUnlockedSectionVisited(int _1)
+	public void SetUnlockedSectionVisited(int p1)
 	{
-		m_localData.m_dic4IsUnrealSeaSectionVisited.set_Item(_1, true);
-		Save(_1: true);
+		m_localData.m_dic4IsUnrealSeaSectionVisited.set_Item(p1, true);
+		Save(p1: true);
 	}
 
-	public bool IsUnlockedSectionVisited(int _1)
+	public bool IsUnlockedSectionVisited(int p1)
 	{
-		m_localData.m_dic4IsUnrealSeaSectionVisited.TryGetValue(_1, out var value);
+		m_localData.m_dic4IsUnrealSeaSectionVisited.TryGetValue(p1, out var value);
 		return value;
 	}
 }

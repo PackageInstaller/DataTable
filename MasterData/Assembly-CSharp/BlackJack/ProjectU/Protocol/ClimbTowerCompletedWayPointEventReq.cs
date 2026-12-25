@@ -112,15 +112,15 @@ public sealed class ClimbTowerCompletedWayPointEventReq : IMessage<ClimbTowerCom
 	}
 
 	[DebuggerNonUserCode]
-	public ClimbTowerCompletedWayPointEventReq(ClimbTowerCompletedWayPointEventReq _1)
+	public ClimbTowerCompletedWayPointEventReq(ClimbTowerCompletedWayPointEventReq p1)
 		: this()
 	{
-		TowerId_ = _1.TowerId_;
-		EventId_ = _1.EventId_;
-		BattleEventParam_ = ((_1.BattleEventParam_ != null) ? _1.BattleEventParam_.Clone() : null);
-		ChooseEventParam_ = ((_1.ChooseEventParam_ != null) ? _1.ChooseEventParam_.Clone() : null);
-		TreasureCardDropEventParam_ = ((_1.TreasureCardDropEventParam_ != null) ? _1.TreasureCardDropEventParam_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TowerId_ = p1.TowerId_;
+		EventId_ = p1.EventId_;
+		BattleEventParam_ = ((p1.BattleEventParam_ != null) ? p1.BattleEventParam_.Clone() : null);
+		ChooseEventParam_ = ((p1.ChooseEventParam_ != null) ? p1.ChooseEventParam_.Clone() : null);
+		TreasureCardDropEventParam_ = ((p1.TreasureCardDropEventParam_ != null) ? p1.TreasureCardDropEventParam_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ClimbTowerCompletedWayPointEventReq : IMessage<ClimbTowerCom
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ClimbTowerCompletedWayPointEventReq);
+		return Equals(p1 as ClimbTowerCompletedWayPointEventReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ClimbTowerCompletedWayPointEventReq _1)
+	public bool Equals(ClimbTowerCompletedWayPointEventReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TowerId != _1.TowerId)
+		if (TowerId != p1.TowerId)
 		{
 			return false;
 		}
-		if (EventId != _1.EventId)
+		if (EventId != p1.EventId)
 		{
 			return false;
 		}
-		if (!object.Equals(BattleEventParam, _1.BattleEventParam))
+		if (!object.Equals(BattleEventParam, p1.BattleEventParam))
 		{
 			return false;
 		}
-		if (!object.Equals(ChooseEventParam, _1.ChooseEventParam))
+		if (!object.Equals(ChooseEventParam, p1.ChooseEventParam))
 		{
 			return false;
 		}
-		if (!object.Equals(TreasureCardDropEventParam, _1.TreasureCardDropEventParam))
+		if (!object.Equals(TreasureCardDropEventParam, p1.TreasureCardDropEventParam))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ClimbTowerCompletedWayPointEventReq : IMessage<ClimbTowerCom
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TowerId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TowerId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TowerId);
 		}
 		if (EventId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EventId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EventId);
 		}
 		if (BattleEventParam_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(BattleEventParam);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(BattleEventParam);
 		}
 		if (ChooseEventParam_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(ChooseEventParam);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(ChooseEventParam);
 		}
 		if (TreasureCardDropEventParam_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(TreasureCardDropEventParam);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(TreasureCardDropEventParam);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,84 +272,84 @@ public sealed class ClimbTowerCompletedWayPointEventReq : IMessage<ClimbTowerCom
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ClimbTowerCompletedWayPointEventReq _1)
+	public void MergeFrom(ClimbTowerCompletedWayPointEventReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.TowerId != 0)
+		if (p1.TowerId != 0)
 		{
-			TowerId = _1.TowerId;
+			TowerId = p1.TowerId;
 		}
-		if (_1.EventId != 0)
+		if (p1.EventId != 0)
 		{
-			EventId = _1.EventId;
+			EventId = p1.EventId;
 		}
-		if (_1.BattleEventParam_ != null)
+		if (p1.BattleEventParam_ != null)
 		{
 			if (BattleEventParam_ == null)
 			{
 				BattleEventParam_ = new ProClimbTowerBattleEventParam();
 			}
-			BattleEventParam.MergeFrom(_1.BattleEventParam);
+			BattleEventParam.MergeFrom(p1.BattleEventParam);
 		}
-		if (_1.ChooseEventParam_ != null)
+		if (p1.ChooseEventParam_ != null)
 		{
 			if (ChooseEventParam_ == null)
 			{
 				ChooseEventParam_ = new ProClimbTowerChooseEventParam();
 			}
-			ChooseEventParam.MergeFrom(_1.ChooseEventParam);
+			ChooseEventParam.MergeFrom(p1.ChooseEventParam);
 		}
-		if (_1.TreasureCardDropEventParam_ != null)
+		if (p1.TreasureCardDropEventParam_ != null)
 		{
 			if (TreasureCardDropEventParam_ == null)
 			{
 				TreasureCardDropEventParam_ = new ProClimbTowerTreasureCardDropEventParam();
 			}
-			TreasureCardDropEventParam.MergeFrom(_1.TreasureCardDropEventParam);
+			TreasureCardDropEventParam.MergeFrom(p1.TreasureCardDropEventParam);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TowerId = _1.ReadInt32();
+				TowerId = p1.ReadInt32();
 				break;
 			case 16u:
-				EventId = _1.ReadInt32();
+				EventId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (BattleEventParam_ == null)
 				{
 					BattleEventParam_ = new ProClimbTowerBattleEventParam();
 				}
-				_1.ReadMessage(BattleEventParam_);
+				p1.ReadMessage(BattleEventParam_);
 				break;
 			case 42u:
 				if (ChooseEventParam_ == null)
 				{
 					ChooseEventParam_ = new ProClimbTowerChooseEventParam();
 				}
-				_1.ReadMessage(ChooseEventParam_);
+				p1.ReadMessage(ChooseEventParam_);
 				break;
 			case 50u:
 				if (TreasureCardDropEventParam_ == null)
 				{
 					TreasureCardDropEventParam_ = new ProClimbTowerTreasureCardDropEventParam();
 				}
-				_1.ReadMessage(TreasureCardDropEventParam_);
+				p1.ReadMessage(TreasureCardDropEventParam_);
 				break;
 			}
 		}

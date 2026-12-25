@@ -78,13 +78,13 @@ public sealed class CrosswordUnlockInfo : IMessage<CrosswordUnlockInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public CrosswordUnlockInfo(CrosswordUnlockInfo _1)
+	public CrosswordUnlockInfo(CrosswordUnlockInfo p1)
 		: this()
 	{
-		AchieveId_ = _1.AchieveId_;
-		Word1_ = _1.Word1_;
-		Word2_ = _1.Word2_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		AchieveId_ = p1.AchieveId_;
+		Word1_ = p1.Word1_;
+		Word2_ = p1.Word2_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class CrosswordUnlockInfo : IMessage<CrosswordUnlockInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CrosswordUnlockInfo);
+		return Equals(p1 as CrosswordUnlockInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CrosswordUnlockInfo _1)
+	public bool Equals(CrosswordUnlockInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (AchieveId != _1.AchieveId)
+		if (AchieveId != p1.AchieveId)
 		{
 			return false;
 		}
-		if (Word1 != _1.Word1)
+		if (Word1 != p1.Word1)
 		{
 			return false;
 		}
-		if (Word2 != _1.Word2)
+		if (Word2 != p1.Word2)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class CrosswordUnlockInfo : IMessage<CrosswordUnlockInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (AchieveId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(AchieveId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(AchieveId);
 		}
 		if (Word1 != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Word1);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Word1);
 		}
 		if (Word2 != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Word2);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Word2);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class CrosswordUnlockInfo : IMessage<CrosswordUnlockInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CrosswordUnlockInfo _1)
+	public void MergeFrom(CrosswordUnlockInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.AchieveId != 0)
+			if (p1.AchieveId != 0)
 			{
-				AchieveId = _1.AchieveId;
+				AchieveId = p1.AchieveId;
 			}
-			if (_1.Word1 != 0)
+			if (p1.Word1 != 0)
 			{
-				Word1 = _1.Word1;
+				Word1 = p1.Word1;
 			}
-			if (_1.Word2 != 0)
+			if (p1.Word2 != 0)
 			{
-				Word2 = _1.Word2;
+				Word2 = p1.Word2;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				AchieveId = _1.ReadInt32();
+				AchieveId = p1.ReadInt32();
 				break;
 			case 16u:
-				Word1 = _1.ReadInt32();
+				Word1 = p1.ReadInt32();
 				break;
 			case 24u:
-				Word2 = _1.ReadInt32();
+				Word2 = p1.ReadInt32();
 				break;
 			}
 		}

@@ -6,10 +6,10 @@ public class FarmBatchPlantNetTask : NetWorkTaskBase
 
 	public int m_seedId;
 
-	public FarmBatchPlantNetTask(int _1, int _1)
+	public FarmBatchPlantNetTask(int p1, int p2)
 	{
-		m_buildingId = _1;
-		m_seedId = _1;
+		m_buildingId = p1;
+		m_seedId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -30,9 +30,9 @@ public class FarmBatchPlantNetTask : NetWorkTaskBase
 		return m_playerContext.SendHomePlantBatchSeedReq(m_buildingId, m_seedId);
 	}
 
-	private void OnBatchPlantComplete(int _1)
+	private void OnBatchPlantComplete(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

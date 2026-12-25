@@ -10,54 +10,54 @@ namespace BlackJack.ProjectU.UI;
 
 public static class SBVBeastHelper
 {
-	public static SBSectHuanShouPrefabInstance GetPlayerHuanShouPrefabInstance(int _1)
+	public static SBSectHuanShouPrefabInstance GetPlayerHuanShouPrefabInstance(int p1)
 	{
-		Debug.Log("GetPlayerHuanShouPrefabInstance index" + _1);
-		List<SBSectHuanShouPrefabInstance> list = GameStaticVar.gamePlayer._0024Ude();
-		if (_1 < 0 || _1 >= list.Count)
+		Debug.Log("GetPlayerHuanShouPrefabInstance index" + p1);
+		List<SBSectHuanShouPrefabInstance> list = GameStaticVar.gamePlayer._0024dEe();
+		if (p1 < 0 || p1 >= list.Count)
 		{
 			return null;
 		}
-		return list.get_Item(_1);
+		return list.get_Item(p1);
 	}
 
-	public static string HuanShouAttackRangeStr(this SBSectHuanShouPrefabInstance _1)
+	public static string HuanShouAttackRangeStr(this SBSectHuanShouPrefabInstance p1)
 	{
-		return SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(_1._0024ume()).SkillSelectRange;
+		return SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(p1._0024jNe()).SkillSelectRange;
 	}
 
-	public static string HuanShouAttackRangeValue(this SBSectHuanShouPrefabInstance _1)
+	public static string HuanShouAttackRangeValue(this SBSectHuanShouPrefabInstance p1)
 	{
-		return SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(_1._0024ume()).SkillSelectRange;
+		return SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(p1._0024jNe()).SkillSelectRange;
 	}
 
-	public static string HuanShouMoveRange(this SBSectHuanShouPrefabInstance _1)
+	public static string HuanShouMoveRange(this SBSectHuanShouPrefabInstance p1)
 	{
-		return ((float)(int)(long)_1._0024Tme() / 1000f).ToString(CultureInfo.CurrentCulture);
+		return ((float)(int)(long)p1._0024INe() / 1000f).ToString(CultureInfo.CurrentCulture);
 	}
 
 	public static bool PlayerHasHuanShouPrefab()
 	{
-		return GameStaticVar.gamePlayer._0024mAD() >= 0;
+		return GameStaticVar.gamePlayer._0024oBD() >= 0;
 	}
 
-	public static void ChangeBeastInFormation(int _1, Action<bool> _1)
+	public static void ChangeBeastInFormation(int p1, Action<bool> p2)
 	{
-		new SBSectHuanShouSaveFormationPrefabNetTask(_1).Send((SBSectHuanShouSaveFormationPrefabNetTask sBSectHuanShouSaveFormationPrefabNetTask) =>
+		new SBSectHuanShouSaveFormationPrefabNetTask(p1).Send((SBSectHuanShouSaveFormationPrefabNetTask sBSectHuanShouSaveFormationPrefabNetTask) =>
 		{
 			if (sBSectHuanShouSaveFormationPrefabNetTask.Result != 0)
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(obj: false);
+					p2(obj: false);
 				}
 			}
 			else
 			{
-				bool obj = GameStaticVar.playerContext.SetHuanShouItemInFormation(BattleStaticVar.hostTeamControllerId, _1, out var _);
-				if (_1 != null)
+				bool obj = GameStaticVar.playerContext.SetHuanShouItemInFormation(BattleStaticVar.hostTeamControllerId, p1, out var _);
+				if (p2 != null)
 				{
-					_1(obj);
+					p2(obj);
 				}
 			}
 		});

@@ -54,12 +54,12 @@ public sealed class ProGuildBattleStageRecordInfo : IMessage<ProGuildBattleStage
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleStageRecordInfo(ProGuildBattleStageRecordInfo _1)
+	public ProGuildBattleStageRecordInfo(ProGuildBattleStageRecordInfo p1)
 		: this()
 	{
-		Stage_ = _1.Stage_;
-		GuildInfos_ = _1.GuildInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Stage_ = p1.Stage_;
+		GuildInfos_ = p1.GuildInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProGuildBattleStageRecordInfo : IMessage<ProGuildBattleStage
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleStageRecordInfo);
+		return Equals(p1 as ProGuildBattleStageRecordInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleStageRecordInfo _1)
+	public bool Equals(ProGuildBattleStageRecordInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Stage != _1.Stage)
+		if (Stage != p1.Stage)
 		{
 			return false;
 		}
-		if (!GuildInfos_.Equals(_1.GuildInfos_))
+		if (!GuildInfos_.Equals(p1.GuildInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProGuildBattleStageRecordInfo : IMessage<ProGuildBattleStage
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Stage != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Stage);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Stage);
 		}
-		GuildInfos_.WriteTo(_1, _repeated_GuildInfos_codec);
+		GuildInfos_.WriteTo(p1, _repeated_GuildInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProGuildBattleStageRecordInfo : IMessage<ProGuildBattleStage
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleStageRecordInfo _1)
+	public void MergeFrom(ProGuildBattleStageRecordInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Stage != 0)
+			if (p1.Stage != 0)
 			{
-				Stage = _1.Stage;
+				Stage = p1.Stage;
 			}
-			GuildInfos_.Add(_1.GuildInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			GuildInfos_.Add(p1.GuildInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Stage = _1.ReadInt32();
+				Stage = p1.ReadInt32();
 				break;
 			case 18u:
-				GuildInfos_.AddEntriesFrom(_1, _repeated_GuildInfos_codec);
+				GuildInfos_.AddEntriesFrom(p1, _repeated_GuildInfos_codec);
 				break;
 			}
 		}

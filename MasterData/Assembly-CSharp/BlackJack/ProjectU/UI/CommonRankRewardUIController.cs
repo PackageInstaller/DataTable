@@ -30,24 +30,24 @@ public class CommonRankRewardUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<CommonRankRewardItemUIController>(m_itemObj);
 		m_itemPool.Setup(m_itemObj, m_itemRoot.gameObject);
-		m_itemObj.SetActiveSafely(_1: false);
+		m_itemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
 		m_itemPool.Deactive();
 		foreach (ConfigDataRankingListRewardInfo value in ConfigDataLoader.Instance.GetAllConfigDataRankingListRewardInfo().Values)
 		{
-			if (value.GroupID == _1)
+			if (value.GroupID == p1)
 			{
-				bool _2 = false;
-				CommonRankRewardItemUIController commonRankRewardItemUIController = m_itemPool.Allocate(out _2);
-				if (_2)
+				bool p2 = false;
+				CommonRankRewardItemUIController commonRankRewardItemUIController = m_itemPool.Allocate(out p2);
+				if (p2)
 				{
 					commonRankRewardItemUIController.Init();
 				}

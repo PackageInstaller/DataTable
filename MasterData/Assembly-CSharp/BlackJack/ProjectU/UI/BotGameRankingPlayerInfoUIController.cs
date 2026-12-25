@@ -67,32 +67,32 @@ public class BotGameRankingPlayerInfoUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateItem(RankingListPlayerInfo _1, int _1, BotGameDisplayInfo _1)
+	public void UpdateItem(RankingListPlayerInfo p1, int p2, BotGameDisplayInfo p3)
 	{
-		m_playerInfo = _1;
-		m_nameText.SetTextSafely(_1.UserSummary.Name);
-		UIUtility.SetPlayerHead(_1.UserSummary, m_charImage, m_rarityImage, m_headFrameDummy, _1: false);
-		UIUtility.SetPlayerNameplate(m_nameTagDunmmy, _1.UserSummary.EquipTitleId);
-		m_levelText.SetTextSafely(_1.UserSummary.Level);
-		m_maxDmgText.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(_1.Score));
+		m_playerInfo = p1;
+		m_nameText.SetTextSafely(p1.UserSummary.Name);
+		UIUtility.SetPlayerHead(p1.UserSummary, m_charImage, m_rarityImage, m_headFrameDummy, p5: false);
+		UIUtility.SetPlayerNameplate(m_nameTagDunmmy, p1.UserSummary.EquipTitleId);
+		m_levelText.SetTextSafely(p1.UserSummary.Level);
+		m_maxDmgText.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(p1.Score));
 		UpdateRank(ItemIndex);
-		if (_1 > 0)
+		if (p2 > 0)
 		{
-			m_force.SetActiveSafely(_1: true);
-			m_forceNum.SetTextSafely(_1);
+			m_force.SetActiveSafely(p2: true);
+			m_forceNum.SetTextSafely(p2);
 		}
 		else
 		{
-			m_force.SetActiveSafely(_1: false);
+			m_force.SetActiveSafely(p2: false);
 		}
 		List<int> list = new List<int>();
-		list.AddRange(_1.MissionTitles);
+		list.AddRange(p3.MissionTitles);
 		if (list.Count > 0)
 		{
-			list.Sort((int num, int num2) =>
+			list.Sort((int p4, int p5) =>
 			{
-				ConfigDataBotGameMissionInfo configDataBotGameMissionInfo2 = ConfigDataLoader.Instance.GetConfigDataBotGameMissionInfo(num);
-				return ConfigDataLoader.Instance.GetConfigDataBotGameMissionInfo(num2).TitleWeight - configDataBotGameMissionInfo2.TitleWeight;
+				ConfigDataBotGameMissionInfo configDataBotGameMissionInfo2 = ConfigDataLoader.Instance.GetConfigDataBotGameMissionInfo(p4);
+				return ConfigDataLoader.Instance.GetConfigDataBotGameMissionInfo(p5).TitleWeight - configDataBotGameMissionInfo2.TitleWeight;
 			});
 			ConfigDataBotGameMissionInfo configDataBotGameMissionInfo = ConfigDataLoader.Instance.GetConfigDataBotGameMissionInfo(list.GetValueSafely(0, 0));
 			m_missionImage.SetActiveSafely(configDataBotGameMissionInfo != null);
@@ -103,21 +103,21 @@ public class BotGameRankingPlayerInfoUIController : UIControllerBase
 		}
 		else
 		{
-			m_missionImage.SetActiveSafely(_1: false);
+			m_missionImage.SetActiveSafely(p2: false);
 		}
 	}
 
 	public virtual void Init()
 	{
-		m_scrollCtrl.Init(this, _1: false);
+		m_scrollCtrl.Init(this, p2: false);
 		m_playerButton.onClick.RemoveListener(OnPlayerCharClickCb);
 		m_playerButton.onClick.AddListener(OnPlayerCharClickCb);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollCtrl = m_scrollCtrl;
-		scrollCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollCtrl.EventOnUIItemNeedFill, _1);
+		scrollCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollCtrl.EventOnUIItemNeedFill, p1);
 	}
 
 	protected void OnPlayerCharClickCb()
@@ -128,9 +128,9 @@ public class BotGameRankingPlayerInfoUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateRank(int _1)
+	private void UpdateRank(int p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 0:
 			m_rankState.SetToUIStateExtra("one");
@@ -142,19 +142,19 @@ public class BotGameRankingPlayerInfoUIController : UIControllerBase
 			m_rankState.SetToUIStateExtra("three");
 			return;
 		}
-		if (_1 < 0 || _1 == int.MaxValue)
+		if (p1 < 0 || p1 == int.MaxValue)
 		{
 			m_rankState.SetToUIStateExtra("selfnothing");
 			return;
 		}
 		m_rankState.SetToUIStateExtra("Num");
-		if (_1 + 1 <= 10)
+		if (p1 + 1 <= 10)
 		{
-			m_rankNumText.SetTextSafely(UIUtility.GetOneToTenNumText(_1 + 1));
+			m_rankNumText.SetTextSafely(UIUtility.GetOneToTenNumText(p1 + 1));
 		}
 		else
 		{
-			m_rankNumText.SetTextSafely(_1 + 1);
+			m_rankNumText.SetTextSafely(p1 + 1);
 		}
 	}
 }

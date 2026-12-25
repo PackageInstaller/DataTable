@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""《天地劫：幽城再临》立绘（HeroPainting）分件拼接与数据表命名还原模块。"""
 from __future__ import annotations
 
 import functools
@@ -29,11 +26,9 @@ from KalpaDownload import sync_bundles
 from KalpaMasterData import get_textasset_bytes
 
 
-# ---------------------------------------------------------------------------
 # 立绘模式
-#
-# 真机逻辑（热更 DLL BlackJack.ProjectU.UI.DestinyUIHeroImgItem.ShowChr /
-# ShareCardTenHeroShowItem.Show / GDTribulationSpListItemUIController.UpdateChar）：
+# BlackJack.ProjectU.UI.DestinyUIHeroImgItem.ShowChr /
+# ShareCardTenHeroShowItem.Show / GDTribulationSpListItemUIController.UpdateChar：
 #     cfg.GetCharacterShowInfo().HeroPainting
 #         -> AssetUtility.GetAsset<GameObject>(prefab) -> Instantiate(prefab)
 # 也就是直接实例化 ConfigDataCharacterShowInfo.HeroPainting 指向的 prefab。
@@ -48,7 +43,6 @@ from KalpaMasterData import get_textasset_bytes
 #   2. 以主图为基准，对紧邻四边的分件识别 Tight Sprite 透明边距并执行鲁棒像素
 #      连续性微调（闭合缝隙、按需校正 2% 内微拉伸及切向偏移），无接缝实像素的
 #      独立悬浮件则保持 prefab 原位不动。
-# ---------------------------------------------------------------------------
 
 GAME_TITLE = "天地劫"
 PAINTING_DIR = os.path.join(ROOT_DIR, "Painting")

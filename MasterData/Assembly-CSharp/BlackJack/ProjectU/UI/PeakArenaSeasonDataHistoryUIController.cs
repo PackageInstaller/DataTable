@@ -38,11 +38,11 @@ public class PeakArenaSeasonDataHistoryUIController : UIControllerBase
 
 	public void ShowUI()
 	{
-		int currentSeasonId = GameStaticVar.gamePlayer._0024OZD();
-		List<PeakArenaPlayerSeasonInfo> list = (from peakArenaPlayerSeasonInfo in GameStaticVar.gamePlayer._0024GXD()
-			where peakArenaPlayerSeasonInfo.SeasonId != currentSeasonId
-			orderby peakArenaPlayerSeasonInfo.SeasonId descending
-			select peakArenaPlayerSeasonInfo).ToList();
+		int currentSeasonId = GameStaticVar.gamePlayer._0024QAe();
+		List<PeakArenaPlayerSeasonInfo> list = (from p1 in GameStaticVar.gamePlayer._0024IYD()
+			where p1.SeasonId != currentSeasonId
+			orderby p1.SeasonId descending
+			select p1).ToList();
 		m_historyItemPool.Deactive();
 		foreach (PeakArenaPlayerSeasonInfo item in list)
 		{
@@ -52,14 +52,14 @@ public class PeakArenaSeasonDataHistoryUIController : UIControllerBase
 		}
 	}
 
-	private void OnViewBtnClick(int _1)
+	private void OnViewBtnClick(int p1)
 	{
 		if (m_historyDetailCtrl == null)
 		{
 			m_historyDetailCtrl = m_historyDetailRootGo.AddPrefabController<PeakArenaSeasonDataOverviewUIController>();
 			m_historyDetailCtrl.ActionOnCloseBtnClick = OnHistoryDetailBgBtnClick;
 		}
-		m_historyDetailCtrl.ShowUI(_1);
+		m_historyDetailCtrl.ShowUI(p1);
 		m_historyDetailState.SetToUIStateExtra("Show");
 	}
 

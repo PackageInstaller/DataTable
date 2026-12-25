@@ -2,30 +2,30 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class StorySummaryDataContainerBase : IStorySummaryDataContainerBase
 {
-	private StorySummaryDataSectionBase _0024QSb;
+	private StorySummaryDataSectionBase _0024ntb;
 
-	public virtual void _0024IfD(StorySummaryDataSectionBase _1)
+	public virtual void _0024KgD(StorySummaryDataSectionBase p1)
 	{
-		_0024QSb = _1;
+		_0024ntb = p1;
 	}
 
-	public int _0024SiE(int _1)
+	public int _0024jJE(int p1)
 	{
 		int value = 0;
-		if (!_0024QSb.m_cataLogRewards.TryGetValue(_1, out value))
+		if (!_0024ntb.m_cataLogRewards.TryGetValue(p1, out value))
 		{
 			return 0;
 		}
 		return value;
 	}
 
-	public void _0024tiE(int _1, int _1)
+	public void _0024JJE(int p1, int p2)
 	{
-		int num = _0024SiE(_1);
-		if (_1 > num)
+		int num = _0024jJE(p1);
+		if (p2 > num)
 		{
-			_0024QSb.m_cataLogRewards.set_Item(_1, _1);
-			_0024QSb._0024uGd();
+			_0024ntb.m_cataLogRewards.set_Item(p1, p2);
+			_0024ntb._0024wHd();
 		}
 	}
 }

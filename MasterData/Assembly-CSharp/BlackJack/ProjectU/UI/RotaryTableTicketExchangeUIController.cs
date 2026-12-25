@@ -51,16 +51,16 @@ public class RotaryTableTicketExchangeUIController : UIControllerBase
 		m_itemDataList.Clear();
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(bool _1 = true)
+	public void RefreshView(bool p1 = true)
 	{
 		UpdateItemDataList();
-		RefreshItemUIList(_1);
+		RefreshItemUIList(p1);
 	}
 
 	private void UpdateItemDataList()
@@ -73,12 +73,12 @@ public class RotaryTableTicketExchangeUIController : UIControllerBase
 		}
 	}
 
-	private int ItemSortor(ExchangeStoreItem _1, ExchangeStoreItem _1)
+	private int ItemSortor(ExchangeStoreItem p1, ExchangeStoreItem p2)
 	{
-		return _1._0024hhb() - _1._0024hhb();
+		return p1._0024nHb() - p2._0024nHb();
 	}
 
-	private void RefreshItemUIList(bool _1 = true)
+	private void RefreshItemUIList(bool p1 = true)
 	{
 		int num = m_itemDataList.Count - m_contentTrans.childCount;
 		for (int i = 0; i < num; i++)
@@ -109,62 +109,62 @@ public class RotaryTableTicketExchangeUIController : UIControllerBase
 				m_itemUIList.get_Item(k).UpdateView(m_itemDataList.get_Item(k), hasExchangeTicketNum);
 			}
 		}
-		if (_1)
+		if (p1)
 		{
 			m_scrollView.verticalNormalizedPosition = 1f;
 		}
 	}
 
-	private void OnExchange(ExchangeStoreItem _1)
+	private void OnExchange(ExchangeStoreItem p1)
 	{
-		if (_1 == null || _1._0024Hhb() == null)
+		if (p1 == null || p1._0024NHb() == null)
 		{
 			return;
 		}
-		Debug.Log("兑换" + _1._0024hhb());
-		ExchangeItemBuyUITask.StartTask(_1, GetCanBuyMaxCount(_1), (int num) =>
+		Debug.Log("兑换" + p1._0024nHb());
+		ExchangeItemBuyUITask.StartTask(p1, GetCanBuyMaxCount(p1), (int p2) =>
 		{
-			if (!CanExchangeStoreItem(_1, num))
+			if (!CanExchangeStoreItem(p1, p2))
 			{
 				return false;
 			}
-			SendExchangeMsg(_1._0024hhb(), num);
+			SendExchangeMsg(p1._0024nHb(), p2);
 			return true;
 		});
 	}
 
-	private bool CanExchangeStoreItem(ExchangeStoreItem _1, int _1)
+	private bool CanExchangeStoreItem(ExchangeStoreItem p1, int p2)
 	{
-		int _2 = 0;
-		bool flag = GameStaticVar.gamePlayer._0024SsD(m_storeId, _1._0024hhb(), _1, out _1, out _2);
-		if (_1 != null && _1._0024ohb() == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel)
+		int p3 = 0;
+		bool flag = GameStaticVar.gamePlayer._0024UtD(m_storeId, p1._0024nHb(), p2, out p1, out p3);
+		if (p1 != null && p1._0024uHb() == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PrestigeLevelNoReach);
 		}
-		else if (_1 != null && _1._0024ohb() == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent)
+		else if (p1 != null && p1._0024uHb() == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_WayPointLock);
 		}
 		else if (!flag)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p3);
 		}
 		return flag;
 	}
 
-	private int GetCanBuyMaxCount(ExchangeStoreItem _1)
+	private int GetCanBuyMaxCount(ExchangeStoreItem p1)
 	{
-		if (_1 == null || _1._0024Hhb() == null)
+		if (p1 == null || p1._0024NHb() == null)
 		{
 			return 0;
 		}
-		RepeatedField<ItemInfo> needItems = _1._0024Hhb().NeedItems;
+		RepeatedField<ItemInfo> needItems = p1._0024NHb().NeedItems;
 		if (needItems == null || needItems.Count == 0)
 		{
 			return 0;
 		}
-		int a = ((_1._0024Jhb() > 0) ? _1._0024Jhb() : int.MaxValue);
-		a = Mathf.Min(a, _1._0024khb());
+		int a = ((p1._0024PHb() > 0) ? p1._0024PHb() : int.MaxValue);
+		a = Mathf.Min(a, p1._0024qHb());
 		for (int i = 0; i < needItems.Count; i++)
 		{
 			if (needItems.get_Item(i).Count > 0)
@@ -179,9 +179,9 @@ public class RotaryTableTicketExchangeUIController : UIControllerBase
 		return a;
 	}
 
-	private void SendExchangeMsg(int _1, int _1)
+	private void SendExchangeMsg(int p1, int p2)
 	{
-		ActivityItemExchangeNetTask activityItemExchangeNetTask = new ActivityItemExchangeNetTask(m_storeId, _1, _1);
+		ActivityItemExchangeNetTask activityItemExchangeNetTask = new ActivityItemExchangeNetTask(m_storeId, p1, p2);
 		activityItemExchangeNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is ActivityItemExchangeNetTask { IsNetworkError: false } activityItemExchangeNetTask2)
@@ -189,7 +189,7 @@ public class RotaryTableTicketExchangeUIController : UIControllerBase
 				if (activityItemExchangeNetTask2.Result == 0)
 				{
 					ShowRewardUITask.StartUITask(activityItemExchangeNetTask2.m_bagItems);
-					RefreshView(_1: false);
+					RefreshView(p1: false);
 					if (EventOnCurrencyChange != null)
 					{
 						EventOnCurrencyChange();

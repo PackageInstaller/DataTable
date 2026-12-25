@@ -21,7 +21,7 @@ public class FlopGameDialogueAction : FlopGameAction
 		}
 		else if (ConfigDataLoader.Instance.GetConfigDataDialogueInfo(configDataTearlessGateEventInfo.Param1) != null)
 		{
-			DialogUITask.StartDialogUITask(configDataTearlessGateEventInfo.Param1, DialogCallType.Normal, DialogueEnd, true);
+			DialogUITask.StartDialogUITask(configDataTearlessGateEventInfo.Param1, DialogCallType.Normal, DialogueEnd, p4: true);
 		}
 		else
 		{
@@ -29,7 +29,7 @@ public class FlopGameDialogueAction : FlopGameAction
 		}
 	}
 
-	private void DialogueEnd(int _1)
+	private void DialogueEnd(int p1)
 	{
 		End();
 	}

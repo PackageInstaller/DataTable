@@ -8,7 +8,7 @@ namespace BlackJack.ProjectU.UI;
 public class FishGetScoreInfoNetwork : NetWorkTaskBase
 {
 	public FishGetScoreInfoNetwork()
-		: base(10f, true, false)
+		: base(10f, p2: true, p3: false)
 	{
 	}
 
@@ -40,9 +40,9 @@ public class FishGetScoreInfoNetwork : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnFishGetScoreInfoAck(int _1, List<FishScoreInfo> _1)
+	private void OnFishGetScoreInfoAck(int p1, List<FishScoreInfo> p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

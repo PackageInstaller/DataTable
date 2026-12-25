@@ -45,15 +45,15 @@ public class SummonGiftItem : UIControllerBase
 		m_summonGiftBtn.AddClickListener(OnSummonGiftBtnClick);
 	}
 
-	public void UpdateSummonGiftState(int _1)
+	public void UpdateSummonGiftState(int p1)
 	{
-		List<SummonDropItem> summonDropRewards = SummonGiftUITask.GetSummonDropRewards(_1);
+		List<SummonDropItem> summonDropRewards = SummonGiftUITask.GetSummonDropRewards(p1);
 		if (summonDropRewards == null || summonDropRewards.Count == 0)
 		{
-			m_summonGiftBtn.SetActiveSafely(_1: false);
+			m_summonGiftBtn.SetActiveSafely(p2: false);
 			return;
 		}
-		m_summonGiftBtn.SetActiveSafely(_1: true);
+		m_summonGiftBtn.SetActiveSafely(p2: true);
 		SummonDropItem summonDropItem = summonDropRewards.FirstOrDefault((SummonDropItem summonDropItem2) => !summonDropItem2.Achieved);
 		if (summonDropItem.bagItem == null)
 		{
@@ -68,8 +68,8 @@ public class SummonGiftItem : UIControllerBase
 		m_giftIcon.SetSpriteSafely(sprite);
 		m_giftCount.SetTextSafely(summonDropItem.bagItem.m_count);
 		string format = StringTableId.StringTableId_SummonGiftDrawTimes.GetString();
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(_1);
-		int num = Math.Max(0, summonDropItem.TargetDrawTimes - SelectCardUIUtil.GetAllSelectedCountWithShare(_1));
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024cyD(p1);
+		int num = Math.Max(0, summonDropItem.TargetDrawTimes - SelectCardUIUtil.GetAllSelectedCountWithShare(p1));
 		m_timesText.SetTextSafely(string.Format(format, num));
 		m_locationStateCtrl.SetToUIStateExtra((cardPoolInfo.Config.PoolUpType == CardPoolUpType.CardPoolUpType_GuaranteeSP) ? "Collection" : "Normal");
 		m_normalTipText.SetActiveSafely(cardPoolInfo.Config.PresentShareGroupId == 0);
@@ -88,13 +88,13 @@ public class SummonGiftItem : UIControllerBase
 		}
 	}
 
-	public void FillInfo(SummonDropItem _1)
+	public void FillInfo(SummonDropItem p1)
 	{
-		m_summonGiftState.SetToUIStateExtra(_1.Achieved ? "Selected" : "Normal");
-		Sprite sprite = AssetUtility.GetSprite(_1.bagItem.ItemConfig.ItemIcon);
+		m_summonGiftState.SetToUIStateExtra(p1.Achieved ? "Selected" : "Normal");
+		Sprite sprite = AssetUtility.GetSprite(p1.bagItem.ItemConfig.ItemIcon);
 		m_giftIcon.SetSpriteSafely(sprite);
-		m_giftCount.SetTextSafely(_1.bagItem.m_count);
-		m_timesText.SetTextSafely(_1.TargetDrawTimes);
+		m_giftCount.SetTextSafely(p1.bagItem.m_count);
+		m_timesText.SetTextSafely(p1.TargetDrawTimes);
 	}
 
 	private void OnSummonGiftBtnClick()

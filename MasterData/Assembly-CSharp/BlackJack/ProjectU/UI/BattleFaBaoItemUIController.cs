@@ -53,18 +53,18 @@ public class BattleFaBaoItemUIController : UIControllerBase
 		EventOnClickCallBack = null;
 	}
 
-	public void UpdateInfo(IFaBaoActor _1, Action<IFaBaoActor> _1)
+	public void UpdateInfo(IFaBaoActor p1, Action<IFaBaoActor> p2)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		FaBaoActor = _1;
-		EventOnClickCallBack = _1;
-		ConfigDataFaBaoInfo configDataFaBaoInfo = FaBaoActor._0024Dpd();
+		gameObject.SetActiveSafely(p2: true);
+		FaBaoActor = p1;
+		EventOnClickCallBack = p2;
+		ConfigDataFaBaoInfo configDataFaBaoInfo = FaBaoActor._0024Fqd();
 		if (configDataFaBaoInfo != null)
 		{
-			int num = FaBaoActor._0024sNC();
-			ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(num);
-			m_levelText.text = ((configDataNumberInfo != null) ? configDataNumberInfo.Complex : num.ToString());
-			m_nameText.text = ConfigDataUtils._0024MGb(configDataFaBaoInfo.NameStrKey);
+			int p3 = FaBaoActor._0024QOC();
+			ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(p3);
+			m_levelText.text = ((configDataNumberInfo != null) ? configDataNumberInfo.Complex : p3.ToString());
+			m_nameText.text = ConfigDataUtils._0024Shb(configDataFaBaoInfo.NameStrKey);
 			if (configDataFaBaoInfo.ActorSign == ActorSign.ActorSign_None || configDataFaBaoInfo.ActorSign == ActorSign.ActorSign_Unknow)
 			{
 				m_signImage.enabled = false;
@@ -83,17 +83,17 @@ public class BattleFaBaoItemUIController : UIControllerBase
 				}
 			}
 			m_iconImage.sprite = AssetUtility.GetSprite(configDataFaBaoInfo.BattleIcon);
-			_1._0024uNC(out var _2, out var _3);
-			if (_2 != null)
+			p1._0024SOC(out var p4, out var p5);
+			if (p4 != null)
 			{
-				m_skillIconImage.sprite = AssetUtility.GetSprite(_2.Icon);
+				m_skillIconImage.sprite = AssetUtility.GetSprite(p4.Icon);
 			}
-			if (_3 != null)
+			if (p5 != null)
 			{
-				m_powerPointValueText.text = _3.SkillEnergyCost.ToString();
+				m_powerPointValueText.text = p5.SkillEnergyCost.ToString();
 			}
 		}
-		UpdateSelectState(_1: false);
+		UpdateSelectState(p1: false);
 		UpdateEquipState(BattleFaBaoHelper.GetFaBaoEquipSlotId(FaBaoActor));
 	}
 
@@ -101,20 +101,20 @@ public class BattleFaBaoItemUIController : UIControllerBase
 	{
 		FaBaoActor = null;
 		EventOnClickCallBack = null;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateSelectState(bool _1)
+	public void UpdateSelectState(bool p1)
 	{
 		if (FaBaoActor != null)
 		{
-			m_mainUIState.SetToUIStateExtra(_1 ? "Selected" : "Unselected", true, false);
+			m_mainUIState.SetToUIStateExtra(p1 ? "Selected" : "Unselected", p2: true, p3: false);
 		}
 	}
 
-	private void UpdateEquipState(int _1)
+	private void UpdateEquipState(int p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 1:
 			m_equipUIState.SetToUIStateExtra("First");
@@ -126,17 +126,17 @@ public class BattleFaBaoItemUIController : UIControllerBase
 			m_equipUIState.SetToUIStateExtra("Third");
 			break;
 		default:
-			m_equipUIState.SetActiveSafely(_1: false);
+			m_equipUIState.SetActiveSafely(p2: false);
 			break;
 		}
 	}
 
-	private void OnClick(UIControllerBase _1)
+	private void OnClick(UIControllerBase p1)
 	{
 		if (EventOnClickCallBack != null)
 		{
 			EventOnClickCallBack(FaBaoActor);
-			UpdateSelectState(_1: true);
+			UpdateSelectState(p1: true);
 		}
 	}
 }

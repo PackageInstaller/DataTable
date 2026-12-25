@@ -9,10 +9,11 @@ using BlackJack.ProjectU.Common;
 using BlackJack.ProjectU.Other;
 using BlackJack.ProjectU.Scene;
 using BlackJack.ProjectU.Utility;
+using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BattlePerformUITask(string _1) : UITaskBase(_1)
+public class BattlePerformUITask(string p1) : UITaskBase(p1)
 {
 	private BattlePerformUIController m_mainCtrl;
 
@@ -88,6 +89,8 @@ public class BattlePerformUITask(string _1) : UITaskBase(_1)
 		}
 	};
 
+	public Transform ScreenEffectRoot => m_mainCtrl.ScreenEffectRoot;
+
 	public static bool HasInstance => Instance != null;
 
 	public static BattlePerformUITask Instance { get; private set; }
@@ -119,12 +122,12 @@ public class BattlePerformUITask(string _1) : UITaskBase(_1)
 		{
 			m_cutSceneSkipUICtrl.RegisterEvent(OnSkipButtonClicked);
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.Battle_ShowSkipCutSceneButton, OnShowSkipCutSceneButton);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Battle_HideSkipCutSceneButton, OnHideSkipCutSceneButton);
-		Singleton<EventManager>.Instance._0024QNb<bool>(EventID.CombatFlow_OnCombatBegin, EventOnCombatBegin);
-		Singleton<EventManager>.Instance._0024rNb<List<int>, bool>(EventID.CombatFlow_OnCombatEnd, EventOnCombatEnd);
-		Singleton<EventManager>.Instance._0024QNb<EBattleStateType>(EventID.BattleStateTypeChange, EventOnBattleStateTypeChange);
-		Singleton<EventManager>.Instance._0024QNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnded);
+		Singleton<EventManager>.Instance._0024wob(EventID.Battle_ShowSkipCutSceneButton, OnShowSkipCutSceneButton);
+		Singleton<EventManager>.Instance._0024wob(EventID.Battle_HideSkipCutSceneButton, OnHideSkipCutSceneButton);
+		Singleton<EventManager>.Instance._0024Wob<bool>(EventID.CombatFlow_OnCombatBegin, EventOnCombatBegin);
+		Singleton<EventManager>.Instance._0024xob<List<int>, bool>(EventID.CombatFlow_OnCombatEnd, EventOnCombatEnd);
+		Singleton<EventManager>.Instance._0024Wob<EBattleStateType>(EventID.BattleStateTypeChange, EventOnBattleStateTypeChange);
+		Singleton<EventManager>.Instance._0024Wob<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnded);
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
@@ -156,12 +159,12 @@ public class BattlePerformUITask(string _1) : UITaskBase(_1)
 		{
 			m_cutSceneSkipUICtrl.UnRegisterEvent();
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.Battle_ShowSkipCutSceneButton, OnShowSkipCutSceneButton);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Battle_HideSkipCutSceneButton, OnHideSkipCutSceneButton);
-		Singleton<EventManager>.Instance._0024tNb<bool>(EventID.CombatFlow_OnCombatBegin, EventOnCombatBegin);
-		Singleton<EventManager>.Instance._0024TNb<List<int>, bool>(EventID.CombatFlow_OnCombatEnd, EventOnCombatEnd);
-		Singleton<EventManager>.Instance._0024tNb<EBattleStateType>(EventID.BattleStateTypeChange, EventOnBattleStateTypeChange);
-		Singleton<EventManager>.Instance._0024tNb<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnded);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Battle_ShowSkipCutSceneButton, OnShowSkipCutSceneButton);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Battle_HideSkipCutSceneButton, OnHideSkipCutSceneButton);
+		Singleton<EventManager>.Instance._0024zob<bool>(EventID.CombatFlow_OnCombatBegin, EventOnCombatBegin);
+		Singleton<EventManager>.Instance._0024Zob<List<int>, bool>(EventID.CombatFlow_OnCombatEnd, EventOnCombatEnd);
+		Singleton<EventManager>.Instance._0024zob<EBattleStateType>(EventID.BattleStateTypeChange, EventOnBattleStateTypeChange);
+		Singleton<EventManager>.Instance._0024zob<BattleResultDataCollection>(EventID.BattleMessage_BattleEnded, EventOnBattleEnded);
 	}
 
 	protected override void UpdateView()
@@ -170,73 +173,73 @@ public class BattlePerformUITask(string _1) : UITaskBase(_1)
 
 	public static void StopUITask()
 	{
-		AudioPlayUtility.SetMuteState(false, false, false, false);
+		AudioPlayUtility.SetMuteState(p1: false, p2: false, p3: false, p4: false);
 		UIManager.Instance.StopUITask(typeof(BattlePerformUITask).Name);
 		Instance = null;
 	}
 
-	public static void StartUITask(Action<bool> _1)
+	public static void StartUITask(Action<bool> p1)
 	{
-		Instance = UIManager.Instance.StartUITask(new UIIntent(typeof(BattlePerformUITask).Name), _1: false, _1: false, null, _1) as BattlePerformUITask;
+		Instance = UIManager.Instance.StartUITask(new UIIntent(typeof(BattlePerformUITask).Name), p2: false, p3: false, null, p1) as BattlePerformUITask;
 	}
 
-	public void ShowOrHideActorSignState(bool _1, BattleActorInfo _1 = null, List<BattleGridInfo4Select> _1 = null, int _1 = -1)
+	public void ShowOrHideActorSignState(bool p1, BattleActorInfo p2 = null, List<BattleGridInfo4Select> p3 = null, int p4 = -1)
 	{
 		if ((bool)m_mainCtrl)
 		{
-			m_mainCtrl.ShowOrHideActorSignState(_1, _1, _1, _1);
+			m_mainCtrl.ShowOrHideActorSignState(p1, p2, p3, p4);
 		}
 	}
 
-	public void ShowOrHideSceneBloodWithBattleEvent(bool _1, List<int> _1 = null)
+	public void ShowOrHideSceneBloodWithBattleEvent(bool p1, List<int> p2 = null)
 	{
-		m_mainCtrl.ShowOrHideSceneBloodWithBattleEvent(_1, _1);
+		m_mainCtrl.ShowOrHideSceneBloodWithBattleEvent(p1, p2);
 	}
 
-	public void ShowAnnounce(int _1, EAnnounceType _1, int _1, int _1, Action _1 = null)
+	public void ShowAnnounce(int p1, EAnnounceType p2, int p3, int p4, Action p5 = null)
 	{
-		m_mainCtrl.ShowAnnounce(_1, _1, _1, _1, _1);
+		m_mainCtrl.ShowAnnounce(p1, p2, p3, p4, p5);
 	}
 
-	public void ScreenFade(int _1, bool _1, bool _1 = true, Action _1 = null)
+	public void ScreenFade(int p1, bool p2, bool p3 = true, Action p4 = null)
 	{
-		if (_1)
+		if (p2)
 		{
 			if (m_screenBlackUILayer.State != SceneLayerBase.LayerState.InStack)
 			{
-				UIUtility.SetLayerProperty(m_screenBlackUILayer, (!_1) ? 1 : 200);
+				UIUtility.SetLayerProperty(m_screenBlackUILayer, (!p3) ? 1 : 200);
 				SceneManager.Instance.PushLayer(m_screenBlackUILayer);
 			}
-			m_screenFadeUICtrl.FadeIn(_1, _1);
-			AudioPlayUtility.SetMuteState(false, false, false, false);
+			m_screenFadeUICtrl.FadeIn(p1, p4);
+			AudioPlayUtility.SetMuteState(p1: false, p2: false, p3: false, p4: false);
 			return;
 		}
-		AudioPlayUtility.SetMuteState(false, false, false, false);
+		AudioPlayUtility.SetMuteState(p1: false, p2: false, p3: false, p4: false);
 		if (m_screenBlackUILayer.State == SceneLayerBase.LayerState.InStack)
 		{
-			m_screenFadeUICtrl.FadeOut(_1, () =>
+			m_screenFadeUICtrl.FadeOut(p1, () =>
 			{
-				if (_1 != null)
+				if (p4 != null)
 				{
-					_1();
+					p4();
 				}
 				SceneManager.Instance.PopLayer(m_screenBlackUILayer);
 			});
 		}
-		else if (_1 != null)
+		else if (p4 != null)
 		{
-			_1();
+			p4();
 		}
 	}
 
-	public void PullSkillScreen(int _1, EAnnounceType _1, int _1, ProcessType _1, Action _1 = null)
+	public void PullSkillScreen(int p1, EAnnounceType p2, int p3, ProcessType p4, Action p5 = null)
 	{
-		m_skillFullScreenAnnounceUICtrl.DisplaySkillPullScreen(_1, _1, _1, _1, _1);
+		m_skillFullScreenAnnounceUICtrl.DisplaySkillPullScreen(p1, p2, p3, p4, p5);
 	}
 
-	public void PlayScreenEffect(int _1, bool _1)
+	public void PlayScreenEffect(int p1, bool p2)
 	{
-		m_mainCtrl.PlayScreenEffect(_1, _1);
+		m_mainCtrl.PlayScreenEffect(p1, p2);
 	}
 
 	private void OnShowSkipCutSceneButton()
@@ -261,30 +264,30 @@ public class BattlePerformUITask(string _1) : UITaskBase(_1)
 		if (Singleton<BattleManager>.Instance.curBattleState is ProcessHandlerState processHandlerState)
 		{
 			processHandlerState.TryClearClip();
-			ProcessClip processClip = Singleton<ClassPoolManager>.Instance.Fetch<SkipCutSceneProcessClip>();
-			processHandlerState.StartProcessClip(processClip);
+			ProcessClip p = Singleton<ClassPoolManager>.Instance.Fetch<SkipCutSceneProcessClip>();
+			processHandlerState.StartProcessClip(p);
 		}
 	}
 
-	private void EventOnCombatBegin(bool _1)
+	private void EventOnCombatBegin(bool p1)
 	{
-		m_cutSceneSkipUICtrl.ShowOrHideSkipButton(_1: false);
-		m_mainCtrl.ShowOrHideScreenEffect(_1: false);
+		m_cutSceneSkipUICtrl.ShowOrHideSkipButton(p1: false);
+		m_mainCtrl.ShowOrHideScreenEffect(p1: false);
 	}
 
-	private void EventOnCombatEnd(List<int> _1, bool _1)
+	private void EventOnCombatEnd(List<int> p1, bool p2)
 	{
-		m_cutSceneSkipUICtrl.ShowOrHideSkipButton(_1: true);
-		m_mainCtrl.ShowOrHideScreenEffect(_1: true);
+		m_cutSceneSkipUICtrl.ShowOrHideSkipButton(p1: true);
+		m_mainCtrl.ShowOrHideScreenEffect(p1: true);
 	}
 
-	private void EventOnBattleStateTypeChange(EBattleStateType _1)
+	private void EventOnBattleStateTypeChange(EBattleStateType p1)
 	{
 		m_mainCtrl.PlayScreenEffect(0);
 		FreeInStackLayer();
 	}
 
-	private void EventOnBattleEnded(BattleResultDataCollection _1)
+	private void EventOnBattleEnded(BattleResultDataCollection p1)
 	{
 		FreeInStackLayer();
 		GuildFetterDetailUITask.StopUITask();

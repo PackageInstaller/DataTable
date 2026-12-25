@@ -59,11 +59,11 @@ public class GDTribulationBossChallengeRewardItemUIController : UIControllerBase
 		m_getButton.onClick.AddListener(OnGetButtonClick);
 	}
 
-	public void UpdateItem(int _1, int _1, int _1)
+	public void UpdateItem(int p1, int p2, int p3)
 	{
-		m_rewardId = _1;
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
-		ConfigDataGDTribulationCreditRewardInfo configDataGDTribulationCreditRewardInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationCreditRewardInfo(_1);
+		m_rewardId = p2;
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024zXd(p1);
+		ConfigDataGDTribulationCreditRewardInfo configDataGDTribulationCreditRewardInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationCreditRewardInfo(p2);
 		List<ItemInfo> list = new List<ItemInfo>();
 		UIUtility.AddItemInfoToListByDropGroup(configDataGDTribulationCreditRewardInfo.DropId, list);
 		m_scoreText.SetTextSafely(configDataGDTribulationCreditRewardInfo.StageCredit);
@@ -71,28 +71,28 @@ public class GDTribulationBossChallengeRewardItemUIController : UIControllerBase
 		{
 			if (i < list.Count)
 			{
-				m_rewardItemList.get_Item(i).SetActiveSafely(_1: true);
+				m_rewardItemList.get_Item(i).SetActiveSafely(p2: true);
 				m_rewardItemList.get_Item(i).SetItemInfo(list.get_Item(i));
 			}
 			else
 			{
-				m_rewardItemList.get_Item(i).SetActiveSafely(_1: false);
+				m_rewardItemList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
-		int _2 = 0;
-		bool flag = GameStaticVar.gamePlayer._0024HUD(_1, configDataGDTribulationCreditRewardInfo.StageIndex, out _2);
+		int p4 = 0;
+		bool flag = GameStaticVar.gamePlayer._0024JVD(p1, configDataGDTribulationCreditRewardInfo.StageIndex, out p4);
 		CommonUIStateController buttonStateCtrl = m_buttonStateCtrl;
-		string text;
+		string p5;
 		if (flag)
 		{
-			text = "Normal";
+			p5 = "Normal";
 		}
 		else
 		{
-			text = ((gDTribulationEntryInfo.BossBattleGetCreditStage >= configDataGDTribulationCreditRewardInfo.StageIndex) ? "Got" : "Grey");
+			p5 = ((gDTribulationEntryInfo.BossBattleGetCreditStage >= configDataGDTribulationCreditRewardInfo.StageIndex) ? "Got" : "Grey");
 		}
-		buttonStateCtrl.SetToUIStateExtra(text);
-		m_bgStateCtrl.SetToUIStateExtra((_1 % 2 == 1) ? "Normal" : "White");
+		buttonStateCtrl.SetToUIStateExtra(p5);
+		m_bgStateCtrl.SetToUIStateExtra((p3 % 2 == 1) ? "Normal" : "White");
 	}
 
 	private void OnGetButtonClick()

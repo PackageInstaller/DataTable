@@ -44,15 +44,15 @@ public class VideoCtrl : UIControllerBase
 		FitScreen();
 	}
 
-	public void StartPlayVideo(ConfigDataCutInVideo _1, Action _1, bool _1 = true)
+	public void StartPlayVideo(ConfigDataCutInVideo p1, Action p2, bool p3 = true)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		OnEnd = _1;
+		gameObject.SetActiveSafely(p2: true);
+		OnEnd = p2;
 		bPlayStart = false;
 		m_uiStateCtrl.SetToUIStateExtra("Show");
-		m_FadeImg.SetActiveSafely(_1: true);
-		m_showExitAni = _1;
-		StartCoroutine(PlayVideoCoroutine(_1));
+		m_FadeImg.SetActiveSafely(p2: true);
+		m_showExitAni = p3;
+		StartCoroutine(PlayVideoCoroutine(p1));
 	}
 
 	public void OnEnable()
@@ -107,16 +107,16 @@ public class VideoCtrl : UIControllerBase
 		Clear();
 	}
 
-	public void OnFileGetSuccess(string _1, int _1)
+	public void OnFileGetSuccess(string p1, int p2)
 	{
-		Debug.Log("OnFileGetSuccess:" + _1 + "_" + _1);
-		if (_1 == mVideoCk.FileNameCheck)
+		Debug.Log("OnFileGetSuccess:" + p1 + "_" + p2);
+		if (p1 == mVideoCk.FileNameCheck)
 		{
-			mVideoCk.iRet = _1;
+			mVideoCk.iRet = p2;
 		}
 	}
 
-	public IEnumerator PlayVideoCoroutine(ConfigDataCutInVideo _1)
+	public IEnumerator PlayVideoCoroutine(ConfigDataCutInVideo p1)
 	{
 		Debug.LogWarning("PlayVideoCoroutine");
 		if (m_video == null)
@@ -132,14 +132,14 @@ public class VideoCtrl : UIControllerBase
 		{
 			yield return 1;
 		}
-		string videoFilePath = CommonUtility.GetVideoFilePath(_1.VideoAfter);
-		AudioPlayUtility.PlaySoundIndependently(_1.AudioAfter);
+		string videoFilePath = CommonUtility.GetVideoFilePath(p1.VideoAfter);
+		AudioPlayUtility.PlaySoundIndependently(p1.AudioAfter);
 		AudioPlayUtility.PlaySoundIndependently("NonWwiseVideoBegin");
-		if (_1.ID == 1)
+		if (p1.ID == 1)
 		{
 			Singleton<SDKProxy>.Instance.Event(162);
 		}
-		else if (_1.ID == 2)
+		else if (p1.ID == 2)
 		{
 			Singleton<SDKProxy>.Instance.Event(172);
 		}
@@ -151,7 +151,7 @@ public class VideoCtrl : UIControllerBase
 		bPlayStart = true;
 		if (CanSkip && CommonUITask.Instance != null && CommonUITask.Instance.m_mainCtrl != null)
 		{
-			CommonUITask.Instance.m_mainCtrl.m_goCommonSkip.SetActiveSafely(_1: true);
+			CommonUITask.Instance.m_mainCtrl.m_goCommonSkip.SetActiveSafely(p2: true);
 			if (CommonUITask.Instance.m_mainCtrl.m_btnSkip != null)
 			{
 				CommonUITask.Instance.m_mainCtrl.m_btnSkip.onClick.RemoveAllListeners();
@@ -199,15 +199,15 @@ public class VideoCtrl : UIControllerBase
 		AudioPlayUtility.PlaySoundIndependently("NonWwiseVideoStop");
 		if (m_showExitAni)
 		{
-			m_uiStateCtrl.SetToUIStateExtra("Hide", _1: false, _1: true, OnStateFinished);
+			m_uiStateCtrl.SetToUIStateExtra("Hide", p2: false, p3: true, OnStateFinished);
 		}
 		else
 		{
-			OnStateFinished(_1: true);
+			OnStateFinished(p1: true);
 		}
 		if (CanSkip && CommonUITask.Instance != null && CommonUITask.Instance.m_mainCtrl != null)
 		{
-			CommonUITask.Instance.m_mainCtrl.m_goCommonSkip.SetActiveSafely(_1: false);
+			CommonUITask.Instance.m_mainCtrl.m_goCommonSkip.SetActiveSafely(p2: false);
 			if (CommonUITask.Instance.m_mainCtrl.m_btnSkip != null)
 			{
 				CommonUITask.Instance.m_mainCtrl.m_btnSkip.onClick.RemoveListener(OnSkip);
@@ -215,9 +215,9 @@ public class VideoCtrl : UIControllerBase
 		}
 	}
 
-	private void OnStateFinished(bool _1)
+	private void OnStateFinished(bool p1)
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		if (null != m_video && m_video.player != null && m_video.player.status != Player.Status.Stop)
 		{
 			m_video.Stop();

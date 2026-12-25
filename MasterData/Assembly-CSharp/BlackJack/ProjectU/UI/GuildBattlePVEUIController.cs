@@ -42,23 +42,23 @@ public class GuildBattlePVEUIController : GuildBattleLevelBaseUIController
 		});
 	}
 
-	public void UpdatePveInfo(int _1, int _1)
+	public void UpdatePveInfo(int p1, int p2)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer == null)
 		{
 			return;
 		}
-		ConfigDataGuildBattlePveLevelInfo configDataGuildBattlePveLevelInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveLevelInfo(_1);
-		m_descText.text = ConfigDataUtils._0024MGb(configDataGuildBattlePveLevelInfo.DescStrKey);
-		bool flag = gamePlayer._0024YAe(_1, out var _, out var _, out var _);
+		ConfigDataGuildBattlePveLevelInfo configDataGuildBattlePveLevelInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattlePveLevelInfo(p2);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataGuildBattlePveLevelInfo.DescStrKey);
+		bool flag = gamePlayer._0024Ace(p1, out var _, out var _, out var _);
 		m_sweepButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(flag ? "Normal" : "Grey");
 		m_sweepCoinImage.sprite = AssetUtility.GetSprite(GuildBattleUtil.GetSweepCoinIconPath());
 		m_sweepCoinMoneyImage.sprite = m_sweepCoinImage.sprite;
 		m_sweepCoinTxt.text = configDataGuildBattlePveLevelInfo.SweepCoin.ToString();
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildBattleMaxSweepStorageCount);
-		m_sweepCoinMoneyTxt.text = gamePlayer._0024rxd() + "/" + num;
-		HashSet<int> hashSet = gamePlayer._0024sxd(_1);
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_GuildBattleMaxSweepStorageCount);
+		m_sweepCoinMoneyTxt.text = gamePlayer._0024tyd() + "/" + num;
+		HashSet<int> hashSet = gamePlayer._0024uyd(p2);
 		bool flag2 = GuildBattleMainUIUtil.isBattle();
 		foreach (GuildBattleGoalUIController goal in m_goalList)
 		{

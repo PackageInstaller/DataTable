@@ -9,7 +9,7 @@ public class DetachBufProcessClip : ActionProcessClip
 	protected override void OnStartClip()
 	{
 		ActionProcessDetachBuf actionProcessDetachBuf = m_actionProcess as ActionProcessDetachBuf;
-		int num = actionProcessDetachBuf.m_owner._0024AFC();
+		int num = actionProcessDetachBuf.m_owner._0024wgC();
 		SceneActorBase sceneActorBase = BattleSceneActorManager.Instance.GetSceneActor(num) as BattleSceneActor;
 		if (sceneActorBase == null)
 		{
@@ -27,9 +27,9 @@ public class DetachBufProcessClip : ActionProcessClip
 			return;
 		}
 		BattleActorInfoManager.Instance.DetachBuf(num, actionProcessDetachBuf.m_bufInstanceId, actionProcessDetachBuf.m_bufId);
-		Singleton<EventManager>.Instance._0024WNb(EventID.SceneDetachActorBuf, num, actionProcessDetachBuf.m_bufInstanceId, actionProcessDetachBuf.m_bufId);
-		Singleton<EventManager>.Instance._0024wNb(EventID.SceneActorBufDisableByNoSensation, num, actionProcessDetachBuf.m_disabledByNoSensationBufInstanceIdList);
-		Singleton<EventManager>.Instance._0024VNb(EventID.UIDetachActorBuf, num);
+		Singleton<EventManager>.Instance._0024COb(EventID.SceneDetachActorBuf, num, actionProcessDetachBuf.m_bufInstanceId, actionProcessDetachBuf.m_bufId);
+		Singleton<EventManager>.Instance._0024cOb(EventID.SceneActorBufDisableByNoSensation, num, actionProcessDetachBuf.m_disabledByNoSensationBufInstanceIdList);
+		Singleton<EventManager>.Instance._0024BOb(EventID.UIDetachActorBuf, num);
 		BattleSceneActor battleSceneActor = sceneActorBase as BattleSceneActor;
 		if (battleSceneActor != null)
 		{

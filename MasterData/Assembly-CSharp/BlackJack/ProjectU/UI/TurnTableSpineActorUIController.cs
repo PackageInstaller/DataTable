@@ -22,9 +22,9 @@ public class TurnTableSpineActorUIController : MonoBehaviour
 		m_animatorCtrl.Init();
 	}
 
-	public void Play3DAnimator(Action _1 = null)
+	public void Play3DAnimator(Action p1 = null)
 	{
-		m_animatorCtrl.Play("work", 0.2f, false);
+		m_animatorCtrl.Play("work", 0.2f, p3: false);
 		m_clipLength = ((m_clipLength < 0.001f) ? GetClipLength("work") : m_clipLength);
 	}
 
@@ -50,7 +50,7 @@ public class TurnTableSpineActorUIController : MonoBehaviour
 		return false;
 	}
 
-	public float GetClipLength(string _1)
+	public float GetClipLength(string p1)
 	{
 		return (((null != m_graphicCtrl) ? m_graphicCtrl.AnimationState.Data : null)?.SkeletonData.FindAnimation("work"))?.Duration ?? 0f;
 	}

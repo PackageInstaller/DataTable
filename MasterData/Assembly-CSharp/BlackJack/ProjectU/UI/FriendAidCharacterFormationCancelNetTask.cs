@@ -20,9 +20,9 @@ public class FriendAidCharacterFormationCancelNetTask : NetWorkTaskBase<FriendAi
 		return m_playerContext.SendFriendAidCharacterFormationCancelReq();
 	}
 
-	private void OnFriendAidCharacterFormationCancelAck(int _1)
+	private void OnFriendAidCharacterFormationCancelAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

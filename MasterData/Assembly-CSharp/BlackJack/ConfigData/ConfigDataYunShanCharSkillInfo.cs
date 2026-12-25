@@ -132,52 +132,52 @@ public sealed class ConfigDataYunShanCharSkillInfo : IMessage<ConfigDataYunShanC
 		}
 	}
 
-	public static void SetCharSkill(ConfigDataYunShanCharSkillInfo _1)
+	public static void SetCharSkill(ConfigDataYunShanCharSkillInfo p1)
 	{
 		if (m_charSkillInfo == null)
 		{
 			m_charSkillInfo = new Dictionary<int, List<ConfigDataYunShanCharSkillInfo>>();
 		}
-		if (!m_charSkillInfo.TryGetValue(_1.CharId, out var value))
+		if (!m_charSkillInfo.TryGetValue(p1.CharId, out var value))
 		{
 			value = new List<ConfigDataYunShanCharSkillInfo>();
-			m_charSkillInfo.Add(_1.CharId, value);
+			m_charSkillInfo.Add(p1.CharId, value);
 		}
-		value.Add(_1);
+		value.Add(p1);
 		value.Sort((ConfigDataYunShanCharSkillInfo configDataYunShanCharSkillInfo2, ConfigDataYunShanCharSkillInfo configDataYunShanCharSkillInfo) => configDataYunShanCharSkillInfo.Level - configDataYunShanCharSkillInfo2.Level);
 	}
 
-	public static ConfigDataYunShanCharSkillInfo GetCharSkillInfo(int _1, int _1)
+	public static ConfigDataYunShanCharSkillInfo GetCharSkillInfo(int p1, int p2)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataYunShanCharSkillInfo();
 		if (m_charSkillInfo == null)
 		{
 			return null;
 		}
-		if (!m_charSkillInfo.TryGetValue(_1, out var value))
+		if (!m_charSkillInfo.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
-		return value.Find((ConfigDataYunShanCharSkillInfo configDataYunShanCharSkillInfo) => configDataYunShanCharSkillInfo.Level <= _1);
+		return value.Find((ConfigDataYunShanCharSkillInfo configDataYunShanCharSkillInfo) => configDataYunShanCharSkillInfo.Level <= p2);
 	}
 
-	public static void GetCharSkills(int _1, int _1, ref List<int> _1, ref List<int> _1)
+	public static void GetCharSkills(int p1, int p2, ref List<int> p3, ref List<int> p4)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataYunShanCharSkillInfo();
-		if (m_charSkillInfo == null || !m_charSkillInfo.TryGetValue(_1, out var value))
+		if (m_charSkillInfo == null || !m_charSkillInfo.TryGetValue(p1, out var value))
 		{
 			return;
 		}
-		ConfigDataYunShanCharSkillInfo configDataYunShanCharSkillInfo = value.Find((ConfigDataYunShanCharSkillInfo configDataYunShanCharSkillInfo2) => configDataYunShanCharSkillInfo2.Level <= _1);
+		ConfigDataYunShanCharSkillInfo configDataYunShanCharSkillInfo = value.Find((ConfigDataYunShanCharSkillInfo configDataYunShanCharSkillInfo2) => configDataYunShanCharSkillInfo2.Level <= p2);
 		if (configDataYunShanCharSkillInfo != null)
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1.AddRange(configDataYunShanCharSkillInfo.Skills);
+				p3.AddRange(configDataYunShanCharSkillInfo.Skills);
 			}
-			if (_1 != null)
+			if (p4 != null)
 			{
-				_1.AddRange(configDataYunShanCharSkillInfo.PassiveSkills);
+				p4.AddRange(configDataYunShanCharSkillInfo.PassiveSkills);
 			}
 		}
 	}
@@ -194,17 +194,17 @@ public sealed class ConfigDataYunShanCharSkillInfo : IMessage<ConfigDataYunShanC
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataYunShanCharSkillInfo(ConfigDataYunShanCharSkillInfo _1)
+	public ConfigDataYunShanCharSkillInfo(ConfigDataYunShanCharSkillInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CharId_ = _1.CharId_;
-		Level_ = _1.Level_;
-		Skills_ = _1.Skills_.Clone();
-		PassiveSkills_ = _1.PassiveSkills_.Clone();
-		NewSkill_ = _1.NewSkill_;
-		NewPassiveSkill_ = _1.NewPassiveSkill_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CharId_ = p1.CharId_;
+		Level_ = p1.Level_;
+		Skills_ = p1.Skills_.Clone();
+		PassiveSkills_ = p1.PassiveSkills_.Clone();
+		NewSkill_ = p1.NewSkill_;
+		NewPassiveSkill_ = p1.NewPassiveSkill_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -214,51 +214,51 @@ public sealed class ConfigDataYunShanCharSkillInfo : IMessage<ConfigDataYunShanC
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataYunShanCharSkillInfo);
+		return Equals(p1 as ConfigDataYunShanCharSkillInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataYunShanCharSkillInfo _1)
+	public bool Equals(ConfigDataYunShanCharSkillInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (!Skills_.Equals(_1.Skills_))
+		if (!Skills_.Equals(p1.Skills_))
 		{
 			return false;
 		}
-		if (!PassiveSkills_.Equals(_1.PassiveSkills_))
+		if (!PassiveSkills_.Equals(p1.PassiveSkills_))
 		{
 			return false;
 		}
-		if (NewSkill != _1.NewSkill)
+		if (NewSkill != p1.NewSkill)
 		{
 			return false;
 		}
-		if (NewPassiveSkill != _1.NewPassiveSkill)
+		if (NewPassiveSkill != p1.NewPassiveSkill)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -301,38 +301,38 @@ public sealed class ConfigDataYunShanCharSkillInfo : IMessage<ConfigDataYunShanC
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
-		Skills_.WriteTo(_1, _repeated_Skills_codec);
-		PassiveSkills_.WriteTo(_1, _repeated_PassiveSkills_codec);
+		Skills_.WriteTo(p1, _repeated_Skills_codec);
+		PassiveSkills_.WriteTo(p1, _repeated_PassiveSkills_codec);
 		if (NewSkill != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(NewSkill);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(NewSkill);
 		}
 		if (NewPassiveSkill != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(NewPassiveSkill);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(NewPassiveSkill);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -370,28 +370,28 @@ public sealed class ConfigDataYunShanCharSkillInfo : IMessage<ConfigDataYunShanC
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataYunShanCharSkillInfo _1)
+	public void MergeFrom(ConfigDataYunShanCharSkillInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			CharId = _1.CharId;
+			CharId = p1.CharId;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
 		if (Skills_ == CommonFields.DefaultInts)
 		{
 			Skills_ = CommonFields.TempInts;
-			Skills_.Add(_1.Skills_);
+			Skills_.Add(p1.Skills_);
 			if (Skills_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -403,12 +403,12 @@ public sealed class ConfigDataYunShanCharSkillInfo : IMessage<ConfigDataYunShanC
 		}
 		else
 		{
-			Skills_.Add(_1.Skills_);
+			Skills_.Add(p1.Skills_);
 		}
 		if (PassiveSkills_ == CommonFields.DefaultInts)
 		{
 			PassiveSkills_ = CommonFields.TempInts;
-			PassiveSkills_.Add(_1.PassiveSkills_);
+			PassiveSkills_.Add(p1.PassiveSkills_);
 			if (PassiveSkills_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -420,45 +420,45 @@ public sealed class ConfigDataYunShanCharSkillInfo : IMessage<ConfigDataYunShanC
 		}
 		else
 		{
-			PassiveSkills_.Add(_1.PassiveSkills_);
+			PassiveSkills_.Add(p1.PassiveSkills_);
 		}
-		if (_1.NewSkill != 0)
+		if (p1.NewSkill != 0)
 		{
-			NewSkill = _1.NewSkill;
+			NewSkill = p1.NewSkill;
 		}
-		if (_1.NewPassiveSkill != 0)
+		if (p1.NewPassiveSkill != 0)
 		{
-			NewPassiveSkill = _1.NewPassiveSkill;
+			NewPassiveSkill = p1.NewPassiveSkill;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (Skills_ == CommonFields.DefaultInts)
 				{
 					Skills_ = CommonFields.TempInts;
-					Skills_.AddEntriesFrom(_1, _repeated_Skills_codec);
+					Skills_.AddEntriesFrom(p1, _repeated_Skills_codec);
 					if (Skills_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -470,7 +470,7 @@ public sealed class ConfigDataYunShanCharSkillInfo : IMessage<ConfigDataYunShanC
 				}
 				else
 				{
-					Skills_.AddEntriesFrom(_1, _repeated_Skills_codec);
+					Skills_.AddEntriesFrom(p1, _repeated_Skills_codec);
 				}
 				break;
 			case 48u:
@@ -478,7 +478,7 @@ public sealed class ConfigDataYunShanCharSkillInfo : IMessage<ConfigDataYunShanC
 				if (PassiveSkills_ == CommonFields.DefaultInts)
 				{
 					PassiveSkills_ = CommonFields.TempInts;
-					PassiveSkills_.AddEntriesFrom(_1, _repeated_PassiveSkills_codec);
+					PassiveSkills_.AddEntriesFrom(p1, _repeated_PassiveSkills_codec);
 					if (PassiveSkills_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -490,14 +490,14 @@ public sealed class ConfigDataYunShanCharSkillInfo : IMessage<ConfigDataYunShanC
 				}
 				else
 				{
-					PassiveSkills_.AddEntriesFrom(_1, _repeated_PassiveSkills_codec);
+					PassiveSkills_.AddEntriesFrom(p1, _repeated_PassiveSkills_codec);
 				}
 				break;
 			case 56u:
-				NewSkill = _1.ReadInt32();
+				NewSkill = p1.ReadInt32();
 				break;
 			case 64u:
-				NewPassiveSkill = _1.ReadInt32();
+				NewPassiveSkill = p1.ReadInt32();
 				break;
 			}
 		}

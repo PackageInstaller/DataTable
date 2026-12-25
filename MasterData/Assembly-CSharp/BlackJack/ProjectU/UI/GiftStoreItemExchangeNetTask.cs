@@ -15,9 +15,9 @@ public class GiftStoreItemExchangeNetTask : NetWorkTaskBase
 
 	public List<BagItem> RewardList { get; set; }
 
-	public GiftStoreItemExchangeNetTask(int _1)
+	public GiftStoreItemExchangeNetTask(int p1)
 	{
-		m_giftStoreItemId = _1;
+		m_giftStoreItemId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -37,10 +37,10 @@ public class GiftStoreItemExchangeNetTask : NetWorkTaskBase
 		m_playerContext.EventOnGiftStoreItemExchangeAck -= OnNetTask;
 	}
 
-	private void OnNetTask(int _1, int _1, List<BagItem> _1, DateTime _1)
+	private void OnNetTask(int p1, int p2, List<BagItem> p3, DateTime p4)
 	{
-		Result = _1;
-		RewardList = new List<BagItem>(_1);
+		Result = p1;
+		RewardList = new List<BagItem>(p3);
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

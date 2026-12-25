@@ -7,12 +7,12 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompCloudGallery : GamePlayerCompCloudGalleryBase, IGamePlayerCompCloudGallery, IGamePlayerCompCloudGalleryBase, IGamePlayerComp, IGamePlayerCloudGalleryBase, IGamePlayerCloudGallery
 {
-	private ICloudGalleryDataContainer _0024Adb;
+	private ICloudGalleryDataContainer _0024ydb;
 
-	private IGamePlayerCompBag _0024bdb;
+	private IGamePlayerCompBag _0024Ydb;
 
-	public GamePlayerCompCloudGallery(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompCloudGallery(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -22,102 +22,102 @@ public sealed class GamePlayerCompCloudGallery : GamePlayerCompCloudGalleryBase,
 		{
 			return false;
 		}
-		_0024Adb = _0024fQB()._0024nQd() as ICloudGalleryDataContainer;
-		_0024bdb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
+		_0024ydb = _0024NrB()._0024pRd() as ICloudGalleryDataContainer;
+		_0024Ydb = _0024NrB()._0024aQD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public void _0024Bvd(int _1)
+	public void _0024Dwd(int p1)
 	{
-		_0024bQB(_1);
+		_0024JrB(p1);
 	}
 
-	public void _0024cvd(int _1, List<int> _1)
+	public void _0024ewd(int p1, List<int> p2)
 	{
 		List<CloudGalleryLevelInfo> list = new List<CloudGalleryLevelInfo>();
-		foreach (int item2 in _1)
+		foreach (int item2 in p2)
 		{
 			CloudGalleryLevelInfo item = new CloudGalleryLevelInfo(item2);
 			list.Add(item);
 		}
-		_0024BQB(_1, list);
+		_0024krB(p1, list);
 	}
 
-	public void _0024Cvd(int _1, int _1)
+	public void _0024Ewd(int p1, int p2)
 	{
-		m_compBattleBase._0024KJd(_1);
-		_0024cQB(_1);
+		m_compBattleBase._0024MKd(p2);
+		_0024KrB(p1);
 	}
 
-	public void _0024dvd(int _1, BattleRecord _1, BattleStatisticsInfo _1, List<int> _1)
+	public void _0024fwd(int p1, BattleRecord p2, BattleStatisticsInfo p3, List<int> p4)
 	{
-		_0024CQB(_1, _1, _1, _1, out var _);
+		_0024lrB(p1, p2, p3, p4, out var _);
 	}
 
-	public void _0024Dvd(int _1, List<BagItem> _1)
+	public void _0024Fwd(int p1, List<BagItem> p2)
 	{
-		ConfigDataCloudGalleryEntryInfo entryInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryScoreRewardInfo(_1).GetEntryInfo();
-		_0024bdb._0024Ptd(_1);
-		_0024dQB(entryInfo.ID, _1);
+		ConfigDataCloudGalleryEntryInfo entryInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryScoreRewardInfo(p1).GetEntryInfo();
+		_0024Ydb._0024Rud(p2);
+		_0024LrB(entryInfo.ID, p1);
 	}
 
-	public int _0024evd(int _1)
+	public int _0024gwd(int p1)
 	{
-		if (ConfigDataCloudGalleryEntryInfo.ActivityId2EntryInfoDict.ContainsKey(_1))
+		if (ConfigDataCloudGalleryEntryInfo.ActivityId2EntryInfoDict.ContainsKey(p1))
 		{
-			return ConfigDataCloudGalleryEntryInfo.ActivityId2EntryInfoDict.get_Item(_1).ID;
+			return ConfigDataCloudGalleryEntryInfo.ActivityId2EntryInfoDict.get_Item(p1).ID;
 		}
 		return 0;
 	}
 
-	public bool _0024Evd(int _1, out int _1)
+	public bool _0024Gwd(int p1, out int p2)
 	{
-		_1 = _0024Adb._0024iwe(_1);
-		if (_1 == 0)
+		p2 = _0024ydb._0024xxe(p1);
+		if (p2 == 0)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public IEnumerable<CloudGalleryLevelInfo> _0024fvd(int _1)
+	public IEnumerable<CloudGalleryLevelInfo> _0024hwd(int p1)
 	{
-		return _0024Adb._0024gwe(_1);
+		return _0024ydb._0024vxe(p1);
 	}
 
-	public bool _0024Fvd(int _1, out int _1)
+	public bool _0024Hwd(int p1, out int p2)
 	{
-		_1 = _0024Adb._0024jwe(_1);
-		if (_1 == 0)
+		p2 = _0024ydb._0024yxe(p1);
+		if (p2 == 0)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public int _0024gvd(int _1)
+	public int _0024iwd(int p1)
 	{
-		return _0024Adb._0024kwe(_1);
+		return _0024ydb._0024zxe(p1);
 	}
 
-	public bool _0024Gvd(int _1, int _1)
+	public bool _0024Iwd(int p1, int p2)
 	{
-		ConfigDataCloudGalleryEntryInfo configDataCloudGalleryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryEntryInfo(_1);
-		if (_0024Adb._0024Iwe(configDataCloudGalleryEntryInfo.ID).Contains(_1))
+		ConfigDataCloudGalleryEntryInfo configDataCloudGalleryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryEntryInfo(p1);
+		if (_0024ydb._0024Xxe(configDataCloudGalleryEntryInfo.ID).Contains(p2))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public int _0024hvd(int _1, int _1)
+	public int _0024jwd(int p1, int p2)
 	{
 		int num = 0;
-		foreach (CloudGalleryLevelInfo item in _0024Adb._0024gwe(_1))
+		foreach (CloudGalleryLevelInfo item in _0024ydb._0024vxe(p1))
 		{
 			foreach (int completeCharId in item.CompleteCharIdList)
 			{
-				if (completeCharId == _1)
+				if (completeCharId == p2)
 				{
 					num++;
 				}

@@ -77,7 +77,7 @@ public sealed class ConfigDataMountainEventTypeInfo : IMessage<ConfigDataMountai
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -92,7 +92,7 @@ public sealed class ConfigDataMountainEventTypeInfo : IMessage<ConfigDataMountai
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMountainEventTypeInfo()
@@ -100,14 +100,14 @@ public sealed class ConfigDataMountainEventTypeInfo : IMessage<ConfigDataMountai
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMountainEventTypeInfo(ConfigDataMountainEventTypeInfo _1)
+	public ConfigDataMountainEventTypeInfo(ConfigDataMountainEventTypeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		IconPath_ = _1.IconPath_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		IconPath_ = p1.IconPath_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -117,39 +117,39 @@ public sealed class ConfigDataMountainEventTypeInfo : IMessage<ConfigDataMountai
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMountainEventTypeInfo);
+		return Equals(p1 as ConfigDataMountainEventTypeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMountainEventTypeInfo _1)
+	public bool Equals(ConfigDataMountainEventTypeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (IconPath != _1.IconPath)
+		if (IconPath != p1.IconPath)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,31 +186,31 @@ public sealed class ConfigDataMountainEventTypeInfo : IMessage<ConfigDataMountai
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (IconPath.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(IconPath);
+			p1.WriteRawTag(26);
+			p1.WriteString(IconPath);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -242,52 +242,52 @@ public sealed class ConfigDataMountainEventTypeInfo : IMessage<ConfigDataMountai
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMountainEventTypeInfo _1)
+	public void MergeFrom(ConfigDataMountainEventTypeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.IconPath.Length != 0)
+			if (p1.IconPath.Length != 0)
 			{
-				IconPath = _1.IconPath;
+				IconPath = p1.IconPath;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				IconPath = string.Intern(_1.ReadString());
+				IconPath = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

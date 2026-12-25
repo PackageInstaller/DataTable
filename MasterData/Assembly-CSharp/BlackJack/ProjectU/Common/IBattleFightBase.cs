@@ -5,65 +5,67 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleFightBase
 {
-	int _0024izC();
+	int _0024jad();
 
-	int _0024IzC();
+	int _0024Jad();
 
-	int _0024jzC();
+	int _0024kad();
 
-	int _0024JzC();
+	int _0024Kad();
 
-	int _0024KYC(BattleActorChar _1);
+	int _0024LZC(BattleActorChar p1);
 
-	int _0024lYC(BattleActorChar _1);
+	int _0024mZC(BattleActorChar p1);
 
-	int _0024LYC(BattleActorChar _1, out List<int> _1);
+	int _0024MZC(BattleActorChar p1, out List<int> p2);
 
-	int _0024mYC(BattleActorChar _1, ActorSkillBase _1, BattleGrid _1, BattleGrid _1, out List<int> _1);
+	int _0024nZC(BattleActorChar p1, ActorSkillBase p2, BattleGrid p3, BattleGrid p4, out List<int> p5);
 
-	bool _0024pYC(BattleActorChar _1);
+	bool _0024qZC(BattleActorChar p1);
 
-	int _0024MYC();
+	int _0024NZC();
 
-	List<LingMaiDamageRateInfo> _0024nYC();
+	int _0024OFd();
 
-	List<int> _0024NYC();
+	List<LingMaiDamageRateInfo> _0024oZC();
 
-	int _0024QYC(int _1);
+	List<int> _0024OZC();
 
-	int _0024rYC(int _1, out bool _1);
+	int _0024RZC(int p1);
 
-	bool _0024kzC(ControllerId _1, int _1, out int _1);
+	int _0024sZC(int p1, out bool p2);
 
-	bool _0024KzC(ControllerId _1, int _1, Grid2D _1, out int _1);
+	bool _0024lad(ControllerId p1, int p2, out int p3);
 
-	IEnumerable<BattleGrid> _0024lzC(ControllerId _1, int _1);
+	bool _0024Lad(ControllerId p1, int p2, Grid2D p3, out int p4);
 
-	int _0024LzC(ControllerId _1);
+	IEnumerable<BattleGrid> _0024mad(ControllerId p1, int p2);
 
-	bool _0024TYC(ControllerId _1, int _1, out int _1, out List<Grid2D> _1);
+	int _0024Mad(ControllerId p1);
 
-	bool _0024uYC(ControllerId _1, int _1, Grid2D _1, out int _1, out List<Grid2D> _1);
+	bool _0024UZC(ControllerId p1, int p2, out int p3, out List<Grid2D> p4);
 
-	IEnumerable<Grid2D> _0024UYC(ControllerId _1, int _1, Grid2D _1);
+	bool _0024vZC(ControllerId p1, int p2, Grid2D p3, out int p4, out List<Grid2D> p5);
 
-	bool _0024vYC(ControllerId _1, out int _1, out List<Grid2D> _1);
+	IEnumerable<Grid2D> _0024VZC(ControllerId p1, int p2, Grid2D p3);
 
-	bool _0024VYC(ControllerId _1, Grid2D _1, out int _1, out List<Grid2D> _1);
+	bool _0024wZC(ControllerId p1, out int p2, out List<Grid2D> p3);
 
-	IEnumerable<Grid2D> _0024wYC(ControllerId _1, Grid2D _1);
+	bool _0024WZC(ControllerId p1, Grid2D p2, out int p3, out List<Grid2D> p4);
 
-	bool _0024WYC(ControllerId _1, Grid2D _1, Grid2D _1, out int _1);
+	IEnumerable<Grid2D> _0024xZC(ControllerId p1, Grid2D p2);
 
-	int _0024xYC(ControllerId _1, int _1);
+	bool _0024XZC(ControllerId p1, Grid2D p2, Grid2D p3, out int p4);
 
-	int _0024XYC(ControllerId _1);
+	int _0024yZC(ControllerId p1, int p2);
 
-	FightCmd _0024yYC(ControllerId _1, BattleActorChar _1);
+	int _0024YZC(ControllerId p1);
 
-	bool _0024BzC(ControllerId _1, Grid2D _1, Grid2D _1, out int _1);
+	FightCmd _0024zZC(ControllerId p1, BattleActorChar p2);
 
-	DateTime _0024IYC();
+	bool _0024Cad(ControllerId p1, Grid2D p2, Grid2D p3, out int p4);
 
-	int _0024mzC();
+	DateTime _0024JZC();
+
+	int _0024nad();
 }

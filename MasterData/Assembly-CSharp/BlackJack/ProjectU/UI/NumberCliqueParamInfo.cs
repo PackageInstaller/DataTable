@@ -2,8 +2,8 @@ namespace BlackJack.ProjectU.UI;
 
 public class NumberCliqueParamInfo : CliqueChallengeCondParamInfo
 {
-	public override string GetString(int _1)
+	public override string GetString(int p1)
 	{
-		return _1.ToString();
+		return p1.ToString();
 	}
 }

@@ -49,7 +49,7 @@ public class SkillHeadAnnounceUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_debugRoot.SetActiveSafely(_1: false);
+		m_debugRoot.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -58,24 +58,24 @@ public class SkillHeadAnnounceUIController : UIControllerBase
 		m_battleSceneActor = null;
 	}
 
-	public float Initialize(SceneActorBase _1, EAnnounceType _1, int _1, int _1)
+	public float Initialize(SceneActorBase p1, EAnnounceType p2, int p3, int p4)
 	{
-		BattleSceneActor battleSceneActor = _1 as BattleSceneActor;
-		BattleSceneFacilitie battleSceneFacilitie = _1 as BattleSceneFacilitie;
+		BattleSceneActor battleSceneActor = p1 as BattleSceneActor;
+		BattleSceneFacilitie battleSceneFacilitie = p1 as BattleSceneFacilitie;
 		if (battleSceneActor == null && battleSceneFacilitie == null)
 		{
 			return 0f;
 		}
 		float result = 0f;
 		m_camera = gameObject.GetComponentInParent<Camera>();
-		m_battleSceneActor = _1;
-		BattleActorChar battleActorChar = ((battleSceneActor == null) ? null : battleSceneActor.BattleActorInfo.BattleActor);
-		switch (_1)
+		m_battleSceneActor = p1;
+		BattleActorChar p5 = ((battleSceneActor == null) ? null : battleSceneActor.BattleActorInfo.BattleActor);
+		switch (p2)
 		{
 		case EAnnounceType.Buff:
 		{
-			ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1);
-			string effectSkinSkillIcon = CommonUtility.GetEffectSkinSkillIcon(battleActorChar, configDataActorBufInfo.Icon);
+			ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p3);
+			string effectSkinSkillIcon = CommonUtility.GetEffectSkinSkillIcon(p5, configDataActorBufInfo.Icon);
 			switch (configDataActorBufInfo.TriggerBehaviorType)
 			{
 			case TriggerBehaviorType.TriggerBehaviorType_Skill:
@@ -103,16 +103,16 @@ public class SkillHeadAnnounceUIController : UIControllerBase
 				m_iconUIState.SetToUIStateExtra("Skill");
 				break;
 			}
-			m_name.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
+			m_name.text = ConfigDataUtils._0024Shb(configDataActorBufInfo.NameDescStrKey);
 			m_commonUIState.SetToUIStateExtra("Show");
 			result = m_commonUIState.GetMaxTweenDurationByUIState("Show");
 			break;
 		}
 		case EAnnounceType.Skill:
 		{
-			ConfigDataSkillInfo configDataSkillInfo3 = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
-			m_name.text = ConfigDataUtils._0024MGb(configDataSkillInfo3.NameStrKey);
-			m_skillIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(CommonUtility.GetEffectSkinSkillIcon(battleActorChar, configDataSkillInfo3.Icon));
+			ConfigDataSkillInfo configDataSkillInfo3 = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p3);
+			m_name.text = ConfigDataUtils._0024Shb(configDataSkillInfo3.NameStrKey);
+			m_skillIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(CommonUtility.GetEffectSkinSkillIcon(p5, configDataSkillInfo3.Icon));
 			m_iconUIState.SetToUIStateExtra("Skill");
 			m_commonUIState.SetToUIStateExtra("Show");
 			result = m_commonUIState.GetMaxTweenDurationByUIState("Show");
@@ -120,11 +120,11 @@ public class SkillHeadAnnounceUIController : UIControllerBase
 		}
 		case EAnnounceType.SkillChange:
 		{
-			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
-			ConfigDataSkillInfo configDataSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
-			string format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SkillXActivated);
-			m_name.text = string.Format(format2, ConfigDataUtils._0024MGb(configDataSkillInfo2.NameStrKey));
-			m_skillIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(CommonUtility.GetEffectSkinSkillIcon(battleActorChar, configDataSkillInfo.Icon));
+			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p3);
+			ConfigDataSkillInfo configDataSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p4);
+			string format2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_SkillXActivated);
+			m_name.text = string.Format(format2, ConfigDataUtils._0024Shb(configDataSkillInfo2.NameStrKey));
+			m_skillIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(CommonUtility.GetEffectSkinSkillIcon(p5, configDataSkillInfo.Icon));
 			m_newIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataSkillInfo2.Icon);
 			m_iconUIState.SetToUIStateExtra("Skill");
 			m_commonUIState.SetToUIStateExtra("Switch");
@@ -133,11 +133,11 @@ public class SkillHeadAnnounceUIController : UIControllerBase
 		}
 		case EAnnounceType.PassiveSkillChange:
 		{
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SkillXActivated);
-			m_name.text = string.Format(format, ConfigDataUtils._0024MGb(configDataPassiveSkillInfo2.NameStrKey));
-			m_skillIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(CommonUtility.GetEffectSkinSkillIcon(battleActorChar, configDataPassiveSkillInfo.Icon));
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p3);
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p4);
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_SkillXActivated);
+			m_name.text = string.Format(format, ConfigDataUtils._0024Shb(configDataPassiveSkillInfo2.NameStrKey));
+			m_skillIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(CommonUtility.GetEffectSkinSkillIcon(p5, configDataPassiveSkillInfo.Icon));
 			m_newIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataPassiveSkillInfo2.Icon);
 			m_iconUIState.SetToUIStateExtra("Skill");
 			m_commonUIState.SetToUIStateExtra("Switch");
@@ -145,37 +145,37 @@ public class SkillHeadAnnounceUIController : UIControllerBase
 			break;
 		}
 		}
-		ShowDebugText(_1, _1, _1);
+		ShowDebugText(p2, p3, p4);
 		AudioPlayUtility.PlaySoundIndependently("Play_ui_combat_avatar_02");
 		return result;
 	}
 
 	protected void LateUpdate()
 	{
-		if (!(m_camera == null) && !(m_battleSceneActor == null) && CheckIsInScreen(out var ))
+		if (!(m_camera == null) && !(m_battleSceneActor == null) && CheckIsInScreen(out var p))
 		{
-			m_mainRoot.SetActiveSafely(_1: true);
-			.z = gameObject.GetComponentInParent<Canvas>().GetComponent<RectTransform>().anchoredPosition3D.z;
-			gameObject.transform.position = m_camera.ViewportToWorldPoint();
+			m_mainRoot.SetActiveSafely(p2: true);
+			p.z = gameObject.GetComponentInParent<Canvas>().GetComponent<RectTransform>().anchoredPosition3D.z;
+			gameObject.transform.position = m_camera.ViewportToWorldPoint(p);
 		}
 	}
 
-	private bool CheckIsInScreen(out Vector3 _1)
+	private bool CheckIsInScreen(out Vector3 p1)
 	{
 		Vector3 position = ((m_battleSceneActor is BattleSceneActor) ? ((BattleSceneActor)m_battleSceneActor).HudRoot : ((BattleSceneFacilitie)m_battleSceneActor).HudRoot).position + new Vector3(0f, 0.3f, 0f);
-		_1 = MonoSingleton<BattleSceneCameraManager>.Instance.MainCamera.WorldToViewportPoint(position);
+		p1 = MonoSingleton<BattleSceneCameraManager>.Instance.MainCamera.WorldToViewportPoint(position);
 		return true;
 	}
 
-	private void ShowDebugText(EAnnounceType _1, int _1, int _1)
+	private void ShowDebugText(EAnnounceType p1, int p2, int p3)
 	{
 	}
 
-	private void ShowDebugText(string _1, params object[] _1)
+	private void ShowDebugText(string p1, params object[] p2)
 	{
 	}
 
-	private void ShowDebugText(string _1)
+	private void ShowDebugText(string p1)
 	{
 	}
 

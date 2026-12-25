@@ -29,7 +29,7 @@ public static class YunShanUIUtility
 		ILBOperationalActivityBase activityInfo = YunShanBigMapUIUtil.GetActivityInfo();
 		if (activityInfo != null)
 		{
-			RepeatedField<ActivityParam> operationalActivityParms = activityInfo._0024QIe().OperationalActivityParms;
+			RepeatedField<ActivityParam> operationalActivityParms = activityInfo._0024Fke().OperationalActivityParms;
 			if (operationalActivityParms.Count > 0)
 			{
 				return operationalActivityParms.get_Item(0).P1;
@@ -38,18 +38,18 @@ public static class YunShanUIUtility
 		return -1;
 	}
 
-	public static List<ConfigDataYunShanQuestInfo> GetAllQuestByAreaId(int _1)
+	public static List<ConfigDataYunShanQuestInfo> GetAllQuestByAreaId(int p1)
 	{
 		if (m_area2QuestListDic == null)
 		{
 			m_area2QuestListDic = new Dictionary<int, List<ConfigDataYunShanQuestInfo>>();
 		}
-		if (!m_area2QuestListDic.TryGetValue(_1, out var value))
+		if (!m_area2QuestListDic.TryGetValue(p1, out var value))
 		{
 			value = new List<ConfigDataYunShanQuestInfo>();
 			foreach (ConfigDataYunShanQuestInfo item in ConfigDataLoader.Instance.GetAllConfigDataYunShanQuestInfoEx())
 			{
-				if (item.Area == _1 || item.Area == 0)
+				if (item.Area == p1 || item.Area == 0)
 				{
 					value.Add(item);
 				}
@@ -58,86 +58,86 @@ public static class YunShanUIUtility
 		return value;
 	}
 
-	public static bool CheckAreaProgress(int _1, out int _1, out int _1)
+	public static bool CheckAreaProgress(int p1, out int p2, out int p3)
 	{
-		_1 = 0;
-		_1 = 0;
-		ConfigDataYunShanAreaInfo configDataYunShanAreaInfo = ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(_1);
+		p2 = 0;
+		p3 = 0;
+		ConfigDataYunShanAreaInfo configDataYunShanAreaInfo = ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(p1);
 		if (configDataYunShanAreaInfo == null)
 		{
 			return false;
 		}
 		foreach (int item in configDataYunShanAreaInfo.GetEventInProgress())
 		{
-			_1++;
+			p3++;
 			if (CheckEventFinished(configDataYunShanAreaInfo.EntryId, item))
 			{
-				_1++;
+				p2++;
 			}
 		}
-		if (_1 == 0)
+		if (p3 == 0)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static float Distance(Vector3 _1, Vector3 _1)
+	public static float Distance(Vector3 p1, Vector3 p2)
 	{
-		_1.y = 0f;
-		_1.y = 0f;
-		return Vector3.Distance(_1, _1);
+		p1.y = 0f;
+		p2.y = 0f;
+		return Vector3.Distance(p1, p2);
 	}
 
-	public static bool CheckEventFinished(int _1, int _1)
+	public static bool CheckEventFinished(int p1, int p2)
 	{
-		if (_1 != 0)
+		if (p2 != 0)
 		{
-			return GameStaticVar.gamePlayer._0024DFD(_1, _1);
+			return GameStaticVar.gamePlayer._0024FGD(p1, p2);
 		}
 		return true;
 	}
 
-	public static bool CanGetAreaReward(int _1)
+	public static bool CanGetAreaReward(int p1)
 	{
-		int _2 = 0;
-		return GameStaticVar.gamePlayer._0024pFe(_1, out _2);
+		int p2 = 0;
+		return GameStaticVar.gamePlayer._0024ZGe(p1, out p2);
 	}
 
-	public static bool HasGetAreaReward(int _1)
+	public static bool HasGetAreaReward(int p1)
 	{
-		int _2 = 0;
-		GameStaticVar.gamePlayer._0024pFe(_1, out _2);
-		return _2 == 12896;
+		int p2 = 0;
+		GameStaticVar.gamePlayer._0024ZGe(p1, out p2);
+		return p2 == 12896;
 	}
 
-	public static void GetAreaReward(int _1, Action<bool> _1 = null)
+	public static void GetAreaReward(int p1, Action<bool> p2 = null)
 	{
-		YunShanAreaProgressRewardNetTask yunShanAreaProgressRewardNetTask = new YunShanAreaProgressRewardNetTask(_1);
+		YunShanAreaProgressRewardNetTask yunShanAreaProgressRewardNetTask = new YunShanAreaProgressRewardNetTask(p1);
 		yunShanAreaProgressRewardNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is YunShanAreaProgressRewardNetTask yunShanAreaProgressRewardNetTask2))
 			{
 				Debug.LogError($"YunShanUIUtility networkError {task.GetType().Name}");
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(obj: false);
+					p2(obj: false);
 				}
 			}
 			else if (yunShanAreaProgressRewardNetTask2.Result != 0)
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(obj: false);
+					p2(obj: false);
 				}
 			}
 			else
 			{
-				ShowRewardUITask.StartUITask(yunShanAreaProgressRewardNetTask2.RewardList, _1: false, () =>
+				ShowRewardUITask.StartUITask(yunShanAreaProgressRewardNetTask2.RewardList, p2: false, () =>
 				{
-					if (_1 != null)
+					if (p2 != null)
 					{
-						_1(obj: true);
+						p2(obj: true);
 					}
 				});
 			}
@@ -145,41 +145,41 @@ public static class YunShanUIUtility
 		yunShanAreaProgressRewardNetTask.Start();
 	}
 
-	public static bool IsGuardUnlock(int _1, bool _1)
+	public static bool IsGuardUnlock(int p1, bool p2)
 	{
-		ConfigDataYunShanEntryInfo configDataYunShanEntryInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEntryInfo(_1);
-		if (configDataYunShanEntryInfo != null && GameStaticVar.gamePlayer._0024DFD(_1, configDataYunShanEntryInfo.UnlockGuardEventId))
+		ConfigDataYunShanEntryInfo configDataYunShanEntryInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEntryInfo(p1);
+		if (configDataYunShanEntryInfo != null && GameStaticVar.gamePlayer._0024FGD(p1, configDataYunShanEntryInfo.UnlockGuardEventId))
 		{
 			return true;
 		}
-		if (_1)
+		if (p2)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_FuncLocked);
 		}
 		return false;
 	}
 
-	public static void GetGuardInfo(int _1, int _1, out YunShanGuardInfo _1, out YunShanGuardInfo _1)
+	public static void GetGuardInfo(int p1, int p2, out YunShanGuardInfo p3, out YunShanGuardInfo p4)
 	{
-		_1 = (_1 = null);
-		YunShanActorInfo yunShanActorInfo = GameStaticVar.gamePlayer._0024LeD(_1, _1);
+		p3 = (p4 = null);
+		YunShanActorInfo yunShanActorInfo = GameStaticVar.gamePlayer._0024NfD(p1, p2);
 		if (yunShanActorInfo == null)
 		{
 			return;
 		}
 		ushort num = 0;
-		foreach (int item in yunShanActorInfo._0024Vnb())
+		foreach (int item in yunShanActorInfo._0024Bob())
 		{
-			YunShanGuardInfo yunShanGuardInfo = GameStaticVar.gamePlayer._0024oeD(_1, item);
+			YunShanGuardInfo yunShanGuardInfo = GameStaticVar.gamePlayer._0024qfD(p1, item);
 			if (yunShanGuardInfo != null)
 			{
 				switch (num)
 				{
 				case 0:
-					_1 = yunShanGuardInfo;
+					p3 = yunShanGuardInfo;
 					break;
 				case 1:
-					_1 = yunShanGuardInfo;
+					p4 = yunShanGuardInfo;
 					break;
 				}
 			}
@@ -187,16 +187,16 @@ public static class YunShanUIUtility
 		}
 	}
 
-	public static bool IsGuardShowRedPoint(int _1)
+	public static bool IsGuardShowRedPoint(int p1)
 	{
-		if (!IsGuardUnlock(_1, _1: false))
+		if (!IsGuardUnlock(p1, p2: false))
 		{
 			return false;
 		}
 		bool flag = false;
-		foreach (YunShanActorInfo item in GameStaticVar.gamePlayer._0024meD(_1))
+		foreach (YunShanActorInfo item in GameStaticVar.gamePlayer._0024ofD(p1))
 		{
-			if (item._0024wnb(0) <= 0 || item._0024wnb(1) <= 0)
+			if (item._0024cob(0) <= 0 || item._0024cob(1) <= 0)
 			{
 				flag = true;
 				break;
@@ -206,12 +206,12 @@ public static class YunShanUIUtility
 		{
 			return false;
 		}
-		return HasFreeEscort(_1);
+		return HasFreeEscort(p1);
 	}
 
-	public static bool HasFreeEscort(int _1)
+	public static bool HasFreeEscort(int p1)
 	{
-		foreach (YunShanGuardInfo item in GameStaticVar.gamePlayer._0024NeD(_1))
+		foreach (YunShanGuardInfo item in GameStaticVar.gamePlayer._0024PfD(p1))
 		{
 			if (item.CharId <= 0)
 			{
@@ -221,11 +221,11 @@ public static class YunShanUIUtility
 		return false;
 	}
 
-	public static bool CheckGuardIsUnlock(int _1, int _1)
+	public static bool CheckGuardIsUnlock(int p1, int p2)
 	{
-		foreach (YunShanGuardInfo item in GameStaticVar.gamePlayer._0024NeD(_1))
+		foreach (YunShanGuardInfo item in GameStaticVar.gamePlayer._0024PfD(p1))
 		{
-			if (item.ItemId == _1)
+			if (item.ItemId == p2)
 			{
 				return true;
 			}

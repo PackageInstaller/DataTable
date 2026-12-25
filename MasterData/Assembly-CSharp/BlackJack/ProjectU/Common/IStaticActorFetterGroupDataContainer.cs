@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorFetterGroupDataContainer : ICommonActorFetterGroupDataContainer
 {
-	bool _0024Bnd(int _1, FettersConditionType _1, int _1);
+	bool _0024Dod(int p1, FettersConditionType p2, int p3);
 
-	void _0024cnd(int _1, FettersConditionType _1, int _1);
+	void _0024eod(int p1, FettersConditionType p2, int p3);
 }

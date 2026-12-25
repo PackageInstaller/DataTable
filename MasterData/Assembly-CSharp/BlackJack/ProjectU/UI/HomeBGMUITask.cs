@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HomeBGMUITask(string _1) : UITask(typeof(HomeBGMUITask).Name)
+public class HomeBGMUITask(string p1) : UITask(typeof(HomeBGMUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -41,11 +41,11 @@ public class HomeBGMUITask(string _1) : UITask(typeof(HomeBGMUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool StartTask(UIIntent _1, Action _1 = null)
+	public static bool StartTask(UIIntent p1, Action p2 = null)
 	{
 		string name = typeof(HomeBGMUITask).Name;
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is HomeBGMUITask))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is HomeBGMUITask))
 		{
 			Debug.LogError($"start {name} error!");
 			return false;
@@ -53,28 +53,28 @@ public class HomeBGMUITask(string _1) : UITask(typeof(HomeBGMUITask).Name)
 		return true;
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[HomeBGMUITask] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[HomeBGMUITask] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[HomeBGMUITask] {_1}");
+			Debug.Log($"[HomeBGMUITask] {p1}");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1);
+		InitData(p1);
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -137,7 +137,7 @@ public class HomeBGMUITask(string _1) : UITask(typeof(HomeBGMUITask).Name)
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: true));
 		}
 		RefreshCards(m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine);
 		RefreshDetail();
@@ -148,12 +148,12 @@ public class HomeBGMUITask(string _1) : UITask(typeof(HomeBGMUITask).Name)
 	{
 	}
 
-	public void OnCloseButtonClick(UIControllerBase _1)
+	public void OnCloseButtonClick(UIControllerBase p1)
 	{
 		Quit();
 	}
 
-	public void OnChooseButtonClick(UIControllerBase _1)
+	public void OnChooseButtonClick(UIControllerBase p1)
 	{
 		ConfigDataBgmSongInfo configDataBgmSongInfo = m_dataList.get_Item(m_selected);
 		Log($"OnChooseButtonClick {configDataBgmSongInfo.ID}");
@@ -164,9 +164,9 @@ public class HomeBGMUITask(string _1) : UITask(typeof(HomeBGMUITask).Name)
 		});
 	}
 
-	public void OnCardClick(UIControllerBase _1)
+	public void OnCardClick(UIControllerBase p1)
 	{
-		HomeBGMCard homeBGMCard = _1 as HomeBGMCard;
+		HomeBGMCard homeBGMCard = p1 as HomeBGMCard;
 		ConfigDataBgmSongInfo configDataBgmSongInfo = m_dataList.get_Item(homeBGMCard.DataIndex);
 		Log($"OnCardClick: index {homeBGMCard.DataIndex}, bgm id {configDataBgmSongInfo.ID}");
 		if (!HomeBGMHelper.IsBGMUnlock(configDataBgmSongInfo))
@@ -180,7 +180,7 @@ public class HomeBGMUITask(string _1) : UITask(typeof(HomeBGMUITask).Name)
 		}
 	}
 
-	public void InitData(UIIntent _1)
+	public void InitData(UIIntent p1)
 	{
 		if (m_dataList == null)
 		{
@@ -209,28 +209,28 @@ public class HomeBGMUITask(string _1) : UITask(typeof(HomeBGMUITask).Name)
 				return;
 			}
 			m_selected = -1;
-			Log("先前保存的BGM是未解锁的, id " + loadedBgmId, _1: true);
+			Log("先前保存的BGM是未解锁的, id " + loadedBgmId, p2: true);
 		}
 		else
 		{
 			m_selected = -1;
-			Log("找不到先前保存的BGM的静态配置, id " + loadedBgmId, _1: true);
+			Log("找不到先前保存的BGM的静态配置, id " + loadedBgmId, p2: true);
 		}
 	}
 
 	public void Quit()
 	{
-		PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 			ReturnPrevUITask();
 		});
 	}
 
-	public void RefreshCards(bool _1 = false)
+	public void RefreshCards(bool p1 = false)
 	{
 		m_uiCtrl.ShowCards(m_dataList, OnCardClick, m_selected);
-		if (_1)
+		if (p1)
 		{
 			m_uiCtrl.m_scrollRect.ScrollToTop();
 		}
@@ -241,10 +241,10 @@ public class HomeBGMUITask(string _1) : UITask(typeof(HomeBGMUITask).Name)
 		if (m_dataList.IsIndexValid(m_selected))
 		{
 			ConfigDataBgmSongInfo configDataBgmSongInfo = m_dataList.get_Item(m_selected);
-			string text = (string.IsNullOrEmpty(configDataBgmSongInfo.DetailCompose) ? null : configDataBgmSongInfo.GetLocCompose());
-			string text2 = (string.IsNullOrEmpty(configDataBgmSongInfo.DetailSinger) ? null : configDataBgmSongInfo.GetLocSinger());
-			string text3 = (string.IsNullOrEmpty(configDataBgmSongInfo.DetailHero) ? null : configDataBgmSongInfo.GetLocHero());
-			m_uiCtrl.RefreshDetail(text, text2, text3);
+			string p = (string.IsNullOrEmpty(configDataBgmSongInfo.DetailCompose) ? null : configDataBgmSongInfo.GetLocCompose());
+			string p2 = (string.IsNullOrEmpty(configDataBgmSongInfo.DetailSinger) ? null : configDataBgmSongInfo.GetLocSinger());
+			string p3 = (string.IsNullOrEmpty(configDataBgmSongInfo.DetailHero) ? null : configDataBgmSongInfo.GetLocHero());
+			m_uiCtrl.RefreshDetail(p, p2, p3);
 		}
 		else
 		{
@@ -260,20 +260,20 @@ public class HomeBGMUITask(string _1) : UITask(typeof(HomeBGMUITask).Name)
 		}
 	}
 
-	public void SaveBGM(ConfigDataBgmSongInfo _1, Action _1)
+	public void SaveBGM(ConfigDataBgmSongInfo p1, Action p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			Log("SaveBGM failed, param is null!", _1: true);
+			Log("SaveBGM failed, param is null!", p2: true);
 			return;
 		}
-		HomeSetBGMNetTask homeSetBGMNetTask = new HomeSetBGMNetTask(_1.ID);
+		HomeSetBGMNetTask homeSetBGMNetTask = new HomeSetBGMNetTask(p1.ID);
 		homeSetBGMNetTask.EventOnStop += (Task task) =>
 		{
 			HomeSetBGMNetTask homeSetBGMNetTask2 = task as HomeSetBGMNetTask;
 			if (homeSetBGMNetTask2.IsNetworkError)
 			{
-				Log("SaveBGM retTask.IsNetworkError!", _1: true);
+				Log("SaveBGM retTask.IsNetworkError!", p2: true);
 			}
 			else
 			{
@@ -281,9 +281,9 @@ public class HomeBGMUITask(string _1) : UITask(typeof(HomeBGMUITask).Name)
 				Log($"SaveBGM resultCode {result}");
 				if (result == 0)
 				{
-					if (_1 != null)
+					if (p2 != null)
 					{
-						_1();
+						p2();
 					}
 				}
 				else
@@ -297,6 +297,6 @@ public class HomeBGMUITask(string _1) : UITask(typeof(HomeBGMUITask).Name)
 
 	public int LoadBGM()
 	{
-		return m_playerContext.GamePlayer._0024ibe();
+		return m_playerContext.GamePlayer._0024kce();
 	}
 }

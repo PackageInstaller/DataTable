@@ -103,22 +103,22 @@ public sealed class ConfigDataBotGameRankRewardInfo : IMessage<ConfigDataBotGame
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
-	public static void RegistConf(ConfigDataBotGameRankRewardInfo _1)
+	public static void RegistConf(ConfigDataBotGameRankRewardInfo p1)
 	{
-		if (!s_groupInfos.TryGetValue(_1.GroupID, out var value))
+		if (!s_groupInfos.TryGetValue(p1.GroupID, out var value))
 		{
 			value = new List<ConfigDataBotGameRankRewardInfo>();
-			s_groupInfos.set_Item(_1.GroupID, value);
+			s_groupInfos.set_Item(p1.GroupID, value);
 		}
-		value.Add(_1);
+		value.Add(p1);
 		value.Sort((ConfigDataBotGameRankRewardInfo configDataBotGameRankRewardInfo, ConfigDataBotGameRankRewardInfo configDataBotGameRankRewardInfo2) => configDataBotGameRankRewardInfo.RankRange.get_Item(0) - configDataBotGameRankRewardInfo2.RankRange.get_Item(0));
 	}
 
-	public static List<ConfigDataBotGameRankRewardInfo> GetRankRewardByGroup(int _1)
+	public static List<ConfigDataBotGameRankRewardInfo> GetRankRewardByGroup(int p1)
 	{
-		if (!s_groupInfos.TryGetValue(_1, out var value))
+		if (!s_groupInfos.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
@@ -131,15 +131,15 @@ public sealed class ConfigDataBotGameRankRewardInfo : IMessage<ConfigDataBotGame
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBotGameRankRewardInfo(ConfigDataBotGameRankRewardInfo _1)
+	public ConfigDataBotGameRankRewardInfo(ConfigDataBotGameRankRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupID_ = _1.GroupID_;
-		RankRange_ = _1.RankRange_.Clone();
-		RewardMailTemplateId_ = _1.RewardMailTemplateId_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupID_ = p1.GroupID_;
+		RankRange_ = p1.RankRange_.Clone();
+		RewardMailTemplateId_ = p1.RewardMailTemplateId_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -149,43 +149,43 @@ public sealed class ConfigDataBotGameRankRewardInfo : IMessage<ConfigDataBotGame
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBotGameRankRewardInfo);
+		return Equals(p1 as ConfigDataBotGameRankRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBotGameRankRewardInfo _1)
+	public bool Equals(ConfigDataBotGameRankRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupID != _1.GroupID)
+		if (GroupID != p1.GroupID)
 		{
 			return false;
 		}
-		if (!RankRange_.Equals(_1.RankRange_))
+		if (!RankRange_.Equals(p1.RankRange_))
 		{
 			return false;
 		}
-		if (RewardMailTemplateId != _1.RewardMailTemplateId)
+		if (RewardMailTemplateId != p1.RewardMailTemplateId)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,32 +223,32 @@ public sealed class ConfigDataBotGameRankRewardInfo : IMessage<ConfigDataBotGame
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupID);
 		}
-		RankRange_.WriteTo(_1, _repeated_RankRange_codec);
+		RankRange_.WriteTo(p1, _repeated_RankRange_codec);
 		if (RewardMailTemplateId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(RewardMailTemplateId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(RewardMailTemplateId);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -281,24 +281,24 @@ public sealed class ConfigDataBotGameRankRewardInfo : IMessage<ConfigDataBotGame
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBotGameRankRewardInfo _1)
+	public void MergeFrom(ConfigDataBotGameRankRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.GroupID != 0)
+		if (p1.GroupID != 0)
 		{
-			GroupID = _1.GroupID;
+			GroupID = p1.GroupID;
 		}
 		if (RankRange_ == CommonFields.DefaultInts)
 		{
 			RankRange_ = CommonFields.TempInts;
-			RankRange_.Add(_1.RankRange_);
+			RankRange_.Add(p1.RankRange_);
 			if (RankRange_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -310,42 +310,42 @@ public sealed class ConfigDataBotGameRankRewardInfo : IMessage<ConfigDataBotGame
 		}
 		else
 		{
-			RankRange_.Add(_1.RankRange_);
+			RankRange_.Add(p1.RankRange_);
 		}
-		if (_1.RewardMailTemplateId != 0)
+		if (p1.RewardMailTemplateId != 0)
 		{
-			RewardMailTemplateId = _1.RewardMailTemplateId;
+			RewardMailTemplateId = p1.RewardMailTemplateId;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupID = _1.ReadInt32();
+				GroupID = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (RankRange_ == CommonFields.DefaultInts)
 				{
 					RankRange_ = CommonFields.TempInts;
-					RankRange_.AddEntriesFrom(_1, _repeated_RankRange_codec);
+					RankRange_.AddEntriesFrom(p1, _repeated_RankRange_codec);
 					if (RankRange_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -357,14 +357,14 @@ public sealed class ConfigDataBotGameRankRewardInfo : IMessage<ConfigDataBotGame
 				}
 				else
 				{
-					RankRange_.AddEntriesFrom(_1, _repeated_RankRange_codec);
+					RankRange_.AddEntriesFrom(p1, _repeated_RankRange_codec);
 				}
 				break;
 			case 40u:
-				RewardMailTemplateId = _1.ReadInt32();
+				RewardMailTemplateId = p1.ReadInt32();
 				break;
 			case 50u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

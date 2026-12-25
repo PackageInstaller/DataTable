@@ -30,7 +30,7 @@ public class ReloginUIController : UIControllerBase
 	public void ShowWaitForReloginConfirm()
 	{
 		m_dialogBoxGameObject.SetActive(value: true);
-		m_waitingGameObject.SetActiveSafely(_1: false);
+		m_waitingGameObject.SetActiveSafely(p2: false);
 		m_retryLoginButton.gameObject.SetActive(value: true);
 		m_returnToLoginButton.gameObject.SetActive(value: true);
 	}
@@ -38,7 +38,7 @@ public class ReloginUIController : UIControllerBase
 	public void ShowWaitReturnToLoginConfirm()
 	{
 		m_dialogBoxGameObject.SetActive(value: true);
-		m_waitingGameObject.SetActiveSafely(_1: false);
+		m_waitingGameObject.SetActiveSafely(p2: false);
 		m_retryLoginButton.gameObject.SetActive(value: false);
 		m_returnToLoginButton.gameObject.SetActive(value: true);
 	}
@@ -46,7 +46,7 @@ public class ReloginUIController : UIControllerBase
 	public void ShowWaitForReloginProcessing()
 	{
 		m_dialogBoxGameObject.SetActive(value: false);
-		m_waitingGameObject.SetActiveSafely(_1: true);
+		m_waitingGameObject.SetActiveSafely(p2: true);
 		m_waitingGameObject.SetToUIStateExtra("Show");
 	}
 }

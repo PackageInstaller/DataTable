@@ -10,11 +10,11 @@ public class EasyState
 
 	public Action onExitEvent;
 
-	public EasyState(Action _1, Action _1, Action _1)
+	public EasyState(Action p1, Action p2, Action p3)
 	{
-		onEnterEvent = _1;
-		onUpdateEvent = _1;
-		onExitEvent = _1;
+		onEnterEvent = p1;
+		onUpdateEvent = p2;
+		onExitEvent = p3;
 	}
 
 	public EasyState()

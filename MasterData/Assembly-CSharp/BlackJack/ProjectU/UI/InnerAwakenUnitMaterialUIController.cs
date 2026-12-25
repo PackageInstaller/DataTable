@@ -59,34 +59,34 @@ public class InnerAwakenUnitMaterialUIController : MonoBehaviour
 		}
 	}
 
-	public void UpdateViewForAwaken(int _1)
+	public void UpdateViewForAwaken(int p1)
 	{
 		m_isSkill = false;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_1);
-		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(_1);
+		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(p1);
+		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(p1);
 		if (projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || configDataInnerForceCharacterInfo == null || staticActor == null)
 		{
 			m_stateCtrl.SetToUIStateExtra("Done");
 			return;
 		}
-		ConfigDataInnerPowerUnitInfo mainLastUnit = CharacterInnerUIUtil.GetMainLastUnit(_1);
-		InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(_1, mainLastUnit);
-		int curInnerLevel = CharacterInnerUIUtil.GetCurInnerLevel(_1, innerPowerBranch);
-		bool num = curInnerLevel >= CharacterInnerUIUtil.GetInnerLevel(_1, mainLastUnit) && staticActor._0024bFC() >= configDataInnerForceCharacterInfo.NeedCharLevel;
-		int _2 = 0;
-		bool flag = projectUPlayerContext.GamePlayer._0024FnD(_1, out _2);
+		ConfigDataInnerPowerUnitInfo mainLastUnit = CharacterInnerUIUtil.GetMainLastUnit(p1);
+		InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(p1, mainLastUnit);
+		int curInnerLevel = CharacterInnerUIUtil.GetCurInnerLevel(p1, innerPowerBranch);
+		bool num = curInnerLevel >= CharacterInnerUIUtil.GetInnerLevel(p1, mainLastUnit) && staticActor._0024WgC() >= configDataInnerForceCharacterInfo.NeedCharLevel;
+		int p2 = 0;
+		bool flag = projectUPlayerContext.GamePlayer._0024HoD(p1, out p2);
 		if (!num)
 		{
 			m_stateCtrl.SetToUIStateExtra("Locked");
-			m_lockGroupTxt.SetActiveSafely(_1: true);
-			m_lockGroup.SetActiveSafely(_1: false);
+			m_lockGroupTxt.SetActiveSafely(p2: true);
+			m_lockGroup.SetActiveSafely(p2: false);
 			GameObjectUtility.SetGameObjectChildrenActiveCount(m_lockGroupTxt, 2);
-			m_lockGroupTxt.transform.GetChild(0).gameObject.GetComponent<InnerAwakenUnitMaterialLockCondTextUIController>().UpdateViewForHeroLv(configDataInnerForceCharacterInfo.NeedCharLevel, staticActor._0024bFC());
-			m_lockGroupTxt.transform.GetChild(1).gameObject.GetComponent<InnerAwakenUnitMaterialLockCondTextUIController>().UpdateViewForInner(CharacterInnerUIUtil.GetInnerPowerType(_1, innerPowerBranch), CharacterInnerUIUtil.GetInnerLevel(_1, mainLastUnit), curInnerLevel);
+			m_lockGroupTxt.transform.GetChild(0).gameObject.GetComponent<InnerAwakenUnitMaterialLockCondTextUIController>().UpdateViewForHeroLv(configDataInnerForceCharacterInfo.NeedCharLevel, staticActor._0024WgC());
+			m_lockGroupTxt.transform.GetChild(1).gameObject.GetComponent<InnerAwakenUnitMaterialLockCondTextUIController>().UpdateViewForInner(CharacterInnerUIUtil.GetInnerPowerType(p1, innerPowerBranch), CharacterInnerUIUtil.GetInnerLevel(p1, mainLastUnit), curInnerLevel);
 			return;
 		}
-		switch (_2)
+		switch (p2)
 		{
 		case 11100:
 			m_stateCtrl.SetToUIStateExtra("ContinueProcess");
@@ -96,31 +96,31 @@ public class InnerAwakenUnitMaterialUIController : MonoBehaviour
 			return;
 		}
 		m_stateCtrl.SetToUIStateExtra("Normal");
-		ConfigDataInnerForceRefinedTemplateStageInfo configDataInnerForceRefinedTemplateStageInfo = staticActor._0024Hmd();
-		UpdateMaterials(_1, (configDataInnerForceRefinedTemplateStageInfo != null) ? configDataInnerForceRefinedTemplateStageInfo.Materials : EnumerableEmptyRefs.EmptyItemInfos);
+		ConfigDataInnerForceRefinedTemplateStageInfo configDataInnerForceRefinedTemplateStageInfo = staticActor._0024Jnd();
+		UpdateMaterials(p1, (configDataInnerForceRefinedTemplateStageInfo != null) ? configDataInnerForceRefinedTemplateStageInfo.Materials : EnumerableEmptyRefs.EmptyItemInfos);
 		m_redMark.SetActiveSafely(flag);
 		m_confirmButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(flag ? "Normal" : "Grey");
 	}
 
-	public void UpdateViewForAwakenSkill(int _1, int _1, int _1)
+	public void UpdateViewForAwakenSkill(int p1, int p2, int p3)
 	{
 		m_isSkill = true;
-		m_skillId = _1;
-		m_skillOrgId = _1;
+		m_skillId = p3;
+		m_skillOrgId = p2;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(_1, _1);
-		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(_1);
+		ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(p1, p2);
+		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(p1);
 		if (projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || configDataInnerForceArcaneSkillInfo == null || staticActor == null)
 		{
 			m_stateCtrl.SetToUIStateExtra("Done");
 			return;
 		}
-		int _2 = 0;
-		bool flag = CharacterInnerUIUtil.HaveLearnedInnerSkill(_1, _1);
-		bool flag2 = CharacterInnerUIUtil.HaveLearnedArcaneSkillId(_1, configDataInnerForceArcaneSkillInfo.Skill1);
-		bool flag3 = CharacterInnerUIUtil.HaveLearnedArcaneSkillId(_1, configDataInnerForceArcaneSkillInfo.Skill2);
-		bool flag4 = projectUPlayerContext.GamePlayer._0024inD(_1, _1, out _2);
-		if (_1 == _1)
+		int p4 = 0;
+		bool flag = CharacterInnerUIUtil.HaveLearnedInnerSkill(p1, p2);
+		bool flag2 = CharacterInnerUIUtil.HaveLearnedArcaneSkillId(p1, configDataInnerForceArcaneSkillInfo.Skill1);
+		bool flag3 = CharacterInnerUIUtil.HaveLearnedArcaneSkillId(p1, configDataInnerForceArcaneSkillInfo.Skill2);
+		bool flag4 = projectUPlayerContext.GamePlayer._0024koD(p1, p3, out p4);
+		if (p2 == p3)
 		{
 			if (flag)
 			{
@@ -128,39 +128,39 @@ public class InnerAwakenUnitMaterialUIController : MonoBehaviour
 				return;
 			}
 			m_stateCtrl.SetToUIStateExtra("Locked");
-			InnerPowerSkillInfo innerSkill = CharacterInnerUIUtil.GetInnerSkill(_1, _1);
+			InnerPowerSkillInfo innerSkill = CharacterInnerUIUtil.GetInnerSkill(p1, p3);
 			if (innerSkill != null)
 			{
-				m_lockGroup.SetActiveSafely(_1: false);
-				m_lockGroupTxt.SetActiveSafely(_1: true);
+				m_lockGroup.SetActiveSafely(p2: false);
+				m_lockGroupTxt.SetActiveSafely(p2: true);
 				int num = 0;
 				if (innerSkill.Main > 0)
 				{
-					InnerPowerBranch innerPowerBranch = InnerPowerBranch.InnerPowerBranch_Main;
-					int curInnerLevel = CharacterInnerUIUtil.GetCurInnerLevel(_1, innerPowerBranch);
-					m_lockGroupTxt.transform.GetChild(num).gameObject.GetComponent<InnerAwakenUnitMaterialLockCondTextUIController>().UpdateViewForInner(CharacterInnerUIUtil.GetInnerPowerType(_1, innerPowerBranch), CharacterInnerUIUtil.GetInnerLevel(_1, innerPowerBranch, innerSkill.Main), curInnerLevel);
+					InnerPowerBranch p5 = InnerPowerBranch.InnerPowerBranch_Main;
+					int curInnerLevel = CharacterInnerUIUtil.GetCurInnerLevel(p1, p5);
+					m_lockGroupTxt.transform.GetChild(num).gameObject.GetComponent<InnerAwakenUnitMaterialLockCondTextUIController>().UpdateViewForInner(CharacterInnerUIUtil.GetInnerPowerType(p1, p5), CharacterInnerUIUtil.GetInnerLevel(p1, p5, innerSkill.Main), curInnerLevel);
 					num++;
 				}
 				if (innerSkill.S1 > 0)
 				{
-					InnerPowerBranch innerPowerBranch2 = InnerPowerBranch.InnerPowerBranch_Support1;
-					int curInnerLevel2 = CharacterInnerUIUtil.GetCurInnerLevel(_1, innerPowerBranch2);
-					m_lockGroupTxt.transform.GetChild(num).gameObject.GetComponent<InnerAwakenUnitMaterialLockCondTextUIController>().UpdateViewForInner(CharacterInnerUIUtil.GetInnerPowerType(_1, innerPowerBranch2), CharacterInnerUIUtil.GetInnerLevel(_1, innerPowerBranch2, innerSkill.S1), curInnerLevel2);
+					InnerPowerBranch p6 = InnerPowerBranch.InnerPowerBranch_Support1;
+					int curInnerLevel2 = CharacterInnerUIUtil.GetCurInnerLevel(p1, p6);
+					m_lockGroupTxt.transform.GetChild(num).gameObject.GetComponent<InnerAwakenUnitMaterialLockCondTextUIController>().UpdateViewForInner(CharacterInnerUIUtil.GetInnerPowerType(p1, p6), CharacterInnerUIUtil.GetInnerLevel(p1, p6, innerSkill.S1), curInnerLevel2);
 					num++;
 				}
 				if (innerSkill.S2 > 0)
 				{
-					InnerPowerBranch innerPowerBranch3 = InnerPowerBranch.InnerPowerBranch_Support2;
-					int curInnerLevel3 = CharacterInnerUIUtil.GetCurInnerLevel(_1, innerPowerBranch3);
-					m_lockGroupTxt.transform.GetChild(num).gameObject.GetComponent<InnerAwakenUnitMaterialLockCondTextUIController>().UpdateViewForInner(CharacterInnerUIUtil.GetInnerPowerType(_1, innerPowerBranch3), CharacterInnerUIUtil.GetInnerLevel(_1, innerPowerBranch3, innerSkill.S2), curInnerLevel3);
+					InnerPowerBranch p7 = InnerPowerBranch.InnerPowerBranch_Support2;
+					int curInnerLevel3 = CharacterInnerUIUtil.GetCurInnerLevel(p1, p7);
+					m_lockGroupTxt.transform.GetChild(num).gameObject.GetComponent<InnerAwakenUnitMaterialLockCondTextUIController>().UpdateViewForInner(CharacterInnerUIUtil.GetInnerPowerType(p1, p7), CharacterInnerUIUtil.GetInnerLevel(p1, p7, innerSkill.S2), curInnerLevel3);
 					num++;
 				}
 				GameObjectUtility.SetGameObjectChildrenActiveCount(m_lockGroupTxt, num);
 			}
 		}
-		else if (_1 == configDataInnerForceArcaneSkillInfo.Skill1)
+		else if (p3 == configDataInnerForceArcaneSkillInfo.Skill1)
 		{
-			bool flag5 = staticActor._0024Imd(_1, out _2);
+			bool flag5 = staticActor._0024Knd(p3, out p4);
 			if (flag2)
 			{
 				m_stateCtrl.SetToUIStateExtra("Done");
@@ -168,9 +168,9 @@ public class InnerAwakenUnitMaterialUIController : MonoBehaviour
 			else if (!flag5 || !flag)
 			{
 				m_stateCtrl.SetToUIStateExtra("Locked");
-				m_lockGroup.SetActiveSafely(_1: true);
-				m_lockGroupTxt.SetActiveSafely(_1: false);
-				int num2 = UpdateConditions(_1, _1, _1);
+				m_lockGroup.SetActiveSafely(p2: true);
+				m_lockGroupTxt.SetActiveSafely(p2: false);
+				int num2 = UpdateConditions(p1, p3, p2);
 				if (num2 < m_lockGroup.transform.childCount)
 				{
 					m_lockGroup.transform.GetChild(num2).gameObject.GetComponent<InnerAwakenUnitMaterialLockCondUIController>().UpdateViewFroSkill(0, flag);
@@ -180,14 +180,14 @@ public class InnerAwakenUnitMaterialUIController : MonoBehaviour
 			else
 			{
 				m_stateCtrl.SetToUIStateExtra("Normal");
-				UpdateMaterials(_1, configDataInnerForceArcaneSkillInfo.SkillMaterials1);
+				UpdateMaterials(p1, configDataInnerForceArcaneSkillInfo.SkillMaterials1);
 				m_redMark.SetActiveSafely(flag4);
 				m_confirmButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(flag4 ? "Normal" : "Grey");
 			}
 		}
-		else if (_1 == configDataInnerForceArcaneSkillInfo.Skill2)
+		else if (p3 == configDataInnerForceArcaneSkillInfo.Skill2)
 		{
-			bool flag6 = staticActor._0024Imd(_1, out _2);
+			bool flag6 = staticActor._0024Knd(p3, out p4);
 			if (flag3)
 			{
 				m_stateCtrl.SetToUIStateExtra("Done");
@@ -195,9 +195,9 @@ public class InnerAwakenUnitMaterialUIController : MonoBehaviour
 			else if (!flag6 || !flag2)
 			{
 				m_stateCtrl.SetToUIStateExtra("Locked");
-				m_lockGroup.SetActiveSafely(_1: true);
-				m_lockGroupTxt.SetActiveSafely(_1: false);
-				int num3 = UpdateConditions(_1, _1, _1);
+				m_lockGroup.SetActiveSafely(p2: true);
+				m_lockGroupTxt.SetActiveSafely(p2: false);
+				int num3 = UpdateConditions(p1, p3, p2);
 				if (num3 < m_lockGroup.transform.childCount)
 				{
 					m_lockGroup.transform.GetChild(num3).gameObject.GetComponent<InnerAwakenUnitMaterialLockCondUIController>().UpdateViewFroSkill(1, flag2);
@@ -208,7 +208,7 @@ public class InnerAwakenUnitMaterialUIController : MonoBehaviour
 			{
 				m_stateCtrl.SetToUIStateExtra("Normal");
 				m_redMark.SetActiveSafely(flag4);
-				UpdateMaterials(_1, configDataInnerForceArcaneSkillInfo.SkillMaterials2);
+				UpdateMaterials(p1, configDataInnerForceArcaneSkillInfo.SkillMaterials2);
 				m_confirmButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(flag4 ? "Normal" : "Grey");
 			}
 		}
@@ -218,25 +218,23 @@ public class InnerAwakenUnitMaterialUIController : MonoBehaviour
 		}
 	}
 
-	private int UpdateConditions(int _1, int _1, int _1)
+	private int UpdateConditions(int p1, int p2, int p3)
 	{
-		ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(_1, _1);
-		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(_1);
-		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024Amd();
+		ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(p1, p3);
+		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(p1);
+		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024Cnd();
 		if (staticActor == null || characterInnerForceInfo == null || configDataInnerForceArcaneSkillInfo == null)
 		{
 			return 0;
 		}
-		RepeatedField<CommonPropertyInfo> repeatedField = ((_1 == configDataInnerForceArcaneSkillInfo.Skill2) ? configDataInnerForceArcaneSkillInfo.NeedProperties2 : configDataInnerForceArcaneSkillInfo.NeedProperties1);
-		int num = ((_1 == configDataInnerForceArcaneSkillInfo.Skill1) ? configDataInnerForceArcaneSkillInfo.NeedInnerForcePoint1 : 0);
+		RepeatedField<CommonPropertyInfo> repeatedField = ((p2 == configDataInnerForceArcaneSkillInfo.Skill2) ? configDataInnerForceArcaneSkillInfo.NeedProperties2 : configDataInnerForceArcaneSkillInfo.NeedProperties1);
+		int num = ((p2 == configDataInnerForceArcaneSkillInfo.Skill1) ? configDataInnerForceArcaneSkillInfo.NeedInnerForcePoint1 : 0);
 		int num2 = repeatedField?.Count ?? 0;
 		int num3 = 0;
 		for (num3 = 0; num3 < num2 && num3 < m_lockGroup.transform.childCount; num3++)
 		{
 			CommonPropertyInfo commonPropertyInfo = repeatedField.get_Item(num3);
-			InnerAwakenUnitMaterialLockCondUIController component = m_lockGroup.transform.GetChild(num3).gameObject.GetComponent<InnerAwakenUnitMaterialLockCondUIController>();
-			int num4 = (characterInnerForceInfo.TotalProperties.ContainsKey(commonPropertyInfo.Id) ? characterInnerForceInfo.TotalProperties.get_Item(commonPropertyInfo.Id) : 0);
-			component.UpdateView(commonPropertyInfo.Id, commonPropertyInfo.Value, num4);
+			m_lockGroup.transform.GetChild(num3).gameObject.GetComponent<InnerAwakenUnitMaterialLockCondUIController>().UpdateView(p3: characterInnerForceInfo.TotalProperties.ContainsKey(commonPropertyInfo.Id) ? characterInnerForceInfo.TotalProperties.get_Item(commonPropertyInfo.Id) : 0, p1: commonPropertyInfo.Id, p2: commonPropertyInfo.Value);
 		}
 		if (num3 < m_lockGroup.transform.childCount && num > 0)
 		{
@@ -246,21 +244,21 @@ public class InnerAwakenUnitMaterialUIController : MonoBehaviour
 		return num3;
 	}
 
-	private void UpdateMaterials(int _1, List<ItemInfo> _1)
+	private void UpdateMaterials(int p1, List<ItemInfo> p2)
 	{
-		GameObjectUtility.SetGameObjectChildrenActiveCount(m_itemCost, _1.Count);
+		GameObjectUtility.SetGameObjectChildrenActiveCount(m_itemCost, p2.Count);
 		int childCount = m_itemCost.transform.childCount;
-		for (int i = 0; i < childCount && i < _1.Count; i++)
+		for (int i = 0; i < childCount && i < p2.Count; i++)
 		{
-			m_itemCost.transform.GetChild(i).gameObject.GetOrAddComponent<CharacterInnerMatUIController>().ShowView(_1, _1.get_Item(i), OnNeedMaterialClick);
+			m_itemCost.transform.GetChild(i).gameObject.GetOrAddComponent<CharacterInnerMatUIController>().ShowView(p1, p2.get_Item(i), OnNeedMaterialClick);
 		}
 	}
 
-	private void OnNeedMaterialClick(CharacterInnerMatUIController _1)
+	private void OnNeedMaterialClick(CharacterInnerMatUIController p1)
 	{
 		if (EventOnNeedMaterialClick != null)
 		{
-			EventOnNeedMaterialClick(_1);
+			EventOnNeedMaterialClick(p1);
 		}
 	}
 

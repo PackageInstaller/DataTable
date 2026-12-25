@@ -173,19 +173,19 @@ public sealed class ProBotGameAidLogInfo : IMessage<ProBotGameAidLogInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProBotGameAidLogInfo(ProBotGameAidLogInfo _1)
+	public ProBotGameAidLogInfo(ProBotGameAidLogInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		ProviderUserId_ = _1.ProviderUserId_;
-		AidUserId_ = _1.AidUserId_;
-		AidUserLevel_ = _1.AidUserLevel_;
-		AidUserName_ = _1.AidUserName_;
-		AidCharId_ = _1.AidCharId_.Clone();
-		BattleSceneId_ = _1.BattleSceneId_;
-		BattleType_ = _1.BattleType_;
-		LogTime_ = _1.LogTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		ProviderUserId_ = p1.ProviderUserId_;
+		AidUserId_ = p1.AidUserId_;
+		AidUserLevel_ = p1.AidUserLevel_;
+		AidUserName_ = p1.AidUserName_;
+		AidCharId_ = p1.AidCharId_.Clone();
+		BattleSceneId_ = p1.BattleSceneId_;
+		BattleType_ = p1.BattleType_;
+		LogTime_ = p1.LogTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -195,59 +195,59 @@ public sealed class ProBotGameAidLogInfo : IMessage<ProBotGameAidLogInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBotGameAidLogInfo);
+		return Equals(p1 as ProBotGameAidLogInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBotGameAidLogInfo _1)
+	public bool Equals(ProBotGameAidLogInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (ProviderUserId != _1.ProviderUserId)
+		if (ProviderUserId != p1.ProviderUserId)
 		{
 			return false;
 		}
-		if (AidUserId != _1.AidUserId)
+		if (AidUserId != p1.AidUserId)
 		{
 			return false;
 		}
-		if (AidUserLevel != _1.AidUserLevel)
+		if (AidUserLevel != p1.AidUserLevel)
 		{
 			return false;
 		}
-		if (AidUserName != _1.AidUserName)
+		if (AidUserName != p1.AidUserName)
 		{
 			return false;
 		}
-		if (!AidCharId_.Equals(_1.AidCharId_))
+		if (!AidCharId_.Equals(p1.AidCharId_))
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (BattleType != _1.BattleType)
+		if (BattleType != p1.BattleType)
 		{
 			return false;
 		}
-		if (LogTime != _1.LogTime)
+		if (LogTime != p1.LogTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -301,52 +301,52 @@ public sealed class ProBotGameAidLogInfo : IMessage<ProBotGameAidLogInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(Id);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(Id);
 		}
 		if (ProviderUserId.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(ProviderUserId);
+			p1.WriteRawTag(18);
+			p1.WriteString(ProviderUserId);
 		}
 		if (AidUserId.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(AidUserId);
+			p1.WriteRawTag(26);
+			p1.WriteString(AidUserId);
 		}
 		if (AidUserLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(AidUserLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(AidUserLevel);
 		}
 		if (AidUserName.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(AidUserName);
+			p1.WriteRawTag(42);
+			p1.WriteString(AidUserName);
 		}
-		AidCharId_.WriteTo(_1, _repeated_AidCharId_codec);
+		AidCharId_.WriteTo(p1, _repeated_AidCharId_codec);
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (BattleType != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BattleType);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BattleType);
 		}
 		if (LogTime != 0L)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt64(LogTime);
+			p1.WriteRawTag(72);
+			p1.WriteInt64(LogTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -395,85 +395,85 @@ public sealed class ProBotGameAidLogInfo : IMessage<ProBotGameAidLogInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBotGameAidLogInfo _1)
+	public void MergeFrom(ProBotGameAidLogInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0L)
+			if (p1.Id != 0L)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.ProviderUserId.Length != 0)
+			if (p1.ProviderUserId.Length != 0)
 			{
-				ProviderUserId = _1.ProviderUserId;
+				ProviderUserId = p1.ProviderUserId;
 			}
-			if (_1.AidUserId.Length != 0)
+			if (p1.AidUserId.Length != 0)
 			{
-				AidUserId = _1.AidUserId;
+				AidUserId = p1.AidUserId;
 			}
-			if (_1.AidUserLevel != 0)
+			if (p1.AidUserLevel != 0)
 			{
-				AidUserLevel = _1.AidUserLevel;
+				AidUserLevel = p1.AidUserLevel;
 			}
-			if (_1.AidUserName.Length != 0)
+			if (p1.AidUserName.Length != 0)
 			{
-				AidUserName = _1.AidUserName;
+				AidUserName = p1.AidUserName;
 			}
-			AidCharId_.Add(_1.AidCharId_);
-			if (_1.BattleSceneId != 0)
+			AidCharId_.Add(p1.AidCharId_);
+			if (p1.BattleSceneId != 0)
 			{
-				BattleSceneId = _1.BattleSceneId;
+				BattleSceneId = p1.BattleSceneId;
 			}
-			if (_1.BattleType != 0)
+			if (p1.BattleType != 0)
 			{
-				BattleType = _1.BattleType;
+				BattleType = p1.BattleType;
 			}
-			if (_1.LogTime != 0L)
+			if (p1.LogTime != 0L)
 			{
-				LogTime = _1.LogTime;
+				LogTime = p1.LogTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadUInt64();
+				Id = p1.ReadUInt64();
 				break;
 			case 18u:
-				ProviderUserId = _1.ReadString();
+				ProviderUserId = p1.ReadString();
 				break;
 			case 26u:
-				AidUserId = _1.ReadString();
+				AidUserId = p1.ReadString();
 				break;
 			case 32u:
-				AidUserLevel = _1.ReadInt32();
+				AidUserLevel = p1.ReadInt32();
 				break;
 			case 42u:
-				AidUserName = _1.ReadString();
+				AidUserName = p1.ReadString();
 				break;
 			case 48u:
 			case 50u:
-				AidCharId_.AddEntriesFrom(_1, _repeated_AidCharId_codec);
+				AidCharId_.AddEntriesFrom(p1, _repeated_AidCharId_codec);
 				break;
 			case 56u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 64u:
-				BattleType = _1.ReadInt32();
+				BattleType = p1.ReadInt32();
 				break;
 			case 72u:
-				LogTime = _1.ReadInt64();
+				LogTime = p1.ReadInt64();
 				break;
 			}
 		}

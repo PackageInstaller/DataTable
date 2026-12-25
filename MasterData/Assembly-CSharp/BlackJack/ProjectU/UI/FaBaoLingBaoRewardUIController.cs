@@ -38,15 +38,15 @@ public class FaBaoLingBaoRewardUIController : UIControllerBase
 		m_rewards = null;
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "ShowNormal" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "ShowNormal" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(List<BagItem> _1)
+	public void RefreshView(List<BagItem> p1)
 	{
-		m_rewards = _1;
+		m_rewards = p1;
 		if (m_rewards != null)
 		{
 			m_listView.totalCount = m_rewards.Count;
@@ -54,26 +54,26 @@ public class FaBaoLingBaoRewardUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemCreate(string _1, GameObject _1)
+	private void OnItemCreate(string p1, GameObject p2)
 	{
-		FaBaoSlotIconUIController faBaoSlotIconUIController = GameObjectUtility.AddControllerToGameObject<FaBaoSlotIconUIController>(_1);
+		FaBaoSlotIconUIController faBaoSlotIconUIController = GameObjectUtility.AddControllerToGameObject<FaBaoSlotIconUIController>(p2);
 		faBaoSlotIconUIController.Init();
 		faBaoSlotIconUIController.RegisterItemClickEvent(OnBagItemClick);
 		faBaoSlotIconUIController.RegisterItemNeedFillEvent(OnItemUpdate);
 	}
 
-	private void OnItemUpdate(UIControllerBase _1)
+	private void OnItemUpdate(UIControllerBase p1)
 	{
-		FaBaoSlotIconUIController faBaoSlotIconUIController = _1 as FaBaoSlotIconUIController;
+		FaBaoSlotIconUIController faBaoSlotIconUIController = p1 as FaBaoSlotIconUIController;
 		if (!(faBaoSlotIconUIController == null) && m_rewards != null)
 		{
 			int itemIndex = faBaoSlotIconUIController.ScrollItemCtrl.ItemIndex;
 			if (itemIndex < m_rewards.Count)
 			{
 				BagItem bagItem = m_rewards.get_Item(itemIndex);
-				faBaoSlotIconUIController.SetActiveSafely(_1: true);
+				faBaoSlotIconUIController.SetActiveSafely(p2: true);
 				faBaoSlotIconUIController.ShowItem(bagItem.m_itemId);
-				faBaoSlotIconUIController.ShowFrame(_1: false);
+				faBaoSlotIconUIController.ShowFrame(p1: false);
 				faBaoSlotIconUIController.ShowNewImage(FaBaoUtility.m_newLinBaoIds.Contains(bagItem.m_itemId));
 			}
 			else
@@ -83,16 +83,16 @@ public class FaBaoLingBaoRewardUIController : UIControllerBase
 		}
 	}
 
-	private void OnBagItemClick(UIControllerBase _1)
+	private void OnBagItemClick(UIControllerBase p1)
 	{
-		FaBaoSlotIconUIController faBaoSlotIconUIController = _1 as FaBaoSlotIconUIController;
+		FaBaoSlotIconUIController faBaoSlotIconUIController = p1 as FaBaoSlotIconUIController;
 		if (!(faBaoSlotIconUIController == null) && m_rewards != null)
 		{
 			int itemIndex = faBaoSlotIconUIController.ScrollItemCtrl.ItemIndex;
 			if (itemIndex < m_rewards.Count)
 			{
 				BagItem bagItem = m_rewards.get_Item(itemIndex);
-				FaBaoLingBaoTipUITask.StartTask(null, bagItem.m_itemId, _1.gameObject);
+				FaBaoLingBaoTipUITask.StartTask(null, bagItem.m_itemId, p1.gameObject);
 			}
 		}
 	}

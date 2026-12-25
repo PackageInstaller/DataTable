@@ -48,46 +48,46 @@ public class YiJianLuNewChapterRewardItemUIController : UIControllerBase
 		m_itemCtrl.RegisterItemClickEvent(OnItemClick);
 	}
 
-	public void UpdatePos(float _1)
+	public void UpdatePos(float p1)
 	{
 		RectTransform component = gameObject.GetComponent<RectTransform>();
 		if (!(component == null))
 		{
 			Vector2 anchoredPosition = component.anchoredPosition;
-			anchoredPosition.x = _1;
+			anchoredPosition.x = p1;
 			component.anchoredPosition = anchoredPosition;
 		}
 	}
 
-	public void UpdateItem(ILBOperationalActivityBase _1, EmbedMissionInfoForClient _1, ActivityParam _1)
+	public void UpdateItem(ILBOperationalActivityBase p1, EmbedMissionInfoForClient p2, ActivityParam p3)
 	{
-		m_itemMissionCnf = _1;
-		m_missionInfo = _1;
-		int index = _1._0024QIe().OperationalActivityParms.IndexOf(_1);
-		int num = _1._0024QIe().Reward.get_Item(index);
+		m_itemMissionCnf = p3;
+		m_missionInfo = p2;
+		int index = p1._0024Fke().OperationalActivityParms.IndexOf(p3);
+		int p4 = p1._0024Fke().Reward.get_Item(index);
 		List<ItemInfo> list = new List<ItemInfo>();
-		UIUtility.AddItemInfoToListByDropGroup(num, list);
+		UIUtility.AddItemInfoToListByDropGroup(p4, list);
 		if (list.Count != 0)
 		{
 			m_itemInfo = list.get_Item(0);
-			m_itemCtrl.SetItemInfo(m_itemInfo, _1: false);
+			m_itemCtrl.SetItemInfo(m_itemInfo, p2: false);
 			m_numText.SetTextSafely(m_itemInfo.Count);
-			m_processText.SetTextSafely(_1.MaxProgress);
+			m_processText.SetTextSafely(p2.MaxProgress);
 			CommonUIStateController stateController = m_stateController;
-			string text;
-			if (_1.Status == OperationalActivityMissionStatus.Completed)
+			string p5;
+			if (p2.Status == OperationalActivityMissionStatus.Completed)
 			{
-				text = "HighLight";
+				p5 = "HighLight";
 			}
 			else
 			{
-				text = ((_1.Status == OperationalActivityMissionStatus.GetReward) ? "Got" : "Normal");
+				p5 = ((p2.Status == OperationalActivityMissionStatus.GetReward) ? "Got" : "Normal");
 			}
-			stateController.SetToUIStateExtra(text);
+			stateController.SetToUIStateExtra(p5);
 		}
 	}
 
-	private void OnItemClick(UIControllerBase _1)
+	private void OnItemClick(UIControllerBase p1)
 	{
 		if (m_missionInfo.Status == OperationalActivityMissionStatus.Completed)
 		{

@@ -7,13 +7,13 @@ namespace BlackJack.ProjectU.Common;
 public class SimulationGameTuneTitleInfo
 {
 	[CompilerGenerated]
-	private HashSet<int> _0024KrA;
+	private HashSet<int> _0024DRA;
 
 	[CompilerGenerated]
-	private int _0024lrA;
+	private int _0024eRA;
 
 	[CompilerGenerated]
-	private ConfigDataSimulationGameTuneTitleInfo _0024LrA;
+	private ConfigDataSimulationGameTuneTitleInfo _0024ERA;
 
 	public int TuneTitleId => Conf.ID;
 
@@ -22,12 +22,12 @@ public class SimulationGameTuneTitleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KrA;
+			return _0024DRA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024KrA = value;
+			_0024DRA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class SimulationGameTuneTitleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lrA;
+			return _0024eRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lrA = value;
+			_0024eRA = value;
 		}
 	}
 
@@ -50,18 +50,18 @@ public class SimulationGameTuneTitleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LrA;
+			return _0024ERA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024LrA = value;
+			_0024ERA = value;
 		}
 	}
 
-	public SimulationGameTuneTitleInfo(int _1)
+	public SimulationGameTuneTitleInfo(int p1)
 	{
-		Conf = ConfigDataLoader.Instance.GetConfigDataSimulationGameTuneTitleInfo(_1);
+		Conf = ConfigDataLoader.Instance.GetConfigDataSimulationGameTuneTitleInfo(p1);
 		JoinActorIds = new HashSet<int>();
 		PlayCount = 0;
 	}

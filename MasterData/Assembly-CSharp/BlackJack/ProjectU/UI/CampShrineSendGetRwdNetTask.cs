@@ -27,17 +27,17 @@ public class CampShrineSendGetRwdNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnRecvAccReward(int _1, List<BagItem> _1)
+	private void OnRecvAccReward(int p1, List<BagItem> p2)
 	{
 		Stop();
 	}
 
-	private void OnRecvDailyReward(int _1, List<BagItem> _1, List<BagItem> _1)
+	private void OnRecvDailyReward(int p1, List<BagItem> p2, List<BagItem> p3)
 	{
 		Stop();
 	}
 
-	private void OnRecvLastReward(int _1, List<BagItem> _1, List<BagItem> _1)
+	private void OnRecvLastReward(int p1, List<BagItem> p2, List<BagItem> p3)
 	{
 		Stop();
 	}

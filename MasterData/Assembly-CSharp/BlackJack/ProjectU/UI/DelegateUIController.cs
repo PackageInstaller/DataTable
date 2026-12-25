@@ -107,19 +107,19 @@ public class DelegateUIController : UIControllerBase
 		m_progressDetailCtrl = GameObjectUtility.AddControllerToGameObject<DelegateProgressDetailUIController>(m_progressDetailObj);
 	}
 
-	private DelegateSlotItemUIController InitSlot(GameObject _1)
+	private DelegateSlotItemUIController InitSlot(GameObject p1)
 	{
-		DelegateSlotItemUIController delegateSlotItemUIController = GameObjectUtility.AddControllerToGameObject<DelegateSlotItemUIController>(_1);
+		DelegateSlotItemUIController delegateSlotItemUIController = GameObjectUtility.AddControllerToGameObject<DelegateSlotItemUIController>(p1);
 		delegateSlotItemUIController.actionOnHandleBackBtnClick = OnHandleBackBtnClick;
 		delegateSlotItemUIController.actionOnHandleReceiveBtnClick = OnHandleReceiveBtnClick;
 		return delegateSlotItemUIController;
 	}
 
-	private void OnMapItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnMapItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		DelegateMapItemUIController delegateMapItemUIController = GameObjectUtility.AddControllerToGameObject<DelegateMapItemUIController>(_1.obj);
+		DelegateMapItemUIController delegateMapItemUIController = GameObjectUtility.AddControllerToGameObject<DelegateMapItemUIController>(p1.obj);
 		delegateMapItemUIController.actionOnMapItemClick = (Action<DelegateMapItemUIController>)Delegate.Combine(delegateMapItemUIController.actionOnMapItemClick, new Action<DelegateMapItemUIController>(OnMapItemCtrlClick));
-		_1.AddComponent(delegateMapItemUIController);
+		p1.AddComponent(delegateMapItemUIController);
 	}
 
 	private void OnReturnBtnClicked()
@@ -130,19 +130,19 @@ public class DelegateUIController : UIControllerBase
 		}
 	}
 
-	private void OnHandleBackBtnClick(ILBProcessingDelegateMissionBase _1)
+	private void OnHandleBackBtnClick(ILBProcessingDelegateMissionBase p1)
 	{
 		if (actionOnHandleBackBtnClick != null)
 		{
-			actionOnHandleBackBtnClick(_1);
+			actionOnHandleBackBtnClick(p1);
 		}
 	}
 
-	private void OnHandleReceiveBtnClick(ILBProcessingDelegateMissionBase _1)
+	private void OnHandleReceiveBtnClick(ILBProcessingDelegateMissionBase p1)
 	{
 		if (actionOnHandleReceiveBtnClick != null)
 		{
-			actionOnHandleReceiveBtnClick(_1);
+			actionOnHandleReceiveBtnClick(p1);
 		}
 	}
 
@@ -170,13 +170,13 @@ public class DelegateUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateDistricts(Dictionary<int, DelegateDistrictInfo> _1, IEnumerable<ConfigDataDelegateMissionInfo> _1)
+	public void UpdateDistricts(Dictionary<int, DelegateDistrictInfo> p1, IEnumerable<ConfigDataDelegateMissionInfo> p2)
 	{
 		DelegateDistrictInfo delegateDistrictInfo = null;
 		m_districtDataList.Clear();
 		m_itemCtrlList.Clear();
 		m_mapItemPool.ReleaseAll();
-		foreach (KeyValuePair<int, DelegateDistrictInfo> item in _1)
+		foreach (KeyValuePair<int, DelegateDistrictInfo> item in p1)
 		{
 			if (item.Value.isLocked)
 			{
@@ -192,7 +192,7 @@ public class DelegateUIController : UIControllerBase
 		}
 		if (delegateDistrictInfo != null)
 		{
-			foreach (KeyValuePair<int, DelegateDistrictInfo> item2 in _1)
+			foreach (KeyValuePair<int, DelegateDistrictInfo> item2 in p1)
 			{
 				if (item2.Value.isLocked && item2.Value.configInfo != null && !item2.Value.HasLimitTime && delegateDistrictInfo.configInfo.OpenID == item2.Value.configInfo.OpenID)
 				{
@@ -209,16 +209,16 @@ public class DelegateUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateSlots(int _1, List<ILBProcessingDelegateMissionBase> _1, bool _1)
+	public void UpdateSlots(int p1, List<ILBProcessingDelegateMissionBase> p2, bool p3)
 	{
 		bool flag = false;
 		int num = 0;
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p2.Count; i++)
 		{
-			ILBProcessingDelegateMissionBase iLBProcessingDelegateMissionBase = _1.get_Item(i);
-			if (ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(iLBProcessingDelegateMissionBase._0024uqD()).Type == DelegateType.DelegateType_Assist)
+			ILBProcessingDelegateMissionBase iLBProcessingDelegateMissionBase = p2.get_Item(i);
+			if (ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(iLBProcessingDelegateMissionBase._0024wrD()).Type == DelegateType.DelegateType_Assist)
 			{
-				if (iLBProcessingDelegateMissionBase._0024XqD())
+				if (iLBProcessingDelegateMissionBase._0024ZrD())
 				{
 					m_coSlot.transform.SetSiblingIndex(1);
 				}
@@ -226,34 +226,34 @@ public class DelegateUIController : UIControllerBase
 				{
 					m_coSlot.transform.SetAsLastSibling();
 				}
-				m_coSlot.UpdateView(_1: false, iLBProcessingDelegateMissionBase, _1);
+				m_coSlot.UpdateView(p1: false, iLBProcessingDelegateMissionBase, p3);
 				flag = true;
 			}
-			else if (num < m_slotList.Count && !iLBProcessingDelegateMissionBase._0024XqD())
+			else if (num < m_slotList.Count && !iLBProcessingDelegateMissionBase._0024ZrD())
 			{
-				m_slotList.get_Item(num).UpdateView(num >= _1, iLBProcessingDelegateMissionBase, _1);
+				m_slotList.get_Item(num).UpdateView(num >= p1, iLBProcessingDelegateMissionBase, p3);
 				num++;
 			}
 		}
 		for (int j = num; j < m_slotList.Count; j++)
 		{
-			m_slotList.get_Item(j).UpdateView(j >= _1, (ILBProcessingDelegateMissionBase)null, _1);
+			m_slotList.get_Item(j).UpdateView(j >= p1, (ILBProcessingDelegateMissionBase)null, p3);
 		}
-		int completeMissionCount = DelegateUIUtility.GetCompleteMissionCount(_1: true);
+		int completeMissionCount = DelegateUIUtility.GetCompleteMissionCount(p1: true);
 		if (completeMissionCount > 0)
 		{
-			m_stashBtn.SetActiveSafely(_1: true);
+			m_stashBtn.SetActiveSafely(p2: true);
 			m_stashBtn.SetState(DelegateSlotStashButtonUIController.EState.Normal);
 			m_stashBtn.SetCount(completeMissionCount);
 		}
 		else
 		{
-			m_stashBtn.SetActiveSafely(_1: false);
+			m_stashBtn.SetActiveSafely(p2: false);
 		}
 		if (!flag)
 		{
-			List<WaitCooperateDelegateMissionInfo> list = GameStaticVar.gamePlayer._0024FqD();
-			m_coSlot.UpdateView(_1: false, list.GetValueSafely(0), _1);
+			List<WaitCooperateDelegateMissionInfo> p4 = GameStaticVar.gamePlayer._0024HrD();
+			m_coSlot.UpdateView(p1: false, p4.GetValueSafely(0), p3);
 			m_coSlot.transform.SetAsLastSibling();
 		}
 	}
@@ -262,12 +262,12 @@ public class DelegateUIController : UIControllerBase
 	{
 		if (DelegateUIUtility.GetStashMissionSlotCount() > 0)
 		{
-			m_progressDetailCtrl.SetActiveSafely(_1: true);
+			m_progressDetailCtrl.SetActiveSafely(p2: true);
 			m_progressDetailCtrl.UpdateView();
 		}
 		else
 		{
-			m_progressDetailCtrl.SetActiveSafely(_1: false);
+			m_progressDetailCtrl.SetActiveSafely(p2: false);
 		}
 		m_quickUseBtn.SetActiveSafely(DelegateSoulScrollQuickUseUtility.HasQuickUseItemInBag());
 	}
@@ -290,49 +290,49 @@ public class DelegateUIController : UIControllerBase
 		}
 	}
 
-	private int DistrictDataSortor(DelegateDistrictInfo _1, DelegateDistrictInfo _1)
+	private int DistrictDataSortor(DelegateDistrictInfo p1, DelegateDistrictInfo p2)
 	{
 		if (Singleton<GuideManager>.Instance.isGuiding)
 		{
-			bool flag = Singleton<GuideManager>.Instance.NeedSortActorId((int)_1.type);
-			bool flag2 = Singleton<GuideManager>.Instance.NeedSortActorId((int)_1.type);
+			bool flag = Singleton<GuideManager>.Instance.NeedSortActorId((int)p1.type);
+			bool flag2 = Singleton<GuideManager>.Instance.NeedSortActorId((int)p2.type);
 			if (flag != flag2)
 			{
 				return flag2.CompareTo(flag);
 			}
 		}
-		if (_1.HasLimitTime != _1.HasLimitTime)
+		if (p1.HasLimitTime != p2.HasLimitTime)
 		{
-			if (!_1.HasLimitTime)
+			if (!p1.HasLimitTime)
 			{
 				return 1;
 			}
 			return -1;
 		}
-		if (_1.HasLimitTime)
+		if (p1.HasLimitTime)
 		{
-			return _1.configInfo.OpenID - _1.configInfo.OpenID;
+			return p1.configInfo.OpenID - p2.configInfo.OpenID;
 		}
-		if (_1.isLocked != _1.isLocked)
+		if (p1.isLocked != p2.isLocked)
 		{
-			if (!_1.isLocked)
+			if (!p1.isLocked)
 			{
 				return -1;
 			}
 			return 1;
 		}
-		if (_1.configInfo.OpenID != _1.configInfo.OpenID)
+		if (p1.configInfo.OpenID != p2.configInfo.OpenID)
 		{
-			return _1.configInfo.OpenID - _1.configInfo.OpenID;
+			return p1.configInfo.OpenID - p2.configInfo.OpenID;
 		}
-		return _1.configInfo.ID - _1.configInfo.ID;
+		return p1.configInfo.ID - p2.configInfo.ID;
 	}
 
-	private void OnMapItemCtrlClick(DelegateMapItemUIController _1)
+	private void OnMapItemCtrlClick(DelegateMapItemUIController p1)
 	{
 		if (actionOnHandleMapItemClick != null)
 		{
-			actionOnHandleMapItemClick(_1.districtInfo);
+			actionOnHandleMapItemClick(p1.districtInfo);
 		}
 	}
 }

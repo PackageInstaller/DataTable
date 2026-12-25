@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class BattleReportInfoBase
 {
 	[CompilerGenerated]
-	private ulong _0024Rz;
+	private ulong _0024JZ;
 
 	[CompilerGenerated]
-	private long _0024sz;
+	private long _0024kZ;
 
 	[CompilerGenerated]
-	private int _0024Sz;
+	private int _0024KZ;
 
 	public ulong InstanceId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Rz;
+			return _0024JZ;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Rz = value;
+			_0024JZ = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024sz;
+			return _0024kZ;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sz = value;
+			_0024kZ = value;
 		}
 	}
 
@@ -46,18 +46,18 @@ public class BattleReportInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024Sz;
+			return _0024KZ;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Sz = value;
+			_0024KZ = value;
 		}
 	}
 
 	public virtual BattleRecordType BattleRecordType => BattleRecordType.None;
 
-	public virtual string _0024Chd(string _1)
+	public virtual string _0024Eid(string p1)
 	{
 		return null;
 	}

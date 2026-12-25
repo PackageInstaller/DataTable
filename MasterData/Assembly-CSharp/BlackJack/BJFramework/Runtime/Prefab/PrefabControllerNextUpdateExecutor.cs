@@ -7,9 +7,9 @@ public class PrefabControllerNextUpdateExecutor
 {
 	private List<Action> m_nextUpdateExecutionList = new List<Action>();
 
-	public void AddNextUpdateExecution(Action _1)
+	public void AddNextUpdateExecution(Action p1)
 	{
-		m_nextUpdateExecutionList.Add(_1);
+		m_nextUpdateExecutionList.Add(p1);
 	}
 
 	public void Tick()

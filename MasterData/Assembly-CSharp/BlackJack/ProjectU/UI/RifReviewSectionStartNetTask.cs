@@ -10,9 +10,9 @@ public sealed class RifReviewSectionStartNetTask : NetWorkTaskBase
 
 	private BattleBeginInfo m_battleBeginInfo;
 
-	public RifReviewSectionStartNetTask(int _1)
+	public RifReviewSectionStartNetTask(int p1)
 	{
-		m_sectionId = _1;
+		m_sectionId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,10 +33,10 @@ public sealed class RifReviewSectionStartNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnRiftSectionStartAck(int _1, int _1)
+	private void OnRiftSectionStartAck(int p1, int p2)
 	{
-		Result = _1;
-		m_sectionId = _1;
+		Result = p1;
+		m_sectionId = p2;
 		OnTransactionComplete();
 	}
 

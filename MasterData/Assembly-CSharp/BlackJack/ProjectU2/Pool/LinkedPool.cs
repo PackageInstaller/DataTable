@@ -29,22 +29,22 @@ public class LinkedPool<T> : IDisposable, IObjectPool<T> where T : class
 
 	public int CountInactive { get; private set; }
 
-	public LinkedPool(Func<T> _1, Action<T> _1 = null, Action<T> _1 = null, Action<T> _1 = null, bool _1 = true, int _1 = 10000)
+	public LinkedPool(Func<T> p1, Action<T> p2 = null, Action<T> p3 = null, Action<T> p4 = null, bool p5 = true, int p6 = 10000)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("createFunc");
 		}
-		if (_1 <= 0)
+		if (p6 <= 0)
 		{
 			throw new ArgumentException("Max size must be greater than 0", "maxSize");
 		}
-		m_createFunc = _1;
-		m_actionOnGet = _1;
-		m_actionOnRelease = _1;
-		m_actionOnDestroy = _1;
-		m_maxSize = _1;
-		m_collectionCheck = _1;
+		m_createFunc = p1;
+		m_actionOnGet = p2;
+		m_actionOnRelease = p3;
+		m_actionOnDestroy = p4;
+		m_maxSize = p6;
+		m_collectionCheck = p5;
 	}
 
 	public T Get()
@@ -72,18 +72,18 @@ public class LinkedPool<T> : IDisposable, IObjectPool<T> where T : class
 		return val;
 	}
 
-	public PooledObject<T> Get(out T _1)
+	public PooledObject<T> Get(out T p1)
 	{
-		return new PooledObject<T>(_1 = Get(), this);
+		return new PooledObject<T>(p1 = Get(), this);
 	}
 
-	public void Release(T _1)
+	public void Release(T p1)
 	{
 		if (m_collectionCheck)
 		{
 			for (LinkedPoolItem linkedPoolItem = m_poolFirst; linkedPoolItem != null; linkedPoolItem = linkedPoolItem.m_poolNext)
 			{
-				if (linkedPoolItem.m_value == _1)
+				if (linkedPoolItem.m_value == p1)
 				{
 					throw new InvalidOperationException("Trying to release an object that has already been released to the pool.");
 				}
@@ -91,7 +91,7 @@ public class LinkedPool<T> : IDisposable, IObjectPool<T> where T : class
 		}
 		if (m_actionOnRelease != null)
 		{
-			m_actionOnRelease(_1);
+			m_actionOnRelease(p1);
 		}
 		if (CountInactive < m_maxSize)
 		{
@@ -104,7 +104,7 @@ public class LinkedPool<T> : IDisposable, IObjectPool<T> where T : class
 			{
 				m_nextAvailableListItem = linkedPoolItem2.m_poolNext;
 			}
-			linkedPoolItem2.m_value = _1;
+			linkedPoolItem2.m_value = p1;
 			linkedPoolItem2.m_poolNext = m_poolFirst;
 			m_poolFirst = linkedPoolItem2;
 			int countInactive = CountInactive + 1;
@@ -112,7 +112,7 @@ public class LinkedPool<T> : IDisposable, IObjectPool<T> where T : class
 		}
 		else
 		{
-			m_actionOnDestroy?.Invoke(_1);
+			m_actionOnDestroy?.Invoke(p1);
 		}
 	}
 

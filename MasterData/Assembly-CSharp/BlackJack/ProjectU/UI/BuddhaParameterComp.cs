@@ -45,13 +45,13 @@ public class BuddhaParameterComp : MonoBehaviour
 		get
 		{
 			m_selectAffixs.Clear();
-			m_selectAffixs.AddRange(m_affixSelector._0024VnB());
-			m_selectAffixs.AddRange(m_affixSelector._0024wnB());
+			m_selectAffixs.AddRange(m_affixSelector._0024eoB());
+			m_selectAffixs.AddRange(m_affixSelector._0024EoB());
 			return m_selectAffixs;
 		}
 	}
 
-	public List<int> SelectEnemyAffixIds => m_affixSelector._0024wnB();
+	public List<int> SelectEnemyAffixIds => m_affixSelector._0024EoB();
 
 	public string TowerUICommonCtrlState
 	{
@@ -104,16 +104,16 @@ public class BuddhaParameterComp : MonoBehaviour
 		m_controller.TestScrollToEndPoint();
 	}
 
-	public void ShowLevel(int _1, ENBuddhaType _1 = ENBuddhaType.Activity)
+	public void ShowLevel(int p1, ENBuddhaType p2 = ENBuddhaType.Activity)
 	{
 		if (m_curLevelInfo != null)
 		{
-			List<int> list = new List<int>(selectAffixIds);
-			SetLevelAffixList(m_curLevelInfo.LevelType, m_curLevelInfo.ID, list);
+			List<int> p3 = new List<int>(selectAffixIds);
+			SetLevelAffixList(m_curLevelInfo.LevelType, m_curLevelInfo.ID, p3);
 		}
-		m_curBuddhaType = _1;
-		m_curLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
-		m_affixSelector = new BuddhaLevelAffixSelector(_1, BuddhaUIUtil.GetBuddhaInfo(_1));
+		m_curBuddhaType = p2;
+		m_curLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(p1);
+		m_affixSelector = new BuddhaLevelAffixSelector(p1, BuddhaUIUtil.GetBuddhaInfo(p1));
 		m_levelMaxScore = m_curLevelInfo.ScoreMax;
 		if (m_levelMaxScore < 5)
 		{
@@ -136,97 +136,97 @@ public class BuddhaParameterComp : MonoBehaviour
 		}
 	}
 
-	public void SetLevelAffixList(BuddhaLevelType _1, int _1, List<int> _1 = null)
+	public void SetLevelAffixList(BuddhaLevelType p1, int p2, List<int> p3 = null)
 	{
-		GameFunctionType gameFunctionType = ((_1 == BuddhaLevelType.BuddhaLevelType_Daily) ? GameFunctionType.GameFunctionType_BuddhaDailyBattle : GameFunctionType.GameFunctionType_BuddhaChallengeBattle);
+		GameFunctionType p4 = ((p1 == BuddhaLevelType.BuddhaLevelType_Daily) ? GameFunctionType.GameFunctionType_BuddhaDailyBattle : GameFunctionType.GameFunctionType_BuddhaChallengeBattle);
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			projectUPlayerContext.GamePlayer._0024bZd(gameFunctionType, _1);
-			if (_1 != null)
+			projectUPlayerContext.GamePlayer._0024dAD(p4, p2);
+			if (p3 != null)
 			{
-				projectUPlayerContext.GamePlayer._0024AZd(gameFunctionType, _1, _1);
+				projectUPlayerContext.GamePlayer._0024CAD(p4, p2, p3);
 			}
 		}
 	}
 
-	public void UpdateSelectAffix(int _1)
+	public void UpdateSelectAffix(int p1)
 	{
-		bool flag = m_affixSelector._0024VnB().Contains(_1);
-		bool flag2 = m_affixSelector._0024wnB().Contains(_1);
-		bool flag3 = m_curLevelInfo.OurAffixIds.Contains(_1);
-		bool flag4 = m_curLevelInfo.EnemyAffixIds.Contains(_1);
+		bool flag = m_affixSelector._0024eoB().Contains(p1);
+		bool flag2 = m_affixSelector._0024EoB().Contains(p1);
+		bool flag3 = m_curLevelInfo.OurAffixIds.Contains(p1);
+		bool flag4 = m_curLevelInfo.EnemyAffixIds.Contains(p1);
 		if (flag | flag2)
 		{
 			if (flag)
 			{
-				m_affixSelector._0024unB(_1);
+				m_affixSelector._0024CoB(p1);
 			}
 			if (flag2)
 			{
-				m_affixSelector._0024UnB(_1);
+				m_affixSelector._0024doB(p1);
 			}
-			ResetSuffixSelectAffix(_1);
+			ResetSuffixSelectAffix(p1);
 		}
 		else
 		{
-			int _2 = 0;
+			int p2 = 0;
 			if (flag3)
 			{
-				m_affixSelector._0024tnB(_1, out _2);
+				m_affixSelector._0024BoB(p1, out p2);
 			}
 			if (flag4)
 			{
-				m_affixSelector._0024TnB(_1, out _2);
+				m_affixSelector._0024coB(p1, out p2);
 			}
 		}
 	}
 
 	public void ResetSelectAffixs()
 	{
-		List<int> list = m_affixSelector._0024VnB();
-		List<int> list2 = m_affixSelector._0024wnB();
+		List<int> list = m_affixSelector._0024eoB();
+		List<int> list2 = m_affixSelector._0024EoB();
 		for (int num = list.Count - 1; num >= 0; num--)
 		{
-			m_affixSelector._0024unB(list.get_Item(num));
+			m_affixSelector._0024CoB(list.get_Item(num));
 		}
 		for (int num2 = list2.Count - 1; num2 >= 0; num2--)
 		{
-			m_affixSelector._0024UnB(list2.get_Item(num2));
+			m_affixSelector._0024doB(list2.get_Item(num2));
 		}
 	}
 
 	public List<int> GetSelectOurAffixs()
 	{
-		return m_affixSelector._0024VnB();
+		return m_affixSelector._0024eoB();
 	}
 
 	public List<int> GetSelectEnemyAffixs()
 	{
-		return m_affixSelector._0024wnB();
+		return m_affixSelector._0024EoB();
 	}
 
-	public bool IsAffixCanSelect(int _1, out int _1)
+	public bool IsAffixCanSelect(int p1, out int p2)
 	{
-		bool flag = m_curLevelInfo.OurAffixIds.Contains(_1);
-		return m_affixSelector._0024WnB(_1, flag, out _1);
+		bool p3 = m_curLevelInfo.OurAffixIds.Contains(p1);
+		return m_affixSelector._0024foB(p1, p3, out p2);
 	}
 
-	public bool ExistMutexAffix(int _1)
+	public bool ExistMutexAffix(int p1)
 	{
-		return m_affixSelector._0024XnB(_1);
+		return m_affixSelector._0024goB(p1);
 	}
 
-	public bool IsAffixUnlockDepend(int _1)
+	public bool IsAffixUnlockDepend(int p1)
 	{
-		return m_affixSelector._0024ynB(_1);
+		return m_affixSelector._0024GoB(p1);
 	}
 
-	public void ResetMutexSelectAffix(int _1)
+	public void ResetMutexSelectAffix(int p1)
 	{
 		List<int> list = new List<int>();
 		foreach (KeyValuePair<int, ConfigDataBuddhaAffixMutexGroupInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBuddhaAffixMutexGroupInfo())
 		{
-			if (item.Value.MutexAffixIds.Contains(_1))
+			if (item.Value.MutexAffixIds.Contains(p1))
 			{
 				list.AddRange(item.Value.MutexAffixIds);
 			}
@@ -238,21 +238,21 @@ public class BuddhaParameterComp : MonoBehaviour
 			bool flag2 = m_curLevelInfo.EnemyAffixIds.Contains(num);
 			if (flag)
 			{
-				m_affixSelector._0024unB(num);
+				m_affixSelector._0024CoB(num);
 			}
 			else if (flag2)
 			{
-				m_affixSelector._0024UnB(num);
+				m_affixSelector._0024doB(num);
 			}
 		}
 	}
 
-	private void ResetSuffixSelectAffix(int _1)
+	private void ResetSuffixSelectAffix(int p1)
 	{
 		List<int> list = new List<int>();
 		foreach (KeyValuePair<int, ConfigDataBuddhaAffixUnlockDependGroupInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBuddhaAffixUnlockDependGroupInfo())
 		{
-			if (item.Value.OwnedAffixIds.Contains(_1))
+			if (item.Value.OwnedAffixIds.Contains(p1))
 			{
 				list.Add(item.Value.UnlockAffixId);
 			}
@@ -264,38 +264,38 @@ public class BuddhaParameterComp : MonoBehaviour
 			bool flag2 = m_curLevelInfo.EnemyAffixIds.Contains(num);
 			if (flag)
 			{
-				m_affixSelector._0024unB(num);
+				m_affixSelector._0024CoB(num);
 			}
 			else if (flag2)
 			{
-				m_affixSelector._0024UnB(num);
+				m_affixSelector._0024doB(num);
 			}
 		}
 	}
 
 	private void GetLevelAffixList()
 	{
-		GameFunctionType gameFunctionType = ((m_curLevelInfo.LevelType == BuddhaLevelType.BuddhaLevelType_Daily) ? GameFunctionType.GameFunctionType_BuddhaDailyBattle : GameFunctionType.GameFunctionType_BuddhaChallengeBattle);
+		GameFunctionType p = ((m_curLevelInfo.LevelType == BuddhaLevelType.BuddhaLevelType_Daily) ? GameFunctionType.GameFunctionType_BuddhaDailyBattle : GameFunctionType.GameFunctionType_BuddhaChallengeBattle);
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		int  = 0;
-		projectUPlayerContext.GamePlayer._0024BZd(gameFunctionType, m_curLevelInfo.ID, out var _2);
-		if (_2 == null)
+		int p2 = 0;
+		projectUPlayerContext.GamePlayer._0024DAD(p, m_curLevelInfo.ID, out var p3);
+		if (p3 == null)
 		{
 			return;
 		}
-		for (int i = 0; i < _2.Count; i++)
+		for (int i = 0; i < p3.Count; i++)
 		{
-			int num = _2.get_Item(i);
+			int num = p3.get_Item(i);
 			if (m_curLevelInfo.OurAffixIds.Contains(num))
 			{
-				m_affixSelector._0024tnB(num, out );
+				m_affixSelector._0024BoB(num, out p2);
 			}
 			else
 			{
-				m_affixSelector._0024TnB(num, out );
+				m_affixSelector._0024coB(num, out p2);
 			}
 		}
 	}
@@ -306,10 +306,10 @@ public class BuddhaParameterComp : MonoBehaviour
 		return Mathf.Max(((groupLevels != null && groupLevels.Count > 0) ? groupLevels.get_Item(groupLevels.Count - 1) : null)?.ScoreMax ?? 0, m_curLevelInfo.ScoreMax);
 	}
 
-	public void UpdateSelectAffixScore(int _1, bool _1)
+	public void UpdateSelectAffixScore(int p1, bool p2)
 	{
 		lastSelectScore = m_selectScore;
-		m_selectScore = _1;
-		m_isInitLevelUpdateScore = _1;
+		m_selectScore = p1;
+		m_isInitLevelUpdateScore = p2;
 	}
 }

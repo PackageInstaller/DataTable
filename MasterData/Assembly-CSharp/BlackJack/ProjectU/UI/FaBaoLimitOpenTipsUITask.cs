@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FaBaoLimitOpenTipsUITask(string _1) : UITask(typeof(FaBaoLimitOpenTipsUITask).Name)
+public class FaBaoLimitOpenTipsUITask(string p1) : UITask(typeof(FaBaoLimitOpenTipsUITask).Name)
 {
 	private FaBaoLimitOpenUIController m_mainUICtrl;
 
@@ -38,8 +38,8 @@ public class FaBaoLimitOpenTipsUITask(string _1) : UITask(typeof(FaBaoLimitOpenT
 
 	public static FaBaoLimitOpenTipsUITask StartUiTask()
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, typeof(FaBaoLimitOpenTipsUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is FaBaoLimitOpenTipsUITask result))
+		UIIntentReturnable p = new UIIntentReturnable(null, typeof(FaBaoLimitOpenTipsUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is FaBaoLimitOpenTipsUITask result))
 		{
 			Debug.LogError("start FaBaoLimitOpenTipsUITask error! ");
 			return null;
@@ -49,7 +49,7 @@ public class FaBaoLimitOpenTipsUITask(string _1) : UITask(typeof(FaBaoLimitOpenT
 
 	public static bool IsShowRedPoint()
 	{
-		if (GameStaticVar.gamePlayer._0024fSD().Any())
+		if (GameStaticVar.gamePlayer._0024hTD().Any())
 		{
 			return LocalUserConfig.Instance.Data.IsShowFaBaoLimitOpenRedPoint;
 		}
@@ -89,7 +89,7 @@ public class FaBaoLimitOpenTipsUITask(string _1) : UITask(typeof(FaBaoLimitOpenT
 		}
 	}
 
-	private void OnBgBtnClick(UIControllerBase _1)
+	private void OnBgBtnClick(UIControllerBase p1)
 	{
 		Pause();
 		if (WorldMapUITask.Instance != null)

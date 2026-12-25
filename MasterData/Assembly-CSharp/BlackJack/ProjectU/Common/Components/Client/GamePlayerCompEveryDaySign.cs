@@ -5,10 +5,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompEveryDaySign : GamePlayerCompEveryDaySignBase, IGamePlayerCompEveryDaySign, IGamePlayerCompEveryDaySignBase, IGamePlayerComp, IGamePlayerEveryDaySignBase, IGamePlayerEveryDaySign
 {
-	private IEveryDaySignDataContainer _0024Qdb;
+	private IEveryDaySignDataContainer _0024oDb;
 
-	public GamePlayerCompEveryDaySign(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompEveryDaySign(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -18,13 +18,13 @@ public class GamePlayerCompEveryDaySign : GamePlayerCompEveryDaySignBase, IGameP
 		{
 			return false;
 		}
-		_0024Qdb = m_dcBase as IEveryDaySignDataContainer;
+		_0024oDb = m_dcBase as IEveryDaySignDataContainer;
 		return true;
 	}
 
-	public void _0024xVd(DateTime _1, int _1)
+	public void _0024zWd(DateTime p1, int p2)
 	{
-		_0024Qdb._0024oXe(_1);
-		_0024Qdb._0024hED(_1);
+		_0024oDb._0024dze(p1);
+		_0024oDb._0024jFD(p2);
 	}
 }

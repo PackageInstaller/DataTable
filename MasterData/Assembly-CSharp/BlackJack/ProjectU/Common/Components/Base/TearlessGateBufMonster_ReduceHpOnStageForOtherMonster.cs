@@ -4,19 +4,19 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TearlessGateBufMonster_ReduceHpOnStageForOtherMonster : TearlessGateBufTriggerable
 {
-	public TearlessGateBufMonster_ReduceHpOnStageForOtherMonster(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1)
-		: base(_1, _1, _1)
+	public TearlessGateBufMonster_ReduceHpOnStageForOtherMonster(int p1, IGamePlayerTearlessGateEnv p2, ITearlessGateBufOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	protected override void _0024cpe()
+	protected override void _0024rqe()
 	{
 		List<Grid2D> list = null;
-		Grid2D grid2D = _0024Zmc();
-		TearlessGateGridInfo[,] array = m_env._0024aOe();
+		Grid2D p = _0024Nnc();
+		TearlessGateGridInfo[,] array = m_env._0024pPe();
 		foreach (TearlessGateGridInfo tearlessGateGridInfo in array)
 		{
-			if (tearlessGateGridInfo.GridState == TearlessGateGridState.Reveal && tearlessGateGridInfo is TearlessGateBattleGridInfo tearlessGateBattleGridInfo && !tearlessGateBattleGridInfo._0024BMb() && !Grid2D._0024bfb(tearlessGateBattleGridInfo.Pos, grid2D))
+			if (tearlessGateGridInfo.GridState == TearlessGateGridState.Reveal && tearlessGateGridInfo is TearlessGateBattleGridInfo tearlessGateBattleGridInfo && !tearlessGateBattleGridInfo._0024Hnb() && !Grid2D._0024hFb(tearlessGateBattleGridInfo.Pos, p))
 			{
 				if (list == null)
 				{
@@ -27,17 +27,17 @@ public class TearlessGateBufMonster_ReduceHpOnStageForOtherMonster : TearlessGat
 		}
 		if (list != null)
 		{
-			int num = (_0024PMc() ? _0024pMc() : 0);
-			m_env._0024yoe(_0024pMc(), num, list);
+			int p2 = (_0024DNc() ? _0024dNc() : 0);
+			m_env._0024nPe(_0024dNc(), p2, list);
 		}
 	}
 
-	private int _0024pMc()
+	private int _0024dNc()
 	{
 		return Config.P1;
 	}
 
-	private bool _0024PMc()
+	private bool _0024DNc()
 	{
 		return Config.P2 != 0;
 	}

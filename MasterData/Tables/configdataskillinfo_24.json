@@ -1,5 +1,56 @@
 [
   {
+    "ID": 61115530,
+    "VersionTag": 58,
+    "CanBeATrigerSrc": true,
+    "SkillFuncType": "SkillFuncType_NonNormal",
+    "SkillDamageType": "SkillDamageType_Magic",
+    "DefendSubSrc": 2,
+    "DefendSubConvertRatio": 10000,
+    "ActorSign": "ActorSign_Shadow",
+    "PropertiesList": [
+      {
+        "Id": "PropertiesId_SkillDamagePropAddParam2",
+        "Value": 4000
+      }
+    ],
+    "BufIds4SelfBeforeCastSkill": [
+      741155054
+    ],
+    "BufIds4SelfAfterCastSkill": [
+      741155053,
+      741155095
+    ],
+    "GridSelectFormType": "SkillFormType_Dir",
+    "GridSelectCond": [
+      "SkillTargetGridSelectCondType_Dir"
+    ],
+    "CastAreaFormType": "SkillFormType_Line5",
+    "CastTargetFilterType": "SkillCastTargetFilterType_NotFriendly",
+    "SkillTargetMax": -1,
+    "DisperseTargetMax": -1,
+    "CastWeight": 40,
+    "AISkillCastType": "AISkillCastType_Normal",
+    "CameraFocusType": "CameraFocusType_Target",
+    "CastSkillBehaviorIds": [
+      611155030
+    ],
+    "OnHitRestrainEffect": 800001015,
+    "OnHitDefenseEffect": 800001001,
+    "IsDisplayOnUI": true,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/EXSkill_1832.png@EXSkill_1832",
+    "DimIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/EXSkill_1832.png@EXSkill_1832",
+    "SkillEffectType": "SkillEffectType_DirDamage",
+    "SkillCD": 3,
+    "SkillPointsCost": 1,
+    "SkillFlag": 160,
+    "SkillGroupSet": 412,
+    "BattlePower": 201,
+    "SkillTypeDescStrKey": "ST:99931",
+    "NameStrKey": "ST:241309",
+    "SkillDescStrKey": "ST:266611"
+  },
+  {
     "ID": 61115540,
     "VersionTag": 58,
     "CanBeATrigerSrc": true,
@@ -3445,10 +3496,8 @@
         "Value": 10000
       }
     ],
-    "BufIds4TargetBeforeCastSkillAndBuffTrigger": [
-      741159198,
-      741159199,
-      741159200
+    "BufIds4SelfBeforeCastSkillAndBuffTrigger": [
+      741159211
     ],
     "GridSelectFormType": "SkillFormType_Rhombus3",
     "GridSelectCond": [
@@ -3496,10 +3545,8 @@
         "Value": 15000
       }
     ],
-    "BufIds4TargetBeforeCastSkillAndBuffTrigger": [
-      741159198,
-      741159199,
-      741159200
+    "BufIds4SelfBeforeCastSkillAndBuffTrigger": [
+      741159211
     ],
     "BufIds4SelfAfterCastSkill": [
       741159204
@@ -3551,10 +3598,8 @@
         "Value": 15000
       }
     ],
-    "BufIds4TargetBeforeCastSkillAndBuffTrigger": [
-      741159198,
-      741159199,
-      741159200
+    "BufIds4SelfBeforeCastSkillAndBuffTrigger": [
+      741159211
     ],
     "BufIds4SelfAfterCastSkill": [
       741159204
@@ -4834,53 +4879,5 @@
     "SkillTypeDescStrKey": "ST:99931",
     "NameStrKey": "ST:32401",
     "SkillDescStrKey": "ST:164439"
-  },
-  {
-    "ID": 61120002,
-    "CanBeATrigerSrc": true,
-    "SkillDamageType": "SkillDamageType_Magic",
-    "DefendSubSrc": 2,
-    "DefendSubConvertRatio": 10000,
-    "ActorSign": "ActorSign_Ice",
-    "PropertiesList": [
-      {
-        "Id": "PropertiesId_SkillDamagePropAddParam2",
-        "Value": 15000
-      }
-    ],
-    "BufIds4TargetAfterCastSkill": [
-      700000733
-    ],
-    "GridSelectFormType": "SkillFormType_Rhombus2",
-    "GridSelectCond": [
-      "SkillTargetGridSelectCondType_NotFriendly"
-    ],
-    "CastAreaFormType": "SkillFormType_SingleGridOrSelf",
-    "CastTargetFilterType": "SkillCastTargetFilterType_NotFriendly",
-    "SkillTargetMax": -1,
-    "DisperseTargetMax": -1,
-    "CastWeight": 2,
-    "AISkillCastType": "AISkillCastType_Normal",
-    "IsFadeCamera": 1,
-    "CameraFocusType": "CameraFocusType_Target",
-    "NormalAttackBehaviorIds": [
-      611200121
-    ],
-    "FightBackBehaviorIds": [
-      611200121
-    ],
-    "OnHitRestrainEffect": 800001012,
-    "OnHitDefenseEffect": 800001001,
-    "IsDisplayOnUI": true,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_Ice_1002.png@Skill_Ice_1002",
-    "DimIcon": "Assets/GameProject/RuntimeAssets/UI/DynamicUIAtlas/SkillIconAtlas/Skill_0014_2.png@Skill_0014_2",
-    "SkillCD": 2,
-    "SkillPointsCost": 2,
-    "SkillFlag": 2055,
-    "SkillGroupSet": 212,
-    "BattlePower": 401,
-    "SkillTypeDescStrKey": "ST:99931",
-    "NameStrKey": "ST:9140",
-    "SkillDescStrKey": "ST:127976"
   }
 ]

@@ -4,56 +4,56 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public class BattleCompFight4PVPSouShenCard(IBattleCompOwner _1, uint _1) : BattleCompFight4SouShenCard(_1, _1)
+public class BattleCompFight4PVPSouShenCard(IBattleCompOwner p1, uint p2) : BattleCompFight4SouShenCard(p1, p2)
 {
-	private uint _0024gt;
+	private uint _0024Qt;
 
 	protected Dictionary<ControllerId, uint> m_teamInputTimeouts = new Dictionary<ControllerId, uint>();
 
-	public override bool _0024BDC()
+	public override bool _0024WeC()
 	{
-		if (!base._0024BDC())
+		if (!base._0024WeC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override void _0024KUC(BattleEvent _1)
+	public override void _0024lVC(BattleEvent p1)
 	{
-		base._0024KUC(_1);
-		if (_1._0024GYA() == BattleEventType.BattleEventType_OnBattleCampStart && _1 is BattleEventOnBattleCampStart battleEventOnBattleCampStart)
+		base._0024lVC(p1);
+		if (p1._0024bzA() == BattleEventType.BattleEventType_OnBattleCampStart && p1 is BattleEventOnBattleCampStart battleEventOnBattleCampStart)
 		{
-			_0024NOA(battleEventOnBattleCampStart.Camp);
+			_0024FpA(battleEventOnBattleCampStart.Camp);
 		}
 	}
 
-	private void _0024NOA(BattleCamp _1)
+	private void _0024FpA(BattleCamp p1)
 	{
-		ControllerId controllerId = BattleTeamControllerHelper._0024Beb(_1, 0);
-		if (!(m_compActorContainer._0024MUC(controllerId) is BattleTeamPlayer battleTeamPlayer))
+		ControllerId controllerId = BattleTeamControllerHelper._0024hEb(p1, 0);
+		if (!(m_compActorContainer._0024nVC(controllerId) is BattleTeamPlayer battleTeamPlayer))
 		{
 			return;
 		}
-		base._0024gYC();
-		uint num = _0024gt;
+		base._0024hZC();
+		uint num = _0024Qt;
 		if (num == 0)
 		{
 			num = (uint)(ConfigDataSouShenPVPConstInfo.ConstValue.TeamInputFireTimeout * 1000);
-			if (m_compController._0024QDC(controllerId))
+			if (m_compController._0024LEC(controllerId))
 			{
 				num += m_playerTeamInputTimeout;
 			}
 		}
 		if (num >= m_playerTeamInputTimeout)
 		{
-			num += _0024JYC();
+			num += _0024KZC();
 		}
 		m_teamInputTimeouts.set_Item(controllerId, num);
-		DebugUtility._0024qdb("[SouShen] BattleCompFight4PVPSouShenCard - OnBattleCampStart do ResetInputDuration inputTimeout:{0} IsTrusteeship:{1} controller:{2}", num, battleTeamPlayer._0024JIA(), controllerId);
+		DebugUtility._0024VDb("[SouShen] BattleCompFight4PVPSouShenCard - OnBattleCampStart do ResetInputDuration inputTimeout:{0} IsTrusteeship:{1} controller:{2}", num, battleTeamPlayer._0024zIA(), controllerId);
 	}
 
-	public override bool _0024hYC()
+	public override bool _0024iZC()
 	{
 		if (m_state == BattleFightState.Inited)
 		{
@@ -61,80 +61,80 @@ public class BattleCompFight4PVPSouShenCard(IBattleCompOwner _1, uint _1) : Batt
 		}
 		if (m_state == BattleFightState.InCampAction)
 		{
-			return !_0024HzC();
+			return !_0024Iad();
 		}
 		return true;
 	}
 
-	public override void _0024HYC(int _1)
+	public override void _0024IZC(int p1)
 	{
-		_0024gt = (uint)_1;
+		_0024Qt = (uint)p1;
 	}
 
-	public override int _0024iYC(ControllerId _1)
+	public override int _0024jZC(ControllerId p1)
 	{
 		if (m_currInTurnTeam == null)
 		{
-			DebugUtility._0024rdb("[SouShen] GetNextTeamInputTimeout controlerId:{0} m_currInTurnTeam == null", _1);
+			DebugUtility._0024WDb("[SouShen] GetNextTeamInputTimeout controlerId:{0} m_currInTurnTeam == null", p1);
 			return 0;
 		}
-		BattleCamp battleCamp = m_currInTurnTeam._0024NHA();
-		BattleCamp battleCamp2 = BattleCamp.Attack;
+		BattleCamp battleCamp = m_currInTurnTeam._0024ciA();
+		BattleCamp p2 = BattleCamp.Attack;
 		if (battleCamp == BattleCamp.Attack)
 		{
-			battleCamp2 = BattleCamp.Defend;
+			p2 = BattleCamp.Defend;
 		}
-		ControllerId controllerId = BattleTeamControllerHelper._0024Beb(battleCamp2, 0);
-		if (!(m_compActorContainer._0024MUC(controllerId) is BattleTeamPlayer))
+		ControllerId p3 = BattleTeamControllerHelper._0024hEb(p2, 0);
+		if (!(m_compActorContainer._0024nVC(p3) is BattleTeamPlayer))
 		{
 			return 0;
 		}
 		uint num = (uint)(ConfigDataSouShenPVPConstInfo.ConstValue.TeamInputFireTimeout * 1000);
-		if (m_compController._0024QDC(controllerId))
+		if (m_compController._0024LEC(p3))
 		{
 			num += m_playerTeamInputTimeout;
 		}
 		return (int)num;
 	}
 
-	protected override void _0024gYC()
+	protected override void _0024hZC()
 	{
 	}
 
-	private uint _0024oOA()
+	private uint _0024gpA()
 	{
 		return (uint)(ConfigDataSouShenPVPConstInfo.ConstValue.AutoActionTime * 1000);
 	}
 
-	public override void _0024CDC(uint _1)
+	public override void _0024XeC(uint p1)
 	{
-		base._0024CDC(_1);
+		base._0024XeC(p1);
 	}
 
-	public override DateTime _0024IYC()
+	public override DateTime _0024JZC()
 	{
-		ControllerId key = m_currInTurnTeam._0024oHA();
+		ControllerId key = m_currInTurnTeam._0024CiA();
 		uint value = 0u;
 		m_teamInputTimeouts.TryGetValue(key, out value);
 		if (value >= m_playerTeamInputTimeout)
 		{
-			value -= _0024JYC();
+			value -= _0024KZC();
 		}
-		return m_compFormationSetup._0024AXC().AddMilliseconds(value);
+		return m_compFormationSetup._0024bYC().AddMilliseconds(value);
 	}
 
-	protected override void _0024uyC(uint _1)
+	protected override void _0024vzC(uint p1)
 	{
 	}
 
-	public override bool _0024SyC(ControllerId _1, GiveUpType _1, out int _1)
+	public override bool _0024TzC(ControllerId p1, GiveUpType p2, out int p3)
 	{
-		_0024fQA(_1, _1);
-		if (!m_compFormationSetup._0024fXC())
+		_0024yQA(p1, p2);
+		if (!m_compFormationSetup._0024FYC())
 		{
-			base._0024SyC(_1, _1, out _1);
+			base._0024TzC(p1, p2, out p3);
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 }

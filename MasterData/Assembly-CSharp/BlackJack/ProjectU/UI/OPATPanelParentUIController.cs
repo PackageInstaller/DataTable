@@ -60,28 +60,28 @@ public class OPATPanelParentUIController : MonoBehaviour
 		AddConfigInfo(OperationalActivityType.OperationalActivityType_ReinforceSkill, typeof(OPATPanelReinfroceSkillUICtrl));
 	}
 
-	private void AddConfigInfo(OperationalActivityType _1, Type _1)
+	private void AddConfigInfo(OperationalActivityType p1, Type p2)
 	{
 		if (m_panelConfig == null)
 		{
 			m_panelConfig = new Dictionary<OperationalActivityType, OPATPanelConfig>();
 		}
-		m_panelConfig.set_Item(_1, new OPATPanelConfig
+		m_panelConfig.set_Item(p1, new OPATPanelConfig
 		{
-			m_panelType = _1
+			m_panelType = p2
 		});
 	}
 
-	public void OpenInfo(ILBOperationalActivityBase _1)
+	public void OpenInfo(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		OPATPanelBaseUIController activityPanel = GetActivityPanel(_1);
+		OPATPanelBaseUIController activityPanel = GetActivityPanel(p1);
 		if (null != activityPanel)
 		{
-			activityPanel.OpenInfo(_1);
+			activityPanel.OpenInfo(p1);
 		}
 		for (int i = 0; i < transform.childCount; i++)
 		{
@@ -94,18 +94,18 @@ public class OPATPanelParentUIController : MonoBehaviour
 		}
 	}
 
-	public void UpdateInfo(ILBOperationalActivityBase _1)
+	public void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		OPATPanelBaseUIController activityPanel = GetActivityPanel(_1, _1: false);
+		OPATPanelBaseUIController activityPanel = GetActivityPanel(p1, p2: false);
 		if (null != activityPanel)
 		{
-			activityPanel.UpdateInfo(_1);
+			activityPanel.UpdateInfo(p1);
 		}
 	}
 
-	public void CloseInfo(ILBOperationalActivityBase _1)
+	public void CloseInfo(ILBOperationalActivityBase p1)
 	{
-		OPATPanelBaseUIController activityPanel = GetActivityPanel(_1, _1: false);
+		OPATPanelBaseUIController activityPanel = GetActivityPanel(p1, p2: false);
 		if (null != activityPanel)
 		{
 			activityPanel.CloseInfo();
@@ -125,13 +125,13 @@ public class OPATPanelParentUIController : MonoBehaviour
 		}
 	}
 
-	private OPATPanelBaseUIController GetActivityPanel(ILBOperationalActivityBase _1, bool _1 = true)
+	private OPATPanelBaseUIController GetActivityPanel(ILBOperationalActivityBase p1, bool p2 = true)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		OperationalActivityType activityClientControllerType = OperateActivityUIUtil.GetActivityClientControllerType(_1);
+		OperationalActivityType activityClientControllerType = OperateActivityUIUtil.GetActivityClientControllerType(p1);
 		bool flag = m_panelConfig.TryGetValue(activityClientControllerType, out var value);
 		if (!flag)
 		{
@@ -142,17 +142,17 @@ public class OPATPanelParentUIController : MonoBehaviour
 		{
 			Transform child = transform.GetChild(i);
 			OPATPanelBaseUIController oPATPanelBaseUIController = ((null != child) ? child.GetComponent<OPATPanelBaseUIController>() : null);
-			if (null != oPATPanelBaseUIController && oPATPanelBaseUIController.ActivityInstanceId == _1._0024PIe())
+			if (null != oPATPanelBaseUIController && oPATPanelBaseUIController.ActivityInstanceId == p1._0024Eke())
 			{
 				return oPATPanelBaseUIController;
 			}
 		}
-		string advertisingImage = _1._0024QIe().AdvertisingImage;
-		if (((_1 && _1 != null) & flag) && !string.IsNullOrEmpty(advertisingImage))
+		string advertisingImage = p1._0024Fke().AdvertisingImage;
+		if (((p2 && p1 != null) & flag) && !string.IsNullOrEmpty(advertisingImage))
 		{
 			GameObject asset = AssetUtility.GetAsset<GameObject>(advertisingImage);
 			GameObject gameObject = ((asset != null) ? GameObjectInstanteUtil.Instantiate(asset, transform) : null);
-			OPATPanelBaseUIController oPATPanelBaseUIController2 = ((gameObject != null) ? (gameObject.AddComponent(value.GetPanelType(_1)) as OPATPanelBaseUIController) : null);
+			OPATPanelBaseUIController oPATPanelBaseUIController2 = ((gameObject != null) ? (gameObject.AddComponent(value.GetPanelType(p1)) as OPATPanelBaseUIController) : null);
 			if (null != oPATPanelBaseUIController2)
 			{
 				oPATPanelBaseUIController2.m_onPanelItemClickCb = OnPanelItemClick;
@@ -162,11 +162,11 @@ public class OPATPanelParentUIController : MonoBehaviour
 		return null;
 	}
 
-	private void OnPanelItemClick(ILBOperationalActivityBase _1, ActivityParam _1)
+	private void OnPanelItemClick(ILBOperationalActivityBase p1, ActivityParam p2)
 	{
 		if (EventPanelItemClickCb != null)
 		{
-			EventPanelItemClickCb(_1, _1);
+			EventPanelItemClickCb(p1, p2);
 		}
 	}
 }

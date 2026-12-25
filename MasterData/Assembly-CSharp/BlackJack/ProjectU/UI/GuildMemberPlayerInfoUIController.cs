@@ -51,16 +51,16 @@ public class GuildMemberPlayerInfoUIController : MonoBehaviour
 		m_kickOut.onClick.AddListener(OnKickOutBtnClick);
 		m_transfer.onClick.AddListener(OnDemiseBtnClick);
 		m_impeach.onClick.AddListener(OnImpeachBtnClick);
-		m_leaveUnion.SetActiveSafely(_1: false);
-		m_vp.SetActiveSafely(_1: true);
-		m_kickOut.SetActiveSafely(_1: true);
-		m_transfer.SetActiveSafely(_1: true);
-		m_dissoulution.SetActiveSafely(_1: false);
+		m_leaveUnion.SetActiveSafely(p2: false);
+		m_vp.SetActiveSafely(p2: true);
+		m_kickOut.SetActiveSafely(p2: true);
+		m_transfer.SetActiveSafely(p2: true);
+		m_dissoulution.SetActiveSafely(p2: false);
 	}
 
-	public void ShowInfo(string _1)
+	public void ShowInfo(string p1)
 	{
-		GuildTitle titleByUserId = GuildUIUtil.GetTitleByUserId(_1);
+		GuildTitle titleByUserId = GuildUIUtil.GetTitleByUserId(p1);
 		GuildMemberInfo myGuildMemberInfo = GuildUIUtil.GetMyGuildMemberInfo();
 		bool flag = ((myGuildMemberInfo != null && myGuildMemberInfo.Title == GuildTitle.Chairman) ? true : false);
 		bool flag2 = ((myGuildMemberInfo != null && myGuildMemberInfo.Title == GuildTitle.ViceChairman) ? true : false);
@@ -70,10 +70,10 @@ public class GuildMemberPlayerInfoUIController : MonoBehaviour
 		m_vp.GetComponent<CommonUIStateController>().SetToUIStateExtra((titleByUserId == GuildTitle.ViceChairman) ? "RevokeVp" : "SetVp");
 		m_vp.SetActiveSafely(flag);
 		m_transfer.SetActiveSafely(flag && titleByUserId == GuildTitle.ViceChairman);
-		m_transfer.transform.Find("Text").GetComponent<Text>().text = ((_1 == GuildUIUtil.GetDemiseTargetId()) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildCancelTransfer) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildTransfer));
+		m_transfer.transform.Find("Text").GetComponent<Text>().text = ((p1 == GuildUIUtil.GetDemiseTargetId()) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildCancelTransfer) : ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildTransfer));
 		m_impeach.SetActiveSafely((flag2 | flag3) && titleByUserId == GuildTitle.Chairman);
-		m_pvpButton.SetActiveSafely(_1 != GameStaticVar.gamePlayer._0024ojD());
-		m_pvpAreaButton.SetActiveSafely(_1 != GameStaticVar.gamePlayer._0024ojD());
+		m_pvpButton.SetActiveSafely(p1 != GameStaticVar.gamePlayer._0024qkD());
+		m_pvpAreaButton.SetActiveSafely(p1 != GameStaticVar.gamePlayer._0024qkD());
 	}
 
 	private void OnKickOutBtnClick()

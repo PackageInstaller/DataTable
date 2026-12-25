@@ -39,19 +39,19 @@ public class TianDiJourneyItemPlay : TianDiJourneyUIDetailItemBase
 	[AutoBind("./Item/ShizhixiLevel", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_stateShizhixi;
 
-	public override void UpdateView(TianDiJourneyMilestoneItem _1)
+	public override void UpdateView(TianDiJourneyMilestoneItem p1)
 	{
-		UpdateTimeText(_1, m_timeTxt);
-		switch (_1.MilestoneItemType)
+		UpdateTimeText(p1, m_timeTxt);
+		switch (p1.MilestoneItemType)
 		{
 		case TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_GamePlay_Clique:
-			UpdateCliqueChallengeInfo(_1 as TianDiJourneyMilestoneItem_CliqueChallenge);
+			UpdateCliqueChallengeInfo(p1 as TianDiJourneyMilestoneItem_CliqueChallenge);
 			break;
 		case TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_GamePlay_YiJianLu:
-			UpdateYiJianLuInfo(_1);
+			UpdateYiJianLuInfo(p1);
 			break;
 		case TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_GamePlay_Rift:
-			UpdateRiftInfo(_1);
+			UpdateRiftInfo(p1);
 			break;
 		default:
 			Debug.LogError("TianDiJourneyItemPlay no valid Type");
@@ -59,9 +59,9 @@ public class TianDiJourneyItemPlay : TianDiJourneyUIDetailItemBase
 		}
 	}
 
-	public void UpdateCliqueChallengeInfo(TianDiJourneyMilestoneItem_CliqueChallenge _1)
+	public void UpdateCliqueChallengeInfo(TianDiJourneyMilestoneItem_CliqueChallenge p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("TianDiJourneyItemPlay.UpdateCliqueChallengeInfo data is null");
 			return;
@@ -70,10 +70,10 @@ public class TianDiJourneyItemPlay : TianDiJourneyUIDetailItemBase
 		{
 			m_stateCtrl.SetToUIStateExtra("Menpai");
 		}
-		ConfigDataTianDiJourneyMilestoneTypeInfo configDataTianDiJourneyMilestoneTypeInfo = ConfigDataLoader.Instance.GetConfigDataTianDiJourneyMilestoneTypeInfo((int)_1.MilestoneItemType);
-		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(_1.CliqueType);
-		m_cliqueNormalObj.SetActiveSafely(_1.Mode == 1);
-		m_cliqueChallengeObj.SetActiveSafely(_1.Mode == 2);
+		ConfigDataTianDiJourneyMilestoneTypeInfo configDataTianDiJourneyMilestoneTypeInfo = ConfigDataLoader.Instance.GetConfigDataTianDiJourneyMilestoneTypeInfo((int)p1.MilestoneItemType);
+		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(p1.CliqueType);
+		m_cliqueNormalObj.SetActiveSafely(p1.Mode == 1);
+		m_cliqueChallengeObj.SetActiveSafely(p1.Mode == 2);
 		if (m_image != null)
 		{
 			m_image.sprite = AssetUtility.GetSprite(configDataCliqueChallengeCliqueInfo.JourneyIconPath);
@@ -81,13 +81,13 @@ public class TianDiJourneyItemPlay : TianDiJourneyUIDetailItemBase
 		}
 		if (m_cliqueText != null)
 		{
-			m_cliqueText.text = string.Format(ConfigDataUtils._0024MGb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024MGb(configDataCliqueChallengeCliqueInfo.NameStrKey));
+			m_cliqueText.text = string.Format(ConfigDataUtils._0024Shb(configDataTianDiJourneyMilestoneTypeInfo.ShowTextStrKey), ConfigDataUtils._0024Shb(configDataCliqueChallengeCliqueInfo.NameStrKey));
 		}
 	}
 
-	public void UpdateYiJianLuInfo(TianDiJourneyMilestoneItem _1)
+	public void UpdateYiJianLuInfo(TianDiJourneyMilestoneItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("TianDiJourneyItemPlay.UpdateYiJianLuInfo data is null");
 			return;
@@ -101,16 +101,16 @@ public class TianDiJourneyItemPlay : TianDiJourneyUIDetailItemBase
 			m_image.sprite = AssetUtility.GetSprite("Assets/GameProject/RuntimeAssets/UI/UIImage/BadgeImage_ABS/Licheng_12.png@Licheng_12");
 			m_image.SetNativeSize();
 		}
-		ConfigDataSwordCompetitionChapterInfo configDataSwordCompetitionChapterInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionChapterInfo(_1.KeyId);
+		ConfigDataSwordCompetitionChapterInfo configDataSwordCompetitionChapterInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionChapterInfo(p1.KeyId);
 		if (m_yiJianLuText != null)
 		{
-			m_yiJianLuText.text = ConfigDataUtils._0024MGb(configDataSwordCompetitionChapterInfo.NameStrKey);
+			m_yiJianLuText.text = ConfigDataUtils._0024Shb(configDataSwordCompetitionChapterInfo.NameStrKey);
 		}
 	}
 
-	public void UpdateRiftInfo(TianDiJourneyMilestoneItem _1)
+	public void UpdateRiftInfo(TianDiJourneyMilestoneItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("TianDiJourneyItemPlay.UpdateRiftInfo data is null");
 			return;
@@ -119,7 +119,7 @@ public class TianDiJourneyItemPlay : TianDiJourneyUIDetailItemBase
 		{
 			m_stateCtrl.SetToUIStateExtra("Shizhixi");
 		}
-		ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(_1.KeyId);
+		ConfigDataRiftChapterInfo configDataRiftChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftChapterInfo(p1.KeyId);
 		ConfigDataRiftBookInfo configDataRiftBookInfo = null;
 		foreach (ConfigDataRiftBookInfo value in ConfigDataLoader.Instance.GetAllConfigDataRiftBookInfo().Values)
 		{
@@ -131,27 +131,27 @@ public class TianDiJourneyItemPlay : TianDiJourneyUIDetailItemBase
 		}
 		if (m_image != null)
 		{
-			string text = ((configDataRiftBookInfo != null) ? configDataRiftBookInfo.JourneyIconPath : "Assets/GameProject/RuntimeAssets/UI/UIImage/BadgeImage_ABS/Licheng_03.png@Licheng_03");
-			m_image.sprite = AssetUtility.GetSprite(text);
+			string p2 = ((configDataRiftBookInfo != null) ? configDataRiftBookInfo.JourneyIconPath : "Assets/GameProject/RuntimeAssets/UI/UIImage/BadgeImage_ABS/Licheng_03.png@Licheng_03");
+			m_image.sprite = AssetUtility.GetSprite(p2);
 			m_image.SetNativeSize();
 		}
 		if (m_riftText != null)
 		{
-			m_riftText.text = ConfigDataUtils._0024MGb(configDataRiftChapterInfo.ChapterIndexStrKey);
+			m_riftText.text = ConfigDataUtils._0024Shb(configDataRiftChapterInfo.ChapterIndexStrKey);
 		}
 		if (m_stateShizhixi != null)
 		{
 			CommonUIStateController stateShizhixi = m_stateShizhixi;
-			string text2;
+			string p3;
 			if (configDataRiftChapterInfo.Hard != RiftChapterDifficult.RiftChapterDifficult_Normal)
 			{
-				text2 = ((configDataRiftChapterInfo.Hard == RiftChapterDifficult.RiftChapterDifficult_Hard) ? "Hard" : "VeryHard");
+				p3 = ((configDataRiftChapterInfo.Hard == RiftChapterDifficult.RiftChapterDifficult_Hard) ? "Hard" : "VeryHard");
 			}
 			else
 			{
-				text2 = "Normal";
+				p3 = "Normal";
 			}
-			stateShizhixi.SetToUIStateExtra(text2);
+			stateShizhixi.SetToUIStateExtra(p3);
 		}
 	}
 }

@@ -82,7 +82,7 @@ public class BattleReportWallItemUIController : UIControllerBase
 		m_winnerStateCtrl.SetToUIStateExtra("Win");
 		m_loserStateCtrl.SetToUIStateExtra("Lose");
 		GameObjectUtility.AddControllerToGameObject<BattleReportWallHeroIconUIController>(m_heroIconObj);
-		m_heroIconObj.SetActiveSafely(_1: false);
+		m_heroIconObj.SetActiveSafely(p2: false);
 		foreach (GameObject child in m_leftHeroRoot.GetChildren())
 		{
 			GameObject gameObject = UnityEngine.Object.Instantiate(m_heroIconObj, child.transform);
@@ -97,10 +97,10 @@ public class BattleReportWallItemUIController : UIControllerBase
 		}
 	}
 
-	private void InitHeroIcon(GameObject _1)
+	private void InitHeroIcon(GameObject p1)
 	{
 		RectTransform component = m_leftHeroRoot.GetComponent<RectTransform>();
-		RectTransform component2 = _1.GetComponent<RectTransform>();
+		RectTransform component2 = p1.GetComponent<RectTransform>();
 		float num = 1f / component.localScale.x;
 		component2.localPosition = Vector3.zero;
 		component2.localScale = new Vector3(num, num, num);
@@ -108,19 +108,19 @@ public class BattleReportWallItemUIController : UIControllerBase
 
 	public void Init()
 	{
-		m_scrollItemCtrl.Init(this, _1: false);
+		m_scrollItemCtrl.Init(this, p2: false);
 		EventOnPlayBackButtonClick = null;
 		m_playBackButton.AddClickListener(OnPlayBackButtonClick);
 		m_likeButton.AddClickListener(OnLikeButtonClick);
 		GameObjectUtility.AddControllerToGameObject<BattleReportWallTagItemUIController>(m_tagItem);
 		m_tagItemPool.Setup(m_tagItem, m_tagRoot);
-		m_tagItem.SetActiveSafely(_1: false);
+		m_tagItem.SetActiveSafely(p2: false);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollItemCtrl = m_scrollItemCtrl;
-		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, _1);
+		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, p1);
 	}
 
 	public int GetIndex()
@@ -132,19 +132,19 @@ public class BattleReportWallItemUIController : UIControllerBase
 		return 0;
 	}
 
-	public void UpdateItem(BattleReportWallShowInfo _1)
+	public void UpdateItem(BattleReportWallShowInfo p1)
 	{
-		m_reportInfo = _1;
-		string _2 = string.Empty;
-		string _3 = string.Empty;
-		BattleReportWallUtil.GetPlayerName(_1.InstanceId, ref _2, ref _3);
-		m_leftName.text = _2;
-		m_rightName.text = _3;
-		for (int i = 0; i < _1.WinCharIds.Count; i++)
+		m_reportInfo = p1;
+		string p2 = string.Empty;
+		string p3 = string.Empty;
+		BattleReportWallUtil.GetPlayerName(p1.InstanceId, ref p2, ref p3);
+		m_leftName.text = p2;
+		m_rightName.text = p3;
+		for (int i = 0; i < p1.WinCharIds.Count; i++)
 		{
-			if (i < _1.WinCharIds.Count)
+			if (i < p1.WinCharIds.Count)
 			{
-				m_leftHeroList.get_Item(i).UpdateHeroIcon(_1.WinCharIds.get_Item(i));
+				m_leftHeroList.get_Item(i).UpdateHeroIcon(p1.WinCharIds.get_Item(i));
 			}
 			else
 			{
@@ -153,9 +153,9 @@ public class BattleReportWallItemUIController : UIControllerBase
 		}
 		for (int j = 0; j < m_rightHeroList.Count; j++)
 		{
-			if (j < _1.LoseCharIds.Count)
+			if (j < p1.LoseCharIds.Count)
 			{
-				m_rightHeroList.get_Item(j).UpdateHeroIcon(_1.LoseCharIds.get_Item(j));
+				m_rightHeroList.get_Item(j).UpdateHeroIcon(p1.LoseCharIds.get_Item(j));
 			}
 			else
 			{
@@ -164,28 +164,28 @@ public class BattleReportWallItemUIController : UIControllerBase
 		}
 		m_tagItemPool.Deactive();
 		int num = 0;
-		foreach (ConfigDataBattleReportWallAdvancedRule item in GetAdvanceRuleListWithOrder(_1.Tags))
+		foreach (ConfigDataBattleReportWallAdvancedRule item in GetAdvanceRuleListWithOrder(p1.Tags))
 		{
-			if (num < ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallTagCount))
+			if (num < ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleReportWallTagCount))
 			{
 				m_tagItemPool.Allocate().UpdateTag(item.NameStrKey);
 				num++;
 			}
 		}
-		DateTime dateTime = new DateTime(_1.CreatedTime);
-		m_dateText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), dateTime.Month, dateTime.Day);
+		DateTime dateTime = new DateTime(p1.CreatedTime);
+		m_dateText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), dateTime.Month, dateTime.Day);
 		m_timeText.text = $"/{dateTime.Hour:D2}:{dateTime.Minute:D2}";
-		int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallMaxLikeCount);
-		int num3 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallMaxViewCount);
-		m_likeText.text = ((_1.LikeCount <= num2) ? _1.LikeCount.ToString() : $"{num2}+");
-		m_likeButtonStateCtrl.SetToUIStateExtra((!_1.IsLike) ? "Active" : "Inactive");
-		m_viewText.text = ((_1.WatchCount <= num2) ? _1.WatchCount.ToString() : $"{num3}+");
+		int num2 = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleReportWallMaxLikeCount);
+		int num3 = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleReportWallMaxViewCount);
+		m_likeText.text = ((p1.LikeCount <= num2) ? p1.LikeCount.ToString() : $"{num2}+");
+		m_likeButtonStateCtrl.SetToUIStateExtra((!p1.IsLike) ? "Active" : "Inactive");
+		m_viewText.text = ((p1.WatchCount <= num2) ? p1.WatchCount.ToString() : $"{num3}+");
 	}
 
-	private List<ConfigDataBattleReportWallAdvancedRule> GetAdvanceRuleListWithOrder(List<int> _1)
+	private List<ConfigDataBattleReportWallAdvancedRule> GetAdvanceRuleListWithOrder(List<int> p1)
 	{
 		List<ConfigDataBattleReportWallAdvancedRule> list = new List<ConfigDataBattleReportWallAdvancedRule>();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataBattleReportWallAdvancedRule configDataBattleReportWallAdvancedRule = ConfigDataLoader.Instance.GetConfigDataBattleReportWallAdvancedRule(item);
 			list.Add(configDataBattleReportWallAdvancedRule);

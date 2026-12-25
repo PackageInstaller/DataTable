@@ -46,7 +46,7 @@ public class HomeCustomizeSlotSetting : MonoBehaviour, IPointerClickHandler, IEv
 	{
 		if (m_praticleTransform != null)
 		{
-			Singleton<ParticleManager>.Instance._0024COb(m_praticleTransform);
+			Singleton<ParticleManager>.Instance._0024Ipb(m_praticleTransform);
 			m_praticleTransform = null;
 		}
 	}
@@ -55,7 +55,7 @@ public class HomeCustomizeSlotSetting : MonoBehaviour, IPointerClickHandler, IEv
 	{
 		if (m_praticleTransform == null && m_posInfo != null && m_posInfo.EffectId != 0)
 		{
-			m_praticleTransform = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
+			m_praticleTransform = Singleton<ParticleManager>.Instance._0024Hpb(new EfxOptions
 			{
 				EfxId = m_posInfo.EffectId,
 				Offset = new Vector3(0f, 0f, 0f),
@@ -72,28 +72,28 @@ public class HomeCustomizeSlotSetting : MonoBehaviour, IPointerClickHandler, IEv
 		}
 	}
 
-	public void SetEffectActive(bool _1)
+	public void SetEffectActive(bool p1)
 	{
 		if (m_praticleTransform != null)
 		{
-			m_praticleTransform.SetActiveSafely(_1);
+			m_praticleTransform.SetActiveSafely(p1);
 		}
 	}
 
-	public void EnableCollider(bool _1)
+	public void EnableCollider(bool p1)
 	{
 		Collider component = gameObject.GetComponent<Collider>();
 		if (component != null)
 		{
-			component.enabled = _1;
+			component.enabled = p1;
 		}
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		if (m_posInfo != null)
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_CustomizeSlotClick, this);
+			Singleton<EventManager>.Instance._0024BOb(EventID.HomeBuilding_CustomizeSlotClick, this);
 		}
 	}
 }

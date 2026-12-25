@@ -8,8 +8,8 @@ public class ActionProcessChangeWinCondAndDesc : ActionProcess
 
 	public ConfigDataWinCondAndDesc m_winCondAndDesc;
 
-	public ActionProcessChangeWinCondAndDesc(int _1)
-		: base(_1)
+	public ActionProcessChangeWinCondAndDesc(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ChangeWinCondAndDesc;
 	}

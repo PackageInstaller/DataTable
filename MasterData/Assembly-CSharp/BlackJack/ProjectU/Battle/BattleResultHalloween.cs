@@ -12,7 +12,7 @@ public class BattleResultHalloween : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024KKd(0);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -28,9 +28,9 @@ public class BattleResultHalloween : BattleResultLocal
 		return true;
 	}
 
-	protected virtual void OnNetTaskEnd(Task _1)
+	protected virtual void OnNetTaskEnd(Task p1)
 	{
-		HalloweenBattleStartNetTask halloweenBattleStartNetTask = _1 as HalloweenBattleStartNetTask;
+		HalloweenBattleStartNetTask halloweenBattleStartNetTask = p1 as HalloweenBattleStartNetTask;
 		HandleRestartBattleNetTask(halloweenBattleStartNetTask.IsNetworkError, halloweenBattleStartNetTask.Result);
 	}
 }

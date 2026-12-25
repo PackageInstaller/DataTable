@@ -30,29 +30,29 @@ public class CaveRaidSweepTipUIController : UIControllerBase
 	[AutoBind("./Detail/ConfirmButton/EnergyGroup/Text", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_energyTxt;
 
-	public void UpdateView(int _1, CaveRaidSweepTipUITask.Mode _1)
+	public void UpdateView(int p1, CaveRaidSweepTipUITask.Mode p2)
 	{
-		string text = "Reward";
+		string p3 = "Reward";
 		string empty = string.Empty;
-		if (_1 == CaveRaidSweepTipUITask.Mode.Sweep)
+		if (p2 == CaveRaidSweepTipUITask.Mode.Sweep)
 		{
-			text = "Sweep";
-			m_energyTxt.SetTextSafely(CaveRaidSweepTipUITask.GetSweepEnergy(_1));
-			ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(_1);
-			empty = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SanTuChuanConfirm), configDataMountainInfo?.Level ?? 0);
+			p3 = "Sweep";
+			m_energyTxt.SetTextSafely(CaveRaidSweepTipUITask.GetSweepEnergy(p1));
+			ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(p1);
+			empty = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SanTuChuanConfirm), configDataMountainInfo?.Level ?? 0);
 		}
 		else
 		{
-			ConfigDataOldWorldClassicWeeklyRewardInfo configDataOldWorldClassicWeeklyRewardInfo = ConfigDataLoader.Instance.GetConfigDataOldWorldClassicWeeklyRewardInfo(_1);
+			ConfigDataOldWorldClassicWeeklyRewardInfo configDataOldWorldClassicWeeklyRewardInfo = ConfigDataLoader.Instance.GetConfigDataOldWorldClassicWeeklyRewardInfo(p1);
 			m_energyTxt.SetTextSafely(configDataOldWorldClassicWeeklyRewardInfo?.TreasureBoxEnergyCost ?? 0);
 			empty = StringTableId.StringTableId_OldWorldClassicMountainTip.GetString();
 		}
 		m_detailTxt.text = empty;
-		m_detailState.SetToUIStateExtra(text);
+		m_detailState.SetToUIStateExtra(p3);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 }

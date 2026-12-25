@@ -180,19 +180,19 @@ public sealed class ConfigDataGuildExpeditionInfo : IMessage<ConfigDataGuildExpe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGuildExpeditionInfo(ConfigDataGuildExpeditionInfo _1)
+	public ConfigDataGuildExpeditionInfo(ConfigDataGuildExpeditionInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Title_ = _1.Title_;
-		Desc_ = _1.Desc_;
-		FightStartTime_ = _1.FightStartTime_;
-		FightEndTime_ = _1.FightEndTime_;
-		RewardStartTime_ = _1.RewardStartTime_;
-		BossStartLevel_ = _1.BossStartLevel_;
-		BossEndLevel_ = _1.BossEndLevel_;
-		BossMailTemplateId_ = _1.BossMailTemplateId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Title_ = p1.Title_;
+		Desc_ = p1.Desc_;
+		FightStartTime_ = p1.FightStartTime_;
+		FightEndTime_ = p1.FightEndTime_;
+		RewardStartTime_ = p1.RewardStartTime_;
+		BossStartLevel_ = p1.BossStartLevel_;
+		BossEndLevel_ = p1.BossEndLevel_;
+		BossMailTemplateId_ = p1.BossMailTemplateId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,59 +202,59 @@ public sealed class ConfigDataGuildExpeditionInfo : IMessage<ConfigDataGuildExpe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGuildExpeditionInfo);
+		return Equals(p1 as ConfigDataGuildExpeditionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGuildExpeditionInfo _1)
+	public bool Equals(ConfigDataGuildExpeditionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Title != _1.Title)
+		if (Title != p1.Title)
 		{
 			return false;
 		}
-		if (Desc != _1.Desc)
+		if (Desc != p1.Desc)
 		{
 			return false;
 		}
-		if (FightStartTime != _1.FightStartTime)
+		if (FightStartTime != p1.FightStartTime)
 		{
 			return false;
 		}
-		if (FightEndTime != _1.FightEndTime)
+		if (FightEndTime != p1.FightEndTime)
 		{
 			return false;
 		}
-		if (RewardStartTime != _1.RewardStartTime)
+		if (RewardStartTime != p1.RewardStartTime)
 		{
 			return false;
 		}
-		if (BossStartLevel != _1.BossStartLevel)
+		if (BossStartLevel != p1.BossStartLevel)
 		{
 			return false;
 		}
-		if (BossEndLevel != _1.BossEndLevel)
+		if (BossEndLevel != p1.BossEndLevel)
 		{
 			return false;
 		}
-		if (BossMailTemplateId != _1.BossMailTemplateId)
+		if (BossMailTemplateId != p1.BossMailTemplateId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -311,56 +311,56 @@ public sealed class ConfigDataGuildExpeditionInfo : IMessage<ConfigDataGuildExpe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Title.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Title);
+			p1.WriteRawTag(26);
+			p1.WriteString(Title);
 		}
 		if (Desc.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Desc);
+			p1.WriteRawTag(34);
+			p1.WriteString(Desc);
 		}
 		if (FightStartTime.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(FightStartTime);
+			p1.WriteRawTag(42);
+			p1.WriteString(FightStartTime);
 		}
 		if (FightEndTime.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(FightEndTime);
+			p1.WriteRawTag(50);
+			p1.WriteString(FightEndTime);
 		}
 		if (RewardStartTime.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(RewardStartTime);
+			p1.WriteRawTag(58);
+			p1.WriteString(RewardStartTime);
 		}
 		if (BossStartLevel != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BossStartLevel);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BossStartLevel);
 		}
 		if (BossEndLevel != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(BossEndLevel);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(BossEndLevel);
 		}
 		if (BossMailTemplateId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(BossMailTemplateId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(BossMailTemplateId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -412,87 +412,87 @@ public sealed class ConfigDataGuildExpeditionInfo : IMessage<ConfigDataGuildExpe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGuildExpeditionInfo _1)
+	public void MergeFrom(ConfigDataGuildExpeditionInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Title.Length != 0)
+			if (p1.Title.Length != 0)
 			{
-				Title = _1.Title;
+				Title = p1.Title;
 			}
-			if (_1.Desc.Length != 0)
+			if (p1.Desc.Length != 0)
 			{
-				Desc = _1.Desc;
+				Desc = p1.Desc;
 			}
-			if (_1.FightStartTime.Length != 0)
+			if (p1.FightStartTime.Length != 0)
 			{
-				FightStartTime = _1.FightStartTime;
+				FightStartTime = p1.FightStartTime;
 			}
-			if (_1.FightEndTime.Length != 0)
+			if (p1.FightEndTime.Length != 0)
 			{
-				FightEndTime = _1.FightEndTime;
+				FightEndTime = p1.FightEndTime;
 			}
-			if (_1.RewardStartTime.Length != 0)
+			if (p1.RewardStartTime.Length != 0)
 			{
-				RewardStartTime = _1.RewardStartTime;
+				RewardStartTime = p1.RewardStartTime;
 			}
-			if (_1.BossStartLevel != 0)
+			if (p1.BossStartLevel != 0)
 			{
-				BossStartLevel = _1.BossStartLevel;
+				BossStartLevel = p1.BossStartLevel;
 			}
-			if (_1.BossEndLevel != 0)
+			if (p1.BossEndLevel != 0)
 			{
-				BossEndLevel = _1.BossEndLevel;
+				BossEndLevel = p1.BossEndLevel;
 			}
-			if (_1.BossMailTemplateId != 0)
+			if (p1.BossMailTemplateId != 0)
 			{
-				BossMailTemplateId = _1.BossMailTemplateId;
+				BossMailTemplateId = p1.BossMailTemplateId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Title = string.Intern(_1.ReadString());
+				Title = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				Desc = string.Intern(_1.ReadString());
+				Desc = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				FightStartTime = string.Intern(_1.ReadString());
+				FightStartTime = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				FightEndTime = string.Intern(_1.ReadString());
+				FightEndTime = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				RewardStartTime = string.Intern(_1.ReadString());
+				RewardStartTime = string.Intern(p1.ReadString());
 				break;
 			case 64u:
-				BossStartLevel = _1.ReadInt32();
+				BossStartLevel = p1.ReadInt32();
 				break;
 			case 72u:
-				BossEndLevel = _1.ReadInt32();
+				BossEndLevel = p1.ReadInt32();
 				break;
 			case 80u:
-				BossMailTemplateId = _1.ReadInt32();
+				BossMailTemplateId = p1.ReadInt32();
 				break;
 			}
 		}

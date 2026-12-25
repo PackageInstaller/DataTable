@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common;
 public class Buf
 {
 	[CompilerGenerated]
-	private int _0024NBb;
+	private int _0024lcb;
 
 	[CompilerGenerated]
-	private int _0024oBb;
+	private int _0024Lcb;
 
 	[CompilerGenerated]
-	private int _0024OBb;
+	private int _0024mcb;
 
 	[CompilerGenerated]
-	private int _0024pBb;
+	private int _0024Mcb;
 
 	[CompilerGenerated]
-	private BuffStoreValue _0024PBb;
+	private BuffStoreValue _0024ncb;
 
 	public int BufInstanceId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024NBb;
+			return _0024lcb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NBb = value;
+			_0024lcb = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class Buf
 		[CompilerGenerated]
 		get
 		{
-			return _0024oBb;
+			return _0024Lcb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oBb = value;
+			_0024Lcb = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class Buf
 		[CompilerGenerated]
 		get
 		{
-			return _0024OBb;
+			return _0024mcb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OBb = value;
+			_0024mcb = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class Buf
 		[CompilerGenerated]
 		get
 		{
-			return _0024pBb;
+			return _0024Mcb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pBb = value;
+			_0024Mcb = value;
 		}
 	}
 
@@ -80,18 +80,18 @@ public class Buf
 		[CompilerGenerated]
 		get
 		{
-			return _0024PBb;
+			return _0024ncb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PBb = value;
+			_0024ncb = value;
 		}
 	}
 
-	public Buf(int _1, int _1)
+	public Buf(int p1, int p2)
 	{
-		BufInstanceId = _1;
-		BufId = _1;
+		BufInstanceId = p1;
+		BufId = p2;
 	}
 }

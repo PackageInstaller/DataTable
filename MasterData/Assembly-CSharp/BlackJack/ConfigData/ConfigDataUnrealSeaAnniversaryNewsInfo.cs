@@ -130,7 +130,7 @@ public sealed class ConfigDataUnrealSeaAnniversaryNewsInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -145,7 +145,7 @@ public sealed class ConfigDataUnrealSeaAnniversaryNewsInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Descprition => ConfigDataUtils._0024MGb(DescriptionStrKey);
+	public string Descprition => ConfigDataUtils._0024Shb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaAnniversaryNewsInfo()
@@ -153,17 +153,17 @@ public sealed class ConfigDataUnrealSeaAnniversaryNewsInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUnrealSeaAnniversaryNewsInfo(ConfigDataUnrealSeaAnniversaryNewsInfo _1)
+	public ConfigDataUnrealSeaAnniversaryNewsInfo(ConfigDataUnrealSeaAnniversaryNewsInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockLevelId_ = _1.UnlockLevelId_;
-		DropId_ = _1.DropId_;
-		DialogId_ = _1.DialogId_;
-		ICON_ = _1.ICON_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescriptionStrKey_ = _1.DescriptionStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockLevelId_ = p1.UnlockLevelId_;
+		DropId_ = p1.DropId_;
+		DialogId_ = p1.DialogId_;
+		ICON_ = p1.ICON_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescriptionStrKey_ = p1.DescriptionStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -173,51 +173,51 @@ public sealed class ConfigDataUnrealSeaAnniversaryNewsInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUnrealSeaAnniversaryNewsInfo);
+		return Equals(p1 as ConfigDataUnrealSeaAnniversaryNewsInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUnrealSeaAnniversaryNewsInfo _1)
+	public bool Equals(ConfigDataUnrealSeaAnniversaryNewsInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UnlockLevelId != _1.UnlockLevelId)
+		if (UnlockLevelId != p1.UnlockLevelId)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		if (DialogId != _1.DialogId)
+		if (DialogId != p1.DialogId)
 		{
 			return false;
 		}
-		if (ICON != _1.ICON)
+		if (ICON != p1.ICON)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescriptionStrKey != _1.DescriptionStrKey)
+		if (DescriptionStrKey != p1.DescriptionStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -266,46 +266,46 @@ public sealed class ConfigDataUnrealSeaAnniversaryNewsInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UnlockLevelId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(UnlockLevelId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(UnlockLevelId);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DropId);
 		}
 		if (DialogId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DialogId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DialogId);
 		}
 		if (ICON.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(ICON);
+			p1.WriteRawTag(50);
+			p1.WriteString(ICON);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DescriptionStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(DescriptionStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -349,73 +349,73 @@ public sealed class ConfigDataUnrealSeaAnniversaryNewsInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUnrealSeaAnniversaryNewsInfo _1)
+	public void MergeFrom(ConfigDataUnrealSeaAnniversaryNewsInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.UnlockLevelId != 0)
+			if (p1.UnlockLevelId != 0)
 			{
-				UnlockLevelId = _1.UnlockLevelId;
+				UnlockLevelId = p1.UnlockLevelId;
 			}
-			if (_1.DropId != 0)
+			if (p1.DropId != 0)
 			{
-				DropId = _1.DropId;
+				DropId = p1.DropId;
 			}
-			if (_1.DialogId != 0)
+			if (p1.DialogId != 0)
 			{
-				DialogId = _1.DialogId;
+				DialogId = p1.DialogId;
 			}
-			if (_1.ICON.Length != 0)
+			if (p1.ICON.Length != 0)
 			{
-				ICON = _1.ICON;
+				ICON = p1.ICON;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.DescriptionStrKey.Length != 0)
+			if (p1.DescriptionStrKey.Length != 0)
 			{
-				DescriptionStrKey = _1.DescriptionStrKey;
+				DescriptionStrKey = p1.DescriptionStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				UnlockLevelId = _1.ReadInt32();
+				UnlockLevelId = p1.ReadInt32();
 				break;
 			case 32u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			case 40u:
-				DialogId = _1.ReadInt32();
+				DialogId = p1.ReadInt32();
 				break;
 			case 50u:
-				ICON = string.Intern(_1.ReadString());
+				ICON = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				DescriptionStrKey = string.Intern(_1.ReadString());
+				DescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

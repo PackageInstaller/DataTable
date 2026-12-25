@@ -50,29 +50,29 @@ public class LianYaoBookUIController : UIControllerBase
 		InitAchievementItemPool();
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void SetToggleBtn(bool _1)
+	public void SetToggleBtn(bool p1)
 	{
-		m_challengeBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(_1 ? "Normal" : "Gray");
-		m_handBookBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra((!_1) ? "Normal" : "Gray");
+		m_challengeBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(p1 ? "Normal" : "Gray");
+		m_handBookBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra((!p1) ? "Normal" : "Gray");
 	}
 
-	public void RefreshMissionScrollView(List<ILBGamePlayerProcessingMissionBase> _1, List<int> _1, MissionType _1, bool _1 = true)
+	public void RefreshMissionScrollView(List<ILBGamePlayerProcessingMissionBase> p1, List<int> p2, MissionType p3, bool p4 = true)
 	{
 		m_achievementItemPool.ReleaseAll();
 		m_completedCanRewardMissions.Clear();
 		m_processingMissions.Clear();
 		m_completedMissionInfos.Clear();
-		foreach (ILBGamePlayerProcessingMissionBase item in _1)
+		foreach (ILBGamePlayerProcessingMissionBase item in p1)
 		{
-			if (item._0024tHe() || !item._0024RHe().IsClientHide)
+			if (item._0024ije() || !item._0024Gje().IsClientHide)
 			{
-				if (item._0024tHe())
+				if (item._0024ije())
 				{
 					m_completedCanRewardMissions.Add(item);
 				}
@@ -82,16 +82,16 @@ public class LianYaoBookUIController : UIControllerBase
 				}
 			}
 		}
-		foreach (int item2 in _1)
+		foreach (int item2 in p2)
 		{
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item2);
-			if (configDataMissionInfo != null && configDataMissionInfo.MissionType == _1)
+			if (configDataMissionInfo != null && configDataMissionInfo.MissionType == p3)
 			{
 				m_completedMissionInfos.Add(configDataMissionInfo);
 			}
 		}
 		FillScrollView();
-		if (_1)
+		if (p4)
 		{
 			m_scrollRect.ScrollToTop();
 		}
@@ -99,7 +99,7 @@ public class LianYaoBookUIController : UIControllerBase
 
 	private void InitAchievementItemPool()
 	{
-		m_missionItemPrefab.SetActiveSafely(_1: false);
+		m_missionItemPrefab.SetActiveSafely(p2: false);
 		m_achievementItemPool = gameObject.AddComponent<GameObjectPool>();
 		GameObjectUtility.AddControllerToGameObject<LianYaoBookMissionItemUI>(m_missionItemPrefab).InitController();
 		m_achievementItemPool.Init(m_missionItemPrefab);
@@ -113,49 +113,49 @@ public class LianYaoBookUIController : UIControllerBase
 		AddMissionByConfigInfo(m_completedMissionInfos);
 	}
 
-	private void AddMissionByMissionInfo(List<ILBGamePlayerProcessingMissionBase> _1)
+	private void AddMissionByMissionInfo(List<ILBGamePlayerProcessingMissionBase> p1)
 	{
-		foreach (ILBGamePlayerProcessingMissionBase item in _1)
+		foreach (ILBGamePlayerProcessingMissionBase item in p1)
 		{
 			CreateAchievementItemUI(item).transform.SetParent(m_scrollContent.transform);
 		}
 	}
 
-	private void AddMissionByConfigInfo(List<ConfigDataMissionInfo> _1)
+	private void AddMissionByConfigInfo(List<ConfigDataMissionInfo> p1)
 	{
-		foreach (ConfigDataMissionInfo item in _1)
+		foreach (ConfigDataMissionInfo item in p1)
 		{
 			CreateAchievementItemUI(item).transform.SetParent(m_scrollContent.transform);
 		}
 	}
 
-	private LianYaoBookMissionItemUI CreateAchievementItemUI(ILBGamePlayerProcessingMissionBase _1)
+	private LianYaoBookMissionItemUI CreateAchievementItemUI(ILBGamePlayerProcessingMissionBase p1)
 	{
 		GameObject obj = m_achievementItemPool.Fetch().obj;
-		obj.SetActiveSafely(_1: true);
+		obj.SetActiveSafely(p2: true);
 		LianYaoBookMissionItemUI component = obj.GetComponent<LianYaoBookMissionItemUI>();
-		component.UpdateView(_1);
+		component.UpdateView(p1);
 		component.m_receiveButton.OnClick.RemoveAllListeners();
 		component.m_receiveButton.OnClick.AddListener(() =>
 		{
 			if (EventOnRewardBtnClick != null)
 			{
-				EventOnRewardBtnClick(_1._0024SHe());
+				EventOnRewardBtnClick(p1._0024Hje());
 			}
 		});
 		return component;
 	}
 
-	private LianYaoBookMissionItemUI CreateAchievementItemUI(ConfigDataMissionInfo _1)
+	private LianYaoBookMissionItemUI CreateAchievementItemUI(ConfigDataMissionInfo p1)
 	{
 		LianYaoBookMissionItemUI component = m_achievementItemPool.Fetch().obj.GetComponent<LianYaoBookMissionItemUI>();
-		component.UpdateView(_1);
+		component.UpdateView(p1);
 		component.m_receiveButton.OnClick.RemoveAllListeners();
 		component.m_receiveButton.OnClick.AddListener(() =>
 		{
 			if (EventOnRewardBtnClick != null)
 			{
-				EventOnRewardBtnClick(_1.ID);
+				EventOnRewardBtnClick(p1.ID);
 			}
 		});
 		return component;

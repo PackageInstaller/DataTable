@@ -40,34 +40,34 @@ public class SoulFilterPlanUIData
 		SoulTypeIds = new List<int>();
 	}
 
-	public SoulFilterPlanUIData(Dictionary<uint, byte> _1, List<int> _1)
+	public SoulFilterPlanUIData(Dictionary<uint, byte> p1, List<int> p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			int[] source = Enum.GetValues(typeof(SoulFilterPlanKey)).Cast<int>().ToArray();
-			foreach (uint item in _1.Keys.ToList())
+			foreach (uint item in p1.Keys.ToList())
 			{
 				if (!source.Contains((int)item))
 				{
-					_1.Remove(item);
+					p1.Remove(item);
 				}
 			}
 		}
-		DicFilterValues = new Dictionary<uint, byte>(_1?.Count ?? 1);
-		SetFilterValues(_1);
+		DicFilterValues = new Dictionary<uint, byte>(p1?.Count ?? 1);
+		SetFilterValues(p1);
 		SoulTypeIds = new List<int>();
-		if (_1 != null)
+		if (p2 != null)
 		{
-			SoulTypeIds.AddRange(_1);
+			SoulTypeIds.AddRange(p2);
 		}
 	}
 
-	public SoulFilterPlanUIData(List<SoulFilterPlanKey> _1)
+	public SoulFilterPlanUIData(List<SoulFilterPlanKey> p1)
 	{
-		DicFilterValues = new Dictionary<uint, byte>(_1?.Count ?? 1);
-		if (_1 != null)
+		DicFilterValues = new Dictionary<uint, byte>(p1?.Count ?? 1);
+		if (p1 != null)
 		{
-			foreach (SoulFilterPlanKey item in _1)
+			foreach (SoulFilterPlanKey item in p1)
 			{
 				if (item > SoulFilterPlanKey.SoulFilterPlanKey_None)
 				{
@@ -79,46 +79,46 @@ public class SoulFilterPlanUIData
 		SoulTypeIds = new List<int>();
 	}
 
-	public bool SetFilterValue(SoulFilterPlanKey _1, byte _1)
+	public bool SetFilterValue(SoulFilterPlanKey p1, byte p2)
 	{
-		if (HaveFilterValue(_1, _1))
+		if (HaveFilterValue(p1, p2))
 		{
 			return false;
 		}
-		byte b = (byte)(GetFilterValue(_1) | _1);
-		SetValueWithModify(_1, b);
+		byte p3 = (byte)(GetFilterValue(p1) | p2);
+		SetValueWithModify(p1, p3);
 		return true;
 	}
 
-	public bool RemoveFilterValue(SoulFilterPlanKey _1, byte _1)
+	public bool RemoveFilterValue(SoulFilterPlanKey p1, byte p2)
 	{
-		if (!HaveFilterValue(_1, _1))
+		if (!HaveFilterValue(p1, p2))
 		{
 			return false;
 		}
-		byte b = (byte)(GetFilterValue(_1) & ~_1);
-		SetValueWithModify(_1, b);
+		byte p3 = (byte)(GetFilterValue(p1) & ~p2);
+		SetValueWithModify(p1, p3);
 		return true;
 	}
 
-	public bool HaveFilterValue(SoulFilterPlanKey _1, byte _1)
+	public bool HaveFilterValue(SoulFilterPlanKey p1, byte p2)
 	{
-		return (GetFilterValue(_1) & _1) != 0;
+		return (GetFilterValue(p1) & p2) != 0;
 	}
 
-	public bool EqualFilterValue(SoulFilterPlanKey _1, byte _1)
+	public bool EqualFilterValue(SoulFilterPlanKey p1, byte p2)
 	{
-		return GetFilterValue(_1) == _1;
+		return GetFilterValue(p1) == p2;
 	}
 
-	public bool HaveFilterValue(SoulFilterPlanKey _1)
+	public bool HaveFilterValue(SoulFilterPlanKey p1)
 	{
-		return GetFilterValue(_1) != 0;
+		return GetFilterValue(p1) != 0;
 	}
 
-	public bool HaveFilterType(SoulFilterPlanKey _1)
+	public bool HaveFilterType(SoulFilterPlanKey p1)
 	{
-		return DicFilterValues.ContainsKey((uint)_1);
+		return DicFilterValues.ContainsKey((uint)p1);
 	}
 
 	public void ResetFilterValues()
@@ -129,33 +129,33 @@ public class SoulFilterPlanUIData
 		}
 	}
 
-	public byte GetFilterValue(SoulFilterPlanKey _1)
+	public byte GetFilterValue(SoulFilterPlanKey p1)
 	{
-		if (!DicFilterValues.ContainsKey((uint)_1))
+		if (!DicFilterValues.ContainsKey((uint)p1))
 		{
 			return 0;
 		}
-		return DicFilterValues.get_Item((uint)_1);
+		return DicFilterValues.get_Item((uint)p1);
 	}
 
-	public void SetSoulTypeIds(IEnumerable<int> _1)
+	public void SetSoulTypeIds(IEnumerable<int> p1)
 	{
 		SoulTypeIds.Clear();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			SoulTypeIds.AddRange(_1);
+			SoulTypeIds.AddRange(p1);
 		}
 	}
 
-	public void SetFilterValues(Dictionary<uint, byte> _1)
+	public void SetFilterValues(Dictionary<uint, byte> p1)
 	{
 		ResetFilterValues();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		DicFilterValues.Clear();
-		foreach (KeyValuePair<uint, byte> item in _1)
+		foreach (KeyValuePair<uint, byte> item in p1)
 		{
 			SetValueWithModify((SoulFilterPlanKey)item.Key, item.Value);
 		}
@@ -177,17 +177,17 @@ public class SoulFilterPlanUIData
 		return false;
 	}
 
-	private void SetValueWithModify(SoulFilterPlanKey _1, byte _1)
+	private void SetValueWithModify(SoulFilterPlanKey p1, byte p2)
 	{
-		byte filterValue = GetFilterValue(_1);
-		if ((m_exclusiveTypes & (1 << (int)_1)) != 0L)
+		byte filterValue = GetFilterValue(p1);
+		if ((m_exclusiveTypes & (1 << (int)p1)) != 0L)
 		{
-			_1 = ((byte)(_1 & ~filterValue)).GetMaxFlagValue();
+			p2 = ((byte)(p2 & ~filterValue)).GetMaxFlagValue();
 		}
-		if ((m_getFail2FirstTypes & (1 << (int)_1)) != 0L && _1 == 0)
+		if ((m_getFail2FirstTypes & (1 << (int)p1)) != 0L && p2 == 0)
 		{
-			_1 = 1;
+			p2 = 1;
 		}
-		DicFilterValues.set_Item((uint)_1, _1);
+		DicFilterValues.set_Item((uint)p1, p2);
 	}
 }

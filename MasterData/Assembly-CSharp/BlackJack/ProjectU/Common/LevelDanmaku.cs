@@ -7,19 +7,19 @@ namespace BlackJack.ProjectU.Common;
 public class LevelDanmaku
 {
 	[CompilerGenerated]
-	private List<TurnDanmaku> _0024JeA;
+	private List<TurnDanmaku> _0024BEA;
 
 	public List<TurnDanmaku> TurnDanmakus
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024JeA;
+			return _0024BEA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024JeA = value;
+			_0024BEA = value;
 		}
 	}
 
@@ -28,18 +28,18 @@ public class LevelDanmaku
 		TurnDanmakus = new List<TurnDanmaku>();
 	}
 
-	public void _0024QGb()
+	public void _0024Whb()
 	{
-		TurnDanmakus.Sort((TurnDanmaku turnDanmaku, TurnDanmaku turnDanmaku2) => turnDanmaku.Turn - turnDanmaku2.Turn);
+		TurnDanmakus.Sort((TurnDanmaku p1, TurnDanmaku p2) => p1.Turn - p2.Turn);
 	}
 
-	public void _0024rGb(string _1, PostDanmakuEntry _1, int _1)
+	public void _0024xhb(string p1, PostDanmakuEntry p2, int p3)
 	{
-		int turn = _1.Turn;
+		int turn = p2.Turn;
 		DanmakuEntry danmakuEntry = new DanmakuEntry
 		{
-			UserId = _1,
-			Content = _1.Content
+			UserId = p1,
+			Content = p2.Content
 		};
 		TurnDanmaku turnDanmaku = TurnDanmakus.Find((TurnDanmaku turnDanmaku2) => turnDanmaku2.Turn == turn);
 		if (turnDanmaku == null)
@@ -52,25 +52,25 @@ public class LevelDanmaku
 		}
 		else
 		{
-			DanmakuEntry danmakuEntry2 = turnDanmaku.Entries.ToList().Find((DanmakuEntry danmakuEntry3) => danmakuEntry3.UserId == _1);
+			DanmakuEntry danmakuEntry2 = turnDanmaku.Entries.ToList().Find((DanmakuEntry danmakuEntry3) => danmakuEntry3.UserId == p1);
 			if (danmakuEntry2 != null)
 			{
 				danmakuEntry2.Content = danmakuEntry.Content;
 			}
 			else
 			{
-				_0024RGb(turnDanmaku, danmakuEntry, _1);
+				_0024Xhb(turnDanmaku, danmakuEntry, p3);
 			}
 		}
-		_0024QGb();
+		_0024Whb();
 	}
 
-	private void _0024RGb(TurnDanmaku _1, DanmakuEntry _1, int _1)
+	private void _0024Xhb(TurnDanmaku p1, DanmakuEntry p2, int p3)
 	{
-		if (_1.Entries.Count == _1)
+		if (p1.Entries.Count == p3)
 		{
-			_1.Entries.RemoveFirst();
+			p1.Entries.RemoveFirst();
 		}
-		_1.Entries.AddLast(_1);
+		p1.Entries.AddLast(p2);
 	}
 }

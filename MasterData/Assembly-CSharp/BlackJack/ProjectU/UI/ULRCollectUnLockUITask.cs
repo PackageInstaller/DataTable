@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class ULRCollectUnLockUITask(string _1) : UITask(typeof(ULRCollectUnLockUITask).Name)
+public class ULRCollectUnLockUITask(string p1) : UITask(typeof(ULRCollectUnLockUITask).Name)
 {
 	private ULRCollectUnLockUIController m_mainCtrl;
 
@@ -58,24 +58,24 @@ public class ULRCollectUnLockUITask(string _1) : UITask(typeof(ULRCollectUnLockU
 
 	private event Action EventOnClose;
 
-	public static ULRCollectUnLockUITask StartUITask(ULRBoxInfo _1, UIIntent _1, Action _1 = null, Action _1 = null)
+	public static ULRCollectUnLockUITask StartUITask(ULRBoxInfo p1, UIIntent p2, Action p3 = null, Action p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ULRCollectUnLockUITask).Name);
-		uIIntentReturnable.SetParam("ULRBoxInfo", _1);
-		uIIntentReturnable.SetParam("ActionOnClose", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as ULRCollectUnLockUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(ULRCollectUnLockUITask).Name);
+		uIIntentReturnable.SetParam("ULRBoxInfo", p1);
+		uIIntentReturnable.SetParam("ActionOnClose", p4);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) as ULRCollectUnLockUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -119,14 +119,14 @@ public class ULRCollectUnLockUITask(string _1) : UITask(typeof(ULRCollectUnLockU
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdatePanel(m_boxInfo, m_confBoxOther);
 		m_playerSkin3DCtrl.UpdateModel(m_confBoxOther);
 		m_playerSkin3DCtrl.AdjustActorPos(m_mainCtrl.m_linshiImage.gameObject);
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
 		Stop();
 		if (EventOnClose != null)
@@ -137,18 +137,18 @@ public class ULRCollectUnLockUITask(string _1) : UITask(typeof(ULRCollectUnLockU
 		}
 	}
 
-	private void OnGotoCb(UIControllerBase _1)
+	private void OnGotoCb(UIControllerBase p1)
 	{
 		Stop();
 		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ULRBox))
 		{
-			UIIntent uIIntent = null;
+			UIIntent p2 = null;
 			if (WorldMapUITask.Instance != null)
 			{
-				uIIntent = WorldMapUITask.Instance.CurrentIntent;
+				p2 = WorldMapUITask.Instance.CurrentIntent;
 				WorldMapUITask.Instance.Pause();
 			}
-			ULRCollectMainUITask.StartUITask(m_boxInfo, uIIntent);
+			ULRCollectMainUITask.StartUITask(m_boxInfo, p2);
 			if (EventOnClose != null)
 			{
 				Action action = EventOnClose;
@@ -158,13 +158,13 @@ public class ULRCollectUnLockUITask(string _1) : UITask(typeof(ULRCollectUnLockU
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_boxInfo = uIIntentCustom.GetClassParam<ULRBoxInfo>("ULRBoxInfo");
 			EventOnClose = uIIntentCustom.GetClassParam<Action>("ActionOnClose");
-			m_confBoxOther = m_boxInfo._0024uMb();
+			m_confBoxOther = m_boxInfo._0024aNb();
 			uIIntentCustom.SetParam("ActionOnClose", null);
 		}
 	}

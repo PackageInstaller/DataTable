@@ -39,53 +39,53 @@ public class JiuRuCompanionAffixInfoDescUIController : UIControllerBase
 		GameObjectUtility.AddControllerToGameObject<JiuRuTowerAffixInfoItemUIController>(m_descPrefab);
 		m_descItemPool1.Setup(m_descPrefab, m_descRoot1);
 		m_descItemPool2.Setup(m_descPrefab, m_descRoot2);
-		m_descPrefab.SetActiveSafely(_1: false);
+		m_descPrefab.SetActiveSafely(p2: false);
 	}
 
-	public void ShowOrClosePanel(bool _1)
+	public void ShowOrClosePanel(bool p1)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close");
+		m_stateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close");
 	}
 
-	public void UpdatePanel(List<int> _1, JiuruTowerType _1)
+	public void UpdatePanel(List<int> p1, JiuruTowerType p2)
 	{
 		m_descItemPool1.Deactive();
 		m_descItemPool2.Deactive();
 		m_descRootScrollView.verticalNormalizedPosition = 1f;
-		GameObjectPool<JiuRuTowerAffixInfoItemUIController> gameObjectPool = ((_1.Count > 3) ? m_descItemPool2 : m_descItemPool1);
-		foreach (int item in _1)
+		GameObjectPool<JiuRuTowerAffixInfoItemUIController> gameObjectPool = ((p1.Count > 3) ? m_descItemPool2 : m_descItemPool1);
+		foreach (int item in p1)
 		{
-			gameObjectPool.Allocate(out var _).UpdateItem(item, _1);
+			gameObjectPool.Allocate(out var _).UpdateItem(item, p2);
 		}
-		m_descRoot1.SetActiveSafely(_1.Count <= 3);
-		m_descRootScrollView.SetActiveSafely(_1.Count > 3);
+		m_descRoot1.SetActiveSafely(p1.Count <= 3);
+		m_descRootScrollView.SetActiveSafely(p1.Count > 3);
 	}
 
-	public void UpdateCompanionPanel(List<int> _1)
+	public void UpdateCompanionPanel(List<int> p1)
 	{
 		m_descItemPool1.Deactive();
 		m_descItemPool2.Deactive();
 		m_descRootScrollView.verticalNormalizedPosition = 1f;
-		GameObjectPool<JiuRuTowerAffixInfoItemUIController> gameObjectPool = ((_1.Count > 3) ? m_descItemPool2 : m_descItemPool1);
-		foreach (int item in _1)
+		GameObjectPool<JiuRuTowerAffixInfoItemUIController> gameObjectPool = ((p1.Count > 3) ? m_descItemPool2 : m_descItemPool1);
+		foreach (int item in p1)
 		{
 			gameObjectPool.Allocate(out var _).UpdateCompanionItem(item);
 		}
-		m_descRoot1.SetActiveSafely(_1.Count <= 3);
-		m_descRootScrollView.SetActiveSafely(_1.Count > 3);
+		m_descRoot1.SetActiveSafely(p1.Count <= 3);
+		m_descRootScrollView.SetActiveSafely(p1.Count > 3);
 	}
 
-	public void UpdateJiuRuProPanel(int _1)
+	public void UpdateJiuRuProPanel(int p1)
 	{
 		m_descItemPool1.Deactive();
-		if (m_descItemPool1.Allocate().UpdateJiuRuProItem(_1))
+		if (m_descItemPool1.Allocate().UpdateJiuRuProItem(p1))
 		{
-			ShowOrClosePanel(_1: true);
+			ShowOrClosePanel(p1: true);
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		ShowOrClosePanel(_1: false);
+		ShowOrClosePanel(p1: false);
 	}
 }

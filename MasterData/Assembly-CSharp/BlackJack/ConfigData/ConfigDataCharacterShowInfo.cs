@@ -866,7 +866,7 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 		}
 	}
 
-	public string NamePingYing => ConfigDataUtils._0024MGb(NamePingYingStrKey);
+	public string NamePingYing => ConfigDataUtils._0024Shb(NamePingYingStrKey);
 
 	[DebuggerNonUserCode]
 	public string CVNameStrKey
@@ -881,7 +881,7 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 		}
 	}
 
-	public string CVName => ConfigDataUtils._0024MGb(CVNameStrKey);
+	public string CVName => ConfigDataUtils._0024Shb(CVNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string HeroPoetryStrKey
@@ -896,7 +896,7 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 		}
 	}
 
-	public string HeroPoetry => ConfigDataUtils._0024MGb(HeroPoetryStrKey);
+	public string HeroPoetry => ConfigDataUtils._0024Shb(HeroPoetryStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterShowInfo()
@@ -904,63 +904,63 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterShowInfo(ConfigDataCharacterShowInfo _1)
+	public ConfigDataCharacterShowInfo(ConfigDataCharacterShowInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		WorldMapAngle_ = _1.WorldMapAngle_;
-		WorldMapSclae_ = _1.WorldMapSclae_;
-		OwnerCharId_ = _1.OwnerCharId_;
-		SkinId_ = _1.SkinId_;
-		Head_ = _1.Head_;
-		CircleHead_ = _1.CircleHead_;
-		Spine_ = _1.Spine_;
-		SpineNHX_ = _1.SpineNHX_;
-		SpineInverted_ = _1.SpineInverted_;
-		EyesImage_ = _1.EyesImage_;
-		NameImgPrefab_ = _1.NameImgPrefab_;
-		ResPath_ = _1.ResPath_;
-		MotionSettingPath_ = _1.MotionSettingPath_;
-		QuickFightAttkEffect_ = _1.QuickFightAttkEffect_;
-		WeaponShowType_ = _1.WeaponShowType_;
-		StaticWeaponOverrideGrade_ = _1.StaticWeaponOverrideGrade_;
-		WeaponRes_ = _1.WeaponRes_.Clone();
-		TargetRadius_ = _1.TargetRadius_;
-		MoveSpeedRatio_ = _1.MoveSpeedRatio_;
-		EfxScale_ = _1.EfxScale_;
-		BodyType_ = _1.BodyType_;
-		FootType_ = _1.FootType_;
-		ExtraTargetDistance_ = _1.ExtraTargetDistance_;
-		StoryIdle_ = _1.StoryIdle_;
-		PerfermanceId_ = _1.PerfermanceId_;
-		BreakPerfermanceId_ = _1.BreakPerfermanceId_;
-		ResultPerfermanceId_ = _1.ResultPerfermanceId_;
-		GachaPerfermanceId_ = _1.GachaPerfermanceId_;
-		VoicePerfermanceId_ = _1.VoicePerfermanceId_;
-		HeroPainting_ = _1.HeroPainting_;
-		SelectAnnounceVoice_ = _1.SelectAnnounceVoice_;
-		DefaultSkillVoice_ = _1.DefaultSkillVoice_;
-		SpecifySkillVoiceList_ = _1.SpecifySkillVoiceList_.Clone();
-		DodgeVoice_ = _1.DodgeVoice_;
-		ChaseAttackVoice_ = _1.ChaseAttackVoice_;
-		DoubleAttackVoice_ = _1.DoubleAttackVoice_;
-		FastAttackVoice_ = _1.FastAttackVoice_;
-		DefaultFormationVoice_ = _1.DefaultFormationVoice_;
-		SpecifyFormationVoiceList_ = _1.SpecifyFormationVoiceList_.Clone();
-		DeadVoice_ = _1.DeadVoice_;
-		DivineWeaponEffectList_ = _1.DivineWeaponEffectList_.Clone();
-		DivineWeaponEffectEnable_ = _1.DivineWeaponEffectEnable_;
-		WishCardSpineScale_ = _1.WishCardSpineScale_;
-		WishCardSpineBiasX_ = _1.WishCardSpineBiasX_;
-		WishCardSpineBiasY_ = _1.WishCardSpineBiasY_;
-		SkillPredictGridEffectFriend_ = _1.SkillPredictGridEffectFriend_;
-		SkillPredictGridEffectEnemy_ = _1.SkillPredictGridEffectEnemy_;
-		VideoId_ = _1.VideoId_;
-		CharacterIDInDoor_ = _1.CharacterIDInDoor_;
-		NamePingYingStrKey_ = _1.NamePingYingStrKey_;
-		CVNameStrKey_ = _1.CVNameStrKey_;
-		HeroPoetryStrKey_ = _1.HeroPoetryStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		WorldMapAngle_ = p1.WorldMapAngle_;
+		WorldMapSclae_ = p1.WorldMapSclae_;
+		OwnerCharId_ = p1.OwnerCharId_;
+		SkinId_ = p1.SkinId_;
+		Head_ = p1.Head_;
+		CircleHead_ = p1.CircleHead_;
+		Spine_ = p1.Spine_;
+		SpineNHX_ = p1.SpineNHX_;
+		SpineInverted_ = p1.SpineInverted_;
+		EyesImage_ = p1.EyesImage_;
+		NameImgPrefab_ = p1.NameImgPrefab_;
+		ResPath_ = p1.ResPath_;
+		MotionSettingPath_ = p1.MotionSettingPath_;
+		QuickFightAttkEffect_ = p1.QuickFightAttkEffect_;
+		WeaponShowType_ = p1.WeaponShowType_;
+		StaticWeaponOverrideGrade_ = p1.StaticWeaponOverrideGrade_;
+		WeaponRes_ = p1.WeaponRes_.Clone();
+		TargetRadius_ = p1.TargetRadius_;
+		MoveSpeedRatio_ = p1.MoveSpeedRatio_;
+		EfxScale_ = p1.EfxScale_;
+		BodyType_ = p1.BodyType_;
+		FootType_ = p1.FootType_;
+		ExtraTargetDistance_ = p1.ExtraTargetDistance_;
+		StoryIdle_ = p1.StoryIdle_;
+		PerfermanceId_ = p1.PerfermanceId_;
+		BreakPerfermanceId_ = p1.BreakPerfermanceId_;
+		ResultPerfermanceId_ = p1.ResultPerfermanceId_;
+		GachaPerfermanceId_ = p1.GachaPerfermanceId_;
+		VoicePerfermanceId_ = p1.VoicePerfermanceId_;
+		HeroPainting_ = p1.HeroPainting_;
+		SelectAnnounceVoice_ = p1.SelectAnnounceVoice_;
+		DefaultSkillVoice_ = p1.DefaultSkillVoice_;
+		SpecifySkillVoiceList_ = p1.SpecifySkillVoiceList_.Clone();
+		DodgeVoice_ = p1.DodgeVoice_;
+		ChaseAttackVoice_ = p1.ChaseAttackVoice_;
+		DoubleAttackVoice_ = p1.DoubleAttackVoice_;
+		FastAttackVoice_ = p1.FastAttackVoice_;
+		DefaultFormationVoice_ = p1.DefaultFormationVoice_;
+		SpecifyFormationVoiceList_ = p1.SpecifyFormationVoiceList_.Clone();
+		DeadVoice_ = p1.DeadVoice_;
+		DivineWeaponEffectList_ = p1.DivineWeaponEffectList_.Clone();
+		DivineWeaponEffectEnable_ = p1.DivineWeaponEffectEnable_;
+		WishCardSpineScale_ = p1.WishCardSpineScale_;
+		WishCardSpineBiasX_ = p1.WishCardSpineBiasX_;
+		WishCardSpineBiasY_ = p1.WishCardSpineBiasY_;
+		SkillPredictGridEffectFriend_ = p1.SkillPredictGridEffectFriend_;
+		SkillPredictGridEffectEnemy_ = p1.SkillPredictGridEffectEnemy_;
+		VideoId_ = p1.VideoId_;
+		CharacterIDInDoor_ = p1.CharacterIDInDoor_;
+		NamePingYingStrKey_ = p1.NamePingYingStrKey_;
+		CVNameStrKey_ = p1.CVNameStrKey_;
+		HeroPoetryStrKey_ = p1.HeroPoetryStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -970,235 +970,235 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterShowInfo);
+		return Equals(p1 as ConfigDataCharacterShowInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterShowInfo _1)
+	public bool Equals(ConfigDataCharacterShowInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (WorldMapAngle != _1.WorldMapAngle)
+		if (WorldMapAngle != p1.WorldMapAngle)
 		{
 			return false;
 		}
-		if (WorldMapSclae != _1.WorldMapSclae)
+		if (WorldMapSclae != p1.WorldMapSclae)
 		{
 			return false;
 		}
-		if (OwnerCharId != _1.OwnerCharId)
+		if (OwnerCharId != p1.OwnerCharId)
 		{
 			return false;
 		}
-		if (SkinId != _1.SkinId)
+		if (SkinId != p1.SkinId)
 		{
 			return false;
 		}
-		if (Head != _1.Head)
+		if (Head != p1.Head)
 		{
 			return false;
 		}
-		if (CircleHead != _1.CircleHead)
+		if (CircleHead != p1.CircleHead)
 		{
 			return false;
 		}
-		if (Spine != _1.Spine)
+		if (Spine != p1.Spine)
 		{
 			return false;
 		}
-		if (SpineNHX != _1.SpineNHX)
+		if (SpineNHX != p1.SpineNHX)
 		{
 			return false;
 		}
-		if (SpineInverted != _1.SpineInverted)
+		if (SpineInverted != p1.SpineInverted)
 		{
 			return false;
 		}
-		if (EyesImage != _1.EyesImage)
+		if (EyesImage != p1.EyesImage)
 		{
 			return false;
 		}
-		if (NameImgPrefab != _1.NameImgPrefab)
+		if (NameImgPrefab != p1.NameImgPrefab)
 		{
 			return false;
 		}
-		if (ResPath != _1.ResPath)
+		if (ResPath != p1.ResPath)
 		{
 			return false;
 		}
-		if (MotionSettingPath != _1.MotionSettingPath)
+		if (MotionSettingPath != p1.MotionSettingPath)
 		{
 			return false;
 		}
-		if (QuickFightAttkEffect != _1.QuickFightAttkEffect)
+		if (QuickFightAttkEffect != p1.QuickFightAttkEffect)
 		{
 			return false;
 		}
-		if (WeaponShowType != _1.WeaponShowType)
+		if (WeaponShowType != p1.WeaponShowType)
 		{
 			return false;
 		}
-		if (StaticWeaponOverrideGrade != _1.StaticWeaponOverrideGrade)
+		if (StaticWeaponOverrideGrade != p1.StaticWeaponOverrideGrade)
 		{
 			return false;
 		}
-		if (!WeaponRes_.Equals(_1.WeaponRes_))
+		if (!WeaponRes_.Equals(p1.WeaponRes_))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(TargetRadius, _1.TargetRadius))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(TargetRadius, p1.TargetRadius))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(MoveSpeedRatio, _1.MoveSpeedRatio))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(MoveSpeedRatio, p1.MoveSpeedRatio))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(EfxScale, _1.EfxScale))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(EfxScale, p1.EfxScale))
 		{
 			return false;
 		}
-		if (BodyType != _1.BodyType)
+		if (BodyType != p1.BodyType)
 		{
 			return false;
 		}
-		if (FootType != _1.FootType)
+		if (FootType != p1.FootType)
 		{
 			return false;
 		}
-		if (ExtraTargetDistance != _1.ExtraTargetDistance)
+		if (ExtraTargetDistance != p1.ExtraTargetDistance)
 		{
 			return false;
 		}
-		if (StoryIdle != _1.StoryIdle)
+		if (StoryIdle != p1.StoryIdle)
 		{
 			return false;
 		}
-		if (PerfermanceId != _1.PerfermanceId)
+		if (PerfermanceId != p1.PerfermanceId)
 		{
 			return false;
 		}
-		if (BreakPerfermanceId != _1.BreakPerfermanceId)
+		if (BreakPerfermanceId != p1.BreakPerfermanceId)
 		{
 			return false;
 		}
-		if (ResultPerfermanceId != _1.ResultPerfermanceId)
+		if (ResultPerfermanceId != p1.ResultPerfermanceId)
 		{
 			return false;
 		}
-		if (GachaPerfermanceId != _1.GachaPerfermanceId)
+		if (GachaPerfermanceId != p1.GachaPerfermanceId)
 		{
 			return false;
 		}
-		if (VoicePerfermanceId != _1.VoicePerfermanceId)
+		if (VoicePerfermanceId != p1.VoicePerfermanceId)
 		{
 			return false;
 		}
-		if (HeroPainting != _1.HeroPainting)
+		if (HeroPainting != p1.HeroPainting)
 		{
 			return false;
 		}
-		if (SelectAnnounceVoice != _1.SelectAnnounceVoice)
+		if (SelectAnnounceVoice != p1.SelectAnnounceVoice)
 		{
 			return false;
 		}
-		if (DefaultSkillVoice != _1.DefaultSkillVoice)
+		if (DefaultSkillVoice != p1.DefaultSkillVoice)
 		{
 			return false;
 		}
-		if (!SpecifySkillVoiceList_.Equals(_1.SpecifySkillVoiceList_))
+		if (!SpecifySkillVoiceList_.Equals(p1.SpecifySkillVoiceList_))
 		{
 			return false;
 		}
-		if (DodgeVoice != _1.DodgeVoice)
+		if (DodgeVoice != p1.DodgeVoice)
 		{
 			return false;
 		}
-		if (ChaseAttackVoice != _1.ChaseAttackVoice)
+		if (ChaseAttackVoice != p1.ChaseAttackVoice)
 		{
 			return false;
 		}
-		if (DoubleAttackVoice != _1.DoubleAttackVoice)
+		if (DoubleAttackVoice != p1.DoubleAttackVoice)
 		{
 			return false;
 		}
-		if (FastAttackVoice != _1.FastAttackVoice)
+		if (FastAttackVoice != p1.FastAttackVoice)
 		{
 			return false;
 		}
-		if (DefaultFormationVoice != _1.DefaultFormationVoice)
+		if (DefaultFormationVoice != p1.DefaultFormationVoice)
 		{
 			return false;
 		}
-		if (!SpecifyFormationVoiceList_.Equals(_1.SpecifyFormationVoiceList_))
+		if (!SpecifyFormationVoiceList_.Equals(p1.SpecifyFormationVoiceList_))
 		{
 			return false;
 		}
-		if (DeadVoice != _1.DeadVoice)
+		if (DeadVoice != p1.DeadVoice)
 		{
 			return false;
 		}
-		if (!DivineWeaponEffectList_.Equals(_1.DivineWeaponEffectList_))
+		if (!DivineWeaponEffectList_.Equals(p1.DivineWeaponEffectList_))
 		{
 			return false;
 		}
-		if (DivineWeaponEffectEnable != _1.DivineWeaponEffectEnable)
+		if (DivineWeaponEffectEnable != p1.DivineWeaponEffectEnable)
 		{
 			return false;
 		}
-		if (WishCardSpineScale != _1.WishCardSpineScale)
+		if (WishCardSpineScale != p1.WishCardSpineScale)
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(WishCardSpineBiasX, _1.WishCardSpineBiasX))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(WishCardSpineBiasX, p1.WishCardSpineBiasX))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(WishCardSpineBiasY, _1.WishCardSpineBiasY))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(WishCardSpineBiasY, p1.WishCardSpineBiasY))
 		{
 			return false;
 		}
-		if (SkillPredictGridEffectFriend != _1.SkillPredictGridEffectFriend)
+		if (SkillPredictGridEffectFriend != p1.SkillPredictGridEffectFriend)
 		{
 			return false;
 		}
-		if (SkillPredictGridEffectEnemy != _1.SkillPredictGridEffectEnemy)
+		if (SkillPredictGridEffectEnemy != p1.SkillPredictGridEffectEnemy)
 		{
 			return false;
 		}
-		if (VideoId != _1.VideoId)
+		if (VideoId != p1.VideoId)
 		{
 			return false;
 		}
-		if (CharacterIDInDoor != _1.CharacterIDInDoor)
+		if (CharacterIDInDoor != p1.CharacterIDInDoor)
 		{
 			return false;
 		}
-		if (NamePingYingStrKey != _1.NamePingYingStrKey)
+		if (NamePingYingStrKey != p1.NamePingYingStrKey)
 		{
 			return false;
 		}
-		if (CVNameStrKey != _1.CVNameStrKey)
+		if (CVNameStrKey != p1.CVNameStrKey)
 		{
 			return false;
 		}
-		if (HeroPoetryStrKey != _1.HeroPoetryStrKey)
+		if (HeroPoetryStrKey != p1.HeroPoetryStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -1419,260 +1419,260 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (WorldMapAngle != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(WorldMapAngle);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(WorldMapAngle);
 		}
 		if (WorldMapSclae != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(WorldMapSclae);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(WorldMapSclae);
 		}
 		if (OwnerCharId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(OwnerCharId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(OwnerCharId);
 		}
 		if (SkinId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SkinId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SkinId);
 		}
 		if (Head.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(Head);
+			p1.WriteRawTag(58);
+			p1.WriteString(Head);
 		}
 		if (CircleHead.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(CircleHead);
+			p1.WriteRawTag(66);
+			p1.WriteString(CircleHead);
 		}
 		if (Spine.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(Spine);
+			p1.WriteRawTag(74);
+			p1.WriteString(Spine);
 		}
 		if (SpineNHX.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(SpineNHX);
+			p1.WriteRawTag(82);
+			p1.WriteString(SpineNHX);
 		}
 		if (SpineInverted != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(SpineInverted);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(SpineInverted);
 		}
 		if (EyesImage.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(EyesImage);
+			p1.WriteRawTag(98);
+			p1.WriteString(EyesImage);
 		}
 		if (NameImgPrefab.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NameImgPrefab);
+			p1.WriteRawTag(106);
+			p1.WriteString(NameImgPrefab);
 		}
 		if (ResPath.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(ResPath);
+			p1.WriteRawTag(114);
+			p1.WriteString(ResPath);
 		}
 		if (MotionSettingPath.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(MotionSettingPath);
+			p1.WriteRawTag(122);
+			p1.WriteString(MotionSettingPath);
 		}
 		if (QuickFightAttkEffect != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(QuickFightAttkEffect);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(QuickFightAttkEffect);
 		}
 		if (WeaponShowType != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(WeaponShowType);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(WeaponShowType);
 		}
 		if (StaticWeaponOverrideGrade != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(StaticWeaponOverrideGrade);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(StaticWeaponOverrideGrade);
 		}
-		WeaponRes_.WriteTo(_1, _repeated_WeaponRes_codec);
+		WeaponRes_.WriteTo(p1, _repeated_WeaponRes_codec);
 		if (TargetRadius != 0f)
 		{
-			_1.WriteRawTag(165, 1);
-			_1.WriteFloat(TargetRadius);
+			p1.WriteRawTag(165, 1);
+			p1.WriteFloat(TargetRadius);
 		}
 		if (MoveSpeedRatio != 0f)
 		{
-			_1.WriteRawTag(173, 1);
-			_1.WriteFloat(MoveSpeedRatio);
+			p1.WriteRawTag(173, 1);
+			p1.WriteFloat(MoveSpeedRatio);
 		}
 		if (EfxScale != 0f)
 		{
-			_1.WriteRawTag(181, 1);
-			_1.WriteFloat(EfxScale);
+			p1.WriteRawTag(181, 1);
+			p1.WriteFloat(EfxScale);
 		}
 		if (BodyType != CharBodyType.CharBodyType_Light)
 		{
-			_1.WriteRawTag(184, 1);
-			_1.WriteEnum((int)BodyType);
+			p1.WriteRawTag(184, 1);
+			p1.WriteEnum((int)BodyType);
 		}
 		if (FootType != CharFootType.CharFootType_Fabric)
 		{
-			_1.WriteRawTag(192, 1);
-			_1.WriteEnum((int)FootType);
+			p1.WriteRawTag(192, 1);
+			p1.WriteEnum((int)FootType);
 		}
 		if (ExtraTargetDistance != 0)
 		{
-			_1.WriteRawTag(200, 1);
-			_1.WriteInt32(ExtraTargetDistance);
+			p1.WriteRawTag(200, 1);
+			p1.WriteInt32(ExtraTargetDistance);
 		}
 		if (StoryIdle.Length != 0)
 		{
-			_1.WriteRawTag(210, 1);
-			_1.WriteString(StoryIdle);
+			p1.WriteRawTag(210, 1);
+			p1.WriteString(StoryIdle);
 		}
 		if (PerfermanceId != 0)
 		{
-			_1.WriteRawTag(216, 1);
-			_1.WriteInt32(PerfermanceId);
+			p1.WriteRawTag(216, 1);
+			p1.WriteInt32(PerfermanceId);
 		}
 		if (BreakPerfermanceId != 0)
 		{
-			_1.WriteRawTag(224, 1);
-			_1.WriteInt32(BreakPerfermanceId);
+			p1.WriteRawTag(224, 1);
+			p1.WriteInt32(BreakPerfermanceId);
 		}
 		if (ResultPerfermanceId != 0)
 		{
-			_1.WriteRawTag(232, 1);
-			_1.WriteInt32(ResultPerfermanceId);
+			p1.WriteRawTag(232, 1);
+			p1.WriteInt32(ResultPerfermanceId);
 		}
 		if (GachaPerfermanceId != 0)
 		{
-			_1.WriteRawTag(240, 1);
-			_1.WriteInt32(GachaPerfermanceId);
+			p1.WriteRawTag(240, 1);
+			p1.WriteInt32(GachaPerfermanceId);
 		}
 		if (VoicePerfermanceId != 0)
 		{
-			_1.WriteRawTag(248, 1);
-			_1.WriteInt32(VoicePerfermanceId);
+			p1.WriteRawTag(248, 1);
+			p1.WriteInt32(VoicePerfermanceId);
 		}
 		if (HeroPainting.Length != 0)
 		{
-			_1.WriteRawTag(130, 2);
-			_1.WriteString(HeroPainting);
+			p1.WriteRawTag(130, 2);
+			p1.WriteString(HeroPainting);
 		}
 		if (SelectAnnounceVoice.Length != 0)
 		{
-			_1.WriteRawTag(138, 2);
-			_1.WriteString(SelectAnnounceVoice);
+			p1.WriteRawTag(138, 2);
+			p1.WriteString(SelectAnnounceVoice);
 		}
 		if (DefaultSkillVoice.Length != 0)
 		{
-			_1.WriteRawTag(146, 2);
-			_1.WriteString(DefaultSkillVoice);
+			p1.WriteRawTag(146, 2);
+			p1.WriteString(DefaultSkillVoice);
 		}
-		SpecifySkillVoiceList_.WriteTo(_1, _repeated_SpecifySkillVoiceList_codec);
+		SpecifySkillVoiceList_.WriteTo(p1, _repeated_SpecifySkillVoiceList_codec);
 		if (DodgeVoice.Length != 0)
 		{
-			_1.WriteRawTag(162, 2);
-			_1.WriteString(DodgeVoice);
+			p1.WriteRawTag(162, 2);
+			p1.WriteString(DodgeVoice);
 		}
 		if (ChaseAttackVoice.Length != 0)
 		{
-			_1.WriteRawTag(170, 2);
-			_1.WriteString(ChaseAttackVoice);
+			p1.WriteRawTag(170, 2);
+			p1.WriteString(ChaseAttackVoice);
 		}
 		if (DoubleAttackVoice.Length != 0)
 		{
-			_1.WriteRawTag(178, 2);
-			_1.WriteString(DoubleAttackVoice);
+			p1.WriteRawTag(178, 2);
+			p1.WriteString(DoubleAttackVoice);
 		}
 		if (FastAttackVoice.Length != 0)
 		{
-			_1.WriteRawTag(186, 2);
-			_1.WriteString(FastAttackVoice);
+			p1.WriteRawTag(186, 2);
+			p1.WriteString(FastAttackVoice);
 		}
 		if (DefaultFormationVoice.Length != 0)
 		{
-			_1.WriteRawTag(194, 2);
-			_1.WriteString(DefaultFormationVoice);
+			p1.WriteRawTag(194, 2);
+			p1.WriteString(DefaultFormationVoice);
 		}
-		SpecifyFormationVoiceList_.WriteTo(_1, _repeated_SpecifyFormationVoiceList_codec);
+		SpecifyFormationVoiceList_.WriteTo(p1, _repeated_SpecifyFormationVoiceList_codec);
 		if (DeadVoice.Length != 0)
 		{
-			_1.WriteRawTag(210, 2);
-			_1.WriteString(DeadVoice);
+			p1.WriteRawTag(210, 2);
+			p1.WriteString(DeadVoice);
 		}
-		DivineWeaponEffectList_.WriteTo(_1, _repeated_DivineWeaponEffectList_codec);
+		DivineWeaponEffectList_.WriteTo(p1, _repeated_DivineWeaponEffectList_codec);
 		if (DivineWeaponEffectEnable)
 		{
-			_1.WriteRawTag(224, 2);
-			_1.WriteBool(DivineWeaponEffectEnable);
+			p1.WriteRawTag(224, 2);
+			p1.WriteBool(DivineWeaponEffectEnable);
 		}
 		if (WishCardSpineScale != 0)
 		{
-			_1.WriteRawTag(232, 2);
-			_1.WriteInt32(WishCardSpineScale);
+			p1.WriteRawTag(232, 2);
+			p1.WriteInt32(WishCardSpineScale);
 		}
 		if (WishCardSpineBiasX != 0f)
 		{
-			_1.WriteRawTag(245, 2);
-			_1.WriteFloat(WishCardSpineBiasX);
+			p1.WriteRawTag(245, 2);
+			p1.WriteFloat(WishCardSpineBiasX);
 		}
 		if (WishCardSpineBiasY != 0f)
 		{
-			_1.WriteRawTag(253, 2);
-			_1.WriteFloat(WishCardSpineBiasY);
+			p1.WriteRawTag(253, 2);
+			p1.WriteFloat(WishCardSpineBiasY);
 		}
 		if (SkillPredictGridEffectFriend != 0)
 		{
-			_1.WriteRawTag(128, 3);
-			_1.WriteInt32(SkillPredictGridEffectFriend);
+			p1.WriteRawTag(128, 3);
+			p1.WriteInt32(SkillPredictGridEffectFriend);
 		}
 		if (SkillPredictGridEffectEnemy != 0)
 		{
-			_1.WriteRawTag(136, 3);
-			_1.WriteInt32(SkillPredictGridEffectEnemy);
+			p1.WriteRawTag(136, 3);
+			p1.WriteInt32(SkillPredictGridEffectEnemy);
 		}
 		if (VideoId != 0)
 		{
-			_1.WriteRawTag(144, 3);
-			_1.WriteInt32(VideoId);
+			p1.WriteRawTag(144, 3);
+			p1.WriteInt32(VideoId);
 		}
 		if (CharacterIDInDoor != 0)
 		{
-			_1.WriteRawTag(152, 3);
-			_1.WriteInt32(CharacterIDInDoor);
+			p1.WriteRawTag(152, 3);
+			p1.WriteInt32(CharacterIDInDoor);
 		}
 		if (NamePingYingStrKey.Length != 0)
 		{
-			_1.WriteRawTag(162, 3);
-			_1.WriteString(NamePingYingStrKey);
+			p1.WriteRawTag(162, 3);
+			p1.WriteString(NamePingYingStrKey);
 		}
 		if (CVNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(170, 3);
-			_1.WriteString(CVNameStrKey);
+			p1.WriteRawTag(170, 3);
+			p1.WriteString(CVNameStrKey);
 		}
 		if (HeroPoetryStrKey.Length != 0)
 		{
-			_1.WriteRawTag(178, 3);
-			_1.WriteString(HeroPoetryStrKey);
+			p1.WriteRawTag(178, 3);
+			p1.WriteString(HeroPoetryStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -1888,84 +1888,84 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterShowInfo _1)
+	public void MergeFrom(ConfigDataCharacterShowInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.WorldMapAngle != 0)
+		if (p1.WorldMapAngle != 0)
 		{
-			WorldMapAngle = _1.WorldMapAngle;
+			WorldMapAngle = p1.WorldMapAngle;
 		}
-		if (_1.WorldMapSclae != 0)
+		if (p1.WorldMapSclae != 0)
 		{
-			WorldMapSclae = _1.WorldMapSclae;
+			WorldMapSclae = p1.WorldMapSclae;
 		}
-		if (_1.OwnerCharId != 0)
+		if (p1.OwnerCharId != 0)
 		{
-			OwnerCharId = _1.OwnerCharId;
+			OwnerCharId = p1.OwnerCharId;
 		}
-		if (_1.SkinId != 0)
+		if (p1.SkinId != 0)
 		{
-			SkinId = _1.SkinId;
+			SkinId = p1.SkinId;
 		}
-		if (_1.Head.Length != 0)
+		if (p1.Head.Length != 0)
 		{
-			Head = _1.Head;
+			Head = p1.Head;
 		}
-		if (_1.CircleHead.Length != 0)
+		if (p1.CircleHead.Length != 0)
 		{
-			CircleHead = _1.CircleHead;
+			CircleHead = p1.CircleHead;
 		}
-		if (_1.Spine.Length != 0)
+		if (p1.Spine.Length != 0)
 		{
-			Spine = _1.Spine;
+			Spine = p1.Spine;
 		}
-		if (_1.SpineNHX.Length != 0)
+		if (p1.SpineNHX.Length != 0)
 		{
-			SpineNHX = _1.SpineNHX;
+			SpineNHX = p1.SpineNHX;
 		}
-		if (_1.SpineInverted != 0)
+		if (p1.SpineInverted != 0)
 		{
-			SpineInverted = _1.SpineInverted;
+			SpineInverted = p1.SpineInverted;
 		}
-		if (_1.EyesImage.Length != 0)
+		if (p1.EyesImage.Length != 0)
 		{
-			EyesImage = _1.EyesImage;
+			EyesImage = p1.EyesImage;
 		}
-		if (_1.NameImgPrefab.Length != 0)
+		if (p1.NameImgPrefab.Length != 0)
 		{
-			NameImgPrefab = _1.NameImgPrefab;
+			NameImgPrefab = p1.NameImgPrefab;
 		}
-		if (_1.ResPath.Length != 0)
+		if (p1.ResPath.Length != 0)
 		{
-			ResPath = _1.ResPath;
+			ResPath = p1.ResPath;
 		}
-		if (_1.MotionSettingPath.Length != 0)
+		if (p1.MotionSettingPath.Length != 0)
 		{
-			MotionSettingPath = _1.MotionSettingPath;
+			MotionSettingPath = p1.MotionSettingPath;
 		}
-		if (_1.QuickFightAttkEffect != 0)
+		if (p1.QuickFightAttkEffect != 0)
 		{
-			QuickFightAttkEffect = _1.QuickFightAttkEffect;
+			QuickFightAttkEffect = p1.QuickFightAttkEffect;
 		}
-		if (_1.WeaponShowType != 0)
+		if (p1.WeaponShowType != 0)
 		{
-			WeaponShowType = _1.WeaponShowType;
+			WeaponShowType = p1.WeaponShowType;
 		}
-		if (_1.StaticWeaponOverrideGrade != 0)
+		if (p1.StaticWeaponOverrideGrade != 0)
 		{
-			StaticWeaponOverrideGrade = _1.StaticWeaponOverrideGrade;
+			StaticWeaponOverrideGrade = p1.StaticWeaponOverrideGrade;
 		}
 		if (WeaponRes_ == CommonFields.DefaultInts)
 		{
 			WeaponRes_ = CommonFields.TempInts;
-			WeaponRes_.Add(_1.WeaponRes_);
+			WeaponRes_.Add(p1.WeaponRes_);
 			if (WeaponRes_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1977,72 +1977,72 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 		}
 		else
 		{
-			WeaponRes_.Add(_1.WeaponRes_);
+			WeaponRes_.Add(p1.WeaponRes_);
 		}
-		if (_1.TargetRadius != 0f)
+		if (p1.TargetRadius != 0f)
 		{
-			TargetRadius = _1.TargetRadius;
+			TargetRadius = p1.TargetRadius;
 		}
-		if (_1.MoveSpeedRatio != 0f)
+		if (p1.MoveSpeedRatio != 0f)
 		{
-			MoveSpeedRatio = _1.MoveSpeedRatio;
+			MoveSpeedRatio = p1.MoveSpeedRatio;
 		}
-		if (_1.EfxScale != 0f)
+		if (p1.EfxScale != 0f)
 		{
-			EfxScale = _1.EfxScale;
+			EfxScale = p1.EfxScale;
 		}
-		if (_1.BodyType != CharBodyType.CharBodyType_Light)
+		if (p1.BodyType != CharBodyType.CharBodyType_Light)
 		{
-			BodyType = _1.BodyType;
+			BodyType = p1.BodyType;
 		}
-		if (_1.FootType != CharFootType.CharFootType_Fabric)
+		if (p1.FootType != CharFootType.CharFootType_Fabric)
 		{
-			FootType = _1.FootType;
+			FootType = p1.FootType;
 		}
-		if (_1.ExtraTargetDistance != 0)
+		if (p1.ExtraTargetDistance != 0)
 		{
-			ExtraTargetDistance = _1.ExtraTargetDistance;
+			ExtraTargetDistance = p1.ExtraTargetDistance;
 		}
-		if (_1.StoryIdle.Length != 0)
+		if (p1.StoryIdle.Length != 0)
 		{
-			StoryIdle = _1.StoryIdle;
+			StoryIdle = p1.StoryIdle;
 		}
-		if (_1.PerfermanceId != 0)
+		if (p1.PerfermanceId != 0)
 		{
-			PerfermanceId = _1.PerfermanceId;
+			PerfermanceId = p1.PerfermanceId;
 		}
-		if (_1.BreakPerfermanceId != 0)
+		if (p1.BreakPerfermanceId != 0)
 		{
-			BreakPerfermanceId = _1.BreakPerfermanceId;
+			BreakPerfermanceId = p1.BreakPerfermanceId;
 		}
-		if (_1.ResultPerfermanceId != 0)
+		if (p1.ResultPerfermanceId != 0)
 		{
-			ResultPerfermanceId = _1.ResultPerfermanceId;
+			ResultPerfermanceId = p1.ResultPerfermanceId;
 		}
-		if (_1.GachaPerfermanceId != 0)
+		if (p1.GachaPerfermanceId != 0)
 		{
-			GachaPerfermanceId = _1.GachaPerfermanceId;
+			GachaPerfermanceId = p1.GachaPerfermanceId;
 		}
-		if (_1.VoicePerfermanceId != 0)
+		if (p1.VoicePerfermanceId != 0)
 		{
-			VoicePerfermanceId = _1.VoicePerfermanceId;
+			VoicePerfermanceId = p1.VoicePerfermanceId;
 		}
-		if (_1.HeroPainting.Length != 0)
+		if (p1.HeroPainting.Length != 0)
 		{
-			HeroPainting = _1.HeroPainting;
+			HeroPainting = p1.HeroPainting;
 		}
-		if (_1.SelectAnnounceVoice.Length != 0)
+		if (p1.SelectAnnounceVoice.Length != 0)
 		{
-			SelectAnnounceVoice = _1.SelectAnnounceVoice;
+			SelectAnnounceVoice = p1.SelectAnnounceVoice;
 		}
-		if (_1.DefaultSkillVoice.Length != 0)
+		if (p1.DefaultSkillVoice.Length != 0)
 		{
-			DefaultSkillVoice = _1.DefaultSkillVoice;
+			DefaultSkillVoice = p1.DefaultSkillVoice;
 		}
 		if (SpecifySkillVoiceList_ == CommonFields.DefaultSpecifySkillVoiceInfos)
 		{
 			SpecifySkillVoiceList_ = CommonFields.TempSpecifySkillVoiceInfos;
-			SpecifySkillVoiceList_.Add(_1.SpecifySkillVoiceList_);
+			SpecifySkillVoiceList_.Add(p1.SpecifySkillVoiceList_);
 			if (SpecifySkillVoiceList_.Count != 0)
 			{
 				CommonFields.TempSpecifySkillVoiceInfos = new RepeatedField<SpecifySkillVoiceInfo>();
@@ -2054,32 +2054,32 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 		}
 		else
 		{
-			SpecifySkillVoiceList_.Add(_1.SpecifySkillVoiceList_);
+			SpecifySkillVoiceList_.Add(p1.SpecifySkillVoiceList_);
 		}
-		if (_1.DodgeVoice.Length != 0)
+		if (p1.DodgeVoice.Length != 0)
 		{
-			DodgeVoice = _1.DodgeVoice;
+			DodgeVoice = p1.DodgeVoice;
 		}
-		if (_1.ChaseAttackVoice.Length != 0)
+		if (p1.ChaseAttackVoice.Length != 0)
 		{
-			ChaseAttackVoice = _1.ChaseAttackVoice;
+			ChaseAttackVoice = p1.ChaseAttackVoice;
 		}
-		if (_1.DoubleAttackVoice.Length != 0)
+		if (p1.DoubleAttackVoice.Length != 0)
 		{
-			DoubleAttackVoice = _1.DoubleAttackVoice;
+			DoubleAttackVoice = p1.DoubleAttackVoice;
 		}
-		if (_1.FastAttackVoice.Length != 0)
+		if (p1.FastAttackVoice.Length != 0)
 		{
-			FastAttackVoice = _1.FastAttackVoice;
+			FastAttackVoice = p1.FastAttackVoice;
 		}
-		if (_1.DefaultFormationVoice.Length != 0)
+		if (p1.DefaultFormationVoice.Length != 0)
 		{
-			DefaultFormationVoice = _1.DefaultFormationVoice;
+			DefaultFormationVoice = p1.DefaultFormationVoice;
 		}
 		if (SpecifyFormationVoiceList_ == CommonFields.DefaultSpecifyFormationVoiceInfos)
 		{
 			SpecifyFormationVoiceList_ = CommonFields.TempSpecifyFormationVoiceInfos;
-			SpecifyFormationVoiceList_.Add(_1.SpecifyFormationVoiceList_);
+			SpecifyFormationVoiceList_.Add(p1.SpecifyFormationVoiceList_);
 			if (SpecifyFormationVoiceList_.Count != 0)
 			{
 				CommonFields.TempSpecifyFormationVoiceInfos = new RepeatedField<SpecifyFormationVoiceInfo>();
@@ -2091,16 +2091,16 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 		}
 		else
 		{
-			SpecifyFormationVoiceList_.Add(_1.SpecifyFormationVoiceList_);
+			SpecifyFormationVoiceList_.Add(p1.SpecifyFormationVoiceList_);
 		}
-		if (_1.DeadVoice.Length != 0)
+		if (p1.DeadVoice.Length != 0)
 		{
-			DeadVoice = _1.DeadVoice;
+			DeadVoice = p1.DeadVoice;
 		}
 		if (DivineWeaponEffectList_ == CommonFields.DefaultInts)
 		{
 			DivineWeaponEffectList_ = CommonFields.TempInts;
-			DivineWeaponEffectList_.Add(_1.DivineWeaponEffectList_);
+			DivineWeaponEffectList_.Add(p1.DivineWeaponEffectList_);
 			if (DivineWeaponEffectList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -2112,123 +2112,123 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 		}
 		else
 		{
-			DivineWeaponEffectList_.Add(_1.DivineWeaponEffectList_);
+			DivineWeaponEffectList_.Add(p1.DivineWeaponEffectList_);
 		}
-		if (_1.DivineWeaponEffectEnable)
+		if (p1.DivineWeaponEffectEnable)
 		{
-			DivineWeaponEffectEnable = _1.DivineWeaponEffectEnable;
+			DivineWeaponEffectEnable = p1.DivineWeaponEffectEnable;
 		}
-		if (_1.WishCardSpineScale != 0)
+		if (p1.WishCardSpineScale != 0)
 		{
-			WishCardSpineScale = _1.WishCardSpineScale;
+			WishCardSpineScale = p1.WishCardSpineScale;
 		}
-		if (_1.WishCardSpineBiasX != 0f)
+		if (p1.WishCardSpineBiasX != 0f)
 		{
-			WishCardSpineBiasX = _1.WishCardSpineBiasX;
+			WishCardSpineBiasX = p1.WishCardSpineBiasX;
 		}
-		if (_1.WishCardSpineBiasY != 0f)
+		if (p1.WishCardSpineBiasY != 0f)
 		{
-			WishCardSpineBiasY = _1.WishCardSpineBiasY;
+			WishCardSpineBiasY = p1.WishCardSpineBiasY;
 		}
-		if (_1.SkillPredictGridEffectFriend != 0)
+		if (p1.SkillPredictGridEffectFriend != 0)
 		{
-			SkillPredictGridEffectFriend = _1.SkillPredictGridEffectFriend;
+			SkillPredictGridEffectFriend = p1.SkillPredictGridEffectFriend;
 		}
-		if (_1.SkillPredictGridEffectEnemy != 0)
+		if (p1.SkillPredictGridEffectEnemy != 0)
 		{
-			SkillPredictGridEffectEnemy = _1.SkillPredictGridEffectEnemy;
+			SkillPredictGridEffectEnemy = p1.SkillPredictGridEffectEnemy;
 		}
-		if (_1.VideoId != 0)
+		if (p1.VideoId != 0)
 		{
-			VideoId = _1.VideoId;
+			VideoId = p1.VideoId;
 		}
-		if (_1.CharacterIDInDoor != 0)
+		if (p1.CharacterIDInDoor != 0)
 		{
-			CharacterIDInDoor = _1.CharacterIDInDoor;
+			CharacterIDInDoor = p1.CharacterIDInDoor;
 		}
-		if (_1.NamePingYingStrKey.Length != 0)
+		if (p1.NamePingYingStrKey.Length != 0)
 		{
-			NamePingYingStrKey = _1.NamePingYingStrKey;
+			NamePingYingStrKey = p1.NamePingYingStrKey;
 		}
-		if (_1.CVNameStrKey.Length != 0)
+		if (p1.CVNameStrKey.Length != 0)
 		{
-			CVNameStrKey = _1.CVNameStrKey;
+			CVNameStrKey = p1.CVNameStrKey;
 		}
-		if (_1.HeroPoetryStrKey.Length != 0)
+		if (p1.HeroPoetryStrKey.Length != 0)
 		{
-			HeroPoetryStrKey = _1.HeroPoetryStrKey;
+			HeroPoetryStrKey = p1.HeroPoetryStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				WorldMapAngle = _1.ReadInt32();
+				WorldMapAngle = p1.ReadInt32();
 				break;
 			case 32u:
-				WorldMapSclae = _1.ReadInt32();
+				WorldMapSclae = p1.ReadInt32();
 				break;
 			case 40u:
-				OwnerCharId = _1.ReadInt32();
+				OwnerCharId = p1.ReadInt32();
 				break;
 			case 48u:
-				SkinId = _1.ReadInt32();
+				SkinId = p1.ReadInt32();
 				break;
 			case 58u:
-				Head = string.Intern(_1.ReadString());
+				Head = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				CircleHead = string.Intern(_1.ReadString());
+				CircleHead = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				Spine = string.Intern(_1.ReadString());
+				Spine = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				SpineNHX = string.Intern(_1.ReadString());
+				SpineNHX = string.Intern(p1.ReadString());
 				break;
 			case 88u:
-				SpineInverted = _1.ReadInt32();
+				SpineInverted = p1.ReadInt32();
 				break;
 			case 98u:
-				EyesImage = string.Intern(_1.ReadString());
+				EyesImage = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				NameImgPrefab = string.Intern(_1.ReadString());
+				NameImgPrefab = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				ResPath = string.Intern(_1.ReadString());
+				ResPath = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				MotionSettingPath = string.Intern(_1.ReadString());
+				MotionSettingPath = string.Intern(p1.ReadString());
 				break;
 			case 128u:
-				QuickFightAttkEffect = _1.ReadInt32();
+				QuickFightAttkEffect = p1.ReadInt32();
 				break;
 			case 136u:
-				WeaponShowType = _1.ReadInt32();
+				WeaponShowType = p1.ReadInt32();
 				break;
 			case 144u:
-				StaticWeaponOverrideGrade = _1.ReadInt32();
+				StaticWeaponOverrideGrade = p1.ReadInt32();
 				break;
 			case 152u:
 			case 154u:
 				if (WeaponRes_ == CommonFields.DefaultInts)
 				{
 					WeaponRes_ = CommonFields.TempInts;
-					WeaponRes_.AddEntriesFrom(_1, _repeated_WeaponRes_codec);
+					WeaponRes_.AddEntriesFrom(p1, _repeated_WeaponRes_codec);
 					if (WeaponRes_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -2240,59 +2240,59 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 				}
 				else
 				{
-					WeaponRes_.AddEntriesFrom(_1, _repeated_WeaponRes_codec);
+					WeaponRes_.AddEntriesFrom(p1, _repeated_WeaponRes_codec);
 				}
 				break;
 			case 165u:
-				TargetRadius = _1.ReadFloat();
+				TargetRadius = p1.ReadFloat();
 				break;
 			case 173u:
-				MoveSpeedRatio = _1.ReadFloat();
+				MoveSpeedRatio = p1.ReadFloat();
 				break;
 			case 181u:
-				EfxScale = _1.ReadFloat();
+				EfxScale = p1.ReadFloat();
 				break;
 			case 184u:
-				BodyType_ = (CharBodyType)_1.ReadEnum();
+				BodyType_ = (CharBodyType)p1.ReadEnum();
 				break;
 			case 192u:
-				FootType_ = (CharFootType)_1.ReadEnum();
+				FootType_ = (CharFootType)p1.ReadEnum();
 				break;
 			case 200u:
-				ExtraTargetDistance = _1.ReadInt32();
+				ExtraTargetDistance = p1.ReadInt32();
 				break;
 			case 210u:
-				StoryIdle = string.Intern(_1.ReadString());
+				StoryIdle = string.Intern(p1.ReadString());
 				break;
 			case 216u:
-				PerfermanceId = _1.ReadInt32();
+				PerfermanceId = p1.ReadInt32();
 				break;
 			case 224u:
-				BreakPerfermanceId = _1.ReadInt32();
+				BreakPerfermanceId = p1.ReadInt32();
 				break;
 			case 232u:
-				ResultPerfermanceId = _1.ReadInt32();
+				ResultPerfermanceId = p1.ReadInt32();
 				break;
 			case 240u:
-				GachaPerfermanceId = _1.ReadInt32();
+				GachaPerfermanceId = p1.ReadInt32();
 				break;
 			case 248u:
-				VoicePerfermanceId = _1.ReadInt32();
+				VoicePerfermanceId = p1.ReadInt32();
 				break;
 			case 258u:
-				HeroPainting = string.Intern(_1.ReadString());
+				HeroPainting = string.Intern(p1.ReadString());
 				break;
 			case 266u:
-				SelectAnnounceVoice = string.Intern(_1.ReadString());
+				SelectAnnounceVoice = string.Intern(p1.ReadString());
 				break;
 			case 274u:
-				DefaultSkillVoice = string.Intern(_1.ReadString());
+				DefaultSkillVoice = string.Intern(p1.ReadString());
 				break;
 			case 282u:
 				if (SpecifySkillVoiceList_ == CommonFields.DefaultSpecifySkillVoiceInfos)
 				{
 					SpecifySkillVoiceList_ = CommonFields.TempSpecifySkillVoiceInfos;
-					SpecifySkillVoiceList_.AddEntriesFrom(_1, _repeated_SpecifySkillVoiceList_codec);
+					SpecifySkillVoiceList_.AddEntriesFrom(p1, _repeated_SpecifySkillVoiceList_codec);
 					if (SpecifySkillVoiceList_.Count != 0)
 					{
 						CommonFields.TempSpecifySkillVoiceInfos = new RepeatedField<SpecifySkillVoiceInfo>();
@@ -2304,29 +2304,29 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 				}
 				else
 				{
-					SpecifySkillVoiceList_.AddEntriesFrom(_1, _repeated_SpecifySkillVoiceList_codec);
+					SpecifySkillVoiceList_.AddEntriesFrom(p1, _repeated_SpecifySkillVoiceList_codec);
 				}
 				break;
 			case 290u:
-				DodgeVoice = string.Intern(_1.ReadString());
+				DodgeVoice = string.Intern(p1.ReadString());
 				break;
 			case 298u:
-				ChaseAttackVoice = string.Intern(_1.ReadString());
+				ChaseAttackVoice = string.Intern(p1.ReadString());
 				break;
 			case 306u:
-				DoubleAttackVoice = string.Intern(_1.ReadString());
+				DoubleAttackVoice = string.Intern(p1.ReadString());
 				break;
 			case 314u:
-				FastAttackVoice = string.Intern(_1.ReadString());
+				FastAttackVoice = string.Intern(p1.ReadString());
 				break;
 			case 322u:
-				DefaultFormationVoice = string.Intern(_1.ReadString());
+				DefaultFormationVoice = string.Intern(p1.ReadString());
 				break;
 			case 330u:
 				if (SpecifyFormationVoiceList_ == CommonFields.DefaultSpecifyFormationVoiceInfos)
 				{
 					SpecifyFormationVoiceList_ = CommonFields.TempSpecifyFormationVoiceInfos;
-					SpecifyFormationVoiceList_.AddEntriesFrom(_1, _repeated_SpecifyFormationVoiceList_codec);
+					SpecifyFormationVoiceList_.AddEntriesFrom(p1, _repeated_SpecifyFormationVoiceList_codec);
 					if (SpecifyFormationVoiceList_.Count != 0)
 					{
 						CommonFields.TempSpecifyFormationVoiceInfos = new RepeatedField<SpecifyFormationVoiceInfo>();
@@ -2338,18 +2338,18 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 				}
 				else
 				{
-					SpecifyFormationVoiceList_.AddEntriesFrom(_1, _repeated_SpecifyFormationVoiceList_codec);
+					SpecifyFormationVoiceList_.AddEntriesFrom(p1, _repeated_SpecifyFormationVoiceList_codec);
 				}
 				break;
 			case 338u:
-				DeadVoice = string.Intern(_1.ReadString());
+				DeadVoice = string.Intern(p1.ReadString());
 				break;
 			case 344u:
 			case 346u:
 				if (DivineWeaponEffectList_ == CommonFields.DefaultInts)
 				{
 					DivineWeaponEffectList_ = CommonFields.TempInts;
-					DivineWeaponEffectList_.AddEntriesFrom(_1, _repeated_DivineWeaponEffectList_codec);
+					DivineWeaponEffectList_.AddEntriesFrom(p1, _repeated_DivineWeaponEffectList_codec);
 					if (DivineWeaponEffectList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -2361,52 +2361,52 @@ public sealed class ConfigDataCharacterShowInfo : IMessage<ConfigDataCharacterSh
 				}
 				else
 				{
-					DivineWeaponEffectList_.AddEntriesFrom(_1, _repeated_DivineWeaponEffectList_codec);
+					DivineWeaponEffectList_.AddEntriesFrom(p1, _repeated_DivineWeaponEffectList_codec);
 				}
 				break;
 			case 352u:
-				DivineWeaponEffectEnable = _1.ReadBool();
+				DivineWeaponEffectEnable = p1.ReadBool();
 				break;
 			case 360u:
-				WishCardSpineScale = _1.ReadInt32();
+				WishCardSpineScale = p1.ReadInt32();
 				break;
 			case 373u:
-				WishCardSpineBiasX = _1.ReadFloat();
+				WishCardSpineBiasX = p1.ReadFloat();
 				break;
 			case 381u:
-				WishCardSpineBiasY = _1.ReadFloat();
+				WishCardSpineBiasY = p1.ReadFloat();
 				break;
 			case 384u:
-				SkillPredictGridEffectFriend = _1.ReadInt32();
+				SkillPredictGridEffectFriend = p1.ReadInt32();
 				break;
 			case 392u:
-				SkillPredictGridEffectEnemy = _1.ReadInt32();
+				SkillPredictGridEffectEnemy = p1.ReadInt32();
 				break;
 			case 400u:
-				VideoId = _1.ReadInt32();
+				VideoId = p1.ReadInt32();
 				break;
 			case 408u:
-				CharacterIDInDoor = _1.ReadInt32();
+				CharacterIDInDoor = p1.ReadInt32();
 				break;
 			case 418u:
-				NamePingYingStrKey = string.Intern(_1.ReadString());
+				NamePingYingStrKey = string.Intern(p1.ReadString());
 				break;
 			case 426u:
-				CVNameStrKey = string.Intern(_1.ReadString());
+				CVNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 434u:
-				HeroPoetryStrKey = string.Intern(_1.ReadString());
+				HeroPoetryStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}
 	}
 
-	public int GetCharWeaponInfoId(int _1)
+	public int GetCharWeaponInfoId(int p1)
 	{
 		int result = 0;
-		if (WeaponRes.Count > _1)
+		if (WeaponRes.Count > p1)
 		{
-			result = WeaponRes.get_Item(_1);
+			result = WeaponRes.get_Item(p1);
 		}
 		else if (WeaponRes.Count > 0)
 		{

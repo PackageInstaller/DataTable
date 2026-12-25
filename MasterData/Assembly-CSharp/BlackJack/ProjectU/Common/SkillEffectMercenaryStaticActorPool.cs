@@ -6,30 +6,30 @@ namespace BlackJack.ProjectU.Common;
 
 public class SkillEffectMercenaryStaticActorPool : StaticActorPoolBase
 {
-	private readonly IGamePlayerCompOwner _0024xZA;
+	private readonly IGamePlayerCompOwner _0024Uab;
 
-	public SkillEffectMercenaryStaticActorPool(IGamePlayerCompOwner _1, int _1, IEnumerable<int> _1)
+	public SkillEffectMercenaryStaticActorPool(IGamePlayerCompOwner p1, int p2, IEnumerable<int> p3)
 	{
-		foreach (int item in _1)
+		foreach (int item in p3)
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(item);
-			IStaticActor staticActor = StaticActor.Builder._0024QoB(item, _1, configDataCharacterInfo.RelationalBasicCharacterId);
+			IStaticActor staticActor = StaticActor.Builder._0024zOB(item, p2, configDataCharacterInfo.RelationalBasicCharacterId);
 			if (staticActor != null)
 			{
-				_0024eRb(staticActor);
+				_0024Lsb(staticActor);
 				continue;
 			}
-			DebugUtility._0024rdb("MercenaryStaticActorPool BuildCustomNpcInfo fail charId:{0}", item);
+			DebugUtility._0024WDb("MercenaryStaticActorPool BuildCustomNpcInfo fail charId:{0}", item);
 		}
-		_0024xZA = _1;
-		_0024FRb();
+		_0024Uab = p1;
+		_0024nsb();
 	}
 
-	protected void _0024FRb()
+	protected void _0024nsb()
 	{
-		IGamePlayerCompBattleBase gamePlayerCompBattleBase = _0024xZA._0024ypD<IGamePlayerCompBattleBase>("Battle");
-		int charId = gamePlayerCompBattleBase._0024IJd(1);
-		int num = m_staticActors.FindIndex((IStaticActor staticActor) => staticActor._0024MIC() == charId);
+		IGamePlayerCompBattleBase gamePlayerCompBattleBase = _0024Uab._0024aQD<IGamePlayerCompBattleBase>("Battle");
+		int charId = gamePlayerCompBattleBase._0024KKd(1);
+		int num = m_staticActors.FindIndex((IStaticActor p1) => p1._0024IJC() == charId);
 		if (num > 0)
 		{
 			IStaticActor value = m_staticActors.get_Item(num);
@@ -38,8 +38,8 @@ public class SkillEffectMercenaryStaticActorPool : StaticActorPoolBase
 		}
 	}
 
-	public override bool _0024pPd(StaticActorPoolType _1)
+	public override bool _0024rQd(StaticActorPoolType p1)
 	{
-		return _1 == StaticActorPoolType.StaticActorPoolType_SkillEffectMercenary;
+		return p1 == StaticActorPoolType.StaticActorPoolType_SkillEffectMercenary;
 	}
 }

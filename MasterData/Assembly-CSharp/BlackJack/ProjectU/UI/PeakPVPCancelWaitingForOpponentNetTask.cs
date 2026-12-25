@@ -7,9 +7,9 @@ public class PeakPVPCancelWaitingForOpponentNetTask : NetWorkTaskBase
 {
 	private int m_mode;
 
-	public PeakPVPCancelWaitingForOpponentNetTask(int _1)
+	public PeakPVPCancelWaitingForOpponentNetTask(int p1)
 	{
-		m_mode = _1;
+		m_mode = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +33,9 @@ public class PeakPVPCancelWaitingForOpponentNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendPeakArenaCancelMatchingReq(m_mode);
 	}
 
-	protected void OnRealTimePVPCancelWaitingForOpponentAck(int _1)
+	protected void OnRealTimePVPCancelWaitingForOpponentAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -174,20 +174,20 @@ public sealed class SixXuanXuBattleFinishAck : IMessage<SixXuanXuBattleFinishAck
 	}
 
 	[DebuggerNonUserCode]
-	public SixXuanXuBattleFinishAck(SixXuanXuBattleFinishAck _1)
+	public SixXuanXuBattleFinishAck(SixXuanXuBattleFinishAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		EntryId_ = _1.EntryId_;
-		LevelId_ = _1.LevelId_;
-		IsFirstComplete_ = _1.IsFirstComplete_;
-		IsRecordUpdated_ = _1.IsRecordUpdated_;
-		Rewards_ = _1.Rewards_.Clone();
-		UnlockedTalismanIds_ = _1.UnlockedTalismanIds_.Clone();
-		ClaimedDamageRewardStageIds_ = _1.ClaimedDamageRewardStageIds_.Clone();
-		RankScore_ = _1.RankScore_;
-		LevelRecord_ = ((_1.LevelRecord_ != null) ? _1.LevelRecord_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		EntryId_ = p1.EntryId_;
+		LevelId_ = p1.LevelId_;
+		IsFirstComplete_ = p1.IsFirstComplete_;
+		IsRecordUpdated_ = p1.IsRecordUpdated_;
+		Rewards_ = p1.Rewards_.Clone();
+		UnlockedTalismanIds_ = p1.UnlockedTalismanIds_.Clone();
+		ClaimedDamageRewardStageIds_ = p1.ClaimedDamageRewardStageIds_.Clone();
+		RankScore_ = p1.RankScore_;
+		LevelRecord_ = ((p1.LevelRecord_ != null) ? p1.LevelRecord_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,63 +197,63 @@ public sealed class SixXuanXuBattleFinishAck : IMessage<SixXuanXuBattleFinishAck
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SixXuanXuBattleFinishAck);
+		return Equals(p1 as SixXuanXuBattleFinishAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SixXuanXuBattleFinishAck _1)
+	public bool Equals(SixXuanXuBattleFinishAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (IsFirstComplete != _1.IsFirstComplete)
+		if (IsFirstComplete != p1.IsFirstComplete)
 		{
 			return false;
 		}
-		if (IsRecordUpdated != _1.IsRecordUpdated)
+		if (IsRecordUpdated != p1.IsRecordUpdated)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		if (!UnlockedTalismanIds_.Equals(_1.UnlockedTalismanIds_))
+		if (!UnlockedTalismanIds_.Equals(p1.UnlockedTalismanIds_))
 		{
 			return false;
 		}
-		if (!ClaimedDamageRewardStageIds_.Equals(_1.ClaimedDamageRewardStageIds_))
+		if (!ClaimedDamageRewardStageIds_.Equals(p1.ClaimedDamageRewardStageIds_))
 		{
 			return false;
 		}
-		if (RankScore != _1.RankScore)
+		if (RankScore != p1.RankScore)
 		{
 			return false;
 		}
-		if (!object.Equals(LevelRecord, _1.LevelRecord))
+		if (!object.Equals(LevelRecord, p1.LevelRecord))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -305,49 +305,49 @@ public sealed class SixXuanXuBattleFinishAck : IMessage<SixXuanXuBattleFinishAck
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EntryId);
 		}
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LevelId);
 		}
 		if (IsFirstComplete)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsFirstComplete);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsFirstComplete);
 		}
 		if (IsRecordUpdated)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsRecordUpdated);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsRecordUpdated);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
-		UnlockedTalismanIds_.WriteTo(_1, _repeated_UnlockedTalismanIds_codec);
-		ClaimedDamageRewardStageIds_.WriteTo(_1, _repeated_ClaimedDamageRewardStageIds_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
+		UnlockedTalismanIds_.WriteTo(p1, _repeated_UnlockedTalismanIds_codec);
+		ClaimedDamageRewardStageIds_.WriteTo(p1, _repeated_ClaimedDamageRewardStageIds_codec);
 		if (RankScore != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(RankScore);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(RankScore);
 		}
 		if (LevelRecord_ != null)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteMessage(LevelRecord);
+			p1.WriteRawTag(90);
+			p1.WriteMessage(LevelRecord);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -394,96 +394,96 @@ public sealed class SixXuanXuBattleFinishAck : IMessage<SixXuanXuBattleFinishAck
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SixXuanXuBattleFinishAck _1)
+	public void MergeFrom(SixXuanXuBattleFinishAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.EntryId != 0)
+		if (p1.EntryId != 0)
 		{
-			EntryId = _1.EntryId;
+			EntryId = p1.EntryId;
 		}
-		if (_1.LevelId != 0)
+		if (p1.LevelId != 0)
 		{
-			LevelId = _1.LevelId;
+			LevelId = p1.LevelId;
 		}
-		if (_1.IsFirstComplete)
+		if (p1.IsFirstComplete)
 		{
-			IsFirstComplete = _1.IsFirstComplete;
+			IsFirstComplete = p1.IsFirstComplete;
 		}
-		if (_1.IsRecordUpdated)
+		if (p1.IsRecordUpdated)
 		{
-			IsRecordUpdated = _1.IsRecordUpdated;
+			IsRecordUpdated = p1.IsRecordUpdated;
 		}
-		Rewards_.Add(_1.Rewards_);
-		UnlockedTalismanIds_.Add(_1.UnlockedTalismanIds_);
-		ClaimedDamageRewardStageIds_.Add(_1.ClaimedDamageRewardStageIds_);
-		if (_1.RankScore != 0)
+		Rewards_.Add(p1.Rewards_);
+		UnlockedTalismanIds_.Add(p1.UnlockedTalismanIds_);
+		ClaimedDamageRewardStageIds_.Add(p1.ClaimedDamageRewardStageIds_);
+		if (p1.RankScore != 0)
 		{
-			RankScore = _1.RankScore;
+			RankScore = p1.RankScore;
 		}
-		if (_1.LevelRecord_ != null)
+		if (p1.LevelRecord_ != null)
 		{
 			if (LevelRecord_ == null)
 			{
 				LevelRecord_ = new ProSixXuanXuLevelRecordInfo();
 			}
-			LevelRecord.MergeFrom(_1.LevelRecord);
+			LevelRecord.MergeFrom(p1.LevelRecord);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 24u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 32u:
-				IsFirstComplete = _1.ReadBool();
+				IsFirstComplete = p1.ReadBool();
 				break;
 			case 40u:
-				IsRecordUpdated = _1.ReadBool();
+				IsRecordUpdated = p1.ReadBool();
 				break;
 			case 50u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			case 56u:
 			case 58u:
-				UnlockedTalismanIds_.AddEntriesFrom(_1, _repeated_UnlockedTalismanIds_codec);
+				UnlockedTalismanIds_.AddEntriesFrom(p1, _repeated_UnlockedTalismanIds_codec);
 				break;
 			case 72u:
 			case 74u:
-				ClaimedDamageRewardStageIds_.AddEntriesFrom(_1, _repeated_ClaimedDamageRewardStageIds_codec);
+				ClaimedDamageRewardStageIds_.AddEntriesFrom(p1, _repeated_ClaimedDamageRewardStageIds_codec);
 				break;
 			case 80u:
-				RankScore = _1.ReadInt32();
+				RankScore = p1.ReadInt32();
 				break;
 			case 90u:
 				if (LevelRecord_ == null)
 				{
 					LevelRecord_ = new ProSixXuanXuLevelRecordInfo();
 				}
-				_1.ReadMessage(LevelRecord_);
+				p1.ReadMessage(LevelRecord_);
 				break;
 			}
 		}

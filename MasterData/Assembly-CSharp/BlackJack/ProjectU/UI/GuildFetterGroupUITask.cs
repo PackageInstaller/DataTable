@@ -4,7 +4,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GuildFetterGroupUITask(string _1) : UITask(_1)
+public class GuildFetterGroupUITask(string p1) : UITask(p1)
 {
 	private GuildFetterGroupUIController m_mainCtrl;
 
@@ -35,13 +35,13 @@ public class GuildFetterGroupUITask(string _1) : UITask(_1)
 
 	public static void StartUITask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(GuildFetterGroupUITask).Name);
-		UIManager.Instance.StartUITask(uIIntentCustom, true);
+		UIIntentCustom p = new UIIntentCustom(typeof(GuildFetterGroupUITask).Name);
+		UIManager.Instance.StartUITask(p, p2: true);
 	}
 
 	public static void StopUITask()
 	{
-		UIManager.Instance.FindUITaskWithName(typeof(GuildFetterGroupUITask).Name, _1: false)?.Stop();
+		UIManager.Instance.FindUITaskWithName(typeof(GuildFetterGroupUITask).Name, p2: false)?.Stop();
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
@@ -65,7 +65,7 @@ public class GuildFetterGroupUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdateView();
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
 		Stop();
 	}

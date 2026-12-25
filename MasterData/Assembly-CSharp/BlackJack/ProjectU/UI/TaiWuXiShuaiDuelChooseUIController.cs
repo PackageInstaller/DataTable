@@ -146,8 +146,8 @@ public sealed class TaiWuXiShuaiDuelChooseUIController : UIControllerBase
 		m_slots.Add(CreateSlotView(m_topSlotButton, m_topSlotState, m_topSlotNameText, m_topSlotQualityState, m_topSlotSelectImage, m_topSlotSpineRoot));
 		m_slots.Add(CreateSlotView(m_middleSlotButton, m_middleSlotState, m_middleSlotNameText, m_middleSlotQualityState, m_middleSlotSelectImage, m_middleSlotSpineRoot));
 		m_slots.Add(CreateSlotView(m_bottomSlotButton, m_bottomSlotState, m_bottomSlotNameText, m_bottomSlotQualityState, m_bottomSlotSelectImage, m_bottomSlotSpineRoot));
-		m_itemTemplate.SetActiveSafely(_1: false);
-		gameObject.SetActiveSafely(_1: false);
+		m_itemTemplate.SetActiveSafely(p2: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -190,16 +190,16 @@ public sealed class TaiWuXiShuaiDuelChooseUIController : UIControllerBase
 		}
 	}
 
-	public void Show(IReadOnlyList<TaiWuXiShuaiCricketInfo> _1, IReadOnlyList<TaiWuXiShuaiCricketInfo> _1, int _1)
+	public void Show(IReadOnlyList<TaiWuXiShuaiCricketInfo> p1, IReadOnlyList<TaiWuXiShuaiCricketInfo> p2, int p3)
 	{
 		EnsureSlotSpines();
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		m_availableCrickets.Clear();
-		m_availableCrickets.AddRange(_1);
+		m_availableCrickets.AddRange(p1);
 		m_selectedCrickets.Clear();
-		m_selectedCrickets.AddRange(_1);
-		bool flag = m_activeSlot != _1;
-		m_activeSlot = Mathf.Clamp(_1, 0, m_slots.Count - 1);
+		m_selectedCrickets.AddRange(p2);
+		bool flag = m_activeSlot != p3;
+		m_activeSlot = Mathf.Clamp(p3, 0, m_slots.Count - 1);
 		if (flag || FindAvailableCricket(m_focusCricketUid) == null)
 		{
 			m_focusCricketUid = 0L;
@@ -215,16 +215,16 @@ public sealed class TaiWuXiShuaiDuelChooseUIController : UIControllerBase
 		m_focusCricketUid = 0L;
 	}
 
-	private static SlotView CreateSlotView(Button _1, CommonUIStateController _1, Text _1, CommonUIStateController _1, GameObject _1, Transform _1)
+	private static SlotView CreateSlotView(Button p1, CommonUIStateController p2, Text p3, CommonUIStateController p4, GameObject p5, Transform p6)
 	{
 		return new SlotView
 		{
-			Button = _1,
-			State = _1,
-			NameText = _1,
-			QualityState = _1,
-			SelectImage = _1,
-			SpineRoot = _1
+			Button = p1,
+			State = p2,
+			NameText = p3,
+			QualityState = p4,
+			SelectImage = p5,
+			SpineRoot = p6
 		};
 	}
 
@@ -235,7 +235,7 @@ public sealed class TaiWuXiShuaiDuelChooseUIController : UIControllerBase
 			if (!(slot.CricketSpine != null))
 			{
 				TaiWuXiShuaiCricketSpine taiWuXiShuaiCricketSpine = TaiWuXiShuaiUIUtility.SpawnOrDeSpawnCricketSpine(slot.SpineRoot);
-				taiWuXiShuaiCricketSpine.SetActiveSafely(_1: true);
+				taiWuXiShuaiCricketSpine.SetActiveSafely(p2: true);
 				slot.CricketSpine = taiWuXiShuaiCricketSpine.GetComponent<TaiWuXiShuaiCricketSpine>();
 			}
 		}
@@ -279,13 +279,13 @@ public sealed class TaiWuXiShuaiDuelChooseUIController : UIControllerBase
 		Canvas.ForceUpdateCanvases();
 	}
 
-	private void EnsureItemCount(int _1)
+	private void EnsureItemCount(int p1)
 	{
-		while (m_itemCtrls.Count < _1)
+		while (m_itemCtrls.Count < p1)
 		{
 			GameObject gameObject = UnityEngine.Object.Instantiate(m_itemTemplate, m_content, worldPositionStays: false);
 			gameObject.name = $"CricketItem{m_itemCtrls.Count}";
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 			TaiWuXiShuaiDuelChooseItemUIController taiWuXiShuaiDuelChooseItemUIController = GameObjectUtility.AddControllerToGameObject<TaiWuXiShuaiDuelChooseItemUIController>(gameObject);
 			taiWuXiShuaiDuelChooseItemUIController.ActionOnClick = OnCricketItemClick;
 			m_itemCtrls.Add(taiWuXiShuaiDuelChooseItemUIController);
@@ -297,19 +297,19 @@ public sealed class TaiWuXiShuaiDuelChooseUIController : UIControllerBase
 		m_mountButton.interactable = true;
 	}
 
-	private void OnCricketItemClick(long _1, GameObject _1)
+	private void OnCricketItemClick(long p1, GameObject p2)
 	{
-		TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = FindAvailableCricket(_1);
+		TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = FindAvailableCricket(p1);
 		if (taiWuXiShuaiCricketInfo != null)
 		{
-			if (m_focusCricketUid != _1)
+			if (m_focusCricketUid != p1)
 			{
-				m_focusCricketUid = _1;
-				ActionOnPreview?.Invoke(_1);
+				m_focusCricketUid = p1;
+				ActionOnPreview?.Invoke(p1);
 			}
 			else
 			{
-				ActionOnShowDetail?.Invoke(taiWuXiShuaiCricketInfo, _1);
+				ActionOnShowDetail?.Invoke(taiWuXiShuaiCricketInfo, p2);
 			}
 		}
 	}
@@ -339,11 +339,11 @@ public sealed class TaiWuXiShuaiDuelChooseUIController : UIControllerBase
 		ActionOnSlotClick?.Invoke(2);
 	}
 
-	private TaiWuXiShuaiCricketInfo FindAvailableCricket(long _1)
+	private TaiWuXiShuaiCricketInfo FindAvailableCricket(long p1)
 	{
 		foreach (TaiWuXiShuaiCricketInfo availableCricket in m_availableCrickets)
 		{
-			if (availableCricket.CricketUid == _1)
+			if (availableCricket.CricketUid == p1)
 			{
 				return availableCricket;
 			}
@@ -351,11 +351,11 @@ public sealed class TaiWuXiShuaiDuelChooseUIController : UIControllerBase
 		return null;
 	}
 
-	private int FindSelectedIndex(long _1)
+	private int FindSelectedIndex(long p1)
 	{
 		for (int i = 0; i < m_selectedCrickets.Count; i++)
 		{
-			if (m_selectedCrickets.get_Item(i) != null && m_selectedCrickets.get_Item(i).CricketUid == _1)
+			if (m_selectedCrickets.get_Item(i) != null && m_selectedCrickets.get_Item(i).CricketUid == p1)
 			{
 				return i;
 			}

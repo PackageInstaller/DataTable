@@ -118,6 +118,7 @@ public class GDTribulationMainType3UIController : UIControllerBase
 	[AutoBind("./ShiXiButton/State/TimeText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_challengeRemainTimeText;
 
+	[AutoBind("./ResidentRewardButton", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_residentRewardBtn;
 
 	[AutoBind("./ResidentRewardButton/State/RewardText", AutoBindAttribute.InitState.NotInit, false)]
@@ -128,67 +129,67 @@ public class GDTribulationMainType3UIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1, int _1, int _1, RankingListInfo _1)
+	public void UpdatePanel(int p1, int p2, int p3, RankingListInfo p4)
 	{
-		m_entryId = _1;
-		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
+		m_entryId = p1;
+		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1);
 		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = ConfigDataLoader.Instance.GetConfigDataEquipSeparatorTypeInfo((int)configDataGDTribulationEntryInfo.ESType);
 		m_chuanGongObj.SetActiveSafely(configDataEquipSeparatorTypeInfo != null && configDataEquipSeparatorTypeInfo.CharKongFu > 0);
 		if (!configDataGDTribulationEntryInfo.IsResident)
 		{
-			m_activityTimeText.SetActiveSafely(_1: true);
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
+			m_activityTimeText.SetActiveSafely(p2: true);
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(p3);
 			if (iLBOperationalActivityBase != null)
 			{
-				string arg = iLBOperationalActivityBase._0024RIe().ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
-				string arg2 = iLBOperationalActivityBase._0024sIe().ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
-				m_activityTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTime), arg, arg2));
+				string arg = iLBOperationalActivityBase._0024Gke().ToString(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
+				string arg2 = iLBOperationalActivityBase._0024hke().ToString(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
+				m_activityTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityTime), arg, arg2));
 			}
 			else
 			{
-				m_activityTimeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityEnded));
+				m_activityTimeText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityEnded));
 			}
 		}
 		else
 		{
-			m_activityTimeText.SetActiveSafely(_1: false);
+			m_activityTimeText.SetActiveSafely(p2: false);
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase2 = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
+		ILBOperationalActivityBase iLBOperationalActivityBase2 = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
 		if (iLBOperationalActivityBase2 != null)
 		{
-			string text = UIUtility.TimeSpanToString(iLBOperationalActivityBase2._0024sIe() - GameStaticVar.gamePlayer._0024NTd());
+			string text = UIUtility.TimeSpanToString(iLBOperationalActivityBase2._0024hke() - GameStaticVar.gamePlayer._0024PUd());
 			m_challengeRemainTimeText.SetTextSafely(StringTableId.StringTableId_RemainTimeTip.GetString() + text);
 		}
-		UpdateFabaoSpine(_1);
-		UpdateFaBaoDynamicInfo(_1);
-		UpdateJump2ActivityInfo(_1, _1);
+		UpdateFabaoSpine(p1);
+		UpdateFaBaoDynamicInfo(p1);
+		UpdateJump2ActivityInfo(p1, p4);
 		UpdateHeroButtonState();
-		UpdateResidentRewardInfo(_1);
+		UpdateResidentRewardInfo(p1);
 	}
 
-	public void UpdateFaBaoDynamicInfo(int _1)
+	public void UpdateFaBaoDynamicInfo(int p1)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(_1);
-		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
-		string fabaoNextFreshTime = GDTribulationMainUtil.GetFabaoNextFreshTime(_1);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024zXd(p1);
+		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1);
+		string fabaoNextFreshTime = GDTribulationMainUtil.GetFabaoNextFreshTime(p1);
 		if (!string.IsNullOrEmpty(fabaoNextFreshTime))
 		{
-			m_faBaoChargeRoot.SetActiveSafely(_1: true);
+			m_faBaoChargeRoot.SetActiveSafely(p2: true);
 			m_faBaoChargeText.SetTextSafely(fabaoNextFreshTime);
 		}
 		else
 		{
-			m_faBaoChargeRoot.SetActiveSafely(_1: false);
+			m_faBaoChargeRoot.SetActiveSafely(p2: false);
 		}
-		int num = gDTribulationEntryInfo._0024wib();
+		int num = gDTribulationEntryInfo._0024cjb();
 		m_faBaoLevelText.SetTextSafely(UIUtility.GetComplexChineseNumber(num));
 		m_faBaoLevelState.SetToUIStateExtra((num == 0) ? "None" : "Common");
-		int remainSlotPointCount = GDTribulationMainUtil.GetRemainSlotPointCount(_1);
+		int remainSlotPointCount = GDTribulationMainUtil.GetRemainSlotPointCount(p1);
 		m_faBaoRedMark.SetActiveSafely(remainSlotPointCount > 0);
 		m_faBaoPointRoot.SetActiveSafely(remainSlotPointCount > 0);
 		m_faBaoPointText.SetTextSafely(remainSlotPointCount);
@@ -196,39 +197,39 @@ public class GDTribulationMainType3UIController : UIControllerBase
 		m_faBaoPointImage.sprite = ((configDataItemInfo != null) ? AssetUtility.GetSprite(configDataItemInfo.ItemIcon) : null);
 	}
 
-	public void UpdateJump2ActivityInfo(int _1, RankingListInfo _1)
+	public void UpdateJump2ActivityInfo(int p1, RankingListInfo p2)
 	{
 		if (m_jump2ActivityBtn == null)
 		{
 			return;
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1).IsResident)
+		if (ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1).IsResident)
 		{
-			m_jump2ActivityBtn.SetActiveSafely(_1: false);
+			m_jump2ActivityBtn.SetActiveSafely(p2: false);
 			return;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(GameStaticVar.gamePlayer._0024NTd()) || !ConfigDataGDTribulationChallengeInfo.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024pIe(), out var value))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024ike(GameStaticVar.gamePlayer._0024PUd()) || !ConfigDataGDTribulationChallengeInfo.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024eke(), out var value))
 		{
-			m_jump2ActivityBtn.SetActiveSafely(_1: false);
+			m_jump2ActivityBtn.SetActiveSafely(p2: false);
 			return;
 		}
-		m_jump2ActivityBtn.SetActiveSafely(_1: true);
-		DateTime dateTime = iLBOperationalActivityBase._0024RIe().AddDays(value.JoinDays);
-		if (GameStaticVar.gamePlayer._0024NTd() < dateTime)
+		m_jump2ActivityBtn.SetActiveSafely(p2: true);
+		DateTime dateTime = iLBOperationalActivityBase._0024Gke().AddDays(value.JoinDays);
+		if (GameStaticVar.gamePlayer._0024PUd() < dateTime)
 		{
-			m_rewardTimeText.SetTextSafely(StringTableId.StringTableId_GDRankEndTime.GetString() + UIUtility.TimeSpanToString(dateTime - GameStaticVar.gamePlayer._0024NTd()));
+			m_rewardTimeText.SetTextSafely(StringTableId.StringTableId_GDRankEndTime.GetString() + UIUtility.TimeSpanToString(dateTime - GameStaticVar.gamePlayer._0024PUd()));
 			m_activityRewardState.SetToUIStateExtra("Time");
 			return;
 		}
-		int num = ((_1 != null) ? value.Rewards.Select((GDCRewardItem gDCRewardItem) => gDCRewardItem.UserNum).Count((int num2) => num2 <= _1.RankCount) : 0);
+		int num = ((p2 != null) ? value.Rewards.Select((GDCRewardItem gDCRewardItem) => gDCRewardItem.UserNum).Count((int num2) => num2 <= p2.RankCount) : 0);
 		m_activityRewardText.SetTextSafely(num + "/" + value.Rewards.Count);
 		m_activityRewardState.SetToUIStateExtra("Reward");
 	}
 
-	private void UpdateFabaoSpine(int _1)
+	private void UpdateFabaoSpine(int p1)
 	{
-		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
+		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1);
 		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(configDataGDTribulationEntryInfo.FaBaoSetupCfg.FaBaoId);
 		if (m_faBaoSpine == null || m_faBaoSpinePath != configDataFaBaoInfo.Spine)
 		{
@@ -248,19 +249,19 @@ public class GDTribulationMainType3UIController : UIControllerBase
 		}
 	}
 
-	private void UpdateResidentRewardInfo(int _1)
+	private void UpdateResidentRewardInfo(int p1)
 	{
 		if (!(m_residentRewardBtn == null))
 		{
-			if (!ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1).IsResident)
+			if (!ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1).IsResident)
 			{
-				m_residentRewardBtn.SetActiveSafely(_1: false);
+				m_residentRewardBtn.SetActiveSafely(p2: false);
 				return;
 			}
-			m_residentRewardBtn.SetActiveSafely(_1: true);
-			int _2 = 0;
-			List<int> residentRewardList = GDTribulationMainUtil.GetResidentRewardList(_1, out _2);
-			m_residentRewardText.SetTextSafely($"{_2}/{residentRewardList.Count}");
+			m_residentRewardBtn.SetActiveSafely(p2: true);
+			int p2 = 0;
+			List<int> residentRewardList = GDTribulationMainUtil.GetResidentRewardList(p1, out p2);
+			m_residentRewardText.SetTextSafely($"{p2}/{residentRewardList.Count}");
 		}
 	}
 
@@ -274,7 +275,7 @@ public class GDTribulationMainType3UIController : UIControllerBase
 		m_clockTime = 0.001f;
 		if (m_newHeroList.Count > 1)
 		{
-			m_heroItemCtrl.SetToUIStateExtra("Hide", _1: false, _1: true, delegate
+			m_heroItemCtrl.SetToUIStateExtra("Hide", p2: false, p3: true, (bool p1) =>
 			{
 				m_showHeroIndex++;
 				UpdateHeroIcon();
@@ -284,7 +285,7 @@ public class GDTribulationMainType3UIController : UIControllerBase
 
 	protected void UpdateHeroButtonState()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		int spCount = GDTribulationSpUtil.GetSpCount(m_entryId);
 		m_showHeroIndex = 0;
 		m_newHeroList.Clear();
@@ -314,11 +315,11 @@ public class GDTribulationMainType3UIController : UIControllerBase
 		if (m_newHeroList.Count != 0)
 		{
 			m_showHeroIndex %= m_newHeroList.Count;
-			int num = m_newHeroList.get_Item(m_showHeroIndex);
-			m_heroIcon.sprite = UIUtility.GetHeadIconWithSkin(num);
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(num);
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
-			UIUtility.SetCircleRarityImgByCharId(num, staticActor?._0024EFC() ?? configDataCharacterInfo.Rarity, m_heroRarityIcon);
+			int p = m_newHeroList.get_Item(m_showHeroIndex);
+			m_heroIcon.sprite = UIUtility.GetHeadIconWithSkin(p);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p);
+			UIUtility.SetCircleRarityImgByCharId(p, staticActor?._0024aGC() ?? configDataCharacterInfo.Rarity, m_heroRarityIcon);
 			m_heroItemCtrl.SetToUIStateExtra("Show");
 		}
 	}

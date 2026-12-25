@@ -6,14 +6,14 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompJiuruCompanion : GamePlayerCompJiuruCompanionBase, IGamePlayerCompJiuruCompanion, IGamePlayerCompJiuruCompanionBase, IGamePlayerComp, IGamePlayerJiuruCompanionBase, IGamePlayerJiuruCompanion
 {
-	private IJiuruCompanionDataContainer _0024pDb;
+	private IJiuruCompanionDataContainer _0024Meb;
 
-	private IGamePlayerCompBattle _0024PDb;
+	private IGamePlayerCompBattle _0024neb;
 
-	private IGamePlayerCompBag _0024qDb;
+	private IGamePlayerCompBag _0024Neb;
 
-	public GamePlayerCompJiuruCompanion(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompJiuruCompanion(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -23,86 +23,86 @@ public sealed class GamePlayerCompJiuruCompanion : GamePlayerCompJiuruCompanionB
 		{
 			return false;
 		}
-		_0024pDb = _0024fQB()._0024KQd() as IJiuruCompanionDataContainer;
-		_0024PDb = _0024fQB()._0024ypD<IGamePlayerCompBattle>("Battle");
-		_0024qDb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
+		_0024Meb = _0024NrB()._0024MRd() as IJiuruCompanionDataContainer;
+		_0024neb = _0024NrB()._0024aQD<IGamePlayerCompBattle>("Battle");
+		_0024Neb = _0024NrB()._0024aQD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public void _0024mXd(int _1, int _1)
+	public void _0024oYd(int p1, int p2)
 	{
-		_0024SYB(_1);
-		_0024PDb._0024KJd(_1);
+		_0024eZB(p1);
+		_0024neb._0024MKd(p2);
 	}
 
-	public void _0024MXd(int _1, bool _1, List<BagItem> _1, List<int> _1, BattleRecord _1)
+	public void _0024OYd(int p1, bool p2, List<BagItem> p3, List<int> p4, BattleRecord p5)
 	{
-		_0024qDb._0024Ptd(_1);
-		BattleResultStatInfo battleResultStatInfo = _0024PDb._0024OTd();
-		int num = 0;
-		int num2 = 0;
-		int num3 = 0;
-		ConfigDataJiuruCompanionLevelInfo configDataJiuruCompanionLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionLevelInfo(_1);
+		_0024Neb._0024Rud(p3);
+		BattleResultStatInfo battleResultStatInfo = _0024neb._0024QUd();
+		int p6 = 0;
+		int p7 = 0;
+		int p8 = 0;
+		ConfigDataJiuruCompanionLevelInfo configDataJiuruCompanionLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionLevelInfo(p1);
 		if (configDataJiuruCompanionLevelInfo != null)
 		{
-			num = (int)configDataJiuruCompanionLevelInfo.EnterType;
+			p6 = (int)configDataJiuruCompanionLevelInfo.EnterType;
 			ConfigDataJiuruCompanionDifficultyInfo configDataJiuruCompanionDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionDifficultyInfo(configDataJiuruCompanionLevelInfo.DifficultyId);
 			if (configDataJiuruCompanionDifficultyInfo != null)
 			{
-				num2 = configDataJiuruCompanionDifficultyInfo.Level;
-				num3 = configDataJiuruCompanionDifficultyInfo.GradeId;
+				p7 = configDataJiuruCompanionDifficultyInfo.Level;
+				p8 = configDataJiuruCompanionDifficultyInfo.GradeId;
 			}
 		}
-		_0024tYB(_1, num, num2, num3, _1, _1, _1, battleResultStatInfo._0024MEb());
+		_0024EZB(p1, p6, p7, p8, p2, p4, p5, battleResultStatInfo._0024Sfb());
 	}
 
-	public void _0024nXd(int _1, List<BagItem> _1, List<int> _1)
+	public void _0024pYd(int p1, List<BagItem> p2, List<int> p3)
 	{
-		_0024qDb._0024Ptd(_1);
-		int num = 0;
-		int num2 = 0;
-		int num3 = 0;
-		ConfigDataJiuruCompanionLevelInfo configDataJiuruCompanionLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionLevelInfo(_1);
+		_0024Neb._0024Rud(p2);
+		int p4 = 0;
+		int p5 = 0;
+		int p6 = 0;
+		ConfigDataJiuruCompanionLevelInfo configDataJiuruCompanionLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionLevelInfo(p1);
 		if (configDataJiuruCompanionLevelInfo != null)
 		{
-			num = (int)configDataJiuruCompanionLevelInfo.EnterType;
+			p4 = (int)configDataJiuruCompanionLevelInfo.EnterType;
 			ConfigDataJiuruCompanionDifficultyInfo configDataJiuruCompanionDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionDifficultyInfo(configDataJiuruCompanionLevelInfo.DifficultyId);
 			if (configDataJiuruCompanionDifficultyInfo != null)
 			{
-				num2 = configDataJiuruCompanionDifficultyInfo.Level;
-				num3 = configDataJiuruCompanionDifficultyInfo.GradeId;
+				p5 = configDataJiuruCompanionDifficultyInfo.Level;
+				p6 = configDataJiuruCompanionDifficultyInfo.GradeId;
 			}
 		}
-		_0024TYB(_1, num, num2, num3, _1);
+		_0024fZB(p1, p4, p5, p6, p3);
 	}
 
-	public void _0024NXd()
+	public void _0024PYd()
 	{
-		_0024uYB();
+		_0024FZB();
 	}
 
-	public int _0024oXd()
+	public int _0024qYd()
 	{
-		return _0024pDb._0024VbE();
+		return _0024Meb._0024KCE();
 	}
 
-	public HashSet<int> _0024OXd()
+	public HashSet<int> _0024QYd()
 	{
-		return _0024pDb._0024pED();
+		return _0024Meb._0024rFD();
 	}
 
-	public Dictionary<int, JiuruCompanionEnterInfo> _0024pXd()
+	public Dictionary<int, JiuruCompanionEnterInfo> _0024rYd()
 	{
-		return _0024pDb._0024PED();
+		return _0024Meb._0024RFD();
 	}
 
-	public HashSet<int> _0024PXd()
+	public HashSet<int> _0024RYd()
 	{
-		return _0024pDb._0024qED();
+		return _0024Meb._0024sFD();
 	}
 
-	public JiuruCompanionEnterInfo _0024qXd(int _1)
+	public JiuruCompanionEnterInfo _0024sYd(int p1)
 	{
-		return _0024pDb._0024XbE(_1);
+		return _0024Meb._0024MCE(p1);
 	}
 }

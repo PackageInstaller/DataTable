@@ -55,15 +55,15 @@ public class RiftReviewMissionItemUIController : UIControllerBase
 		InitController();
 	}
 
-	public void UpdateView(ConfigDataMissionInfo _1)
+	public void UpdateView(ConfigDataMissionInfo p1)
 	{
-		m_achievementTitleText.text = ConfigDataUtils._0024MGb(_1.TitleStrKey);
-		m_achievementDes.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
-		m_missionInfo = _1;
-		m_missionID = _1.ID;
-		UpdateUIState(_1);
-		UpdateCompleteItem(_1);
-		UpdateRewardItem(_1.DropReward);
+		m_achievementTitleText.text = ConfigDataUtils._0024Shb(p1.TitleStrKey);
+		m_achievementDes.text = ConfigDataUtils._0024Shb(p1.DescStrKey);
+		m_missionInfo = p1;
+		m_missionID = p1.ID;
+		UpdateUIState(p1);
+		UpdateCompleteItem(p1);
+		UpdateRewardItem(p1.DropReward);
 	}
 
 	public int GetMissionID()
@@ -79,67 +79,67 @@ public class RiftReviewMissionItemUIController : UIControllerBase
 	private void InitController()
 	{
 		m_itemUIControllers = new List<CommonItemIconUIController>();
-		CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(m_itemDummy1.transform, true, false);
-		CommonItemIconUIController item2 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy2.transform, true, false);
-		CommonItemIconUIController item3 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy3.transform, true, false);
+		CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(m_itemDummy1.transform, p2: true, p3: false);
+		CommonItemIconUIController item2 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy2.transform, p2: true, p3: false);
+		CommonItemIconUIController item3 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy3.transform, p2: true, p3: false);
 		m_itemUIControllers.Add(item);
 		m_itemUIControllers.Add(item2);
 		m_itemUIControllers.Add(item3);
 	}
 
-	private void UpdateUIState(ConfigDataMissionInfo _1)
+	private void UpdateUIState(ConfigDataMissionInfo p1)
 	{
-		if (_1.m_missionState == MissionStateEnum.IsCompleted)
+		if (p1.m_missionState == MissionStateEnum.IsCompleted)
 		{
-			int num = _1._0024tjb(0);
+			int num = p1._0024zJb(0);
 			ShowProgress(num, num);
-			m_uiStateController.SetToUIStateExtra("Done", true);
+			m_uiStateController.SetToUIStateExtra("Done", p2: true);
 			return;
 		}
-		ShowProgress(_1.m_currentProgress, _1.m_maxProgress);
-		if (_1.m_missionState == MissionStateEnum.CompletedWaitConfirm)
+		ShowProgress(p1.m_currentProgress, p1.m_maxProgress);
+		if (p1.m_missionState == MissionStateEnum.CompletedWaitConfirm)
 		{
-			m_uiStateController.SetToUIStateExtra("Normal", true);
+			m_uiStateController.SetToUIStateExtra("Normal", p2: true);
 		}
 		else
 		{
-			m_uiStateController.SetToUIStateExtra("Unavailable", true);
+			m_uiStateController.SetToUIStateExtra("Unavailable", p2: true);
 		}
 	}
 
-	private void UpdateCompleteItem(ConfigDataMissionInfo _1)
+	private void UpdateCompleteItem(ConfigDataMissionInfo p1)
 	{
-		Sprite sprite = AssetUtility.GetSprite(UIUtility.GetItemIcon(_1.CompleteCondList.get_Item(0).P1, ItemType.ItemType_Item));
+		Sprite sprite = AssetUtility.GetSprite(UIUtility.GetItemIcon(p1.CompleteCondList.get_Item(0).P1, ItemType.ItemType_Item));
 		if ((bool)sprite)
 		{
 			m_completeItemImage.sprite = sprite;
 		}
 	}
 
-	private void UpdateRewardItem(int _1)
+	private void UpdateRewardItem(int p1)
 	{
 		foreach (CommonItemIconUIController itemUIController in m_itemUIControllers)
 		{
-			itemUIController.SetActiveSafely(_1: false);
+			itemUIController.SetActiveSafely(p2: false);
 		}
-		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(_1);
+		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(p1);
 		if (configDataDropGroupInfo != null)
 		{
 			_ = configDataDropGroupInfo.ShowItems;
-			CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out var _2);
-			for (int i = 0; i < _2.Count && i < 3; i++)
+			CommonLogicUtil.ConvertDropIdToBagItemBase(p1, out var p2);
+			for (int i = 0; i < p2.Count && i < 3; i++)
 			{
-				m_itemUIControllers.get_Item(i).SetActiveSafely(_1: true);
-				m_itemUIControllers.get_Item(i).SetItemInfo(_2.get_Item(i));
+				m_itemUIControllers.get_Item(i).SetActiveSafely(p2: true);
+				m_itemUIControllers.get_Item(i).SetItemInfo(p2.get_Item(i));
 				m_itemUIControllers.get_Item(i).RegisterDefaultItemClick();
 			}
 		}
 	}
 
-	private void ShowProgress(int _1, int _1)
+	private void ShowProgress(int p1, int p2)
 	{
-		m_progressBar.fillAmount = (float)_1 / (float)_1;
-		m_currentCupCountText.text = _1.ToString();
-		m_totalCupCountText.text = "/" + _1;
+		m_progressBar.fillAmount = (float)p1 / (float)p2;
+		m_currentCupCountText.text = p1.ToString();
+		m_totalCupCountText.text = "/" + p2;
 	}
 }

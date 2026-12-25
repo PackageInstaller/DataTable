@@ -6,56 +6,56 @@ public class BattleActorCompEquip : BattleActorCompBase, IBattleActorCompEquip, 
 {
 	protected IBattleActorCompBufContainer m_compBufContainer;
 
-	private ICommonActorCompEquip _0024WN;
+	private ICommonActorCompEquip _0024co;
 
-	public BattleActorCompEquip(IBattleActorCompOwner _1)
-		: base(_1)
+	public BattleActorCompEquip(IBattleActorCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		_0024WN = m_owner._0024RGd();
-		m_compBufContainer = m_owner._0024TsC();
+		_0024co = m_owner._0024THd();
+		m_compBufContainer = m_owner._0024stC();
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
-		_0024WN._0024wnC((CharacterEquipType characterEquipType, int num) =>
+		_0024co._0024UoC((CharacterEquipType p1, int p2) =>
 		{
-			_0024rbA(characterEquipType, num);
+			_0024vbA(p1, p2);
 		});
-		_0024WN._0024WnC((CharacterEquipType characterEquipType) =>
+		_0024co._0024voC((CharacterEquipType p1) =>
 		{
-			_0024RbA(characterEquipType);
+			_0024VbA(p1);
 		});
 		return true;
 	}
 
-	public void _0024rbA(CharacterEquipType _1, int _1)
+	public void _0024vbA(CharacterEquipType p1, int p2)
 	{
 	}
 
-	public void _0024RbA(CharacterEquipType _1)
+	public void _0024VbA(CharacterEquipType p1)
 	{
 	}
 
-	private void _0024sbA(CharacterEquipType _1, int _1)
+	private void _0024wbA(CharacterEquipType p1, int p2)
 	{
-		_0024rbA(_1, _1);
+		_0024vbA(p1, p2);
 	}
 
-	private void _0024SbA(CharacterEquipType _1)
+	private void _0024WbA(CharacterEquipType p1)
 	{
-		_0024RbA(_1);
+		_0024VbA(p1);
 	}
 }

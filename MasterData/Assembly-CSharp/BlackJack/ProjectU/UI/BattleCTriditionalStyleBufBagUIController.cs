@@ -115,21 +115,21 @@ public class BattleCTriditionalStyleBufBagUIController : UIControllerBase
 			m_propLst.Add(item);
 		}
 		m_bufPool.Setup(m_bufItem.gameObject, m_bufsPanel.gameObject);
-		m_bufDesc.SetContentAutoData(new LinkClickAutoShowData(true));
+		m_bufDesc.SetContentAutoData(new LinkClickAutoShowData(p1: true));
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdatePanel(List<int> _1)
+	public void UpdatePanel(List<int> p1)
 	{
-		m_bufIds = ((_1 == null) ? new List<int>() : _1);
-		int num = Singleton<BattleManager>.Instance.mainBattle._0024eEd();
+		m_bufIds = ((p1 == null) ? new List<int>() : p1);
+		int num = Singleton<BattleManager>.Instance.mainBattle._0024gFd();
 		m_lev.text = num.ToString();
-		m_contentState.SetToUIStateExtra((_1 != null && _1.Count > 0) ? "Common" : "None");
+		m_contentState.SetToUIStateExtra((p1 != null && p1.Count > 0) ? "Common" : "None");
 		UpdateBufs();
 		UpdateSelect();
 		UpdateProp();
@@ -155,18 +155,18 @@ public class BattleCTriditionalStyleBufBagUIController : UIControllerBase
 			CommonItemIconUIController commonItemIconUIController = m_bufDummy.GetComponentInChildren<CommonItemIconUIController>();
 			if (null == commonItemIconUIController)
 			{
-				commonItemIconUIController = UIUtility.AttachCommonItemIconCtrl(m_bufDummy.transform, false, false);
+				commonItemIconUIController = UIUtility.AttachCommonItemIconCtrl(m_bufDummy.transform, p2: false, p3: false);
 			}
-			commonItemIconUIController.SetItemInfo(configDataItemInfo.ItemType, num, "", _1: false);
+			commonItemIconUIController.SetItemInfo(configDataItemInfo.ItemType, num, "", p4: false);
 		}
 		if (configDataItemInfo2 != null)
 		{
 			CommonItemIconUIController commonItemIconUIController2 = m_bufRelateDummy.GetComponentInChildren<CommonItemIconUIController>();
 			if (null == commonItemIconUIController2)
 			{
-				commonItemIconUIController2 = UIUtility.AttachCommonItemIconCtrl(m_bufRelateDummy.transform, false, false);
+				commonItemIconUIController2 = UIUtility.AttachCommonItemIconCtrl(m_bufRelateDummy.transform, p2: false, p3: false);
 			}
-			commonItemIconUIController2.SetItemInfo(configDataItemInfo2.ItemType, num2, "", _1: false);
+			commonItemIconUIController2.SetItemInfo(configDataItemInfo2.ItemType, num2, "", p4: false);
 		}
 	}
 
@@ -179,27 +179,27 @@ public class BattleCTriditionalStyleBufBagUIController : UIControllerBase
 		int i;
 		for (i = 0; i < m_bufIds.Count; i++)
 		{
-			int num = m_bufIds.get_Item(i);
-			CTriditionStyleBufBagItemUIController cTriditionStyleBufBagItemUIController = m_bufPool.Refresh(i, out var );
-			if ()
+			int p = m_bufIds.get_Item(i);
+			CTriditionStyleBufBagItemUIController cTriditionStyleBufBagItemUIController = m_bufPool.Refresh(i, out var p2);
+			if (p2)
 			{
 				cTriditionStyleBufBagItemUIController.Init(OnBufSelect);
 			}
-			cTriditionStyleBufBagItemUIController.UpdateItem(num);
+			cTriditionStyleBufBagItemUIController.UpdateItem(p);
 			cTriditionStyleBufBagItemUIController.UpdateSelect(m_selectBufId);
 		}
 		m_bufPool.DeactiveFrom(i);
 	}
 
-	private void OnBufSelect(int _1)
+	private void OnBufSelect(int p1)
 	{
-		m_selectBufId = _1;
+		m_selectBufId = p1;
 		UpdateSelect();
 		foreach (CTriditionStyleBufBagItemUIController item in m_bufPool.GetList())
 		{
 			if (item.gameObject.activeInHierarchy)
 			{
-				item.UpdateSelect(_1);
+				item.UpdateSelect(p1);
 			}
 		}
 	}
@@ -211,8 +211,8 @@ public class BattleCTriditionalStyleBufBagUIController : UIControllerBase
 		{
 			PropertiesId propertiesId = m_propIds.get_Item(i);
 			CTriditionStyleBufBagPropItemUIController cTriditionStyleBufBagPropItemUIController = m_propLst.get_Item(i);
-			int num = (m_showProp.ContainsKey((int)propertiesId) ? m_showProp.get_Item((int)propertiesId) : 0);
-			cTriditionStyleBufBagPropItemUIController.UpdateItem(propertiesId, num);
+			int p = (m_showProp.ContainsKey((int)propertiesId) ? m_showProp.get_Item((int)propertiesId) : 0);
+			cTriditionStyleBufBagPropItemUIController.UpdateItem(propertiesId, p);
 		}
 	}
 

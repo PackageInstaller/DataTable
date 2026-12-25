@@ -44,11 +44,11 @@ public sealed class PVPLobbyRoomUpdateNtf : IMessage<PVPLobbyRoomUpdateNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public PVPLobbyRoomUpdateNtf(PVPLobbyRoomUpdateNtf _1)
+	public PVPLobbyRoomUpdateNtf(PVPLobbyRoomUpdateNtf p1)
 		: this()
 	{
-		RoomUpdate_ = ((_1.RoomUpdate_ != null) ? _1.RoomUpdate_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		RoomUpdate_ = ((p1.RoomUpdate_ != null) ? p1.RoomUpdate_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class PVPLobbyRoomUpdateNtf : IMessage<PVPLobbyRoomUpdateNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PVPLobbyRoomUpdateNtf);
+		return Equals(p1 as PVPLobbyRoomUpdateNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PVPLobbyRoomUpdateNtf _1)
+	public bool Equals(PVPLobbyRoomUpdateNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(RoomUpdate, _1.RoomUpdate))
+		if (!object.Equals(RoomUpdate, p1.RoomUpdate))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class PVPLobbyRoomUpdateNtf : IMessage<PVPLobbyRoomUpdateNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (RoomUpdate_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(RoomUpdate);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(RoomUpdate);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class PVPLobbyRoomUpdateNtf : IMessage<PVPLobbyRoomUpdateNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PVPLobbyRoomUpdateNtf _1)
+	public void MergeFrom(PVPLobbyRoomUpdateNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.RoomUpdate_ != null)
+		if (p1.RoomUpdate_ != null)
 		{
 			if (RoomUpdate_ == null)
 			{
 				RoomUpdate_ = new ProPVPLobbyRoomUpdateState();
 			}
-			RoomUpdate.MergeFrom(_1.RoomUpdate);
+			RoomUpdate.MergeFrom(p1.RoomUpdate);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (RoomUpdate_ == null)
 			{
 				RoomUpdate_ = new ProPVPLobbyRoomUpdateState();
 			}
-			_1.ReadMessage(RoomUpdate_);
+			p1.ReadMessage(RoomUpdate_);
 		}
 	}
 }

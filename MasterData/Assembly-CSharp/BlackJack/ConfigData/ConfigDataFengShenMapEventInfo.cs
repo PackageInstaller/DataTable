@@ -97,15 +97,15 @@ public sealed class ConfigDataFengShenMapEventInfo : IMessage<ConfigDataFengShen
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFengShenMapEventInfo(ConfigDataFengShenMapEventInfo _1)
+	public ConfigDataFengShenMapEventInfo(ConfigDataFengShenMapEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		DialogId_ = _1.DialogId_;
-		DialogSelectedEffects_ = _1.DialogSelectedEffects_.Clone();
-		DialogSelectedEffectLifeTimes_ = _1.DialogSelectedEffectLifeTimes_.Clone();
-		MustHandle_ = _1.MustHandle_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		DialogId_ = p1.DialogId_;
+		DialogSelectedEffects_ = p1.DialogSelectedEffects_.Clone();
+		DialogSelectedEffectLifeTimes_ = p1.DialogSelectedEffectLifeTimes_.Clone();
+		MustHandle_ = p1.MustHandle_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class ConfigDataFengShenMapEventInfo : IMessage<ConfigDataFengShen
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFengShenMapEventInfo);
+		return Equals(p1 as ConfigDataFengShenMapEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFengShenMapEventInfo _1)
+	public bool Equals(ConfigDataFengShenMapEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (DialogId != _1.DialogId)
+		if (DialogId != p1.DialogId)
 		{
 			return false;
 		}
-		if (!DialogSelectedEffects_.Equals(_1.DialogSelectedEffects_))
+		if (!DialogSelectedEffects_.Equals(p1.DialogSelectedEffects_))
 		{
 			return false;
 		}
-		if (!DialogSelectedEffectLifeTimes_.Equals(_1.DialogSelectedEffectLifeTimes_))
+		if (!DialogSelectedEffectLifeTimes_.Equals(p1.DialogSelectedEffectLifeTimes_))
 		{
 			return false;
 		}
-		if (MustHandle != _1.MustHandle)
+		if (MustHandle != p1.MustHandle)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class ConfigDataFengShenMapEventInfo : IMessage<ConfigDataFengShen
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (DialogId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(DialogId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(DialogId);
 		}
-		DialogSelectedEffects_.WriteTo(_1, _repeated_DialogSelectedEffects_codec);
-		DialogSelectedEffectLifeTimes_.WriteTo(_1, _repeated_DialogSelectedEffectLifeTimes_codec);
+		DialogSelectedEffects_.WriteTo(p1, _repeated_DialogSelectedEffects_codec);
+		DialogSelectedEffectLifeTimes_.WriteTo(p1, _repeated_DialogSelectedEffectLifeTimes_codec);
 		if (MustHandle)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(MustHandle);
+			p1.WriteRawTag(48);
+			p1.WriteBool(MustHandle);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,24 +237,24 @@ public sealed class ConfigDataFengShenMapEventInfo : IMessage<ConfigDataFengShen
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFengShenMapEventInfo _1)
+	public void MergeFrom(ConfigDataFengShenMapEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.DialogId != 0)
+		if (p1.DialogId != 0)
 		{
-			DialogId = _1.DialogId;
+			DialogId = p1.DialogId;
 		}
 		if (DialogSelectedEffects_ == CommonFields.DefaultInts)
 		{
 			DialogSelectedEffects_ = CommonFields.TempInts;
-			DialogSelectedEffects_.Add(_1.DialogSelectedEffects_);
+			DialogSelectedEffects_.Add(p1.DialogSelectedEffects_);
 			if (DialogSelectedEffects_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -266,12 +266,12 @@ public sealed class ConfigDataFengShenMapEventInfo : IMessage<ConfigDataFengShen
 		}
 		else
 		{
-			DialogSelectedEffects_.Add(_1.DialogSelectedEffects_);
+			DialogSelectedEffects_.Add(p1.DialogSelectedEffects_);
 		}
 		if (DialogSelectedEffectLifeTimes_ == CommonFields.DefaultInts)
 		{
 			DialogSelectedEffectLifeTimes_ = CommonFields.TempInts;
-			DialogSelectedEffectLifeTimes_.Add(_1.DialogSelectedEffectLifeTimes_);
+			DialogSelectedEffectLifeTimes_.Add(p1.DialogSelectedEffectLifeTimes_);
 			if (DialogSelectedEffectLifeTimes_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -283,38 +283,38 @@ public sealed class ConfigDataFengShenMapEventInfo : IMessage<ConfigDataFengShen
 		}
 		else
 		{
-			DialogSelectedEffectLifeTimes_.Add(_1.DialogSelectedEffectLifeTimes_);
+			DialogSelectedEffectLifeTimes_.Add(p1.DialogSelectedEffectLifeTimes_);
 		}
-		if (_1.MustHandle)
+		if (p1.MustHandle)
 		{
-			MustHandle = _1.MustHandle;
+			MustHandle = p1.MustHandle;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				DialogId = _1.ReadInt32();
+				DialogId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (DialogSelectedEffects_ == CommonFields.DefaultInts)
 				{
 					DialogSelectedEffects_ = CommonFields.TempInts;
-					DialogSelectedEffects_.AddEntriesFrom(_1, _repeated_DialogSelectedEffects_codec);
+					DialogSelectedEffects_.AddEntriesFrom(p1, _repeated_DialogSelectedEffects_codec);
 					if (DialogSelectedEffects_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -326,7 +326,7 @@ public sealed class ConfigDataFengShenMapEventInfo : IMessage<ConfigDataFengShen
 				}
 				else
 				{
-					DialogSelectedEffects_.AddEntriesFrom(_1, _repeated_DialogSelectedEffects_codec);
+					DialogSelectedEffects_.AddEntriesFrom(p1, _repeated_DialogSelectedEffects_codec);
 				}
 				break;
 			case 40u:
@@ -334,7 +334,7 @@ public sealed class ConfigDataFengShenMapEventInfo : IMessage<ConfigDataFengShen
 				if (DialogSelectedEffectLifeTimes_ == CommonFields.DefaultInts)
 				{
 					DialogSelectedEffectLifeTimes_ = CommonFields.TempInts;
-					DialogSelectedEffectLifeTimes_.AddEntriesFrom(_1, _repeated_DialogSelectedEffectLifeTimes_codec);
+					DialogSelectedEffectLifeTimes_.AddEntriesFrom(p1, _repeated_DialogSelectedEffectLifeTimes_codec);
 					if (DialogSelectedEffectLifeTimes_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -346,11 +346,11 @@ public sealed class ConfigDataFengShenMapEventInfo : IMessage<ConfigDataFengShen
 				}
 				else
 				{
-					DialogSelectedEffectLifeTimes_.AddEntriesFrom(_1, _repeated_DialogSelectedEffectLifeTimes_codec);
+					DialogSelectedEffectLifeTimes_.AddEntriesFrom(p1, _repeated_DialogSelectedEffectLifeTimes_codec);
 				}
 				break;
 			case 48u:
-				MustHandle = _1.ReadBool();
+				MustHandle = p1.ReadBool();
 				break;
 			}
 		}

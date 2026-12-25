@@ -2,87 +2,87 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class BattlePassDataContainerBase : IBattlePassDataContainerBase
 {
-	private BattlePassDataSectionBase _0024JRb;
+	private BattlePassDataSectionBase _0024gsb;
 
-	public virtual void _0024xeD(BattlePassDataSectionBase _1)
+	public virtual void _0024zfD(BattlePassDataSectionBase p1)
 	{
-		_0024JRb = _1;
+		_0024gsb = p1;
 	}
 
-	public int _0024NTe()
+	public int _0024Cve()
 	{
-		return _0024JRb.m_currBattlePassId;
+		return _0024gsb.m_currBattlePassId;
 	}
 
-	public void _0024oTe(int _1)
+	public void _0024dve(int p1)
 	{
-		_0024JRb.m_currBattlePassId = _1;
-		_0024JRb._0024uGd();
+		_0024gsb.m_currBattlePassId = p1;
+		_0024gsb._0024wHd();
 	}
 
-	public int _0024OTe()
+	public int _0024Dve()
 	{
-		return _0024JRb.m_battlePassLevel;
+		return _0024gsb.m_battlePassLevel;
 	}
 
-	public void _0024pTe(int _1)
+	public void _0024eve(int p1)
 	{
-		_0024JRb.m_battlePassLevel = _1;
-		_0024JRb._0024uGd();
+		_0024gsb.m_battlePassLevel = p1;
+		_0024gsb._0024wHd();
 	}
 
-	public int _0024PTe()
+	public int _0024Eve()
 	{
-		return _0024JRb.m_battlePassExp;
+		return _0024gsb.m_battlePassExp;
 	}
 
-	public void _0024qTe(int _1)
+	public void _0024fve(int p1)
 	{
-		_0024JRb.m_battlePassExp = _1;
-		_0024JRb._0024uGd();
+		_0024gsb.m_battlePassExp = p1;
+		_0024gsb._0024wHd();
 	}
 
-	public int _0024QTe()
+	public int _0024Fve()
 	{
-		return _0024JRb.m_battlePassWeeklyExp;
+		return _0024gsb.m_battlePassWeeklyExp;
 	}
 
-	public void _0024rTe(int _1)
+	public void _0024gve(int p1)
 	{
-		_0024JRb.m_battlePassWeeklyExp = _1;
-		_0024JRb._0024uGd();
+		_0024gsb.m_battlePassWeeklyExp = p1;
+		_0024gsb._0024wHd();
 	}
 
-	public int _0024RTe()
+	public int _0024Gve()
 	{
-		return _0024JRb.m_levelOfNormalRewardInvalid;
+		return _0024gsb.m_levelOfNormalRewardInvalid;
 	}
 
-	public void _0024sTe(int _1)
+	public void _0024hve(int p1)
 	{
-		_0024JRb.m_levelOfNormalRewardInvalid = _1;
-		_0024JRb._0024uGd();
+		_0024gsb.m_levelOfNormalRewardInvalid = p1;
+		_0024gsb._0024wHd();
 	}
 
-	public int _0024STe()
+	public int _0024Hve()
 	{
-		return _0024JRb.m_levelOfAdvanceRewardInvalid;
+		return _0024gsb.m_levelOfAdvanceRewardInvalid;
 	}
 
-	public void _0024tTe(int _1)
+	public void _0024ive(int p1)
 	{
-		_0024JRb.m_levelOfAdvanceRewardInvalid = _1;
-		_0024JRb._0024uGd();
+		_0024gsb.m_levelOfAdvanceRewardInvalid = p1;
+		_0024gsb._0024wHd();
 	}
 
-	public bool _0024TTe()
+	public bool _0024Ive()
 	{
-		return _0024JRb.m_isActivated;
+		return _0024gsb.m_isActivated;
 	}
 
-	public void _0024uTe(bool _1)
+	public void _0024jve(bool p1)
 	{
-		_0024JRb.m_isActivated = _1;
-		_0024JRb._0024uGd();
+		_0024gsb.m_isActivated = p1;
+		_0024gsb._0024wHd();
 	}
 }

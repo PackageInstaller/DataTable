@@ -30,7 +30,7 @@ public class HallFunDescUIController : UIControllerBase
 
 	public void Show()
 	{
-		m_qipao.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_qipao.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 		{
 		});
 		ConfigDataSouShenConstInfo constConf = HallUtils.GetConstConf();
@@ -43,9 +43,9 @@ public class HallFunDescUIController : UIControllerBase
 
 	public void Hide()
 	{
-		m_qipao.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_qipao.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		});
 	}
 

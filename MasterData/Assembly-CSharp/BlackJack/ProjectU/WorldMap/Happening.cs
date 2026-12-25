@@ -95,55 +95,55 @@ public class Happening
 		Clear();
 	}
 
-	public void InitWayPointInfo(BattleType _1, WayPointEventInfo _1, WayPointInfo _1, WayPointInfo _1, int _1)
+	public void InitWayPointInfo(BattleType p1, WayPointEventInfo p2, WayPointInfo p3, WayPointInfo p4, int p5)
 	{
 		m_step = HappeningStep.Init;
-		m_battleType = _1;
-		m_battleSceneId = _1;
-		m_eventInfo = _1;
-		m_wayPointInfo = _1;
-		m_preWayPointInfo = _1;
+		m_battleType = p1;
+		m_battleSceneId = p5;
+		m_eventInfo = p2;
+		m_wayPointInfo = p3;
+		m_preWayPointInfo = p4;
 	}
 
-	public void InitlizeDialogAndBattle(BattleType _1, int _1, ConfigDataDialogueInfo _1 = null, int _1 = 0, bool _1 = false, bool _1 = false)
+	public void InitlizeDialogAndBattle(BattleType p1, int p2, ConfigDataDialogueInfo p3 = null, int p4 = 0, bool p5 = false, bool p6 = false)
 	{
 		m_step = HappeningStep.Init;
-		m_battleType = _1;
-		m_battleSceneId = _1;
-		m_dialogInfoBefore = _1;
-		m_videoBefore = _1;
-		m_skipPreCutScene = _1;
-		m_skipPostCutScene = _1;
+		m_battleType = p1;
+		m_battleSceneId = p2;
+		m_dialogInfoBefore = p3;
+		m_videoBefore = p4;
+		m_skipPreCutScene = p5;
+		m_skipPostCutScene = p6;
 		m_dialogBeforeIndex = 0;
 		InitBeforeStep();
 	}
 
-	public void RecordBattleEndStep(BattleType _1, Dictionary<string, object> _1, bool _1)
+	public void RecordBattleEndStep(BattleType p1, Dictionary<string, object> p2, bool p3)
 	{
 		m_step = HappeningStep.BattleEnd;
-		m_battleType = _1;
-		if (_1)
+		m_battleType = p1;
+		if (p3)
 		{
-			SetBattleWin(_1, _1);
+			SetBattleWin(p1, p2);
 		}
 		else
 		{
-			SetBattleLose(_1, _1);
+			SetBattleLose(p1, p2);
 		}
 	}
 
-	private void SetBattleWin(BattleType _1, Dictionary<string, object> _1)
+	private void SetBattleWin(BattleType p1, Dictionary<string, object> p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case BattleType.BattleType_WayPointEvent:
 		case BattleType.BattleType_WayPointRandomEvent:
 		{
 			object value5 = 0;
-			if (_1.TryGetValue("WayPointEventId", out value5))
+			if (p2.TryGetValue("WayPointEventId", out value5))
 			{
-				int num3 = (int)value5;
-				ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(num3);
+				int p5 = (int)value5;
+				ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p5);
 				if (configDataWayPointEventInfo != null)
 				{
 					AddVideoAction(configDataWayPointEventInfo.CutInVideoId);
@@ -154,7 +154,7 @@ public class Happening
 		}
 		case BattleType.BattleType_Rift:
 		{
-			if (_1.TryGetValue("ConfigDataRiftSectionInfo", out var value2) && (ConfigDataRiftSectionInfo)value2 != null)
+			if (p2.TryGetValue("ConfigDataRiftSectionInfo", out var value2) && (ConfigDataRiftSectionInfo)value2 != null)
 			{
 				ConfigDataRiftSectionInfo configDataRiftSectionInfo = (ConfigDataRiftSectionInfo)value2;
 				AddVideoAction(configDataRiftSectionInfo.CutInVideoId);
@@ -164,13 +164,13 @@ public class Happening
 		}
 		case BattleType.BattleType_UnrealSea:
 		{
-			if (_1.TryGetValue("UnRealSeaLevelId", out var value6))
+			if (p2.TryGetValue("UnRealSeaLevelId", out var value6))
 			{
-				int num4 = (int)value6;
-				ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(num4);
+				int p6 = (int)value6;
+				ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p6);
 				if (configDataUnrealSeaLevelInfo.UI == UnrealSeaUI.UnrealSeaUI_GreenSnake)
 				{
-					AddBattleEndAction(_1, _1, _1: true);
+					AddBattleEndAction(p1, p2, p3: true);
 				}
 				AddDialogAftAction(configDataUnrealSeaLevelInfo.DialogAfterId);
 				AddVideoAction(configDataUnrealSeaLevelInfo.CutInVideoId);
@@ -179,7 +179,7 @@ public class Happening
 		}
 		case BattleType.BattleType_MoziScenario:
 		{
-			if (_1.TryGetValue("sectionId", out var value8))
+			if (p2.TryGetValue("sectionId", out var value8))
 			{
 				ConfigDataMoziBattleSectionInfo configDataMoziBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataMoziBattleSectionInfo((int)value8);
 				if (configDataMoziBattleSectionInfo != null)
@@ -192,7 +192,7 @@ public class Happening
 		case BattleType.BattleType_YunShan:
 		case BattleType.BattleType_YunShanReview:
 		{
-			if (_1.TryGetValue("eventId", out var value3))
+			if (p2.TryGetValue("eventId", out var value3))
 			{
 				ConfigDataYunShanEventInfo configDataYunShanEventInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEventInfo((int)value3);
 				if (configDataYunShanEventInfo != null)
@@ -204,10 +204,10 @@ public class Happening
 		}
 		case BattleType.BattleType_BaoQingTian:
 		{
-			if (_1.TryGetValue("caseId", out var value7))
+			if (p2.TryGetValue("caseId", out var value7))
 			{
-				int num5 = (int)value7;
-				ConfigDataBaoQingTianCaseInfo configDataBaoQingTianCaseInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCaseInfo(num5);
+				int p7 = (int)value7;
+				ConfigDataBaoQingTianCaseInfo configDataBaoQingTianCaseInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCaseInfo(p7);
 				if (configDataBaoQingTianCaseInfo != null)
 				{
 					AddDialogAftAction(configDataBaoQingTianCaseInfo.DialogAfterBattleId);
@@ -219,10 +219,10 @@ public class Happening
 		case BattleType.BattleType_CliqueChallengeNormal:
 		case BattleType.BattleType_CliqueChallengeChallenge:
 		{
-			if (_1.TryGetValue("LevelId", out var value4))
+			if (p2.TryGetValue("LevelId", out var value4))
 			{
-				int num2 = (int)value4;
-				ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(num2);
+				int p4 = (int)value4;
+				ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(p4);
 				if (configDataCliqueChallengeLevelInfo != null)
 				{
 					AddDialogAftAction(configDataCliqueChallengeLevelInfo.DialogAfterBattleId);
@@ -232,10 +232,10 @@ public class Happening
 		}
 		case BattleType.BattleType_YiJianLu:
 		{
-			if (_1.TryGetValue("LevelId", out var value))
+			if (p2.TryGetValue("LevelId", out var value))
 			{
-				int num = (int)value;
-				ConfigDataSwordCompetitionPointInfo configDataSwordCompetitionPointInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionPointInfo(num);
+				int p3 = (int)value;
+				ConfigDataSwordCompetitionPointInfo configDataSwordCompetitionPointInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionPointInfo(p3);
 				if (configDataSwordCompetitionPointInfo != null)
 				{
 					AddDialogAftAction(configDataSwordCompetitionPointInfo.DialogAfterId);
@@ -245,29 +245,29 @@ public class Happening
 			break;
 		}
 		case BattleType.BattleType_TearlessGate:
-			OnTearlessGateEndAction(_1);
+			OnTearlessGateEndAction(p2);
 			break;
 		case BattleType.BattleType_SouShenMonsterRefiner:
 		case BattleType.BattleType_SouShenNormal:
 		case BattleType.BattleType_SouShenBoss:
-			OnSouShenEndAction(_1, _1);
+			OnSouShenEndAction(p1, p2);
 			break;
 		case BattleType.BattleType_RiftReview:
-			OnRiftReviewEndAction(_1);
+			OnRiftReviewEndAction(p2);
 			break;
 		case BattleType.BattleType_GDTribulation:
-			OnGDTribulationEndAction(_1);
+			OnGDTribulationEndAction(p2);
 			break;
 		}
-		AddBattleEndAction(_1, _1, _1: true);
+		AddBattleEndAction(p1, p2, p3: true);
 	}
 
-	private void OnTearlessGateEndAction(Dictionary<string, object> _1)
+	private void OnTearlessGateEndAction(Dictionary<string, object> p1)
 	{
-		if (_1.TryGetValue("LevelId", out var value))
+		if (p1.TryGetValue("LevelId", out var value))
 		{
-			int num = (int)value;
-			ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(num);
+			int p2 = (int)value;
+			ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p2);
 			if (configDataTearlessGateEventInfo != null && configDataTearlessGateEventInfo.PostDialogId != 0 && !LocalUserConfig.Instance.Data.m_flopSkipDialgue)
 			{
 				AddDialogAftAction(configDataTearlessGateEventInfo.PostDialogId);
@@ -275,17 +275,17 @@ public class Happening
 		}
 	}
 
-	private void OnSouShenEndAction(BattleType _1, Dictionary<string, object> _1)
+	private void OnSouShenEndAction(BattleType p1, Dictionary<string, object> p2)
 	{
-		if (_1.TryGetValue("BattleParam", out var value) && value is SouShenBattleParam)
+		if (p2.TryGetValue("BattleParam", out var value) && value is SouShenBattleParam)
 		{
-			AddBattleEndAction(_1, _1, _1: true);
+			AddBattleEndAction(p1, p2, p3: true);
 		}
 	}
 
-	private void OnRiftReviewEndAction(Dictionary<string, object> _1)
+	private void OnRiftReviewEndAction(Dictionary<string, object> p1)
 	{
-		if (_1.TryGetValue("ConfigDataRiftReviewSectionInfo", out var value) && (ConfigDataRiftReviewSectionInfo)value != null)
+		if (p1.TryGetValue("ConfigDataRiftReviewSectionInfo", out var value) && (ConfigDataRiftReviewSectionInfo)value != null)
 		{
 			ConfigDataRiftReviewSectionInfo configDataRiftReviewSectionInfo = (ConfigDataRiftReviewSectionInfo)value;
 			AddVideoAction(configDataRiftReviewSectionInfo.CutInVideoId);
@@ -303,47 +303,47 @@ public class Happening
 		}
 	}
 
-	private void OnGDTribulationEndAction(Dictionary<string, object> _1)
+	private void OnGDTribulationEndAction(Dictionary<string, object> p1)
 	{
-		if (!_1.TryGetValue("LevelId", out var value))
+		if (!p1.TryGetValue("LevelId", out var value))
 		{
 			return;
 		}
 		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo((int)value);
 		if (configDataGDTribulationLevelInfo != null)
 		{
-			int num = 0;
+			int p2 = 0;
 			switch (configDataGDTribulationLevelInfo.LevelType)
 			{
 			case GDTribulationLevelType.GDTribulationLevelType_NormalBattle:
-				num = configDataGDTribulationLevelInfo.NormalBattleInfo.AfterDialogueId;
+				p2 = configDataGDTribulationLevelInfo.NormalBattleInfo.AfterDialogueId;
 				break;
 			case GDTribulationLevelType.GDTribulationLevelType_ChallengeBattle:
-				num = configDataGDTribulationLevelInfo.ChallengeBattleInfo.AfterDialogueId;
+				p2 = configDataGDTribulationLevelInfo.ChallengeBattleInfo.AfterDialogueId;
 				break;
 			case GDTribulationLevelType.GDTribulationLevelType_BossBattle:
-				num = configDataGDTribulationLevelInfo.BossBattleInfo.AfterDialogueId;
+				p2 = configDataGDTribulationLevelInfo.BossBattleInfo.AfterDialogueId;
 				break;
 			}
-			AddDialogAftAction(num);
+			AddDialogAftAction(p2);
 		}
 	}
 
-	private void SetBattleLose(BattleType _1, Dictionary<string, object> _1)
+	private void SetBattleLose(BattleType p1, Dictionary<string, object> p2)
 	{
 		m_actionBase.Clear();
 		if (m_preWayPointInfo != null)
 		{
 			AddStepAction(m_mapStepActionPreWayPoint);
 		}
-		AddBattleEndAction(_1, _1, _1: false);
+		AddBattleEndAction(p1, p2, p3: false);
 	}
 
-	private void AddDialogAftAction(int _1)
+	private void AddDialogAftAction(int p1)
 	{
 		bool flag = HappeningManager.IsOncePerformanceEnable();
-		bool flag2 = HappeningManager.IsDialogOrScenePlayed(_1, BossPerformanceEnum.After_Dialog);
-		ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(_1);
+		bool flag2 = HappeningManager.IsDialogOrScenePlayed(p1, BossPerformanceEnum.After_Dialog);
+		ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(p1);
 		if (configDataDialogueInfo != null && (!flag || !flag2))
 		{
 			AddStepAction(m_mapStepActionDoalogAfter);
@@ -351,32 +351,32 @@ public class Happening
 		}
 	}
 
-	private void AddVideoAction(int _1)
+	private void AddVideoAction(int p1)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			m_mapStepActionVideoPlayBattleEnd.VideoPath = _1;
+			m_mapStepActionVideoPlayBattleEnd.VideoPath = p1;
 			AddStepAction(m_mapStepActionVideoPlayBattleEnd);
 		}
 	}
 
-	private void AddVideoActionBefore(int _1)
+	private void AddVideoActionBefore(int p1)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
 			AddStepAction(m_mapStepActionVideoPlayBefore);
-			m_mapStepActionVideoPlayBefore.SetParam("VideoPath", _1);
+			m_mapStepActionVideoPlayBefore.SetParam("VideoPath", p1);
 		}
 	}
 
-	private void AddBattleEndAction(BattleType _1, Dictionary<string, object> _1, bool _1)
+	private void AddBattleEndAction(BattleType p1, Dictionary<string, object> p2, bool p3)
 	{
-		m_mapStepActionBattleEnd.BattleType = _1;
-		m_mapStepActionBattleEnd.IsWin = _1;
+		m_mapStepActionBattleEnd.BattleType = p1;
+		m_mapStepActionBattleEnd.IsWin = p3;
 		m_mapStepActionBattleEnd.ClearParam();
-		if (_1 != null && _1.Count > 0)
+		if (p2 != null && p2.Count > 0)
 		{
-			foreach (KeyValuePair<string, object> item in _1)
+			foreach (KeyValuePair<string, object> item in p2)
 			{
 				m_mapStepActionBattleEnd.SetParam(item.Key, item.Value);
 			}
@@ -384,12 +384,12 @@ public class Happening
 		AddStepAction(m_mapStepActionBattleEnd);
 	}
 
-	public void SetBattleAfter(BattleType _1, int _1, ConfigDataDialogueInfo _1 = null, int _1 = -1)
+	public void SetBattleAfter(BattleType p1, int p2, ConfigDataDialogueInfo p3 = null, int p4 = -1)
 	{
 		m_step = HappeningStep.Battle;
-		m_battleSceneId = _1;
-		m_dialogInfoAfter = _1;
-		m_videoAfter = _1;
+		m_battleSceneId = p2;
+		m_dialogInfoAfter = p3;
+		m_videoAfter = p4;
 		if (m_videoAfter > 0)
 		{
 			m_mapStepActionVideoPlayBattleEnd.VideoPath = m_videoAfter;
@@ -413,11 +413,11 @@ public class Happening
 		}
 	}
 
-	private bool AddStepAction(WorldMapStepActionBase _1)
+	private bool AddStepAction(WorldMapStepActionBase p1)
 	{
-		if (!m_actionBase.Contains(_1))
+		if (!m_actionBase.Contains(p1))
 		{
-			m_actionBase.Add(_1);
+			m_actionBase.Add(p1);
 			return true;
 		}
 		return false;

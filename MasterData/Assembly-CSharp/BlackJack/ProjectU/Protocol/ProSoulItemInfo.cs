@@ -139,17 +139,17 @@ public sealed class ProSoulItemInfo : IMessage<ProSoulItemInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public ProSoulItemInfo(ProSoulItemInfo _1)
+	public ProSoulItemInfo(ProSoulItemInfo p1)
 		: this()
 	{
-		InstanceId_ = _1.InstanceId_;
-		Level_ = _1.Level_;
-		Exp_ = _1.Exp_;
-		AdvanceProperties_ = _1.AdvanceProperties_.Clone();
-		PreDiscard_ = _1.PreDiscard_;
-		RedefineLockPropertyId_ = _1.RedefineLockPropertyId_;
-		Label_ = _1.Label_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InstanceId_ = p1.InstanceId_;
+		Level_ = p1.Level_;
+		Exp_ = p1.Exp_;
+		AdvanceProperties_ = p1.AdvanceProperties_.Clone();
+		PreDiscard_ = p1.PreDiscard_;
+		RedefineLockPropertyId_ = p1.RedefineLockPropertyId_;
+		Label_ = p1.Label_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -159,51 +159,51 @@ public sealed class ProSoulItemInfo : IMessage<ProSoulItemInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSoulItemInfo);
+		return Equals(p1 as ProSoulItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSoulItemInfo _1)
+	public bool Equals(ProSoulItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Exp != _1.Exp)
+		if (Exp != p1.Exp)
 		{
 			return false;
 		}
-		if (!AdvanceProperties_.Equals(_1.AdvanceProperties_))
+		if (!AdvanceProperties_.Equals(p1.AdvanceProperties_))
 		{
 			return false;
 		}
-		if (PreDiscard != _1.PreDiscard)
+		if (PreDiscard != p1.PreDiscard)
 		{
 			return false;
 		}
-		if (RedefineLockPropertyId != _1.RedefineLockPropertyId)
+		if (RedefineLockPropertyId != p1.RedefineLockPropertyId)
 		{
 			return false;
 		}
-		if (Label != _1.Label)
+		if (Label != p1.Label)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -249,42 +249,42 @@ public sealed class ProSoulItemInfo : IMessage<ProSoulItemInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt64(InstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteInt64(InstanceId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Level);
 		}
 		if (Exp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Exp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Exp);
 		}
-		AdvanceProperties_.WriteTo(_1, _repeated_AdvanceProperties_codec);
+		AdvanceProperties_.WriteTo(p1, _repeated_AdvanceProperties_codec);
 		if (PreDiscard)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(PreDiscard);
+			p1.WriteRawTag(40);
+			p1.WriteBool(PreDiscard);
 		}
 		if (RedefineLockPropertyId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(RedefineLockPropertyId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(RedefineLockPropertyId);
 		}
 		if (Label != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Label);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Label);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -325,70 +325,70 @@ public sealed class ProSoulItemInfo : IMessage<ProSoulItemInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSoulItemInfo _1)
+	public void MergeFrom(ProSoulItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.InstanceId != 0L)
+			if (p1.InstanceId != 0L)
 			{
-				InstanceId = _1.InstanceId;
+				InstanceId = p1.InstanceId;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.Exp != 0)
+			if (p1.Exp != 0)
 			{
-				Exp = _1.Exp;
+				Exp = p1.Exp;
 			}
-			AdvanceProperties_.Add(_1.AdvanceProperties_);
-			if (_1.PreDiscard)
+			AdvanceProperties_.Add(p1.AdvanceProperties_);
+			if (p1.PreDiscard)
 			{
-				PreDiscard = _1.PreDiscard;
+				PreDiscard = p1.PreDiscard;
 			}
-			if (_1.RedefineLockPropertyId != 0)
+			if (p1.RedefineLockPropertyId != 0)
 			{
-				RedefineLockPropertyId = _1.RedefineLockPropertyId;
+				RedefineLockPropertyId = p1.RedefineLockPropertyId;
 			}
-			if (_1.Label != 0)
+			if (p1.Label != 0)
 			{
-				Label = _1.Label;
+				Label = p1.Label;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				InstanceId = _1.ReadInt64();
+				InstanceId = p1.ReadInt64();
 				break;
 			case 16u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 24u:
-				Exp = _1.ReadInt32();
+				Exp = p1.ReadInt32();
 				break;
 			case 34u:
-				AdvanceProperties_.AddEntriesFrom(_1, _repeated_AdvanceProperties_codec);
+				AdvanceProperties_.AddEntriesFrom(p1, _repeated_AdvanceProperties_codec);
 				break;
 			case 40u:
-				PreDiscard = _1.ReadBool();
+				PreDiscard = p1.ReadBool();
 				break;
 			case 48u:
-				RedefineLockPropertyId = _1.ReadInt32();
+				RedefineLockPropertyId = p1.ReadInt32();
 				break;
 			case 56u:
-				Label = _1.ReadInt32();
+				Label = p1.ReadInt32();
 				break;
 			}
 		}

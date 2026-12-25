@@ -15,9 +15,9 @@ public sealed class FlopGameBagPropItemUIController : UIControllerBase
 	[AutoBind("./AddValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_addValueText;
 
-	public void ShowItem(int _1, string _1, int _1)
+	public void ShowItem(int p1, string p2, int p3)
 	{
-		m_addValueText.text = ((_1 >= 0) ? ("+ " + _1) : _1);
+		m_addValueText.text = ((p3 >= 0) ? ("+ " + p2) : p2);
 	}
 
 	protected override void OnBindFiledsCompleted()

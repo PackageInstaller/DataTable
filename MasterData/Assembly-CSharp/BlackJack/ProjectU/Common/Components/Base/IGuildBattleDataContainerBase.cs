@@ -4,29 +4,29 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGuildBattleDataContainerBase
 {
-	void _0024haE(GuildBattleAttackBattleInfo _1);
+	void _0024wbE(GuildBattleAttackBattleInfo p1);
 
-	GuildBattleAttackBattleInfo _0024HaE();
+	GuildBattleAttackBattleInfo _0024WbE();
 
-	void _0024iaE();
+	void _0024xbE();
 
-	void _0024IaE(GuildBattlePVEBattleInfo _1);
+	void _0024XbE(GuildBattlePVEBattleInfo p1);
 
-	GuildBattlePVEBattleInfo _0024jaE();
+	GuildBattlePVEBattleInfo _0024ybE();
 
-	void _0024JaE();
+	void _0024YbE();
 
-	void _0024kaE(GuildBattleSetDefFormationInfo _1);
+	void _0024zbE(GuildBattleSetDefFormationInfo p1);
 
-	GuildBattleSetDefFormationInfo _0024KaE();
+	GuildBattleSetDefFormationInfo _0024ZbE();
 
-	int _0024laE();
+	int _0024aBE();
 
-	void _0024LaE(int _1);
+	void _0024ABE(int p1);
 
-	bool _0024maE(int _1);
+	bool _0024bBE(int p1);
 
-	IEnumerable<int> _0024MaE(int _1);
+	IEnumerable<int> _0024BBE(int p1);
 
-	void _0024naE(int _1, List<int> _1);
+	void _0024cBE(int p1, List<int> p2);
 }

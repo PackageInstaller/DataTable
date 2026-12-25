@@ -55,26 +55,26 @@ public sealed class StarCrystalTipUIController : UIControllerBase
 	[AutoBind("./Detail/ItemInfoGroup/InfoGroup/LevelValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_levelValueText;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1, int _1, ArtifactShowType _1 = ArtifactShowType.My, int _1 = 0)
+	public void UpdateView(int p1, int p2, ArtifactShowType p3 = ArtifactShowType.My, int p4 = 0)
 	{
-		ConfigDataStarCrystalInfo configDataStarCrystalInfo = ConfigDataLoader.Instance.GetConfigDataStarCrystalInfo(_1);
+		ConfigDataStarCrystalInfo configDataStarCrystalInfo = ConfigDataLoader.Instance.GetConfigDataStarCrystalInfo(p2);
 		m_levelValueText.text = configDataStarCrystalInfo.Level.ToString();
 		m_iconImageDi.sprite = AssetUtility.GetSprite(configDataStarCrystalInfo.RarityBg);
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataStarCrystalInfo.Icon);
-		m_text1.text = ConfigDataUtils._0024MGb(configDataStarCrystalInfo.NameStrKey);
+		m_text1.text = ConfigDataUtils._0024Shb(configDataStarCrystalInfo.NameStrKey);
 		UIUtility.SetRareImg(m_qualityImage, configDataStarCrystalInfo.Rarity);
 		ConfigDataStarCrystalReforgeInfo value = ConfigDataLoader.Instance.GetAllConfigDataStarCrystalReforgeInfo().FirstOrDefault().Value;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
-		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = staticActor?._0024Tld(_1);
-		bool flag = _1 == ArtifactShowType.My && value != null && value.SupportLevels.Contains(configDataStarCrystalInfo.Level) && characterDivineWeaponEnhanceUnitInfo != null && characterDivineWeaponEnhanceUnitInfo.Level > 0 && staticActor._0024eOC(_1) == _1 && staticActor._0024Wmd(_1) == 0;
-		m_buttonState.SetToUIStateExtra(flag ? "Both" : "Mid", true);
-		m_confirmButton.SetActiveSafely(_1 == ArtifactShowType.My);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1);
+		CharacterDivineWeaponEnhanceUnitInfo characterDivineWeaponEnhanceUnitInfo = staticActor?._0024Vmd(p4);
+		bool flag = p3 == ArtifactShowType.My && value != null && value.SupportLevels.Contains(configDataStarCrystalInfo.Level) && characterDivineWeaponEnhanceUnitInfo != null && characterDivineWeaponEnhanceUnitInfo.Level > 0 && staticActor._0024CPC(p4) == p2 && staticActor._0024Ynd(p4) == 0;
+		m_buttonState.SetToUIStateExtra(flag ? "Both" : "Mid", p2: true);
+		m_confirmButton.SetActiveSafely(p3 == ArtifactShowType.My);
 		ShowPropList(configDataStarCrystalInfo);
 	}
 
@@ -83,14 +83,14 @@ public sealed class StarCrystalTipUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	private void ShowPropList(ConfigDataStarCrystalInfo _1)
+	private void ShowPropList(ConfigDataStarCrystalInfo p1)
 	{
 		UIUtility.SetGameObjectChildrenActive(m_propertyGroup, 0);
 		int num = 0;
-		foreach (CommonPropertyInfo properties in _1.PropertiesList)
+		foreach (CommonPropertyInfo properties in p1.PropertiesList)
 		{
 			Transform child = m_propertyGroup.transform.GetChild(num);
-			child.SetActiveSafely(_1: true);
+			child.SetActiveSafely(p2: true);
 			CharacterUIUtility.SetPropItem2(properties.Id, properties.Value, child.gameObject);
 			num++;
 		}

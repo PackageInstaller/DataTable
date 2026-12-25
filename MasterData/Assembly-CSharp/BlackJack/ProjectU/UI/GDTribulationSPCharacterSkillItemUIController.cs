@@ -43,29 +43,29 @@ public class GDTribulationSPCharacterSkillItemUIController : UIControllerBase
 
 	public event Action<int, SkillTypeEnum> EventOnBuyButtonClick;
 
-	public void UpdateItem(int _1, int _1, SkillTypeEnum _1, bool _1, int _1)
+	public void UpdateItem(int p1, int p2, SkillTypeEnum p3, bool p4, int p5)
 	{
-		m_skillType = _1;
-		m_skillId = _1;
-		SkillUIInfo skillUIInfo = new SkillUIInfo(_1, _1);
+		m_skillType = p3;
+		m_skillId = p2;
+		SkillUIInfo skillUIInfo = new SkillUIInfo(p2, p3);
 		m_image.sprite = AssetUtility.GetSprite(skillUIInfo.m_icon);
-		m_spImage.sprite = GDTribulationMainUtil.GetSpItemSprite(_1);
+		m_spImage.sprite = GDTribulationMainUtil.GetSpItemSprite(p1);
 		int num = 0;
 		foreach (GameObject child in m_costGroup.GetChildren())
 		{
 			child.SetActiveSafely(num < skillUIInfo.m_skillCost);
 			num++;
 		}
-		if (_1)
+		if (p4)
 		{
-			m_spRoot.SetActiveSafely(_1: false);
-			m_gotRoot.SetActiveSafely(_1: true);
+			m_spRoot.SetActiveSafely(p2: false);
+			m_gotRoot.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_spRoot.SetActiveSafely(_1: true);
-			m_gotRoot.SetActiveSafely(_1: false);
-			m_spCoutText.SetTextSafely(_1);
+			m_spRoot.SetActiveSafely(p2: true);
+			m_gotRoot.SetActiveSafely(p2: false);
+			m_spCoutText.SetTextSafely(p5);
 		}
 	}
 

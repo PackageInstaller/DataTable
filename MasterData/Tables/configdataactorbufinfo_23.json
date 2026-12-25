@@ -1,5 +1,29 @@
 [
   {
+    "ID": 741051290,
+    "LifeTime": 3,
+    "FuncType": "BufFuncType_Pack",
+    "FuncParams": [
+      741051296,
+      741051291,
+      741051292,
+      741051293
+    ],
+    "ReplaceRule": "ReplaceRule_Refresh",
+    "LevelMax": 1,
+    "LevelPropertiesMulti": 10000,
+    "Categories": [
+      "BufCategory_None"
+    ],
+    "CanBePreventDisperse": true,
+    "TriggerBehaviorType": "TriggerBehaviorType_None",
+    "Visible": "BuffShowType_Normal",
+    "IconBackgroundType": "IconBackgroundType_Other",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/EXSkill_3c_105103.png@EXSkill_3c_105103",
+    "NameDescStrKey": "ST:252532",
+    "BuffDescStrKey": "ST:254011"
+  },
+  {
     "ID": 741051291,
     "LifeTime": 3,
     "FuncType": "BufFuncType_Damage4SelfBeforeCastSkill",
@@ -4436,29 +4460,5 @@
     "TriggerBehaviorId": 600000011,
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/Gift_130.png@Gift_130",
     "NameDescStrKey": "ST:168429"
-  },
-  {
-    "ID": 741055010,
-    "LifeTime": 1,
-    "FuncType": "BufFuncType_Aura",
-    "FuncParams": [
-      2,
-      5,
-      -1,
-      741055011
-    ],
-    "ReplaceRule": "ReplaceRule_Refresh",
-    "LevelMax": 1,
-    "LevelPropertiesMulti": 10000,
-    "Categories": [
-      "BufCategory_WeiShe"
-    ],
-    "CanBePreventDisperse": true,
-    "LoopEffect": 101600160,
-    "TriggerBehaviorType": "TriggerBehaviorType_None",
-    "Visible": "BuffShowType_Normal",
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/Gift_130.png@Gift_130",
-    "NameDescStrKey": "ST:168154",
-    "BuffDescStrKey": "ST:169882"
   }
 ]

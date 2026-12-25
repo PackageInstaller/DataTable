@@ -12,11 +12,11 @@ public class BattleHistoryReqNetTask : BattleHistoryNetTaskBase<BattleHistoryReq
 
 	public List<PassLevelRecordSummaryInfo> recordSummaryInfos { get; private set; }
 
-	public BattleHistoryReqNetTask(BattleType _1, int _1)
+	public BattleHistoryReqNetTask(BattleType p1, int p2)
 	{
 		m_autoRetry = false;
-		battleType = _1;
-		battleSceneId = _1;
+		battleType = p1;
+		battleSceneId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -31,10 +31,10 @@ public class BattleHistoryReqNetTask : BattleHistoryNetTaskBase<BattleHistoryReq
 		m_playerContext.EventOnGetPassLevelRecordSummaryInfoAck -= OnRecordReqAck;
 	}
 
-	protected void OnRecordReqAck(int _1, BattleType _1, int _1, List<PassLevelRecordSummaryInfo> _1)
+	protected void OnRecordReqAck(int p1, BattleType p2, int p3, List<PassLevelRecordSummaryInfo> p4)
 	{
-		Result = _1;
-		recordSummaryInfos = _1;
+		Result = p1;
+		recordSummaryInfos = p4;
 		OnTransactionComplete();
 	}
 

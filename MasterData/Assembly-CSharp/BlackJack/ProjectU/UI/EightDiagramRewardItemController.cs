@@ -14,22 +14,22 @@ public class EightDiagramRewardItemController : UIControllerBase
 	[AutoBind("./ItemDummy", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_itemDummy;
 
-	public void FillInfo(BagItem _1, bool _1, bool _1)
+	public void FillInfo(BagItem p1, bool p2, bool p3)
 	{
 		CommonItemIconUIController commonItemIconUIController = m_itemDummy.transform.GetComponentInChildren<CommonItemIconUIController>();
 		if (commonItemIconUIController == null)
 		{
-			commonItemIconUIController = UIUtility.AttachCommonItemIconCtrl(m_itemDummy.transform, true, false);
+			commonItemIconUIController = UIUtility.AttachCommonItemIconCtrl(m_itemDummy.transform, p2: true, p3: false);
 		}
-		commonItemIconUIController.SetItemInfo(_1, _1.m_count > 0);
+		commonItemIconUIController.SetItemInfo(p1, p1.m_count > 0);
 		commonItemIconUIController.RegisterDefaultItemClick();
-		if (_1)
+		if (p3)
 		{
 			m_difficultyState.SetToUIStateExtra("Got");
 		}
 		else
 		{
-			m_difficultyState.SetToUIStateExtra(_1 ? "Normal" : "Hard");
+			m_difficultyState.SetToUIStateExtra(p2 ? "Normal" : "Hard");
 		}
 	}
 }

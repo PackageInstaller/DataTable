@@ -84,7 +84,7 @@ public class BattleResultSBSectUIController : BattleResultProcessUIController
 		m_mainUiState = GetComponent<CommonUIStateController>();
 		m_bgBtn.OnClick.AddListener(OnBgBtnClick);
 		m_closeButton.OnClick.AddListener(OnBgBtnClick);
-		m_rewardItemPrefab.SetActiveSafely(_1: false);
+		m_rewardItemPrefab.SetActiveSafely(p2: false);
 		m_levelGroups.Clear();
 		m_levelGroups.Add(GameObjectUtility.AddControllerToGameObject<SBSectMoraleLevelGroupUI>(m_icon1));
 		m_levelGroups.Add(GameObjectUtility.AddControllerToGameObject<SBSectMoraleLevelGroupUI>(m_icon2));
@@ -94,18 +94,18 @@ public class BattleResultSBSectUIController : BattleResultProcessUIController
 	protected override void OnStartProcess()
 	{
 		CanClick = false;
-		m_mainUiState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_mainUiState.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 		{
 		});
 		UpdateMoraleUI();
 		UpdateReputationUI();
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		m_battleResult = _1.m_sbSectAttackCityBattleResult;
-		m_reputations = _1.m_SBSectAttackCityReputationInfos;
-		m_challengeInfo = GameStaticVar.gamePlayer._0024ZDe();
+		m_battleResult = p1.m_sbSectAttackCityBattleResult;
+		m_reputations = p1.m_SBSectAttackCityReputationInfos;
+		m_challengeInfo = GameStaticVar.gamePlayer._0024ife();
 	}
 
 	private void UpdateMoraleUI()
@@ -116,15 +116,15 @@ public class BattleResultSBSectUIController : BattleResultProcessUIController
 
 	private void RefreshMoraleUI()
 	{
-		SBSectBattleSettlementRuleHelper._0024Ulb(m_challengeInfo.MyForce, m_challengeInfo.OtherForce, 1, out var , out var _2);
-		int num = _2;
-		SBSectBattleSettlementRuleHelper._0024Ulb(m_challengeInfo.MyForce, m_challengeInfo.OtherForce, 2, out , out _2);
-		int num2 = _2 - num;
-		SBSectBattleSettlementRuleHelper._0024Ulb(m_challengeInfo.MyForce, m_challengeInfo.OtherForce, 3, out , out _2);
-		int num3 = _2 - num - num2;
+		SBSectBattleSettlementRuleHelper._0024Amb(m_challengeInfo.MyForce, m_challengeInfo.OtherForce, 1, out var p, out var p2);
+		int num = p2;
+		SBSectBattleSettlementRuleHelper._0024Amb(m_challengeInfo.MyForce, m_challengeInfo.OtherForce, 2, out p, out p2);
+		int num2 = p2 - num;
+		SBSectBattleSettlementRuleHelper._0024Amb(m_challengeInfo.MyForce, m_challengeInfo.OtherForce, 3, out p, out p2);
+		int p3 = p2 - num - num2;
 		m_levelGroups.get_Item(0).RefreshUI(num);
 		m_levelGroups.get_Item(1).RefreshUI(num2);
-		m_levelGroups.get_Item(2).RefreshUI(num3);
+		m_levelGroups.get_Item(2).RefreshUI(p3);
 	}
 
 	private IEnumerator ShowMoralCoroutine()
@@ -134,9 +134,9 @@ public class BattleResultSBSectUIController : BattleResultProcessUIController
 		int num = getTotalMorale - m_battleResult.AddMorale;
 		float oldSliderValue = 1f * (float)num / 3f;
 		m_flagSlider.value = oldSliderValue;
-		m_levelGroups.get_Item(0).m_mainUIState.SetToUIStateExtra((num >= 1) ? "Animation" : "Grey", true);
-		m_levelGroups.get_Item(1).m_mainUIState.SetToUIStateExtra((num >= 2) ? "Animation" : "Grey", true);
-		m_levelGroups.get_Item(2).m_mainUIState.SetToUIStateExtra((num >= 3) ? "Animation" : "Grey", true);
+		m_levelGroups.get_Item(0).m_mainUIState.SetToUIStateExtra((num >= 1) ? "Animation" : "Grey", p2: true);
+		m_levelGroups.get_Item(1).m_mainUIState.SetToUIStateExtra((num >= 2) ? "Animation" : "Grey", p2: true);
+		m_levelGroups.get_Item(2).m_mainUIState.SetToUIStateExtra((num >= 3) ? "Animation" : "Grey", p2: true);
 		if (getTotalMorale == num)
 		{
 			CanClick = true;
@@ -148,9 +148,9 @@ public class BattleResultSBSectUIController : BattleResultProcessUIController
 			m_flagSlider.value = oldSliderValue;
 			yield return m_waitForSeconds;
 			oldSliderValue += 0.05f;
-			m_levelGroups.get_Item(0).m_mainUIState.SetToUIStateExtra(((double)oldSliderValue >= 0.33) ? "Animation" : "Grey", false, false);
-			m_levelGroups.get_Item(1).m_mainUIState.SetToUIStateExtra(((double)oldSliderValue >= 0.66) ? "Animation" : "Grey", false, false);
-			m_levelGroups.get_Item(2).m_mainUIState.SetToUIStateExtra(((double)oldSliderValue >= 0.99) ? "Animation" : "Grey", false, false);
+			m_levelGroups.get_Item(0).m_mainUIState.SetToUIStateExtra(((double)oldSliderValue >= 0.33) ? "Animation" : "Grey", p2: false, p3: false);
+			m_levelGroups.get_Item(1).m_mainUIState.SetToUIStateExtra(((double)oldSliderValue >= 0.66) ? "Animation" : "Grey", p2: false, p3: false);
+			m_levelGroups.get_Item(2).m_mainUIState.SetToUIStateExtra(((double)oldSliderValue >= 0.99) ? "Animation" : "Grey", p2: false, p3: false);
 		}
 		m_flagSlider.value = finalSliderValue;
 		CanClick = true;
@@ -168,24 +168,24 @@ public class BattleResultSBSectUIController : BattleResultProcessUIController
 		m_destoryOrganReputationText.text = m_reputations.get_Item(2).ToString();
 		m_totalReputationText.text = m_battleResult.AddReputation.ToString();
 		m_realGetTotalReputationText.text = m_battleResult.GetReputation.ToString();
-		int num = GameStaticVar.gamePlayer._0024WDe();
-		int num2 = GameStaticVar.gamePlayer._0024xDe() - m_battleResult.GetReputation;
+		int num = GameStaticVar.gamePlayer._0024ffe();
+		int num2 = GameStaticVar.gamePlayer._0024Ffe() - m_battleResult.GetReputation;
 		int num3 = m_challengeInfo.GetTotalReputation - m_battleResult.GetReputation;
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_SBSectChallengeCanGetMaxReputation);
 		Debug.Log($"UpdateReputationUI weekLimit:{num} challengeLimit :{configDataConfigableConstInt} AddReputation:{m_battleResult.AddReputation} ");
 		if (m_battleResult.AddReputation + num2 > num)
 		{
 			m_getMaxLimitReputationText.text = StringTableId.StringTableId_SBSectReputationReachWeekLimit.GetString();
-			m_getMaxLimitReputationText.SetActiveSafely(_1: true);
+			m_getMaxLimitReputationText.SetActiveSafely(p2: true);
 		}
 		else if (m_battleResult.AddReputation + num3 > configDataConfigableConstInt)
 		{
 			m_getMaxLimitReputationText.text = StringTableId.StringTableId_SBSectReputationReachChallengeLimit.GetString();
-			m_getMaxLimitReputationText.SetActiveSafely(_1: true);
+			m_getMaxLimitReputationText.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_getMaxLimitReputationText.SetActiveSafely(_1: false);
+			m_getMaxLimitReputationText.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -194,7 +194,7 @@ public class BattleResultSBSectUIController : BattleResultProcessUIController
 		if (CanClick)
 		{
 			CanClick = false;
-			m_mainUiState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_mainUiState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 			{
 				End();
 			});

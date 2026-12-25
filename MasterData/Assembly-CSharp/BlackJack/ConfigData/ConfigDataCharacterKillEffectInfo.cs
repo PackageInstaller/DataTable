@@ -290,7 +290,7 @@ public sealed class ConfigDataCharacterKillEffectInfo : IMessage<ConfigDataChara
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnLockDesTextStrKey
@@ -305,7 +305,7 @@ public sealed class ConfigDataCharacterKillEffectInfo : IMessage<ConfigDataChara
 		}
 	}
 
-	public string UnLockDesText => ConfigDataUtils._0024MGb(UnLockDesTextStrKey);
+	public string UnLockDesText => ConfigDataUtils._0024Shb(UnLockDesTextStrKey);
 
 	[DebuggerNonUserCode]
 	public string VerticalLabelStrKey
@@ -320,16 +320,16 @@ public sealed class ConfigDataCharacterKillEffectInfo : IMessage<ConfigDataChara
 		}
 	}
 
-	public string VerticalLabel => ConfigDataUtils._0024MGb(VerticalLabelStrKey);
+	public string VerticalLabel => ConfigDataUtils._0024Shb(VerticalLabelStrKey);
 
-	public static bool KillEffectIdGetByUnlockItemId(int _1, out int _1)
+	public static bool KillEffectIdGetByUnlockItemId(int p1, out int p2)
 	{
-		if (!s_unlockItemId2EffectIdDict.ContainsKey(_1))
+		if (!s_unlockItemId2EffectIdDict.ContainsKey(p1))
 		{
-			_1 = 0;
+			p2 = 0;
 			return false;
 		}
-		_1 = s_unlockItemId2EffectIdDict.get_Item(_1);
+		p2 = s_unlockItemId2EffectIdDict.get_Item(p1);
 		return true;
 	}
 
@@ -339,28 +339,28 @@ public sealed class ConfigDataCharacterKillEffectInfo : IMessage<ConfigDataChara
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterKillEffectInfo(ConfigDataCharacterKillEffectInfo _1)
+	public ConfigDataCharacterKillEffectInfo(ConfigDataCharacterKillEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		KillEffectType_ = _1.KillEffectType_;
-		UnlockItemId_ = _1.UnlockItemId_;
-		MaxSlotCount_ = _1.MaxSlotCount_;
-		DecomposeDropId_ = _1.DecomposeDropId_;
-		DecomposeMailId_ = _1.DecomposeMailId_;
-		SellInGiftInfos_ = _1.SellInGiftInfos_.Clone();
-		OwnerCharIdList_ = _1.OwnerCharIdList_.Clone();
-		Icon_ = _1.Icon_;
-		EfxConfigId_ = _1.EfxConfigId_;
-		WaitTimeBeforeSceneDeadEffect_ = _1.WaitTimeBeforeSceneDeadEffect_;
-		WaitTimeBeforeSceneDeadActorRemove_ = _1.WaitTimeBeforeSceneDeadActorRemove_;
-		KillEffectDurationTime_ = _1.KillEffectDurationTime_;
-		ShowTimeinePath_ = _1.ShowTimeinePath_;
-		IsChampion_ = _1.IsChampion_;
-		NameStrKey_ = _1.NameStrKey_;
-		UnLockDesTextStrKey_ = _1.UnLockDesTextStrKey_;
-		VerticalLabelStrKey_ = _1.VerticalLabelStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		KillEffectType_ = p1.KillEffectType_;
+		UnlockItemId_ = p1.UnlockItemId_;
+		MaxSlotCount_ = p1.MaxSlotCount_;
+		DecomposeDropId_ = p1.DecomposeDropId_;
+		DecomposeMailId_ = p1.DecomposeMailId_;
+		SellInGiftInfos_ = p1.SellInGiftInfos_.Clone();
+		OwnerCharIdList_ = p1.OwnerCharIdList_.Clone();
+		Icon_ = p1.Icon_;
+		EfxConfigId_ = p1.EfxConfigId_;
+		WaitTimeBeforeSceneDeadEffect_ = p1.WaitTimeBeforeSceneDeadEffect_;
+		WaitTimeBeforeSceneDeadActorRemove_ = p1.WaitTimeBeforeSceneDeadActorRemove_;
+		KillEffectDurationTime_ = p1.KillEffectDurationTime_;
+		ShowTimeinePath_ = p1.ShowTimeinePath_;
+		IsChampion_ = p1.IsChampion_;
+		NameStrKey_ = p1.NameStrKey_;
+		UnLockDesTextStrKey_ = p1.UnLockDesTextStrKey_;
+		VerticalLabelStrKey_ = p1.VerticalLabelStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -370,95 +370,95 @@ public sealed class ConfigDataCharacterKillEffectInfo : IMessage<ConfigDataChara
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterKillEffectInfo);
+		return Equals(p1 as ConfigDataCharacterKillEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterKillEffectInfo _1)
+	public bool Equals(ConfigDataCharacterKillEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (KillEffectType != _1.KillEffectType)
+		if (KillEffectType != p1.KillEffectType)
 		{
 			return false;
 		}
-		if (UnlockItemId != _1.UnlockItemId)
+		if (UnlockItemId != p1.UnlockItemId)
 		{
 			return false;
 		}
-		if (MaxSlotCount != _1.MaxSlotCount)
+		if (MaxSlotCount != p1.MaxSlotCount)
 		{
 			return false;
 		}
-		if (DecomposeDropId != _1.DecomposeDropId)
+		if (DecomposeDropId != p1.DecomposeDropId)
 		{
 			return false;
 		}
-		if (DecomposeMailId != _1.DecomposeMailId)
+		if (DecomposeMailId != p1.DecomposeMailId)
 		{
 			return false;
 		}
-		if (!SellInGiftInfos_.Equals(_1.SellInGiftInfos_))
+		if (!SellInGiftInfos_.Equals(p1.SellInGiftInfos_))
 		{
 			return false;
 		}
-		if (!OwnerCharIdList_.Equals(_1.OwnerCharIdList_))
+		if (!OwnerCharIdList_.Equals(p1.OwnerCharIdList_))
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (EfxConfigId != _1.EfxConfigId)
+		if (EfxConfigId != p1.EfxConfigId)
 		{
 			return false;
 		}
-		if (WaitTimeBeforeSceneDeadEffect != _1.WaitTimeBeforeSceneDeadEffect)
+		if (WaitTimeBeforeSceneDeadEffect != p1.WaitTimeBeforeSceneDeadEffect)
 		{
 			return false;
 		}
-		if (WaitTimeBeforeSceneDeadActorRemove != _1.WaitTimeBeforeSceneDeadActorRemove)
+		if (WaitTimeBeforeSceneDeadActorRemove != p1.WaitTimeBeforeSceneDeadActorRemove)
 		{
 			return false;
 		}
-		if (KillEffectDurationTime != _1.KillEffectDurationTime)
+		if (KillEffectDurationTime != p1.KillEffectDurationTime)
 		{
 			return false;
 		}
-		if (ShowTimeinePath != _1.ShowTimeinePath)
+		if (ShowTimeinePath != p1.ShowTimeinePath)
 		{
 			return false;
 		}
-		if (IsChampion != _1.IsChampion)
+		if (IsChampion != p1.IsChampion)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (UnLockDesTextStrKey != _1.UnLockDesTextStrKey)
+		if (UnLockDesTextStrKey != p1.UnLockDesTextStrKey)
 		{
 			return false;
 		}
-		if (VerticalLabelStrKey != _1.VerticalLabelStrKey)
+		if (VerticalLabelStrKey != p1.VerticalLabelStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -545,93 +545,93 @@ public sealed class ConfigDataCharacterKillEffectInfo : IMessage<ConfigDataChara
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (KillEffectType != KillEffectType.KillEffectType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)KillEffectType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)KillEffectType);
 		}
 		if (UnlockItemId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(UnlockItemId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(UnlockItemId);
 		}
 		if (MaxSlotCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(MaxSlotCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(MaxSlotCount);
 		}
 		if (DecomposeDropId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DecomposeDropId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DecomposeDropId);
 		}
 		if (DecomposeMailId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(DecomposeMailId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(DecomposeMailId);
 		}
-		SellInGiftInfos_.WriteTo(_1, _repeated_SellInGiftInfos_codec);
-		OwnerCharIdList_.WriteTo(_1, _repeated_OwnerCharIdList_codec);
+		SellInGiftInfos_.WriteTo(p1, _repeated_SellInGiftInfos_codec);
+		OwnerCharIdList_.WriteTo(p1, _repeated_OwnerCharIdList_codec);
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(82);
+			p1.WriteString(Icon);
 		}
 		if (EfxConfigId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(EfxConfigId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(EfxConfigId);
 		}
 		if (WaitTimeBeforeSceneDeadEffect != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(WaitTimeBeforeSceneDeadEffect);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(WaitTimeBeforeSceneDeadEffect);
 		}
 		if (WaitTimeBeforeSceneDeadActorRemove != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(WaitTimeBeforeSceneDeadActorRemove);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(WaitTimeBeforeSceneDeadActorRemove);
 		}
 		if (KillEffectDurationTime != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(KillEffectDurationTime);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(KillEffectDurationTime);
 		}
 		if (ShowTimeinePath.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(ShowTimeinePath);
+			p1.WriteRawTag(122);
+			p1.WriteString(ShowTimeinePath);
 		}
 		if (IsChampion != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(IsChampion);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(IsChampion);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (UnLockDesTextStrKey.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(UnLockDesTextStrKey);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(UnLockDesTextStrKey);
 		}
 		if (VerticalLabelStrKey.Length != 0)
 		{
-			_1.WriteRawTag(154, 1);
-			_1.WriteString(VerticalLabelStrKey);
+			p1.WriteRawTag(154, 1);
+			p1.WriteString(VerticalLabelStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -713,40 +713,40 @@ public sealed class ConfigDataCharacterKillEffectInfo : IMessage<ConfigDataChara
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterKillEffectInfo _1)
+	public void MergeFrom(ConfigDataCharacterKillEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.KillEffectType != KillEffectType.KillEffectType_Unknow)
+		if (p1.KillEffectType != KillEffectType.KillEffectType_Unknow)
 		{
-			KillEffectType = _1.KillEffectType;
+			KillEffectType = p1.KillEffectType;
 		}
-		if (_1.UnlockItemId != 0)
+		if (p1.UnlockItemId != 0)
 		{
-			UnlockItemId = _1.UnlockItemId;
+			UnlockItemId = p1.UnlockItemId;
 		}
-		if (_1.MaxSlotCount != 0)
+		if (p1.MaxSlotCount != 0)
 		{
-			MaxSlotCount = _1.MaxSlotCount;
+			MaxSlotCount = p1.MaxSlotCount;
 		}
-		if (_1.DecomposeDropId != 0)
+		if (p1.DecomposeDropId != 0)
 		{
-			DecomposeDropId = _1.DecomposeDropId;
+			DecomposeDropId = p1.DecomposeDropId;
 		}
-		if (_1.DecomposeMailId != 0)
+		if (p1.DecomposeMailId != 0)
 		{
-			DecomposeMailId = _1.DecomposeMailId;
+			DecomposeMailId = p1.DecomposeMailId;
 		}
 		if (SellInGiftInfos_ == CommonFields.DefaultGiftInfos)
 		{
 			SellInGiftInfos_ = CommonFields.TempGiftInfos;
-			SellInGiftInfos_.Add(_1.SellInGiftInfos_);
+			SellInGiftInfos_.Add(p1.SellInGiftInfos_);
 			if (SellInGiftInfos_.Count != 0)
 			{
 				CommonFields.TempGiftInfos = new RepeatedField<GiftInfo>();
@@ -758,12 +758,12 @@ public sealed class ConfigDataCharacterKillEffectInfo : IMessage<ConfigDataChara
 		}
 		else
 		{
-			SellInGiftInfos_.Add(_1.SellInGiftInfos_);
+			SellInGiftInfos_.Add(p1.SellInGiftInfos_);
 		}
 		if (OwnerCharIdList_ == CommonFields.DefaultInts)
 		{
 			OwnerCharIdList_ = CommonFields.TempInts;
-			OwnerCharIdList_.Add(_1.OwnerCharIdList_);
+			OwnerCharIdList_.Add(p1.OwnerCharIdList_);
 			if (OwnerCharIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -775,85 +775,85 @@ public sealed class ConfigDataCharacterKillEffectInfo : IMessage<ConfigDataChara
 		}
 		else
 		{
-			OwnerCharIdList_.Add(_1.OwnerCharIdList_);
+			OwnerCharIdList_.Add(p1.OwnerCharIdList_);
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.EfxConfigId != 0)
+		if (p1.EfxConfigId != 0)
 		{
-			EfxConfigId = _1.EfxConfigId;
+			EfxConfigId = p1.EfxConfigId;
 		}
-		if (_1.WaitTimeBeforeSceneDeadEffect != 0)
+		if (p1.WaitTimeBeforeSceneDeadEffect != 0)
 		{
-			WaitTimeBeforeSceneDeadEffect = _1.WaitTimeBeforeSceneDeadEffect;
+			WaitTimeBeforeSceneDeadEffect = p1.WaitTimeBeforeSceneDeadEffect;
 		}
-		if (_1.WaitTimeBeforeSceneDeadActorRemove != 0)
+		if (p1.WaitTimeBeforeSceneDeadActorRemove != 0)
 		{
-			WaitTimeBeforeSceneDeadActorRemove = _1.WaitTimeBeforeSceneDeadActorRemove;
+			WaitTimeBeforeSceneDeadActorRemove = p1.WaitTimeBeforeSceneDeadActorRemove;
 		}
-		if (_1.KillEffectDurationTime != 0)
+		if (p1.KillEffectDurationTime != 0)
 		{
-			KillEffectDurationTime = _1.KillEffectDurationTime;
+			KillEffectDurationTime = p1.KillEffectDurationTime;
 		}
-		if (_1.ShowTimeinePath.Length != 0)
+		if (p1.ShowTimeinePath.Length != 0)
 		{
-			ShowTimeinePath = _1.ShowTimeinePath;
+			ShowTimeinePath = p1.ShowTimeinePath;
 		}
-		if (_1.IsChampion != 0)
+		if (p1.IsChampion != 0)
 		{
-			IsChampion = _1.IsChampion;
+			IsChampion = p1.IsChampion;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.UnLockDesTextStrKey.Length != 0)
+		if (p1.UnLockDesTextStrKey.Length != 0)
 		{
-			UnLockDesTextStrKey = _1.UnLockDesTextStrKey;
+			UnLockDesTextStrKey = p1.UnLockDesTextStrKey;
 		}
-		if (_1.VerticalLabelStrKey.Length != 0)
+		if (p1.VerticalLabelStrKey.Length != 0)
 		{
-			VerticalLabelStrKey = _1.VerticalLabelStrKey;
+			VerticalLabelStrKey = p1.VerticalLabelStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				KillEffectType_ = (KillEffectType)_1.ReadEnum();
+				KillEffectType_ = (KillEffectType)p1.ReadEnum();
 				break;
 			case 32u:
-				UnlockItemId = _1.ReadInt32();
+				UnlockItemId = p1.ReadInt32();
 				break;
 			case 40u:
-				MaxSlotCount = _1.ReadInt32();
+				MaxSlotCount = p1.ReadInt32();
 				break;
 			case 48u:
-				DecomposeDropId = _1.ReadInt32();
+				DecomposeDropId = p1.ReadInt32();
 				break;
 			case 56u:
-				DecomposeMailId = _1.ReadInt32();
+				DecomposeMailId = p1.ReadInt32();
 				break;
 			case 66u:
 				if (SellInGiftInfos_ == CommonFields.DefaultGiftInfos)
 				{
 					SellInGiftInfos_ = CommonFields.TempGiftInfos;
-					SellInGiftInfos_.AddEntriesFrom(_1, _repeated_SellInGiftInfos_codec);
+					SellInGiftInfos_.AddEntriesFrom(p1, _repeated_SellInGiftInfos_codec);
 					if (SellInGiftInfos_.Count != 0)
 					{
 						CommonFields.TempGiftInfos = new RepeatedField<GiftInfo>();
@@ -865,7 +865,7 @@ public sealed class ConfigDataCharacterKillEffectInfo : IMessage<ConfigDataChara
 				}
 				else
 				{
-					SellInGiftInfos_.AddEntriesFrom(_1, _repeated_SellInGiftInfos_codec);
+					SellInGiftInfos_.AddEntriesFrom(p1, _repeated_SellInGiftInfos_codec);
 				}
 				break;
 			case 72u:
@@ -873,7 +873,7 @@ public sealed class ConfigDataCharacterKillEffectInfo : IMessage<ConfigDataChara
 				if (OwnerCharIdList_ == CommonFields.DefaultInts)
 				{
 					OwnerCharIdList_ = CommonFields.TempInts;
-					OwnerCharIdList_.AddEntriesFrom(_1, _repeated_OwnerCharIdList_codec);
+					OwnerCharIdList_.AddEntriesFrom(p1, _repeated_OwnerCharIdList_codec);
 					if (OwnerCharIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -885,38 +885,38 @@ public sealed class ConfigDataCharacterKillEffectInfo : IMessage<ConfigDataChara
 				}
 				else
 				{
-					OwnerCharIdList_.AddEntriesFrom(_1, _repeated_OwnerCharIdList_codec);
+					OwnerCharIdList_.AddEntriesFrom(p1, _repeated_OwnerCharIdList_codec);
 				}
 				break;
 			case 82u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 88u:
-				EfxConfigId = _1.ReadInt32();
+				EfxConfigId = p1.ReadInt32();
 				break;
 			case 96u:
-				WaitTimeBeforeSceneDeadEffect = _1.ReadInt32();
+				WaitTimeBeforeSceneDeadEffect = p1.ReadInt32();
 				break;
 			case 104u:
-				WaitTimeBeforeSceneDeadActorRemove = _1.ReadInt32();
+				WaitTimeBeforeSceneDeadActorRemove = p1.ReadInt32();
 				break;
 			case 112u:
-				KillEffectDurationTime = _1.ReadInt32();
+				KillEffectDurationTime = p1.ReadInt32();
 				break;
 			case 122u:
-				ShowTimeinePath = string.Intern(_1.ReadString());
+				ShowTimeinePath = string.Intern(p1.ReadString());
 				break;
 			case 128u:
-				IsChampion = _1.ReadInt32();
+				IsChampion = p1.ReadInt32();
 				break;
 			case 138u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 146u:
-				UnLockDesTextStrKey = string.Intern(_1.ReadString());
+				UnLockDesTextStrKey = string.Intern(p1.ReadString());
 				break;
 			case 154u:
-				VerticalLabelStrKey = string.Intern(_1.ReadString());
+				VerticalLabelStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

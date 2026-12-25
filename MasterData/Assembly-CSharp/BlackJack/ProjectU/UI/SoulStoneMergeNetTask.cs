@@ -13,11 +13,11 @@ public sealed class SoulStoneMergeNetTask : NetWorkTaskBase
 
 	private bool m_usecommon;
 
-	public SoulStoneMergeNetTask(long _1, long _1, bool _1)
+	public SoulStoneMergeNetTask(long p1, long p2, bool p3)
 	{
-		m_instanceId = _1;
-		m_matId = _1;
-		m_usecommon = _1;
+		m_instanceId = p1;
+		m_matId = p2;
+		m_usecommon = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,10 +32,10 @@ public sealed class SoulStoneMergeNetTask : NetWorkTaskBase
 		_ = GameManager.Instance.PlayerContext is ProjectUPlayerContext;
 	}
 
-	private void OnSoulStoneMerge(int _1, long _1, long _1, bool _1)
+	private void OnSoulStoneMerge(int p1, long p2, long p3, bool p4)
 	{
-		Result = _1;
-		m_instanceId = _1;
+		Result = p1;
+		m_instanceId = p2;
 		Stop();
 	}
 

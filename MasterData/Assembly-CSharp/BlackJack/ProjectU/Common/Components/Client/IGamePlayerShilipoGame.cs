@@ -5,5 +5,5 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerShilipoGame : IGamePlayerShilipoGameBase
 {
-	void _0024rAD(Dictionary<int, int> _1);
+	void _0024tBD(Dictionary<int, int> p1);
 }

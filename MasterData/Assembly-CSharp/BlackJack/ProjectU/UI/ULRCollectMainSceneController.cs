@@ -37,13 +37,13 @@ public class ULRCollectMainSceneController : UIControllerBase
 
 	public Camera CampCamera { get; private set; }
 
-	public void Init(UnitySceneLayer _1, ULRBoxInfo _1)
+	public void Init(UnitySceneLayer p1, ULRBoxInfo p2)
 	{
-		m_sceneLayer = _1;
-		m_boxInfo = _1;
-		if (_1 != null)
+		m_sceneLayer = p1;
+		m_boxInfo = p2;
+		if (p1 != null)
 		{
-			foreach (GameObject unitySceneRootObj in _1.UnitySceneRootObjs)
+			foreach (GameObject unitySceneRootObj in p1.UnitySceneRootObjs)
 			{
 				if (unitySceneRootObj.name.Equals("CampMapCinemachineCamera"))
 				{
@@ -74,7 +74,7 @@ public class ULRCollectMainSceneController : UIControllerBase
 			mCameraCtrl = new CampCamera(mCameraCtrlObj);
 			mCameraCtrl.Init();
 		}
-		if (m_boxInfo == null || m_boxInfo._0024uMb() == null)
+		if (m_boxInfo == null || m_boxInfo._0024aNb() == null)
 		{
 			Debug.LogError("in ULRCollectMainSceneController, get conf error !! " + ((m_boxInfo == null) ? "boxInfo is null" : " other info is nul"));
 		}
@@ -92,36 +92,36 @@ public class ULRCollectMainSceneController : UIControllerBase
 		}
 	}
 
-	public void SetSlotVirtualCameraEnable(bool _1, ULRBoxPosIndex _1, int _1 = 0)
+	public void SetSlotVirtualCameraEnable(bool p1, ULRBoxPosIndex p2, int p3 = 0)
 	{
-		ULRCollectActorBase slotActor = GetSlotActor(_1, _1);
+		ULRCollectActorBase slotActor = GetSlotActor(p2, p3);
 		if ((bool)slotActor)
 		{
-			slotActor.EnableVirtualCamera(_1);
+			slotActor.EnableVirtualCamera(p1);
 		}
 	}
 
-	public void ProcessLock4TouchMove(bool _1)
+	public void ProcessLock4TouchMove(bool p1)
 	{
-		mCameraCtrl.ProcessLock4TouchMove(TouchLockType.CutScene, _1);
+		mCameraCtrl.ProcessLock4TouchMove(TouchLockType.CutScene, p1);
 	}
 
-	public ULRCollectSlotSetting GetSlotSetting(ULRBoxPosIndex _1, string _1)
+	public ULRCollectSlotSetting GetSlotSetting(ULRBoxPosIndex p1, string p2)
 	{
-		if (_1 == ULRBoxPosIndex.ULRBoxPosIndex_HeroCard)
+		if (p1 == ULRBoxPosIndex.ULRBoxPosIndex_HeroCard)
 		{
-			return m_slotList.Find((ULRCollectSlotSetting uLRCollectSlotSetting) => uLRCollectSlotSetting.m_type == _1 && _1 == uLRCollectSlotSetting.name);
+			return m_slotList.Find((ULRCollectSlotSetting uLRCollectSlotSetting) => uLRCollectSlotSetting.m_type == p1 && p2 == uLRCollectSlotSetting.name);
 		}
-		return m_slotList.Find((ULRCollectSlotSetting uLRCollectSlotSetting) => uLRCollectSlotSetting.m_type == _1);
+		return m_slotList.Find((ULRCollectSlotSetting uLRCollectSlotSetting) => uLRCollectSlotSetting.m_type == p1);
 	}
 
-	public ULRCollectActorBase GetSlotActor(ULRBoxPosIndex _1, int _1 = 0)
+	public ULRCollectActorBase GetSlotActor(ULRBoxPosIndex p1, int p2 = 0)
 	{
-		if (_1 == ULRBoxPosIndex.ULRBoxPosIndex_HeroCard)
+		if (p1 == ULRBoxPosIndex.ULRBoxPosIndex_HeroCard)
 		{
-			return m_refineActors.Find((ULRCollectActorBase uLRCollectActorBase) => uLRCollectActorBase.m_slotSetting.m_type == _1 && uLRCollectActorBase.m_slotSetting.P1 == _1);
+			return m_refineActors.Find((ULRCollectActorBase uLRCollectActorBase) => uLRCollectActorBase.m_slotSetting.m_type == p1 && uLRCollectActorBase.m_slotSetting.P1 == p2);
 		}
-		return m_refineActors.Find((ULRCollectActorBase uLRCollectActorBase) => uLRCollectActorBase.m_slotSetting.m_type == _1);
+		return m_refineActors.Find((ULRCollectActorBase uLRCollectActorBase) => uLRCollectActorBase.m_slotSetting.m_type == p1);
 	}
 
 	private void OnInit()
@@ -160,10 +160,10 @@ public class ULRCollectMainSceneController : UIControllerBase
 		for (int j = 0; j < list.Count; j++)
 		{
 			ULRCollectSlotSetting slotSetting2 = GetSlotSetting(list.get_Item(j), string.Empty);
-			string assetByType = ULRCollectUtils.GetAssetByType(list.get_Item(j), m_boxInfo._0024uMb());
+			string assetByType = ULRCollectUtils.GetAssetByType(list.get_Item(j), m_boxInfo._0024aNb());
 			if (!(slotSetting2 == null) && !string.IsNullOrEmpty(assetByType))
 			{
-				ULRCollectActorBase uLRCollectActorBase = ULRCollectActorBase.CreateActor(slotSetting2, assetByType, m_boxInfo._0024uMb(), m_boxInfo.BoxConf);
+				ULRCollectActorBase uLRCollectActorBase = ULRCollectActorBase.CreateActor(slotSetting2, assetByType, m_boxInfo._0024aNb(), m_boxInfo.BoxConf);
 				if (uLRCollectActorBase != null)
 				{
 					m_refineActors.Add(uLRCollectActorBase);
@@ -181,19 +181,19 @@ public class ULRCollectMainSceneController : UIControllerBase
 		m_refineActors.Clear();
 	}
 
-	public void SetAllActorVis(bool _1)
+	public void SetAllActorVis(bool p1)
 	{
 		foreach (ULRCollectActorBase refineActor in m_refineActors)
 		{
-			refineActor.SetActiveSafely(_1);
+			refineActor.SetActiveSafely(p1);
 		}
 	}
 
-	public ULRCollectActorBase GetActor(ULRBoxPosIndex _1)
+	public ULRCollectActorBase GetActor(ULRBoxPosIndex p1)
 	{
 		foreach (ULRCollectActorBase refineActor in m_refineActors)
 		{
-			if (refineActor.m_slotSetting.m_type == _1)
+			if (refineActor.m_slotSetting.m_type == p1)
 			{
 				return refineActor;
 			}

@@ -9,10 +9,10 @@ public class DivineWeaponAchievementNetTask : NetWorkTaskBase
 
 	private int m_achievementId;
 
-	public DivineWeaponAchievementNetTask(int _1, int _1)
+	public DivineWeaponAchievementNetTask(int p1, int p2)
 	{
-		m_charId = _1;
-		m_achievementId = _1;
+		m_charId = p1;
+		m_achievementId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -30,11 +30,11 @@ public class DivineWeaponAchievementNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnDivineWeaponEnhance(int _1, int _1, int _1)
+	protected void OnDivineWeaponEnhance(int p1, int p2, int p3)
 	{
-		Result = _1;
-		m_charId = _1;
-		m_achievementId = _1;
+		Result = p1;
+		m_charId = p2;
+		m_achievementId = p3;
 		OnTransactionComplete();
 	}
 

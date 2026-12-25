@@ -89,24 +89,24 @@ public sealed class ConfigDataFaBaoLimitOpenInfo : IMessage<ConfigDataFaBaoLimit
 		}
 	}
 
-	public void RegistLimitMode(ConfigDataFaBaoLimitModeInfo _1)
+	public void RegistLimitMode(ConfigDataFaBaoLimitModeInfo p1)
 	{
-		m_limitModes.Add(_1);
+		m_limitModes.Add(p1);
 	}
 
-	public static ConfigDataFaBaoLimitOpenInfo GetOpenLimitOfPlayerLevel(int _1)
+	public static ConfigDataFaBaoLimitOpenInfo GetOpenLimitOfPlayerLevel(int p1)
 	{
 		ConfigDataFaBaoLimitOpenInfo value = null;
-		if (!s_openLevels.TryGetValue(_1, out value))
+		if (!s_openLevels.TryGetValue(p1, out value))
 		{
 			return null;
 		}
 		return value;
 	}
 
-	public static void RegistLimitOpenInfo(ConfigDataFaBaoLimitOpenInfo _1)
+	public static void RegistLimitOpenInfo(ConfigDataFaBaoLimitOpenInfo p1)
 	{
-		s_openLevels.set_Item(_1.PlayerLevel, _1);
+		s_openLevels.set_Item(p1.PlayerLevel, p1);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,14 +115,14 @@ public sealed class ConfigDataFaBaoLimitOpenInfo : IMessage<ConfigDataFaBaoLimit
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFaBaoLimitOpenInfo(ConfigDataFaBaoLimitOpenInfo _1)
+	public ConfigDataFaBaoLimitOpenInfo(ConfigDataFaBaoLimitOpenInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PlayerLevel_ = _1.PlayerLevel_;
-		LimitModeIds_ = _1.LimitModeIds_.Clone();
-		OpenHours_ = _1.OpenHours_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PlayerLevel_ = p1.PlayerLevel_;
+		LimitModeIds_ = p1.LimitModeIds_.Clone();
+		OpenHours_ = p1.OpenHours_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -132,39 +132,39 @@ public sealed class ConfigDataFaBaoLimitOpenInfo : IMessage<ConfigDataFaBaoLimit
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFaBaoLimitOpenInfo);
+		return Equals(p1 as ConfigDataFaBaoLimitOpenInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFaBaoLimitOpenInfo _1)
+	public bool Equals(ConfigDataFaBaoLimitOpenInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PlayerLevel != _1.PlayerLevel)
+		if (PlayerLevel != p1.PlayerLevel)
 		{
 			return false;
 		}
-		if (!LimitModeIds_.Equals(_1.LimitModeIds_))
+		if (!LimitModeIds_.Equals(p1.LimitModeIds_))
 		{
 			return false;
 		}
-		if (OpenHours != _1.OpenHours)
+		if (OpenHours != p1.OpenHours)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -198,27 +198,27 @@ public sealed class ConfigDataFaBaoLimitOpenInfo : IMessage<ConfigDataFaBaoLimit
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PlayerLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PlayerLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PlayerLevel);
 		}
-		LimitModeIds_.WriteTo(_1, _repeated_LimitModeIds_codec);
+		LimitModeIds_.WriteTo(p1, _repeated_LimitModeIds_codec);
 		if (OpenHours != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(OpenHours);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(OpenHours);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -247,24 +247,24 @@ public sealed class ConfigDataFaBaoLimitOpenInfo : IMessage<ConfigDataFaBaoLimit
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFaBaoLimitOpenInfo _1)
+	public void MergeFrom(ConfigDataFaBaoLimitOpenInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.PlayerLevel != 0)
+		if (p1.PlayerLevel != 0)
 		{
-			PlayerLevel = _1.PlayerLevel;
+			PlayerLevel = p1.PlayerLevel;
 		}
 		if (LimitModeIds_ == CommonFields.DefaultInts)
 		{
 			LimitModeIds_ = CommonFields.TempInts;
-			LimitModeIds_.Add(_1.LimitModeIds_);
+			LimitModeIds_.Add(p1.LimitModeIds_);
 			if (LimitModeIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -276,38 +276,38 @@ public sealed class ConfigDataFaBaoLimitOpenInfo : IMessage<ConfigDataFaBaoLimit
 		}
 		else
 		{
-			LimitModeIds_.Add(_1.LimitModeIds_);
+			LimitModeIds_.Add(p1.LimitModeIds_);
 		}
-		if (_1.OpenHours != 0)
+		if (p1.OpenHours != 0)
 		{
-			OpenHours = _1.OpenHours;
+			OpenHours = p1.OpenHours;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				PlayerLevel = _1.ReadInt32();
+				PlayerLevel = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (LimitModeIds_ == CommonFields.DefaultInts)
 				{
 					LimitModeIds_ = CommonFields.TempInts;
-					LimitModeIds_.AddEntriesFrom(_1, _repeated_LimitModeIds_codec);
+					LimitModeIds_.AddEntriesFrom(p1, _repeated_LimitModeIds_codec);
 					if (LimitModeIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -319,11 +319,11 @@ public sealed class ConfigDataFaBaoLimitOpenInfo : IMessage<ConfigDataFaBaoLimit
 				}
 				else
 				{
-					LimitModeIds_.AddEntriesFrom(_1, _repeated_LimitModeIds_codec);
+					LimitModeIds_.AddEntriesFrom(p1, _repeated_LimitModeIds_codec);
 				}
 				break;
 			case 40u:
-				OpenHours = _1.ReadInt32();
+				OpenHours = p1.ReadInt32();
 				break;
 			}
 		}

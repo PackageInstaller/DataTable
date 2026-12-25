@@ -656,6 +656,26 @@ public static class CommonFields
 
 	public static RepeatedField<JiuRuProCharacterGroupType> TempJiuRuProCharacterGroupTypes = new RepeatedField<JiuRuProCharacterGroupType>();
 
+	public static readonly RepeatedField<MajorBattleFieldEventConditionItem> DefaultMajorBattleFieldEventConditionItems = new RepeatedField<MajorBattleFieldEventConditionItem>();
+
+	public static RepeatedField<MajorBattleFieldEventConditionItem> TempMajorBattleFieldEventConditionItems = new RepeatedField<MajorBattleFieldEventConditionItem>();
+
+	public static readonly RepeatedField<MajorBattleFieldEnemyMemberItem> DefaultMajorBattleFieldEnemyMemberItems = new RepeatedField<MajorBattleFieldEnemyMemberItem>();
+
+	public static RepeatedField<MajorBattleFieldEnemyMemberItem> TempMajorBattleFieldEnemyMemberItems = new RepeatedField<MajorBattleFieldEnemyMemberItem>();
+
+	public static readonly RepeatedField<SupplyExtraCostItem> DefaultSupplyExtraCostItems = new RepeatedField<SupplyExtraCostItem>();
+
+	public static RepeatedField<SupplyExtraCostItem> TempSupplyExtraCostItems = new RepeatedField<SupplyExtraCostItem>();
+
+	public static readonly RepeatedField<SupplyTurnCostItem> DefaultSupplyTurnCostItems = new RepeatedField<SupplyTurnCostItem>();
+
+	public static RepeatedField<SupplyTurnCostItem> TempSupplyTurnCostItems = new RepeatedField<SupplyTurnCostItem>();
+
+	public static readonly RepeatedField<MajorBattleFieldPresentationConditionItem> DefaultMajorBattleFieldPresentationConditionItems = new RepeatedField<MajorBattleFieldPresentationConditionItem>();
+
+	public static RepeatedField<MajorBattleFieldPresentationConditionItem> TempMajorBattleFieldPresentationConditionItems = new RepeatedField<MajorBattleFieldPresentationConditionItem>();
+
 	public static readonly RepeatedField<MissionAcceptCondInfo> DefaultMissionAcceptCondInfos = new RepeatedField<MissionAcceptCondInfo>();
 
 	public static RepeatedField<MissionAcceptCondInfo> TempMissionAcceptCondInfos = new RepeatedField<MissionAcceptCondInfo>();

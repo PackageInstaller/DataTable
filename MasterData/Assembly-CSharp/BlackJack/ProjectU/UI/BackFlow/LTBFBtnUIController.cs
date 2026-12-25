@@ -33,20 +33,20 @@ public class LTBFBtnUIController : UIControllerBase
 		m_toggleBtn.AddClickListener(OnToggleBtnClick);
 	}
 
-	public void BindPanelInfo(LTBFPanelBaseUIController _1, ConfigDataBackFlowActivity _1)
+	public void BindPanelInfo(LTBFPanelBaseUIController p1, ConfigDataBackFlowActivity p2)
 	{
-		m_ltbfPanelCtrl = _1;
-		BackFlowInfo = _1;
-		if (_1 != null)
+		m_ltbfPanelCtrl = p1;
+		BackFlowInfo = p2;
+		if (p2 != null)
 		{
-			m_redComp?._0024hpb(0, _1.ID);
-			m_redComp?._0024Fpb();
+			m_redComp?._0024OPb(0, p2.ID);
+			m_redComp?._0024nPb();
 		}
 	}
 
-	public void SetToggleOn(ConfigDataBackFlowActivity _1, bool _1 = false)
+	public void SetToggleOn(ConfigDataBackFlowActivity p1, bool p2 = false)
 	{
-		m_ltbfPanelCtrl.UpdatePanel(_1, _1);
+		m_ltbfPanelCtrl.UpdatePanel(p1, p2);
 		m_btnSelectState.SetToUIStateExtra("Select");
 	}
 

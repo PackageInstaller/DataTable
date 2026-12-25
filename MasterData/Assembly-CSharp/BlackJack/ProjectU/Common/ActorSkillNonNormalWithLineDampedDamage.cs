@@ -8,46 +8,46 @@ namespace BlackJack.ProjectU.Common;
 public class ActorSkillNonNormalWithLineDampedDamage : ActorSkillNonNormalWithLinerChange
 {
 	[CompilerGenerated]
-	private int _0024tO;
+	private int _0024Bp;
 
 	public int P1
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024tO;
+			return _0024Bp;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024tO = value;
+			_0024Bp = value;
 		}
 	}
 
-	public ActorSkillNonNormalWithLineDampedDamage(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillNonNormalWithLineDampedDamage(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 		P1 = m_conf.FuncParams.get_Item(0);
 	}
 
-	public override void _0024CTC(BattleActorBase _1, bool _1, bool _1, bool _1, bool _1, out DamageInfo _1, out HealInfo _1)
+	public override void _0024CUC(BattleActorBase p1, bool p2, bool p3, bool p4, bool p5, out DamageInfo p6, out HealInfo p7)
 	{
-		base._0024CTC(_1, _1, _1, _1, _1, out _1, out _1);
-		if (!_0024pCA())
+		base._0024CUC(p1, p2, p3, p4, p5, out p6, out p7);
+		if (!_0024uCA())
 		{
 			return;
 		}
 		int value = 0;
-		if (m_actorId2Mult.TryGetValue(_1._0024AFC(), out value))
+		if (m_actorId2Mult.TryGetValue(p1._0024wgC(), out value))
 		{
 			int num = value * P1;
 			if (num >= 10000)
 			{
-				_1.m_damage = 0;
+				p6.m_damage = 0;
 			}
 			else
 			{
-				_1.m_damage = (int)(long)(new Fix64(_1.m_damage) * ((Formula.Fix64_10000 - new Fix64(num)) / Formula.Fix64_10000));
+				p6.m_damage = (int)(long)(new Fix64(p6.m_damage) * ((Formula.Fix64_10000 - new Fix64(num)) / Formula.Fix64_10000));
 			}
 		}
 	}

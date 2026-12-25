@@ -33,17 +33,17 @@ public class ReinforceFullScreenAnnounceUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateView(int _1, ConfigDataSkillInfo _1)
+	public void UpdateView(int p1, ConfigDataSkillInfo p2)
 	{
-		UpdateActorView(_1);
-		UpdateReinforceView(_1);
-		BattleUITask.GetUITask().ShowOrHideBattleUI(false, true);
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, PlayEnd);
+		UpdateActorView(p1);
+		UpdateReinforceView(p2);
+		BattleUITask.GetUITask().ShowOrHideBattleUI(p1: false, p2: true);
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, PlayEnd);
 	}
 
-	private void UpdateActorView(int _1)
+	private void UpdateActorView(int p1)
 	{
-		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1);
+		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(p1);
 		if (actor != null)
 		{
 			string eyesImage = actor.CharacterShowInfo.EyesImage;
@@ -51,26 +51,26 @@ public class ReinforceFullScreenAnnounceUICtrl : UIControllerBase
 		}
 	}
 
-	private void UpdateReinforceView(ConfigDataSkillInfo _1)
+	private void UpdateReinforceView(ConfigDataSkillInfo p1)
 	{
-		SkillWrap reinforceSkillById = Singleton<BattleManager>.Instance.GetReinforceSkillById(_1.ID, BattleStaticVar.ActiveTeamControllerId);
+		SkillWrap reinforceSkillById = Singleton<BattleManager>.Instance.GetReinforceSkillById(p1.ID, BattleStaticVar.ActiveTeamControllerId);
 		if (reinforceSkillById != null && reinforceSkillById.ReinforceItem != null)
 		{
 			PlayerTeamBattleFormationInfo.ReInforceItem reinforceItem = reinforceSkillById.ReinforceItem;
 			ConfigDataCharacterShowInfo characterShowInfo = UIUtility.GetCharacterShowInfo(reinforceItem.m_charId, reinforceItem.m_skinId);
 			m_reinforceHeroEyesImg.sprite = AssetUtility.GetSprite(characterShowInfo.EyesImage);
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(reinforceItem.m_charId);
-			m_reinforceHeroBgImg.sprite = AssetUtility.GetSprite(ReinforceHelper._0024Nvb(configDataCharacterInfo.ActorSign, 3, "NoTag/"));
-			m_skillText.SetTextSafely(_1.Name);
+			m_reinforceHeroBgImg.sprite = AssetUtility.GetSprite(ReinforceHelper._0024vVb(configDataCharacterInfo.ActorSign, 3, "NoTag/"));
+			m_skillText.SetTextSafely(p1.Name);
 		}
 	}
 
-	private void PlayEnd(bool _1)
+	private void PlayEnd(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			BattleUITask.GetUITask().ShowOrHideBattleUI(true, false);
-			this.SetActiveSafely(_1: false);
+			BattleUITask.GetUITask().ShowOrHideBattleUI(p1: true);
+			this.SetActiveSafely(p2: false);
 			if (ActionOnPlayEnd != null)
 			{
 				ActionOnPlayEnd();

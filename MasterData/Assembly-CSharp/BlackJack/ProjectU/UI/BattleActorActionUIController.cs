@@ -6,6 +6,7 @@ using BlackJack.ConfigData;
 using BlackJack.ProjectU.Battle;
 using BlackJack.ProjectU.Common;
 using BlackJack.ProjectU.Utility;
+using Google.Protobuf.Collections;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
@@ -42,34 +43,34 @@ public class BattleActorActionUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		ShowOrHideMainPanel(false, true);
+		ShowOrHideMainPanel(p1: false, p2: true);
 		SetButtonClickListener("m_closeButton", OnCloseButtonClick);
 		SetButtonClickListener("m_confirmButton", OnConfirmButtonClick);
 		m_followActorItem = GameObjectUtility.AddControllerToGameObject<BattleActorItemUIController>(m_dragingActionItem);
 	}
 
-	public void UpdateInfo(List<int> _1)
+	public void UpdateInfo(List<int> p1)
 	{
-		ShowOrHideMainPanel(true, false);
-		UpdateActionOrderPanel(_1);
+		ShowOrHideMainPanel(p1: true);
+		UpdateActionOrderPanel(p1);
 	}
 
-	public void ShowOrHideMainPanel(bool _1, bool _1 = false)
+	public void ShowOrHideMainPanel(bool p1, bool p2 = false)
 	{
-		m_commonUIState.SetToUIStateExtra(_1 ? "Show" : "Close", _1, _1: true, delegate
+		m_commonUIState.SetToUIStateExtra(p1 ? "Show" : "Close", p2, p3: true, (bool flag) =>
 		{
-			m_commonUIState.SetActiveSafely(_1);
+			m_commonUIState.SetActiveSafely(p1);
 		});
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
-		ShowOrHideMainPanel(false, false);
+		ShowOrHideMainPanel(p1: false);
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
-		ShowOrHideMainPanel(false, false);
+		ShowOrHideMainPanel(p1: false);
 		if (EventOnConfirmButtonClick == null)
 		{
 			return;
@@ -85,13 +86,13 @@ public class BattleActorActionUIController : UIControllerBase
 		EventOnConfirmButtonClick(actors);
 	}
 
-	private void UpdateActionOrderPanel(List<int> _1)
+	private void UpdateActionOrderPanel(List<int> p1)
 	{
 		m_actionOrderItems.ForEach((BattleActorOrderItemUIController battleActorOrderItemUIController2) =>
 		{
 			battleActorOrderItemUIController2.Hide();
 		});
-		for (int num = 0; num < _1.Count; num++)
+		for (int num = 0; num < p1.Count; num++)
 		{
 			if (m_actionOrderItems.Count <= num)
 			{
@@ -103,7 +104,7 @@ public class BattleActorActionUIController : UIControllerBase
 				battleActorOrderItemUIController.BattleActionOrderUICtrl.EventOnDrop += EventOnActionOrderDrop;
 				m_actionOrderItems.Add(battleActorOrderItemUIController);
 			}
-			m_actionOrderItems.get_Item(num).UpdateView(_1.get_Item(num));
+			m_actionOrderItems.get_Item(num).UpdateView(p1.get_Item(num));
 		}
 		UpdateActionDamageRates();
 	}
@@ -119,60 +120,60 @@ public class BattleActorActionUIController : UIControllerBase
 			m_actionDamageRates = new List<float>();
 		}
 		m_actionDamageRates.Clear();
-		int num = GameStaticVar.gamePlayer._0024IJd(2);
-		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(num);
-		int num2 = configDataSixXuanXuEntryInfo?.BaseAddDamageRate ?? 0;
-		ActorSign actorSign = configDataSixXuanXuEntryInfo?.ActorSign ?? ActorSign.ActorSign_None;
-		int num3 = 0;
+		int p = GameStaticVar.gamePlayer._0024KKd(2);
+		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(p);
+		int num = configDataSixXuanXuEntryInfo?.BaseAddDamageRate ?? 0;
+		RepeatedField<ActorSign> repeatedField = configDataSixXuanXuEntryInfo?.ActorSignList;
+		int num2 = 0;
 		foreach (BattleActorOrderItemUIController actionOrderItem in m_actionOrderItems)
 		{
 			if (actionOrderItem.gameObject.activeSelf)
 			{
 				BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(actionOrderItem.BattleActionOrderUICtrl.ActorId);
-				if (num2 <= 0 || actor == null || actorSign == ActorSign.ActorSign_Unknow || actorSign == ActorSign.ActorSign_None || actor.ActorSign != actorSign)
+				if (num <= 0 || actor == null || repeatedField == null || actor.ActorSign == ActorSign.ActorSign_Unknow || actor.ActorSign == ActorSign.ActorSign_None || !repeatedField.Contains(actor.ActorSign))
 				{
-					num3 = 0;
+					num2 = 0;
 					m_actionDamageRates.Add(1f);
 					actionOrderItem.SetDamageRate(1f);
 				}
 				else
 				{
-					float num4 = 1f + (float)(num3 * num2) / 10000f;
-					m_actionDamageRates.Add(num4);
-					actionOrderItem.SetDamageRate(num4);
-					num3++;
+					float num3 = 1f + (float)(num2 * num) / 10000f;
+					m_actionDamageRates.Add(num3);
+					actionOrderItem.SetDamageRate(num3);
+					num2++;
 				}
 			}
 		}
 	}
 
-	private void EventOnActionOrderBeginDrag(int _1, int _1, PointerEventData _1)
+	private void EventOnActionOrderBeginDrag(int p1, int p2, PointerEventData p3)
 	{
-		CreateDraggingActionOrderItem(_1, _1);
+		CreateDraggingActionOrderItem(p1, p2);
 	}
 
-	private void EventOnActionOrderEndDrag(PointerEventData _1)
+	private void EventOnActionOrderEndDrag(PointerEventData p1)
 	{
 		DestroyDragginActionOrderItem();
 	}
 
-	private void EventOnActionOrderDrag(PointerEventData _1)
+	private void EventOnActionOrderDrag(PointerEventData p1)
 	{
-		MoveDraggingActionOrderItem(_1.position);
+		MoveDraggingActionOrderItem(p1.position);
 	}
 
-	private void EventOnActionOrderDrop(PointerEventData _1)
+	private void EventOnActionOrderDrop(PointerEventData p1)
 	{
-		DropDraggingActionOrderItem(_1.position);
+		DropDraggingActionOrderItem(p1.position);
 	}
 
-	private void CreateDraggingActionOrderItem(int _1, int _1)
+	private void CreateDraggingActionOrderItem(int p1, int p2)
 	{
 		if (!(m_followActorItem == null))
 		{
 			DestroyDragginActionOrderItem();
-			m_followActorItem.UpdateView(_1);
-			m_followActorItem.Initialize(_1);
+			m_followActorItem.UpdateView(p1);
+			m_followActorItem.Initialize(p2);
 		}
 	}
 
@@ -184,12 +185,12 @@ public class BattleActorActionUIController : UIControllerBase
 		}
 	}
 
-	private void MoveDraggingActionOrderItem(Vector2 _1)
+	private void MoveDraggingActionOrderItem(Vector2 p1)
 	{
 		if (!(m_followActorItem == null) && m_followActorItem.IsValid)
 		{
 			Camera componentInParent = GetComponentInParent<Camera>();
-			if (RectTransformUtility.ScreenPointToWorldPointInRectangle(GetComponentInParent<Canvas>().transform as RectTransform, _1, componentInParent, out var worldPoint))
+			if (RectTransformUtility.ScreenPointToWorldPointInRectangle(GetComponentInParent<Canvas>().transform as RectTransform, p1, componentInParent, out var worldPoint))
 			{
 				worldPoint.y += 0.3f;
 				m_followActorItem.transform.position = worldPoint;
@@ -197,7 +198,7 @@ public class BattleActorActionUIController : UIControllerBase
 		}
 	}
 
-	private void DropDraggingActionOrderItem(Vector2 _1)
+	private void DropDraggingActionOrderItem(Vector2 p1)
 	{
 		if (m_followActorItem == null || !m_followActorItem.IsValid)
 		{
@@ -206,7 +207,7 @@ public class BattleActorActionUIController : UIControllerBase
 		Camera componentInParent = GetComponentInParent<Camera>();
 		foreach (BattleActorOrderItemUIController actionOrderItem in m_actionOrderItems)
 		{
-			if (actionOrderItem.gameObject.activeSelf && RectTransformUtility.RectangleContainsScreenPoint(actionOrderItem.transform as RectTransform, _1, componentInParent) && actionOrderItem.BattleActionOrderUICtrl.ActorId != 0)
+			if (actionOrderItem.gameObject.activeSelf && RectTransformUtility.RectangleContainsScreenPoint(actionOrderItem.transform as RectTransform, p1, componentInParent) && actionOrderItem.BattleActionOrderUICtrl.ActorId != 0)
 			{
 				m_actionOrderItems.get_Item(m_followActorItem.Index).UpdateView(actionOrderItem.BattleActionOrderUICtrl.ActorId);
 				actionOrderItem.UpdateView(m_followActorItem.ActorId);

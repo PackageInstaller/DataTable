@@ -6,37 +6,37 @@ namespace BlackJack.ProjectU.UI;
 
 public static class CharacterLifeRedMarkUtil
 {
-	public static bool HaveReaded(ConfigDataCharacterLifeData _1)
+	public static bool HaveReaded(ConfigDataCharacterLifeData p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		return projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_CharacterLifeText, _1.ID);
+		return projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_CharacterLifeText, p1.ID);
 	}
 
-	public static bool HaveReaded(ConfigDataCharacterPerformanceInfo _1)
+	public static bool HaveReaded(ConfigDataCharacterPerformanceInfo p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		return projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_CharacterLifeVoice, _1.ID);
+		return projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_CharacterLifeVoice, p1.ID);
 	}
 
-	public static void SetHaveReaded(ConfigDataCharacterLifeData _1)
+	public static void SetHaveReaded(ConfigDataCharacterLifeData p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_CharacterLifeText, _1.ID);
+			projectUPlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_CharacterLifeText, p1.ID);
 		}
 	}
 
-	public static void SetHaveReaded(ConfigDataCharacterPerformanceInfo _1)
+	public static void SetHaveReaded(ConfigDataCharacterPerformanceInfo p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_CharacterLifeVoice, _1.ID);
+			projectUPlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_CharacterLifeVoice, p1.ID);
 		}
 	}
 }

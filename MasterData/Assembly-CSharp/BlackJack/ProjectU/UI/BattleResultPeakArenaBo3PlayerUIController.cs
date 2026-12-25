@@ -47,18 +47,18 @@ public class BattleResultPeakArenaBo3PlayerUIController : UIControllerBase
 		m_roundStateList.Add(m_round2State);
 	}
 
-	public void UpdateView(BattleResultPlayerInfo _1)
+	public void UpdateView(BattleResultPlayerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		m_winOrLose.SetToUIStateExtra(_1.isWin ? "Win" : "Lose");
-		m_nameText.text = _1.name;
-		m_levelText.text = _1.level.ToString();
-		m_charImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(_1.headIcon, _1.battleShowIcon));
-		int num = (m_tarWinCount = Mathf.Min(m_roundStateList.Count, _1.winCount));
-		if (_1.isWin)
+		m_winOrLose.SetToUIStateExtra(p1.isWin ? "Win" : "Lose");
+		m_nameText.text = p1.name;
+		m_levelText.text = p1.level.ToString();
+		m_charImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(p1.headIcon, p1.battleShowIcon));
+		int num = (m_tarWinCount = Mathf.Min(m_roundStateList.Count, p1.winCount));
+		if (p1.isWin)
 		{
 			m_curWinCount = Mathf.Max(num - 1, 0);
 		}
@@ -71,7 +71,7 @@ public class BattleResultPeakArenaBo3PlayerUIController : UIControllerBase
 			CommonUIStateController commonUIStateController = m_roundStateList.get_Item(i);
 			if (!(commonUIStateController == null))
 			{
-				commonUIStateController.SetToUIStateExtra((i < m_curWinCount) ? "Active" : "Inactive", true);
+				commonUIStateController.SetToUIStateExtra((i < m_curWinCount) ? "Active" : "Inactive", p2: true);
 			}
 		}
 		if (m_curWinCount != m_tarWinCount)

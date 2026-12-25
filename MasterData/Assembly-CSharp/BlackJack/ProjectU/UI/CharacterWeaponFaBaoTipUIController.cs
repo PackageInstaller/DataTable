@@ -86,9 +86,9 @@ public class CharacterWeaponFaBaoTipUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		SetButtonClickListener("m_confirmBtn", OnConfirmBtnClick);
-		m_descItemPrefab.SetActiveSafely(_1: false);
-		m_equipBgPrefab.SetActiveSafely(_1: false);
-		m_equipIconPrefab.SetActiveSafely(_1: false);
+		m_descItemPrefab.SetActiveSafely(p2: false);
+		m_equipBgPrefab.SetActiveSafely(p2: false);
+		m_equipIconPrefab.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -99,13 +99,13 @@ public class CharacterWeaponFaBaoTipUIController : UIControllerBase
 		EventOnCharUseFaBao = null;
 	}
 
-	public void RefreshView(FaBaoActor _1, int _1, int _1 = 0, CharacterDetailDataType _1 = CharacterDetailDataType.Normal)
+	public void RefreshView(FaBaoActor p1, int p2, int p3 = 0, CharacterDetailDataType p4 = CharacterDetailDataType.Normal)
 	{
-		m_fabaoActor = _1;
-		m_charId = _1;
-		m_charType = _1;
-		m_slotId = _1;
-		m_fabaoOption = GetFaBaoOption(_1, _1, _1);
+		m_fabaoActor = p1;
+		m_charId = p2;
+		m_charType = p4;
+		m_slotId = p3;
+		m_fabaoOption = GetFaBaoOption(p1, p2, p3);
 		RefreshFaBaoName();
 		RefreshFaBaoDesc();
 		RefreshCareerLimit();
@@ -114,11 +114,11 @@ public class CharacterWeaponFaBaoTipUIController : UIControllerBase
 
 	private void RefreshFaBaoName()
 	{
-		if (m_fabaoActor != null && m_fabaoActor._0024Dpd() != null)
+		if (m_fabaoActor != null && m_fabaoActor._0024Fqd() != null)
 		{
-			ConfigDataFaBaoInfo configDataFaBaoInfo = m_fabaoActor._0024Dpd();
+			ConfigDataFaBaoInfo configDataFaBaoInfo = m_fabaoActor._0024Fqd();
 			m_iconImg.sprite = AssetUtility.GetSprite(configDataFaBaoInfo.SmallIcon);
-			m_nameTxt.text = ConfigDataUtils._0024MGb(configDataFaBaoInfo.NameStrKey);
+			m_nameTxt.text = ConfigDataUtils._0024Shb(configDataFaBaoInfo.NameStrKey);
 		}
 		else
 		{
@@ -133,7 +133,7 @@ public class CharacterWeaponFaBaoTipUIController : UIControllerBase
 		if (m_fabaoActor != null)
 		{
 			list = new List<string>(3);
-			FaBaoUtility.GetFaBaoFuMoCharWeaponBuffDatas(m_fabaoActor._0024RNC(), list);
+			FaBaoUtility.GetFaBaoFuMoCharWeaponBuffDatas(m_fabaoActor._0024qOC(), list);
 		}
 		int i = 0;
 		if (list != null)
@@ -141,92 +141,92 @@ public class CharacterWeaponFaBaoTipUIController : UIControllerBase
 			for (; i < list.Count; i++)
 			{
 				GameObject orCreateDescItem = GetOrCreateDescItem(i);
-				orCreateDescItem.SetActiveSafely(_1: true);
+				orCreateDescItem.SetActiveSafely(p2: true);
 				SetBuffDesc(orCreateDescItem, list.get_Item(i));
 			}
 		}
 		for (; i < m_descItems.Count; i++)
 		{
-			m_descItems.get_Item(i).SetActiveSafely(_1: false);
+			m_descItems.get_Item(i).SetActiveSafely(p2: false);
 		}
 	}
 
-	private GameObject GetOrCreateDescItem(int _1)
+	private GameObject GetOrCreateDescItem(int p1)
 	{
-		if (_1 < m_descItems.Count)
+		if (p1 < m_descItems.Count)
 		{
-			return m_descItems.get_Item(_1);
+			return m_descItems.get_Item(p1);
 		}
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_descItemPrefab, m_descListViewContent.transform);
 		m_descItems.Add(gameObject);
 		return gameObject;
 	}
 
-	private void SetBuffDesc(GameObject _1, string _1)
+	private void SetBuffDesc(GameObject p1, string p2)
 	{
-		Text component = _1.transform.Find("Text").GetComponent<Text>();
+		Text component = p1.transform.Find("Text").GetComponent<Text>();
 		if (component != null)
 		{
-			component.text = _1;
+			component.text = p2;
 		}
 	}
 
 	private void RefreshCareerLimit()
 	{
 		List<CareerType> list = null;
-		if (m_fabaoActor != null && m_fabaoActor._0024Dpd() != null)
+		if (m_fabaoActor != null && m_fabaoActor._0024Fqd() != null)
 		{
-			list = m_fabaoActor._0024Dpd().CareerTypes;
+			list = m_fabaoActor._0024Fqd().CareerTypes;
 		}
 		int i = 0;
 		if (list != null)
 		{
 			for (; i < list.Count; i++)
 			{
-				GetOrCreateCareerBg(i).SetActiveSafely(_1: true);
+				GetOrCreateCareerBg(i).SetActiveSafely(p2: true);
 				GameObject orCreateCareerIcon = GetOrCreateCareerIcon(i);
 				SetCareerIcon(orCreateCareerIcon, list.get_Item(i));
-				orCreateCareerIcon.SetActiveSafely(_1: true);
+				orCreateCareerIcon.SetActiveSafely(p2: true);
 			}
 		}
 		for (int j = i; j < m_careerBgs.Count; j++)
 		{
-			m_careerBgs.get_Item(j).SetActiveSafely(_1: false);
+			m_careerBgs.get_Item(j).SetActiveSafely(p2: false);
 		}
 		for (int k = i; k < m_careerIcons.Count; k++)
 		{
-			m_careerIcons.get_Item(k).SetActiveSafely(_1: false);
+			m_careerIcons.get_Item(k).SetActiveSafely(p2: false);
 		}
 	}
 
-	private GameObject GetOrCreateCareerBg(int _1)
+	private GameObject GetOrCreateCareerBg(int p1)
 	{
-		if (_1 < m_careerBgs.Count)
+		if (p1 < m_careerBgs.Count)
 		{
-			return m_careerBgs.get_Item(_1);
+			return m_careerBgs.get_Item(p1);
 		}
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_equipBgPrefab, m_equipBgRoot.transform);
 		m_careerBgs.Add(gameObject);
 		return gameObject;
 	}
 
-	private GameObject GetOrCreateCareerIcon(int _1)
+	private GameObject GetOrCreateCareerIcon(int p1)
 	{
-		if (_1 < m_careerIcons.Count)
+		if (p1 < m_careerIcons.Count)
 		{
-			return m_careerIcons.get_Item(_1);
+			return m_careerIcons.get_Item(p1);
 		}
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_equipIconPrefab, m_equipIconRoot.transform);
 		m_careerIcons.Add(gameObject);
 		return gameObject;
 	}
 
-	private void SetCareerIcon(GameObject _1, CareerType _1)
+	private void SetCareerIcon(GameObject p1, CareerType p2)
 	{
-		Image component = _1.transform.Find("IconImage").GetComponent<Image>();
+		Image component = p1.transform.Find("IconImage").GetComponent<Image>();
 		if (component != null)
 		{
-			FaBaoUtility.SetCareerIcon(component, _1);
+			FaBaoUtility.SetCareerIcon(component, p2);
 		}
 	}
 
@@ -234,29 +234,29 @@ public class CharacterWeaponFaBaoTipUIController : UIControllerBase
 	{
 		if (m_fabaoOption == FaBaoOption.None)
 		{
-			m_confirmBtn.SetActiveSafely(_1: false);
+			m_confirmBtn.SetActiveSafely(p2: false);
 		}
 		else if (m_fabaoOption == FaBaoOption.Use)
 		{
-			m_confirmBtn.SetActiveSafely(_1: true);
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(m_charId);
-			if (FaBaoUtility.IsFaBaoFuMoForCareerOk(m_fabaoActor._0024RNC(), staticActor))
+			m_confirmBtn.SetActiveSafely(p2: true);
+			IStaticActor p = GameStaticVar.gamePlayer._0024snD(m_charId);
+			if (FaBaoUtility.IsFaBaoFuMoForCareerOk(m_fabaoActor._0024qOC(), p))
 			{
-				m_confirmBtnStateCtrl.SetToUIStateExtra("Bluelue", true);
+				m_confirmBtnStateCtrl.SetToUIStateExtra("Bluelue", p2: true);
 			}
 			else
 			{
-				m_confirmBtnStateCtrl.SetToUIStateExtra("Gray", true);
+				m_confirmBtnStateCtrl.SetToUIStateExtra("Gray", p2: true);
 			}
 		}
 		else
 		{
-			m_confirmBtn.SetActiveSafely(_1: true);
-			m_confirmBtnStateCtrl.SetToUIStateExtra("Red", true);
+			m_confirmBtn.SetActiveSafely(p2: true);
+			m_confirmBtnStateCtrl.SetToUIStateExtra("Red", p2: true);
 		}
 	}
 
-	private void OnConfirmBtnClick(UIControllerBase _1)
+	private void OnConfirmBtnClick(UIControllerBase p1)
 	{
 		if (m_fabaoOption == FaBaoOption.Use)
 		{
@@ -292,30 +292,30 @@ public class CharacterWeaponFaBaoTipUIController : UIControllerBase
 		}
 	}
 
-	private FaBaoOption GetFaBaoOption(FaBaoActor _1, int _1 = 0, int _1 = 0)
+	private FaBaoOption GetFaBaoOption(FaBaoActor p1, int p2 = 0, int p3 = 0)
 	{
-		if (_1 == null || _1._0024Dpd() == null)
+		if (p1 == null || p1._0024Fqd() == null)
 		{
 			return FaBaoOption.None;
 		}
-		if (_1 <= 0)
+		if (p2 <= 0)
 		{
-			if (_1 > 0 && _1.FaBaoEnchantSlotGetEnchantEx(_1) > 0)
+			if (p3 > 0 && p1.FaBaoEnchantSlotGetEnchantEx(p3) > 0)
 			{
 				return FaBaoOption.Unuse;
 			}
 			return FaBaoOption.None;
 		}
-		int charWeaponUsingFaBao = CustomizedCharacterUIUtility.GetCharWeaponUsingFaBao(m_charType, _1, out var _);
-		if (charWeaponUsingFaBao > 0 && charWeaponUsingFaBao != _1._0024RNC())
+		int charWeaponUsingFaBao = CustomizedCharacterUIUtility.GetCharWeaponUsingFaBao(m_charType, p2, out var _);
+		if (charWeaponUsingFaBao > 0 && charWeaponUsingFaBao != p1._0024qOC())
 		{
 			return FaBaoOption.None;
 		}
-		int _3;
-		if (_1 > 0)
+		int p5;
+		if (p3 > 0)
 		{
-			int num = _1.FaBaoEnchantSlotGetEnchantEx(_1);
-			if (num == _1)
+			int num = p1.FaBaoEnchantSlotGetEnchantEx(p3);
+			if (num == p2)
 			{
 				return FaBaoOption.Unuse;
 			}
@@ -323,22 +323,22 @@ public class CharacterWeaponFaBaoTipUIController : UIControllerBase
 			{
 				return FaBaoOption.Unuse;
 			}
-			if (charWeaponUsingFaBao <= 0 && _1._0024Gpd(_1, out _3))
+			if (charWeaponUsingFaBao <= 0 && p1._0024Iqd(p3, out p5))
 			{
 				return FaBaoOption.Use;
 			}
 			return FaBaoOption.None;
 		}
 		int num2 = 0;
-		ConfigDataFaBaoInfo configDataFaBaoInfo = _1._0024Dpd();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = p1._0024Fqd();
 		for (int i = 0; i < configDataFaBaoInfo.EnchantSlots.Count; i++)
 		{
-			int num3 = _1.FaBaoEnchantSlotGetEnchantEx(configDataFaBaoInfo.EnchantSlots.get_Item(i));
-			if (num3 == _1)
+			int num3 = p1.FaBaoEnchantSlotGetEnchantEx(configDataFaBaoInfo.EnchantSlots.get_Item(i));
+			if (num3 == p2)
 			{
 				return FaBaoOption.Unuse;
 			}
-			if (num2 == 0 && num3 == 0 && _1._0024Gpd(configDataFaBaoInfo.EnchantSlots.get_Item(i), out _3))
+			if (num2 == 0 && num3 == 0 && p1._0024Iqd(configDataFaBaoInfo.EnchantSlots.get_Item(i), out p5))
 			{
 				num2 = configDataFaBaoInfo.EnchantSlots.get_Item(i);
 			}
@@ -350,16 +350,16 @@ public class CharacterWeaponFaBaoTipUIController : UIControllerBase
 		return FaBaoOption.None;
 	}
 
-	private int GetFaBaoFirstEmptySlot(FaBaoActor _1)
+	private int GetFaBaoFirstEmptySlot(FaBaoActor p1)
 	{
-		if (_1 == null || _1._0024Dpd() == null)
+		if (p1 == null || p1._0024Fqd() == null)
 		{
 			return 0;
 		}
-		ConfigDataFaBaoInfo configDataFaBaoInfo = _1._0024Dpd();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = p1._0024Fqd();
 		for (int i = 0; i < configDataFaBaoInfo.EnchantSlots.Count; i++)
 		{
-			if (_1.FaBaoEnchantSlotGetEnchantEx(configDataFaBaoInfo.EnchantSlots.get_Item(i)) <= 0 && _1._0024Gpd(configDataFaBaoInfo.EnchantSlots.get_Item(i), out var _))
+			if (p1.FaBaoEnchantSlotGetEnchantEx(configDataFaBaoInfo.EnchantSlots.get_Item(i)) <= 0 && p1._0024Iqd(configDataFaBaoInfo.EnchantSlots.get_Item(i), out var _))
 			{
 				return configDataFaBaoInfo.EnchantSlots.get_Item(i);
 			}
@@ -367,20 +367,20 @@ public class CharacterWeaponFaBaoTipUIController : UIControllerBase
 		return 0;
 	}
 
-	private int GetCharUsingFaBaoSlotId(FaBaoActor _1, int _1)
+	private int GetCharUsingFaBaoSlotId(FaBaoActor p1, int p2)
 	{
-		if (_1 == null || _1._0024Dpd() == null)
+		if (p1 == null || p1._0024Fqd() == null)
 		{
 			return 0;
 		}
-		if (_1 == 0)
+		if (p2 == 0)
 		{
 			return 0;
 		}
-		ConfigDataFaBaoInfo configDataFaBaoInfo = _1._0024Dpd();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = p1._0024Fqd();
 		for (int i = 0; i < configDataFaBaoInfo.EnchantSlots.Count; i++)
 		{
-			if (_1.FaBaoEnchantSlotGetEnchantEx(configDataFaBaoInfo.EnchantSlots.get_Item(i)) == _1)
+			if (p1.FaBaoEnchantSlotGetEnchantEx(configDataFaBaoInfo.EnchantSlots.get_Item(i)) == p2)
 			{
 				return configDataFaBaoInfo.EnchantSlots.get_Item(i);
 			}

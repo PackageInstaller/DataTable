@@ -12,15 +12,15 @@ public class BanPickSimpleCharInfo
 
 	public int m_currentSkin;
 
-	public static BanPickSimpleCharInfo _0024wDb(CharInstanceInfo _1, CharInstanceInfoType _1)
+	public static BanPickSimpleCharInfo _0024BEb(CharInstanceInfo p1, CharInstanceInfoType p2)
 	{
 		return new BanPickSimpleCharInfo
 		{
-			m_charType = _1,
-			m_charId = _1.m_charId,
-			m_star = _1.m_star,
-			m_level = _1.m_level,
-			m_currentSkin = _1.m_currentSkin
+			m_charType = p2,
+			m_charId = p1.m_charId,
+			m_star = p1.m_star,
+			m_level = p1.m_level,
+			m_currentSkin = p1.m_currentSkin
 		};
 	}
 }

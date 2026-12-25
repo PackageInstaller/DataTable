@@ -13,7 +13,7 @@ using UnityEngine.SceneManagement;
 
 namespace BlackJack.ProjectU.UI;
 
-public class UITask(string _1) : UITaskBase(_1)
+public class UITask(string p1) : UITaskBase(p1)
 {
 	protected List<string> m_assets = new List<string>();
 
@@ -31,18 +31,18 @@ public class UITask(string _1) : UITaskBase(_1)
 
 	protected ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_isOpeningUI = true;
 		m_isNeedRegisterPlayerContextEvents = true;
-		Singleton<EventManager>.Instance._0024VNb(EventID.UITask_OnPreStart, Name);
+		Singleton<EventManager>.Instance._0024BOb(EventID.UITask_OnPreStart, Name);
 		AssetUtility.RegisterDynamicAssetCache(m_dynamicResCacheDict);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectInitEnd);
+		Singleton<EventManager>.Instance._0024wob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectInitEnd);
 		if (m_isInTaskPool)
 		{
-			MonoSingleton<UITaskPoolManager>.Instance._0024dqb(this);
+			MonoSingleton<UITaskPoolManager>.Instance._0024KQb(this);
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -53,14 +53,14 @@ public class UITask(string _1) : UITaskBase(_1)
 			UnregisterPlayerContextEvents();
 		}
 		AssetUtility.UnregisterDynamicAssetCache(m_dynamicResCacheDict);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectInitEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectInitEnd);
 		base.OnStop();
 		UIManager.Instance.RemoveIntentFromStack(m_currIntent);
 		if (m_isInTaskPool)
 		{
-			MonoSingleton<UITaskPoolManager>.Instance._0024Dqb(this);
+			MonoSingleton<UITaskPoolManager>.Instance._0024lQb(this);
 		}
-		Singleton<EventManager>.Instance._0024VNb(EventID.UITask_OnStop, Name);
+		Singleton<EventManager>.Instance._0024BOb(EventID.UITask_OnStop, Name);
 		Debug.Log("UITask.OnStop: " + GetType().Name);
 	}
 
@@ -72,28 +72,28 @@ public class UITask(string _1) : UITaskBase(_1)
 			UnregisterPlayerContextEvents();
 		}
 		base.OnPause();
-		Singleton<EventManager>.Instance._0024VNb(EventID.UITask_OnPause, Name);
+		Singleton<EventManager>.Instance._0024BOb(EventID.UITask_OnPause, Name);
 		Debug.Log("UITask.OnPause: " + GetType().Name);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		m_isOpeningUI = true;
 		m_isNeedRegisterPlayerContextEvents = true;
-		Singleton<EventManager>.Instance._0024VNb(EventID.UITask_OnPreResume, Name);
+		Singleton<EventManager>.Instance._0024BOb(EventID.UITask_OnPreResume, Name);
 		InitLayerStateOnLoadAllResCompleted();
 		if (m_isInTaskPool)
 		{
-			MonoSingleton<UITaskPoolManager>.Instance._0024dqb(this);
+			MonoSingleton<UITaskPoolManager>.Instance._0024KQb(this);
 		}
-		bool result = base.OnResume(_1, _1);
+		bool result = base.OnResume(p1, p2);
 		Debug.Log("UITask.OnResume: " + GetType().Name);
 		return result;
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		bool result = base.OnNewIntent(_1, _1);
+		bool result = base.OnNewIntent(p1, p2);
 		Debug.Log("UITask.OnNewIntent: " + GetType().Name);
 		return result;
 	}
@@ -127,7 +127,7 @@ public class UITask(string _1) : UITaskBase(_1)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.UITask_OnInitOrResumeUpdateView, Name);
+			Singleton<EventManager>.Instance._0024BOb(EventID.UITask_OnInitOrResumeUpdateView, Name);
 		}
 		base.StartUpdateView();
 		if (m_isNeedCloseOnPostUpdateViewEnd)
@@ -164,43 +164,43 @@ public class UITask(string _1) : UITaskBase(_1)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.UITask_OnStart, Name);
+			Singleton<EventManager>.Instance._0024BOb(EventID.UITask_OnStart, Name);
 		}
 		else if (m_currPipeLineCtx.m_isTaskResume)
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.UITask_OnResume, Name);
+			Singleton<EventManager>.Instance._0024BOb(EventID.UITask_OnResume, Name);
 		}
 	}
 
-	protected void DelayPlayProcess(UIProcess _1, ulong _1 = 0uL, Action _1 = null)
+	protected void DelayPlayProcess(UIProcess p1, ulong p2 = 0uL, Action p3 = null)
 	{
-		if (_1 == 0)
+		if (p2 == 0)
 		{
-			PlayUIProcess(_1, _1: true, delegate
+			PlayUIProcess(p1, p2: true, (UIProcess uIProcess, bool flag) =>
 			{
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1();
+					p3();
 				}
 			});
 			return;
 		}
 		PostDelayTicksExecuteAction(() =>
 		{
-			PlayUIProcess(_1, _1: true, delegate
+			PlayUIProcess(p1, p2: true, (UIProcess uIProcess, bool flag) =>
 			{
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1();
+					p3();
 				}
 			});
-		}, _1);
+		}, p2);
 	}
 
-	public IEnumerator PlayUIProcessCoroutine(UIProcess _1)
+	public IEnumerator PlayUIProcessCoroutine(UIProcess p1)
 	{
 		bool isEnd = false;
-		PlayUIProcess(_1, _1: true, delegate
+		PlayUIProcess(p1, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			isEnd = true;
 		});
@@ -224,34 +224,34 @@ public class UITask(string _1) : UITaskBase(_1)
 		return true;
 	}
 
-	public void ShowOrHideLayer(bool _1, SceneLayerBase _1 = null)
+	public void ShowOrHideLayer(bool p1, SceneLayerBase p2 = null)
 	{
 		if (State != TaskState.Running)
 		{
 			return;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
-			_1 = MainLayer;
+			p2 = MainLayer;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		if (_1)
+		if (p1)
 		{
-			if (_1.State != SceneLayerBase.LayerState.InStack)
+			if (p2.State != SceneLayerBase.LayerState.InStack)
 			{
-				BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.PushLayer(_1);
+				BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.PushLayer(p2);
 			}
 		}
-		else if (_1.State == SceneLayerBase.LayerState.InStack)
+		else if (p2.State == SceneLayerBase.LayerState.InStack)
 		{
-			BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.PopLayer(_1);
+			BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.PopLayer(p2);
 		}
 	}
 
-	protected UITaskBase ReturnPrevUITask(Action<bool> _1 = null)
+	protected UITaskBase ReturnPrevUITask(Action<bool> p1 = null)
 	{
 		UITaskBase uITaskBase = null;
 		UIIntentReturnable intentReturnable = m_currIntent as UIIntentReturnable;
@@ -259,15 +259,15 @@ public class UITask(string _1) : UITaskBase(_1)
 		{
 			if (!NeedPrepareBeforeStart(intentReturnable.PrevTaskIntent))
 			{
-				uITaskBase = UIManager.Instance.ReturnUITask(intentReturnable.PrevTaskIntent, _1);
+				uITaskBase = UIManager.Instance.ReturnUITask(intentReturnable.PrevTaskIntent, p1);
 				if (uITaskBase == null)
 				{
-					uITaskBase = UIManager.Instance.StartUITask(intentReturnable.PrevTaskIntent, _1: false, _1: false, null, _1);
+					uITaskBase = UIManager.Instance.StartUITask(intentReturnable.PrevTaskIntent, p2: false, p3: false, null, p1);
 				}
 			}
 			else if (UIManager.Instance.FindUITaskWithName(intentReturnable.PrevTaskIntent.TargetTaskName) != null)
 			{
-				uITaskBase = UIManager.Instance.ReturnUITask(intentReturnable.PrevTaskIntent, _1);
+				uITaskBase = UIManager.Instance.ReturnUITask(intentReturnable.PrevTaskIntent, p1);
 			}
 			else
 			{
@@ -278,12 +278,12 @@ public class UITask(string _1) : UITaskBase(_1)
 					{
 						CommonUITask.Instance.HideFadeOutLoadingFadeIn();
 						UIManager.Instance.StartUITask(intentReturnable);
-						if (_1 != null)
+						if (p1 != null)
 						{
-							_1(obj: false);
+							p1(obj: false);
 						}
 					}
-				}, _1: false, _1, () =>
+				}, p3: false, p1, () =>
 				{
 					UIManager.Instance.FindUITaskWithName(intentReturnable.PrevTaskIntent.TargetTaskName).ReturnFromRedirectPipLineOnLoadAllResCompleted();
 					CommonUITask.Instance.HideFadeOutLoadingFadeIn();
@@ -293,15 +293,15 @@ public class UITask(string _1) : UITaskBase(_1)
 		else
 		{
 			Debug.LogError(string.Format("ReturnPrevUITask fail prev intent is null, " + CurrentIntent.TargetTaskName));
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1(obj: true);
+				p1(obj: true);
 			}
 		}
 		return uITaskBase;
 	}
 
-	protected UITaskBase ReturnPrevUITask(Action _1)
+	protected UITaskBase ReturnPrevUITask(Action p1)
 	{
 		UITaskBase result = null;
 		UIIntentReturnable intentReturnable = m_currIntent as UIIntentReturnable;
@@ -310,9 +310,9 @@ public class UITask(string _1) : UITaskBase(_1)
 			Action action = () =>
 			{
 				UIManager.Instance.FindUITaskWithName(intentReturnable.PrevTaskIntent.TargetTaskName).ReturnFromRedirectPipLineOnLoadAllResCompleted();
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1();
+					p1();
 				}
 			};
 			if (!NeedPrepareBeforeStart(intentReturnable.PrevTaskIntent))
@@ -320,7 +320,7 @@ public class UITask(string _1) : UITaskBase(_1)
 				result = UIManager.Instance.ReturnUITask(intentReturnable.PrevTaskIntent);
 				if (result == null)
 				{
-					return UIManager.Instance.StartUITask(intentReturnable.PrevTaskIntent, _1: false, _1: false, action);
+					return UIManager.Instance.StartUITask(intentReturnable.PrevTaskIntent, p2: false, p3: false, action);
 				}
 				action();
 				return result;
@@ -339,40 +339,40 @@ public class UITask(string _1) : UITaskBase(_1)
 					{
 						UIManager.Instance.StartUITask(intentReturnable);
 					}
-				}, _1: true, null, action);
+				}, p3: true, null, action);
 			}
 		}
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1();
+			p1();
 		}
 		return result;
 	}
 
-	protected void CollectSprite(List<string> _1, string _1)
+	protected void CollectSprite(List<string> p1, string p2)
 	{
-		if (_1 != null && !string.IsNullOrEmpty(_1) && !_1.Contains(_1))
+		if (p1 != null && !string.IsNullOrEmpty(p2) && !p1.Contains(p2))
 		{
-			_1.Add(_1);
+			p1.Add(p2);
 		}
 	}
 
-	public void ShowScene(bool _1, UnitySceneLayer _1)
+	public void ShowScene(bool p1, UnitySceneLayer p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
-			foreach (GameObject unitySceneRootObj in _1.UnitySceneRootObjs)
+			foreach (GameObject unitySceneRootObj in p2.UnitySceneRootObjs)
 			{
-				unitySceneRootObj.SetActiveSafely(_1);
+				unitySceneRootObj.SetActiveSafely(p1);
 			}
 		}
-		if (_1)
+		if (p1)
 		{
-			UnityEngine.SceneManagement.SceneManager.SetActiveScene(_1.Scene);
+			UnityEngine.SceneManagement.SceneManager.SetActiveScene(p2.Scene);
 		}
 	}
 
@@ -403,13 +403,13 @@ public class UITask(string _1) : UITaskBase(_1)
 	{
 	}
 
-	protected void ClearDynamicResourceCache(List<string> _1)
+	protected void ClearDynamicResourceCache(List<string> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (string item in _1)
+		foreach (string item in p1)
 		{
 			m_dynamicResCacheDict.Remove(item);
 		}
@@ -427,18 +427,18 @@ public class UITask(string _1) : UITaskBase(_1)
 		}
 	}
 
-	protected bool NeedPrepareBeforeStart(UIIntent _1)
+	protected bool NeedPrepareBeforeStart(UIIntent p1)
 	{
-		if (!(_1 is UIIntentCustom uIIntentCustom))
+		if (!(p1 is UIIntentCustom uIIntentCustom))
 		{
 			return false;
 		}
 		return uIIntentCustom.GetStructParam<bool>("NeedPrepareBeforeStart");
 	}
 
-	protected static void SetNeedPrepareBeforeStart(UIIntentCustom _1)
+	protected static void SetNeedPrepareBeforeStart(UIIntentCustom p1)
 	{
-		_1.SetParam("NeedPrepareBeforeStart", true);
+		p1.SetParam("NeedPrepareBeforeStart", true);
 	}
 
 	internal bool IsPipeLineBlockedOnAllResReady()
@@ -469,9 +469,9 @@ public class UITask(string _1) : UITaskBase(_1)
 		return false;
 	}
 
-	internal void AppendAllResReadyRedirectCallback(Action _1)
+	internal void AppendAllResReadyRedirectCallback(Action p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
@@ -481,7 +481,7 @@ public class UITask(string _1) : UITaskBase(_1)
 		{
 			try
 			{
-				_1();
+				p1();
 			}
 			finally
 			{
@@ -490,9 +490,9 @@ public class UITask(string _1) : UITaskBase(_1)
 		};
 	}
 
-	internal void AppendPipeLineEndCallback(Action<bool> _1)
+	internal void AppendPipeLineEndCallback(Action<bool> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
@@ -506,7 +506,7 @@ public class UITask(string _1) : UITaskBase(_1)
 			}
 			finally
 			{
-				_1(obj);
+				p1(obj);
 			}
 		};
 	}

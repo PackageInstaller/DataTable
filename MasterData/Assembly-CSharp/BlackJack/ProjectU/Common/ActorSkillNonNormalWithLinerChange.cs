@@ -7,35 +7,35 @@ public abstract class ActorSkillNonNormalWithLinerChange : ActorSkillNonNormalAt
 {
 	public Dictionary<int, int> m_actorId2Mult = new Dictionary<int, int>();
 
-	public ActorSkillNonNormalWithLinerChange(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillNonNormalWithLinerChange(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	protected override void _0024tSC()
+	protected override void _0024tTC()
 	{
-		base._0024tSC();
-		if (_0024pCA())
+		base._0024tTC();
+		if (_0024uCA())
 		{
-			_0024mFA(m_owner, m_skillPipeSelectGrid, m_skillPipeGridList, m_skillPipeTargetList);
+			_0024vFA(m_owner, m_skillPipeSelectGrid, m_skillPipeGridList, m_skillPipeTargetList);
 		}
 	}
 
-	protected override void _0024kSC(bool _1 = false)
+	protected override void _0024ITC(bool p1 = false)
 	{
-		base._0024kSC(_1);
+		base._0024ITC(p1);
 		m_actorId2Mult.Clear();
 	}
 
-	public void _0024mFA(BattleActorBase _1, BattleGrid _1, List<BattleGrid> _1, List<BattleActorBase> _1)
+	public void _0024vFA(BattleActorBase p1, BattleGrid p2, List<BattleGrid> p3, List<BattleActorBase> p4)
 	{
-		if (!_0024pCA())
+		if (!_0024uCA())
 		{
 			return;
 		}
 		int num = 0;
 		int num2 = 0;
-		Grid2D grid2D = Grid2D._0024Efb(_1._0024DH(), _1._0024lFC());
+		Grid2D grid2D = Grid2D._0024KFb(p2._0024DH(), p1._0024GGC());
 		if (grid2D.m_x == 0)
 		{
 			if (grid2D.m_y > 0)
@@ -73,7 +73,7 @@ public abstract class ActorSkillNonNormalWithLinerChange : ActorSkillNonNormalAt
 		Dictionary<int, List<BattleGrid>> dictionary = new Dictionary<int, List<BattleGrid>>();
 		if (num != 0)
 		{
-			foreach (BattleGrid item in _1)
+			foreach (BattleGrid item in p3)
 			{
 				int y = item._0024DH().m_y;
 				if (!dictionary.TryGetValue(y, out var value))
@@ -90,7 +90,7 @@ public abstract class ActorSkillNonNormalWithLinerChange : ActorSkillNonNormalAt
 		}
 		else if (num2 != 0)
 		{
-			foreach (BattleGrid item2 in _1)
+			foreach (BattleGrid item2 in p3)
 			{
 				int x = item2._0024DH().m_x;
 				if (!dictionary.TryGetValue(x, out var value2))
@@ -132,12 +132,12 @@ public abstract class ActorSkillNonNormalWithLinerChange : ActorSkillNonNormalAt
 			List<int> list = new List<int>();
 			foreach (BattleGrid item5 in item4.Value)
 			{
-				if (!_1.Contains(item5._0024JH()))
+				if (!p4.Contains(item5._0024JH()))
 				{
 					continue;
 				}
 				num3++;
-				int num4 = item5._0024JH()._0024AFC();
+				int num4 = item5._0024JH()._0024wgC();
 				if (!list.Contains(num4))
 				{
 					list.Add(num4);

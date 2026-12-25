@@ -78,13 +78,13 @@ public sealed class BusinessCardSelectAck : IMessage<BusinessCardSelectAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public BusinessCardSelectAck(BusinessCardSelectAck _1)
+	public BusinessCardSelectAck(BusinessCardSelectAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		TargetUserId_ = _1.TargetUserId_;
-		BusinessCard_ = ((_1.BusinessCard_ != null) ? _1.BusinessCard_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		TargetUserId_ = p1.TargetUserId_;
+		BusinessCard_ = ((p1.BusinessCard_ != null) ? p1.BusinessCard_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class BusinessCardSelectAck : IMessage<BusinessCardSelectAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BusinessCardSelectAck);
+		return Equals(p1 as BusinessCardSelectAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BusinessCardSelectAck _1)
+	public bool Equals(BusinessCardSelectAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (TargetUserId != _1.TargetUserId)
+		if (TargetUserId != p1.TargetUserId)
 		{
 			return false;
 		}
-		if (!object.Equals(BusinessCard, _1.BusinessCard))
+		if (!object.Equals(BusinessCard, p1.BusinessCard))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class BusinessCardSelectAck : IMessage<BusinessCardSelectAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (TargetUserId.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(TargetUserId);
+			p1.WriteRawTag(18);
+			p1.WriteString(TargetUserId);
 		}
 		if (BusinessCard_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(BusinessCard);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(BusinessCard);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class BusinessCardSelectAck : IMessage<BusinessCardSelectAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BusinessCardSelectAck _1)
+	public void MergeFrom(BusinessCardSelectAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.TargetUserId.Length != 0)
+		if (p1.TargetUserId.Length != 0)
 		{
-			TargetUserId = _1.TargetUserId;
+			TargetUserId = p1.TargetUserId;
 		}
-		if (_1.BusinessCard_ != null)
+		if (p1.BusinessCard_ != null)
 		{
 			if (BusinessCard_ == null)
 			{
 				BusinessCard_ = new ProBusinessCard();
 			}
-			BusinessCard.MergeFrom(_1.BusinessCard);
+			BusinessCard.MergeFrom(p1.BusinessCard);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
-				TargetUserId = _1.ReadString();
+				TargetUserId = p1.ReadString();
 				break;
 			case 26u:
 				if (BusinessCard_ == null)
 				{
 					BusinessCard_ = new ProBusinessCard();
 				}
-				_1.ReadMessage(BusinessCard_);
+				p1.ReadMessage(BusinessCard_);
 				break;
 			}
 		}

@@ -41,28 +41,28 @@ public class FengShenRewardCommandItemUIController : UIControllerBase
 		SetButtonClickListener("m_button", OnButtonClick);
 	}
 
-	public void InitItem(FengShenTrainingInstructionInfo _1, int _1)
+	public void InitItem(FengShenTrainingInstructionInfo p1, int p2)
 	{
-		m_info = _1;
-		m_index = _1;
+		m_info = p1;
+		m_index = p2;
 		if (m_info == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
-		ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(_1.Id);
+		gameObject.SetActiveSafely(p2: true);
+		ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(p1.Id);
 		m_image.sprite = AssetUtility.GetSprite(configDataFengShenTrainingInstructionInfo.Icon);
 		m_titleText.SetTextSafely(configDataFengShenTrainingInstructionInfo.Name);
 		m_descText.SetTextSafely(configDataFengShenTrainingInstructionInfo.Desc);
-		if (_1.LifeTime != 0)
+		if (p1.LifeTime != 0)
 		{
-			m_timeRoot.SetActiveSafely(_1: true);
-			m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Common_Remain) + string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XFormat_X_Day), m_info.LifeTime));
+			m_timeRoot.SetActiveSafely(p2: true);
+			m_timeText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_Common_Remain) + string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XFormat_X_Day), m_info.LifeTime));
 		}
 		else
 		{
-			m_timeRoot.SetActiveSafely(_1: false);
+			m_timeRoot.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -70,15 +70,15 @@ public class FengShenRewardCommandItemUIController : UIControllerBase
 	{
 		if (m_info == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 		}
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
 		if (m_info != null && EventOnButtonClick != null)
 		{

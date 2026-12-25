@@ -33,16 +33,16 @@ public class HomeXianLinYouLiOutputUIController : UIControllerBase
 		InitCityItemPool();
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(List<HomeXianLinYouLiOutputItemController.OutputInfo> _1)
+	public void UpdateView(List<HomeXianLinYouLiOutputItemController.OutputInfo> p1)
 	{
 		m_cityItemPool.Deactive();
-		foreach (HomeXianLinYouLiOutputItemController.OutputInfo item in _1)
+		foreach (HomeXianLinYouLiOutputItemController.OutputInfo item in p1)
 		{
 			HomeXianLinYouLiOutputItemController homeXianLinYouLiOutputItemController = m_cityItemPool.Allocate();
 			homeXianLinYouLiOutputItemController.UpdateInfo(item);

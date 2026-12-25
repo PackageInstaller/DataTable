@@ -202,24 +202,24 @@ public sealed class ProRawPeakArenaExtraInfo : IMessage<ProRawPeakArenaExtraInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProRawPeakArenaExtraInfo(ProRawPeakArenaExtraInfo _1)
+	public ProRawPeakArenaExtraInfo(ProRawPeakArenaExtraInfo p1)
 		: this()
 	{
-		Grade_ = _1.Grade_;
-		Score_ = _1.Score_;
-		Star_ = _1.Star_;
-		WaitingTime_ = _1.WaitingTime_;
-		SelfPlayerBox_ = _1.SelfPlayerBox_.Clone();
-		PublicPlayerBox_ = _1.PublicPlayerBox_.Clone();
-		Rank_ = _1.Rank_;
-		PrepareTeamBox_ = _1.PrepareTeamBox_.Clone();
-		MatchWinCount_ = _1.MatchWinCount_;
-		InitSelfCharIds_ = _1.InitSelfCharIds_.Clone();
-		InitPublicCharIds_ = _1.InitPublicCharIds_.Clone();
-		InitPrepareCharIds_ = _1.InitPrepareCharIds_.Clone();
-		AllPublicPlayerBox_ = _1.AllPublicPlayerBox_.Clone();
-		AchieveTagIds_ = _1.AchieveTagIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Grade_ = p1.Grade_;
+		Score_ = p1.Score_;
+		Star_ = p1.Star_;
+		WaitingTime_ = p1.WaitingTime_;
+		SelfPlayerBox_ = p1.SelfPlayerBox_.Clone();
+		PublicPlayerBox_ = p1.PublicPlayerBox_.Clone();
+		Rank_ = p1.Rank_;
+		PrepareTeamBox_ = p1.PrepareTeamBox_.Clone();
+		MatchWinCount_ = p1.MatchWinCount_;
+		InitSelfCharIds_ = p1.InitSelfCharIds_.Clone();
+		InitPublicCharIds_ = p1.InitPublicCharIds_.Clone();
+		InitPrepareCharIds_ = p1.InitPrepareCharIds_.Clone();
+		AllPublicPlayerBox_ = p1.AllPublicPlayerBox_.Clone();
+		AchieveTagIds_ = p1.AchieveTagIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -229,79 +229,79 @@ public sealed class ProRawPeakArenaExtraInfo : IMessage<ProRawPeakArenaExtraInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRawPeakArenaExtraInfo);
+		return Equals(p1 as ProRawPeakArenaExtraInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRawPeakArenaExtraInfo _1)
+	public bool Equals(ProRawPeakArenaExtraInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Grade != _1.Grade)
+		if (Grade != p1.Grade)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (Star != _1.Star)
+		if (Star != p1.Star)
 		{
 			return false;
 		}
-		if (WaitingTime != _1.WaitingTime)
+		if (WaitingTime != p1.WaitingTime)
 		{
 			return false;
 		}
-		if (!SelfPlayerBox_.Equals(_1.SelfPlayerBox_))
+		if (!SelfPlayerBox_.Equals(p1.SelfPlayerBox_))
 		{
 			return false;
 		}
-		if (!PublicPlayerBox_.Equals(_1.PublicPlayerBox_))
+		if (!PublicPlayerBox_.Equals(p1.PublicPlayerBox_))
 		{
 			return false;
 		}
-		if (Rank != _1.Rank)
+		if (Rank != p1.Rank)
 		{
 			return false;
 		}
-		if (!PrepareTeamBox_.Equals(_1.PrepareTeamBox_))
+		if (!PrepareTeamBox_.Equals(p1.PrepareTeamBox_))
 		{
 			return false;
 		}
-		if (MatchWinCount != _1.MatchWinCount)
+		if (MatchWinCount != p1.MatchWinCount)
 		{
 			return false;
 		}
-		if (!InitSelfCharIds_.Equals(_1.InitSelfCharIds_))
+		if (!InitSelfCharIds_.Equals(p1.InitSelfCharIds_))
 		{
 			return false;
 		}
-		if (!InitPublicCharIds_.Equals(_1.InitPublicCharIds_))
+		if (!InitPublicCharIds_.Equals(p1.InitPublicCharIds_))
 		{
 			return false;
 		}
-		if (!InitPrepareCharIds_.Equals(_1.InitPrepareCharIds_))
+		if (!InitPrepareCharIds_.Equals(p1.InitPrepareCharIds_))
 		{
 			return false;
 		}
-		if (!AllPublicPlayerBox_.Equals(_1.AllPublicPlayerBox_))
+		if (!AllPublicPlayerBox_.Equals(p1.AllPublicPlayerBox_))
 		{
 			return false;
 		}
-		if (!AchieveTagIds_.Equals(_1.AchieveTagIds_))
+		if (!AchieveTagIds_.Equals(p1.AchieveTagIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -354,49 +354,49 @@ public sealed class ProRawPeakArenaExtraInfo : IMessage<ProRawPeakArenaExtraInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Grade != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Grade);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Grade);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Score);
 		}
 		if (Star != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Star);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Star);
 		}
 		if (WaitingTime != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(WaitingTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(WaitingTime);
 		}
-		SelfPlayerBox_.WriteTo(_1, _repeated_SelfPlayerBox_codec);
-		PublicPlayerBox_.WriteTo(_1, _repeated_PublicPlayerBox_codec);
+		SelfPlayerBox_.WriteTo(p1, _repeated_SelfPlayerBox_codec);
+		PublicPlayerBox_.WriteTo(p1, _repeated_PublicPlayerBox_codec);
 		if (Rank != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Rank);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Rank);
 		}
-		PrepareTeamBox_.WriteTo(_1, _repeated_PrepareTeamBox_codec);
+		PrepareTeamBox_.WriteTo(p1, _repeated_PrepareTeamBox_codec);
 		if (MatchWinCount != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(MatchWinCount);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(MatchWinCount);
 		}
-		InitSelfCharIds_.WriteTo(_1, _repeated_InitSelfCharIds_codec);
-		InitPublicCharIds_.WriteTo(_1, _repeated_InitPublicCharIds_codec);
-		InitPrepareCharIds_.WriteTo(_1, _repeated_InitPrepareCharIds_codec);
-		AllPublicPlayerBox_.WriteTo(_1, _repeated_AllPublicPlayerBox_codec);
-		AchieveTagIds_.WriteTo(_1, _repeated_AchieveTagIds_codec);
+		InitSelfCharIds_.WriteTo(p1, _repeated_InitSelfCharIds_codec);
+		InitPublicCharIds_.WriteTo(p1, _repeated_InitPublicCharIds_codec);
+		InitPrepareCharIds_.WriteTo(p1, _repeated_InitPrepareCharIds_codec);
+		AllPublicPlayerBox_.WriteTo(p1, _repeated_AllPublicPlayerBox_codec);
+		AchieveTagIds_.WriteTo(p1, _repeated_AchieveTagIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -444,102 +444,102 @@ public sealed class ProRawPeakArenaExtraInfo : IMessage<ProRawPeakArenaExtraInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRawPeakArenaExtraInfo _1)
+	public void MergeFrom(ProRawPeakArenaExtraInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Grade != 0)
+			if (p1.Grade != 0)
 			{
-				Grade = _1.Grade;
+				Grade = p1.Grade;
 			}
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			if (_1.Star != 0)
+			if (p1.Star != 0)
 			{
-				Star = _1.Star;
+				Star = p1.Star;
 			}
-			if (_1.WaitingTime != 0L)
+			if (p1.WaitingTime != 0L)
 			{
-				WaitingTime = _1.WaitingTime;
+				WaitingTime = p1.WaitingTime;
 			}
-			SelfPlayerBox_.Add(_1.SelfPlayerBox_);
-			PublicPlayerBox_.Add(_1.PublicPlayerBox_);
-			if (_1.Rank != 0)
+			SelfPlayerBox_.Add(p1.SelfPlayerBox_);
+			PublicPlayerBox_.Add(p1.PublicPlayerBox_);
+			if (p1.Rank != 0)
 			{
-				Rank = _1.Rank;
+				Rank = p1.Rank;
 			}
-			PrepareTeamBox_.Add(_1.PrepareTeamBox_);
-			if (_1.MatchWinCount != 0)
+			PrepareTeamBox_.Add(p1.PrepareTeamBox_);
+			if (p1.MatchWinCount != 0)
 			{
-				MatchWinCount = _1.MatchWinCount;
+				MatchWinCount = p1.MatchWinCount;
 			}
-			InitSelfCharIds_.Add(_1.InitSelfCharIds_);
-			InitPublicCharIds_.Add(_1.InitPublicCharIds_);
-			InitPrepareCharIds_.Add(_1.InitPrepareCharIds_);
-			AllPublicPlayerBox_.Add(_1.AllPublicPlayerBox_);
-			AchieveTagIds_.Add(_1.AchieveTagIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			InitSelfCharIds_.Add(p1.InitSelfCharIds_);
+			InitPublicCharIds_.Add(p1.InitPublicCharIds_);
+			InitPrepareCharIds_.Add(p1.InitPrepareCharIds_);
+			AllPublicPlayerBox_.Add(p1.AllPublicPlayerBox_);
+			AchieveTagIds_.Add(p1.AchieveTagIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Grade = _1.ReadInt32();
+				Grade = p1.ReadInt32();
 				break;
 			case 16u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 24u:
-				Star = _1.ReadInt32();
+				Star = p1.ReadInt32();
 				break;
 			case 32u:
-				WaitingTime = _1.ReadInt64();
+				WaitingTime = p1.ReadInt64();
 				break;
 			case 42u:
-				SelfPlayerBox_.AddEntriesFrom(_1, _repeated_SelfPlayerBox_codec);
+				SelfPlayerBox_.AddEntriesFrom(p1, _repeated_SelfPlayerBox_codec);
 				break;
 			case 50u:
-				PublicPlayerBox_.AddEntriesFrom(_1, _repeated_PublicPlayerBox_codec);
+				PublicPlayerBox_.AddEntriesFrom(p1, _repeated_PublicPlayerBox_codec);
 				break;
 			case 56u:
-				Rank = _1.ReadInt32();
+				Rank = p1.ReadInt32();
 				break;
 			case 66u:
-				PrepareTeamBox_.AddEntriesFrom(_1, _repeated_PrepareTeamBox_codec);
+				PrepareTeamBox_.AddEntriesFrom(p1, _repeated_PrepareTeamBox_codec);
 				break;
 			case 72u:
-				MatchWinCount = _1.ReadInt32();
+				MatchWinCount = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
-				InitSelfCharIds_.AddEntriesFrom(_1, _repeated_InitSelfCharIds_codec);
+				InitSelfCharIds_.AddEntriesFrom(p1, _repeated_InitSelfCharIds_codec);
 				break;
 			case 88u:
 			case 90u:
-				InitPublicCharIds_.AddEntriesFrom(_1, _repeated_InitPublicCharIds_codec);
+				InitPublicCharIds_.AddEntriesFrom(p1, _repeated_InitPublicCharIds_codec);
 				break;
 			case 96u:
 			case 98u:
-				InitPrepareCharIds_.AddEntriesFrom(_1, _repeated_InitPrepareCharIds_codec);
+				InitPrepareCharIds_.AddEntriesFrom(p1, _repeated_InitPrepareCharIds_codec);
 				break;
 			case 106u:
-				AllPublicPlayerBox_.AddEntriesFrom(_1, _repeated_AllPublicPlayerBox_codec);
+				AllPublicPlayerBox_.AddEntriesFrom(p1, _repeated_AllPublicPlayerBox_codec);
 				break;
 			case 112u:
 			case 114u:
-				AchieveTagIds_.AddEntriesFrom(_1, _repeated_AchieveTagIds_codec);
+				AchieveTagIds_.AddEntriesFrom(p1, _repeated_AchieveTagIds_codec);
 				break;
 			}
 		}

@@ -197,20 +197,20 @@ public sealed class BattleSceneFaciliteActorSetupInfo : IMessage<BattleSceneFaci
 	}
 
 	[DebuggerNonUserCode]
-	public BattleSceneFaciliteActorSetupInfo(BattleSceneFaciliteActorSetupInfo _1)
+	public BattleSceneFaciliteActorSetupInfo(BattleSceneFaciliteActorSetupInfo p1)
 		: this()
 	{
-		ActorId_ = _1.ActorId_;
-		X_ = _1.X_;
-		Y_ = _1.Y_;
-		DirX_ = _1.DirX_;
-		DirY_ = _1.DirY_;
-		TeamId_ = _1.TeamId_;
-		FaciliteId_ = _1.FaciliteId_;
-		Level_ = _1.Level_;
-		HpPercent_ = _1.HpPercent_;
-		CanChangePose_ = _1.CanChangePose_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ActorId_ = p1.ActorId_;
+		X_ = p1.X_;
+		Y_ = p1.Y_;
+		DirX_ = p1.DirX_;
+		DirY_ = p1.DirY_;
+		TeamId_ = p1.TeamId_;
+		FaciliteId_ = p1.FaciliteId_;
+		Level_ = p1.Level_;
+		HpPercent_ = p1.HpPercent_;
+		CanChangePose_ = p1.CanChangePose_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -220,63 +220,63 @@ public sealed class BattleSceneFaciliteActorSetupInfo : IMessage<BattleSceneFaci
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BattleSceneFaciliteActorSetupInfo);
+		return Equals(p1 as BattleSceneFaciliteActorSetupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BattleSceneFaciliteActorSetupInfo _1)
+	public bool Equals(BattleSceneFaciliteActorSetupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ActorId != _1.ActorId)
+		if (ActorId != p1.ActorId)
 		{
 			return false;
 		}
-		if (X != _1.X)
+		if (X != p1.X)
 		{
 			return false;
 		}
-		if (Y != _1.Y)
+		if (Y != p1.Y)
 		{
 			return false;
 		}
-		if (DirX != _1.DirX)
+		if (DirX != p1.DirX)
 		{
 			return false;
 		}
-		if (DirY != _1.DirY)
+		if (DirY != p1.DirY)
 		{
 			return false;
 		}
-		if (TeamId != _1.TeamId)
+		if (TeamId != p1.TeamId)
 		{
 			return false;
 		}
-		if (FaciliteId != _1.FaciliteId)
+		if (FaciliteId != p1.FaciliteId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (HpPercent != _1.HpPercent)
+		if (HpPercent != p1.HpPercent)
 		{
 			return false;
 		}
-		if (CanChangePose != _1.CanChangePose)
+		if (CanChangePose != p1.CanChangePose)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -337,61 +337,61 @@ public sealed class BattleSceneFaciliteActorSetupInfo : IMessage<BattleSceneFaci
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ActorId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ActorId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ActorId);
 		}
 		if (X != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(X);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(X);
 		}
 		if (Y != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Y);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Y);
 		}
 		if (DirX != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DirX);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DirX);
 		}
 		if (DirY != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DirY);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DirY);
 		}
 		if (TeamId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TeamId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TeamId);
 		}
 		if (FaciliteId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(FaciliteId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(FaciliteId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(Level);
 		}
 		if (HpPercent != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(HpPercent);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(HpPercent);
 		}
 		if (CanChangePose != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(CanChangePose);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(CanChangePose);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -447,94 +447,94 @@ public sealed class BattleSceneFaciliteActorSetupInfo : IMessage<BattleSceneFaci
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BattleSceneFaciliteActorSetupInfo _1)
+	public void MergeFrom(BattleSceneFaciliteActorSetupInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ActorId != 0)
+			if (p1.ActorId != 0)
 			{
-				ActorId = _1.ActorId;
+				ActorId = p1.ActorId;
 			}
-			if (_1.X != 0)
+			if (p1.X != 0)
 			{
-				X = _1.X;
+				X = p1.X;
 			}
-			if (_1.Y != 0)
+			if (p1.Y != 0)
 			{
-				Y = _1.Y;
+				Y = p1.Y;
 			}
-			if (_1.DirX != 0)
+			if (p1.DirX != 0)
 			{
-				DirX = _1.DirX;
+				DirX = p1.DirX;
 			}
-			if (_1.DirY != 0)
+			if (p1.DirY != 0)
 			{
-				DirY = _1.DirY;
+				DirY = p1.DirY;
 			}
-			if (_1.TeamId != 0)
+			if (p1.TeamId != 0)
 			{
-				TeamId = _1.TeamId;
+				TeamId = p1.TeamId;
 			}
-			if (_1.FaciliteId != 0)
+			if (p1.FaciliteId != 0)
 			{
-				FaciliteId = _1.FaciliteId;
+				FaciliteId = p1.FaciliteId;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.HpPercent != 0)
+			if (p1.HpPercent != 0)
 			{
-				HpPercent = _1.HpPercent;
+				HpPercent = p1.HpPercent;
 			}
-			if (_1.CanChangePose != 0)
+			if (p1.CanChangePose != 0)
 			{
-				CanChangePose = _1.CanChangePose;
+				CanChangePose = p1.CanChangePose;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ActorId = _1.ReadInt32();
+				ActorId = p1.ReadInt32();
 				break;
 			case 16u:
-				X = _1.ReadInt32();
+				X = p1.ReadInt32();
 				break;
 			case 24u:
-				Y = _1.ReadInt32();
+				Y = p1.ReadInt32();
 				break;
 			case 32u:
-				DirX = _1.ReadInt32();
+				DirX = p1.ReadInt32();
 				break;
 			case 40u:
-				DirY = _1.ReadInt32();
+				DirY = p1.ReadInt32();
 				break;
 			case 48u:
-				TeamId = _1.ReadInt32();
+				TeamId = p1.ReadInt32();
 				break;
 			case 56u:
-				FaciliteId = _1.ReadInt32();
+				FaciliteId = p1.ReadInt32();
 				break;
 			case 64u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 72u:
-				HpPercent = _1.ReadInt32();
+				HpPercent = p1.ReadInt32();
 				break;
 			case 80u:
-				CanChangePose = _1.ReadInt32();
+				CanChangePose = p1.ReadInt32();
 				break;
 			}
 		}

@@ -16,37 +16,37 @@ public class ActorBufAttachBufOrConvert4SelfOnStage : ActorBufAttachBufOrConvert
 		}
 	}
 
-	public ActorBufAttachBufOrConvert4SelfOnStage(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAttachBufOrConvert4SelfOnStage(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override int _0024mkC()
-	{
-		return 0;
-	}
-
-	protected override int _0024MkC()
+	protected override int _0024JlC()
 	{
 		return 0;
 	}
 
-	protected override int _0024NkC()
+	protected override int _0024klC()
+	{
+		return 0;
+	}
+
+	protected override int _0024llC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int _0024okC()
+	protected override int _0024LlC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override int _0024vkC()
+	protected override int _0024SlC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024VkC()
+	protected override int _0024tlC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}

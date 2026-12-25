@@ -6,17 +6,17 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufPreventDisperseBufProcessWithBufLevel : ActorBufBase
 {
-	public ActorBufPreventDisperseBufProcessWithBufLevel(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufPreventDisperseBufProcessWithBufLevel(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public int _0024Xq()
+	public int _0024yq()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	public bool _0024Mt()
+	public bool _0024Yq()
 	{
 		if (m_confInfo.FuncParams.Count > 1)
 		{
@@ -25,14 +25,14 @@ public class ActorBufPreventDisperseBufProcessWithBufLevel : ActorBufBase
 		return false;
 	}
 
-	public bool _0024yq(IEnumerable<BufCategory> _1)
+	public bool _0024zq(IEnumerable<BufCategory> p1)
 	{
-		if (!_0024zkC() || (!_0024Mt() && _0024xK() <= 0))
+		if (!_0024WlC() || (!_0024Yq() && _0024xK() <= 0))
 		{
 			return false;
 		}
-		RepeatedField<BufCategory> categories = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024Xq()).Categories;
-		foreach (BufCategory item in _1)
+		RepeatedField<BufCategory> categories = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024yq()).Categories;
+		foreach (BufCategory item in p1)
 		{
 			if (categories.ContainsForBufCategory(item))
 			{

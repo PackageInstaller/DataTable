@@ -41,25 +41,25 @@ public class BattleResultConditionUIController : BattleResultProcessSequenceUICo
 		InitStarCtrl(m_condition3Obj);
 	}
 
-	private void InitStarCtrl(GameObject _1)
+	private void InitStarCtrl(GameObject p1)
 	{
-		BattleResultConditionItemUIController battleResultConditionItemUIController = GameObjectUtility.AddControllerToGameObject<BattleResultConditionItemUIController>(_1);
+		BattleResultConditionItemUIController battleResultConditionItemUIController = GameObjectUtility.AddControllerToGameObject<BattleResultConditionItemUIController>(p1);
 		m_starCtrlList.Add(battleResultConditionItemUIController);
 		AddProcess(battleResultConditionItemUIController);
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		m_collection = _1;
+		m_collection = p1;
 		if (!m_collection.needAppraise)
 		{
 			return;
 		}
 		List<int> list = new List<int>();
-		for (int i = 0; i < _1.starFlagList.Count; i++)
+		for (int i = 0; i < p1.starFlagList.Count; i++)
 		{
-			m_starCtrlList.get_Item(i).UpdateView(_1.starStrList.get_Item(i), _1.starFlagList.get_Item(i));
-			if (_1.starFlagList.get_Item(i))
+			m_starCtrlList.get_Item(i).UpdateView(p1.starStrList.get_Item(i), p1.starFlagList.get_Item(i));
+			if (p1.starFlagList.get_Item(i))
 			{
 				if (list.Count > 0)
 				{

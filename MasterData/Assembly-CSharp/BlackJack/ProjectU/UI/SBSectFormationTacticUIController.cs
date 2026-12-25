@@ -79,9 +79,9 @@ public class SBSectFormationTacticUIController : UIControllerBase
 	[AutoBind("./DraggingRoot", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_draggingRoot;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -96,7 +96,7 @@ public class SBSectFormationTacticUIController : UIControllerBase
 		{
 			GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_heroItemTemplate, m_draggingRoot.transform);
 			m_draggingItemCtrl = gameObject.GetComponent<SBSectFormationTacticHeroItemController>();
-			m_draggingItemCtrl.SetActiveSafely(_1: false);
+			m_draggingItemCtrl.SetActiveSafely(p2: false);
 		}
 		GameObjectUtility.AddControllerToGameObject<SBSectFormationTacticItemController>(m_adjustTacticItemTemplate);
 		foreach (ConfigDataSBSectActorAiTacticInfo item in ConfigDataLoader.Instance.GetAllConfigDataSBSectActorAiTacticInfoEx())
@@ -113,11 +113,11 @@ public class SBSectFormationTacticUIController : UIControllerBase
 		m_adjustBackBGButton.AddClickListener(OnClickCloseAdjustPanel);
 	}
 
-	public void UpdateView(List<SBSectFormationUITask.FormationActorTacticInfo> _1, int _1)
+	public void UpdateView(List<SBSectFormationUITask.FormationActorTacticInfo> p1, int p2)
 	{
-		m_maxCharacterCount = _1;
+		m_maxCharacterCount = p2;
 		m_tacticInfoList.Clear();
-		foreach (SBSectFormationUITask.FormationActorTacticInfo item in _1)
+		foreach (SBSectFormationUITask.FormationActorTacticInfo item in p1)
 		{
 			m_tacticInfoList.Add(item.Clone());
 		}
@@ -138,8 +138,8 @@ public class SBSectFormationTacticUIController : UIControllerBase
 		m_orderItemGroup2.SetActiveSafely(m_maxCharacterCount > 5);
 		for (int i = 0; i < m_maxCharacterCount; i++)
 		{
-			SBSectFormationTacticOrderItemController sBSectFormationTacticOrderItemController = m_orderItemPool.Allocate(out var , (i < 5) ? m_orderItemGroup1 : m_orderItemGroup2);
-			if ()
+			SBSectFormationTacticOrderItemController sBSectFormationTacticOrderItemController = m_orderItemPool.Allocate(out var p, (i < 5) ? m_orderItemGroup1 : m_orderItemGroup2);
+			if (p)
 			{
 				sBSectFormationTacticOrderItemController.EventOnDragBegin += OnOrderItemDragBegin;
 				sBSectFormationTacticOrderItemController.EventOnDrag += OnOrderItemDrag;
@@ -152,80 +152,80 @@ public class SBSectFormationTacticUIController : UIControllerBase
 		}
 	}
 
-	private void OnOrderItemClick(SBSectFormationTacticOrderItemController _1)
+	private void OnOrderItemClick(SBSectFormationTacticOrderItemController p1)
 	{
-		OpenAdjustPanel(_1.TacticInfo);
+		OpenAdjustPanel(p1.TacticInfo);
 	}
 
-	private void OnOrderItemDragBegin(SBSectFormationTacticOrderItemController _1)
+	private void OnOrderItemDragBegin(SBSectFormationTacticOrderItemController p1)
 	{
-		if (_1.TacticInfo != null)
+		if (p1.TacticInfo != null)
 		{
-			m_lastDragOrderItemCtrl = _1;
-			m_lastDragOrderItemCtrl.SetStateOnDrag(_1: true);
+			m_lastDragOrderItemCtrl = p1;
+			m_lastDragOrderItemCtrl.SetStateOnDrag(p1: true);
 			m_uiCamera = null;
-			m_draggingItemCtrl.UpdateView(_1.TacticInfo);
-			m_draggingItemCtrl.SetActiveSafely(_1: true);
+			m_draggingItemCtrl.UpdateView(p1.TacticInfo);
+			m_draggingItemCtrl.SetActiveSafely(p2: true);
 		}
 	}
 
-	private void OnOrderItemDrag(SBSectFormationTacticOrderItemController _1, Vector2 _1)
+	private void OnOrderItemDrag(SBSectFormationTacticOrderItemController p1, Vector2 p2)
 	{
 		if (!(m_lastDragOrderItemCtrl == null))
 		{
-			SetDragOrganItemPos(_1);
+			SetDragOrganItemPos(p2);
 		}
 	}
 
-	private void OnOrderItemDragEnd(SBSectFormationTacticOrderItemController _1)
+	private void OnOrderItemDragEnd(SBSectFormationTacticOrderItemController p1)
 	{
 		if (!(m_lastDragOrderItemCtrl == null))
 		{
 			m_uiCamera = null;
-			m_lastDragOrderItemCtrl.SetStateOnDrag(_1: false);
+			m_lastDragOrderItemCtrl.SetStateOnDrag(p1: false);
 			m_lastDragOrderItemCtrl = null;
-			m_draggingItemCtrl.SetActiveSafely(_1: false);
+			m_draggingItemCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnOrderItemDrop(SBSectFormationTacticOrderItemController _1)
+	private void OnOrderItemDrop(SBSectFormationTacticOrderItemController p1)
 	{
-		if (!(m_lastDragOrderItemCtrl == null) && _1.TacticInfo != null)
+		if (!(m_lastDragOrderItemCtrl == null) && p1.TacticInfo != null)
 		{
-			SwapTacticInfo(m_lastDragOrderItemCtrl.Index, _1.Index);
+			SwapTacticInfo(m_lastDragOrderItemCtrl.Index, p1.Index);
 			UpdateOrderItemList();
 		}
 	}
 
-	private void SetDragOrganItemPos(Vector2 _1)
+	private void SetDragOrganItemPos(Vector2 p1)
 	{
 		Transform transform = m_draggingItemCtrl.transform;
 		if (m_uiCamera == null)
 		{
 			m_uiCamera = GetComponentInParent<Camera>();
 		}
-		if (RectTransformUtility.ScreenPointToWorldPointInRectangle(transform.parent as RectTransform, _1, m_uiCamera, out var worldPoint))
+		if (RectTransformUtility.ScreenPointToWorldPointInRectangle(transform.parent as RectTransform, p1, m_uiCamera, out var worldPoint))
 		{
 			transform.position = worldPoint;
 		}
 	}
 
-	private void SwapTacticInfo(int _1, int _1)
+	private void SwapTacticInfo(int p1, int p2)
 	{
-		if (_1 != _1 && _1 < m_tacticInfoList.Count && _1 < m_tacticInfoList.Count)
+		if (p1 != p2 && p1 < m_tacticInfoList.Count && p2 < m_tacticInfoList.Count)
 		{
-			SBSectFormationUITask.FormationActorTacticInfo value = m_tacticInfoList.get_Item(_1);
-			m_tacticInfoList.set_Item(_1, m_tacticInfoList.get_Item(_1));
-			m_tacticInfoList.set_Item(_1, value);
-			int actionValue = m_tacticInfoList.get_Item(_1).ActionValue;
-			m_tacticInfoList.get_Item(_1).ActionValue = m_tacticInfoList.get_Item(_1).ActionValue;
-			m_tacticInfoList.get_Item(_1).ActionValue = actionValue;
+			SBSectFormationUITask.FormationActorTacticInfo value = m_tacticInfoList.get_Item(p1);
+			m_tacticInfoList.set_Item(p1, m_tacticInfoList.get_Item(p2));
+			m_tacticInfoList.set_Item(p2, value);
+			int actionValue = m_tacticInfoList.get_Item(p1).ActionValue;
+			m_tacticInfoList.get_Item(p1).ActionValue = m_tacticInfoList.get_Item(p2).ActionValue;
+			m_tacticInfoList.get_Item(p2).ActionValue = actionValue;
 		}
 	}
 
-	private void OpenAdjustPanel(SBSectFormationUITask.FormationActorTacticInfo _1)
+	private void OpenAdjustPanel(SBSectFormationUITask.FormationActorTacticInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
@@ -234,8 +234,8 @@ public class SBSectFormationTacticUIController : UIControllerBase
 		m_heroItemPool.Deactive();
 		foreach (SBSectFormationUITask.FormationActorTacticInfo tacticInfo in m_tacticInfoList)
 		{
-			SBSectFormationTacticHeroItemController ctrl = m_heroItemPool.Allocate(out var _2, m_adjustHeroItemGroup);
-			if (_2)
+			SBSectFormationTacticHeroItemController ctrl = m_heroItemPool.Allocate(out var p2, m_adjustHeroItemGroup);
+			if (p2)
 			{
 				ctrl.m_button.AddClickListener(() =>
 				{
@@ -243,13 +243,13 @@ public class SBSectFormationTacticUIController : UIControllerBase
 				});
 			}
 			ctrl.UpdateView(tacticInfo);
-			ctrl.SetSelect(tacticInfo.CharId == _1.CharId);
-			if (tacticInfo.CharId == _1.CharId)
+			ctrl.SetSelect(tacticInfo.CharId == p1.CharId);
+			if (tacticInfo.CharId == p1.CharId)
 			{
 				m_selectedHeroItemCtrl = ctrl;
 			}
 		}
-		UpdateSelectedTacticItemInfo(_1: true);
+		UpdateSelectedTacticItemInfo(p1: true);
 	}
 
 	private void OnClickCloseAdjustPanel()
@@ -258,27 +258,27 @@ public class SBSectFormationTacticUIController : UIControllerBase
 		UpdateOrderItemList();
 	}
 
-	private void OnClickAdjustHeroItem(SBSectFormationTacticHeroItemController _1)
+	private void OnClickAdjustHeroItem(SBSectFormationTacticHeroItemController p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
 			if (m_selectedHeroItemCtrl != null)
 			{
-				m_selectedHeroItemCtrl.SetSelect(_1: false);
+				m_selectedHeroItemCtrl.SetSelect(p1: false);
 			}
-			m_selectedHeroItemCtrl = _1;
-			m_selectedHeroItemCtrl.SetSelect(_1: true);
-			UpdateSelectedTacticItemInfo(_1: true);
+			m_selectedHeroItemCtrl = p1;
+			m_selectedHeroItemCtrl.SetSelect(p1: true);
+			UpdateSelectedTacticItemInfo(p1: true);
 		}
 	}
 
-	private void UpdateSelectedTacticItemInfo(bool _1)
+	private void UpdateSelectedTacticItemInfo(bool p1)
 	{
 		if (m_selectedHeroItemCtrl == null || m_selectedHeroItemCtrl.TacticInfo == null)
 		{
 			return;
 		}
-		if (_1)
+		if (p1)
 		{
 			m_adjustTacticScrollRect.ScrollToTop();
 		}
@@ -287,12 +287,12 @@ public class SBSectFormationTacticUIController : UIControllerBase
 		{
 			if (m_selectedHeroItemCtrl.TacticInfo.TacticId == tacticItemCtrl.TacticConfig.ID)
 			{
-				tacticItemCtrl.SetSelect(_1: true);
+				tacticItemCtrl.SetSelect(p1: true);
 				configDataSBSectActorAiTacticInfo = tacticItemCtrl.TacticConfig;
 			}
 			else
 			{
-				tacticItemCtrl.SetSelect(_1: false);
+				tacticItemCtrl.SetSelect(p1: false);
 			}
 		}
 		m_adjustTacticDescScrollRect.ScrollToTop();
@@ -302,12 +302,12 @@ public class SBSectFormationTacticUIController : UIControllerBase
 		}
 	}
 
-	private void OnClickTacticItem(SBSectFormationTacticItemController _1)
+	private void OnClickTacticItem(SBSectFormationTacticItemController p1)
 	{
-		if (!(_1 == null) && m_selectedHeroItemCtrl.TacticInfo.TacticId != _1.TacticConfig.ID)
+		if (!(p1 == null) && m_selectedHeroItemCtrl.TacticInfo.TacticId != p1.TacticConfig.ID)
 		{
-			m_selectedHeroItemCtrl.TacticInfo.TacticId = _1.TacticConfig.ID;
-			UpdateSelectedTacticItemInfo(_1: false);
+			m_selectedHeroItemCtrl.TacticInfo.TacticId = p1.TacticConfig.ID;
+			UpdateSelectedTacticItemInfo(p1: false);
 		}
 	}
 }

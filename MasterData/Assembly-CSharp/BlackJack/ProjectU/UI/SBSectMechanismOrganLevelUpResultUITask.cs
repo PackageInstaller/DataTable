@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SBSectMechanismOrganLevelUpResultUITask(string _1) : UITask(typeof(SBSectMechanismOrganLevelUpResultUITask).Name)
+public class SBSectMechanismOrganLevelUpResultUITask(string p1) : UITask(typeof(SBSectMechanismOrganLevelUpResultUITask).Name)
 {
 	private const string ParamKey_CurOrganLevelId = "CurOrganLevelId";
 
@@ -43,18 +43,18 @@ public class SBSectMechanismOrganLevelUpResultUITask(string _1) : UITask(typeof(
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SBSectMechanismOrganLevelUpResultUITask StartUITask(UIIntent _1, int _1, int _1)
+	public static SBSectMechanismOrganLevelUpResultUITask StartUITask(UIIntent p1, int p2, int p3)
 	{
-		ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganLevelInfo(_1);
-		ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganLevelInfo(_1);
+		ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganLevelInfo(p2);
+		ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganLevelInfo(p3);
 		if (configDataSelfBuildSectOrganLevelInfo.OrganId != configDataSelfBuildSectOrganLevelInfo2.OrganId)
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectMechanismOrganLevelUpResultUITask).Name);
-		uIIntentReturnable.SetParam("CurOrganLevelId", _1);
-		uIIntentReturnable.SetParam("PreOrganLevelId", _1);
-		SBSectMechanismOrganLevelUpResultUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as SBSectMechanismOrganLevelUpResultUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SBSectMechanismOrganLevelUpResultUITask).Name);
+		uIIntentReturnable.SetParam("CurOrganLevelId", p2);
+		uIIntentReturnable.SetParam("PreOrganLevelId", p3);
+		SBSectMechanismOrganLevelUpResultUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as SBSectMechanismOrganLevelUpResultUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start SBSectMechanismOrganLevelUpResultUITask failed.");
@@ -62,22 +62,22 @@ public class SBSectMechanismOrganLevelUpResultUITask(string _1) : UITask(typeof(
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -125,36 +125,36 @@ public class SBSectMechanismOrganLevelUpResultUITask(string _1) : UITask(typeof(
 		m_mainCtrl.UpdatePanel(m_curOrganLevelId, m_preOrganLevelId);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectMechanismOrganLevelUpResultUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnSkillDetailLinkClick(string _1, string _1)
+	private void OnSkillDetailLinkClick(string p1, string p2)
 	{
 		Debug.Log("SBSectMechanismOrganLevelUpResultUITask.OnSkillDetailLinkClick");
-		SBSectMechanismUIUtil.ShowSkillDescLink(_1, _1, m_mainCtrl.gameObject);
+		SBSectMechanismUIUtil.ShowSkillDescLink(p1, p2, m_mainCtrl.gameObject);
 	}
 
-	private void OnOrganSkillItemClick(int _1, SkillTypeEnum _1)
+	private void OnOrganSkillItemClick(int p1, SkillTypeEnum p2)
 	{
 		Debug.Log("SBSectMechanismUITask.OnOrganSkillItemClick");
 		ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganLevelInfo(m_curOrganLevelId);
-		SBSectMechanismOrganSkillUITask.StartUITask(m_currIntent, configDataSelfBuildSectOrganLevelInfo.OrganId, _1, _1);
+		SBSectMechanismOrganSkillUITask.StartUITask(m_currIntent, configDataSelfBuildSectOrganLevelInfo.OrganId, p1, p2);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_curOrganLevelId = uIIntentCustom.GetStructParam<int>("CurOrganLevelId");
 			m_preOrganLevelId = uIIntentCustom.GetStructParam<int>("PreOrganLevelId");

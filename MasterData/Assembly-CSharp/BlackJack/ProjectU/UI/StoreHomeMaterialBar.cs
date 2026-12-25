@@ -84,12 +84,12 @@ public class StoreHomeMaterialBar : UIControllerBase
 		{
 			if (i >= m_showHomeMaterialIds.Length)
 			{
-				m_materialInfos[i].Item3.gameObject.SetActiveSafely(_1: false);
+				m_materialInfos[i].Item3.gameObject.SetActiveSafely(p2: false);
 				continue;
 			}
-			m_materialInfos[i].Item3.gameObject.SetActiveSafely(_1: true);
-			int num = PlayerContext.GamePlayer._0024Qtd(m_showHomeMaterialIds[i], ItemType.ItemType_HomeMaterial);
-			m_materialInfos[i].Item2.SetTextSafely(num);
+			m_materialInfos[i].Item3.gameObject.SetActiveSafely(p2: true);
+			int p = PlayerContext.GamePlayer._0024Sud(m_showHomeMaterialIds[i], ItemType.ItemType_HomeMaterial);
+			m_materialInfos[i].Item2.SetTextSafely(p);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataItemInfo(m_showHomeMaterialIds[i]);
 			if (configDataItemInfo != null)
 			{

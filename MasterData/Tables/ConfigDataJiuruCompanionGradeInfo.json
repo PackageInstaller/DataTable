@@ -243,5 +243,40 @@
     "PreGradeId": 7005,
     "ActivityId": 267219,
     "NameStrKey": "ST:218567"
+  },
+  {
+    "ID": 8001,
+    "ActivityId": 267536,
+    "NameStrKey": "ST:218562"
+  },
+  {
+    "ID": 8002,
+    "PreGradeId": 8001,
+    "ActivityId": 267536,
+    "NameStrKey": "ST:218563"
+  },
+  {
+    "ID": 8003,
+    "PreGradeId": 8002,
+    "ActivityId": 267536,
+    "NameStrKey": "ST:218564"
+  },
+  {
+    "ID": 8004,
+    "PreGradeId": 8003,
+    "ActivityId": 267536,
+    "NameStrKey": "ST:218565"
+  },
+  {
+    "ID": 8005,
+    "PreGradeId": 8004,
+    "ActivityId": 267536,
+    "NameStrKey": "ST:218566"
+  },
+  {
+    "ID": 8006,
+    "PreGradeId": 8005,
+    "ActivityId": 267536,
+    "NameStrKey": "ST:218567"
   }
 ]

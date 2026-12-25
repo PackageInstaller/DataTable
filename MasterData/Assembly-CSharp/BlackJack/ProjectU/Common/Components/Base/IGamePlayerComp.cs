@@ -4,13 +4,13 @@ public interface IGamePlayerComp
 {
 	string GetName();
 
-	void _0024ZVd();
+	void _0024Bxd();
 
 	bool Init();
 
-	bool _0024VSd();
+	bool _0024XTd();
 
-	bool _0024Kvd();
+	bool _0024Mwd();
 
-	void _0024DUd(uint _1);
+	void _0024FVd(uint p1);
 }

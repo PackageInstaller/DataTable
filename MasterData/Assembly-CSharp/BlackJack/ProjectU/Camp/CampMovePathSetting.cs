@@ -44,18 +44,18 @@ internal class CampMovePathSetting : MonoBehaviour
 		Nodes = GetComponentsInChildren<CampMovePathNode>();
 	}
 
-	public void Begin(Transform _1, Action<CampMovePathNode> _1, Action<CampMovePathNode> _1)
+	public void Begin(Transform p1, Action<CampMovePathNode> p2, Action<CampMovePathNode> p3)
 	{
 		CurNodeIdx = 0;
 		mCurStayTime = 0f;
 		mStaying = true;
 		Return = false;
-		onStayBegin = _1;
-		onMoveBegin = _1;
+		onStayBegin = p2;
+		onMoveBegin = p3;
 		if (CurNodeIdx >= 0 && CurNodeIdx < Nodes.Length)
 		{
 			CampMovePathNode campMovePathNode = Nodes[CurNodeIdx];
-			_1.position = campMovePathNode.transform.position;
+			p1.position = campMovePathNode.transform.position;
 		}
 	}
 
@@ -64,14 +64,14 @@ internal class CampMovePathSetting : MonoBehaviour
 		CurNodeIdx = -1;
 	}
 
-	public void UpdateMove(Transform _1, float _1, float _1)
+	public void UpdateMove(Transform p1, float p2, float p3)
 	{
 		if (CurNodeIdx < 0 || CurNodeIdx >= Nodes.Length)
 		{
 			return;
 		}
 		CampMovePathNode campMovePathNode = Nodes[CurNodeIdx];
-		float num = _1;
+		float num = p2;
 		CampMovePathNode campMovePathNode2 = null;
 		if (Return)
 		{
@@ -108,29 +108,29 @@ internal class CampMovePathSetting : MonoBehaviour
 		}
 		if (mStaying)
 		{
-			mCurStayTime += _1;
+			mCurStayTime += p3;
 			if (mCurStayTime > campMovePathNode.StayTime)
 			{
 				BeginMoveToNextNode();
-				Vector3 vector = campMovePathNode2.transform.position - _1.position;
+				Vector3 vector = campMovePathNode2.transform.position - p1.position;
 				vector.y = 0f;
 				if (vector.sqrMagnitude > 0f)
 				{
-					_1.forward = vector.normalized;
+					p1.forward = vector.normalized;
 				}
 			}
 		}
 		else
 		{
-			Vector3 vector2 = campMovePathNode2.transform.position - _1.position;
-			float num2 = _1 * num;
+			Vector3 vector2 = campMovePathNode2.transform.position - p1.position;
+			float num2 = p3 * num;
 			if (vector2.sqrMagnitude < num2 * num2)
 			{
 				OnReachNextNode();
 			}
 			else
 			{
-				_1.position = Vector3.MoveTowards(_1.position, campMovePathNode2.transform.position, num2);
+				p1.position = Vector3.MoveTowards(p1.position, campMovePathNode2.transform.position, num2);
 			}
 		}
 	}

@@ -105,15 +105,15 @@ public sealed class ConfigDataActivityInteractAction : IMessage<ConfigDataActivi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataActivityInteractAction(ConfigDataActivityInteractAction _1)
+	public ConfigDataActivityInteractAction(ConfigDataActivityInteractAction p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		Sound_ = _1.Sound_;
-		Time_ = _1.Time_;
-		ValidStayAnimation_ = _1.ValidStayAnimation_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		Sound_ = p1.Sound_;
+		Time_ = p1.Time_;
+		ValidStayAnimation_ = p1.ValidStayAnimation_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ConfigDataActivityInteractAction : IMessage<ConfigDataActivi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataActivityInteractAction);
+		return Equals(p1 as ConfigDataActivityInteractAction);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataActivityInteractAction _1)
+	public bool Equals(ConfigDataActivityInteractAction p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (Sound != _1.Sound)
+		if (Sound != p1.Sound)
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Time, _1.Time))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Time, p1.Time))
 		{
 			return false;
 		}
-		if (!ValidStayAnimation_.Equals(_1.ValidStayAnimation_))
+		if (!ValidStayAnimation_.Equals(p1.ValidStayAnimation_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ConfigDataActivityInteractAction : IMessage<ConfigDataActivi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (Sound.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Sound);
+			p1.WriteRawTag(34);
+			p1.WriteString(Sound);
 		}
 		if (Time != 0f)
 		{
-			_1.WriteRawTag(45);
-			_1.WriteFloat(Time);
+			p1.WriteRawTag(45);
+			p1.WriteFloat(Time);
 		}
-		ValidStayAnimation_.WriteTo(_1, _repeated_ValidStayAnimation_codec);
+		ValidStayAnimation_.WriteTo(p1, _repeated_ValidStayAnimation_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,32 +255,32 @@ public sealed class ConfigDataActivityInteractAction : IMessage<ConfigDataActivi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataActivityInteractAction _1)
+	public void MergeFrom(ConfigDataActivityInteractAction p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Name.Length != 0)
+		if (p1.Name.Length != 0)
 		{
-			Name = _1.Name;
+			Name = p1.Name;
 		}
-		if (_1.Sound.Length != 0)
+		if (p1.Sound.Length != 0)
 		{
-			Sound = _1.Sound;
+			Sound = p1.Sound;
 		}
-		if (_1.Time != 0f)
+		if (p1.Time != 0f)
 		{
-			Time = _1.Time;
+			Time = p1.Time;
 		}
 		if (ValidStayAnimation_ == CommonFields.DefaultStrings)
 		{
 			ValidStayAnimation_ = CommonFields.TempStrings;
-			ValidStayAnimation_.Add(_1.ValidStayAnimation_);
+			ValidStayAnimation_.Add(p1.ValidStayAnimation_);
 			if (ValidStayAnimation_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -292,39 +292,39 @@ public sealed class ConfigDataActivityInteractAction : IMessage<ConfigDataActivi
 		}
 		else
 		{
-			ValidStayAnimation_.Add(_1.ValidStayAnimation_);
+			ValidStayAnimation_.Add(p1.ValidStayAnimation_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				Sound = string.Intern(_1.ReadString());
+				Sound = string.Intern(p1.ReadString());
 				break;
 			case 45u:
-				Time = _1.ReadFloat();
+				Time = p1.ReadFloat();
 				break;
 			case 50u:
 				if (ValidStayAnimation_ == CommonFields.DefaultStrings)
 				{
 					ValidStayAnimation_ = CommonFields.TempStrings;
-					ValidStayAnimation_.AddEntriesFrom(_1, _repeated_ValidStayAnimation_codec);
+					ValidStayAnimation_.AddEntriesFrom(p1, _repeated_ValidStayAnimation_codec);
 					if (ValidStayAnimation_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -336,7 +336,7 @@ public sealed class ConfigDataActivityInteractAction : IMessage<ConfigDataActivi
 				}
 				else
 				{
-					ValidStayAnimation_.AddEntriesFrom(_1, _repeated_ValidStayAnimation_codec);
+					ValidStayAnimation_.AddEntriesFrom(p1, _repeated_ValidStayAnimation_codec);
 				}
 				break;
 			}

@@ -67,29 +67,29 @@ public class DelegateMissionItemUIController : UIControllerBase
 	public void EraseRedPoint()
 	{
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		DistrictType districtType = DistrictType.DistrictType_None;
-		if (projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_DelegateMission, (int)districtType, missionId))
+		DistrictType p = DistrictType.DistrictType_None;
+		if (projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_DelegateMission, (int)p, missionId))
 		{
-			projectUPlayerContext.GamePlayer._0024Uzd(GameFunctionType.GameFunctionType_DelegateMission, m_missionId);
+			projectUPlayerContext.GamePlayer._0024WaD(GameFunctionType.GameFunctionType_DelegateMission, m_missionId);
 			projectUPlayerContext.SaveRedPointData();
-			m_redMarkObj.SetActiveSafely(_1: false);
-			Singleton<EventManager>.Instance._0024VNb(EventID.LocalRedPointUpdate, 91);
+			m_redMarkObj.SetActiveSafely(p2: false);
+			Singleton<EventManager>.Instance._0024BOb(EventID.LocalRedPointUpdate, 91);
 		}
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectObj.SetActiveSafely(_1);
+		m_selectObj.SetActiveSafely(p1);
 	}
 
-	public void UpdateView(int _1, bool _1)
+	public void UpdateView(int p1, bool p2)
 	{
-		m_missionId = _1;
+		m_missionId = p1;
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		DistrictType districtType = DistrictType.DistrictType_None;
-		m_redMarkObj.SetActiveSafely(projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_DelegateMission, (int)districtType, _1));
-		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1);
-		if (_1)
+		DistrictType p3 = DistrictType.DistrictType_None;
+		m_redMarkObj.SetActiveSafely(projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_DelegateMission, (int)p3, p1));
+		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1);
+		if (p2)
 		{
 			RefreshMainState(configDataDelegateMissionInfo);
 		}
@@ -97,65 +97,65 @@ public class DelegateMissionItemUIController : UIControllerBase
 		{
 			RefreshLockedView(configDataDelegateMissionInfo);
 		}
-		m_nameText.text = ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(configDataDelegateMissionInfo.NameStrKey);
 		m_timeText.text = UIUtility.TimeSpanToString3(new TimeSpan(configDataDelegateMissionInfo.CompleteTime / 60, configDataDelegateMissionInfo.CompleteTime % 60, 0));
 		m_prestigeText.text = configDataDelegateMissionInfo.Prestige.ToString();
 		RefreshDropIcon(configDataDelegateMissionInfo);
 	}
 
-	private void RefreshLockedView(ConfigDataDelegateMissionInfo _1)
+	private void RefreshLockedView(ConfigDataDelegateMissionInfo p1)
 	{
 		bool flag = false;
-		if (_1.MissionShowType == MissionShowType.MissionShowType_PlayerLevel)
+		if (p1.MissionShowType == MissionShowType.MissionShowType_PlayerLevel)
 		{
-			if (GameStaticVar.gamePlayer._0024uiD() >= _1.MissionShowParam1)
+			if (GameStaticVar.gamePlayer._0024wjD() >= p1.MissionShowParam1)
 			{
 				flag = true;
 			}
 		}
-		else if (_1.MissionShowType == MissionShowType.MissionShowType_PrestigeLevel && (int)GameStaticVar.gamePlayer._0024IxD((DistrictType)_1.MissionShowParam1) >= _1.MissionShowParam2)
+		else if (p1.MissionShowType == MissionShowType.MissionShowType_PrestigeLevel && (int)GameStaticVar.gamePlayer._0024KyD((DistrictType)p1.MissionShowParam1) >= p1.MissionShowParam2)
 		{
 			flag = true;
 		}
-		DelegateUnlockCondInfo delegateUnlockCondInfo = (flag ? _1.UnlockConditions.GetValueSafely(0) : null);
+		DelegateUnlockCondInfo delegateUnlockCondInfo = (flag ? p1.UnlockConditions.GetValueSafely(0) : null);
 		if (delegateUnlockCondInfo != null)
 		{
-			m_mainStateCtrl.SetActiveSafely(_1: true);
+			m_mainStateCtrl.SetActiveSafely(p2: true);
 			m_mainStateCtrl.SetToUIStateExtra("Lock");
 			if (delegateUnlockCondInfo.ConditionType == DelegateUnlockType.DelegateUnlockType_PrestigeLevel)
 			{
-				m_lockCondText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DelegateLockCondPrestige);
+				m_lockCondText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_DelegateLockCondPrestige);
 				m_lockText.text = ConfigDataLoader.Instance.GetConfigDataPrestigeLevelInfo(delegateUnlockCondInfo.P2).Name;
 			}
 			else if (delegateUnlockCondInfo.ConditionType == DelegateUnlockType.DelegateUnlockType_PlayerLevel)
 			{
-				m_lockCondText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DelegateLockCondPlayerLevel);
+				m_lockCondText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_DelegateLockCondPlayerLevel);
 				m_lockText.text = delegateUnlockCondInfo.P1.ToString();
 			}
 		}
 		else
 		{
-			m_mainStateCtrl.SetActiveSafely(_1: false);
+			m_mainStateCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void RefreshMainState(ConfigDataDelegateMissionInfo _1)
+	private void RefreshMainState(ConfigDataDelegateMissionInfo p1)
 	{
-		string stateName = GetStateName(_1);
+		string stateName = GetStateName(p1);
 		if (!string.IsNullOrEmpty(stateName))
 		{
-			m_mainStateCtrl.SetActiveSafely(_1: true);
+			m_mainStateCtrl.SetActiveSafely(p2: true);
 			m_mainStateCtrl.SetToUIStateExtra(stateName);
 		}
 		else
 		{
-			m_mainStateCtrl.SetActiveSafely(_1: false);
+			m_mainStateCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void RefreshDropIcon(ConfigDataDelegateMissionInfo _1)
+	private void RefreshDropIcon(ConfigDataDelegateMissionInfo p1)
 	{
-		Sprite sprite = AssetUtility.GetSprite(_1.DropIcon);
+		Sprite sprite = AssetUtility.GetSprite(p1.DropIcon);
 		if (sprite != null)
 		{
 			m_dropIcon.enabled = true;
@@ -167,21 +167,21 @@ public class DelegateMissionItemUIController : UIControllerBase
 		}
 	}
 
-	private string GetStateName(ConfigDataDelegateMissionInfo _1)
+	private string GetStateName(ConfigDataDelegateMissionInfo p1)
 	{
-		if (DelegateUIUtility.IsMissionAssist(_1))
+		if (DelegateUIUtility.IsMissionAssist(p1))
 		{
 			return "Assist";
 		}
-		if (DelegateUIUtility.IsMissionDaily(_1))
+		if (DelegateUIUtility.IsMissionDaily(p1))
 		{
 			return "Daily";
 		}
-		if (DelegateUIUtility.IsMissionUnique(_1))
+		if (DelegateUIUtility.IsMissionUnique(p1))
 		{
 			return "Unique";
 		}
-		if (DelegateUIUtility.IsMissionLimitDaily(_1))
+		if (DelegateUIUtility.IsMissionLimitDaily(p1))
 		{
 			return "Limite";
 		}

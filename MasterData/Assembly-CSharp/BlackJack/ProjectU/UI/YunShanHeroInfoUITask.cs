@@ -74,14 +74,14 @@ public class YunShanHeroInfoUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static YunShanHeroInfoUITask StartTask(UIIntent _1, int _1, int _1 = 0, UITab _1 = UITab.BasicInfo, Action _1 = null, Action _1 = null)
+	public static YunShanHeroInfoUITask StartTask(UIIntent p1, int p2, int p3 = 0, UITab p4 = UITab.BasicInfo, Action p5 = null, Action p6 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(YunShanHeroInfoUITask).Name);
-		uIIntentReturnable.SetParam("EntryID", _1);
-		uIIntentReturnable.SetParam("UITab", _1);
-		uIIntentReturnable.SetParam("CharId", _1);
-		uIIntentReturnable.SetParam("CloseAction", _1);
-		YunShanHeroInfoUITask yunShanHeroInfoUITask = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as YunShanHeroInfoUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(YunShanHeroInfoUITask).Name);
+		uIIntentReturnable.SetParam("EntryID", p2);
+		uIIntentReturnable.SetParam("UITab", p4);
+		uIIntentReturnable.SetParam("CharId", p3);
+		uIIntentReturnable.SetParam("CloseAction", p5);
+		YunShanHeroInfoUITask yunShanHeroInfoUITask = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p6) as YunShanHeroInfoUITask;
 		if (yunShanHeroInfoUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(YunShanHeroInfoUITask).Name);
@@ -89,34 +89,34 @@ public class YunShanHeroInfoUITask : UITask
 		return yunShanHeroInfoUITask;
 	}
 
-	public YunShanHeroInfoUITask(string _1)
-		: base(_1)
+	public YunShanHeroInfoUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>("EntryID");
 			m_initUITab = uIIntentCustom.GetStructParam<UITab>("UITab");
@@ -161,12 +161,12 @@ public class YunShanHeroInfoUITask : UITask
 	protected override void RegisterPlayerContextEvents()
 	{
 		base.RegisterPlayerContextEvents();
-		m_playerContext.GamePlayer._0024zOd(OnYunShanEventFinish);
+		m_playerContext.GamePlayer._0024bqd(OnYunShanEventFinish);
 	}
 
 	protected override void UnregisterPlayerContextEvents()
 	{
-		m_playerContext.GamePlayer._0024ZOd(OnYunShanEventFinish);
+		m_playerContext.GamePlayer._0024Bqd(OnYunShanEventFinish);
 		base.UnregisterPlayerContextEvents();
 	}
 
@@ -213,7 +213,7 @@ public class YunShanHeroInfoUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true));
 			m_mainCtrl.RefreshView(m_entryId, m_initCharId, m_initUITab);
 		}
 		else
@@ -222,9 +222,9 @@ public class YunShanHeroInfoUITask : UITask
 		}
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			m_mainCtrl.Dispose();
 			Pause();
@@ -238,12 +238,12 @@ public class YunShanHeroInfoUITask : UITask
 		});
 	}
 
-	private void OnEventOpenCharChangeSkill(IStaticActor _1)
+	private void OnEventOpenCharChangeSkill(IStaticActor p1)
 	{
-		if (_1 is StaticActor staticActor)
+		if (p1 is StaticActor p2)
 		{
 			SceneManager.Instance.PushLayer(m_layerArray[1]);
-			m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor, _1: true), CharacterSelectChgType.YunShan);
+			m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(p2, p2: true), CharacterSelectChgType.YunShan);
 		}
 	}
 
@@ -252,13 +252,13 @@ public class YunShanHeroInfoUITask : UITask
 		SceneManager.Instance.PopLayer(m_layerArray[1]);
 	}
 
-	private void OnEventCharacterSkillSelect(int _1, int _1, bool _1, bool _1, string _1)
+	private void OnEventCharacterSkillSelect(int p1, int p2, bool p3, bool p4, string p5)
 	{
 		m_mainCtrl.RefreshRight();
 		StaticActor staticActor = null;
-		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024PFe(m_entryId))
+		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024ahe(m_entryId))
 		{
-			if (item != null && item._0024MIC() == _1)
+			if (item != null && item._0024IJC() == p1)
 			{
 				staticActor = item as StaticActor;
 				break;
@@ -266,15 +266,15 @@ public class YunShanHeroInfoUITask : UITask
 		}
 		if (staticActor != null)
 		{
-			m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor, _1: true), CharacterSelectChgType.YunShan);
+			m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor, p2: true), CharacterSelectChgType.YunShan);
 		}
 	}
 
-	private void OnYunShanEventFinish(int _1, int _1)
+	private void OnYunShanEventFinish(int p1, int p2)
 	{
-		if (_1 == m_entryId)
+		if (p1 == m_entryId)
 		{
-			CheckGuardUnlock(_1, _1);
+			CheckGuardUnlock(p1, p2);
 		}
 	}
 
@@ -282,10 +282,10 @@ public class YunShanHeroInfoUITask : UITask
 	{
 	}
 
-	private void CheckGuardUnlock(int _1, int _1)
+	private void CheckGuardUnlock(int p1, int p2)
 	{
-		ConfigDataYunShanEntryInfo configDataYunShanEntryInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEntryInfo(_1);
-		if (configDataYunShanEntryInfo != null && configDataYunShanEntryInfo.UnlockGuardEventId == _1)
+		ConfigDataYunShanEntryInfo configDataYunShanEntryInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEntryInfo(p1);
+		if (configDataYunShanEntryInfo != null && configDataYunShanEntryInfo.UnlockGuardEventId == p2)
 		{
 			UpdateView();
 		}

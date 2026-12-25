@@ -68,7 +68,7 @@ public class JiuRuCompanionUIController : UIControllerBase
 		GameObjectUtility.AddControllerToGameObject<JiuRuCompanionRewardIconUIController>(m_rewardIconObj);
 		GameObjectUtility.AddControllerToGameObject<JiuRuCompanionRewardItemUIController>(m_rewardItemObj.gameObject).CreateItem(m_rewardIconObj);
 		m_rewardPool.Setup(m_rewardItemObj.gameObject, m_rewardRoot.gameObject);
-		m_rewardItemObj.SetActiveSafely(_1: false);
+		m_rewardItemObj.SetActiveSafely(p2: false);
 		m_levelItemList.Clear();
 		m_leveTabList.Clear();
 		foreach (GameObject child in m_levelItemRoot.GetChildren())
@@ -83,20 +83,20 @@ public class JiuRuCompanionUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
 	public UIProcess GetLevelCompUIProcess()
 	{
 		List<UIPlayingEffectInfo> list = new List<UIPlayingEffectInfo>();
-		Dictionary<int, JiuruCompanionEnterInfo> dictionary = GameStaticVar.gamePlayer._0024pXd();
+		Dictionary<int, JiuruCompanionEnterInfo> dictionary = GameStaticVar.gamePlayer._0024rYd();
 		foreach (JiuRuCompanionLevelItemUIController levelItem in m_levelItemList)
 		{
 			if (!dictionary.ContainsKey(levelItem.Type))
 			{
-				list.Add(new UIPlayingEffectInfo(levelItem.m_selectStateCtrl, "LevelUp", false, true));
+				list.Add(new UIPlayingEffectInfo(levelItem.m_selectStateCtrl, "LevelUp", p3: false, p4: true));
 			}
 		}
 		if (list.Count > 0)
@@ -106,99 +106,99 @@ public class JiuRuCompanionUIController : UIControllerBase
 		return null;
 	}
 
-	public void InitPanel(int _1, List<int> _1, List<JiuruCompanionEnterType> _1, List<int> _1, int _1)
+	public void InitPanel(int p1, List<int> p2, List<JiuruCompanionEnterType> p3, List<int> p4, int p5)
 	{
 		m_rewardPool.Deactive();
 		m_rewardItemList.Clear();
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
 			ConfigDataJiuruCompanionGradeInfo configDataJiuruCompanionGradeInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionGradeInfo(item);
-			bool _2 = false;
-			JiuRuCompanionRewardItemUIController jiuRuCompanionRewardItemUIController = m_rewardPool.Allocate(out _2);
-			if (_2)
+			bool p6 = false;
+			JiuRuCompanionRewardItemUIController jiuRuCompanionRewardItemUIController = m_rewardPool.Allocate(out p6);
+			if (p6)
 			{
 				jiuRuCompanionRewardItemUIController.Init(configDataJiuruCompanionGradeInfo.ID);
 			}
 			m_rewardItemList.Add(jiuRuCompanionRewardItemUIController);
 		}
 		float y = m_rewardRoot.GetComponent<GridLayoutGroup>().cellSize.y;
-		int num = _1.IndexOf(_1);
-		float y2 = Mathf.Min((float)_1.Count * y - m_rewardRoot.rect.height, (float)num * y);
+		int num = p2.IndexOf(p1);
+		float y2 = Mathf.Min((float)p2.Count * y - m_rewardRoot.rect.height, (float)num * y);
 		Vector2 anchoredPosition = m_rewardRoot.anchoredPosition;
 		anchoredPosition.y = y2;
 		m_rewardRoot.anchoredPosition = anchoredPosition;
 		for (int i = 0; i < m_levelItemList.Count; i++)
 		{
-			if (i < _1.Count)
+			if (i < p3.Count)
 			{
-				m_levelItemList.get_Item(i).SetActiveSafely(_1: true);
-				m_levelItemList.get_Item(i).InitItem(_1.get_Item(i));
+				m_levelItemList.get_Item(i).SetActiveSafely(p2: true);
+				m_levelItemList.get_Item(i).InitItem(p3.get_Item(i));
 				m_levelItemList.get_Item(i).EventOnButtonClick += OnLevelItemClick;
 			}
 			else
 			{
-				m_levelItemList.get_Item(i).SetActiveSafely(_1: false);
+				m_levelItemList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 		for (int j = 0; j < m_leveTabList.Count; j++)
 		{
-			if (j < _1.Count)
+			if (j < p4.Count)
 			{
-				m_leveTabList.get_Item(j).SetActiveSafely(_1: true);
-				m_leveTabList.get_Item(j).Init(_1.get_Item(j));
+				m_leveTabList.get_Item(j).SetActiveSafely(p2: true);
+				m_leveTabList.get_Item(j).Init(p4.get_Item(j));
 				m_leveTabList.get_Item(j).EventOnButtonClick += OnLevelTabItemClick;
 			}
 			else
 			{
-				m_leveTabList.get_Item(j).SetActiveSafely(_1: false);
+				m_leveTabList.get_Item(j).SetActiveSafely(p2: false);
 			}
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(p5);
 		if (iLBOperationalActivityBase != null)
 		{
-			string arg = iLBOperationalActivityBase._0024RIe().ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
-			string arg2 = iLBOperationalActivityBase._0024sIe().ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
-			m_timeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTime), arg, arg2));
+			string arg = iLBOperationalActivityBase._0024Gke().ToString(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
+			string arg2 = iLBOperationalActivityBase._0024hke().ToString(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat));
+			m_timeText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityTime), arg, arg2));
 		}
 		else
 		{
-			m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityEnded));
+			m_timeText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityEnded));
 		}
-		ConfigDataEquipSeparatorTypeInfo equipSeparatorTypeInfoByActivity = EquipSeparatorWrapper.GetEquipSeparatorTypeInfoByActivity(OperationalActivityType.OperationalActivityType_JiuruCompanion, _1);
+		ConfigDataEquipSeparatorTypeInfo equipSeparatorTypeInfoByActivity = EquipSeparatorWrapper.GetEquipSeparatorTypeInfoByActivity(OperationalActivityType.OperationalActivityType_JiuruCompanion, p5);
 		m_equipSeparatorChuanGongObj.SetActiveSafely(equipSeparatorTypeInfoByActivity != null && equipSeparatorTypeInfoByActivity.CharKongFu > 0);
 	}
 
-	public void UpdatePanel(int _1, int _1)
+	public void UpdatePanel(int p1, int p2)
 	{
 		foreach (JiuRuCompanionLevelItemUIController levelItem in m_levelItemList)
 		{
-			levelItem.UpdateItem(_1, _1);
+			levelItem.UpdateItem(p1, p2);
 		}
 		foreach (JiuRuCompanionLevelTabItemUIController leveTab in m_leveTabList)
 		{
-			leveTab.RefreshItem(_1);
+			leveTab.RefreshItem(p1);
 		}
 		foreach (JiuRuCompanionRewardItemUIController rewardItem in m_rewardItemList)
 		{
-			rewardItem.UpdateItem(_1, _1);
+			rewardItem.UpdateItem(p1, p2);
 		}
-		Dictionary<int, JiuruCompanionEnterInfo> dictionary = GameStaticVar.gamePlayer._0024pXd();
+		Dictionary<int, JiuruCompanionEnterInfo> dictionary = GameStaticVar.gamePlayer._0024rYd();
 		m_resetButton.SetActiveSafely(dictionary.Count > 0);
 	}
 
-	private void OnLevelTabItemClick(int _1)
+	private void OnLevelTabItemClick(int p1)
 	{
 		if (EventOnLevelTabItemClick != null)
 		{
-			EventOnLevelTabItemClick(_1);
+			EventOnLevelTabItemClick(p1);
 		}
 	}
 
-	private void OnLevelItemClick(int _1)
+	private void OnLevelItemClick(int p1)
 	{
 		if (EventOnLevelItemClick != null)
 		{
-			EventOnLevelItemClick(_1);
+			EventOnLevelItemClick(p1);
 		}
 	}
 }

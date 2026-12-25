@@ -34,16 +34,16 @@ public class ChangeCampUIItemController : UIControllerBase
 
 	public event Action<ChangeCampUIItemController> EventOnClick;
 
-	public void ShowView(ConfigDataCampInfo _1, bool _1)
+	public void ShowView(ConfigDataCampInfo p1, bool p2)
 	{
-		m_config = _1;
-		m_isLock = !_1;
+		m_config = p1;
+		m_isLock = !p2;
 		ShowInternal();
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_stateController.SetToUIStateExtra(_1 ? "Selected" : "Unselected");
+		m_stateController.SetToUIStateExtra(p1 ? "Selected" : "Unselected");
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -60,7 +60,7 @@ public class ChangeCampUIItemController : UIControllerBase
 		m_stateController.SetToUIStateExtra(m_isLock ? "Lock" : "Unselected");
 		if (m_isLock)
 		{
-			m_lockText.text = ConfigDataUtils._0024MGb(m_config.UnlockInfoStrKey);
+			m_lockText.text = ConfigDataUtils._0024Shb(m_config.UnlockInfoStrKey);
 		}
 	}
 

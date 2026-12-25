@@ -61,12 +61,12 @@ public sealed class EnchantmentScrollSuitableCharacterList : IMessage<Enchantmen
 	}
 
 	[DebuggerNonUserCode]
-	public EnchantmentScrollSuitableCharacterList(EnchantmentScrollSuitableCharacterList _1)
+	public EnchantmentScrollSuitableCharacterList(EnchantmentScrollSuitableCharacterList p1)
 		: this()
 	{
-		CharacterID_ = _1.CharacterID_;
-		Percent_ = _1.Percent_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharacterID_ = p1.CharacterID_;
+		Percent_ = p1.Percent_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class EnchantmentScrollSuitableCharacterList : IMessage<Enchantmen
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as EnchantmentScrollSuitableCharacterList);
+		return Equals(p1 as EnchantmentScrollSuitableCharacterList);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(EnchantmentScrollSuitableCharacterList _1)
+	public bool Equals(EnchantmentScrollSuitableCharacterList p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharacterID != _1.CharacterID)
+		if (CharacterID != p1.CharacterID)
 		{
 			return false;
 		}
-		if (Percent != _1.Percent)
+		if (Percent != p1.Percent)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class EnchantmentScrollSuitableCharacterList : IMessage<Enchantmen
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharacterID != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharacterID);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharacterID);
 		}
 		if (Percent != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Percent);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Percent);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class EnchantmentScrollSuitableCharacterList : IMessage<Enchantmen
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(EnchantmentScrollSuitableCharacterList _1)
+	public void MergeFrom(EnchantmentScrollSuitableCharacterList p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharacterID != 0)
+			if (p1.CharacterID != 0)
 			{
-				CharacterID = _1.CharacterID;
+				CharacterID = p1.CharacterID;
 			}
-			if (_1.Percent != 0)
+			if (p1.Percent != 0)
 			{
-				Percent = _1.Percent;
+				Percent = p1.Percent;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharacterID = _1.ReadInt32();
+				CharacterID = p1.ReadInt32();
 				break;
 			case 16u:
-				Percent = _1.ReadInt32();
+				Percent = p1.ReadInt32();
 				break;
 			}
 		}

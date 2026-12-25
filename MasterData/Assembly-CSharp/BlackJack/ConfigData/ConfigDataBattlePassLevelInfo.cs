@@ -160,13 +160,13 @@ public sealed class ConfigDataBattlePassLevelInfo : IMessage<ConfigDataBattlePas
 		}
 	}
 
-	public static ConfigDataBattlePassLevelInfo GetBattlePassLevelInfo(int _1, int _1)
+	public static ConfigDataBattlePassLevelInfo GetBattlePassLevelInfo(int p1, int p2)
 	{
-		if (!BattlePassId2LevelInfoMap.TryGetValue(_1, out var value))
+		if (!BattlePassId2LevelInfoMap.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
-		if (!value.TryGetValue(_1, out var value2))
+		if (!value.TryGetValue(p2, out var value2))
 		{
 			return null;
 		}
@@ -179,18 +179,18 @@ public sealed class ConfigDataBattlePassLevelInfo : IMessage<ConfigDataBattlePas
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattlePassLevelInfo(ConfigDataBattlePassLevelInfo _1)
+	public ConfigDataBattlePassLevelInfo(ConfigDataBattlePassLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Level_ = _1.Level_;
-		NormalReward_ = _1.NormalReward_;
-		AdvanceReward_ = _1.AdvanceReward_;
-		BattlePassId_ = _1.BattlePassId_;
-		Price_ = _1.Price_;
-		Exp_ = _1.Exp_;
-		NextPreviewLevel_ = _1.NextPreviewLevel_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Level_ = p1.Level_;
+		NormalReward_ = p1.NormalReward_;
+		AdvanceReward_ = p1.AdvanceReward_;
+		BattlePassId_ = p1.BattlePassId_;
+		Price_ = p1.Price_;
+		Exp_ = p1.Exp_;
+		NextPreviewLevel_ = p1.NextPreviewLevel_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -200,55 +200,55 @@ public sealed class ConfigDataBattlePassLevelInfo : IMessage<ConfigDataBattlePas
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattlePassLevelInfo);
+		return Equals(p1 as ConfigDataBattlePassLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattlePassLevelInfo _1)
+	public bool Equals(ConfigDataBattlePassLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (NormalReward != _1.NormalReward)
+		if (NormalReward != p1.NormalReward)
 		{
 			return false;
 		}
-		if (AdvanceReward != _1.AdvanceReward)
+		if (AdvanceReward != p1.AdvanceReward)
 		{
 			return false;
 		}
-		if (BattlePassId != _1.BattlePassId)
+		if (BattlePassId != p1.BattlePassId)
 		{
 			return false;
 		}
-		if (Price != _1.Price)
+		if (Price != p1.Price)
 		{
 			return false;
 		}
-		if (Exp != _1.Exp)
+		if (Exp != p1.Exp)
 		{
 			return false;
 		}
-		if (NextPreviewLevel != _1.NextPreviewLevel)
+		if (NextPreviewLevel != p1.NextPreviewLevel)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -301,51 +301,51 @@ public sealed class ConfigDataBattlePassLevelInfo : IMessage<ConfigDataBattlePas
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Level);
 		}
 		if (NormalReward != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(NormalReward);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(NormalReward);
 		}
 		if (AdvanceReward != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(AdvanceReward);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(AdvanceReward);
 		}
 		if (BattlePassId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BattlePassId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BattlePassId);
 		}
 		if (Price != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Price);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Price);
 		}
 		if (Exp != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(Exp);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(Exp);
 		}
 		if (NextPreviewLevel != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(NextPreviewLevel);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(NextPreviewLevel);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -393,80 +393,80 @@ public sealed class ConfigDataBattlePassLevelInfo : IMessage<ConfigDataBattlePas
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattlePassLevelInfo _1)
+	public void MergeFrom(ConfigDataBattlePassLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.NormalReward != 0)
+			if (p1.NormalReward != 0)
 			{
-				NormalReward = _1.NormalReward;
+				NormalReward = p1.NormalReward;
 			}
-			if (_1.AdvanceReward != 0)
+			if (p1.AdvanceReward != 0)
 			{
-				AdvanceReward = _1.AdvanceReward;
+				AdvanceReward = p1.AdvanceReward;
 			}
-			if (_1.BattlePassId != 0)
+			if (p1.BattlePassId != 0)
 			{
-				BattlePassId = _1.BattlePassId;
+				BattlePassId = p1.BattlePassId;
 			}
-			if (_1.Price != 0)
+			if (p1.Price != 0)
 			{
-				Price = _1.Price;
+				Price = p1.Price;
 			}
-			if (_1.Exp != 0)
+			if (p1.Exp != 0)
 			{
-				Exp = _1.Exp;
+				Exp = p1.Exp;
 			}
-			if (_1.NextPreviewLevel != 0)
+			if (p1.NextPreviewLevel != 0)
 			{
-				NextPreviewLevel = _1.NextPreviewLevel;
+				NextPreviewLevel = p1.NextPreviewLevel;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 32u:
-				NormalReward = _1.ReadInt32();
+				NormalReward = p1.ReadInt32();
 				break;
 			case 40u:
-				AdvanceReward = _1.ReadInt32();
+				AdvanceReward = p1.ReadInt32();
 				break;
 			case 48u:
-				BattlePassId = _1.ReadInt32();
+				BattlePassId = p1.ReadInt32();
 				break;
 			case 56u:
-				Price = _1.ReadInt32();
+				Price = p1.ReadInt32();
 				break;
 			case 64u:
-				Exp = _1.ReadInt32();
+				Exp = p1.ReadInt32();
 				break;
 			case 72u:
-				NextPreviewLevel = _1.ReadInt32();
+				NextPreviewLevel = p1.ReadInt32();
 				break;
 			}
 		}

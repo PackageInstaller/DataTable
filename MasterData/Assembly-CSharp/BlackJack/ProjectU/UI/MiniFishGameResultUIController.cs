@@ -40,24 +40,24 @@ public class MiniFishGameResultUIController : UIControllerBase
 		m_pool.Setup(m_fishprefab.gameObject, m_fishParent.gameObject);
 	}
 
-	public UIProcess CreateProcess(string _1)
+	public UIProcess CreateProcess(string p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, _1, false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, p1, p3: false, p4: true));
 	}
 
-	public void UpdateView(int _1, int _1, List<int> _1)
+	public void UpdateView(int p1, int p2, List<int> p3)
 	{
-		_1?.Sort(FishGameUtils.FishSortFunction);
-		int num = _1?.Count ?? 0;
+		p3?.Sort(FishGameUtils.FishSortFunction);
+		int num = p3?.Count ?? 0;
 		m_pool.Deactive();
 		int num2 = 0;
 		int num3 = 1;
 		for (int i = 0; i < num; i++)
 		{
-			if (num2 != _1.get_Item(i))
+			if (num2 != p3.get_Item(i))
 			{
 				UpdateFishInfo(num2, num3);
-				num2 = _1.get_Item(i);
+				num2 = p3.get_Item(i);
 				num3 = 1;
 			}
 			else
@@ -66,13 +66,13 @@ public class MiniFishGameResultUIController : UIControllerBase
 			}
 		}
 		UpdateFishInfo(num2, num3);
-		ConfigDataFishLevelInfo configDataFishLevelInfo = ConfigDataLoader.Instance.GetConfigDataFishLevelInfo(_1);
-		m_score.text = _1.ToString();
+		ConfigDataFishLevelInfo configDataFishLevelInfo = ConfigDataLoader.Instance.GetConfigDataFishLevelInfo(p1);
+		m_score.text = p2.ToString();
 		if (configDataFishLevelInfo != null)
 		{
 			m_targetScore.text = configDataFishLevelInfo.AimScore.ToString();
 		}
-		bool flag = configDataFishLevelInfo != null && _1 >= configDataFishLevelInfo.AimScore;
+		bool flag = configDataFishLevelInfo != null && p2 >= configDataFishLevelInfo.AimScore;
 		m_reachGroup.SetActiveSafely(flag);
 		if (flag)
 		{
@@ -80,16 +80,16 @@ public class MiniFishGameResultUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateFishInfo(int _1, int _1)
+	private void UpdateFishInfo(int p1, int p2)
 	{
-		ConfigDataFishInfo configDataFishInfo = ConfigDataLoader.Instance.GetConfigDataFishInfo(_1);
+		ConfigDataFishInfo configDataFishInfo = ConfigDataLoader.Instance.GetConfigDataFishInfo(p1);
 		if (configDataFishInfo != null)
 		{
-			bool _2 = false;
-			GameObject gameObject = m_pool.Allocate(out _2);
+			bool p3 = false;
+			GameObject gameObject = m_pool.Allocate(out p3);
 			gameObject.transform.Find("QualityImage").GetComponent<Image>().sprite = FishGameUtils.GetFishSpriteByRarity(configDataFishInfo.Rarity);
 			gameObject.transform.Find("FishImage").GetComponent<Image>().sprite = AssetUtility.GetSprite(configDataFishInfo.Icon);
-			gameObject.transform.Find("Text").GetComponent<Text>().text = _1.ToString();
+			gameObject.transform.Find("Text").GetComponent<Text>().text = p2.ToString();
 		}
 	}
 }

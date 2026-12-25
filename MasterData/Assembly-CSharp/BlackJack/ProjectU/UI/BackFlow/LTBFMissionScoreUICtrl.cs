@@ -27,17 +27,17 @@ public class LTBFMissionScoreUICtrl : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_scoreItemPool.Setup(m_scoreItemProto, m_scoreItemsRoot);
-		m_scoreItemProto.SetActiveSafely(_1: false);
+		m_scoreItemProto.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateInfo(ConfigDataBackFlowActivity _1)
+	public void UpdateInfo(ConfigDataBackFlowActivity p1)
 	{
 		m_scoreItemPool.Deactive();
 		m_currScore.SetTextSafely(OperateBackFlowUtil.GetMissionMaxScore());
-		ConfigDataBackFlowMissionRewardInfo rewardInfo = OperateBackFlowUtil.GetRewardInfo(_1.BackFlowID);
+		ConfigDataBackFlowMissionRewardInfo rewardInfo = OperateBackFlowUtil.GetRewardInfo(p1.BackFlowID);
 		if (rewardInfo == null)
 		{
-			Debug.LogError("rewardInfo is null: " + _1.BackFlowID);
+			Debug.LogError("rewardInfo is null: " + p1.BackFlowID);
 			return;
 		}
 		for (int i = 0; i < rewardInfo.BackFlowPoints.Count; i++)

@@ -2,22 +2,22 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufEffectTargetsCollectorBySelfOnlyGroundBuf : ActorBufEffectTargetsCollectorBySelfForSpecialTarget
 {
-	public ActorBufEffectTargetsCollectorBySelfOnlyGroundBuf(ActorBufBase _1, int _1, int _1 = 0, int _1 = 0)
-		: base(_1, _1, _1, _1)
+	public ActorBufEffectTargetsCollectorBySelfOnlyGroundBuf(ActorBufBase p1, int p2, int p3 = 0, int p4 = 0)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override bool _0024aLC(BattleActorChar _1)
+	protected override bool _0024XmC(BattleActorChar p1)
 	{
-		if (_1._0024JIC())
+		if (p1._0024FJC())
 		{
-			return _1 is BattleActorGroundBuf;
+			return p1 is BattleActorGroundBuf;
 		}
 		return false;
 	}
 
-	protected override BattleActorChar _0024XlC(BattleGrid _1)
+	protected override BattleActorChar _0024vmC(BattleGrid p1)
 	{
-		return _1._0024OH();
+		return p1._0024OH();
 	}
 }

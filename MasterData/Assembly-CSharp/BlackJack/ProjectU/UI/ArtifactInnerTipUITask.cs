@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactInnerTipUITask).Name)
+public sealed class ArtifactInnerTipUITask(string p1) : UITask(typeof(ArtifactInnerTipUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -51,14 +51,14 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ArtifactInnerTipUITask StartUITask(UIIntent _1, StaticActor _1, ConfigDataDivineWeaponEnhanceUnitInfo _1, GameObject _1, CharacterMode _1 = CharacterMode.MyCharacter)
+	public static ArtifactInnerTipUITask StartUITask(UIIntent p1, StaticActor p2, ConfigDataDivineWeaponEnhanceUnitInfo p3, GameObject p4, CharacterMode p5 = CharacterMode.MyCharacter)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ArtifactInnerTipUITask).Name);
-		uIIntentReturnable.SetParam("StaticActor", _1);
-		uIIntentReturnable.SetParam("UnitInfo", _1);
-		uIIntentReturnable.SetParam("GameObject", _1);
-		uIIntentReturnable.SetParam("CharacterMode", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is ArtifactInnerTipUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(ArtifactInnerTipUITask).Name);
+		uIIntentReturnable.SetParam("StaticActor", p2);
+		uIIntentReturnable.SetParam("UnitInfo", p3);
+		uIIntentReturnable.SetParam("GameObject", p4);
+		uIIntentReturnable.SetParam("CharacterMode", p5);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is ArtifactInnerTipUITask result))
 		{
 			Debug.LogError("start ArtifactInnerTipUITask error! ");
 			return null;
@@ -66,10 +66,10 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -82,10 +82,10 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -97,7 +97,7 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 	{
 		if (m_mode == CharacterMode.MyCharacter)
 		{
-			m_actor = m_playerContext.GamePlayer._0024qmD(m_actor._0024MIC()) as StaticActor;
+			m_actor = m_playerContext.GamePlayer._0024snD(m_actor._0024IJC()) as StaticActor;
 			StartUpdatePipeLine();
 		}
 	}
@@ -141,7 +141,7 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 				m_mainCtrl.SetButtonClickListener("m_goStarCryButton", OnGoStarCb);
 				m_mainCtrl.EventWeaponShowMat += ArtifactInner_OnPathCb;
 			}
-			Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+			Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
 		}
 	}
 
@@ -152,7 +152,7 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 		{
 			m_mainCtrl.EventWeaponShowMat -= ArtifactInner_OnPathCb;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	protected override void UpdateView()
@@ -168,38 +168,38 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 	{
 	}
 
-	private void MainCtrlOnEventOnClose(UIControllerBase _1)
+	private void MainCtrlOnEventOnClose(UIControllerBase p1)
 	{
 		Stop();
 	}
 
-	private void InnerDivineCb(UIControllerBase _1)
+	private void InnerDivineCb(UIControllerBase p1)
 	{
 		DivineWeaponEnhanceGroupType cType = DivineWeaponEnhanceGroupType.DivineWeaponEnhanceGroupType_Attack;
 		int index = 0;
 		ArtifactUtils.GetEnhanceGroupTypAndIndex(m_actor, m_unitConf, ref cType, ref index);
-		int _2 = 0;
-		bool flag = m_playerContext.GamePlayer._0024rMD(m_charId, cType, index, out _2);
-		int _3;
-		int[] _4;
-		if (_2 == 10305)
+		int p2 = 0;
+		bool flag = m_playerContext.GamePlayer._0024tND(m_charId, cType, index, out p2);
+		int p3;
+		int[] p4;
+		if (p2 == 10305)
 		{
 			ShowLackItem();
 		}
 		else if (!flag)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 		}
-		else if (SpecificMaterialUtility.NeedExclusiveDivineWeaponMaterial(m_charId, cType, index) && SpecificMaterialUtility.HaveExclusiveDivineWeaponMaterial(m_charId, out _3, out _4) && MessageBox.NeedConfirm(ENMessageBoxConfirmMask.ExclusiveDivineWeaponMaterialUse))
+		else if (SpecificMaterialUtility.NeedExclusiveDivineWeaponMaterial(m_charId, cType, index) && SpecificMaterialUtility.HaveExclusiveDivineWeaponMaterial(m_charId, out p3, out p4) && MessageBox.NeedConfirm(ENMessageBoxConfirmMask.ExclusiveDivineWeaponMaterialUse))
 		{
-			string exclusiveMaterialNames = SpecificMaterialUtility.GetExclusiveMaterialNames(_4);
-			MessageBox.Show(string.Format(StringTableId.StringTableId_SpecificItemUseTip.GetString(), _3, exclusiveMaterialNames), () =>
+			string exclusiveMaterialNames = SpecificMaterialUtility.GetExclusiveMaterialNames(p4);
+			MessageBox.Show(string.Format(StringTableId.StringTableId_SpecificItemUseTip.GetString(), p3, exclusiveMaterialNames), () =>
 			{
 				SendNetTask(cType, index);
 			}, null, (bool flag2) =>
 			{
 				MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.ExclusiveDivineWeaponMaterialUse, !flag2);
-			}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
+			}, ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerNotHint));
 		}
 		else
 		{
@@ -207,11 +207,11 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 		}
 	}
 
-	private void SendNetTask(DivineWeaponEnhanceGroupType _1, int _1)
+	private void SendNetTask(DivineWeaponEnhanceGroupType p1, int p2)
 	{
-		StaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(m_charId) as StaticActor;
-		CharacterDivineWeaponEnhanceUnitInfo unitInfo = staticActor._0024Tld(m_unitConf.ID);
-		DivineWeaponEnhanceNetTask divineWeaponEnhanceNetTask = new DivineWeaponEnhanceNetTask(m_charId, _1, _1);
+		StaticActor staticActor = GameStaticVar.gamePlayer._0024snD(m_charId) as StaticActor;
+		CharacterDivineWeaponEnhanceUnitInfo unitInfo = staticActor._0024Vmd(m_unitConf.ID);
+		DivineWeaponEnhanceNetTask divineWeaponEnhanceNetTask = new DivineWeaponEnhanceNetTask(m_charId, p1, p2);
 		divineWeaponEnhanceNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is DivineWeaponEnhanceNetTask { IsNetworkError: false } divineWeaponEnhanceNetTask2)
@@ -229,7 +229,7 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 					{
 						Stop();
 					}
-					Singleton<EventManager>.Instance._0024VNb(EventID.DivineWeapon_Enhance, m_unitConf);
+					Singleton<EventManager>.Instance._0024BOb(EventID.DivineWeapon_Enhance, m_unitConf);
 				}
 				else
 				{
@@ -241,7 +241,7 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 				Debug.LogError("DivineWeaponEnhanceNetTask is null or error !");
 			}
 		};
-		divineWeaponEnhanceNetTask.SetAutoRetry(_1: false);
+		divineWeaponEnhanceNetTask.SetAutoRetry(p1: false);
 		divineWeaponEnhanceNetTask.Start();
 	}
 
@@ -256,7 +256,7 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 		}
 		foreach (ItemInfo needItem in levelConf.NeedItems)
 		{
-			if (m_playerContext.GamePlayer._0024Qtd(needItem.ItemId, needItem.ItemType) < needItem.Count)
+			if (m_playerContext.GamePlayer._0024Sud(needItem.ItemId, needItem.ItemType) < needItem.Count)
 			{
 				ArtifactInner_OnPathCb(needItem.ItemType, needItem.ItemId, needItem.Count);
 				return true;
@@ -265,7 +265,7 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 		return false;
 	}
 
-	private void OnCenterCb(UIControllerBase _1)
+	private void OnCenterCb(UIControllerBase p1)
 	{
 		if (m_mode == CharacterMode.MyCharacter)
 		{
@@ -277,7 +277,7 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 		}
 	}
 
-	private void OnGoStarCb(UIControllerBase _1)
+	private void OnGoStarCb(UIControllerBase p1)
 	{
 		Stop();
 		UIIntent uIIntent = ((m_currIntent is UIIntentReturnable uIIntentReturnable) ? uIIntentReturnable.PrevTaskIntent : null);
@@ -285,27 +285,27 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 		{
 			UIUtility.StopUITask(uIIntent.TargetTaskName);
 		}
-		UIIntent uIIntent2 = null;
+		UIIntent p2 = null;
 		if (WorldMapUITask.Instance != null)
 		{
-			uIIntent2 = WorldMapUITask.Instance.CurrentIntent;
+			p2 = WorldMapUITask.Instance.CurrentIntent;
 		}
 		else if (HomeMainUITask.IsActive)
 		{
-			uIIntent2 = UIUtility.FindUITaskWithType<HomeMainUITask>().CurrentIntent;
+			p2 = UIUtility.FindUITaskWithType<HomeMainUITask>().CurrentIntent;
 		}
-		CharacterListUITask.StartTask(uIIntent2, null, m_charId, CharacterListMode.StarCrystal);
+		CharacterListUITask.StartTask(p2, null, m_charId, CharacterListMode.StarCrystal);
 	}
 
-	private void ArtifactInner_OnPathCb(ItemType _1, int _1, int _1)
+	private void ArtifactInner_OnPathCb(ItemType p1, int p2, int p3)
 	{
-		if (SpecificMaterialUtility.CanBeReplacedByExclusiveMaterial(_1, out var _2))
+		if (SpecificMaterialUtility.CanBeReplacedByExclusiveMaterial(p2, out var p4))
 		{
-			SpecificMaterialListUITask.StartUITask(m_charId, _2, CurrentIntent);
+			SpecificMaterialListUITask.StartUITask(m_charId, p4, CurrentIntent);
 			return;
 		}
-		UIIntent uIIntent = ((m_currIntent is UIIntentReturnable uIIntentReturnable) ? uIIntentReturnable.PrevTaskIntent : null);
-		ItemGetApproachUITask.StartUITask(_1, _1, uIIntent, _1, OnPathGotoCb);
+		UIIntent p5 = ((m_currIntent is UIIntentReturnable uIIntentReturnable) ? uIIntentReturnable.PrevTaskIntent : null);
+		ItemGetApproachUITask.StartUITask(p1, p2, p5, p3, OnPathGotoCb);
 	}
 
 	private void OnPathGotoCb()
@@ -326,15 +326,15 @@ public sealed class ArtifactInnerTipUITask(string _1) : UITask(typeof(ArtifactIn
 		}
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_actor = _1.GetClassParam<StaticActor>("StaticActor");
-			m_unitConf = _1.GetClassParam<ConfigDataDivineWeaponEnhanceUnitInfo>("UnitInfo");
-			m_objectPos = _1.GetClassParam<GameObject>("GameObject");
-			m_charId = m_actor._0024MIC();
-			m_mode = _1.GetStructParam<CharacterMode>("CharacterMode");
+			m_actor = p1.GetClassParam<StaticActor>("StaticActor");
+			m_unitConf = p1.GetClassParam<ConfigDataDivineWeaponEnhanceUnitInfo>("UnitInfo");
+			m_objectPos = p1.GetClassParam<GameObject>("GameObject");
+			m_charId = m_actor._0024IJC();
+			m_mode = p1.GetStructParam<CharacterMode>("CharacterMode");
 		}
 	}
 }

@@ -50,20 +50,20 @@ public class EnchantmentSuitableCharactersUIController : UIControllerBase
 
 	public event Action EventOnClose;
 
-	public UIProcess CreateShowPanelState(bool _1)
+	public UIProcess CreateShowPanelState(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateUIController(ConfigDataItemInfo _1, ConfigDataEnchantmentScrollInfo _1)
+	public void UpdateUIController(ConfigDataItemInfo p1, ConfigDataEnchantmentScrollInfo p2)
 	{
-		if (_1 != null && _1 != null)
+		if (p1 != null && p2 != null)
 		{
-			m_iconUIcontroller.SetItemInfo(_1.ItemType, _1.ID, "", _1: false);
-			m_itemDescText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
-			m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-			charSuitInfoList = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollSuitableCharacters(_1.ID)?.SuitableCharacterList;
+			m_iconUIcontroller.SetItemInfo(p1.ItemType, p1.ID, "", p4: false);
+			m_itemDescText.text = ConfigDataUtils._0024Shb(p2.DescStrKey);
+			m_nameText.text = ConfigDataUtils._0024Shb(p2.NameStrKey);
+			charSuitInfoList = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollSuitableCharacters(p2.ID)?.SuitableCharacterList;
 			m_itemPool.Deactive();
 		}
 	}
@@ -72,12 +72,12 @@ public class EnchantmentSuitableCharactersUIController : UIControllerBase
 	{
 		if (charSuitInfoList == null || charSuitInfoList.Count == 0)
 		{
-			m_approachGroup.SetActiveSafely(_1: false);
-			m_tips.SetActiveSafely(_1: true);
+			m_approachGroup.SetActiveSafely(p2: false);
+			m_tips.SetActiveSafely(p2: true);
 			return;
 		}
-		m_approachGroup.SetActiveSafely(_1: true);
-		m_tips.SetActiveSafely(_1: false);
+		m_approachGroup.SetActiveSafely(p2: true);
+		m_tips.SetActiveSafely(p2: false);
 		for (int i = 0; i < charSuitInfoList.Count; i++)
 		{
 			m_itemPool.Allocate().Initialize(i, charSuitInfoList.get_Item(i));

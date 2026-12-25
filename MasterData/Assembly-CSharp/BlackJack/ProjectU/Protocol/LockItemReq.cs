@@ -54,12 +54,12 @@ public sealed class LockItemReq : IMessage<LockItemReq>, IMessage, IEquatable<Lo
 	}
 
 	[DebuggerNonUserCode]
-	public LockItemReq(LockItemReq _1)
+	public LockItemReq(LockItemReq p1)
 		: this()
 	{
-		InstanceIds_ = _1.InstanceIds_.Clone();
-		IsLock_ = _1.IsLock_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InstanceIds_ = p1.InstanceIds_.Clone();
+		IsLock_ = p1.IsLock_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class LockItemReq : IMessage<LockItemReq>, IMessage, IEquatable<Lo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as LockItemReq);
+		return Equals(p1 as LockItemReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(LockItemReq _1)
+	public bool Equals(LockItemReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!InstanceIds_.Equals(_1.InstanceIds_))
+		if (!InstanceIds_.Equals(p1.InstanceIds_))
 		{
 			return false;
 		}
-		if (IsLock != _1.IsLock)
+		if (IsLock != p1.IsLock)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class LockItemReq : IMessage<LockItemReq>, IMessage, IEquatable<Lo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		InstanceIds_.WriteTo(_1, _repeated_InstanceIds_codec);
+		InstanceIds_.WriteTo(p1, _repeated_InstanceIds_codec);
 		if (IsLock)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsLock);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsLock);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,36 +150,36 @@ public sealed class LockItemReq : IMessage<LockItemReq>, IMessage, IEquatable<Lo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(LockItemReq _1)
+	public void MergeFrom(LockItemReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			InstanceIds_.Add(_1.InstanceIds_);
-			if (_1.IsLock)
+			InstanceIds_.Add(p1.InstanceIds_);
+			if (p1.IsLock)
 			{
-				IsLock = _1.IsLock;
+				IsLock = p1.IsLock;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
 			case 10u:
-				InstanceIds_.AddEntriesFrom(_1, _repeated_InstanceIds_codec);
+				InstanceIds_.AddEntriesFrom(p1, _repeated_InstanceIds_codec);
 				break;
 			case 16u:
-				IsLock = _1.ReadBool();
+				IsLock = p1.ReadBool();
 				break;
 			}
 		}

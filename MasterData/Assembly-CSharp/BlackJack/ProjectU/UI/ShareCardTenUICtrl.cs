@@ -32,21 +32,21 @@ public class ShareCardTenUICtrl : UIControllerBase
 		}
 	}
 
-	public void Show(List<ConfigDataCharacterInfo> _1, Action _1)
+	public void Show(List<ConfigDataCharacterInfo> p1, Action p2)
 	{
-		m_uiStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_uiStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			_1();
+			p2();
 		});
-		_1.Sort((ConfigDataCharacterInfo configDataCharacterInfo2, ConfigDataCharacterInfo configDataCharacterInfo) => configDataCharacterInfo.Rarity - configDataCharacterInfo2.Rarity);
-		for (int num = 0; num < _1.Count && num < m_HeroItems.Count; num++)
+		p1.Sort((ConfigDataCharacterInfo configDataCharacterInfo2, ConfigDataCharacterInfo configDataCharacterInfo) => configDataCharacterInfo.Rarity - configDataCharacterInfo2.Rarity);
+		for (int num = 0; num < p1.Count && num < m_HeroItems.Count; num++)
 		{
-			m_HeroItems.get_Item(num).Show(_1.get_Item(num));
+			m_HeroItems.get_Item(num).Show(p1.get_Item(num));
 		}
 	}
 
 	public void Hide()
 	{
-		m_uiStateCtrl.SetToUIStateExtra("Close", true);
+		m_uiStateCtrl.SetToUIStateExtra("Close", p2: true);
 	}
 }

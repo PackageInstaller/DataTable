@@ -37,15 +37,15 @@ public class FriendServerItemUIController : UIControllerBase
 		m_itemButton.onClick.AddListener(ItemBtnCb);
 	}
 
-	public void ShowView(LoginUIServerInfo.ServerInfo _1)
+	public void ShowView(LoginUIServerInfo.ServerInfo p1)
 	{
-		m_serverInfo = _1;
+		m_serverInfo = p1;
 		if (m_serverInfo != null)
 		{
 			m_panelState.SetToUIStateExtra("Item");
 			m_nameText1.text = m_serverInfo.m_serverName;
 			m_nameText1.text = m_serverInfo.m_serverName;
-			m_imageDangQian.SetActiveSafely(m_playerContext.ServerId == _1.m_serverId);
+			m_imageDangQian.SetActiveSafely(m_playerContext.ServerId == p1.m_serverId);
 		}
 		else
 		{

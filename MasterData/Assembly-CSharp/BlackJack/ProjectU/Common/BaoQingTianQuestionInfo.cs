@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class BaoQingTianQuestionInfo
 {
 	[CompilerGenerated]
-	private int _0024dz;
+	private int _0024Tz;
 
 	[CompilerGenerated]
-	private bool _0024Dz;
+	private bool _0024uz;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024dz;
+			return _0024Tz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dz = value;
+			_0024Tz = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class BaoQingTianQuestionInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Dz;
+			return _0024uz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Dz = value;
+			_0024uz = value;
 		}
 	}
 
@@ -42,9 +42,9 @@ public class BaoQingTianQuestionInfo
 	{
 	}
 
-	public BaoQingTianQuestionInfo(int _1)
+	public BaoQingTianQuestionInfo(int p1)
 	{
-		Id = _1;
+		Id = p1;
 		IsCompleted = false;
 	}
 }

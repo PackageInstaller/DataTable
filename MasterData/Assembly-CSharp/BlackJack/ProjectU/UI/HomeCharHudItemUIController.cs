@@ -48,15 +48,15 @@ public class HomeCharHudItemUIController : UIControllerBase
 		}
 	}
 
-	public void Init(HomeCharActor _1, HomeMainUITask _1)
+	public void Init(HomeCharActor p1, HomeMainUITask p2)
 	{
-		m_owner = _1;
-		m_belongTask = _1;
+		m_owner = p1;
+		m_belongTask = p2;
 		if (m_owner != null)
 		{
 			m_confCharMsg = ConfigDataLoader.Instance.GetConfigDataHomeCharPopMsg(m_owner.CharId);
 		}
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		UpdateRectTransform(0f);
 	}
 
@@ -90,18 +90,18 @@ public class HomeCharHudItemUIController : UIControllerBase
 
 	public void HidePopMsg()
 	{
-		m_objChatPopMsg.SetActiveSafely(_1: false);
+		m_objChatPopMsg.SetActiveSafely(p2: false);
 		m_refreshPopMsgTimer = 0f;
 		m_bShow = false;
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (m_owner == null)
 		{
 			return;
 		}
-		UpdateRectTransform(_1);
+		UpdateRectTransform(p1);
 		if (m_objChatPopMsg.activeSelf)
 		{
 			m_refreshPopMsgTimer += Time.deltaTime;
@@ -112,9 +112,9 @@ public class HomeCharHudItemUIController : UIControllerBase
 		}
 	}
 
-	private void ShowPopMsg(int _1, Dictionary<string, string> _1 = null)
+	private void ShowPopMsg(int p1, Dictionary<string, string> p2 = null)
 	{
-		ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(_1);
+		ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(p1);
 		if (configDataDialogueInfo == null)
 		{
 			return;
@@ -126,16 +126,16 @@ public class HomeCharHudItemUIController : UIControllerBase
 		}
 		else
 		{
-			m_objChatPopMsg.SetActiveSafely(_1: true);
+			m_objChatPopMsg.SetActiveSafely(p2: true);
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
-			m_txtChatPopMsg.text = ConfigDataUtils._0024MGb(configDataDialogueInfo.WordsStrKey);
+			m_txtChatPopMsg.text = ConfigDataUtils._0024Shb(configDataDialogueInfo.WordsStrKey);
 		}
 		else
 		{
-			string text = ConfigDataUtils._0024MGb(configDataDialogueInfo.WordsStrKey);
-			foreach (KeyValuePair<string, string> item in _1)
+			string text = ConfigDataUtils._0024Shb(configDataDialogueInfo.WordsStrKey);
+			foreach (KeyValuePair<string, string> item in p2)
 			{
 				text = text.Replace(item.Key, item.Value);
 			}
@@ -153,14 +153,14 @@ public class HomeCharHudItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	private void UpdateRectTransform(float _1)
+	private void UpdateRectTransform(float p1)
 	{
 		if (m_owner == null || m_owner.HudRoot() == null)
 		{
 			return;
 		}
 		Vector3 vector;
-		if (_1 != 0f)
+		if (p1 != 0f)
 		{
 			float num = 0.02f;
 			float num2 = 0.001f;
@@ -174,7 +174,7 @@ public class HomeCharHudItemUIController : UIControllerBase
 						m_lerptimer = 0.2f;
 					}
 					vector = Vector3.Lerp(m_lastposition, m_owner.HudRoot().position, 0.2f);
-					m_lerptimer -= _1;
+					m_lerptimer -= p1;
 				}
 				else
 				{

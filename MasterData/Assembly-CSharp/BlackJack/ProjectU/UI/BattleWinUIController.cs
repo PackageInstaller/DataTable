@@ -25,7 +25,7 @@ public class BattleWinUIController : BattleResultProcessUIController
 	protected override void OnStartProcess()
 	{
 		gameObject.SetActive(value: true);
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, OnShowStateEnd);
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, OnShowStateEnd);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Combat_Victory_0");
 	}
 
@@ -36,7 +36,7 @@ public class BattleWinUIController : BattleResultProcessUIController
 		gameObject.SetActive(value: false);
 	}
 
-	private void OnShowStateEnd(bool _1)
+	private void OnShowStateEnd(bool p1)
 	{
 		StartClose();
 	}
@@ -46,7 +46,7 @@ public class BattleWinUIController : BattleResultProcessUIController
 		if (!m_isClosing)
 		{
 			m_isClosing = true;
-			m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 			{
 				End();
 			});

@@ -115,28 +115,28 @@ public class StoreExchangeWareItem : StoreItem<StoreExchangeItemData>
 		};
 	}
 
-	public override void FillItem(StoreExchangeItemData _1)
+	public override void FillItem(StoreExchangeItemData p1)
 	{
-		base.FillItem(_1);
-		FillGoods(_1);
-		FillMaterials(_1);
-		FillLimit(_1);
-		if (TrySetUnlockState(_1))
+		base.FillItem(p1);
+		FillGoods(p1);
+		FillMaterials(p1);
+		FillLimit(p1);
+		if (TrySetUnlockState(p1))
 		{
-			m_stateCtrl.SetToUIStateExtra(_1.itemfix._0024wHb() ? "Get" : "Normal");
+			m_stateCtrl.SetToUIStateExtra(p1.itemfix._0024cIb() ? "Get" : "Normal");
 		}
-		m_buyBtnState.SetToUIStateExtra(_1.satisfy ? "Normal" : "Gray");
+		m_buyBtnState.SetToUIStateExtra(p1.satisfy ? "Normal" : "Gray");
 	}
 
-	private void FillGoods(StoreExchangeItemData _1)
+	private void FillGoods(StoreExchangeItemData p1)
 	{
-		ConfigDataItemInfo getItemConfigInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataItemInfo(_1.goodsItemInfo.ItemId);
+		ConfigDataItemInfo getItemConfigInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataItemInfo(p1.goodsItemInfo.ItemId);
 		if (getItemConfigInfo == null)
 		{
-			Debug.LogError($"Sell item {_1.goodsItemInfo.ItemId} not found!");
+			Debug.LogError($"Sell item {p1.goodsItemInfo.ItemId} not found!");
 			return;
 		}
-		SetButtonClickListener("m_goodsItemBtn", delegate
+		SetButtonClickListener("m_goodsItemBtn", (UIControllerBase uIControllerBase) =>
 		{
 			OnItemClick(getItemConfigInfo.ItemType, getItemConfigInfo.ID, m_goodsItemBtn.gameObject);
 		});
@@ -147,24 +147,24 @@ public class StoreExchangeWareItem : StoreItem<StoreExchangeItemData>
 		}
 		else
 		{
-			m_goodsItemQualityStateCtrl.SetActiveSafely(_1: false);
+			m_goodsItemQualityStateCtrl.SetActiveSafely(p2: false);
 		}
-		m_goodsItemName.SetTextSafely(ConfigDataUtils._0024MGb(getItemConfigInfo.ItemNameStrKey));
-		m_goodsNum.SetTextSafely(_1.goodsItemInfo.Count);
+		m_goodsItemName.SetTextSafely(ConfigDataUtils._0024Shb(getItemConfigInfo.ItemNameStrKey));
+		m_goodsNum.SetTextSafely(p1.goodsItemInfo.Count);
 	}
 
-	private void FillMaterials(StoreExchangeItemData _1)
+	private void FillMaterials(StoreExchangeItemData p1)
 	{
 		for (int i = 0; i < m_getItemInfoTuples.Length; i++)
 		{
 			BlackJack.UtilityTools.Tuple<GameObject, Image, Text> getItemTuple = m_getItemInfoTuples[i];
-			if (i >= _1.materialItemInfos.Count)
+			if (i >= p1.materialItemInfos.Count)
 			{
-				getItemTuple.Item1.SetActiveSafely(_1: false);
+				getItemTuple.Item1.SetActiveSafely(p2: false);
 				continue;
 			}
-			ItemInfo getItemInfo = _1.materialItemInfos.get_Item(i);
-			getItemTuple.Item1.SetActiveSafely(_1: true);
+			ItemInfo getItemInfo = p1.materialItemInfos.get_Item(i);
+			getItemTuple.Item1.SetActiveSafely(p2: true);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataItemInfo(getItemInfo.ItemId);
 			if (configDataItemInfo == null)
 			{
@@ -180,75 +180,75 @@ public class StoreExchangeWareItem : StoreItem<StoreExchangeItemData>
 		}
 	}
 
-	private void FillLimit(StoreExchangeItemData _1)
+	private void FillLimit(StoreExchangeItemData p1)
 	{
-		m_limitTitleText.gameObject.SetActiveSafely(_1: false);
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeExchangeGoodsDefaultLimit);
-		m_limitGroupLeft.SetActiveSafely(_1: true);
-		m_limitGroupRight.SetActiveSafely(_1: true);
-		switch (_1.refreshType)
+		m_limitTitleText.gameObject.SetActiveSafely(p2: false);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeExchangeGoodsDefaultLimit);
+		m_limitGroupLeft.SetActiveSafely(p2: true);
+		m_limitGroupRight.SetActiveSafely(p2: true);
+		switch (p1.refreshType)
 		{
 		case StoreItemRefreshType.StoreItemRefreshType_Forever:
-			m_limitGroupLeft.SetActiveSafely(_1: false);
-			m_limitGroupRight.SetActiveSafely(_1: false);
+			m_limitGroupLeft.SetActiveSafely(p2: false);
+			m_limitGroupRight.SetActiveSafely(p2: false);
 			break;
 		case StoreItemRefreshType.StoreItemRefreshType_FixedTime:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeExchangeGoodsDayLimit);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeExchangeGoodsDayLimit);
 			break;
 		case StoreItemRefreshType.StoreItemRefreshType_WeekTime:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeExchangeGoodsWeekLimit);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeExchangeGoodsWeekLimit);
 			break;
 		case StoreItemRefreshType.StoreItemRefreshType_MonthTime:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeExchangeGoodsMonthLimit);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeExchangeGoodsMonthLimit);
 			break;
 		}
 		if (!string.IsNullOrEmpty(text))
 		{
-			m_limitValueText.SetTextSafely(string.Format(text, _1.currentExchangeTimes, _1.maxLimitExchangeTimes));
-			m_limitTextRight.SetTextSafely($"{_1.currentExchangeTimes}/{_1.maxLimitExchangeTimes}");
+			m_limitValueText.SetTextSafely(string.Format(text, p1.currentExchangeTimes, p1.maxLimitExchangeTimes));
+			m_limitTextRight.SetTextSafely($"{p1.currentExchangeTimes}/{p1.maxLimitExchangeTimes}");
 		}
 	}
 
-	private bool TrySetUnlockState(StoreExchangeItemData _1)
+	private bool TrySetUnlockState(StoreExchangeItemData p1)
 	{
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeExchangeGoodsDefaultLock);
-		if (_1.lockedType == StoreItemUnlockType.StoreItemUnlockType_None)
+		string p2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeExchangeGoodsDefaultLock);
+		if (p1.lockedType == StoreItemUnlockType.StoreItemUnlockType_None)
 		{
-			_1.isUnlock = true;
+			p1.isUnlock = true;
 		}
-		else if (_1.lockedType == StoreItemUnlockType.StoreItemUnlockType_BuildingLevel)
+		else if (p1.lockedType == StoreItemUnlockType.StoreItemUnlockType_BuildingLevel)
 		{
-			IHomeBuilding homeBuilding = PlayerContext.GamePlayer._0024ZAe<IHomeBuilding>(_1.lockParam1);
+			IHomeBuilding homeBuilding = PlayerContext.GamePlayer._0024Bce<IHomeBuilding>(p1.lockParam1);
 			if (homeBuilding != null)
 			{
-				_1.isUnlock = homeBuilding.GetLevel() >= _1.lockLevel;
+				p1.isUnlock = homeBuilding.GetLevel() >= p1.lockLevel;
 			}
-			if (!_1.isUnlock)
+			if (!p1.isUnlock)
 			{
-				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeExchangeGoodsBuildingLock);
-				string arg = ConfigDataUtils._0024MGb(ConfigDataHelper.ConfigDataLoader.GetConfigDataHomeBuildingInfo(_1.lockParam1).BuildingNameStrKey);
-				text = string.Format(format, arg, _1.lockLevel);
+				string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeExchangeGoodsBuildingLock);
+				string arg = ConfigDataUtils._0024Shb(ConfigDataHelper.ConfigDataLoader.GetConfigDataHomeBuildingInfo(p1.lockParam1).BuildingNameStrKey);
+				p2 = string.Format(format, arg, p1.lockLevel);
 			}
 		}
 		else
 		{
-			Debug.LogError("Invalide lockedType " + _1.lockedType);
-			_1.isUnlock = false;
+			Debug.LogError("Invalide lockedType " + p1.lockedType);
+			p1.isUnlock = false;
 		}
-		if (!_1.isUnlock)
+		if (!p1.isUnlock)
 		{
-			m_lockMaskText.SetTextSafely(text);
+			m_lockMaskText.SetTextSafely(p2);
 			m_stateCtrl.SetToUIStateExtra("Lock");
 		}
-		return _1.isUnlock;
+		return p1.isUnlock;
 	}
 
-	private void OnItemClick(ItemType _1, int _1, GameObject _1)
+	private void OnItemClick(ItemType p1, int p2, GameObject p3)
 	{
-		CommonUITask.Instance.ShowItemDescView(_1, _1, _1);
+		CommonUITask.Instance.ShowItemDescView(p1, p2, p3);
 	}
 
-	private void OnBuyBtnClick(UIControllerBase _1)
+	private void OnBuyBtnClick(UIControllerBase p1)
 	{
 		if (!m_data.satisfy)
 		{

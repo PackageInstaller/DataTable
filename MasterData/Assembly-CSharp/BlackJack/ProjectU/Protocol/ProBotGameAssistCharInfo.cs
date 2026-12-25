@@ -61,12 +61,12 @@ public sealed class ProBotGameAssistCharInfo : IMessage<ProBotGameAssistCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProBotGameAssistCharInfo(ProBotGameAssistCharInfo _1)
+	public ProBotGameAssistCharInfo(ProBotGameAssistCharInfo p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		CharInfo_ = ((_1.CharInfo_ != null) ? _1.CharInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		CharInfo_ = ((p1.CharInfo_ != null) ? p1.CharInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProBotGameAssistCharInfo : IMessage<ProBotGameAssistCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBotGameAssistCharInfo);
+		return Equals(p1 as ProBotGameAssistCharInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBotGameAssistCharInfo _1)
+	public bool Equals(ProBotGameAssistCharInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (!object.Equals(CharInfo, _1.CharInfo))
+		if (!object.Equals(CharInfo, p1.CharInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProBotGameAssistCharInfo : IMessage<ProBotGameAssistCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (CharInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(CharInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(CharInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,47 +167,47 @@ public sealed class ProBotGameAssistCharInfo : IMessage<ProBotGameAssistCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBotGameAssistCharInfo _1)
+	public void MergeFrom(ProBotGameAssistCharInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.UserId.Length != 0)
+		if (p1.UserId.Length != 0)
 		{
-			UserId = _1.UserId;
+			UserId = p1.UserId;
 		}
-		if (_1.CharInfo_ != null)
+		if (p1.CharInfo_ != null)
 		{
 			if (CharInfo_ == null)
 			{
 				CharInfo_ = new ProCharInstanceInfo();
 			}
-			CharInfo.MergeFrom(_1.CharInfo);
+			CharInfo.MergeFrom(p1.CharInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 18u:
 				if (CharInfo_ == null)
 				{
 					CharInfo_ = new ProCharInstanceInfo();
 				}
-				_1.ReadMessage(CharInfo_);
+				p1.ReadMessage(CharInfo_);
 				break;
 			}
 		}

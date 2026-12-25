@@ -30,18 +30,18 @@ public class RiftReviewDifficultySelectionUITask : RiftReviewDifficultySelection
 		}
 	};
 
-	public RiftReviewDifficultySelectionUITask(string _1)
+	public RiftReviewDifficultySelectionUITask(string p1)
 		: base("RiftReviewDifficultySelectionUITask")
 	{
 	}
 
-	public static RiftReviewDifficultySelectionUITask StartUITask(RiftChapterDifficult _1 = RiftChapterDifficult.RiftChapterDifficult_Hard, RiftChapterDifficult _1 = RiftChapterDifficult.RiftChapterDifficult_Normal, Action<RiftChapterDifficult> _1 = null)
+	public static RiftReviewDifficultySelectionUITask StartUITask(RiftChapterDifficult p1 = RiftChapterDifficult.RiftChapterDifficult_Hard, RiftChapterDifficult p2 = RiftChapterDifficult.RiftChapterDifficult_Normal, Action<RiftChapterDifficult> p3 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("RiftReviewDifficultySelectionUITask");
-		uIIntentCustom.SetParam("CurrentDifficulty", _1);
-		uIIntentCustom.SetParam("SelectedDifficulty", _1);
-		uIIntentCustom.SetParam("EventOnDifficultyChange", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is RiftReviewDifficultySelectionUITask result))
+		uIIntentCustom.SetParam("CurrentDifficulty", p1);
+		uIIntentCustom.SetParam("SelectedDifficulty", p2);
+		uIIntentCustom.SetParam("EventOnDifficultyChange", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is RiftReviewDifficultySelectionUITask result))
 		{
 			Debug.LogError("start RiftReviewDifficultySelectionUITask failure");
 			return null;

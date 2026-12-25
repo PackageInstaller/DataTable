@@ -7,203 +7,203 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufEffectTargetsCollectorBySelf : ActorBufEffectTargetsCollector
 {
-	private readonly List<BattleActorBase> _0024Di = new List<BattleActorBase>();
+	private readonly List<BattleActorBase> _0024ei = new List<BattleActorBase>();
 
-	private readonly List<Grid2D> _0024ei = new List<Grid2D>();
+	private readonly List<Grid2D> _0024Ei = new List<Grid2D>();
 
-	private readonly int _0024Ei;
+	private readonly int _0024fi;
 
-	private bool _0024fi;
+	private bool _0024Fi;
 
-	private List<BattleGrid> _0024Fi;
+	private List<BattleGrid> _0024gi;
 
-	private bool _0024gi;
-
-	private readonly bool _0024Gi;
+	private bool _0024Gi;
 
 	private readonly bool _0024hi;
 
-	public ActorBufEffectTargetsCollectorBySelf(ActorBufBase _1, int _1, int _1 = 0, int _1 = 0, bool _1 = false, bool _1 = false, bool _1 = false)
-		: base(_1, _1, _1)
+	private readonly bool _0024Hi;
+
+	public ActorBufEffectTargetsCollectorBySelf(ActorBufBase p1, int p2, int p3 = 0, int p4 = 0, bool p5 = false, bool p6 = false, bool p7 = false)
+		: base(p1, p3, p4)
 	{
-		_0024Ei = _1;
-		_0024gi = _1;
-		_0024Gi = _1;
-		_0024hi = _1;
+		_0024fi = p2;
+		_0024Gi = p5;
+		_0024hi = p6;
+		_0024Hi = p7;
 	}
 
-	public override void _0024RkC()
+	public override void _0024plC()
 	{
-		if (_0024fi)
+		if (_0024Fi)
 		{
 			_0024cO();
 			return;
 		}
-		BattleGrid battleGrid = _0024ylC();
-		_0024Di.Clear();
+		BattleGrid p = _0024VmC();
 		_0024ei.Clear();
+		_0024Ei.Clear();
 		List<BattleActorBase> list = EnumerableEmptyRefs.EmptyActorList;
-		if (_0024gi)
+		if (_0024Gi)
 		{
-			list = m_buf._0024El()._0024ifd();
+			list = m_buf._0024El()._0024kgd();
 		}
-		SkillFormType? skillFormType = _0024wlC();
+		SkillFormType? skillFormType = _0024TmC();
 		if (skillFormType.HasValue)
 		{
 			if (skillFormType.Value == SkillFormType.SkillFormType_All)
 			{
-				foreach (BattleActorChar item in _0024xlC())
+				foreach (BattleActorChar item in _0024UmC())
 				{
 					_0024BO(item);
-					_0024ei.Add(item._0024lFC());
+					_0024Ei.Add(item._0024GGC());
 				}
 				if (list.Count > 0)
 				{
 					foreach (BattleActorBase item2 in list)
 					{
 						_0024BO(item2);
-						_0024ei.Add(item2._0024lFC());
+						_0024Ei.Add(item2._0024GGC());
 					}
 				}
 			}
 			else
 			{
-				if (_0024Gi)
+				if (_0024hi)
 				{
 					m_buf._0024al()._0024LI();
 				}
-				ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_buf._0024al())._0024nsC()._0024buC(battleGrid, skillFormType.Value, _0024WlC());
+				ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_buf._0024al())._0024LtC()._0024BvC(p, skillFormType.Value, _0024umC());
 				foreach (BattleGrid grid in listUsePool)
 				{
 					if (grid == null)
 					{
 						continue;
 					}
-					BattleActorBase battleActorBase = _0024XlC(grid);
-					_0024BO(battleActorBase);
+					BattleActorBase p2 = _0024vmC(grid);
+					_0024BO(p2);
 					if (list.Count > 0)
 					{
-						battleActorBase = list.FirstOrDefault((BattleActorBase battleActorBase2) => Grid2D._0024bfb(battleActorBase2._0024lFC(), grid._0024DH()));
-						_0024BO(battleActorBase);
+						p2 = list.FirstOrDefault((BattleActorBase battleActorBase) => Grid2D._0024hFb(battleActorBase._0024GGC(), grid._0024DH()));
+						_0024BO(p2);
 					}
-					if (_0024hi)
+					if (_0024Hi)
 					{
-						battleActorBase = grid._0024oH();
-						_0024BO(battleActorBase);
+						p2 = grid._0024oH();
+						_0024BO(p2);
 					}
-					_0024ei.Add(grid._0024DH());
+					_0024Ei.Add(grid._0024DH());
 				}
 				listUsePool._0024if();
 			}
 		}
-		_0024zo(_0024Di);
+		_0024zo(_0024ei);
 	}
 
-	protected virtual SkillFormType? _0024wlC()
+	protected virtual SkillFormType? _0024TmC()
 	{
-		return ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(_0024Ei)?.FormType;
+		return ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(_0024fi)?.FormType;
 	}
 
-	protected virtual BattleDir _0024WlC()
+	protected virtual BattleDir _0024umC()
 	{
-		return m_buf._0024al()._0024LFC();
+		return m_buf._0024al()._0024hGC();
 	}
 
-	private void _0024BO(BattleActorBase _1)
+	private void _0024BO(BattleActorBase p1)
 	{
-		if (_1 != null && !_0024Di.Contains(_1))
+		if (p1 != null && !_0024ei.Contains(p1))
 		{
-			_0024Di.Add(_1);
+			_0024ei.Add(p1);
 		}
 	}
 
 	private void _0024cO()
 	{
-		BattleGrid battleGrid = _0024ylC();
-		_0024Di.Clear();
+		BattleGrid p = _0024VmC();
 		_0024ei.Clear();
-		SkillFormType? skillFormType = _0024wlC();
+		_0024Ei.Clear();
+		SkillFormType? skillFormType = _0024TmC();
 		if (!skillFormType.HasValue)
 		{
 			return;
 		}
-		if (_0024Fi == null)
+		if (_0024gi == null)
 		{
-			_0024Fi = new List<BattleGrid>();
-			if (_0024Gi)
+			_0024gi = new List<BattleGrid>();
+			if (_0024hi)
 			{
 				m_buf._0024al()._0024LI();
 			}
-			ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_buf._0024al())._0024nsC()._0024buC(battleGrid, skillFormType.Value, m_buf._0024al()._0024LFC());
+			ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)m_buf._0024al())._0024LtC()._0024BvC(p, skillFormType.Value, m_buf._0024al()._0024hGC());
 			foreach (BattleGrid item in listUsePool)
 			{
 				if (item != null)
 				{
-					_0024Fi.Add(item);
+					_0024gi.Add(item);
 				}
 			}
 			listUsePool._0024if();
 		}
-		foreach (BattleGrid item2 in _0024Fi)
+		foreach (BattleGrid item2 in _0024gi)
 		{
-			BattleActorChar battleActorChar = _0024XlC(item2);
-			_0024BO(battleActorChar);
-			if (_0024hi)
+			BattleActorChar p2 = _0024vmC(item2);
+			_0024BO(p2);
+			if (_0024Hi)
 			{
-				battleActorChar = item2._0024oH();
-				_0024BO(battleActorChar);
+				p2 = item2._0024oH();
+				_0024BO(p2);
 			}
-			_0024ei.Add(item2._0024DH());
+			_0024Ei.Add(item2._0024DH());
 		}
-		_0024zo(_0024Di);
+		_0024zo(_0024ei);
 	}
 
 	public void _0024CO()
 	{
-		_0024fi = false;
-		SkillFormType? skillFormType = _0024wlC();
-		if (!skillFormType.HasValue || skillFormType.Value == SkillFormType.SkillFormType_All || !m_buf._0024al()._0024JIC())
+		_0024Fi = false;
+		SkillFormType? skillFormType = _0024TmC();
+		if (!skillFormType.HasValue || skillFormType.Value == SkillFormType.SkillFormType_All || !m_buf._0024al()._0024FJC())
 		{
 			return;
 		}
-		_0024fi = true;
-		_0024Fi = null;
+		_0024Fi = true;
+		_0024gi = null;
 		if (m_buf._0024al() is BattleActorFacilitie battleActorFacilitie)
 		{
 			battleActorFacilitie.EventOnChangePos += () =>
 			{
-				_0024Fi = null;
+				_0024gi = null;
 			};
 		}
 	}
 
 	protected void _0024dO()
 	{
-		_0024Fi = null;
+		_0024gi = null;
 	}
 
-	protected virtual IEnumerable<BattleActorChar> _0024xlC()
+	protected virtual IEnumerable<BattleActorChar> _0024UmC()
 	{
 		IBattleActorEnv battleActorEnv = m_buf._0024El();
-		if (_0024hi)
+		if (_0024Hi)
 		{
-			return battleActorEnv._0024QUC();
+			return battleActorEnv._0024rVC();
 		}
-		return battleActorEnv._0024qUC();
+		return battleActorEnv._0024QVC();
 	}
 
-	protected virtual BattleActorChar _0024XlC(BattleGrid _1)
+	protected virtual BattleActorChar _0024vmC(BattleGrid p1)
 	{
-		return _1._0024JH();
+		return p1._0024JH();
 	}
 
-	public override List<Grid2D> _0024ZkC()
+	public override List<Grid2D> _0024xlC()
 	{
-		return _0024ei;
+		return _0024Ei;
 	}
 
-	protected virtual BattleGrid _0024ylC()
+	protected virtual BattleGrid _0024VmC()
 	{
-		return m_buf._0024al()._0024SFC();
+		return m_buf._0024al()._0024oGC();
 	}
 }

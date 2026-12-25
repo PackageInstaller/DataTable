@@ -48,29 +48,29 @@ public class SoulSortPanel : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_defaultSortToggle.onValueChanged.AddListener((bool flag) =>
+		m_defaultSortToggle.onValueChanged.AddListener((bool p1) =>
 		{
-			OnToggleClick(flag, SortType.Default);
+			OnToggleClick(p1, SortType.Default);
 		});
-		m_newToggleEx.onValueChanged.AddListener((bool flag) =>
+		m_newToggleEx.onValueChanged.AddListener((bool p1) =>
 		{
-			OnToggleClick(flag, SortType.New);
+			OnToggleClick(p1, SortType.New);
 		});
-		m_levelToggleEx.onValueChanged.AddListener((bool flag) =>
+		m_levelToggleEx.onValueChanged.AddListener((bool p1) =>
 		{
-			OnToggleClick(flag, SortType.Level);
+			OnToggleClick(p1, SortType.Level);
 		});
-		m_typeToggleEx.onValueChanged.AddListener((bool flag) =>
+		m_typeToggleEx.onValueChanged.AddListener((bool p1) =>
 		{
-			OnToggleClick(flag, SortType.Type);
+			OnToggleClick(p1, SortType.Type);
 		});
-		m_rarityToggleEx.onValueChanged.AddListener((bool flag) =>
+		m_rarityToggleEx.onValueChanged.AddListener((bool p1) =>
 		{
-			OnToggleClick(flag, SortType.Rarity);
+			OnToggleClick(p1, SortType.Rarity);
 		});
-		m_propToggleEx.onValueChanged.AddListener((bool flag) =>
+		m_propToggleEx.onValueChanged.AddListener((bool p1) =>
 		{
-			OnToggleClick(flag, SortType.Prop);
+			OnToggleClick(p1, SortType.Prop);
 		});
 	}
 
@@ -113,16 +113,16 @@ public class SoulSortPanel : UIControllerBase
 		m_isLockChange = false;
 	}
 
-	public void Close(bool _1)
+	public void Close(bool p1)
 	{
-		m_stateCtrl.SetToUIStateExtra("Close", _1);
+		m_stateCtrl.SetToUIStateExtra("Close", p1);
 	}
 
-	private void OnToggleClick(bool _1, SortType _1)
+	private void OnToggleClick(bool p1, SortType p2)
 	{
-		if (_1 && !m_isLockChange)
+		if (p1 && !m_isLockChange)
 		{
-			m_sortType = _1;
+			m_sortType = p2;
 			UpdateToggleState();
 			if (m_onToggleSelectedAction != null)
 			{

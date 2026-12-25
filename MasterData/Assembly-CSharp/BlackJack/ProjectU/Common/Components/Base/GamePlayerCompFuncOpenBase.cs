@@ -9,18 +9,18 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompFuncOpenBase : GamePlayerCompBase, IGamePlayerCompFuncOpenBase, IGamePlayerComp, IGamePlayerFuncOpenBase, IGameEventPipeListener
 {
-	private IGamePlayerCompBasicCtxBase _0024gKb;
+	private IGamePlayerCompBasicCtxBase _0024Dlb;
 
-	private IGamePlayerCompEventPipeBase _0024GKb;
+	private IGamePlayerCompEventPipeBase _0024elb;
 
-	private IGamePlayerCompConditionBase _0024hKb;
+	private IGamePlayerCompConditionBase _0024Elb;
 
 	[CompilerGenerated]
-	private Action<GameFunctionType> _0024HKb;
+	private Action<GameFunctionType> _0024flb;
 
-	private List<GameFunctionType> _0024iKb;
+	private List<GameFunctionType> _0024Flb;
 
-	private static readonly HashSet<GameEventIdDefine> _0024IKb = new HashSet<GameEventIdDefine>
+	private static readonly HashSet<GameEventIdDefine> _0024glb = new HashSet<GameEventIdDefine>
 	{
 		GameEventIdDefine.PlayerLevelUp,
 		GameEventIdDefine.CompleteWayPointEvent,
@@ -36,33 +36,33 @@ public abstract class GamePlayerCompFuncOpenBase : GamePlayerCompBase, IGamePlay
 		[CompilerGenerated]
 		add
 		{
-			Action<GameFunctionType> action = _0024HKb;
+			Action<GameFunctionType> action = _0024flb;
 			Action<GameFunctionType> action2;
 			do
 			{
 				action2 = action;
 				Action<GameFunctionType> value2 = (Action<GameFunctionType>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024HKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024flb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<GameFunctionType> action = _0024HKb;
+			Action<GameFunctionType> action = _0024flb;
 			Action<GameFunctionType> action2;
 			do
 			{
 				action2 = action;
 				Action<GameFunctionType> value2 = (Action<GameFunctionType>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024HKb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024flb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 	}
 
-	protected GamePlayerCompFuncOpenBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompFuncOpenBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -77,135 +77,135 @@ public abstract class GamePlayerCompFuncOpenBase : GamePlayerCompBase, IGamePlay
 		{
 			return false;
 		}
-		_0024gKb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		_0024GKb = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		_0024hKb = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
+		_0024Dlb = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		_0024elb = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		_0024Elb = _0024NrB()._0024aQD<IGamePlayerCompConditionBase>("Condition");
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		_0024GKb._0024PsD(this);
+		_0024elb._0024RtD(this);
 		HashSet<GameFunctionType> hashSet = new HashSet<GameFunctionType>();
 		bool flag = false;
 		foreach (GameFunctionType value in Enum.GetValues(typeof(GameFunctionType)))
 		{
-			if (!_0024bUD(value, out var ))
+			if (!_0024dVD(value, out var p))
 			{
 				continue;
 			}
-			if (!_0024gKb._0024RID(value))
+			if (!_0024Dlb._0024TJD(value))
 			{
-				LogicTools._0024pGb(ref _0024iKb);
-				_0024iKb.Add(value);
+				LogicTools._0024vhb(ref _0024Flb);
+				_0024Flb.Add(value);
 			}
 			hashSet.Add(value);
 			if (value == GameFunctionType.GameFunctionType_PeakArena)
 			{
-				ConfigDataGameFunctionOpenInfo configDataGameFunctionOpenInfo = _0024yTB(value);
-				if (!_0024hKb._0024aPD(configDataGameFunctionOpenInfo.OpenCondition, out ))
+				ConfigDataGameFunctionOpenInfo configDataGameFunctionOpenInfo = _0024GUB(value);
+				if (!_0024Elb._0024cQD(configDataGameFunctionOpenInfo.OpenCondition, out p))
 				{
 					flag = true;
 				}
 			}
 		}
-		_0024gKb._0024MjD(hashSet);
+		_0024Dlb._0024OkD(hashSet);
 		if (flag)
 		{
-			_0024gKb._0024njD(new GameFunctionType[1] { GameFunctionType.GameFunctionType_PeakArena });
+			_0024Dlb._0024pkD(new GameFunctionType[1] { GameFunctionType.GameFunctionType_PeakArena });
 		}
 		return true;
 	}
 
-	public override bool _0024Kvd()
+	public override bool _0024Mwd()
 	{
-		if (!base._0024Kvd())
+		if (!base._0024Mwd())
 		{
 			return false;
 		}
-		if (_0024iKb != null)
+		if (_0024Flb != null)
 		{
-			foreach (GameFunctionType item in _0024iKb)
+			foreach (GameFunctionType item in _0024Flb)
 			{
-				_0024xTB(item);
+				_0024FUB(item);
 			}
-			_0024iKb.Clear();
+			_0024Flb.Clear();
 		}
 		return true;
 	}
 
-	public bool _0024bUD(GameFunctionType _1, out int _1)
+	public bool _0024dVD(GameFunctionType p1, out int p2)
 	{
-		ConfigDataGameFunctionOpenInfo configDataGameFunctionOpenInfo = _0024yTB(_1);
+		ConfigDataGameFunctionOpenInfo configDataGameFunctionOpenInfo = _0024GUB(p1);
 		if (configDataGameFunctionOpenInfo == null)
 		{
-			_1 = 0;
+			p2 = 0;
 			return true;
 		}
-		if (_0024gKb._0024RID(_1))
+		if (_0024Dlb._0024TJD(p1))
 		{
-			_1 = 0;
+			p2 = 0;
 			return true;
 		}
-		return _0024hKb._0024aPD(configDataGameFunctionOpenInfo.OpenCondition, out _1);
+		return _0024Elb._0024cQD(configDataGameFunctionOpenInfo.OpenCondition, out p2);
 	}
 
-	public bool _0024BUD(GameFunctionType _1)
+	public bool _0024DVD(GameFunctionType p1)
 	{
-		int _2 = 0;
-		return _0024bUD(_1, out _2);
+		int p2 = 0;
+		return _0024dVD(p1, out p2);
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
+		return EventPipeHelper._0024KHb()._0024mHb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
 	{
-		return _0024IKb.ToList();
+		return _0024glb.ToList();
 	}
 
-	public void OnEvent(GameEvent _1)
+	public void OnEvent(GameEvent p1)
 	{
-		if (!_0024XTB(_1.m_eventId))
+		if (!_0024gUB(p1.m_eventId))
 		{
 			return;
 		}
 		foreach (GameFunctionType value in Enum.GetValues(typeof(GameFunctionType)))
 		{
-			if (!_0024gKb._0024RID(value) && _0024bUD(value, out var _))
+			if (!_0024Dlb._0024TJD(value) && _0024dVD(value, out var _))
 			{
-				_0024gKb._0024MjD(new GameFunctionType[1] { value });
-				_0024xTB(value);
+				_0024Dlb._0024OkD(new GameFunctionType[1] { value });
+				_0024FUB(value);
 			}
 		}
 	}
 
-	protected void _0024xTB(GameFunctionType _1)
+	protected void _0024FUB(GameFunctionType p1)
 	{
-		_0024gQB("func open, funcType={0}", _1);
-		if (_0024HKb != null)
+		_0024OrB("func open, funcType={0}", p1);
+		if (_0024flb != null)
 		{
-			_0024HKb(_1);
+			_0024flb(p1);
 		}
 	}
 
-	private bool _0024XTB(GameEventIdDefine _1)
+	private bool _0024gUB(GameEventIdDefine p1)
 	{
-		return _0024IKb.Contains(_1);
+		return _0024glb.Contains(p1);
 	}
 
-	private ConfigDataGameFunctionOpenInfo _0024yTB(GameFunctionType _1)
+	private ConfigDataGameFunctionOpenInfo _0024GUB(GameFunctionType p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataGameFunctionOpenInfo> item in ConfigDataLoader.Instance.GetAllConfigDataGameFunctionOpenInfo())
 		{
 			ConfigDataGameFunctionOpenInfo value = item.Value;
-			if (value != null && value.GameFunctionType == _1)
+			if (value != null && value.GameFunctionType == p1)
 			{
 				return value;
 			}

@@ -8,11 +8,11 @@ public class FarmStartPlantNetTask : NetWorkTaskBase
 
 	private int m_seedId;
 
-	public FarmStartPlantNetTask(int _1, int _1, int _1)
+	public FarmStartPlantNetTask(int p1, int p2, int p3)
 	{
-		m_buildingId = _1;
-		m_landIndex = _1;
-		m_seedId = _1;
+		m_buildingId = p1;
+		m_landIndex = p2;
+		m_seedId = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +33,9 @@ public class FarmStartPlantNetTask : NetWorkTaskBase
 		return m_playerContext.SendHomePlantSeedReq(m_buildingId, m_landIndex, m_seedId);
 	}
 
-	private void OnPlantSeedAck(int _1)
+	private void OnPlantSeedAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

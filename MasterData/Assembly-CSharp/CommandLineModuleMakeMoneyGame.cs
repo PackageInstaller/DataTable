@@ -12,28 +12,28 @@ public class CommandLineModuleMakeMoneyGame : CommandLineModule
 		commands.Add("makemoneygamecomplete", MakeMoneyGameComplete);
 	}
 
-	private void MakeMoneyGameComplete(string[] _1)
+	private void MakeMoneyGameComplete(string[] p1)
 	{
-		if (_1.Length != 7)
+		if (p1.Length != 7)
 		{
 			CommandLineCore.PrintWarning("该指令需要五个参数。1.获得的铜币数 2.获得的银币数 3.获得的金币数 4.点中的炸弹数 5.分数偏差值");
 			return;
 		}
-		for (int i = 2; i < _1.Length; i++)
+		for (int i = 2; i < p1.Length; i++)
 		{
-			if (!int.TryParse(_1[i], out var _))
+			if (!int.TryParse(p1[i], out var _))
 			{
 				CommandLineCore.PrintWarning("指令的参数包括非数字字符");
 				return;
 			}
 		}
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		for (int j = 2; j < _1.Length - 1; j++)
+		for (int j = 2; j < p1.Length - 1; j++)
 		{
-			dictionary.set_Item(j - 1, int.Parse(_1[j]));
+			dictionary.set_Item(j - 1, int.Parse(p1[j]));
 		}
-		int num = int.Parse(_1[_1.Length - 1]);
-		TianLuNaCaiGameCompleteNetTask tianLuNaCaiGameCompleteNetTask = new TianLuNaCaiGameCompleteNetTask(dictionary, num, DateTime.Now.ToFileTime());
+		int p2 = int.Parse(p1[p1.Length - 1]);
+		TianLuNaCaiGameCompleteNetTask tianLuNaCaiGameCompleteNetTask = new TianLuNaCaiGameCompleteNetTask(dictionary, p2, DateTime.Now.ToFileTime());
 		tianLuNaCaiGameCompleteNetTask.EventOnStop += (Task task) =>
 		{
 			TianLuNaCaiGameCompleteNetTask tianLuNaCaiGameCompleteNetTask2 = task as TianLuNaCaiGameCompleteNetTask;

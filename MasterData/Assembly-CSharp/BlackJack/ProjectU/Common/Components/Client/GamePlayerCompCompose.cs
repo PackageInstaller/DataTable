@@ -7,10 +7,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompCompose : GamePlayerCompComposeBase, IGamePlayerCompCompose, IGamePlayerCompComposeBase, IGamePlayerComp, IGamePlayerComposeBase, IGamePlayerCompose
 {
-	private IGamePlayerCompBag _0024Ddb;
+	private IGamePlayerCompBag _0024bDb;
 
-	public GamePlayerCompCompose(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompCompose(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -20,42 +20,42 @@ public class GamePlayerCompCompose : GamePlayerCompComposeBase, IGamePlayerCompC
 		{
 			return false;
 		}
-		_0024Ddb = m_compBagBase as IGamePlayerCompBag;
+		_0024bDb = m_compBagBase as IGamePlayerCompBag;
 		return true;
 	}
 
-	public override bool ComposeItem(int _1, int _1, List<BagItem> _1, out int _1)
+	public override bool ComposeItem(int p1, int p2, List<BagItem> p3, out int p4)
 	{
-		if (!base.ComposeItem(_1, _1, _1, out _1))
+		if (!base.ComposeItem(p1, p2, p3, out p4))
 		{
 			return false;
 		}
-		_0024Ddb._0024Ptd(_1);
+		_0024bDb._0024Rud(p3);
 		return true;
 	}
 
-	public bool _0024Ivd(List<BagItem> _1, List<BagItem> _1, out int _1)
+	public bool _0024Kwd(List<BagItem> p1, List<BagItem> p2, out int p3)
 	{
-		if (!DecomposeItemsCommon(_1, out _1))
+		if (!DecomposeItemsCommon(p1, out p3))
 		{
 			return false;
 		}
-		long num = m_compBasicBase._0024ajD(CurrencyType.CurrencyType_HeavenDust);
-		_0024Ddb._0024Ptd(_1);
-		long num2 = m_compBasicBase._0024ajD(CurrencyType.CurrencyType_HeavenDust);
+		long num = m_compBasicBase._0024ckD(CurrencyType.CurrencyType_HeavenDust);
+		_0024bDb._0024Rud(p2);
+		long num2 = m_compBasicBase._0024ckD(CurrencyType.CurrencyType_HeavenDust);
 		if (num2 - num > 0)
 		{
-			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.DecomposeItemCurrencyCount, 7, (int)(num2 - num)));
+			m_compEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.DecomposeItemCurrencyCount, 7, (int)(num2 - num)));
 		}
 		return true;
 	}
 
-	public void _0024jvd(int _1, bool _1)
+	public void _0024lwd(int p1, bool p2)
 	{
-		int num = (_1 ? 1 : 10);
+		int num = (p2 ? 1 : 10);
 		for (int i = 0; i < num; i++)
 		{
-			OnTripodSingleSelect(_1);
+			OnTripodSingleSelect(p1);
 		}
 	}
 }

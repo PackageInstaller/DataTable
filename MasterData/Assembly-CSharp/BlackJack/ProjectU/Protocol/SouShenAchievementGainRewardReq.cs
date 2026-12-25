@@ -44,11 +44,11 @@ public sealed class SouShenAchievementGainRewardReq : IMessage<SouShenAchievemen
 	}
 
 	[DebuggerNonUserCode]
-	public SouShenAchievementGainRewardReq(SouShenAchievementGainRewardReq _1)
+	public SouShenAchievementGainRewardReq(SouShenAchievementGainRewardReq p1)
 		: this()
 	{
-		AchieveType_ = _1.AchieveType_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		AchieveType_ = p1.AchieveType_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class SouShenAchievementGainRewardReq : IMessage<SouShenAchievemen
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SouShenAchievementGainRewardReq);
+		return Equals(p1 as SouShenAchievementGainRewardReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SouShenAchievementGainRewardReq _1)
+	public bool Equals(SouShenAchievementGainRewardReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (AchieveType != _1.AchieveType)
+		if (AchieveType != p1.AchieveType)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class SouShenAchievementGainRewardReq : IMessage<SouShenAchievemen
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (AchieveType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(AchieveType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(AchieveType);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class SouShenAchievementGainRewardReq : IMessage<SouShenAchievemen
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SouShenAchievementGainRewardReq _1)
+	public void MergeFrom(SouShenAchievementGainRewardReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.AchieveType != 0)
+			if (p1.AchieveType != 0)
 			{
-				AchieveType = _1.AchieveType;
+				AchieveType = p1.AchieveType;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				AchieveType = _1.ReadInt32();
+				AchieveType = p1.ReadInt32();
 			}
 		}
 	}

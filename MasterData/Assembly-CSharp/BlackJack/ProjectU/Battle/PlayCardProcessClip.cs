@@ -35,7 +35,7 @@ public class PlayCardProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		m_cardInstance = BattleStaticVar.mainBattle._0024bVC(actionProcessPlayCard.m_controllerId, actionProcessPlayCard.m_cardInstanceId);
+		m_cardInstance = BattleStaticVar.mainBattle._0024BWC(actionProcessPlayCard.m_controllerId, actionProcessPlayCard.m_cardInstanceId);
 		if (m_cardInstance == null)
 		{
 			Debug.LogError("PlayCardProcessClip cardInstance is null");
@@ -51,17 +51,17 @@ public class PlayCardProcessClip : ActionProcessClip
 		}
 	}
 
-	private void PlayerProcess(ActionProcessPlayCard _1)
+	private void PlayerProcess(ActionProcessPlayCard p1)
 	{
 		if (BattleUITask.GetUITask().CurrentLayoutState() != BattleUILayoutEnum.SouShenHandCard)
 		{
-			Singleton<SouShenBattleClientManager>.Instance.RemoveCardFromHand(_1.m_controllerId, _1.m_cardInstanceId);
+			Singleton<SouShenBattleClientManager>.Instance.RemoveCardFromHand(p1.m_controllerId, p1.m_cardInstanceId);
 			BattleUITask.GetUITask().SetCommonButtonState(BattleUILayoutEnum.SouShenHandCard);
-			PlayRefinerSkillAnnounceDrama(_1.m_controllerId);
+			PlayRefinerSkillAnnounceDrama(p1.m_controllerId);
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024wNb<BattleSouShenCard, Action>(EventID.SouShenBattlePlayerPlayedCard, m_cardInstance, OnPlayerProcessEnd);
+			Singleton<EventManager>.Instance._0024cOb<BattleSouShenCard, Action>(EventID.SouShenBattlePlayerPlayedCard, m_cardInstance, OnPlayerProcessEnd);
 		}
 	}
 
@@ -71,37 +71,37 @@ public class PlayCardProcessClip : ActionProcessClip
 		PlayRefinerSkillAnnounceDrama(actionProcessPlayCard.m_controllerId);
 	}
 
-	private void EnemyProcess(ActionProcessPlayCard _1)
+	private void EnemyProcess(ActionProcessPlayCard p1)
 	{
-		Singleton<SouShenBattleClientManager>.Instance.RemoveCardFromHand(_1.m_controllerId, _1.m_cardInstanceId);
-		if (BattleStaticVar.mainBattle._0024eUC(_1.m_controllerId) == null)
+		Singleton<SouShenBattleClientManager>.Instance.RemoveCardFromHand(p1.m_controllerId, p1.m_cardInstanceId);
+		if (BattleStaticVar.mainBattle._0024EVC(p1.m_controllerId) == null)
 		{
 			Debug.LogError("activeTeamRefiner==null");
 			End();
 			return;
 		}
-		CardRecord record = _1.m_record;
+		CardRecord record = p1.m_record;
 		if (record == null)
 		{
-			EnemyAfterCardShow(_1);
+			EnemyAfterCardShow(p1);
 			return;
 		}
 		BattleCardShowUITask.StartTask(record, () =>
 		{
-			EnemyAfterCardShow(_1);
+			EnemyAfterCardShow(p1);
 		});
 	}
 
-	private void EnemyAfterCardShow(ActionProcessPlayCard _1)
+	private void EnemyAfterCardShow(ActionProcessPlayCard p1)
 	{
-		BattleActorInfo refinerActorInfo = BattleActorInfoManager.Instance.GetRefinerActorInfo(_1.m_controllerId);
+		BattleActorInfo refinerActorInfo = BattleActorInfoManager.Instance.GetRefinerActorInfo(p1.m_controllerId);
 		if (refinerActorInfo == null)
 		{
 			EnemyAfterCameraFocusRefiner();
 		}
 		else
 		{
-			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(refinerActorInfo.RawLocation, _1: true, _1: false, EnemyAfterCameraFocusRefiner);
+			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(refinerActorInfo.RawLocation, p2: true, p3: false, EnemyAfterCameraFocusRefiner);
 		}
 	}
 
@@ -117,17 +117,17 @@ public class PlayCardProcessClip : ActionProcessClip
 		}
 	}
 
-	private void PlayRefinerSkillAnnounceDrama(ControllerId _1)
+	private void PlayRefinerSkillAnnounceDrama(ControllerId p1)
 	{
-		if (BattleCardGameHelper.IsNormalSkillSpellCard(m_cardInstance._0024rLA(), out var _))
+		if (BattleCardGameHelper.IsNormalSkillSpellCard(m_cardInstance._0024hmA(), out var _))
 		{
 			End();
 			return;
 		}
-		int num = BattleStaticVar.mainBattle._0024eUC(_1)._0024AFC();
+		int num = BattleStaticVar.mainBattle._0024EVC(p1)._0024wgC();
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num);
 		DramaTimeline dramaTimeline = null;
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024oub("SkillAnnounce");
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024VUb("SkillAnnounce");
 		if (dramaSequenceAnimationWrap != null)
 		{
 			dramaTimeline = dramaSequenceAnimationWrap.Register(sceneActor);
@@ -157,27 +157,27 @@ public class PlayCardProcessClip : ActionProcessClip
 		{
 			DramaPlayEfx dramaPlayEfx = list.get_Item(i);
 			dramaPlayEfx.isScenePerformance = true;
-			DramaAttachType _3 = DramaAttachType.Self;
-			dramaPlayEfx.TryGet("attachType", ref _3);
-			if (_3 == DramaAttachType.Self)
+			DramaAttachType p3 = DramaAttachType.Self;
+			dramaPlayEfx.TryGet("attachType", ref p3);
+			if (p3 == DramaAttachType.Self)
 			{
 				dramaPlayEfx.AddActorId(sceneActor.ActorId);
 			}
 			else
 			{
-				dramaPlayEfx.Set("mute", _1: true);
+				dramaPlayEfx.Set("mute", p2: true);
 			}
 			dramaPlayEfx.ParseData();
 		}
 		dramaPlayAnimation.actor = sceneActor;
 		dramaPlayAnimation.path = ConstDefine.m_dummyStateName;
-		dramaSkillPullScreen.Set("skillId", m_cardInstance._0024rLA());
+		dramaSkillPullScreen.Set("skillId", m_cardInstance._0024hmA());
 		dramaSkillPullScreen.Set("actorId", num);
 		dramaSkillPullScreen.Set("processType", ProcessType.ProcessType_PlayCard);
 		dramaSkillPullScreen.ParseData();
 		dramaTimeline.Start(() =>
 		{
-			sceneActor.PlayAnimation("Idle.NormalIdle", _1: false, isInstant ? 0f : 0.2f);
+			sceneActor.PlayAnimation("Idle.NormalIdle", p2: false, isInstant ? 0f : 0.2f);
 		});
 		End();
 	}

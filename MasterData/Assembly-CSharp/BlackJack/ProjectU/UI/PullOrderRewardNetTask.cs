@@ -13,9 +13,9 @@ public class PullOrderRewardNetTask : NetWorkTaskBase
 
 	public OrderReward Reward;
 
-	public PullOrderRewardNetTask(string _1)
+	public PullOrderRewardNetTask(string p1)
 	{
-		m_orderId = _1;
+		m_orderId = p1;
 		byte[] value = Guid.NewGuid().ToByteArray();
 		m_sequenceId = BitConverter.ToInt64(value, 0);
 	}
@@ -41,10 +41,10 @@ public class PullOrderRewardNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendPullOrderRewardReq(m_orderId);
 	}
 
-	protected void OnPullOrderRewardAck(int _1, string _1, OrderReward _1)
+	protected void OnPullOrderRewardAck(int p1, string p2, OrderReward p3)
 	{
-		Result = _1;
-		Reward = _1;
+		Result = p1;
+		Reward = p3;
 		Stop();
 	}
 }

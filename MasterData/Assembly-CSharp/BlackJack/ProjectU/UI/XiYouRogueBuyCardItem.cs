@@ -44,34 +44,34 @@ public class XiYouRogueBuyCardItem : ScrollItemBaseUIController
 		base.OnBindFiledsCompleted();
 		m_cardCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardSimpleShortItemUIController>(m_cardPrefab);
 		m_cardCtrl.Init();
-		m_cardCtrl.EventOnDetailButtonClick = (int obj) =>
+		m_cardCtrl.EventOnDetailButtonClick = (int p1) =>
 		{
 			if (ActionOnCardDetailBtnClick != null)
 			{
-				ActionOnCardDetailBtnClick(obj);
+				ActionOnCardDetailBtnClick(p1);
 			}
 		};
 		m_cardBtn.AddClickListener(OnCardBtnClick);
 	}
 
-	public void FillInfo(KeyValuePair<int, int> _1, int _1, bool _1 = false)
+	public void FillInfo(KeyValuePair<int, int> p1, int p2, bool p3 = false)
 	{
-		CardId = _1.Key;
-		m_cardCtrl.UpdateItem(CardId, false, true, true, true);
-		m_cardCtrl.SetCostText(_1.Value);
-		m_gotCount.SetTextSafely(_1);
-		m_gotGroup.SetActive(_1 > 0);
+		CardId = p1.Key;
+		m_cardCtrl.UpdateItem(CardId, p2: false, p3: true, p4: true, p5: true);
+		m_cardCtrl.SetCostText(p1.Value);
+		m_gotCount.SetTextSafely(p2);
+		m_gotGroup.SetActive(p2 > 0);
 		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(CardId);
 		if (configDataSouShenCardInfo != null)
 		{
 			m_cardName.SetTextSafely(configDataSouShenCardInfo.Name);
 		}
-		SetSelect(_1);
+		SetSelect(p3);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectState.SetActive(_1);
+		m_selectState.SetActive(p1);
 	}
 
 	private void OnCardBtnClick()

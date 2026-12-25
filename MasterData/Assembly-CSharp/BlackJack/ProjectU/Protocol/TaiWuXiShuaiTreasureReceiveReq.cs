@@ -78,13 +78,13 @@ public sealed class TaiWuXiShuaiTreasureReceiveReq : IMessage<TaiWuXiShuaiTreasu
 	}
 
 	[DebuggerNonUserCode]
-	public TaiWuXiShuaiTreasureReceiveReq(TaiWuXiShuaiTreasureReceiveReq _1)
+	public TaiWuXiShuaiTreasureReceiveReq(TaiWuXiShuaiTreasureReceiveReq p1)
 		: this()
 	{
-		EntryId_ = _1.EntryId_;
-		MapId_ = _1.MapId_;
-		TreasureNodeId_ = _1.TreasureNodeId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EntryId_ = p1.EntryId_;
+		MapId_ = p1.MapId_;
+		TreasureNodeId_ = p1.TreasureNodeId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class TaiWuXiShuaiTreasureReceiveReq : IMessage<TaiWuXiShuaiTreasu
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TaiWuXiShuaiTreasureReceiveReq);
+		return Equals(p1 as TaiWuXiShuaiTreasureReceiveReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TaiWuXiShuaiTreasureReceiveReq _1)
+	public bool Equals(TaiWuXiShuaiTreasureReceiveReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (MapId != _1.MapId)
+		if (MapId != p1.MapId)
 		{
 			return false;
 		}
-		if (TreasureNodeId != _1.TreasureNodeId)
+		if (TreasureNodeId != p1.TreasureNodeId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class TaiWuXiShuaiTreasureReceiveReq : IMessage<TaiWuXiShuaiTreasu
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EntryId);
 		}
 		if (MapId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(MapId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(MapId);
 		}
 		if (TreasureNodeId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(TreasureNodeId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(TreasureNodeId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class TaiWuXiShuaiTreasureReceiveReq : IMessage<TaiWuXiShuaiTreasu
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TaiWuXiShuaiTreasureReceiveReq _1)
+	public void MergeFrom(TaiWuXiShuaiTreasureReceiveReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EntryId != 0)
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.MapId != 0)
+			if (p1.MapId != 0)
 			{
-				MapId = _1.MapId;
+				MapId = p1.MapId;
 			}
-			if (_1.TreasureNodeId != 0)
+			if (p1.TreasureNodeId != 0)
 			{
-				TreasureNodeId = _1.TreasureNodeId;
+				TreasureNodeId = p1.TreasureNodeId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 16u:
-				MapId = _1.ReadInt32();
+				MapId = p1.ReadInt32();
 				break;
 			case 24u:
-				TreasureNodeId = _1.ReadInt32();
+				TreasureNodeId = p1.ReadInt32();
 				break;
 			}
 		}

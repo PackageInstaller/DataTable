@@ -40,10 +40,10 @@ public class BattleResultTianDiZhanJiScoreUIController : BattleResultProcessUICo
 		m_actorScorePool.Init(OnActorPoolInit);
 	}
 
-	private void OnActorPoolInit(GameObjectPool.PoolObjHolder _1)
+	private void OnActorPoolInit(GameObjectPool.PoolObjHolder p1)
 	{
-		BattleResultTianDiZhanJiActorScoreUIController battleResultTianDiZhanJiActorScoreUIController = GameObjectUtility.AddControllerToGameObject<BattleResultTianDiZhanJiActorScoreUIController>(_1.obj);
-		_1.AddComponent(battleResultTianDiZhanJiActorScoreUIController);
+		BattleResultTianDiZhanJiActorScoreUIController p2 = GameObjectUtility.AddControllerToGameObject<BattleResultTianDiZhanJiActorScoreUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 
 	protected override void OnStartProcess()
@@ -51,15 +51,15 @@ public class BattleResultTianDiZhanJiScoreUIController : BattleResultProcessUICo
 		End();
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
 		m_canStart = true;
-		m_collection = _1;
-		if (_1.tianDiZhanJiLevelInfo == null || _1.tianDiZhanJiLevelInfo.DetailScoreInfo == null)
+		m_collection = p1;
+		if (p1.tianDiZhanJiLevelInfo == null || p1.tianDiZhanJiLevelInfo.DetailScoreInfo == null)
 		{
 			return;
 		}
-		TianDiZhanJiChallengeLevelDetailScoreInfo detailScoreInfo = _1.tianDiZhanJiLevelInfo.DetailScoreInfo;
+		TianDiZhanJiChallengeLevelDetailScoreInfo detailScoreInfo = p1.tianDiZhanJiLevelInfo.DetailScoreInfo;
 		detailScoreInfo.CharacterScoreInfos.Sort((TianDiZhanJiChallengeLevelCharacterScoreInfo tianDiZhanJiChallengeLevelCharacterScoreInfo2, TianDiZhanJiChallengeLevelCharacterScoreInfo tianDiZhanJiChallengeLevelCharacterScoreInfo) => tianDiZhanJiChallengeLevelCharacterScoreInfo.Turn.CompareTo(tianDiZhanJiChallengeLevelCharacterScoreInfo2.Turn));
 		foreach (TianDiZhanJiChallengeLevelCharacterScoreInfo characterScoreInfo in detailScoreInfo.CharacterScoreInfos)
 		{
@@ -70,6 +70,6 @@ public class BattleResultTianDiZhanJiScoreUIController : BattleResultProcessUICo
 		m_finalScoreText.text = score.ToString();
 		m_killScoreText.text = detailScoreInfo.KillMonsterScore.ToString();
 		m_pickScoreText.text = detailScoreInfo.PickUpItemScore.ToString();
-		m_addScoreText.text = $"+{GameStaticVar.gamePlayer._0024PdD(_1.tianDiZhanJiLevelInfo) / 100}%";
+		m_addScoreText.text = $"+{GameStaticVar.gamePlayer._0024ReD(p1.tianDiZhanJiLevelInfo) / 100}%";
 	}
 }

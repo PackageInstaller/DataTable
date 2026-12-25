@@ -74,81 +74,81 @@ public class ArenaWinPointRewardUIController : UIControllerBase
 		m_winLevelButton3.onClick.RemoveAllListeners();
 	}
 
-	public void UpdatePointRewardPanel(ArenaPlayerInfo _1)
+	public void UpdatePointRewardPanel(ArenaPlayerInfo p1)
 	{
-		m_arenaPlayerInfo = _1;
-		m_currentWinPointValue.text = _1.VictoryPoints.ToString();
+		m_arenaPlayerInfo = p1;
+		m_currentWinPointValue.text = p1.VictoryPoints.ToString();
 		int arenaVictoryPointsReward = GetArenaVictoryPointsReward(1);
-		bool flag = _1.ReceivedVictoryPointsRewardIndexes.Contains(1);
+		bool flag = p1.ReceivedVictoryPointsRewardIndexes.Contains(1);
 		m_winLevelValue1.text = arenaVictoryPointsReward.ToString();
 		CommonUIStateController winLevelState = m_winLevelState1;
-		string text;
+		string p2;
 		if (flag)
 		{
-			text = "Open";
+			p2 = "Open";
 		}
 		else
 		{
-			text = ((arenaVictoryPointsReward > _1.VictoryPoints) ? "Normal" : "CanOpen");
+			p2 = ((arenaVictoryPointsReward > p1.VictoryPoints) ? "Normal" : "CanOpen");
 		}
-		winLevelState.SetToUIStateExtra(text);
+		winLevelState.SetToUIStateExtra(p2);
 		arenaVictoryPointsReward = GetArenaVictoryPointsReward(2);
-		flag = _1.ReceivedVictoryPointsRewardIndexes.Contains(2);
+		flag = p1.ReceivedVictoryPointsRewardIndexes.Contains(2);
 		m_winLevelValue2.text = arenaVictoryPointsReward.ToString();
 		CommonUIStateController winLevelState2 = m_winLevelState2;
-		string text2;
+		string p3;
 		if (flag)
 		{
-			text2 = "Open";
+			p3 = "Open";
 		}
 		else
 		{
-			text2 = ((arenaVictoryPointsReward > _1.VictoryPoints) ? "Normal" : "CanOpen");
+			p3 = ((arenaVictoryPointsReward > p1.VictoryPoints) ? "Normal" : "CanOpen");
 		}
-		winLevelState2.SetToUIStateExtra(text2);
+		winLevelState2.SetToUIStateExtra(p3);
 		arenaVictoryPointsReward = GetArenaVictoryPointsReward(3);
-		flag = _1.ReceivedVictoryPointsRewardIndexes.Contains(3);
+		flag = p1.ReceivedVictoryPointsRewardIndexes.Contains(3);
 		m_winLevelValue3.text = arenaVictoryPointsReward.ToString();
 		CommonUIStateController winLevelState3 = m_winLevelState3;
-		string text3;
+		string p4;
 		if (flag)
 		{
-			text3 = "Open";
+			p4 = "Open";
 		}
 		else
 		{
-			text3 = ((arenaVictoryPointsReward > _1.VictoryPoints) ? "Normal" : "CanOpen");
+			p4 = ((arenaVictoryPointsReward > p1.VictoryPoints) ? "Normal" : "CanOpen");
 		}
-		winLevelState3.SetToUIStateExtra(text3);
-		m_winPointProgressBar.fillAmount = (float)_1.VictoryPoints * 1f / (float)arenaVictoryPointsReward;
+		winLevelState3.SetToUIStateExtra(p4);
+		m_winPointProgressBar.fillAmount = (float)p1.VictoryPoints * 1f / (float)arenaVictoryPointsReward;
 	}
 
-	public int GetArenaVictoryPointsReward(int _1)
+	public int GetArenaVictoryPointsReward(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataArenaVictoryPointsRewardInfo(_1).VictoryPoints;
+		return ConfigDataLoader.Instance.GetConfigDataArenaVictoryPointsRewardInfo(p1).VictoryPoints;
 	}
 
-	private void EventOnArenaVictoryPointsRewardGain(int _1)
+	private void EventOnArenaVictoryPointsRewardGain(int p1)
 	{
-		if (m_arenaPlayerInfo.ReceivedVictoryPointsRewardIndexes.Contains(_1))
+		if (m_arenaPlayerInfo.ReceivedVictoryPointsRewardIndexes.Contains(p1))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_AlreadyGetRewardTip);
 			return;
 		}
-		if (m_arenaPlayerInfo.VictoryPoints >= GetArenaVictoryPointsReward(_1))
+		if (m_arenaPlayerInfo.VictoryPoints >= GetArenaVictoryPointsReward(p1))
 		{
-			OnArenaVictoryPointsRewardGainReq(_1);
+			OnArenaVictoryPointsRewardGainReq(p1);
 			return;
 		}
-		ConfigDataArenaVictoryPointsRewardInfo configDataArenaVictoryPointsRewardInfo = ConfigDataLoader.Instance.GetConfigDataArenaVictoryPointsRewardInfo(_1);
+		ConfigDataArenaVictoryPointsRewardInfo configDataArenaVictoryPointsRewardInfo = ConfigDataLoader.Instance.GetConfigDataArenaVictoryPointsRewardInfo(p1);
 		if (configDataArenaVictoryPointsRewardInfo != null)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataArenaVictoryPointsRewardInfo.Reward, out var _2);
-			PreviewRewardUITask.StartUITask(null, _2);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataArenaVictoryPointsRewardInfo.Reward, out var p2);
+			PreviewRewardUITask.StartUITask(null, p2);
 		}
 	}
 
-	private void OnArenaVictoryPointsRewardGainReq(int _1)
+	private void OnArenaVictoryPointsRewardGainReq(int p1)
 	{
 		Queue<int> queue = new Queue<int>();
 		int[] rewardLevelIds = m_rewardLevelIds;
@@ -159,32 +159,32 @@ public class ArenaWinPointRewardUIController : UIControllerBase
 				queue.Enqueue(num);
 			}
 		}
-		Singleton<EventManager>.Instance._0024vNb(EventID.Arena_PauseCurrencyChange);
-		List<BagItem> list = new List<BagItem>();
-		DoReq(queue, list);
+		Singleton<EventManager>.Instance._0024bOb(EventID.Arena_PauseCurrencyChange);
+		List<BagItem> p2 = new List<BagItem>();
+		DoReq(queue, p2);
 	}
 
-	private void DoReq(Queue<int> _1, List<BagItem> _1)
+	private void DoReq(Queue<int> p1, List<BagItem> p2)
 	{
-		ArenaVictoryPointsRewardGainReqNetTask netTask = new ArenaVictoryPointsRewardGainReqNetTask(_1.Dequeue());
+		ArenaVictoryPointsRewardGainReqNetTask netTask = new ArenaVictoryPointsRewardGainReqNetTask(p1.Dequeue());
 		netTask.EventOnStop += (Task task) =>
 		{
 			if (netTask == task)
 			{
 				if (task is ArenaVictoryPointsRewardGainReqNetTask { Result: 0 } arenaVictoryPointsRewardGainReqNetTask)
 				{
-					_1.AddRange(arenaVictoryPointsRewardGainReqNetTask.BagRewards);
+					p2.AddRange(arenaVictoryPointsRewardGainReqNetTask.BagRewards);
 				}
-				if (_1.Count == 0)
+				if (p1.Count == 0)
 				{
-					ShowRewardUITask.StartUITask(BagItemHelper._0024MLB(_1));
-					Singleton<EventManager>.Instance._0024vNb(EventID.Arena_ResumeCurrencyChange);
-					m_arenaPlayerInfo = GameStaticVar.gamePlayer._0024jGD();
+					ShowRewardUITask.StartUITask(BagItemHelper._0024vmB(p2));
+					Singleton<EventManager>.Instance._0024bOb(EventID.Arena_ResumeCurrencyChange);
+					m_arenaPlayerInfo = GameStaticVar.gamePlayer._0024lHD();
 					UpdatePointRewardPanel(m_arenaPlayerInfo);
 				}
 				else
 				{
-					DoReq(_1, _1);
+					DoReq(p1, p2);
 				}
 			}
 		};

@@ -114,16 +114,16 @@ public sealed class BotGameDataSectionNtf : IMessage<BotGameDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public BotGameDataSectionNtf(BotGameDataSectionNtf _1)
+	public BotGameDataSectionNtf(BotGameDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		EntryInfos_ = _1.EntryInfos_.Clone();
-		BottedInfoRT_ = ((_1.BottedInfoRT_ != null) ? _1.BottedInfoRT_.Clone() : null);
-		SeasonInfoRT_ = ((_1.SeasonInfoRT_ != null) ? _1.SeasonInfoRT_.Clone() : null);
-		AidLogInfos_ = _1.AidLogInfos_.Clone();
-		AidLogIndex_ = _1.AidLogIndex_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		EntryInfos_ = p1.EntryInfos_.Clone();
+		BottedInfoRT_ = ((p1.BottedInfoRT_ != null) ? p1.BottedInfoRT_.Clone() : null);
+		SeasonInfoRT_ = ((p1.SeasonInfoRT_ != null) ? p1.SeasonInfoRT_.Clone() : null);
+		AidLogInfos_ = p1.AidLogInfos_.Clone();
+		AidLogIndex_ = p1.AidLogIndex_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,47 +133,47 @@ public sealed class BotGameDataSectionNtf : IMessage<BotGameDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BotGameDataSectionNtf);
+		return Equals(p1 as BotGameDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BotGameDataSectionNtf _1)
+	public bool Equals(BotGameDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!EntryInfos.Equals(_1.EntryInfos))
+		if (!EntryInfos.Equals(p1.EntryInfos))
 		{
 			return false;
 		}
-		if (!object.Equals(BottedInfoRT, _1.BottedInfoRT))
+		if (!object.Equals(BottedInfoRT, p1.BottedInfoRT))
 		{
 			return false;
 		}
-		if (!object.Equals(SeasonInfoRT, _1.SeasonInfoRT))
+		if (!object.Equals(SeasonInfoRT, p1.SeasonInfoRT))
 		{
 			return false;
 		}
-		if (!AidLogInfos_.Equals(_1.AidLogInfos_))
+		if (!AidLogInfos_.Equals(p1.AidLogInfos_))
 		{
 			return false;
 		}
-		if (AidLogIndex != _1.AidLogIndex)
+		if (AidLogIndex != p1.AidLogIndex)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,33 +212,33 @@ public sealed class BotGameDataSectionNtf : IMessage<BotGameDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		EntryInfos_.WriteTo(_1, _map_EntryInfos_codec);
+		EntryInfos_.WriteTo(p1, _map_EntryInfos_codec);
 		if (BottedInfoRT_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(BottedInfoRT);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(BottedInfoRT);
 		}
 		if (SeasonInfoRT_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(SeasonInfoRT);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(SeasonInfoRT);
 		}
-		AidLogInfos_.WriteTo(_1, _repeated_AidLogInfos_codec);
+		AidLogInfos_.WriteTo(p1, _repeated_AidLogInfos_codec);
 		if (AidLogIndex != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(AidLogIndex);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(AidLogIndex);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,77 +272,77 @@ public sealed class BotGameDataSectionNtf : IMessage<BotGameDataSectionNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BotGameDataSectionNtf _1)
+	public void MergeFrom(BotGameDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		EntryInfos_.Add(_1.EntryInfos_);
-		if (_1.BottedInfoRT_ != null)
+		EntryInfos_.Add(p1.EntryInfos_);
+		if (p1.BottedInfoRT_ != null)
 		{
 			if (BottedInfoRT_ == null)
 			{
 				BottedInfoRT_ = new ProBotGameBottedInfo();
 			}
-			BottedInfoRT.MergeFrom(_1.BottedInfoRT);
+			BottedInfoRT.MergeFrom(p1.BottedInfoRT);
 		}
-		if (_1.SeasonInfoRT_ != null)
+		if (p1.SeasonInfoRT_ != null)
 		{
 			if (SeasonInfoRT_ == null)
 			{
 				SeasonInfoRT_ = new ProBotGameSeasonRedisInfo();
 			}
-			SeasonInfoRT.MergeFrom(_1.SeasonInfoRT);
+			SeasonInfoRT.MergeFrom(p1.SeasonInfoRT);
 		}
-		AidLogInfos_.Add(_1.AidLogInfos_);
-		if (_1.AidLogIndex != 0)
+		AidLogInfos_.Add(p1.AidLogInfos_);
+		if (p1.AidLogIndex != 0)
 		{
-			AidLogIndex = _1.AidLogIndex;
+			AidLogIndex = p1.AidLogIndex;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				EntryInfos_.AddEntriesFrom(_1, _map_EntryInfos_codec);
+				EntryInfos_.AddEntriesFrom(p1, _map_EntryInfos_codec);
 				break;
 			case 26u:
 				if (BottedInfoRT_ == null)
 				{
 					BottedInfoRT_ = new ProBotGameBottedInfo();
 				}
-				_1.ReadMessage(BottedInfoRT_);
+				p1.ReadMessage(BottedInfoRT_);
 				break;
 			case 34u:
 				if (SeasonInfoRT_ == null)
 				{
 					SeasonInfoRT_ = new ProBotGameSeasonRedisInfo();
 				}
-				_1.ReadMessage(SeasonInfoRT_);
+				p1.ReadMessage(SeasonInfoRT_);
 				break;
 			case 42u:
-				AidLogInfos_.AddEntriesFrom(_1, _repeated_AidLogInfos_codec);
+				AidLogInfos_.AddEntriesFrom(p1, _repeated_AidLogInfos_codec);
 				break;
 			case 48u:
-				AidLogIndex = _1.ReadInt32();
+				AidLogIndex = p1.ReadInt32();
 				break;
 			}
 		}

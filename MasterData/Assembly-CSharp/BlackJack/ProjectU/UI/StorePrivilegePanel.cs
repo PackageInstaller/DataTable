@@ -33,7 +33,7 @@ public class StorePrivilegePanel : StoreNormalPanel<StorePrivilegeWareItem, Priv
 
 	public void UpdateContent()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		Dictionary<int, ConfigDataGiftStoreItemInfo> allConfigDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetAllConfigDataGiftStoreItemInfo();
 		m_itemdts.Clear();
 		foreach (KeyValuePair<int, ConfigDataGiftStoreItemInfo> item in allConfigDataGiftStoreItemInfo)
@@ -46,10 +46,10 @@ public class StorePrivilegePanel : StoreNormalPanel<StorePrivilegeWareItem, Priv
 				});
 			}
 		}
-		m_itemdts.Sort((PrivilegeWareItemData privilegeWareItemData, PrivilegeWareItemData privilegeWareItemData2) =>
+		m_itemdts.Sort((PrivilegeWareItemData p1, PrivilegeWareItemData p2) =>
 		{
-			int num2 = privilegeWareItemData.ItemCfg.Sort - privilegeWareItemData2.ItemCfg.Sort;
-			return (num2 != 0) ? num2 : (privilegeWareItemData.ItemCfg.ID - privilegeWareItemData2.ItemCfg.ID);
+			int num2 = p1.ItemCfg.Sort - p2.ItemCfg.Sort;
+			return (num2 != 0) ? num2 : (p1.ItemCfg.ID - p2.ItemCfg.ID);
 		});
 		FillContent(m_itemdts);
 		for (int num = 0; num < m_itemdts.Count; num++)
@@ -61,21 +61,21 @@ public class StorePrivilegePanel : StoreNormalPanel<StorePrivilegeWareItem, Priv
 		{
 			OnStoreChange(this);
 		}
-		PlayerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_MonthCard);
-		PlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_MonthCard, PlayerContext.GetCurrServerTime().DayOfYear);
-		PlayerContext.GamePlayer._0024aZd(GameFunctionType.GameFunctionType_MonthCard);
-		PlayerContext.GamePlayer._0024AZd(GameFunctionType.GameFunctionType_MonthCard, 0, new List<int>(ConfigDataLoader.Instance.GetAllConfigDataMonthCardInfo().Keys));
+		PlayerContext.GamePlayer._0024yaD(GameFunctionType.GameFunctionType_MonthCard);
+		PlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_MonthCard, PlayerContext.GetCurrServerTime().DayOfYear);
+		PlayerContext.GamePlayer._0024cAD(GameFunctionType.GameFunctionType_MonthCard);
+		PlayerContext.GamePlayer._0024CAD(GameFunctionType.GameFunctionType_MonthCard, 0, new List<int>(ConfigDataLoader.Instance.GetAllConfigDataMonthCardInfo().Keys));
 	}
 
-	public void OnBuy(StorePrivilegeWareItem _1)
+	public void OnBuy(StorePrivilegeWareItem p1)
 	{
 		if (BuyOperation != null)
 		{
-			BuyOperation(_1);
+			BuyOperation(p1);
 		}
 	}
 
-	public bool HasValidGoods(int _1, ref string _1)
+	public bool HasValidGoods(int p1, ref string p2)
 	{
 		return false;
 	}

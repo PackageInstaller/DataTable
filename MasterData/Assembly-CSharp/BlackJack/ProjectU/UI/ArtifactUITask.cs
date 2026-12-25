@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Name)
+public sealed class ArtifactUITask(string p1) : UITask(typeof(ArtifactUITask).Name)
 {
 	private enum PipeLineStateMaskType
 	{
@@ -75,18 +75,18 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 		{
 			if (m_characterMode == CharacterMode.MyCharacter)
 			{
-				return GameStaticVar.gamePlayer._0024qmD(m_charId) as StaticActor;
+				return GameStaticVar.gamePlayer._0024snD(m_charId) as StaticActor;
 			}
 			return m_actor;
 		}
 	}
 
-	public static ArtifactUITask StartUITask(UIIntent _1, StaticActor _1, CharacterMode _1 = CharacterMode.MyCharacter, Action _1 = null)
+	public static ArtifactUITask StartUITask(UIIntent p1, StaticActor p2, CharacterMode p3 = CharacterMode.MyCharacter, Action p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ArtifactUITask).Name);
-		uIIntentReturnable.SetParam("StaticActor", _1);
-		uIIntentReturnable.SetParam("CharacterMode", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is ArtifactUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(ArtifactUITask).Name);
+		uIIntentReturnable.SetParam("StaticActor", p2);
+		uIIntentReturnable.SetParam("CharacterMode", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4) is ArtifactUITask result))
 		{
 			Debug.LogError("start ArtifactUITask error! ");
 			return null;
@@ -94,11 +94,11 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_currPipeLineCtx = GetPipeLineCtx();
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -111,10 +111,10 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -126,7 +126,7 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 	{
 		if (m_characterMode == CharacterMode.MyCharacter)
 		{
-			m_actor = m_playerContext.GamePlayer._0024qmD(m_actor._0024MIC()) as StaticActor;
+			m_actor = m_playerContext.GamePlayer._0024snD(m_actor._0024IJC()) as StaticActor;
 			StartUpdatePipeLine();
 		}
 	}
@@ -145,11 +145,11 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 		m_assets.Clear();
 		if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.Init))
 		{
-			if (!(m_playerContext.GamePlayer._0024qmD(m_charId) is StaticActor staticActor))
+			if (!(m_playerContext.GamePlayer._0024snD(m_charId) is StaticActor staticActor))
 			{
 				return m_assets;
 			}
-			foreach (KeyValuePair<DivineWeaponEnhanceGroupType, List<ConfigDataDivineWeaponEnhanceUnitInfo>> item in staticActor._0024tNd()._0024uld().EnhanceGroupInfoDic)
+			foreach (KeyValuePair<DivineWeaponEnhanceGroupType, List<ConfigDataDivineWeaponEnhanceUnitInfo>> item in staticActor._0024vOd()._0024wmd().EnhanceGroupInfoDic)
 			{
 				CollectRes(item.Value);
 			}
@@ -157,9 +157,9 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 		return m_assets;
 	}
 
-	private void CollectRes(List<ConfigDataDivineWeaponEnhanceUnitInfo> _1)
+	private void CollectRes(List<ConfigDataDivineWeaponEnhanceUnitInfo> p1)
 	{
-		foreach (ConfigDataDivineWeaponEnhanceUnitInfo item in _1)
+		foreach (ConfigDataDivineWeaponEnhanceUnitInfo item in p1)
 		{
 			ConfigDataDivineWeaponEnhanceUnitLevelInfo configDataDivineWeaponEnhanceUnitLevelInfo = item.UnitLevelInfos.get_Item(0);
 			CollectSprite(m_assets, configDataDivineWeaponEnhanceUnitLevelInfo.Icon);
@@ -194,18 +194,18 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 			m_charChooseUICtrl = m_uiCtrlArray[1] as CharacterChooseUIController;
 			m_charChooseUICtrl.SetButtonClickListener("m_closeButton", EventOnClickCloseChooseChar);
 			m_charChooseUICtrl.EventOnUpdateViewInListAndDetail += OnCharChange;
-			Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
-			Singleton<EventManager>.Instance._0024QNb<ConfigDataDivineWeaponEnhanceUnitInfo>(EventID.DivineWeapon_Enhance, OnWeaponEnhance);
-			Singleton<EventManager>.Instance._0024QNb<int>(EventID.QuickChgChar, OnCharChange);
+			Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
+			Singleton<EventManager>.Instance._0024Wob<ConfigDataDivineWeaponEnhanceUnitInfo>(EventID.DivineWeapon_Enhance, OnWeaponEnhance);
+			Singleton<EventManager>.Instance._0024Wob<int>(EventID.QuickChgChar, OnCharChange);
 		}
 	}
 
-	private void OnCharChange(int _1)
+	private void OnCharChange(int p1)
 	{
 		if (State == TaskState.Running && m_characterMode == CharacterMode.MyCharacter)
 		{
-			m_charId = _1;
-			m_actor = m_playerContext.GamePlayer._0024qmD(_1) as StaticActor;
+			m_charId = p1;
+			m_actor = m_playerContext.GamePlayer._0024snD(p1) as StaticActor;
 			(m_currIntent as UIIntentCustom).SetParam("StaticActor", m_actor);
 			StartUpdatePipeLine();
 		}
@@ -218,24 +218,24 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 		{
 			m_mainCtrl.EventOnItemClick -= OnEventOnItemClick;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
-		Singleton<EventManager>.Instance._0024tNb<ConfigDataDivineWeaponEnhanceUnitInfo>(EventID.DivineWeapon_Enhance, OnWeaponEnhance);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.QuickChgChar, OnCharChange);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024zob<ConfigDataDivineWeaponEnhanceUnitInfo>(EventID.DivineWeapon_Enhance, OnWeaponEnhance);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.QuickChgChar, OnCharChange);
 	}
 
 	protected override void UpdateView()
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			m_mainCtrl.SetBgScrollNormationEnable(_1: false);
-			bool flag = LocalUserConfig.Instance.Data.HasShowDivineWeapon;
+			m_mainCtrl.SetBgScrollNormationEnable(p1: false);
+			bool p = LocalUserConfig.Instance.Data.HasShowDivineWeapon;
 			if (m_characterMode == CharacterMode.ShowOther)
 			{
-				flag = true;
+				p = true;
 			}
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(flag), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p), p2: true, (UIProcess uIProcess, bool flag) =>
 			{
-				m_mainCtrl.SetBgScrollNormationEnable(_1: true);
+				m_mainCtrl.SetBgScrollNormationEnable(p1: true);
 			});
 			LocalUserConfig.Instance.Data.HasShowDivineWeapon = true;
 			LocalUserConfig.Instance.Save();
@@ -251,59 +251,59 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 	{
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		Stop();
 		CharacterUIUtility.SetCharIdToPrevIntent(m_currIntent, m_charId);
 		ReturnPrevUITask();
 	}
 
-	private void OnExplainCb(UIControllerBase _1)
+	private void OnExplainCb(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_DivineWeapon);
 	}
 
-	private void OnEventOnItemClick(ArtifactItemBaseUIController _1)
+	private void OnEventOnItemClick(ArtifactItemBaseUIController p1)
 	{
-		IStaticActorCompDivineWeapon staticActorCompDivineWeapon = StaticActor._0024tNd();
-		if (_1.UnitInfoConf == null || _1.UnitInfoConf.UnitLevelInfos.Count == 0 || staticActorCompDivineWeapon == null)
+		IStaticActorCompDivineWeapon staticActorCompDivineWeapon = StaticActor._0024vOd();
+		if (p1.UnitInfoConf == null || p1.UnitInfoConf.UnitLevelInfos.Count == 0 || staticActorCompDivineWeapon == null)
 		{
 			Debug.LogError("in OnEventOnItemClick, UnitInfoConf is null !");
 		}
-		else if (StaticActor._0024Wld(staticActorCompDivineWeapon._0024Tld(_1.UnitInfoConf.ID)) || m_characterMode != CharacterMode.MyCharacter)
+		else if (StaticActor._0024Ymd(staticActorCompDivineWeapon._0024Vmd(p1.UnitInfoConf.ID)) || m_characterMode != CharacterMode.MyCharacter)
 		{
-			ArtifactInnerTipUITask.StartUITask(m_currIntent, StaticActor, _1.UnitInfoConf, _1.gameObject, m_characterMode);
+			ArtifactInnerTipUITask.StartUITask(m_currIntent, StaticActor, p1.UnitInfoConf, p1.gameObject, m_characterMode);
 		}
 		else
 		{
-			ArtifactOneUpgradeUITask.StartUITask(m_currIntent, StaticActor, _1.UnitInfoConf, m_characterMode);
+			ArtifactOneUpgradeUITask.StartUITask(m_currIntent, StaticActor, p1.UnitInfoConf, m_characterMode);
 		}
 	}
 
-	private void OnWeaponEnhance(ConfigDataDivineWeaponEnhanceUnitInfo _1)
+	private void OnWeaponEnhance(ConfigDataDivineWeaponEnhanceUnitInfo p1)
 	{
-		m_mainCtrl.m_showEndButton.SetActiveSafely(_1: true);
+		m_mainCtrl.m_showEndButton.SetActiveSafely(p2: true);
 		m_mainCtrl.m_tmpCtrl = null;
 		m_mainCtrl.m_tmpUnitConf = null;
-		m_mainCtrl.ShowOpeningState(_1, (ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo) =>
+		m_mainCtrl.ShowOpeningState(p1, (ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo) =>
 		{
 			StartUpdatePipeLine();
 			if (configDataDivineWeaponEnhanceUnitInfo.UnitType == DivineWeaponEnhanceUnitType.DivineWeaponEnhanceUnitType_SkillUnit)
 			{
 				ArtifactGetSkillTipUITask.StartUITask(m_charId, configDataDivineWeaponEnhanceUnitInfo.ID);
 			}
-			m_mainCtrl.m_showEndButton.SetActiveSafely(_1: false);
+			m_mainCtrl.m_showEndButton.SetActiveSafely(p2: false);
 		});
 	}
 
-	private void OnShowEndUpCb(UIControllerBase _1)
+	private void OnShowEndUpCb(UIControllerBase p1)
 	{
 		StartUpdatePipeLine();
 		if (m_mainCtrl.m_tmpCtrl != null && (bool)m_mainCtrl.m_tmpCtrl.m_panelState)
 		{
-			m_mainCtrl.m_tmpCtrl.m_panelState.StopStateChanging(true, true);
+			m_mainCtrl.m_tmpCtrl.m_panelState.StopStateChanging(p1: true);
 		}
-		m_mainCtrl.m_showEndButton.SetActiveSafely(_1: false);
+		m_mainCtrl.m_showEndButton.SetActiveSafely(p2: false);
 	}
 
 	private void OnItemChangeCb()
@@ -314,43 +314,43 @@ public sealed class ArtifactUITask(string _1) : UITask(typeof(ArtifactUITask).Na
 		}
 	}
 
-	private void EventOnClickChooseChar(UIControllerBase _1)
+	private void EventOnClickChooseChar(UIControllerBase p1)
 	{
 		if (m_charChooseLayer != null && m_charChooseLayer.State != SceneLayerBase.LayerState.InStack)
 		{
 			SceneManager.Instance.PushLayer(m_charChooseLayer);
 		}
-		PlayUIProcess(m_charChooseUICtrl.CreateUIProcess(_1: true));
+		PlayUIProcess(m_charChooseUICtrl.CreateUIProcess(p1: true));
 		m_charChooseUICtrl.InitStatus(CharacterChooseUIFilterType.Artifact);
 		m_charChooseUICtrl.UpdateView(m_charId);
 	}
 
-	private void EventOnClickCloseChooseChar(UIControllerBase _1)
+	private void EventOnClickCloseChooseChar(UIControllerBase p1)
 	{
-		PlayUIProcess(m_charChooseUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_charChooseUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			SceneManager.Instance.PopLayer(m_charChooseLayer);
 		});
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_actor = _1.GetClassParam<StaticActor>("StaticActor");
-			m_charId = m_actor._0024MIC();
+			m_actor = p1.GetClassParam<StaticActor>("StaticActor");
+			m_charId = m_actor._0024IJC();
 			m_currPipeLineCtx.AddUpdateMask(0);
-			m_characterMode = _1.GetStructParam<CharacterMode>("CharacterMode");
+			m_characterMode = p1.GetStructParam<CharacterMode>("CharacterMode");
 		}
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 }

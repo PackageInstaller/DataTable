@@ -38,21 +38,21 @@ public class ArenaRankRewardUIController : UIControllerBase
 		m_controllers.Clear();
 	}
 
-	public void ShowOrHideRankRewardPanel(bool _1)
+	public void ShowOrHideRankRewardPanel(bool p1)
 	{
-		transform.SetActiveSafely(_1);
+		transform.SetActiveSafely(p1);
 	}
 
 	private void Initialize()
 	{
 		List<ConfigDataArenaLevelInfo> list = ConfigDataLoader.Instance.GetAllConfigDataArenaLevelInfo().Values.ToList();
-		list.Sort((ConfigDataArenaLevelInfo configDataArenaLevelInfo, ConfigDataArenaLevelInfo configDataArenaLevelInfo2) =>
+		list.Sort((ConfigDataArenaLevelInfo p1, ConfigDataArenaLevelInfo p2) =>
 		{
-			if (configDataArenaLevelInfo.UpgradePoints > configDataArenaLevelInfo2.UpgradePoints)
+			if (p1.UpgradePoints > p2.UpgradePoints)
 			{
 				return -1;
 			}
-			return (configDataArenaLevelInfo.UpgradePoints < configDataArenaLevelInfo2.UpgradePoints) ? 1 : 0;
+			return (p1.UpgradePoints < p2.UpgradePoints) ? 1 : 0;
 		});
 		foreach (ConfigDataArenaLevelInfo item in list)
 		{
@@ -60,13 +60,13 @@ public class ArenaRankRewardUIController : UIControllerBase
 			GameObjectUtility.AddControllerToGameObject<RankRewardItemUIController>(gameObject);
 			RankRewardItemUIController component = gameObject.GetComponent<RankRewardItemUIController>();
 			component.UpdatView(item);
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 			m_controllers.Add(component);
 		}
 	}
 
-	private void OnCloseButtonCallBack(UIControllerBase _1)
+	private void OnCloseButtonCallBack(UIControllerBase p1)
 	{
-		ShowOrHideRankRewardPanel(_1: false);
+		ShowOrHideRankRewardPanel(p1: false);
 	}
 }

@@ -99,32 +99,32 @@ public class CommonUtility
 
 	private static Comparison<SkillDescSplitMarker> m_compareSkillDescSplitMarker;
 
-	public static void ShowErrorCodeStringInfo(int _1)
+	public static void ShowErrorCodeStringInfo(int p1)
 	{
-		string text = ConfigDataUtils._0024NGb(_1);
-		Debug.LogWarningFormat("[{0}]ErrorCode: {1}，Info: {2}", Time.realtimeSinceStartup, _1, text);
+		string text = ConfigDataUtils._0024Thb(p1);
+		Debug.LogWarningFormat("[{0}]ErrorCode: {1}，Info: {2}", Time.realtimeSinceStartup, p1, text);
 		TipWindowUITask.ShowTipWindow(text);
 	}
 
-	public static void ShowErroCodesStringInfoAndSpecial(int _1)
+	public static void ShowErroCodesStringInfoAndSpecial(int p1)
 	{
-		string text = ConfigDataUtils._0024NGb(_1);
-		Debug.LogWarningFormat("[{0}]ErrorCode: {1}，Info: {2}", Time.realtimeSinceStartup, _1, text);
+		string text = ConfigDataUtils._0024Thb(p1);
+		Debug.LogWarningFormat("[{0}]ErrorCode: {1}，Info: {2}", Time.realtimeSinceStartup, p1, text);
 		TipWindowUITask.ShowTipWindow(text);
-		if (_1 == 2005 || _1 == 5105)
+		if (p1 == 2005 || p1 == 5105)
 		{
 			BuyEnergyUITask.StartUITask();
 		}
 	}
 
-	public static void ShowErrorCodeMessageBox(int _1, Action _1)
+	public static void ShowErrorCodeMessageBox(int p1, Action p2)
 	{
-		string text = ConfigDataUtils._0024NGb(_1);
-		Debug.LogWarningFormat("[{0}]ErrorCode: {1}，Info: {2}", Time.realtimeSinceStartup, _1, text);
-		MessageBox.Show(text, _1);
+		string text = ConfigDataUtils._0024Thb(p1);
+		Debug.LogWarningFormat("[{0}]ErrorCode: {1}，Info: {2}", Time.realtimeSinceStartup, p1, text);
+		MessageBox.Show(text, p2);
 	}
 
-	public static void ShowVitalErrorCodeMessageBox(int _1, Action _1)
+	public static void ShowVitalErrorCodeMessageBox(int p1, Action p2)
 	{
 		string name = typeof(MessageBoxUITask).Name;
 		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(name);
@@ -132,28 +132,28 @@ public class CommonUtility
 		{
 			uITaskBase.Stop();
 		}
-		string text = ConfigDataUtils._0024NGb(_1);
-		Debug.LogWarningFormat("[{0}]ErrorCode: {1}，Info: {2}", Time.realtimeSinceStartup, _1, text);
-		MessageBox.Show(text, _1, MessageBoxType.System);
+		string text = ConfigDataUtils._0024Thb(p1);
+		Debug.LogWarningFormat("[{0}]ErrorCode: {1}，Info: {2}", Time.realtimeSinceStartup, p1, text);
+		MessageBox.Show(text, p2, MessageBoxType.System);
 	}
 
-	public static void ShowDetailLevelLockTip(GameFunctionType _1, int _1, int _1 = 0)
+	public static void ShowDetailLevelLockTip(GameFunctionType p1, int p2, int p3 = 0)
 	{
-		if (_1 == GameFunctionType.GameFunctionType_RiftChapter)
+		if (p1 == GameFunctionType.GameFunctionType_RiftChapter)
 		{
-			string arg = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1).NameStrKey);
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelXIsNotOpenYet), arg));
+			string arg = ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(p2).NameStrKey);
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelXIsNotOpenYet), arg));
 		}
 	}
 
-	public static void ShoGameFunctionOpenMessage(GameFunctionType _1)
+	public static void ShoGameFunctionOpenMessage(GameFunctionType p1)
 	{
 		Dictionary<int, ConfigDataGameFunctionOpenInfo> allConfigDataGameFunctionOpenInfo = ConfigDataLoader.Instance.GetAllConfigDataGameFunctionOpenInfo();
 		ConfigDataGameFunctionOpenInfo configDataGameFunctionOpenInfo = null;
 		foreach (KeyValuePair<int, ConfigDataGameFunctionOpenInfo> item in allConfigDataGameFunctionOpenInfo)
 		{
 			ConfigDataGameFunctionOpenInfo value = item.Value;
-			if (value.GameFunctionType == _1)
+			if (value.GameFunctionType == p1)
 			{
 				configDataGameFunctionOpenInfo = value;
 				break;
@@ -161,22 +161,22 @@ public class CommonUtility
 		}
 		if (configDataGameFunctionOpenInfo == null)
 		{
-			Debug.LogError("功能开启 不存在对应的配置， " + _1);
+			Debug.LogError("功能开启 不存在对应的配置， " + p1);
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024MGb(configDataGameFunctionOpenInfo.MessageStrKey));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Shb(configDataGameFunctionOpenInfo.MessageStrKey));
 		}
 	}
 
-	public static ConfigDataGameFunctionOpenInfo GetFunctionInfo(GameFunctionType _1)
+	public static ConfigDataGameFunctionOpenInfo GetFunctionInfo(GameFunctionType p1)
 	{
 		Dictionary<int, ConfigDataGameFunctionOpenInfo> allConfigDataGameFunctionOpenInfo = ConfigDataLoader.Instance.GetAllConfigDataGameFunctionOpenInfo();
 		ConfigDataGameFunctionOpenInfo result = null;
 		foreach (KeyValuePair<int, ConfigDataGameFunctionOpenInfo> item in allConfigDataGameFunctionOpenInfo)
 		{
 			ConfigDataGameFunctionOpenInfo value = item.Value;
-			if (value.GameFunctionType == _1)
+			if (value.GameFunctionType == p1)
 			{
 				result = value;
 				break;
@@ -185,36 +185,36 @@ public class CommonUtility
 		return result;
 	}
 
-	public static void FireWorldMapEnterEnd(UIIntent _1 = null, bool _1 = true)
+	public static void FireWorldMapEnterEnd(UIIntent p1 = null, bool p2 = true)
 	{
-		if (!(_1 is UIIntentReturnable { PrevTaskIntent: not null } uIIntentReturnable) || uIIntentReturnable.PrevTaskIntent.TargetTaskName == "WorldMapUITask")
+		if (!(p1 is UIIntentReturnable { PrevTaskIntent: not null } uIIntentReturnable) || uIIntentReturnable.PrevTaskIntent.TargetTaskName == "WorldMapUITask")
 		{
-			Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnEnterMapEnd);
+			Singleton<EventManager>.Instance._0024bOb(EventID.WorldMap_OnEnterMapEnd);
 		}
 	}
 
-	public static ConfigDataBattleMapInfo OpenFromFile(string _1)
+	public static ConfigDataBattleMapInfo OpenFromFile(string p1)
 	{
-		if (!File.Exists(_1))
+		if (!File.Exists(p1))
 		{
 			return null;
 		}
-		byte[] data = File.ReadAllBytes(_1);
+		byte[] data = File.ReadAllBytes(p1);
 		return ConfigDataBattleMapInfo.Parser.ParseFrom(data);
 	}
 
-	public static int GetBornChannelIdFromUserId(string _1)
+	public static int GetBornChannelIdFromUserId(string p1)
 	{
-		if (!ulong.TryParse(_1, out var result))
+		if (!ulong.TryParse(p1, out var result))
 		{
 			return 0;
 		}
 		return (int)(result >> 49);
 	}
 
-	public static int GetCurrChannelIdFromUserId(string _1)
+	public static int GetCurrChannelIdFromUserId(string p1)
 	{
-		int bornChannelIdFromUserId = GetBornChannelIdFromUserId(_1);
+		int bornChannelIdFromUserId = GetBornChannelIdFromUserId(p1);
 		foreach (LoginUIServerInfo.ServerInfo server in LoginUITask.ServerList)
 		{
 			if (server.m_bornChannelId == bornChannelIdFromUserId)
@@ -225,12 +225,12 @@ public class CommonUtility
 		return -1;
 	}
 
-	public static string GetPropertyPath(ActorSign _1, int _1 = 0)
+	public static string GetPropertyPath(ActorSign p1, int p2 = 0)
 	{
-		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)_1);
+		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)p1);
 		if (configDataActorSignInfo != null)
 		{
-			if (!CharacterUtil.IsURLCollectionChr(_1))
+			if (!CharacterUtil.IsURLCollectionChr(p2))
 			{
 				return configDataActorSignInfo.NormalIconPath;
 			}
@@ -239,9 +239,9 @@ public class CommonUtility
 		return string.Empty;
 	}
 
-	public static string GetPropertySignPath(ActorSign _1, int _1 = 0)
+	public static string GetPropertySignPath(ActorSign p1, int p2 = 0)
 	{
-		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)_1);
+		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)p1);
 		if (configDataActorSignInfo != null)
 		{
 			return configDataActorSignInfo.NormalSignIconPath;
@@ -249,12 +249,12 @@ public class CommonUtility
 		return string.Empty;
 	}
 
-	public static string GetCareerPath(CareerType _1, bool _1 = false)
+	public static string GetCareerPath(CareerType p1, bool p2 = false)
 	{
-		ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)_1);
+		ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)p1);
 		if (configDataCareerInfo != null)
 		{
-			if (!_1)
+			if (!p2)
 			{
 				return configDataCareerInfo.BattleIconPath;
 			}
@@ -263,17 +263,17 @@ public class CommonUtility
 		return string.Empty;
 	}
 
-	public static int GetConstValue(ConfigableConstId _1, int _1 = 0)
+	public static int GetConstValue(ConfigableConstId p1, int p2 = 0)
 	{
 		if (ConfigDataLoader.Instance != null)
 		{
-			ConfigDataConfigableConst configDataConfigableConst = ConfigDataLoader.Instance.GetConfigDataConfigableConst((int)_1);
+			ConfigDataConfigableConst configDataConfigableConst = ConfigDataLoader.Instance.GetConfigDataConfigableConst((int)p1);
 			if (configDataConfigableConst != null)
 			{
-				_1 = configDataConfigableConst.Value;
+				p2 = configDataConfigableConst.Value;
 			}
 		}
-		return _1;
+		return p2;
 	}
 
 	public static Vector3 GetTouchPosition()
@@ -316,18 +316,18 @@ public class CommonUtility
 		return true;
 	}
 
-	public static string Url(string _1)
+	public static string Url(string p1)
 	{
-		if (_1.StartsWith("http://"))
+		if (p1.StartsWith("http://"))
 		{
-			return $"{_1}?p={UnityEngine.Random.Range(100000000, 1000000000)}";
+			return $"{p1}?p={UnityEngine.Random.Range(100000000, 1000000000)}";
 		}
-		return $"http://{_1}?p={UnityEngine.Random.Range(100000000, 1000000000)}";
+		return $"http://{p1}?p={UnityEngine.Random.Range(100000000, 1000000000)}";
 	}
 
-	public static long UnixTimeStampFrom(DateTime _1)
+	public static long UnixTimeStampFrom(DateTime p1)
 	{
-		return (_1 - originTime).Ticks / 10000000;
+		return (p1 - originTime).Ticks / 10000000;
 	}
 
 	public static string GetVersionData()
@@ -344,39 +344,39 @@ public class CommonUtility
 		return $"{text}_{ResourceManager.Instance.GetBundleDataVersion()}";
 	}
 
-	public static void ConfigureVideoPlayback(CriManaMovieMaterial _1)
+	public static void ConfigureVideoPlayback(CriManaMovieMaterial p1)
 	{
 	}
 
-	public static void ConfigureVideoPlaybackInChildren(GameObject _1)
+	public static void ConfigureVideoPlaybackInChildren(GameObject p1)
 	{
 	}
 
-	public static string GetVideoFilePath(string _1)
+	public static string GetVideoFilePath(string p1)
 	{
 		if (ResourceManager.Instance != null && ResourceManager.Instance.CollectResourceLogOpen)
 		{
-			Debug.Log($"collection usm path = {_1}");
+			Debug.Log($"collection usm path = {p1}");
 		}
 		if (Application.isEditor && GameManager.Instance.GameClientSetting.ResourcesSetting.DisableAssetBundle)
 		{
-			return $"{Application.dataPath}/{GameManager.Instance.GameClientSetting.AudioSetting.CRIVideoAssetPathRootForEditor}/{_1}.usm";
+			return $"{Application.dataPath}/{GameManager.Instance.GameClientSetting.AudioSetting.CRIVideoAssetPathRootForEditor}/{p1}.usm";
 		}
-		string text = $"{Application.persistentDataPath}/{GameManager.Instance.GameClientSetting.ResourcesSetting.ResaveFileDestDir}/{GameManager.Instance.GameClientSetting.AudioSetting.CRIVideoAssetPathRoot}/{_1}.usm";
+		string text = $"{Application.persistentDataPath}/{GameManager.Instance.GameClientSetting.ResourcesSetting.ResaveFileDestDir}/{GameManager.Instance.GameClientSetting.AudioSetting.CRIVideoAssetPathRoot}/{p1}.usm";
 		if (File.Exists(text))
 		{
 			return text;
 		}
-		return $"{GameManager.Instance.GameClientSetting.ResourcesSetting.ResaveFileDestDir}/{GameManager.Instance.GameClientSetting.AudioSetting.CRIVideoAssetPathRoot}/{_1}.usm";
+		return $"{GameManager.Instance.GameClientSetting.ResourcesSetting.ResaveFileDestDir}/{GameManager.Instance.GameClientSetting.AudioSetting.CRIVideoAssetPathRoot}/{p1}.usm";
 	}
 
-	public static bool VideoNeedCheckSDK(string _1)
+	public static bool VideoNeedCheckSDK(string p1)
 	{
 		if (Application.isEditor && GameManager.Instance.GameClientSetting.ResourcesSetting.DisableAssetBundle)
 		{
 			return false;
 		}
-		if (File.Exists($"{Application.persistentDataPath}/{GameManager.Instance.GameClientSetting.ResourcesSetting.ResaveFileDestDir}/{GameManager.Instance.GameClientSetting.AudioSetting.CRIVideoAssetPathRoot}/{_1}.usm"))
+		if (File.Exists($"{Application.persistentDataPath}/{GameManager.Instance.GameClientSetting.ResourcesSetting.ResaveFileDestDir}/{GameManager.Instance.GameClientSetting.AudioSetting.CRIVideoAssetPathRoot}/{p1}.usm"))
 		{
 			return false;
 		}
@@ -387,22 +387,22 @@ public class CommonUtility
 		return false;
 	}
 
-	public static string GetVideoFilePathInStreamAsset(string _1)
+	public static string GetVideoFilePathInStreamAsset(string p1)
 	{
-		return $"{GameManager.Instance.GameClientSetting.ResourcesSetting.ResaveFileDestDir}/{GameManager.Instance.GameClientSetting.AudioSetting.CRIVideoAssetPathRoot}/{_1}.usm";
+		return $"{GameManager.Instance.GameClientSetting.ResourcesSetting.ResaveFileDestDir}/{GameManager.Instance.GameClientSetting.AudioSetting.CRIVideoAssetPathRoot}/{p1}.usm";
 	}
 
-	public static void CallIsVideoFileReady(VideoFileCheck _1)
+	public static void CallIsVideoFileReady(VideoFileCheck p1)
 	{
 		if (PDSDK.Instance != null && PDSDK.Instance.isInit)
 		{
-			PDSDK.Instance.singleFileDownload(_1.FileNameCheck, ref _1.iRet);
+			PDSDK.Instance.singleFileDownload(p1.FileNameCheck, ref p1.iRet);
 		}
 	}
 
-	public static bool IsVideoFileReady(VideoFileCheck _1)
+	public static bool IsVideoFileReady(VideoFileCheck p1)
 	{
-		switch (_1.iRet)
+		switch (p1.iRet)
 		{
 		case -1:
 			return true;
@@ -413,32 +413,32 @@ public class CommonUtility
 		case -3:
 			return false;
 		default:
-			return _1.iRet >= 100;
+			return p1.iRet >= 100;
 		}
 	}
 
-	public static IEnumerator VideoSDKCheckCoroutine(VideoFileCheck _1, Action<string, int> _1)
+	public static IEnumerator VideoSDKCheckCoroutine(VideoFileCheck p1, Action<string, int> p2)
 	{
-		if (VideoNeedCheckSDK(_1.FileName))
+		if (VideoNeedCheckSDK(p1.FileName))
 		{
-			PDSDK.Instance.EventSingleFileDownloadSuccess += _1;
-			CallIsVideoFileReady(_1);
+			PDSDK.Instance.EventSingleFileDownloadSuccess += p2;
+			CallIsVideoFileReady(p1);
 			Debug.Log("VideoSDKCheckCoroutine 1");
-			while (!IsVideoFileReady(_1))
+			while (!IsVideoFileReady(p1))
 			{
 				yield return 1;
 			}
 			Debug.Log("VideoSDKCheckCoroutine 2");
-			PDSDK.Instance.EventSingleFileDownloadSuccess -= _1;
+			PDSDK.Instance.EventSingleFileDownloadSuccess -= p2;
 		}
 	}
 
-	public static Texture2D ResizeTexture(Texture2D _1, ImageFilterMode _1, float _1)
+	public static Texture2D ResizeTexture(Texture2D p1, ImageFilterMode p2, float p3)
 	{
-		Color[] pixels = _1.GetPixels(0);
-		Vector2 vector = new Vector2(_1.width, _1.height);
-		float num = Mathf.RoundToInt((float)_1.width * _1);
-		float num2 = Mathf.RoundToInt((float)_1.height * _1);
+		Color[] pixels = p1.GetPixels(0);
+		Vector2 vector = new Vector2(p1.width, p1.height);
+		float num = Mathf.RoundToInt((float)p1.width * p3);
+		float num2 = Mathf.RoundToInt((float)p1.height * p3);
 		Texture2D texture2D = new Texture2D((int)num, (int)num2, TextureFormat.RGBA32, mipChain: false);
 		int num3 = (int)num * (int)num2;
 		Color[] array = new Color[num3];
@@ -450,7 +450,7 @@ public class CommonUtility
 			float num5 = Mathf.Floor((float)i / num);
 			vector3.x = num4 / num * vector.x;
 			vector3.y = num5 / num2 * vector.y;
-			switch (_1)
+			switch (p2)
 			{
 			case ImageFilterMode.Nearest:
 			{
@@ -497,19 +497,19 @@ public class CommonUtility
 		return texture2D;
 	}
 
-	public static string FilterEmoji(string _1)
+	public static string FilterEmoji(string p1)
 	{
 		foreach (string item in m_emojPatten)
 		{
-			_1 = Regex.Replace(_1, item, "");
+			p1 = Regex.Replace(p1, item, "");
 		}
-		return _1;
+		return p1;
 	}
 
-	public static string FilterUnvalidChar(string _1)
+	public static string FilterUnvalidChar(string p1)
 	{
-		string[] array = _1.Split('\r', '\n');
-		StringBuilder stringBuilder = new StringBuilder(_1.Length);
+		string[] array = p1.Split('\r', '\n');
+		StringBuilder stringBuilder = new StringBuilder(p1.Length);
 		for (int i = 0; i < array.Length; i++)
 		{
 			stringBuilder.Append(array[i]);
@@ -519,75 +519,75 @@ public class CommonUtility
 
 	public static int GetReconnectBattleId()
 	{
-		return PlayerPrefs.GetInt($"ReconnectBattleId_{GameStaticVar.gamePlayer._0024ojD()}");
+		return PlayerPrefs.GetInt($"ReconnectBattleId_{GameStaticVar.gamePlayer._0024qkD()}");
 	}
 
 	public static int GetReconnectBattleCount()
 	{
-		return PlayerPrefs.GetInt($"ReconnectCount_{GameStaticVar.gamePlayer._0024ojD()}");
+		return PlayerPrefs.GetInt($"ReconnectCount_{GameStaticVar.gamePlayer._0024qkD()}");
 	}
 
-	public static void SetReconnectBattleId(int _1)
+	public static void SetReconnectBattleId(int p1)
 	{
-		PlayerPrefs.SetInt($"ReconnectBattleId_{GameStaticVar.gamePlayer._0024ojD()}", _1);
+		PlayerPrefs.SetInt($"ReconnectBattleId_{GameStaticVar.gamePlayer._0024qkD()}", p1);
 		PlayerPrefs.Save();
 	}
 
-	public static void SetReconnectBattleCount(int _1)
+	public static void SetReconnectBattleCount(int p1)
 	{
-		PlayerPrefs.SetInt($"ReconnectCount_{GameStaticVar.gamePlayer._0024ojD()}", _1);
+		PlayerPrefs.SetInt($"ReconnectCount_{GameStaticVar.gamePlayer._0024qkD()}", p1);
 		PlayerPrefs.Save();
 	}
 
-	public static int DecodeChar(int _1)
+	public static int DecodeChar(int p1)
 	{
-		if (_1 < 0 || _1 > 255)
+		if (p1 < 0 || p1 > 255)
 		{
-			return _1;
+			return p1;
 		}
-		int num = (_1 << 3) & 0xFF;
-		int num2 = (_1 >> 5) & 0xFF;
+		int num = (p1 << 3) & 0xFF;
+		int num2 = (p1 >> 5) & 0xFF;
 		return (num + num2) ^ 0x65;
 	}
 
-	public static int EncodeChar(int _1)
+	public static int EncodeChar(int p1)
 	{
-		if (_1 < 0 || _1 > 255)
+		if (p1 < 0 || p1 > 255)
 		{
-			return _1;
+			return p1;
 		}
-		_1 ^= 0x65;
-		int num = (_1 << 5) & 0xFF;
-		int num2 = (_1 >> 3) & 0xFF;
+		p1 ^= 0x65;
+		int num = (p1 << 5) & 0xFF;
+		int num2 = (p1 >> 3) & 0xFF;
 		return num + num2;
 	}
 
-	public static string GetBattleEffectSkinPath(SceneActorBase _1, string _1)
+	public static string GetBattleEffectSkinPath(SceneActorBase p1, string p2)
 	{
-		if (_1 == null || _1.BattleActorInfo == null || _1.BattleActorInfo.BattleActor == null)
+		if (p1 == null || p1.BattleActorInfo == null || p1.BattleActorInfo.BattleActor == null)
 		{
-			return _1;
+			return p2;
 		}
-		CharInstanceInfo charInstanceInfo = _1.BattleActorInfo.BattleActor._0024mI();
+		CharInstanceInfo charInstanceInfo = p1.BattleActorInfo.BattleActor._0024mI();
 		if (charInstanceInfo != null && (charInstanceInfo.SourceFrom == CharInstanceSourceFrom.SourceFrom_FriendAid || charInstanceInfo.SourceFrom == CharInstanceSourceFrom.SourceFrom_BotGameAid))
 		{
-			return _1;
+			return p2;
 		}
 		try
 		{
-			int num = _1.BattleActorInfo.BattleActor._0024OIC();
+			int num = p1.BattleActorInfo.BattleActor._0024KJC();
 			if (num <= 0)
 			{
-				return _1;
+				return p2;
 			}
 			string suffix = ConfigDataLoader.Instance.GetConfigDataCharacterSkillEffectInfo(num).Suffix;
 			if (ResourceManager.Instance == null)
 			{
-				return _1;
+				return p2;
 			}
-			int length = _1.Length;
-			int num2 = Math.Max(_1.LastIndexOf('/'), _1.LastIndexOf('\\'));
-			int num3 = _1.LastIndexOf('.');
+			int length = p2.Length;
+			int num2 = Math.Max(p2.LastIndexOf('/'), p2.LastIndexOf('\\'));
+			int num3 = p2.LastIndexOf('.');
 			if (num3 <= num2)
 			{
 				num3 = length;
@@ -599,73 +599,73 @@ public class CommonUtility
 			StringBuilder stringBuilder = StrExt.GetStringBuilder();
 			if (num4 > 0)
 			{
-				stringBuilder.Append(_1, 0, num4);
+				stringBuilder.Append(p2, 0, num4);
 			}
 			stringBuilder.Append(suffix).Append('/');
 			if (num6 > 0)
 			{
-				stringBuilder.Append(_1, num5, num6);
+				stringBuilder.Append(p2, num5, num6);
 			}
 			stringBuilder.Append(suffix);
 			if (num7 > 0)
 			{
-				stringBuilder.Append(_1, num3, num7);
+				stringBuilder.Append(p2, num3, num7);
 			}
 			string text = Util.ReformPathString(stringBuilder.ToString());
 			if (string.IsNullOrEmpty(ResourceManager.Instance.GetBundleNameByAssetPath(text)))
 			{
-				return _1;
+				return p2;
 			}
 			return text;
 		}
 		catch (Exception ex)
 		{
 			Debug.LogWarningFormat("GetBattleEffectSkinPath error. {0}", ex);
-			return _1;
+			return p2;
 		}
 	}
 
-	public static string GetEffectSkinSkillIcon(IStaticActor _1, string _1)
+	public static string GetEffectSkinSkillIcon(IStaticActor p1, string p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			return _1;
+			return p2;
 		}
-		int num = _1._0024OIC();
-		if (_1._0024oLD() == StaticActorSourceFromType.FriendAid || _1._0024oLD() == StaticActorSourceFromType.BotGameAid)
+		int p3 = p1._0024KJC();
+		if (p1._0024qMD() == StaticActorSourceFromType.FriendAid || p1._0024qMD() == StaticActorSourceFromType.BotGameAid)
 		{
-			return _1;
+			return p2;
 		}
-		return GetEffectSkinSkillIcon(_1, num);
+		return GetEffectSkinSkillIcon(p2, p3);
 	}
 
-	public static string GetEffectSkinSkillIcon(BattleActorBase _1, string _1)
+	public static string GetEffectSkinSkillIcon(BattleActorBase p1, string p2)
 	{
-		if (!(_1 is BattleActorChar battleActorChar))
+		if (!(p1 is BattleActorChar battleActorChar))
 		{
-			return _1;
+			return p2;
 		}
 		CharInstanceInfo charInstanceInfo = battleActorChar._0024mI();
 		if (charInstanceInfo != null && (charInstanceInfo.SourceFrom == CharInstanceSourceFrom.SourceFrom_FriendAid || charInstanceInfo.SourceFrom == CharInstanceSourceFrom.SourceFrom_BotGameAid))
 		{
-			return _1;
+			return p2;
 		}
-		int num = battleActorChar._0024OIC();
-		return GetEffectSkinSkillIcon(_1, num);
+		int p3 = battleActorChar._0024KJC();
+		return GetEffectSkinSkillIcon(p2, p3);
 	}
 
-	private static string GetEffectSkinSkillIcon(string _1, int _1)
+	private static string GetEffectSkinSkillIcon(string p1, int p2)
 	{
-		if (_1 <= 0)
+		if (p2 <= 0)
 		{
-			return _1;
+			return p1;
 		}
 		try
 		{
-			string suffix = ConfigDataLoader.Instance.GetConfigDataCharacterSkillEffectInfo(_1).Suffix;
-			int num = _1.LastIndexOf('@');
-			string text = ((num >= 0) ? _1.Substring(0, num) : _1);
-			string value = ((num >= 0) ? _1.Substring(num + 1) : string.Empty);
+			string suffix = ConfigDataLoader.Instance.GetConfigDataCharacterSkillEffectInfo(p2).Suffix;
+			int num = p1.LastIndexOf('@');
+			string text = ((num >= 0) ? p1.Substring(0, num) : p1);
+			string value = ((num >= 0) ? p1.Substring(num + 1) : string.Empty);
 			int num2 = Math.Max(text.LastIndexOf('/'), text.LastIndexOf('\\'));
 			int num3 = text.LastIndexOf('.');
 			string value2;
@@ -683,10 +683,10 @@ public class CommonUtility
 			StringBuilder stringBuilder = StrExt.GetStringBuilder();
 			stringBuilder.Append(m_effectIconRootPath);
 			stringBuilder.Append(value2).Append(suffix).Append(value3);
-			string text2 = Util.ReformPathString(stringBuilder.ToString());
-			if (string.IsNullOrEmpty(ResourceManager.Instance.GetBundleNameByAssetPath(text2)))
+			string p3 = Util.ReformPathString(stringBuilder.ToString());
+			if (string.IsNullOrEmpty(ResourceManager.Instance.GetBundleNameByAssetPath(p3)))
 			{
-				return _1;
+				return p1;
 			}
 			if (num >= 0)
 			{
@@ -697,62 +697,62 @@ public class CommonUtility
 		catch (Exception ex)
 		{
 			Debug.LogWarningFormat("GetEffectSkinSkillIcon error. {0}", ex);
-			return _1;
+			return p1;
 		}
 	}
 
-	public static string AddSkillDescEffectColorRichText(string _1)
+	public static string AddSkillDescEffectColorRichText(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
-			return _1;
+			return p1;
 		}
 		StringBuilder stringBuilder = null;
 		int num = 0;
 		int num2 = 0;
-		while (num2 < _1.Length)
+		while (num2 < p1.Length)
 		{
-			if (!TryGetSkillDescColorMarker(_1, num2, out var _2))
+			if (!TryGetSkillDescColorMarker(p1, num2, out var p2))
 			{
 				num2++;
 				continue;
 			}
 			if (stringBuilder == null)
 			{
-				stringBuilder = new StringBuilder(_1.Length + 64);
+				stringBuilder = new StringBuilder(p1.Length + 64);
 			}
-			stringBuilder.Append(_1, num, num2 - num);
+			stringBuilder.Append(p1, num, num2 - num);
 			stringBuilder.Append("<color=");
-			stringBuilder.Append(_2.Color);
+			stringBuilder.Append(p2.Color);
 			stringBuilder.Append(">");
-			stringBuilder.Append(_2.MarkerText);
+			stringBuilder.Append(p2.MarkerText);
 			stringBuilder.Append("</color>");
-			num2 += _2.MarkerText.Length;
+			num2 += p2.MarkerText.Length;
 			num = num2;
 		}
 		if (stringBuilder == null)
 		{
-			return _1;
+			return p1;
 		}
-		stringBuilder.Append(_1, num, _1.Length - num);
+		stringBuilder.Append(p1, num, p1.Length - num);
 		return stringBuilder.ToString();
 	}
 
-	public static void FormatSkillDesc(string _1, SkillTypeEnum _1, List<SkillFormatInfo> _1, bool _1 = true)
+	public static void FormatSkillDesc(string p1, SkillTypeEnum p2, List<SkillFormatInfo> p3, bool p4 = true)
 	{
-		FormatSkillDesc(_1, _1, _1, _1);
+		FormatSkillDesc(p1, p3, p4, p2);
 	}
 
-	private static void FormatSkillDesc(string _1, List<SkillFormatInfo> _1, bool _1, SkillTypeEnum _1)
+	private static void FormatSkillDesc(string p1, List<SkillFormatInfo> p2, bool p3, SkillTypeEnum p4)
 	{
 		try
 		{
-			if (_1 == null)
+			if (p2 == null)
 			{
 				return;
 			}
-			RecycleSkillFormatInfoList(_1);
-			if (string.IsNullOrEmpty(_1))
+			RecycleSkillFormatInfoList(p2);
+			if (string.IsNullOrEmpty(p1))
 			{
 				return;
 			}
@@ -761,7 +761,7 @@ public class CommonUtility
 				m_makerList = new List<SkillDescSplitMarker>(8);
 			}
 			m_makerList.Clear();
-			GetSkillDescSplitMarkerList(_1, m_makerList);
+			GetSkillDescSplitMarkerList(p1, m_makerList);
 			bool flag = false;
 			for (int i = 0; i < m_makerList.Count; i++)
 			{
@@ -772,12 +772,12 @@ public class CommonUtility
 					break;
 				}
 			}
-			AddSkillDescSpecialMarker(_1, m_makerList);
+			AddSkillDescSpecialMarker(p1, m_makerList);
 			if (m_makerList.Count <= 0)
 			{
-				if (_1)
+				if (p3)
 				{
-					AddDefaultSkillDescSection(_1, _1, _1);
+					AddDefaultSkillDescSection(p2, p1, p4);
 				}
 				return;
 			}
@@ -791,21 +791,21 @@ public class CommonUtility
 			}
 			if (m_makerList.Count > 0 && m_makerList.get_Item(0).StartIndex > 0)
 			{
-				string _2 = string.Empty;
-				SkillFormatType _3 = SkillFormatType.Special;
-				if (_1 && !flag)
+				string p5 = string.Empty;
+				SkillFormatType p6 = SkillFormatType.Special;
+				if (p3 && !flag)
 				{
-					TryGetDefaultSkillDescSectionInfo(_1, out _2, out _3);
+					TryGetDefaultSkillDescSectionInfo(p4, out p5, out p6);
 				}
-				AddSkillDescSection(_1, _2, _1, 0, m_makerList.get_Item(0).StartIndex, _3);
+				AddSkillDescSection(p2, p5, p1, 0, m_makerList.get_Item(0).StartIndex, p6);
 			}
 			for (int j = 0; j < m_makerList.Count; j++)
 			{
 				SkillDescSplitMarker skillDescSplitMarker = m_makerList.get_Item(j);
-				int num = ((j + 1 < m_makerList.Count) ? m_makerList.get_Item(j + 1).StartIndex : _1.Length);
+				int num = ((j + 1 < m_makerList.Count) ? m_makerList.get_Item(j + 1).StartIndex : p1.Length);
 				if (num > skillDescSplitMarker.EndIndex)
 				{
-					AddSkillDescSection(_1, skillDescSplitMarker.Key, _1, skillDescSplitMarker.EndIndex, num - skillDescSplitMarker.EndIndex, skillDescSplitMarker.FormatType);
+					AddSkillDescSection(p2, skillDescSplitMarker.Key, p1, skillDescSplitMarker.EndIndex, num - skillDescSplitMarker.EndIndex, skillDescSplitMarker.FormatType);
 				}
 			}
 		}
@@ -815,98 +815,98 @@ public class CommonUtility
 		}
 	}
 
-	private static void AddDefaultSkillDescSection(List<SkillFormatInfo> _1, string _1, SkillTypeEnum _1)
+	private static void AddDefaultSkillDescSection(List<SkillFormatInfo> p1, string p2, SkillTypeEnum p3)
 	{
-		if (TryGetDefaultSkillDescSectionInfo(_1, out var _2, out var _3))
+		if (TryGetDefaultSkillDescSectionInfo(p3, out var p4, out var p5))
 		{
-			AddSkillDescSection(_1, _2, _1, 0, _1.Length, _3);
+			AddSkillDescSection(p1, p4, p2, 0, p2.Length, p5);
 		}
 	}
 
-	private static bool TryGetDefaultSkillDescSectionInfo(SkillTypeEnum _1, out string _1, out SkillFormatType _1)
+	private static bool TryGetDefaultSkillDescSectionInfo(SkillTypeEnum p1, out string p2, out SkillFormatType p3)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case SkillTypeEnum.PositiveSkill:
-			_1 = "主动";
-			_1 = SkillFormatType.Positive;
+			p2 = "主动";
+			p3 = SkillFormatType.Positive;
 			return true;
 		case SkillTypeEnum.PassiveSkill:
-			_1 = "被动";
-			_1 = SkillFormatType.Passive;
+			p2 = "被动";
+			p3 = SkillFormatType.Passive;
 			return true;
 		default:
-			_1 = string.Empty;
-			_1 = SkillFormatType.Special;
+			p2 = string.Empty;
+			p3 = SkillFormatType.Special;
 			return false;
 		}
 	}
 
-	private static void GetSkillDescSplitMarkerList(string _1, List<SkillDescSplitMarker> _1)
+	private static void GetSkillDescSplitMarkerList(string p1, List<SkillDescSplitMarker> p2)
 	{
-		AddSkillDescFixedMarker(_1, "[被动]", "被动", 0, SkillFormatType.Passive, _1);
-		AddSkillDescFixedMarker(_1, "[主动]", "主动", 1, SkillFormatType.Positive, _1);
-		AddSkillDescFixedMarker(_1, "[协攻]", "协攻", 2, SkillFormatType.Assist, _1);
-		AddSkillDescFixedMarker(_1, "[共势]", "共势", 3, SkillFormatType.Collective, _1);
+		AddSkillDescFixedMarker(p1, "[被动]", "被动", 0, SkillFormatType.Passive, p2);
+		AddSkillDescFixedMarker(p1, "[主动]", "主动", 1, SkillFormatType.Positive, p2);
+		AddSkillDescFixedMarker(p1, "[协攻]", "协攻", 2, SkillFormatType.Assist, p2);
+		AddSkillDescFixedMarker(p1, "[共势]", "共势", 3, SkillFormatType.Collective, p2);
 	}
 
-	private static void AddSkillDescFixedMarker(string _1, string _1, string _1, int _1, SkillFormatType _1, List<SkillDescSplitMarker> _1)
+	private static void AddSkillDescFixedMarker(string p1, string p2, string p3, int p4, SkillFormatType p5, List<SkillDescSplitMarker> p6)
 	{
 		int num = 0;
-		while (num < _1.Length)
+		while (num < p1.Length)
 		{
-			int num2 = _1.IndexOf(_1, num, StringComparison.Ordinal);
+			int num2 = p1.IndexOf(p2, num, StringComparison.Ordinal);
 			if (num2 >= 0)
 			{
-				_1.Add(new SkillDescSplitMarker
+				p6.Add(new SkillDescSplitMarker
 				{
 					StartIndex = num2,
-					EndIndex = num2 + _1.Length,
-					Key = _1,
-					Priority = _1,
-					FormatType = _1
+					EndIndex = num2 + p2.Length,
+					Key = p3,
+					Priority = p4,
+					FormatType = p5
 				});
-				num = num2 + _1.Length;
+				num = num2 + p2.Length;
 				continue;
 			}
 			break;
 		}
 	}
 
-	private static void AddSkillDescSpecialMarker(string _1, List<SkillDescSplitMarker> _1)
+	private static void AddSkillDescSpecialMarker(string p1, List<SkillDescSplitMarker> p2)
 	{
 		int num = 0;
-		while (num < _1.Length)
+		while (num < p1.Length)
 		{
-			int num2 = _1.IndexOf('「', num);
+			int num2 = p1.IndexOf('「', num);
 			if (num2 < 0)
 			{
 				break;
 			}
-			int num3 = _1.IndexOf('」', num2 + 1);
+			int num3 = p1.IndexOf('」', num2 + 1);
 			if (num3 < 0)
 			{
 				break;
 			}
 			int i;
-			for (i = num3 + 1; i < _1.Length && _1.get_Chars(i) != '\r' && _1.get_Chars(i) != '\n' && char.IsWhiteSpace(_1.get_Chars(i)); i++)
+			for (i = num3 + 1; i < p1.Length && p1.get_Chars(i) != '\r' && p1.get_Chars(i) != '\n' && char.IsWhiteSpace(p1.get_Chars(i)); i++)
 			{
 			}
-			if (i < _1.Length && (_1.get_Chars(i) == ':' || _1.get_Chars(i) == '：'))
+			if (i < p1.Length && (p1.get_Chars(i) == ':' || p1.get_Chars(i) == '：'))
 			{
 				int j = num2 + 1;
 				int num4;
-				for (num4 = num3 - 1; j <= num4 && char.IsWhiteSpace(_1.get_Chars(j)); j++)
+				for (num4 = num3 - 1; j <= num4 && char.IsWhiteSpace(p1.get_Chars(j)); j++)
 				{
 				}
-				while (num4 >= j && char.IsWhiteSpace(_1.get_Chars(num4)))
+				while (num4 >= j && char.IsWhiteSpace(p1.get_Chars(num4)))
 				{
 					num4--;
 				}
 				if (j <= num4)
 				{
-					string key = _1.Substring(j, num4 - j + 1);
-					_1.Add(new SkillDescSplitMarker
+					string key = p1.Substring(j, num4 - j + 1);
+					p2.Add(new SkillDescSplitMarker
 					{
 						StartIndex = num2,
 						EndIndex = i + 1,
@@ -924,46 +924,46 @@ public class CommonUtility
 		}
 	}
 
-	private static int CompareSkillDescSplitMarker(SkillDescSplitMarker _1, SkillDescSplitMarker _1)
+	private static int CompareSkillDescSplitMarker(SkillDescSplitMarker p1, SkillDescSplitMarker p2)
 	{
-		int num = _1.StartIndex.CompareTo(_1.StartIndex);
+		int num = p1.StartIndex.CompareTo(p2.StartIndex);
 		if (num != 0)
 		{
 			return num;
 		}
-		return _1.Priority.CompareTo(_1.Priority);
+		return p1.Priority.CompareTo(p2.Priority);
 	}
 
-	private static void AddSkillDescSection(List<SkillFormatInfo> _1, string _1, string _1, int _1, int _1, SkillFormatType _1)
+	private static void AddSkillDescSection(List<SkillFormatInfo> p1, string p2, string p3, int p4, int p5, SkillFormatType p6)
 	{
-		if (_1 <= 0)
+		if (p5 <= 0)
 		{
 			return;
 		}
-		int i = _1;
+		int i = p4;
 		int num;
-		for (num = _1 + _1 - 1; i <= num && char.IsWhiteSpace(_1.get_Chars(i)); i++)
+		for (num = p4 + p5 - 1; i <= num && char.IsWhiteSpace(p3.get_Chars(i)); i++)
 		{
 		}
-		while (num >= i && char.IsWhiteSpace(_1.get_Chars(num)))
+		while (num >= i && char.IsWhiteSpace(p3.get_Chars(num)))
 		{
 			num--;
 		}
 		if (i <= num)
 		{
-			string text = _1.Substring(i, num - i + 1);
-			SkillFormatInfo skillDescSection = GetSkillDescSection(_1, _1);
+			string text = p3.Substring(i, num - i + 1);
+			SkillFormatInfo skillDescSection = GetSkillDescSection(p1, p2);
 			if (skillDescSection != null)
 			{
 				skillDescSection.m_desc = (string.IsNullOrEmpty(skillDescSection.m_desc) ? text : (skillDescSection.m_desc + "\n" + text));
-				skillDescSection.m_formatType = _1;
+				skillDescSection.m_formatType = p6;
 				return;
 			}
 			skillDescSection = GetSkillFormatInfo();
-			skillDescSection.m_title = _1;
+			skillDescSection.m_title = p2;
 			skillDescSection.m_desc = text;
-			skillDescSection.m_formatType = _1;
-			_1.Add(skillDescSection);
+			skillDescSection.m_formatType = p6;
+			p1.Add(skillDescSection);
 		}
 	}
 
@@ -982,36 +982,36 @@ public class CommonUtility
 		return new SkillFormatInfo();
 	}
 
-	private static void RecycleSkillFormatInfoList(List<SkillFormatInfo> _1)
+	private static void RecycleSkillFormatInfoList(List<SkillFormatInfo> p1)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			RecycleSkillFormatInfo(_1.get_Item(i));
+			RecycleSkillFormatInfo(p1.get_Item(i));
 		}
-		_1.Clear();
+		p1.Clear();
 	}
 
-	private static void RecycleSkillFormatInfo(SkillFormatInfo _1)
+	private static void RecycleSkillFormatInfo(SkillFormatInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.m_title = null;
-			_1.m_desc = null;
-			_1.m_formatType = SkillFormatType.Passive;
+			p1.m_title = null;
+			p1.m_desc = null;
+			p1.m_formatType = SkillFormatType.Passive;
 			if (m_skillFormatInfoPool == null)
 			{
 				m_skillFormatInfoPool = new List<SkillFormatInfo>(8);
 			}
-			m_skillFormatInfoPool.Add(_1);
+			m_skillFormatInfoPool.Add(p1);
 		}
 	}
 
-	private static SkillFormatInfo GetSkillDescSection(List<SkillFormatInfo> _1, string _1)
+	private static SkillFormatInfo GetSkillDescSection(List<SkillFormatInfo> p1, string p2)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			SkillFormatInfo skillFormatInfo = _1.get_Item(i);
-			if (skillFormatInfo != null && skillFormatInfo.m_title == _1)
+			SkillFormatInfo skillFormatInfo = p1.get_Item(i);
+			if (skillFormatInfo != null && skillFormatInfo.m_title == p2)
 			{
 				return skillFormatInfo;
 			}
@@ -1019,60 +1019,60 @@ public class CommonUtility
 		return null;
 	}
 
-	private static bool TryGetSkillDescColorMarker(string _1, int _1, out SkillDescColorMarker _1)
+	private static bool TryGetSkillDescColorMarker(string p1, int p2, out SkillDescColorMarker p3)
 	{
 		for (int i = 0; i < m_skillDescColorMarkers.Length; i++)
 		{
 			SkillDescColorMarker skillDescColorMarker = m_skillDescColorMarkers[i];
-			if (_1 + skillDescColorMarker.MarkerText.Length <= _1.Length && string.Compare(_1, _1, skillDescColorMarker.MarkerText, 0, skillDescColorMarker.MarkerText.Length, StringComparison.Ordinal) == 0)
+			if (p2 + skillDescColorMarker.MarkerText.Length <= p1.Length && string.Compare(p1, p2, skillDescColorMarker.MarkerText, 0, skillDescColorMarker.MarkerText.Length, StringComparison.Ordinal) == 0)
 			{
-				_1 = skillDescColorMarker;
+				p3 = skillDescColorMarker;
 				return true;
 			}
 		}
-		_1 = default;
-		return TryGetSkillDescSpecialColorMarker(_1, _1, out _1);
+		p3 = default;
+		return TryGetSkillDescSpecialColorMarker(p1, p2, out p3);
 	}
 
-	private static bool TryGetSkillDescSpecialColorMarker(string _1, int _1, out SkillDescColorMarker _1)
+	private static bool TryGetSkillDescSpecialColorMarker(string p1, int p2, out SkillDescColorMarker p3)
 	{
-		if (_1.get_Chars(_1) != '「')
+		if (p1.get_Chars(p2) != '「')
 		{
-			_1 = default;
+			p3 = default;
 			return false;
 		}
-		int num = _1.IndexOf('」', _1 + 1);
+		int num = p1.IndexOf('」', p2 + 1);
 		if (num < 0)
 		{
-			_1 = default;
+			p3 = default;
 			return false;
 		}
-		int i = _1 + 1;
+		int i = p2 + 1;
 		int num2;
-		for (num2 = num - 1; i <= num2 && char.IsWhiteSpace(_1.get_Chars(i)); i++)
+		for (num2 = num - 1; i <= num2 && char.IsWhiteSpace(p1.get_Chars(i)); i++)
 		{
 		}
-		while (num2 >= i && char.IsWhiteSpace(_1.get_Chars(num2)))
+		while (num2 >= i && char.IsWhiteSpace(p1.get_Chars(num2)))
 		{
 			num2--;
 		}
 		if (i > num2)
 		{
-			_1 = default;
+			p3 = default;
 			return false;
 		}
 		int j;
-		for (j = num + 1; j < _1.Length && _1.get_Chars(j) != '\r' && _1.get_Chars(j) != '\n' && char.IsWhiteSpace(_1.get_Chars(j)); j++)
+		for (j = num + 1; j < p1.Length && p1.get_Chars(j) != '\r' && p1.get_Chars(j) != '\n' && char.IsWhiteSpace(p1.get_Chars(j)); j++)
 		{
 		}
-		if (j >= _1.Length || (_1.get_Chars(j) != ':' && _1.get_Chars(j) != '：'))
+		if (j >= p1.Length || (p1.get_Chars(j) != ':' && p1.get_Chars(j) != '：'))
 		{
-			_1 = default;
+			p3 = default;
 			return false;
 		}
-		_1 = new SkillDescColorMarker
+		p3 = new SkillDescColorMarker
 		{
-			MarkerText = _1.Substring(_1, j - _1 + 1),
+			MarkerText = p1.Substring(p2, j - p2 + 1),
 			Color = "#A36815FF"
 		};
 		return true;

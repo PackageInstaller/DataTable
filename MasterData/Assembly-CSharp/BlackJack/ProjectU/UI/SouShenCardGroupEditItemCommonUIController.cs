@@ -39,24 +39,24 @@ public class SouShenCardGroupEditItemCommonUIController : UIControllerBase
 		m_detailBtn.OnClick.AddListener(OnDetailBtnClick);
 	}
 
-	public void EnableRootButton(bool _1)
+	public void EnableRootButton(bool p1)
 	{
 		Button component = transform.GetComponent<Button>();
 		if (component != null)
 		{
-			component.enabled = _1;
+			component.enabled = p1;
 		}
 	}
 
-	public void UpdateView(int _1, int _1, ENSouShenCardGroupCardType _1)
+	public void UpdateView(int p1, int p2, ENSouShenCardGroupCardType p3)
 	{
-		m_cardId = _1;
-		m_groupId = _1;
-		ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
-		bool flag = SouShenCardGroupEditUtil.HaveCard(_1, _1);
+		m_cardId = p1;
+		m_groupId = p2;
+		ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1);
+		bool flag = SouShenCardGroupEditUtil.HaveCard(p1, p3);
 		m_iconMaterialCtrl.SetToUIStateExtra(flag ? "Normal" : "Gray");
 		m_detailMaterialCtrl.SetToUIStateExtra(flag ? "Normal" : "Gray");
-		m_iconNumTxt.text = SouShenCardGroupEditUtil.GetCardCost(_1, _1, _1).ToString();
+		m_iconNumTxt.text = SouShenCardGroupEditUtil.GetCardCost(p1, p3, p2).ToString();
 	}
 
 	private void OnDetailBtnClick()

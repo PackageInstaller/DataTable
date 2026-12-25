@@ -68,13 +68,13 @@ public class ArenaShiLunItemUIController : UIControllerBase
 		m_items.Add(GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(asset, m_itemDummy2)));
 		m_items.Add(GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(asset, m_itemDummy3)));
 		m_items.Add(GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(asset, m_itemDummy4)));
-		m_items.ForEach((CommonItemIconUIController commonItemIconUIController) =>
+		m_items.ForEach((CommonItemIconUIController p1) =>
 		{
-			commonItemIconUIController.RegisterDefaultItemClick();
+			p1.RegisterDefaultItemClick();
 		});
-		m_items.ForEach((CommonItemIconUIController commonItemIconUIController) =>
+		m_items.ForEach((CommonItemIconUIController p1) =>
 		{
-			commonItemIconUIController.SetActiveSafely(_1: false);
+			p1.SetActiveSafely(p2: false);
 		});
 	}
 
@@ -91,57 +91,57 @@ public class ArenaShiLunItemUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateView(ArenaShiLunMissionUIData _1)
+	public void UpdateView(ArenaShiLunMissionUIData p1)
 	{
-		m_data = _1;
-		m_title.SetTextSafely(_1.Config.Title);
-		m_descText.SetTextSafely(_1.Config.Desc);
-		int num = _1.Config._0024tjb(0);
-		int num2 = (_1.IsReceived ? num : _1.Mission._0024THe());
+		m_data = p1;
+		m_title.SetTextSafely(p1.Config.Title);
+		m_descText.SetTextSafely(p1.Config.Desc);
+		int num = p1.Config._0024zJb(0);
+		int num2 = (p1.IsReceived ? num : p1.Mission._0024Ije());
 		m_expProgressBar.fillAmount = ((num > 0) ? ((float)num2 * 1f / (float)num) : 0f);
 		m_textNum.SetTextSafely($"<size=40><color=#F19149FF>{num2}</color></size>/{num}");
-		bool flag = _1.Mission != null && _1.Mission._0024tHe();
-		bool flag2 = _1.IsRewardLocked(GameStaticVar.gamePlayer._0024NTd());
+		bool flag = p1.Mission != null && p1.Mission._0024ije();
+		bool flag2 = p1.IsRewardLocked(GameStaticVar.gamePlayer._0024PUd());
 		m_itemState.SetToUIStateExtra(flag2 ? "Lock" : "Normal");
-		m_detailState.SetToUIStateExtra(_1.IsReceived ? "Done" : "Get");
-		m_completed.SetActiveSafely(_1.IsReceived);
+		m_detailState.SetToUIStateExtra(p1.IsReceived ? "Done" : "Get");
+		m_completed.SetActiveSafely(p1.IsReceived);
 		m_getRewardButton.interactable = flag && !flag2;
-		if (_1.IsReceived)
+		if (p1.IsReceived)
 		{
-			m_getRewardButton.SetActiveSafely(_1: false);
+			m_getRewardButton.SetActiveSafely(p2: false);
 		}
 		else
 		{
 			m_getRewardState.SetToUIStateExtra((flag && !flag2) ? "Normal" : "Grey");
 		}
-		UpdateRewards(_1.Config.DropReward);
-		UpdateCountdown(GameStaticVar.gamePlayer._0024NTd());
+		UpdateRewards(p1.Config.DropReward);
+		UpdateCountdown(GameStaticVar.gamePlayer._0024PUd());
 	}
 
-	public void UpdateCountdown(DateTime _1)
+	public void UpdateCountdown(DateTime p1)
 	{
 		if (m_data != null)
 		{
-			bool flag = m_data.IsRewardLocked(_1);
-			m_lockText.SetTextSafely((flag && m_data.RewardLockTime != DateTime.MinValue) ? ArenaRewardUIController.FormatCountdown(m_data.RewardLockTime - _1, _1: true) : string.Empty);
+			bool flag = m_data.IsRewardLocked(p1);
+			m_lockText.SetTextSafely((flag && m_data.RewardLockTime != DateTime.MinValue) ? ArenaRewardUIController.FormatCountdown(m_data.RewardLockTime - p1, p2: true) : string.Empty);
 		}
 	}
 
-	private void UpdateRewards(int _1)
+	private void UpdateRewards(int p1)
 	{
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out var _2);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1, out var p2);
 		int i = 0;
-		if (_2 != null)
+		if (p2 != null)
 		{
-			for (; i < _2.Count && i < m_items.Count; i++)
+			for (; i < p2.Count && i < m_items.Count; i++)
 			{
-				m_items.get_Item(i).SetItemInfo(_2.get_Item(i), _2.get_Item(i).m_count != 0);
-				m_items.get_Item(i).SetActiveSafely(_1: true);
+				m_items.get_Item(i).SetItemInfo(p2.get_Item(i), p2.get_Item(i).m_count != 0);
+				m_items.get_Item(i).SetActiveSafely(p2: true);
 			}
 		}
 		while (i < m_items.Count)
 		{
-			m_items.get_Item(i++).SetActiveSafely(_1: false);
+			m_items.get_Item(i++).SetActiveSafely(p2: false);
 		}
 	}
 

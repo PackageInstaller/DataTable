@@ -88,14 +88,14 @@ public sealed class ProXiyouChooseEffectExtraInfo : IMessage<ProXiyouChooseEffec
 	}
 
 	[DebuggerNonUserCode]
-	public ProXiyouChooseEffectExtraInfo(ProXiyouChooseEffectExtraInfo _1)
+	public ProXiyouChooseEffectExtraInfo(ProXiyouChooseEffectExtraInfo p1)
 		: this()
 	{
-		Index_ = _1.Index_;
-		EffectIndex_ = _1.EffectIndex_;
-		IntParams_ = _1.IntParams_.Clone();
-		Relic_ = ((_1.Relic_ != null) ? _1.Relic_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Index_ = p1.Index_;
+		EffectIndex_ = p1.EffectIndex_;
+		IntParams_ = p1.IntParams_.Clone();
+		Relic_ = ((p1.Relic_ != null) ? p1.Relic_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProXiyouChooseEffectExtraInfo : IMessage<ProXiyouChooseEffec
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProXiyouChooseEffectExtraInfo);
+		return Equals(p1 as ProXiyouChooseEffectExtraInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProXiyouChooseEffectExtraInfo _1)
+	public bool Equals(ProXiyouChooseEffectExtraInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Index != _1.Index)
+		if (Index != p1.Index)
 		{
 			return false;
 		}
-		if (EffectIndex != _1.EffectIndex)
+		if (EffectIndex != p1.EffectIndex)
 		{
 			return false;
 		}
-		if (!IntParams_.Equals(_1.IntParams_))
+		if (!IntParams_.Equals(p1.IntParams_))
 		{
 			return false;
 		}
-		if (!object.Equals(Relic, _1.Relic))
+		if (!object.Equals(Relic, p1.Relic))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProXiyouChooseEffectExtraInfo : IMessage<ProXiyouChooseEffec
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Index != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Index);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Index);
 		}
 		if (EffectIndex != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EffectIndex);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EffectIndex);
 		}
-		IntParams_.WriteTo(_1, _repeated_IntParams_codec);
+		IntParams_.WriteTo(p1, _repeated_IntParams_codec);
 		if (Relic_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(Relic);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(Relic);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,59 +220,59 @@ public sealed class ProXiyouChooseEffectExtraInfo : IMessage<ProXiyouChooseEffec
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProXiyouChooseEffectExtraInfo _1)
+	public void MergeFrom(ProXiyouChooseEffectExtraInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Index != 0)
+		if (p1.Index != 0)
 		{
-			Index = _1.Index;
+			Index = p1.Index;
 		}
-		if (_1.EffectIndex != 0)
+		if (p1.EffectIndex != 0)
 		{
-			EffectIndex = _1.EffectIndex;
+			EffectIndex = p1.EffectIndex;
 		}
-		IntParams_.Add(_1.IntParams_);
-		if (_1.Relic_ != null)
+		IntParams_.Add(p1.IntParams_);
+		if (p1.Relic_ != null)
 		{
 			if (Relic_ == null)
 			{
 				Relic_ = new ProXiyouRelicInfo();
 			}
-			Relic.MergeFrom(_1.Relic);
+			Relic.MergeFrom(p1.Relic);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Index = _1.ReadInt32();
+				Index = p1.ReadInt32();
 				break;
 			case 16u:
-				EffectIndex = _1.ReadInt32();
+				EffectIndex = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				IntParams_.AddEntriesFrom(_1, _repeated_IntParams_codec);
+				IntParams_.AddEntriesFrom(p1, _repeated_IntParams_codec);
 				break;
 			case 34u:
 				if (Relic_ == null)
 				{
 					Relic_ = new ProXiyouRelicInfo();
 				}
-				_1.ReadMessage(Relic_);
+				p1.ReadMessage(Relic_);
 				break;
 			}
 		}

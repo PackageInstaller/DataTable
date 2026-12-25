@@ -231,22 +231,22 @@ public sealed class ConfigDataFishMoveInfo : IMessage<ConfigDataFishMoveInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFishMoveInfo(ConfigDataFishMoveInfo _1)
+	public ConfigDataFishMoveInfo(ConfigDataFishMoveInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Energy_ = _1.Energy_;
-		SpeedRate_ = _1.SpeedRate_;
-		AddSpeedRate_ = _1.AddSpeedRate_;
-		EnergyMin_ = _1.EnergyMin_;
-		EnergyMax_ = _1.EnergyMax_;
-		p1_ = _1.p1_;
-		p2_ = _1.p2_;
-		MoveType_ = _1.MoveType_;
-		TotalTime_ = _1.TotalTime_;
-		MoveTime_ = _1.MoveTime_;
-		CoolTime_ = _1.CoolTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Energy_ = p1.Energy_;
+		SpeedRate_ = p1.SpeedRate_;
+		AddSpeedRate_ = p1.AddSpeedRate_;
+		EnergyMin_ = p1.EnergyMin_;
+		EnergyMax_ = p1.EnergyMax_;
+		p1_ = p1.p1_;
+		p2_ = p1.p2_;
+		MoveType_ = p1.MoveType_;
+		TotalTime_ = p1.TotalTime_;
+		MoveTime_ = p1.MoveTime_;
+		CoolTime_ = p1.CoolTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -256,71 +256,71 @@ public sealed class ConfigDataFishMoveInfo : IMessage<ConfigDataFishMoveInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFishMoveInfo);
+		return Equals(p1 as ConfigDataFishMoveInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFishMoveInfo _1)
+	public bool Equals(ConfigDataFishMoveInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Energy != _1.Energy)
+		if (Energy != p1.Energy)
 		{
 			return false;
 		}
-		if (SpeedRate != _1.SpeedRate)
+		if (SpeedRate != p1.SpeedRate)
 		{
 			return false;
 		}
-		if (AddSpeedRate != _1.AddSpeedRate)
+		if (AddSpeedRate != p1.AddSpeedRate)
 		{
 			return false;
 		}
-		if (EnergyMin != _1.EnergyMin)
+		if (EnergyMin != p1.EnergyMin)
 		{
 			return false;
 		}
-		if (EnergyMax != _1.EnergyMax)
+		if (EnergyMax != p1.EnergyMax)
 		{
 			return false;
 		}
-		if (p1 != _1.p1)
+		if (this.p1 != p1.p1)
 		{
 			return false;
 		}
-		if (p2 != _1.p2)
+		if (p2 != p1.p2)
 		{
 			return false;
 		}
-		if (MoveType != _1.MoveType)
+		if (MoveType != p1.MoveType)
 		{
 			return false;
 		}
-		if (TotalTime != _1.TotalTime)
+		if (TotalTime != p1.TotalTime)
 		{
 			return false;
 		}
-		if (MoveTime != _1.MoveTime)
+		if (MoveTime != p1.MoveTime)
 		{
 			return false;
 		}
-		if (CoolTime != _1.CoolTime)
+		if (CoolTime != p1.CoolTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -389,71 +389,71 @@ public sealed class ConfigDataFishMoveInfo : IMessage<ConfigDataFishMoveInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Energy != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Energy);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Energy);
 		}
 		if (SpeedRate != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SpeedRate);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SpeedRate);
 		}
 		if (AddSpeedRate != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(AddSpeedRate);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(AddSpeedRate);
 		}
 		if (EnergyMin != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(EnergyMin);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(EnergyMin);
 		}
 		if (EnergyMax != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(EnergyMax);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(EnergyMax);
 		}
-		if (p1 != 0)
+		if (this.p1 != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(p1);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(this.p1);
 		}
 		if (p2 != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(p2);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(p2);
 		}
 		if (MoveType != FishMoveType.FishMoveType_Invalid)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteEnum((int)MoveType);
+			p1.WriteRawTag(80);
+			p1.WriteEnum((int)MoveType);
 		}
 		if (TotalTime != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(TotalTime);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(TotalTime);
 		}
 		if (MoveTime != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(MoveTime);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(MoveTime);
 		}
 		if (CoolTime != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(CoolTime);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(CoolTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -517,108 +517,108 @@ public sealed class ConfigDataFishMoveInfo : IMessage<ConfigDataFishMoveInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFishMoveInfo _1)
+	public void MergeFrom(ConfigDataFishMoveInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Energy != 0)
+			if (p1.Energy != 0)
 			{
-				Energy = _1.Energy;
+				Energy = p1.Energy;
 			}
-			if (_1.SpeedRate != 0)
+			if (p1.SpeedRate != 0)
 			{
-				SpeedRate = _1.SpeedRate;
+				SpeedRate = p1.SpeedRate;
 			}
-			if (_1.AddSpeedRate != 0)
+			if (p1.AddSpeedRate != 0)
 			{
-				AddSpeedRate = _1.AddSpeedRate;
+				AddSpeedRate = p1.AddSpeedRate;
 			}
-			if (_1.EnergyMin != 0)
+			if (p1.EnergyMin != 0)
 			{
-				EnergyMin = _1.EnergyMin;
+				EnergyMin = p1.EnergyMin;
 			}
-			if (_1.EnergyMax != 0)
+			if (p1.EnergyMax != 0)
 			{
-				EnergyMax = _1.EnergyMax;
+				EnergyMax = p1.EnergyMax;
 			}
-			if (_1.p1 != 0)
+			if (p1.p1 != 0)
 			{
-				p1 = _1.p1;
+				this.p1 = p1.p1;
 			}
-			if (_1.p2 != 0)
+			if (p1.p2 != 0)
 			{
-				p2 = _1.p2;
+				p2 = p1.p2;
 			}
-			if (_1.MoveType != FishMoveType.FishMoveType_Invalid)
+			if (p1.MoveType != FishMoveType.FishMoveType_Invalid)
 			{
-				MoveType = _1.MoveType;
+				MoveType = p1.MoveType;
 			}
-			if (_1.TotalTime != 0)
+			if (p1.TotalTime != 0)
 			{
-				TotalTime = _1.TotalTime;
+				TotalTime = p1.TotalTime;
 			}
-			if (_1.MoveTime != 0)
+			if (p1.MoveTime != 0)
 			{
-				MoveTime = _1.MoveTime;
+				MoveTime = p1.MoveTime;
 			}
-			if (_1.CoolTime != 0)
+			if (p1.CoolTime != 0)
 			{
-				CoolTime = _1.CoolTime;
+				CoolTime = p1.CoolTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Energy = _1.ReadInt32();
+				Energy = p1.ReadInt32();
 				break;
 			case 32u:
-				SpeedRate = _1.ReadInt32();
+				SpeedRate = p1.ReadInt32();
 				break;
 			case 40u:
-				AddSpeedRate = _1.ReadInt32();
+				AddSpeedRate = p1.ReadInt32();
 				break;
 			case 48u:
-				EnergyMin = _1.ReadInt32();
+				EnergyMin = p1.ReadInt32();
 				break;
 			case 56u:
-				EnergyMax = _1.ReadInt32();
+				EnergyMax = p1.ReadInt32();
 				break;
 			case 64u:
-				p1 = _1.ReadInt32();
+				this.p1 = p1.ReadInt32();
 				break;
 			case 72u:
-				p2 = _1.ReadInt32();
+				p2 = p1.ReadInt32();
 				break;
 			case 80u:
-				MoveType_ = (FishMoveType)_1.ReadEnum();
+				MoveType_ = (FishMoveType)p1.ReadEnum();
 				break;
 			case 88u:
-				TotalTime = _1.ReadInt32();
+				TotalTime = p1.ReadInt32();
 				break;
 			case 96u:
-				MoveTime = _1.ReadInt32();
+				MoveTime = p1.ReadInt32();
 				break;
 			case 104u:
-				CoolTime = _1.ReadInt32();
+				CoolTime = p1.ReadInt32();
 				break;
 			}
 		}

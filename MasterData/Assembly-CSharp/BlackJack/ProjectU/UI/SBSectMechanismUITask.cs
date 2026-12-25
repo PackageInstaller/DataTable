@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SBSectMechanismUITask(string _1) : UITask(_1)
+public class SBSectMechanismUITask(string p1) : UITask(p1)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -81,21 +81,21 @@ public class SBSectMechanismUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SBSectMechanismUITask StartUITask(UIIntent _1)
+	public static SBSectMechanismUITask StartUITask(UIIntent p1)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SelfBuildSectOrgan, out _2))
+		int p2 = 0;
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_SelfBuildSectOrgan, out p2))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SelfBuildSectOrgan);
 			return null;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SBSectMechanism, _1: false))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SBSectMechanism, p2: false))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectMechanismUITask).Name);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SBSectMechanismUITask).Name);
 		uIIntentReturnable.TargetMode = "Organ";
-		SBSectMechanismUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as SBSectMechanismUITask;
+		SBSectMechanismUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as SBSectMechanismUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start SBSectMechanismUITask failed.");
@@ -109,22 +109,22 @@ public class SBSectMechanismUITask(string _1) : UITask(_1)
 		RegisterModesDefine("OrganSurgery", "Organ");
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -228,11 +228,11 @@ public class SBSectMechanismUITask(string _1) : UITask(_1)
 			{
 				m_organIdList.Clear();
 				m_organIdList.AddRange(ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectOrganInfo().Keys);
-				m_organIdList.Sort((int num, int num2) =>
+				m_organIdList.Sort((int p1, int p2) =>
 				{
-					bool flag = SBSectMechanismUIUtil.IsOrganUnlock(num);
-					bool flag2 = SBSectMechanismUIUtil.IsOrganUnlock(num2);
-					return (flag ^ flag2) ? ((!flag) ? 1 : (-1)) : (num - num2);
+					bool flag = SBSectMechanismUIUtil.IsOrganUnlock(p1);
+					bool flag2 = SBSectMechanismUIUtil.IsOrganUnlock(p2);
+					return (flag ^ flag2) ? ((!flag) ? 1 : (-1)) : (p1 - p2);
 				});
 				if (!IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.RefreshPanel) || !m_organIdList.Contains(m_selectedOrganId))
 				{
@@ -255,7 +255,7 @@ public class SBSectMechanismUITask(string _1) : UITask(_1)
 				m_organSurgeryCategoryDic.Clear();
 				foreach (ConfigDataSelfBuildSectOrganSurgeryInfo value3 in ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectOrganSurgeryInfo().Values)
 				{
-					if (GameStaticVar.gamePlayer._0024Ide(value3.ID) != SBSectOrganSurgeryState.SBSectOrganSurgeryState_Hide)
+					if (GameStaticVar.gamePlayer._0024ree(value3.ID) != SBSectOrganSurgeryState.SBSectOrganSurgeryState_Hide)
 					{
 						if (!m_organSurgeryCategoryDic.ContainsKey(value3.CategoryID))
 						{
@@ -266,11 +266,11 @@ public class SBSectMechanismUITask(string _1) : UITask(_1)
 				}
 				foreach (int key in m_organSurgeryCategoryDic.Keys)
 				{
-					m_organSurgeryCategoryDic.get_Item(key).Sort((int num, int num2) =>
+					m_organSurgeryCategoryDic.get_Item(key).Sort((int p1, int p2) =>
 					{
-						SBSectOrganSurgeryState sBSectOrganSurgeryState = GameStaticVar.gamePlayer._0024Ide(num);
-						SBSectOrganSurgeryState sBSectOrganSurgeryState2 = GameStaticVar.gamePlayer._0024Ide(num2);
-						return (sBSectOrganSurgeryState != sBSectOrganSurgeryState2) ? (sBSectOrganSurgeryState2 - sBSectOrganSurgeryState) : (num - num2);
+						SBSectOrganSurgeryState sBSectOrganSurgeryState = GameStaticVar.gamePlayer._0024ree(p1);
+						SBSectOrganSurgeryState sBSectOrganSurgeryState2 = GameStaticVar.gamePlayer._0024ree(p2);
+						return (sBSectOrganSurgeryState != sBSectOrganSurgeryState2) ? (sBSectOrganSurgeryState2 - sBSectOrganSurgeryState) : (p1 - p2);
 					});
 				}
 			}
@@ -300,7 +300,7 @@ public class SBSectMechanismUITask(string _1) : UITask(_1)
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true, m_currMode));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true, m_currMode));
 		}
 	}
 
@@ -312,49 +312,49 @@ public class SBSectMechanismUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectMechanismUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnOrganSurgeryTabClick(UIControllerBase _1)
+	private void OnOrganSurgeryTabClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectMechanismUITask.OnOrganSurgeryTabClick");
 		SwitchMode("OrganSurgery");
 	}
 
-	private void OnOrganTabClick(UIControllerBase _1)
+	private void OnOrganTabClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectMechanismUITask.OnOrganTabClick");
 		SwitchMode("Organ");
 	}
 
-	private void OnOrganItemClick(int _1)
+	private void OnOrganItemClick(int p1)
 	{
 		Debug.Log("SBSectMechanismUITask.OnOrganItemClick");
-		if (_1 != m_selectedOrganId)
+		if (p1 != m_selectedOrganId)
 		{
-			m_selectedOrganId = _1;
+			m_selectedOrganId = p1;
 			EnablePipelineStateMask(PipeLineStateMaskType.RefreshPanel);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnOrganLevelUpButtonClick(UIControllerBase _1)
+	private void OnOrganLevelUpButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectMechanismUITask.OnOrganLevelUpButtonClick");
-		ConfigDataSelfBuildSectOrganLevelInfo preOrganLevelConfig = SelfBuildSectHelper._0024xlb(m_selectedOrganId, SBSectMechanismUIUtil.GetOrganLevel(m_selectedOrganId));
+		ConfigDataSelfBuildSectOrganLevelInfo preOrganLevelConfig = SelfBuildSectHelper._0024dmb(m_selectedOrganId, SBSectMechanismUIUtil.GetOrganLevel(m_selectedOrganId));
 		SBSectMechanismOrganUpgradeNetTask sBSectMechanismOrganUpgradeNetTask = new SBSectMechanismOrganUpgradeNetTask(m_selectedOrganId);
 		sBSectMechanismOrganUpgradeNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is SBSectMechanismOrganUpgradeNetTask { Result: 0 })
 			{
-				ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo = SelfBuildSectHelper._0024xlb(m_selectedOrganId, SBSectMechanismUIUtil.GetOrganLevel(m_selectedOrganId));
+				ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo = SelfBuildSectHelper._0024dmb(m_selectedOrganId, SBSectMechanismUIUtil.GetOrganLevel(m_selectedOrganId));
 				SBSectMechanismOrganLevelUpResultUITask.StartUITask(m_currIntent, configDataSelfBuildSectOrganLevelInfo?.ID ?? 0, (preOrganLevelConfig != null) ? preOrganLevelConfig.ID : 0);
 				EnablePipelineStateMask(PipeLineStateMaskType.RefreshPanel);
 				StartUpdatePipeLine();
@@ -363,56 +363,56 @@ public class SBSectMechanismUITask(string _1) : UITask(_1)
 		sBSectMechanismOrganUpgradeNetTask.Start();
 	}
 
-	private void OnOrganItemFeaturePreviewButtonClick(UIControllerBase _1)
+	private void OnOrganItemFeaturePreviewButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectMechanismUITask.OnOrganItemFeaturePreviewButtonClick");
 		SBSectMechanismOrganPreviewUITask.StartUITask(m_currIntent, m_selectedOrganId);
 	}
 
-	private void OnOrganSurgeryItemClick(int _1)
+	private void OnOrganSurgeryItemClick(int p1)
 	{
 		Debug.Log("SBSectMechanismUITask.OnOrganSurgeryItemClick");
-		SBSectMechanismOrganSurgeryDetailUITask.StartUITask(m_currIntent, _1);
+		SBSectMechanismOrganSurgeryDetailUITask.StartUITask(m_currIntent, p1);
 	}
 
-	private void OnOrganSkillItemClick(int _1, SkillTypeEnum _1)
+	private void OnOrganSkillItemClick(int p1, SkillTypeEnum p2)
 	{
 		Debug.Log("SBSectMechanismUITask.OnOrganSkillItemClick");
-		SBSectMechanismOrganSkillUITask.StartUITask(m_currIntent, m_selectedOrganId, _1, _1);
+		SBSectMechanismOrganSkillUITask.StartUITask(m_currIntent, m_selectedOrganId, p1, p2);
 	}
 
-	private void OnSkillDetailLinkClick(string _1, string _1)
+	private void OnSkillDetailLinkClick(string p1, string p2)
 	{
 		Debug.Log("SBSectMechanismUITask.OnSkillDetailLinkClick");
-		SBSectMechanismUIUtil.ShowSkillDescLink(_1, _1, m_mainCtrl.gameObject);
+		SBSectMechanismUIUtil.ShowSkillDescLink(p1, p2, m_mainCtrl.gameObject);
 	}
 
-	private void OnCostItemClick(int _1, GameObject _1)
+	private void OnCostItemClick(int p1, GameObject p2)
 	{
 		Debug.Log("SBSectMechanismUITask.OnCostItemClick");
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo != null)
 		{
-			CommonItemIconUIController.ShowDefaultItemClickDesc(configDataItemInfo.ItemType, configDataItemInfo.ID, _1);
+			CommonItemIconUIController.ShowDefaultItemClickDesc(configDataItemInfo.ItemType, configDataItemInfo.ID, p2);
 		}
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SBSectMechanismUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SelfBuildSectOrgan);
 	}
 
-	private void OnOrganSurgeryLearnAck(int _1, int _1)
+	private void OnOrganSurgeryLearnAck(int p1, int p2)
 	{
-		if (_1 == 0 && State == TaskState.Running && !m_currPipeLineCtx.m_isRuning && m_currMode == "OrganSurgery")
+		if (p1 == 0 && State == TaskState.Running && !m_currPipeLineCtx.m_isRuning && m_currMode == "OrganSurgery")
 		{
 			EnablePipelineStateMask(PipeLineStateMaskType.RefreshPanel);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void TriggerWheel(Vector2 _1)
+	private void TriggerWheel(Vector2 p1)
 	{
 		if (m_mainCtrl != null)
 		{
@@ -420,20 +420,20 @@ public class SBSectMechanismUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void SwitchMode(string _1)
+	private void SwitchMode(string p1)
 	{
-		if (!(m_currMode == _1))
+		if (!(m_currMode == p1))
 		{
-			m_currMode = _1;
+			m_currMode = p1;
 			m_currIntent.TargetMode = m_currMode;
 			EnablePipelineStateMask(PipeLineStateMaskType.SwitchMode);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()
@@ -446,13 +446,13 @@ public class SBSectMechanismUITask(string _1) : UITask(_1)
 		m_playerContext.EventOnSBSectOrganSurgeryStudyAck -= OnOrganSurgeryLearnAck;
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

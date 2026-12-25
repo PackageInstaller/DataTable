@@ -89,9 +89,9 @@ public class PlayerCardBadgeChangeUIController : UIControllerBase
 		SetButtonClickListener("m_takeOffButton", OnEquipButtonClicked);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_badgePanelUIState, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_badgePanelUIState, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
 	public bool IsPlaneOpen()
@@ -99,11 +99,11 @@ public class PlayerCardBadgeChangeUIController : UIControllerBase
 		return m_badgePanelUIState.CheckCurrentUIState("Show");
 	}
 
-	public PlayerCardBadgeChangeItemUIController UpdateView(BusinessCard _1, int _1)
+	public PlayerCardBadgeChangeItemUIController UpdateView(BusinessCard p1, int p2)
 	{
 		PlayerCardBadgeChangeItemUIController result = null;
 		m_itemPool.Deactive();
-		m_businessCard = _1;
+		m_businessCard = p1;
 		List<ConfigDataBadgeInfo> list = new List<ConfigDataBadgeInfo>();
 		foreach (KeyValuePair<int, ConfigDataBadgeInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBadgeInfo())
 		{
@@ -112,7 +112,7 @@ public class PlayerCardBadgeChangeUIController : UIControllerBase
 				list.Add(item.Value);
 			}
 		}
-		IDictionary<int, DateTime> unlockedList = GameStaticVar.gamePlayer._0024QjD();
+		IDictionary<int, DateTime> unlockedList = GameStaticVar.gamePlayer._0024SkD();
 		list.Sort((ConfigDataBadgeInfo configDataBadgeInfo, ConfigDataBadgeInfo configDataBadgeInfo2) =>
 		{
 			if (unlockedList.ContainsKey(configDataBadgeInfo.ID) == unlockedList.ContainsKey(configDataBadgeInfo2.ID))
@@ -123,43 +123,43 @@ public class PlayerCardBadgeChangeUIController : UIControllerBase
 		});
 		foreach (ConfigDataBadgeInfo item2 in list)
 		{
-			bool _2 = false;
-			PlayerCardBadgeChangeItemUIController playerCardBadgeChangeItemUIController = m_itemPool.Allocate(out _2);
-			if (_2)
+			bool p3 = false;
+			PlayerCardBadgeChangeItemUIController playerCardBadgeChangeItemUIController = m_itemPool.Allocate(out p3);
+			if (p3)
 			{
 				playerCardBadgeChangeItemUIController.SetButtonClickListener("m_button", OnItemClicked);
 			}
 			playerCardBadgeChangeItemUIController.UpdateView(item2, unlockedList.ContainsKey(item2.ID));
-			playerCardBadgeChangeItemUIController.SetEquiped(_1: false);
-			playerCardBadgeChangeItemUIController.SetSelected(_1: false);
-			if (_1.CardInfo.EquipBadges.get_Item(_1).Key == item2.ID)
+			playerCardBadgeChangeItemUIController.SetEquiped(p1: false);
+			playerCardBadgeChangeItemUIController.SetSelected(p1: false);
+			if (p1.CardInfo.EquipBadges.get_Item(p2).Key == item2.ID)
 			{
 				result = playerCardBadgeChangeItemUIController;
 			}
 		}
-		UpdateEquipItemState(_1.CardInfo.EquipBadges);
+		UpdateEquipItemState(p1.CardInfo.EquipBadges);
 		return result;
 	}
 
-	public void UpdateBadgeInfo(PlayerCardBadgeChangeItemUIController _1, int _1)
+	public void UpdateBadgeInfo(PlayerCardBadgeChangeItemUIController p1, int p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			m_rightGroup.SetToUIStateExtra("Normal");
-			m_badgeTitleText.text = ConfigDataUtils._0024MGb(_1.BadgeInfo.NameStrKey);
-			m_badgeDescriptionText.text = ConfigDataUtils._0024MGb(_1.BadgeInfo.DescStrKey);
-			m_badgeAccessText.text = ConfigDataUtils._0024MGb(_1.BadgeInfo.SourceStrKey);
-			UIUtility.SetPlayerBadge(m_badgeIconImage, _1.BadgeInfo.ID);
-			if (GameStaticVar.gamePlayer._0024QjD().ContainsKey(_1.BadgeInfo.ID))
+			m_badgeTitleText.text = ConfigDataUtils._0024Shb(p1.BadgeInfo.NameStrKey);
+			m_badgeDescriptionText.text = ConfigDataUtils._0024Shb(p1.BadgeInfo.DescStrKey);
+			m_badgeAccessText.text = ConfigDataUtils._0024Shb(p1.BadgeInfo.SourceStrKey);
+			UIUtility.SetPlayerBadge(m_badgeIconImage, p1.BadgeInfo.ID);
+			if (GameStaticVar.gamePlayer._0024SkD().ContainsKey(p1.BadgeInfo.ID))
 			{
-				m_badgeNotGotObj.SetActiveSafely(_1: false);
-				m_badgeGotObj.SetActiveSafely(_1: true);
-				m_badgeGotDateText.text = UIUtility.DateTimeToString(GameStaticVar.gamePlayer._0024QjD().get_Item(_1.BadgeInfo.ID));
-				if (GameStaticVar.gamePlayer._0024GyD().EquipBadges.get_Item(_1).Key == _1.BadgeInfo.ID)
+				m_badgeNotGotObj.SetActiveSafely(p2: false);
+				m_badgeGotObj.SetActiveSafely(p2: true);
+				m_badgeGotDateText.text = UIUtility.DateTimeToString(GameStaticVar.gamePlayer._0024SkD().get_Item(p1.BadgeInfo.ID));
+				if (GameStaticVar.gamePlayer._0024IzD().EquipBadges.get_Item(p2).Key == p1.BadgeInfo.ID)
 				{
 					UpdateButton(ButtonType.TakeOff);
 				}
-				else if (!GameStaticVar.gamePlayer._0024GyD().EquipBadges.Exists((KeyValuePair<int, DateTime> keyValuePair) => keyValuePair.Key == _1.BadgeInfo.ID))
+				else if (!GameStaticVar.gamePlayer._0024IzD().EquipBadges.Exists((KeyValuePair<int, DateTime> keyValuePair) => keyValuePair.Key == p1.BadgeInfo.ID))
 				{
 					UpdateButton(ButtonType.Equip);
 				}
@@ -170,8 +170,8 @@ public class PlayerCardBadgeChangeUIController : UIControllerBase
 			}
 			else
 			{
-				m_badgeNotGotObj.SetActiveSafely(_1: true);
-				m_badgeGotObj.SetActiveSafely(_1: false);
+				m_badgeNotGotObj.SetActiveSafely(p2: true);
+				m_badgeGotObj.SetActiveSafely(p2: false);
 				UpdateButton(ButtonType.None);
 			}
 		}
@@ -181,24 +181,24 @@ public class PlayerCardBadgeChangeUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateEquipItemState(List<KeyValuePair<int, DateTime>> _1)
+	public void UpdateEquipItemState(List<KeyValuePair<int, DateTime>> p1)
 	{
 		foreach (PlayerCardBadgeChangeItemUIController item in m_itemPool.GetList())
 		{
-			item.SetEquiped(_1.Exists((KeyValuePair<int, DateTime> keyValuePair) => keyValuePair.Key == item.BadgeInfo.ID));
+			item.SetEquiped(p1.Exists((KeyValuePair<int, DateTime> keyValuePair) => keyValuePair.Key == item.BadgeInfo.ID));
 		}
 	}
 
-	private void OnItemClicked(UIControllerBase _1)
+	private void OnItemClicked(UIControllerBase p1)
 	{
-		PlayerCardBadgeChangeItemUIController playerCardBadgeChangeItemUIController = _1 as PlayerCardBadgeChangeItemUIController;
+		PlayerCardBadgeChangeItemUIController playerCardBadgeChangeItemUIController = p1 as PlayerCardBadgeChangeItemUIController;
 		if (playerCardBadgeChangeItemUIController != null && EventOnItemClicked != null)
 		{
 			EventOnItemClicked(playerCardBadgeChangeItemUIController);
 		}
 	}
 
-	private void OnEquipButtonClicked(UIControllerBase _1)
+	private void OnEquipButtonClicked(UIControllerBase p1)
 	{
 		if (EventOnEquipButtonClicked != null)
 		{
@@ -206,29 +206,29 @@ public class PlayerCardBadgeChangeUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateButton(ButtonType _1)
+	private void UpdateButton(ButtonType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case ButtonType.None:
-			m_replaceButton.SetActiveSafely(_1: false);
-			m_equipedButton.SetActiveSafely(_1: false);
-			m_takeOffButton.SetActiveSafely(_1: false);
+			m_replaceButton.SetActiveSafely(p2: false);
+			m_equipedButton.SetActiveSafely(p2: false);
+			m_takeOffButton.SetActiveSafely(p2: false);
 			break;
 		case ButtonType.Equip:
-			m_replaceButton.SetActiveSafely(_1: false);
-			m_equipedButton.SetActiveSafely(_1: true);
-			m_takeOffButton.SetActiveSafely(_1: false);
+			m_replaceButton.SetActiveSafely(p2: false);
+			m_equipedButton.SetActiveSafely(p2: true);
+			m_takeOffButton.SetActiveSafely(p2: false);
 			break;
 		case ButtonType.TakeOff:
-			m_replaceButton.SetActiveSafely(_1: false);
-			m_equipedButton.SetActiveSafely(_1: false);
-			m_takeOffButton.SetActiveSafely(_1: true);
+			m_replaceButton.SetActiveSafely(p2: false);
+			m_equipedButton.SetActiveSafely(p2: false);
+			m_takeOffButton.SetActiveSafely(p2: true);
 			break;
 		case ButtonType.Replace:
-			m_replaceButton.SetActiveSafely(_1: true);
-			m_equipedButton.SetActiveSafely(_1: false);
-			m_takeOffButton.SetActiveSafely(_1: false);
+			m_replaceButton.SetActiveSafely(p2: true);
+			m_equipedButton.SetActiveSafely(p2: false);
+			m_takeOffButton.SetActiveSafely(p2: false);
 			break;
 		}
 	}

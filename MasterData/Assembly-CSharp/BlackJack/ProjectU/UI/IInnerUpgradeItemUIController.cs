@@ -7,9 +7,9 @@ public interface IInnerUpgradeItemUIController
 {
 	void CloseUnitInfo();
 
-	void OpenUnitInfo(int _1 = 0);
+	void OpenUnitInfo(int p1 = 0);
 
-	void GetActiveEffects(List<UIPlayingEffectInfo> _1, bool _1 = true);
+	void GetActiveEffects(List<UIPlayingEffectInfo> p1, bool p2 = true);
 
-	void GetOpenEffects(List<UIPlayingEffectInfo> _1, bool _1 = true);
+	void GetOpenEffects(List<UIPlayingEffectInfo> p1, bool p2 = true);
 }

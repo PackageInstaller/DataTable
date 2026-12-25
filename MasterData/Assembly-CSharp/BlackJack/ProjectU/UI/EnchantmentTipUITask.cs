@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class EnchantmentTipUITask(string _1) : UITask(typeof(EnchantmentTipUITask).Name)
+public sealed class EnchantmentTipUITask(string p1) : UITask(typeof(EnchantmentTipUITask).Name)
 {
 	private const string ParamEquipInfo = "CharacterEquipInfo";
 
@@ -75,47 +75,47 @@ public sealed class EnchantmentTipUITask(string _1) : UITask(typeof(EnchantmentT
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static EnchantmentTipUITask StartUITask(CharacterEquipInfo _1, EnchantmentTipMode _1 = EnchantmentTipMode.EnchantmentMode, GameObject _1 = null, Action<CharacterEquipInfo> _1 = null, Action<CharacterEquipInfo, UITask> _1 = null, StaticActor _1 = null)
+	public static EnchantmentTipUITask StartUITask(CharacterEquipInfo p1, EnchantmentTipMode p2 = EnchantmentTipMode.EnchantmentMode, GameObject p3 = null, Action<CharacterEquipInfo> p4 = null, Action<CharacterEquipInfo, UITask> p5 = null, StaticActor p6 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(EnchantmentTipUITask).Name);
-		uIIntentCustom.SetParam("CharacterEquipInfo", _1);
-		uIIntentCustom.SetParam("EnchantmentTipMode", _1);
-		uIIntentCustom.SetParam("GameObjectPos", _1);
-		uIIntentCustom.SetParam("GameObjectAction", _1);
-		uIIntentCustom.SetParam("GameObjectUnLoadAction", _1);
-		uIIntentCustom.SetParam("StaticActor", _1);
-		return UIManager.Instance.StartUITask(uIIntentCustom, true) as EnchantmentTipUITask;
+		uIIntentCustom.SetParam("CharacterEquipInfo", p1);
+		uIIntentCustom.SetParam("EnchantmentTipMode", p2);
+		uIIntentCustom.SetParam("GameObjectPos", p3);
+		uIIntentCustom.SetParam("GameObjectAction", p4);
+		uIIntentCustom.SetParam("GameObjectUnLoadAction", p5);
+		uIIntentCustom.SetParam("StaticActor", p6);
+		return UIManager.Instance.StartUITask(uIIntentCustom, p2: true) as EnchantmentTipUITask;
 	}
 
-	public static EnchantmentTipUITask StartUITask(BagItem _1, StaticActor _1)
+	public static EnchantmentTipUITask StartUITask(BagItem p1, StaticActor p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(EnchantmentTipUITask).Name);
-		uIIntentCustom.SetParam("GameObjectUnLoadAction", _1);
+		uIIntentCustom.SetParam("GameObjectUnLoadAction", p1);
 		uIIntentCustom.SetParam("EnchantmentTipMode", EnchantmentTipMode.SuitInfo);
-		uIIntentCustom.SetParam("StaticActor", _1);
-		return UIManager.Instance.StartUITask(uIIntentCustom, true) as EnchantmentTipUITask;
+		uIIntentCustom.SetParam("StaticActor", p2);
+		return UIManager.Instance.StartUITask(uIIntentCustom, p2: true) as EnchantmentTipUITask;
 	}
 
-	public static EnchantmentTipUITask StartUITask(int _1, List<int> _1 = null, GameObject _1 = null, int _1 = 0)
+	public static EnchantmentTipUITask StartUITask(int p1, List<int> p2 = null, GameObject p3 = null, int p4 = 0)
 	{
-		ConfigDataJewelrySuitInfo configDataJewelrySuitInfo = ConfigDataLoader.Instance.GetConfigDataJewelrySuitInfo(_1);
+		ConfigDataJewelrySuitInfo configDataJewelrySuitInfo = ConfigDataLoader.Instance.GetConfigDataJewelrySuitInfo(p1);
 		if (configDataJewelrySuitInfo == null || configDataJewelrySuitInfo.Jewelries.Count == 0)
 		{
 			return null;
 		}
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(EnchantmentTipUITask).Name);
-		uIIntentCustom.SetParam("SuitId", _1);
-		uIIntentCustom.SetParam("SuitPreviewItemIds", _1);
+		uIIntentCustom.SetParam("SuitId", p1);
+		uIIntentCustom.SetParam("SuitPreviewItemIds", p2);
 		uIIntentCustom.SetParam("EnchantmentTipMode", EnchantmentTipMode.SuitPreviewInfo);
-		uIIntentCustom.SetParam("GameObjectPos", _1);
-		uIIntentCustom.SetParam("LocationType", _1);
-		return UIManager.Instance.StartUITask(uIIntentCustom, true) as EnchantmentTipUITask;
+		uIIntentCustom.SetParam("GameObjectPos", p3);
+		uIIntentCustom.SetParam("LocationType", p4);
+		return UIManager.Instance.StartUITask(uIIntentCustom, p2: true) as EnchantmentTipUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -128,10 +128,10 @@ public sealed class EnchantmentTipUITask(string _1) : UITask(typeof(EnchantmentT
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -185,7 +185,7 @@ public sealed class EnchantmentTipUITask(string _1) : UITask(typeof(EnchantmentT
 
 	private void MainCtrlOnEventOnClose()
 	{
-		PlayUIProcess(m_mainCtrl.CreateClosePanelState(), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateClosePanelState(), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 		});
@@ -273,9 +273,9 @@ public sealed class EnchantmentTipUITask(string _1) : UITask(typeof(EnchantmentT
 	{
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_equipInfo = uIIntentCustom.GetClassParam<CharacterEquipInfo>("CharacterEquipInfo");
 			m_enchantmentTipMode = uIIntentCustom.GetStructParam<EnchantmentTipMode>("EnchantmentTipMode");

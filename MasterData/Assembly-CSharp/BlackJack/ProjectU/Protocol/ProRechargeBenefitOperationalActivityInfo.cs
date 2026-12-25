@@ -71,13 +71,13 @@ public sealed class ProRechargeBenefitOperationalActivityInfo : IMessage<ProRech
 	}
 
 	[DebuggerNonUserCode]
-	public ProRechargeBenefitOperationalActivityInfo(ProRechargeBenefitOperationalActivityInfo _1)
+	public ProRechargeBenefitOperationalActivityInfo(ProRechargeBenefitOperationalActivityInfo p1)
 		: this()
 	{
-		IsCanGet_ = _1.IsCanGet_;
-		RechargeMoneyCount_ = _1.RechargeMoneyCount_;
-		Rewards_ = _1.Rewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		IsCanGet_ = p1.IsCanGet_;
+		RechargeMoneyCount_ = p1.RechargeMoneyCount_;
+		Rewards_ = p1.Rewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProRechargeBenefitOperationalActivityInfo : IMessage<ProRech
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRechargeBenefitOperationalActivityInfo);
+		return Equals(p1 as ProRechargeBenefitOperationalActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRechargeBenefitOperationalActivityInfo _1)
+	public bool Equals(ProRechargeBenefitOperationalActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (IsCanGet != _1.IsCanGet)
+		if (IsCanGet != p1.IsCanGet)
 		{
 			return false;
 		}
-		if (RechargeMoneyCount != _1.RechargeMoneyCount)
+		if (RechargeMoneyCount != p1.RechargeMoneyCount)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProRechargeBenefitOperationalActivityInfo : IMessage<ProRech
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (IsCanGet)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteBool(IsCanGet);
+			p1.WriteRawTag(8);
+			p1.WriteBool(IsCanGet);
 		}
 		if (RechargeMoneyCount != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(RechargeMoneyCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(RechargeMoneyCount);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProRechargeBenefitOperationalActivityInfo : IMessage<ProRech
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRechargeBenefitOperationalActivityInfo _1)
+	public void MergeFrom(ProRechargeBenefitOperationalActivityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.IsCanGet)
+			if (p1.IsCanGet)
 			{
-				IsCanGet = _1.IsCanGet;
+				IsCanGet = p1.IsCanGet;
 			}
-			if (_1.RechargeMoneyCount != 0L)
+			if (p1.RechargeMoneyCount != 0L)
 			{
-				RechargeMoneyCount = _1.RechargeMoneyCount;
+				RechargeMoneyCount = p1.RechargeMoneyCount;
 			}
-			Rewards_.Add(_1.Rewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Rewards_.Add(p1.Rewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				IsCanGet = _1.ReadBool();
+				IsCanGet = p1.ReadBool();
 				break;
 			case 16u:
-				RechargeMoneyCount = _1.ReadInt64();
+				RechargeMoneyCount = p1.ReadInt64();
 				break;
 			case 26u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			}
 		}

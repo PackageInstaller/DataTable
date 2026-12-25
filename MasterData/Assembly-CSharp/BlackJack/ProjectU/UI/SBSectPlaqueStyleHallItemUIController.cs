@@ -26,33 +26,33 @@ public class SBSectPlaqueStyleHallItemUIController : ScrollItemBaseUIController
 
 	public int m_hallId { get; private set; }
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_hallId = _1;
+		m_hallId = p1;
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			bool flag = _1 == projectUPlayerContext.GamePlayer._0024hDe();
-			bool flag2 = projectUPlayerContext.GamePlayer._0024HDe().Contains(_1);
+			bool flag = p1 == projectUPlayerContext.GamePlayer._0024PEe();
+			bool flag2 = projectUPlayerContext.GamePlayer._0024qEe().Contains(p1);
 			CommonUIStateController stateCtrl = m_stateCtrl;
-			string text;
+			string p2;
 			if (flag2)
 			{
-				text = (flag ? "Choosen" : "Normal");
+				p2 = (flag ? "Choosen" : "Normal");
 			}
 			else
 			{
-				text = "Lock";
+				p2 = "Lock";
 			}
-			stateCtrl.SetToUIStateExtra(text);
-			ConfigDataSelfBuildSectHomeStyleInfo configDataSelfBuildSectHomeStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectHomeStyleInfo(_1);
+			stateCtrl.SetToUIStateExtra(p2);
+			ConfigDataSelfBuildSectHomeStyleInfo configDataSelfBuildSectHomeStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectHomeStyleInfo(p1);
 			m_timeImage.SetActiveSafely(configDataSelfBuildSectHomeStyleInfo?.IsTimeLimited() ?? false);
-			SBSectHomeUIUtil.AttachHallPrefab(m_dummy, _1);
+			SBSectHomeUIUtil.AttachHallPrefab(m_dummy, p1);
 		}
 	}
 
-	public void UpdateSelect(int _1)
+	public void UpdateSelect(int p1)
 	{
-		m_selectCtrl.SetToUIStateExtra((m_hallId != _1) ? "Normal" : "Select ");
+		m_selectCtrl.SetToUIStateExtra((m_hallId != p1) ? "Normal" : "Select ");
 		RedPointComponent component = gameObject.GetComponent<RedPointComponent>();
 		if (component != null)
 		{
@@ -65,7 +65,7 @@ public class SBSectPlaqueStyleHallItemUIController : ScrollItemBaseUIController
 				component.mDynamicParams.Clear();
 			}
 			component.mDynamicParams.Add(m_hallId.ToString());
-			component._0024Fpb();
+			component._0024nPb();
 		}
 	}
 }

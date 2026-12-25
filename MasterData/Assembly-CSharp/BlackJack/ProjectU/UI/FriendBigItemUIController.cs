@@ -101,49 +101,49 @@ public class FriendBigItemUIController : UIControllerBase
 		m_friendshipPointButton.AddClickListener(OnFriendshipPointButtonClick);
 	}
 
-	public void SetFriendInfo(UserSummary _1, FriendInfoType _1, bool _1 = false)
+	public void SetFriendInfo(UserSummary p1, FriendInfoType p2, bool p3 = false)
 	{
-		m_friendInfoType = _1;
+		m_friendInfoType = p2;
 		m_friendshipPointState = FriendshipPointState.Finish;
-		if (_1 == null)
+		if (p1 == null)
 		{
 			m_itemCtrl.SetToUIStateExtra("Empty");
 			return;
 		}
 		m_itemCtrl.SetToUIStateExtra("Item");
-		m_friendServerText.SetActiveSafely(_1: true);
-		m_friendshipPointButton.SetActiveSafely(_1: false);
-		switch (_1)
+		m_friendServerText.SetActiveSafely(p2: true);
+		m_friendshipPointButton.SetActiveSafely(p2: false);
+		switch (p2)
 		{
 		case FriendInfoType.Friend:
-			m_chatButton.SetActiveSafely(_1: true);
-			m_friendServerText.SetActiveSafely(_1: false);
+			m_chatButton.SetActiveSafely(p2: true);
+			m_friendServerText.SetActiveSafely(p2: false);
 			if (FriendUITask.IsFriendshipGivingFunctionOpen())
 			{
-				SetFriendshipPointButton(_1);
+				SetFriendshipPointButton(p1);
 			}
 			break;
 		case FriendInfoType.Shield:
-			m_chatButton.SetActiveSafely(_1: false);
+			m_chatButton.SetActiveSafely(p2: false);
 			break;
 		case FriendInfoType.AcrossServerFriend:
-			m_chatButton.SetActiveSafely(_1: false);
+			m_chatButton.SetActiveSafely(p2: false);
 			break;
 		case FriendInfoType.Recent:
-			m_chatButton.SetActiveSafely(_1: false);
+			m_chatButton.SetActiveSafely(p2: false);
 			break;
 		}
-		string headSmallIconNameByHeadIcon = UIUtility.GetHeadSmallIconNameByHeadIcon(_1.HeadIcon);
+		string headSmallIconNameByHeadIcon = UIUtility.GetHeadSmallIconNameByHeadIcon(p1.HeadIcon);
 		m_friendIconImage.sprite = AssetUtility.GetSprite(headSmallIconNameByHeadIcon);
 		m_friendIconGreyImage.sprite = AssetUtility.GetSprite(headSmallIconNameByHeadIcon);
-		UIUtility.SetPlayerHead(_1, m_friendIconImage, m_charBgImage, m_friendHeadFrameTransform);
-		string serverNameByUserId = FriendUtils.GetServerNameByUserId(_1.UserId);
+		UIUtility.SetPlayerHead(p1, m_friendIconImage, m_charBgImage, m_friendHeadFrameTransform);
+		string serverNameByUserId = FriendUtils.GetServerNameByUserId(p1.UserId);
 		m_friendServerText.text = serverNameByUserId;
-		m_likeIcon.SetActiveSafely(_1: false);
-		if (_1.Online)
+		m_likeIcon.SetActiveSafely(p2: false);
+		if (p1.Online)
 		{
 			m_friendIconImage.gameObject.SetActive(value: true);
-			m_friendOnlineLongText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FriendOnline);
+			m_friendOnlineLongText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_FriendOnline);
 			m_charStateCtrl.SetToUIStateExtra("Light");
 			m_friendOnlineUIStateController.SetToUIStateExtra("Online");
 		}
@@ -151,13 +151,13 @@ public class FriendBigItemUIController : UIControllerBase
 		{
 			m_charStateCtrl.SetToUIStateExtra("Grey");
 			m_friendOnlineUIStateController.SetToUIStateExtra("Offline");
-			m_friendOnlineLongText.text = UIUtility.TimeSpanToString5(m_playerContext.GetCurrServerTime() - _1.LogoutTime);
+			m_friendOnlineLongText.text = UIUtility.TimeSpanToString5(m_playerContext.GetCurrServerTime() - p1.LogoutTime);
 		}
-		m_userSummy = _1;
-		m_userID = _1.UserId;
-		m_friendLevelText.text = _1.Level.ToString();
-		m_friendNameText.text = _1.Name;
-		UIUtility.SetPlayerNameplate(m_nameTagDummy, _1.EquipTitleId);
+		m_userSummy = p1;
+		m_userID = p1.UserId;
+		m_friendLevelText.text = p1.Level.ToString();
+		m_friendNameText.text = p1.Name;
+		UIUtility.SetPlayerNameplate(m_nameTagDummy, p1.EquipTitleId);
 	}
 
 	public string GetUserID()
@@ -260,21 +260,21 @@ public class FriendBigItemUIController : UIControllerBase
 		}
 	}
 
-	private void SetFriendshipPointButton(UserSummary _1)
+	private void SetFriendshipPointButton(UserSummary p1)
 	{
-		string userId = _1.UserId;
+		string userId = p1.UserId;
 		ProjectUPlayerContext projectUPlayerContext = ((ProjectUGameManager)GameManager.Instance).PlayerContext as ProjectUPlayerContext;
-		bool flag = projectUPlayerContext.GamePlayer._0024KuD(userId, out var _2);
-		if (!flag && _2 == 4156)
+		bool flag = projectUPlayerContext.GamePlayer._0024MvD(userId, out var p2);
+		if (!flag && p2 == 4156)
 		{
 			flag = true;
 		}
-		int _3;
+		int p3;
 		if (flag)
 		{
 			m_friendshipPointState = FriendshipPointState.Receive;
 		}
-		else if (projectUPlayerContext.GamePlayer._0024JuD(userId, out _3))
+		else if (projectUPlayerContext.GamePlayer._0024LvD(userId, out p3))
 		{
 			m_friendshipPointState = FriendshipPointState.Send;
 		}
@@ -283,26 +283,26 @@ public class FriendBigItemUIController : UIControllerBase
 			m_friendshipPointState = FriendshipPointState.Finish;
 		}
 		SetFriendshipPointButtonStyle(m_friendshipPointState);
-		m_friendshipPointButton.SetActiveSafely(_1: true);
+		m_friendshipPointButton.SetActiveSafely(p2: true);
 	}
 
-	private void SetFriendshipPointButtonStyle(FriendshipPointState _1)
+	private void SetFriendshipPointButtonStyle(FriendshipPointState p1)
 	{
-		m_friendshipPointButton.interactable = _1 != FriendshipPointState.Finish;
+		m_friendshipPointButton.interactable = p1 != FriendshipPointState.Finish;
 		CommonUIStateController component = m_friendshipPointButton.GetComponent<CommonUIStateController>();
-		string text = string.Empty;
-		switch (_1)
+		string p2 = string.Empty;
+		switch (p1)
 		{
 		case FriendshipPointState.Finish:
-			text = "Finish";
+			p2 = "Finish";
 			break;
 		case FriendshipPointState.Send:
-			text = "Give";
+			p2 = "Give";
 			break;
 		case FriendshipPointState.Receive:
-			text = "Rceive";
+			p2 = "Rceive";
 			break;
 		}
-		component.SetToUIStateExtra(text);
+		component.SetToUIStateExtra(p2);
 	}
 }

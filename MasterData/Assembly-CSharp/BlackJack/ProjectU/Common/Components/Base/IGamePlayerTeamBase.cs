@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerTeamBase
 {
-	bool _0024kyD(GameFunctionType _1, int _1, TeamSetting _1, out int _1);
+	bool _0024mzD(GameFunctionType p1, int p2, TeamSetting p3, out int p4);
 
-	bool _0024KyD(GameFunctionType _1, int _1, out int _1);
+	bool _0024MzD(GameFunctionType p1, int p2, out int p3);
 
-	bool _0024lyD(GameFunctionType _1, int _1, int _1, out int _1);
+	bool _0024nzD(GameFunctionType p1, int p2, int p3, out int p4);
 
-	List<TeamViewInfo> _0024LyD(GameFunctionType _1, int _1, int _1);
+	List<TeamViewInfo> _0024NzD(GameFunctionType p1, int p2, int p3);
 
-	TeamSimpleInfo _0024myD();
+	TeamSimpleInfo _0024ozD();
 
-	void _0024ICD();
+	void _0024KDD();
 
-	int _0024MyD();
+	int _0024OzD();
 
-	bool _0024nyD();
+	bool _0024pzD();
 
-	TeamSummary _0024NyD(GameFunctionType _1, int _1);
+	TeamSummary _0024PzD(GameFunctionType p1, int p2);
 
-	bool _0024oyD();
+	bool _0024qzD();
 
-	void _0024OyD(bool _1);
+	void _0024QzD(bool p1);
 }

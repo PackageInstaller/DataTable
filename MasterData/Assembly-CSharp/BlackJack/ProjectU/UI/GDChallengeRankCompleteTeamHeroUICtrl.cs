@@ -31,11 +31,11 @@ public class GDChallengeRankCompleteTeamHeroUICtrl : UIControllerBase
 		m_heroHeadBtn.AddClickListener(OnHeroHeadClick);
 	}
 
-	public void UpdateView(CharSimpleInfo _1, bool _1)
+	public void UpdateView(CharSimpleInfo p1, bool p2)
 	{
-		m_charId = _1.CharId;
-		m_stateCtrl.SetToUIStateExtra(_1 ? "SP" : "Normal");
-		UIUtility.SetSmallHeadIconWithCharSimpleInfo(m_charImage, m_rarityImage, _1);
+		m_charId = p1.CharId;
+		m_stateCtrl.SetToUIStateExtra(p2 ? "SP" : "Normal");
+		UIUtility.SetSmallHeadIconWithCharSimpleInfo(m_charImage, m_rarityImage, p1);
 	}
 
 	private void OnHeroHeadClick()

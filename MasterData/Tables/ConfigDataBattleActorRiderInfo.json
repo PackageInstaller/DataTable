@@ -191,6 +191,23 @@
     ]
   },
   {
+    "ID": 2034,
+    "RiderBufId": 742507002,
+    "ShiBufId": 742507001,
+    "InitShiLevel": 5,
+    "MaxShiLevel": 5,
+    "MoveLengthToGetShiInRider": 3,
+    "RemoveShiInRiderWhenAttacked": 1,
+    "MoveLengthToGetShiInNoRider": 1,
+    "GetOnRiderAttachBufList": [
+      742034205,
+      742034028
+    ],
+    "GetOffRiderAttachBufList": [
+      742034029
+    ]
+  },
+  {
     "ID": 122701,
     "RiderBufId": 741227000,
     "ShiBufId": 742507001,
@@ -427,7 +444,7 @@
     ]
   },
   {
-    "ID": 203401,
+    "ID": 203406,
     "RiderBufId": 742507002,
     "ShiBufId": 742507001,
     "InitShiLevel": 5,
@@ -436,12 +453,254 @@
     "RemoveShiInRiderWhenAttacked": 1,
     "MoveLengthToGetShiInNoRider": 1,
     "GetOnRiderAttachBufList": [
-      742029042,
-      742029043
+      742034205,
+      742034028
     ],
     "GetOffRiderAttachBufList": [
-      742029040,
-      742029020
+      742035123
+    ]
+  },
+  {
+    "ID": 203408,
+    "RiderBufId": 742507002,
+    "ShiBufId": 742507001,
+    "InitShiLevel": 5,
+    "MaxShiLevel": 5,
+    "MoveLengthToGetShiInRider": 3,
+    "RemoveShiInRiderWhenAttacked": 1,
+    "MoveLengthToGetShiInNoRider": 1,
+    "GetOnRiderAttachBufList": [
+      742034205,
+      742034028
+    ],
+    "GetOffRiderAttachBufList": [
+      742035128
+    ]
+  },
+  {
+    "ID": 203409,
+    "RiderBufId": 742507002,
+    "ShiBufId": 742507001,
+    "InitShiLevel": 5,
+    "MaxShiLevel": 5,
+    "MoveLengthToGetShiInRider": 3,
+    "RemoveShiInRiderWhenAttacked": 1,
+    "MoveLengthToGetShiInNoRider": 1,
+    "GetOnRiderAttachBufList": [
+      742034205,
+      742034028
+    ],
+    "GetOffRiderAttachBufList": [
+      742035133
+    ]
+  },
+  {
+    "ID": 203451,
+    "RiderBufId": 742507002,
+    "ShiBufId": 742507001,
+    "InitShiLevel": 5,
+    "MaxShiLevel": 5,
+    "MoveLengthToGetShiInRider": 3,
+    "RemoveShiInRiderWhenAttacked": 1,
+    "MoveLengthToGetShiInNoRider": 1,
+    "GetOnRiderAttachBufList": [
+      742034205,
+      742034028
+    ],
+    "GetOffRiderAttachBufList": [
+      742035103
+    ]
+  },
+  {
+    "ID": 203452,
+    "RiderBufId": 742507002,
+    "ShiBufId": 742507001,
+    "InitShiLevel": 5,
+    "MaxShiLevel": 5,
+    "MoveLengthToGetShiInRider": 3,
+    "RemoveShiInRiderWhenAttacked": 1,
+    "MoveLengthToGetShiInNoRider": 1,
+    "GetOnRiderAttachBufList": [
+      742034205,
+      742034028
+    ],
+    "GetOffRiderAttachBufList": [
+      742035108
+    ]
+  },
+  {
+    "ID": 203453,
+    "RiderBufId": 742507002,
+    "ShiBufId": 742507001,
+    "InitShiLevel": 5,
+    "MaxShiLevel": 5,
+    "MoveLengthToGetShiInRider": 3,
+    "RemoveShiInRiderWhenAttacked": 1,
+    "MoveLengthToGetShiInNoRider": 1,
+    "GetOnRiderAttachBufList": [
+      742034205,
+      742034028
+    ],
+    "GetOffRiderAttachBufList": [
+      742035113
+    ]
+  },
+  {
+    "ID": 203454,
+    "RiderBufId": 742507002,
+    "ShiBufId": 742507001,
+    "InitShiLevel": 5,
+    "MaxShiLevel": 5,
+    "MoveLengthToGetShiInRider": 3,
+    "RemoveShiInRiderWhenAttacked": 1,
+    "MoveLengthToGetShiInNoRider": 1,
+    "GetOnRiderAttachBufList": [
+      742034205,
+      742034028
+    ],
+    "GetOffRiderAttachBufList": [
+      742035118
+    ]
+  },
+  {
+    "ID": 203455,
+    "RiderBufId": 742507002,
+    "ShiBufId": 742507001,
+    "InitShiLevel": 5,
+    "MaxShiLevel": 5,
+    "MoveLengthToGetShiInRider": 3,
+    "RemoveShiInRiderWhenAttacked": 1,
+    "MoveLengthToGetShiInNoRider": 1,
+    "GetOnRiderAttachBufList": [
+      742034205,
+      742034028
+    ],
+    "GetOffRiderAttachBufList": [
+      742035138
+    ]
+  },
+  {
+    "ID": 203456,
+    "RiderBufId": 742507002,
+    "ShiBufId": 742507001,
+    "InitShiLevel": 5,
+    "MaxShiLevel": 5,
+    "MoveLengthToGetShiInRider": 3,
+    "RemoveShiInRiderWhenAttacked": 1,
+    "MoveLengthToGetShiInNoRider": 1,
+    "GetOnRiderAttachBufList": [
+      742034205,
+      742034028
+    ],
+    "GetOffRiderAttachBufList": [
+      742035143
+    ]
+  },
+  {
+    "ID": 203457,
+    "RiderBufId": 742507002,
+    "ShiBufId": 742507001,
+    "InitShiLevel": 5,
+    "MaxShiLevel": 5,
+    "MoveLengthToGetShiInRider": 3,
+    "RemoveShiInRiderWhenAttacked": 1,
+    "MoveLengthToGetShiInNoRider": 1,
+    "GetOnRiderAttachBufList": [
+      742034205,
+      742034028
+    ],
+    "GetOffRiderAttachBufList": [
+      742035148
+    ]
+  },
+  {
+    "ID": 153010675,
+    "RiderBufId": 742507002,
+    "ShiBufId": 742507001,
+    "InitShiLevel": 5,
+    "MaxShiLevel": 5,
+    "MoveLengthToGetShiInRider": 3,
+    "RemoveShiInRiderWhenAttacked": 1,
+    "GetOnRiderAttachBufList": [
+      0
+    ],
+    "GetOffRiderAttachBufList": [
+      763208600
+    ]
+  },
+  {
+    "ID": 153010676,
+    "RiderBufId": 742507002,
+    "ShiBufId": 742507001,
+    "InitShiLevel": 5,
+    "MaxShiLevel": 5,
+    "MoveLengthToGetShiInRider": 3,
+    "RemoveShiInRiderWhenAttacked": 1,
+    "GetOnRiderAttachBufList": [
+      0
+    ],
+    "GetOffRiderAttachBufList": [
+      763208601
+    ]
+  },
+  {
+    "ID": 153010677,
+    "RiderBufId": 742507002,
+    "ShiBufId": 742507001,
+    "InitShiLevel": 5,
+    "MaxShiLevel": 5,
+    "MoveLengthToGetShiInRider": 3,
+    "RemoveShiInRiderWhenAttacked": 1,
+    "GetOnRiderAttachBufList": [
+      0
+    ],
+    "GetOffRiderAttachBufList": [
+      763208602
+    ]
+  },
+  {
+    "ID": 153010711,
+    "RiderBufId": 742507002,
+    "ShiBufId": 742507001,
+    "InitShiLevel": 5,
+    "MaxShiLevel": 5,
+    "MoveLengthToGetShiInRider": 3,
+    "RemoveShiInRiderWhenAttacked": 1,
+    "GetOnRiderAttachBufList": [
+      0
+    ],
+    "GetOffRiderAttachBufList": [
+      763208600
+    ]
+  },
+  {
+    "ID": 153010712,
+    "RiderBufId": 742507002,
+    "ShiBufId": 742507001,
+    "InitShiLevel": 5,
+    "MaxShiLevel": 5,
+    "MoveLengthToGetShiInRider": 3,
+    "RemoveShiInRiderWhenAttacked": 1,
+    "GetOnRiderAttachBufList": [
+      0
+    ],
+    "GetOffRiderAttachBufList": [
+      763208601
+    ]
+  },
+  {
+    "ID": 153010713,
+    "RiderBufId": 742507002,
+    "ShiBufId": 742507001,
+    "InitShiLevel": 5,
+    "MaxShiLevel": 5,
+    "MoveLengthToGetShiInRider": 3,
+    "RemoveShiInRiderWhenAttacked": 1,
+    "GetOnRiderAttachBufList": [
+      0
+    ],
+    "GetOffRiderAttachBufList": [
+      763208602
     ]
   }
 ]

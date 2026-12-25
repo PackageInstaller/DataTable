@@ -71,13 +71,13 @@ public sealed class AcceptDelegateMissionReq : IMessage<AcceptDelegateMissionReq
 	}
 
 	[DebuggerNonUserCode]
-	public AcceptDelegateMissionReq(AcceptDelegateMissionReq _1)
+	public AcceptDelegateMissionReq(AcceptDelegateMissionReq p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		Characters_ = _1.Characters_.Clone();
-		IsSharedGuild_ = _1.IsSharedGuild_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		Characters_ = p1.Characters_.Clone();
+		IsSharedGuild_ = p1.IsSharedGuild_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class AcceptDelegateMissionReq : IMessage<AcceptDelegateMissionReq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as AcceptDelegateMissionReq);
+		return Equals(p1 as AcceptDelegateMissionReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(AcceptDelegateMissionReq _1)
+	public bool Equals(AcceptDelegateMissionReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (!Characters_.Equals(_1.Characters_))
+		if (!Characters_.Equals(p1.Characters_))
 		{
 			return false;
 		}
-		if (IsSharedGuild != _1.IsSharedGuild)
+		if (IsSharedGuild != p1.IsSharedGuild)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class AcceptDelegateMissionReq : IMessage<AcceptDelegateMissionReq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
-		Characters_.WriteTo(_1, _repeated_Characters_codec);
+		Characters_.WriteTo(p1, _repeated_Characters_codec);
 		if (IsSharedGuild)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsSharedGuild);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsSharedGuild);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,43 +185,43 @@ public sealed class AcceptDelegateMissionReq : IMessage<AcceptDelegateMissionReq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(AcceptDelegateMissionReq _1)
+	public void MergeFrom(AcceptDelegateMissionReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			Characters_.Add(_1.Characters_);
-			if (_1.IsSharedGuild)
+			Characters_.Add(p1.Characters_);
+			if (p1.IsSharedGuild)
 			{
-				IsSharedGuild = _1.IsSharedGuild;
+				IsSharedGuild = p1.IsSharedGuild;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				Characters_.AddEntriesFrom(_1, _repeated_Characters_codec);
+				Characters_.AddEntriesFrom(p1, _repeated_Characters_codec);
 				break;
 			case 24u:
-				IsSharedGuild = _1.ReadBool();
+				IsSharedGuild = p1.ReadBool();
 				break;
 			}
 		}

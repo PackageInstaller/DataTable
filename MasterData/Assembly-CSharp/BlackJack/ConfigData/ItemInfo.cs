@@ -72,13 +72,13 @@ public sealed class ItemInfo : IMessage<ItemInfo>, IMessage, IEquatable<ItemInfo
 		}
 	}
 
-	public static ItemInfo operator *(ItemInfo _1, int _1)
+	public static ItemInfo operator *(ItemInfo p1, int p2)
 	{
 		return new ItemInfo
 		{
-			ItemType = _1.ItemType,
-			ItemId = _1.ItemId,
-			Count = _1.Count * _1
+			ItemType = p1.ItemType,
+			ItemId = p1.ItemId,
+			Count = p1.Count * p2
 		};
 	}
 
@@ -88,13 +88,13 @@ public sealed class ItemInfo : IMessage<ItemInfo>, IMessage, IEquatable<ItemInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ItemInfo(ItemInfo _1)
+	public ItemInfo(ItemInfo p1)
 		: this()
 	{
-		ItemType_ = _1.ItemType_;
-		ItemId_ = _1.ItemId_;
-		Count_ = _1.Count_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ItemType_ = p1.ItemType_;
+		ItemId_ = p1.ItemId_;
+		Count_ = p1.Count_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -104,35 +104,35 @@ public sealed class ItemInfo : IMessage<ItemInfo>, IMessage, IEquatable<ItemInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ItemInfo);
+		return Equals(p1 as ItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ItemInfo _1)
+	public bool Equals(ItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ItemType != _1.ItemType)
+		if (ItemType != p1.ItemType)
 		{
 			return false;
 		}
-		if (ItemId != _1.ItemId)
+		if (ItemId != p1.ItemId)
 		{
 			return false;
 		}
-		if (Count != _1.Count)
+		if (Count != p1.Count)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -165,26 +165,26 @@ public sealed class ItemInfo : IMessage<ItemInfo>, IMessage, IEquatable<ItemInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ItemType != ItemType.ItemType_Unknow)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)ItemType);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)ItemType);
 		}
 		if (ItemId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ItemId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ItemId);
 		}
 		if (Count != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Count);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Count);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -212,45 +212,45 @@ public sealed class ItemInfo : IMessage<ItemInfo>, IMessage, IEquatable<ItemInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ItemInfo _1)
+	public void MergeFrom(ItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ItemType != ItemType.ItemType_Unknow)
+			if (p1.ItemType != ItemType.ItemType_Unknow)
 			{
-				ItemType = _1.ItemType;
+				ItemType = p1.ItemType;
 			}
-			if (_1.ItemId != 0)
+			if (p1.ItemId != 0)
 			{
-				ItemId = _1.ItemId;
+				ItemId = p1.ItemId;
 			}
-			if (_1.Count != 0)
+			if (p1.Count != 0)
 			{
-				Count = _1.Count;
+				Count = p1.Count;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ItemType_ = (ItemType)_1.ReadEnum();
+				ItemType_ = (ItemType)p1.ReadEnum();
 				break;
 			case 16u:
-				ItemId = _1.ReadInt32();
+				ItemId = p1.ReadInt32();
 				break;
 			case 24u:
-				Count = _1.ReadInt32();
+				Count = p1.ReadInt32();
 				break;
 			}
 		}

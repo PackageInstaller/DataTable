@@ -54,12 +54,12 @@ public sealed class ConfigDataFacilitieSuppressRule : IMessage<ConfigDataFacilit
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFacilitieSuppressRule(ConfigDataFacilitieSuppressRule _1)
+	public ConfigDataFacilitieSuppressRule(ConfigDataFacilitieSuppressRule p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SuppressCategorys_ = _1.SuppressCategorys_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SuppressCategorys_ = p1.SuppressCategorys_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ConfigDataFacilitieSuppressRule : IMessage<ConfigDataFacilit
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFacilitieSuppressRule);
+		return Equals(p1 as ConfigDataFacilitieSuppressRule);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFacilitieSuppressRule _1)
+	public bool Equals(ConfigDataFacilitieSuppressRule p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!SuppressCategorys_.Equals(_1.SuppressCategorys_))
+		if (!SuppressCategorys_.Equals(p1.SuppressCategorys_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ConfigDataFacilitieSuppressRule : IMessage<ConfigDataFacilit
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		SuppressCategorys_.WriteTo(_1, _repeated_SuppressCategorys_codec);
+		SuppressCategorys_.WriteTo(p1, _repeated_SuppressCategorys_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,20 +150,20 @@ public sealed class ConfigDataFacilitieSuppressRule : IMessage<ConfigDataFacilit
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFacilitieSuppressRule _1)
+	public void MergeFrom(ConfigDataFacilitieSuppressRule p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (SuppressCategorys_ == CommonFields.DefaultInts)
 		{
 			SuppressCategorys_ = CommonFields.TempInts;
-			SuppressCategorys_.Add(_1.SuppressCategorys_);
+			SuppressCategorys_.Add(p1.SuppressCategorys_);
 			if (SuppressCategorys_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -175,31 +175,31 @@ public sealed class ConfigDataFacilitieSuppressRule : IMessage<ConfigDataFacilit
 		}
 		else
 		{
-			SuppressCategorys_.Add(_1.SuppressCategorys_);
+			SuppressCategorys_.Add(p1.SuppressCategorys_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (SuppressCategorys_ == CommonFields.DefaultInts)
 				{
 					SuppressCategorys_ = CommonFields.TempInts;
-					SuppressCategorys_.AddEntriesFrom(_1, _repeated_SuppressCategorys_codec);
+					SuppressCategorys_.AddEntriesFrom(p1, _repeated_SuppressCategorys_codec);
 					if (SuppressCategorys_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -211,7 +211,7 @@ public sealed class ConfigDataFacilitieSuppressRule : IMessage<ConfigDataFacilit
 				}
 				else
 				{
-					SuppressCategorys_.AddEntriesFrom(_1, _repeated_SuppressCategorys_codec);
+					SuppressCategorys_.AddEntriesFrom(p1, _repeated_SuppressCategorys_codec);
 				}
 				break;
 			}

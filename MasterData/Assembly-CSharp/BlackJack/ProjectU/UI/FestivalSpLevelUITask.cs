@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class FestivalSpLevelUITask(string _1) : UITask(typeof(FestivalSpLevelUITask).Name)
+public sealed class FestivalSpLevelUITask(string p1) : UITask(typeof(FestivalSpLevelUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -43,15 +43,15 @@ public sealed class FestivalSpLevelUITask(string _1) : UITask(typeof(FestivalSpL
 
 	public ConfigDataUnrealSeaSetting ConfSeaSetting => m_cfg;
 
-	public static FestivalSpLevelUITask StartUITask(int _1, UIIntent _1, Action _1 = null)
+	public static FestivalSpLevelUITask StartUITask(int p1, UIIntent p2, Action p3 = null)
 	{
-		if (!FestivalSpUtils.CheckFestivalFunOpen(GameFunctionType.GameFunctionType_SpringFestivallevel, _1: true))
+		if (!FestivalSpUtils.CheckFestivalFunOpen(GameFunctionType.GameFunctionType_SpringFestivallevel, p2: true))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FestivalSpLevelUITask).Name);
-		uIIntentReturnable.SetParam("ActivityID", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is FestivalSpLevelUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(FestivalSpLevelUITask).Name);
+		uIIntentReturnable.SetParam("ActivityID", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) is FestivalSpLevelUITask result))
 		{
 			Debug.LogError("start FestivalSpLevelUITask error! ");
 			return null;
@@ -59,10 +59,10 @@ public sealed class FestivalSpLevelUITask(string _1) : UITask(typeof(FestivalSpL
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -75,10 +75,10 @@ public sealed class FestivalSpLevelUITask(string _1) : UITask(typeof(FestivalSpL
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -161,9 +161,9 @@ public sealed class FestivalSpLevelUITask(string _1) : UITask(typeof(FestivalSpL
 	public bool IsFirstEnter()
 	{
 		ILBOperationalActivityBase festivalLevelInfo = FestivalUtility.GetFestivalLevelInfo();
-		if (festivalLevelInfo != null && !m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_SpringFestivallevel, festivalLevelInfo._0024pIe()))
+		if (festivalLevelInfo != null && !m_playerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_SpringFestivallevel, festivalLevelInfo._0024eke()))
 		{
-			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_SpringFestivallevel, festivalLevelInfo._0024pIe());
+			m_playerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_SpringFestivallevel, festivalLevelInfo._0024eke());
 			return true;
 		}
 		return false;
@@ -173,25 +173,25 @@ public sealed class FestivalSpLevelUITask(string _1) : UITask(typeof(FestivalSpL
 	{
 	}
 
-	private void OnCloseCb(UIControllerBase _1)
+	private void OnCloseCb(UIControllerBase p1)
 	{
 		Stop();
 	}
 
-	private void OnReceiveCb(UIControllerBase _1)
+	private void OnReceiveCb(UIControllerBase p1)
 	{
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		int num = 1;
-		if (_1 != null && _1.TryGetParam("ActivityID", out var _2))
+		if (p1 != null && p1.TryGetParam("ActivityID", out var p2))
 		{
-			num = (int)_2;
+			num = (int)p2;
 		}
 		foreach (KeyValuePair<int, ConfigDataUnrealSeaSetting> item in ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaSetting())
 		{
@@ -213,32 +213,32 @@ public sealed class FestivalSpLevelUITask(string _1) : UITask(typeof(FestivalSpL
 	public void ShowUI()
 	{
 		m_mainCtrl.ShowView();
-		int dayOfYear = UnnaturalTimeCalculator._0024vMb(m_playerContext.GetCurrServerTime()).DayOfYear;
-		if (!m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
+		int dayOfYear = UnnaturalTimeCalculator._0024bNb(m_playerContext.GetCurrServerTime()).DayOfYear;
+		if (!m_playerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
 		{
-			m_playerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
-			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
+			m_playerContext.GamePlayer._0024yaD(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
+			m_playerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
 		}
 	}
 
-	public static bool HasCanStartLevel(int _1)
+	public static bool HasCanStartLevel(int p1)
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(_1);
+		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(p1);
 		if (activityInfo == null)
 		{
 			return false;
 		}
-		if (!activityInfo._0024VIe(currServerTime) || activityInfo._0024uIe(currServerTime))
+		if (!activityInfo._0024Kke(currServerTime) || activityInfo._0024jke(currServerTime))
 		{
 			return false;
 		}
 		Dictionary<int, ConfigDataUnrealSeaInfo> allConfigDataUnrealSeaInfo = ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaInfo();
-		int _2 = 0;
+		int p2 = 0;
 		foreach (KeyValuePair<int, ConfigDataUnrealSeaInfo> item in allConfigDataUnrealSeaInfo)
 		{
-			if (!playerContext.GamePlayer._0024PzD(_1, item.Key, out _2))
+			if (!playerContext.GamePlayer._0024Rae(p1, item.Key, out p2))
 			{
 				continue;
 			}
@@ -246,7 +246,7 @@ public sealed class FestivalSpLevelUITask(string _1) : UITask(typeof(FestivalSpL
 			if (configDataUnrealSeaBattleSectionInfo != null)
 			{
 				ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
-				if (configDataUnrealSeaLevelInfo != null && !playerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID))
+				if (configDataUnrealSeaLevelInfo != null && !playerContext.GamePlayer._0024qae(configDataUnrealSeaLevelInfo.ID))
 				{
 					return true;
 				}

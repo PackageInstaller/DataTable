@@ -58,30 +58,30 @@ public class GDTribulationFaBaoModuleUIController : UIControllerBase
 		}
 	}
 
-	public void ShowModuleDescPanel(int _1, bool _1, int _1)
+	public void ShowModuleDescPanel(int p1, bool p2, int p3)
 	{
-		m_gdFabaoInfoId = _1;
-		m_fabaoPointItemId = _1;
-		ConfigDataGDTribulationFaBaoInfo configDataGDTribulationFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationFaBaoInfo(_1);
+		m_gdFabaoInfoId = p1;
+		m_fabaoPointItemId = p3;
+		ConfigDataGDTribulationFaBaoInfo configDataGDTribulationFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationFaBaoInfo(p1);
 		m_titleText.SetTextSafely(configDataGDTribulationFaBaoInfo.ModuleName);
 		m_moduleDesc.SetTextSafely(configDataGDTribulationFaBaoInfo.ModuleDesc);
 		m_itemCount.SetTextSafely(configDataGDTribulationFaBaoInfo.StudyNeedPoints);
-		if (_1 > 0)
+		if (p3 > 0)
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p3);
 			m_itemIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
 		}
-		m_activeBtnState.SetToUIStateExtra(_1 ? "Grey" : "Common");
+		m_activeBtnState.SetToUIStateExtra(p2 ? "Grey" : "Common");
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void ClosePanel(Action _1 = null)
+	public void ClosePanel(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -102,8 +102,8 @@ public class GDTribulationFaBaoModuleUIController : UIControllerBase
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		ActionOnContentLinkTextClick?.Invoke(_1, _1, m_moduleDesc.gameObject);
+		ActionOnContentLinkTextClick?.Invoke(p1, p2, m_moduleDesc.gameObject);
 	}
 }

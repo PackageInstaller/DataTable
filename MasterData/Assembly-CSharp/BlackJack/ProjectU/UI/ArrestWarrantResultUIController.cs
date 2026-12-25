@@ -53,17 +53,17 @@ public class ArrestWarrantResultUIController : UIControllerBase
 		m_enemyListCtrl = GameObjectUtility.AddControllerToGameObject<ArrestWarrantEnemyListUIController>(m_enemyRoot);
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		m_expText.text = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, projectUPlayerContext.GamePlayer._0024uiD(), projectUPlayerContext.GamePlayer._0024viD(), _1.prePlayerLevel, _1.prePlayerExp).ToString();
-		m_levelText.text = projectUPlayerContext.GamePlayer._0024uiD().ToString();
-		m_moneyText.text = _1.secretInfo.Gold.ToString();
-		int levelMaxExp = GetLevelMaxExp(projectUPlayerContext.GamePlayer._0024uiD());
-		m_expFillImage.fillAmount = ((levelMaxExp > 0) ? ((float)projectUPlayerContext.GamePlayer._0024viD() / (float)levelMaxExp) : 1f);
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, OnShowStateEnded);
-		m_bossCtrl.SetInfo(_1.bossInfoList);
-		m_enemyListCtrl.SetInfo(_1.enemyInfoList);
+		m_expText.text = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, projectUPlayerContext.GamePlayer._0024wjD(), projectUPlayerContext.GamePlayer._0024xjD(), p1.prePlayerLevel, p1.prePlayerExp).ToString();
+		m_levelText.text = projectUPlayerContext.GamePlayer._0024wjD().ToString();
+		m_moneyText.text = p1.secretInfo.Gold.ToString();
+		int levelMaxExp = GetLevelMaxExp(projectUPlayerContext.GamePlayer._0024wjD());
+		m_expFillImage.fillAmount = ((levelMaxExp > 0) ? ((float)projectUPlayerContext.GamePlayer._0024xjD() / (float)levelMaxExp) : 1f);
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, OnShowStateEnded);
+		m_bossCtrl.SetInfo(p1.bossInfoList);
+		m_enemyListCtrl.SetInfo(p1.enemyInfoList);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Combat_Victory_0");
 	}
 
@@ -72,16 +72,16 @@ public class ArrestWarrantResultUIController : UIControllerBase
 		if (m_canClickBtn)
 		{
 			m_canClickBtn = false;
-			m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, OnCloseStateEnded);
+			m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, OnCloseStateEnded);
 		}
 	}
 
-	private void OnShowStateEnded(bool _1)
+	private void OnShowStateEnded(bool p1)
 	{
 		m_canClickBtn = true;
 	}
 
-	private void OnCloseStateEnded(bool _1)
+	private void OnCloseStateEnded(bool p1)
 	{
 		if (actionOnCloseStateEnded != null)
 		{
@@ -89,8 +89,8 @@ public class ArrestWarrantResultUIController : UIControllerBase
 		}
 	}
 
-	private int GetLevelMaxExp(int _1)
+	private int GetLevelMaxExp(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataPlayerLevelInfo(_1)?.Exp ?? 0;
+		return ConfigDataLoader.Instance.GetConfigDataPlayerLevelInfo(p1)?.Exp ?? 0;
 	}
 }

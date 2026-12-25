@@ -27,8 +27,8 @@ public class BattlePassRewardPreviewItemUIController : UIControllerBase
 		m_itemCtrl.RegisterDefaultItemClick();
 	}
 
-	public void UpdateItem(ItemInfo _1)
+	public void UpdateItem(ItemInfo p1)
 	{
-		m_itemCtrl.SetItemInfo(_1);
+		m_itemCtrl.SetItemInfo(p1);
 	}
 }

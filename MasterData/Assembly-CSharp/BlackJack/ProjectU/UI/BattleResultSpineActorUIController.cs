@@ -46,19 +46,19 @@ public class BattleResultSpineActorUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(BattleResultDataCollection _1, int _1)
+	public void UpdateView(BattleResultDataCollection p1, int p2)
 	{
-		if (_1 > 0)
+		if (p2 > 0)
 		{
-			m_flatActorWrap.SetSkinedActor(_1, EFlatActorRootType.Result);
+			m_flatActorWrap.SetSkinedActor(p2, EFlatActorRootType.Result);
 			ConfigDataCharacterPerformanceInfo configDataCharacterPerformanceInfo = null;
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p2);
 			if (staticActor != null)
 			{
-				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2);
 				if (configDataCharacterInfo != null)
 				{
-					ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo(staticActor._0024NIC());
+					ConfigDataCharacterShowInfo characterShowInfo = configDataCharacterInfo.GetCharacterShowInfo(staticActor._0024JJC());
 					if (characterShowInfo != null)
 					{
 						int resultPerfermanceId = characterShowInfo.ResultPerfermanceId;
@@ -73,20 +73,20 @@ public class BattleResultSpineActorUIController : UIControllerBase
 			}
 			if (configDataCharacterPerformanceInfo != null)
 			{
-				m_wordRoot.SetActiveSafely(_1: true);
-				m_wordText.text = ConfigDataUtils._0024MGb(configDataCharacterPerformanceInfo.WordStrKey);
+				m_wordRoot.SetActiveSafely(p2: true);
+				m_wordText.text = ConfigDataUtils._0024Shb(configDataCharacterPerformanceInfo.WordStrKey);
 				m_animName = configDataCharacterPerformanceInfo.Animation;
 				m_voiceName = configDataCharacterPerformanceInfo.Voice;
 			}
 			else
 			{
-				m_wordRoot.SetActiveSafely(_1: false);
+				m_wordRoot.SetActiveSafely(p2: false);
 			}
 		}
 		else
 		{
-			m_wordRoot.SetActiveSafely(_1: false);
-			m_flatActorWrap.SetActiveSafely(_1: false);
+			m_wordRoot.SetActiveSafely(p2: false);
+			m_flatActorWrap.SetActiveSafely(p2: false);
 		}
 	}
 }

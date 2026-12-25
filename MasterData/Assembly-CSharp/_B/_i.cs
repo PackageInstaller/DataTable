@@ -5,18 +5,18 @@ namespace _0024B;
 
 internal static class _0024i
 {
-	public static string _0024ZWc(string _1, string _1)
+	public static string _0024UXc(string p1, string p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p2))
 		{
 			return string.Empty;
 		}
-		_0024axc(_1, out var _, out var _3);
-		switch (_1)
+		_0024vXc(p2, out var _, out var p4);
+		switch (p1)
 		{
 		case "CN":
 		{
-			ConfigDataST_CN configDataST_CN = ConfigDataHelper.ConfigDataLoader.GetConfigDataST_CN(_3);
+			ConfigDataST_CN configDataST_CN = ConfigDataHelper.ConfigDataLoader.GetConfigDataST_CN(p4);
 			if (configDataST_CN != null)
 			{
 				return configDataST_CN.Value;
@@ -25,7 +25,7 @@ internal static class _0024i
 		}
 		case "EN":
 		{
-			ConfigDataST_EN configDataST_EN = ConfigDataHelper.ConfigDataLoader.GetConfigDataST_EN(_3);
+			ConfigDataST_EN configDataST_EN = ConfigDataHelper.ConfigDataLoader.GetConfigDataST_EN(p4);
 			if (configDataST_EN != null)
 			{
 				return configDataST_EN.Value;
@@ -34,7 +34,7 @@ internal static class _0024i
 		}
 		case "TW":
 		{
-			ConfigDataST_TW configDataST_TW = ConfigDataHelper.ConfigDataLoader.GetConfigDataST_TW(_3);
+			ConfigDataST_TW configDataST_TW = ConfigDataHelper.ConfigDataLoader.GetConfigDataST_TW(p4);
 			if (configDataST_TW != null)
 			{
 				return configDataST_TW.Value;
@@ -45,18 +45,18 @@ internal static class _0024i
 		return string.Empty;
 	}
 
-	private static void _0024axc(string _1, out string _1, out int _1)
+	private static void _0024vXc(string p1, out string p2, out int p3)
 	{
-		string[] array = _1.Split(':');
+		string[] array = p1.Split(':');
 		if (array.Length != 2)
 		{
-			_1 = "";
-			_1 = 0;
+			p2 = "";
+			p3 = 0;
 		}
 		else
 		{
-			_1 = array[0];
-			_1 = int.Parse(array[1]);
+			p2 = array[0];
+			p3 = int.Parse(array[1]);
 		}
 	}
 }

@@ -29,43 +29,43 @@ public class JiuRuTowerAffixInfoDescUIController : UIControllerBase
 		SetButtonClickListener("m_backButton", OnBackButtonClick);
 		GameObjectUtility.AddControllerToGameObject<JiuRuTowerAffixInfoItemUIController>(m_descPrefab);
 		m_descItemPool.Setup(m_descPrefab, m_descRoot);
-		m_descPrefab.SetActiveSafely(_1: false);
+		m_descPrefab.SetActiveSafely(p2: false);
 	}
 
-	public void ShowOrClosePanel(bool _1)
+	public void ShowOrClosePanel(bool p1)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close");
+		m_stateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close");
 	}
 
-	public void UpdatePanel(List<int> _1, JiuruTowerType _1)
+	public void UpdatePanel(List<int> p1, JiuruTowerType p2)
 	{
 		m_descItemPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			m_descItemPool.Allocate(out var _).UpdateItem(item, _1);
+			m_descItemPool.Allocate(out var _).UpdateItem(item, p2);
 		}
 	}
 
-	public void UpdateCompanionPanel(List<int> _1)
+	public void UpdateCompanionPanel(List<int> p1)
 	{
 		m_descItemPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			m_descItemPool.Allocate(out var _).UpdateCompanionItem(item);
 		}
 	}
 
-	public void UpdateJiuRuProPanel(int _1)
+	public void UpdateJiuRuProPanel(int p1)
 	{
 		m_descItemPool.Deactive();
-		if (m_descItemPool.Allocate().UpdateJiuRuProItem(_1))
+		if (m_descItemPool.Allocate().UpdateJiuRuProItem(p1))
 		{
-			ShowOrClosePanel(_1: true);
+			ShowOrClosePanel(p1: true);
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		ShowOrClosePanel(_1: false);
+		ShowOrClosePanel(p1: false);
 	}
 }

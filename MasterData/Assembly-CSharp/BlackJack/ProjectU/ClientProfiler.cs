@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU;
 public static class ClientProfiler
 {
 	[Conditional("UNITY_EDITOR123")]
-	public static void BeginSample(string _1)
+	public static void BeginSample(string p1)
 	{
 	}
 
@@ -15,7 +15,7 @@ public static class ClientProfiler
 	}
 
 	[Conditional("UNITY_EDITOR123")]
-	public static void BeginSampleS(string _1)
+	public static void BeginSampleS(string p1)
 	{
 	}
 
@@ -25,7 +25,7 @@ public static class ClientProfiler
 	}
 
 	[Conditional("UNITY_EDITOR123")]
-	public static void BeginSampleOuyx(string _1)
+	public static void BeginSampleOuyx(string p1)
 	{
 	}
 

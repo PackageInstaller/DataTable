@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class EnchantmentFiltrateUITask(string _1) : UITask(typeof(EnchantmentFiltrateUITask).Name)
+public class EnchantmentFiltrateUITask(string p1) : UITask(typeof(EnchantmentFiltrateUITask).Name)
 {
 	private EnchantmentFiltrateUIController m_mainCtrl;
 
@@ -48,17 +48,17 @@ public class EnchantmentFiltrateUITask(string _1) : UITask(typeof(EnchantmentFil
 
 	private event Action EventOnConfirmReturn;
 
-	public static EnchantmentFiltrateUITask StartUITask(UIIntent _1, EnchantmentFiltrateInfo _1, List<Type> _1, Action _1)
+	public static EnchantmentFiltrateUITask StartUITask(UIIntent p1, EnchantmentFiltrateInfo p2, List<Type> p3, Action p4)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(EnchantmentFiltrateUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_EnchantmentFiltrateInfo, _1);
-		uIIntentReturnable.SetParam(ParamKey_FiltrateTypeList, _1);
-		uIIntentReturnable.SetParam(ParamKey_ActionOnConfirmReturn, _1);
-		EnchantmentFiltrateUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as EnchantmentFiltrateUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(EnchantmentFiltrateUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_EnchantmentFiltrateInfo, p2);
+		uIIntentReturnable.SetParam(ParamKey_FiltrateTypeList, p3);
+		uIIntentReturnable.SetParam(ParamKey_ActionOnConfirmReturn, p4);
+		EnchantmentFiltrateUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as EnchantmentFiltrateUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start EnchantmentFiltrateUITask failed.");
@@ -66,21 +66,21 @@ public class EnchantmentFiltrateUITask(string _1) : UITask(typeof(EnchantmentFil
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -132,57 +132,57 @@ public class EnchantmentFiltrateUITask(string _1) : UITask(typeof(EnchantmentFil
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.InitPanel();
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("EnchantmentFiltrateUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnFiltrateTypeEnumButtonClick(Type _1, int _1)
+	private void OnFiltrateTypeEnumButtonClick(Type p1, int p2)
 	{
 		Debug.Log("EnchantmentFiltrateUITask.OnFiltrateTypeEnumButtonClick");
-		if (m_filtrateInfo.IsFiltrateTypeSingleChoose(_1))
+		if (m_filtrateInfo.IsFiltrateTypeSingleChoose(p1))
 		{
-			if (!m_filtrateInfo.ContainsValue(_1, _1))
+			if (!m_filtrateInfo.ContainsValue(p1, p2))
 			{
-				m_filtrateInfo.RemoveValue(_1);
-				m_filtrateInfo.AddValue(_1, _1);
+				m_filtrateInfo.RemoveValue(p1);
+				m_filtrateInfo.AddValue(p1, p2);
 			}
 		}
-		else if (m_filtrateInfo.ContainsValue(_1, _1))
+		else if (m_filtrateInfo.ContainsValue(p1, p2))
 		{
-			m_filtrateInfo.RemoveValue(_1, _1);
+			m_filtrateInfo.RemoveValue(p1, p2);
 		}
 		else
 		{
-			m_filtrateInfo.AddValue(_1, _1);
+			m_filtrateInfo.AddValue(p1, p2);
 		}
 		StartUpdatePipeLine();
 	}
 
-	private void OnFiltrateTypeClearButtonClick(Type _1)
+	private void OnFiltrateTypeClearButtonClick(Type p1)
 	{
 		Debug.Log("EnchantmentFiltrateUITask.OnFiltrateTypeClearButtonClick");
-		m_filtrateInfo.RemoveValue(_1);
+		m_filtrateInfo.RemoveValue(p1);
 		StartUpdatePipeLine();
 	}
 
-	private void OnClearButtonClick(UIControllerBase _1)
+	private void OnClearButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("EnchantmentFiltrateUITask.OnClearButtonClick");
 		m_filtrateInfo.ClearValue();
 		StartUpdatePipeLine();
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("EnchantmentFiltrateUITask.OnConfirmButtonClick");
 		m_outFiltrateInfo.Copy(m_filtrateInfo);
@@ -194,9 +194,9 @@ public class EnchantmentFiltrateUITask(string _1) : UITask(typeof(EnchantmentFil
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_outFiltrateInfo = uIIntentCustom.GetClassParam<EnchantmentFiltrateInfo>(ParamKey_EnchantmentFiltrateInfo);
 			m_filtrateInfo.Copy(m_outFiltrateInfo);

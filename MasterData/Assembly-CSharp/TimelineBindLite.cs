@@ -25,13 +25,13 @@ public class TimelineBindLite : MonoBehaviour
 		m_director = GetComponent<PlayableDirector>();
 	}
 
-	public void Bind(string _1, UnityEngine.Object _1)
+	public void Bind(string p1, UnityEngine.Object p2)
 	{
-		if (!(m_director != null) || string.IsNullOrEmpty(_1))
+		if (!(m_director != null) || string.IsNullOrEmpty(p1))
 		{
 			return;
 		}
-		TrackMapping trackMapping = m_trackMappingList.Find((TrackMapping trackMapping2) => trackMapping2.mappingName == _1);
+		TrackMapping trackMapping = m_trackMappingList.Find((TrackMapping trackMapping2) => trackMapping2.mappingName == p1);
 		if (trackMapping == null)
 		{
 			return;
@@ -42,16 +42,16 @@ public class TimelineBindLite : MonoBehaviour
 			{
 				continue;
 			}
-			if (trackMapping.className == _1.GetType().Name)
+			if (trackMapping.className == p2.GetType().Name)
 			{
-				m_director.SetGenericBinding(output.sourceObject, _1);
+				m_director.SetGenericBinding(output.sourceObject, p2);
 			}
-			else if (_1 is GameObject)
+			else if (p2 is GameObject)
 			{
-				Component component = (_1 as GameObject).GetComponent(trackMapping.className);
+				Component component = (p2 as GameObject).GetComponent(trackMapping.className);
 				if (component != null && component.GetType().Name == trackMapping.className)
 				{
-					m_director.SetGenericBinding(output.sourceObject, _1);
+					m_director.SetGenericBinding(output.sourceObject, p2);
 				}
 			}
 			break;

@@ -14,7 +14,7 @@ public abstract class OldWorldClassicDataSectionBase : DataSection
 
 	public DateTime m_lastCurrencyRefreshTime;
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_OldWorldClassic;
 	}

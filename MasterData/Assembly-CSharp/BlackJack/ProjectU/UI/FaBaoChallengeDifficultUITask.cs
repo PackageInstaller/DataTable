@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FaBaoChallengeDifficultUITask(string _1) : UITask(_1)
+public class FaBaoChallengeDifficultUITask(string p1) : UITask(p1)
 {
 	private FaBaoChallengeDifficultUIController m_mainCtrl;
 
@@ -41,25 +41,25 @@ public class FaBaoChallengeDifficultUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(int _1, List<int> _1, Action<int> _1)
+	public static void StartUITask(int p1, List<int> p2, Action<int> p3)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(FaBaoChallengeDifficultUITask).Name);
-		uIIntentCustom.SetParam("lv", _1);
-		uIIntentCustom.SetParam("list", _1);
-		uIIntentCustom.SetParam("confirm", _1);
+		uIIntentCustom.SetParam("lv", p1);
+		uIIntentCustom.SetParam("list", p2);
+		uIIntentCustom.SetParam("confirm", p3);
 		UIManager.Instance.StartUITask(uIIntentCustom);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -83,21 +83,21 @@ public class FaBaoChallengeDifficultUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdatePanel(m_difficultyList.IndexOf(m_difficultyLevel), m_difficultyList);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
@@ -108,9 +108,9 @@ public class FaBaoChallengeDifficultUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_difficultyLevel = uIIntentCustom.GetStructParam<int>("lv");
 			m_difficultyList = uIIntentCustom.GetClassParam<List<int>>("list");

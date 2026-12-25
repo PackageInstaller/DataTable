@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HotSpringMainUITask(string _1) : UITask("HotSpringMainUITask")
+public class HotSpringMainUITask(string p1) : UITask("HotSpringMainUITask")
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -42,14 +42,14 @@ public class HotSpringMainUITask(string _1) : UITask("HotSpringMainUITask")
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HotSpringMainUITask StartUITask(UIIntent _1 = null, Action _1 = null, Action<bool> _1 = null)
+	public static HotSpringMainUITask StartUITask(UIIntent p1 = null, Action p2 = null, Action<bool> p3 = null)
 	{
-		if (!FestivalSpUtils.CheckFestivalFunOpen(GameFunctionType.GameFunctionType_HotSpring, _1: true))
+		if (!FestivalSpUtils.CheckFestivalFunOpen(GameFunctionType.GameFunctionType_HotSpring, p2: true))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "HotSpringMainUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1, _1) is HotSpringMainUITask result))
+		UIIntentReturnable p4 = new UIIntentReturnable(p1, "HotSpringMainUITask");
+		if (!(UIManager.Instance.StartUITask(p4, p2: true, p3: false, p2, p3) is HotSpringMainUITask result))
 		{
 			Debug.LogError("start HotSpringMainUITask failure");
 			return null;
@@ -57,11 +57,11 @@ public class HotSpringMainUITask(string _1) : UITask("HotSpringMainUITask")
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -71,12 +71,12 @@ public class HotSpringMainUITask(string _1) : UITask("HotSpringMainUITask")
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterEvent();
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -112,13 +112,13 @@ public class HotSpringMainUITask(string _1) : UITask("HotSpringMainUITask")
 			PlayUIProcess(m_mainUICtrl.CreateUIProcess());
 			m_mainUICtrl.UpdateBroadcast();
 		}
-		HotSpringGameUtil.UpdateRedPoint(_1: true);
+		HotSpringGameUtil.UpdateRedPoint(p1: true);
 		m_mainUICtrl.UpdateView();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 		new HotSpringGameCancelReqNetTask().Send(null);
 	}
 
@@ -153,18 +153,18 @@ public class HotSpringMainUITask(string _1) : UITask("HotSpringMainUITask")
 		HotSpringGameUtil.UpdateRedPoint();
 	}
 
-	private void OnCloseBtnClicked(UIControllerBase _1)
+	private void OnCloseBtnClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnGameStartButtonClick(UIControllerBase _1)
+	private void OnGameStartButtonClick(UIControllerBase p1)
 	{
-		int gameInfoId = GameStaticVar.gamePlayer._0024tce().ID;
+		int gameInfoId = GameStaticVar.gamePlayer._0024vde().ID;
 		int num = HotSpringGameUtil.HardestLevelIdCanPlay();
 		if (num == 0)
 		{
@@ -175,13 +175,13 @@ public class HotSpringMainUITask(string _1) : UITask("HotSpringMainUITask")
 		{
 			if (hotSpringGameStartGameReqNetTask.Result == 0)
 			{
-				GameInstance gameInstance = GameInstance._0024ywc(hotSpringGameStartGameReqNetTask.m_randomRoles, hotSpringGameStartGameReqNetTask.m_startRandomSeed, gameInfoId, hotSpringGameStartGameReqNetTask.m_levelId);
+				GameInstance gameInstance = GameInstance._0024txc(hotSpringGameStartGameReqNetTask.m_randomRoles, hotSpringGameStartGameReqNetTask.m_startRandomSeed, gameInfoId, hotSpringGameStartGameReqNetTask.m_levelId);
 				CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 				{
 					UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(FestivalSpUITask).Name);
 					if (uITaskBase != null)
 					{
-						((FestivalSpUITask)uITaskBase).SetSceneActive(_1: false);
+						((FestivalSpUITask)uITaskBase).SetSceneActive(p1: false);
 					}
 					HotSpringGameMainUITask.StartUITask(m_currIntent, gameInstance, (bool flag) =>
 					{
@@ -196,19 +196,19 @@ public class HotSpringMainUITask(string _1) : UITask("HotSpringMainUITask")
 		});
 	}
 
-	private void OnLevelButtonClick(UIControllerBase _1)
+	private void OnLevelButtonClick(UIControllerBase p1)
 	{
 		HotSpringLevelUITask.StartUITask();
 	}
 
-	private void OnLikabilityButtonClick(UIControllerBase _1)
+	private void OnLikabilityButtonClick(UIControllerBase p1)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(FestivalSpUITask).Name);
 			if (uITaskBase != null)
 			{
-				((FestivalSpUITask)uITaskBase).SetSceneActive(_1: false);
+				((FestivalSpUITask)uITaskBase).SetSceneActive(p1: false);
 			}
 			HotSpringFavorabilityUITask.StartUITask(m_currIntent, (bool flag) =>
 			{
@@ -221,33 +221,33 @@ public class HotSpringMainUITask(string _1) : UITask("HotSpringMainUITask")
 		});
 	}
 
-	private void OnAchievementButtonClick(UIControllerBase _1)
+	private void OnAchievementButtonClick(UIControllerBase p1)
 	{
 		List<int> list = new List<int>();
-		List<ILBGamePlayerProcessingMissionBase> _2 = new List<ILBGamePlayerProcessingMissionBase>();
-		List<ConfigDataMissionInfo> _3 = new List<ConfigDataMissionInfo>();
-		CommonActivityAchievementUITask.GetMissionList(MissionType.MissionType_HotSpringDaily, ref _2, ref _3);
-		foreach (ILBGamePlayerProcessingMissionBase item in _2)
+		List<ILBGamePlayerProcessingMissionBase> p2 = new List<ILBGamePlayerProcessingMissionBase>();
+		List<ConfigDataMissionInfo> p3 = new List<ConfigDataMissionInfo>();
+		CommonActivityAchievementUITask.GetMissionList(MissionType.MissionType_HotSpringDaily, ref p2, ref p3);
+		foreach (ILBGamePlayerProcessingMissionBase item in p2)
 		{
-			list.Add(item._0024SHe());
+			list.Add(item._0024Hje());
 		}
-		foreach (ConfigDataMissionInfo item2 in _3)
+		foreach (ConfigDataMissionInfo item2 in p3)
 		{
 			list.Add(item2.ID);
 		}
-		CommonActivityAchievementUITask.GetMissionList(MissionType.MissionType_HotSpring, ref _2, ref _3);
-		foreach (ILBGamePlayerProcessingMissionBase item3 in _2)
+		CommonActivityAchievementUITask.GetMissionList(MissionType.MissionType_HotSpring, ref p2, ref p3);
+		foreach (ILBGamePlayerProcessingMissionBase item3 in p2)
 		{
-			list.Add(item3._0024SHe());
+			list.Add(item3._0024Hje());
 		}
-		foreach (ConfigDataMissionInfo item4 in _3)
+		foreach (ConfigDataMissionInfo item4 in p3)
 		{
 			list.Add(item4.ID);
 		}
 		HotSpringAchievementUITask.StartUITask(m_currIntent, list, RefreshRedPoint, RefreshRedPoint);
 	}
 
-	private void OnExplainButtonClick(UIControllerBase _1)
+	private void OnExplainButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_HotSpring);
 	}

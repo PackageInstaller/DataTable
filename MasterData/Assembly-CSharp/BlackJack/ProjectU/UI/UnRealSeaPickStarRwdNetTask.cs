@@ -14,10 +14,10 @@ public class UnRealSeaPickStarRwdNetTask : NetWorkTaskBase
 
 	private int m_iStarRwdID;
 
-	public UnRealSeaPickStarRwdNetTask(int _1, int _1)
+	public UnRealSeaPickStarRwdNetTask(int p1, int p2)
 	{
-		m_activityId = _1;
-		m_iStarRwdID = _1;
+		m_activityId = p1;
+		m_iStarRwdID = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -35,11 +35,11 @@ public class UnRealSeaPickStarRwdNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnUnrealSeaReceiveStarRewardAck(int _1, int _1, List<BagItem> _1)
+	private void OnUnrealSeaReceiveStarRewardAck(int p1, int p2, List<BagItem> p3)
 	{
 		if (EventOnUnrealSeaReceiveStarRewardAck != null)
 		{
-			EventOnUnrealSeaReceiveStarRewardAck(_1, _1, _1);
+			EventOnUnrealSeaReceiveStarRewardAck(p1, p2, p3);
 		}
 		Stop();
 	}

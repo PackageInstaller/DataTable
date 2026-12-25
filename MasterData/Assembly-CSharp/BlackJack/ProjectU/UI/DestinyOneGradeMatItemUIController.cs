@@ -24,10 +24,10 @@ public class DestinyOneGradeMatItemUIController : UIControllerBase
 
 	public event Action<ItemInfo, int> EventOnItemClick;
 
-	public void ShowView(ItemInfo _1, int _1 = 0)
+	public void ShowView(ItemInfo p1, int p2 = 0)
 	{
-		m_itemInfo = _1;
-		m_hasCount = _1;
+		m_itemInfo = p1;
+		m_hasCount = p2;
 		ShowInternal();
 	}
 
@@ -45,7 +45,7 @@ public class DestinyOneGradeMatItemUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		UIUtility.SetItemIcon(m_itemImage, m_itemInfo.ItemId, m_itemInfo.ItemType);
 		int count = m_itemInfo.Count;
 		UIUtility.SetNumberTextColor(m_valueText, m_hasCount, count);

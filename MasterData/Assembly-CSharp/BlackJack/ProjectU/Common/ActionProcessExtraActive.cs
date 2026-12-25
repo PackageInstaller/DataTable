@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActionProcessExtraActive : ActionProcess
 {
-	public ActionProcessExtraActive(int _1)
-		: base(_1)
+	public ActionProcessExtraActive(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ExtraActive;
 	}

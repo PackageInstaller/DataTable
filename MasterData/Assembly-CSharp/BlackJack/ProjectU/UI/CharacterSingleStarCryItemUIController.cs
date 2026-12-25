@@ -40,21 +40,21 @@ public sealed class CharacterSingleStarCryItemUIController : UIControllerBase
 
 	public int UnitInfoId { get; private set; }
 
-	public void ShowItem(int _1, int _1, int _1, bool _1)
+	public void ShowItem(int p1, int p2, int p3, bool p4)
 	{
-		CharId = _1;
-		IsUnlock = _1;
-		StarCryId = _1;
-		UnitInfoId = _1;
-		if (!_1)
+		CharId = p2;
+		IsUnlock = p4;
+		StarCryId = p1;
+		UnitInfoId = p3;
+		if (!p4)
 		{
 			m_panelState.SetToUIStateExtra("Lock");
 			return;
 		}
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			m_panelState.SetToUIStateExtra("Empty");
-			ConfigDataDivineWeaponEnhanceUnitLevelInfo unitLevelConf = ArtifactUtils.GetUnitLevelConf(_1, _1);
+			ConfigDataDivineWeaponEnhanceUnitLevelInfo unitLevelConf = ArtifactUtils.GetUnitLevelConf(p2, p3);
 			if (unitLevelConf != null)
 			{
 				m_slotDi.sprite = AssetUtility.GetSprite(unitLevelConf.OutIcon);
@@ -62,14 +62,14 @@ public sealed class CharacterSingleStarCryItemUIController : UIControllerBase
 			return;
 		}
 		m_panelState.SetToUIStateExtra("Normal");
-		ConfigDataStarCrystalInfo configDataStarCrystalInfo = ConfigDataLoader.Instance.GetConfigDataStarCrystalInfo(_1);
+		ConfigDataStarCrystalInfo configDataStarCrystalInfo = ConfigDataLoader.Instance.GetConfigDataStarCrystalInfo(p1);
 		if (configDataStarCrystalInfo != null)
 		{
 			m_iconImage.sprite = AssetUtility.GetSprite(configDataStarCrystalInfo.Icon);
 			m_slotImage.sprite = AssetUtility.GetSprite(configDataStarCrystalInfo.RarityBg);
 			m_valueText.text = configDataStarCrystalInfo.Level.ToString();
 		}
-		ConfigDataDivineWeaponEnhanceUnitLevelInfo unitLevelConf2 = ArtifactUtils.GetUnitLevelConf(_1, _1);
+		ConfigDataDivineWeaponEnhanceUnitLevelInfo unitLevelConf2 = ArtifactUtils.GetUnitLevelConf(p2, p3);
 		if (unitLevelConf2 != null)
 		{
 			m_slotDi.sprite = AssetUtility.GetSprite(unitLevelConf2.OutIcon);

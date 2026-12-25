@@ -6,14 +6,14 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class AbyssReappearDataSection : AbyssReappearDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		AbyssReappearDataSectionNtf abyssReappearDataSectionNtf = _1 as AbyssReappearDataSectionNtf;
-		_0024Kcb((ushort)abyssReappearDataSectionNtf.Version, (ushort)abyssReappearDataSectionNtf.Version);
+		AbyssReappearDataSectionNtf abyssReappearDataSectionNtf = p1 as AbyssReappearDataSectionNtf;
+		_0024PCb((ushort)abyssReappearDataSectionNtf.Version, (ushort)abyssReappearDataSectionNtf.Version);
 		foreach (ProAbyssReappearLevelInfo levelInfo in abyssReappearDataSectionNtf.LevelInfos)
 		{
-			AbyssReappearLevelInfo abyssReappearLevelInfo = PBTransformer._0024xvb(levelInfo);
+			AbyssReappearLevelInfo abyssReappearLevelInfo = PBTransformer._0024Ewb(levelInfo);
 			m_recordLevelInfoDict.Add(abyssReappearLevelInfo.LevelId, abyssReappearLevelInfo);
 		}
 	}

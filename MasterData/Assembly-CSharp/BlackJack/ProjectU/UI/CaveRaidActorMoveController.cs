@@ -72,28 +72,28 @@ public class CaveRaidActorMoveController : MonoBehaviour
 		}
 	}
 
-	public void Init(ICaveRaidScene _1)
+	public void Init(ICaveRaidScene p1)
 	{
-		m_sceneTask = _1;
+		m_sceneTask = p1;
 	}
 
-	public void Enter(Action _1, bool _1 = false)
+	public void Enter(Action p1, bool p2 = false)
 	{
-		m_state = ((!_1) ? EState.Enter : EState.End2);
+		m_state = ((!p2) ? EState.Enter : EState.End2);
 		m_curTime = 0f;
-		m_actionOnEnd = _1;
+		m_actionOnEnd = p1;
 		m_startPos2 = m_enterTrans.position;
 		m_targetPos2 = m_stayTrans.position;
 		m_totalTime = Vector3.Distance(m_startPos2, m_targetPos2) / m_speed;
-		StartActorMove(_1: false);
+		StartActorMove(p1: false);
 		Tick(0f);
 	}
 
-	public void Exit(Action _1, bool _1 = false)
+	public void Exit(Action p1, bool p2 = false)
 	{
-		m_state = (_1 ? EState.End2 : EState.ExitLerp);
+		m_state = (p2 ? EState.End2 : EState.ExitLerp);
 		m_curTime = 0f;
-		m_actionOnEnd = _1;
+		m_actionOnEnd = p1;
 		m_startPos2 = m_stayTrans.position;
 		m_targetPos2 = m_exitTrans.position;
 		m_totalTime = m_startLerpTime;
@@ -112,17 +112,17 @@ public class CaveRaidActorMoveController : MonoBehaviour
 		SetActorPos(m_enterTrans.position);
 	}
 
-	public void Move(float _1, bool _1, Action _1, bool _1 = false)
+	public void Move(float p1, bool p2, Action p3, bool p4 = false)
 	{
-		m_state = (_1 ? EState.End : EState.StartLerp);
+		m_state = (p4 ? EState.End : EState.StartLerp);
 		m_curTime = 0f;
-		m_actionOnEnd = _1;
-		m_targetPos = _1;
-		m_needStartLerp = _1;
+		m_actionOnEnd = p3;
+		m_targetPos = p1;
+		m_needStartLerp = p2;
 		m_startPos = GetPos();
-		if (_1)
+		if (p4)
 		{
-			StopActorMove(_1: false);
+			StopActorMove(p1: false);
 		}
 		else
 		{
@@ -131,7 +131,7 @@ public class CaveRaidActorMoveController : MonoBehaviour
 		Tick(0f);
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (m_state == EState.None)
 		{
@@ -139,47 +139,47 @@ public class CaveRaidActorMoveController : MonoBehaviour
 		}
 		if (m_state == EState.StartLerp)
 		{
-			m_curTime += _1;
+			m_curTime += p1;
 			if (!m_needStartLerp)
 			{
 				m_curTime = 0f;
 				m_state = EState.Move;
-				Tick(_1);
+				Tick(p1);
 			}
 			else if (m_curTime > startLerpTime)
 			{
-				float num = m_curTime - startLerpTime;
+				float p2 = m_curTime - startLerpTime;
 				m_curTime = 0f;
 				m_state = EState.Move;
-				Tick(num);
+				Tick(p2);
 			}
 			else
 			{
-				float num2 = 0.5f * m_speed / startLerpTime * m_curTime * m_curTime;
-				SetPos(m_startPos + num2);
+				float num = 0.5f * m_speed / startLerpTime * m_curTime * m_curTime;
+				SetPos(m_startPos + num);
 			}
 		}
 		else if (m_state == EState.Move)
 		{
-			float num3 = (m_targetPos - m_startPos - 0.5f * m_speed * (startLerpTime + m_stopLerpTime)) / m_speed;
-			m_curTime += _1;
-			if (m_curTime > num3)
+			float num2 = (m_targetPos - m_startPos - 0.5f * m_speed * (startLerpTime + m_stopLerpTime)) / m_speed;
+			m_curTime += p1;
+			if (m_curTime > num2)
 			{
-				float num4 = m_curTime - num3;
+				float p3 = m_curTime - num2;
 				m_curTime = 0f;
 				m_state = EState.EndLerp;
 				StopActorMove();
-				Tick(num4);
+				Tick(p3);
 			}
 			else
 			{
-				float num5 = 0.5f * m_speed * startLerpTime + m_speed * m_curTime;
-				SetPos(m_startPos + num5);
+				float num3 = 0.5f * m_speed * startLerpTime + m_speed * m_curTime;
+				SetPos(m_startPos + num3);
 			}
 		}
 		else if (m_state == EState.EndLerp)
 		{
-			m_curTime += _1;
+			m_curTime += p1;
 			if (m_curTime > m_stopLerpTime)
 			{
 				End();
@@ -196,41 +196,41 @@ public class CaveRaidActorMoveController : MonoBehaviour
 		}
 		else if (m_state == EState.ExitLerp)
 		{
-			m_curTime += _1;
-			float num6 = m_speed * m_startLerpTime / 2f;
-			float num7 = Vector3.Distance(m_startPos2, m_targetPos2);
+			m_curTime += p1;
+			float num4 = m_speed * m_startLerpTime / 2f;
+			float num5 = Vector3.Distance(m_startPos2, m_targetPos2);
 			if (m_curTime >= m_totalTime)
 			{
-				float num8 = m_curTime - m_totalTime;
+				float p4 = m_curTime - m_totalTime;
 				m_state = EState.Exit;
-				m_totalTime = (num7 - num6) / m_speed;
+				m_totalTime = (num5 - num4) / m_speed;
 				m_curTime = 0f;
-				Tick(num8);
+				Tick(p4);
 			}
 			else
 			{
-				float num9 = m_curTime * m_curTime / m_totalTime / m_totalTime;
-				SetActorPos(Vector3.Lerp(m_startPos2, m_targetPos2, num9 * num6 / num7));
+				float num6 = m_curTime * m_curTime / m_totalTime / m_totalTime;
+				SetActorPos(Vector3.Lerp(m_startPos2, m_targetPos2, num6 * num4 / num5));
 			}
 		}
 		else if (m_state == EState.Exit)
 		{
-			m_curTime += _1;
-			float num10 = m_speed * m_startLerpTime / 2f;
-			float num11 = Vector3.Distance(m_startPos2, m_targetPos2);
-			float num12 = m_curTime / m_totalTime;
+			m_curTime += p1;
+			float num7 = m_speed * m_startLerpTime / 2f;
+			float num8 = Vector3.Distance(m_startPos2, m_targetPos2);
+			float num9 = m_curTime / m_totalTime;
 			if (m_curTime >= m_totalTime)
 			{
 				End2();
 			}
 			else
 			{
-				SetActorPos(Vector3.Lerp(m_startPos2, m_targetPos2, (num12 * (num11 - num10) + num10) / num11));
+				SetActorPos(Vector3.Lerp(m_startPos2, m_targetPos2, (num9 * (num8 - num7) + num7) / num8));
 			}
 		}
 		else if (m_state == EState.Enter)
 		{
-			m_curTime += _1;
+			m_curTime += p1;
 			float t = m_curTime / m_totalTime;
 			if (m_curTime >= m_totalTime)
 			{
@@ -254,25 +254,25 @@ public class CaveRaidActorMoveController : MonoBehaviour
 		return m_sceneTask.GetPos();
 	}
 
-	private void SetPos(float _1)
+	private void SetPos(float p1)
 	{
-		m_sceneTask.SetPos(_1);
-		Singleton<EventManager>.Instance._0024VNb(EventID.CaveRaid_ScrollPosUpdate, _1);
+		m_sceneTask.SetPos(p1);
+		Singleton<EventManager>.Instance._0024BOb(EventID.CaveRaid_ScrollPosUpdate, p1);
 	}
 
-	private void SetActorPos(Vector3 _1)
+	private void SetActorPos(Vector3 p1)
 	{
-		m_sceneTask.SetActorPos(_1);
+		m_sceneTask.SetActorPos(p1);
 	}
 
-	private void StartActorMove(bool _1 = true)
+	private void StartActorMove(bool p1 = true)
 	{
-		m_sceneTask.StartActorMove(_1 ? startLerpTime : 0f);
+		m_sceneTask.StartActorMove(p1 ? startLerpTime : 0f);
 	}
 
-	private void StopActorMove(bool _1 = true)
+	private void StopActorMove(bool p1 = true)
 	{
-		m_sceneTask.StopActorMove(_1 ? m_stopLerpTime : 0f);
+		m_sceneTask.StopActorMove(p1 ? m_stopLerpTime : 0f);
 	}
 
 	private void End()

@@ -112,15 +112,15 @@ public sealed class ProTeamInviteInfo : IMessage<ProTeamInviteInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProTeamInviteInfo(ProTeamInviteInfo _1)
+	public ProTeamInviteInfo(ProTeamInviteInfo p1)
 		: this()
 	{
-		Inviter_ = ((_1.Inviter_ != null) ? _1.Inviter_.Clone() : null);
-		TeamInstanceId_ = _1.TeamInstanceId_;
-		GameFunctionType_ = _1.GameFunctionType_;
-		SectionId_ = _1.SectionId_;
-		TimeOut_ = _1.TimeOut_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Inviter_ = ((p1.Inviter_ != null) ? p1.Inviter_.Clone() : null);
+		TeamInstanceId_ = p1.TeamInstanceId_;
+		GameFunctionType_ = p1.GameFunctionType_;
+		SectionId_ = p1.SectionId_;
+		TimeOut_ = p1.TimeOut_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProTeamInviteInfo : IMessage<ProTeamInviteInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTeamInviteInfo);
+		return Equals(p1 as ProTeamInviteInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTeamInviteInfo _1)
+	public bool Equals(ProTeamInviteInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(Inviter, _1.Inviter))
+		if (!object.Equals(Inviter, p1.Inviter))
 		{
 			return false;
 		}
-		if (TeamInstanceId != _1.TeamInstanceId)
+		if (TeamInstanceId != p1.TeamInstanceId)
 		{
 			return false;
 		}
-		if (GameFunctionType != _1.GameFunctionType)
+		if (GameFunctionType != p1.GameFunctionType)
 		{
 			return false;
 		}
-		if (SectionId != _1.SectionId)
+		if (SectionId != p1.SectionId)
 		{
 			return false;
 		}
-		if (TimeOut != _1.TimeOut)
+		if (TimeOut != p1.TimeOut)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProTeamInviteInfo : IMessage<ProTeamInviteInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Inviter_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(Inviter);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(Inviter);
 		}
 		if (TeamInstanceId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(TeamInstanceId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(TeamInstanceId);
 		}
 		if (GameFunctionType != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GameFunctionType);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GameFunctionType);
 		}
 		if (SectionId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SectionId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SectionId);
 		}
 		if (TimeOut != 0L)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt64(TimeOut);
+			p1.WriteRawTag(40);
+			p1.WriteInt64(TimeOut);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,68 +272,68 @@ public sealed class ProTeamInviteInfo : IMessage<ProTeamInviteInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTeamInviteInfo _1)
+	public void MergeFrom(ProTeamInviteInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Inviter_ != null)
+		if (p1.Inviter_ != null)
 		{
 			if (Inviter_ == null)
 			{
 				Inviter_ = new ProTeamMember();
 			}
-			Inviter.MergeFrom(_1.Inviter);
+			Inviter.MergeFrom(p1.Inviter);
 		}
-		if (_1.TeamInstanceId != 0)
+		if (p1.TeamInstanceId != 0)
 		{
-			TeamInstanceId = _1.TeamInstanceId;
+			TeamInstanceId = p1.TeamInstanceId;
 		}
-		if (_1.GameFunctionType != 0)
+		if (p1.GameFunctionType != 0)
 		{
-			GameFunctionType = _1.GameFunctionType;
+			GameFunctionType = p1.GameFunctionType;
 		}
-		if (_1.SectionId != 0)
+		if (p1.SectionId != 0)
 		{
-			SectionId = _1.SectionId;
+			SectionId = p1.SectionId;
 		}
-		if (_1.TimeOut != 0L)
+		if (p1.TimeOut != 0L)
 		{
-			TimeOut = _1.TimeOut;
+			TimeOut = p1.TimeOut;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (Inviter_ == null)
 				{
 					Inviter_ = new ProTeamMember();
 				}
-				_1.ReadMessage(Inviter_);
+				p1.ReadMessage(Inviter_);
 				break;
 			case 16u:
-				TeamInstanceId = _1.ReadInt32();
+				TeamInstanceId = p1.ReadInt32();
 				break;
 			case 24u:
-				GameFunctionType = _1.ReadInt32();
+				GameFunctionType = p1.ReadInt32();
 				break;
 			case 32u:
-				SectionId = _1.ReadInt32();
+				SectionId = p1.ReadInt32();
 				break;
 			case 40u:
-				TimeOut = _1.ReadInt64();
+				TimeOut = p1.ReadInt64();
 				break;
 			}
 		}

@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FaBaoBagUITask(string _1) : UITask(typeof(FaBaoBagUITask).Name)
+public class FaBaoBagUITask(string p1) : UITask(typeof(FaBaoBagUITask).Name)
 {
 	private FaBaoBagUIController m_mainCtrl;
 
@@ -43,22 +43,22 @@ public class FaBaoBagUITask(string _1) : UITask(typeof(FaBaoBagUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FaBaoBagUITask StartUITask(UIIntent _1)
+	public static FaBaoBagUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FaBaoBagUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as FaBaoBagUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(FaBaoBagUITask).Name);
+		return UIManager.Instance.StartUITask(p2, p2: true) as FaBaoBagUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -87,13 +87,13 @@ public class FaBaoBagUITask(string _1) : UITask(typeof(FaBaoBagUITask).Name)
 		}
 	}
 
-	private void OnEventOnItemClick(BagItem _1)
+	private void OnEventOnItemClick(BagItem p1)
 	{
 	}
 
-	private void OnEventToggleClick(FaBaoLinbaoType _1)
+	private void OnEventToggleClick(FaBaoLinbaoType p1)
 	{
-		m_linbaoType = _1;
+		m_linbaoType = p1;
 		StartUpdatePipeLine();
 	}
 
@@ -106,7 +106,7 @@ public class FaBaoBagUITask(string _1) : UITask(typeof(FaBaoBagUITask).Name)
 	{
 		m_items.Clear();
 		m_confLst.Clear();
-		List<FaBaoLinbaoHandBookInfo> list = GameStaticVar.gamePlayer._0024BSD().ToList();
+		List<FaBaoLinbaoHandBookInfo> list = GameStaticVar.gamePlayer._0024DTD().ToList();
 		if (list.Count > 0)
 		{
 			foreach (FaBaoLinbaoHandBookInfo item in list)
@@ -148,19 +148,19 @@ public class FaBaoBagUITask(string _1) : UITask(typeof(FaBaoBagUITask).Name)
 		m_mainCtrl.UpdateView(m_items, m_confLst, m_linbaoType);
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
 		m_mainCtrl.CleanCache();
 		FaBaoUtility.m_newLinBaoIds.Clear();
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 }

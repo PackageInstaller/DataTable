@@ -71,13 +71,13 @@ public sealed class ProCoupletsInfo : IMessage<ProCoupletsInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public ProCoupletsInfo(ProCoupletsInfo _1)
+	public ProCoupletsInfo(ProCoupletsInfo p1)
 		: this()
 	{
-		CoupletsId_ = _1.CoupletsId_;
-		ScrollType2FillWordIndexsMap_ = _1.ScrollType2FillWordIndexsMap_.Clone();
-		IsReceiveReward_ = _1.IsReceiveReward_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CoupletsId_ = p1.CoupletsId_;
+		ScrollType2FillWordIndexsMap_ = p1.ScrollType2FillWordIndexsMap_.Clone();
+		IsReceiveReward_ = p1.IsReceiveReward_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProCoupletsInfo : IMessage<ProCoupletsInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCoupletsInfo);
+		return Equals(p1 as ProCoupletsInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCoupletsInfo _1)
+	public bool Equals(ProCoupletsInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CoupletsId != _1.CoupletsId)
+		if (CoupletsId != p1.CoupletsId)
 		{
 			return false;
 		}
-		if (!ScrollType2FillWordIndexsMap.Equals(_1.ScrollType2FillWordIndexsMap))
+		if (!ScrollType2FillWordIndexsMap.Equals(p1.ScrollType2FillWordIndexsMap))
 		{
 			return false;
 		}
-		if (IsReceiveReward != _1.IsReceiveReward)
+		if (IsReceiveReward != p1.IsReceiveReward)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProCoupletsInfo : IMessage<ProCoupletsInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CoupletsId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CoupletsId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CoupletsId);
 		}
-		ScrollType2FillWordIndexsMap_.WriteTo(_1, _map_ScrollType2FillWordIndexsMap_codec);
+		ScrollType2FillWordIndexsMap_.WriteTo(p1, _map_ScrollType2FillWordIndexsMap_codec);
 		if (IsReceiveReward)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsReceiveReward);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsReceiveReward);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProCoupletsInfo : IMessage<ProCoupletsInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCoupletsInfo _1)
+	public void MergeFrom(ProCoupletsInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CoupletsId != 0)
+			if (p1.CoupletsId != 0)
 			{
-				CoupletsId = _1.CoupletsId;
+				CoupletsId = p1.CoupletsId;
 			}
-			ScrollType2FillWordIndexsMap_.Add(_1.ScrollType2FillWordIndexsMap_);
-			if (_1.IsReceiveReward)
+			ScrollType2FillWordIndexsMap_.Add(p1.ScrollType2FillWordIndexsMap_);
+			if (p1.IsReceiveReward)
 			{
-				IsReceiveReward = _1.IsReceiveReward;
+				IsReceiveReward = p1.IsReceiveReward;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CoupletsId = _1.ReadInt32();
+				CoupletsId = p1.ReadInt32();
 				break;
 			case 18u:
-				ScrollType2FillWordIndexsMap_.AddEntriesFrom(_1, _map_ScrollType2FillWordIndexsMap_codec);
+				ScrollType2FillWordIndexsMap_.AddEntriesFrom(p1, _map_ScrollType2FillWordIndexsMap_codec);
 				break;
 			case 24u:
-				IsReceiveReward = _1.ReadBool();
+				IsReceiveReward = p1.ReadBool();
 				break;
 			}
 		}

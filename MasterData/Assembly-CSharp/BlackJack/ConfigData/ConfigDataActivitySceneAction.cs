@@ -97,15 +97,15 @@ public sealed class ConfigDataActivitySceneAction : IMessage<ConfigDataActivityS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataActivitySceneAction(ConfigDataActivitySceneAction _1)
+	public ConfigDataActivitySceneAction(ConfigDataActivitySceneAction p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActionType_ = _1.ActionType_;
-		Param1_ = _1.Param1_.Clone();
-		Param2_ = _1.Param2_.Clone();
-		TimeElapse_ = _1.TimeElapse_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActionType_ = p1.ActionType_;
+		Param1_ = p1.Param1_.Clone();
+		Param2_ = p1.Param2_.Clone();
+		TimeElapse_ = p1.TimeElapse_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class ConfigDataActivitySceneAction : IMessage<ConfigDataActivityS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataActivitySceneAction);
+		return Equals(p1 as ConfigDataActivitySceneAction);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataActivitySceneAction _1)
+	public bool Equals(ConfigDataActivitySceneAction p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActionType != _1.ActionType)
+		if (ActionType != p1.ActionType)
 		{
 			return false;
 		}
-		if (!Param1_.Equals(_1.Param1_))
+		if (!Param1_.Equals(p1.Param1_))
 		{
 			return false;
 		}
-		if (!Param2_.Equals(_1.Param2_))
+		if (!Param2_.Equals(p1.Param2_))
 		{
 			return false;
 		}
-		if (TimeElapse != _1.TimeElapse)
+		if (TimeElapse != p1.TimeElapse)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class ConfigDataActivitySceneAction : IMessage<ConfigDataActivityS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActionType != ActivitySceneActionType.ActivitySceneActionType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)ActionType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)ActionType);
 		}
-		Param1_.WriteTo(_1, _repeated_Param1_codec);
-		Param2_.WriteTo(_1, _repeated_Param2_codec);
+		Param1_.WriteTo(p1, _repeated_Param1_codec);
+		Param2_.WriteTo(p1, _repeated_Param2_codec);
 		if (TimeElapse != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TimeElapse);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TimeElapse);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,24 +237,24 @@ public sealed class ConfigDataActivitySceneAction : IMessage<ConfigDataActivityS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataActivitySceneAction _1)
+	public void MergeFrom(ConfigDataActivitySceneAction p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActionType != ActivitySceneActionType.ActivitySceneActionType_None)
+		if (p1.ActionType != ActivitySceneActionType.ActivitySceneActionType_None)
 		{
-			ActionType = _1.ActionType;
+			ActionType = p1.ActionType;
 		}
 		if (Param1_ == CommonFields.DefaultInts)
 		{
 			Param1_ = CommonFields.TempInts;
-			Param1_.Add(_1.Param1_);
+			Param1_.Add(p1.Param1_);
 			if (Param1_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -266,12 +266,12 @@ public sealed class ConfigDataActivitySceneAction : IMessage<ConfigDataActivityS
 		}
 		else
 		{
-			Param1_.Add(_1.Param1_);
+			Param1_.Add(p1.Param1_);
 		}
 		if (Param2_ == CommonFields.DefaultStrings)
 		{
 			Param2_ = CommonFields.TempStrings;
-			Param2_.Add(_1.Param2_);
+			Param2_.Add(p1.Param2_);
 			if (Param2_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -283,38 +283,38 @@ public sealed class ConfigDataActivitySceneAction : IMessage<ConfigDataActivityS
 		}
 		else
 		{
-			Param2_.Add(_1.Param2_);
+			Param2_.Add(p1.Param2_);
 		}
-		if (_1.TimeElapse != 0)
+		if (p1.TimeElapse != 0)
 		{
-			TimeElapse = _1.TimeElapse;
+			TimeElapse = p1.TimeElapse;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActionType_ = (ActivitySceneActionType)_1.ReadEnum();
+				ActionType_ = (ActivitySceneActionType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (Param1_ == CommonFields.DefaultInts)
 				{
 					Param1_ = CommonFields.TempInts;
-					Param1_.AddEntriesFrom(_1, _repeated_Param1_codec);
+					Param1_.AddEntriesFrom(p1, _repeated_Param1_codec);
 					if (Param1_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -326,14 +326,14 @@ public sealed class ConfigDataActivitySceneAction : IMessage<ConfigDataActivityS
 				}
 				else
 				{
-					Param1_.AddEntriesFrom(_1, _repeated_Param1_codec);
+					Param1_.AddEntriesFrom(p1, _repeated_Param1_codec);
 				}
 				break;
 			case 42u:
 				if (Param2_ == CommonFields.DefaultStrings)
 				{
 					Param2_ = CommonFields.TempStrings;
-					Param2_.AddEntriesFrom(_1, _repeated_Param2_codec);
+					Param2_.AddEntriesFrom(p1, _repeated_Param2_codec);
 					if (Param2_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -345,11 +345,11 @@ public sealed class ConfigDataActivitySceneAction : IMessage<ConfigDataActivityS
 				}
 				else
 				{
-					Param2_.AddEntriesFrom(_1, _repeated_Param2_codec);
+					Param2_.AddEntriesFrom(p1, _repeated_Param2_codec);
 				}
 				break;
 			case 48u:
-				TimeElapse = _1.ReadInt32();
+				TimeElapse = p1.ReadInt32();
 				break;
 			}
 		}

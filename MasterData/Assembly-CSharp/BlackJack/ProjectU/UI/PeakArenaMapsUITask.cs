@@ -39,27 +39,27 @@ public class PeakArenaMapsUITask : UITask
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
 	[ConsoleMethod("openPeakArenaMapsUITask", "打开流火地图查看界面", new string[] { })]
-	public static PeakArenaMapsUITask StartTask(UIIntent _1 = null)
+	public static PeakArenaMapsUITask StartTask(UIIntent p1 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(PeakArenaMapsUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable) as PeakArenaMapsUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(PeakArenaMapsUITask).Name);
+		return UIManager.Instance.StartUITask(p2) as PeakArenaMapsUITask;
 	}
 
-	public PeakArenaMapsUITask(string _1)
+	public PeakArenaMapsUITask(string p1)
 		: base(typeof(PeakArenaMapsUITask).Name)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -100,18 +100,18 @@ public class PeakArenaMapsUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_mapDatas);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -120,20 +120,20 @@ public class PeakArenaMapsUITask : UITask
 		});
 	}
 
-	private int MapSorter(PracticeMapUIData _1, PracticeMapUIData _1)
+	private int MapSorter(PracticeMapUIData p1, PracticeMapUIData p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return -1;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 1;
 		}
-		if (_1.sort != _1.sort)
+		if (p1.sort != p2.sort)
 		{
-			return _1.sort - _1.sort;
+			return p1.sort - p2.sort;
 		}
-		return _1.battleSceneId - _1.battleSceneId;
+		return p1.battleSceneId - p2.battleSceneId;
 	}
 }

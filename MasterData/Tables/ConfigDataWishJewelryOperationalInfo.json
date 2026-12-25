@@ -147,5 +147,27 @@
         "Count": 10
       }
     ]
+  },
+  {
+    "ID": 75,
+    "PoolIds": [
+      7501,
+      7502
+    ],
+    "ExtSelectTimeMax": 65,
+    "SingleExtConsumeItems": [
+      {
+        "ItemType": "ItemType_Currency",
+        "ItemId": 2,
+        "Count": 66
+      }
+    ],
+    "GiftItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 10
+      }
+    ]
   }
 ]

@@ -17,21 +17,21 @@ public class JianghuPracticeEventCondItemUICtrl : UIControllerBase
 	[AutoBind("./ConditionsText", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_conditionsText;
 
-	public void UpdateView(ConfigDataCliqueChallengeEventCompleteInfo _1, List<int> _1)
+	public void UpdateView(ConfigDataCliqueChallengeEventCompleteInfo p1, List<int> p2)
 	{
-		m_condCfg = _1;
-		ChangeStatus(_1);
-		m_conditionsText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
+		m_condCfg = p1;
+		ChangeStatus(p2);
+		m_conditionsText.text = ConfigDataUtils._0024Shb(p1.DescStrKey);
 	}
 
-	public void ChangeStatus(List<int> _1)
+	public void ChangeStatus(List<int> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			m_switchState.SetToUIStateExtra("Normal");
 			return;
 		}
-		bool flag = Singleton<JianghuPracticeDataModel>.Instance.CanCondComplete(m_condCfg.ID, _1, out var _);
+		bool flag = Singleton<JianghuPracticeDataModel>.Instance.CanCondComplete(m_condCfg.ID, p1, out var _);
 		m_switchState.SetToUIStateExtra(flag ? "Completed" : "Normal");
 	}
 }

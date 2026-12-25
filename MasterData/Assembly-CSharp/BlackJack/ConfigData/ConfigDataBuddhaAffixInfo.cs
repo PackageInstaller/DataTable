@@ -185,7 +185,7 @@ public sealed class ConfigDataBuddhaAffixInfo : IMessage<ConfigDataBuddhaAffixIn
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(BuddhaAffixInfoStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(BuddhaAffixInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBuddhaAffixInfo()
@@ -193,20 +193,20 @@ public sealed class ConfigDataBuddhaAffixInfo : IMessage<ConfigDataBuddhaAffixIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBuddhaAffixInfo(ConfigDataBuddhaAffixInfo _1)
+	public ConfigDataBuddhaAffixInfo(ConfigDataBuddhaAffixInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EffectTarget_ = _1.EffectTarget_;
-		DifficultyScore_ = _1.DifficultyScore_;
-		Type_ = _1.Type_;
-		ParamList_ = _1.ParamList_.Clone();
-		Price_ = _1.Price_;
-		UnlockScore_ = _1.UnlockScore_;
-		Icon_ = _1.Icon_;
-		Order_ = _1.Order_;
-		BuddhaAffixInfoStrKey_ = _1.BuddhaAffixInfoStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EffectTarget_ = p1.EffectTarget_;
+		DifficultyScore_ = p1.DifficultyScore_;
+		Type_ = p1.Type_;
+		ParamList_ = p1.ParamList_.Clone();
+		Price_ = p1.Price_;
+		UnlockScore_ = p1.UnlockScore_;
+		Icon_ = p1.Icon_;
+		Order_ = p1.Order_;
+		BuddhaAffixInfoStrKey_ = p1.BuddhaAffixInfoStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -216,63 +216,63 @@ public sealed class ConfigDataBuddhaAffixInfo : IMessage<ConfigDataBuddhaAffixIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBuddhaAffixInfo);
+		return Equals(p1 as ConfigDataBuddhaAffixInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBuddhaAffixInfo _1)
+	public bool Equals(ConfigDataBuddhaAffixInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (EffectTarget != _1.EffectTarget)
+		if (EffectTarget != p1.EffectTarget)
 		{
 			return false;
 		}
-		if (DifficultyScore != _1.DifficultyScore)
+		if (DifficultyScore != p1.DifficultyScore)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (!ParamList_.Equals(_1.ParamList_))
+		if (!ParamList_.Equals(p1.ParamList_))
 		{
 			return false;
 		}
-		if (Price != _1.Price)
+		if (Price != p1.Price)
 		{
 			return false;
 		}
-		if (UnlockScore != _1.UnlockScore)
+		if (UnlockScore != p1.UnlockScore)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (Order != _1.Order)
+		if (Order != p1.Order)
 		{
 			return false;
 		}
-		if (BuddhaAffixInfoStrKey != _1.BuddhaAffixInfoStrKey)
+		if (BuddhaAffixInfoStrKey != p1.BuddhaAffixInfoStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -330,57 +330,57 @@ public sealed class ConfigDataBuddhaAffixInfo : IMessage<ConfigDataBuddhaAffixIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (EffectTarget != BuddhaAffixEffectTarget.BuddhaAffixEffectTarget_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)EffectTarget);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)EffectTarget);
 		}
 		if (DifficultyScore != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DifficultyScore);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DifficultyScore);
 		}
 		if (Type != BuddhaAffixType.BuddhaAffixType_Unknow)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)Type);
 		}
-		ParamList_.WriteTo(_1, _repeated_ParamList_codec);
+		ParamList_.WriteTo(p1, _repeated_ParamList_codec);
 		if (Price != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Price);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Price);
 		}
 		if (UnlockScore != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(UnlockScore);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(UnlockScore);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(74);
+			p1.WriteString(Icon);
 		}
 		if (Order != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Order);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Order);
 		}
 		if (BuddhaAffixInfoStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(BuddhaAffixInfoStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(BuddhaAffixInfoStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -433,32 +433,32 @@ public sealed class ConfigDataBuddhaAffixInfo : IMessage<ConfigDataBuddhaAffixIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBuddhaAffixInfo _1)
+	public void MergeFrom(ConfigDataBuddhaAffixInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.EffectTarget != BuddhaAffixEffectTarget.BuddhaAffixEffectTarget_None)
+		if (p1.EffectTarget != BuddhaAffixEffectTarget.BuddhaAffixEffectTarget_None)
 		{
-			EffectTarget = _1.EffectTarget;
+			EffectTarget = p1.EffectTarget;
 		}
-		if (_1.DifficultyScore != 0)
+		if (p1.DifficultyScore != 0)
 		{
-			DifficultyScore = _1.DifficultyScore;
+			DifficultyScore = p1.DifficultyScore;
 		}
-		if (_1.Type != BuddhaAffixType.BuddhaAffixType_Unknow)
+		if (p1.Type != BuddhaAffixType.BuddhaAffixType_Unknow)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
 		if (ParamList_ == CommonFields.DefaultInts)
 		{
 			ParamList_ = CommonFields.TempInts;
-			ParamList_.Add(_1.ParamList_);
+			ParamList_.Add(p1.ParamList_);
 			if (ParamList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -470,60 +470,60 @@ public sealed class ConfigDataBuddhaAffixInfo : IMessage<ConfigDataBuddhaAffixIn
 		}
 		else
 		{
-			ParamList_.Add(_1.ParamList_);
+			ParamList_.Add(p1.ParamList_);
 		}
-		if (_1.Price != 0)
+		if (p1.Price != 0)
 		{
-			Price = _1.Price;
+			Price = p1.Price;
 		}
-		if (_1.UnlockScore != 0)
+		if (p1.UnlockScore != 0)
 		{
-			UnlockScore = _1.UnlockScore;
+			UnlockScore = p1.UnlockScore;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.Order != 0)
+		if (p1.Order != 0)
 		{
-			Order = _1.Order;
+			Order = p1.Order;
 		}
-		if (_1.BuddhaAffixInfoStrKey.Length != 0)
+		if (p1.BuddhaAffixInfoStrKey.Length != 0)
 		{
-			BuddhaAffixInfoStrKey = _1.BuddhaAffixInfoStrKey;
+			BuddhaAffixInfoStrKey = p1.BuddhaAffixInfoStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				EffectTarget_ = (BuddhaAffixEffectTarget)_1.ReadEnum();
+				EffectTarget_ = (BuddhaAffixEffectTarget)p1.ReadEnum();
 				break;
 			case 32u:
-				DifficultyScore = _1.ReadInt32();
+				DifficultyScore = p1.ReadInt32();
 				break;
 			case 40u:
-				Type_ = (BuddhaAffixType)_1.ReadEnum();
+				Type_ = (BuddhaAffixType)p1.ReadEnum();
 				break;
 			case 48u:
 			case 50u:
 				if (ParamList_ == CommonFields.DefaultInts)
 				{
 					ParamList_ = CommonFields.TempInts;
-					ParamList_.AddEntriesFrom(_1, _repeated_ParamList_codec);
+					ParamList_.AddEntriesFrom(p1, _repeated_ParamList_codec);
 					if (ParamList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -535,23 +535,23 @@ public sealed class ConfigDataBuddhaAffixInfo : IMessage<ConfigDataBuddhaAffixIn
 				}
 				else
 				{
-					ParamList_.AddEntriesFrom(_1, _repeated_ParamList_codec);
+					ParamList_.AddEntriesFrom(p1, _repeated_ParamList_codec);
 				}
 				break;
 			case 56u:
-				Price = _1.ReadInt32();
+				Price = p1.ReadInt32();
 				break;
 			case 64u:
-				UnlockScore = _1.ReadInt32();
+				UnlockScore = p1.ReadInt32();
 				break;
 			case 74u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 80u:
-				Order = _1.ReadInt32();
+				Order = p1.ReadInt32();
 				break;
 			case 90u:
-				BuddhaAffixInfoStrKey = string.Intern(_1.ReadString());
+				BuddhaAffixInfoStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

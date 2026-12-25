@@ -197,20 +197,20 @@ public sealed class ProTaiWuXiShuaiCricketInfo : IMessage<ProTaiWuXiShuaiCricket
 	}
 
 	[DebuggerNonUserCode]
-	public ProTaiWuXiShuaiCricketInfo(ProTaiWuXiShuaiCricketInfo _1)
+	public ProTaiWuXiShuaiCricketInfo(ProTaiWuXiShuaiCricketInfo p1)
 		: this()
 	{
-		CricketUid_ = _1.CricketUid_;
-		CricketType_ = _1.CricketType_;
-		ColorId_ = _1.ColorId_;
-		PartId_ = _1.PartId_;
-		SpecialId_ = _1.SpecialId_;
-		Grade_ = _1.Grade_;
-		Identified_ = _1.Identified_;
-		GotTime_ = _1.GotTime_;
-		FromCatchNodeId_ = _1.FromCatchNodeId_;
-		FromCatchPointId_ = _1.FromCatchPointId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CricketUid_ = p1.CricketUid_;
+		CricketType_ = p1.CricketType_;
+		ColorId_ = p1.ColorId_;
+		PartId_ = p1.PartId_;
+		SpecialId_ = p1.SpecialId_;
+		Grade_ = p1.Grade_;
+		Identified_ = p1.Identified_;
+		GotTime_ = p1.GotTime_;
+		FromCatchNodeId_ = p1.FromCatchNodeId_;
+		FromCatchPointId_ = p1.FromCatchPointId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -220,63 +220,63 @@ public sealed class ProTaiWuXiShuaiCricketInfo : IMessage<ProTaiWuXiShuaiCricket
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTaiWuXiShuaiCricketInfo);
+		return Equals(p1 as ProTaiWuXiShuaiCricketInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTaiWuXiShuaiCricketInfo _1)
+	public bool Equals(ProTaiWuXiShuaiCricketInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CricketUid != _1.CricketUid)
+		if (CricketUid != p1.CricketUid)
 		{
 			return false;
 		}
-		if (CricketType != _1.CricketType)
+		if (CricketType != p1.CricketType)
 		{
 			return false;
 		}
-		if (ColorId != _1.ColorId)
+		if (ColorId != p1.ColorId)
 		{
 			return false;
 		}
-		if (PartId != _1.PartId)
+		if (PartId != p1.PartId)
 		{
 			return false;
 		}
-		if (SpecialId != _1.SpecialId)
+		if (SpecialId != p1.SpecialId)
 		{
 			return false;
 		}
-		if (Grade != _1.Grade)
+		if (Grade != p1.Grade)
 		{
 			return false;
 		}
-		if (Identified != _1.Identified)
+		if (Identified != p1.Identified)
 		{
 			return false;
 		}
-		if (GotTime != _1.GotTime)
+		if (GotTime != p1.GotTime)
 		{
 			return false;
 		}
-		if (FromCatchNodeId != _1.FromCatchNodeId)
+		if (FromCatchNodeId != p1.FromCatchNodeId)
 		{
 			return false;
 		}
-		if (FromCatchPointId != _1.FromCatchPointId)
+		if (FromCatchPointId != p1.FromCatchPointId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -337,61 +337,61 @@ public sealed class ProTaiWuXiShuaiCricketInfo : IMessage<ProTaiWuXiShuaiCricket
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CricketUid != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt64(CricketUid);
+			p1.WriteRawTag(8);
+			p1.WriteInt64(CricketUid);
 		}
 		if (CricketType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CricketType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CricketType);
 		}
 		if (ColorId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ColorId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ColorId);
 		}
 		if (PartId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PartId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PartId);
 		}
 		if (SpecialId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SpecialId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SpecialId);
 		}
 		if (Grade != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Grade);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Grade);
 		}
 		if (Identified)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(Identified);
+			p1.WriteRawTag(56);
+			p1.WriteBool(Identified);
 		}
 		if (GotTime != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(GotTime);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(GotTime);
 		}
 		if (FromCatchNodeId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(FromCatchNodeId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(FromCatchNodeId);
 		}
 		if (FromCatchPointId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(FromCatchPointId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(FromCatchPointId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -447,94 +447,94 @@ public sealed class ProTaiWuXiShuaiCricketInfo : IMessage<ProTaiWuXiShuaiCricket
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTaiWuXiShuaiCricketInfo _1)
+	public void MergeFrom(ProTaiWuXiShuaiCricketInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CricketUid != 0L)
+			if (p1.CricketUid != 0L)
 			{
-				CricketUid = _1.CricketUid;
+				CricketUid = p1.CricketUid;
 			}
-			if (_1.CricketType != 0)
+			if (p1.CricketType != 0)
 			{
-				CricketType = _1.CricketType;
+				CricketType = p1.CricketType;
 			}
-			if (_1.ColorId != 0)
+			if (p1.ColorId != 0)
 			{
-				ColorId = _1.ColorId;
+				ColorId = p1.ColorId;
 			}
-			if (_1.PartId != 0)
+			if (p1.PartId != 0)
 			{
-				PartId = _1.PartId;
+				PartId = p1.PartId;
 			}
-			if (_1.SpecialId != 0)
+			if (p1.SpecialId != 0)
 			{
-				SpecialId = _1.SpecialId;
+				SpecialId = p1.SpecialId;
 			}
-			if (_1.Grade != 0)
+			if (p1.Grade != 0)
 			{
-				Grade = _1.Grade;
+				Grade = p1.Grade;
 			}
-			if (_1.Identified)
+			if (p1.Identified)
 			{
-				Identified = _1.Identified;
+				Identified = p1.Identified;
 			}
-			if (_1.GotTime != 0)
+			if (p1.GotTime != 0)
 			{
-				GotTime = _1.GotTime;
+				GotTime = p1.GotTime;
 			}
-			if (_1.FromCatchNodeId != 0)
+			if (p1.FromCatchNodeId != 0)
 			{
-				FromCatchNodeId = _1.FromCatchNodeId;
+				FromCatchNodeId = p1.FromCatchNodeId;
 			}
-			if (_1.FromCatchPointId != 0)
+			if (p1.FromCatchPointId != 0)
 			{
-				FromCatchPointId = _1.FromCatchPointId;
+				FromCatchPointId = p1.FromCatchPointId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CricketUid = _1.ReadInt64();
+				CricketUid = p1.ReadInt64();
 				break;
 			case 16u:
-				CricketType = _1.ReadInt32();
+				CricketType = p1.ReadInt32();
 				break;
 			case 24u:
-				ColorId = _1.ReadInt32();
+				ColorId = p1.ReadInt32();
 				break;
 			case 32u:
-				PartId = _1.ReadInt32();
+				PartId = p1.ReadInt32();
 				break;
 			case 40u:
-				SpecialId = _1.ReadInt32();
+				SpecialId = p1.ReadInt32();
 				break;
 			case 48u:
-				Grade = _1.ReadInt32();
+				Grade = p1.ReadInt32();
 				break;
 			case 56u:
-				Identified = _1.ReadBool();
+				Identified = p1.ReadBool();
 				break;
 			case 64u:
-				GotTime = _1.ReadInt32();
+				GotTime = p1.ReadInt32();
 				break;
 			case 72u:
-				FromCatchNodeId = _1.ReadInt32();
+				FromCatchNodeId = p1.ReadInt32();
 				break;
 			case 80u:
-				FromCatchPointId = _1.ReadInt32();
+				FromCatchPointId = p1.ReadInt32();
 				break;
 			}
 		}

@@ -17,10 +17,10 @@ public class HuanShouPropSignItemUIController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_text;
 
-	public void ShowProp(ActorSign _1, int _1)
+	public void ShowProp(ActorSign p1, int p2)
 	{
-		m_sign = _1;
-		m_val = _1;
+		m_sign = p1;
+		m_val = p2;
 		ShowInternal();
 	}
 

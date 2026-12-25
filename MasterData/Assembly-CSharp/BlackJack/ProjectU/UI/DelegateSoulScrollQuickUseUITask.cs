@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class DelegateSoulScrollQuickUseUITask(string _1) : UITask(_1)
+public class DelegateSoulScrollQuickUseUITask(string p1) : UITask(p1)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -45,11 +45,11 @@ public class DelegateSoulScrollQuickUseUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static DelegateSoulScrollQuickUseUITask StartUITask(UIIntent _1, int _1 = 0)
+	public static DelegateSoulScrollQuickUseUITask StartUITask(UIIntent p1, int p2 = 0)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(DelegateSoulScrollQuickUseUITask).Name);
-		uIIntentReturnable.SetParam("itemId", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is DelegateSoulScrollQuickUseUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(DelegateSoulScrollQuickUseUITask).Name);
+		uIIntentReturnable.SetParam("itemId", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is DelegateSoulScrollQuickUseUITask result))
 		{
 			Debug.LogError("start DelegateSoulScrollQuickUseUITask error! ");
 			return null;
@@ -57,16 +57,16 @@ public class DelegateSoulScrollQuickUseUITask(string _1) : UITask(_1)
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeParams(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeParams(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeParams(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeParams(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -96,13 +96,13 @@ public class DelegateSoulScrollQuickUseUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdateView(m_itemIds);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: true));
 		}
 	}
 
-	private void AnalyzeParams(UIIntentCustom _1)
+	private void AnalyzeParams(UIIntentCustom p1)
 	{
-		m_defaultItemId = _1?.GetStructParam<int>("itemId") ?? 0;
+		m_defaultItemId = p1?.GetStructParam<int>("itemId") ?? 0;
 	}
 
 	private void RefreshItemIds()
@@ -111,12 +111,12 @@ public class DelegateSoulScrollQuickUseUITask(string _1) : UITask(_1)
 		m_itemIds.AddRange(DelegateSoulScrollQuickUseUtility.GetQuickUseItemIds());
 	}
 
-	private void OnCloseButtonClicked(UIControllerBase _1)
+	private void OnCloseButtonClicked(UIControllerBase p1)
 	{
 		Close();
 	}
 
-	private void OnOneKeyButtonClicked(UIControllerBase _1)
+	private void OnOneKeyButtonClicked(UIControllerBase p1)
 	{
 		if (m_isUsing)
 		{
@@ -126,13 +126,13 @@ public class DelegateSoulScrollQuickUseUITask(string _1) : UITask(_1)
 		int num = 0;
 		foreach (int itemId in m_itemIds)
 		{
-			if (DelegateSoulScrollQuickUseUtility.CanQuickOpen(itemId, out var _, out var _3))
+			if (DelegateSoulScrollQuickUseUtility.CanQuickOpen(itemId, out var _, out var p3))
 			{
 				list.Add(itemId);
 			}
 			else if (num == 0)
 			{
-				num = _3;
+				num = p3;
 			}
 		}
 		if (list.Count == 0)
@@ -145,31 +145,31 @@ public class DelegateSoulScrollQuickUseUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnItemUseButtonClicked(int _1)
+	private void OnItemUseButtonClicked(int p1)
 	{
 		if (!m_isUsing)
 		{
-			if (!DelegateSoulScrollQuickUseUtility.CanQuickOpen(_1, out var _, out var _3))
+			if (!DelegateSoulScrollQuickUseUtility.CanQuickOpen(p1, out var _, out var p3))
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_3);
+				CommonUtility.ShowErrorCodeStringInfo(p3);
 				return;
 			}
 			List<int> list = new List<int>();
-			list.Add(_1);
+			list.Add(p1);
 			UseItemList(list, 0, new List<int>(), new List<int>());
 		}
 	}
 
-	private void UseItemList(List<int> _1, int _1, List<int> _1, List<int> _1)
+	private void UseItemList(List<int> p1, int p2, List<int> p3, List<int> p4)
 	{
-		if (_1 >= _1.Count)
+		if (p2 >= p1.Count)
 		{
 			m_isUsing = false;
 			StartUpdatePipeLine();
-			ShowOpenSuccessMessage(_1, _1);
+			ShowOpenSuccessMessage(p3, p4);
 			return;
 		}
-		int itemId = _1.get_Item(_1);
+		int itemId = p1.get_Item(p2);
 		if (!DelegateSoulScrollQuickUseUtility.TryGetMissionIdByItemId(itemId, out var missionId))
 		{
 			m_isUsing = false;
@@ -190,46 +190,46 @@ public class DelegateSoulScrollQuickUseUITask(string _1) : UITask(_1)
 			}
 			else
 			{
-				_1.Add(itemId);
-				_1.Add(missionId);
-				UseItemList(_1, _1 + 1, _1, _1);
+				p3.Add(itemId);
+				p4.Add(missionId);
+				UseItemList(p1, p2 + 1, p3, p4);
 			}
 		};
 		itemUseNetTask.Start();
 	}
 
-	private void ShowOpenSuccessMessage(List<int> _1, List<int> _1)
+	private void ShowOpenSuccessMessage(List<int> p1, List<int> p2)
 	{
-		if (_1.Count == 0 || _1.Count == 0)
+		if (p1.Count == 0 || p2.Count == 0)
 		{
 			return;
 		}
 		List<string> list = new List<string>();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			list.Add(DelegateSoulScrollQuickUseUtility.GetItemName(item));
 		}
-		string text = string.Format(StringTableId.StringTableId_QuickUseScrollUseTip.GetString(), string.Join("、", list.ToArray()));
-		int targetMissionId = _1.get_Item(0);
-		MessageBox.Show(text, () =>
+		string p3 = string.Format(StringTableId.StringTableId_QuickUseScrollUseTip.GetString(), string.Join("、", list.ToArray()));
+		int targetMissionId = p2.get_Item(0);
+		MessageBox.Show(p3, () =>
 		{
 			JumpToMission(targetMissionId);
 		}, null);
 	}
 
-	private void JumpToMission(int _1)
+	private void JumpToMission(int p1)
 	{
-		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1);
+		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1);
 		if (configDataDelegateMissionInfo != null)
 		{
-			DelegateDispatchUITask.StartTask((CurrentIntent is UIIntentReturnable uIIntentReturnable) ? uIIntentReturnable.PrevTaskIntent : null, configDataDelegateMissionInfo.District, _1);
+			DelegateDispatchUITask.StartTask((CurrentIntent is UIIntentReturnable uIIntentReturnable) ? uIIntentReturnable.PrevTaskIntent : null, configDataDelegateMissionInfo.District, p1);
 			Close();
 		}
 	}
 
 	private void Close()
 	{
-		PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 		});

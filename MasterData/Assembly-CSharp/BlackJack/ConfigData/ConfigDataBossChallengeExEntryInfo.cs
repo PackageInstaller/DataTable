@@ -341,7 +341,7 @@ public sealed class ConfigDataBossChallengeExEntryInfo : IMessage<ConfigDataBoss
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ChallengeUnlockDescStrKey
@@ -356,11 +356,11 @@ public sealed class ConfigDataBossChallengeExEntryInfo : IMessage<ConfigDataBoss
 		}
 	}
 
-	public string ChallengeUnlockDesc => ConfigDataUtils._0024MGb(ChallengeUnlockDescStrKey);
+	public string ChallengeUnlockDesc => ConfigDataUtils._0024Shb(ChallengeUnlockDescStrKey);
 
-	public int LevelId2Index(int _1)
+	public int LevelId2Index(int p1)
 	{
-		return LevelList.FindIndex((int num) => num == _1);
+		return LevelList.FindIndex((int num) => num == p1);
 	}
 
 	[DebuggerNonUserCode]
@@ -369,30 +369,30 @@ public sealed class ConfigDataBossChallengeExEntryInfo : IMessage<ConfigDataBoss
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBossChallengeExEntryInfo(ConfigDataBossChallengeExEntryInfo _1)
+	public ConfigDataBossChallengeExEntryInfo(ConfigDataBossChallengeExEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Desc_ = _1.Desc_;
-		StartTimeStr_ = _1.StartTimeStr_;
-		EndTimeStr_ = _1.EndTimeStr_;
-		RankCountTimeStr_ = _1.RankCountTimeStr_;
-		AwardAcceptEndTimeStr_ = _1.AwardAcceptEndTimeStr_;
-		EquipSeparatorType_ = _1.EquipSeparatorType_;
-		RewardCharResPath_ = _1.RewardCharResPath_;
-		NormalLevelList_ = _1.NormalLevelList_.Clone();
-		DailySweepTime_ = _1.DailySweepTime_;
-		ChallengeUnlockLevelID_ = _1.ChallengeUnlockLevelID_;
-		StoreID_ = _1.StoreID_;
-		LevelList_ = _1.LevelList_.Clone();
-		EntrySign_ = _1.EntrySign_;
-		ActorSignId_ = _1.ActorSignId_;
-		BgSignImageStr_ = _1.BgSignImageStr_;
-		ScenePath_ = _1.ScenePath_;
-		MissionList_ = _1.MissionList_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		ChallengeUnlockDescStrKey_ = _1.ChallengeUnlockDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Desc_ = p1.Desc_;
+		StartTimeStr_ = p1.StartTimeStr_;
+		EndTimeStr_ = p1.EndTimeStr_;
+		RankCountTimeStr_ = p1.RankCountTimeStr_;
+		AwardAcceptEndTimeStr_ = p1.AwardAcceptEndTimeStr_;
+		EquipSeparatorType_ = p1.EquipSeparatorType_;
+		RewardCharResPath_ = p1.RewardCharResPath_;
+		NormalLevelList_ = p1.NormalLevelList_.Clone();
+		DailySweepTime_ = p1.DailySweepTime_;
+		ChallengeUnlockLevelID_ = p1.ChallengeUnlockLevelID_;
+		StoreID_ = p1.StoreID_;
+		LevelList_ = p1.LevelList_.Clone();
+		EntrySign_ = p1.EntrySign_;
+		ActorSignId_ = p1.ActorSignId_;
+		BgSignImageStr_ = p1.BgSignImageStr_;
+		ScenePath_ = p1.ScenePath_;
+		MissionList_ = p1.MissionList_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		ChallengeUnlockDescStrKey_ = p1.ChallengeUnlockDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -402,103 +402,103 @@ public sealed class ConfigDataBossChallengeExEntryInfo : IMessage<ConfigDataBoss
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBossChallengeExEntryInfo);
+		return Equals(p1 as ConfigDataBossChallengeExEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBossChallengeExEntryInfo _1)
+	public bool Equals(ConfigDataBossChallengeExEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Desc != _1.Desc)
+		if (Desc != p1.Desc)
 		{
 			return false;
 		}
-		if (StartTimeStr != _1.StartTimeStr)
+		if (StartTimeStr != p1.StartTimeStr)
 		{
 			return false;
 		}
-		if (EndTimeStr != _1.EndTimeStr)
+		if (EndTimeStr != p1.EndTimeStr)
 		{
 			return false;
 		}
-		if (RankCountTimeStr != _1.RankCountTimeStr)
+		if (RankCountTimeStr != p1.RankCountTimeStr)
 		{
 			return false;
 		}
-		if (AwardAcceptEndTimeStr != _1.AwardAcceptEndTimeStr)
+		if (AwardAcceptEndTimeStr != p1.AwardAcceptEndTimeStr)
 		{
 			return false;
 		}
-		if (EquipSeparatorType != _1.EquipSeparatorType)
+		if (EquipSeparatorType != p1.EquipSeparatorType)
 		{
 			return false;
 		}
-		if (RewardCharResPath != _1.RewardCharResPath)
+		if (RewardCharResPath != p1.RewardCharResPath)
 		{
 			return false;
 		}
-		if (!NormalLevelList_.Equals(_1.NormalLevelList_))
+		if (!NormalLevelList_.Equals(p1.NormalLevelList_))
 		{
 			return false;
 		}
-		if (DailySweepTime != _1.DailySweepTime)
+		if (DailySweepTime != p1.DailySweepTime)
 		{
 			return false;
 		}
-		if (ChallengeUnlockLevelID != _1.ChallengeUnlockLevelID)
+		if (ChallengeUnlockLevelID != p1.ChallengeUnlockLevelID)
 		{
 			return false;
 		}
-		if (StoreID != _1.StoreID)
+		if (StoreID != p1.StoreID)
 		{
 			return false;
 		}
-		if (!LevelList_.Equals(_1.LevelList_))
+		if (!LevelList_.Equals(p1.LevelList_))
 		{
 			return false;
 		}
-		if (EntrySign != _1.EntrySign)
+		if (EntrySign != p1.EntrySign)
 		{
 			return false;
 		}
-		if (ActorSignId != _1.ActorSignId)
+		if (ActorSignId != p1.ActorSignId)
 		{
 			return false;
 		}
-		if (BgSignImageStr != _1.BgSignImageStr)
+		if (BgSignImageStr != p1.BgSignImageStr)
 		{
 			return false;
 		}
-		if (ScenePath != _1.ScenePath)
+		if (ScenePath != p1.ScenePath)
 		{
 			return false;
 		}
-		if (!MissionList_.Equals(_1.MissionList_))
+		if (!MissionList_.Equals(p1.MissionList_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (ChallengeUnlockDescStrKey != _1.ChallengeUnlockDescStrKey)
+		if (ChallengeUnlockDescStrKey != p1.ChallengeUnlockDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -590,99 +590,99 @@ public sealed class ConfigDataBossChallengeExEntryInfo : IMessage<ConfigDataBoss
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Desc.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Desc);
+			p1.WriteRawTag(26);
+			p1.WriteString(Desc);
 		}
 		if (StartTimeStr.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(StartTimeStr);
+			p1.WriteRawTag(34);
+			p1.WriteString(StartTimeStr);
 		}
 		if (EndTimeStr.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(EndTimeStr);
+			p1.WriteRawTag(42);
+			p1.WriteString(EndTimeStr);
 		}
 		if (RankCountTimeStr.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(RankCountTimeStr);
+			p1.WriteRawTag(50);
+			p1.WriteString(RankCountTimeStr);
 		}
 		if (AwardAcceptEndTimeStr.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(AwardAcceptEndTimeStr);
+			p1.WriteRawTag(58);
+			p1.WriteString(AwardAcceptEndTimeStr);
 		}
 		if (EquipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)EquipSeparatorType);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)EquipSeparatorType);
 		}
 		if (RewardCharResPath.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(RewardCharResPath);
+			p1.WriteRawTag(74);
+			p1.WriteString(RewardCharResPath);
 		}
-		NormalLevelList_.WriteTo(_1, _repeated_NormalLevelList_codec);
+		NormalLevelList_.WriteTo(p1, _repeated_NormalLevelList_codec);
 		if (DailySweepTime != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(DailySweepTime);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(DailySweepTime);
 		}
 		if (ChallengeUnlockLevelID != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(ChallengeUnlockLevelID);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(ChallengeUnlockLevelID);
 		}
 		if (StoreID != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(StoreID);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(StoreID);
 		}
-		LevelList_.WriteTo(_1, _repeated_LevelList_codec);
+		LevelList_.WriteTo(p1, _repeated_LevelList_codec);
 		if (EntrySign != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteEnum((int)EntrySign);
+			p1.WriteRawTag(120);
+			p1.WriteEnum((int)EntrySign);
 		}
 		if (ActorSignId != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteEnum((int)ActorSignId);
+			p1.WriteRawTag(128, 1);
+			p1.WriteEnum((int)ActorSignId);
 		}
 		if (BgSignImageStr.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(BgSignImageStr);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(BgSignImageStr);
 		}
 		if (ScenePath.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(ScenePath);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(ScenePath);
 		}
-		MissionList_.WriteTo(_1, _repeated_MissionList_codec);
+		MissionList_.WriteTo(p1, _repeated_MissionList_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(162, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(162, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (ChallengeUnlockDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(170, 1);
-			_1.WriteString(ChallengeUnlockDescStrKey);
+			p1.WriteRawTag(170, 1);
+			p1.WriteString(ChallengeUnlockDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -769,48 +769,48 @@ public sealed class ConfigDataBossChallengeExEntryInfo : IMessage<ConfigDataBoss
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBossChallengeExEntryInfo _1)
+	public void MergeFrom(ConfigDataBossChallengeExEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Desc.Length != 0)
+		if (p1.Desc.Length != 0)
 		{
-			Desc = _1.Desc;
+			Desc = p1.Desc;
 		}
-		if (_1.StartTimeStr.Length != 0)
+		if (p1.StartTimeStr.Length != 0)
 		{
-			StartTimeStr = _1.StartTimeStr;
+			StartTimeStr = p1.StartTimeStr;
 		}
-		if (_1.EndTimeStr.Length != 0)
+		if (p1.EndTimeStr.Length != 0)
 		{
-			EndTimeStr = _1.EndTimeStr;
+			EndTimeStr = p1.EndTimeStr;
 		}
-		if (_1.RankCountTimeStr.Length != 0)
+		if (p1.RankCountTimeStr.Length != 0)
 		{
-			RankCountTimeStr = _1.RankCountTimeStr;
+			RankCountTimeStr = p1.RankCountTimeStr;
 		}
-		if (_1.AwardAcceptEndTimeStr.Length != 0)
+		if (p1.AwardAcceptEndTimeStr.Length != 0)
 		{
-			AwardAcceptEndTimeStr = _1.AwardAcceptEndTimeStr;
+			AwardAcceptEndTimeStr = p1.AwardAcceptEndTimeStr;
 		}
-		if (_1.EquipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow)
+		if (p1.EquipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			EquipSeparatorType = _1.EquipSeparatorType;
+			EquipSeparatorType = p1.EquipSeparatorType;
 		}
-		if (_1.RewardCharResPath.Length != 0)
+		if (p1.RewardCharResPath.Length != 0)
 		{
-			RewardCharResPath = _1.RewardCharResPath;
+			RewardCharResPath = p1.RewardCharResPath;
 		}
 		if (NormalLevelList_ == CommonFields.DefaultInts)
 		{
 			NormalLevelList_ = CommonFields.TempInts;
-			NormalLevelList_.Add(_1.NormalLevelList_);
+			NormalLevelList_.Add(p1.NormalLevelList_);
 			if (NormalLevelList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -822,24 +822,24 @@ public sealed class ConfigDataBossChallengeExEntryInfo : IMessage<ConfigDataBoss
 		}
 		else
 		{
-			NormalLevelList_.Add(_1.NormalLevelList_);
+			NormalLevelList_.Add(p1.NormalLevelList_);
 		}
-		if (_1.DailySweepTime != 0)
+		if (p1.DailySweepTime != 0)
 		{
-			DailySweepTime = _1.DailySweepTime;
+			DailySweepTime = p1.DailySweepTime;
 		}
-		if (_1.ChallengeUnlockLevelID != 0)
+		if (p1.ChallengeUnlockLevelID != 0)
 		{
-			ChallengeUnlockLevelID = _1.ChallengeUnlockLevelID;
+			ChallengeUnlockLevelID = p1.ChallengeUnlockLevelID;
 		}
-		if (_1.StoreID != 0)
+		if (p1.StoreID != 0)
 		{
-			StoreID = _1.StoreID;
+			StoreID = p1.StoreID;
 		}
 		if (LevelList_ == CommonFields.DefaultInts)
 		{
 			LevelList_ = CommonFields.TempInts;
-			LevelList_.Add(_1.LevelList_);
+			LevelList_.Add(p1.LevelList_);
 			if (LevelList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -851,28 +851,28 @@ public sealed class ConfigDataBossChallengeExEntryInfo : IMessage<ConfigDataBoss
 		}
 		else
 		{
-			LevelList_.Add(_1.LevelList_);
+			LevelList_.Add(p1.LevelList_);
 		}
-		if (_1.EntrySign != ActorSign.ActorSign_Unknow)
+		if (p1.EntrySign != ActorSign.ActorSign_Unknow)
 		{
-			EntrySign = _1.EntrySign;
+			EntrySign = p1.EntrySign;
 		}
-		if (_1.ActorSignId != ActorSign.ActorSign_Unknow)
+		if (p1.ActorSignId != ActorSign.ActorSign_Unknow)
 		{
-			ActorSignId = _1.ActorSignId;
+			ActorSignId = p1.ActorSignId;
 		}
-		if (_1.BgSignImageStr.Length != 0)
+		if (p1.BgSignImageStr.Length != 0)
 		{
-			BgSignImageStr = _1.BgSignImageStr;
+			BgSignImageStr = p1.BgSignImageStr;
 		}
-		if (_1.ScenePath.Length != 0)
+		if (p1.ScenePath.Length != 0)
 		{
-			ScenePath = _1.ScenePath;
+			ScenePath = p1.ScenePath;
 		}
 		if (MissionList_ == CommonFields.DefaultInts)
 		{
 			MissionList_ = CommonFields.TempInts;
-			MissionList_.Add(_1.MissionList_);
+			MissionList_.Add(p1.MissionList_);
 			if (MissionList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -884,60 +884,60 @@ public sealed class ConfigDataBossChallengeExEntryInfo : IMessage<ConfigDataBoss
 		}
 		else
 		{
-			MissionList_.Add(_1.MissionList_);
+			MissionList_.Add(p1.MissionList_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.ChallengeUnlockDescStrKey.Length != 0)
+		if (p1.ChallengeUnlockDescStrKey.Length != 0)
 		{
-			ChallengeUnlockDescStrKey = _1.ChallengeUnlockDescStrKey;
+			ChallengeUnlockDescStrKey = p1.ChallengeUnlockDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Desc = string.Intern(_1.ReadString());
+				Desc = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				StartTimeStr = string.Intern(_1.ReadString());
+				StartTimeStr = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				EndTimeStr = string.Intern(_1.ReadString());
+				EndTimeStr = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				RankCountTimeStr = string.Intern(_1.ReadString());
+				RankCountTimeStr = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				AwardAcceptEndTimeStr = string.Intern(_1.ReadString());
+				AwardAcceptEndTimeStr = string.Intern(p1.ReadString());
 				break;
 			case 64u:
-				EquipSeparatorType_ = (EquipSeparatorType)_1.ReadEnum();
+				EquipSeparatorType_ = (EquipSeparatorType)p1.ReadEnum();
 				break;
 			case 74u:
-				RewardCharResPath = string.Intern(_1.ReadString());
+				RewardCharResPath = string.Intern(p1.ReadString());
 				break;
 			case 80u:
 			case 82u:
 				if (NormalLevelList_ == CommonFields.DefaultInts)
 				{
 					NormalLevelList_ = CommonFields.TempInts;
-					NormalLevelList_.AddEntriesFrom(_1, _repeated_NormalLevelList_codec);
+					NormalLevelList_.AddEntriesFrom(p1, _repeated_NormalLevelList_codec);
 					if (NormalLevelList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -949,24 +949,24 @@ public sealed class ConfigDataBossChallengeExEntryInfo : IMessage<ConfigDataBoss
 				}
 				else
 				{
-					NormalLevelList_.AddEntriesFrom(_1, _repeated_NormalLevelList_codec);
+					NormalLevelList_.AddEntriesFrom(p1, _repeated_NormalLevelList_codec);
 				}
 				break;
 			case 88u:
-				DailySweepTime = _1.ReadInt32();
+				DailySweepTime = p1.ReadInt32();
 				break;
 			case 96u:
-				ChallengeUnlockLevelID = _1.ReadInt32();
+				ChallengeUnlockLevelID = p1.ReadInt32();
 				break;
 			case 104u:
-				StoreID = _1.ReadInt32();
+				StoreID = p1.ReadInt32();
 				break;
 			case 112u:
 			case 114u:
 				if (LevelList_ == CommonFields.DefaultInts)
 				{
 					LevelList_ = CommonFields.TempInts;
-					LevelList_.AddEntriesFrom(_1, _repeated_LevelList_codec);
+					LevelList_.AddEntriesFrom(p1, _repeated_LevelList_codec);
 					if (LevelList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -978,27 +978,27 @@ public sealed class ConfigDataBossChallengeExEntryInfo : IMessage<ConfigDataBoss
 				}
 				else
 				{
-					LevelList_.AddEntriesFrom(_1, _repeated_LevelList_codec);
+					LevelList_.AddEntriesFrom(p1, _repeated_LevelList_codec);
 				}
 				break;
 			case 120u:
-				EntrySign_ = (ActorSign)_1.ReadEnum();
+				EntrySign_ = (ActorSign)p1.ReadEnum();
 				break;
 			case 128u:
-				ActorSignId_ = (ActorSign)_1.ReadEnum();
+				ActorSignId_ = (ActorSign)p1.ReadEnum();
 				break;
 			case 138u:
-				BgSignImageStr = string.Intern(_1.ReadString());
+				BgSignImageStr = string.Intern(p1.ReadString());
 				break;
 			case 146u:
-				ScenePath = string.Intern(_1.ReadString());
+				ScenePath = string.Intern(p1.ReadString());
 				break;
 			case 152u:
 			case 154u:
 				if (MissionList_ == CommonFields.DefaultInts)
 				{
 					MissionList_ = CommonFields.TempInts;
-					MissionList_.AddEntriesFrom(_1, _repeated_MissionList_codec);
+					MissionList_.AddEntriesFrom(p1, _repeated_MissionList_codec);
 					if (MissionList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1010,14 +1010,14 @@ public sealed class ConfigDataBossChallengeExEntryInfo : IMessage<ConfigDataBoss
 				}
 				else
 				{
-					MissionList_.AddEntriesFrom(_1, _repeated_MissionList_codec);
+					MissionList_.AddEntriesFrom(p1, _repeated_MissionList_codec);
 				}
 				break;
 			case 162u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 170u:
-				ChallengeUnlockDescStrKey = string.Intern(_1.ReadString());
+				ChallengeUnlockDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

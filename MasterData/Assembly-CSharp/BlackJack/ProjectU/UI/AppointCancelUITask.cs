@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class AppointCancelUITask(string _1) : UITask(typeof(AppointCancelUITask).Name)
+public class AppointCancelUITask(string p1) : UITask(typeof(AppointCancelUITask).Name)
 {
 	private AppointCancelUIController m_mainCtrl;
 
@@ -40,22 +40,22 @@ public class AppointCancelUITask(string _1) : UITask(typeof(AppointCancelUITask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static AppointCancelUITask StartUITask(UIIntent _1)
+	public static AppointCancelUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(AppointCancelUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable) as AppointCancelUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(AppointCancelUITask).Name);
+		return UIManager.Instance.StartUITask(p2) as AppointCancelUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -92,7 +92,7 @@ public class AppointCancelUITask(string _1) : UITask(typeof(AppointCancelUITask)
 		m_playerContext.EventOnAppointCompleteNtf += PlayerContextOnEventOnAppointCompleteNtf;
 	}
 
-	private void PlayerContextOnEventOnAppointCompleteNtf(AppointCompleteInfo _1)
+	private void PlayerContextOnEventOnAppointCompleteNtf(AppointCompleteInfo p1)
 	{
 		if (State == TaskState.Running)
 		{
@@ -116,41 +116,41 @@ public class AppointCancelUITask(string _1) : UITask(typeof(AppointCancelUITask)
 
 	protected override void UpdateDataCache()
 	{
-		m_appointInfo = GameStaticVar.gamePlayer._0024Atd();
+		m_appointInfo = GameStaticVar.gamePlayer._0024Cud();
 	}
 
 	protected override void UpdateView()
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdatePanel(m_appointInfo);
 		AppointUtils.RecordRound();
 		AppointUtils.UpdateRedPoint();
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnCancelClick(UIControllerBase _1)
+	private void OnCancelClick(UIControllerBase p1)
 	{
 		if (m_appointInfo.State == AppointState.Running)
 		{
-			int _2 = 0;
-			if (!GameStaticVar.gamePlayer._0024sgD(out _2))
+			int p2 = 0;
+			if (!GameStaticVar.gamePlayer._0024uhD(out p2))
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_2);
+				CommonUtility.ShowErrorCodeStringInfo(p2);
 			}
 			else
 			{
-				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AppointTip3), StartCancel, () =>
+				MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_AppointTip3), StartCancel, () =>
 				{
 				});
 			}
@@ -161,7 +161,7 @@ public class AppointCancelUITask(string _1) : UITask(typeof(AppointCancelUITask)
 		}
 	}
 
-	private void ReturnMain(int _1, int _1)
+	private void ReturnMain(int p1, int p2)
 	{
 		Action closeDelegate = () =>
 		{
@@ -174,10 +174,10 @@ public class AppointCancelUITask(string _1) : UITask(typeof(AppointCancelUITask)
 				});
 			});
 		};
-		Singleton<EventManager>.Instance._0024vNb(EventID.Appoint_StateChg);
+		Singleton<EventManager>.Instance._0024bOb(EventID.Appoint_StateChg);
 		AppointUtils.ResetRecordRound();
 		AppointUtils.UpdateRedPoint();
-		int num = m_mainCtrl.ShowAddProgress(_1, _1);
+		int num = m_mainCtrl.ShowAddProgress(p1, p2);
 		if (num >= 0)
 		{
 			LockUITask.ShowLockUI(LockUIType.GameLock);
@@ -195,12 +195,12 @@ public class AppointCancelUITask(string _1) : UITask(typeof(AppointCancelUITask)
 
 	private void Reset()
 	{
-		int preLv = GameStaticVar.gamePlayer._0024uiD();
-		int preExp = GameStaticVar.gamePlayer._0024viD();
+		int preLv = GameStaticVar.gamePlayer._0024wjD();
+		int preExp = GameStaticVar.gamePlayer._0024xjD();
 		AppointResetNetTask appointResetNetTask = new AppointResetNetTask();
-		appointResetNetTask.EventOnStop += (Task task) =>
+		appointResetNetTask.EventOnStop += (Task p1) =>
 		{
-			AppointResetNetTask appointResetNetTask2 = task as AppointResetNetTask;
+			AppointResetNetTask appointResetNetTask2 = p1 as AppointResetNetTask;
 			if (appointResetNetTask2.Result == 0)
 			{
 				ReturnMain(preLv, preExp);
@@ -216,12 +216,12 @@ public class AppointCancelUITask(string _1) : UITask(typeof(AppointCancelUITask)
 	private void StartCancel()
 	{
 		AppointCancelNetTask appointCancelNetTask = new AppointCancelNetTask();
-		appointCancelNetTask.EventOnStop += (Task task) =>
+		appointCancelNetTask.EventOnStop += (Task p1) =>
 		{
-			AppointCancelNetTask appointCancelNetTask2 = task as AppointCancelNetTask;
+			AppointCancelNetTask appointCancelNetTask2 = p1 as AppointCancelNetTask;
 			if (appointCancelNetTask2.Result == 0)
 			{
-				ReturnMain(GameStaticVar.gamePlayer._0024uiD(), GameStaticVar.gamePlayer._0024viD());
+				ReturnMain(GameStaticVar.gamePlayer._0024wjD(), GameStaticVar.gamePlayer._0024xjD());
 			}
 			else
 			{
@@ -231,8 +231,8 @@ public class AppointCancelUITask(string _1) : UITask(typeof(AppointCancelUITask)
 		appointCancelNetTask.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 }

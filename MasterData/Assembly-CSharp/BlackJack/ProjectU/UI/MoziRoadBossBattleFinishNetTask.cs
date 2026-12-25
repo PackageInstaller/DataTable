@@ -18,10 +18,10 @@ public class MoziRoadBossBattleFinishNetTask : BattleFinishedNetTask
 
 	public int FinalScore { get; private set; }
 
-	public MoziRoadBossBattleFinishNetTask(int _1, BattleRecord _1)
+	public MoziRoadBossBattleFinishNetTask(int p1, BattleRecord p2)
 	{
-		m_bossBattleId = _1;
-		m_record = _1;
+		m_bossBattleId = p1;
+		m_record = p2;
 		m_autoRetry = true;
 	}
 
@@ -42,13 +42,13 @@ public class MoziRoadBossBattleFinishNetTask : BattleFinishedNetTask
 		m_playerContext.EventOnMotseBossBattleFinish -= OnBossBattleFinishAck;
 	}
 
-	private void OnBossBattleFinishAck(int _1, int _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1, int _1)
+	private void OnBossBattleFinishAck(int p1, int p2, List<BagItem> p3, List<BagItem> p4, List<BagItem> p5, int p6)
 	{
-		Result = _1;
-		AchievementRewards = _1;
-		TreasureBoxRewards = _1;
-		CommonRewards = _1;
-		FinalScore = _1;
+		Result = p1;
+		AchievementRewards = p4;
+		TreasureBoxRewards = p5;
+		CommonRewards = p3;
+		FinalScore = p6;
 		OnTransactionComplete();
 	}
 }

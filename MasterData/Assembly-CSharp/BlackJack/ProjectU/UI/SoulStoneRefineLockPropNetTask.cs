@@ -9,10 +9,10 @@ public sealed class SoulStoneRefineLockPropNetTask : NetWorkTaskBase
 
 	public int m_lockPropId;
 
-	public SoulStoneRefineLockPropNetTask(long _1, int _1)
+	public SoulStoneRefineLockPropNetTask(long p1, int p2)
 	{
-		m_soulInstanceId = _1;
-		m_lockPropId = _1;
+		m_soulInstanceId = p1;
+		m_lockPropId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -20,9 +20,9 @@ public sealed class SoulStoneRefineLockPropNetTask : NetWorkTaskBase
 		base.RegisterNetworkEvent();
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			projectUPlayerContext.EventOnSoulRedefineLockPropertyIdAck += (int num) =>
+			projectUPlayerContext.EventOnSoulRedefineLockPropertyIdAck += (int p1) =>
 			{
-				OnSoulPropRedefineAck(num);
+				OnSoulPropRedefineAck(p1);
 			};
 		}
 	}
@@ -36,9 +36,9 @@ public sealed class SoulStoneRefineLockPropNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnSoulPropRedefineAck(int _1)
+	private void OnSoulPropRedefineAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

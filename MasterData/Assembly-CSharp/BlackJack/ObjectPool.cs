@@ -15,12 +15,12 @@ public class ObjectPool<T> where T : new()
 		return m_cache.Pop();
 	}
 
-	public static void Release(T _1)
+	public static void Release(T p1)
 	{
 		if (m_cache == null)
 		{
 			m_cache = new Stack<T>();
 		}
-		m_cache.Push(_1);
+		m_cache.Push(p1);
 	}
 }

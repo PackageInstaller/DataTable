@@ -53,7 +53,7 @@ public class SouShenCardGroupEditRightItemUIController : ScrollItemBaseUIControl
 		{
 			m_cardCommonCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardGroupEditItemCommonUIController>(m_cardRoot.gameObject);
 			m_cardCommonCtrl.EventOnDetailButtonClick = OnDetailButtonClick;
-			m_cardCommonCtrl.EnableRootButton(_1: false);
+			m_cardCommonCtrl.EnableRootButton(p1: false);
 		}
 		if (null != m_selectBtn)
 		{
@@ -61,70 +61,70 @@ public class SouShenCardGroupEditRightItemUIController : ScrollItemBaseUIControl
 		}
 	}
 
-	public void UpdateView(int _1, ENSouShenCardGroupCardType _1, int _1)
+	public void UpdateView(int p1, ENSouShenCardGroupCardType p2, int p3)
 	{
-		bool flag = SouShenCardGroupEditUtil.IsCardInGroup(_1, _1, _1);
-		GroupId = (flag ? _1 : 0);
-		CardId = _1;
-		CardType = _1;
+		bool flag = SouShenCardGroupEditUtil.IsCardInGroup(p1, p3, p2);
+		GroupId = (flag ? p3 : 0);
+		CardId = p1;
+		CardType = p2;
 		if (null != m_cardCommonCtrl)
 		{
-			m_cardCommonCtrl.UpdateView(_1, GroupId, _1);
+			m_cardCommonCtrl.UpdateView(p1, GroupId, p2);
 		}
-		switch (_1)
+		switch (p2)
 		{
 		case ENSouShenCardGroupCardType.Character:
 			if (null == m_cardCharCtrl)
 			{
 				m_cardCharCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardGroupEditCharItemUIController>(m_cardRoot.gameObject);
 			}
-			m_cardCharCtrl.UpdateView(_1, GroupId, _1);
+			m_cardCharCtrl.UpdateView(p1, GroupId, p2);
 			break;
 		case ENSouShenCardGroupCardType.Monster:
 			if (null == m_cardMonsterCtrl)
 			{
 				m_cardMonsterCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardGroupEditMonsterItemUIController>(m_cardRoot.gameObject);
 			}
-			m_cardMonsterCtrl.UpdateView(_1, GroupId, _1);
+			m_cardMonsterCtrl.UpdateView(p1, GroupId, p2);
 			break;
 		case ENSouShenCardGroupCardType.Spell:
 			if (null == m_cardSpellCtrl)
 			{
 				m_cardSpellCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardGroupEditSpellItemUIController>(m_cardRoot.gameObject);
 			}
-			m_cardSpellCtrl.UpdateView(_1, GroupId, _1);
+			m_cardSpellCtrl.UpdateView(p1, GroupId, p2);
 			break;
 		}
-		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
-		int cardNum = SouShenCardGroupEditUtil.GetCardNum(_1, _1);
-		int cardNumInGroup = SouShenCardGroupEditUtil.GetCardNumInGroup(_1, GroupId, _1);
-		string text;
+		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1);
+		int cardNum = SouShenCardGroupEditUtil.GetCardNum(p1, p2);
+		int cardNumInGroup = SouShenCardGroupEditUtil.GetCardNumInGroup(p1, GroupId, p2);
+		string p4;
 		if (cardNumInGroup > 1)
 		{
-			text = "Select22";
+			p4 = "Select22";
 		}
 		else if (cardNumInGroup <= 0)
 		{
-			text = ((cardNum > 1) ? "Tip2" : "Hide");
+			p4 = ((cardNum > 1) ? "Tip2" : "Hide");
 		}
 		else
 		{
-			text = ((cardNum > 1) ? "Select21" : "Select11");
+			p4 = ((cardNum > 1) ? "Select21" : "Select11");
 		}
-		m_selectGroup.SetToUIStateExtra(text);
+		m_selectGroup.SetToUIStateExtra(p4);
 		m_cardNameTxt.text = ((configDataSouShenCardInfo != null) ? configDataSouShenCardInfo.Name : "weizhi");
-		m_newTag.SetActiveSafely(cardNum > 0 && SouShenCardGroupEditUtil.HaveRedPoint(_1, CardId));
+		m_newTag.SetActiveSafely(cardNum > 0 && SouShenCardGroupEditUtil.HaveRedPoint(p2, CardId));
 		if (cardNum > 0)
 		{
-			SouShenCardGroupEditUtil.RemoveRedPoint(_1, CardId);
+			SouShenCardGroupEditUtil.RemoveRedPoint(p2, CardId);
 		}
 	}
 
-	private void OnDetailButtonClick(int _1, int _1)
+	private void OnDetailButtonClick(int p1, int p2)
 	{
 		if (EventOnDetailButtonClick != null)
 		{
-			EventOnDetailButtonClick(_1, _1);
+			EventOnDetailButtonClick(p1, p2);
 		}
 	}
 

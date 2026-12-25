@@ -8,13 +8,13 @@ public class FengShenStartBattleNetWork : NetWorkTaskBase
 	private Action<FengShenStartBattleNetWork> m_actionOnEnd;
 
 	public FengShenStartBattleNetWork()
-		: base(10f, true, false)
+		: base(10f, p2: true, p3: false)
 	{
 	}
 
-	public void Send(Action<FengShenStartBattleNetWork> _1)
+	public void Send(Action<FengShenStartBattleNetWork> p1)
 	{
-		m_actionOnEnd = _1;
+		m_actionOnEnd = p1;
 		Start();
 	}
 
@@ -46,9 +46,9 @@ public class FengShenStartBattleNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnFengShenStartBattleAck(int _1)
+	private void OnFengShenStartBattleAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 		if (m_actionOnEnd != null)
 		{

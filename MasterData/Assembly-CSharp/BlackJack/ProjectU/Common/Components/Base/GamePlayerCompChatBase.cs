@@ -5,7 +5,7 @@ using BlackJack.ProjectU.Common.OperatorLog;
 
 namespace BlackJack.ProjectU.Common.Components.Base;
 
-public abstract class GamePlayerCompChatBase(IGamePlayerCompOwner _1) : GamePlayerCompBase(_1), IGamePlayerCompChatBase, IGamePlayerComp, IGamePlayerChatBase
+public abstract class GamePlayerCompChatBase(IGamePlayerCompOwner p1) : GamePlayerCompBase(p1), IGamePlayerCompChatBase, IGamePlayerComp, IGamePlayerChatBase
 {
 	protected DateTime m_reportTime = DateTime.MinValue;
 
@@ -27,23 +27,23 @@ public abstract class GamePlayerCompChatBase(IGamePlayerCompOwner _1) : GamePlay
 
 	protected DateTime m_lastChatTimeInTeamChannel = DateTime.MinValue;
 
-	private IOperateLog _0024Gjb;
+	private IOperateLog _0024eJb;
 
 	public override bool Init()
 	{
 		base.Init();
-		m_dcBase = _0024fQB()._0024YPd();
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		_0024Gjb = _0024fQB()._0024zpD().GetOperateLog();
-		m_compGuildBase = _0024fQB()._0024ypD<IGamePlayerCompGuildBase>("Guild");
-		m_compTeamBase = _0024fQB()._0024ypD<IGamePlayerCompTeamBase>("Team");
-		m_compChatBase = _0024fQB()._0024ypD<IGamePlayerCompChatBase>("Chat");
+		m_dcBase = _0024NrB()._0024Ard();
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		_0024eJb = _0024NrB()._0024bQD().GetOperateLog();
+		m_compGuildBase = _0024NrB()._0024aQD<IGamePlayerCompGuildBase>("Guild");
+		m_compTeamBase = _0024NrB()._0024aQD<IGamePlayerCompTeamBase>("Team");
+		m_compChatBase = _0024NrB()._0024aQD<IGamePlayerCompChatBase>("Chat");
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
@@ -55,71 +55,71 @@ public abstract class GamePlayerCompChatBase(IGamePlayerCompOwner _1) : GamePlay
 		return "Chat";
 	}
 
-	public override void _0024DUd(uint _1)
+	public override void _0024FVd(uint p1)
 	{
-		base._0024DUd(_1);
-		if (_0024YND() != DateTime.MinValue && m_compBasicCtxBase._0024NTd() >= _0024YND())
+		base._0024FVd(p1);
+		if (_0024ApD() != DateTime.MinValue && m_compBasicCtxBase._0024PUd() >= _0024ApD())
 		{
-			_0024boD();
+			_0024dpD();
 		}
 	}
 
-	public bool _0024XND(ChatChannelType _1, out int _1)
+	public bool _0024ZOD(ChatChannelType p1, out int p2)
 	{
-		_1 = 0;
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		if (_0024ZND())
+		p2 = 0;
+		DateTime dateTime = m_compBasicCtxBase._0024PUd();
+		if (_0024BpD())
 		{
-			_1 = 3900;
+			p2 = 3900;
 			return false;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case ChatChannelType.World:
 		{
 			int configDataConfigableConstInt3 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_WorldAllowChatPlayerLevel);
-			if (m_compBasicCtxBase._0024uiD() < configDataConfigableConstInt3)
+			if (m_compBasicCtxBase._0024wjD() < configDataConfigableConstInt3)
 			{
-				_1 = 3909;
+				p2 = 3909;
 				return false;
 			}
 			int configDataConfigableConstInt4 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_WorldChatIntervalTimeLevelRange1Max);
 			int configDataConfigableConstInt5 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_WorldChatIntervalTimeLevelRange2Max);
-			if (m_compBasicCtxBase._0024uiD() <= configDataConfigableConstInt4)
+			if (m_compBasicCtxBase._0024wjD() <= configDataConfigableConstInt4)
 			{
 				int configDataConfigableConstInt6 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_WorldChatIntervalTimeLevelRange1);
 				if (m_lastChatTimeInWorldChannel.AddMilliseconds(configDataConfigableConstInt6) >= dateTime)
 				{
-					_1 = 3901;
+					p2 = 3901;
 					return false;
 				}
 				break;
 			}
-			if (m_compBasicCtxBase._0024uiD() <= configDataConfigableConstInt5)
+			if (m_compBasicCtxBase._0024wjD() <= configDataConfigableConstInt5)
 			{
 				int configDataConfigableConstInt7 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_WorldChatIntervalTimeLevelRange2);
 				if (m_lastChatTimeInWorldChannel.AddMilliseconds(configDataConfigableConstInt7) >= dateTime)
 				{
-					_1 = 3901;
+					p2 = 3901;
 					return false;
 				}
 				break;
 			}
-			_1 = 3901;
+			p2 = 3901;
 			return false;
 		}
 		case ChatChannelType.Wisper:
 		{
 			int configDataConfigableConstInt8 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_WisperAllowChatPlayerLevel);
-			if (m_compBasicCtxBase._0024uiD() < configDataConfigableConstInt8)
+			if (m_compBasicCtxBase._0024wjD() < configDataConfigableConstInt8)
 			{
-				_1 = 3920;
+				p2 = 3920;
 				return false;
 			}
 			int configDataConfigableConstInt9 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_WisperChatIntervalTime);
 			if (m_lastChatTimeInWisperChannel.AddMilliseconds(configDataConfigableConstInt9) >= dateTime)
 			{
-				_1 = 3901;
+				p2 = 3901;
 				return false;
 			}
 			break;
@@ -129,12 +129,12 @@ public abstract class GamePlayerCompChatBase(IGamePlayerCompOwner _1) : GamePlay
 			int configDataConfigableConstInt2 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildChatIntervalTime);
 			if (m_lastChatTimeInGuildChannel.AddMilliseconds(configDataConfigableConstInt2) >= dateTime)
 			{
-				_1 = 3901;
+				p2 = 3901;
 				return false;
 			}
-			if (!m_compGuildBase._0024qyD())
+			if (!m_compGuildBase._0024szD())
 			{
-				_1 = 6105;
+				p2 = 6105;
 				return false;
 			}
 			break;
@@ -144,12 +144,12 @@ public abstract class GamePlayerCompChatBase(IGamePlayerCompOwner _1) : GamePlay
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TeamChatIntervalTime);
 			if (m_lastChatTimeInTeamChannel.AddMilliseconds(configDataConfigableConstInt) >= dateTime)
 			{
-				_1 = 3901;
+				p2 = 3901;
 				return false;
 			}
-			if (!m_compTeamBase._0024nyD())
+			if (!m_compTeamBase._0024pzD())
 			{
-				_1 = 6018;
+				p2 = 6018;
 				return false;
 			}
 			break;
@@ -158,15 +158,15 @@ public abstract class GamePlayerCompChatBase(IGamePlayerCompOwner _1) : GamePlay
 		return true;
 	}
 
-	public void _0024yND(ChatChannelType _1, string _1 = null, string _1 = null)
+	public void _0024apD(ChatChannelType p1, string p2 = null, string p3 = null)
 	{
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		bool flag = !m_compChatBase._0024aoD();
-		switch (_1)
+		DateTime dateTime = m_compBasicCtxBase._0024PUd();
+		bool flag = !m_compChatBase._0024cpD();
+		switch (p1)
 		{
 		case ChatChannelType.Wisper:
 			m_lastChatTimeInWisperChannel = dateTime;
-			_0024doD(_1);
+			_0024fpD(p3);
 			break;
 		case ChatChannelType.World:
 			m_lastChatTimeInWorldChannel = dateTime;
@@ -183,80 +183,80 @@ public abstract class GamePlayerCompChatBase(IGamePlayerCompOwner _1) : GamePlay
 		}
 		if (flag)
 		{
-			_0024Gjb.OutputChatOperateLog(_1, _1, _1);
+			_0024eJb.OutputChatOperateLog(p1, p2, p3);
 		}
 	}
 
-	public DateTime _0024YND()
+	public DateTime _0024ApD()
 	{
-		return m_dcBase._0024rve();
+		return m_dcBase._0024gWe();
 	}
 
-	public string _0024zND()
+	public string _0024bpD()
 	{
-		return m_dcBase._0024Rve();
+		return m_dcBase._0024GWe();
 	}
 
-	public bool _0024ZND()
+	public bool _0024BpD()
 	{
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		if (m_dcBase._0024sve() == 1)
+		DateTime dateTime = m_compBasicCtxBase._0024PUd();
+		if (m_dcBase._0024hWe() == 1)
 		{
-			return m_dcBase._0024rve() >= dateTime;
-		}
-		return false;
-	}
-
-	public bool _0024aoD()
-	{
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		if (m_dcBase._0024sve() == 2)
-		{
-			return m_dcBase._0024rve() >= dateTime;
+			return m_dcBase._0024gWe() >= dateTime;
 		}
 		return false;
 	}
 
-	public void _0024AoD(int _1, DateTime _1, string _1 = "")
+	public bool _0024cpD()
 	{
-		m_dcBase._0024qve(_1, _1, _1);
-	}
-
-	public void _0024boD()
-	{
-		m_dcBase._0024Qve();
-	}
-
-	public string _0024BoD()
-	{
-		if (m_dcBase._0024Tve().Count > 0)
+		DateTime dateTime = m_compBasicCtxBase._0024PUd();
+		if (m_dcBase._0024hWe() == 2)
 		{
-			return m_dcBase._0024Tve().get_Item(0);
+			return m_dcBase._0024gWe() >= dateTime;
+		}
+		return false;
+	}
+
+	public void _0024CpD(int p1, DateTime p2, string p3 = "")
+	{
+		m_dcBase._0024fWe(p1, p2, p3);
+	}
+
+	public void _0024dpD()
+	{
+		m_dcBase._0024FWe();
+	}
+
+	public string _0024DpD()
+	{
+		if (m_dcBase._0024IWe().Count > 0)
+		{
+			return m_dcBase._0024IWe().get_Item(0);
 		}
 		return string.Empty;
 	}
 
-	public void _0024coD(string _1, int _1, string _1)
+	public void _0024epD(string p1, int p2, string p3)
 	{
-		ChatReportEntry chatReportEntry = new ChatReportEntry
+		ChatReportEntry p4 = new ChatReportEntry
 		{
-			UserId = _1,
-			ReportItem = _1,
-			ReportReason = _1,
-			ReportTime = m_compBasicCtxBase._0024NTd()
+			UserId = p1,
+			ReportItem = p2,
+			ReportReason = p3,
+			ReportTime = m_compBasicCtxBase._0024PUd()
 		};
-		m_dcBase._0024Sve(chatReportEntry);
-		m_reportTime = m_compBasicCtxBase._0024NTd();
-		_0024Gjb.OutputReportOperateLog(ReportRoom.Chat, _1, _1, _1);
+		m_dcBase._0024HWe(p4);
+		m_reportTime = m_compBasicCtxBase._0024PUd();
+		_0024eJb.OutputReportOperateLog(ReportRoom.Chat, p1, p2, p3);
 	}
 
-	public List<string> _0024CoD()
+	public List<string> _0024EpD()
 	{
-		return m_dcBase._0024Tve();
+		return m_dcBase._0024IWe();
 	}
 
-	public void _0024doD(string _1)
+	public void _0024fpD(string p1)
 	{
-		m_dcBase._0024uve(_1);
+		m_dcBase._0024jWe(p1);
 	}
 }

@@ -197,11 +197,11 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		SetButtonClickListener("m_myTeamTab", OnMyTeamTabClick);
 		SetButtonClickListener("m_reinforceTeamTab", OnReinforceTabBtnClick);
 		m_teamItemPool.Init(OnTeamItemCreate);
-		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(ConstDefine.m_characterItemResPath);
-		m_heroPrefabObj = GameObjectInstanteUtil.Instantiate(gameObject, m_heroScrollView.viewport);
-		m_heroPrefabObj.SetActiveSafely(_1: false);
+		GameObject p = ResourceManager.Instance.LoadAssetSync<GameObject>(ConstDefine.m_characterItemResPath);
+		m_heroPrefabObj = GameObjectInstanteUtil.Instantiate(p, m_heroScrollView.viewport);
+		m_heroPrefabObj.SetActiveSafely(p2: false);
 		PoolInfo poolInfoByName = m_heroItemPool.GetPoolInfoByName(m_heroScrollView.prefabPoolName);
-		poolInfoByName.prefab.SetActiveSafely(_1: false);
+		poolInfoByName.prefab.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<PVPLobbyBuildTeamHeroUIController>(poolInfoByName.prefab);
 		m_heroItemPool.EventOnPoolObjectCreated += OnHeroItemCreated;
 		m_heroItemPool.CreatePools();
@@ -220,9 +220,9 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		};
 	}
 
-	protected void OnHeroItemCreated(string _1, GameObject _1)
+	protected void OnHeroItemCreated(string p1, GameObject p2)
 	{
-		PVPLobbyBuildTeamHeroUIController component = _1.gameObject.GetComponent<PVPLobbyBuildTeamHeroUIController>();
+		PVPLobbyBuildTeamHeroUIController component = p2.gameObject.GetComponent<PVPLobbyBuildTeamHeroUIController>();
 		component.Init(m_heroPrefabObj);
 		component.EventOnHeroClick = OnHeroItemClick;
 		component.EventOnHeroCheckClick = OnHeroCheckClick;
@@ -231,9 +231,9 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		m_heroItemList.Add(component);
 	}
 
-	protected void OnHeroItemFill(UIControllerBase _1)
+	protected void OnHeroItemFill(UIControllerBase p1)
 	{
-		PVPLobbyBuildTeamHeroUIController pVPLobbyBuildTeamHeroUIController = _1 as PVPLobbyBuildTeamHeroUIController;
+		PVPLobbyBuildTeamHeroUIController pVPLobbyBuildTeamHeroUIController = p1 as PVPLobbyBuildTeamHeroUIController;
 		if (!(pVPLobbyBuildTeamHeroUIController == null))
 		{
 			List<PeakArenaBuildTeamUIController.PoolHeroUIData> list = (IsReinforceTab(m_currTeamTab) ? m_reinforceFilterList : m_myHeroFilterList);
@@ -256,67 +256,67 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		m_myHeroList.Clear();
 		m_myTeamList.Clear();
 		m_myHeroFilterList.Clear();
-		m_tempChooseTeamHeroes4NormalTeam.ForEach((List<int> list) =>
+		m_tempChooseTeamHeroes4NormalTeam.ForEach((List<int> p1) =>
 		{
-			list.Clear();
+			p1.Clear();
 		});
-		m_tempChooseTeamHeroes4PlusTeam.ForEach((List<int> list) =>
+		m_tempChooseTeamHeroes4PlusTeam.ForEach((List<int> p1) =>
 		{
-			list.Clear();
+			p1.Clear();
 		});
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(UIIntentCustom _1, bool _1 = false, bool _1 = false, bool _1 = false, bool _1 = true)
+	public void RefreshView(UIIntentCustom p1, bool p2 = false, bool p3 = false, bool p4 = false, bool p5 = true)
 	{
-		m_useSaveData = _1;
-		if (_1)
+		m_useSaveData = p4;
+		if (p3)
 		{
 			foreach (KeyValuePair<int, CharFiltrateInfo> item in m_heroFiltrateDic)
 			{
 				item.Value.ClearValue();
 			}
 		}
-		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024MCe();
+		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024vDe();
 		if (!m_useSaveData && gSPVPLobbyInfo != null)
 		{
 			if (m_tempChooseTeamHeroes4NormalTeam[0].IsNullOrEmpty())
 			{
 				int iD = PVPLobbyBuildTeamUtils.GetTeamCnf(PVPLobbyBuildTeamUtils.BanPickModeCnf().BattleTeamId).ID;
-				List<int> collection = gSPVPLobbyInfo._0024Pkb(iD);
+				List<int> collection = gSPVPLobbyInfo._0024VKb(iD);
 				m_tempChooseTeamHeroes4NormalTeam[0].AddRange(collection);
 			}
 			if (m_tempChooseTeamHeroes4NormalTeam[1].IsNullOrEmpty())
 			{
 				int iD2 = PVPLobbyBuildTeamUtils.GetTeamCnf(PVPLobbyBuildTeamUtils.BanPickModeCnf().BattleTeamId).ID;
-				foreach (int item2 in gSPVPLobbyInfo._0024qkb(iD2))
+				foreach (int item2 in gSPVPLobbyInfo._0024wKb(iD2))
 				{
-					m_tempChooseTeamHeroes4NormalTeam[1].Add(ReinforceHelper._0024Lvb(item2));
+					m_tempChooseTeamHeroes4NormalTeam[1].Add(ReinforceHelper._0024tVb(item2));
 				}
 			}
 			if (m_tempChooseTeamHeroes4PlusTeam[0].IsNullOrEmpty())
 			{
 				int iD3 = PVPLobbyBuildTeamUtils.GetTeamCnf(PVPLobbyBuildTeamUtils.PlusModeCnf().BattleTeamId).ID;
-				List<int> collection2 = gSPVPLobbyInfo._0024Pkb(iD3);
+				List<int> collection2 = gSPVPLobbyInfo._0024VKb(iD3);
 				m_tempChooseTeamHeroes4PlusTeam[0].AddRange(collection2);
 			}
 			if (m_tempChooseTeamHeroes4PlusTeam[1].IsNullOrEmpty())
 			{
 				int iD4 = PVPLobbyBuildTeamUtils.GetTeamCnf(PVPLobbyBuildTeamUtils.PlusModeCnf().BattleTeamId).ID;
-				foreach (int item3 in gSPVPLobbyInfo._0024qkb(iD4))
+				foreach (int item3 in gSPVPLobbyInfo._0024wKb(iD4))
 				{
-					m_tempChooseTeamHeroes4PlusTeam[1].Add(ReinforceHelper._0024Lvb(item3));
+					m_tempChooseTeamHeroes4PlusTeam[1].Add(ReinforceHelper._0024tVb(item3));
 				}
 			}
 		}
-		if (!_1)
+		if (!p2)
 		{
-			ParseIntent(_1);
+			ParseIntent(p1);
 		}
 		if (m_currTeamType == PeakArenaBuildTeamUIController.TeamType.Normal)
 		{
@@ -328,31 +328,31 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		}
 		RefreshSaveBtn();
 		RefreshTeamTab();
-		RefreshTeamListView(_1);
+		RefreshTeamListView(p5);
 		RefreshHeroTab();
-		RefreshHeroListView(_1);
+		RefreshHeroListView(p5);
 		TryShowGodDemonLinkAffect();
 	}
 
 	private void UpdateListView()
 	{
-		RefreshTeamListView(_1: false);
-		RefreshHeroListView(_1: false);
+		RefreshTeamListView(p1: false);
+		RefreshHeroListView(p1: false);
 		RefreshSaveBtn();
 	}
 
 	public void RefreshSort()
 	{
 		SortHeroPool();
-		RefreshTeamListView(_1: false);
-		RefreshHeroListView(_1: false);
+		RefreshTeamListView(p1: false);
+		RefreshHeroListView(p1: false);
 	}
 
-	public void RefreshConflictState(HashSet<int> _1)
+	public void RefreshConflictState(HashSet<int> p1)
 	{
 		foreach (PVPLobbyBuildTeamHeroUIController heroItem in m_heroItemList)
 		{
-			if (_1.Contains(heroItem.CharId) && heroItem.m_actorCtrl != null && heroItem.m_actorCtrl.gameObject.activeSelf)
+			if (p1.Contains(heroItem.CharId) && heroItem.m_actorCtrl != null && heroItem.m_actorCtrl.gameObject.activeSelf)
 			{
 				heroItem.m_actorCtrl.ShowConflictState();
 			}
@@ -377,55 +377,55 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		}
 	}
 
-	private void OnTeamItemCreate(GameObjectPool.PoolObjHolder _1)
+	private void OnTeamItemCreate(GameObjectPool.PoolObjHolder p1)
 	{
-		PVPLobbyBuildTeamItemUIController pVPLobbyBuildTeamItemUIController = GameObjectUtility.AddControllerToGameObject<PVPLobbyBuildTeamItemUIController>(_1.obj);
+		PVPLobbyBuildTeamItemUIController pVPLobbyBuildTeamItemUIController = GameObjectUtility.AddControllerToGameObject<PVPLobbyBuildTeamItemUIController>(p1.obj);
 		pVPLobbyBuildTeamItemUIController.EventOnClick = OnTeamItemClick;
 		pVPLobbyBuildTeamItemUIController.EventOnDelete = OnTeamItemDelete;
-		_1.AddComponent(pVPLobbyBuildTeamItemUIController);
+		p1.AddComponent(pVPLobbyBuildTeamItemUIController);
 	}
 
-	private void OnTeamItemClick(PeakArenaBuildTeamItemUIController _1)
+	private void OnTeamItemClick(PeakArenaBuildTeamItemUIController p1)
 	{
-		if (!(_1 == null) && _1.CharId != 0 && EventOnCheckHeroDetails != null)
+		if (!(p1 == null) && p1.CharId != 0 && EventOnCheckHeroDetails != null)
 		{
-			EventOnCheckHeroDetails(_1.CharId, arg2: false);
+			EventOnCheckHeroDetails(p1.CharId, arg2: false);
 		}
 	}
 
-	private void OnTeamItemDelete(int _1)
+	private void OnTeamItemDelete(int p1)
 	{
-		HeroLeaveTeam(_1);
+		HeroLeaveTeam(p1);
 	}
 
-	private bool OnCheckCanThisHeroJoinCurrentTeam(int _1)
+	private bool OnCheckCanThisHeroJoinCurrentTeam(int p1)
 	{
-		return !CheckTeamHasThisHero(m_currTeamTab, _1);
+		return !CheckTeamHasThisHero(m_currTeamTab, p1);
 	}
 
-	private void HeroLeaveTeam(int _1)
+	private void HeroLeaveTeam(int p1)
 	{
-		if (IsHeroLeaveTeam(_1))
+		if (IsHeroLeaveTeam(p1))
 		{
 			RefreshSaveBtn();
-			RefreshTeamListView(_1: false);
-			RefreshHeroListView(false, true);
+			RefreshTeamListView(p1: false);
+			RefreshHeroListView(p1: false, p2: true);
 		}
 	}
 
-	private void OnHeroItemClick(PeakArenaBuildTeamHeroUIController _1)
+	private void OnHeroItemClick(PeakArenaBuildTeamHeroUIController p1)
 	{
-		if (_1.Data == null)
+		if (p1.Data == null)
 		{
 			return;
 		}
-		if (_1.Data.team == m_currTeamTab)
+		if (p1.Data.team == m_currTeamTab)
 		{
-			HeroLeaveTeam(_1.CharId);
+			HeroLeaveTeam(p1.CharId);
 		}
-		else if (_1.Data.team == PeakArenaBuildTeamUIController.TeamTab.None)
+		else if (p1.Data.team == PeakArenaBuildTeamUIController.TeamTab.None)
 		{
-			if (PVPLobbyBuildTeamUtils.IsForbiddenChar(_1.CharId) && !IsReinforceTab(m_currTeamTab))
+			if (PVPLobbyBuildTeamUtils.IsForbiddenChar(p1.CharId) && !IsReinforceTab(m_currTeamTab))
 			{
 				return;
 			}
@@ -435,58 +435,58 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 			}
 			else
 			{
-				if (!CheckCharCanJoinTeamByTab(_1))
+				if (!CheckCharCanJoinTeamByTab(p1))
 				{
 					return;
 				}
-				if (CheckTeamHasThisHero(m_currTeamTab, _1.CharId))
+				if (CheckTeamHasThisHero(m_currTeamTab, p1.CharId))
 				{
 					TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_AlreadyHasSameHero);
 				}
-				else if (HeroJoinTeam(_1.CharId, m_currTeamTab))
+				else if (HeroJoinTeam(p1.CharId, m_currTeamTab))
 				{
 					RefreshSaveBtn();
-					RefreshTeamListView(_1: false);
-					RefreshHeroListView(false, true);
-					if (_1.HeroTabSource == PeakArenaBuildTeamUIController.HeroTab.MyHero && !IsReinforceTab(m_currTeamTab))
+					RefreshTeamListView(p1: false);
+					RefreshHeroListView(p1: false, p2: true);
+					if (p1.HeroTabSource == PeakArenaBuildTeamUIController.HeroTab.MyHero && !IsReinforceTab(m_currTeamTab))
 					{
-						TryShowGodDemonTip(_1.CharId);
+						TryShowGodDemonTip(p1.CharId);
 					}
 				}
 			}
 		}
-		else if (_1.Data.team == PeakArenaBuildTeamUIController.TeamTab.MyTeam || _1.Data.team == PeakArenaBuildTeamUIController.TeamTab.MyTeamPlus)
+		else if (p1.Data.team == PeakArenaBuildTeamUIController.TeamTab.MyTeam || p1.Data.team == PeakArenaBuildTeamUIController.TeamTab.MyTeamPlus)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_AlreadyInMyTeam);
 		}
-		else if (IsReinforceTab(_1.Data.team))
+		else if (IsReinforceTab(p1.Data.team))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ReinforceTips12);
 		}
 	}
 
-	private bool CheckCharCanJoinTeamByTab(PeakArenaBuildTeamHeroUIController _1)
+	private bool CheckCharCanJoinTeamByTab(PeakArenaBuildTeamHeroUIController p1)
 	{
 		switch (m_currTeamTab)
 		{
 		case PeakArenaBuildTeamUIController.TeamTab.ReinforceTeam:
 		case PeakArenaBuildTeamUIController.TeamTab.ReinforceTeamPlus:
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CharId);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.CharId);
 			foreach (PeakArenaBuildTeamUIController.TeamHeroUIData reinforceTeam in m_reinforceTeamList)
 			{
-				if (ConfigDataLoader.Instance.GetConfigDataCharacterInfo(reinforceTeam.sActor._0024MIC()).Career == configDataCharacterInfo.Career)
+				if (ConfigDataLoader.Instance.GetConfigDataCharacterInfo(reinforceTeam.sActor._0024IJC()).Career == configDataCharacterInfo.Career)
 				{
 					TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ReinforceTips9);
 					return false;
 				}
 			}
-			if (m_currTeamType == PeakArenaBuildTeamUIController.TeamType.Normal && CheckTeamHasThisHero(PeakArenaBuildTeamUIController.TeamTab.MyTeam, _1.CharId))
+			if (m_currTeamType == PeakArenaBuildTeamUIController.TeamType.Normal && CheckTeamHasThisHero(PeakArenaBuildTeamUIController.TeamTab.MyTeam, p1.CharId))
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ReinforceTips10);
 				return false;
 			}
-			if (m_currTeamType == PeakArenaBuildTeamUIController.TeamType.NewPlus && CheckTeamHasThisHero(PeakArenaBuildTeamUIController.TeamTab.MyTeamPlus, _1.CharId))
+			if (m_currTeamType == PeakArenaBuildTeamUIController.TeamType.NewPlus && CheckTeamHasThisHero(PeakArenaBuildTeamUIController.TeamTab.MyTeamPlus, p1.CharId))
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ReinforceTips10);
 				return false;
@@ -495,7 +495,7 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		}
 		case PeakArenaBuildTeamUIController.TeamTab.MyTeam:
 		case PeakArenaBuildTeamUIController.TeamTab.MyTeamPlus:
-			if (CheckTeamHasThisHero(PeakArenaBuildTeamUIController.TeamTab.ReinforceTeam, _1.CharId))
+			if (CheckTeamHasThisHero(PeakArenaBuildTeamUIController.TeamTab.ReinforceTeam, p1.CharId))
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ReinforceTips12);
 				return false;
@@ -505,50 +505,50 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		return true;
 	}
 
-	private void TryShowGodDemonTip(int _1)
+	private void TryShowGodDemonTip(int p1)
 	{
-		EquipSeparatorType equipSeparatorType = PVPLobbyBuildTeamUtils.ESType();
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024GsD(equipSeparatorType, _1);
+		EquipSeparatorType p2 = PVPLobbyBuildTeamUtils.ESType();
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024ItD(p2, p1);
 		if (staticActor == null)
 		{
 			return;
 		}
-		if (staticActor._0024UiC())
+		if (staticActor._0024QjC())
 		{
-			IEnumerable<int> joinedCharIds = staticActor._0024BIC();
+			IEnumerable<int> joinedCharIds = staticActor._0024XjC();
 			if (joinedCharIds.Count() > 0)
 			{
-				string[] array = (from num2 in GetChooseTeamHeroIds()
-					where joinedCharIds.Contains(num2)
-					select ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num2).Name).ToArray();
+				string[] array = (from p3 in GetChooseTeamHeroIds()
+					where joinedCharIds.Contains(p3)
+					select ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p3).Name).ToArray();
 				if (array.Length != 0)
 				{
-					TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_PeakArenaBuildTeamShenMoTip2.GetString(), string.Join(" ", array), staticActor._0024Old().Name), TipWindowUITask.TipType.Loop);
+					TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_PeakArenaBuildTeamShenMoTip2.GetString(), string.Join(" ", array), staticActor._0024Qmd().Name), TipWindowUITask.TipType.Loop);
 				}
 			}
 		}
 		else
 		{
-			int num = GameStaticVar.gamePlayer._0024FsD(equipSeparatorType, _1);
+			int num = GameStaticVar.gamePlayer._0024HtD(p2, p1);
 			if (num > 0 && GetChooseTeamHeroIds().IndexOf(num) >= 0)
 			{
 				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
-				TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_PeakArenaBuildTeamShenMoTip1.GetString(), staticActor._0024Old().Name, configDataCharacterInfo.Name), TipWindowUITask.TipType.Loop);
+				TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_PeakArenaBuildTeamShenMoTip1.GetString(), staticActor._0024Qmd().Name, configDataCharacterInfo.Name), TipWindowUITask.TipType.Loop);
 			}
 		}
 	}
 
-	private void OnHeroCheckClick(PeakArenaBuildTeamHeroUIController _1)
+	private void OnHeroCheckClick(PeakArenaBuildTeamHeroUIController p1)
 	{
 		if (EventOnCheckHeroDetails != null)
 		{
-			EventOnCheckHeroDetails(_1.CharId, arg2: false);
+			EventOnCheckHeroDetails(p1.CharId, arg2: false);
 		}
 	}
 
-	private void OnSaveBtnClick(UIControllerBase _1)
+	private void OnSaveBtnClick(UIControllerBase p1)
 	{
-		if (!CanSave(_1: true))
+		if (!CanSave(p1: true))
 		{
 			UpdateListView();
 			return;
@@ -562,8 +562,8 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 				{
 					IEnumerable<int> first = godDemonLinkChars.Values.SelectMany((UTuple<List<int>, List<int>> uTuple) => uTuple.Item1);
 					IEnumerable<int> second = godDemonLinkChars.Values.SelectMany((UTuple<List<int>, List<int>> uTuple) => uTuple.Item2);
-					HashSet<int> hashSet = new HashSet<int>(first.Concat(second));
-					RefreshConflictState(hashSet);
+					HashSet<int> p2 = new HashSet<int>(first.Concat(second));
+					RefreshConflictState(p2);
 				}
 				else
 				{
@@ -582,11 +582,11 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		List<int> list = new List<int>();
 		foreach (PeakArenaBuildTeamUIController.TeamHeroUIData reinforceTeam in m_reinforceTeamList)
 		{
-			list.Add(reinforceTeam.sActor._0024ehC().First());
+			list.Add(reinforceTeam.sActor._0024aiC().First());
 		}
-		new PVPLobbyTeamBoxSetNetTask(CurrBattleTeamCnf.ID, GetChooseTeamHeroIds(), list).Send((PVPLobbyTeamBoxSetNetTask pVPLobbyTeamBoxSetNetTask) =>
+		new PVPLobbyTeamBoxSetNetTask(CurrBattleTeamCnf.ID, GetChooseTeamHeroIds(), list).Send((PVPLobbyTeamBoxSetNetTask p1) =>
 		{
-			if (pVPLobbyTeamBoxSetNetTask.Result == 0)
+			if (p1.Result == 0)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SaveSuccess);
 				RefreshSaveBtn();
@@ -598,12 +598,12 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		});
 	}
 
-	private List<int> GetChooseTeamHeroIds(PeakArenaBuildTeamUIController.TeamTab _1 = PeakArenaBuildTeamUIController.TeamTab.MyTeam)
+	private List<int> GetChooseTeamHeroIds(PeakArenaBuildTeamUIController.TeamTab p1 = PeakArenaBuildTeamUIController.TeamTab.MyTeam)
 	{
 		m_tempHashSet.Clear();
 		m_tempList.Clear();
 		List<PeakArenaBuildTeamUIController.TeamHeroUIData> list = null;
-		switch (_1)
+		switch (p1)
 		{
 		case PeakArenaBuildTeamUIController.TeamTab.MyTeam:
 			list = m_myTeamList;
@@ -619,7 +619,7 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		}
 		for (int i = 0; i < list.Count; i++)
 		{
-			int item = list.get_Item(i).sActor._0024MIC();
+			int item = list.get_Item(i).sActor._0024IJC();
 			m_tempHashSet.Add(item);
 		}
 		m_tempList.AddRange(m_tempHashSet);
@@ -628,18 +628,18 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 
 	private Dictionary<int, UTuple<List<int>, List<int>>> GetGodDemonLinkChars()
 	{
-		EquipSeparatorType equipSeparatorType = PVPLobbyBuildTeamUtils.ESType();
+		EquipSeparatorType p = PVPLobbyBuildTeamUtils.ESType();
 		Dictionary<int, UTuple<List<int>, List<int>>> dictionary = new Dictionary<int, UTuple<List<int>, List<int>>>();
 		Dictionary<int, List<int>> dictionary2 = new Dictionary<int, List<int>>();
 		foreach (PeakArenaBuildTeamUIController.TeamHeroUIData myTeam in m_myTeamList)
 		{
-			if (myTeam.BeJoinedWhichGodDemonCharId(equipSeparatorType) > 0 && myTeam.source == PeakArenaBuildTeamUIController.HeroTab.MyHero)
+			if (myTeam.BeJoinedWhichGodDemonCharId(p) > 0 && myTeam.source == PeakArenaBuildTeamUIController.HeroTab.MyHero)
 			{
-				if (!dictionary2.ContainsKey(myTeam.BeJoinedWhichGodDemonCharId(equipSeparatorType)))
+				if (!dictionary2.ContainsKey(myTeam.BeJoinedWhichGodDemonCharId(p)))
 				{
-					dictionary2.set_Item(myTeam.BeJoinedWhichGodDemonCharId(equipSeparatorType), new List<int>());
+					dictionary2.set_Item(myTeam.BeJoinedWhichGodDemonCharId(p), new List<int>());
 				}
-				dictionary2.get_Item(myTeam.BeJoinedWhichGodDemonCharId(equipSeparatorType)).Add(myTeam.sActor._0024MIC());
+				dictionary2.get_Item(myTeam.BeJoinedWhichGodDemonCharId(p)).Add(myTeam.sActor._0024IJC());
 			}
 		}
 		List<int> chooseTeamHeroIds = GetChooseTeamHeroIds();
@@ -649,12 +649,12 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 			{
 				continue;
 			}
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024GsD(equipSeparatorType, item.Key);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024ItD(p, item.Key);
 			if (staticActor == null)
 			{
 				continue;
 			}
-			ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = staticActor._0024viC();
+			ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = staticActor._0024rjC();
 			if (configDataCharacterBaseGodDemonInfo == null)
 			{
 				continue;
@@ -665,31 +665,31 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 			}
 			foreach (int attackLinkSlotId in configDataCharacterBaseGodDemonInfo.AttackLinkSlotIds)
 			{
-				int num = staticActor._0024wiC(_1: true, attackLinkSlotId);
+				int num = staticActor._0024sjC(p1: true, attackLinkSlotId);
 				dictionary.get_Item(item.Key).Item1.Add(num * ((!item.Value.Contains(num)) ? 1 : (-1)));
 			}
 			foreach (int defendLinkSlotId in configDataCharacterBaseGodDemonInfo.DefendLinkSlotIds)
 			{
-				int num2 = staticActor._0024wiC(_1: false, defendLinkSlotId);
+				int num2 = staticActor._0024sjC(p1: false, defendLinkSlotId);
 				dictionary.get_Item(item.Key).Item2.Add(num2 * ((!item.Value.Contains(num2)) ? 1 : (-1)));
 			}
 		}
 		return dictionary;
 	}
 
-	private void OnNormalModeBtnClick(UIControllerBase _1)
+	private void OnNormalModeBtnClick(UIControllerBase p1)
 	{
 		SaveTempChooseTeamHeroes();
 		UpdateTeamTypeTab(PeakArenaBuildTeamUIController.TeamType.Normal);
 	}
 
-	private void OnNewPlusModeBtnClick(UIControllerBase _1)
+	private void OnNewPlusModeBtnClick(UIControllerBase p1)
 	{
 		SaveTempChooseTeamHeroes();
 		UpdateTeamTypeTab(PeakArenaBuildTeamUIController.TeamType.NewPlus);
 	}
 
-	private void OnMyTeamTabClick(UIControllerBase _1)
+	private void OnMyTeamTabClick(UIControllerBase p1)
 	{
 		PeakArenaBuildTeamUIController.TeamTab teamTab = ((m_currTeamType == PeakArenaBuildTeamUIController.TeamType.Normal) ? PeakArenaBuildTeamUIController.TeamTab.MyTeam : PeakArenaBuildTeamUIController.TeamTab.MyTeamPlus);
 		if (teamTab != m_currTeamTab)
@@ -701,9 +701,9 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		}
 	}
 
-	private void OnReinforceTabBtnClick(UIControllerBase _1)
+	private void OnReinforceTabBtnClick(UIControllerBase p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_ReInforceSystem, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_ReInforceSystem, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ReInforceSystem);
 			return;
@@ -718,57 +718,57 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateTeamTypeTabState(PeakArenaBuildTeamUIController.TeamType _1)
+	private void UpdateTeamTypeTabState(PeakArenaBuildTeamUIController.TeamType p1)
 	{
 		if (m_closeOtherTeam)
 		{
-			if (_1 == PeakArenaBuildTeamUIController.TeamType.Normal)
+			if (p1 == PeakArenaBuildTeamUIController.TeamType.Normal)
 			{
 				m_normalModeBtnState.SetToUIStateExtra("Click");
-				m_newPlusModeBtnState.SetActiveSafely(_1: false);
+				m_newPlusModeBtnState.SetActiveSafely(p2: false);
 			}
 			else
 			{
 				m_newPlusModeBtnState.SetToUIStateExtra("Click");
-				m_normalModeBtnState.SetActiveSafely(_1: false);
+				m_normalModeBtnState.SetActiveSafely(p2: false);
 			}
 		}
 		else
 		{
-			m_normalModeBtnState.SetToUIStateExtra((_1 == PeakArenaBuildTeamUIController.TeamType.Normal) ? "Click" : "NoClick");
-			m_newPlusModeBtnState.SetToUIStateExtra((_1 == PeakArenaBuildTeamUIController.TeamType.NewPlus) ? "Click" : "NoClick");
+			m_normalModeBtnState.SetToUIStateExtra((p1 == PeakArenaBuildTeamUIController.TeamType.Normal) ? "Click" : "NoClick");
+			m_newPlusModeBtnState.SetToUIStateExtra((p1 == PeakArenaBuildTeamUIController.TeamType.NewPlus) ? "Click" : "NoClick");
 		}
-		if (_1 == PeakArenaBuildTeamUIController.TeamType.NewPlus)
+		if (p1 == PeakArenaBuildTeamUIController.TeamType.NewPlus)
 		{
-			m_mercenaryTab.SetActiveSafely(_1: false);
-			m_mercenaryTabBack.SetActiveSafely(_1: false);
-			m_spareTeamTab.SetActiveSafely(_1: false);
+			m_mercenaryTab.SetActiveSafely(p2: false);
+			m_mercenaryTabBack.SetActiveSafely(p2: false);
+			m_spareTeamTab.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void UpdateTeamTypeTab(PeakArenaBuildTeamUIController.TeamType _1)
+	private void UpdateTeamTypeTab(PeakArenaBuildTeamUIController.TeamType p1)
 	{
-		if (m_currTeamType != _1)
+		if (m_currTeamType != p1)
 		{
-			UpdateTeamTypeTabState(_1);
-			switch (_1)
+			UpdateTeamTypeTabState(p1);
+			switch (p1)
 			{
 			case PeakArenaBuildTeamUIController.TeamType.Normal:
 				m_currTeamType = PeakArenaBuildTeamUIController.TeamType.Normal;
-				m_mercenaryTab.SetActiveSafely(_1: true);
-				m_mercenaryTabBack.SetActiveSafely(_1: true);
-				m_spareTeamTab.SetActiveSafely(_1: true);
+				m_mercenaryTab.SetActiveSafely(p2: true);
+				m_mercenaryTabBack.SetActiveSafely(p2: true);
+				m_spareTeamTab.SetActiveSafely(p2: true);
 				m_currTeamTab = PeakArenaBuildTeamUIController.TeamTab.MyTeam;
-				RefreshView(null, _1: true, _1: false, m_useSaveData);
+				RefreshView(null, p2: true, p3: false, m_useSaveData);
 				break;
 			case PeakArenaBuildTeamUIController.TeamType.NewPlus:
 				m_currTeamType = PeakArenaBuildTeamUIController.TeamType.NewPlus;
 				RefreshHeroTab();
-				m_mercenaryTab.SetActiveSafely(_1: false);
-				m_mercenaryTabBack.SetActiveSafely(_1: false);
+				m_mercenaryTab.SetActiveSafely(p2: false);
+				m_mercenaryTabBack.SetActiveSafely(p2: false);
 				m_currTeamTab = PeakArenaBuildTeamUIController.TeamTab.MyTeamPlus;
 				RefreshTeamTab();
-				m_spareTeamTab.SetActiveSafely(_1: false);
+				m_spareTeamTab.SetActiveSafely(p2: false);
 				UpdatePlusData();
 				RefreshTeamListView();
 				RefreshHeroListView();
@@ -785,31 +785,31 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 	private void RefreshSaveBtn()
 	{
 		bool flag = CanSave();
-		m_saveBtnStateCtrl.SetToUIStateExtra(flag ? "Normal" : "Grey", true, false);
+		m_saveBtnStateCtrl.SetToUIStateExtra(flag ? "Normal" : "Grey", p2: true, p3: false);
 	}
 
 	public void RefreshTeamTab()
 	{
-		m_myTeamTabStateCtrl.SetToUIStateExtra((m_currTeamTab == PeakArenaBuildTeamUIController.TeamTab.MyTeam || m_currTeamTab == PeakArenaBuildTeamUIController.TeamTab.MyTeamPlus) ? "Activate" : "Inactivate", true, false);
-		m_spareTeamTabStateCtrl.SetActiveSafely(_1: false);
-		m_reinforceTeamTabStateCtrl.SetToUIStateExtra((m_currTeamTab == PeakArenaBuildTeamUIController.TeamTab.ReinforceTeam || m_currTeamTab == PeakArenaBuildTeamUIController.TeamTab.ReinforceTeamPlus) ? "Activate" : "Inactivate", true, false);
-		m_teamTipsObj.SetActiveSafely(_1: false);
+		m_myTeamTabStateCtrl.SetToUIStateExtra((m_currTeamTab == PeakArenaBuildTeamUIController.TeamTab.MyTeam || m_currTeamTab == PeakArenaBuildTeamUIController.TeamTab.MyTeamPlus) ? "Activate" : "Inactivate", p2: true, p3: false);
+		m_spareTeamTabStateCtrl.SetActiveSafely(p2: false);
+		m_reinforceTeamTabStateCtrl.SetToUIStateExtra((m_currTeamTab == PeakArenaBuildTeamUIController.TeamTab.ReinforceTeam || m_currTeamTab == PeakArenaBuildTeamUIController.TeamTab.ReinforceTeamPlus) ? "Activate" : "Inactivate", p2: true, p3: false);
+		m_teamTipsObj.SetActiveSafely(p2: false);
 		UpdateTeamTypeTabState(m_currTeamType);
 	}
 
-	private void RefreshTeamListView(bool _1 = true)
+	private void RefreshTeamListView(bool p1 = true)
 	{
-		EquipSeparatorType equipSeparatorType = PVPLobbyBuildTeamUtils.ESType();
+		EquipSeparatorType p2 = PVPLobbyBuildTeamUtils.ESType();
 		bool flag = IsReinforceTab(m_currTeamTab);
 		int num = (flag ? ConstDefine.ReinforceHeroNum : CurrBattleTeamCnf.MaxTeamMember);
 		int teamNum = GetTeamNum(m_currTeamTab);
 		if (teamNum >= num)
 		{
-			m_teamNumTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TeamNumFormatForOk), teamNum, num);
+			m_teamNumTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_TeamNumFormatForOk), teamNum, num);
 		}
 		else
 		{
-			m_teamNumTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TeamNumFormatForNotOk), teamNum, num);
+			m_teamNumTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_TeamNumFormatForNotOk), teamNum, num);
 		}
 		Text heroTabBackNumTxt = m_heroTabBackNumTxt;
 		string text = (m_heroTabFrontNumTxt.text = teamNum.ToString());
@@ -824,7 +824,7 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 				PVPLobbyBuildTeamItemUIController pVPLobbyBuildTeamItemUIController = m_teamItemPool.FetchComponent<PVPLobbyBuildTeamItemUIController>();
 				if (!(pVPLobbyBuildTeamItemUIController == null))
 				{
-					pVPLobbyBuildTeamItemUIController.UpdateView(i, (i < teamNum) ? list.get_Item(i) : null, m_currTeamTab, equipSeparatorType);
+					pVPLobbyBuildTeamItemUIController.UpdateView(i, (i < teamNum) ? list.get_Item(i) : null, m_currTeamTab, p2);
 					pVPLobbyBuildTeamItemUIController.UpdateForbidden(!IsReinforceTab(m_currTeamTab));
 					m_teamItemList.Add(pVPLobbyBuildTeamItemUIController);
 				}
@@ -834,11 +834,11 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		{
 			for (int j = 0; j < num; j++)
 			{
-				m_teamItemList.get_Item(j).UpdateView(j, (j < teamNum) ? list.get_Item(j) : null, m_currTeamTab, equipSeparatorType);
+				m_teamItemList.get_Item(j).UpdateView(j, (j < teamNum) ? list.get_Item(j) : null, m_currTeamTab, p2);
 				m_teamItemList.get_Item(j).UpdateForbidden(!IsReinforceTab(m_currTeamTab));
 			}
 		}
-		if (_1)
+		if (p1)
 		{
 			m_teamScrollView.verticalNormalizedPosition = 1f;
 		}
@@ -855,12 +855,12 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 
 	private void RefreshHeroTab()
 	{
-		m_heroTabStateCtrl.SetToUIStateExtra("Activate", true, false);
+		m_heroTabStateCtrl.SetToUIStateExtra("Activate", p2: true, p3: false);
 	}
 
-	private void RefreshHeroListView(bool _1 = true, bool _1 = false)
+	private void RefreshHeroListView(bool p1 = true, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
 			for (int i = 0; i < m_heroItemList.Count; i++)
 			{
@@ -871,32 +871,32 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		else
 		{
 			m_heroScrollView.totalCount = ((m_currTeamTab == PeakArenaBuildTeamUIController.TeamTab.MyTeam || m_currTeamTab == PeakArenaBuildTeamUIController.TeamTab.MyTeamPlus) ? m_myHeroFilterList.Count : m_reinforceFilterList.Count);
-			m_heroScrollView.RefillCells((!_1) ? m_heroScrollView.StartItemIndex : 0, _1);
+			m_heroScrollView.RefillCells((!p1) ? m_heroScrollView.StartItemIndex : 0, p1);
 			m_emptyTxtGo.SetActiveSafely(m_heroScrollView.totalCount == 0);
 		}
 	}
 
-	private void ParseIntent(UIIntentCustom _1)
+	private void ParseIntent(UIIntentCustom p1)
 	{
 		m_currTeamTab = PeakArenaBuildTeamUIController.TeamTab.MyTeam;
 		m_currSortType = PeakArenaBuildTeamUIController.HeroSortType.Power;
 		m_currTeamType = PeakArenaBuildTeamUIController.TeamType.Normal;
 		m_closeOtherTeam = false;
-		if (_1.TryGetParam("TeamTab", out var _2) && (PeakArenaBuildTeamUIController.TeamTab)_2 != PeakArenaBuildTeamUIController.TeamTab.None)
+		if (p1.TryGetParam("TeamTab", out var p2) && (PeakArenaBuildTeamUIController.TeamTab)p2 != PeakArenaBuildTeamUIController.TeamTab.None)
 		{
-			m_currTeamTab = (PeakArenaBuildTeamUIController.TeamTab)_2;
+			m_currTeamTab = (PeakArenaBuildTeamUIController.TeamTab)p2;
 		}
-		if (_1.TryGetParam("SortType", out _2))
+		if (p1.TryGetParam("SortType", out p2))
 		{
-			m_currSortType = (PeakArenaBuildTeamUIController.HeroSortType)_2;
+			m_currSortType = (PeakArenaBuildTeamUIController.HeroSortType)p2;
 		}
-		if (_1.TryGetParam("TeamType", out _2))
+		if (p1.TryGetParam("TeamType", out p2))
 		{
-			m_currTeamType = (PeakArenaBuildTeamUIController.TeamType)_2;
+			m_currTeamType = (PeakArenaBuildTeamUIController.TeamType)p2;
 		}
-		if (_1.TryGetParam("CloseOther", out _2))
+		if (p1.TryGetParam("CloseOther", out p2))
 		{
-			m_closeOtherTeam = (bool)_2;
+			m_closeOtherTeam = (bool)p2;
 		}
 	}
 
@@ -904,7 +904,7 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 	{
 		int key = 0;
 		CharFiltrateInfo charFiltrateInfo = m_heroFiltrateDic.get_Item(key);
-		m_filterBtnState.SetToUIStateExtra(charFiltrateInfo.HasValue() ? "Orange" : "Blue", true);
+		m_filterBtnState.SetToUIStateExtra(charFiltrateInfo.HasValue() ? "Orange" : "Blue", p2: true);
 		m_myHeroList.Clear();
 		m_myHeroFilterList.Clear();
 		m_reinforceList.Clear();
@@ -915,13 +915,13 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 			{
 				PeakArenaBuildTeamUIController.PoolHeroUIData poolHeroUIData = new PeakArenaBuildTeamUIController.PoolHeroUIData();
 				poolHeroUIData.sActor = value;
-				poolHeroUIData.showInfo = new CharacterShowInfo(value, _1: true);
+				poolHeroUIData.showInfo = new CharacterShowInfo(value, p2: true);
 				poolHeroUIData.team = PeakArenaBuildTeamUIController.TeamTab.None;
-				if (PeakArenaUtils.CheckBoxExclusive(value._0024MIC(), 0))
+				if (PeakArenaUtils.CheckBoxExclusive(value._0024IJC(), 0))
 				{
 					m_myHeroList.Add(poolHeroUIData);
 				}
-				if (value._0024ehC().Any() && PeakArenaUtils.CheckBoxExclusive(0, value._0024ehC().First()))
+				if (value._0024aiC().Any() && PeakArenaUtils.CheckBoxExclusive(0, value._0024aiC().First()))
 				{
 					m_reinforceList.Add(poolHeroUIData);
 				}
@@ -932,16 +932,16 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		UpdateFilterListData(m_reinforceList, m_reinforceFilterList, charFiltrateInfo);
 		m_myTeamList.Clear();
 		m_reinforceTeamList.Clear();
-		List<int> list = null;
-		List<int> list2 = null;
+		List<int> p = null;
+		List<int> p2 = null;
 		if (!m_useSaveData)
 		{
-			GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024MCe();
-			list = gSPVPLobbyInfo._0024Pkb(CurrBattleTeamCnf.ID);
-			list2 = gSPVPLobbyInfo._0024qkb(CurrBattleTeamCnf.ID);
+			GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024vDe();
+			p = gSPVPLobbyInfo._0024VKb(CurrBattleTeamCnf.ID);
+			p2 = gSPVPLobbyInfo._0024wKb(CurrBattleTeamCnf.ID);
 		}
-		FillTeam(list, m_tempChooseTeamHeroes4NormalTeam[0], PeakArenaBuildTeamUIController.TeamTab.MyTeam);
-		FillTeam(list2, m_tempChooseTeamHeroes4NormalTeam[1], PeakArenaBuildTeamUIController.TeamTab.ReinforceTeam);
+		FillTeam(p, m_tempChooseTeamHeroes4NormalTeam[0], PeakArenaBuildTeamUIController.TeamTab.MyTeam);
+		FillTeam(p2, m_tempChooseTeamHeroes4NormalTeam[1], PeakArenaBuildTeamUIController.TeamTab.ReinforceTeam);
 	}
 
 	private void UpdatePlusData()
@@ -952,20 +952,20 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		m_reinforceFilterList.Clear();
 		int key = 1;
 		CharFiltrateInfo charFiltrateInfo = m_heroFiltrateDic.get_Item(key);
-		m_filterBtnState.SetToUIStateExtra(charFiltrateInfo.HasValue() ? "Orange" : "Blue", true);
+		m_filterBtnState.SetToUIStateExtra(charFiltrateInfo.HasValue() ? "Orange" : "Blue", p2: true);
 		foreach (StaticActor value in Singleton<EquipSeparatorDataManager>.Instance.GetAllActors().Values)
 		{
 			if (value != null)
 			{
 				PeakArenaBuildTeamUIController.PoolHeroUIData poolHeroUIData = new PeakArenaBuildTeamUIController.PoolHeroUIData();
 				poolHeroUIData.sActor = value;
-				poolHeroUIData.showInfo = new CharacterShowInfo(value, _1: true);
+				poolHeroUIData.showInfo = new CharacterShowInfo(value, p2: true);
 				poolHeroUIData.team = PeakArenaBuildTeamUIController.TeamTab.None;
-				if (PeakArenaUtils.CheckBoxExclusive(value._0024MIC(), 0))
+				if (PeakArenaUtils.CheckBoxExclusive(value._0024IJC(), 0))
 				{
 					m_myHeroList.Add(poolHeroUIData);
 				}
-				if (value._0024ehC().Any() && PeakArenaUtils.CheckBoxExclusive(0, value._0024ehC().First()))
+				if (value._0024aiC().Any() && PeakArenaUtils.CheckBoxExclusive(0, value._0024aiC().First()))
 				{
 					m_reinforceList.Add(poolHeroUIData);
 				}
@@ -976,65 +976,65 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		UpdateFilterListData(m_reinforceList, m_reinforceFilterList, charFiltrateInfo);
 		m_myTeamList.Clear();
 		m_reinforceTeamList.Clear();
-		List<int> list = null;
-		List<int> list2 = null;
+		List<int> p = null;
+		List<int> p2 = null;
 		if (!m_useSaveData)
 		{
-			GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024MCe();
-			list = gSPVPLobbyInfo._0024Pkb(CurrBattleTeamCnf.ID);
-			list2 = gSPVPLobbyInfo._0024qkb(CurrBattleTeamCnf.ID);
+			GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024vDe();
+			p = gSPVPLobbyInfo._0024VKb(CurrBattleTeamCnf.ID);
+			p2 = gSPVPLobbyInfo._0024wKb(CurrBattleTeamCnf.ID);
 		}
-		FillTeam(list, m_tempChooseTeamHeroes4PlusTeam[0], PeakArenaBuildTeamUIController.TeamTab.MyTeamPlus);
-		FillTeam(list2, m_tempChooseTeamHeroes4PlusTeam[1], PeakArenaBuildTeamUIController.TeamTab.ReinforceTeamPlus);
+		FillTeam(p, m_tempChooseTeamHeroes4PlusTeam[0], PeakArenaBuildTeamUIController.TeamTab.MyTeamPlus);
+		FillTeam(p2, m_tempChooseTeamHeroes4PlusTeam[1], PeakArenaBuildTeamUIController.TeamTab.ReinforceTeamPlus);
 	}
 
-	private void FillTeam(List<int> _1, List<int> _1, PeakArenaBuildTeamUIController.TeamTab _1)
+	private void FillTeam(List<int> p1, List<int> p2, PeakArenaBuildTeamUIController.TeamTab p3)
 	{
 		bool flag = false;
-		if (_1.IsNullOrEmpty())
+		if (p1.IsNullOrEmpty())
 		{
-			_1 = _1;
+			p1 = p2;
 			flag = true;
 		}
-		if (_1.IsNullOrEmpty())
+		if (p1.IsNullOrEmpty())
 		{
 			return;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			int num = _1.get_Item(i);
-			if (!flag && IsReinforceTab(_1))
+			int p4 = p1.get_Item(i);
+			if (!flag && IsReinforceTab(p3))
 			{
-				num = ReinforceHelper._0024Lvb(num);
+				p4 = ReinforceHelper._0024tVb(p4);
 			}
-			HeroJoinTeam(num, _1);
+			HeroJoinTeam(p4, p3);
 		}
 	}
 
-	private void UpdateFilterListData(List<PeakArenaBuildTeamUIController.PoolHeroUIData> _1, List<PeakArenaBuildTeamUIController.PoolHeroUIData> _1, CharFiltrateInfo _1)
+	private void UpdateFilterListData(List<PeakArenaBuildTeamUIController.PoolHeroUIData> p1, List<PeakArenaBuildTeamUIController.PoolHeroUIData> p2, CharFiltrateInfo p3)
 	{
-		foreach (PeakArenaBuildTeamUIController.PoolHeroUIData item in _1)
+		foreach (PeakArenaBuildTeamUIController.PoolHeroUIData item in p1)
 		{
-			if (_1.FiltrateChar(item.sActor))
+			if (p3.FiltrateChar(item.sActor))
 			{
-				_1.Add(item);
+				p2.Add(item);
 			}
 		}
 	}
 
-	private bool HeroJoinTeam(int _1, PeakArenaBuildTeamUIController.TeamTab _1)
+	private bool HeroJoinTeam(int p1, PeakArenaBuildTeamUIController.TeamTab p2)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return false;
 		}
-		PeakArenaBuildTeamUIController.PoolHeroUIData poolHeroUIData = FindHero(_1);
+		PeakArenaBuildTeamUIController.PoolHeroUIData poolHeroUIData = FindHero(p1);
 		if (poolHeroUIData == null || poolHeroUIData.sActor == null)
 		{
 			return false;
 		}
 		List<PeakArenaBuildTeamUIController.TeamHeroUIData> list = null;
-		switch (_1)
+		switch (p2)
 		{
 		case PeakArenaBuildTeamUIController.TeamTab.MyTeam:
 		case PeakArenaBuildTeamUIController.TeamTab.MyTeamPlus:
@@ -1050,16 +1050,16 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 			PeakArenaBuildTeamUIController.TeamHeroUIData teamHeroUIData = new PeakArenaBuildTeamUIController.TeamHeroUIData();
 			teamHeroUIData.sActor = poolHeroUIData.sActor;
 			teamHeroUIData.source = PeakArenaBuildTeamUIController.HeroTab.MyHero;
-			poolHeroUIData.team = _1;
+			poolHeroUIData.team = p2;
 			list.Add(teamHeroUIData);
 			return true;
 		}
 		return false;
 	}
 
-	private bool IsHeroLeaveTeam(int _1)
+	private bool IsHeroLeaveTeam(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return false;
 		}
@@ -1081,9 +1081,9 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		}
 		for (int i = 0; i < list.Count; i++)
 		{
-			if (list.get_Item(i).sActor != null && list.get_Item(i).sActor._0024MIC() == _1)
+			if (list.get_Item(i).sActor != null && list.get_Item(i).sActor._0024IJC() == p1)
 			{
-				PeakArenaBuildTeamUIController.PoolHeroUIData poolHeroUIData = FindHero(_1);
+				PeakArenaBuildTeamUIController.PoolHeroUIData poolHeroUIData = FindHero(p1);
 				list.RemoveAt(i);
 				if (poolHeroUIData != null)
 				{
@@ -1111,26 +1111,26 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		}
 	}
 
-	private int HeroCompare(PeakArenaBuildTeamUIController.PoolHeroUIData _1, PeakArenaBuildTeamUIController.PoolHeroUIData _1)
+	private int HeroCompare(PeakArenaBuildTeamUIController.PoolHeroUIData p1, PeakArenaBuildTeamUIController.PoolHeroUIData p2)
 	{
-		int num = Mathf.Clamp(_1.sActor._0024bFC() - _1.sActor._0024bFC(), -1, 1);
-		int num2 = Mathf.Clamp(_1.sActor._0024BFC() - _1.sActor._0024BFC(), -1, 1);
-		int num3 = (int)_1.sActor._0024EFC();
-		if (CharacterUtil.IsURLCollectionChr(_1.sActor._0024MIC()))
+		int num = Mathf.Clamp(p2.sActor._0024WgC() - p1.sActor._0024WgC(), -1, 1);
+		int num2 = Mathf.Clamp(p2.sActor._0024xgC() - p1.sActor._0024xgC(), -1, 1);
+		int num3 = (int)p2.sActor._0024aGC();
+		if (CharacterUtil.IsURLCollectionChr(p2.sActor._0024IJC()))
 		{
 			num3++;
 		}
-		int num4 = (int)_1.sActor._0024EFC();
-		if (CharacterUtil.IsURLCollectionChr(_1.sActor._0024MIC()))
+		int num4 = (int)p1.sActor._0024aGC();
+		if (CharacterUtil.IsURLCollectionChr(p1.sActor._0024IJC()))
 		{
 			num4++;
 		}
 		int num5 = Mathf.Clamp(num3 - num4, -1, 1);
-		int num6 = Mathf.Clamp(_1.sActor._0024dJC() - _1.sActor._0024dJC(), -1, 1);
-		int num7 = Mathf.Clamp(_1.sActor._0024MIC() - _1.sActor._0024MIC(), -1, 1);
-		int num8 = Mathf.Clamp(_1.sActor._0024cFC() - _1.sActor._0024cFC(), -1, 1);
-		int num9 = Mathf.Clamp(_1.sActor._0024eFC() - _1.sActor._0024eFC(), -1, 1);
-		int num10 = Mathf.Clamp(((_1.sActor._0024oLD() != StaticActorSourceFromType.ESKongFu) ? 1 : 0) - ((_1.sActor._0024oLD() != StaticActorSourceFromType.ESKongFu) ? 1 : 0), -1, 1) << 20;
+		int num6 = Mathf.Clamp(p2.sActor._0024AKC() - p1.sActor._0024AKC(), -1, 1);
+		int num7 = Mathf.Clamp(p2.sActor._0024IJC() - p1.sActor._0024IJC(), -1, 1);
+		int num8 = Mathf.Clamp(p2.sActor._0024XgC() - p1.sActor._0024XgC(), -1, 1);
+		int num9 = Mathf.Clamp(p2.sActor._0024ZgC() - p1.sActor._0024ZgC(), -1, 1);
+		int num10 = Mathf.Clamp(((p1.sActor._0024qMD() != StaticActorSourceFromType.ESKongFu) ? 1 : 0) - ((p2.sActor._0024qMD() != StaticActorSourceFromType.ESKongFu) ? 1 : 0), -1, 1) << 20;
 		num = ((m_currSortType == PeakArenaBuildTeamUIController.HeroSortType.Level) ? (num << 19) : (num << 7));
 		num2 <<= 6;
 		num5 = ((m_currSortType == PeakArenaBuildTeamUIController.HeroSortType.Rarity) ? (num5 << 19) : (num5 << 5));
@@ -1141,9 +1141,9 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		return Mathf.Clamp(num10 + num + num2 + num5 + num8 + num9 + num6 + num7, -1, 1);
 	}
 
-	private int GetTeamNum(PeakArenaBuildTeamUIController.TeamTab _1)
+	private int GetTeamNum(PeakArenaBuildTeamUIController.TeamTab p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case PeakArenaBuildTeamUIController.TeamTab.MyTeam:
 		case PeakArenaBuildTeamUIController.TeamTab.MyTeamPlus:
@@ -1156,37 +1156,37 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		}
 	}
 
-	private bool CheckTeamHasThisHero(PeakArenaBuildTeamUIController.TeamTab _1, int _1)
+	private bool CheckTeamHasThisHero(PeakArenaBuildTeamUIController.TeamTab p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case PeakArenaBuildTeamUIController.TeamTab.MyTeam:
 		case PeakArenaBuildTeamUIController.TeamTab.MyTeamPlus:
-			return m_myTeamList.Exists((PeakArenaBuildTeamUIController.TeamHeroUIData teamHeroUIData) => teamHeroUIData.sActor != null && teamHeroUIData.sActor._0024MIC() == _1);
+			return m_myTeamList.Exists((PeakArenaBuildTeamUIController.TeamHeroUIData teamHeroUIData) => teamHeroUIData.sActor != null && teamHeroUIData.sActor._0024IJC() == p2);
 		case PeakArenaBuildTeamUIController.TeamTab.ReinforceTeam:
 		case PeakArenaBuildTeamUIController.TeamTab.ReinforceTeamPlus:
-			return m_reinforceTeamList.Exists((PeakArenaBuildTeamUIController.TeamHeroUIData teamHeroUIData) => teamHeroUIData.sActor != null && teamHeroUIData.sActor._0024MIC() == _1);
+			return m_reinforceTeamList.Exists((PeakArenaBuildTeamUIController.TeamHeroUIData teamHeroUIData) => teamHeroUIData.sActor != null && teamHeroUIData.sActor._0024IJC() == p2);
 		default:
 			return false;
 		}
 	}
 
-	private PeakArenaBuildTeamUIController.PoolHeroUIData FindHero(int _1)
+	private PeakArenaBuildTeamUIController.PoolHeroUIData FindHero(int p1)
 	{
 		switch (m_currTeamTab)
 		{
 		case PeakArenaBuildTeamUIController.TeamTab.MyTeam:
 		case PeakArenaBuildTeamUIController.TeamTab.MyTeamPlus:
-			return m_myHeroList.Find((PeakArenaBuildTeamUIController.PoolHeroUIData poolHeroUIData) => poolHeroUIData.sActor != null && poolHeroUIData.sActor._0024MIC() == _1);
+			return m_myHeroList.Find((PeakArenaBuildTeamUIController.PoolHeroUIData poolHeroUIData) => poolHeroUIData.sActor != null && poolHeroUIData.sActor._0024IJC() == p1);
 		case PeakArenaBuildTeamUIController.TeamTab.ReinforceTeam:
 		case PeakArenaBuildTeamUIController.TeamTab.ReinforceTeamPlus:
-			return m_reinforceList.Find((PeakArenaBuildTeamUIController.PoolHeroUIData poolHeroUIData) => poolHeroUIData.sActor != null && poolHeroUIData.sActor._0024MIC() == _1);
+			return m_reinforceList.Find((PeakArenaBuildTeamUIController.PoolHeroUIData poolHeroUIData) => poolHeroUIData.sActor != null && poolHeroUIData.sActor._0024IJC() == p1);
 		default:
 			return null;
 		}
 	}
 
-	private bool IsTeamFull(PeakArenaBuildTeamUIController.TeamTab _1)
+	private bool IsTeamFull(PeakArenaBuildTeamUIController.TeamTab p1)
 	{
 		switch (m_currTeamTab)
 		{
@@ -1201,23 +1201,23 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		}
 	}
 
-	private bool CanSave(bool _1 = false)
+	private bool CanSave(bool p1 = false)
 	{
-		if (!PVPLobbyUtils.IsFuncOpen(_1))
+		if (!PVPLobbyUtils.IsFuncOpen(p1))
 		{
 			return false;
 		}
 		List<int> chooseTeamHeroIds = GetChooseTeamHeroIds();
 		if (chooseTeamHeroIds.Count != CurrBattleTeamCnf.MaxTeamMember)
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CanntSaveForNotFull);
 			}
 			return false;
 		}
-		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024MCe();
-		List<int> list = gSPVPLobbyInfo._0024Pkb(CurrBattleTeamCnf.ID);
+		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024vDe();
+		List<int> list = gSPVPLobbyInfo._0024VKb(CurrBattleTeamCnf.ID);
 		int num = list?.Count ?? 0;
 		int num2 = chooseTeamHeroIds?.Count ?? 0;
 		bool flag = num != num2;
@@ -1237,13 +1237,13 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		List<int> list2 = new List<int>();
 		if (!flag)
 		{
-			List<int> list3 = gSPVPLobbyInfo._0024qkb(CurrBattleTeamCnf.ID);
+			List<int> list3 = gSPVPLobbyInfo._0024wKb(CurrBattleTeamCnf.ID);
 			flag = m_reinforceTeamList.Count != list3.Count;
 			if (!flag)
 			{
 				for (int i = 0; i < list3.Count; i++)
 				{
-					int num3 = m_reinforceTeamList.get_Item(i).sActor._0024ehC().First();
+					int num3 = m_reinforceTeamList.get_Item(i).sActor._0024aiC().First();
 					list2.Add(num3);
 					if (list3.get_Item(i) != num3)
 					{
@@ -1253,26 +1253,26 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 				}
 			}
 		}
-		bool flag3 = GameStaticVar.gamePlayer._0024nCe(CurrBattleTeamCnf.ID, chooseTeamHeroIds, list2, out var _2);
-		if (!_1)
+		bool flag3 = GameStaticVar.gamePlayer._0024VDe(CurrBattleTeamCnf.ID, chooseTeamHeroIds, list2, out var p2);
+		if (!p1)
 		{
 			return flag & flag3;
 		}
 		if (!flag3)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return false;
 		}
 		TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SaveSuccess);
 		return true;
 	}
 
-	private void OnFilterBtnClick(UIControllerBase _1)
+	private void OnFilterBtnClick(UIControllerBase p1)
 	{
 		OnFilterClick(m_currTeamType);
 	}
 
-	private void OnFilterClick(PeakArenaBuildTeamUIController.TeamType _1)
+	private void OnFilterClick(PeakArenaBuildTeamUIController.TeamType p1)
 	{
 		SaveTempChooseTeamHeroes();
 		if (m_filtrateTypeList == null)
@@ -1289,8 +1289,8 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 				typeof(OtherCharFiltrateType)
 			};
 		}
-		CharFiltrateInfo charFiltrateInfo = m_heroFiltrateDic.get_Item((int)_1);
-		CharacterFiltrateUITask.StartUITask(null, charFiltrateInfo, m_filtrateTypeList, OnFilterBack);
+		CharFiltrateInfo p2 = m_heroFiltrateDic.get_Item((int)p1);
+		CharacterFiltrateUITask.StartUITask(null, p2, m_filtrateTypeList, OnFilterBack);
 	}
 
 	private void OnFilterBack()
@@ -1308,11 +1308,11 @@ public class PVPLobbyBuildTeamUIController : UIControllerBase
 		m_useSaveData = false;
 	}
 
-	public bool IsReinforceTab(PeakArenaBuildTeamUIController.TeamTab _1)
+	public bool IsReinforceTab(PeakArenaBuildTeamUIController.TeamTab p1)
 	{
-		if (_1 != PeakArenaBuildTeamUIController.TeamTab.ReinforceTeam)
+		if (p1 != PeakArenaBuildTeamUIController.TeamTab.ReinforceTeam)
 		{
-			return _1 == PeakArenaBuildTeamUIController.TeamTab.ReinforceTeamPlus;
+			return p1 == PeakArenaBuildTeamUIController.TeamTab.ReinforceTeamPlus;
 		}
 		return true;
 	}

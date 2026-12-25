@@ -20,7 +20,7 @@ public class CampShrineSendTributeNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnRecvTribute(int _1)
+	private void OnRecvTribute(int p1)
 	{
 		Stop();
 	}

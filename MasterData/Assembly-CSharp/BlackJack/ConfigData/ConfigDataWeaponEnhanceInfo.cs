@@ -140,21 +140,21 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWeaponEnhanceInfo(ConfigDataWeaponEnhanceInfo _1)
+	public ConfigDataWeaponEnhanceInfo(ConfigDataWeaponEnhanceInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LightNeedItems_ = _1.LightNeedItems_.Clone();
-		ShadowNeedItems_ = _1.ShadowNeedItems_.Clone();
-		NoneNeedItems_ = _1.NoneNeedItems_.Clone();
-		FireNeedItems_ = _1.FireNeedItems_.Clone();
-		IceNeedItems_ = _1.IceNeedItems_.Clone();
-		ElectricityNeedItems_ = _1.ElectricityNeedItems_.Clone();
-		DuskNeedItems_ = _1.DuskNeedItems_.Clone();
-		GodNeedItems_ = _1.GodNeedItems_.Clone();
-		DemonNeedItems_ = _1.DemonNeedItems_.Clone();
-		Properties_ = _1.Properties_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LightNeedItems_ = p1.LightNeedItems_.Clone();
+		ShadowNeedItems_ = p1.ShadowNeedItems_.Clone();
+		NoneNeedItems_ = p1.NoneNeedItems_.Clone();
+		FireNeedItems_ = p1.FireNeedItems_.Clone();
+		IceNeedItems_ = p1.IceNeedItems_.Clone();
+		ElectricityNeedItems_ = p1.ElectricityNeedItems_.Clone();
+		DuskNeedItems_ = p1.DuskNeedItems_.Clone();
+		GodNeedItems_ = p1.GodNeedItems_.Clone();
+		DemonNeedItems_ = p1.DemonNeedItems_.Clone();
+		Properties_ = p1.Properties_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,67 +164,67 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWeaponEnhanceInfo);
+		return Equals(p1 as ConfigDataWeaponEnhanceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWeaponEnhanceInfo _1)
+	public bool Equals(ConfigDataWeaponEnhanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!LightNeedItems_.Equals(_1.LightNeedItems_))
+		if (!LightNeedItems_.Equals(p1.LightNeedItems_))
 		{
 			return false;
 		}
-		if (!ShadowNeedItems_.Equals(_1.ShadowNeedItems_))
+		if (!ShadowNeedItems_.Equals(p1.ShadowNeedItems_))
 		{
 			return false;
 		}
-		if (!NoneNeedItems_.Equals(_1.NoneNeedItems_))
+		if (!NoneNeedItems_.Equals(p1.NoneNeedItems_))
 		{
 			return false;
 		}
-		if (!FireNeedItems_.Equals(_1.FireNeedItems_))
+		if (!FireNeedItems_.Equals(p1.FireNeedItems_))
 		{
 			return false;
 		}
-		if (!IceNeedItems_.Equals(_1.IceNeedItems_))
+		if (!IceNeedItems_.Equals(p1.IceNeedItems_))
 		{
 			return false;
 		}
-		if (!ElectricityNeedItems_.Equals(_1.ElectricityNeedItems_))
+		if (!ElectricityNeedItems_.Equals(p1.ElectricityNeedItems_))
 		{
 			return false;
 		}
-		if (!DuskNeedItems_.Equals(_1.DuskNeedItems_))
+		if (!DuskNeedItems_.Equals(p1.DuskNeedItems_))
 		{
 			return false;
 		}
-		if (!GodNeedItems_.Equals(_1.GodNeedItems_))
+		if (!GodNeedItems_.Equals(p1.GodNeedItems_))
 		{
 			return false;
 		}
-		if (!DemonNeedItems_.Equals(_1.DemonNeedItems_))
+		if (!DemonNeedItems_.Equals(p1.DemonNeedItems_))
 		{
 			return false;
 		}
-		if (!Properties_.Equals(_1.Properties_))
+		if (!Properties_.Equals(p1.Properties_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,26 +259,26 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		LightNeedItems_.WriteTo(_1, _repeated_LightNeedItems_codec);
-		ShadowNeedItems_.WriteTo(_1, _repeated_ShadowNeedItems_codec);
-		NoneNeedItems_.WriteTo(_1, _repeated_NoneNeedItems_codec);
-		FireNeedItems_.WriteTo(_1, _repeated_FireNeedItems_codec);
-		IceNeedItems_.WriteTo(_1, _repeated_IceNeedItems_codec);
-		ElectricityNeedItems_.WriteTo(_1, _repeated_ElectricityNeedItems_codec);
-		DuskNeedItems_.WriteTo(_1, _repeated_DuskNeedItems_codec);
-		GodNeedItems_.WriteTo(_1, _repeated_GodNeedItems_codec);
-		DemonNeedItems_.WriteTo(_1, _repeated_DemonNeedItems_codec);
-		Properties_.WriteTo(_1, _repeated_Properties_codec);
+		LightNeedItems_.WriteTo(p1, _repeated_LightNeedItems_codec);
+		ShadowNeedItems_.WriteTo(p1, _repeated_ShadowNeedItems_codec);
+		NoneNeedItems_.WriteTo(p1, _repeated_NoneNeedItems_codec);
+		FireNeedItems_.WriteTo(p1, _repeated_FireNeedItems_codec);
+		IceNeedItems_.WriteTo(p1, _repeated_IceNeedItems_codec);
+		ElectricityNeedItems_.WriteTo(p1, _repeated_ElectricityNeedItems_codec);
+		DuskNeedItems_.WriteTo(p1, _repeated_DuskNeedItems_codec);
+		GodNeedItems_.WriteTo(p1, _repeated_GodNeedItems_codec);
+		DemonNeedItems_.WriteTo(p1, _repeated_DemonNeedItems_codec);
+		Properties_.WriteTo(p1, _repeated_Properties_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -308,20 +308,20 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWeaponEnhanceInfo _1)
+	public void MergeFrom(ConfigDataWeaponEnhanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (LightNeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			LightNeedItems_ = CommonFields.TempItemInfos;
-			LightNeedItems_.Add(_1.LightNeedItems_);
+			LightNeedItems_.Add(p1.LightNeedItems_);
 			if (LightNeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -333,12 +333,12 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 		}
 		else
 		{
-			LightNeedItems_.Add(_1.LightNeedItems_);
+			LightNeedItems_.Add(p1.LightNeedItems_);
 		}
 		if (ShadowNeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			ShadowNeedItems_ = CommonFields.TempItemInfos;
-			ShadowNeedItems_.Add(_1.ShadowNeedItems_);
+			ShadowNeedItems_.Add(p1.ShadowNeedItems_);
 			if (ShadowNeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -350,12 +350,12 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 		}
 		else
 		{
-			ShadowNeedItems_.Add(_1.ShadowNeedItems_);
+			ShadowNeedItems_.Add(p1.ShadowNeedItems_);
 		}
 		if (NoneNeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			NoneNeedItems_ = CommonFields.TempItemInfos;
-			NoneNeedItems_.Add(_1.NoneNeedItems_);
+			NoneNeedItems_.Add(p1.NoneNeedItems_);
 			if (NoneNeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -367,12 +367,12 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 		}
 		else
 		{
-			NoneNeedItems_.Add(_1.NoneNeedItems_);
+			NoneNeedItems_.Add(p1.NoneNeedItems_);
 		}
 		if (FireNeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			FireNeedItems_ = CommonFields.TempItemInfos;
-			FireNeedItems_.Add(_1.FireNeedItems_);
+			FireNeedItems_.Add(p1.FireNeedItems_);
 			if (FireNeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -384,12 +384,12 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 		}
 		else
 		{
-			FireNeedItems_.Add(_1.FireNeedItems_);
+			FireNeedItems_.Add(p1.FireNeedItems_);
 		}
 		if (IceNeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			IceNeedItems_ = CommonFields.TempItemInfos;
-			IceNeedItems_.Add(_1.IceNeedItems_);
+			IceNeedItems_.Add(p1.IceNeedItems_);
 			if (IceNeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -401,12 +401,12 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 		}
 		else
 		{
-			IceNeedItems_.Add(_1.IceNeedItems_);
+			IceNeedItems_.Add(p1.IceNeedItems_);
 		}
 		if (ElectricityNeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			ElectricityNeedItems_ = CommonFields.TempItemInfos;
-			ElectricityNeedItems_.Add(_1.ElectricityNeedItems_);
+			ElectricityNeedItems_.Add(p1.ElectricityNeedItems_);
 			if (ElectricityNeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -418,12 +418,12 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 		}
 		else
 		{
-			ElectricityNeedItems_.Add(_1.ElectricityNeedItems_);
+			ElectricityNeedItems_.Add(p1.ElectricityNeedItems_);
 		}
 		if (DuskNeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			DuskNeedItems_ = CommonFields.TempItemInfos;
-			DuskNeedItems_.Add(_1.DuskNeedItems_);
+			DuskNeedItems_.Add(p1.DuskNeedItems_);
 			if (DuskNeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -435,12 +435,12 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 		}
 		else
 		{
-			DuskNeedItems_.Add(_1.DuskNeedItems_);
+			DuskNeedItems_.Add(p1.DuskNeedItems_);
 		}
 		if (GodNeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			GodNeedItems_ = CommonFields.TempItemInfos;
-			GodNeedItems_.Add(_1.GodNeedItems_);
+			GodNeedItems_.Add(p1.GodNeedItems_);
 			if (GodNeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -452,12 +452,12 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 		}
 		else
 		{
-			GodNeedItems_.Add(_1.GodNeedItems_);
+			GodNeedItems_.Add(p1.GodNeedItems_);
 		}
 		if (DemonNeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			DemonNeedItems_ = CommonFields.TempItemInfos;
-			DemonNeedItems_.Add(_1.DemonNeedItems_);
+			DemonNeedItems_.Add(p1.DemonNeedItems_);
 			if (DemonNeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -469,12 +469,12 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 		}
 		else
 		{
-			DemonNeedItems_.Add(_1.DemonNeedItems_);
+			DemonNeedItems_.Add(p1.DemonNeedItems_);
 		}
 		if (Properties_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			Properties_ = CommonFields.TempCommonPropertyInfos;
-			Properties_.Add(_1.Properties_);
+			Properties_.Add(p1.Properties_);
 			if (Properties_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -486,30 +486,30 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 		}
 		else
 		{
-			Properties_.Add(_1.Properties_);
+			Properties_.Add(p1.Properties_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (LightNeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					LightNeedItems_ = CommonFields.TempItemInfos;
-					LightNeedItems_.AddEntriesFrom(_1, _repeated_LightNeedItems_codec);
+					LightNeedItems_.AddEntriesFrom(p1, _repeated_LightNeedItems_codec);
 					if (LightNeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -521,14 +521,14 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 				}
 				else
 				{
-					LightNeedItems_.AddEntriesFrom(_1, _repeated_LightNeedItems_codec);
+					LightNeedItems_.AddEntriesFrom(p1, _repeated_LightNeedItems_codec);
 				}
 				break;
 			case 34u:
 				if (ShadowNeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					ShadowNeedItems_ = CommonFields.TempItemInfos;
-					ShadowNeedItems_.AddEntriesFrom(_1, _repeated_ShadowNeedItems_codec);
+					ShadowNeedItems_.AddEntriesFrom(p1, _repeated_ShadowNeedItems_codec);
 					if (ShadowNeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -540,14 +540,14 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 				}
 				else
 				{
-					ShadowNeedItems_.AddEntriesFrom(_1, _repeated_ShadowNeedItems_codec);
+					ShadowNeedItems_.AddEntriesFrom(p1, _repeated_ShadowNeedItems_codec);
 				}
 				break;
 			case 42u:
 				if (NoneNeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					NoneNeedItems_ = CommonFields.TempItemInfos;
-					NoneNeedItems_.AddEntriesFrom(_1, _repeated_NoneNeedItems_codec);
+					NoneNeedItems_.AddEntriesFrom(p1, _repeated_NoneNeedItems_codec);
 					if (NoneNeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -559,14 +559,14 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 				}
 				else
 				{
-					NoneNeedItems_.AddEntriesFrom(_1, _repeated_NoneNeedItems_codec);
+					NoneNeedItems_.AddEntriesFrom(p1, _repeated_NoneNeedItems_codec);
 				}
 				break;
 			case 50u:
 				if (FireNeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					FireNeedItems_ = CommonFields.TempItemInfos;
-					FireNeedItems_.AddEntriesFrom(_1, _repeated_FireNeedItems_codec);
+					FireNeedItems_.AddEntriesFrom(p1, _repeated_FireNeedItems_codec);
 					if (FireNeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -578,14 +578,14 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 				}
 				else
 				{
-					FireNeedItems_.AddEntriesFrom(_1, _repeated_FireNeedItems_codec);
+					FireNeedItems_.AddEntriesFrom(p1, _repeated_FireNeedItems_codec);
 				}
 				break;
 			case 58u:
 				if (IceNeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					IceNeedItems_ = CommonFields.TempItemInfos;
-					IceNeedItems_.AddEntriesFrom(_1, _repeated_IceNeedItems_codec);
+					IceNeedItems_.AddEntriesFrom(p1, _repeated_IceNeedItems_codec);
 					if (IceNeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -597,14 +597,14 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 				}
 				else
 				{
-					IceNeedItems_.AddEntriesFrom(_1, _repeated_IceNeedItems_codec);
+					IceNeedItems_.AddEntriesFrom(p1, _repeated_IceNeedItems_codec);
 				}
 				break;
 			case 66u:
 				if (ElectricityNeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					ElectricityNeedItems_ = CommonFields.TempItemInfos;
-					ElectricityNeedItems_.AddEntriesFrom(_1, _repeated_ElectricityNeedItems_codec);
+					ElectricityNeedItems_.AddEntriesFrom(p1, _repeated_ElectricityNeedItems_codec);
 					if (ElectricityNeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -616,14 +616,14 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 				}
 				else
 				{
-					ElectricityNeedItems_.AddEntriesFrom(_1, _repeated_ElectricityNeedItems_codec);
+					ElectricityNeedItems_.AddEntriesFrom(p1, _repeated_ElectricityNeedItems_codec);
 				}
 				break;
 			case 74u:
 				if (DuskNeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					DuskNeedItems_ = CommonFields.TempItemInfos;
-					DuskNeedItems_.AddEntriesFrom(_1, _repeated_DuskNeedItems_codec);
+					DuskNeedItems_.AddEntriesFrom(p1, _repeated_DuskNeedItems_codec);
 					if (DuskNeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -635,14 +635,14 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 				}
 				else
 				{
-					DuskNeedItems_.AddEntriesFrom(_1, _repeated_DuskNeedItems_codec);
+					DuskNeedItems_.AddEntriesFrom(p1, _repeated_DuskNeedItems_codec);
 				}
 				break;
 			case 82u:
 				if (GodNeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					GodNeedItems_ = CommonFields.TempItemInfos;
-					GodNeedItems_.AddEntriesFrom(_1, _repeated_GodNeedItems_codec);
+					GodNeedItems_.AddEntriesFrom(p1, _repeated_GodNeedItems_codec);
 					if (GodNeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -654,14 +654,14 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 				}
 				else
 				{
-					GodNeedItems_.AddEntriesFrom(_1, _repeated_GodNeedItems_codec);
+					GodNeedItems_.AddEntriesFrom(p1, _repeated_GodNeedItems_codec);
 				}
 				break;
 			case 90u:
 				if (DemonNeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					DemonNeedItems_ = CommonFields.TempItemInfos;
-					DemonNeedItems_.AddEntriesFrom(_1, _repeated_DemonNeedItems_codec);
+					DemonNeedItems_.AddEntriesFrom(p1, _repeated_DemonNeedItems_codec);
 					if (DemonNeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -673,14 +673,14 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 				}
 				else
 				{
-					DemonNeedItems_.AddEntriesFrom(_1, _repeated_DemonNeedItems_codec);
+					DemonNeedItems_.AddEntriesFrom(p1, _repeated_DemonNeedItems_codec);
 				}
 				break;
 			case 98u:
 				if (Properties_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					Properties_ = CommonFields.TempCommonPropertyInfos;
-					Properties_.AddEntriesFrom(_1, _repeated_Properties_codec);
+					Properties_.AddEntriesFrom(p1, _repeated_Properties_codec);
 					if (Properties_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -692,7 +692,7 @@ public sealed class ConfigDataWeaponEnhanceInfo : IMessage<ConfigDataWeaponEnhan
 				}
 				else
 				{
-					Properties_.AddEntriesFrom(_1, _repeated_Properties_codec);
+					Properties_.AddEntriesFrom(p1, _repeated_Properties_codec);
 				}
 				break;
 			}

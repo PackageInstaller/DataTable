@@ -8,8 +8,8 @@ namespace BlackJack.ConfigData;
 
 public class StringTableManager : StringTableManagerBase, IStringTableProvider
 {
-	public StringTableManager(ClientConfigDataLoaderBase _1)
-		: base(_1)
+	public StringTableManager(ClientConfigDataLoaderBase p1)
+		: base(p1)
 	{
 		GameClientSetting gameClientSetting = GameManager.Instance.GameClientSetting;
 		List<string> localizationList = gameClientSetting.StringTableSetting.LocalizationList;
@@ -17,12 +17,12 @@ public class StringTableManager : StringTableManagerBase, IStringTableProvider
 		m_isInitLoadDefaultStringTable = gameClientSetting.StringTableSetting.InitLoadDefaultStringTable;
 	}
 
-	public override void SetLocalization(string _1)
+	public override void SetLocalization(string p1)
 	{
-		if (!string.IsNullOrEmpty(_1) && m_localizationList.Contains(_1) && !(m_currLocalization == _1))
+		if (!string.IsNullOrEmpty(p1) && m_localizationList.Contains(p1) && !(m_currLocalization == p1))
 		{
 			ClearCurrentLocalizeion();
-			m_currLocalization = _1;
+			m_currLocalization = p1;
 			if (m_isInitLoadDefaultStringTable)
 			{
 				InitDefaultStringTable();
@@ -36,12 +36,12 @@ public class StringTableManager : StringTableManagerBase, IStringTableProvider
 		{
 		case "CN":
 		{
-			string text5 = "ConfigDataST_CN";
-			string text6 = "ConfigData00";
+			string text3 = "ConfigDataST_CN";
+			string p3 = "ConfigData00";
 			{
-				foreach (string item in m_configLoader.GetLazyLoadConfigAssetNameListByConfigDataName(text6, text5))
+				foreach (string item in m_configLoader.GetLazyLoadConfigAssetNameListByConfigDataName(p3, text3))
 				{
-					if (!m_configLoader.LoadLazyLoadConfigDataAsset(text5, item))
+					if (!m_configLoader.LoadLazyLoadConfigDataAsset(text3, item))
 					{
 						Debug.LogWarning(StrExt.Format("InitDefaultStringTable Error: localization:{0} fileName:{1} load failed", m_currLocalization, item));
 					}
@@ -51,12 +51,12 @@ public class StringTableManager : StringTableManagerBase, IStringTableProvider
 		}
 		case "EN":
 		{
-			string text3 = "ConfigDataST_EN";
-			string text4 = "ConfigData00";
+			string text2 = "ConfigDataST_EN";
+			string p2 = "ConfigData00";
 			{
-				foreach (string item2 in m_configLoader.GetLazyLoadConfigAssetNameListByConfigDataName(text4, text3))
+				foreach (string item2 in m_configLoader.GetLazyLoadConfigAssetNameListByConfigDataName(p2, text2))
 				{
-					if (!m_configLoader.LoadLazyLoadConfigDataAsset(text3, item2))
+					if (!m_configLoader.LoadLazyLoadConfigDataAsset(text2, item2))
 					{
 						Debug.LogWarning(StrExt.Format("InitDefaultStringTable Error: localization:{0} fileName:{1} load failed", m_currLocalization, item2));
 					}
@@ -67,9 +67,9 @@ public class StringTableManager : StringTableManagerBase, IStringTableProvider
 		case "TW":
 		{
 			string text = "ConfigDataST_TW";
-			string text2 = "ConfigData00";
+			string p = "ConfigData00";
 			{
-				foreach (string item3 in m_configLoader.GetLazyLoadConfigAssetNameListByConfigDataName(text2, text))
+				foreach (string item3 in m_configLoader.GetLazyLoadConfigAssetNameListByConfigDataName(p, text))
 				{
 					if (!m_configLoader.LoadLazyLoadConfigDataAsset(text, item3))
 					{
@@ -96,11 +96,11 @@ public class StringTableManager : StringTableManagerBase, IStringTableProvider
 		{
 		case "CN":
 		{
-			string text3 = "ConfigDataST_CN";
-			string text4 = "ConfigData00";
-			foreach (string item in m_configLoader.GetLazyLoadConfigAssetNameListByConfigDataName(text4, text3))
+			string text2 = "ConfigDataST_CN";
+			string p2 = "ConfigData00";
+			foreach (string item in m_configLoader.GetLazyLoadConfigAssetNameListByConfigDataName(p2, text2))
 			{
-				ClientConfigDataLoaderBase.LazyLoadConfigAssetInfo lazyLoadConfigAssetInfo2 = (m_configLoader as ClientConfigDataLoader).GetLazyLoadConfigAssetInfo(text3, item);
+				ClientConfigDataLoaderBase.LazyLoadConfigAssetInfo lazyLoadConfigAssetInfo2 = (m_configLoader as ClientConfigDataLoader).GetLazyLoadConfigAssetInfo(text2, item);
 				if (lazyLoadConfigAssetInfo2 != null)
 				{
 					lazyLoadConfigAssetInfo2.m_state = ClientConfigDataLoaderBase.LazyLoadConfigAsssetState.Unload;
@@ -111,11 +111,11 @@ public class StringTableManager : StringTableManagerBase, IStringTableProvider
 		}
 		case "EN":
 		{
-			string text5 = "ConfigDataST_EN";
-			string text6 = "ConfigData00";
-			foreach (string item2 in m_configLoader.GetLazyLoadConfigAssetNameListByConfigDataName(text6, text5))
+			string text3 = "ConfigDataST_EN";
+			string p3 = "ConfigData00";
+			foreach (string item2 in m_configLoader.GetLazyLoadConfigAssetNameListByConfigDataName(p3, text3))
 			{
-				ClientConfigDataLoaderBase.LazyLoadConfigAssetInfo lazyLoadConfigAssetInfo3 = (m_configLoader as ClientConfigDataLoader).GetLazyLoadConfigAssetInfo(text5, item2);
+				ClientConfigDataLoaderBase.LazyLoadConfigAssetInfo lazyLoadConfigAssetInfo3 = (m_configLoader as ClientConfigDataLoader).GetLazyLoadConfigAssetInfo(text3, item2);
 				if (lazyLoadConfigAssetInfo3 != null)
 				{
 					lazyLoadConfigAssetInfo3.m_state = ClientConfigDataLoaderBase.LazyLoadConfigAsssetState.Unload;
@@ -127,8 +127,8 @@ public class StringTableManager : StringTableManagerBase, IStringTableProvider
 		case "TW":
 		{
 			string text = "ConfigDataST_TW";
-			string text2 = "ConfigData00";
-			foreach (string item3 in m_configLoader.GetLazyLoadConfigAssetNameListByConfigDataName(text2, text))
+			string p = "ConfigData00";
+			foreach (string item3 in m_configLoader.GetLazyLoadConfigAssetNameListByConfigDataName(p, text))
 			{
 				ClientConfigDataLoaderBase.LazyLoadConfigAssetInfo lazyLoadConfigAssetInfo = (m_configLoader as ClientConfigDataLoader).GetLazyLoadConfigAssetInfo(text, item3);
 				if (lazyLoadConfigAssetInfo != null)
@@ -146,23 +146,23 @@ public class StringTableManager : StringTableManagerBase, IStringTableProvider
 		m_currLocalization = "";
 	}
 
-	public override string GetStringInDefaultStringTable(string _1)
+	public override string GetStringInDefaultStringTable(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return string.Empty;
 		}
-		return GetStringInST(_1);
+		return GetStringInST(p1);
 	}
 
-	public string GetStringInST(string _1)
+	public string GetStringInST(string p1)
 	{
-		ParseStringKey(_1, out var _, out var _3);
+		ParseStringKey(p1, out var _, out var p3);
 		switch (m_currLocalization)
 		{
 		case "CN":
 		{
-			ConfigDataST_CN configDataST_CN = (m_configLoader as IConfigDataLoader).GetConfigDataST_CN(_3);
+			ConfigDataST_CN configDataST_CN = (m_configLoader as IConfigDataLoader).GetConfigDataST_CN(p3);
 			if (configDataST_CN != null)
 			{
 				return configDataST_CN.Value;
@@ -171,7 +171,7 @@ public class StringTableManager : StringTableManagerBase, IStringTableProvider
 		}
 		case "EN":
 		{
-			ConfigDataST_EN configDataST_EN = (m_configLoader as IConfigDataLoader).GetConfigDataST_EN(_3);
+			ConfigDataST_EN configDataST_EN = (m_configLoader as IConfigDataLoader).GetConfigDataST_EN(p3);
 			if (configDataST_EN != null)
 			{
 				return configDataST_EN.Value;
@@ -180,7 +180,7 @@ public class StringTableManager : StringTableManagerBase, IStringTableProvider
 		}
 		case "TW":
 		{
-			ConfigDataST_TW configDataST_TW = (m_configLoader as IConfigDataLoader).GetConfigDataST_TW(_3);
+			ConfigDataST_TW configDataST_TW = (m_configLoader as IConfigDataLoader).GetConfigDataST_TW(p3);
 			if (configDataST_TW != null)
 			{
 				return configDataST_TW.Value;
@@ -191,27 +191,27 @@ public class StringTableManager : StringTableManagerBase, IStringTableProvider
 		return "";
 	}
 
-	private void ParseStringKey(string _1, out string _1, out int _1)
+	private void ParseStringKey(string p1, out string p2, out int p3)
 	{
-		int num = _1.IndexOf(':');
-		_1 = string.Empty;
-		_1 = 0;
-		if (num <= 0 || num == _1.Length - 1)
+		int num = p1.IndexOf(':');
+		p2 = string.Empty;
+		p3 = 0;
+		if (num <= 0 || num == p1.Length - 1)
 		{
-			Debug.LogError(StrExt.Format("ParseStringKey error: key{0} format error", _1));
+			Debug.LogError(StrExt.Format("ParseStringKey error: key{0} format error", p1));
 			return;
 		}
 		int num2 = 0;
-		for (int i = num + 1; i < _1.Length; i++)
+		for (int i = num + 1; i < p1.Length; i++)
 		{
-			char c = _1.get_Chars(i);
+			char c = p1.get_Chars(i);
 			if (c < '0' || c > '9')
 			{
-				Debug.LogError(StrExt.Format("ParseStringKey error: key{0} contains invalid character", _1));
+				Debug.LogError(StrExt.Format("ParseStringKey error: key{0} contains invalid character", p1));
 				return;
 			}
 			num2 = num2 * 10 + (c - 48);
 		}
-		_1 = num2;
+		p3 = num2;
 	}
 }

@@ -94,10 +94,10 @@ public class CookingGameMenuItemUIController : UIControllerBase
 		});
 		m_specialItemBtn.onClick.AddListener(() =>
 		{
-			if (!PlayerPrefs.HasKey($"{GameStaticVar.gamePlayer._0024ojD()}_{m_foodCfg.ID}"))
+			if (!PlayerPrefs.HasKey($"{GameStaticVar.gamePlayer._0024qkD()}_{m_foodCfg.ID}"))
 			{
-				PlayerPrefs.SetInt($"{GameStaticVar.gamePlayer._0024ojD()}_{m_foodCfg.ID}", 1);
-				Singleton<RedPointSystem>.Instance._0024ppb(m_redPoint.msTreeNodeName, 0);
+				PlayerPrefs.SetInt($"{GameStaticVar.gamePlayer._0024qkD()}_{m_foodCfg.ID}", 1);
+				Singleton<RedPointSystem>.Instance._0024WPb(m_redPoint.msTreeNodeName, 0);
 			}
 			if (EventOnSecretRecipeIconClicked != null)
 			{
@@ -119,13 +119,13 @@ public class CookingGameMenuItemUIController : UIControllerBase
 		m_itemDummyList.Add(m_itemDummy4);
 	}
 
-	public void UpdateView(ConfigDataFoodInfo _1, CookingHomeBuilding _1)
+	public void UpdateView(ConfigDataFoodInfo p1, CookingHomeBuilding p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_foodCfg = _1;
+			m_foodCfg = p1;
 			m_state.SetToUIStateExtra("Normal");
-			if (_1.IsPreciousUnlockedDelicious(_1.ID))
+			if (p2.IsPreciousUnlockedDelicious(p1.ID))
 			{
 				m_specialItemState.SetToUIStateExtra("Show");
 			}
@@ -133,23 +133,23 @@ public class CookingGameMenuItemUIController : UIControllerBase
 			{
 				m_specialItemState.SetToUIStateExtra("Grey");
 			}
-			m_titleText.text = ConfigDataUtils._0024MGb(_1.DishNameStrKey);
-			string itemIcon = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ID).ItemIcon;
+			m_titleText.text = ConfigDataUtils._0024Shb(p1.DishNameStrKey);
+			string itemIcon = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.ID).ItemIcon;
 			m_iconImage.sprite = AssetUtility.GetSprite(itemIcon);
-			m_proficiencyText.text = $"{_1.GetFoodKnackCount(_1.ID)}%";
-			UpdateEnergyText(_1, _1);
-			UpdateMaterials(_1.Materials);
+			m_proficiencyText.text = $"{p2.GetFoodKnackCount(p1.ID)}%";
+			UpdateEnergyText(p1, p2);
+			UpdateMaterials(p1.Materials);
 			UpdateRedPoint();
 		}
 	}
 
-	public void InitItemIconController(Action<UIControllerBase> _1 = null)
+	public void InitItemIconController(Action<UIControllerBase> p1 = null)
 	{
 		m_itemList.Clear();
-		CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(m_itemDummy1.transform, _1: true, _1: false, _1);
-		CommonItemIconUIController item2 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy2.transform, _1: true, _1: false, _1);
-		CommonItemIconUIController item3 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy3.transform, _1: true, _1: false, _1);
-		CommonItemIconUIController item4 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy4.transform, _1: true, _1: false, _1);
+		CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(m_itemDummy1.transform, p2: true, p3: false, p1);
+		CommonItemIconUIController item2 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy2.transform, p2: true, p3: false, p1);
+		CommonItemIconUIController item3 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy3.transform, p2: true, p3: false, p1);
+		CommonItemIconUIController item4 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy4.transform, p2: true, p3: false, p1);
 		m_itemList.Add(item);
 		m_itemList.Add(item2);
 		m_itemList.Add(item3);
@@ -166,37 +166,37 @@ public class CookingGameMenuItemUIController : UIControllerBase
 		m_state.SetToUIStateExtra("Normal");
 	}
 
-	private void UpdateEnergyText(ConfigDataFoodInfo _1, CookingHomeBuilding _1)
+	private void UpdateEnergyText(ConfigDataFoodInfo p1, CookingHomeBuilding p2)
 	{
-		int normalEnergyVal = _1.NormalEnergyVal;
+		int normalEnergyVal = p1.NormalEnergyVal;
 		m_energyText.text = normalEnergyVal.ToString();
 	}
 
-	private void UpdateMaterials(List<ItemInfo> _1)
+	private void UpdateMaterials(List<ItemInfo> p1)
 	{
 		for (int i = 0; i < m_itemList.Count; i++)
 		{
-			if (i >= _1.Count)
+			if (i >= p1.Count)
 			{
-				m_itemList.get_Item(i).SetActiveSafely(_1: false);
-				m_countPairList.get_Item(i).SetActiveSafely(_1: false);
+				m_itemList.get_Item(i).SetActiveSafely(p2: false);
+				m_countPairList.get_Item(i).SetActiveSafely(p2: false);
 				continue;
 			}
-			m_countPairList.get_Item(i).SetActiveSafely(_1: true);
+			m_countPairList.get_Item(i).SetActiveSafely(p2: true);
 			m_countPairList.get_Item(i).transform.SetAsLastSibling();
-			ItemInfo itemInfo = _1.get_Item(i);
-			m_itemList.get_Item(i).SetItemInfo(itemInfo, _1: false);
-			int num = GameStaticVar.gamePlayer._0024rtd(itemInfo.ItemType, itemInfo.ItemId);
+			ItemInfo itemInfo = p1.get_Item(i);
+			m_itemList.get_Item(i).SetItemInfo(itemInfo, p2: false);
+			int num = GameStaticVar.gamePlayer._0024tud(itemInfo.ItemType, itemInfo.ItemId);
 			Math.Min(num, 99);
 			int count = itemInfo.Count;
-			string text = string.Format((num >= count) ? s_normalNeedHasPairFormat : s_lackNeedHasPairFormat, num, count);
-			m_decorationList.get_Item(i).UpdateDecoration(text, num < count);
+			string p2 = string.Format((num >= count) ? s_normalNeedHasPairFormat : s_lackNeedHasPairFormat, num, count);
+			m_decorationList.get_Item(i).UpdateDecoration(p2, num < count);
 		}
 	}
 
 	private void UpdateRedPoint()
 	{
-		m_redPoint._0024Gpb(0, m_foodCfg.ID.ToString());
-		m_redPoint._0024Fpb();
+		m_redPoint._0024oPb(0, m_foodCfg.ID.ToString());
+		m_redPoint._0024nPb();
 	}
 }

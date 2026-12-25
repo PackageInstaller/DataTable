@@ -91,17 +91,17 @@ public class GuildBattleGradeSettleUIController : UIControllerBase
 		m_starCtrl = GameObjectUtility.AddControllerToGameObject<GuildBattleGradeSettleStarGroupUIController>(m_starRoot);
 	}
 
-	public void SetShowEndButtonShowOrHide(bool _1)
+	public void SetShowEndButtonShowOrHide(bool p1)
 	{
-		m_showEndButton.SetActiveSafely(_1);
+		m_showEndButton.SetActiveSafely(p1);
 	}
 
-	public UIProcess GetShowOrHideUIProcess(bool _1)
+	public UIProcess GetShowOrHideUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close"));
 	}
 
-	public void StartGradeChangeAni(Action _1)
+	public void StartGradeChangeAni(Action p1)
 	{
 		if (m_curGrade == m_preGrade && m_preStarCount == m_curStarCount)
 		{
@@ -109,11 +109,11 @@ public class GuildBattleGradeSettleUIController : UIControllerBase
 			{
 				m_gradeChangeProcessList.Clear();
 				m_gradeChangeProcessList.AddRange(GetGradeProtectUIProcess());
-				StartCoroutine(PlayGradeChangeProcess(_1));
+				StartCoroutine(PlayGradeChangeProcess(p1));
 			}
 			else
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 			return;
 		}
@@ -128,15 +128,15 @@ public class GuildBattleGradeSettleUIController : UIControllerBase
 			{
 				m_gradeChangeProcessList.AddRange(GetGradeProtectUIProcess());
 			}
-			StartCoroutine(PlayGradeChangeProcess(_1));
+			StartCoroutine(PlayGradeChangeProcess(p1));
 		}
 		else
 		{
 			m_gradeChangeProcessList.Add(UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_gradeLevelStateCtrl, (m_curGrade > m_preGrade) ? "LevelUp" : "LevelDown")));
 			m_gradeChangeProcessList.AddRange(GetGradeIconChangeUIProcess());
-			int num2 = ((m_preGrade >= m_curGrade) ? ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int)m_curGrade).StarLimit : 0);
-			m_gradeChangeProcessList.AddRange(m_starCtrl.GetStarChangeProcess(m_curStarCount, num2, m_preScore < m_curScore));
-			StartCoroutine(PlayGradeChangeProcess(_1));
+			int p2 = ((m_preGrade >= m_curGrade) ? ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int)m_curGrade).StarLimit : 0);
+			m_gradeChangeProcessList.AddRange(m_starCtrl.GetStarChangeProcess(m_curStarCount, p2, m_preScore < m_curScore));
+			StartCoroutine(PlayGradeChangeProcess(p1));
 		}
 	}
 
@@ -149,63 +149,63 @@ public class GuildBattleGradeSettleUIController : UIControllerBase
 		}
 	}
 
-	public void SetMainState(bool _1, Action _1)
+	public void SetMainState(bool p1, Action p2)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2: false, p3: true, (bool flag) =>
 		{
-			_1();
+			p2();
 		});
 	}
 
-	public void SetShowEndState(Action _1)
+	public void SetShowEndState(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: true, _1: false, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: true, p3: false, (bool flag) =>
 		{
-			_1();
+			p1();
 		});
 	}
 
-	public void UpdatePanel(int _1, int _1, int _1, GuildBattleGetRewardState _1, int _1)
+	public void UpdatePanel(int p1, int p2, int p3, GuildBattleGetRewardState p4, int p5)
 	{
-		m_leftProtectTimes = _1;
-		m_gradeProtectStateCtrl.SetToUIStateExtra("Close", true);
-		m_gradeLevelStateCtrl.SetToUIStateExtra("Empty", true);
-		m_preScore = _1;
-		m_curScore = _1;
-		GuildBattleUtil.ParseGradeScore(_1, out m_preGrade, out m_preStarCount);
-		GuildBattleUtil.ParseGradeScore(_1, out m_curGrade, out m_curStarCount);
-		m_rankText.text = UIUtility.GetComplexChineseNumber(_1 + 1);
+		m_leftProtectTimes = p5;
+		m_gradeProtectStateCtrl.SetToUIStateExtra("Close", p2: true);
+		m_gradeLevelStateCtrl.SetToUIStateExtra("Empty", p2: true);
+		m_preScore = p2;
+		m_curScore = p3;
+		GuildBattleUtil.ParseGradeScore(p2, out m_preGrade, out m_preStarCount);
+		GuildBattleUtil.ParseGradeScore(p3, out m_curGrade, out m_curStarCount);
+		m_rankText.text = UIUtility.GetComplexChineseNumber(p1 + 1);
 		m_preGradeImage.sprite = AssetUtility.GetSprite(GuildBattleUtil.GetGradeIconResPath(m_preGrade));
 		m_curGradeImage.sprite = AssetUtility.GetSprite(GuildBattleUtil.GetGradeIconResPath(m_curGrade));
-		m_preGradeImage.SetActiveSafely(_1: true);
+		m_preGradeImage.SetActiveSafely(p2: true);
 		m_preGradeImage.gameObject.GetComponent<RectTransform>().localScale = Vector3.one;
-		m_curGradeImage.SetActiveSafely(_1: false);
+		m_curGradeImage.SetActiveSafely(p2: false);
 		UpdateStar(m_preGrade, m_preStarCount);
 		ConfigDataGuildBattleGradeInfo configDataGuildBattleGradeInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int)m_preGrade);
-		if (configDataGuildBattleGradeInfo != null && configDataGuildBattleGradeInfo.BalanceList != null && configDataGuildBattleGradeInfo.BalanceList.Count > _1)
+		if (configDataGuildBattleGradeInfo != null && configDataGuildBattleGradeInfo.BalanceList != null && configDataGuildBattleGradeInfo.BalanceList.Count > p1)
 		{
-			m_starShouldChangeCount = configDataGuildBattleGradeInfo.BalanceList.get_Item(_1);
+			m_starShouldChangeCount = configDataGuildBattleGradeInfo.BalanceList.get_Item(p1);
 		}
-		m_protectRemainTimeText.text = (_1 + 1).ToString();
+		m_protectRemainTimeText.text = (p5 + 1).ToString();
 		if (m_preGrade == GuildBattleGrade.GuildBattleGrade_Bronze && m_preStarCount <= 0 && m_starShouldChangeCount < 0)
 		{
-			m_starCanNotChangeTip.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleGradeCanNotDownTip);
+			m_starCanNotChangeTip.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleGradeCanNotDownTip);
 		}
 		else if (m_preGrade == GuildBattleGrade.GuildBattleGrade_Peak && m_preStarCount >= 5 && m_starShouldChangeCount > 0)
 		{
-			m_starCanNotChangeTip.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleGradeCanNotUpTip);
+			m_starCanNotChangeTip.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleGradeCanNotUpTip);
 		}
 		m_plusStarText.text = string.Format((m_starShouldChangeCount >= 0) ? "+{0}" : "{0}", m_starShouldChangeCount);
-		m_plusStarCtrl.SetToUIStateExtra("Show", true);
-		m_clickTip.text = _1 switch
+		m_plusStarCtrl.SetToUIStateExtra("Show", p2: true);
+		m_clickTip.text = p4 switch
 		{
-			GuildBattleGetRewardState.AlreadyGet => ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleGottenSeasonRewardTip), 
-			GuildBattleGetRewardState.CanGet => ConfigDataUtils._0024nGb(StringTableId.StringTableId_ClickAndGetRewardTip), 
-			_ => ConfigDataUtils._0024nGb(StringTableId.StringTableId_ClickAndContinueTip), 
+			GuildBattleGetRewardState.AlreadyGet => ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleGottenSeasonRewardTip), 
+			GuildBattleGetRewardState.CanGet => ConfigDataUtils._0024thb(StringTableId.StringTableId_ClickAndGetRewardTip), 
+			_ => ConfigDataUtils._0024thb(StringTableId.StringTableId_ClickAndContinueTip), 
 		};
 	}
 
-	private IEnumerator PlayGradeChangeProcess(Action _1)
+	private IEnumerator PlayGradeChangeProcess(Action p1)
 	{
 		m_isPlayingGradeChange = true;
 		int i = 0;
@@ -220,13 +220,13 @@ public class GuildBattleGradeSettleUIController : UIControllerBase
 					m_gradeChangeProcessList.get_Item(i).Stop();
 				}
 				RefreshGradeInfo();
-				_1?.Invoke();
+				p1?.Invoke();
 				yield break;
 			}
 			if (canPush)
 			{
 				canPush = false;
-				m_gradeChangeProcessList.get_Item(i).Start(delegate
+				m_gradeChangeProcessList.get_Item(i).Start((UIProcess uIProcess, bool flag) =>
 				{
 					canPush = true;
 					i++;
@@ -235,7 +235,7 @@ public class GuildBattleGradeSettleUIController : UIControllerBase
 			yield return null;
 		}
 		m_isPlayingGradeChange = false;
-		_1?.Invoke();
+		p1?.Invoke();
 	}
 
 	private List<UIProcess> GetGradeIconChangeUIProcess()
@@ -251,50 +251,50 @@ public class GuildBattleGradeSettleUIController : UIControllerBase
 	{
 		List<UIProcess> list = new List<UIProcess>();
 		CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_gradeProtectStateCtrl, "Show"));
-		commonUIStateEffectProcess.AddChild(UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		commonUIStateEffectProcess.AddChild(UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
-			m_plusStarCtrl.SetToUIStateExtra("Down", true);
-			action?.Invoke(obj: true);
+			m_plusStarCtrl.SetToUIStateExtra("Down", p2: true);
+			p1?.Invoke(obj: true);
 		}));
 		list.Add(commonUIStateEffectProcess);
-		list.Add(UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		list.Add(UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			m_protectRemainTimeText.text = m_leftProtectTimes.ToString();
-			action?.Invoke(obj: true);
+			p1?.Invoke(obj: true);
 		}));
 		return list;
 	}
 
-	private void OnGuildChangeCloseAniEnd(Action<bool> _1)
+	private void OnGuildChangeCloseAniEnd(Action<bool> p1)
 	{
-		UpdateStar(m_curGrade, (m_curGrade <= m_preGrade) ? GuildBattleUtil.GetGradeMaxStarCount(m_curGrade) : 0, _1: true);
-		_1?.Invoke(obj: true);
+		UpdateStar(m_curGrade, (m_curGrade <= m_preGrade) ? GuildBattleUtil.GetGradeMaxStarCount(m_curGrade) : 0, p3: true);
+		p1?.Invoke(obj: true);
 	}
 
 	private void RefreshGradeInfo()
 	{
-		m_gradeChangeStateCtrl.SetToUIStateExtra("Show", true);
-		UpdateStar(m_curGrade, m_curStarCount, _1: true);
+		m_gradeChangeStateCtrl.SetToUIStateExtra("Show", p2: true);
+		UpdateStar(m_curGrade, m_curStarCount, p3: true);
 		CommonUIStateController gradeLevelStateCtrl = m_gradeLevelStateCtrl;
-		string text;
+		string p;
 		if (m_preGrade == m_curGrade)
 		{
-			text = "Empty";
+			p = "Empty";
 		}
 		else
 		{
-			text = ((m_preGrade < m_curGrade) ? "LevelUp" : "LevelDown");
+			p = ((m_preGrade < m_curGrade) ? "LevelUp" : "LevelDown");
 		}
-		gradeLevelStateCtrl.SetToUIStateExtra(text, true);
+		gradeLevelStateCtrl.SetToUIStateExtra(p, p2: true);
 		bool flag = IsProtectGrade();
-		m_gradeProtectStateCtrl.SetToUIStateExtra(flag ? "Show" : "Close", true);
-		m_plusStarCtrl.SetToUIStateExtra((!flag) ? "Show" : "Down", true);
+		m_gradeProtectStateCtrl.SetToUIStateExtra(flag ? "Show" : "Close", p2: true);
+		m_plusStarCtrl.SetToUIStateExtra((!flag) ? "Show" : "Down", p2: true);
 		m_protectRemainTimeText.text = m_leftProtectTimes.ToString();
 	}
 
-	private void UpdateStar(GuildBattleGrade _1, int _1, bool _1 = false)
+	private void UpdateStar(GuildBattleGrade p1, int p2, bool p3 = false)
 	{
-		m_starCtrl.UpdateStar(_1, GuildBattleUtil.GetGradeMaxStarCount(_1), _1);
+		m_starCtrl.UpdateStar(p2, GuildBattleUtil.GetGradeMaxStarCount(p1), p3);
 	}
 
 	private bool IsProtectGrade()

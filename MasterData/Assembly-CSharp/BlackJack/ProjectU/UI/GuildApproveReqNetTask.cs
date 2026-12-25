@@ -7,9 +7,9 @@ public class GuildApproveReqNetTask : NetWorkTaskBase
 {
 	private string m_userId;
 
-	public GuildApproveReqNetTask(string _1)
+	public GuildApproveReqNetTask(string p1)
 	{
-		m_userId = _1;
+		m_userId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -42,9 +42,9 @@ public class GuildApproveReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnGuildApproveAck(int _1)
+	protected void OnGuildApproveAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

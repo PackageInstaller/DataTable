@@ -8,22 +8,22 @@ namespace BlackJack.ProjectU.Common;
 public class BotGameGSEntryInfo
 {
 	[CompilerGenerated]
-	private int _0024tAA;
+	private int _0024lbA;
 
 	[CompilerGenerated]
-	private bool _0024TAA;
+	private bool _0024LbA;
 
 	[CompilerGenerated]
-	private bool _0024uAA;
+	private bool _0024mbA;
 
 	[CompilerGenerated]
-	private int _0024UAA;
+	private int _0024MbA;
 
 	[CompilerGenerated]
-	private int _0024vAA;
+	private int _0024nbA;
 
 	[CompilerGenerated]
-	private ulong _0024VAA;
+	private ulong _0024NbA;
 
 	public Dictionary<int, bool> MissionRewardGet = new Dictionary<int, bool>();
 
@@ -32,25 +32,25 @@ public class BotGameGSEntryInfo
 	public BotGameDisplayInfo DisplayInfo = new BotGameDisplayInfo();
 
 	[CompilerGenerated]
-	private DateTime _0024wAA;
+	private DateTime _0024obA;
 
 	[CompilerGenerated]
-	private DateTime _0024WAA;
+	private DateTime _0024ObA;
 
 	[CompilerGenerated]
-	private ConfigDataBotGameEntryInfo _0024xAA;
+	private ConfigDataBotGameEntryInfo _0024pbA;
 
 	public int EntryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024tAA;
+			return _0024lbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tAA = value;
+			_0024lbA = value;
 		}
 	}
 
@@ -59,12 +59,12 @@ public class BotGameGSEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TAA;
+			return _0024LbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TAA = value;
+			_0024LbA = value;
 		}
 	}
 
@@ -73,12 +73,12 @@ public class BotGameGSEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024uAA;
+			return _0024mbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uAA = value;
+			_0024mbA = value;
 		}
 	}
 
@@ -87,12 +87,12 @@ public class BotGameGSEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UAA;
+			return _0024MbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UAA = value;
+			_0024MbA = value;
 		}
 	}
 
@@ -101,12 +101,12 @@ public class BotGameGSEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vAA;
+			return _0024nbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vAA = value;
+			_0024nbA = value;
 		}
 	}
 
@@ -115,12 +115,12 @@ public class BotGameGSEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VAA;
+			return _0024NbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VAA = value;
+			_0024NbA = value;
 		}
 	}
 
@@ -129,12 +129,12 @@ public class BotGameGSEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wAA;
+			return _0024obA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wAA = value;
+			_0024obA = value;
 		}
 	}
 
@@ -143,12 +143,12 @@ public class BotGameGSEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WAA;
+			return _0024ObA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WAA = value;
+			_0024ObA = value;
 		}
 	}
 
@@ -157,52 +157,52 @@ public class BotGameGSEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xAA;
+			return _0024pbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xAA = value;
+			_0024pbA = value;
 		}
 	}
 
-	public BotGameGSEntryInfo(int _1)
+	public BotGameGSEntryInfo(int p1)
 	{
-		EntryId = _1;
+		EntryId = p1;
 		IsJoin = false;
 		BattleRewardScore = 0;
 		HisBattleScore = 0;
-		Conf = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(_1);
+		Conf = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(p1);
 	}
 
-	public BotGameSeasonStage _0024tfb(DateTime _1)
+	public BotGameSeasonStage _0024zFb(DateTime p1)
 	{
-		if (_1 < MatchStartTime)
+		if (p1 < MatchStartTime)
 		{
 			return BotGameSeasonStage.WaitingStage;
 		}
-		if (_1 < _0024Tfb())
+		if (p1 < _0024ZFb())
 		{
 			return BotGameSeasonStage.MatchStage;
 		}
-		if (_1 < _0024ufb())
+		if (p1 < _0024agb())
 		{
 			return BotGameSeasonStage.BattleStage;
 		}
-		if (_1 < SeasonEndTime)
+		if (p1 < SeasonEndTime)
 		{
 			return BotGameSeasonStage.RewardStage;
 		}
 		return BotGameSeasonStage.EndStage;
 	}
 
-	public DateTime _0024Tfb()
+	public DateTime _0024ZFb()
 	{
 		return MatchStartTime.AddDays(Conf.MatchStageDays);
 	}
 
-	public DateTime _0024ufb()
+	public DateTime _0024agb()
 	{
-		return _0024Tfb().AddDays(Conf.BattleStageDays);
+		return _0024ZFb().AddDays(Conf.BattleStageDays);
 	}
 }

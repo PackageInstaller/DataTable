@@ -135,77 +135,77 @@ public class WishJewelryUIController : UIControllerBase
 			wishJewelryRewardItemUIController.EventOnItemClick += OnRewardItemClick;
 			m_rewardList.Add(wishJewelryRewardItemUIController);
 		}
-		m_rewardItemObj.SetActiveSafely(_1: false);
+		m_rewardItemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void InitPanel(int _1, List<int> _1)
+	public void InitPanel(int p1, List<int> p2)
 	{
 		for (int i = 0; i < m_poolTabList.Count; i++)
 		{
-			if (i < _1.Count)
+			if (i < p2.Count)
 			{
-				m_poolTabList.get_Item(i).SetActiveSafely(_1: true);
-				m_poolTabList.get_Item(i).Init(_1, _1.get_Item(i));
+				m_poolTabList.get_Item(i).SetActiveSafely(p2: true);
+				m_poolTabList.get_Item(i).Init(p1, p2.get_Item(i));
 				m_poolTabList.get_Item(i).EventOnItemClick += OnPoolTabClick;
 			}
 			else
 			{
-				m_poolTabList.get_Item(i).SetActiveSafely(_1: false);
+				m_poolTabList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	public void UpdatePanel(int _1, int _1, List<int> _1, int _1, int _1)
+	public void UpdatePanel(int p1, int p2, List<int> p3, int p4, int p5)
 	{
 		foreach (WishJewelryPoolTabUIController poolTab in m_poolTabList)
 		{
 			if (poolTab.gameObject.activeSelf)
 			{
-				poolTab.UpdateItem(_1);
+				poolTab.UpdateItem(p2);
 			}
 		}
-		WishJewelryPoolInfo poolInfo = WishJewelryUIUtil.GetPoolInfo(_1);
+		WishJewelryPoolInfo poolInfo = WishJewelryUIUtil.GetPoolInfo(p2);
 		for (int i = 0; i < m_rewardList.Count; i++)
 		{
-			if (i < _1.Count)
+			if (i < p3.Count)
 			{
-				bool flag = poolInfo.CurTrackItemId == _1.get_Item(i);
-				bool flag2 = poolInfo.SelectedCoreItemIds.Contains(_1.get_Item(i));
-				m_rewardList.get_Item(i).SetActiveSafely(_1: true);
-				m_rewardList.get_Item(i).UpdateItem(_1.get_Item(i));
-				m_rewardList.get_Item(i).RefreshItem(flag, flag2);
+				bool p6 = poolInfo.CurTrackItemId == p3.get_Item(i);
+				bool p7 = poolInfo.SelectedCoreItemIds.Contains(p3.get_Item(i));
+				m_rewardList.get_Item(i).SetActiveSafely(p2: true);
+				m_rewardList.get_Item(i).UpdateItem(p3.get_Item(i));
+				m_rewardList.get_Item(i).RefreshItem(p6, p7);
 			}
 			else
 			{
-				m_rewardList.get_Item(i).SetActiveSafely(_1: false);
+				m_rewardList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
-		bool flag3 = WishJewelryUIUtil.HasSelectJewelry(_1);
-		bool flag4 = WishJewelryUIUtil.CanSelectJewelry(_1);
-		bool flag5 = WishJewelryUIUtil.IsPoolClose(_1);
+		bool flag = WishJewelryUIUtil.HasSelectJewelry(p2);
+		bool flag2 = WishJewelryUIUtil.CanSelectJewelry(p2);
+		bool flag3 = WishJewelryUIUtil.IsPoolClose(p2);
 		CommonUIStateController buttonStateCtrl = m_buttonStateCtrl;
-		string text;
-		if (flag5)
+		string p8;
+		if (flag3)
 		{
-			text = "Got";
+			p8 = "Got";
 		}
 		else
 		{
-			text = ((flag3 || !flag4) ? "Both" : "One");
+			p8 = ((flag || !flag2) ? "Both" : "One");
 		}
-		buttonStateCtrl.SetToUIStateExtra(text);
-		m_changeSelectJewelryButton.SetActiveSafely(!flag5 & flag3);
-		m_changeSelectJewelryLeftTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_WishJewelryTrackLeftTimeTip), Mathf.Max(1, poolInfo.Config.TrackUpTimes - poolInfo.CurTrackSSRTimes)));
+		buttonStateCtrl.SetToUIStateExtra(p8);
+		m_changeSelectJewelryButton.SetActiveSafely(!flag3 & flag);
+		m_changeSelectJewelryLeftTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_WishJewelryTrackLeftTimeTip), Mathf.Max(1, poolInfo.Config.TrackUpTimes - poolInfo.CurTrackSSRTimes)));
 		m_leftTimeText.SetTextSafely(poolInfo.Config.GuaranteeTimes - poolInfo.CurGuaranteedTimes);
-		m_unlockPoolText.SetTextSafely($"{_1}/{_1}");
-		RefreshCurrency(_1, _1);
-		RefreshSummonGiftGroup(_1);
-		ConfigDataWishJewelryPoolInfo configDataWishJewelryPoolInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryPoolInfo(_1);
+		m_unlockPoolText.SetTextSafely($"{p4}/{p5}");
+		RefreshCurrency(p1, p2);
+		RefreshSummonGiftGroup(p1);
+		ConfigDataWishJewelryPoolInfo configDataWishJewelryPoolInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryPoolInfo(p2);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataWishJewelryPoolInfo.SingleConsumeItems.get_Item(0).ItemId);
 		m_oneButtonCurrencyIcon.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		m_tenButtonCurrencyIcon.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
@@ -213,70 +213,70 @@ public class WishJewelryUIController : UIControllerBase
 		m_tenButtonCurrencyNeedText.SetTextSafely($"{configDataItemInfo.ItemName}x{configDataWishJewelryPoolInfo.SingleConsumeItems.get_Item(0).Count * 5}");
 	}
 
-	public void RefreshCurrency(int _1, int _1)
+	public void RefreshCurrency(int p1, int p2)
 	{
-		ConfigDataWishJewelryPoolInfo configDataWishJewelryPoolInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryPoolInfo(_1);
+		ConfigDataWishJewelryPoolInfo configDataWishJewelryPoolInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryPoolInfo(p2);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataWishJewelryPoolInfo.SingleConsumeItems.get_Item(0).ItemId);
 		m_currencyImage2.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		if (configDataItemInfo.ItemType == ItemType.ItemType_Currency)
 		{
-			m_currencyCountText2.SetTextSafely(GameStaticVar.gamePlayer._0024ajD((CurrencyType)configDataItemInfo.ID).ToString());
+			m_currencyCountText2.SetTextSafely(GameStaticVar.gamePlayer._0024ckD((CurrencyType)configDataItemInfo.ID).ToString());
 		}
 		else
 		{
-			m_currencyCountText2.SetTextSafely(GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType).ToString());
+			m_currencyCountText2.SetTextSafely(GameStaticVar.gamePlayer._0024Sud(configDataItemInfo.ID, configDataItemInfo.ItemType).ToString());
 		}
-		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024ade(_1);
+		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024Iee(p1);
 		ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataWishJewelryOperationalInfo.SingleExtConsumeItems.get_Item(0).ItemId);
 		m_currencyImage.sprite = AssetUtility.GetSprite(configDataItemInfo2.ItemIcon);
 		if (configDataItemInfo2.ItemType == ItemType.ItemType_Currency)
 		{
-			m_currencyCountText.SetTextSafely(GameStaticVar.gamePlayer._0024ajD((CurrencyType)configDataItemInfo2.ID).ToString());
+			m_currencyCountText.SetTextSafely(GameStaticVar.gamePlayer._0024ckD((CurrencyType)configDataItemInfo2.ID).ToString());
 		}
 		else
 		{
-			m_currencyCountText.SetTextSafely(GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo2.ID, configDataItemInfo2.ItemType).ToString());
+			m_currencyCountText.SetTextSafely(GameStaticVar.gamePlayer._0024Sud(configDataItemInfo2.ID, configDataItemInfo2.ItemType).ToString());
 		}
-		m_crystalExchangeLeftTime.SetTextSafely(WishJewelryUIUtil.GetExtraDrawRemainTime(_1));
+		m_crystalExchangeLeftTime.SetTextSafely(WishJewelryUIUtil.GetExtraDrawRemainTime(p1));
 	}
 
-	public void RefreshSummonGiftGroup(int _1)
+	public void RefreshSummonGiftGroup(int p1)
 	{
-		bool flag = WishJewelryUIUtil.HasGiftItems(_1);
+		bool flag = WishJewelryUIUtil.HasGiftItems(p1);
 		m_summonGiftButton.SetActiveSafely(flag);
 		if (flag)
 		{
-			bool flag2 = WishJewelryUIUtil.CanClaimGiftItems(_1);
+			bool flag2 = WishJewelryUIUtil.CanClaimGiftItems(p1);
 			m_summonGiftStateCtrl.SetToUIStateExtra(flag2 ? "Normal" : "Completed");
 			m_summonGiftRedMark.SetActiveSafely(flag2);
 		}
 	}
 
-	public void ShowGetAni(int _1, List<WishJewelryRewardItemUIController> _1, List<int> _1, Action _1)
+	public void ShowGetAni(int p1, List<WishJewelryRewardItemUIController> p2, List<int> p3, Action p4)
 	{
 		StopAllCoroutines();
-		StartCoroutine(DoShowGetAni(_1, _1, _1, _1));
+		StartCoroutine(DoShowGetAni(p1, p2, p3, p4));
 	}
 
-	private IEnumerator DoShowGetAni(int _1, List<WishJewelryRewardItemUIController> _1, List<int> _1, Action _1)
+	private IEnumerator DoShowGetAni(int p1, List<WishJewelryRewardItemUIController> p2, List<int> p3, Action p4)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p2 == null || p2.Count == 0)
 		{
-			_1?.Invoke();
+			p4?.Invoke();
 			yield break;
 		}
 		List<int> winkIndexList = new List<int>();
-		if (_1.Count > _1)
+		if (p2.Count > p1)
 		{
-			foreach (WishJewelryRewardItemUIController item in _1)
+			foreach (WishJewelryRewardItemUIController item in p2)
 			{
-				if (_1.Contains(item.ItemId))
+				if (p3.Contains(item.ItemId))
 				{
-					winkIndexList.Add(_1.IndexOf(item));
+					winkIndexList.Add(p2.IndexOf(item));
 				}
 			}
 			List<int> list = new List<int>();
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p2.Count; i++)
 			{
 				if (!winkIndexList.Contains(i))
 				{
@@ -285,14 +285,14 @@ public class WishJewelryUIController : UIControllerBase
 			}
 			if (list.Count > 1)
 			{
-				list = GetRandomElements(list, _1 - winkIndexList.Count);
+				list = GetRandomElements(list, p1 - winkIndexList.Count);
 			}
 			winkIndexList.AddRange(list);
 			winkIndexList.Sort();
 		}
 		else
 		{
-			for (int j = 0; j < _1.Count; j++)
+			for (int j = 0; j < p2.Count; j++)
 			{
 				winkIndexList.Add(j);
 			}
@@ -300,8 +300,8 @@ public class WishJewelryUIController : UIControllerBase
 		for (int index = 0; index < winkIndexList.Count; index++)
 		{
 			int index2 = winkIndexList.get_Item(index);
-			WishJewelryRewardItemUIController itemCtrl = _1.get_Item(index2);
-			itemCtrl.SetAniState(_1: true, _1.Contains(itemCtrl.ItemId));
+			WishJewelryRewardItemUIController itemCtrl = p2.get_Item(index2);
+			itemCtrl.SetAniState(p1: true, p3.Contains(itemCtrl.ItemId));
 			float safeTime = 0f;
 			while (itemCtrl.DuringAniState() && safeTime < 1f)
 			{
@@ -309,24 +309,24 @@ public class WishJewelryUIController : UIControllerBase
 				yield return null;
 			}
 		}
-		_1?.Invoke();
+		p4?.Invoke();
 	}
 
-	public static List<int> GetRandomElements(List<int> _1, int _1)
+	public static List<int> GetRandomElements(List<int> p1, int p2)
 	{
-		if (_1 == null || _1 <= 0)
+		if (p1 == null || p2 <= 0)
 		{
 			return new List<int>();
 		}
 		System.Random random = new System.Random();
-		int count = _1.Count;
+		int count = p1.Count;
 		if (count == 0)
 		{
 			return new List<int>();
 		}
-		_1 = Math.Min(_1, count);
-		List<int> list = new List<int>(_1);
-		for (int i = 0; i < _1; i++)
+		p2 = Math.Min(p2, count);
+		List<int> list = new List<int>(p1);
+		for (int i = 0; i < p2; i++)
 		{
 			int index = random.Next(i, count);
 			int value = list.get_Item(i);
@@ -334,7 +334,7 @@ public class WishJewelryUIController : UIControllerBase
 			list.set_Item(index, value);
 		}
 		List<int> list2 = new List<int>();
-		for (int j = 0; j < _1; j++)
+		for (int j = 0; j < p2; j++)
 		{
 			list2.Add(list.get_Item(j));
 		}
@@ -355,19 +355,19 @@ public class WishJewelryUIController : UIControllerBase
 		return list;
 	}
 
-	private void OnPoolTabClick(int _1)
+	private void OnPoolTabClick(int p1)
 	{
 		if (EventOnPoolTabItemClick != null)
 		{
-			EventOnPoolTabItemClick(_1);
+			EventOnPoolTabItemClick(p1);
 		}
 	}
 
-	private void OnRewardItemClick(GameObject _1, int _1)
+	private void OnRewardItemClick(GameObject p1, int p2)
 	{
 		if (EventOnRewardItemClick != null)
 		{
-			EventOnRewardItemClick(_1, _1);
+			EventOnRewardItemClick(p1, p2);
 		}
 	}
 }

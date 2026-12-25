@@ -13,9 +13,9 @@ public static class SDKHelper
 	{
 		private static DateTime originTime = new DateTime(1970, 1, 1);
 
-		public static long From(DateTime _1)
+		public static long From(DateTime p1)
 		{
-			return (_1 - originTime).Ticks / 10000000;
+			return (p1 - originTime).Ticks / 10000000;
 		}
 	}
 
@@ -147,32 +147,32 @@ public static class SDKHelper
 		return true;
 	}
 
-	public static void SDKDebug(string _1, string _1 = "")
+	public static void SDKDebug(string p1, string p2 = "")
 	{
 		bool flag = IsUseSdk();
-		Debug.Log(string.Format("<color=yellow>SDKDebug: {0}    ----------------------------------    {1}</color>", flag.ToString(), _1 + ":" + _1));
+		Debug.Log(string.Format("<color=yellow>SDKDebug: {0}    ----------------------------------    {1}</color>", flag.ToString(), p1 + ":" + p2));
 		if (flag)
 		{
-			PDSDK.Instance.printGameEventLog(_1, _1);
+			PDSDK.Instance.printGameEventLog(p1, p2);
 		}
 		else
 		{
-			Debug.Log(_1 + ":" + _1);
+			Debug.Log(p1 + ":" + p2);
 		}
 	}
 
-	public static IEnumerator DoShare(SharePlatform _1, Texture2D _1, Action<bool> _1)
+	public static IEnumerator DoShare(SharePlatform p1, Texture2D p2, Action<bool> p3)
 	{
 		if (!CheckSdkState())
 		{
-			_1?.Invoke(obj: false);
+			p3?.Invoke(obj: false);
 			yield break;
 		}
 		string shareImagePath = ShareImagePath;
 		string shareThumbImagePath = ShareThumbImagePath;
 		JsonData jsonData = new JsonData();
 		jsonData["TitleUrl"] = "https://secondgalaxy.zlongame.com";
-		if (_1 == SharePlatform.WeiBo)
+		if (p1 == SharePlatform.WeiBo)
 		{
 			jsonData["Text"] = GetWeiBoShareString();
 		}
@@ -185,9 +185,9 @@ public static class SDKHelper
 		jsonData["SiteUrl"] = "https://secondgalaxy.zlongame.com";
 		jsonData["Url"] = "https://secondgalaxy.zlongame.com";
 		jsonData["shareType"] = 2;
-		jsonData["sharePlatform"] = (int)_1;
+		jsonData["sharePlatform"] = (int)p1;
 		PDSDK.Instance.doshare(jsonData.ToJson());
-		_1?.Invoke(obj: true);
+		p3?.Invoke(obj: true);
 	}
 
 	public static string GetWeiBoShareString()
@@ -237,61 +237,61 @@ public static class SDKHelper
 		}
 	}
 
-	public static string GetCurrLocalizationStringFromGMJsonStr(string _1)
+	public static string GetCurrLocalizationStringFromGMJsonStr(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
-			return _1;
+			return p1;
 		}
-		if (!_1.StartsWith("{") || !_1.EndsWith("}"))
+		if (!p1.StartsWith("{") || !p1.EndsWith("}"))
 		{
-			return _1;
+			return p1;
 		}
 		JsonData jsonData = null;
 		try
 		{
-			jsonData = JsonMapper.ToObject(_1);
+			jsonData = JsonMapper.ToObject(p1);
 		}
 		catch (Exception arg)
 		{
 			Debug.LogError(string.Format("{0} : {1}", "SDKHelper.GetCurrLocalizationStringFromGMJsonStr", arg));
-			return _1;
+			return p1;
 		}
 		if (jsonData == null)
 		{
-			return _1;
+			return p1;
 		}
 		return string.Empty;
 	}
 
-	public static void SetSdkLangueType(string _1)
+	public static void SetSdkLangueType(string p1)
 	{
 	}
 
-	private static DateTime GetLocalPushNotificationTime(DailyPushNotification _1)
+	private static DateTime GetLocalPushNotificationTime(DailyPushNotification p1)
 	{
 		return DateTime.MinValue;
 	}
 
-	private static DateTime ServerTimeToLocalTime(DateTime _1)
+	private static DateTime ServerTimeToLocalTime(DateTime p1)
 	{
-		return _1;
+		return p1;
 	}
 
-	public static DateTime GetNextNoticeCenterStateRefreshTime(string _1)
+	public static DateTime GetNextNoticeCenterStateRefreshTime(string p1)
 	{
-		if (PDSDK.Instance.nextNoticeCenterStateTimeDic.TryGetValue(_1, out var value))
+		if (PDSDK.Instance.nextNoticeCenterStateTimeDic.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
 		return DateTime.MaxValue;
 	}
 
-	public static bool IsNoticeShouldShowRedPoint(string _1)
+	public static bool IsNoticeShouldShowRedPoint(string p1)
 	{
 		try
 		{
-			if (PDSDK.Instance.noticeCenterStateInfoDic.TryGetValue(_1, out var value))
+			if (PDSDK.Instance.noticeCenterStateInfoDic.TryGetValue(p1, out var value))
 			{
 				return int.Parse(value["status"].ToString()) > 0;
 			}
@@ -367,32 +367,32 @@ public static class SDKHelper
 		return false;
 	}
 
-	public static string GetCurrencySymbol(string _1, out bool _1)
+	public static string GetCurrencySymbol(string p1, out bool p2)
 	{
-		_1 = false;
-		if (CurrencySymbolDict.ContainsKey(_1))
+		p2 = false;
+		if (CurrencySymbolDict.ContainsKey(p1))
 		{
-			return CurrencySymbolDict.get_Item(_1);
+			return CurrencySymbolDict.get_Item(p1);
 		}
-		_1 = true;
+		p2 = true;
 		return "$";
 	}
 
-	public static void SetSpecialEditionMark(SpecialEditionMark _1, bool _1)
+	public static void SetSpecialEditionMark(SpecialEditionMark p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			m_editionMark |= _1;
+			m_editionMark |= p1;
 		}
 		else
 		{
-			m_editionMark &= ~_1;
+			m_editionMark &= ~p1;
 		}
 	}
 
-	public static bool IsSpecialEdition(SpecialEditionMark _1)
+	public static bool IsSpecialEdition(SpecialEditionMark p1)
 	{
-		return (m_editionMark & _1) != 0;
+		return (m_editionMark & p1) != 0;
 	}
 
 	public static void HandleHarmonyBackPressed()

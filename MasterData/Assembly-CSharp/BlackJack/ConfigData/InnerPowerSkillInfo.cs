@@ -112,15 +112,15 @@ public sealed class InnerPowerSkillInfo : IMessage<InnerPowerSkillInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public InnerPowerSkillInfo(InnerPowerSkillInfo _1)
+	public InnerPowerSkillInfo(InnerPowerSkillInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		IsActive_ = _1.IsActive_;
-		Main_ = _1.Main_;
-		S1_ = _1.S1_;
-		S2_ = _1.S2_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		IsActive_ = p1.IsActive_;
+		Main_ = p1.Main_;
+		S1_ = p1.S1_;
+		S2_ = p1.S2_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class InnerPowerSkillInfo : IMessage<InnerPowerSkillInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as InnerPowerSkillInfo);
+		return Equals(p1 as InnerPowerSkillInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(InnerPowerSkillInfo _1)
+	public bool Equals(InnerPowerSkillInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (IsActive != _1.IsActive)
+		if (IsActive != p1.IsActive)
 		{
 			return false;
 		}
-		if (Main != _1.Main)
+		if (Main != p1.Main)
 		{
 			return false;
 		}
-		if (S1 != _1.S1)
+		if (S1 != p1.S1)
 		{
 			return false;
 		}
-		if (S2 != _1.S2)
+		if (S2 != p1.S2)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class InnerPowerSkillInfo : IMessage<InnerPowerSkillInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (IsActive)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsActive);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsActive);
 		}
 		if (Main != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Main);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Main);
 		}
 		if (S1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(S1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(S1);
 		}
 		if (S2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(S2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(S2);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class InnerPowerSkillInfo : IMessage<InnerPowerSkillInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(InnerPowerSkillInfo _1)
+	public void MergeFrom(InnerPowerSkillInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.IsActive)
+			if (p1.IsActive)
 			{
-				IsActive = _1.IsActive;
+				IsActive = p1.IsActive;
 			}
-			if (_1.Main != 0)
+			if (p1.Main != 0)
 			{
-				Main = _1.Main;
+				Main = p1.Main;
 			}
-			if (_1.S1 != 0)
+			if (p1.S1 != 0)
 			{
-				S1 = _1.S1;
+				S1 = p1.S1;
 			}
-			if (_1.S2 != 0)
+			if (p1.S2 != 0)
 			{
-				S2 = _1.S2;
+				S2 = p1.S2;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				IsActive = _1.ReadBool();
+				IsActive = p1.ReadBool();
 				break;
 			case 24u:
-				Main = _1.ReadInt32();
+				Main = p1.ReadInt32();
 				break;
 			case 32u:
-				S1 = _1.ReadInt32();
+				S1 = p1.ReadInt32();
 				break;
 			case 40u:
-				S2 = _1.ReadInt32();
+				S2 = p1.ReadInt32();
 				break;
 			}
 		}

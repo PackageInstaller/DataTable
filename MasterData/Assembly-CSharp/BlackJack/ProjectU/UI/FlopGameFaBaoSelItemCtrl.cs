@@ -45,23 +45,23 @@ public class FlopGameFaBaoSelItemCtrl : UIControllerBase
 	[AutoBind("./FX", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_fX;
 
-	public void ShowView(ConfigDataTearlessGateFaBaoFacultyInfo _1)
+	public void ShowView(ConfigDataTearlessGateFaBaoFacultyInfo p1)
 	{
-		m_faBaoInfo = _1;
-		m_faBaoActor = GameStaticVar.gamePlayer._0024WsD(m_faBaoInfo.ID) as FaBaoActor;
-		IsUnlock = m_faBaoActor != null && m_faBaoActor._0024SNC();
+		m_faBaoInfo = p1;
+		m_faBaoActor = GameStaticVar.gamePlayer._0024YtD(m_faBaoInfo.ID) as FaBaoActor;
+		IsUnlock = m_faBaoActor != null && m_faBaoActor._0024rOC();
 		ShowInternal();
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_isSel = _1;
-		m_fX.SetActiveSafely(_1);
+		m_isSel = p1;
+		m_fX.SetActiveSafely(p1);
 	}
 
-	public void SetSelected(bool _1)
+	public void SetSelected(bool p1)
 	{
-		m_chooseGroup.SetActiveSafely(_1);
+		m_chooseGroup.SetActiveSafely(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -76,7 +76,7 @@ public class FlopGameFaBaoSelItemCtrl : UIControllerBase
 		int num = 0;
 		foreach (int missionId in m_faBaoInfo.MissionIds)
 		{
-			if (GameStaticVar.gamePlayer._0024rxD(missionId))
+			if (GameStaticVar.gamePlayer._0024tyD(missionId))
 			{
 				num++;
 			}
@@ -89,7 +89,7 @@ public class FlopGameFaBaoSelItemCtrl : UIControllerBase
 		}
 		m_spineActor.SetColor(IsUnlock ? Color.white : Color.gray);
 		m_nameText.text = configDataFaBaoInfo.Name;
-		SetSelect(_1: false);
+		SetSelect(p1: false);
 	}
 
 	private void OnItemClick()

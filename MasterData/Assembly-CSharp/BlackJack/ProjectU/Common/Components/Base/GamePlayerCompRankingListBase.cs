@@ -6,8 +6,8 @@ public abstract class GamePlayerCompRankingListBase : GamePlayerCompBase, IGameP
 
 	protected IGamePlayerCompBasicCtxBase m_compBasicCtxBase;
 
-	protected GamePlayerCompRankingListBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompRankingListBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -22,8 +22,8 @@ public abstract class GamePlayerCompRankingListBase : GamePlayerCompBase, IGameP
 		{
 			return false;
 		}
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_dcBase = _0024fQB()._0024nqd();
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_dcBase = _0024NrB()._0024prd();
 		return true;
 	}
 }

@@ -33,7 +33,7 @@ public class ColorGradingBehaviour : PlayableBehaviour
 
 	private float originalHueShift;
 
-	public override void OnBehaviourPlay(Playable _1, FrameData _1)
+	public override void OnBehaviourPlay(Playable p1, FrameData p2)
 	{
 		if (null != volume)
 		{
@@ -60,16 +60,16 @@ public class ColorGradingBehaviour : PlayableBehaviour
 		}
 	}
 
-	public override void OnBehaviourPause(Playable _1, FrameData _1)
+	public override void OnBehaviourPause(Playable p1, FrameData p2)
 	{
 	}
 
-	public override void ProcessFrame(Playable _1, FrameData _1, object _1)
+	public override void ProcessFrame(Playable p1, FrameData p2, object p3)
 	{
 		if (!(volume == null) && !(colorGrading == null) && colorGradingEnable)
 		{
-			float weight = _1.weight;
-			float num = blendCurve.Evaluate((float)(_1.GetTime() / _1.GetDuration()));
+			float weight = p2.weight;
+			float num = blendCurve.Evaluate((float)(p1.GetTime() / p1.GetDuration()));
 			float t = weight * num;
 			colorGrading.postExposure.value = Mathf.Lerp(originalPostExposure, postExposure, t);
 			colorGrading.contrast.value = Mathf.Lerp(originalContrast, contrast, t);

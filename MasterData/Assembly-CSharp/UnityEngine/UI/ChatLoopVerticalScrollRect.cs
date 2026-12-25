@@ -51,9 +51,9 @@ public class ChatLoopVerticalScrollRect : LoopVerticalScrollRect
 		}
 	}
 
-	public void RefillCellsFromEnd(bool _1 = true)
+	public void RefillCellsFromEnd(bool p1 = true)
 	{
-		if (_1)
+		if (p1)
 		{
 			RefillCellsFromEndWithScroll();
 		}

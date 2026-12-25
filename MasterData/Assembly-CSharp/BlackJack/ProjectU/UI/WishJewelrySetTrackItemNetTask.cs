@@ -8,11 +8,11 @@ public class WishJewelrySetTrackItemNetTask : NetWorkTaskBase
 
 	private int m_trackItemId;
 
-	public WishJewelrySetTrackItemNetTask(int _1, int _1, int _1)
+	public WishJewelrySetTrackItemNetTask(int p1, int p2, int p3)
 	{
-		m_activityId = _1;
-		m_poolId = _1;
-		m_trackItemId = _1;
+		m_activityId = p1;
+		m_poolId = p2;
+		m_trackItemId = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class WishJewelrySetTrackItemNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSelectWishJewelrySetTrackItemAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

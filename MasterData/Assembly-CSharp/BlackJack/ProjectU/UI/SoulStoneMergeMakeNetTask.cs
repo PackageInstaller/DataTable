@@ -10,11 +10,11 @@ public sealed class SoulStoneMergeMakeNetTask : NetWorkTaskBase
 
 	public int m_lockPropertieID = -1;
 
-	public SoulStoneMergeMakeNetTask(long _1, long _1, int _1)
+	public SoulStoneMergeMakeNetTask(long p1, long p2, int p3)
 	{
-		m_instanceIds.Add(_1);
-		m_instanceIds.Add(_1);
-		m_lockPropertieID = _1;
+		m_instanceIds.Add(p1);
+		m_instanceIds.Add(p2);
+		m_lockPropertieID = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -35,9 +35,9 @@ public sealed class SoulStoneMergeMakeNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnSoulRemakeAck(int _1)
+	private void OnSoulRemakeAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

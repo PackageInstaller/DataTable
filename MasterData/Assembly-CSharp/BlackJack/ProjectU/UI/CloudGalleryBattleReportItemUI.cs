@@ -33,14 +33,14 @@ public class CloudGalleryBattleReportItemUI : UIControllerBase
 		m_actorPool.Setup(m_heroItem, m_heroGroup);
 	}
 
-	public void RefreshUI(CloudGalleryLevelInfo _1, int _1)
+	public void RefreshUI(CloudGalleryLevelInfo p1, int p2)
 	{
 		m_actorPool.Deactive();
-		m_indexText.text = UIUtility.GetOneToTenNumText(_1 + 1);
-		if (_1.CompleteCharIdList.Count == 0)
+		m_indexText.text = UIUtility.GetOneToTenNumText(p2 + 1);
+		if (p1.CompleteCharIdList.Count == 0)
 		{
-			m_scoreText.SetActiveSafely(_1: false);
-			m_scoreTextNone.SetActiveSafely(_1: true);
+			m_scoreText.SetActiveSafely(p2: false);
+			m_scoreTextNone.SetActiveSafely(p2: true);
 			m_scoreTextNone.text = StringTableId.StringTableId_temporarilyNone.GetString();
 			for (int i = 0; i < 5; i++)
 			{
@@ -48,16 +48,16 @@ public class CloudGalleryBattleReportItemUI : UIControllerBase
 			}
 			return;
 		}
-		m_scoreTextNone.SetActiveSafely(_1: false);
-		m_scoreText.SetActiveSafely(_1: true);
-		m_scoreText.text = _1.ObtainedScore.ToString();
+		m_scoreTextNone.SetActiveSafely(p2: false);
+		m_scoreText.SetActiveSafely(p2: true);
+		m_scoreText.text = p1.ObtainedScore.ToString();
 		for (int j = 0; j < 5; j++)
 		{
 			CloudGalleryBattleReportActorItem cloudGalleryBattleReportActorItem = m_actorPool.Allocate();
-			if (j < _1.CompleteCharIdList.Count)
+			if (j < p1.CompleteCharIdList.Count)
 			{
-				int num = _1.CompleteCharIdList.get_Item(j);
-				cloudGalleryBattleReportActorItem.RefreshUI(num);
+				int p3 = p1.CompleteCharIdList.get_Item(j);
+				cloudGalleryBattleReportActorItem.RefreshUI(p3);
 			}
 			else
 			{

@@ -1,5 +1,167 @@
 [
   {
+    "ID": 216001100,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster216001/Prefab/PlayEFx_0_Monster216001_Combat_CastSkill01.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216001200,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster216001/Prefab/PlayEFx_0_Monster216001_CastSkill01.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216002010,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216002/Prefab/playEFx_0_Boss216002_Combat_AttackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216002020,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216002/Prefab/playEFx_0_Boss216002_Combat_FightBackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216002100,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216002/Prefab/playEFx_0_Boss216002_Combat_CastSkill01.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216002200,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216002/Prefab/playEFx_0_Boss216002_CastSkill01.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216003010,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216003/Prefab/PlayEFx_0_Boss216003_Combat_AttackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216003011,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216003/Prefab/PlayEFx_1_Boss216003_Combat_AttackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216003012,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216003/Prefab/PlayEFx_2_Boss216003_Combat_AttackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216003013,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216003/Prefab/PlayEFx_3_Boss216003_Combat_AttackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216003020,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216003/Prefab/PlayEFx_0_Boss216003_Combat_FightBackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216003021,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216003/Prefab/PlayEFx_1_Boss216003_Combat_FightBackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216003030,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216003/Prefab/PlayEFx_0_Monster216003_CastSkill02.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216003031,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216003/Prefab/PlayEFx_1_Monster216003_CastSkill02.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216003040,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216003/Prefab/PlayEFx_0_Monster216003_CastSkill03.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLockRotation": true
+  },
+  {
+    "ID": 216003100,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216003/Prefab/PlayEFx_0_Boss216003_Combat_CastSkill01.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216003101,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216200/Prefab/playEFx_1_Boss240200_CastSkill03.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216004010,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216004/Prefab/PlayEFx_0_Boss216004_Combat_AttackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216004011,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216004/Prefab/PlayEFx_1_Boss216004_Combat_AttackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216004012,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216004/Prefab/PlayEFx_2_Boss216004_Combat_AttackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216004020,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216004/Prefab/PlayEFx_0_Boss216004_Combat_FightBackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216004021,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216004/Prefab/PlayEFx_1_Boss216004_Combat_FightBackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216004030,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216004/Prefab/playEFx_0_Boss216004_CastSkill02.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216004040,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216004/Prefab/playEFx_0_Boss216004_CastSkill03.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLockRotation": true
+  },
+  {
+    "ID": 216005010,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216005/Prefab/PlayEFx_0_Boss216005_Combat_AttackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216005011,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216005/Prefab/PlayEFx_1_Boss216005_Combat_AttackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216005012,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216005/Prefab/PlayEFx_2_Boss216005_Combat_AttackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216005020,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216005/Prefab/PlayEFx_0_Boss216005_Combat_FightBackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216005021,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216005/Prefab/PlayEFx_1_Boss216005_Combat_FightBackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216005022,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216005/Prefab/PlayEFx_2_Boss216005_Combat_FightBackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216005100,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216005/Prefab/PlayEFx_0_Boss216005_CastSkill01.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 216005200,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216005/Prefab/PlayEFx_0_Boss216005_CastSkill02.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
     "ID": 216005300,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss216005/Prefab/PlayEFx_1_Boss216005_CastSkill03.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
@@ -351,166 +513,6 @@
   {
     "ID": 220102200,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX_ABS/BuffFX/Prefab/FireGasFX_skill.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220102300,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX_ABS/BuffFX/Prefab/FireGasFX_trigger.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220200010,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_0_Monster220200_Combat_AttackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220200020,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_0_Monster220200_Combat_FightBackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220200021,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_1_Monster220200_Combat_FightBackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220200040,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_0_Monster220200_Combat_ChaseHitRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220200100,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_0_Monster220200_CastSkill01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220200200,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_0_Monster220200_CastSkill02.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220201010,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_0_Monster220201_Combat_AttackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220201020,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_0_Monster220201_Combat_FightBackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220201021,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_1_Monster220200_Combat_FightBackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220201040,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_0_Monster220201_Combat_ChaseHitRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220201100,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_0_Monster220201_CastSkill01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220201200,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_0_Monster220201_CastSkill02.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220202010,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_0_Monster220202_Combat_AttackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220202020,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_0_Monster220202_Combat_FightBackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220202021,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_1_Monster220202_Combat_FightBackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220202040,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_0_Monster220202_Combat_ChaseHitRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220202100,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_0_Monster220202_CastSkill01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220202200,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220200/Prefab/PlayEFx_0_Monster220202_CastSkill02.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220300010,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220300/Prefab/PlayEFx_0_Monster220300_Combat_AttackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220300011,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220300/Prefab/PlayEFx_1_Monster220300_Combat_AttackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220300012,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220300/Prefab/PlayEFx_2_Monster220300_Combat_AttackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220300020,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220300/Prefab/PlayEFx_0_Monster220300_Combat_FightBackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220300021,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220300/Prefab/PlayEFx_1_Monster220300_Combat_FightBackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220300100,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220300/Prefab/PlayEFx_0_Monster220300_Combat_CastSkill01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220300101,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220300/Prefab/PlayEFx_1_Monster220300_Combat_CastSkill01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220301010,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220300/Prefab/PlayEFx_0_Monster220301_Combat_AttackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220301011,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220300/Prefab/PlayEFx_1_Monster220301_Combat_AttackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220301012,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220300/Prefab/PlayEFx_2_Monster220301_Combat_AttackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220301020,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220300/Prefab/PlayEFx_0_Monster220301_Combat_FightBackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220301021,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220300/Prefab/PlayEFx_1_Monster220301_Combat_FightBackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 220301100,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster220300/Prefab/PlayEFx_0_Monster220301_Combat_CastSkill01.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   }
 ]

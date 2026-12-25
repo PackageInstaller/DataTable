@@ -7,7 +7,7 @@ public interface IGuildExpeditionTeamDataContainer : IGuildExpeditionTeamDataCon
 {
 	GuildMemberExpeditionTeamInfo GetUserTeam();
 
-	void SetUserTeam(int _1, List<int> _1);
+	void SetUserTeam(int p1, List<int> p2);
 
-	void SetTeamCD(int _1);
+	void SetTeamCD(int p1);
 }

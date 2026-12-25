@@ -105,15 +105,15 @@ public sealed class UseItemReq : IMessage<UseItemReq>, IMessage, IEquatable<UseI
 	}
 
 	[DebuggerNonUserCode]
-	public UseItemReq(UseItemReq _1)
+	public UseItemReq(UseItemReq p1)
 		: this()
 	{
-		ItemType_ = _1.ItemType_;
-		ItemId_ = _1.ItemId_;
-		InstanceId_ = _1.InstanceId_;
-		Count_ = _1.Count_;
-		Params_ = _1.Params_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ItemType_ = p1.ItemType_;
+		ItemId_ = p1.ItemId_;
+		InstanceId_ = p1.InstanceId_;
+		Count_ = p1.Count_;
+		Params_ = p1.Params_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class UseItemReq : IMessage<UseItemReq>, IMessage, IEquatable<UseI
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as UseItemReq);
+		return Equals(p1 as UseItemReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(UseItemReq _1)
+	public bool Equals(UseItemReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ItemType != _1.ItemType)
+		if (ItemType != p1.ItemType)
 		{
 			return false;
 		}
-		if (ItemId != _1.ItemId)
+		if (ItemId != p1.ItemId)
 		{
 			return false;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (Count != _1.Count)
+		if (Count != p1.Count)
 		{
 			return false;
 		}
-		if (!Params_.Equals(_1.Params_))
+		if (!Params_.Equals(p1.Params_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class UseItemReq : IMessage<UseItemReq>, IMessage, IEquatable<UseI
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ItemType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ItemType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ItemType);
 		}
 		if (ItemId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ItemId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ItemId);
 		}
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(InstanceId);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(InstanceId);
 		}
 		if (Count != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Count);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Count);
 		}
-		Params_.WriteTo(_1, _repeated_Params_codec);
+		Params_.WriteTo(p1, _repeated_Params_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,57 +255,57 @@ public sealed class UseItemReq : IMessage<UseItemReq>, IMessage, IEquatable<UseI
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(UseItemReq _1)
+	public void MergeFrom(UseItemReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ItemType != 0)
+			if (p1.ItemType != 0)
 			{
-				ItemType = _1.ItemType;
+				ItemType = p1.ItemType;
 			}
-			if (_1.ItemId != 0)
+			if (p1.ItemId != 0)
 			{
-				ItemId = _1.ItemId;
+				ItemId = p1.ItemId;
 			}
-			if (_1.InstanceId != 0L)
+			if (p1.InstanceId != 0L)
 			{
-				InstanceId = _1.InstanceId;
+				InstanceId = p1.InstanceId;
 			}
-			if (_1.Count != 0)
+			if (p1.Count != 0)
 			{
-				Count = _1.Count;
+				Count = p1.Count;
 			}
-			Params_.Add(_1.Params_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Params_.Add(p1.Params_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ItemType = _1.ReadInt32();
+				ItemType = p1.ReadInt32();
 				break;
 			case 16u:
-				ItemId = _1.ReadInt32();
+				ItemId = p1.ReadInt32();
 				break;
 			case 24u:
-				InstanceId = _1.ReadInt64();
+				InstanceId = p1.ReadInt64();
 				break;
 			case 32u:
-				Count = _1.ReadInt32();
+				Count = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
-				Params_.AddEntriesFrom(_1, _repeated_Params_codec);
+				Params_.AddEntriesFrom(p1, _repeated_Params_codec);
 				break;
 			}
 		}

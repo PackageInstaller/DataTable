@@ -163,7 +163,7 @@ public class MiniGameShiLiPoGameUITask : UITask
 			float num2 = m_gameContext.m_gameCostUnitySecnods * 10000000f;
 			if ((double)(Math.Abs(num - num2) / num) > 0.3)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FalseData));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_FalseData));
 				ForceCloseGame();
 			}
 			else
@@ -174,9 +174,9 @@ public class MiniGameShiLiPoGameUITask : UITask
 		}
 	}
 
-	private void OnEnemyKilled(int _1)
+	private void OnEnemyKilled(int p1)
 	{
-		ConfigDataXianJianGameEnemyInfo configDataXianJianGameEnemyInfo = ConfigDataLoader.Instance.GetConfigDataXianJianGameEnemyInfo(_1);
+		ConfigDataXianJianGameEnemyInfo configDataXianJianGameEnemyInfo = ConfigDataLoader.Instance.GetConfigDataXianJianGameEnemyInfo(p1);
 		XianJianKilledEffectType xianJianKilledEffectType = configDataXianJianGameEnemyInfo.XianJianKilledEffectType;
 		int xianJianKilledEffectValue = configDataXianJianGameEnemyInfo.XianJianKilledEffectValue;
 		switch (xianJianKilledEffectType)
@@ -198,54 +198,54 @@ public class MiniGameShiLiPoGameUITask : UITask
 			GetBuff_D(xianJianKilledEffectValue);
 			break;
 		}
-		AddKill(_1, m_gameContext.m_currentGameKillNum.Value + 1);
+		AddKill(p1, m_gameContext.m_currentGameKillNum.Value + 1);
 	}
 
-	private void GetExp(int _1)
+	private void GetExp(int p1)
 	{
 		if (m_gameContext.m_playerCurrentLevel.Value != m_gameContext.m_maxPlayerLevel)
 		{
-			ConfigDataXianJianGameLevelInfo.CalShilipoGameLevel(m_gameContext.m_configLevelGroup, m_gameContext.m_playerCurrentLevel.Value, m_gameContext.m_playerCurrentExp.Value, _1, out var _2, out var _3);
-			m_gameContext.m_playerCurrentExp.Value = _3;
-			if (_2 > m_gameContext.m_playerCurrentLevel.Value)
+			ConfigDataXianJianGameLevelInfo.CalShilipoGameLevel(m_gameContext.m_configLevelGroup, m_gameContext.m_playerCurrentLevel.Value, m_gameContext.m_playerCurrentExp.Value, p1, out var p2, out var p3);
+			m_gameContext.m_playerCurrentExp.Value = p3;
+			if (p2 > m_gameContext.m_playerCurrentLevel.Value)
 			{
-				m_gameContext.m_playerCurrentLevel.Value = _2;
+				m_gameContext.m_playerCurrentLevel.Value = p2;
 				PlayerLevelUp();
 			}
 		}
 	}
 
-	private void GetBuff_A(int _1)
+	private void GetBuff_A(int p1)
 	{
-		m_gameContext.m_playerAttackBonus.Value = _1;
+		m_gameContext.m_playerAttackBonus.Value = p1;
 		m_gameContext.m_buffALeftSeconds = m_gameContext.m_buffTotalSeconds;
-		m_mainController.ShowBuffUI(XianJianKilledEffectType.XianJianKilledEffectType_Buff_A, _1);
+		m_mainController.ShowBuffUI(XianJianKilledEffectType.XianJianKilledEffectType_Buff_A, p1);
 	}
 
-	private void GetBuff_B(int _1)
+	private void GetBuff_B(int p1)
 	{
-		m_gameContext.m_EnemySpeedBonus = _1;
+		m_gameContext.m_EnemySpeedBonus = p1;
 		m_gameContext.m_buffBLeftSeconds = m_gameContext.m_buffTotalSeconds;
 		m_mainController.ShowBuffBEnemySpine();
-		m_mainController.ShowBuffUI(XianJianKilledEffectType.XianJianKilledEffectType_Buff_B, _1);
+		m_mainController.ShowBuffUI(XianJianKilledEffectType.XianJianKilledEffectType_Buff_B, p1);
 	}
 
-	private void GetBuff_C(int _1)
+	private void GetBuff_C(int p1)
 	{
-		m_mainController.AttackAllEnemy(_1);
+		m_mainController.AttackAllEnemy(p1);
 		m_mainController.ShowBuffCEnemySpine();
-		m_mainController.m_redEffectObj.SetActiveSafely(_1: true);
+		m_mainController.m_redEffectObj.SetActiveSafely(p2: true);
 		PlayUIProcess(m_mainController.CreateRedScreenUIProcess());
-		m_mainController.ShowBuffUI(XianJianKilledEffectType.XianJianKilledEffectType_Buff_C, _1);
+		m_mainController.ShowBuffUI(XianJianKilledEffectType.XianJianKilledEffectType_Buff_C, p1);
 	}
 
-	private void GetBuff_D(int _1)
+	private void GetBuff_D(int p1)
 	{
-		m_gameContext.m_cdTimeSeconds.Value += _1;
-		m_mainController.ShowBuffUI(XianJianKilledEffectType.XianJianKilledEffectType_Buff_D, _1);
+		m_gameContext.m_cdTimeSeconds.Value += p1;
+		m_mainController.ShowBuffUI(XianJianKilledEffectType.XianJianKilledEffectType_Buff_D, p1);
 		m_gameContext.m_buffDLeftSeconds += m_gameContext.m_buffTotalSeconds;
-		m_mainController.m_addTimeEffectGroup.SetActiveSafely(_1: true);
-		m_mainController.m_buffAddTimeText.SetActiveSafely(_1: true);
+		m_mainController.m_addTimeEffectGroup.SetActiveSafely(p2: true);
+		m_mainController.m_buffAddTimeText.SetActiveSafely(p2: true);
 	}
 
 	private void ResetKill()
@@ -255,39 +255,39 @@ public class MiniGameShiLiPoGameUITask : UITask
 		PlayUIProcess(m_mainController.CreateKillNumIncreaseUIProcess());
 	}
 
-	private void AddKill(int _1, int _1)
+	private void AddKill(int p1, int p2)
 	{
-		if (m_gameContext.m_enemyKillDic.ContainsKey(_1))
+		if (m_gameContext.m_enemyKillDic.ContainsKey(p1))
 		{
-			m_gameContext.m_enemyKillDic.get_Item(_1)++;
+			m_gameContext.m_enemyKillDic.get_Item(p1)++;
 		}
 		else
 		{
-			m_gameContext.m_enemyKillDic.Add(_1, 1);
+			m_gameContext.m_enemyKillDic.Add(p1, 1);
 		}
-		m_gameContext.m_currentGameKillNum.Value = _1;
+		m_gameContext.m_currentGameKillNum.Value = p2;
 		m_mainController.SetPlayerKillNum(m_gameContext.m_currentGameKillNum.Value);
 		PlayUIProcess(m_mainController.CreateKillNumIncreaseUIProcess());
 	}
 
-	private void TickGenerateEnemy(int _1)
+	private void TickGenerateEnemy(int p1)
 	{
-		int num;
-		if (_1 <= 5)
+		int p2;
+		if (p1 <= 5)
 		{
-			num = m_gameContext.m_generateEnemyRule.StageOneTotalHP;
+			p2 = m_gameContext.m_generateEnemyRule.StageOneTotalHP;
 		}
 		else
 		{
-			num = ((_1 > 20) ? m_gameContext.m_generateEnemyRule.StageThreeTotalHP : m_gameContext.m_generateEnemyRule.StageTwoTotalHP);
+			p2 = ((p1 > 20) ? m_gameContext.m_generateEnemyRule.StageThreeTotalHP : m_gameContext.m_generateEnemyRule.StageTwoTotalHP);
 		}
-		m_corutineHelper.StartCorutine(SpawnEnemyCoroutine(num));
+		m_corutineHelper.StartCorutine(SpawnEnemyCoroutine(p2));
 	}
 
-	private IEnumerator SpawnEnemyCoroutine(int _1)
+	private IEnumerator SpawnEnemyCoroutine(int p1)
 	{
 		int enemyCurrentHp = 0;
-		while (enemyCurrentHp < _1)
+		while (enemyCurrentHp < p1)
 		{
 			ConfigDataXianJianGameEnemyInfo randomEnemyInfo = GetRandomEnemyInfo();
 			int randomStartIndex = GetRandomStartIndex();
@@ -297,11 +297,11 @@ public class MiniGameShiLiPoGameUITask : UITask
 		}
 	}
 
-	private void TickGenerateBuff(int _1)
+	private void TickGenerateBuff(int p1)
 	{
 		foreach (ConfigDataXianJianGenerateBuff generateBuffRule in m_gameContext.m_generateBuffRules)
 		{
-			if (generateBuffRule.ID != _1)
+			if (generateBuffRule.ID != p1)
 			{
 				continue;
 			}
@@ -313,7 +313,7 @@ public class MiniGameShiLiPoGameUITask : UITask
 					randomBuffEnemyInfo = GetRandomBuffEnemyInfo(generateBuffRule);
 				}
 			}
-			if (_1 > 10)
+			if (p1 > 10)
 			{
 				m_gameContext.m_level2BuffType = randomBuffEnemyInfo.XianJianKilledEffectType;
 			}
@@ -334,15 +334,15 @@ public class MiniGameShiLiPoGameUITask : UITask
 		return m_gameContext.m_randomFix64.GetRandomNumber(m_gameContext.m_enemyStartIndexList);
 	}
 
-	private ConfigDataXianJianGameEnemyInfo GetRandomBuffEnemyInfo(ConfigDataXianJianGenerateBuff _1)
+	private ConfigDataXianJianGameEnemyInfo GetRandomBuffEnemyInfo(ConfigDataXianJianGenerateBuff p1)
 	{
 		int num = 0;
-		foreach (XianJianGenerateBuff buffGenerate in _1.BuffGenerateList)
+		foreach (XianJianGenerateBuff buffGenerate in p1.BuffGenerateList)
 		{
 			num += buffGenerate.Weight;
 		}
 		int num2 = m_gameContext.m_randomFix64.Next(1, num + 1);
-		foreach (XianJianGenerateBuff buffGenerate2 in _1.BuffGenerateList)
+		foreach (XianJianGenerateBuff buffGenerate2 in p1.BuffGenerateList)
 		{
 			if (buffGenerate2.Weight >= num2)
 			{
@@ -362,7 +362,7 @@ public class MiniGameShiLiPoGameUITask : UITask
 			m_mainController.PlayerLevelUpView(m_gameContext.m_playerCurrentLevel.Value);
 			if (m_gameContext.m_playerCurrentLevel.Value - m_gameContext.m_playerEnterGameLevel > 20)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FalseData));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_FalseData));
 				ForceCloseGame();
 			}
 		}
@@ -392,11 +392,11 @@ public class MiniGameShiLiPoGameUITask : UITask
 		TickBuff();
 	}
 
-	private void TickPerSeconds(int _1, int _1)
+	private void TickPerSeconds(int p1, int p2)
 	{
-		TickGenerateEnemy(_1);
-		TickGenerateBuff(_1);
-		m_mainController.RefreshCDTimeUI(_1);
+		TickGenerateEnemy(p1);
+		TickGenerateBuff(p1);
+		m_mainController.RefreshCDTimeUI(p2);
 	}
 
 	private void TickBuff()
@@ -423,8 +423,8 @@ public class MiniGameShiLiPoGameUITask : UITask
 			m_gameContext.m_buffDLeftSeconds -= Time.deltaTime;
 			if (m_gameContext.m_buffDLeftSeconds <= 0f)
 			{
-				m_mainController.m_buffAddTimeText.SetActiveSafely(_1: false);
-				m_mainController.m_addTimeEffectGroup.SetActiveSafely(_1: false);
+				m_mainController.m_buffAddTimeText.SetActiveSafely(p2: false);
+				m_mainController.m_addTimeEffectGroup.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -449,11 +449,11 @@ public class MiniGameShiLiPoGameUITask : UITask
 	private void LoadGameData()
 	{
 		m_gameContext = GameContext.CreateGameContext();
-		m_gameContext.m_playerCurrentLevel.Value = m_playerContext.GamePlayer._0024aAe();
-		m_gameContext.m_playerEnterGameLevel = m_playerContext.GamePlayer._0024aAe();
-		m_gameContext.m_playerCurrentExp.Value = m_playerContext.GamePlayer._0024AAe();
+		m_gameContext.m_playerCurrentLevel.Value = m_playerContext.GamePlayer._0024cBe();
+		m_gameContext.m_playerEnterGameLevel = m_playerContext.GamePlayer._0024cBe();
+		m_gameContext.m_playerCurrentExp.Value = m_playerContext.GamePlayer._0024CBe();
 		m_gameContext.m_generateEnemyRule = new ConfigDataXianJianGenerateEnemy();
-		m_gameContext.m_currentActivityId = m_playerContext.GamePlayer._0024cAe();
+		m_gameContext.m_currentActivityId = m_playerContext.GamePlayer._0024eBe();
 		ConfigDataXianJianGameInfo configDataXianJianGameInfo = ConfigDataLoader.Instance.GetConfigDataXianJianGameInfo(m_gameContext.m_currentActivityId);
 		m_gameContext.m_configLevelGroup = configDataXianJianGameInfo.LevelGroup;
 		m_gameContext.m_generateEnemyGroup = configDataXianJianGameInfo.GenerateEnemyGroup;
@@ -486,21 +486,21 @@ public class MiniGameShiLiPoGameUITask : UITask
 
 	private IEnumerator EndGameResultViewCoroutine()
 	{
-		int num = m_playerContext.GamePlayer._0024BAe();
-		m_mainController.SetGameResultUI(m_gameContext.m_currentGameKillNum.Value, num);
+		int p = m_playerContext.GamePlayer._0024DBe();
+		m_mainController.SetGameResultUI(m_gameContext.m_currentGameKillNum.Value, p);
 		yield return PlayUIProcessCoroutine(m_mainController.CreateGameOverUIProcess());
 		Debug.Log($"本地等级：{m_gameContext.m_playerCurrentLevel.Value.ToString()} 本地经验：{m_gameContext.m_playerCurrentExp.Value.ToString()} 本地击杀数：{m_gameContext.m_currentGameKillNum.Value.ToString()}");
-		Debug.Log($"服务器等级：{m_playerContext.GamePlayer._0024aAe().ToString()} 服务器经验：{m_playerContext.GamePlayer._0024AAe().ToString()} 服务器最高击杀数：{m_playerContext.GamePlayer._0024BAe().ToString()}");
+		Debug.Log($"服务器等级：{m_playerContext.GamePlayer._0024cBe().ToString()} 服务器经验：{m_playerContext.GamePlayer._0024CBe().ToString()} 服务器最高击杀数：{m_playerContext.GamePlayer._0024DBe().ToString()}");
 	}
 
-	public MiniGameShiLiPoGameUITask(string _1)
+	public MiniGameShiLiPoGameUITask(string p1)
 		: base(typeof(MiniGameShiLiPoGameUITask).Name)
 	{
 	}
 
-	public static MiniGameShiLiPoGameUITask StartUITask(UIIntentReturnable _1, Action _1 = null)
+	public static MiniGameShiLiPoGameUITask StartUITask(UIIntentReturnable p1, Action p2 = null)
 	{
-		if (!(UIManager.Instance.StartUITask(_1, _1: true, _1: false, _1) is MiniGameShiLiPoGameUITask result))
+		if (!(UIManager.Instance.StartUITask(p1, p2: true, p3: false, p2) is MiniGameShiLiPoGameUITask result))
 		{
 			Debug.LogError("Start MiniGameShiLiPoGameUITask Error!");
 			return null;
@@ -508,31 +508,31 @@ public class MiniGameShiLiPoGameUITask : UITask
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_gameState = GameState.ReadyToStart;
 		m_playerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.ShiLiPo, _1: false);
-		return base.OnStart(_1, _1);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.ShiLiPo, p3: false);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		m_gameState = GameState.ReadyToStart;
 		m_playerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.ShiLiPo, _1: false);
-		return base.OnResume(_1, _1);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.ShiLiPo, p3: false);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnPause()
 	{
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.ShiLiPo, _1: true);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.ShiLiPo, p3: true);
 		base.OnPause();
 	}
 
 	protected override void OnStop()
 	{
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.ShiLiPo, _1: true);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.ShiLiPo, p3: true);
 		base.OnStop();
 	}
 
@@ -585,14 +585,14 @@ public class MiniGameShiLiPoGameUITask : UITask
 		m_mainController.SetButtonClickListener("m_closeGameButton", OnCloseGameBtnClick);
 		m_mainController.EventOnEnemyKilled += OnEnemyKilled;
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected += EventOnDisconnect;
-		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, EventOnReconnect);
+		Singleton<EventManager>.Instance._0024wob(EventID.Reconnect_OnPlayerInfoInitEnd, EventOnReconnect);
 	}
 
 	private void UnRegisterListener()
 	{
 		m_mainController.EventOnEnemyKilled -= OnEnemyKilled;
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected -= EventOnDisconnect;
-		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, EventOnReconnect);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Reconnect_OnPlayerInfoInitEnd, EventOnReconnect);
 	}
 
 	private void OnGameComplete()
@@ -604,9 +604,9 @@ public class MiniGameShiLiPoGameUITask : UITask
 		}
 		Debug.LogWarning($"本地这局小游戏击杀数：{num.ToString()}");
 		MiniGameShiLiPoGameCompleteNetTask miniGameShiLiPoGameCompleteNetTask = new MiniGameShiLiPoGameCompleteNetTask(m_gameContext.m_enemyKillDic, DateTime.Now.ToFileTime());
-		miniGameShiLiPoGameCompleteNetTask.EventOnStop += (Task task) =>
+		miniGameShiLiPoGameCompleteNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is MiniGameShiLiPoGameCompleteNetTask { IsNetworkError: false } miniGameShiLiPoGameCompleteNetTask2)
+			if (p1 is MiniGameShiLiPoGameCompleteNetTask { IsNetworkError: false } miniGameShiLiPoGameCompleteNetTask2)
 			{
 				if (miniGameShiLiPoGameCompleteNetTask2.Result == 0)
 				{
@@ -637,7 +637,7 @@ public class MiniGameShiLiPoGameUITask : UITask
 	{
 	}
 
-	private void OnCloseGameBtnClick(UIControllerBase _1)
+	private void OnCloseGameBtnClick(UIControllerBase p1)
 	{
 		m_gameState = GameState.Pause;
 		MessageBox.Show(StringTableId.StringTableId_ConfirmQuitShilipoGame, () =>
@@ -649,7 +649,7 @@ public class MiniGameShiLiPoGameUITask : UITask
 		});
 	}
 
-	private void OnConfirmGameResultBtnClick(UIControllerBase _1)
+	private void OnConfirmGameResultBtnClick(UIControllerBase p1)
 	{
 		CloseGameUI();
 	}
@@ -687,7 +687,7 @@ public class MiniGameShiLiPoGameUITask : UITask
 	private void PlayPrepareCDTime()
 	{
 		AudioPlayUtility.PlayBackGroundMusic("BGM_None");
-		PlayUIProcess(m_mainController.CreateRoundUIProcess(), _1: true, delegate
+		PlayUIProcess(m_mainController.CreateRoundUIProcess(), p2: true, (UIProcess p1, bool p2) =>
 		{
 			StartGame();
 		});
@@ -695,14 +695,14 @@ public class MiniGameShiLiPoGameUITask : UITask
 
 	private void CatchInputToAttack()
 	{
-		Vector2 vector;
+		Vector2 p;
 		if (Input.touchCount > 0)
 		{
 			if (Input.GetTouch(0).phase != TouchPhase.Began)
 			{
 				return;
 			}
-			vector = Input.GetTouch(0).position;
+			p = Input.GetTouch(0).position;
 		}
 		else
 		{
@@ -710,8 +710,8 @@ public class MiniGameShiLiPoGameUITask : UITask
 			{
 				return;
 			}
-			vector = Input.mousePosition;
+			p = Input.mousePosition;
 		}
-		m_mainController.TryAttackEnemyByTouchPos(vector, GetPlayerFinalAttack());
+		m_mainController.TryAttackEnemyByTouchPos(p, GetPlayerFinalAttack());
 	}
 }

@@ -29,12 +29,12 @@ public class FaBaoChooseHeroFilterItemUIController : UIControllerBase
 		EventOnClick = null;
 	}
 
-	public void Refresh(bool _1)
+	public void Refresh(bool p1)
 	{
-		m_rootStateCtrl.SetToUIStateExtra(_1 ? "Select" : "Common", true, false);
+		m_rootStateCtrl.SetToUIStateExtra(p1 ? "Select" : "Common", p2: true, p3: false);
 	}
 
-	private void OnItemBtnClick(UIControllerBase _1)
+	private void OnItemBtnClick(UIControllerBase p1)
 	{
 		if (EventOnClick != null)
 		{

@@ -17,5 +17,7 @@ public enum TalismanTaskType
 	[OriginalName("TalismanTaskType_CastSkillGroupCount")]
 	TalismanTaskType_CastSkillGroupCount,
 	[OriginalName("TalismanTaskType_LingMaiGuanZhuCompare")]
-	TalismanTaskType_LingMaiGuanZhuCompare
+	TalismanTaskType_LingMaiGuanZhuCompare,
+	[OriginalName("TalismanTaskType_DamageFlagCount")]
+	TalismanTaskType_DamageFlagCount
 }

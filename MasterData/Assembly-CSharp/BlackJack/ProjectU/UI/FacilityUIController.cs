@@ -45,80 +45,80 @@ public class FacilityUIController : UIControllerBase
 		m_hasFacilityShow = false;
 	}
 
-	public void ShowFacilityInfo(List<BattleActorChar> _1)
+	public void ShowFacilityInfo(List<BattleActorChar> p1)
 	{
 		ShowingEnclosure = null;
 		m_hasFacilityShow = false;
 		foreach (FacilityItemUIController facilitite in m_facilitites)
 		{
-			facilitite.gameObject.SetActiveSafely(_1: false);
+			facilitite.gameObject.SetActiveSafely(p2: false);
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
 			if (m_facilitites.Count <= i)
 			{
 				FacilityItemUIController item = GameObjectUtility.AddControllerToGameObject<FacilityItemUIController>(GameObjectInstanteUtil.Instantiate(m_facilityUIPrefab, m_facilityParent.transform));
 				m_facilitites.Add(item);
 			}
-			m_facilitites.get_Item(i).gameObject.SetActiveSafely(_1: true);
-			m_facilitites.get_Item(i).ShowActor(_1.get_Item(i));
+			m_facilitites.get_Item(i).gameObject.SetActiveSafely(p2: true);
+			m_facilitites.get_Item(i).ShowActor(p1.get_Item(i));
 			m_hasFacilityShow = true;
 		}
 	}
 
-	public void ShowFacilityInfo(ConfigDataFacilitieStateInfo _1)
+	public void ShowFacilityInfo(ConfigDataFacilitieStateInfo p1)
 	{
 		ShowingEnclosure = null;
 		foreach (FacilityItemUIController facilitite in m_facilitites)
 		{
-			facilitite.gameObject.SetActiveSafely(_1: false);
+			facilitite.gameObject.SetActiveSafely(p2: false);
 		}
 		if (m_facilitites.Count <= 0)
 		{
 			FacilityItemUIController item = GameObjectUtility.AddControllerToGameObject<FacilityItemUIController>(GameObjectInstanteUtil.Instantiate(m_facilityUIPrefab, m_facilityParent.transform));
 			m_facilitites.Add(item);
 		}
-		m_facilitites.get_Item(0).gameObject.SetActiveSafely(_1: true);
-		m_facilitites.get_Item(0).ShowFacilityInfo(ConfigDataUtils._0024MGb(_1.NameDescStrKey), ConfigDataUtils._0024MGb(_1.BuffDescStrKey));
+		m_facilitites.get_Item(0).gameObject.SetActiveSafely(p2: true);
+		m_facilitites.get_Item(0).ShowFacilityInfo(ConfigDataUtils._0024Shb(p1.NameDescStrKey), ConfigDataUtils._0024Shb(p1.BuffDescStrKey));
 		m_hasFacilityShow = true;
 	}
 
-	public void ShowFacilityInfo(ConfigDataGroundBufInfo _1)
+	public void ShowFacilityInfo(ConfigDataGroundBufInfo p1)
 	{
 		ShowingEnclosure = null;
 		foreach (FacilityItemUIController facilitite in m_facilitites)
 		{
-			facilitite.gameObject.SetActiveSafely(_1: false);
+			facilitite.gameObject.SetActiveSafely(p2: false);
 		}
 		if (m_facilitites.Count <= 0)
 		{
 			FacilityItemUIController item = GameObjectUtility.AddControllerToGameObject<FacilityItemUIController>(GameObjectInstanteUtil.Instantiate(m_facilityUIPrefab, m_facilityParent.transform));
 			m_facilitites.Add(item);
 		}
-		m_facilitites.get_Item(0).gameObject.SetActiveSafely(_1: true);
-		m_facilitites.get_Item(0).ShowFacilityInfo(ConfigDataUtils._0024MGb(_1.NameDescStrKey), ConfigDataUtils._0024MGb(_1.BuffDescStrKey));
+		m_facilitites.get_Item(0).gameObject.SetActiveSafely(p2: true);
+		m_facilitites.get_Item(0).ShowFacilityInfo(ConfigDataUtils._0024Shb(p1.NameDescStrKey), ConfigDataUtils._0024Shb(p1.BuffDescStrKey));
 		m_hasFacilityShow = true;
 	}
 
-	public void ShowEnclosureInfo(BattleActorEnclosureBuf _1, ConfigDataEnclosureBufLevelInfo _1, int _1)
+	public void ShowEnclosureInfo(BattleActorEnclosureBuf p1, ConfigDataEnclosureBufLevelInfo p2, int p3)
 	{
 		HideFacilityInfo();
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return;
 		}
 		foreach (FacilityItemUIController facilitite in m_facilitites)
 		{
-			facilitite.gameObject.SetActiveSafely(_1: false);
+			facilitite.gameObject.SetActiveSafely(p2: false);
 		}
 		if (m_facilitites.Count == 0)
 		{
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_facilityUIPrefab, m_facilityParent.transform);
-			m_facilitites.Add(GameObjectUtility.AddControllerToGameObject<FacilityItemUIController>(gameObject));
+			GameObject p4 = GameObjectInstanteUtil.Instantiate(m_facilityUIPrefab, m_facilityParent.transform);
+			m_facilitites.Add(GameObjectUtility.AddControllerToGameObject<FacilityItemUIController>(p4));
 		}
-		m_facilitites.get_Item(0).gameObject.SetActiveSafely(_1: true);
-		m_facilitites.get_Item(0).ShowEnclosureInfo(_1, _1, _1);
-		ShowingEnclosure = _1;
+		m_facilitites.get_Item(0).gameObject.SetActiveSafely(p2: true);
+		m_facilitites.get_Item(0).ShowEnclosureInfo(p1, p2, p3);
+		ShowingEnclosure = p1;
 		m_hasFacilityShow = true;
 	}
 }

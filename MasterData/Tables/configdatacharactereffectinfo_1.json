@@ -1,5 +1,10 @@
 [
   {
+    "ID": 10000071,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX_ABS/BuffFX/Prefab/DuskGasFX.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
     "ID": 10000072,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX_ABS/BuffFX/Prefab/DuskhaloFX.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot",
@@ -560,11 +565,6 @@
   {
     "ID": 100200013,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1002/Prefab/playEFx_3_Hero1002_Combat_AttackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 100200020,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1002/Prefab/playEFx_0_Hero1002_Combat_FightBackRootMotion.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   }
 ]

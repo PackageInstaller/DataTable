@@ -105,15 +105,15 @@ public sealed class ProXiyouRewardEventItemInfo : IMessage<ProXiyouRewardEventIt
 	}
 
 	[DebuggerNonUserCode]
-	public ProXiyouRewardEventItemInfo(ProXiyouRewardEventItemInfo _1)
+	public ProXiyouRewardEventItemInfo(ProXiyouRewardEventItemInfo p1)
 		: this()
 	{
-		Type_ = _1.Type_;
-		Id_ = _1.Id_;
-		Count_ = _1.Count_;
-		Relics_ = _1.Relics_.Clone();
-		IsSelect_ = _1.IsSelect_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Type_ = p1.Type_;
+		Id_ = p1.Id_;
+		Count_ = p1.Count_;
+		Relics_ = p1.Relics_.Clone();
+		IsSelect_ = p1.IsSelect_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ProXiyouRewardEventItemInfo : IMessage<ProXiyouRewardEventIt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProXiyouRewardEventItemInfo);
+		return Equals(p1 as ProXiyouRewardEventItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProXiyouRewardEventItemInfo _1)
+	public bool Equals(ProXiyouRewardEventItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (Count != _1.Count)
+		if (Count != p1.Count)
 		{
 			return false;
 		}
-		if (!Relics_.Equals(_1.Relics_))
+		if (!Relics_.Equals(p1.Relics_))
 		{
 			return false;
 		}
-		if (IsSelect != _1.IsSelect)
+		if (IsSelect != p1.IsSelect)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ProXiyouRewardEventItemInfo : IMessage<ProXiyouRewardEventIt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Type != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Type);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Type);
 		}
 		if (Id != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Id);
 		}
 		if (Count != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Count);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Count);
 		}
-		Relics_.WriteTo(_1, _repeated_Relics_codec);
+		Relics_.WriteTo(p1, _repeated_Relics_codec);
 		if (IsSelect)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsSelect);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsSelect);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,56 +255,56 @@ public sealed class ProXiyouRewardEventItemInfo : IMessage<ProXiyouRewardEventIt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProXiyouRewardEventItemInfo _1)
+	public void MergeFrom(ProXiyouRewardEventItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Type != 0)
+			if (p1.Type != 0)
 			{
-				Type = _1.Type;
+				Type = p1.Type;
 			}
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.Count != 0)
+			if (p1.Count != 0)
 			{
-				Count = _1.Count;
+				Count = p1.Count;
 			}
-			Relics_.Add(_1.Relics_);
-			if (_1.IsSelect)
+			Relics_.Add(p1.Relics_);
+			if (p1.IsSelect)
 			{
-				IsSelect = _1.IsSelect;
+				IsSelect = p1.IsSelect;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Type = _1.ReadInt32();
+				Type = p1.ReadInt32();
 				break;
 			case 16u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 24u:
-				Count = _1.ReadInt32();
+				Count = p1.ReadInt32();
 				break;
 			case 34u:
-				Relics_.AddEntriesFrom(_1, _repeated_Relics_codec);
+				Relics_.AddEntriesFrom(p1, _repeated_Relics_codec);
 				break;
 			case 40u:
-				IsSelect = _1.ReadBool();
+				IsSelect = p1.ReadBool();
 				break;
 			}
 		}

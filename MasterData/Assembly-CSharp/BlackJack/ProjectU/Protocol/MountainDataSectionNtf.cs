@@ -312,30 +312,30 @@ public sealed class MountainDataSectionNtf : IMessage<MountainDataSectionNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public MountainDataSectionNtf(MountainDataSectionNtf _1)
+	public MountainDataSectionNtf(MountainDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		MountainId_ = _1.MountainId_;
-		CurNodeIndex_ = _1.CurNodeIndex_;
-		CurNodeSelectIndex_ = _1.CurNodeSelectIndex_;
-		CurDialogNodeSelectIndex_ = _1.CurDialogNodeSelectIndex_;
-		CurNodeIsAngry_ = _1.CurNodeIsAngry_;
-		CurBattleUseArtifact_ = _1.CurBattleUseArtifact_;
-		NextRefreshTime_ = _1.NextRefreshTime_;
-		ManualBattleTimes_ = _1.ManualBattleTimes_;
-		KillEnemyCount_ = _1.KillEnemyCount_;
-		CharId2Buff_ = _1.CharId2Buff_.Clone();
-		GotRewards_ = _1.GotRewards_.Clone();
-		CharDeathTimes_ = _1.CharDeathTimes_;
-		GotArtifactIds_ = _1.GotArtifactIds_.Clone();
-		DeadCharIds_ = _1.DeadCharIds_.Clone();
-		Events_ = _1.Events_.Clone();
-		CurNodeShopBoughtIndexes_ = _1.CurNodeShopBoughtIndexes_.Clone();
-		ShopBuyTimes_ = _1.ShopBuyTimes_;
-		MountainId2CompletedMaxNodeIndex_ = _1.MountainId2CompletedMaxNodeIndex_.Clone();
-		SweepLevel_ = _1.SweepLevel_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		MountainId_ = p1.MountainId_;
+		CurNodeIndex_ = p1.CurNodeIndex_;
+		CurNodeSelectIndex_ = p1.CurNodeSelectIndex_;
+		CurDialogNodeSelectIndex_ = p1.CurDialogNodeSelectIndex_;
+		CurNodeIsAngry_ = p1.CurNodeIsAngry_;
+		CurBattleUseArtifact_ = p1.CurBattleUseArtifact_;
+		NextRefreshTime_ = p1.NextRefreshTime_;
+		ManualBattleTimes_ = p1.ManualBattleTimes_;
+		KillEnemyCount_ = p1.KillEnemyCount_;
+		CharId2Buff_ = p1.CharId2Buff_.Clone();
+		GotRewards_ = p1.GotRewards_.Clone();
+		CharDeathTimes_ = p1.CharDeathTimes_;
+		GotArtifactIds_ = p1.GotArtifactIds_.Clone();
+		DeadCharIds_ = p1.DeadCharIds_.Clone();
+		Events_ = p1.Events_.Clone();
+		CurNodeShopBoughtIndexes_ = p1.CurNodeShopBoughtIndexes_.Clone();
+		ShopBuyTimes_ = p1.ShopBuyTimes_;
+		MountainId2CompletedMaxNodeIndex_ = p1.MountainId2CompletedMaxNodeIndex_.Clone();
+		SweepLevel_ = p1.SweepLevel_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -345,103 +345,103 @@ public sealed class MountainDataSectionNtf : IMessage<MountainDataSectionNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as MountainDataSectionNtf);
+		return Equals(p1 as MountainDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(MountainDataSectionNtf _1)
+	public bool Equals(MountainDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (MountainId != _1.MountainId)
+		if (MountainId != p1.MountainId)
 		{
 			return false;
 		}
-		if (CurNodeIndex != _1.CurNodeIndex)
+		if (CurNodeIndex != p1.CurNodeIndex)
 		{
 			return false;
 		}
-		if (CurNodeSelectIndex != _1.CurNodeSelectIndex)
+		if (CurNodeSelectIndex != p1.CurNodeSelectIndex)
 		{
 			return false;
 		}
-		if (CurDialogNodeSelectIndex != _1.CurDialogNodeSelectIndex)
+		if (CurDialogNodeSelectIndex != p1.CurDialogNodeSelectIndex)
 		{
 			return false;
 		}
-		if (CurNodeIsAngry != _1.CurNodeIsAngry)
+		if (CurNodeIsAngry != p1.CurNodeIsAngry)
 		{
 			return false;
 		}
-		if (CurBattleUseArtifact != _1.CurBattleUseArtifact)
+		if (CurBattleUseArtifact != p1.CurBattleUseArtifact)
 		{
 			return false;
 		}
-		if (NextRefreshTime != _1.NextRefreshTime)
+		if (NextRefreshTime != p1.NextRefreshTime)
 		{
 			return false;
 		}
-		if (ManualBattleTimes != _1.ManualBattleTimes)
+		if (ManualBattleTimes != p1.ManualBattleTimes)
 		{
 			return false;
 		}
-		if (KillEnemyCount != _1.KillEnemyCount)
+		if (KillEnemyCount != p1.KillEnemyCount)
 		{
 			return false;
 		}
-		if (!CharId2Buff_.Equals(_1.CharId2Buff_))
+		if (!CharId2Buff_.Equals(p1.CharId2Buff_))
 		{
 			return false;
 		}
-		if (!GotRewards_.Equals(_1.GotRewards_))
+		if (!GotRewards_.Equals(p1.GotRewards_))
 		{
 			return false;
 		}
-		if (CharDeathTimes != _1.CharDeathTimes)
+		if (CharDeathTimes != p1.CharDeathTimes)
 		{
 			return false;
 		}
-		if (!GotArtifactIds_.Equals(_1.GotArtifactIds_))
+		if (!GotArtifactIds_.Equals(p1.GotArtifactIds_))
 		{
 			return false;
 		}
-		if (!DeadCharIds_.Equals(_1.DeadCharIds_))
+		if (!DeadCharIds_.Equals(p1.DeadCharIds_))
 		{
 			return false;
 		}
-		if (!Events_.Equals(_1.Events_))
+		if (!Events_.Equals(p1.Events_))
 		{
 			return false;
 		}
-		if (!CurNodeShopBoughtIndexes_.Equals(_1.CurNodeShopBoughtIndexes_))
+		if (!CurNodeShopBoughtIndexes_.Equals(p1.CurNodeShopBoughtIndexes_))
 		{
 			return false;
 		}
-		if (ShopBuyTimes != _1.ShopBuyTimes)
+		if (ShopBuyTimes != p1.ShopBuyTimes)
 		{
 			return false;
 		}
-		if (!MountainId2CompletedMaxNodeIndex_.Equals(_1.MountainId2CompletedMaxNodeIndex_))
+		if (!MountainId2CompletedMaxNodeIndex_.Equals(p1.MountainId2CompletedMaxNodeIndex_))
 		{
 			return false;
 		}
-		if (SweepLevel != _1.SweepLevel)
+		if (SweepLevel != p1.SweepLevel)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -521,83 +521,83 @@ public sealed class MountainDataSectionNtf : IMessage<MountainDataSectionNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Version);
 		}
 		if (MountainId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(MountainId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(MountainId);
 		}
 		if (CurNodeIndex != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CurNodeIndex);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CurNodeIndex);
 		}
 		if (CurNodeSelectIndex != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CurNodeSelectIndex);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CurNodeSelectIndex);
 		}
 		if (CurDialogNodeSelectIndex != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CurDialogNodeSelectIndex);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CurDialogNodeSelectIndex);
 		}
 		if (CurNodeIsAngry)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(CurNodeIsAngry);
+			p1.WriteRawTag(48);
+			p1.WriteBool(CurNodeIsAngry);
 		}
 		if (CurBattleUseArtifact != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CurBattleUseArtifact);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CurBattleUseArtifact);
 		}
 		if (NextRefreshTime != 0L)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt64(NextRefreshTime);
+			p1.WriteRawTag(64);
+			p1.WriteInt64(NextRefreshTime);
 		}
 		if (ManualBattleTimes != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(ManualBattleTimes);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(ManualBattleTimes);
 		}
 		if (KillEnemyCount != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(KillEnemyCount);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(KillEnemyCount);
 		}
-		CharId2Buff_.WriteTo(_1, _repeated_CharId2Buff_codec);
-		GotRewards_.WriteTo(_1, _repeated_GotRewards_codec);
+		CharId2Buff_.WriteTo(p1, _repeated_CharId2Buff_codec);
+		GotRewards_.WriteTo(p1, _repeated_GotRewards_codec);
 		if (CharDeathTimes != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(CharDeathTimes);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(CharDeathTimes);
 		}
-		GotArtifactIds_.WriteTo(_1, _repeated_GotArtifactIds_codec);
-		DeadCharIds_.WriteTo(_1, _repeated_DeadCharIds_codec);
-		Events_.WriteTo(_1, _repeated_Events_codec);
-		CurNodeShopBoughtIndexes_.WriteTo(_1, _repeated_CurNodeShopBoughtIndexes_codec);
+		GotArtifactIds_.WriteTo(p1, _repeated_GotArtifactIds_codec);
+		DeadCharIds_.WriteTo(p1, _repeated_DeadCharIds_codec);
+		Events_.WriteTo(p1, _repeated_Events_codec);
+		CurNodeShopBoughtIndexes_.WriteTo(p1, _repeated_CurNodeShopBoughtIndexes_codec);
 		if (ShopBuyTimes != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(ShopBuyTimes);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(ShopBuyTimes);
 		}
-		MountainId2CompletedMaxNodeIndex_.WriteTo(_1, _repeated_MountainId2CompletedMaxNodeIndex_codec);
+		MountainId2CompletedMaxNodeIndex_.WriteTo(p1, _repeated_MountainId2CompletedMaxNodeIndex_codec);
 		if (SweepLevel != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(SweepLevel);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(SweepLevel);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -672,146 +672,146 @@ public sealed class MountainDataSectionNtf : IMessage<MountainDataSectionNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(MountainDataSectionNtf _1)
+	public void MergeFrom(MountainDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.MountainId != 0)
+			if (p1.MountainId != 0)
 			{
-				MountainId = _1.MountainId;
+				MountainId = p1.MountainId;
 			}
-			if (_1.CurNodeIndex != 0)
+			if (p1.CurNodeIndex != 0)
 			{
-				CurNodeIndex = _1.CurNodeIndex;
+				CurNodeIndex = p1.CurNodeIndex;
 			}
-			if (_1.CurNodeSelectIndex != 0)
+			if (p1.CurNodeSelectIndex != 0)
 			{
-				CurNodeSelectIndex = _1.CurNodeSelectIndex;
+				CurNodeSelectIndex = p1.CurNodeSelectIndex;
 			}
-			if (_1.CurDialogNodeSelectIndex != 0)
+			if (p1.CurDialogNodeSelectIndex != 0)
 			{
-				CurDialogNodeSelectIndex = _1.CurDialogNodeSelectIndex;
+				CurDialogNodeSelectIndex = p1.CurDialogNodeSelectIndex;
 			}
-			if (_1.CurNodeIsAngry)
+			if (p1.CurNodeIsAngry)
 			{
-				CurNodeIsAngry = _1.CurNodeIsAngry;
+				CurNodeIsAngry = p1.CurNodeIsAngry;
 			}
-			if (_1.CurBattleUseArtifact != 0)
+			if (p1.CurBattleUseArtifact != 0)
 			{
-				CurBattleUseArtifact = _1.CurBattleUseArtifact;
+				CurBattleUseArtifact = p1.CurBattleUseArtifact;
 			}
-			if (_1.NextRefreshTime != 0L)
+			if (p1.NextRefreshTime != 0L)
 			{
-				NextRefreshTime = _1.NextRefreshTime;
+				NextRefreshTime = p1.NextRefreshTime;
 			}
-			if (_1.ManualBattleTimes != 0)
+			if (p1.ManualBattleTimes != 0)
 			{
-				ManualBattleTimes = _1.ManualBattleTimes;
+				ManualBattleTimes = p1.ManualBattleTimes;
 			}
-			if (_1.KillEnemyCount != 0)
+			if (p1.KillEnemyCount != 0)
 			{
-				KillEnemyCount = _1.KillEnemyCount;
+				KillEnemyCount = p1.KillEnemyCount;
 			}
-			CharId2Buff_.Add(_1.CharId2Buff_);
-			GotRewards_.Add(_1.GotRewards_);
-			if (_1.CharDeathTimes != 0)
+			CharId2Buff_.Add(p1.CharId2Buff_);
+			GotRewards_.Add(p1.GotRewards_);
+			if (p1.CharDeathTimes != 0)
 			{
-				CharDeathTimes = _1.CharDeathTimes;
+				CharDeathTimes = p1.CharDeathTimes;
 			}
-			GotArtifactIds_.Add(_1.GotArtifactIds_);
-			DeadCharIds_.Add(_1.DeadCharIds_);
-			Events_.Add(_1.Events_);
-			CurNodeShopBoughtIndexes_.Add(_1.CurNodeShopBoughtIndexes_);
-			if (_1.ShopBuyTimes != 0)
+			GotArtifactIds_.Add(p1.GotArtifactIds_);
+			DeadCharIds_.Add(p1.DeadCharIds_);
+			Events_.Add(p1.Events_);
+			CurNodeShopBoughtIndexes_.Add(p1.CurNodeShopBoughtIndexes_);
+			if (p1.ShopBuyTimes != 0)
 			{
-				ShopBuyTimes = _1.ShopBuyTimes;
+				ShopBuyTimes = p1.ShopBuyTimes;
 			}
-			MountainId2CompletedMaxNodeIndex_.Add(_1.MountainId2CompletedMaxNodeIndex_);
-			if (_1.SweepLevel != 0)
+			MountainId2CompletedMaxNodeIndex_.Add(p1.MountainId2CompletedMaxNodeIndex_);
+			if (p1.SweepLevel != 0)
 			{
-				SweepLevel = _1.SweepLevel;
+				SweepLevel = p1.SweepLevel;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 16u:
-				MountainId = _1.ReadInt32();
+				MountainId = p1.ReadInt32();
 				break;
 			case 24u:
-				CurNodeIndex = _1.ReadInt32();
+				CurNodeIndex = p1.ReadInt32();
 				break;
 			case 32u:
-				CurNodeSelectIndex = _1.ReadInt32();
+				CurNodeSelectIndex = p1.ReadInt32();
 				break;
 			case 40u:
-				CurDialogNodeSelectIndex = _1.ReadInt32();
+				CurDialogNodeSelectIndex = p1.ReadInt32();
 				break;
 			case 48u:
-				CurNodeIsAngry = _1.ReadBool();
+				CurNodeIsAngry = p1.ReadBool();
 				break;
 			case 56u:
-				CurBattleUseArtifact = _1.ReadInt32();
+				CurBattleUseArtifact = p1.ReadInt32();
 				break;
 			case 64u:
-				NextRefreshTime = _1.ReadInt64();
+				NextRefreshTime = p1.ReadInt64();
 				break;
 			case 72u:
-				ManualBattleTimes = _1.ReadInt32();
+				ManualBattleTimes = p1.ReadInt32();
 				break;
 			case 80u:
-				KillEnemyCount = _1.ReadInt32();
+				KillEnemyCount = p1.ReadInt32();
 				break;
 			case 90u:
-				CharId2Buff_.AddEntriesFrom(_1, _repeated_CharId2Buff_codec);
+				CharId2Buff_.AddEntriesFrom(p1, _repeated_CharId2Buff_codec);
 				break;
 			case 98u:
-				GotRewards_.AddEntriesFrom(_1, _repeated_GotRewards_codec);
+				GotRewards_.AddEntriesFrom(p1, _repeated_GotRewards_codec);
 				break;
 			case 104u:
-				CharDeathTimes = _1.ReadInt32();
+				CharDeathTimes = p1.ReadInt32();
 				break;
 			case 112u:
 			case 114u:
-				GotArtifactIds_.AddEntriesFrom(_1, _repeated_GotArtifactIds_codec);
+				GotArtifactIds_.AddEntriesFrom(p1, _repeated_GotArtifactIds_codec);
 				break;
 			case 120u:
 			case 122u:
-				DeadCharIds_.AddEntriesFrom(_1, _repeated_DeadCharIds_codec);
+				DeadCharIds_.AddEntriesFrom(p1, _repeated_DeadCharIds_codec);
 				break;
 			case 130u:
-				Events_.AddEntriesFrom(_1, _repeated_Events_codec);
+				Events_.AddEntriesFrom(p1, _repeated_Events_codec);
 				break;
 			case 136u:
 			case 138u:
-				CurNodeShopBoughtIndexes_.AddEntriesFrom(_1, _repeated_CurNodeShopBoughtIndexes_codec);
+				CurNodeShopBoughtIndexes_.AddEntriesFrom(p1, _repeated_CurNodeShopBoughtIndexes_codec);
 				break;
 			case 144u:
-				ShopBuyTimes = _1.ReadInt32();
+				ShopBuyTimes = p1.ReadInt32();
 				break;
 			case 154u:
-				MountainId2CompletedMaxNodeIndex_.AddEntriesFrom(_1, _repeated_MountainId2CompletedMaxNodeIndex_codec);
+				MountainId2CompletedMaxNodeIndex_.AddEntriesFrom(p1, _repeated_MountainId2CompletedMaxNodeIndex_codec);
 				break;
 			case 160u:
-				SweepLevel = _1.ReadInt32();
+				SweepLevel = p1.ReadInt32();
 				break;
 			}
 		}

@@ -31,18 +31,18 @@ public class CTriditionalStyleType2CharListUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<CTriditionalStyleType2CharListItemUIController>(m_itemObj);
 		m_itemPool.Setup(m_itemObj, m_itemRoot);
-		m_itemObj.SetActiveSafely(_1: false);
+		m_itemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
 		m_itemPool.Deactive();
-		ConfigDataCTriditionalStyleEntryExtInfo configDataCTriditionalStyleEntryExtInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleEntryExtInfo(_1);
+		ConfigDataCTriditionalStyleEntryExtInfo configDataCTriditionalStyleEntryExtInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleEntryExtInfo(p1);
 		if (configDataCTriditionalStyleEntryExtInfo == null)
 		{
 			return;
@@ -52,9 +52,9 @@ public class CTriditionalStyleType2CharListUIController : UIControllerBase
 		{
 			if (value.GroupId == configDataCTriditionalStyleEntryExtInfo.CharGroupId)
 			{
-				bool _2 = false;
-				CTriditionalStyleType2CharListItemUIController cTriditionalStyleType2CharListItemUIController = m_itemPool.Allocate(out _2);
-				if (_2)
+				bool p2 = false;
+				CTriditionalStyleType2CharListItemUIController cTriditionalStyleType2CharListItemUIController = m_itemPool.Allocate(out p2);
+				if (p2)
 				{
 					cTriditionalStyleType2CharListItemUIController.Init();
 				}

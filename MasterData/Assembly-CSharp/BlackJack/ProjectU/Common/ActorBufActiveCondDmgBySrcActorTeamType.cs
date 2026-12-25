@@ -5,32 +5,32 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufActiveCondDmgBySrcActorTeamType : ActorBufActiveCondBase
 {
-	public ActorBufActiveCondDmgBySrcActorTeamType(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondDmgBySrcActorTeamType(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			DebugUtility._0024rdb("ActorBufActiveCondDmgBySrcActorTeamType: 1");
+			DebugUtility._0024WDb("ActorBufActiveCondDmgBySrcActorTeamType: 1");
 			return false;
 		}
-		if (_1._0024al() == null)
+		if (p1._0024al() == null)
 		{
-			DebugUtility._0024rdb("ActorBufActiveCondDmgBySrcActorTeamType: 2 " + _1._0024wK());
+			DebugUtility._0024WDb("ActorBufActiveCondDmgBySrcActorTeamType: 2 " + p1._0024wK());
 			return false;
 		}
-		FightCtx fightCtx = _1._0024al()._0024kgC();
+		FightCtx fightCtx = p1._0024al()._0024ghC();
 		if (fightCtx == null)
 		{
-			DebugUtility._0024rdb("ActorBufActiveCondDmgBySrcActorTeamType: 3 " + _1._0024wK());
+			DebugUtility._0024WDb("ActorBufActiveCondDmgBySrcActorTeamType: 3 " + p1._0024wK());
 			return false;
 		}
 		AttackInfo activeSkillAttackInfo = fightCtx.ActiveSkillAttackInfo;
-		_1._0024al();
-		BattleActorChar battleActorChar = _1._0024bl();
+		p1._0024al();
+		BattleActorChar battleActorChar = p1._0024bl();
 		if (battleActorChar == null)
 		{
 			return false;
@@ -42,13 +42,13 @@ public class ActorBufActiveCondDmgBySrcActorTeamType : ActorBufActiveCondBase
 			{
 				battleActorBase = activeSkillAttackInfo.m_srcSkill.SrcBufActor;
 			}
-			if (battleActorBase != null && battleActorBase._0024gFC() == battleActorChar._0024gFC())
+			if (battleActorBase != null && battleActorBase._0024BGC() == battleActorChar._0024BGC())
 			{
-				foreach (AttackEffectInfo item in activeSkillAttackInfo._0024wyA())
+				foreach (AttackEffectInfo item in activeSkillAttackInfo._0024qYA())
 				{
 					if (item == null)
 					{
-						DebugUtility._0024rdb("ActorBufActiveCondDmgBySrcActorTeamType: 4 " + _1._0024wK());
+						DebugUtility._0024WDb("ActorBufActiveCondDmgBySrcActorTeamType: 4 " + p1._0024wK());
 						continue;
 					}
 					DamageInfo damageInfo = item.m_damageInfo;
@@ -63,15 +63,15 @@ public class ActorBufActiveCondDmgBySrcActorTeamType : ActorBufActiveCondBase
 		foreach (KeyValuePair<int, AttackInfo> mapPassiveSkillAttackInfo in fightCtx.MapPassiveSkillAttackInfos)
 		{
 			AttackInfo value = mapPassiveSkillAttackInfo.Value;
-			if (value == null || value.m_srcActor == null || value.m_srcActor._0024gFC() != battleActorChar._0024gFC())
+			if (value == null || value.m_srcActor == null || value.m_srcActor._0024BGC() != battleActorChar._0024BGC())
 			{
 				continue;
 			}
-			foreach (AttackEffectInfo item2 in value._0024wyA())
+			foreach (AttackEffectInfo item2 in value._0024qYA())
 			{
 				if (item2 == null)
 				{
-					DebugUtility._0024rdb("ActorBufActiveCondDmgBySrcActorTeamType: 5 " + _1._0024wK());
+					DebugUtility._0024WDb("ActorBufActiveCondDmgBySrcActorTeamType: 5 " + p1._0024wK());
 					continue;
 				}
 				DamageInfo damageInfo2 = item2.m_damageInfo;

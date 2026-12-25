@@ -39,23 +39,23 @@ public class GuildBattleBuildMissionItemController : ScrollItemBaseUIController
 		m_gotoBtn.OnClick.AddListener(OnGotoBtnClick);
 	}
 
-	public void UpdateInfo(int _1)
+	public void UpdateInfo(int p1)
 	{
-		m_curMission = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
+		m_curMission = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p1);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		m_valueTxt.text = $"<size=40><color=#F19149FF>{_1}</color></size>/{100}";
+		m_valueTxt.text = $"<size=40><color=#F19149FF>{p1}</color></size>/{100}";
 		if (projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && m_curMission != null)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(_1);
-			bool flag = iLBGamePlayerProcessingMissionBase?._0024tHe() ?? false;
-			float num = m_curMission._0024tjb(0);
-			float num2 = ((iLBGamePlayerProcessingMissionBase != null) ? ((float)iLBGamePlayerProcessingMissionBase._0024THe() * 1f) : num);
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024oyD(p1);
+			bool flag = iLBGamePlayerProcessingMissionBase?._0024ije() ?? false;
+			float num = m_curMission._0024zJb(0);
+			float num2 = ((iLBGamePlayerProcessingMissionBase != null) ? ((float)iLBGamePlayerProcessingMissionBase._0024Ije() * 1f) : num);
 			bool flag2 = m_curMission.CompleteCondList.Count > 0 && !IsNotGotoMission(m_curMission.CompleteCondList.get_Item(0));
 			m_btnStateCtrl.SetToUIStateExtra(flag ? "Done" : "Goto");
 			m_gotoBtn.SetActiveSafely(!flag & flag2);
 			if (m_curMission != null)
 			{
-				string text = ConfigDataUtils._0024MGb(m_curMission.TitleStrKey);
+				string text = ConfigDataUtils._0024Shb(m_curMission.TitleStrKey);
 				m_titleTxt.text = text;
 			}
 			m_progessBar.fillAmount = num2 / num;
@@ -63,9 +63,9 @@ public class GuildBattleBuildMissionItemController : ScrollItemBaseUIController
 		}
 	}
 
-	private bool IsNotGotoMission(MissionCompleteCondInfo _1)
+	private bool IsNotGotoMission(MissionCompleteCondInfo p1)
 	{
-		return _1.CondType == MissionCompleteCondType.MissionCompleteCondType_PlayerLoginDays;
+		return p1.CondType == MissionCompleteCondType.MissionCompleteCondType_PlayerLoginDays;
 	}
 
 	private void OnGotoBtnClick()

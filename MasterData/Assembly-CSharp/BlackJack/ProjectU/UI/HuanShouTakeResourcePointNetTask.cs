@@ -29,10 +29,10 @@ public class HuanShouTakeResourcePointNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSBSectHuanShouTakeResourcePointAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, List<BagItem> _1)
+	private void OnNetAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		ItemList = _1;
+		Result = p1;
+		ItemList = p2;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

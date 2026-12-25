@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class OldRegionUITask(string _1) : UITask(typeof(OldRegionUITask).Name)
+public sealed class OldRegionUITask(string p1) : UITask(typeof(OldRegionUITask).Name)
 {
 	private OldRegionUIController m_mainCtrl;
 
@@ -40,11 +40,11 @@ public sealed class OldRegionUITask(string _1) : UITask(typeof(OldRegionUITask).
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static OldRegionUITask StartUITask(UIIntent _1, Action _1 = null, OldRegionCopyType _1 = OldRegionCopyType.OldRegionCopyType_None)
+	public static OldRegionUITask StartUITask(UIIntent p1, Action p2 = null, OldRegionCopyType p3 = OldRegionCopyType.OldRegionCopyType_None)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(OldRegionUITask).Name);
-		uIIntentReturnable.SetParam("OldRegionCopyType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is OldRegionUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(OldRegionUITask).Name);
+		uIIntentReturnable.SetParam("OldRegionCopyType", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p2) is OldRegionUITask result))
 		{
 			Debug.LogError("start OldRegionUITask error! ");
 			return null;
@@ -52,11 +52,11 @@ public sealed class OldRegionUITask(string _1) : UITask(typeof(OldRegionUITask).
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudioChange();
-		InintFromIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InintFromIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -75,17 +75,17 @@ public sealed class OldRegionUITask(string _1) : UITask(typeof(OldRegionUITask).
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudioChange();
-		InintFromIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InintFromIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudioChange();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -135,14 +135,14 @@ public sealed class OldRegionUITask(string _1) : UITask(typeof(OldRegionUITask).
 		base.ClearAllContextAndRes();
 	}
 
-	public void OnLeaveBtnCb(UIControllerBase _1)
+	public void OnLeaveBtnCb(UIControllerBase p1)
 	{
 		m_mainCtrl.m_curLvCfg = null;
 		Pause();
 		ReturnPrevUITask();
 	}
 
-	public void OnEntertnCb(UIControllerBase _1)
+	public void OnEntertnCb(UIControllerBase p1)
 	{
 		if (m_mainCtrl.m_curLvCfg == null)
 		{
@@ -153,19 +153,19 @@ public sealed class OldRegionUITask(string _1) : UITask(typeof(OldRegionUITask).
 			TipWindowUITask.ShowTipWindow(7906, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		IGamePlayerCompConditionBase gamePlayerCompConditionBase = (m_playerContext.GamePlayer as IGamePlayerCompOwner)._0024ypD<IGamePlayerCompConditionBase>("Condition");
-		if (gamePlayerCompConditionBase != null && !gamePlayerCompConditionBase._0024aPD(m_mainCtrl.m_curLvCfg.OpenCondition, out var _2))
+		IGamePlayerCompConditionBase gamePlayerCompConditionBase = (m_playerContext.GamePlayer as IGamePlayerCompOwner)._0024aQD<IGamePlayerCompConditionBase>("Condition");
+		if (gamePlayerCompConditionBase != null && !gamePlayerCompConditionBase._0024cQD(m_mainCtrl.m_curLvCfg.OpenCondition, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.CreateEnterUIProcess(), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateEnterUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			EnterCopyByType(m_mainCtrl.m_curLvCfg);
 		});
 	}
 
-	public void OnShopButtonClick(UIControllerBase _1)
+	public void OnShopButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("OldRegionUITask.OnShopButtonClick");
 		CommonActivityStoreUITask.StartUITask(m_currIntent, StoreId.StoreId_OldWorldClassic, (bool flag) =>
@@ -177,14 +177,14 @@ public sealed class OldRegionUITask(string _1) : UITask(typeof(OldRegionUITask).
 		});
 	}
 
-	private void EnterCopyByType(ConfigDataOldRegionCopyInfo _1)
+	private void EnterCopyByType(ConfigDataOldRegionCopyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("in EnterCopyByType ,copy info is null ");
 			return;
 		}
-		if (_1.CopyType == OldRegionCopyType.OldRegionCopyType_Single)
+		if (p1.CopyType == OldRegionCopyType.OldRegionCopyType_Single)
 		{
 			if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_OldRegionSingle))
 			{
@@ -202,31 +202,31 @@ public sealed class OldRegionUITask(string _1) : UITask(typeof(OldRegionUITask).
 		{
 			return;
 		}
-		StartCopyFunc(_1);
+		StartCopyFunc(p1);
 	}
 
-	private void StartCopyFunc(ConfigDataOldRegionCopyInfo _1)
+	private void StartCopyFunc(ConfigDataOldRegionCopyInfo p1)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			Pause();
-			if (_1.CopyType == OldRegionCopyType.OldRegionCopyType_Single)
+			if (p1.CopyType == OldRegionCopyType.OldRegionCopyType_Single)
 			{
 				OldRegionSingleUITask.StartUITask(m_currIntent, 0, () =>
 				{
 					UIUtility.UITaskLoadAllResCompleted(typeof(OldRegionSingleUITask));
 				});
 			}
-			else if (_1.CopyType == OldRegionCopyType.OldRegionCopyType_Team)
+			else if (p1.CopyType == OldRegionCopyType.OldRegionCopyType_Team)
 			{
 				OldRegionTeamUITask.StartUITask(m_currIntent, () =>
 				{
 					UIUtility.UITaskLoadAllResCompleted(typeof(OldRegionTeamUITask));
 				});
 			}
-			else if (_1.CopyType == OldRegionCopyType.OldRegionCopyType_Buddha)
+			else if (p1.CopyType == OldRegionCopyType.OldRegionCopyType_Buddha)
 			{
-				BuddhaOldRegionUITask.StartTaskFromOldRegionCopyInfo(_1, m_currIntent, () =>
+				BuddhaOldRegionUITask.StartTaskFromOldRegionCopyInfo(p1, m_currIntent, () =>
 				{
 					UIUtility.UITaskLoadAllResCompleted(typeof(BuddhaOldRegionUITask));
 				});
@@ -238,7 +238,7 @@ public sealed class OldRegionUITask(string _1) : UITask(typeof(OldRegionUITask).
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			int? curOldRegionID = m_playerContext.GamePlayer._0024Oyd();
+			int? curOldRegionID = m_playerContext.GamePlayer._0024Qzd();
 			if (curOldRegionID.HasValue)
 			{
 				ConfigDataOldRegionInfo configDataOldRegionInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionInfo(curOldRegionID.Value);
@@ -268,21 +268,21 @@ public sealed class OldRegionUITask(string _1) : UITask(typeof(OldRegionUITask).
 	{
 	}
 
-	public bool IsFirstEnter(int _1)
+	public bool IsFirstEnter(int p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (!projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_OldRegionBattle, _1))
+		if (!projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_OldRegionBattle, p1))
 		{
-			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_OldRegionBattle, _1);
+			projectUPlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_OldRegionBattle, p1);
 			return true;
 		}
 		return false;
 	}
 
-	public void ShowUI(int _1, OldRegionCopyType _1)
+	public void ShowUI(int p1, OldRegionCopyType p2)
 	{
 		PlayUIProcess(m_mainCtrl.CreateUIProcess());
-		m_mainCtrl.UpdateView(_1, _1: true, m_defaultCopyType);
+		m_mainCtrl.UpdateView(p1, p2: true, m_defaultCopyType);
 	}
 
 	private void HandleUIAudioChange()
@@ -292,8 +292,8 @@ public sealed class OldRegionUITask(string _1) : UITask(typeof(OldRegionUITask).
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_JinYu");
 	}
 
-	private void InintFromIntent(UIIntentCustom _1)
+	private void InintFromIntent(UIIntentCustom p1)
 	{
-		m_defaultCopyType = _1.GetStructParam<OldRegionCopyType>("OldRegionCopyType");
+		m_defaultCopyType = p1.GetStructParam<OldRegionCopyType>("OldRegionCopyType");
 	}
 }

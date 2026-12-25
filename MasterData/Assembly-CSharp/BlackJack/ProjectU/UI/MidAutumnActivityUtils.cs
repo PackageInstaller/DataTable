@@ -12,16 +12,16 @@ public static class MidAutumnActivityUtils
 {
 	private static int s_activityID;
 
-	public static bool IsActivityOpen(bool _1)
+	public static bool IsActivityOpen(bool p1)
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_UnrealSea, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_UnrealSea, p1))
 		{
 			return false;
 		}
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(GetActivityId());
-		if (activityInfo == null || !activityInfo._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (activityInfo == null || !activityInfo._0024kke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
@@ -34,10 +34,10 @@ public static class MidAutumnActivityUtils
 	{
 		if (s_activityID == 0)
 		{
-			ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = (from configDataUnrealSeaSetting2 in ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaSetting().Values
-				where configDataUnrealSeaSetting2.UI == UnrealSeaUI.UnrealSeaUI_ZhongQiu
-				orderby configDataUnrealSeaSetting2.ID
-				select configDataUnrealSeaSetting2).LastOrDefault();
+			ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = (from p1 in ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaSetting().Values
+				where p1.UI == UnrealSeaUI.UnrealSeaUI_ZhongQiu
+				orderby p1.ID
+				select p1).LastOrDefault();
 			if (configDataUnrealSeaSetting != null)
 			{
 				s_activityID = configDataUnrealSeaSetting.ActivityID;
@@ -46,19 +46,19 @@ public static class MidAutumnActivityUtils
 		return s_activityID;
 	}
 
-	public static ConfigDataUnrealSeaSetting GetSettingConfig(int _1)
+	public static ConfigDataUnrealSeaSetting GetSettingConfig(int p1)
 	{
-		ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(_1, out var value);
+		ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public static List<ConfigDataUnrealSeaInfo> GetUnrealSeaConfigs(ConfigDataUnrealSeaSetting _1)
+	public static List<ConfigDataUnrealSeaInfo> GetUnrealSeaConfigs(ConfigDataUnrealSeaSetting p1)
 	{
 		List<ConfigDataUnrealSeaInfo> list = new List<ConfigDataUnrealSeaInfo>();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			int startID = _1.StartID;
-			int endID = _1.EndID;
+			int startID = p1.StartID;
+			int endID = p1.EndID;
 			for (int i = startID; i <= endID; i++)
 			{
 				ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(i);
@@ -71,9 +71,9 @@ public static class MidAutumnActivityUtils
 		return list;
 	}
 
-	public static int GetWebActivityId(MidAutumnActivityVersion _1)
+	public static int GetWebActivityId(MidAutumnActivityVersion p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			MidAutumnActivityVersion.OB19 => 221915, 
 			MidAutumnActivityVersion.OB33 => 233317, 
@@ -81,14 +81,14 @@ public static class MidAutumnActivityUtils
 		};
 	}
 
-	public static bool OpenWebActivity(MidAutumnActivityVersion _1)
+	public static bool OpenWebActivity(MidAutumnActivityVersion p1)
 	{
-		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(GetWebActivityId(_1));
+		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(GetWebActivityId(p1));
 		if (activityInfo == null)
 		{
 			return false;
 		}
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = activityInfo._0024QIe();
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = activityInfo._0024Fke();
 		WindowJumpIntent windowJumpIntent = new WindowJumpIntent();
 		windowJumpIntent.PushParam("activity");
 		if (configDataOperationalActivityInfo.OperationalActivityParms.Count > 0)
@@ -100,42 +100,42 @@ public static class MidAutumnActivityUtils
 		return true;
 	}
 
-	public static void EnterMidAutomn(MidAutumnActivityVersion _1, int _1, UIIntent _1)
+	public static void EnterMidAutomn(MidAutumnActivityVersion p1, int p2, UIIntent p3)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case MidAutumnActivityVersion.OB19:
-			CommonUITask.Instance.EnterMidAutomn(_1);
+			CommonUITask.Instance.EnterMidAutomn(p2);
 			break;
 		case MidAutumnActivityVersion.OB33:
-			MidAutumnActivityEntryUITask_OB33.StartUITask(_1);
+			MidAutumnActivityEntryUITask_OB33.StartUITask(p3);
 			break;
 		}
 	}
 
-	public static bool UpdateRedPoint(MidAutumnActivityVersion _1)
+	public static bool UpdateRedPoint(MidAutumnActivityVersion p1)
 	{
-		bool flag = IsActivityOpen(_1: false);
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_GAMECOPY, (flag && IsUnrealSeaShowRedPoint()) ? 1 : 0);
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_GAMEDICE, (flag && IsGameDiceShowRedPoint()) ? 1 : 0);
-		if (_1 == MidAutumnActivityVersion.OB19)
+		bool flag = IsActivityOpen(p1: false);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_GAMECOPY, (flag && IsUnrealSeaShowRedPoint()) ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_GAMEDICE, (flag && IsGameDiceShowRedPoint()) ? 1 : 0);
+		if (p1 == MidAutumnActivityVersion.OB19)
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_EXCHANGESTORE, (flag && IsExchangeStoreShowRedPoint()) ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_EXCHANGESTORE, (flag && IsExchangeStoreShowRedPoint()) ? 1 : 0);
 		}
 		else
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_EXCHANGESTORE, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_EXCHANGESTORE, 0);
 		}
-		if (_1 == MidAutumnActivityVersion.OB19)
+		if (p1 == MidAutumnActivityVersion.OB19)
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_GIFTPACKS, (flag && IsGiftPacksShowRedPoint()) ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_GIFTPACKS, (flag && IsGiftPacksShowRedPoint()) ? 1 : 0);
 		}
 		else
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_GIFTPACKS, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_GIFTPACKS, 0);
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_WEBACTIVITY, (flag && IsWebActivityShowRedPoint(_1)) ? 1 : 0);
-		return Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN) > 0;
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN_WEBACTIVITY, (flag && IsWebActivityShowRedPoint(p1)) ? 1 : 0);
+		return Singleton<RedPointSystem>.Instance._0024XPb(RedPointSystem.E_UIList.E_MAIN_MIDAUTUMN) > 0;
 	}
 
 	public static bool IsUnrealSeaShowRedPoint()
@@ -159,32 +159,32 @@ public static class MidAutumnActivityUtils
 
 	public static bool IsGiftPacksShowRedPoint()
 	{
-		string text = Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_SP);
-		return Singleton<RedPointSystem>.Instance._0024Ppb(text) > 0;
+		string p = Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_SP);
+		return Singleton<RedPointSystem>.Instance._0024xPb(p) > 0;
 	}
 
-	public static bool IsWebActivityShowRedPoint(MidAutumnActivityVersion _1)
+	public static bool IsWebActivityShowRedPoint(MidAutumnActivityVersion p1)
 	{
-		return OperateActivityUIUtil.HaveRedPoint(OperateActivityUIUtil.GetActivityInfo(GetWebActivityId(_1)));
+		return OperateActivityUIUtil.HaveRedPoint(OperateActivityUIUtil.GetActivityInfo(GetWebActivityId(p1)));
 	}
 
-	public static bool CanActivityGameFunOpen(GameFunctionType _1, bool _1 = false)
+	public static bool CanActivityGameFunOpen(GameFunctionType p1, bool p2 = false)
 	{
-		if (!UIUtility.CheckFunctionOpen(_1, _1))
+		if (!UIUtility.CheckFunctionOpen(p1, p2))
 		{
 			return false;
 		}
-		int num = 0;
-		if (_1 == GameFunctionType.GameFunctionType_WebActivityJump)
+		int p3 = 0;
+		if (p1 == GameFunctionType.GameFunctionType_WebActivityJump)
 		{
-			num = GetWebActivityId(MidAutumnActivityVersion.OB33);
+			p3 = GetWebActivityId(MidAutumnActivityVersion.OB33);
 		}
-		bool flag = UIUtility.CheckFunOtherCond(_1, num);
-		if (!flag & _1)
+		bool flag = UIUtility.CheckFunOtherCond(p1, p3);
+		if (!flag & p2)
 		{
-			if (_1 == GameFunctionType.GameFunctionType_WebActivityJump)
+			if (p1 == GameFunctionType.GameFunctionType_WebActivityJump)
 			{
-				Debug.Log("[MidAutumnActivityUtils] WebActivity not open! " + num);
+				Debug.Log("[MidAutumnActivityUtils] WebActivity not open! " + p3);
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 				return flag;
 			}
@@ -193,20 +193,20 @@ public static class MidAutumnActivityUtils
 		return flag;
 	}
 
-	public static string GetLocBookTitle1(this ConfigDataZhongQiuUIComplement _1)
+	public static string GetLocBookTitle1(this ConfigDataZhongQiuUIComplement p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			return ConfigDataUtils._0024MGb(_1.BookTitle1StrKey);
+			return ConfigDataUtils._0024Shb(p1.BookTitle1StrKey);
 		}
 		return string.Empty;
 	}
 
-	public static string GetLocBookTitle2(this ConfigDataZhongQiuUIComplement _1)
+	public static string GetLocBookTitle2(this ConfigDataZhongQiuUIComplement p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			return ConfigDataUtils._0024MGb(_1.BookTitle2StrKey);
+			return ConfigDataUtils._0024Shb(p1.BookTitle2StrKey);
 		}
 		return string.Empty;
 	}

@@ -27,14 +27,14 @@ public class EnchantmentFiltrateInfo
 		}
 	}
 
-	public void Copy(EnchantmentFiltrateInfo _1)
+	public void Copy(EnchantmentFiltrateInfo p1)
 	{
 		foreach (Type key in m_filtrateTypeDic.Keys)
 		{
 			m_filtrateTypeDic.get_Item(key).Clear();
-			if (_1.ContainsType(key))
+			if (p1.ContainsType(key))
 			{
-				_1.GetValue(key).ForEach((int item) =>
+				p1.GetValue(key).ForEach((int item) =>
 				{
 					m_filtrateTypeDic.get_Item(key).Add(item);
 				});
@@ -42,18 +42,18 @@ public class EnchantmentFiltrateInfo
 		}
 	}
 
-	public bool ContainsType(Type _1)
+	public bool ContainsType(Type p1)
 	{
-		return m_filtrateTypeDic.ContainsKey(_1);
+		return m_filtrateTypeDic.ContainsKey(p1);
 	}
 
-	public bool ContainsValue(Type _1, int _1)
+	public bool ContainsValue(Type p1, int p2)
 	{
-		if (!ContainsType(_1))
+		if (!ContainsType(p1))
 		{
 			return false;
 		}
-		return m_filtrateTypeDic.get_Item(_1).Contains(_1);
+		return m_filtrateTypeDic.get_Item(p1).Contains(p2);
 	}
 
 	public bool HasValue()
@@ -68,37 +68,37 @@ public class EnchantmentFiltrateInfo
 		return false;
 	}
 
-	public List<int> GetValue(Type _1)
+	public List<int> GetValue(Type p1)
 	{
 		List<int> value = null;
-		if (m_filtrateTypeDic.TryGetValue(_1, out value))
+		if (m_filtrateTypeDic.TryGetValue(p1, out value))
 		{
 			return value;
 		}
 		return null;
 	}
 
-	public void AddValue(Type _1, int _1)
+	public void AddValue(Type p1, int p2)
 	{
-		if (ContainsType(_1) && !m_filtrateTypeDic.get_Item(_1).Contains(_1))
+		if (ContainsType(p1) && !m_filtrateTypeDic.get_Item(p1).Contains(p2))
 		{
-			m_filtrateTypeDic.get_Item(_1).Add(_1);
+			m_filtrateTypeDic.get_Item(p1).Add(p2);
 		}
 	}
 
-	public void RemoveValue(Type _1, int _1)
+	public void RemoveValue(Type p1, int p2)
 	{
-		if (ContainsType(_1) && m_filtrateTypeDic.get_Item(_1).Contains(_1))
+		if (ContainsType(p1) && m_filtrateTypeDic.get_Item(p1).Contains(p2))
 		{
-			m_filtrateTypeDic.get_Item(_1).Remove(_1);
+			m_filtrateTypeDic.get_Item(p1).Remove(p2);
 		}
 	}
 
-	public void RemoveValue(Type _1)
+	public void RemoveValue(Type p1)
 	{
-		if (ContainsType(_1))
+		if (ContainsType(p1))
 		{
-			m_filtrateTypeDic.get_Item(_1).Clear();
+			m_filtrateTypeDic.get_Item(p1).Clear();
 		}
 	}
 
@@ -110,7 +110,7 @@ public class EnchantmentFiltrateInfo
 		}
 	}
 
-	public virtual bool Filtrate(ConfigDataEnchantmentScrollInfo _1)
+	public virtual bool Filtrate(ConfigDataEnchantmentScrollInfo p1)
 	{
 		bool flag = true;
 		foreach (KeyValuePair<Type, List<int>> item in m_filtrateTypeDic)
@@ -124,7 +124,7 @@ public class EnchantmentFiltrateInfo
 			{
 				if (IsFiltrateTypeEnumUnlock(item.Key, item2))
 				{
-					flag |= Filtrate(item.Key, item2, _1);
+					flag |= Filtrate(item.Key, item2, p1);
 				}
 			}
 			if (!flag)
@@ -135,75 +135,75 @@ public class EnchantmentFiltrateInfo
 		return true;
 	}
 
-	public virtual bool IsFiltrateTypeSingleChoose(Type _1)
+	public virtual bool IsFiltrateTypeSingleChoose(Type p1)
 	{
-		if (_1 == typeof(OwnStateEnchantmentFiltrateType))
+		if (p1 == typeof(OwnStateEnchantmentFiltrateType))
 		{
 			return true;
 		}
-		if (_1 == typeof(SuitStateEnchantmentFiltrateType))
+		if (p1 == typeof(SuitStateEnchantmentFiltrateType))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public static bool IsFiltrateTypeEnumUnlock(Type _1, int _1)
+	public static bool IsFiltrateTypeEnumUnlock(Type p1, int p2)
 	{
-		if (!Enum.IsDefined(_1, _1))
+		if (!Enum.IsDefined(p1, p2))
 		{
 			return false;
 		}
-		if (_1 == typeof(CareerType) || _1 == typeof(ActorSign))
+		if (p1 == typeof(CareerType) || p1 == typeof(ActorSign))
 		{
 			return true;
 		}
-		if (_1 == typeof(Rarity))
+		if (p1 == typeof(Rarity))
 		{
 			return true;
 		}
-		if (_1 == typeof(CharacterEquipType))
+		if (p1 == typeof(CharacterEquipType))
 		{
 			return true;
 		}
-		if (_1 == typeof(TrinketType))
+		if (p1 == typeof(TrinketType))
 		{
 			return true;
 		}
-		if (_1 == typeof(OwnStateEnchantmentFiltrateType))
+		if (p1 == typeof(OwnStateEnchantmentFiltrateType))
 		{
 			return true;
 		}
-		if (_1 == typeof(SuitStateEnchantmentFiltrateType))
+		if (p1 == typeof(SuitStateEnchantmentFiltrateType))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public static bool IsFiltrateTypeUnlock(Type _1)
+	public static bool IsFiltrateTypeUnlock(Type p1)
 	{
-		if (_1 == typeof(CareerType) || _1 == typeof(ActorSign))
+		if (p1 == typeof(CareerType) || p1 == typeof(ActorSign))
 		{
 			return true;
 		}
-		if (_1 == typeof(Rarity))
+		if (p1 == typeof(Rarity))
 		{
 			return true;
 		}
-		if (_1 == typeof(CharacterEquipType))
+		if (p1 == typeof(CharacterEquipType))
 		{
 			return true;
 		}
-		if (_1 == typeof(TrinketType))
+		if (p1 == typeof(TrinketType))
 		{
 			return true;
 		}
-		if (_1 == typeof(OwnStateEnchantmentFiltrateType))
+		if (p1 == typeof(OwnStateEnchantmentFiltrateType))
 		{
 			return true;
 		}
-		if (_1 == typeof(SuitStateEnchantmentFiltrateType))
+		if (p1 == typeof(SuitStateEnchantmentFiltrateType))
 		{
 			return true;
 		}
@@ -215,57 +215,57 @@ public class EnchantmentFiltrateInfo
 		return m_keyList;
 	}
 
-	protected virtual bool Filtrate(Type _1, int _1, ConfigDataEnchantmentScrollInfo _1)
+	protected virtual bool Filtrate(Type p1, int p2, ConfigDataEnchantmentScrollInfo p3)
 	{
-		if (_1 == typeof(CareerType))
+		if (p1 == typeof(CareerType))
 		{
-			if (_1.Careers == null || _1.Careers.Count == 0)
+			if (p3.Careers == null || p3.Careers.Count == 0)
 			{
 				return true;
 			}
-			foreach (CareerType career in _1.Careers)
+			foreach (CareerType career in p3.Careers)
 			{
-				if (career == (CareerType)_1)
+				if (career == (CareerType)p2)
 				{
 					return true;
 				}
 			}
 			return false;
 		}
-		if (_1 == typeof(Rarity))
+		if (p1 == typeof(Rarity))
 		{
-			return _1.Rarity == (Rarity)_1;
+			return p3.Rarity == (Rarity)p2;
 		}
-		if (_1 == typeof(CharacterEquipType))
+		if (p1 == typeof(CharacterEquipType))
 		{
-			return _1.Equip == (CharacterEquipType)_1;
+			return p3.Equip == (CharacterEquipType)p2;
 		}
-		if (_1 == typeof(TrinketType))
+		if (p1 == typeof(TrinketType))
 		{
-			foreach (TrinketType item in _1.TrinketType)
+			foreach (TrinketType item in p3.TrinketType)
 			{
-				if (item == (TrinketType)_1)
+				if (item == (TrinketType)p2)
 				{
 					return true;
 				}
 			}
 			return false;
 		}
-		if (_1 == typeof(OwnStateEnchantmentFiltrateType))
+		if (p1 == typeof(OwnStateEnchantmentFiltrateType))
 		{
-			if (AtlasUtils.IsAtlasItemOpen(_1.ID))
+			if (AtlasUtils.IsAtlasItemOpen(p3.ID))
 			{
-				return _1 == 1;
+				return p2 == 1;
 			}
-			return _1 == 2;
+			return p2 == 2;
 		}
-		if (_1 == typeof(SuitStateEnchantmentFiltrateType))
+		if (p1 == typeof(SuitStateEnchantmentFiltrateType))
 		{
-			if (ConfigDataLoader.Instance.JewelrySuitInfoGet(_1.ID) != null)
+			if (ConfigDataLoader.Instance.JewelrySuitInfoGet(p3.ID) != null)
 			{
-				return _1 == 1;
+				return p2 == 1;
 			}
-			return _1 == 2;
+			return p2 == 2;
 		}
 		return false;
 	}

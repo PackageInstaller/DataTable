@@ -4,11 +4,11 @@ using ProjectU.LogicBase.Common;
 
 namespace BlackJack.ProjectU.Common;
 
-public class ActorBufStoreValueBySkillCanBeATrigerOverHealPercent(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufBase(_1, _1, _1, _1), IActorBufStoreValue, IActorBufTriggerOnOverHeal
+public class ActorBufStoreValueBySkillCanBeATrigerOverHealPercent(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufBase(p1, p2, p3, p4), IActorBufStoreValue, IActorBufTriggerOnOverHeal
 {
 	protected readonly ActorBufStoreValue m_bufStoreValue = new ActorBufStoreValue();
 
-	private int _0024jj;
+	private int _0024Jj;
 
 	public int StoreCurrent
 	{
@@ -22,94 +22,94 @@ public class ActorBufStoreValueBySkillCanBeATrigerOverHealPercent(int _1, Config
 		}
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		_0024DS();
+		_0024ES();
 	}
 
-	public override void _0024CKC(BattleActorChar _1)
+	public override void _0024aLC(BattleActorChar p1)
 	{
-		_0024dS();
+		_0024eS();
 	}
 
-	private void _0024CS(int _1)
+	private void _0024DS(int p1)
 	{
-		if (_1 > 0 && StoreCurrent <= _0024jj)
+		if (p1 > 0 && StoreCurrent <= _0024Jj)
 		{
-			Fix64 fix = new Fix64(_1) * (new Fix64(_0024eS()) / Formula.Fix64_10000);
+			Fix64 fix = new Fix64(p1) * (new Fix64(_0024fS()) / Formula.Fix64_10000);
 			if (fix < Fix64.One)
 			{
 				fix = Fix64.One;
 			}
 			StoreCurrent += (int)(long)fix;
-			StoreCurrent = ((StoreCurrent > _0024jj) ? _0024jj : StoreCurrent);
-			_0024dS();
+			StoreCurrent = ((StoreCurrent > _0024Jj) ? _0024Jj : StoreCurrent);
+			_0024eS();
 		}
 	}
 
-	public void _0024dS()
+	public void _0024eS()
 	{
-		ActorBufBase actorBufBase = m_owner._0024mgC(_0024FS());
+		ActorBufBase actorBufBase = m_owner._0024ihC(_0024GS());
 		if (actorBufBase != null)
 		{
-			m_owner._0024rab(m_owner, actorBufBase, _0024NmC());
+			m_owner._0024VAb(m_owner, actorBufBase, _0024lnC());
 		}
 	}
 
-	public void _0024DS()
+	public void _0024ES()
 	{
-		switch (_0024ES())
+		switch (_0024FS())
 		{
 		case 0:
-			_0024jj = (int)(long)(new Fix64(_0024fS()) / Formula.Fix64_10000 * new Fix64(m_owner._0024zFC()));
+			_0024Jj = (int)(long)(new Fix64(_0024gS()) / Formula.Fix64_10000 * new Fix64(m_owner._0024UGC()));
 			break;
 		case -1:
-			_0024jj = int.MaxValue;
+			_0024Jj = int.MaxValue;
 			break;
 		default:
-			_0024jj = 0;
+			_0024Jj = 0;
 			break;
 		}
-	}
-
-	public int _0024eS()
-	{
-		return m_confInfo.FuncParams.get_Item(0);
-	}
-
-	public int _0024ES()
-	{
-		return m_confInfo.FuncParams.get_Item(1);
 	}
 
 	public int _0024fS()
 	{
-		return m_confInfo.FuncParams.get_Item(2);
+		return m_confInfo.FuncParams.get_Item(0);
 	}
 
 	public int _0024FS()
 	{
+		return m_confInfo.FuncParams.get_Item(1);
+	}
+
+	public int _0024gS()
+	{
+		return m_confInfo.FuncParams.get_Item(2);
+	}
+
+	public int _0024GS()
+	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	public ActorBufStoreValue _0024NmC()
+	public ActorBufStoreValue _0024lnC()
 	{
 		return m_bufStoreValue;
 	}
 
-	public override void _0024SkC(ActorBufBase _1)
+	public override void _0024qlC(ActorBufBase p1)
 	{
-		base._0024SkC(_1);
-		if (_1 is ActorBufStoreValueBySkillCanBeATrigerOverHealPercent actorBufStoreValueBySkillCanBeATrigerOverHealPercent)
+		base._0024qlC(p1);
+		if (p1 is ActorBufStoreValueBySkillCanBeATrigerOverHealPercent actorBufStoreValueBySkillCanBeATrigerOverHealPercent)
 		{
-			m_bufStoreValue._0024Ys(actorBufStoreValueBySkillCanBeATrigerOverHealPercent.m_bufStoreValue);
+			m_bufStoreValue._0024Zs(actorBufStoreValueBySkillCanBeATrigerOverHealPercent.m_bufStoreValue);
 		}
-		int num = _0024FS();
-		this._0024hU(num);
+		int p2 = _0024GS();
+		this._0024IU(p2);
 	}
 
-	public void _0024smC(int _1)
+	public void _0024PnC(int p1)
 	{
-		_0024CS(_1);
+		_0024DS(p1);
 	}
 }

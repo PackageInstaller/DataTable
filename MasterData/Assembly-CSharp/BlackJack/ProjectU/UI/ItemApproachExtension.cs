@@ -12,26 +12,26 @@ namespace BlackJack.ProjectU.UI;
 
 public static class ItemApproachExtension
 {
-	public static bool IsApproachShow(GetPathData _1, int _1 = 0)
+	public static bool IsApproachShow(GetPathData p1, int p2 = 0)
 	{
-		if (_1.PathType == GetPathType.GetPathType_CommonMaterial)
+		if (p1.PathType == GetPathType.GetPathType_CommonMaterial)
 		{
-			return UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_OmnipotentExchangeStore, _1: false);
+			return UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_OmnipotentExchangeStore, p2: false);
 		}
-		if (_1.PathType == GetPathType.GetPathType_JianghuPractice)
+		if (p1.PathType == GetPathType.GetPathType_JianghuPractice)
 		{
-			return CanOpenJumpFunction(_1, _1: false);
+			return CanOpenJumpFunction(p1, p2: false);
 		}
-		if (_1.PathType == GetPathType.GetPathType_Store && _1.ID == 0)
+		if (p1.PathType == GetPathType.GetPathType_Store && p1.ID == 0)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static bool IsApproachHaveEnter(GetPathData _1)
+	public static bool IsApproachHaveEnter(GetPathData p1)
 	{
-		switch (_1.PathType)
+		switch (p1.PathType)
 		{
 		case GetPathType.GetPathType_Rift:
 		case GetPathType.GetPathType_CreateLife:
@@ -65,45 +65,45 @@ public static class ItemApproachExtension
 		}
 	}
 
-	public static bool IsApproachCanSweep(GetPathData _1, bool _1, bool _1, ItemGetApproachData _1)
+	public static bool IsApproachCanSweep(GetPathData p1, bool p2, bool p3, ItemGetApproachData p4)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
+		if (p1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
 		{
 			return false;
 		}
-		if (!CanOpenJumpFunction(_1, _1))
+		if (!CanOpenJumpFunction(p1, p2))
 		{
 			return false;
 		}
-		int _2 = 0;
-		bool _3 = false;
+		int p5 = 0;
+		bool p6 = false;
 		bool flag = false;
-		switch (_1.PathType)
+		switch (p1.PathType)
 		{
 		case GetPathType.GetPathType_Rift:
-			flag = projectUPlayerContext.GamePlayer._0024OWD(_1.P1, 1, out _2);
+			flag = projectUPlayerContext.GamePlayer._0024QXD(p1.P1, 1, out p5);
 			break;
 		case GetPathType.GetPathType_Mountain:
-			flag = _1.P1 > 0 && UnchartedUIUtility.CanSweepSecretsDailyCopy(SecretsCopyType.SecretsCopyType_CaveRaid, _1.P1, out _3, out _2);
+			flag = p1.P1 > 0 && UnchartedUIUtility.CanSweepSecretsDailyCopy(SecretsCopyType.SecretsCopyType_CaveRaid, p1.P1, out p6, out p5);
 			break;
 		case GetPathType.GetPathType_JiuRuTower:
 		{
-			JiuruTowerType iD = (JiuruTowerType)_1.ID;
-			int jiuRuTowerSweepMaterialIndex = JiuRuTowerUtil.GetJiuRuTowerSweepMaterialIndex(iD, _1.NeedItemId);
+			JiuruTowerType iD = (JiuruTowerType)p1.ID;
+			int jiuRuTowerSweepMaterialIndex = JiuRuTowerUtil.GetJiuRuTowerSweepMaterialIndex(iD, p4.NeedItemId);
 			if (jiuRuTowerSweepMaterialIndex >= 0)
 			{
-				flag = projectUPlayerContext.GamePlayer._0024fAe(iD, jiuRuTowerSweepMaterialIndex, out _2);
+				flag = projectUPlayerContext.GamePlayer._0024hBe(iD, jiuRuTowerSweepMaterialIndex, out p5);
 			}
 			break;
 		}
 		case GetPathType.GetPathType_JianghuPractice:
 		{
-			if (_1.P1 != 1)
+			if (p1.P1 != 1)
 			{
 				return false;
 			}
-			List<JianghuSweepItemInfo> sweepItemInfoList = JianghuPracticeUtil.GetSweepItemInfoList(_1.NeedItemId);
+			List<JianghuSweepItemInfo> sweepItemInfoList = JianghuPracticeUtil.GetSweepItemInfoList(p4.NeedItemId);
 			if (!sweepItemInfoList.IsNullOrEmpty() && sweepItemInfoList.get_Item(0).GetCurStoryLevelItemCount() > 0)
 			{
 				flag = true;
@@ -111,66 +111,66 @@ public static class ItemApproachExtension
 			break;
 		}
 		case GetPathType.GetPathType_SpiritLight:
-			if (_1.P1 != 0)
+			if (p1.P1 != 0)
 			{
-				ConfigDataStoreSweepInfo configDataStoreSweepInfo = ConfigDataLoader.Instance.GetConfigDataStoreSweepInfo(_1.P1);
+				ConfigDataStoreSweepInfo configDataStoreSweepInfo = ConfigDataLoader.Instance.GetConfigDataStoreSweepInfo(p1.P1);
 				if (configDataStoreSweepInfo != null && !configDataStoreSweepInfo.OpenCondition.IsNullOrEmpty())
 				{
-					flag = GameStaticVar.gamePlayer._0024aPD(configDataStoreSweepInfo.OpenCondition, out var _);
+					flag = GameStaticVar.gamePlayer._0024cQD(configDataStoreSweepInfo.OpenCondition, out var _);
 				}
 			}
 			break;
 		}
-		if (!_1 && _2 != 0)
+		if (!p3 && p5 != 0)
 		{
-			flag = ((_2 == 2005 || _2 == 5105) ? true : false);
+			flag = ((p5 == 2005 || p5 == 5105) ? true : false);
 		}
-		if (_1 && !flag)
+		if (p2 && !flag)
 		{
-			CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
+			CommonUtility.ShowErroCodesStringInfoAndSpecial(p5);
 		}
 		return flag;
 	}
 
-	public static void StartApproachSweep(GetPathData _1, ItemGetApproachData _1, Action _1 = null)
+	public static void StartApproachSweep(GetPathData p1, ItemGetApproachData p2, Action p3 = null)
 	{
-		if (!IsApproachCanSweep(_1, _1: true, _1: true, _1))
+		if (!IsApproachCanSweep(p1, p2: true, p3: true, p2))
 		{
 			return;
 		}
-		switch (_1.PathType)
+		switch (p1.PathType)
 		{
 		case GetPathType.GetPathType_Rift:
-			RiftUtils.StartRiftBattleSectionRaidNetTask(_1.P1, 1, _1, _1);
+			RiftUtils.StartRiftBattleSectionRaidNetTask(p1.P1, 1, p3, p2);
 			break;
 		case GetPathType.GetPathType_Mountain:
-			UnchartedUIUtility.SendSweepSecretsDailyCopyNetTask(SecretsCopyType.SecretsCopyType_CaveRaid, _1.P1, _1, _1);
+			UnchartedUIUtility.SendSweepSecretsDailyCopyNetTask(SecretsCopyType.SecretsCopyType_CaveRaid, p1.P1, p2, p3);
 			break;
 		case GetPathType.GetPathType_JiuRuTower:
 		{
-			JiuruTowerType iD = (JiuruTowerType)_1.ID;
-			int jiuRuTowerSweepMaterialIndex = JiuRuTowerUtil.GetJiuRuTowerSweepMaterialIndex(iD, _1.NeedItemId);
+			JiuruTowerType iD = (JiuruTowerType)p1.ID;
+			int jiuRuTowerSweepMaterialIndex = JiuRuTowerUtil.GetJiuRuTowerSweepMaterialIndex(iD, p2.NeedItemId);
 			if (jiuRuTowerSweepMaterialIndex >= 0)
 			{
-				JiuRuTowerUtil.SweepJiuRuTower(iD, jiuRuTowerSweepMaterialIndex, _1, null, null);
+				JiuRuTowerUtil.SweepJiuRuTower(iD, jiuRuTowerSweepMaterialIndex, p2, null, null);
 			}
 			break;
 		}
 		case GetPathType.GetPathType_JianghuPractice:
 		{
-			List<JianghuSweepItemInfo> sweepItemInfoList = JianghuPracticeUtil.GetSweepItemInfoList(_1.NeedItemId);
-			JianghuPracticeUtil.SweepJiangHu(sweepItemInfoList.IsNullOrEmpty() ? null : sweepItemInfoList.get_Item(0), true);
+			List<JianghuSweepItemInfo> sweepItemInfoList = JianghuPracticeUtil.GetSweepItemInfoList(p2.NeedItemId);
+			JianghuPracticeUtil.SweepJiangHu(sweepItemInfoList.IsNullOrEmpty() ? null : sweepItemInfoList.get_Item(0), p2: true);
 			break;
 		}
 		case GetPathType.GetPathType_SpiritLight:
-			UnchartedUIUtility.SpiritLightSweep(_1.ID, _1);
+			UnchartedUIUtility.SpiritLightSweep(p1.ID, p2);
 			break;
 		}
 	}
 
-	public static GameFunctionType ItemApproachType2FunctionType(this GetPathType _1)
+	public static GameFunctionType ItemApproachType2FunctionType(this GetPathType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case GetPathType.GetPathType_Card:
 		case GetPathType.GetPathType_CardByHero:
@@ -230,58 +230,58 @@ public static class ItemApproachExtension
 		}
 	}
 
-	public static bool StartUITaskByItemApproachData(GetPathData _1, UIIntent _1 = null, ItemGetApproachData _1 = null)
+	public static bool StartUITaskByItemApproachData(GetPathData p1, UIIntent p2 = null, ItemGetApproachData p3 = null)
 	{
 		WindowJumpIntent windowJumpIntent = new WindowJumpIntent();
-		StoreId storeId = GetStoreId(_1);
+		StoreId storeId = GetStoreId(p1);
 		if (storeId > StoreId.StoreId_None)
 		{
-			int num = _1?.NeedItemId ?? 0;
-			int num2 = _1?.NeedCount ?? 0;
-			return WindowJump.JumpToStore(storeId, GetGoodId(_1), _1, _1: false, num, num2);
+			int p4 = p3?.NeedItemId ?? 0;
+			int p5 = p3?.NeedCount ?? 0;
+			return WindowJump.JumpToStore(storeId, GetGoodId(p1), p2, p4: false, p4, p5);
 		}
-		windowJumpIntent.PushParam(_1.ID).PushParam(_1.P1).PushParam(_1);
-		windowJumpIntent.m_prevIntent = _1;
-		return WindowJump.JumpTo(_1.PathType.ItemApproachType2FunctionType(), windowJumpIntent);
+		windowJumpIntent.PushParam(p1.ID).PushParam(p1.P1).PushParam(p3);
+		windowJumpIntent.m_prevIntent = p2;
+		return WindowJump.JumpTo(p1.PathType.ItemApproachType2FunctionType(), windowJumpIntent);
 	}
 
-	public static bool IsJumpFunctionUnlock(GetPathData _1, bool _1)
+	public static bool IsJumpFunctionUnlock(GetPathData p1, bool p2)
 	{
-		StoreId storeId = GetStoreId(_1);
+		StoreId storeId = GetStoreId(p1);
 		if (storeId == StoreId.StoreId_UniversalMaterialStore)
 		{
-			return IsCommonStoreOpen(_1);
+			return IsCommonStoreOpen(p1);
 		}
 		if (storeId > StoreId.StoreId_None)
 		{
-			return WindowJump.IsStoreOpen(storeId, _1, GetGoodId(_1));
+			return WindowJump.IsStoreOpen(storeId, p2, GetGoodId(p1));
 		}
-		return WindowJump.isJumpFunctionUnlock(_1.PathType.ItemApproachType2FunctionType(), _1.ID, _1.P1, _1);
+		return WindowJump.isJumpFunctionUnlock(p1.PathType.ItemApproachType2FunctionType(), p1.ID, p1.P1, p2);
 	}
 
-	public static bool CanOpenJumpFunction(GetPathData _1, bool _1)
+	public static bool CanOpenJumpFunction(GetPathData p1, bool p2)
 	{
-		StoreId storeId = GetStoreId(_1);
+		StoreId storeId = GetStoreId(p1);
 		if (storeId > StoreId.StoreId_None)
 		{
-			return WindowJump.IsStoreOpen(storeId, _1, GetGoodId(_1));
+			return WindowJump.IsStoreOpen(storeId, p2, GetGoodId(p1));
 		}
-		return WindowJump.CanOpenJumpFunction(_1.PathType.ItemApproachType2FunctionType(), _1.ID, _1.P1, _1);
+		return WindowJump.CanOpenJumpFunction(p1.PathType.ItemApproachType2FunctionType(), p1.ID, p1.P1, p2);
 	}
 
-	public static bool IsCommonStoreOpen(GetPathData _1)
+	public static bool IsCommonStoreOpen(GetPathData p1)
 	{
-		int num = 9901;
-		int iD = _1.ID;
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(num);
+		int p2 = 9901;
+		int iD = p1.ID;
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Axd(p2);
 		if (exchangeStore == null)
 		{
-			Debug.LogError("ActivityCampUICtrl storeInfo is null !!!" + num);
+			Debug.LogError("ActivityCampUICtrl storeInfo is null !!!" + p2);
 			return false;
 		}
-		foreach (ExchangeStoreItem item in exchangeStore._0024vhb())
+		foreach (ExchangeStoreItem item in exchangeStore._0024bib())
 		{
-			if (item._0024hhb() == iD && item._0024ohb() == StoreItemUnlockType.StoreItemUnlockType_None)
+			if (item._0024nHb() == iD && item._0024uHb() == StoreItemUnlockType.StoreItemUnlockType_None)
 			{
 				return true;
 			}
@@ -289,10 +289,10 @@ public static class ItemApproachExtension
 		return false;
 	}
 
-	public static StoreId GetStoreId(GetPathData _1, int _1 = 0)
+	public static StoreId GetStoreId(GetPathData p1, int p2 = 0)
 	{
 		StoreId result = StoreId.StoreId_None;
-		switch (_1.PathType)
+		switch (p1.PathType)
 		{
 		case GetPathType.GetPathType_PrestigeShop:
 			result = StoreId.StoreId_PrestigeShop;
@@ -318,10 +318,10 @@ public static class ItemApproachExtension
 			break;
 		case GetPathType.GetPathType_Store:
 		{
-			int num = _1.ID;
+			int num = p1.ID;
 			if (num == 0)
 			{
-				num = (int)StoreGiftUtility.GetGiftStoreIdOfContainFilterItem(_1);
+				num = (int)StoreGiftUtility.GetGiftStoreIdOfContainFilterItem(p2);
 			}
 			result = StoreId.StoreId_SpGift;
 			if (Enum.IsDefined(typeof(StoreId), num))
@@ -337,9 +337,9 @@ public static class ItemApproachExtension
 		return result;
 	}
 
-	public static int GetGoodId(GetPathData _1)
+	public static int GetGoodId(GetPathData p1)
 	{
-		switch (_1.PathType)
+		switch (p1.PathType)
 		{
 		case GetPathType.GetPathType_BlackMarket:
 		case GetPathType.GetPathType_Honor:
@@ -350,34 +350,34 @@ public static class ItemApproachExtension
 		case GetPathType.GetPathType_Recharge:
 		case GetPathType.GetPathType_SpGift:
 		case GetPathType.GetPathType_CommonMaterial:
-			return _1.ID;
+			return p1.ID;
 		case GetPathType.GetPathType_Store:
-			return _1.P1;
+			return p1.P1;
 		default:
 			return 0;
 		}
 	}
 
-	public static string GetApproachChallengeNumStr(GetPathData _1)
+	public static string GetApproachChallengeNumStr(GetPathData p1)
 	{
 		return string.Empty;
 	}
 
-	public static string GetApproachName(GetPathData _1)
+	public static string GetApproachName(GetPathData p1)
 	{
-		ConfigDataNameForGetPathType configDataNameForGetPathType = ConfigDataLoader.Instance.GetConfigDataNameForGetPathType(_1.Name);
+		ConfigDataNameForGetPathType configDataNameForGetPathType = ConfigDataLoader.Instance.GetConfigDataNameForGetPathType(p1.Name);
 		string text = ((configDataNameForGetPathType != null) ? configDataNameForGetPathType.Content : string.Empty);
-		if (_1.PathType == GetPathType.GetPathType_ActivityStore)
+		if (p1.PathType == GetPathType.GetPathType_ActivityStore)
 		{
-			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(_1.ID);
+			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(p1.ID);
 			if (activityInfo != null)
 			{
-				return string.Format(text, activityInfo._0024QIe().Title);
+				return string.Format(text, activityInfo._0024Fke().Title);
 			}
 		}
-		else if (_1.PathType == GetPathType.GetPathType_Appoint)
+		else if (p1.PathType == GetPathType.GetPathType_Appoint)
 		{
-			ConfigDataAppointInfo configDataAppointInfo = ConfigDataLoader.Instance.GetConfigDataAppointInfo(_1.ID);
+			ConfigDataAppointInfo configDataAppointInfo = ConfigDataLoader.Instance.GetConfigDataAppointInfo(p1.ID);
 			if (configDataAppointInfo != null)
 			{
 				text = string.Format(text, configDataAppointInfo.GoTOStr);
@@ -386,40 +386,40 @@ public static class ItemApproachExtension
 		return text;
 	}
 
-	public static bool CheckHaveValidItemInActivityStore(int _1, int _1)
+	public static bool CheckHaveValidItemInActivityStore(int p1, int p2)
 	{
-		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(_1);
+		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(p1);
 		if (!OperateActivityUIUtil.IsValidActivity(activityInfo))
 		{
 			return false;
 		}
-		if (activityInfo._0024qIe() == OperationalActivityType.OperationalActivityType_BotGame)
+		if (activityInfo._0024fke() == OperationalActivityType.OperationalActivityType_BotGame)
 		{
-			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
 			if (botGameGSEntryInfo == null)
 			{
 				return false;
 			}
-			if (botGameGSEntryInfo._0024tfb(GameStaticVar.gamePlayer._0024NTd()) < BotGameSeasonStage.BattleStage)
+			if (botGameGSEntryInfo._0024zFb(GameStaticVar.gamePlayer._0024PUd()) < BotGameSeasonStage.BattleStage)
 			{
 				return false;
 			}
 		}
-		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(_1);
+		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(p1);
 		if (!recycleStoreInstanceId.HasValue)
 		{
 			return false;
 		}
-		int num = GameStaticVar.gamePlayer._0024uiD();
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value);
+		int p3 = GameStaticVar.gamePlayer._0024wjD();
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Axd(recycleStoreInstanceId.Value);
 		if (exchangeStore == null || exchangeStore.Conf.StoreID == StoreId.StoreId_BackFlowExchange)
 		{
 			return false;
 		}
-		foreach (ExchangeStoreItem item in exchangeStore._0024vhb())
+		foreach (ExchangeStoreItem item in exchangeStore._0024bib())
 		{
-			int _2 = 0;
-			if (item._0024Hhb().ItemId == _1 && item._0024Thb(num, 1, out _2))
+			int p4 = 0;
+			if (item._0024NHb().ItemId == p2 && item._0024ZHb(p3, 1, out p4))
 			{
 				return true;
 			}
@@ -427,23 +427,23 @@ public static class ItemApproachExtension
 		return false;
 	}
 
-	public static GetPathData ProcessGetPathData(GetPathData _1, int _1)
+	public static GetPathData ProcessGetPathData(GetPathData p1, int p2)
 	{
-		if (_1.PathType == GetPathType.GetPathType_Store && _1.ID == 0)
+		if (p1.PathType == GetPathType.GetPathType_Store && p1.ID == 0)
 		{
-			return new GetPathData(_1)
+			return new GetPathData(p1)
 			{
-				ID = (int)StoreGiftUtility.GetGiftStoreIdOfContainFilterItem(_1),
-				P1 = -_1
+				ID = (int)StoreGiftUtility.GetGiftStoreIdOfContainFilterItem(p2),
+				P1 = -p2
 			};
 		}
-		if (_1.PathType == GetPathType.GetPathType_ActivityStore)
+		if (p1.PathType == GetPathType.GetPathType_ActivityStore)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				if (CheckHaveValidItemInActivityStore(_1.ID, _1))
+				if (CheckHaveValidItemInActivityStore(p1.ID, p2))
 				{
-					return _1;
+					return p1;
 				}
 			}
 			else
@@ -452,17 +452,17 @@ public static class ItemApproachExtension
 				DateTime dateTime = DateTime.MaxValue;
 				foreach (int allRecycleStoreActivityId in ConfigDataExchangeStoreHelper.GetAllRecycleStoreActivityIds())
 				{
-					if (!CheckHaveValidItemInActivityStore(allRecycleStoreActivityId, _1))
+					if (!CheckHaveValidItemInActivityStore(allRecycleStoreActivityId, p2))
 					{
 						continue;
 					}
-					DateTime dateTime2 = OperateActivityUIUtil.GetActivityInfo(allRecycleStoreActivityId)._0024SIe();
+					DateTime dateTime2 = OperateActivityUIUtil.GetActivityInfo(allRecycleStoreActivityId)._0024Hke();
 					if (!(dateTime2 > dateTime))
 					{
 						dateTime = dateTime2;
 						if (getPathData == null)
 						{
-							getPathData = new GetPathData(_1);
+							getPathData = new GetPathData(p1);
 						}
 						getPathData.ID = allRecycleStoreActivityId;
 					}
@@ -474,6 +474,6 @@ public static class ItemApproachExtension
 			}
 			return null;
 		}
-		return _1;
+		return p1;
 	}
 }

@@ -34,15 +34,15 @@ public class MiniFishPointItemCtrl : UIControllerBase
 
 	public event Action<MiniFishPointItemCtrl, bool> OnEnd;
 
-	public void ShowView(ConfigDataFishPointInfo _1, int _1)
+	public void ShowView(ConfigDataFishPointInfo p1, int p2)
 	{
-		m_fishPointConf = _1;
+		m_fishPointConf = p1;
 		m_curTime = 0f;
 		m_isActive = true;
 		m_finishTime = (float)m_fishPointConf.FishTime / 1000f;
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		CanClick = true;
-		m_pos = _1;
+		m_pos = p2;
 		if (m_fishPointConf.FishPointType == FishPointType.FishPointType_Normal)
 		{
 			m_ctrl.SetToUIStateExtra("Normal");
@@ -59,48 +59,48 @@ public class MiniFishPointItemCtrl : UIControllerBase
 		{
 			m_ctrl.SetToUIStateExtra("Special");
 		}
-		m_actor1.SetActiveSafely(_1: false);
-		m_clickEffect.SetActiveSafely(_1: false);
+		m_actor1.SetActiveSafely(p2: false);
+		m_clickEffect.SetActiveSafely(p2: false);
 	}
 
-	public void SetDropAni(Action _1, ConfigDataFishInfo _1 = null)
+	public void SetDropAni(Action p1, ConfigDataFishInfo p2 = null)
 	{
-		PlyAnimation("shuibo_fupiao1", _1: false, null, _1: false, () =>
+		PlyAnimation("shuibo_fupiao1", p2: false, null, p4: false, () =>
 		{
-			string text = "shuibo_fupiao3";
-			if (_1.Rarity == Rarity.Rarity_SSR)
+			string p3 = "shuibo_fupiao3";
+			if (p2.Rarity == Rarity.Rarity_SSR)
 			{
-				text = "shuibo_fupiao4";
+				p3 = "shuibo_fupiao4";
 			}
-			PlyAnimation(text, _1: false, "shuibo_fupiao5", _1: false, _1);
+			PlyAnimation(p3, p2: false, "shuibo_fupiao5", p4: false, p1);
 		});
 	}
 
-	public void PlyAnimation(string _1, bool _1, string _1 = null, bool _1 = true, Action _1 = null)
+	public void PlyAnimation(string p1, bool p2, string p3 = null, bool p4 = true, Action p5 = null)
 	{
-		m_actor1.SetActiveSafely(_1: true);
-		m_actor1.Play(_1, 0f, _1: false, () =>
+		m_actor1.SetActiveSafely(p2: true);
+		m_actor1.Play(p1, 0f, p3: false, () =>
 		{
-			if (!string.IsNullOrEmpty(_1))
+			if (!string.IsNullOrEmpty(p3))
 			{
-				m_actor1.Play(_1, 0f, _1, _1);
+				m_actor1.Play(p3, 0f, p4, p5);
 			}
-			else if (_1 != null)
+			else if (p5 != null)
 			{
-				_1();
+				p5();
 			}
 		});
 	}
 
-	public void SetGetFishState(Action _1 = null)
+	public void SetGetFishState(Action p1 = null)
 	{
-		PlyAnimation("shuibo_fupiao1", _1: false, "shuibo_fupiao2");
-		m_clickEffect.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		PlyAnimation("shuibo_fupiao1", p2: false, "shuibo_fupiao2");
+		m_clickEffect.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			m_clickEffect.SetActiveSafely(_1: false);
-			if (_1 != null)
+			m_clickEffect.SetActiveSafely(p2: false);
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -109,7 +109,7 @@ public class MiniFishPointItemCtrl : UIControllerBase
 	{
 		m_curTime = 0f;
 		m_isActive = false;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	public int Pos()
@@ -124,13 +124,13 @@ public class MiniFishPointItemCtrl : UIControllerBase
 		m_actor1.Init();
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (!m_isActive || m_fishPointConf == null)
 		{
 			return;
 		}
-		m_curTime += _1;
+		m_curTime += p1;
 		if (m_curTime >= m_finishTime)
 		{
 			m_curTime = 0f;

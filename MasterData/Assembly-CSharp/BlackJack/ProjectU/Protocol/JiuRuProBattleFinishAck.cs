@@ -112,15 +112,15 @@ public sealed class JiuRuProBattleFinishAck : IMessage<JiuRuProBattleFinishAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public JiuRuProBattleFinishAck(JiuRuProBattleFinishAck _1)
+	public JiuRuProBattleFinishAck(JiuRuProBattleFinishAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		ActivityId_ = _1.ActivityId_;
-		Level_ = _1.Level_;
-		TurnRound_ = _1.TurnRound_;
-		DiedChar_ = _1.DiedChar_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		ActivityId_ = p1.ActivityId_;
+		Level_ = p1.Level_;
+		TurnRound_ = p1.TurnRound_;
+		DiedChar_ = p1.DiedChar_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class JiuRuProBattleFinishAck : IMessage<JiuRuProBattleFinishAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as JiuRuProBattleFinishAck);
+		return Equals(p1 as JiuRuProBattleFinishAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(JiuRuProBattleFinishAck _1)
+	public bool Equals(JiuRuProBattleFinishAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (TurnRound != _1.TurnRound)
+		if (TurnRound != p1.TurnRound)
 		{
 			return false;
 		}
-		if (DiedChar != _1.DiedChar)
+		if (DiedChar != p1.DiedChar)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class JiuRuProBattleFinishAck : IMessage<JiuRuProBattleFinishAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ActivityId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Level);
 		}
 		if (TurnRound != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TurnRound);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TurnRound);
 		}
 		if (DiedChar != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DiedChar);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DiedChar);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class JiuRuProBattleFinishAck : IMessage<JiuRuProBattleFinishAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(JiuRuProBattleFinishAck _1)
+	public void MergeFrom(JiuRuProBattleFinishAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.ActivityId != 0)
+			if (p1.ActivityId != 0)
 			{
-				ActivityId = _1.ActivityId;
+				ActivityId = p1.ActivityId;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.TurnRound != 0)
+			if (p1.TurnRound != 0)
 			{
-				TurnRound = _1.TurnRound;
+				TurnRound = p1.TurnRound;
 			}
-			if (_1.DiedChar != 0)
+			if (p1.DiedChar != 0)
 			{
-				DiedChar = _1.DiedChar;
+				DiedChar = p1.DiedChar;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 24u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 32u:
-				TurnRound = _1.ReadInt32();
+				TurnRound = p1.ReadInt32();
 				break;
 			case 40u:
-				DiedChar = _1.ReadInt32();
+				DiedChar = p1.ReadInt32();
 				break;
 			}
 		}

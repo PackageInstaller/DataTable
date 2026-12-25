@@ -10,105 +10,105 @@ public sealed class BattleResourceCollectContext
 {
 	public int ActorId;
 
-	public BattleResourceCollectContext(int _1)
+	public BattleResourceCollectContext(int p1)
 	{
-		ActorId = _1;
+		ActorId = p1;
 	}
 
-	public void AddDramaBehavior(BattleResourcePlan _1, ConfigDataDramaBehavior _1, string _1)
+	public void AddDramaBehavior(BattleResourcePlan p1, ConfigDataDramaBehavior p2, string p3)
 	{
-		if (_1 != null && _1 != null)
+		if (p1 != null && p2 != null)
 		{
-			_1.Add<GameObject>(_1.Path, BattleResourcePriority.Blocking, _1 + ".Path");
-			for (int i = 0; i < _1.CastEffect.Count; i++)
+			p1.Add<GameObject>(p2.Path, BattleResourcePriority.Blocking, p3 + ".Path");
+			for (int i = 0; i < p2.CastEffect.Count; i++)
 			{
-				AddCharacterEffect(_1, _1.CastEffect.get_Item(i), BattleResourcePriority.Optional, _1 + ".CastEffect");
+				AddCharacterEffect(p1, p2.CastEffect.get_Item(i), BattleResourcePriority.Optional, p3 + ".CastEffect");
 			}
-			for (int j = 0; j < _1.OnHitEffect.Count; j++)
+			for (int j = 0; j < p2.OnHitEffect.Count; j++)
 			{
-				AddCharacterEffect(_1, _1.OnHitEffect.get_Item(j), BattleResourcePriority.Optional, _1 + ".OnHitEffect");
+				AddCharacterEffect(p1, p2.OnHitEffect.get_Item(j), BattleResourcePriority.Optional, p3 + ".OnHitEffect");
 			}
-			for (int k = 0; k < _1.FlyObjetId.Count; k++)
+			for (int k = 0; k < p2.FlyObjetId.Count; k++)
 			{
-				AddProjectile(_1, _1.FlyObjetId.get_Item(k), BattleResourcePriority.Blocking, _1 + ".FlyObject");
+				AddProjectile(p1, p2.FlyObjetId.get_Item(k), BattleResourcePriority.Blocking, p3 + ".FlyObject");
 			}
 		}
 	}
 
-	public void AddCharacterEffectPath(BattleResourcePlan _1, string _1, BattleResourcePriority _1, string _1)
+	public void AddCharacterEffectPath(BattleResourcePlan p1, string p2, BattleResourcePriority p3, string p4)
 	{
-		if (_1 != null && !string.IsNullOrEmpty(_1))
+		if (p1 != null && !string.IsNullOrEmpty(p2))
 		{
-			string battleEffectSkinPath = CommonUtility.GetBattleEffectSkinPath((BattleSceneActorManager.Instance == null) ? null : BattleSceneActorManager.Instance.GetSceneActor(ActorId), _1);
-			_1.Add<GameObject>(battleEffectSkinPath, _1, _1);
+			string battleEffectSkinPath = CommonUtility.GetBattleEffectSkinPath((BattleSceneActorManager.Instance == null) ? null : BattleSceneActorManager.Instance.GetSceneActor(ActorId), p2);
+			p1.Add<GameObject>(battleEffectSkinPath, p3, p4);
 		}
 	}
 
-	public void AddCharacterEffect(BattleResourcePlan _1, int _1, BattleResourcePriority _1, string _1)
+	public void AddCharacterEffect(BattleResourcePlan p1, int p2, BattleResourcePriority p3, string p4)
 	{
-		if (_1 != null && _1 > 0)
+		if (p1 != null && p2 > 0)
 		{
-			ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(_1);
+			ConfigDataCharacterEffectInfo configDataCharacterEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterEffectInfo(p2);
 			if (configDataCharacterEffectInfo != null)
 			{
-				AddCharacterEffectPath(_1, configDataCharacterEffectInfo.ResPath, _1, _1 + ":" + _1);
+				AddCharacterEffectPath(p1, configDataCharacterEffectInfo.ResPath, p3, p4 + ":" + p2);
 			}
 		}
 	}
 
-	public void AddAttachBuf(BattleResourcePlan _1, ActionProcessAttachBuf _1, string _1)
+	public void AddAttachBuf(BattleResourcePlan p1, ActionProcessAttachBuf p2, string p3)
 	{
-		if (_1 == null || _1 == null || _1.m_bufId <= 0)
+		if (p1 == null || p2 == null || p2.m_bufId <= 0)
 		{
 			return;
 		}
-		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1.m_bufId);
+		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p2.m_bufId);
 		if (configDataActorBufInfo != null)
 		{
-			AddCharacterEffect(_1, configDataActorBufInfo.AddEffect, BattleResourcePriority.Blocking, _1 + ".AddEffect");
+			AddCharacterEffect(p1, configDataActorBufInfo.AddEffect, BattleResourcePriority.Blocking, p3 + ".AddEffect");
 			if (configDataActorBufInfo.LoopEffect > 0)
 			{
-				AddCharacterEffect(_1, configDataActorBufInfo.LoopEffect, BattleResourcePriority.Blocking, _1 + ".LoopEffect");
+				AddCharacterEffect(p1, configDataActorBufInfo.LoopEffect, BattleResourcePriority.Blocking, p3 + ".LoopEffect");
 			}
-			else if (configDataActorBufInfo.LevelLoopEffectList.Count > 0 && _1.m_bufLevel > 0)
+			else if (configDataActorBufInfo.LevelLoopEffectList.Count > 0 && p2.m_bufLevel > 0)
 			{
-				int num = _1.m_bufLevel - 1;
-				int valueSafelyByLast = configDataActorBufInfo.LevelLoopEffectList.GetValueSafelyByLast(num, 0);
-				AddCharacterEffect(_1, valueSafelyByLast, BattleResourcePriority.Blocking, _1 + ".LevelLoopEffect");
+				int p4 = p2.m_bufLevel - 1;
+				int valueSafelyByLast = configDataActorBufInfo.LevelLoopEffectList.GetValueSafelyByLast(p4, 0);
+				AddCharacterEffect(p1, valueSafelyByLast, BattleResourcePriority.Blocking, p3 + ".LevelLoopEffect");
 			}
 		}
 	}
 
-	public void AddTimeline(BattleResourcePlan _1, int _1, string _1)
+	public void AddTimeline(BattleResourcePlan p1, int p2, string p3)
 	{
-		if (_1 != null && _1 > 0)
+		if (p1 != null && p2 > 0)
 		{
-			ConfigDataTimeLineInfo configDataTimeLineInfo = ConfigDataLoader.Instance.GetConfigDataTimeLineInfo(_1);
+			ConfigDataTimeLineInfo configDataTimeLineInfo = ConfigDataLoader.Instance.GetConfigDataTimeLineInfo(p2);
 			if (configDataTimeLineInfo != null)
 			{
-				_1.Add<GameObject>(configDataTimeLineInfo.ResPath, BattleResourcePriority.Blocking, _1 + ":" + _1);
+				p1.Add<GameObject>(configDataTimeLineInfo.ResPath, BattleResourcePriority.Blocking, p3 + ":" + p2);
 			}
 		}
 	}
 
-	public void AddProjectile(BattleResourcePlan _1, int _1, BattleResourcePriority _1, string _1)
+	public void AddProjectile(BattleResourcePlan p1, int p2, BattleResourcePriority p3, string p4)
 	{
-		AddProjectileInternal(_1, _1, _1, _1, _1: true);
+		AddProjectileInternal(p1, p2, p3, p4, p5: true);
 	}
 
-	private void AddProjectileInternal(BattleResourcePlan _1, int _1, BattleResourcePriority _1, string _1, bool _1)
+	private void AddProjectileInternal(BattleResourcePlan p1, int p2, BattleResourcePriority p3, string p4, bool p5)
 	{
-		if (_1 == null || _1 <= 0)
+		if (p1 == null || p2 <= 0)
 		{
 			return;
 		}
-		ConfigDataFlyObjetInfo configDataFlyObjetInfo = ConfigDataLoader.Instance.GetConfigDataFlyObjetInfo(_1);
+		ConfigDataFlyObjetInfo configDataFlyObjetInfo = ConfigDataLoader.Instance.GetConfigDataFlyObjetInfo(p2);
 		if (configDataFlyObjetInfo != null)
 		{
-			AddCharacterEffect(_1, configDataFlyObjetInfo.FlyObjetEffect, _1, _1 + ":" + _1);
-			if (_1 && configDataFlyObjetInfo.ReplaceFlyId > 0 && configDataFlyObjetInfo.ReplaceFlyId != _1)
+			AddCharacterEffect(p1, configDataFlyObjetInfo.FlyObjetEffect, p3, p4 + ":" + p2);
+			if (p5 && configDataFlyObjetInfo.ReplaceFlyId > 0 && configDataFlyObjetInfo.ReplaceFlyId != p2)
 			{
-				AddProjectileInternal(_1, configDataFlyObjetInfo.ReplaceFlyId, _1, _1 + ".Replacement", _1: false);
+				AddProjectileInternal(p1, configDataFlyObjetInfo.ReplaceFlyId, p3, p4 + ".Replacement", p5: false);
 			}
 		}
 	}

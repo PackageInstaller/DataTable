@@ -135,7 +135,7 @@ public sealed class ConfigDataCharacterStargazingLevelInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Descript2 => ConfigDataUtils._0024MGb(Descript2StrKey);
+	public string Descript2 => ConfigDataUtils._0024Shb(Descript2StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterStargazingLevelInfo()
@@ -143,18 +143,18 @@ public sealed class ConfigDataCharacterStargazingLevelInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterStargazingLevelInfo(ConfigDataCharacterStargazingLevelInfo _1)
+	public ConfigDataCharacterStargazingLevelInfo(ConfigDataCharacterStargazingLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		StepId_ = _1.StepId_;
-		Level_ = _1.Level_;
-		Footprint_ = _1.Footprint_;
-		Materials_ = _1.Materials_.Clone();
-		Properties_ = _1.Properties_.Clone();
-		Buffs_ = _1.Buffs_.Clone();
-		Descript2StrKey_ = _1.Descript2StrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		StepId_ = p1.StepId_;
+		Level_ = p1.Level_;
+		Footprint_ = p1.Footprint_;
+		Materials_ = p1.Materials_.Clone();
+		Properties_ = p1.Properties_.Clone();
+		Buffs_ = p1.Buffs_.Clone();
+		Descript2StrKey_ = p1.Descript2StrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,55 +164,55 @@ public sealed class ConfigDataCharacterStargazingLevelInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterStargazingLevelInfo);
+		return Equals(p1 as ConfigDataCharacterStargazingLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterStargazingLevelInfo _1)
+	public bool Equals(ConfigDataCharacterStargazingLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (StepId != _1.StepId)
+		if (StepId != p1.StepId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Footprint != _1.Footprint)
+		if (Footprint != p1.Footprint)
 		{
 			return false;
 		}
-		if (!Materials_.Equals(_1.Materials_))
+		if (!Materials_.Equals(p1.Materials_))
 		{
 			return false;
 		}
-		if (!Properties_.Equals(_1.Properties_))
+		if (!Properties_.Equals(p1.Properties_))
 		{
 			return false;
 		}
-		if (!Buffs_.Equals(_1.Buffs_))
+		if (!Buffs_.Equals(p1.Buffs_))
 		{
 			return false;
 		}
-		if (Descript2StrKey != _1.Descript2StrKey)
+		if (Descript2StrKey != p1.Descript2StrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -256,39 +256,39 @@ public sealed class ConfigDataCharacterStargazingLevelInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (StepId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(StepId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(StepId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (Footprint != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Footprint);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Footprint);
 		}
-		Materials_.WriteTo(_1, _repeated_Materials_codec);
-		Properties_.WriteTo(_1, _repeated_Properties_codec);
-		Buffs_.WriteTo(_1, _repeated_Buffs_codec);
+		Materials_.WriteTo(p1, _repeated_Materials_codec);
+		Properties_.WriteTo(p1, _repeated_Properties_codec);
+		Buffs_.WriteTo(p1, _repeated_Buffs_codec);
 		if (Descript2StrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(Descript2StrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(Descript2StrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -327,32 +327,32 @@ public sealed class ConfigDataCharacterStargazingLevelInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterStargazingLevelInfo _1)
+	public void MergeFrom(ConfigDataCharacterStargazingLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.StepId != 0)
+		if (p1.StepId != 0)
 		{
-			StepId = _1.StepId;
+			StepId = p1.StepId;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.Footprint != 0)
+		if (p1.Footprint != 0)
 		{
-			Footprint = _1.Footprint;
+			Footprint = p1.Footprint;
 		}
 		if (Materials_ == CommonFields.DefaultItemInfos)
 		{
 			Materials_ = CommonFields.TempItemInfos;
-			Materials_.Add(_1.Materials_);
+			Materials_.Add(p1.Materials_);
 			if (Materials_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -364,12 +364,12 @@ public sealed class ConfigDataCharacterStargazingLevelInfo : IMessage<ConfigData
 		}
 		else
 		{
-			Materials_.Add(_1.Materials_);
+			Materials_.Add(p1.Materials_);
 		}
 		if (Properties_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			Properties_ = CommonFields.TempCommonPropertyInfos;
-			Properties_.Add(_1.Properties_);
+			Properties_.Add(p1.Properties_);
 			if (Properties_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -381,12 +381,12 @@ public sealed class ConfigDataCharacterStargazingLevelInfo : IMessage<ConfigData
 		}
 		else
 		{
-			Properties_.Add(_1.Properties_);
+			Properties_.Add(p1.Properties_);
 		}
 		if (Buffs_ == CommonFields.DefaultInts)
 		{
 			Buffs_ = CommonFields.TempInts;
-			Buffs_.Add(_1.Buffs_);
+			Buffs_.Add(p1.Buffs_);
 			if (Buffs_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -398,43 +398,43 @@ public sealed class ConfigDataCharacterStargazingLevelInfo : IMessage<ConfigData
 		}
 		else
 		{
-			Buffs_.Add(_1.Buffs_);
+			Buffs_.Add(p1.Buffs_);
 		}
-		if (_1.Descript2StrKey.Length != 0)
+		if (p1.Descript2StrKey.Length != 0)
 		{
-			Descript2StrKey = _1.Descript2StrKey;
+			Descript2StrKey = p1.Descript2StrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				StepId = _1.ReadInt32();
+				StepId = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
-				Footprint = _1.ReadInt32();
+				Footprint = p1.ReadInt32();
 				break;
 			case 50u:
 				if (Materials_ == CommonFields.DefaultItemInfos)
 				{
 					Materials_ = CommonFields.TempItemInfos;
-					Materials_.AddEntriesFrom(_1, _repeated_Materials_codec);
+					Materials_.AddEntriesFrom(p1, _repeated_Materials_codec);
 					if (Materials_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -446,14 +446,14 @@ public sealed class ConfigDataCharacterStargazingLevelInfo : IMessage<ConfigData
 				}
 				else
 				{
-					Materials_.AddEntriesFrom(_1, _repeated_Materials_codec);
+					Materials_.AddEntriesFrom(p1, _repeated_Materials_codec);
 				}
 				break;
 			case 58u:
 				if (Properties_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					Properties_ = CommonFields.TempCommonPropertyInfos;
-					Properties_.AddEntriesFrom(_1, _repeated_Properties_codec);
+					Properties_.AddEntriesFrom(p1, _repeated_Properties_codec);
 					if (Properties_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -465,7 +465,7 @@ public sealed class ConfigDataCharacterStargazingLevelInfo : IMessage<ConfigData
 				}
 				else
 				{
-					Properties_.AddEntriesFrom(_1, _repeated_Properties_codec);
+					Properties_.AddEntriesFrom(p1, _repeated_Properties_codec);
 				}
 				break;
 			case 64u:
@@ -473,7 +473,7 @@ public sealed class ConfigDataCharacterStargazingLevelInfo : IMessage<ConfigData
 				if (Buffs_ == CommonFields.DefaultInts)
 				{
 					Buffs_ = CommonFields.TempInts;
-					Buffs_.AddEntriesFrom(_1, _repeated_Buffs_codec);
+					Buffs_.AddEntriesFrom(p1, _repeated_Buffs_codec);
 					if (Buffs_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -485,11 +485,11 @@ public sealed class ConfigDataCharacterStargazingLevelInfo : IMessage<ConfigData
 				}
 				else
 				{
-					Buffs_.AddEntriesFrom(_1, _repeated_Buffs_codec);
+					Buffs_.AddEntriesFrom(p1, _repeated_Buffs_codec);
 				}
 				break;
 			case 74u:
-				Descript2StrKey = string.Intern(_1.ReadString());
+				Descript2StrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

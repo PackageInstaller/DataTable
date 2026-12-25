@@ -88,14 +88,14 @@ public sealed class ConfigDataDunHuangMuralInfo : IMessage<ConfigDataDunHuangMur
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDunHuangMuralInfo(ConfigDataDunHuangMuralInfo _1)
+	public ConfigDataDunHuangMuralInfo(ConfigDataDunHuangMuralInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PaintList_ = _1.PaintList_.Clone();
-		ShareMail_ = _1.ShareMail_;
-		ActivityId_ = _1.ActivityId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PaintList_ = p1.PaintList_.Clone();
+		ShareMail_ = p1.ShareMail_;
+		ActivityId_ = p1.ActivityId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataDunHuangMuralInfo : IMessage<ConfigDataDunHuangMur
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDunHuangMuralInfo);
+		return Equals(p1 as ConfigDataDunHuangMuralInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDunHuangMuralInfo _1)
+	public bool Equals(ConfigDataDunHuangMuralInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!PaintList_.Equals(_1.PaintList_))
+		if (!PaintList_.Equals(p1.PaintList_))
 		{
 			return false;
 		}
-		if (ShareMail != _1.ShareMail)
+		if (ShareMail != p1.ShareMail)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataDunHuangMuralInfo : IMessage<ConfigDataDunHuangMur
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		PaintList_.WriteTo(_1, _repeated_PaintList_codec);
+		PaintList_.WriteTo(p1, _repeated_PaintList_codec);
 		if (ShareMail != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ShareMail);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ShareMail);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ActivityId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,20 +220,20 @@ public sealed class ConfigDataDunHuangMuralInfo : IMessage<ConfigDataDunHuangMur
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDunHuangMuralInfo _1)
+	public void MergeFrom(ConfigDataDunHuangMuralInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (PaintList_ == CommonFields.DefaultInts)
 		{
 			PaintList_ = CommonFields.TempInts;
-			PaintList_.Add(_1.PaintList_);
+			PaintList_.Add(p1.PaintList_);
 			if (PaintList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -245,39 +245,39 @@ public sealed class ConfigDataDunHuangMuralInfo : IMessage<ConfigDataDunHuangMur
 		}
 		else
 		{
-			PaintList_.Add(_1.PaintList_);
+			PaintList_.Add(p1.PaintList_);
 		}
-		if (_1.ShareMail != 0)
+		if (p1.ShareMail != 0)
 		{
-			ShareMail = _1.ShareMail;
+			ShareMail = p1.ShareMail;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (PaintList_ == CommonFields.DefaultInts)
 				{
 					PaintList_ = CommonFields.TempInts;
-					PaintList_.AddEntriesFrom(_1, _repeated_PaintList_codec);
+					PaintList_.AddEntriesFrom(p1, _repeated_PaintList_codec);
 					if (PaintList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -289,14 +289,14 @@ public sealed class ConfigDataDunHuangMuralInfo : IMessage<ConfigDataDunHuangMur
 				}
 				else
 				{
-					PaintList_.AddEntriesFrom(_1, _repeated_PaintList_codec);
+					PaintList_.AddEntriesFrom(p1, _repeated_PaintList_codec);
 				}
 				break;
 			case 32u:
-				ShareMail = _1.ReadInt32();
+				ShareMail = p1.ReadInt32();
 				break;
 			case 40u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			}
 		}

@@ -58,25 +58,25 @@ public sealed class FestivalLevelItemController : UIControllerBase
 		}
 	}
 
-	public void Show(ConfigDataUnrealSeaInfo _1, bool _1 = false, int _1 = 0, int _1 = 0, bool _1 = false)
+	public void Show(ConfigDataUnrealSeaInfo p1, bool p2 = false, int p3 = 0, int p4 = 0, bool p5 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			m_uiShowState.SetToUIStateExtra("Locked", true);
+			m_uiShowState.SetToUIStateExtra("Locked", p2: true);
 		}
-		else if (_1)
+		else if (p5)
 		{
-			m_uiShowState.SetToUIStateExtra("Normal", true);
+			m_uiShowState.SetToUIStateExtra("Normal", p2: true);
 		}
 		else
 		{
-			m_uiShowState.SetToUIStateExtra("Alpha", true);
+			m_uiShowState.SetToUIStateExtra("Alpha", p2: true);
 		}
-		m_Cfg = _1;
-		m_goRwd.SetActiveSafely(_1: false);
-		m_redMark.SetActiveSafely(!_1 && !_1);
+		m_Cfg = p1;
+		m_goRwd.SetActiveSafely(p2: false);
+		m_redMark.SetActiveSafely(!p2 && !p5);
 		m_dropItem = null;
-		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.BattleSectionId);
+		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(p1.BattleSectionId);
 		if (configDataUnrealSeaBattleSectionInfo == null)
 		{
 			return;
@@ -86,7 +86,7 @@ public sealed class FestivalLevelItemController : UIControllerBase
 		{
 			return;
 		}
-		if (_1)
+		if (p5)
 		{
 			m_energyCost = configDataUnrealSeaLevelInfo.EnergySuccess;
 			m_txtCostEnergy.text = m_energyCost.ToString();
@@ -94,16 +94,16 @@ public sealed class FestivalLevelItemController : UIControllerBase
 		}
 		m_energyCost = configDataUnrealSeaLevelInfo.FirstEnergySuccess;
 		m_txtCostEnergy.text = m_energyCost.ToString();
-		CommonLogicUtil.ConvertDropIdToBagItemBase(configDataUnrealSeaLevelInfo.FirstRewardDropId, out var _2);
-		if (_2.Count == 0)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(configDataUnrealSeaLevelInfo.FirstRewardDropId, out var p6);
+		if (p6.Count == 0)
 		{
-			m_goRwd.SetActiveSafely(_1: false);
+			m_goRwd.SetActiveSafely(p2: false);
 			return;
 		}
-		m_dropItem = _2.get_Item(0);
-		m_goRwd.SetActiveSafely(!_1);
-		m_txtgRwdCount.text = _2.get_Item(0).m_count.ToString();
-		m_imgRwd.SetSpriteSafely(AssetUtility.GetSprite(_2.get_Item(0).ItemConfig.ItemIcon));
+		m_dropItem = p6.get_Item(0);
+		m_goRwd.SetActiveSafely(!p2);
+		m_txtgRwdCount.text = p6.get_Item(0).m_count.ToString();
+		m_imgRwd.SetSpriteSafely(AssetUtility.GetSprite(p6.get_Item(0).ItemConfig.ItemIcon));
 	}
 
 	private void OnClick()

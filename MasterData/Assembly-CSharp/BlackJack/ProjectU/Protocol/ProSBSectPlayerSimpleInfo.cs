@@ -61,12 +61,12 @@ public sealed class ProSBSectPlayerSimpleInfo : IMessage<ProSBSectPlayerSimpleIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectPlayerSimpleInfo(ProSBSectPlayerSimpleInfo _1)
+	public ProSBSectPlayerSimpleInfo(ProSBSectPlayerSimpleInfo p1)
 		: this()
 	{
-		SimpeInfo_ = ((_1.SimpeInfo_ != null) ? _1.SimpeInfo_.Clone() : null);
-		PlaqueStyleId_ = _1.PlaqueStyleId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SimpeInfo_ = ((p1.SimpeInfo_ != null) ? p1.SimpeInfo_.Clone() : null);
+		PlaqueStyleId_ = p1.PlaqueStyleId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProSBSectPlayerSimpleInfo : IMessage<ProSBSectPlayerSimpleIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectPlayerSimpleInfo);
+		return Equals(p1 as ProSBSectPlayerSimpleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectPlayerSimpleInfo _1)
+	public bool Equals(ProSBSectPlayerSimpleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(SimpeInfo, _1.SimpeInfo))
+		if (!object.Equals(SimpeInfo, p1.SimpeInfo))
 		{
 			return false;
 		}
-		if (PlaqueStyleId != _1.PlaqueStyleId)
+		if (PlaqueStyleId != p1.PlaqueStyleId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProSBSectPlayerSimpleInfo : IMessage<ProSBSectPlayerSimpleIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SimpeInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(SimpeInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(SimpeInfo);
 		}
 		if (PlaqueStyleId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(PlaqueStyleId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(PlaqueStyleId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,47 +167,47 @@ public sealed class ProSBSectPlayerSimpleInfo : IMessage<ProSBSectPlayerSimpleIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectPlayerSimpleInfo _1)
+	public void MergeFrom(ProSBSectPlayerSimpleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.SimpeInfo_ != null)
+		if (p1.SimpeInfo_ != null)
 		{
 			if (SimpeInfo_ == null)
 			{
 				SimpeInfo_ = new ProPlayerSimplestInfo();
 			}
-			SimpeInfo.MergeFrom(_1.SimpeInfo);
+			SimpeInfo.MergeFrom(p1.SimpeInfo);
 		}
-		if (_1.PlaqueStyleId != 0)
+		if (p1.PlaqueStyleId != 0)
 		{
-			PlaqueStyleId = _1.PlaqueStyleId;
+			PlaqueStyleId = p1.PlaqueStyleId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (SimpeInfo_ == null)
 				{
 					SimpeInfo_ = new ProPlayerSimplestInfo();
 				}
-				_1.ReadMessage(SimpeInfo_);
+				p1.ReadMessage(SimpeInfo_);
 				break;
 			case 16u:
-				PlaqueStyleId = _1.ReadInt32();
+				PlaqueStyleId = p1.ReadInt32();
 				break;
 			}
 		}

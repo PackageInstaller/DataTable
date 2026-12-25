@@ -41,24 +41,24 @@ public class EntrustSelectItemUIController : UIControllerBase
 		m_btn.onClick.AddListener(OnBtnClicked);
 	}
 
-	public void UpdateView(EntrustInfo _1)
+	public void UpdateView(EntrustInfo p1)
 	{
-		m_info = _1;
-		ConfigDataCliqueManual configDataCliqueManual = ConfigDataLoader.Instance.GetConfigDataCliqueManual(_1.cliqueId);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.actorId);
-		m_groupNameText.text = ((configDataCliqueManual != null) ? ConfigDataUtils._0024MGb(configDataCliqueManual.NameStrKey) : string.Empty);
+		m_info = p1;
+		ConfigDataCliqueManual configDataCliqueManual = ConfigDataLoader.Instance.GetConfigDataCliqueManual(p1.cliqueId);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.actorId);
+		m_groupNameText.text = ((configDataCliqueManual != null) ? ConfigDataUtils._0024Shb(configDataCliqueManual.NameStrKey) : string.Empty);
 		if (configDataCharacterInfo != null)
 		{
 			m_headImage.enabled = true;
 			m_headImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterShowInfo().Head);
-			m_nameText.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+			m_nameText.text = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
 		}
 		else
 		{
 			m_headImage.enabled = false;
 			m_nameText.text = string.Empty;
 		}
-		m_placeText.text = _1.groupItemInfo.groupInfo.name;
+		m_placeText.text = p1.groupItemInfo.groupInfo.name;
 	}
 
 	private void OnBtnClicked()

@@ -133,19 +133,19 @@ public sealed class TearlessGateDataSectionNtf : IMessage<TearlessGateDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public TearlessGateDataSectionNtf(TearlessGateDataSectionNtf _1)
+	public TearlessGateDataSectionNtf(TearlessGateDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		GameInfo_ = ((_1.GameInfo_ != null) ? _1.GameInfo_.Clone() : null);
-		WeeklyCompleteTimes_ = _1.WeeklyCompleteTimes_;
-		WeeklyRewardIdxSet_ = _1.WeeklyRewardIdxSet_.Clone();
-		FacultyLevelDict_ = _1.FacultyLevelDict_.Clone();
-		HandbookCollectedItems_ = _1.HandbookCollectedItems_.Clone();
-		HandbookReceivedItems_ = _1.HandbookReceivedItems_.Clone();
-		HandbookReceivedSerieses_ = _1.HandbookReceivedSerieses_.Clone();
-		HandbookReceivedChapters_ = _1.HandbookReceivedChapters_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		GameInfo_ = ((p1.GameInfo_ != null) ? p1.GameInfo_.Clone() : null);
+		WeeklyCompleteTimes_ = p1.WeeklyCompleteTimes_;
+		WeeklyRewardIdxSet_ = p1.WeeklyRewardIdxSet_.Clone();
+		FacultyLevelDict_ = p1.FacultyLevelDict_.Clone();
+		HandbookCollectedItems_ = p1.HandbookCollectedItems_.Clone();
+		HandbookReceivedItems_ = p1.HandbookReceivedItems_.Clone();
+		HandbookReceivedSerieses_ = p1.HandbookReceivedSerieses_.Clone();
+		HandbookReceivedChapters_ = p1.HandbookReceivedChapters_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,59 +155,59 @@ public sealed class TearlessGateDataSectionNtf : IMessage<TearlessGateDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TearlessGateDataSectionNtf);
+		return Equals(p1 as TearlessGateDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TearlessGateDataSectionNtf _1)
+	public bool Equals(TearlessGateDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!object.Equals(GameInfo, _1.GameInfo))
+		if (!object.Equals(GameInfo, p1.GameInfo))
 		{
 			return false;
 		}
-		if (WeeklyCompleteTimes != _1.WeeklyCompleteTimes)
+		if (WeeklyCompleteTimes != p1.WeeklyCompleteTimes)
 		{
 			return false;
 		}
-		if (!WeeklyRewardIdxSet_.Equals(_1.WeeklyRewardIdxSet_))
+		if (!WeeklyRewardIdxSet_.Equals(p1.WeeklyRewardIdxSet_))
 		{
 			return false;
 		}
-		if (!FacultyLevelDict.Equals(_1.FacultyLevelDict))
+		if (!FacultyLevelDict.Equals(p1.FacultyLevelDict))
 		{
 			return false;
 		}
-		if (!HandbookCollectedItems_.Equals(_1.HandbookCollectedItems_))
+		if (!HandbookCollectedItems_.Equals(p1.HandbookCollectedItems_))
 		{
 			return false;
 		}
-		if (!HandbookReceivedItems_.Equals(_1.HandbookReceivedItems_))
+		if (!HandbookReceivedItems_.Equals(p1.HandbookReceivedItems_))
 		{
 			return false;
 		}
-		if (!HandbookReceivedSerieses_.Equals(_1.HandbookReceivedSerieses_))
+		if (!HandbookReceivedSerieses_.Equals(p1.HandbookReceivedSerieses_))
 		{
 			return false;
 		}
-		if (!HandbookReceivedChapters.Equals(_1.HandbookReceivedChapters))
+		if (!HandbookReceivedChapters.Equals(p1.HandbookReceivedChapters))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -246,32 +246,32 @@ public sealed class TearlessGateDataSectionNtf : IMessage<TearlessGateDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (GameInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(GameInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(GameInfo);
 		}
 		if (WeeklyCompleteTimes != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(WeeklyCompleteTimes);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(WeeklyCompleteTimes);
 		}
-		WeeklyRewardIdxSet_.WriteTo(_1, _repeated_WeeklyRewardIdxSet_codec);
-		FacultyLevelDict_.WriteTo(_1, _map_FacultyLevelDict_codec);
-		HandbookCollectedItems_.WriteTo(_1, _repeated_HandbookCollectedItems_codec);
-		HandbookReceivedItems_.WriteTo(_1, _repeated_HandbookReceivedItems_codec);
-		HandbookReceivedSerieses_.WriteTo(_1, _repeated_HandbookReceivedSerieses_codec);
-		HandbookReceivedChapters_.WriteTo(_1, _map_HandbookReceivedChapters_codec);
+		WeeklyRewardIdxSet_.WriteTo(p1, _repeated_WeeklyRewardIdxSet_codec);
+		FacultyLevelDict_.WriteTo(p1, _map_FacultyLevelDict_codec);
+		HandbookCollectedItems_.WriteTo(p1, _repeated_HandbookCollectedItems_codec);
+		HandbookReceivedItems_.WriteTo(p1, _repeated_HandbookReceivedItems_codec);
+		HandbookReceivedSerieses_.WriteTo(p1, _repeated_HandbookReceivedSerieses_codec);
+		HandbookReceivedChapters_.WriteTo(p1, _map_HandbookReceivedChapters_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -305,82 +305,82 @@ public sealed class TearlessGateDataSectionNtf : IMessage<TearlessGateDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TearlessGateDataSectionNtf _1)
+	public void MergeFrom(TearlessGateDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		if (_1.GameInfo_ != null)
+		if (p1.GameInfo_ != null)
 		{
 			if (GameInfo_ == null)
 			{
 				GameInfo_ = new ProTearlessGateGameInfo();
 			}
-			GameInfo.MergeFrom(_1.GameInfo);
+			GameInfo.MergeFrom(p1.GameInfo);
 		}
-		if (_1.WeeklyCompleteTimes != 0)
+		if (p1.WeeklyCompleteTimes != 0)
 		{
-			WeeklyCompleteTimes = _1.WeeklyCompleteTimes;
+			WeeklyCompleteTimes = p1.WeeklyCompleteTimes;
 		}
-		WeeklyRewardIdxSet_.Add(_1.WeeklyRewardIdxSet_);
-		FacultyLevelDict_.Add(_1.FacultyLevelDict_);
-		HandbookCollectedItems_.Add(_1.HandbookCollectedItems_);
-		HandbookReceivedItems_.Add(_1.HandbookReceivedItems_);
-		HandbookReceivedSerieses_.Add(_1.HandbookReceivedSerieses_);
-		HandbookReceivedChapters_.Add(_1.HandbookReceivedChapters_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		WeeklyRewardIdxSet_.Add(p1.WeeklyRewardIdxSet_);
+		FacultyLevelDict_.Add(p1.FacultyLevelDict_);
+		HandbookCollectedItems_.Add(p1.HandbookCollectedItems_);
+		HandbookReceivedItems_.Add(p1.HandbookReceivedItems_);
+		HandbookReceivedSerieses_.Add(p1.HandbookReceivedSerieses_);
+		HandbookReceivedChapters_.Add(p1.HandbookReceivedChapters_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
 				if (GameInfo_ == null)
 				{
 					GameInfo_ = new ProTearlessGateGameInfo();
 				}
-				_1.ReadMessage(GameInfo_);
+				p1.ReadMessage(GameInfo_);
 				break;
 			case 24u:
-				WeeklyCompleteTimes = _1.ReadInt32();
+				WeeklyCompleteTimes = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				WeeklyRewardIdxSet_.AddEntriesFrom(_1, _repeated_WeeklyRewardIdxSet_codec);
+				WeeklyRewardIdxSet_.AddEntriesFrom(p1, _repeated_WeeklyRewardIdxSet_codec);
 				break;
 			case 42u:
-				FacultyLevelDict_.AddEntriesFrom(_1, _map_FacultyLevelDict_codec);
+				FacultyLevelDict_.AddEntriesFrom(p1, _map_FacultyLevelDict_codec);
 				break;
 			case 48u:
 			case 50u:
-				HandbookCollectedItems_.AddEntriesFrom(_1, _repeated_HandbookCollectedItems_codec);
+				HandbookCollectedItems_.AddEntriesFrom(p1, _repeated_HandbookCollectedItems_codec);
 				break;
 			case 56u:
 			case 58u:
-				HandbookReceivedItems_.AddEntriesFrom(_1, _repeated_HandbookReceivedItems_codec);
+				HandbookReceivedItems_.AddEntriesFrom(p1, _repeated_HandbookReceivedItems_codec);
 				break;
 			case 64u:
 			case 66u:
-				HandbookReceivedSerieses_.AddEntriesFrom(_1, _repeated_HandbookReceivedSerieses_codec);
+				HandbookReceivedSerieses_.AddEntriesFrom(p1, _repeated_HandbookReceivedSerieses_codec);
 				break;
 			case 74u:
-				HandbookReceivedChapters_.AddEntriesFrom(_1, _map_HandbookReceivedChapters_codec);
+				HandbookReceivedChapters_.AddEntriesFrom(p1, _map_HandbookReceivedChapters_codec);
 				break;
 			}
 		}

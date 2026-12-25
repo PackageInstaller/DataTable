@@ -7,15 +7,15 @@ namespace BlackJack.ProjectU.Common;
 public class MountainEventInfo
 {
 	[CompilerGenerated]
-	private MountainEventNodeType _0024GKA;
+	private MountainEventNodeType _0024ZKA;
 
 	[CompilerGenerated]
-	private int _0024hKA;
+	private int _0024alA;
 
 	public List<int> ShopItemIndexes = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024HKA;
+	private int _0024AlA;
 
 	public List<sbyte> DialogRewardIndexes = new List<sbyte>();
 
@@ -24,12 +24,12 @@ public class MountainEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GKA;
+			return _0024ZKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GKA = value;
+			_0024ZKA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class MountainEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hKA;
+			return _0024alA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hKA = value;
+			_0024alA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class MountainEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HKA;
+			return _0024AlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HKA = value;
+			_0024AlA = value;
 		}
 	}
 }

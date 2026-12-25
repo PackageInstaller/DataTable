@@ -8,7 +8,7 @@ using BlackJack.ProjectU.PlayerContext;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XiYouRogueGroupInfoUITask(string _1) : UITask(typeof(XiYouRogueGroupInfoUITask).Name)
+public class XiYouRogueGroupInfoUITask(string p1) : UITask(typeof(XiYouRogueGroupInfoUITask).Name)
 {
 	private SouShenCardGroupInfo m_groupInfo;
 
@@ -41,45 +41,45 @@ public class XiYouRogueGroupInfoUITask(string _1) : UITask(typeof(XiYouRogueGrou
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static XiYouRogueGroupInfoUITask StartUITask(UIIntent _1, XiyouGameInfo _1, Action<bool> _1 = null)
+	public static XiYouRogueGroupInfoUITask StartUITask(UIIntent p1, XiyouGameInfo p2, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouRogueGroupInfoUITask).Name);
-		if (_1 != null)
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(XiYouRogueGroupInfoUITask).Name);
+		if (p2 != null)
 		{
-			uIIntentReturnable.SetParam("p1", _1.CardGroupInfo);
-			uIIntentReturnable.SetParam("p2", _1.GetVisibleRelicList());
+			uIIntentReturnable.SetParam("p1", p2.CardGroupInfo);
+			uIIntentReturnable.SetParam("p2", p2.GetVisibleRelicList());
 		}
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as XiYouRogueGroupInfoUITask;
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3) as XiYouRogueGroupInfoUITask;
 	}
 
-	public static XiYouRogueGroupInfoUITask StartUITask(UIIntent _1, XiyouGameRecordInfo _1, Action<bool> _1 = null)
+	public static XiYouRogueGroupInfoUITask StartUITask(UIIntent p1, XiyouGameRecordInfo p2, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouRogueGroupInfoUITask).Name);
-		if (_1 != null)
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(XiYouRogueGroupInfoUITask).Name);
+		if (p2 != null)
 		{
-			uIIntentReturnable.SetParam("p1", _1.CardGroupInfo);
-			uIIntentReturnable.SetParam("p2", _1.GetVisibleRelicList());
+			uIIntentReturnable.SetParam("p1", p2.CardGroupInfo);
+			uIIntentReturnable.SetParam("p2", p2.GetVisibleRelicList());
 		}
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as XiYouRogueGroupInfoUITask;
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3) as XiYouRogueGroupInfoUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -111,30 +111,30 @@ public class XiYouRogueGroupInfoUITask(string _1) : UITask(typeof(XiYouRogueGrou
 		m_mainCtrl.UpdatePanelInfo(flag, m_groupInfo, m_relicList);
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		if ((m_currIntent as UIIntentReturnable).PrevTaskIntent != null)
 		{
 			ReturnPrevUITask();
 		}
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnHintButtonClick(UIControllerBase _1)
+	private void OnHintButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Xiyou);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_groupInfo = uIIntentCustom.GetClassParam<SouShenCardGroupInfo>("p1");
 			m_relicList = uIIntentCustom.GetClassParam<List<XiyouRelicInfo>>("p2");

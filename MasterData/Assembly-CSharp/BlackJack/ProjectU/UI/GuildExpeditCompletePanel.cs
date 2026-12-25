@@ -29,47 +29,47 @@ public class GuildExpeditCompletePanel : MonoBehaviour
 		m_closeBtn.onClick.AddListener(OnCloseBtnClick);
 	}
 
-	public void ShowCompleteInfo(ConfigDataGuildExpeditionBossInfo _1, List<BagItem> _1)
+	public void ShowCompleteInfo(ConfigDataGuildExpeditionBossInfo p1, List<BagItem> p2)
 	{
-		transform.SetActiveSafely(_1: true);
-		if (_1 == null || !(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
+		transform.SetActiveSafely(p2: true);
+		if (p1 == null || !(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024oyd() == null)
 		{
 			return;
 		}
-		ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC()._0024AAC(_1.ID);
+		ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024oyd()._0024mBC()._0024VbC(p1.ID);
 		if (iLBExpeditionBossBase == null)
 		{
 			return;
 		}
 		m_closeBtn.interactable = false;
-		m_stateCtrl.SetToUIStateExtra(iLBExpeditionBossBase._0024TaC() ? "Success" : "Fail", _1: false, _1: true, OnStateFinished);
-		m_lastItems = _1;
+		m_stateCtrl.SetToUIStateExtra(iLBExpeditionBossBase._0024ObC() ? "Success" : "Fail", p2: false, p3: true, OnStateFinished);
+		m_lastItems = p2;
 		GameObjectUtility.SetGameObjectChildrenActiveCount(m_itemParent.gameObject, 0);
-		if (_1 != null)
+		if (p2 != null)
 		{
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p2.Count; i++)
 			{
-				CommonItemIconUIController commonItemIconUIController = ((m_itemParent.childCount <= i) ? UIUtility.AttachCommonItemIconCtrl(m_itemParent, true, true) : m_itemParent.GetChild(i).GetComponent<CommonItemIconUIController>());
-				commonItemIconUIController.SetItemInfo(_1.get_Item(i), _1.get_Item(i).m_count > 0);
+				CommonItemIconUIController commonItemIconUIController = ((m_itemParent.childCount <= i) ? UIUtility.AttachCommonItemIconCtrl(m_itemParent, p2: true, p3: true) : m_itemParent.GetChild(i).GetComponent<CommonItemIconUIController>());
+				commonItemIconUIController.SetItemInfo(p2.get_Item(i), p2.get_Item(i).m_count > 0);
 			}
 		}
 	}
 
 	private void OnCloseBtnClick()
 	{
-		transform.SetActiveSafely(_1: false);
+		transform.SetActiveSafely(p2: false);
 	}
 
-	private bool IsSameItemList(List<BagItem> _1)
+	private bool IsSameItemList(List<BagItem> p1)
 	{
-		if (m_lastItems == null || _1 == null)
+		if (m_lastItems == null || p1 == null)
 		{
 			return false;
 		}
-		return GuildNetworkUtil.IsSameIEnumerables(m_lastItems, _1, (BagItem item) => !_1.Contains(item), (BagItem item) => !m_lastItems.Contains(item));
+		return GuildNetworkUtil.IsSameIEnumerables(m_lastItems, p1, (BagItem item) => !p1.Contains(item), (BagItem item) => !m_lastItems.Contains(item));
 	}
 
-	private void OnStateFinished(bool _1)
+	private void OnStateFinished(bool p1)
 	{
 		m_closeBtn.interactable = true;
 	}

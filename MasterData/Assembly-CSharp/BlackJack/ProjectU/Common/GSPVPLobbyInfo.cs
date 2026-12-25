@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class GSPVPLobbyInfo
 {
 	[CompilerGenerated]
-	private PVPLobbyRoomBaseInfo _0024bNA;
+	private PVPLobbyRoomBaseInfo _0024uNA;
 
 	public Dictionary<int, List<int>> TeamBoxInfos = new Dictionary<int, List<int>>();
 
@@ -17,27 +17,27 @@ public class GSPVPLobbyInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bNA;
+			return _0024uNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bNA = value;
+			_0024uNA = value;
 		}
 	}
 
-	public List<int> _0024Pkb(int _1)
+	public List<int> _0024VKb(int p1)
 	{
-		if (!TeamBoxInfos.TryGetValue(_1, out var value) || value == null)
+		if (!TeamBoxInfos.TryGetValue(p1, out var value) || value == null)
 		{
 			return new List<int>();
 		}
 		return new List<int>(value);
 	}
 
-	public List<int> _0024qkb(int _1)
+	public List<int> _0024wKb(int p1)
 	{
-		if (!TeamBoxReInforceIds.TryGetValue(_1, out var value) || value == null)
+		if (!TeamBoxReInforceIds.TryGetValue(p1, out var value) || value == null)
 		{
 			return new List<int>();
 		}

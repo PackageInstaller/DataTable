@@ -112,15 +112,15 @@ public sealed class ConfigDataFunctionOpenComponent : IMessage<ConfigDataFunctio
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFunctionOpenComponent(ConfigDataFunctionOpenComponent _1)
+	public ConfigDataFunctionOpenComponent(ConfigDataFunctionOpenComponent p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GameFunctionType_ = _1.GameFunctionType_;
-		GuideGroupId_ = _1.GuideGroupId_;
-		IsUnlock_ = _1.IsUnlock_;
-		LockType_ = _1.LockType_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GameFunctionType_ = p1.GameFunctionType_;
+		GuideGroupId_ = p1.GuideGroupId_;
+		IsUnlock_ = p1.IsUnlock_;
+		LockType_ = p1.LockType_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ConfigDataFunctionOpenComponent : IMessage<ConfigDataFunctio
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFunctionOpenComponent);
+		return Equals(p1 as ConfigDataFunctionOpenComponent);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFunctionOpenComponent _1)
+	public bool Equals(ConfigDataFunctionOpenComponent p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GameFunctionType != _1.GameFunctionType)
+		if (GameFunctionType != p1.GameFunctionType)
 		{
 			return false;
 		}
-		if (GuideGroupId != _1.GuideGroupId)
+		if (GuideGroupId != p1.GuideGroupId)
 		{
 			return false;
 		}
-		if (IsUnlock != _1.IsUnlock)
+		if (IsUnlock != p1.IsUnlock)
 		{
 			return false;
 		}
-		if (LockType != _1.LockType)
+		if (LockType != p1.LockType)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ConfigDataFunctionOpenComponent : IMessage<ConfigDataFunctio
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GameFunctionType != GameFunctionType.GameFunctionType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)GameFunctionType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)GameFunctionType);
 		}
 		if (GuideGroupId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(GuideGroupId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(GuideGroupId);
 		}
 		if (IsUnlock)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsUnlock);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsUnlock);
 		}
 		if (LockType != FunctionLockType.FunctionLockType_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)LockType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)LockType);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ConfigDataFunctionOpenComponent : IMessage<ConfigDataFunctio
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFunctionOpenComponent _1)
+	public void MergeFrom(ConfigDataFunctionOpenComponent p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.GameFunctionType != GameFunctionType.GameFunctionType_None)
+			if (p1.GameFunctionType != GameFunctionType.GameFunctionType_None)
 			{
-				GameFunctionType = _1.GameFunctionType;
+				GameFunctionType = p1.GameFunctionType;
 			}
-			if (_1.GuideGroupId != 0)
+			if (p1.GuideGroupId != 0)
 			{
-				GuideGroupId = _1.GuideGroupId;
+				GuideGroupId = p1.GuideGroupId;
 			}
-			if (_1.IsUnlock)
+			if (p1.IsUnlock)
 			{
-				IsUnlock = _1.IsUnlock;
+				IsUnlock = p1.IsUnlock;
 			}
-			if (_1.LockType != FunctionLockType.FunctionLockType_None)
+			if (p1.LockType != FunctionLockType.FunctionLockType_None)
 			{
-				LockType = _1.LockType;
+				LockType = p1.LockType;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GameFunctionType_ = (GameFunctionType)_1.ReadEnum();
+				GameFunctionType_ = (GameFunctionType)p1.ReadEnum();
 				break;
 			case 32u:
-				GuideGroupId = _1.ReadInt32();
+				GuideGroupId = p1.ReadInt32();
 				break;
 			case 40u:
-				IsUnlock = _1.ReadBool();
+				IsUnlock = p1.ReadBool();
 				break;
 			case 48u:
-				LockType_ = (FunctionLockType)_1.ReadEnum();
+				LockType_ = (FunctionLockType)p1.ReadEnum();
 				break;
 			}
 		}

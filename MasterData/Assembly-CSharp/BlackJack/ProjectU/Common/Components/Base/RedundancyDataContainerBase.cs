@@ -2,27 +2,27 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class RedundancyDataContainerBase : IRedundancyDataContainerBase
 {
-	private UserSimpleInfoDataSectionBase _0024BSb;
+	private UserSimpleInfoDataSectionBase _0024ySb;
 
-	public void _0024Qtc(UserSimpleInfoDataSectionBase _1)
+	public void _0024luc(UserSimpleInfoDataSectionBase p1)
 	{
-		_0024BSb = _1;
+		_0024ySb = p1;
 	}
 
-	public UserSimpleInfo _0024oEE()
+	public UserSimpleInfo _0024EgE()
 	{
-		return _0024BSb.m_userSimpleInfo;
+		return _0024ySb.m_userSimpleInfo;
 	}
 
-	public void _0024OEE(int _1)
+	public void _0024fgE(int p1)
 	{
-		_0024BSb.m_userSimpleInfo.PlayerLevel = _1;
-		_0024BSb._0024uGd();
+		_0024ySb.m_userSimpleInfo.PlayerLevel = p1;
+		_0024ySb._0024wHd();
 	}
 
-	public void _0024pEE(string _1)
+	public void _0024FgE(string p1)
 	{
-		_0024BSb.m_userSimpleInfo.PlayerName = _1;
-		_0024BSb._0024uGd();
+		_0024ySb.m_userSimpleInfo.PlayerName = p1;
+		_0024ySb._0024wHd();
 	}
 }

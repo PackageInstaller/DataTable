@@ -4,49 +4,49 @@ namespace BlackJack.ProjectU.Common;
 
 public class ParticularBufProvider : IBufProvider, IGetIdentity
 {
-	private int _0024aw;
+	private int _0024Qw;
 
-	private BufSrcType _0024Aw;
+	private BufSrcType _0024rw;
 
-	private int _0024bw;
+	private int _0024Rw;
 
-	private Grid2D _0024Bw;
+	private Grid2D _0024sw;
 
-	public ParticularBufProvider(ParticularBufInfo _1)
+	public ParticularBufProvider(ParticularBufInfo p1)
 	{
-		_0024aw = _1.CharId;
-		_0024Aw = _1.BufSrcType;
-		_0024bw = _1.BufId;
-		_0024Bw = _1.Pos;
+		_0024Qw = p1.CharId;
+		_0024rw = p1.BufSrcType;
+		_0024Rw = p1.BufId;
+		_0024sw = p1.Pos;
 	}
 
-	public BufSrcType _0024KnC()
+	public BufSrcType _0024joC()
 	{
-		return _0024Aw;
+		return _0024rw;
 	}
 
-	public IEnumerable<int> _0024lnC()
+	public IEnumerable<int> _0024JoC()
 	{
-		return new int[1] { _0024bw };
+		return new int[1] { _0024Rw };
 	}
 
-	public int _0024tzA()
+	public int _0024XZA()
 	{
-		return _0024aw;
+		return _0024Qw;
 	}
 
-	public Grid2D _0024TzA()
+	public Grid2D _0024yZA()
 	{
-		return _0024Bw;
+		return _0024sw;
 	}
 
-	public int _0024Pcd()
+	public int _0024Qdd()
 	{
-		return _0024uzA(_0024aw, _0024bw);
+		return _0024YZA(_0024Qw, _0024Rw);
 	}
 
-	public static int _0024uzA(int _1, int _1)
+	public static int _0024YZA(int p1, int p2)
 	{
-		return _1 | _1;
+		return p1 | p2;
 	}
 }

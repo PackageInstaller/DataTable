@@ -107,7 +107,7 @@ public sealed class ConfigDataOptionalSkinTreasuresTag : IMessage<ConfigDataOpti
 		}
 	}
 
-	public string TagName => ConfigDataUtils._0024MGb(TagNameStrKey);
+	public string TagName => ConfigDataUtils._0024Shb(TagNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataOptionalSkinTreasuresTag()
@@ -115,15 +115,15 @@ public sealed class ConfigDataOptionalSkinTreasuresTag : IMessage<ConfigDataOpti
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataOptionalSkinTreasuresTag(ConfigDataOptionalSkinTreasuresTag _1)
+	public ConfigDataOptionalSkinTreasuresTag(ConfigDataOptionalSkinTreasuresTag p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TreasureBoxItemId_ = _1.TreasureBoxItemId_;
-		CharacterSkinId_ = _1.CharacterSkinId_;
-		SortId_ = _1.SortId_;
-		TagNameStrKey_ = _1.TagNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TreasureBoxItemId_ = p1.TreasureBoxItemId_;
+		CharacterSkinId_ = p1.CharacterSkinId_;
+		SortId_ = p1.SortId_;
+		TagNameStrKey_ = p1.TagNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,43 +133,43 @@ public sealed class ConfigDataOptionalSkinTreasuresTag : IMessage<ConfigDataOpti
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataOptionalSkinTreasuresTag);
+		return Equals(p1 as ConfigDataOptionalSkinTreasuresTag);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataOptionalSkinTreasuresTag _1)
+	public bool Equals(ConfigDataOptionalSkinTreasuresTag p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TreasureBoxItemId != _1.TreasureBoxItemId)
+		if (TreasureBoxItemId != p1.TreasureBoxItemId)
 		{
 			return false;
 		}
-		if (CharacterSkinId != _1.CharacterSkinId)
+		if (CharacterSkinId != p1.CharacterSkinId)
 		{
 			return false;
 		}
-		if (SortId != _1.SortId)
+		if (SortId != p1.SortId)
 		{
 			return false;
 		}
-		if (TagNameStrKey != _1.TagNameStrKey)
+		if (TagNameStrKey != p1.TagNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -210,36 +210,36 @@ public sealed class ConfigDataOptionalSkinTreasuresTag : IMessage<ConfigDataOpti
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TreasureBoxItemId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(TreasureBoxItemId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(TreasureBoxItemId);
 		}
 		if (CharacterSkinId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CharacterSkinId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CharacterSkinId);
 		}
 		if (SortId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SortId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SortId);
 		}
 		if (TagNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(TagNameStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(TagNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -275,59 +275,59 @@ public sealed class ConfigDataOptionalSkinTreasuresTag : IMessage<ConfigDataOpti
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataOptionalSkinTreasuresTag _1)
+	public void MergeFrom(ConfigDataOptionalSkinTreasuresTag p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.TreasureBoxItemId != 0)
+			if (p1.TreasureBoxItemId != 0)
 			{
-				TreasureBoxItemId = _1.TreasureBoxItemId;
+				TreasureBoxItemId = p1.TreasureBoxItemId;
 			}
-			if (_1.CharacterSkinId != 0)
+			if (p1.CharacterSkinId != 0)
 			{
-				CharacterSkinId = _1.CharacterSkinId;
+				CharacterSkinId = p1.CharacterSkinId;
 			}
-			if (_1.SortId != 0)
+			if (p1.SortId != 0)
 			{
-				SortId = _1.SortId;
+				SortId = p1.SortId;
 			}
-			if (_1.TagNameStrKey.Length != 0)
+			if (p1.TagNameStrKey.Length != 0)
 			{
-				TagNameStrKey = _1.TagNameStrKey;
+				TagNameStrKey = p1.TagNameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				TreasureBoxItemId = _1.ReadInt32();
+				TreasureBoxItemId = p1.ReadInt32();
 				break;
 			case 32u:
-				CharacterSkinId = _1.ReadInt32();
+				CharacterSkinId = p1.ReadInt32();
 				break;
 			case 40u:
-				SortId = _1.ReadInt32();
+				SortId = p1.ReadInt32();
 				break;
 			case 50u:
-				TagNameStrKey = string.Intern(_1.ReadString());
+				TagNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

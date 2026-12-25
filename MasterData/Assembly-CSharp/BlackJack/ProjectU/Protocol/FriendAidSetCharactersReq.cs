@@ -37,11 +37,11 @@ public sealed class FriendAidSetCharactersReq : IMessage<FriendAidSetCharactersR
 	}
 
 	[DebuggerNonUserCode]
-	public FriendAidSetCharactersReq(FriendAidSetCharactersReq _1)
+	public FriendAidSetCharactersReq(FriendAidSetCharactersReq p1)
 		: this()
 	{
-		CharIds_ = _1.CharIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharIds_ = p1.CharIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class FriendAidSetCharactersReq : IMessage<FriendAidSetCharactersR
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FriendAidSetCharactersReq);
+		return Equals(p1 as FriendAidSetCharactersReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FriendAidSetCharactersReq _1)
+	public bool Equals(FriendAidSetCharactersReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!CharIds_.Equals(_1.CharIds_))
+		if (!CharIds_.Equals(p1.CharIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class FriendAidSetCharactersReq : IMessage<FriendAidSetCharactersR
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		CharIds_.WriteTo(_1, _repeated_CharIds_codec);
+		CharIds_.WriteTo(p1, _repeated_CharIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class FriendAidSetCharactersReq : IMessage<FriendAidSetCharactersR
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FriendAidSetCharactersReq _1)
+	public void MergeFrom(FriendAidSetCharactersReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			CharIds_.Add(_1.CharIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CharIds_.Add(p1.CharIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8 && num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				CharIds_.AddEntriesFrom(_1, _repeated_CharIds_codec);
+				CharIds_.AddEntriesFrom(p1, _repeated_CharIds_codec);
 			}
 		}
 	}

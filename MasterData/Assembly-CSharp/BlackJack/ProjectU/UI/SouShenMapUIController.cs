@@ -69,62 +69,62 @@ public class SouShenMapUIController : UIControllerBase
 	[AutoBind("./UIOrEffect", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_screenEffectUICtrl;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_dateTimeUICtrl = SouShenDateTimeUIController.CreateUIController(m_dateTimeDummy, _1: false);
+		m_dateTimeUICtrl = SouShenDateTimeUIController.CreateUIController(m_dateTimeDummy, p2: false);
 		m_joystick.Initialize();
 		m_joystick.EventOnDragBegin += OnJoystickDragBegin;
 		m_joystick.EventOnDragEnd += OnJoystickDragEnd;
 	}
 
-	public void InitState(int _1)
+	public void InitState(int p1)
 	{
 		ResetJoystickState();
-		string text = "Normal";
-		if (m_screenEffectUICtrl.GetUIStateDescByName(_1.ToString()) != null)
+		string p2 = "Normal";
+		if (m_screenEffectUICtrl.GetUIStateDescByName(p1.ToString()) != null)
 		{
-			text = _1.ToString();
+			p2 = p1.ToString();
 		}
-		m_screenEffectUICtrl.SetToUIStateExtra(text);
+		m_screenEffectUICtrl.SetToUIStateExtra(p2);
 	}
 
 	public void ResetJoystickState()
 	{
-		m_joystickStatCtrl.SetToUIStateExtra("Inactivate", true);
+		m_joystickStatCtrl.SetToUIStateExtra("Inactivate", p2: true);
 		m_joystick.ResetPosition();
 	}
 
-	public void UpdateView(int _1, bool _1)
+	public void UpdateView(int p1, bool p2)
 	{
-		m_areaId = _1;
+		m_areaId = p1;
 		m_areaConfig = ConfigDataLoader.Instance.GetConfigDataSouShenExploreAreaInfo(m_areaId);
 		UpdateAreaProgress();
-		m_dateTimeUICtrl.UpdateView(m_areaId, _1);
+		m_dateTimeUICtrl.UpdateView(m_areaId, p2);
 		UpdateFunOpen();
 	}
 
 	public void UpdateFunOpen()
 	{
-		m_bookButton.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SouShenMentorVolume, _1: false));
+		m_bookButton.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SouShenMentorVolume, p2: false));
 		m_backToHallButtonStateCtrl.SetToUIStateExtra(m_areaConfig.HideLuanKongBtn ? "Gray" : "Normal");
-		m_backToHallButton.SetActiveSafely(HallUtils.IsHallOpen(_1: false));
+		m_backToHallButton.SetActiveSafely(HallUtils.IsHallOpen(p1: false));
 		m_hallRedPointRoot.SetActiveSafely(!m_areaConfig.HideLuanKongBtn);
 	}
 
-	public void ShowNewAreaPlace(string _1)
+	public void ShowNewAreaPlace(string p1)
 	{
-		m_newAreaPlaceName.text = _1;
+		m_newAreaPlaceName.text = p1;
 		m_newAreaPlaceStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void Tick(bool _1)
+	public void Tick(bool p1)
 	{
 	}
 
@@ -134,16 +134,16 @@ public class SouShenMapUIController : UIControllerBase
 
 	private void UpdateAreaProgress()
 	{
-		m_progressRoot.SetActiveSafely(_1: false);
+		m_progressRoot.SetActiveSafely(p2: false);
 	}
 
 	private void OnJoystickDragBegin()
 	{
-		m_joystickStatCtrl.SetToUIStateExtra("Activate", false, false);
+		m_joystickStatCtrl.SetToUIStateExtra("Activate", p2: false, p3: false);
 	}
 
 	private void OnJoystickDragEnd()
 	{
-		m_joystickStatCtrl.SetToUIStateExtra("Inactivate", false, false);
+		m_joystickStatCtrl.SetToUIStateExtra("Inactivate", p2: false, p3: false);
 	}
 }

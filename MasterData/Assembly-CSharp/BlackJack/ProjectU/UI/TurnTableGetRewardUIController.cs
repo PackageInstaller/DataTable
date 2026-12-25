@@ -11,8 +11,8 @@ public class TurnTableGetRewardUIController : UIControllerBase
 	[AutoBind("./BlackBGButton", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_bgBtn;
 
-	public void SetToShowState(string _1)
+	public void SetToShowState(string p1)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1);
+		m_stateCtrl.SetToUIStateExtra(p1);
 	}
 }

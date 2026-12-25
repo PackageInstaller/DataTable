@@ -76,42 +76,42 @@ public class PVPBattleReportItemUIController : UIControllerBase
 		SetButtonClickListener("m_infoBtn", OnTeamInfoBtnClick);
 	}
 
-	public void RefreshUI(ulong _1, PlayerSimpleInfo _1, PlayerSimpleInfo _1, long _1, string _1)
+	public void RefreshUI(ulong p1, PlayerSimpleInfo p2, PlayerSimpleInfo p3, long p4, string p5)
 	{
-		DateTime dateTime = new DateTime(_1);
-		m_dateTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), dateTime.Month, dateTime.Day);
+		DateTime dateTime = new DateTime(p4);
+		m_dateTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), dateTime.Month, dateTime.Day);
 		m_timeTxt.text = $"{dateTime.Hour:D2}:{dateTime.Minute:D2}";
-		m_IDTxt.SetTextSafely(_1.ToString());
-		if (_1.UserId == GameStaticVar.gamePlayer._0024ojD())
+		m_IDTxt.SetTextSafely(p1.ToString());
+		if (p3.UserId == GameStaticVar.gamePlayer._0024qkD())
 		{
-			PlayerSimpleInfo playerSimpleInfo = _1;
-			_1 = _1;
-			_1 = playerSimpleInfo;
+			PlayerSimpleInfo playerSimpleInfo = p2;
+			p2 = p3;
+			p3 = playerSimpleInfo;
 		}
-		bool flag = _1.UserId == _1;
-		bool flag2 = _1.UserId == _1;
-		m_leftPlayerNameTxt.text = _1.Name;
-		UIUtility.SetPlayerNameplate(m_leftNameTagDummy, _1.EquipTitle);
-		m_leftPlayerImg.sprite = AssetUtility.GetSprite(UIUtility.GetHeadSmallIconNameByHeadIcon(_1.HeadIcon));
+		bool flag = p2.UserId == p5;
+		bool flag2 = p3.UserId == p5;
+		m_leftPlayerNameTxt.text = p2.Name;
+		UIUtility.SetPlayerNameplate(m_leftNameTagDummy, p2.EquipTitle);
+		m_leftPlayerImg.sprite = AssetUtility.GetSprite(UIUtility.GetHeadSmallIconNameByHeadIcon(p2.HeadIcon));
 		m_leftStateCtrl.SetToUIStateExtra(flag ? "Win" : "Lose");
-		m_rightPlayerNameTxt.text = _1.Name;
-		UIUtility.SetPlayerNameplate(m_rightNameTagDummy, _1.EquipTitle);
-		m_rightPlayerImg.sprite = AssetUtility.GetSprite(UIUtility.GetHeadSmallIconNameByHeadIcon(_1.HeadIcon));
+		m_rightPlayerNameTxt.text = p3.Name;
+		UIUtility.SetPlayerNameplate(m_rightNameTagDummy, p3.EquipTitle);
+		m_rightPlayerImg.sprite = AssetUtility.GetSprite(UIUtility.GetHeadSmallIconNameByHeadIcon(p3.HeadIcon));
 		m_rightStateCtrl.SetToUIStateExtra(flag2 ? "Win" : "Lose");
 	}
 
-	public void SetModeText(string _1)
+	public void SetModeText(string p1)
 	{
-		m_modeTxt.text = _1;
+		m_modeTxt.text = p1;
 	}
 
-	public void SetIDActive(bool _1)
+	public void SetIDActive(bool p1)
 	{
-		m_copyBtn.SetActiveSafely(_1);
-		m_IDTxt.SetActiveSafely(_1);
+		m_copyBtn.SetActiveSafely(p1);
+		m_IDTxt.SetActiveSafely(p1);
 	}
 
-	private void OnShareBtnClick(UIControllerBase _1)
+	private void OnShareBtnClick(UIControllerBase p1)
 	{
 		if (EventOnShareBtnClick != null)
 		{
@@ -119,7 +119,7 @@ public class PVPBattleReportItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnReplayBtnClick(UIControllerBase _1)
+	private void OnReplayBtnClick(UIControllerBase p1)
 	{
 		if (EventOnReplayBtnClick != null)
 		{
@@ -127,7 +127,7 @@ public class PVPBattleReportItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnCopyBtnClick(UIControllerBase _1)
+	private void OnCopyBtnClick(UIControllerBase p1)
 	{
 		if (EventOnCopyBtnClick != null)
 		{
@@ -135,7 +135,7 @@ public class PVPBattleReportItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnTeamInfoBtnClick(UIControllerBase _1)
+	private void OnTeamInfoBtnClick(UIControllerBase p1)
 	{
 		if (EventOnTeamInfoBtnClick != null)
 		{

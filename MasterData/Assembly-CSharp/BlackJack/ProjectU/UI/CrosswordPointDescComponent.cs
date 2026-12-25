@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.UI;
 
 public class CrosswordPointDescComponent : PointDescComponent
 {
-	public override void OnPointerUp(PointerEventData _1)
+	public override void OnPointerUp(PointerEventData p1)
 	{
-		PassEvent(_1, ExecuteEvents.pointerUpHandler);
-		PassEvent(_1, ExecuteEvents.pointerExitHandler);
+		PassEvent(p1, ExecuteEvents.pointerUpHandler);
+		PassEvent(p1, ExecuteEvents.pointerExitHandler);
 	}
 }

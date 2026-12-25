@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CommonReinforceSkillDescUITask(string _1) : UITask("CommonReinforceSkillDescUITask")
+public sealed class CommonReinforceSkillDescUITask(string p1) : UITask("CommonReinforceSkillDescUITask")
 {
 	private static string ParamKey_SkillId = "SkillId";
 
@@ -64,16 +64,16 @@ public sealed class CommonReinforceSkillDescUITask(string _1) : UITask("CommonRe
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CommonReinforceSkillDescUITask StartUITask(int _1, int _1, int _1 = 0, int _1 = 4, GameObject _1 = null, bool _1 = true)
+	public static CommonReinforceSkillDescUITask StartUITask(int p1, int p2, int p3 = 0, int p4 = 4, GameObject p5 = null, bool p6 = true)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("CommonReinforceSkillDescUITask");
-		uIIntentCustom.SetParam(ParamKey_SkillId, _1);
-		uIIntentCustom.SetParam(ParamKey_CharId, _1);
-		uIIntentCustom.SetParam(ParamKey_SkinId, _1);
-		uIIntentCustom.SetParam(ParamKey_StarId, _1);
-		uIIntentCustom.SetParam(ParamKey_Parent, _1);
-		uIIntentCustom.SetParam(ParamKey_PassPointEvent, _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is CommonReinforceSkillDescUITask result))
+		uIIntentCustom.SetParam(ParamKey_SkillId, p1);
+		uIIntentCustom.SetParam(ParamKey_CharId, p2);
+		uIIntentCustom.SetParam(ParamKey_SkinId, p3);
+		uIIntentCustom.SetParam(ParamKey_StarId, p4);
+		uIIntentCustom.SetParam(ParamKey_Parent, p5);
+		uIIntentCustom.SetParam(ParamKey_PassPointEvent, p6);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is CommonReinforceSkillDescUITask result))
 		{
 			Debug.LogError("start CommonReinforceSkillDescUITask error! ");
 			return null;
@@ -90,10 +90,10 @@ public sealed class CommonReinforceSkillDescUITask(string _1) : UITask("CommonRe
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -106,10 +106,10 @@ public sealed class CommonReinforceSkillDescUITask(string _1) : UITask("CommonRe
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -154,7 +154,7 @@ public sealed class CommonReinforceSkillDescUITask(string _1) : UITask("CommonRe
 
 	private void MainCtrlOnEventOnClose()
 	{
-		m_mainCtrl.ShowOrHidePanel(_1: false, Pause);
+		m_mainCtrl.ShowOrHidePanel(p1: false, Pause);
 	}
 
 	protected override void UpdateView()
@@ -168,9 +168,9 @@ public sealed class CommonReinforceSkillDescUITask(string _1) : UITask("CommonRe
 		base.PostUpdateView();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_skillId = uIIntentCustom.GetStructParam<int>(ParamKey_SkillId);
 			m_charId = uIIntentCustom.GetStructParam<int>(ParamKey_CharId);

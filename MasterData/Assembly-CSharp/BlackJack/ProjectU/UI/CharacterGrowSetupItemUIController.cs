@@ -35,37 +35,37 @@ public sealed class CharacterGrowSetupItemUIController : UIControllerBase
 
 	public event Action<StaticActor, GameFunctionType, bool> EventOnItemClick;
 
-	public void ShowItem(StaticActor _1, GameFunctionType _1)
+	public void ShowItem(StaticActor p1, GameFunctionType p2)
 	{
-		m_staticActor = _1;
-		m_gameFunctionType = _1;
+		m_staticActor = p1;
+		m_gameFunctionType = p2;
 		string text = string.Empty;
-		bool flag = CharacterUtil.IsCharGameFuncSel(_1, _1, _1: true);
-		bool flag2 = UIUtility.CheckFunctionOpen(_1, _1: false);
-		bool flag3 = CharacterUtil.IsCharRedPointCloseByAllBtn(_1._0024MIC());
-		bool flag4 = _1 == GameFunctionType.GameFunctionType_CharacterCompose;
-		switch (_1)
+		bool flag = CharacterUtil.IsCharGameFuncSel(p1, p2, p3: true);
+		bool flag2 = UIUtility.CheckFunctionOpen(p2, p2: false);
+		bool flag3 = CharacterUtil.IsCharRedPointCloseByAllBtn(p1._0024IJC());
+		bool flag4 = p2 == GameFunctionType.GameFunctionType_CharacterCompose;
+		switch (p2)
 		{
 		case GameFunctionType.GameFunctionType_CharacterCompose:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterGrowSetupTip1);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterGrowSetupTip1);
 			break;
 		case GameFunctionType.GameFunctionType_InnerPower:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterGrowSetupTip2);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterGrowSetupTip2);
 			break;
 		case GameFunctionType.GameFunctionType_WeaponEnhance:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterGrowSetupTip3);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterGrowSetupTip3);
 			break;
 		case GameFunctionType.GameFunctionType_EquipEnhance:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterGrowSetupTip4);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterGrowSetupTip4);
 			break;
 		case GameFunctionType.GameFunctionType_SoulStarUp:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterGrowSetupTip5);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterGrowSetupTip5);
 			break;
 		case GameFunctionType.GameFunctionType_EquipEnhantment:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterGrowSetupTip6);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterGrowSetupTip6);
 			break;
 		case GameFunctionType.GameFunctionType_DivineWeapon:
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterGrowSetupTip7);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterGrowSetupTip7);
 			break;
 		}
 		m_isSelect = false;
@@ -73,7 +73,7 @@ public sealed class CharacterGrowSetupItemUIController : UIControllerBase
 		bool flag5 = !flag2 || (flag3 && !flag4);
 		m_toggle.interactable = !flag5;
 		m_selectObj.SetActiveSafely(flag & flag2);
-		m_stateCtrl.SetToUIStateExtra((_1 == GameFunctionType.GameFunctionType_CharacterCompose) ? "Special" : "Normal");
+		m_stateCtrl.SetToUIStateExtra((p2 == GameFunctionType.GameFunctionType_CharacterCompose) ? "Special" : "Normal");
 		if (flag5)
 		{
 			m_toggleUIStateCtrl.SetToUIStateExtra("Grey");

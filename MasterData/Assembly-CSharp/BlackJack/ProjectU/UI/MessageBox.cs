@@ -34,16 +34,16 @@ public static class MessageBox
 		Singleton<TickManager>.Instance.RegisterGlobalTick(OnTick);
 	}
 
-	private static void OnTick(float _1)
+	private static void OnTick(float p1)
 	{
 		if (m_needShowNextParam)
 		{
 			m_needShowNextParam = false;
 			if (m_paramList.Count > 0)
 			{
-				MessageBoxParam messageBoxParam = m_paramList.get_Item(0);
+				MessageBoxParam p2 = m_paramList.get_Item(0);
 				m_paramList.RemoveAt(0);
-				ShowParam(messageBoxParam);
+				ShowParam(p2);
 			}
 		}
 	}
@@ -51,71 +51,71 @@ public static class MessageBox
 	public static void Close()
 	{
 		m_paramList.Clear();
-		if (UIManager.Instance.FindUITaskWithName(typeof(MessageBoxUITask).Name, _1: false) is MessageBoxUITask messageBoxUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(MessageBoxUITask).Name, p2: false) is MessageBoxUITask messageBoxUITask)
 		{
 			messageBoxUITask.Stop();
 		}
 	}
 
-	public static void Close(int _1)
+	public static void Close(int p1)
 	{
-		int num = m_paramList.FindIndex((MessageBoxParam messageBoxParam) => messageBoxParam.id == _1);
+		int num = m_paramList.FindIndex((MessageBoxParam messageBoxParam) => messageBoxParam.id == p1);
 		if (num != -1)
 		{
 			m_paramList.RemoveAt(num);
 		}
-		else if (UIManager.Instance.FindUITaskWithName(typeof(MessageBoxUITask).Name, _1: false) is MessageBoxUITask messageBoxUITask && messageBoxUITask.id == _1)
+		else if (UIManager.Instance.FindUITaskWithName(typeof(MessageBoxUITask).Name, p2: false) is MessageBoxUITask messageBoxUITask && messageBoxUITask.id == p1)
 		{
 			messageBoxUITask.Stop();
 		}
 	}
 
-	public static int Show(string _1)
+	public static int Show(string p1)
 	{
-		return ShowInternal(_1, MessageBoxShowingBtn.None, _1: true, null, null);
+		return ShowInternal(p1, MessageBoxShowingBtn.None, p3: true, null, null);
 	}
 
-	public static int Show(string _1, Action _1, MessageBoxType _1 = MessageBoxType.Normal, bool _1 = false)
+	public static int Show(string p1, Action p2, MessageBoxType p3 = MessageBoxType.Normal, bool p4 = false)
 	{
-		return ShowInternal(_1, MessageBoxShowingBtn.Ensure, _1, _1, null, null, "", "", "", _1);
+		return ShowInternal(p1, MessageBoxShowingBtn.Ensure, p4, p2, null, null, "", "", "", p3);
 	}
 
-	public static int Show(StringTableId _1, Action _1, Action _1, MessageBoxType _1 = MessageBoxType.Normal)
+	public static int Show(StringTableId p1, Action p2, Action p3, MessageBoxType p4 = MessageBoxType.Normal)
 	{
-		return Show(ConfigDataUtils._0024nGb(_1), _1, _1, _1);
+		return Show(ConfigDataUtils._0024thb(p1), p2, p3, p4);
 	}
 
-	public static int ShowByScrollView(string _1, Action _1, Action _1, MessageBoxType _1 = MessageBoxType.Normal, bool _1 = false)
+	public static int ShowByScrollView(string p1, Action p2, Action p3, MessageBoxType p4 = MessageBoxType.Normal, bool p5 = false)
 	{
-		return ShowInternal(_1, MessageBoxShowingBtn.Ensure | MessageBoxShowingBtn.Cancel, _1, _1, _1, null, "", "", "", _1, _1: true);
+		return ShowInternal(p1, MessageBoxShowingBtn.Ensure | MessageBoxShowingBtn.Cancel, p5, p2, p3, null, "", "", "", p4, p11: true);
 	}
 
-	public static int Show(string _1, Action _1, Action _1, MessageBoxType _1 = MessageBoxType.Normal, bool _1 = false)
+	public static int Show(string p1, Action p2, Action p3, MessageBoxType p4 = MessageBoxType.Normal, bool p5 = false)
 	{
-		return ShowInternal(_1, MessageBoxShowingBtn.Ensure | MessageBoxShowingBtn.Cancel, _1, _1, _1, null, "", "", "", _1);
+		return ShowInternal(p1, MessageBoxShowingBtn.Ensure | MessageBoxShowingBtn.Cancel, p5, p2, p3, null, "", "", "", p4);
 	}
 
-	public static int Show(string _1, Action _1, Action _1, Action<bool> _1, string _1 = "", MessageBoxType _1 = MessageBoxType.Normal, bool _1 = false)
+	public static int Show(string p1, Action p2, Action p3, Action<bool> p4, string p5 = "", MessageBoxType p6 = MessageBoxType.Normal, bool p7 = false)
 	{
-		return ShowInternal(_1, MessageBoxShowingBtn.Ensure | MessageBoxShowingBtn.Cancel | MessageBoxShowingBtn.Toggle, _1, _1, _1, _1, _1, "", "", _1);
+		return ShowInternal(p1, MessageBoxShowingBtn.Ensure | MessageBoxShowingBtn.Cancel | MessageBoxShowingBtn.Toggle, p7, p2, p3, p4, p5, "", "", p6);
 	}
 
-	public static int Show(string _1, Action _1, Action<bool> _1, string _1, MessageBoxType _1 = MessageBoxType.Normal, bool _1 = false)
+	public static int Show(string p1, Action p2, Action<bool> p3, string p4, MessageBoxType p5 = MessageBoxType.Normal, bool p6 = false)
 	{
-		return ShowInternal(_1, MessageBoxShowingBtn.Ensure | MessageBoxShowingBtn.Toggle, _1, _1, null, _1, _1, "", "", _1);
+		return ShowInternal(p1, MessageBoxShowingBtn.Ensure | MessageBoxShowingBtn.Toggle, p6, p2, null, p3, p4, "", "", p5);
 	}
 
-	public static int Show(string _1, Action _1, Action _1, Action<bool> _1, string _1, string _1, string _1, MessageBoxType _1 = MessageBoxType.Normal, bool _1 = false)
+	public static int Show(string p1, Action p2, Action p3, Action<bool> p4, string p5, string p6, string p7, MessageBoxType p8 = MessageBoxType.Normal, bool p9 = false)
 	{
-		return ShowInternal(_1, MessageBoxShowingBtn.Ensure | MessageBoxShowingBtn.Cancel | MessageBoxShowingBtn.Toggle, _1, _1, _1, _1, _1, _1, _1, _1);
+		return ShowInternal(p1, MessageBoxShowingBtn.Ensure | MessageBoxShowingBtn.Cancel | MessageBoxShowingBtn.Toggle, p9, p2, p3, p4, p5, p6, p7, p8);
 	}
 
-	public static int Show(string _1, Action _1, Action _1, string _1, string _1, MessageBoxType _1 = MessageBoxType.Normal, bool _1 = false)
+	public static int Show(string p1, Action p2, Action p3, string p4, string p5, MessageBoxType p6 = MessageBoxType.Normal, bool p7 = false)
 	{
-		return ShowInternal(_1, MessageBoxShowingBtn.Ensure | MessageBoxShowingBtn.Cancel, _1, _1, _1, null, "", _1, _1, _1);
+		return ShowInternal(p1, MessageBoxShowingBtn.Ensure | MessageBoxShowingBtn.Cancel, p7, p2, p3, null, "", p4, p5, p6);
 	}
 
-	private static int ShowInternal(string _1, MessageBoxShowingBtn _1, bool _1, Action _1, Action _1, Action<bool> _1 = null, string _1 = "", string _1 = "", string _1 = "", MessageBoxType _1 = MessageBoxType.Normal, bool _1 = false)
+	private static int ShowInternal(string p1, MessageBoxShowingBtn p2, bool p3, Action p4, Action p5, Action<bool> p6 = null, string p7 = "", string p8 = "", string p9 = "", MessageBoxType p10 = MessageBoxType.Normal, bool p11 = false)
 	{
 		m_idCursor++;
 		if (m_idCursor == 0)
@@ -125,21 +125,21 @@ public static class MessageBox
 		int idCursor = m_idCursor;
 		MessageBoxParam messageBoxParam = new MessageBoxParam();
 		messageBoxParam.id = idCursor;
-		messageBoxParam.contentStr = _1;
-		messageBoxParam.actionOnBtn1Clicked1 = _1;
-		messageBoxParam.actionOnBtn1Clicked2 = _1;
-		messageBoxParam.showBtns = _1;
-		messageBoxParam.canClose = _1;
-		messageBoxParam.toggleContentStr = _1;
-		messageBoxParam.actionOnToggleValueChanged = _1;
-		messageBoxParam.btnContentStr1 = _1;
-		messageBoxParam.btnContentStr2 = _1;
-		messageBoxParam.messageBoxType = _1;
-		messageBoxParam.scrollView = _1;
-		Debug.Log($"[MsgBox]Show:{_1}");
+		messageBoxParam.contentStr = p1;
+		messageBoxParam.actionOnBtn1Clicked1 = p4;
+		messageBoxParam.actionOnBtn1Clicked2 = p5;
+		messageBoxParam.showBtns = p2;
+		messageBoxParam.canClose = p3;
+		messageBoxParam.toggleContentStr = p7;
+		messageBoxParam.actionOnToggleValueChanged = p6;
+		messageBoxParam.btnContentStr1 = p8;
+		messageBoxParam.btnContentStr2 = p9;
+		messageBoxParam.messageBoxType = p10;
+		messageBoxParam.scrollView = p11;
+		Debug.Log($"[MsgBox]Show:{p1}");
 		string name = typeof(MessageBoxUITask).Name;
 		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(name);
-		if (uITaskBase != null && uITaskBase.State != Task.TaskState.Stopped && uITaskBase.State != Task.TaskState.Paused && _1 == MessageBoxType.Normal)
+		if (uITaskBase != null && uITaskBase.State != Task.TaskState.Stopped && uITaskBase.State != Task.TaskState.Paused && p10 == MessageBoxType.Normal)
 		{
 			m_paramList.Add(messageBoxParam);
 		}
@@ -159,20 +159,20 @@ public static class MessageBox
 		return idCursor;
 	}
 
-	private static UITaskBase ShowParam(MessageBoxParam _1)
+	private static UITaskBase ShowParam(MessageBoxParam p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(MessageBoxUITask).Name);
-		uIIntentCustom.SetParam("Param", _1);
+		uIIntentCustom.SetParam("Param", p1);
 		return UIManager.Instance.StartUITask(uIIntentCustom);
 	}
 
-	private static void OnStop(Task _1)
+	private static void OnStop(Task p1)
 	{
-		(_1 as UITask).EventOnPause -= OnPause;
-		(_1 as UITask).EventOnStop -= OnStop;
+		(p1 as UITask).EventOnPause -= OnPause;
+		(p1 as UITask).EventOnStop -= OnStop;
 	}
 
-	private static void OnPause(Task _1)
+	private static void OnPause(Task p1)
 	{
 		if (m_paramList.Count > 0)
 		{
@@ -180,30 +180,30 @@ public static class MessageBox
 		}
 	}
 
-	public static void Error(int _1)
+	public static void Error(int p1)
 	{
-		ShowInternal(ConfigDataUtils._0024NGb(_1), MessageBoxShowingBtn.None, _1: false, null, null);
+		ShowInternal(ConfigDataUtils._0024Thb(p1), MessageBoxShowingBtn.None, p3: false, null, null);
 	}
 
-	public static void Error(int _1, Action _1)
+	public static void Error(int p1, Action p2)
 	{
-		ShowInternal(ConfigDataUtils._0024NGb(_1), MessageBoxShowingBtn.Ensure, _1: false, _1, null);
+		ShowInternal(ConfigDataUtils._0024Thb(p1), MessageBoxShowingBtn.Ensure, p3: false, p2, null);
 	}
 
-	public static void Error(int _1, Action _1, Action _1)
+	public static void Error(int p1, Action p2, Action p3)
 	{
-		ShowInternal(ConfigDataUtils._0024NGb(_1), MessageBoxShowingBtn.Ensure | MessageBoxShowingBtn.Cancel, _1: false, _1, _1);
+		ShowInternal(ConfigDataUtils._0024Thb(p1), MessageBoxShowingBtn.Ensure | MessageBoxShowingBtn.Cancel, p3: false, p2, p3);
 	}
 
-	public static void SetConfirmMask(ENMessageBoxConfirmMask _1, bool _1)
+	public static void SetConfirmMask(ENMessageBoxConfirmMask p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			m_boxConfirmMask.AddConfirmMask((int)_1);
+			m_boxConfirmMask.AddConfirmMask((int)p1);
 		}
 		else
 		{
-			m_boxConfirmMask.ClearConfirmMask((int)_1);
+			m_boxConfirmMask.ClearConfirmMask((int)p1);
 		}
 	}
 
@@ -213,26 +213,26 @@ public static class MessageBox
 		ArenaKOTipUIController.bIgnore = false;
 	}
 
-	public static bool NeedConfirm(ENMessageBoxConfirmMask _1)
+	public static bool NeedConfirm(ENMessageBoxConfirmMask p1)
 	{
-		return m_boxConfirmMask.IsNeedConfirm((int)_1);
+		return m_boxConfirmMask.IsNeedConfirm((int)p1);
 	}
 
-	public static void SetConfirmMask(ENMessageBoxConfirmMask _1, bool _1, MaskExpireType _1)
+	public static void SetConfirmMask(ENMessageBoxConfirmMask p1, bool p2, MaskExpireType p3)
 	{
-		if (_1)
+		if (p2)
 		{
-			ClearMessageBoxConfirmMaskExpireDate(_1, _1);
+			ClearMessageBoxConfirmMaskExpireDate(p1, p3);
 		}
 		else
 		{
-			SetMessageBoxConfirmMaskExpireDate(_1, _1);
+			SetMessageBoxConfirmMaskExpireDate(p1, p3);
 		}
 	}
 
-	public static bool NeedConfirm(ENMessageBoxConfirmMask _1, MaskExpireType _1)
+	public static bool NeedConfirm(ENMessageBoxConfirmMask p1, MaskExpireType p2)
 	{
-		string messageBoxConfirmMaskKey = GetMessageBoxConfirmMaskKey(_1, _1);
+		string messageBoxConfirmMaskKey = GetMessageBoxConfirmMaskKey(p1, p2);
 		if (!PlayerPrefs.HasKey(messageBoxConfirmMaskKey))
 		{
 			return true;
@@ -240,11 +240,11 @@ public static class MessageBox
 		return GetMessageBoxConfirmMaskExpireDateTime(PlayerPrefs.GetString(messageBoxConfirmMaskKey)) < GameStaticVar.playerContext.GetCurrServerTime();
 	}
 
-	private static void SetMessageBoxConfirmMaskExpireDate(ENMessageBoxConfirmMask _1, MaskExpireType _1)
+	private static void SetMessageBoxConfirmMaskExpireDate(ENMessageBoxConfirmMask p1, MaskExpireType p2)
 	{
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		DateTime dateTime = DateTime.MinValue;
-		switch (_1)
+		switch (p2)
 		{
 		case MaskExpireType.ThisWeek:
 		{
@@ -258,27 +258,27 @@ public static class MessageBox
 			dateTime = SBSectAttackDefenseUtility.GetSBSectSeasonEndTime();
 			break;
 		}
-		PlayerPrefs.SetString(GetMessageBoxConfirmMaskKey(_1, _1), dateTime.ToLongDateString());
+		PlayerPrefs.SetString(GetMessageBoxConfirmMaskKey(p1, p2), dateTime.ToLongDateString());
 	}
 
-	private static void ClearMessageBoxConfirmMaskExpireDate(ENMessageBoxConfirmMask _1, MaskExpireType _1)
+	private static void ClearMessageBoxConfirmMaskExpireDate(ENMessageBoxConfirmMask p1, MaskExpireType p2)
 	{
-		PlayerPrefs.DeleteKey(GetMessageBoxConfirmMaskKey(_1, _1));
+		PlayerPrefs.DeleteKey(GetMessageBoxConfirmMaskKey(p1, p2));
 	}
 
-	private static DateTime GetMessageBoxConfirmMaskExpireDateTime(string _1)
+	private static DateTime GetMessageBoxConfirmMaskExpireDateTime(string p1)
 	{
-		if (!DateTime.TryParse(_1, out var result))
+		if (!DateTime.TryParse(p1, out var result))
 		{
 			result = DateTime.MinValue;
-			Debug.LogWarning("Can't Parse DateTime:", _1);
+			Debug.LogWarning("Can't Parse DateTime:", p1);
 		}
 		return result;
 	}
 
-	private static string GetMessageBoxConfirmMaskKey(ENMessageBoxConfirmMask _1, MaskExpireType _1)
+	private static string GetMessageBoxConfirmMaskKey(ENMessageBoxConfirmMask p1, MaskExpireType p2)
 	{
-		string arg = GameStaticVar.gamePlayer._0024ojD();
-		return $"MessageBoxConfirmMaskKey_{arg}_{_1.ToString()}_{_1.ToString()}";
+		string arg = GameStaticVar.gamePlayer._0024qkD();
+		return $"MessageBoxConfirmMaskKey_{arg}_{p1.ToString()}_{p2.ToString()}";
 	}
 }

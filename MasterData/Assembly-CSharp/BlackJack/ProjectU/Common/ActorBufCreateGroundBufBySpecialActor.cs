@@ -7,52 +7,52 @@ public class ActorBufCreateGroundBufBySpecialActor : ActorBufTriggerable
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	public ActorBufCreateGroundBufBySpecialActor(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufCreateGroundBufBySpecialActor(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySpecialActor(this, _0024HM(), _0024hM());
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024plC();
 		_0024GM();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
 		if (m_confInfo.GroundBufID > 0)
 		{
 			return true;
 		}
-		return _0024kkC().Count > 0;
+		return _0024HlC().Count > 0;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 		if (_0024al() != null)
 		{
-			this._0024pp(_0024iM(), _0024kkC(), _1: true);
+			this._0024pp(_0024iM(), _0024HlC(), p4: true);
 		}
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected override List<Grid2D> _0024kkC()
+	protected override List<Grid2D> _0024HlC()
 	{
-		return m_bufEffectTargetsCollector._0024ZkC();
+		return m_bufEffectTargetsCollector._0024xlC();
 	}
 
 	protected void _0024GM()
 	{
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
 	protected int _0024hM()

@@ -95,14 +95,14 @@ public sealed class ConfigDataTearlessGateFatigueCostRuleInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateFatigueCostRuleInfo(ConfigDataTearlessGateFatigueCostRuleInfo _1)
+	public ConfigDataTearlessGateFatigueCostRuleInfo(ConfigDataTearlessGateFatigueCostRuleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CompleteTurn_ = _1.CompleteTurn_;
-		FatigueCost_ = _1.FatigueCost_;
-		Group_ = _1.Group_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CompleteTurn_ = p1.CompleteTurn_;
+		FatigueCost_ = p1.FatigueCost_;
+		Group_ = p1.Group_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataTearlessGateFatigueCostRuleInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateFatigueCostRuleInfo);
+		return Equals(p1 as ConfigDataTearlessGateFatigueCostRuleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateFatigueCostRuleInfo _1)
+	public bool Equals(ConfigDataTearlessGateFatigueCostRuleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CompleteTurn != _1.CompleteTurn)
+		if (CompleteTurn != p1.CompleteTurn)
 		{
 			return false;
 		}
-		if (FatigueCost != _1.FatigueCost)
+		if (FatigueCost != p1.FatigueCost)
 		{
 			return false;
 		}
-		if (Group != _1.Group)
+		if (Group != p1.Group)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataTearlessGateFatigueCostRuleInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CompleteTurn != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CompleteTurn);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CompleteTurn);
 		}
 		if (FatigueCost != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(FatigueCost);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(FatigueCost);
 		}
 		if (Group != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Group);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Group);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataTearlessGateFatigueCostRuleInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateFatigueCostRuleInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateFatigueCostRuleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.CompleteTurn != 0)
+			if (p1.CompleteTurn != 0)
 			{
-				CompleteTurn = _1.CompleteTurn;
+				CompleteTurn = p1.CompleteTurn;
 			}
-			if (_1.FatigueCost != 0)
+			if (p1.FatigueCost != 0)
 			{
-				FatigueCost = _1.FatigueCost;
+				FatigueCost = p1.FatigueCost;
 			}
-			if (_1.Group != 0)
+			if (p1.Group != 0)
 			{
-				Group = _1.Group;
+				Group = p1.Group;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CompleteTurn = _1.ReadInt32();
+				CompleteTurn = p1.ReadInt32();
 				break;
 			case 32u:
-				FatigueCost = _1.ReadInt32();
+				FatigueCost = p1.ReadInt32();
 				break;
 			case 40u:
-				Group = _1.ReadInt32();
+				Group = p1.ReadInt32();
 				break;
 			}
 		}

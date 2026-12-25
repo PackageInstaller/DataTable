@@ -12,23 +12,23 @@ public class CharacterUseCountConditionInfo : DelegateConditionInfo
 		AddParamInfo(EDelegateConditionParamType.Number);
 	}
 
-	protected override void OnAnalyzeParams(DelegateAcceptCondInfo _1)
+	protected override void OnAnalyzeParams(DelegateAcceptCondInfo p1)
 	{
-		AddParam(_1.P1);
+		AddParam(p1.P1);
 	}
 
-	public override int GetCount(IStaticActor _1)
+	public override int GetCount(IStaticActor p1)
 	{
 		return 1;
 	}
 
-	public override int GetMaxCount(DelegateAcceptCondInfo _1)
+	public override int GetMaxCount(DelegateAcceptCondInfo p1)
 	{
-		return _1.P1;
+		return p1.P1;
 	}
 
-	public override bool CheckCountComplete(int _1, int _1)
+	public override bool CheckCountComplete(int p1, int p2)
 	{
-		return _1 == _1;
+		return p1 == p2;
 	}
 }

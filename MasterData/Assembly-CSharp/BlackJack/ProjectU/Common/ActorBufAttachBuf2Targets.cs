@@ -9,66 +9,58 @@ public abstract class ActorBufAttachBuf2Targets : ActorBufTriggerable
 
 	protected virtual bool IsParallelAttach => false;
 
-	protected ActorBufAttachBuf2Targets(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufAttachBuf2Targets(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024plC();
 		_0024ak();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
 		if (m_confInfo.GroundBufID > 0)
 		{
 			return true;
 		}
-		return _0024JkC().Count > 0;
+		return _0024hlC().Count > 0;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		m_owner._0024Cab();
+		m_owner._0024hAb();
 		BattleActorChar battleActorChar = null;
-		if (_0024OkC())
-		{
-			battleActorChar = m_owner;
-		}
-		else
-		{
-			battleActorChar = ((_0024bl() != null) ? _0024bl() : m_owner);
-		}
-		ActorBufTriggerHelper._0024xu(_0024JkC(), _0024NkC(), _0024okC(), -1, BufSrcType.BuffApply, battleActorChar, null, this, IsParallelAttach, IsBreakWhenOwnerIsDead);
+		ActorBufTriggerHelper._0024Yu(p6: (!_0024mlC()) ? ((_0024bl() != null) ? _0024bl() : m_owner) : m_owner, p1: _0024hlC(), p2: _0024llC(), p3: _0024LlC(), p4: -1, p5: BufSrcType.BuffApply, p7: null, p8: this, p9: IsParallelAttach, p10: IsBreakWhenOwnerIsDead);
 		if (m_confInfo.IsBatchAttachBuf == 1)
 		{
-			m_owner._0024RZA(m_owner, 1f);
+			m_owner._0024wab(m_owner, 1f);
 		}
-		m_owner._0024Cab();
+		m_owner._0024hAb();
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected override List<Grid2D> _0024kkC()
+	protected override List<Grid2D> _0024HlC()
 	{
-		return m_bufEffectTargetsCollector._0024ZkC();
+		return m_bufEffectTargetsCollector._0024xlC();
 	}
 
 	protected void _0024ak()
 	{
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected abstract int _0024NkC();
+	protected abstract int _0024llC();
 
-	protected abstract int _0024okC();
+	protected abstract int _0024LlC();
 
-	protected virtual bool _0024OkC()
+	protected virtual bool _0024mlC()
 	{
 		return false;
 	}

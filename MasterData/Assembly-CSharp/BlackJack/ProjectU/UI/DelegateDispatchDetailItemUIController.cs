@@ -116,55 +116,55 @@ public class DelegateDispatchDetailItemUIController : UIControllerBase
 		m_processStateCtrlList.Add(m_progressItem4);
 	}
 
-	public void UpdateView(ILBProcessingDelegateMissionBase _1)
+	public void UpdateView(ILBProcessingDelegateMissionBase p1)
 	{
-		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = _1._0024UqD();
+		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = p1._0024WrD();
 		if (configDataDelegateMissionInfo != null)
 		{
 			m_mainStateCtrl2.SetToUIStateExtra("Normal");
-			m_completeTime = _1._0024VqD();
-			m_nameText.text = ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.NameStrKey);
-			List<int> list = _1._0024vqD();
-			RefreshDescTextProcessing(configDataDelegateMissionInfo, _1);
+			m_completeTime = p1._0024XrD();
+			m_nameText.text = ConfigDataUtils._0024Shb(configDataDelegateMissionInfo.NameStrKey);
+			List<int> list = p1._0024xrD();
+			RefreshDescTextProcessing(configDataDelegateMissionInfo, p1);
 			RefreshActorList(configDataDelegateMissionInfo, list);
-			DelegateUIUtility.RefreshItemCtrlList(m_itemCtrlList, configDataDelegateMissionInfo, list, _1: false);
+			DelegateUIUtility.RefreshItemCtrlList(m_itemCtrlList, configDataDelegateMissionInfo, list, p4: false);
 			m_needTickTime = true;
-			m_id = _1._0024uqD();
+			m_id = p1._0024wrD();
 		}
 	}
 
-	public void UpdateView(PendingDelegateMissionInfo _1, bool _1)
+	public void UpdateView(PendingDelegateMissionInfo p1, bool p2)
 	{
-		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1.Id);
+		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1.Id);
 		if (configDataDelegateMissionInfo != null)
 		{
 			m_mainStateCtrl2.SetToUIStateExtra("Stash");
-			int num = DelegateUIUtility.GetCompleteTimeInSecond(configDataDelegateMissionInfo) - _1.ReduceTimeSecond;
+			int num = DelegateUIUtility.GetCompleteTimeInSecond(configDataDelegateMissionInfo) - p1.ReduceTimeSecond;
 			m_leftTimeText.text = UIUtility.TimeSpanToStringHMS(TimeSpan.FromSeconds(num));
-			m_nameText.text = ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.NameStrKey);
-			List<int> characters = _1.Characters;
-			RefreshPendingDescText(configDataDelegateMissionInfo, _1);
+			m_nameText.text = ConfigDataUtils._0024Shb(configDataDelegateMissionInfo.NameStrKey);
+			List<int> characters = p1.Characters;
+			RefreshPendingDescText(configDataDelegateMissionInfo, p1);
 			RefreshActorList(configDataDelegateMissionInfo, characters);
-			DelegateUIUtility.RefreshItemCtrlList(m_itemCtrlList, configDataDelegateMissionInfo, characters, _1: false);
+			DelegateUIUtility.RefreshItemCtrlList(m_itemCtrlList, configDataDelegateMissionInfo, characters, p4: false);
 			m_needTickTime = false;
-			m_id = _1.Id;
-			m_upButton.SetActiveSafely(!_1);
+			m_id = p1.Id;
+			m_upButton.SetActiveSafely(!p2);
 		}
 	}
 
-	public void UpdateView(WaitCooperateDelegateMissionInfo _1)
+	public void UpdateView(WaitCooperateDelegateMissionInfo p1)
 	{
-		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1.m_id);
+		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1.m_id);
 		if (configDataDelegateMissionInfo != null)
 		{
 			m_mainStateCtrl2.SetToUIStateExtra("Normal");
-			m_nameText.text = ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.NameStrKey);
-			List<int> characters = _1.m_characters;
+			m_nameText.text = ConfigDataUtils._0024Shb(configDataDelegateMissionInfo.NameStrKey);
+			List<int> characters = p1.m_characters;
 			RefreshDescTextProcessing(configDataDelegateMissionInfo, null);
 			RefreshActorList(configDataDelegateMissionInfo, characters);
-			DelegateUIUtility.RefreshItemCtrlList(m_itemCtrlList, configDataDelegateMissionInfo, characters, _1: false);
+			DelegateUIUtility.RefreshItemCtrlList(m_itemCtrlList, configDataDelegateMissionInfo, characters, p4: false);
 			m_needTickTime = false;
-			m_id = _1.m_id;
+			m_id = p1.m_id;
 		}
 	}
 
@@ -192,135 +192,135 @@ public class DelegateDispatchDetailItemUIController : UIControllerBase
 		}
 	}
 
-	private void InitItemCtrl(GameObject _1)
+	private void InitItemCtrl(GameObject p1)
 	{
-		CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(_1.transform, true, false);
+		CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(p1.transform, p2: true, p3: false);
 		m_itemCtrlList.Add(item);
 	}
 
-	private DelegateDispatchDetailActorUIController InitActorCtrl(GameObject _1)
+	private DelegateDispatchDetailActorUIController InitActorCtrl(GameObject p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<DelegateDispatchDetailActorUIController>(_1);
+		return GameObjectUtility.AddControllerToGameObject<DelegateDispatchDetailActorUIController>(p1);
 	}
 
-	private void RefreshActorList(ConfigDataDelegateMissionInfo _1, List<int> _1)
+	private void RefreshActorList(ConfigDataDelegateMissionInfo p1, List<int> p2)
 	{
 		int num = 0;
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
 			DelegateDispatchDetailActorUIController valueSafely = m_actorCtrlList.GetValueSafely(num);
 			if (valueSafely != null)
 			{
-				valueSafely.SetActiveSafely(_1: true);
-				valueSafely.UpdateView(item, false, false);
+				valueSafely.SetActiveSafely(p2: true);
+				valueSafely.UpdateView(item, p2: false, p3: false);
 				num++;
 			}
 		}
-		if (_1.Type == DelegateType.DelegateType_Assist && _1.AssistCondList.GetValueSafely(0) != null)
+		if (p1.Type == DelegateType.DelegateType_Assist && p1.AssistCondList.GetValueSafely(0) != null)
 		{
-			int assistActorid = GuildUIUtil.GetAssistActorid(_1.ID);
+			int assistActorid = GuildUIUtil.GetAssistActorid(p1.ID);
 			DelegateDispatchDetailActorUIController valueSafely2 = m_actorCtrlList.GetValueSafely(num);
 			if (valueSafely2 != null)
 			{
-				valueSafely2.SetActiveSafely(_1: true);
-				valueSafely2.UpdateView(assistActorid, assistActorid == 0, _1: true);
+				valueSafely2.SetActiveSafely(p2: true);
+				valueSafely2.UpdateView(assistActorid, assistActorid == 0, p3: true);
 				num++;
 			}
 		}
-		for (int i = num; i < _1.CharacterCountLimit; i++)
+		for (int i = num; i < p1.CharacterCountLimit; i++)
 		{
 			DelegateDispatchDetailActorUIController valueSafely3 = m_actorCtrlList.GetValueSafely(num);
 			if (valueSafely3 != null)
 			{
-				valueSafely3.SetActiveSafely(_1: true);
-				valueSafely3.UpdateView(0, true, false);
+				valueSafely3.SetActiveSafely(p2: true);
+				valueSafely3.UpdateView(0, p2: true, p3: false);
 				num++;
 			}
 		}
-		for (int j = Mathf.Max(num, _1.CharacterCountLimit); j < m_actorCtrlList.Count; j++)
+		for (int j = Mathf.Max(num, p1.CharacterCountLimit); j < m_actorCtrlList.Count; j++)
 		{
-			m_actorCtrlList.get_Item(j).SetActiveSafely(_1: false);
+			m_actorCtrlList.get_Item(j).SetActiveSafely(p2: false);
 		}
 	}
 
-	private void RefreshDescTextProcessing(ConfigDataDelegateMissionInfo _1, ILBProcessingDelegateMissionBase _1)
+	private void RefreshDescTextProcessing(ConfigDataDelegateMissionInfo p1, ILBProcessingDelegateMissionBase p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			m_mainStateCtrl.SetToUIStateExtra("Wait");
-			m_shareBtn.SetActiveSafely(_1: true);
-			m_backBtn.SetActiveSafely(_1: true);
+			m_shareBtn.SetActiveSafely(p2: true);
+			m_backBtn.SetActiveSafely(p2: true);
 			return;
 		}
-		if (_1._0024XqD())
+		if (p2._0024ZrD())
 		{
 			m_mainStateCtrl.SetToUIStateExtra("Completed");
-			m_shareBtn.SetActiveSafely(_1: false);
-			m_backBtn.SetActiveSafely(_1: false);
+			m_shareBtn.SetActiveSafely(p2: false);
+			m_backBtn.SetActiveSafely(p2: false);
 			return;
 		}
-		if (_1.Type == DelegateType.DelegateType_Assist)
+		if (p1.Type == DelegateType.DelegateType_Assist)
 		{
 			m_mainStateCtrl.SetToUIStateExtra("ZhuZhen");
-			DelegateMissionGuildCooperateInfo delegateMissionGuildCooperateInfo = _1._0024zqD();
-			DelegateAcceptCondInfo valueSafely = _1.AssistCondList.GetValueSafely(0);
+			DelegateMissionGuildCooperateInfo delegateMissionGuildCooperateInfo = p2._0024bRD();
+			DelegateAcceptCondInfo valueSafely = p1.AssistCondList.GetValueSafely(0);
 			if (delegateMissionGuildCooperateInfo != null && valueSafely != null)
 			{
-				int assistActorid = GuildUIUtil.GetAssistActorid(_1.ID);
+				int assistActorid = GuildUIUtil.GetAssistActorid(p1.ID);
 				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(assistActorid);
-				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DispatchDetailAssistInfo);
+				string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_DispatchDetailAssistInfo);
 				if (configDataCharacterInfo != null)
 				{
-					m_assistResultText.text = string.Format(format, delegateMissionGuildCooperateInfo.CooperateAssistName, ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey));
+					m_assistResultText.text = string.Format(format, delegateMissionGuildCooperateInfo.CooperateAssistName, ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey));
 				}
 				else
 				{
 					m_assistResultText.text = string.Format(format, delegateMissionGuildCooperateInfo.CooperateAssistName, string.Empty);
 				}
 			}
-			m_shareBtn.SetActiveSafely(_1: false);
-			m_backBtn.SetActiveSafely(!_1._0024XqD());
+			m_shareBtn.SetActiveSafely(p2: false);
+			m_backBtn.SetActiveSafely(!p2._0024ZrD());
 			return;
 		}
 		m_mainStateCtrl.SetToUIStateExtra("Share");
-		DelegateMissionGuildSharedInfo delegateMissionGuildSharedInfo = _1._0024YqD();
+		DelegateMissionGuildSharedInfo delegateMissionGuildSharedInfo = p2._0024ARD();
 		if (delegateMissionGuildSharedInfo != null)
 		{
 			int count = delegateMissionGuildSharedInfo.SharedAssistUsers.Count;
 			SetProcessCount(count);
-			string format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DispatchDetailShareInfo);
-			int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildAssistSharedDelegateMissionDesTime);
-			int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildAssistMaxCount);
+			string format2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_DispatchDetailShareInfo);
+			int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_GuildAssistSharedDelegateMissionDesTime);
+			int num2 = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_GuildAssistMaxCount);
 			m_shareResultText.text = string.Format(format2, count * num, count);
-			m_shareBtn.SetActiveSafely(count < num2 && !_1._0024XqD());
+			m_shareBtn.SetActiveSafely(count < num2 && !p2._0024ZrD());
 		}
 		else
 		{
 			SetProcessCount(0);
 			m_shareResultText.text = string.Empty;
-			m_shareBtn.SetActiveSafely(!_1._0024XqD());
+			m_shareBtn.SetActiveSafely(!p2._0024ZrD());
 		}
-		m_backBtn.SetActiveSafely(!_1._0024XqD());
+		m_backBtn.SetActiveSafely(!p2._0024ZrD());
 	}
 
-	private void RefreshPendingDescText(ConfigDataDelegateMissionInfo _1, PendingDelegateMissionInfo _1)
+	private void RefreshPendingDescText(ConfigDataDelegateMissionInfo p1, PendingDelegateMissionInfo p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			m_mainStateCtrl.SetToUIStateExtra("Wait");
-			m_shareBtn.SetActiveSafely(_1: true);
-			m_backBtn.SetActiveSafely(_1: true);
+			m_shareBtn.SetActiveSafely(p2: true);
+			m_backBtn.SetActiveSafely(p2: true);
 			return;
 		}
 		m_mainStateCtrl.SetToUIStateExtra("Share");
-		DelegateMissionGuildSharedInfo guildSharedInfo = _1.GuildSharedInfo;
+		DelegateMissionGuildSharedInfo guildSharedInfo = p2.GuildSharedInfo;
 		if (guildSharedInfo != null)
 		{
 			int count = guildSharedInfo.SharedAssistUsers.Count;
 			SetProcessCount(count);
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DispatchDetailShareInfo);
-			int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildAssistSharedDelegateMissionDesTime);
-			int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildAssistMaxCount);
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_DispatchDetailShareInfo);
+			int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_GuildAssistSharedDelegateMissionDesTime);
+			int num2 = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_GuildAssistMaxCount);
 			m_shareResultText.text = string.Format(format, count * num, count);
 			m_shareBtn.SetActiveSafely(count < num2);
 		}
@@ -328,17 +328,17 @@ public class DelegateDispatchDetailItemUIController : UIControllerBase
 		{
 			SetProcessCount(0);
 			m_shareResultText.text = string.Empty;
-			m_shareBtn.SetActiveSafely(_1: true);
+			m_shareBtn.SetActiveSafely(p2: true);
 		}
-		m_backBtn.SetActiveSafely(_1: true);
+		m_backBtn.SetActiveSafely(p2: true);
 	}
 
-	private void SetProcessCount(int _1)
+	private void SetProcessCount(int p1)
 	{
 		for (int i = 0; i < m_processStateCtrlList.Count; i++)
 		{
-			string text = ((i < _1) ? "Complete" : "Empty");
-			m_processStateCtrlList.get_Item(i).SetToUIStateExtra(text);
+			string p2 = ((i < p1) ? "Complete" : "Empty");
+			m_processStateCtrlList.get_Item(i).SetToUIStateExtra(p2);
 		}
 	}
 

@@ -15,32 +15,32 @@ public class ActorBufActiveCondActiveSkillAttackEffect : ActorBufActiveCondBase
 
 	private readonly int _0024Lg;
 
-	public ActorBufActiveCondActiveSkillAttackEffect(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondActiveSkillAttackEffect(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024Jg = _1.CondParam1;
-		_0024kg = _1.CondParam2;
-		_0024Kg = _1.CondParam3;
-		_0024lg = _1.CondParam4;
-		_0024Lg = _1.CondParam5;
+		_0024Jg = p1.CondParam1;
+		_0024kg = p1.CondParam2;
+		_0024Kg = p1.CondParam3;
+		_0024lg = p1.CondParam4;
+		_0024Lg = p1.CondParam5;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			DebugUtility._0024qdb("ActorBufActiveCondActiveSkillAttackEffect: 1");
+			DebugUtility._0024VDb("ActorBufActiveCondActiveSkillAttackEffect: 1");
 			return false;
 		}
-		if (_1._0024al() == null)
+		if (p1._0024al() == null)
 		{
-			DebugUtility._0024qdb("ActorBufActiveCondActiveSkillAttackEffect: 2 " + _1._0024wK());
+			DebugUtility._0024VDb("ActorBufActiveCondActiveSkillAttackEffect: 2 " + p1._0024wK());
 			return false;
 		}
-		FightCtx fightCtx = _1._0024al()._0024kgC();
+		FightCtx fightCtx = p1._0024al()._0024ghC();
 		if (fightCtx == null)
 		{
-			DebugUtility._0024qdb("ActorBufActiveCondActiveSkillAttackEffect: 3 " + _1._0024wK());
+			DebugUtility._0024VDb("ActorBufActiveCondActiveSkillAttackEffect: 3 " + p1._0024wK());
 			return false;
 		}
 		if (fightCtx.CurStage != BattleActionStage.AfterCastSkill && fightCtx.CurStage != BattleActionStage.PostActionExec && fightCtx.CurStage != BattleActionStage.ActionEnd)
@@ -49,36 +49,36 @@ public class ActorBufActiveCondActiveSkillAttackEffect : ActorBufActiveCondBase
 		}
 		if (_0024lg == 0)
 		{
-			return _0024Pj(_1);
+			return _0024Pj(p1);
 		}
 		if (_0024lg == 1)
 		{
-			return _0024qj(_1);
+			return _0024qj(p1);
 		}
-		if (!_0024qj(_1))
+		if (!_0024qj(p1))
 		{
-			return _0024Pj(_1);
+			return _0024Pj(p1);
 		}
 		return true;
 	}
 
-	private bool _0024Pj(ActorBufBase _1)
+	private bool _0024Pj(ActorBufBase p1)
 	{
-		BattleActorChar battleActorChar = _1._0024al();
-		FightCtx fightCtx = battleActorChar._0024kgC();
+		BattleActorChar battleActorChar = p1._0024al();
+		FightCtx fightCtx = battleActorChar._0024ghC();
 		bool flag = false;
 		int num = 0;
 		if (fightCtx.ActiveSkill == null)
 		{
-			DebugUtility._0024qdb("ActorBufActiveCondActiveSkillAttackEffect: 4 " + _1._0024wK());
+			DebugUtility._0024VDb("ActorBufActiveCondActiveSkillAttackEffect: 4 " + p1._0024wK());
 			return false;
 		}
 		List<AttackInfo> list = new List<AttackInfo>();
-		if (fightCtx.ActiveSkill._0024ysC() == battleActorChar)
+		if (fightCtx.ActiveSkill._0024WtC() == battleActorChar)
 		{
 			foreach (AttackInfo activeSkillAttackInfo in fightCtx.ActiveSkillAttackInfoList)
 			{
-				if (activeSkillAttackInfo != null && activeSkillAttackInfo.m_srcActor._0024AFC() == battleActorChar._0024AFC())
+				if (activeSkillAttackInfo != null && activeSkillAttackInfo.m_srcActor._0024wgC() == battleActorChar._0024wgC())
 				{
 					list.Add(activeSkillAttackInfo);
 				}
@@ -86,7 +86,7 @@ public class ActorBufActiveCondActiveSkillAttackEffect : ActorBufActiveCondBase
 		}
 		foreach (AttackInfo passiveSkillAttackInfo in fightCtx.PassiveSkillAttackInfoList)
 		{
-			if (passiveSkillAttackInfo != null && passiveSkillAttackInfo.m_srcActor._0024AFC() == battleActorChar._0024AFC())
+			if (passiveSkillAttackInfo != null && passiveSkillAttackInfo.m_srcActor._0024wgC() == battleActorChar._0024wgC())
 			{
 				list.Add(passiveSkillAttackInfo);
 			}
@@ -95,11 +95,11 @@ public class ActorBufActiveCondActiveSkillAttackEffect : ActorBufActiveCondBase
 		{
 			foreach (AttackInfo item in list)
 			{
-				foreach (AttackEffectInfo item2 in item._0024wyA())
+				foreach (AttackEffectInfo item2 in item._0024qYA())
 				{
 					if (item2 == null)
 					{
-						DebugUtility._0024qdb("ActorBufActiveCondActiveSkillAttackEffect: 5 " + _1._0024wK());
+						DebugUtility._0024VDb("ActorBufActiveCondActiveSkillAttackEffect: 5 " + p1._0024wK());
 						continue;
 					}
 					DamageInfo damageInfo = item2.m_damageInfo;
@@ -107,11 +107,11 @@ public class ActorBufActiveCondActiveSkillAttackEffect : ActorBufActiveCondBase
 					{
 						if (!_0024Sj(damageInfo))
 						{
-							DebugUtility._0024qdb("ActorBufActiveCondActiveSkillAttackEffect: 7 " + _1._0024wK());
+							DebugUtility._0024VDb("ActorBufActiveCondActiveSkillAttackEffect: 7 " + p1._0024wK());
 						}
 						else if ((damageInfo.m_damageFlag & _0024kg) != 0)
 						{
-							DebugUtility._0024qdb("ActorBufActiveCondActiveSkillAttackEffect.CheckPositive m_damageFlag:{0}, condNoDamageFlag:{1}", damageInfo.m_damageFlag, _0024kg);
+							DebugUtility._0024VDb("ActorBufActiveCondActiveSkillAttackEffect.CheckPositive m_damageFlag:{0}, condNoDamageFlag:{1}", damageInfo.m_damageFlag, _0024kg);
 							return false;
 						}
 					}
@@ -120,11 +120,11 @@ public class ActorBufActiveCondActiveSkillAttackEffect : ActorBufActiveCondBase
 		}
 		foreach (AttackInfo item3 in list)
 		{
-			foreach (AttackEffectInfo item4 in item3._0024wyA())
+			foreach (AttackEffectInfo item4 in item3._0024qYA())
 			{
 				if (item4 == null)
 				{
-					DebugUtility._0024qdb("ActorBufActiveCondActiveSkillAttackEffect: 5 " + _1._0024wK());
+					DebugUtility._0024VDb("ActorBufActiveCondActiveSkillAttackEffect: 5 " + p1._0024wK());
 					continue;
 				}
 				num += item4.m_dmgCount;
@@ -135,7 +135,7 @@ public class ActorBufActiveCondActiveSkillAttackEffect : ActorBufActiveCondBase
 					{
 						if (!_0024Sj(damageInfo2))
 						{
-							DebugUtility._0024qdb("ActorBufActiveCondActiveSkillAttackEffect: 7 " + _1._0024wK());
+							DebugUtility._0024VDb("ActorBufActiveCondActiveSkillAttackEffect: 7 " + p1._0024wK());
 							continue;
 						}
 						if ((damageInfo2.m_damageFlag & _0024Jg) == _0024Jg)
@@ -154,9 +154,9 @@ public class ActorBufActiveCondActiveSkillAttackEffect : ActorBufActiveCondBase
 		return false;
 	}
 
-	private bool _0024qj(ActorBufBase _1)
+	private bool _0024qj(ActorBufBase p1)
 	{
-		FightCtx fightCtx = _1._0024al()._0024kgC();
+		FightCtx fightCtx = p1._0024al()._0024ghC();
 		List<AttackInfo> list = new List<AttackInfo>();
 		AttackInfo activeSkillAttackInfo = fightCtx.ActiveSkillAttackInfo;
 		_0024Qj(list, activeSkillAttackInfo);
@@ -175,50 +175,50 @@ public class ActorBufActiveCondActiveSkillAttackEffect : ActorBufActiveCondBase
 		{
 			_0024Qj(list, mapPassiveSkillAttackInfo.Value);
 		}
-		if (_0024Rj(_1, list))
+		if (_0024Rj(p1, list))
 		{
 			return false;
 		}
-		return _0024sj(_1, list);
+		return _0024sj(p1, list);
 	}
 
-	private void _0024Qj(List<AttackInfo> _1, AttackInfo _1)
+	private void _0024Qj(List<AttackInfo> p1, AttackInfo p2)
 	{
-		if (_1 != null && !_1.Contains(_1))
+		if (p2 != null && !p1.Contains(p2))
 		{
-			_1.Add(_1);
+			p1.Add(p2);
 		}
 	}
 
-	private bool _0024rj(AttackInfo _1, BattleActorBase _1)
+	private bool _0024rj(AttackInfo p1, BattleActorBase p2)
 	{
-		if (_1 == null || _1.m_srcActor == null || _1 == null)
-		{
-			return false;
-		}
-		return _1.m_srcActor._0024AFC() == _1._0024AFC();
-	}
-
-	private bool _0024Rj(ActorBufBase _1, List<AttackInfo> _1)
-	{
-		if (_0024kg <= 0 || _1 == null || _1._0024al() == null || _1 == null)
+		if (p1 == null || p1.m_srcActor == null || p2 == null)
 		{
 			return false;
 		}
-		BattleActorChar battleActorChar = _1._0024al();
-		foreach (AttackInfo item in _1)
+		return p1.m_srcActor._0024wgC() == p2._0024wgC();
+	}
+
+	private bool _0024Rj(ActorBufBase p1, List<AttackInfo> p2)
+	{
+		if (_0024kg <= 0 || p1 == null || p1._0024al() == null || p2 == null)
+		{
+			return false;
+		}
+		BattleActorChar p3 = p1._0024al();
+		foreach (AttackInfo item in p2)
 		{
 			if (item == null)
 			{
 				continue;
 			}
-			AttackEffectInfo attackEffectInfo = item._0024WyA(battleActorChar);
+			AttackEffectInfo attackEffectInfo = item._0024QYA(p3);
 			if (attackEffectInfo != null)
 			{
 				DamageInfo damageInfo = attackEffectInfo.m_damageInfo;
 				if (damageInfo != null && _0024Sj(damageInfo) && (damageInfo.m_damageFlag & _0024kg) != 0)
 				{
-					DebugUtility._0024qdb("ActorBufActiveCondActiveSkillAttackEffect.CheckPassive m_damageFlag:{0}, condNoDamageFlag:{1}", damageInfo.m_damageFlag, _0024kg);
+					DebugUtility._0024VDb("ActorBufActiveCondActiveSkillAttackEffect.CheckPassive m_damageFlag:{0}, condNoDamageFlag:{1}", damageInfo.m_damageFlag, _0024kg);
 					return true;
 				}
 			}
@@ -226,22 +226,22 @@ public class ActorBufActiveCondActiveSkillAttackEffect : ActorBufActiveCondBase
 		return false;
 	}
 
-	private bool _0024sj(ActorBufBase _1, List<AttackInfo> _1)
+	private bool _0024sj(ActorBufBase p1, List<AttackInfo> p2)
 	{
-		if (_1 == null || _1._0024al() == null || _1 == null)
+		if (p1 == null || p1._0024al() == null || p2 == null)
 		{
 			return false;
 		}
-		BattleActorChar battleActorChar = _1._0024al();
+		BattleActorChar p3 = p1._0024al();
 		bool flag = false;
 		int num = 0;
-		foreach (AttackInfo item in _1)
+		foreach (AttackInfo item in p2)
 		{
 			if (item == null)
 			{
 				continue;
 			}
-			AttackEffectInfo attackEffectInfo = item._0024WyA(battleActorChar);
+			AttackEffectInfo attackEffectInfo = item._0024QYA(p3);
 			if (attackEffectInfo != null)
 			{
 				DamageInfo damageInfo = attackEffectInfo.m_damageInfo;
@@ -259,7 +259,7 @@ public class ActorBufActiveCondActiveSkillAttackEffect : ActorBufActiveCondBase
 		return false;
 	}
 
-	private bool _0024Sj(DamageInfo _1)
+	private bool _0024Sj(DamageInfo p1)
 	{
 		if (_0024Lg == 0)
 		{
@@ -267,7 +267,7 @@ public class ActorBufActiveCondActiveSkillAttackEffect : ActorBufActiveCondBase
 		}
 		if (_0024Lg == 1)
 		{
-			if (_1.m_isFromActiveSkill)
+			if (p1.m_isFromActiveSkill)
 			{
 				return true;
 			}
@@ -275,7 +275,7 @@ public class ActorBufActiveCondActiveSkillAttackEffect : ActorBufActiveCondBase
 		}
 		if (_0024Lg == 2)
 		{
-			if (_1.m_isFromActiveSkill)
+			if (p1.m_isFromActiveSkill)
 			{
 				return false;
 			}

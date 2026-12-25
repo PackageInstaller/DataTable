@@ -2,20 +2,20 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TearlessGateBufBattleCostFatigueFix : TearlessGateBufBase
 {
-	public TearlessGateBufBattleCostFatigueFix(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1)
-		: base(_1, _1, _1)
+	public TearlessGateBufBattleCostFatigueFix(int p1, IGamePlayerTearlessGateEnv p2, ITearlessGateBufOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	public void _0024FMc(ref int _1)
+	public void _0024Tnc(ref int p1)
 	{
-		if (_0024epe())
+		if (_0024tqe())
 		{
-			_1 += _0024gMc();
+			p1 += _0024unc();
 		}
 	}
 
-	public int _0024gMc()
+	public int _0024unc()
 	{
 		return Config.P1;
 	}

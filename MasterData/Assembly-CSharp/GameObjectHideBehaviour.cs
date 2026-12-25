@@ -8,34 +8,34 @@ public class GameObjectHideBehaviour : TimelineBehaviourEx
 {
 	private bool m_isPlayed;
 
-	public override void OnPlayableCreate(Playable _1)
+	public override void OnPlayableCreate(Playable p1)
 	{
-		base.OnPlayableCreate(_1);
+		base.OnPlayableCreate(p1);
 		m_isPlayed = false;
 	}
 
-	public override void OnBehaviourPause(Playable _1, FrameData _1)
+	public override void OnBehaviourPause(Playable p1, FrameData p2)
 	{
-		base.OnBehaviourPause(_1, _1);
+		base.OnBehaviourPause(p1, p2);
 		if (m_isPlayed)
 		{
 			GameObjectHideClip gameObjectHideClip = m_clip as GameObjectHideClip;
 			if (gameObjectHideClip != null)
 			{
-				Singleton<EventManager>.Instance._0024wNb(EventID.Timeline_GameObjectHide, gameObjectHideClip.m_type, _1: false);
+				Singleton<EventManager>.Instance._0024cOb(EventID.Timeline_GameObjectHide, gameObjectHideClip.m_type, p3: false);
 			}
 		}
 	}
 
-	public override void PrepareFrame(Playable _1, FrameData _1)
+	public override void PrepareFrame(Playable p1, FrameData p2)
 	{
-		base.PrepareFrame(_1, _1);
+		base.PrepareFrame(p1, p2);
 		if (!m_isPlayed)
 		{
 			GameObjectHideClip gameObjectHideClip = m_clip as GameObjectHideClip;
 			if (gameObjectHideClip != null)
 			{
-				Singleton<EventManager>.Instance._0024wNb(EventID.Timeline_GameObjectHide, gameObjectHideClip.m_type, _1: true);
+				Singleton<EventManager>.Instance._0024cOb(EventID.Timeline_GameObjectHide, gameObjectHideClip.m_type, p3: true);
 			}
 			m_isPlayed = true;
 		}

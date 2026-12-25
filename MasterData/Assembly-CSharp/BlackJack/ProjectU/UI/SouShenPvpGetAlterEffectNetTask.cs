@@ -28,10 +28,10 @@ public class SouShenPvpGetAlterEffectNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSouShenPvPAlterEffectAck -= OnAck;
 	}
 
-	private void OnAck(int _1, SouShenPVPAlterEffectInfo _1)
+	private void OnAck(int p1, SouShenPVPAlterEffectInfo p2)
 	{
-		Result = _1;
-		EffectInfo = _1;
+		Result = p1;
+		EffectInfo = p2;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

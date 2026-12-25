@@ -6,19 +6,19 @@ namespace BlackJack.ProjectU.Common;
 public class ShareBookPictureAlbumInfo
 {
 	[CompilerGenerated]
-	private Dictionary<int, bool> _0024DrA;
+	private Dictionary<int, bool> _0024WrA;
 
 	public Dictionary<int, bool> UnlockedActivitys
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024DrA;
+			return _0024WrA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024DrA = value;
+			_0024WrA = value;
 		}
 	}
 

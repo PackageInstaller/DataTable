@@ -45,54 +45,54 @@ public sealed class UnRealSeaItemUICtrl : UIControllerBase
 		m_btnClick.onClick.AddListener(OnClick);
 	}
 
-	public void SetCollapse(bool _1)
+	public void SetCollapse(bool p1)
 	{
 		_ = m_bIsLock;
 	}
 
-	public void Show(ConfigDataUnrealSeaInfo _1, bool _1 = false, bool _1 = false, bool _1 = false, bool _1 = false, bool _1 = false, bool _1 = false)
+	public void Show(ConfigDataUnrealSeaInfo p1, bool p2 = false, bool p3 = false, bool p4 = false, bool p5 = false, bool p6 = false, bool p7 = false)
 	{
-		m_imgGrey.SetSpriteSafely(AssetUtility.GetAsset<Sprite>(_1.ImageBefore));
-		m_imgLight.SetSpriteSafely(AssetUtility.GetAsset<Sprite>(_1.Image));
-		if (_1)
+		m_imgGrey.SetSpriteSafely(AssetUtility.GetAsset<Sprite>(p1.ImageBefore));
+		m_imgLight.SetSpriteSafely(AssetUtility.GetAsset<Sprite>(p1.Image));
+		if (p2)
 		{
-			m_uiState.SetToUIStateExtra("Grey", true);
+			m_uiState.SetToUIStateExtra("Grey", p2: true);
 		}
-		else if (_1)
+		else if (p3)
 		{
-			m_uiState.SetToUIStateExtra("Normal", true);
-		}
-		else
-		{
-			m_uiState.SetToUIStateExtra("Alpha", true);
-		}
-		m_Cfg = _1;
-		m_bIsLock = _1;
-		if (!m_bIsLock && !_1)
-		{
-			m_goRedMark.SetActiveSafely(_1 && !_1);
+			m_uiState.SetToUIStateExtra("Normal", p2: true);
 		}
 		else
 		{
-			m_goRedMark.SetActiveSafely(_1: false);
+			m_uiState.SetToUIStateExtra("Alpha", p2: true);
 		}
-		m_txtNum.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		m_Cfg = p1;
+		m_bIsLock = p2;
+		if (!m_bIsLock && !p7)
+		{
+			m_goRedMark.SetActiveSafely(p5 && !p6);
+		}
+		else
+		{
+			m_goRedMark.SetActiveSafely(p2: false);
+		}
+		m_txtNum.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
 	}
 
-	public void PlayShowState(float _1)
+	public void PlayShowState(float p1)
 	{
-		m_uiState.SetActiveSafely(_1: false);
+		m_uiState.SetActiveSafely(p2: false);
 		StopAllCoroutines();
-		StartCoroutine(DelayPlayState(_1));
+		StartCoroutine(DelayPlayState(p1));
 	}
 
-	private IEnumerator DelayPlayState(float _1)
+	private IEnumerator DelayPlayState(float p1)
 	{
-		if (_1 > 0f)
+		if (p1 > 0f)
 		{
-			yield return new WaitForSecondsRealtime(_1);
+			yield return new WaitForSecondsRealtime(p1);
 		}
-		m_uiState.SetActiveSafely(_1: true);
+		m_uiState.SetActiveSafely(p2: true);
 		m_uiShowState.SetToUIStateExtra("Show");
 	}
 

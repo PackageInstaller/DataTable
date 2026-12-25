@@ -18,139 +18,139 @@ public class SouShenBufBase
 
 	protected int m_triggerCount;
 
-	private PlayCardLock _0024cQ;
+	private PlayCardLock _0024mQ;
 
-	public SouShenBufBase(int _1, ISouShenBufEnv _1)
+	public SouShenBufBase(int p1, ISouShenBufEnv p2)
 	{
-		m_id = _1;
-		m_env = _1;
+		m_id = p1;
+		m_env = p2;
 		m_conf = ConfigDataLoader.Instance.GetConfigDataSouShenBufInfo(m_id);
-		PlayCardLock playCardLock = _1._0024KWC();
-		if (playCardLock._0024OKA())
+		PlayCardLock playCardLock = p2._0024lXC();
+		if (playCardLock._0024ElA())
 		{
-			_0024cQ = playCardLock;
-			_0024cQ._0024pKA(() =>
+			_0024mQ = playCardLock;
+			_0024mQ._0024flA(() =>
 			{
 				// Found self-referencing delegate construction. Abort transformation to avoid stack overflow.
-				_0024cQ._0024PKA(_0024NJA);
-				_0024cQ = null;
+				_0024mQ._0024FlA(_0024DkA);
+				_0024mQ = null;
 			});
 		}
-		_0024UvC();
+		_0024vwC();
 	}
 
-	public void _0024KJA(ISouShenBufOwner _1)
+	public void _0024AkA(ISouShenBufOwner p1)
 	{
-		m_owner = _1;
+		m_owner = p1;
 	}
 
-	public int _0024lJA()
+	public int _0024bkA()
 	{
 		return m_id;
 	}
 
-	public ConfigDataSouShenBufInfo _0024LJA()
+	public ConfigDataSouShenBufInfo _0024BkA()
 	{
 		return m_conf;
 	}
 
-	public ISouShenBufOwner _0024mJA()
+	public ISouShenBufOwner _0024ckA()
 	{
 		return m_owner;
 	}
 
-	public ISouShenBufEnv _0024MJA()
+	public ISouShenBufEnv _0024CkA()
 	{
 		return m_env;
 	}
 
-	public bool _0024nJA()
+	public bool _0024dkA()
 	{
-		if (_0024cQ == null)
+		if (_0024mQ == null)
 		{
 			return false;
 		}
-		return _0024cQ._0024OKA();
+		return _0024mQ._0024ElA();
 	}
 
-	private void _0024NJA()
+	private void _0024DkA()
 	{
 		// Found self-referencing delegate construction. Abort transformation to avoid stack overflow.
-		_0024cQ._0024PKA(_0024NJA);
-		_0024cQ = null;
+		_0024mQ._0024FlA(_0024DkA);
+		_0024mQ = null;
 	}
 
-	protected virtual void _0024UvC()
+	protected virtual void _0024vwC()
 	{
 		foreach (int activeCond in m_conf.ActiveConds)
 		{
-			SouShenBufActiveCondBase item = SouShenBufActiveCondFactory._0024kJA(ConfigDataLoader.Instance.GetConfigDataSouShenActiveCondInfo(activeCond));
+			SouShenBufActiveCondBase item = SouShenBufActiveCondFactory._0024akA(ConfigDataLoader.Instance.GetConfigDataSouShenActiveCondInfo(activeCond));
 			m_activeConds.Add(item);
 		}
 		m_activeConds.Sort();
 	}
 
-	public virtual bool _0024vvC()
+	public virtual bool _0024VwC()
 	{
 		foreach (SouShenBufActiveCondBase activeCond in m_activeConds)
 		{
 			try
 			{
-				if (!activeCond._0024uvC(this))
+				if (!activeCond._0024UwC(this))
 				{
 					return false;
 				}
 			}
 			catch (Exception ex)
 			{
-				DebugUtility._0024rdb("SouShenBufBase::CheckActiveConds exception:{0} bufFuncType:{1} bufId:{2}", ex, _0024LJA().BufType, _0024lJA());
+				DebugUtility._0024WDb("SouShenBufBase::CheckActiveConds exception:{0} bufFuncType:{1} bufId:{2}", ex, _0024BkA().BufType, _0024bkA());
 				return false;
 			}
 		}
 		return true;
 	}
 
-	public bool _0024oJA()
+	public bool _0024ekA()
 	{
-		if (_0024nJA())
+		if (_0024dkA())
 		{
 			return false;
 		}
-		if (_0024PJA())
+		if (_0024FkA())
 		{
 			return false;
 		}
-		if (!_0024vvC())
+		if (!_0024VwC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024OJA(BattleEvent _1)
+	public void _0024EkA(BattleEvent p1)
 	{
-		_0024VvC(_1);
+		_0024wwC(p1);
 		m_triggerCount++;
 	}
 
-	protected virtual void _0024VvC(BattleEvent _1)
+	protected virtual void _0024wwC(BattleEvent p1)
 	{
 	}
 
-	public virtual void _0024wvC()
+	public virtual void _0024WwC()
 	{
 	}
 
-	public virtual void _0024WvC()
+	public virtual void _0024xwC()
 	{
 	}
 
-	public bool _0024pJA()
+	public bool _0024fkA()
 	{
-		return _0024PJA();
+		return _0024FkA();
 	}
 
-	private bool _0024PJA()
+	private bool _0024FkA()
 	{
 		int triggerCount = m_conf.TriggerCount;
 		if (triggerCount == 0)
@@ -160,23 +160,23 @@ public class SouShenBufBase
 		return m_triggerCount >= triggerCount;
 	}
 
-	public bool _0024qJA()
+	public bool _0024gkA()
 	{
-		if (_0024mJA() == null)
+		if (_0024ckA() == null)
 		{
 			return false;
 		}
-		if (!_0024oJA())
+		if (!_0024ekA())
 		{
 			return false;
 		}
-		if (_0024LJA().BufType == SouShenBufType.SouShenBufType_Deathrattle)
+		if (_0024BkA().BufType == SouShenBufType.SouShenBufType_Deathrattle)
 		{
 			return true;
 		}
-		if (_0024LJA().TriggerConds.Count > 0)
+		if (_0024BkA().TriggerConds.Count > 0)
 		{
-			foreach (int triggerCond in _0024LJA().TriggerConds)
+			foreach (int triggerCond in _0024BkA().TriggerConds)
 			{
 				if (ConfigDataLoader.Instance.GetConfigDataSouShenTriggerCondInfo(triggerCond).TriggerStage == SouShenTriggerStage.SouShenTriggerStage_BufOwnerDead)
 				{

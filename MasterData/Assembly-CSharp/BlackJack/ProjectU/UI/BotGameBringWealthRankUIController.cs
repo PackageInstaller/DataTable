@@ -37,34 +37,34 @@ public class BotGameBringWealthRankUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_rankItemObj);
 		GameObjectUtility.AddControllerToGameObject<BotGameBringWealthRankItemUIController>(m_rankItemObj);
-		m_rankItemObj.SetActiveSafely(_1: false);
+		m_rankItemObj.SetActiveSafely(p2: false);
 		m_easyObjectPool.GetPoolInfoByName("Item").prefab = m_rankItemObj;
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("Item" != _1))
+		if (!("Item" != p1))
 		{
-			BotGameBringWealthRankItemUIController component = _1.GetComponent<BotGameBringWealthRankItemUIController>();
+			BotGameBringWealthRankItemUIController component = p2.GetComponent<BotGameBringWealthRankItemUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnItemNeedFill);
 			component.EventOnStrongCharBtnClick += OnUIItemStrongCharBtnClick;
 		}
 	}
 
-	public void UpdatePanel(RankingListInfo _1, Dictionary<string, int> _1)
+	public void UpdatePanel(RankingListInfo p1, Dictionary<string, int> p2)
 	{
-		m_rankInfo = _1;
-		m_userRankDic = _1;
-		m_scrollView.totalCount = _1?.PlayerList.Count ?? 0;
+		m_rankInfo = p1;
+		m_userRankDic = p2;
+		m_scrollView.totalCount = p1?.PlayerList.Count ?? 0;
 		m_scrollView.RefillCells();
 	}
 
-	protected virtual void OnItemNeedFill(UIControllerBase _1)
+	protected virtual void OnItemNeedFill(UIControllerBase p1)
 	{
-		BotGameBringWealthRankItemUIController botGameBringWealthRankItemUIController = _1 as BotGameBringWealthRankItemUIController;
+		BotGameBringWealthRankItemUIController botGameBringWealthRankItemUIController = p1 as BotGameBringWealthRankItemUIController;
 		if (!(botGameBringWealthRankItemUIController == null))
 		{
 			RankingListPlayerInfo rankingListPlayerInfo = m_rankInfo.PlayerList.get_Item(botGameBringWealthRankItemUIController.ItemIndex);
@@ -75,11 +75,11 @@ public class BotGameBringWealthRankUIController : UIControllerBase
 		}
 	}
 
-	protected void OnUIItemStrongCharBtnClick(UserSummary _1)
+	protected void OnUIItemStrongCharBtnClick(UserSummary p1)
 	{
 		if (EventOnPlayerStrongCharClick != null)
 		{
-			EventOnPlayerStrongCharClick(_1);
+			EventOnPlayerStrongCharClick(p1);
 		}
 	}
 }

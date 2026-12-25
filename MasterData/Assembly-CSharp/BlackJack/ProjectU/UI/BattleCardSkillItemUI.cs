@@ -16,30 +16,30 @@ public class BattleCardSkillItemUI : UIControllerBase
 	[AutoBind("./Icon", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_icon;
 
-	public void RefreshUI(int _1)
+	public void RefreshUI(int p1)
 	{
 		try
 		{
-			if (SBSectMechanismUIUtil.GetSkillType(_1) == SkillTypeEnum.PositiveSkill)
+			if (SBSectMechanismUIUtil.GetSkillType(p1) == SkillTypeEnum.PositiveSkill)
 			{
-				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1);
 				if (configDataSkillInfo == null)
 				{
-					m_mainUIState.SetToUIStateExtra("Empty", true);
+					m_mainUIState.SetToUIStateExtra("Empty", p2: true);
 					return;
 				}
-				m_mainUIState.SetToUIStateExtra("Skill", true);
+				m_mainUIState.SetToUIStateExtra("Skill", p2: true);
 				m_icon.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
 			}
 			else
 			{
-				ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
+				ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p1);
 				if (configDataPassiveSkillInfo == null)
 				{
-					m_mainUIState.SetToUIStateExtra("Empty", true);
+					m_mainUIState.SetToUIStateExtra("Empty", p2: true);
 					return;
 				}
-				m_mainUIState.SetToUIStateExtra("Passive", true);
+				m_mainUIState.SetToUIStateExtra("Passive", p2: true);
 				m_icon.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
 			}
 		}

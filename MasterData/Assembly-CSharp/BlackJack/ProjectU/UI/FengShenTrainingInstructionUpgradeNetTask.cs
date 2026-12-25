@@ -7,9 +7,9 @@ public class FengShenTrainingInstructionUpgradeNetTask : NetWorkTaskBase<FengShe
 {
 	private int m_instructionId;
 
-	public FengShenTrainingInstructionUpgradeNetTask(int _1)
+	public FengShenTrainingInstructionUpgradeNetTask(int p1)
 	{
-		m_instructionId = _1;
+		m_instructionId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -39,9 +39,9 @@ public class FengShenTrainingInstructionUpgradeNetTask : NetWorkTaskBase<FengShe
 		}
 	}
 
-	private void OnEventFengShenTrainingInstructionUpgrade(int _1, int _1)
+	private void OnEventFengShenTrainingInstructionUpgrade(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

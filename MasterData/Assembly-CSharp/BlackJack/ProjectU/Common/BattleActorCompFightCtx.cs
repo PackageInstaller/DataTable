@@ -6,13 +6,15 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class BattleActorCompFightCtx : BattleActorCompBase, IBattleActorCompFightCtx, IBattleActorComp, ICommonActorComp, IBattleActorFightCtx
 {
-	private int _0024rK;
-
 	private int _0024RK;
+
+	private int _0024sK;
 
 	protected IBattleActorCompPropertiesCalc m_compPropertiesCalc;
 
 	protected ICommonActorCompBasic m_compBasicCommon;
+
+	private bool _0024lnb;
 
 	protected int m_hpCurr;
 
@@ -28,85 +30,101 @@ public abstract class BattleActorCompFightCtx : BattleActorCompBase, IBattleActo
 
 	protected BattleActorAttackState m_attackState;
 
-	private bool _0024sK;
-
 	private bool _0024SK;
 
-	private BattleActorBase _0024tK;
+	private bool _0024tK;
 
-	private ActorSkillBase _0024TK;
+	private BattleActorBase _0024TK;
 
-	private bool _0024uK;
+	private ActorSkillBase _0024uK;
 
-	private BattleActorBase _0024UK;
+	private bool _0024UK;
 
-	private ActorFightState _0024vK = new ActorFightState();
+	private BattleActorBase _0024vK;
 
-	protected BattleActorCompFightCtx(IBattleActorCompOwner _1, int _1, int _1)
-		: base(_1)
+	private ActorFightState _0024VK = new ActorFightState();
+
+	public bool IsHpMaxRefreshPaused
 	{
-		_0024rK = _1;
-		if (_0024rK >= 10000)
+		get
 		{
-			_0024rK = 0;
+			return _0024lnb;
 		}
-		_0024RK = _1;
-		if (_0024RK < 0)
+		set
 		{
-			_0024RK = 1;
+			_0024lnb = value;
 		}
 	}
 
-	public override bool _0024dnC()
+	protected BattleActorCompFightCtx(IBattleActorCompOwner p1, int p2, int p3)
+		: base(p1)
 	{
-		if (!base._0024dnC())
+		_0024RK = p2;
+		if (_0024RK >= 10000)
+		{
+			_0024RK = 0;
+		}
+		_0024sK = p3;
+		if (_0024sK < 0)
+		{
+			_0024sK = 1;
+		}
+	}
+
+	public override bool _0024BoC()
+	{
+		if (!base._0024BoC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
-		m_compPropertiesCalc = m_owner._0024RsC();
-		m_compBasicCommon = m_owner._0024SGd();
-		m_compPropertiesCalc._0024HpC(delegate
+		m_compPropertiesCalc = m_owner._0024qtC();
+		m_compBasicCommon = m_owner._0024UHd();
+		m_compPropertiesCalc._0024gqC((int p1) =>
 		{
 		});
-		m_hpMax = _0024epC();
+		m_hpMax = _0024CqC();
 		m_oldHpMax = m_hpMax;
-		int num = _0024EpC();
-		if (_0024rK == 0)
+		int num = _0024dqC();
+		if (_0024RK == 0)
 		{
-			if (_0024RK == 0)
+			if (_0024sK == 0)
 			{
 				m_hpCurr = num;
 			}
 			else
 			{
-				m_hpCurr = Math.Min(_0024RK, num);
+				m_hpCurr = Math.Min(_0024sK, num);
 			}
 		}
 		else
 		{
-			m_hpCurr = (int)(long)((Fix64)num * ((Fix64)_0024rK / Formula.Fix64_10000));
+			m_hpCurr = (int)(long)((Fix64)num * ((Fix64)_0024RK / Formula.Fix64_10000));
 		}
 		m_initHp = m_hpCurr;
 		return true;
 	}
 
-	public int _0024zFC()
+	public int _0024UGC()
 	{
 		return m_hpMax;
 	}
 
-	public virtual bool _0024rfC()
+	public virtual bool _0024MgC()
 	{
-		m_hpMax = _0024epC();
+		if (_0024lnb)
+		{
+			return false;
+		}
+		m_hpMax = _0024CqC();
 		if (m_hpMax != m_oldHpMax)
 		{
 			int num = (int)(long)((Fix64)m_hpCurr / (Fix64)m_oldHpMax * Formula.Fix64_10000);
@@ -121,22 +139,22 @@ public abstract class BattleActorCompFightCtx : BattleActorCompBase, IBattleActo
 				m_hpCurr = m_hpMax;
 			}
 			m_oldHpMax = m_hpMax;
-			_0024cw();
+			_0024Dw();
 			return true;
 		}
 		return false;
 	}
 
-	private void _0024cw()
+	private void _0024Dw()
 	{
-		IBattleActorCompShield battleActorCompShield = ((BattleActorChar)m_owner)._0024JJC();
+		IBattleActorCompShield battleActorCompShield = ((BattleActorChar)m_owner)._0024hKC();
 		if (!(battleActorCompShield is BattleActorCompFakeShield))
 		{
-			battleActorCompShield._0024ZjC();
+			battleActorCompShield._0024XkC();
 		}
 	}
 
-	public int _0024cpC()
+	public int _0024AqC()
 	{
 		return m_oldHpMax;
 	}
@@ -148,175 +166,175 @@ public abstract class BattleActorCompFightCtx : BattleActorCompBase, IBattleActo
 
 	public int GetHpPercent()
 	{
-		return (int)(long)((Fix64)GetCurrHp() / (Fix64)_0024zFC() * Formula.Fix64_10000);
+		return (int)(long)((Fix64)GetCurrHp() / (Fix64)_0024UGC() * Formula.Fix64_10000);
 	}
 
-	public void _0024ZFC(int _1)
+	public void _0024vGC(int p1)
 	{
-		int val = (int)(long)Fix64.Floor(new Fix64(_0024zFC()) * (new Fix64(_1) / Formula.Fix64_10000));
+		int val = (int)(long)Fix64.Floor(new Fix64(_0024UGC()) * (new Fix64(p1) / Formula.Fix64_10000));
 		m_hpCurr = Math.Max(val, 1);
 	}
 
-	public void _0024agC(int _1)
+	public void _0024VGC(int p1)
 	{
-		m_hpCurr = _1;
+		m_hpCurr = p1;
 	}
 
-	public int _0024AgC()
+	public int _0024wGC()
 	{
-		IBattleActorCompShield battleActorCompShield = ((BattleActorChar)m_owner)._0024JJC();
-		if (battleActorCompShield == null || !battleActorCompShield._0024VjC())
+		IBattleActorCompShield battleActorCompShield = ((BattleActorChar)m_owner)._0024hKC();
+		if (battleActorCompShield == null || !battleActorCompShield._0024TkC())
 		{
 			return 0;
 		}
-		return battleActorCompShield._0024XjC();
+		return battleActorCompShield._0024VkC();
 	}
 
-	public int _0024bgC()
+	public int _0024WGC()
 	{
 		return m_initHp;
 	}
 
-	public BattleActorAttackState _0024BgC()
+	public BattleActorAttackState _0024xGC()
 	{
 		return m_attackState;
 	}
 
-	public void _0024cgC(BattleActorAttackState _1)
+	public void _0024XGC(BattleActorAttackState p1)
 	{
-		m_attackState = _1;
+		m_attackState = p1;
 	}
 
-	public bool _0024CgC()
-	{
-		return _0024sK;
-	}
-
-	public void _0024dgC(bool _1)
-	{
-		_0024sK = _1;
-	}
-
-	public abstract void _0024DgC(DamageInfo _1);
-
-	public abstract int _0024egC(HealInfo _1, bool _1 = false);
-
-	public abstract int _0024EgC(HealInfo _1);
-
-	public abstract void _0024fgC(BattleActorBase _1, DamageSourceInfo _1);
-
-	public bool _0024FgC()
+	public bool _0024yGC()
 	{
 		return _0024SK;
 	}
 
-	public BattleActorBase _0024ggC()
+	public void _0024YGC(bool p1)
+	{
+		_0024SK = p1;
+	}
+
+	public abstract void _0024zGC(DamageInfo p1);
+
+	public abstract int _0024ahC(HealInfo p1, bool p2 = false);
+
+	public abstract int _0024AhC(HealInfo p1);
+
+	public abstract void _0024bhC(BattleActorBase p1, DamageSourceInfo p2);
+
+	public bool _0024BhC()
 	{
 		return _0024tK;
 	}
 
-	public ActorSkillBase _0024GgC()
+	public BattleActorBase _0024chC()
 	{
 		return _0024TK;
 	}
 
-	public bool _0024hgC()
+	public ActorSkillBase _0024ChC()
 	{
 		return _0024uK;
 	}
 
-	public BattleActorBase _0024HgC()
+	public bool _0024dhC()
 	{
 		return _0024UK;
 	}
 
-	public void _0024igC(ActorSkillBase _1, BattleActorBase _1)
-	{
-		_0024TK = _1;
-		_0024SK = true;
-		_0024tK = _1;
-	}
-
-	public void _0024IgC(ActorSkillBase _1, BattleActorBase _1)
-	{
-		_0024TK = _1;
-		_0024uK = true;
-		_0024UK = _1;
-	}
-
-	public void _0024jgC()
-	{
-		_0024SK = false;
-		_0024uK = false;
-		_0024UK = null;
-		_0024tK = null;
-		_0024TK = null;
-	}
-
-	public void _0024JgC()
-	{
-		_0024SK = false;
-		_0024uK = false;
-		_0024UK = null;
-		_0024tK = null;
-	}
-
-	public FightCtx _0024kgC()
-	{
-		return m_env._0024Udd();
-	}
-
-	public ActorFightState _0024KgC()
+	public BattleActorBase _0024DhC()
 	{
 		return _0024vK;
 	}
 
-	public void _0024lgC()
+	public void _0024ehC(ActorSkillBase p1, BattleActorBase p2)
 	{
-		_0024vK._0024bYA(m_owner as BattleActorBase);
+		_0024uK = p1;
+		_0024tK = true;
+		_0024TK = p2;
 	}
 
-	public ActorSkillBase _0024LgC()
+	public void _0024EhC(ActorSkillBase p1, BattleActorBase p2)
 	{
-		return m_env._0024Xdd();
+		_0024uK = p1;
+		_0024UK = true;
+		_0024vK = p2;
 	}
 
-	public BattleActorSnapshotStatistics _0024PFC()
+	public void _0024fhC()
+	{
+		_0024tK = false;
+		_0024UK = false;
+		_0024vK = null;
+		_0024TK = null;
+		_0024uK = null;
+	}
+
+	public void _0024FhC()
+	{
+		_0024tK = false;
+		_0024UK = false;
+		_0024vK = null;
+		_0024TK = null;
+	}
+
+	public FightCtx _0024ghC()
+	{
+		return m_env._0024Wed();
+	}
+
+	public ActorFightState _0024GhC()
+	{
+		return _0024VK;
+	}
+
+	public void _0024hhC()
+	{
+		_0024VK._0024vYA(m_owner as BattleActorBase);
+	}
+
+	public ActorSkillBase _0024HhC()
+	{
+		return m_env._0024Zed();
+	}
+
+	public BattleActorSnapshotStatistics _0024lGC()
 	{
 		return new BattleActorSnapshotStatistics
 		{
-			CharId = m_compBasicCommon._0024MIC(),
-			ActorId = m_compBasicCtx._0024AFC(),
+			CharId = m_compBasicCommon._0024IJC(),
+			ActorId = m_compBasicCtx._0024wgC(),
 			Hp = GetCurrHp(),
-			Shield = _0024AgC(),
-			Location = m_compBasicCtx._0024lFC()
+			Shield = _0024wGC(),
+			Location = m_compBasicCtx._0024GGC()
 		};
 	}
 
-	public void _0024CpC(int _1)
+	public void _0024bqC(int p1)
 	{
-		m_hpCurr = _1;
+		m_hpCurr = p1;
 	}
 
-	public void _0024dpC(Fix64 _1)
+	public void _0024BqC(Fix64 p1)
 	{
-		m_hpCurr = (int)(long)((Fix64)m_hpCurr * ((Formula.Fix64_10000 + _1) / Formula.Fix64_10000));
-		if (m_hpCurr > _0024zFC())
+		m_hpCurr = (int)(long)((Fix64)m_hpCurr * ((Formula.Fix64_10000 + p1) / Formula.Fix64_10000));
+		if (m_hpCurr > _0024UGC())
 		{
-			m_hpCurr = _0024zFC();
+			m_hpCurr = _0024UGC();
 		}
 	}
 
-	public void _0024DpC()
+	public void _0024cqC()
 	{
 		m_initHp = m_hpCurr;
 	}
 
-	protected void _0024Cw(int _1)
+	protected void _0024ew(int p1)
 	{
 	}
 
-	protected abstract int _0024epC();
+	protected abstract int _0024CqC();
 
-	protected abstract int _0024EpC();
+	protected abstract int _0024dqC();
 }

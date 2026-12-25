@@ -55,22 +55,22 @@ public class LTBFSignItemUICtroller : UIControllerBase
 		m_itemBtn.AddClickListener(OnItemClick);
 	}
 
-	public void SetItemInfo(BagItem _1, ConfigDataBackFlowActivity _1, ActivityParam _1)
+	public void SetItemInfo(BagItem p1, ConfigDataBackFlowActivity p2, ActivityParam p3)
 	{
-		m_reward = _1;
-		m_backFlowInfo = _1;
-		m_param = _1;
-		UIUtility.SetItemIcon(m_itemImg, _1.m_itemId, _1.m_type);
-		m_itemCount.SetTextSafely(_1.m_count);
-		m_canGet = OperateBackFlowUtil.CanSignGetReward(_1, _1);
-		bool flag = OperateBackFlowUtil.HaveSignGotExReward(_1, _1);
-		bool flag2 = OperateBackFlowUtil.HaveSignGotReward(_1, _1);
-		RewardState rewardState = (OperateBackFlowUtil.IsSignGotAllRewards(_1, _1) ? RewardState.Got : (m_canGet ? RewardState.CanGet : RewardState.Normal));
+		m_reward = p1;
+		m_backFlowInfo = p2;
+		m_param = p3;
+		UIUtility.SetItemIcon(m_itemImg, p1.m_itemId, p1.m_type);
+		m_itemCount.SetTextSafely(p1.m_count);
+		m_canGet = OperateBackFlowUtil.CanSignGetReward(p2, p3);
+		bool flag = OperateBackFlowUtil.HaveSignGotExReward(p2, p3);
+		bool flag2 = OperateBackFlowUtil.HaveSignGotReward(p2, p3);
+		RewardState rewardState = (OperateBackFlowUtil.IsSignGotAllRewards(p2, p3) ? RewardState.Got : (m_canGet ? RewardState.CanGet : RewardState.Normal));
 		m_itemState.SetToUIStateExtra(rewardState.ToString());
 		bool flag3 = OperateBackFlowUtil.IsSignMonthCardValid();
 		m_dailyGroupTipTrans.SetActiveSafely(m_canGet && !flag2);
-		m_dubleGroupTipTrans.SetActiveSafely(((m_canGet && !flag) & flag2) && OperateBackFlowUtil.IsSignExRewardValid(_1));
-		bool flag4 = _1.P2 == 1;
+		m_dubleGroupTipTrans.SetActiveSafely(((m_canGet && !flag) & flag2) && OperateBackFlowUtil.IsSignExRewardValid(p3));
+		bool flag4 = p3.P2 == 1;
 		m_doubleStateCtrl.SetActiveSafely(flag4);
 		if (flag4)
 		{

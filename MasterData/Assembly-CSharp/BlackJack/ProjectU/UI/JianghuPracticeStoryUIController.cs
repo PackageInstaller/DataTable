@@ -133,41 +133,41 @@ public class JianghuPracticeStoryUIController : UIControllerBase
 
 	public void HideBG()
 	{
-		m_bgSpineRoot.SetActiveSafely(_1: false);
-		m_mapRoot.SetActiveSafely(_1: false);
+		m_bgSpineRoot.SetActiveSafely(p2: false);
+		m_mapRoot.SetActiveSafely(p2: false);
 	}
 
-	public RectTransform GetPathPoint(int _1)
+	public RectTransform GetPathPoint(int p1)
 	{
 		if (m_mapCtrl != null)
 		{
-			return m_mapCtrl.GetPathPoint(_1);
+			return m_mapCtrl.GetPathPoint(p1);
 		}
 		return null;
 	}
 
-	public void CreateMap(string _1, string _1, string _1)
+	public void CreateMap(string p1, string p2, string p3)
 	{
-		if (!(m_mapCtrl != null) || !(m_mapCtrl.ResPath == _1))
+		if (!(m_mapCtrl != null) || !(m_mapCtrl.ResPath == p1))
 		{
 			ClearRes();
-			GameObject asset = AssetUtility.GetAsset<GameObject>(_1);
+			GameObject asset = AssetUtility.GetAsset<GameObject>(p1);
 			if (asset != null)
 			{
-				GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, MapRoot.transform);
-				m_mapCtrl = GameObjectUtility.AddControllerToGameObject<JianghuPracticeStoryMapUIController>(gameObject);
-				m_mapCtrl.ResPath = _1;
+				GameObject p4 = GameObjectInstanteUtil.Instantiate(asset, MapRoot.transform);
+				m_mapCtrl = GameObjectUtility.AddControllerToGameObject<JianghuPracticeStoryMapUIController>(p4);
+				m_mapCtrl.ResPath = p1;
 				m_mapCtrl.EventOnPathPointClick += OnPathPointClick;
 				m_mapCtrl.EventOnAchievementButtonClick += OnAchievementButtonClick;
 				m_mapCtrl.SetButtonClickListener("m_descButton", OnDescButtonClick);
 			}
-			GameObject asset2 = AssetUtility.GetAsset<GameObject>(_1);
+			GameObject asset2 = AssetUtility.GetAsset<GameObject>(p2);
 			if (asset2 != null)
 			{
 				m_bgSpine = UnityEngine.Object.Instantiate(asset2, BgSpineRoot.transform);
 				m_bgSpine.transform.localPosition = Vector3.zero;
 			}
-			GameObject asset3 = AssetUtility.GetAsset<GameObject>(_1);
+			GameObject asset3 = AssetUtility.GetAsset<GameObject>(p3);
 			if (asset3 != null)
 			{
 				m_challengeBGSpine = UnityEngine.Object.Instantiate(asset3, BgSpineRoot.transform);
@@ -184,84 +184,84 @@ public class JianghuPracticeStoryUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public virtual void UpdatePanel(CliqueChallengeMode _1, int _1, int _1)
+	public virtual void UpdatePanel(CliqueChallengeMode p1, int p2, int p3)
 	{
-		m_bgSpineRoot.SetActiveSafely(_1: true);
-		m_mapRoot.SetActiveSafely(_1: true);
-		m_challengeTimeRoot.SetActiveSafely(JianghuPracticeUtil.IsShowChallengeTime(_1));
+		m_bgSpineRoot.SetActiveSafely(p2: true);
+		m_mapRoot.SetActiveSafely(p2: true);
+		m_challengeTimeRoot.SetActiveSafely(JianghuPracticeUtil.IsShowChallengeTime(p1));
 		m_currencyCtrl.Refresh();
-		m_eventDetailButton.SetActiveSafely(_1 == CliqueChallengeMode.CliqueChallengeMode_Normal && JianghuPracticeUtil.HasEventPass(_1));
-		m_rankButton.SetActiveSafely(JianghuPracticeUtil.SwitchCliqueChallengeTypeToRankType(_1) != RankingListType.RankingListType_None && JianghuPracticeUtil.IsRankShow(_1));
-		m_juHuaRankBtn.SetActiveSafely(JianghuPracticeUtil.SwitchCliqueChallengeTypeToRankType(_1) != RankingListType.RankingListType_None && (JianghuPracticeUtil.GetFaBaoEnergyActivityId(CliqueChallengeMode.CliqueChallengeMode_Normal, _1) != 0 || JianghuPracticeUtil.GetFaBaoEnergyActivityId(CliqueChallengeMode.CliqueChallengeMode_Challenge, _1) != 0));
-		m_normalLevelButtonStateCtrl.SetToUIStateExtra((_1 == CliqueChallengeMode.CliqueChallengeMode_Normal) ? "Active" : "Inactive", false, false);
-		m_challengeLevelButtonStateCtrl.SetToUIStateExtra((_1 == CliqueChallengeMode.CliqueChallengeMode_Challenge) ? "Active" : "Inactive", false, false);
-		m_changeGroup.SetActiveSafely(JianghuPracticeUtil.HasChallengeMode(_1));
-		UpdateEventOrBattleButton(_1, _1);
-		m_bgSpine.SetActiveSafely(_1 == CliqueChallengeMode.CliqueChallengeMode_Normal);
-		m_challengeBGSpine.SetActiveSafely(_1 == CliqueChallengeMode.CliqueChallengeMode_Challenge);
-		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(_1);
+		m_eventDetailButton.SetActiveSafely(p1 == CliqueChallengeMode.CliqueChallengeMode_Normal && JianghuPracticeUtil.HasEventPass(p2));
+		m_rankButton.SetActiveSafely(JianghuPracticeUtil.SwitchCliqueChallengeTypeToRankType(p2) != RankingListType.RankingListType_None && JianghuPracticeUtil.IsRankShow(p2));
+		m_juHuaRankBtn.SetActiveSafely(JianghuPracticeUtil.SwitchCliqueChallengeTypeToRankType(p2) != RankingListType.RankingListType_None && (JianghuPracticeUtil.GetFaBaoEnergyActivityId(CliqueChallengeMode.CliqueChallengeMode_Normal, p2) != 0 || JianghuPracticeUtil.GetFaBaoEnergyActivityId(CliqueChallengeMode.CliqueChallengeMode_Challenge, p2) != 0));
+		m_normalLevelButtonStateCtrl.SetToUIStateExtra((p1 == CliqueChallengeMode.CliqueChallengeMode_Normal) ? "Active" : "Inactive", p2: false, p3: false);
+		m_challengeLevelButtonStateCtrl.SetToUIStateExtra((p1 == CliqueChallengeMode.CliqueChallengeMode_Challenge) ? "Active" : "Inactive", p2: false, p3: false);
+		m_changeGroup.SetActiveSafely(JianghuPracticeUtil.HasChallengeMode(p2));
+		UpdateEventOrBattleButton(p1, p3);
+		m_bgSpine.SetActiveSafely(p1 == CliqueChallengeMode.CliqueChallengeMode_Normal);
+		m_challengeBGSpine.SetActiveSafely(p1 == CliqueChallengeMode.CliqueChallengeMode_Challenge);
+		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(p2);
 		m_equipSeparatorButton.SetActiveSafely(configDataCliqueChallengeCliqueInfo.EquipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow);
-		UpdateFaBaoEnergyActivityInfo(_1, _1);
+		UpdateFaBaoEnergyActivityInfo(p1, p2);
 	}
 
-	public void UpdateFaBaoEnergyActivityInfo(CliqueChallengeMode _1, int _1)
+	public void UpdateFaBaoEnergyActivityInfo(CliqueChallengeMode p1, int p2)
 	{
-		int faBaoEnergyActivityId = JianghuPracticeUtil.GetFaBaoEnergyActivityId(_1, _1);
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(faBaoEnergyActivityId);
+		int faBaoEnergyActivityId = JianghuPracticeUtil.GetFaBaoEnergyActivityId(p1, p2);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(faBaoEnergyActivityId);
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		m_faBaoEnergyRoot.SetActiveSafely(faBaoEnergyActivityId != 0);
-		if (faBaoEnergyActivityId != 0 && iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024sIe() > currServerTime)
+		if (faBaoEnergyActivityId != 0 && iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024hke() > currServerTime)
 		{
-			m_faBaoEnergyRoot.SetActiveSafely(_1: true);
-			m_faBaoEnergyText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JianghuFaBaoTimeTip), UIUtility.TimeSpanToString(iLBOperationalActivityBase._0024sIe() - currServerTime)));
+			m_faBaoEnergyRoot.SetActiveSafely(p2: true);
+			m_faBaoEnergyText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_JianghuFaBaoTimeTip), UIUtility.TimeSpanToString(iLBOperationalActivityBase._0024hke() - currServerTime)));
 		}
 		else
 		{
-			m_faBaoEnergyRoot.SetActiveSafely(_1: false);
+			m_faBaoEnergyRoot.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void UpdateMap(CliqueChallengeMode _1, int _1, int _1)
+	public void UpdateMap(CliqueChallengeMode p1, int p2, int p3)
 	{
-		m_mapCtrl.UpdateMap(_1, _1, _1);
+		m_mapCtrl.UpdateMap(p2, p3, p1);
 	}
 
-	public void SetPathPointSelect(CliqueChallengeMode _1, int _1)
+	public void SetPathPointSelect(CliqueChallengeMode p1, int p2)
 	{
-		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(_1);
-		m_mapCtrl.ShowOrHidePathPointDesc(configDataCliqueChallengeLevelInfo != null, _1);
+		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(p2);
+		m_mapCtrl.ShowOrHidePathPointDesc(configDataCliqueChallengeLevelInfo != null, p2);
 	}
 
-	public void SwitchPathPointDescState(int _1)
+	public void SwitchPathPointDescState(int p1)
 	{
-		m_mapCtrl.SwitchPathPointDescState(_1);
+		m_mapCtrl.SwitchPathPointDescState(p1);
 	}
 
-	private void UpdateEventOrBattleButton(CliqueChallengeMode _1, int _1)
+	private void UpdateEventOrBattleButton(CliqueChallengeMode p1, int p2)
 	{
-		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(_1);
+		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(p2);
 		if (configDataCliqueChallengeLevelInfo != null)
 		{
-			int num = ((!JianghuPracticeUtil.IsLevelPass(_1)) ? configDataCliqueChallengeLevelInfo.EnergyCost : 0);
+			int num = ((!JianghuPracticeUtil.IsLevelPass(p2)) ? configDataCliqueChallengeLevelInfo.EnergyCost : 0);
 			m_rightButtonStateCtrl.SetToUIStateExtra("Close");
-			if (JianghuPracticeUtil.IsLevelPass(_1) && (configDataCliqueChallengeLevelInfo.LevelType == CliqueChallengeLevelType.CliqueChallengeLevelType_NormalBattle || configDataCliqueChallengeLevelInfo.LevelType == CliqueChallengeLevelType.CliqueChallengeLevelType_ChallengeBattle))
+			if (JianghuPracticeUtil.IsLevelPass(p2) && (configDataCliqueChallengeLevelInfo.LevelType == CliqueChallengeLevelType.CliqueChallengeLevelType_NormalBattle || configDataCliqueChallengeLevelInfo.LevelType == CliqueChallengeLevelType.CliqueChallengeLevelType_ChallengeBattle))
 			{
 				m_rightButtonStateCtrl.SetToUIStateExtra("RechallengeButton");
 				m_reChallengeEnergyText.text = num.ToString();
 			}
-			else if (!JianghuPracticeUtil.IsLevelPass(_1) && configDataCliqueChallengeLevelInfo.LevelType == CliqueChallengeLevelType.CliqueChallengeLevelType_NormalEvent)
+			else if (!JianghuPracticeUtil.IsLevelPass(p2) && configDataCliqueChallengeLevelInfo.LevelType == CliqueChallengeLevelType.CliqueChallengeLevelType_NormalEvent)
 			{
 				m_rightButtonStateCtrl.SetToUIStateExtra("EventButton");
 			}
-			else if (!JianghuPracticeUtil.IsLevelPass(_1) && (configDataCliqueChallengeLevelInfo.LevelType == CliqueChallengeLevelType.CliqueChallengeLevelType_NormalBattle || configDataCliqueChallengeLevelInfo.LevelType == CliqueChallengeLevelType.CliqueChallengeLevelType_ChallengeBattle))
+			else if (!JianghuPracticeUtil.IsLevelPass(p2) && (configDataCliqueChallengeLevelInfo.LevelType == CliqueChallengeLevelType.CliqueChallengeLevelType_NormalBattle || configDataCliqueChallengeLevelInfo.LevelType == CliqueChallengeLevelType.CliqueChallengeLevelType_ChallengeBattle))
 			{
 				m_rightButtonStateCtrl.SetToUIStateExtra("ChallengeButton");
-				m_challengeButtonStateCtrl.SetToUIStateExtra((_1 == CliqueChallengeMode.CliqueChallengeMode_Challenge) ? "Challenge" : "Normal");
+				m_challengeButtonStateCtrl.SetToUIStateExtra((p1 == CliqueChallengeMode.CliqueChallengeMode_Challenge) ? "Challenge" : "Normal");
 				m_challengeEnergyText.text = num.ToString();
 			}
 		}
@@ -271,9 +271,9 @@ public class JianghuPracticeStoryUIController : UIControllerBase
 		}
 	}
 
-	public void PlayActorMove(int _1, Action _1 = null)
+	public void PlayActorMove(int p1, Action p2 = null)
 	{
-		m_mapCtrl.PlayActorMove(_1, _1);
+		m_mapCtrl.PlayActorMove(p1, p2);
 	}
 
 	public virtual void ClearRes()
@@ -295,11 +295,11 @@ public class JianghuPracticeStoryUIController : UIControllerBase
 		}
 	}
 
-	private void OnPathPointClick(int _1)
+	private void OnPathPointClick(int p1)
 	{
 		if (EventOnPathPointClick != null)
 		{
-			EventOnPathPointClick(_1);
+			EventOnPathPointClick(p1);
 		}
 	}
 
@@ -311,7 +311,7 @@ public class JianghuPracticeStoryUIController : UIControllerBase
 		}
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		if (EventOnDescButtonClick != null)
 		{

@@ -298,32 +298,32 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPeakArenaNewPublicHeroPoolInfo(ConfigDataPeakArenaNewPublicHeroPoolInfo _1)
+	public ConfigDataPeakArenaNewPublicHeroPoolInfo(ConfigDataPeakArenaNewPublicHeroPoolInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Level_ = _1.Level_;
-		Star_ = _1.Star_;
-		CurrentSkin_ = _1.CurrentSkin_;
-		KillEffectId_ = _1.KillEffectId_;
-		SkillIdList_ = _1.SkillIdList_.Clone();
-		PassiveSkillIdList_ = _1.PassiveSkillIdList_.Clone();
-		EquipList_ = _1.EquipList_.Clone();
-		WeaponLevel_ = _1.WeaponLevel_;
-		WeaponGrade_ = _1.WeaponGrade_;
-		WeaponSoulItemList_ = _1.WeaponSoulItemList_.Clone();
-		StargazingStepInfoList_ = _1.StargazingStepInfoList_.Clone();
-		BigStarStepInfoList_ = _1.BigStarStepInfoList_.Clone();
-		SelectBigStarStepId_ = _1.SelectBigStarStepId_;
-		InnerPower_ = _1.InnerPower_.Clone();
-		InnerForcePoint_ = _1.InnerForcePoint_;
-		InnerForceSkillIdList_ = _1.InnerForceSkillIdList_.Clone();
-		InnerForcePassiveSkillIdList_ = _1.InnerForcePassiveSkillIdList_.Clone();
-		InnerForcePropertiesList_ = _1.InnerForcePropertiesList_.Clone();
-		FetterInfoList_ = _1.FetterInfoList_.Clone();
-		StarCrystalInfoList_ = _1.StarCrystalInfoList_.Clone();
-		DivineWeaponInfoList_ = _1.DivineWeaponInfoList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Level_ = p1.Level_;
+		Star_ = p1.Star_;
+		CurrentSkin_ = p1.CurrentSkin_;
+		KillEffectId_ = p1.KillEffectId_;
+		SkillIdList_ = p1.SkillIdList_.Clone();
+		PassiveSkillIdList_ = p1.PassiveSkillIdList_.Clone();
+		EquipList_ = p1.EquipList_.Clone();
+		WeaponLevel_ = p1.WeaponLevel_;
+		WeaponGrade_ = p1.WeaponGrade_;
+		WeaponSoulItemList_ = p1.WeaponSoulItemList_.Clone();
+		StargazingStepInfoList_ = p1.StargazingStepInfoList_.Clone();
+		BigStarStepInfoList_ = p1.BigStarStepInfoList_.Clone();
+		SelectBigStarStepId_ = p1.SelectBigStarStepId_;
+		InnerPower_ = p1.InnerPower_.Clone();
+		InnerForcePoint_ = p1.InnerForcePoint_;
+		InnerForceSkillIdList_ = p1.InnerForceSkillIdList_.Clone();
+		InnerForcePassiveSkillIdList_ = p1.InnerForcePassiveSkillIdList_.Clone();
+		InnerForcePropertiesList_ = p1.InnerForcePropertiesList_.Clone();
+		FetterInfoList_ = p1.FetterInfoList_.Clone();
+		StarCrystalInfoList_ = p1.StarCrystalInfoList_.Clone();
+		DivineWeaponInfoList_ = p1.DivineWeaponInfoList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -333,111 +333,111 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPeakArenaNewPublicHeroPoolInfo);
+		return Equals(p1 as ConfigDataPeakArenaNewPublicHeroPoolInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPeakArenaNewPublicHeroPoolInfo _1)
+	public bool Equals(ConfigDataPeakArenaNewPublicHeroPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Star != _1.Star)
+		if (Star != p1.Star)
 		{
 			return false;
 		}
-		if (CurrentSkin != _1.CurrentSkin)
+		if (CurrentSkin != p1.CurrentSkin)
 		{
 			return false;
 		}
-		if (KillEffectId != _1.KillEffectId)
+		if (KillEffectId != p1.KillEffectId)
 		{
 			return false;
 		}
-		if (!SkillIdList_.Equals(_1.SkillIdList_))
+		if (!SkillIdList_.Equals(p1.SkillIdList_))
 		{
 			return false;
 		}
-		if (!PassiveSkillIdList_.Equals(_1.PassiveSkillIdList_))
+		if (!PassiveSkillIdList_.Equals(p1.PassiveSkillIdList_))
 		{
 			return false;
 		}
-		if (!EquipList_.Equals(_1.EquipList_))
+		if (!EquipList_.Equals(p1.EquipList_))
 		{
 			return false;
 		}
-		if (WeaponLevel != _1.WeaponLevel)
+		if (WeaponLevel != p1.WeaponLevel)
 		{
 			return false;
 		}
-		if (WeaponGrade != _1.WeaponGrade)
+		if (WeaponGrade != p1.WeaponGrade)
 		{
 			return false;
 		}
-		if (!WeaponSoulItemList_.Equals(_1.WeaponSoulItemList_))
+		if (!WeaponSoulItemList_.Equals(p1.WeaponSoulItemList_))
 		{
 			return false;
 		}
-		if (!StargazingStepInfoList_.Equals(_1.StargazingStepInfoList_))
+		if (!StargazingStepInfoList_.Equals(p1.StargazingStepInfoList_))
 		{
 			return false;
 		}
-		if (!BigStarStepInfoList_.Equals(_1.BigStarStepInfoList_))
+		if (!BigStarStepInfoList_.Equals(p1.BigStarStepInfoList_))
 		{
 			return false;
 		}
-		if (SelectBigStarStepId != _1.SelectBigStarStepId)
+		if (SelectBigStarStepId != p1.SelectBigStarStepId)
 		{
 			return false;
 		}
-		if (!InnerPower_.Equals(_1.InnerPower_))
+		if (!InnerPower_.Equals(p1.InnerPower_))
 		{
 			return false;
 		}
-		if (InnerForcePoint != _1.InnerForcePoint)
+		if (InnerForcePoint != p1.InnerForcePoint)
 		{
 			return false;
 		}
-		if (!InnerForceSkillIdList_.Equals(_1.InnerForceSkillIdList_))
+		if (!InnerForceSkillIdList_.Equals(p1.InnerForceSkillIdList_))
 		{
 			return false;
 		}
-		if (!InnerForcePassiveSkillIdList_.Equals(_1.InnerForcePassiveSkillIdList_))
+		if (!InnerForcePassiveSkillIdList_.Equals(p1.InnerForcePassiveSkillIdList_))
 		{
 			return false;
 		}
-		if (!InnerForcePropertiesList_.Equals(_1.InnerForcePropertiesList_))
+		if (!InnerForcePropertiesList_.Equals(p1.InnerForcePropertiesList_))
 		{
 			return false;
 		}
-		if (!FetterInfoList_.Equals(_1.FetterInfoList_))
+		if (!FetterInfoList_.Equals(p1.FetterInfoList_))
 		{
 			return false;
 		}
-		if (!StarCrystalInfoList_.Equals(_1.StarCrystalInfoList_))
+		if (!StarCrystalInfoList_.Equals(p1.StarCrystalInfoList_))
 		{
 			return false;
 		}
-		if (!DivineWeaponInfoList_.Equals(_1.DivineWeaponInfoList_))
+		if (!DivineWeaponInfoList_.Equals(p1.DivineWeaponInfoList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -507,69 +507,69 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Level);
 		}
 		if (Star != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Star);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Star);
 		}
 		if (CurrentSkin != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CurrentSkin);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CurrentSkin);
 		}
 		if (KillEffectId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(KillEffectId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(KillEffectId);
 		}
-		SkillIdList_.WriteTo(_1, _repeated_SkillIdList_codec);
-		PassiveSkillIdList_.WriteTo(_1, _repeated_PassiveSkillIdList_codec);
-		EquipList_.WriteTo(_1, _repeated_EquipList_codec);
+		SkillIdList_.WriteTo(p1, _repeated_SkillIdList_codec);
+		PassiveSkillIdList_.WriteTo(p1, _repeated_PassiveSkillIdList_codec);
+		EquipList_.WriteTo(p1, _repeated_EquipList_codec);
 		if (WeaponLevel != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(WeaponLevel);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(WeaponLevel);
 		}
 		if (WeaponGrade != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(WeaponGrade);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(WeaponGrade);
 		}
-		WeaponSoulItemList_.WriteTo(_1, _repeated_WeaponSoulItemList_codec);
-		StargazingStepInfoList_.WriteTo(_1, _repeated_StargazingStepInfoList_codec);
-		BigStarStepInfoList_.WriteTo(_1, _repeated_BigStarStepInfoList_codec);
+		WeaponSoulItemList_.WriteTo(p1, _repeated_WeaponSoulItemList_codec);
+		StargazingStepInfoList_.WriteTo(p1, _repeated_StargazingStepInfoList_codec);
+		BigStarStepInfoList_.WriteTo(p1, _repeated_BigStarStepInfoList_codec);
 		if (SelectBigStarStepId != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(SelectBigStarStepId);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(SelectBigStarStepId);
 		}
-		InnerPower_.WriteTo(_1, _repeated_InnerPower_codec);
+		InnerPower_.WriteTo(p1, _repeated_InnerPower_codec);
 		if (InnerForcePoint != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(InnerForcePoint);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(InnerForcePoint);
 		}
-		InnerForceSkillIdList_.WriteTo(_1, _repeated_InnerForceSkillIdList_codec);
-		InnerForcePassiveSkillIdList_.WriteTo(_1, _repeated_InnerForcePassiveSkillIdList_codec);
-		InnerForcePropertiesList_.WriteTo(_1, _repeated_InnerForcePropertiesList_codec);
-		FetterInfoList_.WriteTo(_1, _repeated_FetterInfoList_codec);
-		StarCrystalInfoList_.WriteTo(_1, _repeated_StarCrystalInfoList_codec);
-		DivineWeaponInfoList_.WriteTo(_1, _repeated_DivineWeaponInfoList_codec);
+		InnerForceSkillIdList_.WriteTo(p1, _repeated_InnerForceSkillIdList_codec);
+		InnerForcePassiveSkillIdList_.WriteTo(p1, _repeated_InnerForcePassiveSkillIdList_codec);
+		InnerForcePropertiesList_.WriteTo(p1, _repeated_InnerForcePropertiesList_codec);
+		FetterInfoList_.WriteTo(p1, _repeated_FetterInfoList_codec);
+		StarCrystalInfoList_.WriteTo(p1, _repeated_StarCrystalInfoList_codec);
+		DivineWeaponInfoList_.WriteTo(p1, _repeated_DivineWeaponInfoList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -634,36 +634,36 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPeakArenaNewPublicHeroPoolInfo _1)
+	public void MergeFrom(ConfigDataPeakArenaNewPublicHeroPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.Star != 0)
+		if (p1.Star != 0)
 		{
-			Star = _1.Star;
+			Star = p1.Star;
 		}
-		if (_1.CurrentSkin != 0)
+		if (p1.CurrentSkin != 0)
 		{
-			CurrentSkin = _1.CurrentSkin;
+			CurrentSkin = p1.CurrentSkin;
 		}
-		if (_1.KillEffectId != 0)
+		if (p1.KillEffectId != 0)
 		{
-			KillEffectId = _1.KillEffectId;
+			KillEffectId = p1.KillEffectId;
 		}
 		if (SkillIdList_ == CommonFields.DefaultInts)
 		{
 			SkillIdList_ = CommonFields.TempInts;
-			SkillIdList_.Add(_1.SkillIdList_);
+			SkillIdList_.Add(p1.SkillIdList_);
 			if (SkillIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -675,12 +675,12 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			SkillIdList_.Add(_1.SkillIdList_);
+			SkillIdList_.Add(p1.SkillIdList_);
 		}
 		if (PassiveSkillIdList_ == CommonFields.DefaultInts)
 		{
 			PassiveSkillIdList_ = CommonFields.TempInts;
-			PassiveSkillIdList_.Add(_1.PassiveSkillIdList_);
+			PassiveSkillIdList_.Add(p1.PassiveSkillIdList_);
 			if (PassiveSkillIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -692,12 +692,12 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			PassiveSkillIdList_.Add(_1.PassiveSkillIdList_);
+			PassiveSkillIdList_.Add(p1.PassiveSkillIdList_);
 		}
 		if (EquipList_ == CommonFields.DefaultEquipInstanceInfos)
 		{
 			EquipList_ = CommonFields.TempEquipInstanceInfos;
-			EquipList_.Add(_1.EquipList_);
+			EquipList_.Add(p1.EquipList_);
 			if (EquipList_.Count != 0)
 			{
 				CommonFields.TempEquipInstanceInfos = new RepeatedField<EquipInstanceInfo>();
@@ -709,20 +709,20 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			EquipList_.Add(_1.EquipList_);
+			EquipList_.Add(p1.EquipList_);
 		}
-		if (_1.WeaponLevel != 0)
+		if (p1.WeaponLevel != 0)
 		{
-			WeaponLevel = _1.WeaponLevel;
+			WeaponLevel = p1.WeaponLevel;
 		}
-		if (_1.WeaponGrade != 0)
+		if (p1.WeaponGrade != 0)
 		{
-			WeaponGrade = _1.WeaponGrade;
+			WeaponGrade = p1.WeaponGrade;
 		}
 		if (WeaponSoulItemList_ == CommonFields.DefaultSoulInstanceInfos)
 		{
 			WeaponSoulItemList_ = CommonFields.TempSoulInstanceInfos;
-			WeaponSoulItemList_.Add(_1.WeaponSoulItemList_);
+			WeaponSoulItemList_.Add(p1.WeaponSoulItemList_);
 			if (WeaponSoulItemList_.Count != 0)
 			{
 				CommonFields.TempSoulInstanceInfos = new RepeatedField<SoulInstanceInfo>();
@@ -734,12 +734,12 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			WeaponSoulItemList_.Add(_1.WeaponSoulItemList_);
+			WeaponSoulItemList_.Add(p1.WeaponSoulItemList_);
 		}
 		if (StargazingStepInfoList_ == CommonFields.DefaultStargazingStepInfos)
 		{
 			StargazingStepInfoList_ = CommonFields.TempStargazingStepInfos;
-			StargazingStepInfoList_.Add(_1.StargazingStepInfoList_);
+			StargazingStepInfoList_.Add(p1.StargazingStepInfoList_);
 			if (StargazingStepInfoList_.Count != 0)
 			{
 				CommonFields.TempStargazingStepInfos = new RepeatedField<StargazingStepInfo>();
@@ -751,12 +751,12 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			StargazingStepInfoList_.Add(_1.StargazingStepInfoList_);
+			StargazingStepInfoList_.Add(p1.StargazingStepInfoList_);
 		}
 		if (BigStarStepInfoList_ == CommonFields.DefaultStargazingStepInfos)
 		{
 			BigStarStepInfoList_ = CommonFields.TempStargazingStepInfos;
-			BigStarStepInfoList_.Add(_1.BigStarStepInfoList_);
+			BigStarStepInfoList_.Add(p1.BigStarStepInfoList_);
 			if (BigStarStepInfoList_.Count != 0)
 			{
 				CommonFields.TempStargazingStepInfos = new RepeatedField<StargazingStepInfo>();
@@ -768,16 +768,16 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			BigStarStepInfoList_.Add(_1.BigStarStepInfoList_);
+			BigStarStepInfoList_.Add(p1.BigStarStepInfoList_);
 		}
-		if (_1.SelectBigStarStepId != 0)
+		if (p1.SelectBigStarStepId != 0)
 		{
-			SelectBigStarStepId = _1.SelectBigStarStepId;
+			SelectBigStarStepId = p1.SelectBigStarStepId;
 		}
 		if (InnerPower_ == CommonFields.DefaultInts)
 		{
 			InnerPower_ = CommonFields.TempInts;
-			InnerPower_.Add(_1.InnerPower_);
+			InnerPower_.Add(p1.InnerPower_);
 			if (InnerPower_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -789,16 +789,16 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			InnerPower_.Add(_1.InnerPower_);
+			InnerPower_.Add(p1.InnerPower_);
 		}
-		if (_1.InnerForcePoint != 0)
+		if (p1.InnerForcePoint != 0)
 		{
-			InnerForcePoint = _1.InnerForcePoint;
+			InnerForcePoint = p1.InnerForcePoint;
 		}
 		if (InnerForceSkillIdList_ == CommonFields.DefaultInts)
 		{
 			InnerForceSkillIdList_ = CommonFields.TempInts;
-			InnerForceSkillIdList_.Add(_1.InnerForceSkillIdList_);
+			InnerForceSkillIdList_.Add(p1.InnerForceSkillIdList_);
 			if (InnerForceSkillIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -810,12 +810,12 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			InnerForceSkillIdList_.Add(_1.InnerForceSkillIdList_);
+			InnerForceSkillIdList_.Add(p1.InnerForceSkillIdList_);
 		}
 		if (InnerForcePassiveSkillIdList_ == CommonFields.DefaultInts)
 		{
 			InnerForcePassiveSkillIdList_ = CommonFields.TempInts;
-			InnerForcePassiveSkillIdList_.Add(_1.InnerForcePassiveSkillIdList_);
+			InnerForcePassiveSkillIdList_.Add(p1.InnerForcePassiveSkillIdList_);
 			if (InnerForcePassiveSkillIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -827,12 +827,12 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			InnerForcePassiveSkillIdList_.Add(_1.InnerForcePassiveSkillIdList_);
+			InnerForcePassiveSkillIdList_.Add(p1.InnerForcePassiveSkillIdList_);
 		}
 		if (InnerForcePropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			InnerForcePropertiesList_ = CommonFields.TempCommonPropertyInfos;
-			InnerForcePropertiesList_.Add(_1.InnerForcePropertiesList_);
+			InnerForcePropertiesList_.Add(p1.InnerForcePropertiesList_);
 			if (InnerForcePropertiesList_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -844,12 +844,12 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			InnerForcePropertiesList_.Add(_1.InnerForcePropertiesList_);
+			InnerForcePropertiesList_.Add(p1.InnerForcePropertiesList_);
 		}
 		if (FetterInfoList_ == CommonFields.DefaultFetterInfos)
 		{
 			FetterInfoList_ = CommonFields.TempFetterInfos;
-			FetterInfoList_.Add(_1.FetterInfoList_);
+			FetterInfoList_.Add(p1.FetterInfoList_);
 			if (FetterInfoList_.Count != 0)
 			{
 				CommonFields.TempFetterInfos = new RepeatedField<FetterInfo>();
@@ -861,12 +861,12 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			FetterInfoList_.Add(_1.FetterInfoList_);
+			FetterInfoList_.Add(p1.FetterInfoList_);
 		}
 		if (StarCrystalInfoList_ == CommonFields.DefaultStarCrystalInfos)
 		{
 			StarCrystalInfoList_ = CommonFields.TempStarCrystalInfos;
-			StarCrystalInfoList_.Add(_1.StarCrystalInfoList_);
+			StarCrystalInfoList_.Add(p1.StarCrystalInfoList_);
 			if (StarCrystalInfoList_.Count != 0)
 			{
 				CommonFields.TempStarCrystalInfos = new RepeatedField<StarCrystalInfo>();
@@ -878,12 +878,12 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			StarCrystalInfoList_.Add(_1.StarCrystalInfoList_);
+			StarCrystalInfoList_.Add(p1.StarCrystalInfoList_);
 		}
 		if (DivineWeaponInfoList_ == CommonFields.DefaultDivineWeaponInfos)
 		{
 			DivineWeaponInfoList_ = CommonFields.TempDivineWeaponInfos;
-			DivineWeaponInfoList_.Add(_1.DivineWeaponInfoList_);
+			DivineWeaponInfoList_.Add(p1.DivineWeaponInfoList_);
 			if (DivineWeaponInfoList_.Count != 0)
 			{
 				CommonFields.TempDivineWeaponInfos = new RepeatedField<DivineWeaponInfo>();
@@ -895,43 +895,43 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			DivineWeaponInfoList_.Add(_1.DivineWeaponInfoList_);
+			DivineWeaponInfoList_.Add(p1.DivineWeaponInfoList_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 32u:
-				Star = _1.ReadInt32();
+				Star = p1.ReadInt32();
 				break;
 			case 40u:
-				CurrentSkin = _1.ReadInt32();
+				CurrentSkin = p1.ReadInt32();
 				break;
 			case 48u:
-				KillEffectId = _1.ReadInt32();
+				KillEffectId = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (SkillIdList_ == CommonFields.DefaultInts)
 				{
 					SkillIdList_ = CommonFields.TempInts;
-					SkillIdList_.AddEntriesFrom(_1, _repeated_SkillIdList_codec);
+					SkillIdList_.AddEntriesFrom(p1, _repeated_SkillIdList_codec);
 					if (SkillIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -943,7 +943,7 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					SkillIdList_.AddEntriesFrom(_1, _repeated_SkillIdList_codec);
+					SkillIdList_.AddEntriesFrom(p1, _repeated_SkillIdList_codec);
 				}
 				break;
 			case 64u:
@@ -951,7 +951,7 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 				if (PassiveSkillIdList_ == CommonFields.DefaultInts)
 				{
 					PassiveSkillIdList_ = CommonFields.TempInts;
-					PassiveSkillIdList_.AddEntriesFrom(_1, _repeated_PassiveSkillIdList_codec);
+					PassiveSkillIdList_.AddEntriesFrom(p1, _repeated_PassiveSkillIdList_codec);
 					if (PassiveSkillIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -963,14 +963,14 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					PassiveSkillIdList_.AddEntriesFrom(_1, _repeated_PassiveSkillIdList_codec);
+					PassiveSkillIdList_.AddEntriesFrom(p1, _repeated_PassiveSkillIdList_codec);
 				}
 				break;
 			case 74u:
 				if (EquipList_ == CommonFields.DefaultEquipInstanceInfos)
 				{
 					EquipList_ = CommonFields.TempEquipInstanceInfos;
-					EquipList_.AddEntriesFrom(_1, _repeated_EquipList_codec);
+					EquipList_.AddEntriesFrom(p1, _repeated_EquipList_codec);
 					if (EquipList_.Count != 0)
 					{
 						CommonFields.TempEquipInstanceInfos = new RepeatedField<EquipInstanceInfo>();
@@ -982,20 +982,20 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					EquipList_.AddEntriesFrom(_1, _repeated_EquipList_codec);
+					EquipList_.AddEntriesFrom(p1, _repeated_EquipList_codec);
 				}
 				break;
 			case 80u:
-				WeaponLevel = _1.ReadInt32();
+				WeaponLevel = p1.ReadInt32();
 				break;
 			case 88u:
-				WeaponGrade = _1.ReadInt32();
+				WeaponGrade = p1.ReadInt32();
 				break;
 			case 98u:
 				if (WeaponSoulItemList_ == CommonFields.DefaultSoulInstanceInfos)
 				{
 					WeaponSoulItemList_ = CommonFields.TempSoulInstanceInfos;
-					WeaponSoulItemList_.AddEntriesFrom(_1, _repeated_WeaponSoulItemList_codec);
+					WeaponSoulItemList_.AddEntriesFrom(p1, _repeated_WeaponSoulItemList_codec);
 					if (WeaponSoulItemList_.Count != 0)
 					{
 						CommonFields.TempSoulInstanceInfos = new RepeatedField<SoulInstanceInfo>();
@@ -1007,14 +1007,14 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					WeaponSoulItemList_.AddEntriesFrom(_1, _repeated_WeaponSoulItemList_codec);
+					WeaponSoulItemList_.AddEntriesFrom(p1, _repeated_WeaponSoulItemList_codec);
 				}
 				break;
 			case 106u:
 				if (StargazingStepInfoList_ == CommonFields.DefaultStargazingStepInfos)
 				{
 					StargazingStepInfoList_ = CommonFields.TempStargazingStepInfos;
-					StargazingStepInfoList_.AddEntriesFrom(_1, _repeated_StargazingStepInfoList_codec);
+					StargazingStepInfoList_.AddEntriesFrom(p1, _repeated_StargazingStepInfoList_codec);
 					if (StargazingStepInfoList_.Count != 0)
 					{
 						CommonFields.TempStargazingStepInfos = new RepeatedField<StargazingStepInfo>();
@@ -1026,14 +1026,14 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					StargazingStepInfoList_.AddEntriesFrom(_1, _repeated_StargazingStepInfoList_codec);
+					StargazingStepInfoList_.AddEntriesFrom(p1, _repeated_StargazingStepInfoList_codec);
 				}
 				break;
 			case 114u:
 				if (BigStarStepInfoList_ == CommonFields.DefaultStargazingStepInfos)
 				{
 					BigStarStepInfoList_ = CommonFields.TempStargazingStepInfos;
-					BigStarStepInfoList_.AddEntriesFrom(_1, _repeated_BigStarStepInfoList_codec);
+					BigStarStepInfoList_.AddEntriesFrom(p1, _repeated_BigStarStepInfoList_codec);
 					if (BigStarStepInfoList_.Count != 0)
 					{
 						CommonFields.TempStargazingStepInfos = new RepeatedField<StargazingStepInfo>();
@@ -1045,18 +1045,18 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					BigStarStepInfoList_.AddEntriesFrom(_1, _repeated_BigStarStepInfoList_codec);
+					BigStarStepInfoList_.AddEntriesFrom(p1, _repeated_BigStarStepInfoList_codec);
 				}
 				break;
 			case 120u:
-				SelectBigStarStepId = _1.ReadInt32();
+				SelectBigStarStepId = p1.ReadInt32();
 				break;
 			case 128u:
 			case 130u:
 				if (InnerPower_ == CommonFields.DefaultInts)
 				{
 					InnerPower_ = CommonFields.TempInts;
-					InnerPower_.AddEntriesFrom(_1, _repeated_InnerPower_codec);
+					InnerPower_.AddEntriesFrom(p1, _repeated_InnerPower_codec);
 					if (InnerPower_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1068,18 +1068,18 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					InnerPower_.AddEntriesFrom(_1, _repeated_InnerPower_codec);
+					InnerPower_.AddEntriesFrom(p1, _repeated_InnerPower_codec);
 				}
 				break;
 			case 136u:
-				InnerForcePoint = _1.ReadInt32();
+				InnerForcePoint = p1.ReadInt32();
 				break;
 			case 144u:
 			case 146u:
 				if (InnerForceSkillIdList_ == CommonFields.DefaultInts)
 				{
 					InnerForceSkillIdList_ = CommonFields.TempInts;
-					InnerForceSkillIdList_.AddEntriesFrom(_1, _repeated_InnerForceSkillIdList_codec);
+					InnerForceSkillIdList_.AddEntriesFrom(p1, _repeated_InnerForceSkillIdList_codec);
 					if (InnerForceSkillIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1091,7 +1091,7 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					InnerForceSkillIdList_.AddEntriesFrom(_1, _repeated_InnerForceSkillIdList_codec);
+					InnerForceSkillIdList_.AddEntriesFrom(p1, _repeated_InnerForceSkillIdList_codec);
 				}
 				break;
 			case 152u:
@@ -1099,7 +1099,7 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 				if (InnerForcePassiveSkillIdList_ == CommonFields.DefaultInts)
 				{
 					InnerForcePassiveSkillIdList_ = CommonFields.TempInts;
-					InnerForcePassiveSkillIdList_.AddEntriesFrom(_1, _repeated_InnerForcePassiveSkillIdList_codec);
+					InnerForcePassiveSkillIdList_.AddEntriesFrom(p1, _repeated_InnerForcePassiveSkillIdList_codec);
 					if (InnerForcePassiveSkillIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1111,14 +1111,14 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					InnerForcePassiveSkillIdList_.AddEntriesFrom(_1, _repeated_InnerForcePassiveSkillIdList_codec);
+					InnerForcePassiveSkillIdList_.AddEntriesFrom(p1, _repeated_InnerForcePassiveSkillIdList_codec);
 				}
 				break;
 			case 162u:
 				if (InnerForcePropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					InnerForcePropertiesList_ = CommonFields.TempCommonPropertyInfos;
-					InnerForcePropertiesList_.AddEntriesFrom(_1, _repeated_InnerForcePropertiesList_codec);
+					InnerForcePropertiesList_.AddEntriesFrom(p1, _repeated_InnerForcePropertiesList_codec);
 					if (InnerForcePropertiesList_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -1130,14 +1130,14 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					InnerForcePropertiesList_.AddEntriesFrom(_1, _repeated_InnerForcePropertiesList_codec);
+					InnerForcePropertiesList_.AddEntriesFrom(p1, _repeated_InnerForcePropertiesList_codec);
 				}
 				break;
 			case 170u:
 				if (FetterInfoList_ == CommonFields.DefaultFetterInfos)
 				{
 					FetterInfoList_ = CommonFields.TempFetterInfos;
-					FetterInfoList_.AddEntriesFrom(_1, _repeated_FetterInfoList_codec);
+					FetterInfoList_.AddEntriesFrom(p1, _repeated_FetterInfoList_codec);
 					if (FetterInfoList_.Count != 0)
 					{
 						CommonFields.TempFetterInfos = new RepeatedField<FetterInfo>();
@@ -1149,14 +1149,14 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					FetterInfoList_.AddEntriesFrom(_1, _repeated_FetterInfoList_codec);
+					FetterInfoList_.AddEntriesFrom(p1, _repeated_FetterInfoList_codec);
 				}
 				break;
 			case 178u:
 				if (StarCrystalInfoList_ == CommonFields.DefaultStarCrystalInfos)
 				{
 					StarCrystalInfoList_ = CommonFields.TempStarCrystalInfos;
-					StarCrystalInfoList_.AddEntriesFrom(_1, _repeated_StarCrystalInfoList_codec);
+					StarCrystalInfoList_.AddEntriesFrom(p1, _repeated_StarCrystalInfoList_codec);
 					if (StarCrystalInfoList_.Count != 0)
 					{
 						CommonFields.TempStarCrystalInfos = new RepeatedField<StarCrystalInfo>();
@@ -1168,14 +1168,14 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					StarCrystalInfoList_.AddEntriesFrom(_1, _repeated_StarCrystalInfoList_codec);
+					StarCrystalInfoList_.AddEntriesFrom(p1, _repeated_StarCrystalInfoList_codec);
 				}
 				break;
 			case 186u:
 				if (DivineWeaponInfoList_ == CommonFields.DefaultDivineWeaponInfos)
 				{
 					DivineWeaponInfoList_ = CommonFields.TempDivineWeaponInfos;
-					DivineWeaponInfoList_.AddEntriesFrom(_1, _repeated_DivineWeaponInfoList_codec);
+					DivineWeaponInfoList_.AddEntriesFrom(p1, _repeated_DivineWeaponInfoList_codec);
 					if (DivineWeaponInfoList_.Count != 0)
 					{
 						CommonFields.TempDivineWeaponInfos = new RepeatedField<DivineWeaponInfo>();
@@ -1187,7 +1187,7 @@ public sealed class ConfigDataPeakArenaNewPublicHeroPoolInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					DivineWeaponInfoList_.AddEntriesFrom(_1, _repeated_DivineWeaponInfoList_codec);
+					DivineWeaponInfoList_.AddEntriesFrom(p1, _repeated_DivineWeaponInfoList_codec);
 				}
 				break;
 			}

@@ -90,24 +90,24 @@ public sealed class CharacterBreakUIController : UIControllerBase
 
 	public event Action EventOnClose;
 
-	public UIProcess CreateShowPanelState(int _1, Rarity _1, bool _1 = false)
+	public UIProcess CreateShowPanelState(int p1, Rarity p2, bool p3 = false)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public UIProcess CreateStarUIProcess(int _1)
+	public UIProcess CreateStarUIProcess(int p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_starCtrlState, _1.ToString(), false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_starCtrlState, p1.ToString(), p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public UIProcess CreateRaraProcess(Rarity _1, bool _1 = false)
+	public UIProcess CreateRaraProcess(Rarity p1, bool p2 = false)
 	{
-		string text = "N";
-		if (_1)
+		string p3 = "N";
+		if (p2)
 		{
-			text = _1 switch
+			p3 = p1 switch
 			{
 				Rarity.Rarity_R => "NtoR", 
 				Rarity.Rarity_SR => "RtoSR", 
@@ -117,63 +117,63 @@ public sealed class CharacterBreakUIController : UIControllerBase
 		}
 		else
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case Rarity.Rarity_None:
 			case Rarity.Rarity_N:
-				text = "N";
+				p3 = "N";
 				break;
 			case Rarity.Rarity_R:
-				text = "R";
+				p3 = "R";
 				break;
 			case Rarity.Rarity_SR:
-				text = "SR";
+				p3 = "SR";
 				break;
 			case Rarity.Rarity_SSR:
-				text = "SSR";
+				p3 = "SSR";
 				break;
 			}
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_levelCtrlState, text, false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_levelCtrlState, p3, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(BlackJack.ProjectU.Common.CharacterInfo _1, int _1, List<PropertyShow> _1)
+	public void UpdateView(BlackJack.ProjectU.Common.CharacterInfo p1, int p2, List<PropertyShow> p3)
 	{
-		StaticActor staticActor = m_playerContext.GamePlayer._0024qmD(_1.CharId) as StaticActor;
-		int num = _1.CharId;
+		StaticActor staticActor = m_playerContext.GamePlayer._0024snD(p1.CharId) as StaticActor;
+		int p4 = p1.CharId;
 		if (staticActor != null)
 		{
-			num = staticActor._0024NIC();
+			p4 = staticActor._0024JJC();
 		}
-		m_heroWrap.SetActor(num, EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
+		m_heroWrap.SetActor(p4, EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
 		m_showState.SetToUIStateExtra("Gift");
-		UpdateTalentInfo(_1, _1);
-		UpdateProperty(_1, _1);
-		m_dialogUICtrl.InitDialog(num, CharacterDialogUIController.DialogShowState.Break, m_heroWrap);
+		UpdateTalentInfo(p1, p2);
+		UpdateProperty(p1, p3);
+		m_dialogUICtrl.InitDialog(p4, CharacterDialogUIController.DialogShowState.Break, m_heroWrap);
 	}
 
-	private void UpdateTalentInfo(BlackJack.ProjectU.Common.CharacterInfo _1, int _1)
+	private void UpdateTalentInfo(BlackJack.ProjectU.Common.CharacterInfo p1, int p2)
 	{
-		int talentSkillId = _1.TalentSkillId;
+		int talentSkillId = p1.TalentSkillId;
 		if (talentSkillId != 0)
 		{
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(talentSkillId);
-			m_nameText.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey);
+			m_nameText.text = ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.NameStrKey);
 			m_iconImage.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
 			m_aftScrollRect.normalizedPosition = Vector2.one;
-			m_afterText.SetContentText(ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.DescStrKey));
+			m_afterText.SetContentText(ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.DescStrKey));
 		}
 		m_beforeText.SetContentText("");
-		if (_1 != 0)
+		if (p2 != 0)
 		{
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
-			m_beforeText.SetContentText(ConfigDataUtils._0024MGb(configDataPassiveSkillInfo2.DescStrKey));
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p2);
+			m_beforeText.SetContentText(ConfigDataUtils._0024Shb(configDataPassiveSkillInfo2.DescStrKey));
 			m_befScrollRect.normalizedPosition = Vector2.one;
 		}
 	}
 
-	public void UpdateDialog(FlatActorWrap _1 = null)
+	public void UpdateDialog(FlatActorWrap p1 = null)
 	{
 		m_dialogUICtrl.PlayOneRandomPerformance();
 	}
@@ -187,47 +187,47 @@ public sealed class CharacterBreakUIController : UIControllerBase
 		m_dialogUICtrl = GameObjectUtility.AddControllerToGameObject<CharacterDialogUIController>(m_dialogButton.gameObject);
 	}
 
-	public void UpdateProperty(BlackJack.ProjectU.Common.CharacterInfo _1, List<PropertyShow> _1)
+	public void UpdateProperty(BlackJack.ProjectU.Common.CharacterInfo p1, List<PropertyShow> p2)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		GameObject[] array = new GameObject[6] { m_propertyHpObj, m_propertyAtObj, m_propertyDfObj, m_propertyMgObj, m_propertyMdObj, m_propertyCrObj };
-		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(_1.CharId);
+		IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024snD(p1.CharId);
 		int[] array2 = new int[6]
 		{
-			(int)(long)staticActor._0024zNC(),
-			(int)(long)staticActor._0024ZNC(),
-			(int)(long)staticActor._0024aoC(),
-			(int)(long)staticActor._0024AoC(),
-			(int)(long)staticActor._0024boC(),
-			(int)(long)staticActor._0024BoC()
+			(int)(long)staticActor._0024XOC(),
+			(int)(long)staticActor._0024yOC(),
+			(int)(long)staticActor._0024YOC(),
+			(int)(long)staticActor._0024zOC(),
+			(int)(long)staticActor._0024ZOC(),
+			(int)(long)staticActor._0024apC()
 		};
 		for (int i = 0; i < array.Length; i++)
 		{
-			UpdateSinleProp(array[i], array2[i], (int)(long)_1.get_Item(i).m_propertyValue, _1.get_Item(i).m_propertyId);
+			UpdateSinleProp(array[i], array2[i], (int)(long)p2.get_Item(i).m_propertyValue, p2.get_Item(i).m_propertyId);
 		}
 	}
 
-	private void UpdateSinleProp(GameObject _1, int _1, int _1, PropertiesId _1)
+	private void UpdateSinleProp(GameObject p1, int p2, int p3, PropertiesId p4)
 	{
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p4);
 		if (configDataPropertiesInfo == null)
 		{
 			Debug.LogError("in  CharacterAttributeUIController , get conf error !");
 			return;
 		}
-		Text component = _1.transform.Find("ValueText").GetComponent<Text>();
-		Text component2 = _1.transform.Find("AddValueText").GetComponent<Text>();
-		_1.transform.Find("TitleText").GetComponent<Text>().text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
-		if (_1 == PropertiesId.PropertiesId_CriticalRate_F)
+		Text component = p1.transform.Find("ValueText").GetComponent<Text>();
+		Text component2 = p1.transform.Find("AddValueText").GetComponent<Text>();
+		p1.transform.Find("TitleText").GetComponent<Text>().text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
+		if (p4 == PropertiesId.PropertiesId_CriticalRate_F)
 		{
-			int num = _1 / 10;
+			int num = p3 / 10;
 			component.text = $"{num}";
-			component2.text = ((_1 - _1) / 10).ToString();
+			component2.text = ((p2 - p3) / 10).ToString();
 		}
 		else
 		{
-			component.text = _1.ToString();
-			component2.text = (_1 - _1).ToString();
+			component.text = p3.ToString();
+			component2.text = (p2 - p3).ToString();
 		}
 	}
 

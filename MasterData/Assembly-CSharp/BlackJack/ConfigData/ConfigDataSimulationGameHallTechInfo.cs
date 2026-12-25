@@ -143,7 +143,7 @@ public sealed class ConfigDataSimulationGameHallTechInfo : IMessage<ConfigDataSi
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -158,21 +158,21 @@ public sealed class ConfigDataSimulationGameHallTechInfo : IMessage<ConfigDataSi
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
-	public static List<ConfigDataSimulationGameHallTechInfo> GetLevelsOfTech(int _1)
+	public static List<ConfigDataSimulationGameHallTechInfo> GetLevelsOfTech(int p1)
 	{
 		List<ConfigDataSimulationGameHallTechInfo> value = null;
-		if (!s_levelOfTechId.TryGetValue(_1, out value))
+		if (!s_levelOfTechId.TryGetValue(p1, out value))
 		{
 			value = new List<ConfigDataSimulationGameHallTechInfo>();
 		}
 		return value;
 	}
 
-	public static int GetLevel0OfTech(int _1)
+	public static int GetLevel0OfTech(int p1)
 	{
-		List<ConfigDataSimulationGameHallTechInfo> levelsOfTech = GetLevelsOfTech(_1);
+		List<ConfigDataSimulationGameHallTechInfo> levelsOfTech = GetLevelsOfTech(p1);
 		if (levelsOfTech.Count == 0)
 		{
 			return 0;
@@ -180,23 +180,23 @@ public sealed class ConfigDataSimulationGameHallTechInfo : IMessage<ConfigDataSi
 		return levelsOfTech.get_Item(0).ID;
 	}
 
-	public static int GetMaxLevelOfTech(int _1)
+	public static int GetMaxLevelOfTech(int p1)
 	{
 		int value = 0;
-		s_techMaxLeves.TryGetValue(_1, out value);
+		s_techMaxLeves.TryGetValue(p1, out value);
 		return value;
 	}
 
-	public static ConfigDataSimulationGameHallTechInfo GetNextLevel(int _1, int _1)
+	public static ConfigDataSimulationGameHallTechInfo GetNextLevel(int p1, int p2)
 	{
-		List<ConfigDataSimulationGameHallTechInfo> levelsOfTech = GetLevelsOfTech(_1);
+		List<ConfigDataSimulationGameHallTechInfo> levelsOfTech = GetLevelsOfTech(p1);
 		if (levelsOfTech == null)
 		{
 			return null;
 		}
 		for (int i = 0; i < levelsOfTech.Count; i++)
 		{
-			if (_1 < levelsOfTech.get_Item(i).Level)
+			if (p2 < levelsOfTech.get_Item(i).Level)
 			{
 				return levelsOfTech.get_Item(i);
 			}
@@ -204,16 +204,16 @@ public sealed class ConfigDataSimulationGameHallTechInfo : IMessage<ConfigDataSi
 		return null;
 	}
 
-	public static void RegistTechLevelInfo(ConfigDataSimulationGameHallTechInfo _1)
+	public static void RegistTechLevelInfo(ConfigDataSimulationGameHallTechInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (!s_levelOfTechId.TryGetValue(_1.TechId, out var value))
+			if (!s_levelOfTechId.TryGetValue(p1.TechId, out var value))
 			{
 				value = new List<ConfigDataSimulationGameHallTechInfo>();
-				s_levelOfTechId.set_Item(_1.TechId, value);
+				s_levelOfTechId.set_Item(p1.TechId, value);
 			}
-			value.Add(_1);
+			value.Add(p1);
 			value.Sort((ConfigDataSimulationGameHallTechInfo configDataSimulationGameHallTechInfo, ConfigDataSimulationGameHallTechInfo configDataSimulationGameHallTechInfo2) => configDataSimulationGameHallTechInfo.Level - configDataSimulationGameHallTechInfo2.Level);
 		}
 	}
@@ -224,18 +224,18 @@ public sealed class ConfigDataSimulationGameHallTechInfo : IMessage<ConfigDataSi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSimulationGameHallTechInfo(ConfigDataSimulationGameHallTechInfo _1)
+	public ConfigDataSimulationGameHallTechInfo(ConfigDataSimulationGameHallTechInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TechId_ = _1.TechId_;
-		Level_ = _1.Level_;
-		ConsumeInCome_ = _1.ConsumeInCome_;
-		EffectInfos_ = _1.EffectInfos_.Clone();
-		Icon_ = _1.Icon_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TechId_ = p1.TechId_;
+		Level_ = p1.Level_;
+		ConsumeInCome_ = p1.ConsumeInCome_;
+		EffectInfos_ = p1.EffectInfos_.Clone();
+		Icon_ = p1.Icon_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -245,55 +245,55 @@ public sealed class ConfigDataSimulationGameHallTechInfo : IMessage<ConfigDataSi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSimulationGameHallTechInfo);
+		return Equals(p1 as ConfigDataSimulationGameHallTechInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSimulationGameHallTechInfo _1)
+	public bool Equals(ConfigDataSimulationGameHallTechInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TechId != _1.TechId)
+		if (TechId != p1.TechId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (ConsumeInCome != _1.ConsumeInCome)
+		if (ConsumeInCome != p1.ConsumeInCome)
 		{
 			return false;
 		}
-		if (!EffectInfos_.Equals(_1.EffectInfos_))
+		if (!EffectInfos_.Equals(p1.EffectInfos_))
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -343,47 +343,47 @@ public sealed class ConfigDataSimulationGameHallTechInfo : IMessage<ConfigDataSi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TechId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(TechId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(TechId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (ConsumeInCome != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ConsumeInCome);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ConsumeInCome);
 		}
-		EffectInfos_.WriteTo(_1, _repeated_EffectInfos_codec);
+		EffectInfos_.WriteTo(p1, _repeated_EffectInfos_codec);
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(58);
+			p1.WriteString(Icon);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -428,32 +428,32 @@ public sealed class ConfigDataSimulationGameHallTechInfo : IMessage<ConfigDataSi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSimulationGameHallTechInfo _1)
+	public void MergeFrom(ConfigDataSimulationGameHallTechInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.TechId != 0)
+		if (p1.TechId != 0)
 		{
-			TechId = _1.TechId;
+			TechId = p1.TechId;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.ConsumeInCome != 0)
+		if (p1.ConsumeInCome != 0)
 		{
-			ConsumeInCome = _1.ConsumeInCome;
+			ConsumeInCome = p1.ConsumeInCome;
 		}
 		if (EffectInfos_ == CommonFields.DefaultHallTechInfos)
 		{
 			EffectInfos_ = CommonFields.TempHallTechInfos;
-			EffectInfos_.Add(_1.EffectInfos_);
+			EffectInfos_.Add(p1.EffectInfos_);
 			if (EffectInfos_.Count != 0)
 			{
 				CommonFields.TempHallTechInfos = new RepeatedField<HallTechInfo>();
@@ -465,51 +465,51 @@ public sealed class ConfigDataSimulationGameHallTechInfo : IMessage<ConfigDataSi
 		}
 		else
 		{
-			EffectInfos_.Add(_1.EffectInfos_);
+			EffectInfos_.Add(p1.EffectInfos_);
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				TechId = _1.ReadInt32();
+				TechId = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
-				ConsumeInCome = _1.ReadInt32();
+				ConsumeInCome = p1.ReadInt32();
 				break;
 			case 50u:
 				if (EffectInfos_ == CommonFields.DefaultHallTechInfos)
 				{
 					EffectInfos_ = CommonFields.TempHallTechInfos;
-					EffectInfos_.AddEntriesFrom(_1, _repeated_EffectInfos_codec);
+					EffectInfos_.AddEntriesFrom(p1, _repeated_EffectInfos_codec);
 					if (EffectInfos_.Count != 0)
 					{
 						CommonFields.TempHallTechInfos = new RepeatedField<HallTechInfo>();
@@ -521,17 +521,17 @@ public sealed class ConfigDataSimulationGameHallTechInfo : IMessage<ConfigDataSi
 				}
 				else
 				{
-					EffectInfos_.AddEntriesFrom(_1, _repeated_EffectInfos_codec);
+					EffectInfos_.AddEntriesFrom(p1, _repeated_EffectInfos_codec);
 				}
 				break;
 			case 58u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

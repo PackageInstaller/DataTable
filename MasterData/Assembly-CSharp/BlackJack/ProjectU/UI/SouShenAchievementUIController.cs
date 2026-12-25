@@ -69,46 +69,46 @@ public class SouShenAchievementUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObject gameObject = UnityEngine.Object.Instantiate(m_achieveItemPrefab);
 		gameObject.transform.SetParent(m_achieveItemRoot.transform, worldPositionStays: false);
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(gameObject);
 		GameObjectUtility.AddControllerToGameObject<SouShenAchievementMissionItemUIController>(gameObject);
 		m_easyObjectPool.GetPoolInfoByName("AchievementItem").prefab = gameObject;
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
-		m_achieveItemRoot.SetActiveSafely(_1: false);
+		m_achieveItemRoot.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<SouShenAchievementTabUIController>(m_tabItemObj);
 		m_tabPool.Setup(m_tabItemObj, m_tabRoot);
-		m_tabItemObj.SetActiveSafely(_1: false);
+		m_tabItemObj.SetActiveSafely(p2: false);
 		m_achievementCtrl = GameObjectUtility.AddControllerToGameObject<SouShenAchievementItemUIController>(m_achievementItemRoot);
 		m_achievementCtrl.EventOnGetButtonClick += OnGetAchievementButtonClick;
 		m_achievementCtrl.EventOnCardDetailButtonClick += OnCardDetailButtonClick;
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("AchievementItem" != _1))
+		if (!("AchievementItem" != p1))
 		{
-			SouShenAchievementMissionItemUIController component = _1.GetComponent<SouShenAchievementMissionItemUIController>();
-			component.Init(_1: false);
+			SouShenAchievementMissionItemUIController component = p2.GetComponent<SouShenAchievementMissionItemUIController>();
+			component.Init(p1: false);
 			component.RegisterItemGetRewardEvent(OnGetRewardButtonClick);
 			component.RegisterItemNeedFillEvent(OnAchieveItemFill);
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void InitPanel(List<int> _1)
+	public void InitPanel(List<int> p1)
 	{
-		m_tabIdList = _1;
+		m_tabIdList = p1;
 		m_tabPool.Deactive();
 		m_tabList.Clear();
 		foreach (int tabId in m_tabIdList)
 		{
-			SouShenAchievementTabUIController souShenAchievementTabUIController = m_tabPool.Allocate(out var _2);
-			if (_2)
+			SouShenAchievementTabUIController souShenAchievementTabUIController = m_tabPool.Allocate(out var p2);
+			if (p2)
 			{
 				souShenAchievementTabUIController.Init(OnTabItemClick);
 			}
@@ -117,19 +117,19 @@ public class SouShenAchievementUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateInfo(List<ILBGamePlayerProcessingMissionBase> _1, List<ConfigDataMissionInfo> _1, int _1 = 0)
+	public void UpdateInfo(List<ILBGamePlayerProcessingMissionBase> p1, List<ConfigDataMissionInfo> p2, int p3 = 0)
 	{
-		m_processingMissionList = _1;
-		m_completedMissionList = _1;
-		UpdateMissionList(_1);
+		m_processingMissionList = p1;
+		m_completedMissionList = p2;
+		UpdateMissionList(p3);
 	}
 
-	public void UpdateTab(Dictionary<int, int> _1, Dictionary<int, int> _1, int _1)
+	public void UpdateTab(Dictionary<int, int> p1, Dictionary<int, int> p2, int p3)
 	{
-		m_achieveTypeId = _1;
+		m_achieveTypeId = p3;
 		foreach (SouShenAchievementTabUIController tab in m_tabList)
 		{
-			tab.RefreshSelectState(_1, _1.ContainsKey(tab.TabId) ? _1.get_Item(tab.TabId) : 0, _1.ContainsKey(tab.TabId) ? _1.get_Item(tab.TabId) : 0);
+			tab.RefreshSelectState(p3, p1.ContainsKey(tab.TabId) ? p1.get_Item(tab.TabId) : 0, p2.ContainsKey(tab.TabId) ? p2.get_Item(tab.TabId) : 0);
 		}
 		UpdateAchievementCard();
 	}
@@ -139,15 +139,15 @@ public class SouShenAchievementUIController : UIControllerBase
 		m_achievementCtrl.UpdateItem(m_achieveTypeId);
 	}
 
-	public void UpdateMissionList(int _1)
+	public void UpdateMissionList(int p1)
 	{
 		int num = 0;
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			num = m_processingMissionList.FindIndex((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024SHe() == _1);
+			num = m_processingMissionList.FindIndex((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024Hje() == p1);
 			if (num < 0)
 			{
-				num = m_completedMissionList.FindIndex((ConfigDataMissionInfo configDataMissionInfo) => configDataMissionInfo.ID == _1);
+				num = m_completedMissionList.FindIndex((ConfigDataMissionInfo configDataMissionInfo) => configDataMissionInfo.ID == p1);
 				if (num >= 0)
 				{
 					num += m_processingMissionList.Count;
@@ -158,9 +158,9 @@ public class SouShenAchievementUIController : UIControllerBase
 		m_scrollRect.RefillCells(Mathf.Max(0, Mathf.Min(num, m_scrollRect.totalCount - 1)));
 	}
 
-	private void OnAchieveItemFill(UIControllerBase _1)
+	private void OnAchieveItemFill(UIControllerBase p1)
 	{
-		SouShenAchievementMissionItemUIController souShenAchievementMissionItemUIController = _1 as SouShenAchievementMissionItemUIController;
+		SouShenAchievementMissionItemUIController souShenAchievementMissionItemUIController = p1 as SouShenAchievementMissionItemUIController;
 		if (souShenAchievementMissionItemUIController != null)
 		{
 			int index = souShenAchievementMissionItemUIController.GetIndex();
@@ -176,35 +176,35 @@ public class SouShenAchievementUIController : UIControllerBase
 		}
 	}
 
-	private void OnGetRewardButtonClick(int _1)
+	private void OnGetRewardButtonClick(int p1)
 	{
 		if (EventOnGetRewardButtonClick != null)
 		{
-			EventOnGetRewardButtonClick(_1);
+			EventOnGetRewardButtonClick(p1);
 		}
 	}
 
-	private void OnTabItemClick(int _1)
+	private void OnTabItemClick(int p1)
 	{
 		if (EventOnTabItemClick != null)
 		{
-			EventOnTabItemClick(_1);
+			EventOnTabItemClick(p1);
 		}
 	}
 
-	private void OnGetAchievementButtonClick(int _1)
+	private void OnGetAchievementButtonClick(int p1)
 	{
 		if (EventOnGetAchievementButtonClick != null)
 		{
-			EventOnGetAchievementButtonClick(_1);
+			EventOnGetAchievementButtonClick(p1);
 		}
 	}
 
-	private void OnCardDetailButtonClick(int _1)
+	private void OnCardDetailButtonClick(int p1)
 	{
 		if (EventOnCardDetailButtonClick != null)
 		{
-			EventOnCardDetailButtonClick(_1);
+			EventOnCardDetailButtonClick(p1);
 		}
 	}
 }

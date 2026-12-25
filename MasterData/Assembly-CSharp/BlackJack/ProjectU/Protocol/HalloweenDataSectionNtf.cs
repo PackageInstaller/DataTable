@@ -63,13 +63,13 @@ public sealed class HalloweenDataSectionNtf : IMessage<HalloweenDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public HalloweenDataSectionNtf(HalloweenDataSectionNtf _1)
+	public HalloweenDataSectionNtf(HalloweenDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		RewardReceivedCampGroupIds_ = _1.RewardReceivedCampGroupIds_.Clone();
-		CompletedLevelIds_ = _1.CompletedLevelIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		RewardReceivedCampGroupIds_ = p1.RewardReceivedCampGroupIds_.Clone();
+		CompletedLevelIds_ = p1.CompletedLevelIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class HalloweenDataSectionNtf : IMessage<HalloweenDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as HalloweenDataSectionNtf);
+		return Equals(p1 as HalloweenDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(HalloweenDataSectionNtf _1)
+	public bool Equals(HalloweenDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!RewardReceivedCampGroupIds_.Equals(_1.RewardReceivedCampGroupIds_))
+		if (!RewardReceivedCampGroupIds_.Equals(p1.RewardReceivedCampGroupIds_))
 		{
 			return false;
 		}
-		if (!CompletedLevelIds_.Equals(_1.CompletedLevelIds_))
+		if (!CompletedLevelIds_.Equals(p1.CompletedLevelIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class HalloweenDataSectionNtf : IMessage<HalloweenDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Version);
 		}
-		RewardReceivedCampGroupIds_.WriteTo(_1, _repeated_RewardReceivedCampGroupIds_codec);
-		CompletedLevelIds_.WriteTo(_1, _repeated_CompletedLevelIds_codec);
+		RewardReceivedCampGroupIds_.WriteTo(p1, _repeated_RewardReceivedCampGroupIds_codec);
+		CompletedLevelIds_.WriteTo(p1, _repeated_CompletedLevelIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,41 +167,41 @@ public sealed class HalloweenDataSectionNtf : IMessage<HalloweenDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(HalloweenDataSectionNtf _1)
+	public void MergeFrom(HalloweenDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			RewardReceivedCampGroupIds_.Add(_1.RewardReceivedCampGroupIds_);
-			CompletedLevelIds_.Add(_1.CompletedLevelIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			RewardReceivedCampGroupIds_.Add(p1.RewardReceivedCampGroupIds_);
+			CompletedLevelIds_.Add(p1.CompletedLevelIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				RewardReceivedCampGroupIds_.AddEntriesFrom(_1, _repeated_RewardReceivedCampGroupIds_codec);
+				RewardReceivedCampGroupIds_.AddEntriesFrom(p1, _repeated_RewardReceivedCampGroupIds_codec);
 				break;
 			case 24u:
 			case 26u:
-				CompletedLevelIds_.AddEntriesFrom(_1, _repeated_CompletedLevelIds_codec);
+				CompletedLevelIds_.AddEntriesFrom(p1, _repeated_CompletedLevelIds_codec);
 				break;
 			}
 		}

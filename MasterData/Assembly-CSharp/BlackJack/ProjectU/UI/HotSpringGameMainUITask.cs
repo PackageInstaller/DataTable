@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMainUITask).Name)
+public class HotSpringGameMainUITask(string p1) : UITask(typeof(HotSpringGameMainUITask).Name)
 {
 	private bool m_hasInvokeGuideEvent;
 
@@ -47,38 +47,38 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HotSpringGameMainUITask StartUITask(UIIntent _1, GameInstance _1, Action<bool> _1 = null)
+	public static HotSpringGameMainUITask StartUITask(UIIntent p1, GameInstance p2, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HotSpringGameMainUITask).Name);
-		uIIntentReturnable.SetParam("gameInstance", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(HotSpringGameMainUITask).Name);
+		uIIntentReturnable.SetParam("gameInstance", p2);
 		HotSpringGameSceneTask.ShowScene(null);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as HotSpringGameMainUITask;
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3) as HotSpringGameMainUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
 	{
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.HotSpringGame, _1: true);
-		HotSpringGameSceneTask.HideScene(_1: true);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.HotSpringGame, p3: true);
+		HotSpringGameSceneTask.HideScene(p1: true);
 		base.OnStop();
 	}
 
 	protected override void OnPause()
 	{
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.HotSpringGame, _1: true);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.HotSpringGame, p3: true);
 		base.OnPause();
 	}
 
@@ -91,15 +91,15 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 			m_mainCtrl.SetButtonClickListener("m_backButton", OnBackBtnCLick);
 		}
 		UIUtility.SetLayerProperty(MainLayer, 100);
-		Singleton<EventManager>.Instance._0024QNb<HotSpringGameDragHandler>(EventID.HotSpringGameDragItemBegin, OnDragItemBegin);
-		Singleton<EventManager>.Instance._0024QNb<HotSpringGameDragHandler>(EventID.HotSpringGameDragItemEnd, OnDragItemEnd);
+		Singleton<EventManager>.Instance._0024Wob<HotSpringGameDragHandler>(EventID.HotSpringGameDragItemBegin, OnDragItemBegin);
+		Singleton<EventManager>.Instance._0024Wob<HotSpringGameDragHandler>(EventID.HotSpringGameDragItemEnd, OnDragItemEnd);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
-		Singleton<EventManager>.Instance._0024tNb<HotSpringGameDragHandler>(EventID.HotSpringGameDragItemBegin, OnDragItemBegin);
-		Singleton<EventManager>.Instance._0024tNb<HotSpringGameDragHandler>(EventID.HotSpringGameDragItemEnd, OnDragItemEnd);
+		Singleton<EventManager>.Instance._0024zob<HotSpringGameDragHandler>(EventID.HotSpringGameDragItemBegin, OnDragItemBegin);
+		Singleton<EventManager>.Instance._0024zob<HotSpringGameDragHandler>(EventID.HotSpringGameDragItemEnd, OnDragItemEnd);
 	}
 
 	protected override void UpdateView()
@@ -109,37 +109,37 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 			m_mainCtrl.SetGameInstance(m_gameInstance);
 			m_mainCtrl.InitDragArea();
 			m_mainCtrl.RefreshAllUIByLogic();
-			PlayUIProcess(m_mainCtrl.ShowMainUI(_1: true));
+			PlayUIProcess(m_mainCtrl.ShowMainUI(p1: true));
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_gameInstance = uIIntentCustom.GetClassParam<GameInstance>("gameInstance");
 			m_gameInstance.OnEventPublish -= HandleEvent;
 			m_gameInstance.OnEventPublish += HandleEvent;
 		}
 		m_isLoadedScene = false;
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.HotSpringGame, _1: false);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.HotSpringGame, p3: false);
 	}
 
-	private void OnBackBtnCLick(UIControllerBase _1)
+	private void OnBackBtnCLick(UIControllerBase p1)
 	{
-		m_gameInstance._0024CWc();
+		m_gameInstance._0024Xxc();
 		MessageBox.Show(StringTableId.StringTableId_HotSpringGameCancelTip, () =>
 		{
 			SendGameCancelReq();
 		}, () =>
 		{
-			m_gameInstance._0024dWc();
+			m_gameInstance._0024yxc();
 		});
 	}
 
-	private void OnDragItemBegin(HotSpringGameDragHandler _1)
+	private void OnDragItemBegin(HotSpringGameDragHandler p1)
 	{
-		if (_1.m_isTeaCup)
+		if (p1.m_isTeaCup)
 		{
 			CanvasGroup component = m_mainCtrl.m_teaCupState.GetComponent<CanvasGroup>();
 			component.alpha = 0f;
@@ -147,9 +147,9 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 		}
 	}
 
-	private void OnDragItemEnd(HotSpringGameDragHandler _1)
+	private void OnDragItemEnd(HotSpringGameDragHandler p1)
 	{
-		if (_1.m_isTeaCup)
+		if (p1.m_isTeaCup)
 		{
 			m_mainCtrl.RefreshBurnFinishedTeaCupUI(m_gameInstance.m_gameContext.m_hotSpringTeaBowl.m_finishTeaCup);
 		}
@@ -169,7 +169,7 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 				if (!m_hasInvokeGuideEvent)
 				{
 					m_hasInvokeGuideEvent = true;
-					Singleton<EventManager>.Instance._0024wNb(EventID.CustomGameGuideTrigger, GameFunctionType.GameFunctionType_HotSpring, m_gameInstance.m_gameContext.m_levelConfig.ID);
+					Singleton<EventManager>.Instance._0024cOb(EventID.CustomGameGuideTrigger, GameFunctionType.GameFunctionType_HotSpring, m_gameInstance.m_gameContext.m_levelConfig.ID);
 				}
 				else if (!Singleton<GuideManager>.Instance.isGuiding)
 				{
@@ -180,38 +180,38 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 		}
 		else if (m_gameInstance != null && m_gameInstance.GameState == BlackJack.ProjectU.Common.Components.Base.HotSpringGame.GameState.Running && (bool)m_mainCtrl)
 		{
-			m_gameInstance._0024KWc(Time.deltaTime);
+			m_gameInstance._0024FXc(Time.deltaTime);
 			m_mainCtrl.Tick();
 		}
 	}
 
-	private void OnLoadSceneEnd(bool _1)
+	private void OnLoadSceneEnd(bool p1)
 	{
-		Debug.Log("OnLoadSceneEnd " + _1);
-		if (!_1)
+		Debug.Log("OnLoadSceneEnd " + p1);
+		if (!p1)
 		{
-			DebugUtility._0024rdb("Load HotSpringGameScene failed");
+			DebugUtility._0024WDb("Load HotSpringGameScene failed");
 			return;
 		}
 		HotSpringGameSceneTask.Instance.RefreshActors(m_gameInstance.m_gameContext.m_charIdList);
-		PlayUIProcess(m_mainCtrl.ShowRoundUI(), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.ShowRoundUI(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
-			m_gameInstance._0024BWc(new StartGameCommand());
+			m_gameInstance._0024Wxc(new StartGameCommand());
 		});
 	}
 
-	private void HandleReturn(bool _1)
+	private void HandleReturn(bool p1)
 	{
-		Action action = () =>
+		Action p2 = () =>
 		{
-			HotSpringGameSceneTask.HideScene(_1);
+			HotSpringGameSceneTask.HideScene(p1);
 			UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(FestivalSpUITask).Name);
 			if (uITaskBase != null)
 			{
-				((FestivalSpUITask)uITaskBase).SetSceneActive(_1: true);
+				((FestivalSpUITask)uITaskBase).SetSceneActive(p1: true);
 			}
 			ReturnPrevUITask();
-			if (_1)
+			if (p1)
 			{
 				Stop();
 			}
@@ -221,7 +221,7 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 			}
 			CommonUITask.Instance.HideFadeOutLoadingFadeIn();
 		};
-		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(action);
+		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(p2);
 	}
 
 	private void SendGameEndReq()
@@ -229,7 +229,7 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 		int levelId = m_gameInstance.m_gameContext.m_levelConfig.ID;
 		int randomSeedId = m_gameInstance.m_gameContext.m_randomSeedId;
 		HotSpringGameFinishGameReqNetTask netTask = new HotSpringGameFinishGameReqNetTask(levelId, randomSeedId, m_gameInstance.m_statisticInfo);
-		netTask.Send(delegate
+		netTask.Send((HotSpringGameFinishGameReqNetTask p1) =>
 		{
 			if (netTask.Result == 0)
 			{
@@ -239,23 +239,23 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 					{
 						HotSpringGameResultUITask.StartUITask(levelId, m_gameInstance.m_statisticInfo, null, null, null, () =>
 						{
-							HandleReturn(_1: true);
+							HandleReturn(p1: true);
 						});
 					}
 				});
 			}
 			else
 			{
-				HandleReturn(_1: true);
+				HandleReturn(p1: true);
 			}
 		});
 	}
 
 	private void SendGameCancelReq()
 	{
-		new HotSpringGameCancelReqNetTask().Send(delegate
+		new HotSpringGameCancelReqNetTask().Send((HotSpringGameCancelReqNetTask p1) =>
 		{
-			HandleReturn(_1: true);
+			HandleReturn(p1: true);
 		});
 	}
 
@@ -268,98 +268,98 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 	{
 		HotSpringGameSceneTask.Instance.RefreshActors(m_gameInstance.m_gameContext.m_charIdList);
 		m_mainCtrl.RefreshAllUIByLogic();
-		EnableUIInput(false, false);
+		EnableUIInput(p1: false, p2: false);
 		HotSpringGameSceneTask.Instance.PlayEnterGameTimeline(() =>
 		{
-			EnableUIInput(true, true);
-			PlayUIProcess(m_mainCtrl.ShowRoundUI(), _1: true, delegate
+			EnableUIInput(p1: true, p2: true);
+			PlayUIProcess(m_mainCtrl.ShowRoundUI(), p2: true, (UIProcess p1, bool p2) =>
 			{
-				m_gameInstance._0024BWc(new StartGameCommand());
+				m_gameInstance._0024Wxc(new StartGameCommand());
 			});
 		});
 	}
 
-	private void SetLocalPosByWorldPos(RectTransform _1, Vector3 _1, Camera _1)
+	private void SetLocalPosByWorldPos(RectTransform p1, Vector3 p2, Camera p3)
 	{
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
-		RectTransform component = _1.GetComponentInParent<Canvas>().GetComponent<RectTransform>();
-		Vector3 position = _1.WorldToViewportPoint(_1);
+		RectTransform component = p1.GetComponentInParent<Canvas>().GetComponent<RectTransform>();
+		Vector3 position = p3.WorldToViewportPoint(p2);
 		position.z = component.anchoredPosition3D.z;
 		Vector3 position2 = uiSceneGroup1Camera.ViewportToWorldPoint(position);
-		_1.position = position2;
-		_1.localScale = Vector3.one;
+		p1.position = position2;
+		p1.localScale = Vector3.one;
 	}
 
-	private void HandleEvent(BlackJack.ProjectU.Common.Components.Base.HotSpringGame.Event _1)
+	private void HandleEvent(BlackJack.ProjectU.Common.Components.Base.HotSpringGame.Event p1)
 	{
-		Type type = _1.GetType();
+		Type type = p1.GetType();
 		if (type == typeof(GameStartEvent))
 		{
-			OnGameStartEvent(_1 as GameStartEvent);
+			OnGameStartEvent(p1 as GameStartEvent);
 		}
 		else if (type == typeof(GameEndEvent))
 		{
-			OnGameEndEvent(_1 as GameEndEvent);
+			OnGameEndEvent(p1 as GameEndEvent);
 		}
 		else if (type == typeof(WishSpawnEvent))
 		{
-			OnWishSpawnEvent(_1 as WishSpawnEvent);
+			OnWishSpawnEvent(p1 as WishSpawnEvent);
 		}
 		else if (type == typeof(WishCompleteEvent))
 		{
-			OnWishCompleteEvent(_1 as WishCompleteEvent);
+			OnWishCompleteEvent(p1 as WishCompleteEvent);
 		}
 		else if (type == typeof(WishComboEndEvent))
 		{
-			OnWishComboEndEvent(_1 as WishComboEndEvent);
+			OnWishComboEndEvent(p1 as WishComboEndEvent);
 		}
 		else if (type == typeof(LikeBubbleSpawnEvent))
 		{
-			OnLikeBubbleSpawnEvent(_1 as LikeBubbleSpawnEvent);
+			OnLikeBubbleSpawnEvent(p1 as LikeBubbleSpawnEvent);
 		}
 		else if (type == typeof(LikeBubbleHideEvent))
 		{
-			OnLikeBubbleHideEvent(_1 as LikeBubbleHideEvent);
+			OnLikeBubbleHideEvent(p1 as LikeBubbleHideEvent);
 		}
 		else if (type == typeof(LikeBubbleClickedEvent))
 		{
-			OnLikeBubbleClickedEvent(_1 as LikeBubbleClickedEvent);
+			OnLikeBubbleClickedEvent(p1 as LikeBubbleClickedEvent);
 		}
 		else if (type == typeof(LikeBilityGetEvent))
 		{
-			OnLikeBilityGetEvent(_1 as LikeBilityGetEvent);
+			OnLikeBilityGetEvent(p1 as LikeBilityGetEvent);
 		}
 		else if (type == typeof(SpaTimeStartEvent))
 		{
-			OnSpaTimeStartEvent(_1 as SpaTimeStartEvent);
+			OnSpaTimeStartEvent(p1 as SpaTimeStartEvent);
 		}
 		else if (type == typeof(SpaTimeEndEvent))
 		{
-			OnSpaTimeEndEvent(_1 as SpaTimeEndEvent);
+			OnSpaTimeEndEvent(p1 as SpaTimeEndEvent);
 		}
 		else if (type == typeof(GameTickSecondEvent))
 		{
-			OnGameTickSecondEvent(_1 as GameTickSecondEvent);
+			OnGameTickSecondEvent(p1 as GameTickSecondEvent);
 		}
 		else if (type == typeof(TeaBurnFinishEvent))
 		{
-			OnTeaBurnFinishEvent(_1 as TeaBurnFinishEvent);
+			OnTeaBurnFinishEvent(p1 as TeaBurnFinishEvent);
 		}
 		else if (type == typeof(GetScoreEvent))
 		{
-			OnGetScoreEvent(_1 as GetScoreEvent);
+			OnGetScoreEvent(p1 as GetScoreEvent);
 		}
 		else if (type == typeof(AngerEvent))
 		{
-			OnAngerEvent(_1 as AngerEvent);
+			OnAngerEvent(p1 as AngerEvent);
 		}
 		else if (type == typeof(TeaBurnStartEvent))
 		{
-			OnTeaBurnStartEvent(_1 as TeaBurnStartEvent);
+			OnTeaBurnStartEvent(p1 as TeaBurnStartEvent);
 		}
 		else if (type == typeof(LikeBubbleFadeOutEvent))
 		{
-			OnLikeBubbleFadeOutEvent(_1 as LikeBubbleFadeOutEvent);
+			OnLikeBubbleFadeOutEvent(p1 as LikeBubbleFadeOutEvent);
 		}
 		else
 		{
@@ -367,21 +367,21 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 		}
 	}
 
-	private void OnGameStartEvent(GameStartEvent _1)
+	private void OnGameStartEvent(GameStartEvent p1)
 	{
 		m_mainCtrl.RefreshAllUIByLogic();
 		Debug.Log("OnGameStartEvent");
 	}
 
-	private void OnGameEndEvent(GameEndEvent _1)
+	private void OnGameEndEvent(GameEndEvent p1)
 	{
 		Debug.Log("OnGameEndEvent");
 		SendGameEndReq();
 	}
 
-	private void OnWishSpawnEvent(WishSpawnEvent _1)
+	private void OnWishSpawnEvent(WishSpawnEvent p1)
 	{
-		int charId = _1.m_charId;
+		int charId = p1.m_charId;
 		HotSpringGameActor actor = HotSpringGameSceneTask.Instance.GetActor(charId);
 		if (!actor)
 		{
@@ -393,9 +393,9 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 		SetLocalPosByWorldPos(hotSpringGameWishTipUI.transform as RectTransform, hudRoot.position, HotSpringGameSceneTask.Instance.m_mainCamera);
 	}
 
-	private void OnWishCompleteEvent(WishCompleteEvent _1)
+	private void OnWishCompleteEvent(WishCompleteEvent p1)
 	{
-		int charId = _1.m_charId;
+		int charId = p1.m_charId;
 		HotSpringGameActor actor = HotSpringGameSceneTask.Instance.GetActor(charId);
 		if (!actor)
 		{
@@ -409,12 +409,12 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 			return;
 		}
 		actor.PlayAnimation(actor.CompleteWishAnim);
-		wishTipUIByCharId.HandleWishComplete(_1.m_isCombo, _1.m_getScore, m_mainCtrl.m_wishTipPool);
+		wishTipUIByCharId.HandleWishComplete(p1.m_isCombo, p1.m_getScore, m_mainCtrl.m_wishTipPool);
 	}
 
-	private void OnWishComboEndEvent(WishComboEndEvent _1)
+	private void OnWishComboEndEvent(WishComboEndEvent p1)
 	{
-		int charId = _1.m_charId;
+		int charId = p1.m_charId;
 		if (!HotSpringGameSceneTask.Instance.GetActor(charId))
 		{
 			Debug.LogError($"actor is null charId:{charId}");
@@ -427,16 +427,16 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 		}
 		else
 		{
-			wishTipUIByCharId.SwitchUIState(HotSpringGameWishTipUI.State.Require, _1: false);
+			wishTipUIByCharId.SwitchUIState(HotSpringGameWishTipUI.State.Require, p2: false);
 		}
 	}
 
-	private void OnLikeBubbleSpawnEvent(LikeBubbleSpawnEvent _1)
+	private void OnLikeBubbleSpawnEvent(LikeBubbleSpawnEvent p1)
 	{
-		LikeBubbleData likeBubbleData = m_gameInstance._0024OWc(_1.m_bubbleInstanceId);
+		LikeBubbleData likeBubbleData = m_gameInstance._0024JXc(p1.m_bubbleInstanceId);
 		if (likeBubbleData == null)
 		{
-			Debug.LogError($"bubbleData is null instanceId:{_1.m_bubbleInstanceId}");
+			Debug.LogError($"bubbleData is null instanceId:{p1.m_bubbleInstanceId}");
 			return;
 		}
 		HotSpringGameActor actor = HotSpringGameSceneTask.Instance.GetActor(likeBubbleData.m_charId);
@@ -451,56 +451,56 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 		hotSpringGameHeartUI.SwitchBigOrSmallHeart(likeBubbleData.m_isBigLikeBubble);
 	}
 
-	private void OnLikeBubbleHideEvent(LikeBubbleHideEvent _1)
+	private void OnLikeBubbleHideEvent(LikeBubbleHideEvent p1)
 	{
-		Debug.Log($"OnLikeBubbleHideEvent bubbleInstanceId:{_1.m_bubbleInstanceId}");
-		if (!m_mainCtrl.GetHeartUIById(_1.m_bubbleInstanceId))
+		Debug.Log($"OnLikeBubbleHideEvent bubbleInstanceId:{p1.m_bubbleInstanceId}");
+		if (!m_mainCtrl.GetHeartUIById(p1.m_bubbleInstanceId))
 		{
-			Debug.LogError($"heartUI is null instanceId:{_1.m_bubbleInstanceId}");
+			Debug.LogError($"heartUI is null instanceId:{p1.m_bubbleInstanceId}");
 		}
 		else
 		{
-			m_mainCtrl.ReleaseHeartUIToPool(_1.m_bubbleInstanceId);
+			m_mainCtrl.ReleaseHeartUIToPool(p1.m_bubbleInstanceId);
 		}
 	}
 
-	private void OnLikeBubbleClickedEvent(LikeBubbleClickedEvent _1)
+	private void OnLikeBubbleClickedEvent(LikeBubbleClickedEvent p1)
 	{
-		int bubbleId = _1.m_bubbleInstanceId;
+		int bubbleId = p1.m_bubbleInstanceId;
 		HotSpringGameHeartUI heartUIById = m_mainCtrl.GetHeartUIById(bubbleId);
 		if (!heartUIById)
 		{
 			Debug.LogError($"heartUI is null instanceId:{bubbleId}");
 			return;
 		}
-		heartUIById.ShowOnClickAnim(delegate
+		heartUIById.ShowOnClickAnim((bool flag) =>
 		{
 			m_mainCtrl.ReleaseHeartUIToPool(bubbleId);
 		});
 	}
 
-	private void OnLikeBilityGetEvent(LikeBilityGetEvent _1)
+	private void OnLikeBilityGetEvent(LikeBilityGetEvent p1)
 	{
 	}
 
-	private void OnSpaTimeStartEvent(SpaTimeStartEvent _1)
+	private void OnSpaTimeStartEvent(SpaTimeStartEvent p1)
 	{
-		HotSpringGameSceneTask.Instance.m_largeFogEfx.SetActiveSafely(_1: true);
-		HotSpringGameSceneTask.Instance.m_smallFogEfx.SetActiveSafely(_1: false);
-		m_mainCtrl.SwitchAndRefreshRightTopUI(_1: true);
+		HotSpringGameSceneTask.Instance.m_largeFogEfx.SetActiveSafely(p2: true);
+		HotSpringGameSceneTask.Instance.m_smallFogEfx.SetActiveSafely(p2: false);
+		m_mainCtrl.SwitchAndRefreshRightTopUI(p1: true);
 		m_mainCtrl.HideAllWishUIOnSpaTimeStart();
-		m_mainCtrl.n_spaTimeUIState.SetActiveSafely(_1: true);
+		m_mainCtrl.n_spaTimeUIState.SetActiveSafely(p2: true);
 		m_mainCtrl.n_spaTimeUIState.SetToUIStateExtra("Success");
-		m_mainCtrl.ShowOrHideDesk(_1: false);
+		m_mainCtrl.ShowOrHideDesk(p1: false);
 	}
 
-	private void OnSpaTimeEndEvent(SpaTimeEndEvent _1)
+	private void OnSpaTimeEndEvent(SpaTimeEndEvent p1)
 	{
-		HotSpringGameSceneTask.Instance.m_largeFogEfx.SetActiveSafely(_1: false);
-		HotSpringGameSceneTask.Instance.m_smallFogEfx.SetActiveSafely(_1: true);
-		m_mainCtrl.SwitchAndRefreshRightTopUI(_1: false);
-		m_mainCtrl.n_spaTimeUIState.SetActiveSafely(_1: false);
-		m_mainCtrl.ShowOrHideDesk(_1: true);
+		HotSpringGameSceneTask.Instance.m_largeFogEfx.SetActiveSafely(p2: false);
+		HotSpringGameSceneTask.Instance.m_smallFogEfx.SetActiveSafely(p2: true);
+		m_mainCtrl.SwitchAndRefreshRightTopUI(p1: false);
+		m_mainCtrl.n_spaTimeUIState.SetActiveSafely(p2: false);
+		m_mainCtrl.ShowOrHideDesk(p1: true);
 		foreach (HotSpringActor value in m_gameInstance.m_gameContext.m_actorDict.Values)
 		{
 			if (value.m_currentWishData.HasValue)
@@ -518,36 +518,36 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 		}
 	}
 
-	private void OnGameTickSecondEvent(GameTickSecondEvent _1)
+	private void OnGameTickSecondEvent(GameTickSecondEvent p1)
 	{
-		int num = Mathf.Max(m_gameInstance.m_gameContext.m_totalCanPlaySeconds - _1.m_costSeconds, 0);
-		m_mainCtrl.RefreshLeftSecondsUI(num);
+		int p2 = Mathf.Max(m_gameInstance.m_gameContext.m_totalCanPlaySeconds - p1.m_costSeconds, 0);
+		m_mainCtrl.RefreshLeftSecondsUI(p2);
 	}
 
-	private void OnTeaBurnFinishEvent(TeaBurnFinishEvent _1)
+	private void OnTeaBurnFinishEvent(TeaBurnFinishEvent p1)
 	{
 		m_mainCtrl.RefreshTeaBowlUI();
-		m_mainCtrl.RefreshBurnFinishedTeaCupUI(_1.m_finishTeaCup);
+		m_mainCtrl.RefreshBurnFinishedTeaCupUI(p1.m_finishTeaCup);
 		if (m_mainCtrl.m_dragItemUI.gameObject.activeSelf && m_mainCtrl.m_dragItemUI.m_isTeaCup)
 		{
-			m_mainCtrl.m_dragItemUI.RefreshUI(HotSpringGameWishType.HotSpringGameWishType_Tea, _1.m_finishTeaCup.m_teaType, _1: true);
+			m_mainCtrl.m_dragItemUI.RefreshUI(HotSpringGameWishType.HotSpringGameWishType_Tea, p1.m_finishTeaCup.m_teaType, p3: true);
 		}
 	}
 
-	private void OnGetScoreEvent(GetScoreEvent _1)
+	private void OnGetScoreEvent(GetScoreEvent p1)
 	{
 		m_mainCtrl.RefreshCurrentScore((int)Math.Round((float)m_gameInstance.m_gameContext.m_currentTotalScore));
-		bool flag = m_gameInstance._0024oWc();
-		m_mainCtrl.m_scoreTargetCompeleteObj.SetActiveSafely(flag);
+		bool p2 = m_gameInstance._0024jXc();
+		m_mainCtrl.m_scoreTargetCompeleteObj.SetActiveSafely(p2);
 		m_mainCtrl.SwitchAndRefreshRightTopUI(m_gameInstance.m_gameContext.m_spaTimeStateData.m_isInSpaTimeState);
 	}
 
-	private void OnAngerEvent(AngerEvent _1)
+	private void OnAngerEvent(AngerEvent p1)
 	{
-		HotSpringGameWishTipUI wishTipUIByCharId = m_mainCtrl.GetWishTipUIByCharId(_1.m_charId);
+		HotSpringGameWishTipUI wishTipUIByCharId = m_mainCtrl.GetWishTipUIByCharId(p1.m_charId);
 		if (!wishTipUIByCharId)
 		{
-			Debug.LogError($"wishTipUI is null charId:{_1.m_charId}");
+			Debug.LogError($"wishTipUI is null charId:{p1.m_charId}");
 		}
 		else
 		{
@@ -555,14 +555,14 @@ public class HotSpringGameMainUITask(string _1) : UITask(typeof(HotSpringGameMai
 		}
 	}
 
-	private void OnTeaBurnStartEvent(TeaBurnStartEvent _1)
+	private void OnTeaBurnStartEvent(TeaBurnStartEvent p1)
 	{
 		m_mainCtrl.RefreshTeaBowlUI();
 	}
 
-	private void OnLikeBubbleFadeOutEvent(LikeBubbleFadeOutEvent _1)
+	private void OnLikeBubbleFadeOutEvent(LikeBubbleFadeOutEvent p1)
 	{
-		HotSpringGameHeartUI heartUIById = m_mainCtrl.GetHeartUIById(_1.m_bubbleInstanceId);
+		HotSpringGameHeartUI heartUIById = m_mainCtrl.GetHeartUIById(p1.m_bubbleInstanceId);
 		if ((bool)heartUIById)
 		{
 			heartUIById.ShowFadeOut();

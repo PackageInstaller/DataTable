@@ -31,29 +31,29 @@ public class KillEffectBottomSlotUI : UIControllerBase
 	[AutoBind("./Selected", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_selectedImage;
 
-	public void RefreshUI(int _1, int _1, bool _1)
+	public void RefreshUI(int p1, int p2, bool p3)
 	{
-		m_charId = _1;
-		m_index = _1;
-		SetSelect(_1);
-		if (_1 == 0)
+		m_charId = p1;
+		m_index = p2;
+		SetSelect(p3);
+		if (p1 == 0)
 		{
-			m_emptyImage.SetActiveSafely(_1: true);
-			m_heroImage.SetActiveSafely(_1: false);
-			m_qualityImage.SetActiveSafely(_1: false);
+			m_emptyImage.SetActiveSafely(p2: true);
+			m_heroImage.SetActiveSafely(p2: false);
+			m_qualityImage.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_emptyImage.SetActiveSafely(_1: false);
-			m_heroImage.SetActiveSafely(_1: true);
-			m_qualityImage.SetActiveSafely(_1: true);
-			UIUtility.SetSmallHeadIcon(m_heroImage, m_qualityImage, _1);
+			m_emptyImage.SetActiveSafely(p2: false);
+			m_heroImage.SetActiveSafely(p2: true);
+			m_qualityImage.SetActiveSafely(p2: true);
+			UIUtility.SetSmallHeadIcon(m_heroImage, m_qualityImage, p1);
 		}
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selected = _1;
-		m_selectedImage.SetActiveSafely(_1);
+		m_selected = p1;
+		m_selectedImage.SetActiveSafely(p1);
 	}
 }

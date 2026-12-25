@@ -118,7 +118,7 @@ public sealed class ConfigDataCardPoolExchangeInfo : IMessage<ConfigDataCardPool
 		}
 	}
 
-	public string UnlockTip => ConfigDataUtils._0024MGb(UnlockTipStrKey);
+	public string UnlockTip => ConfigDataUtils._0024Shb(UnlockTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCardPoolExchangeInfo()
@@ -126,17 +126,17 @@ public sealed class ConfigDataCardPoolExchangeInfo : IMessage<ConfigDataCardPool
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCardPoolExchangeInfo(ConfigDataCardPoolExchangeInfo _1)
+	public ConfigDataCardPoolExchangeInfo(ConfigDataCardPoolExchangeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CardPoolId_ = _1.CardPoolId_;
-		BeforeExchangeItems_ = _1.BeforeExchangeItems_.Clone();
-		AfterExchangeItems_ = _1.AfterExchangeItems_.Clone();
-		ExchangeTimes_ = _1.ExchangeTimes_;
-		ExchangeCondList_ = _1.ExchangeCondList_.Clone();
-		UnlockTipStrKey_ = _1.UnlockTipStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CardPoolId_ = p1.CardPoolId_;
+		BeforeExchangeItems_ = p1.BeforeExchangeItems_.Clone();
+		AfterExchangeItems_ = p1.AfterExchangeItems_.Clone();
+		ExchangeTimes_ = p1.ExchangeTimes_;
+		ExchangeCondList_ = p1.ExchangeCondList_.Clone();
+		UnlockTipStrKey_ = p1.UnlockTipStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -146,51 +146,51 @@ public sealed class ConfigDataCardPoolExchangeInfo : IMessage<ConfigDataCardPool
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCardPoolExchangeInfo);
+		return Equals(p1 as ConfigDataCardPoolExchangeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCardPoolExchangeInfo _1)
+	public bool Equals(ConfigDataCardPoolExchangeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CardPoolId != _1.CardPoolId)
+		if (CardPoolId != p1.CardPoolId)
 		{
 			return false;
 		}
-		if (!BeforeExchangeItems_.Equals(_1.BeforeExchangeItems_))
+		if (!BeforeExchangeItems_.Equals(p1.BeforeExchangeItems_))
 		{
 			return false;
 		}
-		if (!AfterExchangeItems_.Equals(_1.AfterExchangeItems_))
+		if (!AfterExchangeItems_.Equals(p1.AfterExchangeItems_))
 		{
 			return false;
 		}
-		if (ExchangeTimes != _1.ExchangeTimes)
+		if (ExchangeTimes != p1.ExchangeTimes)
 		{
 			return false;
 		}
-		if (!ExchangeCondList_.Equals(_1.ExchangeCondList_))
+		if (!ExchangeCondList_.Equals(p1.ExchangeCondList_))
 		{
 			return false;
 		}
-		if (UnlockTipStrKey != _1.UnlockTipStrKey)
+		if (UnlockTipStrKey != p1.UnlockTipStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -230,34 +230,34 @@ public sealed class ConfigDataCardPoolExchangeInfo : IMessage<ConfigDataCardPool
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CardPoolId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CardPoolId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CardPoolId);
 		}
-		BeforeExchangeItems_.WriteTo(_1, _repeated_BeforeExchangeItems_codec);
-		AfterExchangeItems_.WriteTo(_1, _repeated_AfterExchangeItems_codec);
+		BeforeExchangeItems_.WriteTo(p1, _repeated_BeforeExchangeItems_codec);
+		AfterExchangeItems_.WriteTo(p1, _repeated_AfterExchangeItems_codec);
 		if (ExchangeTimes != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ExchangeTimes);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ExchangeTimes);
 		}
-		ExchangeCondList_.WriteTo(_1, _repeated_ExchangeCondList_codec);
+		ExchangeCondList_.WriteTo(p1, _repeated_ExchangeCondList_codec);
 		if (UnlockTipStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(UnlockTipStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(UnlockTipStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -292,24 +292,24 @@ public sealed class ConfigDataCardPoolExchangeInfo : IMessage<ConfigDataCardPool
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCardPoolExchangeInfo _1)
+	public void MergeFrom(ConfigDataCardPoolExchangeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CardPoolId != 0)
+		if (p1.CardPoolId != 0)
 		{
-			CardPoolId = _1.CardPoolId;
+			CardPoolId = p1.CardPoolId;
 		}
 		if (BeforeExchangeItems_ == CommonFields.DefaultItemInfos)
 		{
 			BeforeExchangeItems_ = CommonFields.TempItemInfos;
-			BeforeExchangeItems_.Add(_1.BeforeExchangeItems_);
+			BeforeExchangeItems_.Add(p1.BeforeExchangeItems_);
 			if (BeforeExchangeItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -321,12 +321,12 @@ public sealed class ConfigDataCardPoolExchangeInfo : IMessage<ConfigDataCardPool
 		}
 		else
 		{
-			BeforeExchangeItems_.Add(_1.BeforeExchangeItems_);
+			BeforeExchangeItems_.Add(p1.BeforeExchangeItems_);
 		}
 		if (AfterExchangeItems_ == CommonFields.DefaultItemInfos)
 		{
 			AfterExchangeItems_ = CommonFields.TempItemInfos;
-			AfterExchangeItems_.Add(_1.AfterExchangeItems_);
+			AfterExchangeItems_.Add(p1.AfterExchangeItems_);
 			if (AfterExchangeItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -338,16 +338,16 @@ public sealed class ConfigDataCardPoolExchangeInfo : IMessage<ConfigDataCardPool
 		}
 		else
 		{
-			AfterExchangeItems_.Add(_1.AfterExchangeItems_);
+			AfterExchangeItems_.Add(p1.AfterExchangeItems_);
 		}
-		if (_1.ExchangeTimes != 0)
+		if (p1.ExchangeTimes != 0)
 		{
-			ExchangeTimes = _1.ExchangeTimes;
+			ExchangeTimes = p1.ExchangeTimes;
 		}
 		if (ExchangeCondList_ == CommonFields.DefaultConditionInfos)
 		{
 			ExchangeCondList_ = CommonFields.TempConditionInfos;
-			ExchangeCondList_.Add(_1.ExchangeCondList_);
+			ExchangeCondList_.Add(p1.ExchangeCondList_);
 			if (ExchangeCondList_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -359,37 +359,37 @@ public sealed class ConfigDataCardPoolExchangeInfo : IMessage<ConfigDataCardPool
 		}
 		else
 		{
-			ExchangeCondList_.Add(_1.ExchangeCondList_);
+			ExchangeCondList_.Add(p1.ExchangeCondList_);
 		}
-		if (_1.UnlockTipStrKey.Length != 0)
+		if (p1.UnlockTipStrKey.Length != 0)
 		{
-			UnlockTipStrKey = _1.UnlockTipStrKey;
+			UnlockTipStrKey = p1.UnlockTipStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CardPoolId = _1.ReadInt32();
+				CardPoolId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (BeforeExchangeItems_ == CommonFields.DefaultItemInfos)
 				{
 					BeforeExchangeItems_ = CommonFields.TempItemInfos;
-					BeforeExchangeItems_.AddEntriesFrom(_1, _repeated_BeforeExchangeItems_codec);
+					BeforeExchangeItems_.AddEntriesFrom(p1, _repeated_BeforeExchangeItems_codec);
 					if (BeforeExchangeItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -401,14 +401,14 @@ public sealed class ConfigDataCardPoolExchangeInfo : IMessage<ConfigDataCardPool
 				}
 				else
 				{
-					BeforeExchangeItems_.AddEntriesFrom(_1, _repeated_BeforeExchangeItems_codec);
+					BeforeExchangeItems_.AddEntriesFrom(p1, _repeated_BeforeExchangeItems_codec);
 				}
 				break;
 			case 42u:
 				if (AfterExchangeItems_ == CommonFields.DefaultItemInfos)
 				{
 					AfterExchangeItems_ = CommonFields.TempItemInfos;
-					AfterExchangeItems_.AddEntriesFrom(_1, _repeated_AfterExchangeItems_codec);
+					AfterExchangeItems_.AddEntriesFrom(p1, _repeated_AfterExchangeItems_codec);
 					if (AfterExchangeItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -420,17 +420,17 @@ public sealed class ConfigDataCardPoolExchangeInfo : IMessage<ConfigDataCardPool
 				}
 				else
 				{
-					AfterExchangeItems_.AddEntriesFrom(_1, _repeated_AfterExchangeItems_codec);
+					AfterExchangeItems_.AddEntriesFrom(p1, _repeated_AfterExchangeItems_codec);
 				}
 				break;
 			case 48u:
-				ExchangeTimes = _1.ReadInt32();
+				ExchangeTimes = p1.ReadInt32();
 				break;
 			case 58u:
 				if (ExchangeCondList_ == CommonFields.DefaultConditionInfos)
 				{
 					ExchangeCondList_ = CommonFields.TempConditionInfos;
-					ExchangeCondList_.AddEntriesFrom(_1, _repeated_ExchangeCondList_codec);
+					ExchangeCondList_.AddEntriesFrom(p1, _repeated_ExchangeCondList_codec);
 					if (ExchangeCondList_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -442,11 +442,11 @@ public sealed class ConfigDataCardPoolExchangeInfo : IMessage<ConfigDataCardPool
 				}
 				else
 				{
-					ExchangeCondList_.AddEntriesFrom(_1, _repeated_ExchangeCondList_codec);
+					ExchangeCondList_.AddEntriesFrom(p1, _repeated_ExchangeCondList_codec);
 				}
 				break;
 			case 66u:
-				UnlockTipStrKey = string.Intern(_1.ReadString());
+				UnlockTipStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

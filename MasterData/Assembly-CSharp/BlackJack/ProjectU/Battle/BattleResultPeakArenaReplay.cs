@@ -8,9 +8,9 @@ public class BattleResultPeakArenaReplay : BattleResultBase
 {
 	private BattleReplayContext m_replayContext;
 
-	public BattleResultPeakArenaReplay(BattleReplayContext _1)
+	public BattleResultPeakArenaReplay(BattleReplayContext p1)
 	{
-		m_replayContext = _1;
+		m_replayContext = p1;
 	}
 
 	protected override void OnStartResult()
@@ -29,8 +29,8 @@ public class BattleResultPeakArenaReplay : BattleResultBase
 		HandleResult();
 		if (m_replayContext.reportSource == 8)
 		{
-			string text = BattleOperateLog.OutputReplayOperateLog(m_collection.peakArenaReport.ReportInfo, m_record, GameStaticVar.playerContext.GetCurrServerTime(), 1, 1, BattleStaticVar.mainBattle._0024gCd()._0024MEb().BattleTurnCount);
-			Singleton<SDKProxy>.Instance.UploadBattleLog(text, _1: false);
+			string p = BattleOperateLog.OutputReplayOperateLog(m_collection.peakArenaReport.ReportInfo, m_record, GameStaticVar.playerContext.GetCurrServerTime(), 1, 1, BattleStaticVar.mainBattle._0024iDd()._0024Sfb().BattleTurnCount);
+			Singleton<SDKProxy>.Instance.UploadBattleLog(p, p2: false);
 		}
 	}
 
@@ -49,7 +49,7 @@ public class BattleResultPeakArenaReplay : BattleResultBase
 		{
 			return;
 		}
-		string text = GameStaticVar.gamePlayer._0024ojD();
+		string text = GameStaticVar.gamePlayer._0024qkD();
 		if (m_replayContext.peakArenaReport.ReportInfo.AttackerInfo.UserId == text)
 		{
 			if (m_replayContext.peakArenaReport.ReportInfo.WinUserId == text)
@@ -74,11 +74,11 @@ public class BattleResultPeakArenaReplay : BattleResultBase
 		}
 		else if (m_replayContext.peakArenaReport.ReportInfo.WinUserId == m_replayContext.peakArenaReport.ReportInfo.AttackerInfo.UserId)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_3), m_replayContext.peakArenaReport.ReportInfo.DefenderInfo.Name));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaCommonTips_3), m_replayContext.peakArenaReport.ReportInfo.DefenderInfo.Name));
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_3), m_replayContext.peakArenaReport.ReportInfo.AttackerInfo.Name));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaCommonTips_3), m_replayContext.peakArenaReport.ReportInfo.AttackerInfo.Name));
 		}
 	}
 }

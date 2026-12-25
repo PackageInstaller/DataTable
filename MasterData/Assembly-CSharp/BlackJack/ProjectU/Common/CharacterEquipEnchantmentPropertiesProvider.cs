@@ -4,41 +4,41 @@ namespace BlackJack.ProjectU.Common;
 
 public class CharacterEquipEnchantmentPropertiesProvider : CommonPropertiesProvider
 {
-	private readonly CharacterEquipType _0024bW;
+	private readonly CharacterEquipType _0024RW;
 
-	private int _0024BW;
+	private int _0024sW;
 
-	public CharacterEquipType EquipType => _0024bW;
+	public CharacterEquipType EquipType => _0024RW;
 
-	public int ScrollId => _0024BW;
+	public int ScrollId => _0024sW;
 
-	public CharacterEquipEnchantmentPropertiesProvider(CharacterEquipType _1, InstanceBagItem _1)
+	public CharacterEquipEnchantmentPropertiesProvider(CharacterEquipType p1, InstanceBagItem p2)
 	{
-		_0024bW = _1;
-		_0024BW = _1?.m_itemId ?? 0;
-		_0024PAb();
+		_0024RW = p1;
+		_0024sW = p2?.m_itemId ?? 0;
+		_0024Ubb();
 	}
 
-	private void _0024PAb()
+	private void _0024Ubb()
 	{
-		_0024rbb();
-		if (ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_0024BW) != null)
+		_0024wBb();
+		if (ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_0024sW) != null)
 		{
-			_0024pbb();
+			_0024uBb();
 		}
 	}
 
-	public void _0024qAb(int _1)
+	public void _0024vbb(int p1)
 	{
-		_0024BW = _1;
+		_0024sW = p1;
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 		}
-		_0024rbb();
-		if (ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_0024BW) != null)
+		_0024wBb();
+		if (ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_0024sW) != null)
 		{
-			_0024pbb();
+			_0024uBb();
 			if (EventOnPropertiesGroupDirty != null)
 			{
 				EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);

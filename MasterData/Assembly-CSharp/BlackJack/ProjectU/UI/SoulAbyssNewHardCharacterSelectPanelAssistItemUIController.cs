@@ -23,19 +23,19 @@ public class SoulAbyssNewHardCharacterSelectPanelAssistItemUIController : UICont
 
 	private event Action<int, GameObject> EventOnButtonClick;
 
-	public void Init(Action<int, GameObject> _1)
+	public void Init(Action<int, GameObject> p1)
 	{
 		m_button.onClick.RemoveListener(OnButtonClick);
 		m_button.onClick.AddListener(OnButtonClick);
-		EventOnButtonClick = _1;
+		EventOnButtonClick = p1;
 	}
 
-	public void UpdateItem(int _1, bool _1)
+	public void UpdateItem(int p1, bool p2)
 	{
-		m_assistId = _1;
-		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
+		m_assistId = p1;
+		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p1);
 		m_image.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Active" : "Inactive");
+		m_stateCtrl.SetToUIStateExtra(p2 ? "Active" : "Inactive");
 	}
 
 	private void OnButtonClick()

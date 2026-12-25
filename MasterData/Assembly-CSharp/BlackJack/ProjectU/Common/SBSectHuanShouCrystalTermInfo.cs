@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectHuanShouCrystalTermInfo
 {
 	[CompilerGenerated]
-	private int _0024rQA;
+	private int _0024krA;
 
 	[CompilerGenerated]
-	private int _0024RQA;
+	private int _0024KrA;
 
 	[CompilerGenerated]
-	private SBSectHuanShouCrystalTermRarity _0024sQA;
+	private SBSectHuanShouCrystalTermRarity _0024lrA;
 
 	[CompilerGenerated]
-	private int _0024SQA;
+	private int _0024LrA;
 
 	public int SlotIdx
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024rQA;
+			return _0024krA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rQA = value;
+			_0024krA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class SBSectHuanShouCrystalTermInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RQA;
+			return _0024KrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RQA = value;
+			_0024KrA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class SBSectHuanShouCrystalTermInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sQA;
+			return _0024lrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sQA = value;
+			_0024lrA = value;
 		}
 	}
 
@@ -64,16 +64,16 @@ public class SBSectHuanShouCrystalTermInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SQA;
+			return _0024LrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SQA = value;
+			_0024LrA = value;
 		}
 	}
 
-	public SBSectHuanShouCrystalTermInfo _0024Xlb()
+	public SBSectHuanShouCrystalTermInfo _0024Dmb()
 	{
 		return new SBSectHuanShouCrystalTermInfo
 		{

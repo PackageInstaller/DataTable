@@ -12,14 +12,14 @@ public class ComposeRongLianConfirmItemUICtrl : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_dummy;
 
-	public void SetItemInfo(BagItem _1, bool _1 = true)
+	public void SetItemInfo(BagItem p1, bool p2 = true)
 	{
-		m_itemCtrl.SetItemInfo(_1, _1);
+		m_itemCtrl.SetItemInfo(p1, p2);
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemCtrl = CommonItemIconUIController.CreateItemIcon(m_dummy.transform, null, true, true);
+		m_itemCtrl = CommonItemIconUIController.CreateItemIcon(m_dummy.transform, null, p3: true, p4: true);
 	}
 }

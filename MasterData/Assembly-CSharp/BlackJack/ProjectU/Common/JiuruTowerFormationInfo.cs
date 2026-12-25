@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class JiuruTowerFormationInfo
 {
 	[CompilerGenerated]
-	private int _0024EJA;
+	private int _0024WJA;
 
 	public HashSet<int> Formations = new HashSet<int>();
 
@@ -15,17 +15,17 @@ public class JiuruTowerFormationInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EJA;
+			return _0024WJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EJA = value;
+			_0024WJA = value;
 		}
 	}
 
-	public JiuruTowerFormationInfo(int _1)
+	public JiuruTowerFormationInfo(int p1)
 	{
-		SubLevelId = _1;
+		SubLevelId = p1;
 	}
 }

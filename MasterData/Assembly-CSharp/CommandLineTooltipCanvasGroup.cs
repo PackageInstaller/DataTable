@@ -5,12 +5,12 @@ public class CommandLineTooltipCanvasGroup : MonoBehaviour, IPointerEnterHandler
 {
 	public CanvasGroup helperWindow;
 
-	public void OnPointerEnter(PointerEventData _1)
+	public void OnPointerEnter(PointerEventData p1)
 	{
 		helperWindow.alpha = 1f;
 	}
 
-	public void OnPointerExit(PointerEventData _1)
+	public void OnPointerExit(PointerEventData p1)
 	{
 		helperWindow.alpha = 0f;
 	}

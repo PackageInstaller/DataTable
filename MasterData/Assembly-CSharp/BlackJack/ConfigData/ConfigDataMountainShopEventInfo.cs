@@ -122,16 +122,16 @@ public sealed class ConfigDataMountainShopEventInfo : IMessage<ConfigDataMountai
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMountainShopEventInfo(ConfigDataMountainShopEventInfo _1)
+	public ConfigDataMountainShopEventInfo(ConfigDataMountainShopEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SellQuantity_ = _1.SellQuantity_;
-		Items_ = _1.Items_.Clone();
-		Weight_ = _1.Weight_;
-		Group_ = _1.Group_;
-		ModelId_ = _1.ModelId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SellQuantity_ = p1.SellQuantity_;
+		Items_ = p1.Items_.Clone();
+		Weight_ = p1.Weight_;
+		Group_ = p1.Group_;
+		ModelId_ = p1.ModelId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ConfigDataMountainShopEventInfo : IMessage<ConfigDataMountai
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMountainShopEventInfo);
+		return Equals(p1 as ConfigDataMountainShopEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMountainShopEventInfo _1)
+	public bool Equals(ConfigDataMountainShopEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SellQuantity != _1.SellQuantity)
+		if (SellQuantity != p1.SellQuantity)
 		{
 			return false;
 		}
-		if (!Items_.Equals(_1.Items_))
+		if (!Items_.Equals(p1.Items_))
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		if (Group != _1.Group)
+		if (Group != p1.Group)
 		{
 			return false;
 		}
-		if (ModelId != _1.ModelId)
+		if (ModelId != p1.ModelId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ConfigDataMountainShopEventInfo : IMessage<ConfigDataMountai
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SellQuantity != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SellQuantity);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SellQuantity);
 		}
-		Items_.WriteTo(_1, _repeated_Items_codec);
+		Items_.WriteTo(p1, _repeated_Items_codec);
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Weight);
 		}
 		if (Group != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Group);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Group);
 		}
 		if (ModelId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(ModelId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(ModelId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,24 +290,24 @@ public sealed class ConfigDataMountainShopEventInfo : IMessage<ConfigDataMountai
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMountainShopEventInfo _1)
+	public void MergeFrom(ConfigDataMountainShopEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SellQuantity != 0)
+		if (p1.SellQuantity != 0)
 		{
-			SellQuantity = _1.SellQuantity;
+			SellQuantity = p1.SellQuantity;
 		}
 		if (Items_ == CommonFields.DefaultItemInfoWithWeights)
 		{
 			Items_ = CommonFields.TempItemInfoWithWeights;
-			Items_.Add(_1.Items_);
+			Items_.Add(p1.Items_);
 			if (Items_.Count != 0)
 			{
 				CommonFields.TempItemInfoWithWeights = new RepeatedField<ItemInfoWithWeight>();
@@ -319,45 +319,45 @@ public sealed class ConfigDataMountainShopEventInfo : IMessage<ConfigDataMountai
 		}
 		else
 		{
-			Items_.Add(_1.Items_);
+			Items_.Add(p1.Items_);
 		}
-		if (_1.Weight != 0)
+		if (p1.Weight != 0)
 		{
-			Weight = _1.Weight;
+			Weight = p1.Weight;
 		}
-		if (_1.Group != 0)
+		if (p1.Group != 0)
 		{
-			Group = _1.Group;
+			Group = p1.Group;
 		}
-		if (_1.ModelId != 0)
+		if (p1.ModelId != 0)
 		{
-			ModelId = _1.ModelId;
+			ModelId = p1.ModelId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SellQuantity = _1.ReadInt32();
+				SellQuantity = p1.ReadInt32();
 				break;
 			case 34u:
 				if (Items_ == CommonFields.DefaultItemInfoWithWeights)
 				{
 					Items_ = CommonFields.TempItemInfoWithWeights;
-					Items_.AddEntriesFrom(_1, _repeated_Items_codec);
+					Items_.AddEntriesFrom(p1, _repeated_Items_codec);
 					if (Items_.Count != 0)
 					{
 						CommonFields.TempItemInfoWithWeights = new RepeatedField<ItemInfoWithWeight>();
@@ -369,17 +369,17 @@ public sealed class ConfigDataMountainShopEventInfo : IMessage<ConfigDataMountai
 				}
 				else
 				{
-					Items_.AddEntriesFrom(_1, _repeated_Items_codec);
+					Items_.AddEntriesFrom(p1, _repeated_Items_codec);
 				}
 				break;
 			case 40u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			case 48u:
-				Group = _1.ReadInt32();
+				Group = p1.ReadInt32();
 				break;
 			case 56u:
-				ModelId = _1.ReadInt32();
+				ModelId = p1.ReadInt32();
 				break;
 			}
 		}

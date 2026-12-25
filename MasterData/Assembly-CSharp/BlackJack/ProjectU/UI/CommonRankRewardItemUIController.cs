@@ -37,12 +37,12 @@ public class CommonRankRewardItemUIController : UIControllerBase
 	public void Init()
 	{
 		m_itemPool.Setup(m_rewardItemObj, m_rewardItemRoot.gameObject);
-		m_rewardItemObj.SetActiveSafely(_1: false);
+		m_rewardItemObj.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		ConfigDataRankingListRewardInfo configDataRankingListRewardInfo = ConfigDataLoader.Instance.GetConfigDataRankingListRewardInfo(_1);
+		ConfigDataRankingListRewardInfo configDataRankingListRewardInfo = ConfigDataLoader.Instance.GetConfigDataRankingListRewardInfo(p1);
 		if (configDataRankingListRewardInfo.RankRange.get_Item(1) > 0)
 		{
 			m_text.SetTextSafely($"{configDataRankingListRewardInfo.RankRange.get_Item(0)}-{configDataRankingListRewardInfo.RankRange.get_Item(1)}");
@@ -59,44 +59,44 @@ public class CommonRankRewardItemUIController : UIControllerBase
 			int num = 0;
 			foreach (ItemInfo attachment in configDataMailInfo.Attachments)
 			{
-				bool _2 = false;
-				CommonItemIconUIController componentInChildren = m_itemPool.Allocate(out _2).GetComponentInChildren<CommonItemIconUIController>();
-				if (_2)
+				bool p2 = false;
+				CommonItemIconUIController componentInChildren = m_itemPool.Allocate(out p2).GetComponentInChildren<CommonItemIconUIController>();
+				if (p2)
 				{
 					componentInChildren.RegisterDefaultItemClick();
 				}
 				componentInChildren.SetItemInfo(attachment);
-				componentInChildren.SetActiveSafely(_1: true);
+				componentInChildren.SetActiveSafely(p2: true);
 				num++;
 			}
 			m_rewardCount = configDataMailInfo.Attachments.Count;
 			for (int i = num; i < 4; i++)
 			{
-				bool _3 = false;
-				CommonItemIconUIController componentInChildren2 = m_itemPool.Allocate(out _3).GetComponentInChildren<CommonItemIconUIController>();
-				if (_3)
+				bool p3 = false;
+				CommonItemIconUIController componentInChildren2 = m_itemPool.Allocate(out p3).GetComponentInChildren<CommonItemIconUIController>();
+				if (p3)
 				{
 					componentInChildren2.RegisterDefaultItemClick();
 				}
-				componentInChildren2.SetActiveSafely(_1: false);
+				componentInChildren2.SetActiveSafely(p2: false);
 			}
 		}
 		else
 		{
 			for (int j = 0; j < 4; j++)
 			{
-				bool _4 = false;
-				CommonItemIconUIController componentInChildren3 = m_itemPool.Allocate(out _4).GetComponentInChildren<CommonItemIconUIController>();
-				if (_4)
+				bool p4 = false;
+				CommonItemIconUIController componentInChildren3 = m_itemPool.Allocate(out p4).GetComponentInChildren<CommonItemIconUIController>();
+				if (p4)
 				{
 					componentInChildren3.RegisterDefaultItemClick();
 				}
-				componentInChildren3.SetActiveSafely(_1: false);
+				componentInChildren3.SetActiveSafely(p2: false);
 			}
 			m_rewardCount = 0;
 		}
 		m_rewardItemRoot.anchoredPosition = Vector3.zero;
-		m_colorStateCtrl.SetToUIStateExtra((_1 % 2 == 0) ? "White" : "Normal");
+		m_colorStateCtrl.SetToUIStateExtra((p1 % 2 == 0) ? "White" : "Normal");
 	}
 
 	public void SetScrollRect()

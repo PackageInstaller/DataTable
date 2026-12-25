@@ -44,31 +44,31 @@ public class TianDiZhanJiStoryMissionItemUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemCtrls[0] = UIUtility.AttachCommonItemIconCtrl(m_itemDummy1.transform, true, false);
-		m_itemCtrls[1] = UIUtility.AttachCommonItemIconCtrl(m_itemDummy2.transform, true, false);
-		m_itemCtrls[2] = UIUtility.AttachCommonItemIconCtrl(m_itemDummy3.transform, true, false);
-		m_itemCtrls[3] = UIUtility.AttachCommonItemIconCtrl(m_itemDummy4.transform, true, false);
+		m_itemCtrls[0] = UIUtility.AttachCommonItemIconCtrl(m_itemDummy1.transform, p2: true, p3: false);
+		m_itemCtrls[1] = UIUtility.AttachCommonItemIconCtrl(m_itemDummy2.transform, p2: true, p3: false);
+		m_itemCtrls[2] = UIUtility.AttachCommonItemIconCtrl(m_itemDummy3.transform, p2: true, p3: false);
+		m_itemCtrls[3] = UIUtility.AttachCommonItemIconCtrl(m_itemDummy4.transform, p2: true, p3: false);
 	}
 
-	public void RefreshView(ILBGamePlayerProcessingMissionBase _1)
+	public void RefreshView(ILBGamePlayerProcessingMissionBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		ConfigDataMissionInfo configDataMissionInfo = _1._0024RHe();
+		ConfigDataMissionInfo configDataMissionInfo = p1._0024Gje();
 		if (configDataMissionInfo != null)
 		{
-			m_titleTxt.text = ConfigDataUtils._0024MGb(configDataMissionInfo.TitleStrKey);
-			m_descTxt.text = ConfigDataUtils._0024MGb(configDataMissionInfo.DescStrKey);
+			m_titleTxt.text = ConfigDataUtils._0024Shb(configDataMissionInfo.TitleStrKey);
+			m_descTxt.text = ConfigDataUtils._0024Shb(configDataMissionInfo.DescStrKey);
 		}
 		else
 		{
-			m_titleTxt.text = _1._0024SHe().ToString();
+			m_titleTxt.text = p1._0024Hje().ToString();
 			m_descTxt.text = string.Empty;
 		}
-		int num = _1._0024THe();
-		int num2 = _1._0024uHe();
+		int num = p1._0024Ije();
+		int num2 = p1._0024jje();
 		if (num2 != 0)
 		{
 			m_progressBar.fillAmount = (float)num / (float)num2;
@@ -76,11 +76,11 @@ public class TianDiZhanJiStoryMissionItemUIController : UIControllerBase
 		}
 		else
 		{
-			m_progressBar.fillAmount = (_1._0024tHe() ? 1 : 0);
+			m_progressBar.fillAmount = (p1._0024ije() ? 1 : 0);
 			m_progressValueTxt.text = $"<color=#F19149FF>{num}</color>/{num2}";
 		}
 		m_items.Clear();
-		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(_1._0024sHe(), m_items);
+		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(p1._0024hje(), m_items);
 		for (int i = 0; i < m_itemCtrls.Length; i++)
 		{
 			m_itemCtrls[i].SetActiveSafely(i < m_items.Count);

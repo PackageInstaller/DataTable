@@ -4,7 +4,7 @@ namespace BlackJack.LibClient.Protocol;
 
 public interface IProtoProvider
 {
-	Type GetTypeById(int _1);
+	Type GetTypeById(int p1);
 
-	int GetIdByType(Type _1);
+	int GetIdByType(Type p1);
 }

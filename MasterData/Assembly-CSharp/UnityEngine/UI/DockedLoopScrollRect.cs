@@ -38,27 +38,27 @@ public abstract class DockedLoopScrollRect : LoopScrollRect
 		}
 	}
 
-	public override void RefillCells(int _1 = 0, bool _1 = true)
+	public override void RefillCells(int p1 = 0, bool p2 = true)
 	{
 		SetState(ScrollRectState.Init);
-		base.RefillCells(_1);
+		base.RefillCells(p1);
 	}
 
-	public override void OnBeginDrag(PointerEventData _1)
+	public override void OnBeginDrag(PointerEventData p1)
 	{
-		if (_1.button == PointerEventData.InputButton.Left && IsActive())
+		if (p1.button == PointerEventData.InputButton.Left && IsActive())
 		{
 			SetState(ScrollRectState.Draging);
-			base.OnBeginDrag(_1);
+			base.OnBeginDrag(p1);
 		}
 	}
 
-	public override void OnEndDrag(PointerEventData _1)
+	public override void OnEndDrag(PointerEventData p1)
 	{
-		if (_1.button == PointerEventData.InputButton.Left)
+		if (p1.button == PointerEventData.InputButton.Left)
 		{
-			Vector2 vector = CalculateElasticOffset();
-			if (IsVector2Equal(vector, Vector2.zero))
+			Vector2 p2 = CalculateElasticOffset();
+			if (IsVector2Equal(p2, Vector2.zero))
 			{
 				SetState(ScrollRectState.Inertia);
 			}
@@ -66,7 +66,7 @@ public abstract class DockedLoopScrollRect : LoopScrollRect
 			{
 				SetState(ScrollRectState.Elastic);
 			}
-			base.OnEndDrag(_1);
+			base.OnEndDrag(p1);
 		}
 	}
 
@@ -90,16 +90,16 @@ public abstract class DockedLoopScrollRect : LoopScrollRect
 		UpdateScrollbarVisibility();
 		UpdateBounds();
 		float unscaledDeltaTime = Time.unscaledDeltaTime;
-		Vector2 vector = Vector2.zero;
+		Vector2 p = Vector2.zero;
 		switch (m_currState)
 		{
 		case ScrollRectState.Elastic:
-			vector = CalculateElasticOffset();
-			TickElastic(vector, unscaledDeltaTime);
+			p = CalculateElasticOffset();
+			TickElastic(p, unscaledDeltaTime);
 			break;
 		case ScrollRectState.Inertia:
-			vector = CalculateElasticOffset();
-			if (!IsVector2Equal(vector, Vector2.zero))
+			p = CalculateElasticOffset();
+			if (!IsVector2Equal(p, Vector2.zero))
 			{
 				SetState(ScrollRectState.Elastic);
 				return;
@@ -107,14 +107,14 @@ public abstract class DockedLoopScrollRect : LoopScrollRect
 			TickInertia(unscaledDeltaTime);
 			break;
 		case ScrollRectState.Docking:
-			vector = CalculateElasticOffset();
-			if (!IsVector2Equal(vector, Vector2.zero))
+			p = CalculateElasticOffset();
+			if (!IsVector2Equal(p, Vector2.zero))
 			{
 				SetState(ScrollRectState.Elastic);
 				return;
 			}
-			vector = CalculateDockOffset();
-			TickDocking(vector, unscaledDeltaTime);
+			p = CalculateDockOffset();
+			TickDocking(p, unscaledDeltaTime);
 			break;
 		}
 		if (m_Dragging && m_Inertia)
@@ -124,7 +124,7 @@ public abstract class DockedLoopScrollRect : LoopScrollRect
 		}
 		if (m_ViewBounds != m_PrevViewBounds || m_ContentBounds != m_PrevContentBounds || m_Content.anchoredPosition != m_PrevPosition)
 		{
-			UpdateScrollbars(vector);
+			UpdateScrollbars(p);
 			m_OnValueChanged.Invoke(normalizedPosition);
 			UpdatePrevData();
 		}
@@ -167,10 +167,10 @@ public abstract class DockedLoopScrollRect : LoopScrollRect
 		m_ContentBounds.center = center;
 	}
 
-	protected void TickElastic(Vector2 _1, float _1)
+	protected void TickElastic(Vector2 p1, float p2)
 	{
 		Vector2 anchoredPosition = m_Content.anchoredPosition;
-		if (IsVector2Equal(_1, Vector2.zero))
+		if (IsVector2Equal(p1, Vector2.zero))
 		{
 			OnMovementEnd();
 			return;
@@ -178,75 +178,75 @@ public abstract class DockedLoopScrollRect : LoopScrollRect
 		for (int i = 0; i < 2; i++)
 		{
 			float currentVelocity = m_Velocity.get_Item(i);
-			anchoredPosition.set_Item(i, Mathf.SmoothDamp(m_Content.anchoredPosition.get_Item(i), m_Content.anchoredPosition.get_Item(i) + _1.get_Item(i), ref currentVelocity, m_Elasticity, float.PositiveInfinity, _1));
+			anchoredPosition.set_Item(i, Mathf.SmoothDamp(m_Content.anchoredPosition.get_Item(i), m_Content.anchoredPosition.get_Item(i) + p1.get_Item(i), ref currentVelocity, m_Elasticity, float.PositiveInfinity, p2));
 			m_Velocity.set_Item(i, currentVelocity);
 		}
 		if (m_Velocity != Vector2.zero)
 		{
 			if (m_MovementType == MovementType.Clamped)
 			{
-				_1 = CalculateOffset(anchoredPosition - m_Content.anchoredPosition);
-				anchoredPosition += _1;
+				p1 = CalculateOffset(anchoredPosition - m_Content.anchoredPosition);
+				anchoredPosition += p1;
 			}
 			SetContentAnchoredPosition(anchoredPosition);
 		}
 	}
 
-	protected virtual void TickInertia(float _1)
+	protected virtual void TickInertia(float p1)
 	{
 	}
 
-	protected virtual void TickDocking(Vector2 _1, float _1)
+	protected virtual void TickDocking(Vector2 p1, float p2)
 	{
 	}
 
-	protected void SetState(ScrollRectState _1)
+	protected void SetState(ScrollRectState p1)
 	{
-		if (m_currState != _1)
+		if (m_currState != p1)
 		{
-			m_currState = _1;
+			m_currState = p1;
 			switch (m_currState)
 			{
 			case ScrollRectState.Init:
-				SetMaskEnable(_1: true);
+				SetMaskEnable(p1: true);
 				break;
 			case ScrollRectState.Draging:
-				SetMaskEnable(_1: true);
+				SetMaskEnable(p1: true);
 				break;
 			case ScrollRectState.Docked:
-				SetMaskEnable(_1: false);
+				SetMaskEnable(p1: false);
 				break;
 			}
 		}
 	}
 
-	protected void SetMaskEnable(bool _1)
+	protected void SetMaskEnable(bool p1)
 	{
-		StartCoroutine(SetMaskEnableImp(_1));
+		StartCoroutine(SetMaskEnableImp(p1));
 	}
 
-	protected IEnumerator SetMaskEnableImp(bool _1)
+	protected IEnumerator SetMaskEnableImp(bool p1)
 	{
 		Mask mask = Mask;
-		if (_1)
+		if (p1)
 		{
 			if (mask != null)
 			{
-				mask.enabled = _1;
+				mask.enabled = p1;
 			}
 			yield break;
 		}
 		yield return null;
 		if (mask != null)
 		{
-			mask.enabled = _1;
+			mask.enabled = p1;
 		}
 	}
 
-	protected bool IsVector2Equal(Vector2 _1, Vector2 _1)
+	protected bool IsVector2Equal(Vector2 p1, Vector2 p2)
 	{
-		float num = _1.x - _1.x;
-		float num2 = _1.y - _1.y;
+		float num = p1.x - p2.x;
+		float num2 = p1.y - p2.y;
 		if (num <= 0.01f && num >= -0.01f)
 		{
 			if (num2 <= 0.01f)

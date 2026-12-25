@@ -30,11 +30,11 @@ public class GameAnnouncementUIController : UIControllerBase
 
 		public int Month { get; set; }
 
-		public LoginAnnouncement(AnnounceType _1, string _1, string _1)
+		public LoginAnnouncement(AnnounceType p1, string p2, string p3)
 		{
-			CurrentType = _1;
-			Title = _1;
-			Content = _1;
+			CurrentType = p1;
+			Title = p2;
+			Content = p3;
 			Day = 28;
 			Month = 12;
 			Name = "Test";
@@ -121,46 +121,46 @@ public class GameAnnouncementUIController : UIControllerBase
 		mSystemToggle.isOn = true;
 	}
 
-	private void OnToggleSystemTab(UIControllerBase _1, bool _1)
+	private void OnToggleSystemTab(UIControllerBase p1, bool p2)
 	{
-		if (ToogleTab(LoginAnnouncement.AnnounceType.Notice, _1))
+		if (ToogleTab(LoginAnnouncement.AnnounceType.Notice, p2))
 		{
 			Refresh(LoginAnnouncement.AnnounceType.Notice, 0);
 			m_announceListScrollRect.GetComponent<ScrollRect>().normalizedPosition = Vector2.one;
 		}
 	}
 
-	private void OnToggleActivityTab(UIControllerBase _1, bool _1)
+	private void OnToggleActivityTab(UIControllerBase p1, bool p2)
 	{
-		if (ToogleTab(LoginAnnouncement.AnnounceType.Activity, _1))
+		if (ToogleTab(LoginAnnouncement.AnnounceType.Activity, p2))
 		{
 			Refresh(LoginAnnouncement.AnnounceType.Activity, 0);
 			m_announceListScrollRect.GetComponent<ScrollRect>().normalizedPosition = Vector2.one;
 		}
 	}
 
-	private bool ToogleTab(LoginAnnouncement.AnnounceType _1, bool _1)
+	private bool ToogleTab(LoginAnnouncement.AnnounceType p1, bool p2)
 	{
-		if (mAnnouncementItemDict.ContainsKey(_1))
+		if (mAnnouncementItemDict.ContainsKey(p1))
 		{
-			foreach (GameAnnouncementItemUIController item in mAnnouncementItemDict.get_Item(_1))
+			foreach (GameAnnouncementItemUIController item in mAnnouncementItemDict.get_Item(p1))
 			{
-				item.SetActiveSafely(_1);
+				item.SetActiveSafely(p2);
 			}
 			return true;
 		}
 		return false;
 	}
 
-	public void SetAnnouncement(string _1)
+	public void SetAnnouncement(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			Debug.LogError("announceText is null.");
 			return;
 		}
 		mAnnouncementDict.Clear();
-		string[] array = _1.Split(new string[1] { "/,\\" }, StringSplitOptions.RemoveEmptyEntries);
+		string[] array = p1.Split(new string[1] { "/,\\" }, StringSplitOptions.RemoveEmptyEntries);
 		if (array.Length % 3 != 0)
 		{
 			Debug.LogError("announce text segments number is not 3 integer multiple.");
@@ -205,77 +205,77 @@ public class GameAnnouncementUIController : UIControllerBase
 				num++;
 			}
 		}
-		m_announceListContentItem.SetActiveSafely(_1: false);
+		m_announceListContentItem.SetActiveSafely(p2: false);
 	}
 
-	private void SetDetailBig(LoginAnnouncement _1)
+	private void SetDetailBig(LoginAnnouncement p1)
 	{
-		mActivityBigRoot.SetActiveSafely(_1: true);
-		mActivitySmallRoot.SetActiveSafely(_1: false);
-		mSystemRoot.SetActiveSafely(_1: false);
-		mActivityBigText.text = _1.Content;
+		mActivityBigRoot.SetActiveSafely(p2: true);
+		mActivitySmallRoot.SetActiveSafely(p2: false);
+		mSystemRoot.SetActiveSafely(p2: false);
+		mActivityBigText.text = p1.Content;
 	}
 
-	private void SetDetailSmall(LoginAnnouncement _1)
+	private void SetDetailSmall(LoginAnnouncement p1)
 	{
-		mActivityBigRoot.SetActiveSafely(_1: false);
-		mActivitySmallRoot.SetActiveSafely(_1: true);
-		mSystemRoot.SetActiveSafely(_1: false);
-		mActivitySmallDescText.text = _1.Content;
-		mActivitySmallTitleText.text = _1.Title;
+		mActivityBigRoot.SetActiveSafely(p2: false);
+		mActivitySmallRoot.SetActiveSafely(p2: true);
+		mSystemRoot.SetActiveSafely(p2: false);
+		mActivitySmallDescText.text = p1.Content;
+		mActivitySmallTitleText.text = p1.Title;
 	}
 
-	private void SetDetailNotice(LoginAnnouncement _1)
+	private void SetDetailNotice(LoginAnnouncement p1)
 	{
-		mActivityBigRoot.SetActiveSafely(_1: false);
-		mActivitySmallRoot.SetActiveSafely(_1: false);
-		mSystemRoot.SetActiveSafely(_1: true);
-		mSystemDescText.text = _1.Content;
-		mSystemTitleText.text = _1.Title;
+		mActivityBigRoot.SetActiveSafely(p2: false);
+		mActivitySmallRoot.SetActiveSafely(p2: false);
+		mSystemRoot.SetActiveSafely(p2: true);
+		mSystemDescText.text = p1.Content;
+		mSystemTitleText.text = p1.Title;
 	}
 
-	public void ChangeAnnouncementContent(GameAnnouncementItemUIController _1)
+	public void ChangeAnnouncementContent(GameAnnouncementItemUIController p1)
 	{
-		Refresh(_1);
+		Refresh(p1);
 	}
 
-	private void Refresh(LoginAnnouncement.AnnounceType _1, int _1, bool _1 = false)
+	private void Refresh(LoginAnnouncement.AnnounceType p1, int p2, bool p3 = false)
 	{
-		Refresh(mAnnouncementItemDict.get_Item(_1).get_Item(_1), _1);
+		Refresh(mAnnouncementItemDict.get_Item(p1).get_Item(p2), p3);
 	}
 
-	private void Refresh(GameAnnouncementItemUIController _1, bool _1 = false)
+	private void Refresh(GameAnnouncementItemUIController p1, bool p2 = false)
 	{
-		if ((meCurrentType != _1.meAnnouncementType) | _1)
+		if ((meCurrentType != p1.meAnnouncementType) | p2)
 		{
-			meCurrentType = _1.meAnnouncementType;
+			meCurrentType = p1.meAnnouncementType;
 			mActivityToggle.isOn = meCurrentType == LoginAnnouncement.AnnounceType.Activity;
 			mSystemToggle.isOn = meCurrentType == LoginAnnouncement.AnnounceType.Notice;
-			_1 = true;
+			p2 = true;
 		}
-		if ((miCurrentDetailActivity == _1.miIndex) | _1)
+		if ((miCurrentDetailActivity == p1.miIndex) | p2)
 		{
-			miCurrentDetailActivity = _1.miIndex;
-			if (_1.meType == GameAnnouncementItemUIController.E_TYPE.E_BIG)
+			miCurrentDetailActivity = p1.miIndex;
+			if (p1.meType == GameAnnouncementItemUIController.E_TYPE.E_BIG)
 			{
-				SetDetailBig(_1.mData);
+				SetDetailBig(p1.mData);
 			}
-			else if (_1.meType == GameAnnouncementItemUIController.E_TYPE.E_SMALL)
+			else if (p1.meType == GameAnnouncementItemUIController.E_TYPE.E_SMALL)
 			{
-				SetDetailSmall(_1.mData);
+				SetDetailSmall(p1.mData);
 			}
-			else if (_1.meType == GameAnnouncementItemUIController.E_TYPE.E_NOTICE)
+			else if (p1.meType == GameAnnouncementItemUIController.E_TYPE.E_NOTICE)
 			{
-				SetDetailNotice(_1.mData);
+				SetDetailNotice(p1.mData);
 			}
 		}
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
 		if (EventOnCloseButtonClick != null)
 		{
-			EventOnCloseButtonClick(_1);
+			EventOnCloseButtonClick(p1);
 		}
 		gameObject.SetActive(value: false);
 	}

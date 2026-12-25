@@ -38,10 +38,10 @@ public class MoziRoadMapUIController : MonoBehaviour
 		m_rangeY = (m_mapTrans.rect.height - (float)Screen.height) / 2f;
 	}
 
-	public void SetMapFreeze(bool _1)
+	public void SetMapFreeze(bool p1)
 	{
-		m_isFreezeMap = _1;
-		if (_1)
+		m_isFreezeMap = p1;
+		if (p1)
 		{
 			m_mapRoot.localPosition = new Vector3(60f, 30f, 0f);
 			m_mapTrans.localScale = new Vector3(0.41f, 0.47f, 1f);
@@ -53,28 +53,28 @@ public class MoziRoadMapUIController : MonoBehaviour
 		}
 	}
 
-	public void SetFocus(string _1)
+	public void SetFocus(string p1)
 	{
 		if (!m_isFreezeMap)
 		{
 			Transform value = null;
-			if (m_mapNode2MapTrans.TryGetValue(_1, out value))
+			if (m_mapNode2MapTrans.TryGetValue(p1, out value))
 			{
 				Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
-				RectTransform rectTransform = transform as RectTransform;
+				RectTransform p2 = transform as RectTransform;
 				Vector3 vector = m_aimObj.position - value.position;
-				Vector2 vector2 = UIUtility.WorldToLocalPosition(m_mapRoot.position + vector, uiSceneGroup1Camera, rectTransform, uiSceneGroup1Camera);
-				vector2 = ClampCameraPosition(vector2);
+				Vector2 p3 = UIUtility.WorldToLocalPosition(m_mapRoot.position + vector, uiSceneGroup1Camera, p2, uiSceneGroup1Camera);
+				p3 = ClampCameraPosition(p3);
 				m_mapRoot.DOKill();
-				m_mapRoot.DOLocalMove(vector2, 1f);
+				m_mapRoot.DOLocalMove(p3, 1f);
 			}
 		}
 	}
 
-	private Vector2 ClampCameraPosition(Vector2 _1)
+	private Vector2 ClampCameraPosition(Vector2 p1)
 	{
-		_1.x = Mathf.Clamp(_1.x, 0f - m_rangeX, m_rangeX);
-		_1.y = Mathf.Clamp(_1.y, 0f - m_rangeY, m_rangeY);
-		return _1;
+		p1.x = Mathf.Clamp(p1.x, 0f - m_rangeX, m_rangeX);
+		p1.y = Mathf.Clamp(p1.y, 0f - m_rangeY, m_rangeY);
+		return p1;
 	}
 }

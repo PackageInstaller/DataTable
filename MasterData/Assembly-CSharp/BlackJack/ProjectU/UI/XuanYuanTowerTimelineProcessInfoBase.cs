@@ -23,10 +23,10 @@ public class XuanYuanTowerTimelineProcessInfoBase
 		}
 	}
 
-	public XuanYuanTowerTimelineProcessInfoBase(float _1, float _1 = 0f)
+	public XuanYuanTowerTimelineProcessInfoBase(float p1, float p2 = 0f)
 	{
-		m_duration = _1;
-		m_delay = _1;
+		m_duration = p1;
+		m_delay = p2;
 		m_time = 0f;
 	}
 }

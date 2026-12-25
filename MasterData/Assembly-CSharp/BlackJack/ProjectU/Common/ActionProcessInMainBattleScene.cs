@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActionProcessInMainBattleScene : ActionProcess
 {
-	public ActionProcessInMainBattleScene(int _1)
-		: base(_1)
+	public ActionProcessInMainBattleScene(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ProcessInMainBattleScene;
 	}

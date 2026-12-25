@@ -50,34 +50,34 @@ public class RecCombineUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_recGroupPool.Setup(m_recGroupItem, m_recListRoot);
-		m_recGroupItem.SetActiveSafely(_1: false);
+		m_recGroupItem.SetActiveSafely(p2: false);
 		m_closeBtn.AddClickListener(OnCloseBtnClick);
 		m_infoBtn.AddClickListener(OnInfoBtnClick);
 	}
 
-	public void ShowRecGroups(List<int> _1)
+	public void ShowRecGroups(List<int> p1)
 	{
 		m_recListScrollRect.verticalNormalizedPosition = 1f;
 		m_recGroupPool.Deactive();
 		m_showingGroupCtrls.Clear();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			RecCombineGroupUIController recCombineGroupUIController = m_recGroupPool.Allocate();
 			m_showingGroupCtrls.Add(recCombineGroupUIController);
 			recCombineGroupUIController.ActionOnSelectGroup = OnSelectGroup;
 			recCombineGroupUIController.UpdateRecGroup(item);
 		}
-		OnSelectGroup(_1.FirstOrDefault());
+		OnSelectGroup(p1.FirstOrDefault());
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void Close(Action _1)
+	public void Close(Action p1)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -98,20 +98,20 @@ public class RecCombineUIController : UIControllerBase
 		}
 	}
 
-	private void OnSelectGroup(int _1)
+	private void OnSelectGroup(int p1)
 	{
-		ConfigDataRecommendCombineInfo configDataRecommendCombineInfo = ConfigDataLoader.Instance.GetConfigDataRecommendCombineInfo(_1);
+		ConfigDataRecommendCombineInfo configDataRecommendCombineInfo = ConfigDataLoader.Instance.GetConfigDataRecommendCombineInfo(p1);
 		if (configDataRecommendCombineInfo == null)
 		{
 			m_recReason.SetTextSafely(string.Empty);
 			m_suitedPlayPattern.SetTextSafely(string.Empty);
 			return;
 		}
-		m_selectedEyeCharId = configDataRecommendCombineInfo.RecHeroList.ToList().FirstOrDefault((int num) => ConfigDataLoader.Instance.IsEyeCharacter(num));
+		m_selectedEyeCharId = configDataRecommendCombineInfo.RecHeroList.ToList().FirstOrDefault((int p2) => ConfigDataLoader.Instance.IsEyeCharacter(p2));
 		m_infoBtn.SetActiveSafely(m_selectedEyeCharId > 0);
 		foreach (RecCombineGroupUIController showingGroupCtrl in m_showingGroupCtrls)
 		{
-			showingGroupCtrl.UpdateSelectState(_1 == showingGroupCtrl.RecGroupId);
+			showingGroupCtrl.UpdateSelectState(p1 == showingGroupCtrl.RecGroupId);
 		}
 		m_recReason.SetTextSafely(configDataRecommendCombineInfo.RecReason);
 		m_suitedPlayPattern.SetTextSafely(configDataRecommendCombineInfo.SuitedPlayPattern);

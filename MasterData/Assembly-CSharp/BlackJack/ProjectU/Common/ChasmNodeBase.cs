@@ -15,67 +15,67 @@ public class ChasmNodeBase : IChasmNodeBase
 
 	protected DateTime m_completedTime = DateTime.MinValue;
 
-	public ChasmNodeBase(IGlobalEventOfChasmBase _1, int _1, bool _1, DateTime _1)
+	public ChasmNodeBase(IGlobalEventOfChasmBase p1, int p2, bool p3, DateTime p4)
 	{
-		m_nodeId = _1;
-		m_isCompleted = _1;
-		m_owner = _1;
-		m_completedTime = _1;
+		m_nodeId = p2;
+		m_isCompleted = p3;
+		m_owner = p1;
+		m_completedTime = p4;
 	}
 
-	public ConfigDataChasmNodeInfo _0024rhd()
+	public ConfigDataChasmNodeInfo _0024tid()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataChasmNodeInfo(m_nodeId);
 	}
 
-	public ChasmNodeType _0024Rhd()
+	public ChasmNodeType _0024Tid()
 	{
-		return _0024rhd().NodeType;
+		return _0024tid().NodeType;
 	}
 
-	public int _0024shd()
+	public int _0024uid()
 	{
 		return m_nodeId;
 	}
 
-	public bool _0024Shd()
+	public bool _0024Uid()
 	{
 		return m_isCompleted;
 	}
 
-	public void _0024thd(bool _1, DateTime _1)
+	public void _0024vid(bool p1, DateTime p2)
 	{
-		m_isCompleted = _1;
-		m_completedTime = _1;
+		m_isCompleted = p1;
+		m_completedTime = p2;
 	}
 
-	public DateTime _0024Thd()
+	public DateTime _0024Vid()
 	{
 		return m_completedTime;
 	}
 
-	public virtual bool _0024uhd()
+	public virtual bool _0024wid()
 	{
-		if (_0024Shd() && _0024rhd().DropId > 0)
+		if (_0024Uid() && _0024tid().DropId > 0)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public DateTime? _0024Uhd()
+	public DateTime? _0024Wid()
 	{
-		return m_owner._0024CHd(this);
+		return m_owner._0024EId(this);
 	}
 
-	public List<int> _0024vhd()
+	public List<int> _0024xid()
 	{
-		return _0024rhd().EffectList;
+		return _0024tid().EffectList;
 	}
 
-	public bool _0024Vhd()
+	public bool _0024Xid()
 	{
-		foreach (int item in _0024vhd())
+		foreach (int item in _0024xid())
 		{
 			ConfigDataGlobalEventEffectInfo configDataGlobalEventEffectInfo = ConfigDataLoader.Instance.GetConfigDataGlobalEventEffectInfo(item);
 			if (configDataGlobalEventEffectInfo != null && configDataGlobalEventEffectInfo.EffectType == GlobalEventEffectType.GlobalEventEffectType_OldRegion)
@@ -86,14 +86,14 @@ public class ChasmNodeBase : IChasmNodeBase
 		return false;
 	}
 
-	public DateTime? _0024whd()
+	public DateTime? _0024yid()
 	{
-		if (!_0024Shd())
+		if (!_0024Uid())
 		{
 			return null;
 		}
-		DateTime dateTime = _0024Thd();
-		foreach (int item in _0024vhd())
+		DateTime dateTime = _0024Vid();
+		foreach (int item in _0024xid())
 		{
 			ConfigDataGlobalEventEffectInfo configDataGlobalEventEffectInfo = ConfigDataLoader.Instance.GetConfigDataGlobalEventEffectInfo(item);
 			if (configDataGlobalEventEffectInfo == null || configDataGlobalEventEffectInfo.EffectType != GlobalEventEffectType.GlobalEventEffectType_OldRegion)

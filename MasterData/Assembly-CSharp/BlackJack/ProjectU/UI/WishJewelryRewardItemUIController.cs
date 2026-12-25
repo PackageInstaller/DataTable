@@ -43,34 +43,34 @@ public class WishJewelryRewardItemUIController : UIControllerBase
 		transform.localPosition = Vector3.zero;
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_itemId = _1;
+		m_itemId = p1;
 		ConfigDataWishJewelryItemInfo configDataWishJewelryItemInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryItemInfo(m_itemId);
 		if (m_itemId == 0 || configDataWishJewelryItemInfo == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataWishJewelryItemInfo.Items.get_Item(0).ItemId);
 		m_image.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		AtlasUtils.SetAtlasEnchantmentRareBg(m_rarityImage, configDataItemInfo.Rarity);
 	}
 
-	public void SetAniState(bool _1, bool _1)
+	public void SetAniState(bool p1, bool p2)
 	{
 		CommonUIStateController aniStateCtrl = m_aniStateCtrl;
-		string text;
-		if (_1)
+		string p3;
+		if (p1)
 		{
-			text = (_1 ? "Got" : "Rot");
+			p3 = (p2 ? "Got" : "Rot");
 		}
 		else
 		{
-			text = "None";
+			p3 = "None";
 		}
-		aniStateCtrl.SetToUIStateExtra(text);
+		aniStateCtrl.SetToUIStateExtra(p3);
 	}
 
 	public bool DuringAniState()
@@ -82,13 +82,13 @@ public class WishJewelryRewardItemUIController : UIControllerBase
 		return true;
 	}
 
-	public void RefreshItem(bool _1, bool _1)
+	public void RefreshItem(bool p1, bool p2)
 	{
 		if (m_itemId != 0)
 		{
-			m_gotStateCtrl.SetToUIStateExtra(_1 ? "Got" : "Normal");
-			m_selectStateCtrl.SetToUIStateExtra((_1 && !_1) ? "Select" : "UnSelect");
-			SetAniState(false, false);
+			m_gotStateCtrl.SetToUIStateExtra(p2 ? "Got" : "Normal");
+			m_selectStateCtrl.SetToUIStateExtra((p1 && !p2) ? "Select" : "UnSelect");
+			SetAniState(p1: false, p2: false);
 		}
 	}
 

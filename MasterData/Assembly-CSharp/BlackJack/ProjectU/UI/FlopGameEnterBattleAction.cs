@@ -35,9 +35,9 @@ public class FlopGameEnterBattleAction : FlopGameAction
 			battleSceneId = configDataTearlessGateBattleEventInfo2.BattleSceneId;
 		}
 		TearlessGateBattleStartNetTask tearlessGateBattleStartNetTask = new TearlessGateBattleStartNetTask(classParam.Pos, classParam2, structParam);
-		tearlessGateBattleStartNetTask.EventOnStop += (Task task) =>
+		tearlessGateBattleStartNetTask.EventOnStop += (Task p1) =>
 		{
-			TearlessGateBattleStartNetTask tearlessGateBattleStartNetTask2 = task as TearlessGateBattleStartNetTask;
+			TearlessGateBattleStartNetTask tearlessGateBattleStartNetTask2 = p1 as TearlessGateBattleStartNetTask;
 			if (tearlessGateBattleStartNetTask2.Result == 0)
 			{
 				Singleton<BattleManager>.Instance.StartBattle(battleSceneId);

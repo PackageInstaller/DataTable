@@ -132,18 +132,18 @@ public sealed class ProBackFlowOperationalActivity : IMessage<ProBackFlowOperati
 	}
 
 	[DebuggerNonUserCode]
-	public ProBackFlowOperationalActivity(ProBackFlowOperationalActivity _1)
+	public ProBackFlowOperationalActivity(ProBackFlowOperationalActivity p1)
 		: this()
 	{
-		LastLoginTime_ = _1.LastLoginTime_;
-		LoginDays_ = _1.LoginDays_;
-		RewardClaims_ = _1.RewardClaims_.Clone();
-		Missions_ = _1.Missions_.Clone();
-		MissionScore_ = _1.MissionScore_;
-		MissionRewardClaims_ = _1.MissionRewardClaims_.Clone();
-		OfflineDays_ = _1.OfflineDays_;
-		ExtRewardClaims_ = _1.ExtRewardClaims_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LastLoginTime_ = p1.LastLoginTime_;
+		LoginDays_ = p1.LoginDays_;
+		RewardClaims_ = p1.RewardClaims_.Clone();
+		Missions_ = p1.Missions_.Clone();
+		MissionScore_ = p1.MissionScore_;
+		MissionRewardClaims_ = p1.MissionRewardClaims_.Clone();
+		OfflineDays_ = p1.OfflineDays_;
+		ExtRewardClaims_ = p1.ExtRewardClaims_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -153,55 +153,55 @@ public sealed class ProBackFlowOperationalActivity : IMessage<ProBackFlowOperati
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBackFlowOperationalActivity);
+		return Equals(p1 as ProBackFlowOperationalActivity);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBackFlowOperationalActivity _1)
+	public bool Equals(ProBackFlowOperationalActivity p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LastLoginTime != _1.LastLoginTime)
+		if (LastLoginTime != p1.LastLoginTime)
 		{
 			return false;
 		}
-		if (LoginDays != _1.LoginDays)
+		if (LoginDays != p1.LoginDays)
 		{
 			return false;
 		}
-		if (!RewardClaims_.Equals(_1.RewardClaims_))
+		if (!RewardClaims_.Equals(p1.RewardClaims_))
 		{
 			return false;
 		}
-		if (!Missions_.Equals(_1.Missions_))
+		if (!Missions_.Equals(p1.Missions_))
 		{
 			return false;
 		}
-		if (MissionScore != _1.MissionScore)
+		if (MissionScore != p1.MissionScore)
 		{
 			return false;
 		}
-		if (!MissionRewardClaims_.Equals(_1.MissionRewardClaims_))
+		if (!MissionRewardClaims_.Equals(p1.MissionRewardClaims_))
 		{
 			return false;
 		}
-		if (OfflineDays != _1.OfflineDays)
+		if (OfflineDays != p1.OfflineDays)
 		{
 			return false;
 		}
-		if (!ExtRewardClaims_.Equals(_1.ExtRewardClaims_))
+		if (!ExtRewardClaims_.Equals(p1.ExtRewardClaims_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -242,35 +242,35 @@ public sealed class ProBackFlowOperationalActivity : IMessage<ProBackFlowOperati
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LastLoginTime != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt64(LastLoginTime);
+			p1.WriteRawTag(8);
+			p1.WriteInt64(LastLoginTime);
 		}
 		if (LoginDays != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LoginDays);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LoginDays);
 		}
-		RewardClaims_.WriteTo(_1, _repeated_RewardClaims_codec);
-		Missions_.WriteTo(_1, _repeated_Missions_codec);
+		RewardClaims_.WriteTo(p1, _repeated_RewardClaims_codec);
+		Missions_.WriteTo(p1, _repeated_Missions_codec);
 		if (MissionScore != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MissionScore);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MissionScore);
 		}
-		MissionRewardClaims_.WriteTo(_1, _repeated_MissionRewardClaims_codec);
+		MissionRewardClaims_.WriteTo(p1, _repeated_MissionRewardClaims_codec);
 		if (OfflineDays != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(OfflineDays);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(OfflineDays);
 		}
-		ExtRewardClaims_.WriteTo(_1, _repeated_ExtRewardClaims_codec);
+		ExtRewardClaims_.WriteTo(p1, _repeated_ExtRewardClaims_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -306,71 +306,71 @@ public sealed class ProBackFlowOperationalActivity : IMessage<ProBackFlowOperati
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBackFlowOperationalActivity _1)
+	public void MergeFrom(ProBackFlowOperationalActivity p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.LastLoginTime != 0L)
+			if (p1.LastLoginTime != 0L)
 			{
-				LastLoginTime = _1.LastLoginTime;
+				LastLoginTime = p1.LastLoginTime;
 			}
-			if (_1.LoginDays != 0)
+			if (p1.LoginDays != 0)
 			{
-				LoginDays = _1.LoginDays;
+				LoginDays = p1.LoginDays;
 			}
-			RewardClaims_.Add(_1.RewardClaims_);
-			Missions_.Add(_1.Missions_);
-			if (_1.MissionScore != 0)
+			RewardClaims_.Add(p1.RewardClaims_);
+			Missions_.Add(p1.Missions_);
+			if (p1.MissionScore != 0)
 			{
-				MissionScore = _1.MissionScore;
+				MissionScore = p1.MissionScore;
 			}
-			MissionRewardClaims_.Add(_1.MissionRewardClaims_);
-			if (_1.OfflineDays != 0)
+			MissionRewardClaims_.Add(p1.MissionRewardClaims_);
+			if (p1.OfflineDays != 0)
 			{
-				OfflineDays = _1.OfflineDays;
+				OfflineDays = p1.OfflineDays;
 			}
-			ExtRewardClaims_.Add(_1.ExtRewardClaims_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ExtRewardClaims_.Add(p1.ExtRewardClaims_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LastLoginTime = _1.ReadInt64();
+				LastLoginTime = p1.ReadInt64();
 				break;
 			case 16u:
-				LoginDays = _1.ReadInt32();
+				LoginDays = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				RewardClaims_.AddEntriesFrom(_1, _repeated_RewardClaims_codec);
+				RewardClaims_.AddEntriesFrom(p1, _repeated_RewardClaims_codec);
 				break;
 			case 34u:
-				Missions_.AddEntriesFrom(_1, _repeated_Missions_codec);
+				Missions_.AddEntriesFrom(p1, _repeated_Missions_codec);
 				break;
 			case 48u:
-				MissionScore = _1.ReadInt32();
+				MissionScore = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
-				MissionRewardClaims_.AddEntriesFrom(_1, _repeated_MissionRewardClaims_codec);
+				MissionRewardClaims_.AddEntriesFrom(p1, _repeated_MissionRewardClaims_codec);
 				break;
 			case 64u:
-				OfflineDays = _1.ReadInt32();
+				OfflineDays = p1.ReadInt32();
 				break;
 			case 72u:
 			case 74u:
-				ExtRewardClaims_.AddEntriesFrom(_1, _repeated_ExtRewardClaims_codec);
+				ExtRewardClaims_.AddEntriesFrom(p1, _repeated_ExtRewardClaims_codec);
 				break;
 			}
 		}

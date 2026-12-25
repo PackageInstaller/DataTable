@@ -61,12 +61,12 @@ public sealed class ConfigDataPVPLobbyBattleTeamInfo : IMessage<ConfigDataPVPLob
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPVPLobbyBattleTeamInfo(ConfigDataPVPLobbyBattleTeamInfo _1)
+	public ConfigDataPVPLobbyBattleTeamInfo(ConfigDataPVPLobbyBattleTeamInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MaxTeamMember_ = _1.MaxTeamMember_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MaxTeamMember_ = p1.MaxTeamMember_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ConfigDataPVPLobbyBattleTeamInfo : IMessage<ConfigDataPVPLob
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPVPLobbyBattleTeamInfo);
+		return Equals(p1 as ConfigDataPVPLobbyBattleTeamInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPVPLobbyBattleTeamInfo _1)
+	public bool Equals(ConfigDataPVPLobbyBattleTeamInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MaxTeamMember != _1.MaxTeamMember)
+		if (MaxTeamMember != p1.MaxTeamMember)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ConfigDataPVPLobbyBattleTeamInfo : IMessage<ConfigDataPVPLob
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MaxTeamMember != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MaxTeamMember);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MaxTeamMember);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ConfigDataPVPLobbyBattleTeamInfo : IMessage<ConfigDataPVPLob
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPVPLobbyBattleTeamInfo _1)
+	public void MergeFrom(ConfigDataPVPLobbyBattleTeamInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.MaxTeamMember != 0)
+			if (p1.MaxTeamMember != 0)
 			{
-				MaxTeamMember = _1.MaxTeamMember;
+				MaxTeamMember = p1.MaxTeamMember;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				MaxTeamMember = _1.ReadInt32();
+				MaxTeamMember = p1.ReadInt32();
 				break;
 			}
 		}

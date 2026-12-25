@@ -6,11 +6,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class PushDataSection : PushDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		PushInfoDataSectionNtf pushInfoDataSectionNtf = _1 as PushInfoDataSectionNtf;
-		_0024Lcb((ushort)pushInfoDataSectionNtf.Version);
+		PushInfoDataSectionNtf pushInfoDataSectionNtf = p1 as PushInfoDataSectionNtf;
+		_0024QCb((ushort)pushInfoDataSectionNtf.Version);
 		m_isAlreadyGotReward = pushInfoDataSectionNtf.IsAlreadyGotReward;
 		foreach (int pushType in pushInfoDataSectionNtf.PushTypes)
 		{

@@ -4,10 +4,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompStarShift : GamePlayerCompStarShiftBase, IGamePlayerCompStarShift, IGamePlayerCompStarShiftBase, IGamePlayerComp, IGamePlayerStarShiftBase, IGamePlayerStarShift
 {
-	private IStarShiftDataContainer _0024Rfb;
+	private IStarShiftDataContainer _0024pFb;
 
-	public GamePlayerCompStarShift(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompStarShift(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -17,7 +17,7 @@ public sealed class GamePlayerCompStarShift : GamePlayerCompStarShiftBase, IGame
 		{
 			return false;
 		}
-		_0024Rfb = _0024fQB()._0024JQd() as IStarShiftDataContainer;
+		_0024pFb = _0024NrB()._0024LRd() as IStarShiftDataContainer;
 		return true;
 	}
 }

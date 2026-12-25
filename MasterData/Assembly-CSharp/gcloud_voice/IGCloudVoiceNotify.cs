@@ -11,67 +11,67 @@ public abstract class IGCloudVoiceNotify
 		public string info;
 	}
 
-	public delegate void JoinRoomCompleteHandler(GCloudVoiceCompleteCode _1, string _1, int _1);
+	public delegate void JoinRoomCompleteHandler(GCloudVoiceCompleteCode p1, string p2, int p3);
 
-	public delegate void MemberVoiceHandler(int[] _1, int _1);
+	public delegate void MemberVoiceHandler(int[] p1, int p2);
 
-	public delegate void RoomMemberVoiceHandler(string _1, int _1, int _1);
+	public delegate void RoomMemberVoiceHandler(string p1, int p2, int p3);
 
-	public delegate void ChangeRoleCompleteHandler(GCloudVoiceCompleteCode _1, string _1, int _1, int _1);
+	public delegate void ChangeRoleCompleteHandler(GCloudVoiceCompleteCode p1, string p2, int p3, int p4);
 
-	public delegate void StatusUpdateHandler(GCloudVoiceCompleteCode _1, string _1, int _1);
+	public delegate void StatusUpdateHandler(GCloudVoiceCompleteCode p1, string p2, int p3);
 
-	public delegate void QuitRoomCompleteHandler(GCloudVoiceCompleteCode _1, string _1, int _1);
+	public delegate void QuitRoomCompleteHandler(GCloudVoiceCompleteCode p1, string p2, int p3);
 
-	public delegate void RoomMemberChangedCompleteHandler(GCloudVoiceCompleteCode _1, string _1, int _1, string _1);
+	public delegate void RoomMemberChangedCompleteHandler(GCloudVoiceCompleteCode p1, string p2, int p3, string p4);
 
-	public delegate void ApplyMessageKeyCompleteHandler(GCloudVoiceCompleteCode _1);
+	public delegate void ApplyMessageKeyCompleteHandler(GCloudVoiceCompleteCode p1);
 
-	public delegate void UploadReccordFileCompleteHandler(GCloudVoiceCompleteCode _1, string _1, string _1);
+	public delegate void UploadReccordFileCompleteHandler(GCloudVoiceCompleteCode p1, string p2, string p3);
 
-	public delegate void DownloadRecordFileCompleteHandler(GCloudVoiceCompleteCode _1, string _1, string _1);
+	public delegate void DownloadRecordFileCompleteHandler(GCloudVoiceCompleteCode p1, string p2, string p3);
 
-	public delegate void PlayRecordFilCompleteHandler(GCloudVoiceCompleteCode _1, string _1);
+	public delegate void PlayRecordFilCompleteHandler(GCloudVoiceCompleteCode p1, string p2);
 
-	public delegate void SpeechToTextHandler(GCloudVoiceCompleteCode _1, string _1, string _1);
+	public delegate void SpeechToTextHandler(GCloudVoiceCompleteCode p1, string p2, string p3);
 
-	public delegate void StreamSpeechToTextHandler(GCloudVoiceCompleteCode _1, int _1, string _1, string _1);
+	public delegate void StreamSpeechToTextHandler(GCloudVoiceCompleteCode p1, int p2, string p3, string p4);
 
-	public delegate void EventUpdateHandler(GCloudVoiceEvent _1, string _1);
+	public delegate void EventUpdateHandler(GCloudVoiceEvent p1, string p2);
 
-	public delegate void MuteSwitchResultHandler(int _1);
+	public delegate void MuteSwitchResultHandler(int p1);
 
-	public delegate void ReportPlayerHandler(GCloudVoiceCompleteCode _1, string _1);
+	public delegate void ReportPlayerHandler(GCloudVoiceCompleteCode p1, string p2);
 
-	public delegate void SaveRecFileIndexHandler(GCloudVoiceCompleteCode _1, string _1, int _1);
+	public delegate void SaveRecFileIndexHandler(GCloudVoiceCompleteCode p1, string p2, int p3);
 
-	public delegate void SpeechTranslateHandler(GCloudVoiceCompleteCode _1, string _1, string _1, string _1, int _1);
+	public delegate void SpeechTranslateHandler(GCloudVoiceCompleteCode p1, string p2, string p3, string p4, int p5);
 
-	public delegate void TextToSpeechHandler(GCloudVoiceCompleteCode _1, string _1, SpeechLanguageType _1, string _1);
+	public delegate void TextToSpeechHandler(GCloudVoiceCompleteCode p1, string p2, SpeechLanguageType p3, string p4);
 
-	public delegate void TextToStreamSpeechHandler(GCloudVoiceCompleteCode _1, string _1, int _1);
+	public delegate void TextToStreamSpeechHandler(GCloudVoiceCompleteCode p1, string p2, int p3);
 
-	public delegate void TextTranslateHandler(GCloudVoiceCompleteCode _1, SpeechLanguageType _1, string _1, SpeechLanguageType _1, string _1);
+	public delegate void TextTranslateHandler(GCloudVoiceCompleteCode p1, SpeechLanguageType p2, string p3, SpeechLanguageType p4, string p5);
 
-	public delegate void QueryUserInfoHandler(GCloudVoiceCompleteCode _1, string _1, WXMemberInfo _1);
+	public delegate void QueryUserInfoHandler(GCloudVoiceCompleteCode p1, string p2, WXMemberInfo p3);
 
-	public delegate void WXMemberVoiceHandler(string _1, int[] _1, int _1);
+	public delegate void WXMemberVoiceHandler(string p1, int[] p2, int p3);
 
-	public delegate void QueryWXMembersHandler(GCloudVoiceCompleteCode _1, string _1, WXMemberInfo[] _1);
+	public delegate void QueryWXMembersHandler(GCloudVoiceCompleteCode p1, string p2, WXMemberInfo[] p3);
 
-	public delegate void UpdateUserInfoHandler(GCloudVoiceCompleteCode _1, string _1, int _1);
+	public delegate void UpdateUserInfoHandler(GCloudVoiceCompleteCode p1, string p2, int p3);
 
-	public delegate void UpdateMicLevelHandler(int _1);
+	public delegate void UpdateMicLevelHandler(int p1);
 
-	public delegate void RSTSHandler(GCloudVoiceCompleteCode _1, SpeechLanguageType _1, SpeechLanguageType _1, string _1, string _1, string _1, int _1);
+	public delegate void RSTSHandler(GCloudVoiceCompleteCode p1, SpeechLanguageType p2, SpeechLanguageType p3, string p4, string p5, string p6, int p7);
 
-	public delegate void EnableTranslateHandler(GCloudVoiceCompleteCode _1, string _1, RealTimeTranslateType _1);
+	public delegate void EnableTranslateHandler(GCloudVoiceCompleteCode p1, string p2, RealTimeTranslateType p3);
 
-	public delegate void RealTimeTranslateTextHandler(string _1, int _1, string _1, int _1, string _1);
+	public delegate void RealTimeTranslateTextHandler(string p1, int p2, string p3, int p4, string p5);
 
-	public delegate void EnableMagicVoiceHandler(GCloudVoiceCompleteCode _1, string _1, string _1, bool _1);
+	public delegate void EnableMagicVoiceHandler(GCloudVoiceCompleteCode p1, string p2, string p3, bool p4);
 
-	public delegate void EnableRecvMagicVoiceHandler(GCloudVoiceCompleteCode _1, string _1, bool _1);
+	public delegate void EnableRecvMagicVoiceHandler(GCloudVoiceCompleteCode p1, string p2, bool p3);
 
 	public abstract event JoinRoomCompleteHandler OnJoinRoomComplete;
 

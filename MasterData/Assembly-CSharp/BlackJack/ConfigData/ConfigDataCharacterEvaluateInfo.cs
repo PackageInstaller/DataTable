@@ -178,24 +178,24 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterEvaluateInfo(ConfigDataCharacterEvaluateInfo _1)
+	public ConfigDataCharacterEvaluateInfo(ConfigDataCharacterEvaluateInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CharMinLevel_ = _1.CharMinLevel_;
-		CharMaxLevel_ = _1.CharMaxLevel_;
-		WeaponQuality_ = _1.WeaponQuality_.Clone();
-		WeaponQualityR_ = _1.WeaponQualityR_.Clone();
-		WeaponEnhanceList_ = _1.WeaponEnhanceList_.Clone();
-		EquipLevel_ = _1.EquipLevel_.Clone();
-		SoulLevel_ = _1.SoulLevel_.Clone();
-		DestinyLevel_ = _1.DestinyLevel_.Clone();
-		Star_ = _1.Star_.Clone();
-		SSRPower_ = _1.SSRPower_.Clone();
-		SRPower_ = _1.SRPower_.Clone();
-		RPower_ = _1.RPower_.Clone();
-		InnerMainBranch_ = _1.InnerMainBranch_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CharMinLevel_ = p1.CharMinLevel_;
+		CharMaxLevel_ = p1.CharMaxLevel_;
+		WeaponQuality_ = p1.WeaponQuality_.Clone();
+		WeaponQualityR_ = p1.WeaponQualityR_.Clone();
+		WeaponEnhanceList_ = p1.WeaponEnhanceList_.Clone();
+		EquipLevel_ = p1.EquipLevel_.Clone();
+		SoulLevel_ = p1.SoulLevel_.Clone();
+		DestinyLevel_ = p1.DestinyLevel_.Clone();
+		Star_ = p1.Star_.Clone();
+		SSRPower_ = p1.SSRPower_.Clone();
+		SRPower_ = p1.SRPower_.Clone();
+		RPower_ = p1.RPower_.Clone();
+		InnerMainBranch_ = p1.InnerMainBranch_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -205,79 +205,79 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterEvaluateInfo);
+		return Equals(p1 as ConfigDataCharacterEvaluateInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterEvaluateInfo _1)
+	public bool Equals(ConfigDataCharacterEvaluateInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CharMinLevel != _1.CharMinLevel)
+		if (CharMinLevel != p1.CharMinLevel)
 		{
 			return false;
 		}
-		if (CharMaxLevel != _1.CharMaxLevel)
+		if (CharMaxLevel != p1.CharMaxLevel)
 		{
 			return false;
 		}
-		if (!WeaponQuality_.Equals(_1.WeaponQuality_))
+		if (!WeaponQuality_.Equals(p1.WeaponQuality_))
 		{
 			return false;
 		}
-		if (!WeaponQualityR_.Equals(_1.WeaponQualityR_))
+		if (!WeaponQualityR_.Equals(p1.WeaponQualityR_))
 		{
 			return false;
 		}
-		if (!WeaponEnhanceList_.Equals(_1.WeaponEnhanceList_))
+		if (!WeaponEnhanceList_.Equals(p1.WeaponEnhanceList_))
 		{
 			return false;
 		}
-		if (!EquipLevel_.Equals(_1.EquipLevel_))
+		if (!EquipLevel_.Equals(p1.EquipLevel_))
 		{
 			return false;
 		}
-		if (!SoulLevel_.Equals(_1.SoulLevel_))
+		if (!SoulLevel_.Equals(p1.SoulLevel_))
 		{
 			return false;
 		}
-		if (!DestinyLevel_.Equals(_1.DestinyLevel_))
+		if (!DestinyLevel_.Equals(p1.DestinyLevel_))
 		{
 			return false;
 		}
-		if (!Star_.Equals(_1.Star_))
+		if (!Star_.Equals(p1.Star_))
 		{
 			return false;
 		}
-		if (!SSRPower_.Equals(_1.SSRPower_))
+		if (!SSRPower_.Equals(p1.SSRPower_))
 		{
 			return false;
 		}
-		if (!SRPower_.Equals(_1.SRPower_))
+		if (!SRPower_.Equals(p1.SRPower_))
 		{
 			return false;
 		}
-		if (!RPower_.Equals(_1.RPower_))
+		if (!RPower_.Equals(p1.RPower_))
 		{
 			return false;
 		}
-		if (!InnerMainBranch_.Equals(_1.InnerMainBranch_))
+		if (!InnerMainBranch_.Equals(p1.InnerMainBranch_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -321,37 +321,37 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CharMinLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharMinLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharMinLevel);
 		}
 		if (CharMaxLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CharMaxLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CharMaxLevel);
 		}
-		WeaponQuality_.WriteTo(_1, _repeated_WeaponQuality_codec);
-		WeaponQualityR_.WriteTo(_1, _repeated_WeaponQualityR_codec);
-		WeaponEnhanceList_.WriteTo(_1, _repeated_WeaponEnhanceList_codec);
-		EquipLevel_.WriteTo(_1, _repeated_EquipLevel_codec);
-		SoulLevel_.WriteTo(_1, _repeated_SoulLevel_codec);
-		DestinyLevel_.WriteTo(_1, _repeated_DestinyLevel_codec);
-		Star_.WriteTo(_1, _repeated_Star_codec);
-		SSRPower_.WriteTo(_1, _repeated_SSRPower_codec);
-		SRPower_.WriteTo(_1, _repeated_SRPower_codec);
-		RPower_.WriteTo(_1, _repeated_RPower_codec);
-		InnerMainBranch_.WriteTo(_1, _repeated_InnerMainBranch_codec);
+		WeaponQuality_.WriteTo(p1, _repeated_WeaponQuality_codec);
+		WeaponQualityR_.WriteTo(p1, _repeated_WeaponQualityR_codec);
+		WeaponEnhanceList_.WriteTo(p1, _repeated_WeaponEnhanceList_codec);
+		EquipLevel_.WriteTo(p1, _repeated_EquipLevel_codec);
+		SoulLevel_.WriteTo(p1, _repeated_SoulLevel_codec);
+		DestinyLevel_.WriteTo(p1, _repeated_DestinyLevel_codec);
+		Star_.WriteTo(p1, _repeated_Star_codec);
+		SSRPower_.WriteTo(p1, _repeated_SSRPower_codec);
+		SRPower_.WriteTo(p1, _repeated_SRPower_codec);
+		RPower_.WriteTo(p1, _repeated_RPower_codec);
+		InnerMainBranch_.WriteTo(p1, _repeated_InnerMainBranch_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -390,28 +390,28 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterEvaluateInfo _1)
+	public void MergeFrom(ConfigDataCharacterEvaluateInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CharMinLevel != 0)
+		if (p1.CharMinLevel != 0)
 		{
-			CharMinLevel = _1.CharMinLevel;
+			CharMinLevel = p1.CharMinLevel;
 		}
-		if (_1.CharMaxLevel != 0)
+		if (p1.CharMaxLevel != 0)
 		{
-			CharMaxLevel = _1.CharMaxLevel;
+			CharMaxLevel = p1.CharMaxLevel;
 		}
 		if (WeaponQuality_ == CommonFields.DefaultInts)
 		{
 			WeaponQuality_ = CommonFields.TempInts;
-			WeaponQuality_.Add(_1.WeaponQuality_);
+			WeaponQuality_.Add(p1.WeaponQuality_);
 			if (WeaponQuality_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -423,12 +423,12 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 		}
 		else
 		{
-			WeaponQuality_.Add(_1.WeaponQuality_);
+			WeaponQuality_.Add(p1.WeaponQuality_);
 		}
 		if (WeaponQualityR_ == CommonFields.DefaultInts)
 		{
 			WeaponQualityR_ = CommonFields.TempInts;
-			WeaponQualityR_.Add(_1.WeaponQualityR_);
+			WeaponQualityR_.Add(p1.WeaponQualityR_);
 			if (WeaponQualityR_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -440,12 +440,12 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 		}
 		else
 		{
-			WeaponQualityR_.Add(_1.WeaponQualityR_);
+			WeaponQualityR_.Add(p1.WeaponQualityR_);
 		}
 		if (WeaponEnhanceList_ == CommonFields.DefaultInts)
 		{
 			WeaponEnhanceList_ = CommonFields.TempInts;
-			WeaponEnhanceList_.Add(_1.WeaponEnhanceList_);
+			WeaponEnhanceList_.Add(p1.WeaponEnhanceList_);
 			if (WeaponEnhanceList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -457,12 +457,12 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 		}
 		else
 		{
-			WeaponEnhanceList_.Add(_1.WeaponEnhanceList_);
+			WeaponEnhanceList_.Add(p1.WeaponEnhanceList_);
 		}
 		if (EquipLevel_ == CommonFields.DefaultInts)
 		{
 			EquipLevel_ = CommonFields.TempInts;
-			EquipLevel_.Add(_1.EquipLevel_);
+			EquipLevel_.Add(p1.EquipLevel_);
 			if (EquipLevel_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -474,12 +474,12 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 		}
 		else
 		{
-			EquipLevel_.Add(_1.EquipLevel_);
+			EquipLevel_.Add(p1.EquipLevel_);
 		}
 		if (SoulLevel_ == CommonFields.DefaultInts)
 		{
 			SoulLevel_ = CommonFields.TempInts;
-			SoulLevel_.Add(_1.SoulLevel_);
+			SoulLevel_.Add(p1.SoulLevel_);
 			if (SoulLevel_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -491,12 +491,12 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 		}
 		else
 		{
-			SoulLevel_.Add(_1.SoulLevel_);
+			SoulLevel_.Add(p1.SoulLevel_);
 		}
 		if (DestinyLevel_ == CommonFields.DefaultInts)
 		{
 			DestinyLevel_ = CommonFields.TempInts;
-			DestinyLevel_.Add(_1.DestinyLevel_);
+			DestinyLevel_.Add(p1.DestinyLevel_);
 			if (DestinyLevel_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -508,12 +508,12 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 		}
 		else
 		{
-			DestinyLevel_.Add(_1.DestinyLevel_);
+			DestinyLevel_.Add(p1.DestinyLevel_);
 		}
 		if (Star_ == CommonFields.DefaultInts)
 		{
 			Star_ = CommonFields.TempInts;
-			Star_.Add(_1.Star_);
+			Star_.Add(p1.Star_);
 			if (Star_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -525,12 +525,12 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 		}
 		else
 		{
-			Star_.Add(_1.Star_);
+			Star_.Add(p1.Star_);
 		}
 		if (SSRPower_ == CommonFields.DefaultInts)
 		{
 			SSRPower_ = CommonFields.TempInts;
-			SSRPower_.Add(_1.SSRPower_);
+			SSRPower_.Add(p1.SSRPower_);
 			if (SSRPower_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -542,12 +542,12 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 		}
 		else
 		{
-			SSRPower_.Add(_1.SSRPower_);
+			SSRPower_.Add(p1.SSRPower_);
 		}
 		if (SRPower_ == CommonFields.DefaultInts)
 		{
 			SRPower_ = CommonFields.TempInts;
-			SRPower_.Add(_1.SRPower_);
+			SRPower_.Add(p1.SRPower_);
 			if (SRPower_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -559,12 +559,12 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 		}
 		else
 		{
-			SRPower_.Add(_1.SRPower_);
+			SRPower_.Add(p1.SRPower_);
 		}
 		if (RPower_ == CommonFields.DefaultInts)
 		{
 			RPower_ = CommonFields.TempInts;
-			RPower_.Add(_1.RPower_);
+			RPower_.Add(p1.RPower_);
 			if (RPower_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -576,12 +576,12 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 		}
 		else
 		{
-			RPower_.Add(_1.RPower_);
+			RPower_.Add(p1.RPower_);
 		}
 		if (InnerMainBranch_ == CommonFields.DefaultInts)
 		{
 			InnerMainBranch_ = CommonFields.TempInts;
-			InnerMainBranch_.Add(_1.InnerMainBranch_);
+			InnerMainBranch_.Add(p1.InnerMainBranch_);
 			if (InnerMainBranch_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -593,37 +593,37 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 		}
 		else
 		{
-			InnerMainBranch_.Add(_1.InnerMainBranch_);
+			InnerMainBranch_.Add(p1.InnerMainBranch_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CharMinLevel = _1.ReadInt32();
+				CharMinLevel = p1.ReadInt32();
 				break;
 			case 32u:
-				CharMaxLevel = _1.ReadInt32();
+				CharMaxLevel = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (WeaponQuality_ == CommonFields.DefaultInts)
 				{
 					WeaponQuality_ = CommonFields.TempInts;
-					WeaponQuality_.AddEntriesFrom(_1, _repeated_WeaponQuality_codec);
+					WeaponQuality_.AddEntriesFrom(p1, _repeated_WeaponQuality_codec);
 					if (WeaponQuality_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -635,7 +635,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				}
 				else
 				{
-					WeaponQuality_.AddEntriesFrom(_1, _repeated_WeaponQuality_codec);
+					WeaponQuality_.AddEntriesFrom(p1, _repeated_WeaponQuality_codec);
 				}
 				break;
 			case 48u:
@@ -643,7 +643,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				if (WeaponQualityR_ == CommonFields.DefaultInts)
 				{
 					WeaponQualityR_ = CommonFields.TempInts;
-					WeaponQualityR_.AddEntriesFrom(_1, _repeated_WeaponQualityR_codec);
+					WeaponQualityR_.AddEntriesFrom(p1, _repeated_WeaponQualityR_codec);
 					if (WeaponQualityR_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -655,7 +655,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				}
 				else
 				{
-					WeaponQualityR_.AddEntriesFrom(_1, _repeated_WeaponQualityR_codec);
+					WeaponQualityR_.AddEntriesFrom(p1, _repeated_WeaponQualityR_codec);
 				}
 				break;
 			case 56u:
@@ -663,7 +663,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				if (WeaponEnhanceList_ == CommonFields.DefaultInts)
 				{
 					WeaponEnhanceList_ = CommonFields.TempInts;
-					WeaponEnhanceList_.AddEntriesFrom(_1, _repeated_WeaponEnhanceList_codec);
+					WeaponEnhanceList_.AddEntriesFrom(p1, _repeated_WeaponEnhanceList_codec);
 					if (WeaponEnhanceList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -675,7 +675,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				}
 				else
 				{
-					WeaponEnhanceList_.AddEntriesFrom(_1, _repeated_WeaponEnhanceList_codec);
+					WeaponEnhanceList_.AddEntriesFrom(p1, _repeated_WeaponEnhanceList_codec);
 				}
 				break;
 			case 64u:
@@ -683,7 +683,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				if (EquipLevel_ == CommonFields.DefaultInts)
 				{
 					EquipLevel_ = CommonFields.TempInts;
-					EquipLevel_.AddEntriesFrom(_1, _repeated_EquipLevel_codec);
+					EquipLevel_.AddEntriesFrom(p1, _repeated_EquipLevel_codec);
 					if (EquipLevel_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -695,7 +695,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				}
 				else
 				{
-					EquipLevel_.AddEntriesFrom(_1, _repeated_EquipLevel_codec);
+					EquipLevel_.AddEntriesFrom(p1, _repeated_EquipLevel_codec);
 				}
 				break;
 			case 72u:
@@ -703,7 +703,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				if (SoulLevel_ == CommonFields.DefaultInts)
 				{
 					SoulLevel_ = CommonFields.TempInts;
-					SoulLevel_.AddEntriesFrom(_1, _repeated_SoulLevel_codec);
+					SoulLevel_.AddEntriesFrom(p1, _repeated_SoulLevel_codec);
 					if (SoulLevel_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -715,7 +715,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				}
 				else
 				{
-					SoulLevel_.AddEntriesFrom(_1, _repeated_SoulLevel_codec);
+					SoulLevel_.AddEntriesFrom(p1, _repeated_SoulLevel_codec);
 				}
 				break;
 			case 80u:
@@ -723,7 +723,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				if (DestinyLevel_ == CommonFields.DefaultInts)
 				{
 					DestinyLevel_ = CommonFields.TempInts;
-					DestinyLevel_.AddEntriesFrom(_1, _repeated_DestinyLevel_codec);
+					DestinyLevel_.AddEntriesFrom(p1, _repeated_DestinyLevel_codec);
 					if (DestinyLevel_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -735,7 +735,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				}
 				else
 				{
-					DestinyLevel_.AddEntriesFrom(_1, _repeated_DestinyLevel_codec);
+					DestinyLevel_.AddEntriesFrom(p1, _repeated_DestinyLevel_codec);
 				}
 				break;
 			case 88u:
@@ -743,7 +743,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				if (Star_ == CommonFields.DefaultInts)
 				{
 					Star_ = CommonFields.TempInts;
-					Star_.AddEntriesFrom(_1, _repeated_Star_codec);
+					Star_.AddEntriesFrom(p1, _repeated_Star_codec);
 					if (Star_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -755,7 +755,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				}
 				else
 				{
-					Star_.AddEntriesFrom(_1, _repeated_Star_codec);
+					Star_.AddEntriesFrom(p1, _repeated_Star_codec);
 				}
 				break;
 			case 96u:
@@ -763,7 +763,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				if (SSRPower_ == CommonFields.DefaultInts)
 				{
 					SSRPower_ = CommonFields.TempInts;
-					SSRPower_.AddEntriesFrom(_1, _repeated_SSRPower_codec);
+					SSRPower_.AddEntriesFrom(p1, _repeated_SSRPower_codec);
 					if (SSRPower_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -775,7 +775,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				}
 				else
 				{
-					SSRPower_.AddEntriesFrom(_1, _repeated_SSRPower_codec);
+					SSRPower_.AddEntriesFrom(p1, _repeated_SSRPower_codec);
 				}
 				break;
 			case 104u:
@@ -783,7 +783,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				if (SRPower_ == CommonFields.DefaultInts)
 				{
 					SRPower_ = CommonFields.TempInts;
-					SRPower_.AddEntriesFrom(_1, _repeated_SRPower_codec);
+					SRPower_.AddEntriesFrom(p1, _repeated_SRPower_codec);
 					if (SRPower_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -795,7 +795,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				}
 				else
 				{
-					SRPower_.AddEntriesFrom(_1, _repeated_SRPower_codec);
+					SRPower_.AddEntriesFrom(p1, _repeated_SRPower_codec);
 				}
 				break;
 			case 112u:
@@ -803,7 +803,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				if (RPower_ == CommonFields.DefaultInts)
 				{
 					RPower_ = CommonFields.TempInts;
-					RPower_.AddEntriesFrom(_1, _repeated_RPower_codec);
+					RPower_.AddEntriesFrom(p1, _repeated_RPower_codec);
 					if (RPower_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -815,7 +815,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				}
 				else
 				{
-					RPower_.AddEntriesFrom(_1, _repeated_RPower_codec);
+					RPower_.AddEntriesFrom(p1, _repeated_RPower_codec);
 				}
 				break;
 			case 120u:
@@ -823,7 +823,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				if (InnerMainBranch_ == CommonFields.DefaultInts)
 				{
 					InnerMainBranch_ = CommonFields.TempInts;
-					InnerMainBranch_.AddEntriesFrom(_1, _repeated_InnerMainBranch_codec);
+					InnerMainBranch_.AddEntriesFrom(p1, _repeated_InnerMainBranch_codec);
 					if (InnerMainBranch_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -835,7 +835,7 @@ public sealed class ConfigDataCharacterEvaluateInfo : IMessage<ConfigDataCharact
 				}
 				else
 				{
-					InnerMainBranch_.AddEntriesFrom(_1, _repeated_InnerMainBranch_codec);
+					InnerMainBranch_.AddEntriesFrom(p1, _repeated_InnerMainBranch_codec);
 				}
 				break;
 			}

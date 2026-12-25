@@ -30,15 +30,15 @@ public class RelicBattleDifficultyChangeItemUIController : UIControllerBase
 		SetButtonClickListener("m_button", OnButtonClick);
 	}
 
-	public void UpdateItem(int _1, int _1, int _1)
+	public void UpdateItem(int p1, int p2, int p3)
 	{
-		m_difficulty = _1;
-		m_levelText.SetTextSafely(_1);
-		m_curObj.SetActiveSafely(_1 == _1);
-		m_stateCtrl.SetToUIStateExtra((_1 == _1) ? "Select" : "UnSelect");
+		m_difficulty = p1;
+		m_levelText.SetTextSafely(p1);
+		m_curObj.SetActiveSafely(p2 == p1);
+		m_stateCtrl.SetToUIStateExtra((p3 == p1) ? "Select" : "UnSelect");
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
 		if (EventOnButtonClick != null)
 		{

@@ -117,7 +117,7 @@ public sealed class ConfigDataGDTribulationResidentRewardInfo : IMessage<ConfigD
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGDTribulationResidentRewardInfo()
@@ -125,16 +125,16 @@ public sealed class ConfigDataGDTribulationResidentRewardInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGDTribulationResidentRewardInfo(ConfigDataGDTribulationResidentRewardInfo _1)
+	public ConfigDataGDTribulationResidentRewardInfo(ConfigDataGDTribulationResidentRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EntryId_ = _1.EntryId_;
-		RewardItemId_ = _1.RewardItemId_;
-		BindLevelList_ = _1.BindLevelList_.Clone();
-		Level_ = _1.Level_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EntryId_ = p1.EntryId_;
+		RewardItemId_ = p1.RewardItemId_;
+		BindLevelList_ = p1.BindLevelList_.Clone();
+		Level_ = p1.Level_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -144,47 +144,47 @@ public sealed class ConfigDataGDTribulationResidentRewardInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGDTribulationResidentRewardInfo);
+		return Equals(p1 as ConfigDataGDTribulationResidentRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGDTribulationResidentRewardInfo _1)
+	public bool Equals(ConfigDataGDTribulationResidentRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (RewardItemId != _1.RewardItemId)
+		if (RewardItemId != p1.RewardItemId)
 		{
 			return false;
 		}
-		if (!BindLevelList_.Equals(_1.BindLevelList_))
+		if (!BindLevelList_.Equals(p1.BindLevelList_))
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -226,37 +226,37 @@ public sealed class ConfigDataGDTribulationResidentRewardInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EntryId);
 		}
 		if (RewardItemId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RewardItemId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RewardItemId);
 		}
-		BindLevelList_.WriteTo(_1, _repeated_BindLevelList_codec);
+		BindLevelList_.WriteTo(p1, _repeated_BindLevelList_codec);
 		if (Level != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Level);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -293,28 +293,28 @@ public sealed class ConfigDataGDTribulationResidentRewardInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGDTribulationResidentRewardInfo _1)
+	public void MergeFrom(ConfigDataGDTribulationResidentRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.EntryId != 0)
+		if (p1.EntryId != 0)
 		{
-			EntryId = _1.EntryId;
+			EntryId = p1.EntryId;
 		}
-		if (_1.RewardItemId != 0)
+		if (p1.RewardItemId != 0)
 		{
-			RewardItemId = _1.RewardItemId;
+			RewardItemId = p1.RewardItemId;
 		}
 		if (BindLevelList_ == CommonFields.DefaultInts)
 		{
 			BindLevelList_ = CommonFields.TempInts;
-			BindLevelList_.Add(_1.BindLevelList_);
+			BindLevelList_.Add(p1.BindLevelList_);
 			if (BindLevelList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -326,45 +326,45 @@ public sealed class ConfigDataGDTribulationResidentRewardInfo : IMessage<ConfigD
 		}
 		else
 		{
-			BindLevelList_.Add(_1.BindLevelList_);
+			BindLevelList_.Add(p1.BindLevelList_);
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 32u:
-				RewardItemId = _1.ReadInt32();
+				RewardItemId = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (BindLevelList_ == CommonFields.DefaultInts)
 				{
 					BindLevelList_ = CommonFields.TempInts;
-					BindLevelList_.AddEntriesFrom(_1, _repeated_BindLevelList_codec);
+					BindLevelList_.AddEntriesFrom(p1, _repeated_BindLevelList_codec);
 					if (BindLevelList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -376,14 +376,14 @@ public sealed class ConfigDataGDTribulationResidentRewardInfo : IMessage<ConfigD
 				}
 				else
 				{
-					BindLevelList_.AddEntriesFrom(_1, _repeated_BindLevelList_codec);
+					BindLevelList_.AddEntriesFrom(p1, _repeated_BindLevelList_codec);
 				}
 				break;
 			case 48u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 58u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

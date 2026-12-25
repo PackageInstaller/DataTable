@@ -127,34 +127,34 @@ public sealed class TaiWuXiShuaiJarUIController : UIControllerBase
 
 	public TaiWuXiShuaiJarDetailUIController DetailCtrl => m_detailCtrl;
 
-	public void Show(int _1, TaiWuXiShuaiJarPanelState _1, IReadOnlyList<TaiWuXiShuaiCricketInfo> _1, IReadOnlyList<TaiWuXiShuaiCricketInfo> _1, int _1, long _1, IReadOnlyCollection<long> _1, int _1)
+	public void Show(int p1, TaiWuXiShuaiJarPanelState p2, IReadOnlyList<TaiWuXiShuaiCricketInfo> p3, IReadOnlyList<TaiWuXiShuaiCricketInfo> p4, int p5, long p6, IReadOnlyCollection<long> p7, int p8)
 	{
-		m_entryId = _1;
-		m_panelStateValue = _1;
-		m_activeSlot = _1;
-		m_detailCricketUid = _1;
-		m_sellPrice = _1;
-		m_currencyCount = TaiWuXiShuaiViewDataUtility.GetCurrencyCount(_1);
-		m_cricketJarCapacity = GetCricketJarCapacity(_1);
-		ResetList(m_crickets, _1);
-		ResetList(m_commonCrickets, _1);
-		ResetSellUids(_1);
+		m_entryId = p1;
+		m_panelStateValue = p2;
+		m_activeSlot = p5;
+		m_detailCricketUid = p6;
+		m_sellPrice = p8;
+		m_currencyCount = TaiWuXiShuaiViewDataUtility.GetCurrencyCount(p1);
+		m_cricketJarCapacity = GetCricketJarCapacity(p1);
+		ResetList(m_crickets, p3);
+		ResetList(m_commonCrickets, p4);
+		ResetSellUids(p7);
 		RefreshSaveButtonState();
-		SetPanelState(_1);
+		SetPanelState(p2);
 		RefreshSlots();
-		RefreshScrollItems(_1: false);
-		RefreshCurrency(_1);
+		RefreshScrollItems(p1: false);
+		RefreshCurrency(p1);
 		RefreshBottom();
 	}
 
-	public void ShowDetail(TaiWuXiShuaiCricketInfo _1, GameObject _1)
+	public void ShowDetail(TaiWuXiShuaiCricketInfo p1, GameObject p2)
 	{
-		m_detailCtrl?.Show(m_entryId, _1, _1);
+		m_detailCtrl?.Show(m_entryId, p1, p2);
 	}
 
-	public void RefreshDetail(TaiWuXiShuaiCricketInfo _1)
+	public void RefreshDetail(TaiWuXiShuaiCricketInfo p1)
 	{
-		m_detailCtrl?.Refresh(m_entryId, _1);
+		m_detailCtrl?.Refresh(m_entryId, p1);
 	}
 
 	public void HideDetail()
@@ -202,18 +202,18 @@ public sealed class TaiWuXiShuaiJarUIController : UIControllerBase
 		AddSlotCtrl(2, m_bottomSlotRoot);
 	}
 
-	private void AddSlotCtrl(int _1, GameObject _1)
+	private void AddSlotCtrl(int p1, GameObject p2)
 	{
-		if (!(_1 == null))
+		if (!(p2 == null))
 		{
-			TaiWuXiShuaiJarSlotUIController taiWuXiShuaiJarSlotUIController = _1.GetComponent<TaiWuXiShuaiJarSlotUIController>();
+			TaiWuXiShuaiJarSlotUIController taiWuXiShuaiJarSlotUIController = p2.GetComponent<TaiWuXiShuaiJarSlotUIController>();
 			if (taiWuXiShuaiJarSlotUIController == null)
 			{
-				taiWuXiShuaiJarSlotUIController = GameObjectUtility.AddControllerToGameObject<TaiWuXiShuaiJarSlotUIController>(_1);
+				taiWuXiShuaiJarSlotUIController = GameObjectUtility.AddControllerToGameObject<TaiWuXiShuaiJarSlotUIController>(p2);
 			}
 			if (!(taiWuXiShuaiJarSlotUIController == null))
 			{
-				taiWuXiShuaiJarSlotUIController.SetSlotIndex(_1);
+				taiWuXiShuaiJarSlotUIController.SetSlotIndex(p1);
 				taiWuXiShuaiJarSlotUIController.ActionOnClick = OnSlotClick;
 				m_slotCtrls.Add(taiWuXiShuaiJarSlotUIController);
 			}
@@ -229,23 +229,23 @@ public sealed class TaiWuXiShuaiJarUIController : UIControllerBase
 			m_easyObjectPool.CreatePools();
 			if (m_itemTemplate != null)
 			{
-				m_itemTemplate.SetActiveSafely(_1: false);
+				m_itemTemplate.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!(_1 != "item") && !(_1 == null))
+		if (!(p1 != "item") && !(p2 == null))
 		{
-			TaiWuXiShuaiJarItemUIController taiWuXiShuaiJarItemUIController = _1.GetComponent<TaiWuXiShuaiJarItemUIController>();
+			TaiWuXiShuaiJarItemUIController taiWuXiShuaiJarItemUIController = p2.GetComponent<TaiWuXiShuaiJarItemUIController>();
 			if (taiWuXiShuaiJarItemUIController == null)
 			{
-				taiWuXiShuaiJarItemUIController = GameObjectUtility.AddControllerToGameObject<TaiWuXiShuaiJarItemUIController>(_1);
+				taiWuXiShuaiJarItemUIController = GameObjectUtility.AddControllerToGameObject<TaiWuXiShuaiJarItemUIController>(p2);
 			}
 			if (!(taiWuXiShuaiJarItemUIController == null))
 			{
-				taiWuXiShuaiJarItemUIController.Init(taiWuXiShuaiJarItemUIController, _1: false);
+				taiWuXiShuaiJarItemUIController.Init(taiWuXiShuaiJarItemUIController, p2: false);
 				TaiWuXiShuaiJarItemUIController taiWuXiShuaiJarItemUIController2 = taiWuXiShuaiJarItemUIController;
 				taiWuXiShuaiJarItemUIController2.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Remove(taiWuXiShuaiJarItemUIController2.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnItemNeedFill));
 				TaiWuXiShuaiJarItemUIController taiWuXiShuaiJarItemUIController3 = taiWuXiShuaiJarItemUIController;
@@ -256,24 +256,24 @@ public sealed class TaiWuXiShuaiJarUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		TaiWuXiShuaiJarItemUIController taiWuXiShuaiJarItemUIController = _1 as TaiWuXiShuaiJarItemUIController;
+		TaiWuXiShuaiJarItemUIController taiWuXiShuaiJarItemUIController = p1 as TaiWuXiShuaiJarItemUIController;
 		if (!(taiWuXiShuaiJarItemUIController == null))
 		{
 			int itemIndex = taiWuXiShuaiJarItemUIController.ItemIndex;
 			if (itemIndex < 0 || itemIndex >= m_crickets.Count)
 			{
-				taiWuXiShuaiJarItemUIController.UpdateView(null, -1, _1: false);
+				taiWuXiShuaiJarItemUIController.UpdateView(null, -1, p3: false);
 				return;
 			}
 			TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = m_crickets.get_Item(itemIndex);
-			bool flag = IsCricketSelected(taiWuXiShuaiCricketInfo);
-			taiWuXiShuaiJarItemUIController.UpdateView(taiWuXiShuaiCricketInfo, FindCommonSlot(taiWuXiShuaiCricketInfo.CricketUid), flag);
+			bool p2 = IsCricketSelected(taiWuXiShuaiCricketInfo);
+			taiWuXiShuaiJarItemUIController.UpdateView(taiWuXiShuaiCricketInfo, FindCommonSlot(taiWuXiShuaiCricketInfo.CricketUid), p2);
 		}
 	}
 
-	private void RefreshScrollItems(bool _1)
+	private void RefreshScrollItems(bool p1)
 	{
 		if (!(m_scrollRect == null))
 		{
@@ -283,8 +283,8 @@ public sealed class TaiWuXiShuaiJarUIController : UIControllerBase
 				m_scrollRect.RefillCells();
 				return;
 			}
-			int num = ((!_1) ? Mathf.Clamp(m_scrollRect.StartItemIndex, 0, m_crickets.Count - 1) : 0);
-			m_scrollRect.RefillCells(num, _1);
+			int p2 = ((!p1) ? Mathf.Clamp(m_scrollRect.StartItemIndex, 0, m_crickets.Count - 1) : 0);
+			m_scrollRect.RefillCells(p2, p1);
 		}
 	}
 
@@ -295,9 +295,9 @@ public sealed class TaiWuXiShuaiJarUIController : UIControllerBase
 			TaiWuXiShuaiJarSlotUIController taiWuXiShuaiJarSlotUIController = m_slotCtrls.get_Item(i);
 			if (!(taiWuXiShuaiJarSlotUIController == null))
 			{
-				TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = ((i < m_commonCrickets.Count) ? m_commonCrickets.get_Item(i) : null);
-				bool flag = m_panelStateValue == TaiWuXiShuaiJarPanelState.BattleSave && i == m_activeSlot;
-				taiWuXiShuaiJarSlotUIController.Refresh(m_panelStateValue, taiWuXiShuaiCricketInfo, flag);
+				TaiWuXiShuaiCricketInfo p = ((i < m_commonCrickets.Count) ? m_commonCrickets.get_Item(i) : null);
+				bool p2 = m_panelStateValue == TaiWuXiShuaiJarPanelState.BattleSave && i == m_activeSlot;
+				taiWuXiShuaiJarSlotUIController.Refresh(m_panelStateValue, p, p2);
 			}
 		}
 	}
@@ -330,9 +330,9 @@ public sealed class TaiWuXiShuaiJarUIController : UIControllerBase
 		return true;
 	}
 
-	private void RefreshCurrency(int _1)
+	private void RefreshCurrency(int p1)
 	{
-		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(_1);
+		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(p1);
 		if (configDataTaiWuXiShuaiEntryInfo == null)
 		{
 			if (m_currencyText != null)
@@ -356,14 +356,14 @@ public sealed class TaiWuXiShuaiJarUIController : UIControllerBase
 		}
 	}
 
-	private static int GetCricketJarCapacity(int _1)
+	private static int GetCricketJarCapacity(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(_1)?.CricketJarCapacity ?? 0;
+		return ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(p1)?.CricketJarCapacity ?? 0;
 	}
 
-	private bool IsCricketSelected(TaiWuXiShuaiCricketInfo _1)
+	private bool IsCricketSelected(TaiWuXiShuaiCricketInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
@@ -372,11 +372,11 @@ public sealed class TaiWuXiShuaiJarUIController : UIControllerBase
 		case TaiWuXiShuaiJarPanelState.Normal:
 			if (m_detailCricketUid > 0)
 			{
-				return _1.CricketUid == m_detailCricketUid;
+				return p1.CricketUid == m_detailCricketUid;
 			}
 			return false;
 		case TaiWuXiShuaiJarPanelState.NormalSell:
-			return m_sellCricketUids.Contains(_1.CricketUid);
+			return m_sellCricketUids.Contains(p1.CricketUid);
 		case TaiWuXiShuaiJarPanelState.BattleSave:
 		{
 			if (m_activeSlot < 0 || m_activeSlot >= m_commonCrickets.Count)
@@ -386,7 +386,7 @@ public sealed class TaiWuXiShuaiJarUIController : UIControllerBase
 			TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = m_commonCrickets.get_Item(m_activeSlot);
 			if (taiWuXiShuaiCricketInfo != null)
 			{
-				return taiWuXiShuaiCricketInfo.CricketUid == _1.CricketUid;
+				return taiWuXiShuaiCricketInfo.CricketUid == p1.CricketUid;
 			}
 			return false;
 		}
@@ -395,15 +395,15 @@ public sealed class TaiWuXiShuaiJarUIController : UIControllerBase
 		}
 	}
 
-	private int FindCommonSlot(long _1)
+	private int FindCommonSlot(long p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return -1;
 		}
 		for (int i = 0; i < m_commonCrickets.Count; i++)
 		{
-			if (m_commonCrickets.get_Item(i) != null && m_commonCrickets.get_Item(i).CricketUid == _1)
+			if (m_commonCrickets.get_Item(i) != null && m_commonCrickets.get_Item(i).CricketUid == p1)
 			{
 				return i;
 			}
@@ -411,37 +411,37 @@ public sealed class TaiWuXiShuaiJarUIController : UIControllerBase
 		return -1;
 	}
 
-	private void OnCricketItemClick(long _1, GameObject _1)
+	private void OnCricketItemClick(long p1, GameObject p2)
 	{
-		ActionOnCricketClick?.Invoke(_1, _1);
+		ActionOnCricketClick?.Invoke(p1, p2);
 	}
 
-	private void OnSlotClick(int _1)
+	private void OnSlotClick(int p1)
 	{
-		ActionOnSlotClick?.Invoke(_1);
+		ActionOnSlotClick?.Invoke(p1);
 	}
 
-	private void SetPanelState(TaiWuXiShuaiJarPanelState _1)
+	private void SetPanelState(TaiWuXiShuaiJarPanelState p1)
 	{
-		SetState(m_panelState, GetPanelStateName(_1));
+		SetState(m_panelState, GetPanelStateName(p1));
 	}
 
-	private void SetRootState(string _1)
+	private void SetRootState(string p1)
 	{
-		SetState(m_rootState, _1);
+		SetState(m_rootState, p1);
 	}
 
-	private static void SetState(CommonUIStateController _1, string _1)
+	private static void SetState(CommonUIStateController p1, string p2)
 	{
-		if (!(_1 == null) && !string.IsNullOrEmpty(_1) && _1.GetUIStateDescByName(_1) != null)
+		if (!(p1 == null) && !string.IsNullOrEmpty(p2) && p1.GetUIStateDescByName(p2) != null)
 		{
-			_1.SetToUIStateExtra(_1);
+			p1.SetToUIStateExtra(p2);
 		}
 	}
 
-	private static string GetPanelStateName(TaiWuXiShuaiJarPanelState _1)
+	private static string GetPanelStateName(TaiWuXiShuaiJarPanelState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			TaiWuXiShuaiJarPanelState.NormalSell => "NormalSell", 
 			TaiWuXiShuaiJarPanelState.BattleSave => "BattleSave", 
@@ -449,26 +449,26 @@ public sealed class TaiWuXiShuaiJarUIController : UIControllerBase
 		};
 	}
 
-	private static void ResetList<T>(List<T> _1, IReadOnlyList<T> _1)
+	private static void ResetList<T>(List<T> p1, IReadOnlyList<T> p2)
 	{
-		_1.Clear();
-		if (_1 != null)
+		p1.Clear();
+		if (p2 != null)
 		{
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p2.Count; i++)
 			{
-				_1.Add(_1.get_Item(i));
+				p1.Add(p2.get_Item(i));
 			}
 		}
 	}
 
-	private void ResetSellUids(IReadOnlyCollection<long> _1)
+	private void ResetSellUids(IReadOnlyCollection<long> p1)
 	{
 		m_sellCricketUids.Clear();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (long item in _1)
+		foreach (long item in p1)
 		{
 			m_sellCricketUids.Add(item);
 		}

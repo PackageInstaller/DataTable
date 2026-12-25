@@ -6,9 +6,9 @@ public class FoodBoxEnergyMoveNetTask : NetWorkTaskBase<FoodBoxEnergyMoveNetTask
 {
 	public int Count { get; private set; }
 
-	public FoodBoxEnergyMoveNetTask(int _1)
+	public FoodBoxEnergyMoveNetTask(int p1)
 	{
-		Count = _1;
+		Count = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -29,13 +29,13 @@ public class FoodBoxEnergyMoveNetTask : NetWorkTaskBase<FoodBoxEnergyMoveNetTask
 		return GameStaticVar.playerContext.SendEnergyBoxMoveReq(Count);
 	}
 
-	private void OnEnergyBoxMoveAck(int _1, int _1)
+	private void OnEnergyBoxMoveAck(int p1, int p2)
 	{
-		Result = _1;
-		if (_1 != Count)
+		Result = p1;
+		if (p2 != Count)
 		{
-			Debug.LogError("count != Count" + _1 + " " + Count);
-			Count = _1;
+			Debug.LogError("count != Count" + p2 + " " + Count);
+			Count = p2;
 		}
 		OnTransactionComplete();
 	}

@@ -6,13 +6,13 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 public class BuddhaBattleResult
 {
 	[CompilerGenerated]
-	private BattleResultStatInfo _0024cIb;
+	private BattleResultStatInfo _0024ZIb;
 
 	[CompilerGenerated]
-	private int _0024CIb;
+	private int _0024ajb;
 
 	[CompilerGenerated]
-	private int _0024dIb;
+	private int _0024Ajb;
 
 	public List<BagItem> DropRewards = new List<BagItem>();
 
@@ -27,12 +27,12 @@ public class BuddhaBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024cIb;
+			return _0024ZIb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cIb = value;
+			_0024ZIb = value;
 		}
 	}
 
@@ -41,12 +41,12 @@ public class BuddhaBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024CIb;
+			return _0024ajb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CIb = value;
+			_0024ajb = value;
 		}
 	}
 
@@ -55,18 +55,18 @@ public class BuddhaBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024dIb;
+			return _0024Ajb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dIb = value;
+			_0024Ajb = value;
 		}
 	}
 
-	public BuddhaBattleResult(int _1, int _1 = 0)
+	public BuddhaBattleResult(int p1, int p2 = 0)
 	{
-		Result = _1;
-		LevelId = _1;
+		Result = p2;
+		LevelId = p1;
 	}
 }

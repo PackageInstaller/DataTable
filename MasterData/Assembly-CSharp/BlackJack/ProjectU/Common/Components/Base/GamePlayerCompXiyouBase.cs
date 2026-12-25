@@ -7,17 +7,17 @@ using Newtonsoft.Json;
 
 namespace BlackJack.ProjectU.Common.Components.Base;
 
-public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePlayerCompBase(_1), IGamePlayerCompXiyouBase, IGamePlayerComp, IGamePlayerXiyouBase, IXiyouGameEnv, ICustomizedProviderForBattle, ISouShenProviderForBattle
+public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner p1) : GamePlayerCompBase(p1), IGamePlayerCompXiyouBase, IGamePlayerComp, IGamePlayerXiyouBase, IXiyouGameEnv, ICustomizedProviderForBattle, ISouShenProviderForBattle
 {
 	protected EventPipe<XiyouEvent> m_eventPipe = new EventPipe<XiyouEvent>();
 
 	protected LBXiyouGame m_lbGame;
 
-	private IXiyouDataContainerBase _0024WQb;
+	private IXiyouDataContainerBase _0024trb;
 
 	protected IGamePlayerCompBagBase m_compBagBase;
 
-	private IGamePlayerCompUnrealSeaBase _0024xQb;
+	private IGamePlayerCompUnrealSeaBase _0024Trb;
 
 	protected IGamePlayerCompBasicCtxBase m_compBasicCtxBase;
 
@@ -42,217 +42,217 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		{
 			return false;
 		}
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
-		m_compBattleBase = _0024fQB()._0024ypD<GamePlayerCompBattleBase>("Battle");
-		_0024xQb = _0024fQB()._0024ypD<IGamePlayerCompUnrealSeaBase>("UnrealSea");
-		m_compSouShenBase = _0024fQB()._0024ypD<IGamePlayerCompSouShenBase>("SouShen");
-		m_compConditionBase = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
-		m_compPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
-		_0024WQb = _0024fQB()._0024IQd();
-		_0024cQc();
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compBagBase = _0024NrB()._0024aQD<IGamePlayerCompBagBase>("Bag");
+		m_compBattleBase = _0024NrB()._0024aQD<GamePlayerCompBattleBase>("Battle");
+		_0024Trb = _0024NrB()._0024aQD<IGamePlayerCompUnrealSeaBase>("UnrealSea");
+		m_compSouShenBase = _0024NrB()._0024aQD<IGamePlayerCompSouShenBase>("SouShen");
+		m_compConditionBase = _0024NrB()._0024aQD<IGamePlayerCompConditionBase>("Condition");
+		m_compPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_operateLog = _0024NrB()._0024bQD().GetOperateLog();
+		_0024trb = _0024NrB()._0024KRd();
+		_0024wrc();
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		m_compBattleBase._0024Ikd(this);
-		m_compBattleBase._0024Jkd(this);
+		m_compBattleBase._0024Kld(this);
+		m_compBattleBase._0024Lld(this);
 		return true;
 	}
 
-	public override bool _0024Kvd()
+	public override bool _0024Mwd()
 	{
-		if (!base._0024Kvd())
+		if (!base._0024Mwd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override void _0024ZVd()
+	public override void _0024Bxd()
 	{
-		base._0024ZVd();
+		base._0024Bxd();
 		if (m_lbGame != null)
 		{
-			_0024Zqe(m_lbGame);
+			_0024ORe(m_lbGame);
 		}
 	}
 
-	protected void _0024cQc()
+	protected void _0024wrc()
 	{
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		if (xiyouGameInfo != null)
 		{
 			m_lbGame = new LBXiyouGame(xiyouGameInfo, this);
 		}
 	}
 
-	public bool _0024hae(int _1, int _1, int _1, int _1, out int _1)
+	public bool _0024jbe(int p1, int p2, int p3, int p4, out int p5)
 	{
-		if (_1 != ConfigDataXiyouConstInfo.ConstValue.GameConfID)
+		if (p1 != ConfigDataXiyouConstInfo.ConstValue.GameConfID)
 		{
-			_1 = 14305;
+			p5 = 14305;
 			return false;
 		}
-		ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(_1);
+		ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(p1);
 		if (configDataXiyouGameInfo == null)
 		{
-			_1 = -111;
+			p5 = -111;
 			return false;
 		}
-		if (!configDataXiyouGameInfo.DifficultyEffectInfoList.Contains(_1))
+		if (!configDataXiyouGameInfo.DifficultyEffectInfoList.Contains(p4))
 		{
-			_1 = 14305;
+			p5 = 14305;
 			return false;
 		}
-		ConfigDataXiyouDifficultyEffectInfo configDataXiyouDifficultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouDifficultyEffectInfo(_1);
+		ConfigDataXiyouDifficultyEffectInfo configDataXiyouDifficultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouDifficultyEffectInfo(p4);
 		if (configDataXiyouDifficultyEffectInfo == null)
 		{
-			_1 = -111;
+			p5 = -111;
 			return false;
 		}
-		if ((_0024WQb._0024dlE(_1)?.HighestPassedLevel ?? 0) < configDataXiyouDifficultyEffectInfo.PreDifficulty)
+		if ((_0024trb._0024UmE(p1)?.HighestPassedLevel ?? 0) < configDataXiyouDifficultyEffectInfo.PreDifficulty)
 		{
-			_1 = 14318;
+			p5 = 14318;
 			return false;
 		}
-		if (!_0024Mae(_1).Contains(_1))
+		if (!_0024Obe(p1).Contains(p2))
 		{
-			_1 = 14308;
+			p5 = 14308;
 			return false;
 		}
-		if (!_0024nae(_1).Contains(_1))
+		if (!_0024pbe(p1).Contains(p3))
 		{
-			_1 = 14307;
+			p5 = 14307;
 			return false;
 		}
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		if (xiyouGameInfo != null && !xiyouGameInfo.IsFinish)
 		{
-			_1 = 14306;
+			p5 = 14306;
 			return false;
 		}
-		_1 = 0;
+		p5 = 0;
 		return true;
 	}
 
-	public bool _0024Hae(out int _1)
+	public bool _0024Jbe(out int p1)
 	{
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		if (xiyouGameInfo == null)
 		{
-			_1 = 14301;
+			p1 = 14301;
 			return false;
 		}
 		if (ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(xiyouGameInfo.GameConfId) == null)
 		{
-			_1 = -111;
+			p1 = -111;
 			return false;
 		}
-		_1 = 0;
+		p1 = 0;
 		return true;
 	}
 
-	public bool _0024iae(int _1, out int _1)
+	public bool _0024kbe(int p1, out int p2)
 	{
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		if (xiyouGameInfo == null || xiyouGameInfo.IsFinish)
 		{
-			_1 = 14301;
+			p2 = 14301;
 			return false;
 		}
 		if (ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(xiyouGameInfo.GameConfId) == null)
 		{
-			_1 = -111;
+			p2 = -111;
 			return false;
 		}
 		if (xiyouGameInfo.CurWayPoint != null)
 		{
-			_1 = 14309;
+			p2 = 14309;
 			return false;
 		}
 		if (xiyouGameInfo.Level >= xiyouGameInfo.MapInfo.WayPointGroupConfIdList.Count)
 		{
-			_1 = 14305;
+			p2 = 14305;
 			return false;
 		}
-		if (_1 < 0 || _1 >= xiyouGameInfo.MapInfo.WayPointGroupConfIdList.get_Item(xiyouGameInfo.Level).Count)
+		if (p1 < 0 || p1 >= xiyouGameInfo.MapInfo.WayPointGroupConfIdList.get_Item(xiyouGameInfo.Level).Count)
 		{
-			_1 = 14305;
+			p2 = 14305;
 			return false;
 		}
 		if (xiyouGameInfo.Level > 0 && xiyouGameInfo.SelectedWayPointIdxList.Count != 0)
 		{
-			int num = xiyouGameInfo.SelectedWayPointIdxList.get_Item(xiyouGameInfo.SelectedWayPointIdxList.Count - 1);
-			int item = _0024MQc(num, _1);
+			int p3 = xiyouGameInfo.SelectedWayPointIdxList.get_Item(xiyouGameInfo.SelectedWayPointIdxList.Count - 1);
+			int item = _0024GRc(p3, p1);
 			if (!xiyouGameInfo.MapInfo.LinkInfoList.get_Item(xiyouGameInfo.Level - 1).Contains(item))
 			{
-				_1 = 14314;
+				p2 = 14314;
 				return false;
 			}
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024Iae(int _1, List<int> _1, out int _1)
+	public bool _0024Kbe(int p1, List<int> p2, out int p3)
 	{
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		if (xiyouGameInfo == null || xiyouGameInfo.IsFinish)
 		{
-			_1 = 14301;
+			p3 = 14301;
 			return false;
 		}
 		if (xiyouGameInfo.CurWayPoint == null || xiyouGameInfo.CurWayPoint.EventInfo == null || xiyouGameInfo.CurWayPoint.EventInfo.EventType != XiyouEventType.XiyouEventType_Shop)
 		{
-			_1 = 14312;
+			p3 = 14312;
 			return false;
 		}
 		ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(xiyouGameInfo.GameConfId);
 		if (configDataXiyouGameInfo == null)
 		{
-			_1 = -111;
+			p3 = -111;
 			return false;
 		}
 		if (!(xiyouGameInfo.CurWayPoint.EventInfo is XiyouShopEventInfo xiyouShopEventInfo))
 		{
-			_1 = 14312;
+			p3 = 14312;
 			return false;
 		}
-		XiyouShopEventInfo.ShopItem shopItem = xiyouShopEventInfo.ShopItems.Find((XiyouShopEventInfo.ShopItem shopItem2) => shopItem2.Id == _1);
+		XiyouShopEventInfo.ShopItem shopItem = xiyouShopEventInfo.ShopItems.Find((XiyouShopEventInfo.ShopItem shopItem2) => shopItem2.Id == p1);
 		if (shopItem == null)
 		{
-			_1 = 14313;
+			p3 = 14313;
 			return false;
 		}
 		if (xiyouGameInfo.Gold < shopItem.Price)
 		{
-			_1 = 14315;
+			p3 = 14315;
 			return false;
 		}
 		if (shopItem.BuyTimes >= shopItem.BuyTimesMax)
 		{
-			_1 = 14319;
+			p3 = 14319;
 			return false;
 		}
-		ConfigDataXiyouShopItemInfo configDataXiyouShopItemInfo = ConfigDataLoader.Instance.GetConfigDataXiyouShopItemInfo(_1);
+		ConfigDataXiyouShopItemInfo configDataXiyouShopItemInfo = ConfigDataLoader.Instance.GetConfigDataXiyouShopItemInfo(p1);
 		switch (configDataXiyouShopItemInfo.Type)
 		{
 		case XiyouShopItemType.XiyouShopItemType_RemoveCard:
 		{
-			if (_1.Count <= 0 || _1.Count > configDataXiyouShopItemInfo.P2)
+			if (p2.Count <= 0 || p2.Count > configDataXiyouShopItemInfo.P2)
 			{
-				_1 = -33;
+				p3 = -33;
 				return false;
 			}
 			Dictionary<int, int> dictionary = new Dictionary<int, int>();
-			foreach (int item in _1)
+			foreach (int item in p2)
 			{
 				if (dictionary.ContainsKey(item))
 				{
@@ -265,120 +265,120 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 			}
 			foreach (KeyValuePair<int, int> item2 in dictionary)
 			{
-				if (xiyouGameInfo.CardGroupInfo._0024qLb(item2.Key) < item2.Value)
+				if (xiyouGameInfo.CardGroupInfo._0024wmb(item2.Key) < item2.Value)
 				{
-					_1 = 14316;
+					p3 = 14316;
 					return false;
 				}
 			}
 			break;
 		}
 		case XiyouShopItemType.XiyouShopItemType_CustomizeCard:
-			if (xiyouGameInfo.CardShopInfo.CustomizeCardTimes >= configDataXiyouGameInfo.CanCustomizeCardCount + _0024oFe())
+			if (xiyouGameInfo.CardShopInfo.CustomizeCardTimes >= configDataXiyouGameInfo.CanCustomizeCardCount + _0024YGe())
 			{
-				_1 = 14319;
+				p3 = 14319;
 				return false;
 			}
-			if (_1.Count <= 0 || _1.Count > configDataXiyouShopItemInfo.P2)
+			if (p2.Count <= 0 || p2.Count > configDataXiyouShopItemInfo.P2)
 			{
-				_1 = -33;
+				p3 = -33;
 				return false;
 			}
-			foreach (int item3 in _1)
+			foreach (int item3 in p2)
 			{
 				ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(item3);
 				if (configDataSouShenCardInfo == null)
 				{
-					_1 = -111;
+					p3 = -111;
 					return false;
 				}
-				if (configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character && xiyouGameInfo.CardGroupInfo._0024OLb(item3))
+				if (configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character && xiyouGameInfo.CardGroupInfo._0024Umb(item3))
 				{
-					_1 = 14317;
+					p3 = 14317;
 					return false;
 				}
 			}
 			break;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024jae(List<XiyouGetRewardReqParam> _1, out int _1)
+	public bool _0024lbe(List<XiyouGetRewardReqParam> p1, out int p2)
 	{
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		if (xiyouGameInfo == null || xiyouGameInfo.IsFinish)
 		{
-			_1 = 14301;
+			p2 = 14301;
 			return false;
 		}
 		if (xiyouGameInfo.CurWayPoint == null || xiyouGameInfo.CurWayPoint.EventInfo == null || xiyouGameInfo.CurWayPoint.EventInfo.EventType != XiyouEventType.XiyouEventType_Reward)
 		{
-			_1 = 14312;
+			p2 = 14312;
 			return false;
 		}
 		ConfigDataXiyouRewardEventInfo configDataXiyouRewardEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouRewardEventInfo(xiyouGameInfo.CurWayPoint.EventInfo.EventId);
 		if (configDataXiyouRewardEventInfo == null)
 		{
-			_1 = -111;
+			p2 = -111;
 			return false;
 		}
 		if (!(xiyouGameInfo.CurWayPoint.EventInfo is XiyouRewardEventInfo xiyouRewardEventInfo))
 		{
-			_1 = 14312;
+			p2 = 14312;
 			return false;
 		}
-		if (_1.Count == 0)
+		if (p1.Count == 0)
 		{
-			_1 = 14305;
+			p2 = 14305;
 			return false;
 		}
-		if (_1.Count > 1 && !configDataXiyouRewardEventInfo.CanGetAll)
+		if (p1.Count > 1 && !configDataXiyouRewardEventInfo.CanGetAll)
 		{
-			_1 = 14305;
+			p2 = 14305;
 			return false;
 		}
 		List<XiyouRewardEventInfo.RewardItem> rewardItems = xiyouRewardEventInfo.RewardItems;
-		if (_1.Count > rewardItems.Count)
+		if (p1.Count > rewardItems.Count)
 		{
-			_1 = 14305;
+			p2 = 14305;
 			return false;
 		}
-		if ((from xiyouGetRewardReqParam in _1
+		if ((from xiyouGetRewardReqParam in p1
 			group xiyouGetRewardReqParam by xiyouGetRewardReqParam.Index).Any((IGrouping<int, XiyouGetRewardReqParam> source) => source.Count() > 1))
 		{
-			_1 = 14305;
+			p2 = 14305;
 			return false;
 		}
-		foreach (XiyouGetRewardReqParam item in _1)
+		foreach (XiyouGetRewardReqParam item in p1)
 		{
 			if (item.Index < 0 || item.Index >= rewardItems.Count)
 			{
-				_1 = 14305;
+				p2 = 14305;
 				return false;
 			}
 			XiyouRewardEventInfo.RewardItem rewardItem = rewardItems.get_Item(item.Index);
 			if (!rewardItem.IsSelect && rewardItem.Type == XiyouRewardType.XiyouRewardType_RelicChest && (item.SubIndex < 0 || item.SubIndex >= rewardItem.Relics.Count))
 			{
-				_1 = 14305;
+				p2 = 14305;
 				return false;
 			}
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024Jae(int _1, List<int> _1, out int _1)
+	public bool _0024Lbe(int p1, List<int> p2, out int p3)
 	{
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		if (xiyouGameInfo == null || xiyouGameInfo.IsFinish)
 		{
-			_1 = 14301;
+			p3 = 14301;
 			return false;
 		}
 		if (xiyouGameInfo.CurWayPoint == null || xiyouGameInfo.CurWayPoint.EventInfo == null)
 		{
-			_1 = 14305;
+			p3 = 14305;
 			return false;
 		}
 		switch (xiyouGameInfo.CurWayPoint.EventInfo.EventType)
@@ -387,32 +387,32 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		{
 			if (!(xiyouGameInfo.CurWayPoint.EventInfo is XiyouChooseEventInfo xiyouChooseEventInfo))
 			{
-				_1 = 14312;
+				p3 = 14312;
 				return false;
 			}
 			ConfigDataXiyouChooseEventInfo configDataXiyouChooseEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEventInfo(xiyouChooseEventInfo.EventId);
 			if (configDataXiyouChooseEventInfo == null)
 			{
-				_1 = 14312;
+				p3 = 14312;
 				return false;
 			}
-			if (_1 < 0 || _1 >= configDataXiyouChooseEventInfo.XiyouEffectList.Count)
+			if (p1 < 0 || p1 >= configDataXiyouChooseEventInfo.XiyouEffectList.Count)
 			{
-				_1 = 14305;
+				p3 = 14305;
 				return false;
 			}
-			ConfigDataXiyouChooseEffectInfo configDataXiyouChooseEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEffectInfo(configDataXiyouChooseEventInfo.XiyouEffectList.get_Item(_1));
+			ConfigDataXiyouChooseEffectInfo configDataXiyouChooseEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEffectInfo(configDataXiyouChooseEventInfo.XiyouEffectList.get_Item(p1));
 			if (configDataXiyouChooseEffectInfo == null)
 			{
-				_1 = -111;
+				p3 = -111;
 				return false;
 			}
-			if (!_0024LQc(configDataXiyouChooseEffectInfo.ConditionList))
+			if (!_0024FRc(configDataXiyouChooseEffectInfo.ConditionList))
 			{
-				_1 = 14321;
+				p3 = 14321;
 				return false;
 			}
-			if (!_0024mQc(configDataXiyouChooseEffectInfo, _1, _1, out _1))
+			if (!_0024gRc(configDataXiyouChooseEffectInfo, p1, p2, out p3))
 			{
 				return false;
 			}
@@ -423,120 +423,120 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		case XiyouEventType.XiyouEventType_BossBattle:
 			if (!(xiyouGameInfo.CurWayPoint.EventInfo is XiyouBattleEventInfo xiyouBattleEventInfo))
 			{
-				_1 = 14312;
+				p3 = 14312;
 				return false;
 			}
 			if (xiyouBattleEventInfo.State != XiyouBattleEventInfo.EventState.BattleFinish)
 			{
-				_1 = 14320;
+				p3 = 14320;
 				return false;
 			}
 			break;
 		default:
-			_1 = 14305;
+			p3 = 14305;
 			return false;
 		case XiyouEventType.XiyouEventType_Shop:
 		case XiyouEventType.XiyouEventType_Reward:
 			break;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024kae(int _1, out int _1)
+	public bool _0024mbe(int p1, out int p2)
 	{
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		if (xiyouGameInfo == null || xiyouGameInfo.IsFinish)
 		{
-			_1 = 14301;
+			p2 = 14301;
 			return false;
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataXiyouCardPackInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataXiyouCardPackInfo(p1) == null)
 		{
-			_1 = 14300;
+			p2 = 14300;
 			return false;
 		}
 		if (xiyouGameInfo.CardShopInfo.OpenedPackInfo != null)
 		{
-			_1 = 14311;
+			p2 = 14311;
 			return false;
 		}
-		switch (_0024iQc(_1))
+		switch (_0024cRc(p1))
 		{
 		case XiyouOpenPackCostType.Invalid:
-			_1 = 14303;
+			p2 = 14303;
 			return false;
 		case XiyouOpenPackCostType.PackCoin:
-			if (!_0024mae(xiyouGameInfo.GameConfId).Contains(_1))
+			if (!_0024obe(xiyouGameInfo.GameConfId).Contains(p1))
 			{
-				_1 = 14302;
+				p2 = 14302;
 				return false;
 			}
 			break;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024Kae(List<int> _1, out int _1)
+	public bool _0024Mbe(List<int> p1, out int p2)
 	{
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		if (xiyouGameInfo == null || xiyouGameInfo.IsFinish)
 		{
-			_1 = 14301;
+			p2 = 14301;
 			return false;
 		}
 		XiyouCardShopInfo cardShopInfo = xiyouGameInfo.CardShopInfo;
 		if (cardShopInfo.OpenedPackInfo == null)
 		{
-			_1 = 14304;
+			p2 = 14304;
 			return false;
 		}
-		if (_1.Distinct().Count() != Enumerable.Count(_1))
+		if (p1.Distinct().Count() != Enumerable.Count(p1))
 		{
-			_1 = 14305;
+			p2 = 14305;
 			return false;
 		}
 		if (ConfigDataLoader.Instance.GetConfigDataXiyouCardPackInfo(cardShopInfo.OpenedPackInfo.PackId) == null)
 		{
-			_1 = 3101;
+			p2 = 3101;
 			return false;
 		}
-		if (_1.Count > cardShopInfo.OpenedPackInfo.SelectCount)
+		if (p1.Count > cardShopInfo.OpenedPackInfo.SelectCount)
 		{
-			_1 = 14305;
+			p2 = 14305;
 			return false;
 		}
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			if (item < 0 || item > cardShopInfo.OpenedPackInfo.PackCards.Count)
 			{
-				_1 = 14305;
+				p2 = 14305;
 				return false;
 			}
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public XiyouGameInfo _0024lae()
+	public XiyouGameInfo _0024nbe()
 	{
-		return _0024WQb._0024ClE();
+		return _0024trb._0024umE();
 	}
 
-	public XiyouGlobalInfo _0024Lae(int _1)
+	public XiyouGlobalInfo _0024Nbe(int p1)
 	{
-		return _0024WQb._0024dlE(_1);
+		return _0024trb._0024UmE(p1);
 	}
 
-	public int _0024CQc()
+	public int _0024Wrc()
 	{
 		return ConfigDataXiyouConstInfo.ConstValue.GameConfID;
 	}
 
-	public IEnumerable<int> _0024mae(int _1)
+	public IEnumerable<int> _0024obe(int p1)
 	{
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		if (xiyouGameInfo == null)
 		{
 			yield break;
@@ -546,7 +546,7 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		{
 			yield return canBuyPackId;
 		}
-		XiyouGlobalInfo xiyouGlobalInfo = _0024WQb._0024dlE(_1);
+		XiyouGlobalInfo xiyouGlobalInfo = _0024trb._0024UmE(p1);
 		if (xiyouGlobalInfo != null)
 		{
 			foreach (int unlockedCanByCardPackId in xiyouGlobalInfo.UnlockedCanByCardPackIds)
@@ -558,20 +558,20 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		{
 			yield break;
 		}
-		foreach (int item in m_lbGame._0024Yrc())
+		foreach (int item in m_lbGame._0024Ssc())
 		{
 			yield return item;
 		}
 	}
 
-	public IEnumerable<int> _0024Mae(int _1)
+	public IEnumerable<int> _0024Obe(int p1)
 	{
-		ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(_1);
+		ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(p1);
 		foreach (int initMonsterRefinerId in configDataXiyouGameInfo.InitMonsterRefinerIdList)
 		{
 			yield return initMonsterRefinerId;
 		}
-		XiyouGlobalInfo xiyouGlobalInfo = _0024WQb._0024dlE(_1);
+		XiyouGlobalInfo xiyouGlobalInfo = _0024trb._0024UmE(p1);
 		if (xiyouGlobalInfo == null)
 		{
 			yield break;
@@ -582,14 +582,14 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		}
 	}
 
-	public IEnumerable<int> _0024nae(int _1)
+	public IEnumerable<int> _0024pbe(int p1)
 	{
-		ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(_1);
+		ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(p1);
 		foreach (int initRelicId in configDataXiyouGameInfo.InitRelicIdList)
 		{
 			yield return initRelicId;
 		}
-		XiyouGlobalInfo xiyouGlobalInfo = _0024WQb._0024dlE(_1);
+		XiyouGlobalInfo xiyouGlobalInfo = _0024trb._0024UmE(p1);
 		if (xiyouGlobalInfo == null)
 		{
 			yield break;
@@ -600,113 +600,113 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		}
 	}
 
-	public bool _0024HFe(int _1, out int _1)
+	public bool _0024sGe(int p1, out int p2)
 	{
-		_1 = 0;
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		p2 = 0;
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		if (xiyouGameInfo == null)
 		{
-			_1 = 14301;
+			p2 = 14301;
 			return false;
 		}
 		if (!xiyouGameInfo.IsFinish)
 		{
-			_1 = 14310;
+			p2 = 14310;
 			return false;
 		}
 		if (xiyouGameInfo.GameRecordSaved)
 		{
-			_1 = 14553;
+			p2 = 14553;
 			return false;
 		}
-		if (_1 != 0 && _0024WQb._0024ulE(_1) == null)
+		if (p1 != 0 && _0024trb._0024LME(p1) == null)
 		{
-			_1 = 14554;
+			p2 = 14554;
 			return false;
 		}
-		if (_1 == 0 && _0024WQb._0024TlE().Count() >= ConfigDataXiyouConstInfo.ConstValue.GameRecordMax)
+		if (p1 == 0 && _0024trb._0024lME().Count() >= ConfigDataXiyouConstInfo.ConstValue.GameRecordMax)
 		{
-			_1 = 14550;
+			p2 = 14550;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024iFe(int _1, out int _1)
+	public bool _0024SGe(int p1, out int p2)
 	{
-		_1 = 0;
-		if (_0024WQb._0024ulE(_1) == null)
+		p2 = 0;
+		if (_0024trb._0024LME(p1) == null)
 		{
-			_1 = 14551;
+			p2 = 14551;
 			return false;
 		}
 		return true;
 	}
 
-	public IEnumerable<XiyouGameRecordInfo> _0024IFe()
+	public IEnumerable<XiyouGameRecordInfo> _0024tGe()
 	{
-		return _0024WQb._0024TlE();
+		return _0024trb._0024lME();
 	}
 
-	public XiyouGameRecordInfo _0024jFe(int _1)
+	public XiyouGameRecordInfo _0024TGe(int p1)
 	{
-		return _0024WQb._0024ulE(_1);
+		return _0024trb._0024LME(p1);
 	}
 
-	public void _0024yqe(int _1)
+	public void _0024nRe(int p1)
 	{
-		_0024gQB("[xiyou] AddGold count={0} curCount={1}", _1, _0024KQe());
-		_0024WQb._0024MlE(_1);
-		if (_1 >= 0)
+		_0024OrB("[xiyou] AddGold count={0} curCount={1}", p1, _0024ZRe());
+		_0024trb._0024eME(p1);
+		if (p1 >= 0)
 		{
 			return;
 		}
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		if (xiyouGameInfo != null)
 		{
 			ConfigDataXiyouDifficultyEffectInfo configDataXiyouDifficultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouDifficultyEffectInfo(xiyouGameInfo.DifficultyConfId);
 			if (configDataXiyouDifficultyEffectInfo != null)
 			{
-				m_compPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.XiyouUseGold, xiyouGameInfo.GameConfId, configDataXiyouDifficultyEffectInfo.Level, -_1));
+				m_compPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.XiyouUseGold, xiyouGameInfo.GameConfId, configDataXiyouDifficultyEffectInfo.Level, -p1));
 			}
 		}
 	}
 
-	protected void _0024dQc(XiyouGameInfo _1)
+	protected void _0024xrc(XiyouGameInfo p1)
 	{
-		_0024WQb._0024FlE(_1);
-		_0024cQc();
+		_0024trb._0024xmE(p1);
+		_0024wrc();
 	}
 
-	protected void _0024DQc()
+	protected void _0024Xrc()
 	{
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		int num = 0;
 		ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(xiyouGameInfo.GameConfId);
 		if (configDataXiyouGameInfo.CompleteFacultyPoint.Count >= xiyouGameInfo.Level && xiyouGameInfo.Level > 0)
 		{
 			num = configDataXiyouGameInfo.CompleteFacultyPoint.get_Item(xiyouGameInfo.Level - 1);
-			m_compBasicCtxBase._0024eID(CurrencyType.CurrencyType_XiyouFacultyPoint, num, GameFunctionType.GameFunctionType_Xiyou);
+			m_compBasicCtxBase._0024gJD(CurrencyType.CurrencyType_XiyouFacultyPoint, num, GameFunctionType.GameFunctionType_Xiyou);
 		}
 		ConfigDataXiyouDifficultyEffectInfo configDataXiyouDifficultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouDifficultyEffectInfo(xiyouGameInfo.DifficultyConfId);
 		if (xiyouGameInfo.IsFinish)
 		{
-			_0024WQb._0024DlE(xiyouGameInfo.GameConfId, configDataXiyouDifficultyEffectInfo.Level);
-			_0024tQc();
+			_0024trb._0024vmE(xiyouGameInfo.GameConfId, configDataXiyouDifficultyEffectInfo.Level);
+			_0024nRc();
 		}
 		int num2 = 0;
 		int num3 = 0;
 		if (xiyouGameInfo.CardGroupInfo != null)
 		{
 			num2 = xiyouGameInfo.MonsterRefinerId;
-			num3 = xiyouGameInfo.CardGroupInfo._0024ILb();
+			num3 = xiyouGameInfo.CardGroupInfo._0024Omb();
 		}
 		int num4 = (int)((double)xiyouGameInfo.MosterRefinerCurHp * 10000.0 / (double)xiyouGameInfo.MosterRefinerHpMax);
 		HashSet<int> hashSet = new HashSet<int>();
 		int num5 = 0;
 		foreach (XiyouRelicInfo relicInfo in xiyouGameInfo.RelicInfos)
 		{
-			ConfigDataXiyouRelicsInfo configDataXiyouRelicsInfo = relicInfo._0024Rnb();
+			ConfigDataXiyouRelicsInfo configDataXiyouRelicsInfo = relicInfo._0024XNb();
 			if (configDataXiyouRelicsInfo != null && configDataXiyouRelicsInfo.RelicsType == XiyouRelicsType.XiyouRelicsType_Normal)
 			{
 				hashSet.Add(relicInfo.m_id);
@@ -734,65 +734,65 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		}
 		int num6 = 1;
 		ObjectGameEvent objectGameEvent = new ObjectGameEvent(GameEventIdDefine.XiyouFinishGame, 10);
-		objectGameEvent._0024chb(0, xiyouGameInfo.GameConfId);
-		objectGameEvent._0024chb(1, configDataXiyouDifficultyEffectInfo.Level);
-		objectGameEvent._0024chb(2, num2);
-		objectGameEvent._0024chb(3, num4);
-		objectGameEvent._0024chb(4, hashSet);
-		objectGameEvent._0024chb(5, num3);
-		objectGameEvent._0024chb(6, num5);
-		objectGameEvent._0024chb(7, dictionary);
-		objectGameEvent._0024chb(8, xiyouGameInfo.IsFinish);
-		objectGameEvent._0024chb(9, num6);
-		m_compPipeBase._0024QsD(objectGameEvent);
+		objectGameEvent._0024iHb(0, xiyouGameInfo.GameConfId);
+		objectGameEvent._0024iHb(1, configDataXiyouDifficultyEffectInfo.Level);
+		objectGameEvent._0024iHb(2, num2);
+		objectGameEvent._0024iHb(3, num4);
+		objectGameEvent._0024iHb(4, hashSet);
+		objectGameEvent._0024iHb(5, num3);
+		objectGameEvent._0024iHb(6, num5);
+		objectGameEvent._0024iHb(7, dictionary);
+		objectGameEvent._0024iHb(8, xiyouGameInfo.IsFinish);
+		objectGameEvent._0024iHb(9, num6);
+		m_compPipeBase._0024StD(objectGameEvent);
 		m_operateLog.OutputXiyouLingYang(xiyouGameInfo, 2, null, 0, num);
-		_0024WQb._0024FlE(null);
+		_0024trb._0024xmE(null);
 		if (m_lbGame != null)
 		{
-			_0024Zqe(m_lbGame);
+			_0024ORe(m_lbGame);
 		}
 	}
 
-	protected void _0024eQc(XiyouWayPointInfo _1)
+	protected void _0024yrc(XiyouWayPointInfo p1)
 	{
-		_0024WQb._0024GlE(_1);
-		_0024PQc(new XiyouEventSelectWayPoint());
+		_0024trb._0024ymE(p1);
+		_0024JRc(new XiyouEventSelectWayPoint());
 	}
 
-	protected void _0024EQc(int _1, List<int> _1)
+	protected void _0024Yrc(int p1, List<int> p2)
 	{
-		XiyouShopEventInfo.ShopItem shopItem = (_0024WQb._0024ClE().CurWayPoint.EventInfo as XiyouShopEventInfo).ShopItems.Find((XiyouShopEventInfo.ShopItem shopItem2) => shopItem2.Id == _1);
-		_0024yqe(-shopItem.Price);
-		ConfigDataXiyouShopItemInfo configDataXiyouShopItemInfo = ConfigDataLoader.Instance.GetConfigDataXiyouShopItemInfo(_1);
+		XiyouShopEventInfo.ShopItem shopItem = (_0024trb._0024umE().CurWayPoint.EventInfo as XiyouShopEventInfo).ShopItems.Find((XiyouShopEventInfo.ShopItem shopItem2) => shopItem2.Id == p1);
+		_0024nRe(-shopItem.Price);
+		ConfigDataXiyouShopItemInfo configDataXiyouShopItemInfo = ConfigDataLoader.Instance.GetConfigDataXiyouShopItemInfo(p1);
 		switch (configDataXiyouShopItemInfo.Type)
 		{
 		case XiyouShopItemType.XiyouShopItemType_CardPack:
-			_0024jQc(configDataXiyouShopItemInfo.P1, 1);
+			_0024dRc(configDataXiyouShopItemInfo.P1, 1);
 			break;
 		case XiyouShopItemType.XiyouShopItemType_Relic:
-			_0024OQc(shopItem.Relic);
+			_0024IRc(shopItem.Relic);
 			break;
 		case XiyouShopItemType.XiyouShopItemType_CustomizeCard:
-			foreach (int item in _1)
+			foreach (int item in p2)
 			{
-				_0024JQc(item);
+				_0024DRc(item);
 			}
-			_0024WQb._0024mlE();
+			_0024trb._0024DME();
 			break;
 		case XiyouShopItemType.XiyouShopItemType_RemoveCard:
-			foreach (int item2 in _1)
+			foreach (int item2 in p2)
 			{
-				_0024kQc(item2);
+				_0024eRc(item2);
 			}
 			break;
 		}
-		_0024WQb._0024nlE(_1);
+		_0024trb._0024EME(p1);
 	}
 
-	protected void _0024fQc(List<XiyouGetRewardReqParam> _1)
+	protected void _0024zrc(List<XiyouGetRewardReqParam> p1)
 	{
-		List<XiyouRewardEventInfo.RewardItem> rewardItems = (_0024WQb._0024ClE().CurWayPoint.EventInfo as XiyouRewardEventInfo).RewardItems;
-		foreach (XiyouGetRewardReqParam item in _1)
+		List<XiyouRewardEventInfo.RewardItem> rewardItems = (_0024trb._0024umE().CurWayPoint.EventInfo as XiyouRewardEventInfo).RewardItems;
+		foreach (XiyouGetRewardReqParam item in p1)
 		{
 			XiyouRewardEventInfo.RewardItem rewardItem = rewardItems.get_Item(item.Index);
 			if (rewardItem.IsSelect)
@@ -802,85 +802,85 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 			switch (rewardItem.Type)
 			{
 			case XiyouRewardType.XiyouRewardType_Gold:
-				_0024yqe(rewardItem.Count);
+				_0024nRe(rewardItem.Count);
 				break;
 			case XiyouRewardType.XiyouRewardType_CardPack:
-				_0024jQc(rewardItem.Id, rewardItem.Count);
+				_0024dRc(rewardItem.Id, rewardItem.Count);
 				break;
 			case XiyouRewardType.XiyouRewardType_Relic:
 				if (rewardItem.Relics.Count != 0)
 				{
-					_0024OQc(rewardItem.Relics.get_Item(0));
+					_0024IRc(rewardItem.Relics.get_Item(0));
 				}
 				break;
 			case XiyouRewardType.XiyouRewardType_RelicChest:
-				_0024OQc(rewardItem.Relics.get_Item(item.SubIndex));
+				_0024IRc(rewardItem.Relics.get_Item(item.SubIndex));
 				break;
 			case XiyouRewardType.XiyouRewardType_PackCoin:
-				_0024IQc(rewardItem.Count);
+				_0024CRc(rewardItem.Count);
 				break;
 			}
 		}
-		_0024WQb._0024NlE(_1);
+		_0024trb._0024fME(p1);
 	}
 
-	protected void _0024FQc(int _1, List<int> _1, XiyouEventInfo _1)
+	protected void _0024Zrc(int p1, List<int> p2, XiyouEventInfo p3)
 	{
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		XiyouEventInfo eventInfo = xiyouGameInfo.CurWayPoint.EventInfo;
 		if (eventInfo.EventType == XiyouEventType.XiyouEventType_Choose)
 		{
-			_0024hQc(_1, _1, eventInfo as XiyouChooseEventInfo);
+			_0024bRc(p1, p2, eventInfo as XiyouChooseEventInfo);
 		}
 		ConfigDataXiyouDifficultyEffectInfo configDataXiyouDifficultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouDifficultyEffectInfo(xiyouGameInfo.DifficultyConfId);
-		m_compPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.XiyouCompleteEvent, xiyouGameInfo.GameConfId, configDataXiyouDifficultyEffectInfo.Level, eventInfo.EventId));
-		m_operateLog.OutputXiyouLingYang(xiyouGameInfo, 3, null, _1);
-		if (_1 == null)
+		m_compPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.XiyouCompleteEvent, xiyouGameInfo.GameConfId, configDataXiyouDifficultyEffectInfo.Level, eventInfo.EventId));
+		m_operateLog.OutputXiyouLingYang(xiyouGameInfo, 3, null, p1);
+		if (p3 == null)
 		{
 			m_operateLog.OutputXiyouLingYang(xiyouGameInfo, 4);
 		}
-		_0024HQc(_1);
+		_0024BRc(p3);
 	}
 
-	protected void _0024gQc(XiyouOpenedCardPackInfo _1)
+	protected void _0024aRc(XiyouOpenedCardPackInfo p1)
 	{
-		_0024WQb._0024jlE(_1);
-		switch (_0024iQc(_1.PackId))
+		_0024trb._0024AME(p1);
+		switch (_0024cRc(p1.PackId))
 		{
 		case XiyouOpenPackCostType.Pack:
-			_0024jQc(_1.PackId, -1);
+			_0024dRc(p1.PackId, -1);
 			break;
 		case XiyouOpenPackCostType.PackCoin:
 		{
-			ConfigDataXiyouCardPackInfo configDataXiyouCardPackInfo = ConfigDataLoader.Instance.GetConfigDataXiyouCardPackInfo(_1.PackId);
-			_0024IQc(-configDataXiyouCardPackInfo.PackShopCoinCount);
+			ConfigDataXiyouCardPackInfo configDataXiyouCardPackInfo = ConfigDataLoader.Instance.GetConfigDataXiyouCardPackInfo(p1.PackId);
+			_0024CRc(-configDataXiyouCardPackInfo.PackShopCoinCount);
 			break;
 		}
 		}
-		_0024PQc(new XiyouEventOpenCardPackage());
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		_0024JRc(new XiyouEventOpenCardPackage());
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		ConfigDataXiyouDifficultyEffectInfo configDataXiyouDifficultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouDifficultyEffectInfo(xiyouGameInfo.DifficultyConfId);
-		m_compPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.XiyouOpenCardPackage, xiyouGameInfo.GameConfId, configDataXiyouDifficultyEffectInfo.Level, _1.PackId));
+		m_compPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.XiyouOpenCardPackage, xiyouGameInfo.GameConfId, configDataXiyouDifficultyEffectInfo.Level, p1.PackId));
 	}
 
-	protected void _0024GQc(List<int> _1)
+	protected void _0024ARc(List<int> p1)
 	{
 		List<int> list = new List<int>();
-		XiyouOpenedCardPackInfo openedPackInfo = _0024WQb._0024ClE().CardShopInfo.OpenedPackInfo;
-		foreach (int item in _1)
+		XiyouOpenedCardPackInfo openedPackInfo = _0024trb._0024umE().CardShopInfo.OpenedPackInfo;
+		foreach (int item in p1)
 		{
-			_0024JQc(openedPackInfo.PackCards.get_Item(item));
+			_0024DRc(openedPackInfo.PackCards.get_Item(item));
 			list.Add(openedPackInfo.PackCards.get_Item(item));
 		}
-		_0024WQb._0024jlE(null);
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
-		m_operateLog.OutputXiyouLingYang(xiyouGameInfo, 5, list);
+		_0024trb._0024AME(null);
+		XiyouGameInfo p2 = _0024trb._0024umE();
+		m_operateLog.OutputXiyouLingYang(p2, 5, list);
 	}
 
-	protected void _0024hQc(int _1, List<int> _1, XiyouChooseEventInfo _1)
+	protected void _0024bRc(int p1, List<int> p2, XiyouChooseEventInfo p3)
 	{
-		ConfigDataXiyouChooseEventInfo configDataXiyouChooseEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEventInfo(_1.EventId);
-		ConfigDataXiyouChooseEffectInfo configDataXiyouChooseEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEffectInfo(configDataXiyouChooseEventInfo.XiyouEffectList.get_Item(_1));
+		ConfigDataXiyouChooseEventInfo configDataXiyouChooseEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEventInfo(p3.EventId);
+		ConfigDataXiyouChooseEffectInfo configDataXiyouChooseEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEffectInfo(configDataXiyouChooseEventInfo.XiyouEffectList.get_Item(p1));
 		int i;
 		for (i = 0; i < configDataXiyouChooseEffectInfo.EffectList.Count; i++)
 		{
@@ -889,27 +889,27 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 			{
 			case XiyouChooseEffectType.XiyouChooseEffectType_TriggerEffect:
 			{
-				XiyouChooseEventInfo.EffectExtraInfo effectExtraInfo2 = _1.EffectExtraInfos.Find((XiyouChooseEventInfo.EffectExtraInfo effectExtraInfo3) => effectExtraInfo3.Index == _1 && effectExtraInfo3.EffectIndex == i);
+				XiyouChooseEventInfo.EffectExtraInfo effectExtraInfo2 = p3.EffectExtraInfos.Find((XiyouChooseEventInfo.EffectExtraInfo effectExtraInfo3) => effectExtraInfo3.Index == p1 && effectExtraInfo3.EffectIndex == i);
 				if (effectExtraInfo2 != null)
 				{
-					_1.AddRange(effectExtraInfo2.IntParams);
+					p2.AddRange(effectExtraInfo2.IntParams);
 				}
-				_0024kQe(xiyouChooseEffectItemInfo.P1, _1);
+				_0024zRe(xiyouChooseEffectItemInfo.P1, p2);
 				break;
 			}
 			case XiyouChooseEffectType.XiyouChooseEffectType_UpgradeMonsterRefinerSkill:
 			{
-				int monsterRefinerId = _0024WQb._0024ClE().MonsterRefinerId;
+				int monsterRefinerId = _0024trb._0024umE().MonsterRefinerId;
 				ConfigDataXiyouMonsterRefinerInfo configDataXiyouMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataXiyouMonsterRefinerInfo(monsterRefinerId);
-				_0024WQb._0024qlE(configDataXiyouMonsterRefinerInfo.ReplaceMonsterRefinerList.get_Item(_1));
+				_0024trb._0024HME(configDataXiyouMonsterRefinerInfo.ReplaceMonsterRefinerList.get_Item(p1));
 				break;
 			}
 			case XiyouChooseEffectType.XiyouChooseEffectType_DropRelic:
 			{
-				XiyouChooseEventInfo.EffectExtraInfo effectExtraInfo = _1.EffectExtraInfos.Find((XiyouChooseEventInfo.EffectExtraInfo effectExtraInfo3) => effectExtraInfo3.Index == _1 && effectExtraInfo3.EffectIndex == i);
+				XiyouChooseEventInfo.EffectExtraInfo effectExtraInfo = p3.EffectExtraInfos.Find((XiyouChooseEventInfo.EffectExtraInfo effectExtraInfo3) => effectExtraInfo3.Index == p1 && effectExtraInfo3.EffectIndex == i);
 				if (effectExtraInfo != null)
 				{
-					_0024OQc(effectExtraInfo.Relic);
+					_0024IRc(effectExtraInfo.Relic);
 				}
 				break;
 			}
@@ -917,23 +917,23 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		}
 	}
 
-	protected void _0024HQc(XiyouEventInfo _1)
+	protected void _0024BRc(XiyouEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_0024WQb._0024hlE();
+			_0024trb._0024YmE();
 		}
 		else
 		{
-			_0024WQb._0024HlE(_1);
+			_0024trb._0024zmE(p1);
 		}
 	}
 
-	protected XiyouOpenPackCostType _0024iQc(int _1)
+	protected XiyouOpenPackCostType _0024cRc(int p1)
 	{
-		ConfigDataXiyouCardPackInfo configDataXiyouCardPackInfo = ConfigDataLoader.Instance.GetConfigDataXiyouCardPackInfo(_1);
-		XiyouCardShopInfo cardShopInfo = _0024WQb._0024ClE().CardShopInfo;
-		if (cardShopInfo.PackId2Count.TryGetValue(_1, out var value) && value > 0)
+		ConfigDataXiyouCardPackInfo configDataXiyouCardPackInfo = ConfigDataLoader.Instance.GetConfigDataXiyouCardPackInfo(p1);
+		XiyouCardShopInfo cardShopInfo = _0024trb._0024umE().CardShopInfo;
+		if (cardShopInfo.PackId2Count.TryGetValue(p1, out var value) && value > 0)
 		{
 			return XiyouOpenPackCostType.Pack;
 		}
@@ -944,82 +944,82 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		return XiyouOpenPackCostType.PackCoin;
 	}
 
-	protected void _0024IQc(int _1)
+	protected void _0024CRc(int p1)
 	{
-		_0024gQB("[xiyou] AddPackCoin count={0} curCount={1}", _1, _0024lQe());
-		_0024WQb._0024klE(_1);
+		_0024OrB("[xiyou] AddPackCoin count={0} curCount={1}", p1, _0024ase());
+		_0024trb._0024BME(p1);
 	}
 
-	protected void _0024jQc(int _1, int _1)
+	protected void _0024dRc(int p1, int p2)
 	{
-		_0024gQB("[xiyou] AddCardPack count={0} count={1} curCount={2}", _1, _1, _0024xQc(_1));
-		_0024WQb._0024KlE(_1, _1);
+		_0024OrB("[xiyou] AddCardPack count={0} count={1} curCount={2}", p1, p2, _0024rRc(p1));
+		_0024trb._0024cME(p1, p2);
 	}
 
-	protected void _0024JQc(int _1)
+	protected void _0024DRc(int p1)
 	{
-		_0024gQB($"[xiyou] AddCard cardId={_1}");
-		_0024WQb._0024llE(_1);
+		_0024OrB($"[xiyou] AddCard cardId={p1}");
+		_0024trb._0024CME(p1);
 	}
 
-	protected void _0024kQc(int _1)
+	protected void _0024eRc(int p1)
 	{
-		_0024gQB($"[xiyou] RemoveCard cardId={_1}");
-		_0024WQb._0024LlE(_1);
+		_0024OrB($"[xiyou] RemoveCard cardId={p1}");
+		_0024trb._0024dME(p1);
 	}
 
-	protected bool _0024KQc(int _1, int _1, int _1)
+	protected bool _0024ERc(int p1, int p2, int p3)
 	{
-		return _1 switch
+		return p1 switch
 		{
-			0 => _1 >= _1, 
-			1 => _1 > _1, 
-			2 => _1 <= _1, 
-			3 => _1 < _1, 
-			4 => _1 == _1, 
+			0 => p2 >= p3, 
+			1 => p2 > p3, 
+			2 => p2 <= p3, 
+			3 => p2 < p3, 
+			4 => p2 == p3, 
 			_ => false, 
 		};
 	}
 
-	protected bool _0024lQc(XiyouConditionInfo _1)
+	protected bool _0024fRc(XiyouConditionInfo p1)
 	{
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
-		switch (_1.Type)
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
+		switch (p1.Type)
 		{
 		case XiyouConditionType.XiyouConditionType_Gold:
 		{
-			int num2 = xiyouGameInfo?.Gold ?? 0;
-			return _0024KQc(_1.P1, num2, _1.P2);
+			int p3 = xiyouGameInfo?.Gold ?? 0;
+			return _0024ERc(p1.P1, p3, p1.P2);
 		}
 		case XiyouConditionType.XiyouConditionType_MonsterRefinerHp:
 		{
-			int num = xiyouGameInfo?.MosterRefinerCurHp ?? 0;
-			return _0024KQc(_1.P1, num, _1.P2);
+			int p2 = xiyouGameInfo?.MosterRefinerCurHp ?? 0;
+			return _0024ERc(p1.P1, p2, p1.P2);
 		}
 		case XiyouConditionType.XiyouConditionType_OwnCard:
 		{
-			bool flag2 = _1.P1 == 1;
-			return (xiyouGameInfo?.CardGroupInfo._0024OLb(_1.P2) ?? false) == flag2;
+			bool flag2 = p1.P1 == 1;
+			return (xiyouGameInfo?.CardGroupInfo._0024Umb(p1.P2) ?? false) == flag2;
 		}
 		case XiyouConditionType.XiyouConditionType_OwnRelic:
 		{
-			bool flag = _1.P1 == 1;
-			return (xiyouGameInfo?.RelicInfos.Exists((XiyouRelicInfo xiyouRelicInfo) => xiyouRelicInfo.m_id == _1.P2) ?? false) == flag;
+			bool flag = p1.P1 == 1;
+			return (xiyouGameInfo?.RelicInfos.Exists((XiyouRelicInfo xiyouRelicInfo) => xiyouRelicInfo.m_id == p1.P2) ?? false) == flag;
 		}
 		default:
 			return true;
 		}
 	}
 
-	protected bool _0024LQc(List<XiyouConditionInfo> _1)
+	protected bool _0024FRc(List<XiyouConditionInfo> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return true;
 		}
-		foreach (XiyouConditionInfo item in _1)
+		foreach (XiyouConditionInfo item in p1)
 		{
-			if (!_0024lQc(item))
+			if (!_0024fRc(item))
 			{
 				return false;
 			}
@@ -1027,48 +1027,48 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		return true;
 	}
 
-	protected bool _0024mQc(ConfigDataXiyouChooseEffectInfo _1, int _1, List<int> _1, out int _1)
+	protected bool _0024gRc(ConfigDataXiyouChooseEffectInfo p1, int p2, List<int> p3, out int p4)
 	{
-		foreach (XiyouChooseEffectItemInfo effect in _1.EffectList)
+		foreach (XiyouChooseEffectItemInfo effect in p1.EffectList)
 		{
 			switch (effect.Type)
 			{
 			case XiyouChooseEffectType.XiyouChooseEffectType_UpgradeMonsterRefinerSkill:
 			{
-				ConfigDataXiyouMonsterRefinerInfo configDataXiyouMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataXiyouMonsterRefinerInfo(_0024WQb._0024ClE().MonsterRefinerId);
-				if (_1 < 0 || _1 >= configDataXiyouMonsterRefinerInfo.ReplaceMonsterRefinerList.Count)
+				ConfigDataXiyouMonsterRefinerInfo configDataXiyouMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataXiyouMonsterRefinerInfo(_0024trb._0024umE().MonsterRefinerId);
+				if (p2 < 0 || p2 >= configDataXiyouMonsterRefinerInfo.ReplaceMonsterRefinerList.Count)
 				{
-					_1 = 14305;
+					p4 = 14305;
 					return false;
 				}
 				break;
 			}
 			case XiyouChooseEffectType.XiyouChooseEffectType_TriggerEffect:
-				if (!_0024WQc(effect.P1, out _1, _1))
+				if (!_0024QRc(effect.P1, out p4, p3))
 				{
 					return false;
 				}
 				break;
 			}
 		}
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	protected int _0024MQc(int _1, int _1)
+	protected int _0024GRc(int p1, int p2)
 	{
-		return (_1 << 16) + _1;
+		return (p1 << 16) + p2;
 	}
 
-	protected void _0024nQc(int _1, out int _1, out int _1)
+	protected void _0024hRc(int p1, out int p2, out int p3)
 	{
-		_1 >>= 16;
-		_1 &= 0xFFFF;
+		p2 = p1 >> 16;
+		p3 = p1 & 0xFFFF;
 	}
 
-	protected Dictionary<int, int> _0024NQc()
+	protected Dictionary<int, int> _0024HRc()
 	{
-		XiyouGameInfo xiyouGameInfo = _0024lae();
+		XiyouGameInfo xiyouGameInfo = _0024nbe();
 		if (xiyouGameInfo == null)
 		{
 			return EnumerableEmptyRefs.EmptyDictionary;
@@ -1088,147 +1088,147 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		return dictionary;
 	}
 
-	protected XiyouRelicInfo _0024oQc(ulong _1)
+	protected XiyouRelicInfo _0024iRc(ulong p1)
 	{
-		return _0024lae()?.RelicInfos.Find((XiyouRelicInfo xiyouRelicInfo) => xiyouRelicInfo.m_insId == _1);
+		return _0024nbe()?.RelicInfos.Find((XiyouRelicInfo xiyouRelicInfo) => xiyouRelicInfo.m_insId == p1);
 	}
 
-	protected void _0024OQc(XiyouRelicInfo _1)
+	protected void _0024IRc(XiyouRelicInfo p1)
 	{
-		if (_1 == null || m_lbGame == null)
+		if (p1 == null || m_lbGame == null)
 		{
 			return;
 		}
-		if (_0024NQc().TryGetValue(_1.m_id, out var value))
+		if (_0024HRc().TryGetValue(p1.m_id, out var value))
 		{
-			ConfigDataXiyouRelicsInfo configDataXiyouRelicsInfo = ConfigDataLoader.Instance.GetConfigDataXiyouRelicsInfo(_1.m_id);
+			ConfigDataXiyouRelicsInfo configDataXiyouRelicsInfo = ConfigDataLoader.Instance.GetConfigDataXiyouRelicsInfo(p1.m_id);
 			if (configDataXiyouRelicsInfo.StackLimit > 0 && value >= configDataXiyouRelicsInfo.StackLimit)
 			{
-				_0024HQB($"GamePlayerCompXiyouBase.AddNewRelic id:{_1.m_id} insId{_1.m_insId} already StackLimit");
+				_0024qrB($"GamePlayerCompXiyouBase.AddNewRelic id:{p1.m_id} insId{p1.m_insId} already StackLimit");
 				return;
 			}
 		}
-		m_lbGame._0024Urc(_1);
-		_0024WQb._0024rlE(_1);
-		_0024FQB($"GamePlayerCompXiyouBase.AddRelic id:{_1.m_id} insId{_1.m_insId}");
+		m_lbGame._0024Osc(p1);
+		_0024trb._0024IME(p1);
+		_0024orB($"GamePlayerCompXiyouBase.AddRelic id:{p1.m_id} insId{p1.m_insId}");
 	}
 
-	protected void _0024pQc(ulong _1)
+	protected void _0024jRc(ulong p1)
 	{
 		if (m_lbGame != null)
 		{
-			LBXiyouRelic lBXiyouRelic = m_lbGame._0024vrc(_1);
+			LBXiyouRelic lBXiyouRelic = m_lbGame._0024psc(p1);
 			if (lBXiyouRelic != null)
 			{
-				_0024WQb._0024RlE(_1);
-				_0024FQB($"GamePlayerCompXiyouBase.RemoveRelic id:{lBXiyouRelic._0024jrc()} insId:{lBXiyouRelic._0024Jrc()}");
+				_0024trb._0024jME(p1);
+				_0024orB($"GamePlayerCompXiyouBase.RemoveRelic id:{lBXiyouRelic._0024dsc()} insId:{lBXiyouRelic._0024Dsc()}");
 			}
 		}
 	}
 
-	public void _0024Yqe(XiyouRelicInfo _1)
+	public void _0024NRe(XiyouRelicInfo p1)
 	{
-		_0024WQb._0024QlE(_1);
+		_0024trb._0024iME(p1);
 	}
 
-	public void _0024zqe(IEventListener<XiyouEvent> _1)
+	public void _0024oRe(IEventListener<XiyouEvent> p1)
 	{
-		m_eventPipe._0024dhb(_1);
+		m_eventPipe._0024jHb(p1);
 	}
 
-	public void _0024Zqe(IEventListener<XiyouEvent> _1)
+	public void _0024ORe(IEventListener<XiyouEvent> p1)
 	{
-		m_eventPipe._0024Dhb(_1);
+		m_eventPipe._0024JHb(p1);
 	}
 
-	protected void _0024PQc(XiyouEvent _1)
+	protected void _0024JRc(XiyouEvent p1)
 	{
-		m_eventPipe._0024ehb(_1);
+		m_eventPipe._0024kHb(p1);
 	}
 
-	public bool _0024GFe(int _1, out int _1)
+	public bool _0024rGe(int p1, out int p2)
 	{
-		_1 = 0;
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		p2 = 0;
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		if (xiyouGameInfo == null || xiyouGameInfo.IsFinish)
 		{
-			_1 = 14301;
+			p2 = 14301;
 			return false;
 		}
 		if (xiyouGameInfo.CurWayPoint == null || xiyouGameInfo.CurWayPoint.EventInfo == null)
 		{
-			_1 = 14312;
+			p2 = 14312;
 			return false;
 		}
 		if (!(xiyouGameInfo.CurWayPoint.EventInfo is XiyouBattleEventInfo xiyouBattleEventInfo))
 		{
-			_1 = 14312;
+			p2 = 14312;
 			return false;
 		}
 		if (xiyouBattleEventInfo.State >= XiyouBattleEventInfo.EventState.BattleFinish)
 		{
-			_1 = 14322;
+			p2 = 14322;
 			return false;
 		}
-		if (xiyouBattleEventInfo.EventId != _1)
+		if (xiyouBattleEventInfo.EventId != p1)
 		{
-			_1 = 14325;
+			p2 = 14325;
 			return false;
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024NrB()._0024aQD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024cbe())
 		{
-			_1 = 8946;
+			p2 = 8946;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024qQc(int _1)
+	protected void _0024kRc(int p1)
 	{
-		ConfigDataXiyouEventInfo configDataXiyouEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouEventInfo(_1);
-		ConfigDataXiyouBattleEventInfo configDataXiyouBattleEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouBattleEventInfo(_1);
+		ConfigDataXiyouEventInfo configDataXiyouEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouEventInfo(p1);
+		ConfigDataXiyouBattleEventInfo configDataXiyouBattleEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouBattleEventInfo(p1);
 		BattleType battleType = BattleType.BattleType_XiyouStory;
 		if (configDataXiyouEventInfo.Type == XiyouEventType.XiyouEventType_BossBattle)
 		{
 			battleType = BattleType.BattleType_XiyouStoryBoss;
 		}
-		m_compBattleBase._0024JJd(battleType, configDataXiyouBattleEventInfo.BattleSceneId, _1);
-		_0024gQB("[Xiyou] WayPoint Battle Start, battleType:{0} battleScene:{1} eventId:{2}", battleType, _0024QQc(), _0024rQc());
-		BattleType battleType2 = BattleType.BattleType_SouShenBoss;
+		m_compBattleBase._0024LKd(battleType, configDataXiyouBattleEventInfo.BattleSceneId, p1);
+		_0024OrB("[Xiyou] WayPoint Battle Start, battleType:{0} battleScene:{1} eventId:{2}", battleType, _0024KRc(), _0024lRc());
+		BattleType p2 = BattleType.BattleType_SouShenBoss;
 		if (configDataXiyouEventInfo.Type == XiyouEventType.XiyouEventType_NormalBattle)
 		{
-			battleType2 = BattleType.BattleType_SouShenNormal;
+			p2 = BattleType.BattleType_SouShenNormal;
 		}
 		else if (configDataXiyouEventInfo.Type == XiyouEventType.XiyouEventType_EliteBattle)
 		{
-			battleType2 = BattleType.BattleType_SouShenMonsterRefiner;
+			p2 = BattleType.BattleType_SouShenMonsterRefiner;
 		}
 		Dictionary<string, object> dictionary = new Dictionary<string, object>();
 		dictionary.set_Item("battlesceneid", (object)configDataXiyouBattleEventInfo.BattleSceneId);
-		m_operateLog.OutputSouShenDiTuFight(1, battleType2, 3, 1, 0, null, null, JsonConvert.SerializeObject(dictionary));
+		m_operateLog.OutputSouShenDiTuFight(1, p2, 3, 1, 0, null, null, JsonConvert.SerializeObject(dictionary));
 	}
 
-	protected int _0024QQc()
+	protected int _0024KRc()
 	{
-		return m_compBattleBase._0024IJd(0);
+		return m_compBattleBase._0024KKd(0);
 	}
 
-	protected int _0024rQc()
+	protected int _0024lRc()
 	{
-		return m_compBattleBase._0024IJd(1);
+		return m_compBattleBase._0024KKd(1);
 	}
 
-	protected XiyouEventType _0024RQc()
+	protected XiyouEventType _0024LRc()
 	{
-		int num = _0024rQc();
-		return ConfigDataLoader.Instance.GetConfigDataXiyouEventInfo(num)?.Type ?? XiyouEventType.XiyouEventType_None;
+		int p = _0024lRc();
+		return ConfigDataLoader.Instance.GetConfigDataXiyouEventInfo(p)?.Type ?? XiyouEventType.XiyouEventType_None;
 	}
 
-	protected int _0024sQc()
+	protected int _0024mRc()
 	{
-		int num = _0024rQc();
-		ConfigDataXiyouBattleEventInfo configDataXiyouBattleEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouBattleEventInfo(num);
+		int p = _0024lRc();
+		ConfigDataXiyouBattleEventInfo configDataXiyouBattleEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouBattleEventInfo(p);
 		if (configDataXiyouBattleEventInfo == null || configDataXiyouBattleEventInfo.NPCInfoId <= 0)
 		{
 			return 0;
@@ -1236,44 +1236,44 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		return configDataXiyouBattleEventInfo.NPCInfoId;
 	}
 
-	public bool _0024hFe(BattleRecord _1, out int _1)
+	public bool _0024RGe(BattleRecord p1, out int p2)
 	{
-		_1 = 0;
-		if (_1 == null)
+		p2 = 0;
+		if (p1 == null)
 		{
-			_1 = -33;
+			p2 = -33;
 			return false;
 		}
-		if (_0024uQc() != _1.m_battleSceneId)
+		if (_0024oRc() != p1.m_battleSceneId)
 		{
-			_1 = 1042;
+			p2 = 1042;
 			return false;
 		}
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		if (xiyouGameInfo == null || xiyouGameInfo.IsFinish)
 		{
-			_1 = 14301;
+			p2 = 14301;
 			return false;
 		}
 		if (xiyouGameInfo.CurWayPoint == null || xiyouGameInfo.CurWayPoint.EventInfo == null)
 		{
-			_1 = 14312;
+			p2 = 14312;
 			return false;
 		}
 		if (!(xiyouGameInfo.CurWayPoint.EventInfo is XiyouBattleEventInfo xiyouBattleEventInfo))
 		{
-			_1 = 14312;
+			p2 = 14312;
 			return false;
 		}
 		if (xiyouBattleEventInfo.State >= XiyouBattleEventInfo.EventState.BattleFinish)
 		{
-			_1 = 14322;
+			p2 = 14322;
 			return false;
 		}
-		int num = _0024rQc();
+		int num = _0024lRc();
 		if (xiyouBattleEventInfo.EventId != num)
 		{
-			_1 = 14325;
+			p2 = 14325;
 			return false;
 		}
 		BattleType battleType = BattleType.BattleType_XiyouStory;
@@ -1281,53 +1281,53 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		{
 			battleType = BattleType.BattleType_XiyouStoryBoss;
 		}
-		BattleType battleType2 = m_compBattleBase._0024iJd();
+		BattleType battleType2 = m_compBattleBase._0024kKd();
 		if (battleType != battleType2)
 		{
-			_1 = 1041;
+			p2 = 1041;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024SQc(XiyouWayPointBattleResultInfo _1, BattleRecord _1, BattleStatisticsInfo _1)
+	protected void _0024MRc(XiyouWayPointBattleResultInfo p1, BattleRecord p2, BattleStatisticsInfo p3)
 	{
-		if (_1.IsWin)
+		if (p1.IsWin)
 		{
-			_0024gQB($"WayPointBattleFinishBase curHp={_1.MosterRefinerCurHp}");
-			_0024WQb._0024olE(_1.MosterRefinerCurHp);
+			_0024OrB($"WayPointBattleFinishBase curHp={p1.MosterRefinerCurHp}");
+			_0024trb._0024FME(p1.MosterRefinerCurHp);
 		}
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		ConfigDataXiyouDifficultyEffectInfo configDataXiyouDifficultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouDifficultyEffectInfo(xiyouGameInfo.DifficultyConfId);
-		_0024PQc(new XiyouEventBattleWin());
-		BattleType battleType = m_compBattleBase._0024iJd();
-		BattleResultXiyouExtraInfo battleResultXiyouExtraInfo = new BattleResultXiyouExtraInfo
+		_0024JRc(new XiyouEventBattleWin());
+		BattleType battleType = m_compBattleBase._0024kKd();
+		BattleResultXiyouExtraInfo p4 = new BattleResultXiyouExtraInfo
 		{
 			GameConfId = xiyouGameInfo.GameConfId,
 			DifficultyLevel = configDataXiyouDifficultyEffectInfo.Level
 		};
-		m_compBattleBase._0024Ckd(battleType, _1, _1, battleResultXiyouExtraInfo);
-		int num = _0024rQc();
-		_0024gQB("[Xiyou] WayPoint Battle Finish, battleType:{0} battleScene:{1} eventId:{2}", battleType, _0024QQc(), num);
-		int num2 = _1?.BattleTurnCount ?? int.MaxValue;
-		m_compPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.XiyouFinishBattle, xiyouGameInfo.GameConfId, configDataXiyouDifficultyEffectInfo.Level, num2, num));
+		m_compBattleBase._0024Eld(battleType, p2, p3, p4);
+		int num = _0024lRc();
+		_0024OrB("[Xiyou] WayPoint Battle Finish, battleType:{0} battleScene:{1} eventId:{2}", battleType, _0024KRc(), num);
+		int p5 = p3?.BattleTurnCount ?? int.MaxValue;
+		m_compPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.XiyouFinishBattle, xiyouGameInfo.GameConfId, configDataXiyouDifficultyEffectInfo.Level, p5, num));
 	}
 
-	protected void _0024tQc()
+	protected void _0024nRc()
 	{
-		XiyouBossInfo xiyouBossInfo = _0024WQb._0024WlE();
-		if (xiyouBossInfo != null && !xiyouBossInfo._0024Pnb() && _0024HFe(0, out var _))
+		XiyouBossInfo xiyouBossInfo = _0024trb._0024oME();
+		if (xiyouBossInfo != null && !xiyouBossInfo._0024VNb() && _0024sGe(0, out var _))
 		{
-			XiyouGameRecordInfo xiyouGameRecordInfo = _0024WQb._0024ClE()._0024Mnb();
-			_0024WQb._0024IlE();
-			_0024WQb._0024UlE(xiyouGameRecordInfo);
-			_0024WQb._0024xlE(m_compBasicCtxBase._0024NTd());
+			XiyouGameRecordInfo p2 = _0024trb._0024umE()._0024SNb();
+			_0024trb._0024aME();
+			_0024trb._0024mME(p2);
+			_0024trb._0024OME(m_compBasicCtxBase._0024PUd());
 		}
 	}
 
-	public bool _0024JFe()
+	public bool _0024uGe()
 	{
-		XiyouBossInfo xiyouBossInfo = _0024WQb._0024WlE();
+		XiyouBossInfo xiyouBossInfo = _0024trb._0024oME();
 		if (xiyouBossInfo == null || xiyouBossInfo.UnlockTime == DateTime.MinValue)
 		{
 			return false;
@@ -1335,23 +1335,23 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		return true;
 	}
 
-	public bool _0024kFe(int _1)
+	public bool _0024UGe(int p1)
 	{
-		if (!_0024JFe())
+		if (!_0024uGe())
 		{
 			return false;
 		}
-		XiyouBossInfo xiyouBossInfo = _0024WQb._0024WlE();
-		XiyouBossBattleInfo xiyouBossBattleInfo = xiyouBossInfo._0024qnb(_1);
+		XiyouBossInfo xiyouBossInfo = _0024trb._0024oME();
+		XiyouBossBattleInfo xiyouBossBattleInfo = xiyouBossInfo._0024wNb(p1);
 		if (xiyouBossBattleInfo == null)
 		{
 			return false;
 		}
-		int num = xiyouBossBattleInfo._0024pnb();
+		int num = xiyouBossBattleInfo._0024vNb();
 		if (num > 0)
 		{
 			DateTime dateTime = xiyouBossInfo.UnlockTime.AddDays(num);
-			if (m_compBasicCtxBase._0024NTd() < dateTime)
+			if (m_compBasicCtxBase._0024PUd() < dateTime)
 			{
 				return false;
 			}
@@ -1359,9 +1359,9 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		return true;
 	}
 
-	public IEnumerable<XiyouBossBattleInfo> _0024KFe()
+	public IEnumerable<XiyouBossBattleInfo> _0024vGe()
 	{
-		XiyouBossInfo xiyouBossInfo = _0024WQb._0024WlE();
+		XiyouBossInfo xiyouBossInfo = _0024trb._0024oME();
 		if (xiyouBossInfo == null)
 		{
 			yield break;
@@ -1372,254 +1372,254 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		}
 	}
 
-	public bool _0024lFe(int _1, int _1, out int _1)
+	public bool _0024VGe(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		XiyouBossInfo xiyouBossInfo = _0024WQb._0024WlE();
-		if (xiyouBossInfo == null || !xiyouBossInfo._0024Pnb())
+		p3 = 0;
+		XiyouBossInfo xiyouBossInfo = _0024trb._0024oME();
+		if (xiyouBossInfo == null || !xiyouBossInfo._0024VNb())
 		{
-			_1 = 14560;
+			p3 = 14560;
 			return false;
 		}
-		XiyouBossBattleInfo xiyouBossBattleInfo = xiyouBossInfo._0024qnb(_1);
+		XiyouBossBattleInfo xiyouBossBattleInfo = xiyouBossInfo._0024wNb(p2);
 		if (xiyouBossBattleInfo == null)
 		{
-			_1 = 14561;
+			p3 = 14561;
 			return false;
 		}
-		int num = xiyouBossBattleInfo._0024pnb();
+		int num = xiyouBossBattleInfo._0024vNb();
 		if (num > 0)
 		{
 			DateTime dateTime = xiyouBossInfo.UnlockTime.AddDays(num);
-			if (m_compBasicCtxBase._0024NTd() < dateTime)
+			if (m_compBasicCtxBase._0024PUd() < dateTime)
 			{
-				_1 = 14561;
+				p3 = 14561;
 				return false;
 			}
 		}
-		XiyouGameRecordInfo xiyouGameRecordInfo = _0024WQb._0024ulE(_1);
-		if (xiyouGameRecordInfo == null || !xiyouGameRecordInfo._0024onb())
+		XiyouGameRecordInfo xiyouGameRecordInfo = _0024trb._0024LME(p1);
+		if (xiyouGameRecordInfo == null || !xiyouGameRecordInfo._0024uNb())
 		{
-			_1 = 14552;
+			p3 = 14552;
 			return false;
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024NrB()._0024aQD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024cbe())
 		{
-			_1 = 8946;
+			p3 = 8946;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024TQc(int _1, int _1)
+	protected void _0024NRc(int p1, int p2)
 	{
-		XiyouBossInfo xiyouBossInfo = _0024WQb._0024WlE();
+		XiyouBossInfo xiyouBossInfo = _0024trb._0024oME();
 		if (xiyouBossInfo == null)
 		{
 			return;
 		}
-		XiyouBossBattleInfo xiyouBossBattleInfo = xiyouBossInfo._0024qnb(_1);
+		XiyouBossBattleInfo xiyouBossBattleInfo = xiyouBossInfo._0024wNb(p2);
 		if (xiyouBossBattleInfo != null)
 		{
-			XiyouGameRecordInfo xiyouGameRecordInfo = _0024WQb._0024ulE(_1);
+			XiyouGameRecordInfo xiyouGameRecordInfo = _0024trb._0024LME(p1);
 			if (xiyouGameRecordInfo != null)
 			{
 				ConfigDataXiyouBossChallengeInfo bossConf = xiyouBossBattleInfo.BossConf;
-				m_compBattleBase._0024JJd(BattleType.BattleType_XiyouBoss, bossConf.BattleSceneId, _1, _1);
-				_0024gQB("[Xiyou] Boss Battle Start, battleScene:{0} bossId:{1} gameRecordId:{2}", _0024uQc(), _1, _0024VQc());
-				BattleType battleType = BattleType.BattleType_SouShenBoss;
+				m_compBattleBase._0024LKd(BattleType.BattleType_XiyouBoss, bossConf.BattleSceneId, p2, p1);
+				_0024OrB("[Xiyou] Boss Battle Start, battleScene:{0} bossId:{1} gameRecordId:{2}", _0024oRc(), p2, _0024PRc());
+				BattleType p3 = BattleType.BattleType_SouShenBoss;
 				Dictionary<string, int> dictionary = new Dictionary<string, int>();
-				dictionary.set_Item("bossid", _1);
+				dictionary.set_Item("bossid", p2);
 				dictionary.set_Item("difficult", ConfigDataLoader.Instance.GetConfigDataXiyouDifficultyEffectInfo(xiyouGameRecordInfo.DifficultyConfId)?.Level ?? 0);
 				dictionary.set_Item("score", 0);
-				m_operateLog.OutputSouShenDiTuFight(1, battleType, 4, 1, 0, null, null, JsonConvert.SerializeObject(dictionary));
+				m_operateLog.OutputSouShenDiTuFight(1, p3, 4, 1, 0, null, null, JsonConvert.SerializeObject(dictionary));
 			}
 		}
 	}
 
-	protected int _0024uQc()
+	protected int _0024oRc()
 	{
-		return m_compBattleBase._0024IJd(0);
+		return m_compBattleBase._0024KKd(0);
 	}
 
-	protected int _0024UQc()
+	protected int _0024ORc()
 	{
-		return m_compBattleBase._0024IJd(1);
+		return m_compBattleBase._0024KKd(1);
 	}
 
-	protected int _0024vQc()
+	protected int _0024pRc()
 	{
-		return m_compBattleBase._0024IJd(2);
+		return m_compBattleBase._0024KKd(2);
 	}
 
-	protected XiyouGameRecordInfo _0024VQc()
+	protected XiyouGameRecordInfo _0024PRc()
 	{
-		int num = _0024vQc();
-		return _0024WQb._0024ulE(num);
+		int p = _0024pRc();
+		return _0024trb._0024LME(p);
 	}
 
-	public bool _0024LFe(BattleRecord _1, out int _1)
+	public bool _0024wGe(BattleRecord p1, out int p2)
 	{
-		_1 = 0;
-		if (_1 == null)
+		p2 = 0;
+		if (p1 == null)
 		{
-			_1 = -33;
+			p2 = -33;
 			return false;
 		}
-		if (_0024uQc() != _1.m_battleSceneId)
+		if (_0024oRc() != p1.m_battleSceneId)
 		{
-			_1 = 1042;
+			p2 = 1042;
 			return false;
 		}
-		if (m_compBattleBase._0024iJd() != BattleType.BattleType_XiyouBoss)
+		if (m_compBattleBase._0024kKd() != BattleType.BattleType_XiyouBoss)
 		{
-			_1 = 1041;
+			p2 = 1041;
 			return false;
 		}
-		XiyouBossInfo xiyouBossInfo = _0024WQb._0024WlE();
+		XiyouBossInfo xiyouBossInfo = _0024trb._0024oME();
 		if (xiyouBossInfo == null)
 		{
-			_1 = 14563;
+			p2 = 14563;
 			return false;
 		}
-		if (xiyouBossInfo._0024qnb(_0024UQc()) == null)
+		if (xiyouBossInfo._0024wNb(_0024ORc()) == null)
 		{
-			_1 = 14563;
+			p2 = 14563;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024wQc(XiyouBossBattleResultInfo _1, BattleRecord _1, BattleStatisticsInfo _1)
+	protected void _0024qRc(XiyouBossBattleResultInfo p1, BattleRecord p2, BattleStatisticsInfo p3)
 	{
-		int num = _0024UQc();
-		_0024WQb._0024XlE(num, _1.BattleDamage);
-		if (_1.AchievementIds != null)
+		int num = _0024ORc();
+		_0024trb._0024pME(num, p1.BattleDamage);
+		if (p1.AchievementIds != null)
 		{
-			foreach (int achievementId in _1.AchievementIds)
+			foreach (int achievementId in p1.AchievementIds)
 			{
-				m_compBattleBase._0024WJd(achievementId);
+				m_compBattleBase._0024YKd(achievementId);
 			}
 		}
-		BattleType battleType = m_compBattleBase._0024iJd();
-		m_compBattleBase._0024Ckd(battleType, _1, _1);
-		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.XiyouBossBattleFinish, num, _1.BattleDamage);
-		m_compPipeBase._0024QsD(gameEventDefault);
-		_0024gQB("[Xiyou] Boss Battle Finish, battleScene:{0} bossId:{1} gameRecordId:{2}", _0024uQc(), num, _0024VQc());
+		BattleType p4 = m_compBattleBase._0024kKd();
+		m_compBattleBase._0024Eld(p4, p2, p3);
+		GameEventDefault p5 = new GameEventDefault(GameEventIdDefine.XiyouBossBattleFinish, num, p1.BattleDamage);
+		m_compPipeBase._0024StD(p5);
+		_0024OrB("[Xiyou] Boss Battle Finish, battleScene:{0} bossId:{1} gameRecordId:{2}", _0024oRc(), num, _0024PRc());
 	}
 
-	public int _0024mFe(int _1)
+	public int _0024WGe(int p1)
 	{
-		XiyouBossInfo xiyouBossInfo = _0024WQb._0024WlE();
+		XiyouBossInfo xiyouBossInfo = _0024trb._0024oME();
 		if (xiyouBossInfo == null)
 		{
 			return 0;
 		}
-		return xiyouBossInfo._0024qnb(_1)?.DamageMax ?? 0;
+		return xiyouBossInfo._0024wNb(p1)?.DamageMax ?? 0;
 	}
 
-	public IEnumerable<BattleType> _0024Pkd()
+	public IEnumerable<BattleType> _0024Rld()
 	{
 		yield return BattleType.BattleType_XiyouStory;
 		yield return BattleType.BattleType_XiyouStoryBoss;
 		yield return BattleType.BattleType_XiyouBoss;
 	}
 
-	private bool _0024aQe(BattleType _1, out int _1)
+	private bool _0024pRe(BattleType p1, out int p2)
 	{
-		_1 = 4181;
+		p2 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024sld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $aQe
-		return this._0024aQe(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $pRe
+		return this._0024pRe(p1, out p2);
 	}
 
-	private IEnumerable<int> _0024AQe(BattleType _1)
+	private IEnumerable<int> _0024PRe(BattleType p1)
 	{
 		return null;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Sld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $AQe
-		return this._0024AQe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $PRe
+		return this._0024PRe(p1);
 	}
 
-	private BattleBase _0024bQe(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024qRe(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		return new Battle4SouShenCard(_1);
+		return new Battle4SouShenCard(p1);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024tld(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $bQe
-		return this._0024bQe(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $qRe
+		return this._0024qRe(p1, p2);
 	}
 
-	private void _0024BQe(BattleType _1)
+	private void _0024QRe(BattleType p1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Tld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $BQe
-		this._0024BQe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $QRe
+		this._0024QRe(p1);
 	}
 
-	private void _0024cQe(BattleType _1, out int _1)
+	private void _0024rRe(BattleType p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024uld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $cQe
-		this._0024cQe(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $rRe
+		this._0024rRe(p1, out p2);
 	}
 
-	private BattleCamp _0024CQe(BattleType _1)
+	private BattleCamp _0024RRe(BattleType p1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Uld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $CQe
-		return this._0024CQe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $RRe
+		return this._0024RRe(p1);
 	}
 
-	private bool _0024dQe(BattleType _1)
+	private bool _0024sRe(BattleType p1)
 	{
 		return true;
 	}
 
-	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
+	bool ICustomizedProviderForBattle._0024vld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $dQe
-		return this._0024dQe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $sRe
+		return this._0024sRe(p1);
 	}
 
-	private bool _0024DQe(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	private bool _0024SRe(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
-		_1 = 0;
-		switch (_1)
+		p3 = 0;
+		switch (p1)
 		{
 		case BattleType.BattleType_XiyouStory:
 		case BattleType.BattleType_XiyouStoryBoss:
-			if (_1 != null && _1.Count > 0)
+			if (p2 != null && p2.Count > 0)
 			{
-				_1 = 13844;
+				p3 = 13844;
 				return false;
 			}
 			break;
 		case BattleType.BattleType_XiyouBoss:
-			if (_1 != null && _1.Count > 0)
+			if (p2 != null && p2.Count > 0)
 			{
-				_1 = 13844;
+				p3 = 13844;
 				return false;
 			}
 			break;
@@ -1627,68 +1627,68 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		return true;
 	}
 
-	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	bool ICustomizedProviderForBattle._0024Vld(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $DQe
-		return this._0024DQe(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $SRe
+		return this._0024SRe(p1, p2, out p3);
 	}
 
-	public bool _0024wjd(BattleType _1)
+	public bool _0024ykd(BattleType p1)
 	{
 		return false;
 	}
 
-	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	public bool _0024Ykd(BattleType p1, int p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024eQe(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	private void _0024tRe(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
-		if (_1 == BattleType.BattleType_XiyouStory || _1 == BattleType.BattleType_XiyouStoryBoss)
+		if (p1 == BattleType.BattleType_XiyouStory || p1 == BattleType.BattleType_XiyouStoryBoss)
 		{
-			XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+			XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 			if (xiyouGameInfo != null)
 			{
-				_1.Add(ConfigDataSouShenCardGameRuleInfo.Instance.AtkMonsterRefinerActorId, xiyouGameInfo.MosterRefinerCurHp);
+				p4.Add(ConfigDataSouShenCardGameRuleInfo.Instance.AtkMonsterRefinerActorId, xiyouGameInfo.MosterRefinerCurHp);
 			}
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024wld(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $eQe
-		this._0024eQe(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $tRe
+		this._0024tRe(p1, ref p2, ref p3, ref p4, ref p5);
 	}
 
-	private void _0024EQe(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
-	{
-	}
-
-	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $EQe
-		this._0024EQe(_1, ref _1, ref _1, _1);
-	}
-
-	private void _0024fQe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	private void _0024TRe(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	void ICustomizedProviderForBattle._0024Wld(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $fQe
-		this._0024fQe(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $TRe
+		this._0024TRe(p1, ref p2, ref p3, p4);
 	}
 
-	private void _0024FQe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024uRe(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
-		if (_1 != BattleType.BattleType_XiyouStory && _1 != BattleType.BattleType_XiyouStoryBoss)
+	}
+
+	void ICustomizedProviderForBattle._0024xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $uRe
+		this._0024uRe(p1, p2, ref p3, ref p4);
+	}
+
+	private void _0024URe(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
+	{
+		if (p1 != BattleType.BattleType_XiyouStory && p1 != BattleType.BattleType_XiyouStoryBoss)
 		{
 			return;
 		}
-		int num = _0024rQc();
-		if (ConfigDataLoader.Instance.GetConfigDataXiyouBattleEventInfo(num) == null || !(_0024lae().CurWayPoint.EventInfo is XiyouBattleEventInfo xiyouBattleEventInfo))
+		int p5 = _0024lRc();
+		if (ConfigDataLoader.Instance.GetConfigDataXiyouBattleEventInfo(p5) == null || !(_0024nbe().CurWayPoint.EventInfo is XiyouBattleEventInfo xiyouBattleEventInfo))
 		{
 			return;
 		}
@@ -1697,31 +1697,31 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		{
 			if (configDataXiyouBattleEventLevelExtraInfo.AttackBattleAssistIdList.Count != 0)
 			{
-				_1.AddRange(configDataXiyouBattleEventLevelExtraInfo.AttackBattleAssistIdList);
+				p3.AddRange(configDataXiyouBattleEventLevelExtraInfo.AttackBattleAssistIdList);
 			}
 			if (configDataXiyouBattleEventLevelExtraInfo.DefendBattleAssistIdList.Count != 0)
 			{
-				_1.AddRange(configDataXiyouBattleEventLevelExtraInfo.DefendBattleAssistIdList);
+				p4.AddRange(configDataXiyouBattleEventLevelExtraInfo.DefendBattleAssistIdList);
 			}
 		}
-		m_lbGame._0024BRc(ref _1, ref _1);
+		m_lbGame._0024Vsc(ref p3, ref p4);
 	}
 
-	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024Xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $FQe
-		this._0024FQe(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $URe
+		this._0024URe(p1, p2, ref p3, ref p4);
 	}
 
-	private IEnumerable<int> _0024gQe(BattleType _1)
+	private IEnumerable<int> _0024vRe(BattleType p1)
 	{
 		List<int> list = new List<int>();
-		int num = _0024rQc();
-		if (ConfigDataLoader.Instance.GetConfigDataXiyouBattleEventInfo(num) == null)
+		int p2 = _0024lRc();
+		if (ConfigDataLoader.Instance.GetConfigDataXiyouBattleEventInfo(p2) == null)
 		{
 			return list;
 		}
-		if (!(_0024lae().CurWayPoint.EventInfo is XiyouBattleEventInfo xiyouBattleEventInfo))
+		if (!(_0024nbe().CurWayPoint.EventInfo is XiyouBattleEventInfo xiyouBattleEventInfo))
 		{
 			return list;
 		}
@@ -1733,114 +1733,114 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		return list;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024yld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $gQe
-		return this._0024gQe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $vRe
+		return this._0024vRe(p1);
 	}
 
-	private IEnumerable<BattleType> _0024GQe()
+	private IEnumerable<BattleType> _0024VRe()
 	{
 		yield return BattleType.BattleType_XiyouStory;
 		yield return BattleType.BattleType_XiyouStoryBoss;
 		yield return BattleType.BattleType_XiyouBoss;
 	}
 
-	IEnumerable<BattleType> ISouShenProviderForBattle._0024Wkd()
+	IEnumerable<BattleType> ISouShenProviderForBattle._0024Yld()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $GQe
-		return this._0024GQe();
+		//ILSpy generated this explicit interface implementation from .override directive in $VRe
+		return this._0024VRe();
 	}
 
-	private bool _0024hQe(BattleType _1)
+	private bool _0024wRe(BattleType p1)
 	{
 		return true;
 	}
 
-	bool ISouShenProviderForBattle._0024xkd(BattleType _1)
+	bool ISouShenProviderForBattle._0024zld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $hQe
-		return this._0024hQe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $wRe
+		return this._0024wRe(p1);
 	}
 
-	private void _0024HQe(BattleType _1, PlayerTeamBattleFormationInfo _1)
+	private void _0024WRe(BattleType p1, PlayerTeamBattleFormationInfo p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case BattleType.BattleType_XiyouBoss:
 		{
-			XiyouGameRecordInfo xiyouGameRecordInfo = _0024VQc();
+			XiyouGameRecordInfo xiyouGameRecordInfo = _0024PRc();
 			if (xiyouGameRecordInfo == null || xiyouGameRecordInfo.CardGroupInfo == null)
 			{
-				_0024HQB("[xiyou] SouShenPrepareAttackFormation - GetGameRecordOfBossBattle == null");
+				_0024qrB("[xiyou] SouShenPrepareAttackFormation - GetGameRecordOfBossBattle == null");
 				break;
 			}
-			SouShenCardGroupInfo souShenCardGroupInfo2 = xiyouGameRecordInfo.CardGroupInfo._0024hLb();
-			m_compSouShenBase._0024LEe(souShenCardGroupInfo2);
-			_1.m_cardGroupInfo = souShenCardGroupInfo2;
-			_1.m_souShenNPCMonsterRefinerId = 0;
-			_1.m_xiyouRelicInfos.AddRange(xiyouGameRecordInfo._0024Onb());
+			SouShenCardGroupInfo souShenCardGroupInfo2 = xiyouGameRecordInfo.CardGroupInfo._0024nmb();
+			m_compSouShenBase._0024uFe(souShenCardGroupInfo2);
+			p2.m_cardGroupInfo = souShenCardGroupInfo2;
+			p2.m_souShenNPCMonsterRefinerId = 0;
+			p2.m_xiyouRelicInfos.AddRange(xiyouGameRecordInfo._0024UNb());
 			break;
 		}
 		case BattleType.BattleType_XiyouStory:
 		case BattleType.BattleType_XiyouStoryBoss:
 		{
-			XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+			XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 			if (xiyouGameInfo == null || xiyouGameInfo.CardGroupInfo == null)
 			{
-				_0024HQB("[xiyou] SouShenPrepareAttackFormation - GetCurGameInfo == null || gameInfo.CardGroupInfo == null");
+				_0024qrB("[xiyou] SouShenPrepareAttackFormation - GetCurGameInfo == null || gameInfo.CardGroupInfo == null");
 				break;
 			}
-			SouShenCardGroupInfo souShenCardGroupInfo = xiyouGameInfo.CardGroupInfo._0024hLb();
-			m_compSouShenBase._0024LEe(souShenCardGroupInfo);
-			_1.m_cardGroupInfo = souShenCardGroupInfo;
-			_1.m_souShenNPCMonsterRefinerId = 0;
-			_1.m_xiyouRelicInfos.AddRange(xiyouGameInfo._0024Nnb());
+			SouShenCardGroupInfo souShenCardGroupInfo = xiyouGameInfo.CardGroupInfo._0024nmb();
+			m_compSouShenBase._0024uFe(souShenCardGroupInfo);
+			p2.m_cardGroupInfo = souShenCardGroupInfo;
+			p2.m_souShenNPCMonsterRefinerId = 0;
+			p2.m_xiyouRelicInfos.AddRange(xiyouGameInfo._0024TNb());
 			break;
 		}
 		}
 	}
 
-	void ISouShenProviderForBattle._0024Xkd(BattleType _1, PlayerTeamBattleFormationInfo _1)
+	void ISouShenProviderForBattle._0024Zld(BattleType p1, PlayerTeamBattleFormationInfo p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $HQe
-		this._0024HQe(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $WRe
+		this._0024WRe(p1, p2);
 	}
 
-	private bool _0024iQe(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	private bool _0024xRe(BattleType p1, PlayerTeamBattleFormationInfo p2, out int p3)
 	{
-		_1 = 0;
-		if (_1 == null)
+		p3 = 0;
+		if (p2 == null)
 		{
-			_1 = 1087;
+			p3 = 1087;
 			return false;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case BattleType.BattleType_XiyouBoss:
 		{
-			SouShenCardGroupInfo cardGroupInfo2 = _1.m_cardGroupInfo;
+			SouShenCardGroupInfo cardGroupInfo2 = p2.m_cardGroupInfo;
 			if (cardGroupInfo2 == null)
 			{
-				_1 = 14562;
+				p3 = 14562;
 				return false;
 			}
-			XiyouGameRecordInfo xiyouGameRecordInfo = _0024VQc();
+			XiyouGameRecordInfo xiyouGameRecordInfo = _0024PRc();
 			if (xiyouGameRecordInfo == null || xiyouGameRecordInfo.CardGroupInfo == null)
 			{
-				_1 = 14562;
+				p3 = 14562;
 				return false;
 			}
-			SouShenCardGroupInfo souShenCardGroupInfo2 = xiyouGameRecordInfo.CardGroupInfo._0024hLb();
-			m_compSouShenBase._0024LEe(souShenCardGroupInfo2);
-			if (!cardGroupInfo2._0024oLb(souShenCardGroupInfo2))
+			SouShenCardGroupInfo p5 = xiyouGameRecordInfo.CardGroupInfo._0024nmb();
+			m_compSouShenBase._0024uFe(p5);
+			if (!cardGroupInfo2._0024umb(p5))
 			{
-				_1 = 14562;
+				p3 = 14562;
 				return false;
 			}
-			if (!BattleHepler._0024Peb(_1.m_xiyouRelicInfos, xiyouGameRecordInfo._0024Onb()))
+			if (!BattleHepler._0024VEb(p2.m_xiyouRelicInfos, xiyouGameRecordInfo._0024UNb()))
 			{
-				_1 = 14562;
+				p3 = 14562;
 				return false;
 			}
 			return true;
@@ -1848,28 +1848,28 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		case BattleType.BattleType_XiyouStory:
 		case BattleType.BattleType_XiyouStoryBoss:
 		{
-			SouShenCardGroupInfo cardGroupInfo = _1.m_cardGroupInfo;
+			SouShenCardGroupInfo cardGroupInfo = p2.m_cardGroupInfo;
 			if (cardGroupInfo == null)
 			{
-				_1 = 14562;
+				p3 = 14562;
 				return false;
 			}
-			XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+			XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 			if (xiyouGameInfo == null || xiyouGameInfo.CardGroupInfo == null)
 			{
-				_1 = 14562;
+				p3 = 14562;
 				return false;
 			}
-			SouShenCardGroupInfo souShenCardGroupInfo = xiyouGameInfo.CardGroupInfo._0024hLb();
-			m_compSouShenBase._0024LEe(souShenCardGroupInfo);
-			if (!cardGroupInfo._0024oLb(souShenCardGroupInfo))
+			SouShenCardGroupInfo p4 = xiyouGameInfo.CardGroupInfo._0024nmb();
+			m_compSouShenBase._0024uFe(p4);
+			if (!cardGroupInfo._0024umb(p4))
 			{
-				_1 = 14562;
+				p3 = 14562;
 				return false;
 			}
-			if (!BattleHepler._0024Peb(_1.m_xiyouRelicInfos, xiyouGameInfo._0024Nnb()))
+			if (!BattleHepler._0024VEb(p2.m_xiyouRelicInfos, xiyouGameInfo._0024TNb()))
 			{
-				_1 = 14562;
+				p3 = 14562;
 				return false;
 			}
 			return true;
@@ -1879,20 +1879,20 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		}
 	}
 
-	bool ISouShenProviderForBattle._0024ykd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	bool ISouShenProviderForBattle._0024aLd(BattleType p1, PlayerTeamBattleFormationInfo p2, out int p3)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $iQe
-		return this._0024iQe(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $xRe
+		return this._0024xRe(p1, p2, out p3);
 	}
 
-	private bool _0024IQe(BattleType _1)
+	private bool _0024XRe(BattleType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case BattleType.BattleType_XiyouBoss:
 			return false;
 		case BattleType.BattleType_XiyouStory:
-			if (_0024RQc() == XiyouEventType.XiyouEventType_EliteBattle)
+			if (_0024LRc() == XiyouEventType.XiyouEventType_EliteBattle)
 			{
 				return true;
 			}
@@ -1903,98 +1903,98 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		}
 	}
 
-	bool ISouShenProviderForBattle._0024Ykd(BattleType _1)
+	bool ISouShenProviderForBattle._0024ALd(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $IQe
-		return this._0024IQe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $XRe
+		return this._0024XRe(p1);
 	}
 
-	private void _0024jQe(BattleType _1, PlayerTeamBattleFormationInfo _1)
+	private void _0024yRe(BattleType p1, PlayerTeamBattleFormationInfo p2)
 	{
-		if (_1 == BattleType.BattleType_XiyouStory && _0024RQc() == XiyouEventType.XiyouEventType_EliteBattle)
+		if (p1 == BattleType.BattleType_XiyouStory && _0024LRc() == XiyouEventType.XiyouEventType_EliteBattle)
 		{
-			_1.m_souShenNPCMonsterRefinerId = _0024sQc();
-			_1.m_cardGroupInfo = SouShenCardGroupInfo._0024FLb(_1.m_souShenNPCMonsterRefinerId);
+			p2.m_souShenNPCMonsterRefinerId = _0024mRc();
+			p2.m_cardGroupInfo = SouShenCardGroupInfo._0024Lmb(p2.m_souShenNPCMonsterRefinerId);
 		}
 	}
 
-	void ISouShenProviderForBattle._0024zkd(BattleType _1, PlayerTeamBattleFormationInfo _1)
+	void ISouShenProviderForBattle._0024bLd(BattleType p1, PlayerTeamBattleFormationInfo p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $jQe
-		this._0024jQe(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $yRe
+		this._0024yRe(p1, p2);
 	}
 
-	private bool _0024JQe(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	private bool _0024YRe(BattleType p1, PlayerTeamBattleFormationInfo p2, out int p3)
 	{
-		_1 = 0;
-		if (_1 == BattleType.BattleType_XiyouStory && _0024RQc() == XiyouEventType.XiyouEventType_EliteBattle)
+		p3 = 0;
+		if (p1 == BattleType.BattleType_XiyouStory && _0024LRc() == XiyouEventType.XiyouEventType_EliteBattle)
 		{
-			if (_1 == null)
+			if (p2 == null)
 			{
-				_1 = 1087;
+				p3 = 1087;
 				return false;
 			}
-			int num = _0024sQc();
-			if (_1.m_souShenNPCMonsterRefinerId != num || num <= 0)
+			int num = _0024mRc();
+			if (p2.m_souShenNPCMonsterRefinerId != num || num <= 0)
 			{
-				_1 = 14565;
+				p3 = 14565;
 				return false;
 			}
-			SouShenCardGroupInfo souShenCardGroupInfo = SouShenCardGroupInfo._0024FLb(num);
-			if (_1.m_cardGroupInfo == null || souShenCardGroupInfo == null || !_1.m_cardGroupInfo._0024oLb(souShenCardGroupInfo))
+			SouShenCardGroupInfo souShenCardGroupInfo = SouShenCardGroupInfo._0024Lmb(num);
+			if (p2.m_cardGroupInfo == null || souShenCardGroupInfo == null || !p2.m_cardGroupInfo._0024umb(souShenCardGroupInfo))
 			{
-				_1 = 13842;
+				p3 = 13842;
 				return false;
 			}
 			return true;
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
-			_1 = 1087;
+			p3 = 1087;
 			return false;
 		}
 		return true;
 	}
 
-	bool ISouShenProviderForBattle._0024Zkd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1)
+	bool ISouShenProviderForBattle._0024BLd(BattleType p1, PlayerTeamBattleFormationInfo p2, out int p3)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $JQe
-		return this._0024JQe(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $YRe
+		return this._0024YRe(p1, p2, out p3);
 	}
 
-	public bool _0024WQc(int _1, out int _1, List<int> _1 = null)
+	public bool _0024QRc(int p1, out int p2, List<int> p3 = null)
 	{
-		ConfigDataXiyouEffectInfo configDataXiyouEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouEffectInfo(_1);
+		ConfigDataXiyouEffectInfo configDataXiyouEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouEffectInfo(p1);
 		if (configDataXiyouEffectInfo == null)
 		{
-			_1 = -111;
+			p2 = -111;
 			return false;
 		}
 		switch (configDataXiyouEffectInfo.FuncType)
 		{
 		case XiyouEffectType.XiyouEffectType_ChangeGold:
-			if (configDataXiyouEffectInfo.P1 < 0 && configDataXiyouEffectInfo.P2 == 1 && _0024KQe() + configDataXiyouEffectInfo.P1 < 0)
+			if (configDataXiyouEffectInfo.P1 < 0 && configDataXiyouEffectInfo.P2 == 1 && _0024ZRe() + configDataXiyouEffectInfo.P1 < 0)
 			{
-				_1 = 14315;
+				p2 = 14315;
 				return false;
 			}
 			break;
 		case XiyouEffectType.XiyouEffectType_ChangePackCoin:
-			if (configDataXiyouEffectInfo.P1 < 0 && configDataXiyouEffectInfo.P2 == 1 && _0024lQe() + configDataXiyouEffectInfo.P1 < 0)
+			if (configDataXiyouEffectInfo.P1 < 0 && configDataXiyouEffectInfo.P2 == 1 && _0024ase() + configDataXiyouEffectInfo.P1 < 0)
 			{
-				_1 = 14324;
+				p2 = 14324;
 				return false;
 			}
 			break;
 		case XiyouEffectType.XiyouEffectType_RemoveCard:
 		{
-			if (_1 == null || _1.Count != configDataXiyouEffectInfo.P1)
+			if (p3 == null || p3.Count != configDataXiyouEffectInfo.P1)
 			{
-				_1 = 14305;
+				p2 = 14305;
 				return false;
 			}
 			Dictionary<int, int> dictionary = new Dictionary<int, int>();
-			foreach (int item in _1)
+			foreach (int item in p3)
 			{
 				if (dictionary.ContainsKey(item))
 				{
@@ -2005,12 +2005,12 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 					dictionary.set_Item(item, 1);
 				}
 			}
-			XiyouGameInfo xiyouGameInfo3 = _0024WQb._0024ClE();
+			XiyouGameInfo xiyouGameInfo3 = _0024trb._0024umE();
 			foreach (KeyValuePair<int, int> item2 in dictionary)
 			{
-				if (xiyouGameInfo3.CardGroupInfo._0024qLb(item2.Key) < item2.Value)
+				if (xiyouGameInfo3.CardGroupInfo._0024wmb(item2.Key) < item2.Value)
 				{
-					_1 = 14316;
+					p2 = 14316;
 					return false;
 				}
 			}
@@ -2018,27 +2018,27 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		}
 		case XiyouEffectType.XiyouEffectType_CopyCardFromCardGroup:
 		{
-			if (_1 == null || _1.Count != configDataXiyouEffectInfo.P1)
+			if (p3 == null || p3.Count != configDataXiyouEffectInfo.P1)
 			{
-				_1 = 14305;
+				p2 = 14305;
 				return false;
 			}
-			if (_1.Distinct().Count() != Enumerable.Count(_1))
+			if (p3.Distinct().Count() != Enumerable.Count(p3))
 			{
-				_1 = 14305;
+				p2 = 14305;
 				return false;
 			}
-			XiyouGameInfo xiyouGameInfo4 = _0024WQb._0024ClE();
-			foreach (int item3 in _1)
+			XiyouGameInfo xiyouGameInfo4 = _0024trb._0024umE();
+			foreach (int item3 in p3)
 			{
-				if (!xiyouGameInfo4.CardGroupInfo._0024OLb(item3))
+				if (!xiyouGameInfo4.CardGroupInfo._0024Umb(item3))
 				{
-					_1 = 14316;
+					p2 = 14316;
 					return false;
 				}
 				if (ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(item3).CardType == SouShenCardType.SouShenCardType_Character)
 				{
-					_1 = 14305;
+					p2 = 14305;
 					return false;
 				}
 			}
@@ -2047,7 +2047,7 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		case XiyouEffectType.XiyouEffectType_RecoverHp:
 			if (configDataXiyouEffectInfo.P2 < 0 && configDataXiyouEffectInfo.P3 == 1)
 			{
-				XiyouGameInfo xiyouGameInfo2 = _0024WQb._0024ClE();
+				XiyouGameInfo xiyouGameInfo2 = _0024trb._0024umE();
 				int mosterRefinerHpMax2 = xiyouGameInfo2.MosterRefinerHpMax;
 				int num2 = 0;
 				if (configDataXiyouEffectInfo.P1 == 1)
@@ -2060,7 +2060,7 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 				}
 				if (xiyouGameInfo2.MosterRefinerCurHp + num2 <= 0)
 				{
-					_1 = 14326;
+					p2 = 14326;
 					return false;
 				}
 			}
@@ -2068,7 +2068,7 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		case XiyouEffectType.XiyouEffectType_ChangeHpLimit:
 			if (configDataXiyouEffectInfo.P2 < 0 && configDataXiyouEffectInfo.P3 == 1)
 			{
-				XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+				XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 				int mosterRefinerHpMax = xiyouGameInfo.MosterRefinerHpMax;
 				int num = 0;
 				if (configDataXiyouEffectInfo.P1 == 1)
@@ -2081,22 +2081,22 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 				}
 				if (xiyouGameInfo.MosterRefinerHpMax + num <= 0)
 				{
-					_1 = 14327;
+					p2 = 14327;
 					return false;
 				}
 			}
 			break;
 		default:
-			_1 = 0;
+			p2 = 0;
 			return true;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public void _0024kQe(int _1, List<int> _1 = null)
+	public void _0024zRe(int p1, List<int> p2 = null)
 	{
-		ConfigDataXiyouEffectInfo configDataXiyouEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouEffectInfo(_1);
+		ConfigDataXiyouEffectInfo configDataXiyouEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouEffectInfo(p1);
 		if (configDataXiyouEffectInfo == null)
 		{
 			return;
@@ -2105,39 +2105,39 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		{
 		case XiyouEffectType.XiyouEffectType_ChangeGold:
 		{
-			int num5 = configDataXiyouEffectInfo.P1;
-			if (m_lbGame != null && num5 > 0)
+			int num3 = configDataXiyouEffectInfo.P1;
+			if (m_lbGame != null && num3 > 0)
 			{
-				num5 = (int)((double)num5 * (1.0 + (double)m_lbGame._0024ARc() / 10000.0));
+				num3 = (int)((double)num3 * (1.0 + (double)m_lbGame._0024Usc() / 10000.0));
 			}
-			_0024yqe(num5);
+			_0024nRe(num3);
 			break;
 		}
 		case XiyouEffectType.XiyouEffectType_ChangePackCoin:
 		{
-			int num4 = ((configDataXiyouEffectInfo.P1 < 0) ? Math.Max(configDataXiyouEffectInfo.P1, -_0024WQb._0024JlE()) : configDataXiyouEffectInfo.P1);
-			_0024IQc(num4);
+			int p4 = ((configDataXiyouEffectInfo.P1 < 0) ? Math.Max(configDataXiyouEffectInfo.P1, -_0024trb._0024bME()) : configDataXiyouEffectInfo.P1);
+			_0024CRc(p4);
 			break;
 		}
 		case XiyouEffectType.XiyouEffectType_RecoverHp:
 		{
-			XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+			XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 			int mosterRefinerCurHp = xiyouGameInfo.MosterRefinerCurHp;
 			int mosterRefinerHpMax2 = xiyouGameInfo.MosterRefinerHpMax;
-			int num2 = 0;
-			num2 = ((configDataXiyouEffectInfo.P1 != 1) ? configDataXiyouEffectInfo.P2 : ((int)((double)mosterRefinerHpMax2 * ((double)configDataXiyouEffectInfo.P2 / 10000.0))));
-			int num3 = ((m_lbGame != null && num2 >= 0) ? m_lbGame._0024bRc() : 0);
-			mosterRefinerCurHp += (int)((double)num2 * (1.0 + (double)num3 / 10000.0));
+			int num = 0;
+			num = ((configDataXiyouEffectInfo.P1 != 1) ? configDataXiyouEffectInfo.P2 : ((int)((double)mosterRefinerHpMax2 * ((double)configDataXiyouEffectInfo.P2 / 10000.0))));
+			int num2 = ((m_lbGame != null && num >= 0) ? m_lbGame._0024vsc() : 0);
+			mosterRefinerCurHp += (int)((double)num * (1.0 + (double)num2 / 10000.0));
 			mosterRefinerCurHp = Math.Min(mosterRefinerCurHp, mosterRefinerHpMax2);
-			_0024WQb._0024OlE(mosterRefinerCurHp);
-			_0024gQB($"TriggerXiyouEffect RecoverHp curHp={mosterRefinerCurHp} addValue={num2} fixRatio={num3}");
+			_0024trb._0024gME(mosterRefinerCurHp);
+			_0024OrB($"TriggerXiyouEffect RecoverHp curHp={mosterRefinerCurHp} addValue={num} fixRatio={num2}");
 			break;
 		}
 		case XiyouEffectType.XiyouEffectType_GetCardRandom:
 		{
-			foreach (int item in _1)
+			foreach (int item in p2)
 			{
-				_0024JQc(item);
+				_0024DRc(item);
 			}
 			break;
 		}
@@ -2145,47 +2145,47 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		{
 			for (int j = 0; j < configDataXiyouEffectInfo.P2; j++)
 			{
-				_0024JQc(configDataXiyouEffectInfo.P1);
+				_0024DRc(configDataXiyouEffectInfo.P1);
 			}
 			break;
 		}
 		case XiyouEffectType.XiyouEffectType_RemoveCard:
 		{
-			foreach (int item2 in _1)
+			foreach (int item2 in p2)
 			{
-				_0024kQc(item2);
+				_0024eRc(item2);
 			}
 			break;
 		}
 		case XiyouEffectType.XiyouEffectType_CopyCardFromCardGroup:
 		{
-			foreach (int item3 in _1)
+			foreach (int item3 in p2)
 			{
 				for (int i = 0; i < configDataXiyouEffectInfo.P2; i++)
 				{
-					_0024JQc(item3);
+					_0024DRc(item3);
 				}
 			}
 			break;
 		}
 		case XiyouEffectType.XiyouEffectType_ChangeHpLimit:
 		{
-			int mosterRefinerHpMax = _0024WQb._0024ClE().MosterRefinerHpMax;
-			int num = ((configDataXiyouEffectInfo.P1 != 1) ? configDataXiyouEffectInfo.P2 : ((int)((double)mosterRefinerHpMax * ((double)configDataXiyouEffectInfo.P2 / 10000.0))));
-			_0024LQe(num);
+			int mosterRefinerHpMax = _0024trb._0024umE().MosterRefinerHpMax;
+			int p3 = ((configDataXiyouEffectInfo.P1 != 1) ? configDataXiyouEffectInfo.P2 : ((int)((double)mosterRefinerHpMax * ((double)configDataXiyouEffectInfo.P2 / 10000.0))));
+			_0024Ase(p3);
 			break;
 		}
 		}
 	}
 
-	public int _0024KQe()
+	public int _0024ZRe()
 	{
-		return _0024lae()?.Gold ?? 0;
+		return _0024nbe()?.Gold ?? 0;
 	}
 
-	public int _0024lQe()
+	public int _0024ase()
 	{
-		XiyouGameInfo xiyouGameInfo = _0024lae();
+		XiyouGameInfo xiyouGameInfo = _0024nbe();
 		if (xiyouGameInfo != null && xiyouGameInfo.CardShopInfo != null)
 		{
 			return xiyouGameInfo.CardShopInfo.PackCoinCount;
@@ -2193,121 +2193,121 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		return 0;
 	}
 
-	public int _0024xQc(int _1)
+	public int _0024rRc(int p1)
 	{
-		XiyouGameInfo xiyouGameInfo = _0024lae();
+		XiyouGameInfo xiyouGameInfo = _0024nbe();
 		if (xiyouGameInfo == null || xiyouGameInfo.CardShopInfo == null)
 		{
 			return 0;
 		}
-		xiyouGameInfo.CardShopInfo.PackId2Count.TryGetValue(_1, out var value);
+		xiyouGameInfo.CardShopInfo.PackId2Count.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public void _0024LQe(int _1)
+	public void _0024Ase(int p1)
 	{
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		int mosterRefinerCurHp = xiyouGameInfo.MosterRefinerCurHp;
 		int mosterRefinerHpMax = xiyouGameInfo.MosterRefinerHpMax;
-		mosterRefinerHpMax += _1;
-		if (_1 >= 0)
+		mosterRefinerHpMax += p1;
+		if (p1 >= 0)
 		{
-			mosterRefinerCurHp += _1;
+			mosterRefinerCurHp += p1;
 		}
 		else
 		{
 			mosterRefinerHpMax = Math.Max(1, mosterRefinerHpMax);
 			mosterRefinerCurHp = Math.Min(mosterRefinerHpMax, mosterRefinerCurHp);
 		}
-		_0024gQB($"ChangeHpMax curHp={mosterRefinerCurHp} maxHp={mosterRefinerHpMax}");
-		_0024WQb._0024plE(mosterRefinerHpMax);
-		_0024WQb._0024OlE(mosterRefinerCurHp);
+		_0024OrB($"ChangeHpMax curHp={mosterRefinerCurHp} maxHp={mosterRefinerHpMax}");
+		_0024trb._0024GME(mosterRefinerHpMax);
+		_0024trb._0024gME(mosterRefinerCurHp);
 	}
 
-	public bool _0024MFe(int _1, out int _1)
+	public bool _0024xGe(int p1, out int p2)
 	{
-		if (_0024WQb._0024SlE().Contains(_1))
+		if (_0024trb._0024kME().Contains(p1))
 		{
-			_1 = 14580;
+			p2 = 14580;
 			return false;
 		}
-		ConfigDataXiyouFacultyInfo configDataXiyouFacultyInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyInfo(_1);
+		ConfigDataXiyouFacultyInfo configDataXiyouFacultyInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyInfo(p1);
 		if (configDataXiyouFacultyInfo == null)
 		{
-			_1 = 14581;
+			p2 = 14581;
 			return false;
 		}
-		if (!_0024NFe(_1, out _1))
+		if (!_0024yGe(p1, out p2))
 		{
 			return false;
 		}
-		if (!m_compBagBase._0024ShD(configDataXiyouFacultyInfo.NeedItems))
+		if (!m_compBagBase._0024UiD(configDataXiyouFacultyInfo.NeedItems))
 		{
-			_1 = 14583;
+			p2 = 14583;
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024nFe(int _1)
+	public void _0024XGe(int p1)
 	{
-		ConfigDataXiyouFacultyInfo configDataXiyouFacultyInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyInfo(_1);
-		string text = $"facultyid:{_1}";
-		m_compBagBase._0024PhD(configDataXiyouFacultyInfo.NeedItems, GameFunctionType.GameFunctionType_Xiyou, text);
-		_0024XQc(_1);
+		ConfigDataXiyouFacultyInfo configDataXiyouFacultyInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyInfo(p1);
+		string p2 = $"facultyid:{p1}";
+		m_compBagBase._0024RiD(configDataXiyouFacultyInfo.NeedItems, GameFunctionType.GameFunctionType_Xiyou, p2);
+		_0024RRc(p1);
 		m_operateLog.OutputXiyouBenYuan(configDataXiyouFacultyInfo);
 	}
 
-	private void _0024XQc(int _1)
+	private void _0024RRc(int p1)
 	{
-		_0024WQb._0024slE(_1);
-		_0024yQc(_1);
-		m_compPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.XiyouStudyFaculty, _1));
+		_0024trb._0024JME(p1);
+		_0024sRc(p1);
+		m_compPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.XiyouStudyFaculty, p1));
 	}
 
-	protected void _0024yQc(int _1)
+	protected void _0024sRc(int p1)
 	{
-		ConfigDataXiyouFacultyInfo configDataXiyouFacultyInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyInfo(_1);
+		ConfigDataXiyouFacultyInfo configDataXiyouFacultyInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyInfo(p1);
 		switch (configDataXiyouFacultyInfo.FuncType)
 		{
 		case XiyouFacultyType.XiyouFacultyType_UnlockXiyouMonsterRefiner:
-			_0024WQb._0024elE(_0024CQc(), configDataXiyouFacultyInfo.P1);
+			_0024trb._0024VmE(_0024Wrc(), configDataXiyouFacultyInfo.P1);
 			break;
 		case XiyouFacultyType.XiyouFacultyType_UnlockInitRelic:
-			_0024WQb._0024ElE(_0024CQc(), configDataXiyouFacultyInfo.P1);
+			_0024trb._0024wmE(_0024Wrc(), configDataXiyouFacultyInfo.P1);
 			break;
 		case XiyouFacultyType.XiyouFacultyType_UnlockStoreBuyPermissionForCardPack:
-			_0024WQb._0024flE(_0024CQc(), configDataXiyouFacultyInfo.P1);
+			_0024trb._0024WmE(_0024Wrc(), configDataXiyouFacultyInfo.P1);
 			break;
 		case XiyouFacultyType.XiyouFacultyType_GetCurrency:
 			break;
 		}
 	}
 
-	public bool _0024NFe(int _1, out int _1)
+	public bool _0024yGe(int p1, out int p2)
 	{
-		ConfigDataXiyouFacultyInfo configDataXiyouFacultyInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyInfo(_1);
+		ConfigDataXiyouFacultyInfo configDataXiyouFacultyInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyInfo(p1);
 		if (configDataXiyouFacultyInfo == null)
 		{
-			_1 = 14581;
+			p2 = 14581;
 			return false;
 		}
-		if (_0024zQc() < configDataXiyouFacultyInfo.UnlockFacultyTotalLevel)
+		if (_0024tRc() < configDataXiyouFacultyInfo.UnlockFacultyTotalLevel)
 		{
-			_1 = 14582;
+			p2 = 14582;
 			return false;
 		}
-		if (!m_compConditionBase._0024aPD(configDataXiyouFacultyInfo.UnlockConds, out _1))
+		if (!m_compConditionBase._0024cQD(configDataXiyouFacultyInfo.UnlockConds, out p2))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public int _0024oFe()
+	public int _0024YGe()
 	{
 		int num = 0;
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		if (xiyouGameInfo == null)
 		{
 			return 0;
@@ -2323,9 +2323,9 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		return num;
 	}
 
-	protected void _0024YQc()
+	protected void _0024SRc()
 	{
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		if (xiyouGameInfo == null)
 		{
 			return;
@@ -2335,23 +2335,23 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 			ConfigDataXiyouFacultyInfo configDataXiyouFacultyInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyInfo(facultyId);
 			if (configDataXiyouFacultyInfo.FuncType == XiyouFacultyType.XiyouFacultyType_GetCurrency)
 			{
-				_0024yqe(configDataXiyouFacultyInfo.P1);
+				_0024nRe(configDataXiyouFacultyInfo.P1);
 			}
 			else if (configDataXiyouFacultyInfo.FuncType == XiyouFacultyType.XiyouFacultyType_GetPackCoin)
 			{
-				_0024IQc(configDataXiyouFacultyInfo.P1);
+				_0024CRc(configDataXiyouFacultyInfo.P1);
 			}
 		}
 	}
 
-	protected int _0024zQc()
+	protected int _0024tRc()
 	{
-		return _0024WQb._0024SlE().Count;
+		return _0024trb._0024kME().Count;
 	}
 
-	public void _0024mQe()
+	public void _0024bse()
 	{
-		XiyouBossInfo xiyouBossInfo = _0024WQb._0024WlE();
+		XiyouBossInfo xiyouBossInfo = _0024trb._0024oME();
 		if (xiyouBossInfo == null)
 		{
 			return;
@@ -2359,40 +2359,40 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		int num = 0;
 		foreach (XiyouBossBattleInfo value in xiyouBossInfo.BossBattleInfos.Values)
 		{
-			if (value._0024pnb() > num)
+			if (value._0024vNb() > num)
 			{
-				num = value._0024pnb();
+				num = value._0024vNb();
 			}
 		}
 		num++;
-		DateTime dateTime = m_compBasicCtxBase._0024NTd().AddDays(-1 * num);
-		_0024WQb._0024ylE(dateTime);
+		DateTime p = m_compBasicCtxBase._0024PUd().AddDays(-1 * num);
+		_0024trb._0024PME(p);
 	}
 
-	public bool _0024MQe(int _1, int _1, out int _1)
+	public bool _0024Bse(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		if (_1 > 0 && _0024WQb._0024ulE(_1) == null)
+		p3 = 0;
+		if (p1 > 0 && _0024trb._0024LME(p1) == null)
 		{
-			_1 = 14551;
+			p3 = 14551;
 			return false;
 		}
 		XiyouGameRecordInfo xiyouGameRecordInfo;
-		if (_1 > 0)
+		if (p2 > 0)
 		{
-			SouShenCardGroupInfo souShenCardGroupInfo = SouShenCardGroupInfo._0024FLb(_1);
+			SouShenCardGroupInfo souShenCardGroupInfo = SouShenCardGroupInfo._0024Lmb(p2);
 			if (souShenCardGroupInfo == null)
 			{
-				_1 = -33;
+				p3 = -33;
 				return false;
 			}
-			int num = 199999999;
-			if (souShenCardGroupInfo._0024kLb(num) == null)
+			int p4 = 199999999;
+			if (souShenCardGroupInfo._0024qmb(p4) == null)
 			{
 				List<int> collection = new List<int> { 69999997, 69999998, 69999999 };
-				souShenCardGroupInfo._0024KLb(num).ActiveSkillIds.AddRange(collection);
+				souShenCardGroupInfo._0024Qmb(p4).ActiveSkillIds.AddRange(collection);
 			}
-			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(num);
+			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p4);
 			if (configDataSouShenCardInfo != null)
 			{
 				configDataSouShenCardInfo.IsDisabled = false;
@@ -2403,45 +2403,45 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		}
 		else
 		{
-			XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+			XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 			if (xiyouGameInfo == null)
 			{
-				_1 = 14301;
+				p3 = 14301;
 				return false;
 			}
 			if (xiyouGameInfo.CardGroupInfo == null)
 			{
-				_1 = 14552;
+				p3 = 14552;
 				return false;
 			}
-			xiyouGameRecordInfo = xiyouGameInfo._0024Mnb();
+			xiyouGameRecordInfo = xiyouGameInfo._0024SNb();
 		}
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			xiyouGameRecordInfo.RecordId = _1;
-			_0024WQb._0024vlE(xiyouGameRecordInfo);
+			xiyouGameRecordInfo.RecordId = p1;
+			_0024trb._0024MME(xiyouGameRecordInfo);
 		}
 		else
 		{
-			_0024WQb._0024UlE(xiyouGameRecordInfo);
+			_0024trb._0024mME(xiyouGameRecordInfo);
 		}
 		return true;
 	}
 
-	public void _0024nQe()
+	public void _0024cse()
 	{
-		_0024WQb._0024wlE();
-		_0024WQb._0024ylE(DateTime.MinValue);
+		_0024trb._0024NME();
+		_0024trb._0024PME(DateTime.MinValue);
 	}
 
-	public void _0024NQe()
+	public void _0024Cse()
 	{
-		if (_0024WQb._0024ClE() != null)
+		if (_0024trb._0024umE() != null)
 		{
-			int num = 199999999;
-			List<int> list = new List<int> { 69999997, 69999998, 69999999 };
-			_0024WQb._0024YlE(num, list, null);
-			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(num);
+			int p = 199999999;
+			List<int> p2 = new List<int> { 69999997, 69999998, 69999999 };
+			_0024trb._0024qME(p, p2, null);
+			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p);
 			if (configDataSouShenCardInfo != null)
 			{
 				configDataSouShenCardInfo.IsDisabled = false;
@@ -2449,108 +2449,108 @@ public abstract class GamePlayerCompXiyouBase(IGamePlayerCompOwner _1) : GamePla
 		}
 	}
 
-	public void _0024oQe()
+	public void _0024dse()
 	{
-		if (_0024WQb._0024ClE() == null)
+		if (_0024trb._0024umE() == null)
 		{
 			return;
 		}
 		List<LBXiyouRelic> list = new List<LBXiyouRelic>();
-		foreach (LBXiyouRelic item in m_lbGame._0024wrc())
+		foreach (LBXiyouRelic item in m_lbGame._0024qsc())
 		{
-			if (item._0024Irc().RelicsType == XiyouRelicsType.XiyouRelicsType_Normal)
+			if (item._0024Csc().RelicsType == XiyouRelicsType.XiyouRelicsType_Normal)
 			{
 				list.Add(item);
 			}
 		}
 		foreach (LBXiyouRelic item2 in list)
 		{
-			_0024pQc(item2._0024Jrc());
+			_0024jRc(item2._0024Dsc());
 		}
 	}
 
-	public void _0024OQe(int _1)
+	public void _0024Dse(int p1)
 	{
-		_0024XQc(_1);
+		_0024RRc(p1);
 	}
 
-	public void _0024pQe()
+	public void _0024ese()
 	{
-		_0024WQb._0024tlE();
+		_0024trb._0024KME();
 	}
 
-	public void _0024PQe(int _1)
+	public void _0024Ese(int p1)
 	{
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
 		if (xiyouGameInfo != null)
 		{
-			if (_1 >= xiyouGameInfo.MosterRefinerHpMax)
+			if (p1 >= xiyouGameInfo.MosterRefinerHpMax)
 			{
-				_1 = xiyouGameInfo.MosterRefinerHpMax;
+				p1 = xiyouGameInfo.MosterRefinerHpMax;
 			}
-			_0024WQb._0024OlE(_1);
+			_0024trb._0024gME(p1);
 		}
 	}
 
-	public void _0024qQe(int _1)
+	public void _0024fse(int p1)
 	{
-		XiyouGameInfo xiyouGameInfo = _0024WQb._0024ClE();
-		if (xiyouGameInfo != null && _1 > 0)
+		XiyouGameInfo xiyouGameInfo = _0024trb._0024umE();
+		if (xiyouGameInfo != null && p1 > 0)
 		{
-			int num = _1 - xiyouGameInfo.MosterRefinerHpMax;
-			_0024LQe(num);
+			int p2 = p1 - xiyouGameInfo.MosterRefinerHpMax;
+			_0024Ase(p2);
 		}
 	}
 
-	public void _0024QQe(int _1, int _1)
+	public void _0024Fse(int p1, int p2)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			_0024IQc(_1);
+			_0024CRc(p2);
 		}
 		else
 		{
-			_0024jQc(_1, _1);
+			_0024dRc(p1, p2);
 		}
 	}
 
-	public void _0024rQe(int _1)
+	public void _0024gse(int p1)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1) != null)
+		if (ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1) != null)
 		{
-			_0024JQc(_1);
+			_0024DRc(p1);
 		}
 	}
 
-	public void _0024RQe(int _1)
+	public void _0024Gse(int p1)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1) != null)
+		if (ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1) != null)
 		{
-			_0024kQc(_1);
+			_0024eRc(p1);
 		}
 	}
 
-	public void _0024sQe()
+	public void _0024hse()
 	{
-		_0024WQb._0024FlE(null);
+		_0024trb._0024xmE(null);
 		if (m_lbGame != null)
 		{
-			_0024Zqe(m_lbGame);
+			_0024ORe(m_lbGame);
 		}
 	}
 
-	public void _0024SQe()
+	public void _0024Hse()
 	{
-		_0024WQb._0024hlE();
+		_0024trb._0024YmE();
 	}
 
-	public void _0024tQe()
+	public void _0024ise()
 	{
-		_0024WQb._0024zlE();
+		_0024trb._0024QME();
 	}
 
-	public void _0024TQe(int _1)
+	public void _0024Ise(int p1)
 	{
-		_0024WQb._0024ZlE(_1);
+		_0024trb._0024rME(p1);
 	}
 }

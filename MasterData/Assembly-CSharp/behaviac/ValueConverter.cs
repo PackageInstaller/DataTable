@@ -2,9 +2,9 @@ namespace behaviac;
 
 public class ValueConverter<T>
 {
-	public static bool _0024Sc(string _1, out T _1)
+	public static bool _0024Sc(string p1, out T p2)
 	{
-		_1 = (T)StringUtils._0024yC(typeof(T), _1, _1: false);
+		p2 = (T)StringUtils._0024yC(typeof(T), p1, p3: false);
 		return true;
 	}
 }

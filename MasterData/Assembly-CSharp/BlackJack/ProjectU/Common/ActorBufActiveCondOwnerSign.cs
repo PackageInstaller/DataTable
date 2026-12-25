@@ -6,14 +6,14 @@ public class ActorBufActiveCondOwnerSign : ActorBufActiveCondBase
 {
 	private readonly ActorSign _0024ch;
 
-	public ActorBufActiveCondOwnerSign(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondOwnerSign(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024ch = (ActorSign)_1.CondParam1;
+		_0024ch = (ActorSign)p1.CondParam1;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		return _1._0024al()._0024cFC() == _0024ch;
+		return p1._0024al()._0024XgC() == _0024ch;
 	}
 }

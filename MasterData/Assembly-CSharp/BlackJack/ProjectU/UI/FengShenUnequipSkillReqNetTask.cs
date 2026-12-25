@@ -10,11 +10,11 @@ public class FengShenUnequipSkillReqNetTask : NetWorkTaskBase<FengShenUnequipSki
 
 	public bool m_isPositiveSkill;
 
-	public FengShenUnequipSkillReqNetTask(int _1, int _1, bool _1)
+	public FengShenUnequipSkillReqNetTask(int p1, int p2, bool p3)
 	{
-		m_charId = _1;
-		m_skillId = _1;
-		m_isPositiveSkill = _1;
+		m_charId = p1;
+		m_skillId = p2;
+		m_isPositiveSkill = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -35,9 +35,9 @@ public class FengShenUnequipSkillReqNetTask : NetWorkTaskBase<FengShenUnequipSki
 		return GameStaticVar.playerContext.SendFengShenUnequipSkillReq(m_charId, m_skillId, m_isPositiveSkill);
 	}
 
-	protected void OnEquipSkillAck(int _1)
+	protected void OnEquipSkillAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

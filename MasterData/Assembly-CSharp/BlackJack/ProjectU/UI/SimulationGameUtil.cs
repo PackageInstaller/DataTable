@@ -69,9 +69,9 @@ public static class SimulationGameUtil
 
 		public bool IsShowingEmotion;
 
-		public void Initialize(int _1)
+		public void Initialize(int p1)
 		{
-			Index = _1;
+			Index = p1;
 			SpawnTime = 0f;
 			SlotIndex = -1;
 			HasShownEmotion = false;
@@ -101,9 +101,9 @@ public static class SimulationGameUtil
 
 		public int GiftHeadId;
 
-		public void Initialize(int _1)
+		public void Initialize(int p1)
 		{
-			Index = _1;
+			Index = p1;
 			Type = EmotionType.Bad;
 			SpawnTime = 0f;
 			AudienceIndex = -1;
@@ -120,9 +120,9 @@ public static class SimulationGameUtil
 			return false;
 		}
 
-		public static string GetEmotionStateName(EmotionType _1)
+		public static string GetEmotionStateName(EmotionType p1)
 		{
-			return _1 switch
+			return p1 switch
 			{
 				EmotionType.Bad => "Winky", 
 				EmotionType.Medium => "Smile", 
@@ -132,36 +132,36 @@ public static class SimulationGameUtil
 		}
 	}
 
-	public struct EmotionSpawnTime(EmotionType _1, float _1)
+	public struct EmotionSpawnTime(EmotionType p1, float p2)
 	{
-		public EmotionType type = _1;
+		public EmotionType type = p1;
 
-		public float time = _1;
+		public float time = p2;
 	}
 
 	public const float EMOTION_DURATION = 3f;
 
-	public static PerformanceData GeneratePerformanceData(ConfigDataSimulationGameFameInfo _1, int _1)
+	public static PerformanceData GeneratePerformanceData(ConfigDataSimulationGameFameInfo p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("[SimulationGameUtil] GeneratePerformanceData: config is null");
 			return null;
 		}
-		if (!ValidateConfig(_1))
+		if (!ValidateConfig(p1))
 		{
 			Debug.LogError("[SimulationGameUtil] GeneratePerformanceData: config validation failed");
 			return null;
 		}
-		if (_1 <= 0)
+		if (p2 <= 0)
 		{
 			Debug.LogError("[SimulationGameUtil] GeneratePerformanceData: expectIncome is <= 0");
-			_1 = 50;
+			p2 = 50;
 		}
 		PerformanceData performanceData = new PerformanceData();
 		performanceData.Initialize();
-		float num = UnityEngine.Random.Range(0.1f, 0.4f);
-		float[] array = GenerateAudienceSpawnTimes(_1.AudienceStartTime, _1.AudienceEndTime, _1.AudienceCount, num);
+		float p3 = UnityEngine.Random.Range(0.1f, 0.4f);
+		float[] array = GenerateAudienceSpawnTimes(p1.AudienceStartTime, p1.AudienceEndTime, p1.AudienceCount, p3);
 		for (int i = 0; i < array.Length; i++)
 		{
 			AudienceSpawnInfo audienceSpawnInfo = new AudienceSpawnInfo();
@@ -169,27 +169,27 @@ public static class SimulationGameUtil
 			audienceSpawnInfo.SpawnTime = array[i];
 			performanceData.AudienceList.Add(audienceSpawnInfo);
 		}
-		int[] array2 = _1.EmotionsWeigth.ToArray();
-		int[] array3 = _1.EmotionsInComeWeigth.ToArray();
-		EmotionSpawnTime[] array4 = GenerateEmotionSpawnTimes(_1.EmotionStartTime, _1.EmotionEndTime, array2);
-		int[] emotionTypeCounts = GetEmotionTypeCounts(array4);
-		int[][] array5 = CalculateEmotionIncomes(_1, array3, emotionTypeCounts);
-		int num2 = 0;
-		int[] array6 = new int[3];
-		EmotionSpawnTime[] array7 = array4;
-		for (int j = 0; j < array7.Length; j++)
+		int[] p4 = p1.EmotionsWeigth.ToArray();
+		int[] p5 = p1.EmotionsInComeWeigth.ToArray();
+		EmotionSpawnTime[] array2 = GenerateEmotionSpawnTimes(p1.EmotionStartTime, p1.EmotionEndTime, p4);
+		int[] emotionTypeCounts = GetEmotionTypeCounts(array2);
+		int[][] array3 = CalculateEmotionIncomes(p2, p5, emotionTypeCounts);
+		int num = 0;
+		int[] array4 = new int[3];
+		EmotionSpawnTime[] array5 = array2;
+		for (int j = 0; j < array5.Length; j++)
 		{
-			EmotionSpawnTime emotionSpawnTime = array7[j];
+			EmotionSpawnTime emotionSpawnTime = array5[j];
 			int type = (int)emotionSpawnTime.type;
-			int income = array5[type][array6[type]];
-			array6[type]++;
+			int income = array3[type][array4[type]];
+			array4[type]++;
 			EmotionSpawnInfo emotionSpawnInfo = new EmotionSpawnInfo();
-			emotionSpawnInfo.Initialize(num2);
+			emotionSpawnInfo.Initialize(num);
 			emotionSpawnInfo.Type = emotionSpawnTime.type;
 			emotionSpawnInfo.SpawnTime = emotionSpawnTime.time;
 			emotionSpawnInfo.Income = income;
 			performanceData.EmotionList.Add(emotionSpawnInfo);
-			num2++;
+			num++;
 		}
 		if (!PreAssignEmotionToAudience(performanceData.AudienceList, performanceData.EmotionList))
 		{
@@ -203,50 +203,50 @@ public static class SimulationGameUtil
 		return performanceData;
 	}
 
-	public static float[] GenerateAudienceSpawnTimes(float _1, float _1, int _1, float _1 = 0.3f)
+	public static float[] GenerateAudienceSpawnTimes(float p1, float p2, int p3, float p4 = 0.3f)
 	{
-		if (_1 >= _1)
+		if (p1 >= p2)
 		{
 			Debug.LogError("[SimulationGameUtil] GenerateAudienceSpawnTimes: startTime >= endTime");
 			return Array.Empty<float>();
 		}
-		if (_1 <= 0)
+		if (p3 <= 0)
 		{
 			Debug.LogError("[SimulationGameUtil] GenerateAudienceSpawnTimes: count <= 0");
 			return Array.Empty<float>();
 		}
-		_1 = Mathf.Clamp(_1, 0f, 0.5f);
-		float[] array = new float[_1];
-		float num = (_1 - _1) / (float)_1;
-		float num2 = num * _1;
-		for (int i = 0; i < _1; i++)
+		p4 = Mathf.Clamp(p4, 0f, 0.5f);
+		float[] array = new float[p3];
+		float num = (p2 - p1) / (float)p3;
+		float num2 = num * p4;
+		for (int i = 0; i < p3; i++)
 		{
-			float num3 = _1 + (float)i * num;
+			float num3 = p1 + (float)i * num;
 			float maxInclusive = num3 + num;
 			float num4 = UnityEngine.Random.Range(num3, maxInclusive);
 			float num5 = UnityEngine.Random.Range(0f - num2, num2);
 			num4 += num5;
-			array[i] = Mathf.Clamp(num4, _1, _1);
+			array[i] = Mathf.Clamp(num4, p1, p2);
 		}
 		Array.Sort(array);
 		return array;
 	}
 
-	public static EmotionSpawnTime[] GenerateEmotionSpawnTimes(float _1, float _1, int[] _1)
+	public static EmotionSpawnTime[] GenerateEmotionSpawnTimes(float p1, float p2, int[] p3)
 	{
-		if (_1 >= _1)
+		if (p1 >= p2)
 		{
 			Debug.LogError("[SimulationGameUtil] GenerateEmotionSpawnTimes: startTime >= endTime");
 			return Array.Empty<EmotionSpawnTime>();
 		}
-		if (_1 == null || _1.Length != 6)
+		if (p3 == null || p3.Length != 6)
 		{
 			Debug.LogError("[SimulationGameUtil] GenerateEmotionSpawnTimes: typeRanges is null or length != 6");
 			return Array.Empty<EmotionSpawnTime>();
 		}
 		for (int i = 0; i < 6; i++)
 		{
-			if (_1[i] < 0)
+			if (p3[i] < 0)
 			{
 				Debug.LogError($"[SimulationGameUtil] GenerateEmotionSpawnTimes: typeRanges[{i}] < 0");
 				return Array.Empty<EmotionSpawnTime>();
@@ -254,8 +254,8 @@ public static class SimulationGameUtil
 		}
 		for (int j = 0; j < 3; j++)
 		{
-			int num = _1[j * 2];
-			int num2 = _1[j * 2 + 1];
+			int num = p3[j * 2];
+			int num2 = p3[j * 2 + 1];
 			if (num > num2)
 			{
 				Debug.LogError($"[SimulationGameUtil] GenerateEmotionSpawnTimes: type{(EmotionType)j} min({num}) > max({num2})");
@@ -266,8 +266,8 @@ public static class SimulationGameUtil
 		int num3 = 0;
 		for (int k = 0; k < 3; k++)
 		{
-			int num4 = _1[k * 2];
-			int num5 = _1[k * 2 + 1];
+			int num4 = p3[k * 2];
+			int num5 = p3[k * 2 + 1];
 			array[k] = ((num4 == num5) ? num4 : UnityEngine.Random.Range(num4, num5 + 1));
 			num3 += array[k];
 		}
@@ -277,7 +277,7 @@ public static class SimulationGameUtil
 			return Array.Empty<EmotionSpawnTime>();
 		}
 		EmotionSpawnTime[] array2 = new EmotionSpawnTime[num3];
-		float num6 = (_1 - _1) / (float)num3;
+		float num6 = (p2 - p1) / (float)num3;
 		float num7 = UnityEngine.Random.Range(0.1f, 0.4f);
 		float num8 = num6 * num7;
 		List<EmotionType> list = new List<EmotionType>();
@@ -297,29 +297,29 @@ public static class SimulationGameUtil
 		}
 		for (int n = 0; n < num3; n++)
 		{
-			float num10 = _1 + (float)n * num6;
+			float num10 = p1 + (float)n * num6;
 			float maxInclusive = num10 + num6;
 			float num11 = UnityEngine.Random.Range(num10, maxInclusive);
 			float num12 = UnityEngine.Random.Range(0f - num8, num8);
 			num11 += num12;
-			num11 = Mathf.Clamp(num11, _1, _1);
+			num11 = Mathf.Clamp(num11, p1, p2);
 			array2[n] = new EmotionSpawnTime(list.get_Item(n), num11);
 		}
 		Array.Sort(array2, (EmotionSpawnTime emotionSpawnTime, EmotionSpawnTime emotionSpawnTime2) => emotionSpawnTime.time.CompareTo(emotionSpawnTime2.time));
 		return array2;
 	}
 
-	public static int[] GetEmotionTypeCounts(EmotionSpawnTime[] _1)
+	public static int[] GetEmotionTypeCounts(EmotionSpawnTime[] p1)
 	{
 		int[] array = new int[3];
-		if (_1 == null || _1.Length == 0)
+		if (p1 == null || p1.Length == 0)
 		{
 			Debug.LogError("[SimulationGameUtil] GetEmotionTypeCounts: emotionTimes is null or empty");
 			return array;
 		}
-		for (int i = 0; i < _1.Length; i++)
+		for (int i = 0; i < p1.Length; i++)
 		{
-			int type = (int)_1[i].type;
+			int type = (int)p1[i].type;
 			if (type >= 0 && type < 3)
 			{
 				array[type]++;
@@ -328,48 +328,48 @@ public static class SimulationGameUtil
 		return array;
 	}
 
-	public static int[][] CalculateEmotionIncomes(int _1, int[] _1, int[] _1)
+	public static int[][] CalculateEmotionIncomes(int p1, int[] p2, int[] p3)
 	{
 		int[][] array = new int[3][];
 		for (int i = 0; i < 3; i++)
 		{
 			array[i] = Array.Empty<int>();
 		}
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			Debug.LogError("[SimulationGameUtil] CalculateEmotionIncomes: totalIncome <= 0");
 			return array;
 		}
-		if (_1 == null || _1.Length == 0)
+		if (p2 == null || p2.Length == 0)
 		{
 			Debug.LogError("[SimulationGameUtil] CalculateEmotionIncomes: incomeWeights is null or empty");
 			return array;
 		}
-		if (_1 == null || _1.Length == 0)
+		if (p3 == null || p3.Length == 0)
 		{
 			Debug.LogError("[SimulationGameUtil] CalculateEmotionIncomes: typeCounts is null or empty");
 			return array;
 		}
 		int num = 0;
-		for (int j = 0; j < _1.Length && j < 3; j++)
+		for (int j = 0; j < p2.Length && j < 3; j++)
 		{
-			if (_1[j] < 0)
+			if (p2[j] < 0)
 			{
 				Debug.LogError($"[SimulationGameUtil] CalculateEmotionIncomes: incomeWeights[{j}] < 0");
 				return array;
 			}
-			num += _1[j];
+			num += p2[j];
 		}
 		if (num <= 0)
 		{
 			Debug.LogError("[SimulationGameUtil] CalculateEmotionIncomes: totalWeight <= 0");
 			return array;
 		}
-		int num2 = _1;
+		int num2 = p1;
 		int num3 = 0;
 		for (int k = 0; k < 3; k++)
 		{
-			int num4 = ((k < _1.Length) ? _1[k] : 0);
+			int num4 = ((k < p3.Length) ? p3[k] : 0);
 			if (num4 <= 0)
 			{
 				continue;
@@ -381,7 +381,7 @@ public static class SimulationGameUtil
 			}
 			else
 			{
-				num5 = Mathf.RoundToInt((float)_1 * (float)_1[k] / (float)num);
+				num5 = Mathf.RoundToInt((float)p1 * (float)p2[k] / (float)num);
 				num5 = Mathf.Min(num5, num2);
 			}
 			int num6 = num5 / num4;
@@ -424,37 +424,37 @@ public static class SimulationGameUtil
 			num2 = Mathf.Max(0, num2);
 			num3 += num5;
 		}
-		if (num3 != _1)
+		if (num3 != p1)
 		{
-			Debug.LogWarning($"[SimulationGameUtil] CalculateEmotionIncomes: totalAllocated({num3}) != totalIncome({_1})");
+			Debug.LogWarning($"[SimulationGameUtil] CalculateEmotionIncomes: totalAllocated({num3}) != totalIncome({p1})");
 		}
 		return array;
 	}
 
-	public static bool PreAssignEmotionToAudience(List<AudienceSpawnInfo> _1, List<EmotionSpawnInfo> _1)
+	public static bool PreAssignEmotionToAudience(List<AudienceSpawnInfo> p1, List<EmotionSpawnInfo> p2)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			Debug.LogError("[SimulationGameUtil] PreAssignEmotionToAudience: audienceList is null or empty");
 			return false;
 		}
-		if (_1 == null || _1.Count == 0)
+		if (p2 == null || p2.Count == 0)
 		{
 			Debug.LogError("[SimulationGameUtil] PreAssignEmotionToAudience: emotionList is null or empty");
 			return false;
 		}
-		_1.Sort((EmotionSpawnInfo emotionSpawnInfo, EmotionSpawnInfo emotionSpawnInfo2) => emotionSpawnInfo.SpawnTime.CompareTo(emotionSpawnInfo2.SpawnTime));
-		float[] array = new float[_1.Count];
+		p2.Sort((EmotionSpawnInfo emotionSpawnInfo, EmotionSpawnInfo emotionSpawnInfo2) => emotionSpawnInfo.SpawnTime.CompareTo(emotionSpawnInfo2.SpawnTime));
+		float[] array = new float[p1.Count];
 		for (int num = 0; num < array.Length; num++)
 		{
 			array[num] = -1f;
 		}
-		foreach (EmotionSpawnInfo item in _1)
+		foreach (EmotionSpawnInfo item in p2)
 		{
-			int num2 = FindBestAudienceIndexSorted(_1, array, item.SpawnTime);
+			int num2 = FindBestAudienceIndexSorted(p1, array, item.SpawnTime);
 			if (num2 >= 0)
 			{
-				AudienceSpawnInfo audienceSpawnInfo = _1.get_Item(num2);
+				AudienceSpawnInfo audienceSpawnInfo = p1.get_Item(num2);
 				if (audienceSpawnInfo.SpawnTime > item.SpawnTime)
 				{
 					Debug.Log($"[SimulationGameUtil] PreAssignEmotionToAudience: emotion {item.Index} time adjusted from {item.SpawnTime:F2} to {audienceSpawnInfo.SpawnTime:F2}");
@@ -468,16 +468,16 @@ public static class SimulationGameUtil
 		return true;
 	}
 
-	private static int FindBestAudienceIndexSorted(List<AudienceSpawnInfo> _1, float[] _1, float _1)
+	private static int FindBestAudienceIndexSorted(List<AudienceSpawnInfo> p1, float[] p2, float p3)
 	{
 		int num = -1;
 		bool flag = false;
 		float num2 = float.MaxValue;
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			_1.get_Item(i);
-			bool flag2 = _1[i] <= _1;
-			float num3 = _1[i];
+			p1.get_Item(i);
+			bool flag2 = p2[i] <= p3;
+			float num3 = p2[i];
 			if (num == -1)
 			{
 				num = i;
@@ -499,31 +499,31 @@ public static class SimulationGameUtil
 		return num;
 	}
 
-	private static bool ValidateConfig(ConfigDataSimulationGameFameInfo _1)
+	private static bool ValidateConfig(ConfigDataSimulationGameFameInfo p1)
 	{
-		if (_1.AudienceCount <= 0)
+		if (p1.AudienceCount <= 0)
 		{
 			Debug.LogError("[SimulationGameUtil] ValidateConfig: AudienceCount <= 0");
 			return false;
 		}
-		if (_1.AudienceStartTime >= _1.AudienceEndTime)
+		if (p1.AudienceStartTime >= p1.AudienceEndTime)
 		{
 			Debug.LogError("[SimulationGameUtil] ValidateConfig: AudienceStartTime >= AudienceEndTime");
 			return false;
 		}
-		if (_1.EmotionStartTime >= _1.EmotionEndTime)
+		if (p1.EmotionStartTime >= p1.EmotionEndTime)
 		{
 			Debug.LogError("[SimulationGameUtil] ValidateConfig: EmotionStartTime >= EmotionEndTime");
 			return false;
 		}
-		if (_1.EmotionsWeigth == null || _1.EmotionsWeigth.Count != 6)
+		if (p1.EmotionsWeigth == null || p1.EmotionsWeigth.Count != 6)
 		{
 			Debug.LogError("[SimulationGameUtil] ValidateConfig: EmotionsWeigth is null or length != 6");
 			return false;
 		}
 		for (int i = 0; i < 6; i++)
 		{
-			if (_1.EmotionsWeigth.get_Item(i) < 0)
+			if (p1.EmotionsWeigth.get_Item(i) < 0)
 			{
 				Debug.LogError($"[SimulationGameUtil] ValidateConfig: EmotionsWeigth[{i}] < 0");
 				return false;
@@ -531,8 +531,8 @@ public static class SimulationGameUtil
 		}
 		for (int j = 0; j < 3; j++)
 		{
-			int num = _1.EmotionsWeigth.get_Item(j * 2);
-			int num2 = _1.EmotionsWeigth.get_Item(j * 2 + 1);
+			int num = p1.EmotionsWeigth.get_Item(j * 2);
+			int num2 = p1.EmotionsWeigth.get_Item(j * 2 + 1);
 			if (num > num2)
 			{
 				Debug.LogError($"[SimulationGameUtil] ValidateConfig: EmotionsWeigth[{j}] min({num}) > max({num2})");

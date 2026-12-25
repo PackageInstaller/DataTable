@@ -44,11 +44,11 @@ public sealed class CampSelectReq : IMessage<CampSelectReq>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public CampSelectReq(CampSelectReq _1)
+	public CampSelectReq(CampSelectReq p1)
 		: this()
 	{
-		CampId_ = _1.CampId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CampId_ = p1.CampId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class CampSelectReq : IMessage<CampSelectReq>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CampSelectReq);
+		return Equals(p1 as CampSelectReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CampSelectReq _1)
+	public bool Equals(CampSelectReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CampId != _1.CampId)
+		if (CampId != p1.CampId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class CampSelectReq : IMessage<CampSelectReq>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CampId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CampId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CampId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class CampSelectReq : IMessage<CampSelectReq>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CampSelectReq _1)
+	public void MergeFrom(CampSelectReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CampId != 0)
+			if (p1.CampId != 0)
 			{
-				CampId = _1.CampId;
+				CampId = p1.CampId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				CampId = _1.ReadInt32();
+				CampId = p1.ReadInt32();
 			}
 		}
 	}

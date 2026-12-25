@@ -129,16 +129,16 @@ public sealed class ConfigDataTaiWuXiShuaiIdentifyInfo : IMessage<ConfigDataTaiW
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTaiWuXiShuaiIdentifyInfo(ConfigDataTaiWuXiShuaiIdentifyInfo _1)
+	public ConfigDataTaiWuXiShuaiIdentifyInfo(ConfigDataTaiWuXiShuaiIdentifyInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SourceGrade_ = _1.SourceGrade_;
-		TargetGrade_ = _1.TargetGrade_;
-		TargetCricketType_ = _1.TargetCricketType_;
-		CostItemCount_ = _1.CostItemCount_;
-		SuccessRate_ = _1.SuccessRate_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SourceGrade_ = p1.SourceGrade_;
+		TargetGrade_ = p1.TargetGrade_;
+		TargetCricketType_ = p1.TargetCricketType_;
+		CostItemCount_ = p1.CostItemCount_;
+		SuccessRate_ = p1.SuccessRate_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ConfigDataTaiWuXiShuaiIdentifyInfo : IMessage<ConfigDataTaiW
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTaiWuXiShuaiIdentifyInfo);
+		return Equals(p1 as ConfigDataTaiWuXiShuaiIdentifyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTaiWuXiShuaiIdentifyInfo _1)
+	public bool Equals(ConfigDataTaiWuXiShuaiIdentifyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SourceGrade != _1.SourceGrade)
+		if (SourceGrade != p1.SourceGrade)
 		{
 			return false;
 		}
-		if (TargetGrade != _1.TargetGrade)
+		if (TargetGrade != p1.TargetGrade)
 		{
 			return false;
 		}
-		if (TargetCricketType != _1.TargetCricketType)
+		if (TargetCricketType != p1.TargetCricketType)
 		{
 			return false;
 		}
-		if (CostItemCount != _1.CostItemCount)
+		if (CostItemCount != p1.CostItemCount)
 		{
 			return false;
 		}
-		if (SuccessRate != _1.SuccessRate)
+		if (SuccessRate != p1.SuccessRate)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ConfigDataTaiWuXiShuaiIdentifyInfo : IMessage<ConfigDataTaiW
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SourceGrade != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SourceGrade);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SourceGrade);
 		}
 		if (TargetGrade != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TargetGrade);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TargetGrade);
 		}
 		if (TargetCricketType != TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Unknow)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)TargetCricketType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)TargetCricketType);
 		}
 		if (CostItemCount != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(CostItemCount);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(CostItemCount);
 		}
 		if (SuccessRate != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(SuccessRate);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(SuccessRate);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ConfigDataTaiWuXiShuaiIdentifyInfo : IMessage<ConfigDataTaiW
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTaiWuXiShuaiIdentifyInfo _1)
+	public void MergeFrom(ConfigDataTaiWuXiShuaiIdentifyInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.SourceGrade != 0)
+			if (p1.SourceGrade != 0)
 			{
-				SourceGrade = _1.SourceGrade;
+				SourceGrade = p1.SourceGrade;
 			}
-			if (_1.TargetGrade != 0)
+			if (p1.TargetGrade != 0)
 			{
-				TargetGrade = _1.TargetGrade;
+				TargetGrade = p1.TargetGrade;
 			}
-			if (_1.TargetCricketType != TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Unknow)
+			if (p1.TargetCricketType != TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Unknow)
 			{
-				TargetCricketType = _1.TargetCricketType;
+				TargetCricketType = p1.TargetCricketType;
 			}
-			if (_1.CostItemCount != 0)
+			if (p1.CostItemCount != 0)
 			{
-				CostItemCount = _1.CostItemCount;
+				CostItemCount = p1.CostItemCount;
 			}
-			if (_1.SuccessRate != 0)
+			if (p1.SuccessRate != 0)
 			{
-				SuccessRate = _1.SuccessRate;
+				SuccessRate = p1.SuccessRate;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SourceGrade = _1.ReadInt32();
+				SourceGrade = p1.ReadInt32();
 				break;
 			case 32u:
-				TargetGrade = _1.ReadInt32();
+				TargetGrade = p1.ReadInt32();
 				break;
 			case 40u:
-				TargetCricketType_ = (TaiWuXiShuaiCricketType)_1.ReadEnum();
+				TargetCricketType_ = (TaiWuXiShuaiCricketType)p1.ReadEnum();
 				break;
 			case 48u:
-				CostItemCount = _1.ReadInt32();
+				CostItemCount = p1.ReadInt32();
 				break;
 			case 56u:
-				SuccessRate = _1.ReadInt32();
+				SuccessRate = p1.ReadInt32();
 				break;
 			}
 		}

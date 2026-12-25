@@ -88,14 +88,14 @@ public sealed class ProBanPickInfo : IMessage<ProBanPickInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public ProBanPickInfo(ProBanPickInfo _1)
+	public ProBanPickInfo(ProBanPickInfo p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		BanPickType_ = _1.BanPickType_;
-		Round_ = _1.Round_;
-		TargetIds_ = _1.TargetIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		BanPickType_ = p1.BanPickType_;
+		Round_ = p1.Round_;
+		TargetIds_ = p1.TargetIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProBanPickInfo : IMessage<ProBanPickInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBanPickInfo);
+		return Equals(p1 as ProBanPickInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBanPickInfo _1)
+	public bool Equals(ProBanPickInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (BanPickType != _1.BanPickType)
+		if (BanPickType != p1.BanPickType)
 		{
 			return false;
 		}
-		if (Round != _1.Round)
+		if (Round != p1.Round)
 		{
 			return false;
 		}
-		if (!TargetIds_.Equals(_1.TargetIds_))
+		if (!TargetIds_.Equals(p1.TargetIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProBanPickInfo : IMessage<ProBanPickInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (BanPickType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BanPickType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BanPickType);
 		}
 		if (Round != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Round);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Round);
 		}
-		TargetIds_.WriteTo(_1, _repeated_TargetIds_codec);
+		TargetIds_.WriteTo(p1, _repeated_TargetIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,50 +220,50 @@ public sealed class ProBanPickInfo : IMessage<ProBanPickInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBanPickInfo _1)
+	public void MergeFrom(ProBanPickInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.BanPickType != 0)
+			if (p1.BanPickType != 0)
 			{
-				BanPickType = _1.BanPickType;
+				BanPickType = p1.BanPickType;
 			}
-			if (_1.Round != 0)
+			if (p1.Round != 0)
 			{
-				Round = _1.Round;
+				Round = p1.Round;
 			}
-			TargetIds_.Add(_1.TargetIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			TargetIds_.Add(p1.TargetIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 16u:
-				BanPickType = _1.ReadInt32();
+				BanPickType = p1.ReadInt32();
 				break;
 			case 24u:
-				Round = _1.ReadInt32();
+				Round = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				TargetIds_.AddEntriesFrom(_1, _repeated_TargetIds_codec);
+				TargetIds_.AddEntriesFrom(p1, _repeated_TargetIds_codec);
 				break;
 			}
 		}

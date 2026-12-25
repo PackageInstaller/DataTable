@@ -88,14 +88,14 @@ public sealed class ConfigDataTearlessGateEventGroupInfo : IMessage<ConfigDataTe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateEventGroupInfo(ConfigDataTearlessGateEventGroupInfo _1)
+	public ConfigDataTearlessGateEventGroupInfo(ConfigDataTearlessGateEventGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EventRandomInfoList_ = _1.EventRandomInfoList_.Clone();
-		MinCount_ = _1.MinCount_;
-		MaxCount_ = _1.MaxCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EventRandomInfoList_ = p1.EventRandomInfoList_.Clone();
+		MinCount_ = p1.MinCount_;
+		MaxCount_ = p1.MaxCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataTearlessGateEventGroupInfo : IMessage<ConfigDataTe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateEventGroupInfo);
+		return Equals(p1 as ConfigDataTearlessGateEventGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateEventGroupInfo _1)
+	public bool Equals(ConfigDataTearlessGateEventGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!EventRandomInfoList_.Equals(_1.EventRandomInfoList_))
+		if (!EventRandomInfoList_.Equals(p1.EventRandomInfoList_))
 		{
 			return false;
 		}
-		if (MinCount != _1.MinCount)
+		if (MinCount != p1.MinCount)
 		{
 			return false;
 		}
-		if (MaxCount != _1.MaxCount)
+		if (MaxCount != p1.MaxCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataTearlessGateEventGroupInfo : IMessage<ConfigDataTe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		EventRandomInfoList_.WriteTo(_1, _repeated_EventRandomInfoList_codec);
+		EventRandomInfoList_.WriteTo(p1, _repeated_EventRandomInfoList_codec);
 		if (MinCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MinCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MinCount);
 		}
 		if (MaxCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(MaxCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(MaxCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,20 +220,20 @@ public sealed class ConfigDataTearlessGateEventGroupInfo : IMessage<ConfigDataTe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateEventGroupInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateEventGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (EventRandomInfoList_ == CommonFields.DefaultEventRandomInfos)
 		{
 			EventRandomInfoList_ = CommonFields.TempEventRandomInfos;
-			EventRandomInfoList_.Add(_1.EventRandomInfoList_);
+			EventRandomInfoList_.Add(p1.EventRandomInfoList_);
 			if (EventRandomInfoList_.Count != 0)
 			{
 				CommonFields.TempEventRandomInfos = new RepeatedField<EventRandomInfo>();
@@ -245,38 +245,38 @@ public sealed class ConfigDataTearlessGateEventGroupInfo : IMessage<ConfigDataTe
 		}
 		else
 		{
-			EventRandomInfoList_.Add(_1.EventRandomInfoList_);
+			EventRandomInfoList_.Add(p1.EventRandomInfoList_);
 		}
-		if (_1.MinCount != 0)
+		if (p1.MinCount != 0)
 		{
-			MinCount = _1.MinCount;
+			MinCount = p1.MinCount;
 		}
-		if (_1.MaxCount != 0)
+		if (p1.MaxCount != 0)
 		{
-			MaxCount = _1.MaxCount;
+			MaxCount = p1.MaxCount;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (EventRandomInfoList_ == CommonFields.DefaultEventRandomInfos)
 				{
 					EventRandomInfoList_ = CommonFields.TempEventRandomInfos;
-					EventRandomInfoList_.AddEntriesFrom(_1, _repeated_EventRandomInfoList_codec);
+					EventRandomInfoList_.AddEntriesFrom(p1, _repeated_EventRandomInfoList_codec);
 					if (EventRandomInfoList_.Count != 0)
 					{
 						CommonFields.TempEventRandomInfos = new RepeatedField<EventRandomInfo>();
@@ -288,14 +288,14 @@ public sealed class ConfigDataTearlessGateEventGroupInfo : IMessage<ConfigDataTe
 				}
 				else
 				{
-					EventRandomInfoList_.AddEntriesFrom(_1, _repeated_EventRandomInfoList_codec);
+					EventRandomInfoList_.AddEntriesFrom(p1, _repeated_EventRandomInfoList_codec);
 				}
 				break;
 			case 32u:
-				MinCount = _1.ReadInt32();
+				MinCount = p1.ReadInt32();
 				break;
 			case 40u:
-				MaxCount = _1.ReadInt32();
+				MaxCount = p1.ReadInt32();
 				break;
 			}
 		}

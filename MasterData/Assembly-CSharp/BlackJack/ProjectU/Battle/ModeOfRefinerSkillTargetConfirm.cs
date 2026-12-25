@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Battle;
 
 public class ModeOfRefinerSkillTargetConfirm : ModeBase
 {
-	public override void Process(BattleModeHandler _1, Grid2D _1)
+	public override void Process(BattleModeHandler p1, Grid2D p2)
 	{
 	}
 }

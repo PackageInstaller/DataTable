@@ -16,7 +16,7 @@ public interface IReadyOnlyPinBallPrizePool
 
 	bool CanUnlockNextPrizePool();
 
-	IDictionary<int, int> GetAlreadyGetPrizeIdAndCountByPrizeType(PinBallMachinePrizeType _1);
+	IDictionary<int, int> GetAlreadyGetPrizeIdAndCountByPrizeType(PinBallMachinePrizeType p1);
 
 	IEnumerable<PrizeRecord> GetPrizeRecords();
 }

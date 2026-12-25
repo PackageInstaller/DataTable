@@ -5,24 +5,24 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufPreventDeleteFacilitie : ActorBufBase
 {
-	public ActorBufPreventDeleteFacilitie(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufPreventDeleteFacilitie(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public bool _0024wq(BattleActorFacilitie _1)
+	public bool _0024Wq(BattleActorFacilitie p1)
 	{
-		int num = _0024xq();
-		if (num != 0 && num != _1.FacilitieId)
+		int num = _0024Xq();
+		if (num != 0 && num != p1.FacilitieId)
 		{
 			return false;
 		}
-		if (m_owner._0024ojC() || m_owner._0024di())
+		if (m_owner._0024kkC() || m_owner._0024di())
 		{
 			return false;
 		}
-		int num2 = _0024Wq();
-		ConfigDataBufRangeToForm configDataBufRangeToForm = ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(num2);
+		int p2 = _0024xq();
+		ConfigDataBufRangeToForm configDataBufRangeToForm = ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(p2);
 		if (configDataBufRangeToForm == null)
 		{
 			return false;
@@ -32,12 +32,12 @@ public class ActorBufPreventDeleteFacilitie : ActorBufBase
 			return true;
 		}
 		bool result = false;
-		BattleGrid battleGrid = m_owner._0024SFC();
-		BattleGrid battleGrid2 = _1._0024SFC();
-		ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024by(_0024El(), battleGrid, configDataBufRangeToForm.FormType);
+		BattleGrid p3 = m_owner._0024oGC();
+		BattleGrid battleGrid = p1._0024oGC();
+		ListUsePool<BattleGrid> listUsePool = SkillFormHelper._0024Dy(_0024El(), p3, configDataBufRangeToForm.FormType);
 		foreach (BattleGrid item in listUsePool)
 		{
-			if (item != null && item == battleGrid2)
+			if (item != null && item == battleGrid)
 			{
 				result = true;
 				break;
@@ -47,12 +47,12 @@ public class ActorBufPreventDeleteFacilitie : ActorBufBase
 		return result;
 	}
 
-	protected int _0024Wq()
+	protected int _0024xq()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024xq()
+	protected int _0024Xq()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

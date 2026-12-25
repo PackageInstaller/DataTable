@@ -54,40 +54,40 @@ internal class GamePlotSubEntryShenMoUIController : UIControllerBase
 		CachePrefabs();
 	}
 
-	public void ShowUI(int _1, int _1)
+	public void ShowUI(int p1, int p2)
 	{
 		m_mainState.SetToUIStateExtra("Show");
-		m_catalogInfoId = _1;
-		m_tabId = _1;
-		RefreshView(_1: true);
+		m_catalogInfoId = p1;
+		m_tabId = p2;
+		RefreshView(p1: true);
 	}
 
-	public void CloseUI(Action _1)
+	public void CloseUI(Action p1)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}
 
-	private void RefreshView(bool _1)
+	private void RefreshView(bool p1)
 	{
 		BuildDisplayItems();
 		EnsureItemControllers();
 		for (int i = 0; i < m_displayItems.Count; i++)
 		{
 			GamePlotSubEntryShenMoItemUIController gamePlotSubEntryShenMoItemUIController = m_itemCtrls.get_Item(i);
-			gamePlotSubEntryShenMoItemUIController.SetActiveSafely(_1: true);
+			gamePlotSubEntryShenMoItemUIController.SetActiveSafely(p2: true);
 			gamePlotSubEntryShenMoItemUIController.UpdateView(m_displayItems.get_Item(i));
 		}
 		for (int j = m_displayItems.Count; j < m_itemCtrls.Count; j++)
 		{
-			m_itemCtrls.get_Item(j).SetActiveSafely(_1: false);
+			m_itemCtrls.get_Item(j).SetActiveSafely(p2: false);
 		}
-		if (_1)
+		if (p1)
 		{
 			ResetScrollPosition();
 		}
@@ -129,13 +129,13 @@ internal class GamePlotSubEntryShenMoUIController : UIControllerBase
 		}
 	}
 
-	private bool IsUpItem(ConfigDataStorySumItemInfo _1)
+	private bool IsUpItem(ConfigDataStorySumItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return true;
 		}
-		if (_1.GameFunType == GameFunctionType.GameFunctionType_GDTribulation)
+		if (p1.GameFunType == GameFunctionType.GameFunctionType_GDTribulation)
 		{
 			return true;
 		}
@@ -155,7 +155,7 @@ internal class GamePlotSubEntryShenMoUIController : UIControllerBase
 			{
 				Transform transform = GameObjectInstanteUtil.Instantiate(m_itemPrefab.transform);
 				transform.SetParent(content, worldPositionStays: false);
-				transform.gameObject.SetActiveSafely(_1: true);
+				transform.gameObject.SetActiveSafely(p2: true);
 				GamePlotSubEntryShenMoItemUIController gamePlotSubEntryShenMoItemUIController = GameObjectUtility.AddControllerToGameObject<GamePlotSubEntryShenMoItemUIController>(transform.gameObject);
 				gamePlotSubEntryShenMoItemUIController.Init(m_itemUpPrefab, m_itemDownPrefab);
 				gamePlotSubEntryShenMoItemUIController.ActionOnItemClick = OnItemClick;
@@ -164,9 +164,9 @@ internal class GamePlotSubEntryShenMoUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemClick(int _1, int _1)
+	private void OnItemClick(int p1, int p2)
 	{
-		ActionOnItemClick?.Invoke(_1, _1);
+		ActionOnItemClick?.Invoke(p1, p2);
 	}
 
 	private void ResetScrollPosition()
@@ -190,15 +190,15 @@ internal class GamePlotSubEntryShenMoUIController : UIControllerBase
 			m_itemDownPrefab = ((transform3 != null) ? transform3.gameObject : null);
 			if (m_itemPrefab != null)
 			{
-				m_itemPrefab.SetActiveSafely(_1: false);
+				m_itemPrefab.SetActiveSafely(p2: false);
 			}
 			if (m_itemUpPrefab != null)
 			{
-				m_itemUpPrefab.SetActiveSafely(_1: false);
+				m_itemUpPrefab.SetActiveSafely(p2: false);
 			}
 			if (m_itemDownPrefab != null)
 			{
-				m_itemDownPrefab.SetActiveSafely(_1: false);
+				m_itemDownPrefab.SetActiveSafely(p2: false);
 			}
 		}
 	}

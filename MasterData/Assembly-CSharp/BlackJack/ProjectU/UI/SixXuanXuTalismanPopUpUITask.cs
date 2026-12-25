@@ -51,46 +51,46 @@ public class SixXuanXuTalismanPopUpUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SixXuanXuTalismanPopUpUITask ShowUnlockTalismanList(UIIntent _1, List<int> _1, Action<bool> _1 = null, Action _1 = null)
+	public static SixXuanXuTalismanPopUpUITask ShowUnlockTalismanList(UIIntent p1, List<int> p2, Action<bool> p3 = null, Action p4 = null)
 	{
-		return StartUITask(_1, _1, "Assets/GameProject/RuntimeAssets/UI/UIPrefab/OB71LiuDaoGuiXuPrefab/OB71LiuDaoUnlockJiFuUIPrefab.prefab", _1, _1);
+		return StartUITask(p1, p2, "Assets/GameProject/RuntimeAssets/UI/UIPrefab/OB71LiuDaoGuiXuPrefab/OB71LiuDaoUnlockJiFuUIPrefab.prefab", p3, p4);
 	}
 
-	public static SixXuanXuTalismanPopUpUITask ShowCarryTalismanList(UIIntent _1, List<int> _1, Action<bool> _1 = null, Action _1 = null)
+	public static SixXuanXuTalismanPopUpUITask ShowCarryTalismanList(UIIntent p1, List<int> p2, Action<bool> p3 = null, Action p4 = null)
 	{
-		return StartUITask(_1, _1, "Assets/GameProject/RuntimeAssets/UI/UIPrefab/OB71LiuDaoGuiXuPrefab/OB71LiuDaoPopUpUIPrefab.prefab", _1, _1);
+		return StartUITask(p1, p2, "Assets/GameProject/RuntimeAssets/UI/UIPrefab/OB71LiuDaoGuiXuPrefab/OB71LiuDaoPopUpUIPrefab.prefab", p3, p4);
 	}
 
-	private static SixXuanXuTalismanPopUpUITask StartUITask(UIIntent _1, List<int> _1, string _1, Action<bool> _1, Action _1)
+	private static SixXuanXuTalismanPopUpUITask StartUITask(UIIntent p1, List<int> p2, string p3, Action<bool> p4, Action p5)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SixXuanXuTalismanPopUpUITask).Name);
-		uIIntentReturnable.SetParam("talismanIds", (_1 == null) ? new List<int>() : new List<int>(_1));
-		uIIntentReturnable.SetParam("prefabPath", _1);
-		uIIntentReturnable.SetParam("onClose", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as SixXuanXuTalismanPopUpUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SixXuanXuTalismanPopUpUITask).Name);
+		uIIntentReturnable.SetParam("talismanIds", (p2 == null) ? new List<int>() : new List<int>(p2));
+		uIIntentReturnable.SetParam("prefabPath", p3);
+		uIIntentReturnable.SetParam("onClose", p5);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p4) as SixXuanXuTalismanPopUpUITask;
 	}
 
-	public SixXuanXuTalismanPopUpUITask(string _1)
-		: base(_1)
+	public SixXuanXuTalismanPopUpUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnNewIntent(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -147,14 +147,14 @@ public class SixXuanXuTalismanPopUpUITask : UITask
 			m_mainCtrl.UpdateList(m_talismanIds);
 			if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 			{
-				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 			}
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_showTalismanIds = uIIntentCustom.GetClassParam<List<int>>("talismanIds");
 			string classParam = uIIntentCustom.GetClassParam<string>("prefabPath");
@@ -162,17 +162,17 @@ public class SixXuanXuTalismanPopUpUITask : UITask
 			{
 				m_layerDescArray[0].m_layerResPath = classParam;
 			}
-			if (uIIntentCustom.TryGetParam("onClose", out var _2))
+			if (uIIntentCustom.TryGetParam("onClose", out var p2))
 			{
-				m_actionOnClose = _2 as Action;
+				m_actionOnClose = p2 as Action;
 				uIIntentCustom.RemoveParam("onClose");
 			}
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

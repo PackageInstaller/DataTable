@@ -8,68 +8,68 @@ public class ActorBufExchangeHp : ActorBufTriggerable
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	public ActorBufExchangeHp(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufExchangeHp(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 		int hpPercent = m_owner.GetHpPercent();
 		int num = 1;
-		foreach (BattleActorBase item in _0024JkC())
+		foreach (BattleActorBase item in _0024hlC())
 		{
 			if (num < item.GetHpPercent())
 			{
 				num = item.GetHpPercent();
 			}
 		}
-		int num2 = m_owner.GetHpPercent() - num;
-		_0024kO(m_owner, num2);
-		foreach (BattleActorBase item2 in _0024JkC())
+		int p = m_owner.GetHpPercent() - num;
+		_0024kO(m_owner, p);
+		foreach (BattleActorBase item2 in _0024hlC())
 		{
-			num2 = item2.GetHpPercent() - hpPercent;
-			_0024kO(item2, num2);
+			p = item2.GetHpPercent() - hpPercent;
+			_0024kO(item2, p);
 		}
 	}
 
-	public void _0024kO(BattleActorBase _1, int _1)
+	public void _0024kO(BattleActorBase p1, int p2)
 	{
-		int num = (int)(long)Fix64.Floor(new Fix64(_1._0024zFC()) * (new Fix64(_1) / new Fix64(10000)));
+		int num = (int)(long)Fix64.Floor(new Fix64(p1._0024UGC()) * (new Fix64(p2) / new Fix64(10000)));
 		if (num > 0)
 		{
-			if (_1.GetCurrHp() <= num)
+			if (p1.GetCurrHp() <= num)
 			{
-				num = _1.GetCurrHp() - 1;
+				num = p1.GetCurrHp() - 1;
 			}
-			ActorBufTriggerHelper._0024dU(_1, num);
+			ActorBufTriggerHelper._0024EU(p1, num);
 		}
 		else if (num < 0)
 		{
-			BattleActorChar battleActorChar = (BattleActorChar)_1;
-			ActorBufTriggerHelper._0024DU(battleActorChar, battleActorChar, -num);
+			BattleActorChar battleActorChar = (BattleActorChar)p1;
+			ActorBufTriggerHelper._0024fU(battleActorChar, battleActorChar, -num);
 		}
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024KO(), _0024lO(), _0024LO());
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		return _0024JkC().Count > 0;
+		return _0024hlC().Count > 0;
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
 	private int _0024KO()

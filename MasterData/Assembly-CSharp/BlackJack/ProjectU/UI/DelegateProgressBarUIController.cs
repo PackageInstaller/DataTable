@@ -34,36 +34,36 @@ public class DelegateProgressBarUIController : UIControllerBase
 
 	public void UpdateView()
 	{
-		int num = GameStaticVar.gamePlayer._0024sqD();
+		int p = GameStaticVar.gamePlayer._0024urD();
 		int stashMissionSlotCount = DelegateUIUtility.GetStashMissionSlotCount();
-		UpdateView(num, stashMissionSlotCount);
+		UpdateView(p, stashMissionSlotCount);
 	}
 
-	public void UpdateView(int _1, int _1)
+	public void UpdateView(int p1, int p2)
 	{
-		int num = 0;
-		int num2 = Mathf.Min(_1, m_stateList.Count);
-		SetStateListState(num, num2, "Green");
-		num = num2;
-		num2 = Mathf.Min(_1, m_stateList.Count);
-		SetStateListState(num, num2, "White");
-		num = num2;
-		num2 = m_stateList.Count;
-		SetStateListState(num, num2, "Gray");
+		int p3 = 0;
+		int num = Mathf.Min(p1, m_stateList.Count);
+		SetStateListState(p3, num, "Green");
+		p3 = num;
+		num = Mathf.Min(p2, m_stateList.Count);
+		SetStateListState(p3, num, "White");
+		p3 = num;
+		num = m_stateList.Count;
+		SetStateListState(p3, num, "Gray");
 	}
 
-	private void SetStateListState(int _1, int _1, string _1)
+	private void SetStateListState(int p1, int p2, string p3)
 	{
-		for (int i = _1; i < _1; i++)
+		for (int i = p1; i < p2; i++)
 		{
 			CommonUIStateController commonUIStateController = m_stateList.get_Item(i);
-			if (string.IsNullOrEmpty(_1))
+			if (string.IsNullOrEmpty(p3))
 			{
-				commonUIStateController.SetActiveSafely(_1: false);
+				commonUIStateController.SetActiveSafely(p2: false);
 				continue;
 			}
-			commonUIStateController.SetActiveSafely(_1: true);
-			commonUIStateController.SetToUIStateExtra(_1);
+			commonUIStateController.SetActiveSafely(p2: true);
+			commonUIStateController.SetToUIStateExtra(p3);
 		}
 	}
 }

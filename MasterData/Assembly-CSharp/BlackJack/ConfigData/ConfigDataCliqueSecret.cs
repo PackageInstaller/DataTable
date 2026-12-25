@@ -91,7 +91,7 @@ public sealed class ConfigDataCliqueSecret : IMessage<ConfigDataCliqueSecret>, I
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TagStrKey
@@ -106,7 +106,7 @@ public sealed class ConfigDataCliqueSecret : IMessage<ConfigDataCliqueSecret>, I
 		}
 	}
 
-	public string Tag => ConfigDataUtils._0024MGb(TagStrKey);
+	public string Tag => ConfigDataUtils._0024Shb(TagStrKey);
 
 	[DebuggerNonUserCode]
 	public string WordsStrKey
@@ -121,7 +121,7 @@ public sealed class ConfigDataCliqueSecret : IMessage<ConfigDataCliqueSecret>, I
 		}
 	}
 
-	public string Words => ConfigDataUtils._0024MGb(WordsStrKey);
+	public string Words => ConfigDataUtils._0024Shb(WordsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCliqueSecret()
@@ -129,16 +129,16 @@ public sealed class ConfigDataCliqueSecret : IMessage<ConfigDataCliqueSecret>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCliqueSecret(ConfigDataCliqueSecret _1)
+	public ConfigDataCliqueSecret(ConfigDataCliqueSecret p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EventIDs_ = _1.EventIDs_.Clone();
-		Reward_ = _1.Reward_;
-		NameStrKey_ = _1.NameStrKey_;
-		TagStrKey_ = _1.TagStrKey_;
-		WordsStrKey_ = _1.WordsStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EventIDs_ = p1.EventIDs_.Clone();
+		Reward_ = p1.Reward_;
+		NameStrKey_ = p1.NameStrKey_;
+		TagStrKey_ = p1.TagStrKey_;
+		WordsStrKey_ = p1.WordsStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ConfigDataCliqueSecret : IMessage<ConfigDataCliqueSecret>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCliqueSecret);
+		return Equals(p1 as ConfigDataCliqueSecret);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCliqueSecret _1)
+	public bool Equals(ConfigDataCliqueSecret p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!EventIDs_.Equals(_1.EventIDs_))
+		if (!EventIDs_.Equals(p1.EventIDs_))
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (TagStrKey != _1.TagStrKey)
+		if (TagStrKey != p1.TagStrKey)
 		{
 			return false;
 		}
-		if (WordsStrKey != _1.WordsStrKey)
+		if (WordsStrKey != p1.WordsStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -230,37 +230,37 @@ public sealed class ConfigDataCliqueSecret : IMessage<ConfigDataCliqueSecret>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		EventIDs_.WriteTo(_1, _repeated_EventIDs_codec);
+		EventIDs_.WriteTo(p1, _repeated_EventIDs_codec);
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Reward);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(NameStrKey);
 		}
 		if (TagStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(TagStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(TagStrKey);
 		}
 		if (WordsStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(WordsStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(WordsStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -297,20 +297,20 @@ public sealed class ConfigDataCliqueSecret : IMessage<ConfigDataCliqueSecret>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCliqueSecret _1)
+	public void MergeFrom(ConfigDataCliqueSecret p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (EventIDs_ == CommonFields.DefaultInts)
 		{
 			EventIDs_ = CommonFields.TempInts;
-			EventIDs_.Add(_1.EventIDs_);
+			EventIDs_.Add(p1.EventIDs_);
 			if (EventIDs_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -322,47 +322,47 @@ public sealed class ConfigDataCliqueSecret : IMessage<ConfigDataCliqueSecret>, I
 		}
 		else
 		{
-			EventIDs_.Add(_1.EventIDs_);
+			EventIDs_.Add(p1.EventIDs_);
 		}
-		if (_1.Reward != 0)
+		if (p1.Reward != 0)
 		{
-			Reward = _1.Reward;
+			Reward = p1.Reward;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.TagStrKey.Length != 0)
+		if (p1.TagStrKey.Length != 0)
 		{
-			TagStrKey = _1.TagStrKey;
+			TagStrKey = p1.TagStrKey;
 		}
-		if (_1.WordsStrKey.Length != 0)
+		if (p1.WordsStrKey.Length != 0)
 		{
-			WordsStrKey = _1.WordsStrKey;
+			WordsStrKey = p1.WordsStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (EventIDs_ == CommonFields.DefaultInts)
 				{
 					EventIDs_ = CommonFields.TempInts;
-					EventIDs_.AddEntriesFrom(_1, _repeated_EventIDs_codec);
+					EventIDs_.AddEntriesFrom(p1, _repeated_EventIDs_codec);
 					if (EventIDs_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -374,20 +374,20 @@ public sealed class ConfigDataCliqueSecret : IMessage<ConfigDataCliqueSecret>, I
 				}
 				else
 				{
-					EventIDs_.AddEntriesFrom(_1, _repeated_EventIDs_codec);
+					EventIDs_.AddEntriesFrom(p1, _repeated_EventIDs_codec);
 				}
 				break;
 			case 32u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 42u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				TagStrKey = string.Intern(_1.ReadString());
+				TagStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				WordsStrKey = string.Intern(_1.ReadString());
+				WordsStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

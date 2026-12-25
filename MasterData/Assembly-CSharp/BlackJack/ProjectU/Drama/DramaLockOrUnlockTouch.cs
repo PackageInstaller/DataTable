@@ -7,23 +7,23 @@ public class DramaLockOrUnlockTouch : DramaBase
 {
 	private bool m_isLock;
 
-	public override bool TryGet(string _1, ref bool _1)
+	public override bool TryGet(string p1, ref bool p2)
 	{
-		if (_1 != null && _1 == "isLock")
+		if (p1 != null && p1 == "isLock")
 		{
-			_1 = m_isLock;
+			p2 = m_isLock;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override void Set(string _1, bool _1)
+	public override void Set(string p1, bool p2)
 	{
-		if (_1 != null && _1 == "isLock")
+		if (p1 != null && p1 == "isLock")
 		{
-			m_isLock = _1;
+			m_isLock = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -34,7 +34,7 @@ public class DramaLockOrUnlockTouch : DramaBase
 
 	protected override void OnStart()
 	{
-		Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.Drama, m_isLock);
+		Singleton<EventManager>.Instance._0024cOb(EventID.TouchMoveLockEvent, TouchLockType.Drama, m_isLock);
 		base.OnStart();
 		mbCheckEnd = true;
 	}

@@ -3388,9 +3388,116 @@
     "ShowStoreNameStrKey": "ST:245174"
   },
   {
+    "ID": 179,
+    "StoreID": "StoreId_DiceTable",
+    "Type": "StoreType_Exchange",
+    "StoreName": "OB75 梦境摘星",
+    "ActivityID": 267517,
+    "ItemRecycleRule": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400021230,
+        "GoldRate": 1
+      }
+    ],
+    "ItemRecycleExchangeInfo": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400000001
+      }
+    ],
+    "ItemRecycleMail": 308,
+    "ItemCurrencyShow": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400021231
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400021230
+      }
+    ]
+  },
+  {
+    "ID": 180,
+    "StoreID": "StoreId_CaoCao",
+    "Type": "StoreType_Exchange",
+    "StoreName": "OB75 曹操",
+    "ActivityID": 267524,
+    "ItemRecycleRule": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400021232,
+        "GoldRate": 100
+      }
+    ],
+    "ItemRecycleMail": 309,
+    "NpcPath": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2036_ABS/Hero2036_Graphic_Prefab.prefab",
+    "NpcCharId": 203600,
+    "ItemCurrencyShow": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400021232
+      }
+    ],
+    "SweepId": 180
+  },
+  {
+    "ID": 181,
+    "StoreID": "StoreId_ZhaoYun3",
+    "Type": "StoreType_Exchange",
+    "StoreName": "OB75 赵云常驻",
+    "ActivityID": 267519,
+    "ItemRecycleRule": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400021233,
+        "GoldRate": 100
+      }
+    ],
+    "NpcPath": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero1401_ABS/Hero1401_Graphic_Prefab.prefab",
+    "NpcCharId": 140100,
+    "ItemCurrencyShow": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400021233
+      }
+    ]
+  },
+  {
+    "ID": 182,
+    "StoreID": "StoreId_EveryStore",
+    "Type": "StoreType_Gift",
+    "StoreName": "每日礼包商店"
+  },
+  {
     "ID": 9901,
     "StoreID": "StoreId_UniversalMaterialStore",
     "Type": "StoreType_Exchange",
     "StoreName": "万能材料兑换"
+  },
+  {
+    "ID": 10075,
+    "StoreID": "StoreId_BotGame",
+    "Type": "StoreType_Exchange",
+    "StoreName": "OB75问鼎夺魁 S9",
+    "ActivityID": 267518,
+    "ItemRecycleRule": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 591000009,
+        "GoldRate": 1000
+      }
+    ],
+    "ItemRecycleMail": 287,
+    "NpcPath": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero1038_ABS/Hero1038_Graphic_Prefab.prefab",
+    "NpcCharId": 103800,
+    "ItemCurrencyShow": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 591000009
+      }
+    ],
+    "ShowStoreNameStrKey": "ST:245174"
   }
 ]

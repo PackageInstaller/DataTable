@@ -214,21 +214,21 @@ public sealed class ConfigDataBuddhaAffixEffectGroupInfo : IMessage<ConfigDataBu
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBuddhaAffixEffectGroupInfo(ConfigDataBuddhaAffixEffectGroupInfo _1)
+	public ConfigDataBuddhaAffixEffectGroupInfo(ConfigDataBuddhaAffixEffectGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BufBgImage_ = _1.BufBgImage_;
-		BufSelectBgImage_ = _1.BufSelectBgImage_;
-		DebufBgImage_ = _1.DebufBgImage_;
-		DebufSelectBgImage_ = _1.DebufSelectBgImage_;
-		BufPrefixBgImage_ = _1.BufPrefixBgImage_;
-		BufSuffixSelectBgImage_ = _1.BufSuffixSelectBgImage_;
-		DebufPrefixBgImage_ = _1.DebufPrefixBgImage_;
-		DebufSuffixSelectBgImage_ = _1.DebufSuffixSelectBgImage_;
-		HiddenBgImage_ = _1.HiddenBgImage_;
-		HiddenImage_ = _1.HiddenImage_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BufBgImage_ = p1.BufBgImage_;
+		BufSelectBgImage_ = p1.BufSelectBgImage_;
+		DebufBgImage_ = p1.DebufBgImage_;
+		DebufSelectBgImage_ = p1.DebufSelectBgImage_;
+		BufPrefixBgImage_ = p1.BufPrefixBgImage_;
+		BufSuffixSelectBgImage_ = p1.BufSuffixSelectBgImage_;
+		DebufPrefixBgImage_ = p1.DebufPrefixBgImage_;
+		DebufSuffixSelectBgImage_ = p1.DebufSuffixSelectBgImage_;
+		HiddenBgImage_ = p1.HiddenBgImage_;
+		HiddenImage_ = p1.HiddenImage_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,67 +238,67 @@ public sealed class ConfigDataBuddhaAffixEffectGroupInfo : IMessage<ConfigDataBu
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBuddhaAffixEffectGroupInfo);
+		return Equals(p1 as ConfigDataBuddhaAffixEffectGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBuddhaAffixEffectGroupInfo _1)
+	public bool Equals(ConfigDataBuddhaAffixEffectGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BufBgImage != _1.BufBgImage)
+		if (BufBgImage != p1.BufBgImage)
 		{
 			return false;
 		}
-		if (BufSelectBgImage != _1.BufSelectBgImage)
+		if (BufSelectBgImage != p1.BufSelectBgImage)
 		{
 			return false;
 		}
-		if (DebufBgImage != _1.DebufBgImage)
+		if (DebufBgImage != p1.DebufBgImage)
 		{
 			return false;
 		}
-		if (DebufSelectBgImage != _1.DebufSelectBgImage)
+		if (DebufSelectBgImage != p1.DebufSelectBgImage)
 		{
 			return false;
 		}
-		if (BufPrefixBgImage != _1.BufPrefixBgImage)
+		if (BufPrefixBgImage != p1.BufPrefixBgImage)
 		{
 			return false;
 		}
-		if (BufSuffixSelectBgImage != _1.BufSuffixSelectBgImage)
+		if (BufSuffixSelectBgImage != p1.BufSuffixSelectBgImage)
 		{
 			return false;
 		}
-		if (DebufPrefixBgImage != _1.DebufPrefixBgImage)
+		if (DebufPrefixBgImage != p1.DebufPrefixBgImage)
 		{
 			return false;
 		}
-		if (DebufSuffixSelectBgImage != _1.DebufSuffixSelectBgImage)
+		if (DebufSuffixSelectBgImage != p1.DebufSuffixSelectBgImage)
 		{
 			return false;
 		}
-		if (HiddenBgImage != _1.HiddenBgImage)
+		if (HiddenBgImage != p1.HiddenBgImage)
 		{
 			return false;
 		}
-		if (HiddenImage != _1.HiddenImage)
+		if (HiddenImage != p1.HiddenImage)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -363,66 +363,66 @@ public sealed class ConfigDataBuddhaAffixEffectGroupInfo : IMessage<ConfigDataBu
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BufBgImage.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(BufBgImage);
+			p1.WriteRawTag(26);
+			p1.WriteString(BufBgImage);
 		}
 		if (BufSelectBgImage.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(BufSelectBgImage);
+			p1.WriteRawTag(34);
+			p1.WriteString(BufSelectBgImage);
 		}
 		if (DebufBgImage.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(DebufBgImage);
+			p1.WriteRawTag(42);
+			p1.WriteString(DebufBgImage);
 		}
 		if (DebufSelectBgImage.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(DebufSelectBgImage);
+			p1.WriteRawTag(50);
+			p1.WriteString(DebufSelectBgImage);
 		}
 		if (BufPrefixBgImage.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(BufPrefixBgImage);
+			p1.WriteRawTag(58);
+			p1.WriteString(BufPrefixBgImage);
 		}
 		if (BufSuffixSelectBgImage.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(BufSuffixSelectBgImage);
+			p1.WriteRawTag(66);
+			p1.WriteString(BufSuffixSelectBgImage);
 		}
 		if (DebufPrefixBgImage.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(DebufPrefixBgImage);
+			p1.WriteRawTag(74);
+			p1.WriteString(DebufPrefixBgImage);
 		}
 		if (DebufSuffixSelectBgImage.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(DebufSuffixSelectBgImage);
+			p1.WriteRawTag(82);
+			p1.WriteString(DebufSuffixSelectBgImage);
 		}
 		if (HiddenBgImage.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(HiddenBgImage);
+			p1.WriteRawTag(90);
+			p1.WriteString(HiddenBgImage);
 		}
 		if (HiddenImage.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(HiddenImage);
+			p1.WriteRawTag(98);
+			p1.WriteString(HiddenImage);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -482,101 +482,101 @@ public sealed class ConfigDataBuddhaAffixEffectGroupInfo : IMessage<ConfigDataBu
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBuddhaAffixEffectGroupInfo _1)
+	public void MergeFrom(ConfigDataBuddhaAffixEffectGroupInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.BufBgImage.Length != 0)
+			if (p1.BufBgImage.Length != 0)
 			{
-				BufBgImage = _1.BufBgImage;
+				BufBgImage = p1.BufBgImage;
 			}
-			if (_1.BufSelectBgImage.Length != 0)
+			if (p1.BufSelectBgImage.Length != 0)
 			{
-				BufSelectBgImage = _1.BufSelectBgImage;
+				BufSelectBgImage = p1.BufSelectBgImage;
 			}
-			if (_1.DebufBgImage.Length != 0)
+			if (p1.DebufBgImage.Length != 0)
 			{
-				DebufBgImage = _1.DebufBgImage;
+				DebufBgImage = p1.DebufBgImage;
 			}
-			if (_1.DebufSelectBgImage.Length != 0)
+			if (p1.DebufSelectBgImage.Length != 0)
 			{
-				DebufSelectBgImage = _1.DebufSelectBgImage;
+				DebufSelectBgImage = p1.DebufSelectBgImage;
 			}
-			if (_1.BufPrefixBgImage.Length != 0)
+			if (p1.BufPrefixBgImage.Length != 0)
 			{
-				BufPrefixBgImage = _1.BufPrefixBgImage;
+				BufPrefixBgImage = p1.BufPrefixBgImage;
 			}
-			if (_1.BufSuffixSelectBgImage.Length != 0)
+			if (p1.BufSuffixSelectBgImage.Length != 0)
 			{
-				BufSuffixSelectBgImage = _1.BufSuffixSelectBgImage;
+				BufSuffixSelectBgImage = p1.BufSuffixSelectBgImage;
 			}
-			if (_1.DebufPrefixBgImage.Length != 0)
+			if (p1.DebufPrefixBgImage.Length != 0)
 			{
-				DebufPrefixBgImage = _1.DebufPrefixBgImage;
+				DebufPrefixBgImage = p1.DebufPrefixBgImage;
 			}
-			if (_1.DebufSuffixSelectBgImage.Length != 0)
+			if (p1.DebufSuffixSelectBgImage.Length != 0)
 			{
-				DebufSuffixSelectBgImage = _1.DebufSuffixSelectBgImage;
+				DebufSuffixSelectBgImage = p1.DebufSuffixSelectBgImage;
 			}
-			if (_1.HiddenBgImage.Length != 0)
+			if (p1.HiddenBgImage.Length != 0)
 			{
-				HiddenBgImage = _1.HiddenBgImage;
+				HiddenBgImage = p1.HiddenBgImage;
 			}
-			if (_1.HiddenImage.Length != 0)
+			if (p1.HiddenImage.Length != 0)
 			{
-				HiddenImage = _1.HiddenImage;
+				HiddenImage = p1.HiddenImage;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				BufBgImage = string.Intern(_1.ReadString());
+				BufBgImage = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				BufSelectBgImage = string.Intern(_1.ReadString());
+				BufSelectBgImage = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				DebufBgImage = string.Intern(_1.ReadString());
+				DebufBgImage = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				DebufSelectBgImage = string.Intern(_1.ReadString());
+				DebufSelectBgImage = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				BufPrefixBgImage = string.Intern(_1.ReadString());
+				BufPrefixBgImage = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				BufSuffixSelectBgImage = string.Intern(_1.ReadString());
+				BufSuffixSelectBgImage = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				DebufPrefixBgImage = string.Intern(_1.ReadString());
+				DebufPrefixBgImage = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				DebufSuffixSelectBgImage = string.Intern(_1.ReadString());
+				DebufSuffixSelectBgImage = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				HiddenBgImage = string.Intern(_1.ReadString());
+				HiddenBgImage = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				HiddenImage = string.Intern(_1.ReadString());
+				HiddenImage = string.Intern(p1.ReadString());
 				break;
 			}
 		}

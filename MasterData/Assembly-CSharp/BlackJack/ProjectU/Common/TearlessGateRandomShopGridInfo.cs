@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateRandomShopGridInfo : TearlessGateGridInfo
 {
 	[CompilerGenerated]
-	private int _0024buA;
+	private int _0024uuA;
 
 	[CompilerGenerated]
-	private List<TearlessGateStoreItem> _0024BuA;
+	private List<TearlessGateStoreItem> _0024UuA;
 
 	public int RandomRuleId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024buA;
+			return _0024uuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024buA = value;
+			_0024uuA = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class TearlessGateRandomShopGridInfo : TearlessGateGridInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BuA;
+			return _0024UuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BuA = value;
+			_0024UuA = value;
 		}
 	}
 

@@ -46,9 +46,9 @@ public sealed class CampBookUIController : UIControllerBase
 
 	private ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -57,7 +57,7 @@ public sealed class CampBookUIController : UIControllerBase
 		SetSingleFuncBtn(m_book1Button, GameFunctionType.GameFunctionType_Diary);
 		SetSingleFuncBtn(m_book2Button, GameFunctionType.GameFunctionType_BambooRoom);
 		SetSingleFuncBtn(m_book3Button, GameFunctionType.GameFunctionType_ShareBook);
-		m_book4Button.SetActiveSafely(_1: false);
+		m_book4Button.SetActiveSafely(p2: false);
 		SetSingleFuncBtn(m_book5Button, GameFunctionType.GameFunctionType_Atlas);
 	}
 
@@ -69,7 +69,7 @@ public sealed class CampBookUIController : UIControllerBase
 			RedPointComponent[] array = componentsInChildren;
 			for (int i = 0; i < array.Length; i++)
 			{
-				array[i]._0024Fpb();
+				array[i]._0024nPb();
 			}
 		}
 	}
@@ -80,15 +80,15 @@ public sealed class CampBookUIController : UIControllerBase
 		m_bookGroup.SetToUIStateExtra("2Book");
 	}
 
-	private void SetSingleFuncBtn(Button _1, GameFunctionType _1)
+	private void SetSingleFuncBtn(Button p1, GameFunctionType p2)
 	{
-		bool flag = m_playerContext.GamePlayer._0024RID(_1);
-		_1.SetActiveSafely(flag);
+		bool p3 = m_playerContext.GamePlayer._0024TJD(p2);
+		p1.SetActiveSafely(p3);
 	}
 
 	public CommonUIStateEffectProcess GetYiJianLuOpenEffectUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_book4OpenEffect, "Book4OpenShow", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_book4OpenEffect, "Book4OpenShow", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 }

@@ -6,10 +6,10 @@ public class SBSectPVPMatchConfirmNetTask : NetWorkTaskBase
 
 	private bool m_agree;
 
-	public SBSectPVPMatchConfirmNetTask(ulong _1, bool _1)
+	public SBSectPVPMatchConfirmNetTask(ulong p1, bool p2)
 	{
-		m_matchInstId = _1;
-		m_agree = _1;
+		m_matchInstId = p1;
+		m_agree = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,9 +29,9 @@ public class SBSectPVPMatchConfirmNetTask : NetWorkTaskBase
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnSBSectBattleMatchConfirmAck(int _1, ulong _1, bool _1)
+	private void OnSBSectBattleMatchConfirmAck(int p1, ulong p2, bool p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

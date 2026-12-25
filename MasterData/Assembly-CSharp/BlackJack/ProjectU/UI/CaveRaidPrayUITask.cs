@@ -42,13 +42,13 @@ public class CaveRaidPrayUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CaveRaidPrayUITask StartTask(MountainEventInfo _1, Action _1, Action _1)
+	public static CaveRaidPrayUITask StartTask(MountainEventInfo p1, Action p2, Action p3)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CaveRaidPrayUITask).Name);
-		uIIntentCustom.SetParam("info", _1);
-		uIIntentCustom.SetParam("actionOnSuccess", _1);
-		uIIntentCustom.SetParam("actionOnFail", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is CaveRaidPrayUITask result))
+		uIIntentCustom.SetParam("info", p1);
+		uIIntentCustom.SetParam("actionOnSuccess", p2);
+		uIIntentCustom.SetParam("actionOnFail", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is CaveRaidPrayUITask result))
 		{
 			Debug.LogError("start CaveRaidPrayUITask error! ");
 			return null;
@@ -56,28 +56,28 @@ public class CaveRaidPrayUITask : UITask
 		return result;
 	}
 
-	public CaveRaidPrayUITask(string _1)
-		: base(_1)
+	public CaveRaidPrayUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_info = _1.GetClassParam<MountainEventInfo>("info");
-		m_actionOnSuccess = _1.GetClassParam<Action>("actionOnSuccess");
-		m_actionOnFail = _1.GetClassParam<Action>("actionOnFail");
+		m_info = p1.GetClassParam<MountainEventInfo>("info");
+		m_actionOnSuccess = p1.GetClassParam<Action>("actionOnSuccess");
+		m_actionOnFail = p1.GetClassParam<Action>("actionOnFail");
 	}
 
 	protected override void InitAllUIControllers()
@@ -134,22 +134,22 @@ public class CaveRaidPrayUITask : UITask
 		}
 	}
 
-	private void OnPrayBtnClicked(int _1)
+	private void OnPrayBtnClicked(int p1)
 	{
-		if (GameStaticVar.gamePlayer._0024lyd().TryGetValue(_1, out var value))
+		if (GameStaticVar.gamePlayer._0024nzd().TryGetValue(p1, out var value))
 		{
 			ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(value);
 			if (configDataActorBufInfo != null)
 			{
-				MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveraidOverridePray), ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDescStrKey)), () =>
+				MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_CaveraidOverridePray), ConfigDataUtils._0024Shb(configDataActorBufInfo.BuffDescStrKey)), () =>
 				{
-					HandlePray(_1);
+					HandlePray(p1);
 				}, null);
 			}
 		}
 		else
 		{
-			HandlePray(_1);
+			HandlePray(p1);
 		}
 	}
 
@@ -157,12 +157,12 @@ public class CaveRaidPrayUITask : UITask
 	{
 	}
 
-	private void HandlePray(int _1)
+	private void HandlePray(int p1)
 	{
-		new MountainPrayNetTask(_1).Start(() =>
+		new MountainPrayNetTask(p1).Start(() =>
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidEnhanceSuccess), ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey)));
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_CaveRaidEnhanceSuccess), ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey)));
 			m_mainCtrl.PlayClose(() =>
 			{
 				Pause();

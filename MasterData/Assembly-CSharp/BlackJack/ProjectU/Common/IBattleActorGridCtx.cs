@@ -2,29 +2,29 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorGridCtx
 {
-	BattleGrid _0024SFC();
+	BattleGrid _0024oGC();
 
-	BattleGrid _0024tFC();
+	BattleGrid _0024OGC();
 
-	BattleGrid _0024TFC();
+	BattleGrid _0024pGC();
 
-	void _0024uFC();
+	void _0024PGC();
 
-	void _0024UFC();
+	void _0024qGC();
 
-	void _0024vFC();
+	void _0024QGC();
 
-	void _0024VFC(BattleGrid _1);
+	void _0024rGC(BattleGrid p1);
 
-	void _0024wFC(BattleGrid _1);
+	void _0024RGC(BattleGrid p1);
 
-	void _0024WFC(BattleGrid _1);
+	void _0024sGC(BattleGrid p1);
 
-	int _0024xFC(int _1);
+	int _0024SGC(int p1);
 
-	int _0024XFC(int _1);
+	int _0024tGC(int p1);
 
-	int _0024yFC(int _1);
+	int _0024TGC(int p1);
 
-	int _0024YFC(int _1);
+	int _0024uGC(int p1);
 }

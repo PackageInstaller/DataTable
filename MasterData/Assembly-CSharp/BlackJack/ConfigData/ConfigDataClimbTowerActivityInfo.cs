@@ -97,15 +97,15 @@ public sealed class ConfigDataClimbTowerActivityInfo : IMessage<ConfigDataClimbT
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataClimbTowerActivityInfo(ConfigDataClimbTowerActivityInfo _1)
+	public ConfigDataClimbTowerActivityInfo(ConfigDataClimbTowerActivityInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		TowerID_ = _1.TowerID_.Clone();
-		MissionList_ = _1.MissionList_.Clone();
-		CutInVideoID_ = _1.CutInVideoID_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		TowerID_ = p1.TowerID_.Clone();
+		MissionList_ = p1.MissionList_.Clone();
+		CutInVideoID_ = p1.CutInVideoID_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class ConfigDataClimbTowerActivityInfo : IMessage<ConfigDataClimbT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataClimbTowerActivityInfo);
+		return Equals(p1 as ConfigDataClimbTowerActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataClimbTowerActivityInfo _1)
+	public bool Equals(ConfigDataClimbTowerActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (!TowerID_.Equals(_1.TowerID_))
+		if (!TowerID_.Equals(p1.TowerID_))
 		{
 			return false;
 		}
-		if (!MissionList_.Equals(_1.MissionList_))
+		if (!MissionList_.Equals(p1.MissionList_))
 		{
 			return false;
 		}
-		if (CutInVideoID != _1.CutInVideoID)
+		if (CutInVideoID != p1.CutInVideoID)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class ConfigDataClimbTowerActivityInfo : IMessage<ConfigDataClimbT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
-		TowerID_.WriteTo(_1, _repeated_TowerID_codec);
-		MissionList_.WriteTo(_1, _repeated_MissionList_codec);
+		TowerID_.WriteTo(p1, _repeated_TowerID_codec);
+		MissionList_.WriteTo(p1, _repeated_MissionList_codec);
 		if (CutInVideoID != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(CutInVideoID);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(CutInVideoID);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,24 +237,24 @@ public sealed class ConfigDataClimbTowerActivityInfo : IMessage<ConfigDataClimbT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataClimbTowerActivityInfo _1)
+	public void MergeFrom(ConfigDataClimbTowerActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Name.Length != 0)
+		if (p1.Name.Length != 0)
 		{
-			Name = _1.Name;
+			Name = p1.Name;
 		}
 		if (TowerID_ == CommonFields.DefaultInts)
 		{
 			TowerID_ = CommonFields.TempInts;
-			TowerID_.Add(_1.TowerID_);
+			TowerID_.Add(p1.TowerID_);
 			if (TowerID_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -266,12 +266,12 @@ public sealed class ConfigDataClimbTowerActivityInfo : IMessage<ConfigDataClimbT
 		}
 		else
 		{
-			TowerID_.Add(_1.TowerID_);
+			TowerID_.Add(p1.TowerID_);
 		}
 		if (MissionList_ == CommonFields.DefaultInts)
 		{
 			MissionList_ = CommonFields.TempInts;
-			MissionList_.Add(_1.MissionList_);
+			MissionList_.Add(p1.MissionList_);
 			if (MissionList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -283,38 +283,38 @@ public sealed class ConfigDataClimbTowerActivityInfo : IMessage<ConfigDataClimbT
 		}
 		else
 		{
-			MissionList_.Add(_1.MissionList_);
+			MissionList_.Add(p1.MissionList_);
 		}
-		if (_1.CutInVideoID != 0)
+		if (p1.CutInVideoID != 0)
 		{
-			CutInVideoID = _1.CutInVideoID;
+			CutInVideoID = p1.CutInVideoID;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 32u:
 			case 34u:
 				if (TowerID_ == CommonFields.DefaultInts)
 				{
 					TowerID_ = CommonFields.TempInts;
-					TowerID_.AddEntriesFrom(_1, _repeated_TowerID_codec);
+					TowerID_.AddEntriesFrom(p1, _repeated_TowerID_codec);
 					if (TowerID_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -326,7 +326,7 @@ public sealed class ConfigDataClimbTowerActivityInfo : IMessage<ConfigDataClimbT
 				}
 				else
 				{
-					TowerID_.AddEntriesFrom(_1, _repeated_TowerID_codec);
+					TowerID_.AddEntriesFrom(p1, _repeated_TowerID_codec);
 				}
 				break;
 			case 40u:
@@ -334,7 +334,7 @@ public sealed class ConfigDataClimbTowerActivityInfo : IMessage<ConfigDataClimbT
 				if (MissionList_ == CommonFields.DefaultInts)
 				{
 					MissionList_ = CommonFields.TempInts;
-					MissionList_.AddEntriesFrom(_1, _repeated_MissionList_codec);
+					MissionList_.AddEntriesFrom(p1, _repeated_MissionList_codec);
 					if (MissionList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -346,11 +346,11 @@ public sealed class ConfigDataClimbTowerActivityInfo : IMessage<ConfigDataClimbT
 				}
 				else
 				{
-					MissionList_.AddEntriesFrom(_1, _repeated_MissionList_codec);
+					MissionList_.AddEntriesFrom(p1, _repeated_MissionList_codec);
 				}
 				break;
 			case 48u:
-				CutInVideoID = _1.ReadInt32();
+				CutInVideoID = p1.ReadInt32();
 				break;
 			}
 		}

@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Guild.Client;
 
 public interface IGuildDataSection : IGuildSelfDataSectionBase
 {
-	void InitFromPB(object _1);
+	void InitFromPB(object p1);
 }

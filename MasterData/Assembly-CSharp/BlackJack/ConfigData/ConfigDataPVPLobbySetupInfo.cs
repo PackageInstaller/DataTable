@@ -23,7 +23,7 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 
 	public const int BattleModesFieldNumber = 4;
 
-	private static readonly FieldCodec<PVPLobbyBattleModeType> _repeated_BattleModes_codec = FieldCodec.ForEnum(34u, (PVPLobbyBattleModeType result) => (int)result, (int result) => (PVPLobbyBattleModeType)result);
+	private static readonly FieldCodec<PVPLobbyBattleModeType> _repeated_BattleModes_codec = FieldCodec.ForEnum(34u, (PVPLobbyBattleModeType p1) => (int)p1, (int p1) => (PVPLobbyBattleModeType)p1);
 
 	private RepeatedField<PVPLobbyBattleModeType> BattleModes_ = CommonFields.DefaultPVPLobbyBattleModeTypes;
 
@@ -263,27 +263,27 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPVPLobbySetupInfo(ConfigDataPVPLobbySetupInfo _1)
+	public ConfigDataPVPLobbySetupInfo(ConfigDataPVPLobbySetupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ESType_ = _1.ESType_;
-		BattleModes_ = _1.BattleModes_.Clone();
-		RoundTotals_ = _1.RoundTotals_.Clone();
-		RoundTimes_ = _1.RoundTimes_.Clone();
-		BackupTimes_ = _1.BackupTimes_.Clone();
-		FormationChars_ = _1.FormationChars_.Clone();
-		IgnoreCharMax_ = _1.IgnoreCharMax_;
-		BattleSceneIds_ = _1.BattleSceneIds_.Clone();
-		RoomNameMax_ = _1.RoomNameMax_;
-		RoomPwdMax_ = _1.RoomPwdMax_;
-		RoomUserNum_ = _1.RoomUserNum_;
-		QueryRoomNum_ = _1.QueryRoomNum_;
-		StartBattleOT_ = _1.StartBattleOT_;
-		LobbyRefreshTime_ = _1.LobbyRefreshTime_;
-		LobbyRoomAutoRefreshTime_ = _1.LobbyRoomAutoRefreshTime_;
-		DefaultSettings_ = _1.DefaultSettings_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ESType_ = p1.ESType_;
+		BattleModes_ = p1.BattleModes_.Clone();
+		RoundTotals_ = p1.RoundTotals_.Clone();
+		RoundTimes_ = p1.RoundTimes_.Clone();
+		BackupTimes_ = p1.BackupTimes_.Clone();
+		FormationChars_ = p1.FormationChars_.Clone();
+		IgnoreCharMax_ = p1.IgnoreCharMax_;
+		BattleSceneIds_ = p1.BattleSceneIds_.Clone();
+		RoomNameMax_ = p1.RoomNameMax_;
+		RoomPwdMax_ = p1.RoomPwdMax_;
+		RoomUserNum_ = p1.RoomUserNum_;
+		QueryRoomNum_ = p1.QueryRoomNum_;
+		StartBattleOT_ = p1.StartBattleOT_;
+		LobbyRefreshTime_ = p1.LobbyRefreshTime_;
+		LobbyRoomAutoRefreshTime_ = p1.LobbyRoomAutoRefreshTime_;
+		DefaultSettings_ = p1.DefaultSettings_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -293,91 +293,91 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPVPLobbySetupInfo);
+		return Equals(p1 as ConfigDataPVPLobbySetupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPVPLobbySetupInfo _1)
+	public bool Equals(ConfigDataPVPLobbySetupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ESType != _1.ESType)
+		if (ESType != p1.ESType)
 		{
 			return false;
 		}
-		if (!BattleModes_.Equals(_1.BattleModes_))
+		if (!BattleModes_.Equals(p1.BattleModes_))
 		{
 			return false;
 		}
-		if (!RoundTotals_.Equals(_1.RoundTotals_))
+		if (!RoundTotals_.Equals(p1.RoundTotals_))
 		{
 			return false;
 		}
-		if (!RoundTimes_.Equals(_1.RoundTimes_))
+		if (!RoundTimes_.Equals(p1.RoundTimes_))
 		{
 			return false;
 		}
-		if (!BackupTimes_.Equals(_1.BackupTimes_))
+		if (!BackupTimes_.Equals(p1.BackupTimes_))
 		{
 			return false;
 		}
-		if (!FormationChars_.Equals(_1.FormationChars_))
+		if (!FormationChars_.Equals(p1.FormationChars_))
 		{
 			return false;
 		}
-		if (IgnoreCharMax != _1.IgnoreCharMax)
+		if (IgnoreCharMax != p1.IgnoreCharMax)
 		{
 			return false;
 		}
-		if (!BattleSceneIds_.Equals(_1.BattleSceneIds_))
+		if (!BattleSceneIds_.Equals(p1.BattleSceneIds_))
 		{
 			return false;
 		}
-		if (RoomNameMax != _1.RoomNameMax)
+		if (RoomNameMax != p1.RoomNameMax)
 		{
 			return false;
 		}
-		if (RoomPwdMax != _1.RoomPwdMax)
+		if (RoomPwdMax != p1.RoomPwdMax)
 		{
 			return false;
 		}
-		if (RoomUserNum != _1.RoomUserNum)
+		if (RoomUserNum != p1.RoomUserNum)
 		{
 			return false;
 		}
-		if (QueryRoomNum != _1.QueryRoomNum)
+		if (QueryRoomNum != p1.QueryRoomNum)
 		{
 			return false;
 		}
-		if (StartBattleOT != _1.StartBattleOT)
+		if (StartBattleOT != p1.StartBattleOT)
 		{
 			return false;
 		}
-		if (LobbyRefreshTime != _1.LobbyRefreshTime)
+		if (LobbyRefreshTime != p1.LobbyRefreshTime)
 		{
 			return false;
 		}
-		if (LobbyRoomAutoRefreshTime != _1.LobbyRoomAutoRefreshTime)
+		if (LobbyRoomAutoRefreshTime != p1.LobbyRoomAutoRefreshTime)
 		{
 			return false;
 		}
-		if (!DefaultSettings_.Equals(_1.DefaultSettings_))
+		if (!DefaultSettings_.Equals(p1.DefaultSettings_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -445,68 +445,68 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)ESType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)ESType);
 		}
-		BattleModes_.WriteTo(_1, _repeated_BattleModes_codec);
-		RoundTotals_.WriteTo(_1, _repeated_RoundTotals_codec);
-		RoundTimes_.WriteTo(_1, _repeated_RoundTimes_codec);
-		BackupTimes_.WriteTo(_1, _repeated_BackupTimes_codec);
-		FormationChars_.WriteTo(_1, _repeated_FormationChars_codec);
+		BattleModes_.WriteTo(p1, _repeated_BattleModes_codec);
+		RoundTotals_.WriteTo(p1, _repeated_RoundTotals_codec);
+		RoundTimes_.WriteTo(p1, _repeated_RoundTimes_codec);
+		BackupTimes_.WriteTo(p1, _repeated_BackupTimes_codec);
+		FormationChars_.WriteTo(p1, _repeated_FormationChars_codec);
 		if (IgnoreCharMax != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(IgnoreCharMax);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(IgnoreCharMax);
 		}
-		BattleSceneIds_.WriteTo(_1, _repeated_BattleSceneIds_codec);
+		BattleSceneIds_.WriteTo(p1, _repeated_BattleSceneIds_codec);
 		if (RoomNameMax != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(RoomNameMax);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(RoomNameMax);
 		}
 		if (RoomPwdMax != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(RoomPwdMax);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(RoomPwdMax);
 		}
 		if (RoomUserNum != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(RoomUserNum);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(RoomUserNum);
 		}
 		if (QueryRoomNum != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(QueryRoomNum);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(QueryRoomNum);
 		}
 		if (StartBattleOT != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(StartBattleOT);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(StartBattleOT);
 		}
 		if (LobbyRefreshTime != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(LobbyRefreshTime);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(LobbyRefreshTime);
 		}
 		if (LobbyRoomAutoRefreshTime != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(LobbyRoomAutoRefreshTime);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(LobbyRoomAutoRefreshTime);
 		}
-		DefaultSettings_.WriteTo(_1, _repeated_DefaultSettings_codec);
+		DefaultSettings_.WriteTo(p1, _repeated_DefaultSettings_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -569,24 +569,24 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPVPLobbySetupInfo _1)
+	public void MergeFrom(ConfigDataPVPLobbySetupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
+		if (p1.ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			ESType = _1.ESType;
+			ESType = p1.ESType;
 		}
 		if (BattleModes_ == CommonFields.DefaultPVPLobbyBattleModeTypes)
 		{
 			BattleModes_ = CommonFields.TempPVPLobbyBattleModeTypes;
-			BattleModes_.Add(_1.BattleModes_);
+			BattleModes_.Add(p1.BattleModes_);
 			if (BattleModes_.Count != 0)
 			{
 				CommonFields.TempPVPLobbyBattleModeTypes = new RepeatedField<PVPLobbyBattleModeType>();
@@ -598,12 +598,12 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 		}
 		else
 		{
-			BattleModes_.Add(_1.BattleModes_);
+			BattleModes_.Add(p1.BattleModes_);
 		}
 		if (RoundTotals_ == CommonFields.DefaultInts)
 		{
 			RoundTotals_ = CommonFields.TempInts;
-			RoundTotals_.Add(_1.RoundTotals_);
+			RoundTotals_.Add(p1.RoundTotals_);
 			if (RoundTotals_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -615,12 +615,12 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 		}
 		else
 		{
-			RoundTotals_.Add(_1.RoundTotals_);
+			RoundTotals_.Add(p1.RoundTotals_);
 		}
 		if (RoundTimes_ == CommonFields.DefaultInts)
 		{
 			RoundTimes_ = CommonFields.TempInts;
-			RoundTimes_.Add(_1.RoundTimes_);
+			RoundTimes_.Add(p1.RoundTimes_);
 			if (RoundTimes_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -632,12 +632,12 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 		}
 		else
 		{
-			RoundTimes_.Add(_1.RoundTimes_);
+			RoundTimes_.Add(p1.RoundTimes_);
 		}
 		if (BackupTimes_ == CommonFields.DefaultInts)
 		{
 			BackupTimes_ = CommonFields.TempInts;
-			BackupTimes_.Add(_1.BackupTimes_);
+			BackupTimes_.Add(p1.BackupTimes_);
 			if (BackupTimes_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -649,12 +649,12 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 		}
 		else
 		{
-			BackupTimes_.Add(_1.BackupTimes_);
+			BackupTimes_.Add(p1.BackupTimes_);
 		}
 		if (FormationChars_ == CommonFields.DefaultInts)
 		{
 			FormationChars_ = CommonFields.TempInts;
-			FormationChars_.Add(_1.FormationChars_);
+			FormationChars_.Add(p1.FormationChars_);
 			if (FormationChars_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -666,16 +666,16 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 		}
 		else
 		{
-			FormationChars_.Add(_1.FormationChars_);
+			FormationChars_.Add(p1.FormationChars_);
 		}
-		if (_1.IgnoreCharMax != 0)
+		if (p1.IgnoreCharMax != 0)
 		{
-			IgnoreCharMax = _1.IgnoreCharMax;
+			IgnoreCharMax = p1.IgnoreCharMax;
 		}
 		if (BattleSceneIds_ == CommonFields.DefaultInts)
 		{
 			BattleSceneIds_ = CommonFields.TempInts;
-			BattleSceneIds_.Add(_1.BattleSceneIds_);
+			BattleSceneIds_.Add(p1.BattleSceneIds_);
 			if (BattleSceneIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -687,40 +687,40 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 		}
 		else
 		{
-			BattleSceneIds_.Add(_1.BattleSceneIds_);
+			BattleSceneIds_.Add(p1.BattleSceneIds_);
 		}
-		if (_1.RoomNameMax != 0)
+		if (p1.RoomNameMax != 0)
 		{
-			RoomNameMax = _1.RoomNameMax;
+			RoomNameMax = p1.RoomNameMax;
 		}
-		if (_1.RoomPwdMax != 0)
+		if (p1.RoomPwdMax != 0)
 		{
-			RoomPwdMax = _1.RoomPwdMax;
+			RoomPwdMax = p1.RoomPwdMax;
 		}
-		if (_1.RoomUserNum != 0)
+		if (p1.RoomUserNum != 0)
 		{
-			RoomUserNum = _1.RoomUserNum;
+			RoomUserNum = p1.RoomUserNum;
 		}
-		if (_1.QueryRoomNum != 0)
+		if (p1.QueryRoomNum != 0)
 		{
-			QueryRoomNum = _1.QueryRoomNum;
+			QueryRoomNum = p1.QueryRoomNum;
 		}
-		if (_1.StartBattleOT != 0)
+		if (p1.StartBattleOT != 0)
 		{
-			StartBattleOT = _1.StartBattleOT;
+			StartBattleOT = p1.StartBattleOT;
 		}
-		if (_1.LobbyRefreshTime != 0)
+		if (p1.LobbyRefreshTime != 0)
 		{
-			LobbyRefreshTime = _1.LobbyRefreshTime;
+			LobbyRefreshTime = p1.LobbyRefreshTime;
 		}
-		if (_1.LobbyRoomAutoRefreshTime != 0)
+		if (p1.LobbyRoomAutoRefreshTime != 0)
 		{
-			LobbyRoomAutoRefreshTime = _1.LobbyRoomAutoRefreshTime;
+			LobbyRoomAutoRefreshTime = p1.LobbyRoomAutoRefreshTime;
 		}
 		if (DefaultSettings_ == CommonFields.DefaultSettingss)
 		{
 			DefaultSettings_ = CommonFields.TempSettingss;
-			DefaultSettings_.Add(_1.DefaultSettings_);
+			DefaultSettings_.Add(p1.DefaultSettings_);
 			if (DefaultSettings_.Count != 0)
 			{
 				CommonFields.TempSettingss = new RepeatedField<Settings>();
@@ -732,34 +732,34 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 		}
 		else
 		{
-			DefaultSettings_.Add(_1.DefaultSettings_);
+			DefaultSettings_.Add(p1.DefaultSettings_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ESType_ = (EquipSeparatorType)_1.ReadEnum();
+				ESType_ = (EquipSeparatorType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (BattleModes_ == CommonFields.DefaultPVPLobbyBattleModeTypes)
 				{
 					BattleModes_ = CommonFields.TempPVPLobbyBattleModeTypes;
-					BattleModes_.AddEntriesFrom(_1, _repeated_BattleModes_codec);
+					BattleModes_.AddEntriesFrom(p1, _repeated_BattleModes_codec);
 					if (BattleModes_.Count != 0)
 					{
 						CommonFields.TempPVPLobbyBattleModeTypes = new RepeatedField<PVPLobbyBattleModeType>();
@@ -771,7 +771,7 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 				}
 				else
 				{
-					BattleModes_.AddEntriesFrom(_1, _repeated_BattleModes_codec);
+					BattleModes_.AddEntriesFrom(p1, _repeated_BattleModes_codec);
 				}
 				break;
 			case 40u:
@@ -779,7 +779,7 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 				if (RoundTotals_ == CommonFields.DefaultInts)
 				{
 					RoundTotals_ = CommonFields.TempInts;
-					RoundTotals_.AddEntriesFrom(_1, _repeated_RoundTotals_codec);
+					RoundTotals_.AddEntriesFrom(p1, _repeated_RoundTotals_codec);
 					if (RoundTotals_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -791,7 +791,7 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 				}
 				else
 				{
-					RoundTotals_.AddEntriesFrom(_1, _repeated_RoundTotals_codec);
+					RoundTotals_.AddEntriesFrom(p1, _repeated_RoundTotals_codec);
 				}
 				break;
 			case 48u:
@@ -799,7 +799,7 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 				if (RoundTimes_ == CommonFields.DefaultInts)
 				{
 					RoundTimes_ = CommonFields.TempInts;
-					RoundTimes_.AddEntriesFrom(_1, _repeated_RoundTimes_codec);
+					RoundTimes_.AddEntriesFrom(p1, _repeated_RoundTimes_codec);
 					if (RoundTimes_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -811,7 +811,7 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 				}
 				else
 				{
-					RoundTimes_.AddEntriesFrom(_1, _repeated_RoundTimes_codec);
+					RoundTimes_.AddEntriesFrom(p1, _repeated_RoundTimes_codec);
 				}
 				break;
 			case 56u:
@@ -819,7 +819,7 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 				if (BackupTimes_ == CommonFields.DefaultInts)
 				{
 					BackupTimes_ = CommonFields.TempInts;
-					BackupTimes_.AddEntriesFrom(_1, _repeated_BackupTimes_codec);
+					BackupTimes_.AddEntriesFrom(p1, _repeated_BackupTimes_codec);
 					if (BackupTimes_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -831,7 +831,7 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 				}
 				else
 				{
-					BackupTimes_.AddEntriesFrom(_1, _repeated_BackupTimes_codec);
+					BackupTimes_.AddEntriesFrom(p1, _repeated_BackupTimes_codec);
 				}
 				break;
 			case 64u:
@@ -839,7 +839,7 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 				if (FormationChars_ == CommonFields.DefaultInts)
 				{
 					FormationChars_ = CommonFields.TempInts;
-					FormationChars_.AddEntriesFrom(_1, _repeated_FormationChars_codec);
+					FormationChars_.AddEntriesFrom(p1, _repeated_FormationChars_codec);
 					if (FormationChars_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -851,18 +851,18 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 				}
 				else
 				{
-					FormationChars_.AddEntriesFrom(_1, _repeated_FormationChars_codec);
+					FormationChars_.AddEntriesFrom(p1, _repeated_FormationChars_codec);
 				}
 				break;
 			case 72u:
-				IgnoreCharMax = _1.ReadInt32();
+				IgnoreCharMax = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
 				if (BattleSceneIds_ == CommonFields.DefaultInts)
 				{
 					BattleSceneIds_ = CommonFields.TempInts;
-					BattleSceneIds_.AddEntriesFrom(_1, _repeated_BattleSceneIds_codec);
+					BattleSceneIds_.AddEntriesFrom(p1, _repeated_BattleSceneIds_codec);
 					if (BattleSceneIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -874,35 +874,35 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 				}
 				else
 				{
-					BattleSceneIds_.AddEntriesFrom(_1, _repeated_BattleSceneIds_codec);
+					BattleSceneIds_.AddEntriesFrom(p1, _repeated_BattleSceneIds_codec);
 				}
 				break;
 			case 88u:
-				RoomNameMax = _1.ReadInt32();
+				RoomNameMax = p1.ReadInt32();
 				break;
 			case 96u:
-				RoomPwdMax = _1.ReadInt32();
+				RoomPwdMax = p1.ReadInt32();
 				break;
 			case 104u:
-				RoomUserNum = _1.ReadInt32();
+				RoomUserNum = p1.ReadInt32();
 				break;
 			case 112u:
-				QueryRoomNum = _1.ReadInt32();
+				QueryRoomNum = p1.ReadInt32();
 				break;
 			case 120u:
-				StartBattleOT = _1.ReadInt32();
+				StartBattleOT = p1.ReadInt32();
 				break;
 			case 128u:
-				LobbyRefreshTime = _1.ReadInt32();
+				LobbyRefreshTime = p1.ReadInt32();
 				break;
 			case 136u:
-				LobbyRoomAutoRefreshTime = _1.ReadInt32();
+				LobbyRoomAutoRefreshTime = p1.ReadInt32();
 				break;
 			case 146u:
 				if (DefaultSettings_ == CommonFields.DefaultSettingss)
 				{
 					DefaultSettings_ = CommonFields.TempSettingss;
-					DefaultSettings_.AddEntriesFrom(_1, _repeated_DefaultSettings_codec);
+					DefaultSettings_.AddEntriesFrom(p1, _repeated_DefaultSettings_codec);
 					if (DefaultSettings_.Count != 0)
 					{
 						CommonFields.TempSettingss = new RepeatedField<Settings>();
@@ -914,7 +914,7 @@ public sealed class ConfigDataPVPLobbySetupInfo : IMessage<ConfigDataPVPLobbySet
 				}
 				else
 				{
-					DefaultSettings_.AddEntriesFrom(_1, _repeated_DefaultSettings_codec);
+					DefaultSettings_.AddEntriesFrom(p1, _repeated_DefaultSettings_codec);
 				}
 				break;
 			}

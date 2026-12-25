@@ -122,16 +122,16 @@ public sealed class GuildBattleDataSectionNtf : IMessage<GuildBattleDataSectionN
 	}
 
 	[DebuggerNonUserCode]
-	public GuildBattleDataSectionNtf(GuildBattleDataSectionNtf _1)
+	public GuildBattleDataSectionNtf(GuildBattleDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		LastSetDefFormation_ = ((_1.LastSetDefFormation_ != null) ? _1.LastSetDefFormation_.Clone() : null);
-		CurAttackBattleInfo_ = ((_1.CurAttackBattleInfo_ != null) ? _1.CurAttackBattleInfo_.Clone() : null);
-		CurPVEBattleInfo_ = ((_1.CurPVEBattleInfo_ != null) ? _1.CurPVEBattleInfo_.Clone() : null);
-		SweepStorageCount_ = _1.SweepStorageCount_;
-		FinishPveLevelInfos_ = _1.FinishPveLevelInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		LastSetDefFormation_ = ((p1.LastSetDefFormation_ != null) ? p1.LastSetDefFormation_.Clone() : null);
+		CurAttackBattleInfo_ = ((p1.CurAttackBattleInfo_ != null) ? p1.CurAttackBattleInfo_.Clone() : null);
+		CurPVEBattleInfo_ = ((p1.CurPVEBattleInfo_ != null) ? p1.CurPVEBattleInfo_.Clone() : null);
+		SweepStorageCount_ = p1.SweepStorageCount_;
+		FinishPveLevelInfos_ = p1.FinishPveLevelInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class GuildBattleDataSectionNtf : IMessage<GuildBattleDataSectionN
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildBattleDataSectionNtf);
+		return Equals(p1 as GuildBattleDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildBattleDataSectionNtf _1)
+	public bool Equals(GuildBattleDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!object.Equals(LastSetDefFormation, _1.LastSetDefFormation))
+		if (!object.Equals(LastSetDefFormation, p1.LastSetDefFormation))
 		{
 			return false;
 		}
-		if (!object.Equals(CurAttackBattleInfo, _1.CurAttackBattleInfo))
+		if (!object.Equals(CurAttackBattleInfo, p1.CurAttackBattleInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(CurPVEBattleInfo, _1.CurPVEBattleInfo))
+		if (!object.Equals(CurPVEBattleInfo, p1.CurPVEBattleInfo))
 		{
 			return false;
 		}
-		if (SweepStorageCount != _1.SweepStorageCount)
+		if (SweepStorageCount != p1.SweepStorageCount)
 		{
 			return false;
 		}
-		if (!FinishPveLevelInfos.Equals(_1.FinishPveLevelInfos))
+		if (!FinishPveLevelInfos.Equals(p1.FinishPveLevelInfos))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class GuildBattleDataSectionNtf : IMessage<GuildBattleDataSectionN
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (LastSetDefFormation_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(LastSetDefFormation);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(LastSetDefFormation);
 		}
 		if (CurAttackBattleInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(CurAttackBattleInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(CurAttackBattleInfo);
 		}
 		if (CurPVEBattleInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(CurPVEBattleInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(CurPVEBattleInfo);
 		}
 		if (SweepStorageCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SweepStorageCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SweepStorageCount);
 		}
-		FinishPveLevelInfos_.WriteTo(_1, _map_FinishPveLevelInfos_codec);
+		FinishPveLevelInfos_.WriteTo(p1, _map_FinishPveLevelInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,88 +290,88 @@ public sealed class GuildBattleDataSectionNtf : IMessage<GuildBattleDataSectionN
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildBattleDataSectionNtf _1)
+	public void MergeFrom(GuildBattleDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		if (_1.LastSetDefFormation_ != null)
+		if (p1.LastSetDefFormation_ != null)
 		{
 			if (LastSetDefFormation_ == null)
 			{
 				LastSetDefFormation_ = new ProGuildBattleSetDefFormationInfo();
 			}
-			LastSetDefFormation.MergeFrom(_1.LastSetDefFormation);
+			LastSetDefFormation.MergeFrom(p1.LastSetDefFormation);
 		}
-		if (_1.CurAttackBattleInfo_ != null)
+		if (p1.CurAttackBattleInfo_ != null)
 		{
 			if (CurAttackBattleInfo_ == null)
 			{
 				CurAttackBattleInfo_ = new ProGuildBattleAttackBattleInfo();
 			}
-			CurAttackBattleInfo.MergeFrom(_1.CurAttackBattleInfo);
+			CurAttackBattleInfo.MergeFrom(p1.CurAttackBattleInfo);
 		}
-		if (_1.CurPVEBattleInfo_ != null)
+		if (p1.CurPVEBattleInfo_ != null)
 		{
 			if (CurPVEBattleInfo_ == null)
 			{
 				CurPVEBattleInfo_ = new ProGuildBattlePVEBattleInfo();
 			}
-			CurPVEBattleInfo.MergeFrom(_1.CurPVEBattleInfo);
+			CurPVEBattleInfo.MergeFrom(p1.CurPVEBattleInfo);
 		}
-		if (_1.SweepStorageCount != 0)
+		if (p1.SweepStorageCount != 0)
 		{
-			SweepStorageCount = _1.SweepStorageCount;
+			SweepStorageCount = p1.SweepStorageCount;
 		}
-		FinishPveLevelInfos_.Add(_1.FinishPveLevelInfos_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		FinishPveLevelInfos_.Add(p1.FinishPveLevelInfos_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
 				if (LastSetDefFormation_ == null)
 				{
 					LastSetDefFormation_ = new ProGuildBattleSetDefFormationInfo();
 				}
-				_1.ReadMessage(LastSetDefFormation_);
+				p1.ReadMessage(LastSetDefFormation_);
 				break;
 			case 26u:
 				if (CurAttackBattleInfo_ == null)
 				{
 					CurAttackBattleInfo_ = new ProGuildBattleAttackBattleInfo();
 				}
-				_1.ReadMessage(CurAttackBattleInfo_);
+				p1.ReadMessage(CurAttackBattleInfo_);
 				break;
 			case 34u:
 				if (CurPVEBattleInfo_ == null)
 				{
 					CurPVEBattleInfo_ = new ProGuildBattlePVEBattleInfo();
 				}
-				_1.ReadMessage(CurPVEBattleInfo_);
+				p1.ReadMessage(CurPVEBattleInfo_);
 				break;
 			case 40u:
-				SweepStorageCount = _1.ReadInt32();
+				SweepStorageCount = p1.ReadInt32();
 				break;
 			case 50u:
-				FinishPveLevelInfos_.AddEntriesFrom(_1, _map_FinishPveLevelInfos_codec);
+				FinishPveLevelInfos_.AddEntriesFrom(p1, _map_FinishPveLevelInfos_codec);
 				break;
 			}
 		}

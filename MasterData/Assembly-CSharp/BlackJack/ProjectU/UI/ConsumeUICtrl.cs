@@ -34,30 +34,30 @@ public class ConsumeUICtrl : UIControllerBase
 	{
 	}
 
-	public void Show(BagItem _1, bool _1, int _1)
+	public void Show(BagItem p1, bool p2, int p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			mCostTxt.text = "";
 			muiBtnStateCtrl.SetToUIStateExtra("Grey");
-			if (_1 > 0)
+			if (p3 > 0)
 			{
-				mUnLoadBtn.SetActiveSafely(_1: true);
-				mBtn.SetActiveSafely(_1: false);
+				mUnLoadBtn.SetActiveSafely(p2: true);
+				mBtn.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				mUnLoadBtn.SetActiveSafely(_1: false);
-				mBtn.SetActiveSafely(_1: true);
+				mUnLoadBtn.SetActiveSafely(p2: false);
+				mBtn.SetActiveSafely(p2: true);
 			}
 			return;
 		}
-		mBtn.SetActiveSafely(_1: true);
-		mUnLoadBtn.SetActiveSafely(_1: false);
-		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1.m_itemId);
+		mBtn.SetActiveSafely(p2: true);
+		mUnLoadBtn.SetActiveSafely(p2: false);
+		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(p1.m_itemId);
 		_ = GameManager.Instance.PlayerContext;
 		string text = UIUtility.AddColorTag(configDataEnchantmentScrollInfo.MoneyCost.ToString(), Color.white);
-		if (!_1 || !GameStaticVar.gamePlayer._0024PjD(CurrencyType.CurrencyType_Gold, configDataEnchantmentScrollInfo.MoneyCost))
+		if (!p2 || !GameStaticVar.gamePlayer._0024RkD(CurrencyType.CurrencyType_Gold, configDataEnchantmentScrollInfo.MoneyCost))
 		{
 			text = UIUtility.AddColorTag(configDataEnchantmentScrollInfo.MoneyCost.ToString(), UIUtility.ColorYellow);
 			muiBtnStateCtrl.SetToUIStateExtra("Grey");

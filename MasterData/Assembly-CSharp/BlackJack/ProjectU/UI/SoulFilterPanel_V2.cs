@@ -54,13 +54,13 @@ public class SoulFilterPanel_V2 : UIControllerBase
 
 	public SoulFilterPlanUIData FilterPlanData { get; private set; }
 
-	public static SoulFilterPanel_V2 CreateCtrl(Transform _1, bool _1 = false)
+	public static SoulFilterPanel_V2 CreateCtrl(Transform p1, bool p2 = false)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_SoulFilterPanelV2Prefab), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_SoulFilterPanelV2Prefab), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		SoulFilterPanel_V2 soulFilterPanel_V = GameObjectUtility.AddControllerToGameObject<SoulFilterPanel_V2>(gameObject);
-		soulFilterPanel_V.SetFilterPattern(_1);
+		soulFilterPanel_V.SetFilterPattern(p2);
 		return soulFilterPanel_V;
 	}
 
@@ -73,7 +73,7 @@ public class SoulFilterPanel_V2 : UIControllerBase
 		m_filterCtrl.OnFilterChange = null;
 	}
 
-	private void SetFilterPattern(bool _1)
+	private void SetFilterPattern(bool p1)
 	{
 		List<SoulFilterPlanKey> list = new List<SoulFilterPlanKey>
 		{
@@ -102,7 +102,7 @@ public class SoulFilterPanel_V2 : UIControllerBase
 			SoulFilterPlanKey.SoulFilterPlanKey_PropFBDmg,
 			SoulFilterPlanKey.SoulFilterPlanKey_PropCount
 		};
-		if (_1)
+		if (p1)
 		{
 			list.Remove(SoulFilterPlanKey.SoulFilterPlanKey_Sort);
 			list.Remove(SoulFilterPlanKey.SoulFilterPlanKey_Part);
@@ -124,9 +124,9 @@ public class SoulFilterPanel_V2 : UIControllerBase
 		mbShow = true;
 	}
 
-	public void Close(bool _1)
+	public void Close(bool p1)
 	{
-		m_stateCtrl.SetToUIStateExtra("Close", _1);
+		m_stateCtrl.SetToUIStateExtra("Close", p1);
 		mbShow = false;
 	}
 
@@ -146,8 +146,8 @@ public class SoulFilterPanel_V2 : UIControllerBase
 		m_filterCtrl.UpdateView(FilterPlanData);
 	}
 
-	public void SetFilterData(Dictionary<uint, byte> _1)
+	public void SetFilterData(Dictionary<uint, byte> p1)
 	{
-		FilterPlanData.SetFilterValues(_1);
+		FilterPlanData.SetFilterValues(p1);
 	}
 }

@@ -78,13 +78,13 @@ public sealed class EquipSeparatorJewelryPlanApplyReq : IMessage<EquipSeparatorJ
 	}
 
 	[DebuggerNonUserCode]
-	public EquipSeparatorJewelryPlanApplyReq(EquipSeparatorJewelryPlanApplyReq _1)
+	public EquipSeparatorJewelryPlanApplyReq(EquipSeparatorJewelryPlanApplyReq p1)
 		: this()
 	{
-		ESType_ = _1.ESType_;
-		CharId_ = _1.CharId_;
-		JewelryIndex_ = _1.JewelryIndex_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ESType_ = p1.ESType_;
+		CharId_ = p1.CharId_;
+		JewelryIndex_ = p1.JewelryIndex_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class EquipSeparatorJewelryPlanApplyReq : IMessage<EquipSeparatorJ
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as EquipSeparatorJewelryPlanApplyReq);
+		return Equals(p1 as EquipSeparatorJewelryPlanApplyReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(EquipSeparatorJewelryPlanApplyReq _1)
+	public bool Equals(EquipSeparatorJewelryPlanApplyReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ESType != _1.ESType)
+		if (ESType != p1.ESType)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (JewelryIndex != _1.JewelryIndex)
+		if (JewelryIndex != p1.JewelryIndex)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class EquipSeparatorJewelryPlanApplyReq : IMessage<EquipSeparatorJ
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ESType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ESType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ESType);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CharId);
 		}
 		if (JewelryIndex != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(JewelryIndex);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(JewelryIndex);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class EquipSeparatorJewelryPlanApplyReq : IMessage<EquipSeparatorJ
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(EquipSeparatorJewelryPlanApplyReq _1)
+	public void MergeFrom(EquipSeparatorJewelryPlanApplyReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ESType != 0)
+			if (p1.ESType != 0)
 			{
-				ESType = _1.ESType;
+				ESType = p1.ESType;
 			}
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.JewelryIndex != 0)
+			if (p1.JewelryIndex != 0)
 			{
-				JewelryIndex = _1.JewelryIndex;
+				JewelryIndex = p1.JewelryIndex;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ESType = _1.ReadInt32();
+				ESType = p1.ReadInt32();
 				break;
 			case 24u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 32u:
-				JewelryIndex = _1.ReadInt32();
+				JewelryIndex = p1.ReadInt32();
 				break;
 			}
 		}

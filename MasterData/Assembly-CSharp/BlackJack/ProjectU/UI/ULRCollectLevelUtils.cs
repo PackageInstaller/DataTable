@@ -12,20 +12,20 @@ public static class ULRCollectLevelUtils
 		return OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_GreenSnake);
 	}
 
-	public static bool IsActivityOpen(bool _1 = false)
+	public static bool IsActivityOpen(bool p1 = false)
 	{
 		ILBOperationalActivityBase activityInfo = GetActivityInfo();
 		if (activityInfo == null)
 		{
 			return false;
 		}
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_GreenSnake, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_GreenSnake, p1))
 		{
 			return false;
 		}
-		if (!activityInfo._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (!activityInfo._0024ike(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
@@ -34,11 +34,11 @@ public static class ULRCollectLevelUtils
 		return true;
 	}
 
-	public static int GetBoxIdByUnrealSeaSettingId(int _1)
+	public static int GetBoxIdByUnrealSeaSettingId(int p1)
 	{
 		foreach (ConfigDataULRBoxInfo value in ConfigDataLoader.Instance.GetAllConfigDataULRBoxInfo().Values)
 		{
-			if (value.GetRelatedUnrealSeaSetting() == _1)
+			if (value.GetRelatedUnrealSeaSetting() == p1)
 			{
 				return value.ID;
 			}
@@ -46,11 +46,11 @@ public static class ULRCollectLevelUtils
 		return 0;
 	}
 
-	public static int GetUnrealSeaSettingIdByActivityId(int _1)
+	public static int GetUnrealSeaSettingIdByActivityId(int p1)
 	{
 		foreach (ConfigDataUnrealSeaSetting value in ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaSetting().Values)
 		{
-			if (value.ActivityID == _1)
+			if (value.ActivityID == p1)
 			{
 				return value.ID;
 			}
@@ -58,28 +58,28 @@ public static class ULRCollectLevelUtils
 		return 0;
 	}
 
-	public static bool HasRedPoint(int _1, int _1, bool _1)
+	public static bool HasRedPoint(int p1, int p2, bool p3)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024PzD(_1, _1, out _2))
+		int p4 = 0;
+		if (!GameStaticVar.gamePlayer._0024Rae(p1, p2, out p4))
 		{
 			return false;
 		}
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p2);
 		if (configDataUnrealSeaInfo.BattleSectionId != 0)
 		{
 			bool result = false;
 			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(configDataUnrealSeaInfo.BattleSectionId);
 			for (ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel); configDataUnrealSeaLevelInfo != null; configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaLevelInfo.Next))
 			{
-				bool flag = GameStaticVar.gamePlayer._0024OzD(_1);
-				if ((configDataUnrealSeaLevelInfo.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario && !flag) || (_1 && !flag))
+				bool flag = GameStaticVar.gamePlayer._0024Qae(p2);
+				if ((configDataUnrealSeaLevelInfo.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario && !flag) || (p3 && !flag))
 				{
 					result = true;
 				}
 			}
 			return result;
 		}
-		return GameStaticVar.gamePlayer._0024OzD(_1);
+		return GameStaticVar.gamePlayer._0024Qae(p2);
 	}
 }

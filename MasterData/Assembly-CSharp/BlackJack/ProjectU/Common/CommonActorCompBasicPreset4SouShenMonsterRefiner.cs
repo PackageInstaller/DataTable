@@ -6,12 +6,12 @@ namespace BlackJack.ProjectU.Common;
 
 public class CommonActorCompBasicPreset4SouShenMonsterRefiner : CommonActorCompBasicPreset
 {
-	public CommonActorCompBasicPreset4SouShenMonsterRefiner(ICommonActorCompOwner _1, ICommonActorBasicDataContainer _1, Dictionary<PropertiesId, Fix64> _1)
-		: base(_1, _1, _1)
+	public CommonActorCompBasicPreset4SouShenMonsterRefiner(ICommonActorCompOwner p1, ICommonActorBasicDataContainer p2, Dictionary<PropertiesId, Fix64> p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	public override IEnumerable<int> _0024lnC()
+	public override IEnumerable<int> _0024JoC()
 	{
 		return EnumerableEmptyRefs.EmptyInts;
 	}

@@ -118,17 +118,17 @@ public class ActivityVoteUICtrl : UIControllerBase
 		m_voteItemConfig = null;
 	}
 
-	public void OpenInfo(ILBOperationalActivityBase _1)
+	public void OpenInfo(ILBOperationalActivityBase p1)
 	{
-		m_activityInfo = _1;
-		int p = m_activityInfo._0024QIe().OperationalActivityParms.get_Item(0).P1;
-		m_voteEntryConfig = ConfigDataLoader.Instance.GetConfigDataVoteEntryInfo(p);
+		m_activityInfo = p1;
+		int p2 = m_activityInfo._0024Fke().OperationalActivityParms.get_Item(0).P1;
+		m_voteEntryConfig = ConfigDataLoader.Instance.GetConfigDataVoteEntryInfo(p2);
 		m_voteItemConfig = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_voteEntryConfig.VoteItemId);
-		m_voteEntryInfo = GameStaticVar.gamePlayer._0024gFe(m_voteEntryConfig.ID);
+		m_voteEntryInfo = GameStaticVar.gamePlayer._0024QGe(m_voteEntryConfig.ID);
 		UpdateStaticInfo();
 	}
 
-	public void UpdateInfo(ILBOperationalActivityBase _1)
+	public void UpdateInfo(ILBOperationalActivityBase p1)
 	{
 		UpdateTicketGetBtn();
 		UpdateVoteCurrency();
@@ -147,18 +147,18 @@ public class ActivityVoteUICtrl : UIControllerBase
 
 	private void UpdateStaticInfo()
 	{
-		m_unlockDescText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelReachTip), m_voteEntryConfig.VoteLevel));
+		m_unlockDescText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelReachTip), m_voteEntryConfig.VoteLevel));
 		m_currencyGetNumTxt.SetTextSafely(m_voteEntryConfig.InitVoteNum);
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouTip8);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_HuanShouTip8);
 		text += " {3:D2}:{4:D2}";
 		DateTime startTimeDT = m_voteEntryConfig.StartTimeDT;
 		DateTime voteEndTimeDT = m_voteEntryConfig.VoteEndTimeDT;
 		DateTime endTimeDT = m_voteEntryConfig.EndTimeDT;
 		string arg = string.Format(text, startTimeDT.Year, startTimeDT.Month, startTimeDT.Day, startTimeDT.TimeOfDay.Hours, startTimeDT.TimeOfDay.Minutes);
 		string arg2 = string.Format(text, voteEndTimeDT.Year, voteEndTimeDT.Month, voteEndTimeDT.Day, voteEndTimeDT.TimeOfDay.Hours, voteEndTimeDT.TimeOfDay.Minutes);
-		m_voteTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_VoteTimeTip), arg, arg2));
+		m_voteTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_VoteTimeTip), arg, arg2));
 		arg2 = string.Format(text, endTimeDT.Year, endTimeDT.Month, endTimeDT.Day, endTimeDT.TimeOfDay.Hours, endTimeDT.TimeOfDay.Minutes);
-		m_voteResultTimeTxt.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_VoteCheckTimeTip), arg, arg2));
+		m_voteResultTimeTxt.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_VoteCheckTimeTip), arg, arg2));
 		m_voteItemName.SetTextSafely(m_voteItemConfig.ItemName);
 		Sprite sprite = AssetUtility.GetSprite(m_voteItemConfig.ItemIcon);
 		m_voteItemIcon.sprite = sprite;
@@ -166,23 +166,23 @@ public class ActivityVoteUICtrl : UIControllerBase
 		m_iconImage.sprite = sprite;
 	}
 
-	private void VoteChangeBack(int _1, int _1, int _1)
+	private void VoteChangeBack(int p1, int p2, int p3)
 	{
-		if (VoteHasEnd() || (m_leftVoteNum <= 0 && _1 > 0) || (m_leftVoteNum >= m_maxVoteNum && _1 < 0))
+		if (VoteHasEnd() || (m_leftVoteNum <= 0 && p2 > 0) || (m_leftVoteNum >= m_maxVoteNum && p2 < 0))
 		{
 			return;
 		}
-		m_leftVoteNum -= _1;
+		m_leftVoteNum -= p2;
 		int num = 0;
 		ActivityVoteItemUICtrl[] voteCtrls = m_voteCtrls;
 		foreach (ActivityVoteItemUICtrl activityVoteItemUICtrl in voteCtrls)
 		{
-			int num2 = activityVoteItemUICtrl.VoteNum;
-			if (_1 == activityVoteItemUICtrl.VoteItemId)
+			int p4 = activityVoteItemUICtrl.VoteNum;
+			if (p1 == activityVoteItemUICtrl.VoteItemId)
 			{
-				num2 = _1 + activityVoteItemUICtrl.VoteNum;
+				p4 = p2 + activityVoteItemUICtrl.VoteNum;
 			}
-			activityVoteItemUICtrl.UpdateInfo(activityVoteItemUICtrl.VoteItemId, num2, m_leftVoteNum, VoteHasEnd());
+			activityVoteItemUICtrl.UpdateInfo(activityVoteItemUICtrl.VoteItemId, p4, m_leftVoteNum, VoteHasEnd());
 			num += activityVoteItemUICtrl.VoteNum;
 		}
 		m_currencyText.SetTextSafely(m_leftVoteNum);
@@ -192,16 +192,16 @@ public class ActivityVoteUICtrl : UIControllerBase
 
 	private void UpdateTicketGetBtn()
 	{
-		string text = "Normal";
+		string p = "Normal";
 		if (m_voteEntryInfo.HasVotePoint)
 		{
-			text = "Got";
+			p = "Got";
 		}
-		else if (GameStaticVar.gamePlayer._0024uiD() < m_voteEntryConfig.VoteLevel)
+		else if (GameStaticVar.gamePlayer._0024wjD() < m_voteEntryConfig.VoteLevel)
 		{
-			text = "Gray";
+			p = "Gray";
 		}
-		m_getBtnState.SetToUIStateExtra(text);
+		m_getBtnState.SetToUIStateExtra(p);
 	}
 
 	private void OnGetItemClick()
@@ -210,9 +210,9 @@ public class ActivityVoteUICtrl : UIControllerBase
 		{
 			new ActivityVoteGetChipNetTask(m_voteEntryConfig.ID).Send(End);
 		}
-		void End(ActivityVoteGetChipNetTask activityVoteGetChipNetTask)
+		void End(ActivityVoteGetChipNetTask p1)
 		{
-			if (activityVoteGetChipNetTask.Result == 0)
+			if (p1.Result == 0)
 			{
 				List<BagItem> list = new List<BagItem>();
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_voteEntryConfig.VoteItemId);
@@ -226,7 +226,7 @@ public class ActivityVoteUICtrl : UIControllerBase
 
 	private void OnVoteClick()
 	{
-		if (!GameStaticVar.gamePlayer._0024DFe(m_voteEntryConfig.ID))
+		if (!GameStaticVar.gamePlayer._0024oGe(m_voteEntryConfig.ID))
 		{
 			TipWindowUITask.ShowTipWindow(15451, TipWindowUITask.TipType.Normal);
 		}
@@ -250,7 +250,7 @@ public class ActivityVoteUICtrl : UIControllerBase
 		new ActivityVoteNetTask(m_voteEntryConfig.ID, dictionary).Send(OnVoteEnd);
 	}
 
-	private void OnVoteEnd(ActivityVoteNetTask _1)
+	private void OnVoteEnd(ActivityVoteNetTask p1)
 	{
 		UpdateVoteCurrency();
 		m_voteDescText.SetTextSafely("x0");
@@ -264,23 +264,23 @@ public class ActivityVoteUICtrl : UIControllerBase
 
 	private void UpdateVoteBtnState()
 	{
-		string text = "Normal";
-		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
+		string p = "Normal";
+		DateTime dateTime = GameStaticVar.gamePlayer._0024PUd();
 		if (m_voteEntryConfig.VoteEndTimeDT < dateTime)
 		{
-			text = "Got";
+			p = "Got";
 		}
 		else if (m_maxVoteNum == m_leftVoteNum)
 		{
-			text = "Gray";
+			p = "Gray";
 		}
-		m_voteBtnState.SetToUIStateExtra(text);
+		m_voteBtnState.SetToUIStateExtra(p);
 		m_voteResultButton.SetActiveSafely(m_voteEntryInfo.VoteTime > 0 || VoteHasEnd());
 	}
 
 	private void UpdateVoteCurrency()
 	{
-		m_maxVoteNum = (m_leftVoteNum = GameStaticVar.gamePlayer._0024Qtd(m_voteItemConfig.ID, m_voteItemConfig.ItemType));
+		m_maxVoteNum = (m_leftVoteNum = GameStaticVar.gamePlayer._0024Sud(m_voteItemConfig.ID, m_voteItemConfig.ItemType));
 		m_currencyText.SetTextSafely(m_leftVoteNum);
 	}
 
@@ -302,6 +302,6 @@ public class ActivityVoteUICtrl : UIControllerBase
 	private bool VoteHasEnd()
 	{
 		DateTime voteEndTimeDT = m_voteEntryConfig.VoteEndTimeDT;
-		return GameStaticVar.gamePlayer._0024NTd() > voteEndTimeDT;
+		return GameStaticVar.gamePlayer._0024PUd() > voteEndTimeDT;
 	}
 }

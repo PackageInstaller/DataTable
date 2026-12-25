@@ -5,7 +5,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FengYaoLuUITask(string _1) : UITask(typeof(FengYaoLuUITask).Name)
+public class FengYaoLuUITask(string p1) : UITask(typeof(FengYaoLuUITask).Name)
 {
 	private FengYaoLuUIController m_mainCtrl;
 
@@ -34,22 +34,22 @@ public class FengYaoLuUITask(string _1) : UITask(typeof(FengYaoLuUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action _1 = null)
+	public static void StartUITask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FengYaoLuUITask).Name);
-		UIManager.Instance.StartUITask(uIIntentReturnable);
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(FengYaoLuUITask).Name);
+		UIManager.Instance.StartUITask(p3);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -90,25 +90,25 @@ public class FengYaoLuUITask(string _1) : UITask(typeof(FengYaoLuUITask).Name)
 		m_mainCtrl.UpdatePanel();
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdatePanel();
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 }

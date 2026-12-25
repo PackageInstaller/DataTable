@@ -102,20 +102,20 @@ public sealed class ConfigDataBotGameBotDistributeInfo : IMessage<ConfigDataBotG
 		}
 	}
 
-	public static void RegistConf(ConfigDataBotGameBotDistributeInfo _1)
+	public static void RegistConf(ConfigDataBotGameBotDistributeInfo p1)
 	{
-		if (!s_groupInfos.TryGetValue(_1.GroupId, out var value))
+		if (!s_groupInfos.TryGetValue(p1.GroupId, out var value))
 		{
 			value = new List<ConfigDataBotGameBotDistributeInfo>();
-			s_groupInfos.set_Item(_1.GroupId, value);
+			s_groupInfos.set_Item(p1.GroupId, value);
 		}
-		value.Add(_1);
+		value.Add(p1);
 		value.Sort((ConfigDataBotGameBotDistributeInfo configDataBotGameBotDistributeInfo, ConfigDataBotGameBotDistributeInfo configDataBotGameBotDistributeInfo2) => configDataBotGameBotDistributeInfo.RankRange.get_Item(0) - configDataBotGameBotDistributeInfo2.RankRange.get_Item(0));
 	}
 
-	public static List<ConfigDataBotGameBotDistributeInfo> GetDistributeByGroup(int _1)
+	public static List<ConfigDataBotGameBotDistributeInfo> GetDistributeByGroup(int p1)
 	{
-		if (!s_groupInfos.TryGetValue(_1, out var value))
+		if (!s_groupInfos.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
@@ -128,15 +128,15 @@ public sealed class ConfigDataBotGameBotDistributeInfo : IMessage<ConfigDataBotG
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBotGameBotDistributeInfo(ConfigDataBotGameBotDistributeInfo _1)
+	public ConfigDataBotGameBotDistributeInfo(ConfigDataBotGameBotDistributeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupId_ = _1.GroupId_;
-		RankRange_ = _1.RankRange_.Clone();
-		Weight_ = _1.Weight_;
-		Rate_ = _1.Rate_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupId_ = p1.GroupId_;
+		RankRange_ = p1.RankRange_.Clone();
+		Weight_ = p1.Weight_;
+		Rate_ = p1.Rate_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -146,43 +146,43 @@ public sealed class ConfigDataBotGameBotDistributeInfo : IMessage<ConfigDataBotG
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBotGameBotDistributeInfo);
+		return Equals(p1 as ConfigDataBotGameBotDistributeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBotGameBotDistributeInfo _1)
+	public bool Equals(ConfigDataBotGameBotDistributeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (!RankRange_.Equals(_1.RankRange_))
+		if (!RankRange_.Equals(p1.RankRange_))
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		if (Rate != _1.Rate)
+		if (Rate != p1.Rate)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -220,32 +220,32 @@ public sealed class ConfigDataBotGameBotDistributeInfo : IMessage<ConfigDataBotG
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupId);
 		}
-		RankRange_.WriteTo(_1, _repeated_RankRange_codec);
+		RankRange_.WriteTo(p1, _repeated_RankRange_codec);
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Weight);
 		}
 		if (Rate != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Rate);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Rate);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -278,24 +278,24 @@ public sealed class ConfigDataBotGameBotDistributeInfo : IMessage<ConfigDataBotG
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBotGameBotDistributeInfo _1)
+	public void MergeFrom(ConfigDataBotGameBotDistributeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.GroupId != 0)
+		if (p1.GroupId != 0)
 		{
-			GroupId = _1.GroupId;
+			GroupId = p1.GroupId;
 		}
 		if (RankRange_ == CommonFields.DefaultInts)
 		{
 			RankRange_ = CommonFields.TempInts;
-			RankRange_.Add(_1.RankRange_);
+			RankRange_.Add(p1.RankRange_);
 			if (RankRange_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -307,42 +307,42 @@ public sealed class ConfigDataBotGameBotDistributeInfo : IMessage<ConfigDataBotG
 		}
 		else
 		{
-			RankRange_.Add(_1.RankRange_);
+			RankRange_.Add(p1.RankRange_);
 		}
-		if (_1.Weight != 0)
+		if (p1.Weight != 0)
 		{
-			Weight = _1.Weight;
+			Weight = p1.Weight;
 		}
-		if (_1.Rate != 0)
+		if (p1.Rate != 0)
 		{
-			Rate = _1.Rate;
+			Rate = p1.Rate;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (RankRange_ == CommonFields.DefaultInts)
 				{
 					RankRange_ = CommonFields.TempInts;
-					RankRange_.AddEntriesFrom(_1, _repeated_RankRange_codec);
+					RankRange_.AddEntriesFrom(p1, _repeated_RankRange_codec);
 					if (RankRange_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -354,14 +354,14 @@ public sealed class ConfigDataBotGameBotDistributeInfo : IMessage<ConfigDataBotG
 				}
 				else
 				{
-					RankRange_.AddEntriesFrom(_1, _repeated_RankRange_codec);
+					RankRange_.AddEntriesFrom(p1, _repeated_RankRange_codec);
 				}
 				break;
 			case 40u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			case 48u:
-				Rate = _1.ReadInt32();
+				Rate = p1.ReadInt32();
 				break;
 			}
 		}

@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Common.Components.Base;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FlopGameMissionUITask(string _1) : UITask(typeof(FlopGameMissionUITask).Name)
+public class FlopGameMissionUITask(string p1) : UITask(typeof(FlopGameMissionUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -38,11 +38,11 @@ public class FlopGameMissionUITask(string _1) : UITask(typeof(FlopGameMissionUIT
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool StartUITask(UIIntent _1, Action _1 = null)
+	public static bool StartUITask(UIIntent p1, Action p2 = null)
 	{
 		string name = typeof(FlopGameMissionUITask).Name;
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is FlopGameMissionUITask))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is FlopGameMissionUITask))
 		{
 			Debug.LogError($"start {name} error!");
 			return false;
@@ -50,40 +50,40 @@ public class FlopGameMissionUITask(string _1) : UITask(typeof(FlopGameMissionUIT
 		return true;
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[FlopGameMissionUITask] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[FlopGameMissionUITask] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[FlopGameMissionUITask] {_1}");
+			Debug.Log($"[FlopGameMissionUITask] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[FlopGameMissionUITask] {_1}");
+		Debug.LogWarning($"[FlopGameMissionUITask] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[FlopGameMissionUITask] {_1}");
+		Debug.LogError($"[FlopGameMissionUITask] {p1}");
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1, _1: true);
+		InitData(p1, p2: true);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1, _1: false);
+		InitData(p1, p2: false);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -127,7 +127,7 @@ public class FlopGameMissionUITask(string _1) : UITask(typeof(FlopGameMissionUIT
 			m_uiCtrl.EventOnDarkTabBarClicked += OnDarkTabBarClicked;
 			m_uiCtrl.EventOnMissionCompletedConfirmResp += OnMissionCompletedConfirmResp;
 		}
-		m_playerContext.GamePlayer._0024xod(OnMissionCompleteWaitEvent);
+		m_playerContext.GamePlayer._0024zpd(OnMissionCompleteWaitEvent);
 		m_playerContext.EventOnDailyRefreshNtf += OnDailyRefreshNtf;
 		m_playerContext.EventOnWeekRefreshNtf += OnWeekRefreshNtf;
 	}
@@ -139,7 +139,7 @@ public class FlopGameMissionUITask(string _1) : UITask(typeof(FlopGameMissionUIT
 			m_uiCtrl.EventOnDarkTabBarClicked -= OnDarkTabBarClicked;
 			m_uiCtrl.EventOnMissionCompletedConfirmResp -= OnMissionCompletedConfirmResp;
 		}
-		m_playerContext.GamePlayer._0024Xod(OnMissionCompleteWaitEvent);
+		m_playerContext.GamePlayer._0024Zpd(OnMissionCompleteWaitEvent);
 		m_playerContext.EventOnDailyRefreshNtf -= OnDailyRefreshNtf;
 		m_playerContext.EventOnWeekRefreshNtf -= OnWeekRefreshNtf;
 		base.ClearAllContextAndRes();
@@ -149,33 +149,33 @@ public class FlopGameMissionUITask(string _1) : UITask(typeof(FlopGameMissionUIT
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: true));
 		}
 		RefreshViews();
 	}
 
-	public void OnCloseBtnClick(UIControllerBase _1)
+	public void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Quit();
 	}
 
-	public void OnDarkTabBarClicked(FlopGameMissionTabBarGroup _1)
+	public void OnDarkTabBarClicked(FlopGameMissionTabBarGroup p1)
 	{
-		FlopGameMissionTab tab = _1.Tab;
+		FlopGameMissionTab tab = p1.Tab;
 		Log("TabBar Switch to " + tab);
 		m_currTab = tab;
 		RefreshViews();
 	}
 
-	public void OnMissionCompletedConfirmResp(int _1, int _1)
+	public void OnMissionCompletedConfirmResp(int p1, int p2)
 	{
-		Log($"OnMissionCompletedConfirm: {_1}, {_1}");
+		Log($"OnMissionCompletedConfirm: {p1}, {p2}");
 		RefreshViews();
 	}
 
-	public void OnMissionCompleteWaitEvent(ILBGamePlayerProcessingMissionBase _1)
+	public void OnMissionCompleteWaitEvent(ILBGamePlayerProcessingMissionBase p1)
 	{
-		Log("OnMissionCompleteWaitEvent " + _1._0024SHe());
+		Log("OnMissionCompleteWaitEvent " + p1._0024Hje());
 		if (State == TaskState.Running)
 		{
 			RefreshViews();
@@ -200,13 +200,13 @@ public class FlopGameMissionUITask(string _1) : UITask(typeof(FlopGameMissionUIT
 	{
 		Log("OnReconnect");
 		base.OnReconnectInitEnd();
-		m_playerContext.GamePlayer._0024Xod(OnMissionCompleteWaitEvent);
-		m_playerContext.GamePlayer._0024xod(OnMissionCompleteWaitEvent);
+		m_playerContext.GamePlayer._0024Zpd(OnMissionCompleteWaitEvent);
+		m_playerContext.GamePlayer._0024zpd(OnMissionCompleteWaitEvent);
 	}
 
-	public void InitData(UIIntent _1, bool _1)
+	public void InitData(UIIntent p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
 			m_currTab = FlopGameMissionTab.WeeklyMissionTab;
 			Log("InitData " + m_currTab);
@@ -215,8 +215,8 @@ public class FlopGameMissionUITask(string _1) : UITask(typeof(FlopGameMissionUIT
 
 	public void Quit()
 	{
-		UIProcess uIProcess = m_uiCtrl.CreateUIProcess(_1: false);
-		PlayUIProcess(uIProcess, _1: true, delegate
+		UIProcess p = m_uiCtrl.CreateUIProcess(p1: false);
+		PlayUIProcess(p, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			ReturnPrevUITask();

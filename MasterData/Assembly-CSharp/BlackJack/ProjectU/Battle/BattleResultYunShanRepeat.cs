@@ -12,7 +12,7 @@ public class BattleResultYunShanRepeat : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024KKd(0);
 	}
 
 	protected override bool IsLevelCompleted()
@@ -33,9 +33,9 @@ public class BattleResultYunShanRepeat : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		YunShanRepeatChallengeStartBattleNetTask yunShanRepeatChallengeStartBattleNetTask = _1 as YunShanRepeatChallengeStartBattleNetTask;
+		YunShanRepeatChallengeStartBattleNetTask yunShanRepeatChallengeStartBattleNetTask = p1 as YunShanRepeatChallengeStartBattleNetTask;
 		HandleRestartBattleNetTask(yunShanRepeatChallengeStartBattleNetTask.IsNetworkError, yunShanRepeatChallengeStartBattleNetTask.Result);
 	}
 

@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface IGuildSelfDataSectionBase
 {
-	GuildDataSectionId _0024WdC();
+	GuildDataSectionId _0024ReC();
 
-	int _0024aDC();
+	int _0024veC();
 }

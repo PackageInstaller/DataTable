@@ -12,22 +12,22 @@ public class BitArray
 	{
 	}
 
-	public BitArray(IEnumerable<int> _1)
+	public BitArray(IEnumerable<int> p1)
 	{
-		Bits.AddRange(_1);
+		Bits.AddRange(p1);
 	}
 
-	public void SetBits(List<int> _1)
+	public void SetBits(List<int> p1)
 	{
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			SetABit(item);
 		}
 	}
 
-	public void SetABit(int _1)
+	public void SetABit(int p1)
 	{
-		int num = _1 / IntBitNums;
+		int num = p1 / IntBitNums;
 		int num2 = num - Bits.Count + 1;
 		if (num2 > 0)
 		{
@@ -36,35 +36,35 @@ public class BitArray
 				Bits.Add(0);
 			}
 		}
-		int num3 = _1 % IntBitNums;
+		int num3 = p1 % IntBitNums;
 		int num4 = 1 << num3;
 		Bits.get_Item(num) |= num4;
 	}
 
-	public void CleanBits(List<int> _1)
+	public void CleanBits(List<int> p1)
 	{
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			CleanABit(item);
 		}
 	}
 
-	public void CleanABit(int _1)
+	public void CleanABit(int p1)
 	{
-		int index = _1 / IntBitNums;
-		int num = _1 % IntBitNums;
+		int index = p1 / IntBitNums;
+		int num = p1 % IntBitNums;
 		int num2 = -1 - (1 << num);
 		Bits.get_Item(index) &= num2;
 	}
 
-	public bool IsBitSet(int _1)
+	public bool IsBitSet(int p1)
 	{
-		int num = _1 / IntBitNums;
+		int num = p1 / IntBitNums;
 		if (num >= Bits.Count)
 		{
 			return false;
 		}
-		int num2 = _1 % IntBitNums;
+		int num2 = p1 % IntBitNums;
 		int num3 = 1 << num2;
 		return (Bits.get_Item(num) & num3) != 0;
 	}

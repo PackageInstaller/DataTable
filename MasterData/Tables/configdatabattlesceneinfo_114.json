@@ -1,5 +1,4214 @@
 [
   {
+    "ID": 27081800,
+    "VersionTag": 53,
+    "Strategy": 1,
+    "TurnMax": 15,
+    "AttackWinCondGroupIds": [
+      24360100
+    ],
+    "DefendWinCondGroupIds": [
+      3
+    ],
+    "AttackStaticActorPoolId": 73,
+    "AttackTeamFormationMin": 5,
+    "AttackTeamFormationMax": 5,
+    "DefendTeamFormationMin": 1,
+    "DefendTeamFormationMax": 99,
+    "AttackTeamFormationGrids": [
+      {
+        "X": 16,
+        "Y": 8,
+        "DirX": 12,
+        "DirY": 2
+      },
+      {
+        "X": 16,
+        "Y": 7,
+        "DirX": 12,
+        "DirY": 2
+      },
+      {
+        "X": 17,
+        "Y": 7,
+        "DirX": 12,
+        "DirY": 2
+      },
+      {
+        "X": 17,
+        "Y": 6,
+        "DirX": 12,
+        "DirY": 2
+      },
+      {
+        "X": 17,
+        "Y": 8,
+        "DirX": 12,
+        "DirY": 2
+      }
+    ],
+    "CharActorSetups": [
+      {
+        "ActorId": 401,
+        "X": 15,
+        "Y": 12,
+        "DirX": 15,
+        "DirY": 11,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042336,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 402,
+        "X": 15,
+        "Y": 6,
+        "DirX": 16,
+        "DirY": 6,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042336,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 403,
+        "X": 14,
+        "Y": 6,
+        "DirX": 15,
+        "DirY": 6,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042332,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 404,
+        "X": 9,
+        "Y": 6,
+        "DirX": 10,
+        "DirY": 6,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042336,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 405,
+        "X": 10,
+        "Y": 7,
+        "DirX": 11,
+        "DirY": 7,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042332,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 406,
+        "X": 11,
+        "Y": 7,
+        "DirX": 12,
+        "DirY": 7,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042332,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 407,
+        "X": 9,
+        "Y": 10,
+        "DirX": 9,
+        "DirY": 9,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042336,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      }
+    ],
+    "FaciliteActorSetups": [
+      {
+        "ActorId": 901,
+        "X": 12,
+        "Y": 2,
+        "DirX": 12,
+        "DirY": 2,
+        "TeamId": 91,
+        "FaciliteId": 1153,
+        "Level": -1,
+        "HpPercent": 10000
+      }
+    ],
+    "SceneObjectList": [
+      {
+        "ID": 800,
+        "SceneObjectID": 120608,
+        "Scale": 1.0
+      },
+      {
+        "ID": 802,
+        "SceneObjectID": 120610,
+        "Scale": 1.0
+      }
+    ],
+    "BattleMapId": 1534,
+    "DefaultNpcLevel": 64,
+    "BattleMapResPath": "Seaside01Series/Maps/1534_ABS/",
+    "BattleEventTriggerInfos": [
+      4360201,
+      4360202,
+      4360203,
+      4360204,
+      4360205,
+      4360206,
+      4360207,
+      4360208,
+      4360209
+    ],
+    "IsCanSkipSceneAction": true,
+    "SkipMessageID": 101,
+    "CameraVisions": [
+      0,
+      2
+    ],
+    "CameraDefaultPosition": [
+      17,
+      8
+    ],
+    "AttackTeamBGM": "BGM_Combat_Boss_5",
+    "DefendTeamBGM": "BGM_Combat_Boss_5",
+    "FormationBGM": "BGM_Combat_Preparation_6",
+    "CustomLoadingUI": [
+      6
+    ],
+    "SceneNameStrKey": "ST:176626",
+    "AttackWinDescStrKey": "ST:177953",
+    "DefendLoseDescStrKey": "ST:3567"
+  },
+  {
+    "ID": 27081900,
+    "VersionTag": 53,
+    "Strategy": 1,
+    "TurnMax": 15,
+    "AttackWinCondGroupIds": [
+      24360100
+    ],
+    "DefendWinCondGroupIds": [
+      3
+    ],
+    "AttackStaticActorPoolId": 73,
+    "AttackTeamFormationMin": 5,
+    "AttackTeamFormationMax": 5,
+    "DefendTeamFormationMin": 1,
+    "DefendTeamFormationMax": 99,
+    "AttackTeamFormationGrids": [
+      {
+        "X": 16,
+        "Y": 8,
+        "DirX": 12,
+        "DirY": 2
+      },
+      {
+        "X": 16,
+        "Y": 7,
+        "DirX": 12,
+        "DirY": 2
+      },
+      {
+        "X": 17,
+        "Y": 7,
+        "DirX": 12,
+        "DirY": 2
+      },
+      {
+        "X": 17,
+        "Y": 6,
+        "DirX": 12,
+        "DirY": 2
+      },
+      {
+        "X": 17,
+        "Y": 8,
+        "DirX": 12,
+        "DirY": 2
+      }
+    ],
+    "CharActorSetups": [
+      {
+        "ActorId": 401,
+        "X": 15,
+        "Y": 12,
+        "DirX": 15,
+        "DirY": 11,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042336,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 402,
+        "X": 15,
+        "Y": 6,
+        "DirX": 16,
+        "DirY": 6,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042336,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 403,
+        "X": 14,
+        "Y": 6,
+        "DirX": 15,
+        "DirY": 6,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042332,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 404,
+        "X": 9,
+        "Y": 6,
+        "DirX": 10,
+        "DirY": 6,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042336,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 405,
+        "X": 10,
+        "Y": 7,
+        "DirX": 11,
+        "DirY": 7,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042332,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 406,
+        "X": 11,
+        "Y": 7,
+        "DirX": 12,
+        "DirY": 7,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042332,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 407,
+        "X": 9,
+        "Y": 10,
+        "DirX": 9,
+        "DirY": 9,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042336,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      }
+    ],
+    "FaciliteActorSetups": [
+      {
+        "ActorId": 901,
+        "X": 12,
+        "Y": 2,
+        "DirX": 12,
+        "DirY": 2,
+        "TeamId": 91,
+        "FaciliteId": 1153,
+        "Level": -1,
+        "HpPercent": 10000
+      }
+    ],
+    "SceneObjectList": [
+      {
+        "ID": 800,
+        "SceneObjectID": 120608,
+        "Scale": 1.0
+      },
+      {
+        "ID": 802,
+        "SceneObjectID": 120610,
+        "Scale": 1.0
+      }
+    ],
+    "BattleMapId": 1534,
+    "DefaultNpcLevel": 64,
+    "BattleMapResPath": "Seaside01Series/Maps/1534_ABS/",
+    "BattleEventTriggerInfos": [
+      4360201,
+      4360202,
+      4360203,
+      4360204,
+      4360205,
+      4360206,
+      4360207,
+      4360208,
+      4360209
+    ],
+    "IsCanSkipSceneAction": true,
+    "SkipMessageID": 101,
+    "CameraVisions": [
+      0,
+      2
+    ],
+    "CameraDefaultPosition": [
+      17,
+      8
+    ],
+    "AttackTeamBGM": "BGM_Combat_Boss_5",
+    "DefendTeamBGM": "BGM_Combat_Boss_5",
+    "FormationBGM": "BGM_Combat_Preparation_6",
+    "CustomLoadingUI": [
+      6
+    ],
+    "SceneNameStrKey": "ST:176627",
+    "AttackWinDescStrKey": "ST:177953",
+    "DefendLoseDescStrKey": "ST:3567"
+  },
+  {
+    "ID": 27082000,
+    "VersionTag": 53,
+    "Strategy": 1,
+    "TurnMax": 15,
+    "AttackWinCondGroupIds": [
+      24360100
+    ],
+    "DefendWinCondGroupIds": [
+      3
+    ],
+    "AttackStaticActorPoolId": 73,
+    "AttackTeamFormationMin": 5,
+    "AttackTeamFormationMax": 5,
+    "DefendTeamFormationMin": 1,
+    "DefendTeamFormationMax": 99,
+    "AttackTeamFormationGrids": [
+      {
+        "X": 16,
+        "Y": 8,
+        "DirX": 12,
+        "DirY": 2
+      },
+      {
+        "X": 16,
+        "Y": 7,
+        "DirX": 12,
+        "DirY": 2
+      },
+      {
+        "X": 17,
+        "Y": 7,
+        "DirX": 12,
+        "DirY": 2
+      },
+      {
+        "X": 17,
+        "Y": 6,
+        "DirX": 12,
+        "DirY": 2
+      },
+      {
+        "X": 17,
+        "Y": 8,
+        "DirX": 12,
+        "DirY": 2
+      }
+    ],
+    "CharActorSetups": [
+      {
+        "ActorId": 401,
+        "X": 15,
+        "Y": 12,
+        "DirX": 15,
+        "DirY": 11,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042336,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 402,
+        "X": 15,
+        "Y": 6,
+        "DirX": 16,
+        "DirY": 6,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042336,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 403,
+        "X": 14,
+        "Y": 6,
+        "DirX": 15,
+        "DirY": 6,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042332,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 404,
+        "X": 9,
+        "Y": 6,
+        "DirX": 10,
+        "DirY": 6,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042336,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 405,
+        "X": 10,
+        "Y": 7,
+        "DirX": 11,
+        "DirY": 7,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042332,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 406,
+        "X": 11,
+        "Y": 7,
+        "DirX": 12,
+        "DirY": 7,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042332,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 407,
+        "X": 9,
+        "Y": 10,
+        "DirX": 9,
+        "DirY": 9,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042336,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      }
+    ],
+    "FaciliteActorSetups": [
+      {
+        "ActorId": 901,
+        "X": 12,
+        "Y": 2,
+        "DirX": 12,
+        "DirY": 2,
+        "TeamId": 91,
+        "FaciliteId": 1153,
+        "Level": -1,
+        "HpPercent": 10000
+      }
+    ],
+    "SceneObjectList": [
+      {
+        "ID": 800,
+        "SceneObjectID": 120608,
+        "Scale": 1.0
+      },
+      {
+        "ID": 802,
+        "SceneObjectID": 120610,
+        "Scale": 1.0
+      }
+    ],
+    "BattleMapId": 1534,
+    "DefaultNpcLevel": 64,
+    "BattleMapResPath": "Seaside01Series/Maps/1534_ABS/",
+    "BattleEventTriggerInfos": [
+      4360201,
+      4360202,
+      4360203,
+      4360204,
+      4360205,
+      4360206,
+      4360207,
+      4360208,
+      4360209
+    ],
+    "IsCanSkipSceneAction": true,
+    "SkipMessageID": 101,
+    "CameraVisions": [
+      0,
+      2
+    ],
+    "CameraDefaultPosition": [
+      17,
+      8
+    ],
+    "AttackTeamBGM": "BGM_Combat_Boss_5",
+    "DefendTeamBGM": "BGM_Combat_Boss_5",
+    "FormationBGM": "BGM_Combat_Preparation_6",
+    "CustomLoadingUI": [
+      6
+    ],
+    "SceneNameStrKey": "ST:176628",
+    "AttackWinDescStrKey": "ST:177953",
+    "DefendLoseDescStrKey": "ST:3567"
+  },
+  {
+    "ID": 27082100,
+    "VersionTag": 53,
+    "Strategy": 1,
+    "TurnMax": 15,
+    "AttackWinCondGroupIds": [
+      24360100
+    ],
+    "DefendWinCondGroupIds": [
+      3
+    ],
+    "AttackStaticActorPoolId": 73,
+    "AttackTeamFormationMin": 5,
+    "AttackTeamFormationMax": 5,
+    "DefendTeamFormationMin": 1,
+    "DefendTeamFormationMax": 99,
+    "AttackTeamFormationGrids": [
+      {
+        "X": 5,
+        "Y": 10,
+        "DirX": 9,
+        "DirY": 18
+      },
+      {
+        "X": 5,
+        "Y": 9,
+        "DirX": 9,
+        "DirY": 18
+      },
+      {
+        "X": 5,
+        "Y": 8,
+        "DirX": 9,
+        "DirY": 18
+      },
+      {
+        "X": 6,
+        "Y": 9,
+        "DirX": 9,
+        "DirY": 18
+      },
+      {
+        "X": 6,
+        "Y": 8,
+        "DirX": 9,
+        "DirY": 18
+      }
+    ],
+    "CharActorSetups": [
+      {
+        "ActorId": 401,
+        "X": 9,
+        "Y": 15,
+        "DirX": 9,
+        "DirY": 14,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042346,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 402,
+        "X": 8,
+        "Y": 11,
+        "DirX": 7,
+        "DirY": 11,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042346,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 403,
+        "X": 13,
+        "Y": 13,
+        "DirX": 12,
+        "DirY": 13,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042346,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 404,
+        "X": 6,
+        "Y": 12,
+        "DirX": 6,
+        "DirY": 11,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042347,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      }
+    ],
+    "FaciliteActorSetups": [
+      {
+        "ActorId": 902,
+        "X": 13,
+        "Y": 11,
+        "DirX": 13,
+        "DirY": 11,
+        "TeamId": 91,
+        "FaciliteId": 1154,
+        "Level": -1,
+        "HpPercent": 10000
+      }
+    ],
+    "GridBuffSetups": [
+      {
+        "ActorId": 501,
+        "X": 6,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 502,
+        "X": 7,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 503,
+        "X": 8,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 504,
+        "X": 9,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 505,
+        "X": 14,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 506,
+        "X": 15,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 507,
+        "X": 16,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 508,
+        "X": 17,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 509,
+        "X": 18,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 510,
+        "X": 5,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 511,
+        "X": 6,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 512,
+        "X": 7,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 513,
+        "X": 8,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 514,
+        "X": 9,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 515,
+        "X": 10,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 516,
+        "X": 11,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 517,
+        "X": 14,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 518,
+        "X": 15,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 519,
+        "X": 16,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 520,
+        "X": 17,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 521,
+        "X": 18,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 522,
+        "X": 19,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 523,
+        "X": 20,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 524,
+        "X": 5,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 525,
+        "X": 6,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 526,
+        "X": 9,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 527,
+        "X": 10,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 528,
+        "X": 11,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 529,
+        "X": 14,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 530,
+        "X": 15,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 531,
+        "X": 16,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 532,
+        "X": 17,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 533,
+        "X": 18,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 534,
+        "X": 19,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 535,
+        "X": 20,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 536,
+        "X": 5,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 537,
+        "X": 6,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 538,
+        "X": 7,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 539,
+        "X": 10,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 540,
+        "X": 11,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 541,
+        "X": 12,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 542,
+        "X": 13,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 543,
+        "X": 14,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 544,
+        "X": 15,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 545,
+        "X": 16,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 546,
+        "X": 17,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 547,
+        "X": 18,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 548,
+        "X": 19,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 549,
+        "X": 20,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 550,
+        "X": 21,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 551,
+        "X": 22,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 552,
+        "X": 5,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 553,
+        "X": 6,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 554,
+        "X": 7,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 555,
+        "X": 8,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 556,
+        "X": 9,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 557,
+        "X": 10,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 558,
+        "X": 11,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 559,
+        "X": 12,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 560,
+        "X": 13,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 561,
+        "X": 14,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 562,
+        "X": 15,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 563,
+        "X": 16,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 564,
+        "X": 19,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 565,
+        "X": 20,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 566,
+        "X": 21,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 567,
+        "X": 22,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 568,
+        "X": 5,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 569,
+        "X": 6,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 570,
+        "X": 7,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 571,
+        "X": 8,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 572,
+        "X": 9,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 573,
+        "X": 10,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 574,
+        "X": 11,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 575,
+        "X": 15,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 576,
+        "X": 16,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 577,
+        "X": 20,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 578,
+        "X": 21,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 579,
+        "X": 22,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 580,
+        "X": 7,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 581,
+        "X": 8,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 582,
+        "X": 9,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 583,
+        "X": 10,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 584,
+        "X": 15,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 585,
+        "X": 16,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 586,
+        "X": 17,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 587,
+        "X": 18,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 588,
+        "X": 19,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 589,
+        "X": 20,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 590,
+        "X": 21,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 591,
+        "X": 22,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 592,
+        "X": 7,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 593,
+        "X": 8,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 594,
+        "X": 9,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 595,
+        "X": 10,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 596,
+        "X": 15,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 597,
+        "X": 16,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 598,
+        "X": 17,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 599,
+        "X": 18,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 600,
+        "X": 19,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 601,
+        "X": 20,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 602,
+        "X": 21,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 603,
+        "X": 22,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 604,
+        "X": 7,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 605,
+        "X": 8,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 606,
+        "X": 9,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 607,
+        "X": 10,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 608,
+        "X": 11,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 609,
+        "X": 12,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 610,
+        "X": 13,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 611,
+        "X": 14,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 612,
+        "X": 15,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 613,
+        "X": 16,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 614,
+        "X": 17,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 615,
+        "X": 18,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 616,
+        "X": 19,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 617,
+        "X": 20,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 618,
+        "X": 21,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 619,
+        "X": 22,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 620,
+        "X": 5,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 621,
+        "X": 6,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 622,
+        "X": 7,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 623,
+        "X": 8,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 624,
+        "X": 9,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 625,
+        "X": 10,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 626,
+        "X": 11,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 627,
+        "X": 12,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 628,
+        "X": 13,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 629,
+        "X": 14,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 630,
+        "X": 15,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 631,
+        "X": 16,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 632,
+        "X": 17,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 633,
+        "X": 18,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 634,
+        "X": 19,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 635,
+        "X": 20,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 636,
+        "X": 21,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 637,
+        "X": 22,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 638,
+        "X": 6,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 639,
+        "X": 7,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 640,
+        "X": 8,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 641,
+        "X": 9,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 642,
+        "X": 10,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 643,
+        "X": 11,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 644,
+        "X": 12,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 645,
+        "X": 13,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 646,
+        "X": 14,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 647,
+        "X": 15,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 648,
+        "X": 16,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 649,
+        "X": 17,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 650,
+        "X": 18,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 651,
+        "X": 19,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 652,
+        "X": 20,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 653,
+        "X": 6,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 654,
+        "X": 7,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 655,
+        "X": 8,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 656,
+        "X": 9,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 657,
+        "X": 10,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 658,
+        "X": 11,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 659,
+        "X": 12,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 660,
+        "X": 13,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 661,
+        "X": 14,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 662,
+        "X": 15,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 663,
+        "X": 16,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 664,
+        "X": 17,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 665,
+        "X": 18,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 666,
+        "X": 19,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 667,
+        "X": 20,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 668,
+        "X": 9,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 669,
+        "X": 10,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 670,
+        "X": 11,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 671,
+        "X": 12,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 672,
+        "X": 13,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 673,
+        "X": 14,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 674,
+        "X": 15,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 675,
+        "X": 16,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 676,
+        "X": 17,
+        "Y": 4,
+        "GridBuffId": 427
+      }
+    ],
+    "SceneObjectList": [
+      {
+        "ID": 800,
+        "SceneObjectID": 120608,
+        "PosY": 3.0,
+        "Scale": 1.0
+      },
+      {
+        "ID": 802,
+        "SceneObjectID": 120610,
+        "PosY": 3.0,
+        "Scale": 1.0
+      }
+    ],
+    "BattleMapId": 1534,
+    "DefaultNpcLevel": 67,
+    "BattleMapResPath": "Seaside01Series/Maps/1534_ABS/",
+    "BattleEventTriggerInfos": [
+      4360301,
+      4360302
+    ],
+    "IsCanSkipSceneAction": true,
+    "SkipMessageID": 101,
+    "CameraVisions": [
+      0,
+      2
+    ],
+    "CameraDefaultPosition": [
+      6,
+      10
+    ],
+    "AttackTeamBGM": "BGM_Combat_Boss_5",
+    "DefendTeamBGM": "BGM_Combat_Boss_5",
+    "FormationBGM": "BGM_Combat_Preparation_6",
+    "CustomLoadingUI": [
+      6
+    ],
+    "SceneNameStrKey": "ST:176629",
+    "AttackWinDescStrKey": "ST:177953",
+    "DefendLoseDescStrKey": "ST:3567"
+  },
+  {
+    "ID": 27082200,
+    "VersionTag": 53,
+    "Strategy": 1,
+    "TurnMax": 15,
+    "AttackWinCondGroupIds": [
+      24360100
+    ],
+    "DefendWinCondGroupIds": [
+      3
+    ],
+    "AttackStaticActorPoolId": 73,
+    "AttackTeamFormationMin": 5,
+    "AttackTeamFormationMax": 5,
+    "DefendTeamFormationMin": 1,
+    "DefendTeamFormationMax": 99,
+    "AttackTeamFormationGrids": [
+      {
+        "X": 5,
+        "Y": 10,
+        "DirX": 9,
+        "DirY": 18
+      },
+      {
+        "X": 5,
+        "Y": 9,
+        "DirX": 9,
+        "DirY": 18
+      },
+      {
+        "X": 5,
+        "Y": 8,
+        "DirX": 9,
+        "DirY": 18
+      },
+      {
+        "X": 6,
+        "Y": 9,
+        "DirX": 9,
+        "DirY": 18
+      },
+      {
+        "X": 6,
+        "Y": 8,
+        "DirX": 9,
+        "DirY": 18
+      }
+    ],
+    "CharActorSetups": [
+      {
+        "ActorId": 401,
+        "X": 9,
+        "Y": 15,
+        "DirX": 9,
+        "DirY": 14,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042346,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 402,
+        "X": 8,
+        "Y": 11,
+        "DirX": 7,
+        "DirY": 11,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042346,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 403,
+        "X": 13,
+        "Y": 13,
+        "DirX": 12,
+        "DirY": 13,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042346,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 404,
+        "X": 6,
+        "Y": 12,
+        "DirX": 6,
+        "DirY": 11,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042347,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      }
+    ],
+    "FaciliteActorSetups": [
+      {
+        "ActorId": 902,
+        "X": 13,
+        "Y": 11,
+        "DirX": 13,
+        "DirY": 11,
+        "TeamId": 91,
+        "FaciliteId": 1154,
+        "Level": -1,
+        "HpPercent": 10000
+      }
+    ],
+    "GridBuffSetups": [
+      {
+        "ActorId": 501,
+        "X": 6,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 502,
+        "X": 7,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 503,
+        "X": 8,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 504,
+        "X": 9,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 505,
+        "X": 14,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 506,
+        "X": 15,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 507,
+        "X": 16,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 508,
+        "X": 17,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 509,
+        "X": 18,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 510,
+        "X": 5,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 511,
+        "X": 6,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 512,
+        "X": 7,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 513,
+        "X": 8,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 514,
+        "X": 9,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 515,
+        "X": 10,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 516,
+        "X": 11,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 517,
+        "X": 14,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 518,
+        "X": 15,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 519,
+        "X": 16,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 520,
+        "X": 17,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 521,
+        "X": 18,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 522,
+        "X": 19,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 523,
+        "X": 20,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 524,
+        "X": 5,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 525,
+        "X": 6,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 526,
+        "X": 9,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 527,
+        "X": 10,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 528,
+        "X": 11,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 529,
+        "X": 14,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 530,
+        "X": 15,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 531,
+        "X": 16,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 532,
+        "X": 17,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 533,
+        "X": 18,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 534,
+        "X": 19,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 535,
+        "X": 20,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 536,
+        "X": 5,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 537,
+        "X": 6,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 538,
+        "X": 7,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 539,
+        "X": 10,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 540,
+        "X": 11,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 541,
+        "X": 12,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 542,
+        "X": 13,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 543,
+        "X": 14,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 544,
+        "X": 15,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 545,
+        "X": 16,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 546,
+        "X": 17,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 547,
+        "X": 18,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 548,
+        "X": 19,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 549,
+        "X": 20,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 550,
+        "X": 21,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 551,
+        "X": 22,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 552,
+        "X": 5,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 553,
+        "X": 6,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 554,
+        "X": 7,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 555,
+        "X": 8,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 556,
+        "X": 9,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 557,
+        "X": 10,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 558,
+        "X": 11,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 559,
+        "X": 12,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 560,
+        "X": 13,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 561,
+        "X": 14,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 562,
+        "X": 15,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 563,
+        "X": 16,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 564,
+        "X": 19,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 565,
+        "X": 20,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 566,
+        "X": 21,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 567,
+        "X": 22,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 568,
+        "X": 5,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 569,
+        "X": 6,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 570,
+        "X": 7,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 571,
+        "X": 8,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 572,
+        "X": 9,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 573,
+        "X": 10,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 574,
+        "X": 11,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 575,
+        "X": 15,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 576,
+        "X": 16,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 577,
+        "X": 20,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 578,
+        "X": 21,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 579,
+        "X": 22,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 580,
+        "X": 7,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 581,
+        "X": 8,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 582,
+        "X": 9,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 583,
+        "X": 10,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 584,
+        "X": 15,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 585,
+        "X": 16,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 586,
+        "X": 17,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 587,
+        "X": 18,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 588,
+        "X": 19,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 589,
+        "X": 20,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 590,
+        "X": 21,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 591,
+        "X": 22,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 592,
+        "X": 7,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 593,
+        "X": 8,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 594,
+        "X": 9,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 595,
+        "X": 10,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 596,
+        "X": 15,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 597,
+        "X": 16,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 598,
+        "X": 17,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 599,
+        "X": 18,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 600,
+        "X": 19,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 601,
+        "X": 20,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 602,
+        "X": 21,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 603,
+        "X": 22,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 604,
+        "X": 7,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 605,
+        "X": 8,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 606,
+        "X": 9,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 607,
+        "X": 10,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 608,
+        "X": 11,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 609,
+        "X": 12,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 610,
+        "X": 13,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 611,
+        "X": 14,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 612,
+        "X": 15,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 613,
+        "X": 16,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 614,
+        "X": 17,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 615,
+        "X": 18,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 616,
+        "X": 19,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 617,
+        "X": 20,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 618,
+        "X": 21,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 619,
+        "X": 22,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 620,
+        "X": 5,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 621,
+        "X": 6,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 622,
+        "X": 7,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 623,
+        "X": 8,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 624,
+        "X": 9,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 625,
+        "X": 10,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 626,
+        "X": 11,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 627,
+        "X": 12,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 628,
+        "X": 13,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 629,
+        "X": 14,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 630,
+        "X": 15,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 631,
+        "X": 16,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 632,
+        "X": 17,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 633,
+        "X": 18,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 634,
+        "X": 19,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 635,
+        "X": 20,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 636,
+        "X": 21,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 637,
+        "X": 22,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 638,
+        "X": 6,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 639,
+        "X": 7,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 640,
+        "X": 8,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 641,
+        "X": 9,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 642,
+        "X": 10,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 643,
+        "X": 11,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 644,
+        "X": 12,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 645,
+        "X": 13,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 646,
+        "X": 14,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 647,
+        "X": 15,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 648,
+        "X": 16,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 649,
+        "X": 17,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 650,
+        "X": 18,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 651,
+        "X": 19,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 652,
+        "X": 20,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 653,
+        "X": 6,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 654,
+        "X": 7,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 655,
+        "X": 8,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 656,
+        "X": 9,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 657,
+        "X": 10,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 658,
+        "X": 11,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 659,
+        "X": 12,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 660,
+        "X": 13,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 661,
+        "X": 14,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 662,
+        "X": 15,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 663,
+        "X": 16,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 664,
+        "X": 17,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 665,
+        "X": 18,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 666,
+        "X": 19,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 667,
+        "X": 20,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 668,
+        "X": 9,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 669,
+        "X": 10,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 670,
+        "X": 11,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 671,
+        "X": 12,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 672,
+        "X": 13,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 673,
+        "X": 14,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 674,
+        "X": 15,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 675,
+        "X": 16,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 676,
+        "X": 17,
+        "Y": 4,
+        "GridBuffId": 427
+      }
+    ],
+    "SceneObjectList": [
+      {
+        "ID": 800,
+        "SceneObjectID": 120608,
+        "PosY": 3.0,
+        "Scale": 1.0
+      },
+      {
+        "ID": 802,
+        "SceneObjectID": 120610,
+        "PosY": 3.0,
+        "Scale": 1.0
+      }
+    ],
+    "BattleMapId": 1534,
+    "DefaultNpcLevel": 67,
+    "BattleMapResPath": "Seaside01Series/Maps/1534_ABS/",
+    "BattleEventTriggerInfos": [
+      4360301,
+      4360302
+    ],
+    "IsCanSkipSceneAction": true,
+    "SkipMessageID": 101,
+    "CameraVisions": [
+      0,
+      2
+    ],
+    "CameraDefaultPosition": [
+      6,
+      10
+    ],
+    "AttackTeamBGM": "BGM_Combat_Boss_5",
+    "DefendTeamBGM": "BGM_Combat_Boss_5",
+    "FormationBGM": "BGM_Combat_Preparation_6",
+    "CustomLoadingUI": [
+      6
+    ],
+    "SceneNameStrKey": "ST:176630",
+    "AttackWinDescStrKey": "ST:177953",
+    "DefendLoseDescStrKey": "ST:3567"
+  },
+  {
+    "ID": 27082300,
+    "VersionTag": 53,
+    "Strategy": 1,
+    "TurnMax": 15,
+    "AttackWinCondGroupIds": [
+      24360100
+    ],
+    "DefendWinCondGroupIds": [
+      3
+    ],
+    "AttackStaticActorPoolId": 73,
+    "AttackTeamFormationMin": 5,
+    "AttackTeamFormationMax": 5,
+    "DefendTeamFormationMin": 1,
+    "DefendTeamFormationMax": 99,
+    "AttackTeamFormationGrids": [
+      {
+        "X": 5,
+        "Y": 10,
+        "DirX": 9,
+        "DirY": 18
+      },
+      {
+        "X": 5,
+        "Y": 9,
+        "DirX": 9,
+        "DirY": 18
+      },
+      {
+        "X": 5,
+        "Y": 8,
+        "DirX": 9,
+        "DirY": 18
+      },
+      {
+        "X": 6,
+        "Y": 9,
+        "DirX": 9,
+        "DirY": 18
+      },
+      {
+        "X": 6,
+        "Y": 8,
+        "DirX": 9,
+        "DirY": 18
+      }
+    ],
+    "CharActorSetups": [
+      {
+        "ActorId": 401,
+        "X": 9,
+        "Y": 15,
+        "DirX": 9,
+        "DirY": 14,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042346,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 402,
+        "X": 8,
+        "Y": 11,
+        "DirX": 7,
+        "DirY": 11,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042346,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 403,
+        "X": 13,
+        "Y": 13,
+        "DirX": 12,
+        "DirY": 13,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042346,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 404,
+        "X": 6,
+        "Y": 12,
+        "DirX": 6,
+        "DirY": 11,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 152042347,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      }
+    ],
+    "FaciliteActorSetups": [
+      {
+        "ActorId": 902,
+        "X": 13,
+        "Y": 11,
+        "DirX": 13,
+        "DirY": 11,
+        "TeamId": 91,
+        "FaciliteId": 1154,
+        "Level": -1,
+        "HpPercent": 10000
+      }
+    ],
+    "GridBuffSetups": [
+      {
+        "ActorId": 501,
+        "X": 6,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 502,
+        "X": 7,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 503,
+        "X": 8,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 504,
+        "X": 9,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 505,
+        "X": 14,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 506,
+        "X": 15,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 507,
+        "X": 16,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 508,
+        "X": 17,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 509,
+        "X": 18,
+        "Y": 16,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 510,
+        "X": 5,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 511,
+        "X": 6,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 512,
+        "X": 7,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 513,
+        "X": 8,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 514,
+        "X": 9,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 515,
+        "X": 10,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 516,
+        "X": 11,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 517,
+        "X": 14,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 518,
+        "X": 15,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 519,
+        "X": 16,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 520,
+        "X": 17,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 521,
+        "X": 18,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 522,
+        "X": 19,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 523,
+        "X": 20,
+        "Y": 15,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 524,
+        "X": 5,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 525,
+        "X": 6,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 526,
+        "X": 9,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 527,
+        "X": 10,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 528,
+        "X": 11,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 529,
+        "X": 14,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 530,
+        "X": 15,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 531,
+        "X": 16,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 532,
+        "X": 17,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 533,
+        "X": 18,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 534,
+        "X": 19,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 535,
+        "X": 20,
+        "Y": 14,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 536,
+        "X": 5,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 537,
+        "X": 6,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 538,
+        "X": 7,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 539,
+        "X": 10,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 540,
+        "X": 11,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 541,
+        "X": 12,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 542,
+        "X": 13,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 543,
+        "X": 14,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 544,
+        "X": 15,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 545,
+        "X": 16,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 546,
+        "X": 17,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 547,
+        "X": 18,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 548,
+        "X": 19,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 549,
+        "X": 20,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 550,
+        "X": 21,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 551,
+        "X": 22,
+        "Y": 13,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 552,
+        "X": 5,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 553,
+        "X": 6,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 554,
+        "X": 7,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 555,
+        "X": 8,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 556,
+        "X": 9,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 557,
+        "X": 10,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 558,
+        "X": 11,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 559,
+        "X": 12,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 560,
+        "X": 13,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 561,
+        "X": 14,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 562,
+        "X": 15,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 563,
+        "X": 16,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 564,
+        "X": 19,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 565,
+        "X": 20,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 566,
+        "X": 21,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 567,
+        "X": 22,
+        "Y": 12,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 568,
+        "X": 5,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 569,
+        "X": 6,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 570,
+        "X": 7,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 571,
+        "X": 8,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 572,
+        "X": 9,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 573,
+        "X": 10,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 574,
+        "X": 11,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 575,
+        "X": 15,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 576,
+        "X": 16,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 577,
+        "X": 20,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 578,
+        "X": 21,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 579,
+        "X": 22,
+        "Y": 11,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 580,
+        "X": 7,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 581,
+        "X": 8,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 582,
+        "X": 9,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 583,
+        "X": 10,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 584,
+        "X": 15,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 585,
+        "X": 16,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 586,
+        "X": 17,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 587,
+        "X": 18,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 588,
+        "X": 19,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 589,
+        "X": 20,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 590,
+        "X": 21,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 591,
+        "X": 22,
+        "Y": 10,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 592,
+        "X": 7,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 593,
+        "X": 8,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 594,
+        "X": 9,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 595,
+        "X": 10,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 596,
+        "X": 15,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 597,
+        "X": 16,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 598,
+        "X": 17,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 599,
+        "X": 18,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 600,
+        "X": 19,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 601,
+        "X": 20,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 602,
+        "X": 21,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 603,
+        "X": 22,
+        "Y": 9,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 604,
+        "X": 7,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 605,
+        "X": 8,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 606,
+        "X": 9,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 607,
+        "X": 10,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 608,
+        "X": 11,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 609,
+        "X": 12,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 610,
+        "X": 13,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 611,
+        "X": 14,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 612,
+        "X": 15,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 613,
+        "X": 16,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 614,
+        "X": 17,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 615,
+        "X": 18,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 616,
+        "X": 19,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 617,
+        "X": 20,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 618,
+        "X": 21,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 619,
+        "X": 22,
+        "Y": 8,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 620,
+        "X": 5,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 621,
+        "X": 6,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 622,
+        "X": 7,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 623,
+        "X": 8,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 624,
+        "X": 9,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 625,
+        "X": 10,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 626,
+        "X": 11,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 627,
+        "X": 12,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 628,
+        "X": 13,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 629,
+        "X": 14,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 630,
+        "X": 15,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 631,
+        "X": 16,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 632,
+        "X": 17,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 633,
+        "X": 18,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 634,
+        "X": 19,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 635,
+        "X": 20,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 636,
+        "X": 21,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 637,
+        "X": 22,
+        "Y": 7,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 638,
+        "X": 6,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 639,
+        "X": 7,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 640,
+        "X": 8,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 641,
+        "X": 9,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 642,
+        "X": 10,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 643,
+        "X": 11,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 644,
+        "X": 12,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 645,
+        "X": 13,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 646,
+        "X": 14,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 647,
+        "X": 15,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 648,
+        "X": 16,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 649,
+        "X": 17,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 650,
+        "X": 18,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 651,
+        "X": 19,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 652,
+        "X": 20,
+        "Y": 6,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 653,
+        "X": 6,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 654,
+        "X": 7,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 655,
+        "X": 8,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 656,
+        "X": 9,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 657,
+        "X": 10,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 658,
+        "X": 11,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 659,
+        "X": 12,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 660,
+        "X": 13,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 661,
+        "X": 14,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 662,
+        "X": 15,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 663,
+        "X": 16,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 664,
+        "X": 17,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 665,
+        "X": 18,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 666,
+        "X": 19,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 667,
+        "X": 20,
+        "Y": 5,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 668,
+        "X": 9,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 669,
+        "X": 10,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 670,
+        "X": 11,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 671,
+        "X": 12,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 672,
+        "X": 13,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 673,
+        "X": 14,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 674,
+        "X": 15,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 675,
+        "X": 16,
+        "Y": 4,
+        "GridBuffId": 427
+      },
+      {
+        "ActorId": 676,
+        "X": 17,
+        "Y": 4,
+        "GridBuffId": 427
+      }
+    ],
+    "SceneObjectList": [
+      {
+        "ID": 800,
+        "SceneObjectID": 120608,
+        "PosY": 3.0,
+        "Scale": 1.0
+      },
+      {
+        "ID": 802,
+        "SceneObjectID": 120610,
+        "PosY": 3.0,
+        "Scale": 1.0
+      }
+    ],
+    "BattleMapId": 1534,
+    "DefaultNpcLevel": 67,
+    "BattleMapResPath": "Seaside01Series/Maps/1534_ABS/",
+    "BattleEventTriggerInfos": [
+      4360301,
+      4360302
+    ],
+    "IsCanSkipSceneAction": true,
+    "SkipMessageID": 101,
+    "CameraVisions": [
+      0,
+      2
+    ],
+    "CameraDefaultPosition": [
+      6,
+      10
+    ],
+    "AttackTeamBGM": "BGM_Combat_Boss_5",
+    "DefendTeamBGM": "BGM_Combat_Boss_5",
+    "FormationBGM": "BGM_Combat_Preparation_6",
+    "CustomLoadingUI": [
+      6
+    ],
+    "SceneNameStrKey": "ST:176631",
+    "AttackWinDescStrKey": "ST:177953",
+    "DefendLoseDescStrKey": "ST:3567"
+  },
+  {
     "ID": 27082400,
     "VersionTag": 53,
     "Strategy": 1,
@@ -26754,826 +30963,5 @@
     "SceneNameStrKey": "ST:221493",
     "AttackWinDescStrKey": "ST:3566",
     "DefendLoseDescStrKey": "ST:268581"
-  },
-  {
-    "ID": 27102200,
-    "VersionTag": 71,
-    "Strategy": 27102200,
-    "TurnMax": 15,
-    "AttackWinCondGroupIds": [
-      27102201
-    ],
-    "DefendWinCondGroupIds": [
-      3
-    ],
-    "AttackBatteAssistId": 71114,
-    "AttackTeamFormationMin": 1,
-    "AttackTeamFormationMax": 5,
-    "DefendTeamFormationMin": 1,
-    "DefendTeamFormationMax": 99,
-    "AttackTeamFormationGrids": [
-      {
-        "X": 3,
-        "Y": 1,
-        "DirX": 3,
-        "DirY": 3
-      },
-      {
-        "X": 4,
-        "Y": 1,
-        "DirX": 4,
-        "DirY": 4
-      },
-      {
-        "X": 5,
-        "Y": 1,
-        "DirX": 5,
-        "DirY": 4
-      },
-      {
-        "X": 3,
-        "Y": 2,
-        "DirX": 3,
-        "DirY": 5
-      },
-      {
-        "X": 4,
-        "Y": 2,
-        "DirX": 4,
-        "DirY": 6
-      },
-      {
-        "X": 5,
-        "Y": 2,
-        "DirX": 5,
-        "DirY": 7
-      }
-    ],
-    "CharActorSetups": [
-      {
-        "ActorId": 451,
-        "X": 3,
-        "Y": 10,
-        "DirX": 3,
-        "DirY": 7,
-        "TeamType": 4,
-        "TeamId": 45,
-        "CharacterId": 152132554,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 452,
-        "X": 6,
-        "Y": 12,
-        "DirX": 5,
-        "DirY": 7,
-        "TeamType": 4,
-        "TeamId": 45,
-        "CharacterId": 152132551,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 453,
-        "X": 2,
-        "Y": 12,
-        "DirX": 2,
-        "DirY": 8,
-        "TeamType": 4,
-        "TeamId": 45,
-        "CharacterId": 152132552,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 454,
-        "X": 5,
-        "Y": 10,
-        "DirX": 5,
-        "DirY": 7,
-        "TeamType": 4,
-        "TeamId": 45,
-        "CharacterId": 152132553,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      }
-    ],
-    "BattleMapId": 1235,
-    "DefaultNpcLevel": 50,
-    "BattleMapResPath": "LandScape01Series/Maps/1235_ABS/",
-    "BattleEventTriggerInfos": [
-      27102201,
-      27102202,
-      27102203,
-      27102204,
-      27102205
-    ],
-    "BattleAchievementIds": [
-      27102201,
-      27102202,
-      27102203
-    ],
-    "SceneActionGroupId": 27102200,
-    "IsCanSkipSceneAction": true,
-    "SkipMessageID": 101,
-    "CameraVisions": [
-      0,
-      2
-    ],
-    "CameraDefaultPosition": [
-      4,
-      2
-    ],
-    "AttackTeamBGM": "BGM_Combat_Yang_1",
-    "DefendTeamBGM": "BGM_Combat_Yin_1",
-    "FormationBGM": "BGM_Combat_Preparation_1",
-    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap_ABS/MiniMap_1204.PNG@MiniMap_1204",
-    "CustomLoadingUI": [
-      6
-    ],
-    "SceneNameStrKey": "ST:221494",
-    "AttackWinDescStrKey": "ST:267307",
-    "DefendLoseDescStrKey": "ST:3567"
-  },
-  {
-    "ID": 27102210,
-    "VersionTag": 71,
-    "Strategy": 27102200,
-    "TurnMax": 15,
-    "AttackWinCondGroupIds": [
-      27102201
-    ],
-    "DefendWinCondGroupIds": [
-      3
-    ],
-    "AttackBatteAssistId": 71114,
-    "AttackTeamFormationMin": 1,
-    "AttackTeamFormationMax": 5,
-    "DefendTeamFormationMin": 1,
-    "DefendTeamFormationMax": 99,
-    "AttackTeamFormationGrids": [
-      {
-        "X": 3,
-        "Y": 1,
-        "DirX": 3,
-        "DirY": 3
-      },
-      {
-        "X": 4,
-        "Y": 1,
-        "DirX": 4,
-        "DirY": 4
-      },
-      {
-        "X": 5,
-        "Y": 1,
-        "DirX": 5,
-        "DirY": 4
-      },
-      {
-        "X": 3,
-        "Y": 2,
-        "DirX": 3,
-        "DirY": 5
-      },
-      {
-        "X": 4,
-        "Y": 2,
-        "DirX": 4,
-        "DirY": 6
-      },
-      {
-        "X": 5,
-        "Y": 2,
-        "DirX": 5,
-        "DirY": 7
-      }
-    ],
-    "CharActorSetups": [
-      {
-        "ActorId": 451,
-        "X": 3,
-        "Y": 10,
-        "DirX": 3,
-        "DirY": 7,
-        "TeamType": 4,
-        "TeamId": 45,
-        "CharacterId": 152132554,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 452,
-        "X": 6,
-        "Y": 12,
-        "DirX": 5,
-        "DirY": 7,
-        "TeamType": 4,
-        "TeamId": 45,
-        "CharacterId": 152132551,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 453,
-        "X": 2,
-        "Y": 12,
-        "DirX": 2,
-        "DirY": 8,
-        "TeamType": 4,
-        "TeamId": 45,
-        "CharacterId": 152132552,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 454,
-        "X": 5,
-        "Y": 10,
-        "DirX": 5,
-        "DirY": 7,
-        "TeamType": 4,
-        "TeamId": 45,
-        "CharacterId": 152132553,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      }
-    ],
-    "BattleMapId": 1235,
-    "DefaultNpcLevel": 60,
-    "BattleMapResPath": "LandScape01Series/Maps/1235_ABS/",
-    "BattleEventTriggerInfos": [
-      27102201,
-      27102202,
-      27102203,
-      27102204,
-      27102205
-    ],
-    "BattleAchievementIds": [
-      27102211,
-      27102212,
-      27102213
-    ],
-    "SceneActionGroupId": 27102200,
-    "IsCanSkipSceneAction": true,
-    "SkipMessageID": 101,
-    "CameraVisions": [
-      0,
-      2
-    ],
-    "CameraDefaultPosition": [
-      4,
-      2
-    ],
-    "AttackTeamBGM": "BGM_Combat_Yang_4",
-    "DefendTeamBGM": "BGM_Combat_Yin_4",
-    "FormationBGM": "BGM_Combat_Preparation_4",
-    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap_ABS/MiniMap_1204.PNG@MiniMap_1204",
-    "CustomLoadingUI": [
-      6
-    ],
-    "SceneNameStrKey": "ST:221494",
-    "AttackWinDescStrKey": "ST:267307",
-    "DefendLoseDescStrKey": "ST:3567"
-  },
-  {
-    "ID": 27102220,
-    "VersionTag": 71,
-    "Strategy": 27102200,
-    "TurnMax": 15,
-    "AttackWinCondGroupIds": [
-      27102201
-    ],
-    "DefendWinCondGroupIds": [
-      3
-    ],
-    "AttackBatteAssistId": 71114,
-    "AttackTeamFormationMin": 1,
-    "AttackTeamFormationMax": 5,
-    "DefendTeamFormationMin": 1,
-    "DefendTeamFormationMax": 99,
-    "AttackTeamFormationGrids": [
-      {
-        "X": 3,
-        "Y": 1,
-        "DirX": 3,
-        "DirY": 3
-      },
-      {
-        "X": 4,
-        "Y": 1,
-        "DirX": 4,
-        "DirY": 4
-      },
-      {
-        "X": 5,
-        "Y": 1,
-        "DirX": 5,
-        "DirY": 4
-      },
-      {
-        "X": 3,
-        "Y": 2,
-        "DirX": 3,
-        "DirY": 5
-      },
-      {
-        "X": 4,
-        "Y": 2,
-        "DirX": 4,
-        "DirY": 6
-      },
-      {
-        "X": 5,
-        "Y": 2,
-        "DirX": 5,
-        "DirY": 7
-      }
-    ],
-    "CharActorSetups": [
-      {
-        "ActorId": 451,
-        "X": 3,
-        "Y": 10,
-        "DirX": 3,
-        "DirY": 7,
-        "TeamType": 4,
-        "TeamId": 45,
-        "CharacterId": 152132554,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 452,
-        "X": 6,
-        "Y": 12,
-        "DirX": 5,
-        "DirY": 7,
-        "TeamType": 4,
-        "TeamId": 45,
-        "CharacterId": 152132551,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 453,
-        "X": 2,
-        "Y": 12,
-        "DirX": 2,
-        "DirY": 8,
-        "TeamType": 4,
-        "TeamId": 45,
-        "CharacterId": 152132552,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 454,
-        "X": 5,
-        "Y": 10,
-        "DirX": 5,
-        "DirY": 7,
-        "TeamType": 4,
-        "TeamId": 45,
-        "CharacterId": 152132553,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      }
-    ],
-    "BattleMapId": 1235,
-    "DefaultNpcLevel": 70,
-    "BattleMapResPath": "LandScape01Series/Maps/1235_ABS/",
-    "BattleEventTriggerInfos": [
-      27102201,
-      27102202,
-      27102203,
-      27102204,
-      27102205
-    ],
-    "BattleAchievementIds": [
-      27102221,
-      27102222,
-      27102223
-    ],
-    "SceneActionGroupId": 27102200,
-    "IsCanSkipSceneAction": true,
-    "SkipMessageID": 101,
-    "CameraVisions": [
-      0,
-      2
-    ],
-    "CameraDefaultPosition": [
-      4,
-      2
-    ],
-    "AttackTeamBGM": "BGM_Combat_Yang_3",
-    "DefendTeamBGM": "BGM_Combat_Yin_3",
-    "FormationBGM": "BGM_Combat_Preparation_3",
-    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap_ABS/MiniMap_1204.PNG@MiniMap_1204",
-    "CustomLoadingUI": [
-      6
-    ],
-    "SceneNameStrKey": "ST:221494",
-    "AttackWinDescStrKey": "ST:267307",
-    "DefendLoseDescStrKey": "ST:3567"
-  },
-  {
-    "ID": 27102300,
-    "VersionTag": 71,
-    "Strategy": 1,
-    "TurnMax": 1,
-    "AttackWinCondGroupIds": [
-      4
-    ],
-    "DefendWinCondGroupIds": [
-      3
-    ],
-    "AttackStaticActorPoolId": 144,
-    "AttackTeamFormationMin": 1,
-    "AttackTeamFormationMax": 5,
-    "DefendTeamFormationMin": 1,
-    "DefendTeamFormationMax": 99,
-    "AttackTeamFormationGrids": [
-      {
-        "X": 7,
-        "Y": 10,
-        "DirX": 7,
-        "DirY": 9
-      },
-      {
-        "X": 7,
-        "Y": 12,
-        "DirX": 7,
-        "DirY": 13
-      },
-      {
-        "X": 6,
-        "Y": 11,
-        "DirX": 5,
-        "DirY": 11
-      },
-      {
-        "X": 8,
-        "Y": 11,
-        "DirX": 3,
-        "DirY": 11
-      },
-      {
-        "X": 7,
-        "Y": 11,
-        "DirX": 3,
-        "DirY": 11
-      }
-    ],
-    "CharActorSetups": [
-      {
-        "ActorId": 411,
-        "X": 3,
-        "Y": 11,
-        "DirX": 6,
-        "DirY": 11,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 153010456,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 412,
-        "X": 7,
-        "Y": 7,
-        "DirX": 7,
-        "DirY": 10,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 153010456,
-        "HpPercent": 5000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 413,
-        "X": 7,
-        "Y": 15,
-        "DirX": 7,
-        "DirY": 11,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 153010456,
-        "HpPercent": 7000,
-        "SetupFlags": 7
-      }
-    ],
-    "BattleMapId": 1200,
-    "DefaultNpcLevel": 68,
-    "BattleMapResPath": "LandScape01Series/Maps/1200_ABS/",
-    "IsCanSkipSceneAction": true,
-    "SkipMessageID": 101,
-    "CameraVisions": [
-      0,
-      2
-    ],
-    "AttackTeamBGM": "BGM_Combat_Yang_2",
-    "DefendTeamBGM": "BGM_Combat_Yin_2",
-    "FormationBGM": "BGM_Combat_Preparation_2",
-    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap_ABS/MiniMap_1200.png@MiniMap_1200",
-    "CustomLoadingUI": [
-      6
-    ],
-    "SceneNameStrKey": "ST:265915",
-    "AttackWinDescStrKey": "ST:268897",
-    "DefendLoseDescStrKey": "ST:3567"
-  },
-  {
-    "ID": 27102400,
-    "VersionTag": 71,
-    "Strategy": 1,
-    "TurnMax": 1,
-    "AttackWinCondGroupIds": [
-      4
-    ],
-    "DefendWinCondGroupIds": [
-      3
-    ],
-    "AttackStaticActorPoolId": 144,
-    "AttackTeamFormationMin": 1,
-    "AttackTeamFormationMax": 5,
-    "DefendTeamFormationMin": 1,
-    "DefendTeamFormationMax": 99,
-    "AttackTeamFormationGrids": [
-      {
-        "X": 9,
-        "Y": 11,
-        "DirX": 5,
-        "DirY": 11
-      },
-      {
-        "X": 10,
-        "Y": 13,
-        "DirX": 12,
-        "DirY": 15
-      },
-      {
-        "X": 10,
-        "Y": 11,
-        "DirX": 12,
-        "DirY": 9
-      },
-      {
-        "X": 9,
-        "Y": 13,
-        "DirX": 6,
-        "DirY": 14
-      },
-      {
-        "X": 10,
-        "Y": 12,
-        "DirX": 14,
-        "DirY": 12
-      }
-    ],
-    "CharActorSetups": [
-      {
-        "ActorId": 411,
-        "X": 5,
-        "Y": 11,
-        "DirX": 9,
-        "DirY": 11,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 153010456,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 412,
-        "X": 6,
-        "Y": 14,
-        "DirX": 9,
-        "DirY": 13,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 153010456,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 413,
-        "X": 12,
-        "Y": 15,
-        "DirX": 10,
-        "DirY": 13,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 153010456,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 414,
-        "X": 14,
-        "Y": 12,
-        "DirX": 10,
-        "DirY": 11,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 153010456,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 415,
-        "X": 12,
-        "Y": 9,
-        "DirX": 10,
-        "DirY": 11,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 153010456,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      }
-    ],
-    "BattleMapId": 1220,
-    "DefaultNpcLevel": 68,
-    "BattleMapResPath": "LandScape01Series/Maps/1220_ABS/",
-    "IsCanSkipSceneAction": true,
-    "SkipMessageID": 101,
-    "CameraVisions": [
-      0,
-      2
-    ],
-    "AttackTeamBGM": "BGM_Combat_Yang_4",
-    "DefendTeamBGM": "BGM_Combat_Yin_4",
-    "FormationBGM": "BGM_Combat_Preparation_4",
-    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap05_ABS/MiniMap_1220.png@MiniMap_1220",
-    "CustomLoadingUI": [
-      6
-    ],
-    "SceneNameStrKey": "ST:265914",
-    "AttackWinDescStrKey": "ST:268897",
-    "DefendLoseDescStrKey": "ST:3567"
-  },
-  {
-    "ID": 27102500,
-    "VersionTag": 71,
-    "Strategy": 1,
-    "TurnMax": 3,
-    "AttackWinCondGroupIds": [
-      4
-    ],
-    "DefendWinCondGroupIds": [
-      3
-    ],
-    "AttackStaticActorPoolId": 144,
-    "AttackTeamFormationMin": 1,
-    "AttackTeamFormationMax": 5,
-    "DefendTeamFormationMin": 1,
-    "DefendTeamFormationMax": 99,
-    "AttackTeamFormationGrids": [
-      {
-        "X": 7,
-        "Y": 4,
-        "DirX": 10,
-        "DirY": 7
-      },
-      {
-        "X": 8,
-        "Y": 3,
-        "DirX": 11,
-        "DirY": 6
-      },
-      {
-        "X": 9,
-        "Y": 3,
-        "DirX": 12,
-        "DirY": 6
-      },
-      {
-        "X": 9,
-        "Y": 2,
-        "DirX": 12,
-        "DirY": 5
-      },
-      {
-        "X": 8,
-        "Y": 4,
-        "DirX": 11,
-        "DirY": 7
-      }
-    ],
-    "CharActorSetups": [
-      {
-        "ActorId": 421,
-        "X": 8,
-        "Y": 7,
-        "DirX": 7,
-        "DirY": 4,
-        "TeamType": 4,
-        "TeamId": 42,
-        "CharacterId": 153010456,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 411,
-        "X": 10,
-        "Y": 7,
-        "DirX": 8,
-        "DirY": 4,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 153010458,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 412,
-        "X": 12,
-        "Y": 5,
-        "DirX": 9,
-        "DirY": 3,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 153010458,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 422,
-        "X": 9,
-        "Y": 6,
-        "DirX": 8,
-        "DirY": 4,
-        "TeamType": 4,
-        "TeamId": 42,
-        "CharacterId": 153010456,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 423,
-        "X": 10,
-        "Y": 5,
-        "DirX": 8,
-        "DirY": 3,
-        "TeamType": 4,
-        "TeamId": 42,
-        "CharacterId": 153010456,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 424,
-        "X": 11,
-        "Y": 4,
-        "DirX": 9,
-        "DirY": 3,
-        "TeamType": 4,
-        "TeamId": 42,
-        "CharacterId": 153010456,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 425,
-        "X": 12,
-        "Y": 3,
-        "DirX": 9,
-        "DirY": 2,
-        "TeamType": 4,
-        "TeamId": 42,
-        "CharacterId": 153010456,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      }
-    ],
-    "BattleMapId": 1201,
-    "DefaultNpcLevel": 68,
-    "BattleMapResPath": "LandScape01Series/Maps/1201_ABS/",
-    "BattleEventTriggerInfos": [
-      27102503
-    ],
-    "BattleAchievementIds": [
-      27102501,
-      27102502,
-      27102503
-    ],
-    "IsCanSkipSceneAction": true,
-    "SkipMessageID": 101,
-    "CameraVisions": [
-      0,
-      2
-    ],
-    "AttackTeamBGM": "BGM_Combat_Yang_3",
-    "DefendTeamBGM": "BGM_Combat_Yin_3",
-    "FormationBGM": "BGM_Combat_Preparation_3",
-    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap01_ABS/MiniMap_1201.png@MiniMap_1201",
-    "CustomLoadingUI": [
-      6
-    ],
-    "SceneNameStrKey": "ST:265913",
-    "AttackWinDescStrKey": "ST:268898",
-    "DefendLoseDescStrKey": "ST:3567"
   }
 ]

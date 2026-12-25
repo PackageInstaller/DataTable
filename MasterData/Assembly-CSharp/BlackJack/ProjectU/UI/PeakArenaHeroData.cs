@@ -25,27 +25,27 @@ public class PeakArenaHeroData
 	{
 	}
 
-	public PeakArenaHeroData(int _1, bool _1, bool _1)
+	public PeakArenaHeroData(int p1, bool p2, bool p3)
 	{
-		heroId = _1;
-		isSpare = _1;
-		isMercenary = _1;
-		battleAssistId = CharacterUtil.GetBattleAssistByCharId(_1);
+		heroId = p1;
+		isSpare = p2;
+		isMercenary = p3;
+		battleAssistId = CharacterUtil.GetBattleAssistByCharId(p1);
 	}
 
-	public static long GetHeroHashKey(int _1, bool _1)
+	public static long GetHeroHashKey(int p1, bool p2)
 	{
-		long num = (_1 ? 1 : 0);
-		return _1 | (num << 32);
+		long num = (p2 ? 1 : 0);
+		return p1 | (num << 32);
 	}
 
-	public static int GetHeroId(long _1)
+	public static int GetHeroId(long p1)
 	{
-		return (int)_1;
+		return (int)p1;
 	}
 
-	public static bool IsMercenary(long _1)
+	public static bool IsMercenary(long p1)
 	{
-		return _1 >> 32 == 1;
+		return p1 >> 32 == 1;
 	}
 }

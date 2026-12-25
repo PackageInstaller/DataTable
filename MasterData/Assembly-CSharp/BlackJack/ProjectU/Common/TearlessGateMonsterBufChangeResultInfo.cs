@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateMonsterBufChangeResultInfo : TearlessGateResultInfo
 {
 	[CompilerGenerated]
-	private bool _0024zTA;
+	private bool _0024suA;
 
 	[CompilerGenerated]
-	private int _0024ZTA;
+	private int _0024SuA;
 
 	public bool IsAdd
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024zTA;
+			return _0024suA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zTA = value;
+			_0024suA = value;
 		}
 	}
 
@@ -29,17 +29,17 @@ public class TearlessGateMonsterBufChangeResultInfo : TearlessGateResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZTA;
+			return _0024SuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZTA = value;
+			_0024SuA = value;
 		}
 	}
 
-	public TearlessGateMonsterBufChangeResultInfo(Grid2D _1)
-		: base(TearlessGateResultType.MonsterBuf, _1)
+	public TearlessGateMonsterBufChangeResultInfo(Grid2D p1)
+		: base(TearlessGateResultType.MonsterBuf, p1)
 	{
 	}
 }

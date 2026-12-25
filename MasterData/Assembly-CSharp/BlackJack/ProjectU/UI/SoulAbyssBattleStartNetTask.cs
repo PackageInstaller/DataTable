@@ -6,9 +6,9 @@ public class SoulAbyssBattleStartNetTask : ProjectUNetWorkTansactionTask
 {
 	private int m_levelId;
 
-	public SoulAbyssBattleStartNetTask(int _1)
+	public SoulAbyssBattleStartNetTask(int p1)
 	{
-		m_levelId = _1;
+		m_levelId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -39,9 +39,9 @@ public class SoulAbyssBattleStartNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnSoulAbyssBattleStart(int _1)
+	private void OnSoulAbyssBattleStart(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

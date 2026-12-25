@@ -80,37 +80,37 @@ public class EmojiLinkText : EmojiText, IPointerClickHandler, IEventSystemHandle
 		}
 	}
 
-	public void SetBattleHeroEquipmentContentText(string _1)
+	public void SetBattleHeroEquipmentContentText(string p1)
 	{
-		m_content = ReplaceLink(_1);
-		m_ContentStr = ReplaceEmoji(_1);
+		m_content = ReplaceLink(p1);
+		m_ContentStr = ReplaceEmoji(p1);
 		m_OutputText = ReplaceEmoji(m_content);
 		SetVerticesDirty();
 	}
 
-	public static string GetChatLink(string _1, ulong _1)
+	public static string GetChatLink(string p1, ulong p2)
 	{
-		return string.Format("<color=blue> <link type={1} click=true bgcolor=%00000000>{0}</link> </color>", _1, _1);
+		return string.Format("<color=blue> <link type={1} click=true bgcolor=%00000000>{0}</link> </color>", p1, p2);
 	}
 
-	protected override void OnPopulateMesh(VertexHelper _1)
+	protected override void OnPopulateMesh(VertexHelper p1)
 	{
-		base.OnPopulateMesh(_1);
+		base.OnPopulateMesh(p1);
 		UIVertex vertex = default;
 		foreach (LinkInfo linkInfo in m_LinkInfos)
 		{
 			linkInfo.boxes.Clear();
-			if (linkInfo.startIndex >= _1.currentVertCount)
+			if (linkInfo.startIndex >= p1.currentVertCount)
 			{
 				continue;
 			}
-			_1.PopulateUIVertex(ref vertex, linkInfo.startIndex);
+			p1.PopulateUIVertex(ref vertex, linkInfo.startIndex);
 			Vector3 position = vertex.position;
 			Bounds bounds = new Bounds(position, Vector3.zero);
 			int i = linkInfo.startIndex;
-			for (int endIndex = linkInfo.endIndex; i < endIndex && i < _1.currentVertCount; i++)
+			for (int endIndex = linkInfo.endIndex; i < endIndex && i < p1.currentVertCount; i++)
 			{
-				_1.PopulateUIVertex(ref vertex, i);
+				p1.PopulateUIVertex(ref vertex, i);
 				position = vertex.position;
 				if (position.x < bounds.min.x)
 				{
@@ -133,13 +133,13 @@ public class EmojiLinkText : EmojiText, IPointerClickHandler, IEventSystemHandle
 		UpdateOutputText();
 	}
 
-	public virtual void OnPointerClick(PointerEventData _1)
+	public virtual void OnPointerClick(PointerEventData p1)
 	{
 		if (!IsActive())
 		{
 			return;
 		}
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(rectTransform, _1.position, _1.pressEventCamera, out var localPoint);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(rectTransform, p1.position, p1.pressEventCamera, out var localPoint);
 		foreach (LinkInfo linkInfo in m_LinkInfos)
 		{
 			if (!linkInfo.isCareClick)
@@ -160,28 +160,28 @@ public class EmojiLinkText : EmojiText, IPointerClickHandler, IEventSystemHandle
 		}
 	}
 
-	public virtual void OnPointerUp(PointerEventData _1)
+	public virtual void OnPointerUp(PointerEventData p1)
 	{
 	}
 
-	public void OnPointerDown(PointerEventData _1)
+	public void OnPointerDown(PointerEventData p1)
 	{
 	}
 
-	public static string ReplaceLink(string _1)
+	public static string ReplaceLink(string p1)
 	{
 		s_TextBuilder.Length = 0;
 		int num = 0;
-		foreach (Match item in s_LinkRegex.Matches(_1))
+		foreach (Match item in s_LinkRegex.Matches(p1))
 		{
 			if (s_LinkRegexDetail.Matches(item.Groups.get_Item("DETAIL").Value).Count != 0)
 			{
-				s_TextBuilder.Append(_1.Substring(num, item.Index - num));
+				s_TextBuilder.Append(p1.Substring(num, item.Index - num));
 				s_TextBuilder.Append(item.Groups.get_Item("CONTENT").Value);
 				num = item.Index + item.Length;
 			}
 		}
-		s_TextBuilder.Append(_1.Substring(num, _1.Length - num));
+		s_TextBuilder.Append(p1.Substring(num, p1.Length - num));
 		return s_TextBuilder.ToString();
 	}
 
@@ -190,19 +190,19 @@ public class EmojiLinkText : EmojiText, IPointerClickHandler, IEventSystemHandle
 		m_OutputText = GetOutputText(m_ContentStr);
 	}
 
-	protected virtual string GetOutputText(string _1)
+	protected virtual string GetOutputText(string p1)
 	{
 		s_TextBuilder.Length = 0;
 		m_LinkInfos.Clear();
 		int num = 0;
-		foreach (Match item in s_LinkRegex.Matches(_1))
+		foreach (Match item in s_LinkRegex.Matches(p1))
 		{
 			MatchCollection matchCollection = s_LinkRegexDetail.Matches(item.Groups.get_Item("DETAIL").Value);
 			if (matchCollection.Count == 0)
 			{
 				continue;
 			}
-			s_TextBuilder.Append(_1.Substring(num, item.Index - num));
+			s_TextBuilder.Append(p1.Substring(num, item.Index - num));
 			LinkInfo linkInfo = new LinkInfo();
 			linkInfo.startIndex = s_TextBuilder.Length * 4;
 			linkInfo.endIndex = (s_TextBuilder.Length + item.Groups.get_Item("CONTENT").Length - 1) * 4 + 3;
@@ -229,7 +229,7 @@ public class EmojiLinkText : EmojiText, IPointerClickHandler, IEventSystemHandle
 			s_TextBuilder.Append(item.Groups.get_Item("CONTENT").Value);
 			num = item.Index + item.Length;
 		}
-		s_TextBuilder.Append(_1.Substring(num, _1.Length - num));
+		s_TextBuilder.Append(p1.Substring(num, p1.Length - num));
 		return s_TextBuilder.ToString();
 	}
 }

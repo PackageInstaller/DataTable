@@ -29,7 +29,7 @@ public class PrizePoolManager
 		{
 			if (m_pinBallSlotMachine != null)
 			{
-				return LinkedPoolInfos.Find((PrizePoolInfo prizePoolInfo) => m_pinBallSlotMachine.IsPrizePoolUnlocked(prizePoolInfo.PoolId)) != null;
+				return LinkedPoolInfos.Find((PrizePoolInfo p1) => m_pinBallSlotMachine.IsPrizePoolUnlocked(p1.PoolId)) != null;
 			}
 			return false;
 		}
@@ -39,7 +39,7 @@ public class PrizePoolManager
 	{
 		get
 		{
-			BagItem bagItem = GameStaticVar.gamePlayer._0024jhD<BagItem>(m_costItemInfo.ItemType, m_costItemInfo.ItemId);
+			BagItem bagItem = GameStaticVar.gamePlayer._0024liD<BagItem>(m_costItemInfo.ItemType, m_costItemInfo.ItemId);
 			if (bagItem == null)
 			{
 				return m_emptyCostItem;
@@ -54,21 +54,21 @@ public class PrizePoolManager
 
 	public int MaxDrawTimesOnce => ConfigDataLoader.Instance.GetConfigDataPinballSlotMachineInfo(PinballSlotMachineId).SignalRaffleMaxCout;
 
-	public PrizePoolManager(int _1)
+	public PrizePoolManager(int p1)
 	{
-		PinballSlotMachineId = _1;
+		PinballSlotMachineId = p1;
 		m_poolInfoMapping = new Dictionary<int, PrizePoolInfo>();
-		ConfigDataPinballSlotMachineInfo configDataPinballSlotMachineInfo = ConfigDataLoader.Instance.GetConfigDataPinballSlotMachineInfo(_1);
+		ConfigDataPinballSlotMachineInfo configDataPinballSlotMachineInfo = ConfigDataLoader.Instance.GetConfigDataPinballSlotMachineInfo(p1);
 		m_costItemInfo = configDataPinballSlotMachineInfo.Materials.get_Item(0);
 		m_emptyCostItem = new BagItem(m_costItemInfo.ItemType, m_costItemInfo.ItemId, 0);
 		IReadOnlyRaffle readOnlyRaffle = GameStaticVar.gamePlayer.GetReadOnlyRaffle();
-		m_pinBallSlotMachine = readOnlyRaffle.GetReadOnlyPinBallSlotMachineById(_1);
+		m_pinBallSlotMachine = readOnlyRaffle.GetReadOnlyPinBallSlotMachineById(p1);
 		if (m_pinBallSlotMachine == null)
 		{
 			return;
 		}
 		LinkedPoolInfos = new LinkedList<PrizePoolInfo>();
-		IEnumerable<int> allPrizePoolConfIdsByPinBallConfId = ConfigDataLoader.Instance.GetAllPrizePoolConfIdsByPinBallConfId(_1);
+		IEnumerable<int> allPrizePoolConfIdsByPinBallConfId = ConfigDataLoader.Instance.GetAllPrizePoolConfIdsByPinBallConfId(p1);
 		for (int i = 0; i < allPrizePoolConfIdsByPinBallConfId.Count(); i++)
 		{
 			int num = allPrizePoolConfIdsByPinBallConfId.ElementAt(i);
@@ -88,14 +88,14 @@ public class PrizePoolManager
 		}
 	}
 
-	public void UpdateRemainAmount(int _1)
+	public void UpdateRemainAmount(int p1)
 	{
-		if (!m_poolInfoMapping.TryGetValue(_1, out var value))
+		if (!m_poolInfoMapping.TryGetValue(p1, out var value))
 		{
-			Debug.LogWarning("Invalid poolId: ", _1);
+			Debug.LogWarning("Invalid poolId: ", p1);
 			return;
 		}
-		IReadyOnlyPinBallPrizePool readyOnlyPinBallPrizePoolById = m_pinBallSlotMachine.GetReadyOnlyPinBallPrizePoolById(_1);
+		IReadyOnlyPinBallPrizePool readyOnlyPinBallPrizePoolById = m_pinBallSlotMachine.GetReadyOnlyPinBallPrizePoolById(p1);
 		IDictionary<int, int> alreadyGetPrizeIdAndCountByPrizeType = readyOnlyPinBallPrizePoolById.GetAlreadyGetPrizeIdAndCountByPrizeType(PinBallMachinePrizeType.Normal);
 		IDictionary<int, int> alreadyGetPrizeIdAndCountByPrizeType2 = readyOnlyPinBallPrizePoolById.GetAlreadyGetPrizeIdAndCountByPrizeType(PinBallMachinePrizeType.Grand);
 		foreach (CatBoxRewardItem rewardItem in value.RewardItems)
@@ -111,11 +111,11 @@ public class PrizePoolManager
 		}
 	}
 
-	public bool ChangeCurrentPrizePool(int _1)
+	public bool ChangeCurrentPrizePool(int p1)
 	{
 		for (LinkedListNode<PrizePoolInfo> linkedListNode = LinkedPoolInfos.First; linkedListNode != null; linkedListNode = linkedListNode.Next)
 		{
-			if (linkedListNode.Value.PoolId == _1)
+			if (linkedListNode.Value.PoolId == p1)
 			{
 				m_currentNode = linkedListNode;
 				return true;
@@ -124,22 +124,22 @@ public class PrizePoolManager
 		return false;
 	}
 
-	public PrizePoolInfo GetNavigatePoolInfo(int _1, NavigateType _1)
+	public PrizePoolInfo GetNavigatePoolInfo(int p1, NavigateType p2)
 	{
-		if (m_poolInfoMapping.TryGetValue(_1, out var value))
+		if (m_poolInfoMapping.TryGetValue(p1, out var value))
 		{
-			return GetNavigatePoolInfo(value, _1);
+			return GetNavigatePoolInfo(value, p2);
 		}
 		return null;
 	}
 
-	public PrizePoolInfo GetNavigatePoolInfo(PrizePoolInfo _1, NavigateType _1)
+	public PrizePoolInfo GetNavigatePoolInfo(PrizePoolInfo p1, NavigateType p2)
 	{
-		return _1 switch
+		return p2 switch
 		{
-			NavigateType.Prev => _1.Prev, 
-			NavigateType.Next => _1.Next, 
-			NavigateType.Curr => _1, 
+			NavigateType.Prev => p1.Prev, 
+			NavigateType.Next => p1.Next, 
+			NavigateType.Curr => p1, 
 			_ => null, 
 		};
 	}

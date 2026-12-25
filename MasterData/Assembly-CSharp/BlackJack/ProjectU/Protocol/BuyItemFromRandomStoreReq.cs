@@ -95,14 +95,14 @@ public sealed class BuyItemFromRandomStoreReq : IMessage<BuyItemFromRandomStoreR
 	}
 
 	[DebuggerNonUserCode]
-	public BuyItemFromRandomStoreReq(BuyItemFromRandomStoreReq _1)
+	public BuyItemFromRandomStoreReq(BuyItemFromRandomStoreReq p1)
 		: this()
 	{
-		StoreId_ = _1.StoreId_;
-		Index_ = _1.Index_;
-		SelectedIndex_ = _1.SelectedIndex_;
-		Count_ = _1.Count_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		StoreId_ = p1.StoreId_;
+		Index_ = p1.Index_;
+		SelectedIndex_ = p1.SelectedIndex_;
+		Count_ = p1.Count_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class BuyItemFromRandomStoreReq : IMessage<BuyItemFromRandomStoreR
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BuyItemFromRandomStoreReq);
+		return Equals(p1 as BuyItemFromRandomStoreReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BuyItemFromRandomStoreReq _1)
+	public bool Equals(BuyItemFromRandomStoreReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (StoreId != _1.StoreId)
+		if (StoreId != p1.StoreId)
 		{
 			return false;
 		}
-		if (Index != _1.Index)
+		if (Index != p1.Index)
 		{
 			return false;
 		}
-		if (SelectedIndex != _1.SelectedIndex)
+		if (SelectedIndex != p1.SelectedIndex)
 		{
 			return false;
 		}
-		if (Count != _1.Count)
+		if (Count != p1.Count)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class BuyItemFromRandomStoreReq : IMessage<BuyItemFromRandomStoreR
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (StoreId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(StoreId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(StoreId);
 		}
 		if (Index != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Index);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Index);
 		}
 		if (SelectedIndex != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SelectedIndex);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SelectedIndex);
 		}
 		if (Count != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Count);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Count);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class BuyItemFromRandomStoreReq : IMessage<BuyItemFromRandomStoreR
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BuyItemFromRandomStoreReq _1)
+	public void MergeFrom(BuyItemFromRandomStoreReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.StoreId != 0)
+			if (p1.StoreId != 0)
 			{
-				StoreId = _1.StoreId;
+				StoreId = p1.StoreId;
 			}
-			if (_1.Index != 0)
+			if (p1.Index != 0)
 			{
-				Index = _1.Index;
+				Index = p1.Index;
 			}
-			if (_1.SelectedIndex != 0)
+			if (p1.SelectedIndex != 0)
 			{
-				SelectedIndex = _1.SelectedIndex;
+				SelectedIndex = p1.SelectedIndex;
 			}
-			if (_1.Count != 0)
+			if (p1.Count != 0)
 			{
-				Count = _1.Count;
+				Count = p1.Count;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				StoreId = _1.ReadInt32();
+				StoreId = p1.ReadInt32();
 				break;
 			case 16u:
-				Index = _1.ReadInt32();
+				Index = p1.ReadInt32();
 				break;
 			case 24u:
-				SelectedIndex = _1.ReadInt32();
+				SelectedIndex = p1.ReadInt32();
 				break;
 			case 32u:
-				Count = _1.ReadInt32();
+				Count = p1.ReadInt32();
 				break;
 			}
 		}

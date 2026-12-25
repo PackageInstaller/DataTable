@@ -1,0 +1,333 @@
+[
+  {
+    "ID": 101,
+    "Remark": "战外 占领地格恢复粮食80；只在真实占领发放",
+    "Type": "MajorBattleFieldGridEffectType_CaptureSupplyDelta",
+    "P1": 80,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied"
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB75SanGuo_ABS/sanguo_liangcao.png@sanguo_liangcao",
+    "Visible": true,
+    "NameStrKey": "ST:275033",
+    "DescStrKey": "ST:276249"
+  },
+  {
+    "ID": 102,
+    "Remark": "战外 占领地格恢复粮食40；只在真实占领发放",
+    "Type": "MajorBattleFieldGridEffectType_CaptureSupplyDelta",
+    "P1": 40,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied"
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB75SanGuo_ABS/sanguo_liangcao.png@sanguo_liangcao",
+    "Visible": true,
+    "NameStrKey": "ST:275033",
+    "DescStrKey": "ST:276551"
+  },
+  {
+    "ID": 1001,
+    "Remark": "巨野BUF",
+    "Type": "MajorBattleFieldGridEffectType_UnoccupiedTargetEffect",
+    "P1": 10010408,
+    "P2": 7503701,
+    "IsDynamic": true,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridNotOccupied",
+        "P1": 10010103
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I810900208.png@I810900208",
+    "Visible": true,
+    "NameStrKey": "ST:276704",
+    "DescStrKey": "ST:276858"
+  },
+  {
+    "ID": 1002,
+    "Remark": "濮阳BUF",
+    "Type": "MajorBattleFieldGridEffectType_UnoccupiedTargetEffect",
+    "P1": 10010408,
+    "P2": 7503801,
+    "IsDynamic": true,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridNotOccupied",
+        "P1": 10010703
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I810900207.png@I810900207",
+    "Visible": true,
+    "NameStrKey": "ST:275681",
+    "DescStrKey": "ST:276902"
+  },
+  {
+    "ID": 1100,
+    "Remark": "顽强抵抗",
+    "Type": "MajorBattleFieldGridEffectType_BattleTurnSupplyCostDelta",
+    "P1": 3,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridNotOccupied"
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB75SanGuo_ABS/sanguo_liangcao.png@sanguo_liangcao",
+    "Visible": true,
+    "NameStrKey": "ST:275682",
+    "DescStrKey": "ST:276903"
+  },
+  {
+    "ID": 1102,
+    "Remark": "精锐战兵",
+    "Type": "MajorBattleFieldGridEffectType_UnoccupiedBattleEffect",
+    "P1": 75030,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridNotOccupied"
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Equip_ABS/Equip_guishenjinguan.png@Equip_guishenjinguan",
+    "Visible": true,
+    "NameStrKey": "ST:274577",
+    "DescStrKey": "ST:276878"
+  },
+  {
+    "ID": 1103,
+    "Remark": "精锐弓兵",
+    "Type": "MajorBattleFieldGridEffectType_UnoccupiedBattleEffect",
+    "P1": 75031,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridNotOccupied"
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Equip_ABS/Equip_guishenjinguan.png@Equip_guishenjinguan",
+    "Visible": true,
+    "NameStrKey": "ST:274578",
+    "DescStrKey": "ST:276879"
+  },
+  {
+    "ID": 1104,
+    "Remark": "精锐骑兵",
+    "Type": "MajorBattleFieldGridEffectType_UnoccupiedBattleEffect",
+    "P1": 75032,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridNotOccupied"
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Equip_ABS/Equip_guishenjinguan.png@Equip_guishenjinguan",
+    "Visible": true,
+    "NameStrKey": "ST:274579",
+    "DescStrKey": "ST:276880"
+  },
+  {
+    "ID": 1105,
+    "Remark": "吕布亲卫",
+    "Type": "MajorBattleFieldGridEffectType_UnoccupiedBattleEffect",
+    "P1": 75033,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridNotOccupied"
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Equip_ABS/Equip_huanyuekui.png@Equip_huanyuekui",
+    "Visible": true,
+    "NameStrKey": "ST:274580",
+    "DescStrKey": "ST:276881"
+  },
+  {
+    "ID": 1106,
+    "Remark": "陷阵营",
+    "Type": "MajorBattleFieldGridEffectType_UnoccupiedBattleEffect",
+    "P1": 75034,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridNotOccupied"
+      }
+    ]
+  },
+  {
+    "ID": 1107,
+    "Remark": "坚墙高垒",
+    "Type": "MajorBattleFieldGridEffectType_UnoccupiedBattleEffect",
+    "P1": 75035,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridNotOccupied"
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Icon_Wall.png@Icon_Wall",
+    "Visible": true,
+    "NameStrKey": "ST:274582",
+    "DescStrKey": "ST:275039"
+  },
+  {
+    "ID": 1108,
+    "Remark": "整装待发",
+    "Type": "MajorBattleFieldGridEffectType_UnoccupiedBattleEffect",
+    "P1": 75036,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridNotOccupied"
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I400020194.png@I400020194",
+    "Visible": true,
+    "NameStrKey": "ST:274583",
+    "DescStrKey": "ST:275040"
+  },
+  {
+    "ID": 1109,
+    "Remark": "据点支援",
+    "Type": "MajorBattleFieldGridEffectType_GarrisonEffect",
+    "P1": 75037,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied"
+      }
+    ]
+  },
+  {
+    "ID": 1110,
+    "Remark": "据点支援",
+    "Type": "MajorBattleFieldGridEffectType_GarrisonEffect",
+    "P1": 75038,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied"
+      }
+    ]
+  },
+  {
+    "ID": 1111,
+    "Remark": "吕布支援",
+    "Type": "MajorBattleFieldGridEffectType_UnoccupiedEnemySupport",
+    "P1": 1101,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridNotOccupied"
+      },
+      {
+        "Type": "MajorBattleFieldEventConditionType_EnemyAlive",
+        "P1": 1101
+      }
+    ]
+  },
+  {
+    "ID": 1112,
+    "Remark": "神机车",
+    "Type": "MajorBattleFieldGridEffectType_CaptureSceneOverride",
+    "P1": 10010408,
+    "P2": 1001,
+    "IsDynamic": true,
+    "UnlockConditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied",
+        "P1": 10010706
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/I1000000065.PNG@I1000000065",
+    "Visible": true,
+    "NameStrKey": "ST:191646",
+    "DescStrKey": "ST:276308"
+  },
+  {
+    "ID": 1113,
+    "Remark": "濮阳未占领支援定陶",
+    "Type": "MajorBattleFieldGridEffectType_UnoccupiedEnemySupport",
+    "P1": 1103,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridNotOccupied",
+        "P1": 10010703
+      },
+      {
+        "Type": "MajorBattleFieldEventConditionType_EnemyAlive",
+        "P1": 1103
+      },
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridNotOccupied"
+      }
+    ]
+  },
+  {
+    "ID": 1114,
+    "Remark": "哨所支援",
+    "Type": "MajorBattleFieldGridEffectType_GarrisonEffect",
+    "P1": 75050,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied"
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/I1000000082.png@I1000000082",
+    "Visible": true,
+    "NameStrKey": "ST:276307",
+    "DescStrKey": "ST:276835"
+  },
+  {
+    "ID": 1115,
+    "Remark": "哨所支援",
+    "Type": "MajorBattleFieldGridEffectType_GarrisonEffect",
+    "P1": 75051,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied"
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/I1000000082.png@I1000000082",
+    "Visible": true,
+    "NameStrKey": "ST:276307",
+    "DescStrKey": "ST:276835"
+  },
+  {
+    "ID": 1116,
+    "Remark": "哨所支援",
+    "Type": "MajorBattleFieldGridEffectType_GarrisonEffect",
+    "P1": 75052,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied"
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/I1000000082.png@I1000000082",
+    "Visible": true,
+    "NameStrKey": "ST:276307",
+    "DescStrKey": "ST:276835"
+  },
+  {
+    "ID": 1117,
+    "Remark": "哨所支援",
+    "Type": "MajorBattleFieldGridEffectType_GarrisonEffect",
+    "P1": 75053,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied"
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/I1000000082.png@I1000000082",
+    "Visible": true,
+    "NameStrKey": "ST:276307",
+    "DescStrKey": "ST:276835"
+  },
+  {
+    "ID": 1118,
+    "Remark": "据点支援",
+    "Type": "MajorBattleFieldGridEffectType_GarrisonEffect",
+    "P1": 75070,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldEventConditionType_GridOccupied"
+      }
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I810900216.png@I810900216",
+    "Visible": true,
+    "NameStrKey": "ST:276704",
+    "DescStrKey": "ST:276904"
+  }
+]

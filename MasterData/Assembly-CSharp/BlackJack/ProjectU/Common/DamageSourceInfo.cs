@@ -13,9 +13,9 @@ public class DamageSourceInfo
 		return $"SrcType:{m_srcType} SrcParam1:{m_srcParam1}";
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is DamageSourceInfo damageSourceInfo))
+		if (!(p1 is DamageSourceInfo damageSourceInfo))
 		{
 			return false;
 		}
@@ -39,22 +39,22 @@ public class DamageSourceInfo
 	{
 	}
 
-	public DamageSourceInfo(DamageSourceInfo _1)
+	public DamageSourceInfo(DamageSourceInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_srcType = _1.m_srcType;
-			m_srcParam1 = _1.m_srcParam1;
+			m_srcType = p1.m_srcType;
+			m_srcParam1 = p1.m_srcParam1;
 		}
 	}
 
-	public DamageSourceInfo(DamageSourceType _1, int _1 = 0)
+	public DamageSourceInfo(DamageSourceType p1, int p2 = 0)
 	{
-		m_srcType = _1;
-		m_srcParam1 = _1;
+		m_srcType = p1;
+		m_srcParam1 = p2;
 	}
 
-	public DamageSourceInfo _0024xEb()
+	public DamageSourceInfo _0024dFb()
 	{
 		return new DamageSourceInfo(m_srcType, m_srcParam1);
 	}

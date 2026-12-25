@@ -13,15 +13,15 @@ public class DramaSequenceChainParallelWrap : MonoBehaviour
 
 	public List<DramaBase> mDramaBaseList = new List<DramaBase>();
 
-	public void AddChainParallelCtx(DramaParamContext _1)
+	public void AddChainParallelCtx(DramaParamContext p1)
 	{
-		mChainParallelCtxList.Add(_1);
+		mChainParallelCtxList.Add(p1);
 	}
 
-	public int Register(bool _1 = true)
+	public int Register(bool p1 = true)
 	{
 		mTimeline = MonoSingleton<DramaManager>.Instance.CreateDramaTimeline();
-		if (_1)
+		if (p1)
 		{
 			CreateDramaList();
 		}

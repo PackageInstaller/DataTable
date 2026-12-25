@@ -118,7 +118,7 @@ public class TaiWuUnrealSeaUIController : UIControllerBase
 			TaiWuBattleChapterItemInfoUIController chapterItemInfoCtrl2 = m_chapterItemInfoCtrl;
 			chapterItemInfoCtrl2.EventOnCloseClick = (Action)Delegate.Combine(chapterItemInfoCtrl2.EventOnCloseClick, new Action(CloseChapterInfo));
 		}
-		SetProgressNotice(_1: false, string.Empty);
+		SetProgressNotice(p1: false, string.Empty);
 	}
 
 	public override void Clear()
@@ -145,42 +145,42 @@ public class TaiWuUnrealSeaUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void SetBelongUITask(UITaskBase _1)
+	public void SetBelongUITask(UITaskBase p1)
 	{
 		if (m_playerCurrencyCtrl != null)
 		{
-			m_playerCurrencyCtrl.m_belongTask = _1;
+			m_playerCurrencyCtrl.m_belongTask = p1;
 		}
 	}
 
-	public UIProcess GetShowUIProcess(bool _1)
+	public UIProcess GetShowUIProcess(bool p1)
 	{
 		if (m_mainStateController == null)
 		{
 			return null;
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Show", _1: false, _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Show", p3: false, p1));
 	}
 
-	public UIProcess GetCloseUIProcess(bool _1 = false)
+	public UIProcess GetCloseUIProcess(bool p1 = false)
 	{
 		if (m_mainStateController == null)
 		{
 			return null;
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close", _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close", p1));
 	}
 
-	public void UpdateInfo(TaiWuUnrealSeaViewData _1)
+	public void UpdateInfo(TaiWuUnrealSeaViewData p1)
 	{
-		m_viewData = _1;
+		m_viewData = p1;
 		if (m_mapLayer != null)
 		{
-			m_mapLayer.SetViewData(_1);
+			m_mapLayer.SetViewData(p1);
 		}
 		if (m_starCtrl != null)
 		{
-			m_starCtrl.Show(_1?.SettingConfig);
+			m_starCtrl.Show(p1?.SettingConfig);
 		}
 		UpdateMapToggleState();
 		RefreshBattleButtonVisible();
@@ -194,18 +194,18 @@ public class TaiWuUnrealSeaUIController : UIControllerBase
 		}
 	}
 
-	public bool SwitchMap(int _1)
+	public bool SwitchMap(int p1)
 	{
 		int num;
 		if (m_mapLayer != null)
 		{
-			num = (m_mapLayer.SwitchMap(_1) ? 1 : 0);
+			num = (m_mapLayer.SwitchMap(p1) ? 1 : 0);
 			if (num != 0)
 			{
 				m_mapLayer.SyncScrollContentSize();
 				m_mapLayer.UpdateMapObject();
 				UpdateMapToggleState();
-				RefreshProgressNotice(_1);
+				RefreshProgressNotice(p1);
 			}
 		}
 		else
@@ -215,50 +215,50 @@ public class TaiWuUnrealSeaUIController : UIControllerBase
 		return (byte)num != 0;
 	}
 
-	public bool SelectBattleNode(TaiWuUnrealSeaNodeViewData _1)
+	public bool SelectBattleNode(TaiWuUnrealSeaNodeViewData p1)
 	{
 		if (m_mapLayer != null)
 		{
-			return m_mapLayer.SelectBattleNode(_1);
+			return m_mapLayer.SelectBattleNode(p1);
 		}
 		return false;
 	}
 
-	public bool SelectDialogNode(TaiWuUnrealSeaNodeViewData _1)
+	public bool SelectDialogNode(TaiWuUnrealSeaNodeViewData p1)
 	{
 		if (m_mapLayer != null)
 		{
-			return m_mapLayer.SelectDialogNode(_1);
+			return m_mapLayer.SelectDialogNode(p1);
 		}
 		return false;
 	}
 
-	public void OnBattleNodeClick(TaiWuUnrealSeaNodeViewData _1)
+	public void OnBattleNodeClick(TaiWuUnrealSeaNodeViewData p1)
 	{
-		EventOnBattleNodeClick?.Invoke(_1);
+		EventOnBattleNodeClick?.Invoke(p1);
 	}
 
-	public void OnDialogNodeClick(TaiWuUnrealSeaNodeViewData _1)
+	public void OnDialogNodeClick(TaiWuUnrealSeaNodeViewData p1)
 	{
-		EventOnDialogNodeClick?.Invoke(_1);
+		EventOnDialogNodeClick?.Invoke(p1);
 	}
 
-	public bool FocusNode(TaiWuUnrealSeaNodeViewData _1)
+	public bool FocusNode(TaiWuUnrealSeaNodeViewData p1)
 	{
 		if (m_mapLayer != null)
 		{
-			return m_mapLayer.FocusNode(_1);
+			return m_mapLayer.FocusNode(p1);
 		}
 		return false;
 	}
 
-	public bool ShowChapterInfo(TaiWuUnrealSeaNodeViewData _1)
+	public bool ShowChapterInfo(TaiWuUnrealSeaNodeViewData p1)
 	{
-		if (m_mapLayer == null || !m_mapLayer.TryGetBattleNodeContext(_1, out var _2))
+		if (m_mapLayer == null || !m_mapLayer.TryGetBattleNodeContext(p1, out var p2))
 		{
 			return false;
 		}
-		if (_1 == null || !_1.IsBattle || _2 == null)
+		if (p1 == null || !p1.IsBattle || p2 == null)
 		{
 			return false;
 		}
@@ -267,11 +267,11 @@ public class TaiWuUnrealSeaUIController : UIControllerBase
 			TaiWuUnrealSeaUIUtility.DebugLogError("[TaiWuUnrealSea] ShowChapterInfo missing TaiWuBattleChapterItemInfoUIController.");
 			return false;
 		}
-		if (!m_chapterItemInfoCtrl.AttachToChapterItem(_2))
+		if (!m_chapterItemInfoCtrl.AttachToChapterItem(p2))
 		{
 			return false;
 		}
-		m_chapterItemInfoCtrl.UpdateInfo(_1);
+		m_chapterItemInfoCtrl.UpdateInfo(p1);
 		m_chapterItemInfoCtrl.PlayShow();
 		return true;
 	}
@@ -284,36 +284,36 @@ public class TaiWuUnrealSeaUIController : UIControllerBase
 		}
 	}
 
-	public void PlaceRolesToNode(TaiWuUnrealSeaNodeViewData _1)
+	public void PlaceRolesToNode(TaiWuUnrealSeaNodeViewData p1)
 	{
 		if (m_mapLayer != null)
 		{
-			m_mapLayer.PlaceRolesToNode(_1);
+			m_mapLayer.PlaceRolesToNode(p1);
 		}
 	}
 
-	public bool PlayRoleMove(TaiWuUnrealSeaNodeViewData _1, TaiWuUnrealSeaNodeViewData _1, Action _1)
+	public bool PlayRoleMove(TaiWuUnrealSeaNodeViewData p1, TaiWuUnrealSeaNodeViewData p2, Action p3)
 	{
 		if (m_mapLayer != null)
 		{
-			return m_mapLayer.PlayRoleMove(_1, _1, _1);
+			return m_mapLayer.PlayRoleMove(p1, p2, p3);
 		}
 		return false;
 	}
 
-	private void RefreshProgressNotice(int _1)
+	private void RefreshProgressNotice(int p1)
 	{
-		bool flag = TaiWuUnrealSeaUIUtility.TryGetProgressNoticeTargetMapName(m_viewData, _1, out var _2);
-		SetProgressNotice(flag, _2);
+		bool p2 = TaiWuUnrealSeaUIUtility.TryGetProgressNoticeTargetMapName(m_viewData, p1, out var p3);
+		SetProgressNotice(p2, p3);
 	}
 
-	private void SetProgressNotice(bool _1, string _1)
+	private void SetProgressNotice(bool p1, string p2)
 	{
 		if (m_notice != null)
 		{
-			m_notice.SetActiveSafely(_1);
+			m_notice.SetActiveSafely(p1);
 		}
-		m_noticeText.SetTextSafely(_1 ? string.Format(StringTableId.StringTableId_TaiWuXiShuaiSwitchMap.GetString(), _1) : string.Empty);
+		m_noticeText.SetTextSafely(p1 ? string.Format(StringTableId.StringTableId_TaiWuXiShuaiSwitchMap.GetString(), p2) : string.Empty);
 	}
 
 	private void InitPlayerCurrency()
@@ -333,18 +333,18 @@ public class TaiWuUnrealSeaUIController : UIControllerBase
 		if (!(m_battleButton == null))
 		{
 			bool flag = false;
-			bool flag2 = false;
+			bool p = false;
 			ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ((m_viewData != null) ? m_viewData.SettingConfig : null);
 			if (configDataUnrealSeaSetting != null && GameStaticVar.gamePlayer != null)
 			{
-				ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024ZEe(configDataUnrealSeaSetting.ActivityID);
-				flag = configDataTaiWuXiShuaiEntryInfo != null && GameStaticVar.gamePlayer._0024REe(configDataTaiWuXiShuaiEntryInfo.ID, out var _);
-				flag2 = flag && TaiWuXiShuaiMainUITask.HaveRedMark(configDataTaiWuXiShuaiEntryInfo.ID);
+				ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024ige(configDataUnrealSeaSetting.ActivityID);
+				flag = configDataTaiWuXiShuaiEntryInfo != null && GameStaticVar.gamePlayer._0024age(configDataTaiWuXiShuaiEntryInfo.ID, out var _);
+				p = flag && TaiWuXiShuaiMainUITask.HaveRedMark(configDataTaiWuXiShuaiEntryInfo.ID);
 			}
 			m_battleButton.gameObject.SetActiveSafely(flag);
 			if (m_battleRedMark != null)
 			{
-				m_battleRedMark.SetActiveSafely(flag2);
+				m_battleRedMark.SetActiveSafely(p);
 			}
 		}
 	}
@@ -353,53 +353,53 @@ public class TaiWuUnrealSeaUIController : UIControllerBase
 	{
 		int mapIdByIndex = GetMapIdByIndex(0);
 		int mapIdByIndex2 = GetMapIdByIndex(1);
-		int num = ((m_viewData != null) ? m_viewData.CurrentMapId : 0);
-		RefreshMapToggleButton(mapIdByIndex, num, m_toggleMap1, m_toggleMap1Text);
-		RefreshMapToggleButton(mapIdByIndex2, num, m_toggleMap2, m_toggleMap2Text);
+		int p = ((m_viewData != null) ? m_viewData.CurrentMapId : 0);
+		RefreshMapToggleButton(mapIdByIndex, p, m_toggleMap1, m_toggleMap1Text);
+		RefreshMapToggleButton(mapIdByIndex2, p, m_toggleMap2, m_toggleMap2Text);
 	}
 
-	private static void RefreshMapToggleButton(int _1, int _1, ButtonEx _1, Text _1)
+	private static void RefreshMapToggleButton(int p1, int p2, ButtonEx p3, Text p4)
 	{
-		SetMapButtonChooseState(_1, _1 == _1);
-		if (_1 != null)
+		SetMapButtonChooseState(p3, p2 == p1);
+		if (p4 != null)
 		{
-			_1.text = GetMapDisplayName(_1);
+			p4.text = GetMapDisplayName(p1);
 		}
 	}
 
-	private static void SetMapButtonChooseState(ButtonEx _1, bool _1)
+	private static void SetMapButtonChooseState(ButtonEx p1, bool p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			TaiWuUnrealSeaUIUtility.SetState(_1.GetComponent<CommonUIStateController>(), _1 ? "Select" : "Unselect");
+			TaiWuUnrealSeaUIUtility.SetState(p1.GetComponent<CommonUIStateController>(), p2 ? "Select" : "Unselect");
 		}
 	}
 
-	private int GetMapIdByIndex(int _1)
+	private int GetMapIdByIndex(int p1)
 	{
-		if (m_viewData == null || m_viewData.ClientConfig == null || _1 < 0 || _1 >= m_viewData.ClientConfig.MapIds.Count)
+		if (m_viewData == null || m_viewData.ClientConfig == null || p1 < 0 || p1 >= m_viewData.ClientConfig.MapIds.Count)
 		{
 			return 0;
 		}
-		return m_viewData.ClientConfig.MapIds.get_Item(_1);
+		return m_viewData.ClientConfig.MapIds.get_Item(p1);
 	}
 
-	private static string GetMapDisplayName(int _1)
+	private static string GetMapDisplayName(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return string.Empty;
 		}
-		ConfigDataTaiWuLinkageMapClientInfo configDataTaiWuLinkageMapClientInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuLinkageMapClientInfo(_1);
+		ConfigDataTaiWuLinkageMapClientInfo configDataTaiWuLinkageMapClientInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuLinkageMapClientInfo(p1);
 		if (configDataTaiWuLinkageMapClientInfo != null && !string.IsNullOrEmpty(configDataTaiWuLinkageMapClientInfo.Name))
 		{
 			return configDataTaiWuLinkageMapClientInfo.Name;
 		}
-		return _1.ToString();
+		return p1.ToString();
 	}
 
-	private void OnInfoBattleButtonClick(TaiWuUnrealSeaNodeViewData _1, int _1)
+	private void OnInfoBattleButtonClick(TaiWuUnrealSeaNodeViewData p1, int p2)
 	{
-		EventOnBattleButtonClick?.Invoke(_1, _1);
+		EventOnBattleButtonClick?.Invoke(p1, p2);
 	}
 }

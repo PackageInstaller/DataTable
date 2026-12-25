@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ISecretsDailyCopyDataContainerBase
 {
-	bool _0024jfE(SecretsCopyType _1, int _1);
+	bool _0024ZgE(SecretsCopyType p1, int p2);
 
-	void _0024JfE(SecretsCopyType _1, int _1);
+	void _0024aGE(SecretsCopyType p1, int p2);
 
-	int _0024kfE();
+	int _0024AGE();
 
-	void _0024KfE(int _1);
+	void _0024bGE(int p1);
 
-	int _0024lfE(SecretsCopyType _1);
+	int _0024BGE(SecretsCopyType p1);
 
-	void _0024LfE(SecretsCopyType _1, int _1);
+	void _0024cGE(SecretsCopyType p1, int p2);
 
-	int _0024mfE(SecretsCopyType _1);
+	int _0024CGE(SecretsCopyType p1);
 
-	void _0024MfE(SecretsCopyType _1, int _1);
+	void _0024dGE(SecretsCopyType p1, int p2);
 
-	SecretsDailyCopyInfo _0024nfE(SecretsCopyType _1);
+	SecretsDailyCopyInfo _0024DGE(SecretsCopyType p1);
 
-	int _0024NfE(SecretsCopyType _1);
+	int _0024eGE(SecretsCopyType p1);
 
-	void _0024ofE(SecretsCopyType _1, int _1);
+	void _0024EGE(SecretsCopyType p1, int p2);
 
-	IEnumerable<SecretsDailyCopyInfo> _0024OfE();
+	IEnumerable<SecretsDailyCopyInfo> _0024fGE();
 
-	int _0024pfE(int _1);
+	int _0024FGE(int p1);
 
-	void _0024PfE(int _1, int _1);
+	void _0024gGE(int p1, int p2);
 }

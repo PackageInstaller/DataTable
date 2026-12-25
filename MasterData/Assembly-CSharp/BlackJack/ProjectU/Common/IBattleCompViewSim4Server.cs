@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompViewSim4Server : IBattleCompBase
 {
-	bool _0024Gcd(bool _1);
+	bool _0024Hdd(bool p1);
 }

@@ -88,14 +88,14 @@ public sealed class ConfigDataFishPointInfo : IMessage<ConfigDataFishPointInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFishPointInfo(ConfigDataFishPointInfo _1)
+	public ConfigDataFishPointInfo(ConfigDataFishPointInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FishPointType_ = _1.FishPointType_;
-		Fish_ = _1.Fish_.Clone();
-		FishTime_ = _1.FishTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FishPointType_ = p1.FishPointType_;
+		Fish_ = p1.Fish_.Clone();
+		FishTime_ = p1.FishTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataFishPointInfo : IMessage<ConfigDataFishPointInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFishPointInfo);
+		return Equals(p1 as ConfigDataFishPointInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFishPointInfo _1)
+	public bool Equals(ConfigDataFishPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FishPointType != _1.FishPointType)
+		if (FishPointType != p1.FishPointType)
 		{
 			return false;
 		}
-		if (!Fish_.Equals(_1.Fish_))
+		if (!Fish_.Equals(p1.Fish_))
 		{
 			return false;
 		}
-		if (FishTime != _1.FishTime)
+		if (FishTime != p1.FishTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataFishPointInfo : IMessage<ConfigDataFishPointInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FishPointType != FishPointType.FishPointType_Invalid)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)FishPointType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)FishPointType);
 		}
-		Fish_.WriteTo(_1, _repeated_Fish_codec);
+		Fish_.WriteTo(p1, _repeated_Fish_codec);
 		if (FishTime != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(FishTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(FishTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,24 +220,24 @@ public sealed class ConfigDataFishPointInfo : IMessage<ConfigDataFishPointInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFishPointInfo _1)
+	public void MergeFrom(ConfigDataFishPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.FishPointType != FishPointType.FishPointType_Invalid)
+		if (p1.FishPointType != FishPointType.FishPointType_Invalid)
 		{
-			FishPointType = _1.FishPointType;
+			FishPointType = p1.FishPointType;
 		}
 		if (Fish_ == CommonFields.DefaultGetFishInfos)
 		{
 			Fish_ = CommonFields.TempGetFishInfos;
-			Fish_.Add(_1.Fish_);
+			Fish_.Add(p1.Fish_);
 			if (Fish_.Count != 0)
 			{
 				CommonFields.TempGetFishInfos = new RepeatedField<GetFishInfo>();
@@ -249,37 +249,37 @@ public sealed class ConfigDataFishPointInfo : IMessage<ConfigDataFishPointInfo>,
 		}
 		else
 		{
-			Fish_.Add(_1.Fish_);
+			Fish_.Add(p1.Fish_);
 		}
-		if (_1.FishTime != 0)
+		if (p1.FishTime != 0)
 		{
-			FishTime = _1.FishTime;
+			FishTime = p1.FishTime;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FishPointType_ = (FishPointType)_1.ReadEnum();
+				FishPointType_ = (FishPointType)p1.ReadEnum();
 				break;
 			case 34u:
 				if (Fish_ == CommonFields.DefaultGetFishInfos)
 				{
 					Fish_ = CommonFields.TempGetFishInfos;
-					Fish_.AddEntriesFrom(_1, _repeated_Fish_codec);
+					Fish_.AddEntriesFrom(p1, _repeated_Fish_codec);
 					if (Fish_.Count != 0)
 					{
 						CommonFields.TempGetFishInfos = new RepeatedField<GetFishInfo>();
@@ -291,11 +291,11 @@ public sealed class ConfigDataFishPointInfo : IMessage<ConfigDataFishPointInfo>,
 				}
 				else
 				{
-					Fish_.AddEntriesFrom(_1, _repeated_Fish_codec);
+					Fish_.AddEntriesFrom(p1, _repeated_Fish_codec);
 				}
 				break;
 			case 40u:
-				FishTime = _1.ReadInt32();
+				FishTime = p1.ReadInt32();
 				break;
 			}
 		}

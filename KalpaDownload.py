@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""《天地劫：幽城再临》远端配置拉取、AssetBundle 与 HotUpdate 下载同步模块。"""
 from __future__ import annotations
 
 import json

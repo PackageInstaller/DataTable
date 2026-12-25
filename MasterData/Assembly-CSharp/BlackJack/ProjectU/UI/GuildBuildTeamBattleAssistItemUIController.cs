@@ -28,33 +28,33 @@ public class GuildBuildTeamBattleAssistItemUIController : UIControllerBase
 		SetButtonClickListener("m_buttonEx", OnButtonClick);
 	}
 
-	public void UpdateInfo(ConfigDataBattleAssistInfo _1)
+	public void UpdateInfo(ConfigDataBattleAssistInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("GuildBuildTeamBattleAssistItemUIController wrong assistInfo");
 			return;
 		}
 		m_uiStateController.SetToUIStateExtra("Normal");
-		m_assistInfo = _1;
-		m_image.sprite = AssetUtility.GetSprite(_1.Icon);
+		m_assistInfo = p1;
+		m_image.sprite = AssetUtility.GetSprite(p1.Icon);
 	}
 
-	public void UpdateGrayInfo(ConfigDataBattleAssistInfo _1)
+	public void UpdateGrayInfo(ConfigDataBattleAssistInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("GuildBuildTeamBattleAssistItemUIController wrong assistInfo");
 			return;
 		}
 		m_uiStateController.SetToUIStateExtra("Gray");
-		m_assistInfo = _1;
-		m_image.sprite = AssetUtility.GetSprite(_1.Icon);
+		m_assistInfo = p1;
+		m_image.sprite = AssetUtility.GetSprite(p1.Icon);
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
-		if ((bool)(_1 as GuildBuildTeamBattleAssistItemUIController) && EventOnButtonClick != null)
+		if ((bool)(p1 as GuildBuildTeamBattleAssistItemUIController) && EventOnButtonClick != null)
 		{
 			EventOnButtonClick(this);
 		}

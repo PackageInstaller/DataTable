@@ -103,31 +103,31 @@ public class AnimControllerOverride : AnimController
 
 	public override string cutIdleImmTriggerName => GetParamOfLayer(m_defaultCutIdleImmTriggerName, m_cutIdleImmTriggerName);
 
-	public AnimControllerOverride(Animator _1, bool _1 = true)
+	public AnimControllerOverride(Animator p1, bool p2 = true)
 		: this()
 	{
-		m_animator = _1;
-		m_needReCreate = _1;
+		m_animator = p1;
+		m_needReCreate = p2;
 		m_layerIndex = 0;
 		m_animator.cullingMode = AnimatorCullingMode.AlwaysAnimate;
 	}
 
-	public AnimControllerOverride(Animator _1, BattleSceneActorOverrideConfig _1)
+	public AnimControllerOverride(Animator p1, BattleSceneActorOverrideConfig p2)
 		: this()
 	{
-		m_animator = _1;
-		m_layerIndex = _1.layerIndex;
-		m_useLayerMask = _1.useLayerMask;
+		m_animator = p1;
+		m_layerIndex = p2.layerIndex;
+		m_useLayerMask = p2.useLayerMask;
 		m_needReCreate = false;
 		if (m_useLayerMask)
 		{
-			m_dummyClipName = _1.dummyAnimName;
-			m_dummyExtraClipName = _1.dummyExtraClipName;
-			m_normalIdleClipName = _1.normalIdleAnimName;
-			m_combatIdleClipName = _1.combatIdleAnimName;
-			m_blendIdleTriggerName = _1.blendIdleTriggerName;
-			m_cutIdleTriggerName = _1.cutIdleTriggerName;
-			m_cutIdleImmTriggerName = _1.cutIdleImmTriggerName;
+			m_dummyClipName = p2.dummyAnimName;
+			m_dummyExtraClipName = p2.dummyExtraClipName;
+			m_normalIdleClipName = p2.normalIdleAnimName;
+			m_combatIdleClipName = p2.combatIdleAnimName;
+			m_blendIdleTriggerName = p2.blendIdleTriggerName;
+			m_cutIdleTriggerName = p2.cutIdleTriggerName;
+			m_cutIdleImmTriggerName = p2.cutIdleImmTriggerName;
 		}
 		m_animator.cullingMode = AnimatorCullingMode.AlwaysAnimate;
 	}
@@ -143,34 +143,34 @@ public class AnimControllerOverride : AnimController
 		m_defaultCutIdleImmTriggerName = "CutIdleImmTrigger";
 	}
 
-	public override void InitAnimationClipList(IList<AnimationClip> _1, bool _1, List<string> _1 = null)
+	public override void InitAnimationClipList(IList<AnimationClip> p1, bool p2, List<string> p3 = null)
 	{
-		m_isLowMemory = _1;
+		m_isLowMemory = p2;
 		if (m_isLowMemory)
 		{
-			if (_1 == null)
+			if (p3 == null)
 			{
 				Debug.LogError("clipPathList==null");
 				return;
 			}
 			m_clipPathMap = new Dictionary<string, string>();
 			m_animStateClipMap = new Dictionary<string, string>();
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p1.Count; i++)
 			{
-				if (!(_1.get_Item(i) == null) && !string.IsNullOrEmpty(_1.get_Item(i)))
+				if (!(p1.get_Item(i) == null) && !string.IsNullOrEmpty(p3.get_Item(i)))
 				{
-					m_clipPathMap.Add(_1.get_Item(i).name, _1.get_Item(i));
+					m_clipPathMap.Add(p1.get_Item(i).name, p3.get_Item(i));
 				}
 			}
 		}
 		m_clipMap.Clear();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		for (int j = 0; j < _1.Count; j++)
+		for (int j = 0; j < p1.Count; j++)
 		{
-			AnimationClip animationClip = _1.get_Item(j);
+			AnimationClip animationClip = p1.get_Item(j);
 			if (!(animationClip == null) && !m_clipMap.ContainsKey(animationClip.name))
 			{
 				m_clipMap.Add(animationClip.name, animationClip);
@@ -224,6 +224,10 @@ public class AnimControllerOverride : AnimController
 	{
 		Debug.Log("AnimControllerOverride OnUnInit");
 		base.OnUnInit();
+		foreach (KeyValuePair<string, PriorityStack<string>> item in m_clipOverrideNameStackMap)
+		{
+			item.Value.RemoveAll();
+		}
 		HandleLowMemoryUnInit();
 	}
 
@@ -241,51 +245,52 @@ public class AnimControllerOverride : AnimController
 				Singleton<AnimClipLoader>.Instance.ReleaseClip(item.Value);
 			}
 		}
+		m_animStateClipMap.Clear();
 	}
 
-	private PriorityStack<string> GetClipOverrideNameStack(string _1)
+	private PriorityStack<string> GetClipOverrideNameStack(string p1)
 	{
-		if (!m_clipOverrideNameStackMap.TryGetValue(_1, out var value))
+		if (!m_clipOverrideNameStackMap.TryGetValue(p1, out var value))
 		{
 			value = new PriorityStack<string>();
-			value.name = _1;
-			string text = string.Empty;
+			value.name = p1;
+			string p2 = string.Empty;
 			if (m_animOverCtrl != null)
 			{
-				AnimationClip animationClip = m_animOverCtrl.get_Item(_1);
+				AnimationClip animationClip = m_animOverCtrl.get_Item(p1);
 				if (animationClip != null)
 				{
-					text = animationClip.name;
+					p2 = animationClip.name;
 				}
 			}
-			value.Init(0, text, OnOverrideClipChanged);
-			m_clipOverrideNameStackMap.Add(_1, value);
+			value.Init(0, p2, OnOverrideClipChanged);
+			m_clipOverrideNameStackMap.Add(p1, value);
 		}
 		return value;
 	}
 
-	private void OnOverrideClipChanged(PriorityStack<string> _1)
+	private void OnOverrideClipChanged(PriorityStack<string> p1)
 	{
-		ReplaceOverClip(_1.name, _1.topValue);
+		ReplaceOverClip(p1.name, p1.topValue);
 	}
 
-	public override void SetClipOverrideName(string _1, EIdleOverridePriority _1, string _1)
+	public override void SetClipOverrideName(string p1, EIdleOverridePriority p2, string p3)
 	{
-		GetClipOverrideNameStack(_1).AddItem((int)_1, _1);
+		GetClipOverrideNameStack(p1).AddItem((int)p2, p3);
 	}
 
-	public override bool ReplaceOverClipToInit(string _1)
+	public override bool ReplaceOverClipToInit(string p1)
 	{
-		GetClipOverrideNameStack(_1).RemoveAll();
+		GetClipOverrideNameStack(p1).RemoveAll();
 		return true;
 	}
 
-	public override void ResetClipOverrideName(string _1, EIdleOverridePriority _1)
+	public override void ResetClipOverrideName(string p1, EIdleOverridePriority p2)
 	{
-		GetClipOverrideNameStack(_1).Remove((int)_1);
+		GetClipOverrideNameStack(p1).Remove((int)p2);
 	}
 
-	protected override float OnPlayState(string _1, bool _1 = false, float _1 = 0f, float _1 = 0f)
+	protected override float OnPlayState(string p1, bool p2 = false, float p3 = 0f, float p4 = 0f)
 	{
 		if (m_animSpeedStack.TopKey == 1)
 		{
@@ -294,45 +299,45 @@ public class AnimControllerOverride : AnimController
 		int layerIndex = GetLayerIndex();
 		SetTrigger("ResetPose");
 		AnimatorStateInfo currentAnimatorStateInfo;
-		if (_1 < 0f)
+		if (p3 < 0f)
 		{
-			m_animator.Play(_1, m_layerIndex, _1);
+			m_animator.Play(p1, m_layerIndex, p4);
 			m_animator.Update(0f);
 			currentAnimatorStateInfo = m_animator.GetCurrentAnimatorStateInfo(m_layerIndex);
 			m_animator.Update(currentAnimatorStateInfo.length);
 			return 0f;
 		}
-		if (_1 > 0f)
+		if (p3 > 0f)
 		{
-			if (!m_animator.GetCurrentAnimatorStateInfo(layerIndex).IsName(_1))
+			if (!m_animator.GetCurrentAnimatorStateInfo(layerIndex).IsName(p1))
 			{
-				m_animator.CrossFadeInFixedTime(_1, 0.2f, layerIndex, 0f);
+				m_animator.CrossFadeInFixedTime(p1, 0.2f, layerIndex, 0f);
 				m_animator.Update(0f);
 				currentAnimatorStateInfo = m_animator.GetNextAnimatorStateInfo(layerIndex);
 			}
 			else
 			{
-				m_animator.Play(_1, layerIndex, _1);
+				m_animator.Play(p1, layerIndex, p4);
 				m_animator.Update(0f);
 				currentAnimatorStateInfo = m_animator.GetCurrentAnimatorStateInfo(layerIndex);
 			}
 		}
 		else
 		{
-			if (!_1)
+			if (!p2)
 			{
-				if (!m_animator.GetCurrentAnimatorStateInfo(layerIndex).IsName(_1))
+				if (!m_animator.GetCurrentAnimatorStateInfo(layerIndex).IsName(p1))
 				{
-					m_animator.Play(_1, layerIndex, _1);
+					m_animator.Play(p1, layerIndex, p4);
 				}
 				else
 				{
-					m_animator.Play(_1, layerIndex);
+					m_animator.Play(p1, layerIndex);
 				}
 			}
 			else
 			{
-				m_animator.Play(_1, layerIndex, _1);
+				m_animator.Play(p1, layerIndex, p4);
 			}
 			m_animator.Update(0f);
 			currentAnimatorStateInfo = m_animator.GetCurrentAnimatorStateInfo(layerIndex);
@@ -360,45 +365,45 @@ public class AnimControllerOverride : AnimController
 		}
 	}
 
-	public override bool ReplaceOverClip(string _1, string _1)
+	public override bool ReplaceOverClip(string p1, string p2)
 	{
 		if (m_isLowMemory)
 		{
-			return HandleReplaceClipLowMemory(_1, _1);
+			return HandleReplaceClipLowMemory(p1, p2);
 		}
 		bool result = false;
 		AnimationClip value = null;
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p2))
 		{
-			m_animOverCtrl.set_Item(_1, (AnimationClip)null);
+			m_animOverCtrl.set_Item(p1, (AnimationClip)null);
 		}
-		else if (m_clipMap.TryGetValue(_1, out value))
+		else if (m_clipMap.TryGetValue(p2, out value))
 		{
 			result = true;
-			m_animOverCtrl.set_Item(_1, value);
+			m_animOverCtrl.set_Item(p1, value);
 		}
 		return result;
 	}
 
-	private bool HandleReplaceClipLowMemory(string _1, string _1)
+	private bool HandleReplaceClipLowMemory(string p1, string p2)
 	{
 		AnimationClip animationClip = null;
 		string value = null;
 		string value2 = null;
-		m_animStateClipMap.TryGetValue(_1, out value2);
-		if (string.IsNullOrEmpty(_1))
+		m_animStateClipMap.TryGetValue(p1, out value2);
+		if (string.IsNullOrEmpty(p2))
 		{
-			m_animOverCtrl.set_Item(_1, (AnimationClip)null);
-			m_animStateClipMap.set_Item(_1, (string)null);
+			m_animOverCtrl.set_Item(p1, (AnimationClip)null);
+			m_animStateClipMap.set_Item(p1, (string)null);
 			if (value2 != null)
 			{
 				Singleton<AnimClipLoader>.Instance.ReleaseClip(value2);
 			}
 			return false;
 		}
-		if (!m_clipPathMap.TryGetValue(_1, out value) || value == null)
+		if (!m_clipPathMap.TryGetValue(p2, out value) || value == null)
 		{
-			Debug.LogError($"找不到clipName对应的Path clipName:{_1}");
+			Debug.LogError($"找不到clipName对应的Path clipName:{p2}");
 			return false;
 		}
 		if (value == value2)
@@ -410,22 +415,22 @@ public class AnimControllerOverride : AnimController
 			Singleton<AnimClipLoader>.Instance.ReleaseClip(value2);
 		}
 		animationClip = Singleton<AnimClipLoader>.Instance.LoadClip(value);
-		m_animOverCtrl.set_Item(_1, animationClip);
-		m_animStateClipMap.set_Item(_1, value);
+		m_animOverCtrl.set_Item(p1, animationClip);
+		m_animStateClipMap.set_Item(p1, value);
 		return true;
 	}
 
-	public override bool CanReplaceClip(string _1, string _1)
+	public override bool CanReplaceClip(string p1, string p2)
 	{
 		AnimationClip value = null;
-		if (m_clipMap.TryGetValue(_1, out value))
+		if (m_clipMap.TryGetValue(p2, out value))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public override float PlayDummyClip(string _1, bool _1 = false, float _1 = 0f, EDummyReturnType _1 = EDummyReturnType.None)
+	public override float PlayDummyClip(string p1, bool p2 = false, float p3 = 0f, EDummyReturnType p4 = EDummyReturnType.None)
 	{
 		ResetTrigger(blendIdleTriggerName);
 		ResetTrigger(cutIdleTriggerName);
@@ -435,11 +440,11 @@ public class AnimControllerOverride : AnimController
 		{
 			m_dummyState = EDummyState.Dummy;
 		}
-		if (!ReplaceOverClip(GetDummyClipNameByState(m_dummyState), _1))
+		if (!ReplaceOverClip(GetDummyClipNameByState(m_dummyState), p1))
 		{
 			return 0f;
 		}
-		switch (_1)
+		switch (p4)
 		{
 		case EDummyReturnType.Blend:
 			SetTrigger(blendIdleTriggerName);
@@ -448,7 +453,7 @@ public class AnimControllerOverride : AnimController
 			SetTrigger(cutIdleTriggerName);
 			break;
 		}
-		return PlayState(GetDummyStateNameByState(m_dummyState), _1, _1);
+		return PlayState(GetDummyStateNameByState(m_dummyState), p2, p3);
 	}
 
 	public override void PlayDummyToFinish()
@@ -460,17 +465,17 @@ public class AnimControllerOverride : AnimController
 		}
 	}
 
-	public override bool IsInTransition(int _1)
+	public override bool IsInTransition(int p1)
 	{
-		return m_animator.IsInTransition(_1);
+		return m_animator.IsInTransition(p1);
 	}
 
-	public override bool HasParam(string _1)
+	public override bool HasParam(string p1)
 	{
 		AnimatorControllerParameter[] parameters = m_animator.parameters;
 		for (int i = 0; i < parameters.Length; i++)
 		{
-			if (parameters[i].name == _1)
+			if (parameters[i].name == p1)
 			{
 				return true;
 			}
@@ -478,44 +483,44 @@ public class AnimControllerOverride : AnimController
 		return false;
 	}
 
-	public override void SetTrigger(string _1)
+	public override void SetTrigger(string p1)
 	{
-		if (HasParam(_1))
+		if (HasParam(p1))
 		{
-			m_animator.SetTrigger(_1);
+			m_animator.SetTrigger(p1);
 			m_animator.Update(0f);
 		}
 	}
 
-	public override void ResetTrigger(string _1)
+	public override void ResetTrigger(string p1)
 	{
-		m_animator.ResetTrigger(_1);
+		m_animator.ResetTrigger(p1);
 	}
 
-	public override void SetParam(string _1, bool _1)
+	public override void SetParam(string p1, bool p2)
 	{
-		m_animator.SetBool(_1, _1);
+		m_animator.SetBool(p1, p2);
 		m_animator.Update(0f);
 	}
 
-	public override void SetParam(string _1, float _1)
+	public override void SetParam(string p1, float p2)
 	{
-		m_animator.SetFloat(_1, _1);
+		m_animator.SetFloat(p1, p2);
 		m_animator.Update(0f);
 	}
 
-	public override bool GetParam(string _1)
+	public override bool GetParam(string p1)
 	{
-		return m_animator.GetBool(_1);
+		return m_animator.GetBool(p1);
 	}
 
-	public override bool IsCurAnimatorStateName(string _1, int _1)
+	public override bool IsCurAnimatorStateName(string p1, int p2)
 	{
 		if (m_animator != null)
 		{
-			return m_animator.GetCurrentAnimatorStateInfo(_1).IsName(_1);
+			return m_animator.GetCurrentAnimatorStateInfo(p2).IsName(p1);
 		}
-		return base.IsCurAnimatorStateName(_1, _1);
+		return base.IsCurAnimatorStateName(p1, p2);
 	}
 
 	public override void LoadState()
@@ -544,9 +549,9 @@ public class AnimControllerOverride : AnimController
 		return 0;
 	}
 
-	private string GetDummyClipNameByState(EDummyState _1)
+	private string GetDummyClipNameByState(EDummyState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EDummyState.Dummy => dummyClipName, 
 			EDummyState.DummyExtra => dummyExtraClipName, 
@@ -554,9 +559,9 @@ public class AnimControllerOverride : AnimController
 		};
 	}
 
-	private string GetDummyStateNameByState(EDummyState _1)
+	private string GetDummyStateNameByState(EDummyState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EDummyState.Dummy => ConstDefine.m_dummyStateName, 
 			EDummyState.DummyExtra => ConstDefine.m_dummyExtraStateName, 
@@ -564,12 +569,12 @@ public class AnimControllerOverride : AnimController
 		};
 	}
 
-	private string GetParamOfLayer(string _1, string _1)
+	private string GetParamOfLayer(string p1, string p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p2))
 		{
-			return _1;
+			return p1;
 		}
-		return _1;
+		return p2;
 	}
 }

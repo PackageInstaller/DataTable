@@ -80,23 +80,23 @@ public abstract class YunShanMapEventControllerBase : MonoBehaviour
 
 	private Vector3 WayPointPosition => m_desc.WayPointArray.get_Item((m_wayPointIndex < 0) ? (-m_wayPointIndex) : m_wayPointIndex).position;
 
-	protected void Init(YunShanMapEventDescBase _1)
+	protected void Init(YunShanMapEventDescBase p1)
 	{
-		m_desc = _1;
-		if (m_desc.IsMovable && _1.m_navAgent != null)
+		m_desc = p1;
+		if (m_desc.IsMovable && p1.m_navAgent != null)
 		{
 			if (m_desc.WayPointArray.Count == 0)
 			{
 				GameObject gameObject = new GameObject("StayPoint");
-				gameObject.transform.SetParent(_1.m_navAgent.transform.parent);
-				gameObject.transform.localPosition = _1.m_navAgent.transform.localPosition;
+				gameObject.transform.SetParent(p1.m_navAgent.transform.parent);
+				gameObject.transform.localPosition = p1.m_navAgent.transform.localPosition;
 				m_desc.WayPointArray.Add(gameObject.transform);
 			}
 			m_navAgentCtrl = CreateNavAgentController();
 			m_navAgentCtrl.Speed = m_desc.Speed;
-			_1.m_navAgent.obstacleAvoidanceType = ObstacleAvoidanceType.LowQualityObstacleAvoidance;
+			p1.m_navAgent.obstacleAvoidanceType = ObstacleAvoidanceType.LowQualityObstacleAvoidance;
 		}
-		EnableEvent(false, true);
+		EnableEvent(p1: false, p2: true);
 		IsRunning = true;
 		OnInit();
 		m_bubbleStateCtrl = null;
@@ -135,12 +135,12 @@ public abstract class YunShanMapEventControllerBase : MonoBehaviour
 					}
 					else
 					{
-						NavigateToTarget(_1: false);
+						NavigateToTarget(p1: false);
 					}
 				}
 				else if (num > 2f)
 				{
-					NavigateToTarget(_1: false);
+					NavigateToTarget(p1: false);
 				}
 			}
 			else if (num < 0.1f)
@@ -159,7 +159,7 @@ public abstract class YunShanMapEventControllerBase : MonoBehaviour
 	{
 	}
 
-	public bool TryChaseTarget(Transform _1)
+	public bool TryChaseTarget(Transform p1)
 	{
 		if (!IsRunning)
 		{
@@ -169,17 +169,17 @@ public abstract class YunShanMapEventControllerBase : MonoBehaviour
 		{
 			return false;
 		}
-		if (YunShanUIUtility.Distance(_1.position, Position) > m_desc.ChaseRange)
+		if (YunShanUIUtility.Distance(p1.position, Position) > m_desc.ChaseRange)
 		{
 			return false;
 		}
-		ChaseTarget(_1);
+		ChaseTarget(p1);
 		return true;
 	}
 
-	public void TryEnableEvent(Transform _1)
+	public void TryEnableEvent(Transform p1)
 	{
-		float num = YunShanUIUtility.Distance(_1.position, Position);
+		float num = YunShanUIUtility.Distance(p1.position, Position);
 		EnableEvent(num < m_actorShowRange);
 		if (IsEnable)
 		{
@@ -187,11 +187,11 @@ public abstract class YunShanMapEventControllerBase : MonoBehaviour
 			{
 				if (num < m_desc.BubbleShowRange)
 				{
-					EnableBubble(true, false);
+					EnableBubble(p1: true);
 				}
 				else if (num > m_desc.BubbleShowRange + 1f)
 				{
-					EnableBubble(false, false);
+					EnableBubble(p1: false);
 				}
 			}
 			float num2 = m_desc.ActorShowRange + 1f - num;
@@ -200,7 +200,7 @@ public abstract class YunShanMapEventControllerBase : MonoBehaviour
 		OnCheckForDistance(num);
 	}
 
-	protected virtual void OnCheckForDistance(float _1)
+	protected virtual void OnCheckForDistance(float p1)
 	{
 	}
 
@@ -240,13 +240,13 @@ public abstract class YunShanMapEventControllerBase : MonoBehaviour
 		}
 	}
 
-	public bool CheckHeroIsInAutoTriggerCollider(Vector3 _1)
+	public bool CheckHeroIsInAutoTriggerCollider(Vector3 p1)
 	{
 		if (m_desc == null || m_desc.AutoTriggerCollider == null)
 		{
 			return false;
 		}
-		return m_desc.AutoTriggerCollider.ClosestPoint(_1) == _1;
+		return m_desc.AutoTriggerCollider.ClosestPoint(p1) == p1;
 	}
 
 	private void GotoNextWayPoint()
@@ -271,12 +271,12 @@ public abstract class YunShanMapEventControllerBase : MonoBehaviour
 		m_navAgentCtrl.StartNavigation(TargetPosition);
 	}
 
-	private void ChaseTarget(Transform _1)
+	private void ChaseTarget(Transform p1)
 	{
 		if (!(m_navAgentCtrl == null))
 		{
-			m_chasingTarget = _1;
-			NavigateToTarget(_1: true);
+			m_chasingTarget = p1;
+			NavigateToTarget(p1: true);
 			m_lastToTargetTime = Time.realtimeSinceStartup;
 			m_navAgentCtrl.StartNavigation(TargetPosition);
 		}
@@ -291,20 +291,20 @@ public abstract class YunShanMapEventControllerBase : MonoBehaviour
 		}
 	}
 
-	private void NavigateToTarget(bool _1)
+	private void NavigateToTarget(bool p1)
 	{
-		if (_1 || !(m_lastToTargetTime + 0.5f > Time.realtimeSinceStartup))
+		if (p1 || !(m_lastToTargetTime + 0.5f > Time.realtimeSinceStartup))
 		{
 			m_lastToTargetTime = Time.realtimeSinceStartup;
 			m_navAgentCtrl.StartNavigation(TargetPosition);
 		}
 	}
 
-	private void EnableBubble(bool _1, bool _1 = false)
+	private void EnableBubble(bool p1, bool p2 = false)
 	{
-		if (IsBubbleEnable != _1 || _1)
+		if (IsBubbleEnable != p1 || p2)
 		{
-			IsBubbleEnable = _1;
+			IsBubbleEnable = p1;
 			if (m_bubbleStateCtrl != null)
 			{
 				m_bubbleStateCtrl.SetToUIStateExtra(IsBubbleEnable ? "Show" : "Close");
@@ -312,7 +312,7 @@ public abstract class YunShanMapEventControllerBase : MonoBehaviour
 		}
 	}
 
-	protected virtual void SetActorAlpha(float _1)
+	protected virtual void SetActorAlpha(float p1)
 	{
 		if (m_desc.SpriteRendererArray == null)
 		{
@@ -323,21 +323,21 @@ public abstract class YunShanMapEventControllerBase : MonoBehaviour
 			if (!(item == null))
 			{
 				Color color = item.color;
-				color.a = _1;
+				color.a = p1;
 				item.color = color;
 			}
 		}
 	}
 
-	private void EnableEvent(bool _1, bool _1 = false)
+	private void EnableEvent(bool p1, bool p2 = false)
 	{
-		if (IsEnable != _1 || _1)
+		if (IsEnable != p1 || p2)
 		{
-			IsEnable = _1;
+			IsEnable = p1;
 			if (!(m_desc.m_showActorRoot == null))
 			{
 				m_desc.m_showActorRoot.SetActiveSafely(IsEnable);
-				m_bubbleStateCtrl.SetActiveSafely(_1: false);
+				m_bubbleStateCtrl.SetActiveSafely(p2: false);
 			}
 		}
 	}

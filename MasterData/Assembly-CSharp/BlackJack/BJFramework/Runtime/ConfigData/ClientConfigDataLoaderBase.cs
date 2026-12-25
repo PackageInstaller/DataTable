@@ -46,28 +46,28 @@ public abstract class ClientConfigDataLoaderBase
 
 	public int CurrLoadedDataCount { get; private set; }
 
-	public ClientConfigDataLoaderBase(string _1)
+	public ClientConfigDataLoaderBase(string p1)
 	{
 	}
 
-	public virtual bool StartInitializeFromAsset(Action<bool> _1, out int _1)
+	public virtual bool StartInitializeFromAsset(Action<bool> p1, out int p2)
 	{
 		Debug.Log("ClientConfigDataLoaderBase.StartInitializeFromAsset");
 		m_gameClientSetting = GameManager.Instance.GameClientSetting;
-		int num = ((!IsUseMulitThreadOnInitLoadFromAssetEnd()) ? 1 : m_gameClientSetting.ConfigDataSetting.InitThreadCount);
+		int p3 = ((!IsUseMulitThreadOnInitLoadFromAssetEnd()) ? 1 : m_gameClientSetting.ConfigDataSetting.InitThreadCount);
 		int initloadCountForSingleYield = m_gameClientSetting.ConfigDataSetting.InitloadCountForSingleYield;
 		InitConfigClassName2AssetNames();
 		InitDeserializFunc4ConfigData();
 		m_lazyLoadConfigDataAssetPathDict = GetAllLazyLoadConfigDataAssetPath();
 		HashSet<string> allInitLoadConfigDataAssetPath = GetAllInitLoadConfigDataAssetPath();
-		_1 = allInitLoadConfigDataAssetPath.Count;
+		p2 = allInitLoadConfigDataAssetPath.Count;
 		InitLoadDataCount = allInitLoadConfigDataAssetPath.Count;
 		if (allInitLoadConfigDataAssetPath.Count == 0)
 		{
-			_1(obj: true);
+			p1(obj: true);
 			return true;
 		}
-		GameManager.Instance.StartCorutine(InitLoadConfigData(allInitLoadConfigDataAssetPath, num, initloadCountForSingleYield, _1));
+		GameManager.Instance.StartCorutine(InitLoadConfigData(allInitLoadConfigDataAssetPath, p3, initloadCountForSingleYield, p1));
 		return true;
 	}
 
@@ -77,19 +77,19 @@ public abstract class ClientConfigDataLoaderBase
 	{
 	}
 
-	protected IEnumerator InitLoadConfigData(HashSet<string> _1, int _1, int _1, Action<bool> _1)
+	protected IEnumerator InitLoadConfigData(HashSet<string> p1, int p2, int p3, Action<bool> p4)
 	{
 		List<string> luaExtTypeList = new List<string>();
 		int workerRet = 0;
-		if (_1 > 1)
+		if (p2 > 1)
 		{
-			List<Thread> workers = new List<Thread>(_1);
-			for (int i = 0; i < _1; i++)
+			List<Thread> workers = new List<Thread>(p2);
+			for (int i = 0; i < p2; i++)
 			{
 				int id = i;
 				Thread thread = new Thread(() =>
 				{
-					IEnumerator enumerator = InitLoadConfigDataWorker(_1, id, _1, _1, (bool flag) =>
+					IEnumerator enumerator = InitLoadConfigDataWorker(p2, id, p1, p3, (bool flag) =>
 					{
 						if (!flag)
 						{
@@ -110,7 +110,7 @@ public abstract class ClientConfigDataLoaderBase
 		}
 		else
 		{
-			yield return InitLoadConfigDataWorker(1, 0, _1, _1, (bool flag) =>
+			yield return InitLoadConfigDataWorker(1, 0, p1, p3, (bool flag) =>
 			{
 				if (!flag)
 				{
@@ -118,7 +118,7 @@ public abstract class ClientConfigDataLoaderBase
 				}
 			}, luaExtTypeList);
 		}
-		yield return InitLoadConfigDataWorker(1, 0, _1, _1, (bool flag) =>
+		yield return InitLoadConfigDataWorker(1, 0, p1, p3, (bool flag) =>
 		{
 			if (!flag)
 			{
@@ -132,28 +132,28 @@ public abstract class ClientConfigDataLoaderBase
 				Interlocked.Exchange(ref workerRet, -1);
 			}
 		});
-		_1?.Invoke(workerRet == 0);
+		p4?.Invoke(workerRet == 0);
 	}
 
-	protected IEnumerator InitLoadConfigDataWorker(int _1, int _1, HashSet<string> _1, int _1, Action<bool> _1, List<string> _1 = null, List<string> _1 = null)
+	protected IEnumerator InitLoadConfigDataWorker(int p1, int p2, HashSet<string> p3, int p4, Action<bool> p5, List<string> p6 = null, List<string> p7 = null)
 	{
 		int assetCount = 0;
-		bool inThreading = _1 > 1;
+		bool inThreading = p1 > 1;
 		DateTime loadOutTime = DateTime.Now.AddSeconds(0.5);
-		foreach (string item in _1)
+		foreach (string item in p3)
 		{
 			assetCount++;
-			if (assetCount % (_1 + 1) != 0)
+			if (assetCount % (p2 + 1) != 0)
 			{
 				continue;
 			}
 			string fileNameWithoutExtension = Path.GetFileNameWithoutExtension(item);
-			if ((_1 == null || !_1.Contains(fileNameWithoutExtension)) && (_1 == null || _1.Contains(fileNameWithoutExtension)))
+			if ((p6 == null || !p6.Contains(fileNameWithoutExtension)) && (p7 == null || p7.Contains(fileNameWithoutExtension)))
 			{
-				TextAsset textAsset = ResourceManager.Instance.LoadAssetSync<TextAsset>(item);
-				if (!OnLoadConfigDataAssetEnd(fileNameWithoutExtension, item, textAsset, inThreading))
+				TextAsset p8 = ResourceManager.Instance.LoadAssetSync<TextAsset>(item);
+				if (!OnLoadConfigDataAssetEnd(fileNameWithoutExtension, item, p8, inThreading))
 				{
-					_1?.Invoke(obj: false);
+					p5?.Invoke(obj: false);
 					yield break;
 				}
 				if (loadOutTime < DateTime.Now)
@@ -163,40 +163,40 @@ public abstract class ClientConfigDataLoaderBase
 				}
 			}
 		}
-		_1?.Invoke(obj: true);
+		p5?.Invoke(obj: true);
 	}
 
-	public virtual bool OnLoadConfigDataAssetEnd(string _1, string _1, TextAsset _1, bool _1, bool _1 = true)
+	public virtual bool OnLoadConfigDataAssetEnd(string p1, string p2, TextAsset p3, bool p4, bool p5 = true)
 	{
-		if (_1 == null || _1.bytes == null)
+		if (p3 == null || p3.bytes == null)
 		{
-			Debug.LogError($"ClientConfigDataLoader InitLoadConfigDataWorker fail {_1} = null");
+			Debug.LogError($"ClientConfigDataLoader InitLoadConfigDataWorker fail {p2} = null");
 			return ConfigDataAssetAllowNull;
 		}
-		_ = $"{Path.GetFileNameWithoutExtension(_1).ToLower()}.bin";
-		string classNameByAssetName = GetClassNameByAssetName(_1);
+		_ = $"{Path.GetFileNameWithoutExtension(p2).ToLower()}.bin";
+		string classNameByAssetName = GetClassNameByAssetName(p1);
 		Action<byte[], bool> deserializFunc4ConfigData = GetDeserializFunc4ConfigData(classNameByAssetName);
 		if (deserializFunc4ConfigData != null)
 		{
-			deserializFunc4ConfigData(_1.bytes, _1);
+			deserializFunc4ConfigData(p3.bytes, p4);
 		}
 		else
 		{
-			Debug.LogWarning($"ConfigData: {_1} has no DeserializFunc");
+			Debug.LogWarning($"ConfigData: {p1} has no DeserializFunc");
 		}
-		if ((ResourceManager.Instance != null) & _1)
+		if ((ResourceManager.Instance != null) & p5)
 		{
-			ResourceManager.Instance.UnloadAsset(_1);
+			ResourceManager.Instance.UnloadAsset(p3);
 		}
 		return true;
 	}
 
-	protected IEnumerator InitLoadConfigDataForLuaDummyType(Action<bool> _1)
+	protected IEnumerator InitLoadConfigDataForLuaDummyType(Action<bool> p1)
 	{
 		List<string> allInitLoadConfigDataTypeNameForLuaDummy = GetAllInitLoadConfigDataTypeNameForLuaDummy();
 		if (allInitLoadConfigDataTypeNameForLuaDummy == null)
 		{
-			_1?.Invoke(obj: true);
+			p1?.Invoke(obj: true);
 			yield break;
 		}
 		foreach (string typeName in allInitLoadConfigDataTypeNameForLuaDummy)
@@ -206,13 +206,13 @@ public abstract class ClientConfigDataLoaderBase
 			yield return ResourceManager.Instance.LoadAsset(path, (string text, TextAsset textAsset) =>
 			{
 				configDataAsset = textAsset;
-			}, false, true);
+			}, p3: false, p4: true);
 			if (configDataAsset == null)
 			{
 				Debug.LogError($"ClientConfigDataLoader InitLoadConfigDataForLuaDummyType fail {path} = null");
 				if (!ConfigDataAssetAllowNull)
 				{
-					_1?.Invoke(obj: false);
+					p1?.Invoke(obj: false);
 					yield break;
 				}
 			}
@@ -225,7 +225,7 @@ public abstract class ClientConfigDataLoaderBase
 				ResourceManager.Instance.UnloadAsset(configDataAsset);
 			}
 		}
-		_1?.Invoke(obj: true);
+		p1?.Invoke(obj: true);
 	}
 
 	protected virtual List<string> GetAllInitLoadConfigDataTypeNameForLuaDummy()
@@ -244,12 +244,12 @@ public abstract class ClientConfigDataLoaderBase
 
 	protected abstract HashSet<string> GetAllInitLoadConfigDataAssetPath();
 
-	public virtual bool LoadLazyLoadConfigDataAsset(string _1, string _1)
+	public virtual bool LoadLazyLoadConfigDataAsset(string p1, string p2)
 	{
-		LazyLoadConfigAssetInfo lazyLoadConfigAssetInfo = GetLazyLoadConfigAssetInfo(_1, _1);
+		LazyLoadConfigAssetInfo lazyLoadConfigAssetInfo = GetLazyLoadConfigAssetInfo(p1, p2);
 		if (lazyLoadConfigAssetInfo == null)
 		{
-			Debug.LogError($"LoadLazyLoadConfigDataAsset error: can't find configData:{_1} fileName:{_1} AssetInfo!");
+			Debug.LogError($"LoadLazyLoadConfigDataAsset error: can't find configData:{p1} fileName:{p2} AssetInfo!");
 			return false;
 		}
 		if (lazyLoadConfigAssetInfo.m_state == LazyLoadConfigAsssetState.Loaded)
@@ -258,15 +258,15 @@ public abstract class ClientConfigDataLoaderBase
 		}
 		if (lazyLoadConfigAssetInfo.m_state == LazyLoadConfigAsssetState.Loadfailed)
 		{
-			Debug.LogError($"LoadLazyLoadConfigDataAsset error: configData:{_1} fileName:{_1} load failed");
+			Debug.LogError($"LoadLazyLoadConfigDataAsset error: configData:{p1} fileName:{p2} load failed");
 			return false;
 		}
 		if (ResourceManager.Instance == null)
 		{
 			UnityEngine.Debug.LogError("ResourceManager.Instance==null");
 		}
-		TextAsset textAsset = ResourceManager.Instance.LoadAssetSync<TextAsset>(_1);
-		if (textAsset != null && OnLoadConfigDataAssetEnd(_1, _1, textAsset, false, true))
+		TextAsset textAsset = ResourceManager.Instance.LoadAssetSync<TextAsset>(p2);
+		if (textAsset != null && OnLoadConfigDataAssetEnd(p1, p2, textAsset, p4: false))
 		{
 			lazyLoadConfigAssetInfo.m_state = LazyLoadConfigAsssetState.Loaded;
 			return true;
@@ -275,12 +275,12 @@ public abstract class ClientConfigDataLoaderBase
 		return false;
 	}
 
-	public virtual string GetLazyLoadConfigAssetNameByKey(string _1, string _1, int _1)
+	public virtual string GetLazyLoadConfigAssetNameByKey(string p1, string p2, int p3)
 	{
 		return "";
 	}
 
-	public virtual List<string> GetLazyLoadConfigAssetNameListByConfigDataName(string _1, string _1)
+	public virtual List<string> GetLazyLoadConfigAssetNameListByConfigDataName(string p1, string p2)
 	{
 		return new List<string>();
 	}
@@ -290,9 +290,9 @@ public abstract class ClientConfigDataLoaderBase
 		return m_gameClientSetting.ConfigDataSetting.GetConfigDataAssetTargetPath();
 	}
 
-	protected Action<byte[], bool> GetDeserializFunc4ConfigData(string _1)
+	protected Action<byte[], bool> GetDeserializFunc4ConfigData(string p1)
 	{
-		if (m_deserializFuncDict.TryGetValue(_1, out var value))
+		if (m_deserializFuncDict.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
@@ -304,54 +304,54 @@ public abstract class ClientConfigDataLoaderBase
 		return new Dictionary<string, List<LazyLoadConfigAssetInfo>>();
 	}
 
-	public LazyLoadConfigAssetInfo GetLazyLoadConfigAssetInfo(string _1, string _1)
+	public LazyLoadConfigAssetInfo GetLazyLoadConfigAssetInfo(string p1, string p2)
 	{
-		if (!m_lazyLoadConfigDataAssetPathDict.TryGetValue(_1, out var value))
+		if (!m_lazyLoadConfigDataAssetPathDict.TryGetValue(p1, out var value))
 		{
-			Debug.LogError($"GetLazyLoadConfigAssetInfo error: no configData with name: {_1}");
+			Debug.LogError($"GetLazyLoadConfigAssetInfo error: no configData with name: {p1}");
 			return null;
 		}
 		foreach (LazyLoadConfigAssetInfo item in value)
 		{
-			if (_1 == item.m_configAssetName)
+			if (p2 == item.m_configAssetName)
 			{
 				return item;
 			}
 		}
 		LazyLoadConfigAssetInfo lazyLoadConfigAssetInfo = new LazyLoadConfigAssetInfo
 		{
-			m_configAssetName = _1,
+			m_configAssetName = p2,
 			m_state = LazyLoadConfigAsssetState.Unload
 		};
 		value.Add(lazyLoadConfigAssetInfo);
-		Debug.LogWarning($"GetLazyLoadConfigAssetInfo error: not find configAsset:{_1} for configData:{_1}");
+		Debug.LogWarning($"GetLazyLoadConfigAssetInfo error: not find configAsset:{p2} for configData:{p1}");
 		return lazyLoadConfigAssetInfo;
 	}
 
-	public List<string> GetAssetNamesByClassName(string _1)
+	public List<string> GetAssetNamesByClassName(string p1)
 	{
-		if (m_className2AssetName.TryGetValue(_1, out var value))
+		if (m_className2AssetName.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
 		return new List<string>();
 	}
 
-	public string GetClassNameByAssetName(string _1)
+	public string GetClassNameByAssetName(string p1)
 	{
-		if (_1.Contains("_"))
+		if (p1.Contains("_"))
 		{
-			string[] array = _1.Split('_');
+			string[] array = p1.Split('_');
 			if (array.Length > 1 && int.TryParse(array.Last(), out var _))
 			{
-				int length = _1.LastIndexOf('_');
-				return _1.Substring(0, length);
+				int length = p1.LastIndexOf('_');
+				return p1.Substring(0, length);
 			}
 		}
-		return _1;
+		return p1;
 	}
 
-	protected MemoryStream AllocStream4Deserialize(int _1)
+	protected MemoryStream AllocStream4Deserialize(int p1)
 	{
 		throw new NotImplementedException();
 	}

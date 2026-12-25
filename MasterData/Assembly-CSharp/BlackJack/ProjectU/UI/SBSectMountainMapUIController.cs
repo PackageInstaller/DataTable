@@ -61,20 +61,20 @@ public class SBSectMountainMapUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateMaiMountainGate(int _1, bool _1 = true, SBSectMatchUserSummary _1 = null)
+	private void UpdateMaiMountainGate(int p1, bool p2 = true, SBSectMatchUserSummary p3 = null)
 	{
-		if (!_1)
+		if (!p2)
 		{
-			m_sectGateRoot.SetActiveSafely(_1: false);
+			m_sectGateRoot.SetActiveSafely(p2: false);
 			return;
 		}
-		m_sectGateRoot.SetActiveSafely(_1: true);
+		m_sectGateRoot.SetActiveSafely(p2: true);
 		if (m_sectGateDummy.transform.childCount > 0)
 		{
 			UnityEngine.Object.Destroy(m_sectGateDummy.transform.GetChild(0).gameObject);
 		}
-		int num = _1?.DefencePlayerInfo.HomeStyleId ?? GameStaticVar.gamePlayer._0024hDe();
-		ConfigDataSelfBuildSectHomeStyleInfo configDataSelfBuildSectHomeStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectHomeStyleInfo(num);
+		int p4 = p3?.DefencePlayerInfo.HomeStyleId ?? GameStaticVar.gamePlayer._0024PEe();
+		ConfigDataSelfBuildSectHomeStyleInfo configDataSelfBuildSectHomeStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectHomeStyleInfo(p4);
 		if (configDataSelfBuildSectHomeStyleInfo != null)
 		{
 			GameObject asset = AssetUtility.GetAsset<GameObject>(configDataSelfBuildSectHomeStyleInfo.HomePath);
@@ -87,8 +87,8 @@ public class SBSectMountainMapUIController : UIControllerBase
 		{
 			UnityEngine.Object.Destroy(m_sectPlaqueDummy.transform.GetChild(0).gameObject);
 		}
-		int num2 = _1?.DefencePlayerInfo.PlaqueStyleId ?? GameStaticVar.gamePlayer._0024iDe();
-		ConfigDataSelfBuildSectPlaqueStyleInfo configDataSelfBuildSectPlaqueStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectPlaqueStyleInfo(num2);
+		int p5 = p3?.DefencePlayerInfo.PlaqueStyleId ?? GameStaticVar.gamePlayer._0024QEe();
+		ConfigDataSelfBuildSectPlaqueStyleInfo configDataSelfBuildSectPlaqueStyleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectPlaqueStyleInfo(p5);
 		if (configDataSelfBuildSectPlaqueStyleInfo != null)
 		{
 			GameObject asset2 = AssetUtility.GetAsset<GameObject>(configDataSelfBuildSectPlaqueStyleInfo.PlaquePath);
@@ -99,44 +99,44 @@ public class SBSectMountainMapUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateMountainGateInfos4DefenseMode(Dictionary<int, SBSectCityDefenceInfo> _1, int _1, bool _1 = false)
+	public void UpdateMountainGateInfos4DefenseMode(Dictionary<int, SBSectCityDefenceInfo> p1, int p2, bool p3 = false)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("defenseGateInfos == null");
 			return;
 		}
-		if (_1.ContainsKey(1))
+		if (p1.ContainsKey(1))
 		{
-			UpdateMaiMountainGate(_1.get_Item(1).Level);
+			UpdateMaiMountainGate(p1.get_Item(1).Level);
 		}
-		foreach (KeyValuePair<int, SBSectCityDefenceInfo> item in _1)
+		foreach (KeyValuePair<int, SBSectCityDefenceInfo> item in p1)
 		{
 			if (m_gateUICtrls.ContainsKey(item.Key))
 			{
-				m_gateUICtrls.get_Item(item.Key).SetActiveSafely(_1: true);
-				m_gateUICtrls.get_Item(item.Key).ShowDefenseViewMountainGate(item.Value, _1 == item.Key);
+				m_gateUICtrls.get_Item(item.Key).SetActiveSafely(p2: true);
+				m_gateUICtrls.get_Item(item.Key).ShowDefenseViewMountainGate(item.Value, p2 == item.Key);
 			}
 		}
-		m_mainState.SetToUIStateExtra("Show", _1);
+		m_mainState.SetToUIStateExtra("Show", p3);
 	}
 
-	public void UpdateMountainGateInfos4AttackMode(Dictionary<int, SBSectCityDefenceInfo> _1, Dictionary<int, SBSectCityChallengeInfo> _1, int _1, SBSectMatchUserSummary _1, bool _1 = false)
+	public void UpdateMountainGateInfos4AttackMode(Dictionary<int, SBSectCityDefenceInfo> p1, Dictionary<int, SBSectCityChallengeInfo> p2, int p3, SBSectMatchUserSummary p4, bool p5 = false)
 	{
 		foreach (KeyValuePair<int, SBSectSingleMountainGateUICtrl> gateUICtrl in m_gateUICtrls)
 		{
-			gateUICtrl.Value.SetActiveSafely(_1: false);
+			gateUICtrl.Value.SetActiveSafely(p2: false);
 		}
-		if (_1.ContainsKey(1))
+		if (p1.ContainsKey(1))
 		{
-			UpdateMaiMountainGate(_1.get_Item(1).Level, _1: true, _1);
+			UpdateMaiMountainGate(p1.get_Item(1).Level, p2: true, p4);
 		}
-		foreach (KeyValuePair<int, SBSectCityDefenceInfo> item in _1)
+		foreach (KeyValuePair<int, SBSectCityDefenceInfo> item in p1)
 		{
-			SBSectCityChallengeStatus sBSectCityChallengeStatus = SBSectCityChallengeStatus.Init;
-			if (_1.TryGetValue(item.Key, out var value))
+			SBSectCityChallengeStatus p6 = SBSectCityChallengeStatus.Init;
+			if (p2.TryGetValue(item.Key, out var value))
 			{
-				sBSectCityChallengeStatus = value.Status;
+				p6 = value.Status;
 			}
 			if (m_gateUICtrls.ContainsKey(item.Key))
 			{
@@ -145,22 +145,22 @@ public class SBSectMountainMapUIController : UIControllerBase
 					Debug.LogError("cityCfg == null: " + item.Key);
 					continue;
 				}
-				m_gateUICtrls.get_Item(item.Key).SetActiveSafely(_1: true);
-				m_gateUICtrls.get_Item(item.Key).ShowAttackViewMountainGate(item.Value, sBSectCityChallengeStatus, _1 == item.Key);
+				m_gateUICtrls.get_Item(item.Key).SetActiveSafely(p2: true);
+				m_gateUICtrls.get_Item(item.Key).ShowAttackViewMountainGate(item.Value, p6, p3 == item.Key);
 			}
 		}
-		m_mainState.SetToUIStateExtra("Show", _1);
+		m_mainState.SetToUIStateExtra("Show", p5);
 	}
 
-	private void OnGateClick(int _1)
+	private void OnGateClick(int p1)
 	{
-		if (!m_gateUICtrls.ContainsKey(_1))
+		if (!m_gateUICtrls.ContainsKey(p1))
 		{
-			Debug.LogError("!m_gateUICtrls.ContainsKey(sectGateId):" + _1);
+			Debug.LogError("!m_gateUICtrls.ContainsKey(sectGateId):" + p1);
 		}
 		else if (ActionOnMountainGateClick != null)
 		{
-			ActionOnMountainGateClick(_1);
+			ActionOnMountainGateClick(p1);
 		}
 	}
 }

@@ -295,7 +295,7 @@ public sealed class ConfigDataMoziBattleSectionInfo : IMessage<ConfigDataMoziBat
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string SectionDescStrKey
@@ -310,7 +310,7 @@ public sealed class ConfigDataMoziBattleSectionInfo : IMessage<ConfigDataMoziBat
 		}
 	}
 
-	public string SectionDesc => ConfigDataUtils._0024MGb(SectionDescStrKey);
+	public string SectionDesc => ConfigDataUtils._0024Shb(SectionDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMoziBattleSectionInfo()
@@ -318,27 +318,27 @@ public sealed class ConfigDataMoziBattleSectionInfo : IMessage<ConfigDataMoziBat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMoziBattleSectionInfo(ConfigDataMoziBattleSectionInfo _1)
+	public ConfigDataMoziBattleSectionInfo(ConfigDataMoziBattleSectionInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		ContentId_ = _1.ContentId_;
-		UIimage_ = _1.UIimage_;
-		Next_ = _1.Next_;
-		DaysSinceFuncOpen_ = _1.DaysSinceFuncOpen_;
-		UnlockUnits_ = _1.UnlockUnits_.Clone();
-		DialogBeforeId_ = _1.DialogBeforeId_;
-		DialogAfterId_ = _1.DialogAfterId_;
-		FirstEnergySuccess_ = _1.FirstEnergySuccess_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		FirstCharExp_ = _1.FirstCharExp_;
-		FirstPlayerExp_ = _1.FirstPlayerExp_;
-		FirstRewardDropId_ = _1.FirstRewardDropId_;
-		CheckUI_ = _1.CheckUI_;
-		NameStrKey_ = _1.NameStrKey_;
-		SectionDescStrKey_ = _1.SectionDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		ContentId_ = p1.ContentId_;
+		UIimage_ = p1.UIimage_;
+		Next_ = p1.Next_;
+		DaysSinceFuncOpen_ = p1.DaysSinceFuncOpen_;
+		UnlockUnits_ = p1.UnlockUnits_.Clone();
+		DialogBeforeId_ = p1.DialogBeforeId_;
+		DialogAfterId_ = p1.DialogAfterId_;
+		FirstEnergySuccess_ = p1.FirstEnergySuccess_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		FirstCharExp_ = p1.FirstCharExp_;
+		FirstPlayerExp_ = p1.FirstPlayerExp_;
+		FirstRewardDropId_ = p1.FirstRewardDropId_;
+		CheckUI_ = p1.CheckUI_;
+		NameStrKey_ = p1.NameStrKey_;
+		SectionDescStrKey_ = p1.SectionDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -348,91 +348,91 @@ public sealed class ConfigDataMoziBattleSectionInfo : IMessage<ConfigDataMoziBat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMoziBattleSectionInfo);
+		return Equals(p1 as ConfigDataMoziBattleSectionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMoziBattleSectionInfo _1)
+	public bool Equals(ConfigDataMoziBattleSectionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (ContentId != _1.ContentId)
+		if (ContentId != p1.ContentId)
 		{
 			return false;
 		}
-		if (UIimage != _1.UIimage)
+		if (UIimage != p1.UIimage)
 		{
 			return false;
 		}
-		if (Next != _1.Next)
+		if (Next != p1.Next)
 		{
 			return false;
 		}
-		if (DaysSinceFuncOpen != _1.DaysSinceFuncOpen)
+		if (DaysSinceFuncOpen != p1.DaysSinceFuncOpen)
 		{
 			return false;
 		}
-		if (!UnlockUnits_.Equals(_1.UnlockUnits_))
+		if (!UnlockUnits_.Equals(p1.UnlockUnits_))
 		{
 			return false;
 		}
-		if (DialogBeforeId != _1.DialogBeforeId)
+		if (DialogBeforeId != p1.DialogBeforeId)
 		{
 			return false;
 		}
-		if (DialogAfterId != _1.DialogAfterId)
+		if (DialogAfterId != p1.DialogAfterId)
 		{
 			return false;
 		}
-		if (FirstEnergySuccess != _1.FirstEnergySuccess)
+		if (FirstEnergySuccess != p1.FirstEnergySuccess)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (FirstCharExp != _1.FirstCharExp)
+		if (FirstCharExp != p1.FirstCharExp)
 		{
 			return false;
 		}
-		if (FirstPlayerExp != _1.FirstPlayerExp)
+		if (FirstPlayerExp != p1.FirstPlayerExp)
 		{
 			return false;
 		}
-		if (FirstRewardDropId != _1.FirstRewardDropId)
+		if (FirstRewardDropId != p1.FirstRewardDropId)
 		{
 			return false;
 		}
-		if (CheckUI != _1.CheckUI)
+		if (CheckUI != p1.CheckUI)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (SectionDescStrKey != _1.SectionDescStrKey)
+		if (SectionDescStrKey != p1.SectionDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -518,92 +518,92 @@ public sealed class ConfigDataMoziBattleSectionInfo : IMessage<ConfigDataMoziBat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (ContentId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ContentId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ContentId);
 		}
 		if (UIimage != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(UIimage);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(UIimage);
 		}
 		if (Next != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Next);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Next);
 		}
 		if (DaysSinceFuncOpen != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(DaysSinceFuncOpen);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(DaysSinceFuncOpen);
 		}
-		UnlockUnits_.WriteTo(_1, _repeated_UnlockUnits_codec);
+		UnlockUnits_.WriteTo(p1, _repeated_UnlockUnits_codec);
 		if (DialogBeforeId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(DialogBeforeId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(DialogBeforeId);
 		}
 		if (DialogAfterId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(DialogAfterId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(DialogAfterId);
 		}
 		if (FirstEnergySuccess != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(FirstEnergySuccess);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(FirstEnergySuccess);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (FirstCharExp != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(FirstCharExp);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(FirstCharExp);
 		}
 		if (FirstPlayerExp != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(FirstPlayerExp);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(FirstPlayerExp);
 		}
 		if (FirstRewardDropId != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(FirstRewardDropId);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(FirstRewardDropId);
 		}
 		if (CheckUI != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(CheckUI);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(CheckUI);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (SectionDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(SectionDescStrKey);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(SectionDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -684,40 +684,40 @@ public sealed class ConfigDataMoziBattleSectionInfo : IMessage<ConfigDataMoziBat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMoziBattleSectionInfo _1)
+	public void MergeFrom(ConfigDataMoziBattleSectionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.ContentId != 0)
+		if (p1.ContentId != 0)
 		{
-			ContentId = _1.ContentId;
+			ContentId = p1.ContentId;
 		}
-		if (_1.UIimage != 0)
+		if (p1.UIimage != 0)
 		{
-			UIimage = _1.UIimage;
+			UIimage = p1.UIimage;
 		}
-		if (_1.Next != 0)
+		if (p1.Next != 0)
 		{
-			Next = _1.Next;
+			Next = p1.Next;
 		}
-		if (_1.DaysSinceFuncOpen != 0)
+		if (p1.DaysSinceFuncOpen != 0)
 		{
-			DaysSinceFuncOpen = _1.DaysSinceFuncOpen;
+			DaysSinceFuncOpen = p1.DaysSinceFuncOpen;
 		}
 		if (UnlockUnits_ == CommonFields.DefaultMoziBossUnitUnlockInfos)
 		{
 			UnlockUnits_ = CommonFields.TempMoziBossUnitUnlockInfos;
-			UnlockUnits_.Add(_1.UnlockUnits_);
+			UnlockUnits_.Add(p1.UnlockUnits_);
 			if (UnlockUnits_.Count != 0)
 			{
 				CommonFields.TempMoziBossUnitUnlockInfos = new RepeatedField<MoziBossUnitUnlockInfo>();
@@ -729,85 +729,85 @@ public sealed class ConfigDataMoziBattleSectionInfo : IMessage<ConfigDataMoziBat
 		}
 		else
 		{
-			UnlockUnits_.Add(_1.UnlockUnits_);
+			UnlockUnits_.Add(p1.UnlockUnits_);
 		}
-		if (_1.DialogBeforeId != 0)
+		if (p1.DialogBeforeId != 0)
 		{
-			DialogBeforeId = _1.DialogBeforeId;
+			DialogBeforeId = p1.DialogBeforeId;
 		}
-		if (_1.DialogAfterId != 0)
+		if (p1.DialogAfterId != 0)
 		{
-			DialogAfterId = _1.DialogAfterId;
+			DialogAfterId = p1.DialogAfterId;
 		}
-		if (_1.FirstEnergySuccess != 0)
+		if (p1.FirstEnergySuccess != 0)
 		{
-			FirstEnergySuccess = _1.FirstEnergySuccess;
+			FirstEnergySuccess = p1.FirstEnergySuccess;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.FirstCharExp != 0)
+		if (p1.FirstCharExp != 0)
 		{
-			FirstCharExp = _1.FirstCharExp;
+			FirstCharExp = p1.FirstCharExp;
 		}
-		if (_1.FirstPlayerExp != 0)
+		if (p1.FirstPlayerExp != 0)
 		{
-			FirstPlayerExp = _1.FirstPlayerExp;
+			FirstPlayerExp = p1.FirstPlayerExp;
 		}
-		if (_1.FirstRewardDropId != 0)
+		if (p1.FirstRewardDropId != 0)
 		{
-			FirstRewardDropId = _1.FirstRewardDropId;
+			FirstRewardDropId = p1.FirstRewardDropId;
 		}
-		if (_1.CheckUI != 0)
+		if (p1.CheckUI != 0)
 		{
-			CheckUI = _1.CheckUI;
+			CheckUI = p1.CheckUI;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.SectionDescStrKey.Length != 0)
+		if (p1.SectionDescStrKey.Length != 0)
 		{
-			SectionDescStrKey = _1.SectionDescStrKey;
+			SectionDescStrKey = p1.SectionDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				ContentId = _1.ReadInt32();
+				ContentId = p1.ReadInt32();
 				break;
 			case 40u:
-				UIimage = _1.ReadInt32();
+				UIimage = p1.ReadInt32();
 				break;
 			case 48u:
-				Next = _1.ReadInt32();
+				Next = p1.ReadInt32();
 				break;
 			case 56u:
-				DaysSinceFuncOpen = _1.ReadInt32();
+				DaysSinceFuncOpen = p1.ReadInt32();
 				break;
 			case 66u:
 				if (UnlockUnits_ == CommonFields.DefaultMoziBossUnitUnlockInfos)
 				{
 					UnlockUnits_ = CommonFields.TempMoziBossUnitUnlockInfos;
-					UnlockUnits_.AddEntriesFrom(_1, _repeated_UnlockUnits_codec);
+					UnlockUnits_.AddEntriesFrom(p1, _repeated_UnlockUnits_codec);
 					if (UnlockUnits_.Count != 0)
 					{
 						CommonFields.TempMoziBossUnitUnlockInfos = new RepeatedField<MoziBossUnitUnlockInfo>();
@@ -819,38 +819,38 @@ public sealed class ConfigDataMoziBattleSectionInfo : IMessage<ConfigDataMoziBat
 				}
 				else
 				{
-					UnlockUnits_.AddEntriesFrom(_1, _repeated_UnlockUnits_codec);
+					UnlockUnits_.AddEntriesFrom(p1, _repeated_UnlockUnits_codec);
 				}
 				break;
 			case 72u:
-				DialogBeforeId = _1.ReadInt32();
+				DialogBeforeId = p1.ReadInt32();
 				break;
 			case 80u:
-				DialogAfterId = _1.ReadInt32();
+				DialogAfterId = p1.ReadInt32();
 				break;
 			case 88u:
-				FirstEnergySuccess = _1.ReadInt32();
+				FirstEnergySuccess = p1.ReadInt32();
 				break;
 			case 96u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 104u:
-				FirstCharExp = _1.ReadInt32();
+				FirstCharExp = p1.ReadInt32();
 				break;
 			case 112u:
-				FirstPlayerExp = _1.ReadInt32();
+				FirstPlayerExp = p1.ReadInt32();
 				break;
 			case 120u:
-				FirstRewardDropId = _1.ReadInt32();
+				FirstRewardDropId = p1.ReadInt32();
 				break;
 			case 128u:
-				CheckUI = _1.ReadInt32();
+				CheckUI = p1.ReadInt32();
 				break;
 			case 138u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 146u:
-				SectionDescStrKey = string.Intern(_1.ReadString());
+				SectionDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

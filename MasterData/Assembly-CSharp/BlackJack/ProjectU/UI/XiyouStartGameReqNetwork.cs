@@ -14,12 +14,12 @@ public class XiyouStartGameReqNetwork : NetWorkTaskBase
 
 	private int m_difficultyId;
 
-	public XiyouStartGameReqNetwork(int _1, int _1, int _1, int _1)
+	public XiyouStartGameReqNetwork(int p1, int p2, int p3, int p4)
 	{
-		m_gameId = _1;
-		m_monsterRefinerId = _1;
-		m_initRelicId = _1;
-		m_difficultyId = _1;
+		m_gameId = p1;
+		m_monsterRefinerId = p2;
+		m_initRelicId = p3;
+		m_difficultyId = p4;
 	}
 
 	protected override bool StartNetWorking()
@@ -50,9 +50,9 @@ public class XiyouStartGameReqNetwork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1, XiyouGameInfo _1)
+	private void OnAck(int p1, XiyouGameInfo p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

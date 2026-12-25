@@ -18,7 +18,7 @@ public class UIEffectData
 
 	public float m_delayTime;
 
-	public void _0024nPb()
+	public void _0024Uqb()
 	{
 		if (m_uiStateController == null)
 		{

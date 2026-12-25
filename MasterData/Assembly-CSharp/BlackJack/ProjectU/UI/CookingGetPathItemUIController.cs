@@ -23,18 +23,18 @@ public class CookingGetPathItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_confirmButton.onClick.AddListener(() =>
 		{
-			if (ItemApproachExtension.CanOpenJumpFunction(m_pathData, _1: true) && EventOnJumpToAnotherFunction != null)
+			if (ItemApproachExtension.CanOpenJumpFunction(m_pathData, p2: true) && EventOnJumpToAnotherFunction != null)
 			{
 				EventOnJumpToAnotherFunction(m_pathData);
 			}
 		});
 	}
 
-	public void UpdateView(GetPathData _1)
+	public void UpdateView(GetPathData p1)
 	{
-		m_pathData = _1;
-		m_tipsText.text = ItemApproachExtension.GetApproachName(_1);
-		bool flag = ItemApproachExtension.IsApproachHaveEnter(_1);
-		m_confirmButton.SetActiveSafely(flag);
+		m_pathData = p1;
+		m_tipsText.text = ItemApproachExtension.GetApproachName(p1);
+		bool p2 = ItemApproachExtension.IsApproachHaveEnter(p1);
+		m_confirmButton.SetActiveSafely(p2);
 	}
 }

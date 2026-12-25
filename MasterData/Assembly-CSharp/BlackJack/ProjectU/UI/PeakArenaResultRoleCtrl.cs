@@ -24,21 +24,21 @@ public class PeakArenaResultRoleCtrl : UIControllerBase
 
 	private PeakArenaResultSlotSetting m_slotSetting;
 
-	public void UpdateRole(int _1, int _1, bool _1)
+	public void UpdateRole(int p1, int p2, bool p3)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			ClearRole();
 		}
 		else
 		{
-			if (m_charId == _1)
+			if (m_charId == p1)
 			{
 				return;
 			}
 			ClearRole();
-			m_actor = SceneActorUtility.CreateNormalSceneActor(_1, 0, _1, transform, _1);
-			m_charId = _1;
+			m_actor = SceneActorUtility.CreateNormalSceneActor(p1, 0, p2, transform, p3);
+			m_charId = p1;
 			m_slotSetting = gameObject.GetComponent<PeakArenaResultSlotSetting>();
 			m_animator = m_actor.GetComponent<Animator>();
 			if (!(m_slotSetting != null) || !(m_animator != null))
@@ -47,10 +47,10 @@ public class PeakArenaResultRoleCtrl : UIControllerBase
 			}
 			if (!string.IsNullOrEmpty(m_slotSetting.OverrideClipName))
 			{
-				AnimationClip animationClipFromMotions = GetAnimationClipFromMotions(_1, _1, m_slotSetting.OverrideClipName, _1, out m_voice, out var _2);
+				AnimationClip animationClipFromMotions = GetAnimationClipFromMotions(p1, p2, m_slotSetting.OverrideClipName, p3, out m_voice, out var p4);
 				if (animationClipFromMotions != null)
 				{
-					SetupAnimatorOverride(m_animator, m_slotSetting.Animation, animationClipFromMotions, _2);
+					SetupAnimatorOverride(m_animator, m_slotSetting.Animation, animationClipFromMotions, p4);
 					return;
 				}
 			}
@@ -76,20 +76,20 @@ public class PeakArenaResultRoleCtrl : UIControllerBase
 		m_animator.Update(0f);
 	}
 
-	private AnimationClip GetAnimationClipFromMotions(int _1, int _1, string _1, bool _1, out string _1, out AnimationClip _1)
+	private AnimationClip GetAnimationClipFromMotions(int p1, int p2, string p3, bool p4, out string p5, out AnimationClip p6)
 	{
-		_1 = string.Empty;
-		_1 = null;
-		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(_1);
+		p5 = string.Empty;
+		p6 = null;
+		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(p2);
 		if (configDataCharacterShowInfo == null)
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 			if (configDataCharacterInfo != null)
 			{
 				configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
 			}
 		}
-		if (_1 && configDataCharacterShowInfo != null && configDataCharacterShowInfo.CharacterIDInDoor > 0)
+		if (p4 && configDataCharacterShowInfo != null && configDataCharacterShowInfo.CharacterIDInDoor > 0)
 		{
 			configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterShowInfo.CharacterIDInDoor) ?? configDataCharacterShowInfo;
 		}
@@ -97,7 +97,7 @@ public class PeakArenaResultRoleCtrl : UIControllerBase
 		{
 			return null;
 		}
-		_1 = configDataCharacterShowInfo.SelectAnnounceVoice;
+		p5 = configDataCharacterShowInfo.SelectAnnounceVoice;
 		CharacterMotionsSetting asset = AssetUtility.GetAsset<CharacterMotionsSetting>(configDataCharacterShowInfo.MotionSettingPath);
 		if (asset == null || asset.m_animationClips == null)
 		{
@@ -110,13 +110,13 @@ public class PeakArenaResultRoleCtrl : UIControllerBase
 			{
 				if (animationClip2.name == "NormalIdle")
 				{
-					_1 = animationClip2;
+					p6 = animationClip2;
 				}
-				if (animationClip2.name == _1)
+				if (animationClip2.name == p3)
 				{
 					animationClip = animationClip2;
 				}
-				if (animationClip != null && _1 != null)
+				if (animationClip != null && p6 != null)
 				{
 					return animationClip;
 				}
@@ -125,9 +125,9 @@ public class PeakArenaResultRoleCtrl : UIControllerBase
 		return animationClip;
 	}
 
-	private void SetupAnimatorOverride(Animator _1, string _1, AnimationClip _1, AnimationClip _1)
+	private void SetupAnimatorOverride(Animator p1, string p2, AnimationClip p3, AnimationClip p4)
 	{
-		RuntimeAnimatorController runtimeAnimatorController = _1.runtimeAnimatorController;
+		RuntimeAnimatorController runtimeAnimatorController = p1.runtimeAnimatorController;
 		if (!(runtimeAnimatorController == null))
 		{
 			RuntimeAnimatorController asset = AssetUtility.GetAsset<RuntimeAnimatorController>("Assets/GameProject/RuntimeAssets/Characters/Common_ABS/Animation/CommonActorController.controller");
@@ -144,11 +144,11 @@ public class PeakArenaResultRoleCtrl : UIControllerBase
 			{
 				animatorOverrideController2 = new AnimatorOverrideController(asset);
 			}
-			animatorOverrideController2.set_Item(_1, _1);
-			animatorOverrideController2.set_Item("NormalIdle", _1);
-			if (_1.runtimeAnimatorController != animatorOverrideController2)
+			animatorOverrideController2.set_Item(p2, p3);
+			animatorOverrideController2.set_Item("NormalIdle", p4);
+			if (p1.runtimeAnimatorController != animatorOverrideController2)
 			{
-				_1.runtimeAnimatorController = animatorOverrideController2;
+				p1.runtimeAnimatorController = animatorOverrideController2;
 			}
 			m_initAnimController = runtimeAnimatorController;
 		}

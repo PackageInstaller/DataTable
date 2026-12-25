@@ -5,23 +5,28 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillExtraAction : ActorSkillExtraMove
 {
-	public ActorSkillExtraAction(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillExtraAction(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024eTC(BattleGrid p1, bool p2 = false, List<int> p3 = null)
 	{
-		_0024LeA()._0024tI(m_conf.FuncParams.get_Item(0));
-		m_env._0024gQC()._0024Cab();
-		ActionProcessAttackBase actionProcessAttackBase = _0024TtC();
-		actionProcessAttackBase._0024mZA(m_owner._0024AFC());
-		_0024ZtC(actionProcessAttackBase.m_id);
-		m_env._0024gQC()._0024Cab();
+		BattleActorChar battleActorChar = _0024qeA();
+		bool flag = battleActorChar._0024Ibd();
+		battleActorChar._0024tI(m_conf.FuncParams.get_Item(0));
+		m_env._0024ERC()._0024hAb();
+		ActionProcessAttackBase actionProcessAttackBase = _0024TuC();
+		actionProcessAttackBase._0024Qab(m_owner._0024wgC());
+		if (!flag)
+		{
+			_0024ZuC(actionProcessAttackBase.m_id);
+		}
+		m_env._0024ERC()._0024hAb();
 	}
 
-	protected virtual void _0024ZtC(int _1)
+	protected virtual void _0024ZuC(int p1)
 	{
-		m_owner._0024YZA(m_owner, _1, 0);
+		m_owner._0024dAb(m_owner, p1, 0);
 	}
 }

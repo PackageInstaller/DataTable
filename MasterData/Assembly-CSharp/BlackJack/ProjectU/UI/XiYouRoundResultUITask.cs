@@ -70,30 +70,30 @@ public class XiYouRoundResultUITask : UITask
 	private event Action EventOnClose;
 
 	[ConsoleMethod("openXiYouRoundResult", "打开西游本轮结算界面", new string[] { })]
-	public static XiYouRoundResultUITask StartTask(bool _1, Action _1 = null, XiyouGameInfo _1 = null)
+	public static XiYouRoundResultUITask StartTask(bool p1, Action p2 = null, XiyouGameInfo p3 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(XiYouRoundResultUITask).Name);
-		uIIntentCustom.SetParam("p0", _1);
-		uIIntentCustom.SetParam("p1", _1);
-		uIIntentCustom.SetParam("p3", _1);
+		uIIntentCustom.SetParam("p0", p1);
+		uIIntentCustom.SetParam("p1", p2);
+		uIIntentCustom.SetParam("p3", p3);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as XiYouRoundResultUITask;
 	}
 
-	public XiYouRoundResultUITask(string _1)
+	public XiYouRoundResultUITask(string p1)
 		: base(typeof(XiYouRoundResultUITask).Name)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -143,29 +143,29 @@ public class XiYouRoundResultUITask : UITask
 		bool flag = m_recordInfos.IsNullOrEmpty();
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true, m_success));
-			m_recordCtrl.SetActiveSafely(_1: false);
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true, m_success));
+			m_recordCtrl.SetActiveSafely(p2: false);
 			if (m_success && !flag)
 			{
-				m_recordCtrl.ShowInfos(m_recordInfos, _1: true);
+				m_recordCtrl.ShowInfos(m_recordInfos, p2: true);
 			}
 		}
 		m_mainCtrl.UpdateView(m_success, flag, m_gameInfo);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_recordInfos = GameStaticVar.gamePlayer._0024IFe().ToList();
-		m_success = _1.GetStructParam<bool>("p0");
-		EventOnClose = _1.GetClassParam<Action>("p1");
-		m_gameInfo = _1.GetClassParam<XiyouGameInfo>("p3");
+		m_recordInfos = GameStaticVar.gamePlayer._0024tGe().ToList();
+		m_success = p1.GetStructParam<bool>("p0");
+		EventOnClose = p1.GetClassParam<Action>("p1");
+		m_gameInfo = p1.GetClassParam<XiyouGameInfo>("p3");
 		if (m_gameInfo == null)
 		{
-			m_gameInfo = GameStaticVar.gamePlayer._0024lae();
+			m_gameInfo = GameStaticVar.gamePlayer._0024nbe();
 		}
-		_1.RemoveParam("p0");
-		_1.RemoveParam("p1");
-		_1.RemoveParam("p3");
+		p1.RemoveParam("p0");
+		p1.RemoveParam("p1");
+		p1.RemoveParam("p3");
 		XiYouRogueUIUtil.PlayEventVoice((!m_success) ? 1 : 2);
 	}
 
@@ -173,14 +173,14 @@ public class XiYouRoundResultUITask : UITask
 	{
 		if (m_recordCtrl.gameObject != null && m_recordCtrl.gameObject.activeSelf)
 		{
-			m_recordCtrl.ShowUI(false);
+			m_recordCtrl.ShowUI(p1: false);
 		}
 		if (m_success)
 		{
 			XiYouRogueFinishGameNetTask xiYouRogueFinishGameNetTask = new XiYouRogueFinishGameNetTask();
-			xiYouRogueFinishGameNetTask.EventOnStop += (Task task) =>
+			xiYouRogueFinishGameNetTask.EventOnStop += (Task p1) =>
 			{
-				if (task is XiYouRogueFinishGameNetTask xiYouRogueFinishGameNetTask2)
+				if (p1 is XiYouRogueFinishGameNetTask xiYouRogueFinishGameNetTask2)
 				{
 					if (xiYouRogueFinishGameNetTask2.IsNetworkError)
 					{
@@ -202,9 +202,9 @@ public class XiYouRoundResultUITask : UITask
 
 	private void CloseAni()
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(false, false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false, p2: false), p2: true, (UIProcess p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				if (EventOnClose != null)
 				{
@@ -217,12 +217,12 @@ public class XiYouRoundResultUITask : UITask
 		});
 	}
 
-	private void OnCheckClick(UIControllerBase _1)
+	private void OnCheckClick(UIControllerBase p1)
 	{
 		XiYouRogueGroupInfoUITask.StartUITask(null, m_gameInfo);
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
 		Close();
 	}
@@ -231,7 +231,7 @@ public class XiYouRoundResultUITask : UITask
 	{
 		if (m_gameInfo != null)
 		{
-			SouShenCardSpellTipUITask.StartRefinerUITask(m_gameInfo.CardGroupInfo._0024QLb(), _1: false);
+			SouShenCardSpellTipUITask.StartRefinerUITask(m_gameInfo.CardGroupInfo._0024Wmb(), p2: false);
 		}
 	}
 
@@ -239,28 +239,28 @@ public class XiYouRoundResultUITask : UITask
 	{
 		if (m_success)
 		{
-			m_mainCtrl.RefreshUIState(_1: true);
-			m_recordCtrl.SetActiveSafely(_1: true);
-			m_recordCtrl.ShowUI(true);
+			m_mainCtrl.RefreshUIState(p1: true);
+			m_recordCtrl.SetActiveSafely(p2: true);
+			m_recordCtrl.ShowUI(p1: true);
 		}
 	}
 
 	private void OnRecordBackClick()
 	{
-		m_recordCtrl.ShowUI(false);
-		m_mainCtrl.RefreshUIState(_1: false);
+		m_recordCtrl.ShowUI(p1: false);
+		m_mainCtrl.RefreshUIState(p1: false);
 	}
 
-	private void OnCardGroupSaveClick(UIControllerBase _1)
+	private void OnCardGroupSaveClick(UIControllerBase p1)
 	{
 		if (!m_success)
 		{
 			return;
 		}
 		int selectedRecordId = m_recordCtrl.SelectedRecordId;
-		if (!GameStaticVar.gamePlayer._0024HFe(selectedRecordId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024sGe(selectedRecordId, out var p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
 		XiYouGameRecordSaveNetTask xiYouGameRecordSaveNetTask = new XiYouGameRecordSaveNetTask(selectedRecordId);

@@ -8,8 +8,8 @@ public class ActionProcessSceneActionBegin : ActionProcess
 
 	public int? m_bigBloodBossId;
 
-	public ActionProcessSceneActionBegin(int _1)
-		: base(_1)
+	public ActionProcessSceneActionBegin(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_SceneActionBegin;
 	}

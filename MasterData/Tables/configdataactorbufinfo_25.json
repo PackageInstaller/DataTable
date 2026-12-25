@@ -1,5 +1,33 @@
 [
   {
+    "ID": 741059001,
+    "LifeTime": -1,
+    "FuncType": "BufFuncType_PropertiesModifyCombatByOtherCharacter",
+    "FuncParams": [
+      3,
+      252,
+      1
+    ],
+    "PropertiesList": [
+      {
+        "Id": "PropertiesId_TotalDamageAdd_D",
+        "Value": 1100
+      },
+      {
+        "Id": "PropertiesId_PhysicDamageAdditionalSub_D",
+        "Value": 1100
+      }
+    ],
+    "ReplaceRule": "ReplaceRule_Refresh",
+    "LevelMax": 1,
+    "LevelPropertiesMulti": 10000,
+    "Categories": [
+      "BufCategory_None"
+    ],
+    "CanBePreventDisperse": true,
+    "TriggerBehaviorType": "TriggerBehaviorType_None"
+  },
+  {
     "ID": 741059002,
     "LifeTime": -1,
     "FuncType": "BufFuncType_PropertiesModifyCombatByOtherCharacter",
@@ -4459,29 +4487,6 @@
     "ActiveCondIds": [
       2201,
       106011,
-      500
-    ],
-    "ReplaceRule": "ReplaceRule_Refresh",
-    "LevelMax": 1,
-    "LevelPropertiesMulti": 10000,
-    "Categories": [
-      "BufCategory_None"
-    ],
-    "CanBePreventDisperse": true,
-    "TriggerBehaviorId": 600000040,
-    "TriggerBehaviorType": "TriggerBehaviorType_None"
-  },
-  {
-    "ID": 741060908,
-    "LifeTime": 1,
-    "FuncType": "BufFuncType_RemoveCD4ActiveSkillBySkillId",
-    "FuncParams": [
-      1,
-      61106021
-    ],
-    "ActiveCondIds": [
-      2201,
-      106008,
       500
     ],
     "ReplaceRule": "ReplaceRule_Refresh",

@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XuanYuanSwordTalentTreeUITask(string _1) : UITask(_1)
+public class XuanYuanSwordTalentTreeUITask(string p1) : UITask(p1)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -61,16 +61,16 @@ public class XuanYuanSwordTalentTreeUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static UITaskBase StartUITask(UIIntent _1, int _1)
+	public static UITaskBase StartUITask(UIIntent p1, int p2)
 	{
-		if (!XuanYuanSwordTalentTreeUIUtil.CanEnterTalentTree(_1))
+		if (!XuanYuanSwordTalentTreeUIUtil.CanEnterTalentTree(p2))
 		{
 			Debug.Log("XuanYuanSwordTalentTreeUITask.StartUITask can not enter");
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		uIIntentReturnable.SetParam(ParamKey_ClimbTowerGameId, _1);
-		XuanYuanSwordTalentTreeUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as XuanYuanSwordTalentTreeUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, TaskName);
+		uIIntentReturnable.SetParam(ParamKey_ClimbTowerGameId, p2);
+		XuanYuanSwordTalentTreeUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as XuanYuanSwordTalentTreeUITask;
 		if (obj == null)
 		{
 			Debug.LogError("XuanYuanSwordTalentTreeUITask.StartUITask start fail");
@@ -78,16 +78,16 @@ public class XuanYuanSwordTalentTreeUITask(string _1) : UITask(_1)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -181,7 +181,7 @@ public class XuanYuanSwordTalentTreeUITask(string _1) : UITask(_1)
 				foreach (int curTalent in m_curTalentList)
 				{
 					ConfigDataClimbTowerTalentInfo configDataClimbTowerTalentInfo2 = ConfigDataLoader.Instance.GetConfigDataClimbTowerTalentInfo(curTalent);
-					if (m_playerContext.GamePlayer._0024RUd(curTalent))
+					if (m_playerContext.GamePlayer._0024TVd(curTalent))
 					{
 						m_curTalentId = curTalent;
 						m_nextTalentId = configDataClimbTowerTalentInfo2.NextID;
@@ -215,36 +215,36 @@ public class XuanYuanSwordTalentTreeUITask(string _1) : UITask(_1)
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XuanYuanSwordTalentTreeUITask.OnBackButtonClick");
 		ReturnPrevUITask();
 		Pause();
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XuanYuanSwordTalentTreeUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_ClimbTowerTalent);
 	}
 
-	private void OnTalentNodeItemButtonClick(int _1)
+	private void OnTalentNodeItemButtonClick(int p1)
 	{
 		Debug.Log("XuanYuanSwordTalentTreeUITask.OnTalentNodeItemButtonClick");
-		m_curTalentNodeId = _1;
+		m_curTalentNodeId = p1;
 		EnablePipelineStateMask(PipeLineStateMaskType.UpdateTalentPanel);
 		StartUpdatePipeLine();
 	}
 
-	private void OnTalentLevelUpButtonClick(UIControllerBase _1)
+	private void OnTalentLevelUpButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XuanYuanSwordTalentTreeUITask.OnTalentLevelUpButtonClick");
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024OoD(m_nextTalentId, out _2))
+		int p2 = 0;
+		if (!m_playerContext.GamePlayer._0024QpD(m_nextTalentId, out p2))
 		{
 			return;
 		}
@@ -269,25 +269,25 @@ public class XuanYuanSwordTalentTreeUITask(string _1) : UITask(_1)
 		xuanYuanSwordTalentLevelUpNetTask.Start();
 	}
 
-	private void OnTalentIconClick(GameObject _1)
+	private void OnTalentIconClick(GameObject p1)
 	{
 		Debug.Log("XuanYuanSwordTalentTreeUITask.OnTalentIconClick");
-		CommonItemIconUIController.ShowDefaultItemClickDesc(ItemType.ItemType_Item, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ClimbTowerTalentItemID), _1);
+		CommonItemIconUIController.ShowDefaultItemClickDesc(ItemType.ItemType_Item, ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ClimbTowerTalentItemID), p1);
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_climbTowerGameId = uIIntentCustom.GetStructParam<int>(ParamKey_ClimbTowerGameId);
 		}

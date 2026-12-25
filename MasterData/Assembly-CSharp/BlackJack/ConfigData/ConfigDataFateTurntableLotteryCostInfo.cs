@@ -95,14 +95,14 @@ public sealed class ConfigDataFateTurntableLotteryCostInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFateTurntableLotteryCostInfo(ConfigDataFateTurntableLotteryCostInfo _1)
+	public ConfigDataFateTurntableLotteryCostInfo(ConfigDataFateTurntableLotteryCostInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Lottery_ = _1.Lottery_;
-		CurrencyType_ = _1.CurrencyType_;
-		Cost_ = _1.Cost_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Lottery_ = p1.Lottery_;
+		CurrencyType_ = p1.CurrencyType_;
+		Cost_ = p1.Cost_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataFateTurntableLotteryCostInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFateTurntableLotteryCostInfo);
+		return Equals(p1 as ConfigDataFateTurntableLotteryCostInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFateTurntableLotteryCostInfo _1)
+	public bool Equals(ConfigDataFateTurntableLotteryCostInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Lottery != _1.Lottery)
+		if (Lottery != p1.Lottery)
 		{
 			return false;
 		}
-		if (CurrencyType != _1.CurrencyType)
+		if (CurrencyType != p1.CurrencyType)
 		{
 			return false;
 		}
-		if (Cost != _1.Cost)
+		if (Cost != p1.Cost)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataFateTurntableLotteryCostInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Lottery.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Lottery);
+			p1.WriteRawTag(26);
+			p1.WriteString(Lottery);
 		}
 		if (CurrencyType != CurrencyType.CurrencyType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)CurrencyType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)CurrencyType);
 		}
 		if (Cost != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Cost);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Cost);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataFateTurntableLotteryCostInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFateTurntableLotteryCostInfo _1)
+	public void MergeFrom(ConfigDataFateTurntableLotteryCostInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Lottery.Length != 0)
+			if (p1.Lottery.Length != 0)
 			{
-				Lottery = _1.Lottery;
+				Lottery = p1.Lottery;
 			}
-			if (_1.CurrencyType != CurrencyType.CurrencyType_Unknow)
+			if (p1.CurrencyType != CurrencyType.CurrencyType_Unknow)
 			{
-				CurrencyType = _1.CurrencyType;
+				CurrencyType = p1.CurrencyType;
 			}
-			if (_1.Cost != 0)
+			if (p1.Cost != 0)
 			{
-				Cost = _1.Cost;
+				Cost = p1.Cost;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Lottery = string.Intern(_1.ReadString());
+				Lottery = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				CurrencyType_ = (CurrencyType)_1.ReadEnum();
+				CurrencyType_ = (CurrencyType)p1.ReadEnum();
 				break;
 			case 40u:
-				Cost = _1.ReadInt32();
+				Cost = p1.ReadInt32();
 				break;
 			}
 		}

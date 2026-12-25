@@ -4,19 +4,19 @@ public class StateMachine
 {
 	public int State { get; protected set; }
 
-	public virtual int SetStateCheck(int _1, int _1 = -1, bool _1 = false)
+	public virtual int SetStateCheck(int p1, int p2 = -1, bool p3 = false)
 	{
-		State = _1;
+		State = p2;
 		return State;
 	}
 
-	public virtual void SetStateWithoutCheck(int _1)
+	public virtual void SetStateWithoutCheck(int p1)
 	{
-		State = _1;
+		State = p1;
 	}
 
-	public virtual bool EventCheck(int _1)
+	public virtual bool EventCheck(int p1)
 	{
-		return SetStateCheck(_1, -1, _1: true) != -1;
+		return SetStateCheck(p1, -1, p3: true) != -1;
 	}
 }

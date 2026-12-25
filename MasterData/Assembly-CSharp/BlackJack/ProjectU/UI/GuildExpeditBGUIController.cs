@@ -55,20 +55,20 @@ public class GuildExpeditBGUIController : UIControllerBase
 		m_explainButton.onClick.AddListener(OnExplainBtnClick);
 	}
 
-	public void UpdateExpeditionInfo(IGuild _1)
+	public void UpdateExpeditionInfo(IGuild p1)
 	{
-		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, true, true);
+		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, p2: true);
 		m_stateCtrl.SetToUIStateExtra("Show");
-		m_bossTipCtrl.UpdateInfo(_1);
-		if (_1 == null)
+		m_bossTipCtrl.UpdateInfo(p1);
+		if (p1 == null)
 		{
 			return;
 		}
-		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = _1._0024rAC();
+		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = p1._0024mBC();
 		if (iLBGuildExpeditionActivityBase != null)
 		{
-			ConfigDataGuildBossGroupInfo configDataGuildBossGroupInfo = ConfigDataLoader.Instance.GetConfigDataGuildBossGroupInfo(iLBGuildExpeditionActivityBase._0024BAC());
-			iLBGuildExpeditionActivityBase._0024DAC();
+			ConfigDataGuildBossGroupInfo configDataGuildBossGroupInfo = ConfigDataLoader.Instance.GetConfigDataGuildBossGroupInfo(iLBGuildExpeditionActivityBase._0024WbC());
+			iLBGuildExpeditionActivityBase._0024YbC();
 			RepeatedField<int> bossList = configDataGuildBossGroupInfo.BossList;
 			for (int i = 0; i < m_monsterItems.Length; i++)
 			{
@@ -79,7 +79,7 @@ public class GuildExpeditBGUIController : UIControllerBase
 
 	public void Close()
 	{
-		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, false, true);
+		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, p2: false);
 		for (int i = 0; i < m_monsterItems.Length; i++)
 		{
 			m_monsterItems[i].Close();
@@ -102,11 +102,11 @@ public class GuildExpeditBGUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemBtnClick(ConfigDataGuildExpeditionBossInfo _1)
+	private void OnItemBtnClick(ConfigDataGuildExpeditionBossInfo p1)
 	{
 		if (EventOnItemBtnClick != null)
 		{
-			EventOnItemBtnClick(_1);
+			EventOnItemBtnClick(p1);
 		}
 	}
 }

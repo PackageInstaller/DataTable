@@ -221,7 +221,7 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024Shb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string TitleTagStrKey
@@ -236,7 +236,7 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 		}
 	}
 
-	public string TitleTag => ConfigDataUtils._0024MGb(TitleTagStrKey);
+	public string TitleTag => ConfigDataUtils._0024Shb(TitleTagStrKey);
 
 	[DebuggerNonUserCode]
 	public string SubTitleStrKey
@@ -251,7 +251,7 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 		}
 	}
 
-	public string SubTitle => ConfigDataUtils._0024MGb(SubTitleStrKey);
+	public string SubTitle => ConfigDataUtils._0024Shb(SubTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -266,7 +266,7 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string SubBottomTagStrKey
@@ -281,7 +281,7 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 		}
 	}
 
-	public string SubBottomTag => ConfigDataUtils._0024MGb(SubBottomTagStrKey);
+	public string SubBottomTag => ConfigDataUtils._0024Shb(SubBottomTagStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataStorySumItemInfo()
@@ -289,28 +289,28 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataStorySumItemInfo(ConfigDataStorySumItemInfo _1)
+	public ConfigDataStorySumItemInfo(ConfigDataStorySumItemInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GameFunType_ = _1.GameFunType_;
-		JumpGameFunType_ = _1.JumpGameFunType_.Clone();
-		OpenCondition_ = _1.OpenCondition_.Clone();
-		FunParam_ = _1.FunParam_.Clone();
-		ExcludeProcessIds_ = _1.ExcludeProcessIds_.Clone();
-		ExcludeDropIds_ = _1.ExcludeDropIds_.Clone();
-		ItemIds_ = _1.ItemIds_.Clone();
-		BGImage_ = _1.BGImage_;
-		SubSmallBGImage_ = _1.SubSmallBGImage_;
-		Icon_ = _1.Icon_;
-		SubBorderTag_ = _1.SubBorderTag_;
-		AdjustPos_ = _1.AdjustPos_.Clone();
-		TitleStrKey_ = _1.TitleStrKey_;
-		TitleTagStrKey_ = _1.TitleTagStrKey_;
-		SubTitleStrKey_ = _1.SubTitleStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		SubBottomTagStrKey_ = _1.SubBottomTagStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GameFunType_ = p1.GameFunType_;
+		JumpGameFunType_ = p1.JumpGameFunType_.Clone();
+		OpenCondition_ = p1.OpenCondition_.Clone();
+		FunParam_ = p1.FunParam_.Clone();
+		ExcludeProcessIds_ = p1.ExcludeProcessIds_.Clone();
+		ExcludeDropIds_ = p1.ExcludeDropIds_.Clone();
+		ItemIds_ = p1.ItemIds_.Clone();
+		BGImage_ = p1.BGImage_;
+		SubSmallBGImage_ = p1.SubSmallBGImage_;
+		Icon_ = p1.Icon_;
+		SubBorderTag_ = p1.SubBorderTag_;
+		AdjustPos_ = p1.AdjustPos_.Clone();
+		TitleStrKey_ = p1.TitleStrKey_;
+		TitleTagStrKey_ = p1.TitleTagStrKey_;
+		SubTitleStrKey_ = p1.SubTitleStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		SubBottomTagStrKey_ = p1.SubBottomTagStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -320,95 +320,95 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataStorySumItemInfo);
+		return Equals(p1 as ConfigDataStorySumItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataStorySumItemInfo _1)
+	public bool Equals(ConfigDataStorySumItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GameFunType != _1.GameFunType)
+		if (GameFunType != p1.GameFunType)
 		{
 			return false;
 		}
-		if (!JumpGameFunType_.Equals(_1.JumpGameFunType_))
+		if (!JumpGameFunType_.Equals(p1.JumpGameFunType_))
 		{
 			return false;
 		}
-		if (!OpenCondition_.Equals(_1.OpenCondition_))
+		if (!OpenCondition_.Equals(p1.OpenCondition_))
 		{
 			return false;
 		}
-		if (!FunParam_.Equals(_1.FunParam_))
+		if (!FunParam_.Equals(p1.FunParam_))
 		{
 			return false;
 		}
-		if (!ExcludeProcessIds_.Equals(_1.ExcludeProcessIds_))
+		if (!ExcludeProcessIds_.Equals(p1.ExcludeProcessIds_))
 		{
 			return false;
 		}
-		if (!ExcludeDropIds_.Equals(_1.ExcludeDropIds_))
+		if (!ExcludeDropIds_.Equals(p1.ExcludeDropIds_))
 		{
 			return false;
 		}
-		if (!ItemIds_.Equals(_1.ItemIds_))
+		if (!ItemIds_.Equals(p1.ItemIds_))
 		{
 			return false;
 		}
-		if (BGImage != _1.BGImage)
+		if (BGImage != p1.BGImage)
 		{
 			return false;
 		}
-		if (SubSmallBGImage != _1.SubSmallBGImage)
+		if (SubSmallBGImage != p1.SubSmallBGImage)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (SubBorderTag != _1.SubBorderTag)
+		if (SubBorderTag != p1.SubBorderTag)
 		{
 			return false;
 		}
-		if (!AdjustPos_.Equals(_1.AdjustPos_))
+		if (!AdjustPos_.Equals(p1.AdjustPos_))
 		{
 			return false;
 		}
-		if (TitleStrKey != _1.TitleStrKey)
+		if (TitleStrKey != p1.TitleStrKey)
 		{
 			return false;
 		}
-		if (TitleTagStrKey != _1.TitleTagStrKey)
+		if (TitleTagStrKey != p1.TitleTagStrKey)
 		{
 			return false;
 		}
-		if (SubTitleStrKey != _1.SubTitleStrKey)
+		if (SubTitleStrKey != p1.SubTitleStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (SubBottomTagStrKey != _1.SubBottomTagStrKey)
+		if (SubBottomTagStrKey != p1.SubBottomTagStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -480,73 +480,73 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GameFunType != GameFunctionType.GameFunctionType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)GameFunType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)GameFunType);
 		}
-		JumpGameFunType_.WriteTo(_1, _repeated_JumpGameFunType_codec);
-		OpenCondition_.WriteTo(_1, _repeated_OpenCondition_codec);
-		FunParam_.WriteTo(_1, _repeated_FunParam_codec);
-		ExcludeProcessIds_.WriteTo(_1, _repeated_ExcludeProcessIds_codec);
-		ExcludeDropIds_.WriteTo(_1, _repeated_ExcludeDropIds_codec);
-		ItemIds_.WriteTo(_1, _repeated_ItemIds_codec);
+		JumpGameFunType_.WriteTo(p1, _repeated_JumpGameFunType_codec);
+		OpenCondition_.WriteTo(p1, _repeated_OpenCondition_codec);
+		FunParam_.WriteTo(p1, _repeated_FunParam_codec);
+		ExcludeProcessIds_.WriteTo(p1, _repeated_ExcludeProcessIds_codec);
+		ExcludeDropIds_.WriteTo(p1, _repeated_ExcludeDropIds_codec);
+		ItemIds_.WriteTo(p1, _repeated_ItemIds_codec);
 		if (BGImage.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(BGImage);
+			p1.WriteRawTag(82);
+			p1.WriteString(BGImage);
 		}
 		if (SubSmallBGImage.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(SubSmallBGImage);
+			p1.WriteRawTag(90);
+			p1.WriteString(SubSmallBGImage);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(98);
+			p1.WriteString(Icon);
 		}
 		if (SubBorderTag.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(SubBorderTag);
+			p1.WriteRawTag(106);
+			p1.WriteString(SubBorderTag);
 		}
-		AdjustPos_.WriteTo(_1, _repeated_AdjustPos_codec);
+		AdjustPos_.WriteTo(p1, _repeated_AdjustPos_codec);
 		if (TitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(TitleStrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(TitleStrKey);
 		}
 		if (TitleTagStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(TitleTagStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(TitleTagStrKey);
 		}
 		if (SubTitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(SubTitleStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(SubTitleStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(DescStrKey);
 		}
 		if (SubBottomTagStrKey.Length != 0)
 		{
-			_1.WriteRawTag(154, 1);
-			_1.WriteString(SubBottomTagStrKey);
+			p1.WriteRawTag(154, 1);
+			p1.WriteString(SubBottomTagStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -613,24 +613,24 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataStorySumItemInfo _1)
+	public void MergeFrom(ConfigDataStorySumItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.GameFunType != GameFunctionType.GameFunctionType_None)
+		if (p1.GameFunType != GameFunctionType.GameFunctionType_None)
 		{
-			GameFunType = _1.GameFunType;
+			GameFunType = p1.GameFunType;
 		}
 		if (JumpGameFunType_ == CommonFields.DefaultStoryJumpInfos)
 		{
 			JumpGameFunType_ = CommonFields.TempStoryJumpInfos;
-			JumpGameFunType_.Add(_1.JumpGameFunType_);
+			JumpGameFunType_.Add(p1.JumpGameFunType_);
 			if (JumpGameFunType_.Count != 0)
 			{
 				CommonFields.TempStoryJumpInfos = new RepeatedField<StoryJumpInfo>();
@@ -642,12 +642,12 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 		}
 		else
 		{
-			JumpGameFunType_.Add(_1.JumpGameFunType_);
+			JumpGameFunType_.Add(p1.JumpGameFunType_);
 		}
 		if (OpenCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			OpenCondition_ = CommonFields.TempConditionInfos;
-			OpenCondition_.Add(_1.OpenCondition_);
+			OpenCondition_.Add(p1.OpenCondition_);
 			if (OpenCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -659,12 +659,12 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 		}
 		else
 		{
-			OpenCondition_.Add(_1.OpenCondition_);
+			OpenCondition_.Add(p1.OpenCondition_);
 		}
 		if (FunParam_ == CommonFields.DefaultSSItemParams)
 		{
 			FunParam_ = CommonFields.TempSSItemParams;
-			FunParam_.Add(_1.FunParam_);
+			FunParam_.Add(p1.FunParam_);
 			if (FunParam_.Count != 0)
 			{
 				CommonFields.TempSSItemParams = new RepeatedField<SSItemParam>();
@@ -676,12 +676,12 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 		}
 		else
 		{
-			FunParam_.Add(_1.FunParam_);
+			FunParam_.Add(p1.FunParam_);
 		}
 		if (ExcludeProcessIds_ == CommonFields.DefaultInts)
 		{
 			ExcludeProcessIds_ = CommonFields.TempInts;
-			ExcludeProcessIds_.Add(_1.ExcludeProcessIds_);
+			ExcludeProcessIds_.Add(p1.ExcludeProcessIds_);
 			if (ExcludeProcessIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -693,12 +693,12 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 		}
 		else
 		{
-			ExcludeProcessIds_.Add(_1.ExcludeProcessIds_);
+			ExcludeProcessIds_.Add(p1.ExcludeProcessIds_);
 		}
 		if (ExcludeDropIds_ == CommonFields.DefaultInts)
 		{
 			ExcludeDropIds_ = CommonFields.TempInts;
-			ExcludeDropIds_.Add(_1.ExcludeDropIds_);
+			ExcludeDropIds_.Add(p1.ExcludeDropIds_);
 			if (ExcludeDropIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -710,12 +710,12 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 		}
 		else
 		{
-			ExcludeDropIds_.Add(_1.ExcludeDropIds_);
+			ExcludeDropIds_.Add(p1.ExcludeDropIds_);
 		}
 		if (ItemIds_ == CommonFields.DefaultInts)
 		{
 			ItemIds_ = CommonFields.TempInts;
-			ItemIds_.Add(_1.ItemIds_);
+			ItemIds_.Add(p1.ItemIds_);
 			if (ItemIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -727,28 +727,28 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 		}
 		else
 		{
-			ItemIds_.Add(_1.ItemIds_);
+			ItemIds_.Add(p1.ItemIds_);
 		}
-		if (_1.BGImage.Length != 0)
+		if (p1.BGImage.Length != 0)
 		{
-			BGImage = _1.BGImage;
+			BGImage = p1.BGImage;
 		}
-		if (_1.SubSmallBGImage.Length != 0)
+		if (p1.SubSmallBGImage.Length != 0)
 		{
-			SubSmallBGImage = _1.SubSmallBGImage;
+			SubSmallBGImage = p1.SubSmallBGImage;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.SubBorderTag.Length != 0)
+		if (p1.SubBorderTag.Length != 0)
 		{
-			SubBorderTag = _1.SubBorderTag;
+			SubBorderTag = p1.SubBorderTag;
 		}
 		if (AdjustPos_ == CommonFields.DefaultOffsetScales)
 		{
 			AdjustPos_ = CommonFields.TempOffsetScales;
-			AdjustPos_.Add(_1.AdjustPos_);
+			AdjustPos_.Add(p1.AdjustPos_);
 			if (AdjustPos_.Count != 0)
 			{
 				CommonFields.TempOffsetScales = new RepeatedField<OffsetScale>();
@@ -760,53 +760,53 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 		}
 		else
 		{
-			AdjustPos_.Add(_1.AdjustPos_);
+			AdjustPos_.Add(p1.AdjustPos_);
 		}
-		if (_1.TitleStrKey.Length != 0)
+		if (p1.TitleStrKey.Length != 0)
 		{
-			TitleStrKey = _1.TitleStrKey;
+			TitleStrKey = p1.TitleStrKey;
 		}
-		if (_1.TitleTagStrKey.Length != 0)
+		if (p1.TitleTagStrKey.Length != 0)
 		{
-			TitleTagStrKey = _1.TitleTagStrKey;
+			TitleTagStrKey = p1.TitleTagStrKey;
 		}
-		if (_1.SubTitleStrKey.Length != 0)
+		if (p1.SubTitleStrKey.Length != 0)
 		{
-			SubTitleStrKey = _1.SubTitleStrKey;
+			SubTitleStrKey = p1.SubTitleStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.SubBottomTagStrKey.Length != 0)
+		if (p1.SubBottomTagStrKey.Length != 0)
 		{
-			SubBottomTagStrKey = _1.SubBottomTagStrKey;
+			SubBottomTagStrKey = p1.SubBottomTagStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GameFunType_ = (GameFunctionType)_1.ReadEnum();
+				GameFunType_ = (GameFunctionType)p1.ReadEnum();
 				break;
 			case 34u:
 				if (JumpGameFunType_ == CommonFields.DefaultStoryJumpInfos)
 				{
 					JumpGameFunType_ = CommonFields.TempStoryJumpInfos;
-					JumpGameFunType_.AddEntriesFrom(_1, _repeated_JumpGameFunType_codec);
+					JumpGameFunType_.AddEntriesFrom(p1, _repeated_JumpGameFunType_codec);
 					if (JumpGameFunType_.Count != 0)
 					{
 						CommonFields.TempStoryJumpInfos = new RepeatedField<StoryJumpInfo>();
@@ -818,14 +818,14 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 				}
 				else
 				{
-					JumpGameFunType_.AddEntriesFrom(_1, _repeated_JumpGameFunType_codec);
+					JumpGameFunType_.AddEntriesFrom(p1, _repeated_JumpGameFunType_codec);
 				}
 				break;
 			case 42u:
 				if (OpenCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					OpenCondition_ = CommonFields.TempConditionInfos;
-					OpenCondition_.AddEntriesFrom(_1, _repeated_OpenCondition_codec);
+					OpenCondition_.AddEntriesFrom(p1, _repeated_OpenCondition_codec);
 					if (OpenCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -837,14 +837,14 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 				}
 				else
 				{
-					OpenCondition_.AddEntriesFrom(_1, _repeated_OpenCondition_codec);
+					OpenCondition_.AddEntriesFrom(p1, _repeated_OpenCondition_codec);
 				}
 				break;
 			case 50u:
 				if (FunParam_ == CommonFields.DefaultSSItemParams)
 				{
 					FunParam_ = CommonFields.TempSSItemParams;
-					FunParam_.AddEntriesFrom(_1, _repeated_FunParam_codec);
+					FunParam_.AddEntriesFrom(p1, _repeated_FunParam_codec);
 					if (FunParam_.Count != 0)
 					{
 						CommonFields.TempSSItemParams = new RepeatedField<SSItemParam>();
@@ -856,7 +856,7 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 				}
 				else
 				{
-					FunParam_.AddEntriesFrom(_1, _repeated_FunParam_codec);
+					FunParam_.AddEntriesFrom(p1, _repeated_FunParam_codec);
 				}
 				break;
 			case 56u:
@@ -864,7 +864,7 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 				if (ExcludeProcessIds_ == CommonFields.DefaultInts)
 				{
 					ExcludeProcessIds_ = CommonFields.TempInts;
-					ExcludeProcessIds_.AddEntriesFrom(_1, _repeated_ExcludeProcessIds_codec);
+					ExcludeProcessIds_.AddEntriesFrom(p1, _repeated_ExcludeProcessIds_codec);
 					if (ExcludeProcessIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -876,7 +876,7 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 				}
 				else
 				{
-					ExcludeProcessIds_.AddEntriesFrom(_1, _repeated_ExcludeProcessIds_codec);
+					ExcludeProcessIds_.AddEntriesFrom(p1, _repeated_ExcludeProcessIds_codec);
 				}
 				break;
 			case 64u:
@@ -884,7 +884,7 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 				if (ExcludeDropIds_ == CommonFields.DefaultInts)
 				{
 					ExcludeDropIds_ = CommonFields.TempInts;
-					ExcludeDropIds_.AddEntriesFrom(_1, _repeated_ExcludeDropIds_codec);
+					ExcludeDropIds_.AddEntriesFrom(p1, _repeated_ExcludeDropIds_codec);
 					if (ExcludeDropIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -896,7 +896,7 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 				}
 				else
 				{
-					ExcludeDropIds_.AddEntriesFrom(_1, _repeated_ExcludeDropIds_codec);
+					ExcludeDropIds_.AddEntriesFrom(p1, _repeated_ExcludeDropIds_codec);
 				}
 				break;
 			case 72u:
@@ -904,7 +904,7 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 				if (ItemIds_ == CommonFields.DefaultInts)
 				{
 					ItemIds_ = CommonFields.TempInts;
-					ItemIds_.AddEntriesFrom(_1, _repeated_ItemIds_codec);
+					ItemIds_.AddEntriesFrom(p1, _repeated_ItemIds_codec);
 					if (ItemIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -916,26 +916,26 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 				}
 				else
 				{
-					ItemIds_.AddEntriesFrom(_1, _repeated_ItemIds_codec);
+					ItemIds_.AddEntriesFrom(p1, _repeated_ItemIds_codec);
 				}
 				break;
 			case 82u:
-				BGImage = string.Intern(_1.ReadString());
+				BGImage = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				SubSmallBGImage = string.Intern(_1.ReadString());
+				SubSmallBGImage = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				SubBorderTag = string.Intern(_1.ReadString());
+				SubBorderTag = string.Intern(p1.ReadString());
 				break;
 			case 114u:
 				if (AdjustPos_ == CommonFields.DefaultOffsetScales)
 				{
 					AdjustPos_ = CommonFields.TempOffsetScales;
-					AdjustPos_.AddEntriesFrom(_1, _repeated_AdjustPos_codec);
+					AdjustPos_.AddEntriesFrom(p1, _repeated_AdjustPos_codec);
 					if (AdjustPos_.Count != 0)
 					{
 						CommonFields.TempOffsetScales = new RepeatedField<OffsetScale>();
@@ -947,23 +947,23 @@ public sealed class ConfigDataStorySumItemInfo : IMessage<ConfigDataStorySumItem
 				}
 				else
 				{
-					AdjustPos_.AddEntriesFrom(_1, _repeated_AdjustPos_codec);
+					AdjustPos_.AddEntriesFrom(p1, _repeated_AdjustPos_codec);
 				}
 				break;
 			case 122u:
-				TitleStrKey = string.Intern(_1.ReadString());
+				TitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				TitleTagStrKey = string.Intern(_1.ReadString());
+				TitleTagStrKey = string.Intern(p1.ReadString());
 				break;
 			case 138u:
-				SubTitleStrKey = string.Intern(_1.ReadString());
+				SubTitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 146u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 154u:
-				SubBottomTagStrKey = string.Intern(_1.ReadString());
+				SubBottomTagStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

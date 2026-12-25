@@ -8,9 +8,9 @@ public class RaffleDataContainerBase : IRaffleDataContainerBase
 {
 	private RaffleDataSectionBase m_ds;
 
-	public void Init(RaffleDataSectionBase _1)
+	public void Init(RaffleDataSectionBase p1)
 	{
-		m_ds = _1;
+		m_ds = p1;
 	}
 
 	public IEnumerable<IReadOnlyPinBallSlotMachine> GetAllReadOnlyPinBallSlotMachines()
@@ -26,9 +26,9 @@ public class RaffleDataContainerBase : IRaffleDataContainerBase
 		return m_ds.RaffleData.PinBallSlotMachines;
 	}
 
-	public IReadOnlyPinBallSlotMachine GetReadOnlyPinBallSlotMachineById(int _1)
+	public IReadOnlyPinBallSlotMachine GetReadOnlyPinBallSlotMachineById(int p1)
 	{
-		return m_ds.RaffleData.PinBallSlotMachines.Find((PinBallSlotMachine pinBallSlotMachine) => pinBallSlotMachine.MachineId == _1);
+		return m_ds.RaffleData.PinBallSlotMachines.Find((PinBallSlotMachine pinBallSlotMachine) => pinBallSlotMachine.MachineId == p1);
 	}
 
 	public IReadOnlyRaffle GetReadOnlyRaffle()

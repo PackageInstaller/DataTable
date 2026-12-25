@@ -12,9 +12,9 @@ internal class SouShenGetExportInfoReqNetWork : NetWorkTaskBase
 
 	public bool IsPartValid { get; private set; }
 
-	public SouShenGetExportInfoReqNetWork(string _1)
+	public SouShenGetExportInfoReqNetWork(string p1)
 	{
-		m_key = _1;
+		m_key = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -45,11 +45,11 @@ internal class SouShenGetExportInfoReqNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1, SouShenCardGroupExportInfo _1, bool _1)
+	private void OnAck(int p1, SouShenCardGroupExportInfo p2, bool p3)
 	{
-		Result = _1;
-		ExportInfo = _1;
-		IsPartValid = _1;
+		Result = p1;
+		ExportInfo = p2;
+		IsPartValid = p3;
 		OnTransactionComplete();
 	}
 }

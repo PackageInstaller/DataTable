@@ -71,12 +71,12 @@ public class CaveRaidResultUIController : UIControllerBase
 		m_actorWrap.Init(m_imageActor);
 	}
 
-	public void UpdateView(bool _1)
+	public void UpdateView(bool p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		MountainSeasonStatisticsInfo mountainSeasonStatisticsInfo = projectUPlayerContext.GamePlayer._0024Lyd();
+		MountainSeasonStatisticsInfo mountainSeasonStatisticsInfo = projectUPlayerContext.GamePlayer._0024Nzd();
 		m_killText.text = mountainSeasonStatisticsInfo.KillEnemyCount.ToString();
-		m_wishText.text = projectUPlayerContext.GamePlayer._0024lyd().Count.ToString();
+		m_wishText.text = projectUPlayerContext.GamePlayer._0024nzd().Count.ToString();
 		m_treasureText.text = mountainSeasonStatisticsInfo.ArtifactKinds.ToString();
 		m_buyText.text = mountainSeasonStatisticsInfo.ShopBuyTimes.ToString();
 		m_stoneText.text = GetGotStonCount(mountainSeasonStatisticsInfo).ToString();
@@ -95,11 +95,11 @@ public class CaveRaidResultUIController : UIControllerBase
 			}
 		}
 		m_actorWrap.SetActor(100100000, EFlatActorRootType.CaveRaidResult);
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
 			m_canClick = true;
 		});
-		if (!_1)
+		if (!p1)
 		{
 			Invoke("HideStatisticInfo", 0.01f);
 		}
@@ -107,18 +107,18 @@ public class CaveRaidResultUIController : UIControllerBase
 
 	private void HideStatisticInfo()
 	{
-		m_fightGroupTrans.SetActiveSafely(_1: false);
-		m_exchangeGroupTrans.SetActiveSafely(_1: false);
+		m_fightGroupTrans.SetActiveSafely(p2: false);
+		m_exchangeGroupTrans.SetActiveSafely(p2: false);
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		_1.AddComponent(GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(_1.obj));
+		p1.AddComponent(GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(p1.obj));
 	}
 
 	private void OnContinueBtnClicked()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			if (actionOnCloseEnd != null)
 			{
@@ -127,10 +127,10 @@ public class CaveRaidResultUIController : UIControllerBase
 		});
 	}
 
-	private int GetGotStonCount(MountainSeasonStatisticsInfo _1)
+	private int GetGotStonCount(MountainSeasonStatisticsInfo p1)
 	{
 		int num = 0;
-		foreach (BagItem gotReward in _1.GotRewards)
+		foreach (BagItem gotReward in p1.GotRewards)
 		{
 			if (gotReward.m_type == ItemType.ItemType_MountainArtifact)
 			{
@@ -144,20 +144,20 @@ public class CaveRaidResultUIController : UIControllerBase
 		return num;
 	}
 
-	private int GetBeforeStoneCount(MountainSeasonStatisticsInfo _1)
+	private int GetBeforeStoneCount(MountainSeasonStatisticsInfo p1)
 	{
 		int num = 0;
-		foreach (ItemInfo beforeExchangeItem in _1.BeforeExchangeItems)
+		foreach (ItemInfo beforeExchangeItem in p1.BeforeExchangeItems)
 		{
 			num += beforeExchangeItem.Count;
 		}
 		return num;
 	}
 
-	private int GetAfterCrystalCount(MountainSeasonStatisticsInfo _1)
+	private int GetAfterCrystalCount(MountainSeasonStatisticsInfo p1)
 	{
 		int num = 0;
-		foreach (BagItem afterExchangeItem in _1.AfterExchangeItems)
+		foreach (BagItem afterExchangeItem in p1.AfterExchangeItems)
 		{
 			num += afterExchangeItem.m_count;
 		}

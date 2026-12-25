@@ -2,11 +2,11 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IStarShiftDataContainerBase
 {
-	bool _0024QiE();
+	bool _0024hJE();
 
-	void _0024riE();
+	void _0024HJE();
 
-	ActorSignCultivateInfo _0024RiE(int _1);
+	ActorSignCultivateInfo _0024iJE(int p1);
 
-	void _0024siE(ActorSignCultivateInfo _1);
+	void _0024IJE(ActorSignCultivateInfo p1);
 }

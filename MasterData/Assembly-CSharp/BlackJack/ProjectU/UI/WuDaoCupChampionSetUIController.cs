@@ -80,11 +80,11 @@ public class WuDaoCupChampionSetUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_candidateTemplate.SetActiveSafely(_1: false);
+		m_candidateTemplate.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_candidateTemplate);
 		GameObjectUtility.AddControllerToGameObject<WuDaoCupChampionCandidateUIController>(m_candidateTemplate);
 		m_candidatePool.GetPoolInfoByName("CandidateItem").prefab = m_candidateTemplate;
-		m_candidateTemplate.SetActiveSafely(_1: false);
+		m_candidateTemplate.SetActiveSafely(p2: false);
 		m_candidatePool.EventOnPoolObjectCreated += OnCandidatePoolObjectCreated;
 		m_candidatePool.CreatePools();
 		m_battleAssistBtn.OnClick.AddListener(OnBattleAssistClick);
@@ -106,49 +106,49 @@ public class WuDaoCupChampionSetUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
 		if (m_mainStateCtrl == null)
 		{
 			return null;
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdatePanel(WuDaoCupChampionSetViewData _1)
+	public void UpdatePanel(WuDaoCupChampionSetViewData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			UpdateCandidateItems(null);
 			return;
 		}
 		string format = StringTableId.StringTableId_WuDaoCupTip5.GetString();
-		format = string.Format(format, (_1.SectConfig != null) ? _1.SectConfig.Name : string.Empty);
+		format = string.Format(format, (p1.SectConfig != null) ? p1.SectConfig.Name : string.Empty);
 		m_titleText.SetTextSafely(format);
-		m_buffDescText.SetTextSafely(_1.ChampionBuffDesc);
-		UpdateCurrentChampion(_1.ChampionCharId);
-		UpdateCandidateItems(_1.Candidates);
+		m_buffDescText.SetTextSafely(p1.ChampionBuffDesc);
+		UpdateCurrentChampion(p1.ChampionCharId);
+		UpdateCandidateItems(p1.Candidates);
 	}
 
-	private void UpdateCurrentChampion(int _1)
+	private void UpdateCurrentChampion(int p1)
 	{
 		m_battleAssistId = 0;
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
-			m_topStateCtrl.SetToUIStateExtra("None", true);
-			m_battleAssistBtn.SetActiveSafely(_1: false);
+			m_topStateCtrl.SetToUIStateExtra("None", p2: true);
+			m_battleAssistBtn.SetActiveSafely(p2: false);
 			return;
 		}
-		m_topStateCtrl.SetToUIStateExtra("Head", true);
-		m_battleAssistBtn.SetActiveSafely(_1: true);
-		UpdateActorVisual(_1, m_topHeadImage, m_topHeadBgImage, m_topLevelText);
-		ActorSignCareerCtrl.SetInfo(_1, m_jobDummy);
-		if (!(GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor))
+		m_topStateCtrl.SetToUIStateExtra("Head", p2: true);
+		m_battleAssistBtn.SetActiveSafely(p2: true);
+		UpdateActorVisual(p1, m_topHeadImage, m_topHeadBgImage, m_topLevelText);
+		ActorSignCareerCtrl.SetInfo(p1, m_jobDummy);
+		if (!(GameStaticVar.gamePlayer._0024snD(p1) is StaticActor staticActor))
 		{
 			return;
 		}
-		List<int> list = staticActor._0024wJC();
+		List<int> list = staticActor._0024TKC();
 		if (!list.IsNullOrEmpty())
 		{
 			m_battleAssistId = list.get_Item(0);
@@ -156,18 +156,18 @@ public class WuDaoCupChampionSetUIController : UIControllerBase
 			if (configDataBattleAssistInfo != null)
 			{
 				m_battleAssist.SetSpriteSafely(AssetUtility.GetSprite(configDataBattleAssistInfo.Icon));
-				m_topStateCtrl.SetToUIStateExtra("ShangZhen", true);
-				m_battleAssistBtn.SetActiveSafely(_1: true);
+				m_topStateCtrl.SetToUIStateExtra("ShangZhen", p2: true);
+				m_battleAssistBtn.SetActiveSafely(p2: true);
 			}
 		}
 	}
 
-	private void UpdateCandidateItems(List<WuDaoCupChampionCandidateData> _1)
+	private void UpdateCandidateItems(List<WuDaoCupChampionCandidateData> p1)
 	{
 		m_candidateDataList.Clear();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_candidateDataList.AddRange(_1);
+			m_candidateDataList.AddRange(p1);
 		}
 		m_noneText.SetActiveSafely(m_candidateDataList.Count == 0);
 		if (!(m_candidateLoopScroll == null))
@@ -177,38 +177,38 @@ public class WuDaoCupChampionSetUIController : UIControllerBase
 		}
 	}
 
-	private void OnCandidatePoolObjectCreated(string _1, GameObject _1)
+	private void OnCandidatePoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!(_1 != "CandidateItem"))
+		if (!(p1 != "CandidateItem"))
 		{
-			WuDaoCupChampionCandidateUIController component = _1.GetComponent<WuDaoCupChampionCandidateUIController>();
+			WuDaoCupChampionCandidateUIController component = p2.GetComponent<WuDaoCupChampionCandidateUIController>();
 			component.EventOnClick -= OnCandidateClick;
 			component.EventOnClick += OnCandidateClick;
 			component.Init(OnCandidateItemNeedFill);
 		}
 	}
 
-	private void OnCandidateItemNeedFill(UIControllerBase _1)
+	private void OnCandidateItemNeedFill(UIControllerBase p1)
 	{
-		WuDaoCupChampionCandidateUIController wuDaoCupChampionCandidateUIController = _1 as WuDaoCupChampionCandidateUIController;
+		WuDaoCupChampionCandidateUIController wuDaoCupChampionCandidateUIController = p1 as WuDaoCupChampionCandidateUIController;
 		if (!(wuDaoCupChampionCandidateUIController == null))
 		{
 			int itemIndex = wuDaoCupChampionCandidateUIController.ItemIndex;
 			if (itemIndex < 0 || itemIndex >= m_candidateDataList.Count)
 			{
-				wuDaoCupChampionCandidateUIController.SetActiveSafely(_1: false);
+				wuDaoCupChampionCandidateUIController.SetActiveSafely(p2: false);
 				return;
 			}
-			wuDaoCupChampionCandidateUIController.SetActiveSafely(_1: true);
+			wuDaoCupChampionCandidateUIController.SetActiveSafely(p2: true);
 			wuDaoCupChampionCandidateUIController.UpdateItem(m_candidateDataList.get_Item(itemIndex));
 		}
 	}
 
-	private void OnCandidateClick(int _1)
+	private void OnCandidateClick(int p1)
 	{
 		if (EventOnCandidateClick != null)
 		{
-			EventOnCandidateClick(_1);
+			EventOnCandidateClick(p1);
 		}
 	}
 
@@ -225,8 +225,8 @@ public class WuDaoCupChampionSetUIController : UIControllerBase
 		}
 		if (null == m_assistDetailUICtrl)
 		{
-			GameObject gameObject = GameObjectUtility.CloneGameObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BattleAssistDetailUIPrefab.prefab"), m_assistDetail);
-			m_assistDetailUICtrl = GameObjectUtility.AddControllerToGameObject<BattleAssistDetailInfoUIController>(gameObject);
+			GameObject p = GameObjectUtility.CloneGameObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BattleAssistDetailUIPrefab.prefab"), m_assistDetail);
+			m_assistDetailUICtrl = GameObjectUtility.AddControllerToGameObject<BattleAssistDetailInfoUIController>(p);
 			m_assistDetailUICtrl.AddPointDescComponent();
 		}
 		if (m_allActorIds.IsNullOrEmpty())
@@ -235,23 +235,23 @@ public class WuDaoCupChampionSetUIController : UIControllerBase
 			{
 				m_allActorIds = new List<int>();
 			}
-			foreach (IStaticActor item in GameStaticVar.gamePlayer._0024QmD())
+			foreach (IStaticActor item in GameStaticVar.gamePlayer._0024SnD())
 			{
-				m_allActorIds.Add(item._0024MIC());
+				m_allActorIds.Add(item._0024IJC());
 			}
 		}
-		m_assistDetailUICtrl.UpdateInfo(m_battleAssistId, _1: false, m_allActorIds);
+		m_assistDetailUICtrl.UpdateInfo(m_battleAssistId, p2: false, m_allActorIds);
 	}
 
-	internal static void UpdateActorVisual(int _1, Image _1, Image _1, Text _1)
+	internal static void UpdateActorVisual(int p1, Image p2, Image p3, Text p4)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1);
 			if (staticActor != null)
 			{
-				UIUtility.SetSmallHeadIcon(_1, _1, _1);
-				_1.SetTextSafely(staticActor._0024bFC());
+				UIUtility.SetSmallHeadIcon(p2, p3, p1);
+				p4.SetTextSafely(staticActor._0024WgC());
 			}
 		}
 	}

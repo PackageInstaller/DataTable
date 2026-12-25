@@ -183,11 +183,11 @@ public sealed class ConfigDataInnerPowerInfo : IMessage<ConfigDataInnerPowerInfo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
-	public int GetMaxInnerPowerUnitLevel(InnerPowerBranch _1)
+	public int GetMaxInnerPowerUnitLevel(InnerPowerBranch p1)
 	{
-		if (Branch2Units.TryGetValue(_1, out var value))
+		if (Branch2Units.TryGetValue(p1, out var value))
 		{
 			return value.Count;
 		}
@@ -200,21 +200,21 @@ public sealed class ConfigDataInnerPowerInfo : IMessage<ConfigDataInnerPowerInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataInnerPowerInfo(ConfigDataInnerPowerInfo _1)
+	public ConfigDataInnerPowerInfo(ConfigDataInnerPowerInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		Main_ = _1.Main_;
-		MainUnits_ = _1.MainUnits_.Clone();
-		Support1_ = _1.Support1_;
-		Support1Units_ = _1.Support1Units_.Clone();
-		Support2_ = _1.Support2_;
-		Support2Units_ = _1.Support2Units_.Clone();
-		Skills_ = _1.Skills_.Clone();
-		Awaken_ = _1.Awaken_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		Main_ = p1.Main_;
+		MainUnits_ = p1.MainUnits_.Clone();
+		Support1_ = p1.Support1_;
+		Support1Units_ = p1.Support1Units_.Clone();
+		Support2_ = p1.Support2_;
+		Support2Units_ = p1.Support2Units_.Clone();
+		Skills_ = p1.Skills_.Clone();
+		Awaken_ = p1.Awaken_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -224,67 +224,67 @@ public sealed class ConfigDataInnerPowerInfo : IMessage<ConfigDataInnerPowerInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataInnerPowerInfo);
+		return Equals(p1 as ConfigDataInnerPowerInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataInnerPowerInfo _1)
+	public bool Equals(ConfigDataInnerPowerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (Main != _1.Main)
+		if (Main != p1.Main)
 		{
 			return false;
 		}
-		if (!MainUnits_.Equals(_1.MainUnits_))
+		if (!MainUnits_.Equals(p1.MainUnits_))
 		{
 			return false;
 		}
-		if (Support1 != _1.Support1)
+		if (Support1 != p1.Support1)
 		{
 			return false;
 		}
-		if (!Support1Units_.Equals(_1.Support1Units_))
+		if (!Support1Units_.Equals(p1.Support1Units_))
 		{
 			return false;
 		}
-		if (Support2 != _1.Support2)
+		if (Support2 != p1.Support2)
 		{
 			return false;
 		}
-		if (!Support2Units_.Equals(_1.Support2Units_))
+		if (!Support2Units_.Equals(p1.Support2Units_))
 		{
 			return false;
 		}
-		if (!Skills_.Equals(_1.Skills_))
+		if (!Skills_.Equals(p1.Skills_))
 		{
 			return false;
 		}
-		if (Awaken != _1.Awaken)
+		if (Awaken != p1.Awaken)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -337,50 +337,50 @@ public sealed class ConfigDataInnerPowerInfo : IMessage<ConfigDataInnerPowerInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (Main != InnerPowerType.InnerPowerType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)Main);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)Main);
 		}
-		MainUnits_.WriteTo(_1, _repeated_MainUnits_codec);
+		MainUnits_.WriteTo(p1, _repeated_MainUnits_codec);
 		if (Support1 != InnerPowerType.InnerPowerType_Unknow)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)Support1);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)Support1);
 		}
-		Support1Units_.WriteTo(_1, _repeated_Support1Units_codec);
+		Support1Units_.WriteTo(p1, _repeated_Support1Units_codec);
 		if (Support2 != InnerPowerType.InnerPowerType_Unknow)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)Support2);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)Support2);
 		}
-		Support2Units_.WriteTo(_1, _repeated_Support2Units_codec);
-		Skills_.WriteTo(_1, _repeated_Skills_codec);
+		Support2Units_.WriteTo(p1, _repeated_Support2Units_codec);
+		Skills_.WriteTo(p1, _repeated_Skills_codec);
 		if (Awaken != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(Awaken);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(Awaken);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -428,28 +428,28 @@ public sealed class ConfigDataInnerPowerInfo : IMessage<ConfigDataInnerPowerInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataInnerPowerInfo _1)
+	public void MergeFrom(ConfigDataInnerPowerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.Main != InnerPowerType.InnerPowerType_Unknow)
+		if (p1.Main != InnerPowerType.InnerPowerType_Unknow)
 		{
-			Main = _1.Main;
+			Main = p1.Main;
 		}
 		if (MainUnits_ == CommonFields.DefaultInts)
 		{
 			MainUnits_ = CommonFields.TempInts;
-			MainUnits_.Add(_1.MainUnits_);
+			MainUnits_.Add(p1.MainUnits_);
 			if (MainUnits_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -461,16 +461,16 @@ public sealed class ConfigDataInnerPowerInfo : IMessage<ConfigDataInnerPowerInfo
 		}
 		else
 		{
-			MainUnits_.Add(_1.MainUnits_);
+			MainUnits_.Add(p1.MainUnits_);
 		}
-		if (_1.Support1 != InnerPowerType.InnerPowerType_Unknow)
+		if (p1.Support1 != InnerPowerType.InnerPowerType_Unknow)
 		{
-			Support1 = _1.Support1;
+			Support1 = p1.Support1;
 		}
 		if (Support1Units_ == CommonFields.DefaultInts)
 		{
 			Support1Units_ = CommonFields.TempInts;
-			Support1Units_.Add(_1.Support1Units_);
+			Support1Units_.Add(p1.Support1Units_);
 			if (Support1Units_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -482,16 +482,16 @@ public sealed class ConfigDataInnerPowerInfo : IMessage<ConfigDataInnerPowerInfo
 		}
 		else
 		{
-			Support1Units_.Add(_1.Support1Units_);
+			Support1Units_.Add(p1.Support1Units_);
 		}
-		if (_1.Support2 != InnerPowerType.InnerPowerType_Unknow)
+		if (p1.Support2 != InnerPowerType.InnerPowerType_Unknow)
 		{
-			Support2 = _1.Support2;
+			Support2 = p1.Support2;
 		}
 		if (Support2Units_ == CommonFields.DefaultInts)
 		{
 			Support2Units_ = CommonFields.TempInts;
-			Support2Units_.Add(_1.Support2Units_);
+			Support2Units_.Add(p1.Support2Units_);
 			if (Support2Units_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -503,12 +503,12 @@ public sealed class ConfigDataInnerPowerInfo : IMessage<ConfigDataInnerPowerInfo
 		}
 		else
 		{
-			Support2Units_.Add(_1.Support2Units_);
+			Support2Units_.Add(p1.Support2Units_);
 		}
 		if (Skills_ == CommonFields.DefaultInnerPowerSkillInfos)
 		{
 			Skills_ = CommonFields.TempInnerPowerSkillInfos;
-			Skills_.Add(_1.Skills_);
+			Skills_.Add(p1.Skills_);
 			if (Skills_.Count != 0)
 			{
 				CommonFields.TempInnerPowerSkillInfos = new RepeatedField<InnerPowerSkillInfo>();
@@ -520,45 +520,45 @@ public sealed class ConfigDataInnerPowerInfo : IMessage<ConfigDataInnerPowerInfo
 		}
 		else
 		{
-			Skills_.Add(_1.Skills_);
+			Skills_.Add(p1.Skills_);
 		}
-		if (_1.Awaken != 0)
+		if (p1.Awaken != 0)
 		{
-			Awaken = _1.Awaken;
+			Awaken = p1.Awaken;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				Main_ = (InnerPowerType)_1.ReadEnum();
+				Main_ = (InnerPowerType)p1.ReadEnum();
 				break;
 			case 40u:
 			case 42u:
 				if (MainUnits_ == CommonFields.DefaultInts)
 				{
 					MainUnits_ = CommonFields.TempInts;
-					MainUnits_.AddEntriesFrom(_1, _repeated_MainUnits_codec);
+					MainUnits_.AddEntriesFrom(p1, _repeated_MainUnits_codec);
 					if (MainUnits_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -570,18 +570,18 @@ public sealed class ConfigDataInnerPowerInfo : IMessage<ConfigDataInnerPowerInfo
 				}
 				else
 				{
-					MainUnits_.AddEntriesFrom(_1, _repeated_MainUnits_codec);
+					MainUnits_.AddEntriesFrom(p1, _repeated_MainUnits_codec);
 				}
 				break;
 			case 48u:
-				Support1_ = (InnerPowerType)_1.ReadEnum();
+				Support1_ = (InnerPowerType)p1.ReadEnum();
 				break;
 			case 56u:
 			case 58u:
 				if (Support1Units_ == CommonFields.DefaultInts)
 				{
 					Support1Units_ = CommonFields.TempInts;
-					Support1Units_.AddEntriesFrom(_1, _repeated_Support1Units_codec);
+					Support1Units_.AddEntriesFrom(p1, _repeated_Support1Units_codec);
 					if (Support1Units_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -593,18 +593,18 @@ public sealed class ConfigDataInnerPowerInfo : IMessage<ConfigDataInnerPowerInfo
 				}
 				else
 				{
-					Support1Units_.AddEntriesFrom(_1, _repeated_Support1Units_codec);
+					Support1Units_.AddEntriesFrom(p1, _repeated_Support1Units_codec);
 				}
 				break;
 			case 64u:
-				Support2_ = (InnerPowerType)_1.ReadEnum();
+				Support2_ = (InnerPowerType)p1.ReadEnum();
 				break;
 			case 72u:
 			case 74u:
 				if (Support2Units_ == CommonFields.DefaultInts)
 				{
 					Support2Units_ = CommonFields.TempInts;
-					Support2Units_.AddEntriesFrom(_1, _repeated_Support2Units_codec);
+					Support2Units_.AddEntriesFrom(p1, _repeated_Support2Units_codec);
 					if (Support2Units_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -616,14 +616,14 @@ public sealed class ConfigDataInnerPowerInfo : IMessage<ConfigDataInnerPowerInfo
 				}
 				else
 				{
-					Support2Units_.AddEntriesFrom(_1, _repeated_Support2Units_codec);
+					Support2Units_.AddEntriesFrom(p1, _repeated_Support2Units_codec);
 				}
 				break;
 			case 82u:
 				if (Skills_ == CommonFields.DefaultInnerPowerSkillInfos)
 				{
 					Skills_ = CommonFields.TempInnerPowerSkillInfos;
-					Skills_.AddEntriesFrom(_1, _repeated_Skills_codec);
+					Skills_.AddEntriesFrom(p1, _repeated_Skills_codec);
 					if (Skills_.Count != 0)
 					{
 						CommonFields.TempInnerPowerSkillInfos = new RepeatedField<InnerPowerSkillInfo>();
@@ -635,14 +635,14 @@ public sealed class ConfigDataInnerPowerInfo : IMessage<ConfigDataInnerPowerInfo
 				}
 				else
 				{
-					Skills_.AddEntriesFrom(_1, _repeated_Skills_codec);
+					Skills_.AddEntriesFrom(p1, _repeated_Skills_codec);
 				}
 				break;
 			case 88u:
-				Awaken = _1.ReadInt32();
+				Awaken = p1.ReadInt32();
 				break;
 			case 98u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

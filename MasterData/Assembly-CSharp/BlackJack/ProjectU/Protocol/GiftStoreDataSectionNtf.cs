@@ -63,13 +63,13 @@ public sealed class GiftStoreDataSectionNtf : IMessage<GiftStoreDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public GiftStoreDataSectionNtf(GiftStoreDataSectionNtf _1)
+	public GiftStoreDataSectionNtf(GiftStoreDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		BoughtItems_ = _1.BoughtItems_.Clone();
-		PendingPullOrderIds_ = _1.PendingPullOrderIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		BoughtItems_ = p1.BoughtItems_.Clone();
+		PendingPullOrderIds_ = p1.PendingPullOrderIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class GiftStoreDataSectionNtf : IMessage<GiftStoreDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GiftStoreDataSectionNtf);
+		return Equals(p1 as GiftStoreDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GiftStoreDataSectionNtf _1)
+	public bool Equals(GiftStoreDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!BoughtItems_.Equals(_1.BoughtItems_))
+		if (!BoughtItems_.Equals(p1.BoughtItems_))
 		{
 			return false;
 		}
-		if (!PendingPullOrderIds_.Equals(_1.PendingPullOrderIds_))
+		if (!PendingPullOrderIds_.Equals(p1.PendingPullOrderIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class GiftStoreDataSectionNtf : IMessage<GiftStoreDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Version);
 		}
-		BoughtItems_.WriteTo(_1, _repeated_BoughtItems_codec);
-		PendingPullOrderIds_.WriteTo(_1, _repeated_PendingPullOrderIds_codec);
+		BoughtItems_.WriteTo(p1, _repeated_BoughtItems_codec);
+		PendingPullOrderIds_.WriteTo(p1, _repeated_PendingPullOrderIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,39 +167,39 @@ public sealed class GiftStoreDataSectionNtf : IMessage<GiftStoreDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GiftStoreDataSectionNtf _1)
+	public void MergeFrom(GiftStoreDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			BoughtItems_.Add(_1.BoughtItems_);
-			PendingPullOrderIds_.Add(_1.PendingPullOrderIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			BoughtItems_.Add(p1.BoughtItems_);
+			PendingPullOrderIds_.Add(p1.PendingPullOrderIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 18u:
-				BoughtItems_.AddEntriesFrom(_1, _repeated_BoughtItems_codec);
+				BoughtItems_.AddEntriesFrom(p1, _repeated_BoughtItems_codec);
 				break;
 			case 26u:
-				PendingPullOrderIds_.AddEntriesFrom(_1, _repeated_PendingPullOrderIds_codec);
+				PendingPullOrderIds_.AddEntriesFrom(p1, _repeated_PendingPullOrderIds_codec);
 				break;
 			}
 		}

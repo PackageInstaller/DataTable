@@ -10,42 +10,42 @@ public class DramaFadeIn : DramaBase
 
 	private float m_duration;
 
-	public override bool TryGet(string _1, ref int _1)
+	public override bool TryGet(string p1, ref int p2)
 	{
-		if (_1 != null && _1 == "actorId")
+		if (p1 != null && p1 == "actorId")
 		{
-			_1 = m_actorId;
+			p2 = m_actorId;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override bool TryGet(string _1, ref float _1)
+	public override bool TryGet(string p1, ref float p2)
 	{
-		if (_1 != null && _1 == "fadeInTime")
+		if (p1 != null && p1 == "fadeInTime")
 		{
-			_1 = m_fadeInTime;
+			p2 = m_fadeInTime;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override void Set(string _1, int _1)
+	public override void Set(string p1, int p2)
 	{
-		if (_1 != null && _1 == "actorId")
+		if (p1 != null && p1 == "actorId")
 		{
-			m_actorId = _1;
+			m_actorId = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
-	public override void Set(string _1, float _1)
+	public override void Set(string p1, float p2)
 	{
-		if (_1 != null && _1 == "fadeInTime")
+		if (p1 != null && p1 == "fadeInTime")
 		{
-			m_fadeInTime = _1;
+			m_fadeInTime = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -67,11 +67,11 @@ public class DramaFadeIn : DramaBase
 		Debug.LogError("Can't Find Actor: " + m_actorId);
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		if (!mbCheckEnd)
 		{
-			m_duration -= _1;
+			m_duration -= p1;
 			if (m_duration <= 0f)
 			{
 				mbCheckEnd = true;

@@ -16,16 +16,16 @@ public class GDTribulationBossChallengeLevelLockItemUIController : UIControllerB
 	[AutoBind("./BgImages/Empty/DescText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_teamText;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TeamName));
-		stringBuilder.Append(UIUtility.GetSingleChineseNumber(_1 + 1));
+		stringBuilder.Append(ConfigDataUtils._0024thb(StringTableId.StringTableId_TeamName));
+		stringBuilder.Append(UIUtility.GetSingleChineseNumber(p1 + 1));
 		m_teamText.SetTextSafely(stringBuilder.ToString());
 	}
 }

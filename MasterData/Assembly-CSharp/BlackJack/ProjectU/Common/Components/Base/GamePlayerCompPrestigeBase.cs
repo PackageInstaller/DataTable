@@ -15,19 +15,19 @@ public class GamePlayerCompPrestigeBase : GamePlayerCompBase, IGamePlayerCompPre
 	protected IGamePlayerCompWorldMapBase m_compWorldMapBase;
 
 	[CompilerGenerated]
-	private Action<DistrictType, PrestigeLevel> _0024xNb;
+	private Action<DistrictType, PrestigeLevel> _0024Uob;
 
 	[CompilerGenerated]
-	private Action<DistrictType> _0024XNb;
+	private Action<DistrictType> _0024vob;
 
 	[CompilerGenerated]
-	private Action<DistrictType> _0024yNb;
+	private Action<DistrictType> _0024Vob;
 
-	private IGamePlayerCompEventPipeBase _0024YNb;
+	private IGamePlayerCompEventPipeBase _0024wob;
 
-	private IOperateLog _0024zNb;
+	private IOperateLog _0024Wob;
 
-	private static readonly HashSet<GameEventIdDefine> _0024ZNb = new HashSet<GameEventIdDefine>
+	private static readonly HashSet<GameEventIdDefine> _0024xob = new HashSet<GameEventIdDefine>
 	{
 		GameEventIdDefine.ChasmBegin,
 		GameEventIdDefine.ChasmEnd,
@@ -39,26 +39,26 @@ public class GamePlayerCompPrestigeBase : GamePlayerCompBase, IGamePlayerCompPre
 		[CompilerGenerated]
 		add
 		{
-			Action<DistrictType, PrestigeLevel> action = _0024xNb;
+			Action<DistrictType, PrestigeLevel> action = _0024Uob;
 			Action<DistrictType, PrestigeLevel> action2;
 			do
 			{
 				action2 = action;
 				Action<DistrictType, PrestigeLevel> value2 = (Action<DistrictType, PrestigeLevel>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024xNb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Uob, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<DistrictType, PrestigeLevel> action = _0024xNb;
+			Action<DistrictType, PrestigeLevel> action = _0024Uob;
 			Action<DistrictType, PrestigeLevel> action2;
 			do
 			{
 				action2 = action;
 				Action<DistrictType, PrestigeLevel> value2 = (Action<DistrictType, PrestigeLevel>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024xNb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Uob, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -69,26 +69,26 @@ public class GamePlayerCompPrestigeBase : GamePlayerCompBase, IGamePlayerCompPre
 		[CompilerGenerated]
 		add
 		{
-			Action<DistrictType> action = _0024XNb;
+			Action<DistrictType> action = _0024vob;
 			Action<DistrictType> action2;
 			do
 			{
 				action2 = action;
 				Action<DistrictType> value2 = (Action<DistrictType>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024XNb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024vob, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<DistrictType> action = _0024XNb;
+			Action<DistrictType> action = _0024vob;
 			Action<DistrictType> action2;
 			do
 			{
 				action2 = action;
 				Action<DistrictType> value2 = (Action<DistrictType>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024XNb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024vob, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -99,33 +99,33 @@ public class GamePlayerCompPrestigeBase : GamePlayerCompBase, IGamePlayerCompPre
 		[CompilerGenerated]
 		add
 		{
-			Action<DistrictType> action = _0024yNb;
+			Action<DistrictType> action = _0024Vob;
 			Action<DistrictType> action2;
 			do
 			{
 				action2 = action;
 				Action<DistrictType> value2 = (Action<DistrictType>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024yNb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Vob, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<DistrictType> action = _0024yNb;
+			Action<DistrictType> action = _0024Vob;
 			Action<DistrictType> action2;
 			do
 			{
 				action2 = action;
 				Action<DistrictType> value2 = (Action<DistrictType>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024yNb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024Vob, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 	}
 
-	public GamePlayerCompPrestigeBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompPrestigeBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -135,20 +135,20 @@ public class GamePlayerCompPrestigeBase : GamePlayerCompBase, IGamePlayerCompPre
 		{
 			return false;
 		}
-		m_dcBase = _0024fQB()._0024aqd();
-		m_compWorldMapBase = _0024fQB()._0024ypD<IGamePlayerCompWorldMapBase>("WorldMap");
-		_0024YNb = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		_0024zNb = _0024fQB()._0024zpD().GetOperateLog();
+		m_dcBase = _0024NrB()._0024crd();
+		m_compWorldMapBase = _0024NrB()._0024aQD<IGamePlayerCompWorldMapBase>("WorldMap");
+		_0024wob = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		_0024Wob = _0024NrB()._0024bQD().GetOperateLog();
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		_0024YNb._0024PsD(this);
+		_0024wob._0024RtD(this);
 		return true;
 	}
 
@@ -159,45 +159,45 @@ public class GamePlayerCompPrestigeBase : GamePlayerCompBase, IGamePlayerCompPre
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
+		return EventPipeHelper._0024KHb()._0024mHb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
 	{
-		return _0024ZNb.ToList();
+		return _0024xob.ToList();
 	}
 
-	public void OnEvent(GameEvent _1)
+	public void OnEvent(GameEvent p1)
 	{
-		if (_0024ZNb.Contains(_1.m_eventId))
+		if (_0024xob.Contains(p1.m_eventId))
 		{
-			switch (_1.m_eventId)
+			switch (p1.m_eventId)
 			{
 			case GameEventIdDefine.ChasmBegin:
-				_0024Sec(_1);
+				_0024Gfc(p1);
 				break;
 			case GameEventIdDefine.ChasmEnd:
-				_0024tec(_1);
+				_0024hfc(p1);
 				break;
 			case GameEventIdDefine.CompleteWayPointEvent:
-				_0024Tec(_1);
+				_0024Hfc(p1);
 				break;
 			}
 		}
 	}
 
-	public int _0024ixD(DistrictType _1)
+	public int _0024kyD(DistrictType p1)
 	{
-		return m_dcBase._0024bEE(_1);
+		return m_dcBase._0024RFE(p1);
 	}
 
-	public PrestigeLevel _0024IxD(DistrictType _1)
+	public PrestigeLevel _0024KyD(DistrictType p1)
 	{
-		if (!_0024jxD(_1))
+		if (!_0024lyD(p1))
 		{
 			return PrestigeLevel.PrestigeLevel_None;
 		}
-		int num = _0024ixD(_1);
+		int num = _0024kyD(p1);
 		KeyValuePair<int, PrestigeLevel>[] prestigeLimitedExp = ConfigDataLoader.Instance.GetPrestigeLimitedExp();
 		if (num <= prestigeLimitedExp[0].Key)
 		{
@@ -218,67 +218,67 @@ public class GamePlayerCompPrestigeBase : GamePlayerCompBase, IGamePlayerCompPre
 		return prestigeLimitedExp[1].Value;
 	}
 
-	public bool _0024jxD(DistrictType _1)
+	public bool _0024lyD(DistrictType p1)
 	{
-		ConfigDataDistrictInfo configDataDistrictInfo = ConfigDataLoader.Instance.GetConfigDataDistrictInfo((int)_1);
+		ConfigDataDistrictInfo configDataDistrictInfo = ConfigDataLoader.Instance.GetConfigDataDistrictInfo((int)p1);
 		if (configDataDistrictInfo == null)
 		{
 			return false;
 		}
-		if (configDataDistrictInfo.OpenID != 0 && !m_compWorldMapBase._0024dWD(configDataDistrictInfo.OpenID))
+		if (configDataDistrictInfo.OpenID != 0 && !m_compWorldMapBase._0024fXD(configDataDistrictInfo.OpenID))
 		{
 			return false;
 		}
-		return m_dcBase._0024ZeE(_1);
+		return m_dcBase._0024qFE(p1);
 	}
 
-	public IEnumerable<DistrictPrestigeInfo> _0024JxD()
+	public IEnumerable<DistrictPrestigeInfo> _0024LyD()
 	{
-		return m_dcBase._0024cEE();
+		return m_dcBase._0024SFE();
 	}
 
-	public bool _0024Vke(DistrictType _1, int _1, GameFunctionType _1, string _1 = null)
+	public bool _0024KLe(DistrictType p1, int p2, GameFunctionType p3, string p4 = null)
 	{
-		if (!_0024jxD(_1))
+		if (!_0024lyD(p1))
 		{
 			return false;
 		}
-		PrestigeLevel prestigeLevel = _0024IxD(_1);
-		m_dcBase._0024BEE(_1, _1);
-		_0024zNb.OutputDistrictPrestigeExpOperateLog(_1, _1, m_dcBase._0024bEE(_1), _1, _1);
-		PrestigeLevel prestigeLevel2 = _0024IxD(_1);
+		PrestigeLevel prestigeLevel = _0024KyD(p1);
+		m_dcBase._0024sFE(p1, p2);
+		_0024Wob.OutputDistrictPrestigeExpOperateLog(p1, p2, m_dcBase._0024RFE(p1), p3, p4);
+		PrestigeLevel prestigeLevel2 = _0024KyD(p1);
 		if (prestigeLevel2 > prestigeLevel)
 		{
 			for (int i = (int)(prestigeLevel + 1); i <= (int)prestigeLevel2; i++)
 			{
-				_0024uec(_1, (PrestigeLevel)i);
-				_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new GameEventDefault(GameEventIdDefine.DistrictPrestigeLevelUp, (int)_1, i));
+				_0024ifc(p1, (PrestigeLevel)i);
+				_0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe")._0024StD(new GameEventDefault(GameEventIdDefine.DistrictPrestigeLevelUp, (int)p1, i));
 			}
 		}
 		return true;
 	}
 
-	private void _0024Sec(GameEvent _1)
+	private void _0024Gfc(GameEvent p1)
 	{
-		if (!(_1 is GameEventDefault { m_p1: var p }) || p <= 0)
+		if (!(p1 is GameEventDefault { m_p1: var p2 }) || p2 <= 0)
 		{
 			return;
 		}
 		foreach (KeyValuePair<int, ConfigDataDistrictInfo> item in ConfigDataLoader.Instance.GetAllConfigDataDistrictInfo())
 		{
 			DistrictType key = (DistrictType)item.Key;
-			if (!m_dcBase._0024ZeE(key) && item.Value.ChasmId == p)
+			if (!m_dcBase._0024qFE(key) && item.Value.ChasmId == p2)
 			{
-				m_dcBase._0024aEE(key);
-				_0024Uec(key);
-				_0024gQB("OnChasmBegin::AddDistrict, type={0}", key);
+				m_dcBase._0024QFE(key);
+				_0024Ifc(key);
+				_0024OrB("OnChasmBegin::AddDistrict, type={0}", key);
 			}
 		}
 	}
 
-	private void _0024tec(GameEvent _1)
+	private void _0024hfc(GameEvent p1)
 	{
-		if (!(_1 is GameEventDefault { m_p1: var p }) || p <= 0)
+		if (!(p1 is GameEventDefault { m_p1: var p2 }) || p2 <= 0)
 		{
 			return;
 		}
@@ -286,53 +286,53 @@ public class GamePlayerCompPrestigeBase : GamePlayerCompBase, IGamePlayerCompPre
 		{
 			ConfigDataDistrictInfo value = item.Value;
 			DistrictType key = (DistrictType)item.Key;
-			if (value.ChasmId == p && m_dcBase._0024ZeE(key))
+			if (value.ChasmId == p2 && m_dcBase._0024qFE(key))
 			{
-				m_dcBase._0024AEE(key);
-				_0024vec(key);
+				m_dcBase._0024rFE(key);
+				_0024jfc(key);
 			}
 		}
 	}
 
-	private void _0024Tec(GameEvent _1)
+	private void _0024Hfc(GameEvent p1)
 	{
-		if (!(_1 is EnumableGameEvent { m_p1: var p }) || p <= 0)
+		if (!(p1 is EnumableGameEvent { m_p1: var p2 }) || p2 <= 0)
 		{
 			return;
 		}
 		foreach (KeyValuePair<int, ConfigDataDistrictInfo> item in ConfigDataLoader.Instance.GetAllConfigDataDistrictInfo())
 		{
 			DistrictType key = (DistrictType)item.Key;
-			if (item.Value.OpenID == p)
+			if (item.Value.OpenID == p2)
 			{
-				m_dcBase._0024aEE(key);
-				_0024Uec(key);
-				_0024gQB("OnCompleteWayPointEvent::AddDistrict, type={0}", key);
+				m_dcBase._0024QFE(key);
+				_0024Ifc(key);
+				_0024OrB("OnCompleteWayPointEvent::AddDistrict, type={0}", key);
 			}
 		}
 	}
 
-	protected void _0024uec(DistrictType _1, PrestigeLevel _1)
+	protected void _0024ifc(DistrictType p1, PrestigeLevel p2)
 	{
-		if (_0024xNb != null)
+		if (_0024Uob != null)
 		{
-			_0024xNb(_1, _1);
+			_0024Uob(p1, p2);
 		}
 	}
 
-	protected void _0024Uec(DistrictType _1)
+	protected void _0024Ifc(DistrictType p1)
 	{
-		if (_0024XNb != null)
+		if (_0024vob != null)
 		{
-			_0024XNb(_1);
+			_0024vob(p1);
 		}
 	}
 
-	protected void _0024vec(DistrictType _1)
+	protected void _0024jfc(DistrictType p1)
 	{
-		if (_0024yNb != null)
+		if (_0024Vob != null)
 		{
-			_0024yNb(_1);
+			_0024Vob(p1);
 		}
 	}
 }

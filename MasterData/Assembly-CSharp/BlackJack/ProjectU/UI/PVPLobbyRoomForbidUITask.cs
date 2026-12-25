@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class PVPLobbyRoomForbidUITask(string _1) : UITask(_1)
+public class PVPLobbyRoomForbidUITask(string p1) : UITask(p1)
 {
 	private List<int> m_heroIds = new List<int>();
 
@@ -39,33 +39,33 @@ public class PVPLobbyRoomForbidUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(Action _1 = null)
+	public static void StartUITask(Action p1 = null)
 	{
-		if (PVPLobbyRoomUtil.HaveRoom(_1: true))
+		if (PVPLobbyRoomUtil.HaveRoom(p1: true))
 		{
-			StartTaskInternal(_1);
+			StartTaskInternal(p1);
 		}
 	}
 
-	private static void StartTaskInternal(Action _1 = null)
+	private static void StartTaskInternal(Action p1 = null)
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(PVPLobbyRoomForbidUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, _1: true, _1: false, _1) is PVPLobbyRoomForbidUITask))
+		UIIntentCustom p2 = new UIIntentCustom(typeof(PVPLobbyRoomForbidUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p2, p2: true, p3: false, p1) is PVPLobbyRoomForbidUITask))
 		{
 			Debug.LogError("start PVPLobbyRoomForbidUITask error! ");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -79,9 +79,9 @@ public class PVPLobbyRoomForbidUITask(string _1) : UITask(_1)
 
 	protected override void UpdateDataCache()
 	{
-		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024MCe();
+		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024vDe();
 		m_heroIds.Clear();
-		m_heroIds.AddRange(gSPVPLobbyInfo.CurRoomInfo._0024lkb());
+		m_heroIds.AddRange(gSPVPLobbyInfo.CurRoomInfo._0024rKb());
 	}
 
 	protected override void InitAllUIControllers()
@@ -100,20 +100,20 @@ public class PVPLobbyRoomForbidUITask(string _1) : UITask(_1)
 		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateInfo(m_heroIds, flag);
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnConfirmBtnClick(UIControllerBase _1)
+	private void OnConfirmBtnClick(UIControllerBase p1)
 	{
 		if (!PVPLobbyRoomUtil.IsHost())
 		{
@@ -142,20 +142,20 @@ public class PVPLobbyRoomForbidUITask(string _1) : UITask(_1)
 
 	private void OnOpenSearchHeroUITask()
 	{
-		PVPLobbyRoomForbidAddUITask.StartUITask((List<int> list) =>
+		PVPLobbyRoomForbidAddUITask.StartUITask((List<int> p1) =>
 		{
-			foreach (int item in list)
+			foreach (int item in p1)
 			{
 				if (!m_heroIds.Contains(item))
 				{
 					m_heroIds.Add(item);
 				}
 			}
-			m_mainCtrl.UpdateInfo(m_heroIds, _1: false);
+			m_mainCtrl.UpdateInfo(m_heroIds, p2: false);
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
 	}
 }

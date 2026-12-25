@@ -4,9 +4,9 @@ public class ActivityCampNetTask : NetWorkTaskBase
 {
 	private int m_cardPoolId;
 
-	public ActivityCampNetTask(int _1)
+	public ActivityCampNetTask(int p1)
 	{
-		m_cardPoolId = _1;
+		m_cardPoolId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -26,12 +26,12 @@ public class ActivityCampNetTask : NetWorkTaskBase
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnManualUnlockCardPoolAck(int _1, int _1)
+	private void OnManualUnlockCardPoolAck(int p1, int p2)
 	{
-		Result = _1;
-		if (m_cardPoolId != _1)
+		Result = p1;
+		if (m_cardPoolId != p2)
 		{
-			Debug.LogError("m_cardPoolId != selectCardPoolId: " + _1);
+			Debug.LogError("m_cardPoolId != selectCardPoolId: " + p2);
 			Result = int.MinValue;
 		}
 		OnTransactionComplete();

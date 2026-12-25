@@ -96,87 +96,87 @@ public class GDChallengeBattleUICtrl : UIControllerBase
 		m_rewardCtrls = new List<GDChallengeBattleRewardUICtrl>(3) { gDChallengeBattleRewardUICtrl, gDChallengeBattleRewardUICtrl2, gDChallengeBattleRewardUICtrl3 };
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataGDTribulationChallengeBattleInfo _1, ConfigDataBattleSceneInfo _1)
+	public void UpdateView(ConfigDataGDTribulationChallengeBattleInfo p1, ConfigDataBattleSceneInfo p2)
 	{
-		m_titleText.SetTextSafely(_1.SceneName);
-		m_descText.SetTextSafely(_1.SceneDesc);
-		m_levelValueText.SetTextSafely(_1.DefaultNpcLevel);
-		UpdateRewardInfo(_1);
-		UpdateTeamInfo(_1);
-		UpdateAchieveInfo(_1);
+		m_titleText.SetTextSafely(p2.SceneName);
+		m_descText.SetTextSafely(p1.SceneDesc);
+		m_levelValueText.SetTextSafely(p2.DefaultNpcLevel);
+		UpdateRewardInfo(p1);
+		UpdateTeamInfo(p1);
+		UpdateAchieveInfo(p1);
 	}
 
-	public void UpdateRewardInfo(ConfigDataGDTribulationChallengeBattleInfo _1)
+	public void UpdateRewardInfo(ConfigDataGDTribulationChallengeBattleInfo p1)
 	{
 		foreach (GDChallengeBattleRewardUICtrl rewardCtrl in m_rewardCtrls)
 		{
-			rewardCtrl.SetActiveSafely(_1: false);
+			rewardCtrl.SetActiveSafely(p2: false);
 		}
-		GDTribulationLevelInfo gDTribulationLevelInfo = GDTribulationMainUtil.GetGDTribulationLevelInfo(_1.ID);
+		GDTribulationLevelInfo gDTribulationLevelInfo = GDTribulationMainUtil.GetGDTribulationLevelInfo(p1.ID);
 		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(gDTribulationLevelInfo.LevelID);
 		int num = 0;
 		float num2 = 0f;
 		DateTime treasureEndTime = DateTime.MaxValue;
-		foreach (LimitTreasureInfo item in _1.LimitTreasureInfo)
+		foreach (LimitTreasureInfo item in p1.LimitTreasureInfo)
 		{
 			if (num >= m_rewardCtrls.Count)
 			{
 				break;
 			}
 			GDChallengeBattleRewardUICtrl gDChallengeBattleRewardUICtrl = m_rewardCtrls.get_Item(num);
-			gDChallengeBattleRewardUICtrl.SetActiveSafely(_1: true);
+			gDChallengeBattleRewardUICtrl.SetActiveSafely(p2: true);
 			gDChallengeBattleRewardUICtrl.UpdateView(gDTribulationLevelInfo, item);
 			if (gDTribulationLevelInfo.LimitTreasureInfos.TryGetValue(item.TId, out var _))
 			{
 				num2 += 0.3f;
 			}
-			Transform transform = gDChallengeBattleRewardUICtrl.transform.Find("IconImage");
+			Transform p2 = gDChallengeBattleRewardUICtrl.transform.Find("IconImage");
 			if (item.EndWeeks > 0)
 			{
 				treasureEndTime = GDTribulationMainUtil.GetChallengeTreasureEndTime(configDataGDTribulationLevelInfo.EntryId, item);
-				transform.SetActiveSafely(_1: true);
+				p2.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				transform.SetActiveSafely(_1: false);
+				p2.SetActiveSafely(p2: false);
 			}
 			num++;
 		}
 		m_treasureEndTime = treasureEndTime;
 		num2 = ((num2 > 0.8f) ? 1f : num2);
 		m_progressBar.fillAmount = num2;
-		TimeSpan timeSpan = m_treasureEndTime - GameStaticVar.gamePlayer._0024NTd();
-		UpdateTreasureExpiredTime(timeSpan);
+		TimeSpan p3 = m_treasureEndTime - GameStaticVar.gamePlayer._0024PUd();
+		UpdateTreasureExpiredTime(p3);
 	}
 
 	public void OnTick()
 	{
 		if (!(m_treasureEndTime == DateTime.MaxValue))
 		{
-			TimeSpan timeSpan = m_treasureEndTime - GameStaticVar.gamePlayer._0024NTd();
-			if (timeSpan.Days <= 0)
+			TimeSpan p = m_treasureEndTime - GameStaticVar.gamePlayer._0024PUd();
+			if (p.Days <= 0)
 			{
-				UpdateTreasureExpiredTime(timeSpan);
+				UpdateTreasureExpiredTime(p);
 			}
 		}
 	}
 
-	public void UpdateTeamInfo(ConfigDataGDTribulationChallengeBattleInfo _1)
+	public void UpdateTeamInfo(ConfigDataGDTribulationChallengeBattleInfo p1)
 	{
-		if (m_teamCtrls.IsNullOrEmpty() || m_teamCtrls.Count != _1.BattleRecordNum)
+		if (m_teamCtrls.IsNullOrEmpty() || m_teamCtrls.Count != p1.BattleRecordNum)
 		{
 			if (m_teamCtrls == null)
 			{
-				m_teamCtrls = new List<GDChallengeBattleTeamUICtrl>(_1.BattleRecordNum);
+				m_teamCtrls = new List<GDChallengeBattleTeamUICtrl>(p1.BattleRecordNum);
 			}
 			int i;
-			for (i = 0; i < _1.BattleRecordNum; i++)
+			for (i = 0; i < p1.BattleRecordNum; i++)
 			{
 				if (i >= m_teamCtrls.Count)
 				{
@@ -192,46 +192,44 @@ public class GDChallengeBattleUICtrl : UIControllerBase
 				GDChallengeBattleTeamUICtrl gDChallengeBattleTeamUICtrl2 = m_teamCtrls.get_Item(i);
 				if (!(gDChallengeBattleTeamUICtrl2 == null))
 				{
-					gDChallengeBattleTeamUICtrl2.SetActiveSafely(_1: false);
+					gDChallengeBattleTeamUICtrl2.SetActiveSafely(p2: false);
 				}
 			}
 		}
-		GDTribulationLevelInfo gDTribulationLevelInfo = GDTribulationMainUtil.GetGDTribulationLevelInfo(_1.ID);
+		GDTribulationLevelInfo gDTribulationLevelInfo = GDTribulationMainUtil.GetGDTribulationLevelInfo(p1.ID);
 		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(gDTribulationLevelInfo.LevelID);
 		List<GDTribulationBattleRecordInfo> list = gDTribulationLevelInfo?.BattleRecordInfos;
 		int j;
-		for (j = 0; j < _1.BattleRecordNum; j++)
+		for (j = 0; j < p1.BattleRecordNum; j++)
 		{
 			GDChallengeBattleTeamUICtrl gDChallengeBattleTeamUICtrl3 = m_teamCtrls.get_Item(j);
-			gDChallengeBattleTeamUICtrl3.SetActiveSafely(_1: true);
-			GDTribulationBattleRecordInfo gDTribulationBattleRecordInfo = list?.Find((GDTribulationBattleRecordInfo gDTribulationBattleRecordInfo2) => gDTribulationBattleRecordInfo2.Difficulty == _1.BattleSceneIDS.get_Item(j).Diff);
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.BattleSceneIDS.get_Item(j).BattleSceneId);
-			gDChallengeBattleTeamUICtrl3.UpdateView(gDTribulationBattleRecordInfo, j, configDataBattleSceneInfo.DefaultNpcLevel, _1.BattleSceneIDS.get_Item(j).Diff);
+			gDChallengeBattleTeamUICtrl3.SetActiveSafely(p2: true);
+			gDChallengeBattleTeamUICtrl3.UpdateView(list?.Find((GDTribulationBattleRecordInfo gDTribulationBattleRecordInfo) => gDTribulationBattleRecordInfo.Difficulty == p1.BattleSceneIDS.get_Item(j).Diff), p3: ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.BattleSceneIDS.get_Item(j).BattleSceneId).DefaultNpcLevel, p2: j, p4: p1.BattleSceneIDS.get_Item(j).Diff);
 		}
-		bool flag = !GDTribulationMainUtil.IsLevelUnlock(configDataGDTribulationLevelInfo.EntryId, _1.ID);
-		string text = ((list != null && list.Count >= _1.BattleRecordNum) ? "Gray" : "Normal");
+		bool flag = !GDTribulationMainUtil.IsLevelUnlock(configDataGDTribulationLevelInfo.EntryId, p1.ID);
+		string text = ((list != null && list.Count >= p1.BattleRecordNum) ? "Gray" : "Normal");
 		m_goToBtnState.SetToUIStateExtra(flag ? "Lock" : text);
 	}
 
-	private void UpdateTreasureExpiredTime(TimeSpan _1)
+	private void UpdateTreasureExpiredTime(TimeSpan p1)
 	{
-		m_rewardTimeRoot.SetActiveSafely(_1: true);
+		m_rewardTimeRoot.SetActiveSafely(p2: true);
 		if (m_treasureEndTime == DateTime.MaxValue)
 		{
-			m_rewardTimeRoot.SetActiveSafely(_1: false);
+			m_rewardTimeRoot.SetActiveSafely(p2: false);
 			m_rewardTimeText.SetTextSafely(string.Empty);
 		}
 		else
 		{
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageEndTip);
-			m_rewardTimeText.SetTextSafely(UIUtility.TimeSpanToString4(_1, text));
+			string p2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleStageEndTip);
+			m_rewardTimeText.SetTextSafely(UIUtility.TimeSpanToString4(p1, p2));
 		}
 	}
 
-	private void UpdateAchieveInfo(ConfigDataGDTribulationChallengeBattleInfo _1)
+	private void UpdateAchieveInfo(ConfigDataGDTribulationChallengeBattleInfo p1)
 	{
-		GDChallengeLevelInfo gDChallengeLevelInfo = _1.BattleSceneIDS.get_Item(0);
-		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024avb(ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(gDChallengeLevelInfo.BattleSceneId), BattleType.BattleType_None);
+		GDChallengeLevelInfo gDChallengeLevelInfo = p1.BattleSceneIDS.get_Item(0);
+		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024HVb(ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(gDChallengeLevelInfo.BattleSceneId), BattleType.BattleType_None);
 		int num = 0;
 		int num2 = 0;
 		foreach (ConfigDataBattleAchievementInfo item in list)
@@ -249,19 +247,19 @@ public class GDChallengeBattleUICtrl : UIControllerBase
 		m_achieveGroupRoot.SetActiveSafely(num > 0);
 	}
 
-	private void OnTreasureClick(LimitTreasureInfo _1, GDChallengeRewardState _1)
+	private void OnTreasureClick(LimitTreasureInfo p1, GDChallengeRewardState p2)
 	{
 		if (ActionOnTreasureclick != null)
 		{
-			ActionOnTreasureclick(_1, _1);
+			ActionOnTreasureclick(p1, p2);
 		}
 	}
 
-	private void OnResetClick(int _1)
+	private void OnResetClick(int p1)
 	{
 		if (ActionOnReset != null)
 		{
-			ActionOnReset(_1);
+			ActionOnReset(p1);
 		}
 	}
 

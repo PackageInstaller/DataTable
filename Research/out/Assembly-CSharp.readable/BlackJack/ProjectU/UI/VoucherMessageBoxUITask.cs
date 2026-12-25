@@ -1,0 +1,145 @@
+using System;
+using System.Collections.Generic;
+using BlackJack.BJFramework.Runtime;
+using BlackJack.BJFramework.Runtime.UI;
+
+namespace BlackJack.ProjectU.UI;
+
+public sealed class VoucherMessageBoxUITask(string p1) : UITask(typeof(VoucherMessageBoxUITask).Name)
+{
+	public Action<bool> ActionOnUseVoucherResult;
+
+	private VoucherMessageBoxUIController m_msgBoxCtrl;
+
+	private int m_price;
+
+	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
+	{
+		new LayerDesc
+		{
+			m_isUILayer = true,
+			m_layerName = "VoucherMessageBoxUI",
+			m_layerResPath = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab01_ABS/CashPointsUIPrefabPanel.prefab"
+		}
+	};
+
+	private readonly UIControllerDesc[] m_uiCtrlDescArray = new UIControllerDesc[1]
+	{
+		new UIControllerDesc
+		{
+			m_attachLayerName = "VoucherMessageBoxUI",
+			m_attachPath = "./",
+			m_ctrlTypeDNName = new TypeDNName("BlackJack.ProjectU.UI.VoucherMessageBoxUIController"),
+			m_ctrlName = "VoucherMessageBoxUIController"
+		}
+	};
+
+	protected override LayerDesc[] LayerDescArray => m_layerDescArray;
+
+	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
+
+	public static VoucherMessageBoxUITask StartUITask(int p1, Action p2 = null)
+	{
+		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(VoucherMessageBoxUITask).Name);
+		uIIntentCustom.SetParam("price", p1 * 10);
+		return UIManager.Instance.StartUITask(uIIntentCustom, p2: false, p3: false, p2) as VoucherMessageBoxUITask;
+	}
+
+	private void ExtractParam(UIIntent p1)
+	{
+		if (p1 is UIIntentCustom uIIntentCustom)
+		{
+			m_price = uIIntentCustom.GetStructParam<int>("price");
+			if (m_price <= 0)
+			{
+				m_price = 1;
+			}
+		}
+	}
+
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
+	{
+		ExtractParam(p1);
+		return base.OnStart(p1, p2);
+	}
+
+	protected override void OnStop()
+	{
+		base.OnStop();
+	}
+
+	protected override void OnPause()
+	{
+		base.OnPause();
+	}
+
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
+	{
+		ExtractParam(p1);
+		return base.OnResume(p1, p2);
+	}
+
+	protected override bool IsNeedUpdateDataCache()
+	{
+		return false;
+	}
+
+	protected override void UpdateDataCache()
+	{
+	}
+
+	protected override bool IsNeedLoadDynamicRes()
+	{
+		return false;
+	}
+
+	protected override List<string> CollectAllDynamicResForLoad()
+	{
+		return null;
+	}
+
+	protected override void InitLayerStateOnLoadAllResCompleted()
+	{
+		base.InitLayerStateOnLoadAllResCompleted();
+	}
+
+	protected override void InitAllUIControllers()
+	{
+		base.InitAllUIControllers();
+		AutomationInitUIControllers();
+	}
+
+	private void AutomationInitUIControllers()
+	{
+		m_msgBoxCtrl = m_uiCtrlArray[0] as VoucherMessageBoxUIController;
+		if (m_msgBoxCtrl != null)
+		{
+			m_msgBoxCtrl.ActionOnConfirm = OnUseVoucherConfirm;
+			m_msgBoxCtrl.ActionOnCancel = OnClose;
+		}
+	}
+
+	protected override void UpdateView()
+	{
+		m_msgBoxCtrl.ShowUI(m_price);
+	}
+
+	protected override void PostUpdateView()
+	{
+		base.PostUpdateView();
+	}
+
+	private void OnUseVoucherConfirm(bool p1)
+	{
+		if (ActionOnUseVoucherResult != null)
+		{
+			ActionOnUseVoucherResult(p1);
+		}
+		m_msgBoxCtrl.Close(Stop);
+	}
+
+	private void OnClose()
+	{
+		m_msgBoxCtrl.Close(Stop);
+	}
+}

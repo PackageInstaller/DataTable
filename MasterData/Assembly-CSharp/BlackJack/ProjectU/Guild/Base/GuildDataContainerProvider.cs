@@ -24,112 +24,112 @@ public class GuildDataContainerProvider : IGuildDataContainerProvider
 
 	private IGuildBattlePveDataContainerBase _0024Yf;
 
-	public void _0024RG(IGuildBasicDataContainerBase _1)
+	public void _0024RG(IGuildBasicDataContainerBase p1)
 	{
-		_0024Tf = _1;
+		_0024Tf = p1;
 	}
 
-	public void _0024sG(IGuildMembersDataContainerBase _1)
+	public void _0024sG(IGuildMembersDataContainerBase p1)
 	{
-		_0024uf = _1;
+		_0024uf = p1;
 	}
 
-	public void _0024SG(IGuildMomentDataContainerBase _1)
+	public void _0024SG(IGuildMomentDataContainerBase p1)
 	{
-		_0024Uf = _1;
+		_0024Uf = p1;
 	}
 
-	public void _0024tG(IGuildMissionDataContainerBase _1)
+	public void _0024tG(IGuildMissionDataContainerBase p1)
 	{
-		_0024vf = _1;
+		_0024vf = p1;
 	}
 
-	public void _0024TG(IGuildLogDataContainerBase _1)
+	public void _0024TG(IGuildLogDataContainerBase p1)
 	{
-		_0024Vf = _1;
+		_0024Vf = p1;
 	}
 
-	public void _0024uG(IGuildActivityDataContainerBase _1)
+	public void _0024uG(IGuildActivityDataContainerBase p1)
 	{
-		_0024wf = _1;
+		_0024wf = p1;
 	}
 
-	public void _0024UG(IGuildOperationalActivityDataContainerBase _1)
+	public void _0024UG(IGuildOperationalActivityDataContainerBase p1)
 	{
-		_0024Wf = _1;
+		_0024Wf = p1;
 	}
 
-	public void _0024vG(IGuildTalentDataContainerBase _1)
+	public void _0024vG(IGuildTalentDataContainerBase p1)
 	{
-		_0024xf = _1;
+		_0024xf = p1;
 	}
 
-	public void _0024VG(IGuildExpeditionTeamDataContainerBase _1)
+	public void _0024VG(IGuildExpeditionTeamDataContainerBase p1)
 	{
-		_0024Xf = _1;
+		_0024Xf = p1;
 	}
 
-	public void _0024wG(IGuildBattlePveDataContainerBase _1)
+	public void _0024wG(IGuildBattlePveDataContainerBase p1)
 	{
-		_0024Yf = _1;
+		_0024Yf = p1;
 	}
 
-	public void _0024WG(IGuildGuildBattleDataContainerBase _1)
+	public void _0024WG(IGuildGuildBattleDataContainerBase p1)
 	{
-		_0024yf = _1;
+		_0024yf = p1;
 	}
 
-	public IGuildBasicDataContainerBase _0024tCC()
+	public IGuildBasicDataContainerBase _0024oDC()
 	{
 		return _0024Tf;
 	}
 
-	public IGuildMembersDataContainerBase _0024TCC()
+	public IGuildMembersDataContainerBase _0024ODC()
 	{
 		return _0024uf;
 	}
 
-	public IGuildMomentDataContainerBase _0024uCC()
+	public IGuildMomentDataContainerBase _0024pDC()
 	{
 		return _0024Uf;
 	}
 
-	public IGuildMissionDataContainerBase _0024UCC()
+	public IGuildMissionDataContainerBase _0024PDC()
 	{
 		return _0024vf;
 	}
 
-	public IGuildLogDataContainerBase _0024vCC()
+	public IGuildLogDataContainerBase _0024qDC()
 	{
 		return _0024Vf;
 	}
 
-	public IGuildActivityDataContainerBase _0024VCC()
+	public IGuildActivityDataContainerBase _0024QDC()
 	{
 		return _0024wf;
 	}
 
-	public IGuildOperationalActivityDataContainerBase _0024wCC()
+	public IGuildOperationalActivityDataContainerBase _0024rDC()
 	{
 		return _0024Wf;
 	}
 
-	public IGuildTalentDataContainerBase _0024WCC()
+	public IGuildTalentDataContainerBase _0024RDC()
 	{
 		return _0024xf;
 	}
 
-	public IGuildExpeditionTeamDataContainerBase _0024xCC()
+	public IGuildExpeditionTeamDataContainerBase _0024sDC()
 	{
 		return _0024Xf;
 	}
 
-	public IGuildGuildBattleDataContainerBase _0024XCC()
+	public IGuildGuildBattleDataContainerBase _0024SDC()
 	{
 		return _0024yf;
 	}
 
-	public IGuildBattlePveDataContainerBase _0024yCC()
+	public IGuildBattlePveDataContainerBase _0024tDC()
 	{
 		return _0024Yf;
 	}

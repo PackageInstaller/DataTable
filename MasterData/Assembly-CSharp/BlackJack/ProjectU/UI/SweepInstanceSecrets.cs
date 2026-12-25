@@ -14,35 +14,35 @@ public class SweepInstanceSecrets : SweepInstanceBase
 
 	private readonly int m_sectionId;
 
-	public SweepInstanceSecrets(SecretsCopyType _1, int _1, ItemGetApproachData _1)
-		: base(_1)
+	public SweepInstanceSecrets(SecretsCopyType p1, int p2, ItemGetApproachData p3)
+		: base(p3)
 	{
-		m_secretsType = _1;
-		m_sectionId = _1;
+		m_secretsType = p1;
+		m_sectionId = p2;
 	}
 
-	protected override void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
+	protected override void SendSingleSweepNetTask(BattleResultDataCollection p1, Action<int> p2)
 	{
-		if (!UnchartedUIUtility.CanSweepSecretsDailyCopy(m_secretsType, m_sectionId, out var _2, out var _3))
+		if (!UnchartedUIUtility.CanSweepSecretsDailyCopy(m_secretsType, m_sectionId, out var p3, out var p4))
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(_3);
+				p2(p4);
 			}
 			return;
 		}
-		SweepSecretsDailyCopyNetTask sweepSecretsDailyCopyNetTask = new SweepSecretsDailyCopyNetTask(m_secretsType, m_sectionId, _2);
+		SweepSecretsDailyCopyNetTask sweepSecretsDailyCopyNetTask = new SweepSecretsDailyCopyNetTask(m_secretsType, m_sectionId, p3);
 		sweepSecretsDailyCopyNetTask.EventOnStop += (Task task) =>
 		{
 			SweepSecretsDailyCopyNetTask sweepSecretsDailyCopyNetTask2 = task as SweepSecretsDailyCopyNetTask;
-			if (sweepSecretsDailyCopyNetTask2.Result == 0 && _1 != null)
+			if (sweepSecretsDailyCopyNetTask2.Result == 0 && p1 != null)
 			{
-				_1.CollectFromTaskAfterReceive(sweepSecretsDailyCopyNetTask2);
-				_1.AddGoldItem();
+				p1.CollectFromTaskAfterReceive(sweepSecretsDailyCopyNetTask2);
+				p1.AddGoldItem();
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(sweepSecretsDailyCopyNetTask2.Result);
+				p2(sweepSecretsDailyCopyNetTask2.Result);
 			}
 		};
 		sweepSecretsDailyCopyNetTask.Start();
@@ -59,42 +59,42 @@ public class SweepInstanceSecrets : SweepInstanceBase
 		ConfigDataSecretsDailyInfo secretsDailyInfo = ConfigDataLoader.Instance.GetSecretsDailyInfo(m_secretsType);
 		if (secretsDailyInfo.DailyLimit > 0)
 		{
-			int val = Math.Max(0, secretsDailyInfo.DailyLimit - GameStaticVar.gamePlayer._0024byD(m_secretsType));
-			int num = GameStaticVar.gamePlayer._0024AyD();
+			int val = Math.Max(0, secretsDailyInfo.DailyLimit - GameStaticVar.gamePlayer._0024dzD(m_secretsType));
+			int num = GameStaticVar.gamePlayer._0024CzD();
 			return Math.Min(val, num + supplementCount);
 		}
-		return GameStaticVar.gamePlayer._0024AyD() + supplementCount;
+		return GameStaticVar.gamePlayer._0024CzD() + supplementCount;
 	}
 
-	protected override bool CanSweepSpecifiedTimes(int _1, out int _1, out string _1)
+	protected override bool CanSweepSpecifiedTimes(int p1, out int p2, out string p3)
 	{
-		_1 = 0;
-		_1 = string.Empty;
-		if (_1 > GetSweepDailyLimitLeft())
+		p2 = 0;
+		p3 = string.Empty;
+		if (p1 > GetSweepDailyLimitLeft())
 		{
-			_1 = StringTableId.StringTableId_ContinuousSweepInstanceCountNotEnough.GetString();
+			p3 = StringTableId.StringTableId_ContinuousSweepInstanceCountNotEnough.GetString();
 			return false;
 		}
 		if (m_secretsType == SecretsCopyType.SecretsCopyType_CreateLife && IsBagSoulFull())
 		{
-			_1 = ConfigDataUtils._0024NGb(3015);
+			p3 = ConfigDataUtils._0024Thb(3015);
 			return false;
 		}
-		if (_1 <= GameStaticVar.gamePlayer._0024AyD())
+		if (p1 <= GameStaticVar.gamePlayer._0024CzD())
 		{
 			return true;
 		}
 		ConfigDataSecretsDailyInfo secretsDailyInfo = ConfigDataLoader.Instance.GetSecretsDailyInfo(m_secretsType);
-		SecretsDailyCopyCalcConfigInfo secretsDailyCopyCalcConfigInfo = GameStaticVar.gamePlayer._0024dyD(m_secretsType, m_sectionId);
+		SecretsDailyCopyCalcConfigInfo secretsDailyCopyCalcConfigInfo = GameStaticVar.gamePlayer._0024fzD(m_secretsType, m_sectionId);
 		if (secretsDailyInfo.TicketItemId > 0 && secretsDailyCopyCalcConfigInfo.m_tickCost > 0)
 		{
-			_1 = (_1 - GameStaticVar.gamePlayer._0024AyD()) * secretsDailyCopyCalcConfigInfo.m_tickCost;
-			if (GameStaticVar.gamePlayer._0024ByD(m_secretsType) >= _1)
+			p2 = (p1 - GameStaticVar.gamePlayer._0024CzD()) * secretsDailyCopyCalcConfigInfo.m_tickCost;
+			if (GameStaticVar.gamePlayer._0024DzD(m_secretsType) >= p2)
 			{
 				return true;
 			}
 		}
-		return base.CanSweepSpecifiedTimes(_1, out _1, out _1);
+		return base.CanSweepSpecifiedTimes(p1, out p2, out p3);
 	}
 
 	protected override string GetSweepSupplementItemName()
@@ -105,30 +105,30 @@ public class SweepInstanceSecrets : SweepInstanceBase
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(secretsDailyInfo.SweepItemId);
 			if (configDataItemInfo != null)
 			{
-				return ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
+				return ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey);
 			}
 		}
 		return base.GetSweepSupplementItemName();
 	}
 
-	public override int GetTotalEnergyNeeded(int _1)
+	public override int GetTotalEnergyNeeded(int p1)
 	{
-		return GameStaticVar.gamePlayer._0024dyD(m_secretsType, m_sectionId).m_energySuccess * _1;
+		return GameStaticVar.gamePlayer._0024fzD(m_secretsType, m_sectionId).m_energySuccess * p1;
 	}
 
 	private int GetSupplementCount()
 	{
 		ConfigDataSecretsDailyInfo secretsDailyInfo = ConfigDataLoader.Instance.GetSecretsDailyInfo(m_secretsType);
-		SecretsDailyCopyCalcConfigInfo secretsDailyCopyCalcConfigInfo = GameStaticVar.gamePlayer._0024dyD(m_secretsType, m_sectionId);
+		SecretsDailyCopyCalcConfigInfo secretsDailyCopyCalcConfigInfo = GameStaticVar.gamePlayer._0024fzD(m_secretsType, m_sectionId);
 		if (secretsDailyInfo.TicketItemId > 0 && secretsDailyCopyCalcConfigInfo.m_tickCost > 0)
 		{
-			return GameStaticVar.gamePlayer._0024ByD(m_secretsType) / secretsDailyCopyCalcConfigInfo.m_tickCost;
+			return GameStaticVar.gamePlayer._0024DzD(m_secretsType) / secretsDailyCopyCalcConfigInfo.m_tickCost;
 		}
 		return 0;
 	}
 
 	public bool IsBagSoulFull()
 	{
-		return GameStaticVar.gamePlayer._0024ytd(BagType.BagType_Soul) <= GameStaticVar.gamePlayer._0024otd<BagItem>(BagType.BagType_Soul).Count();
+		return GameStaticVar.gamePlayer._0024aUd(BagType.BagType_Soul) <= GameStaticVar.gamePlayer._0024qud<BagItem>(BagType.BagType_Soul).Count();
 	}
 }

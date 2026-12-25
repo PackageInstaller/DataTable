@@ -33,12 +33,12 @@ public class BattleResultPVPLobby : BattleResultBase
 		return true;
 	}
 
-	public void ReceivePVPLobby(BattleResultDataCollection _1, PVPLobbyPlayerSimpleInfo _1, PVPLobbyPlayerSimpleInfo _1, string _1)
+	public void ReceivePVPLobby(BattleResultDataCollection p1, PVPLobbyPlayerSimpleInfo p2, PVPLobbyPlayerSimpleInfo p3, string p4)
 	{
 		m_isReceivePeakArena = true;
-		m_collection = _1;
-		m_playerInfoList.Add(_1);
-		m_playerInfoList.Add(_1);
+		m_collection = p1;
+		m_playerInfoList.Add(p2);
+		m_playerInfoList.Add(p3);
 		TryStartHandleResult();
 	}
 
@@ -55,13 +55,13 @@ public class BattleResultPVPLobby : BattleResultBase
 		if (canStartHandleResult)
 		{
 			CollectPlayerInfo();
-			GameStaticVar.gamePlayer._0024RTd();
-			GameStaticVar.gamePlayer._0024PJd();
-			GameStaticVar.gamePlayer._0024Aae(0uL);
+			GameStaticVar.gamePlayer._0024TUd();
+			GameStaticVar.gamePlayer._0024RKd();
+			GameStaticVar.gamePlayer._0024Cbe(0uL);
 			CommonUtility.SetReconnectBattleId(0);
 			if (m_record.m_isGiveUp)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_3), GetLoserUserName(m_record)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaCommonTips_3), GetLoserUserName(m_record)));
 				HandleResult();
 			}
 			else
@@ -87,7 +87,7 @@ public class BattleResultPVPLobby : BattleResultBase
 		{
 			return;
 		}
-		BattleRecord battleRecord = Singleton<BattleManager>.Instance.mainBattle._0024NwA();
+		BattleRecord battleRecord = Singleton<BattleManager>.Instance.mainBattle._0024HWA();
 		if (battleRecord == null)
 		{
 			return;
@@ -95,21 +95,21 @@ public class BattleResultPVPLobby : BattleResultBase
 		foreach (PlayerTeamBattleFormationInfo formationInfo in battleRecord.m_playerFormationList)
 		{
 			BattleResultPlayerInfo battleResultPlayerInfo = new BattleResultPlayerInfo();
-			m_playerInfoList.Find((PVPLobbyPlayerSimpleInfo pVPLobbyPlayerSimpleInfo) => pVPLobbyPlayerSimpleInfo.UserId == formationInfo.m_playerCtxKey);
+			m_playerInfoList.Find((PVPLobbyPlayerSimpleInfo p1) => p1.UserId == formationInfo.m_playerCtxKey);
 			battleResultPlayerInfo.Set(formationInfo, battleRecord, 0);
 			m_collection.playerInfoList.Add(battleResultPlayerInfo);
 		}
 	}
 
-	private string GetLoserUserName(BattleRecord _1)
+	private string GetLoserUserName(BattleRecord p1)
 	{
-		if (_1.m_winTeam.HasValue)
+		if (p1.m_winTeam.HasValue)
 		{
-			BattleCamp battleCamp = BattleCampHelper._0024Aeb(_1.m_winTeam.Value);
+			BattleCamp battleCamp = BattleCampHelper._0024gEb(p1.m_winTeam.Value);
 			if (battleCamp != BattleCamp.Neutral)
 			{
-				ControllerId controllerId = BattleTeamControllerHelper._0024Beb(battleCamp, 0);
-				PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = _1.m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2) => playerTeamBattleFormationInfo2.m_controllerId != controllerId);
+				ControllerId controllerId = BattleTeamControllerHelper._0024hEb(battleCamp, 0);
+				PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = p1.m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2) => playerTeamBattleFormationInfo2.m_controllerId != controllerId);
 				if (playerTeamBattleFormationInfo != null && playerTeamBattleFormationInfo.m_playerInfo != null)
 				{
 					return playerTeamBattleFormationInfo.m_playerInfo.Name;

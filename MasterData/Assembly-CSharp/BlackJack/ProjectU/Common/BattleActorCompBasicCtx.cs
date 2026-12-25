@@ -15,7 +15,7 @@ public class BattleActorCompBasicCtx : BattleActorCompBase, IBattleActorCompBasi
 
 	protected int m_charId;
 
-	private int _0024tk;
+	private int _0024Tk;
 
 	protected BattleTeamBase m_battleTeam;
 
@@ -27,7 +27,7 @@ public class BattleActorCompBasicCtx : BattleActorCompBase, IBattleActorCompBasi
 
 	protected List<int> m_extraSkillIds = new List<int>();
 
-	private int _0024Tk;
+	private int _0024uk;
 
 	protected Grid2D m_loaction;
 
@@ -37,49 +37,49 @@ public class BattleActorCompBasicCtx : BattleActorCompBase, IBattleActorCompBasi
 
 	protected int m_removeHoldOnRef;
 
-	private BattleActorBase _0024uk;
+	private BattleActorBase _0024Uk;
 
-	private DamageSourceInfo _0024Uk;
+	private DamageSourceInfo _0024vk;
 
-	private BattleActorBase _0024vk;
+	private BattleActorBase _0024Vk;
 
 	protected IBattleActorCompSkill m_compSkill;
 
 	protected new IBattleCompMap m_compMap;
 
-	public BattleActorCompBasicCtx(IBattleActorCompOwner _1, BattleActorSourceType _1, BattleActorType _1, int _1)
-		: base(_1)
+	public BattleActorCompBasicCtx(IBattleActorCompOwner p1, BattleActorSourceType p2, BattleActorType p3, int p4)
+		: base(p1)
 	{
-		m_sourceType = _1;
-		m_actorType = _1;
-		m_actorId = _1;
+		m_sourceType = p2;
+		m_actorType = p3;
+		m_actorId = p4;
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		m_compSkill = m_owner._0024UsC();
-		_0024zfC();
-		m_owner._0024QsC()._0024rFC(this);
-		m_compMap = ((BattleBase)m_owner._0024qsC())._0024QCd();
+		m_compSkill = m_owner._0024ttC();
+		_0024UgC();
+		m_owner._0024ptC()._0024MGC(this);
+		m_compMap = ((BattleBase)m_owner._0024OtC())._0024SDd();
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024oOC()
+	public bool _0024MPC()
 	{
-		if (_0024nV())
+		if (_0024OV())
 		{
 			return false;
 		}
@@ -87,49 +87,49 @@ public class BattleActorCompBasicCtx : BattleActorCompBase, IBattleActorCompBasi
 		{
 			return false;
 		}
-		if (_0024iFC() || _0024IFC())
+		if (_0024DGC() || _0024eGC())
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public BattleActorSourceType _0024ZfC()
+	public BattleActorSourceType _0024vgC()
 	{
 		return m_sourceType;
 	}
 
-	public BattleActorType _0024aFC()
+	public BattleActorType _0024VgC()
 	{
 		return m_actorType;
 	}
 
-	public int _0024AFC()
+	public int _0024wgC()
 	{
 		return m_actorId;
 	}
 
-	public int _0024FFC()
+	public int _0024bGC()
 	{
-		return m_battleTeam._0024GHA();
+		return m_battleTeam._0024vHA();
 	}
 
-	public BattleTeamBase _0024GFC()
+	public BattleTeamBase _0024cGC()
 	{
 		return m_battleTeam;
 	}
 
-	public void _0024fFC(BattleTeamBase _1)
+	public void _0024AGC(BattleTeamBase p1)
 	{
-		m_battleTeam = _1;
+		m_battleTeam = p1;
 	}
 
-	public void _0024zfC(int _1 = 1)
+	public void _0024UgC(int p1 = 1)
 	{
-		m_actionChance = _1;
+		m_actionChance = p1;
 	}
 
-	public bool _0024OOC()
+	public bool _0024nPC()
 	{
 		if (m_actionChance <= 0)
 		{
@@ -139,225 +139,225 @@ public class BattleActorCompBasicCtx : BattleActorCompBase, IBattleActorCompBasi
 		return true;
 	}
 
-	public bool _0024HFC()
+	public bool _0024dGC()
 	{
-		if (_0024nV())
+		if (_0024OV())
 		{
 			return false;
 		}
-		if (m_actionChance <= 0 && !_0024iFC())
+		if (m_actionChance <= 0 && !_0024DGC())
 		{
-			return _0024IFC();
+			return _0024eGC();
 		}
 		return true;
 	}
 
-	public void _0024pOC()
+	public void _0024NPC()
 	{
 		m_hasExtraActionChance = true;
 	}
 
-	public void _0024POC()
+	public void _0024oPC()
 	{
 		m_hasExtraActionChance = false;
 	}
 
-	public bool _0024iFC()
+	public bool _0024DGC()
 	{
-		if (_0024nV())
+		if (_0024OV())
 		{
 			return false;
 		}
 		return m_hasExtraActionChance;
 	}
 
-	public void _0024qOC(IEnumerable<int> _1)
+	public void _0024OPC(IEnumerable<int> p1)
 	{
 		m_hasExtraMoveChance = true;
 		m_extraSkillIds.Clear();
-		m_extraSkillIds.AddRange(_1);
-		foreach (int item in _1)
+		m_extraSkillIds.AddRange(p1);
+		foreach (int item in p1)
 		{
-			if (item > 0 && m_compSkill._0024WHC(item) == null)
+			if (item > 0 && m_compSkill._0024SIC(item) == null)
 			{
-				m_compSkill._0024xHC(item);
+				m_compSkill._0024tIC(item);
 			}
 		}
 	}
 
-	public void _0024QOC()
+	public void _0024pPC()
 	{
 		m_hasExtraMoveChance = false;
 		m_extraSkillIds.Clear();
 	}
 
-	public bool _0024IFC()
+	public bool _0024eGC()
 	{
-		if (_0024nV())
+		if (_0024OV())
 		{
 			return false;
 		}
 		return m_hasExtraMoveChance;
 	}
 
-	public List<int> _0024jFC()
+	public List<int> _0024EGC()
 	{
 		return m_extraSkillIds;
 	}
 
-	public BattleTeamType _0024gFC()
+	public BattleTeamType _0024BGC()
 	{
-		return m_battleTeam._0024hHA();
+		return m_battleTeam._0024VHA();
 	}
 
-	public void _0024JFC(Grid2D _1, BattleDir _1)
+	public void _0024fGC(Grid2D p1, BattleDir p2)
 	{
-		_0024kFC(_1);
-		_0024KFC(_1);
+		_0024FGC(p1);
+		_0024gGC(p2);
 	}
 
-	public Grid2D _0024lFC()
+	public Grid2D _0024GGC()
 	{
 		return m_loaction;
 	}
 
-	public void _0024kFC(Grid2D _1)
+	public void _0024FGC(Grid2D p1)
 	{
-		m_loaction = _1;
+		m_loaction = p1;
 	}
 
-	public BattleDir _0024LFC()
+	public BattleDir _0024hGC()
 	{
 		return m_battleDir;
 	}
 
-	public BattleDir _0024mFC(Grid2D _1)
+	public BattleDir _0024HGC(Grid2D p1)
 	{
-		return m_loaction._0024ifb(_1);
+		return m_loaction._0024oFb(p1);
 	}
 
-	public bool _0024MFC()
+	public bool _0024iGC()
 	{
 		return m_isDead;
 	}
 
-	public bool _0024nFC()
+	public bool _0024IGC()
 	{
 		if (m_removeHoldOnRef != 0)
 		{
-			return _0024MFC();
+			return _0024iGC();
 		}
 		return false;
 	}
 
-	public int _0024NFC()
+	public int _0024jGC()
 	{
-		return _0024tk;
+		return _0024Tk;
 	}
 
-	public void _0024oFC(int _1)
+	public void _0024JGC(int p1)
 	{
-		_0024tk = _1;
+		_0024Tk = p1;
 	}
 
-	public bool _0024OFC()
+	public bool _0024kGC()
 	{
-		if (_0024nV())
+		if (_0024OV())
 		{
 			return false;
 		}
-		if (m_actionChance > 0 || _0024iFC())
+		if (m_actionChance > 0 || _0024DGC())
 		{
 			return false;
 		}
-		return _0024IFC();
+		return _0024eGC();
 	}
 
-	public void _0024pFC()
+	public void _0024KGC()
 	{
-		_0024zfC(0);
-		_0024POC();
-		_0024QOC();
+		_0024UgC(0);
+		_0024oPC();
+		_0024pPC();
 	}
 
-	public void _0024KFC(BattleDir _1)
+	public void _0024gGC(BattleDir p1)
 	{
-		m_battleDir = _1;
+		m_battleDir = p1;
 	}
 
-	public void _0024rOC(DamageInfo _1)
+	public void _0024PPC(DamageInfo p1)
 	{
-		_0024uk = _1.m_srcActor;
-		_0024Uk = _1.m_sourceInfo;
-		_0024vk = _1.m_directSrcActor;
+		_0024Uk = p1.m_srcActor;
+		_0024vk = p1.m_sourceInfo;
+		_0024Vk = p1.m_directSrcActor;
 		m_isDead = true;
 	}
 
-	public BattleActorBase _0024ROC()
-	{
-		return _0024uk;
-	}
-
-	public DamageSourceInfo _0024sOC()
+	public BattleActorBase _0024qPC()
 	{
 		return _0024Uk;
 	}
 
-	public BattleActorBase _0024SOC()
+	public DamageSourceInfo _0024QPC()
 	{
 		return _0024vk;
 	}
 
-	public void _0024tOC()
+	public BattleActorBase _0024rPC()
+	{
+		return _0024Vk;
+	}
+
+	public void _0024RPC()
 	{
 		m_isDead = false;
 	}
 
-	public void _0024TOC()
+	public void _0024sPC()
 	{
 		m_removeHoldOnRef++;
 	}
 
-	public void _0024uOC()
+	public void _0024SPC()
 	{
 		m_removeHoldOnRef--;
 	}
 
-	public void _0024UOC()
+	public void _0024tPC()
 	{
-		_0024Tk++;
+		_0024uk++;
 	}
 
-	public bool _0024vOC()
+	public bool _0024TPC()
 	{
-		return _0024Tk < m_compMap._0024neC();
+		return _0024uk < m_compMap._0024IfC();
 	}
 
-	public void _0024VOC()
+	public void _0024uPC()
 	{
-		_0024Tk = 0;
+		_0024uk = 0;
 	}
 
-	public bool _0024nV()
+	public bool _0024OV()
 	{
-		bool flag = _0024Tk > m_compMap._0024neC();
+		bool flag = _0024uk > m_compMap._0024IfC();
 		if (flag)
 		{
-			DebugUtility._0024rdb("ExtraActionTimesOfCurTurnIsLimited, curr={0} actorId={1}", _0024Tk, _0024AFC());
+			DebugUtility._0024WDb("ExtraActionTimesOfCurTurnIsLimited, curr={0} actorId={1}", _0024uk, _0024wgC());
 		}
 		return flag;
 	}
 
-	public LogicEventCategory _0024wOC()
+	public LogicEventCategory _0024UPC()
 	{
 		return LogicEventCategory.LogicEventCategory_Battle;
 	}
 
-	public void _0024WOC(LogicEvent _1)
+	public void _0024vPC(LogicEvent p1)
 	{
-		if (_1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_BattleTurnEnd)
+		if (p1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_BattleTurnEnd)
 		{
-			_0024VOC();
+			_0024uPC();
 		}
 	}
 }

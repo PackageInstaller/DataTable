@@ -14,9 +14,9 @@ public class YunShanRepeatChallengeSweepNetTask : NetWorkTaskBase
 
 	public List<BagItem> RewardList { get; set; }
 
-	public YunShanRepeatChallengeSweepNetTask(int _1)
+	public YunShanRepeatChallengeSweepNetTask(int p1)
 	{
-		m_levelId = _1;
+		m_levelId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -36,13 +36,13 @@ public class YunShanRepeatChallengeSweepNetTask : NetWorkTaskBase
 		m_playerContext.EventOnYunShanRepeatBattleSweepAck -= OnSweepAck;
 	}
 
-	private void OnSweepAck(int _1, int _1, List<BagItem> _1)
+	private void OnSweepAck(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 != null)
+		if (p3 != null)
 		{
-			RewardList = _1;
+			RewardList = p3;
 		}
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

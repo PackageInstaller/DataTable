@@ -33,9 +33,9 @@ public class OperationalWechatFollowReqNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnWeChatOfficialAccountsFollowAck(int _1)
+	private void OnWeChatOfficialAccountsFollowAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

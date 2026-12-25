@@ -15,8 +15,8 @@ public class HomeTravelEventGenerateInfo
 
 	public HomeTravelEventPoolType LastEventPoolType { get; set; }
 
-	public bool IsEventPoolChange(HomeTravelEventPoolType _1)
+	public bool IsEventPoolChange(HomeTravelEventPoolType p1)
 	{
-		return LastEventPoolType != _1;
+		return LastEventPoolType != p1;
 	}
 }

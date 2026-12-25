@@ -18,13 +18,13 @@ public class GDTribulationRankUICharTipController : UIControllerBase
 	[AutoBind("./JiYiGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_spTag;
 
-	public void UpdatePanel(CharSimpleInfo _1, bool _1)
+	public void UpdatePanel(CharSimpleInfo p1, bool p2)
 	{
-		m_spTag.SetActiveSafely(_1: false);
-		if (_1 != null)
+		m_spTag.SetActiveSafely(p2: false);
+		if (p1 != null)
 		{
-			UIUtility.SetSmallHeadIcon(m_iconImage, m_rarityImage, _1.CharId, _1: false, _1.Star, _1.SkinId);
-			m_spTag.SetActiveSafely(_1);
+			UIUtility.SetSmallHeadIcon(m_iconImage, m_rarityImage, p1.CharId, p4: false, p1.Star, p1.SkinId);
+			m_spTag.SetActiveSafely(p2);
 		}
 	}
 }

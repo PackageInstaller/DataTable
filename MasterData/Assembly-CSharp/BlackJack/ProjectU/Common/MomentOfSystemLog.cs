@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class MomentOfSystemLog : GuildMomentInfo
 {
 	[CompilerGenerated]
-	private GuildLogInfo _0024pHA;
+	private GuildLogInfo _0024hiA;
 
 	public GuildLogInfo LogInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024pHA;
+			return _0024hiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pHA = value;
+			_0024hiA = value;
 		}
 	}
 }

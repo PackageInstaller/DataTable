@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IFaBaoActorEnchantDataContainer
 {
-	FaBaoEnchantSlotInfo _0024Vpd(int _1);
+	FaBaoEnchantSlotInfo _0024Xqd(int p1);
 
-	bool _0024wpd(int _1, int _1);
+	bool _0024yqd(int p1, int p2);
 }

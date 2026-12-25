@@ -8,7 +8,7 @@ public class BattleRecordGDTribulationExtraInfo : BattleRecordExtraInfo
 
 	public int m_leaderCharId;
 
-	public override int _0024Ehd()
+	public override int _0024Gid()
 	{
 		return 7;
 	}

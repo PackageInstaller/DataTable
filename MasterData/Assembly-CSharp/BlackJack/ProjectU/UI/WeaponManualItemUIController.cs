@@ -64,19 +64,19 @@ public class WeaponManualItemUIController : UIControllerBase
 
 	public event Action<ConfigDataWeaponGradeInfo, int, int> EventOnDetail;
 
-	public void ShowView(ConfigDataWeaponGradeInfo _1, int _1, WeaponInfo _1, int _1)
+	public void ShowView(ConfigDataWeaponGradeInfo p1, int p2, WeaponInfo p3, int p4)
 	{
-		m_gradeInfo = _1;
-		m_showGrade = _1;
-		WeaponInfo = _1;
-		NeedRecipeId = _1;
-		gameObject.SetActiveSafely(_1: true);
+		m_gradeInfo = p1;
+		m_showGrade = p2;
+		WeaponInfo = p3;
+		NeedRecipeId = p4;
+		gameObject.SetActiveSafely(p2: true);
 		ShowItemInternal();
 	}
 
-	public void ShowDirection(bool _1)
+	public void ShowDirection(bool p1)
 	{
-		m_isOpen = _1;
+		m_isOpen = p1;
 		m_directionCtrl.SetToUIStateExtra(m_isOpen ? "Right" : "Left");
 	}
 
@@ -88,32 +88,32 @@ public class WeaponManualItemUIController : UIControllerBase
 
 	protected virtual void ShowItemInternal()
 	{
-		m_nameText.text = ConfigDataUtils._0024MGb(m_gradeInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(m_gradeInfo.NameStrKey);
 		if (!string.IsNullOrEmpty(m_gradeInfo.Image))
 		{
 			m_iconImage.sprite = AssetUtility.GetSprite(m_gradeInfo.Image);
 			m_grayIconImage.sprite = AssetUtility.GetSprite(m_gradeInfo.Image);
 		}
-		ShowDirection(_1: false);
+		ShowDirection(p1: false);
 		if (WeaponInfo.Grade >= m_showGrade)
 		{
 			m_stateCtrl.SetToUIStateExtra("Get");
 		}
 		else
 		{
-			int num = m_playerContext.GamePlayer._0024Qtd(NeedRecipeId, ItemType.ItemType_WeaponRecipe);
+			int num = m_playerContext.GamePlayer._0024Sud(NeedRecipeId, ItemType.ItemType_WeaponRecipe);
 			m_stateCtrl.SetToUIStateExtra((num > 0) ? "Info" : "NoRecord");
 		}
-		m_redPoint._0024hpb(0, WeaponInfo.CharacterId, _1: false);
-		m_redPoint._0024hpb(1, NeedRecipeId);
-		m_redPoint._0024Fpb();
+		m_redPoint._0024OPb(0, WeaponInfo.CharacterId, p3: false);
+		m_redPoint._0024OPb(1, NeedRecipeId);
+		m_redPoint._0024nPb();
 	}
 
 	public void DetailCb()
 	{
 		Singleton<FunctionAchTipManager>.Instance.RemoveWeaponReciptGainById(NeedRecipeId);
-		CharacterUtil.UpdateWeaponUpgrade(m_playerContext.GamePlayer._0024qmD(m_gradeInfo.CharId) as StaticActor);
-		m_redPoint._0024Fpb();
+		CharacterUtil.UpdateWeaponUpgrade(m_playerContext.GamePlayer._0024snD(m_gradeInfo.CharId) as StaticActor);
+		m_redPoint._0024nPb();
 		if (EventOnDetail != null)
 		{
 			EventOnDetail(m_gradeInfo, m_showGrade, NeedRecipeId);

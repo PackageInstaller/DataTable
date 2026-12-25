@@ -71,27 +71,27 @@ public class MinPriorityQueue<TKey, TPriority> where TKey : IComparable<TKey> wh
 	{
 	}
 
-	public MinPriorityQueue(uint _1)
-		: this(_1, (Comparer<PriorityQueueNode<TKey, TPriority>>)null)
+	public MinPriorityQueue(uint p1)
+		: this(p1, (Comparer<PriorityQueueNode<TKey, TPriority>>)null)
 	{
 	}
 
-	public MinPriorityQueue(uint _1, Comparer<PriorityQueueNode<TKey, TPriority>> _1)
+	public MinPriorityQueue(uint p1, Comparer<PriorityQueueNode<TKey, TPriority>> p2)
 	{
 		if (!_validPriorityType())
 		{
 			throw new NotSupportedException("The priority type is not supported.");
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			_priorityComparer = Comparer<PriorityQueueNode<TKey, TPriority>>.Default;
 		}
 		else
 		{
-			_priorityComparer = _1;
+			_priorityComparer = p2;
 		}
 		_keys = new Dictionary<TKey, long>();
-		_heap = new BinaryMinHeap<PriorityQueueNode<TKey, TPriority>>((int)_1, _priorityComparer);
+		_heap = new BinaryMinHeap<PriorityQueueNode<TKey, TPriority>>((int)p1, _priorityComparer);
 	}
 
 	private bool _validPriorityType()
@@ -114,27 +114,27 @@ public class MinPriorityQueue<TKey, TPriority> where TKey : IComparable<TKey> wh
 		return _heap.Peek().Key;
 	}
 
-	public bool Contains(TKey _1)
+	public bool Contains(TKey p1)
 	{
-		return _keys.ContainsKey(_1);
+		return _keys.ContainsKey(p1);
 	}
 
-	public void Enqueue(TKey _1)
+	public void Enqueue(TKey p1)
 	{
-		Enqueue(_1, DefaultMaxPriority);
+		Enqueue(p1, DefaultMaxPriority);
 	}
 
-	public void Enqueue(TKey _1, TPriority _1)
+	public void Enqueue(TKey p1, TPriority p2)
 	{
-		PriorityQueueNode<TKey, TPriority> priorityQueueNode = new PriorityQueueNode<TKey, TPriority>(_1, _1);
-		_heap.Add(priorityQueueNode);
-		if (_keys.ContainsKey(_1))
+		PriorityQueueNode<TKey, TPriority> p3 = new PriorityQueueNode<TKey, TPriority>(p1, p2);
+		_heap.Add(p3);
+		if (_keys.ContainsKey(p1))
 		{
-			_keys.get_Item(_1)++;
+			_keys.get_Item(p1)++;
 		}
 		else
 		{
-			_keys.Add(_1, 1L);
+			_keys.Add(p1, 1L);
 		}
 	}
 
@@ -153,21 +153,21 @@ public class MinPriorityQueue<TKey, TPriority> where TKey : IComparable<TKey> wh
 		return key;
 	}
 
-	public void UpdatePriority(TKey _1, TPriority _1)
+	public void UpdatePriority(TKey p1, TPriority p2)
 	{
 		if (_heap.IsEmpty)
 		{
 			throw new ArgumentOutOfRangeException("Queue is empty.");
 		}
-		if (!_keys.ContainsKey(_1))
+		if (!_keys.ContainsKey(p1))
 		{
 			throw new KeyNotFoundException();
 		}
 		int i;
-		for (i = 0; i < _heap.Count && !_heap[i].Key.Equals(_1); i++)
+		for (i = 0; i < _heap.Count && !_heap[i].Key.Equals(p1); i++)
 		{
 		}
-		_heap[i].Priority = _1;
+		_heap[i].Priority = p2;
 	}
 
 	public void Clear()

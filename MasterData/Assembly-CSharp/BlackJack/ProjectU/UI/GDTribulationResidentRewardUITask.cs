@@ -10,7 +10,7 @@ using UnityEngine.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GDTribulationResidentRewardUITask(string _1) : UITask("GDTribulationResidentRewardUITask")
+public class GDTribulationResidentRewardUITask(string p1) : UITask("GDTribulationResidentRewardUITask")
 {
 	public enum UIType
 	{
@@ -93,21 +93,21 @@ public class GDTribulationResidentRewardUITask(string _1) : UITask("GDTribulatio
 		}
 	}
 
-	public static GDTribulationResidentRewardUITask StartUITask(int _1, UIIntent _1, Action<bool> _1 = null, UIType _1 = UIType.GDTribulation)
+	public static GDTribulationResidentRewardUITask StartUITask(int p1, UIIntent p2, Action<bool> p3 = null, UIType p4 = UIType.GDTribulation)
 	{
-		if (_1 == UIType.GDTribulation)
+		if (p4 == UIType.GDTribulation)
 		{
-			ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
+			ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1);
 			if (configDataGDTribulationEntryInfo == null || !configDataGDTribulationEntryInfo.IsResident)
 			{
-				_1?.Invoke(obj: false);
+				p3?.Invoke(obj: false);
 				return null;
 			}
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "GDTribulationResidentRewardUITask");
-		uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
-		uIIntentReturnable.SetParam("0", _1);
-		GDTribulationResidentRewardUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as GDTribulationResidentRewardUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, "GDTribulationResidentRewardUITask");
+		uIIntentReturnable.SetParam(ParamKey_EntryId, p1);
+		uIIntentReturnable.SetParam("0", p4);
+		GDTribulationResidentRewardUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3) as GDTribulationResidentRewardUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start GDTribulationResidentRewardUITask failed.");
@@ -115,16 +115,16 @@ public class GDTribulationResidentRewardUITask(string _1) : UITask("GDTribulatio
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -199,8 +199,8 @@ public class GDTribulationResidentRewardUITask(string _1) : UITask("GDTribulatio
 			m_mainCtrl.UpdatePanel(m_entryId);
 			if (flag)
 			{
-				m_killEffect3DUICtrl.PlayKillEffect(configDataGDTribulationEntryInfo.KillEffectId, _1: true);
-				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+				m_killEffect3DUICtrl.PlayKillEffect(configDataGDTribulationEntryInfo.KillEffectId, p2: true);
+				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 			}
 			break;
 		}
@@ -209,8 +209,8 @@ public class GDTribulationResidentRewardUITask(string _1) : UITask("GDTribulatio
 			ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(m_entryId);
 			if (flag)
 			{
-				m_killEffect3DUICtrl.PlayKillEffect(configDataBotGameEntryInfo.KillEffectId, _1: true);
-				PlayUIProcess(m_botGameCtrl.CreateUIProcess(_1: true));
+				m_killEffect3DUICtrl.PlayKillEffect(configDataBotGameEntryInfo.KillEffectId, p2: true);
+				PlayUIProcess(m_botGameCtrl.CreateUIProcess(p1: true));
 			}
 			m_botGameCtrl.UpdateView(configDataBotGameEntryInfo);
 			break;
@@ -218,26 +218,26 @@ public class GDTribulationResidentRewardUITask(string _1) : UITask("GDTribulatio
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		UIProcess uIProcess = ((m_uiType == UIType.GDTribulation) ? m_mainCtrl.GetShowOrCloseUIProcess(_1: false) : m_botGameCtrl.CreateUIProcess(_1: false));
-		PlayUIProcess(uIProcess, _1: true, delegate
+		UIProcess p2 = ((m_uiType == UIType.GDTribulation) ? m_mainCtrl.GetShowOrCloseUIProcess(p1: false) : m_botGameCtrl.CreateUIProcess(p1: false));
+		PlayUIProcess(p2, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Stop();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 			m_uiType = uIIntentCustom.GetStructParam<UIType>("0");
 		}
 	}
 
-	private void onBetClick(UIControllerBase _1)
+	private void onBetClick(UIControllerBase p1)
 	{
 		BotGameBetListUITask.StartUITask(CurrentIntent, null, (bool flag) =>
 		{
@@ -248,16 +248,16 @@ public class GDTribulationResidentRewardUITask(string _1) : UITask("GDTribulatio
 		});
 	}
 
-	private void OnBotGameJoinClick(UIControllerBase _1)
+	private void OnBotGameJoinClick(UIControllerBase p1)
 	{
-		if (GameStaticVar.gamePlayer._0024uiD() < GameStaticVar.gamePlayer._0024UiD())
+		if (GameStaticVar.gamePlayer._0024wjD() < GameStaticVar.gamePlayer._0024WjD())
 		{
 			MessageBox.Show(StringTableId.StringTableId_BotGameJoinMatchConditionTip.GetString(), () =>
 			{
 			});
 			return;
 		}
-		BotGameFormationUITask.StartUITask(CurrentIntent, _1: true);
+		BotGameFormationUITask.StartUITask(CurrentIntent, p2: true);
 		Stop();
 	}
 }

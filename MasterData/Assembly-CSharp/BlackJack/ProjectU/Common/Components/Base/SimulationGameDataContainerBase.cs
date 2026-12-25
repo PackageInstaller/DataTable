@@ -8,64 +8,64 @@ public class SimulationGameDataContainerBase : ISimulationGameDataContainerBase
 {
 	protected SimulationGameDataSectionBase m_dsBase;
 
-	public virtual void _0024CfD(SimulationGameDataSectionBase _1)
+	public virtual void _0024EgD(SimulationGameDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public SimulationGameInfo _0024mhE(int _1)
+	public SimulationGameInfo _0024CIE(int p1)
 	{
-		m_dsBase.m_gameInfos.TryGetValue(_1, out var value);
+		m_dsBase.m_gameInfos.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public IEnumerable<int> _0024MhE(int _1)
+	public IEnumerable<int> _0024dIE(int p1)
 	{
-		IEnumerable<int> enumerable = _0024mhE(_1)?.UnlockedActorIds;
+		IEnumerable<int> enumerable = _0024CIE(p1)?.UnlockedActorIds;
 		return enumerable ?? Enumerable.Empty<int>();
 	}
 
-	public IEnumerable<int> _0024nhE(int _1)
+	public IEnumerable<int> _0024DIE(int p1)
 	{
-		IEnumerable<int> enumerable = _0024mhE(_1)?.RecuritActorIds;
+		IEnumerable<int> enumerable = _0024CIE(p1)?.RecuritActorIds;
 		return enumerable ?? Enumerable.Empty<int>();
 	}
 
-	public IEnumerable<int> _0024NhE(int _1)
+	public IEnumerable<int> _0024eIE(int p1)
 	{
-		IEnumerable<int> enumerable = _0024mhE(_1)?.UnlockedTuneTitles.Keys;
+		IEnumerable<int> enumerable = _0024CIE(p1)?.UnlockedTuneTitles.Keys;
 		return enumerable ?? Enumerable.Empty<int>();
 	}
 
-	public IEnumerable<int> _0024ohE(int _1, int _1)
+	public IEnumerable<int> _0024EIE(int p1, int p2)
 	{
-		SimulationGameInfo simulationGameInfo = _0024mhE(_1);
-		if (simulationGameInfo == null || !simulationGameInfo.UnlockedTuneTitles.TryGetValue(_1, out var value))
+		SimulationGameInfo simulationGameInfo = _0024CIE(p1);
+		if (simulationGameInfo == null || !simulationGameInfo.UnlockedTuneTitles.TryGetValue(p2, out var value))
 		{
 			return Enumerable.Empty<int>();
 		}
 		return value.JoinActorIds;
 	}
 
-	public void _0024OhE(int _1, SimulationGameInfo _1)
+	public void _0024fIE(int p1, SimulationGameInfo p2)
 	{
-		if (_1 != null)
+		if (p2 != null)
 		{
-			m_dsBase.m_gameInfos.set_Item(_1, _1);
-			m_dsBase._0024uGd();
+			m_dsBase.m_gameInfos.set_Item(p1, p2);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024phE(int _1, int _1, List<int> _1, bool _1)
+	public void _0024FIE(int p1, int p2, List<int> p3, bool p4)
 	{
-		SimulationGameInfo simulationGameInfo = _0024mhE(_1);
-		if (simulationGameInfo == null || _1 == null || _1.Count == 0 || !simulationGameInfo.UnlockedTuneTitles.TryGetValue(_1, out var value))
+		SimulationGameInfo simulationGameInfo = _0024CIE(p1);
+		if (simulationGameInfo == null || p3 == null || p3.Count == 0 || !simulationGameInfo.UnlockedTuneTitles.TryGetValue(p2, out var value))
 		{
 			return;
 		}
-		foreach (int item in _1)
+		foreach (int item in p3)
 		{
-			if (_1)
+			if (p4)
 			{
 				foreach (SimulationGameTuneTitleInfo value2 in simulationGameInfo.UnlockedTuneTitles.Values)
 				{
@@ -78,85 +78,85 @@ public class SimulationGameDataContainerBase : ISimulationGameDataContainerBase
 				value.JoinActorIds.Remove(item);
 			}
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024PhE(int _1, int _1, int _1)
+	public void _0024gIE(int p1, int p2, int p3)
 	{
-		SimulationGameInfo simulationGameInfo = _0024mhE(_1);
+		SimulationGameInfo simulationGameInfo = _0024CIE(p1);
 		if (simulationGameInfo != null)
 		{
-			simulationGameInfo.RecuritActorIds.Add(_1);
-			simulationGameInfo.CurInComes -= _1;
-			m_dsBase._0024uGd();
+			simulationGameInfo.RecuritActorIds.Add(p2);
+			simulationGameInfo.CurInComes -= p3;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024qhE(int _1, int _1, int _1, int _1)
+	public void _0024GIE(int p1, int p2, int p3, int p4)
 	{
-		SimulationGameInfo simulationGameInfo = _0024mhE(_1);
-		if (simulationGameInfo != null && simulationGameInfo.HallTechs.TryGetValue(_1, out var value))
+		SimulationGameInfo simulationGameInfo = _0024CIE(p1);
+		if (simulationGameInfo != null && simulationGameInfo.HallTechs.TryGetValue(p2, out var value))
 		{
-			value.CurTech = _1;
+			value.CurTech = p3;
 			value.Conf = ConfigDataLoader.Instance.GetConfigDataSimulationGameHallTechInfo(value.CurTech);
-			simulationGameInfo.CurInComes -= _1;
-			m_dsBase._0024uGd();
+			simulationGameInfo.CurInComes -= p4;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024QhE(int _1, int _1, bool _1, int _1)
+	public void _0024hIE(int p1, int p2, bool p3, int p4)
 	{
-		SimulationGameInfo simulationGameInfo = _0024mhE(_1);
-		if (simulationGameInfo != null && simulationGameInfo.UnlockComments.ContainsKey(_1))
+		SimulationGameInfo simulationGameInfo = _0024CIE(p1);
+		if (simulationGameInfo != null && simulationGameInfo.UnlockComments.ContainsKey(p2))
 		{
-			simulationGameInfo.UnlockComments.set_Item(_1, _1);
-			simulationGameInfo.CurInComes += _1;
-			m_dsBase._0024uGd();
+			simulationGameInfo.UnlockComments.set_Item(p2, p3);
+			simulationGameInfo.CurInComes += p4;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024rhE(int _1, int _1, int _1)
+	public void _0024HIE(int p1, int p2, int p3)
 	{
-		SimulationGameInfo simulationGameInfo = _0024mhE(_1);
+		SimulationGameInfo simulationGameInfo = _0024CIE(p1);
 		if (simulationGameInfo != null)
 		{
 			simulationGameInfo.CurDay++;
-			simulationGameInfo.CurFameInfo = _1;
-			simulationGameInfo.CurFamePoints += _1;
-			m_dsBase._0024uGd();
+			simulationGameInfo.CurFameInfo = p3;
+			simulationGameInfo.CurFamePoints += p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024RhE(int _1, int _1, int _1)
+	public void _0024iIE(int p1, int p2, int p3)
 	{
-		SimulationGameInfo simulationGameInfo = _0024mhE(_1);
+		SimulationGameInfo simulationGameInfo = _0024CIE(p1);
 		if (simulationGameInfo != null)
 		{
-			simulationGameInfo.CurInComes += _1;
-			simulationGameInfo.CurInComes += _1;
-			m_dsBase._0024uGd();
+			simulationGameInfo.CurInComes += p2;
+			simulationGameInfo.CurInComes += p3;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024shE(int _1, SimulationGameTuneTitleInfo _1)
+	public void _0024IIE(int p1, SimulationGameTuneTitleInfo p2)
 	{
-		SimulationGameInfo simulationGameInfo = _0024mhE(_1);
-		if (simulationGameInfo != null && !simulationGameInfo.UnlockedTuneTitles.ContainsKey(_1.TuneTitleId))
+		SimulationGameInfo simulationGameInfo = _0024CIE(p1);
+		if (simulationGameInfo != null && !simulationGameInfo.UnlockedTuneTitles.ContainsKey(p2.TuneTitleId))
 		{
-			simulationGameInfo.UnlockedTuneTitles.set_Item(_1.TuneTitleId, _1);
-			m_dsBase._0024uGd();
+			simulationGameInfo.UnlockedTuneTitles.set_Item(p2.TuneTitleId, p2);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024ShE(int _1, List<int> _1)
+	public void _0024jIE(int p1, List<int> p2)
 	{
-		SimulationGameInfo simulationGameInfo = _0024mhE(_1);
+		SimulationGameInfo simulationGameInfo = _0024CIE(p1);
 		if (simulationGameInfo == null)
 		{
 			return;
 		}
 		bool flag = false;
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
 			if (!simulationGameInfo.UnlockedActorIds.Contains(item))
 			{
@@ -166,60 +166,60 @@ public class SimulationGameDataContainerBase : ISimulationGameDataContainerBase
 		}
 		if (flag)
 		{
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024thE(int _1, int _1)
+	public void _0024JIE(int p1, int p2)
 	{
-		SimulationGameInfo simulationGameInfo = _0024mhE(_1);
-		if (simulationGameInfo != null && !simulationGameInfo.UnlockComments.ContainsKey(_1))
+		SimulationGameInfo simulationGameInfo = _0024CIE(p1);
+		if (simulationGameInfo != null && !simulationGameInfo.UnlockComments.ContainsKey(p2))
 		{
-			simulationGameInfo.UnlockComments.set_Item(_1, false);
-			m_dsBase._0024uGd();
+			simulationGameInfo.UnlockComments.set_Item(p2, false);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024ThE(int _1, List<int> _1)
+	public void _0024kIE(int p1, List<int> p2)
 	{
-		SimulationGameInfo simulationGameInfo = _0024mhE(_1);
-		if (simulationGameInfo == null || _1 == null)
+		SimulationGameInfo simulationGameInfo = _0024CIE(p1);
+		if (simulationGameInfo == null || p2 == null)
 		{
 			return;
 		}
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
 			if (simulationGameInfo.UnlockedTuneTitles.TryGetValue(item, out var value))
 			{
 				value.PlayCount++;
 			}
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024uhE(int _1, int _1)
+	public void _0024KIE(int p1, int p2)
 	{
-		SimulationGameInfo simulationGameInfo = _0024mhE(_1);
+		SimulationGameInfo simulationGameInfo = _0024CIE(p1);
 		if (simulationGameInfo != null)
 		{
-			simulationGameInfo.CurInComes += _1;
-			m_dsBase._0024uGd();
+			simulationGameInfo.CurInComes += p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024UhE(int _1, int _1)
+	public void _0024lIE(int p1, int p2)
 	{
-		SimulationGameInfo simulationGameInfo = _0024mhE(_1);
+		SimulationGameInfo simulationGameInfo = _0024CIE(p1);
 		if (simulationGameInfo != null)
 		{
-			simulationGameInfo.CurFamePoints += _1;
-			m_dsBase._0024uGd();
+			simulationGameInfo.CurFamePoints += p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024vhE(int _1)
+	public void _0024LIE(int p1)
 	{
-		SimulationGameInfo simulationGameInfo = _0024mhE(_1);
+		SimulationGameInfo simulationGameInfo = _0024CIE(p1);
 		if (simulationGameInfo == null || simulationGameInfo.Conf == null)
 		{
 			return;
@@ -245,12 +245,12 @@ public class SimulationGameDataContainerBase : ISimulationGameDataContainerBase
 				simulationGameInfo.UnlockComments.set_Item(configDataSimulationGameCommentInfo.ID, false);
 			}
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024VhE()
+	public void _0024mIE()
 	{
 		m_dsBase.m_gameInfos.Clear();
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 }

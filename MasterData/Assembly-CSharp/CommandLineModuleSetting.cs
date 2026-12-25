@@ -72,114 +72,114 @@ public class CommandLineModuleSetting : CommandLineModule
 		CommandLineCore.Print(stringBuilder.ToString());
 	}
 
-	private void ChangeFps(string[] _1)
+	private void ChangeFps(string[] p1)
 	{
-		Application.targetFrameRate = int.Parse(_1[2]);
+		Application.targetFrameRate = int.Parse(p1[2]);
 	}
 
-	private void GetQuality(string[] _1)
+	private void GetQuality(string[] p1)
 	{
 		CommandLineCore.Print("QualitySetting: " + Singleton<QualityManager>.Instance.CurrentQuality);
 	}
 
-	private void SetQuality(string[] _1)
+	private void SetQuality(string[] p1)
 	{
-		QualityManager.EQuality currentQuality = (QualityManager.EQuality)int.Parse(_1[2]);
+		QualityManager.EQuality currentQuality = (QualityManager.EQuality)int.Parse(p1[2]);
 		QualityManager.EQuality currentQuality2 = Singleton<QualityManager>.Instance.CurrentQuality;
 		Singleton<QualityManager>.Instance.CurrentQuality = currentQuality;
-		Singleton<QualityManager>.Instance._0024vOb();
+		Singleton<QualityManager>.Instance._0024CPb();
 		CommandLineCore.Print($"QualitySetting: From {currentQuality2} To {Singleton<QualityManager>.Instance.CurrentQuality}");
 	}
 
-	private void SaveBattle(string[] _1)
+	private void SaveBattle(string[] p1)
 	{
-		int num = ((_1.Length >= 2 && string.Equals(_1[1], "savebattle", StringComparison.OrdinalIgnoreCase)) ? 2 : 0);
-		if (_1.Length != num + 1 || string.IsNullOrWhiteSpace(_1[num]))
+		int num = ((p1.Length >= 2 && string.Equals(p1[1], "savebattle", StringComparison.OrdinalIgnoreCase)) ? 2 : 0);
+		if (p1.Length != num + 1 || string.IsNullOrWhiteSpace(p1[num]))
 		{
 			CommandLineModule.PrintError("用法：+savebattle 文件名（自动补 .bin 后缀，不含目录）");
 			return;
 		}
-		BattleBase battleBase = (Singleton<BattleManager>.HasInstance ? Singleton<BattleManager>.Instance.mainBattle : null);
-		if (BattleLocalManager.Instance.TrySaveDiagnosticBattle(battleBase, _1[num], out var _2, out var _3))
+		BattleBase p2 = (Singleton<BattleManager>.HasInstance ? Singleton<BattleManager>.Instance.mainBattle : null);
+		if (BattleLocalManager.Instance.TrySaveDiagnosticBattle(p2, p1[num], out var p3, out var p4))
 		{
-			CommandLineModule.PrintSuccess("战报已保存：" + _2);
+			CommandLineModule.PrintSuccess("战报已保存：" + p3);
 		}
 		else
 		{
-			CommandLineModule.PrintError("保存战报失败：" + _3);
+			CommandLineModule.PrintError("保存战报失败：" + p4);
 		}
 	}
 
-	private void Record(string[] _1)
+	private void Record(string[] p1)
 	{
-		if (_1.Length == 2)
+		if (p1.Length == 2)
 		{
 			if (!Singleton<BattleManager>.HasInstance && BattleLocalManager.Instance != null)
 			{
 				BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
-				BattleLocal battleLocal = BattleLocal._0024Deb((((ProjectUPlayerContext)PlayerContextBase.GetInstance()).GamePlayer as GamePlayer)._0024iJd(), mainBattle._0024NwA());
-				BattleLocalManager.Instance.Save2Local(battleLocal);
+				BattleLocal p2 = BattleLocal._0024jEb((((ProjectUPlayerContext)PlayerContextBase.GetInstance()).GamePlayer as GamePlayer)._0024kKd(), mainBattle._0024HWA());
+				BattleLocalManager.Instance.Save2Local(p2);
 			}
 		}
-		else if (_1.Length == 3 && _1[2] == "delete")
+		else if (p1.Length == 3 && p1[2] == "delete")
 		{
 			BattleLocalManager.Instance.DelFromLocal();
 		}
 	}
 
-	private void TestSensitiveWord(string[] _1)
+	private void TestSensitiveWord(string[] p1)
 	{
-		string text = _1[2];
-		HashSet<string> hashSet = Singleton<SensitiveWordManager>.Instance._0024Ndb(null, text);
-		string text2 = "";
+		string p2 = p1[2];
+		HashSet<string> hashSet = Singleton<SensitiveWordManager>.Instance._0024tDb(null, p2);
+		string text = "";
 		foreach (string item in hashSet)
 		{
-			text2 = text2 + item + ";";
+			text = text + item + ";";
 		}
-		CommandLineCore.Print("Sensitive Words: " + text2);
+		CommandLineCore.Print("Sensitive Words: " + text);
 	}
 
-	private void UploadLog(string[] _1)
+	private void UploadLog(string[] p1)
 	{
 		StartCoroutine(GameManager.Instance.UploadClientLogFile(UploadCB));
 		CommandLineCore.Print("Uploading...");
 	}
 
-	private void Redpoint(string[] _1)
+	private void Redpoint(string[] p1)
 	{
-		string s = _1[2];
-		string s2 = _1[3];
-		int num = int.Parse(s);
-		int num2 = int.Parse(s2);
-		Singleton<RedPointSystem>.Instance._0024Qpb((RedPointSystem.E_UIList)num, num2);
+		string s = p1[2];
+		string s2 = p1[3];
+		int p2 = int.Parse(s);
+		int p3 = int.Parse(s2);
+		Singleton<RedPointSystem>.Instance._0024yPb((RedPointSystem.E_UIList)p2, p3);
 	}
 
-	private void Redpoint_Full(string[] _1)
+	private void Redpoint_Full(string[] p1)
 	{
-		int num = int.Parse(_1[2]);
-		int num2 = int.Parse(_1[_1.Length - 1]);
-		string format = Singleton<RedPointSystem>.Instance._0024Rpb((RedPointSystem.E_UIList)num);
+		int p2 = int.Parse(p1[2]);
+		int p3 = int.Parse(p1[p1.Length - 1]);
+		string format = Singleton<RedPointSystem>.Instance._0024zPb((RedPointSystem.E_UIList)p2);
 		List<string> list = new List<string>();
-		if (_1.Length > 4)
+		if (p1.Length > 4)
 		{
-			for (int i = 3; i < _1.Length; i++)
+			for (int i = 3; i < p1.Length; i++)
 			{
-				list.Add(_1[i]);
+				list.Add(p1[i]);
 			}
 		}
 		object[] args = list.ToArray();
-		string text = string.Format(format, args);
-		Singleton<RedPointSystem>.Instance._0024ppb(text, num2);
+		string p4 = string.Format(format, args);
+		Singleton<RedPointSystem>.Instance._0024WPb(p4, p3);
 	}
 
-	private void UploadCB(bool _1)
+	private void UploadCB(bool p1)
 	{
-		CommandLineCore.Print("Upload: " + (_1 ? "Success" : "Fail"));
+		CommandLineCore.Print("Upload: " + (p1 ? "Success" : "Fail"));
 	}
 
-	private void ChangeQualityPostEffect(string[] _1)
+	private void ChangeQualityPostEffect(string[] p1)
 	{
-		int num = int.Parse(_1[2]);
+		int num = int.Parse(p1[2]);
 		PostProcessLayer component = Camera.main.GetComponent<PostProcessLayer>();
 		if (component != null)
 		{
@@ -195,42 +195,42 @@ public class CommandLineModuleSetting : CommandLineModule
 		CommandLineCore.Print($"PostEffect:  To {num}");
 	}
 
-	private void EnableEHF(string[] _1)
+	private void EnableEHF(string[] p1)
 	{
-		int num = int.Parse(_1[2]);
+		int num = int.Parse(p1[2]);
 		if (num == 0)
 		{
-			Singleton<QualityManager>.Instance._0024XOb(_1: false);
+			Singleton<QualityManager>.Instance._0024fPb(p1: false);
 		}
 		else
 		{
-			Singleton<QualityManager>.Instance._0024XOb(_1: true);
+			Singleton<QualityManager>.Instance._0024fPb(p1: true);
 		}
 		CommandLineCore.Print($"EHF:  To {num}");
 	}
 
-	private void ChangeQualityResolution(string[] _1)
+	private void ChangeQualityResolution(string[] p1)
 	{
-		int num = int.Parse(_1[2]);
-		Singleton<QualityManager>.Instance._0024ZOb((QualityManager.EResolution)num);
+		int num = int.Parse(p1[2]);
+		Singleton<QualityManager>.Instance._0024hPb((QualityManager.EResolution)num);
 		CommandLineCore.Print($"Resolution:  To {num}");
 	}
 
-	private void EnableFSR(string[] _1)
+	private void EnableFSR(string[] p1)
 	{
-		int.Parse(_1[2]);
+		int.Parse(p1[2]);
 		CommandLineCore.Print($"PC端禁止启用FSR。");
 	}
 
-	private void ChangeFSRQuality(string[] _1)
+	private void ChangeFSRQuality(string[] p1)
 	{
-		int.Parse(_1[2]);
+		int.Parse(p1[2]);
 		CommandLineCore.Print($"PC端禁止启用FSR。");
 	}
 
-	private void ChangeAA(string[] _1)
+	private void ChangeAA(string[] p1)
 	{
-		int num = int.Parse(_1[2]);
+		int num = int.Parse(p1[2]);
 		PostProcessLayer component = Camera.main.GetComponent<PostProcessLayer>();
 		if (component != null)
 		{
@@ -247,26 +247,26 @@ public class CommandLineModuleSetting : CommandLineModule
 		}
 	}
 
-	private void ChangeQualityGameObjectAndMaterial(string[] _1)
+	private void ChangeQualityGameObjectAndMaterial(string[] p1)
 	{
-		int num = int.Parse(_1[2]);
-		Singleton<EventManager>.Instance._0024VNb(EventID.Quality_Change, num);
+		int num = int.Parse(p1[2]);
+		Singleton<EventManager>.Instance._0024BOb(EventID.Quality_Change, num);
 		CommandLineCore.Print($"GameObjectAndMaterial:  To {num}");
 	}
 
-	private void GetRate(string[] _1)
+	private void GetRate(string[] p1)
 	{
 		CommandLineCore.Print($"Android Model:  {SystemInfo.deviceModel}");
 		CommandLineCore.Print($"Android GPU:  {SystemInfo.graphicsDeviceName}");
 		CommandLineCore.Print($"Android CPU Count:  {SystemInfo.processorCount}");
 		CommandLineCore.Print($"Android CPU Freq:  {SystemInfo.processorFrequency}");
 		CommandLineCore.Print($"Android Memory:  {SystemInfo.systemMemorySize}");
-		CommandLineCore.Print($"Device Rating:  {DeviceInfoRatingHelper._0024LNb()}");
+		CommandLineCore.Print($"Device Rating:  {DeviceInfoRatingHelper._0024Rob()}");
 	}
 
-	private void SetSH(string[] _1)
+	private void SetSH(string[] p1)
 	{
-		switch (int.Parse(_1[2]))
+		switch (int.Parse(p1[2]))
 		{
 		case 1:
 			Shader.EnableKeyword("_SHADERSH_ON");
@@ -277,9 +277,9 @@ public class CommandLineModuleSetting : CommandLineModule
 		}
 	}
 
-	private void OpenUI(string[] _1)
+	private void OpenUI(string[] p1)
 	{
-		switch (int.Parse(_1[2]))
+		switch (int.Parse(p1[2]))
 		{
 		case 1:
 			SceneManager.Instance.m_uiSceneGroup1Camera.enabled = true;
@@ -294,9 +294,9 @@ public class CommandLineModuleSetting : CommandLineModule
 		}
 	}
 
-	private void OpenChara(string[] _1)
+	private void OpenChara(string[] p1)
 	{
-		int num = int.Parse(_1[2]);
+		int num = int.Parse(p1[2]);
 		int num2 = LayerMask.NameToLayer("Character");
 		switch (num)
 		{
@@ -311,9 +311,9 @@ public class CommandLineModuleSetting : CommandLineModule
 		}
 	}
 
-	private void SetShadowType(string[] _1)
+	private void SetShadowType(string[] p1)
 	{
-		switch (int.Parse(_1[2]))
+		switch (int.Parse(p1[2]))
 		{
 		case 1:
 			QualitySettings.shadowProjection = ShadowProjection.CloseFit;
@@ -326,35 +326,35 @@ public class CommandLineModuleSetting : CommandLineModule
 		}
 	}
 
-	private void GetShadowMode(string[] _1)
+	private void GetShadowMode(string[] p1)
 	{
 		CommandLineCore.Print("Shadow Mode: " + QualitySettings.shadowmaskMode);
 	}
 
-	private void SetRate(string[] _1)
+	private void SetRate(string[] p1)
 	{
-		Application.targetFrameRate = int.Parse(_1[2]);
+		Application.targetFrameRate = int.Parse(p1[2]);
 	}
 
-	private void SetTextureLimit(string[] _1)
+	private void SetTextureLimit(string[] p1)
 	{
-		QualitySettings.masterTextureLimit = int.Parse(_1[2]);
+		QualitySettings.masterTextureLimit = int.Parse(p1[2]);
 	}
 
-	private void SetLodBias(string[] _1)
+	private void SetLodBias(string[] p1)
 	{
-		QualitySettings.lodBias = float.Parse(_1[2]);
+		QualitySettings.lodBias = float.Parse(p1[2]);
 	}
 
-	private void ColorWeakness(string[] _1)
+	private void ColorWeakness(string[] p1)
 	{
-		int num = int.Parse(_1[2]);
+		int num = int.Parse(p1[2]);
 		LocalConfig.Instance.Data.SetColorWeakness(num == 1);
 	}
 
-	private void OpenTerrain(string[] _1)
+	private void OpenTerrain(string[] p1)
 	{
-		int num = int.Parse(_1[2]);
+		int num = int.Parse(p1[2]);
 		QualityMaterial[] array = UnityEngine.Object.FindObjectsOfType<QualityMaterial>();
 		if (num == 0)
 		{
@@ -364,7 +364,7 @@ public class CommandLineModuleSetting : CommandLineModule
 			{
 				if (qualityMaterial.gameObject.name.ToLower().Contains("terrain") && qualityMaterial.gameObject.activeInHierarchy)
 				{
-					qualityMaterial.gameObject.SetActiveSafely(_1: false);
+					qualityMaterial.gameObject.SetActiveSafely(p2: false);
 					mChangeTerrainList.Add(qualityMaterial);
 				}
 			}
@@ -372,27 +372,27 @@ public class CommandLineModuleSetting : CommandLineModule
 		}
 		foreach (QualityMaterial mChangeTerrain in mChangeTerrainList)
 		{
-			mChangeTerrain.gameObject.SetActiveSafely(_1: true);
+			mChangeTerrain.gameObject.SetActiveSafely(p2: true);
 		}
 		mChangeTerrainList.Clear();
 	}
 
-	private void SetResolution(string[] _1)
+	private void SetResolution(string[] p1)
 	{
-		if (_1.Length < 4)
+		if (p1.Length < 4)
 		{
 			CommandLineCore.PrintError("params error need 4 params");
 			return;
 		}
-		string s = _1[2];
-		string s2 = _1[3];
+		string s = p1[2];
+		string s2 = p1[3];
 		int num = int.Parse(s);
 		int num2 = int.Parse(s2);
 		Screen.SetResolution(num, num2, fullscreen: true);
 		MonoBehaviour.print($"resolution {num} {num2}");
 	}
 
-	private void GetResolution(string[] _1)
+	private void GetResolution(string[] p1)
 	{
 		int systemWidth = Display.main.systemWidth;
 		int systemHeight = Display.main.systemHeight;

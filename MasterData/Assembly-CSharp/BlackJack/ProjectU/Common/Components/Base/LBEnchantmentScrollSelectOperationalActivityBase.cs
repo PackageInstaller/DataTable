@@ -7,15 +7,15 @@ public class LBEnchantmentScrollSelectOperationalActivityBase : LBOperationalAct
 {
 	protected readonly EnchantmentScrollSelectActivityInfo m_readOnlyInfo;
 
-	public LBEnchantmentScrollSelectOperationalActivityBase(OperationalActivityInfoBase _1, ILBOperationalActivityEnv _1)
-		: base(_1, _1)
+	public LBEnchantmentScrollSelectOperationalActivityBase(OperationalActivityInfoBase p1, ILBOperationalActivityEnv p2)
+		: base(p1, p2)
 	{
-		m_readOnlyInfo = _1 as EnchantmentScrollSelectActivityInfo;
+		m_readOnlyInfo = p1 as EnchantmentScrollSelectActivityInfo;
 	}
 
-	public int _0024FIe()
+	public int _0024UJe()
 	{
-		ConfigDataEnchantmentScrollSelectInfo configDataEnchantmentScrollSelectInfo = _0024HIe();
+		ConfigDataEnchantmentScrollSelectInfo configDataEnchantmentScrollSelectInfo = _0024WJe();
 		if (configDataEnchantmentScrollSelectInfo == null)
 		{
 			return 0;
@@ -23,24 +23,24 @@ public class LBEnchantmentScrollSelectOperationalActivityBase : LBOperationalAct
 		return configDataEnchantmentScrollSelectInfo.FreeTimes - m_readOnlyInfo.FreeTimes;
 	}
 
-	public int _0024gIe()
+	public int _0024vJe()
 	{
 		return m_readOnlyInfo.SelectTimes;
 	}
 
-	public IEnumerable<int> _0024GIe()
+	public IEnumerable<int> _0024VJe()
 	{
 		return m_readOnlyInfo.SelectTimesRewardIndexes;
 	}
 
-	public bool _0024hIe(int _1)
+	public bool _0024wJe(int p1)
 	{
-		return m_readOnlyInfo.SelectTimesRewardIndexes.Contains(_1);
+		return m_readOnlyInfo.SelectTimesRewardIndexes.Contains(p1);
 	}
 
-	public ConfigDataEnchantmentScrollSelectInfo _0024HIe()
+	public ConfigDataEnchantmentScrollSelectInfo _0024WJe()
 	{
-		int p = _0024QIe().OperationalActivityParms.get_Item(0).P1;
+		int p = _0024Fke().OperationalActivityParms.get_Item(0).P1;
 		return ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollSelectInfo(p);
 	}
 }

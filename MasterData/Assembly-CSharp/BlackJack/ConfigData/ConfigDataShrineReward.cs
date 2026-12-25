@@ -119,9 +119,9 @@ public sealed class ConfigDataShrineReward : IMessage<ConfigDataShrineReward>, I
 	[DebuggerNonUserCode]
 	public RepeatedField<int> Words => Words_;
 
-	public static void InitDailyTributeTimesMax(int _1)
+	public static void InitDailyTributeTimesMax(int p1)
 	{
-		DailyTributeTimesMax = _1;
+		DailyTributeTimesMax = p1;
 	}
 
 	public static int GetDailyTributeTimesMax()
@@ -135,17 +135,17 @@ public sealed class ConfigDataShrineReward : IMessage<ConfigDataShrineReward>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataShrineReward(ConfigDataShrineReward _1)
+	public ConfigDataShrineReward(ConfigDataShrineReward p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RewardLevel_ = _1.RewardLevel_.Clone();
-		RewardID_ = _1.RewardID_.Clone();
-		BonusRewardWeight_ = _1.BonusRewardWeight_;
-		OnlineTime_ = _1.OnlineTime_;
-		Cost_ = _1.Cost_;
-		Words_ = _1.Words_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RewardLevel_ = p1.RewardLevel_.Clone();
+		RewardID_ = p1.RewardID_.Clone();
+		BonusRewardWeight_ = p1.BonusRewardWeight_;
+		OnlineTime_ = p1.OnlineTime_;
+		Cost_ = p1.Cost_;
+		Words_ = p1.Words_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,51 +155,51 @@ public sealed class ConfigDataShrineReward : IMessage<ConfigDataShrineReward>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataShrineReward);
+		return Equals(p1 as ConfigDataShrineReward);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataShrineReward _1)
+	public bool Equals(ConfigDataShrineReward p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!RewardLevel_.Equals(_1.RewardLevel_))
+		if (!RewardLevel_.Equals(p1.RewardLevel_))
 		{
 			return false;
 		}
-		if (!RewardID_.Equals(_1.RewardID_))
+		if (!RewardID_.Equals(p1.RewardID_))
 		{
 			return false;
 		}
-		if (BonusRewardWeight != _1.BonusRewardWeight)
+		if (BonusRewardWeight != p1.BonusRewardWeight)
 		{
 			return false;
 		}
-		if (OnlineTime != _1.OnlineTime)
+		if (OnlineTime != p1.OnlineTime)
 		{
 			return false;
 		}
-		if (Cost != _1.Cost)
+		if (Cost != p1.Cost)
 		{
 			return false;
 		}
-		if (!Words_.Equals(_1.Words_))
+		if (!Words_.Equals(p1.Words_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -239,34 +239,34 @@ public sealed class ConfigDataShrineReward : IMessage<ConfigDataShrineReward>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		RewardLevel_.WriteTo(_1, _repeated_RewardLevel_codec);
-		RewardID_.WriteTo(_1, _repeated_RewardID_codec);
+		RewardLevel_.WriteTo(p1, _repeated_RewardLevel_codec);
+		RewardID_.WriteTo(p1, _repeated_RewardID_codec);
 		if (BonusRewardWeight != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(BonusRewardWeight);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(BonusRewardWeight);
 		}
 		if (OnlineTime != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(OnlineTime);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(OnlineTime);
 		}
 		if (Cost != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Cost);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Cost);
 		}
-		Words_.WriteTo(_1, _repeated_Words_codec);
+		Words_.WriteTo(p1, _repeated_Words_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -301,20 +301,20 @@ public sealed class ConfigDataShrineReward : IMessage<ConfigDataShrineReward>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataShrineReward _1)
+	public void MergeFrom(ConfigDataShrineReward p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (RewardLevel_ == CommonFields.DefaultInts)
 		{
 			RewardLevel_ = CommonFields.TempInts;
-			RewardLevel_.Add(_1.RewardLevel_);
+			RewardLevel_.Add(p1.RewardLevel_);
 			if (RewardLevel_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -326,12 +326,12 @@ public sealed class ConfigDataShrineReward : IMessage<ConfigDataShrineReward>, I
 		}
 		else
 		{
-			RewardLevel_.Add(_1.RewardLevel_);
+			RewardLevel_.Add(p1.RewardLevel_);
 		}
 		if (RewardID_ == CommonFields.DefaultInts)
 		{
 			RewardID_ = CommonFields.TempInts;
-			RewardID_.Add(_1.RewardID_);
+			RewardID_.Add(p1.RewardID_);
 			if (RewardID_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -343,24 +343,24 @@ public sealed class ConfigDataShrineReward : IMessage<ConfigDataShrineReward>, I
 		}
 		else
 		{
-			RewardID_.Add(_1.RewardID_);
+			RewardID_.Add(p1.RewardID_);
 		}
-		if (_1.BonusRewardWeight != 0)
+		if (p1.BonusRewardWeight != 0)
 		{
-			BonusRewardWeight = _1.BonusRewardWeight;
+			BonusRewardWeight = p1.BonusRewardWeight;
 		}
-		if (_1.OnlineTime != 0)
+		if (p1.OnlineTime != 0)
 		{
-			OnlineTime = _1.OnlineTime;
+			OnlineTime = p1.OnlineTime;
 		}
-		if (_1.Cost != 0)
+		if (p1.Cost != 0)
 		{
-			Cost = _1.Cost;
+			Cost = p1.Cost;
 		}
 		if (Words_ == CommonFields.DefaultInts)
 		{
 			Words_ = CommonFields.TempInts;
-			Words_.Add(_1.Words_);
+			Words_.Add(p1.Words_);
 			if (Words_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -372,31 +372,31 @@ public sealed class ConfigDataShrineReward : IMessage<ConfigDataShrineReward>, I
 		}
 		else
 		{
-			Words_.Add(_1.Words_);
+			Words_.Add(p1.Words_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (RewardLevel_ == CommonFields.DefaultInts)
 				{
 					RewardLevel_ = CommonFields.TempInts;
-					RewardLevel_.AddEntriesFrom(_1, _repeated_RewardLevel_codec);
+					RewardLevel_.AddEntriesFrom(p1, _repeated_RewardLevel_codec);
 					if (RewardLevel_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -408,7 +408,7 @@ public sealed class ConfigDataShrineReward : IMessage<ConfigDataShrineReward>, I
 				}
 				else
 				{
-					RewardLevel_.AddEntriesFrom(_1, _repeated_RewardLevel_codec);
+					RewardLevel_.AddEntriesFrom(p1, _repeated_RewardLevel_codec);
 				}
 				break;
 			case 32u:
@@ -416,7 +416,7 @@ public sealed class ConfigDataShrineReward : IMessage<ConfigDataShrineReward>, I
 				if (RewardID_ == CommonFields.DefaultInts)
 				{
 					RewardID_ = CommonFields.TempInts;
-					RewardID_.AddEntriesFrom(_1, _repeated_RewardID_codec);
+					RewardID_.AddEntriesFrom(p1, _repeated_RewardID_codec);
 					if (RewardID_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -428,24 +428,24 @@ public sealed class ConfigDataShrineReward : IMessage<ConfigDataShrineReward>, I
 				}
 				else
 				{
-					RewardID_.AddEntriesFrom(_1, _repeated_RewardID_codec);
+					RewardID_.AddEntriesFrom(p1, _repeated_RewardID_codec);
 				}
 				break;
 			case 40u:
-				BonusRewardWeight = _1.ReadInt32();
+				BonusRewardWeight = p1.ReadInt32();
 				break;
 			case 48u:
-				OnlineTime = _1.ReadInt32();
+				OnlineTime = p1.ReadInt32();
 				break;
 			case 56u:
-				Cost = _1.ReadInt32();
+				Cost = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
 				if (Words_ == CommonFields.DefaultInts)
 				{
 					Words_ = CommonFields.TempInts;
-					Words_.AddEntriesFrom(_1, _repeated_Words_codec);
+					Words_.AddEntriesFrom(p1, _repeated_Words_codec);
 					if (Words_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -457,7 +457,7 @@ public sealed class ConfigDataShrineReward : IMessage<ConfigDataShrineReward>, I
 				}
 				else
 				{
-					Words_.AddEntriesFrom(_1, _repeated_Words_codec);
+					Words_.AddEntriesFrom(p1, _repeated_Words_codec);
 				}
 				break;
 			}

@@ -4,27 +4,27 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class CharSimpleInfoDataSectionBase : DataSectionBase
 {
-	private readonly Dictionary<int, bool> _0024otb = new Dictionary<int, bool>();
+	private readonly Dictionary<int, bool> _0024KTb = new Dictionary<int, bool>();
 
-	public void _0024svc(int _1)
+	public void _0024nwc(int p1)
 	{
-		_0024otb.set_Item(_1, true);
+		_0024KTb.set_Item(p1, true);
 	}
 
-	public bool _0024Svc(int _1)
+	public bool _0024Nwc(int p1)
 	{
-		if (_0024otb.ContainsKey(_1))
+		if (_0024KTb.ContainsKey(p1))
 		{
-			return _0024otb.get_Item(_1);
+			return _0024KTb.get_Item(p1);
 		}
 		return false;
 	}
 
-	public void _0024tvc(int _1)
+	public void _0024owc(int p1)
 	{
-		if (_0024otb.ContainsKey(_1))
+		if (_0024KTb.ContainsKey(p1))
 		{
-			_0024otb.set_Item(_1, false);
+			_0024KTb.set_Item(p1, false);
 		}
 	}
 }

@@ -98,7 +98,7 @@ public class GuideManager : Singleton<GuideManager>
 		foreach (KeyValuePair<int, ConfigDataUserGuideGroup> item in ConfigDataLoader.Instance.GetAllConfigDataUserGuideGroup())
 		{
 			GuideGroupInfo guideGroupInfo = new GuideGroupInfo(item.Value);
-			if (CheckStepGroupComplete(guideGroupInfo, _1: true))
+			if (CheckStepGroupComplete(guideGroupInfo, p2: true))
 			{
 				m_completeGroupIdList.Add(guideGroupInfo.id);
 			}
@@ -123,43 +123,43 @@ public class GuideManager : Singleton<GuideManager>
 	private void RegisterListener()
 	{
 		Singleton<TickManager>.Instance.RegisterGlobalTick(OnTick);
-		Singleton<EventManager>.Instance._0024qNb(EventID.TeamCamp_Enter, OnTeamCampEnter);
-		Singleton<EventManager>.Instance._0024rNb<string, GuideObjectBinder>(EventID.GuideObjectRegister, OnGuideObjectRegister);
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.GuideObjectUnregister, OnGuideObjectUnregister);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.GuideSendEnd, OnGuideSendEnd);
-		Singleton<EventManager>.Instance._0024rNb<int, bool>(EventID.BattleMessage_BattleStarted, OnBattleStarted);
-		Singleton<EventManager>.Instance._0024QNb<bool>(EventID.WorldMap_RunningUpdateView, OnWorldMapRunningUpdateView);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Battle_CutSceneBegin, OnCutSceneBegin);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Battle_CutSceneEnd, OnCutSceneEnd);
+		Singleton<EventManager>.Instance._0024wob(EventID.TeamCamp_Enter, OnTeamCampEnter);
+		Singleton<EventManager>.Instance._0024xob<string, GuideObjectBinder>(EventID.GuideObjectRegister, OnGuideObjectRegister);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.GuideObjectUnregister, OnGuideObjectUnregister);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.GuideSendEnd, OnGuideSendEnd);
+		Singleton<EventManager>.Instance._0024xob<int, bool>(EventID.BattleMessage_BattleStarted, OnBattleStarted);
+		Singleton<EventManager>.Instance._0024Wob<bool>(EventID.WorldMap_RunningUpdateView, OnWorldMapRunningUpdateView);
+		Singleton<EventManager>.Instance._0024wob(EventID.Battle_CutSceneBegin, OnCutSceneBegin);
+		Singleton<EventManager>.Instance._0024wob(EventID.Battle_CutSceneEnd, OnCutSceneEnd);
 	}
 
 	private void UnregisterListener()
 	{
 		Singleton<TickManager>.Instance.UnregisterGlobalTick(OnTick);
-		Singleton<EventManager>.Instance._0024SNb(EventID.TeamCamp_Enter, OnTeamCampEnter);
-		Singleton<EventManager>.Instance._0024TNb<string, GuideObjectBinder>(EventID.GuideObjectRegister, OnGuideObjectRegister);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.GuideObjectUnregister, OnGuideObjectUnregister);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideSendEnd, OnGuideSendEnd);
-		Singleton<EventManager>.Instance._0024TNb<int, bool>(EventID.BattleMessage_BattleStarted, OnBattleStarted);
-		Singleton<EventManager>.Instance._0024tNb<bool>(EventID.WorldMap_RunningUpdateView, OnWorldMapRunningUpdateView);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Battle_CutSceneBegin, OnCutSceneBegin);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Battle_CutSceneEnd, OnCutSceneEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.TeamCamp_Enter, OnTeamCampEnter);
+		Singleton<EventManager>.Instance._0024Zob<string, GuideObjectBinder>(EventID.GuideObjectRegister, OnGuideObjectRegister);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.GuideObjectUnregister, OnGuideObjectUnregister);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.GuideSendEnd, OnGuideSendEnd);
+		Singleton<EventManager>.Instance._0024Zob<int, bool>(EventID.BattleMessage_BattleStarted, OnBattleStarted);
+		Singleton<EventManager>.Instance._0024zob<bool>(EventID.WorldMap_RunningUpdateView, OnWorldMapRunningUpdateView);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Battle_CutSceneBegin, OnCutSceneBegin);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Battle_CutSceneEnd, OnCutSceneEnd);
 	}
 
-	private void OnTick(float _1)
+	private void OnTick(float p1)
 	{
 		m_tempGuideTriggerList.Clear();
 		m_tempGuideTriggerList.AddRange(m_guideTriggerList);
 		foreach (GuideTrigger tempGuideTrigger in m_tempGuideTriggerList)
 		{
-			tempGuideTrigger.Tick(_1);
+			tempGuideTrigger.Tick(p1);
 		}
 		m_tempGuideTriggerList.Clear();
 		m_tempProcesserList.Clear();
 		m_tempProcesserList.AddRange(m_processerList);
 		for (int num = m_tempProcesserList.Count - 1; num >= 0; num--)
 		{
-			m_tempProcesserList.get_Item(num).Tick(_1);
+			m_tempProcesserList.get_Item(num).Tick(p1);
 		}
 		m_tempProcesserList.Clear();
 		if (m_isUiEnableDirty)
@@ -171,7 +171,7 @@ public class GuideManager : Singleton<GuideManager>
 			}
 			else
 			{
-				UIManager.Instance.GlobalUIInputEnable("Guide", _1: false);
+				UIManager.Instance.GlobalUIInputEnable("Guide", p2: false);
 			}
 		}
 	}
@@ -189,93 +189,93 @@ public class GuideManager : Singleton<GuideManager>
 	{
 		if (isGuiding && !Singleton<BattleWithdrawManager>.Instance.isWithdrawing)
 		{
-			UIManager.Instance.GlobalUIInputEnable("GuideForAfterCutSceneEnd", _1: false);
-			Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.CutSceneEnd, _1: true);
-			Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.CutSceneEnd, _1: true);
+			UIManager.Instance.GlobalUIInputEnable("GuideForAfterCutSceneEnd", p2: false);
+			Singleton<EventManager>.Instance._0024cOb(EventID.TouchClickLockEvent, TouchLockType.CutSceneEnd, p3: true);
+			Singleton<EventManager>.Instance._0024cOb(EventID.TouchMoveLockEvent, TouchLockType.CutSceneEnd, p3: true);
 			Singleton<TimerManager>.Instance.Start(1.5f, () =>
 			{
-				UIManager.Instance.GlobalUIInputEnable("GuideForAfterCutSceneEnd", _1: true);
-				Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.CutSceneEnd, _1: false);
-				Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.CutSceneEnd, _1: false);
+				UIManager.Instance.GlobalUIInputEnable("GuideForAfterCutSceneEnd", p2: true);
+				Singleton<EventManager>.Instance._0024cOb(EventID.TouchClickLockEvent, TouchLockType.CutSceneEnd, p3: false);
+				Singleton<EventManager>.Instance._0024cOb(EventID.TouchMoveLockEvent, TouchLockType.CutSceneEnd, p3: false);
 			});
 		}
 	}
 
-	private void OnGuideObjectRegister(string _1, GuideObjectBinder _1)
+	private void OnGuideObjectRegister(string p1, GuideObjectBinder p2)
 	{
-		if (m_binderMap.ContainsKey(_1))
+		if (m_binderMap.ContainsKey(p1))
 		{
-			Debug.LogErrorFormat("GuideObject SameName Registered : {0} ObjectName : {1} ContainObjectName : {2}", _1, _1.gameObject.transform.name, m_binderMap.get_Item(_1).name);
+			Debug.LogErrorFormat("GuideObject SameName Registered : {0} ObjectName : {1} ContainObjectName : {2}", p1, p2.gameObject.transform.name, m_binderMap.get_Item(p1).name);
 		}
 		else
 		{
-			m_binderMap.Add(_1, _1);
+			m_binderMap.Add(p1, p2);
 		}
 	}
 
-	private void OnGuideObjectUnregister(string _1)
+	private void OnGuideObjectUnregister(string p1)
 	{
-		m_binderMap.Remove(_1);
+		m_binderMap.Remove(p1);
 	}
 
-	private void OnGuideSendEnd(int _1)
+	private void OnGuideSendEnd(int p1)
 	{
 		for (int i = 0; i < m_processerList.Count; i++)
 		{
-			if (m_processerList.get_Item(i).groupInfo.id == _1)
+			if (m_processerList.get_Item(i).groupInfo.id == p1)
 			{
-				SendCompleteGuideGroup(_1);
+				SendCompleteGuideGroup(p1);
 			}
 		}
 	}
 
-	private void OnBattleStarted(int _1, bool _1)
+	private void OnBattleStarted(int p1, bool p2)
 	{
-		if (!_1)
+		if (!p2)
 		{
-			ManualTriggerGuideContain(UserGuideTriggerType.UserGuideTriggerType_BattleStarted, _1.ToString());
+			ManualTriggerGuideContain(UserGuideTriggerType.UserGuideTriggerType_BattleStarted, p1.ToString());
 		}
 	}
 
-	private void OnWorldMapRunningUpdateView(bool _1)
+	private void OnWorldMapRunningUpdateView(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
-			TryTriggerEnterWorldMapOrCamp(_1: true);
+			TryTriggerEnterWorldMapOrCamp(p1: true);
 		}
 	}
 
-	private void OnTriggered(int _1)
+	private void OnTriggered(int p1)
 	{
 		bool flag = false;
 		for (int i = 0; i < m_guideTriggerList.Count; i++)
 		{
-			if (m_guideTriggerList.get_Item(i).id == _1)
+			if (m_guideTriggerList.get_Item(i).id == p1)
 			{
-				if (!CheckStepGroupComplete(_1, _1: false))
+				if (!CheckStepGroupComplete(p1, p2: false))
 				{
 					flag = true;
 					break;
 				}
-				Debug.LogError($"[Guide] This Group is already completed: {_1}\r\n{new StackTrace()}");
+				Debug.LogError($"[Guide] This Group is already completed: {p1}\r\n{new StackTrace()}");
 			}
 		}
 		if (flag)
 		{
-			HandleTrigger(_1);
+			HandleTrigger(p1);
 		}
 	}
 
-	private void OnProcesserEnd(GuideGroupProcesser _1)
+	private void OnProcesserEnd(GuideGroupProcesser p1)
 	{
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.UnLockTeamInvite(ETeamInviteLockType.Guide);
 		}
-		Debug.Log($"[Guide] Guide Group {_1.groupInfo.id} Finished");
-		if (_1.groupInfo.needSendSdkEvent)
+		Debug.Log($"[Guide] Guide Group {p1.groupInfo.id} Finished");
+		if (p1.groupInfo.needSendSdkEvent)
 		{
-			int num = 12000 + _1.groupInfo.id;
+			int num = 12000 + p1.groupInfo.id;
 			Debug.Log($"[Guide] Send SDK GuideGroup End {num}");
 			Singleton<SDKProxy>.Instance.Event(num);
 		}
@@ -283,25 +283,25 @@ public class GuideManager : Singleton<GuideManager>
 		ResetAllState();
 		UnregisterAllGuideStepTrigger();
 		RegisterAllGroupFirstStep();
-		Singleton<EventManager>.Instance._0024VNb(EventID.GuideStepGroupFinished, _1.groupInfo.id);
-		if (_1.groupInfo.needCallCampOrWorldMapOnComplete & canTriggerNextGuide)
+		Singleton<EventManager>.Instance._0024BOb(EventID.GuideStepGroupFinished, p1.groupInfo.id);
+		if (p1.groupInfo.needCallCampOrWorldMapOnComplete & canTriggerNextGuide)
 		{
-			TryTriggerEnterWorldMapOrCamp(_1: false);
+			TryTriggerEnterWorldMapOrCamp(p1: false);
 		}
 	}
 
-	private void RegisterGroupFirstStep(GuideGroupInfo _1)
+	private void RegisterGroupFirstStep(GuideGroupInfo p1)
 	{
-		if (CheckStepGroupComplete(_1, _1: false) || !_1.enabled || _1.firstStep == null)
+		if (CheckStepGroupComplete(p1, p2: false) || !p1.enabled || p1.firstStep == null)
 		{
 			return;
 		}
-		ConfigDataUserGuideStep config = _1.firstStep.config;
-		RegisterTrigger(_1.id, config.TriggerType, config.TriggerParamList, config.TriggerConditionList);
+		ConfigDataUserGuideStep config = p1.firstStep.config;
+		RegisterTrigger(p1.id, config.TriggerType, config.TriggerParamList, config.TriggerConditionList);
 		for (int i = 0; i < config.BranchGroupIdList.Count; i++)
 		{
-			int num = config.BranchGroupIdList.get_Item(i);
-			GuideGroupInfo groupInfo = GetGroupInfo(num);
+			int p2 = config.BranchGroupIdList.get_Item(i);
+			GuideGroupInfo groupInfo = GetGroupInfo(p2);
 			if (groupInfo != null && groupInfo.firstStep != null)
 			{
 				ConfigDataUserGuideStep config2 = groupInfo.firstStep.config;
@@ -310,10 +310,10 @@ public class GuideManager : Singleton<GuideManager>
 		}
 		for (int j = 0; j < superBranchIdList.Count; j++)
 		{
-			int num2 = superBranchIdList.get_Item(j);
-			if (!CheckStepGroupComplete(num2, _1: false))
+			int p3 = superBranchIdList.get_Item(j);
+			if (!CheckStepGroupComplete(p3, p2: false))
 			{
-				GuideGroupInfo groupInfo2 = GetGroupInfo(num2);
+				GuideGroupInfo groupInfo2 = GetGroupInfo(p3);
 				if (groupInfo2 != null && groupInfo2.firstStep != null)
 				{
 					ConfigDataUserGuideStep config3 = groupInfo2.firstStep.config;
@@ -323,10 +323,10 @@ public class GuideManager : Singleton<GuideManager>
 		}
 	}
 
-	private GuideTrigger RegisterTrigger(int _1, UserGuideTriggerType _1, List<string> _1, List<UserGuideTriggerConditionInfo> _1)
+	private GuideTrigger RegisterTrigger(int p1, UserGuideTriggerType p2, List<string> p3, List<UserGuideTriggerConditionInfo> p4)
 	{
-		GuideTrigger guideTrigger = GuideFactory.CreateGuideTrigger(_1);
-		guideTrigger.SetTrigger(_1, _1, _1, _1, OnTriggered);
+		GuideTrigger guideTrigger = GuideFactory.CreateGuideTrigger(p2);
+		guideTrigger.SetTrigger(p1, p2, p3, p4, OnTriggered);
 		m_guideTriggerList.Add(guideTrigger);
 		return guideTrigger;
 	}
@@ -349,22 +349,22 @@ public class GuideManager : Singleton<GuideManager>
 		for (int i = 0; i < m_guideTriggerList.Count; i++)
 		{
 			m_guideTriggerList.get_Item(i).UnInit();
-			m_guideTriggerList.get_Item(i).Release(_1: false);
+			m_guideTriggerList.get_Item(i).Release(p2: false);
 		}
 		m_guideTriggerList.Clear();
 	}
 
-	public void HandleTrigger(int _1)
+	public void HandleTrigger(int p1)
 	{
-		GuideGroupInfo groupInfo = GetGroupInfo(_1);
+		GuideGroupInfo groupInfo = GetGroupInfo(p1);
 		if (groupInfo == null)
 		{
 			return;
 		}
-		Debug.Log($"[Guide] GuideGroup {_1} Triggered\r\n{new StackTrace()}");
+		Debug.Log($"[Guide] GuideGroup {p1} Triggered\r\n{new StackTrace()}");
 		ResetAllState();
 		UnregisterAllGuideStepTrigger();
-		SetEnableInput(EGuideEnableInputType.All, _1: false);
+		SetEnableInput(EGuideEnableInputType.All, p2: false);
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.Guide);
@@ -377,7 +377,7 @@ public class GuideManager : Singleton<GuideManager>
 		}
 		if (groupInfo.needSendSdkEvent)
 		{
-			int num = 11000 + _1;
+			int num = 11000 + p1;
 			Debug.Log($"[Guide] Send SDK GuideGroup Start {num}");
 			Singleton<SDKProxy>.Instance.Event(num);
 		}
@@ -385,12 +385,12 @@ public class GuideManager : Singleton<GuideManager>
 		{
 			return;
 		}
-		if (GetRecordId() == _1)
+		if (GetRecordId() == p1)
 		{
 			int recordCount = GetRecordCount();
 			if (recordCount >= 1)
 			{
-				Singleton<EventManager>.Instance._0024vNb(EventID.GuideShowSkipBtn);
+				Singleton<EventManager>.Instance._0024bOb(EventID.GuideShowSkipBtn);
 			}
 			else
 			{
@@ -399,7 +399,7 @@ public class GuideManager : Singleton<GuideManager>
 		}
 		else
 		{
-			SetRecordId(_1);
+			SetRecordId(p1);
 			SetRecordCount(0);
 		}
 	}
@@ -412,10 +412,10 @@ public class GuideManager : Singleton<GuideManager>
 		}
 		m_processerList.Clear();
 		m_canTriggerNextGuide = true;
-		SetEnableInput(EGuideEnableInputType.All, _1: true);
-		Singleton<EventManager>.Instance._0024vNb(EventID.GuideHideAll);
+		SetEnableInput(EGuideEnableInputType.All, p2: true);
+		Singleton<EventManager>.Instance._0024bOb(EventID.GuideHideAll);
 		BattleStaticVar.forceNextActionActorId = 0;
-		Singleton<EventManager>.Instance._0024VNb(EventID.Battle_EndWaitAfterTeamActive, MainBattleState.ETurnBlockType.Guide);
+		Singleton<EventManager>.Instance._0024BOb(EventID.Battle_EndWaitAfterTeamActive, MainBattleState.ETurnBlockType.Guide);
 		if (Singleton<BattleManager>.HasInstance)
 		{
 			Singleton<BattleManager>.Instance.ResumeBattleStateMachine(BattleStateMachine.PauseType.Guide);
@@ -426,7 +426,7 @@ public class GuideManager : Singleton<GuideManager>
 		}
 	}
 
-	private void TryTriggerEnterWorldMapOrCamp(bool _1)
+	private void TryTriggerEnterWorldMapOrCamp(bool p1)
 	{
 		bool flag = false;
 		if (!isGuiding && CheckWorldMapUIIsTop())
@@ -446,7 +446,7 @@ public class GuideManager : Singleton<GuideManager>
 				flag = true;
 				ManualTriggerGuide(UserGuideTriggerType.UserGuideTriggerType_EnterHome, null);
 			}
-			else if (!_1)
+			else if (!p1)
 			{
 				flag = true;
 				if (WorldMapUtil.IsCurMapWorldMap())
@@ -473,23 +473,23 @@ public class GuideManager : Singleton<GuideManager>
 		RegisterAllGroupFirstStep();
 	}
 
-	public int GetStepState(int _1)
+	public int GetStepState(int p1)
 	{
 		foreach (GuideGroupProcesser processer in m_processerList)
 		{
-			if (processer.TryGetStepState(_1, out var _2))
+			if (processer.TryGetStepState(p1, out var p2))
 			{
-				return _2;
+				return p2;
 			}
 		}
 		return 1;
 	}
 
-	public bool CheckStepGroupRunning(int _1)
+	public bool CheckStepGroupRunning(int p1)
 	{
 		foreach (GuideGroupProcesser processer in m_processerList)
 		{
-			if (processer.groupInfo.id == _1)
+			if (processer.groupInfo.id == p1)
 			{
 				return true;
 			}
@@ -497,11 +497,11 @@ public class GuideManager : Singleton<GuideManager>
 		return false;
 	}
 
-	public bool CheckConditionTriggerableByContainedActionType(UserGuideTriggerActionType _1)
+	public bool CheckConditionTriggerableByContainedActionType(UserGuideTriggerActionType p1)
 	{
 		foreach (GuideGroupInfo group in m_groupList)
 		{
-			if (group.enabled && group.needRegisterFirstStep && !CheckStepGroupComplete(group, _1: false) && group.CheckContainsActionType(_1) && CheckStepGroupCondition(group.id))
+			if (group.enabled && group.needRegisterFirstStep && !CheckStepGroupComplete(group, p2: false) && group.CheckContainsActionType(p1) && CheckStepGroupCondition(group.id))
 			{
 				return true;
 			}
@@ -509,11 +509,11 @@ public class GuideManager : Singleton<GuideManager>
 		return false;
 	}
 
-	public bool CheckConditionTriggerableByUiTaskStart(UITask _1)
+	public bool CheckConditionTriggerableByUiTaskStart(UITask p1)
 	{
 		foreach (GuideGroupInfo group in m_groupList)
 		{
-			if (group.enabled && group.needRegisterFirstStep && !CheckStepGroupComplete(group, _1: false) && group.firstStep != null && group.firstStep.config != null && group.firstStep.config.TriggerType == UserGuideTriggerType.UserGuideTriggerType_UITaskStarted && group.firstStep.config.TriggerParamList.ContainsStr(_1.GetType().Name) && CheckStepGroupCondition(group.id))
+			if (group.enabled && group.needRegisterFirstStep && !CheckStepGroupComplete(group, p2: false) && group.firstStep != null && group.firstStep.config != null && group.firstStep.config.TriggerType == UserGuideTriggerType.UserGuideTriggerType_UITaskStarted && group.firstStep.config.TriggerParamList.ContainsStr(p1.GetType().Name) && CheckStepGroupCondition(group.id))
 			{
 				return true;
 			}
@@ -521,14 +521,14 @@ public class GuideManager : Singleton<GuideManager>
 		return false;
 	}
 
-	public bool CheckConditionTriggerableByParamStr(string _1, out int _1)
+	public bool CheckConditionTriggerableByParamStr(string p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 		foreach (GuideGroupInfo group in m_groupList)
 		{
-			if (group.enabled && group.needRegisterFirstStep && !CheckStepGroupComplete(group, _1: false) && group.firstStep != null && group.firstStep.config != null && group.firstStep.config.TriggerParamList.ContainsStr(_1))
+			if (group.enabled && group.needRegisterFirstStep && !CheckStepGroupComplete(group, p2: false) && group.firstStep != null && group.firstStep.config != null && group.firstStep.config.TriggerParamList.ContainsStr(p1))
 			{
-				_1 = group.id;
+				p2 = group.id;
 				if (CheckStepGroupCondition(group.id))
 				{
 					return true;
@@ -538,9 +538,9 @@ public class GuideManager : Singleton<GuideManager>
 		return false;
 	}
 
-	public bool CheckStepGroupCondition(int _1)
+	public bool CheckStepGroupCondition(int p1)
 	{
-		GuideGroupInfo groupInfo = GetGroupInfo(_1);
+		GuideGroupInfo groupInfo = GetGroupInfo(p1);
 		if (groupInfo != null && groupInfo.enabled && groupInfo.firstStep != null)
 		{
 			return groupInfo.firstStep.CheckCondition();
@@ -548,30 +548,30 @@ public class GuideManager : Singleton<GuideManager>
 		return false;
 	}
 
-	public bool CheckStepGroupComplete(int _1, bool _1)
+	public bool CheckStepGroupComplete(int p1, bool p2)
 	{
-		GuideGroupInfo groupInfo = GetGroupInfo(_1);
+		GuideGroupInfo groupInfo = GetGroupInfo(p1);
 		if (groupInfo != null)
 		{
-			return CheckStepGroupComplete(groupInfo, _1);
+			return CheckStepGroupComplete(groupInfo, p2);
 		}
 		return true;
 	}
 
-	public bool CheckStepGroupComplete(GuideGroupInfo _1, bool _1)
+	public bool CheckStepGroupComplete(GuideGroupInfo p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			return GameStaticVar.gamePlayer._0024wID(_1.id);
+			return GameStaticVar.gamePlayer._0024yJD(p1.id);
 		}
-		return m_completeGroupIdList.Contains(_1.id);
+		return m_completeGroupIdList.Contains(p1.id);
 	}
 
-	public GuideGroupInfo GetGroupInfo(int _1)
+	public GuideGroupInfo GetGroupInfo(int p1)
 	{
 		foreach (GuideGroupInfo group in m_groupList)
 		{
-			if (group.id == _1)
+			if (group.id == p1)
 			{
 				return group;
 			}
@@ -579,79 +579,79 @@ public class GuideManager : Singleton<GuideManager>
 		return null;
 	}
 
-	public void ManualTriggerGuide(UserGuideTriggerType _1, List<string> _1)
+	public void ManualTriggerGuide(UserGuideTriggerType p1, List<string> p2)
 	{
-		for (int i = 0; i < m_guideTriggerList.Count && (m_guideTriggerList.get_Item(i).type != _1 || !m_guideTriggerList.get_Item(i).TryTrigger(_1)); i++)
+		for (int i = 0; i < m_guideTriggerList.Count && (m_guideTriggerList.get_Item(i).type != p1 || !m_guideTriggerList.get_Item(i).TryTrigger(p2)); i++)
 		{
 		}
 	}
 
-	public void ManualTriggerGuideContain(UserGuideTriggerType _1, string _1)
+	public void ManualTriggerGuideContain(UserGuideTriggerType p1, string p2)
 	{
-		for (int i = 0; i < m_guideTriggerList.Count && (m_guideTriggerList.get_Item(i).type != _1 || !m_guideTriggerList.get_Item(i).TryTriggerContain(_1)); i++)
+		for (int i = 0; i < m_guideTriggerList.Count && (m_guideTriggerList.get_Item(i).type != p1 || !m_guideTriggerList.get_Item(i).TryTriggerContain(p2)); i++)
 		{
 		}
 	}
 
-	public void ManualTriggerGuide(int _1)
+	public void ManualTriggerGuide(int p1)
 	{
 		ResetAllState();
-		HandleTrigger(_1);
+		HandleTrigger(p1);
 	}
 
-	public void SetGuideObjectActive(string _1, bool _1)
+	public void SetGuideObjectActive(string p1, bool p2)
 	{
-		GetGuideObject(_1).SetActiveSafely(_1);
+		GetGuideObject(p1).SetActiveSafely(p2);
 	}
 
-	public GameObject GetGuideObject(string _1)
+	public GameObject GetGuideObject(string p1)
 	{
-		if (m_binderMap.TryGetValue(_1, out var value))
+		if (m_binderMap.TryGetValue(p1, out var value))
 		{
 			return value.gameObject;
 		}
 		return null;
 	}
 
-	public void ShowEffect(int _1, int _1, Vector3 _1, Vector3 _1, Vector3 _1)
+	public void ShowEffect(int p1, int p2, Vector3 p3, Vector3 p4, Vector3 p5)
 	{
-		if (m_effectMap.ContainsKey(_1))
+		if (m_effectMap.ContainsKey(p1))
 		{
-			Debug.LogError("新手引导：不能注册相同的特效id " + _1);
+			Debug.LogError("新手引导：不能注册相同的特效id " + p1);
 			return;
 		}
-		Transform transform = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
+		Transform transform = Singleton<ParticleManager>.Instance._0024Hpb(new EfxOptions
 		{
-			EfxId = _1,
-			Offset = _1
+			EfxId = p2,
+			Offset = p3
 		});
 		if (transform == null)
 		{
-			Debug.LogError("新手引导：特效不存在 " + _1);
+			Debug.LogError("新手引导：特效不存在 " + p1);
 			return;
 		}
-		transform.eulerAngles = _1;
-		transform.localScale = _1;
-		m_effectMap.Add(_1, transform.gameObject);
+		transform.eulerAngles = p4;
+		transform.localScale = p5;
+		m_effectMap.Add(p1, transform.gameObject);
 	}
 
-	public void HideEffect(int _1)
+	public void HideEffect(int p1)
 	{
-		if (m_effectMap.TryGetValue(_1, out var value))
+		if (m_effectMap.TryGetValue(p1, out var value))
 		{
-			Singleton<ParticleManager>.Instance._0024COb(value.transform);
+			Singleton<ParticleManager>.Instance._0024Ipb(value.transform);
 		}
 		else
 		{
-			Debug.LogError("新手引导：找不到特效id " + _1);
+			Debug.LogError("新手引导：找不到特效id " + p1);
 		}
 	}
 
-	public bool NeedRestartBattleSceneGuide(int _1)
+	public bool NeedRestartBattleSceneGuide(int p1)
 	{
 		foreach (GuideGroupInfo group in m_groupList)
 		{
-			if (group.battleSceneId == _1 && group.enabled && !CheckStepGroupComplete(group, _1: false) && group.firstStep.CheckCondition())
+			if (group.battleSceneId == p1 && group.enabled && !CheckStepGroupComplete(group, p2: false) && group.firstStep.CheckCondition())
 			{
 				return true;
 			}
@@ -659,30 +659,30 @@ public class GuideManager : Singleton<GuideManager>
 		return false;
 	}
 
-	public void SendCompleteGuideGroup(int _1)
+	public void SendCompleteGuideGroup(int p1)
 	{
-		GuideGroupInfo groupInfo = GetGroupInfo(_1);
+		GuideGroupInfo groupInfo = GetGroupInfo(p1);
 		if (groupInfo != null && groupInfo.needSendComplete)
 		{
-			if (!CheckStepGroupComplete(groupInfo, _1: true))
+			if (!CheckStepGroupComplete(groupInfo, p2: true))
 			{
 				SetUserGuideNetTask setUserGuideNetTask = new SetUserGuideNetTask();
-				setUserGuideNetTask.id = _1;
+				setUserGuideNetTask.id = p1;
 				setUserGuideNetTask.Start();
 			}
 			if (!m_completeGroupIdList.Contains(groupInfo.id))
 			{
-				m_completeGroupIdList.Add(_1);
+				m_completeGroupIdList.Add(p1);
 			}
-			Singleton<EventManager>.Instance._0024VNb(EventID.GuideStepGroupSendComplete, _1);
+			Singleton<EventManager>.Instance._0024BOb(EventID.GuideStepGroupSendComplete, p1);
 			SetRecordId(0);
 		}
 	}
 
-	public void CompleteGuide(int _1)
+	public void CompleteGuide(int p1)
 	{
 		ResetAllState();
-		SendCompleteGuideGroup(_1);
+		SendCompleteGuideGroup(p1);
 	}
 
 	public void CompleteAllGuide()
@@ -711,7 +711,7 @@ public class GuideManager : Singleton<GuideManager>
 			SendCompleteGuideGroup(processer.groupInfo.id);
 		}
 		RestartAllTrigger();
-		TryTriggerEnterWorldMapOrCamp(_1: false);
+		TryTriggerEnterWorldMapOrCamp(p1: false);
 	}
 
 	public void SkipAllGuide()
@@ -723,38 +723,38 @@ public class GuideManager : Singleton<GuideManager>
 		}
 	}
 
-	public void ResetGuideGroup(int _1, bool _1)
+	public void ResetGuideGroup(int p1, bool p2)
 	{
-		GuideGroupInfo groupInfo = GetGroupInfo(_1);
+		GuideGroupInfo groupInfo = GetGroupInfo(p1);
 		if (groupInfo != null)
 		{
 			groupInfo.enabled = true;
-			m_completeGroupIdList.Remove(_1);
-			if (_1)
+			m_completeGroupIdList.Remove(p1);
+			if (p2)
 			{
-				HandleTrigger(_1);
+				HandleTrigger(p1);
 			}
 		}
 	}
 
-	public void GuideFromStep(GuideGroupInfo _1, GuideStepInfo _1)
+	public void GuideFromStep(GuideGroupInfo p1, GuideStepInfo p2)
 	{
 		ResetAllState();
 		UnregisterAllGuideStepTrigger();
-		SetEnableInput(EGuideEnableInputType.All, _1: false);
+		SetEnableInput(EGuideEnableInputType.All, p2: false);
 		GuideGroupProcesser guideGroupProcesser = new GuideGroupProcesser();
-		guideGroupProcesser.Start(_1, _1, OnProcesserEnd);
+		guideGroupProcesser.Start(p1, p2, OnProcesserEnd);
 		if (guideGroupProcesser.isRunning)
 		{
 			m_processerList.Add(guideGroupProcesser);
 		}
 	}
 
-	public bool NeedSortActorId(int _1)
+	public bool NeedSortActorId(int p1)
 	{
 		for (int i = 0; i < m_processerList.Count; i++)
 		{
-			if (m_processerList.get_Item(i).groupInfo.NeedSortActorId(_1))
+			if (m_processerList.get_Item(i).groupInfo.NeedSortActorId(p1))
 			{
 				return true;
 			}
@@ -762,12 +762,12 @@ public class GuideManager : Singleton<GuideManager>
 		return false;
 	}
 
-	public void SetBlockEnableInput(bool _1)
+	public void SetBlockEnableInput(bool p1)
 	{
-		m_isBlockEnableInput = _1;
+		m_isBlockEnableInput = p1;
 		if (m_isBlockEnableInput)
 		{
-			SetUIEventEnable(_1: true);
+			SetUIEventEnable(p1: true);
 		}
 		else
 		{
@@ -775,52 +775,52 @@ public class GuideManager : Singleton<GuideManager>
 		}
 	}
 
-	public void SetCanTriggerNextGuide(bool _1)
+	public void SetCanTriggerNextGuide(bool p1)
 	{
-		m_canTriggerNextGuide = _1;
+		m_canTriggerNextGuide = p1;
 	}
 
-	public void SetEnableInput(EGuideEnableInputType _1, bool _1)
+	public void SetEnableInput(EGuideEnableInputType p1, bool p2)
 	{
 		for (int i = 0; i < 3; i++)
 		{
-			if (i != (int)_1 && _1 != EGuideEnableInputType.All)
+			if (i != (int)p1 && p1 != EGuideEnableInputType.All)
 			{
 				continue;
 			}
 			switch ((EGuideEnableInputType)i)
 			{
 			case EGuideEnableInputType.UIEvent:
-				m_inputState = _1;
+				m_inputState = p2;
 				if (!m_isBlockEnableInput)
 				{
-					SetUIEventEnable(_1);
+					SetUIEventEnable(p2);
 				}
 				break;
 			case EGuideEnableInputType.ClickModel:
-				SetClickModelEnable(_1);
+				SetClickModelEnable(p2);
 				break;
 			case EGuideEnableInputType.DragCamera:
-				SetDragCameraEnable(_1);
+				SetDragCameraEnable(p2);
 				break;
 			}
 		}
 	}
 
-	private void SetUIEventEnable(bool _1)
+	private void SetUIEventEnable(bool p1)
 	{
-		m_isUiEnabled = _1;
+		m_isUiEnabled = p1;
 		m_isUiEnableDirty = true;
 	}
 
-	private void SetClickModelEnable(bool _1)
+	private void SetClickModelEnable(bool p1)
 	{
-		Singleton<EventManager>.Instance._0024wNb(EventID.TouchClickLockEvent, TouchLockType.UserGuide, !_1);
+		Singleton<EventManager>.Instance._0024cOb(EventID.TouchClickLockEvent, TouchLockType.UserGuide, !p1);
 	}
 
-	private void SetDragCameraEnable(bool _1)
+	private void SetDragCameraEnable(bool p1)
 	{
-		Singleton<EventManager>.Instance._0024wNb(EventID.TouchMoveLockEvent, TouchLockType.UserGuide, !_1);
+		Singleton<EventManager>.Instance._0024cOb(EventID.TouchMoveLockEvent, TouchLockType.UserGuide, !p1);
 	}
 
 	public void LogRunningGuideId()
@@ -837,12 +837,12 @@ public class GuideManager : Singleton<GuideManager>
 
 	private string GetRecordCountPlayerPrefsKey()
 	{
-		return $"GuideRecordCount_{GameStaticVar.gamePlayer._0024ojD()}";
+		return $"GuideRecordCount_{GameStaticVar.gamePlayer._0024qkD()}";
 	}
 
-	private void SetRecordCount(int _1)
+	private void SetRecordCount(int p1)
 	{
-		PlayerPrefs.SetInt(GetRecordCountPlayerPrefsKey(), _1);
+		PlayerPrefs.SetInt(GetRecordCountPlayerPrefsKey(), p1);
 		PlayerPrefs.Save();
 	}
 
@@ -853,12 +853,12 @@ public class GuideManager : Singleton<GuideManager>
 
 	private string GetRecordIdPlayerPrefsKey()
 	{
-		return $"GuideRecordId_{GameStaticVar.gamePlayer._0024ojD()}";
+		return $"GuideRecordId_{GameStaticVar.gamePlayer._0024qkD()}";
 	}
 
-	private void SetRecordId(int _1)
+	private void SetRecordId(int p1)
 	{
-		PlayerPrefs.SetInt(GetRecordIdPlayerPrefsKey(), _1);
+		PlayerPrefs.SetInt(GetRecordIdPlayerPrefsKey(), p1);
 		PlayerPrefs.Save();
 	}
 
@@ -867,14 +867,14 @@ public class GuideManager : Singleton<GuideManager>
 		return PlayerPrefs.GetInt(GetRecordIdPlayerPrefsKey(), 0);
 	}
 
-	public void SetCanTriggerCampGuideFromBattle(bool _1)
+	public void SetCanTriggerCampGuideFromBattle(bool p1)
 	{
-		m_canTriggerCampGuideFromBattle = _1;
+		m_canTriggerCampGuideFromBattle = p1;
 	}
 
-	public void DisableTriggerCampGuide(bool _1)
+	public void DisableTriggerCampGuide(bool p1)
 	{
-		m_disableTriggerCampGuide = _1;
+		m_disableTriggerCampGuide = p1;
 	}
 
 	public bool CheckCanTriggerCampGuideOnEnter()
@@ -883,7 +883,7 @@ public class GuideManager : Singleton<GuideManager>
 		{
 			return false;
 		}
-		if (Singleton<ProjectUGameStateMachine>.Instance._0024hOb() == ProjectUGameStateMachine.E_GAMESTATE.E_BATTLE)
+		if (Singleton<ProjectUGameStateMachine>.Instance._0024Opb() == ProjectUGameStateMachine.E_GAMESTATE.E_BATTLE)
 		{
 			return m_canTriggerCampGuideFromBattle;
 		}

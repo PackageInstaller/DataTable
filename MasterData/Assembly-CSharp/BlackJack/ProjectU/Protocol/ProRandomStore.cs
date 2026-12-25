@@ -88,14 +88,14 @@ public sealed class ProRandomStore : IMessage<ProRandomStore>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public ProRandomStore(ProRandomStore _1)
+	public ProRandomStore(ProRandomStore p1)
 		: this()
 	{
-		StoreId_ = _1.StoreId_;
-		NextRefreshTime_ = _1.NextRefreshTime_;
-		Items_ = _1.Items_.Clone();
-		ManualRefreshNums_ = _1.ManualRefreshNums_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		StoreId_ = p1.StoreId_;
+		NextRefreshTime_ = p1.NextRefreshTime_;
+		Items_ = p1.Items_.Clone();
+		ManualRefreshNums_ = p1.ManualRefreshNums_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProRandomStore : IMessage<ProRandomStore>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRandomStore);
+		return Equals(p1 as ProRandomStore);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRandomStore _1)
+	public bool Equals(ProRandomStore p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (StoreId != _1.StoreId)
+		if (StoreId != p1.StoreId)
 		{
 			return false;
 		}
-		if (NextRefreshTime != _1.NextRefreshTime)
+		if (NextRefreshTime != p1.NextRefreshTime)
 		{
 			return false;
 		}
-		if (!Items_.Equals(_1.Items_))
+		if (!Items_.Equals(p1.Items_))
 		{
 			return false;
 		}
-		if (ManualRefreshNums != _1.ManualRefreshNums)
+		if (ManualRefreshNums != p1.ManualRefreshNums)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProRandomStore : IMessage<ProRandomStore>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (StoreId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(StoreId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(StoreId);
 		}
 		if (NextRefreshTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(NextRefreshTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(NextRefreshTime);
 		}
-		Items_.WriteTo(_1, _repeated_Items_codec);
+		Items_.WriteTo(p1, _repeated_Items_codec);
 		if (ManualRefreshNums != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ManualRefreshNums);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ManualRefreshNums);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,49 +220,49 @@ public sealed class ProRandomStore : IMessage<ProRandomStore>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRandomStore _1)
+	public void MergeFrom(ProRandomStore p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.StoreId != 0)
+			if (p1.StoreId != 0)
 			{
-				StoreId = _1.StoreId;
+				StoreId = p1.StoreId;
 			}
-			if (_1.NextRefreshTime != 0L)
+			if (p1.NextRefreshTime != 0L)
 			{
-				NextRefreshTime = _1.NextRefreshTime;
+				NextRefreshTime = p1.NextRefreshTime;
 			}
-			Items_.Add(_1.Items_);
-			if (_1.ManualRefreshNums != 0)
+			Items_.Add(p1.Items_);
+			if (p1.ManualRefreshNums != 0)
 			{
-				ManualRefreshNums = _1.ManualRefreshNums;
+				ManualRefreshNums = p1.ManualRefreshNums;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				StoreId = _1.ReadInt32();
+				StoreId = p1.ReadInt32();
 				break;
 			case 16u:
-				NextRefreshTime = _1.ReadInt64();
+				NextRefreshTime = p1.ReadInt64();
 				break;
 			case 26u:
-				Items_.AddEntriesFrom(_1, _repeated_Items_codec);
+				Items_.AddEntriesFrom(p1, _repeated_Items_codec);
 				break;
 			case 32u:
-				ManualRefreshNums = _1.ReadInt32();
+				ManualRefreshNums = p1.ReadInt32();
 				break;
 			}
 		}

@@ -40,10 +40,10 @@ public class GuildDynamicPlayBackItemUIController : GuildDynamicItemBaseUIContro
 		m_titleTxt = transform.Find("Info/DetailGroup/ImageGroup1/Text").GetComponent<Text>();
 	}
 
-	public override void UpdateInfo(GuildMomentInfo _1, bool _1)
+	public override void UpdateInfo(GuildMomentInfo p1, bool p2)
 	{
-		base.UpdateInfo(_1, _1);
-		MomentOfSharedArenaBattle momentOfSharedArenaBattle = _1 as MomentOfSharedArenaBattle;
+		base.UpdateInfo(p1, p2);
+		MomentOfSharedArenaBattle momentOfSharedArenaBattle = p1 as MomentOfSharedArenaBattle;
 		PlayerSimpleInfo playerSimpleInfo = null;
 		PlayerSimpleInfo playerSimpleInfo2 = null;
 		bool flag = false;
@@ -54,9 +54,9 @@ public class GuildDynamicPlayBackItemUIController : GuildDynamicItemBaseUIContro
 			playerSimpleInfo2 = momentOfSharedArenaBattle.ReportInfo.DefenderInfo;
 			flag = momentOfSharedArenaBattle.ReportInfo.AttackerInfo.GotArenaPoints > 0;
 			flag2 = momentOfSharedArenaBattle.ReportInfo.AttackerInfo.GotArenaPoints <= 0;
-			m_titleTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg2);
+			m_titleTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectMsg2);
 		}
-		if (_1 is MomentOfSharedBattleReportCommon momentOfSharedBattleReportCommon)
+		if (p1 is MomentOfSharedBattleReportCommon momentOfSharedBattleReportCommon)
 		{
 			playerSimpleInfo = momentOfSharedBattleReportCommon.ReportInfo.AttackerInfo;
 			playerSimpleInfo2 = momentOfSharedBattleReportCommon.ReportInfo.DefenderInfo;
@@ -77,12 +77,12 @@ public class GuildDynamicPlayBackItemUIController : GuildDynamicItemBaseUIContro
 		}
 	}
 
-	private string GetCommonReportTip(BattleType _1)
+	private string GetCommonReportTip(BattleType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
-			BattleType.BattleType_SelfBuildSect => ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg3), 
-			BattleType.BattleType_SouShenPVPFast => ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenPvpShareReportGuildTip), 
+			BattleType.BattleType_SelfBuildSect => ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectMsg3), 
+			BattleType.BattleType_SouShenPVPFast => ConfigDataUtils._0024thb(StringTableId.StringTableId_SouShenPvpShareReportGuildTip), 
 			_ => string.Empty, 
 		};
 	}

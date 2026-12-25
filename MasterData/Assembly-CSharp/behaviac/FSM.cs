@@ -9,22 +9,22 @@ public class FSM : BehaviorNode
 	{
 		private int _0024NE = -1;
 
-		public override void _0024TYc(BehaviorTask _1)
+		public override void _0024OZc(BehaviorTask p1)
 		{
-			base._0024TYc(_1);
+			base._0024OZc(p1);
 		}
 
-		public override void _0024uYc(ISerializableNode _1)
+		public override void _0024pZc(ISerializableNode p1)
 		{
-			base._0024uYc(_1);
+			base._0024pZc(p1);
 		}
 
-		public override void _0024UYc(ISerializableNode _1)
+		public override void _0024PZc(ISerializableNode p1)
 		{
-			base._0024UYc(_1);
+			base._0024PZc(p1);
 		}
 
-		protected override bool _0024YYc(Agent _1)
+		protected override bool _0024TZc(Agent p1)
 		{
 			FSM fSM = (FSM)m_node;
 			m_activeChildIndex = 0;
@@ -32,13 +32,13 @@ public class FSM : BehaviorNode
 			return true;
 		}
 
-		protected override void _0024zYc(Agent _1, EBTStatus _1)
+		protected override void _0024uZc(Agent p1, EBTStatus p2)
 		{
 			_0024NE = -1;
-			base._0024zYc(_1, _1);
+			base._0024uZc(p1, p2);
 		}
 
-		private EBTStatus _0024te(Agent _1, EBTStatus _1)
+		private EBTStatus _0024te(Agent p1, EBTStatus p2)
 		{
 			bool flag = true;
 			while (flag)
@@ -47,7 +47,7 @@ public class FSM : BehaviorNode
 				BehaviorTask behaviorTask = _0024zD(_0024NE);
 				if (behaviorTask != null)
 				{
-					behaviorTask._0024KD(_1);
+					behaviorTask._0024KD(p1);
 					if (behaviorTask is State.StateTask)
 					{
 						State.StateTask stateTask = (State.StateTask)behaviorTask;
@@ -56,7 +56,7 @@ public class FSM : BehaviorNode
 							return EBTStatus.BT_SUCCESS;
 						}
 					}
-					num = behaviorTask._0024vYc();
+					num = behaviorTask._0024qZc();
 				}
 				if (num < 0)
 				{
@@ -67,17 +67,17 @@ public class FSM : BehaviorNode
 					_0024NE = num;
 				}
 			}
-			return _1;
+			return p2;
 		}
 
-		protected override EBTStatus _0024XYc(Agent _1, EBTStatus _1)
+		protected override EBTStatus _0024SZc(Agent p1, EBTStatus p2)
 		{
-			return _0024yYc(_1, _1);
+			return _0024tZc(p1, p2);
 		}
 
-		protected override EBTStatus _0024yYc(Agent _1, EBTStatus _1)
+		protected override EBTStatus _0024tZc(Agent p1, EBTStatus p2)
 		{
-			return _0024te(_1, _1);
+			return _0024te(p1, p2);
 		}
 	}
 
@@ -95,12 +95,12 @@ public class FSM : BehaviorNode
 		}
 	}
 
-	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
+	protected override void _0024gZc(int p1, string p2, List<property_t> p3)
 	{
-		base._0024lYc(_1, _1, _1);
-		for (int i = 0; i < _1.Count; i++)
+		base._0024gZc(p1, p2, p3);
+		for (int i = 0; i < p3.Count; i++)
 		{
-			property_t property_t2 = _1.get_Item(i);
+			property_t property_t2 = p3.get_Item(i);
 			if (property_t2.name == "initialid")
 			{
 				_0024nE = Convert.ToInt32(property_t2.value);
@@ -108,16 +108,16 @@ public class FSM : BehaviorNode
 		}
 	}
 
-	public override bool _0024NYc(Agent _1, BehaviorTask _1)
+	public override bool _0024IZc(Agent p1, BehaviorTask p2)
 	{
-		if (!(_1._0024rD() is FSM))
+		if (!(p2._0024rD() is FSM))
 		{
 			return false;
 		}
-		return base._0024NYc(_1, _1);
+		return base._0024IZc(p1, p2);
 	}
 
-	protected override BehaviorTask _0024MYc()
+	protected override BehaviorTask _0024HZc()
 	{
 		return new FSMTask();
 	}

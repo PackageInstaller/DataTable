@@ -1,0 +1,85 @@
+[
+  {
+    "ID": 100,
+    "GroupId": 1,
+    "EffectIds": [
+      1001,
+      1002,
+      100101,
+      100201
+    ],
+    "DescStrKey": "ST:276344"
+  },
+  {
+    "ID": 101,
+    "GroupId": 1,
+    "Career": "CareerType_Rogue",
+    "EffectIds": [
+      4001,
+      400101
+    ],
+    "DescStrKey": "ST:276882"
+  },
+  {
+    "ID": 102,
+    "GroupId": 1,
+    "Career": "CareerType_Guard",
+    "EffectIds": [
+      5001,
+      500101,
+      5002,
+      500201
+    ],
+    "DescStrKey": "ST:276346"
+  },
+  {
+    "ID": 103,
+    "GroupId": 1,
+    "Career": "CareerType_Warlock",
+    "EffectIds": [
+      7001,
+      7002,
+      700101,
+      700201
+    ],
+    "DescStrKey": "ST:276347"
+  },
+  {
+    "ID": 104,
+    "GroupId": 1,
+    "Career": "CareerType_Physician",
+    "EffectIds": [
+      300101
+    ],
+    "DescStrKey": "ST:276883"
+  },
+  {
+    "ID": 105,
+    "GroupId": 1,
+    "Career": "CareerType_Assassin",
+    "EffectIds": [
+      2001,
+      200101
+    ],
+    "DescStrKey": "ST:276349"
+  },
+  {
+    "ID": 107,
+    "GroupId": 1,
+    "Career": "CareerType_Melee",
+    "EffectIds": [
+      8001,
+      800101
+    ],
+    "DescStrKey": "ST:276350"
+  },
+  {
+    "ID": 109,
+    "GroupId": 1,
+    "Career": "CareerType_Rider",
+    "EffectIds": [
+      6001
+    ],
+    "DescStrKey": "ST:276351"
+  }
+]

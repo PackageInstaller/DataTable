@@ -88,14 +88,14 @@ public sealed class RelicBattleRecordGetReq : IMessage<RelicBattleRecordGetReq>,
 	}
 
 	[DebuggerNonUserCode]
-	public RelicBattleRecordGetReq(RelicBattleRecordGetReq _1)
+	public RelicBattleRecordGetReq(RelicBattleRecordGetReq p1)
 		: this()
 	{
-		EntryId_ = _1.EntryId_;
-		RType_ = _1.RType_;
-		UserIds_ = _1.UserIds_.Clone();
-		CompleteType_ = _1.CompleteType_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EntryId_ = p1.EntryId_;
+		RType_ = p1.RType_;
+		UserIds_ = p1.UserIds_.Clone();
+		CompleteType_ = p1.CompleteType_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class RelicBattleRecordGetReq : IMessage<RelicBattleRecordGetReq>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as RelicBattleRecordGetReq);
+		return Equals(p1 as RelicBattleRecordGetReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(RelicBattleRecordGetReq _1)
+	public bool Equals(RelicBattleRecordGetReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (RType != _1.RType)
+		if (RType != p1.RType)
 		{
 			return false;
 		}
-		if (!UserIds_.Equals(_1.UserIds_))
+		if (!UserIds_.Equals(p1.UserIds_))
 		{
 			return false;
 		}
-		if (CompleteType != _1.CompleteType)
+		if (CompleteType != p1.CompleteType)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class RelicBattleRecordGetReq : IMessage<RelicBattleRecordGetReq>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EntryId);
 		}
 		if (RType != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RType);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RType);
 		}
-		UserIds_.WriteTo(_1, _repeated_UserIds_codec);
+		UserIds_.WriteTo(p1, _repeated_UserIds_codec);
 		if (CompleteType != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CompleteType);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CompleteType);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,49 +220,49 @@ public sealed class RelicBattleRecordGetReq : IMessage<RelicBattleRecordGetReq>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(RelicBattleRecordGetReq _1)
+	public void MergeFrom(RelicBattleRecordGetReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EntryId != 0)
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.RType != 0)
+			if (p1.RType != 0)
 			{
-				RType = _1.RType;
+				RType = p1.RType;
 			}
-			UserIds_.Add(_1.UserIds_);
-			if (_1.CompleteType != 0)
+			UserIds_.Add(p1.UserIds_);
+			if (p1.CompleteType != 0)
 			{
-				CompleteType = _1.CompleteType;
+				CompleteType = p1.CompleteType;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 24u:
-				RType = _1.ReadInt32();
+				RType = p1.ReadInt32();
 				break;
 			case 34u:
-				UserIds_.AddEntriesFrom(_1, _repeated_UserIds_codec);
+				UserIds_.AddEntriesFrom(p1, _repeated_UserIds_codec);
 				break;
 			case 40u:
-				CompleteType = _1.ReadInt32();
+				CompleteType = p1.ReadInt32();
 				break;
 			}
 		}

@@ -21,11 +21,11 @@ public class WayPointEventStartNetTask : NetWorkTaskBase
 
 	public List<BagItem> Reward => m_rewards;
 
-	public WayPointEventStartNetTask(int _1, int _1, int _1 = 0)
+	public WayPointEventStartNetTask(int p1, int p2, int p3 = 0)
 	{
-		m_wayPointId = _1;
-		m_eventId = _1;
-		m_selectIndex = _1;
+		m_wayPointId = p1;
+		m_eventId = p2;
+		m_selectIndex = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -46,12 +46,12 @@ public class WayPointEventStartNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendWayPointEventStart(m_wayPointId, m_eventId, m_selectIndex);
 	}
 
-	private void OnWayPointScenarioStartAck(int _1, int _1, int _1, List<BagItem> _1)
+	private void OnWayPointScenarioStartAck(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		Result = _1;
-		m_wayPointId = _1;
-		m_eventId = _1;
-		m_rewards = _1;
+		Result = p1;
+		m_wayPointId = p2;
+		m_eventId = p3;
+		m_rewards = p4;
 		Stop();
 	}
 }

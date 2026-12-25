@@ -2,40 +2,40 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompFight4CTriditionalStyle : BattleCompFight4PVE
 {
-	public BattleCompFight4CTriditionalStyle(IBattleCompOwner _1, uint _1)
-		: base(_1, _1)
+	public BattleCompFight4CTriditionalStyle(IBattleCompOwner p1, uint p2)
+		: base(p1, p2)
 	{
 	}
 
-	public override bool _0024SyC(ControllerId _1, GiveUpType _1, out int _1)
+	public override bool _0024TzC(ControllerId p1, GiveUpType p2, out int p3)
 	{
-		if (_0024eOA())
+		if (_0024wOA())
 		{
-			_1 = 1116;
+			p3 = 1116;
 			return false;
 		}
-		return base._0024SyC(_1, _1, out _1);
+		return base._0024TzC(p1, p2, out p3);
 	}
 
-	protected bool _0024eOA()
+	protected bool _0024wOA()
 	{
 		if (m_isWaitForViewProcessEnd)
 		{
 			return true;
 		}
-		if (m_compCutscene._0024myC())
+		if (m_compCutscene._0024MzC())
 		{
 			return true;
 		}
-		if (m_compProcessQueue._0024XDC())
+		if (m_compProcessQueue._0024SEC())
 		{
 			return true;
 		}
-		if (m_compSceneActionHandler._0024UAd())
+		if (m_compSceneActionHandler._0024VBd())
 		{
 			return true;
 		}
-		if (m_compEventPipe._0024NyC())
+		if (m_compEventPipe._0024ozC())
 		{
 			return true;
 		}

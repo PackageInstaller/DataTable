@@ -27,52 +27,52 @@ public class DramaCameraFade : DramaBase
 
 	private static readonly string msFadeRes = "";
 
-	public override bool TryGet(string _1, ref int _1)
+	public override bool TryGet(string p1, ref int p2)
 	{
-		if (_1 != null && _1 == "mode")
+		if (p1 != null && p1 == "mode")
 		{
-			_1 = miFadeType;
+			p2 = miFadeType;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override bool TryGet(string _1, ref float _1)
+	public override bool TryGet(string p1, ref float p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "duration":
-			_1 = mfFadeDurationTime;
+			p2 = mfFadeDurationTime;
 			return true;
 		case "start":
-			_1 = mfFadeStartTime;
+			p2 = mfFadeStartTime;
 			return true;
 		default:
-			return base.TryGet(_1, ref _1);
+			return base.TryGet(p1, ref p2);
 		}
 	}
 
-	public override void Set(string _1, int _1)
+	public override void Set(string p1, int p2)
 	{
-		if (_1 != null && _1 == "mode")
+		if (p1 != null && p1 == "mode")
 		{
-			miFadeType = _1;
+			miFadeType = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
-	public override void Set(string _1, float _1)
+	public override void Set(string p1, float p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "duration":
-			mfFadeDurationTime = _1;
+			mfFadeDurationTime = p2;
 			break;
 		case "start":
-			mfFadeStartTime = _1;
+			mfFadeStartTime = p2;
 			break;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -81,19 +81,19 @@ public class DramaCameraFade : DramaBase
 		return true;
 	}
 
-	public override bool SetDataFromActionProcess(ActionProcess _1)
+	public override bool SetDataFromActionProcess(ActionProcess p1)
 	{
-		ActionProcessCameraFade actionProcessCameraFade = (ActionProcessCameraFade)_1;
+		ActionProcessCameraFade actionProcessCameraFade = (ActionProcessCameraFade)p1;
 		Set("start", actionProcessCameraFade.m_start);
 		Set("duration", actionProcessCameraFade.m_duration);
 		Set("mode", actionProcessCameraFade.m_mode);
-		return base.SetDataFromActionProcess(_1);
+		return base.SetDataFromActionProcess(p1);
 	}
 
 	protected override void OnStart()
 	{
 		mFadeImg = Object.FindObjectOfType<Image>();
-		mFadeImg.gameObject.SetActiveSafely(_1: false);
+		mFadeImg.gameObject.SetActiveSafely(p2: false);
 		Fade((E_FadeType)miFadeType);
 		base.OnStart();
 	}
@@ -116,10 +116,10 @@ public class DramaCameraFade : DramaBase
 		base.Stop();
 	}
 
-	private void Fade(E_FadeType _1)
+	private void Fade(E_FadeType p1)
 	{
-		mFadeImg.gameObject.SetActiveSafely(_1: true);
-		switch (_1)
+		mFadeImg.gameObject.SetActiveSafely(p2: true);
+		switch (p1)
 		{
 		case E_FadeType.E_BLACK:
 			mFadeImg.color = new Color(0f, 0f, 0f, 0f);
@@ -139,7 +139,7 @@ public class DramaCameraFade : DramaBase
 
 	private void OnSequenceEnd()
 	{
-		mFadeImg.gameObject.SetActiveSafely(_1: false);
+		mFadeImg.gameObject.SetActiveSafely(p2: false);
 		mbCheckEnd = true;
 	}
 }

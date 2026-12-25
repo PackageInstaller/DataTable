@@ -93,9 +93,9 @@ public class RiftUnrealSeaLevelItemUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_rewardRoot.transform);
-		PrefabControllerCreater.CreateAllControllers(gameObject);
-		gameObject.SetActiveSafely(_1: false);
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_rewardRoot.transform);
+		PrefabControllerCreater.CreateAllControllers(p);
+		p.SetActiveSafely(p2: false);
 	}
 
 	public void Init()
@@ -121,32 +121,32 @@ public class RiftUnrealSeaLevelItemUIController : UIControllerBase
 		m_gotTipList.AddRange(m_gotTipRoot.GetChildren());
 	}
 
-	public void UpdateLevelItem(int _1, int _1, int _1, int _1)
+	public void UpdateLevelItem(int p1, int p2, int p3, int p4)
 	{
-		m_activityId = _1;
-		m_riftUnrealSeaId = _1;
-		m_chapterId = _1;
-		m_levelId = _1;
-		m_isComp = GameStaticVar.gamePlayer._0024RWD(m_levelId);
-		m_buffRoot.SetActiveSafely(_1: false);
-		m_achievementRoot.SetActiveSafely(_1: false);
-		m_energyRoot.SetActiveSafely(_1: false);
-		m_levelText.SetActiveSafely(_1: false);
-		m_passObj.SetActiveSafely(_1: false);
-		m_perfectOBj.SetActiveSafely(_1: false);
-		m_sweepButton.SetActiveSafely(_1: false);
+		m_activityId = p1;
+		m_riftUnrealSeaId = p2;
+		m_chapterId = p3;
+		m_levelId = p4;
+		m_isComp = GameStaticVar.gamePlayer._0024TXD(m_levelId);
+		m_buffRoot.SetActiveSafely(p2: false);
+		m_achievementRoot.SetActiveSafely(p2: false);
+		m_energyRoot.SetActiveSafely(p2: false);
+		m_levelText.SetActiveSafely(p2: false);
+		m_passObj.SetActiveSafely(p2: false);
+		m_perfectOBj.SetActiveSafely(p2: false);
+		m_sweepButton.SetActiveSafely(p2: false);
 		m_itemPool.Deactive();
 		foreach (GameObject gotTip in m_gotTipList)
 		{
-			gotTip.SetActiveSafely(_1: false);
+			gotTip.SetActiveSafely(p2: false);
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
-		ConfigDataRiftSectionExtInfo configDataRiftSectionExtInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionExtInfo(_1);
-		ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(p1);
+		ConfigDataRiftSectionExtInfo configDataRiftSectionExtInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionExtInfo(p4);
+		ConfigDataRiftSectionInfo configDataRiftSectionInfo = ConfigDataLoader.Instance.GetConfigDataRiftSectionInfo(p4);
 		List<ItemInfo> list = new List<ItemInfo>();
 		UIUtility.AddItemInfoToListByDropGroup(configDataRiftSectionInfo.FirstRewardDropId, list);
-		int _2 = 0;
-		m_isUnlock = RiftUnrealSeaUtil.IsLevelUnlock(_1, out _2);
+		int p5 = 0;
+		m_isUnlock = RiftUnrealSeaUtil.IsLevelUnlock(p4, out p5);
 		m_lockStateCtrl.SetToUIStateExtra(m_isUnlock ? "Normal" : "Lock");
 		if (m_isUnlock)
 		{
@@ -154,9 +154,9 @@ public class RiftUnrealSeaLevelItemUIController : UIControllerBase
 			{
 				ConfigDataRiftLevelInfo configDataRiftLevelInfo = ConfigDataLoader.Instance.GetConfigDataRiftLevelInfo(configDataRiftSectionInfo.RiftLevelId);
 				ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataRiftLevelInfo.BattleSceneId);
-				m_levelText.SetActiveSafely(_1: true);
-				m_levelText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelFormat), configDataBattleSceneInfo.DefaultNpcLevel));
-				m_energyRoot.SetActiveSafely(_1: true);
+				m_levelText.SetActiveSafely(p2: true);
+				m_levelText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelFormat), configDataBattleSceneInfo.DefaultNpcLevel));
+				m_energyRoot.SetActiveSafely(p2: true);
 				m_energyText.SetTextSafely((!m_isComp) ? configDataRiftLevelInfo.FirstEnergySuccess : 0);
 				int count = configDataBattleSceneInfo.BattleAchievementIds.Count;
 				int num = 0;
@@ -164,23 +164,23 @@ public class RiftUnrealSeaLevelItemUIController : UIControllerBase
 				{
 					foreach (int battleAchievementId in configDataBattleSceneInfo.BattleAchievementIds)
 					{
-						if (GameStaticVar.gamePlayer._0024wJd(battleAchievementId))
+						if (GameStaticVar.gamePlayer._0024yKd(battleAchievementId))
 						{
 							num++;
 						}
 					}
-					m_achievementRoot.SetActiveSafely(_1: true);
+					m_achievementRoot.SetActiveSafely(p2: true);
 					m_achievementCountText.SetTextSafely($"{num}/{count}");
 				}
 				if (m_isComp)
 				{
 					if (count > num)
 					{
-						m_passObj.SetActiveSafely(_1: true);
+						m_passObj.SetActiveSafely(p2: true);
 					}
 					else
 					{
-						m_perfectOBj.SetActiveSafely(_1: true);
+						m_perfectOBj.SetActiveSafely(p2: true);
 					}
 				}
 			}
@@ -200,16 +200,16 @@ public class RiftUnrealSeaLevelItemUIController : UIControllerBase
 					GameObject gameObject = (m_rewardDummyList.IsIndexValid(num2) ? m_rewardDummyList.get_Item(num2) : null);
 					if (gameObject != null)
 					{
-						bool _3 = false;
-						CommonItemIconUIController commonItemIconUIController = m_itemPool.Allocate(out _3, gameObject);
-						if (_3)
+						bool p6 = false;
+						CommonItemIconUIController commonItemIconUIController = m_itemPool.Allocate(out p6, gameObject);
+						if (p6)
 						{
 							commonItemIconUIController.RegisterDefaultItemClick();
 						}
 						commonItemIconUIController.SetItemInfo(item);
 						if (m_isComp)
 						{
-							(m_gotTipList.IsIndexValid(num2) ? m_gotTipList.get_Item(num2) : null).SetActiveSafely(_1: true);
+							(m_gotTipList.IsIndexValid(num2) ? m_gotTipList.get_Item(num2) : null).SetActiveSafely(p2: true);
 						}
 					}
 					num2++;
@@ -217,10 +217,10 @@ public class RiftUnrealSeaLevelItemUIController : UIControllerBase
 				return;
 			}
 		}
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelLockTip);
-		if (_2 == 3318)
+		string p7 = ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelLockTip);
+		if (p5 == 3318)
 		{
-			DateTime dateTime = iLBOperationalActivityBase._0024RIe();
+			DateTime dateTime = iLBOperationalActivityBase._0024Gke();
 			DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 			DateTime dateTime2 = dateTime.AddDays(configDataRiftSectionExtInfo.DaysSinceActivity);
 			if (currServerTime.Date < dateTime2.Date)
@@ -228,11 +228,11 @@ public class RiftUnrealSeaLevelItemUIController : UIControllerBase
 				int days = (dateTime2.Date - currServerTime.Date).Days;
 				if (days > 0)
 				{
-					text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days);
+					p7 = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityUnLockAfterDays), days);
 				}
 			}
 		}
-		m_lockText.SetTextSafely(text);
+		m_lockText.SetTextSafely(p7);
 	}
 
 	public void ShowAchievementUITask()
@@ -246,12 +246,12 @@ public class RiftUnrealSeaLevelItemUIController : UIControllerBase
 		}
 	}
 
-	public bool UpdateRedPoint(bool _1)
+	public bool UpdateRedPoint(bool p1)
 	{
-		m_redMark.SetActiveSafely(_1: false);
+		m_redMark.SetActiveSafely(p2: false);
 		if (!m_isComp)
 		{
-			m_redMark.SetActiveSafely(_1: true);
+			m_redMark.SetActiveSafely(p2: true);
 			return true;
 		}
 		return false;

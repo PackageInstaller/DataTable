@@ -46,28 +46,28 @@ public class TianDiJiUIController : UIControllerBase
 		m_shenMoItemCtrl.EventOnButtonClick += OnItemClick;
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		string text = (_1 ? "Show" : "Close");
+		string text = (p1 ? "Show" : "Close");
 		if (m_mainStateCtrl.GetUIStateDescByName(text) == null)
 		{
 			return null;
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, text, false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, text, p3: false, p4: true));
 	}
 
 	public void UpdatePanel()
 	{
 		m_yiJianLuItemCtrl.UpdateItem(TianDiCollectFunType.TianDiCollectFunType_SwordCompetition, YiJianLuHelper.HasNewChapter(), YiJianLuHelper.GetProcess(), YiJianLuHelper.HasYongBing());
-		m_xunTianJiItemCtrl.UpdateItem(TianDiCollectFunType.TianDiCollectFunType_XunTianJi, XunTianJiEnterUITask.HasNewChapter(), XunTianJiEnterUITask.GetProcess(), _1: false);
-		m_shenMoItemCtrl.UpdateItem(TianDiCollectFunType.TianDiCollectFunType_GodDemonStory, _1: false, ShenMoBookEntryUITask.GetProcess(), _1: false);
+		m_xunTianJiItemCtrl.UpdateItem(TianDiCollectFunType.TianDiCollectFunType_XunTianJi, XunTianJiEnterUITask.HasNewChapter(), XunTianJiEnterUITask.GetProcess(), p4: false);
+		m_shenMoItemCtrl.UpdateItem(TianDiCollectFunType.TianDiCollectFunType_GodDemonStory, p2: false, ShenMoBookEntryUITask.GetProcess(), p4: false);
 	}
 
-	private void OnItemClick(TianDiCollectFunType _1)
+	private void OnItemClick(TianDiCollectFunType p1)
 	{
 		if (EventOnItemClick != null)
 		{
-			EventOnItemClick(_1);
+			EventOnItemClick(p1);
 		}
 	}
 }

@@ -10,7 +10,7 @@ public abstract class HomeDataSectionBase : DataSection
 	protected readonly List<HomeBuilding> m_homeBuildings = new List<HomeBuilding>();
 
 	[CompilerGenerated]
-	private bool _0024Otb;
+	private bool _0024lTb;
 
 	public readonly Dictionary<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> m_custsomizeObjectInfos = new Dictionary<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo>();
 
@@ -31,16 +31,16 @@ public abstract class HomeDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024Otb;
+			return _0024lTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Otb = value;
+			_0024lTb = value;
 		}
 	}
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_Home;
 	}
@@ -56,25 +56,25 @@ public abstract class HomeDataSectionBase : DataSection
 		m_unlockedAutoFoods.Clear();
 	}
 
-	public void _0024Xvc(HomeBuilding _1)
+	public void _0024Swc(HomeBuilding p1)
 	{
-		if (!m_homeBuildings.Contains(_1))
+		if (!m_homeBuildings.Contains(p1))
 		{
-			_1.RegisterUpdateEvent(() =>
+			p1.RegisterUpdateEvent(() =>
 			{
-				_0024uGd();
+				_0024wHd();
 			});
-			m_homeBuildings.Add(_1);
+			m_homeBuildings.Add(p1);
 		}
 	}
 
-	public List<HomeBuilding> _0024yvc()
+	public List<HomeBuilding> _0024twc()
 	{
 		return m_homeBuildings;
 	}
 
-	private void _0024Yvc()
+	private void _0024Twc()
 	{
-		_0024uGd();
+		_0024wHd();
 	}
 }

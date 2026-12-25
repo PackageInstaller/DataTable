@@ -58,19 +58,19 @@ public class HuanShouListHeadItemUIController : UIControllerBase
 
 	public event Action<HuanShouListHeadItemUIController> EventOnClick;
 
-	public void ShowItem(SBSectHuanShouPrefabInstance _1, int _1 = 0, HuanShouListUITask.E_HuanShouType _1 = HuanShouListUITask.E_HuanShouType.List)
+	public void ShowItem(SBSectHuanShouPrefabInstance p1, int p2 = 0, HuanShouListUITask.E_HuanShouType p3 = HuanShouListUITask.E_HuanShouType.List)
 	{
-		m_huanShouInfo = _1;
-		m_index = _1;
-		m_uiType = _1;
-		m_huanShouConf = ((m_huanShouInfo != null) ? ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(m_huanShouInfo._0024qme()) : null);
-		m_huanShouPlateConf = ((m_huanShouInfo != null) ? ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(m_huanShouInfo._0024rme()) : null);
+		m_huanShouInfo = p1;
+		m_index = p2;
+		m_uiType = p3;
+		m_huanShouConf = ((m_huanShouInfo != null) ? ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(m_huanShouInfo._0024fNe()) : null);
+		m_huanShouPlateConf = ((m_huanShouInfo != null) ? ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(m_huanShouInfo._0024gNe()) : null);
 		ShowInternal();
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectImage.SetActiveSafely(_1);
+		m_selectImage.SetActiveSafely(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -89,13 +89,13 @@ public class HuanShouListHeadItemUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		SetSelect(_1: false);
-		m_choDummy.SetActiveSafely(_1: false);
+		SetSelect(p1: false);
+		m_choDummy.SetActiveSafely(p2: false);
 		if (m_huanShouConf == null)
 		{
 			m_state.SetToUIStateExtra("Available");
 			m_levelText.text = "+";
-			m_bufGroup.SetActiveSafely(_1: false);
+			m_bufGroup.SetActiveSafely(p2: false);
 			m_planText.text = "";
 			return;
 		}
@@ -106,18 +106,18 @@ public class HuanShouListHeadItemUIController : UIControllerBase
 		if (m_huanShouPlateConf != null)
 		{
 			m_image.sprite = AssetUtility.GetSprite(m_huanShouPlateConf.Icon);
-			m_bufGroup.SetActiveSafely(_1: true);
+			m_bufGroup.SetActiveSafely(p2: true);
 			ShowPlate();
-			m_plateDummy.SetActiveSafely(_1: true);
+			m_plateDummy.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_bufGroup.SetActiveSafely(_1: false);
-			m_plateDummy.SetActiveSafely(_1: false);
+			m_bufGroup.SetActiveSafely(p2: false);
+			m_plateDummy.SetActiveSafely(p2: false);
 		}
-		m_planText.text = HuanShouUtils.GetPrefabName(m_huanShouInfo._0024Pme(), m_huanShouInfo._0024yhc());
-		m_levelText.text = m_huanShouInfo._0024Sme().ToString();
-		m_choDummy.SetActiveSafely(_1: false);
+		m_planText.text = HuanShouUtils.GetPrefabName(m_huanShouInfo._0024ENe(), m_huanShouInfo._0024mic());
+		m_levelText.text = m_huanShouInfo._0024HNe().ToString();
+		m_choDummy.SetActiveSafely(p2: false);
 		if (m_uiType == HuanShouListUITask.E_HuanShouType.Save)
 		{
 			m_choDummy.SetActiveSafely(HuanShouSaveUITask.m_tuplesInfo.Contains(m_huanShouInfo));
@@ -136,7 +136,7 @@ public class HuanShouListHeadItemUIController : UIControllerBase
 			m_plateCtrl = HuanShouPlateUIController.CreateItemIcon(m_plateDummy, m_huanShouPlateConf);
 		}
 		m_preHuanPlateId = m_huanShouPlateConf.ID;
-		SBSectHuanShouCrystalPlanInfo valueSafely = GameStaticVar.gamePlayer._0024ude().GetValueSafely(m_huanShouInfo._0024Qme());
-		m_plateCtrl.ShowView(valueSafely, _1: false);
+		SBSectHuanShouCrystalPlanInfo valueSafely = GameStaticVar.gamePlayer._0024CEe().GetValueSafely(m_huanShouInfo._0024FNe());
+		m_plateCtrl.ShowView(valueSafely, p2: false);
 	}
 }

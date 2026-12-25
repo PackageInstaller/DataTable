@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class UnRealSeaManualUITask_V3(string _1) : UITask(typeof(UnRealSeaManualUITask_V3).Name)
+public sealed class UnRealSeaManualUITask_V3(string p1) : UITask(typeof(UnRealSeaManualUITask_V3).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -43,12 +43,12 @@ public sealed class UnRealSeaManualUITask_V3(string _1) : UITask(typeof(UnRealSe
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static UnRealSeaManualUITask_V3 StartUITask(int _1, int _1, UIIntent _1, Action _1 = null)
+	public static UnRealSeaManualUITask_V3 StartUITask(int p1, int p2, UIIntent p3, Action p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(UnRealSeaManualUITask_V3).Name);
-		uIIntentReturnable.SetParam("ActivityID", _1);
-		uIIntentReturnable.SetParam("SeaInfoID", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is UnRealSeaManualUITask_V3 result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, typeof(UnRealSeaManualUITask_V3).Name);
+		uIIntentReturnable.SetParam("ActivityID", p1);
+		uIIntentReturnable.SetParam("SeaInfoID", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4) is UnRealSeaManualUITask_V3 result))
 		{
 			Debug.LogError("start UnRealSeaManualUITask_V3 error! ");
 			return null;
@@ -56,12 +56,12 @@ public sealed class UnRealSeaManualUITask_V3(string _1) : UITask(typeof(UnRealSe
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		InitIntent(_1);
+		InitIntent(p1);
 		RegisterEvent();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -76,19 +76,19 @@ public sealed class UnRealSeaManualUITask_V3(string _1) : UITask(typeof(UnRealSe
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		InitIntent(_1);
+		InitIntent(p1);
 		RegisterEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		InitIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		InitIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -116,12 +116,12 @@ public sealed class UnRealSeaManualUITask_V3(string _1) : UITask(typeof(UnRealSe
 		AutomationInitUIControllers();
 	}
 
-	private void InitIntent(UIIntent _1)
+	private void InitIntent(UIIntent p1)
 	{
 		int num = 1;
-		if (_1 is UIIntentCustom uIIntentCustom && uIIntentCustom.TryGetParam("ActivityID", out var _2))
+		if (p1 is UIIntentCustom uIIntentCustom && uIIntentCustom.TryGetParam("ActivityID", out var p2))
 		{
-			num = (int)_2;
+			num = (int)p2;
 		}
 		foreach (KeyValuePair<int, ConfigDataUnrealSeaSetting> item in ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaSetting())
 		{
@@ -168,7 +168,7 @@ public sealed class UnRealSeaManualUITask_V3(string _1) : UITask(typeof(UnRealSe
 		base.ClearAllContextAndRes();
 	}
 
-	public void OnUnrealSeaBattleSweepAck(int _1, int _1, List<BagItem> _1)
+	public void OnUnrealSeaBattleSweepAck(int p1, int p2, List<BagItem> p3)
 	{
 		if ((bool)m_mainCtrl)
 		{
@@ -179,9 +179,9 @@ public sealed class UnRealSeaManualUITask_V3(string _1) : UITask(typeof(UnRealSe
 	public bool IsFirstEnter()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (m_Cfg != null && !projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSea, m_Cfg.ActivityID))
+		if (m_Cfg != null && !projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_UnrealSea, m_Cfg.ActivityID))
 		{
-			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSea, m_Cfg.ActivityID);
+			projectUPlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_UnrealSea, m_Cfg.ActivityID);
 			return true;
 		}
 		return false;
@@ -220,47 +220,47 @@ public sealed class UnRealSeaManualUITask_V3(string _1) : UITask(typeof(UnRealSe
 
 	public void ShowUI()
 	{
-		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: true);
+		UIProcess p = m_mainCtrl.CreateUIProcess(p1: true);
 		UIIntentCustom uIIntentCustom = CurrentIntent as UIIntentCustom;
-		if (uIIntentCustom.TryGetParam("SeaInfoID", out var ))
+		if (uIIntentCustom.TryGetParam("SeaInfoID", out var p2))
 		{
 			uIIntentCustom.RemoveParam("SeaInfoID");
-			m_mainCtrl.Show((int));
+			m_mainCtrl.Show((int)p2);
 		}
 		else
 		{
 			m_mainCtrl.Show();
 		}
-		int dayOfYear = UnnaturalTimeCalculator._0024vMb(m_playerContext.GetCurrServerTime()).DayOfYear;
-		if (!m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
+		int dayOfYear = UnnaturalTimeCalculator._0024bNb(m_playerContext.GetCurrServerTime()).DayOfYear;
+		if (!m_playerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
 		{
-			m_playerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
-			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
+			m_playerContext.GamePlayer._0024yaD(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
+			m_playerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
 		}
-		DelayPlayProcess(uIProcess, 0uL);
+		DelayPlayProcess(p, 0uL);
 	}
 
 	protected override void PostUpdateView()
 	{
 	}
 
-	public static bool HasCanStartLevel(int _1)
+	public static bool HasCanStartLevel(int p1)
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(_1);
+		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(p1);
 		if (activityInfo == null)
 		{
 			return false;
 		}
-		if (!activityInfo._0024VIe(currServerTime) || activityInfo._0024uIe(currServerTime))
+		if (!activityInfo._0024Kke(currServerTime) || activityInfo._0024jke(currServerTime))
 		{
 			return false;
 		}
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = null;
 		foreach (KeyValuePair<int, ConfigDataUnrealSeaSetting> item in ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaSetting())
 		{
-			if (item.Value.ActivityID == _1)
+			if (item.Value.ActivityID == p1)
 			{
 				configDataUnrealSeaSetting = item.Value;
 				break;
@@ -270,12 +270,12 @@ public sealed class UnRealSeaManualUITask_V3(string _1) : UITask(typeof(UnRealSe
 		{
 			return false;
 		}
-		int num = playerContext.GamePlayer._0024UzD(_1);
+		int num = playerContext.GamePlayer._0024Wae(p1);
 		int num2 = 0;
 		for (int i = configDataUnrealSeaSetting.RewardStartID; i <= configDataUnrealSeaSetting.RewardEndID; i++)
 		{
 			ConfigDataUnrealSeaStarRewardInfo configDataUnrealSeaStarRewardInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaStarRewardInfo(i);
-			if (configDataUnrealSeaStarRewardInfo != null && num >= configDataUnrealSeaStarRewardInfo.StarCount && !playerContext.GamePlayer._0024TzD(i))
+			if (configDataUnrealSeaStarRewardInfo != null && num >= configDataUnrealSeaStarRewardInfo.StarCount && !playerContext.GamePlayer._0024Vae(i))
 			{
 				return true;
 			}
@@ -284,16 +284,16 @@ public sealed class UnRealSeaManualUITask_V3(string _1) : UITask(typeof(UnRealSe
 				num2 = configDataUnrealSeaStarRewardInfo.StarCount;
 			}
 		}
-		bool flag = !playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, UnnaturalTimeCalculator._0024vMb(playerContext.GetCurrServerTime()).DayOfYear);
+		bool flag = !playerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_UnrealSeaStarReward, UnnaturalTimeCalculator._0024bNb(playerContext.GetCurrServerTime()).DayOfYear);
 		bool flag2 = num < num2;
-		if ((flag & flag2) && !OperateActivityUIUtil.IsPastActivity(_1))
+		if ((flag & flag2) && !OperateActivityUIUtil.IsPastActivity(p1))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	private void OnClose(UIControllerBase _1)
+	private void OnClose(UIControllerBase p1)
 	{
 		Pause();
 		ReturnPrevUITask();

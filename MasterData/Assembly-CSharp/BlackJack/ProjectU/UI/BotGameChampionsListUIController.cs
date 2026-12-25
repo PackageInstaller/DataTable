@@ -45,7 +45,7 @@ public class BotGameChampionsListUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_playerItemObj.SetActiveSafely(_1: false);
+		m_playerItemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_playerItemObj);
 		GameObjectUtility.AddControllerToGameObject<BotGameChampionsPlayerInfoUIController>(m_playerItemObj);
 		m_easyObjectPool.GetPoolInfoByName("ChampionList").prefab = m_playerItemObj;
@@ -53,17 +53,17 @@ public class BotGameChampionsListUIController : UIControllerBase
 		m_easyObjectPool.CreatePools();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("ChampionList" != _1))
+		if (!("ChampionList" != p1))
 		{
-			BotGameChampionsPlayerInfoUIController component = _1.GetComponent<BotGameChampionsPlayerInfoUIController>();
+			BotGameChampionsPlayerInfoUIController component = p2.GetComponent<BotGameChampionsPlayerInfoUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnItemNeedFill);
 			component.EventOnPlayerCharBtnClick += OnUIItemCharBtnClick;
@@ -71,45 +71,45 @@ public class BotGameChampionsListUIController : UIControllerBase
 		}
 	}
 
-	protected void OnItemNeedFill(UIControllerBase _1)
+	protected void OnItemNeedFill(UIControllerBase p1)
 	{
-		BotGameChampionsPlayerInfoUIController botGameChampionsPlayerInfoUIController = _1 as BotGameChampionsPlayerInfoUIController;
+		BotGameChampionsPlayerInfoUIController botGameChampionsPlayerInfoUIController = p1 as BotGameChampionsPlayerInfoUIController;
 		if (!(botGameChampionsPlayerInfoUIController == null))
 		{
-			BotGameChampionRedisInfo botGameChampionRedisInfo = null;
+			BotGameChampionRedisInfo p2 = null;
 			if (m_championList.Count > botGameChampionsPlayerInfoUIController.ItemIndex)
 			{
-				botGameChampionRedisInfo = m_championList.get_Item(botGameChampionsPlayerInfoUIController.ItemIndex);
+				p2 = m_championList.get_Item(botGameChampionsPlayerInfoUIController.ItemIndex);
 			}
-			int num = 0;
+			int p3 = 0;
 			if (m_consecutiveWinCounts != null && m_consecutiveWinCounts.Count > botGameChampionsPlayerInfoUIController.ItemIndex)
 			{
-				num = m_consecutiveWinCounts.get_Item(botGameChampionsPlayerInfoUIController.ItemIndex);
+				p3 = m_consecutiveWinCounts.get_Item(botGameChampionsPlayerInfoUIController.ItemIndex);
 			}
-			botGameChampionsPlayerInfoUIController.UpdateItem(botGameChampionRedisInfo, num);
+			botGameChampionsPlayerInfoUIController.UpdateItem(p2, p3);
 		}
 	}
 
-	protected void OnUIItemCharBtnClick(int _1)
+	protected void OnUIItemCharBtnClick(int p1)
 	{
 		if (EventOnPlayerCharBtnClick != null)
 		{
-			EventOnPlayerCharBtnClick(_1);
+			EventOnPlayerCharBtnClick(p1);
 		}
 	}
 
-	protected void OnUIItemFormationBtnClick(BotGameChampionRedisInfo _1)
+	protected void OnUIItemFormationBtnClick(BotGameChampionRedisInfo p1)
 	{
-		EventOnFormationBtnClick?.Invoke(_1);
+		EventOnFormationBtnClick?.Invoke(p1);
 	}
 
-	public void UpdateView(List<BotGameChampionRedisInfo> _1, List<int> _1)
+	public void UpdateView(List<BotGameChampionRedisInfo> p1, List<int> p2)
 	{
-		m_championList = _1;
-		m_consecutiveWinCounts = _1;
+		m_championList = p1;
+		m_consecutiveWinCounts = p2;
 		m_scrollView.totalCount = m_championList.Count + 3;
 		m_scrollView.RefillCells();
-		bool flag = BotGameUtility.IsOldWorldMode(GameStaticVar.gamePlayer._0024UkD().EntryId);
-		m_gameModeTagObj.SetActiveSafely(flag);
+		bool p3 = BotGameUtility.IsOldWorldMode(GameStaticVar.gamePlayer._0024WlD().EntryId);
+		m_gameModeTagObj.SetActiveSafely(p3);
 	}
 }

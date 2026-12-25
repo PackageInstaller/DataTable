@@ -16,61 +16,61 @@ public static class CommonLogicUtil
 
 	public static int GetCurCampId()
 	{
-		int result = GameStaticVar.gamePlayer._0024VlD(CampType.CampType_Normal);
-		int  = 0;
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_DiyMap, _1: false) && GameStaticVar.gamePlayer._0024YlD() != 0)
+		int result = GameStaticVar.gamePlayer._0024XmD(CampType.CampType_Normal);
+		int p = 0;
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_DiyMap, p2: false) && GameStaticVar.gamePlayer._0024AMD() != 0)
 		{
-			result = GameStaticVar.gamePlayer._0024YlD();
+			result = GameStaticVar.gamePlayer._0024AMD();
 		}
-		if (GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_OperationalActivity, out ))
+		if (GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_OperationalActivity, out p))
 		{
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_SpringFestival);
-			if (FestivalUtility.IsOpen() && activityInfo._0024QIe().OperationalActivityParms.Count > 0)
+			if (FestivalUtility.IsOpen() && activityInfo._0024Fke().OperationalActivityParms.Count > 0)
 			{
-				result = activityInfo._0024QIe().OperationalActivityParms.get_Item(0).P1;
+				result = activityInfo._0024Fke().OperationalActivityParms.get_Item(0).P1;
 			}
 		}
 		return result;
 	}
 
-	public static long GetTimeStamp(DateTime _1)
+	public static long GetTimeStamp(DateTime p1)
 	{
 		DateTime dateTime = TimeZone.CurrentTimeZone.ToLocalTime(new DateTime(1970, 1, 1));
-		return (long)(_1 - dateTime).TotalSeconds;
+		return (long)(p1 - dateTime).TotalSeconds;
 	}
 
-	public static void ConvertItemsToBagItemBase(List<ItemInfo> _1, out List<BagItem> _1, int _1 = 1)
+	public static void ConvertItemsToBagItemBase(List<ItemInfo> p1, out List<BagItem> p2, int p3 = 1)
 	{
-		_1 = new List<BagItem>();
-		if (_1 == null)
+		p2 = new List<BagItem>();
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (ItemInfo item2 in _1)
+		foreach (ItemInfo item2 in p1)
 		{
-			BagItem item = new BagItem(item2.ItemType, item2.ItemId, item2.Count * _1);
-			_1.Add(item);
+			BagItem item = new BagItem(item2.ItemType, item2.ItemId, item2.Count * p3);
+			p2.Add(item);
 		}
 	}
 
-	public static void ConvertDropIdToBagItemBase(int _1, out List<BagItem> _1)
+	public static void ConvertDropIdToBagItemBase(int p1, out List<BagItem> p2)
 	{
-		_1 = new List<BagItem>();
-		ConvertDropIdToBagItemBaseImp(_1, _1);
+		p2 = new List<BagItem>();
+		ConvertDropIdToBagItemBaseImp(p1, p2);
 	}
 
-	public static void CovertDropIdsToBagItem(IEnumerable<int> _1, List<BagItem> _1)
+	public static void CovertDropIdsToBagItem(IEnumerable<int> p1, List<BagItem> p2)
 	{
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			ConvertDropIdToBagItemBaseImp(item, _1, _1: false);
+			ConvertDropIdToBagItemBaseImp(item, p2, p3: false);
 		}
-		_1.Sort(UIUtility.OnBagItemSort);
+		p2.Sort(UIUtility.OnBagItemSort);
 	}
 
-	public static void ConvertDropIdToBagItemBaseImp(int _1, List<BagItem> _1, bool _1 = true)
+	public static void ConvertDropIdToBagItemBaseImp(int p1, List<BagItem> p2, bool p3 = true)
 	{
-		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(_1);
+		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(p1);
 		if (configDataDropGroupInfo == null)
 		{
 			return;
@@ -79,29 +79,29 @@ public static class CommonLogicUtil
 		m_hideCountItems.Clear();
 		if (configDataDropGroupInfo.ShowItems == null || configDataDropGroupInfo.ShowItems.Count == 0)
 		{
-			GetRandomDropItems(configDataDropGroupInfo.RandomDropIds, _1);
-			GetDropItems(configDataDropGroupInfo.ConstantDropIds, _1);
+			GetRandomDropItems(configDataDropGroupInfo.RandomDropIds, p2);
+			GetDropItems(configDataDropGroupInfo.ConstantDropIds, p2);
 		}
 		else
 		{
 			foreach (ItemInfo showItem in configDataDropGroupInfo.ShowItems)
 			{
-				BagItem bagItem = new BagItem(showItem.ItemType, showItem.ItemId, showItem.Count);
-				AddItem(_1, bagItem);
+				BagItem p4 = new BagItem(showItem.ItemType, showItem.ItemId, showItem.Count);
+				AddItem(p2, p4);
 			}
 		}
-		if (_1)
+		if (p3)
 		{
-			_1.Sort(UIUtility.OnBagItemSort);
+			p2.Sort(UIUtility.OnBagItemSort);
 		}
-		ResetItemsCount(_1);
+		ResetItemsCount(p2);
 		m_randomItems.Clear();
 		m_hideCountItems.Clear();
 	}
 
-	public static void GetRandomDropItems(List<int> _1, List<BagItem> _1)
+	public static void GetRandomDropItems(List<int> p1, List<BagItem> p2)
 	{
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataRandomDropRewardInfo configDataRandomDropRewardInfo = ConfigDataLoader.Instance.GetConfigDataRandomDropRewardInfo(item);
 			if (configDataRandomDropRewardInfo == null)
@@ -110,15 +110,15 @@ public static class CommonLogicUtil
 			}
 			foreach (ItemInfo showItem in configDataRandomDropRewardInfo.ShowItems)
 			{
-				BagItem bagItem = new BagItem(showItem.ItemType, showItem.ItemId, showItem.Count);
-				AddItem(_1, bagItem);
+				BagItem p3 = new BagItem(showItem.ItemType, showItem.ItemId, showItem.Count);
+				AddItem(p2, p3);
 			}
 		}
 	}
 
-	public static void GetDropItems(List<int> _1, List<BagItem> _1)
+	public static void GetDropItems(List<int> p1, List<BagItem> p2)
 	{
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataDropRewardInfo configDataDropRewardInfo = ConfigDataLoader.Instance.GetConfigDataDropRewardInfo(item);
 			if (configDataDropRewardInfo == null)
@@ -129,56 +129,56 @@ public static class CommonLogicUtil
 			bool isHideCount = configDataDropRewardInfo.IsHideCount;
 			foreach (ItemInfo item2 in dropRewards)
 			{
-				int num = item2.Count;
+				int p3 = item2.Count;
 				if (isHideCount)
 				{
-					num = 0;
+					p3 = 0;
 				}
-				BagItem bagItem = new BagItem(item2.ItemType, item2.ItemId, num);
-				AddItem(_1, bagItem);
+				BagItem p4 = new BagItem(item2.ItemType, item2.ItemId, p3);
+				AddItem(p2, p4);
 			}
 		}
 	}
 
-	public static void AddItem(List<BagItem> _1, BagItem _1)
+	public static void AddItem(List<BagItem> p1, BagItem p2)
 	{
 		bool flag = false;
-		if (_1.m_count == -1 && !ContainInList(_1, m_randomItems))
+		if (p2.m_count == -1 && !ContainInList(p2, m_randomItems))
 		{
-			m_randomItems.Add(_1);
+			m_randomItems.Add(p2);
 		}
-		if (_1.m_count == 0 && !ContainInList(_1, m_hideCountItems))
+		if (p2.m_count == 0 && !ContainInList(p2, m_hideCountItems))
 		{
-			m_hideCountItems.Add(_1);
+			m_hideCountItems.Add(p2);
 		}
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p1)
 		{
-			if (item.m_itemId == _1.m_itemId && item.m_type == _1.m_type)
+			if (item.m_itemId == p2.m_itemId && item.m_type == p2.m_type)
 			{
-				item.m_count += _1.m_count;
+				item.m_count += p2.m_count;
 				flag = true;
 				break;
 			}
 		}
 		if (!flag)
 		{
-			_1.Add(_1);
+			p1.Add(p2);
 		}
 	}
 
-	private static bool ContainInList(BagItem _1, List<BagItem> _1)
+	private static bool ContainInList(BagItem p1, List<BagItem> p2)
 	{
-		if (_1 == null || _1 == null || _1.Count < 1)
+		if (p1 == null || p2 == null || p2.Count < 1)
 		{
 			return false;
 		}
-		BagItem bagItem = _1.Find((BagItem bagItem2) => bagItem2.m_itemId == _1.m_itemId && bagItem2.m_type == _1.m_type);
+		BagItem bagItem = p2.Find((BagItem bagItem2) => bagItem2.m_itemId == p1.m_itemId && bagItem2.m_type == p1.m_type);
 		return bagItem != null;
 	}
 
-	private static void ResetItemsCount(List<BagItem> _1)
+	private static void ResetItemsCount(List<BagItem> p1)
 	{
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p1)
 		{
 			if (ContainInList(item, m_randomItems) && (item.m_count > -1 || ContainInList(item, m_hideCountItems)))
 			{
@@ -191,10 +191,10 @@ public static class CommonLogicUtil
 		}
 	}
 
-	public static List<ConfigDataMissionInfo> GetReceivedMissionInfosByType(IEnumerable<int> _1, MissionType _1)
+	public static List<ConfigDataMissionInfo> GetReceivedMissionInfosByType(IEnumerable<int> p1, MissionType p2)
 	{
 		List<ConfigDataMissionInfo> list = new List<ConfigDataMissionInfo>();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item);
 			if (configDataMissionInfo != null)
@@ -205,7 +205,7 @@ public static class CommonLogicUtil
 		List<ConfigDataMissionInfo> list2 = new List<ConfigDataMissionInfo>();
 		foreach (ConfigDataMissionInfo item2 in list)
 		{
-			if (item2.MissionType == _1)
+			if (item2.MissionType == p2)
 			{
 				list2.Add(item2);
 			}
@@ -213,12 +213,12 @@ public static class CommonLogicUtil
 		return list2;
 	}
 
-	public static List<ILBGamePlayerProcessingMissionBase> FindProcessingCollectableMissionItems(List<ILBGamePlayerProcessingMissionBase> _1)
+	public static List<ILBGamePlayerProcessingMissionBase> FindProcessingCollectableMissionItems(List<ILBGamePlayerProcessingMissionBase> p1)
 	{
 		List<ILBGamePlayerProcessingMissionBase> list = new List<ILBGamePlayerProcessingMissionBase>();
-		foreach (ILBGamePlayerProcessingMissionBase item in _1)
+		foreach (ILBGamePlayerProcessingMissionBase item in p1)
 		{
-			if (item._0024tHe())
+			if (item._0024ije())
 			{
 				list.Add(item);
 			}
@@ -226,12 +226,12 @@ public static class CommonLogicUtil
 		return list;
 	}
 
-	public static List<ILBGamePlayerProcessingMissionBase> FindProcessingNonCollectableCompletMissionItems(List<ILBGamePlayerProcessingMissionBase> _1)
+	public static List<ILBGamePlayerProcessingMissionBase> FindProcessingNonCollectableCompletMissionItems(List<ILBGamePlayerProcessingMissionBase> p1)
 	{
 		List<ILBGamePlayerProcessingMissionBase> list = new List<ILBGamePlayerProcessingMissionBase>();
-		foreach (ILBGamePlayerProcessingMissionBase item in _1)
+		foreach (ILBGamePlayerProcessingMissionBase item in p1)
 		{
-			if (!item._0024tHe())
+			if (!item._0024ije())
 			{
 				list.Add(item);
 			}
@@ -239,14 +239,14 @@ public static class CommonLogicUtil
 		return list;
 	}
 
-	public static List<int> CheckAdventureWayPointEventBagFull(int _1)
+	public static List<int> CheckAdventureWayPointEventBagFull(int p1)
 	{
 		List<int> list = new List<int>();
-		ConvertDropIdToBagItemBase(_1, out var _2);
+		ConvertDropIdToBagItemBase(p1, out var p2);
 		List<int> pastActivityUnlockItemIdList = OperateActivityUIUtil.GetPastActivityUnlockItemIdList();
-		foreach (BagItem item in _2)
+		foreach (BagItem item in p2)
 		{
-			if (pastActivityUnlockItemIdList.Contains(item.m_itemId) && GameStaticVar.gamePlayer._0024GHD(item.m_type, item.m_itemId) <= GameStaticVar.gamePlayer._0024Qtd(item.m_itemId, item.m_type))
+			if (pastActivityUnlockItemIdList.Contains(item.m_itemId) && GameStaticVar.gamePlayer._0024IID(item.m_type, item.m_itemId) <= GameStaticVar.gamePlayer._0024Sud(item.m_itemId, item.m_type))
 			{
 				list.Add(item.m_itemId);
 			}

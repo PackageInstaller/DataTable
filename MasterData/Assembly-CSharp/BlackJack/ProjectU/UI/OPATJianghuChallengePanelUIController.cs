@@ -37,12 +37,12 @@ public class OPATJianghuChallengePanelUIController : UIControllerBase
 		m_story2Ctrl.EventOnRefreshRedPoint += OnRedPointRefresh;
 	}
 
-	public void UpdatePanel(ILBOperationalActivityBase _1)
+	public void UpdatePanel(ILBOperationalActivityBase p1)
 	{
-		List<ConfigDataCliqueChallengeSMatchChallengeInfo> list = GameStaticVar.gamePlayer._0024QOD();
+		List<ConfigDataCliqueChallengeSMatchChallengeInfo> list = GameStaticVar.gamePlayer._0024SPD();
 		if (list.Count > 0)
 		{
-			m_story1Ctrl.UpdateItem((int)list.get_Item(0).ChallengeCliqueType, list.get_Item(0), _1);
+			m_story1Ctrl.UpdateItem((int)list.get_Item(0).ChallengeCliqueType, list.get_Item(0), p1);
 		}
 		else
 		{
@@ -50,7 +50,7 @@ public class OPATJianghuChallengePanelUIController : UIControllerBase
 		}
 		if (list.Count > 1)
 		{
-			m_story2Ctrl.UpdateItem((int)list.get_Item(1).ChallengeCliqueType, list.get_Item(1), _1);
+			m_story2Ctrl.UpdateItem((int)list.get_Item(1).ChallengeCliqueType, list.get_Item(1), p1);
 		}
 		else
 		{

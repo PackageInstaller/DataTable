@@ -6,11 +6,11 @@ namespace ProjectU.LogicComp.DS.Client;
 
 public class TeamDataSection : TeamDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
-		TeamDataSectionNtf teamDataSectionNtf = _1 as TeamDataSectionNtf;
+		TeamDataSectionNtf teamDataSectionNtf = p1 as TeamDataSectionNtf;
 		ClearInitedData();
 		m_stayAtTeamFlag = teamDataSectionNtf.StayAtTeamFlag;
-		_0024Kcb((ushort)teamDataSectionNtf.Version, (ushort)teamDataSectionNtf.Version);
+		_0024PCb((ushort)teamDataSectionNtf.Version, (ushort)teamDataSectionNtf.Version);
 	}
 }

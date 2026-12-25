@@ -71,11 +71,11 @@ public class CaveRaidPrayUIController : UIControllerBase
 		m_pool.CreatePools();
 	}
 
-	public void UpdateView(MountainEventInfo _1)
+	public void UpdateView(MountainEventInfo p1)
 	{
 		m_heroImage.enabled = false;
-		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1.PrayBuffId);
-		m_buffText.text = ((configDataActorBufInfo != null) ? ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDescStrKey) : string.Empty);
+		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p1.PrayBuffId);
+		m_buffText.text = ((configDataActorBufInfo != null) ? ConfigDataUtils._0024Shb(configDataActorBufInfo.BuffDescStrKey) : string.Empty);
 		CollectActors();
 		m_scrollRect.totalCount = m_actorIdList.Count;
 		m_scrollRect.RefillCells();
@@ -86,21 +86,21 @@ public class CaveRaidPrayUIController : UIControllerBase
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	public void SelectActor(int _1)
+	public void SelectActor(int p1)
 	{
-		m_selectActorId = _1;
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		m_selectActorId = p1;
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo != null)
 		{
 			m_heroImage.enabled = true;
@@ -121,17 +121,17 @@ public class CaveRaidPrayUIController : UIControllerBase
 		m_scrollRect.RefillCells();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		CaveRaidActorUIController caveRaidActorUIController = GameObjectUtility.AddControllerToGameObject<CaveRaidActorUIController>(_1);
+		CaveRaidActorUIController caveRaidActorUIController = GameObjectUtility.AddControllerToGameObject<CaveRaidActorUIController>(p2);
 		caveRaidActorUIController.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(caveRaidActorUIController.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnItemNeedFill));
 		caveRaidActorUIController.actionOnClicked = (Action<CaveRaidActorUIController>)Delegate.Combine(caveRaidActorUIController.actionOnClicked, new Action<CaveRaidActorUIController>(OnItemClicked));
 		caveRaidActorUIController.Init(caveRaidActorUIController);
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		CaveRaidActorUIController caveRaidActorUIController = _1 as CaveRaidActorUIController;
+		CaveRaidActorUIController caveRaidActorUIController = p1 as CaveRaidActorUIController;
 		int num = m_actorIdList.get_Item(caveRaidActorUIController.ItemIndex);
 		caveRaidActorUIController.UpdateView(num);
 		if (m_deadActorIdList.Contains(num))
@@ -154,20 +154,20 @@ public class CaveRaidPrayUIController : UIControllerBase
 		caveRaidActorUIController.SetSelect(flag);
 	}
 
-	private void OnItemClicked(CaveRaidActorUIController _1)
+	private void OnItemClicked(CaveRaidActorUIController p1)
 	{
-		if (m_deadActorIdList.Contains(_1.actorId))
+		if (m_deadActorIdList.Contains(p1.actorId))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidEnhanceErrorDead));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_CaveRaidEnhanceErrorDead));
 			return;
 		}
 		if (m_selectedCtrl != null)
 		{
-			m_selectedCtrl.SetSelect(_1: false);
+			m_selectedCtrl.SetSelect(p1: false);
 		}
-		m_selectedCtrl = _1;
-		SelectActor(_1.actorId);
-		_1.SetSelect(_1: true);
+		m_selectedCtrl = p1;
+		SelectActor(p1.actorId);
+		p1.SetSelect(p1: true);
 	}
 
 	private void OnPrayBtnClicked()
@@ -200,15 +200,15 @@ public class CaveRaidPrayUIController : UIControllerBase
 		m_doneActorIdList.Clear();
 		m_deadActorIdList.Clear();
 		m_actorIdList.Clear();
-		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024QmD())
+		foreach (IStaticActor item in GameStaticVar.gamePlayer._0024SnD())
 		{
-			int num = item._0024MIC();
-			if (GameStaticVar.gamePlayer._0024kYD().Contains(num))
+			int num = item._0024IJC();
+			if (GameStaticVar.gamePlayer._0024mZD().Contains(num))
 			{
 				m_deadActorIdList.Add(num);
 				continue;
 			}
-			if (GameStaticVar.gamePlayer._0024lyd().ContainsKey(num))
+			if (GameStaticVar.gamePlayer._0024nzd().ContainsKey(num))
 			{
 				m_doneActorIdList.Add(num);
 			}
@@ -220,9 +220,9 @@ public class CaveRaidPrayUIController : UIControllerBase
 		m_actorIdList.AddRange(m_deadActorIdList);
 	}
 
-	private int SortByBattlePower(int _1, int _1)
+	private int SortByBattlePower(int p1, int p2)
 	{
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
-		return GameStaticVar.gamePlayer._0024qmD(_1)._0024dJC().CompareTo(staticActor._0024dJC());
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1);
+		return GameStaticVar.gamePlayer._0024snD(p2)._0024AKC().CompareTo(staticActor._0024AKC());
 	}
 }

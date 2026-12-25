@@ -63,19 +63,19 @@ public class SouShenCardPackItemUICtrl : UIControllerBase
 		});
 	}
 
-	public void FillInfo(ConfigDataSouShenSelectCardPoolInfo _1, bool _1 = false, ILBOperationalActivityBase _1 = null)
+	public void FillInfo(ConfigDataSouShenSelectCardPoolInfo p1, bool p2 = false, ILBOperationalActivityBase p3 = null)
 	{
-		m_cardPoolConf = _1;
-		m_cardPackName.SetTextSafely(_1.Name);
-		m_timeGroup.SetActiveSafely(_1 != null);
-		if (_1 != null)
+		m_cardPoolConf = p1;
+		m_cardPackName.SetTextSafely(p1.Name);
+		m_timeGroup.SetActiveSafely(p3 != null);
+		if (p3 != null)
 		{
-			DateTime dateTime = _1._0024sIe();
+			DateTime dateTime = p3._0024hke();
 			DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-			int num = (int)(dateTime - currServerTime).TotalDays;
-			m_remainTime.SetTextSafely(num);
+			int p4 = (int)(dateTime - currServerTime).TotalDays;
+			m_remainTime.SetTextSafely(p4);
 		}
-		m_cardPackImg.SetSpriteSafely(AssetUtility.GetSprite(_1.CardPoolIcon));
-		Select = _1;
+		m_cardPackImg.SetSpriteSafely(AssetUtility.GetSprite(p1.CardPoolIcon));
+		Select = p2;
 	}
 }

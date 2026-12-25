@@ -73,7 +73,7 @@ public sealed class ConfigDataCrosswordDictionaryInfo : IMessage<ConfigDataCross
 		}
 	}
 
-	public string WordStr => ConfigDataUtils._0024MGb(WordStrStrKey);
+	public string WordStr => ConfigDataUtils._0024Shb(WordStrStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCrosswordDictionaryInfo()
@@ -81,13 +81,13 @@ public sealed class ConfigDataCrosswordDictionaryInfo : IMessage<ConfigDataCross
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCrosswordDictionaryInfo(ConfigDataCrosswordDictionaryInfo _1)
+	public ConfigDataCrosswordDictionaryInfo(ConfigDataCrosswordDictionaryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Sort_ = _1.Sort_;
-		WordStrStrKey_ = _1.WordStrStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Sort_ = p1.Sort_;
+		WordStrStrKey_ = p1.WordStrStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,35 +97,35 @@ public sealed class ConfigDataCrosswordDictionaryInfo : IMessage<ConfigDataCross
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCrosswordDictionaryInfo);
+		return Equals(p1 as ConfigDataCrosswordDictionaryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCrosswordDictionaryInfo _1)
+	public bool Equals(ConfigDataCrosswordDictionaryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Sort != _1.Sort)
+		if (Sort != p1.Sort)
 		{
 			return false;
 		}
-		if (WordStrStrKey != _1.WordStrStrKey)
+		if (WordStrStrKey != p1.WordStrStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -158,26 +158,26 @@ public sealed class ConfigDataCrosswordDictionaryInfo : IMessage<ConfigDataCross
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Sort != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Sort);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Sort);
 		}
 		if (WordStrStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(WordStrStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(WordStrStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -205,45 +205,45 @@ public sealed class ConfigDataCrosswordDictionaryInfo : IMessage<ConfigDataCross
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCrosswordDictionaryInfo _1)
+	public void MergeFrom(ConfigDataCrosswordDictionaryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Sort != 0)
+			if (p1.Sort != 0)
 			{
-				Sort = _1.Sort;
+				Sort = p1.Sort;
 			}
-			if (_1.WordStrStrKey.Length != 0)
+			if (p1.WordStrStrKey.Length != 0)
 			{
-				WordStrStrKey = _1.WordStrStrKey;
+				WordStrStrKey = p1.WordStrStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Sort = _1.ReadInt32();
+				Sort = p1.ReadInt32();
 				break;
 			case 34u:
-				WordStrStrKey = string.Intern(_1.ReadString());
+				WordStrStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

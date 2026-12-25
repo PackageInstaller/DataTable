@@ -45,6 +45,10 @@ public sealed class ProBattleStatisticsInfo : IMessage<ProBattleStatisticsInfo>,
 
 	private ProCTriditionalStyleStatisticsInfo CTriditionalStyleStatisticsInfo_;
 
+	public const int MajorBattleFieldRemainingSupplyFieldNumber = 7;
+
+	private int MajorBattleFieldRemainingSupply_;
+
 	[DebuggerNonUserCode]
 	public static MessageParser<ProBattleStatisticsInfo> Parser => _parser;
 
@@ -93,21 +97,35 @@ public sealed class ProBattleStatisticsInfo : IMessage<ProBattleStatisticsInfo>,
 	}
 
 	[DebuggerNonUserCode]
+	public int MajorBattleFieldRemainingSupply
+	{
+		get
+		{
+			return MajorBattleFieldRemainingSupply_;
+		}
+		set
+		{
+			MajorBattleFieldRemainingSupply_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
 	public ProBattleStatisticsInfo()
 	{
 	}
 
 	[DebuggerNonUserCode]
-	public ProBattleStatisticsInfo(ProBattleStatisticsInfo _1)
+	public ProBattleStatisticsInfo(ProBattleStatisticsInfo p1)
 		: this()
 	{
-		PlayerStatisticsInfos_ = _1.PlayerStatisticsInfos_.Clone();
-		BattleTurnCount_ = _1.BattleTurnCount_;
-		NpcStatisticsInfos_ = _1.NpcStatisticsInfos_.Clone();
-		SouShenCardStats_ = _1.SouShenCardStats_.Clone();
-		ActorSnapshotInfos_ = _1.ActorSnapshotInfos_.Clone();
-		CTriditionalStyleStatisticsInfo_ = ((_1.CTriditionalStyleStatisticsInfo_ != null) ? _1.CTriditionalStyleStatisticsInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PlayerStatisticsInfos_ = p1.PlayerStatisticsInfos_.Clone();
+		BattleTurnCount_ = p1.BattleTurnCount_;
+		NpcStatisticsInfos_ = p1.NpcStatisticsInfos_.Clone();
+		SouShenCardStats_ = p1.SouShenCardStats_.Clone();
+		ActorSnapshotInfos_ = p1.ActorSnapshotInfos_.Clone();
+		CTriditionalStyleStatisticsInfo_ = ((p1.CTriditionalStyleStatisticsInfo_ != null) ? p1.CTriditionalStyleStatisticsInfo_.Clone() : null);
+		MajorBattleFieldRemainingSupply_ = p1.MajorBattleFieldRemainingSupply_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -117,47 +135,51 @@ public sealed class ProBattleStatisticsInfo : IMessage<ProBattleStatisticsInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBattleStatisticsInfo);
+		return Equals(p1 as ProBattleStatisticsInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBattleStatisticsInfo _1)
+	public bool Equals(ProBattleStatisticsInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!PlayerStatisticsInfos.Equals(_1.PlayerStatisticsInfos))
+		if (!PlayerStatisticsInfos.Equals(p1.PlayerStatisticsInfos))
 		{
 			return false;
 		}
-		if (BattleTurnCount != _1.BattleTurnCount)
+		if (BattleTurnCount != p1.BattleTurnCount)
 		{
 			return false;
 		}
-		if (!NpcStatisticsInfos.Equals(_1.NpcStatisticsInfos))
+		if (!NpcStatisticsInfos.Equals(p1.NpcStatisticsInfos))
 		{
 			return false;
 		}
-		if (!SouShenCardStats.Equals(_1.SouShenCardStats))
+		if (!SouShenCardStats.Equals(p1.SouShenCardStats))
 		{
 			return false;
 		}
-		if (!ActorSnapshotInfos.Equals(_1.ActorSnapshotInfos))
+		if (!ActorSnapshotInfos.Equals(p1.ActorSnapshotInfos))
 		{
 			return false;
 		}
-		if (!object.Equals(CTriditionalStyleStatisticsInfo, _1.CTriditionalStyleStatisticsInfo))
+		if (!object.Equals(CTriditionalStyleStatisticsInfo, p1.CTriditionalStyleStatisticsInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		if (MajorBattleFieldRemainingSupply != p1.MajorBattleFieldRemainingSupply)
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -176,6 +198,10 @@ public sealed class ProBattleStatisticsInfo : IMessage<ProBattleStatisticsInfo>,
 		{
 			num ^= CTriditionalStyleStatisticsInfo.GetHashCode();
 		}
+		if (MajorBattleFieldRemainingSupply != 0)
+		{
+			num ^= MajorBattleFieldRemainingSupply.GetHashCode();
+		}
 		if (_unknownFields != null)
 		{
 			num ^= _unknownFields.GetHashCode();
@@ -190,25 +216,30 @@ public sealed class ProBattleStatisticsInfo : IMessage<ProBattleStatisticsInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		PlayerStatisticsInfos_.WriteTo(_1, _map_PlayerStatisticsInfos_codec);
+		PlayerStatisticsInfos_.WriteTo(p1, _map_PlayerStatisticsInfos_codec);
 		if (BattleTurnCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BattleTurnCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BattleTurnCount);
 		}
-		NpcStatisticsInfos_.WriteTo(_1, _map_NpcStatisticsInfos_codec);
-		SouShenCardStats_.WriteTo(_1, _map_SouShenCardStats_codec);
-		ActorSnapshotInfos_.WriteTo(_1, _map_ActorSnapshotInfos_codec);
+		NpcStatisticsInfos_.WriteTo(p1, _map_NpcStatisticsInfos_codec);
+		SouShenCardStats_.WriteTo(p1, _map_SouShenCardStats_codec);
+		ActorSnapshotInfos_.WriteTo(p1, _map_ActorSnapshotInfos_codec);
 		if (CTriditionalStyleStatisticsInfo_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(CTriditionalStyleStatisticsInfo);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(CTriditionalStyleStatisticsInfo);
+		}
+		if (MajorBattleFieldRemainingSupply != 0)
+		{
+			p1.WriteRawTag(56);
+			p1.WriteInt32(MajorBattleFieldRemainingSupply);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -228,6 +259,10 @@ public sealed class ProBattleStatisticsInfo : IMessage<ProBattleStatisticsInfo>,
 		{
 			num += 1 + CodedOutputStream.ComputeMessageSize(CTriditionalStyleStatisticsInfo);
 		}
+		if (MajorBattleFieldRemainingSupply != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeInt32Size(MajorBattleFieldRemainingSupply);
+		}
 		if (_unknownFields != null)
 		{
 			num += _unknownFields.CalculateSize();
@@ -236,63 +271,70 @@ public sealed class ProBattleStatisticsInfo : IMessage<ProBattleStatisticsInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBattleStatisticsInfo _1)
+	public void MergeFrom(ProBattleStatisticsInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		PlayerStatisticsInfos_.Add(_1.PlayerStatisticsInfos_);
-		if (_1.BattleTurnCount != 0)
+		PlayerStatisticsInfos_.Add(p1.PlayerStatisticsInfos_);
+		if (p1.BattleTurnCount != 0)
 		{
-			BattleTurnCount = _1.BattleTurnCount;
+			BattleTurnCount = p1.BattleTurnCount;
 		}
-		NpcStatisticsInfos_.Add(_1.NpcStatisticsInfos_);
-		SouShenCardStats_.Add(_1.SouShenCardStats_);
-		ActorSnapshotInfos_.Add(_1.ActorSnapshotInfos_);
-		if (_1.CTriditionalStyleStatisticsInfo_ != null)
+		NpcStatisticsInfos_.Add(p1.NpcStatisticsInfos_);
+		SouShenCardStats_.Add(p1.SouShenCardStats_);
+		ActorSnapshotInfos_.Add(p1.ActorSnapshotInfos_);
+		if (p1.CTriditionalStyleStatisticsInfo_ != null)
 		{
 			if (CTriditionalStyleStatisticsInfo_ == null)
 			{
 				CTriditionalStyleStatisticsInfo_ = new ProCTriditionalStyleStatisticsInfo();
 			}
-			CTriditionalStyleStatisticsInfo.MergeFrom(_1.CTriditionalStyleStatisticsInfo);
+			CTriditionalStyleStatisticsInfo.MergeFrom(p1.CTriditionalStyleStatisticsInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		if (p1.MajorBattleFieldRemainingSupply != 0)
+		{
+			MajorBattleFieldRemainingSupply = p1.MajorBattleFieldRemainingSupply;
+		}
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				PlayerStatisticsInfos_.AddEntriesFrom(_1, _map_PlayerStatisticsInfos_codec);
+				PlayerStatisticsInfos_.AddEntriesFrom(p1, _map_PlayerStatisticsInfos_codec);
 				break;
 			case 16u:
-				BattleTurnCount = _1.ReadInt32();
+				BattleTurnCount = p1.ReadInt32();
 				break;
 			case 26u:
-				NpcStatisticsInfos_.AddEntriesFrom(_1, _map_NpcStatisticsInfos_codec);
+				NpcStatisticsInfos_.AddEntriesFrom(p1, _map_NpcStatisticsInfos_codec);
 				break;
 			case 34u:
-				SouShenCardStats_.AddEntriesFrom(_1, _map_SouShenCardStats_codec);
+				SouShenCardStats_.AddEntriesFrom(p1, _map_SouShenCardStats_codec);
 				break;
 			case 42u:
-				ActorSnapshotInfos_.AddEntriesFrom(_1, _map_ActorSnapshotInfos_codec);
+				ActorSnapshotInfos_.AddEntriesFrom(p1, _map_ActorSnapshotInfos_codec);
 				break;
 			case 50u:
 				if (CTriditionalStyleStatisticsInfo_ == null)
 				{
 					CTriditionalStyleStatisticsInfo_ = new ProCTriditionalStyleStatisticsInfo();
 				}
-				_1.ReadMessage(CTriditionalStyleStatisticsInfo_);
+				p1.ReadMessage(CTriditionalStyleStatisticsInfo_);
+				break;
+			case 56u:
+				MajorBattleFieldRemainingSupply = p1.ReadInt32();
 				break;
 			}
 		}

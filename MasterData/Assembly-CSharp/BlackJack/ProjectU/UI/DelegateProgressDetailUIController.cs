@@ -57,32 +57,32 @@ public class DelegateProgressDetailUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(int _1, int _1)
+	public void UpdateView(int p1, int p2)
 	{
-		m_barCtrl.UpdateView(_1, _1);
+		m_barCtrl.UpdateView(p1, p2);
 	}
 
 	private int GetAllMissionTotalSec()
 	{
 		ClearMissionTime();
 		List<int> list = new List<int>();
-		foreach (ILBProcessingDelegateMissionBase item in GameStaticVar.gamePlayer._0024wPD())
+		foreach (ILBProcessingDelegateMissionBase item in GameStaticVar.gamePlayer._0024yQD())
 		{
-			if (list.Contains(item._0024uqD()) || DelegateUIUtility.IsMissionAssist(item._0024uqD()))
+			if (list.Contains(item._0024wrD()) || DelegateUIUtility.IsMissionAssist(item._0024wrD()))
 			{
 				continue;
 			}
-			list.Add(item._0024uqD());
-			if (!item._0024XqD())
+			list.Add(item._0024wrD());
+			if (!item._0024ZrD())
 			{
-				int num = (int)(item._0024VqD() - GameStaticVar.playerContext.GetCurrServerTime()).TotalSeconds;
+				int num = (int)(item._0024XrD() - GameStaticVar.playerContext.GetCurrServerTime()).TotalSeconds;
 				if (num > 0)
 				{
 					AddMissionTime(num);
 				}
 			}
 		}
-		foreach (PendingDelegateMissionInfo item2 in GameStaticVar.gamePlayer._0024SqD())
+		foreach (PendingDelegateMissionInfo item2 in GameStaticVar.gamePlayer._0024UrD())
 		{
 			ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(item2.Id);
 			if (configDataDelegateMissionInfo != null)
@@ -105,9 +105,9 @@ public class DelegateProgressDetailUIController : UIControllerBase
 		}
 	}
 
-	private void AddMissionTime(int _1)
+	private void AddMissionTime(int p1)
 	{
-		int num = GameStaticVar.gamePlayer._0024UPD();
+		int num = GameStaticVar.gamePlayer._0024WQD();
 		int num2 = int.MaxValue;
 		int num3 = -1;
 		for (int i = 0; i < num; i++)
@@ -120,13 +120,13 @@ public class DelegateProgressDetailUIController : UIControllerBase
 		}
 		if (num3 >= 0)
 		{
-			m_secTemp[num3] += _1;
+			m_secTemp[num3] += p1;
 		}
 	}
 
 	private int GetMaxMissionTime()
 	{
-		int num = GameStaticVar.gamePlayer._0024UPD();
+		int num = GameStaticVar.gamePlayer._0024WQD();
 		int num2 = int.MinValue;
 		for (int i = 0; i < num; i++)
 		{

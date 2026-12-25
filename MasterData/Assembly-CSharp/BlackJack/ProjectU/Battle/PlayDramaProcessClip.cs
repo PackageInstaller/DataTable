@@ -39,13 +39,13 @@ public class PlayDramaProcessClip : ActionProcessClip
 		}
 	}
 
-	private bool PlayDrama(int _1, ConfigDataDramaBehavior _1, bool _1, Action _1)
+	private bool PlayDrama(int p1, ConfigDataDramaBehavior p2, bool p3, Action p4)
 	{
 		try
 		{
-			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1);
+			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p1);
 			DramaTimeline dramaTimeline = null;
-			DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024oub(_1.Animation);
+			DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024VUb(p2.Animation);
 			if (dramaSequenceAnimationWrap != null)
 			{
 				dramaTimeline = dramaSequenceAnimationWrap.Register(sceneActor);
@@ -63,22 +63,22 @@ public class PlayDramaProcessClip : ActionProcessClip
 			}
 			if (dramaPlayAnimation != null)
 			{
-				dramaPlayAnimation.blendIdleTrigger = _1.ReturnToIdle;
+				dramaPlayAnimation.blendIdleTrigger = p2.ReturnToIdle;
 			}
 			List<DramaPlayEfx> list = dramaTimeline.FindDramas<DramaPlayEfx>();
 			for (int i = 0; i < list.Count; i++)
 			{
 				DramaPlayEfx dramaPlayEfx = list.get_Item(i);
-				dramaPlayEfx.isScenePerformance = _1;
-				DramaAttachType _2 = DramaAttachType.Self;
-				dramaPlayEfx.TryGet("attachType", ref _2);
-				if (_2 == DramaAttachType.Self)
+				dramaPlayEfx.isScenePerformance = p3;
+				DramaAttachType p5 = DramaAttachType.Self;
+				dramaPlayEfx.TryGet("attachType", ref p5);
+				if (p5 == DramaAttachType.Self)
 				{
 					dramaPlayEfx.AddActorId(sceneActor.ActorId);
 				}
 				else
 				{
-					dramaPlayEfx.Set("mute", _1: true);
+					dramaPlayEfx.Set("mute", p2: true);
 				}
 				dramaPlayEfx.ParseData();
 			}
@@ -86,12 +86,12 @@ public class PlayDramaProcessClip : ActionProcessClip
 			if (dramaPassiveMove != null && m_grid2D.HasValue)
 			{
 				PassiveMoveHandler passiveMoveHandler = dramaPassiveMove.CreateInstance();
-				passiveMoveHandler.actorId = _1;
+				passiveMoveHandler.actorId = p1;
 				passiveMoveHandler.targetGridPos = m_grid2D.Value;
 			}
 			dramaPlayAnimation.actor = sceneActor;
 			dramaPlayAnimation.path = ConstDefine.m_dummyStateName;
-			dramaTimeline.Start(_1);
+			dramaTimeline.Start(p4);
 			return true;
 		}
 		catch (Exception ex)
@@ -111,7 +111,7 @@ public class PlayDramaProcessClip : ActionProcessClip
 				Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(m_grid2D.Value);
 				sceneActor.transform.position = posFollowGrid2D;
 				sceneActor.BattleActorInfo.RawLocation = m_grid2D.Value;
-				sceneActor.BattleActorInfo._0024Ntb(m_grid2D.Value);
+				sceneActor.BattleActorInfo._0024vTb(m_grid2D.Value);
 				Singleton<BattleSceneEffectManager>.Instance.UpdateChainEffectById(m_actorId);
 			}
 		}

@@ -11,11 +11,11 @@ public class FaBaoSoulSlotLinbaoEquipNetTask : NetWorkTaskBase
 
 	public int m_linbaoHandBookId;
 
-	public FaBaoSoulSlotLinbaoEquipNetTask(int _1, int _1, int _1)
+	public FaBaoSoulSlotLinbaoEquipNetTask(int p1, int p2, int p3)
 	{
-		m_faBaoId = _1;
-		m_slotId = _1;
-		m_linbaoHandBookId = _1;
+		m_faBaoId = p1;
+		m_slotId = p2;
+		m_linbaoHandBookId = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +33,9 @@ public class FaBaoSoulSlotLinbaoEquipNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnItemUserAck(int _1, int _1, int _1, int _1)
+	protected void OnItemUserAck(int p1, int p2, int p3, int p4)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

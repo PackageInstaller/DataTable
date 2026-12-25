@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class BagSkinGiftUITask(string _1) : UITask(typeof(BagSkinGiftUITask).Name)
+public sealed class BagSkinGiftUITask(string p1) : UITask(typeof(BagSkinGiftUITask).Name)
 {
 	public enum BagSkinGiftShowMode
 	{
@@ -66,12 +66,12 @@ public sealed class BagSkinGiftUITask(string _1) : UITask(typeof(BagSkinGiftUITa
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BagSkinGiftUITask StartUITask(BagItem _1, BagSkinGiftShowMode _1 = BagSkinGiftShowMode.Use)
+	public static BagSkinGiftUITask StartUITask(BagItem p1, BagSkinGiftShowMode p2 = BagSkinGiftShowMode.Use)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BagSkinGiftUITask).Name);
-		uIIntentCustom.SetParam("BagItem", _1);
-		uIIntentCustom.SetParam("BagSkinGiftShowMode", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is BagSkinGiftUITask result))
+		uIIntentCustom.SetParam("BagItem", p1);
+		uIIntentCustom.SetParam("BagSkinGiftShowMode", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is BagSkinGiftUITask result))
 		{
 			Debug.LogError("start BagSkinGiftUITask error! ");
 			return null;
@@ -79,13 +79,13 @@ public sealed class BagSkinGiftUITask(string _1) : UITask(typeof(BagSkinGiftUITa
 		return result;
 	}
 
-	public static BagSkinGiftUITask StartUITask(ItemType _1, int _1, BagSkinGiftShowMode _1 = BagSkinGiftShowMode.Use)
+	public static BagSkinGiftUITask StartUITask(ItemType p1, int p2, BagSkinGiftShowMode p3 = BagSkinGiftShowMode.Use)
 	{
-		BagItem bagItem = new BagItem(_1, _1, 0);
+		BagItem p4 = new BagItem(p1, p2, 0);
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BagSkinGiftUITask).Name);
-		uIIntentCustom.SetParam("BagItem", bagItem);
-		uIIntentCustom.SetParam("BagSkinGiftShowMode", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is BagSkinGiftUITask result))
+		uIIntentCustom.SetParam("BagItem", p4);
+		uIIntentCustom.SetParam("BagSkinGiftShowMode", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is BagSkinGiftUITask result))
 		{
 			Debug.LogError("start BagSkinGiftUITask error! ");
 			return null;
@@ -93,10 +93,10 @@ public sealed class BagSkinGiftUITask(string _1) : UITask(typeof(BagSkinGiftUITa
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -109,10 +109,10 @@ public sealed class BagSkinGiftUITask(string _1) : UITask(typeof(BagSkinGiftUITa
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -184,26 +184,26 @@ public sealed class BagSkinGiftUITask(string _1) : UITask(typeof(BagSkinGiftUITa
 		}
 	}
 
-	private void BagSkinGift_EventOnWatch(ConfigDataCharacterSkinInfo _1)
+	private void BagSkinGift_EventOnWatch(ConfigDataCharacterSkinInfo p1)
 	{
 		if (m_currIntent is UIIntentCustom)
 		{
-			CharacterSkinUITask.StartTask(_1, m_currIntent, null, CharacterSkinShowMode.SkinShow);
+			CharacterSkinUITask.StartTask(p1, m_currIntent, null, CharacterSkinShowMode.SkinShow);
 		}
 	}
 
-	private void BagSkinGift_EventOnWatchSkillEffect(ConfigDataCharacterSkillEffectInfo _1)
+	private void BagSkinGift_EventOnWatchSkillEffect(ConfigDataCharacterSkillEffectInfo p1)
 	{
-		CharacterSkinUITask.StartTaskForBattleEffectPreview(_1.ID, null);
+		CharacterSkinUITask.StartTaskForBattleEffectPreview(p1.ID, null);
 	}
 
-	private void BagSkinGift_EventOnSelect(List<int> _1)
+	private void BagSkinGift_EventOnSelect(List<int> p1)
 	{
 		if (m_giftShowMode != BagSkinGiftShowMode.Use || UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_ItemLock, m_bagItem.m_itemId))
 		{
 			return;
 		}
-		ItemUseNetTask itemUseNetTask = new ItemUseNetTask(m_bagItem.m_itemId, m_bagItem.m_type, 1, 0, _1);
+		ItemUseNetTask itemUseNetTask = new ItemUseNetTask(m_bagItem.m_itemId, m_bagItem.m_type, 1, 0, p1);
 		itemUseNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is ItemUseNetTask { IsNetworkError: false } itemUseNetTask2)
@@ -212,7 +212,7 @@ public sealed class BagSkinGiftUITask(string _1) : UITask(typeof(BagSkinGiftUITa
 				{
 					BagSkinGift_EventOnClose();
 					ShowRewardUITask.StartUITask(itemUseNetTask2.Items);
-					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
 				}
 				else
 				{
@@ -234,7 +234,7 @@ public sealed class BagSkinGiftUITask(string _1) : UITask(typeof(BagSkinGiftUITa
 			m_optionalGiftCtrl.CloseUI(Pause);
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 		});
@@ -260,12 +260,12 @@ public sealed class BagSkinGiftUITask(string _1) : UITask(typeof(BagSkinGiftUITa
 	{
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_bagItem = _1.GetClassParam<BagItem>("BagItem");
-			m_giftShowMode = _1.GetStructParam<BagSkinGiftShowMode>("BagSkinGiftShowMode");
+			m_bagItem = p1.GetClassParam<BagItem>("BagItem");
+			m_giftShowMode = p1.GetStructParam<BagSkinGiftShowMode>("BagSkinGiftShowMode");
 		}
 	}
 }

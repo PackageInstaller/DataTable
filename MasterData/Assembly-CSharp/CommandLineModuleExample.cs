@@ -16,17 +16,17 @@ public class CommandLineModuleExample : CommandLineModule
 		CommandLineCore.Print(stringBuilder.ToString());
 	}
 
-	private void SomeMethod(string[] _1)
+	private void SomeMethod(string[] p1)
 	{
 		Debug.Log("SomeMethod() was called");
 		CommandLineCore.Print("This is an example message.");
 	}
 
-	private void PrintArgs(string[] _1)
+	private void PrintArgs(string[] p1)
 	{
-		for (int i = 0; i < _1.Length; i++)
+		for (int i = 0; i < p1.Length; i++)
 		{
-			CommandLineCore.Print(_1[i]);
+			CommandLineCore.Print(p1[i]);
 		}
 	}
 }

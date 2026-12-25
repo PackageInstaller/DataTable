@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class ResonanceDecomposePanelUITask(string _1) : UITask(typeof(ResonanceDecomposePanelUITask).Name)
+public class ResonanceDecomposePanelUITask(string p1) : UITask(typeof(ResonanceDecomposePanelUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -52,10 +52,10 @@ public class ResonanceDecomposePanelUITask(string _1) : UITask(typeof(ResonanceD
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ResonanceDecomposePanelUITask StartUITask(UIIntent _1)
+	public static ResonanceDecomposePanelUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ResonanceDecomposePanelUITask).Name);
-		ResonanceDecomposePanelUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable) as ResonanceDecomposePanelUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(ResonanceDecomposePanelUITask).Name);
+		ResonanceDecomposePanelUITask obj = UIManager.Instance.StartUITask(p2) as ResonanceDecomposePanelUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start ResonanceDecomposePanelUITask failed.");
@@ -63,22 +63,22 @@ public class ResonanceDecomposePanelUITask(string _1) : UITask(typeof(ResonanceD
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -126,10 +126,10 @@ public class ResonanceDecomposePanelUITask(string _1) : UITask(typeof(ResonanceD
 			m_pieceItemId = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ResonanceMaterialItemId);
 			m_itemList.Clear();
 			m_selectItemList.Clear();
-			foreach (BagItem item in m_playerContext.GamePlayer._0024otd<BagItem>(BagType.BagType_Item))
+			foreach (BagItem item in m_playerContext.GamePlayer._0024qud<BagItem>(BagType.BagType_Item))
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(BagItemHelper._0024jLB(item), out var );
-				foreach (BagItem item2 in )
+				CommonLogicUtil.ConvertDropIdToBagItemBase(BagItemHelper._0024RmB(item), out var p);
+				foreach (BagItem item2 in p)
 				{
 					if (item2.m_itemId == m_pieceItemId)
 					{
@@ -143,8 +143,8 @@ public class ResonanceDecomposePanelUITask(string _1) : UITask(typeof(ResonanceD
 		m_pieceCount = 0;
 		foreach (BagItem selectItem in m_selectItemList)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(BagItemHelper._0024jLB(selectItem), out var _2);
-			foreach (BagItem item3 in _2)
+			CommonLogicUtil.ConvertDropIdToBagItemBase(BagItemHelper._0024RmB(selectItem), out var p2);
+			foreach (BagItem item3 in p2)
 			{
 				if (item3.m_itemId == m_pieceItemId)
 				{
@@ -154,11 +154,11 @@ public class ResonanceDecomposePanelUITask(string _1) : UITask(typeof(ResonanceD
 		}
 	}
 
-	private int SortBagItems(BagItem _1, BagItem _1)
+	private int SortBagItems(BagItem p1, BagItem p2)
 	{
-		Rarity itemRarity = UIUtility.GetItemRarity(_1.m_itemId, _1.m_type);
-		int num = UIUtility.GetItemRarity(_1.m_itemId, _1.m_type) - itemRarity;
-		int result = _1.m_itemId - _1.m_itemId;
+		Rarity itemRarity = UIUtility.GetItemRarity(p1.m_itemId, p1.m_type);
+		int num = UIUtility.GetItemRarity(p2.m_itemId, p2.m_type) - itemRarity;
+		int result = p1.m_itemId - p2.m_itemId;
 		int num2 = 0;
 		if (num != 0)
 		{
@@ -172,26 +172,26 @@ public class ResonanceDecomposePanelUITask(string _1) : UITask(typeof(ResonanceD
 		m_mainCtrl.UpdatePanel(m_itemList, m_selectItemList, m_pieceItemId, m_pieceCount, m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume || IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.RefreshItemList));
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("ResonanceDecomposePanelUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("ResonanceDecomposePanelUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_RecycleReconanceMaterial);
 	}
 
-	private void OnDecomposeButtonClick(UIControllerBase _1)
+	private void OnDecomposeButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("ResonanceDecomposePanelUITask.OnDecomposeButtonClick");
 		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SmeltDeCompose))
@@ -225,7 +225,7 @@ public class ResonanceDecomposePanelUITask(string _1) : UITask(typeof(ResonanceD
 		decomposeNetTask.Start();
 	}
 
-	private void OnAllSelectButtonClick(UIControllerBase _1)
+	private void OnAllSelectButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("ResonanceDecomposePanelUITask.OnAllSelectButtonClick");
 		if (m_selectItemList.Count == m_itemList.Count)
@@ -242,23 +242,23 @@ public class ResonanceDecomposePanelUITask(string _1) : UITask(typeof(ResonanceD
 		StartUpdatePipeLine();
 	}
 
-	private void OnItemClick(BagItem _1)
+	private void OnItemClick(BagItem p1)
 	{
 		Debug.Log("ResonanceDecomposePanelUITask.OnItemClick");
-		if (m_selectItemList.Contains(_1))
+		if (m_selectItemList.Contains(p1))
 		{
-			m_selectItemList.Remove(_1);
+			m_selectItemList.Remove(p1);
 		}
 		else
 		{
-			m_selectItemList.Add(_1);
+			m_selectItemList.Add(p1);
 		}
 		StartUpdatePipeLine();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()
@@ -269,13 +269,13 @@ public class ResonanceDecomposePanelUITask(string _1) : UITask(typeof(ResonanceD
 	{
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

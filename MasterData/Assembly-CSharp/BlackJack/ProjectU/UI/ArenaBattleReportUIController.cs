@@ -64,7 +64,7 @@ public class ArenaBattleReportUIController : UIControllerBase
 		PrefabControllerCreater.CreateAllControllers(gameObject);
 		m_defendRewardItem = gameObject.GetComponent<CommonItemIconUIController>();
 		m_defendRewardItem.RegisterDefaultItemClick();
-		m_commonUIState.SetActiveSafely(_1: false);
+		m_commonUIState.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -81,11 +81,11 @@ public class ArenaBattleReportUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateReportItemList(List<ArenaBattleReportInfo> _1)
+	public void UpdateReportItemList(List<ArenaBattleReportInfo> p1)
 	{
-		m_commonUIState.SetToUIStateExtra((_1.Count == 0) ? "ShowNone" : "Show", false, false);
+		m_commonUIState.SetToUIStateExtra((p1.Count == 0) ? "ShowNone" : "Show", p2: false, p3: false);
 		m_arenaReportInfos.Clear();
-		_1.ForEach((ArenaBattleReportInfo reportInfo) =>
+		p1.ForEach((ArenaBattleReportInfo reportInfo) =>
 		{
 			m_arenaReportInfos.Add(new ArenaBattleReportInfoWrap
 			{
@@ -97,11 +97,11 @@ public class ArenaBattleReportUIController : UIControllerBase
 		m_reportLoopScrollRect.RefillCells();
 	}
 
-	public void UpdateArenaDefendRewardInfo(int _1)
+	public void UpdateArenaDefendRewardInfo(int p1)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaDefendRewardItemId);
+			int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ArenaDefendRewardItemId);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
 			BagItem bagItem = new BagItem();
 			if (configDataItemInfo != null)
@@ -109,21 +109,21 @@ public class ArenaBattleReportUIController : UIControllerBase
 				bagItem.m_itemId = num;
 				bagItem.m_type = configDataItemInfo.ItemType;
 			}
-			bagItem.m_count = _1;
-			m_defendRewardButton.SetActiveSafely(_1: true);
-			m_defendRewardItem.SetActiveSafely(_1: true);
+			bagItem.m_count = p1;
+			m_defendRewardButton.SetActiveSafely(p2: true);
+			m_defendRewardItem.SetActiveSafely(p2: true);
 			m_defendRewardItem.SetItemInfo(bagItem);
 		}
 		else
 		{
-			m_defendRewardButton.SetActiveSafely(_1: false);
-			m_defendRewardItem.SetActiveSafely(_1: false);
+			m_defendRewardButton.SetActiveSafely(p2: false);
+			m_defendRewardItem.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnReportItemPoolObjectCreated(string _1, GameObject _1)
+	private void OnReportItemPoolObjectCreated(string p1, GameObject p2)
 	{
-		ArenaBattleReportItemUIController arenaBattleReportItemUIController = GameObjectUtility.AddControllerToGameObject<ArenaBattleReportItemUIController>(_1);
+		ArenaBattleReportItemUIController arenaBattleReportItemUIController = GameObjectUtility.AddControllerToGameObject<ArenaBattleReportItemUIController>(p2);
 		arenaBattleReportItemUIController.Init();
 		arenaBattleReportItemUIController.RegisterItemNeedFillEvent(OnReportItemNeedFill);
 		arenaBattleReportItemUIController.RegisterRevengeOnClickEvent(OnReportRevengeButtonClick);
@@ -131,9 +131,9 @@ public class ArenaBattleReportUIController : UIControllerBase
 		arenaBattleReportItemUIController.RegisterShareOnClickEvent(OnReportShareButtonClick);
 	}
 
-	private void OnReportItemNeedFill(UIControllerBase _1)
+	private void OnReportItemNeedFill(UIControllerBase p1)
 	{
-		ArenaBattleReportItemUIController arenaBattleReportItemUIController = _1 as ArenaBattleReportItemUIController;
+		ArenaBattleReportItemUIController arenaBattleReportItemUIController = p1 as ArenaBattleReportItemUIController;
 		if (!(arenaBattleReportItemUIController == null))
 		{
 			int itemIndex = arenaBattleReportItemUIController.ScrollItemCtrl.ItemIndex;
@@ -148,42 +148,42 @@ public class ArenaBattleReportUIController : UIControllerBase
 		}
 	}
 
-	private void OnReportRevengeButtonClick(ulong _1)
+	private void OnReportRevengeButtonClick(ulong p1)
 	{
-		if (ArenaHelper._0024pDb())
+		if (ArenaHelper._0024Ueb())
 		{
-			m_commonUIState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_commonUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 			{
-				m_commonUIState.SetActiveSafely(_1: false);
+				m_commonUIState.SetActiveSafely(p2: false);
 			});
 		}
 		if (EventOnRevengeButtonClick != null)
 		{
-			EventOnRevengeButtonClick(_1);
+			EventOnRevengeButtonClick(p1);
 		}
 	}
 
-	private void OnReportReviewButtonClick(ArenaBattleReportInfo _1)
+	private void OnReportReviewButtonClick(ArenaBattleReportInfo p1)
 	{
 		if (EventOnReviewButtonClick != null)
 		{
-			EventOnReviewButtonClick(_1);
+			EventOnReviewButtonClick(p1);
 		}
 	}
 
-	private void OnReportShareButtonClick(ulong _1)
+	private void OnReportShareButtonClick(ulong p1)
 	{
 		if (EventOnShareButtonClick != null)
 		{
-			EventOnShareButtonClick(_1);
+			EventOnShareButtonClick(p1);
 		}
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
-		m_commonUIState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_commonUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			m_commonUIState.SetActiveSafely(_1: false);
+			m_commonUIState.SetActiveSafely(p2: false);
 		});
 	}
 }

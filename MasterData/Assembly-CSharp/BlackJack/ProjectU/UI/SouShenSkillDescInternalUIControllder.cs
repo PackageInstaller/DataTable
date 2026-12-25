@@ -66,28 +66,28 @@ public class SouShenSkillDescInternalUIControllder : UIControllerBase
 	[AutoBind("./CostSpendText", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_costSpendText;
 
-	public void ShowSkillDesc(int _1, SkillTypeEnum _1, bool _1 = true)
+	public void ShowSkillDesc(int p1, SkillTypeEnum p2, bool p3 = true)
 	{
-		m_skillId = _1;
-		m_skillType = _1;
-		SkillUIInfo skillUIInfo = new SkillUIInfo(_1, _1);
+		m_skillId = p1;
+		m_skillType = p2;
+		SkillUIInfo skillUIInfo = new SkillUIInfo(p1, p2);
 		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, null, m_nameText, m_skillDesc, null, m_costSpendText);
 		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, m_cdText, m_typeText, m_skillRangeText, m_skillSelectRangeText);
-		base.gameObject.SetActiveSafely(_1: true);
-		m_costGroup.SetActiveSafely(_1);
-		m_costSpendText.SetActiveSafely(_1);
-		if (_1)
+		base.gameObject.SetActiveSafely(p2: true);
+		m_costGroup.SetActiveSafely(p3);
+		m_costSpendText.SetActiveSafely(p3);
+		if (p3)
 		{
 			m_costItemPool.Deactive();
 			int num = skillUIInfo.m_skillCost * 100 / ConfigDataSouShenConstInfo.ConstValue.SkillPoint2Cost;
 			for (int i = 100; i < num + 100; i += 100)
 			{
-				bool _2 = false;
-				GameObject gameObject = m_costItemPool.Allocate(out _2);
-				Transform transform = gameObject.transform.Find("Image_Full");
-				Transform transform2 = gameObject.transform.Find("Image_Half");
-				transform.SetActiveSafely(i <= num);
-				transform2.SetActiveSafely(i > num);
+				bool p4 = false;
+				GameObject gameObject = m_costItemPool.Allocate(out p4);
+				Transform p5 = gameObject.transform.Find("Image_Full");
+				Transform p6 = gameObject.transform.Find("Image_Half");
+				p5.SetActiveSafely(i <= num);
+				p6.SetActiveSafely(i > num);
 			}
 		}
 	}
@@ -100,18 +100,18 @@ public class SouShenSkillDescInternalUIControllder : UIControllerBase
 			(m_skillDesc as UnderscoreLinkText).OnLinkClick.AddListener(OnContentLinkTextClick);
 		}
 		m_costItemPool.Setup(m_costItem, m_costGroup);
-		m_costItem.SetActiveSafely(_1: false);
+		m_costItem.SetActiveSafely(p2: false);
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		if (_1.Equals("skill") && EventOnLinkCb != null)
+		if (p1.Equals("skill") && EventOnLinkCb != null)
 		{
-			EventOnLinkCb(_1);
+			EventOnLinkCb(p2);
 		}
-		else if (_1.Equals("buff") && EventOnBufLinkCb != null)
+		else if (p1.Equals("buff") && EventOnBufLinkCb != null)
 		{
-			EventOnBufLinkCb(_1);
+			EventOnBufLinkCb(p2);
 		}
 	}
 }

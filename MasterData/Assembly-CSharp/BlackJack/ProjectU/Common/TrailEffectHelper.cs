@@ -7,7 +7,7 @@ public class TrailEffectHelper : MonoBehaviour
 {
 	public List<TrailRenderer> m_trailRenderers = new List<TrailRenderer>();
 
-	public void _0024ySb()
+	public void _0024FTb()
 	{
 		foreach (TrailRenderer trailRenderer in m_trailRenderers)
 		{

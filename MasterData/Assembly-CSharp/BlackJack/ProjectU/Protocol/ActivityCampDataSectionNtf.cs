@@ -81,15 +81,15 @@ public sealed class ActivityCampDataSectionNtf : IMessage<ActivityCampDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public ActivityCampDataSectionNtf(ActivityCampDataSectionNtf _1)
+	public ActivityCampDataSectionNtf(ActivityCampDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		CampInfos_ = _1.CampInfos_.Clone();
-		TimelineId2PlayTimes_ = _1.TimelineId2PlayTimes_.Clone();
-		OperationInfos_ = _1.OperationInfos_.Clone();
-		RewardReceivedCollection_ = _1.RewardReceivedCollection_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		CampInfos_ = p1.CampInfos_.Clone();
+		TimelineId2PlayTimes_ = p1.TimelineId2PlayTimes_.Clone();
+		OperationInfos_ = p1.OperationInfos_.Clone();
+		RewardReceivedCollection_ = p1.RewardReceivedCollection_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -99,43 +99,43 @@ public sealed class ActivityCampDataSectionNtf : IMessage<ActivityCampDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ActivityCampDataSectionNtf);
+		return Equals(p1 as ActivityCampDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ActivityCampDataSectionNtf _1)
+	public bool Equals(ActivityCampDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!CampInfos_.Equals(_1.CampInfos_))
+		if (!CampInfos_.Equals(p1.CampInfos_))
 		{
 			return false;
 		}
-		if (!TimelineId2PlayTimes_.Equals(_1.TimelineId2PlayTimes_))
+		if (!TimelineId2PlayTimes_.Equals(p1.TimelineId2PlayTimes_))
 		{
 			return false;
 		}
-		if (!OperationInfos_.Equals(_1.OperationInfos_))
+		if (!OperationInfos_.Equals(p1.OperationInfos_))
 		{
 			return false;
 		}
-		if (!RewardReceivedCollection_.Equals(_1.RewardReceivedCollection_))
+		if (!RewardReceivedCollection_.Equals(p1.RewardReceivedCollection_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,20 +164,20 @@ public sealed class ActivityCampDataSectionNtf : IMessage<ActivityCampDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		CampInfos_.WriteTo(_1, _repeated_CampInfos_codec);
-		TimelineId2PlayTimes_.WriteTo(_1, _repeated_TimelineId2PlayTimes_codec);
-		OperationInfos_.WriteTo(_1, _repeated_OperationInfos_codec);
-		RewardReceivedCollection_.WriteTo(_1, _repeated_RewardReceivedCollection_codec);
+		CampInfos_.WriteTo(p1, _repeated_CampInfos_codec);
+		TimelineId2PlayTimes_.WriteTo(p1, _repeated_TimelineId2PlayTimes_codec);
+		OperationInfos_.WriteTo(p1, _repeated_OperationInfos_codec);
+		RewardReceivedCollection_.WriteTo(p1, _repeated_RewardReceivedCollection_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -201,48 +201,48 @@ public sealed class ActivityCampDataSectionNtf : IMessage<ActivityCampDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ActivityCampDataSectionNtf _1)
+	public void MergeFrom(ActivityCampDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			CampInfos_.Add(_1.CampInfos_);
-			TimelineId2PlayTimes_.Add(_1.TimelineId2PlayTimes_);
-			OperationInfos_.Add(_1.OperationInfos_);
-			RewardReceivedCollection_.Add(_1.RewardReceivedCollection_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CampInfos_.Add(p1.CampInfos_);
+			TimelineId2PlayTimes_.Add(p1.TimelineId2PlayTimes_);
+			OperationInfos_.Add(p1.OperationInfos_);
+			RewardReceivedCollection_.Add(p1.RewardReceivedCollection_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				CampInfos_.AddEntriesFrom(_1, _repeated_CampInfos_codec);
+				CampInfos_.AddEntriesFrom(p1, _repeated_CampInfos_codec);
 				break;
 			case 26u:
-				TimelineId2PlayTimes_.AddEntriesFrom(_1, _repeated_TimelineId2PlayTimes_codec);
+				TimelineId2PlayTimes_.AddEntriesFrom(p1, _repeated_TimelineId2PlayTimes_codec);
 				break;
 			case 34u:
-				OperationInfos_.AddEntriesFrom(_1, _repeated_OperationInfos_codec);
+				OperationInfos_.AddEntriesFrom(p1, _repeated_OperationInfos_codec);
 				break;
 			case 40u:
 			case 42u:
-				RewardReceivedCollection_.AddEntriesFrom(_1, _repeated_RewardReceivedCollection_codec);
+				RewardReceivedCollection_.AddEntriesFrom(p1, _repeated_RewardReceivedCollection_codec);
 				break;
 			}
 		}

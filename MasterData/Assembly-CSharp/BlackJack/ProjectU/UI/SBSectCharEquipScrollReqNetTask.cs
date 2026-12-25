@@ -6,10 +6,10 @@ public class SBSectCharEquipScrollReqNetTask : PeakArenaNetTaskBase<SBSectCharEq
 
 	public long scrollInstanceId { get; private set; }
 
-	public SBSectCharEquipScrollReqNetTask(int _1, long _1)
+	public SBSectCharEquipScrollReqNetTask(int p1, long p2)
 	{
-		charId = _1;
-		scrollInstanceId = _1;
+		charId = p1;
+		scrollInstanceId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,11 +29,11 @@ public class SBSectCharEquipScrollReqNetTask : PeakArenaNetTaskBase<SBSectCharEq
 		m_playerContext.EventOnSBSectCharEquipScrollAck -= OnReqSBSectCharEquipScrollAck;
 	}
 
-	private void OnReqSBSectCharEquipScrollAck(int _1, int _1, long _1)
+	private void OnReqSBSectCharEquipScrollAck(int p1, int p2, long p3)
 	{
-		if (_1 == charId && _1 == scrollInstanceId)
+		if (p2 == charId && p3 == scrollInstanceId)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

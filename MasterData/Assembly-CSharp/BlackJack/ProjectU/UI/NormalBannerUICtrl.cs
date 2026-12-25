@@ -1,4 +1,5 @@
 using System;
+using System.Linq;
 using BlackJack.BJFramework.Runtime;
 using BlackJack.BJFramework.Runtime.Prefab;
 using BlackJack.BJFramework.Runtime.UI;
@@ -57,14 +58,14 @@ public class NormalBannerUICtrl : BaseBannerUICtrl
 		}
 	}
 
-	public void Show(ConfigDataCardPoolInfo _1)
+	public void Show(ConfigDataCardPoolInfo p1)
 	{
-		m_poolCardCfg = _1;
+		m_poolCardCfg = p1;
 		if (m_txtTime != null)
 		{
 			ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-			DateTime dateTime = playerContext.GamePlayer._0024zWD(_1.ID);
-			DateTime dateTime2 = playerContext.GamePlayer._0024YWD(_1.ID);
+			DateTime dateTime = playerContext.GamePlayer._0024byD(p1.ID);
+			DateTime dateTime2 = playerContext.GamePlayer._0024AyD(p1.ID);
 			if (dateTime != DateTime.MinValue && dateTime2 != DateTime.MinValue && dateTime != DateTime.MaxValue && dateTime2 != DateTime.MaxValue)
 			{
 				m_txtTime.text = $"{UIUtility.DateTimeToStringNoYear(dateTime2)}-{UIUtility.DateTimeToStringNoYear(dateTime)}";
@@ -74,15 +75,19 @@ public class NormalBannerUICtrl : BaseBannerUICtrl
 				m_txtTime.text = "";
 			}
 		}
-		m_collectionBoxGroup.SetActiveSafely(_1: false);
-		m_descButton.SetActiveSafely(_1: false);
+		m_collectionBoxGroup.SetActiveSafely(p2: false);
+		m_descButton.SetActiveSafely(p2: false);
 		if (m_poolCardCfg.PoolType == CardPoolType.CardPoolType_Activity)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024Yae(m_poolCardCfg.ID);
-			if (iLBOperationalActivityBase != null && ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(iLBOperationalActivityBase._0024pIe()) != null)
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024ABe(m_poolCardCfg.ID);
+			if (iLBOperationalActivityBase != null && ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(iLBOperationalActivityBase._0024eke()) != null)
 			{
-				m_descButton.SetActiveSafely(_1: true);
+				m_descButton.SetActiveSafely(p2: true);
 			}
+		}
+		else if (m_descButton != null && GetSpecialConditionPoolDescription() != null)
+		{
+			m_descButton.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -91,11 +96,11 @@ public class NormalBannerUICtrl : BaseBannerUICtrl
 		OnPreviewChr(0);
 	}
 
-	public override void EnableWatch(bool _1)
+	public override void EnableWatch(bool p1)
 	{
 		if (m_btnWatch != null)
 		{
-			m_btnWatch.SetActiveSafely(_1);
+			m_btnWatch.SetActiveSafely(p1);
 		}
 	}
 
@@ -107,10 +112,32 @@ public class NormalBannerUICtrl : BaseBannerUICtrl
 		}
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private ConfigDataOperationalActivityDescription GetSpecialConditionPoolDescription()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024Yae(m_poolCardCfg.ID);
-		ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(iLBOperationalActivityBase?._0024pIe() ?? 0);
+		if (m_poolCardCfg.PoolType != CardPoolType.CardPoolType_Condition || m_poolCardCfg.PoolUpType != CardPoolUpType.CardPoolUpType_GuaranteeSP)
+		{
+			return null;
+		}
+		int num = m_poolCardCfg.UnLockCondition.FirstOrDefault((ConditionInfo p1) => p1.CondType == ConditionType.ConditionType_OperationalActivity)?.P1 ?? 0;
+		if (num <= 0)
+		{
+			return null;
+		}
+		return ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(num);
+	}
+
+	private void OnDescButtonClick(UIControllerBase p1)
+	{
+		ConfigDataOperationalActivityDescription configDataOperationalActivityDescription;
+		if (m_poolCardCfg.PoolType == CardPoolType.CardPoolType_Condition)
+		{
+			configDataOperationalActivityDescription = GetSpecialConditionPoolDescription();
+		}
+		else
+		{
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024ABe(m_poolCardCfg.ID);
+			configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(iLBOperationalActivityBase?._0024eke() ?? 0);
+		}
 		if (configDataOperationalActivityDescription != null)
 		{
 			FunctionDescUITask.StartTask(configDataOperationalActivityDescription);

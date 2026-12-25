@@ -238,26 +238,26 @@ public class UIPrimitiveBase : MaskableGraphic, ILayoutElement, ICanvasRaycastFi
 		useLegacyMeshGeneration = false;
 	}
 
-	protected UIVertex[] SetVbo(Vector2[] _1, Vector2[] _1)
+	protected UIVertex[] SetVbo(Vector2[] p1, Vector2[] p2)
 	{
 		UIVertex[] array = new UIVertex[4];
-		for (int i = 0; i < _1.Length; i++)
+		for (int i = 0; i < p1.Length; i++)
 		{
 			UIVertex simpleVert = UIVertex.simpleVert;
 			simpleVert.color = color;
-			simpleVert.position = _1[i];
-			simpleVert.uv0 = _1[i];
+			simpleVert.position = p1[i];
+			simpleVert.uv0 = p2[i];
 			array[i] = simpleVert;
 		}
 		return array;
 	}
 
-	protected Vector2[] IncreaseResolution(Vector2[] _1)
+	protected Vector2[] IncreaseResolution(Vector2[] p1)
 	{
-		return IncreaseResolution(new List<Vector2>(_1)).ToArray();
+		return IncreaseResolution(new List<Vector2>(p1)).ToArray();
 	}
 
-	protected List<Vector2> IncreaseResolution(List<Vector2> _1)
+	protected List<Vector2> IncreaseResolution(List<Vector2> p1)
 	{
 		outputList.Clear();
 		switch (ImproveResolution)
@@ -266,18 +266,18 @@ public class UIPrimitiveBase : MaskableGraphic, ILayoutElement, ICanvasRaycastFi
 		{
 			float num3 = 0f;
 			float num = 0f;
-			for (int j = 0; j < _1.Count - 1; j++)
+			for (int j = 0; j < p1.Count - 1; j++)
 			{
-				num3 += Vector2.Distance(_1.get_Item(j), _1.get_Item(j + 1));
+				num3 += Vector2.Distance(p1.get_Item(j), p1.get_Item(j + 1));
 			}
 			ResolutionToNativeSize(num3);
 			num = num3 / m_Resolution;
 			int num4 = 0;
-			for (int k = 0; k < _1.Count - 1; k++)
+			for (int k = 0; k < p1.Count - 1; k++)
 			{
-				Vector2 vector3 = _1.get_Item(k);
+				Vector2 vector3 = p1.get_Item(k);
 				outputList.Add(vector3);
-				Vector2 vector4 = _1.get_Item(k + 1);
+				Vector2 vector4 = p1.get_Item(k + 1);
 				float num5 = Vector2.Distance(vector3, vector4) / num;
 				float num6 = 1f / num5;
 				for (int l = 0; (float)l < num5; l++)
@@ -291,11 +291,11 @@ public class UIPrimitiveBase : MaskableGraphic, ILayoutElement, ICanvasRaycastFi
 		}
 		case ResolutionMode.PerSegment:
 		{
-			for (int i = 0; i < _1.Count - 1; i++)
+			for (int i = 0; i < p1.Count - 1; i++)
 			{
-				Vector2 vector = _1.get_Item(i);
+				Vector2 vector = p1.get_Item(i);
 				outputList.Add(vector);
-				Vector2 vector2 = _1.get_Item(i + 1);
+				Vector2 vector2 = p1.get_Item(i + 1);
 				ResolutionToNativeSize(Vector2.Distance(vector, vector2));
 				float num = 1f / m_Resolution;
 				for (float num2 = 1f; num2 < m_Resolution; num2++)
@@ -314,7 +314,7 @@ public class UIPrimitiveBase : MaskableGraphic, ILayoutElement, ICanvasRaycastFi
 	{
 	}
 
-	protected virtual void ResolutionToNativeSize(float _1)
+	protected virtual void ResolutionToNativeSize(float p1)
 	{
 	}
 
@@ -326,7 +326,7 @@ public class UIPrimitiveBase : MaskableGraphic, ILayoutElement, ICanvasRaycastFi
 	{
 	}
 
-	public virtual bool IsRaycastLocationValid(Vector2 _1, Camera _1)
+	public virtual bool IsRaycastLocationValid(Vector2 p1, Camera p2)
 	{
 		if (m_EventAlphaThreshold >= 1f)
 		{
@@ -337,7 +337,7 @@ public class UIPrimitiveBase : MaskableGraphic, ILayoutElement, ICanvasRaycastFi
 		{
 			return true;
 		}
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(rectTransform, _1, _1, out var localPoint);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(rectTransform, p1, p2, out var localPoint);
 		Rect pixelAdjustedRect = GetPixelAdjustedRect();
 		localPoint.x += rectTransform.pivot.x * pixelAdjustedRect.width;
 		localPoint.y += rectTransform.pivot.y * pixelAdjustedRect.height;
@@ -357,25 +357,25 @@ public class UIPrimitiveBase : MaskableGraphic, ILayoutElement, ICanvasRaycastFi
 		}
 	}
 
-	private Vector2 MapCoordinate(Vector2 _1, Rect _1)
+	private Vector2 MapCoordinate(Vector2 p1, Rect p2)
 	{
 		_ = sprite.rect;
-		return new Vector2(_1.x * _1.width, _1.y * _1.height);
+		return new Vector2(p1.x * p2.width, p1.y * p2.height);
 	}
 
-	private Vector4 GetAdjustedBorders(Vector4 _1, Rect _1)
+	private Vector4 GetAdjustedBorders(Vector4 p1, Rect p2)
 	{
 		for (int i = 0; i <= 1; i++)
 		{
-			float num = _1.get_Item(i) + _1.get_Item(i + 2);
-			if (_1.size.get_Item(i) < num && num != 0f)
+			float num = p1.get_Item(i) + p1.get_Item(i + 2);
+			if (p2.size.get_Item(i) < num && num != 0f)
 			{
-				float num2 = _1.size.get_Item(i) / num;
-				_1.get_Item(i) *= num2;
-				_1.get_Item(i + 2) *= num2;
+				float num2 = p2.size.get_Item(i) / num;
+				p1.get_Item(i) *= num2;
+				p1.get_Item(i + 2) *= num2;
 			}
 		}
-		return _1;
+		return p1;
 	}
 
 	protected override void OnEnable()

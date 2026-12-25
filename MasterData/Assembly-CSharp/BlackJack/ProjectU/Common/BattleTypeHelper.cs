@@ -4,69 +4,69 @@ namespace BlackJack.ProjectU.Common;
 
 public static class BattleTypeHelper
 {
-	public static bool _0024geb(this BattleType _1)
+	public static bool _0024LEb(this BattleType p1)
 	{
-		if (_1 != BattleType.BattleType_PeakArena && _1 != BattleType.BattleType_FastMatchingArena && _1 != BattleType.BattleType_PeakArenaPlus)
+		if (p1 != BattleType.BattleType_PeakArena && p1 != BattleType.BattleType_FastMatchingArena && p1 != BattleType.BattleType_PeakArenaPlus)
 		{
-			return _1 == BattleType.BattleType_PeakArenaOldWorld;
+			return p1 == BattleType.BattleType_PeakArenaOldWorld;
 		}
 		return true;
 	}
 
-	public static bool _0024Geb(this BattleType _1)
+	public static bool _0024mEb(this BattleType p1)
 	{
-		return _1 == BattleType.BattleType_PeakArenaPlus;
+		return p1 == BattleType.BattleType_PeakArenaPlus;
 	}
 
-	public static bool _0024heb(this BattleType _1)
+	public static bool _0024MEb(this BattleType p1)
 	{
-		return _1 == BattleType.BattleType_PeakArenaOldWorld;
+		return p1 == BattleType.BattleType_PeakArenaOldWorld;
 	}
 
-	public static bool _0024Heb(this BattleType _1)
+	public static bool _0024nEb(this BattleType p1)
 	{
-		return _1 == BattleType.BattleType_SouShenPVPFast;
+		return p1 == BattleType.BattleType_SouShenPVPFast;
 	}
 
-	public static bool _0024ieb(this BattleType _1)
+	public static bool _0024NEb(this BattleType p1)
 	{
-		return _1 == BattleType.BattleType_PeakArenaLobby;
+		return p1 == BattleType.BattleType_PeakArenaLobby;
 	}
 
-	public static bool _0024Ieb(this int _1)
+	public static bool _0024oEb(this int p1)
 	{
-		return _1 > 0;
+		return p1 > 0;
 	}
 
-	public static bool _0024jeb(this int _1)
+	public static bool _0024OEb(this int p1)
 	{
-		return (_1 & 2) > 0;
+		return (p1 & 2) > 0;
 	}
 
-	public static bool _0024Jeb(this int _1)
+	public static bool _0024pEb(this int p1)
 	{
-		return (_1 & 1) > 0;
+		return (p1 & 1) > 0;
 	}
 
-	public static bool _0024keb(this int _1)
+	public static bool _0024PEb(this int p1)
 	{
-		return (_1 & 8) > 0;
+		return (p1 & 8) > 0;
 	}
 
-	public static bool _0024Keb(this BattleType _1)
+	public static bool _0024qEb(this BattleType p1)
 	{
-		if (_1 != BattleType.BattleType_SouShenNormal && _1 != BattleType.BattleType_SouShenMonsterRefiner && _1 != BattleType.BattleType_SouShenBoss && _1 != BattleType.BattleType_SouShenPVPFast)
+		if (p1 != BattleType.BattleType_SouShenNormal && p1 != BattleType.BattleType_SouShenMonsterRefiner && p1 != BattleType.BattleType_SouShenBoss && p1 != BattleType.BattleType_SouShenPVPFast)
 		{
-			return _1 == BattleType.BattleType_SouShenReview;
+			return p1 == BattleType.BattleType_SouShenReview;
 		}
 		return true;
 	}
 
-	public static bool _0024leb(this BattleType _1)
+	public static bool _0024QEb(this BattleType p1)
 	{
-		if (_1 != BattleType.BattleType_XiyouBoss && _1 != BattleType.BattleType_XiyouStory)
+		if (p1 != BattleType.BattleType_XiyouBoss && p1 != BattleType.BattleType_XiyouStory)
 		{
-			return _1 == BattleType.BattleType_XiyouStoryBoss;
+			return p1 == BattleType.BattleType_XiyouStoryBoss;
 		}
 		return true;
 	}

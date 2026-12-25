@@ -22,34 +22,34 @@ public class ShowingAccessoryUIController : UIControllerBase
 
 	public InstanceBagItem InsItem { get; private set; }
 
-	public void InitCtrl(Action<UIControllerBase> _1, Action<UIControllerBase> _1)
+	public void InitCtrl(Action<UIControllerBase> p1, Action<UIControllerBase> p2)
 	{
 		m_scrollItem.Init(this);
-		m_scrollItem.EventOnUIItemNeedFill = _1;
+		m_scrollItem.EventOnUIItemNeedFill = p2;
 		m_itemCtrl.Init();
-		m_itemCtrl.RegisterItemClickEvent(_1);
+		m_itemCtrl.RegisterItemClickEvent(p1);
 	}
 
-	public void SetItem(InstanceBagItem _1, CareerType _1, bool _1, bool _1)
+	public void SetItem(InstanceBagItem p1, CareerType p2, bool p3, bool p4)
 	{
-		InsItem = _1;
-		m_itemCtrl.SetActiveSafely(_1: true);
-		m_itemCtrl.SetItemInfo(_1, BattleHelper._0024xUb(), _1: false);
-		bool flag = SelectAccessoriesUIController.CanAccessoryBeEquipped(_1.m_itemId, _1);
+		InsItem = p1;
+		m_itemCtrl.SetActiveSafely(p2: true);
+		m_itemCtrl.SetItemInfo(p1, BattleHelper._0024EVb(), p3: false);
+		bool flag = SelectAccessoriesUIController.CanAccessoryBeEquipped(p1.m_itemId, p2);
 		m_itemCtrl.SetDark(!flag);
-		m_isInFormation.SetActiveSafely(_1);
-		SetCheckFrame(_1);
+		m_isInFormation.SetActiveSafely(p3);
+		SetCheckFrame(p4);
 	}
 
 	public void SetEmpty()
 	{
 		InsItem = null;
-		m_itemCtrl.SetActiveSafely(_1: false);
-		SetCheckFrame(_1: false);
+		m_itemCtrl.SetActiveSafely(p2: false);
+		SetCheckFrame(p1: false);
 	}
 
-	public void SetCheckFrame(bool _1)
+	public void SetCheckFrame(bool p1)
 	{
-		m_itemCtrl.ShowCheckFrame(_1);
+		m_itemCtrl.ShowCheckFrame(p1);
 	}
 }

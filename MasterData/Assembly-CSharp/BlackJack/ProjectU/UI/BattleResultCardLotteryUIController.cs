@@ -23,16 +23,16 @@ public class BattleResultCardLotteryUIController : BattleResultProcessUIControll
 		m_lotteryCtrl.m_clickButton.onClick.AddListener(OnContinueBtnClicked);
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
 		List<BagItem> list = new List<BagItem>();
-		list.AddRange(_1.normalRewardList);
-		list.AddRange(_1.dailyRewardList);
-		list.AddRange(_1.teamRewardList);
-		list.AddRange(_1.achieveRewardList);
-		list.AddRange(_1.buddhaHighRewardList);
-		list.AddRange(_1.treasureRewardList);
-		list.AddRange(_1.newbeeRewardList);
+		list.AddRange(p1.normalRewardList);
+		list.AddRange(p1.dailyRewardList);
+		list.AddRange(p1.teamRewardList);
+		list.AddRange(p1.achieveRewardList);
+		list.AddRange(p1.buddhaHighRewardList);
+		list.AddRange(p1.treasureRewardList);
+		list.AddRange(p1.newbeeRewardList);
 		m_cardPool.Clear();
 		foreach (BagItem item in list)
 		{
@@ -47,8 +47,8 @@ public class BattleResultCardLotteryUIController : BattleResultProcessUIControll
 	protected override void OnStartProcess()
 	{
 		gameObject.SetActive(value: true);
-		m_lotteryCtrl.UpdateView(m_cardPool, m_cardPool, _1: false);
-		m_lotteryCtrl.m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_lotteryCtrl.UpdateView(m_cardPool, m_cardPool, p3: false);
+		m_lotteryCtrl.m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 		{
 			Debug.Log("[BattleResultCardLotteryUIController]OnStartProcess m_canClick = true");
 			m_lotteryCtrl.NormalShow();
@@ -58,7 +58,7 @@ public class BattleResultCardLotteryUIController : BattleResultProcessUIControll
 	private void OnContinueBtnClicked()
 	{
 		Debug.Log("[BattleResultCardLotteryUIController]OnContinueBtnClicked");
-		m_lotteryCtrl.m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_lotteryCtrl.m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			Debug.Log("[ResultReward]End");
 			End();

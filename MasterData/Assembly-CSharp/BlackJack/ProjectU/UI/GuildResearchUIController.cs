@@ -134,24 +134,24 @@ internal class GuildResearchUIController : UIControllerBase
 
 	private ProjectUPlayerContext playerContext => GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 
-	public UIPlayingEffectInfo[] UIControllerEffectInfos(bool _1)
+	public UIPlayingEffectInfo[] UIControllerEffectInfos(bool p1)
 	{
 		return new UIPlayingEffectInfo[1]
 		{
-			new UIPlayingEffectInfo(m_showCommonUIController, _1 ? "Show" : "Close")
+			new UIPlayingEffectInfo(m_showCommonUIController, p1 ? "Show" : "Close")
 		};
 	}
 
-	public UIProcess UIControllerShowOrHide(bool _1)
+	public UIProcess UIControllerShowOrHide(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, UIControllerEffectInfos(_1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, UIControllerEffectInfos(p1));
 	}
 
-	public GuildResearchSkillTreeItemUIController GetItemCtrlByNodeLocation(int _1)
+	public GuildResearchSkillTreeItemUIController GetItemCtrlByNodeLocation(int p1)
 	{
-		if (m_researchItemCtrlDic.ContainsKey(_1))
+		if (m_researchItemCtrlDic.ContainsKey(p1))
 		{
-			return m_researchItemCtrlDic.get_Item(_1);
+			return m_researchItemCtrlDic.get_Item(p1);
 		}
 		Debug.LogError("GuildResearchUIController GetItemCtrlByNodeLocation : cant find nodeLocation in prefab");
 		return null;
@@ -165,8 +165,8 @@ internal class GuildResearchUIController : UIControllerBase
 		{
 		}
 		BindItem();
-		m_afterDonationItemController = UIUtility.AttachCommonItemIconCtrl(m_afterDonationItemGameObject, true, true);
-		m_todaySupplyItemController = UIUtility.AttachCommonItemIconCtrl(m_todaySupplyItemGameObject, true, true);
+		m_afterDonationItemController = UIUtility.AttachCommonItemIconCtrl(m_afterDonationItemGameObject, p2: true, p3: true);
+		m_todaySupplyItemController = UIUtility.AttachCommonItemIconCtrl(m_todaySupplyItemGameObject, p2: true, p3: true);
 		m_textPoolIns.Setup(m_explaniationGameObject, m_explaniationListRootGameObject);
 		m_explaniationGameObject.SetActive(value: false);
 		m_explainContentRectOriginAnchoredPos = m_introductionScorllRect.content.anchoredPosition;
@@ -174,19 +174,19 @@ internal class GuildResearchUIController : UIControllerBase
 		m_currencyUIController.InitCurrencyInfo(ShowCurrencyType.Gold, ShowCurrencyType.Crystal);
 	}
 
-	public void UpdateCurrencyTag(ShowCurrencyType _1, ShowCurrencyType _1, GuildResearchUITask _1)
+	public void UpdateCurrencyTag(ShowCurrencyType p1, ShowCurrencyType p2, GuildResearchUITask p3)
 	{
-		m_currencyUIController.m_belongTask = _1;
+		m_currencyUIController.m_belongTask = p3;
 	}
 
-	public void UpdateResearchNodes(List<GuildResearchNodeInfo> _1)
+	public void UpdateResearchNodes(List<GuildResearchNodeInfo> p1)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			int nodeLocation = _1.get_Item(i).m_configDataInfo.NodeLocation;
+			int nodeLocation = p1.get_Item(i).m_configDataInfo.NodeLocation;
 			if (m_researchItemCtrlDic.ContainsKey(nodeLocation))
 			{
-				m_researchItemCtrlDic.get_Item(nodeLocation).UpdateItem(_1.get_Item(i));
+				m_researchItemCtrlDic.get_Item(nodeLocation).UpdateItem(p1.get_Item(i));
 				m_researchItemCtrlDic.get_Item(nodeLocation).SetButtonClickListener("m_ItemButtonEx", OnItemClick);
 			}
 			else
@@ -196,24 +196,24 @@ internal class GuildResearchUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateGiftPanel(GuildResearchNodeInfo _1, GuildTitle _1)
+	public void UpdateGiftPanel(GuildResearchNodeInfo p1, GuildTitle p2)
 	{
-		UpdateRecommendLabelCheckBox(_1, _1);
-		playerContext.GamePlayer._0024mxd();
-		if (_1 != null)
+		UpdateRecommendLabelCheckBox(p1, p2);
+		playerContext.GamePlayer._0024oyd();
+		if (p1 != null)
 		{
-			int currentLevel = _1.CurrentLevel;
-			int maxLevel = _1.MaxLevel;
-			int currentExp = _1.CurrentExp;
-			int currentLevelMaxExp = _1.CurrentLevelMaxExp;
-			m_giftNameText.text = _1.m_configDataInfo.Name;
-			m_giftIconImage.sprite = AssetUtility.GetSprite(_1.m_configDataInfo.IconPath);
-			UpdateExplain(_1);
+			int currentLevel = p1.CurrentLevel;
+			int maxLevel = p1.MaxLevel;
+			int currentExp = p1.CurrentExp;
+			int currentLevelMaxExp = p1.CurrentLevelMaxExp;
+			m_giftNameText.text = p1.m_configDataInfo.Name;
+			m_giftIconImage.sprite = AssetUtility.GetSprite(p1.m_configDataInfo.IconPath);
+			UpdateExplain(p1);
 			m_explaniationLevelNumText.text = currentLevel + "/" + maxLevel;
 			m_progessBar.fillAmount = (float)currentExp / (float)currentLevelMaxExp;
 			m_progressText.text = currentExp + "/" + currentLevelMaxExp;
 		}
-		switch (_1.m_statusType)
+		switch (p1.m_statusType)
 		{
 		case GuildResearchNodeInfo.GuildResearchSkillTreeItemStateType.NotOpen:
 			m_explaniationCurrentUIStateController.SetToUIStateExtra("Locked");
@@ -228,15 +228,15 @@ internal class GuildResearchUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateNodeRightInfoGroup(CurrencyType _1, int _1, int _1, long _1, int _1, int _1, ConfigDataItemInfo _1, int _1, int _1, int _1, int _1, int _1)
+	public void UpdateNodeRightInfoGroup(CurrencyType p1, int p2, int p3, long p4, int p5, int p6, ConfigDataItemInfo p7, int p8, int p9, int p10, int p11, int p12)
 	{
 		m_currencyUIController.UpdatePlayerResource();
-		m_afterDonationItemNumText.SetActiveSafely(_1: true);
-		m_afterDonationItemNumText.text = _1.ToString();
-		m_todaySupplyItemController.SetItemInfo(_1.ItemType, _1.ID, _1.ToString());
-		m_topWeekLeftNumText.text = $"<size=40><color=#B84B10FF>{_1 - _1}</color></size>/{_1}";
-		m_topExchangeNumText.text = _1.ToString();
-		if (_1 < _1)
+		m_afterDonationItemNumText.SetActiveSafely(p2: true);
+		m_afterDonationItemNumText.text = p12.ToString();
+		m_todaySupplyItemController.SetItemInfo(p7.ItemType, p7.ID, p10.ToString());
+		m_topWeekLeftNumText.text = $"<size=40><color=#B84B10FF>{p3 - p2}</color></size>/{p3}";
+		m_topExchangeNumText.text = p5.ToString();
+		if (p4 < p5)
 		{
 			m_pinkButtonUIStateController.SetToUIStateExtra("Grey");
 		}
@@ -244,11 +244,11 @@ internal class GuildResearchUIController : UIControllerBase
 		{
 			m_pinkButtonUIStateController.SetToUIStateExtra("Normal");
 		}
-		UIUtility.SetCurrencyImg(m_topExchangeImage, _1);
-		m_bottomWeekLeftNumText.text = $"<size=40><color=#B84B10FF>{_1 - _1}</color></size>/{_1}";
-		m_bottomExchangeNumText.text = ((_1 > _1) ? $"{_1}/<Color=#D56263FF><size=12>{_1}</size></color>" : $"{_1}/<size=12>{_1}</size>");
-		m_bottomExchangeImage.sprite = AssetUtility.GetSprite(_1.ItemIcon);
-		if (_1 < _1)
+		UIUtility.SetCurrencyImg(m_topExchangeImage, p1);
+		m_bottomWeekLeftNumText.text = $"<size=40><color=#B84B10FF>{p9 - p8}</color></size>/{p9}";
+		m_bottomExchangeNumText.text = ((p10 > p11) ? $"{p10}/<Color=#D56263FF><size=12>{p11}</size></color>" : $"{p10}/<size=12>{p11}</size>");
+		m_bottomExchangeImage.sprite = AssetUtility.GetSprite(p7.ItemIcon);
+		if (p11 < p10)
 		{
 			m_blueButtonUIStateController.SetToUIStateExtra("Grey");
 		}
@@ -258,12 +258,12 @@ internal class GuildResearchUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateUnlockedPanel(ConfigDataGuildTalentTree _1)
+	public void UpdateUnlockedPanel(ConfigDataGuildTalentTree p1)
 	{
 		m_labelGroup.SetActive(value: false);
 		string text = "";
 		string text2 = "";
-		foreach (Prerequest prerequest in _1.Prerequests)
+		foreach (Prerequest prerequest in p1.Prerequests)
 		{
 			text = text + " " + ConfigDataLoader.Instance.GetConfigDataGuildTalentTree(prerequest.TalentID).Name;
 			text2 = text2 + " " + prerequest.Level;
@@ -272,12 +272,12 @@ internal class GuildResearchUIController : UIControllerBase
 		m_lockReqLevelText.text = text2;
 	}
 
-	public void UpdateRecommendLabelCheckBox(GuildResearchNodeInfo _1, GuildTitle _1)
+	public void UpdateRecommendLabelCheckBox(GuildResearchNodeInfo p1, GuildTitle p2)
 	{
-		if ((_1.m_statusType == GuildResearchNodeInfo.GuildResearchSkillTreeItemStateType.Open || _1.m_statusType == GuildResearchNodeInfo.GuildResearchSkillTreeItemStateType.CanOpen) && (_1 == GuildTitle.Chairman || _1 == GuildTitle.ViceChairman))
+		if ((p1.m_statusType == GuildResearchNodeInfo.GuildResearchSkillTreeItemStateType.Open || p1.m_statusType == GuildResearchNodeInfo.GuildResearchSkillTreeItemStateType.CanOpen) && (p2 == GuildTitle.Chairman || p2 == GuildTitle.ViceChairman))
 		{
 			m_labelGroup.SetActive(value: true);
-			m_checkBoxGroupCommonUIStateController.SetToUIStateExtra(_1.m_isRecommend ? "Check" : "Empty");
+			m_checkBoxGroupCommonUIStateController.SetToUIStateExtra(p1.m_isRecommend ? "Check" : "Empty");
 		}
 		else
 		{
@@ -285,16 +285,16 @@ internal class GuildResearchUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemClick(UIControllerBase _1)
+	private void OnItemClick(UIControllerBase p1)
 	{
-		GuildResearchSkillTreeItemUIController guildResearchSkillTreeItemUIController = _1 as GuildResearchSkillTreeItemUIController;
+		GuildResearchSkillTreeItemUIController guildResearchSkillTreeItemUIController = p1 as GuildResearchSkillTreeItemUIController;
 		if (m_selectedItemCtrl == guildResearchSkillTreeItemUIController)
 		{
 			return;
 		}
 		if (m_selectedItemCtrl != null)
 		{
-			m_selectedItemCtrl.SetToSelect(_1: false);
+			m_selectedItemCtrl.SetToSelect(p1: false);
 		}
 		if (guildResearchSkillTreeItemUIController == null)
 		{
@@ -302,24 +302,24 @@ internal class GuildResearchUIController : UIControllerBase
 			return;
 		}
 		m_selectedItemCtrl = guildResearchSkillTreeItemUIController;
-		m_selectedItemCtrl.SetToSelect(_1: true);
+		m_selectedItemCtrl.SetToSelect(p1: true);
 		if (EventSkillNodeClick != null)
 		{
 			EventSkillNodeClick(m_selectedItemCtrl);
 		}
 	}
 
-	private void UpdateExplain(GuildResearchNodeInfo _1)
+	private void UpdateExplain(GuildResearchNodeInfo p1)
 	{
 		m_textPoolIns.Deactive();
 		int num = 0;
 		float num2 = 0f;
 		List<GameObject> list = new List<GameObject>();
-		string[] array = _1.m_configDataInfo.Info.Split('/');
+		string[] array = p1.m_configDataInfo.Info.Split('/');
 		foreach (string text in array)
 		{
-			bool _2 = true;
-			GameObject gameObject = m_textPoolIns.Allocate(out _2);
+			bool p2 = true;
+			GameObject gameObject = m_textPoolIns.Allocate(out p2);
 			Text component = gameObject.GetComponent<Text>();
 			if ((bool)component)
 			{
@@ -330,7 +330,7 @@ internal class GuildResearchUIController : UIControllerBase
 		LayoutRebuilder.ForceRebuildLayoutImmediate(m_introductionScorllRect.content);
 		foreach (GameObject item in list)
 		{
-			if (num < _1.CurrentLevel && num < _1.MaxLevel - 1)
+			if (num < p1.CurrentLevel && num < p1.MaxLevel - 1)
 			{
 				num2 += item.GetComponent<RectTransform>().rect.height;
 			}

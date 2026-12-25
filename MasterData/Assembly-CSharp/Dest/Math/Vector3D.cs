@@ -13,11 +13,11 @@ public struct Vector3D
 
 	public double z;
 
-	public double this[int _1]
+	public double this[int p1]
 	{
 		get
 		{
-			return _1 switch
+			return p1 switch
 			{
 				0 => x, 
 				1 => y, 
@@ -27,7 +27,7 @@ public struct Vector3D
 		}
 		set
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case 0:
 				x = value;
@@ -66,106 +66,106 @@ public struct Vector3D
 
 	public static Vector3D right => new Vector3D(1.0, 0.0, 0.0);
 
-	public Vector3D(double _1, double _1, double _1)
+	public Vector3D(double p1, double p2, double p3)
 	{
-		x = _1;
-		y = _1;
-		z = _1;
+		x = p1;
+		y = p2;
+		z = p3;
 	}
 
-	public Vector3D(double _1, double _1)
+	public Vector3D(double p1, double p2)
 	{
-		x = _1;
-		y = _1;
+		x = p1;
+		y = p2;
 		z = 0.0;
 	}
 
-	public static Vector3D operator +(Vector3D _1, Vector3D _1)
+	public static Vector3D operator +(Vector3D p1, Vector3D p2)
 	{
-		return new Vector3D(_1.x + _1.x, _1.y + _1.y, _1.z + _1.z);
+		return new Vector3D(p1.x + p2.x, p1.y + p2.y, p1.z + p2.z);
 	}
 
-	public static Vector3D operator -(Vector3D _1, Vector3D _1)
+	public static Vector3D operator -(Vector3D p1, Vector3D p2)
 	{
-		return new Vector3D(_1.x - _1.x, _1.y - _1.y, _1.z - _1.z);
+		return new Vector3D(p1.x - p2.x, p1.y - p2.y, p1.z - p2.z);
 	}
 
-	public static Vector3D operator -(Vector3D _1)
+	public static Vector3D operator -(Vector3D p1)
 	{
-		return new Vector3D(0.0 - _1.x, 0.0 - _1.y, 0.0 - _1.z);
+		return new Vector3D(0.0 - p1.x, 0.0 - p1.y, 0.0 - p1.z);
 	}
 
-	public static Vector3D operator *(Vector3D _1, double _1)
+	public static Vector3D operator *(Vector3D p1, double p2)
 	{
-		return new Vector3D(_1.x * _1, _1.y * _1, _1.z * _1);
+		return new Vector3D(p1.x * p2, p1.y * p2, p1.z * p2);
 	}
 
-	public static Vector3D operator *(double _1, Vector3D _1)
+	public static Vector3D operator *(double p1, Vector3D p2)
 	{
-		return new Vector3D(_1.x * _1, _1.y * _1, _1.z * _1);
+		return new Vector3D(p2.x * p1, p2.y * p1, p2.z * p1);
 	}
 
-	public static Vector3D operator /(Vector3D _1, double _1)
+	public static Vector3D operator /(Vector3D p1, double p2)
 	{
-		return new Vector3D(_1.x / _1, _1.y / _1, _1.z / _1);
+		return new Vector3D(p1.x / p2, p1.y / p2, p1.z / p2);
 	}
 
-	public static bool operator ==(Vector3D _1, Vector3D _1)
+	public static bool operator ==(Vector3D p1, Vector3D p2)
 	{
-		return SqrMagnitude(_1 - _1) < 1E-05;
+		return SqrMagnitude(p1 - p2) < 1E-05;
 	}
 
-	public static bool operator !=(Vector3D _1, Vector3D _1)
+	public static bool operator !=(Vector3D p1, Vector3D p2)
 	{
-		return SqrMagnitude(_1 - _1) >= 1E-05;
+		return SqrMagnitude(p1 - p2) >= 1E-05;
 	}
 
-	public static Vector3D Lerp(Vector3D _1, Vector3D _1, double _1)
+	public static Vector3D Lerp(Vector3D p1, Vector3D p2, double p3)
 	{
-		if (_1 < 0.0)
+		if (p3 < 0.0)
 		{
-			_1 = 0.0;
+			p3 = 0.0;
 		}
-		else if (_1 > 1.0)
+		else if (p3 > 1.0)
 		{
-			_1 = 1.0;
+			p3 = 1.0;
 		}
-		return new Vector3D(_1.x + (_1.x - _1.x) * _1, _1.y + (_1.y - _1.y) * _1, _1.z + (_1.z - _1.z) * _1);
+		return new Vector3D(p1.x + (p2.x - p1.x) * p3, p1.y + (p2.y - p1.y) * p3, p1.z + (p2.z - p1.z) * p3);
 	}
 
-	public static Vector3D MoveTowards(Vector3D _1, Vector3D _1, double _1)
+	public static Vector3D MoveTowards(Vector3D p1, Vector3D p2, double p3)
 	{
-		Vector3D vector3D = _1 - _1;
+		Vector3D vector3D = p2 - p1;
 		double num = vector3D.magnitude;
-		if (num <= _1 || num == 0.0)
+		if (num <= p3 || num == 0.0)
 		{
-			return _1;
+			return p2;
 		}
-		return _1 + vector3D / num * _1;
+		return p1 + vector3D / num * p3;
 	}
 
-	public void Set(double _1, double _1, double _1)
+	public void Set(double p1, double p2, double p3)
 	{
-		x = _1;
-		y = _1;
-		z = _1;
+		x = p1;
+		y = p2;
+		z = p3;
 	}
 
-	public static Vector3D Scale(Vector3D _1, Vector3D _1)
+	public static Vector3D Scale(Vector3D p1, Vector3D p2)
 	{
-		return new Vector3D(_1.x * _1.x, _1.y * _1.y, _1.z * _1.z);
+		return new Vector3D(p1.x * p2.x, p1.y * p2.y, p1.z * p2.z);
 	}
 
-	public void Scale(Vector3D _1)
+	public void Scale(Vector3D p1)
 	{
-		x *= _1.x;
-		y *= _1.y;
-		z *= _1.z;
+		x *= p1.x;
+		y *= p1.y;
+		z *= p1.z;
 	}
 
-	public static Vector3D Cross(Vector3D _1, Vector3D _1)
+	public static Vector3D Cross(Vector3D p1, Vector3D p2)
 	{
-		return new Vector3D(_1.y * _1.z - _1.z * _1.y, _1.z * _1.x - _1.x * _1.z, _1.x * _1.y - _1.y * _1.x);
+		return new Vector3D(p1.y * p2.z - p1.z * p2.y, p1.z * p2.x - p1.x * p2.z, p1.x * p2.y - p1.y * p2.x);
 	}
 
 	public override int GetHashCode()
@@ -173,9 +173,9 @@ public struct Vector3D
 		return x.GetHashCode() ^ (y.GetHashCode() << 2) ^ (z.GetHashCode() >> 2);
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is Vector3D vector3D))
+		if (!(p1 is Vector3D vector3D))
 		{
 			return false;
 		}
@@ -186,17 +186,17 @@ public struct Vector3D
 		return false;
 	}
 
-	public static Vector3D Reflect(Vector3D _1, Vector3D _1)
+	public static Vector3D Reflect(Vector3D p1, Vector3D p2)
 	{
-		return -2.0 * Dot(_1, _1) * _1 + _1;
+		return -2.0 * Dot(p2, p1) * p2 + p1;
 	}
 
-	public static Vector3D Normalize(Vector3D _1)
+	public static Vector3D Normalize(Vector3D p1)
 	{
-		double num = Magnitude(_1);
+		double num = Magnitude(p1);
 		if (num > 9.99999974737875E-06)
 		{
-			return _1 / num;
+			return p1 / num;
 		}
 		return zero;
 	}
@@ -220,44 +220,44 @@ public struct Vector3D
 		return ToString(text);
 	}
 
-	public string ToString(string _1)
+	public string ToString(string p1)
 	{
 		object[] array = new object[3];
 		int num = 0;
-		string text = x.ToString(_1);
+		string text = x.ToString(p1);
 		array[num] = text;
 		int num2 = 1;
-		string text2 = y.ToString(_1);
+		string text2 = y.ToString(p1);
 		array[num2] = text2;
 		int num3 = 2;
-		string text3 = z.ToString(_1);
+		string text3 = z.ToString(p1);
 		array[num3] = text3;
 		return string.Format("({0}, {1}, {2})", array);
 	}
 
-	public static double Dot(Vector3D _1, Vector3D _1)
+	public static double Dot(Vector3D p1, Vector3D p2)
 	{
-		return _1.x * _1.x + _1.y * _1.y + _1.z * _1.z;
+		return p1.x * p2.x + p1.y * p2.y + p1.z * p2.z;
 	}
 
-	public static Vector3D Project(Vector3D _1, Vector3D _1)
+	public static Vector3D Project(Vector3D p1, Vector3D p2)
 	{
-		double num = Dot(_1, _1);
+		double num = Dot(p2, p2);
 		if (num < 1.40129846432482E-45)
 		{
 			return zero;
 		}
-		return _1 * Dot(_1, _1) / num;
+		return p2 * Dot(p1, p2) / num;
 	}
 
-	public static Vector3D Exclude(Vector3D _1, Vector3D _1)
+	public static Vector3D Exclude(Vector3D p1, Vector3D p2)
 	{
-		return _1 - Project(_1, _1);
+		return p2 - Project(p2, p1);
 	}
 
-	public static double Angle(Vector3D _1, Vector3D _1)
+	public static double Angle(Vector3D p1, Vector3D p2)
 	{
-		double num = Dot(_1.normalized, _1.normalized);
+		double num = Dot(p1.normalized, p2.normalized);
 		if (num < -1.0)
 		{
 			num = -1.0;
@@ -269,9 +269,9 @@ public struct Vector3D
 		return System.Math.Acos(num) * 57.29578;
 	}
 
-	public static double AngleForRad(Vector3D _1, Vector3D _1)
+	public static double AngleForRad(Vector3D p1, Vector3D p2)
 	{
-		double num = Dot(_1.normalized, _1.normalized);
+		double num = Dot(p1.normalized, p2.normalized);
 		if (num < -1.0)
 		{
 			num = -1.0;
@@ -283,22 +283,22 @@ public struct Vector3D
 		return System.Math.Acos(num);
 	}
 
-	public static double Distance(Vector3D _1, Vector3D _1)
+	public static double Distance(Vector3D p1, Vector3D p2)
 	{
-		Vector3D vector3D = new Vector3D(_1.x - _1.x, _1.y - _1.y, _1.z - _1.z);
+		Vector3D vector3D = new Vector3D(p1.x - p2.x, p1.y - p2.y, p1.z - p2.z);
 		return System.Math.Sqrt(vector3D.x * vector3D.x + vector3D.y * vector3D.y + vector3D.z * vector3D.z);
 	}
 
-	public static double DistancePow(Vector3D _1, Vector3D _1)
+	public static double DistancePow(Vector3D p1, Vector3D p2)
 	{
-		return (_1.x - _1.x) * (_1.x - _1.x) + (_1.y - _1.y) * (_1.y - _1.y) + (_1.z - _1.z) * (_1.z - _1.z);
+		return (p1.x - p2.x) * (p1.x - p2.x) + (p1.y - p2.y) * (p1.y - p2.y) + (p1.z - p2.z) * (p1.z - p2.z);
 	}
 
-	public static double DistanceEx(Vector3D _1, Vector3D _1)
+	public static double DistanceEx(Vector3D p1, Vector3D p2)
 	{
-		double num = System.Math.Abs(_1.x - _1.x);
-		double num2 = System.Math.Abs(_1.y - _1.y);
-		double num3 = System.Math.Abs(_1.z - _1.z);
+		double num = System.Math.Abs(p2.x - p1.x);
+		double num2 = System.Math.Abs(p2.y - p1.y);
+		double num3 = System.Math.Abs(p2.z - p1.z);
 		if (num == 0.0 && num2 == 0.0 && num3 == 0.0)
 		{
 			return 0.0;
@@ -336,73 +336,73 @@ public struct Vector3D
 		return num4 / System.Math.Sin(a5);
 	}
 
-	public static Vector3D ClampMagnitude(Vector3D _1, double _1)
+	public static Vector3D ClampMagnitude(Vector3D p1, double p2)
 	{
-		if (_1.sqrMagnitude > _1 * _1)
+		if (p1.sqrMagnitude > p2 * p2)
 		{
-			return _1.normalized * _1;
+			return p1.normalized * p2;
 		}
-		return _1;
+		return p1;
 	}
 
-	public static double Magnitude(Vector3D _1)
+	public static double Magnitude(Vector3D p1)
 	{
-		return System.Math.Sqrt(_1.x * _1.x + _1.y * _1.y + _1.z * _1.z);
+		return System.Math.Sqrt(p1.x * p1.x + p1.y * p1.y + p1.z * p1.z);
 	}
 
-	public static double SqrMagnitude(Vector3D _1)
+	public static double SqrMagnitude(Vector3D p1)
 	{
-		return _1.x * _1.x + _1.y * _1.y + _1.z * _1.z;
+		return p1.x * p1.x + p1.y * p1.y + p1.z * p1.z;
 	}
 
-	public static Vector3D Min(Vector3D _1, Vector3D _1)
+	public static Vector3D Min(Vector3D p1, Vector3D p2)
 	{
-		return new Vector3D(System.Math.Min(_1.x, _1.x), System.Math.Min(_1.y, _1.y), System.Math.Min(_1.z, _1.z));
+		return new Vector3D(System.Math.Min(p1.x, p2.x), System.Math.Min(p1.y, p2.y), System.Math.Min(p1.z, p2.z));
 	}
 
-	public static Vector3D Max(Vector3D _1, Vector3D _1)
+	public static Vector3D Max(Vector3D p1, Vector3D p2)
 	{
-		return new Vector3D(System.Math.Max(_1.x, _1.x), System.Math.Max(_1.y, _1.y), System.Math.Max(_1.z, _1.z));
+		return new Vector3D(System.Math.Max(p1.x, p2.x), System.Math.Max(p1.y, p2.y), System.Math.Max(p1.z, p2.z));
 	}
 
-	public static bool IsSameDirection(Vector3D _1, Vector3D _1)
+	public static bool IsSameDirection(Vector3D p1, Vector3D p2)
 	{
-		return _1.normalized == _1.normalized;
+		return p1.normalized == p2.normalized;
 	}
 
-	public static bool IsInRangeSimilar(Vector3D _1, Vector3D _1, double _1)
+	public static bool IsInRangeSimilar(Vector3D p1, Vector3D p2, double p3)
 	{
-		if (_1.x <= _1.x + _1 && _1.x >= _1.x - _1 && _1.y <= _1.y + _1 && _1.y >= _1.y - _1 && _1.z <= _1.z + _1)
+		if (p1.x <= p2.x + p3 && p1.x >= p2.x - p3 && p1.y <= p2.y + p3 && p1.y >= p2.y - p3 && p1.z <= p2.z + p3)
 		{
-			return _1.z >= _1.z - _1;
+			return p1.z >= p2.z - p3;
 		}
 		return false;
 	}
 
-	public static Vector3D GetNormalizedVerticalVector(Vector3D _1)
+	public static Vector3D GetNormalizedVerticalVector(Vector3D p1)
 	{
-		if (_1 == zero)
+		if (p1 == zero)
 		{
 			return zero;
 		}
 		Vector3D vector3D = zero;
 		double num = 0.0;
-		if (_1.x != 0.0)
+		if (p1.x != 0.0)
 		{
-			num = _1.y + _1.z;
-			vector3D.x = (0.0 - num) / _1.x;
+			num = p1.y + p1.z;
+			vector3D.x = (0.0 - num) / p1.x;
 			vector3D.y = (vector3D.z = 1.0);
 		}
-		else if (_1.y != 0.0)
+		else if (p1.y != 0.0)
 		{
-			num = _1.z;
-			vector3D.y = (0.0 - num) / _1.y;
+			num = p1.z;
+			vector3D.y = (0.0 - num) / p1.y;
 			vector3D.x = (vector3D.z = 1.0);
 		}
-		else if (_1.z != 0.0)
+		else if (p1.z != 0.0)
 		{
 			num = 0.0;
-			vector3D.z = (0.0 - num) / _1.z;
+			vector3D.z = (0.0 - num) / p1.z;
 			vector3D.x = (vector3D.y = 1.0);
 		}
 		return vector3D.normalized;

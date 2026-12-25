@@ -199,21 +199,21 @@ public sealed class ProPVPLobbyRoomUpdateState : IMessage<ProPVPLobbyRoomUpdateS
 	}
 
 	[DebuggerNonUserCode]
-	public ProPVPLobbyRoomUpdateState(ProPVPLobbyRoomUpdateState _1)
+	public ProPVPLobbyRoomUpdateState(ProPVPLobbyRoomUpdateState p1)
 		: this()
 	{
-		RoomId_ = _1.RoomId_;
-		RoomSession_ = _1.RoomSession_;
-		RoomState_ = _1.RoomState_;
-		HostUserId_ = _1.HostUserId_;
-		RoomClosed_ = _1.RoomClosed_;
-		PlayerState_ = _1.PlayerState_.Clone();
-		InitInfo_ = ((_1.InitInfo_ != null) ? _1.InitInfo_.Clone() : null);
-		RemoveUserId_ = _1.RemoveUserId_;
-		AddUserInfo_ = ((_1.AddUserInfo_ != null) ? _1.AddUserInfo_.Clone() : null);
-		DisconnectUserIds_ = _1.DisconnectUserIds_.Clone();
-		GameSessionId_ = _1.GameSessionId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		RoomId_ = p1.RoomId_;
+		RoomSession_ = p1.RoomSession_;
+		RoomState_ = p1.RoomState_;
+		HostUserId_ = p1.HostUserId_;
+		RoomClosed_ = p1.RoomClosed_;
+		PlayerState_ = p1.PlayerState_.Clone();
+		InitInfo_ = ((p1.InitInfo_ != null) ? p1.InitInfo_.Clone() : null);
+		RemoveUserId_ = p1.RemoveUserId_;
+		AddUserInfo_ = ((p1.AddUserInfo_ != null) ? p1.AddUserInfo_.Clone() : null);
+		DisconnectUserIds_ = p1.DisconnectUserIds_.Clone();
+		GameSessionId_ = p1.GameSessionId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,67 +223,67 @@ public sealed class ProPVPLobbyRoomUpdateState : IMessage<ProPVPLobbyRoomUpdateS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPVPLobbyRoomUpdateState);
+		return Equals(p1 as ProPVPLobbyRoomUpdateState);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPVPLobbyRoomUpdateState _1)
+	public bool Equals(ProPVPLobbyRoomUpdateState p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (RoomId != _1.RoomId)
+		if (RoomId != p1.RoomId)
 		{
 			return false;
 		}
-		if (RoomSession != _1.RoomSession)
+		if (RoomSession != p1.RoomSession)
 		{
 			return false;
 		}
-		if (RoomState != _1.RoomState)
+		if (RoomState != p1.RoomState)
 		{
 			return false;
 		}
-		if (HostUserId != _1.HostUserId)
+		if (HostUserId != p1.HostUserId)
 		{
 			return false;
 		}
-		if (RoomClosed != _1.RoomClosed)
+		if (RoomClosed != p1.RoomClosed)
 		{
 			return false;
 		}
-		if (!PlayerState.Equals(_1.PlayerState))
+		if (!PlayerState.Equals(p1.PlayerState))
 		{
 			return false;
 		}
-		if (!object.Equals(InitInfo, _1.InitInfo))
+		if (!object.Equals(InitInfo, p1.InitInfo))
 		{
 			return false;
 		}
-		if (RemoveUserId != _1.RemoveUserId)
+		if (RemoveUserId != p1.RemoveUserId)
 		{
 			return false;
 		}
-		if (!object.Equals(AddUserInfo, _1.AddUserInfo))
+		if (!object.Equals(AddUserInfo, p1.AddUserInfo))
 		{
 			return false;
 		}
-		if (!DisconnectUserIds_.Equals(_1.DisconnectUserIds_))
+		if (!DisconnectUserIds_.Equals(p1.DisconnectUserIds_))
 		{
 			return false;
 		}
-		if (GameSessionId != _1.GameSessionId)
+		if (GameSessionId != p1.GameSessionId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -342,58 +342,58 @@ public sealed class ProPVPLobbyRoomUpdateState : IMessage<ProPVPLobbyRoomUpdateS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (RoomId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(RoomId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(RoomId);
 		}
 		if (RoomSession != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteUInt64(RoomSession);
+			p1.WriteRawTag(16);
+			p1.WriteUInt64(RoomSession);
 		}
 		if (RoomState != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RoomState);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RoomState);
 		}
 		if (HostUserId.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(HostUserId);
+			p1.WriteRawTag(34);
+			p1.WriteString(HostUserId);
 		}
 		if (RoomClosed)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(RoomClosed);
+			p1.WriteRawTag(40);
+			p1.WriteBool(RoomClosed);
 		}
-		PlayerState_.WriteTo(_1, _map_PlayerState_codec);
+		PlayerState_.WriteTo(p1, _map_PlayerState_codec);
 		if (InitInfo_ != null)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteMessage(InitInfo);
+			p1.WriteRawTag(58);
+			p1.WriteMessage(InitInfo);
 		}
 		if (RemoveUserId.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(RemoveUserId);
+			p1.WriteRawTag(66);
+			p1.WriteString(RemoveUserId);
 		}
 		if (AddUserInfo_ != null)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteMessage(AddUserInfo);
+			p1.WriteRawTag(74);
+			p1.WriteMessage(AddUserInfo);
 		}
-		DisconnectUserIds_.WriteTo(_1, _repeated_DisconnectUserIds_codec);
+		DisconnectUserIds_.WriteTo(p1, _repeated_DisconnectUserIds_codec);
 		if (GameSessionId != 0L)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteUInt64(GameSessionId);
+			p1.WriteRawTag(88);
+			p1.WriteUInt64(GameSessionId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -447,112 +447,112 @@ public sealed class ProPVPLobbyRoomUpdateState : IMessage<ProPVPLobbyRoomUpdateS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPVPLobbyRoomUpdateState _1)
+	public void MergeFrom(ProPVPLobbyRoomUpdateState p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.RoomId != 0)
+		if (p1.RoomId != 0)
 		{
-			RoomId = _1.RoomId;
+			RoomId = p1.RoomId;
 		}
-		if (_1.RoomSession != 0L)
+		if (p1.RoomSession != 0L)
 		{
-			RoomSession = _1.RoomSession;
+			RoomSession = p1.RoomSession;
 		}
-		if (_1.RoomState != 0)
+		if (p1.RoomState != 0)
 		{
-			RoomState = _1.RoomState;
+			RoomState = p1.RoomState;
 		}
-		if (_1.HostUserId.Length != 0)
+		if (p1.HostUserId.Length != 0)
 		{
-			HostUserId = _1.HostUserId;
+			HostUserId = p1.HostUserId;
 		}
-		if (_1.RoomClosed)
+		if (p1.RoomClosed)
 		{
-			RoomClosed = _1.RoomClosed;
+			RoomClosed = p1.RoomClosed;
 		}
-		PlayerState_.Add(_1.PlayerState_);
-		if (_1.InitInfo_ != null)
+		PlayerState_.Add(p1.PlayerState_);
+		if (p1.InitInfo_ != null)
 		{
 			if (InitInfo_ == null)
 			{
 				InitInfo_ = new ProPVPLobbyRoomInitInfo();
 			}
-			InitInfo.MergeFrom(_1.InitInfo);
+			InitInfo.MergeFrom(p1.InitInfo);
 		}
-		if (_1.RemoveUserId.Length != 0)
+		if (p1.RemoveUserId.Length != 0)
 		{
-			RemoveUserId = _1.RemoveUserId;
+			RemoveUserId = p1.RemoveUserId;
 		}
-		if (_1.AddUserInfo_ != null)
+		if (p1.AddUserInfo_ != null)
 		{
 			if (AddUserInfo_ == null)
 			{
 				AddUserInfo_ = new ProPVPLobbyRoomPlayerBaseInfo();
 			}
-			AddUserInfo.MergeFrom(_1.AddUserInfo);
+			AddUserInfo.MergeFrom(p1.AddUserInfo);
 		}
-		DisconnectUserIds_.Add(_1.DisconnectUserIds_);
-		if (_1.GameSessionId != 0L)
+		DisconnectUserIds_.Add(p1.DisconnectUserIds_);
+		if (p1.GameSessionId != 0L)
 		{
-			GameSessionId = _1.GameSessionId;
+			GameSessionId = p1.GameSessionId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				RoomId = _1.ReadInt32();
+				RoomId = p1.ReadInt32();
 				break;
 			case 16u:
-				RoomSession = _1.ReadUInt64();
+				RoomSession = p1.ReadUInt64();
 				break;
 			case 24u:
-				RoomState = _1.ReadInt32();
+				RoomState = p1.ReadInt32();
 				break;
 			case 34u:
-				HostUserId = _1.ReadString();
+				HostUserId = p1.ReadString();
 				break;
 			case 40u:
-				RoomClosed = _1.ReadBool();
+				RoomClosed = p1.ReadBool();
 				break;
 			case 50u:
-				PlayerState_.AddEntriesFrom(_1, _map_PlayerState_codec);
+				PlayerState_.AddEntriesFrom(p1, _map_PlayerState_codec);
 				break;
 			case 58u:
 				if (InitInfo_ == null)
 				{
 					InitInfo_ = new ProPVPLobbyRoomInitInfo();
 				}
-				_1.ReadMessage(InitInfo_);
+				p1.ReadMessage(InitInfo_);
 				break;
 			case 66u:
-				RemoveUserId = _1.ReadString();
+				RemoveUserId = p1.ReadString();
 				break;
 			case 74u:
 				if (AddUserInfo_ == null)
 				{
 					AddUserInfo_ = new ProPVPLobbyRoomPlayerBaseInfo();
 				}
-				_1.ReadMessage(AddUserInfo_);
+				p1.ReadMessage(AddUserInfo_);
 				break;
 			case 82u:
-				DisconnectUserIds_.AddEntriesFrom(_1, _repeated_DisconnectUserIds_codec);
+				DisconnectUserIds_.AddEntriesFrom(p1, _repeated_DisconnectUserIds_codec);
 				break;
 			case 88u:
-				GameSessionId = _1.ReadUInt64();
+				GameSessionId = p1.ReadUInt64();
 				break;
 			}
 		}

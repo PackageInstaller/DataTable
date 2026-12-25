@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class ProgressRewardDataContainer : ProgressRewardDataContainerBase, IProgressRewardDataContainer, IProgressRewardDataContainerBase
 {
-	private ProgressRewardDataSection _0024Dgb;
+	private ProgressRewardDataSection _0024bGb;
 
-	public override void _0024uED(ProgressRewardDataSectionBase _1)
+	public override void _0024wFD(ProgressRewardDataSectionBase p1)
 	{
-		base._0024uED(_1);
-		_0024Dgb = _1 as ProgressRewardDataSection;
+		base._0024wFD(p1);
+		_0024bGb = p1 as ProgressRewardDataSection;
 	}
 }

@@ -4,21 +4,21 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorCompSkill : ICommonActorComp, ICommonActorSkill
 {
-	bool _0024zoC(bool _1, int _1);
+	bool _0024XpC(bool p1, int p2);
 
-	void _0024ZoC(Action<int> _1);
+	void _0024ypC(Action<int> p1);
 
-	void _0024aOC(Action<int> _1);
+	void _0024YpC(Action<int> p1);
 
-	void _0024AOC(Action<int> _1);
+	void _0024zpC(Action<int> p1);
 
-	void _0024bOC(Action<int> _1);
+	void _0024ZpC(Action<int> p1);
 
-	void _0024BOC(int _1);
+	void _0024aPC(int p1);
 
-	void _0024cOC(int _1);
+	void _0024APC(int p1);
 
-	void _0024COC(int _1);
+	void _0024bPC(int p1);
 
-	void _0024dOC(int _1);
+	void _0024BPC(int p1);
 }

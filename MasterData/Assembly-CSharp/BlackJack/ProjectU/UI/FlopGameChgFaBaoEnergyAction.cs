@@ -25,12 +25,12 @@ public class FlopGameChgFaBaoEnergyAction : FlopGameCommonAction
 		if (flopGameUITask != null && classParam != null && flopGameUITask.GetCurGridCtrl().GetItemCtrlByGrid(classParam.Pos) != null)
 		{
 			FlopGameGridItemUIBaseController itemCtrlByGrid = flopGameUITask.GetCurGridCtrl().GetItemCtrlByGrid(classParam.Pos);
-			Singleton<EventManager>.Instance._0024xNb(EventID.FlopGame_ShowFatigueTips, classParam.Pos._0024yEb().ToString(), itemCtrlByGrid.transform.position, M_FatigueType.FaBaoEnergy, param);
+			Singleton<EventManager>.Instance._0024dOb(EventID.FlopGame_ShowFatigueTips, classParam.Pos._0024eFb().ToString(), itemCtrlByGrid.transform.position, M_FatigueType.FaBaoEnergy, param);
 			End();
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024xNb(EventID.FlopGame_ShowFatigueTips, "Zero", Vector3.zero, M_FatigueType.FaBaoEnergy, param);
+			Singleton<EventManager>.Instance._0024dOb(EventID.FlopGame_ShowFatigueTips, "Zero", Vector3.zero, M_FatigueType.FaBaoEnergy, param);
 			End();
 		}
 	}

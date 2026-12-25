@@ -47,36 +47,36 @@ public class SoulPackSetConfirmPanel : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra("Close");
 	}
 
-	public void Show(List<KeyValuePair<long, int>> _1, Action _1, CharacterDetailDataType _1)
+	public void Show(List<KeyValuePair<long, int>> p1, Action p2, CharacterDetailDataType p3)
 	{
-		m_txtTitle.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip2), _1.Count);
+		m_txtTitle.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulSetTip2), p1.Count);
 		m_stateCtrl.SetToUIStateExtra("Open");
-		onConfirm = _1;
+		onConfirm = p2;
 		m_itemList.ClearItem();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			m_itemList.CreateItem().Show(_1.get_Item(i).Key, _1.get_Item(i).Value, _1);
+			m_itemList.CreateItem().Show(p1.get_Item(i).Key, p1.get_Item(i).Value, p3);
 		}
-		m_toggle.SetToggle(false, true);
+		m_toggle.SetToggle(p1: false, p2: true);
 	}
 
-	public void Show(int _1, SoulStonePackViewInfo _1, Action _1, CharacterDetailDataType _1 = CharacterDetailDataType.Normal)
+	public void Show(int p1, SoulStonePackViewInfo p2, Action p3, CharacterDetailDataType p4 = CharacterDetailDataType.Normal)
 	{
-		int num = Array.FindAll(_1.m_hostCharIds, (int num3) => num3 != 0 && num3 != _1).Length;
-		m_txtTitle.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip2), num);
+		int num = Array.FindAll(p2.m_hostCharIds, (int num3) => num3 != 0 && num3 != p1).Length;
+		m_txtTitle.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulSetTip2), num);
 		m_stateCtrl.SetToUIStateExtra("Open");
-		onConfirm = _1;
+		onConfirm = p3;
 		m_itemList.ClearItem();
-		SoulItemInfo[] soulStones = _1.m_soulStones;
-		int[] hostCharIds = _1.m_hostCharIds;
+		SoulItemInfo[] soulStones = p2.m_soulStones;
+		int[] hostCharIds = p2.m_hostCharIds;
 		for (int num2 = 0; num2 < hostCharIds.Length; num2++)
 		{
-			if (soulStones[num2] != null && hostCharIds[num2] != 0 && hostCharIds[num2] != _1)
+			if (soulStones[num2] != null && hostCharIds[num2] != 0 && hostCharIds[num2] != p1)
 			{
-				m_itemList.CreateItem().Show(soulStones[num2].InstanceId, hostCharIds[num2], _1);
+				m_itemList.CreateItem().Show(soulStones[num2].InstanceId, hostCharIds[num2], p4);
 			}
 		}
-		m_toggle.SetToggle(false, true);
+		m_toggle.SetToggle(p1: false, p2: true);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -100,8 +100,8 @@ public class SoulPackSetConfirmPanel : UIControllerBase
 		}
 	}
 
-	public void OnToggleChanged(bool _1)
+	public void OnToggleChanged(bool p1)
 	{
-		MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.SoulInLayWarning, !_1);
+		MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.SoulInLayWarning, !p1);
 	}
 }

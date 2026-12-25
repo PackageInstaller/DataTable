@@ -6,20 +6,20 @@ namespace BlackJack.ProjectU.Common;
 
 public class MaxedStaticActorPool : StaticActorPoolBase
 {
-	public MaxedStaticActorPool(IEnumerable<int> _1)
+	public MaxedStaticActorPool(IEnumerable<int> p1)
 	{
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			IStaticActor staticActor = StaticActor.Builder._0024NoB(item, StaticActorSourceFromType.MaxLevelActorPool);
+			IStaticActor staticActor = StaticActor.Builder._0024wOB(item, StaticActorSourceFromType.MaxLevelActorPool);
 			if (staticActor != null)
 			{
-				_0024eRb(staticActor);
+				_0024Lsb(staticActor);
 			}
 		}
 	}
 
-	public override bool _0024pPd(StaticActorPoolType _1)
+	public override bool _0024rQd(StaticActorPoolType p1)
 	{
-		return _1 == StaticActorPoolType.StaticActorPoolType_Maxed;
+		return p1 == StaticActorPoolType.StaticActorPoolType_Maxed;
 	}
 }

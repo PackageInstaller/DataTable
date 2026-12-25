@@ -8,8 +8,8 @@ public class ActionProcessDefaultActionActorActive : ActionProcess
 
 	public bool m_isForce;
 
-	public ActionProcessDefaultActionActorActive(int _1)
-		: base(_1)
+	public ActionProcessDefaultActionActorActive(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_DefaultActionActorActive;
 	}

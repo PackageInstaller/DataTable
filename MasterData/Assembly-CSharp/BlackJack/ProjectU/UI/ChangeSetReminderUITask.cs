@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class ChangeSetReminderUITask(string _1) : UITask(_1)
+public class ChangeSetReminderUITask(string p1) : UITask(p1)
 {
 	private Dictionary<int, int> m_enchantmentIdCharIdPairs;
 
@@ -42,28 +42,28 @@ public class ChangeSetReminderUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartTask(Dictionary<int, int> _1, Action _1)
+	public static void StartTask(Dictionary<int, int> p1, Action p2)
 	{
-		if (_1.Count > 4)
+		if (p1.Count > 4)
 		{
 			Debug.Log("ChangeSetReminderUITask :: pair num should not exceed 4");
 		}
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(ChangeSetReminderUITask).Name);
-		uIIntentCustom.SetParam(pairsKey, _1);
-		uIIntentCustom.SetParam(callBackKey, _1);
+		uIIntentCustom.SetParam(pairsKey, p1);
+		uIIntentCustom.SetParam(callBackKey, p2);
 		UIManager.Instance.StartUITask(uIIntentCustom);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseParam(_1);
-		return base.OnStart(_1, _1);
+		AnalyseParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1 = null)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2 = null)
 	{
-		AnalyseParam(_1);
-		return base.OnResume(_1, _1);
+		AnalyseParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -90,25 +90,25 @@ public class ChangeSetReminderUITask(string _1) : UITask(_1)
 		m_ctrl.UpdateView(m_enchantmentIdCharIdPairs);
 	}
 
-	private void AnalyseParam(UIIntent _1)
+	private void AnalyseParam(UIIntent p1)
 	{
-		UIIntentCustom uIIntentCustom = _1 as UIIntentCustom;
+		UIIntentCustom uIIntentCustom = p1 as UIIntentCustom;
 		m_enchantmentIdCharIdPairs = uIIntentCustom.GetClassParam<Dictionary<int, int>>(pairsKey);
 		m_confirmCallBack = uIIntentCustom.GetClassParam<Action>(callBackKey);
 	}
 
-	private void OnQuitPanel(UIControllerBase _1)
+	private void OnQuitPanel(UIControllerBase p1)
 	{
-		ChangeSetReminderUIController changeSetReminderUIController = _1 as ChangeSetReminderUIController;
-		PlayUIProcess(changeSetReminderUIController.CreateUIProcess("Close"), _1: true, delegate
+		ChangeSetReminderUIController changeSetReminderUIController = p1 as ChangeSetReminderUIController;
+		PlayUIProcess(changeSetReminderUIController.CreateUIProcess("Close"), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnConfirmApply(UIControllerBase _1)
+	private void OnConfirmApply(UIControllerBase p1)
 	{
-		OnQuitPanel(_1);
+		OnQuitPanel(p1);
 		if (m_confirmCallBack != null)
 		{
 			m_confirmCallBack();

@@ -12,19 +12,19 @@ public interface IGamePlayerContextEnv
 
 	int GetBornChannelId();
 
-	int GetBornChannelIdFromUserId(string _1);
+	int GetBornChannelIdFromUserId(string p1);
 
-	int GetCurrChannelIdFromUserId(string _1);
+	int GetCurrChannelIdFromUserId(string p1);
 
 	string GetGuildName();
 
 	BattleBase GetBattleFromContextByGM();
 
-	void LogDebug(string _1);
+	void LogDebug(string p1);
 
-	void LogDebugFormatEx(string _1, params object[] _1);
+	void LogDebugFormatEx(string p1, params object[] p2);
 
-	void LogWarnFormatEx(string _1, params object[] _1);
+	void LogWarnFormatEx(string p1, params object[] p2);
 
-	void LogErrorFormatEx(string _1, params object[] _1);
+	void LogErrorFormatEx(string p1, params object[] p2);
 }

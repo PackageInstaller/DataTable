@@ -112,15 +112,15 @@ public sealed class SecretsDailyCopyStartAck : IMessage<SecretsDailyCopyStartAck
 	}
 
 	[DebuggerNonUserCode]
-	public SecretsDailyCopyStartAck(SecretsDailyCopyStartAck _1)
+	public SecretsDailyCopyStartAck(SecretsDailyCopyStartAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		CopyType_ = _1.CopyType_;
-		SectionId_ = _1.SectionId_;
-		BattleBeginInfo_ = ((_1.BattleBeginInfo_ != null) ? _1.BattleBeginInfo_.Clone() : null);
-		CliqueMissionId_ = _1.CliqueMissionId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		CopyType_ = p1.CopyType_;
+		SectionId_ = p1.SectionId_;
+		BattleBeginInfo_ = ((p1.BattleBeginInfo_ != null) ? p1.BattleBeginInfo_.Clone() : null);
+		CliqueMissionId_ = p1.CliqueMissionId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class SecretsDailyCopyStartAck : IMessage<SecretsDailyCopyStartAck
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SecretsDailyCopyStartAck);
+		return Equals(p1 as SecretsDailyCopyStartAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SecretsDailyCopyStartAck _1)
+	public bool Equals(SecretsDailyCopyStartAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (CopyType != _1.CopyType)
+		if (CopyType != p1.CopyType)
 		{
 			return false;
 		}
-		if (SectionId != _1.SectionId)
+		if (SectionId != p1.SectionId)
 		{
 			return false;
 		}
-		if (!object.Equals(BattleBeginInfo, _1.BattleBeginInfo))
+		if (!object.Equals(BattleBeginInfo, p1.BattleBeginInfo))
 		{
 			return false;
 		}
-		if (CliqueMissionId != _1.CliqueMissionId)
+		if (CliqueMissionId != p1.CliqueMissionId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class SecretsDailyCopyStartAck : IMessage<SecretsDailyCopyStartAck
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (CopyType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CopyType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CopyType);
 		}
 		if (SectionId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SectionId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SectionId);
 		}
 		if (BattleBeginInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(BattleBeginInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(BattleBeginInfo);
 		}
 		if (CliqueMissionId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CliqueMissionId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CliqueMissionId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,68 +272,68 @@ public sealed class SecretsDailyCopyStartAck : IMessage<SecretsDailyCopyStartAck
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SecretsDailyCopyStartAck _1)
+	public void MergeFrom(SecretsDailyCopyStartAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.CopyType != 0)
+		if (p1.CopyType != 0)
 		{
-			CopyType = _1.CopyType;
+			CopyType = p1.CopyType;
 		}
-		if (_1.SectionId != 0)
+		if (p1.SectionId != 0)
 		{
-			SectionId = _1.SectionId;
+			SectionId = p1.SectionId;
 		}
-		if (_1.BattleBeginInfo_ != null)
+		if (p1.BattleBeginInfo_ != null)
 		{
 			if (BattleBeginInfo_ == null)
 			{
 				BattleBeginInfo_ = new ProBattleBeginInfo();
 			}
-			BattleBeginInfo.MergeFrom(_1.BattleBeginInfo);
+			BattleBeginInfo.MergeFrom(p1.BattleBeginInfo);
 		}
-		if (_1.CliqueMissionId != 0)
+		if (p1.CliqueMissionId != 0)
 		{
-			CliqueMissionId = _1.CliqueMissionId;
+			CliqueMissionId = p1.CliqueMissionId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				CopyType = _1.ReadInt32();
+				CopyType = p1.ReadInt32();
 				break;
 			case 24u:
-				SectionId = _1.ReadInt32();
+				SectionId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (BattleBeginInfo_ == null)
 				{
 					BattleBeginInfo_ = new ProBattleBeginInfo();
 				}
-				_1.ReadMessage(BattleBeginInfo_);
+				p1.ReadMessage(BattleBeginInfo_);
 				break;
 			case 40u:
-				CliqueMissionId = _1.ReadInt32();
+				CliqueMissionId = p1.ReadInt32();
 				break;
 			}
 		}

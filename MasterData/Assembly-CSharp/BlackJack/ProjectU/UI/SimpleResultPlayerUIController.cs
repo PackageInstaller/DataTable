@@ -25,35 +25,35 @@ public class SimpleResultPlayerUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void SetPlayer(ArenaReportPlayerSimpleInfo _1, bool _1)
+	public void SetPlayer(ArenaReportPlayerSimpleInfo p1, bool p2)
 	{
-		m_resultStateCtrl.SetToUIStateExtra(_1 ? "Win" : "Lose");
-		m_nameText.text = _1.Name;
-		m_levelText.text = _1.Level.ToString();
-		m_iconImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(_1.HeadIcon, _1.BattleShowIcon));
+		m_resultStateCtrl.SetToUIStateExtra(p2 ? "Win" : "Lose");
+		m_nameText.text = p1.Name;
+		m_levelText.text = p1.Level.ToString();
+		m_iconImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(p1.HeadIcon, p1.BattleShowIcon));
 	}
 
-	public void SetPlayer(FormationPlayerInfo _1, bool _1)
+	public void SetPlayer(FormationPlayerInfo p1, bool p2)
 	{
-		m_resultStateCtrl.SetToUIStateExtra(_1 ? "Win" : "Lose");
-		m_nameText.text = _1.Name;
-		m_levelText.text = _1.Level.ToString();
-		m_iconImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(_1.HeadIcon, _1.BattleShowIcon));
+		m_resultStateCtrl.SetToUIStateExtra(p2 ? "Win" : "Lose");
+		m_nameText.text = p1.Name;
+		m_levelText.text = p1.Level.ToString();
+		m_iconImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(p1.HeadIcon, p1.BattleShowIcon));
 	}
 
-	public void SetPlayer(PeakArenaPlayerSimpleInfo _1, bool _1)
+	public void SetPlayer(PeakArenaPlayerSimpleInfo p1, bool p2)
 	{
-		m_resultStateCtrl.SetToUIStateExtra(_1 ? "Win" : "Lose");
-		m_nameText.text = _1.Name;
-		m_levelText.text = _1.Level.ToString();
-		m_iconImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(_1.HeadIcon, _1.BattleShowIcon));
+		m_resultStateCtrl.SetToUIStateExtra(p2 ? "Win" : "Lose");
+		m_nameText.text = p1.Name;
+		m_levelText.text = p1.Level.ToString();
+		m_iconImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(p1.HeadIcon, p1.BattleShowIcon));
 	}
 
-	public void SetPlayer(PlayerSimpleInfo _1, bool _1)
+	public void SetPlayer(PlayerSimpleInfo p1, bool p2)
 	{
-		m_resultStateCtrl.SetToUIStateExtra(_1 ? "Win" : "Lose");
-		m_nameText.text = _1.Name;
-		m_levelText.text = _1.Level.ToString();
-		m_iconImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(_1.HeadIcon, _1.BattleShowIcon));
+		m_resultStateCtrl.SetToUIStateExtra(p2 ? "Win" : "Lose");
+		m_nameText.text = p1.Name;
+		m_levelText.text = p1.Level.ToString();
+		m_iconImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(p1.HeadIcon, p1.BattleShowIcon));
 	}
 }

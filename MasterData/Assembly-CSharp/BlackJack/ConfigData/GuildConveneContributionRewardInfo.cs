@@ -61,12 +61,12 @@ public sealed class GuildConveneContributionRewardInfo : IMessage<GuildConveneCo
 	}
 
 	[DebuggerNonUserCode]
-	public GuildConveneContributionRewardInfo(GuildConveneContributionRewardInfo _1)
+	public GuildConveneContributionRewardInfo(GuildConveneContributionRewardInfo p1)
 		: this()
 	{
-		Contribution_ = _1.Contribution_;
-		DropId_ = _1.DropId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Contribution_ = p1.Contribution_;
+		DropId_ = p1.DropId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class GuildConveneContributionRewardInfo : IMessage<GuildConveneCo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildConveneContributionRewardInfo);
+		return Equals(p1 as GuildConveneContributionRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildConveneContributionRewardInfo _1)
+	public bool Equals(GuildConveneContributionRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Contribution != _1.Contribution)
+		if (Contribution != p1.Contribution)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class GuildConveneContributionRewardInfo : IMessage<GuildConveneCo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Contribution != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Contribution);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Contribution);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(DropId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class GuildConveneContributionRewardInfo : IMessage<GuildConveneCo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildConveneContributionRewardInfo _1)
+	public void MergeFrom(GuildConveneContributionRewardInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Contribution != 0)
+			if (p1.Contribution != 0)
 			{
-				Contribution = _1.Contribution;
+				Contribution = p1.Contribution;
 			}
-			if (_1.DropId != 0)
+			if (p1.DropId != 0)
 			{
-				DropId = _1.DropId;
+				DropId = p1.DropId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Contribution = _1.ReadInt32();
+				Contribution = p1.ReadInt32();
 				break;
 			case 16u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			}
 		}

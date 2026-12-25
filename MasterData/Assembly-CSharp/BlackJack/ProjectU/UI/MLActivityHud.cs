@@ -25,24 +25,24 @@ public class MLActivityHud : UIControllerBase
 		m_btnGo.onClick.AddListener(OnClick);
 	}
 
-	public void ShowHud(MLCharacterSlotSetting _1)
+	public void ShowHud(MLCharacterSlotSetting p1)
 	{
-		m_owner = _1;
+		m_owner = p1;
 		m_owner.Hud = this;
 	}
 
 	public void StartShow()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		if (m_owner.Node != null)
 		{
 			m_txtName.text = m_owner.Node.Cfg.Name;
-			int  = 0;
+			int p = 0;
 			if (m_owner.Node.IsComplete())
 			{
 				m_uiState.SetToUIStateExtra("Done");
 			}
-			else if (m_owner.Node.IsUnlock(ref ))
+			else if (m_owner.Node.IsUnlock(ref p))
 			{
 				m_uiState.SetToUIStateExtra("New");
 			}
@@ -58,7 +58,7 @@ public class MLActivityHud : UIControllerBase
 		UpdateRectTransform(0f);
 	}
 
-	private void UpdateRectTransform(float _1)
+	private void UpdateRectTransform(float p1)
 	{
 		if (MLSceneCamera.Instance == null || MLSceneCamera.Instance.MainCamera == null)
 		{

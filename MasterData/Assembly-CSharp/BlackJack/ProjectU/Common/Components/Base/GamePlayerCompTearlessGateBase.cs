@@ -24,21 +24,21 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 
 	protected IGamePlayerCompFuncOpenBase m_compFuncOpenBase;
 
-	private IGamePlayerCompFaBaoBase _0024Ypb;
+	private IGamePlayerCompFaBaoBase _0024wPb;
 
 	protected IGamePlayerCompMissionBase m_compMissionBase;
 
-	private IGamePlayerCompConditionBase _0024zpb;
+	private IGamePlayerCompConditionBase _0024WPb;
 
-	private IGamePlayerCompProgressRewardBase _0024Zpb;
+	private IGamePlayerCompProgressRewardBase _0024xPb;
 
 	protected IOperateLog m_operateLog;
 
 	protected Random m_random;
 
-	private ITearlessGateDataContainerBase _0024aPb;
+	private ITearlessGateDataContainerBase _0024XPb;
 
-	private bool _0024APb;
+	private bool _0024yPb;
 
 	protected TearlessGateOptContext m_context = new TearlessGateOptContext();
 
@@ -52,37 +52,37 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 
 	protected static int[] SurroundDirsY = new int[8] { -1, 0, 1, -1, 1, -1, 0, 1 };
 
-	private static readonly List<GameEventIdDefine> _0024bPb = new List<GameEventIdDefine>
+	private static readonly List<GameEventIdDefine> _0024YPb = new List<GameEventIdDefine>
 	{
 		GameEventIdDefine.FaBaoLevelUp,
 		GameEventIdDefine.CompleteMission
 	};
 
-	private TearlessGatePropertiesProviderBufs _0024BPb;
+	private TearlessGatePropertiesProviderBufs _0024zPb;
 
 	protected List<ITearlessGateBuf> m_bufs = new List<ITearlessGateBuf>();
 
 	protected List<ITearlessGateBuf> m_curLevelBufs = new List<ITearlessGateBuf>();
 
-	private List<ITearlessGateBuf> _0024cPb = new List<ITearlessGateBuf>(0);
+	private List<ITearlessGateBuf> _0024ZPb = new List<ITearlessGateBuf>(0);
 
 	public Dictionary<int, TearlessGateDamage> m_dicDamage = new Dictionary<int, TearlessGateDamage>();
 
-	private ListPool<TearlessGateGridInfo> _0024CPb = new ListPool<TearlessGateGridInfo>();
+	private ListPool<TearlessGateGridInfo> _0024aqb = new ListPool<TearlessGateGridInfo>();
 
-	private Dictionary<int, ITearlessGateBuf> _0024dPb = new Dictionary<int, ITearlessGateBuf>();
+	private Dictionary<int, ITearlessGateBuf> _0024Aqb = new Dictionary<int, ITearlessGateBuf>();
 
-	private Dictionary<int, List<ITearlessGateBuf>> _0024DPb = new Dictionary<int, List<ITearlessGateBuf>>();
+	private Dictionary<int, List<ITearlessGateBuf>> _0024bqb = new Dictionary<int, List<ITearlessGateBuf>>();
 
-	private Dictionary<int, ITearlessGateBuf> _0024ePb = new Dictionary<int, ITearlessGateBuf>();
+	private Dictionary<int, ITearlessGateBuf> _0024Bqb = new Dictionary<int, ITearlessGateBuf>();
 
-	private int _0024EPb;
+	private int _0024cqb;
 
-	private bool _0024fPb = true;
+	private bool _0024Cqb = true;
 
-	private List<int> _0024FPb = new List<int>();
+	private List<int> _0024dqb = new List<int>();
 
-	private bool _0024gPb = true;
+	private bool _0024Dqb = true;
 
 	protected List<TearlessItem> m_items = new List<TearlessItem>();
 
@@ -96,8 +96,8 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 
 	protected PropertiesCalculater m_propertiesCalculater;
 
-	protected GamePlayerCompTearlessGateBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompTearlessGateBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -112,345 +112,342 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		{
 			return false;
 		}
-		IGamePlayerCompOwner gamePlayerCompOwner = _0024fQB();
-		_0024aPb = gamePlayerCompOwner._0024CQd();
-		m_compBasicCtxBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compEventPipeBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compBattleBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompBattleBase>("Battle");
-		m_compBagBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompBagBase>("Bag");
-		m_compFuncOpenBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		_0024Ypb = gamePlayerCompOwner._0024ypD<IGamePlayerCompFaBaoBase>("FaBao");
-		m_compMissionBase = gamePlayerCompOwner._0024ypD<IGamePlayerCompMissionBase>("Mission");
-		_0024zpb = gamePlayerCompOwner._0024ypD<IGamePlayerCompConditionBase>("Condition");
-		_0024Zpb = gamePlayerCompOwner._0024ypD<IGamePlayerCompProgressRewardBase>("ProgressReward");
-		m_random = m_compBasicCtxBase._0024WID();
-		m_operateLog = gamePlayerCompOwner._0024zpD().GetOperateLog();
-		if (!_0024APb)
+		IGamePlayerCompOwner gamePlayerCompOwner = _0024NrB();
+		_0024XPb = gamePlayerCompOwner._0024ERd();
+		m_compBasicCtxBase = gamePlayerCompOwner._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compEventPipeBase = gamePlayerCompOwner._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compBattleBase = gamePlayerCompOwner._0024aQD<IGamePlayerCompBattleBase>("Battle");
+		m_compBagBase = gamePlayerCompOwner._0024aQD<IGamePlayerCompBagBase>("Bag");
+		m_compFuncOpenBase = gamePlayerCompOwner._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		_0024wPb = gamePlayerCompOwner._0024aQD<IGamePlayerCompFaBaoBase>("FaBao");
+		m_compMissionBase = gamePlayerCompOwner._0024aQD<IGamePlayerCompMissionBase>("Mission");
+		_0024WPb = gamePlayerCompOwner._0024aQD<IGamePlayerCompConditionBase>("Condition");
+		_0024xPb = gamePlayerCompOwner._0024aQD<IGamePlayerCompProgressRewardBase>("ProgressReward");
+		m_random = m_compBasicCtxBase._0024YJD();
+		m_operateLog = gamePlayerCompOwner._0024bQD().GetOperateLog();
+		if (!_0024yPb)
 		{
-			_0024amc();
-			_0024elc();
-			_0024pKc();
-			_0024nlc();
+			_0024oMc();
+			_0024sLc();
+			_0024dLc();
+			_0024bmc();
 		}
-		m_compEventPipeBase._0024PsD(this);
-		_0024Ypb.EventOnFaBaoCompInitEnd += () =>
+		m_compEventPipeBase._0024RtD(this);
+		_0024wPb.EventOnFaBaoCompInitEnd += () =>
 		{
-			if (!_0024xlc(TearlessGateGameVersionType.TearlessGateGameVersionType_FaBaoFaculty))
+			if (!_0024lmc(TearlessGateGameVersionType.TearlessGateGameVersionType_FaBaoFaculty))
 			{
 				return;
 			}
-			foreach (int item in _0024Ulc())
+			foreach (int item in _0024Imc())
 			{
-				int  = 0;
-				if (_0024Ypb._0024nSD(item, out ))
+				int p = 0;
+				if (_0024wPb._0024pTD(item, out p))
 				{
-					_0024Wlc(item, );
+					_0024Kmc(item, p);
 				}
 			}
 		};
-		m_compBagBase._0024BHD((BagItem bagItem) =>
+		m_compBagBase._0024DID((BagItem p1) =>
 		{
-			if (_0024aPb._0024tIE() != null && bagItem.ItemConfig.ItemType == ItemType.ItemType_TearlessGateSecret)
+			if (_0024XPb._0024JkE() != null && p1.ItemConfig.ItemType == ItemType.ItemType_TearlessGateSecret)
 			{
-				bool flag = _0024aPb._0024aJE().Contains(bagItem.m_itemId);
-				_0024aPb._0024AJE(bagItem.m_itemId);
+				bool flag = _0024XPb._0024QKE().Contains(p1.m_itemId);
+				_0024XPb._0024rKE(p1.m_itemId);
 				if (!flag)
 				{
 					Dictionary<string, string> dictionary = new Dictionary<string, string>();
-					dictionary.Add(bagItem.m_itemId.ToString(), 1.ToString());
-					int num = ((_0024aPb._0024tIE() != null) ? _0024aPb._0024tIE().GameConfId : 0);
-					m_operateLog.OutputTearlessGateEventOperateLog(num, _0024aPb._0024YIE(), "HandbookCollect", 0, 0, dictionary, 0, null);
+					dictionary.Add(p1.m_itemId.ToString(), 1.ToString());
+					int p2 = ((_0024XPb._0024JkE() != null) ? _0024XPb._0024JkE().GameConfId : 0);
+					m_operateLog.OutputTearlessGateEventOperateLog(p2, _0024XPb._0024pkE(), "HandbookCollect", 0, 0, dictionary, 0, null);
 				}
 			}
 		}, ItemType.ItemType_TearlessGateSecret, 0);
-		_0024Zpb._0024Wke(ProgressRewardType.ProgressRewardType_TearlessGateFaBaoFacultyTotalLevel, delegate
-		{
-			return _0024Kce();
-		});
-		_0024APb = true;
+		_0024xPb._0024LLe(ProgressRewardType.ProgressRewardType_TearlessGateFaBaoFacultyTotalLevel, (int p1) => _0024Mde());
+		_0024yPb = true;
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		m_compBattleBase._0024Ikd(this);
+		m_compBattleBase._0024Kld(this);
 		m_compBasicCtxBase.EventOnWeekRefresh += () =>
 		{
-			int num = _0024Ece();
+			int num = _0024Gde();
 			if (num > 0)
 			{
 				int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateWeeklyPoint);
-				m_compBagBase._0024MhD(ItemType.ItemType_Item, configDataConfigableConstInt, num, GameFunctionType.GameFunctionType_TearlessGate);
+				m_compBagBase._0024OiD(ItemType.ItemType_Item, configDataConfigableConstInt, num, GameFunctionType.GameFunctionType_TearlessGate);
 			}
-			_0024aPb._0024FjE();
-			_0024aPb._0024ejE(0);
+			_0024XPb._0024wkE();
+			_0024XPb._0024UkE(0);
 		};
-		m_compBagBase._0024BHD((BagItem bagItem) =>
+		m_compBagBase._0024DID((BagItem p1) =>
 		{
-			if (_0024aPb._0024tIE() != null && bagItem.ItemConfig.ItemType == ItemType.ItemType_TearlessGateSecret)
+			if (_0024XPb._0024JkE() != null && p1.ItemConfig.ItemType == ItemType.ItemType_TearlessGateSecret)
 			{
-				for (int i = 0; i < bagItem.m_count; i++)
+				for (int i = 0; i < p1.m_count; i++)
 				{
-					TearlessItem tearlessItem = _0024JLc(bagItem.m_itemId);
+					TearlessItem tearlessItem = _0024Xmc(p1.m_itemId);
 					if (tearlessItem == null)
 					{
 						break;
 					}
-					_0024ilc(tearlessItem._0024woe());
+					_0024wLc(tearlessItem._0024lPe());
 				}
-				_0024aPb._0024sjE(TearlessGateStatType.AddItem, bagItem.m_itemId, bagItem.m_count);
+				_0024XPb._0024IKE(TearlessGateStatType.AddItem, p1.m_itemId, p1.m_count);
 			}
 		}, ItemType.ItemType_TearlessGateSecret, 0);
-		m_compBagBase._0024BHD((BagItem bagItem) =>
+		m_compBagBase._0024DID((BagItem p1) =>
 		{
-			if (_0024aPb._0024tIE() != null && bagItem.ItemConfig.ItemType == ItemType.ItemType_TearlessGateSecret)
+			if (_0024XPb._0024JkE() != null && p1.ItemConfig.ItemType == ItemType.ItemType_TearlessGateSecret)
 			{
-				for (int i = 0; i < bagItem.m_count; i++)
+				for (int i = 0; i < p1.m_count; i++)
 				{
-					TearlessItem tearlessItem = _0024JLc(bagItem.m_itemId);
+					TearlessItem tearlessItem = _0024Xmc(p1.m_itemId);
 					if (tearlessItem == null)
 					{
 						break;
 					}
-					_0024ilc(tearlessItem._0024woe());
+					_0024wLc(tearlessItem._0024lPe());
 				}
-				_0024aPb._0024sjE(TearlessGateStatType.AddItem, bagItem.m_itemId, bagItem.m_count);
+				_0024XPb._0024IKE(TearlessGateStatType.AddItem, p1.m_itemId, p1.m_count);
 			}
 		}, ItemType.ItemType_Item, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateWeeklyPoint));
 		return true;
 	}
 
-	protected void _0024pKc(bool _1 = true)
+	protected void _0024dLc(bool p1 = true)
 	{
-		if (_0024aPb._0024tIE() != null)
+		if (_0024XPb._0024JkE() != null)
 		{
-			_0024Elc();
-			_0024aLc();
-			_0024plc();
-			_0024ILc();
-			if (_1)
+			_0024SLc();
+			_0024omc();
+			_0024dmc();
+			_0024Wmc();
+			if (p1)
 			{
-				_0024PLc();
+				_0024DMc();
 			}
 		}
 	}
 
-	protected void _0024PKc()
+	protected void _0024DLc()
 	{
-		_0024jLc();
-		_0024rlc();
-		_0024flc();
-		_0024QLc();
+		_0024xmc();
+		_0024fmc();
+		_0024tLc();
+		_0024EMc();
 	}
 
-	protected virtual void _0024xNe()
+	protected virtual void _0024mpe()
 	{
-		int num = _0024Ece();
+		int num = _0024Gde();
 		if (num > 0)
 		{
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateWeeklyPoint);
-			m_compBagBase._0024MhD(ItemType.ItemType_Item, configDataConfigableConstInt, num, GameFunctionType.GameFunctionType_TearlessGate);
+			m_compBagBase._0024OiD(ItemType.ItemType_Item, configDataConfigableConstInt, num, GameFunctionType.GameFunctionType_TearlessGate);
 		}
-		_0024aPb._0024FjE();
-		_0024aPb._0024ejE(0);
+		_0024XPb._0024wkE();
+		_0024XPb._0024UkE(0);
 	}
 
-	public TearlessGateGridInfo _0024ZBe(Grid2D _1)
+	public TearlessGateGridInfo _0024Bde(Grid2D p1)
 	{
-		return _0024aPb._0024jjE(_1);
+		return _0024XPb._0024ZkE(p1);
 	}
 
-	public bool _0024ace(int _1, List<int> _1, out int _1)
+	public bool _0024cde(int p1, List<int> p2, out int p3)
 	{
-		if (_0024aPb._0024tIE() != null)
+		if (_0024XPb._0024JkE() != null)
 		{
-			_1 = 12700;
+			p3 = 12700;
 			return false;
 		}
-		ConfigDataTearlessGateGameInfo configDataTearlessGateGameInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateGameInfo(_1);
+		ConfigDataTearlessGateGameInfo configDataTearlessGateGameInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateGameInfo(p1);
 		if (configDataTearlessGateGameInfo == null)
 		{
-			_1 = 12707;
+			p3 = 12707;
 			return false;
 		}
-		if (!_0024zpb._0024aPD(configDataTearlessGateGameInfo.UnlockCondList, out _1))
+		if (!_0024WPb._0024cQD(configDataTearlessGateGameInfo.UnlockCondList, out p3))
 		{
 			return false;
 		}
-		if (!m_compBasicCtxBase._0024ZiD(TearlessGateHelper._0024eMb(_1, _0024aPb._0024DjE())))
+		if (!m_compBasicCtxBase._0024BJD(TearlessGateHelper._0024knb(p1, _0024XPb._0024ukE())))
 		{
-			_1 = 2005;
+			p3 = 2005;
 			return false;
 		}
-		if (_1.Count > ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateGameFabaoCount))
+		if (p2.Count > ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateGameFabaoCount))
 		{
-			_1 = 12708;
+			p3 = 12708;
 			return false;
 		}
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyInfo(item) == null)
 			{
-				_1 = 12708;
+				p3 = 12708;
 				return false;
 			}
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024Ace(out int _1)
+	public bool _0024Cde(out int p1)
 	{
-		if (_0024aPb._0024tIE() == null)
+		if (_0024XPb._0024JkE() == null)
 		{
-			_1 = 12709;
+			p1 = 12709;
 			return false;
 		}
-		_1 = 0;
+		p1 = 0;
 		return true;
 	}
 
-	public bool _0024bce(Grid2D _1, out int _1)
+	public bool _0024dde(Grid2D p1, out int p2)
 	{
-		TearlessGateGridInfo tearlessGateGridInfo = _0024aPb._0024jjE(_1);
+		TearlessGateGridInfo tearlessGateGridInfo = _0024XPb._0024ZkE(p1);
 		if (tearlessGateGridInfo == null)
 		{
-			_1 = 12701;
+			p2 = 12701;
 			return false;
 		}
 		if (tearlessGateGridInfo.GridState >= TearlessGateGridState.Reveal)
 		{
-			_1 = 12702;
+			p2 = 12702;
 			return false;
 		}
 		bool canReveal = false;
 		bool isLocked = false;
-		_0024UKc(tearlessGateGridInfo.Pos, (TearlessGateGridInfo tearlessGateGridInfo2) =>
+		_0024ILc(tearlessGateGridInfo.Pos, (TearlessGateGridInfo tearlessGateGridInfo2) =>
 		{
 			canReveal |= tearlessGateGridInfo2.GridState >= TearlessGateGridState.Reveal;
 			isLocked |= tearlessGateGridInfo2.GridType == TearlessGateGridType.Battle && tearlessGateGridInfo2.GridState == TearlessGateGridState.Reveal;
 		});
 		if (!canReveal)
 		{
-			_1 = 12704;
+			p2 = 12704;
 			return false;
 		}
 		if (isLocked)
 		{
-			_1 = 12705;
+			p2 = 12705;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024Bce(Grid2D _1, int _1, int _1, out int _1)
+	public bool _0024Dde(Grid2D p1, int p2, int p3, out int p4)
 	{
-		TearlessGateGridInfo tearlessGateGridInfo = _0024aPb._0024jjE(_1);
-		if (tearlessGateGridInfo == null || !TearlessGateHelper._0024FMb(tearlessGateGridInfo.GridType))
+		TearlessGateGridInfo tearlessGateGridInfo = _0024XPb._0024ZkE(p1);
+		if (tearlessGateGridInfo == null || !TearlessGateHelper._0024Lnb(tearlessGateGridInfo.GridType))
 		{
-			_1 = 12701;
+			p4 = 12701;
 			return false;
 		}
-		if (tearlessGateGridInfo.EventId != _1)
+		if (tearlessGateGridInfo.EventId != p2)
 		{
-			_1 = 12701;
+			p4 = 12701;
 			return false;
 		}
-		if (tearlessGateGridInfo.GridType == TearlessGateGridType.Battle && !(tearlessGateGridInfo as TearlessGateBattleGridInfo)._0024Zmb())
+		if (tearlessGateGridInfo.GridType == TearlessGateGridType.Battle && !(tearlessGateGridInfo as TearlessGateBattleGridInfo)._0024Fnb())
 		{
 			if (tearlessGateGridInfo.GridState != TearlessGateGridState.WaitForComplete)
 			{
-				_1 = 12722;
+				p4 = 12722;
 				return false;
 			}
 		}
 		else if (tearlessGateGridInfo.GridType == TearlessGateGridType.Choose)
 		{
-			if (!_0024WKc(tearlessGateGridInfo, _1, _1, out _1))
+			if (!_0024KLc(tearlessGateGridInfo, p2, p3, out p4))
 			{
 				return false;
 			}
 		}
 		else if (tearlessGateGridInfo.GridState != TearlessGateGridState.Reveal)
 		{
-			_1 = 12722;
+			p4 = 12722;
 			return false;
 		}
-		if (!_0024wKc(_1, _1, out _1))
+		if (!_0024kLc(p2, p3, out p4))
 		{
 			return false;
 		}
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	public bool _0024cce(Grid2D _1, List<int> _1, int _1, out int _1)
+	public bool _0024ede(Grid2D p1, List<int> p2, int p3, out int p4)
 	{
-		TearlessGateGridInfo tearlessGateGridInfo = _0024aPb._0024jjE(_1);
+		TearlessGateGridInfo tearlessGateGridInfo = _0024XPb._0024ZkE(p1);
 		if (tearlessGateGridInfo == null)
 		{
-			_1 = 12701;
+			p4 = 12701;
 			return false;
 		}
 		if (tearlessGateGridInfo.GridState != TearlessGateGridState.Reveal)
 		{
-			_1 = 12703;
+			p4 = 12703;
 			return false;
 		}
-		TearlessGateGameInfo tearlessGateGameInfo = _0024aPb._0024tIE();
-		ConfigDataTearlessGateFatigueRuleInfo tearlessGateFatigueRuleInfo = ConfigDataLoader.Instance.GetTearlessGateFatigueRuleInfo(tearlessGateGameInfo.GameConfId, _0024aPb._0024cjE());
+		TearlessGateGameInfo tearlessGateGameInfo = _0024XPb._0024JkE();
+		ConfigDataTearlessGateFatigueRuleInfo tearlessGateFatigueRuleInfo = ConfigDataLoader.Instance.GetTearlessGateFatigueRuleInfo(tearlessGateGameInfo.GameConfId, _0024XPb._0024SkE());
 		if (tearlessGateFatigueRuleInfo == null)
 		{
-			_1 = 12707;
+			p4 = 12707;
 			return false;
 		}
 		if (!tearlessGateFatigueRuleInfo.CanStartBattle)
 		{
-			_1 = 12752;
+			p4 = 12752;
 			return false;
 		}
 		if (tearlessGateGridInfo.GridType == TearlessGateGridType.Battle)
 		{
-			TearlessGateMonster tearlessGateMonster = _0024dOe(_1);
-			if (tearlessGateMonster == null || tearlessGateMonster._0024Cnc())
+			TearlessGateMonster tearlessGateMonster = _0024sPe(p1);
+			if (tearlessGateMonster == null || tearlessGateMonster._0024QNc())
 			{
-				_1 = 12712;
+				p4 = 12712;
 				return false;
 			}
-			if (tearlessGateMonster._0024gnc(TearlessGateBufFuncType.TearlessGateBufFuncType_BanBattle))
+			if (tearlessGateMonster._0024uNc(TearlessGateBufFuncType.TearlessGateBufFuncType_BanBattle))
 			{
-				_1 = 12716;
+				p4 = 12716;
 				return false;
 			}
-			if (_1 != null && _1.Count > 0)
+			if (p2 != null && p2.Count > 0)
 			{
-				if (_0024NLc())
+				if (_0024BMc())
 				{
-					_1 = 12739;
+					p4 = 12739;
 					return false;
 				}
-				if (_1.Distinct().ToList().Count != _1.Count)
+				if (p2.Distinct().ToList().Count != p2.Count)
 				{
-					_1 = 12713;
+					p4 = 12713;
 					return false;
 				}
-				foreach (int item in _1)
+				foreach (int item in p2)
 				{
 					ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(item);
 					if (configDataTearlessGateItemInfo == null || configDataTearlessGateItemInfo.ItemType != TearlessGateItemType.TearlessGateItemType_BattleActive)
 					{
-						_1 = 12714;
+						p4 = 12714;
 						return false;
 					}
 					ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item);
-					if (!m_compBagBase._0024WhD(configDataItemInfo.ItemType, item, 1))
+					if (!m_compBagBase._0024YiD(configDataItemInfo.ItemType, item, 1))
 					{
-						_1 = 12715;
+						p4 = 12715;
 						return false;
 					}
 				}
@@ -460,193 +457,193 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		{
 			if (tearlessGateGridInfo.GridType != TearlessGateGridType.Choose)
 			{
-				_1 = 12710;
+				p4 = 12710;
 				return false;
 			}
 			ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(tearlessGateGridInfo.EventId);
 			if (configDataTearlessGateEventInfo == null)
 			{
-				_1 = 12707;
+				p4 = 12707;
 				return false;
 			}
 			ConfigDataTearlessGateChooseEventInfo chooseEventInfo = configDataTearlessGateEventInfo.ChooseEventInfo;
 			if (chooseEventInfo == null)
 			{
-				_1 = 12707;
+				p4 = 12707;
 				return false;
 			}
-			if (_1 < 0 || _1 >= chooseEventInfo.ChooseEffectList.Count)
+			if (p3 < 0 || p3 >= chooseEventInfo.ChooseEffectList.Count)
 			{
-				_1 = 12708;
+				p4 = 12708;
 				return false;
 			}
-			ConfigDataTearlessGateChooseEventEffectInfo configDataTearlessGateChooseEventEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateChooseEventEffectInfo(chooseEventInfo.ChooseEffectList.get_Item(_1));
+			ConfigDataTearlessGateChooseEventEffectInfo configDataTearlessGateChooseEventEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateChooseEventEffectInfo(chooseEventInfo.ChooseEffectList.get_Item(p3));
 			if (configDataTearlessGateChooseEventEffectInfo == null)
 			{
-				_1 = 12707;
+				p4 = 12707;
 				return false;
 			}
 			if (configDataTearlessGateChooseEventEffectInfo.EffectType != TearlessGateChooseEventEffectType.TearlessGateChooseEventEffectType_EnterBattle)
 			{
-				_1 = 12708;
+				p4 = 12708;
 				return false;
 			}
-			if (_1.Count > 0)
+			if (p2.Count > 0)
 			{
-				_1 = 12714;
+				p4 = 12714;
 				return false;
 			}
 		}
-		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024fQB()._0024ypD<IGamePlayerCompPeakArenaBase>("PeakArena");
-		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024aae())
+		IGamePlayerCompPeakArenaBase gamePlayerCompPeakArenaBase = _0024NrB()._0024aQD<IGamePlayerCompPeakArenaBase>("PeakArena");
+		if (gamePlayerCompPeakArenaBase != null && gamePlayerCompPeakArenaBase._0024cbe())
 		{
-			_1 = 8946;
+			p4 = 8946;
 			return false;
 		}
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	public bool _0024Cce(out int _1)
+	public bool _0024Ede(out int p1)
 	{
 		List<ConfigDataTearlessGateWeeklyRewardRuleInfo> tearlessGateWeeklyRewardRuleInfos = ConfigDataLoader.Instance.GetTearlessGateWeeklyRewardRuleInfos();
 		if (tearlessGateWeeklyRewardRuleInfos == null)
 		{
-			_1 = 12707;
+			p1 = 12707;
 			return false;
 		}
-		int num = _0024Ece();
+		int num = _0024Gde();
 		List<int> list = new List<int>();
 		foreach (ConfigDataTearlessGateWeeklyRewardRuleInfo item in tearlessGateWeeklyRewardRuleInfos)
 		{
-			if (num >= item.MinScore && !_0024aPb._0024EjE().Contains(item.Index))
+			if (num >= item.MinScore && !_0024XPb._0024vkE().Contains(item.Index))
 			{
 				list.Add(item.Index);
 			}
 		}
 		if (list.Count == 0)
 		{
-			_1 = 12750;
+			p1 = 12750;
 			return false;
 		}
-		_1 = 0;
+		p1 = 0;
 		return true;
 	}
 
-	public bool _0024dce(Grid2D _1, out int _1)
+	public bool _0024fde(Grid2D p1, out int p2)
 	{
-		TearlessGateGridInfo tearlessGateGridInfo = _0024aPb._0024jjE(_1);
+		TearlessGateGridInfo tearlessGateGridInfo = _0024XPb._0024ZkE(p1);
 		if (tearlessGateGridInfo == null || tearlessGateGridInfo.GridType != TearlessGateGridType.EnterHiddenLevel)
 		{
-			_1 = 12701;
+			p2 = 12701;
 			return false;
 		}
-		if (_0024aPb._0024xIE() >= 16)
+		if (_0024XPb._0024NkE() >= 16)
 		{
-			_1 = 12708;
+			p2 = 12708;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024Dce(Grid2D _1, out int _1)
+	public bool _0024Fde(Grid2D p1, out int p2)
 	{
-		TearlessGateGridInfo tearlessGateGridInfo = _0024aPb._0024jjE(_1);
+		TearlessGateGridInfo tearlessGateGridInfo = _0024XPb._0024ZkE(p1);
 		if (tearlessGateGridInfo == null || tearlessGateGridInfo.GridType != TearlessGateGridType.ExitHiddenLevel)
 		{
-			_1 = 12701;
+			p2 = 12701;
 			return false;
 		}
-		if (_0024aPb._0024xIE() <= 0)
+		if (_0024XPb._0024NkE() <= 0)
 		{
-			_1 = 12708;
+			p2 = 12708;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public HashSet<int> _0024ece()
+	public HashSet<int> _0024gde()
 	{
-		return _0024aPb._0024AjE();
+		return _0024XPb._0024rkE();
 	}
 
-	public int _0024Ece()
+	public int _0024Gde()
 	{
-		return m_compBagBase._0024jhD<BagItem>(ItemType.ItemType_Item, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateWeeklyPoint))?.m_count ?? 0;
+		return m_compBagBase._0024liD<BagItem>(ItemType.ItemType_Item, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateWeeklyPoint))?.m_count ?? 0;
 	}
 
-	public bool _0024Fce(Grid2D _1, int _1, int _1, out TearlessGateStoreItem _1, out int _1)
+	public bool _0024Hde(Grid2D p1, int p2, int p3, out TearlessGateStoreItem p4, out int p5)
 	{
-		_1 = 0;
-		_1 = null;
-		TearlessGateGridInfo tearlessGateGridInfo = _0024aPb._0024jjE(_1);
+		p5 = 0;
+		p4 = null;
+		TearlessGateGridInfo tearlessGateGridInfo = _0024XPb._0024ZkE(p1);
 		if (tearlessGateGridInfo == null)
 		{
-			_1 = 12701;
+			p5 = 12701;
 			return false;
 		}
 		if (!(tearlessGateGridInfo is TearlessGateRandomShopGridInfo tearlessGateRandomShopGridInfo))
 		{
-			_1 = 12701;
+			p5 = 12701;
 			return false;
 		}
 		if (tearlessGateRandomShopGridInfo.GridState == TearlessGateGridState.Init)
 		{
-			_1 = 12703;
+			p5 = 12703;
 			return false;
 		}
-		if (m_compBagBase._0024RhD())
+		if (m_compBagBase._0024TiD())
 		{
-			_1 = 3001;
+			p5 = 3001;
 			return false;
 		}
-		if (_1 != 1)
+		if (p3 != 1)
 		{
-			_1 = 5006;
+			p5 = 5006;
 			return false;
 		}
-		_1 = tearlessGateRandomShopGridInfo.StoreItems.Find((TearlessGateStoreItem tearlessGateStoreItem) => tearlessGateStoreItem.Id == _1);
-		if (_1 == null)
+		p4 = tearlessGateRandomShopGridInfo.StoreItems.Find((TearlessGateStoreItem tearlessGateStoreItem) => tearlessGateStoreItem.Id == p2);
+		if (p4 == null)
 		{
-			_1 = 5001;
+			p5 = 5001;
 			return false;
 		}
-		ConfigDataTearlessGateRandomStoreItemInfo configDataTearlessGateRandomStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateRandomStoreItemInfo(_1.StoreId);
+		ConfigDataTearlessGateRandomStoreItemInfo configDataTearlessGateRandomStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateRandomStoreItemInfo(p4.StoreId);
 		if (configDataTearlessGateRandomStoreItemInfo == null)
 		{
-			_1 = 5001;
+			p5 = 5001;
 			return false;
 		}
-		if (configDataTearlessGateRandomStoreItemInfo.SellNumMax != 0 && _1.SellNum >= configDataTearlessGateRandomStoreItemInfo.SellNumMax)
+		if (configDataTearlessGateRandomStoreItemInfo.SellNumMax != 0 && p4.SellNum >= configDataTearlessGateRandomStoreItemInfo.SellNumMax)
 		{
-			_1 = 5003;
+			p5 = 5003;
 			return false;
 		}
-		if (configDataTearlessGateRandomStoreItemInfo.SellNumMax != 0 && _1.SellNum + _1 > configDataTearlessGateRandomStoreItemInfo.SellNumMax)
+		if (configDataTearlessGateRandomStoreItemInfo.SellNumMax != 0 && p4.SellNum + p3 > configDataTearlessGateRandomStoreItemInfo.SellNumMax)
 		{
-			_1 = 5007;
+			p5 = 5007;
 			return false;
 		}
-		int num = _0024fce();
+		int num = _0024hde();
 		foreach (ItemInfo needItem in configDataTearlessGateRandomStoreItemInfo.NeedItems)
 		{
 			int count = needItem.Count;
 			count = num * count / 100;
-			if (!m_compBagBase._0024WhD(needItem.ItemType, needItem.ItemId, count * _1))
+			if (!m_compBagBase._0024YiD(needItem.ItemType, needItem.ItemId, count * p3))
 			{
-				_1 = 5603;
+				p5 = 5603;
 				return false;
 			}
 		}
 		return true;
 	}
 
-	public bool _0024gce(out int _1)
+	public bool _0024ide(out int p1)
 	{
-		_1 = 0;
-		TearlessGateResidentShopInfo tearlessGateResidentShopInfo = _0024aPb._0024ojE();
+		p1 = 0;
+		TearlessGateResidentShopInfo tearlessGateResidentShopInfo = _0024XPb._0024EKE();
 		if (tearlessGateResidentShopInfo == null)
 		{
 			return false;
@@ -664,162 +661,162 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		{
 			if (tearlessGateResidentShopInfo.RefreshNum < configDataTearlessGateRandomStoreInitRuleInfo.RefreshPrices.Count)
 			{
-				_1 = configDataTearlessGateRandomStoreInitRuleInfo.RefreshPrices.get_Item(tearlessGateResidentShopInfo.RefreshNum);
+				p1 = configDataTearlessGateRandomStoreInitRuleInfo.RefreshPrices.get_Item(tearlessGateResidentShopInfo.RefreshNum);
 			}
 			else
 			{
-				_1 = configDataTearlessGateRandomStoreInitRuleInfo.RefreshPrices.get_Item(configDataTearlessGateRandomStoreInitRuleInfo.RefreshPrices.Count - 1);
+				p1 = configDataTearlessGateRandomStoreInitRuleInfo.RefreshPrices.get_Item(configDataTearlessGateRandomStoreInitRuleInfo.RefreshPrices.Count - 1);
 			}
 		}
 		return true;
 	}
 
-	public bool _0024Gce(out int _1)
+	public bool _0024Ide(out int p1)
 	{
-		_1 = 0;
-		int _2 = 0;
-		if (!_0024gce(out _2))
+		p1 = 0;
+		int p2 = 0;
+		if (!_0024ide(out p2))
 		{
-			_1 = 12759;
+			p1 = 12759;
 			return false;
 		}
-		if (_2 > 0)
+		if (p2 > 0)
 		{
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateFishCoin);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataConfigableConstInt);
 			if (configDataItemInfo == null)
 			{
-				_1 = 3003;
+				p1 = 3003;
 				return false;
 			}
-			if (!m_compBagBase._0024WhD(configDataItemInfo.ItemType, configDataConfigableConstInt, _2))
+			if (!m_compBagBase._0024YiD(configDataItemInfo.ItemType, configDataConfigableConstInt, p2))
 			{
-				_1 = 12760;
+				p1 = 12760;
 				return false;
 			}
 		}
 		return true;
 	}
 
-	public bool _0024hce(int _1, int _1, out TearlessGateStoreItem _1, out int _1)
+	public bool _0024jde(int p1, int p2, out TearlessGateStoreItem p3, out int p4)
 	{
-		_1 = 0;
-		_1 = null;
-		TearlessGateResidentShopInfo tearlessGateResidentShopInfo = _0024aPb._0024ojE();
+		p4 = 0;
+		p3 = null;
+		TearlessGateResidentShopInfo tearlessGateResidentShopInfo = _0024XPb._0024EKE();
 		if (tearlessGateResidentShopInfo == null)
 		{
-			_1 = 12756;
+			p4 = 12756;
 			return false;
 		}
-		_1 = tearlessGateResidentShopInfo.StoreItems.Find((TearlessGateStoreItem tearlessGateStoreItem) => tearlessGateStoreItem.Id == _1);
-		if (_1 == null)
+		p3 = tearlessGateResidentShopInfo.StoreItems.Find((TearlessGateStoreItem tearlessGateStoreItem) => tearlessGateStoreItem.Id == p1);
+		if (p3 == null)
 		{
-			_1 = 5001;
+			p4 = 5001;
 			return false;
 		}
-		ConfigDataTearlessGateRandomStoreItemInfo configDataTearlessGateRandomStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateRandomStoreItemInfo(_1.StoreId);
+		ConfigDataTearlessGateRandomStoreItemInfo configDataTearlessGateRandomStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateRandomStoreItemInfo(p3.StoreId);
 		if (configDataTearlessGateRandomStoreItemInfo == null)
 		{
-			_1 = 5001;
+			p4 = 5001;
 			return false;
 		}
-		if (m_compBagBase._0024RhD())
+		if (m_compBagBase._0024TiD())
 		{
-			_1 = 3001;
+			p4 = 3001;
 			return false;
 		}
-		if (_1 <= 0)
+		if (p2 <= 0)
 		{
-			_1 = 5006;
+			p4 = 5006;
 			return false;
 		}
-		if (configDataTearlessGateRandomStoreItemInfo.SellNumMax != 0 && _1.SellNum >= configDataTearlessGateRandomStoreItemInfo.SellNumMax)
+		if (configDataTearlessGateRandomStoreItemInfo.SellNumMax != 0 && p3.SellNum >= configDataTearlessGateRandomStoreItemInfo.SellNumMax)
 		{
-			_1 = 5003;
+			p4 = 5003;
 			return false;
 		}
-		if (configDataTearlessGateRandomStoreItemInfo.SellNumMax != 0 && _1.SellNum + _1 > configDataTearlessGateRandomStoreItemInfo.SellNumMax)
+		if (configDataTearlessGateRandomStoreItemInfo.SellNumMax != 0 && p3.SellNum + p2 > configDataTearlessGateRandomStoreItemInfo.SellNumMax)
 		{
-			_1 = 5007;
+			p4 = 5007;
 			return false;
 		}
-		int num = _0024fce();
+		int num = _0024hde();
 		foreach (ItemInfo needItem in configDataTearlessGateRandomStoreItemInfo.NeedItems)
 		{
 			int count = needItem.Count;
 			count = num * count / 100;
-			if (!m_compBagBase._0024WhD(needItem.ItemType, needItem.ItemId, count * _1))
+			if (!m_compBagBase._0024YiD(needItem.ItemType, needItem.ItemId, count * p2))
 			{
-				_1 = 12757;
+				p4 = 12757;
 				return false;
 			}
 		}
 		return true;
 	}
 
-	public int _0024fce()
+	public int _0024hde()
 	{
-		return _0024BLc();
+		return _0024Pmc();
 	}
 
-	public void _0024qKc()
+	public void _0024eLc()
 	{
 		m_pbResultInfoList.Clear();
 	}
 
-	public void _0024XNe()
+	public void _0024Mpe()
 	{
-		TearlessGateGameInfo tearlessGateGameInfo = _0024aPb._0024tIE();
+		TearlessGateGameInfo tearlessGateGameInfo = _0024XPb._0024JkE();
 		if (tearlessGateGameInfo == null)
 		{
 			return;
 		}
-		int num = _0024blc(tearlessGateGameInfo.GameConfId, 0);
-		_0024aPb._0024djE(-num);
-		int num2 = m_compBattleBase._0024IJd(1);
-		int num3 = m_compBattleBase._0024IJd(2);
-		int num4 = m_compBattleBase._0024IJd(3);
-		int num5 = m_compBattleBase._0024IJd(4);
-		TearlessGateGridInfo tearlessGateGridInfo = _0024aPb._0024jjE(new Grid2D(num2, num3));
+		int num = _0024pLc(tearlessGateGameInfo.GameConfId, 0);
+		_0024XPb._0024TkE(-num);
+		int p = m_compBattleBase._0024KKd(1);
+		int p2 = m_compBattleBase._0024KKd(2);
+		int p3 = m_compBattleBase._0024KKd(3);
+		int p4 = m_compBattleBase._0024KKd(4);
+		TearlessGateGridInfo tearlessGateGridInfo = _0024XPb._0024ZkE(new Grid2D(p, p2));
 		if (tearlessGateGridInfo != null)
 		{
-			ConfigDataTearlessGateBattleEventInfo configDataTearlessGateBattleEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateBattleEventInfo(num5);
+			ConfigDataTearlessGateBattleEventInfo configDataTearlessGateBattleEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateBattleEventInfo(p4);
 			if (configDataTearlessGateBattleEventInfo != null)
 			{
-				int num6 = _0024aPb._0024YIE();
-				bool flag = configDataTearlessGateBattleEventInfo.MonsterType == TearlessGateMonsterType.TearlessGateMonsterType_Elite || configDataTearlessGateBattleEventInfo.MonsterType == TearlessGateMonsterType.TearlessGateMonsterType_Boss;
-				TearlessGateEventType tearlessGateEventType = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(tearlessGateGridInfo.EventId)?.EventType ?? TearlessGateEventType.TearlessGateEventType_Invalid;
-				m_operateLog.OutputTearlessGateBattleOperateLog(tearlessGateGameInfo.GameConfId, num6, tearlessGateEventType, tearlessGateGridInfo.EventId, num4, flag, null, null, _1: false, 0, -num, null);
+				int p5 = _0024XPb._0024pkE();
+				bool p6 = configDataTearlessGateBattleEventInfo.MonsterType == TearlessGateMonsterType.TearlessGateMonsterType_Elite || configDataTearlessGateBattleEventInfo.MonsterType == TearlessGateMonsterType.TearlessGateMonsterType_Boss;
+				TearlessGateEventType p7 = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(tearlessGateGridInfo.EventId)?.EventType ?? TearlessGateEventType.TearlessGateEventType_Invalid;
+				m_operateLog.OutputTearlessGateBattleOperateLog(tearlessGateGameInfo.GameConfId, p5, p7, tearlessGateGridInfo.EventId, p3, p6, null, null, p9: false, 0, -num, null);
 			}
 		}
 	}
 
-	public Dictionary<int, int> _0024yNe(Grid2D _1, int _1)
+	public Dictionary<int, int> _0024npe(Grid2D p1, int p2)
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		if (!(_0024aPb._0024jjE(_1) is TearlessGateBattleGridInfo { MaxHp: not 0 } tearlessGateBattleGridInfo))
+		if (!(_0024XPb._0024ZkE(p1) is TearlessGateBattleGridInfo { MaxHp: not 0 } tearlessGateBattleGridInfo))
 		{
 			return dictionary;
 		}
-		TearlessGateGameInfo tearlessGateGameInfo = _0024aPb._0024tIE();
+		TearlessGateGameInfo tearlessGateGameInfo = _0024XPb._0024JkE();
 		if (tearlessGateGameInfo == null)
 		{
 			return dictionary;
 		}
-		int num = Math.Max(1, (int)(long)(new Fix64(tearlessGateBattleGridInfo.Hp) * Formula.Fix64_100 / new Fix64(tearlessGateBattleGridInfo.MaxHp)));
-		ConfigDataTearlessGateBattleGridHpRuleInfo tearlessGateBattleGridHpRuleInfo = ConfigDataLoader.Instance.GetTearlessGateBattleGridHpRuleInfo(tearlessGateGameInfo.GameConfId, num);
+		int p3 = Math.Max(1, (int)(long)(new Fix64(tearlessGateBattleGridInfo.Hp) * Formula.Fix64_100 / new Fix64(tearlessGateBattleGridInfo.MaxHp)));
+		ConfigDataTearlessGateBattleGridHpRuleInfo tearlessGateBattleGridHpRuleInfo = ConfigDataLoader.Instance.GetTearlessGateBattleGridHpRuleInfo(tearlessGateGameInfo.GameConfId, p3);
 		if (tearlessGateBattleGridHpRuleInfo == null)
 		{
 			return dictionary;
 		}
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p2);
 		if (configDataBattleSceneInfo == null)
 		{
 			return dictionary;
 		}
 		foreach (BattleSceneActorSetupInfo charActorSetup in configDataBattleSceneInfo.CharActorSetups)
 		{
-			if (BattleCampHelper._0024Aeb((BattleTeamType)charActorSetup.TeamType) == BattleCamp.Defend)
+			if (BattleCampHelper._0024gEb((BattleTeamType)charActorSetup.TeamType) == BattleCamp.Defend)
 			{
 				dictionary.set_Item(charActorSetup.ActorId, tearlessGateBattleGridHpRuleInfo.InternalHpPercent * 100);
 			}
@@ -848,17 +845,17 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 					int count = configDataBattleSceneActionInfo.Param1.Count;
 					for (int i = 0; i < count; i++)
 					{
-						if (BattleCampHelper._0024Aeb((BattleTeamType)configDataBattleSceneActionInfo.Param1.get_Item(i)) != BattleCamp.Defend || configDataBattleSceneActionInfo.Param10.Count <= i)
+						if (BattleCampHelper._0024gEb((BattleTeamType)configDataBattleSceneActionInfo.Param1.get_Item(i)) != BattleCamp.Defend || configDataBattleSceneActionInfo.Param10.Count <= i)
 						{
 							continue;
 						}
-						int num2 = configDataBattleSceneActionInfo.Param10.get_Item(i);
-						if (num2 > 0)
+						int num = configDataBattleSceneActionInfo.Param10.get_Item(i);
+						if (num > 0)
 						{
-							int num3 = configDataBattleSceneActionInfo.Param9.get_Item(i);
-							for (int j = 0; j < num3; j++)
+							int num2 = configDataBattleSceneActionInfo.Param9.get_Item(i);
+							for (int j = 0; j < num2; j++)
 							{
-								int key = num2 + j;
+								int key = num + j;
 								dictionary.set_Item(key, tearlessGateBattleGridHpRuleInfo.InternalHpPercent * 100);
 							}
 						}
@@ -869,28 +866,28 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return dictionary;
 	}
 
-	public void _0024YNe(Grid2D _1, List<int> _1, List<int> _1)
+	public void _0024Npe(Grid2D p1, List<int> p2, List<int> p3)
 	{
-		TearlessGateGameInfo tearlessGateGameInfo = _0024aPb._0024tIE();
+		TearlessGateGameInfo tearlessGateGameInfo = _0024XPb._0024JkE();
 		if (tearlessGateGameInfo != null)
 		{
-			ConfigDataTearlessGateFatigueRuleInfo tearlessGateFatigueRuleInfo = ConfigDataLoader.Instance.GetTearlessGateFatigueRuleInfo(tearlessGateGameInfo.GameConfId, _0024aPb._0024cjE());
+			ConfigDataTearlessGateFatigueRuleInfo tearlessGateFatigueRuleInfo = ConfigDataLoader.Instance.GetTearlessGateFatigueRuleInfo(tearlessGateGameInfo.GameConfId, _0024XPb._0024SkE());
 			if (tearlessGateFatigueRuleInfo != null && tearlessGateFatigueRuleInfo.BattleAssistId > 0)
 			{
-				_1.Add(tearlessGateFatigueRuleInfo.BattleAssistId);
+				p2.Add(tearlessGateFatigueRuleInfo.BattleAssistId);
 			}
-			_0024LLc(_0024aPb._0024GjE(), TearlessGateItemType.TearlessGateItemType_BattleActive, ref _1, ref _1);
-			IEnumerable<BagItem> enumerable = m_compBagBase._0024khD<BagItem>(ItemType.ItemType_TearlessGateSecret);
-			_0024mLc(enumerable, TearlessGateItemType.TearlessGateItemType_BattlePassive, ref _1, ref _1);
-			_0024QKc(_1, ref _1, ref _1);
-			_0024Ylc(ref _1, ref _1);
+			_0024Zmc(_0024XPb._0024xkE(), TearlessGateItemType.TearlessGateItemType_BattleActive, ref p2, ref p3);
+			IEnumerable<BagItem> p4 = m_compBagBase._0024miD<BagItem>(ItemType.ItemType_TearlessGateSecret);
+			_0024aMc(p4, TearlessGateItemType.TearlessGateItemType_BattlePassive, ref p2, ref p3);
+			_0024ELc(p1, ref p2, ref p3);
+			_0024Mmc(ref p2, ref p3);
 		}
 	}
 
-	public int _0024zNe()
+	public int _0024ope()
 	{
 		int num = 0;
-		TearlessGateGridInfo[,] array = _0024aPb._0024IjE();
+		TearlessGateGridInfo[,] array = _0024XPb._0024zkE();
 		int upperBound = array.GetUpperBound(0);
 		int upperBound2 = array.GetUpperBound(1);
 		for (int i = array.GetLowerBound(0); i <= upperBound; i++)
@@ -906,45 +903,45 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return num;
 	}
 
-	private void _0024QKc(Grid2D _1, ref List<int> _1, ref List<int> _1)
+	private void _0024ELc(Grid2D p1, ref List<int> p2, ref List<int> p3)
 	{
-		TearlessGateMonster tearlessGateMonster = _0024dOe(_1);
+		TearlessGateMonster tearlessGateMonster = _0024sPe(p1);
 		if (tearlessGateMonster == null)
 		{
 			return;
 		}
-		foreach (TearlessGateMonster value in _0024sLc().Values)
+		foreach (TearlessGateMonster value in _0024gMc().Values)
 		{
-			if (value._0024Bnc().GridState != TearlessGateGridState.Reveal || value._0024Cnc())
+			if (value._0024PNc().GridState != TearlessGateGridState.Reveal || value._0024QNc())
 			{
 				continue;
 			}
-			List<TearlessGateBufMonsterBattleAssist> list = value._0024Dnc<TearlessGateBufMonsterBattleAssist>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_BattleAssist);
+			List<TearlessGateBufMonsterBattleAssist> list = value._0024RNc<TearlessGateBufMonsterBattleAssist>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_BattleAssist);
 			if (list == null)
 			{
 				continue;
 			}
 			foreach (TearlessGateBufMonsterBattleAssist item in list)
 			{
-				if (item._0024GMc(tearlessGateMonster))
+				if (item._0024Unc(tearlessGateMonster))
 				{
-					_1.Add(item._0024hMc());
+					p3.Add(item._0024vnc());
 				}
 			}
 		}
 	}
 
-	protected bool _0024rKc(TearlessGateGridType _1, Grid2D? _1 = null)
+	protected bool _0024fLc(TearlessGateGridType p1, Grid2D? p2 = null)
 	{
-		return _0024RKc((TearlessGateGridInfo tearlessGateGridInfo) =>
+		return _0024FLc((TearlessGateGridInfo tearlessGateGridInfo) =>
 		{
-			if (tearlessGateGridInfo != null && tearlessGateGridInfo.GridType == _1)
+			if (tearlessGateGridInfo != null && tearlessGateGridInfo.GridType == p1)
 			{
-				if (_1.HasValue)
+				if (p2.HasValue)
 				{
-					Grid2D? grid2D = _1;
+					Grid2D? grid2D = p2;
 					Grid2D pos = tearlessGateGridInfo.Pos;
-					if (grid2D.HasValue && (!grid2D.HasValue || Grid2D._0024bfb(grid2D.GetValueOrDefault(), pos)))
+					if (grid2D.HasValue && (!grid2D.HasValue || Grid2D._0024hFb(grid2D.GetValueOrDefault(), pos)))
 					{
 						goto IL_0053;
 					}
@@ -957,12 +954,12 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		});
 	}
 
-	protected bool _0024RKc(Func<TearlessGateGridInfo, bool> _1)
+	protected bool _0024FLc(Func<TearlessGateGridInfo, bool> p1)
 	{
-		TearlessGateGridInfo[,] array = _0024aOe();
+		TearlessGateGridInfo[,] array = _0024pPe();
 		foreach (TearlessGateGridInfo arg in array)
 		{
-			if (!_1(arg))
+			if (!p1(arg))
 			{
 				return false;
 			}
@@ -970,13 +967,13 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return true;
 	}
 
-	protected int _0024sKc(Func<TearlessGateGridInfo, bool> _1)
+	protected int _0024gLc(Func<TearlessGateGridInfo, bool> p1)
 	{
 		int num = 0;
-		TearlessGateGridInfo[,] array = _0024aOe();
+		TearlessGateGridInfo[,] array = _0024pPe();
 		foreach (TearlessGateGridInfo arg in array)
 		{
-			if (_1(arg))
+			if (p1(arg))
 			{
 				num++;
 			}
@@ -984,12 +981,12 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return num;
 	}
 
-	protected bool _0024SKc(Func<TearlessGateGridInfo, bool> _1)
+	protected bool _0024GLc(Func<TearlessGateGridInfo, bool> p1)
 	{
-		TearlessGateGridInfo[,] array = _0024aOe();
+		TearlessGateGridInfo[,] array = _0024pPe();
 		foreach (TearlessGateGridInfo arg in array)
 		{
-			if (_1(arg))
+			if (p1(arg))
 			{
 				return true;
 			}
@@ -997,22 +994,22 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return false;
 	}
 
-	protected IEnumerable<TearlessGateGridInfo> _0024tKc(Grid2D _1, int _1)
+	protected IEnumerable<TearlessGateGridInfo> _0024hLc(Grid2D p1, int p2)
 	{
-		ConfigDataTearlessGateGridFilterInfo configDataTearlessGateGridFilterInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateGridFilterInfo(_1);
+		ConfigDataTearlessGateGridFilterInfo configDataTearlessGateGridFilterInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateGridFilterInfo(p2);
 		if (configDataTearlessGateGridFilterInfo == null)
 		{
 			yield break;
 		}
-		TearlessGateGridInfo[,] array = _0024aOe();
+		TearlessGateGridInfo[,] array = _0024pPe();
 		if (array.Length == 0)
 		{
 			yield break;
 		}
-		TearlessGateGridInfo tearlessGateGridInfo = _0024aPb._0024jjE(_1);
+		TearlessGateGridInfo tearlessGateGridInfo = _0024XPb._0024ZkE(p1);
 		if (tearlessGateGridInfo == null && (configDataTearlessGateGridFilterInfo.FilterType == TearlessGateGridFilterType.TearlessGateGridFilterType_Target || configDataTearlessGateGridFilterInfo.FilterType == TearlessGateGridFilterType.TearlessGateGridFilterType_TargetAdjacent || configDataTearlessGateGridFilterInfo.FilterType == TearlessGateGridFilterType.TearlessGateGridFilterType_TargetSurround))
 		{
-			_0024HQB("GetGridInfos pos=null filterId=" + _1);
+			_0024qrB("GetGridInfos pos=null filterId=" + p2);
 			yield break;
 		}
 		switch (configDataTearlessGateGridFilterInfo.FilterType)
@@ -1036,7 +1033,7 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 			yield return tearlessGateGridInfo;
 			break;
 		case TearlessGateGridFilterType.TearlessGateGridFilterType_TargetAdjacent:
-			foreach (TearlessGateGridInfo item in _0024TKc(_1))
+			foreach (TearlessGateGridInfo item in _0024HLc(p1))
 			{
 				yield return item;
 			}
@@ -1045,7 +1042,7 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		{
 			for (int i = 0; i < SurroundDirsX.Length; i++)
 			{
-				TearlessGateGridInfo tearlessGateGridInfo2 = _0024aPb._0024jjE(new Grid2D(_1.X + SurroundDirsX[i], _1.Y + SurroundDirsY[i]));
+				TearlessGateGridInfo tearlessGateGridInfo2 = _0024XPb._0024ZkE(new Grid2D(p1.X + SurroundDirsX[i], p1.Y + SurroundDirsY[i]));
 				if (tearlessGateGridInfo2 != null)
 				{
 					yield return tearlessGateGridInfo2;
@@ -1068,13 +1065,13 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		}
 		case TearlessGateGridFilterType.TearlessGateGridFilterType_SkillFormType:
 		{
-			SkillFormType p = (SkillFormType)configDataTearlessGateGridFilterInfo.P1;
-			if (p != SkillFormType.SkillFormType_All && tearlessGateGridInfo == null)
+			SkillFormType p3 = (SkillFormType)configDataTearlessGateGridFilterInfo.P1;
+			if (p3 != SkillFormType.SkillFormType_All && tearlessGateGridInfo == null)
 			{
-				_0024HQB("GetGridInfos pos=null filterId=" + _1);
+				_0024qrB("GetGridInfos pos=null filterId=" + p2);
 				break;
 			}
-			ListUsePool<TearlessGateGridInfo> listUsePool = SkillFormHelper._0024by(this, tearlessGateGridInfo, p);
+			ListUsePool<TearlessGateGridInfo> listUsePool = SkillFormHelper._0024Dy(this, tearlessGateGridInfo, p3);
 			foreach (TearlessGateGridInfo item2 in listUsePool)
 			{
 				yield return item2;
@@ -1085,15 +1082,15 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		}
 	}
 
-	protected IEnumerable<TearlessGateGridInfo> _0024TKc(Grid2D _1)
+	protected IEnumerable<TearlessGateGridInfo> _0024HLc(Grid2D p1)
 	{
-		if (_0024aOe().Length == 0)
+		if (_0024pPe().Length == 0)
 		{
 			yield break;
 		}
 		for (int i = 0; i < AdjacentDirsX.Length; i++)
 		{
-			TearlessGateGridInfo tearlessGateGridInfo = _0024aPb._0024jjE(new Grid2D(_1.X + AdjacentDirsX[i], _1.Y + AdjacentDirsY[i]));
+			TearlessGateGridInfo tearlessGateGridInfo = _0024XPb._0024ZkE(new Grid2D(p1.X + AdjacentDirsX[i], p1.Y + AdjacentDirsY[i]));
 			if (tearlessGateGridInfo != null)
 			{
 				yield return tearlessGateGridInfo;
@@ -1101,26 +1098,26 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		}
 	}
 
-	protected void _0024uKc(Action<TearlessGateGridInfo> _1)
+	protected void _0024iLc(Action<TearlessGateGridInfo> p1)
 	{
-		TearlessGateGridInfo[,] array = _0024aOe();
+		TearlessGateGridInfo[,] array = _0024pPe();
 		foreach (TearlessGateGridInfo obj in array)
 		{
-			_1(obj);
+			p1(obj);
 		}
 	}
 
-	protected void _0024UKc(Grid2D _1, Action<TearlessGateGridInfo> _1)
+	protected void _0024ILc(Grid2D p1, Action<TearlessGateGridInfo> p2)
 	{
-		foreach (TearlessGateGridInfo item in _0024TKc(_1))
+		foreach (TearlessGateGridInfo item in _0024HLc(p1))
 		{
-			_1(item);
+			p2(item);
 		}
 	}
 
-	protected bool _0024vKc(List<TearlessGateCondInfo> _1, out int _1)
+	protected bool _0024jLc(List<TearlessGateCondInfo> p1, out int p2)
 	{
-		foreach (TearlessGateCondInfo item in _1)
+		foreach (TearlessGateCondInfo item in p1)
 		{
 			if (item == null || item.Type == TearlessGateConditionType.TearlessGateConditionType_None)
 			{
@@ -1129,22 +1126,22 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 			switch (item.Type)
 			{
 			case TearlessGateConditionType.TearlessGateConditionType_CompleteEvent:
-				if (_0024aPb._0024ujE(TearlessGateStatType.CompleteEvent, item.P1) < item.P2)
+				if (_0024XPb._0024KKE(TearlessGateStatType.CompleteEvent, item.P1) < item.P2)
 				{
-					_1 = 12720;
+					p2 = 12720;
 					return false;
 				}
 				break;
 			case TearlessGateConditionType.TearlessGateConditionType_CompleteEventWithType:
 			{
-				TearlessGateGameInfo tearlessGateGameInfo = _0024aPb._0024tIE();
+				TearlessGateGameInfo tearlessGateGameInfo = _0024XPb._0024JkE();
 				if (tearlessGateGameInfo == null || tearlessGateGameInfo.StatInfo == null)
 				{
-					_1 = 12720;
+					p2 = 12720;
 					return false;
 				}
 				int num = 0;
-				foreach (KeyValuePair<int, int> item2 in _0024aPb._0024UjE(TearlessGateStatType.CompleteEvent))
+				foreach (KeyValuePair<int, int> item2 in _0024XPb._0024lKE(TearlessGateStatType.CompleteEvent))
 				{
 					ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(item2.Key);
 					if (configDataTearlessGateEventInfo != null && configDataTearlessGateEventInfo.EventType == (TearlessGateEventType)item.P1 && (item.P1 != 7 || item.P2 == 0 || (configDataTearlessGateEventInfo.BattleEventInfo != null && configDataTearlessGateEventInfo.BattleEventInfo.MonsterType == (TearlessGateMonsterType)item.P2)))
@@ -1154,74 +1151,74 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 				}
 				if (num < item.P3)
 				{
-					_1 = 12720;
+					p2 = 12720;
 					return false;
 				}
 				break;
 			}
 			case TearlessGateConditionType.TearlessGateConditionType_CompleteEventLessThan:
-				if (_0024aPb._0024ujE(TearlessGateStatType.CompleteEvent, item.P1) > item.P2)
+				if (_0024XPb._0024KKE(TearlessGateStatType.CompleteEvent, item.P1) > item.P2)
 				{
-					_1 = 12720;
+					p2 = 12720;
 					return false;
 				}
 				break;
 			case TearlessGateConditionType.TearlessGateConditionType_CompleteEventCurLevel:
-				if (_0024aPb._0024XjE(TearlessGateStatType.CompleteEventCurLevel, item.P1) < item.P2)
+				if (_0024XPb._0024oKE(TearlessGateStatType.CompleteEventCurLevel, item.P1) < item.P2)
 				{
-					_1 = 12720;
+					p2 = 12720;
 					return false;
 				}
 				break;
 			case TearlessGateConditionType.TearlessGateConditionType_CompleteEventWithTypeCurLevel:
 			{
-				TearlessGateGameInfo tearlessGateGameInfo3 = _0024aPb._0024tIE();
+				TearlessGateGameInfo tearlessGateGameInfo3 = _0024XPb._0024JkE();
 				if (tearlessGateGameInfo3 == null || tearlessGateGameInfo3.StatInfo == null)
 				{
-					_1 = 12709;
+					p2 = 12709;
 					return false;
 				}
-				int num4 = 0;
-				foreach (KeyValuePair<int, int> item3 in _0024aPb._0024yjE(TearlessGateStatType.CompleteEventCurLevel))
+				int num3 = 0;
+				foreach (KeyValuePair<int, int> item3 in _0024XPb._0024OKE(TearlessGateStatType.CompleteEventCurLevel))
 				{
 					ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo2 = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(item3.Key);
 					if (configDataTearlessGateEventInfo2 != null && configDataTearlessGateEventInfo2.EventType == (TearlessGateEventType)item.P1 && (item.P1 != 7 || item.P2 == 0 || (configDataTearlessGateEventInfo2.BattleEventInfo != null && configDataTearlessGateEventInfo2.BattleEventInfo.MonsterType == (TearlessGateMonsterType)item.P2)))
 					{
-						num4 += item3.Value;
+						num3 += item3.Value;
 					}
 				}
-				if (num4 < item.P3)
+				if (num3 < item.P3)
 				{
-					_1 = 12720;
+					p2 = 12720;
 					return false;
 				}
 				break;
 			}
 			case TearlessGateConditionType.TearlessGateConditionType_PlaceEvent:
 			{
-				TearlessGateGameInfo tearlessGateGameInfo2 = _0024aPb._0024tIE();
+				TearlessGateGameInfo tearlessGateGameInfo2 = _0024XPb._0024JkE();
 				if (tearlessGateGameInfo2 == null || tearlessGateGameInfo2.StatInfo == null)
 				{
-					_1 = 12709;
+					p2 = 12709;
 					return false;
 				}
-				int num3 = _0024aPb._0024ujE(TearlessGateStatType.ServerOnlyPlaceEvent, item.P1);
-				if ((item.P2 == 1 && num3 <= item.P3) || (item.P2 == 2 && num3 >= item.P3) || item.P2 == 3)
+				int num2 = _0024XPb._0024KKE(TearlessGateStatType.ServerOnlyPlaceEvent, item.P1);
+				if ((item.P2 == 1 && num2 <= item.P3) || (item.P2 == 2 && num2 >= item.P3) || item.P2 == 3)
 				{
-					_1 = 12755;
+					p2 = 12755;
 					return false;
 				}
 				break;
 			}
 			case TearlessGateConditionType.TearlessGateConditionType_CompleteAllEventWithTypeCurGrids:
 			{
-				TearlessGateGridType tearlessGateGridType = TearlessGateHelper._0024KMb((TearlessGateEventType)item.P1);
-				TearlessGateGridInfo[,] array = _0024aPb._0024IjE();
+				TearlessGateGridType tearlessGateGridType = TearlessGateHelper._0024Qnb((TearlessGateEventType)item.P1);
+				TearlessGateGridInfo[,] array = _0024XPb._0024zkE();
 				foreach (TearlessGateGridInfo tearlessGateGridInfo in array)
 				{
 					if (tearlessGateGridInfo != null && tearlessGateGridInfo.GridType == tearlessGateGridType && tearlessGateGridInfo.GridState < TearlessGateGridState.Complete)
 					{
-						_1 = 12720;
+						p2 = 12720;
 						return false;
 					}
 				}
@@ -1229,36 +1226,36 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 			}
 			case TearlessGateConditionType.TearlessGateConditionType_ItemCount:
 			{
-				int num2 = 0;
-				BagItem bagItem = m_compBagBase._0024jhD<BagItem>(ItemType.ItemType_TearlessGateSecret, item.P1);
+				int p3 = 0;
+				BagItem bagItem = m_compBagBase._0024liD<BagItem>(ItemType.ItemType_TearlessGateSecret, item.P1);
 				if (bagItem != null)
 				{
-					num2 = bagItem.m_count;
+					p3 = bagItem.m_count;
 				}
-				if (!_0024VKc(item.P2, num2, item.P3))
+				if (!_0024JLc(item.P2, p3, item.P3))
 				{
-					_1 = 3002;
+					p2 = 3002;
 					return false;
 				}
 				break;
 			}
 			case TearlessGateConditionType.TearlessGateConditionType_FabaoLevel:
 			{
-				int _2 = 0;
-				_0024Ypb._0024nSD(item.P1, out _2);
-				if (!_0024VKc(item.P2, _2, item.P3))
+				int p4 = 0;
+				_0024wPb._0024pTD(item.P1, out p4);
+				if (!_0024JLc(item.P2, p4, item.P3))
 				{
-					_1 = 12723;
+					p2 = 12723;
 					return false;
 				}
 				break;
 			}
 			case TearlessGateConditionType.TearlessGateConditionType_CarryFabao:
 			{
-				List<int> list = _0024aPb._0024eJE();
+				List<int> list = _0024XPb._0024UKE();
 				if (list.Count == 0 || (item.P1 != 0 && !list.Contains(item.P1)))
 				{
-					_1 = 12764;
+					p2 = 12764;
 					return false;
 				}
 				break;
@@ -1266,159 +1263,159 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 			case TearlessGateConditionType.TearlessGateConditionType_Mission:
 			{
 				bool flag = item.P2 == 1;
-				if (m_compMissionBase._0024rxD(item.P1) != flag)
+				if (m_compMissionBase._0024tyD(item.P1) != flag)
 				{
-					_1 = 4605;
+					p2 = 4605;
 					return false;
 				}
 				break;
 			}
 			}
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	protected bool _0024VKc(int _1, int _1, int _1)
+	protected bool _0024JLc(int p1, int p2, int p3)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			0 => true, 
-			1 => _1 >= _1, 
-			2 => _1 > _1, 
-			3 => _1 <= _1, 
-			4 => _1 < _1, 
-			5 => _1 == _1, 
-			6 => _1 != _1, 
+			1 => p2 >= p3, 
+			2 => p2 > p3, 
+			3 => p2 <= p3, 
+			4 => p2 < p3, 
+			5 => p2 == p3, 
+			6 => p2 != p3, 
 			_ => false, 
 		};
 	}
 
-	protected bool _0024wKc(int _1, int _1, out int _1)
+	protected bool _0024kLc(int p1, int p2, out int p3)
 	{
-		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1);
+		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p1);
 		if (configDataTearlessGateEventInfo == null)
 		{
-			_1 = 12707;
+			p3 = 12707;
 			return false;
 		}
-		if (!_0024vKc(configDataTearlessGateEventInfo.CompleteCondInfoList, out _1))
+		if (!_0024jLc(configDataTearlessGateEventInfo.CompleteCondInfoList, out p3))
 		{
 			return false;
 		}
 		switch (configDataTearlessGateEventInfo.EventType)
 		{
 		case TearlessGateEventType.TearlessGateEventType_Drop:
-			if (m_compBagBase._0024RhD())
+			if (m_compBagBase._0024TiD())
 			{
-				_1 = 3001;
+				p3 = 3001;
 				return false;
 			}
 			break;
 		case TearlessGateEventType.TearlessGateEventType_Cost:
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataTearlessGateEventInfo.Param1);
-			if (!m_compBagBase._0024WhD(configDataItemInfo.ItemType, configDataTearlessGateEventInfo.Param1, configDataTearlessGateEventInfo.Param2))
+			if (!m_compBagBase._0024YiD(configDataItemInfo.ItemType, configDataTearlessGateEventInfo.Param1, configDataTearlessGateEventInfo.Param2))
 			{
-				_1 = 12711;
+				p3 = 12711;
 				return false;
 			}
 			break;
 		}
 		case TearlessGateEventType.TearlessGateEventType_ChangeFatigue:
-			if (configDataTearlessGateEventInfo.Param1 < 0 && _0024aPb._0024cjE() + configDataTearlessGateEventInfo.Param1 < 0)
+			if (configDataTearlessGateEventInfo.Param1 < 0 && _0024XPb._0024SkE() + configDataTearlessGateEventInfo.Param1 < 0)
 			{
-				_1 = 12762;
+				p3 = 12762;
 				return false;
 			}
 			break;
 		case TearlessGateEventType.TearlessGateEventType_ChangeFabaoEnergy:
-			if (configDataTearlessGateEventInfo.Param1 < 0 && _0024aPb._0024EJE() + configDataTearlessGateEventInfo.Param1 < 0)
+			if (configDataTearlessGateEventInfo.Param1 < 0 && _0024XPb._0024vKE() + configDataTearlessGateEventInfo.Param1 < 0)
 			{
-				_1 = 12763;
+				p3 = 12763;
 				return false;
 			}
 			break;
 		case TearlessGateEventType.TearlessGateEventType_ChangeItemRarity:
 		{
 			ConfigDataTearlessGateChangeItemRarityPoolInfo changeItemRarityPoolInfo = configDataTearlessGateEventInfo.ChangeItemRarityPoolInfo;
-			HashSet<int> hashSet = new HashSet<int>(from bagItem in m_compBagBase._0024khD<BagItem>(ItemType.ItemType_TearlessGateSecret)
+			HashSet<int> hashSet = new HashSet<int>(from bagItem in m_compBagBase._0024miD<BagItem>(ItemType.ItemType_TearlessGateSecret)
 				select bagItem.m_itemId);
 			HashSet<int> hashSet2 = new HashSet<int>(changeItemRarityPoolInfo.ToItemIdSet);
 			hashSet2.ExceptWith(hashSet);
 			hashSet.IntersectWith(changeItemRarityPoolInfo.FromItemIdSet);
 			if (hashSet.Count < configDataTearlessGateEventInfo.Param1 || hashSet2.Count < configDataTearlessGateEventInfo.Param1)
 			{
-				_1 = 12711;
+				p3 = 12711;
 				return false;
 			}
 			break;
 		}
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	protected bool _0024WKc(TearlessGateGridInfo _1, int _1, int _1, out int _1)
+	protected bool _0024KLc(TearlessGateGridInfo p1, int p2, int p3, out int p4)
 	{
-		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1);
+		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p2);
 		if (configDataTearlessGateEventInfo == null)
 		{
-			_1 = 12707;
+			p4 = 12707;
 			return false;
 		}
 		ConfigDataTearlessGateChooseEventInfo chooseEventInfo = configDataTearlessGateEventInfo.ChooseEventInfo;
 		if (chooseEventInfo == null)
 		{
-			_1 = 12707;
+			p4 = 12707;
 			return false;
 		}
-		if (!(_1 is TearlessGateChooseGridInfo tearlessGateChooseGridInfo))
+		if (!(p1 is TearlessGateChooseGridInfo tearlessGateChooseGridInfo))
 		{
-			_1 = 12708;
+			p4 = 12708;
 			return false;
 		}
-		if (_1.GridState == TearlessGateGridState.WaitForComplete && _1 != tearlessGateChooseGridInfo.ChosenIdx)
+		if (p1.GridState == TearlessGateGridState.WaitForComplete && p3 != tearlessGateChooseGridInfo.ChosenIdx)
 		{
-			_1 = 12708;
+			p4 = 12708;
 			return false;
 		}
-		if (_1 < 0 || _1 >= chooseEventInfo.ChooseEffectList.Count)
+		if (p3 < 0 || p3 >= chooseEventInfo.ChooseEffectList.Count)
 		{
-			_1 = 12708;
+			p4 = 12708;
 			return false;
 		}
-		ConfigDataTearlessGateChooseEventEffectInfo configDataTearlessGateChooseEventEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateChooseEventEffectInfo(chooseEventInfo.ChooseEffectList.get_Item(_1));
+		ConfigDataTearlessGateChooseEventEffectInfo configDataTearlessGateChooseEventEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateChooseEventEffectInfo(chooseEventInfo.ChooseEffectList.get_Item(p3));
 		if (configDataTearlessGateChooseEventEffectInfo == null)
 		{
-			_1 = 12707;
+			p4 = 12707;
 			return false;
 		}
-		if (_1.GridState == TearlessGateGridState.Reveal)
+		if (p1.GridState == TearlessGateGridState.Reveal)
 		{
 			if (configDataTearlessGateChooseEventEffectInfo.EffectType == TearlessGateChooseEventEffectType.TearlessGateChooseEventEffectType_EnterBattle)
 			{
-				_1 = 12753;
+				p4 = 12753;
 				return false;
 			}
 		}
 		else
 		{
-			if (_1.GridState != TearlessGateGridState.WaitForComplete)
+			if (p1.GridState != TearlessGateGridState.WaitForComplete)
 			{
-				_1 = 12722;
+				p4 = 12722;
 				return false;
 			}
 			if (configDataTearlessGateChooseEventEffectInfo.EffectType != TearlessGateChooseEventEffectType.TearlessGateChooseEventEffectType_EnterBattle)
 			{
-				_1 = 12708;
+				p4 = 12708;
 				return false;
 			}
 		}
 		switch (configDataTearlessGateChooseEventEffectInfo.EffectType)
 		{
 		case TearlessGateChooseEventEffectType.TearlessGateChooseEventEffectType_TriggerEvent:
-			if (!_0024wKc(configDataTearlessGateChooseEventEffectInfo.P1, int.MinValue, out _1))
+			if (!_0024kLc(configDataTearlessGateChooseEventEffectInfo.P1, int.MinValue, out p4))
 			{
 				return false;
 			}
@@ -1428,48 +1425,48 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 			ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo2 = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(configDataTearlessGateChooseEventEffectInfo.P1);
 			if (configDataTearlessGateEventInfo2 == null)
 			{
-				_1 = 12707;
+				p4 = 12707;
 				return false;
 			}
 			if (configDataTearlessGateEventInfo2.BattleEventInfo == null)
 			{
-				_1 = 12707;
+				p4 = 12707;
 				return false;
 			}
-			if (!_0024wKc(configDataTearlessGateChooseEventEffectInfo.P1, int.MinValue, out _1))
+			if (!_0024kLc(configDataTearlessGateChooseEventEffectInfo.P1, int.MinValue, out p4))
 			{
 				return false;
 			}
 			break;
 		}
 		}
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	protected void _0024xKc(TearlessGateGameInfo _1)
+	protected void _0024lLc(TearlessGateGameInfo p1)
 	{
-		_0024aPb._0024uIE(_1);
-		_0024pKc(_1: false);
-		int num = TearlessGateHelper._0024eMb(_1.GameConfId, _0024aPb._0024DjE());
+		_0024XPb._0024KkE(p1);
+		_0024dLc(p1: false);
+		int num = TearlessGateHelper._0024knb(p1.GameConfId, _0024XPb._0024ukE());
 		if (num > 0)
 		{
-			m_compBasicCtxBase._0024BjD(-num, GameFunctionType.GameFunctionType_JiuruTower, _1: false, _1.GameConfId.ToString());
+			m_compBasicCtxBase._0024DkD(-num, GameFunctionType.GameFunctionType_JiuruTower, p3: false, p1.GameConfId.ToString());
 		}
-		_0024aPb._0024ejE(_0024aPb._0024DjE() + 1);
+		_0024XPb._0024UkE(_0024XPb._0024ukE() + 1);
 	}
 
-	protected void _0024XKc()
+	protected void _0024LLc()
 	{
-		int num = ((_0024aPb._0024vIE() == null) ? _0024aPb._0024YIE() : (_0024aPb._0024YIE() - 1));
-		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.TearlessGateCompleteGame, _0024aPb._0024TIE(), num));
-		_0024aPb._0024uIE(null);
-		_0024PKc();
+		int p = ((_0024XPb._0024LkE() == null) ? _0024XPb._0024pkE() : (_0024XPb._0024pkE() - 1));
+		m_compEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.TearlessGateCompleteGame, _0024XPb._0024kkE(), p));
+		_0024XPb._0024KkE(null);
+		_0024DLc();
 	}
 
-	protected void _0024yKc(Grid2D _1, List<int> _1, int _1)
+	protected void _0024mLc(Grid2D p1, List<int> p2, int p3)
 	{
-		TearlessGateGridInfo tearlessGateGridInfo = _0024aPb._0024jjE(_1);
+		TearlessGateGridInfo tearlessGateGridInfo = _0024XPb._0024ZkE(p1);
 		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(tearlessGateGridInfo.EventId);
 		int battleSceneId;
 		int iD;
@@ -1480,84 +1477,84 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		}
 		else
 		{
-			ConfigDataTearlessGateChooseEventEffectInfo configDataTearlessGateChooseEventEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateChooseEventEffectInfo(configDataTearlessGateEventInfo.ChooseEventInfo.ChooseEffectList.get_Item(_1));
+			ConfigDataTearlessGateChooseEventEffectInfo configDataTearlessGateChooseEventEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateChooseEventEffectInfo(configDataTearlessGateEventInfo.ChooseEventInfo.ChooseEffectList.get_Item(p3));
 			ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo2 = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(configDataTearlessGateChooseEventEffectInfo.P1);
 			battleSceneId = configDataTearlessGateEventInfo2.BattleEventInfo.BattleSceneId;
 			iD = configDataTearlessGateEventInfo2.BattleEventInfo.ID;
-			_0024aPb._0024ljE(_1, _1);
+			_0024XPb._0024BKE(p1, p3);
 		}
-		m_compBattleBase._0024JJd(BattleType.BattleType_TearlessGate, tearlessGateGridInfo.EventId, _1.X, _1.Y, _1, iD, battleSceneId);
-		_0024aPb._0024gjE(_1);
+		m_compBattleBase._0024LKd(BattleType.BattleType_TearlessGate, tearlessGateGridInfo.EventId, p1.X, p1.Y, p3, iD, battleSceneId);
+		_0024XPb._0024WkE(p2);
 		m_operateLog.OutputFightOperateLog(tearlessGateGridInfo.EventId, BattleType.BattleType_TearlessGate, BattleControlType.BattleControlType_Mone, BattleResult.Start);
 	}
 
-	protected void _0024YKc(Grid2D _1, bool _1, int _1, List<int> _1, List<int> _1, List<int> _1)
+	protected void _0024MLc(Grid2D p1, bool p2, int p3, List<int> p4, List<int> p5, List<int> p6)
 	{
-		TearlessGateGridInfo tearlessGateGridInfo = _0024aPb._0024jjE(_1);
-		_0024aPb._0024djE(-_1);
-		if (_1)
+		TearlessGateGridInfo tearlessGateGridInfo = _0024XPb._0024ZkE(p1);
+		_0024XPb._0024TkE(-p3);
+		if (p2)
 		{
-			if (_1 != null)
+			if (p6 != null)
 			{
-				foreach (int item in _1)
+				foreach (int item in p6)
 				{
-					m_compBattleBase._0024WJd(item);
+					m_compBattleBase._0024YKd(item);
 				}
 			}
-			_0024aPb._0024BjE(_1);
-			if (_0024aPb._0024GjE().Any())
+			_0024XPb._0024skE(p5);
+			if (_0024XPb._0024xkE().Any())
 			{
-				foreach (int item2 in _0024aPb._0024GjE())
+				foreach (int item2 in _0024XPb._0024xkE())
 				{
 					ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item2);
-					m_compBagBase._0024MhD(configDataItemInfo.ItemType, item2, 1, GameFunctionType.GameFunctionType_TearlessGate);
+					m_compBagBase._0024OiD(configDataItemInfo.ItemType, item2, 1, GameFunctionType.GameFunctionType_TearlessGate);
 				}
-				_0024aPb._0024hjE();
+				_0024XPb._0024XkE();
 			}
-			_0024aPb._0024KjE(_1, TearlessGateGridState.WaitForComplete);
-			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.TearlessGateVictory, _0024aPb._0024TIE(), tearlessGateGridInfo.EventId));
+			_0024XPb._0024bKE(p1, TearlessGateGridState.WaitForComplete);
+			m_compEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.TearlessGateVictory, _0024XPb._0024kkE(), tearlessGateGridInfo.EventId));
 		}
-		m_compBattleBase._0024pJd();
+		m_compBattleBase._0024rKd();
 	}
 
-	protected void _0024zKc(List<int> _1)
+	protected void _0024nLc(List<int> p1)
 	{
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataTearlessGateWeeklyRewardRuleInfo configDataTearlessGateWeeklyRewardRuleInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateWeeklyRewardRuleInfo(item);
-			_0024aPb._0024fjE(configDataTearlessGateWeeklyRewardRuleInfo.Index);
+			_0024XPb._0024VkE(configDataTearlessGateWeeklyRewardRuleInfo.Index);
 		}
 	}
 
-	protected void _0024ZKc()
+	protected void _0024NLc()
 	{
-		int num = _0024aPb._0024xIE();
+		int num = _0024XPb._0024NkE();
 		int num2 = num - 1;
-		_0024TLc(num, num2);
-		_0024aPb._0024XIE(num2);
+		_0024HMc(num, num2);
+		_0024XPb._0024okE(num2);
 	}
 
-	protected void _0024alc(int _1)
+	protected void _0024oLc(int p1)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1) != null)
+		if (ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p1) != null)
 		{
-			_0024aPb._0024sjE(TearlessGateStatType.CompleteEvent, _1);
-			_0024aPb._0024VjE(TearlessGateStatType.CompleteEventCurLevel, _1);
-			m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.TearlessGateCompleteEvent, _0024aPb._0024TIE(), _1));
+			_0024XPb._0024IKE(TearlessGateStatType.CompleteEvent, p1);
+			_0024XPb._0024mKE(TearlessGateStatType.CompleteEventCurLevel, p1);
+			m_compEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.TearlessGateCompleteEvent, _0024XPb._0024kkE(), p1));
 		}
 	}
 
-	public void _0024ZNe(TearlessGateResultInfo _1)
+	public void _0024Ope(TearlessGateResultInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_pbResultInfoList.Add(PBTransformer._0024uFB(_1));
+			m_pbResultInfoList.Add(PBTransformer._0024BGB(p1));
 		}
 	}
 
-	protected bool _0024Alc()
+	protected bool _0024OLc()
 	{
-		TearlessGateGameInfo tearlessGateGameInfo = _0024aPb._0024tIE();
+		TearlessGateGameInfo tearlessGateGameInfo = _0024XPb._0024JkE();
 		if (tearlessGateGameInfo != null)
 		{
 			return tearlessGateGameInfo.LevelInfos.Count > tearlessGateGameInfo.CurLevelIndex + 1;
@@ -1565,55 +1562,55 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return false;
 	}
 
-	protected int _0024blc(int _1, int _1)
+	protected int _0024pLc(int p1, int p2)
 	{
-		int _2 = ConfigDataLoader.Instance.GetTearlessGateFatigueCost(_1, _1);
-		List<TearlessGateBufBattleCostFatigueFix> list = _0024klc<TearlessGateBufBattleCostFatigueFix>(TearlessGateBufFuncType.TearlessGateBufFuncType_BattleCostFatigueFix);
+		int p3 = ConfigDataLoader.Instance.GetTearlessGateFatigueCost(p1, p2);
+		List<TearlessGateBufBattleCostFatigueFix> list = _0024yLc<TearlessGateBufBattleCostFatigueFix>(TearlessGateBufFuncType.TearlessGateBufFuncType_BattleCostFatigueFix);
 		if (list != null)
 		{
 			foreach (TearlessGateBufBattleCostFatigueFix item in list)
 			{
-				item._0024FMc(ref _2);
+				item._0024Tnc(ref p3);
 			}
 		}
-		return _2;
+		return p3;
 	}
 
-	protected virtual void _0024aoe()
+	protected virtual void _0024ppe()
 	{
 	}
 
-	protected virtual void _0024Aoe()
+	protected virtual void _0024Ppe()
 	{
-		_0024QLc();
-		_0024bOe();
-		_0024Klc();
-		_0024aPb._0024YjE();
-		m_compEventPipeBase._0024QsD(new EnumableGameEvent(GameEventIdDefine.TearlessGateCompleteLevel, _0024aPb._0024TIE(), _0024aPb._0024YIE(), 0, 0, 0, 0, _0024aPb._0024eJE()));
+		_0024EMc();
+		_0024qPe();
+		_0024YLc();
+		_0024XPb._0024pKE();
+		m_compEventPipeBase._0024StD(new EnumableGameEvent(GameEventIdDefine.TearlessGateCompleteLevel, _0024XPb._0024kkE(), _0024XPb._0024pkE(), 0, 0, 0, 0, _0024XPb._0024UKE()));
 	}
 
-	protected void _0024Blc(Grid2D _1, int _1)
+	protected void _0024PLc(Grid2D p1, int p2)
 	{
-		_0024dlc();
-		m_context.SelectGrid = _1;
-		m_context.UseItemId = _1;
+		_0024rLc();
+		m_context.SelectGrid = p1;
+		m_context.UseItemId = p2;
 	}
 
-	protected void _0024clc(Grid2D _1, int _1, int _1)
+	protected void _0024qLc(Grid2D p1, int p2, int p3)
 	{
-		_0024dlc();
-		m_context.UseFaBaoId = _1;
-		m_context.SelectGrid = _1;
-		m_context.UseItemId = _1;
+		_0024rLc();
+		m_context.UseFaBaoId = p2;
+		m_context.SelectGrid = p1;
+		m_context.UseItemId = p3;
 	}
 
-	protected void _0024Clc(Grid2D _1)
+	protected void _0024QLc(Grid2D p1)
 	{
-		_0024dlc();
-		m_context.SelectGrid = _1;
+		_0024rLc();
+		m_context.SelectGrid = p1;
 	}
 
-	protected void _0024dlc()
+	protected void _0024rLc()
 	{
 		m_context.SelectGrid = Grid2D.Null;
 		m_context.UseItemId = 0;
@@ -1624,87 +1621,87 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		m_context.Targets.Clear();
 	}
 
-	public void _0024boe(int _1, List<TearlessGateBattleGridInfo> _1)
+	public void _0024qpe(int p1, List<TearlessGateBattleGridInfo> p2)
 	{
-		m_context.CurrDamageId = _1;
+		m_context.CurrDamageId = p1;
 		m_context.Targets.Clear();
-		m_context.Targets.AddRange(_1);
+		m_context.Targets.AddRange(p2);
 	}
 
-	public void _0024Boe(int _1, Grid2D _1)
+	public void _0024Qpe(int p1, Grid2D p2)
 	{
-		m_context.CurrDamageId = _1;
-		m_context.CurrDamageTarget = _1;
+		m_context.CurrDamageId = p1;
+		m_context.CurrDamageTarget = p2;
 	}
 
-	public Grid2D _0024coe()
+	public Grid2D _0024rpe()
 	{
-		if (Grid2D._0024Bfb(m_context.CurrDamageTarget, Grid2D.Null))
+		if (Grid2D._0024HFb(m_context.CurrDamageTarget, Grid2D.Null))
 		{
 			return m_context.CurrDamageTarget;
 		}
 		return m_context.SelectGrid;
 	}
 
-	public int _0024Coe()
+	public int _0024Rpe()
 	{
 		return m_context.UseItemId;
 	}
 
-	protected void _0024Dlc(int _1 = 1)
+	protected void _0024RLc(int p1 = 1)
 	{
-		m_context.MonsterDeadCount += _1;
+		m_context.MonsterDeadCount += p1;
 	}
 
-	public TearlessGateOptContext _0024doe()
+	public TearlessGateOptContext _0024spe()
 	{
 		return m_context;
 	}
 
-	public virtual void _0024Doe(int _1, int _1, int _1 = 1)
+	public virtual void _0024Spe(int p1, int p2, int p3 = 1)
 	{
 	}
 
-	public virtual bool _0024eoe()
+	public virtual bool _0024tpe()
 	{
 		return false;
 	}
 
-	public Random _0024Eoe()
+	public Random _0024Tpe()
 	{
-		return m_compBasicCtxBase._0024WID();
+		return m_compBasicCtxBase._0024YJD();
 	}
 
-	public int _0024foe()
+	public int _0024upe()
 	{
-		return _0024aPb._0024YIE();
+		return _0024XPb._0024pkE();
 	}
 
-	public virtual void _0024Foe(Grid2D _1, int _1)
+	public virtual void _0024Upe(Grid2D p1, int p2)
 	{
 	}
 
-	public virtual TearlessGateGridInfo _0024goe(int _1, List<Grid2D> _1)
+	public virtual TearlessGateGridInfo _0024vpe(int p1, List<Grid2D> p2)
 	{
 		return null;
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
+		return EventPipeHelper._0024KHb()._0024mHb(GetSupportEventIds());
 	}
 
-	public void OnEvent(GameEvent _1)
+	public void OnEvent(GameEvent p1)
 	{
-		switch (_1.m_eventId)
+		switch (p1.m_eventId)
 		{
 		case GameEventIdDefine.CompleteMission:
-			_0024zlc(((GameEventDefault)_1).m_p1);
+			_0024nmc(((GameEventDefault)p1).m_p1);
 			break;
 		case GameEventIdDefine.FaBaoLevelUp:
 		{
-			GameEventDefault gameEventDefault = _1 as GameEventDefault;
-			_0024Zlc(gameEventDefault.m_p1, gameEventDefault.m_p2);
+			GameEventDefault gameEventDefault = p1 as GameEventDefault;
+			_0024Nmc(gameEventDefault.m_p1, gameEventDefault.m_p2);
 			break;
 		}
 		}
@@ -1712,122 +1709,122 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 
 	public List<GameEventIdDefine> GetSupportEventIds()
 	{
-		return _0024bPb;
+		return _0024YPb;
 	}
 
-	public int _0024Goe(TearlessGateStatType _1)
+	public int _0024Vpe(TearlessGateStatType p1)
 	{
-		return _0024aPb._0024TjE(_1);
+		return _0024XPb._0024kKE(p1);
 	}
 
-	public int _0024hoe(TearlessGateStatType _1, int _1)
+	public int _0024wpe(TearlessGateStatType p1, int p2)
 	{
-		return _0024aPb._0024ujE(_1, _1);
+		return _0024XPb._0024KKE(p1, p2);
 	}
 
-	public int _0024Hoe(TearlessGateStatType _1, int _1)
+	public int _0024Wpe(TearlessGateStatType p1, int p2)
 	{
-		return _0024aPb._0024XjE(_1, _1);
+		return _0024XPb._0024oKE(p1, p2);
 	}
 
-	private void _0024ioe(string _1, params object[] _1)
+	private void _0024xpe(string p1, params object[] p2)
 	{
-		_0024gQB(_1, _1);
+		_0024OrB(p1, p2);
 	}
 
-	void IGamePlayerTearlessGateEnv._0024bpe(string _1, params object[] _1)
+	void IGamePlayerTearlessGateEnv._0024qqe(string p1, params object[] p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ioe
-		this._0024ioe(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $xpe
+		this._0024xpe(p1, p2);
 	}
 
-	private void _0024Ioe(string _1, params object[] _1)
+	private void _0024Xpe(string p1, params object[] p2)
 	{
-		_0024HQB(_1, _1);
+		_0024qrB(p1, p2);
 	}
 
-	void IGamePlayerTearlessGateEnv._0024Bpe(string _1, params object[] _1)
+	void IGamePlayerTearlessGateEnv._0024Qqe(string p1, params object[] p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Ioe
-		this._0024Ioe(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $Xpe
+		this._0024Xpe(p1, p2);
 	}
 
-	public void _0024joe()
+	public void _0024ype()
 	{
-		_0024aPb._0024uIE(null);
-		_0024aPb._0024FjE();
-		_0024aPb._0024ejE(0);
-		int num = _0024Ece();
+		_0024XPb._0024KkE(null);
+		_0024XPb._0024wkE();
+		_0024XPb._0024UkE(0);
+		int num = _0024Gde();
 		if (num > 0)
 		{
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateWeeklyPoint);
-			m_compBagBase._0024MhD(ItemType.ItemType_Item, configDataConfigableConstInt, num, GameFunctionType.GameFunctionType_TearlessGate);
+			m_compBagBase._0024OiD(ItemType.ItemType_Item, configDataConfigableConstInt, num, GameFunctionType.GameFunctionType_TearlessGate);
 		}
-		_0024PKc();
+		_0024DLc();
 	}
 
-	public void _0024Joe(int _1)
+	public void _0024Ype(int p1)
 	{
-		TearlessGateGameInfo tearlessGateGameInfo = _0024aPb._0024tIE();
+		TearlessGateGameInfo tearlessGateGameInfo = _0024XPb._0024JkE();
 		if (tearlessGateGameInfo != null)
 		{
-			_0024aPb._0024CjE(Math.Min(tearlessGateGameInfo.MaxFatigueValue, Math.Max(0, _1)));
+			_0024XPb._0024tkE(Math.Min(tearlessGateGameInfo.MaxFatigueValue, Math.Max(0, p1)));
 		}
 	}
 
-	public void _0024koe(int _1)
+	public void _0024zpe(int p1)
 	{
-		if (_1 >= 0)
+		if (p1 >= 0)
 		{
-			_0024aPb._0024fJE(_1);
+			_0024XPb._0024VKE(p1);
 		}
 	}
 
-	public void _0024Koe(Grid2D _1, int _1)
+	public void _0024Zpe(Grid2D p1, int p2)
 	{
-		_0024dOe(_1)?._0024Enc(_1);
+		_0024sPe(p1)?._0024SNc(p2);
 	}
 
-	public void _0024loe(Grid2D _1)
+	public void _0024aPe(Grid2D p1)
 	{
-		TearlessGateMonster tearlessGateMonster = _0024dOe(_1);
+		TearlessGateMonster tearlessGateMonster = _0024sPe(p1);
 		if (tearlessGateMonster == null)
 		{
 			return;
 		}
-		_0024gQB("[TearlessGate][GM] Monster:{0} ------bufList------", _1.ToString());
-		foreach (ITearlessGateBuf item in tearlessGateMonster._0024woe())
+		_0024OrB("[TearlessGate][GM] Monster:{0} ------bufList------", p1.ToString());
+		foreach (ITearlessGateBuf item in tearlessGateMonster._0024lPe())
 		{
-			_0024gQB("[TearlessGate][GM] bufId:{0} FuncType:{1}", item._0024Cpe(), item._0024dpe());
+			_0024OrB("[TearlessGate][GM] bufId:{0} FuncType:{1}", item._0024Rqe(), item._0024sqe());
 		}
 	}
 
-	public void _0024Loe(int _1)
+	public void _0024APe(int p1)
 	{
-		ITearlessGateBuf tearlessGateBuf = TearlessGateBufFactory._0024fMc(_1, this, this);
+		ITearlessGateBuf tearlessGateBuf = TearlessGateBufFactory._0024tnc(p1, this, this);
 		if (tearlessGateBuf != null)
 		{
-			_0024Hlc(tearlessGateBuf);
+			_0024VLc(tearlessGateBuf);
 		}
 	}
 
-	public void _0024moe()
+	public void _0024bPe()
 	{
-		_0024gQB("[TearlessGate][GM] Player -----bufList------");
+		_0024OrB("[TearlessGate][GM] Player -----bufList------");
 		foreach (ITearlessGateBuf buf in m_bufs)
 		{
-			_0024gQB("[TearlessGate][GM] bufId:{0} FuncType:{1}", buf._0024Cpe(), buf._0024dpe());
+			_0024OrB("[TearlessGate][GM] bufId:{0} FuncType:{1}", buf._0024Rqe(), buf._0024sqe());
 		}
 	}
 
-	public void _0024Moe()
+	public void _0024BPe()
 	{
-		_0024aPb._0024rjE();
+		_0024XPb._0024HKE();
 	}
 
-	public void _0024noe(int _1, int _1)
+	public void _0024cPe(int p1, int p2)
 	{
-		ConfigDataTearlessGateFacultyInfo configDataTearlessGateFacultyInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyInfo(_1);
+		ConfigDataTearlessGateFacultyInfo configDataTearlessGateFacultyInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyInfo(p1);
 		if (configDataTearlessGateFacultyInfo == null)
 		{
 			return;
@@ -1835,7 +1832,7 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		bool flag = false;
 		foreach (ConfigDataTearlessGateFacultyLevelInfo levelConf in configDataTearlessGateFacultyInfo.LevelConfs)
 		{
-			if (levelConf.Level == _1)
+			if (levelConf.Level == p2)
 			{
 				flag = true;
 				break;
@@ -1843,207 +1840,207 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		}
 		if (flag)
 		{
-			_0024aPb._0024qjE(_1, _1);
+			_0024XPb._0024GKE(p1, p2);
 		}
 	}
 
-	private IEnumerable<BattleType> _0024Noe()
+	private IEnumerable<BattleType> _0024CPe()
 	{
 		return new List<BattleType> { BattleType.BattleType_TearlessGate };
 	}
 
-	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Pkd()
+	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Rld()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Noe
-		return this._0024Noe();
+		//ILSpy generated this explicit interface implementation from .override directive in $CPe
+		return this._0024CPe();
 	}
 
-	private bool _0024ooe(BattleType _1, out int _1)
+	private bool _0024dPe(BattleType p1, out int p2)
 	{
-		if (_1 == BattleType.BattleType_TearlessGate)
+		if (p1 == BattleType.BattleType_TearlessGate)
 		{
-			_1 = 0;
+			p2 = 0;
 			return true;
 		}
-		_1 = 4181;
+		p2 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024sld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ooe
-		return this._0024ooe(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $dPe
+		return this._0024dPe(p1, out p2);
 	}
 
-	private IEnumerable<int> _0024Ooe(BattleType _1)
+	private IEnumerable<int> _0024DPe(BattleType p1)
 	{
-		return _0024ece();
+		return _0024gde();
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Sld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Ooe
-		return this._0024Ooe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $DPe
+		return this._0024DPe(p1);
 	}
 
-	private BattleBase _0024poe(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024ePe(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		return new Battle4SinglePlayer(_1);
+		return new Battle4SinglePlayer(p2);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024tld(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $poe
-		return this._0024poe(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ePe
+		return this._0024ePe(p1, p2);
 	}
 
-	private void _0024Poe(BattleType _1)
+	private void _0024EPe(BattleType p1)
 	{
-		_0024XNe();
+		_0024Mpe();
 	}
 
-	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Tld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Poe
-		this._0024Poe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $EPe
+		this._0024EPe(p1);
 	}
 
-	private void _0024qoe(BattleType _1, out int _1)
+	private void _0024fPe(BattleType p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024uld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $qoe
-		this._0024qoe(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $fPe
+		this._0024fPe(p1, out p2);
 	}
 
-	private BattleCamp _0024Qoe(BattleType _1)
+	private BattleCamp _0024FPe(BattleType p1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Uld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Qoe
-		return this._0024Qoe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $FPe
+		return this._0024FPe(p1);
 	}
 
-	private bool _0024roe(BattleType _1)
-	{
-		return false;
-	}
-
-	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $roe
-		return this._0024roe(_1);
-	}
-
-	private bool _0024Roe(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
-	{
-		throw new NotImplementedException();
-	}
-
-	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Roe
-		return this._0024Roe(_1, _1, out _1);
-	}
-
-	public bool _0024wjd(BattleType _1)
+	private bool _0024gPe(BattleType p1)
 	{
 		return false;
 	}
 
-	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	bool ICustomizedProviderForBattle._0024vld(BattleType p1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $gPe
+		return this._0024gPe(p1);
+	}
+
+	private bool _0024GPe(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024soe(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	bool ICustomizedProviderForBattle._0024Vld(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
-		int num = m_compBattleBase._0024IJd(1);
-		int num2 = m_compBattleBase._0024IJd(2);
-		int num3 = m_compBattleBase._0024IJd(5);
-		_1 = _0024yNe(new Grid2D(num, num2), num3);
-		_0024gQB("GetHpInheritInfoActorIdDic ActorId2HpRemainPercent:{0}", _1.ToString('|'));
+		//ILSpy generated this explicit interface implementation from .override directive in $GPe
+		return this._0024GPe(p1, p2, out p3);
 	}
 
-	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	public bool _0024ykd(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $soe
-		this._0024soe(_1, ref _1, ref _1, ref _1, ref _1);
+		return false;
 	}
 
-	private void _0024Soe(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	public bool _0024Ykd(BattleType p1, int p2, out int p3)
+	{
+		throw new NotImplementedException();
+	}
+
+	private void _0024hPe(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
+	{
+		int p6 = m_compBattleBase._0024KKd(1);
+		int p7 = m_compBattleBase._0024KKd(2);
+		int p8 = m_compBattleBase._0024KKd(5);
+		p2 = _0024npe(new Grid2D(p6, p7), p8);
+		_0024OrB("GetHpInheritInfoActorIdDic ActorId2HpRemainPercent:{0}", p2.ToString('|'));
+	}
+
+	void ICustomizedProviderForBattle._0024wld(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $hPe
+		this._0024hPe(p1, ref p2, ref p3, ref p4, ref p5);
+	}
+
+	private void _0024HPe(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	void ICustomizedProviderForBattle._0024Wld(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Soe
-		this._0024Soe(_1, ref _1, ref _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $HPe
+		this._0024HPe(p1, ref p2, ref p3, p4);
 	}
 
-	private void _0024toe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	private void _0024iPe(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	void ICustomizedProviderForBattle._0024xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $toe
-		this._0024toe(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $iPe
+		this._0024iPe(p1, p2, ref p3, ref p4);
 	}
 
-	private void _0024Toe(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024IPe(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
 	{
-		int num = m_compBattleBase._0024IJd(1);
-		int num2 = m_compBattleBase._0024IJd(2);
-		_0024YNe(new Grid2D(num, num2), _1, _1);
+		int p5 = m_compBattleBase._0024KKd(1);
+		int p6 = m_compBattleBase._0024KKd(2);
+		_0024Npe(new Grid2D(p5, p6), p3, p4);
 	}
 
-	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024Xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Toe
-		this._0024Toe(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $IPe
+		this._0024IPe(p1, p2, ref p3, ref p4);
 	}
 
-	private IEnumerable<int> _0024uoe(BattleType _1)
+	private IEnumerable<int> _0024jPe(BattleType p1)
 	{
 		return EnumerableEmptyRefs.EmptyInts;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024yld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $uoe
-		return this._0024uoe(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $jPe
+		return this._0024jPe(p1);
 	}
 
-	protected void _0024elc()
+	protected void _0024sLc()
 	{
-		_0024BPb = new TearlessGatePropertiesProviderBufs();
-		_0024BPb._0024Jnc(m_bufs);
-		_0024Amc(_0024BPb);
+		_0024zPb = new TearlessGatePropertiesProviderBufs();
+		_0024zPb._0024XNc(m_bufs);
+		_0024OMc(_0024zPb);
 	}
 
-	protected void _0024Elc()
-	{
-		m_bufs.Clear();
-	}
-
-	protected void _0024flc()
+	protected void _0024SLc()
 	{
 		m_bufs.Clear();
 	}
 
-	public List<ITearlessGateBuf> _0024Flc(TearlessGateStageType _1)
+	protected void _0024tLc()
+	{
+		m_bufs.Clear();
+	}
+
+	public List<ITearlessGateBuf> _0024TLc(TearlessGateStageType p1)
 	{
 		List<ITearlessGateBuf> list = null;
 		foreach (ITearlessGateBuf buf in m_bufs)
 		{
-			if (buf._0024Dpe() == _1)
+			if (buf._0024Sqe() == p1)
 			{
 				if (list == null)
 				{
@@ -2054,87 +2051,87 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		}
 		if (list == null)
 		{
-			return _0024cPb;
+			return _0024ZPb;
 		}
 		return list;
 	}
 
-	public void _0024Uoe(TearlessGateStageType _1)
+	public void _0024JPe(TearlessGateStageType p1)
 	{
-		_0024glc(_1);
-		_0024uLc(_1);
+		_0024uLc(p1);
+		_0024iMc(p1);
 	}
 
-	public void _0024glc(TearlessGateStageType _1)
+	public void _0024uLc(TearlessGateStageType p1)
 	{
-		List<ITearlessGateBuf> list = _0024Flc(_1);
-		_0024Glc(list, TearlessGateBufFuncType.TearlessGateBufFuncType_SilenceTargetOnStage);
-		_0024Glc(list, TearlessGateBufFuncType.TearlessGateBufFuncType_TriggerDamate);
-		_0024Glc(list, TearlessGateBufFuncType.TearlessGateBufFuncType_DropOnEnterLayer);
-		_0024Glc(list, TearlessGateBufFuncType.TearlessGateBufFuncType_DropOnStage);
-		_0024Glc(list, TearlessGateBufFuncType.TearlessGateBufFuncType_DropOnKillAllMonster);
-		_0024Glc(list, TearlessGateBufFuncType.TearlessGateBufFuncType_DropOnUsedActiveItem);
-		_0024Glc(list, TearlessGateBufFuncType.TearlessGateBufFuncType_DropByBuyItemCountOnStage);
-		_0024Glc(list, TearlessGateBufFuncType.TearlessGateBufFuncType_DropByBuyOpenGridCountOnStage);
-		_0024Glc(list, TearlessGateBufFuncType.TearlessGateBufFuncType_DropByItemGroupItemCount);
-		_0024Glc(list, TearlessGateBufFuncType.TearlessGateBufFuncType_DropOrTriggerEventByFishCoinCountOnStage);
-		_0024Glc(list, TearlessGateBufFuncType.TearlessGateBufFuncType_TriggerEventOnStage);
-		_0024Glc(list, TearlessGateBufFuncType.TearlessGateBufFuncType_TriggerEventByUseFaBaoCountOnStage);
-		_0024Glc(list, TearlessGateBufFuncType.TearlessGateBufFuncType_TriggerEventByUseItemCountOnStage);
-		_0024Glc(list, TearlessGateBufFuncType.TearlessGateBufFuncType_TriggerEventByBuyOpenGridCountOnStage);
-		_0024Glc(list, TearlessGateBufFuncType.TearlessGateBufFuncType_AttachLayerBufOnStage);
-		_0024Glc(list, TearlessGateBufFuncType.TearlessGateBufFuncType_AttachBufToMonsterOnStage);
+		List<ITearlessGateBuf> p2 = _0024TLc(p1);
+		_0024ULc(p2, TearlessGateBufFuncType.TearlessGateBufFuncType_SilenceTargetOnStage);
+		_0024ULc(p2, TearlessGateBufFuncType.TearlessGateBufFuncType_TriggerDamate);
+		_0024ULc(p2, TearlessGateBufFuncType.TearlessGateBufFuncType_DropOnEnterLayer);
+		_0024ULc(p2, TearlessGateBufFuncType.TearlessGateBufFuncType_DropOnStage);
+		_0024ULc(p2, TearlessGateBufFuncType.TearlessGateBufFuncType_DropOnKillAllMonster);
+		_0024ULc(p2, TearlessGateBufFuncType.TearlessGateBufFuncType_DropOnUsedActiveItem);
+		_0024ULc(p2, TearlessGateBufFuncType.TearlessGateBufFuncType_DropByBuyItemCountOnStage);
+		_0024ULc(p2, TearlessGateBufFuncType.TearlessGateBufFuncType_DropByBuyOpenGridCountOnStage);
+		_0024ULc(p2, TearlessGateBufFuncType.TearlessGateBufFuncType_DropByItemGroupItemCount);
+		_0024ULc(p2, TearlessGateBufFuncType.TearlessGateBufFuncType_DropOrTriggerEventByFishCoinCountOnStage);
+		_0024ULc(p2, TearlessGateBufFuncType.TearlessGateBufFuncType_TriggerEventOnStage);
+		_0024ULc(p2, TearlessGateBufFuncType.TearlessGateBufFuncType_TriggerEventByUseFaBaoCountOnStage);
+		_0024ULc(p2, TearlessGateBufFuncType.TearlessGateBufFuncType_TriggerEventByUseItemCountOnStage);
+		_0024ULc(p2, TearlessGateBufFuncType.TearlessGateBufFuncType_TriggerEventByBuyOpenGridCountOnStage);
+		_0024ULc(p2, TearlessGateBufFuncType.TearlessGateBufFuncType_AttachLayerBufOnStage);
+		_0024ULc(p2, TearlessGateBufFuncType.TearlessGateBufFuncType_AttachBufToMonsterOnStage);
 	}
 
-	private bool _0024Glc(List<ITearlessGateBuf> _1, TearlessGateBufFuncType _1)
+	private bool _0024ULc(List<ITearlessGateBuf> p1, TearlessGateBufFuncType p2)
 	{
 		bool flag = false;
 		List<ITearlessGateBufTriggerAble> list = new List<ITearlessGateBufTriggerAble>();
-		foreach (ITearlessGateBuf item2 in _1)
+		foreach (ITearlessGateBuf item2 in p1)
 		{
-			if (item2._0024dpe() == _1 && item2 is ITearlessGateBufTriggerAble item)
+			if (item2._0024sqe() == p2 && item2 is ITearlessGateBufTriggerAble item)
 			{
 				list.Add(item);
 			}
 		}
 		foreach (ITearlessGateBufTriggerAble item3 in list)
 		{
-			flag |= item3._0024Ppe();
+			flag |= item3._0024EQe();
 		}
 		return flag;
 	}
 
-	public ITearlessGateBuf _0024hlc(int _1)
+	public ITearlessGateBuf _0024vLc(int p1)
 	{
-		return m_bufs.Find((ITearlessGateBuf tearlessGateBuf) => tearlessGateBuf._0024Cpe() == _1);
+		return m_bufs.Find((ITearlessGateBuf tearlessGateBuf) => tearlessGateBuf._0024Rqe() == p1);
 	}
 
-	protected void _0024Hlc(ITearlessGateBuf _1)
+	protected void _0024VLc(ITearlessGateBuf p1)
 	{
-		if (_1 != null && _0024hlc(_1._0024Cpe()) == null)
+		if (p1 != null && _0024vLc(p1._0024Rqe()) == null)
 		{
-			m_bufs.Add(_1);
+			m_bufs.Add(p1);
 		}
 	}
 
-	protected void _0024ilc(IEnumerable<ITearlessGateBuf> _1)
+	protected void _0024wLc(IEnumerable<ITearlessGateBuf> p1)
 	{
-		foreach (ITearlessGateBuf item in _1)
+		foreach (ITearlessGateBuf item in p1)
 		{
-			_0024Hlc(item);
+			_0024VLc(item);
 		}
 	}
 
-	protected void _0024Ilc(ITearlessGateBuf _1)
+	protected void _0024WLc(ITearlessGateBuf p1)
 	{
-		m_bufs.Remove(_1);
+		m_bufs.Remove(p1);
 	}
 
-	protected bool _0024jlc(TearlessGateBufFuncType _1)
+	protected bool _0024xLc(TearlessGateBufFuncType p1)
 	{
 		foreach (ITearlessGateBuf buf in m_bufs)
 		{
-			if (buf._0024dpe() == _1 && buf._0024epe())
+			if (buf._0024sqe() == p1 && buf._0024tqe())
 			{
 				return true;
 			}
@@ -2142,12 +2139,12 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return false;
 	}
 
-	protected List<T> _0024Jlc<T>(TearlessGateBufFuncType _1) where T : TearlessGateBufBase
+	protected List<T> _0024XLc<T>(TearlessGateBufFuncType p1) where T : TearlessGateBufBase
 	{
 		List<T> list = null;
 		foreach (ITearlessGateBuf buf in m_bufs)
 		{
-			if (buf._0024dpe() == _1 && buf._0024epe())
+			if (buf._0024sqe() == p1 && buf._0024tqe())
 			{
 				if (list == null)
 				{
@@ -2159,12 +2156,12 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return list;
 	}
 
-	protected List<T> _0024klc<T>(TearlessGateBufFuncType _1) where T : TearlessGateBufBase
+	protected List<T> _0024yLc<T>(TearlessGateBufFuncType p1) where T : TearlessGateBufBase
 	{
 		List<T> list = null;
 		foreach (ITearlessGateBuf buf in m_bufs)
 		{
-			if (buf._0024dpe() == _1 && buf._0024epe())
+			if (buf._0024sqe() == p1 && buf._0024tqe())
 			{
 				if (list == null)
 				{
@@ -2173,9 +2170,9 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 				list.Add(buf as T);
 			}
 		}
-		foreach (TearlessGateMonster item in _0024tLc())
+		foreach (TearlessGateMonster item in _0024hMc())
 		{
-			List<T> list2 = item._0024Dnc<T>(_1);
+			List<T> list2 = item._0024RNc<T>(p1);
 			if (list2 != null)
 			{
 				if (list == null)
@@ -2188,68 +2185,68 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return list;
 	}
 
-	public void _0024voe(int _1)
+	public void _0024kPe(int p1)
 	{
-		if (_0024hlc(_1) == null)
+		if (_0024vLc(p1) == null)
 		{
-			ITearlessGateBuf item = TearlessGateBufFactory._0024fMc(_1, this, this);
+			ITearlessGateBuf item = TearlessGateBufFactory._0024tnc(p1, this, this);
 			m_curLevelBufs.Add(item);
 			m_bufs.Add(item);
-			_0024aPb._0024FJE(_1);
+			_0024XPb._0024wKE(p1);
 		}
 	}
 
-	protected void _0024Klc()
+	protected void _0024YLc()
 	{
-		m_bufs.RemoveAll((ITearlessGateBuf item) => m_curLevelBufs.Contains(item));
+		m_bufs.RemoveAll((ITearlessGateBuf p1) => m_curLevelBufs.Contains(p1));
 		m_curLevelBufs.Clear();
 	}
 
-	public void _0024Voe(ITearlessGateBuf _1)
+	public void _0024KPe(ITearlessGateBuf p1)
 	{
 	}
 
-	public List<ITearlessGateBuf> _0024woe()
+	public List<ITearlessGateBuf> _0024lPe()
 	{
 		return m_bufs;
 	}
 
-	public Grid2D _0024Woe()
+	public Grid2D _0024LPe()
 	{
-		return _0024doe().SelectGrid;
+		return _0024spe().SelectGrid;
 	}
 
-	public bool _0024xoe(List<int> _1, Grid2D _1)
+	public bool _0024mPe(List<int> p1, Grid2D p2)
 	{
-		if (_1.Count == 0)
+		if (p1.Count == 0)
 		{
 			return true;
 		}
 		bool flag = true;
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			flag &= _0024llc(item, _1);
+			flag &= _0024zLc(item, p2);
 		}
 		return flag;
 	}
 
-	public bool _0024llc(int _1, Grid2D _1)
+	public bool _0024zLc(int p1, Grid2D p2)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return true;
 		}
-		ConfigDataTearlessGateCondInfo configDataTearlessGateCondInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateCondInfo(_1);
+		ConfigDataTearlessGateCondInfo configDataTearlessGateCondInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateCondInfo(p1);
 		if (configDataTearlessGateCondInfo == null)
 		{
 			return false;
 		}
-		Grid2D grid2D = _0024Llc(configDataTearlessGateCondInfo, _1);
-		TearlessGateBattleGridInfo tearlessGateBattleGridInfo = _0024ZBe(grid2D) as TearlessGateBattleGridInfo;
+		Grid2D p3 = _0024ZLc(configDataTearlessGateCondInfo, p2);
+		TearlessGateBattleGridInfo tearlessGateBattleGridInfo = _0024Bde(p3) as TearlessGateBattleGridInfo;
 		switch (configDataTearlessGateCondInfo.CondType)
 		{
 		case TearlessGateCondType.TearlessGateCondType_MonsterDead:
-			if (tearlessGateBattleGridInfo != null && tearlessGateBattleGridInfo._0024BMb())
+			if (tearlessGateBattleGridInfo != null && tearlessGateBattleGridInfo._0024Hnb())
 			{
 				return true;
 			}
@@ -2260,8 +2257,8 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 			{
 				return false;
 			}
-			int num2 = tearlessGateBattleGridInfo._0024cMb();
-			return _0024mlc(configDataTearlessGateCondInfo, num2);
+			int p5 = tearlessGateBattleGridInfo._0024inb();
+			return _0024amc(configDataTearlessGateCondInfo, p5);
 		}
 		case TearlessGateCondType.TearlessGateCondType_MonsterSignCompare:
 		{
@@ -2269,8 +2266,8 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 			{
 				return false;
 			}
-			int actSign = (int)tearlessGateBattleGridInfo._0024DMb().ActSign;
-			return _0024mlc(configDataTearlessGateCondInfo, actSign);
+			int actSign = (int)tearlessGateBattleGridInfo._0024Jnb().ActSign;
+			return _0024amc(configDataTearlessGateCondInfo, actSign);
 		}
 		case TearlessGateCondType.TearlessGateCondType_ItemGroup:
 		{
@@ -2282,11 +2279,11 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 			return ConfigDataLoader.Instance.GetConfigDataTearlessGateItemGroupInfo(configDataTearlessGateCondInfo.P1)?.Items.Contains(useItemId) ?? false;
 		}
 		case TearlessGateCondType.TearlessGateCondType_MonsterDeadCountCompare:
-			return _0024mlc(configDataTearlessGateCondInfo, m_context.MonsterDeadCount);
+			return _0024amc(configDataTearlessGateCondInfo, m_context.MonsterDeadCount);
 		case TearlessGateCondType.TearlessGateCondType_MonsterCountCompare:
 		{
-			int num3 = _0024Mlc(configDataTearlessGateCondInfo.P1, configDataTearlessGateCondInfo.P2);
-			return _0024mlc(configDataTearlessGateCondInfo, num3);
+			int p6 = _0024Amc(configDataTearlessGateCondInfo.P1, configDataTearlessGateCondInfo.P2);
+			return _0024amc(configDataTearlessGateCondInfo, p6);
 		}
 		case TearlessGateCondType.TearlessGateCondType_DamageSign:
 		{
@@ -2322,7 +2319,7 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 			{
 				return false;
 			}
-			return _0024mlc(configDataTearlessGateCondInfo, (int)configDataTearlessGateItemInfo.ItemType);
+			return _0024amc(configDataTearlessGateCondInfo, (int)configDataTearlessGateItemInfo.ItemType);
 		}
 		case TearlessGateCondType.TearlessGateCondType_ExistSignRestrained:
 		{
@@ -2331,7 +2328,7 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 				return false;
 			}
 			ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(m_context.CurrDamageId);
-			ActorSign actSign2 = tearlessGateBattleGridInfo._0024DMb().ActSign;
+			ActorSign actSign2 = tearlessGateBattleGridInfo._0024Jnb().ActSign;
 			return (ActorSignMultHelper.GetActorSignRestraint(configDataTearlessGateDamageInfo.Sign, actSign2) == 0) ^ (configDataTearlessGateCondInfo.P1 == 1);
 		}
 		case TearlessGateCondType.TearlessGateCondType_FaBaoId:
@@ -2348,59 +2345,59 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 			{
 				return false;
 			}
-			return _0024mlc(configDataTearlessGateCondInfo, (int)tearlessGateBattleGridInfo._0024DMb().MonsterType);
+			return _0024amc(configDataTearlessGateCondInfo, (int)tearlessGateBattleGridInfo._0024Jnb().MonsterType);
 		case TearlessGateCondType.TearlessGateCondType_FishCoinCount:
 		{
-			int num = _0024COe();
-			return _0024mlc(configDataTearlessGateCondInfo, num);
+			int p4 = _0024RPe();
+			return _0024amc(configDataTearlessGateCondInfo, p4);
 		}
 		default:
-			_0024HQB("GamePlayerCompTearlessGateBase::CheckConditions condId:{0} condType:{1} not implement", _1, configDataTearlessGateCondInfo.CondType);
+			_0024qrB("GamePlayerCompTearlessGateBase::CheckConditions condId:{0} condType:{1} not implement", p1, configDataTearlessGateCondInfo.CondType);
 			return false;
 		}
 	}
 
-	private Grid2D _0024Llc(ConfigDataTearlessGateCondInfo _1, Grid2D _1)
+	private Grid2D _0024ZLc(ConfigDataTearlessGateCondInfo p1, Grid2D p2)
 	{
-		if (_1.TargetType == 1)
+		if (p1.TargetType == 1)
 		{
-			return _0024coe();
+			return _0024rpe();
 		}
-		if (_1.TargetType == 2)
+		if (p1.TargetType == 2)
 		{
-			return _1;
+			return p2;
 		}
 		return Grid2D.Null;
 	}
 
-	private bool _0024mlc(ConfigDataTearlessGateCondInfo _1, int _1)
+	private bool _0024amc(ConfigDataTearlessGateCondInfo p1, int p2)
 	{
-		return _1.CompareType switch
+		return p1.CompareType switch
 		{
 			0 => true, 
-			1 => _1 >= _1.CompareValue, 
-			2 => _1 > _1.CompareValue, 
-			3 => _1 <= _1.CompareValue, 
-			4 => _1 < _1.CompareValue, 
-			5 => _1 == _1.CompareValue, 
-			6 => _1 != _1.CompareValue, 
+			1 => p2 >= p1.CompareValue, 
+			2 => p2 > p1.CompareValue, 
+			3 => p2 <= p1.CompareValue, 
+			4 => p2 < p1.CompareValue, 
+			5 => p2 == p1.CompareValue, 
+			6 => p2 != p1.CompareValue, 
 			_ => false, 
 		};
 	}
 
-	private int _0024Mlc(int _1, int _1)
+	private int _0024Amc(int p1, int p2)
 	{
 		int num = 0;
-		TearlessGateGridInfo[,] array = _0024aOe();
+		TearlessGateGridInfo[,] array = _0024pPe();
 		foreach (TearlessGateGridInfo tearlessGateGridInfo in array)
 		{
-			if (tearlessGateGridInfo.GridState != TearlessGateGridState.Reveal || tearlessGateGridInfo.GridType != TearlessGateGridType.Battle || !(tearlessGateGridInfo is TearlessGateBattleGridInfo tearlessGateBattleGridInfo) || tearlessGateBattleGridInfo._0024BMb() || (_1 != 0 && tearlessGateBattleGridInfo._0024DMb().ActSign != (ActorSign)_1))
+			if (tearlessGateGridInfo.GridState != TearlessGateGridState.Reveal || tearlessGateGridInfo.GridType != TearlessGateGridType.Battle || !(tearlessGateGridInfo is TearlessGateBattleGridInfo tearlessGateBattleGridInfo) || tearlessGateBattleGridInfo._0024Hnb() || (p1 != 0 && tearlessGateBattleGridInfo._0024Jnb().ActSign != (ActorSign)p1))
 			{
 				continue;
 			}
-			if (_1 != 0)
+			if (p2 != 0)
 			{
-				ConfigDataTearlessGateMonsterGroupInfo configDataTearlessGateMonsterGroupInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateMonsterGroupInfo(_1);
+				ConfigDataTearlessGateMonsterGroupInfo configDataTearlessGateMonsterGroupInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateMonsterGroupInfo(p2);
 				if (configDataTearlessGateMonsterGroupInfo == null || !configDataTearlessGateMonsterGroupInfo.BattleEvents.Contains(tearlessGateBattleGridInfo.MonsterId))
 				{
 					continue;
@@ -2411,7 +2408,7 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return num;
 	}
 
-	private void _0024nlc()
+	private void _0024bmc()
 	{
 		foreach (KeyValuePair<int, ConfigDataTearlessGateDamageInfo> item in ConfigDataLoader.Instance.GetAllConfigDataTearlessGateDamageInfo())
 		{
@@ -2419,112 +2416,112 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		}
 	}
 
-	public bool _0024Xoe(int _1, Grid2D _1)
+	public bool _0024MPe(int p1, Grid2D p2)
 	{
 		TearlessGateDamage value = null;
-		if (m_dicDamage.TryGetValue(_1, out value))
+		if (m_dicDamage.TryGetValue(p1, out value))
 		{
-			return value._0024jmc(_1);
+			return value._0024xMc(p2);
 		}
 		return false;
 	}
 
-	protected TearlessGateDamageInfo _0024Nlc(TearlessGateBattleGridInfo _1, int _1, int _1)
+	protected TearlessGateDamageInfo _0024Bmc(TearlessGateBattleGridInfo p1, int p2, int p3)
 	{
 		return new TearlessGateDamageInfo
 		{
-			Damage = _1,
-			ReduceMaxHp = _1,
-			Target = _1.Pos
+			Damage = p2,
+			ReduceMaxHp = p3,
+			Target = p1.Pos
 		};
 	}
 
-	public void _0024yoe(int _1, int _1, List<Grid2D> _1)
+	public void _0024nPe(int p1, int p2, List<Grid2D> p3)
 	{
 		TearlessGateDamageUnitResultInfo tearlessGateDamageUnitResultInfo = new TearlessGateDamageUnitResultInfo();
-		foreach (Grid2D item2 in _1)
+		foreach (Grid2D item2 in p3)
 		{
-			if (_0024ZBe(item2) is TearlessGateBattleGridInfo tearlessGateBattleGridInfo)
+			if (_0024Bde(item2) is TearlessGateBattleGridInfo p4)
 			{
-				TearlessGateDamageViewInfo item = TearlessGateHelper._0024LMb(_0024olc(_1, _1, item2), tearlessGateBattleGridInfo);
+				TearlessGateDamageViewInfo item = TearlessGateHelper._0024Rnb(_0024cmc(p1, p2, item2), p4);
 				tearlessGateDamageUnitResultInfo.DamageViewInfos.Add(item);
 			}
 		}
-		_0024ZNe(tearlessGateDamageUnitResultInfo);
-		_0024VLc(_1);
+		_0024Ope(tearlessGateDamageUnitResultInfo);
+		_0024JMc(p3);
 	}
 
-	protected TearlessGateDamageInfo _0024olc(int _1, int _1, Grid2D _1)
+	protected TearlessGateDamageInfo _0024cmc(int p1, int p2, Grid2D p3)
 	{
-		TearlessGateMonster tearlessGateMonster = _0024dOe(_1);
+		TearlessGateMonster tearlessGateMonster = _0024sPe(p3);
 		if (tearlessGateMonster == null)
 		{
 			return null;
 		}
-		TearlessGateDamageInfo tearlessGateDamageInfo = _0024Nlc(tearlessGateMonster._0024Bnc(), _1, _1);
-		tearlessGateMonster._0024Bnc()._0024CMb(tearlessGateDamageInfo);
+		TearlessGateDamageInfo tearlessGateDamageInfo = _0024Bmc(tearlessGateMonster._0024PNc(), p1, p2);
+		tearlessGateMonster._0024PNc()._0024Inb(tearlessGateDamageInfo);
 		return tearlessGateDamageInfo;
 	}
 
-	public void _0024Yoe(int _1, int _1, List<Grid2D> _1, Grid2D _1)
+	public void _0024NPe(int p1, int p2, List<Grid2D> p3, Grid2D p4)
 	{
 		TearlessGateHealResultInfo tearlessGateHealResultInfo = new TearlessGateHealResultInfo();
-		foreach (Grid2D item2 in _1)
+		foreach (Grid2D item2 in p3)
 		{
-			if (_0024ZBe(item2) is TearlessGateBattleGridInfo tearlessGateBattleGridInfo)
+			if (_0024Bde(item2) is TearlessGateBattleGridInfo p5)
 			{
-				TearlessGateHealViewInfo item = TearlessGateHelper._0024mMb(_0024Olc(_1, _1, item2, _1), tearlessGateBattleGridInfo);
+				TearlessGateHealViewInfo item = TearlessGateHelper._0024snb(_0024Cmc(p1, p2, item2, p4), p5);
 				tearlessGateHealResultInfo.HealViewInfos.Add(item);
 			}
 		}
-		_0024ZNe(tearlessGateHealResultInfo);
+		_0024Ope(tearlessGateHealResultInfo);
 	}
 
-	public void _0024zoe(int _1, int _1, Grid2D _1, Grid2D _1)
+	public void _0024oPe(int p1, int p2, Grid2D p3, Grid2D p4)
 	{
-		if (_0024ZBe(_1) is TearlessGateBattleGridInfo tearlessGateBattleGridInfo)
+		if (_0024Bde(p3) is TearlessGateBattleGridInfo p5)
 		{
-			TearlessGateHealViewInfo item = TearlessGateHelper._0024mMb(_0024Olc(_1, _1, _1, _1), tearlessGateBattleGridInfo);
+			TearlessGateHealViewInfo item = TearlessGateHelper._0024snb(_0024Cmc(p1, p2, p3, p4), p5);
 			TearlessGateHealResultInfo tearlessGateHealResultInfo = new TearlessGateHealResultInfo();
 			tearlessGateHealResultInfo.HealViewInfos.Add(item);
-			_0024ZNe(tearlessGateHealResultInfo);
+			_0024Ope(tearlessGateHealResultInfo);
 		}
 	}
 
-	protected TearlessGateHealInfo _0024Olc(int _1, int _1, Grid2D _1, Grid2D _1)
+	protected TearlessGateHealInfo _0024Cmc(int p1, int p2, Grid2D p3, Grid2D p4)
 	{
-		TearlessGateMonster tearlessGateMonster = _0024dOe(_1);
+		TearlessGateMonster tearlessGateMonster = _0024sPe(p3);
 		if (tearlessGateMonster == null)
 		{
 			return null;
 		}
 		TearlessGateHealInfo tearlessGateHealInfo = new TearlessGateHealInfo();
-		tearlessGateHealInfo.SrcGrid = _1;
-		tearlessGateHealInfo.DestGrid = _1;
-		tearlessGateHealInfo.HealHp = _1;
-		tearlessGateHealInfo.HealMaxHp = _1;
-		tearlessGateMonster._0024bnc(tearlessGateHealInfo);
+		tearlessGateHealInfo.SrcGrid = p4;
+		tearlessGateHealInfo.DestGrid = p3;
+		tearlessGateHealInfo.HealHp = p1;
+		tearlessGateHealInfo.HealMaxHp = p2;
+		tearlessGateMonster._0024pNc(tearlessGateHealInfo);
 		return tearlessGateHealInfo;
 	}
 
-	public IPropertiesProvider _0024Zoe()
+	public IPropertiesProvider _0024OPe()
 	{
 		return m_propertiesCalculater;
 	}
 
-	public TearlessGateGridInfo[,] _0024aOe()
+	public TearlessGateGridInfo[,] _0024pPe()
 	{
-		return _0024aPb._0024IjE();
+		return _0024XPb._0024zkE();
 	}
 
-	public TearlessGateGridInfo _0024jzc(int _1, int _1)
+	public TearlessGateGridInfo _0024eaC(int p1, int p2)
 	{
-		return _0024aPb._0024JjE(_1, _1);
+		return _0024XPb._0024aKE(p1, p2);
 	}
 
-	public IEnumerable<TearlessGateGridInfo> _0024Jzc()
+	public IEnumerable<TearlessGateGridInfo> _0024EaC()
 	{
-		TearlessGateGridInfo[,] array = _0024aOe();
+		TearlessGateGridInfo[,] array = _0024pPe();
 		int upperBound = array.GetUpperBound(0);
 		int upperBound2 = array.GetUpperBound(1);
 		for (int i = array.GetLowerBound(0); i <= upperBound; i++)
@@ -2536,88 +2533,88 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		}
 	}
 
-	public ListPool<TearlessGateGridInfo> _0024kzc()
+	public ListPool<TearlessGateGridInfo> _0024faC()
 	{
-		return _0024CPb;
+		return _0024aqb;
 	}
 
-	public bool _0024Jce(int _1, Grid2D _1, out int _1)
+	public bool _0024Lde(int p1, Grid2D p2, out int p3)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_TearlessGate, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_TearlessGate, out p3))
 		{
 			return false;
 		}
-		if (_0024ulc())
+		if (_0024imc())
 		{
-			_1 = 12783;
+			p3 = 12783;
 			return false;
 		}
-		TearlessGateGameInfo tearlessGateGameInfo = _0024aPb._0024tIE();
+		TearlessGateGameInfo tearlessGateGameInfo = _0024XPb._0024JkE();
 		if (tearlessGateGameInfo == null)
 		{
-			_1 = 12709;
+			p3 = 12709;
 			return false;
 		}
-		if (!tearlessGateGameInfo.UsedFaBaoList.Contains(_1))
+		if (!tearlessGateGameInfo.UsedFaBaoList.Contains(p1))
 		{
-			_1 = 12781;
+			p3 = 12781;
 			return false;
 		}
-		int num = _0024kce(_1);
+		int num = _0024mde(p1);
 		if (num == 0)
 		{
-			_1 = int.MinValue;
+			p3 = int.MinValue;
 			return false;
 		}
 		try
 		{
-			_0024clc(_1, _1, num);
-			if (_0024Rlc(_1) > tearlessGateGameInfo.FabaoEnergy)
+			_0024qLc(p2, p1, num);
+			if (_0024Fmc(p1) > tearlessGateGameInfo.FabaoEnergy)
 			{
-				_1 = 12782;
+				p3 = 12782;
 				return false;
 			}
-			if (!_0024HLc(num, _1, out _1))
+			if (!_0024Vmc(num, p2, out p3))
 			{
 				return false;
 			}
 		}
 		finally
 		{
-			_0024dlc();
+			_0024rLc();
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	protected void _0024plc()
+	protected void _0024dmc()
 	{
-		if (_0024xlc(TearlessGateGameVersionType.TearlessGateGameVersionType_FaBaoFaculty))
+		if (_0024lmc(TearlessGateGameVersionType.TearlessGateGameVersionType_FaBaoFaculty))
 		{
-			_0024Plc();
-			_0024qlc();
-			_0024Qlc();
+			_0024Dmc();
+			_0024emc();
+			_0024Emc();
 		}
 	}
 
-	private void _0024Plc()
+	private void _0024Dmc()
 	{
-		foreach (int item in _0024Ulc())
+		foreach (int item in _0024Imc())
 		{
 			foreach (int missionId in ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyInfo(item).MissionIds)
 			{
-				_0024vlc(missionId);
+				_0024jmc(missionId);
 			}
 		}
 	}
 
-	private void _0024qlc()
+	private void _0024emc()
 	{
-		int num = _0024Kce();
+		int num = _0024Mde();
 		foreach (KeyValuePair<int, ConfigDataTearlessGateFaBaoFacultyTotalLevelEffectInfo> item in ConfigDataLoader.Instance.GetAllConfigDataTearlessGateFaBaoFacultyTotalLevelEffectInfo())
 		{
 			int key = item.Key;
-			if (key > num || _0024DPb.ContainsKey(key))
+			if (key > num || _0024bqb.ContainsKey(key))
 			{
 				continue;
 			}
@@ -2626,90 +2623,90 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 				ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyEffectInfo(effectId);
 				if (configDataTearlessGateFacultyEffectInfo.FuncType == TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_Buf)
 				{
-					_0024wlc(key, configDataTearlessGateFacultyEffectInfo.P1);
+					_0024kmc(key, configDataTearlessGateFacultyEffectInfo.P1);
 				}
 			}
 		}
 	}
 
-	private void _0024Qlc()
+	private void _0024Emc()
 	{
-		if (!_0024xlc(TearlessGateGameVersionType.TearlessGateGameVersionType_FaBaoFaculty))
+		if (!_0024lmc(TearlessGateGameVersionType.TearlessGateGameVersionType_FaBaoFaculty))
 		{
 			return;
 		}
-		foreach (int item in _0024Ulc())
+		foreach (int item in _0024Imc())
 		{
-			int  = 0;
-			if (_0024Ypb._0024nSD(item, out ))
+			int p = 0;
+			if (_0024wPb._0024pTD(item, out p))
 			{
-				_0024Wlc(item, );
+				_0024Kmc(item, p);
 			}
 		}
 	}
 
-	private void _0024rlc()
+	private void _0024fmc()
 	{
-		foreach (KeyValuePair<int, ITearlessGateBuf> item in _0024dPb)
+		foreach (KeyValuePair<int, ITearlessGateBuf> item in _0024Aqb)
 		{
-			_0024Ilc(item.Value);
+			_0024WLc(item.Value);
 		}
-		_0024dPb.Clear();
-		foreach (KeyValuePair<int, List<ITearlessGateBuf>> item2 in _0024DPb)
+		_0024Aqb.Clear();
+		foreach (KeyValuePair<int, List<ITearlessGateBuf>> item2 in _0024bqb)
 		{
 			foreach (ITearlessGateBuf item3 in item2.Value)
 			{
-				_0024Ilc(item3);
+				_0024WLc(item3);
 			}
 		}
-		_0024DPb.Clear();
-		foreach (KeyValuePair<int, ITearlessGateBuf> item4 in _0024ePb)
+		_0024bqb.Clear();
+		foreach (KeyValuePair<int, ITearlessGateBuf> item4 in _0024Bqb)
 		{
-			_0024Ilc(item4.Value);
+			_0024WLc(item4.Value);
 		}
-		_0024ePb.Clear();
-		_0024EPb = 0;
-		_0024fPb = true;
-		_0024FPb.Clear();
-		_0024gPb = true;
+		_0024Bqb.Clear();
+		_0024cqb = 0;
+		_0024Cqb = true;
+		_0024dqb.Clear();
+		_0024Dqb = true;
 	}
 
-	protected int _0024Rlc(int _1)
+	protected int _0024Fmc(int p1)
 	{
-		ConfigDataTearlessGateFaBaoFacultyInfo configDataTearlessGateFaBaoFacultyInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyInfo(_1);
+		ConfigDataTearlessGateFaBaoFacultyInfo configDataTearlessGateFaBaoFacultyInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyInfo(p1);
 		if (configDataTearlessGateFaBaoFacultyInfo == null)
 		{
 			return 0;
 		}
-		int _2 = configDataTearlessGateFaBaoFacultyInfo.EnergyCost;
-		List<TearlessGateBufFaBaoEnergyCostFix> list = _0024klc<TearlessGateBufFaBaoEnergyCostFix>(TearlessGateBufFuncType.TearlessGateBufFuncType_FaBaoEnergyCostFix);
+		int p2 = configDataTearlessGateFaBaoFacultyInfo.EnergyCost;
+		List<TearlessGateBufFaBaoEnergyCostFix> list = _0024yLc<TearlessGateBufFaBaoEnergyCostFix>(TearlessGateBufFuncType.TearlessGateBufFuncType_FaBaoEnergyCostFix);
 		if (list != null)
 		{
 			foreach (TearlessGateBufFaBaoEnergyCostFix item in list)
 			{
-				item._0024dMc(ref _2);
+				item._0024rnc(ref p2);
 			}
 		}
-		return _2;
+		return p2;
 	}
 
-	protected int _0024slc()
+	protected int _0024gmc()
 	{
-		int  = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateGameFaBaoEnergyMax);
-		List<TearlessGateBufFaBaoEnergyMaxFix> list = _0024klc<TearlessGateBufFaBaoEnergyMaxFix>(TearlessGateBufFuncType.TearlessGateBufFuncType_FaBaoEnergyMaxFix);
+		int p = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateGameFaBaoEnergyMax);
+		List<TearlessGateBufFaBaoEnergyMaxFix> list = _0024yLc<TearlessGateBufFaBaoEnergyMaxFix>(TearlessGateBufFuncType.TearlessGateBufFuncType_FaBaoEnergyMaxFix);
 		if (list != null)
 		{
 			foreach (TearlessGateBufFaBaoEnergyMaxFix item in list)
 			{
-				item._0024eMc(ref );
+				item._0024snc(ref p);
 			}
 		}
-		return ;
+		return p;
 	}
 
-	protected bool _0024Slc(int _1)
+	protected bool _0024Gmc(int p1)
 	{
-		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1);
+		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1);
 		if (configDataTearlessGateItemInfo == null)
 		{
 			return false;
@@ -2717,101 +2714,101 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return configDataTearlessGateItemInfo.ItemType == TearlessGateItemType.TearlessGateItemType_FaBaoActive;
 	}
 
-	private IEnumerable<ConfigDataTearlessGateFacultyEffectInfo> _0024tlc(TearlessGateFacultyFuncType _1)
+	private IEnumerable<ConfigDataTearlessGateFacultyEffectInfo> _0024hmc(TearlessGateFacultyFuncType p1)
 	{
-		foreach (int item in _0024ylc())
+		foreach (int item in _0024mmc())
 		{
 			ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyEffectInfo(item);
-			if (configDataTearlessGateFacultyEffectInfo.FuncType == _1)
+			if (configDataTearlessGateFacultyEffectInfo.FuncType == p1)
 			{
 				yield return configDataTearlessGateFacultyEffectInfo;
 			}
 		}
 	}
 
-	private int _0024Tlc(int _1)
+	private int _0024Hmc(int p1)
 	{
-		return _0024Kce();
+		return _0024Mde();
 	}
 
-	protected bool _0024ulc()
+	protected bool _0024imc()
 	{
-		return _0024jlc(TearlessGateBufFuncType.TearlessGateBufFuncType_BanFaBao);
+		return _0024xLc(TearlessGateBufFuncType.TearlessGateBufFuncType_BanFaBao);
 	}
 
-	protected List<int> _0024Ulc()
+	protected List<int> _0024Imc()
 	{
-		if (_0024aPb._0024tIE() == null)
+		if (_0024XPb._0024JkE() == null)
 		{
 			return EnumerableEmptyRefs.EmptyListInts;
 		}
-		return _0024aPb._0024tIE().UsedFaBaoList;
+		return _0024XPb._0024JkE().UsedFaBaoList;
 	}
 
-	protected void _0024vlc(int _1)
+	protected void _0024jmc(int p1)
 	{
-		ConfigDataTearlessGateFaBaoFacultyMissionEffectInfo configDataTearlessGateFaBaoFacultyMissionEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyMissionEffectInfo(_1);
-		if (configDataTearlessGateFaBaoFacultyMissionEffectInfo != null && m_compMissionBase._0024rxD(_1) && !_0024dPb.ContainsKey(_1))
+		ConfigDataTearlessGateFaBaoFacultyMissionEffectInfo configDataTearlessGateFaBaoFacultyMissionEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyMissionEffectInfo(p1);
+		if (configDataTearlessGateFaBaoFacultyMissionEffectInfo != null && m_compMissionBase._0024tyD(p1) && !_0024Aqb.ContainsKey(p1))
 		{
 			ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyEffectInfo(configDataTearlessGateFaBaoFacultyMissionEffectInfo.EffectId);
 			if (configDataTearlessGateFacultyEffectInfo.FuncType == TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_Buf)
 			{
-				_0024Vlc(_1, configDataTearlessGateFacultyEffectInfo.P1);
+				_0024Jmc(p1, configDataTearlessGateFacultyEffectInfo.P1);
 			}
 		}
 	}
 
-	private void _0024Vlc(int _1, int _1)
+	private void _0024Jmc(int p1, int p2)
 	{
-		ITearlessGateBuf tearlessGateBuf = TearlessGateBufFactory._0024fMc(_1, this, this);
+		ITearlessGateBuf tearlessGateBuf = TearlessGateBufFactory._0024tnc(p2, this, this);
 		if (tearlessGateBuf != null)
 		{
-			_0024dPb.set_Item(_1, tearlessGateBuf);
-			_0024Hlc(tearlessGateBuf);
+			_0024Aqb.set_Item(p1, tearlessGateBuf);
+			_0024VLc(tearlessGateBuf);
 		}
 	}
 
-	public int _0024Kce()
+	public int _0024Mde()
 	{
-		if (!_0024fPb)
+		if (!_0024Cqb)
 		{
-			return _0024EPb;
+			return _0024cqb;
 		}
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataTearlessGateFaBaoFacultyInfo> item in ConfigDataLoader.Instance.GetAllConfigDataTearlessGateFaBaoFacultyInfo())
 		{
 			foreach (int missionId in item.Value.MissionIds)
 			{
-				if (m_compMissionBase._0024rxD(missionId))
+				if (m_compMissionBase._0024tyD(missionId))
 				{
 					num++;
 				}
 			}
 		}
-		_0024EPb = num;
-		_0024fPb = false;
-		return _0024EPb;
+		_0024cqb = num;
+		_0024Cqb = false;
+		return _0024cqb;
 	}
 
-	private void _0024wlc(int _1, int _1)
+	private void _0024kmc(int p1, int p2)
 	{
-		ITearlessGateBuf tearlessGateBuf = TearlessGateBufFactory._0024fMc(_1, this, this);
+		ITearlessGateBuf tearlessGateBuf = TearlessGateBufFactory._0024tnc(p2, this, this);
 		if (tearlessGateBuf != null)
 		{
 			List<ITearlessGateBuf> value = null;
-			if (!_0024DPb.TryGetValue(_1, out value))
+			if (!_0024bqb.TryGetValue(p1, out value))
 			{
 				value = new List<ITearlessGateBuf>(4);
-				_0024DPb.Add(_1, value);
+				_0024bqb.Add(p1, value);
 			}
 			value.Add(tearlessGateBuf);
-			_0024Hlc(tearlessGateBuf);
+			_0024VLc(tearlessGateBuf);
 		}
 	}
 
-	protected void _0024Wlc(int _1, int _1)
+	protected void _0024Kmc(int p1, int p2)
 	{
-		ConfigDataTearlessGateFaBaoLevelEffectInfo configDataTearlessGateFaBaoLevelEffectInfo = _0024Xlc(_1);
+		ConfigDataTearlessGateFaBaoLevelEffectInfo configDataTearlessGateFaBaoLevelEffectInfo = _0024Lmc(p1);
 		if (configDataTearlessGateFaBaoLevelEffectInfo == null || configDataTearlessGateFaBaoLevelEffectInfo.EffectId == 0)
 		{
 			return;
@@ -2820,35 +2817,35 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		if (configDataTearlessGateFacultyEffectInfo.FuncType == TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_Buf)
 		{
 			ITearlessGateBuf value = null;
-			if (_0024ePb.TryGetValue(_1, out value))
+			if (_0024Bqb.TryGetValue(p1, out value))
 			{
-				_0024Ilc(value);
+				_0024WLc(value);
 			}
-			ITearlessGateBuf tearlessGateBuf = TearlessGateBufFactory._0024fMc(configDataTearlessGateFacultyEffectInfo.P1, this, this);
-			_0024ePb.set_Item(_1, tearlessGateBuf);
-			_0024Hlc(tearlessGateBuf);
+			ITearlessGateBuf tearlessGateBuf = TearlessGateBufFactory._0024tnc(configDataTearlessGateFacultyEffectInfo.P1, this, this);
+			_0024Bqb.set_Item(p1, tearlessGateBuf);
+			_0024VLc(tearlessGateBuf);
 		}
 	}
 
-	protected bool _0024xlc(TearlessGateGameVersionType _1)
+	protected bool _0024lmc(TearlessGateGameVersionType p1)
 	{
-		if (_0024aPb._0024tIE() == null)
+		if (_0024XPb._0024JkE() == null)
 		{
 			return false;
 		}
-		int gameConfId = _0024aPb._0024tIE().GameConfId;
+		int gameConfId = _0024XPb._0024JkE().GameConfId;
 		ConfigDataTearlessGateGameInfo configDataTearlessGateGameInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateGameInfo(gameConfId);
 		if (configDataTearlessGateGameInfo == null)
 		{
 			return false;
 		}
-		return configDataTearlessGateGameInfo.VersionType == _1;
+		return configDataTearlessGateGameInfo.VersionType == p1;
 	}
 
-	protected ConfigDataTearlessGateFaBaoLevelEffectInfo _0024Xlc(int _1)
+	protected ConfigDataTearlessGateFaBaoLevelEffectInfo _0024Lmc(int p1)
 	{
-		int _2 = 0;
-		if (!_0024Ypb._0024nSD(_1, out _2))
+		int p2 = 0;
+		if (!_0024wPb._0024pTD(p1, out p2))
 		{
 			return null;
 		}
@@ -2857,13 +2854,13 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		foreach (KeyValuePair<int, ConfigDataTearlessGateFaBaoLevelEffectInfo> item in ConfigDataLoader.Instance.GetAllConfigDataTearlessGateFaBaoLevelEffectInfo())
 		{
 			ConfigDataTearlessGateFaBaoLevelEffectInfo value = item.Value;
-			if (value.FaBaoId == _1)
+			if (value.FaBaoId == p1)
 			{
-				if (value.Level == _2)
+				if (value.Level == p2)
 				{
 					return item.Value;
 				}
-				if (value.Level < _2 && value.Level > num)
+				if (value.Level < p2 && value.Level > num)
 				{
 					num = value.Level;
 					result = item.Value;
@@ -2873,19 +2870,19 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return result;
 	}
 
-	public int _0024kce(int _1)
+	public int _0024mde(int p1)
 	{
-		return _0024Xlc(_1)?.ItemId ?? 0;
+		return _0024Lmc(p1)?.ItemId ?? 0;
 	}
 
-	protected List<int> _0024ylc()
+	protected List<int> _0024mmc()
 	{
-		if (!_0024gPb)
+		if (!_0024Dqb)
 		{
-			return _0024FPb;
+			return _0024dqb;
 		}
-		_0024FPb.Clear();
-		int num = _0024Kce();
+		_0024dqb.Clear();
+		int num = _0024Mde();
 		foreach (KeyValuePair<int, ConfigDataTearlessGateFaBaoFacultyTotalLevelEffectInfo> item in ConfigDataLoader.Instance.GetAllConfigDataTearlessGateFaBaoFacultyTotalLevelEffectInfo())
 		{
 			if (item.Key > num)
@@ -2897,147 +2894,147 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 				ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyEffectInfo(effectId);
 				if (configDataTearlessGateFacultyEffectInfo.FuncType != TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_Buf)
 				{
-					_0024FPb.Add(configDataTearlessGateFacultyEffectInfo.ID);
+					_0024dqb.Add(configDataTearlessGateFacultyEffectInfo.ID);
 				}
 			}
 		}
-		foreach (int item2 in _0024aPb._0024eJE())
+		foreach (int item2 in _0024XPb._0024UKE())
 		{
 			foreach (int missionId in ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyInfo(item2).MissionIds)
 			{
-				if (m_compMissionBase._0024rxD(missionId))
+				if (m_compMissionBase._0024tyD(missionId))
 				{
 					ConfigDataTearlessGateFaBaoFacultyMissionEffectInfo configDataTearlessGateFaBaoFacultyMissionEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyMissionEffectInfo(missionId);
 					ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo2 = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyEffectInfo(configDataTearlessGateFaBaoFacultyMissionEffectInfo.EffectId);
 					if (configDataTearlessGateFacultyEffectInfo2.FuncType != TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_Buf)
 					{
-						_0024FPb.Add(configDataTearlessGateFacultyEffectInfo2.ID);
+						_0024dqb.Add(configDataTearlessGateFacultyEffectInfo2.ID);
 					}
 				}
 			}
 		}
-		foreach (int item3 in _0024aPb._0024eJE())
+		foreach (int item3 in _0024XPb._0024UKE())
 		{
-			ConfigDataTearlessGateFaBaoLevelEffectInfo configDataTearlessGateFaBaoLevelEffectInfo = _0024Xlc(item3);
+			ConfigDataTearlessGateFaBaoLevelEffectInfo configDataTearlessGateFaBaoLevelEffectInfo = _0024Lmc(item3);
 			if (configDataTearlessGateFaBaoLevelEffectInfo != null && configDataTearlessGateFaBaoLevelEffectInfo.EffectId != 0)
 			{
 				ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo3 = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyEffectInfo(configDataTearlessGateFaBaoLevelEffectInfo.EffectId);
 				if (configDataTearlessGateFacultyEffectInfo3.FuncType != TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_Buf)
 				{
-					_0024FPb.Add(configDataTearlessGateFacultyEffectInfo3.ID);
+					_0024dqb.Add(configDataTearlessGateFacultyEffectInfo3.ID);
 				}
 			}
 		}
-		_0024gPb = false;
-		return _0024FPb;
+		_0024Dqb = false;
+		return _0024dqb;
 	}
 
-	protected void _0024Ylc(ref List<int> _1, ref List<int> _1)
+	protected void _0024Mmc(ref List<int> p1, ref List<int> p2)
 	{
-		List<TearlessGateBufPlayerBattleAssist> list = _0024Jlc<TearlessGateBufPlayerBattleAssist>(TearlessGateBufFuncType.TearlessGateBufFuncType_PlayerBattleAssist);
+		List<TearlessGateBufPlayerBattleAssist> list = _0024XLc<TearlessGateBufPlayerBattleAssist>(TearlessGateBufFuncType.TearlessGateBufFuncType_PlayerBattleAssist);
 		if (list == null)
 		{
 			return;
 		}
 		foreach (TearlessGateBufPlayerBattleAssist item in list)
 		{
-			if (item._0024QMc() != 0)
+			if (item._0024ENc() != 0)
 			{
-				_1.Add(item._0024QMc());
+				p1.Add(item._0024ENc());
 			}
 		}
 	}
 
-	private void _0024zlc(int _1)
+	private void _0024nmc(int p1)
 	{
-		if (_0024xlc(TearlessGateGameVersionType.TearlessGateGameVersionType_FaBaoFaculty) && ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyMissionEffectInfo(_1) != null)
+		if (_0024lmc(TearlessGateGameVersionType.TearlessGateGameVersionType_FaBaoFaculty) && ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyMissionEffectInfo(p1) != null)
 		{
-			_0024fPb = true;
-			_0024gPb = true;
-			_0024vlc(_1);
-			_0024qlc();
+			_0024Cqb = true;
+			_0024Dqb = true;
+			_0024jmc(p1);
+			_0024emc();
 		}
 	}
 
-	private void _0024Zlc(int _1, int _1)
+	private void _0024Nmc(int p1, int p2)
 	{
-		if (_0024xlc(TearlessGateGameVersionType.TearlessGateGameVersionType_FaBaoFaculty) && _0024Ulc().Contains(_1))
+		if (_0024lmc(TearlessGateGameVersionType.TearlessGateGameVersionType_FaBaoFaculty) && _0024Imc().Contains(p1))
 		{
-			_0024gPb = true;
-			_0024Wlc(_1, _1);
+			_0024Dqb = true;
+			_0024Kmc(p1, p2);
 		}
 	}
 
-	public int _0024Hce(int _1)
+	public int _0024Jde(int p1)
 	{
-		return _0024aPb._0024PjE(_1);
+		return _0024XPb._0024gKE(p1);
 	}
 
-	public bool _0024jdD(int _1, out int _1)
+	public bool _0024leD(int p1, out int p2)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_TearlessGate, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_TearlessGate, out p2))
 		{
 			return false;
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyInfo(p1) == null)
 		{
-			_1 = 12740;
+			p2 = 12740;
 			return false;
 		}
-		ConfigDataTearlessGateFacultyLevelInfo configDataTearlessGateFacultyLevelInfo = _0024KdD(_1, out _1);
+		ConfigDataTearlessGateFacultyLevelInfo configDataTearlessGateFacultyLevelInfo = _0024MeD(p1, out p2);
 		if (configDataTearlessGateFacultyLevelInfo == null)
 		{
 			return false;
 		}
-		if (!_0024mdD(configDataTearlessGateFacultyLevelInfo))
+		if (!_0024oeD(configDataTearlessGateFacultyLevelInfo))
 		{
-			_1 = 12742;
+			p2 = 12742;
 			return false;
 		}
-		if (!m_compBagBase._0024ShD(configDataTearlessGateFacultyLevelInfo.NeedItems))
+		if (!m_compBagBase._0024UiD(configDataTearlessGateFacultyLevelInfo.NeedItems))
 		{
-			_1 = 3002;
+			p2 = 3002;
 			return false;
 		}
-		if (_0024aPb._0024tIE() != null)
+		if (_0024XPb._0024JkE() != null)
 		{
-			_1 = 12743;
+			p2 = 12743;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public void _0024JdD(int _1)
+	public void _0024LeD(int p1)
 	{
-		ConfigDataTearlessGateFacultyLevelInfo configDataTearlessGateFacultyLevelInfo = _0024KdD(_1, out var _);
+		ConfigDataTearlessGateFacultyLevelInfo configDataTearlessGateFacultyLevelInfo = _0024MeD(p1, out var _);
 		if (configDataTearlessGateFacultyLevelInfo != null)
 		{
-			m_compBagBase._0024PhD(configDataTearlessGateFacultyLevelInfo.NeedItems, GameFunctionType.GameFunctionType_TearlessGate, configDataTearlessGateFacultyLevelInfo.ID.ToString());
+			m_compBagBase._0024RiD(configDataTearlessGateFacultyLevelInfo.NeedItems, GameFunctionType.GameFunctionType_TearlessGate, configDataTearlessGateFacultyLevelInfo.ID.ToString());
 		}
-		int num = _0024Hce(_1);
-		_0024aPb._0024qjE(_1, num + 1);
+		int num = _0024Jde(p1);
+		_0024XPb._0024GKE(p1, num + 1);
 	}
 
-	public int _0024ice()
+	public int _0024kde()
 	{
 		int num = 0;
-		foreach (KeyValuePair<int, int> item in _0024aPb._0024QjE())
+		foreach (KeyValuePair<int, int> item in _0024XPb._0024hKE())
 		{
 			num += item.Value;
 		}
 		return num;
 	}
 
-	protected void _0024aLc()
+	protected void _0024omc()
 	{
-		if (!_0024xlc(TearlessGateGameVersionType.TearlessGateGameVersionType_Faculty))
+		if (!_0024lmc(TearlessGateGameVersionType.TearlessGateGameVersionType_Faculty))
 		{
 			return;
 		}
-		foreach (KeyValuePair<int, int> item in _0024aPb._0024QjE())
+		foreach (KeyValuePair<int, int> item in _0024XPb._0024hKE())
 		{
-			ConfigDataTearlessGateFacultyLevelInfo configDataTearlessGateFacultyLevelInfo = _0024kdD(item.Key);
+			ConfigDataTearlessGateFacultyLevelInfo configDataTearlessGateFacultyLevelInfo = _0024meD(item.Key);
 			if (configDataTearlessGateFacultyLevelInfo == null)
 			{
 				continue;
@@ -3047,86 +3044,86 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 				ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyEffectInfo(effectId);
 				if (configDataTearlessGateFacultyEffectInfo.FuncType == TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_Buf)
 				{
-					ITearlessGateBuf tearlessGateBuf = TearlessGateBufFactory._0024fMc(configDataTearlessGateFacultyEffectInfo.P1, this, this);
-					ITearlessGateBuf tearlessGateBuf2 = TearlessGateBufFactory._0024fMc(configDataTearlessGateFacultyEffectInfo.P2, this, this);
-					_0024Hlc(tearlessGateBuf);
-					_0024Hlc(tearlessGateBuf2);
+					ITearlessGateBuf p = TearlessGateBufFactory._0024tnc(configDataTearlessGateFacultyEffectInfo.P1, this, this);
+					ITearlessGateBuf p2 = TearlessGateBufFactory._0024tnc(configDataTearlessGateFacultyEffectInfo.P2, this, this);
+					_0024VLc(p);
+					_0024VLc(p2);
 				}
 			}
 		}
 	}
 
-	public int _0024ldD(int _1)
+	public int _0024neD(int p1)
 	{
-		return _0024LdD(ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyInfo(_1));
+		return _0024NeD(ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyInfo(p1));
 	}
 
-	public int _0024LdD(ConfigDataTearlessGateFacultyInfo _1)
+	public int _0024NeD(ConfigDataTearlessGateFacultyInfo p1)
 	{
-		return _1?.LevelConfs.Count ?? 0;
+		return p1?.LevelConfs.Count ?? 0;
 	}
 
-	public bool _0024Ice(int _1)
+	public bool _0024Kde(int p1)
 	{
-		ConfigDataTearlessGateFacultyInfo configDataTearlessGateFacultyInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyInfo(_1);
+		ConfigDataTearlessGateFacultyInfo configDataTearlessGateFacultyInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyInfo(p1);
 		if (configDataTearlessGateFacultyInfo == null)
 		{
 			return false;
 		}
-		return _0024Hce(_1) >= _0024LdD(configDataTearlessGateFacultyInfo);
+		return _0024Jde(p1) >= _0024NeD(configDataTearlessGateFacultyInfo);
 	}
 
-	public ConfigDataTearlessGateFacultyLevelInfo _0024kdD(int _1)
+	public ConfigDataTearlessGateFacultyLevelInfo _0024meD(int p1)
 	{
-		ConfigDataTearlessGateFacultyInfo configDataTearlessGateFacultyInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyInfo(_1);
+		ConfigDataTearlessGateFacultyInfo configDataTearlessGateFacultyInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyInfo(p1);
 		if (configDataTearlessGateFacultyInfo == null)
 		{
 			return null;
 		}
-		int num = _0024Hce(_1);
-		return configDataTearlessGateFacultyInfo.GetLevelCfg(num);
+		int p2 = _0024Jde(p1);
+		return configDataTearlessGateFacultyInfo.GetLevelCfg(p2);
 	}
 
-	public ConfigDataTearlessGateFacultyLevelInfo _0024KdD(int _1, out int _1)
+	public ConfigDataTearlessGateFacultyLevelInfo _0024MeD(int p1, out int p2)
 	{
-		ConfigDataTearlessGateFacultyInfo configDataTearlessGateFacultyInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyInfo(_1);
+		ConfigDataTearlessGateFacultyInfo configDataTearlessGateFacultyInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyInfo(p1);
 		if (configDataTearlessGateFacultyInfo == null)
 		{
-			_1 = 12740;
+			p2 = 12740;
 			return null;
 		}
-		if (_0024Ice(_1))
+		if (_0024Kde(p1))
 		{
-			_1 = 12741;
+			p2 = 12741;
 			return null;
 		}
-		int num = _0024aPb._0024PjE(_1) + 1;
-		_1 = 0;
-		return configDataTearlessGateFacultyInfo.GetLevelCfg(num);
+		int p3 = _0024XPb._0024gKE(p1) + 1;
+		p2 = 0;
+		return configDataTearlessGateFacultyInfo.GetLevelCfg(p3);
 	}
 
-	public IEnumerable<ConfigDataTearlessGateFacultyEffectInfo> _0024AOe(TearlessGateFacultyFuncType _1)
+	public IEnumerable<ConfigDataTearlessGateFacultyEffectInfo> _0024PPe(TearlessGateFacultyFuncType p1)
 	{
-		if (_0024xlc(TearlessGateGameVersionType.TearlessGateGameVersionType_Faculty))
+		if (_0024lmc(TearlessGateGameVersionType.TearlessGateGameVersionType_Faculty))
 		{
-			return _0024ALc(_1);
+			return _0024Omc(p1);
 		}
-		if (_0024xlc(TearlessGateGameVersionType.TearlessGateGameVersionType_FaBaoFaculty))
+		if (_0024lmc(TearlessGateGameVersionType.TearlessGateGameVersionType_FaBaoFaculty))
 		{
-			return _0024tlc(_1);
+			return _0024hmc(p1);
 		}
 		return Enumerable.Empty<ConfigDataTearlessGateFacultyEffectInfo>();
 	}
 
-	private IEnumerable<ConfigDataTearlessGateFacultyEffectInfo> _0024ALc(TearlessGateFacultyFuncType _1)
+	private IEnumerable<ConfigDataTearlessGateFacultyEffectInfo> _0024Omc(TearlessGateFacultyFuncType p1)
 	{
-		foreach (KeyValuePair<int, int> item in _0024aPb._0024QjE())
+		foreach (KeyValuePair<int, int> item in _0024XPb._0024hKE())
 		{
-			ConfigDataTearlessGateFacultyLevelInfo configDataTearlessGateFacultyLevelInfo = _0024kdD(item.Key);
+			ConfigDataTearlessGateFacultyLevelInfo configDataTearlessGateFacultyLevelInfo = _0024meD(item.Key);
 			foreach (int effectId in configDataTearlessGateFacultyLevelInfo.EffectIds)
 			{
 				ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyEffectInfo(effectId);
-				if (configDataTearlessGateFacultyEffectInfo != null && configDataTearlessGateFacultyEffectInfo.FuncType == _1)
+				if (configDataTearlessGateFacultyEffectInfo != null && configDataTearlessGateFacultyEffectInfo.FuncType == p1)
 				{
 					yield return configDataTearlessGateFacultyEffectInfo;
 				}
@@ -3134,33 +3131,33 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		}
 	}
 
-	public bool _0024mdD(ConfigDataTearlessGateFacultyLevelInfo _1)
+	public bool _0024oeD(ConfigDataTearlessGateFacultyLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return true;
 		}
-		if (_1.UnlockConds.Count > 0)
+		if (p1.UnlockConds.Count > 0)
 		{
-			foreach (KeyValueInfo unlockCond in _1.UnlockConds)
+			foreach (KeyValueInfo unlockCond in p1.UnlockConds)
 			{
-				if (_0024Hce(unlockCond.Key) < unlockCond.Value)
+				if (_0024Jde(unlockCond.Key) < unlockCond.Value)
 				{
 					return false;
 				}
 			}
 		}
-		if (_1.UnlockFacultyLevel > 0 && _0024ice() < _1.UnlockFacultyLevel)
+		if (p1.UnlockFacultyLevel > 0 && _0024kde() < p1.UnlockFacultyLevel)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected int _0024bLc()
+	protected int _0024pmc()
 	{
 		int num = 0;
-		foreach (ConfigDataTearlessGateFacultyEffectInfo item in _0024AOe(TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_StoreSellingCountAdd))
+		foreach (ConfigDataTearlessGateFacultyEffectInfo item in _0024PPe(TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_StoreSellingCountAdd))
 		{
 			num += item.P1;
 		}
@@ -3171,19 +3168,19 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return num;
 	}
 
-	protected int _0024BLc()
+	protected int _0024Pmc()
 	{
 		int num = 100;
-		m_compBasicCtxBase._0024WID();
-		ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo = _0024AOe(TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_StoreItemDiscountOnSell).FirstOrDefault();
+		m_compBasicCtxBase._0024YJD();
+		ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo = _0024PPe(TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_StoreItemDiscountOnSell).FirstOrDefault();
 		if (configDataTearlessGateFacultyEffectInfo != null)
 		{
 			num = configDataTearlessGateFacultyEffectInfo.P1;
 		}
-		ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo2 = _0024AOe(TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_StoreItemDiscountOnSellByPassiveItemCount).FirstOrDefault();
+		ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo2 = _0024PPe(TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_StoreItemDiscountOnSellByPassiveItemCount).FirstOrDefault();
 		if (configDataTearlessGateFacultyEffectInfo2 != null)
 		{
-			int num2 = Math.Min(_0024oLc(TearlessGateItemType.TearlessGateItemType_Passive, TearlessGateItemType.TearlessGateItemType_BattlePassive) * configDataTearlessGateFacultyEffectInfo2.P1, configDataTearlessGateFacultyEffectInfo2.P2);
+			int num2 = Math.Min(_0024cMc(TearlessGateItemType.TearlessGateItemType_Passive, TearlessGateItemType.TearlessGateItemType_BattlePassive) * configDataTearlessGateFacultyEffectInfo2.P1, configDataTearlessGateFacultyEffectInfo2.P2);
 			num -= num2;
 		}
 		if (num < 0)
@@ -3193,112 +3190,112 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return num;
 	}
 
-	protected bool _0024cLc(int _1, out int _1)
+	protected bool _0024qmc(int p1, out int p2)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_TearlessGate, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_TearlessGate, out p2))
 		{
 			return false;
 		}
-		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1);
+		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1);
 		if (configDataTearlessGateItemInfo == null)
 		{
-			_1 = 12730;
+			p2 = 12730;
 			return false;
 		}
 		if (configDataTearlessGateItemInfo.Reward == 0)
 		{
-			_1 = 12771;
+			p2 = 12771;
 			return false;
 		}
-		if (!_0024aPb._0024aJE().Contains(_1))
+		if (!_0024XPb._0024QKE().Contains(p1))
 		{
-			_1 = 12770;
+			p2 = 12770;
 			return false;
 		}
-		if (_0024aPb._0024bJE().Contains(_1))
+		if (_0024XPb._0024RKE().Contains(p1))
 		{
-			_1 = 12772;
+			p2 = 12772;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	protected void _0024CLc(int _1)
+	protected void _0024Qmc(int p1)
 	{
-		_0024aPb._0024BJE(_1);
+		_0024XPb._0024sKE(p1);
 	}
 
-	protected bool _0024dLc(int _1, out int _1)
+	protected bool _0024rmc(int p1, out int p2)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_TearlessGate, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_TearlessGate, out p2))
 		{
 			return false;
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataTearlessGateHandbookSeriesInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataTearlessGateHandbookSeriesInfo(p1) == null)
 		{
-			_1 = 12773;
+			p2 = 12773;
 			return false;
 		}
-		if (_0024aPb._0024cJE().Contains(_1))
+		if (_0024XPb._0024SKE().Contains(p1))
 		{
-			_1 = 12774;
+			p2 = 12774;
 			return false;
 		}
-		if (!_0024fLc(_1))
+		if (!_0024tmc(p1))
 		{
-			_1 = 12775;
+			p2 = 12775;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	protected void _0024DLc(int _1)
+	protected void _0024Rmc(int p1)
 	{
-		_0024aPb._0024CJE(_1);
+		_0024XPb._0024tKE(p1);
 	}
 
-	protected bool _0024eLc(int _1, int _1, out int _1)
+	protected bool _0024smc(int p1, int p2, out int p3)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_TearlessGate, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_TearlessGate, out p3))
 		{
 			return false;
 		}
-		ConfigDataTearlessGateHandbookChapterInfo configDataTearlessGateHandbookChapterInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateHandbookChapterInfo(_1);
+		ConfigDataTearlessGateHandbookChapterInfo configDataTearlessGateHandbookChapterInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateHandbookChapterInfo(p1);
 		if (configDataTearlessGateHandbookChapterInfo == null)
 		{
-			_1 = 12776;
+			p3 = 12776;
 			return false;
 		}
-		if (!configDataTearlessGateHandbookChapterInfo.Rewards.Exists((KeyValueInfo keyValueInfo) => keyValueInfo.Key == _1))
+		if (!configDataTearlessGateHandbookChapterInfo.Rewards.Exists((KeyValueInfo keyValueInfo) => keyValueInfo.Key == p2))
 		{
-			_1 = 12779;
+			p3 = 12779;
 			return false;
 		}
-		if (_0024FLc(_1, _1))
+		if (_0024Tmc(p1, p2))
 		{
-			_1 = 12777;
+			p3 = 12777;
 			return false;
 		}
-		if (_0024gLc(_1) < _1)
+		if (_0024umc(p1) < p2)
 		{
-			_1 = 12778;
+			p3 = 12778;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	protected void _0024ELc(int _1, int _1)
+	protected void _0024Smc(int p1, int p2)
 	{
-		_0024aPb._0024DJE(_1, _1);
+		_0024XPb._0024uKE(p1, p2);
 	}
 
-	protected bool _0024fLc(int _1)
+	protected bool _0024tmc(int p1)
 	{
-		ConfigDataTearlessGateHandbookSeriesInfo configDataTearlessGateHandbookSeriesInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateHandbookSeriesInfo(_1);
-		List<int> list = _0024aPb._0024aJE();
+		ConfigDataTearlessGateHandbookSeriesInfo configDataTearlessGateHandbookSeriesInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateHandbookSeriesInfo(p1);
+		List<int> list = _0024XPb._0024QKE();
 		foreach (int itemId in configDataTearlessGateHandbookSeriesInfo.ItemIds)
 		{
 			if (!list.Contains(itemId))
@@ -3309,16 +3306,16 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return true;
 	}
 
-	protected bool _0024FLc(int _1, int _1)
+	protected bool _0024Tmc(int p1, int p2)
 	{
-		ConfigDataLoader.Instance.GetConfigDataTearlessGateHandbookChapterInfo(_1);
-		return _0024aPb._0024dJE(_1)?.Contains(_1) ?? false;
+		ConfigDataLoader.Instance.GetConfigDataTearlessGateHandbookChapterInfo(p1);
+		return _0024XPb._0024TKE(p1)?.Contains(p2) ?? false;
 	}
 
-	protected int _0024gLc(int _1)
+	protected int _0024umc(int p1)
 	{
-		ConfigDataTearlessGateHandbookChapterInfo configDataTearlessGateHandbookChapterInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateHandbookChapterInfo(_1);
-		List<int> list = _0024aPb._0024aJE();
+		ConfigDataTearlessGateHandbookChapterInfo configDataTearlessGateHandbookChapterInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateHandbookChapterInfo(p1);
+		List<int> list = _0024XPb._0024QKE();
 		int num = 0;
 		foreach (ConfigDataTearlessGateHandbookSeriesInfo seriesConfig in configDataTearlessGateHandbookChapterInfo.SeriesConfigs)
 		{
@@ -3333,97 +3330,97 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return num;
 	}
 
-	protected void _0024GLc(BagItem _1)
+	protected void _0024Umc(BagItem p1)
 	{
-		if (_0024aPb._0024tIE() != null && _1.ItemConfig.ItemType == ItemType.ItemType_TearlessGateSecret)
+		if (_0024XPb._0024JkE() != null && p1.ItemConfig.ItemType == ItemType.ItemType_TearlessGateSecret)
 		{
-			bool flag = _0024aPb._0024aJE().Contains(_1.m_itemId);
-			_0024aPb._0024AJE(_1.m_itemId);
+			bool flag = _0024XPb._0024QKE().Contains(p1.m_itemId);
+			_0024XPb._0024rKE(p1.m_itemId);
 			if (!flag)
 			{
 				Dictionary<string, string> dictionary = new Dictionary<string, string>();
-				dictionary.Add(_1.m_itemId.ToString(), 1.ToString());
-				int num = ((_0024aPb._0024tIE() != null) ? _0024aPb._0024tIE().GameConfId : 0);
-				m_operateLog.OutputTearlessGateEventOperateLog(num, _0024aPb._0024YIE(), "HandbookCollect", 0, 0, dictionary, 0, null);
+				dictionary.Add(p1.m_itemId.ToString(), 1.ToString());
+				int p2 = ((_0024XPb._0024JkE() != null) ? _0024XPb._0024JkE().GameConfId : 0);
+				m_operateLog.OutputTearlessGateEventOperateLog(p2, _0024XPb._0024pkE(), "HandbookCollect", 0, 0, dictionary, 0, null);
 			}
 		}
 	}
 
-	public bool _0024hLc(int _1, Grid2D _1, out int _1)
+	public bool _0024vmc(int p1, Grid2D p2, out int p3)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_TearlessGate, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_TearlessGate, out p3))
 		{
 			return false;
 		}
-		if (_0024nLc())
+		if (_0024bMc())
 		{
-			_1 = 12738;
+			p3 = 12738;
 			return false;
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo == null)
 		{
-			_1 = 12730;
+			p3 = 12730;
 			return false;
 		}
-		if (!m_compBagBase._0024WhD(configDataItemInfo.ItemType, _1, 1))
+		if (!m_compBagBase._0024YiD(configDataItemInfo.ItemType, p1, 1))
 		{
-			_1 = 3002;
+			p3 = 3002;
 			return false;
 		}
-		if (!_0024HLc(_1, _1, out _1))
-		{
-			return false;
-		}
-		if (!_0024iLc(_1, _1, out _1))
+		if (!_0024Vmc(p1, p2, out p3))
 		{
 			return false;
 		}
-		_1 = 0;
+		if (!_0024wmc(p1, p2, out p3))
+		{
+			return false;
+		}
+		p3 = 0;
 		return true;
 	}
 
-	protected bool _0024HLc(int _1, Grid2D _1, out int _1)
+	protected bool _0024Vmc(int p1, Grid2D p2, out int p3)
 	{
-		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1);
+		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1);
 		if (configDataTearlessGateItemInfo == null)
 		{
-			_1 = 12730;
+			p3 = 12730;
 			return false;
 		}
-		if (!_0024OLc(configDataTearlessGateItemInfo.ItemType))
+		if (!_0024CMc(configDataTearlessGateItemInfo.ItemType))
 		{
-			_1 = 12731;
+			p3 = 12731;
 			return false;
 		}
 		if (configDataTearlessGateItemInfo.Effects.Count > 0)
 		{
-			int num = configDataTearlessGateItemInfo.Effects.get_Item(0);
-			ConfigDataTearlessGateEffectInfo configDataTearlessGateEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEffectInfo(num);
-			if (!_0024xoe(configDataTearlessGateEffectInfo.Conditions, Grid2D.Null))
+			int p4 = configDataTearlessGateItemInfo.Effects.get_Item(0);
+			ConfigDataTearlessGateEffectInfo configDataTearlessGateEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEffectInfo(p4);
+			if (!_0024mPe(configDataTearlessGateEffectInfo.Conditions, Grid2D.Null))
 			{
-				_1 = 12736;
+				p3 = 12736;
 				return false;
 			}
 			if (configDataTearlessGateEffectInfo.EffectType == TearlessGateItemEffectType.TearlessGateItemEffectType_Damage)
 			{
-				if (!_0024lLc(_1, configDataTearlessGateEffectInfo.P1, _1, out _1))
+				if (!_0024zmc(p1, configDataTearlessGateEffectInfo.P1, p2, out p3))
 				{
 					return false;
 				}
 			}
-			else if (configDataTearlessGateEffectInfo.EffectType == TearlessGateItemEffectType.TearlessGateItemEffectType_RandomDamage && !_0024lLc(_1, configDataTearlessGateEffectInfo.P3.get_Item(0), _1, out _1))
+			else if (configDataTearlessGateEffectInfo.EffectType == TearlessGateItemEffectType.TearlessGateItemEffectType_RandomDamage && !_0024zmc(p1, configDataTearlessGateEffectInfo.P3.get_Item(0), p2, out p3))
 			{
 				return false;
 			}
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	protected bool _0024iLc(int _1, Grid2D _1, out int _1)
+	protected bool _0024wmc(int p1, Grid2D p2, out int p3)
 	{
-		foreach (ConfigDataTearlessGateEffectInfo effectConf in ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1).EffectConfs)
+		foreach (ConfigDataTearlessGateEffectInfo effectConf in ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1).EffectConfs)
 		{
 			if (effectConf.EffectType != TearlessGateItemEffectType.TearlessGateItemEffectType_Event)
 			{
@@ -3432,36 +3429,36 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 			ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(effectConf.P1);
 			if (configDataTearlessGateEventInfo == null)
 			{
-				_1 = int.MinValue;
+				p3 = int.MinValue;
 				return false;
 			}
-			TearlessGateGameInfo tearlessGateGameInfo = _0024aPb._0024tIE();
+			TearlessGateGameInfo tearlessGateGameInfo = _0024XPb._0024JkE();
 			switch (configDataTearlessGateEventInfo.EventType)
 			{
 			case TearlessGateEventType.TearlessGateEventType_ChangeFabaoEnergy:
-				if (configDataTearlessGateEventInfo.Param1 > 0 && tearlessGateGameInfo.FabaoEnergy >= _0024slc())
+				if (configDataTearlessGateEventInfo.Param1 > 0 && tearlessGateGameInfo.FabaoEnergy >= _0024gmc())
 				{
-					_1 = 12784;
+					p3 = 12784;
 					return false;
 				}
 				break;
 			case TearlessGateEventType.TearlessGateEventType_ChangeFatigue:
 				if (configDataTearlessGateEventInfo.Param1 > 0 && tearlessGateGameInfo.FatigueValue >= tearlessGateGameInfo.MaxFatigueValue)
 				{
-					_1 = 12765;
+					p3 = 12765;
 					return false;
 				}
 				break;
 			}
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	protected void _0024ILc()
+	protected void _0024Wmc()
 	{
 		m_items.Clear();
-		foreach (BagItem item in m_compBagBase._0024khD<BagItem>(ItemType.ItemType_TearlessGateSecret))
+		foreach (BagItem item in m_compBagBase._0024miD<BagItem>(ItemType.ItemType_TearlessGateSecret))
 		{
 			if (item.m_count <= 0)
 			{
@@ -3469,74 +3466,74 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 			}
 			for (int i = 0; i < item.m_count; i++)
 			{
-				TearlessItem tearlessItem = _0024JLc(item.m_itemId);
+				TearlessItem tearlessItem = _0024Xmc(item.m_itemId);
 				if (tearlessItem == null)
 				{
 					break;
 				}
-				_0024ilc(tearlessItem._0024woe());
+				_0024wLc(tearlessItem._0024lPe());
 			}
 		}
 	}
 
-	protected void _0024jLc()
+	protected void _0024xmc()
 	{
-		m_compBagBase._0024qhD(ItemType.ItemType_TearlessGateSecret, GameFunctionType.GameFunctionType_TearlessGate);
+		m_compBagBase._0024siD(ItemType.ItemType_TearlessGateSecret, GameFunctionType.GameFunctionType_TearlessGate);
 		m_items.Clear();
 	}
 
-	protected TearlessItem _0024JLc(int _1)
+	protected TearlessItem _0024Xmc(int p1)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1) == null)
 		{
 			return null;
 		}
-		TearlessItem tearlessItem = new TearlessItem(_1, this);
+		TearlessItem tearlessItem = new TearlessItem(p1, this);
 		m_items.Add(tearlessItem);
 		return tearlessItem;
 	}
 
-	protected void _0024kLc(int _1, int _1)
+	protected void _0024ymc(int p1, int p2)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo == null)
 		{
 			return;
 		}
-		m_compBagBase._0024MhD(configDataItemInfo.ItemType, _1, _1, GameFunctionType.GameFunctionType_TearlessGate);
-		for (int i = 0; i < _1; i++)
+		m_compBagBase._0024OiD(configDataItemInfo.ItemType, p1, p2, GameFunctionType.GameFunctionType_TearlessGate);
+		for (int i = 0; i < p2; i++)
 		{
-			TearlessItem tearlessItem = m_items.Find((TearlessItem tearlessItem2) => tearlessItem2.Config.ID == _1);
+			TearlessItem tearlessItem = m_items.Find((TearlessItem tearlessItem2) => tearlessItem2.Config.ID == p1);
 			if (tearlessItem == null)
 			{
 				break;
 			}
 			m_items.Remove(tearlessItem);
-			foreach (ITearlessGateBuf item in tearlessItem._0024woe())
+			foreach (ITearlessGateBuf item in tearlessItem._0024lPe())
 			{
-				_0024Ilc(item);
+				_0024WLc(item);
 			}
 		}
 	}
 
-	protected int _0024KLc(int _1)
+	protected int _0024Ymc(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1)?.MaxCount ?? 0;
+		return ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1)?.MaxCount ?? 0;
 	}
 
-	protected bool _0024lLc(int _1, int _1, Grid2D _1, out int _1)
+	protected bool _0024zmc(int p1, int p2, Grid2D p3, out int p4)
 	{
-		ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(_1);
+		ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(p2);
 		if (configDataTearlessGateDamageInfo == null)
 		{
-			_1 = int.MinValue;
+			p4 = int.MinValue;
 			return false;
 		}
-		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1);
+		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1);
 		switch (configDataTearlessGateDamageInfo.SelectType)
 		{
 		case TearlessGateTargetSelectModeType.TearlessGateTargetSelectModeType_Specific:
-			if (!_0024xLc(_1, out _1))
+			if (!_0024lMc(p3, out p4))
 			{
 				return false;
 			}
@@ -3544,55 +3541,55 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		case TearlessGateTargetSelectModeType.TearlessGateTargetSelectModeType_NoSelect:
 		case TearlessGateTargetSelectModeType.TearlessGateTargetSelectModeType_Random:
 		case TearlessGateTargetSelectModeType.TearlessGateTargetSelectModeType_EveryTimeRandom:
-			if (Grid2D._0024Bfb(_1, Grid2D.Null))
+			if (Grid2D._0024HFb(p3, Grid2D.Null))
 			{
-				_1 = int.MinValue;
+				p4 = int.MinValue;
 				return false;
 			}
-			if (_0024DOe().Count == 0)
+			if (_0024SPe().Count == 0)
 			{
-				_1 = 12737;
+				p4 = 12737;
 				return false;
 			}
 			break;
 		case TearlessGateTargetSelectModeType.TearlessGateTargetSelectModeType_Grid:
-			if (configDataTearlessGateItemInfo.IsMustHit && _0024eOe(configDataTearlessGateDamageInfo.DamageFormType, _1).Count == 0)
+			if (configDataTearlessGateItemInfo.IsMustHit && _0024tPe(configDataTearlessGateDamageInfo.DamageFormType, p3).Count == 0)
 			{
-				_1 = 12737;
+				p4 = 12737;
 				return false;
 			}
 			break;
 		default:
-			_1 = int.MinValue;
+			p4 = int.MinValue;
 			return false;
 		}
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	protected void _0024LLc(IEnumerable<int> _1, TearlessGateItemType _1, ref List<int> _1, ref List<int> _1)
+	protected void _0024Zmc(IEnumerable<int> p1, TearlessGateItemType p2, ref List<int> p3, ref List<int> p4)
 	{
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			_0024MLc(item, _1, ref _1, ref _1);
+			_0024AMc(item, p2, ref p3, ref p4);
 		}
 	}
 
-	protected void _0024mLc(IEnumerable<BagItem> _1, TearlessGateItemType _1, ref List<int> _1, ref List<int> _1)
+	protected void _0024aMc(IEnumerable<BagItem> p1, TearlessGateItemType p2, ref List<int> p3, ref List<int> p4)
 	{
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p1)
 		{
 			for (int i = 0; i < item.m_count; i++)
 			{
-				_0024MLc(item.m_itemId, _1, ref _1, ref _1);
+				_0024AMc(item.m_itemId, p2, ref p3, ref p4);
 			}
 		}
 	}
 
-	protected void _0024MLc(int _1, TearlessGateItemType _1, ref List<int> _1, ref List<int> _1)
+	protected void _0024AMc(int p1, TearlessGateItemType p2, ref List<int> p3, ref List<int> p4)
 	{
-		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1);
-		if (configDataTearlessGateItemInfo == null || configDataTearlessGateItemInfo.ItemType != _1)
+		ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1);
+		if (configDataTearlessGateItemInfo == null || configDataTearlessGateItemInfo.ItemType != p2)
 		{
 			return;
 		}
@@ -3600,36 +3597,36 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		{
 			if (effectConf.EffectType == TearlessGateItemEffectType.TearlessGateItemEffectType_Assist && ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(effectConf.P1) != null)
 			{
-				int p = effectConf.P2;
-				if (p == 1 || p == 3)
+				int p5 = effectConf.P2;
+				if (p5 == 1 || p5 == 3)
 				{
-					_1.Add(effectConf.P1);
+					p3.Add(effectConf.P1);
 				}
-				if (p == 2 || p == 3)
+				if (p5 == 2 || p5 == 3)
 				{
-					_1.Add(effectConf.P1);
+					p4.Add(effectConf.P1);
 				}
 			}
 		}
 	}
 
-	protected virtual void _0024bOe()
+	protected virtual void _0024qPe()
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
-		foreach (BagItem item in m_compBagBase._0024khD<BagItem>(ItemType.ItemType_TearlessGateSecret))
+		foreach (BagItem item in m_compBagBase._0024miD<BagItem>(ItemType.ItemType_TearlessGateSecret))
 		{
 			ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(item.m_itemId);
 			if (configDataTearlessGateItemInfo == null)
 			{
 				continue;
 			}
-			int num = _0024KLc(item.m_itemId);
+			int num = _0024Ymc(item.m_itemId);
 			if (num == 0 || item.m_count <= num)
 			{
 				continue;
 			}
 			int num2 = item.m_count - num;
-			_0024kLc(item.m_itemId, num2);
+			_0024ymc(item.m_itemId, num2);
 			foreach (ItemInfo recycleExchangeItem in configDataTearlessGateItemInfo.RecycleExchangeItems)
 			{
 				ItemInfo itemInfo = recycleExchangeItem.Copy();
@@ -3637,30 +3634,30 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 				list.Add(itemInfo);
 			}
 		}
-		_0024BOe(list);
+		_0024QPe(list);
 	}
 
-	protected virtual void _0024BOe(IEnumerable<ItemInfo> _1)
+	protected virtual void _0024QPe(IEnumerable<ItemInfo> p1)
 	{
 	}
 
-	protected bool _0024nLc()
+	protected bool _0024bMc()
 	{
-		return _0024jlc(TearlessGateBufFuncType.TearlessGateBufFuncType_BanActiveItem);
+		return _0024xLc(TearlessGateBufFuncType.TearlessGateBufFuncType_BanActiveItem);
 	}
 
-	protected bool _0024NLc()
+	protected bool _0024BMc()
 	{
-		return _0024jlc(TearlessGateBufFuncType.TearlessGateBufFuncType_BanBattleActiveItem);
+		return _0024xLc(TearlessGateBufFuncType.TearlessGateBufFuncType_BanBattleActiveItem);
 	}
 
-	private int _0024oLc(params TearlessGateItemType[] _1)
+	private int _0024cMc(params TearlessGateItemType[] p1)
 	{
 		int num = 0;
-		foreach (BagItem item in m_compBagBase._0024khD<BagItem>(ItemType.ItemType_TearlessGateSecret))
+		foreach (BagItem item in m_compBagBase._0024miD<BagItem>(ItemType.ItemType_TearlessGateSecret))
 		{
 			ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(item.m_itemId);
-			if (configDataTearlessGateItemInfo != null && _1.Contains(configDataTearlessGateItemInfo.ItemType))
+			if (configDataTearlessGateItemInfo != null && p1.Contains(configDataTearlessGateItemInfo.ItemType))
 			{
 				num += item.m_count;
 			}
@@ -3668,176 +3665,176 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return num;
 	}
 
-	private bool _0024OLc(TearlessGateItemType _1)
+	private bool _0024CMc(TearlessGateItemType p1)
 	{
-		if (_1 == TearlessGateItemType.TearlessGateItemType_Active || _1 == TearlessGateItemType.TearlessGateItemType_FaBaoActive || _1 == TearlessGateItemType.TearlessGateItemType_MissionActive)
+		if (p1 == TearlessGateItemType.TearlessGateItemType_Active || p1 == TearlessGateItemType.TearlessGateItemType_FaBaoActive || p1 == TearlessGateItemType.TearlessGateItemType_MissionActive)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	protected void _0024pLc(BagItem _1)
+	protected void _0024dMc(BagItem p1)
 	{
-		if (_0024aPb._0024tIE() == null || _1.ItemConfig.ItemType != ItemType.ItemType_TearlessGateSecret)
+		if (_0024XPb._0024JkE() == null || p1.ItemConfig.ItemType != ItemType.ItemType_TearlessGateSecret)
 		{
 			return;
 		}
-		for (int i = 0; i < _1.m_count; i++)
+		for (int i = 0; i < p1.m_count; i++)
 		{
-			TearlessItem tearlessItem = _0024JLc(_1.m_itemId);
+			TearlessItem tearlessItem = _0024Xmc(p1.m_itemId);
 			if (tearlessItem == null)
 			{
 				break;
 			}
-			_0024ilc(tearlessItem._0024woe());
+			_0024wLc(tearlessItem._0024lPe());
 		}
-		_0024aPb._0024sjE(TearlessGateStatType.AddItem, _1.m_itemId, _1.m_count);
+		_0024XPb._0024IKE(TearlessGateStatType.AddItem, p1.m_itemId, p1.m_count);
 	}
 
-	public int _0024cOe(int _1)
+	public int _0024rPe(int p1)
 	{
-		return m_compBagBase._0024jhD<BagItem>(ItemType.ItemType_TearlessGateSecret, _1)?.m_count ?? 0;
+		return m_compBagBase._0024liD<BagItem>(ItemType.ItemType_TearlessGateSecret, p1)?.m_count ?? 0;
 	}
 
-	public int _0024COe()
+	public int _0024RPe()
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateFishCoin);
-		return _0024cOe(configDataConfigableConstInt);
+		return _0024rPe(configDataConfigableConstInt);
 	}
 
-	protected void _0024PLc()
+	protected void _0024DMc()
 	{
-		if (_0024aPb._0024tIE() != null)
+		if (_0024XPb._0024JkE() != null)
 		{
-			_0024qLc(_0024aPb._0024IjE());
+			_0024eMc(_0024XPb._0024zkE());
 		}
 	}
 
-	protected void _0024qLc(TearlessGateGridInfo[,] _1)
+	protected void _0024eMc(TearlessGateGridInfo[,] p1)
 	{
-		int upperBound = _1.GetUpperBound(0);
-		int upperBound2 = _1.GetUpperBound(1);
-		for (int i = _1.GetLowerBound(0); i <= upperBound; i++)
+		int upperBound = p1.GetUpperBound(0);
+		int upperBound2 = p1.GetUpperBound(1);
+		for (int i = p1.GetLowerBound(0); i <= upperBound; i++)
 		{
-			for (int j = _1.GetLowerBound(1); j <= upperBound2; j++)
+			for (int j = p1.GetLowerBound(1); j <= upperBound2; j++)
 			{
-				if (_1[i, j] is TearlessGateBattleGridInfo tearlessGateBattleGridInfo)
+				if (p1[i, j] is TearlessGateBattleGridInfo p2)
 				{
-					_0024RLc(tearlessGateBattleGridInfo);
+					_0024FMc(p2);
 				}
 			}
 		}
 	}
 
-	protected void _0024QLc()
+	protected void _0024EMc()
 	{
 		m_monsters.Clear();
 		m_levelToMonstersCache.Clear();
 	}
 
-	protected TearlessGateBattleGridInfo _0024rLc(int _1, Grid2D _1)
+	protected TearlessGateBattleGridInfo _0024fMc(int p1, Grid2D p2)
 	{
-		ConfigDataTearlessGateBattleEventInfo configDataTearlessGateBattleEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateBattleEventInfo(_1);
+		ConfigDataTearlessGateBattleEventInfo configDataTearlessGateBattleEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateBattleEventInfo(p1);
 		TearlessGateBattleGridInfo tearlessGateBattleGridInfo = new TearlessGateBattleGridInfo
 		{
 			GridType = TearlessGateGridType.Battle,
-			Pos = _1
+			Pos = p2
 		};
 		tearlessGateBattleGridInfo.MonsterId = configDataTearlessGateBattleEventInfo.ID;
 		tearlessGateBattleGridInfo.MaxHp = configDataTearlessGateBattleEventInfo.MonsterHp;
 		tearlessGateBattleGridInfo.Hp = tearlessGateBattleGridInfo.MaxHp;
 		tearlessGateBattleGridInfo.BufIds.AddRange(configDataTearlessGateBattleEventInfo.Bufs);
-		int num = Math.Max(0, _0024aPb._0024YIE());
-		ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo = _0024ULc(configDataTearlessGateBattleEventInfo.MonsterType);
+		int num = Math.Max(0, _0024XPb._0024pkE());
+		ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo = _0024IMc(configDataTearlessGateBattleEventInfo.MonsterType);
 		if (configDataTearlessGateFacultyEffectInfo != null && configDataTearlessGateFacultyEffectInfo.P1 >= num)
 		{
-			tearlessGateBattleGridInfo._0024AMb(TearlessGateGridFlag.CanSkip);
+			tearlessGateBattleGridInfo._0024Gnb(TearlessGateGridFlag.CanSkip);
 		}
-		_0024RLc(tearlessGateBattleGridInfo);
+		_0024FMc(tearlessGateBattleGridInfo);
 		return tearlessGateBattleGridInfo;
 	}
 
-	protected TearlessGateMonster _0024RLc(TearlessGateBattleGridInfo _1)
+	protected TearlessGateMonster _0024FMc(TearlessGateBattleGridInfo p1)
 	{
-		TearlessGateMonster tearlessGateMonster = new TearlessGateMonster(_1, this);
-		m_monsters.set_Item(_1.Pos, tearlessGateMonster);
+		TearlessGateMonster tearlessGateMonster = new TearlessGateMonster(p1, this);
+		m_monsters.set_Item(p1.Pos, tearlessGateMonster);
 		return tearlessGateMonster;
 	}
 
-	public TearlessGateMonster _0024jce(Grid2D _1)
+	public TearlessGateMonster _0024lde(Grid2D p1)
 	{
-		return _0024dOe(_1);
+		return _0024sPe(p1);
 	}
 
-	public TearlessGateMonster _0024dOe(Grid2D _1)
+	public TearlessGateMonster _0024sPe(Grid2D p1)
 	{
 		TearlessGateMonster value = null;
-		if (_0024sLc().TryGetValue(_1, out value))
+		if (_0024gMc().TryGetValue(p1, out value))
 		{
 			return value;
 		}
 		return null;
 	}
 
-	public Dictionary<Grid2D, TearlessGateMonster> _0024sLc()
+	public Dictionary<Grid2D, TearlessGateMonster> _0024gMc()
 	{
-		_0024ZLc();
+		_0024NMc();
 		return m_monsters;
 	}
 
-	public Dictionary<Grid2D, TearlessGateMonster> _0024SLc()
+	public Dictionary<Grid2D, TearlessGateMonster> _0024GMc()
 	{
-		return new Dictionary<Grid2D, TearlessGateMonster>(_0024sLc());
+		return new Dictionary<Grid2D, TearlessGateMonster>(_0024gMc());
 	}
 
-	private IEnumerable<TearlessGateMonster> _0024tLc()
+	private IEnumerable<TearlessGateMonster> _0024hMc()
 	{
-		foreach (KeyValuePair<Grid2D, TearlessGateMonster> item in _0024sLc())
+		foreach (KeyValuePair<Grid2D, TearlessGateMonster> item in _0024gMc())
 		{
-			if (item.Value._0024Bnc()._0024Qid())
+			if (item.Value._0024PNc()._0024Sjd())
 			{
 				yield return item.Value;
 			}
 		}
 	}
 
-	protected void _0024TLc(int _1, int _1)
+	protected void _0024HMc(int p1, int p2)
 	{
-		if (_1 < 0 || _1 < 0 || _1 == _1)
+		if (p1 < 0 || p2 < 0 || p1 == p2)
 		{
 			return;
 		}
-		m_levelToMonstersCache.set_Item(_1, m_monsters);
+		m_levelToMonstersCache.set_Item(p1, m_monsters);
 		Dictionary<Grid2D, TearlessGateMonster> value = null;
-		if (m_levelToMonstersCache.TryGetValue(_1, out value))
+		if (m_levelToMonstersCache.TryGetValue(p2, out value))
 		{
 			m_monsters = value;
 			return;
 		}
 		m_monsters = new Dictionary<Grid2D, TearlessGateMonster>();
-		TearlessGateLevelInfo tearlessGateLevelInfo = _0024aPb._0024VIE(_1);
+		TearlessGateLevelInfo tearlessGateLevelInfo = _0024XPb._0024mkE(p2);
 		if (tearlessGateLevelInfo != null)
 		{
-			_0024qLc(tearlessGateLevelInfo.GridInfos);
+			_0024eMc(tearlessGateLevelInfo.GridInfos);
 		}
 	}
 
-	protected void _0024uLc(TearlessGateStageType _1)
+	protected void _0024iMc(TearlessGateStageType p1)
 	{
-		foreach (TearlessGateMonster value in _0024SLc().Values)
+		foreach (TearlessGateMonster value in _0024GMc().Values)
 		{
-			value._0024Gnc(_1);
+			value._0024UNc(p1);
 		}
 	}
 
-	public List<Grid2D> _0024DOe()
+	public List<Grid2D> _0024SPe()
 	{
 		List<Grid2D> list = new List<Grid2D>();
-		TearlessGateGridInfo[,] array = _0024aOe();
+		TearlessGateGridInfo[,] array = _0024pPe();
 		foreach (TearlessGateGridInfo tearlessGateGridInfo in array)
 		{
-			if (_0024GOe(tearlessGateGridInfo.Pos))
+			if (_0024VPe(tearlessGateGridInfo.Pos))
 			{
 				list.Add(tearlessGateGridInfo.Pos);
 			}
@@ -3845,14 +3842,14 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return list;
 	}
 
-	public List<TearlessGateBattleGridInfo> _0024eOe(SkillFormType _1, Grid2D _1)
+	public List<TearlessGateBattleGridInfo> _0024tPe(SkillFormType p1, Grid2D p2)
 	{
 		List<TearlessGateBattleGridInfo> list = new List<TearlessGateBattleGridInfo>();
-		TearlessGateGridInfo tearlessGateGridInfo = _0024ZBe(_1);
-		ListUsePool<TearlessGateGridInfo> listUsePool = SkillFormHelper._0024by(this, tearlessGateGridInfo, _1);
+		TearlessGateGridInfo p3 = _0024Bde(p2);
+		ListUsePool<TearlessGateGridInfo> listUsePool = SkillFormHelper._0024Dy(this, p3, p1);
 		foreach (TearlessGateGridInfo item in listUsePool)
 		{
-			if (item is TearlessGateBattleGridInfo tearlessGateBattleGridInfo && _0024GOe(tearlessGateBattleGridInfo.Pos))
+			if (item is TearlessGateBattleGridInfo tearlessGateBattleGridInfo && _0024VPe(tearlessGateBattleGridInfo.Pos))
 			{
 				list.Add(tearlessGateBattleGridInfo);
 			}
@@ -3861,9 +3858,9 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return list;
 	}
 
-	protected ConfigDataTearlessGateFacultyEffectInfo _0024ULc(TearlessGateMonsterType _1)
+	protected ConfigDataTearlessGateFacultyEffectInfo _0024IMc(TearlessGateMonsterType p1)
 	{
-		IEnumerable<ConfigDataTearlessGateFacultyEffectInfo> enumerable = ((_1 != TearlessGateMonsterType.TearlessGateMonsterType_Boss && _1 != TearlessGateMonsterType.TearlessGateMonsterType_Elite) ? _0024AOe(TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_SkipNormalMonster) : _0024AOe(TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_SkipBossMonster));
+		IEnumerable<ConfigDataTearlessGateFacultyEffectInfo> enumerable = ((p1 != TearlessGateMonsterType.TearlessGateMonsterType_Boss && p1 != TearlessGateMonsterType.TearlessGateMonsterType_Elite) ? _0024PPe(TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_SkipNormalMonster) : _0024PPe(TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_SkipBossMonster));
 		int num = 0;
 		ConfigDataTearlessGateFacultyEffectInfo result = null;
 		foreach (ConfigDataTearlessGateFacultyEffectInfo item in enumerable)
@@ -3877,26 +3874,26 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return result;
 	}
 
-	protected void _0024vLc(Grid2D _1)
+	protected void _0024jMc(Grid2D p1)
 	{
-		if (_0024ZBe(_1) is TearlessGateBattleGridInfo tearlessGateBattleGridInfo)
+		if (_0024Bde(p1) is TearlessGateBattleGridInfo p2)
 		{
-			_0024EOe(tearlessGateBattleGridInfo);
+			_0024TPe(p2);
 		}
 	}
 
-	protected virtual void _0024EOe(TearlessGateBattleGridInfo _1)
+	protected virtual void _0024TPe(TearlessGateBattleGridInfo p1)
 	{
-		_0024FOe(_1);
-		_0024Uoe(TearlessGateStageType.TearlessGateStageType_MonsterDeadAfter);
+		_0024UPe(p1);
+		_0024JPe(TearlessGateStageType.TearlessGateStageType_MonsterDeadAfter);
 	}
 
-	protected void _0024VLc(List<Grid2D> _1)
+	protected void _0024JMc(List<Grid2D> p1)
 	{
 		List<TearlessGateBattleGridInfo> list = null;
-		foreach (Grid2D item in _1)
+		foreach (Grid2D item in p1)
 		{
-			if (_0024ZBe(item) is TearlessGateBattleGridInfo tearlessGateBattleGridInfo && !tearlessGateBattleGridInfo._0024aMb())
+			if (_0024Bde(item) is TearlessGateBattleGridInfo tearlessGateBattleGridInfo && !tearlessGateBattleGridInfo._0024gnb())
 			{
 				if (list == null)
 				{
@@ -3907,115 +3904,115 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		}
 		if (list != null)
 		{
-			_0024fOe(list);
+			_0024uPe(list);
 		}
 	}
 
-	public virtual void _0024fOe(List<TearlessGateBattleGridInfo> _1)
+	public virtual void _0024uPe(List<TearlessGateBattleGridInfo> p1)
 	{
 		bool flag = false;
-		foreach (TearlessGateBattleGridInfo item in _1)
+		foreach (TearlessGateBattleGridInfo item in p1)
 		{
-			if (item._0024BMb() && !item._0024aMb())
+			if (item._0024Hnb() && !item._0024gnb())
 			{
 				flag = true;
-				_0024FOe(item);
+				_0024UPe(item);
 			}
 		}
 		if (flag)
 		{
-			_0024Uoe(TearlessGateStageType.TearlessGateStageType_MonsterDeadAfter);
+			_0024JPe(TearlessGateStageType.TearlessGateStageType_MonsterDeadAfter);
 		}
 	}
 
-	protected virtual void _0024FOe(TearlessGateBattleGridInfo _1)
+	protected virtual void _0024UPe(TearlessGateBattleGridInfo p1)
 	{
-		_0024Dlc();
+		_0024RLc();
 	}
 
-	public void _0024gOe(List<Grid2D> _1)
+	public void _0024vPe(List<Grid2D> p1)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return;
 		}
-		TearlessGateDamageUnitResultInfo _2 = new TearlessGateDamageUnitResultInfo();
-		foreach (Grid2D item in _1)
+		TearlessGateDamageUnitResultInfo p2 = new TearlessGateDamageUnitResultInfo();
+		foreach (Grid2D item in p1)
 		{
-			_0024WLc(item, ref _2);
+			_0024KMc(item, ref p2);
 		}
-		_0024ZNe(_2);
-		_0024VLc(_1);
+		_0024Ope(p2);
+		_0024JMc(p1);
 	}
 
-	protected void _0024wLc(Grid2D _1)
+	protected void _0024kMc(Grid2D p1)
 	{
-		TearlessGateDamageUnitResultInfo _2 = new TearlessGateDamageUnitResultInfo();
-		_0024WLc(_1, ref _2);
-		_0024ZNe(_2);
-		_0024vLc(_1);
+		TearlessGateDamageUnitResultInfo p2 = new TearlessGateDamageUnitResultInfo();
+		_0024KMc(p1, ref p2);
+		_0024Ope(p2);
+		_0024jMc(p1);
 	}
 
-	private void _0024WLc(Grid2D _1, ref TearlessGateDamageUnitResultInfo _1)
+	private void _0024KMc(Grid2D p1, ref TearlessGateDamageUnitResultInfo p2)
 	{
-		TearlessGateMonster tearlessGateMonster = _0024dOe(_1);
-		if (tearlessGateMonster != null && !tearlessGateMonster._0024Cnc() && !tearlessGateMonster._0024Bnc()._0024aMb())
+		TearlessGateMonster tearlessGateMonster = _0024sPe(p1);
+		if (tearlessGateMonster != null && !tearlessGateMonster._0024QNc() && !tearlessGateMonster._0024PNc()._0024gnb())
 		{
-			TearlessGateDamageViewInfo item = TearlessGateHelper._0024LMb(_0024olc(tearlessGateMonster._0024Bnc().Hp, 0, _1), tearlessGateMonster._0024Bnc());
-			_1.DamageViewInfos.Add(item);
+			TearlessGateDamageViewInfo item = TearlessGateHelper._0024Rnb(_0024cmc(tearlessGateMonster._0024PNc().Hp, 0, p1), tearlessGateMonster._0024PNc());
+			p2.DamageViewInfos.Add(item);
 		}
 	}
 
-	protected bool _0024xLc(Grid2D _1, out int _1)
+	protected bool _0024lMc(Grid2D p1, out int p2)
 	{
-		TearlessGateMonster tearlessGateMonster = _0024dOe(_1);
+		TearlessGateMonster tearlessGateMonster = _0024sPe(p1);
 		if (tearlessGateMonster == null)
 		{
-			_1 = 12733;
+			p2 = 12733;
 			return false;
 		}
-		return _0024XLc(tearlessGateMonster, out _1);
+		return _0024LMc(tearlessGateMonster, out p2);
 	}
 
-	protected bool _0024XLc(TearlessGateMonster _1, out int _1)
+	protected bool _0024LMc(TearlessGateMonster p1, out int p2)
 	{
-		if (!_0024yLc(_1))
+		if (!_0024mMc(p1))
 		{
-			_1 = 12734;
+			p2 = 12734;
 			return false;
 		}
-		List<TearlessGateMonster> list = _0024YLc();
-		if (list != null && !list.Contains(_1))
+		List<TearlessGateMonster> list = _0024MMc();
+		if (list != null && !list.Contains(p1))
 		{
-			_1 = 12735;
+			p2 = 12735;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024GOe(Grid2D _1)
+	public bool _0024VPe(Grid2D p1)
 	{
-		TearlessGateMonster tearlessGateMonster = _0024dOe(_1);
+		TearlessGateMonster tearlessGateMonster = _0024sPe(p1);
 		if (tearlessGateMonster == null)
 		{
 			return false;
 		}
-		return _0024yLc(tearlessGateMonster);
+		return _0024mMc(tearlessGateMonster);
 	}
 
-	protected bool _0024yLc(TearlessGateMonster _1)
+	protected bool _0024mMc(TearlessGateMonster p1)
 	{
-		return _1._0024inc();
+		return p1._0024wNc();
 	}
 
-	protected List<TearlessGateMonster> _0024YLc()
+	protected List<TearlessGateMonster> _0024MMc()
 	{
 		List<TearlessGateMonster> list = null;
-		foreach (KeyValuePair<Grid2D, TearlessGateMonster> item in _0024sLc())
+		foreach (KeyValuePair<Grid2D, TearlessGateMonster> item in _0024gMc())
 		{
 			TearlessGateMonster value = item.Value;
-			if (!value._0024Cnc() && _0024yLc(value) && value._0024gnc(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_Mock))
+			if (!value._0024QNc() && _0024mMc(value) && value._0024uNc(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_Mock))
 			{
 				if (list == null)
 				{
@@ -4027,69 +4024,69 @@ public class GamePlayerCompTearlessGateBase : GamePlayerCompBase, IGamePlayerCom
 		return list;
 	}
 
-	protected void _0024zLc(Grid2D _1)
+	protected void _0024nMc(Grid2D p1)
 	{
-		if (_0024dOe(_1) == null)
+		if (_0024sPe(p1) == null)
 		{
 			return;
 		}
-		foreach (KeyValuePair<Grid2D, TearlessGateMonster> item in _0024sLc())
+		foreach (KeyValuePair<Grid2D, TearlessGateMonster> item in _0024gMc())
 		{
-			if (!Grid2D._0024bfb(item.Value._0024Bnc().Pos, _1))
+			if (!Grid2D._0024hFb(item.Value._0024PNc().Pos, p1))
 			{
-				item.Value._0024Hnc(_1);
+				item.Value._0024VNc(p1);
 			}
 		}
 	}
 
-	public void _0024hOe(Grid2D _1, int _1)
+	public void _0024wPe(Grid2D p1, int p2)
 	{
-		_0024aPb._0024zjE(_1, _1);
+		_0024XPb._0024PKE(p1, p2);
 	}
 
-	public void _0024HOe(Grid2D _1, int _1)
+	public void _0024WPe(Grid2D p1, int p2)
 	{
-		_0024aPb._0024ZjE(_1, _1);
+		_0024XPb._0024qKE(p1, p2);
 	}
 
-	private void _0024ZLc()
+	private void _0024NMc()
 	{
-		TearlessGateGridInfo[,] array = _0024aPb._0024IjE();
+		TearlessGateGridInfo[,] array = _0024XPb._0024zkE();
 		foreach (TearlessGateGridInfo tearlessGateGridInfo in array)
 		{
 			if (tearlessGateGridInfo is TearlessGateBattleGridInfo tearlessGateBattleGridInfo)
 			{
 				TearlessGateMonster value = null;
-				if (!m_monsters.TryGetValue(tearlessGateGridInfo.Pos, out value) || value._0024Bnc() != tearlessGateBattleGridInfo)
+				if (!m_monsters.TryGetValue(tearlessGateGridInfo.Pos, out value) || value._0024PNc() != tearlessGateBattleGridInfo)
 				{
-					_0024RLc(tearlessGateBattleGridInfo);
+					_0024FMc(tearlessGateBattleGridInfo);
 				}
 			}
 		}
 	}
 
-	protected void _0024amc()
+	protected void _0024oMc()
 	{
-		m_propertiesCalculaterPool = PropertiesCalculaterPoolManager.Instance._0024Rw(PropertiesCalculaterType.PropertiesCalculaterType_NoCache, _1: true);
-		m_propertiesCalculater = m_propertiesCalculaterPool._0024ppC() as PropertiesCalculater;
+		m_propertiesCalculaterPool = PropertiesCalculaterPoolManager.Instance._0024tw(PropertiesCalculaterType.PropertiesCalculaterType_NoCache, p2: true);
+		m_propertiesCalculater = m_propertiesCalculaterPool._0024NqC() as PropertiesCalculater;
 	}
 
-	protected void _0024Amc(IPropertiesProvider _1)
+	protected void _0024OMc(IPropertiesProvider p1)
 	{
-		m_propertiesCalculater._0024Lw(_1);
+		m_propertiesCalculater._0024nw(p1);
 	}
 
-	protected void _0024bmc(IPropertiesProvider _1)
+	protected void _0024pMc(IPropertiesProvider p1)
 	{
-		m_propertiesCalculater._0024mw(_1);
+		m_propertiesCalculater._0024Nw(p1);
 	}
 
-	public Fix64 _0024iOe(PropertiesId _1)
+	public Fix64 _0024xPe(PropertiesId p1)
 	{
-		return m_propertiesCalculater._0024qFC(_1);
+		return m_propertiesCalculater._0024LGC(p1);
 	}
 
-	public IPropertiesCalculaterPool _0024IOe()
+	public IPropertiesCalculaterPool _0024XPe()
 	{
 		return m_propertiesCalculaterPool;
 	}

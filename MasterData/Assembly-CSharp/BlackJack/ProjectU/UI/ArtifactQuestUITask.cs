@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ArtifactQuestUITask(string _1) : UITask(typeof(ArtifactQuestUITask).Name)
+public sealed class ArtifactQuestUITask(string p1) : UITask(typeof(ArtifactQuestUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -43,11 +43,11 @@ public sealed class ArtifactQuestUITask(string _1) : UITask(typeof(ArtifactQuest
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ArtifactQuestUITask StartUITask(UIIntent _1, int _1, Action _1 = null)
+	public static ArtifactQuestUITask StartUITask(UIIntent p1, int p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ArtifactQuestUITask).Name);
-		uIIntentReturnable.SetParam("CharId", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is ArtifactQuestUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(ArtifactQuestUITask).Name);
+		uIIntentReturnable.SetParam("CharId", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) is ArtifactQuestUITask result))
 		{
 			Debug.LogError("start ArtifactQuestUITask error! ");
 			return null;
@@ -55,10 +55,10 @@ public sealed class ArtifactQuestUITask(string _1) : UITask(typeof(ArtifactQuest
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -71,10 +71,10 @@ public sealed class ArtifactQuestUITask(string _1) : UITask(typeof(ArtifactQuest
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -146,26 +146,26 @@ public sealed class ArtifactQuestUITask(string _1) : UITask(typeof(ArtifactQuest
 	{
 	}
 
-	private void OnCloseCb(UIControllerBase _1)
+	private void OnCloseCb(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnEventOnItemClick(LBStaticActorProcessingAchievement _1)
+	private void OnEventOnItemClick(LBStaticActorProcessingAchievement p1)
 	{
 		UIIntent uIIntent = ((m_currIntent is UIIntentReturnable uIIntentReturnable) ? uIIntentReturnable.PrevTaskIntent : null);
-		switch (_1._0024CKd().CompleteType)
+		switch (p1._0024ELd().CompleteType)
 		{
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_DivineWeaponBattlerComplete:
-			ShowBattlePanel(_1);
+			ShowBattlePanel(p1);
 			return;
 		case CharacterAchievementCompleteType.CharacterAchievementCompleteType_DivineWeaponDialogComplete:
-			DialogUITask.StartDialogUITask(_1._0024CKd().P1, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(p1._0024ELd().P1, DialogCallType.Normal, (int num) =>
 			{
-				DialogEnd(_1);
+				DialogEnd(p1);
 			});
 			return;
 		}
@@ -173,9 +173,9 @@ public sealed class ArtifactQuestUITask(string _1) : UITask(typeof(ArtifactQuest
 		{
 			m_prevIntent = uIIntent
 		};
-		windowJumpIntent.PushParam(_1._0024CKd().GoToFunctionP1);
-		windowJumpIntent.PushParam(_1._0024CKd().GoToFunctionP2);
-		if (WindowJump.JumpTo(_1._0024CKd().GoToFunction, windowJumpIntent, true))
+		windowJumpIntent.PushParam(p1._0024ELd().GoToFunctionP1);
+		windowJumpIntent.PushParam(p1._0024ELd().GoToFunctionP2);
+		if (WindowJump.JumpTo(p1._0024ELd().GoToFunction, windowJumpIntent, p3: true))
 		{
 			if (uIIntent != null)
 			{
@@ -185,47 +185,47 @@ public sealed class ArtifactQuestUITask(string _1) : UITask(typeof(ArtifactQuest
 		}
 	}
 
-	private void OnReceiveQuestReward(LBStaticActorProcessingAchievement _1)
+	private void OnReceiveQuestReward(LBStaticActorProcessingAchievement p1)
 	{
-		DestinyCharacterGetAchieveRwdNetTask destinyCharacterGetAchieveRwdNetTask = new DestinyCharacterGetAchieveRwdNetTask(m_charId, _1._0024CKd().ID);
-		destinyCharacterGetAchieveRwdNetTask.EventOnStop += delegate
+		DestinyCharacterGetAchieveRwdNetTask destinyCharacterGetAchieveRwdNetTask = new DestinyCharacterGetAchieveRwdNetTask(m_charId, p1._0024ELd().ID);
+		destinyCharacterGetAchieveRwdNetTask.EventOnStop += (Task task) =>
 		{
 		};
 		destinyCharacterGetAchieveRwdNetTask.Start();
 		destinyCharacterGetAchieveRwdNetTask.EventOnGetAchieveRwdAck = OnGetRewardAck;
 	}
 
-	private void OnGetRewardAck(int _1, int _1, int _1, List<BagItem> _1)
+	private void OnGetRewardAck(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			StartUpdatePipeLine();
-			Singleton<EventManager>.Instance._0024vNb(EventID.DivineWeapon_Quest_Complete);
-			if (_1 != null && _1.Count != 0)
+			Singleton<EventManager>.Instance._0024bOb(EventID.DivineWeapon_Quest_Complete);
+			if (p4 != null && p4.Count != 0)
 			{
 				m_showItems.Clear();
-				m_showItems.AddRange(_1);
+				m_showItems.AddRange(p4);
 				ShowRewardUITask.StartUITask(m_showItems);
 			}
 		}
 		else
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 		}
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_charId = _1.GetStructParam<int>("CharId");
+			m_charId = p1.GetStructParam<int>("CharId");
 		}
 	}
 
-	private void StartDivineWeaponAchievementNetTask(LBStaticActorProcessingAchievement _1)
+	private void StartDivineWeaponAchievementNetTask(LBStaticActorProcessingAchievement p1)
 	{
-		ConfigDataCharacterAchievementInfo conf = _1._0024CKd();
-		DivineWeaponAchievementNetTask divineWeaponAchievementNetTask = new DivineWeaponAchievementNetTask(m_charId, _1._0024CKd().ID);
+		ConfigDataCharacterAchievementInfo conf = p1._0024ELd();
+		DivineWeaponAchievementNetTask divineWeaponAchievementNetTask = new DivineWeaponAchievementNetTask(m_charId, p1._0024ELd().ID);
 		divineWeaponAchievementNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is DivineWeaponAchievementNetTask { IsNetworkError: false } divineWeaponAchievementNetTask2)
@@ -254,37 +254,37 @@ public sealed class ArtifactQuestUITask(string _1) : UITask(typeof(ArtifactQuest
 		divineWeaponAchievementNetTask.Start();
 	}
 
-	private void DialogEnd(LBStaticActorProcessingAchievement _1)
+	private void DialogEnd(LBStaticActorProcessingAchievement p1)
 	{
-		StartDivineWeaponAchievementNetTask(_1);
+		StartDivineWeaponAchievementNetTask(p1);
 	}
 
-	private void ShowBattlePanel(LBStaticActorProcessingAchievement _1)
+	private void ShowBattlePanel(LBStaticActorProcessingAchievement p1)
 	{
-		ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = _1._0024CKd();
+		ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = p1._0024ELd();
 		ConfigDataDivineWeaponBattleInfo configDataDivineWeaponBattleInfo = ConfigDataLoader.Instance.GetConfigDataDivineWeaponBattleInfo(configDataCharacterAchievementInfo.P1);
 		LevelEnterUITask.StartTask(new EnterLevelInfo
 		{
-			m_levelName = ConfigDataUtils._0024MGb(configDataDivineWeaponBattleInfo.NameStrKey),
-			m_levelDesc = ConfigDataUtils._0024MGb(configDataDivineWeaponBattleInfo.DescStrKey),
+			m_levelName = ConfigDataUtils._0024Shb(configDataDivineWeaponBattleInfo.NameStrKey),
+			m_levelDesc = ConfigDataUtils._0024Shb(configDataDivineWeaponBattleInfo.DescStrKey),
 			m_minMap = configDataDivineWeaponBattleInfo.MinMap,
 			m_energyCost = configDataDivineWeaponBattleInfo.EnergySuccess,
 			m_dropId = 0,
 			m_battleSceneId = configDataDivineWeaponBattleInfo.BattleSceneId,
 			m_levelId = configDataDivineWeaponBattleInfo.ID,
-			m_param1 = _1
+			m_param1 = p1
 		}, EnterAction);
 	}
 
-	private void EnterAction(EnterLevelInfo _1)
+	private void EnterAction(EnterLevelInfo p1)
 	{
-		LBStaticActorProcessingAchievement lBStaticActorProcessingAchievement = _1.m_param1 as LBStaticActorProcessingAchievement;
-		StartDivineWeaponAchievementNetTask(lBStaticActorProcessingAchievement);
+		LBStaticActorProcessingAchievement p2 = p1.m_param1 as LBStaticActorProcessingAchievement;
+		StartDivineWeaponAchievementNetTask(p2);
 	}
 
-	private void StartBattle(int _1)
+	private void StartBattle(int p1)
 	{
-		ConfigDataDivineWeaponBattleInfo configDataDivineWeaponBattleInfo = ConfigDataLoader.Instance.GetConfigDataDivineWeaponBattleInfo(_1);
+		ConfigDataDivineWeaponBattleInfo configDataDivineWeaponBattleInfo = ConfigDataLoader.Instance.GetConfigDataDivineWeaponBattleInfo(p1);
 		Singleton<BattleManager>.Instance.StartBattle(configDataDivineWeaponBattleInfo.BattleSceneId);
 	}
 }

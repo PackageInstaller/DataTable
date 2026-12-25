@@ -9,9 +9,9 @@ public class SouShenEventFinishNetTask : NetWorkTaskBase<SouShenEventFinishNetTa
 
 	public List<BagItem> CompletedRewards { get; set; }
 
-	public SouShenEventFinishNetTask(int _1)
+	public SouShenEventFinishNetTask(int p1)
 	{
-		m_eventId = _1;
+		m_eventId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,12 +31,12 @@ public class SouShenEventFinishNetTask : NetWorkTaskBase<SouShenEventFinishNetTa
 		m_playerContext.EventOnSouShenExploreNormalEventFinishAck -= OnEventFinishAck;
 	}
 
-	private void OnEventFinishAck(int _1, int _1, List<BagItem> _1)
+	private void OnEventFinishAck(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 == m_eventId)
+		if (p2 == m_eventId)
 		{
-			Result = _1;
-			CompletedRewards = _1;
+			Result = p1;
+			CompletedRewards = p3;
 			OnTransactionComplete();
 		}
 	}

@@ -2,19 +2,19 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorGodDemonDataContainer
 {
-	CharInstanceGodDemonRefInfo _0024KRC();
+	CharInstanceGodDemonRefInfo _0024jSC();
 
-	int _0024lRC(bool _1, int _1);
+	int _0024JSC(bool p1, int p2);
 
-	int _0024LRC(bool _1, int _1);
+	int _0024kSC(bool p1, int p2);
 
-	int _0024mRC(bool _1, int _1);
+	int _0024KSC(bool p1, int p2);
 
-	int _0024MRC(bool _1, int _1, int _1, int _1);
+	int _0024lSC(bool p1, int p2, int p3, int p4);
 
-	void _0024nRC(int _1);
+	void _0024LSC(int p1);
 
-	bool _0024NRC(int _1, out bool _1, out int _1, out int _1);
+	bool _0024mSC(int p1, out bool p2, out int p3, out int p4);
 
-	void _0024oRC(bool _1, int _1, int _1);
+	void _0024MSC(bool p1, int p2, int p3);
 }

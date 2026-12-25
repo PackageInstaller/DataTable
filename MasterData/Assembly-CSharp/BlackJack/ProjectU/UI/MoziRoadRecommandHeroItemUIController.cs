@@ -37,10 +37,10 @@ public class MoziRoadRecommandHeroItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_configId = _1;
-		ConfigDataMoziBossRecommendCharacterInfo configDataMoziBossRecommendCharacterInfo = ConfigDataLoader.Instance.GetConfigDataMoziBossRecommendCharacterInfo(_1);
+		m_configId = p1;
+		ConfigDataMoziBossRecommendCharacterInfo configDataMoziBossRecommendCharacterInfo = ConfigDataLoader.Instance.GetConfigDataMoziBossRecommendCharacterInfo(p1);
 		UIUtility.SetSmallHeadIcon(m_heroImage, m_rareImage, configDataMoziBossRecommendCharacterInfo.CharId);
 		m_scoreText.SetTextSafely($"+{configDataMoziBossRecommendCharacterInfo.ScoreOfReward}");
 		m_scoreText2.SetTextSafely($"+{configDataMoziBossRecommendCharacterInfo.ScoreOfReward}");

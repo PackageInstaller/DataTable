@@ -15,25 +15,25 @@ public class MessageBlock
 
 	public int Space => m_buffer.Length - m_wrPtr;
 
-	public MessageBlock(int _1)
+	public MessageBlock(int p1)
 	{
-		m_buffer = new byte[_1];
+		m_buffer = new byte[p1];
 		m_rdPtr = 0;
 		m_wrPtr = 0;
 	}
 
-	public int Write(byte[] _1, int _1)
+	public int Write(byte[] p1, int p2)
 	{
-		Debug.Assert(_1 != null);
-		Debug.Assert(_1 > 0);
-		Debug.Assert(_1.Length >= _1);
-		while (_1 > Space)
+		Debug.Assert(p1 != null);
+		Debug.Assert(p2 > 0);
+		Debug.Assert(p1.Length >= p2);
+		while (p2 > Space)
 		{
 			Array.Resize(ref m_buffer, m_buffer.Length * 2);
 		}
-		Array.Copy(_1, 0, m_buffer, m_wrPtr, _1);
-		m_wrPtr += _1;
-		return _1;
+		Array.Copy(p1, 0, m_buffer, m_wrPtr, p2);
+		m_wrPtr += p2;
+		return p2;
 	}
 
 	public int ReadInt32()
@@ -63,18 +63,18 @@ public class MessageBlock
 		return BitConverter.ToInt32(m_buffer, m_rdPtr);
 	}
 
-	public int ReadPtr(int _1)
+	public int ReadPtr(int p1)
 	{
-		m_rdPtr += _1;
+		m_rdPtr += p1;
 		Debug.Assert(m_rdPtr >= 0 && m_rdPtr <= m_wrPtr);
 		return m_rdPtr;
 	}
 
-	public MemoryStream GetReadStream(int _1)
+	public MemoryStream GetReadStream(int p1)
 	{
-		Debug.Assert(_1 <= Length);
-		MemoryStream result = new MemoryStream(m_buffer, m_rdPtr, _1, writable: false);
-		m_rdPtr += _1;
+		Debug.Assert(p1 <= Length);
+		MemoryStream result = new MemoryStream(m_buffer, m_rdPtr, p1, writable: false);
+		m_rdPtr += p1;
 		return result;
 	}
 

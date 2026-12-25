@@ -4,19 +4,19 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorWeapon
 {
-	void _0024PiC(SoulItemInfo _1);
+	void _0024LjC(SoulItemInfo p1);
 
-	void _0024qiC();
+	void _0024mjC();
 
-	int _0024QiC();
+	int _0024MjC();
 
-	SoulItemInfo[] _0024riC();
+	SoulItemInfo[] _0024njC();
 
-	int _0024RiC();
+	int _0024NjC();
 
-	ConfigDataWeaponGradeInfo _0024siC();
+	ConfigDataWeaponGradeInfo _0024ojC();
 
-	ConfigDataWeaponGradeInfo _0024SiC(int _1);
+	ConfigDataWeaponGradeInfo _0024OjC(int p1);
 
-	bool _0024tiC();
+	bool _0024pjC();
 }

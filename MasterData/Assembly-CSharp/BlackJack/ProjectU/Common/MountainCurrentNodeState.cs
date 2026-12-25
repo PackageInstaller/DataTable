@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class MountainCurrentNodeState
 {
 	[CompilerGenerated]
-	private MountainNodeInfo _0024iKA;
+	private MountainNodeInfo _0024blA;
 
 	[CompilerGenerated]
-	private int _0024IKA;
+	private int _0024BlA;
 
 	[CompilerGenerated]
-	private int _0024jKA;
+	private int _0024clA;
 
 	[CompilerGenerated]
-	private int _0024JKA;
+	private int _0024ClA;
 
 	[CompilerGenerated]
-	private bool _0024kKA;
+	private bool _0024dlA;
 
 	[CompilerGenerated]
-	private int _0024KKA;
+	private int _0024DlA;
 
 	public List<int> ShopBoughtIndexes = new List<int>();
 
@@ -30,12 +30,12 @@ public class MountainCurrentNodeState
 		[CompilerGenerated]
 		get
 		{
-			return _0024iKA;
+			return _0024blA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iKA = value;
+			_0024blA = value;
 		}
 	}
 
@@ -44,12 +44,12 @@ public class MountainCurrentNodeState
 		[CompilerGenerated]
 		get
 		{
-			return _0024IKA;
+			return _0024BlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IKA = value;
+			_0024BlA = value;
 		}
 	}
 
@@ -58,12 +58,12 @@ public class MountainCurrentNodeState
 		[CompilerGenerated]
 		get
 		{
-			return _0024jKA;
+			return _0024clA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jKA = value;
+			_0024clA = value;
 		}
 	}
 
@@ -72,12 +72,12 @@ public class MountainCurrentNodeState
 		[CompilerGenerated]
 		get
 		{
-			return _0024JKA;
+			return _0024ClA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JKA = value;
+			_0024ClA = value;
 		}
 	}
 
@@ -86,12 +86,12 @@ public class MountainCurrentNodeState
 		[CompilerGenerated]
 		get
 		{
-			return _0024kKA;
+			return _0024dlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kKA = value;
+			_0024dlA = value;
 		}
 	}
 
@@ -100,18 +100,18 @@ public class MountainCurrentNodeState
 		[CompilerGenerated]
 		get
 		{
-			return _0024KKA;
+			return _0024DlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KKA = value;
+			_0024DlA = value;
 		}
 	}
 
-	public MountainCurrentNodeState(int _1)
+	public MountainCurrentNodeState(int p1)
 	{
-		NodeIndex = _1;
+		NodeIndex = p1;
 		NodeSelectIndex = -1;
 		DialogNodeSelectIndex = -1;
 		BattleIsAngry = false;

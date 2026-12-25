@@ -23,36 +23,36 @@ public class ActorMorphEventQueueHandler
 
 	private static readonly Regex m_fadeAnimNameRegex = new Regex("^(\\w+)\\s*(?:\\(\\s*((?:-?\\d*)(?:.\\d+)?)\\s*\\))?$");
 
-	public void Init(ActorMorphAnimator _1, ActorMorphMouthController _1)
+	public void Init(ActorMorphAnimator p1, ActorMorphMouthController p2)
 	{
-		m_anim = _1;
-		m_mouth = _1;
+		m_anim = p1;
+		m_mouth = p2;
 	}
 
-	public void Set(string _1)
+	public void Set(string p1)
 	{
 		m_index = 0;
-		m_eventList.AddRange(_1.Split(','));
+		m_eventList.AddRange(p1.Split(','));
 	}
 
 	public void Handle()
 	{
-		HandleNextEvent(_1: false);
+		HandleNextEvent(p1: false);
 	}
 
 	public void HandleToEndImmediately()
 	{
-		HandleNextEvent(_1: true);
+		HandleNextEvent(p1: true);
 	}
 
-	private void HandleNextEvent(bool _1)
+	private void HandleNextEvent(bool p1)
 	{
 		m_isDelaying = false;
 		while (m_index < m_eventList.Count)
 		{
-			string text = m_eventList.GetValueSafely(m_index).Trim();
+			string p2 = m_eventList.GetValueSafely(m_index).Trim();
 			m_index++;
-			HandleEvent(text, _1);
+			HandleEvent(p2, p1);
 			if (m_isDelaying)
 			{
 				break;
@@ -64,13 +64,13 @@ public class ActorMorphEventQueueHandler
 		}
 	}
 
-	private void HandleEvent(string _1, bool _1)
+	private void HandleEvent(string p1, bool p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return;
 		}
-		if (_1 == "StartTalk")
+		if (p1 == "StartTalk")
 		{
 			if (m_mouth != null)
 			{
@@ -78,7 +78,7 @@ public class ActorMorphEventQueueHandler
 			}
 			return;
 		}
-		if (_1 == "StopTalk")
+		if (p1 == "StopTalk")
 		{
 			if (m_mouth != null)
 			{
@@ -86,16 +86,16 @@ public class ActorMorphEventQueueHandler
 			}
 			return;
 		}
-		if (float.TryParse(_1, out var result))
+		if (float.TryParse(p1, out var result))
 		{
-			if (!_1)
+			if (!p2)
 			{
 				m_curTime = result;
 				m_isDelaying = true;
 			}
 			return;
 		}
-		Match match = m_fadeAnimNameRegex.Match(_1);
+		Match match = m_fadeAnimNameRegex.Match(p1);
 		if (match.Success)
 		{
 			if (!float.TryParse(match.Groups.get_Item(2).Value, out result))
@@ -109,15 +109,15 @@ public class ActorMorphEventQueueHandler
 		}
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (m_isDelaying)
 		{
-			m_curTime -= _1;
+			m_curTime -= p1;
 			if (m_curTime < 0f)
 			{
 				m_isDelaying = false;
-				HandleNextEvent(_1: false);
+				HandleNextEvent(p1: false);
 			}
 		}
 	}

@@ -73,7 +73,7 @@ public class CelebrifyStoryGameOverUICtrl : UIControllerBase
 	[AutoBind("./Root/PropertyGroup3/Property6/ValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_endPropVaule6;
 
-	private CelebrityStoryEntryInfo m_entryInfo => GameStaticVar.gamePlayer._0024lLD();
+	private CelebrityStoryEntryInfo m_entryInfo => GameStaticVar.gamePlayer._0024nMD();
 
 	public CelebrityStoryGameInfo CurGameInfo => m_entryInfo.CurGameInfo;
 
@@ -84,12 +84,12 @@ public class CelebrifyStoryGameOverUICtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_descPrefab.SetActiveSafely(_1: false);
+		m_descPrefab.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<CelebrifyStoryEventDescItem>(m_descPrefab);
 		m_eventDescIetmPool.Setup(m_descPrefab, m_descContent);
 		m_eventDescIetmPool.Deactive();
 		m_newOriginIetmPool.Setup(m_shenShiPrefab, m_shenShiObj);
-		m_shenShiPrefab.SetActiveSafely(_1: false);
+		m_shenShiPrefab.SetActiveSafely(p2: false);
 		m_quitBtn.onClick.AddListener(OnQuitBtnClick);
 		m_shareBtn.onClick.AddListener(OnShareBtnClick);
 		m_endPropDict = new Dictionary<CelebrifyStoryOriginPropType, Text>
@@ -123,7 +123,7 @@ public class CelebrifyStoryGameOverUICtrl : UIControllerBase
 
 	public void UpdateView()
 	{
-		m_isGoodEnd = CelebrifyStoryUtility.IsGoodEnd(CurGameInfo._0024IFb());
+		m_isGoodEnd = CelebrifyStoryUtility.IsGoodEnd(CurGameInfo._0024Ogb());
 		if (m_eventDescDict != null)
 		{
 			for (int i = 0; i < CurGameInfo.EventHisInfos.Count; i++)
@@ -134,14 +134,10 @@ public class CelebrifyStoryGameOverUICtrl : UIControllerBase
 				{
 					if (m_eventDescDict.TryGetValue(eventId, out var value))
 					{
-						CelebrifyStoryEventDescItem celebrifyStoryEventDescItem = m_eventDescIetmPool.Allocate();
-						bool flag = eventId == CurGameInfo._0024IFb().EventId;
-						celebrifyStoryEventDescItem.UpdateItem(configDataCelebrifyStoryEventInfo.Rarity, value, null, flag && !m_isGoodEnd);
+						m_eventDescIetmPool.Allocate().UpdateItem(p4: eventId == CurGameInfo._0024Ogb().EventId && !m_isGoodEnd, p1: configDataCelebrifyStoryEventInfo.Rarity, p2: value);
+						continue;
 					}
-					else
-					{
-						Debug.LogError(string.Format("[GameOverUI] Key not found: {0}, keys = {1}", eventId, string.Join(",", m_eventDescDict.Keys)));
-					}
+					Debug.LogError(string.Format("[GameOverUI] Key not found: {0}, keys = {1}", eventId, string.Join(",", m_eventDescDict.Keys)));
 				}
 			}
 		}
@@ -151,14 +147,14 @@ public class CelebrifyStoryGameOverUICtrl : UIControllerBase
 		}
 		foreach (KeyValuePair<CelebrifyStoryOriginPropType, Text> item in m_endPropDict)
 		{
-			item.Value.SetTextSafely(CurGameInfo._0024gFb(item.Key));
+			item.Value.SetTextSafely(CurGameInfo._0024mgb(item.Key));
 		}
 		int curAge = CurGameInfo.CurAge;
-		if (CurGameInfo._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin) < curAge)
+		if (CurGameInfo._0024mgb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin) < curAge)
 		{
 			m_endPropDict.get_Item(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin).SetTextSafely(curAge);
 		}
-		List<ConfigDataCelebrifyStoryOriginInfo> list = GameStaticVar.gamePlayer._0024JLD(m_entryInfo.EntryId);
+		List<ConfigDataCelebrifyStoryOriginInfo> list = GameStaticVar.gamePlayer._0024LMD(m_entryInfo.EntryId);
 		HashSet<int> hashSet = new HashSet<int>();
 		foreach (ConfigDataCelebrifyStoryOriginInfo item2 in list)
 		{
@@ -166,16 +162,16 @@ public class CelebrifyStoryGameOverUICtrl : UIControllerBase
 		}
 		hashSet.ExceptWith(m_unlockOriginIds);
 		List<int> list2 = hashSet.ToList();
-		list2.Sort((int num, int num2) =>
+		list2.Sort((int p1, int p2) =>
 		{
-			ConfigDataCelebrifyStoryOriginInfo configDataCelebrifyStoryOriginInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryOriginInfo(num);
-			ConfigDataCelebrifyStoryOriginInfo configDataCelebrifyStoryOriginInfo2 = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryOriginInfo(num2);
+			ConfigDataCelebrifyStoryOriginInfo configDataCelebrifyStoryOriginInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryOriginInfo(p1);
+			ConfigDataCelebrifyStoryOriginInfo configDataCelebrifyStoryOriginInfo2 = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryOriginInfo(p2);
 			if (configDataCelebrifyStoryOriginInfo2 == null || configDataCelebrifyStoryOriginInfo == null)
 			{
 				return 0;
 			}
-			int num3 = configDataCelebrifyStoryOriginInfo.Rarity.CompareTo(configDataCelebrifyStoryOriginInfo2.Rarity);
-			return (num3 != 0) ? num3 : configDataCelebrifyStoryOriginInfo.ID.CompareTo(configDataCelebrifyStoryOriginInfo2.ID);
+			int num = configDataCelebrifyStoryOriginInfo.Rarity.CompareTo(configDataCelebrifyStoryOriginInfo2.Rarity);
+			return (num != 0) ? num : configDataCelebrifyStoryOriginInfo.ID.CompareTo(configDataCelebrifyStoryOriginInfo2.ID);
 		});
 		m_newOriginIetmPool.Deactive();
 		foreach (int item3 in list2)
@@ -209,19 +205,19 @@ public class CelebrifyStoryGameOverUICtrl : UIControllerBase
 		}
 	}
 
-	public void ShareToShow(bool _1)
+	public void ShareToShow(bool p1)
 	{
-		m_shenShiObj.SetActiveSafely(_1);
-		m_shareBtn.SetActiveSafely(_1);
+		m_shenShiObj.SetActiveSafely(p1);
+		m_shareBtn.SetActiveSafely(p1);
 	}
 
 	private void AddGoodEndDesc()
 	{
 		CelebrifyStoryEventDescItem celebrifyStoryEventDescItem = m_eventDescIetmPool.Allocate();
-		int num = CurGameInfo._0024gFb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin);
+		int num = CurGameInfo._0024mgb(CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin);
 		int curAge = CurGameInfo.CurAge;
 		int num2 = ((num >= curAge) ? num : curAge);
-		string text = string.Format(StringTableId.StringTableId_CelebrifyStoryEventAgeDesc.GetString(), num2, StringTableId.StringTableId_CelebrifyStoryEndTip.GetString());
-		celebrifyStoryEventDescItem.UpdateItem(Rarity.Rarity_R, text, null, _1: true);
+		string p = string.Format(StringTableId.StringTableId_CelebrifyStoryEventAgeDesc.GetString(), num2, StringTableId.StringTableId_CelebrifyStoryEndTip.GetString());
+		celebrifyStoryEventDescItem.UpdateItem(Rarity.Rarity_R, p, null, p4: true);
 	}
 }

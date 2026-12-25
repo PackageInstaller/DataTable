@@ -2,21 +2,21 @@ namespace behaviac;
 
 public interface IInstanceMember
 {
-	int _0024Myc(Agent _1);
+	int _0024Hzc(Agent p1);
 
-	void _0024nyc(Agent _1, IInstanceMember _1, int _1);
+	void _0024izc(Agent p1, IInstanceMember p2, int p3);
 
-	object _0024Nyc(Agent _1);
+	object _0024Izc(Agent p1);
 
-	void _0024oyc(Agent _1, object _1);
+	void _0024jzc(Agent p1, object p2);
 
-	void _0024Oyc(Agent _1, IInstanceMember _1);
+	void _0024Jzc(Agent p1, IInstanceMember p2);
 
-	void _0024pyc(Agent _1, IInstanceMember _1);
+	void _0024kzc(Agent p1, IInstanceMember p2);
 
-	bool _0024Pyc(Agent _1, IInstanceMember _1, EOperatorType _1);
+	bool _0024Kzc(Agent p1, IInstanceMember p2, EOperatorType p3);
 
-	void _0024qyc(Agent _1, IInstanceMember _1, IInstanceMember _1, EOperatorType _1);
+	void _0024lzc(Agent p1, IInstanceMember p2, IInstanceMember p3, EOperatorType p4);
 
-	void _0024Iyc(Agent _1);
+	void _0024Dzc(Agent p1);
 }

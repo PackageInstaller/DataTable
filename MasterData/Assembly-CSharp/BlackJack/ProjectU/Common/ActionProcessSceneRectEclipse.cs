@@ -8,8 +8,8 @@ public class ActionProcessSceneRectEclipse : ActionProcess
 
 	public Grid2D m_endGrid;
 
-	public ActionProcessSceneRectEclipse(int _1)
-		: base(_1)
+	public ActionProcessSceneRectEclipse(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_SceneRectEclipse;
 	}

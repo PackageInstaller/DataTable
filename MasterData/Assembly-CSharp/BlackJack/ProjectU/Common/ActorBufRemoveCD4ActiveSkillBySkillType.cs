@@ -16,31 +16,31 @@ public class ActorBufRemoveCD4ActiveSkillBySkillType : ActorBufTriggerable, IAct
 		}
 	}
 
-	public ActorBufRemoveCD4ActiveSkillBySkillType(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufRemoveCD4ActiveSkillBySkillType(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override bool _0024rkC()
+	public override bool _0024OlC()
 	{
-		if (!base._0024rkC())
+		if (!base._0024OlC())
 		{
 			return false;
 		}
-		int num = _0024lkC();
+		int num = _0024IlC();
 		if (num == 0)
 		{
 			return false;
 		}
-		foreach (ActorSkillBase item in m_owner._0024fhC())
+		foreach (ActorSkillBase item in m_owner._0024biC())
 		{
-			if (item._0024XsC() == m_owner._0024jhC() || !item._0024PCA().ContainsForSkillGroup((SkillGroup)_0024fr()))
+			if (item._0024wtC() == m_owner._0024fiC() || !item._0024UCA().ContainsForSkillGroup((SkillGroup)_0024gr()))
 			{
 				continue;
 			}
 			if (num > 0)
 			{
-				if (item._0024YsC() > 0)
+				if (item._0024xtC() > 0)
 				{
 					return true;
 				}
@@ -51,7 +51,7 @@ public class ActorBufRemoveCD4ActiveSkillBySkillType : ActorBufTriggerable, IAct
 				{
 					return true;
 				}
-				if (item._0024YsC() > 0)
+				if (item._0024xtC() > 0)
 				{
 					return true;
 				}
@@ -60,27 +60,27 @@ public class ActorBufRemoveCD4ActiveSkillBySkillType : ActorBufTriggerable, IAct
 		return false;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		if (!this._0024EU())
+		if (!this._0024gU())
 		{
 			return;
 		}
-		foreach (ActorSkillBase item in m_owner._0024fhC())
+		foreach (ActorSkillBase item in m_owner._0024biC())
 		{
-			if (item._0024XsC() != m_owner._0024jhC() && item._0024PCA().ContainsForSkillGroup((SkillGroup)_0024fr()) && (_0024lkC() >= 0 || !OnlyModifyInCdSkill || item._0024YsC() > 0))
+			if (item._0024wtC() != m_owner._0024fiC() && item._0024UCA().ContainsForSkillGroup((SkillGroup)_0024gr()) && (_0024IlC() >= 0 || !OnlyModifyInCdSkill || item._0024xtC() > 0))
 			{
-				item._0024ZsC(_0024lkC());
+				item._0024ytC(_0024IlC());
 			}
 		}
 	}
 
-	public int _0024lkC()
+	public int _0024IlC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024fr()
+	protected int _0024gr()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

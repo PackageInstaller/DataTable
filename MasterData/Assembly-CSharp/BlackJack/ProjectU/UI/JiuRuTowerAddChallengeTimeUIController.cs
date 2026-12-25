@@ -31,26 +31,26 @@ public class JiuRuTowerAddChallengeTimeUIController : UIControllerBase
 	[AutoBind("./BlackBGButton", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_backButton;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(ConfigDataItemInfo _1, int _1)
+	public void UpdatePanel(ConfigDataItemInfo p1, int p2)
 	{
-		m_leftCountText.text = _1.ToString();
-		if (_1 != null)
+		m_leftCountText.text = p2.ToString();
+		if (p1 != null)
 		{
-			RepeatedField<int> funParams = _1.FunParams;
+			RepeatedField<int> funParams = p1.FunParams;
 			int num = 1;
 			if (funParams.Count > 1)
 			{
 				num = funParams.get_Item(1);
 			}
-			m_addCountText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TimeTip), num.ToString());
-			StringTableId stringTableId = ((funParams.Count > 0 && funParams.get_Item(0) == 1) ? StringTableId.StringTableId_JiuRuTowerMainTowerTip : StringTableId.StringTableId_JiuRuTowerPropertyTowerTip);
-			m_towerTypeText.text = $"{ConfigDataUtils._0024nGb(stringTableId)}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_SweepTip)}";
-			UIUtility.SetItemIcon(m_itemImage, _1.ID, _1.ItemType);
+			m_addCountText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_TimeTip), num.ToString());
+			StringTableId p3 = ((funParams.Count > 0 && funParams.get_Item(0) == 1) ? StringTableId.StringTableId_JiuRuTowerMainTowerTip : StringTableId.StringTableId_JiuRuTowerPropertyTowerTip);
+			m_towerTypeText.text = $"{ConfigDataUtils._0024thb(p3)}{ConfigDataUtils._0024thb(StringTableId.StringTableId_SweepTip)}";
+			UIUtility.SetItemIcon(m_itemImage, p1.ID, p1.ItemType);
 		}
 	}
 }

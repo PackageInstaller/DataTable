@@ -6,29 +6,29 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerCliqueChallenge
 {
-	void _0024SUd(int _1, bool _1);
+	void _0024UVd(int p1, bool p2);
 
-	void _0024tUd(int _1, bool _1, BattleRecord _1, bool _1, List<int> _1, List<BagItem> _1, out CliqueChallengeBattleFinishInterfaceInfo _1);
+	void _0024vVd(int p1, bool p2, BattleRecord p3, bool p4, List<int> p5, List<BagItem> p6, out CliqueChallengeBattleFinishInterfaceInfo p7);
 
-	void _0024TUd(CliqueChallengeEventInfo _1);
+	void _0024VVd(CliqueChallengeEventInfo p1);
 
-	void _0024uUd(List<CliqueChallengeEventInfo> _1);
+	void _0024wVd(List<CliqueChallengeEventInfo> p1);
 
-	void _0024UUd(List<CliqueChallengeCliqueType> _1, int _1, List<BagItem> _1);
+	void _0024WVd(List<CliqueChallengeCliqueType> p1, int p2, List<BagItem> p3);
 
-	void _0024vUd(List<BagItem> _1);
+	void _0024xVd(List<BagItem> p1);
 
-	CliqueChallengeEventInfo _0024VUd(int _1);
+	CliqueChallengeEventInfo _0024XVd(int p1);
 
-	CliqueChallenge _0024wUd();
+	CliqueChallenge _0024yVd();
 
-	int _0024WUd();
+	int _0024YVd();
 
-	int _0024xUd();
+	int _0024zVd();
 
-	CliqueChallengeCollectLimitOpenInfo _0024XUd(CliqueChallengeCliqueType _1);
+	CliqueChallengeCollectLimitOpenInfo _0024ZVd(CliqueChallengeCliqueType p1);
 
-	void _0024yUd(int _1, List<BagItem> _1);
+	void _0024awd(int p1, List<BagItem> p2);
 
-	void _0024YUd(int _1, int _1, List<BagItem> _1);
+	void _0024Awd(int p1, int p2, List<BagItem> p3);
 }

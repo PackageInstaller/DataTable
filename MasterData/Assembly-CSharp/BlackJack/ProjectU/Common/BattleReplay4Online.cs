@@ -10,266 +10,266 @@ namespace BlackJack.ProjectU.Common;
 public class BattleReplay4Online : IBattleReplay, IBattleEventListener
 {
 	[CompilerGenerated]
-	private Action<int> _0024OxA;
+	private Action<int> _0024kXA;
 
-	private readonly List<IBattleCommand> _0024pxA = new List<IBattleCommand>();
+	private readonly List<IBattleCommand> _0024KXA = new List<IBattleCommand>();
 
-	private HashSet<int> _0024PxA = new HashSet<int>();
+	private HashSet<int> _0024lXA = new HashSet<int>();
 
 	public IClientGameSessionController m_controller;
 
 	public BattleBase m_battle;
 
-	private int _0024qxA;
+	private int _0024LXA;
 
-	private int _0024QxA;
+	private int _0024mXA;
 
-	private BattleState _0024rxA;
+	private BattleState _0024MXA;
 
-	private bool _0024RxA;
+	private bool _0024nXA;
 
-	private ControllerId _0024sxA;
+	private ControllerId _0024NXA;
 
 	public event Action<int> EventOnReplayEnd
 	{
 		[CompilerGenerated]
 		add
 		{
-			Action<int> action = _0024OxA;
+			Action<int> action = _0024kXA;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024OxA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024kXA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int> action = _0024OxA;
+			Action<int> action = _0024kXA;
 			Action<int> action2;
 			do
 			{
 				action2 = action;
 				Action<int> value2 = (Action<int>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024OxA, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024kXA, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 	}
 
-	public bool _0024eId()
+	public bool _0024gJd()
 	{
-		return _0024pxA.Count == 0;
+		return _0024KXA.Count == 0;
 	}
 
-	public bool _0024Znb()
+	public bool _0024Fob()
 	{
-		return _0024pxA.Count > 0;
+		return _0024KXA.Count > 0;
 	}
 
-	private void _0024EId(Battle4CutScene _1)
+	private void _0024GJd(Battle4CutScene p1)
 	{
-		_1._0024Wcd();
+		p1._0024Ydd();
 	}
 
-	void IBattleEventListener.OnPreCutsceneStart(Battle4CutScene _1)
+	void IBattleEventListener.OnPreCutsceneStart(Battle4CutScene p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $EId
-		this._0024EId(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $GJd
+		this._0024GJd(p1);
 	}
 
-	private void _0024fId()
+	private void _0024hJd()
 	{
 	}
 
 	void IBattleEventListener.OnPreCutsceneEnd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $fId
-		this._0024fId();
+		//ILSpy generated this explicit interface implementation from .override directive in $hJd
+		this._0024hJd();
 	}
 
-	private void _0024FId(List<BattleCompFormationSetupBase.PlayerAndTeam> _1)
+	private void _0024HJd(List<BattleCompFormationSetupBase.PlayerAndTeam> p1)
 	{
 	}
 
-	void IBattleEventListener.OnFormationSetupStart(List<BattleCompFormationSetupBase.PlayerAndTeam> _1)
+	void IBattleEventListener.OnFormationSetupStart(List<BattleCompFormationSetupBase.PlayerAndTeam> p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $FId
-		this._0024FId(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $HJd
+		this._0024HJd(p1);
 	}
 
-	private void _0024gId(BattleTeamPlayer _1)
+	private void _0024iJd(BattleTeamPlayer p1)
 	{
-		_0024qxA++;
-		if (_0024qxA >= _0024aNb())
+		_0024LXA++;
+		if (_0024LXA >= _0024gob())
 		{
-			_0024rxA = BattleState.InFormationSetup;
+			_0024MXA = BattleState.InFormationSetup;
 		}
 	}
 
-	void IBattleEventListener.OnTeamFormationSetupStart(BattleTeamPlayer _1)
+	void IBattleEventListener.OnTeamFormationSetupStart(BattleTeamPlayer p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $gId
-		this._0024gId(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $iJd
+		this._0024iJd(p1);
 	}
 
-	public int _0024aNb()
+	public int _0024gob()
 	{
-		return m_battle._0024ZwA();
+		return m_battle._0024TWA();
 	}
 
-	public void _0024ANb()
+	public void _0024Gob()
 	{
-		IBattleCommand battleCommand = _0024pxA.FirstOrDefault();
-		if (battleCommand == null || battleCommand._0024qHd() == m_controller._0024Djd() + 1)
+		IBattleCommand battleCommand = _0024KXA.FirstOrDefault();
+		if (battleCommand == null || battleCommand._0024sId() == m_controller._0024Fkd() + 1)
 		{
-			_0024dNb();
-			if (_0024rxA == BattleState.InBanPick)
+			_0024job();
+			if (_0024MXA == BattleState.InBanPick)
 			{
-				_0024bNb();
+				_0024hob();
 			}
-			else if (_0024rxA == BattleState.AllPlayerReady)
+			else if (_0024MXA == BattleState.AllPlayerReady)
 			{
-				_0024BNb();
+				_0024Hob();
 			}
-			else if (_0024rxA == BattleState.InFormationSetup)
+			else if (_0024MXA == BattleState.InFormationSetup)
 			{
-				_0024cNb();
+				_0024iob();
 			}
-			else if (_0024rxA == BattleState.InFight)
+			else if (_0024MXA == BattleState.InFight)
 			{
-				_0024CNb();
+				_0024Iob();
 			}
 		}
 	}
 
-	private void _0024bNb()
+	private void _0024hob()
 	{
-		while (_0024pxA.Count > 0)
+		while (_0024KXA.Count > 0)
 		{
-			IBattleCommand battleCommand = _0024pxA.FirstOrDefault();
-			if (battleCommand != null && (battleCommand._0024pHd() == BattleCommandType.BanPick || battleCommand._0024pHd() == BattleCommandType.SetFirstAction || battleCommand._0024pHd() == BattleCommandType.UpdatePrepareTeam))
+			IBattleCommand battleCommand = _0024KXA.FirstOrDefault();
+			if (battleCommand != null && (battleCommand._0024rId() == BattleCommandType.BanPick || battleCommand._0024rId() == BattleCommandType.SetFirstAction || battleCommand._0024rId() == BattleCommandType.UpdatePrepareTeam))
 			{
-				_0024pxA.RemoveAt(0);
-				m_controller._0024ejd(battleCommand);
+				_0024KXA.RemoveAt(0);
+				m_controller._0024gkd(battleCommand);
 				continue;
 			}
 			break;
 		}
 	}
 
-	private void _0024BNb()
+	private void _0024Hob()
 	{
 	}
 
-	private void _0024cNb()
+	private void _0024iob()
 	{
-		while (_0024pxA.Count > 0)
+		while (_0024KXA.Count > 0)
 		{
-			IBattleCommand battleCommand = _0024pxA.FirstOrDefault();
-			if (battleCommand != null && (battleCommand._0024pHd() == BattleCommandType.SetPlayerActorInFormation || battleCommand._0024pHd() == BattleCommandType.MovePlayerActorInFormation || battleCommand._0024pHd() == BattleCommandType.RemovePlayerActorInFormation || battleCommand._0024pHd() == BattleCommandType.FormationConfirm || battleCommand._0024pHd() == BattleCommandType.SelectSkill || battleCommand._0024pHd() == BattleCommandType.SetBattleAssist || battleCommand._0024pHd() == BattleCommandType.CancelFormationConfirm || battleCommand._0024pHd() == BattleCommandType.CardExchangeHandCard || battleCommand._0024pHd() == BattleCommandType.SetReInforceActorInFormation || battleCommand._0024pHd() == BattleCommandType.RemoveReInforceActorInFormation || battleCommand._0024pHd() == BattleCommandType.MoveReInforceActorInFormation))
+			IBattleCommand battleCommand = _0024KXA.FirstOrDefault();
+			if (battleCommand != null && (battleCommand._0024rId() == BattleCommandType.SetPlayerActorInFormation || battleCommand._0024rId() == BattleCommandType.MovePlayerActorInFormation || battleCommand._0024rId() == BattleCommandType.RemovePlayerActorInFormation || battleCommand._0024rId() == BattleCommandType.FormationConfirm || battleCommand._0024rId() == BattleCommandType.SelectSkill || battleCommand._0024rId() == BattleCommandType.SetBattleAssist || battleCommand._0024rId() == BattleCommandType.CancelFormationConfirm || battleCommand._0024rId() == BattleCommandType.CardExchangeHandCard || battleCommand._0024rId() == BattleCommandType.SetReInforceActorInFormation || battleCommand._0024rId() == BattleCommandType.RemoveReInforceActorInFormation || battleCommand._0024rId() == BattleCommandType.MoveReInforceActorInFormation))
 			{
-				_0024pxA.RemoveAt(0);
-				m_controller._0024ejd(battleCommand);
+				_0024KXA.RemoveAt(0);
+				m_controller._0024gkd(battleCommand);
 				continue;
 			}
 			break;
 		}
 	}
 
-	private void _0024CNb()
+	private void _0024Iob()
 	{
-		if (_0024pxA.Count > 0)
+		if (_0024KXA.Count > 0)
 		{
-			IBattleCommand battleCommand = _0024pxA.FirstOrDefault();
-			if (battleCommand._0024pHd() == BattleCommandType.SetTrusteeship || battleCommand._0024pHd() == BattleCommandType.StartTeamQuitVote || battleCommand._0024pHd() == BattleCommandType.JoinTeamQuitVote)
+			IBattleCommand battleCommand = _0024KXA.FirstOrDefault();
+			if (battleCommand._0024rId() == BattleCommandType.SetTrusteeship || battleCommand._0024rId() == BattleCommandType.StartTeamQuitVote || battleCommand._0024rId() == BattleCommandType.JoinTeamQuitVote)
 			{
-				_0024pxA.RemoveAt(0);
-				m_controller._0024ejd(battleCommand);
+				_0024KXA.RemoveAt(0);
+				m_controller._0024gkd(battleCommand);
 			}
 		}
-		if (!_0024RxA || _0024pxA.Count <= 0 || m_battle._0024XwA() || m_battle._0024uDd())
+		if (!_0024nXA || _0024KXA.Count <= 0 || m_battle._0024RWA() || m_battle._0024wEd())
 		{
 			return;
 		}
-		IBattleCommand battleCommand2 = _0024pxA.FirstOrDefault();
-		if (battleCommand2 == null || battleCommand2._0024OHd() != _0024sxA)
+		IBattleCommand battleCommand2 = _0024KXA.FirstOrDefault();
+		if (battleCommand2 == null || battleCommand2._0024QId() != _0024NXA)
 		{
 			return;
 		}
 		bool flag = false;
 		int num = 0;
-		if (battleCommand2._0024pHd() == BattleCommandType.CastSkill || battleCommand2._0024pHd() == BattleCommandType.Wait)
+		if (battleCommand2._0024rId() == BattleCommandType.CastSkill || battleCommand2._0024rId() == BattleCommandType.Wait)
 		{
-			if (battleCommand2._0024PHd() is RawBattleCommandActorWait rawBattleCommandActorWait)
+			if (battleCommand2._0024RId() is RawBattleCommandActorWait rawBattleCommandActorWait)
 			{
 				num = rawBattleCommandActorWait.FightStep;
-				DebugUtility._0024qdb("BattleReplay4Online waitCommand fightStep:{0}, battle step:{1}", num, m_battle._0024IzC());
-				if (num != m_battle._0024IzC())
+				DebugUtility._0024VDb("BattleReplay4Online waitCommand fightStep:{0}, battle step:{1}", num, m_battle._0024Jad());
+				if (num != m_battle._0024Jad())
 				{
 					return;
 				}
 			}
-			if (battleCommand2._0024PHd() is RawBattleCommandActorCastSkill rawBattleCommandActorCastSkill)
+			if (battleCommand2._0024RId() is RawBattleCommandActorCastSkill rawBattleCommandActorCastSkill)
 			{
 				num = rawBattleCommandActorCastSkill.FightStep;
-				DebugUtility._0024qdb("BattleReplay4Online castSkillCommand fightStep:{0}, battle step:{1}", num, m_battle._0024IzC());
-				if (num != m_battle._0024IzC())
+				DebugUtility._0024VDb("BattleReplay4Online castSkillCommand fightStep:{0}, battle step:{1}", num, m_battle._0024Jad());
+				if (num != m_battle._0024Jad())
 				{
 					return;
 				}
 			}
 			flag = true;
 		}
-		else if (battleCommand2._0024pHd() == BattleCommandType.CardPlayCard)
+		else if (battleCommand2._0024rId() == BattleCommandType.CardPlayCard)
 		{
-			if (battleCommand2._0024PHd() is RawBattleCommandCardPlayCard rawBattleCommandCardPlayCard)
+			if (battleCommand2._0024RId() is RawBattleCommandCardPlayCard rawBattleCommandCardPlayCard)
 			{
 				num = rawBattleCommandCardPlayCard.FightStep;
-				DebugUtility._0024qdb("BattleReplay4Online playCardCommand fightStep:{0}, battle step:{1}", num, m_battle._0024IzC());
-				if (num != m_battle._0024IzC())
+				DebugUtility._0024VDb("BattleReplay4Online playCardCommand fightStep:{0}, battle step:{1}", num, m_battle._0024Jad());
+				if (num != m_battle._0024Jad())
 				{
 					return;
 				}
 			}
 			flag = true;
 		}
-		else if (battleCommand2._0024pHd() == BattleCommandType.CardCastMonsterRefinerSpell)
+		else if (battleCommand2._0024rId() == BattleCommandType.CardCastMonsterRefinerSpell)
 		{
-			if (battleCommand2._0024PHd() is RawBattleCommandCardCastMonsterRefinerSpell rawBattleCommandCardCastMonsterRefinerSpell)
+			if (battleCommand2._0024RId() is RawBattleCommandCardCastMonsterRefinerSpell rawBattleCommandCardCastMonsterRefinerSpell)
 			{
 				num = rawBattleCommandCardCastMonsterRefinerSpell.FightStep;
-				DebugUtility._0024qdb("BattleReplay4Online monsterRefinerSpellCommand fightStep:{0}, battle step:{1}", num, m_battle._0024IzC());
-				if (num != m_battle._0024IzC())
+				DebugUtility._0024VDb("BattleReplay4Online monsterRefinerSpellCommand fightStep:{0}, battle step:{1}", num, m_battle._0024Jad());
+				if (num != m_battle._0024Jad())
 				{
 					return;
 				}
 			}
 			flag = true;
 		}
-		else if (battleCommand2._0024pHd() == BattleCommandType.CardEndTurn)
+		else if (battleCommand2._0024rId() == BattleCommandType.CardEndTurn)
 		{
-			if (battleCommand2._0024PHd() is RawBattleCommandCardEndTurn rawBattleCommandCardEndTurn)
+			if (battleCommand2._0024RId() is RawBattleCommandCardEndTurn rawBattleCommandCardEndTurn)
 			{
 				num = rawBattleCommandCardEndTurn.FightStep;
-				DebugUtility._0024qdb("BattleReplay4Online endTurnCommand fightStep:{0}, battle step:{1}", num, m_battle._0024IzC());
-				if (num != m_battle._0024IzC())
+				DebugUtility._0024VDb("BattleReplay4Online endTurnCommand fightStep:{0}, battle step:{1}", num, m_battle._0024Jad());
+				if (num != m_battle._0024Jad())
 				{
 					return;
 				}
 			}
 			flag = true;
 		}
-		else if (battleCommand2._0024pHd() == BattleCommandType.GMCmd)
+		else if (battleCommand2._0024rId() == BattleCommandType.GMCmd)
 		{
-			if (battleCommand2._0024PHd() is RawBattleCommandGMCmd rawBattleCommandGMCmd)
+			if (battleCommand2._0024RId() is RawBattleCommandGMCmd rawBattleCommandGMCmd)
 			{
 				num = rawBattleCommandGMCmd.FightStep;
-				DebugUtility._0024qdb("BattleReplay4Online GMCmd fightStep:{0}, battle step:{1}", num, m_battle._0024IzC());
-				if (num != m_battle._0024IzC())
+				DebugUtility._0024VDb("BattleReplay4Online GMCmd fightStep:{0}, battle step:{1}", num, m_battle._0024Jad());
+				if (num != m_battle._0024Jad())
 				{
 					return;
 				}
@@ -278,473 +278,473 @@ public class BattleReplay4Online : IBattleReplay, IBattleEventListener
 		}
 		if (flag)
 		{
-			_0024pxA.RemoveAt(0);
-			m_controller._0024ejd(battleCommand2);
-			_0024RxA = false;
-			DebugUtility._0024qdb("BattleReplay4Online fightStep:{0} stepNum:{1}, cmdType:{2}", num, battleCommand2._0024qHd(), battleCommand2._0024pHd());
-			_0024sxA = ControllerId.ControllerId_None;
+			_0024KXA.RemoveAt(0);
+			m_controller._0024gkd(battleCommand2);
+			_0024nXA = false;
+			DebugUtility._0024VDb("BattleReplay4Online fightStep:{0} stepNum:{1}, cmdType:{2}", num, battleCommand2._0024sId(), battleCommand2._0024rId());
+			_0024NXA = ControllerId.ControllerId_None;
 		}
 	}
 
-	private void _0024dNb()
+	private void _0024job()
 	{
-		while (_0024pxA.Count > 0)
+		while (_0024KXA.Count > 0)
 		{
-			IBattleCommand battleCommand = _0024pxA.FirstOrDefault();
-			if (battleCommand != null && (battleCommand._0024pHd() == BattleCommandType.ConnectStatusUpdate || battleCommand._0024pHd() == BattleCommandType.GiveUp || battleCommand._0024pHd() == BattleCommandType.GetReady))
+			IBattleCommand battleCommand = _0024KXA.FirstOrDefault();
+			if (battleCommand != null && (battleCommand._0024rId() == BattleCommandType.ConnectStatusUpdate || battleCommand._0024rId() == BattleCommandType.GiveUp || battleCommand._0024rId() == BattleCommandType.GetReady))
 			{
-				_0024pxA.RemoveAt(0);
-				m_controller._0024ejd(battleCommand);
+				_0024KXA.RemoveAt(0);
+				m_controller._0024gkd(battleCommand);
 				continue;
 			}
 			break;
 		}
 	}
 
-	private void _0024GId(BattleActorBase _1, Grid2D _1)
+	private void _0024IJd(BattleActorBase p1, Grid2D p2)
 	{
 	}
 
-	void IBattleEventListener.OnActorFormationSetup(BattleActorBase _1, Grid2D _1)
+	void IBattleEventListener.OnActorFormationSetup(BattleActorBase p1, Grid2D p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $GId
-		this._0024GId(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $IJd
+		this._0024IJd(p1, p2);
 	}
 
-	private void _0024hId(BattleActorBase _1, Grid2D _1)
-	{
-	}
-
-	void IBattleEventListener.OnActorFormationMove(BattleActorBase _1, Grid2D _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $hId
-		this._0024hId(_1, _1);
-	}
-
-	private void _0024HId(BattleActorBase _1, BattleActorBase _1, Grid2D _1, Grid2D _1)
+	private void _0024jJd(BattleActorBase p1, Grid2D p2)
 	{
 	}
 
-	void IBattleEventListener.OnActorFormationExchangePose(BattleActorBase _1, BattleActorBase _1, Grid2D _1, Grid2D _1)
+	void IBattleEventListener.OnActorFormationMove(BattleActorBase p1, Grid2D p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $HId
-		this._0024HId(_1, _1, _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $jJd
+		this._0024jJd(p1, p2);
 	}
 
-	private void _0024iId(BattleActorBase _1)
-	{
-	}
-
-	void IBattleEventListener.OnActorFormationRemove(BattleActorBase _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $iId
-		this._0024iId(_1);
-	}
-
-	public void OnFaBaoActorFormationSetup(BattleActorFaBao _1)
+	private void _0024JJd(BattleActorBase p1, BattleActorBase p2, Grid2D p3, Grid2D p4)
 	{
 	}
 
-	public void OnFaBaoActorFormationRemove(BattleActorFaBao _1)
+	void IBattleEventListener.OnActorFormationExchangePose(BattleActorBase p1, BattleActorBase p2, Grid2D p3, Grid2D p4)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $JJd
+		this._0024JJd(p1, p2, p3, p4);
+	}
+
+	private void _0024kJd(BattleActorBase p1)
 	{
 	}
 
-	public void OnReInforceActorFormationSetup(ControllerId _1, int _1, int _1, int _1)
+	void IBattleEventListener.OnActorFormationRemove(BattleActorBase p1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $kJd
+		this._0024kJd(p1);
+	}
+
+	public void OnFaBaoActorFormationSetup(BattleActorFaBao p1)
 	{
 	}
 
-	public void OnReInforceActorFormationRemove(ControllerId _1, int _1, int _1, int _1)
+	public void OnFaBaoActorFormationRemove(BattleActorFaBao p1)
 	{
 	}
 
-	public void OnReInforceActorFormationMove(ControllerId _1, int _1, int _1, int _1, int _1)
+	public void OnReInforceActorFormationSetup(ControllerId p1, int p2, int p3, int p4)
 	{
 	}
 
-	private void _0024IId(int _1, SkillTypeEnum _1, int _1, bool _1)
+	public void OnReInforceActorFormationRemove(ControllerId p1, int p2, int p3, int p4)
 	{
 	}
 
-	void IBattleEventListener.OnActorSkillChange(int _1, SkillTypeEnum _1, int _1, bool _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $IId
-		this._0024IId(_1, _1, _1, _1);
-	}
-
-	private void _0024jId(int _1, CharacterEquipType _1, int _1)
+	public void OnReInforceActorFormationMove(ControllerId p1, int p2, int p3, int p4, int p5)
 	{
 	}
 
-	void IBattleEventListener.OnActorTakeOnJewelry(int _1, CharacterEquipType _1, int _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $jId
-		this._0024jId(_1, _1, _1);
-	}
-
-	private void _0024JId(int _1, CharacterEquipType _1)
+	private void _0024KJd(int p1, SkillTypeEnum p2, int p3, bool p4)
 	{
 	}
 
-	void IBattleEventListener.OnActorTakeDownJewelry(int _1, CharacterEquipType _1)
+	void IBattleEventListener.OnActorSkillChange(int p1, SkillTypeEnum p2, int p3, bool p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $JId
-		this._0024JId(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $KJd
+		this._0024KJd(p1, p2, p3, p4);
 	}
 
-	private void _0024kId(int _1)
-	{
-	}
-
-	void IBattleEventListener.OnActorWeaponSoulUpdate(int _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $kId
-		this._0024kId(_1);
-	}
-
-	public void OnActorEnterBattle(BattleActorChar _1)
+	private void _0024lJd(int p1, CharacterEquipType p2, int p3)
 	{
 	}
 
-	public void OnActorSwapSkill(int _1, SkillTypeEnum _1, int _1, int _1, int _1)
+	void IBattleEventListener.OnActorTakeOnJewelry(int p1, CharacterEquipType p2, int p3)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $lJd
+		this._0024lJd(p1, p2, p3);
+	}
+
+	private void _0024LJd(int p1, CharacterEquipType p2)
 	{
 	}
 
-	private void _0024KId(BattleTeamPlayer _1)
+	void IBattleEventListener.OnActorTakeDownJewelry(int p1, CharacterEquipType p2)
 	{
-		_0024QxA++;
-		if (_0024QxA >= _0024aNb())
+		//ILSpy generated this explicit interface implementation from .override directive in $LJd
+		this._0024LJd(p1, p2);
+	}
+
+	private void _0024mJd(int p1)
+	{
+	}
+
+	void IBattleEventListener.OnActorWeaponSoulUpdate(int p1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $mJd
+		this._0024mJd(p1);
+	}
+
+	public void OnActorEnterBattle(BattleActorChar p1)
+	{
+	}
+
+	public void OnActorSwapSkill(int p1, SkillTypeEnum p2, int p3, int p4, int p5)
+	{
+	}
+
+	private void _0024MJd(BattleTeamPlayer p1)
+	{
+		_0024mXA++;
+		if (_0024mXA >= _0024gob())
 		{
-			_0024rxA = BattleState.InFight;
+			_0024MXA = BattleState.InFight;
 		}
 	}
 
-	void IBattleEventListener.OnTeamFormationSetupEnd(BattleTeamPlayer _1)
+	void IBattleEventListener.OnTeamFormationSetupEnd(BattleTeamPlayer p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $KId
-		this._0024KId(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $MJd
+		this._0024MJd(p1);
 	}
 
-	public void OnTeamCancelFormationSetup(BattleTeamPlayer _1)
+	public void OnTeamCancelFormationSetup(BattleTeamPlayer p1)
 	{
-		_0024QxA--;
-		if (_0024QxA < _0024aNb())
+		_0024mXA--;
+		if (_0024mXA < _0024gob())
 		{
-			_0024rxA = BattleState.InFormationSetup;
+			_0024MXA = BattleState.InFormationSetup;
 		}
 	}
 
-	public void OnTeamFormationConfirmTimeOut(ControllerId _1)
+	public void OnTeamFormationConfirmTimeOut(ControllerId p1)
 	{
 	}
 
-	public void OnTeamFormationTimeOutGiveUp(ControllerId _1)
+	public void OnTeamFormationTimeOutGiveUp(ControllerId p1)
 	{
 	}
 
-	private void _0024lId()
+	private void _0024nJd()
 	{
 	}
 
 	void IBattleEventListener.OnFormationSetupEnd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $lId
-		this._0024lId();
+		//ILSpy generated this explicit interface implementation from .override directive in $nJd
+		this._0024nJd();
 	}
 
 	public void OnAllPlayerGetReady()
 	{
 	}
 
-	private void _0024LId(bool _1)
+	private void _0024NJd(bool p1)
 	{
 	}
 
-	void IBattleEventListener.OnBattleStart(bool _1)
+	void IBattleEventListener.OnBattleStart(bool p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $LId
-		this._0024LId(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $NJd
+		this._0024NJd(p1);
 	}
 
-	private void _0024mId(bool _1)
-	{
-	}
-
-	void IBattleEventListener.OnBattleTurnStarting(bool _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $mId
-		this._0024mId(_1);
-	}
-
-	private void _0024MId(BattleCamp _1, bool _1)
+	private void _0024oJd(bool p1)
 	{
 	}
 
-	void IBattleEventListener.OnBattleCampActionStarting(BattleCamp _1, bool _1)
+	void IBattleEventListener.OnBattleTurnStarting(bool p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $MId
-		this._0024MId(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $oJd
+		this._0024oJd(p1);
 	}
 
-	private void _0024nId(BattleTeamBase _1, bool _1)
-	{
-	}
-
-	void IBattleEventListener.OnBattleTeamActiving(BattleTeamBase _1, bool _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $nId
-		this._0024nId(_1, _1);
-	}
-
-	private void _0024NId(BattleTeamBase _1, BattleTeamType _1, bool _1)
+	private void _0024OJd(BattleCamp p1, bool p2)
 	{
 	}
 
-	void IBattleEventListener.OnTeamTurnStarting(BattleTeamBase _1, BattleTeamType _1, bool _1)
+	void IBattleEventListener.OnBattleCampActionStarting(BattleCamp p1, bool p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $NId
-		this._0024NId(_1, _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $OJd
+		this._0024OJd(p1, p2);
 	}
 
-	private void _0024oId(BattleTeamBase _1)
-	{
-	}
-
-	void IBattleEventListener.OnTeamTurnStarted(BattleTeamBase _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $oId
-		this._0024oId(_1);
-	}
-
-	private void _0024OId(BattleActorBase _1)
+	private void _0024pJd(BattleTeamBase p1, bool p2)
 	{
 	}
 
-	void IBattleEventListener.OnFireEventOnActorExtraMove(BattleActorBase _1)
+	void IBattleEventListener.OnBattleTeamActiving(BattleTeamBase p1, bool p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $OId
-		this._0024OId(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $pJd
+		this._0024pJd(p1, p2);
 	}
 
-	private void _0024pId(bool _1)
-	{
-	}
-
-	void IBattleEventListener.OnBattleTurnEnding(bool _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $pId
-		this._0024pId(_1);
-	}
-
-	private void _0024PId(BattleTeamBase _1)
+	private void _0024PJd(BattleTeamBase p1, BattleTeamType p2, bool p3)
 	{
 	}
 
-	void IBattleEventListener.OnTeamTurnTimeOut(BattleTeamBase _1)
+	void IBattleEventListener.OnTeamTurnStarting(BattleTeamBase p1, BattleTeamType p2, bool p3)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $PId
-		this._0024PId(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $PJd
+		this._0024PJd(p1, p2, p3);
 	}
 
-	private void _0024qId(BattleTeamBase _1)
-	{
-	}
-
-	void IBattleEventListener.OnTeamTurnEnd(BattleTeamBase _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $qId
-		this._0024qId(_1);
-	}
-
-	private void _0024QId(BattleTeamBase _1, bool _1)
+	private void _0024qJd(BattleTeamBase p1)
 	{
 	}
 
-	void IBattleEventListener.OnTeamTurnEnding(BattleTeamBase _1, bool _1)
+	void IBattleEventListener.OnTeamTurnStarted(BattleTeamBase p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $QId
-		this._0024QId(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $qJd
+		this._0024qJd(p1);
 	}
 
-	private void _0024rId(List<ActionProcess> _1)
-	{
-	}
-
-	void IBattleEventListener.OnActorAction(List<ActionProcess> _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $rId
-		this._0024rId(_1);
-	}
-
-	private void _0024RId(BattleTeamBase _1)
-	{
-		_0024sxA = _1._0024oHA();
-		_0024RxA = true;
-		DebugUtility._0024qdb("BattleReplay4Online OnWaitInput controllerId:{0}", _1._0024oHA());
-	}
-
-	void IBattleEventListener.OnWaitInput(BattleTeamBase _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $RId
-		this._0024RId(_1);
-	}
-
-	public void OnTeamInputTimeOut(BattleTeamPlayer _1)
+	private void _0024QJd(BattleActorBase p1)
 	{
 	}
 
-	private void _0024sId(BattleTeamPlayer _1)
+	void IBattleEventListener.OnFireEventOnActorExtraMove(BattleActorBase p1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $QJd
+		this._0024QJd(p1);
+	}
+
+	private void _0024rJd(bool p1)
 	{
 	}
 
-	void IBattleEventListener.OnTeamTrusteeshipStatusChange(BattleTeamPlayer _1)
+	void IBattleEventListener.OnBattleTurnEnding(bool p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $sId
-		this._0024sId(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $rJd
+		this._0024rJd(p1);
 	}
 
-	private void _0024SId(int _1, int _1)
-	{
-	}
-
-	void IBattleEventListener.OnBattleCtxParamChange(int _1, int _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $SId
-		this._0024SId(_1, _1);
-	}
-
-	private void _0024tId(BattleRecord _1, bool _1)
+	private void _0024RJd(BattleTeamBase p1)
 	{
 	}
 
-	void IBattleEventListener.OnBattleEnding(BattleRecord _1, bool _1)
+	void IBattleEventListener.OnTeamTurnTimeOut(BattleTeamBase p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $tId
-		this._0024tId(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $RJd
+		this._0024RJd(p1);
 	}
 
-	private void _0024TId(BattleRecord _1)
+	private void _0024sJd(BattleTeamBase p1)
 	{
 	}
 
-	void IBattleEventListener.OnBattleEnd(BattleRecord _1)
+	void IBattleEventListener.OnTeamTurnEnd(BattleTeamBase p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $TId
-		this._0024TId(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $sJd
+		this._0024sJd(p1);
 	}
 
-	private void _0024uId(Battle4CutScene _1)
+	private void _0024SJd(BattleTeamBase p1, bool p2)
 	{
-		_1._0024Wcd();
 	}
 
-	void IBattleEventListener.OnPostCutsceneStart(Battle4CutScene _1)
+	void IBattleEventListener.OnTeamTurnEnding(BattleTeamBase p1, bool p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $uId
-		this._0024uId(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $SJd
+		this._0024SJd(p1, p2);
 	}
 
-	private void _0024UId()
+	private void _0024tJd(List<ActionProcess> p1)
+	{
+	}
+
+	void IBattleEventListener.OnActorAction(List<ActionProcess> p1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $tJd
+		this._0024tJd(p1);
+	}
+
+	private void _0024TJd(BattleTeamBase p1)
+	{
+		_0024NXA = p1._0024CiA();
+		_0024nXA = true;
+		DebugUtility._0024VDb("BattleReplay4Online OnWaitInput controllerId:{0}", p1._0024CiA());
+	}
+
+	void IBattleEventListener.OnWaitInput(BattleTeamBase p1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $TJd
+		this._0024TJd(p1);
+	}
+
+	public void OnTeamInputTimeOut(BattleTeamPlayer p1)
+	{
+	}
+
+	private void _0024uJd(BattleTeamPlayer p1)
+	{
+	}
+
+	void IBattleEventListener.OnTeamTrusteeshipStatusChange(BattleTeamPlayer p1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $uJd
+		this._0024uJd(p1);
+	}
+
+	private void _0024UJd(int p1, int p2)
+	{
+	}
+
+	void IBattleEventListener.OnBattleCtxParamChange(int p1, int p2)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $UJd
+		this._0024UJd(p1, p2);
+	}
+
+	private void _0024vJd(BattleRecord p1, bool p2)
+	{
+	}
+
+	void IBattleEventListener.OnBattleEnding(BattleRecord p1, bool p2)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $vJd
+		this._0024vJd(p1, p2);
+	}
+
+	private void _0024VJd(BattleRecord p1)
+	{
+	}
+
+	void IBattleEventListener.OnBattleEnd(BattleRecord p1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $VJd
+		this._0024VJd(p1);
+	}
+
+	private void _0024wJd(Battle4CutScene p1)
+	{
+		p1._0024Ydd();
+	}
+
+	void IBattleEventListener.OnPostCutsceneStart(Battle4CutScene p1)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $wJd
+		this._0024wJd(p1);
+	}
+
+	private void _0024WJd()
 	{
 	}
 
 	void IBattleEventListener.OnPostCutsceneEnd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $UId
-		this._0024UId();
+		//ILSpy generated this explicit interface implementation from .override directive in $WJd
+		this._0024WJd();
 	}
 
-	private void _0024vId(BattleRecord _1)
+	private void _0024xJd(BattleRecord p1)
 	{
 	}
 
-	void IBattleEventListener.OnBattleFinalize(BattleRecord _1)
+	void IBattleEventListener.OnBattleFinalize(BattleRecord p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $vId
-		this._0024vId(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $xJd
+		this._0024xJd(p1);
 	}
 
-	private void _0024VId()
+	private void _0024XJd()
 	{
 	}
 
 	void IBattleEventListener.OnBattleRebuildBegin()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $VId
-		this._0024VId();
+		//ILSpy generated this explicit interface implementation from .override directive in $XJd
+		this._0024XJd();
 	}
 
-	private void _0024wId()
+	private void _0024yJd()
 	{
-		if (_0024OxA != null)
+		if (_0024kXA != null)
 		{
-			_0024OxA(0);
+			_0024kXA(0);
 		}
 	}
 
 	void IBattleEventListener.OnBattleRebuildEnd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $wId
-		this._0024wId();
+		//ILSpy generated this explicit interface implementation from .override directive in $yJd
+		this._0024yJd();
 	}
 
-	private void _0024WId()
+	private void _0024YJd()
 	{
-		if (_0024OxA != null)
+		if (_0024kXA != null)
 		{
-			_0024OxA(1);
+			_0024kXA(1);
 		}
 	}
 
 	void IBattleEventListener.OnBattleRebuildFail()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $WId
-		this._0024WId();
+		//ILSpy generated this explicit interface implementation from .override directive in $YJd
+		this._0024YJd();
 	}
 
-	private void _0024xId(ControllerId _1, bool _1)
+	private void _0024zJd(ControllerId p1, bool p2)
 	{
 	}
 
-	void IBattleEventListener._0024Wfd(ControllerId _1, bool _1)
+	void IBattleEventListener._0024Ygd(ControllerId p1, bool p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $xId
-		this._0024xId(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $zJd
+		this._0024zJd(p1, p2);
 	}
 
-	private void _0024XId(BattleCamp _1, bool _1)
-	{
-	}
-
-	void IBattleEventListener._0024xfd(BattleCamp _1, bool _1)
-	{
-		//ILSpy generated this explicit interface implementation from .override directive in $XId
-		this._0024XId(_1, _1);
-	}
-
-	private void _0024yId(ControllerId _1, bool _1)
+	private void _0024ZJd(BattleCamp p1, bool p2)
 	{
 	}
 
-	void IBattleEventListener._0024Xfd(ControllerId _1, bool _1)
+	void IBattleEventListener._0024zgd(BattleCamp p1, bool p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $yId
-		this._0024yId(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $ZJd
+		this._0024ZJd(p1, p2);
 	}
 
-	public void OnBattleSetAssist(ControllerId _1, int _1)
+	private void _0024akd(ControllerId p1, bool p2)
+	{
+	}
+
+	void IBattleEventListener._0024Zgd(ControllerId p1, bool p2)
+	{
+		//ILSpy generated this explicit interface implementation from .override directive in $akd
+		this._0024akd(p1, p2);
+	}
+
+	public void OnBattleSetAssist(ControllerId p1, int p2)
 	{
 	}
 
 	public void OnBanPickSetupStart()
 	{
-		_0024rxA = BattleState.InBanPick;
+		_0024MXA = BattleState.InBanPick;
 	}
 
-	public void OnBanPickSequenceStart(ControllerId _1, int _1, int _1, long _1)
+	public void OnBanPickSequenceStart(ControllerId p1, int p2, int p3, long p4)
 	{
 	}
 
-	public void OnBanPickSequenceEnd(ControllerId _1, int _1, List<int> _1)
+	public void OnBanPickSequenceEnd(ControllerId p1, int p2, List<int> p3)
 	{
 	}
 
@@ -752,73 +752,73 @@ public class BattleReplay4Online : IBattleReplay, IBattleEventListener
 	{
 	}
 
-	public void OnPrePick(ControllerId _1, int _1, List<int> _1)
+	public void OnPrePick(ControllerId p1, int p2, List<int> p3)
 	{
 	}
 
-	public void OnSetFirstAction(ControllerId _1)
+	public void OnSetFirstAction(ControllerId p1)
 	{
 	}
 
-	public void OnUpdatePrepareTeam(ControllerId _1, List<int> _1)
+	public void OnUpdatePrepareTeam(ControllerId p1, List<int> p2)
 	{
 	}
 
-	public void OnSetFirstActionBegin(long _1)
+	public void OnSetFirstActionBegin(long p1)
 	{
 	}
 
-	public void OnUpdatePrepareTeamBegin(long _1)
+	public void OnUpdatePrepareTeamBegin(long p1)
 	{
 	}
 
-	public void OnStartTeamQuitVote(ControllerId _1)
+	public void OnStartTeamQuitVote(ControllerId p1)
 	{
-		DebugUtility._0024qdb("BattleReplay4Online OnStartTeamQuitVote controllerId:{0}", _1);
+		DebugUtility._0024VDb("BattleReplay4Online OnStartTeamQuitVote controllerId:{0}", p1);
 	}
 
-	public void OnJoinTeamQuitVote(ControllerId _1, TeamVoteStatus _1)
+	public void OnJoinTeamQuitVote(ControllerId p1, TeamVoteStatus p2)
 	{
-		DebugUtility._0024qdb("BattleReplay4Online OnJoinTeamQuitVote controllerId:{0} status:{1}", _1, _1);
+		DebugUtility._0024VDb("BattleReplay4Online OnJoinTeamQuitVote controllerId:{0} status:{1}", p1, p2);
 	}
 
-	public void OnNotifyTeamQuitVoteResult(bool _1, TeamQuitVoteInfo _1)
+	public void OnNotifyTeamQuitVoteResult(bool p1, TeamQuitVoteInfo p2)
 	{
-		DebugUtility._0024qdb("BattleReplay4Online OnNotifyTeamQuitVoteResult isQuit:{0}", _1);
+		DebugUtility._0024VDb("BattleReplay4Online OnNotifyTeamQuitVoteResult isQuit:{0}", p1);
 	}
 
 	public void OnSkipReplayEnd()
 	{
 	}
 
-	public void OnPutCardIntoHand(ControllerId _1, BattleSouShenCard _1)
+	public void OnPutCardIntoHand(ControllerId p1, BattleSouShenCard p2)
 	{
 	}
 
-	public void OnPutCardIntoCemetery(ControllerId _1, BattleSouShenCard _1)
+	public void OnPutCardIntoCemetery(ControllerId p1, BattleSouShenCard p2)
 	{
 	}
 
-	public void OnPopSelectBuf(int _1, List<int> _1)
+	public void OnPopSelectBuf(int p1, List<int> p2)
 	{
 	}
 
-	public void _0024DNb(IBattleCommand _1)
+	public void _0024Job(IBattleCommand p1)
 	{
-		if (!_0024PxA.Contains(_1._0024qHd()))
+		if (!_0024lXA.Contains(p1._0024sId()))
 		{
-			DebugUtility._0024qdb("AddPendingCommand BattleCommandCommitNtf stepNum:{0} battleCommand:{1} isAnyProcessInPlaying:{2}", _1._0024qHd(), _1._0024PHd(), m_battle._0024fWA());
-			_0024pxA.Add(_1);
-			_0024pxA.Sort((IBattleCommand battleCommand, IBattleCommand battleCommand2) => battleCommand._0024qHd() - battleCommand2._0024qHd());
-			_0024PxA.Add(_1._0024qHd());
+			DebugUtility._0024VDb("AddPendingCommand BattleCommandCommitNtf stepNum:{0} battleCommand:{1} isAnyProcessInPlaying:{2}", p1._0024sId(), p1._0024RId(), m_battle._0024zWA());
+			_0024KXA.Add(p1);
+			_0024KXA.Sort((IBattleCommand battleCommand, IBattleCommand battleCommand2) => battleCommand._0024sId() - battleCommand2._0024sId());
+			_0024lXA.Add(p1._0024sId());
 		}
 	}
 
-	public bool _0024eNb(BattleCommandType _1, ControllerId _1)
+	public bool _0024kob(BattleCommandType p1, ControllerId p2)
 	{
-		foreach (IBattleCommand item in _0024pxA)
+		foreach (IBattleCommand item in _0024KXA)
 		{
-			if (item._0024pHd() == _1 && item._0024OHd() == _1)
+			if (item._0024rId() == p1 && item._0024QId() == p2)
 			{
 				return true;
 			}
@@ -826,8 +826,8 @@ public class BattleReplay4Online : IBattleReplay, IBattleEventListener
 		return false;
 	}
 
-	public IEnumerable<IBattleCommand> _0024ENb()
+	public IEnumerable<IBattleCommand> _0024Kob()
 	{
-		return _0024pxA;
+		return _0024KXA;
 	}
 }

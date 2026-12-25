@@ -518,7 +518,7 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string MinorLvStrKey
@@ -533,7 +533,7 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 		}
 	}
 
-	public string MinorLv => ConfigDataUtils._0024MGb(MinorLvStrKey);
+	public string MinorLv => ConfigDataUtils._0024Shb(MinorLvStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPeakArenaDanInfo()
@@ -541,42 +541,42 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPeakArenaDanInfo(ConfigDataPeakArenaDanInfo _1)
+	public ConfigDataPeakArenaDanInfo(ConfigDataPeakArenaDanInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		DisplayDan_ = _1.DisplayDan_;
-		DanGroup_ = _1.DanGroup_;
-		IsDanProtected_ = _1.IsDanProtected_;
-		BaselineScore_ = _1.BaselineScore_;
-		BaselineStar_ = _1.BaselineStar_;
-		WinBasicStar_ = _1.WinBasicStar_;
-		LossBasicStar_ = _1.LossBasicStar_;
-		NextSeasonDan_ = _1.NextSeasonDan_;
-		WinScoreDiffBonus_ = _1.WinScoreDiffBonus_.Clone();
-		LossScoreDiffBonus_ = _1.LossScoreDiffBonus_.Clone();
-		ConsecutiveWinScoreBonus_ = _1.ConsecutiveWinScoreBonus_.Clone();
-		WinBasicScore_ = _1.WinBasicScore_;
-		LossBasicScore_ = _1.LossBasicScore_;
-		WaitingTimeAdjustment_ = _1.WaitingTimeAdjustment_.Clone();
-		ContinueMatchProtection_ = _1.ContinueMatchProtection_;
-		ConsecutiveWinsMatchmakingScoreAdjustment_ = _1.ConsecutiveWinsMatchmakingScoreAdjustment_.Clone();
-		HotBasicScore_ = _1.HotBasicScore_;
-		HotScoreAdjustment_ = _1.HotScoreAdjustment_;
-		HotScoreRange_ = _1.HotScoreRange_;
-		ActivityHotScore_ = _1.ActivityHotScore_;
-		Icon_ = _1.Icon_;
-		IconPrefab_ = _1.IconPrefab_;
-		DanRewardMailTemplateId_ = _1.DanRewardMailTemplateId_;
-		FirstDanRewardDropId_ = _1.FirstDanRewardDropId_;
-		DanRewardCondition_ = _1.DanRewardCondition_;
-		IsBanPickMod_ = _1.IsBanPickMod_;
-		IsTeamCheck_ = _1.IsTeamCheck_;
-		CanUseProtectItem_ = _1.CanUseProtectItem_;
-		UsePublicBoxPlayerCount_ = _1.UsePublicBoxPlayerCount_;
-		NameStrKey_ = _1.NameStrKey_;
-		MinorLvStrKey_ = _1.MinorLvStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		DisplayDan_ = p1.DisplayDan_;
+		DanGroup_ = p1.DanGroup_;
+		IsDanProtected_ = p1.IsDanProtected_;
+		BaselineScore_ = p1.BaselineScore_;
+		BaselineStar_ = p1.BaselineStar_;
+		WinBasicStar_ = p1.WinBasicStar_;
+		LossBasicStar_ = p1.LossBasicStar_;
+		NextSeasonDan_ = p1.NextSeasonDan_;
+		WinScoreDiffBonus_ = p1.WinScoreDiffBonus_.Clone();
+		LossScoreDiffBonus_ = p1.LossScoreDiffBonus_.Clone();
+		ConsecutiveWinScoreBonus_ = p1.ConsecutiveWinScoreBonus_.Clone();
+		WinBasicScore_ = p1.WinBasicScore_;
+		LossBasicScore_ = p1.LossBasicScore_;
+		WaitingTimeAdjustment_ = p1.WaitingTimeAdjustment_.Clone();
+		ContinueMatchProtection_ = p1.ContinueMatchProtection_;
+		ConsecutiveWinsMatchmakingScoreAdjustment_ = p1.ConsecutiveWinsMatchmakingScoreAdjustment_.Clone();
+		HotBasicScore_ = p1.HotBasicScore_;
+		HotScoreAdjustment_ = p1.HotScoreAdjustment_;
+		HotScoreRange_ = p1.HotScoreRange_;
+		ActivityHotScore_ = p1.ActivityHotScore_;
+		Icon_ = p1.Icon_;
+		IconPrefab_ = p1.IconPrefab_;
+		DanRewardMailTemplateId_ = p1.DanRewardMailTemplateId_;
+		FirstDanRewardDropId_ = p1.FirstDanRewardDropId_;
+		DanRewardCondition_ = p1.DanRewardCondition_;
+		IsBanPickMod_ = p1.IsBanPickMod_;
+		IsTeamCheck_ = p1.IsTeamCheck_;
+		CanUseProtectItem_ = p1.CanUseProtectItem_;
+		UsePublicBoxPlayerCount_ = p1.UsePublicBoxPlayerCount_;
+		NameStrKey_ = p1.NameStrKey_;
+		MinorLvStrKey_ = p1.MinorLvStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -586,151 +586,151 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPeakArenaDanInfo);
+		return Equals(p1 as ConfigDataPeakArenaDanInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPeakArenaDanInfo _1)
+	public bool Equals(ConfigDataPeakArenaDanInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (DisplayDan != _1.DisplayDan)
+		if (DisplayDan != p1.DisplayDan)
 		{
 			return false;
 		}
-		if (DanGroup != _1.DanGroup)
+		if (DanGroup != p1.DanGroup)
 		{
 			return false;
 		}
-		if (IsDanProtected != _1.IsDanProtected)
+		if (IsDanProtected != p1.IsDanProtected)
 		{
 			return false;
 		}
-		if (BaselineScore != _1.BaselineScore)
+		if (BaselineScore != p1.BaselineScore)
 		{
 			return false;
 		}
-		if (BaselineStar != _1.BaselineStar)
+		if (BaselineStar != p1.BaselineStar)
 		{
 			return false;
 		}
-		if (WinBasicStar != _1.WinBasicStar)
+		if (WinBasicStar != p1.WinBasicStar)
 		{
 			return false;
 		}
-		if (LossBasicStar != _1.LossBasicStar)
+		if (LossBasicStar != p1.LossBasicStar)
 		{
 			return false;
 		}
-		if (NextSeasonDan != _1.NextSeasonDan)
+		if (NextSeasonDan != p1.NextSeasonDan)
 		{
 			return false;
 		}
-		if (!WinScoreDiffBonus_.Equals(_1.WinScoreDiffBonus_))
+		if (!WinScoreDiffBonus_.Equals(p1.WinScoreDiffBonus_))
 		{
 			return false;
 		}
-		if (!LossScoreDiffBonus_.Equals(_1.LossScoreDiffBonus_))
+		if (!LossScoreDiffBonus_.Equals(p1.LossScoreDiffBonus_))
 		{
 			return false;
 		}
-		if (!ConsecutiveWinScoreBonus_.Equals(_1.ConsecutiveWinScoreBonus_))
+		if (!ConsecutiveWinScoreBonus_.Equals(p1.ConsecutiveWinScoreBonus_))
 		{
 			return false;
 		}
-		if (WinBasicScore != _1.WinBasicScore)
+		if (WinBasicScore != p1.WinBasicScore)
 		{
 			return false;
 		}
-		if (LossBasicScore != _1.LossBasicScore)
+		if (LossBasicScore != p1.LossBasicScore)
 		{
 			return false;
 		}
-		if (!WaitingTimeAdjustment_.Equals(_1.WaitingTimeAdjustment_))
+		if (!WaitingTimeAdjustment_.Equals(p1.WaitingTimeAdjustment_))
 		{
 			return false;
 		}
-		if (ContinueMatchProtection != _1.ContinueMatchProtection)
+		if (ContinueMatchProtection != p1.ContinueMatchProtection)
 		{
 			return false;
 		}
-		if (!ConsecutiveWinsMatchmakingScoreAdjustment_.Equals(_1.ConsecutiveWinsMatchmakingScoreAdjustment_))
+		if (!ConsecutiveWinsMatchmakingScoreAdjustment_.Equals(p1.ConsecutiveWinsMatchmakingScoreAdjustment_))
 		{
 			return false;
 		}
-		if (HotBasicScore != _1.HotBasicScore)
+		if (HotBasicScore != p1.HotBasicScore)
 		{
 			return false;
 		}
-		if (HotScoreAdjustment != _1.HotScoreAdjustment)
+		if (HotScoreAdjustment != p1.HotScoreAdjustment)
 		{
 			return false;
 		}
-		if (HotScoreRange != _1.HotScoreRange)
+		if (HotScoreRange != p1.HotScoreRange)
 		{
 			return false;
 		}
-		if (ActivityHotScore != _1.ActivityHotScore)
+		if (ActivityHotScore != p1.ActivityHotScore)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (IconPrefab != _1.IconPrefab)
+		if (IconPrefab != p1.IconPrefab)
 		{
 			return false;
 		}
-		if (DanRewardMailTemplateId != _1.DanRewardMailTemplateId)
+		if (DanRewardMailTemplateId != p1.DanRewardMailTemplateId)
 		{
 			return false;
 		}
-		if (FirstDanRewardDropId != _1.FirstDanRewardDropId)
+		if (FirstDanRewardDropId != p1.FirstDanRewardDropId)
 		{
 			return false;
 		}
-		if (DanRewardCondition != _1.DanRewardCondition)
+		if (DanRewardCondition != p1.DanRewardCondition)
 		{
 			return false;
 		}
-		if (IsBanPickMod != _1.IsBanPickMod)
+		if (IsBanPickMod != p1.IsBanPickMod)
 		{
 			return false;
 		}
-		if (IsTeamCheck != _1.IsTeamCheck)
+		if (IsTeamCheck != p1.IsTeamCheck)
 		{
 			return false;
 		}
-		if (CanUseProtectItem != _1.CanUseProtectItem)
+		if (CanUseProtectItem != p1.CanUseProtectItem)
 		{
 			return false;
 		}
-		if (UsePublicBoxPlayerCount != _1.UsePublicBoxPlayerCount)
+		if (UsePublicBoxPlayerCount != p1.UsePublicBoxPlayerCount)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (MinorLvStrKey != _1.MinorLvStrKey)
+		if (MinorLvStrKey != p1.MinorLvStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -864,151 +864,151 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (DisplayDan != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(DisplayDan);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(DisplayDan);
 		}
 		if (DanGroup != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DanGroup);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DanGroup);
 		}
 		if (IsDanProtected)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsDanProtected);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsDanProtected);
 		}
 		if (BaselineScore != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BaselineScore);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BaselineScore);
 		}
 		if (BaselineStar != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(BaselineStar);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(BaselineStar);
 		}
 		if (WinBasicStar != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(WinBasicStar);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(WinBasicStar);
 		}
 		if (LossBasicStar != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(LossBasicStar);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(LossBasicStar);
 		}
 		if (NextSeasonDan != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(NextSeasonDan);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(NextSeasonDan);
 		}
-		WinScoreDiffBonus_.WriteTo(_1, _repeated_WinScoreDiffBonus_codec);
-		LossScoreDiffBonus_.WriteTo(_1, _repeated_LossScoreDiffBonus_codec);
-		ConsecutiveWinScoreBonus_.WriteTo(_1, _repeated_ConsecutiveWinScoreBonus_codec);
+		WinScoreDiffBonus_.WriteTo(p1, _repeated_WinScoreDiffBonus_codec);
+		LossScoreDiffBonus_.WriteTo(p1, _repeated_LossScoreDiffBonus_codec);
+		ConsecutiveWinScoreBonus_.WriteTo(p1, _repeated_ConsecutiveWinScoreBonus_codec);
 		if (WinBasicScore != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(WinBasicScore);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(WinBasicScore);
 		}
 		if (LossBasicScore != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(LossBasicScore);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(LossBasicScore);
 		}
-		WaitingTimeAdjustment_.WriteTo(_1, _repeated_WaitingTimeAdjustment_codec);
+		WaitingTimeAdjustment_.WriteTo(p1, _repeated_WaitingTimeAdjustment_codec);
 		if (ContinueMatchProtection != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(ContinueMatchProtection);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(ContinueMatchProtection);
 		}
-		ConsecutiveWinsMatchmakingScoreAdjustment_.WriteTo(_1, _repeated_ConsecutiveWinsMatchmakingScoreAdjustment_codec);
+		ConsecutiveWinsMatchmakingScoreAdjustment_.WriteTo(p1, _repeated_ConsecutiveWinsMatchmakingScoreAdjustment_codec);
 		if (HotBasicScore != 0)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt32(HotBasicScore);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt32(HotBasicScore);
 		}
 		if (HotScoreAdjustment != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(HotScoreAdjustment);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(HotScoreAdjustment);
 		}
 		if (HotScoreRange != 0)
 		{
-			_1.WriteRawTag(168, 1);
-			_1.WriteInt32(HotScoreRange);
+			p1.WriteRawTag(168, 1);
+			p1.WriteInt32(HotScoreRange);
 		}
 		if (ActivityHotScore != 0)
 		{
-			_1.WriteRawTag(176, 1);
-			_1.WriteInt32(ActivityHotScore);
+			p1.WriteRawTag(176, 1);
+			p1.WriteInt32(ActivityHotScore);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(186, 1);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(186, 1);
+			p1.WriteString(Icon);
 		}
 		if (IconPrefab.Length != 0)
 		{
-			_1.WriteRawTag(194, 1);
-			_1.WriteString(IconPrefab);
+			p1.WriteRawTag(194, 1);
+			p1.WriteString(IconPrefab);
 		}
 		if (DanRewardMailTemplateId != 0)
 		{
-			_1.WriteRawTag(200, 1);
-			_1.WriteInt32(DanRewardMailTemplateId);
+			p1.WriteRawTag(200, 1);
+			p1.WriteInt32(DanRewardMailTemplateId);
 		}
 		if (FirstDanRewardDropId != 0)
 		{
-			_1.WriteRawTag(208, 1);
-			_1.WriteInt32(FirstDanRewardDropId);
+			p1.WriteRawTag(208, 1);
+			p1.WriteInt32(FirstDanRewardDropId);
 		}
 		if (DanRewardCondition != 0)
 		{
-			_1.WriteRawTag(216, 1);
-			_1.WriteInt32(DanRewardCondition);
+			p1.WriteRawTag(216, 1);
+			p1.WriteInt32(DanRewardCondition);
 		}
 		if (IsBanPickMod)
 		{
-			_1.WriteRawTag(224, 1);
-			_1.WriteBool(IsBanPickMod);
+			p1.WriteRawTag(224, 1);
+			p1.WriteBool(IsBanPickMod);
 		}
 		if (IsTeamCheck)
 		{
-			_1.WriteRawTag(232, 1);
-			_1.WriteBool(IsTeamCheck);
+			p1.WriteRawTag(232, 1);
+			p1.WriteBool(IsTeamCheck);
 		}
 		if (CanUseProtectItem)
 		{
-			_1.WriteRawTag(240, 1);
-			_1.WriteBool(CanUseProtectItem);
+			p1.WriteRawTag(240, 1);
+			p1.WriteBool(CanUseProtectItem);
 		}
 		if (UsePublicBoxPlayerCount != 0)
 		{
-			_1.WriteRawTag(248, 1);
-			_1.WriteInt32(UsePublicBoxPlayerCount);
+			p1.WriteRawTag(248, 1);
+			p1.WriteInt32(UsePublicBoxPlayerCount);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 2);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(130, 2);
+			p1.WriteString(NameStrKey);
 		}
 		if (MinorLvStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 2);
-			_1.WriteString(MinorLvStrKey);
+			p1.WriteRawTag(138, 2);
+			p1.WriteString(MinorLvStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -1137,52 +1137,52 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPeakArenaDanInfo _1)
+	public void MergeFrom(ConfigDataPeakArenaDanInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.DisplayDan != 0)
+		if (p1.DisplayDan != 0)
 		{
-			DisplayDan = _1.DisplayDan;
+			DisplayDan = p1.DisplayDan;
 		}
-		if (_1.DanGroup != 0)
+		if (p1.DanGroup != 0)
 		{
-			DanGroup = _1.DanGroup;
+			DanGroup = p1.DanGroup;
 		}
-		if (_1.IsDanProtected)
+		if (p1.IsDanProtected)
 		{
-			IsDanProtected = _1.IsDanProtected;
+			IsDanProtected = p1.IsDanProtected;
 		}
-		if (_1.BaselineScore != 0)
+		if (p1.BaselineScore != 0)
 		{
-			BaselineScore = _1.BaselineScore;
+			BaselineScore = p1.BaselineScore;
 		}
-		if (_1.BaselineStar != 0)
+		if (p1.BaselineStar != 0)
 		{
-			BaselineStar = _1.BaselineStar;
+			BaselineStar = p1.BaselineStar;
 		}
-		if (_1.WinBasicStar != 0)
+		if (p1.WinBasicStar != 0)
 		{
-			WinBasicStar = _1.WinBasicStar;
+			WinBasicStar = p1.WinBasicStar;
 		}
-		if (_1.LossBasicStar != 0)
+		if (p1.LossBasicStar != 0)
 		{
-			LossBasicStar = _1.LossBasicStar;
+			LossBasicStar = p1.LossBasicStar;
 		}
-		if (_1.NextSeasonDan != 0)
+		if (p1.NextSeasonDan != 0)
 		{
-			NextSeasonDan = _1.NextSeasonDan;
+			NextSeasonDan = p1.NextSeasonDan;
 		}
 		if (WinScoreDiffBonus_ == CommonFields.DefaultPeakArenaScoreDiffs)
 		{
 			WinScoreDiffBonus_ = CommonFields.TempPeakArenaScoreDiffs;
-			WinScoreDiffBonus_.Add(_1.WinScoreDiffBonus_);
+			WinScoreDiffBonus_.Add(p1.WinScoreDiffBonus_);
 			if (WinScoreDiffBonus_.Count != 0)
 			{
 				CommonFields.TempPeakArenaScoreDiffs = new RepeatedField<PeakArenaScoreDiff>();
@@ -1194,12 +1194,12 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 		}
 		else
 		{
-			WinScoreDiffBonus_.Add(_1.WinScoreDiffBonus_);
+			WinScoreDiffBonus_.Add(p1.WinScoreDiffBonus_);
 		}
 		if (LossScoreDiffBonus_ == CommonFields.DefaultPeakArenaScoreDiffs)
 		{
 			LossScoreDiffBonus_ = CommonFields.TempPeakArenaScoreDiffs;
-			LossScoreDiffBonus_.Add(_1.LossScoreDiffBonus_);
+			LossScoreDiffBonus_.Add(p1.LossScoreDiffBonus_);
 			if (LossScoreDiffBonus_.Count != 0)
 			{
 				CommonFields.TempPeakArenaScoreDiffs = new RepeatedField<PeakArenaScoreDiff>();
@@ -1211,12 +1211,12 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 		}
 		else
 		{
-			LossScoreDiffBonus_.Add(_1.LossScoreDiffBonus_);
+			LossScoreDiffBonus_.Add(p1.LossScoreDiffBonus_);
 		}
 		if (ConsecutiveWinScoreBonus_ == CommonFields.DefaultPeakArenaConsecutiveWinss)
 		{
 			ConsecutiveWinScoreBonus_ = CommonFields.TempPeakArenaConsecutiveWinss;
-			ConsecutiveWinScoreBonus_.Add(_1.ConsecutiveWinScoreBonus_);
+			ConsecutiveWinScoreBonus_.Add(p1.ConsecutiveWinScoreBonus_);
 			if (ConsecutiveWinScoreBonus_.Count != 0)
 			{
 				CommonFields.TempPeakArenaConsecutiveWinss = new RepeatedField<PeakArenaConsecutiveWins>();
@@ -1228,20 +1228,20 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 		}
 		else
 		{
-			ConsecutiveWinScoreBonus_.Add(_1.ConsecutiveWinScoreBonus_);
+			ConsecutiveWinScoreBonus_.Add(p1.ConsecutiveWinScoreBonus_);
 		}
-		if (_1.WinBasicScore != 0)
+		if (p1.WinBasicScore != 0)
 		{
-			WinBasicScore = _1.WinBasicScore;
+			WinBasicScore = p1.WinBasicScore;
 		}
-		if (_1.LossBasicScore != 0)
+		if (p1.LossBasicScore != 0)
 		{
-			LossBasicScore = _1.LossBasicScore;
+			LossBasicScore = p1.LossBasicScore;
 		}
 		if (WaitingTimeAdjustment_ == CommonFields.DefaultWaitingTimeInfos)
 		{
 			WaitingTimeAdjustment_ = CommonFields.TempWaitingTimeInfos;
-			WaitingTimeAdjustment_.Add(_1.WaitingTimeAdjustment_);
+			WaitingTimeAdjustment_.Add(p1.WaitingTimeAdjustment_);
 			if (WaitingTimeAdjustment_.Count != 0)
 			{
 				CommonFields.TempWaitingTimeInfos = new RepeatedField<WaitingTimeInfo>();
@@ -1253,16 +1253,16 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 		}
 		else
 		{
-			WaitingTimeAdjustment_.Add(_1.WaitingTimeAdjustment_);
+			WaitingTimeAdjustment_.Add(p1.WaitingTimeAdjustment_);
 		}
-		if (_1.ContinueMatchProtection != 0)
+		if (p1.ContinueMatchProtection != 0)
 		{
-			ContinueMatchProtection = _1.ContinueMatchProtection;
+			ContinueMatchProtection = p1.ContinueMatchProtection;
 		}
 		if (ConsecutiveWinsMatchmakingScoreAdjustment_ == CommonFields.DefaultPeakArenaConsecutiveWinsMatchmakingScoreInfos)
 		{
 			ConsecutiveWinsMatchmakingScoreAdjustment_ = CommonFields.TempPeakArenaConsecutiveWinsMatchmakingScoreInfos;
-			ConsecutiveWinsMatchmakingScoreAdjustment_.Add(_1.ConsecutiveWinsMatchmakingScoreAdjustment_);
+			ConsecutiveWinsMatchmakingScoreAdjustment_.Add(p1.ConsecutiveWinsMatchmakingScoreAdjustment_);
 			if (ConsecutiveWinsMatchmakingScoreAdjustment_.Count != 0)
 			{
 				CommonFields.TempPeakArenaConsecutiveWinsMatchmakingScoreInfos = new RepeatedField<PeakArenaConsecutiveWinsMatchmakingScoreInfo>();
@@ -1274,114 +1274,114 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 		}
 		else
 		{
-			ConsecutiveWinsMatchmakingScoreAdjustment_.Add(_1.ConsecutiveWinsMatchmakingScoreAdjustment_);
+			ConsecutiveWinsMatchmakingScoreAdjustment_.Add(p1.ConsecutiveWinsMatchmakingScoreAdjustment_);
 		}
-		if (_1.HotBasicScore != 0)
+		if (p1.HotBasicScore != 0)
 		{
-			HotBasicScore = _1.HotBasicScore;
+			HotBasicScore = p1.HotBasicScore;
 		}
-		if (_1.HotScoreAdjustment != 0)
+		if (p1.HotScoreAdjustment != 0)
 		{
-			HotScoreAdjustment = _1.HotScoreAdjustment;
+			HotScoreAdjustment = p1.HotScoreAdjustment;
 		}
-		if (_1.HotScoreRange != 0)
+		if (p1.HotScoreRange != 0)
 		{
-			HotScoreRange = _1.HotScoreRange;
+			HotScoreRange = p1.HotScoreRange;
 		}
-		if (_1.ActivityHotScore != 0)
+		if (p1.ActivityHotScore != 0)
 		{
-			ActivityHotScore = _1.ActivityHotScore;
+			ActivityHotScore = p1.ActivityHotScore;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.IconPrefab.Length != 0)
+		if (p1.IconPrefab.Length != 0)
 		{
-			IconPrefab = _1.IconPrefab;
+			IconPrefab = p1.IconPrefab;
 		}
-		if (_1.DanRewardMailTemplateId != 0)
+		if (p1.DanRewardMailTemplateId != 0)
 		{
-			DanRewardMailTemplateId = _1.DanRewardMailTemplateId;
+			DanRewardMailTemplateId = p1.DanRewardMailTemplateId;
 		}
-		if (_1.FirstDanRewardDropId != 0)
+		if (p1.FirstDanRewardDropId != 0)
 		{
-			FirstDanRewardDropId = _1.FirstDanRewardDropId;
+			FirstDanRewardDropId = p1.FirstDanRewardDropId;
 		}
-		if (_1.DanRewardCondition != 0)
+		if (p1.DanRewardCondition != 0)
 		{
-			DanRewardCondition = _1.DanRewardCondition;
+			DanRewardCondition = p1.DanRewardCondition;
 		}
-		if (_1.IsBanPickMod)
+		if (p1.IsBanPickMod)
 		{
-			IsBanPickMod = _1.IsBanPickMod;
+			IsBanPickMod = p1.IsBanPickMod;
 		}
-		if (_1.IsTeamCheck)
+		if (p1.IsTeamCheck)
 		{
-			IsTeamCheck = _1.IsTeamCheck;
+			IsTeamCheck = p1.IsTeamCheck;
 		}
-		if (_1.CanUseProtectItem)
+		if (p1.CanUseProtectItem)
 		{
-			CanUseProtectItem = _1.CanUseProtectItem;
+			CanUseProtectItem = p1.CanUseProtectItem;
 		}
-		if (_1.UsePublicBoxPlayerCount != 0)
+		if (p1.UsePublicBoxPlayerCount != 0)
 		{
-			UsePublicBoxPlayerCount = _1.UsePublicBoxPlayerCount;
+			UsePublicBoxPlayerCount = p1.UsePublicBoxPlayerCount;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.MinorLvStrKey.Length != 0)
+		if (p1.MinorLvStrKey.Length != 0)
 		{
-			MinorLvStrKey = _1.MinorLvStrKey;
+			MinorLvStrKey = p1.MinorLvStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				DisplayDan = _1.ReadInt32();
+				DisplayDan = p1.ReadInt32();
 				break;
 			case 32u:
-				DanGroup = _1.ReadInt32();
+				DanGroup = p1.ReadInt32();
 				break;
 			case 40u:
-				IsDanProtected = _1.ReadBool();
+				IsDanProtected = p1.ReadBool();
 				break;
 			case 48u:
-				BaselineScore = _1.ReadInt32();
+				BaselineScore = p1.ReadInt32();
 				break;
 			case 56u:
-				BaselineStar = _1.ReadInt32();
+				BaselineStar = p1.ReadInt32();
 				break;
 			case 64u:
-				WinBasicStar = _1.ReadInt32();
+				WinBasicStar = p1.ReadInt32();
 				break;
 			case 72u:
-				LossBasicStar = _1.ReadInt32();
+				LossBasicStar = p1.ReadInt32();
 				break;
 			case 80u:
-				NextSeasonDan = _1.ReadInt32();
+				NextSeasonDan = p1.ReadInt32();
 				break;
 			case 90u:
 				if (WinScoreDiffBonus_ == CommonFields.DefaultPeakArenaScoreDiffs)
 				{
 					WinScoreDiffBonus_ = CommonFields.TempPeakArenaScoreDiffs;
-					WinScoreDiffBonus_.AddEntriesFrom(_1, _repeated_WinScoreDiffBonus_codec);
+					WinScoreDiffBonus_.AddEntriesFrom(p1, _repeated_WinScoreDiffBonus_codec);
 					if (WinScoreDiffBonus_.Count != 0)
 					{
 						CommonFields.TempPeakArenaScoreDiffs = new RepeatedField<PeakArenaScoreDiff>();
@@ -1393,14 +1393,14 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 				}
 				else
 				{
-					WinScoreDiffBonus_.AddEntriesFrom(_1, _repeated_WinScoreDiffBonus_codec);
+					WinScoreDiffBonus_.AddEntriesFrom(p1, _repeated_WinScoreDiffBonus_codec);
 				}
 				break;
 			case 98u:
 				if (LossScoreDiffBonus_ == CommonFields.DefaultPeakArenaScoreDiffs)
 				{
 					LossScoreDiffBonus_ = CommonFields.TempPeakArenaScoreDiffs;
-					LossScoreDiffBonus_.AddEntriesFrom(_1, _repeated_LossScoreDiffBonus_codec);
+					LossScoreDiffBonus_.AddEntriesFrom(p1, _repeated_LossScoreDiffBonus_codec);
 					if (LossScoreDiffBonus_.Count != 0)
 					{
 						CommonFields.TempPeakArenaScoreDiffs = new RepeatedField<PeakArenaScoreDiff>();
@@ -1412,14 +1412,14 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 				}
 				else
 				{
-					LossScoreDiffBonus_.AddEntriesFrom(_1, _repeated_LossScoreDiffBonus_codec);
+					LossScoreDiffBonus_.AddEntriesFrom(p1, _repeated_LossScoreDiffBonus_codec);
 				}
 				break;
 			case 106u:
 				if (ConsecutiveWinScoreBonus_ == CommonFields.DefaultPeakArenaConsecutiveWinss)
 				{
 					ConsecutiveWinScoreBonus_ = CommonFields.TempPeakArenaConsecutiveWinss;
-					ConsecutiveWinScoreBonus_.AddEntriesFrom(_1, _repeated_ConsecutiveWinScoreBonus_codec);
+					ConsecutiveWinScoreBonus_.AddEntriesFrom(p1, _repeated_ConsecutiveWinScoreBonus_codec);
 					if (ConsecutiveWinScoreBonus_.Count != 0)
 					{
 						CommonFields.TempPeakArenaConsecutiveWinss = new RepeatedField<PeakArenaConsecutiveWins>();
@@ -1431,20 +1431,20 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 				}
 				else
 				{
-					ConsecutiveWinScoreBonus_.AddEntriesFrom(_1, _repeated_ConsecutiveWinScoreBonus_codec);
+					ConsecutiveWinScoreBonus_.AddEntriesFrom(p1, _repeated_ConsecutiveWinScoreBonus_codec);
 				}
 				break;
 			case 112u:
-				WinBasicScore = _1.ReadInt32();
+				WinBasicScore = p1.ReadInt32();
 				break;
 			case 120u:
-				LossBasicScore = _1.ReadInt32();
+				LossBasicScore = p1.ReadInt32();
 				break;
 			case 130u:
 				if (WaitingTimeAdjustment_ == CommonFields.DefaultWaitingTimeInfos)
 				{
 					WaitingTimeAdjustment_ = CommonFields.TempWaitingTimeInfos;
-					WaitingTimeAdjustment_.AddEntriesFrom(_1, _repeated_WaitingTimeAdjustment_codec);
+					WaitingTimeAdjustment_.AddEntriesFrom(p1, _repeated_WaitingTimeAdjustment_codec);
 					if (WaitingTimeAdjustment_.Count != 0)
 					{
 						CommonFields.TempWaitingTimeInfos = new RepeatedField<WaitingTimeInfo>();
@@ -1456,17 +1456,17 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 				}
 				else
 				{
-					WaitingTimeAdjustment_.AddEntriesFrom(_1, _repeated_WaitingTimeAdjustment_codec);
+					WaitingTimeAdjustment_.AddEntriesFrom(p1, _repeated_WaitingTimeAdjustment_codec);
 				}
 				break;
 			case 136u:
-				ContinueMatchProtection = _1.ReadInt32();
+				ContinueMatchProtection = p1.ReadInt32();
 				break;
 			case 146u:
 				if (ConsecutiveWinsMatchmakingScoreAdjustment_ == CommonFields.DefaultPeakArenaConsecutiveWinsMatchmakingScoreInfos)
 				{
 					ConsecutiveWinsMatchmakingScoreAdjustment_ = CommonFields.TempPeakArenaConsecutiveWinsMatchmakingScoreInfos;
-					ConsecutiveWinsMatchmakingScoreAdjustment_.AddEntriesFrom(_1, _repeated_ConsecutiveWinsMatchmakingScoreAdjustment_codec);
+					ConsecutiveWinsMatchmakingScoreAdjustment_.AddEntriesFrom(p1, _repeated_ConsecutiveWinsMatchmakingScoreAdjustment_codec);
 					if (ConsecutiveWinsMatchmakingScoreAdjustment_.Count != 0)
 					{
 						CommonFields.TempPeakArenaConsecutiveWinsMatchmakingScoreInfos = new RepeatedField<PeakArenaConsecutiveWinsMatchmakingScoreInfo>();
@@ -1478,53 +1478,53 @@ public sealed class ConfigDataPeakArenaDanInfo : IMessage<ConfigDataPeakArenaDan
 				}
 				else
 				{
-					ConsecutiveWinsMatchmakingScoreAdjustment_.AddEntriesFrom(_1, _repeated_ConsecutiveWinsMatchmakingScoreAdjustment_codec);
+					ConsecutiveWinsMatchmakingScoreAdjustment_.AddEntriesFrom(p1, _repeated_ConsecutiveWinsMatchmakingScoreAdjustment_codec);
 				}
 				break;
 			case 152u:
-				HotBasicScore = _1.ReadInt32();
+				HotBasicScore = p1.ReadInt32();
 				break;
 			case 160u:
-				HotScoreAdjustment = _1.ReadInt32();
+				HotScoreAdjustment = p1.ReadInt32();
 				break;
 			case 168u:
-				HotScoreRange = _1.ReadInt32();
+				HotScoreRange = p1.ReadInt32();
 				break;
 			case 176u:
-				ActivityHotScore = _1.ReadInt32();
+				ActivityHotScore = p1.ReadInt32();
 				break;
 			case 186u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 194u:
-				IconPrefab = string.Intern(_1.ReadString());
+				IconPrefab = string.Intern(p1.ReadString());
 				break;
 			case 200u:
-				DanRewardMailTemplateId = _1.ReadInt32();
+				DanRewardMailTemplateId = p1.ReadInt32();
 				break;
 			case 208u:
-				FirstDanRewardDropId = _1.ReadInt32();
+				FirstDanRewardDropId = p1.ReadInt32();
 				break;
 			case 216u:
-				DanRewardCondition = _1.ReadInt32();
+				DanRewardCondition = p1.ReadInt32();
 				break;
 			case 224u:
-				IsBanPickMod = _1.ReadBool();
+				IsBanPickMod = p1.ReadBool();
 				break;
 			case 232u:
-				IsTeamCheck = _1.ReadBool();
+				IsTeamCheck = p1.ReadBool();
 				break;
 			case 240u:
-				CanUseProtectItem = _1.ReadBool();
+				CanUseProtectItem = p1.ReadBool();
 				break;
 			case 248u:
-				UsePublicBoxPlayerCount = _1.ReadInt32();
+				UsePublicBoxPlayerCount = p1.ReadInt32();
 				break;
 			case 258u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 266u:
-				MinorLvStrKey = string.Intern(_1.ReadString());
+				MinorLvStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

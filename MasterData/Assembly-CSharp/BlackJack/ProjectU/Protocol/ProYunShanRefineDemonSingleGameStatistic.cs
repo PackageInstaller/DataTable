@@ -88,14 +88,14 @@ public sealed class ProYunShanRefineDemonSingleGameStatistic : IMessage<ProYunSh
 	}
 
 	[DebuggerNonUserCode]
-	public ProYunShanRefineDemonSingleGameStatistic(ProYunShanRefineDemonSingleGameStatistic _1)
+	public ProYunShanRefineDemonSingleGameStatistic(ProYunShanRefineDemonSingleGameStatistic p1)
 		: this()
 	{
-		Score_ = _1.Score_;
-		CompleteFixOrders_ = _1.CompleteFixOrders_.Clone();
-		RandomOrderCount_ = _1.RandomOrderCount_;
-		BonusOrderCount_ = _1.BonusOrderCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Score_ = p1.Score_;
+		CompleteFixOrders_ = p1.CompleteFixOrders_.Clone();
+		RandomOrderCount_ = p1.RandomOrderCount_;
+		BonusOrderCount_ = p1.BonusOrderCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProYunShanRefineDemonSingleGameStatistic : IMessage<ProYunSh
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProYunShanRefineDemonSingleGameStatistic);
+		return Equals(p1 as ProYunShanRefineDemonSingleGameStatistic);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProYunShanRefineDemonSingleGameStatistic _1)
+	public bool Equals(ProYunShanRefineDemonSingleGameStatistic p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (!CompleteFixOrders_.Equals(_1.CompleteFixOrders_))
+		if (!CompleteFixOrders_.Equals(p1.CompleteFixOrders_))
 		{
 			return false;
 		}
-		if (RandomOrderCount != _1.RandomOrderCount)
+		if (RandomOrderCount != p1.RandomOrderCount)
 		{
 			return false;
 		}
-		if (BonusOrderCount != _1.BonusOrderCount)
+		if (BonusOrderCount != p1.BonusOrderCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProYunShanRefineDemonSingleGameStatistic : IMessage<ProYunSh
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Score != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Score);
 		}
-		CompleteFixOrders_.WriteTo(_1, _repeated_CompleteFixOrders_codec);
+		CompleteFixOrders_.WriteTo(p1, _repeated_CompleteFixOrders_codec);
 		if (RandomOrderCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RandomOrderCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RandomOrderCount);
 		}
 		if (BonusOrderCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BonusOrderCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BonusOrderCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,50 +220,50 @@ public sealed class ProYunShanRefineDemonSingleGameStatistic : IMessage<ProYunSh
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProYunShanRefineDemonSingleGameStatistic _1)
+	public void MergeFrom(ProYunShanRefineDemonSingleGameStatistic p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			CompleteFixOrders_.Add(_1.CompleteFixOrders_);
-			if (_1.RandomOrderCount != 0)
+			CompleteFixOrders_.Add(p1.CompleteFixOrders_);
+			if (p1.RandomOrderCount != 0)
 			{
-				RandomOrderCount = _1.RandomOrderCount;
+				RandomOrderCount = p1.RandomOrderCount;
 			}
-			if (_1.BonusOrderCount != 0)
+			if (p1.BonusOrderCount != 0)
 			{
-				BonusOrderCount = _1.BonusOrderCount;
+				BonusOrderCount = p1.BonusOrderCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				CompleteFixOrders_.AddEntriesFrom(_1, _repeated_CompleteFixOrders_codec);
+				CompleteFixOrders_.AddEntriesFrom(p1, _repeated_CompleteFixOrders_codec);
 				break;
 			case 24u:
-				RandomOrderCount = _1.ReadInt32();
+				RandomOrderCount = p1.ReadInt32();
 				break;
 			case 32u:
-				BonusOrderCount = _1.ReadInt32();
+				BonusOrderCount = p1.ReadInt32();
 				break;
 			}
 		}

@@ -80,14 +80,14 @@ public sealed class BaoQingTianDataSectionNtf : IMessage<BaoQingTianDataSectionN
 	}
 
 	[DebuggerNonUserCode]
-	public BaoQingTianDataSectionNtf(BaoQingTianDataSectionNtf _1)
+	public BaoQingTianDataSectionNtf(BaoQingTianDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		ActivityId_ = _1.ActivityId_;
-		CaseInfos_ = _1.CaseInfos_.Clone();
-		BookDialogueIds_ = _1.BookDialogueIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		ActivityId_ = p1.ActivityId_;
+		CaseInfos_ = p1.CaseInfos_.Clone();
+		BookDialogueIds_ = p1.BookDialogueIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class BaoQingTianDataSectionNtf : IMessage<BaoQingTianDataSectionN
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BaoQingTianDataSectionNtf);
+		return Equals(p1 as BaoQingTianDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BaoQingTianDataSectionNtf _1)
+	public bool Equals(BaoQingTianDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (!CaseInfos_.Equals(_1.CaseInfos_))
+		if (!CaseInfos_.Equals(p1.CaseInfos_))
 		{
 			return false;
 		}
-		if (!BookDialogueIds_.Equals(_1.BookDialogueIds_))
+		if (!BookDialogueIds_.Equals(p1.BookDialogueIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class BaoQingTianDataSectionNtf : IMessage<BaoQingTianDataSectionN
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ActivityId);
 		}
-		CaseInfos_.WriteTo(_1, _repeated_CaseInfos_codec);
-		BookDialogueIds_.WriteTo(_1, _repeated_BookDialogueIds_codec);
+		CaseInfos_.WriteTo(p1, _repeated_CaseInfos_codec);
+		BookDialogueIds_.WriteTo(p1, _repeated_BookDialogueIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,47 +202,47 @@ public sealed class BaoQingTianDataSectionNtf : IMessage<BaoQingTianDataSectionN
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BaoQingTianDataSectionNtf _1)
+	public void MergeFrom(BaoQingTianDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.ActivityId != 0)
+			if (p1.ActivityId != 0)
 			{
-				ActivityId = _1.ActivityId;
+				ActivityId = p1.ActivityId;
 			}
-			CaseInfos_.Add(_1.CaseInfos_);
-			BookDialogueIds_.Add(_1.BookDialogueIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CaseInfos_.Add(p1.CaseInfos_);
+			BookDialogueIds_.Add(p1.BookDialogueIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 16u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 26u:
-				CaseInfos_.AddEntriesFrom(_1, _repeated_CaseInfos_codec);
+				CaseInfos_.AddEntriesFrom(p1, _repeated_CaseInfos_codec);
 				break;
 			case 32u:
 			case 34u:
-				BookDialogueIds_.AddEntriesFrom(_1, _repeated_BookDialogueIds_codec);
+				BookDialogueIds_.AddEntriesFrom(p1, _repeated_BookDialogueIds_codec);
 				break;
 			}
 		}

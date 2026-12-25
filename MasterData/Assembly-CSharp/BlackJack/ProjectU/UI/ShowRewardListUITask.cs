@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ShowRewardListUITask(string _1) : UITask(typeof(ShowRewardListUITask).Name)
+public sealed class ShowRewardListUITask(string p1) : UITask(typeof(ShowRewardListUITask).Name)
 {
 	private ShowRewardListUIController m_mainCtrl;
 
@@ -45,12 +45,12 @@ public sealed class ShowRewardListUITask(string _1) : UITask(typeof(ShowRewardLi
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ShowRewardListUITask StartUITask(List<ShowRewardListInfo> _1, Action _1 = null)
+	public static ShowRewardListUITask StartUITask(List<ShowRewardListInfo> p1, Action p2 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(ShowRewardListUITask).Name);
-		uIIntentCustom.SetParam(Param_Items, _1);
-		uIIntentCustom.SetParam(Param_OnFinished, _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is ShowRewardListUITask result))
+		uIIntentCustom.SetParam(Param_Items, p1);
+		uIIntentCustom.SetParam(Param_OnFinished, p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is ShowRewardListUITask result))
 		{
 			Debug.LogError("start ShowRewardListUITask error! ");
 			return null;
@@ -58,10 +58,10 @@ public sealed class ShowRewardListUITask(string _1) : UITask(typeof(ShowRewardLi
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitDataFromIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -74,10 +74,10 @@ public sealed class ShowRewardListUITask(string _1) : UITask(typeof(ShowRewardLi
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitDataFromIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -142,7 +142,7 @@ public sealed class ShowRewardListUITask(string _1) : UITask(typeof(ShowRewardLi
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateReward(m_showItems);
 	}
@@ -151,9 +151,9 @@ public sealed class ShowRewardListUITask(string _1) : UITask(typeof(ShowRewardLi
 	{
 	}
 
-	private void ShowRewardUIListController_OnPause(UIControllerBase _1)
+	private void ShowRewardUIListController_OnPause(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (m_actionOnFinished != null)
 			{
@@ -164,12 +164,12 @@ public sealed class ShowRewardListUITask(string _1) : UITask(typeof(ShowRewardLi
 		});
 	}
 
-	private void InitDataFromIntent(UIIntentCustom _1)
+	private void InitDataFromIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_showItems = _1.GetClassParam<List<ShowRewardListInfo>>(Param_Items);
-			m_actionOnFinished = _1.GetClassParam<Action>(Param_OnFinished);
+			m_showItems = p1.GetClassParam<List<ShowRewardListInfo>>(Param_Items);
+			m_actionOnFinished = p1.GetClassParam<Action>(Param_OnFinished);
 		}
 	}
 }

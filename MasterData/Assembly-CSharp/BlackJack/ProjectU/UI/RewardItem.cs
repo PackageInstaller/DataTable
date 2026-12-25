@@ -13,9 +13,9 @@ public class RewardItem : BagItem, IRewardItem
 		m_rwdstate = RewardItemWithTagUIController.ERewardState.None;
 	}
 
-	public RewardItem(BagItem _1, RewardItemWithTagUIController.ERewardState _1)
-		: base(_1.m_type, _1.m_itemId, _1.m_count)
+	public RewardItem(BagItem p1, RewardItemWithTagUIController.ERewardState p2)
+		: base(p1.m_type, p1.m_itemId, p1.m_count)
 	{
-		m_rwdstate = _1;
+		m_rwdstate = p2;
 	}
 }

@@ -28,10 +28,10 @@ public class CaveRaidProcesserChapter : CaveRaidProcesser
 		SetState(EState.Teleport);
 	}
 
-	private void SetState(EState _1)
+	private void SetState(EState p1)
 	{
-		m_curState = _1;
-		switch (_1)
+		m_curState = p1;
+		switch (p1)
 		{
 		case EState.Teleport:
 			sceneTask.SetPos(sceneTask.GetPos());
@@ -41,7 +41,7 @@ public class CaveRaidProcesserChapter : CaveRaidProcesser
 		case EState.Enter:
 			if (isSkipping)
 			{
-				sceneTask.ActorEnter(null, _1: true);
+				sceneTask.ActorEnter(null, p2: true);
 				SetState(EState.Nodes);
 				break;
 			}
@@ -61,7 +61,7 @@ public class CaveRaidProcesserChapter : CaveRaidProcesser
 		case EState.Exit:
 			if (isSkipping)
 			{
-				sceneTask.ActorExit(null, _1: true);
+				sceneTask.ActorExit(null, p2: true);
 				End();
 				break;
 			}
@@ -82,9 +82,9 @@ public class CaveRaidProcesserChapter : CaveRaidProcesser
 	private void StartStateNodes()
 	{
 		m_nodeProcesser = null;
-		int num = nodeIndex;
+		int p = nodeIndex;
 		nodeIndex++;
-		CaveRaidNodeInfo valueSafely = chapterInfo.nodeInfoList.GetValueSafely(num);
+		CaveRaidNodeInfo valueSafely = chapterInfo.nodeInfoList.GetValueSafely(p);
 		if (valueSafely == null)
 		{
 			SetState(EState.Exit);
@@ -102,7 +102,7 @@ public class CaveRaidProcesserChapter : CaveRaidProcesser
 		}
 		if (caveRaidProcesserNode != null)
 		{
-			caveRaidProcesserNode.nodeIndex = num;
+			caveRaidProcesserNode.nodeIndex = p;
 			caveRaidProcesserNode.SetNodeInfo(valueSafely);
 			caveRaidProcesserNode.Start(m_context, OnNodeProcesserEnd);
 			m_nodeProcesser = caveRaidProcesserNode;
@@ -118,18 +118,18 @@ public class CaveRaidProcesserChapter : CaveRaidProcesser
 		StartStateNodes();
 	}
 
-	private void ShowIndexTip(StringTableId _1)
+	private void ShowIndexTip(StringTableId p1)
 	{
-		string format = ConfigDataUtils._0024nGb(_1);
+		string format = ConfigDataUtils._0024thb(p1);
 		ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(chapterInfo.index + 1);
 		TipWindowUITask.ShowTipWindow(string.Format(format, configDataNumberInfo.Complex));
 	}
 
-	protected override void OnContinue(object _1)
+	protected override void OnContinue(object p1)
 	{
 		if (m_nodeProcesser != null)
 		{
-			m_nodeProcesser.Continue(_1);
+			m_nodeProcesser.Continue(p1);
 		}
 	}
 }

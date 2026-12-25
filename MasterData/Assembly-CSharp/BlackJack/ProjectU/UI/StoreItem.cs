@@ -15,9 +15,9 @@ public class StoreItem<D> : UIControllerBase
 
 	public ProjectUPlayerContext PlayerContext => GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 
-	public virtual void FillItem(D _1)
+	public virtual void FillItem(D p1)
 	{
-		m_data = _1;
+		m_data = p1;
 		m_iClickCount = 0;
 	}
 

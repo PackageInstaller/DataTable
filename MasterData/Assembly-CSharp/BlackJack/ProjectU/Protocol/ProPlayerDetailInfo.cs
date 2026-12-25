@@ -201,23 +201,23 @@ public sealed class ProPlayerDetailInfo : IMessage<ProPlayerDetailInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ProPlayerDetailInfo(ProPlayerDetailInfo _1)
+	public ProPlayerDetailInfo(ProPlayerDetailInfo p1)
 		: this()
 	{
-		BattlePower_ = _1.BattlePower_;
-		MissionAchievementCount_ = _1.MissionAchievementCount_;
-		RiftStars_ = _1.RiftStars_;
-		RiftAchievementCount_ = _1.RiftAchievementCount_;
-		Characters_ = _1.Characters_.Clone();
-		CardInfoSet_ = ((_1.CardInfoSet_ != null) ? _1.CardInfoSet_.Clone() : null);
-		Site2DisplayCharacterMap_ = _1.Site2DisplayCharacterMap_.Clone();
-		PeakArenaInfos_ = _1.PeakArenaInfos_.Clone();
-		SelectedPeakArenaIndex_ = _1.SelectedPeakArenaIndex_;
-		EquipBadgeIds_ = _1.EquipBadgeIds_.Clone();
-		EquipBadgeGainTime_ = _1.EquipBadgeGainTime_.Clone();
-		PrizeTypeAndCount_ = _1.PrizeTypeAndCount_.Clone();
-		UnlockBadgeCount_ = _1.UnlockBadgeCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BattlePower_ = p1.BattlePower_;
+		MissionAchievementCount_ = p1.MissionAchievementCount_;
+		RiftStars_ = p1.RiftStars_;
+		RiftAchievementCount_ = p1.RiftAchievementCount_;
+		Characters_ = p1.Characters_.Clone();
+		CardInfoSet_ = ((p1.CardInfoSet_ != null) ? p1.CardInfoSet_.Clone() : null);
+		Site2DisplayCharacterMap_ = p1.Site2DisplayCharacterMap_.Clone();
+		PeakArenaInfos_ = p1.PeakArenaInfos_.Clone();
+		SelectedPeakArenaIndex_ = p1.SelectedPeakArenaIndex_;
+		EquipBadgeIds_ = p1.EquipBadgeIds_.Clone();
+		EquipBadgeGainTime_ = p1.EquipBadgeGainTime_.Clone();
+		PrizeTypeAndCount_ = p1.PrizeTypeAndCount_.Clone();
+		UnlockBadgeCount_ = p1.UnlockBadgeCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -227,75 +227,75 @@ public sealed class ProPlayerDetailInfo : IMessage<ProPlayerDetailInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPlayerDetailInfo);
+		return Equals(p1 as ProPlayerDetailInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPlayerDetailInfo _1)
+	public bool Equals(ProPlayerDetailInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (BattlePower != _1.BattlePower)
+		if (BattlePower != p1.BattlePower)
 		{
 			return false;
 		}
-		if (MissionAchievementCount != _1.MissionAchievementCount)
+		if (MissionAchievementCount != p1.MissionAchievementCount)
 		{
 			return false;
 		}
-		if (RiftStars != _1.RiftStars)
+		if (RiftStars != p1.RiftStars)
 		{
 			return false;
 		}
-		if (RiftAchievementCount != _1.RiftAchievementCount)
+		if (RiftAchievementCount != p1.RiftAchievementCount)
 		{
 			return false;
 		}
-		if (!Characters_.Equals(_1.Characters_))
+		if (!Characters_.Equals(p1.Characters_))
 		{
 			return false;
 		}
-		if (!object.Equals(CardInfoSet, _1.CardInfoSet))
+		if (!object.Equals(CardInfoSet, p1.CardInfoSet))
 		{
 			return false;
 		}
-		if (!Site2DisplayCharacterMap.Equals(_1.Site2DisplayCharacterMap))
+		if (!Site2DisplayCharacterMap.Equals(p1.Site2DisplayCharacterMap))
 		{
 			return false;
 		}
-		if (!PeakArenaInfos_.Equals(_1.PeakArenaInfos_))
+		if (!PeakArenaInfos_.Equals(p1.PeakArenaInfos_))
 		{
 			return false;
 		}
-		if (SelectedPeakArenaIndex != _1.SelectedPeakArenaIndex)
+		if (SelectedPeakArenaIndex != p1.SelectedPeakArenaIndex)
 		{
 			return false;
 		}
-		if (!EquipBadgeIds_.Equals(_1.EquipBadgeIds_))
+		if (!EquipBadgeIds_.Equals(p1.EquipBadgeIds_))
 		{
 			return false;
 		}
-		if (!EquipBadgeGainTime_.Equals(_1.EquipBadgeGainTime_))
+		if (!EquipBadgeGainTime_.Equals(p1.EquipBadgeGainTime_))
 		{
 			return false;
 		}
-		if (!PrizeTypeAndCount.Equals(_1.PrizeTypeAndCount))
+		if (!PrizeTypeAndCount.Equals(p1.PrizeTypeAndCount))
 		{
 			return false;
 		}
-		if (UnlockBadgeCount != _1.UnlockBadgeCount)
+		if (UnlockBadgeCount != p1.UnlockBadgeCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -350,52 +350,52 @@ public sealed class ProPlayerDetailInfo : IMessage<ProPlayerDetailInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BattlePower != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(BattlePower);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(BattlePower);
 		}
 		if (MissionAchievementCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(MissionAchievementCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(MissionAchievementCount);
 		}
 		if (RiftStars != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RiftStars);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RiftStars);
 		}
 		if (RiftAchievementCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RiftAchievementCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RiftAchievementCount);
 		}
-		Characters_.WriteTo(_1, _repeated_Characters_codec);
+		Characters_.WriteTo(p1, _repeated_Characters_codec);
 		if (CardInfoSet_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(CardInfoSet);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(CardInfoSet);
 		}
-		Site2DisplayCharacterMap_.WriteTo(_1, _map_Site2DisplayCharacterMap_codec);
-		PeakArenaInfos_.WriteTo(_1, _repeated_PeakArenaInfos_codec);
+		Site2DisplayCharacterMap_.WriteTo(p1, _map_Site2DisplayCharacterMap_codec);
+		PeakArenaInfos_.WriteTo(p1, _repeated_PeakArenaInfos_codec);
 		if (SelectedPeakArenaIndex != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SelectedPeakArenaIndex);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SelectedPeakArenaIndex);
 		}
-		EquipBadgeIds_.WriteTo(_1, _repeated_EquipBadgeIds_codec);
-		EquipBadgeGainTime_.WriteTo(_1, _repeated_EquipBadgeGainTime_codec);
-		PrizeTypeAndCount_.WriteTo(_1, _map_PrizeTypeAndCount_codec);
+		EquipBadgeIds_.WriteTo(p1, _repeated_EquipBadgeIds_codec);
+		EquipBadgeGainTime_.WriteTo(p1, _repeated_EquipBadgeGainTime_codec);
+		PrizeTypeAndCount_.WriteTo(p1, _map_PrizeTypeAndCount_codec);
 		if (UnlockBadgeCount != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(UnlockBadgeCount);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(UnlockBadgeCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -445,108 +445,108 @@ public sealed class ProPlayerDetailInfo : IMessage<ProPlayerDetailInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPlayerDetailInfo _1)
+	public void MergeFrom(ProPlayerDetailInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.BattlePower != 0)
+		if (p1.BattlePower != 0)
 		{
-			BattlePower = _1.BattlePower;
+			BattlePower = p1.BattlePower;
 		}
-		if (_1.MissionAchievementCount != 0)
+		if (p1.MissionAchievementCount != 0)
 		{
-			MissionAchievementCount = _1.MissionAchievementCount;
+			MissionAchievementCount = p1.MissionAchievementCount;
 		}
-		if (_1.RiftStars != 0)
+		if (p1.RiftStars != 0)
 		{
-			RiftStars = _1.RiftStars;
+			RiftStars = p1.RiftStars;
 		}
-		if (_1.RiftAchievementCount != 0)
+		if (p1.RiftAchievementCount != 0)
 		{
-			RiftAchievementCount = _1.RiftAchievementCount;
+			RiftAchievementCount = p1.RiftAchievementCount;
 		}
-		Characters_.Add(_1.Characters_);
-		if (_1.CardInfoSet_ != null)
+		Characters_.Add(p1.Characters_);
+		if (p1.CardInfoSet_ != null)
 		{
 			if (CardInfoSet_ == null)
 			{
 				CardInfoSet_ = new ProBusinessCardInfoSet();
 			}
-			CardInfoSet.MergeFrom(_1.CardInfoSet);
+			CardInfoSet.MergeFrom(p1.CardInfoSet);
 		}
-		Site2DisplayCharacterMap_.Add(_1.Site2DisplayCharacterMap_);
-		PeakArenaInfos_.Add(_1.PeakArenaInfos_);
-		if (_1.SelectedPeakArenaIndex != 0)
+		Site2DisplayCharacterMap_.Add(p1.Site2DisplayCharacterMap_);
+		PeakArenaInfos_.Add(p1.PeakArenaInfos_);
+		if (p1.SelectedPeakArenaIndex != 0)
 		{
-			SelectedPeakArenaIndex = _1.SelectedPeakArenaIndex;
+			SelectedPeakArenaIndex = p1.SelectedPeakArenaIndex;
 		}
-		EquipBadgeIds_.Add(_1.EquipBadgeIds_);
-		EquipBadgeGainTime_.Add(_1.EquipBadgeGainTime_);
-		PrizeTypeAndCount_.Add(_1.PrizeTypeAndCount_);
-		if (_1.UnlockBadgeCount != 0)
+		EquipBadgeIds_.Add(p1.EquipBadgeIds_);
+		EquipBadgeGainTime_.Add(p1.EquipBadgeGainTime_);
+		PrizeTypeAndCount_.Add(p1.PrizeTypeAndCount_);
+		if (p1.UnlockBadgeCount != 0)
 		{
-			UnlockBadgeCount = _1.UnlockBadgeCount;
+			UnlockBadgeCount = p1.UnlockBadgeCount;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				BattlePower = _1.ReadInt32();
+				BattlePower = p1.ReadInt32();
 				break;
 			case 16u:
-				MissionAchievementCount = _1.ReadInt32();
+				MissionAchievementCount = p1.ReadInt32();
 				break;
 			case 24u:
-				RiftStars = _1.ReadInt32();
+				RiftStars = p1.ReadInt32();
 				break;
 			case 32u:
-				RiftAchievementCount = _1.ReadInt32();
+				RiftAchievementCount = p1.ReadInt32();
 				break;
 			case 42u:
-				Characters_.AddEntriesFrom(_1, _repeated_Characters_codec);
+				Characters_.AddEntriesFrom(p1, _repeated_Characters_codec);
 				break;
 			case 50u:
 				if (CardInfoSet_ == null)
 				{
 					CardInfoSet_ = new ProBusinessCardInfoSet();
 				}
-				_1.ReadMessage(CardInfoSet_);
+				p1.ReadMessage(CardInfoSet_);
 				break;
 			case 58u:
-				Site2DisplayCharacterMap_.AddEntriesFrom(_1, _map_Site2DisplayCharacterMap_codec);
+				Site2DisplayCharacterMap_.AddEntriesFrom(p1, _map_Site2DisplayCharacterMap_codec);
 				break;
 			case 66u:
-				PeakArenaInfos_.AddEntriesFrom(_1, _repeated_PeakArenaInfos_codec);
+				PeakArenaInfos_.AddEntriesFrom(p1, _repeated_PeakArenaInfos_codec);
 				break;
 			case 72u:
-				SelectedPeakArenaIndex = _1.ReadInt32();
+				SelectedPeakArenaIndex = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
-				EquipBadgeIds_.AddEntriesFrom(_1, _repeated_EquipBadgeIds_codec);
+				EquipBadgeIds_.AddEntriesFrom(p1, _repeated_EquipBadgeIds_codec);
 				break;
 			case 88u:
 			case 90u:
-				EquipBadgeGainTime_.AddEntriesFrom(_1, _repeated_EquipBadgeGainTime_codec);
+				EquipBadgeGainTime_.AddEntriesFrom(p1, _repeated_EquipBadgeGainTime_codec);
 				break;
 			case 98u:
-				PrizeTypeAndCount_.AddEntriesFrom(_1, _map_PrizeTypeAndCount_codec);
+				PrizeTypeAndCount_.AddEntriesFrom(p1, _map_PrizeTypeAndCount_codec);
 				break;
 			case 104u:
-				UnlockBadgeCount = _1.ReadInt32();
+				UnlockBadgeCount = p1.ReadInt32();
 				break;
 			}
 		}

@@ -28,7 +28,7 @@ public sealed class UserGuideTriggerConditionInfo : IMessage<UserGuideTriggerCon
 	public static MessageParser<UserGuideTriggerConditionInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(227);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(232);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -78,13 +78,13 @@ public sealed class UserGuideTriggerConditionInfo : IMessage<UserGuideTriggerCon
 	}
 
 	[DebuggerNonUserCode]
-	public UserGuideTriggerConditionInfo(UserGuideTriggerConditionInfo _1)
+	public UserGuideTriggerConditionInfo(UserGuideTriggerConditionInfo p1)
 		: this()
 	{
-		Type_ = _1.Type_;
-		Param1_ = _1.Param1_;
-		Param2_ = _1.Param2_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Type_ = p1.Type_;
+		Param1_ = p1.Param1_;
+		Param2_ = p1.Param2_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class UserGuideTriggerConditionInfo : IMessage<UserGuideTriggerCon
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as UserGuideTriggerConditionInfo);
+		return Equals(p1 as UserGuideTriggerConditionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(UserGuideTriggerConditionInfo _1)
+	public bool Equals(UserGuideTriggerConditionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (Param1 != _1.Param1)
+		if (Param1 != p1.Param1)
 		{
 			return false;
 		}
-		if (Param2 != _1.Param2)
+		if (Param2 != p1.Param2)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class UserGuideTriggerConditionInfo : IMessage<UserGuideTriggerCon
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Type != UserGuideTriggerConditionType.UserGuideTriggerConditionType_Unknow)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)Type);
 		}
 		if (Param1.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(Param1);
+			p1.WriteRawTag(18);
+			p1.WriteString(Param1);
 		}
 		if (Param2.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Param2);
+			p1.WriteRawTag(26);
+			p1.WriteString(Param2);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class UserGuideTriggerConditionInfo : IMessage<UserGuideTriggerCon
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(UserGuideTriggerConditionInfo _1)
+	public void MergeFrom(UserGuideTriggerConditionInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Type != UserGuideTriggerConditionType.UserGuideTriggerConditionType_Unknow)
+			if (p1.Type != UserGuideTriggerConditionType.UserGuideTriggerConditionType_Unknow)
 			{
-				Type = _1.Type;
+				Type = p1.Type;
 			}
-			if (_1.Param1.Length != 0)
+			if (p1.Param1.Length != 0)
 			{
-				Param1 = _1.Param1;
+				Param1 = p1.Param1;
 			}
-			if (_1.Param2.Length != 0)
+			if (p1.Param2.Length != 0)
 			{
-				Param2 = _1.Param2;
+				Param2 = p1.Param2;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Type_ = (UserGuideTriggerConditionType)_1.ReadEnum();
+				Type_ = (UserGuideTriggerConditionType)p1.ReadEnum();
 				break;
 			case 18u:
-				Param1 = string.Intern(_1.ReadString());
+				Param1 = string.Intern(p1.ReadString());
 				break;
 			case 26u:
-				Param2 = string.Intern(_1.ReadString());
+				Param2 = string.Intern(p1.ReadString());
 				break;
 			}
 		}

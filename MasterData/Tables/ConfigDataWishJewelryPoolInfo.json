@@ -358,5 +358,45 @@
       }
     ],
     "NameStrKey": "ST:234005"
+  },
+  {
+    "ID": 7501,
+    "FillGroups": [
+      75002
+    ],
+    "CoreGroupID": 75001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234004"
+  },
+  {
+    "ID": 7502,
+    "UnlockConditions": [
+      {
+        "PoolId": 7501,
+        "TrackNum": 1
+      }
+    ],
+    "FillGroups": [
+      75002
+    ],
+    "CoreGroupID": 75001,
+    "GuaranteeTimes": 25,
+    "TrackUpTimes": 3,
+    "SingleConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400020460,
+        "Count": 1
+      }
+    ],
+    "NameStrKey": "ST:234005"
   }
 ]

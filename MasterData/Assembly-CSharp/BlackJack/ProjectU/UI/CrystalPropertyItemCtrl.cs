@@ -18,12 +18,12 @@ public class CrystalPropertyItemCtrl : UIControllerBase
 	[AutoBind("./ValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_txtValue;
 
-	public void ShowProp(CommonPropertyInfo _1)
+	public void ShowProp(CommonPropertyInfo p1)
 	{
-		PropertiesId id = _1.Id;
+		PropertiesId id = p1.Id;
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)id);
-		m_txtTitle.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
-		m_txtValue.text = "+" + CharacterUtil.GetPropertyValueById((int)id, _1.Value);
+		m_txtTitle.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
+		m_txtValue.text = "+" + CharacterUtil.GetPropertyValueById((int)id, p1.Value);
 		UIUtility.SetCharacterPropImg(m_imgIcon, id);
 	}
 

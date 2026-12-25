@@ -1,0 +1,162 @@
+[
+  {
+    "ID": 10010101,
+    "Type": "MajorBattleFieldEventEffectType_EnemySpawn",
+    "P1": 1001,
+    "P2": 10010103
+  },
+  {
+    "ID": 10010102,
+    "Type": "MajorBattleFieldEventEffectType_EnemySpawn",
+    "P1": 1101,
+    "P2": 10010404
+  },
+  {
+    "ID": 10010103,
+    "Type": "MajorBattleFieldEventEffectType_EnemySpawn",
+    "P1": 1103,
+    "P2": 10010703
+  },
+  {
+    "ID": 10010201,
+    "Type": "MajorBattleFieldEventEffectType_RouteModify",
+    "P1": 1001040301,
+    "P2": 1
+  },
+  {
+    "ID": 10010202,
+    "Type": "MajorBattleFieldEventEffectType_RouteChange",
+    "P1": 1001010202,
+    "P2": 1
+  },
+  {
+    "ID": 10010203,
+    "Type": "MajorBattleFieldEventEffectType_EnemyMove",
+    "P1": 1101,
+    "P2": 10010404,
+    "P3": 10010403
+  },
+  {
+    "ID": 10010204,
+    "Type": "MajorBattleFieldEventEffectType_RouteChange",
+    "P1": 1001030301,
+    "P2": 1
+  },
+  {
+    "ID": 10010205,
+    "Type": "MajorBattleFieldEventEffectType_RouteChange",
+    "P1": 1001050401,
+    "P2": 1
+  },
+  {
+    "ID": 10010206,
+    "Type": "MajorBattleFieldEventEffectType_RouteChange",
+    "P1": 1001040201,
+    "P2": 1
+  },
+  {
+    "ID": 10010207,
+    "Type": "MajorBattleFieldEventEffectType_RouteChange",
+    "P1": 1001010202,
+    "P2": 1
+  },
+  {
+    "ID": 10010208,
+    "Type": "MajorBattleFieldEventEffectType_RouteChange",
+    "P1": 1001040203,
+    "P2": 1
+  },
+  {
+    "ID": 10010301,
+    "Type": "MajorBattleFieldEventEffectType_EnemyMove",
+    "P1": 1004,
+    "P2": 10010104,
+    "P3": 10010103
+  },
+  {
+    "ID": 10010302,
+    "Type": "MajorBattleFieldEventEffectType_EnemyMove",
+    "P1": 1004,
+    "P2": 10010105,
+    "P3": 10010104
+  },
+  {
+    "ID": 10010303,
+    "Type": "MajorBattleFieldEventEffectType_EnemyMove",
+    "P1": 1004,
+    "P2": 10010205,
+    "P3": 10010105
+  },
+  {
+    "ID": 10010304,
+    "Type": "MajorBattleFieldEventEffectType_EnemyMove",
+    "P1": 1004,
+    "P2": 10010207,
+    "P3": 10010205
+  },
+  {
+    "ID": 10010305,
+    "Type": "MajorBattleFieldEventEffectType_EnemyMove",
+    "P1": 1004,
+    "P2": 10010307,
+    "P3": 10010207
+  },
+  {
+    "ID": 10010306,
+    "Type": "MajorBattleFieldEventEffectType_EnemyMove",
+    "P1": 1004,
+    "P2": 10010308,
+    "P3": 10010307
+  },
+  {
+    "ID": 10010307,
+    "Type": "MajorBattleFieldEventEffectType_EnemySpawn",
+    "P1": 1004,
+    "P2": 10010308
+  },
+  {
+    "ID": 10010402,
+    "Type": "MajorBattleFieldEventEffectType_Dialog",
+    "P1": 275023137
+  },
+  {
+    "ID": 10010403,
+    "Type": "MajorBattleFieldEventEffectType_Dialog",
+    "P1": 275023162
+  },
+  {
+    "ID": 10010404,
+    "Type": "MajorBattleFieldEventEffectType_Dialog",
+    "P1": 275023158
+  },
+  {
+    "ID": 10010405,
+    "Type": "MajorBattleFieldEventEffectType_Dialog",
+    "P1": 275023144
+  },
+  {
+    "ID": 10010406,
+    "Type": "MajorBattleFieldEventEffectType_Dialog",
+    "P1": 275023193
+  },
+  {
+    "ID": 10010502,
+    "Type": "MajorBattleFieldEventEffectType_EnemyRemove",
+    "P1": 1101
+  },
+  {
+    "ID": 10010503,
+    "Type": "MajorBattleFieldEventEffectType_EnemySpawn",
+    "P1": 1102,
+    "P2": 10010408
+  },
+  {
+    "ID": 10010504,
+    "Type": "MajorBattleFieldEventEffectType_Dialog",
+    "P1": 275023190
+  },
+  {
+    "ID": 10010601,
+    "Type": "MajorBattleFieldEventEffectType_SupplyChange"
+  }
+]

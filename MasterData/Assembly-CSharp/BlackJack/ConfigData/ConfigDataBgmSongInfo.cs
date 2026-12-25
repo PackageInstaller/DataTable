@@ -102,7 +102,7 @@ public sealed class ConfigDataBgmSongInfo : IMessage<ConfigDataBgmSongInfo>, IMe
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameLocKey);
+	public string Name => ConfigDataUtils._0024Shb(NameLocKey);
 
 	[DebuggerNonUserCode]
 	public string DetailComposeLoc
@@ -117,7 +117,7 @@ public sealed class ConfigDataBgmSongInfo : IMessage<ConfigDataBgmSongInfo>, IMe
 		}
 	}
 
-	public string DetailCompose => ConfigDataUtils._0024MGb(DetailComposeLoc);
+	public string DetailCompose => ConfigDataUtils._0024Shb(DetailComposeLoc);
 
 	[DebuggerNonUserCode]
 	public string DetailSingerLoc
@@ -132,7 +132,7 @@ public sealed class ConfigDataBgmSongInfo : IMessage<ConfigDataBgmSongInfo>, IMe
 		}
 	}
 
-	public string DetailSinger => ConfigDataUtils._0024MGb(DetailSingerLoc);
+	public string DetailSinger => ConfigDataUtils._0024Shb(DetailSingerLoc);
 
 	[DebuggerNonUserCode]
 	public string DetailHeroLoc
@@ -147,7 +147,7 @@ public sealed class ConfigDataBgmSongInfo : IMessage<ConfigDataBgmSongInfo>, IMe
 		}
 	}
 
-	public string DetailHero => ConfigDataUtils._0024MGb(DetailHeroLoc);
+	public string DetailHero => ConfigDataUtils._0024Shb(DetailHeroLoc);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBgmSongInfo()
@@ -155,17 +155,17 @@ public sealed class ConfigDataBgmSongInfo : IMessage<ConfigDataBgmSongInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBgmSongInfo(ConfigDataBgmSongInfo _1)
+	public ConfigDataBgmSongInfo(ConfigDataBgmSongInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MusicRes_ = _1.MusicRes_;
-		IsFree_ = _1.IsFree_;
-		NameLocKey_ = _1.NameLocKey_;
-		DetailComposeLoc_ = _1.DetailComposeLoc_;
-		DetailSingerLoc_ = _1.DetailSingerLoc_;
-		DetailHeroLoc_ = _1.DetailHeroLoc_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MusicRes_ = p1.MusicRes_;
+		IsFree_ = p1.IsFree_;
+		NameLocKey_ = p1.NameLocKey_;
+		DetailComposeLoc_ = p1.DetailComposeLoc_;
+		DetailSingerLoc_ = p1.DetailSingerLoc_;
+		DetailHeroLoc_ = p1.DetailHeroLoc_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -175,51 +175,51 @@ public sealed class ConfigDataBgmSongInfo : IMessage<ConfigDataBgmSongInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBgmSongInfo);
+		return Equals(p1 as ConfigDataBgmSongInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBgmSongInfo _1)
+	public bool Equals(ConfigDataBgmSongInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MusicRes != _1.MusicRes)
+		if (MusicRes != p1.MusicRes)
 		{
 			return false;
 		}
-		if (IsFree != _1.IsFree)
+		if (IsFree != p1.IsFree)
 		{
 			return false;
 		}
-		if (NameLocKey != _1.NameLocKey)
+		if (NameLocKey != p1.NameLocKey)
 		{
 			return false;
 		}
-		if (DetailComposeLoc != _1.DetailComposeLoc)
+		if (DetailComposeLoc != p1.DetailComposeLoc)
 		{
 			return false;
 		}
-		if (DetailSingerLoc != _1.DetailSingerLoc)
+		if (DetailSingerLoc != p1.DetailSingerLoc)
 		{
 			return false;
 		}
-		if (DetailHeroLoc != _1.DetailHeroLoc)
+		if (DetailHeroLoc != p1.DetailHeroLoc)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -268,46 +268,46 @@ public sealed class ConfigDataBgmSongInfo : IMessage<ConfigDataBgmSongInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MusicRes.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(MusicRes);
+			p1.WriteRawTag(26);
+			p1.WriteString(MusicRes);
 		}
 		if (IsFree)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsFree);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsFree);
 		}
 		if (NameLocKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(NameLocKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(NameLocKey);
 		}
 		if (DetailComposeLoc.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(DetailComposeLoc);
+			p1.WriteRawTag(50);
+			p1.WriteString(DetailComposeLoc);
 		}
 		if (DetailSingerLoc.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(DetailSingerLoc);
+			p1.WriteRawTag(58);
+			p1.WriteString(DetailSingerLoc);
 		}
 		if (DetailHeroLoc.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DetailHeroLoc);
+			p1.WriteRawTag(66);
+			p1.WriteString(DetailHeroLoc);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -351,73 +351,73 @@ public sealed class ConfigDataBgmSongInfo : IMessage<ConfigDataBgmSongInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBgmSongInfo _1)
+	public void MergeFrom(ConfigDataBgmSongInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.MusicRes.Length != 0)
+			if (p1.MusicRes.Length != 0)
 			{
-				MusicRes = _1.MusicRes;
+				MusicRes = p1.MusicRes;
 			}
-			if (_1.IsFree)
+			if (p1.IsFree)
 			{
-				IsFree = _1.IsFree;
+				IsFree = p1.IsFree;
 			}
-			if (_1.NameLocKey.Length != 0)
+			if (p1.NameLocKey.Length != 0)
 			{
-				NameLocKey = _1.NameLocKey;
+				NameLocKey = p1.NameLocKey;
 			}
-			if (_1.DetailComposeLoc.Length != 0)
+			if (p1.DetailComposeLoc.Length != 0)
 			{
-				DetailComposeLoc = _1.DetailComposeLoc;
+				DetailComposeLoc = p1.DetailComposeLoc;
 			}
-			if (_1.DetailSingerLoc.Length != 0)
+			if (p1.DetailSingerLoc.Length != 0)
 			{
-				DetailSingerLoc = _1.DetailSingerLoc;
+				DetailSingerLoc = p1.DetailSingerLoc;
 			}
-			if (_1.DetailHeroLoc.Length != 0)
+			if (p1.DetailHeroLoc.Length != 0)
 			{
-				DetailHeroLoc = _1.DetailHeroLoc;
+				DetailHeroLoc = p1.DetailHeroLoc;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				MusicRes = string.Intern(_1.ReadString());
+				MusicRes = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				IsFree = _1.ReadBool();
+				IsFree = p1.ReadBool();
 				break;
 			case 42u:
-				NameLocKey = string.Intern(_1.ReadString());
+				NameLocKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				DetailComposeLoc = string.Intern(_1.ReadString());
+				DetailComposeLoc = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				DetailSingerLoc = string.Intern(_1.ReadString());
+				DetailSingerLoc = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				DetailHeroLoc = string.Intern(_1.ReadString());
+				DetailHeroLoc = string.Intern(p1.ReadString());
 				break;
 			}
 		}

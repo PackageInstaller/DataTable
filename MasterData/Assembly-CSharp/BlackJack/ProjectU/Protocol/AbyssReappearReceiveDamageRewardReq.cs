@@ -61,12 +61,12 @@ public sealed class AbyssReappearReceiveDamageRewardReq : IMessage<AbyssReappear
 	}
 
 	[DebuggerNonUserCode]
-	public AbyssReappearReceiveDamageRewardReq(AbyssReappearReceiveDamageRewardReq _1)
+	public AbyssReappearReceiveDamageRewardReq(AbyssReappearReceiveDamageRewardReq p1)
 		: this()
 	{
-		LevelId_ = _1.LevelId_;
-		TargetRewardIndex_ = _1.TargetRewardIndex_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LevelId_ = p1.LevelId_;
+		TargetRewardIndex_ = p1.TargetRewardIndex_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class AbyssReappearReceiveDamageRewardReq : IMessage<AbyssReappear
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as AbyssReappearReceiveDamageRewardReq);
+		return Equals(p1 as AbyssReappearReceiveDamageRewardReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(AbyssReappearReceiveDamageRewardReq _1)
+	public bool Equals(AbyssReappearReceiveDamageRewardReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (TargetRewardIndex != _1.TargetRewardIndex)
+		if (TargetRewardIndex != p1.TargetRewardIndex)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class AbyssReappearReceiveDamageRewardReq : IMessage<AbyssReappear
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(LevelId);
 		}
 		if (TargetRewardIndex != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(TargetRewardIndex);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(TargetRewardIndex);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class AbyssReappearReceiveDamageRewardReq : IMessage<AbyssReappear
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(AbyssReappearReceiveDamageRewardReq _1)
+	public void MergeFrom(AbyssReappearReceiveDamageRewardReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.LevelId != 0)
+			if (p1.LevelId != 0)
 			{
-				LevelId = _1.LevelId;
+				LevelId = p1.LevelId;
 			}
-			if (_1.TargetRewardIndex != 0)
+			if (p1.TargetRewardIndex != 0)
 			{
-				TargetRewardIndex = _1.TargetRewardIndex;
+				TargetRewardIndex = p1.TargetRewardIndex;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 16u:
-				TargetRewardIndex = _1.ReadInt32();
+				TargetRewardIndex = p1.ReadInt32();
 				break;
 			}
 		}

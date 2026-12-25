@@ -36,7 +36,7 @@ public class AccumulateSelectCardMilestoneItemUIController : UIControllerBase
 	[AutoBind("./Text (1)", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_ItemCountText;
 
-	public ILBAccumulateSelectCardOperationalActivityBase ActivityInfo => ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024vYD(m_activityInstanceId) : null) as ILBAccumulateSelectCardOperationalActivityBase;
+	public ILBAccumulateSelectCardOperationalActivityBase ActivityInfo => ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024xZD(m_activityInstanceId) : null) as ILBAccumulateSelectCardOperationalActivityBase;
 
 	protected override void OnBindFiledsCompleted()
 	{
@@ -44,31 +44,31 @@ public class AccumulateSelectCardMilestoneItemUIController : UIControllerBase
 		m_rewardButton.AddClickListener(OnNodeRewardItemClick);
 	}
 
-	public void UpdateItem(ulong _1, int _1, int _1, int _1)
+	public void UpdateItem(ulong p1, int p2, int p3, int p4)
 	{
-		m_activityInstanceId = _1;
+		m_activityInstanceId = p1;
 		m_param.P1 = 3;
-		m_param.P2 = _1;
-		m_param.P3 = _1;
-		m_itemIndex = _1;
-		AccumulateSelectCardMilestoneInfo accumulateSelectCardMilestoneInfo = ActivityInfo._0024DIe(_1);
-		CommonLogicUtil.ConvertDropIdToBagItemBase(accumulateSelectCardMilestoneInfo.ConfigData.SelectCardRewards.get_Item(_1).DropId, out var _2);
-		if (_2.Count > 0)
+		m_param.P2 = p2;
+		m_param.P3 = p3;
+		m_itemIndex = p4;
+		AccumulateSelectCardMilestoneInfo accumulateSelectCardMilestoneInfo = ActivityInfo._0024SJe(p3);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(accumulateSelectCardMilestoneInfo.ConfigData.SelectCardRewards.get_Item(p4).DropId, out var p5);
+		if (p5.Count > 0)
 		{
-			UIUtility.SetItemIcon(m_ItemIcon, _2.get_Item(0).m_itemId, _2.get_Item(0).m_type);
-			m_ItemCountText.SetTextSafely(_2.get_Item(0).m_count.ToString());
+			UIUtility.SetItemIcon(m_ItemIcon, p5.get_Item(0).m_itemId, p5.get_Item(0).m_type);
+			m_ItemCountText.SetTextSafely(p5.get_Item(0).m_count.ToString());
 		}
-		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = ActivityInfo._0024dIe(_1);
-		if (accumulateSelectCardMilestoneInfo.ClaimedTopRewardIndex >= _1)
+		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = ActivityInfo._0024sJe(p2);
+		if (accumulateSelectCardMilestoneInfo.ClaimedTopRewardIndex >= p4)
 		{
 			m_stateCtrl.SetToUIStateExtra("Reached");
 		}
 		else
 		{
-			m_stateCtrl.SetToUIStateExtra((accumulateSelectCardMilestoneInfo.ConfigData.SelectCardRewards.get_Item(_1).SelectCount > accumulateSelectCardPhaseInfo.PhaseSelectCardCount) ? "Normal" : "Receive");
+			m_stateCtrl.SetToUIStateExtra((accumulateSelectCardMilestoneInfo.ConfigData.SelectCardRewards.get_Item(p4).SelectCount > accumulateSelectCardPhaseInfo.PhaseSelectCardCount) ? "Normal" : "Receive");
 		}
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AccumulateSelectCardPhaseTip5);
-		m_summonCountText.text = string.Format(format, accumulateSelectCardMilestoneInfo.ConfigData.SelectCardRewards.get_Item(_1).SelectCount);
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_AccumulateSelectCardPhaseTip5);
+		m_summonCountText.text = string.Format(format, accumulateSelectCardMilestoneInfo.ConfigData.SelectCardRewards.get_Item(p4).SelectCount);
 	}
 
 	public void OnNodeRewardItemClick()
@@ -77,14 +77,14 @@ public class AccumulateSelectCardMilestoneItemUIController : UIControllerBase
 		{
 			return;
 		}
-		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = ActivityInfo._0024dIe(m_param.P2);
-		AccumulateSelectCardMilestoneInfo accumulateSelectCardMilestoneInfo = ActivityInfo._0024DIe(m_param.P3);
+		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = ActivityInfo._0024sJe(m_param.P2);
+		AccumulateSelectCardMilestoneInfo accumulateSelectCardMilestoneInfo = ActivityInfo._0024SJe(m_param.P3);
 		if (accumulateSelectCardMilestoneInfo.ClaimedTopRewardIndex >= m_itemIndex || accumulateSelectCardMilestoneInfo.ConfigData.SelectCardRewards.get_Item(m_itemIndex).SelectCount > accumulateSelectCardPhaseInfo.PhaseSelectCardCount)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(accumulateSelectCardMilestoneInfo.ConfigData.SelectCardRewards.get_Item(m_itemIndex).DropId, out var );
-			if (.Count > 0)
+			CommonLogicUtil.ConvertDropIdToBagItemBase(accumulateSelectCardMilestoneInfo.ConfigData.SelectCardRewards.get_Item(m_itemIndex).DropId, out var p);
+			if (p.Count > 0)
 			{
-				CommonUITask.Instance.ShowItemDescView(.get_Item(0).m_type, .get_Item(0).m_itemId, gameObject);
+				CommonUITask.Instance.ShowItemDescView(p.get_Item(0).m_type, p.get_Item(0).m_itemId, gameObject);
 			}
 		}
 		else if (ActionOnReceiveReward != null)

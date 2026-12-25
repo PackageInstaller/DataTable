@@ -51,14 +51,14 @@ public class AtlasEnchantmentListUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		GameObjectUtility.AddControllerToGameObject<AtlasEnchantmentListItemUIController>(m_prefabItem);
-		m_prefabItem.SetActiveSafely(_1: false);
+		m_prefabItem.SetActiveSafely(p2: false);
 		m_prefabItem.SetParent(m_loopScroll.gameObject);
 		m_enchantmentItemPool.GetPoolInfoByName(m_loopScroll.prefabPoolName).prefab = m_prefabItem;
 		m_enchantmentItemPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_enchantmentItemPool.CreatePools();
 	}
 
-	public void RefreshScroll(EnchantmentFiltrateInfo _1, int _1 = 0)
+	public void RefreshScroll(EnchantmentFiltrateInfo p1, int p2 = 0)
 	{
 		m_enchantmentInfoList.Clear();
 		m_selectInfo = null;
@@ -71,11 +71,11 @@ public class AtlasEnchantmentListUIController : UIControllerBase
 			{
 				continue;
 			}
-			if (item.ID == _1)
+			if (item.ID == p2)
 			{
 				m_selectInfo = item;
 			}
-			if (_1.Filtrate(item) && item.Rarity == Rarity.Rarity_SSR)
+			if (p1.Filtrate(item) && item.Rarity == Rarity.Rarity_SSR)
 			{
 				if (AtlasUtils.IsAtlasItemOpen(item.ID))
 				{
@@ -93,21 +93,21 @@ public class AtlasEnchantmentListUIController : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra((SumNum > 0) ? "Normal" : "Empty");
 	}
 
-	private int EnchantmentItemCompare(ConfigDataEnchantmentScrollInfo _1, ConfigDataEnchantmentScrollInfo _1)
+	private int EnchantmentItemCompare(ConfigDataEnchantmentScrollInfo p1, ConfigDataEnchantmentScrollInfo p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return -1;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return 1;
 		}
-		if (_1.Rarity != _1.Rarity)
+		if (p1.Rarity != p2.Rarity)
 		{
-			return _1.Rarity - _1.Rarity;
+			return p2.Rarity - p1.Rarity;
 		}
-		return _1.ID - _1.ID;
+		return p1.ID - p2.ID;
 	}
 
 	private void RefreshAllSelectState()
@@ -118,11 +118,11 @@ public class AtlasEnchantmentListUIController : UIControllerBase
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (_1 == m_loopScroll.prefabPoolName)
+		if (p1 == m_loopScroll.prefabPoolName)
 		{
-			AtlasEnchantmentListItemUIController component = _1.GetComponent<AtlasEnchantmentListItemUIController>();
+			AtlasEnchantmentListItemUIController component = p2.GetComponent<AtlasEnchantmentListItemUIController>();
 			component.Init(component);
 			component.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnScrollItemNeedFill));
 			component.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemClick, new Action<UIControllerBase>(OnScrollItemClick));
@@ -130,9 +130,9 @@ public class AtlasEnchantmentListUIController : UIControllerBase
 		}
 	}
 
-	private void OnScrollItemNeedFill(UIControllerBase _1)
+	private void OnScrollItemNeedFill(UIControllerBase p1)
 	{
-		AtlasEnchantmentListItemUIController atlasEnchantmentListItemUIController = _1 as AtlasEnchantmentListItemUIController;
+		AtlasEnchantmentListItemUIController atlasEnchantmentListItemUIController = p1 as AtlasEnchantmentListItemUIController;
 		if (!(atlasEnchantmentListItemUIController == null))
 		{
 			int itemIndex = atlasEnchantmentListItemUIController.ItemIndex;
@@ -145,9 +145,9 @@ public class AtlasEnchantmentListUIController : UIControllerBase
 		}
 	}
 
-	private void OnScrollItemClick(UIControllerBase _1)
+	private void OnScrollItemClick(UIControllerBase p1)
 	{
-		AtlasEnchantmentListItemUIController atlasEnchantmentListItemUIController = _1 as AtlasEnchantmentListItemUIController;
+		AtlasEnchantmentListItemUIController atlasEnchantmentListItemUIController = p1 as AtlasEnchantmentListItemUIController;
 		if (!(atlasEnchantmentListItemUIController == null) && !atlasEnchantmentListItemUIController.EnchantmentInfo.Equals(m_selectInfo))
 		{
 			m_selectInfo = atlasEnchantmentListItemUIController.EnchantmentInfo;

@@ -925,5 +925,372 @@
         "TriggerTime": "TalismanTriggerTimeType_OnActorOnHit"
       }
     ]
+  },
+  {
+    "ID": 750001,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_SingleAddDamageRate",
+        "P1": 1000
+      }
+    ],
+    "BattleEffectConditionList": [
+      {
+        "CondType": "TalismanBattleEffectConditionType_IsSkillGroup",
+        "P1": 16
+      },
+      {
+        "CondType": "TalismanBattleEffectConditionType_IsSkillGroup",
+        "P1": 17
+      }
+    ]
+  },
+  {
+    "ID": 750002,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_SingleAddDamageRate",
+        "P1": 1000
+      }
+    ],
+    "BattleEffectConditionList": [
+      {
+        "CondType": "TalismanBattleEffectConditionType_IsSkillGroup",
+        "P1": 16
+      },
+      {
+        "CondType": "TalismanBattleEffectConditionType_IsSkillGroup",
+        "P1": 17
+      },
+      {
+        "CondType": "TalismanBattleEffectConditionType_DamageFlag",
+        "P1": 384
+      }
+    ]
+  },
+  {
+    "ID": 750003,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_SingleAddDamageRate",
+        "P1": 1000
+      }
+    ],
+    "BattleEffectCoef": [
+      {
+        "EffectType": "TalismanBattleEffectCoefType_TargetDistance",
+        "P1": 2,
+        "P2": 3
+      }
+    ],
+    "BattleEffectConditionList": [
+      {
+        "CondType": "TalismanBattleEffectConditionType_IsSkillGroup",
+        "P1": 17
+      }
+    ]
+  },
+  {
+    "ID": 750004,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_SingleAddDamageRate",
+        "P1": 1000
+      }
+    ],
+    "BattleEffectConditionList": [
+      {
+        "CondType": "TalismanBattleEffectConditionType_MoveDistanceGreatAndEqual",
+        "P1": 2
+      }
+    ]
+  },
+  {
+    "ID": 750005,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_SingleAddDamageRate",
+        "P1": 2000
+      }
+    ],
+    "BattleEffectConditionList": [
+      {
+        "CondType": "TalismanBattleEffectConditionType_MoveDistanceGreatAndEqual",
+        "P1": 5
+      }
+    ]
+  },
+  {
+    "ID": 750006,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_SingleAddDamageRate",
+        "P1": 3000
+      }
+    ],
+    "BattleEffectConditionList": [
+      {
+        "CondType": "TalismanBattleEffectConditionType_Career"
+      }
+    ]
+  },
+  {
+    "ID": 750007,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_SingleAddDamageRate",
+        "P1": 3000
+      }
+    ],
+    "BattleEffectConditionList": [
+      {
+        "CondType": "TalismanBattleEffectConditionType_Career",
+        "P1": 2
+      }
+    ]
+  },
+  {
+    "ID": 750008,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_SingleAddDamageRate",
+        "P1": 3000
+      }
+    ],
+    "BattleEffectConditionList": [
+      {
+        "CondType": "TalismanBattleEffectConditionType_Career",
+        "P1": 3
+      }
+    ]
+  },
+  {
+    "ID": 750009,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_SingleAddDamageRate",
+        "P1": 3000
+      }
+    ],
+    "BattleEffectConditionList": [
+      {
+        "CondType": "TalismanBattleEffectConditionType_Career",
+        "P1": 1
+      }
+    ]
+  },
+  {
+    "ID": 750010,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_SingleAddDamageRate",
+        "P1": -5000
+      }
+    ]
+  },
+  {
+    "ID": 750011,
+    "BattleAssistId": 75004,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_SingleAddDamageRate",
+        "P1": 5000
+      }
+    ]
+  },
+  {
+    "ID": 750012,
+    "BattleAssistId": 75001,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_AttachBuf",
+        "TargetType": 1,
+        "P1": 763250533
+      }
+    ],
+    "TriggerTiming": [
+      {
+        "TriggerTime": "TalismanTriggerTimeType_AddDamageRate"
+      }
+    ]
+  },
+  {
+    "ID": 750013,
+    "BattleAssistId": 75002
+  },
+  {
+    "ID": 750014,
+    "BattleAssistId": 75003
+  },
+  {
+    "ID": 750015,
+    "BattleAssistId": 75005
+  },
+  {
+    "ID": 750016,
+    "BattleAssistId": 75006
+  },
+  {
+    "ID": 750017,
+    "BattleAssistId": 75011,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_SingleAddDamageRate",
+        "P1": 5000
+      }
+    ]
+  },
+  {
+    "ID": 750018,
+    "BattleAssistId": 75007
+  },
+  {
+    "ID": 750019
+  },
+  {
+    "ID": 750020
+  },
+  {
+    "ID": 750021
+  },
+  {
+    "ID": 750022
+  },
+  {
+    "ID": 750023,
+    "BattleAssistId": 75008
+  },
+  {
+    "ID": 750024,
+    "BattleAssistId": 75012,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_SingleAddDamageRate",
+        "P1": -3000
+      }
+    ]
+  },
+  {
+    "ID": 750025,
+    "BattleAssistId": 75009
+  },
+  {
+    "ID": 750026,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_NextGenderAddDamageRate",
+        "P1": 3000,
+        "P2": 2
+      }
+    ],
+    "BattleEffectConditionList": [
+      {
+        "CondType": "TalismanBattleEffectConditionType_Gender",
+        "P1": 1
+      }
+    ],
+    "TriggerTiming": [
+      {
+        "TriggerTime": "TalismanTriggerTimeType_BatchActionEnd",
+        "P3": 1
+      }
+    ]
+  },
+  {
+    "ID": 750027,
+    "BattleAssistId": 75010
+  },
+  {
+    "ID": 750028,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_NextGenderAddDamageRate",
+        "P1": 3000,
+        "P2": 1
+      }
+    ],
+    "BattleEffectConditionList": [
+      {
+        "CondType": "TalismanBattleEffectConditionType_Gender",
+        "P1": 2
+      }
+    ],
+    "TriggerTiming": [
+      {
+        "TriggerTime": "TalismanTriggerTimeType_BatchActionEnd",
+        "P3": 1
+      }
+    ]
+  },
+  {
+    "ID": 750029,
+    "BattleAssistId": 75013
+  },
+  {
+    "ID": 750030,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_InheritModifyDamageRate"
+      },
+      {
+        "EffectType": "TalismanBattleEffectType_AttachBuf",
+        "P1": 763250938
+      }
+    ],
+    "BattleEffectConditionList": [
+      {
+        "CondType": "TalismanBattleEffectConditionType_BufIsActive",
+        "P1": 763250937
+      },
+      {
+        "CondType": "TalismanBattleEffectConditionType_OneActionKillCount",
+        "P1": 1
+      }
+    ],
+    "TriggerTiming": [
+      {
+        "TriggerTime": "TalismanTriggerTimeType_BatchActionEnd"
+      }
+    ]
+  },
+  {
+    "ID": 750031,
+    "BattleAssistId": 75014
+  },
+  {
+    "ID": 750032,
+    "BattleAssistId": 75015
+  },
+  {
+    "ID": 750033,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_SingleAddDamageRate",
+        "P1": 4000
+      }
+    ],
+    "BattleEffectConditionList": [
+      {
+        "CondType": "TalismanBattleEffectConditionType_ActionCompare",
+        "P1": 4,
+        "P2": 4
+      }
+    ]
+  },
+  {
+    "ID": 750034,
+    "BattleEffectList": [
+      {
+        "EffectType": "TalismanBattleEffectType_SingleAddDamageRate",
+        "P1": 5000
+      }
+    ],
+    "BattleEffectConditionList": [
+      {
+        "CondType": "TalismanBattleEffectConditionType_ActionCompare",
+        "P1": 4,
+        "P2": 5
+      }
+    ]
   }
 ]

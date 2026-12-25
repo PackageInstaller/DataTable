@@ -15,7 +15,7 @@ using UnityEngine.SceneManagement;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class OldRegionTeamUITask(string _1) : UITask(typeof(OldRegionTeamUITask).Name)
+public sealed class OldRegionTeamUITask(string p1) : UITask(typeof(OldRegionTeamUITask).Name)
 {
 	private OldRegionTeamUIController m_mainCtrl;
 
@@ -67,10 +67,10 @@ public sealed class OldRegionTeamUITask(string _1) : UITask(typeof(OldRegionTeam
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static OldRegionTeamUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static OldRegionTeamUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(OldRegionTeamUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is OldRegionTeamUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(OldRegionTeamUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is OldRegionTeamUITask result))
 		{
 			Debug.LogError("start OldRegionTeamUITask error! ");
 			return null;
@@ -78,13 +78,13 @@ public sealed class OldRegionTeamUITask(string _1) : UITask(typeof(OldRegionTeam
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		WorldMapUtil.HideScene();
 		CampMapTask.PauseHudUITask();
-		InintFromIntent(_1 as UIIntentCustom);
+		InintFromIntent(p1 as UIIntentCustom);
 		HandleUIAudioChange();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -94,24 +94,24 @@ public sealed class OldRegionTeamUITask(string _1) : UITask(typeof(OldRegionTeam
 
 	protected override void OnPause()
 	{
-		ActiveLayer(_1: false);
+		ActiveLayer(p1: false);
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		WorldMapUtil.HideScene();
 		CampMapTask.PauseHudUITask();
-		ActiveLayer(_1: true);
-		InintFromIntent(_1 as UIIntentCustom);
+		ActiveLayer(p1: true);
+		InintFromIntent(p1 as UIIntentCustom);
 		HandleUIAudioChange();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudioChange();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -197,23 +197,23 @@ public sealed class OldRegionTeamUITask(string _1) : UITask(typeof(OldRegionTeam
 	{
 	}
 
-	private void ActiveLayer(bool _1)
+	private void ActiveLayer(bool p1)
 	{
 		foreach (GameObject unitySceneRootObj in m_unitySceneLayer.UnitySceneRootObjs)
 		{
-			unitySceneRootObj.SetActiveSafely(_1);
+			unitySceneRootObj.SetActiveSafely(p1);
 		}
 		UnitySceneLayer unitySceneLayer = m_layerArray[1] as UnitySceneLayer;
-		if (_1 && unitySceneLayer != null)
+		if (p1 && unitySceneLayer != null)
 		{
 			UnityEngine.SceneManagement.SceneManager.SetActiveScene(unitySceneLayer.Scene);
 		}
 	}
 
-	private void OnLeaveBtnCb(UIControllerBase _1)
+	private void OnLeaveBtnCb(UIControllerBase p1)
 	{
-		UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: false);
-		PlayUIProcess(uIProcess, _1: true, delegate
+		UIProcess p2 = m_mainCtrl.CreateUIProcess(p1: false);
+		PlayUIProcess(p2, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
@@ -226,11 +226,11 @@ public sealed class OldRegionTeamUITask(string _1) : UITask(typeof(OldRegionTeam
 		});
 		if (m_mainCtrl.m_sweepButton != null && m_mainCtrl.m_sweepButton.gameObject.activeSelf)
 		{
-			m_mainCtrl.SetSweepBtnActive(false, true);
+			m_mainCtrl.SetSweepBtnActive(p1: false, p2: true);
 		}
 	}
 
-	private void OnTeamBtnCb(UIControllerBase _1)
+	private void OnTeamBtnCb(UIControllerBase p1)
 	{
 		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_OldRegion, m_curOldLevelInfo.ID))
 		{
@@ -240,17 +240,17 @@ public sealed class OldRegionTeamUITask(string _1) : UITask(typeof(OldRegionTeam
 		}
 	}
 
-	private void OnEventEnter(UIControllerBase _1)
+	private void OnEventEnter(UIControllerBase p1)
 	{
 		if (m_curOldLevelInfo == null)
 		{
 			return;
 		}
 		ConfigDataOldRegionLevelInfo info = m_curOldLevelInfo;
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024Oae(info.ID, _1: false, out _2))
+		int p2 = 0;
+		if (!m_playerContext.GamePlayer._0024Qbe(info.ID, p2: false, out p2))
 		{
-			WorldMapUtil.HanleEnterLevelError(_2);
+			WorldMapUtil.HanleEnterLevelError(p2);
 		}
 		else
 		{
@@ -269,7 +269,7 @@ public sealed class OldRegionTeamUITask(string _1) : UITask(typeof(OldRegionTeam
 					}
 					else
 					{
-						Singleton<BattleManager>.Instance.StartBattle(info.BattleSceneId, false, true);
+						Singleton<BattleManager>.Instance.StartBattle(info.BattleSceneId, p2: false, p3: true);
 					}
 				}
 			};
@@ -277,17 +277,17 @@ public sealed class OldRegionTeamUITask(string _1) : UITask(typeof(OldRegionTeam
 		}
 	}
 
-	private void OnSecretStoryBtnCb(UIControllerBase _1)
+	private void OnSecretStoryBtnCb(UIControllerBase p1)
 	{
 	}
 
-	private void OnRankBtnCb(UIControllerBase _1)
+	private void OnRankBtnCb(UIControllerBase p1)
 	{
 		OldAreaRankUITask.StartTask(RankingListType.RankingListType_OldRegionTeamTotal, m_currIntent);
 		Pause();
 	}
 
-	private void OnSweepBtnCb(UIControllerBase _1)
+	private void OnSweepBtnCb(UIControllerBase p1)
 	{
 		Debug.Log("[OldRegionTeamUITask] Click SweepBtn");
 		if (m_curOldLevelInfo == null)
@@ -297,9 +297,9 @@ public sealed class OldRegionTeamUITask(string _1) : UITask(typeof(OldRegionTeam
 		int iD = m_curOldLevelInfo.ID;
 		if (!UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_OldRegion, iD))
 		{
-			if (!m_playerContext.GamePlayer._0024qae(iD, out var _2))
+			if (!m_playerContext.GamePlayer._0024sbe(iD, out var p2))
 			{
-				WorldMapUtil.HanleEnterLevelError(_2);
+				WorldMapUtil.HanleEnterLevelError(p2);
 				return;
 			}
 			OldRegionSweepNetTask oldRegionSweepNetTask = new OldRegionSweepNetTask(iD);
@@ -308,9 +308,9 @@ public sealed class OldRegionTeamUITask(string _1) : UITask(typeof(OldRegionTeam
 		}
 	}
 
-	private void OnOldRegionSweepNetTaskEvent(Task _1)
+	private void OnOldRegionSweepNetTaskEvent(Task p1)
 	{
-		if (_1 is OldRegionSweepNetTask { IsNetworkError: false, Result: var result } oldRegionSweepNetTask)
+		if (p1 is OldRegionSweepNetTask { IsNetworkError: false, Result: var result } oldRegionSweepNetTask)
 		{
 			if (result == 0)
 			{
@@ -332,7 +332,7 @@ public sealed class OldRegionTeamUITask(string _1) : UITask(typeof(OldRegionTeam
 		}
 	}
 
-	private void InintFromIntent(UIIntentCustom _1)
+	private void InintFromIntent(UIIntentCustom p1)
 	{
 		m_singleCopyInfo = OldRegionUtils.GetOldRegionInfoByType(OldRegionCopyType.OldRegionCopyType_Team);
 		if (m_singleCopyInfo.LevelList.Count != 0)

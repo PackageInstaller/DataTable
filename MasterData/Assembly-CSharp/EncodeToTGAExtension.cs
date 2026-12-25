@@ -21,26 +21,26 @@ public static class EncodeToTGAExtension
 		45, 88, 70, 73, 76, 69, 46, 0
 	};
 
-	public static byte[] EncodeToTGA(this Texture2D _1, Compression _1 = Compression.RLE)
+	public static byte[] EncodeToTGA(this Texture2D p1, Compression p2 = Compression.RLE)
 	{
-		int num = ((_1.format == TextureFormat.ARGB32 || _1.format == TextureFormat.RGBA32) ? 4 : 3);
-		using MemoryStream memoryStream = new MemoryStream(18 + _1.width * _1.height * num);
+		int num = ((p1.format == TextureFormat.ARGB32 || p1.format == TextureFormat.RGBA32) ? 4 : 3);
+		using MemoryStream memoryStream = new MemoryStream(18 + p1.width * p1.height * num);
 		using (BinaryWriter binaryWriter = new BinaryWriter(memoryStream))
 		{
 			binaryWriter.Write((byte)0);
 			binaryWriter.Write((byte)0);
-			binaryWriter.Write((byte)((_1 == Compression.None) ? 2u : 10u));
+			binaryWriter.Write((byte)((p2 == Compression.None) ? 2u : 10u));
 			binaryWriter.Write((short)0);
 			binaryWriter.Write((short)0);
 			binaryWriter.Write((byte)0);
 			binaryWriter.Write((short)0);
 			binaryWriter.Write((short)0);
-			binaryWriter.Write((short)_1.width);
-			binaryWriter.Write((short)_1.height);
+			binaryWriter.Write((short)p1.width);
+			binaryWriter.Write((short)p1.height);
 			binaryWriter.Write((byte)(num * 8));
 			binaryWriter.Write((byte)0);
-			Color32[] pixels = _1.GetPixels32();
-			if (_1 == Compression.None)
+			Color32[] pixels = p1.GetPixels32();
+			if (p2 == Compression.None)
 			{
 				for (int i = 0; i < pixels.Length; i++)
 				{
@@ -111,18 +111,18 @@ public static class EncodeToTGAExtension
 		return memoryStream.ToArray();
 	}
 
-	private static bool Equals(Color32 _1, Color32 _1)
+	private static bool Equals(Color32 p1, Color32 p2)
 	{
-		if (_1.r == _1.r && _1.g == _1.g && _1.b == _1.b)
+		if (p1.r == p2.r && p1.g == p2.g && p1.b == p2.b)
 		{
-			return _1.a == _1.a;
+			return p1.a == p2.a;
 		}
 		return false;
 	}
 
-	private static RLEPacketType PacketType(Color32[] _1, int _1)
+	private static RLEPacketType PacketType(Color32[] p1, int p2)
 	{
-		if (_1 != _1.Length - 1 && Equals(_1[_1], _1[_1 + 1]))
+		if (p2 != p1.Length - 1 && Equals(p1[p2], p1[p2 + 1]))
 		{
 			return RLEPacketType.RLE;
 		}

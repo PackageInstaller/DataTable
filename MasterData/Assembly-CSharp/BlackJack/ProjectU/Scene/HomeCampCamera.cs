@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.Scene;
 
-public class HomeCampCamera(GameObject _1) : ManualCamera(_1)
+public class HomeCampCamera(GameObject p1) : ManualCamera(p1)
 {
 	public HomeCampCameraSetting m_campCameraSetting;
 
@@ -27,7 +27,7 @@ public class HomeCampCamera(GameObject _1) : ManualCamera(_1)
 		{
 			m_cameraZoomDollyCart.m_PathPosition = m_currentZoomValue;
 		}
-		UpdateCameraRotationValue(0f, _1: true);
+		UpdateCameraRotationValue(0f, p2: true);
 		base.Enable();
 	}
 
@@ -50,9 +50,9 @@ public class HomeCampCamera(GameObject _1) : ManualCamera(_1)
 		m_audioHeightRange = ((waypoints.Length == 2) ? Math.Abs(waypoints[0].position.y - waypoints[1].position.y) : 1f);
 	}
 
-	public override void Tick(float _1)
+	public override void Tick(float p1)
 	{
-		base.Tick(_1);
+		base.Tick(p1);
 		if (m_campCameraSetting.m_forceUpdate)
 		{
 			ReadSettingData();
@@ -66,8 +66,8 @@ public class HomeCampCamera(GameObject _1) : ManualCamera(_1)
 			CinemachineSmoothPath cinemachineSmoothPath = (CinemachineSmoothPath)m_cameraZoomDollyCart.m_Path;
 			if (cinemachineSmoothPath != null && MainCamera != null)
 			{
-				float num = (MainCamera.transform.position.y - cinemachineSmoothPath.m_Waypoints[1].position.y) / m_audioHeightRange;
-				AudioPlayUtility.SetRTPC("RTPC_BattleSceneListenerHeight", num);
+				float p2 = (MainCamera.transform.position.y - cinemachineSmoothPath.m_Waypoints[1].position.y) / m_audioHeightRange;
+				AudioPlayUtility.SetRTPC("RTPC_BattleSceneListenerHeight", p2);
 			}
 		}
 	}
@@ -99,14 +99,14 @@ public class HomeCampCamera(GameObject _1) : ManualCamera(_1)
 		m_touchMoveVelocity = Vector2.zero;
 	}
 
-	public float GetCameraDis(Vector3 _1)
+	public float GetCameraDis(Vector3 p1)
 	{
-		return Vector3.Distance(MainCamera.transform.position, _1);
+		return Vector3.Distance(MainCamera.transform.position, p1);
 	}
 
-	public float GetCameraDis2(Vector3 _1)
+	public float GetCameraDis2(Vector3 p1)
 	{
-		return Vector2.Distance(new Vector2(MainCamera.transform.position.y, MainCamera.transform.position.z), new Vector2(_1.y, _1.z));
+		return Vector2.Distance(new Vector2(MainCamera.transform.position.y, MainCamera.transform.position.z), new Vector2(p1.y, p1.z));
 	}
 
 	public float GetCurrentZoomValue()

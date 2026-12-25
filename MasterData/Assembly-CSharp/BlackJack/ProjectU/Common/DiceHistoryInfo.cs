@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class DiceHistoryInfo
 {
 	[CompilerGenerated]
-	private int _0024QeA;
+	private int _0024IEA;
 
 	[CompilerGenerated]
-	private int _0024reA;
+	private int _0024jEA;
 
 	[CompilerGenerated]
-	private long _0024ReA;
+	private long _0024JEA;
 
 	public int RewardId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024QeA;
+			return _0024IEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QeA = value;
+			_0024IEA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class DiceHistoryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024reA;
+			return _0024jEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024reA = value;
+			_0024jEA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class DiceHistoryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ReA;
+			return _0024JEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ReA = value;
+			_0024JEA = value;
 		}
 	}
 }

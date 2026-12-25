@@ -5,248 +5,252 @@ namespace BlackJack.ProjectU.Common;
 
 public sealed class ActorBufActiveCondFactory
 {
-	public static ActorBufActiveCondBase _0024pj(ConfigDataActorBufActiveCondInfo _1)
+	public static ActorBufActiveCondBase _0024pj(ConfigDataActorBufActiveCondInfo p1)
 	{
-		switch (_1.ActiveCondType)
+		switch (p1.ActiveCondType)
 		{
 		case ActorBufActiveCondType.ActorBufActiveCondType_HpPercent:
-			return new ActorBufActiveCondHpPercent(_1);
+			return new ActorBufActiveCondHpPercent(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_ActorSignRestraint:
-			return new ActorBufActiveCondActorSignRestraint(_1);
+			return new ActorBufActiveCondActorSignRestraint(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_NearbyFriendlyCount:
-			return new ActorBufActiveCondNearbyFriendlyCount(_1);
+			return new ActorBufActiveCondNearbyFriendlyCount(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_NearbyEnemyCount:
-			return new ActorBufActiveCondNearbyEnemyCount(_1);
+			return new ActorBufActiveCondNearbyEnemyCount(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetEthnic:
-			return new ActorBufActiveCondActiveSkillTargetsContainsEthnic(_1);
+			return new ActorBufActiveCondActiveSkillTargetsContainsEthnic(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_Probability:
-			return new ActorBufActiveCondProbability(_1);
+			return new ActorBufActiveCondProbability(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_AttackSkillGroup:
-			return new ActorBufActiveCondAttackSkillGroup(_1);
+			return new ActorBufActiveCondAttackSkillGroup(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_AttackSkillSign:
-			return new ActorBufActiveCondAttackSkillSign(_1);
+			return new ActorBufActiveCondAttackSkillSign(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_ActiveSkillAttackEffect:
-			return new ActorBufActiveCondActiveSkillAttackEffect(_1);
+			return new ActorBufActiveCondActiveSkillAttackEffect(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_ActiveSkillGroup:
-			return new ActorBufActiveCondActiveSkillGroup(_1);
+			return new ActorBufActiveCondActiveSkillGroup(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_HasSpecialSkillFlag:
-			return new ActorBufActiveCondHasSpecialSkillFlag(_1);
+			return new ActorBufActiveCondHasSpecialSkillFlag(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_IsAttackSrcActorInDir:
-			return new ActorBufActiveCondIsAttackSrcActorInDir(_1);
+			return new ActorBufActiveCondIsAttackSrcActorInDir(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TriggerStageTypeStage:
-			return new ActorBufActiveCondTriggerStage(_1);
+			return new ActorBufActiveCondTriggerStage(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_AttackTargetHpPercent:
-			return new ActorBufActiveCondAttackTargetHpPercent(_1);
+			return new ActorBufActiveCondAttackTargetHpPercent(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_AttackTargetContainsBufCategory:
-			return new ActorBufActiveCondAttackTargetContainsBufCategory(_1);
+			return new ActorBufActiveCondAttackTargetContainsBufCategory(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_ActionInitiator:
-			return new ActorBufActiveCondActionInitiator(_1);
+			return new ActorBufActiveCondActionInitiator(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_IsSkillOwner:
-			return new ActorBufActiveCondIsSkillOwner(_1);
+			return new ActorBufActiveCondIsSkillOwner(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_IsSkillTarget:
-			return new ActorBufActiveCondIsSkillTarget(_1);
+			return new ActorBufActiveCondIsSkillTarget(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_AttackStage:
-			return new ActorBufActiveCondAttackStage(_1);
+			return new ActorBufActiveCondAttackStage(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_Compare2Target:
-			return new ActorBufActiveCondCompare2Target(_1);
+			return new ActorBufActiveCondCompare2Target(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_ContainsBufCategory:
-			return new ActorBufActiveCondContainsBufCategory(_1);
+			return new ActorBufActiveCondContainsBufCategory(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetClique:
-			return new ActorBufActiveCondTargetClique(_1);
+			return new ActorBufActiveCondTargetClique(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetGender:
-			return new ActorBufActiveCondTargetGender(_1);
+			return new ActorBufActiveCondTargetGender(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetCareer:
-			return new ActorBufActiveCondTargetCareer(_1);
+			return new ActorBufActiveCondTargetCareer(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_SelfCareer:
-			return new ActorBufActiveCondSelfCareer(_1);
+			return new ActorBufActiveCondSelfCareer(p1);
+		case ActorBufActiveCondType.ActorBufActiveCondType_SelfHasDivineWeaponSkill:
+			return new ActorBufActiveCondSelfHasDivineWeaponSkill(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetSign:
-			return new ActorBufActiveCondTargetSign(_1);
+			return new ActorBufActiveCondTargetSign(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetCamp:
-			return new ActorBufActiveCondTargetCamp(_1);
+			return new ActorBufActiveCondTargetCamp(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetCountDamage:
-			return new ActorBufActiveCondTargetCountDamage(_1);
+			return new ActorBufActiveCondTargetCountDamage(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetCountDamageNearSrcActor:
-			return new ActorBufActiveCondTargetCountDamageNearSrcActor(_1);
+			return new ActorBufActiveCondTargetCountDamageNearSrcActor(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_SkillID:
-			return new ActorBufActiveCondSkillId(_1);
+			return new ActorBufActiveCondSkillId(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_DeadState:
-			return new ActorBufActiveCondDeadState(_1);
+			return new ActorBufActiveCondDeadState(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_ShieldEffective:
-			return new ActorBufActiveCondShieldEffective(_1);
+			return new ActorBufActiveCondShieldEffective(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_DmgHpPercent:
-			return new ActorBufActiveCondDmgHpPercent(_1);
+			return new ActorBufActiveCondDmgHpPercent(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_CanAction:
-			return new ActorBufActiveCondCanAction(_1);
+			return new ActorBufActiveCondCanAction(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_ActiveSkillCastDistance:
-			return new ActorBufActiveCondActiveSkillCastDistance(_1);
+			return new ActorBufActiveCondActiveSkillCastDistance(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_ActiveSkillCastDistanceCenter:
-			return new ActorBufActiveCondActiveSkillCastDistanceCenter(_1);
+			return new ActorBufActiveCondActiveSkillCastDistanceCenter(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_DmgBySrcActor:
-			return new ActorBufActiveCondDmgBySrcActor(_1);
+			return new ActorBufActiveCondDmgBySrcActor(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_DmgBySrcActorTeamType:
-			return new ActorBufActiveCondDmgBySrcActorTeamType(_1);
+			return new ActorBufActiveCondDmgBySrcActorTeamType(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_OpponentInCommonSkillRange:
-			return new ActorBufActiveCondInNAttRange(_1);
+			return new ActorBufActiveCondInNAttRange(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_NearTargetCount:
-			return new ActorBufActiveCondNearbyTargetCount(_1);
+			return new ActorBufActiveCondNearbyTargetCount(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_MovePoint:
-			return new ActorBufActiveCondMovementPoint(_1);
+			return new ActorBufActiveCondMovementPoint(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_BufLevel:
-			return new ActorBufActiveCondBufLevel(_1);
+			return new ActorBufActiveCondBufLevel(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_BufCategoryLevel:
-			return new ActorBufActiveCondBufCategoryLevel(_1);
+			return new ActorBufActiveCondBufCategoryLevel(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_DissatisfyCareerAttackFast:
-			return new ActorBufActiveCondDissatisfyCareerAttackFast(_1);
+			return new ActorBufActiveCondDissatisfyCareerAttackFast(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_SrcActorAlive:
-			return new ActorBufActiveCondSrcActorAlive(_1);
+			return new ActorBufActiveCondSrcActorAlive(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetIsSrcActor:
-			return new ActorBufActiveCondTargetIsSrcActor(_1);
+			return new ActorBufActiveCondTargetIsSrcActor(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_FacilitieCount:
-			return new ActorBufActiveCondFacilitieCount(_1);
+			return new ActorBufActiveCondFacilitieCount(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_NearFacilitiesCount:
-			return new ActorBufActiveCondNearFacilitieCount(_1);
+			return new ActorBufActiveCondNearFacilitieCount(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_NumberOfSkillInCD:
-			return new ActorBufActiveCondNumberOfSkillInCD(_1);
+			return new ActorBufActiveCondNumberOfSkillInCD(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_StandOnSPLandform:
-			return new ActorBufActiveCondStandOnSPLandform(_1);
+			return new ActorBufActiveCondStandOnSPLandform(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_KillByHeal2DamageIfDie:
-			return new ActorBufActiveCondKillByHeal2DamageIfDie(_1);
+			return new ActorBufActiveCondKillByHeal2DamageIfDie(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetBufLevel:
-			return new ActorBufActiveCondTargetBufLevel(_1);
+			return new ActorBufActiveCondTargetBufLevel(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_ActionInitiatorHasExtraMoveChance:
-			return new ActorBufActiveCondActionInitiatorHasExtraMoveChance(_1);
+			return new ActorBufActiveCondActionInitiatorHasExtraMoveChance(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_ActionInitiatorIsMyCamp:
-			return new ActorBufActiveCondActionInitiatorIsMyCamp(_1);
+			return new ActorBufActiveCondActionInitiatorIsMyCamp(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_ActionInitiatorIsActiveSkillOwner:
-			return new ActorBufActiveCondActionInitiatorIsActiveSkillOwner(_1);
+			return new ActorBufActiveCondActionInitiatorIsActiveSkillOwner(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_ActionInitiatorIsDead:
-			return new ActorBufActiveCondActionInitiatorIsDead(_1);
+			return new ActorBufActiveCondActionInitiatorIsDead(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_AttackTargetSumNumberOfSkillInCD:
-			return new ActorBufActiveCondAttackTargetSumNumberOfSkillInCD(_1);
+			return new ActorBufActiveCondAttackTargetSumNumberOfSkillInCD(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_IsSkillOwnerIngoreBattleActionStage:
-			return new ActorBufActiveCondIsSkillOwnerIngoreBattleActionStage(_1);
+			return new ActorBufActiveCondIsSkillOwnerIngoreBattleActionStage(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_ContainsBufAndSrcIsMe:
-			return new ActorBufActiveCondContainsBufAndSrcIsMe(_1);
+			return new ActorBufActiveCondContainsBufAndSrcIsMe(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_SpecailBuffIsNotInCd:
-			return new ActorBufActiveCondSpecailBuffIsNotInCd(_1);
+			return new ActorBufActiveCondSpecailBuffIsNotInCd(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetDeadState:
-			return new ActorBufActiveCondTargetDeadState(_1);
+			return new ActorBufActiveCondTargetDeadState(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetDeadStateAndKillByMe:
-			return new ActorBufActiveCondTargetDeadStateAndKillByMe(_1);
+			return new ActorBufActiveCondTargetDeadStateAndKillByMe(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_AnyEnermyDeadState:
-			return new ActorBufActiveCondAnyEnermyDeadState(_1);
+			return new ActorBufActiveCondAnyEnermyDeadState(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_AnyEnermyDeadStateAndKillByMe:
-			return new ActorBufActiveCondAnyEnermyDeadStateAndKillByMe(_1);
+			return new ActorBufActiveCondAnyEnermyDeadStateAndKillByMe(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_SpecailEnermyDeadStateAndKillByMe:
-			return new ActorBufActiveCondSpecailEnermyDeadStateAndKillByMe(_1);
+			return new ActorBufActiveCondSpecailEnermyDeadStateAndKillByMe(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_OriginalPosNearbyFriendlyCount:
-			return new ActorBufActiveCondOriginalPosNearbyFriendlyCount(_1);
+			return new ActorBufActiveCondOriginalPosNearbyFriendlyCount(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_OriginalPosNearbyEnemyCount:
-			return new ActorBufActiveCondOriginalPosNearbyEnemyCount(_1);
+			return new ActorBufActiveCondOriginalPosNearbyEnemyCount(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_ActiveSkillCasterAndMeDistance:
-			return new ActorBufActiveCondActiveSkillCasterAndMeDistance(_1);
+			return new ActorBufActiveCondActiveSkillCasterAndMeDistance(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_ContainsSkillIDNotInCd:
-			return new ActorBufActiveCondContainsSkillIDNotInCd(_1);
+			return new ActorBufActiveCondContainsSkillIDNotInCd(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_ContainsSkillID:
-			return new ActorBufActiveCondContainsSkillID(_1);
+			return new ActorBufActiveCondContainsSkillID(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_SkillAngerSlotStatus:
-			return new ActorBufActiveCondSkillAngerSlotStatus(_1);
+			return new ActorBufActiveCondSkillAngerSlotStatus(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_IsStandOnCountlessTiesSegment:
-			return new ActorBufActiveCondIsStandOnCountlessTiesSegment(_1);
+			return new ActorBufActiveCondIsStandOnCountlessTiesSegment(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_AllSkillInCD:
-			return new ActorBufActiveCondAllSkillInCD(_1);
+			return new ActorBufActiveCondAllSkillInCD(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetAndMeOnSameLine:
-			return new ActorBufActiveCondTargetAndMeOnSameLine(_1);
+			return new ActorBufActiveCondTargetAndMeOnSameLine(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_SpecailActorCountBetweenTargetAndMeOnSameLine:
-			return new ActorBufActiveCondSpecailActorCountBetweenTargetAndMeOnSameLine(_1);
+			return new ActorBufActiveCondSpecailActorCountBetweenTargetAndMeOnSameLine(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_IsActionInitiatorSkillOwner:
-			return new ActorBufActiveCondIsActionInitiatorSkillOwner(_1);
+			return new ActorBufActiveCondIsActionInitiatorSkillOwner(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_InDangerZone:
-			return new ActorBufActiveCondInDangerZone(_1);
+			return new ActorBufActiveCondInDangerZone(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_Compare2TargetPlus:
-			return new ActorBufActiveCondCompare2TargetPlus(_1);
+			return new ActorBufActiveCondCompare2TargetPlus(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_Compare2TargetUseBeforeCastSkillValue:
-			return new ActorBufActiveCondCompare2TargetUseBeforeCastSkillValue(_1);
+			return new ActorBufActiveCondCompare2TargetUseBeforeCastSkillValue(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_MoveGrids:
-			return new ActorBufActiveCondMoveGrids(_1);
+			return new ActorBufActiveCondMoveGrids(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_NearTargetCountCompare:
-			return new ActorBufActiveCondNearTargetCountCompare(_1);
+			return new ActorBufActiveCondNearTargetCountCompare(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_CondAndCombine:
-			return new ActorBufActiveCondAnd(_1);
+			return new ActorBufActiveCondAnd(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_CondOrCombine:
-			return new ActorBufActiveCondOr(_1);
+			return new ActorBufActiveCondOr(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_StandOnWeather:
-			return new ActorBufActiveCondStandOnWeather(_1);
+			return new ActorBufActiveCondStandOnWeather(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_StandOnEnclosure:
-			return new ActorBufActiveCondStandOnEnclosure(_1);
+			return new ActorBufActiveCondStandOnEnclosure(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_HpPercentProbability:
-			return new ActorBufActiveCondHpPercentProbability(_1);
+			return new ActorBufActiveCondHpPercentProbability(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetRevive:
-			return new ActorBufActiveCondTargetRevive(_1);
+			return new ActorBufActiveCondTargetRevive(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetNearbyActorCount:
-			return new ActorBufActiveCondTargetNearbyActorCount(_1);
+			return new ActorBufActiveCondTargetNearbyActorCount(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetStandOnSPLandform:
-			return new ActorBufActiveCondTargetStandOnSPLandform(_1);
+			return new ActorBufActiveCondTargetStandOnSPLandform(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_SBSectOrganType:
-			return new ActorBufActiveCondSBSectOrganType(_1);
+			return new ActorBufActiveCondSBSectOrganType(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_PositionDirection:
-			return new ActorBufActiveCondPositionDirection(_1);
+			return new ActorBufActiveCondPositionDirection(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_BanPassiveSkill:
-			return new ActorBufActiveCondBanPassiveSkill(_1);
+			return new ActorBufActiveCondBanPassiveSkill(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetIsWuKong:
-			return new ActorBufActiveCondTargetIsWuKong(_1);
+			return new ActorBufActiveCondTargetIsWuKong(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_ActiveSkillOverHealEffect:
-			return new ActorBufActiveCondActiveSkillOverHealEffect(_1);
+			return new ActorBufActiveCondActiveSkillOverHealEffect(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_StandOnAir:
-			return new ActorBufActiveCondStandOnAir(_1);
+			return new ActorBufActiveCondStandOnAir(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_MoralePointCompare:
-			return new ActorBufActiveCondMoralePointCompare(_1);
+			return new ActorBufActiveCondMoralePointCompare(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_OwnerSign:
-			return new ActorBufActiveCondOwnerSign(_1);
+			return new ActorBufActiveCondOwnerSign(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_PositionDirectionCheckDiagonal:
-			return new ActorBufActiveCondPositionDirectionCheckDiagonal(_1);
+			return new ActorBufActiveCondPositionDirectionCheckDiagonal(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_HasActionChance:
-			return new ActorBufActiveCondHasActionChance(_1);
+			return new ActorBufActiveCondHasActionChance(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_HasActionChanceInGroup:
-			return new ActorBufActiveCondHasActionChanceInGroup(_1);
+			return new ActorBufActiveCondHasActionChanceInGroup(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_InOpenSpace:
-			return new ActorBufActiveCondInOpenSpace(_1);
+			return new ActorBufActiveCondInOpenSpace(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_SelfGodDemonLinkSign:
-			return new ActorBufActiveCondSelfGodDemonLinkSign(_1);
+			return new ActorBufActiveCondSelfGodDemonLinkSign(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_InWarFog:
-			return new ActorBufActiveCondInWarFog(_1);
+			return new ActorBufActiveCondInWarFog(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_BufCategoryCountCompare:
-			return new ActorBufActiveCondBufCategoryCountCompare(_1);
+			return new ActorBufActiveCondBufCategoryCountCompare(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_BufOwnerSkillGroup:
-			return new ActorBufActiveCondBufOwnerSkillGroup(_1);
+			return new ActorBufActiveCondBufOwnerSkillGroup(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_LeaveState:
-			return new ActorBufActiveCondLeaveState(_1);
+			return new ActorBufActiveCondLeaveState(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_SrcActorMoveGridsCompare:
-			return new ActorBufActiveCondSrcActorMoveGridsCompare(_1);
+			return new ActorBufActiveCondSrcActorMoveGridsCompare(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_IsInSkillCopyProcess:
-			return new ActorBufActiveCondIsInSkillCopyProcess(_1);
+			return new ActorBufActiveCondIsInSkillCopyProcess(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_MoveRoute:
-			return new ActorBufActiveCondMoveRoute(_1);
+			return new ActorBufActiveCondMoveRoute(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_SoulFireLevelCompare:
-			return new ActorBufActiveCondSoulFireLevelCompare(_1);
+			return new ActorBufActiveCondSoulFireLevelCompare(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_AttackSkillNotBeBreak:
-			return new ActorBufActiveCondAttackSkillNotBeBreak(_1);
+			return new ActorBufActiveCondAttackSkillNotBeBreak(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_InGarrisonAttackRange:
-			return new ActorBufActiveCondInGarrisonAttackRange(_1);
+			return new ActorBufActiveCondInGarrisonAttackRange(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_MoveDirectionSameAsRecord:
-			return new ActorBufActiveCondMoveDirectionSameAsRecord(_1);
+			return new ActorBufActiveCondMoveDirectionSameAsRecord(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_TargetIsSummon:
-			return new ActorBufActiveCondTargetIsSummon(_1);
+			return new ActorBufActiveCondTargetIsSummon(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_LingMaiGuanZhuCompare:
-			return new ActorBufActiveCondLingMaiGuanZhuCompare(_1);
+			return new ActorBufActiveCondLingMaiGuanZhuCompare(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_StandOnSPLandSet:
-			return new ActorBufActiveCondStandOnSPLandSet(_1);
+			return new ActorBufActiveCondStandOnSPLandSet(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_AttackTargetStandOnSPLandSet:
-			return new ActorBufActiveCondAttackTargetStandOnSPLandSet(_1);
+			return new ActorBufActiveCondAttackTargetStandOnSPLandSet(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_IsAngerSkill:
-			return new ActorBufActiveCondIsAngerSkill(_1);
+			return new ActorBufActiveCondIsAngerSkill(p1);
+		case ActorBufActiveCondType.ActorBufActiveCondType_SixXuanXuSingleActionCompare:
+			return new ActorBufActiveCondSixXuanXuSingleActionCompare(p1);
 		case ActorBufActiveCondType.ActorBufActiveCondType_SixXuanXuActionCompare:
-			return new ActorBufActiveCondSixXuanXuActionCompare(_1);
+			return new ActorBufActiveCondSixXuanXuActionCompare(p1);
 		default:
 			throw new ArgumentOutOfRangeException();
 		case ActorBufActiveCondType.ActorBufActiveCondType_ActiveSkillIsOugi:

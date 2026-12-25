@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerGuild : IGamePlayerGuildBase
 {
-	IGuild _0024mxd();
+	IGuild _0024oyd();
 
-	void _0024Mxd(IGuild _1);
+	void _0024Oyd(IGuild p1);
 }

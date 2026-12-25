@@ -122,41 +122,41 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 
 	public UIProcess CreateShowPanelState()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateResultState()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_resultCtrl, "Show", false, true);
-		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_resultCtrl, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_resultCtrl, "Show", p3: false, p4: true);
+		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_resultCtrl, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo, uIPlayingEffectInfo2);
 	}
 
-	public void UpdateView(int _1, int _1)
+	public void UpdateView(int p1, int p2)
 	{
-		m_actor = GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor;
+		m_actor = GameStaticVar.gamePlayer._0024snD(p1) as StaticActor;
 		if (m_actor == null)
 		{
-			Debug.LogErrorFormat("CharacterFastUpgradeUIController UpdateView error, can not find actor with charId {0}", _1);
+			Debug.LogErrorFormat("CharacterFastUpgradeUIController UpdateView error, can not find actor with charId {0}", p1);
 			return;
 		}
-		m_charId = _1;
-		List<CharacterFastUpgradeInfo> list = GameStaticVar.gamePlayer._0024cnD(m_charId);
+		m_charId = p1;
+		List<CharacterFastUpgradeInfo> list = GameStaticVar.gamePlayer._0024eoD(m_charId);
 		if (list == null || list.Count == 0)
 		{
-			Debug.LogErrorFormat("CharacterFastUpgradeUIController UpdateView error, can not get upgrade region with charId {0}", _1);
+			Debug.LogErrorFormat("CharacterFastUpgradeUIController UpdateView error, can not get upgrade region with charId {0}", p1);
 			return;
 		}
 		m_minLevelGroup = list.get_Item(0).LevelGroup;
 		m_maxLevelGroup = list.get_Item(list.Count - 1).LevelGroup;
 		m_minProgressLevelGroup = m_minLevelGroup;
 		CharacterFastUpgradeInfo characterFastUpgradeInfo = list.get_Item(0);
-		if (characterFastUpgradeInfo != null && characterFastUpgradeInfo._0024Hgb())
+		if (characterFastUpgradeInfo != null && characterFastUpgradeInfo._0024NGb())
 		{
 			m_minProgressLevelGroup--;
 		}
-		TargetLevelGroup = ((_1 < 0) ? GetInitialLevelGroup() : _1);
+		TargetLevelGroup = ((p2 < 0) ? GetInitialLevelGroup() : p2);
 		ShowInternal();
 	}
 
@@ -169,9 +169,9 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 			CalCostMat();
 			foreach (ItemInfo confItem in m_confItems)
 			{
-				bool  = false;
-				OneGradePanelMatItemUIController oneGradePanelMatItemUIController = m_itemPool.Allocate(out );
-				if ()
+				bool p = false;
+				OneGradePanelMatItemUIController oneGradePanelMatItemUIController = m_itemPool.Allocate(out p);
+				if (p)
 				{
 					oneGradePanelMatItemUIController.EventOnItemClick += OnItemClick;
 				}
@@ -185,11 +185,11 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 				}
 			}
 			RefreshOneKeyCompleteView();
-			m_confirmButton.SetActiveSafely(_1: true);
+			m_confirmButton.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_confirmButton.SetActiveSafely(_1: false);
+			m_confirmButton.SetActiveSafely(p2: false);
 			if ((bool)m_oneKeyCompletionView)
 			{
 				m_oneKeyCompletionView.Hide();
@@ -201,7 +201,7 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_itemPool.Setup(m_costGroup0.gameObject, m_content);
-		m_costGroup0.SetActiveSafely(_1: false);
+		m_costGroup0.SetActiveSafely(p2: false);
 		m_minusButton.onClick.AddListener(OnMinusClick);
 		m_addButton.onClick.AddListener(OnAddClick);
 		m_slider.onValueChanged.AddListener(OnProgressCb);
@@ -214,9 +214,9 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 	{
 		for (int num = m_maxLevelGroup; num >= m_minLevelGroup; num--)
 		{
-			if (GameStaticVar.gamePlayer._0024CnD(m_charId, num, out var ) &&  != null && ._0024Hgb())
+			if (GameStaticVar.gamePlayer._0024EoD(m_charId, num, out var p) && p != null && p._0024NGb())
 			{
-				Dictionary<int, int> dictionary = ._0024igb();
+				Dictionary<int, int> dictionary = p._0024oGb();
 				bool flag = true;
 				foreach (KeyValuePair<int, int> item in dictionary)
 				{
@@ -226,13 +226,13 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 						Debug.LogErrorFormat("CharacterFastUpgradeUIController GetInitialLevelGroup error, can not find item conf with itemId {0}", item.Key);
 						continue;
 					}
-					ItemInfo itemInfo = new ItemInfo
+					ItemInfo p2 = new ItemInfo
 					{
 						ItemId = item.Key,
 						ItemType = configDataItemInfo.ItemType,
 						Count = item.Value
 					};
-					flag &= GameStaticVar.gamePlayer._0024thD(itemInfo);
+					flag &= GameStaticVar.gamePlayer._0024viD(p2);
 					if (flag)
 					{
 						continue;
@@ -248,11 +248,11 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 		return Mathf.Clamp((m_minLevelGroup > m_minProgressLevelGroup) ? m_minLevelGroup : (m_minLevelGroup + 1), m_minProgressLevelGroup, m_maxLevelGroup);
 	}
 
-	private void ShowInternal(bool _1 = true)
+	private void ShowInternal(bool p1 = true)
 	{
 		UpdateTargetUpdateInfo();
 		ShowMats();
-		if (_1)
+		if (p1)
 		{
 			UpdateSlider();
 		}
@@ -262,10 +262,10 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 
 	private void UpdateTargetUpdateInfo()
 	{
-		CharacterFastUpgradeInfo  = null;
-		if (TargetLevelGroup >= m_minLevelGroup && GameStaticVar.gamePlayer._0024CnD(m_charId, TargetLevelGroup, out ) &&  != null && ._0024Hgb())
+		CharacterFastUpgradeInfo p = null;
+		if (TargetLevelGroup >= m_minLevelGroup && GameStaticVar.gamePlayer._0024EoD(m_charId, TargetLevelGroup, out p) && p != null && p._0024NGb())
 		{
-			m_fastUpgradeInfo = ;
+			m_fastUpgradeInfo = p;
 		}
 		else
 		{
@@ -293,11 +293,11 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemClick(ItemInfo _1, int _1)
+	private void OnItemClick(ItemInfo p1, int p2)
 	{
 		if (OnItemPath != null)
 		{
-			OnItemPath(_1.ItemType, _1.ItemId, _1.Count);
+			OnItemPath(p1.ItemType, p1.ItemId, p1.Count);
 		}
 	}
 
@@ -309,8 +309,8 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 		{
 			return;
 		}
-		Dictionary<int, int> dictionary = m_fastUpgradeInfo._0024igb();
-		GameStaticVar.gamePlayer._0024enD(m_fastUpgradeInfo, m_actor, out m_existMats, out var );
+		Dictionary<int, int> dictionary = m_fastUpgradeInfo._0024oGb();
+		GameStaticVar.gamePlayer._0024goD(m_fastUpgradeInfo, m_actor, out m_existMats, out var p);
 		foreach (KeyValuePair<int, int> item in dictionary)
 		{
 			ItemInfo itemInfo = new ItemInfo();
@@ -324,7 +324,7 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 			itemInfo.Count = item.Value;
 			itemInfo.ItemType = configDataItemInfo.ItemType;
 			m_confItems.Add(itemInfo);
-			if (.ContainsKey(item.Key))
+			if (p.ContainsKey(item.Key))
 			{
 				m_lackItems.Add(itemInfo);
 			}
@@ -334,59 +334,59 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 
 	private void ShowProp()
 	{
-		CharacterFastUpgradeInfo  = m_fastUpgradeInfo;
-		bool flag = false;
-		if ( == null)
+		CharacterFastUpgradeInfo p = m_fastUpgradeInfo;
+		bool p2 = false;
+		if (p == null)
 		{
-			flag = true;
-			GameStaticVar.gamePlayer._0024CnD(m_charId, m_minLevelGroup, out );
+			p2 = true;
+			GameStaticVar.gamePlayer._0024EoD(m_charId, m_minLevelGroup, out p);
 		}
-		if ( == null)
+		if (p == null)
 		{
 			Debug.LogErrorFormat("CharacterFastUpgradeUIController ShowProp error, can not get upgrade info with charId {0} and levelGroup {1}", m_charId, m_minLevelGroup);
 			return;
 		}
-		SetPropTxt(m_levelTxt, .LevelUnitInfo, flag);
-		SetPropTxt(m_weaponTxt, .WeaponUnitInfo, flag);
-		SetPropTxt(m_innerTxt, .MainInnerUnitInfo, flag);
-		SetPropTxt(m_equipSectionTxt, .EquipSectionUnitInfo, flag);
-		SetPropTxt(m_weaponGradeTxt, .WeaponGradeUnitInfo, flag);
-		SetPropTxt(m_stargazingTxt, .StargazingUnitInfo, flag);
-		SetPropTxt(m_divineWeaponTxt, .DivineWeaponUnitInfo, flag);
-		SetPropTxt(m_innerForceTxt, .InnerForceRefineUnitInfo, flag);
+		SetPropTxt(m_levelTxt, p.LevelUnitInfo, p2);
+		SetPropTxt(m_weaponTxt, p.WeaponUnitInfo, p2);
+		SetPropTxt(m_innerTxt, p.MainInnerUnitInfo, p2);
+		SetPropTxt(m_equipSectionTxt, p.EquipSectionUnitInfo, p2);
+		SetPropTxt(m_weaponGradeTxt, p.WeaponGradeUnitInfo, p2);
+		SetPropTxt(m_stargazingTxt, p.StargazingUnitInfo, p2);
+		SetPropTxt(m_divineWeaponTxt, p.DivineWeaponUnitInfo, p2);
+		SetPropTxt(m_innerForceTxt, p.InnerForceRefineUnitInfo, p2);
 	}
 
-	private void SetPropTxt(Text _1, CharFastUpgradeUnitBaseInfo _1, bool _1)
+	private void SetPropTxt(Text p1, CharFastUpgradeUnitBaseInfo p2, bool p3)
 	{
-		bool flag = _1 || !_1._0024Qhd();
+		bool flag = p3 || !p2._0024Sid();
 		string empty = string.Empty;
-		if (_1 is CharFastUpgradeMainInnerUnitInfo)
+		if (p2 is CharFastUpgradeMainInnerUnitInfo)
 		{
-			empty = string.Format(StringTableId.StringTableId_CharFastUpgradeTipInner.GetString(), flag ? UIUtility.GetComplexChineseNumber(_1._0024qhd()) : UIUtility.GetComplexChineseNumber(_1._0024Phd()));
+			empty = string.Format(StringTableId.StringTableId_CharFastUpgradeTipInner.GetString(), flag ? UIUtility.GetComplexChineseNumber(p2._0024sid()) : UIUtility.GetComplexChineseNumber(p2._0024Rid()));
 		}
-		else if (_1 is CharFastUpgradeEquipSectionUnitInfo)
+		else if (p2 is CharFastUpgradeEquipSectionUnitInfo)
 		{
-			empty = $"+{(flag ? (_1._0024qhd() - 1) : (_1._0024Phd() - 1))}";
+			empty = $"+{(flag ? (p2._0024sid() - 1) : (p2._0024Rid() - 1))}";
 		}
-		else if (_1 is CharFastUpgradeWeaponGradeUnitInfo)
+		else if (p2 is CharFastUpgradeWeaponGradeUnitInfo)
 		{
-			empty = string.Format(StringTableId.StringTableId_LevelTip.GetString(), flag ? _1._0024qhd() : _1._0024Phd());
+			empty = string.Format(StringTableId.StringTableId_LevelTip.GetString(), flag ? p2._0024sid() : p2._0024Rid());
 		}
-		else if (_1 is CharFastUpgradeDivineWeaponUnitInfo)
+		else if (p2 is CharFastUpgradeDivineWeaponUnitInfo)
 		{
-			empty = $"{(flag ? _1._0024qhd() : _1._0024Phd())}%";
+			empty = $"{(flag ? p2._0024sid() : p2._0024Rid())}%";
 		}
-		else if (_1 is CharFastUpgradeInnerForceRefineUnitInfo)
+		else if (p2 is CharFastUpgradeInnerForceRefineUnitInfo)
 		{
-			int num = ((!flag) ? (_1 as CharFastUpgradeInnerForceRefineUnitInfo)._0024Ggb() : 0);
-			m_actor._0024Fmd(num, out var _2, out var _3);
-			empty = $"{(int)((float)_2 / (float)_3 * 100f)}%";
+			int p4 = ((!flag) ? (p2 as CharFastUpgradeInnerForceRefineUnitInfo)._0024MGb() : 0);
+			m_actor._0024Hnd(p4, out var p5, out var p6);
+			empty = $"{(int)((float)p5 / (float)p6 * 100f)}%";
 		}
 		else
 		{
-			empty = (flag ? _1._0024qhd().ToString() : _1._0024Phd().ToString());
+			empty = (flag ? p2._0024sid().ToString() : p2._0024Rid().ToString());
 		}
-		_1.SetTextSafely(UIUtility.AddColorTag(empty, flag ? "#FFFFFF" : "#15FF00"));
+		p1.SetTextSafely(UIUtility.AddColorTag(empty, flag ? "#FFFFFF" : "#15FF00"));
 	}
 
 	private void OnMinusClick()
@@ -407,17 +407,17 @@ public sealed class CharacterFastUpgradeUIController : UIControllerBase
 		}
 	}
 
-	private void OnProgressCb(float _1)
+	private void OnProgressCb(float p1)
 	{
-		int num = m_minProgressLevelGroup + Mathf.RoundToInt(_1 * (float)(m_maxLevelGroup - m_minProgressLevelGroup));
+		int num = m_minProgressLevelGroup + Mathf.RoundToInt(p1 * (float)(m_maxLevelGroup - m_minProgressLevelGroup));
 		if (num != TargetLevelGroup)
 		{
 			TargetLevelGroup = num;
-			ShowInternal(_1: false);
+			ShowInternal(p1: false);
 		}
 	}
 
-	private void OnEndDrag(GameObject _1, PointerEventData _1)
+	private void OnEndDrag(GameObject p1, PointerEventData p2)
 	{
 		ShowInternal();
 	}

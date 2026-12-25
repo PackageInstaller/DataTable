@@ -4,36 +4,36 @@ namespace BlackJack.ProjectU.Common;
 
 public class PlayCardLock
 {
-	private bool _0024VQ;
+	private bool _0024Fr;
 
-	private Action _0024wQ;
+	private Action _0024gr;
 
-	public void _0024NKA()
+	public void _0024DlA()
 	{
-		_0024VQ = true;
+		_0024Fr = true;
 	}
 
-	public void _0024oKA()
+	public void _0024elA()
 	{
-		_0024VQ = false;
-		if (_0024wQ != null)
+		_0024Fr = false;
+		if (_0024gr != null)
 		{
-			_0024wQ();
+			_0024gr();
 		}
 	}
 
-	public bool _0024OKA()
+	public bool _0024ElA()
 	{
-		return _0024VQ;
+		return _0024Fr;
 	}
 
-	public void _0024pKA(Action _1)
+	public void _0024flA(Action p1)
 	{
-		_0024wQ = (Action)Delegate.Combine(_0024wQ, _1);
+		_0024gr = (Action)Delegate.Combine(_0024gr, p1);
 	}
 
-	public void _0024PKA(Action _1)
+	public void _0024FlA(Action p1)
 	{
-		_0024wQ = (Action)Delegate.Remove(_0024wQ, _1);
+		_0024gr = (Action)Delegate.Remove(_0024gr, p1);
 	}
 }

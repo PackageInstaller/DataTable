@@ -1,0 +1,21 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum MajorBattleFieldCommanderEffectType
+{
+	[OriginalName("MajorBattleFieldCommanderEffectType_Unknow")]
+	MajorBattleFieldCommanderEffectType_Unknow,
+	[OriginalName("MajorBattleFieldCommanderEffectType_CaptureSupplyDelta")]
+	MajorBattleFieldCommanderEffectType_CaptureSupplyDelta,
+	[OriginalName("MajorBattleFieldCommanderEffectType_MoveCostDelta")]
+	MajorBattleFieldCommanderEffectType_MoveCostDelta,
+	[OriginalName("MajorBattleFieldCommanderEffectType_TargetGridEffect")]
+	MajorBattleFieldCommanderEffectType_TargetGridEffect,
+	[OriginalName("MajorBattleFieldCommanderEffectType_DailyActionDelta")]
+	MajorBattleFieldCommanderEffectType_DailyActionDelta,
+	[OriginalName("MajorBattleFieldCommanderEffectType_DaySupplyCostDelta")]
+	MajorBattleFieldCommanderEffectType_DaySupplyCostDelta,
+	[OriginalName("MajorBattleFieldCommanderEffectType_BattleTurnSupplyCostDelta")]
+	MajorBattleFieldCommanderEffectType_BattleTurnSupplyCostDelta
+}

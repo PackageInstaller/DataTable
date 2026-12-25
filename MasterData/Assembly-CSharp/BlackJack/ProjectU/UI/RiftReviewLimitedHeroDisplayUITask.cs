@@ -29,15 +29,15 @@ public class RiftReviewLimitedHeroDisplayUITask : LimitedHeroDisplayUITaskBase
 		}
 	};
 
-	public RiftReviewLimitedHeroDisplayUITask(string _1)
+	public RiftReviewLimitedHeroDisplayUITask(string p1)
 		: base("RiftReviewLimitedHeroDisplayUITask")
 	{
 	}
 
 	public static RiftReviewLimitedHeroDisplayUITask StartUITask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom("RiftReviewLimitedHeroDisplayUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is RiftReviewLimitedHeroDisplayUITask result))
+		UIIntentCustom p = new UIIntentCustom("RiftReviewLimitedHeroDisplayUITask");
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is RiftReviewLimitedHeroDisplayUITask result))
 		{
 			Debug.LogError("start RiftReviewLimitedHeroDisplayUITask failure");
 			return null;

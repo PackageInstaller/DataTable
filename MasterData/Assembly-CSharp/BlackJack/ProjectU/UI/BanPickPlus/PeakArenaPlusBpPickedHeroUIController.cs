@@ -35,42 +35,42 @@ public class PeakArenaPlusBpPickedHeroUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateHeroInfo(PeakArenaHeroData _1, bool _1)
+	public void UpdateHeroInfo(PeakArenaHeroData p1, bool p2)
 	{
-		bool flag = _1 == null;
-		bool outState = !flag | _1;
+		bool flag = p1 == null;
+		bool outState = !flag | p2;
 		if (flag)
 		{
-			m_heroLevel.SetActiveSafely(_1: false);
-			m_heroLevel.SetActiveSafely(_1: false);
-			m_propertyDummy.SetActiveSafely(_1: false);
+			m_heroLevel.SetActiveSafely(p2: false);
+			m_heroLevel.SetActiveSafely(p2: false);
+			m_propertyDummy.SetActiveSafely(p2: false);
 			m_bgState.SetToUIStateExtra("None");
 		}
 		else
 		{
-			m_heroLevel.SetActiveSafely(_1: true);
-			m_heroLevel.SetActiveSafely(_1: true);
-			m_propertyDummy.SetActiveSafely(_1: true);
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.charInfo.m_charId);
-			m_heroImg.SetSpriteSafely(AssetUtility.GetSprite(UIUtility.GetPlayerHeadIconImageName(_1.charInfo.m_charId)));
-			m_heroLevel.SetTextSafely(_1.charInfo.m_level);
-			ActorSignCareerCtrl.SetInfo(_1.charInfo, m_propertyDummy.transform);
+			m_heroLevel.SetActiveSafely(p2: true);
+			m_heroLevel.SetActiveSafely(p2: true);
+			m_propertyDummy.SetActiveSafely(p2: true);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.charInfo.m_charId);
+			m_heroImg.SetSpriteSafely(AssetUtility.GetSprite(UIUtility.GetPlayerHeadIconImageName(p1.charInfo.m_charId)));
+			m_heroLevel.SetTextSafely(p1.charInfo.m_level);
+			ActorSignCareerCtrl.SetInfo(p1.charInfo, m_propertyDummy.transform);
 			m_bgState.SetToUIStateExtra(configDataCharacterInfo.ActorSign.ToString().Substring("ActorSign_".Length));
 		}
 		CommonUIStateController focusState = m_focusState;
-		string text;
+		string p3;
 		if (flag)
 		{
-			text = "Empty";
+			p3 = "Empty";
 		}
 		else
 		{
-			text = (_1 ? "Unselected" : "Selected");
+			p3 = (p2 ? "Unselected" : "Selected");
 		}
-		focusState.SetToUIStateExtra(text, false, false);
-		m_boardFocusState.SetToUIStateExtra(_1 ? "MyTurn" : "NotMyTurn", _1: false, _1: true, delegate
+		focusState.SetToUIStateExtra(p3, p2: false, p3: false);
+		m_boardFocusState.SetToUIStateExtra(p2 ? "MyTurn" : "NotMyTurn", p2: false, p3: true, (bool flag2) =>
 		{
-			m_inOutState.SetToUIStateExtra(outState ? "Outside" : "Inside", false, false);
+			m_inOutState.SetToUIStateExtra(outState ? "Outside" : "Inside", p2: false, p3: false);
 		});
 	}
 }

@@ -112,15 +112,15 @@ public sealed class ProInnerForceRefinedUnitInfo : IMessage<ProInnerForceRefined
 	}
 
 	[DebuggerNonUserCode]
-	public ProInnerForceRefinedUnitInfo(ProInnerForceRefinedUnitInfo _1)
+	public ProInnerForceRefinedUnitInfo(ProInnerForceRefinedUnitInfo p1)
 		: this()
 	{
-		SlotId_ = _1.SlotId_;
-		IsEmpty_ = _1.IsEmpty_;
-		Id_ = _1.Id_;
-		IsLight_ = _1.IsLight_;
-		SuccessPercentage_ = _1.SuccessPercentage_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SlotId_ = p1.SlotId_;
+		IsEmpty_ = p1.IsEmpty_;
+		Id_ = p1.Id_;
+		IsLight_ = p1.IsLight_;
+		SuccessPercentage_ = p1.SuccessPercentage_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProInnerForceRefinedUnitInfo : IMessage<ProInnerForceRefined
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProInnerForceRefinedUnitInfo);
+		return Equals(p1 as ProInnerForceRefinedUnitInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProInnerForceRefinedUnitInfo _1)
+	public bool Equals(ProInnerForceRefinedUnitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SlotId != _1.SlotId)
+		if (SlotId != p1.SlotId)
 		{
 			return false;
 		}
-		if (IsEmpty != _1.IsEmpty)
+		if (IsEmpty != p1.IsEmpty)
 		{
 			return false;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (IsLight != _1.IsLight)
+		if (IsLight != p1.IsLight)
 		{
 			return false;
 		}
-		if (SuccessPercentage != _1.SuccessPercentage)
+		if (SuccessPercentage != p1.SuccessPercentage)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProInnerForceRefinedUnitInfo : IMessage<ProInnerForceRefined
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SlotId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SlotId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SlotId);
 		}
 		if (IsEmpty)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsEmpty);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsEmpty);
 		}
 		if (Id != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Id);
 		}
 		if (IsLight)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsLight);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsLight);
 		}
 		if (SuccessPercentage != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SuccessPercentage);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SuccessPercentage);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ProInnerForceRefinedUnitInfo : IMessage<ProInnerForceRefined
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProInnerForceRefinedUnitInfo _1)
+	public void MergeFrom(ProInnerForceRefinedUnitInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SlotId != 0)
+			if (p1.SlotId != 0)
 			{
-				SlotId = _1.SlotId;
+				SlotId = p1.SlotId;
 			}
-			if (_1.IsEmpty)
+			if (p1.IsEmpty)
 			{
-				IsEmpty = _1.IsEmpty;
+				IsEmpty = p1.IsEmpty;
 			}
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.IsLight)
+			if (p1.IsLight)
 			{
-				IsLight = _1.IsLight;
+				IsLight = p1.IsLight;
 			}
-			if (_1.SuccessPercentage != 0)
+			if (p1.SuccessPercentage != 0)
 			{
-				SuccessPercentage = _1.SuccessPercentage;
+				SuccessPercentage = p1.SuccessPercentage;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SlotId = _1.ReadInt32();
+				SlotId = p1.ReadInt32();
 				break;
 			case 16u:
-				IsEmpty = _1.ReadBool();
+				IsEmpty = p1.ReadBool();
 				break;
 			case 24u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 32u:
-				IsLight = _1.ReadBool();
+				IsLight = p1.ReadBool();
 				break;
 			case 40u:
-				SuccessPercentage = _1.ReadInt32();
+				SuccessPercentage = p1.ReadInt32();
 				break;
 			}
 		}

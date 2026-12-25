@@ -21,9 +21,9 @@ public class CutSceneSkipUIController : UIControllerBase
 		SetButtonClickListener("m_skipButton", OnSkipButtonClick);
 	}
 
-	public void RegisterEvent(Action _1)
+	public void RegisterEvent(Action p1)
 	{
-		EventOnSkipButtonClick = _1;
+		EventOnSkipButtonClick = p1;
 	}
 
 	public void UnRegisterEvent()
@@ -31,39 +31,39 @@ public class CutSceneSkipUIController : UIControllerBase
 		EventOnSkipButtonClick = null;
 	}
 
-	public void ShowOrHideSkipButton(bool _1)
+	public void ShowOrHideSkipButton(bool p1)
 	{
-		m_skipButton.SetActiveSafely(_1);
+		m_skipButton.SetActiveSafely(p1);
 	}
 
-	private void OnSkipButtonClick(UIControllerBase _1)
+	private void OnSkipButtonClick(UIControllerBase p1)
 	{
 		if (Singleton<BattleManager>.Instance == null || Singleton<BattleManager>.Instance.curBattle == null)
 		{
 			FireSkipEvent();
 			return;
 		}
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.curBattle._0024gdd();
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.curBattle._0024ied();
 		if (configDataBattleSceneInfo == null)
 		{
 			FireSkipEvent();
 			return;
 		}
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Skip);
-		string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MessageBoxCancel);
-		DialogSkipBoxUITask.ShowDialogSkipBox(configDataBattleSceneInfo.SkipMessageID, text, text2, FireSkipEvent, null);
+		string p2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Skip);
+		string p3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_MessageBoxCancel);
+		DialogSkipBoxUITask.ShowDialogSkipBox(configDataBattleSceneInfo.SkipMessageID, p2, p3, FireSkipEvent, null);
 	}
 
 	private void FireSkipEvent()
 	{
-		AudioPlayUtility.PlayBackGroundMusic("BGM_SkipStory", false, false);
+		AudioPlayUtility.PlayBackGroundMusic("BGM_SkipStory", p2: false, p3: false);
 		if (EventOnSkipButtonClick == null)
 		{
 			return;
 		}
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.curBattle != null)
 		{
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.curBattle._0024gdd();
+			ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.curBattle._0024ied();
 			if (configDataBattleSceneInfo != null)
 			{
 				if (configDataBattleSceneInfo.ID == 20200101)

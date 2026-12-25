@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XiYouChooseEventUITask(string _1) : UITask(typeof(XiYouChooseEventUITask).Name)
+public class XiYouChooseEventUITask(string p1) : UITask(typeof(XiYouChooseEventUITask).Name)
 {
 	private const string ParamKeyEventInfo = "ParamKeyEventInfo";
 
@@ -48,11 +48,11 @@ public class XiYouChooseEventUITask(string _1) : UITask(typeof(XiYouChooseEventU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, XiyouChooseEventInfo _1, Action _1 = null)
+	public static void StartUITask(UIIntent p1, XiyouChooseEventInfo p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouChooseEventUITask).Name);
-		uIIntentReturnable.SetParam("ParamKeyEventInfo", _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(XiYouChooseEventUITask).Name);
+		uIIntentReturnable.SetParam("ParamKeyEventInfo", p2);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3);
 	}
 
 	protected override void InitAllUIControllers()
@@ -67,44 +67,44 @@ public class XiYouChooseEventUITask(string _1) : UITask(typeof(XiYouChooseEventU
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_eventInfo);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnStart(_1, _1);
+		InitFromIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnResume(_1, _1);
+		InitFromIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	private void InitFromIntent(UIIntent _1)
+	private void InitFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_eventInfo = uIIntentCustom.GetClassParam<XiyouChooseEventInfo>("ParamKeyEventInfo");
 		}
 	}
 
-	private void FillOwnedCanCopyCardList(List<int> _1)
+	private void FillOwnedCanCopyCardList(List<int> p1)
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024nbe();
 		if (xiyouGameInfo != null && xiyouGameInfo.CardGroupInfo != null)
 		{
-			_1.AddRange(xiyouGameInfo.CardGroupInfo.MonsterCardIds.SelectMany((KeyValuePair<int, int> keyValuePair) => Enumerable.Repeat(keyValuePair.Key, keyValuePair.Value)));
-			_1.AddRange(xiyouGameInfo.CardGroupInfo.SpellCardIds.SelectMany((KeyValuePair<int, int> keyValuePair) => Enumerable.Repeat(keyValuePair.Key, keyValuePair.Value)));
+			p1.AddRange(xiyouGameInfo.CardGroupInfo.MonsterCardIds.SelectMany((KeyValuePair<int, int> keyValuePair) => Enumerable.Repeat(keyValuePair.Key, keyValuePair.Value)));
+			p1.AddRange(xiyouGameInfo.CardGroupInfo.SpellCardIds.SelectMany((KeyValuePair<int, int> keyValuePair) => Enumerable.Repeat(keyValuePair.Key, keyValuePair.Value)));
 		}
 	}
 
-	private void OnClickClose(UIControllerBase _1)
+	private void OnClickClose(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			if (flag)
@@ -114,13 +114,13 @@ public class XiYouChooseEventUITask(string _1) : UITask(typeof(XiYouChooseEventU
 		});
 	}
 
-	private IEnumerator ConfirmChooseCorutine(int _1)
+	private IEnumerator ConfirmChooseCorutine(int p1)
 	{
 		bool isConfirmSuccess = false;
 		bool isValidChoose = true;
 		m_duringConfirmChoose = true;
 		m_tempParamList.Clear();
-		ConfigDataXiyouChooseEffectInfo chooseInfo = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEffectInfo(_1);
+		ConfigDataXiyouChooseEffectInfo chooseInfo = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEffectInfo(p1);
 		bool waitingForEnd = false;
 		foreach (XiyouChooseEffectItemInfo effect in chooseInfo.EffectList)
 		{
@@ -190,7 +190,7 @@ public class XiYouChooseEventUITask(string _1) : UITask(typeof(XiYouChooseEventU
 				yield return null;
 			}
 		}
-		int num = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEventInfo(m_eventInfo.EventId).XiyouEffectList.IndexOf(_1);
+		int num = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEventInfo(m_eventInfo.EventId).XiyouEffectList.IndexOf(p1);
 		if ((num >= 0) & isValidChoose)
 		{
 			waitingForEnd = true;
@@ -209,7 +209,7 @@ public class XiYouChooseEventUITask(string _1) : UITask(typeof(XiYouChooseEventU
 			if (isConfirmSuccess && chooseInfo.DialogIdId > 0)
 			{
 				waitingForEnd = false;
-				DialogUITask.StartDialogUITask(chooseInfo.DialogIdId, DialogCallType.Normal, delegate
+				DialogUITask.StartDialogUITask(chooseInfo.DialogIdId, DialogCallType.Normal, (int num2) =>
 				{
 					waitingForEnd = true;
 				});
@@ -223,7 +223,7 @@ public class XiYouChooseEventUITask(string _1) : UITask(typeof(XiYouChooseEventU
 		if (isConfirmSuccess)
 		{
 			OnClickClose(null);
-			Singleton<EventManager>.Instance._0024vNb(EventID.XiYouWayPointFinish);
+			Singleton<EventManager>.Instance._0024bOb(EventID.XiYouWayPointFinish);
 		}
 		else
 		{
@@ -231,11 +231,11 @@ public class XiYouChooseEventUITask(string _1) : UITask(typeof(XiYouChooseEventU
 		}
 	}
 
-	private void EventOnClickConfirm(int _1)
+	private void EventOnClickConfirm(int p1)
 	{
 		if (!m_duringConfirmChoose && m_eventInfo != null && ConfigDataLoader.Instance.GetConfigDataXiyouChooseEventInfo(m_eventInfo.EventId) != null)
 		{
-			m_corutineHelper.StartCorutine(ConfirmChooseCorutine(_1));
+			m_corutineHelper.StartCorutine(ConfirmChooseCorutine(p1));
 		}
 	}
 }

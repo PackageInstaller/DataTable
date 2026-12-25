@@ -35,38 +35,38 @@ public class FeiHuaLingCard : UIControllerBase
 		SetViewState(ViewState.Lock);
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
-	public void Inflate(ConfigDataFeiHuaLingInfo _1, int _1)
+	public void Inflate(ConfigDataFeiHuaLingInfo p1, int p2)
 	{
-		m_feiHuaLingCfg = _1;
-		m_missionId = _1?.MissionId ?? 0;
-		SetContentText(_1.GetLocContent());
-		RefreshViewState(_1);
+		m_feiHuaLingCfg = p1;
+		m_missionId = p1?.MissionId ?? 0;
+		SetContentText(p1.GetLocContent());
+		RefreshViewState(p2);
 	}
 
-	public void RefreshViewState(int _1)
+	public void RefreshViewState(int p1)
 	{
 		ViewState viewState = ViewState.Lock;
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(m_missionId);
-		if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024oyD(m_missionId);
+		if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024ije())
 		{
 			viewState = ViewState.CanUnlock;
 		}
-		else if (GameStaticVar.gamePlayer._0024rxD(m_missionId))
+		else if (GameStaticVar.gamePlayer._0024tyD(m_missionId))
 		{
 			viewState = ViewState.Normal;
 		}
 		SetViewState(viewState);
 	}
 
-	public FeiHuaLingCard SetViewState(ViewState _1)
+	public FeiHuaLingCard SetViewState(ViewState p1)
 	{
-		m_viewState = _1;
-		switch (_1)
+		m_viewState = p1;
+		switch (p1)
 		{
 		case ViewState.Normal:
 			m_stateCtrl.SetToUIStateExtra("Normal");
@@ -81,9 +81,9 @@ public class FeiHuaLingCard : UIControllerBase
 		return this;
 	}
 
-	public void SetContentText(string _1)
+	public void SetContentText(string p1)
 	{
-		m_txtContent.SetTextSafely(_1);
+		m_txtContent.SetTextSafely(p1);
 		if (!m_txtContent.supportRichText)
 		{
 			m_txtContent.supportRichText = true;

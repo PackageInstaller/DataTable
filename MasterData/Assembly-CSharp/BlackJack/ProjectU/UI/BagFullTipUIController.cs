@@ -53,22 +53,22 @@ public class BagFullTipUIController : UIControllerBase
 		m_skipToggle.onValueChanged.AddListener(OnSkipToggleValueChanged);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(BagType _1, int _1, int _1, bool _1)
+	public void UpdatePanel(BagType p1, int p2, int p3, bool p4)
 	{
-		m_skipToggle.SetActiveSafely(!_1);
-		m_titleText.SetTextSafely(_1 ? StringTableId.StringTableId_BagFullTitle.GetString() : StringTableId.StringTableId_BagNearlyFullTitle.GetString());
+		m_skipToggle.SetActiveSafely(!p4);
+		m_titleText.SetTextSafely(p4 ? StringTableId.StringTableId_BagFullTitle.GetString() : StringTableId.StringTableId_BagNearlyFullTitle.GetString());
 		string text = StringTableId.StringTableId_BagFullTip.GetString();
-		m_capacityText.text = $"{_1}/{_1}";
-		switch (_1)
+		m_capacityText.text = $"{p3}/{p2}";
+		switch (p1)
 		{
 		case BagType.BagType_Soul:
 		{
-			int num = GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count((SoulItemInfo soulItemInfo) => soulItemInfo.PreDiscard);
+			int num = GameStaticVar.gamePlayer._0024niD<SoulItemInfo>().Count((SoulItemInfo soulItemInfo) => soulItemInfo.PreDiscard);
 			if (num > 0)
 			{
 				GoToType = 1;
@@ -84,19 +84,19 @@ public class BagFullTipUIController : UIControllerBase
 			break;
 		}
 		case BagType.BagType_EnchantmentScroll:
-			m_confirmButtonStateController.SetToUIStateExtra("Wangding", false, false);
+			m_confirmButtonStateController.SetToUIStateExtra("Wangding", p2: false, p3: false);
 			break;
 		default:
-			m_confirmButtonStateController.SetToUIStateExtra("Chakan", false, false);
+			m_confirmButtonStateController.SetToUIStateExtra("Chakan", p2: false, p3: false);
 			break;
 		}
-		m_tipText.SetTextSafely(_1 ? text : StringTableId.StringTableId_BagNearlyFullTip.GetString());
-		bool flag = !UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SoulMerge, _1: false) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulRemakeFunc, _1: false) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Suhun, _1: false);
-		m_duanHunButton.SetActiveSafely(flag);
+		m_tipText.SetTextSafely(p4 ? text : StringTableId.StringTableId_BagNearlyFullTip.GetString());
+		bool p5 = !UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SoulMerge, p2: false) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulRemakeFunc, p2: false) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Suhun, p2: false);
+		m_duanHunButton.SetActiveSafely(p5);
 	}
 
-	private void OnSkipToggleValueChanged(bool _1)
+	private void OnSkipToggleValueChanged(bool p1)
 	{
-		MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.BagNearFullWarning, !_1);
+		MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.BagNearFullWarning, !p1);
 	}
 }

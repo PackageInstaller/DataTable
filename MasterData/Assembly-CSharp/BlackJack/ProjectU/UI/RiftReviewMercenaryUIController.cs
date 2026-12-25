@@ -27,15 +27,15 @@ public class RiftReviewMercenaryUIController : UIControllerBase
 	[AutoBind("./Detail/Hero/HeroGroupScrollView/ViewPort/Content/HeroItemPrefab", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_heroItemPrefab;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataRiftReviewInfo _1)
+	public void UpdateView(ConfigDataRiftReviewInfo p1)
 	{
-		m_confRift = _1;
+		m_confRift = p1;
 		m_panelState.SetToUIStateExtra("Show");
 		ShowDropItems();
 	}
@@ -45,7 +45,7 @@ public class RiftReviewMercenaryUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_bgButton.onClick.AddListener(OnCloseCb);
 		m_itemLst.Setup(m_heroItemPrefab.gameObject, m_content);
-		m_heroItemPrefab.SetActiveSafely(_1: false);
+		m_heroItemPrefab.SetActiveSafely(p2: false);
 	}
 
 	private void ShowDropItems()
@@ -54,17 +54,17 @@ public class RiftReviewMercenaryUIController : UIControllerBase
 		for (int i = 0; i < m_confRift.YongHeroIds.Count; i++)
 		{
 			RiftReviewMercenaryHeroUICtrl riftReviewMercenaryHeroUICtrl = m_itemLst.Allocate();
-			int num = m_confRift.YongHeroIds.get_Item(i);
-			riftReviewMercenaryHeroUICtrl.SetActiveSafely(_1: true);
-			riftReviewMercenaryHeroUICtrl.ShowItem(num);
+			int p = m_confRift.YongHeroIds.get_Item(i);
+			riftReviewMercenaryHeroUICtrl.SetActiveSafely(p2: true);
+			riftReviewMercenaryHeroUICtrl.ShowItem(p);
 		}
 	}
 
 	private void OnCloseCb()
 	{
-		m_panelState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		});
 	}
 }

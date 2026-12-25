@@ -9,10 +9,10 @@ public class FriendGroupChangeNameNetTask : NetWorkTaskBase
 
 	private string m_newName;
 
-	public FriendGroupChangeNameNetTask(string _1, string _1)
+	public FriendGroupChangeNameNetTask(string p1, string p2)
 	{
-		m_chatGroupID = _1;
-		m_newName = _1;
+		m_chatGroupID = p1;
+		m_newName = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,9 +34,9 @@ public class FriendGroupChangeNameNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	protected void OnChatGroupChangeNameAck(int _1)
+	protected void OnChatGroupChangeNameAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

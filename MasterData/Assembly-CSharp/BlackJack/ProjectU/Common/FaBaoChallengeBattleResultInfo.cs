@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class FaBaoChallengeBattleResultInfo
 {
 	[CompilerGenerated]
-	private int _0024lfA;
+	private int _0024dFA;
 
 	public List<int> AchievementIds = new List<int>(0);
 
@@ -15,12 +15,12 @@ public class FaBaoChallengeBattleResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lfA;
+			return _0024dFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lfA = value;
+			_0024dFA = value;
 		}
 	}
 }

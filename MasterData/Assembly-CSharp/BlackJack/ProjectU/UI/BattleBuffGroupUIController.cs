@@ -57,19 +57,19 @@ public class BattleBuffGroupUIController : UIControllerBase
 		base.OnDestroy();
 	}
 
-	public void PreInit(bool _1, int _1)
+	public void PreInit(bool p1, int p2)
 	{
 		if (m_clickableImage != null)
 		{
-			m_clickableImage.raycastTarget = _1;
+			m_clickableImage.raycastTarget = p1;
 		}
-		m_limitCount = _1;
+		m_limitCount = p2;
 	}
 
-	public void Init(int _1)
+	public void Init(int p1)
 	{
-		m_actorId = _1;
-		UpdateBuffGroup(_1);
+		m_actorId = p1;
+		UpdateBuffGroup(p1);
 		RegisterEvent();
 	}
 
@@ -81,33 +81,33 @@ public class BattleBuffGroupUIController : UIControllerBase
 
 	private void RegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UIAttachActorBuf, OnAttachBuf);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UIDetachActorBuf, OnDetachBuf);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.UIAttachActorBuf, OnAttachBuf);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.UIDetachActorBuf, OnDetachBuf);
 	}
 
 	private void UnRegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UIAttachActorBuf, OnAttachBuf);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UIDetachActorBuf, OnDetachBuf);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.UIAttachActorBuf, OnAttachBuf);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.UIDetachActorBuf, OnDetachBuf);
 	}
 
-	private void OnAttachBuf(int _1)
+	private void OnAttachBuf(int p1)
 	{
-		UpdateBuffGroup(_1);
+		UpdateBuffGroup(p1);
 	}
 
-	private void OnDetachBuf(int _1)
+	private void OnDetachBuf(int p1)
 	{
-		UpdateBuffGroup(_1);
+		UpdateBuffGroup(p1);
 	}
 
-	private void OnHolderInit(GameObjectPool.PoolObjHolder _1)
+	private void OnHolderInit(GameObjectPool.PoolObjHolder p1)
 	{
-		BattleBuffItemUIController battleBuffItemUIController = GameObjectUtility.AddControllerToGameObject<BattleBuffItemUIController>(_1.obj);
-		_1.AddComponent(battleBuffItemUIController);
+		BattleBuffItemUIController p2 = GameObjectUtility.AddControllerToGameObject<BattleBuffItemUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 
-	private void OnClick(GameObject _1)
+	private void OnClick(GameObject p1)
 	{
 		if (m_showBuffList.Count > 0)
 		{
@@ -115,24 +115,24 @@ public class BattleBuffGroupUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateBuffGroup(int _1)
+	public void UpdateBuffGroup(int p1)
 	{
-		if (!Singleton<BattleWithdrawManager>.Instance.IsInWithDrawChangeTurn && _1 == m_actorId)
+		if (!Singleton<BattleWithdrawManager>.Instance.IsInWithDrawChangeTurn && p1 == m_actorId)
 		{
-			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1);
+			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(p1);
 			UpdateBuffGroup(actor);
 		}
 	}
 
-	private void UpdateBuffGroup(BattleActorInfo _1)
+	private void UpdateBuffGroup(BattleActorInfo p1)
 	{
-		if (_1 == null || _1.Bufs == null)
+		if (p1 == null || p1.Bufs == null)
 		{
 			RefreshBuffGroup(null);
 		}
 		else
 		{
-			RefreshBuffGroup(_1.Bufs);
+			RefreshBuffGroup(p1.Bufs);
 		}
 	}
 
@@ -145,15 +145,15 @@ public class BattleBuffGroupUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshBuffGroup(List<Buf> _1)
+	public void RefreshBuffGroup(List<Buf> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			m_showBuffList.Clear();
 			ReleaseUnUseBuffCtrl();
 			return;
 		}
-		UpdateShowBuffList(_1);
+		UpdateShowBuffList(p1);
 		ReleaseUnUseBuffCtrl();
 		for (int i = m_buffCtrlList.Count; i < m_showBuffList.Count; i++)
 		{
@@ -167,28 +167,28 @@ public class BattleBuffGroupUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateBuffUIState(bool _1)
+	public void UpdateBuffUIState(bool p1)
 	{
-		m_bufColorIsNormal = _1;
+		m_bufColorIsNormal = p1;
 		foreach (BattleBuffItemUIController buffCtrl in m_buffCtrlList)
 		{
 			buffCtrl.UpdateBuffUIState(m_bufColorIsNormal);
 		}
 	}
 
-	private void UpdateShowBuffList(List<Buf> _1)
+	private void UpdateShowBuffList(List<Buf> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		m_showBuffList.Clear();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			Buf buf = _1.get_Item(i);
+			Buf buf = p1.get_Item(i);
 			if (buf != null)
 			{
-				ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1.get_Item(i).BufId);
+				ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p1.get_Item(i).BufId);
 				if (configDataActorBufInfo != null && configDataActorBufInfo.Visible == BuffShowType.BuffShowType_Normal)
 				{
 					m_showBuffList.Add(buf);

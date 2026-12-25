@@ -44,11 +44,11 @@ public sealed class SBSectSaveCityDefenceInfoReq : IMessage<SBSectSaveCityDefenc
 	}
 
 	[DebuggerNonUserCode]
-	public SBSectSaveCityDefenceInfoReq(SBSectSaveCityDefenceInfoReq _1)
+	public SBSectSaveCityDefenceInfoReq(SBSectSaveCityDefenceInfoReq p1)
 		: this()
 	{
-		CitySimpleInfo_ = ((_1.CitySimpleInfo_ != null) ? _1.CitySimpleInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CitySimpleInfo_ = ((p1.CitySimpleInfo_ != null) ? p1.CitySimpleInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class SBSectSaveCityDefenceInfoReq : IMessage<SBSectSaveCityDefenc
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SBSectSaveCityDefenceInfoReq);
+		return Equals(p1 as SBSectSaveCityDefenceInfoReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SBSectSaveCityDefenceInfoReq _1)
+	public bool Equals(SBSectSaveCityDefenceInfoReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(CitySimpleInfo, _1.CitySimpleInfo))
+		if (!object.Equals(CitySimpleInfo, p1.CitySimpleInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class SBSectSaveCityDefenceInfoReq : IMessage<SBSectSaveCityDefenc
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CitySimpleInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(CitySimpleInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(CitySimpleInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class SBSectSaveCityDefenceInfoReq : IMessage<SBSectSaveCityDefenc
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SBSectSaveCityDefenceInfoReq _1)
+	public void MergeFrom(SBSectSaveCityDefenceInfoReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.CitySimpleInfo_ != null)
+		if (p1.CitySimpleInfo_ != null)
 		{
 			if (CitySimpleInfo_ == null)
 			{
 				CitySimpleInfo_ = new ProSBSectCityDefenceSimpleInfo();
 			}
-			CitySimpleInfo.MergeFrom(_1.CitySimpleInfo);
+			CitySimpleInfo.MergeFrom(p1.CitySimpleInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (CitySimpleInfo_ == null)
 			{
 				CitySimpleInfo_ = new ProSBSectCityDefenceSimpleInfo();
 			}
-			_1.ReadMessage(CitySimpleInfo_);
+			p1.ReadMessage(CitySimpleInfo_);
 		}
 	}
 }

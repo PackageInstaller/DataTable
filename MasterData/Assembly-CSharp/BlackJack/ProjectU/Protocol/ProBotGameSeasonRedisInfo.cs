@@ -80,14 +80,14 @@ public sealed class ProBotGameSeasonRedisInfo : IMessage<ProBotGameSeasonRedisIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProBotGameSeasonRedisInfo(ProBotGameSeasonRedisInfo _1)
+	public ProBotGameSeasonRedisInfo(ProBotGameSeasonRedisInfo p1)
 		: this()
 	{
-		GlobalMissionInfs_ = _1.GlobalMissionInfs_.Clone();
-		BattleMissionInfos_ = _1.BattleMissionInfos_.Clone();
-		EntryId_ = _1.EntryId_;
-		TotalBotPoints_ = _1.TotalBotPoints_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GlobalMissionInfs_ = p1.GlobalMissionInfs_.Clone();
+		BattleMissionInfos_ = p1.BattleMissionInfos_.Clone();
+		EntryId_ = p1.EntryId_;
+		TotalBotPoints_ = p1.TotalBotPoints_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class ProBotGameSeasonRedisInfo : IMessage<ProBotGameSeasonRedisIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBotGameSeasonRedisInfo);
+		return Equals(p1 as ProBotGameSeasonRedisInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBotGameSeasonRedisInfo _1)
+	public bool Equals(ProBotGameSeasonRedisInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!GlobalMissionInfs.Equals(_1.GlobalMissionInfs))
+		if (!GlobalMissionInfs.Equals(p1.GlobalMissionInfs))
 		{
 			return false;
 		}
-		if (!BattleMissionInfos.Equals(_1.BattleMissionInfos))
+		if (!BattleMissionInfos.Equals(p1.BattleMissionInfos))
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (TotalBotPoints != _1.TotalBotPoints)
+		if (TotalBotPoints != p1.TotalBotPoints)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class ProBotGameSeasonRedisInfo : IMessage<ProBotGameSeasonRedisIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		GlobalMissionInfs_.WriteTo(_1, _map_GlobalMissionInfs_codec);
-		BattleMissionInfos_.WriteTo(_1, _map_BattleMissionInfos_codec);
+		GlobalMissionInfs_.WriteTo(p1, _map_GlobalMissionInfs_codec);
+		BattleMissionInfos_.WriteTo(p1, _map_BattleMissionInfos_codec);
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EntryId);
 		}
 		if (TotalBotPoints != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TotalBotPoints);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TotalBotPoints);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,46 +202,46 @@ public sealed class ProBotGameSeasonRedisInfo : IMessage<ProBotGameSeasonRedisIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBotGameSeasonRedisInfo _1)
+	public void MergeFrom(ProBotGameSeasonRedisInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			GlobalMissionInfs_.Add(_1.GlobalMissionInfs_);
-			BattleMissionInfos_.Add(_1.BattleMissionInfos_);
-			if (_1.EntryId != 0)
+			GlobalMissionInfs_.Add(p1.GlobalMissionInfs_);
+			BattleMissionInfos_.Add(p1.BattleMissionInfos_);
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.TotalBotPoints != 0)
+			if (p1.TotalBotPoints != 0)
 			{
-				TotalBotPoints = _1.TotalBotPoints;
+				TotalBotPoints = p1.TotalBotPoints;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				GlobalMissionInfs_.AddEntriesFrom(_1, _map_GlobalMissionInfs_codec);
+				GlobalMissionInfs_.AddEntriesFrom(p1, _map_GlobalMissionInfs_codec);
 				break;
 			case 18u:
-				BattleMissionInfos_.AddEntriesFrom(_1, _map_BattleMissionInfos_codec);
+				BattleMissionInfos_.AddEntriesFrom(p1, _map_BattleMissionInfos_codec);
 				break;
 			case 24u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 32u:
-				TotalBotPoints = _1.ReadInt32();
+				TotalBotPoints = p1.ReadInt32();
 				break;
 			}
 		}

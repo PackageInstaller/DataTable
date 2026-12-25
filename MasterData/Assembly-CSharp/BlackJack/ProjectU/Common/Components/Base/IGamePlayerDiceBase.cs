@@ -4,41 +4,41 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerDiceBase
 {
-	bool _0024aQD(int _1, out int _1);
+	bool _0024cRD(int p1, out int p2);
 
-	bool _0024AQD(int _1, out int _1);
+	bool _0024CRD(int p1, out int p2);
 
-	int _0024bQD();
+	int _0024dRD();
 
-	int _0024BQD();
+	int _0024DRD();
 
-	void _0024cQD(int _1);
+	void _0024eRD(int p1);
 
-	int _0024CQD();
+	int _0024ERD();
 
-	void _0024dQD(int _1);
+	void _0024fRD(int p1);
 
-	int _0024DQD();
+	int _0024FRD();
 
-	void _0024eQD(int _1);
+	void _0024gRD(int p1);
 
-	bool _0024EQD(int _1, out int _1);
+	bool _0024GRD(int p1, out int p2);
 
-	void _0024fQD(int _1);
+	void _0024hRD(int p1);
 
-	List<int> _0024FQD();
+	List<int> _0024HRD();
 
-	void _0024gQD(int _1, bool _1);
+	void _0024iRD(int p1, bool p2);
 
-	List<DiceHistoryInfo> _0024GQD();
+	List<DiceHistoryInfo> _0024IRD();
 
-	void _0024hQD(List<BagItem> _1, long _1);
+	void _0024jRD(List<BagItem> p1, long p2);
 
-	int _0024HQD();
+	int _0024JRD();
 
-	void _0024iQD(int _1);
+	void _0024kRD(int p1);
 
-	bool _0024IQD(int _1, bool _1, out int _1);
+	bool _0024KRD(int p1, bool p2, out int p3);
 
-	int _0024jQD();
+	int _0024lRD();
 }

@@ -85,11 +85,11 @@ public class BJCustomRender : MonoBehaviour
 		}
 	}
 
-	public void Init(Camera _1)
+	public void Init(Camera p1)
 	{
 		if (m_mainCamera == null)
 		{
-			m_mainCamera = _1;
+			m_mainCamera = p1;
 		}
 		if (m_mainCamera == null)
 		{
@@ -386,11 +386,11 @@ public class BJCustomRender : MonoBehaviour
 		}
 	}
 
-	private Object GetObject(string _1)
+	private Object GetObject(string p1)
 	{
 		if (ResourceManager.Instance != null)
 		{
-			return ResourceManager.Instance.LoadAssetSync<Object>(_1);
+			return ResourceManager.Instance.LoadAssetSync<Object>(p1);
 		}
 		return null;
 	}

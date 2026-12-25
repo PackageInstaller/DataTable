@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class JewelryPlanDataContainer : JewelryPlanDataContainerBase, IJewelryPlanDataContainer, IJewelryPlanDataContainerBase
 {
-	private JewelryPlanDataSection _0024agb;
+	private JewelryPlanDataSection _0024Xgb;
 
-	public override void _0024oED(JewelryPlanDataSectionBase _1)
+	public override void _0024qFD(JewelryPlanDataSectionBase p1)
 	{
-		base._0024oED(_1);
-		_0024agb = (JewelryPlanDataSection)_1;
+		base._0024qFD(p1);
+		_0024Xgb = (JewelryPlanDataSection)p1;
 	}
 }

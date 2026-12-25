@@ -29,30 +29,30 @@ public class WorldStageCharacterEventController : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public Animator m_animator;
 
-	public static WorldStageCharacterEventController CreatEventSign(Transform _1, WayPointEventFuncType _1)
+	public static WorldStageCharacterEventController CreatEventSign(Transform p1, WayPointEventFuncType p2)
 	{
 		WorldStageCharacterEventController worldStageCharacterEventController = null;
 		GameObject resource = Singleton<LoaderManager>.Instance.GetResource<GameObject>("Assets/GameProject/RuntimeAssets/Scenes/WorldMapScene/Prefabs/WorldMapHeroEvent.prefab");
 		if ((bool)resource)
 		{
 			worldStageCharacterEventController = GameObjectUtility.AddControllerToGameObject<WorldStageCharacterEventController>(GameObjectInstanteUtil.Instantiate(resource));
-			worldStageCharacterEventController.UpdateCharacterSign(_1);
-			worldStageCharacterEventController.Initialize(_1);
+			worldStageCharacterEventController.UpdateCharacterSign(p1);
+			worldStageCharacterEventController.Initialize(p2);
 		}
 		return worldStageCharacterEventController;
 	}
 
-	public void UpdateCharacterSign(Transform _1)
+	public void UpdateCharacterSign(Transform p1)
 	{
-		gameObject.transform.SetParent(_1, worldPositionStays: false);
+		gameObject.transform.SetParent(p1, worldPositionStays: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.rotation = Quaternion.identity;
 		gameObject.transform.localPosition = new Vector3(0f, 1.5f, 0f);
 	}
 
-	public void Initialize(WayPointEventFuncType _1)
+	public void Initialize(WayPointEventFuncType p1)
 	{
-		m_funcType = _1;
+		m_funcType = p1;
 		if (m_funcType == WayPointEventFuncType.WayPointEventFuncType_Battle)
 		{
 			m_animator.Play("HeroEvent_Battle");
@@ -75,9 +75,9 @@ public class WorldStageCharacterEventController : UIControllerBase
 		}
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 		AudioPlayUtility.PlaySoundIndependently("EFT_ExclamationMark_1");
 	}
 }

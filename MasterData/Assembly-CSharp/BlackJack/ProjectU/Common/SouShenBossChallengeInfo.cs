@@ -7,16 +7,16 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenBossChallengeInfo
 {
 	[CompilerGenerated]
-	private bool _0024ORA;
+	private bool _0024HsA;
 
 	[CompilerGenerated]
-	private bool _0024pRA;
+	private bool _0024isA;
 
 	[CompilerGenerated]
-	private int _0024PRA;
+	private int _0024IsA;
 
 	[CompilerGenerated]
-	private ConfigDataSouShenBossChallengeInfo _0024qRA;
+	private ConfigDataSouShenBossChallengeInfo _0024jsA;
 
 	public int Id => BossChallengeInfoConf.ID;
 
@@ -29,12 +29,12 @@ public class SouShenBossChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ORA;
+			return _0024HsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ORA = value;
+			_0024HsA = value;
 		}
 	}
 
@@ -43,12 +43,12 @@ public class SouShenBossChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pRA;
+			return _0024isA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pRA = value;
+			_0024isA = value;
 		}
 	}
 
@@ -57,12 +57,12 @@ public class SouShenBossChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PRA;
+			return _0024IsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PRA = value;
+			_0024IsA = value;
 		}
 	}
 
@@ -71,28 +71,28 @@ public class SouShenBossChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qRA;
+			return _0024jsA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qRA = value;
+			_0024jsA = value;
 		}
 	}
 
-	public SouShenBossChallengeInfo(int _1, bool _1 = false, int _1 = 0)
+	public SouShenBossChallengeInfo(int p1, bool p2 = false, int p3 = 0)
 	{
-		BossChallengeInfoConf = ConfigDataLoader.Instance.GetConfigDataSouShenBossChallengeInfo(_1);
-		Unlocked = _1;
-		DamageMax = _1;
+		BossChallengeInfoConf = ConfigDataLoader.Instance.GetConfigDataSouShenBossChallengeInfo(p1);
+		Unlocked = p2;
+		DamageMax = p3;
 	}
 
-	public bool _0024TLb(int _1)
+	public bool _0024Zmb(int p1)
 	{
 		if (BossChallengeInfoConf.UnlockCondition.Count == 0)
 		{
 			return false;
 		}
-		return BossChallengeInfoConf.UnlockCondition.Contains(_1);
+		return BossChallengeInfoConf.UnlockCondition.Contains(p1);
 	}
 }

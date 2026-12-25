@@ -6,10 +6,10 @@ public class ArenaRevengeReqNetTask : ArenaNetTask
 
 	private readonly bool m_autoBattle;
 
-	public ArenaRevengeReqNetTask(ulong _1, bool _1)
+	public ArenaRevengeReqNetTask(ulong p1, bool p2)
 	{
-		m_battleReportInstanceId = _1;
-		m_autoBattle = _1;
+		m_battleReportInstanceId = p1;
+		m_autoBattle = p2;
 	}
 
 	protected override bool StartNetWorking()

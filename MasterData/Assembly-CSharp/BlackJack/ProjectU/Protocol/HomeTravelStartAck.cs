@@ -61,12 +61,12 @@ public sealed class HomeTravelStartAck : IMessage<HomeTravelStartAck>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public HomeTravelStartAck(HomeTravelStartAck _1)
+	public HomeTravelStartAck(HomeTravelStartAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		TravelInfo_ = ((_1.TravelInfo_ != null) ? _1.TravelInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		TravelInfo_ = ((p1.TravelInfo_ != null) ? p1.TravelInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class HomeTravelStartAck : IMessage<HomeTravelStartAck>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as HomeTravelStartAck);
+		return Equals(p1 as HomeTravelStartAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(HomeTravelStartAck _1)
+	public bool Equals(HomeTravelStartAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!object.Equals(TravelInfo, _1.TravelInfo))
+		if (!object.Equals(TravelInfo, p1.TravelInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class HomeTravelStartAck : IMessage<HomeTravelStartAck>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (TravelInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(TravelInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(TravelInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,47 +167,47 @@ public sealed class HomeTravelStartAck : IMessage<HomeTravelStartAck>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(HomeTravelStartAck _1)
+	public void MergeFrom(HomeTravelStartAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.TravelInfo_ != null)
+		if (p1.TravelInfo_ != null)
 		{
 			if (TravelInfo_ == null)
 			{
 				TravelInfo_ = new ProHomeTravelInfo();
 			}
-			TravelInfo.MergeFrom(_1.TravelInfo);
+			TravelInfo.MergeFrom(p1.TravelInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
 				if (TravelInfo_ == null)
 				{
 					TravelInfo_ = new ProHomeTravelInfo();
 				}
-				_1.ReadMessage(TravelInfo_);
+				p1.ReadMessage(TravelInfo_);
 				break;
 			}
 		}

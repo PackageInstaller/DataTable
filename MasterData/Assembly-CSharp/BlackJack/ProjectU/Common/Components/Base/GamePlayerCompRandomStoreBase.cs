@@ -9,8 +9,8 @@ public abstract class GamePlayerCompRandomStoreBase : GamePlayerCompBase, IGameP
 
 	protected IGamePlayerCompBasicCtxBase m_compBasicCtxBase;
 
-	protected GamePlayerCompRandomStoreBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompRandomStoreBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -25,14 +25,14 @@ public abstract class GamePlayerCompRandomStoreBase : GamePlayerCompBase, IGameP
 		{
 			return false;
 		}
-		m_dcBase = _0024fQB()._0024eqd();
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_dcBase = _0024NrB()._0024grd();
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
@@ -43,51 +43,51 @@ public abstract class GamePlayerCompRandomStoreBase : GamePlayerCompBase, IGameP
 		return true;
 	}
 
-	public abstract bool _0024kzd(int _1, out RandomStore _1, out int _1);
+	public abstract bool _0024maD(int p1, out RandomStore p2, out int p3);
 
-	public bool _0024uXD(RandomStore _1, out int _1)
+	public bool _0024wYD(RandomStore p1, out int p2)
 	{
-		if (!m_compBasicCtxBase._0024PjD(_1._0024Skb(), _1._0024tkb()))
+		if (!m_compBasicCtxBase._0024RkD(p1._0024YKb(), p1._0024zKb()))
 		{
-			_1 = 2008;
+			p2 = 2008;
 			return false;
 		}
-		if (_1.ManualRefreshNums >= _0024vXD())
+		if (p1.ManualRefreshNums >= _0024xYD())
 		{
-			_1 = 5004;
+			p2 = 5004;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024UXD(RandomStoreItem _1, out int _1)
+	public bool _0024WYD(RandomStoreItem p1, out int p2)
 	{
-		if (_1.Bought)
+		if (p1.Bought)
 		{
-			_1 = 5003;
+			p2 = 5003;
 			return false;
 		}
-		if (!m_compBasicCtxBase._0024PjD(_1._0024xkb(), _1._0024Xkb()))
+		if (!m_compBasicCtxBase._0024RkD(p1._0024dlb(), p1._0024Dlb()))
 		{
-			_1 = 5002;
+			p2 = 5002;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public int _0024vXD()
+	public int _0024xYD()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_RandomStoreManualRefreshNumMax);
 	}
 
-	public void _0024Xke()
+	public void _0024MLe()
 	{
 		m_dcBase.ResetManualRefreshCountOfAllRandomStores();
 	}
 
-	private void _0024Xec()
+	private void _0024Lfc()
 	{
 		m_dcBase.ResetManualRefreshCountOfAllRandomStores();
 	}

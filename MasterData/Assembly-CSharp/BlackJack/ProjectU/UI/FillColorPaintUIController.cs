@@ -74,99 +74,99 @@ public class FillColorPaintUIController : UIControllerBase
 		InitMuralRegionBtn();
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void RefreshColorUI(int _1)
+	public void RefreshColorUI(int p1)
 	{
-		Debug.Log($"RefreshColorUI areaId:{_1}");
+		Debug.Log($"RefreshColorUI areaId:{p1}");
 		foreach (FillColorPaintColorBtnUI colorBtnUI in m_colorBtnUIList)
 		{
 			colorBtnUI.m_colorConfigId = 0;
-			colorBtnUI.SetActiveSafely(_1: false);
+			colorBtnUI.SetActiveSafely(p2: false);
 		}
-		ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(_1);
+		ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(p1);
 		for (int i = 0; i < configDataDunHuangMuralPaintInfo.NeedColorInfos.Count; i++)
 		{
 			m_colorBtnUIList.get_Item(i).SetColor(configDataDunHuangMuralPaintInfo.NeedColorInfos.get_Item(i));
 		}
 	}
 
-	public void ShowColorUI(bool _1)
+	public void ShowColorUI(bool p1)
 	{
 		foreach (FillColorPaintColorBtnUI colorBtnUI in m_colorBtnUIList)
 		{
 			if (colorBtnUI.m_colorConfigId != 0)
 			{
-				colorBtnUI.SetActiveSafely(_1);
+				colorBtnUI.SetActiveSafely(p1);
 			}
 		}
 	}
 
-	public void RefreshMuralRegionBtnUI(int _1)
+	public void RefreshMuralRegionBtnUI(int p1)
 	{
 		foreach (FillColorPaintMuralRegionBtnUI muralRegionBtn in m_muralRegionBtns)
 		{
-			muralRegionBtn.SetActiveSafely(_1: false);
+			muralRegionBtn.SetActiveSafely(p2: false);
 		}
-		if (!DunHuangHelper.GetMuralRegionInfoDic().TryGetValue(_1, out m_regionInfos))
+		if (!DunHuangHelper.GetMuralRegionInfoDic().TryGetValue(p1, out m_regionInfos))
 		{
-			Debug.LogError($"regionInfoList不存在 areaId:{_1}");
+			Debug.LogError($"regionInfoList不存在 areaId:{p1}");
 			return;
 		}
 		for (int i = 0; i < m_regionInfos.Count; i++)
 		{
-			m_muralRegionBtns.get_Item(i).SetData(_1, m_regionInfos.get_Item(i).ID);
-			m_muralRegionBtns.get_Item(i).SetSelect(_1: false);
-			m_muralRegionBtns.get_Item(i).SetActiveSafely(_1: true);
+			m_muralRegionBtns.get_Item(i).SetData(p1, m_regionInfos.get_Item(i).ID);
+			m_muralRegionBtns.get_Item(i).SetSelect(p1: false);
+			m_muralRegionBtns.get_Item(i).SetActiveSafely(p2: true);
 		}
 	}
 
-	public void SelectColorBtn(int _1)
+	public void SelectColorBtn(int p1)
 	{
 		foreach (FillColorPaintColorBtnUI colorBtnUI in m_colorBtnUIList)
 		{
-			colorBtnUI.SetSelect(_1 == colorBtnUI.m_colorConfigId);
+			colorBtnUI.SetSelect(p1 == colorBtnUI.m_colorConfigId);
 		}
 	}
 
-	public void SetSelectMuralRegionBtn(int _1)
+	public void SetSelectMuralRegionBtn(int p1)
 	{
 		for (int i = 0; i < m_regionInfos.Count; i++)
 		{
-			m_muralRegionBtns.get_Item(i).SetSelect(m_muralRegionBtns.get_Item(i).m_muralRegionId == _1);
+			m_muralRegionBtns.get_Item(i).SetSelect(m_muralRegionBtns.get_Item(i).m_muralRegionId == p1);
 		}
 	}
 
-	public void SetSelectCheckBtn(bool _1)
+	public void SetSelectCheckBtn(bool p1)
 	{
-		m_checkButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(_1 ? "SelectedImage" : "Unselected");
+		m_checkButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(p1 ? "SelectedImage" : "Unselected");
 	}
 
-	public void SetReSetBtnState(bool _1)
+	public void SetReSetBtnState(bool p1)
 	{
-		m_resetButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(_1 ? "Normal" : "Dark", true, false);
-		m_resetButton.enabled = _1;
+		m_resetButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(p1 ? "Normal" : "Dark", p2: true, p3: false);
+		m_resetButton.enabled = p1;
 	}
 
-	public void SetCancelBtnState(bool _1)
+	public void SetCancelBtnState(bool p1)
 	{
-		m_cancelButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(_1 ? "Normal" : "Dark", true, false);
-		m_cancelButton.enabled = _1;
+		m_cancelButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(p1 ? "Normal" : "Dark", p2: true, p3: false);
+		m_cancelButton.enabled = p1;
 	}
 
-	public void SetSaveBtnState(bool _1)
+	public void SetSaveBtnState(bool p1)
 	{
-		m_saveButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(_1 ? "Normal" : "Dark", true, false);
-		m_saveButton.enabled = _1;
+		m_saveButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(p1 ? "Normal" : "Dark", p2: true, p3: false);
+		m_saveButton.enabled = p1;
 	}
 
 	private void InitColorBtn()
 	{
-		m_colorBtnTemplate.SetActiveSafely(_1: false);
+		m_colorBtnTemplate.SetActiveSafely(p2: false);
 		int num = DunHuangHelper.MaxColorCountInFillColorGame();
 		for (int i = 0; i < num; i++)
 		{

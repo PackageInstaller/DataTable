@@ -61,12 +61,12 @@ public sealed class ProSelectWishJewelryActivityInfo : IMessage<ProSelectWishJew
 	}
 
 	[DebuggerNonUserCode]
-	public ProSelectWishJewelryActivityInfo(ProSelectWishJewelryActivityInfo _1)
+	public ProSelectWishJewelryActivityInfo(ProSelectWishJewelryActivityInfo p1)
 		: this()
 	{
-		UsedExtSelectTime_ = _1.UsedExtSelectTime_;
-		GiftItemsClaimed_ = _1.GiftItemsClaimed_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UsedExtSelectTime_ = p1.UsedExtSelectTime_;
+		GiftItemsClaimed_ = p1.GiftItemsClaimed_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProSelectWishJewelryActivityInfo : IMessage<ProSelectWishJew
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSelectWishJewelryActivityInfo);
+		return Equals(p1 as ProSelectWishJewelryActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSelectWishJewelryActivityInfo _1)
+	public bool Equals(ProSelectWishJewelryActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UsedExtSelectTime != _1.UsedExtSelectTime)
+		if (UsedExtSelectTime != p1.UsedExtSelectTime)
 		{
 			return false;
 		}
-		if (GiftItemsClaimed != _1.GiftItemsClaimed)
+		if (GiftItemsClaimed != p1.GiftItemsClaimed)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProSelectWishJewelryActivityInfo : IMessage<ProSelectWishJew
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UsedExtSelectTime != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(UsedExtSelectTime);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(UsedExtSelectTime);
 		}
 		if (GiftItemsClaimed)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(GiftItemsClaimed);
+			p1.WriteRawTag(16);
+			p1.WriteBool(GiftItemsClaimed);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProSelectWishJewelryActivityInfo : IMessage<ProSelectWishJew
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSelectWishJewelryActivityInfo _1)
+	public void MergeFrom(ProSelectWishJewelryActivityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.UsedExtSelectTime != 0)
+			if (p1.UsedExtSelectTime != 0)
 			{
-				UsedExtSelectTime = _1.UsedExtSelectTime;
+				UsedExtSelectTime = p1.UsedExtSelectTime;
 			}
-			if (_1.GiftItemsClaimed)
+			if (p1.GiftItemsClaimed)
 			{
-				GiftItemsClaimed = _1.GiftItemsClaimed;
+				GiftItemsClaimed = p1.GiftItemsClaimed;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				UsedExtSelectTime = _1.ReadInt32();
+				UsedExtSelectTime = p1.ReadInt32();
 				break;
 			case 16u:
-				GiftItemsClaimed = _1.ReadBool();
+				GiftItemsClaimed = p1.ReadBool();
 				break;
 			}
 		}

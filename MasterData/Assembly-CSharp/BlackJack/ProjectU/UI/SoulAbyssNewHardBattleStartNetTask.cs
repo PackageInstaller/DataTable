@@ -6,10 +6,10 @@ public class SoulAbyssNewHardBattleStartNetTask : NetWorkTaskBase
 
 	private bool m_isFirstHalf;
 
-	public SoulAbyssNewHardBattleStartNetTask(int _1, bool _1)
+	public SoulAbyssNewHardBattleStartNetTask(int p1, bool p2)
 	{
-		m_round = _1;
-		m_isFirstHalf = _1;
+		m_round = p1;
+		m_isFirstHalf = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,9 +29,9 @@ public class SoulAbyssNewHardBattleStartNetTask : NetWorkTaskBase
 		m_playerContext.EventOnAbysslChallengeNewHardBattleStartAck -= OnBattleStartAck;
 	}
 
-	private void OnBattleStartAck(int _1)
+	private void OnBattleStartAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

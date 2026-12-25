@@ -95,14 +95,14 @@ public sealed class ProPlayerPlayOffInfo : IMessage<ProPlayerPlayOffInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProPlayerPlayOffInfo(ProPlayerPlayOffInfo _1)
+	public ProPlayerPlayOffInfo(ProPlayerPlayOffInfo p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		UpdatePrepareTeamTime_ = _1.UpdatePrepareTeamTime_;
-		MatchupId_ = _1.MatchupId_;
-		IsSelectFirstAction_ = _1.IsSelectFirstAction_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		UpdatePrepareTeamTime_ = p1.UpdatePrepareTeamTime_;
+		MatchupId_ = p1.MatchupId_;
+		IsSelectFirstAction_ = p1.IsSelectFirstAction_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProPlayerPlayOffInfo : IMessage<ProPlayerPlayOffInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPlayerPlayOffInfo);
+		return Equals(p1 as ProPlayerPlayOffInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPlayerPlayOffInfo _1)
+	public bool Equals(ProPlayerPlayOffInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (UpdatePrepareTeamTime != _1.UpdatePrepareTeamTime)
+		if (UpdatePrepareTeamTime != p1.UpdatePrepareTeamTime)
 		{
 			return false;
 		}
-		if (MatchupId != _1.MatchupId)
+		if (MatchupId != p1.MatchupId)
 		{
 			return false;
 		}
-		if (IsSelectFirstAction != _1.IsSelectFirstAction)
+		if (IsSelectFirstAction != p1.IsSelectFirstAction)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProPlayerPlayOffInfo : IMessage<ProPlayerPlayOffInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (UpdatePrepareTeamTime != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(UpdatePrepareTeamTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(UpdatePrepareTeamTime);
 		}
 		if (MatchupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MatchupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MatchupId);
 		}
 		if (IsSelectFirstAction)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsSelectFirstAction);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsSelectFirstAction);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProPlayerPlayOffInfo : IMessage<ProPlayerPlayOffInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPlayerPlayOffInfo _1)
+	public void MergeFrom(ProPlayerPlayOffInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.UpdatePrepareTeamTime != 0)
+			if (p1.UpdatePrepareTeamTime != 0)
 			{
-				UpdatePrepareTeamTime = _1.UpdatePrepareTeamTime;
+				UpdatePrepareTeamTime = p1.UpdatePrepareTeamTime;
 			}
-			if (_1.MatchupId != 0)
+			if (p1.MatchupId != 0)
 			{
-				MatchupId = _1.MatchupId;
+				MatchupId = p1.MatchupId;
 			}
-			if (_1.IsSelectFirstAction)
+			if (p1.IsSelectFirstAction)
 			{
-				IsSelectFirstAction = _1.IsSelectFirstAction;
+				IsSelectFirstAction = p1.IsSelectFirstAction;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 16u:
-				UpdatePrepareTeamTime = _1.ReadInt32();
+				UpdatePrepareTeamTime = p1.ReadInt32();
 				break;
 			case 24u:
-				MatchupId = _1.ReadInt32();
+				MatchupId = p1.ReadInt32();
 				break;
 			case 32u:
-				IsSelectFirstAction = _1.ReadBool();
+				IsSelectFirstAction = p1.ReadBool();
 				break;
 			}
 		}

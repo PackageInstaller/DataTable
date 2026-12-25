@@ -9,47 +9,47 @@ public class SensitiveWords
 
 	private Dictionary<char, LinkedList<string>> m_initialChar2Word = new Dictionary<char, LinkedList<string>>();
 
-	public void InitSensitiveWord(string _1)
+	public void InitSensitiveWord(string p1)
 	{
-		if (_1 != null && _1.Length > 0)
+		if (p1 != null && p1.Length > 0)
 		{
-			char key = _1.get_Chars(0);
+			char key = p1.get_Chars(0);
 			if (!m_initialChar2Word.TryGetValue(key, out var value))
 			{
 				value = new LinkedList<string>();
 				m_initialChar2Word.Add(key, value);
 			}
-			InsertWordByLength(value, _1);
+			InsertWordByLength(value, p1);
 		}
 	}
 
-	private void InsertWordByLength(LinkedList<string> _1, string _1)
+	private void InsertWordByLength(LinkedList<string> p1, string p2)
 	{
-		LinkedListNode<string> linkedListNode = _1.First;
-		while (linkedListNode != null && _1.Length < linkedListNode.Value.Length)
+		LinkedListNode<string> linkedListNode = p1.First;
+		while (linkedListNode != null && p2.Length < linkedListNode.Value.Length)
 		{
 			linkedListNode = linkedListNode.Next;
 		}
 		if (linkedListNode != null)
 		{
-			_1.AddBefore(linkedListNode, _1);
+			p1.AddBefore(linkedListNode, p2);
 		}
 		else
 		{
-			_1.AddLast(_1);
+			p1.AddLast(p2);
 		}
 	}
 
-	public bool IsSensitiveWord(string _1)
+	public bool IsSensitiveWord(string p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return true;
 		}
 		m_determinedNoSensitiveCharCache.Clear();
-		for (int i = 0; i < _1.Length; i++)
+		for (int i = 0; i < p1.Length; i++)
 		{
-			char c = _1.get_Chars(i);
+			char c = p1.get_Chars(i);
 			if (IsInDeterminedNoSensitiveCharCache(c))
 			{
 				continue;
@@ -61,7 +61,7 @@ public class SensitiveWords
 			}
 			foreach (string item in value)
 			{
-				if (_1.Contains(item))
+				if (p1.Contains(item))
 				{
 					return true;
 				}
@@ -71,20 +71,20 @@ public class SensitiveWords
 		return false;
 	}
 
-	public string ReplaceSensitiveWord(string _1, char _1 = '*')
+	public string ReplaceSensitiveWord(string p1, char p2 = '*')
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			return _1;
+			return p1;
 		}
 		m_determinedNoSensitiveCharCache.Clear();
-		StringBuilder stringBuilder = new StringBuilder(_1);
+		StringBuilder stringBuilder = new StringBuilder(p1);
 		bool flag = false;
-		int length = _1.Length;
+		int length = p1.Length;
 		for (int i = 0; i < length; i++)
 		{
 			char c = stringBuilder.get_Chars(i);
-			if (c == _1 || IsInDeterminedNoSensitiveCharCache(c))
+			if (c == p2 || IsInDeterminedNoSensitiveCharCache(c))
 			{
 				continue;
 			}
@@ -97,7 +97,7 @@ public class SensitiveWords
 			bool flag2 = false;
 			foreach (string item in value)
 			{
-				if (_1.Contains(item))
+				if (p1.Contains(item))
 				{
 					int length2 = item.Length;
 					if (!flag2)
@@ -110,7 +110,7 @@ public class SensitiveWords
 						num = length2 - 1;
 					}
 					flag = true;
-					string newValue = CombineReplaceChar(_1, length2);
+					string newValue = CombineReplaceChar(p2, length2);
 					stringBuilder.Replace(item, newValue, i, length - i);
 				}
 			}
@@ -122,22 +122,22 @@ public class SensitiveWords
 		}
 		if (!flag)
 		{
-			return _1;
+			return p1;
 		}
 		return stringBuilder.ToString();
 	}
 
-	private bool IsInDeterminedNoSensitiveCharCache(char _1)
+	private bool IsInDeterminedNoSensitiveCharCache(char p1)
 	{
-		return m_determinedNoSensitiveCharCache.Contains(_1);
+		return m_determinedNoSensitiveCharCache.Contains(p1);
 	}
 
-	private string CombineReplaceChar(char _1, int _1)
+	private string CombineReplaceChar(char p1, int p2)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		for (int i = 0; i < _1; i++)
+		for (int i = 0; i < p2; i++)
 		{
-			stringBuilder.Append(_1);
+			stringBuilder.Append(p1);
 		}
 		return stringBuilder.ToString();
 	}

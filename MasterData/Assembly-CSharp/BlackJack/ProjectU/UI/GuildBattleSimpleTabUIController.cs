@@ -13,11 +13,11 @@ public class GuildBattleSimpleTabUIController : UIControllerBase
 
 	private event Action<int> EventOnButtonClick;
 
-	public void Init(int _1, Action<int> _1)
+	public void Init(int p1, Action<int> p2)
 	{
-		m_index = _1;
+		m_index = p1;
 		EventOnButtonClick = null;
-		EventOnButtonClick += _1;
+		EventOnButtonClick += p2;
 		m_button.AddClickListener(OnButtonClick);
 	}
 

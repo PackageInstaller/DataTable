@@ -182,20 +182,20 @@ public sealed class ConfigDataXianJianGameEnemyInfo : IMessage<ConfigDataXianJia
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXianJianGameEnemyInfo(ConfigDataXianJianGameEnemyInfo _1)
+	public ConfigDataXianJianGameEnemyInfo(ConfigDataXianJianGameEnemyInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Hp_ = _1.Hp_;
-		Speed_ = _1.Speed_;
-		XianJianKilledEffectType_ = _1.XianJianKilledEffectType_;
-		XianJianKilledEffectValue_ = _1.XianJianKilledEffectValue_;
-		XianJianKilledEffectValueExtra_ = _1.XianJianKilledEffectValueExtra_.Clone();
-		XianJianArriveEffectType_ = _1.XianJianArriveEffectType_;
-		XianJianArriveEffectValue_ = _1.XianJianArriveEffectValue_.Clone();
-		FirstChangeRouteSecond_ = _1.FirstChangeRouteSecond_;
-		PrefabResPath_ = _1.PrefabResPath_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Hp_ = p1.Hp_;
+		Speed_ = p1.Speed_;
+		XianJianKilledEffectType_ = p1.XianJianKilledEffectType_;
+		XianJianKilledEffectValue_ = p1.XianJianKilledEffectValue_;
+		XianJianKilledEffectValueExtra_ = p1.XianJianKilledEffectValueExtra_.Clone();
+		XianJianArriveEffectType_ = p1.XianJianArriveEffectType_;
+		XianJianArriveEffectValue_ = p1.XianJianArriveEffectValue_.Clone();
+		FirstChangeRouteSecond_ = p1.FirstChangeRouteSecond_;
+		PrefabResPath_ = p1.PrefabResPath_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -205,63 +205,63 @@ public sealed class ConfigDataXianJianGameEnemyInfo : IMessage<ConfigDataXianJia
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXianJianGameEnemyInfo);
+		return Equals(p1 as ConfigDataXianJianGameEnemyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXianJianGameEnemyInfo _1)
+	public bool Equals(ConfigDataXianJianGameEnemyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Hp != _1.Hp)
+		if (Hp != p1.Hp)
 		{
 			return false;
 		}
-		if (Speed != _1.Speed)
+		if (Speed != p1.Speed)
 		{
 			return false;
 		}
-		if (XianJianKilledEffectType != _1.XianJianKilledEffectType)
+		if (XianJianKilledEffectType != p1.XianJianKilledEffectType)
 		{
 			return false;
 		}
-		if (XianJianKilledEffectValue != _1.XianJianKilledEffectValue)
+		if (XianJianKilledEffectValue != p1.XianJianKilledEffectValue)
 		{
 			return false;
 		}
-		if (!XianJianKilledEffectValueExtra_.Equals(_1.XianJianKilledEffectValueExtra_))
+		if (!XianJianKilledEffectValueExtra_.Equals(p1.XianJianKilledEffectValueExtra_))
 		{
 			return false;
 		}
-		if (XianJianArriveEffectType != _1.XianJianArriveEffectType)
+		if (XianJianArriveEffectType != p1.XianJianArriveEffectType)
 		{
 			return false;
 		}
-		if (!XianJianArriveEffectValue_.Equals(_1.XianJianArriveEffectValue_))
+		if (!XianJianArriveEffectValue_.Equals(p1.XianJianArriveEffectValue_))
 		{
 			return false;
 		}
-		if (FirstChangeRouteSecond != _1.FirstChangeRouteSecond)
+		if (FirstChangeRouteSecond != p1.FirstChangeRouteSecond)
 		{
 			return false;
 		}
-		if (PrefabResPath != _1.PrefabResPath)
+		if (PrefabResPath != p1.PrefabResPath)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -316,53 +316,53 @@ public sealed class ConfigDataXianJianGameEnemyInfo : IMessage<ConfigDataXianJia
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Hp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Hp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Hp);
 		}
 		if (Speed != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Speed);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Speed);
 		}
 		if (XianJianKilledEffectType != XianJianKilledEffectType.XianJianKilledEffectType_Unknow)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)XianJianKilledEffectType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)XianJianKilledEffectType);
 		}
 		if (XianJianKilledEffectValue != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(XianJianKilledEffectValue);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(XianJianKilledEffectValue);
 		}
-		XianJianKilledEffectValueExtra_.WriteTo(_1, _repeated_XianJianKilledEffectValueExtra_codec);
+		XianJianKilledEffectValueExtra_.WriteTo(p1, _repeated_XianJianKilledEffectValueExtra_codec);
 		if (XianJianArriveEffectType != XianJianArriveEffectType.XianJianArriveEffectType_Unknow)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)XianJianArriveEffectType);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)XianJianArriveEffectType);
 		}
-		XianJianArriveEffectValue_.WriteTo(_1, _repeated_XianJianArriveEffectValue_codec);
+		XianJianArriveEffectValue_.WriteTo(p1, _repeated_XianJianArriveEffectValue_codec);
 		if (FirstChangeRouteSecond != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(FirstChangeRouteSecond);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(FirstChangeRouteSecond);
 		}
 		if (PrefabResPath.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(PrefabResPath);
+			p1.WriteRawTag(90);
+			p1.WriteString(PrefabResPath);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -412,36 +412,36 @@ public sealed class ConfigDataXianJianGameEnemyInfo : IMessage<ConfigDataXianJia
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXianJianGameEnemyInfo _1)
+	public void MergeFrom(ConfigDataXianJianGameEnemyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Hp != 0)
+		if (p1.Hp != 0)
 		{
-			Hp = _1.Hp;
+			Hp = p1.Hp;
 		}
-		if (_1.Speed != 0)
+		if (p1.Speed != 0)
 		{
-			Speed = _1.Speed;
+			Speed = p1.Speed;
 		}
-		if (_1.XianJianKilledEffectType != XianJianKilledEffectType.XianJianKilledEffectType_Unknow)
+		if (p1.XianJianKilledEffectType != XianJianKilledEffectType.XianJianKilledEffectType_Unknow)
 		{
-			XianJianKilledEffectType = _1.XianJianKilledEffectType;
+			XianJianKilledEffectType = p1.XianJianKilledEffectType;
 		}
-		if (_1.XianJianKilledEffectValue != 0)
+		if (p1.XianJianKilledEffectValue != 0)
 		{
-			XianJianKilledEffectValue = _1.XianJianKilledEffectValue;
+			XianJianKilledEffectValue = p1.XianJianKilledEffectValue;
 		}
 		if (XianJianKilledEffectValueExtra_ == CommonFields.DefaultInts)
 		{
 			XianJianKilledEffectValueExtra_ = CommonFields.TempInts;
-			XianJianKilledEffectValueExtra_.Add(_1.XianJianKilledEffectValueExtra_);
+			XianJianKilledEffectValueExtra_.Add(p1.XianJianKilledEffectValueExtra_);
 			if (XianJianKilledEffectValueExtra_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -453,16 +453,16 @@ public sealed class ConfigDataXianJianGameEnemyInfo : IMessage<ConfigDataXianJia
 		}
 		else
 		{
-			XianJianKilledEffectValueExtra_.Add(_1.XianJianKilledEffectValueExtra_);
+			XianJianKilledEffectValueExtra_.Add(p1.XianJianKilledEffectValueExtra_);
 		}
-		if (_1.XianJianArriveEffectType != XianJianArriveEffectType.XianJianArriveEffectType_Unknow)
+		if (p1.XianJianArriveEffectType != XianJianArriveEffectType.XianJianArriveEffectType_Unknow)
 		{
-			XianJianArriveEffectType = _1.XianJianArriveEffectType;
+			XianJianArriveEffectType = p1.XianJianArriveEffectType;
 		}
 		if (XianJianArriveEffectValue_ == CommonFields.DefaultInts)
 		{
 			XianJianArriveEffectValue_ = CommonFields.TempInts;
-			XianJianArriveEffectValue_.Add(_1.XianJianArriveEffectValue_);
+			XianJianArriveEffectValue_.Add(p1.XianJianArriveEffectValue_);
 			if (XianJianArriveEffectValue_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -474,51 +474,51 @@ public sealed class ConfigDataXianJianGameEnemyInfo : IMessage<ConfigDataXianJia
 		}
 		else
 		{
-			XianJianArriveEffectValue_.Add(_1.XianJianArriveEffectValue_);
+			XianJianArriveEffectValue_.Add(p1.XianJianArriveEffectValue_);
 		}
-		if (_1.FirstChangeRouteSecond != 0)
+		if (p1.FirstChangeRouteSecond != 0)
 		{
-			FirstChangeRouteSecond = _1.FirstChangeRouteSecond;
+			FirstChangeRouteSecond = p1.FirstChangeRouteSecond;
 		}
-		if (_1.PrefabResPath.Length != 0)
+		if (p1.PrefabResPath.Length != 0)
 		{
-			PrefabResPath = _1.PrefabResPath;
+			PrefabResPath = p1.PrefabResPath;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Hp = _1.ReadInt32();
+				Hp = p1.ReadInt32();
 				break;
 			case 32u:
-				Speed = _1.ReadInt32();
+				Speed = p1.ReadInt32();
 				break;
 			case 40u:
-				XianJianKilledEffectType_ = (XianJianKilledEffectType)_1.ReadEnum();
+				XianJianKilledEffectType_ = (XianJianKilledEffectType)p1.ReadEnum();
 				break;
 			case 48u:
-				XianJianKilledEffectValue = _1.ReadInt32();
+				XianJianKilledEffectValue = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (XianJianKilledEffectValueExtra_ == CommonFields.DefaultInts)
 				{
 					XianJianKilledEffectValueExtra_ = CommonFields.TempInts;
-					XianJianKilledEffectValueExtra_.AddEntriesFrom(_1, _repeated_XianJianKilledEffectValueExtra_codec);
+					XianJianKilledEffectValueExtra_.AddEntriesFrom(p1, _repeated_XianJianKilledEffectValueExtra_codec);
 					if (XianJianKilledEffectValueExtra_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -530,18 +530,18 @@ public sealed class ConfigDataXianJianGameEnemyInfo : IMessage<ConfigDataXianJia
 				}
 				else
 				{
-					XianJianKilledEffectValueExtra_.AddEntriesFrom(_1, _repeated_XianJianKilledEffectValueExtra_codec);
+					XianJianKilledEffectValueExtra_.AddEntriesFrom(p1, _repeated_XianJianKilledEffectValueExtra_codec);
 				}
 				break;
 			case 64u:
-				XianJianArriveEffectType_ = (XianJianArriveEffectType)_1.ReadEnum();
+				XianJianArriveEffectType_ = (XianJianArriveEffectType)p1.ReadEnum();
 				break;
 			case 72u:
 			case 74u:
 				if (XianJianArriveEffectValue_ == CommonFields.DefaultInts)
 				{
 					XianJianArriveEffectValue_ = CommonFields.TempInts;
-					XianJianArriveEffectValue_.AddEntriesFrom(_1, _repeated_XianJianArriveEffectValue_codec);
+					XianJianArriveEffectValue_.AddEntriesFrom(p1, _repeated_XianJianArriveEffectValue_codec);
 					if (XianJianArriveEffectValue_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -553,14 +553,14 @@ public sealed class ConfigDataXianJianGameEnemyInfo : IMessage<ConfigDataXianJia
 				}
 				else
 				{
-					XianJianArriveEffectValue_.AddEntriesFrom(_1, _repeated_XianJianArriveEffectValue_codec);
+					XianJianArriveEffectValue_.AddEntriesFrom(p1, _repeated_XianJianArriveEffectValue_codec);
 				}
 				break;
 			case 80u:
-				FirstChangeRouteSecond = _1.ReadInt32();
+				FirstChangeRouteSecond = p1.ReadInt32();
 				break;
 			case 90u:
-				PrefabResPath = string.Intern(_1.ReadString());
+				PrefabResPath = string.Intern(p1.ReadString());
 				break;
 			}
 		}

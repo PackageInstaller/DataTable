@@ -10,11 +10,11 @@ public class HotSpringGameFinishGameReqNetTask : NetWorkTaskBase<HotSpringGameFi
 
 	public HotSpringGameStatisticInfo m_statisticInfo;
 
-	public HotSpringGameFinishGameReqNetTask(int _1, int _1, HotSpringGameStatisticInfo _1)
+	public HotSpringGameFinishGameReqNetTask(int p1, int p2, HotSpringGameStatisticInfo p3)
 	{
-		m_levelId = _1;
-		m_startRandomSeed = _1;
-		m_statisticInfo = _1;
+		m_levelId = p1;
+		m_startRandomSeed = p2;
+		m_statisticInfo = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -35,9 +35,9 @@ public class HotSpringGameFinishGameReqNetTask : NetWorkTaskBase<HotSpringGameFi
 		return GameStaticVar.playerContext.SendHotSpringFinishGameReq(m_levelId, m_startRandomSeed, m_statisticInfo);
 	}
 
-	protected void OnNetWorkAck(int _1)
+	protected void OnNetWorkAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

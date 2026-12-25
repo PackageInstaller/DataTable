@@ -25,10 +25,10 @@ public class BossChallengeBattleFinishReq : NetWorkTaskBase
 
 	public int LevelScore { get; private set; }
 
-	public BossChallengeBattleFinishReq(int _1, BattleRecord _1)
+	public BossChallengeBattleFinishReq(int p1, BattleRecord p2)
 	{
-		m_levelId = _1;
-		m_battleRecord = _1;
+		m_levelId = p1;
+		m_battleRecord = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -46,16 +46,16 @@ public class BossChallengeBattleFinishReq : NetWorkTaskBase
 		}
 	}
 
-	protected void OnBossChallengeBattleFinishAck(int _1, int _1, bool _1, int _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1)
+	protected void OnBossChallengeBattleFinishAck(int p1, int p2, bool p3, int p4, List<BagItem> p5, List<BagItem> p6, List<BagItem> p7, List<BagItem> p8)
 	{
-		Result = _1;
-		m_levelId = _1;
-		IsWin = _1;
-		RewardItems = _1;
-		LevelScore = _1;
-		AchievementRewardItems = _1;
-		TreasureBoxRewardItems = _1;
-		ScoreRewardItems = _1;
+		Result = p1;
+		m_levelId = p2;
+		IsWin = p3;
+		RewardItems = p5;
+		LevelScore = p4;
+		AchievementRewardItems = p6;
+		TreasureBoxRewardItems = p7;
+		ScoreRewardItems = p8;
 		OnTransactionComplete();
 	}
 

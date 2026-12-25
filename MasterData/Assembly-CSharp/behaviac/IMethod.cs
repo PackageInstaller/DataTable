@@ -2,13 +2,13 @@ namespace behaviac;
 
 public interface IMethod : IInstanceMember
 {
-	IMethod _0024Hyc();
+	IMethod _0024Czc();
 
-	void _0024iyc(string _1, string[] _1);
+	void _0024dzc(string p1, string[] p2);
 
-	IValue _0024AYc(Agent _1);
+	IValue _0024Vzc(Agent p1);
 
-	IValue _0024bYc(Agent _1, IInstanceMember _1);
+	IValue _0024wzc(Agent p1, IInstanceMember p2);
 
-	void _0024BYc(Agent _1, BehaviorTreeTask _1);
+	void _0024Wzc(Agent p1, BehaviorTreeTask p2);
 }

@@ -81,9 +81,9 @@ public class HuanShouHangUpUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
 	public void OnTick()
@@ -97,66 +97,66 @@ public class HuanShouHangUpUIController : UIControllerBase
 		}
 	}
 
-	public void UpdatePanel(List<int> _1, List<int> _1, bool _1 = false)
+	public void UpdatePanel(List<int> p1, List<int> p2, bool p3 = false)
 	{
 		foreach (HuanShouHangUpResourceItemUIController itemCtrl in m_itemCtrlList)
 		{
-			itemCtrl.SetActiveSafely(_1: false);
+			itemCtrl.SetActiveSafely(p2: false);
 		}
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			int num = _1.IndexOf(item);
+			int num = p1.IndexOf(item);
 			if (num < m_itemCtrlList.Count)
 			{
-				m_itemCtrlList.get_Item(num).SetActiveSafely(_1: true);
+				m_itemCtrlList.get_Item(num).SetActiveSafely(p2: true);
 				m_itemCtrlList.get_Item(num).UpdateItem(item);
 			}
 		}
-		if (_1.Any())
+		if (p2.Any())
 		{
-			m_crystalFragmentButton.SetActiveSafely(_1: true);
-			m_composeProgressStateCtrl.gameObject.SetActiveSafely(_1: true);
-			int fragmentCount = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalComposeInfo(_1.Last()).FragmentCount;
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalFragId));
-			int num2 = ((configDataItemInfo != null) ? GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType) : 0);
+			m_crystalFragmentButton.SetActiveSafely(p2: true);
+			m_composeProgressStateCtrl.gameObject.SetActiveSafely(p2: true);
+			int fragmentCount = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalComposeInfo(p2.Last()).FragmentCount;
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalFragId));
+			int num2 = ((configDataItemInfo != null) ? GameStaticVar.gamePlayer._0024Sud(configDataItemInfo.ID, configDataItemInfo.ItemType) : 0);
 			m_composeProgressImage.fillAmount = Mathf.Clamp((float)num2 * 1f / (float)fragmentCount, 0f, 1f);
 			for (int i = 0; i < m_composeRewardList.Count; i++)
 			{
 				HuanShouHangUpComposeRewardUIController huanShouHangUpComposeRewardUIController = m_composeRewardList.get_Item(i);
-				if (i < _1.Count)
+				if (i < p2.Count)
 				{
-					huanShouHangUpComposeRewardUIController.SetActiveSafely(_1: true);
-					huanShouHangUpComposeRewardUIController.UpdateItem(_1.get_Item(i), i + 1, fragmentCount, m_composeRewardPreviewItemRoot.GetComponent<RectTransform>().rect.width);
+					huanShouHangUpComposeRewardUIController.SetActiveSafely(p2: true);
+					huanShouHangUpComposeRewardUIController.UpdateItem(p2.get_Item(i), i + 1, fragmentCount, m_composeRewardPreviewItemRoot.GetComponent<RectTransform>().rect.width);
 				}
 				else
 				{
-					huanShouHangUpComposeRewardUIController.SetActiveSafely(_1: false);
+					huanShouHangUpComposeRewardUIController.SetActiveSafely(p2: false);
 				}
 			}
-			m_composeProgressStateCtrl.SetToUIStateExtra(_1 ? "LevelUp" : "Normal");
+			m_composeProgressStateCtrl.SetToUIStateExtra(p3 ? "LevelUp" : "Normal");
 			m_crystalFragmentItemImage.sprite = AssetUtility.GetSprite(configDataItemInfo?.ItemIcon);
 			m_crystalFragmentCountText.text = num2.ToString();
 		}
 		else
 		{
-			m_crystalFragmentButton.SetActiveSafely(_1: false);
-			m_composeProgressStateCtrl.gameObject.SetActiveSafely(_1: false);
+			m_crystalFragmentButton.SetActiveSafely(p2: false);
+			m_composeProgressStateCtrl.gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnResourcePointItemClick(int _1)
+	private void OnResourcePointItemClick(int p1)
 	{
 		if (EventOnResourcePointItemClick != null)
 		{
-			EventOnResourcePointItemClick(_1);
+			EventOnResourcePointItemClick(p1);
 		}
 	}
 
-	private void OnComposeRewardItemClick(int _1, GameObject _1)
+	private void OnComposeRewardItemClick(int p1, GameObject p2)
 	{
 		if (EventOnComposeRewardItemClick != null)
 		{
-			EventOnComposeRewardItemClick(_1, _1);
+			EventOnComposeRewardItemClick(p1, p2);
 		}
 	}
 }

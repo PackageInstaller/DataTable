@@ -12,17 +12,17 @@ public class ActorBufActiveCondTargetCountDamageNearSrcActor : ActorBufActiveCon
 
 	private readonly int _0024wh;
 
-	public ActorBufActiveCondTargetCountDamageNearSrcActor(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondTargetCountDamageNearSrcActor(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024vh = _1.CondParam1;
-		_0024Vh = _1.CondParam2;
-		_0024wh = _1.CondParam3;
+		_0024vh = p1.CondParam1;
+		_0024Vh = p1.CondParam2;
+		_0024wh = p1.CondParam3;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (!base._0024EkC(_1))
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}
@@ -31,11 +31,11 @@ public class ActorBufActiveCondTargetCountDamageNearSrcActor : ActorBufActiveCon
 		{
 			return false;
 		}
-		BattleActorChar battleActorChar = ((_1._0024bl() != null) ? _1._0024bl() : _1._0024al());
+		BattleActorChar battleActorChar = ((p1._0024bl() != null) ? p1._0024bl() : p1._0024al());
 		List<BattleActorBase> list = new List<BattleActorBase>();
-		foreach (AttackEffectInfo item in fightCtx.ActiveSkillAttackInfo._0024wyA())
+		foreach (AttackEffectInfo item in fightCtx.ActiveSkillAttackInfo._0024qYA())
 		{
-			if (item.m_damageInfo != null && item.m_damageInfo.AllDamage != 0 && item.m_destActor != null && item.m_destActor._0024tFC()._0024Cf(battleActorChar._0024tFC()) <= _0024Vh && (_0024wh == 0 || ActorBufTargetFilter._0024vT(_1._0024al(), item.m_destActor, _0024wh, _1)) && !list.Contains(item.m_destActor))
+			if (item.m_damageInfo != null && item.m_damageInfo.AllDamage != 0 && item.m_destActor != null && item.m_destActor._0024OGC()._0024Cf(battleActorChar._0024OGC()) <= _0024Vh && (_0024wh == 0 || ActorBufTargetFilter._0024vx(p1._0024al(), item.m_destActor, _0024wh, p1)) && !list.Contains(item.m_destActor))
 			{
 				list.Add(item.m_destActor);
 			}

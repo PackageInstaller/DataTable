@@ -4,20 +4,20 @@ namespace BlackJack.ProjectU.Common;
 
 public static class SkillFuncTypeHelper
 {
-	public static bool _0024Leb(SkillFuncType _1)
+	public static bool _0024rEb(SkillFuncType p1)
 	{
-		if (_1 != SkillFuncType.SkillFuncType_AttachBufOnTwoPos && _1 != SkillFuncType.SkillFuncType_SummonOnTwoPos && _1 != SkillFuncType.SkillFuncType_TeleportAndCastDirSkill && _1 != SkillFuncType.SkillFuncType_TeleportAndSummonRush && _1 != SkillFuncType.SkillFuncType_DoubleNonNormal && _1 != SkillFuncType.SkillFuncType_SummonFacilitieOnTwoPos && _1 != SkillFuncType.SkillFuncType_SelectTargetAndDir && _1 != SkillFuncType.SkillFuncType_DisplaceToFacilitie)
+		if (p1 != SkillFuncType.SkillFuncType_AttachBufOnTwoPos && p1 != SkillFuncType.SkillFuncType_SummonOnTwoPos && p1 != SkillFuncType.SkillFuncType_TeleportAndCastDirSkill && p1 != SkillFuncType.SkillFuncType_TeleportAndSummonRush && p1 != SkillFuncType.SkillFuncType_DoubleNonNormal && p1 != SkillFuncType.SkillFuncType_DivertBufBetweenTwoSelect && p1 != SkillFuncType.SkillFuncType_SummonFacilitieOnTwoPos && p1 != SkillFuncType.SkillFuncType_SelectTargetAndDir && p1 != SkillFuncType.SkillFuncType_SelectTargetAndDirWithOtherCharacter && p1 != SkillFuncType.SkillFuncType_DisplaceToFacilitie)
 		{
-			return _1 == SkillFuncType.SkillFuncType_NorNormalLine;
+			return p1 == SkillFuncType.SkillFuncType_NorNormalLine;
 		}
 		return true;
 	}
 
-	public static bool _0024meb(SkillFuncType _1)
+	public static bool _0024REb(SkillFuncType p1)
 	{
-		if (_1 != SkillFuncType.SkillFuncType_Teleport)
+		if (p1 != SkillFuncType.SkillFuncType_Teleport)
 		{
-			return _1 == SkillFuncType.SkillFuncType_TeleportFacilitie;
+			return p1 == SkillFuncType.SkillFuncType_TeleportFacilitie;
 		}
 		return true;
 	}

@@ -163,18 +163,18 @@ public sealed class ProGameSessionControllerBasicInfo : IMessage<ProGameSessionC
 	}
 
 	[DebuggerNonUserCode]
-	public ProGameSessionControllerBasicInfo(ProGameSessionControllerBasicInfo _1)
+	public ProGameSessionControllerBasicInfo(ProGameSessionControllerBasicInfo p1)
 		: this()
 	{
-		ControllerId_ = _1.ControllerId_;
-		UserId_ = _1.UserId_;
-		Name_ = _1.Name_;
-		HeadIcon_ = _1.HeadIcon_;
-		Level_ = _1.Level_;
-		IsRobot_ = _1.IsRobot_;
-		EquipTitleId_ = _1.EquipTitleId_;
-		BattleShowIcon_ = _1.BattleShowIcon_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ControllerId_ = p1.ControllerId_;
+		UserId_ = p1.UserId_;
+		Name_ = p1.Name_;
+		HeadIcon_ = p1.HeadIcon_;
+		Level_ = p1.Level_;
+		IsRobot_ = p1.IsRobot_;
+		EquipTitleId_ = p1.EquipTitleId_;
+		BattleShowIcon_ = p1.BattleShowIcon_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class ProGameSessionControllerBasicInfo : IMessage<ProGameSessionC
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGameSessionControllerBasicInfo);
+		return Equals(p1 as ProGameSessionControllerBasicInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGameSessionControllerBasicInfo _1)
+	public bool Equals(ProGameSessionControllerBasicInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ControllerId != _1.ControllerId)
+		if (ControllerId != p1.ControllerId)
 		{
 			return false;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (HeadIcon != _1.HeadIcon)
+		if (HeadIcon != p1.HeadIcon)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (IsRobot != _1.IsRobot)
+		if (IsRobot != p1.IsRobot)
 		{
 			return false;
 		}
-		if (EquipTitleId != _1.EquipTitleId)
+		if (EquipTitleId != p1.EquipTitleId)
 		{
 			return false;
 		}
-		if (BattleShowIcon != _1.BattleShowIcon)
+		if (BattleShowIcon != p1.BattleShowIcon)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,51 +285,51 @@ public sealed class ProGameSessionControllerBasicInfo : IMessage<ProGameSessionC
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ControllerId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ControllerId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ControllerId);
 		}
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(18);
+			p1.WriteString(UserId);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (HeadIcon != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(HeadIcon);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(HeadIcon);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Level);
 		}
 		if (IsRobot)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsRobot);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsRobot);
 		}
 		if (EquipTitleId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(EquipTitleId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(EquipTitleId);
 		}
 		if (BattleShowIcon != 0L)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt64(BattleShowIcon);
+			p1.WriteRawTag(64);
+			p1.WriteInt64(BattleShowIcon);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,80 +377,80 @@ public sealed class ProGameSessionControllerBasicInfo : IMessage<ProGameSessionC
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGameSessionControllerBasicInfo _1)
+	public void MergeFrom(ProGameSessionControllerBasicInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ControllerId != 0)
+			if (p1.ControllerId != 0)
 			{
-				ControllerId = _1.ControllerId;
+				ControllerId = p1.ControllerId;
 			}
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			if (_1.HeadIcon != 0L)
+			if (p1.HeadIcon != 0L)
 			{
-				HeadIcon = _1.HeadIcon;
+				HeadIcon = p1.HeadIcon;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.IsRobot)
+			if (p1.IsRobot)
 			{
-				IsRobot = _1.IsRobot;
+				IsRobot = p1.IsRobot;
 			}
-			if (_1.EquipTitleId != 0)
+			if (p1.EquipTitleId != 0)
 			{
-				EquipTitleId = _1.EquipTitleId;
+				EquipTitleId = p1.EquipTitleId;
 			}
-			if (_1.BattleShowIcon != 0L)
+			if (p1.BattleShowIcon != 0L)
 			{
-				BattleShowIcon = _1.BattleShowIcon;
+				BattleShowIcon = p1.BattleShowIcon;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ControllerId = _1.ReadInt32();
+				ControllerId = p1.ReadInt32();
 				break;
 			case 18u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 26u:
-				Name = _1.ReadString();
+				Name = p1.ReadString();
 				break;
 			case 32u:
-				HeadIcon = _1.ReadInt64();
+				HeadIcon = p1.ReadInt64();
 				break;
 			case 40u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 48u:
-				IsRobot = _1.ReadBool();
+				IsRobot = p1.ReadBool();
 				break;
 			case 56u:
-				EquipTitleId = _1.ReadInt32();
+				EquipTitleId = p1.ReadInt32();
 				break;
 			case 64u:
-				BattleShowIcon = _1.ReadInt64();
+				BattleShowIcon = p1.ReadInt64();
 				break;
 			}
 		}

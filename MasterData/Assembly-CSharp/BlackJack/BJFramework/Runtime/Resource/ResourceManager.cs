@@ -112,7 +112,7 @@ public class ResourceManager : ITickable
 		BasicVersionMisMatch
 	}
 
-	public delegate void Action<in T1, in T2, in T3, in T4, in T5>(T1 _1, T2 _1, T3 _1, T4 _1, T5 _1);
+	public delegate void Action<in T1, in T2, in T3, in T4, in T5>(T1 p1, T2 p2, T3 p3, T4 p4, T5 p5);
 
 	protected class ReserveItem
 	{
@@ -136,15 +136,15 @@ public class ResourceManager : ITickable
 
 		public WeakReference m_weakRefrence;
 
-		public GameObjectCacheItem(object _1, string _1 = "no stack")
+		public GameObjectCacheItem(object p1, string p2 = "no stack")
 		{
-			SetInfo(_1, _1);
+			SetInfo(p1, p2);
 		}
 
-		public void SetInfo(object _1, string _1 = "no stack")
+		public void SetInfo(object p1, string p2 = "no stack")
 		{
-			UnityEngine.Object obj = _1 as UnityEngine.Object;
-			UITaskBase uITaskBase = _1 as UITaskBase;
+			UnityEngine.Object obj = p1 as UnityEngine.Object;
+			UITaskBase uITaskBase = p1 as UITaskBase;
 			ref string cacheKey = ref m_cacheKey;
 			string text;
 			if (obj != null)
@@ -153,15 +153,15 @@ public class ResourceManager : ITickable
 			}
 			else
 			{
-				text = ((uITaskBase != null) ? uITaskBase.Name : _1.ToString());
+				text = ((uITaskBase != null) ? uITaskBase.Name : p1.ToString());
 			}
 			cacheKey = text;
-			m_stackTrace = _1;
+			m_stackTrace = p2;
 			if (m_cacheKey.EndsWith("(Clone)"))
 			{
 				m_cacheKey = m_cacheKey.Replace("(Clone)", "");
 			}
-			m_weakRefrence = new WeakReference(_1);
+			m_weakRefrence = new WeakReference(p1);
 		}
 	}
 
@@ -367,25 +367,25 @@ public class ResourceManager : ITickable
 		return m_instance;
 	}
 
-	public bool Initlize(ResourcesSettings _1, string _1)
+	public bool Initlize(ResourcesSettings p1, string p2)
 	{
 		Debug.Log("ResourceManager.Initlize start");
 		State = RMState.Inited;
-		m_disableAssetBundle = _1.DisableAssetBundle;
-		m_skipStreamingAssetsFileProcessing = m_disableAssetBundle && _1.SkipStreamingAssetsFileProcessing;
-		m_disableAssetBundleDownload = m_disableAssetBundle || _1.DisableAssetBundleDownload;
-		m_skipAssetBundlePreUpdateing = m_disableAssetBundle || m_disableAssetBundleDownload || _1.SkipAssetBundlePreUpdateing;
-		m_bundleDownloadUrlRoot = _1.AssetBundleDownloadUrlRoot;
-		m_ignoreServerDownloadBundleUrl = _1.IgnoreServerDownloadBundleUrl;
-		m_updateingWorkerCount = ((_1.PreUpdateWorkerCount < 1) ? 1 : _1.PreUpdateWorkerCount);
-		m_loadAssetFromBundleInEditor = !_1.DisableAssetBundle && _1.LoadAssetFromBundleInEditor;
-		m_unloadUnusedAssetTimeInterval = _1.UnloadUnusedAssetTimeInterval;
-		m_assetPathIgnoreCase = _1.AssetPathIgnoreCase;
-		m_enableDetailResourceManagerLog = _1.EnableDetailResourceManagerLog;
-		m_enableCheckVersionUpdateInRuning = _1.EnableCheckVersionUpdateInRuning;
-		m_checkVersionUpdateInRuningUrl = _1.CheckVersionUpdateInRuningUrl;
-		m_checkVersionUpdateInRuningCD = _1.CheckVersionUpdateInRuningCD;
-		m_currLocalization = _1;
+		m_disableAssetBundle = p1.DisableAssetBundle;
+		m_skipStreamingAssetsFileProcessing = m_disableAssetBundle && p1.SkipStreamingAssetsFileProcessing;
+		m_disableAssetBundleDownload = m_disableAssetBundle || p1.DisableAssetBundleDownload;
+		m_skipAssetBundlePreUpdateing = m_disableAssetBundle || m_disableAssetBundleDownload || p1.SkipAssetBundlePreUpdateing;
+		m_bundleDownloadUrlRoot = p1.AssetBundleDownloadUrlRoot;
+		m_ignoreServerDownloadBundleUrl = p1.IgnoreServerDownloadBundleUrl;
+		m_updateingWorkerCount = ((p1.PreUpdateWorkerCount < 1) ? 1 : p1.PreUpdateWorkerCount);
+		m_loadAssetFromBundleInEditor = !p1.DisableAssetBundle && p1.LoadAssetFromBundleInEditor;
+		m_unloadUnusedAssetTimeInterval = p1.UnloadUnusedAssetTimeInterval;
+		m_assetPathIgnoreCase = p1.AssetPathIgnoreCase;
+		m_enableDetailResourceManagerLog = p1.EnableDetailResourceManagerLog;
+		m_enableCheckVersionUpdateInRuning = p1.EnableCheckVersionUpdateInRuning;
+		m_checkVersionUpdateInRuningUrl = p1.CheckVersionUpdateInRuningUrl;
+		m_checkVersionUpdateInRuningCD = p1.CheckVersionUpdateInRuningCD;
+		m_currLocalization = p2;
 		mlowMemoryTimer = Timer.m_currTime;
 		m_collectResourceLogOpen = PlayerPrefs.GetInt("opencollectlog", 0) == 1;
 		if (!LoadTouchedBundleSet())
@@ -416,43 +416,43 @@ public class ResourceManager : ITickable
 		}
 	}
 
-	public IEnumerator LoadAsset<T>(string _1, Action<string, T> _1, bool _1 = false, bool _1 = false) where T : UnityEngine.Object
+	public IEnumerator LoadAsset<T>(string p1, Action<string, T> p2, bool p3 = false, bool p4 = false) where T : UnityEngine.Object
 	{
 		if (Application.isEditor)
 		{
-			m_loadedAssetPathSet.Add(_1);
+			m_loadedAssetPathSet.Add(p1);
 		}
 		m_loadingOpCount++;
-		T asset = GetAssetFromCache(_1) as T;
+		T asset = GetAssetFromCache(p1) as T;
 		if (asset != null)
 		{
 			m_loadingOpCount--;
-			_1(_1, asset);
+			p2(p1, asset);
 			if (EventOnAssetLoaded != null)
 			{
 				EventOnAssetLoaded();
 			}
 			yield break;
 		}
-		int num = _1.IndexOf('@');
+		int num = p1.IndexOf('@');
 		string assetPath;
 		string subAssetName;
 		if (num == -1)
 		{
-			assetPath = _1;
+			assetPath = p1;
 			subAssetName = null;
 		}
 		else
 		{
-			assetPath = _1.Substring(0, num);
-			subAssetName = _1.Substring(num + 1);
+			assetPath = p1.Substring(0, num);
+			subAssetName = p1.Substring(num + 1);
 		}
 		bool hasSubAssetName = !string.IsNullOrEmpty(subAssetName);
 		bool isNeedLoadAllRes = IsNeedLoadAllForAssetPath(assetPath);
 		if (hasSubAssetName && !isNeedLoadAllRes)
 		{
 			m_loadingOpCount--;
-			throw new ApplicationException($"[{_1}] hasSubAssetName but not in fbx");
+			throw new ApplicationException($"[{p1}] hasSubAssetName but not in fbx");
 		}
 		BundleCacheItem bundleCacheItem = null;
 		UnityEngine.Object[] allAsset = null;
@@ -465,7 +465,7 @@ public class ResourceManager : ITickable
 			LoadAssetByResourcesLoad<T>(assetPath, (string text, UnityEngine.Object[] array3) =>
 			{
 				allAsset = array3;
-			}, _1, isNeedLoadAllRes);
+			}, p3, isNeedLoadAllRes);
 		}
 		else
 		{
@@ -475,7 +475,7 @@ public class ResourceManager : ITickable
 				{
 					allAsset = array3;
 					bundleCacheItem = bundleCacheItem2;
-				}, _1, _1);
+				}, p3, p4);
 				while (iter.MoveNext())
 				{
 					yield return null;
@@ -487,14 +487,14 @@ public class ResourceManager : ITickable
 				LoadAssetByAssetDatabase<T>(assetPath, (string text, UnityEngine.Object[] array3) =>
 				{
 					allAsset = array3;
-				}, _1, isNeedLoadAllRes);
+				}, p3, isNeedLoadAllRes);
 			}
 			if (allAsset == null || allAsset.Length == 0)
 			{
 				LoadAssetByResourcesLoad<T>(assetPath, (string text, UnityEngine.Object[] array3) =>
 				{
 					allAsset = array3;
-				}, _1, isNeedLoadAllRes);
+				}, p3, isNeedLoadAllRes);
 			}
 		}
 		if (allAsset != null && allAsset.Length != 0)
@@ -525,13 +525,13 @@ public class ResourceManager : ITickable
 			}
 			if (asset == null)
 			{
-				if (!_1)
+				if (!p3)
 				{
-					Debug.LogError($"LoadAsset fail for {_1}");
+					Debug.LogError($"LoadAsset fail for {p1}");
 				}
 				else
 				{
-					Debug.Log($"LoadAsset fail for {_1}");
+					Debug.Log($"LoadAsset fail for {p1}");
 				}
 			}
 			for (int num3 = 0; num3 < allAsset.Length; num3++)
@@ -572,77 +572,77 @@ public class ResourceManager : ITickable
 				}
 			}
 		}
-		_1(_1, asset);
+		p2(p1, asset);
 		if (EventOnAssetLoaded != null)
 		{
 			EventOnAssetLoaded();
 		}
 	}
 
-	protected bool IsNeedLoadAllForAssetPath(string _1)
+	protected bool IsNeedLoadAllForAssetPath(string p1)
 	{
-		if (!_1.EndsWith(".png", StringComparison.OrdinalIgnoreCase))
+		if (!p1.EndsWith(".png", StringComparison.OrdinalIgnoreCase))
 		{
-			return _1.EndsWith(".fbx", StringComparison.OrdinalIgnoreCase);
+			return p1.EndsWith(".fbx", StringComparison.OrdinalIgnoreCase);
 		}
 		return true;
 	}
 
-	public void StartLoadAssetsCorutine(HashSet<string> _1, IDictionary<string, UnityEngine.Object> _1, Action _1, bool _1 = false)
+	public void StartLoadAssetsCorutine(HashSet<string> p1, IDictionary<string, UnityEngine.Object> p2, Action p3, bool p4 = false)
 	{
-		if (_1.Count >= 10)
+		if (p1.Count >= 10)
 		{
 			int endCout = 0;
-			m_corutineHelper.StartCorutine(LoadAssetsCorutine(_1, 0, _1, () =>
+			m_corutineHelper.StartCorutine(LoadAssetsCorutine(p1, 0, p2, () =>
 			{
 				endCout++;
 				if (endCout == 2)
 				{
-					_1();
+					p3();
 				}
-			}, _1));
-			m_corutineHelper.StartCorutine(LoadAssetsCorutine(_1, 1, _1, () =>
+			}, p4));
+			m_corutineHelper.StartCorutine(LoadAssetsCorutine(p1, 1, p2, () =>
 			{
 				endCout++;
 				if (endCout == 2)
 				{
-					_1();
+					p3();
 				}
-			}, _1));
+			}, p4));
 		}
 		else
 		{
-			m_corutineHelper.StartCorutine(LoadAssetsCorutine(_1, int.MaxValue, _1, _1, _1));
+			m_corutineHelper.StartCorutine(LoadAssetsCorutine(p1, int.MaxValue, p2, p3, p4));
 		}
 	}
 
-	public void StartLoadAssetCorutine(string _1, Action<string, UnityEngine.Object> _1)
+	public void StartLoadAssetCorutine(string p1, Action<string, UnityEngine.Object> p2)
 	{
-		m_corutineHelper.StartCorutine(LoadAsset(_1, _1));
+		m_corutineHelper.StartCorutine(LoadAsset(p1, p2));
 	}
 
-	protected IEnumerator LoadAssetsCorutine(HashSet<string> _1, int _1, IDictionary<string, UnityEngine.Object> _1, Action _1, bool _1)
+	protected IEnumerator LoadAssetsCorutine(HashSet<string> p1, int p2, IDictionary<string, UnityEngine.Object> p3, Action p4, bool p5)
 	{
 		int i = -1;
 		DateTime startTime = DateTime.Now;
 		m_loadingOpCount++;
-		foreach (string path in _1)
+		foreach (string path in p1)
 		{
 			i++;
-			if (_1 == int.MaxValue || i % 2 == _1)
+			if (p2 == int.MaxValue || i % 2 == p2)
 			{
 				UnityEngine.Object asset = null;
 				IEnumerator iter = LoadAsset(path, (string text, UnityEngine.Object obj) =>
 				{
 					asset = obj;
-				}, _1: false, _1);
+				}, p3: false, p5);
 				while (iter.MoveNext())
 				{
 					yield return null;
 				}
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1.set_Item(path, asset);
+					p3.set_Item(path, asset);
 				}
 				if ((DateTime.Now - startTime).TotalSeconds > 0.33000001311302185)
 				{
@@ -651,20 +651,20 @@ public class ResourceManager : ITickable
 				}
 			}
 		}
-		_1();
+		p4();
 		m_loadingOpCount--;
 	}
 
-	protected void LoadAssetByResourcesLoad<T>(string _1, Action<string, UnityEngine.Object[]> _1, bool _1 = false, bool _1 = false) where T : UnityEngine.Object
+	protected void LoadAssetByResourcesLoad<T>(string p1, Action<string, UnityEngine.Object[]> p2, bool p3 = false, bool p4 = false) where T : UnityEngine.Object
 	{
-		int num = _1.LastIndexOf(".", StringComparison.Ordinal);
-		string text = ((num == -1) ? _1 : _1.Substring(0, num));
+		int num = p1.LastIndexOf(".", StringComparison.Ordinal);
+		string text = ((num == -1) ? p1 : p1.Substring(0, num));
 		int num2 = text.IndexOf("Resources/", StringComparison.Ordinal);
 		text = ((num2 == -1) ? text : text.Substring(num2 + "Resources/".Length));
-		UnityEngine.Object[] array = (_1 ? Resources.LoadAll(text) : new UnityEngine.Object[1] { Resources.Load<T>(text) });
+		UnityEngine.Object[] array = (p4 ? Resources.LoadAll(text) : new UnityEngine.Object[1] { Resources.Load<T>(text) });
 		if (array == null || array.Length == 0)
 		{
-			if (!_1)
+			if (!p3)
 			{
 				Debug.LogError($"LoadAssetByResourcesLoad fail {text}");
 			}
@@ -677,67 +677,67 @@ public class ResourceManager : ITickable
 		{
 			Debug.Log($"LoadAssetByResourcesLoad ok {text}");
 		}
-		_1(text, array);
+		p2(text, array);
 	}
 
-	protected virtual void LoadAssetByAssetDatabase<T>(string _1, Action<string, UnityEngine.Object[]> _1, bool _1 = false, bool _1 = false) where T : UnityEngine.Object
+	protected virtual void LoadAssetByAssetDatabase<T>(string p1, Action<string, UnityEngine.Object[]> p2, bool p3 = false, bool p4 = false) where T : UnityEngine.Object
 	{
 	}
 
-	protected UnityEngine.Object GetAssetFromCache(string _1)
+	protected UnityEngine.Object GetAssetFromCache(string p1)
 	{
-		if (GameEntryResLoader.Instance != null && GameEntryResLoader.Instance.TryGetRes(_1, out var res))
+		if (GameEntryResLoader.Instance != null && GameEntryResLoader.Instance.TryGetRes(p1, out var res))
 		{
 			return res;
 		}
-		if (m_assetsCacheDict.TryGetValue(_1, out var value))
+		if (m_assetsCacheDict.TryGetValue(p1, out var value))
 		{
 			WeakReference weakRefrence = value.m_weakRefrence;
 			if (weakRefrence.IsAlive)
 			{
 				if (m_enableDetailResourceManagerLog)
 				{
-					Debug.Log("GetAssetFromCache OK " + _1);
+					Debug.Log("GetAssetFromCache OK " + p1);
 				}
 				if (value.m_removeReserveOnHit)
 				{
-					RemoveReserve4CacheHit(_1);
+					RemoveReserve4CacheHit(p1);
 				}
 				return weakRefrence.Target as UnityEngine.Object;
 			}
 			if (m_enableDetailResourceManagerLog)
 			{
-				Debug.Log("GetAssetFromCache Dead " + _1);
+				Debug.Log("GetAssetFromCache Dead " + p1);
 			}
-			m_assetsCacheDict.Remove(_1);
+			m_assetsCacheDict.Remove(p1);
 		}
 		else if (m_enableDetailResourceManagerLog)
 		{
-			Debug.Log("GetAssetFromCache NULL " + _1);
+			Debug.Log("GetAssetFromCache NULL " + p1);
 		}
 		return null;
 	}
 
-	protected void PushAssetToCache(string _1, UnityEngine.Object _1, BundleCacheItem _1 = null)
+	protected void PushAssetToCache(string p1, UnityEngine.Object p2, BundleCacheItem p3 = null)
 	{
-		if (!m_assetsCacheDict.TryGetValue(_1, out var value) || value.m_weakRefrence.Target != _1)
+		if (!m_assetsCacheDict.TryGetValue(p1, out var value) || value.m_weakRefrence.Target != p2)
 		{
 			value = new AssetCacheItem();
-			value.m_weakRefrence = new WeakReference(_1);
-			value.m_cacheKey = _1;
-			m_assetsCacheDict.set_Item(_1, value);
-			if (_1 != null)
+			value.m_weakRefrence = new WeakReference(p2);
+			value.m_cacheKey = p1;
+			m_assetsCacheDict.set_Item(p1, value);
+			if (p3 != null)
 			{
-				OnBundleCacheHit(_1);
+				OnBundleCacheHit(p3);
 			}
 		}
 	}
 
-	public void SetLocalization(string _1, Action _1)
+	public void SetLocalization(string p1, Action p2)
 	{
-		m_currLocalization = _1;
+		m_currLocalization = p1;
 		UnloadAllBundle("ResourceManager.SetLocalization");
-		UnloadUnusedResourceAll(_1);
+		UnloadUnusedResourceAll(p2);
 	}
 
 	public void Tick()
@@ -795,7 +795,7 @@ public class ResourceManager : ITickable
 
 	protected void TickVersionUpdate()
 	{
-		if (!m_enableCheckVersionUpdateInRuning || Singleton<ProjectUGameStateMachine>.Instance._0024GOb() == ProjectUGameStateMachine.E_GAMESTATE.E_ENTRY)
+		if (!m_enableCheckVersionUpdateInRuning || Singleton<ProjectUGameStateMachine>.Instance._0024opb() == ProjectUGameStateMachine.E_GAMESTATE.E_ENTRY)
 		{
 			return;
 		}
@@ -815,16 +815,16 @@ public class ResourceManager : ITickable
 				string vaildAssetBundleDownLoadUrl = Singleton<ServerSettingManager>.Instance.VaildAssetBundleDownLoadUrl;
 				Debug.Log("TickVersionUpdate UpdateAssetBundleDownLoadUrl: " + vaildAssetBundleDownLoadUrl);
 				SetDownloadBundleUrl(vaildAssetBundleDownLoadUrl);
-				StartCheckBundleDataVersion((bool flag, bool flag2) =>
+				StartCheckBundleDataVersion((bool p1, bool p2) =>
 				{
-					if ((!flag & flag2) && EventOnBundleDataVersionMisMatch != null)
+					if ((!p1 & p2) && EventOnBundleDataVersionMisMatch != null)
 					{
 						EventOnBundleDataVersionMisMatch();
 					}
 				});
-				StartCheckHybridClrVersion((bool flag) =>
+				StartCheckHybridClrVersion((bool p1) =>
 				{
-					if (!flag)
+					if (!p1)
 					{
 						EventOnBundleDataVersionMisMatch?.Invoke();
 					}
@@ -833,35 +833,35 @@ public class ResourceManager : ITickable
 		}
 	}
 
-	public void StartCheckBundleDataVersion(Action<bool, bool> _1)
+	public void StartCheckBundleDataVersion(Action<bool, bool> p1)
 	{
 		m_corutineHelper.StartCorutine(CheckBundleDataVersionFromUrl((bool flag, int num, bool flag2, uint num2, bool arg) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1(!flag || flag2, arg);
+				p1(!flag || flag2, arg);
 			}
 		}, m_checkVersionUpdateInRuningUrl));
 	}
 
-	private void StartCheckHybridClrVersion(Action<bool> _1)
+	private void StartCheckHybridClrVersion(Action<bool> p1)
 	{
 		if (m_disableAssetBundle || m_disableAssetBundleDownload)
 		{
-			_1?.Invoke(obj: true);
+			p1?.Invoke(obj: true);
 			return;
 		}
 		Debug.Log("StartCheckHybridClrVersion");
 		m_corutineHelper.StartCorutine(LoaderUtil.StartCheckHybridClrVersion((bool flag, bool flag2) =>
 		{
 			Debug.Log($"StartCheckHybridClrVersion result:{flag} {flag2}");
-			_1?.Invoke(!flag | flag2);
+			p1?.Invoke(!flag | flag2);
 		}));
 	}
 
-	public void SetCheckVersionUpdateInRuningUrl(string _1)
+	public void SetCheckVersionUpdateInRuningUrl(string p1)
 	{
-		m_checkVersionUpdateInRuningUrl = _1;
+		m_checkVersionUpdateInRuningUrl = p1;
 	}
 
 	protected void TickMemUseage()
@@ -941,34 +941,34 @@ public class ResourceManager : ITickable
 		}
 	}
 
-	public bool UnloadUnusedResourceAll(Action _1 = null, HashSet<string> _1 = null)
+	public bool UnloadUnusedResourceAll(Action p1 = null, HashSet<string> p2 = null)
 	{
 		if (m_loadingOpCount != 0)
 		{
 			Debug.LogWarning("UnloadUnusedResourceAll fail, m_loadingOpCount != 0" + m_loadingOpCount);
 			m_needUnloadUnusedAssets = true;
-			_1?.Invoke();
+			p1?.Invoke();
 			return false;
 		}
-		ClearAllReserve(_1);
+		ClearAllReserve(p2);
 		GC.Collect();
 		UnloadUnusedAssets();
 		m_needUnloadAllUnusedBundles = true;
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_eventOnUnloadUnusedResourceAllCompleted += _1;
+			m_eventOnUnloadUnusedResourceAllCompleted += p1;
 		}
 		return true;
 	}
 
-	public void UnloadAsset(UnityEngine.Object _1)
+	public void UnloadAsset(UnityEngine.Object p1)
 	{
-		Resources.UnloadAsset(_1);
+		Resources.UnloadAsset(p1);
 	}
 
-	public void UnloadAllBundle(string _1)
+	public void UnloadAllBundle(string p1)
 	{
-		Debug.Log("[ResourceManager] UnloadAllBundle Source: " + _1);
+		Debug.Log("[ResourceManager] UnloadAllBundle Source: " + p1);
 		mTempRemoveCacheBundleList.Clear();
 		foreach (KeyValuePair<string, BundleCacheItem> item in m_bundleCacheDict)
 		{
@@ -1020,13 +1020,13 @@ public class ResourceManager : ITickable
 		}
 	}
 
-	private bool CheckResident(BundleCacheItem _1)
+	private bool CheckResident(BundleCacheItem p1)
 	{
-		if (_1.m_bundleData != null)
+		if (p1.m_bundleData != null)
 		{
-			if (_1.m_bundleData.m_bundleType != BundleData.E_LOAD_TYPE.E_LOADRESIDENT)
+			if (p1.m_bundleData.m_bundleType != BundleData.E_LOAD_TYPE.E_LOADRESIDENT)
 			{
-				return _1.m_bundleData.m_bundleType == BundleData.E_LOAD_TYPE.E_RESIDENT;
+				return p1.m_bundleData.m_bundleType == BundleData.E_LOAD_TYPE.E_RESIDENT;
 			}
 			return true;
 		}
@@ -1049,11 +1049,11 @@ public class ResourceManager : ITickable
 		m_assetsCacheToRemove.Clear();
 	}
 
-	public IEnumerator UnloadUnusedAssetDirect(string _1 = "")
+	public IEnumerator UnloadUnusedAssetDirect(string p1 = "")
 	{
 		CleanUnusedAssetsCache();
 		yield return null;
-		UnloadAllBundle(_1);
+		UnloadAllBundle(p1);
 		yield return null;
 		GC.Collect();
 		yield return null;
@@ -1081,7 +1081,7 @@ public class ResourceManager : ITickable
 		Resources.UnloadUnusedAssets();
 	}
 
-	public IEnumerator ReleaseMemoryCoroutine(Action _1 = null)
+	public IEnumerator ReleaseMemoryCoroutine(Action p1 = null)
 	{
 		PrintGCMemoryInfo("[ResourceManager]Before release memory: ");
 		PrintAssetsCacheInfo("Before release");
@@ -1095,43 +1095,43 @@ public class ResourceManager : ITickable
 		GC.Collect();
 		PrintGCMemoryInfo("[ResourceManager]After release: ");
 		yield return null;
-		_1?.Invoke();
+		p1?.Invoke();
 	}
 
-	public IEnumerator ReleaseMemoryCoroutineTimeout(float _1)
+	public IEnumerator ReleaseMemoryCoroutineTimeout(float p1)
 	{
 		bool isEnd = false;
-		Action action = () =>
+		Action p2 = () =>
 		{
 			isEnd = true;
 		};
-		m_corutineHelper.StartCorutine(ReleaseMemoryCoroutine(action));
+		m_corutineHelper.StartCorutine(ReleaseMemoryCoroutine(p2));
 		float startTime = Time.realtimeSinceStartup;
-		while (!isEnd && Time.realtimeSinceStartup - startTime < _1)
+		while (!isEnd && Time.realtimeSinceStartup - startTime < p1)
 		{
 			yield return null;
 		}
 	}
 
-	public void ReleaseMemoryAsync(Action _1 = null)
+	public void ReleaseMemoryAsync(Action p1 = null)
 	{
-		m_corutineHelper.StartCorutine(ReleaseMemoryCoroutine(_1));
+		m_corutineHelper.StartCorutine(ReleaseMemoryCoroutine(p1));
 	}
 
-	private void PrintAssetsCacheInfo(string _1 = "")
+	private void PrintAssetsCacheInfo(string p1 = "")
 	{
-		Debug.Log($"[AssetCache]{_1} Count={m_assetsCacheDict.Count}");
+		Debug.Log($"[AssetCache]{p1} Count={m_assetsCacheDict.Count}");
 	}
 
-	private void PrintGCMemoryInfo(string _1)
+	private void PrintGCMemoryInfo(string p1)
 	{
 		long totalMemory = GC.GetTotalMemory(forceFullCollection: false);
 		float num = 1f * (float)totalMemory / 1048576f;
 		float num2 = num / 1024f;
-		Debug.Log(_1 + " " + $"GCtotalMemory={num:F2}M({num2:F2}G)");
+		Debug.Log(p1 + " " + $"GCtotalMemory={num:F2}M({num2:F2}G)");
 	}
 
-	protected string GetDownloadBundleUrl(string _1)
+	protected string GetDownloadBundleUrl(string p1)
 	{
 		if (m_downloadUrlRootWithPlatform == null)
 		{
@@ -1144,35 +1144,35 @@ public class ResourceManager : ITickable
 				m_downloadUrlRootWithPlatform = $"{m_bundleDownloadUrlRoot}/{m_downloadBundleUrlPrefix}/{Util.GetCurrentTargetPlatform()}";
 			}
 		}
-		return $"{m_downloadUrlRootWithPlatform}/{_1}";
+		return $"{m_downloadUrlRootWithPlatform}/{p1}";
 	}
 
-	protected string GetStreamingAssetBundleUrl(string _1)
+	protected string GetStreamingAssetBundleUrl(string p1)
 	{
-		return $"file://{PathHelper.StreamingAssetsBundlePath}/{_1}";
+		return $"file://{PathHelper.StreamingAssetsBundlePath}/{p1}";
 	}
 
-	protected string GetStreamingAssetBundlePath(string _1)
+	protected string GetStreamingAssetBundlePath(string p1)
 	{
-		return $"{PathHelper.StreamingAssetsBundlePath}/{_1}";
+		return $"{PathHelper.StreamingAssetsBundlePath}/{p1}";
 	}
 
-	protected string GetBundleLoadingUrl(string _1)
+	protected string GetBundleLoadingUrl(string p1)
 	{
 		if (m_disableAssetBundleDownload)
 		{
-			return GetStreamingAssetBundleUrl(_1);
+			return GetStreamingAssetBundleUrl(p1);
 		}
-		return GetDownloadBundleUrl(_1);
+		return GetDownloadBundleUrl(p1);
 	}
 
-	protected bool IsBundleNeedLoadFromStreamingAssetFile(string _1, int _1)
+	protected bool IsBundleNeedLoadFromStreamingAssetFile(string p1, int p2)
 	{
 		if (m_disableAssetBundleDownload)
 		{
 			return true;
 		}
-		BundleData.SingleBundleData streamingAssetsBundleDataItem = m_streamingAssetsBundleDataHelper.GetBundleDataByName(_1);
+		BundleData.SingleBundleData streamingAssetsBundleDataItem = m_streamingAssetsBundleDataHelper.GetBundleDataByName(p1);
 		if (streamingAssetsBundleDataItem == null)
 		{
 			return false;
@@ -1181,7 +1181,7 @@ public class ResourceManager : ITickable
 		{
 			return false;
 		}
-		if (streamingAssetsBundleDataItem.m_version != _1)
+		if (streamingAssetsBundleDataItem.m_version != p2)
 		{
 			return false;
 		}
@@ -1192,9 +1192,9 @@ public class ResourceManager : ITickable
 		return true;
 	}
 
-	protected IEnumerator LoadBundleFromCacheOrDownload(string _1, int _1, uint _1, Action<AssetBundle> _1)
+	protected IEnumerator LoadBundleFromCacheOrDownload(string p1, int p2, uint p3, Action<AssetBundle> p4)
 	{
-		WWW www = WWW.LoadFromCacheOrDownload(_1, _1, _1);
+		WWW www = WWW.LoadFromCacheOrDownload(p1, p2, p3);
 		while (!www.isDone && string.IsNullOrEmpty(www.error))
 		{
 			yield return null;
@@ -1202,11 +1202,11 @@ public class ResourceManager : ITickable
 		if (!string.IsNullOrEmpty(www.error))
 		{
 			Debug.LogError(www.error);
-			_1(null);
+			p4(null);
 		}
 		else
 		{
-			_1(www.assetBundle);
+			p4(www.assetBundle);
 		}
 	}
 
@@ -1215,35 +1215,35 @@ public class ResourceManager : ITickable
 		return m_loadedAssetPathSet;
 	}
 
-	public void SetDownloadBundleUrlPrefix(string _1)
+	public void SetDownloadBundleUrlPrefix(string p1)
 	{
-		m_downloadBundleUrlPrefix = _1;
+		m_downloadBundleUrlPrefix = p1;
 	}
 
-	public void SetDownloadBundleUrl(string _1)
+	public void SetDownloadBundleUrl(string p1)
 	{
-		if (!m_ignoreServerDownloadBundleUrl && !string.IsNullOrEmpty(_1) && m_bundleDownloadUrlRoot != _1)
+		if (!m_ignoreServerDownloadBundleUrl && !string.IsNullOrEmpty(p1) && m_bundleDownloadUrlRoot != p1)
 		{
-			m_bundleDownloadUrlRoot = _1;
+			m_bundleDownloadUrlRoot = p1;
 			m_downloadUrlRootWithPlatform = null;
 		}
 	}
 
-	protected IEnumerator LoadAssetFromBundle(string _1, Action<string, UnityEngine.Object[], BundleCacheItem> _1, bool _1 = false, bool _1 = false)
+	protected IEnumerator LoadAssetFromBundle(string p1, Action<string, UnityEngine.Object[], BundleCacheItem> p2, bool p3 = false, bool p4 = false)
 	{
-		BundleData.SingleBundleData bundleData = GetBundleDataByAssetPath(_1);
+		BundleData.SingleBundleData bundleData = GetBundleDataByAssetPath(p1);
 		if (bundleData == null)
 		{
 			Debug.Log("LoadAssetFromBundle::bundleData == null, 堆栈: " + StackTraceUtility.ExtractStackTrace());
-			Debug.LogError($"LoadAssetFromBundle bundleData=null {_1}");
-			_1(_1, null, null);
+			Debug.LogError($"LoadAssetFromBundle bundleData=null {p1}");
+			p2(p1, null, null);
 			yield break;
 		}
 		AssetBundle bundle = null;
 		BundleCacheItem bundleCacheItem = GetAssetBundleFromCache(bundleData.m_bundleName);
 		if (bundleCacheItem == null)
 		{
-			IEnumerator iter = LoadBundle(bundleData, _1, (AssetBundle assetBundle, BundleCacheItem bundleCacheItem2) =>
+			IEnumerator iter = LoadBundle(bundleData, p4, (AssetBundle assetBundle, BundleCacheItem bundleCacheItem2) =>
 			{
 				bundle = assetBundle;
 				bundleCacheItem = bundleCacheItem2;
@@ -1254,7 +1254,7 @@ public class ResourceManager : ITickable
 			}
 			if (bundle == null)
 			{
-				if (!_1)
+				if (!p3)
 				{
 					Debug.LogError($"LoadAssetFromBundle LoadBundle fail {bundleData.m_bundleName}");
 				}
@@ -1262,7 +1262,7 @@ public class ResourceManager : ITickable
 				{
 					Debug.Log($"LoadAssetFromBundle LoadBundle fail {bundleData.m_bundleName}");
 				}
-				_1(_1, null, null);
+				p2(p1, null, null);
 				yield break;
 			}
 		}
@@ -1270,9 +1270,9 @@ public class ResourceManager : ITickable
 		{
 			bundle = bundleCacheItem.m_bundle;
 		}
-		string assetName = GetAssetNameByPath(_1);
+		string assetName = GetAssetNameByPath(p1);
 		UnityEngine.Object[] array;
-		if (_1)
+		if (p4)
 		{
 			AssetBundleRequest assetReqIter = bundle.LoadAssetWithSubAssetsAsync(assetName);
 			while (!assetReqIter.isDone)
@@ -1287,7 +1287,7 @@ public class ResourceManager : ITickable
 		}
 		if (array == null || array.Length == 0)
 		{
-			if (!_1)
+			if (!p3)
 			{
 				Debug.LogError($"LoadAssetFromBundle bundle.LoadAsset fail {assetName} {bundleData.m_bundleName}");
 			}
@@ -1295,32 +1295,32 @@ public class ResourceManager : ITickable
 			{
 				Debug.Log($"LoadAssetFromBundle bundle.LoadAsset fail {assetName} {bundleData.m_bundleName}");
 			}
-			_1(_1, null, null);
+			p2(p1, null, null);
 		}
 		else
 		{
-			_1(_1, array, bundleCacheItem);
+			p2(p1, array, bundleCacheItem);
 		}
 	}
 
-	protected IEnumerator LoadBundle4UnityScene(string _1, Action<string, BundleCacheItem> _1, bool _1, bool _1)
+	protected IEnumerator LoadBundle4UnityScene(string p1, Action<string, BundleCacheItem> p2, bool p3, bool p4)
 	{
-		BundleData.SingleBundleData bundleData = GetBundleDataByAssetPath(_1);
+		BundleData.SingleBundleData bundleData = GetBundleDataByAssetPath(p1);
 		if (bundleData == null)
 		{
-			Debug.LogError($"LoadBundle4UnityScene bundleData=null {_1}");
-			_1(_1, null);
+			Debug.LogError($"LoadBundle4UnityScene bundleData=null {p1}");
+			p2(p1, null);
 			yield break;
 		}
 		if (m_collectResourceLogOpen)
 		{
-			Debug.Log($"collection res path = {_1}, bundle={bundleData.m_bundleName}");
+			Debug.Log($"collection res path = {p1}, bundle={bundleData.m_bundleName}");
 		}
 		AssetBundle bundle = null;
 		BundleCacheItem bundleCacheItem = GetAssetBundleFromCache(bundleData.m_bundleName);
 		if (bundleCacheItem == null)
 		{
-			IEnumerator iter = LoadBundleEx(bundleData, _1, (AssetBundle assetBundle, BundleCacheItem bundleCacheItem2) =>
+			IEnumerator iter = LoadBundleEx(bundleData, p4, (AssetBundle assetBundle, BundleCacheItem bundleCacheItem2) =>
 			{
 				bundle = assetBundle;
 				bundleCacheItem = bundleCacheItem2;
@@ -1331,7 +1331,7 @@ public class ResourceManager : ITickable
 			}
 			if (bundle == null)
 			{
-				if (!_1)
+				if (!p3)
 				{
 					Debug.LogError($"LoadBundle4UnityScene LoadBundle fail {bundleData.m_bundleName}");
 				}
@@ -1339,52 +1339,52 @@ public class ResourceManager : ITickable
 				{
 					Debug.Log($"LoadBundle4UnityScene LoadBundle fail {bundleData.m_bundleName}");
 				}
-				_1(_1, null);
+				p2(p1, null);
 				yield break;
 			}
 		}
-		_1(_1, bundleCacheItem);
+		p2(p1, bundleCacheItem);
 	}
 
 	[Obsolete("Please Use LoadBundleEx")]
-	protected IEnumerator LoadBundle(BundleData.SingleBundleData _1, bool _1, Action<AssetBundle, BundleCacheItem> _1)
+	protected IEnumerator LoadBundle(BundleData.SingleBundleData p1, bool p2, Action<AssetBundle, BundleCacheItem> p3)
 	{
-		BundleCacheItem bundleCatchItem = GetAssetBundleFromCache(_1.m_bundleName);
+		BundleCacheItem bundleCatchItem = GetAssetBundleFromCache(p1.m_bundleName);
 		if (bundleCatchItem != null)
 		{
-			_1(bundleCatchItem.m_bundle, bundleCatchItem);
+			p3(bundleCatchItem.m_bundle, bundleCatchItem);
 			yield break;
 		}
-		Debug.Log($"LoadBundle start {_1.m_bundleName} {_1.m_version}");
-		if (RegBundleLoadingCtx(_1.m_bundleName, out var bundleLoadingCtx))
+		Debug.Log($"LoadBundle start {p1.m_bundleName} {p1.m_version}");
+		if (RegBundleLoadingCtx(p1.m_bundleName, out var bundleLoadingCtx))
 		{
-			Debug.Log($"LoadBundle start wait for LoadingCtx {_1.m_bundleName}");
+			Debug.Log($"LoadBundle start wait for LoadingCtx {p1.m_bundleName}");
 			float startWaitTime = Time.time;
 			while (!bundleLoadingCtx.m_isEnd)
 			{
 				if (Time.time > startWaitTime + 20f)
 				{
 					Debug.LogError("LoadBundle Waiting LoadingCtx {0} time out! May exist bundle circulate reference!", bundleLoadingCtx.m_bundleName);
-					_1(null, null);
+					p3(null, null);
 					yield break;
 				}
 				yield return null;
 			}
-			_1(bundleLoadingCtx.m_bundle, GetAssetBundleFromCache(_1.m_bundleName));
+			p3(bundleLoadingCtx.m_bundle, GetAssetBundleFromCache(p1.m_bundleName));
 			UnregBundleLoadingCtx(bundleLoadingCtx);
 			yield break;
 		}
-		string[] directDependencies = m_assetBundleManifest.GetDirectDependencies(_1.m_bundleName);
+		string[] directDependencies = m_assetBundleManifest.GetDirectDependencies(p1.m_bundleName);
 		List<BundleCacheItem> dependBundleCacheList = null;
 		if (directDependencies != null && directDependencies.Length != 0)
 		{
-			Debug.LogWarning("LoadBundle load dependence bundles for " + _1.m_bundleName);
+			Debug.LogWarning("LoadBundle load dependence bundles for " + p1.m_bundleName);
 			string[] array = directDependencies;
-			foreach (string text in array)
+			foreach (string p4 in array)
 			{
 				AssetBundle dependBundle = null;
 				BundleCacheItem dependCacheItem = null;
-				IEnumerator iter = LoadBundle(text, _1, (AssetBundle assetBundle, BundleCacheItem bundleCacheItem) =>
+				IEnumerator iter = LoadBundle(p4, p2, (AssetBundle assetBundle, BundleCacheItem bundleCacheItem) =>
 				{
 					dependBundle = assetBundle;
 					dependCacheItem = bundleCacheItem;
@@ -1403,9 +1403,9 @@ public class ResourceManager : ITickable
 				}
 			}
 		}
-		bool isNewTouchedBundle = AddBundle2TouchedBundleSet(_1.m_bundleName);
+		bool isNewTouchedBundle = AddBundle2TouchedBundleSet(p1.m_bundleName);
 		AssetBundle loadedBundle = null;
-		IEnumerator lbIter = LoadBundleFromWWWOrStreamingImpl(_1, _1, _1: true, (AssetBundle assetBundle) =>
+		IEnumerator lbIter = LoadBundleFromWWWOrStreamingImpl(p1, p2, p3: true, (AssetBundle assetBundle) =>
 		{
 			loadedBundle = assetBundle;
 		});
@@ -1416,13 +1416,13 @@ public class ResourceManager : ITickable
 		if (loadedBundle == null)
 		{
 			bundleLoadingCtx.m_isEnd = true;
-			_1(null, null);
+			p3(null, null);
 			UnregBundleLoadingCtx(bundleLoadingCtx);
 			yield break;
 		}
 		bundleLoadingCtx.m_isEnd = true;
 		bundleLoadingCtx.m_bundle = loadedBundle;
-		bundleCatchItem = PushAssetBundleToCache(_1, loadedBundle);
+		bundleCatchItem = PushAssetBundleToCache(p1, loadedBundle);
 		bundleCatchItem.m_dependBundleCacheList = dependBundleCacheList;
 		if (dependBundleCacheList != null)
 		{
@@ -1431,32 +1431,32 @@ public class ResourceManager : ITickable
 				item.AddRefrence();
 			}
 		}
-		if (isNewTouchedBundle && _1.m_isResaveFileBundle)
+		if (isNewTouchedBundle && p1.m_isResaveFileBundle)
 		{
 			yield return DealWithResaveFileInBundle(loadedBundle, m_bundleDataHelper);
 		}
 		UnregBundleLoadingCtx(bundleLoadingCtx);
-		_1(loadedBundle, bundleCatchItem);
+		p3(loadedBundle, bundleCatchItem);
 	}
 
-	protected IEnumerator LoadBundle(string _1, bool _1, Action<AssetBundle, BundleCacheItem> _1, bool _1 = false)
+	protected IEnumerator LoadBundle(string p1, bool p2, Action<AssetBundle, BundleCacheItem> p3, bool p4 = false)
 	{
-		BundleData.SingleBundleData bundleDataByName = m_bundleDataHelper.GetBundleDataByName(_1);
+		BundleData.SingleBundleData bundleDataByName = m_bundleDataHelper.GetBundleDataByName(p1);
 		if (bundleDataByName == null)
 		{
-			if (!_1)
+			if (!p4)
 			{
-				Debug.LogError($"LoadBundle fail {_1}");
+				Debug.LogError($"LoadBundle fail {p1}");
 			}
 			else
 			{
-				Debug.Log($"LoadBundle fail {_1}");
+				Debug.Log($"LoadBundle fail {p1}");
 			}
-			_1(null, null);
+			p3(null, null);
 		}
 		else
 		{
-			IEnumerator iter = LoadBundle(bundleDataByName, _1, _1);
+			IEnumerator iter = LoadBundle(bundleDataByName, p2, p3);
 			while (iter.MoveNext())
 			{
 				yield return null;
@@ -1464,12 +1464,12 @@ public class ResourceManager : ITickable
 		}
 	}
 
-	protected IEnumerator LoadBundleFromWWWOrStreamingImpl(BundleData.SingleBundleData _1, bool _1, bool _1, Action<AssetBundle> _1)
+	protected IEnumerator LoadBundleFromWWWOrStreamingImpl(BundleData.SingleBundleData p1, bool p2, bool p3, Action<AssetBundle> p4)
 	{
-		string bundleNameByCurrLocalization = GetBundleNameByCurrLocalization(_1);
+		string bundleNameByCurrLocalization = GetBundleNameByCurrLocalization(p1);
 		BundleData.SingleBundleData realBundleData = m_bundleDataHelper.GetBundleDataByName(bundleNameByCurrLocalization);
 		BundleLoadingCtx value = null;
-		uint crc = ((!_1) ? realBundleData.m_bundleCRC : 0u);
+		uint crc = ((!p3) ? realBundleData.m_bundleCRC : 0u);
 		if (IsBundleNeedLoadFromStreamingAssetFile(realBundleData.m_bundleName, realBundleData.m_version))
 		{
 			string path;
@@ -1487,10 +1487,10 @@ public class ResourceManager : ITickable
 			}
 			AddToLoadedBundle(path);
 			AssetBundle assetBundle;
-			if (_1)
+			if (p2)
 			{
-				AssetBundleCreateRequest req = AssetBundle.LoadFromFileAsync(path, 0u, (ulong)_1.m_fileHeaderOffset);
-				if (m_bundleLoadingCtxDict.TryGetValue(_1.m_bundleName, out value))
+				AssetBundleCreateRequest req = AssetBundle.LoadFromFileAsync(path, 0u, (ulong)p1.m_fileHeaderOffset);
+				if (m_bundleLoadingCtxDict.TryGetValue(p1.m_bundleName, out value))
 				{
 					value.m_assetBundleCreateRequest = req;
 				}
@@ -1501,24 +1501,24 @@ public class ResourceManager : ITickable
 				if (req.assetBundle == null)
 				{
 					Debug.LogError("LoadBundleFromWWWOrStreamingImpl LoadFromFileAsync  fail {0} {1}", path, crc);
-					_1(null);
+					p4(null);
 					yield break;
 				}
 				assetBundle = req.assetBundle;
 			}
 			else
 			{
-				assetBundle = AssetBundle.LoadFromFile(path, 0u, (ulong)_1.m_fileHeaderOffset);
+				assetBundle = AssetBundle.LoadFromFile(path, 0u, (ulong)p1.m_fileHeaderOffset);
 			}
 			if (assetBundle != null)
 			{
-				_1(assetBundle);
+				p4(assetBundle);
 				yield break;
 			}
 		}
 		string url = GetBundleLoadingUrl(realBundleData.m_bundleName);
 		WWW www = WWW.LoadFromCacheOrDownload(url, realBundleData.m_version, crc);
-		if (m_bundleLoadingCtxDict.TryGetValue(_1.m_bundleName, out value))
+		if (m_bundleLoadingCtxDict.TryGetValue(p1.m_bundleName, out value))
 		{
 			value.m_www = www;
 		}
@@ -1529,42 +1529,42 @@ public class ResourceManager : ITickable
 		if (!string.IsNullOrEmpty(www.error))
 		{
 			Debug.LogError(www.error);
-			_1(null);
+			p4(null);
 		}
 		else if (!www.isDone || www.assetBundle == null)
 		{
 			Debug.LogError($"LoadBundleFromWWWOrStreamingImpl: error={www.error}, url={url}, ver={realBundleData.m_version}");
-			_1(null);
+			p4(null);
 		}
 		else
 		{
 			AssetBundle assetBundle = www.assetBundle;
-			_1(assetBundle);
+			p4(assetBundle);
 		}
 	}
 
-	protected string GetBundleNameByCurrLocalization(BundleData.SingleBundleData _1)
+	protected string GetBundleNameByCurrLocalization(BundleData.SingleBundleData p1)
 	{
-		if (string.IsNullOrEmpty(_1.m_localizationKey))
+		if (string.IsNullOrEmpty(p1.m_localizationKey))
 		{
-			return _1.m_bundleName;
+			return p1.m_bundleName;
 		}
-		int num = _1.m_bundleName.LastIndexOf(".", StringComparison.Ordinal);
+		int num = p1.m_bundleName.LastIndexOf(".", StringComparison.Ordinal);
 		if (num == -1)
 		{
-			Debug.LogWarning($"GetBundleNameByCurrLocalization error: bundle {_1.m_bundleName} has no localization extension");
-			return _1.m_bundleName;
+			Debug.LogWarning($"GetBundleNameByCurrLocalization error: bundle {p1.m_bundleName} has no localization extension");
+			return p1.m_bundleName;
 		}
-		return $"{_1.m_bundleName.Substring(0, num + 1)}{m_currLocalization.ToLower()}";
+		return $"{p1.m_bundleName.Substring(0, num + 1)}{m_currLocalization.ToLower()}";
 	}
 
-	public bool MakeAssetBundleDontUnload(string _1)
+	public bool MakeAssetBundleDontUnload(string p1)
 	{
 		if (m_disableAssetBundle)
 		{
 			return true;
 		}
-		BundleData.SingleBundleData bundleDataByAssetPath = GetBundleDataByAssetPath(_1);
+		BundleData.SingleBundleData bundleDataByAssetPath = GetBundleDataByAssetPath(p1);
 		if (bundleDataByAssetPath == null)
 		{
 			return false;
@@ -1578,7 +1578,7 @@ public class ResourceManager : ITickable
 		return true;
 	}
 
-	public void LoadResidentAssetBundle(bool _1 = true)
+	public void LoadResidentAssetBundle(bool p1 = true)
 	{
 		if (m_disableAssetBundle || !(m_bundleData != null))
 		{
@@ -1588,7 +1588,7 @@ public class ResourceManager : ITickable
 		{
 			if (bundle != null && bundle.m_bundleType == BundleData.E_LOAD_TYPE.E_RESIDENT)
 			{
-				IEnumerator enumerator2 = LoadBundleEx(bundle, _1: false, null);
+				IEnumerator enumerator2 = LoadBundleEx(bundle, p2: false, null);
 				while (enumerator2.MoveNext())
 				{
 				}
@@ -1596,9 +1596,9 @@ public class ResourceManager : ITickable
 		}
 	}
 
-	public void ShaderWarmup(string _1)
+	public void ShaderWarmup(string p1)
 	{
-		BundleCacheItem assetBundleFromCache = GetAssetBundleFromCache(_1);
+		BundleCacheItem assetBundleFromCache = GetAssetBundleFromCache(p1);
 		if (assetBundleFromCache != null)
 		{
 			ShaderVariantCollection[] array = assetBundleFromCache.m_bundle.LoadAllAssets<ShaderVariantCollection>();
@@ -1609,106 +1609,106 @@ public class ResourceManager : ITickable
 		}
 	}
 
-	protected BundleCacheItem GetAssetBundleFromCache(string _1)
+	protected BundleCacheItem GetAssetBundleFromCache(string p1)
 	{
-		if (m_bundleCacheDict.TryGetValue(_1, out var value))
+		if (m_bundleCacheDict.TryGetValue(p1, out var value))
 		{
 			if (m_enableDetailResourceManagerLog)
 			{
-				Debug.Log("GetAssetBundleFromCache ok " + _1);
+				Debug.Log("GetAssetBundleFromCache ok " + p1);
 			}
 		}
 		else if (m_enableDetailResourceManagerLog)
 		{
-			Debug.Log("GetAssetBundleFromCache null " + _1);
+			Debug.Log("GetAssetBundleFromCache null " + p1);
 		}
 		return value;
 	}
 
-	protected BundleCacheItem PushAssetBundleToCache(BundleData.SingleBundleData _1, AssetBundle _1)
+	protected BundleCacheItem PushAssetBundleToCache(BundleData.SingleBundleData p1, AssetBundle p2)
 	{
-		if (!m_bundleCacheDict.TryGetValue(_1.m_bundleName, out var value))
+		if (!m_bundleCacheDict.TryGetValue(p1.m_bundleName, out var value))
 		{
 			value = new BundleCacheItem();
-			value.m_bundleName = _1.m_bundleName;
-			value.m_bundle = _1;
+			value.m_bundleName = p1.m_bundleName;
+			value.m_bundle = p2;
 			value.m_hitCount = 0;
 			value.m_lastTouchTime = Timer.m_currTime;
 			value.m_timeOutTime = Timer.m_currTime.AddSeconds(BundleCacheItem.m_firstTimeOut);
-			value.m_bundleData = _1;
-			m_bundleCacheDict.set_Item(_1.m_bundleName, value);
+			value.m_bundleData = p1;
+			m_bundleCacheDict.set_Item(p1.m_bundleName, value);
 		}
 		return value;
 	}
 
-	protected void OnBundleCacheHit(BundleCacheItem _1)
+	protected void OnBundleCacheHit(BundleCacheItem p1)
 	{
-		if (_1.m_hitCount == 0 || !(_1.m_lastTouchTime.AddSeconds(BundleCacheItem.s_validedHitInterval) > Timer.m_currTime))
+		if (p1.m_hitCount == 0 || !(p1.m_lastTouchTime.AddSeconds(BundleCacheItem.s_validedHitInterval) > Timer.m_currTime))
 		{
-			_1.m_lastTouchTime = Timer.m_currTime;
-			_1.m_hitCount++;
-			switch (_1.m_hitCount)
+			p1.m_lastTouchTime = Timer.m_currTime;
+			p1.m_hitCount++;
+			switch (p1.m_hitCount)
 			{
 			case 1:
-				_1.m_timeOutTime = Timer.m_currTime.AddSeconds(BundleCacheItem.m_firstTimeOut);
+				p1.m_timeOutTime = Timer.m_currTime.AddSeconds(BundleCacheItem.m_firstTimeOut);
 				break;
 			case 2:
-				_1.m_timeOutTime = _1.m_timeOutTime.AddSeconds(BundleCacheItem.m_OnHitTimeOutDelay * 2);
+				p1.m_timeOutTime = p1.m_timeOutTime.AddSeconds(BundleCacheItem.m_OnHitTimeOutDelay * 2);
 				break;
 			case 3:
-				_1.m_timeOutTime = _1.m_timeOutTime.AddSeconds(BundleCacheItem.m_OnHitTimeOutDelay * 4);
+				p1.m_timeOutTime = p1.m_timeOutTime.AddSeconds(BundleCacheItem.m_OnHitTimeOutDelay * 4);
 				break;
 			default:
-				_1.m_timeOutTime = _1.m_timeOutTime.AddSeconds(BundleCacheItem.m_OnHitTimeOutDelay * 16);
+				p1.m_timeOutTime = p1.m_timeOutTime.AddSeconds(BundleCacheItem.m_OnHitTimeOutDelay * 16);
 				break;
 			}
 		}
 	}
 
-	protected bool RegBundleLoadingCtx(string _1, out BundleLoadingCtx _1)
+	protected bool RegBundleLoadingCtx(string p1, out BundleLoadingCtx p2)
 	{
-		if (!m_bundleLoadingCtxDict.TryGetValue(_1, out _1))
+		if (!m_bundleLoadingCtxDict.TryGetValue(p1, out p2))
 		{
-			_1 = new BundleLoadingCtx();
-			_1.m_bundleName = _1;
-			_1.m_ref = 1;
-			m_bundleLoadingCtxDict.set_Item(_1, _1);
+			p2 = new BundleLoadingCtx();
+			p2.m_bundleName = p1;
+			p2.m_ref = 1;
+			m_bundleLoadingCtxDict.set_Item(p1, p2);
 			return false;
 		}
-		_1.m_ref++;
+		p2.m_ref++;
 		return true;
 	}
 
-	protected void UnregBundleLoadingCtx(BundleLoadingCtx _1)
+	protected void UnregBundleLoadingCtx(BundleLoadingCtx p1)
 	{
-		_1.m_ref--;
-		if (_1.m_ref <= 0)
+		p1.m_ref--;
+		if (p1.m_ref <= 0)
 		{
-			m_bundleLoadingCtxDict.Remove(_1.m_bundleName);
+			m_bundleLoadingCtxDict.Remove(p1.m_bundleName);
 		}
 	}
 
-	protected BundleData.SingleBundleData GetBundleDataByAssetPath(string _1)
+	protected BundleData.SingleBundleData GetBundleDataByAssetPath(string p1)
 	{
 		if (m_bundleDataHelper == null)
 		{
 			return null;
 		}
-		return m_bundleDataHelper.GetBundleDataByAssetPath(_1);
+		return m_bundleDataHelper.GetBundleDataByAssetPath(p1);
 	}
 
-	protected BundleData.SingleBundleData GetResaveFileBundleDataByPath(string _1)
+	protected BundleData.SingleBundleData GetResaveFileBundleDataByPath(string p1)
 	{
 		if (m_bundleDataHelper == null)
 		{
 			return null;
 		}
-		return m_bundleDataHelper.GetResaveFileBundleDataByPath(_1);
+		return m_bundleDataHelper.GetResaveFileBundleDataByPath(p1);
 	}
 
-	protected string GetAssetNameByPath(string _1)
+	protected string GetAssetNameByPath(string p1)
 	{
-		return Path.GetFileNameWithoutExtension(_1);
+		return Path.GetFileNameWithoutExtension(p1);
 	}
 
 	protected void TickBundle()
@@ -1720,25 +1720,25 @@ public class ResourceManager : ITickable
 		if (!(m_nextTickBundleTime > Timer.m_currTime))
 		{
 			m_nextTickBundleTime = Timer.m_currTime.AddSeconds(15.0);
-			UnloadAllUnusedBundles(_1: true);
+			UnloadAllUnusedBundles(p1: true);
 		}
 	}
 
-	protected bool UnloadAllUnusedBundles(bool _1 = false)
+	protected bool UnloadAllUnusedBundles(bool p1 = false)
 	{
 		return true;
 	}
 
-	protected IEnumerator DealWithResaveFileInBundle(AssetBundle _1, BundleDataHelper _1)
+	protected IEnumerator DealWithResaveFileInBundle(AssetBundle p1, BundleDataHelper p2)
 	{
-		Debug.Log($"DealWithResaveFileInBundle bundle.name = {_1.name}");
-		BundleData.SingleBundleData bundleDataByName = _1.GetBundleDataByName(_1.name);
+		Debug.Log($"DealWithResaveFileInBundle bundle.name = {p1.name}");
+		BundleData.SingleBundleData bundleDataByName = p2.GetBundleDataByName(p1.name);
 		int dealedAssetSize = 0;
 		Debug.Log("DealWithResaveFileInBundle start resave file");
 		foreach (string asset in bundleDataByName.m_assetList)
 		{
 			Debug.Log($"DealWithResaveFileInBundle assetName: {asset} start");
-			ResaveFileSctipableObject resaveFileSctipableObject = _1.LoadAsset<ResaveFileSctipableObject>(asset);
+			ResaveFileSctipableObject resaveFileSctipableObject = p1.LoadAsset<ResaveFileSctipableObject>(asset);
 			Debug.Log($"DealWithResaveFileInBundle assetName: {asset} end");
 			string text = $"{Application.persistentDataPath}/{GameManager.Instance.GameClientSetting.ResourcesSetting.ResaveFileDestDir}/{resaveFileSctipableObject.m_fileSrcPath}";
 			text = text.Replace('\\', '/');
@@ -1765,9 +1765,9 @@ public class ResourceManager : ITickable
 		GC.Collect();
 	}
 
-	private string ConvertRelativePathFile2OrginalPathFile(string _1)
+	private string ConvertRelativePathFile2OrginalPathFile(string p1)
 	{
-		string text = Path.GetFileName(_1).Replace(".asset", "");
+		string text = Path.GetFileName(p1).Replace(".asset", "");
 		int startIndex = text.LastIndexOf("_");
 		string[] array = text.Remove(startIndex, 1).Insert(startIndex, ".").Split('_');
 		string text2 = string.Empty;
@@ -1776,23 +1776,23 @@ public class ResourceManager : ITickable
 		{
 			text2 = $"{text2}/{arg}";
 		}
-		string directoryName = Path.GetDirectoryName(_1);
+		string directoryName = Path.GetDirectoryName(p1);
 		return string.Format("{0}{1}", directoryName.Replace(GameManager.Instance.GameClientSetting.ResourcesSetting.ResaveAssetRoot + "/", ""), text2);
 	}
 
-	public string GetResaveRuntimePath(string _1, string _1)
+	public string GetResaveRuntimePath(string p1, string p2)
 	{
-		string text = ConvertRelativePathFile2OrginalPathFile(_1);
+		string text = ConvertRelativePathFile2OrginalPathFile(p2);
 		if (Application.isEditor && !GameManager.Instance.GameClientSetting.ResourcesSetting.LoadAssetFromBundleInEditor)
 		{
-			return $"{_1}/{text}";
+			return $"{p1}/{text}";
 		}
-		return $"{Application.persistentDataPath}/{GameManager.Instance.GameClientSetting.ResourcesSetting.ResaveFileDestDir}/{_1}/{text}";
+		return $"{Application.persistentDataPath}/{GameManager.Instance.GameClientSetting.ResourcesSetting.ResaveFileDestDir}/{p1}/{text}";
 	}
 
-	public string TryGetResaveFile(string _1, string _1)
+	public string TryGetResaveFile(string p1, string p2)
 	{
-		string resaveRuntimePath = GetResaveRuntimePath(_1, _1);
+		string resaveRuntimePath = GetResaveRuntimePath(p1, p2);
 		if (File.Exists(resaveRuntimePath))
 		{
 			return resaveRuntimePath;
@@ -1800,12 +1800,12 @@ public class ResourceManager : ITickable
 		return null;
 	}
 
-	public IEnumerator DownloadResaveFile(string _1, HashSet<string> _1, Action<string, bool> _1)
+	public IEnumerator DownloadResaveFile(string p1, HashSet<string> p2, Action<string, bool> p3)
 	{
 		bool ret = true;
-		foreach (string relativePath in _1)
+		foreach (string relativePath in p2)
 		{
-			if (TryGetResaveFile(_1, relativePath) != null)
+			if (TryGetResaveFile(p1, relativePath) != null)
 			{
 				continue;
 			}
@@ -1817,7 +1817,7 @@ public class ResourceManager : ITickable
 				continue;
 			}
 			AssetBundle bundle = null;
-			IEnumerator iter = LoadBundle(resaveFileBundleDataByPath, _1: false, (AssetBundle assetBundle, BundleCacheItem bundleCacheItem) =>
+			IEnumerator iter = LoadBundle(resaveFileBundleDataByPath, p2: false, (AssetBundle assetBundle, BundleCacheItem bundleCacheItem) =>
 			{
 				bundle = assetBundle;
 			});
@@ -1836,12 +1836,12 @@ public class ResourceManager : ITickable
 			}
 		}
 		UnloadAllUnusedBundles();
-		_1?.Invoke(_1, ret);
+		p3?.Invoke(p1, ret);
 	}
 
-	public void StartDownloadResaveFile(string _1, HashSet<string> _1, Action<string, bool> _1)
+	public void StartDownloadResaveFile(string p1, HashSet<string> p2, Action<string, bool> p3)
 	{
-		m_corutineHelper.StartCorutine(DownloadResaveFile(_1, _1, _1));
+		m_corutineHelper.StartCorutine(DownloadResaveFile(p1, p2, p3));
 	}
 
 	protected bool LoadTouchedBundleSet()
@@ -1850,7 +1850,7 @@ public class ResourceManager : ITickable
 		if (!File.Exists(filePersistentPath))
 		{
 			m_touchedBundleSet = new HashSet<string>();
-			SaveTouchedBundleSet(_1: true);
+			SaveTouchedBundleSet(p1: true);
 			return true;
 		}
 		try
@@ -1871,15 +1871,15 @@ public class ResourceManager : ITickable
 		{
 			Debug.LogError($"LoadTouchedBundleSet failed! error = {ex.Message}");
 			m_touchedBundleSet = new HashSet<string>();
-			SaveTouchedBundleSet(_1: true);
+			SaveTouchedBundleSet(p1: true);
 			return false;
 		}
 		return true;
 	}
 
-	public void SaveTouchedBundleSet(bool _1 = false)
+	public void SaveTouchedBundleSet(bool p1 = false)
 	{
-		if (m_touchedBundleSet == null || (!_1 && !m_touchedBundleSetDirty))
+		if (m_touchedBundleSet == null || (!p1 && !m_touchedBundleSetDirty))
 		{
 			return;
 		}
@@ -1904,13 +1904,13 @@ public class ResourceManager : ITickable
 		}
 	}
 
-	public bool AddBundle2TouchedBundleSet(string _1, bool _1 = true)
+	public bool AddBundle2TouchedBundleSet(string p1, bool p2 = true)
 	{
-		if (_1 && m_bundleDataHelper.GetBundleDataByName(_1) == null)
+		if (p2 && m_bundleDataHelper.GetBundleDataByName(p1) == null)
 		{
 			return false;
 		}
-		if (m_touchedBundleSet.Add(_1))
+		if (m_touchedBundleSet.Add(p1))
 		{
 			m_touchedBundleSetDirty = true;
 			return true;
@@ -1918,9 +1918,9 @@ public class ResourceManager : ITickable
 		return false;
 	}
 
-	public bool IsAssetInTouchedBundleSet(string _1)
+	public bool IsAssetInTouchedBundleSet(string p1)
 	{
-		BundleData.SingleBundleData bundleDataByAssetPath = m_bundleDataHelper.GetBundleDataByAssetPath(_1);
+		BundleData.SingleBundleData bundleDataByAssetPath = m_bundleDataHelper.GetBundleDataByAssetPath(p1);
 		if (bundleDataByAssetPath == null)
 		{
 			return false;
@@ -1928,18 +1928,18 @@ public class ResourceManager : ITickable
 		return m_touchedBundleSet.Contains(bundleDataByAssetPath.m_bundleName);
 	}
 
-	public void SetLoadPersistentFirst(bool _1)
+	public void SetLoadPersistentFirst(bool p1)
 	{
-		m_loadPersistentFirst = _1;
+		m_loadPersistentFirst = p1;
 	}
 
-	public void StartAssetBundleManifestLoading(Action<bool> _1)
+	public void StartAssetBundleManifestLoading(Action<bool> p1)
 	{
 		Debug.Log("ResourceManager.StartAssetBundleManifestLoading");
 		if (State != RMState.AssetBundlePreUpdateEnd && State != RMState.BundleDataLoadEnd)
 		{
 			Debug.LogError("StartAssetBundleManifestLoading in wrong state");
-			_1(obj: false);
+			p1(obj: false);
 			return;
 		}
 		State = RMState.AssetBundleManifestLoading;
@@ -1948,11 +1948,11 @@ public class ResourceManager : ITickable
 			Debug.Log("ResourceManager.StartAssetBundleManifestLoading skip");
 			State = RMState.AssetBundleManifestLoadEnd;
 			GameEntryResLoader.Destroy();
-			_1(obj: true);
+			p1(obj: true);
 		}
 		else
 		{
-			m_eventAssetBundleManifestLoading += _1;
+			m_eventAssetBundleManifestLoading += p1;
 			m_corutineHelper.StartCorutine(AssetBundleManifestLoadingWorker);
 		}
 	}
@@ -1961,13 +1961,13 @@ public class ResourceManager : ITickable
 	{
 		BundleData.SingleBundleData bundleDataByName = m_bundleDataHelper.GetBundleDataByName(GetAssetBundleManifestBundleName());
 		AssetBundle manifestBundle = null;
-		yield return LoadBundleFromWWWOrStreamingImpl(bundleDataByName, _1: false, _1: true, (AssetBundle assetBundle) =>
+		yield return LoadBundleFromWWWOrStreamingImpl(bundleDataByName, p2: false, p3: true, (AssetBundle p1) =>
 		{
-			manifestBundle = assetBundle;
+			manifestBundle = p1;
 		});
 		if (manifestBundle == null)
 		{
-			OnAssetBundleManifestLoadingWorkerEnd(_1: false);
+			OnAssetBundleManifestLoadingWorkerEnd(p1: false);
 			yield break;
 		}
 		Debug.Log("AssetBundleManifestLoadingWorker download AssetBundleManifest ok");
@@ -1975,25 +1975,25 @@ public class ResourceManager : ITickable
 		if (array.Length == 0)
 		{
 			Debug.LogError("BundleDataLoadingWorker can not find AssetBundleManifest in bundle ");
-			OnAssetBundleManifestLoadingWorkerEnd(_1: false);
+			OnAssetBundleManifestLoadingWorkerEnd(p1: false);
 			yield break;
 		}
 		m_assetBundleManifest = array[0];
 		Debug.Log("AssetBundleManifestLoadingWorker m_assetBundleManifest load ok");
 		manifestBundle.Unload(unloadAllLoadedObjects: false);
-		OnAssetBundleManifestLoadingWorkerEnd(_1: true);
+		OnAssetBundleManifestLoadingWorkerEnd(p1: true);
 	}
 
-	protected void OnAssetBundleManifestLoadingWorkerEnd(bool _1)
+	protected void OnAssetBundleManifestLoadingWorkerEnd(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			State = RMState.AssetBundleManifestLoadEnd;
 			GameEntryResLoader.Destroy();
 		}
 		if (m_eventAssetBundleManifestLoading != null)
 		{
-			m_eventAssetBundleManifestLoading(_1);
+			m_eventAssetBundleManifestLoading(p1);
 			m_eventAssetBundleManifestLoading = null;
 		}
 	}
@@ -2003,13 +2003,13 @@ public class ResourceManager : ITickable
 		return Util.GetCurrentTargetPlatform();
 	}
 
-	public void StartAssetBundlePreUpdateing(Action<bool> _1)
+	public void StartAssetBundlePreUpdateing(Action<bool> p1)
 	{
 		Debug.Log("ResourceManager.StartBundleDataLoading");
 		if (State != RMState.BundleDataLoadEnd)
 		{
 			Debug.LogError("StartAssetBundlePreUpdateing in wrong state");
-			_1(obj: false);
+			p1(obj: false);
 			return;
 		}
 		State = RMState.AssetBundlePreUpdateing;
@@ -2017,34 +2017,34 @@ public class ResourceManager : ITickable
 		{
 			Debug.Log("ResourceManager.StartAssetBundlePreUpdateing skip");
 			State = RMState.AssetBundlePreUpdateEnd;
-			_1(obj: true);
+			p1(obj: true);
 		}
 		else if (PlayerPrefs.GetInt("PreUpdateVersion4BundleData") == m_bundleData.m_version && m_lastPreUpdateBundleData == null && !IsForceCustomPreUpdate())
 		{
 			Debug.Log("StartAssetBundlePreUpdateing do not need");
 			State = RMState.AssetBundlePreUpdateEnd;
-			_1(obj: true);
+			p1(obj: true);
 		}
 		else
 		{
-			m_eventOnAssetBundleUpdateingEnd += _1;
+			m_eventOnAssetBundleUpdateingEnd += p1;
 			CalcPreUpdateBundleListByBundleData();
 			StartAssetBundleUpdateingWorkers(OnAssetBundlePreUpdateingWorkerEnd);
 		}
 	}
 
-	protected void StartAssetBundleUpdateingWorkers(Action<bool> _1, Action<BundleData.SingleBundleData> _1 = null)
+	protected void StartAssetBundleUpdateingWorkers(Action<bool> p1, Action<BundleData.SingleBundleData> p2 = null)
 	{
 		m_isAllUpdateWorkerSuccess = true;
 		m_assetBundleUpdateingDownloadedByte = 0L;
 		for (int i = 0; i < m_updateingWorkerCount; i++)
 		{
 			m_updateWorkerAliveCount++;
-			m_corutineHelper.StartCorutine(AssetBundleUpdateingWorker(_1, _1));
+			m_corutineHelper.StartCorutine(AssetBundleUpdateingWorker(p1, p2));
 		}
 	}
 
-	protected IEnumerator AssetBundleUpdateingWorker(Action<bool> _1, Action<BundleData.SingleBundleData> _1 = null)
+	protected IEnumerator AssetBundleUpdateingWorker(Action<bool> p1, Action<BundleData.SingleBundleData> p2 = null)
 	{
 		bool isDownloadSuccess;
 		do
@@ -2052,7 +2052,7 @@ public class ResourceManager : ITickable
 			BundleData.SingleBundleData singleBundleData = GetSingleBundleData4PreUpdate();
 			if (singleBundleData == null)
 			{
-				_1(obj: true);
+				p1(obj: true);
 				yield break;
 			}
 			string url = GetDownloadBundleUrl(singleBundleData.m_bundleName);
@@ -2097,19 +2097,19 @@ public class ResourceManager : ITickable
 				}
 				www.assetBundle.Unload(unloadAllLoadedObjects: true);
 				Debug.Log("AssetBundleUpdateingWorker download ok " + url);
-				_1?.Invoke(singleBundleData);
+				p2?.Invoke(singleBundleData);
 				isDownloadSuccess = true;
 				break;
 			}
 		}
 		while (isDownloadSuccess);
-		_1(obj: false);
+		p1(obj: false);
 	}
 
-	protected IEnumerator WaitForTimeSecond(float _1)
+	protected IEnumerator WaitForTimeSecond(float p1)
 	{
-		Debug.Log("WaitForTimeSecond: " + _1);
-		DateTime outTime = DateTime.Now.AddSeconds(_1);
+		Debug.Log("WaitForTimeSecond: " + p1);
+		DateTime outTime = DateTime.Now.AddSeconds(p1);
 		while (outTime > DateTime.Now)
 		{
 			yield return null;
@@ -2143,7 +2143,7 @@ public class ResourceManager : ITickable
 				m_updateingBundleList.Add(newBundleData);
 				continue;
 			}
-			BundleData.SingleBundleData singleBundleData = m_lazyUpdateBundles.Find((BundleData.SingleBundleData singleBundleData6) => singleBundleData6.m_bundleName == newBundleData.m_bundleName);
+			BundleData.SingleBundleData singleBundleData = m_lazyUpdateBundles.Find((BundleData.SingleBundleData p1) => p1.m_bundleName == newBundleData.m_bundleName);
 			if (!m_touchedBundleSet.Contains(newBundleData.m_bundleName) && singleBundleData == null)
 			{
 				Log($"CalcPreUpdateBundleListByBundleData: skip bundle:{newBundleData.m_bundleName} for lazyUpdate");
@@ -2249,10 +2249,10 @@ public class ResourceManager : ITickable
 		return singleBundleData;
 	}
 
-	protected void OnAssetBundlePreUpdateingWorkerEnd(bool _1)
+	protected void OnAssetBundlePreUpdateingWorkerEnd(bool p1)
 	{
 		m_updateWorkerAliveCount--;
-		if (!_1)
+		if (!p1)
 		{
 			m_isAllUpdateWorkerSuccess = false;
 		}
@@ -2296,22 +2296,22 @@ public class ResourceManager : ITickable
 		return m_assetBundleUpdateingTotalByte;
 	}
 
-	public void StartDownloadUntouchedAssets(HashSet<string> _1, Action<bool> _1)
+	public void StartDownloadUntouchedAssets(HashSet<string> p1, Action<bool> p2)
 	{
 		if (m_updateWorkerAliveCount != 0)
 		{
 			Debug.LogError("Still loading.Cannot Start download untouch asset!");
-			_1(obj: false);
+			p2(obj: false);
 			return;
 		}
 		if (State != RMState.AssetBundleManifestLoadEnd)
 		{
 			Debug.LogError("Resource Manager not ready.Cannot Start download untouch asset!");
-			_1(obj: false);
+			p2(obj: false);
 			return;
 		}
 		HashSet<BundleData.SingleBundleData> hashSet = new HashSet<BundleData.SingleBundleData>();
-		foreach (string item in _1)
+		foreach (string item in p1)
 		{
 			BundleData.SingleBundleData bundleDataByAssetPath = GetBundleDataByAssetPath(item);
 			if (bundleDataByAssetPath == null)
@@ -2325,7 +2325,7 @@ public class ResourceManager : ITickable
 		}
 		if (hashSet.Count == 0)
 		{
-			_1(obj: true);
+			p2(obj: true);
 		}
 		m_updateingBundleList.AddRange(hashSet);
 		m_assetBundleUpdateingTotalByte = 0L;
@@ -2333,17 +2333,17 @@ public class ResourceManager : ITickable
 		{
 			m_assetBundleUpdateingTotalByte += updateingBundle.m_size;
 		}
-		m_eventOnAssetBundleUpdateingEnd += _1;
+		m_eventOnAssetBundleUpdateingEnd += p2;
 		StartAssetBundleUpdateingWorkers(OnUntouchedAssetBundleUpdateingWorkerEnd, (BundleData.SingleBundleData singleBundleData) =>
 		{
 			AddBundle2TouchedBundleSet(singleBundleData.m_bundleName);
 		});
 	}
 
-	protected void OnUntouchedAssetBundleUpdateingWorkerEnd(bool _1)
+	protected void OnUntouchedAssetBundleUpdateingWorkerEnd(bool p1)
 	{
 		m_updateWorkerAliveCount--;
-		if (!_1)
+		if (!p1)
 		{
 			m_isAllUpdateWorkerSuccess = false;
 		}
@@ -2384,27 +2384,27 @@ public class ResourceManager : ITickable
 		return false;
 	}
 
-	protected bool IsBundleInCustomPreUpdateList(string _1)
+	protected bool IsBundleInCustomPreUpdateList(string p1)
 	{
 		if (m_customPreUpdateBundleList != null)
 		{
-			return m_customPreUpdateBundleList.Contains(_1);
+			return m_customPreUpdateBundleList.Contains(p1);
 		}
 		return false;
 	}
 
-	protected bool IsBundleInSkipPreUpdateList(string _1)
+	protected bool IsBundleInSkipPreUpdateList(string p1)
 	{
 		if (m_customSkipPreUpdateBundleList != null)
 		{
-			return m_customSkipPreUpdateBundleList.Contains(_1);
+			return m_customSkipPreUpdateBundleList.Contains(p1);
 		}
 		return false;
 	}
 
-	protected void Log(string _1)
+	protected void Log(string p1)
 	{
-		Debug.Log($"[Hot]{_1}");
+		Debug.Log($"[Hot]{p1}");
 	}
 
 	public bool CheckStreamingBundleDataBasicVersion()
@@ -2425,13 +2425,13 @@ public class ResourceManager : ITickable
 		return true;
 	}
 
-	public void StartBundleDataLoading(Action<StateErrorCode> _1)
+	public void StartBundleDataLoading(Action<StateErrorCode> p1)
 	{
 		Debug.Log("ResourceManager.StartBundleDataLoading");
 		if (State != RMState.StreamingAssetsFilesProcessEnd)
 		{
 			Debug.LogError("StartBundleDataLoading in wrong state");
-			_1(StateErrorCode.Fail);
+			p1(StateErrorCode.Fail);
 			return;
 		}
 		State = RMState.BundleDataLoading;
@@ -2439,11 +2439,11 @@ public class ResourceManager : ITickable
 		{
 			Debug.Log("ResourceManager.StartBundleDataLoading skip");
 			State = RMState.BundleDataLoadEnd;
-			_1(StateErrorCode.Success);
+			p1(StateErrorCode.Success);
 		}
 		else
 		{
-			EventOnBundleDataLoadingEnd += _1;
+			EventOnBundleDataLoadingEnd += p1;
 			m_corutineHelper.StartCorutine(BundleDataLoadingWorker);
 		}
 	}
@@ -2467,11 +2467,11 @@ public class ResourceManager : ITickable
 		{
 			int urlBundleDataVersion = 0;
 			bool checkComplete = false;
-			IEnumerator iter = CheckBundleDataVersionFromUrl((bool flag, int num, bool flag2, uint num2, bool flag3) =>
+			IEnumerator iter = CheckBundleDataVersionFromUrl((bool p1, int p2, bool p3, uint p4, bool p5) =>
 			{
-				checkComplete = flag;
-				urlBundleDataVersion = num;
-				urlBundleDataCRC = num2;
+				checkComplete = p1;
+				urlBundleDataVersion = p2;
+				urlBundleDataCRC = p4;
 			});
 			while (iter.MoveNext())
 			{
@@ -2497,9 +2497,9 @@ public class ResourceManager : ITickable
 			{
 				Debug.Log($"BundleDataLoadingWorker LoadFromCacheOrDownload for m_oldBundleData {bundleDataBundleUrl} {lastPreUpdateBundleDataVersion}");
 				AssetBundle assetBundle = null;
-				yield return LoadBundleFromCacheOrDownload(bundleDataBundleUrl, lastPreUpdateBundleDataVersion, 0u, (AssetBundle assetBundle3) =>
+				yield return LoadBundleFromCacheOrDownload(bundleDataBundleUrl, lastPreUpdateBundleDataVersion, 0u, (AssetBundle p1) =>
 				{
-					assetBundle = assetBundle3;
+					assetBundle = p1;
 				});
 				if (assetBundle == null)
 				{
@@ -2524,9 +2524,9 @@ public class ResourceManager : ITickable
 			}
 			Debug.Log($"BundleDataLoadingWorker LoadFromCacheOrDownload for new m_bundleData {bundleDataBundleUrl} {bundleDataVersion4Loading}");
 			AssetBundle assetBundle2 = null;
-			yield return LoadBundleFromCacheOrDownload(bundleDataBundleUrl, bundleDataVersion4Loading, urlBundleDataCRC, (AssetBundle assetBundle3) =>
+			yield return LoadBundleFromCacheOrDownload(bundleDataBundleUrl, bundleDataVersion4Loading, urlBundleDataCRC, (AssetBundle p1) =>
 			{
-				assetBundle2 = assetBundle3;
+				assetBundle2 = p1;
 			});
 			if (assetBundle2 == null)
 			{
@@ -2553,15 +2553,15 @@ public class ResourceManager : ITickable
 		OnBundleDataLoadingWorkerEnd(StateErrorCode.Success);
 	}
 
-	public IEnumerator CheckBundleDataVersionFromUrl(Action<bool, int, bool, uint, bool> _1, string _1 = null)
+	public IEnumerator CheckBundleDataVersionFromUrl(Action<bool, int, bool, uint, bool> p1, string p2 = null)
 	{
 		if (m_disableAssetBundle || m_disableAssetBundleDownload)
 		{
-			_1(_1: true, 0, _1: true, 0u, _1: true);
+			p1(p1: true, 0, p3: true, 0u, p5: true);
 			yield break;
 		}
 		int streamingAssetsBundleDataVersion = m_streamingAssetsBundleData.m_version;
-		string bundleDataVersionUrl = (string.IsNullOrEmpty(_1) ? GetDownloadBundleUrl(PathHelper.BundleDataVersionFileName) : _1);
+		string bundleDataVersionUrl = (string.IsNullOrEmpty(p2) ? GetDownloadBundleUrl(PathHelper.BundleDataVersionFileName) : p2);
 		Debug.Log("CheckBundleDataVersionFromUrl start download BundleDataVersion url = " + bundleDataVersionUrl);
 		WWW wwwBundleDataVersion = new WWW(CommonUtility.Url(bundleDataVersionUrl));
 		while (!wwwBundleDataVersion.isDone && string.IsNullOrEmpty(wwwBundleDataVersion.error))
@@ -2571,13 +2571,13 @@ public class ResourceManager : ITickable
 		if (!string.IsNullOrEmpty(wwwBundleDataVersion.error))
 		{
 			Debug.LogError(wwwBundleDataVersion.error);
-			_1(_1: false, 0, _1: false, 0u, _1: true);
+			p1(p1: false, 0, p3: false, 0u, p5: true);
 			yield break;
 		}
 		if (string.IsNullOrEmpty(wwwBundleDataVersion.text))
 		{
 			Debug.LogError("CheckBundleDataVersionFromUrl download BundleDataVersion  fail url = " + bundleDataVersionUrl);
-			_1(_1: false, 0, _1: false, 0u, _1: true);
+			p1(p1: false, 0, p3: false, 0u, p5: true);
 			yield break;
 		}
 		string[] array = wwwBundleDataVersion.text.Split(',');
@@ -2586,13 +2586,13 @@ public class ResourceManager : ITickable
 		int num3 = int.Parse((array.Length > 2) ? array[2] : "1");
 		m_urlBundleBasicVersion = ((array.Length > 3) ? int.Parse(array[3]) : m_urlBundleBasicVersion);
 		Debug.Log($"CheckBundleDataVersionFromUrl BundleDataVersion: New = {num}; Last = {m_currBundleDataVersion}, Install ={streamingAssetsBundleDataVersion}, NewCRC = {num2}");
-		_1(_1: true, num, num == m_currBundleDataVersion, num2, num3 == 1);
+		p1(p1: true, num, num == m_currBundleDataVersion, num2, num3 == 1);
 	}
 
-	private void OnBundleDataLoadingWorkerEnd(StateErrorCode _1)
+	private void OnBundleDataLoadingWorkerEnd(StateErrorCode p1)
 	{
 		Debug.Log("ResourceManager.OnBundleDataLoadingWorkerEnd");
-		if (_1 == StateErrorCode.Success)
+		if (p1 == StateErrorCode.Success)
 		{
 			State = RMState.BundleDataLoadEnd;
 			foreach (BundleData.SingleBundleData bundle in m_bundleData.m_bundleList)
@@ -2605,7 +2605,7 @@ public class ResourceManager : ITickable
 		}
 		if (EventOnBundleDataLoadingEnd != null)
 		{
-			EventOnBundleDataLoadingEnd(_1);
+			EventOnBundleDataLoadingEnd(p1);
 			EventOnBundleDataLoadingEnd = null;
 		}
 	}
@@ -2659,9 +2659,9 @@ public class ResourceManager : ITickable
 		return true;
 	}
 
-	private bool CheckFileExist(string _1)
+	private bool CheckFileExist(string p1)
 	{
-		return File.Exists($"{Application.persistentDataPath}/{_1}".Replace('\\', '/'));
+		return File.Exists($"{Application.persistentDataPath}/{p1}".Replace('\\', '/'));
 	}
 
 	private void CreateBundleCacheSignalFile()
@@ -2685,17 +2685,17 @@ public class ResourceManager : ITickable
 		PlayerPrefs.Save();
 	}
 
-	public IEnumerator ReserveAsset(string _1, Action<string, UnityEngine.Object> _1, bool _1 = false, int _1 = 0)
+	public IEnumerator ReserveAsset(string p1, Action<string, UnityEngine.Object> p2, bool p3 = false, int p4 = 0)
 	{
 		m_loadingOpCount++;
-		IEnumerator iter = LoadAsset(_1, (string text, UnityEngine.Object obj) =>
+		IEnumerator iter = LoadAsset(p1, (string text, UnityEngine.Object p5) =>
 		{
-			AddAsset2Reserve(_1, _1, obj);
+			AddAsset2Reserve(p1, p4, p5);
 			if (EventOnAssetLoaded != null)
 			{
 				EventOnAssetLoaded();
 			}
-		}, _1);
+		}, p3);
 		while (iter.MoveNext())
 		{
 			yield return null;
@@ -2703,68 +2703,68 @@ public class ResourceManager : ITickable
 		m_loadingOpCount--;
 	}
 
-	public void StartReserveAssetsCorutine(HashSet<string> _1, IDictionary<string, UnityEngine.Object> _1, Action _1, bool _1 = false, int _1 = 0)
+	public void StartReserveAssetsCorutine(HashSet<string> p1, IDictionary<string, UnityEngine.Object> p2, Action p3, bool p4 = false, int p5 = 0)
 	{
-		StartLoadAssetsCorutine(_1, _1, () =>
+		StartLoadAssetsCorutine(p1, p2, () =>
 		{
-			foreach (KeyValuePair<string, UnityEngine.Object> item in _1)
+			foreach (KeyValuePair<string, UnityEngine.Object> item in p2)
 			{
-				AddAsset2Reserve(item.Key, _1, item.Value);
+				AddAsset2Reserve(item.Key, p5, item.Value);
 			}
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
-		}, _1);
+		}, p4);
 	}
 
-	private ReserveItem AddAsset2Reserve(string _1, int _1, UnityEngine.Object _1)
+	private ReserveItem AddAsset2Reserve(string p1, int p2, UnityEngine.Object p3)
 	{
-		if (m_assetReserveDict.TryGetValue(_1, out var value))
+		if (m_assetReserveDict.TryGetValue(p1, out var value))
 		{
-			SetupReserveTimeOut(value, _1);
+			SetupReserveTimeOut(value, p2);
 		}
 		else
 		{
 			value = new ReserveItem();
-			value.m_asset = _1;
-			SetupReserveTimeOut(value, _1);
-			m_assetReserveDict.set_Item(_1, value);
+			value.m_asset = p3;
+			SetupReserveTimeOut(value, p2);
+			m_assetReserveDict.set_Item(p1, value);
 		}
-		if (value.m_timeOut == DateTime.MinValue && m_assetsCacheDict.TryGetValue(_1, out var value2))
+		if (value.m_timeOut == DateTime.MinValue && m_assetsCacheDict.TryGetValue(p1, out var value2))
 		{
 			value2.m_removeReserveOnHit = true;
 		}
 		return value;
 	}
 
-	private void SetupReserveTimeOut(ReserveItem _1, int _1)
+	private void SetupReserveTimeOut(ReserveItem p1, int p2)
 	{
-		if (_1 != 0)
+		if (p2 != 0)
 		{
-			DateTime dateTime = DateTime.Now.AddSeconds(_1);
-			_1.m_timeOut = ((_1.m_timeOut < dateTime) ? dateTime : _1.m_timeOut);
+			DateTime dateTime = DateTime.Now.AddSeconds(p2);
+			p1.m_timeOut = ((p1.m_timeOut < dateTime) ? dateTime : p1.m_timeOut);
 		}
 	}
 
-	protected void RemoveReserve(string _1)
+	protected void RemoveReserve(string p1)
 	{
-		m_assetReserveDict.Remove(_1);
+		m_assetReserveDict.Remove(p1);
 	}
 
-	private void RemoveReserve4CacheHit(string _1)
+	private void RemoveReserve4CacheHit(string p1)
 	{
-		if (m_assetReserveDict.TryGetValue(_1, out var value) && value.m_timeOut == DateTime.MinValue)
+		if (m_assetReserveDict.TryGetValue(p1, out var value) && value.m_timeOut == DateTime.MinValue)
 		{
-			RemoveReserve(_1);
+			RemoveReserve(p1);
 		}
 	}
 
-	protected void ClearAllReserve(HashSet<string> _1 = null)
+	protected void ClearAllReserve(HashSet<string> p1 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			foreach (string item in _1)
+			foreach (string item in p1)
 			{
 				if (m_assetReserveDict.TryGetValue(item, out var value))
 				{
@@ -2815,13 +2815,13 @@ public class ResourceManager : ITickable
 		m_assetReserve4Remove.Clear();
 	}
 
-	public void StartStreamingAssetsFilesProcessing(Action<bool> _1)
+	public void StartStreamingAssetsFilesProcessing(Action<bool> p1)
 	{
 		Debug.Log("ResourceManager.StartStreamingAssetsFilesProcessing");
 		if (State != RMState.Inited)
 		{
 			Debug.LogError("StartProcessStreamingAssetsFiles in wrong state");
-			_1(obj: false);
+			p1(obj: false);
 			return;
 		}
 		State = RMState.StreamingAssetsFilesProcessing;
@@ -2829,7 +2829,7 @@ public class ResourceManager : ITickable
 		{
 			Debug.LogWarning("ResourceManager.StartStreamingAssetsFilesProcessing skip processing");
 			State = RMState.StreamingAssetsFilesProcessEnd;
-			_1(obj: true);
+			p1(obj: true);
 			return;
 		}
 		int num = PlayerPrefs.GetInt("StreamingAssetsFileListVersion");
@@ -2837,7 +2837,7 @@ public class ResourceManager : ITickable
 		if (m_streamingAssetsBundleData == null)
 		{
 			Debug.LogError("Load streamingAssetsBundleData fail");
-			_1(obj: false);
+			p1(obj: false);
 			return;
 		}
 		m_streamingAssetsBundleDataHelper = new BundleDataHelper(m_streamingAssetsBundleData, m_assetPathIgnoreCase);
@@ -2845,7 +2845,7 @@ public class ResourceManager : ITickable
 		if (m_streamingAssetsFileList == null)
 		{
 			Debug.LogError("Load StreamingAssetsFileList fail");
-			_1(obj: false);
+			p1(obj: false);
 			return;
 		}
 		foreach (BundleData.SingleBundleData singleBundleData in m_streamingAssetsBundleData.m_bundleList)
@@ -2864,12 +2864,12 @@ public class ResourceManager : ITickable
 			m_currStreamingAssetsFileListVersion = num;
 			State = RMState.StreamingAssetsFilesProcessEnd;
 			Debug.LogWarning("ResourceManager.StartStreamingAssetsFilesProcessing m_streamingAssetsFileList.m_version <= oldVersion, may skip processing");
-			_1(obj: true);
+			p1(obj: true);
 		}
 		else
 		{
 			m_currStreamingAssetsFileListVersion = m_streamingAssetsFileList.m_version;
-			m_eventOnStreamingAssetsFilesProcessingEnd += _1;
+			m_eventOnStreamingAssetsFilesProcessingEnd += p1;
 			m_corutineHelper.StartCorutine(StreamingAssetsFileProcessor);
 		}
 	}
@@ -2927,10 +2927,10 @@ public class ResourceManager : ITickable
 		}
 	}
 
-	private void OnStreamingAssetsFileProcessorEnd(bool _1)
+	private void OnStreamingAssetsFileProcessorEnd(bool p1)
 	{
 		Debug.Log("ResourceManager.OnStreamingAssetsFileProcessorEnd");
-		if (_1)
+		if (p1)
 		{
 			State = RMState.StreamingAssetsFilesProcessEnd;
 			PlayerPrefs.SetInt("StreamingAssetsFileListVersion", m_currStreamingAssetsFileListVersion);
@@ -2939,79 +2939,79 @@ public class ResourceManager : ITickable
 		SaveTouchedBundleSet();
 		if (m_eventOnStreamingAssetsFilesProcessingEnd != null)
 		{
-			m_eventOnStreamingAssetsFilesProcessingEnd(_1);
+			m_eventOnStreamingAssetsFilesProcessingEnd(p1);
 			m_eventOnStreamingAssetsFilesProcessingEnd = null;
 		}
 	}
 
-	public IEnumerator LoadUnityScene(string _1, Action<string, UnityEngine.SceneManagement.Scene?> _1, bool _1 = false, bool _1 = false, bool _1 = true)
+	public IEnumerator LoadUnityScene(string p1, Action<string, UnityEngine.SceneManagement.Scene?> p2, bool p3 = false, bool p4 = false, bool p5 = true)
 	{
 		if (Application.isEditor)
 		{
-			m_loadedAssetPathSet.Add(_1);
+			m_loadedAssetPathSet.Add(p1);
 		}
 		m_loadingOpCount++;
-		Path.GetFileNameWithoutExtension(_1);
+		Path.GetFileNameWithoutExtension(p1);
 		if (State != RMState.AssetBundleManifestLoadEnd)
 		{
 			Debug.LogError("LoadUnityScene but  State != RMState.Ready");
-			_1(_1, null);
+			p2(p1, null);
 			yield break;
 		}
 		bool ret = false;
 		if (!Application.isEditor || m_loadAssetFromBundleInEditor)
 		{
-			IEnumerator iter = LoadBundle4UnityScene(_1, (string text, BundleCacheItem bundleCacheItem) =>
+			IEnumerator iter = LoadBundle4UnityScene(p1, (string text, BundleCacheItem bundleCacheItem) =>
 			{
 				ret = bundleCacheItem != null;
-			}, _1, _1);
+			}, p3, p4);
 			while (iter.MoveNext())
 			{
 				yield return null;
 			}
 			if (!ret)
 			{
-				_1(_1, null);
+				p2(p1, null);
 				yield break;
 			}
-			AsyncOperation asyncOp = SceneManager.LoadSceneAsync(_1, _1 ? LoadSceneMode.Additive : LoadSceneMode.Single);
+			AsyncOperation asyncOp = SceneManager.LoadSceneAsync(p1, p5 ? LoadSceneMode.Additive : LoadSceneMode.Single);
 			while (!asyncOp.isDone)
 			{
 				yield return null;
 			}
 		}
-		UnityEngine.SceneManagement.Scene sceneByPath = SceneManager.GetSceneByPath(_1);
+		UnityEngine.SceneManagement.Scene sceneByPath = SceneManager.GetSceneByPath(p1);
 		if (sceneByPath.IsValid())
 		{
 			_ = sceneByPath.isLoaded;
 		}
 		m_loadingOpCount--;
-		_1(_1, sceneByPath);
+		p2(p1, sceneByPath);
 	}
 
-	public void AddGameObjectToCache(object _1, string _1 = "no stack")
+	public void AddGameObjectToCache(object p1, string p2 = "no stack")
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_objectCacheList.Add(GetItem(_1, _1));
+			m_objectCacheList.Add(GetItem(p1, p2));
 		}
 	}
 
-	public void SetDumpState(ENDumpState _1)
+	public void SetDumpState(ENDumpState p1)
 	{
-		m_dumpState = _1;
+		m_dumpState = p1;
 		m_dumpSources.Clear();
 	}
 
-	public void DumpGameObjectInfo(string _1)
+	public void DumpGameObjectInfo(string p1)
 	{
 		FlashCacheList();
-		AddDumpSource(_1);
+		AddDumpSource(p1);
 		if (m_dumpState != ENDumpState.None)
 		{
 			m_objectCacheList.Sort(SortDumplicate);
 			StringBuilder stringBuilder = new StringBuilder();
-			stringBuilder.AppendLine($"!!!!!!!dump GameObject from {_1}");
+			stringBuilder.AppendLine($"!!!!!!!dump GameObject from {p1}");
 			for (int i = 0; i < m_objectCacheList.Count; i++)
 			{
 				stringBuilder.AppendLine($"{m_objectCacheList.get_Item(i).m_cacheKey}({m_objectCacheList.get_Item(i).m_stackTrace})");
@@ -3036,77 +3036,77 @@ public class ResourceManager : ITickable
 		}
 	}
 
-	protected int SortDumplicate(GameObjectCacheItem _1, GameObjectCacheItem _1)
+	protected int SortDumplicate(GameObjectCacheItem p1, GameObjectCacheItem p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return 0;
 		}
-		return _1.m_cacheKey.CompareTo(_1.m_cacheKey);
+		return p1.m_cacheKey.CompareTo(p2.m_cacheKey);
 	}
 
-	protected void AddDumpSource(string _1)
+	protected void AddDumpSource(string p1)
 	{
-		if (m_dumpSources.Contains(_1))
+		if (m_dumpSources.Contains(p1))
 		{
 			SetDumpState(ENDumpState.None);
 		}
 		else
 		{
-			m_dumpSources.Add(_1);
+			m_dumpSources.Add(p1);
 		}
 	}
 
-	protected GameObjectCacheItem GetItem(object _1, string _1 = "no stack")
+	protected GameObjectCacheItem GetItem(object p1, string p2 = "no stack")
 	{
 		GameObjectCacheItem gameObjectCacheItem;
 		if (m_stack.Count == 0)
 		{
-			gameObjectCacheItem = new GameObjectCacheItem(_1, _1);
+			gameObjectCacheItem = new GameObjectCacheItem(p1, p2);
 		}
 		else
 		{
 			gameObjectCacheItem = m_stack.Pop();
-			gameObjectCacheItem.SetInfo(_1, _1);
+			gameObjectCacheItem.SetInfo(p1, p2);
 		}
 		return gameObjectCacheItem;
 	}
 
-	protected void ReleaseItem(GameObjectCacheItem _1)
+	protected void ReleaseItem(GameObjectCacheItem p1)
 	{
-		m_objectCacheList.Remove(_1);
-		m_stack.Push(_1);
+		m_objectCacheList.Remove(p1);
+		m_stack.Push(p1);
 	}
 
-	public T LoadAssetSync<T>(string _1) where T : UnityEngine.Object
+	public T LoadAssetSync<T>(string p1) where T : UnityEngine.Object
 	{
 		if (Application.isEditor)
 		{
-			m_loadedAssetPathSet.Add(_1);
+			m_loadedAssetPathSet.Add(p1);
 		}
-		T val = GetAssetFromCache(_1) as T;
+		T val = GetAssetFromCache(p1) as T;
 		if (val != null)
 		{
 			return val;
 		}
-		int num = _1.LastIndexOf('@');
+		int num = p1.LastIndexOf('@');
 		string text;
 		string text2;
 		if (num == -1)
 		{
-			text = _1;
+			text = p1;
 			text2 = null;
 		}
 		else
 		{
-			text = _1.Substring(0, num);
-			text2 = _1.Substring(num + 1);
+			text = p1.Substring(0, num);
+			text2 = p1.Substring(num + 1);
 		}
 		bool flag = !string.IsNullOrEmpty(text2);
 		bool flag2 = IsNeedLoadAllForAssetPath(text);
 		if (flag && !flag2)
 		{
-			throw new ApplicationException($"[{_1}] hasSubAssetName but not in fbx");
+			throw new ApplicationException($"[{p1}] hasSubAssetName but not in fbx");
 		}
 		BundleCacheItem bundleCacheItem = null;
 		UnityEngine.Object[] allAsset = null;
@@ -3119,7 +3119,7 @@ public class ResourceManager : ITickable
 			LoadAssetByResourcesLoad<T>(text, (string text3, UnityEngine.Object[] array2) =>
 			{
 				allAsset = array2;
-			}, _1: false, flag2);
+			}, p3: false, flag2);
 		}
 		else
 		{
@@ -3140,14 +3140,14 @@ public class ResourceManager : ITickable
 				LoadAssetByAssetDatabase<T>(text, (string text3, UnityEngine.Object[] array2) =>
 				{
 					allAsset = array2;
-				}, _1: false, flag2);
+				}, p3: false, flag2);
 			}
 			if (allAsset == null || allAsset.Length == 0)
 			{
 				LoadAssetByResourcesLoad<T>(text, (string text3, UnityEngine.Object[] array2) =>
 				{
 					allAsset = array2;
-				}, _1: false, flag2);
+				}, p3: false, flag2);
 			}
 		}
 		if (allAsset != null && allAsset.Length != 0)
@@ -3178,7 +3178,7 @@ public class ResourceManager : ITickable
 			}
 			if (val == null)
 			{
-				Debug.Log($"LoadAsset fail for {_1}");
+				Debug.Log($"LoadAsset fail for {p1}");
 			}
 			for (int num3 = 0; num3 < allAsset.Length; num3++)
 			{
@@ -3203,56 +3203,56 @@ public class ResourceManager : ITickable
 		return val;
 	}
 
-	public void StartLoadAssetsCorutineEx(HashSet<string> _1, IDictionary<string, UnityEngine.Object> _1, Action _1, bool _1 = false)
+	public void StartLoadAssetsCorutineEx(HashSet<string> p1, IDictionary<string, UnityEngine.Object> p2, Action p3, bool p4 = false)
 	{
-		if (_1.Count >= 10)
+		if (p1.Count >= 10)
 		{
 			int endCout = 0;
-			m_corutineHelper.StartCorutine(LoadAssetsCorutineEx(_1, 0, _1, () =>
+			m_corutineHelper.StartCorutine(LoadAssetsCorutineEx(p1, 0, p2, () =>
 			{
 				endCout++;
 				if (endCout == 2)
 				{
-					_1();
+					p3();
 				}
-			}, _1));
-			m_corutineHelper.StartCorutine(LoadAssetsCorutineEx(_1, 1, _1, () =>
+			}, p4));
+			m_corutineHelper.StartCorutine(LoadAssetsCorutineEx(p1, 1, p2, () =>
 			{
 				endCout++;
 				if (endCout == 2)
 				{
-					_1();
+					p3();
 				}
-			}, _1));
+			}, p4));
 		}
 		else
 		{
-			m_corutineHelper.StartCorutine(LoadAssetsCorutineEx(_1, int.MaxValue, _1, _1, _1));
+			m_corutineHelper.StartCorutine(LoadAssetsCorutineEx(p1, int.MaxValue, p2, p3, p4));
 		}
 	}
 
-	protected IEnumerator LoadAssetsCorutineEx(HashSet<string> _1, int _1, IDictionary<string, UnityEngine.Object> _1, Action _1, bool _1)
+	protected IEnumerator LoadAssetsCorutineEx(HashSet<string> p1, int p2, IDictionary<string, UnityEngine.Object> p3, Action p4, bool p5)
 	{
 		int i = -1;
 		DateTime startTime = DateTime.Now;
 		m_loadingOpCount++;
-		foreach (string path in _1)
+		foreach (string path in p1)
 		{
 			i++;
-			if (_1 == int.MaxValue || i % 2 == _1)
+			if (p2 == int.MaxValue || i % 2 == p2)
 			{
 				UnityEngine.Object asset = null;
 				IEnumerator iter = LoadAssetEx(path, (string text, UnityEngine.Object obj) =>
 				{
 					asset = obj;
-				}, _1: false, _1);
+				}, p3: false, p5);
 				while (iter.MoveNext())
 				{
 					yield return null;
 				}
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1.set_Item(path, asset);
+					p3.set_Item(path, asset);
 				}
 				if ((DateTime.Now - startTime).TotalSeconds > 0.33000001311302185)
 				{
@@ -3261,47 +3261,47 @@ public class ResourceManager : ITickable
 				}
 			}
 		}
-		_1();
+		p4();
 		m_loadingOpCount--;
 	}
 
-	public IEnumerator LoadAssetEx<T>(string _1, Action<string, T> _1, bool _1 = false, bool _1 = false) where T : UnityEngine.Object
+	public IEnumerator LoadAssetEx<T>(string p1, Action<string, T> p2, bool p3 = false, bool p4 = false) where T : UnityEngine.Object
 	{
 		if (Application.isEditor)
 		{
-			m_loadedAssetPathSet.Add(_1);
+			m_loadedAssetPathSet.Add(p1);
 		}
 		m_loadingOpCount++;
-		T asset = GetAssetFromCache(_1) as T;
+		T asset = GetAssetFromCache(p1) as T;
 		if (asset != null)
 		{
 			m_loadingOpCount--;
-			_1(_1, asset);
+			p2(p1, asset);
 			if (EventOnAssetLoaded != null)
 			{
 				EventOnAssetLoaded();
 			}
 			yield break;
 		}
-		int num = _1.IndexOf('@');
+		int num = p1.IndexOf('@');
 		string assetPath;
 		string subAssetName;
 		if (num == -1)
 		{
-			assetPath = _1;
+			assetPath = p1;
 			subAssetName = null;
 		}
 		else
 		{
-			assetPath = _1.Substring(0, num);
-			subAssetName = _1.Substring(num + 1);
+			assetPath = p1.Substring(0, num);
+			subAssetName = p1.Substring(num + 1);
 		}
 		bool hasSubAssetName = !string.IsNullOrEmpty(subAssetName);
 		bool isNeedLoadAllRes = IsNeedLoadAllForAssetPath(assetPath);
 		if (hasSubAssetName && !isNeedLoadAllRes)
 		{
 			m_loadingOpCount--;
-			throw new ApplicationException($"[{_1}] hasSubAssetName but not in fbx");
+			throw new ApplicationException($"[{p1}] hasSubAssetName but not in fbx");
 		}
 		BundleCacheItem bundleCacheItem = null;
 		UnityEngine.Object[] allAsset = null;
@@ -3314,7 +3314,7 @@ public class ResourceManager : ITickable
 			LoadAssetByResourcesLoad<T>(assetPath, (string text, UnityEngine.Object[] array3) =>
 			{
 				allAsset = array3;
-			}, _1, isNeedLoadAllRes);
+			}, p3, isNeedLoadAllRes);
 		}
 		else
 		{
@@ -3324,7 +3324,7 @@ public class ResourceManager : ITickable
 				{
 					allAsset = array3;
 					bundleCacheItem = bundleCacheItem2;
-				}, _1, _1);
+				}, p3, p4);
 				while (iter.MoveNext())
 				{
 					yield return null;
@@ -3336,14 +3336,14 @@ public class ResourceManager : ITickable
 				LoadAssetByAssetDatabase<T>(assetPath, (string text, UnityEngine.Object[] array3) =>
 				{
 					allAsset = array3;
-				}, _1, isNeedLoadAllRes);
+				}, p3, isNeedLoadAllRes);
 			}
 			if (allAsset == null || allAsset.Length == 0)
 			{
 				LoadAssetByResourcesLoad<T>(assetPath, (string text, UnityEngine.Object[] array3) =>
 				{
 					allAsset = array3;
-				}, _1, isNeedLoadAllRes);
+				}, p3, isNeedLoadAllRes);
 			}
 		}
 		if (allAsset != null && allAsset.Length != 0)
@@ -3374,13 +3374,13 @@ public class ResourceManager : ITickable
 			}
 			if (asset == null)
 			{
-				if (!_1)
+				if (!p3)
 				{
-					Debug.LogError($"LoadAsset fail for {_1}");
+					Debug.LogError($"LoadAsset fail for {p1}");
 				}
 				else
 				{
-					Debug.Log($"LoadAsset fail for {_1}");
+					Debug.Log($"LoadAsset fail for {p1}");
 				}
 			}
 			for (int num3 = 0; num3 < allAsset.Length; num3++)
@@ -3421,32 +3421,32 @@ public class ResourceManager : ITickable
 				}
 			}
 		}
-		_1(_1, asset);
+		p2(p1, asset);
 		if (EventOnAssetLoaded != null)
 		{
 			EventOnAssetLoaded();
 		}
 	}
 
-	protected IEnumerator LoadAssetFromBundleEx(string _1, Action<string, UnityEngine.Object[], BundleCacheItem> _1, bool _1 = false, bool _1 = false)
+	protected IEnumerator LoadAssetFromBundleEx(string p1, Action<string, UnityEngine.Object[], BundleCacheItem> p2, bool p3 = false, bool p4 = false)
 	{
-		BundleData.SingleBundleData bundleData = GetBundleDataByAssetPath(_1);
+		BundleData.SingleBundleData bundleData = GetBundleDataByAssetPath(p1);
 		if (bundleData == null)
 		{
 			Debug.Log("LoadAssetFromBundle::bundleData == null, 堆栈: " + StackTraceUtility.ExtractStackTrace());
-			Debug.LogError($"LoadAssetFromBundle bundleData=null {_1}");
-			_1(_1, null, null);
+			Debug.LogError($"LoadAssetFromBundle bundleData=null {p1}");
+			p2(p1, null, null);
 			yield break;
 		}
 		if (m_collectResourceLogOpen)
 		{
-			Debug.Log($"collection res path = {_1}, bundle={bundleData.m_bundleName}");
+			Debug.Log($"collection res path = {p1}, bundle={bundleData.m_bundleName}");
 		}
 		AssetBundle bundle = null;
 		BundleCacheItem bundleCacheItem = GetAssetBundleFromCache(bundleData.m_bundleName);
 		if (bundleCacheItem == null)
 		{
-			IEnumerator iter = LoadBundleEx(bundleData, _1, (AssetBundle assetBundle, BundleCacheItem bundleCacheItem2) =>
+			IEnumerator iter = LoadBundleEx(bundleData, p4, (AssetBundle assetBundle, BundleCacheItem bundleCacheItem2) =>
 			{
 				bundle = assetBundle;
 				bundleCacheItem = bundleCacheItem2;
@@ -3457,7 +3457,7 @@ public class ResourceManager : ITickable
 			}
 			if (bundle == null)
 			{
-				if (!_1)
+				if (!p3)
 				{
 					Debug.LogError($"LoadAssetFromBundle LoadBundle fail {bundleData.m_bundleName}");
 				}
@@ -3465,7 +3465,7 @@ public class ResourceManager : ITickable
 				{
 					Debug.Log($"LoadAssetFromBundle LoadBundle fail {bundleData.m_bundleName}");
 				}
-				_1(_1, null, null);
+				p2(p1, null, null);
 				yield break;
 			}
 		}
@@ -3473,9 +3473,9 @@ public class ResourceManager : ITickable
 		{
 			bundle = bundleCacheItem.m_bundle;
 		}
-		string assetName = Path.GetFileName(_1);
+		string assetName = Path.GetFileName(p1);
 		UnityEngine.Object[] array;
-		if (_1)
+		if (p4)
 		{
 			AssetBundleRequest assetReqIter = bundle.LoadAssetWithSubAssetsAsync(assetName);
 			while (!assetReqIter.isDone)
@@ -3490,7 +3490,7 @@ public class ResourceManager : ITickable
 		}
 		if (array == null || array.Length == 0)
 		{
-			if (!_1)
+			if (!p3)
 			{
 				Debug.LogError($"LoadAssetFromBundle bundle.LoadAsset fail {assetName} {bundleData.m_bundleName}");
 			}
@@ -3498,11 +3498,11 @@ public class ResourceManager : ITickable
 			{
 				Debug.Log($"LoadAssetFromBundle bundle.LoadAsset fail {assetName} {bundleData.m_bundleName}");
 			}
-			_1(_1, null, null);
+			p2(p1, null, null);
 		}
 		else
 		{
-			_1(_1, array, bundleCacheItem);
+			p2(p1, array, bundleCacheItem);
 		}
 	}
 
@@ -3511,80 +3511,80 @@ public class ResourceManager : ITickable
 		return true;
 	}
 
-	protected IEnumerator WaitForBundleLoadComplete(BundleData.SingleBundleData _1, BundleLoadingCtx _1, bool _1, Action<AssetBundle, BundleCacheItem> _1)
+	protected IEnumerator WaitForBundleLoadComplete(BundleData.SingleBundleData p1, BundleLoadingCtx p2, bool p3, Action<AssetBundle, BundleCacheItem> p4)
 	{
-		Debug.Log($"LoadBundle start wait for LoadingCtx {_1.m_bundleName}");
+		Debug.Log($"LoadBundle start wait for LoadingCtx {p1.m_bundleName}");
 		float startWaitTime = Time.realtimeSinceStartup;
-		while (!_1.m_isEnd)
+		while (!p2.m_isEnd)
 		{
-			if (!_1)
+			if (!p3)
 			{
 				AssetBundle assetBundle = null;
 				bool flag = false;
-				if (_1.m_assetBundleCreateRequest != null && (_1.m_assetBundleCreateRequest.isDone || _1.m_assetBundleCreateRequest.assetBundle != null))
+				if (p2.m_assetBundleCreateRequest != null && (p2.m_assetBundleCreateRequest.isDone || p2.m_assetBundleCreateRequest.assetBundle != null))
 				{
-					assetBundle = _1.m_assetBundleCreateRequest.assetBundle;
+					assetBundle = p2.m_assetBundleCreateRequest.assetBundle;
 					flag = true;
 					if (assetBundle == null)
 					{
-						Debug.LogError($"LoadBundle Waiting LoadingCtx LoadFromFileSync fail {_1.m_bundleName}");
+						Debug.LogError($"LoadBundle Waiting LoadingCtx LoadFromFileSync fail {p2.m_bundleName}");
 					}
 				}
-				if (_1.m_www != null && _1.m_www.isDone)
+				if (p2.m_www != null && p2.m_www.isDone)
 				{
-					assetBundle = _1.m_www.assetBundle;
+					assetBundle = p2.m_www.assetBundle;
 					flag = true;
-					if (assetBundle == null || !string.IsNullOrEmpty(_1.m_www.error))
+					if (assetBundle == null || !string.IsNullOrEmpty(p2.m_www.error))
 					{
-						Debug.LogError($"LoadBundle Waiting LoadingCtx LoadFromCacheOrDownloadSync fail {_1.m_bundleName}");
+						Debug.LogError($"LoadBundle Waiting LoadingCtx LoadFromCacheOrDownloadSync fail {p2.m_bundleName}");
 					}
 				}
 				if (flag)
 				{
 					if (assetBundle == null)
 					{
-						_1?.Invoke(null, null);
-						UnregBundleLoadingCtx(_1);
+						p4?.Invoke(null, null);
+						UnregBundleLoadingCtx(p2);
 						yield break;
 					}
-					_1.m_bundle = assetBundle;
-					if (_1 != null)
+					p2.m_bundle = assetBundle;
+					if (p4 != null)
 					{
-						BundleCacheItem arg = PushAssetBundleToCache(_1, assetBundle);
-						_1(_1.m_bundle, arg);
+						BundleCacheItem arg = PushAssetBundleToCache(p1, assetBundle);
+						p4(p2.m_bundle, arg);
 					}
-					UnregBundleLoadingCtx(_1);
+					UnregBundleLoadingCtx(p2);
 					yield break;
 				}
 			}
 			if (Time.realtimeSinceStartup > startWaitTime + 20f)
 			{
-				Debug.LogError($"LoadBundle Waiting LoadingCtx {_1.m_bundleName} time out! loadAync = {_1}");
-				_1?.Invoke(null, null);
-				UnregBundleLoadingCtx(_1);
+				Debug.LogError($"LoadBundle Waiting LoadingCtx {p2.m_bundleName} time out! loadAync = {p3}");
+				p4?.Invoke(null, null);
+				UnregBundleLoadingCtx(p2);
 				yield break;
 			}
 			yield return null;
 		}
-		_1?.Invoke(_1.m_bundle, GetAssetBundleFromCache(_1.m_bundleName));
-		UnregBundleLoadingCtx(_1);
+		p4?.Invoke(p2.m_bundle, GetAssetBundleFromCache(p1.m_bundleName));
+		UnregBundleLoadingCtx(p2);
 	}
 
-	protected IEnumerator LoadBundleEx(BundleData.SingleBundleData _1, bool _1, Action<AssetBundle, BundleCacheItem> _1, bool _1 = true)
+	protected IEnumerator LoadBundleEx(BundleData.SingleBundleData p1, bool p2, Action<AssetBundle, BundleCacheItem> p3, bool p4 = true)
 	{
 		if (m_collectResourceLogOpen)
 		{
-			Debug.Log($"collection assetbundle path={_1.m_bundleName} size={_1.m_size}");
+			Debug.Log($"collection assetbundle path={p1.m_bundleName} size={p1.m_size}");
 		}
-		BundleCacheItem bundleCatchItem = GetAssetBundleFromCache(_1.m_bundleName);
+		BundleCacheItem bundleCatchItem = GetAssetBundleFromCache(p1.m_bundleName);
 		if (bundleCatchItem != null)
 		{
-			_1?.Invoke(bundleCatchItem.m_bundle, bundleCatchItem);
+			p3?.Invoke(bundleCatchItem.m_bundle, bundleCatchItem);
 			yield break;
 		}
-		if (RegBundleLoadingCtx(_1.m_bundleName, out var bundleLoadingCtx))
+		if (RegBundleLoadingCtx(p1.m_bundleName, out var bundleLoadingCtx))
 		{
-			IEnumerator waitItor = WaitForBundleLoadComplete(_1, bundleLoadingCtx, _1, _1);
+			IEnumerator waitItor = WaitForBundleLoadComplete(p1, bundleLoadingCtx, p2, p3);
 			while (waitItor.MoveNext())
 			{
 				yield return null;
@@ -3592,9 +3592,9 @@ public class ResourceManager : ITickable
 			yield break;
 		}
 		List<BundleCacheItem> dependBundleCacheList = null;
-		if (_1)
+		if (p4)
 		{
-			string[] allDependencies = m_assetBundleManifest.GetAllDependencies(_1.m_bundleName);
+			string[] allDependencies = m_assetBundleManifest.GetAllDependencies(p1.m_bundleName);
 			if (allDependencies != null && allDependencies.Length != 0)
 			{
 				string[] array = allDependencies;
@@ -3602,7 +3602,7 @@ public class ResourceManager : ITickable
 				{
 					AssetBundle dependBundle = null;
 					BundleCacheItem dependCacheItem = null;
-					IEnumerator waitItor = LoadBundleDependence(dependence, _1, (AssetBundle assetBundle, BundleCacheItem bundleCacheItem) =>
+					IEnumerator waitItor = LoadBundleDependence(dependence, p2, (AssetBundle assetBundle, BundleCacheItem bundleCacheItem) =>
 					{
 						dependBundle = assetBundle;
 						dependCacheItem = bundleCacheItem;
@@ -3613,7 +3613,7 @@ public class ResourceManager : ITickable
 					}
 					if (dependBundle == null)
 					{
-						Debug.LogError($"LoadBundle fail by load dependence fail {_1.m_bundleName} {_1.m_version}");
+						Debug.LogError($"LoadBundle fail by load dependence fail {p1.m_bundleName} {p1.m_version}");
 					}
 					else if (dependCacheItem != null)
 					{
@@ -3629,14 +3629,14 @@ public class ResourceManager : ITickable
 					}
 					else
 					{
-						Debug.LogError($"AddBundleCacheItem fail by load dependence fail {_1.m_bundleName} deps: {dependence}");
+						Debug.LogError($"AddBundleCacheItem fail by load dependence fail {p1.m_bundleName} deps: {dependence}");
 					}
 				}
 			}
 		}
-		bool isNewTouchedBundle = AddBundle2TouchedBundleSet(_1.m_bundleName);
+		bool isNewTouchedBundle = AddBundle2TouchedBundleSet(p1.m_bundleName);
 		AssetBundle loadedBundle = null;
-		IEnumerator lbIter = LoadBundleFromWWWOrStreamingImpl(_1, _1, _1: true, (AssetBundle assetBundle) =>
+		IEnumerator lbIter = LoadBundleFromWWWOrStreamingImpl(p1, p2, p3: true, (AssetBundle assetBundle) =>
 		{
 			loadedBundle = assetBundle;
 		});
@@ -3647,14 +3647,14 @@ public class ResourceManager : ITickable
 		if (loadedBundle == null)
 		{
 			bundleLoadingCtx.m_isEnd = true;
-			_1?.Invoke(null, null);
+			p3?.Invoke(null, null);
 			UnregBundleLoadingCtx(bundleLoadingCtx);
 			yield break;
 		}
 		bundleLoadingCtx.m_isEnd = true;
 		bundleLoadingCtx.m_bundle = loadedBundle;
-		bundleCatchItem = PushAssetBundleToCache(_1, loadedBundle);
-		if (_1)
+		bundleCatchItem = PushAssetBundleToCache(p1, loadedBundle);
+		if (p4)
 		{
 			bundleCatchItem.m_dependBundleCacheList = dependBundleCacheList;
 			if (!FixLoading() && dependBundleCacheList != null)
@@ -3667,32 +3667,32 @@ public class ResourceManager : ITickable
 			bundleCatchItem.AddRefrence();
 			bundleCatchItem.m_bRootLoad = true;
 		}
-		if (isNewTouchedBundle && _1.m_isResaveFileBundle)
+		if (isNewTouchedBundle && p1.m_isResaveFileBundle)
 		{
 			yield return DealWithResaveFileInBundle(loadedBundle, m_bundleDataHelper);
 		}
 		UnregBundleLoadingCtx(bundleLoadingCtx);
-		_1?.Invoke(loadedBundle, bundleCatchItem);
+		p3?.Invoke(loadedBundle, bundleCatchItem);
 	}
 
-	protected IEnumerator LoadBundleDependence(string _1, bool _1, Action<AssetBundle, BundleCacheItem> _1, bool _1 = false)
+	protected IEnumerator LoadBundleDependence(string p1, bool p2, Action<AssetBundle, BundleCacheItem> p3, bool p4 = false)
 	{
-		BundleData.SingleBundleData bundleDataByName = m_bundleDataHelper.GetBundleDataByName(_1);
+		BundleData.SingleBundleData bundleDataByName = m_bundleDataHelper.GetBundleDataByName(p1);
 		if (bundleDataByName == null)
 		{
-			if (!_1)
+			if (!p4)
 			{
-				Debug.LogError($"LoadBundle fail {_1}");
+				Debug.LogError($"LoadBundle fail {p1}");
 			}
 			else
 			{
-				Debug.Log($"LoadBundle fail {_1}");
+				Debug.Log($"LoadBundle fail {p1}");
 			}
-			_1(null, null);
+			p3(null, null);
 		}
 		else
 		{
-			IEnumerator iter = LoadBundleEx(bundleDataByName, _1, _1, _1: false);
+			IEnumerator iter = LoadBundleEx(bundleDataByName, p2, p3, p4: false);
 			while (iter.MoveNext())
 			{
 				yield return null;
@@ -3700,9 +3700,9 @@ public class ResourceManager : ITickable
 		}
 	}
 
-	public List<string> GetBundleDatas(string _1)
+	public List<string> GetBundleDatas(string p1)
 	{
-		BundleData.SingleBundleData bundleDataByName = m_bundleDataHelper.GetBundleDataByName(_1);
+		BundleData.SingleBundleData bundleDataByName = m_bundleDataHelper.GetBundleDataByName(p1);
 		if (bundleDataByName != null)
 		{
 			return bundleDataByName.m_assetList;
@@ -3710,26 +3710,26 @@ public class ResourceManager : ITickable
 		return new List<string>();
 	}
 
-	public void UnloadBundleByAsset(string _1, bool _1)
+	public void UnloadBundleByAsset(string p1, bool p2)
 	{
 		if (State == RMState.AssetBundleManifestLoadEnd && (!Application.isEditor || m_loadAssetFromBundleInEditor))
 		{
-			BundleData.SingleBundleData bundleDataByAssetPath = GetBundleDataByAssetPath(_1);
+			BundleData.SingleBundleData bundleDataByAssetPath = GetBundleDataByAssetPath(p1);
 			if (bundleDataByAssetPath != null)
 			{
-				UnloadBundle(bundleDataByAssetPath.m_bundleName, _1, _1: true);
+				UnloadBundle(bundleDataByAssetPath.m_bundleName, p2, p3: true);
 			}
 		}
 	}
 
-	public void UnloadBundle(string _1, bool _1, bool _1)
+	public void UnloadBundle(string p1, bool p2, bool p3)
 	{
-		if (!m_bundleCacheDict.ContainsKey(_1))
+		if (!m_bundleCacheDict.ContainsKey(p1))
 		{
 			return;
 		}
 		mTempRemoveCacheBundleList.Clear();
-		BundleCacheItem bundleCacheItem = m_bundleCacheDict.get_Item(_1);
+		BundleCacheItem bundleCacheItem = m_bundleCacheDict.get_Item(p1);
 		if (bundleCacheItem == null || bundleCacheItem.m_dontUnload || CheckResident(bundleCacheItem) || !bundleCacheItem.m_bRootLoad)
 		{
 			return;
@@ -3758,7 +3758,7 @@ public class ResourceManager : ITickable
 		if (bundleCacheItem.RefCount == 0 && bundleCacheItem.m_bundle != null)
 		{
 			bundleCacheItem.m_bundle.Unload(unloadAllLoadedObjects: false);
-			mTempRemoveCacheBundleList.Add(_1);
+			mTempRemoveCacheBundleList.Add(p1);
 		}
 		foreach (string mTempRemoveCacheBundle in mTempRemoveCacheBundleList)
 		{
@@ -3766,9 +3766,9 @@ public class ResourceManager : ITickable
 		}
 	}
 
-	public virtual string GetBundleNameByAssetPath(string _1)
+	public virtual string GetBundleNameByAssetPath(string p1)
 	{
-		return GetBundleDataByAssetPath(_1)?.m_bundleName;
+		return GetBundleDataByAssetPath(p1)?.m_bundleName;
 	}
 
 	public string PrintBundleCache()
@@ -3782,7 +3782,7 @@ public class ResourceManager : ITickable
 		return stringBuilder.ToString();
 	}
 
-	public void AddToLoadedBundle(string _1)
+	public void AddToLoadedBundle(string p1)
 	{
 	}
 

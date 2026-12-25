@@ -12,12 +12,12 @@ public class KillEffectEquipNetTask : NetWorkTaskBase<KillEffectEquipNetTask>
 
 	public int m_displacedCharId;
 
-	public KillEffectEquipNetTask(int _1, int _1, bool _1, int _1)
+	public KillEffectEquipNetTask(int p1, int p2, bool p3, int p4)
 	{
-		m_characterId = _1;
-		m_killEffectId = _1;
-		m_isEquip = _1;
-		m_displacedCharId = _1;
+		m_characterId = p1;
+		m_killEffectId = p2;
+		m_isEquip = p3;
+		m_displacedCharId = p4;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -38,9 +38,9 @@ public class KillEffectEquipNetTask : NetWorkTaskBase<KillEffectEquipNetTask>
 		return GameStaticVar.playerContext.SendKillEffectSkinChangeReq(m_characterId, m_killEffectId, m_isEquip, m_displacedCharId);
 	}
 
-	protected void OnEquipSkillAck(int _1, int _1, int _1, bool _1)
+	protected void OnEquipSkillAck(int p1, int p2, int p3, bool p4)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

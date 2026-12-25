@@ -130,7 +130,7 @@ public class BattleManager : Singleton<BattleManager>
 
 	public BattleBase mainBattle => m_mainBattle;
 
-	public bool isSkipBattle => m_mainBattle._0024gdd()?.IsSkipBattle ?? false;
+	public bool isSkipBattle => m_mainBattle._0024ied()?.IsSkipBattle ?? false;
 
 	public bool isBusy
 	{
@@ -180,33 +180,33 @@ public class BattleManager : Singleton<BattleManager>
 
 	public bool UseWorldRiftTicket => m_useWorldRiftTicket;
 
-	public List<SkillWrap> ReinforceSkills(ControllerId _1)
+	public List<SkillWrap> ReinforceSkills(ControllerId p1)
 	{
 		if (m_reinforceSkills == null)
 		{
 			m_reinforceSkills = new Dictionary<int, List<SkillWrap>>();
 		}
-		if (!m_reinforceSkills.TryGetValue((int)_1, out var value))
+		if (!m_reinforceSkills.TryGetValue((int)p1, out var value))
 		{
 			return null;
 		}
 		return value;
 	}
 
-	public SkillWrap GetReinforceSkillById(int _1, ControllerId _1 = ControllerId.ControllerId_None)
+	public SkillWrap GetReinforceSkillById(int p1, ControllerId p2 = ControllerId.ControllerId_None)
 	{
-		if (_1 == ControllerId.ControllerId_None)
+		if (p2 == ControllerId.ControllerId_None)
 		{
-			_1 = BattleStaticVar.hostTeamControllerId;
+			p2 = BattleStaticVar.hostTeamControllerId;
 		}
-		int key = (int)_1;
+		int key = (int)p2;
 		if (!m_reinforceSkills.TryGetValue(key, out var value))
 		{
 			return null;
 		}
 		foreach (SkillWrap item in value)
 		{
-			if (item.SkillId == _1)
+			if (item.SkillId == p1)
 			{
 				return item;
 			}
@@ -255,9 +255,9 @@ public class BattleManager : Singleton<BattleManager>
 		Singleton<BattleWithdrawManager>.DestroyInstance();
 		Singleton<BattleModeHandler>.DestroyInstance();
 		Singleton<GuideManager>.Instance.RestartAllTrigger();
-		PlayerContext.GamePlayer._0024tvd();
-		PlayerPrefs.SetInt($"ReconnectBattleId_{PlayerContext.GamePlayer._0024ojD()}", 0);
-		PlayerPrefs.SetInt($"ReconnectCount_{PlayerContext.GamePlayer._0024ojD()}", 0);
+		PlayerContext.GamePlayer._0024vwd();
+		PlayerPrefs.SetInt($"ReconnectBattleId_{PlayerContext.GamePlayer._0024qkD()}", 0);
+		PlayerPrefs.SetInt($"ReconnectCount_{PlayerContext.GamePlayer._0024qkD()}", 0);
 		PlayerPrefs.Save();
 		Singleton<BattleSceneManager>.Instance.Stop();
 		BattlePerformUITask.StopUITask();
@@ -279,7 +279,7 @@ public class BattleManager : Singleton<BattleManager>
 		{
 			MonoSingleton<CharacterPrefabPoolManager>.Instance.CleanUnusedPool(CharResType.Spine);
 		}
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.BattleManager, _1: true);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.BattleManager, p3: true);
 		Singleton<SouShenBattleClientManager>.DestroyInstance();
 		MonoSingleton<WithDrawSnapShotLocalDataManager>.DestroyInstance();
 		if (m_reinforceSkills != null)
@@ -307,7 +307,7 @@ public class BattleManager : Singleton<BattleManager>
 		m_mainBattleListener.RegisterListener<ControllerId, bool>(EBattleEventID.BattleTeamControllerConnectStatusUpdate, OnBattleTeamControllerConnectStatusUpdate);
 		m_mainBattleListener.RegisterListener<ControllerId, bool>(EBattleEventID.BattleTeamTrusteeshipStatusChange, OnTeamTrusteeshipStatusChange);
 		m_mainBattleListener.RegisterListener(EBattleEventID.AllPlayerGetReady, OnBattleAllPlayerGetReady);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024wob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 		GameStaticVar.playerContext.EventOnGameSessionEndNtf += OnGameSessionEnd;
 		GameStaticVar.playerContext.EventOnBattleCommandCommitAck += OnBattleCommandCommit;
 		GameStaticVar.playerContext.EventPeakArenaDataUpdateNtf += OnPeakArenaDataUpdate;
@@ -321,7 +321,7 @@ public class BattleManager : Singleton<BattleManager>
 	private void UnregisterListener()
 	{
 		Singleton<TickManager>.Instance.UnregisterGlobalTick(OnTick);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 		GameStaticVar.playerContext.EventOnGameSessionEndNtf -= OnGameSessionEnd;
 		GameStaticVar.playerContext.EventOnBattleCommandCommitAck -= OnBattleCommandCommit;
 		GameStaticVar.playerContext.EventPeakArenaDataUpdateNtf -= OnPeakArenaDataUpdate;
@@ -345,7 +345,7 @@ public class BattleManager : Singleton<BattleManager>
 		}
 	}
 
-	private void OnPeakArenaBattleLiveRoomBattleFinishNtf(ProPeakArenaReportPlayerSimpleInfo _1, ProPeakArenaReportPlayerSimpleInfo _1, string _1, bool _1)
+	private void OnPeakArenaBattleLiveRoomBattleFinishNtf(ProPeakArenaReportPlayerSimpleInfo p1, ProPeakArenaReportPlayerSimpleInfo p2, string p3, bool p4)
 	{
 		Debug.LogError("[BattleManager.OnPeakArenaBattleLiveRoomBattleFinishNtf] Enter ");
 		if (m_battleResult == null)
@@ -355,11 +355,11 @@ public class BattleManager : Singleton<BattleManager>
 		}
 		if (m_battleResult is BattleResultPeakArenaWatch battleResultPeakArenaWatch)
 		{
-			battleResultPeakArenaWatch.ReceivePeakArena(m_collection, _1, _1, _1);
+			battleResultPeakArenaWatch.ReceivePeakArena(m_collection, p1, p2, p3);
 		}
 	}
 
-	private void OnPVPLobbyGetBattleRecordNtf(PVPLobbyBattleReportInfo _1)
+	private void OnPVPLobbyGetBattleRecordNtf(PVPLobbyBattleReportInfo p1)
 	{
 		Debug.LogError("[BattleManager.OnPVPLobbyGetBattleRecordNtf] Enter ");
 		if (m_battleResult == null)
@@ -369,11 +369,11 @@ public class BattleManager : Singleton<BattleManager>
 		}
 		if (m_battleResult is BattleResultPVPLobby battleResultPVPLobby)
 		{
-			battleResultPVPLobby.ReceivePVPLobby(m_collection, _1.AttackerInfo, _1.DefenderInfo, _1.WinUserId);
+			battleResultPVPLobby.ReceivePVPLobby(m_collection, p1.AttackerInfo, p1.DefenderInfo, p1.WinUserId);
 		}
 	}
 
-	private void OnPeakArenaDataUpdate(int _1, int _1, int _1, int _1, int _1)
+	private void OnPeakArenaDataUpdate(int p1, int p2, int p3, int p4, int p5)
 	{
 		if (m_battleResult == null)
 		{
@@ -382,11 +382,11 @@ public class BattleManager : Singleton<BattleManager>
 		}
 		if (m_battleResult is BattleResultPeakArena battleResultPeakArena)
 		{
-			battleResultPeakArena.ReceivePeakArena(_1, _1, _1, _1, m_collection);
+			battleResultPeakArena.ReceivePeakArena(p2, p3, p4, p5, m_collection);
 		}
 	}
 
-	private void OnPeakArenaPlayOffFinish(int _1, int _1, bool _1, DateTime _1, List<ProUserWinInfo> _1)
+	private void OnPeakArenaPlayOffFinish(int p1, int p2, bool p3, DateTime p4, List<ProUserWinInfo> p5)
 	{
 		if (m_battleResult == null)
 		{
@@ -395,37 +395,37 @@ public class BattleManager : Singleton<BattleManager>
 		}
 		if (m_battleResult is BattleResultPeakArenaBo3 battleResultPeakArenaBo)
 		{
-			battleResultPeakArenaBo.ReceivePeakArena(m_collection, _1, _1, _1, _1);
+			battleResultPeakArenaBo.ReceivePeakArena(m_collection, p1, p3, p4, p5);
 		}
 	}
 
-	private void OnPeakArenaDataUpdate(PeakArenaBattleDataInfo _1)
+	private void OnPeakArenaDataUpdate(PeakArenaBattleDataInfo p1)
 	{
-		if (m_collection != null && !BattleStaticVar.isSpectator && (m_collection.battleType == BattleType.BattleType_PeakArena || m_collection.battleType == BattleType.BattleType_PeakArenaPlus || m_collection.battleType == BattleType.BattleType_PeakArenaOldWorld) && _1 != null)
+		if (m_collection != null && !BattleStaticVar.isSpectator && (m_collection.battleType == BattleType.BattleType_PeakArena || m_collection.battleType == BattleType.BattleType_PeakArenaPlus || m_collection.battleType == BattleType.BattleType_PeakArenaOldWorld) && p1 != null)
 		{
-			if (_1.MvpInfo != null)
+			if (p1.MvpInfo != null)
 			{
-				m_collection.peakArenaResultFeatureData.peakArenaMvpInfo = _1.MvpInfo;
+				m_collection.peakArenaResultFeatureData.peakArenaMvpInfo = p1.MvpInfo;
 			}
-			if (_1.TeamCharInfos != null)
+			if (p1.TeamCharInfos != null)
 			{
-				m_collection.peakArenaResultFeatureData.peakArenaTeamDisplayActors = _1.TeamCharInfos;
+				m_collection.peakArenaResultFeatureData.peakArenaTeamDisplayActors = p1.TeamCharInfos;
 			}
-			if (_1.SideDetailInfos != null)
+			if (p1.SideDetailInfos != null)
 			{
-				m_collection.peakArenaResultFeatureData.peakArenaSideDetailInfos = _1.SideDetailInfos;
+				m_collection.peakArenaResultFeatureData.peakArenaSideDetailInfos = p1.SideDetailInfos;
 			}
 		}
 	}
 
-	private void OnBattleCommandCommit(IRawBattleCommand _1, int _1)
+	private void OnBattleCommandCommit(IRawBattleCommand p1, int p2)
 	{
-		if (_1 == 0)
+		if (p2 == 0)
 		{
 			return;
 		}
-		BattleCommandType battleCommandType = _1._0024pHd();
-		ControllerId controllerId = _1._0024OHd();
+		BattleCommandType battleCommandType = p1._0024rId();
+		ControllerId controllerId = p1._0024QId();
 		bool flag = false;
 		switch (battleCommandType)
 		{
@@ -436,18 +436,18 @@ public class BattleManager : Singleton<BattleManager>
 			}
 			else if (BattleStaticVar.isOnlineBattle)
 			{
-				HandlePvpBattleEnd(_1: true);
+				HandlePvpBattleEnd(p1: true);
 			}
 			break;
 		case BattleCommandType.CastSkill:
-			if (_1 == 1054 || _1 == 1009)
+			if (p2 == 1054 || p2 == 1009)
 			{
-				int actorId = ((RawBattleCommandActorCastSkill)_1).ActorId;
-				BattleActorChar battleActorChar = m_mainBattle._0024OUC(actorId);
+				int actorId = ((RawBattleCommandActorCastSkill)p1).ActorId;
+				BattleActorChar battleActorChar = m_mainBattle._0024pVC(actorId);
 				if (battleActorChar != null)
 				{
-					m_mainBattle._0024HWA(controllerId, actorId);
-					flag = battleActorChar._0024GFC()._0024uub();
+					m_mainBattle._0024BxA(controllerId, actorId);
+					flag = battleActorChar._0024cGC()._0024Bvb();
 				}
 				if (!flag)
 				{
@@ -456,20 +456,20 @@ public class BattleManager : Singleton<BattleManager>
 			}
 			break;
 		case BattleCommandType.Wait:
-			if (_1 == 1054 || _1 == 1009)
+			if (p2 == 1054 || p2 == 1009)
 			{
-				int actorId = ((RawBattleCommandActorWait)_1).ActorId;
-				BattleActorChar battleActorChar2 = m_mainBattle._0024OUC(actorId);
+				int actorId = ((RawBattleCommandActorWait)p1).ActorId;
+				BattleActorChar battleActorChar2 = m_mainBattle._0024pVC(actorId);
 				if (battleActorChar2 != null)
 				{
-					m_mainBattle._0024HWA(controllerId, actorId);
-					flag = battleActorChar2._0024GFC()._0024uub();
+					m_mainBattle._0024BxA(controllerId, actorId);
+					flag = battleActorChar2._0024cGC()._0024Bvb();
 				}
 			}
 			break;
 		case BattleCommandType.MovePlayerActorInFormation:
 		{
-			int actorId = ((RawBattleCommandMovePlayerActorInFormation)_1).ActorId;
+			int actorId = ((RawBattleCommandMovePlayerActorInFormation)p1).ActorId;
 			BattleActorInfo actor2 = BattleActorInfoManager.Instance.GetActor(actorId);
 			if (actor2 != null)
 			{
@@ -479,7 +479,7 @@ public class BattleManager : Singleton<BattleManager>
 		}
 		case BattleCommandType.RemovePlayerActorInFormation:
 		{
-			int actorId = ((RawBattleCommandRemovePlayerActorInFormation)_1).ActorId;
+			int actorId = ((RawBattleCommandRemovePlayerActorInFormation)p1).ActorId;
 			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(actorId);
 			if (actor != null)
 			{
@@ -488,7 +488,7 @@ public class BattleManager : Singleton<BattleManager>
 			break;
 		}
 		}
-		if (!flag || mainBattle._0024zUC(PlayerContext.GamePlayer._0024ojD())._0024oHA() != controllerId)
+		if (!flag || mainBattle._0024ZVC(PlayerContext.GamePlayer._0024qkD())._0024CiA() != controllerId)
 		{
 			return;
 		}
@@ -496,7 +496,7 @@ public class BattleManager : Singleton<BattleManager>
 		{
 			if (m_mainBattle != null)
 			{
-				m_mainBattle._0024KWA(controllerId, _1: true);
+				m_mainBattle._0024ExA(controllerId, p2: true);
 			}
 		});
 	}
@@ -509,33 +509,33 @@ public class BattleManager : Singleton<BattleManager>
 		}
 		else if (BattleStaticVar.CheckOnLineBattle())
 		{
-			if (!m_isGameSessionEnded && GameStaticVar.gamePlayer._0024TJd() != 0)
+			if (!m_isGameSessionEnded && GameStaticVar.gamePlayer._0024VKd() != 0)
 			{
 				RestartBattle();
 			}
 			else
 			{
-				HandlePvpBattleEnd(_1: false);
+				HandlePvpBattleEnd(p1: false);
 			}
 		}
 		else if (BattleStaticVar.isOnlineBattle)
 		{
-			HandlePvpBattleEnd(_1: false);
+			HandlePvpBattleEnd(p1: false);
 		}
 	}
 
-	private void OnMainBattleStart(bool _1)
+	private void OnMainBattleStart(bool p1)
 	{
 		if (m_reinforceSkills != null)
 		{
 			m_reinforceSkills.Clear();
 		}
-		EnterState(EBattleStateType.MainBattleScene, null, mainBattle, _1);
+		EnterState(EBattleStateType.MainBattleScene, null, mainBattle, p1);
 		if (!m_replayBattle && !BattleStaticVar.isOnlineBattle)
 		{
 			BattleLocalManager.Instance.Save2Local();
 		}
-		if (!ReinforceHelper._0024kvb() && (!m_replayBattle || BattleStaticVar.battleType != BattleType.BattleType_ArenaAttack))
+		if (!ReinforceHelper._0024RVb() && (!m_replayBattle || BattleStaticVar.battleType != BattleType.BattleType_ArenaAttack))
 		{
 			return;
 		}
@@ -543,51 +543,51 @@ public class BattleManager : Singleton<BattleManager>
 		{
 			m_reinforceSkills = new Dictionary<int, List<SkillWrap>>();
 		}
-		foreach (BattleTeamBase item in m_mainBattle._0024JUC())
+		foreach (BattleTeamBase item in m_mainBattle._0024kVC())
 		{
-			ControllerId controllerId = item._0024oHA();
+			ControllerId controllerId = item._0024CiA();
 			int key = (int)controllerId;
-			List<ActorSkillBase> list = m_mainBattle._0024dyA(controllerId);
-			List<PlayerTeamBattleFormationInfo.ReInforceItem> list2 = m_mainBattle._0024OuC(controllerId);
+			List<ActorSkillBase> list = m_mainBattle._0024xyA(controllerId);
+			List<PlayerTeamBattleFormationInfo.ReInforceItem> list2 = m_mainBattle._0024pvC(controllerId);
 			if (list.Count == list2.Count && list2.Count != 0)
 			{
 				List<SkillWrap> list3 = new List<SkillWrap>(ConstDefine.ReinforceHeroNum);
 				for (int i = 0; i < list.Count; i++)
 				{
 					ActorSkillBase actorSkillBase = list.get_Item(i);
-					PlayerTeamBattleFormationInfo.ReInforceItem reInforceItem = list2.get_Item(i);
-					list3.Add(new SkillWrap(actorSkillBase._0024XsC(), actorSkillBase, reInforceItem));
+					PlayerTeamBattleFormationInfo.ReInforceItem p2 = list2.get_Item(i);
+					list3.Add(new SkillWrap(actorSkillBase._0024wtC(), actorSkillBase, p2));
 				}
 				m_reinforceSkills.set_Item(key, list3);
 			}
 		}
 	}
 
-	private void OnMainBattleEnd(BattleRecord _1)
+	private void OnMainBattleEnd(BattleRecord p1)
 	{
-		if (BattleHelper._0024PUb(m_mainBattle._0024gdd(), _1))
+		if (BattleHelper._0024xvb(m_mainBattle._0024ied(), p1))
 		{
 			m_stateMachine.Pause(BattleStateMachine.PauseType.MainBattle);
-			ExitState(EBattleStateType.MainBattleScene, null, _1);
+			ExitState(EBattleStateType.MainBattleScene, null, p1);
 			if (CheckWithDrawOrRestart(() =>
 			{
 				m_stateMachine.Resume(BattleStateMachine.PauseType.MainBattle);
 			}))
 			{
-				Singleton<EventManager>.Instance._0024wNb(EventID.Battle_SetAutoState, false, true);
+				Singleton<EventManager>.Instance._0024cOb(EventID.Battle_SetAutoState, p2: false, p3: true);
 			}
 		}
 		else
 		{
-			ExitState(EBattleStateType.MainBattleScene, null, _1);
+			ExitState(EBattleStateType.MainBattleScene, null, p1);
 		}
 	}
 
-	private void OnPreCutSceneStart(Battle4CutScene _1)
+	private void OnPreCutSceneStart(Battle4CutScene p1)
 	{
 		BattleEventListener battleEventListener = new BattleEventListener();
-		battleEventListener.Init(_1, EBattleStateType.PreCutScene.ToString());
-		m_stateMachine.GetState(EBattleStateType.PreCutScene).SetBattle(_1, battleEventListener);
+		battleEventListener.Init(p1, EBattleStateType.PreCutScene.ToString());
+		m_stateMachine.GetState(EBattleStateType.PreCutScene).SetBattle(p1, battleEventListener);
 		EnterState(EBattleStateType.PreCutScene, null);
 	}
 
@@ -604,11 +604,11 @@ public class BattleManager : Singleton<BattleManager>
 		}
 	}
 
-	private void OnPostCutSceneStart(Battle4CutScene _1)
+	private void OnPostCutSceneStart(Battle4CutScene p1)
 	{
 		BattleEventListener battleEventListener = new BattleEventListener();
-		battleEventListener.Init(_1, EBattleStateType.PostCutScene.ToString());
-		m_stateMachine.GetState(EBattleStateType.PostCutScene).SetBattle(_1, battleEventListener);
+		battleEventListener.Init(p1, EBattleStateType.PostCutScene.ToString());
+		m_stateMachine.GetState(EBattleStateType.PostCutScene).SetBattle(p1, battleEventListener);
 		EnterState(EBattleStateType.PostCutScene, null);
 	}
 
@@ -635,14 +635,14 @@ public class BattleManager : Singleton<BattleManager>
 		ExitState(EBattleStateType.PVPBanPick, null);
 	}
 
-	private void OnFormationSetupStart(List<BattleCompFormationSetupBase.PlayerAndTeam> _1)
+	private void OnFormationSetupStart(List<BattleCompFormationSetupBase.PlayerAndTeam> p1)
 	{
 		if (m_isSkipPrepare || BattleStaticVar.isSpectator)
 		{
 			Debug.Log("[BattleManager] OnFormationSetupStart skip");
 			return;
 		}
-		EnterState(EBattleStateType.Prepare, null, _1);
+		EnterState(EBattleStateType.Prepare, null, p1);
 	}
 
 	private void OnFormationSetupEnd()
@@ -657,56 +657,56 @@ public class BattleManager : Singleton<BattleManager>
 		}
 	}
 
-	private void OnBattleTeamControllerGiveUp(ControllerId _1, bool _1)
+	private void OnBattleTeamControllerGiveUp(ControllerId p1, bool p2)
 	{
 		if (!BattleStaticVar.isOnlineBattle)
 		{
 			return;
 		}
-		if (_1 == BattleStaticVar.hostTeamControllerId)
+		if (p1 == BattleStaticVar.hostTeamControllerId)
 		{
 			bool flag = GameStaticVar.playerContext.IsTeamVoteQuitSuccess();
-			if (BattleHelper._0024MUb())
+			if (BattleHelper._0024uvb())
 			{
 				OnGameSessionEnd(0, null);
 			}
 			else if (flag)
 			{
 				OnGameSessionEnd(0, null);
-				OnBattleFinalize(m_mainBattle._0024NwA());
+				OnBattleFinalize(m_mainBattle._0024HWA());
 			}
 			else
 			{
-				HandlePvpBattleEnd(_1: true);
+				HandlePvpBattleEnd(p1: true);
 			}
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024wNb(EventID.Battle_OnBattleTeamControllerGiveUp, _1, _1);
+			Singleton<EventManager>.Instance._0024cOb(EventID.Battle_OnBattleTeamControllerGiveUp, p1, p2);
 		}
 	}
 
-	private void OnBattleCampGiveUp(BattleCamp _1, bool _1)
+	private void OnBattleCampGiveUp(BattleCamp p1, bool p2)
 	{
-		Singleton<EventManager>.Instance._0024wNb(EventID.Battle_OnBattleCampGiveUp, _1, _1);
+		Singleton<EventManager>.Instance._0024cOb(EventID.Battle_OnBattleCampGiveUp, p1, p2);
 	}
 
-	private void OnBattleTeamControllerConnectStatusUpdate(ControllerId _1, bool _1)
+	private void OnBattleTeamControllerConnectStatusUpdate(ControllerId p1, bool p2)
 	{
-		Singleton<EventManager>.Instance._0024wNb(EventID.Battle_OnBattleTeamControllerConnectStatusUpdate, _1, _1);
+		Singleton<EventManager>.Instance._0024cOb(EventID.Battle_OnBattleTeamControllerConnectStatusUpdate, p1, p2);
 	}
 
-	private void OnTeamTrusteeshipStatusChange(ControllerId _1, bool _1)
+	private void OnTeamTrusteeshipStatusChange(ControllerId p1, bool p2)
 	{
-		Singleton<EventManager>.Instance._0024wNb(EventID.Battle_OnTeamTrusteeshipStatusChange, _1, _1);
+		Singleton<EventManager>.Instance._0024cOb(EventID.Battle_OnTeamTrusteeshipStatusChange, p1, p2);
 	}
 
 	private void OnBattleAllPlayerGetReady()
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.Battle_OnAllPlayerGetReady);
+		Singleton<EventManager>.Instance._0024bOb(EventID.Battle_OnAllPlayerGetReady);
 	}
 
-	private void OnBattleFinalize(BattleRecord _1)
+	private void OnBattleFinalize(BattleRecord p1)
 	{
 		if (!m_isResultHandled)
 		{
@@ -714,8 +714,8 @@ public class BattleManager : Singleton<BattleManager>
 			CommonUtility.SetReconnectBattleId(0);
 			if (!m_needSkipResult)
 			{
-				m_record = _1;
-				Debug.LogError("[BattleManager.OnBattleFinalize] record count: " + m_record._0024aEb());
+				m_record = p1;
+				Debug.LogError("[BattleManager.OnBattleFinalize] record count: " + m_record._0024gfb());
 				AddEndCallbackClipOrInvoke(OnHandleFinalize);
 			}
 		}
@@ -723,38 +723,38 @@ public class BattleManager : Singleton<BattleManager>
 
 	private void OnHandleFinalize()
 	{
-		int num = ((m_mainBattle != null) ? m_mainBattle._0024Ged() : 0);
-		DebugUtility._0024qdb("----------------OnHandleFinalize battleInitInfo:{0}", m_record._0024Xeb(num));
+		int p = ((m_mainBattle != null) ? m_mainBattle._0024Ifd() : 0);
+		DebugUtility._0024VDb("----------------OnHandleFinalize battleInitInfo:{0}", m_record._0024Dfb(p));
 		if (!DEBUG_REPLAY())
 		{
 			return;
 		}
-		if (BattleHelper._0024PUb(m_mainBattle._0024gdd(), m_record))
+		if (BattleHelper._0024xvb(m_mainBattle._0024ied(), m_record))
 		{
-			HandleFinalize(_1: true);
+			HandleFinalize(p1: true);
 			return;
 		}
 		CheckWithDrawOrRestart(() =>
 		{
-			HandleFinalize(_1: true);
+			HandleFinalize(p1: true);
 		});
 	}
 
-	private void HandleFinalize(bool _1)
+	private void HandleFinalize(bool p1)
 	{
 		m_isRunning = false;
 		BattleLocalManager.Instance.IsReplaying = false;
 		behaviac.LogManager.Instance._0024aB();
 		Singleton<TimeScaleManager>.Instance.ResetPerformTimeScaleMode();
-		BattleUITask.GetUITask()?.ShowOrHideBattleUIPrefab(_1: false);
+		BattleUITask.GetUITask()?.ShowOrHideBattleUIPrefab(p1: false);
 		MessageBox.Close();
-		if (UIManager.Instance.FindUITaskWithName(typeof(BattleFormationUITask).Name, _1: false) != null)
+		if (UIManager.Instance.FindUITaskWithName(typeof(BattleFormationUITask).Name, p2: false) != null)
 		{
 			UIManager.Instance.PauseUITask(typeof(BattleFormationUITask).Name);
 		}
 		if (Singleton<PeakArenaManager>.HasInstance)
 		{
-			Singleton<PeakArenaManager>.Instance.ExitBanPickAfterBanPickOk(false);
+			Singleton<PeakArenaManager>.Instance.ExitBanPickAfterBanPickOk(p1: false);
 		}
 		BattleFirstHandUITask.StopUITask();
 		if (m_battleResult == null)
@@ -778,24 +778,24 @@ public class BattleManager : Singleton<BattleManager>
 			Singleton<BattleManager>.DestroyInstance();
 			return;
 		}
-		Debug.Log($"[BattleManager.HandleFinalize] record count: {battleRecord._0024aEb()}");
-		m_battleResult.StartResult(battleRecord, m_collection, _1);
+		Debug.Log($"[BattleManager.HandleFinalize] record count: {battleRecord._0024gfb()}");
+		m_battleResult.StartResult(battleRecord, m_collection, p1);
 		PlayerContext.SetGameSessionOperateProxy(null);
 		if (MonoSingleton<WithDrawSnapShotLocalDataManager>.HasInstance())
 		{
 			MonoSingleton<WithDrawSnapShotLocalDataManager>.Instance.DeleteAll();
 		}
-		if (PlayerContext.GamePlayer._0024iJd() == BattleType.BattleType_SkillEffectPreview)
+		if (PlayerContext.GamePlayer._0024kKd() == BattleType.BattleType_SkillEffectPreview)
 		{
-			PlayerContext.GamePlayer._0024PJd();
+			PlayerContext.GamePlayer._0024RKd();
 		}
 	}
 
-	public void StartBattle(int _1, bool _1 = false, bool _1 = false, bool _1 = false)
+	public void StartBattle(int p1, bool p2 = false, bool p3 = false, bool p4 = false)
 	{
 		Debug.Log($"StartBattle\r\n{new StackTrace()}");
 		Singleton<WithdrawLocalHandler>.Instance.InitWithdrawTimes();
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			Debug.Log("StartBattle failed, battleSceneId=0");
 		}
@@ -808,7 +808,7 @@ public class BattleManager : Singleton<BattleManager>
 			m_isBlockStartBattle = true;
 			m_isGameSessionEnded = false;
 			m_needResultAfterPostStart = false;
-			m_needRecordAfterStart = _1;
+			m_needRecordAfterStart = p3;
 			m_replayContext = null;
 			m_needSkipResult = false;
 			BattleStaticVar.ResetBeforeStartBattle();
@@ -817,25 +817,25 @@ public class BattleManager : Singleton<BattleManager>
 				BattleLocalManager.Instance.IsReplaying = false;
 				BattleLocalManager.Instance.needSkipPerform = false;
 				m_replayBattle = false;
-				BattleStaticVar.battleType = PlayerContext.GamePlayer._0024iJd();
-				m_mainBattle = PlayerContext.OpenBattle(_1, _1, BattleType.BattleType_None, _1);
-				PostOpenBattle(PlayerContext.GamePlayer._0024ojD(), () =>
+				BattleStaticVar.battleType = PlayerContext.GamePlayer._0024kKd();
+				m_mainBattle = PlayerContext.OpenBattle(p1, p2, BattleType.BattleType_None, p4);
+				PostOpenBattle(PlayerContext.GamePlayer._0024qkD(), () =>
 				{
 					m_mainBattle.m_started = true;
 					foreach (IBattleCompBase comp in m_mainBattle.m_compList)
 					{
-						comp._0024cDC();
+						comp._0024xeC();
 					}
 				});
 			});
 		}
 	}
 
-	public void StartBattleLocal(BattleType _1, int _1, bool _1 = false, bool _1 = false)
+	public void StartBattleLocal(BattleType p1, int p2, bool p3 = false, bool p4 = false)
 	{
 		Debug.Log($"StartBattle\r\n{new StackTrace()}");
 		Singleton<WithdrawLocalHandler>.Instance.InitWithdrawTimes();
-		if (_1 == 0)
+		if (p2 == 0)
 		{
 			Debug.Log("StartBattle failed, battleSceneId=0");
 		}
@@ -848,7 +848,7 @@ public class BattleManager : Singleton<BattleManager>
 			m_isBlockStartBattle = true;
 			m_isGameSessionEnded = false;
 			m_needResultAfterPostStart = false;
-			m_needRecordAfterStart = _1;
+			m_needRecordAfterStart = p4;
 			m_replayContext = null;
 			m_needSkipResult = false;
 			BattleStaticVar.ResetBeforeStartBattle();
@@ -857,21 +857,21 @@ public class BattleManager : Singleton<BattleManager>
 				BattleLocalManager.Instance.IsReplaying = false;
 				BattleLocalManager.Instance.needSkipPerform = false;
 				m_replayBattle = false;
-				BattleStaticVar.battleType = _1;
-				m_mainBattle = PlayerContext.OpenBattle(_1, _1, _1);
-				PostOpenBattle(PlayerContext.GamePlayer._0024ojD(), () =>
+				BattleStaticVar.battleType = p1;
+				m_mainBattle = PlayerContext.OpenBattle(p2, p3, p1);
+				PostOpenBattle(PlayerContext.GamePlayer._0024qkD(), () =>
 				{
 					m_mainBattle.m_started = true;
 					foreach (IBattleCompBase comp in m_mainBattle.m_compList)
 					{
-						comp._0024cDC();
+						comp._0024xeC();
 					}
 				});
 			});
 		}
 	}
 
-	public void StartBattle(BattleReplayContext _1, bool _1)
+	public void StartBattle(BattleReplayContext p1, bool p2)
 	{
 		if (m_isBlockStartBattle)
 		{
@@ -883,23 +883,23 @@ public class BattleManager : Singleton<BattleManager>
 		m_isGameSessionEnded = false;
 		m_needResultAfterPostStart = false;
 		m_needSkipResult = false;
-		m_replayContext = _1;
+		m_replayContext = p1;
 		BattleStaticVar.ResetBeforeStartBattle();
 		m_stateMachine.Reset(() =>
 		{
-			if (_1.needRestart)
+			if (p1.needRestart)
 			{
 				m_replayBattle = false;
 				BattleLocalManager.Instance.IsReplaying = false;
 				BattleLocalManager.Instance.needSkipPerform = false;
-				BattleStaticVar.battleType = _1.battleType;
-				m_mainBattle = PlayerContext.OpenBattle(_1.battleSceneId, _1: true, BattleType.BattleType_None, _1: false);
-				PostOpenBattle(PlayerContext.GamePlayer._0024ojD(), () =>
+				BattleStaticVar.battleType = p1.battleType;
+				m_mainBattle = PlayerContext.OpenBattle(p1.battleSceneId, p2: true);
+				PostOpenBattle(PlayerContext.GamePlayer._0024qkD(), () =>
 				{
 					m_mainBattle.m_started = true;
 					foreach (IBattleCompBase comp in m_mainBattle.m_compList)
 					{
-						comp._0024cDC();
+						comp._0024xeC();
 					}
 				});
 			}
@@ -907,29 +907,29 @@ public class BattleManager : Singleton<BattleManager>
 			{
 				m_replayBattle = true;
 				BattleLocalManager.Instance.IsReplaying = true;
-				BattleLocalManager.Instance.needSkipPerform = _1;
-				BattleStaticVar.battleType = _1.battleType;
-				m_mainBattle = PlayerContext.OpenBattle(_1, _1);
+				BattleLocalManager.Instance.needSkipPerform = p2;
+				BattleStaticVar.battleType = p1.battleType;
+				m_mainBattle = PlayerContext.OpenBattle(p1, p2);
 				string text = string.Empty;
-				for (int num = 0; num < _1.battleRecord.m_playerFormationList.Count; num++)
+				for (int num = 0; num < p1.battleRecord.m_playerFormationList.Count; num++)
 				{
-					if (_1.battleRecord.m_playerFormationList.get_Item(num).m_playerCtxKey == PlayerContext.GamePlayer._0024ojD())
+					if (p1.battleRecord.m_playerFormationList.get_Item(num).m_playerCtxKey == PlayerContext.GamePlayer._0024qkD())
 					{
-						text = PlayerContext.GamePlayer._0024ojD();
+						text = PlayerContext.GamePlayer._0024qkD();
 						break;
 					}
 				}
 				if (string.IsNullOrEmpty(text))
 				{
-					text = _1.battleRecord.m_playerFormationList.get_Item(0).m_playerCtxKey;
+					text = p1.battleRecord.m_playerFormationList.get_Item(0).m_playerCtxKey;
 				}
 				PostOpenBattle(text, OnStartReplay);
-				m_mainBattle._0024LXA();
+				m_mainBattle._0024FyA();
 			}
 		});
 	}
 
-	public void StartBattleByGameSession(bool _1 = false)
+	public void StartBattleByGameSession(bool p1 = false)
 	{
 		if (m_isBlockStartBattle)
 		{
@@ -939,20 +939,20 @@ public class BattleManager : Singleton<BattleManager>
 		m_isBlockStartBattle = true;
 		m_needResultAfterPostStart = false;
 		m_isGameSessionEnded = false;
-		IClientGameSession gameSession = GameStaticVar.gamePlayer._0024QTd();
-		BattleBase battleBase = gameSession._0024cId();
+		IClientGameSession gameSession = GameStaticVar.gamePlayer._0024SUd();
+		BattleBase battleBase = gameSession._0024eJd();
 		GameStaticVar.playerContext.SetGameSessionOperateProxy(new BattleOperateProxy(gameSession));
 		m_replayContext = null;
 		m_needSkipResult = false;
 		BattleStaticVar.ResetBeforeStartBattle();
-		BattleLocalManager.Instance.IsReplaying = _1;
-		m_replayBattle = _1;
+		BattleLocalManager.Instance.IsReplaying = p1;
+		m_replayBattle = p1;
 		BattleLocalManager.Instance.needSkipPerform = true;
-		BattleStaticVar.battleType = GameStaticVar.gamePlayer._0024iJd();
+		BattleStaticVar.battleType = GameStaticVar.gamePlayer._0024kKd();
 		m_stateMachine.Reset(() =>
 		{
-			SendGameSessionSyncReqNetTask syncTask = new SendGameSessionSyncReqNetTask(gameSession._0024bId());
-			syncTask.EventOnStop += delegate
+			SendGameSessionSyncReqNetTask syncTask = new SendGameSessionSyncReqNetTask(gameSession._0024dJd());
+			syncTask.EventOnStop += (BlackJack.BJFramework.Runtime.TaskNs.Task task) =>
 			{
 				if (syncTask.Result == 1045)
 				{
@@ -964,7 +964,7 @@ public class BattleManager : Singleton<BattleManager>
 					return;
 				}
 				m_mainBattle = PlayerContext.OpenBattle(battleBase);
-				PostOpenBattle(PlayerContext.GamePlayer._0024ojD(), () =>
+				PostOpenBattle(PlayerContext.GamePlayer._0024qkD(), () =>
 				{
 					if (m_needRetryStartTeamBattle)
 					{
@@ -991,8 +991,8 @@ public class BattleManager : Singleton<BattleManager>
 		m_isBlockStartBattle = true;
 		m_needResultAfterPostStart = false;
 		m_isGameSessionEnded = false;
-		IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024QTd();
-		BattleBase battleBase = clientGameSession._0024cId();
+		IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024SUd();
+		BattleBase battleBase = clientGameSession._0024eJd();
 		GameStaticVar.playerContext.SetGameSessionOperateProxy(new BattleOperateProxy(clientGameSession));
 		m_replayContext = null;
 		m_needSkipResult = false;
@@ -1000,11 +1000,11 @@ public class BattleManager : Singleton<BattleManager>
 		BattleLocalManager.Instance.IsReplaying = false;
 		m_replayBattle = false;
 		BattleLocalManager.Instance.needSkipPerform = true;
-		BattleStaticVar.battleType = GameStaticVar.gamePlayer._0024iJd();
+		BattleStaticVar.battleType = GameStaticVar.gamePlayer._0024kKd();
 		m_stateMachine.Reset(() =>
 		{
 			m_mainBattle = PlayerContext.OpenBattle(battleBase);
-			PostOpenBattle(PlayerContext.GamePlayer._0024ojD(), () =>
+			PostOpenBattle(PlayerContext.GamePlayer._0024qkD(), () =>
 			{
 				OnStartReplay();
 			});
@@ -1017,7 +1017,7 @@ public class BattleManager : Singleton<BattleManager>
 		GameStaticVar.playerContext.SetGameSessionOperateProxy(null);
 	}
 
-	public void RestartBattle(bool _1 = false)
+	public void RestartBattle(bool p1 = false)
 	{
 		Debug.Log($"RestartBattle\r\n{new StackTrace()}");
 		if (BattleStaticVar.CheckOnLineBattle())
@@ -1029,10 +1029,10 @@ public class BattleManager : Singleton<BattleManager>
 			}
 			ClearProcessHandlerClips();
 			PauseProcess(ProcessHandlerState.EPauseId.Main);
-			GameStaticVar.gamePlayer._0024RTd();
+			GameStaticVar.gamePlayer._0024TUd();
 			GameStaticVar.playerContext.m_replay = null;
 			GameStaticVar.playerContext.SetGameSessionOperateProxy(null);
-			SendGameSessionInitInfoGetReqNetTask sendGameSessionInitInfoGetReqNetTask = new SendGameSessionInitInfoGetReqNetTask(GameStaticVar.gamePlayer._0024TJd());
+			SendGameSessionInitInfoGetReqNetTask sendGameSessionInitInfoGetReqNetTask = new SendGameSessionInitInfoGetReqNetTask(GameStaticVar.gamePlayer._0024VKd());
 			sendGameSessionInitInfoGetReqNetTask.Start();
 			sendGameSessionInitInfoGetReqNetTask.EventOnStop += (BlackJack.BJFramework.Runtime.TaskNs.Task task) =>
 			{
@@ -1046,26 +1046,26 @@ public class BattleManager : Singleton<BattleManager>
 				}
 				else if (sendGameSessionInitInfoGetReqNetTask2.Result == 1045)
 				{
-					HandlePvpBattleEnd(_1: false);
+					HandlePvpBattleEnd(p1: false);
 				}
 				else if (sendGameSessionInitInfoGetReqNetTask2.Result == 0)
 				{
-					StartBattleByGameSession(_1: true);
+					StartBattleByGameSession(p1: true);
 				}
 			};
 		}
 		else if (m_mainBattle != null)
 		{
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo = m_mainBattle._0024gdd();
+			ConfigDataBattleSceneInfo configDataBattleSceneInfo = m_mainBattle._0024ied();
 			if (configDataBattleSceneInfo != null)
 			{
 				Singleton<BattleWithdrawManager>.Instance.EndWithdraw();
-				StartBattle(configDataBattleSceneInfo.ID, _1);
+				StartBattle(configDataBattleSceneInfo.ID, p1);
 			}
 		}
 	}
 
-	private void PostOpenBattle(string _1, System.Action _1)
+	private void PostOpenBattle(string p1, System.Action p2)
 	{
 		if (CommonUITask.Instance != null)
 		{
@@ -1073,18 +1073,18 @@ public class BattleManager : Singleton<BattleManager>
 		}
 		m_battleResult = null;
 		m_isResultHandled = false;
-		BattleStaticVar.hostUserId = _1;
-		BattleStaticVar.hostTeam = m_mainBattle._0024zUC(_1);
+		BattleStaticVar.hostUserId = p1;
+		BattleStaticVar.hostTeam = m_mainBattle._0024ZVC(p1);
 		m_collection = new BattleResultDataCollection();
 		m_collection.Init();
 		m_collection.battleType = BattleStaticVar.battleType;
-		m_collection.battleMode = m_mainBattle._0024Sed();
+		m_collection.battleMode = m_mainBattle._0024Ufd();
 		m_collection.CollectFromGamePlayer();
 		m_mainBattleListener.Init(m_mainBattle, EBattleStateType.MainBattleScene.ToString());
 		GetState(EBattleStateType.PVPBanPick).SetBattle(m_mainBattle, m_mainBattleListener);
 		GetState(EBattleStateType.Prepare).SetBattle(m_mainBattle, m_mainBattleListener);
 		GetState(EBattleStateType.MainBattleScene).SetBattle(m_mainBattle, m_mainBattleListener);
-		m_isSkipPrepare = m_mainBattle._0024gdd().IsSkipInit;
+		m_isSkipPrepare = m_mainBattle._0024ied().IsSkipInit;
 		m_isOnlineBattle = BattleStaticVar.CheckOnLineBattle();
 		if (m_needRecordAfterStart && !BattleStaticVar.isOnlineBattle)
 		{
@@ -1093,7 +1093,7 @@ public class BattleManager : Singleton<BattleManager>
 		}
 		if (m_isOnlineBattle)
 		{
-			Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.BattleManager, _1: false);
+			Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.BattleManager, p3: false);
 		}
 		if (!m_battleLoader.isComplete)
 		{
@@ -1101,11 +1101,11 @@ public class BattleManager : Singleton<BattleManager>
 			{
 				m_isBlockStartBattle = false;
 				m_isRunning = true;
-				_1();
-				Singleton<EventManager>.Instance._0024wNb(EventID.BattleMessage_BattleStarted, m_mainBattle._0024gdd().ID, m_replayBattle);
+				p2();
+				Singleton<EventManager>.Instance._0024cOb(EventID.BattleMessage_BattleStarted, m_mainBattle._0024ied().ID, m_replayBattle);
 				if (m_needResultAfterPostStart)
 				{
-					HandlePvpBattleEnd(_1: false);
+					HandlePvpBattleEnd(p1: false);
 				}
 			});
 			return;
@@ -1114,11 +1114,11 @@ public class BattleManager : Singleton<BattleManager>
 		m_isRunning = true;
 		Singleton<BattleSceneManager>.Instance.RestartBattle();
 		Singleton<BattleSceneManager>.Instance.UpdateSceneEffectObject();
-		_1();
-		Singleton<EventManager>.Instance._0024wNb(EventID.BattleMessage_BattleStarted, m_mainBattle._0024gdd().ID, m_replayBattle);
+		p2();
+		Singleton<EventManager>.Instance._0024cOb(EventID.BattleMessage_BattleStarted, m_mainBattle._0024ied().ID, m_replayBattle);
 		if (m_needResultAfterPostStart)
 		{
-			HandlePvpBattleEnd(_1: false);
+			HandlePvpBattleEnd(p1: false);
 		}
 	}
 
@@ -1127,11 +1127,11 @@ public class BattleManager : Singleton<BattleManager>
 		return Singleton<BattleWithdrawManager>.Instance.isWithdrawing;
 	}
 
-	public void StartNextReplay(BattleWithdrawManager.EWithdrawMode _1)
+	public void StartNextReplay(BattleWithdrawManager.EWithdrawMode p1)
 	{
-		if (_1 == BattleWithdrawManager.EWithdrawMode.CutCmdList)
+		if (p1 == BattleWithdrawManager.EWithdrawMode.CutCmdList)
 		{
-			m_mainBattle._0024xCd()?._0024Ccd();
+			m_mainBattle._0024zDd()?._0024Ddd();
 		}
 		ResumeProcess(ProcessHandlerState.EPauseId.Main);
 		OnReplayRun();
@@ -1139,7 +1139,7 @@ public class BattleManager : Singleton<BattleManager>
 
 	private void OnStartReplay()
 	{
-		m_mainBattle._0024eCd();
+		m_mainBattle._0024gDd();
 		OnReplayRun();
 	}
 
@@ -1147,11 +1147,11 @@ public class BattleManager : Singleton<BattleManager>
 	{
 		BattleStaticVar.isSkippingBattlePerformance = Singleton<BattleWithdrawManager>.Instance.CheckContinueSkipOnSkipReplay();
 		int num = 200000;
-		bool  = true;
+		bool p = true;
 		bool flag = NeedChangeFileLogState();
 		if (flag)
 		{
-			PreSkip(out );
+			PreSkip(out p);
 		}
 		Stopwatch stopwatch = new Stopwatch();
 		Stopwatch stopwatch2 = new Stopwatch();
@@ -1169,14 +1169,14 @@ public class BattleManager : Singleton<BattleManager>
 			BattleReplay4Online replay = GameStaticVar.playerContext.m_replay;
 			if (replay != null)
 			{
-				replay._0024ANb();
-				if (replay._0024eId())
+				replay._0024Gob();
+				if (replay._0024gJd())
 				{
 					BattleLocalManager.Instance.IsReplaying = false;
 				}
 			}
 			stopwatch.Start();
-			m_mainBattle._0024FCd(0u);
+			m_mainBattle._0024HDd(0u);
 			stopwatch.Stop();
 			stopwatch2.Start();
 			m_stateMachine.Tick(1f);
@@ -1196,13 +1196,13 @@ public class BattleManager : Singleton<BattleManager>
 		}
 		if (flag)
 		{
-			PostSkip();
+			PostSkip(p);
 		}
 		if (!BattleLocalManager.Instance.IsReplaying && !Singleton<BattleWithdrawManager>.Instance.isWithdrawing && !BattleStaticVar.isOnlineBattle)
 		{
 			BattleLocalManager.Instance.Save2Local();
 		}
-		Singleton<EventManager>.Instance._0024vNb(EventID.BattleManager_OnReplayingEnd);
+		Singleton<EventManager>.Instance._0024bOb(EventID.BattleManager_OnReplayingEnd);
 		if (BattleStaticVar.needPauseAfterReplayEnd)
 		{
 			BattleStaticVar.needPauseAfterReplayEnd = false;
@@ -1210,11 +1210,11 @@ public class BattleManager : Singleton<BattleManager>
 			defaultActionActorActiveProcessClip.actorId = Singleton<BattleWithdrawManager>.Instance.lastFocusActorId;
 			mainBattleState.processHandler.Start(defaultActionActorActiveProcessClip);
 			PauseProcess(ProcessHandlerState.EPauseId.Main);
-			m_mainBattle._0024xCd().NeedWaitView = true;
+			m_mainBattle._0024zDd().NeedWaitView = true;
 		}
 		if (!Singleton<BattleWithdrawManager>.Instance.isWithdrawing)
 		{
-			Singleton<EventManager>.Instance._0024vNb(EventID.Update_BattleBgm);
+			Singleton<EventManager>.Instance._0024bOb(EventID.Update_BattleBgm);
 		}
 		stopwatch3.Stop();
 		Debug.Log($"OnStartReplay: MainBattle:{stopwatch.ElapsedMilliseconds} StateMachine:{stopwatch2.ElapsedMilliseconds} other={stopwatch3.ElapsedMilliseconds}");
@@ -1274,7 +1274,7 @@ public class BattleManager : Singleton<BattleManager>
 		Stopwatch stopwatch = Stopwatch.StartNew();
 		BattleStaticVar.isSkippingBattlePerformance = true;
 		BattleStaticVar.onlySendProcess = true;
-		PreSkip(out var , _1: false);
+		PreSkip(out var p, p2: false);
 		while (BattleStaticVar.isSkippingBattlePerformance)
 		{
 			num--;
@@ -1285,9 +1285,9 @@ public class BattleManager : Singleton<BattleManager>
 			}
 			_ = 1000;
 			GameStaticVar.playerContext.Tick();
-			m_mainBattle._0024FCd(0u);
+			m_mainBattle._0024HDd(0u);
 			m_stateMachine.Tick(1f);
-			if (m_mainBattle._0024cWA())
+			if (m_mainBattle._0024wWA())
 			{
 				BattleStaticVar.isSkippingBattlePerformance = false;
 				BattleStaticVar.onlySendProcess = false;
@@ -1295,34 +1295,34 @@ public class BattleManager : Singleton<BattleManager>
 				break;
 			}
 		}
-		PostSkip();
+		PostSkip(p);
 		BattleLocalManager.Instance.needSkipPerform = false;
 	}
 
-	private void PreSkip(out bool _1, bool _1 = true)
+	private void PreSkip(out bool p1, bool p2 = true)
 	{
 		Debug.Log("[BattleManager] PreSkip");
-		_1 = BlackJack.BJFramework.Runtime.Log.LogManager.Instance.NeedFileLog;
-		BlackJack.BJFramework.Runtime.Log.LogManager.Instance.NeedFileLog = !_1;
+		p1 = BlackJack.BJFramework.Runtime.Log.LogManager.Instance.NeedFileLog;
+		BlackJack.BJFramework.Runtime.Log.LogManager.Instance.NeedFileLog = !p2;
 		WwiseAudioHelper.DisablePlaySoundGlobally = true;
 	}
 
-	private void PostSkip(bool _1)
+	private void PostSkip(bool p1)
 	{
 		Debug.Log("[BattleManager] PostSkip");
 		WwiseAudioHelper.DisablePlaySoundGlobally = false;
-		BlackJack.BJFramework.Runtime.Log.LogManager.Instance.NeedFileLog = _1;
+		BlackJack.BJFramework.Runtime.Log.LogManager.Instance.NeedFileLog = p1;
 	}
 
-	private void OnGameSessionEnd(int _1, GameSessionEndRewardInfo _1)
+	private void OnGameSessionEnd(int p1, GameSessionEndRewardInfo p2)
 	{
 		Debug.LogError("[BattleManager.OnGameSessionEnd] Start");
 		m_isGameSessionEnded = true;
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			Debug.LogErrorFormat("[BattleManager.OnGameSessionEnd], result:{0}", _1);
-			CommonUtility.ShowErroCodesStringInfoAndSpecial(_1);
-			HandlePvpBattleEnd(_1: false);
+			Debug.LogErrorFormat("[BattleManager.OnGameSessionEnd], result:{0}", p1);
+			CommonUtility.ShowErroCodesStringInfoAndSpecial(p1);
+			HandlePvpBattleEnd(p1: false);
 			return;
 		}
 		if (m_battleResult == null)
@@ -1333,18 +1333,18 @@ public class BattleManager : Singleton<BattleManager>
 		Debug.LogError("[BattleManager.OnGameSessionEnd] Type: " + m_battleResult.GetType().Name);
 		if (m_battleResult is BattleResultMultiPlayer battleResultMultiPlayer)
 		{
-			battleResultMultiPlayer.SetResult(_1, m_collection);
+			battleResultMultiPlayer.SetResult(p2, m_collection);
 		}
 	}
 
-	private void OnTick(float _1)
+	private void OnTick(float p1)
 	{
 		m_coroutine.Tick();
 		if (m_isErrorOccured || TryRunPendingSkipLogic())
 		{
 			return;
 		}
-		m_stateMachine.Tick(_1);
+		m_stateMachine.Tick(p1);
 		if (!m_battleLoader.isComplete)
 		{
 			m_battleLoader.Tick();
@@ -1361,7 +1361,7 @@ public class BattleManager : Singleton<BattleManager>
 		{
 			try
 			{
-				m_mainBattle._0024FCd(0u);
+				m_mainBattle._0024HDd(0u);
 			}
 			catch (Exception ex)
 			{
@@ -1398,7 +1398,7 @@ public class BattleManager : Singleton<BattleManager>
 
 	private void ShowExceptionMsgBox()
 	{
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleExceptionOccured), () =>
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_BattleExceptionOccured), () =>
 		{
 			if (isReportReplay)
 			{
@@ -1410,7 +1410,7 @@ public class BattleManager : Singleton<BattleManager>
 			}
 			else if (BattleStaticVar.battleType == BattleType.BattleType_PeakArena && BattleStaticVar.isSpectator)
 			{
-				new PeakArenaBattleLiveRoomQuitReqNetTask(GameStaticVar.gamePlayer._0024bae()).Send(delegate
+				new PeakArenaBattleLiveRoomQuitReqNetTask(GameStaticVar.gamePlayer._0024dbe()).Send((PeakArenaBattleLiveRoomQuitReqNetTask peakArenaBattleLiveRoomQuitReqNetTask) =>
 				{
 					HandleWatchEnd();
 				});
@@ -1426,42 +1426,42 @@ public class BattleManager : Singleton<BattleManager>
 		});
 	}
 
-	private void EnterState(EBattleStateType _1, Action<BattleStateBase> _1, params object[] _1)
+	private void EnterState(EBattleStateType p1, Action<BattleStateBase> p2, params object[] p3)
 	{
-		Debug.Log($"BattleManager EnterState:{_1}");
-		m_stateMachine.EnterState(_1, _1, _1);
+		Debug.Log($"BattleManager EnterState:{p1}");
+		m_stateMachine.EnterState(p1, p2, p3);
 	}
 
-	private void ExitState(EBattleStateType _1, Action<BattleStateBase> _1, params object[] _1)
+	private void ExitState(EBattleStateType p1, Action<BattleStateBase> p2, params object[] p3)
 	{
-		m_stateMachine.ExitState(_1, _1, _1);
-		Debug.Log($"BattleManager ExitState:{_1}");
+		m_stateMachine.ExitState(p1, p2, p3);
+		Debug.Log($"BattleManager ExitState:{p1}");
 	}
 
-	public BattleStateBase GetState(EBattleStateType _1)
+	public BattleStateBase GetState(EBattleStateType p1)
 	{
-		return m_stateMachine.GetState(_1);
+		return m_stateMachine.GetState(p1);
 	}
 
-	public void PauseProcess(ProcessHandlerState.EPauseId _1)
+	public void PauseProcess(ProcessHandlerState.EPauseId p1)
 	{
 		if (curBattleState is ProcessHandlerState processHandlerState)
 		{
-			processHandlerState.Pause(_1);
+			processHandlerState.Pause(p1);
 		}
 	}
 
-	public void ResumeProcess(ProcessHandlerState.EPauseId _1)
+	public void ResumeProcess(ProcessHandlerState.EPauseId p1)
 	{
 		if (curBattleState is ProcessHandlerState processHandlerState)
 		{
-			processHandlerState.Resume(_1);
+			processHandlerState.Resume(p1);
 		}
 	}
 
-	public void SendRetry(Action<bool> _1, BattleResultBase _1)
+	public void SendRetry(Action<bool> p1, BattleResultBase p2)
 	{
-		BattleResultBase battleResultBase = _1 ?? m_battleResult;
+		BattleResultBase battleResultBase = p2 ?? m_battleResult;
 		BattleResultLocal resultLocal = battleResultBase as BattleResultLocal;
 		if (resultLocal != null)
 		{
@@ -1469,70 +1469,70 @@ public class BattleManager : Singleton<BattleManager>
 			{
 				MessageBox.Show(StringTableId.StringTableId_TearlessGateRestart, () =>
 				{
-					resultLocal.SendRetry(_1);
+					resultLocal.SendRetry(p1);
 				}, () =>
 				{
-					if (_1 != null)
+					if (p1 != null)
 					{
-						_1(obj: false);
+						p1(obj: false);
 					}
 				});
 			}
 			else
 			{
-				resultLocal.SendRetry(_1);
+				resultLocal.SendRetry(p1);
 			}
 		}
 		else
 		{
-			battleResultBase = _1 ?? m_battleResult;
-			if (battleResultBase is BattleResultDefault && _1 != null)
+			battleResultBase = p2 ?? m_battleResult;
+			if (battleResultBase is BattleResultDefault && p1 != null)
 			{
-				_1(obj: true);
+				p1(obj: true);
 			}
 		}
 	}
 
-	public void AddEndCallbackClipOrInvoke(System.Action _1)
+	public void AddEndCallbackClipOrInvoke(System.Action p1)
 	{
-		if (!AddCallbackClip(_1))
+		if (!AddCallbackClip(p1))
 		{
-			_1?.Invoke();
+			p1?.Invoke();
 		}
 	}
 
-	public bool AddCallbackClip(System.Action _1)
+	public bool AddCallbackClip(System.Action p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		return AddEndClip(CallbackProcessClip.Create(_1));
+		return AddEndClip(CallbackProcessClip.Create(p1));
 	}
 
-	public bool AddEndClip(ProcessClip _1)
+	public bool AddEndClip(ProcessClip p1)
 	{
 		if (curBattleState is ProcessHandlerState processHandlerState)
 		{
-			processHandlerState.AddEndClip(_1);
+			processHandlerState.AddEndClip(p1);
 			return true;
 		}
-		_1.Release();
+		p1.Release();
 		return false;
 	}
 
-	public void HandleBattleQuit(BattleResultBase _1 = null)
+	public void HandleBattleQuit(BattleResultBase p1 = null)
 	{
 		Debug.Log("[BattleManager] HandleBattleQuit");
 		m_needSkipResult = true;
 		AddEndCallbackClipOrInvoke(() =>
 		{
 			ClearProcessHandlerClips();
-			if (_1 != null)
+			if (p1 != null)
 			{
-				m_battleResult = _1;
+				m_battleResult = p1;
 			}
-			HandleFinalize(_1: false);
+			HandleFinalize(p1: false);
 			PauseProcess(ProcessHandlerState.EPauseId.Main);
 		});
 	}
@@ -1547,12 +1547,12 @@ public class BattleManager : Singleton<BattleManager>
 		HandleBattleQuit(new BattleResultPeakArenaWatchQuit());
 	}
 
-	private void HandlePvpBattleEnd(bool _1)
+	private void HandlePvpBattleEnd(bool p1)
 	{
 		BattleResultBase battleResultBase = null;
 		battleResultBase = ((BattleStaticVar.battleType != BattleType.BattleType_PeakArena && BattleStaticVar.battleType != BattleType.BattleType_SouShenPVPFast && BattleStaticVar.battleType != BattleType.BattleType_PeakArenaPlus && BattleStaticVar.battleType != BattleType.BattleType_PeakArenaOldWorld && BattleStaticVar.battleType != BattleType.BattleType_PeakArenaLobby) ? ((BattleResultBase)new BattleResultTeamBattleEnd
 		{
-			isGiveUp = _1
+			isGiveUp = p1
 		}) : ((BattleResultBase)new BattleResultPeakArenaQuit()));
 		if (battleResultBase != null)
 		{
@@ -1560,42 +1560,42 @@ public class BattleManager : Singleton<BattleManager>
 		}
 	}
 
-	private bool CheckWithDrawOrRestart(System.Action _1)
+	private bool CheckWithDrawOrRestart(System.Action p1)
 	{
 		bool result = false;
 		bool flag = false;
 		bool flag2 = false;
-		string text = string.Empty;
-		string text2 = string.Empty;
+		string p2 = string.Empty;
+		string p3 = string.Empty;
 		bool flag3 = false;
 		bool flag4 = false;
-		BattleRecord battleRecord = mainBattle._0024NwA();
-		if (!battleRecord._0024bEb(BattleStaticVar.hostUserId))
+		BattleRecord battleRecord = mainBattle._0024HWA();
+		if (!battleRecord._0024hfb(BattleStaticVar.hostUserId))
 		{
 			if (!battleRecord.m_isGiveUp)
 			{
 				flag = true;
 				flag4 = false;
-				text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MsgBox_BattleFailedAskWithdraw);
+				p2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_MsgBox_BattleFailedAskWithdraw);
 			}
 		}
-		else if (BattleHelper._0024hUb(BattleStaticVar.battleType, mainBattle._0024gdd().ID) && !CheckAllTreasureGain())
+		else if (BattleHelper._0024Ovb(BattleStaticVar.battleType, mainBattle._0024ied().ID) && !CheckAllTreasureGain())
 		{
 			flag2 = false;
 			flag = true;
 			flag3 = false;
 			flag4 = false;
-			text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AchieveWinRestart);
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AchieveWinWithdraw);
+			p3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_AchieveWinRestart);
+			p2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_AchieveWinWithdraw);
 		}
-		else if (UIUtility.CanShowAchievement(BattleStaticVar.battleType, _1: false) && BattleStaticVar.achievementBattleSceneId == mainBattle._0024gdd().ID && (!CheckAllAchieveCompleted() || !CheckAllTreasureGain()))
+		else if (UIUtility.CanShowAchievement(BattleStaticVar.battleType, p2: false) && BattleStaticVar.achievementBattleSceneId == mainBattle._0024ied().ID && (!CheckAllAchieveCompleted() || !CheckAllTreasureGain()))
 		{
 			flag2 = false;
 			flag = true;
 			flag3 = false;
 			flag4 = false;
-			text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AchieveWinRestart);
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AchieveWinWithdraw);
+			p3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_AchieveWinRestart);
+			p2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_AchieveWinWithdraw);
 		}
 		else if (BattleStaticVar.battleType == BattleType.BattleType_Mountain && CheckAnyFormActorDead(battleRecord) && !CheckLastMountainBattleNode())
 		{
@@ -1603,8 +1603,8 @@ public class BattleManager : Singleton<BattleManager>
 			flag = true;
 			flag3 = true;
 			flag4 = true;
-			text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidDeadWinRestart);
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidDeadWinWithdraw);
+			p3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_CaveRaidDeadWinRestart);
+			p2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_CaveRaidDeadWinWithdraw);
 		}
 		else if (BattleStaticVar.battleType == BattleType.BattleType_TearlessGate && CheckAnyFormActorDead(battleRecord))
 		{
@@ -1612,8 +1612,8 @@ public class BattleManager : Singleton<BattleManager>
 			flag = true;
 			flag3 = true;
 			flag4 = true;
-			text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateDeadWinRestart);
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateDeadWinWithdraw);
+			p3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_TearlessGateDeadWinRestart);
+			p2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_TearlessGateDeadWinWithdraw);
 		}
 		else if (BattleStaticVar.battleType == BattleType.BattleType_ClimbTower && CheckAnyFormActorDead(battleRecord))
 		{
@@ -1621,27 +1621,27 @@ public class BattleManager : Singleton<BattleManager>
 			flag = true;
 			flag3 = true;
 			flag4 = true;
-			text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanDeadWinRestart);
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanDeadWinWithdraw);
+			p3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_XuanYuanDeadWinRestart);
+			p2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_XuanYuanDeadWinWithdraw);
 		}
-		if (flag && GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_Regret, out var _) && Singleton<WithdrawLocalHandler>.Instance.CanShowWithdrawButton() && Singleton<WithdrawLocalHandler>.Instance.CanWithdraw() && Singleton<BattleWithdrawManager>.Instance.hasWithdrawKeyFrame)
+		if (flag && GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_Regret, out var _) && Singleton<WithdrawLocalHandler>.Instance.CanShowWithdrawButton() && Singleton<WithdrawLocalHandler>.Instance.CanWithdraw() && Singleton<BattleWithdrawManager>.Instance.hasWithdrawKeyFrame)
 		{
 			System.Action action = () =>
 			{
 				BattleUITask uITask = BattleUITask.GetUITask();
 				if (uITask != null)
 				{
-					uITask.ShowOrHideBattleUIPrefab(_1: true);
-					uITask.StartWithdraw(_1: false);
+					uITask.ShowOrHideBattleUIPrefab(p1: true);
+					uITask.StartWithdraw(p1: false);
 				}
 			};
 			if (flag4)
 			{
-				MessageBox.Show(text, _1, action);
+				MessageBox.Show(p2, p1, action);
 			}
 			else
 			{
-				MessageBox.Show(text, action, _1);
+				MessageBox.Show(p2, action, p1);
 			}
 			result = true;
 		}
@@ -1649,32 +1649,32 @@ public class BattleManager : Singleton<BattleManager>
 		{
 			if (flag3)
 			{
-				MessageBox.Show(text2, _1, () =>
+				MessageBox.Show(p3, p1, () =>
 				{
 					RestartBattle();
 				});
 			}
 			else
 			{
-				MessageBox.Show(text2, () =>
+				MessageBox.Show(p3, () =>
 				{
 					RestartBattle();
-				}, _1);
+				}, p1);
 			}
 			result = true;
 		}
 		else
 		{
-			_1?.Invoke();
+			p1?.Invoke();
 		}
 		return result;
 	}
 
-	private bool CheckAnyFormActorDead(BattleRecord _1)
+	private bool CheckAnyFormActorDead(BattleRecord p1)
 	{
 		BattleTeamBase hostTeam = TeamUtility.GetHostTeam();
 		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = null;
-		foreach (PlayerTeamBattleFormationInfo playerFormation in _1.m_playerFormationList)
+		foreach (PlayerTeamBattleFormationInfo playerFormation in p1.m_playerFormationList)
 		{
 			if (playerFormation.m_playerCtxKey == BattleStaticVar.hostUserId)
 			{
@@ -1688,9 +1688,9 @@ public class BattleManager : Singleton<BattleManager>
 		foreach (PlayerTeamBattleFormationInfo.Item member in playerTeamBattleFormationInfo.m_members)
 		{
 			bool flag = false;
-			foreach (BattleActorBase item in hostTeam._0024JHA())
+			foreach (BattleActorBase item in hostTeam._0024yHA())
 			{
-				if (item._0024AFC() == member.m_actorId)
+				if (item._0024wgC() == member.m_actorId)
 				{
 					flag = true;
 					break;
@@ -1706,7 +1706,7 @@ public class BattleManager : Singleton<BattleManager>
 
 	private bool CheckLastMountainBattleNode()
 	{
-		return GameStaticVar.gamePlayer._0024kyd() == GameStaticVar.gamePlayer._0024myd().Count - 1;
+		return GameStaticVar.gamePlayer._0024mzd() == GameStaticVar.gamePlayer._0024ozd().Count - 1;
 	}
 
 	private bool CheckAllAchieveCompleted()
@@ -1714,7 +1714,7 @@ public class BattleManager : Singleton<BattleManager>
 		List<int> list = new List<int>();
 		if (mainBattle != null)
 		{
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo = mainBattle._0024gdd();
+			ConfigDataBattleSceneInfo configDataBattleSceneInfo = mainBattle._0024ied();
 			if (configDataBattleSceneInfo != null)
 			{
 				foreach (ConfigDataBattleAchievementInfo battleAchievementInfo in configDataBattleSceneInfo.BattleAchievementInfos)
@@ -1725,7 +1725,7 @@ public class BattleManager : Singleton<BattleManager>
 					}
 				}
 			}
-			BattleRecord battleRecord = mainBattle._0024NwA();
+			BattleRecord battleRecord = mainBattle._0024HWA();
 			if (battleRecord != null)
 			{
 				foreach (int achievement in battleRecord.m_achievements)
@@ -1742,18 +1742,18 @@ public class BattleManager : Singleton<BattleManager>
 		List<int> list = new List<int>();
 		if (mainBattle != null)
 		{
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo = mainBattle._0024gdd();
+			ConfigDataBattleSceneInfo configDataBattleSceneInfo = mainBattle._0024ied();
 			if (configDataBattleSceneInfo != null)
 			{
 				foreach (int battleTreasureBoxId in configDataBattleSceneInfo.BattleTreasureBoxIds)
 				{
-					if (!GameStaticVar.gamePlayer._0024QJd().Contains(battleTreasureBoxId))
+					if (!GameStaticVar.gamePlayer._0024SKd().Contains(battleTreasureBoxId))
 					{
 						list.Add(battleTreasureBoxId);
 					}
 				}
 			}
-			BattleRecord battleRecord = mainBattle._0024NwA();
+			BattleRecord battleRecord = mainBattle._0024HWA();
 			if (battleRecord != null)
 			{
 				foreach (int treasureBoxId in battleRecord.m_treasureBoxIds)
@@ -1773,7 +1773,7 @@ public class BattleManager : Singleton<BattleManager>
 			{
 				return new BattleResultRecordReplay(m_replayContext);
 			}
-			if (BattleHelper._0024NUb(_1: false))
+			if (BattleHelper._0024vvb(p1: false))
 			{
 				return new BattleResultPeakArenaReplay(m_replayContext);
 			}
@@ -1812,7 +1812,7 @@ public class BattleManager : Singleton<BattleManager>
 			case BattleType.BattleType_OldRegionTeam:
 				return new BattleResultOldRegionTeam();
 			case BattleType.BattleType_PeakArena:
-				if (m_mainBattle._0024Sed()._0024keb())
+				if (m_mainBattle._0024Ufd()._0024PEb())
 				{
 					return new BattleResultFriendlyArena();
 				}
@@ -1820,7 +1820,7 @@ public class BattleManager : Singleton<BattleManager>
 				{
 					return new BattleResultPeakArenaWatch();
 				}
-				if (m_mainBattle._0024sXA())
+				if (m_mainBattle._0024myA())
 				{
 					return new BattleResultPeakArenaBo3();
 				}
@@ -1831,7 +1831,7 @@ public class BattleManager : Singleton<BattleManager>
 				return new BattleResultPeakArena();
 			case BattleType.BattleType_PeakArenaPlus:
 			case BattleType.BattleType_PeakArenaOldWorld:
-				if (m_mainBattle._0024Sed()._0024keb())
+				if (m_mainBattle._0024Ufd()._0024PEb())
 				{
 					return new BattleResultFriendlyArena();
 				}
@@ -1848,7 +1848,7 @@ public class BattleManager : Singleton<BattleManager>
 		case BattleType.BattleType_Rift:
 			return new BattleResultRift();
 		case BattleType.BattleType_RiftReview:
-			if (RiftReviewUtils.IsAchievementDialogueBattle(m_mainBattle._0024gdd().ID))
+			if (RiftReviewUtils.IsAchievementDialogueBattle(m_mainBattle._0024ied().ID))
 			{
 				return new BattleResultRiftReviewDialogue();
 			}
@@ -1924,6 +1924,8 @@ public class BattleManager : Singleton<BattleManager>
 			return new BattleResultPreviewLevel();
 		case BattleType.BattleType_SkillEffectPreview:
 			return new BattleResultSkillEffectPreview();
+		case BattleType.BattleType_MajorBattleField:
+			return new BattleResultMajorBattleField();
 		case BattleType.BattleType_FaBaoChallenge:
 			return new BattleResultFabaoChallenge();
 		case BattleType.BattleType_FengShen:
@@ -1968,14 +1970,14 @@ public class BattleManager : Singleton<BattleManager>
 		}
 	}
 
-	public void PauseBattleStateMachine(BattleStateMachine.PauseType _1)
+	public void PauseBattleStateMachine(BattleStateMachine.PauseType p1)
 	{
-		m_stateMachine.Pause(_1);
+		m_stateMachine.Pause(p1);
 	}
 
-	public void ResumeBattleStateMachine(BattleStateMachine.PauseType _1)
+	public void ResumeBattleStateMachine(BattleStateMachine.PauseType p1)
 	{
-		m_stateMachine.Resume(_1);
+		m_stateMachine.Resume(p1);
 	}
 
 	public void OnUseWorldRiftTicket()
@@ -1984,26 +1986,26 @@ public class BattleManager : Singleton<BattleManager>
 		{
 			MessageBox.Show(StringTableId.StringTableId_CouponMsg, () =>
 			{
-				FinalizeBattle(_1: true);
+				FinalizeBattle(p1: true);
 			}, null);
 		}
 	}
 
-	public void FinalizeBattle(bool _1)
+	public void FinalizeBattle(bool p1)
 	{
 		if (m_mainBattle != null)
 		{
-			m_useWorldRiftTicket = _1;
-			BattleRecord battleRecord = m_mainBattle._0024NwA();
-			if (_1)
+			m_useWorldRiftTicket = p1;
+			BattleRecord battleRecord = m_mainBattle._0024HWA();
+			if (p1)
 			{
-				battleRecord.m_winTeam = ((BattleStaticVar.hostTeam != null) ? BattleStaticVar.hostTeam._0024hHA() : BattleTeamType.Invalid);
+				battleRecord.m_winTeam = ((BattleStaticVar.hostTeam != null) ? BattleStaticVar.hostTeam._0024VHA() : BattleTeamType.Invalid);
 			}
 			OnBattleFinalize(battleRecord);
 		}
 	}
 
-	public void ResetBattle(System.Action _1)
+	public void ResetBattle(System.Action p1)
 	{
 		if (Singleton<BattleManager>.HasInstance)
 		{
@@ -2012,11 +2014,11 @@ public class BattleManager : Singleton<BattleManager>
 			{
 				DialogUITask.PauseUITask();
 				Singleton<BattleManager>.Instance.ClearProcessHandlerClips();
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 			else
 			{
-				Singleton<BattleManager>.Instance.AddEndCallbackClipOrInvoke(_1);
+				Singleton<BattleManager>.Instance.AddEndCallbackClipOrInvoke(p1);
 			}
 		}
 	}
@@ -2030,8 +2032,8 @@ public class BattleManager : Singleton<BattleManager>
 	{
 		try
 		{
-			bool flag = GameStaticVar.gamePlayer._0024mAD() >= 0;
-			return GameStaticVar.gamePlayer._0024fde(mainBattle._0024ADd()) & flag;
+			bool flag = GameStaticVar.gamePlayer._0024oBD() >= 0;
+			return GameStaticVar.gamePlayer._0024Nee(mainBattle._0024CEd()) & flag;
 		}
 		catch (Exception ex)
 		{
@@ -2040,10 +2042,10 @@ public class BattleManager : Singleton<BattleManager>
 		}
 	}
 
-	public bool SummonHuanShou(Grid2D _1, out int _1)
+	public bool SummonHuanShou(Grid2D p1, out int p2)
 	{
-		int num = 0;
-		return GameStaticVar.playerContext.ManualActionCtxMakeSummonHuanShou(BattleStaticVar.hostTeamControllerId, num, _1, out _1);
+		int p3 = 0;
+		return GameStaticVar.playerContext.ManualActionCtxMakeSummonHuanShou(BattleStaticVar.hostTeamControllerId, p3, p1, out p2);
 	}
 
 	public void UnLoadUnusedResInBattle()
@@ -2074,7 +2076,7 @@ public class BattleManager : Singleton<BattleManager>
 
 	public bool NeedUnloadUnusedRes()
 	{
-		if (BattleHelper._0024MUb())
+		if (BattleHelper._0024uvb())
 		{
 			return true;
 		}
@@ -2087,7 +2089,7 @@ public class BattleManager : Singleton<BattleManager>
 
 	public void ReleaseResMemoryIfNeed()
 	{
-		if (!DeviceInfoRatingHelper._0024mNb())
+		if (!DeviceInfoRatingHelper._0024sob())
 		{
 			return;
 		}
@@ -2098,7 +2100,7 @@ public class BattleManager : Singleton<BattleManager>
 		}
 		int num = 204800;
 		int num2 = 20;
-		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024PUd();
 		double totalSeconds = (dateTime - m_releaseTime).TotalSeconds;
 		if (deviceLimitMemory < num >> 1)
 		{

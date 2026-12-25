@@ -113,7 +113,7 @@ public sealed class ConfigDataSouShenMissionRefinerInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -128,7 +128,7 @@ public sealed class ConfigDataSouShenMissionRefinerInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024Shb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenMissionRefinerInfo()
@@ -136,17 +136,17 @@ public sealed class ConfigDataSouShenMissionRefinerInfo : IMessage<ConfigDataSou
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenMissionRefinerInfo(ConfigDataSouShenMissionRefinerInfo _1)
+	public ConfigDataSouShenMissionRefinerInfo(ConfigDataSouShenMissionRefinerInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NPCCharId_ = _1.NPCCharId_;
-		DefaultActionList_ = _1.DefaultActionList_.Clone();
-		UnlockConds_ = _1.UnlockConds_.Clone();
-		DialogueId_ = _1.DialogueId_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescriptionStrKey_ = _1.DescriptionStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NPCCharId_ = p1.NPCCharId_;
+		DefaultActionList_ = p1.DefaultActionList_.Clone();
+		UnlockConds_ = p1.UnlockConds_.Clone();
+		DialogueId_ = p1.DialogueId_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescriptionStrKey_ = p1.DescriptionStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -156,51 +156,51 @@ public sealed class ConfigDataSouShenMissionRefinerInfo : IMessage<ConfigDataSou
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenMissionRefinerInfo);
+		return Equals(p1 as ConfigDataSouShenMissionRefinerInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenMissionRefinerInfo _1)
+	public bool Equals(ConfigDataSouShenMissionRefinerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (NPCCharId != _1.NPCCharId)
+		if (NPCCharId != p1.NPCCharId)
 		{
 			return false;
 		}
-		if (!DefaultActionList_.Equals(_1.DefaultActionList_))
+		if (!DefaultActionList_.Equals(p1.DefaultActionList_))
 		{
 			return false;
 		}
-		if (!UnlockConds_.Equals(_1.UnlockConds_))
+		if (!UnlockConds_.Equals(p1.UnlockConds_))
 		{
 			return false;
 		}
-		if (DialogueId != _1.DialogueId)
+		if (DialogueId != p1.DialogueId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescriptionStrKey != _1.DescriptionStrKey)
+		if (DescriptionStrKey != p1.DescriptionStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -243,38 +243,38 @@ public sealed class ConfigDataSouShenMissionRefinerInfo : IMessage<ConfigDataSou
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (NPCCharId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(NPCCharId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(NPCCharId);
 		}
-		DefaultActionList_.WriteTo(_1, _repeated_DefaultActionList_codec);
-		UnlockConds_.WriteTo(_1, _repeated_UnlockConds_codec);
+		DefaultActionList_.WriteTo(p1, _repeated_DefaultActionList_codec);
+		UnlockConds_.WriteTo(p1, _repeated_UnlockConds_codec);
 		if (DialogueId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DialogueId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DialogueId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DescriptionStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(DescriptionStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -312,24 +312,24 @@ public sealed class ConfigDataSouShenMissionRefinerInfo : IMessage<ConfigDataSou
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenMissionRefinerInfo _1)
+	public void MergeFrom(ConfigDataSouShenMissionRefinerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.NPCCharId != 0)
+		if (p1.NPCCharId != 0)
 		{
-			NPCCharId = _1.NPCCharId;
+			NPCCharId = p1.NPCCharId;
 		}
 		if (DefaultActionList_ == CommonFields.DefaultStrings)
 		{
 			DefaultActionList_ = CommonFields.TempStrings;
-			DefaultActionList_.Add(_1.DefaultActionList_);
+			DefaultActionList_.Add(p1.DefaultActionList_);
 			if (DefaultActionList_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -341,12 +341,12 @@ public sealed class ConfigDataSouShenMissionRefinerInfo : IMessage<ConfigDataSou
 		}
 		else
 		{
-			DefaultActionList_.Add(_1.DefaultActionList_);
+			DefaultActionList_.Add(p1.DefaultActionList_);
 		}
 		if (UnlockConds_ == CommonFields.DefaultInts)
 		{
 			UnlockConds_ = CommonFields.TempInts;
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 			if (UnlockConds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -358,45 +358,45 @@ public sealed class ConfigDataSouShenMissionRefinerInfo : IMessage<ConfigDataSou
 		}
 		else
 		{
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 		}
-		if (_1.DialogueId != 0)
+		if (p1.DialogueId != 0)
 		{
-			DialogueId = _1.DialogueId;
+			DialogueId = p1.DialogueId;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescriptionStrKey.Length != 0)
+		if (p1.DescriptionStrKey.Length != 0)
 		{
-			DescriptionStrKey = _1.DescriptionStrKey;
+			DescriptionStrKey = p1.DescriptionStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				NPCCharId = _1.ReadInt32();
+				NPCCharId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (DefaultActionList_ == CommonFields.DefaultStrings)
 				{
 					DefaultActionList_ = CommonFields.TempStrings;
-					DefaultActionList_.AddEntriesFrom(_1, _repeated_DefaultActionList_codec);
+					DefaultActionList_.AddEntriesFrom(p1, _repeated_DefaultActionList_codec);
 					if (DefaultActionList_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -408,7 +408,7 @@ public sealed class ConfigDataSouShenMissionRefinerInfo : IMessage<ConfigDataSou
 				}
 				else
 				{
-					DefaultActionList_.AddEntriesFrom(_1, _repeated_DefaultActionList_codec);
+					DefaultActionList_.AddEntriesFrom(p1, _repeated_DefaultActionList_codec);
 				}
 				break;
 			case 40u:
@@ -416,7 +416,7 @@ public sealed class ConfigDataSouShenMissionRefinerInfo : IMessage<ConfigDataSou
 				if (UnlockConds_ == CommonFields.DefaultInts)
 				{
 					UnlockConds_ = CommonFields.TempInts;
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 					if (UnlockConds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -428,17 +428,17 @@ public sealed class ConfigDataSouShenMissionRefinerInfo : IMessage<ConfigDataSou
 				}
 				else
 				{
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 				}
 				break;
 			case 48u:
-				DialogueId = _1.ReadInt32();
+				DialogueId = p1.ReadInt32();
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				DescriptionStrKey = string.Intern(_1.ReadString());
+				DescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

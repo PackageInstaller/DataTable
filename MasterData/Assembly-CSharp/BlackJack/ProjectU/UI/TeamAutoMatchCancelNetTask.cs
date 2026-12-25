@@ -32,9 +32,9 @@ public class TeamAutoMatchCancelNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnTeamAutoMatchCancelAck(int _1)
+	private void OnTeamAutoMatchCancelAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -59,9 +59,9 @@ public class ArrestWarrantUIController : UnchartedDailyUIController
 		}
 	}
 
-	public void UpdateView(UnchartedGroupInfo _1)
+	public void UpdateView(UnchartedGroupInfo p1)
 	{
-		RefreshItemList(_1, _1: false);
+		RefreshItemList(p1, p2: false);
 		RefreshResourceGroup();
 	}
 
@@ -70,8 +70,8 @@ public class ArrestWarrantUIController : UnchartedDailyUIController
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	protected override UnchartedDailyTrainItemUIController AddItemComponent(GameObject _1)
+	protected override UnchartedDailyTrainItemUIController AddItemComponent(GameObject p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<ArrestWarrantTrainItemUIController>(_1);
+		return GameObjectUtility.AddControllerToGameObject<ArrestWarrantTrainItemUIController>(p1);
 	}
 }

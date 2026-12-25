@@ -46,32 +46,32 @@ public class PlayerInfoNameplateUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateItemInfo(ConfigDataNameplateInfo _1, bool _1, bool _1)
+	public void UpdateItemInfo(ConfigDataNameplateInfo p1, bool p2, bool p3)
 	{
-		NameplateId = _1.ID;
-		m_stateController.SetToUIStateExtra(_1 ? "Normal" : "Lock", true);
-		SetSelect(_1);
-		GameObject gameObject = UIUtility.SetPlayerNameplate(m_nameTagDummy.transform, _1.ID);
+		NameplateId = p1.ID;
+		m_stateController.SetToUIStateExtra(p2 ? "Normal" : "Lock", p2: true);
+		SetSelect(p3);
+		GameObject gameObject = UIUtility.SetPlayerNameplate(m_nameTagDummy.transform, p1.ID);
 		if (gameObject != null)
 		{
 			CommonUIStateController componentInChildren = gameObject.GetComponentInChildren<CommonUIStateController>();
 			if (componentInChildren != null)
 			{
-				componentInChildren.SetToUIStateExtra(_1 ? "Normal" : "Unavailable", true);
+				componentInChildren.SetToUIStateExtra(p2 ? "Normal" : "Unavailable", p2: true);
 			}
 		}
-		m_inUseGroup.SetActive(GameStaticVar.gamePlayer._0024gyD().EquipTitleId == _1.ID);
-		m_defaultGroup.SetActiveSafely(_1.ID == ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DefaultNameplate));
-		DateTime _2 = DateTime.MinValue;
-		DateTime _3 = DateTime.MinValue;
-		bool flag = PlayerInfoUtility.IsNameplateInfoTimeLimit(_1.ID, ref _2, ref _3);
-		m_limitedGroup.SetActiveSafely(flag);
+		m_inUseGroup.SetActive(GameStaticVar.gamePlayer._0024izD().EquipTitleId == p1.ID);
+		m_defaultGroup.SetActiveSafely(p1.ID == ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_DefaultNameplate));
+		DateTime p4 = DateTime.MinValue;
+		DateTime p5 = DateTime.MinValue;
+		bool p6 = PlayerInfoUtility.IsNameplateInfoTimeLimit(p1.ID, ref p4, ref p5);
+		m_limitedGroup.SetActiveSafely(p6);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_isSelect = _1;
-		m_selectedImage.SetActiveSafely(_1);
+		m_isSelect = p1;
+		m_selectedImage.SetActiveSafely(p1);
 	}
 
 	private void OnSelectedToggleValueChange()
@@ -92,14 +92,14 @@ public class PlayerInfoNameplateUIController : UIControllerBase
 		}
 	}
 
-	public void RegisterItemClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemClickEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemClick = _1;
+		m_scrollItemCtrl.EventOnUIItemClick = p1;
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemNeedFill = _1;
+		m_scrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
 	public int ItemIndex()

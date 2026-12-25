@@ -616,6 +616,10 @@ public static class ConstDefine
 
 	public const string BattleLineRenderPrefabPath = "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX_ABS/BattleLineRenderFX/Prefab/BattleLine.prefab";
 
+	public const string SkillLandingPreviewLinePrefabPath = "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX_ABS/BattleLineRenderFX/Prefab/BattleLinePreview.prefab";
+
+	public const string SkillLandingPreviewMatPath = "Assets/GameProject/RuntimeAssets/Characters/Common_ABS/Material_Effect_Preview.mat";
+
 	public const string MapResPath = "Assets/GameProject/RuntimeAssets/Scenes/{0}{1}{2}.unity";
 
 	public const string MapResPathHeader = "Assets/GameProject/RuntimeAssets/Scenes/";

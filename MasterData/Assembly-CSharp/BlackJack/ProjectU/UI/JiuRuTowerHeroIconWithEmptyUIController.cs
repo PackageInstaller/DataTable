@@ -8,16 +8,16 @@ public class JiuRuTowerHeroIconWithEmptyUIController : JiuRuTowerHeroIconUIContr
 	[AutoBind("./EmptyImage", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_emptyImage;
 
-	public override void UpdateHeroIcon(int _1, bool _1 = true)
+	public override void UpdateHeroIcon(int p1, bool p2 = true)
 	{
-		UpdateEmptyIcon(_1: false);
-		base.UpdateHeroIcon(_1);
+		UpdateEmptyIcon(p1: false);
+		base.UpdateHeroIcon(p1);
 	}
 
-	public void UpdateEmptyIcon(bool _1 = true)
+	public void UpdateEmptyIcon(bool p1 = true)
 	{
-		m_emptyImage.SetActiveSafely(_1);
-		m_bgIcon.SetActiveSafely(!_1);
-		m_heroIconImage.SetActiveSafely(!_1);
+		m_emptyImage.SetActiveSafely(p1);
+		m_bgIcon.SetActiveSafely(!p1);
+		m_heroIconImage.SetActiveSafely(!p1);
 	}
 }

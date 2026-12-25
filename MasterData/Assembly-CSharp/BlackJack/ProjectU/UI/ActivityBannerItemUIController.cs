@@ -28,26 +28,26 @@ public class ActivityBannerItemUIController : UIControllerBase
 	{
 		m_scrollItem.Init(this);
 		ScrollItemBaseUIController scrollItem = m_scrollItem;
-		scrollItem.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItem.EventOnUIItemNeedFill, (Action<UIControllerBase>)delegate
+		scrollItem.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItem.EventOnUIItemNeedFill, (Action<UIControllerBase>)((UIControllerBase p1) =>
 		{
 			if (EventOnUIItemNeedFill != null)
 			{
 				EventOnUIItemNeedFill(m_scrollItem.ItemIndex, this);
 			}
-		});
+		}));
 		ScrollItemBaseUIController scrollItem2 = m_scrollItem;
-		scrollItem2.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(scrollItem2.EventOnUIItemClick, (Action<UIControllerBase>)delegate
+		scrollItem2.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(scrollItem2.EventOnUIItemClick, (Action<UIControllerBase>)((UIControllerBase p1) =>
 		{
 			if (m_config != null && EventOnBannerClicked != null)
 			{
 				EventOnBannerClicked(m_config);
 			}
-		});
+		}));
 	}
 
-	public void UpdateView(ConfigDataActivitySmallBanner _1)
+	public void UpdateView(ConfigDataActivitySmallBanner p1)
 	{
-		m_config = _1;
-		m_iconImage.sprite = AssetUtility.GetSprite(_1.Image);
+		m_config = p1;
+		m_iconImage.sprite = AssetUtility.GetSprite(p1.Image);
 	}
 }

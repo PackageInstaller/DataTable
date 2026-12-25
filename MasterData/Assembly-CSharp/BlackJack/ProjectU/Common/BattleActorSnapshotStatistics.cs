@@ -6,31 +6,31 @@ namespace BlackJack.ProjectU.Common;
 public class BattleActorSnapshotStatistics : IEquatable<BattleActorSnapshotStatistics>
 {
 	[CompilerGenerated]
-	private int _0024baA;
+	private int _0024taA;
 
 	[CompilerGenerated]
-	private int _0024BaA;
+	private int _0024TaA;
 
 	[CompilerGenerated]
-	private int _0024caA;
+	private int _0024uaA;
 
 	[CompilerGenerated]
-	private int _0024CaA;
+	private int _0024UaA;
 
 	[CompilerGenerated]
-	private Grid2D _0024daA;
+	private Grid2D _0024vaA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024baA;
+			return _0024taA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024baA = value;
+			_0024taA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class BattleActorSnapshotStatistics : IEquatable<BattleActorSnapshotStati
 		[CompilerGenerated]
 		get
 		{
-			return _0024BaA;
+			return _0024TaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BaA = value;
+			_0024TaA = value;
 		}
 	}
 
@@ -53,12 +53,12 @@ public class BattleActorSnapshotStatistics : IEquatable<BattleActorSnapshotStati
 		[CompilerGenerated]
 		get
 		{
-			return _0024caA;
+			return _0024uaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024caA = value;
+			_0024uaA = value;
 		}
 	}
 
@@ -67,12 +67,12 @@ public class BattleActorSnapshotStatistics : IEquatable<BattleActorSnapshotStati
 		[CompilerGenerated]
 		get
 		{
-			return _0024CaA;
+			return _0024UaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CaA = value;
+			_0024UaA = value;
 		}
 	}
 
@@ -81,47 +81,47 @@ public class BattleActorSnapshotStatistics : IEquatable<BattleActorSnapshotStati
 		[CompilerGenerated]
 		get
 		{
-			return _0024daA;
+			return _0024vaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024daA = value;
+			_0024vaA = value;
 		}
 	}
 
-	public bool Equals(BattleActorSnapshotStatistics _1)
+	public bool Equals(BattleActorSnapshotStatistics p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (this == _1)
+		if (this == p1)
 		{
 			return true;
 		}
-		if (CharId == _1.CharId && ActorId == _1.ActorId && Hp == _1.Hp && Shield == _1.Shield)
+		if (CharId == p1.CharId && ActorId == p1.ActorId && Hp == p1.Hp && Shield == p1.Shield)
 		{
-			return Location.Equals(_1.Location);
+			return Location.Equals(p1.Location);
 		}
 		return false;
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (this == _1)
+		if (this == p1)
 		{
 			return true;
 		}
-		if (_1.GetType() != GetType())
+		if (p1.GetType() != GetType())
 		{
 			return false;
 		}
-		return Equals((BattleActorSnapshotStatistics)_1);
+		return Equals((BattleActorSnapshotStatistics)p1);
 	}
 
 	public override int GetHashCode()

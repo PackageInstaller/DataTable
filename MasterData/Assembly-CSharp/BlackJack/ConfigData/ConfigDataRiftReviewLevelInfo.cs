@@ -224,22 +224,22 @@ public sealed class ConfigDataRiftReviewLevelInfo : IMessage<ConfigDataRiftRevie
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRiftReviewLevelInfo(ConfigDataRiftReviewLevelInfo _1)
+	public ConfigDataRiftReviewLevelInfo(ConfigDataRiftReviewLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FirstEnergySuccess_ = _1.FirstEnergySuccess_;
-		EnergySuccess_ = _1.EnergySuccess_;
-		EnergyFail_ = _1.EnergyFail_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		FirstCharacterExpReward_ = _1.FirstCharacterExpReward_;
-		CharacterExpReward_ = _1.CharacterExpReward_;
-		FirstPlayerExpReward_ = _1.FirstPlayerExpReward_;
-		PlayerExpReward_ = _1.PlayerExpReward_;
-		FirstRewardDropId_ = _1.FirstRewardDropId_;
-		AttackTeamBufGrids_ = _1.AttackTeamBufGrids_.Clone();
-		AttackTeamBufId_ = _1.AttackTeamBufId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FirstEnergySuccess_ = p1.FirstEnergySuccess_;
+		EnergySuccess_ = p1.EnergySuccess_;
+		EnergyFail_ = p1.EnergyFail_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		FirstCharacterExpReward_ = p1.FirstCharacterExpReward_;
+		CharacterExpReward_ = p1.CharacterExpReward_;
+		FirstPlayerExpReward_ = p1.FirstPlayerExpReward_;
+		PlayerExpReward_ = p1.PlayerExpReward_;
+		FirstRewardDropId_ = p1.FirstRewardDropId_;
+		AttackTeamBufGrids_ = p1.AttackTeamBufGrids_.Clone();
+		AttackTeamBufId_ = p1.AttackTeamBufId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -249,71 +249,71 @@ public sealed class ConfigDataRiftReviewLevelInfo : IMessage<ConfigDataRiftRevie
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRiftReviewLevelInfo);
+		return Equals(p1 as ConfigDataRiftReviewLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRiftReviewLevelInfo _1)
+	public bool Equals(ConfigDataRiftReviewLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FirstEnergySuccess != _1.FirstEnergySuccess)
+		if (FirstEnergySuccess != p1.FirstEnergySuccess)
 		{
 			return false;
 		}
-		if (EnergySuccess != _1.EnergySuccess)
+		if (EnergySuccess != p1.EnergySuccess)
 		{
 			return false;
 		}
-		if (EnergyFail != _1.EnergyFail)
+		if (EnergyFail != p1.EnergyFail)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (FirstCharacterExpReward != _1.FirstCharacterExpReward)
+		if (FirstCharacterExpReward != p1.FirstCharacterExpReward)
 		{
 			return false;
 		}
-		if (CharacterExpReward != _1.CharacterExpReward)
+		if (CharacterExpReward != p1.CharacterExpReward)
 		{
 			return false;
 		}
-		if (FirstPlayerExpReward != _1.FirstPlayerExpReward)
+		if (FirstPlayerExpReward != p1.FirstPlayerExpReward)
 		{
 			return false;
 		}
-		if (PlayerExpReward != _1.PlayerExpReward)
+		if (PlayerExpReward != p1.PlayerExpReward)
 		{
 			return false;
 		}
-		if (FirstRewardDropId != _1.FirstRewardDropId)
+		if (FirstRewardDropId != p1.FirstRewardDropId)
 		{
 			return false;
 		}
-		if (!AttackTeamBufGrids_.Equals(_1.AttackTeamBufGrids_))
+		if (!AttackTeamBufGrids_.Equals(p1.AttackTeamBufGrids_))
 		{
 			return false;
 		}
-		if (AttackTeamBufId != _1.AttackTeamBufId)
+		if (AttackTeamBufId != p1.AttackTeamBufId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -379,67 +379,67 @@ public sealed class ConfigDataRiftReviewLevelInfo : IMessage<ConfigDataRiftRevie
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FirstEnergySuccess != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FirstEnergySuccess);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FirstEnergySuccess);
 		}
 		if (EnergySuccess != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(EnergySuccess);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(EnergySuccess);
 		}
 		if (EnergyFail != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(EnergyFail);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(EnergyFail);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (FirstCharacterExpReward != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(FirstCharacterExpReward);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(FirstCharacterExpReward);
 		}
 		if (CharacterExpReward != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CharacterExpReward);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CharacterExpReward);
 		}
 		if (FirstPlayerExpReward != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(FirstPlayerExpReward);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(FirstPlayerExpReward);
 		}
 		if (PlayerExpReward != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(PlayerExpReward);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(PlayerExpReward);
 		}
 		if (FirstRewardDropId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(FirstRewardDropId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(FirstRewardDropId);
 		}
-		AttackTeamBufGrids_.WriteTo(_1, _repeated_AttackTeamBufGrids_codec);
+		AttackTeamBufGrids_.WriteTo(p1, _repeated_AttackTeamBufGrids_codec);
 		if (AttackTeamBufId != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(AttackTeamBufId);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(AttackTeamBufId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -500,56 +500,56 @@ public sealed class ConfigDataRiftReviewLevelInfo : IMessage<ConfigDataRiftRevie
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRiftReviewLevelInfo _1)
+	public void MergeFrom(ConfigDataRiftReviewLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.FirstEnergySuccess != 0)
+		if (p1.FirstEnergySuccess != 0)
 		{
-			FirstEnergySuccess = _1.FirstEnergySuccess;
+			FirstEnergySuccess = p1.FirstEnergySuccess;
 		}
-		if (_1.EnergySuccess != 0)
+		if (p1.EnergySuccess != 0)
 		{
-			EnergySuccess = _1.EnergySuccess;
+			EnergySuccess = p1.EnergySuccess;
 		}
-		if (_1.EnergyFail != 0)
+		if (p1.EnergyFail != 0)
 		{
-			EnergyFail = _1.EnergyFail;
+			EnergyFail = p1.EnergyFail;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.FirstCharacterExpReward != 0)
+		if (p1.FirstCharacterExpReward != 0)
 		{
-			FirstCharacterExpReward = _1.FirstCharacterExpReward;
+			FirstCharacterExpReward = p1.FirstCharacterExpReward;
 		}
-		if (_1.CharacterExpReward != 0)
+		if (p1.CharacterExpReward != 0)
 		{
-			CharacterExpReward = _1.CharacterExpReward;
+			CharacterExpReward = p1.CharacterExpReward;
 		}
-		if (_1.FirstPlayerExpReward != 0)
+		if (p1.FirstPlayerExpReward != 0)
 		{
-			FirstPlayerExpReward = _1.FirstPlayerExpReward;
+			FirstPlayerExpReward = p1.FirstPlayerExpReward;
 		}
-		if (_1.PlayerExpReward != 0)
+		if (p1.PlayerExpReward != 0)
 		{
-			PlayerExpReward = _1.PlayerExpReward;
+			PlayerExpReward = p1.PlayerExpReward;
 		}
-		if (_1.FirstRewardDropId != 0)
+		if (p1.FirstRewardDropId != 0)
 		{
-			FirstRewardDropId = _1.FirstRewardDropId;
+			FirstRewardDropId = p1.FirstRewardDropId;
 		}
 		if (AttackTeamBufGrids_ == CommonFields.DefaultConfActorPoses)
 		{
 			AttackTeamBufGrids_ = CommonFields.TempConfActorPoses;
-			AttackTeamBufGrids_.Add(_1.AttackTeamBufGrids_);
+			AttackTeamBufGrids_.Add(p1.AttackTeamBufGrids_);
 			if (AttackTeamBufGrids_.Count != 0)
 			{
 				CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -561,61 +561,61 @@ public sealed class ConfigDataRiftReviewLevelInfo : IMessage<ConfigDataRiftRevie
 		}
 		else
 		{
-			AttackTeamBufGrids_.Add(_1.AttackTeamBufGrids_);
+			AttackTeamBufGrids_.Add(p1.AttackTeamBufGrids_);
 		}
-		if (_1.AttackTeamBufId != 0)
+		if (p1.AttackTeamBufId != 0)
 		{
-			AttackTeamBufId = _1.AttackTeamBufId;
+			AttackTeamBufId = p1.AttackTeamBufId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FirstEnergySuccess = _1.ReadInt32();
+				FirstEnergySuccess = p1.ReadInt32();
 				break;
 			case 32u:
-				EnergySuccess = _1.ReadInt32();
+				EnergySuccess = p1.ReadInt32();
 				break;
 			case 40u:
-				EnergyFail = _1.ReadInt32();
+				EnergyFail = p1.ReadInt32();
 				break;
 			case 48u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 56u:
-				FirstCharacterExpReward = _1.ReadInt32();
+				FirstCharacterExpReward = p1.ReadInt32();
 				break;
 			case 64u:
-				CharacterExpReward = _1.ReadInt32();
+				CharacterExpReward = p1.ReadInt32();
 				break;
 			case 72u:
-				FirstPlayerExpReward = _1.ReadInt32();
+				FirstPlayerExpReward = p1.ReadInt32();
 				break;
 			case 80u:
-				PlayerExpReward = _1.ReadInt32();
+				PlayerExpReward = p1.ReadInt32();
 				break;
 			case 88u:
-				FirstRewardDropId = _1.ReadInt32();
+				FirstRewardDropId = p1.ReadInt32();
 				break;
 			case 98u:
 				if (AttackTeamBufGrids_ == CommonFields.DefaultConfActorPoses)
 				{
 					AttackTeamBufGrids_ = CommonFields.TempConfActorPoses;
-					AttackTeamBufGrids_.AddEntriesFrom(_1, _repeated_AttackTeamBufGrids_codec);
+					AttackTeamBufGrids_.AddEntriesFrom(p1, _repeated_AttackTeamBufGrids_codec);
 					if (AttackTeamBufGrids_.Count != 0)
 					{
 						CommonFields.TempConfActorPoses = new RepeatedField<ConfActorPose>();
@@ -627,11 +627,11 @@ public sealed class ConfigDataRiftReviewLevelInfo : IMessage<ConfigDataRiftRevie
 				}
 				else
 				{
-					AttackTeamBufGrids_.AddEntriesFrom(_1, _repeated_AttackTeamBufGrids_codec);
+					AttackTeamBufGrids_.AddEntriesFrom(p1, _repeated_AttackTeamBufGrids_codec);
 				}
 				break;
 			case 104u:
-				AttackTeamBufId = _1.ReadInt32();
+				AttackTeamBufId = p1.ReadInt32();
 				break;
 			}
 		}

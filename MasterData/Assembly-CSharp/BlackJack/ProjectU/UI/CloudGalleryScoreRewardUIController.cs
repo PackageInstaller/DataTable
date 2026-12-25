@@ -65,46 +65,46 @@ public class CloudGalleryScoreRewardUIController : UIControllerBase
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	public void UpdatePanel(int _1, bool _1, int _1, List<int> _1)
+	public void UpdatePanel(int p1, bool p2, int p3, List<int> p4)
 	{
-		m_totalScore = _1;
-		m_isPassedHardDifficulty = _1;
-		m_claimedTopScoreRewardId = _1;
-		UpdateScoreRewardItemList(_1);
-		m_totalScoreText.SetTextSafely(_1.ToString());
+		m_totalScore = p1;
+		m_isPassedHardDifficulty = p2;
+		m_claimedTopScoreRewardId = p3;
+		UpdateScoreRewardItemList(p4);
+		m_totalScoreText.SetTextSafely(p1.ToString());
 		ConfigDataCloudGalleryEntryInfo entryInfo = CloudGalleryHelper.GetEntryInfo();
 		m_descText.text = entryInfo.BonusDesc2;
 	}
 
-	private void UpdateScoreRewardItemList(List<int> _1)
+	private void UpdateScoreRewardItemList(List<int> p1)
 	{
-		m_scoreRewardIdList = _1;
-		m_verticalScrollRect.totalCount = _1.Count;
+		m_scoreRewardIdList = p1;
+		m_verticalScrollRect.totalCount = p1.Count;
 		m_verticalScrollRect.RefillCells();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		CloudGalleryScoreRewardItemUICtrl component = _1.GetComponent<CloudGalleryScoreRewardItemUICtrl>();
+		CloudGalleryScoreRewardItemUICtrl component = p2.GetComponent<CloudGalleryScoreRewardItemUICtrl>();
 		component.Init();
 		component.RegisterItemNeedFillEvent(OnScoreRewardItemFill);
 		component.RegisterItemGetRewardEvent(OnGetRewardButtonClick);
 	}
 
-	private void OnScoreRewardItemFill(UIControllerBase _1)
+	private void OnScoreRewardItemFill(UIControllerBase p1)
 	{
-		CloudGalleryScoreRewardItemUICtrl cloudGalleryScoreRewardItemUICtrl = _1 as CloudGalleryScoreRewardItemUICtrl;
+		CloudGalleryScoreRewardItemUICtrl cloudGalleryScoreRewardItemUICtrl = p1 as CloudGalleryScoreRewardItemUICtrl;
 		if (!(cloudGalleryScoreRewardItemUICtrl != null))
 		{
 			return;
@@ -115,31 +115,31 @@ public class CloudGalleryScoreRewardUIController : UIControllerBase
 			Debug.LogError("CloudGalleryScoreRewardUIController::OnScoreRewardItemFill Index out of range, ItemIndex:{0}", itemIndex);
 		}
 		ConfigDataCloudGalleryScoreRewardInfo configDataCloudGalleryScoreRewardInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryScoreRewardInfo(m_scoreRewardIdList.get_Item(itemIndex));
-		string text = "UnReached";
+		string p2 = "UnReached";
 		if (m_scoreRewardIdList.IndexOf(m_claimedTopScoreRewardId) >= itemIndex)
 		{
-			text = ((UnityEngine.Random.Range(0, 2) == 0) ? "Receive01" : "Receive02");
+			p2 = ((UnityEngine.Random.Range(0, 2) == 0) ? "Receive01" : "Receive02");
 		}
 		else if (m_totalScore >= configDataCloudGalleryScoreRewardInfo.Score)
 		{
-			text = "Receive03";
+			p2 = "Receive03";
 			foreach (CloudGalleryCondInfo unlockCondition in configDataCloudGalleryScoreRewardInfo.UnlockConditions)
 			{
 				if (unlockCondition.CondType == CloudGalleryConditionType.CloudGalleryConditionType_CompleteDifficultyRound && !m_isPassedHardDifficulty)
 				{
-					text = "UnReceive";
+					p2 = "UnReceive";
 				}
 			}
 		}
-		string text2 = ((itemIndex % 2 == 0) ? "White" : "Normal");
-		cloudGalleryScoreRewardItemUICtrl.UpdateView(text, text2, configDataCloudGalleryScoreRewardInfo);
+		string p3 = ((itemIndex % 2 == 0) ? "White" : "Normal");
+		cloudGalleryScoreRewardItemUICtrl.UpdateView(p2, p3, configDataCloudGalleryScoreRewardInfo);
 	}
 
-	private void OnGetRewardButtonClick(int _1)
+	private void OnGetRewardButtonClick(int p1)
 	{
 		if (ActionOnClaimButtonClick != null)
 		{
-			ActionOnClaimButtonClick(_1);
+			ActionOnClaimButtonClick(p1);
 		}
 	}
 

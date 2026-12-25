@@ -5,35 +5,35 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufSummonFacilitiesOnGridSelectAfterCastSkill : ActorBufSummonFacilityOnGridSelect
 {
-	public ActorBufSummonFacilitiesOnGridSelectAfterCastSkill(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufSummonFacilitiesOnGridSelectAfterCastSkill(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		if (_0024Zt() == 3)
+		if (_0024bT() == 3)
 		{
-			int num = _0024zt();
+			int num = _0024AT();
 			List<BattleActorFacilitie> list = new List<BattleActorFacilitie>();
-			foreach (BattleActorChar item in _0024El()._0024QUC())
+			foreach (BattleActorChar item in _0024El()._0024rVC())
 			{
-				if (item._0024JIC() && item is BattleActorFacilitie battleActorFacilitie && battleActorFacilitie.FacilitieId == num && battleActorFacilitie.Master == _0024al())
+				if (item._0024FJC() && item is BattleActorFacilitie battleActorFacilitie && battleActorFacilitie.FacilitieId == num && battleActorFacilitie.Master == _0024al())
 				{
 					list.Add(battleActorFacilitie);
 				}
 			}
 			foreach (BattleActorFacilitie item2 in list)
 			{
-				_0024iT(item2);
+				_0024JT(item2);
 			}
 		}
-		base._0024ikC();
+		base._0024FlC();
 	}
 
-	protected void _0024iT(BattleActorFacilitie _1)
+	protected void _0024JT(BattleActorFacilitie p1)
 	{
-		_1._0024OjC();
-		_1._0024Pab(_1, true);
+		p1._0024KkC();
+		p1._0024uAb(p1, p3: true);
 	}
 }

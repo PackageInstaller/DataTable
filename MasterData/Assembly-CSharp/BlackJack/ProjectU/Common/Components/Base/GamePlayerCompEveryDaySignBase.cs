@@ -8,8 +8,8 @@ public abstract class GamePlayerCompEveryDaySignBase : GamePlayerCompBase, IGame
 
 	protected IGamePlayerCompBasicCtxBase m_compBasicCtx;
 
-	protected GamePlayerCompEveryDaySignBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompEveryDaySignBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -24,43 +24,43 @@ public abstract class GamePlayerCompEveryDaySignBase : GamePlayerCompBase, IGame
 		{
 			return false;
 		}
-		m_dcBase = _0024fQB()._0024Aqd();
-		m_compBasicCtx = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_dcBase = _0024NrB()._0024Crd();
+		m_compBasicCtx = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
 		return true;
 	}
 
-	public override void _0024DUd(uint _1)
+	public override void _0024FVd(uint p1)
 	{
-		base._0024DUd(_1);
-		DateTime dateTime = m_compBasicCtx._0024NTd();
-		if (!_0024WsB(dateTime))
+		base._0024FVd(p1);
+		DateTime p2 = m_compBasicCtx._0024PUd();
+		if (!_0024ftB(p2))
 		{
-			m_dcBase._0024OXe();
+			m_dcBase._0024Dze();
 		}
 	}
 
-	public DateTime _0024rsD()
+	public DateTime _0024ttD()
 	{
-		return m_dcBase._0024nXe();
+		return m_dcBase._0024cze();
 	}
 
-	public int _0024RsD()
+	public int _0024TtD()
 	{
-		return m_dcBase._0024NXe();
+		return m_dcBase._0024Cze();
 	}
 
-	public bool _0024ssD()
+	public bool _0024utD()
 	{
-		DateTime dateTime = m_compBasicCtx._0024NTd();
-		DateTime dateTime2 = new DateTime(m_dcBase._0024nXe().Year, m_dcBase._0024nXe().Month, m_dcBase._0024nXe().Day);
+		DateTime dateTime = m_compBasicCtx._0024PUd();
+		DateTime dateTime2 = new DateTime(m_dcBase._0024cze().Year, m_dcBase._0024cze().Month, m_dcBase._0024cze().Day);
 		return dateTime >= dateTime2.AddDays(1.0);
 	}
 
-	protected bool _0024WsB(DateTime _1)
+	protected bool _0024ftB(DateTime p1)
 	{
-		if (m_dcBase._0024nXe().Year == _1.Year)
+		if (m_dcBase._0024cze().Year == p1.Year)
 		{
-			return m_dcBase._0024nXe().Month == _1.Month;
+			return m_dcBase._0024cze().Month == p1.Month;
 		}
 		return false;
 	}

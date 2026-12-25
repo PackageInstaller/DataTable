@@ -22,13 +22,13 @@ public class LoginAnnouncementUIController : UIControllerBase
 
 		public int Month { get; set; }
 
-		public LoginAnnouncement(string _1, string _1, string _1, int _1, int _1)
+		public LoginAnnouncement(string p1, string p2, string p3, int p4, int p5)
 		{
-			Title = _1;
-			Content = _1;
-			Day = _1;
-			Month = _1;
-			Name = _1;
+			Title = p1;
+			Content = p2;
+			Day = p5;
+			Month = p4;
+			Name = p3;
 		}
 	}
 
@@ -76,15 +76,15 @@ public class LoginAnnouncementUIController : UIControllerBase
 		m_root.SetToUIStateExtra("Show");
 	}
 
-	public void SetAnnouncement(string _1)
+	public void SetAnnouncement(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			Debug.LogError("announceText is null.");
 			return;
 		}
 		mAnnouncementList.Clear();
-		ParseData(_1);
+		ParseData(p1);
 		UpdateUI();
 	}
 
@@ -106,34 +106,34 @@ public class LoginAnnouncementUIController : UIControllerBase
 		if (num > 0)
 		{
 			mAnnouncementItemList.get_Item(0).GetComponent<ToggleEx>().isOn = true;
-			Refresh(0, _1: true);
+			Refresh(0, p2: true);
 		}
-		m_announceListContentItem.SetActiveSafely(_1: false);
+		m_announceListContentItem.SetActiveSafely(p2: false);
 	}
 
-	private void SetDetailNotice(LoginAnnouncement _1)
+	private void SetDetailNotice(LoginAnnouncement p1)
 	{
-		mSystemRoot.SetActiveSafely(_1: true);
-		mSystemDescText.text = _1.Content;
-		mSystemTitleText.text = _1.Title;
+		mSystemRoot.SetActiveSafely(p2: true);
+		mSystemDescText.text = p1.Content;
+		mSystemTitleText.text = p1.Title;
 	}
 
-	public void ChangeAnnouncementContent(LoginAnnouncementItemUIController _1)
+	public void ChangeAnnouncementContent(LoginAnnouncementItemUIController p1)
 	{
-		Refresh(_1);
+		Refresh(p1);
 	}
 
-	private void Refresh(int _1, bool _1 = false)
+	private void Refresh(int p1, bool p2 = false)
 	{
-		Refresh(mAnnouncementItemList.get_Item(_1), _1);
+		Refresh(mAnnouncementItemList.get_Item(p1), p2);
 	}
 
-	private void Refresh(LoginAnnouncementItemUIController _1, bool _1 = false)
+	private void Refresh(LoginAnnouncementItemUIController p1, bool p2 = false)
 	{
-		if ((miCurrentDetailActivity != _1.miIndex) | _1)
+		if ((miCurrentDetailActivity != p1.miIndex) | p2)
 		{
-			miCurrentDetailActivity = _1.miIndex;
-			SetDetailNotice(_1.mData);
+			miCurrentDetailActivity = p1.miIndex;
+			SetDetailNotice(p1.mData);
 			if (m_announceListScrollRect != null)
 			{
 				m_announceListScrollRect.verticalNormalizedPosition = 1f;
@@ -141,29 +141,29 @@ public class LoginAnnouncementUIController : UIControllerBase
 		}
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
 		if (EventOnCloseButtonClick != null)
 		{
-			EventOnCloseButtonClick(_1);
+			EventOnCloseButtonClick(p1);
 		}
-		m_root.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_root.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		});
 	}
 
-	private void ParseData(string _1)
+	private void ParseData(string p1)
 	{
-		foreach (JsonData item in (IEnumerable)JsonMapper.ToObject(_1)["noticelist"])
+		foreach (JsonData item in (IEnumerable)JsonMapper.ToObject(p1)["noticelist"])
 		{
-			string text = item["name"].ToString();
-			string text2 = item["title"].ToString();
+			string p2 = item["name"].ToString();
+			string p3 = item["title"].ToString();
 			item["type"].ToString();
-			string text3 = item["context"].ToString();
-			int num = ((IJsonWrapper)item["day"]).GetInt();
-			int num2 = ((IJsonWrapper)item["month"]).GetInt();
-			mAnnouncementList.Add(new LoginAnnouncement(text2, text3, text, num2, num));
+			string p4 = item["context"].ToString();
+			int p5 = ((IJsonWrapper)item["day"]).GetInt();
+			int p6 = ((IJsonWrapper)item["month"]).GetInt();
+			mAnnouncementList.Add(new LoginAnnouncement(p3, p4, p2, p6, p5));
 		}
 	}
 }

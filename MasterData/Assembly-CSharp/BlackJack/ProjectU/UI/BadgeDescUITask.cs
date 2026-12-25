@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BadgeDescUITask(string _1) : UITask(typeof(BadgeDescUITask).Name)
+public class BadgeDescUITask(string p1) : UITask(typeof(BadgeDescUITask).Name)
 {
 	private int m_id = -1;
 
@@ -47,13 +47,13 @@ public class BadgeDescUITask(string _1) : UITask(typeof(BadgeDescUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BadgeDescUITask StartUITask(UIIntent _1, int _1, GameObject _1, DateTime _1)
+	public static BadgeDescUITask StartUITask(UIIntent p1, int p2, GameObject p3, DateTime p4)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(BadgeDescUITask).Name);
-		uIIntentReturnable.SetParam(s_paramBadgeID, _1);
-		uIIntentReturnable.SetParam(s_paramAttachObj, _1);
-		uIIntentReturnable.SetParam(s_paramDateTime, _1);
-		BadgeDescUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as BadgeDescUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(BadgeDescUITask).Name);
+		uIIntentReturnable.SetParam(s_paramBadgeID, p2);
+		uIIntentReturnable.SetParam(s_paramAttachObj, p3);
+		uIIntentReturnable.SetParam(s_paramDateTime, p4);
+		BadgeDescUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as BadgeDescUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start BadgeDescUITaskUITask failed.");
@@ -61,21 +61,21 @@ public class BadgeDescUITask(string _1) : UITask(typeof(BadgeDescUITask).Name)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -102,14 +102,14 @@ public class BadgeDescUITask(string _1) : UITask(typeof(BadgeDescUITask).Name)
 		m_mainCtrl.UpdateView(configDataBadgeInfo, m_dateTime);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 			m_mainCtrl.UpdatePanelPos(m_attachObj, 0);
 		}
 	}
 
-	private void OnCloseButtonClicked(UIControllerBase _1)
+	private void OnCloseButtonClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			m_mainCtrl.ResetController();
 			Stop();
@@ -117,11 +117,11 @@ public class BadgeDescUITask(string _1) : UITask(typeof(BadgeDescUITask).Name)
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
 		m_id = -1;
 		m_attachObj = null;
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_id = uIIntentCustom.GetStructParam<int>(s_paramBadgeID);
 			m_attachObj = uIIntentCustom.GetClassParam<GameObject>(s_paramAttachObj);

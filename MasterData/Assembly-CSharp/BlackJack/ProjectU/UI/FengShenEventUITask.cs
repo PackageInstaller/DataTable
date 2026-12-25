@@ -6,7 +6,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FengShenEventUITask(string _1) : UITask(typeof(FengShenEventUITask).Name)
+public class FengShenEventUITask(string p1) : UITask(typeof(FengShenEventUITask).Name)
 {
 	private static string ParamKey_EventId = "EventId";
 
@@ -47,12 +47,12 @@ public class FengShenEventUITask(string _1) : UITask(typeof(FengShenEventUITask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FengShenEventUITask StartUITask(int _1, int _1)
+	public static FengShenEventUITask StartUITask(int p1, int p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(FengShenEventUITask).Name);
-		uIIntentCustom.SetParam(ParamKey_EventId, _1);
-		uIIntentCustom.SetParam(ParamKey_ChooseIndex, _1);
-		FengShenEventUITask obj = UIManager.Instance.StartUITask(uIIntentCustom, true) as FengShenEventUITask;
+		uIIntentCustom.SetParam(ParamKey_EventId, p1);
+		uIIntentCustom.SetParam(ParamKey_ChooseIndex, p2);
+		FengShenEventUITask obj = UIManager.Instance.StartUITask(uIIntentCustom, p2: true) as FengShenEventUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start FengShenEventUITask failed.");
@@ -60,22 +60,22 @@ public class FengShenEventUITask(string _1) : UITask(typeof(FengShenEventUITask)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -133,14 +133,14 @@ public class FengShenEventUITask(string _1) : UITask(typeof(FengShenEventUITask)
 		m_mainCtrl.UpdatePanel(m_effectGroupId, m_effectIdList);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("FengShenEventUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (m_currIntent is UIIntentReturnable { PrevTaskIntent: not null })
 			{
@@ -150,9 +150,9 @@ public class FengShenEventUITask(string _1) : UITask(typeof(FengShenEventUITask)
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_eventId = uIIntentCustom.GetStructParam<int>(ParamKey_EventId);
 			m_chooseIndex = uIIntentCustom.GetStructParam<int>(ParamKey_ChooseIndex);

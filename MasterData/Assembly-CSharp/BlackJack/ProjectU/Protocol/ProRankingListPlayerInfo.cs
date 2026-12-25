@@ -61,12 +61,12 @@ public sealed class ProRankingListPlayerInfo : IMessage<ProRankingListPlayerInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProRankingListPlayerInfo(ProRankingListPlayerInfo _1)
+	public ProRankingListPlayerInfo(ProRankingListPlayerInfo p1)
 		: this()
 	{
-		UserSummary_ = ((_1.UserSummary_ != null) ? _1.UserSummary_.Clone() : null);
-		Score_ = _1.Score_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserSummary_ = ((p1.UserSummary_ != null) ? p1.UserSummary_.Clone() : null);
+		Score_ = p1.Score_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProRankingListPlayerInfo : IMessage<ProRankingListPlayerInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRankingListPlayerInfo);
+		return Equals(p1 as ProRankingListPlayerInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRankingListPlayerInfo _1)
+	public bool Equals(ProRankingListPlayerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(UserSummary, _1.UserSummary))
+		if (!object.Equals(UserSummary, p1.UserSummary))
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProRankingListPlayerInfo : IMessage<ProRankingListPlayerInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserSummary_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(UserSummary);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(UserSummary);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Score);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,47 +167,47 @@ public sealed class ProRankingListPlayerInfo : IMessage<ProRankingListPlayerInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRankingListPlayerInfo _1)
+	public void MergeFrom(ProRankingListPlayerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.UserSummary_ != null)
+		if (p1.UserSummary_ != null)
 		{
 			if (UserSummary_ == null)
 			{
 				UserSummary_ = new ProUserSummary();
 			}
-			UserSummary.MergeFrom(_1.UserSummary);
+			UserSummary.MergeFrom(p1.UserSummary);
 		}
-		if (_1.Score != 0)
+		if (p1.Score != 0)
 		{
-			Score = _1.Score;
+			Score = p1.Score;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (UserSummary_ == null)
 				{
 					UserSummary_ = new ProUserSummary();
 				}
-				_1.ReadMessage(UserSummary_);
+				p1.ReadMessage(UserSummary_);
 				break;
 			case 16u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			}
 		}

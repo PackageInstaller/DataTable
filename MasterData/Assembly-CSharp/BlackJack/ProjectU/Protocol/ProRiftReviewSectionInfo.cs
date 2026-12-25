@@ -54,12 +54,12 @@ public sealed class ProRiftReviewSectionInfo : IMessage<ProRiftReviewSectionInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProRiftReviewSectionInfo(ProRiftReviewSectionInfo _1)
+	public ProRiftReviewSectionInfo(ProRiftReviewSectionInfo p1)
 		: this()
 	{
-		SectionId_ = _1.SectionId_;
-		GetRewards_ = _1.GetRewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SectionId_ = p1.SectionId_;
+		GetRewards_ = p1.GetRewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProRiftReviewSectionInfo : IMessage<ProRiftReviewSectionInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRiftReviewSectionInfo);
+		return Equals(p1 as ProRiftReviewSectionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRiftReviewSectionInfo _1)
+	public bool Equals(ProRiftReviewSectionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SectionId != _1.SectionId)
+		if (SectionId != p1.SectionId)
 		{
 			return false;
 		}
-		if (!GetRewards_.Equals(_1.GetRewards_))
+		if (!GetRewards_.Equals(p1.GetRewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProRiftReviewSectionInfo : IMessage<ProRiftReviewSectionInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SectionId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SectionId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SectionId);
 		}
-		GetRewards_.WriteTo(_1, _repeated_GetRewards_codec);
+		GetRewards_.WriteTo(p1, _repeated_GetRewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProRiftReviewSectionInfo : IMessage<ProRiftReviewSectionInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRiftReviewSectionInfo _1)
+	public void MergeFrom(ProRiftReviewSectionInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SectionId != 0)
+			if (p1.SectionId != 0)
 			{
-				SectionId = _1.SectionId;
+				SectionId = p1.SectionId;
 			}
-			GetRewards_.Add(_1.GetRewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			GetRewards_.Add(p1.GetRewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SectionId = _1.ReadInt32();
+				SectionId = p1.ReadInt32();
 				break;
 			case 18u:
-				GetRewards_.AddEntriesFrom(_1, _repeated_GetRewards_codec);
+				GetRewards_.AddEntriesFrom(p1, _repeated_GetRewards_codec);
 				break;
 			}
 		}

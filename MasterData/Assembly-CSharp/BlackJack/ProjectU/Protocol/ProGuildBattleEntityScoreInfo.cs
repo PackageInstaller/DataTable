@@ -163,18 +163,18 @@ public sealed class ProGuildBattleEntityScoreInfo : IMessage<ProGuildBattleEntit
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleEntityScoreInfo(ProGuildBattleEntityScoreInfo _1)
+	public ProGuildBattleEntityScoreInfo(ProGuildBattleEntityScoreInfo p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		Score_ = _1.Score_;
-		Distance_ = _1.Distance_;
-		LastScoreUpdateTime_ = _1.LastScoreUpdateTime_;
-		ReachDestinationTime_ = _1.ReachDestinationTime_;
-		LastBattleStageRank_ = _1.LastBattleStageRank_;
-		LastBattleStageDistanceAddByFormation_ = _1.LastBattleStageDistanceAddByFormation_;
-		SeasonTotalScore_ = _1.SeasonTotalScore_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		Score_ = p1.Score_;
+		Distance_ = p1.Distance_;
+		LastScoreUpdateTime_ = p1.LastScoreUpdateTime_;
+		ReachDestinationTime_ = p1.ReachDestinationTime_;
+		LastBattleStageRank_ = p1.LastBattleStageRank_;
+		LastBattleStageDistanceAddByFormation_ = p1.LastBattleStageDistanceAddByFormation_;
+		SeasonTotalScore_ = p1.SeasonTotalScore_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class ProGuildBattleEntityScoreInfo : IMessage<ProGuildBattleEntit
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleEntityScoreInfo);
+		return Equals(p1 as ProGuildBattleEntityScoreInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleEntityScoreInfo _1)
+	public bool Equals(ProGuildBattleEntityScoreInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (Distance != _1.Distance)
+		if (Distance != p1.Distance)
 		{
 			return false;
 		}
-		if (LastScoreUpdateTime != _1.LastScoreUpdateTime)
+		if (LastScoreUpdateTime != p1.LastScoreUpdateTime)
 		{
 			return false;
 		}
-		if (ReachDestinationTime != _1.ReachDestinationTime)
+		if (ReachDestinationTime != p1.ReachDestinationTime)
 		{
 			return false;
 		}
-		if (LastBattleStageRank != _1.LastBattleStageRank)
+		if (LastBattleStageRank != p1.LastBattleStageRank)
 		{
 			return false;
 		}
-		if (LastBattleStageDistanceAddByFormation != _1.LastBattleStageDistanceAddByFormation)
+		if (LastBattleStageDistanceAddByFormation != p1.LastBattleStageDistanceAddByFormation)
 		{
 			return false;
 		}
-		if (SeasonTotalScore != _1.SeasonTotalScore)
+		if (SeasonTotalScore != p1.SeasonTotalScore)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,51 +285,51 @@ public sealed class ProGuildBattleEntityScoreInfo : IMessage<ProGuildBattleEntit
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Version);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Score);
 		}
 		if (Distance != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Distance);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Distance);
 		}
 		if (LastScoreUpdateTime != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(LastScoreUpdateTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(LastScoreUpdateTime);
 		}
 		if (ReachDestinationTime != 0L)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt64(ReachDestinationTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt64(ReachDestinationTime);
 		}
 		if (LastBattleStageRank != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(LastBattleStageRank);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(LastBattleStageRank);
 		}
 		if (LastBattleStageDistanceAddByFormation != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(LastBattleStageDistanceAddByFormation);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(LastBattleStageDistanceAddByFormation);
 		}
 		if (SeasonTotalScore != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SeasonTotalScore);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SeasonTotalScore);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,80 +377,80 @@ public sealed class ProGuildBattleEntityScoreInfo : IMessage<ProGuildBattleEntit
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleEntityScoreInfo _1)
+	public void MergeFrom(ProGuildBattleEntityScoreInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			if (_1.Distance != 0)
+			if (p1.Distance != 0)
 			{
-				Distance = _1.Distance;
+				Distance = p1.Distance;
 			}
-			if (_1.LastScoreUpdateTime != 0L)
+			if (p1.LastScoreUpdateTime != 0L)
 			{
-				LastScoreUpdateTime = _1.LastScoreUpdateTime;
+				LastScoreUpdateTime = p1.LastScoreUpdateTime;
 			}
-			if (_1.ReachDestinationTime != 0L)
+			if (p1.ReachDestinationTime != 0L)
 			{
-				ReachDestinationTime = _1.ReachDestinationTime;
+				ReachDestinationTime = p1.ReachDestinationTime;
 			}
-			if (_1.LastBattleStageRank != 0)
+			if (p1.LastBattleStageRank != 0)
 			{
-				LastBattleStageRank = _1.LastBattleStageRank;
+				LastBattleStageRank = p1.LastBattleStageRank;
 			}
-			if (_1.LastBattleStageDistanceAddByFormation != 0)
+			if (p1.LastBattleStageDistanceAddByFormation != 0)
 			{
-				LastBattleStageDistanceAddByFormation = _1.LastBattleStageDistanceAddByFormation;
+				LastBattleStageDistanceAddByFormation = p1.LastBattleStageDistanceAddByFormation;
 			}
-			if (_1.SeasonTotalScore != 0)
+			if (p1.SeasonTotalScore != 0)
 			{
-				SeasonTotalScore = _1.SeasonTotalScore;
+				SeasonTotalScore = p1.SeasonTotalScore;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 16u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 24u:
-				Distance = _1.ReadInt32();
+				Distance = p1.ReadInt32();
 				break;
 			case 32u:
-				LastScoreUpdateTime = _1.ReadInt64();
+				LastScoreUpdateTime = p1.ReadInt64();
 				break;
 			case 40u:
-				ReachDestinationTime = _1.ReadInt64();
+				ReachDestinationTime = p1.ReadInt64();
 				break;
 			case 48u:
-				LastBattleStageRank = _1.ReadInt32();
+				LastBattleStageRank = p1.ReadInt32();
 				break;
 			case 56u:
-				LastBattleStageDistanceAddByFormation = _1.ReadInt32();
+				LastBattleStageDistanceAddByFormation = p1.ReadInt32();
 				break;
 			case 64u:
-				SeasonTotalScore = _1.ReadInt32();
+				SeasonTotalScore = p1.ReadInt32();
 				break;
 			}
 		}

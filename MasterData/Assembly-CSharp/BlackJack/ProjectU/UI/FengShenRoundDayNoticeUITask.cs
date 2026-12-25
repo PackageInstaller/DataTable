@@ -5,7 +5,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FengShenRoundDayNoticeUITask(string _1) : UITask(_1)
+public class FengShenRoundDayNoticeUITask(string p1) : UITask(p1)
 {
 	private FengShenRoundDayNoticeUIController m_mainCtrl;
 
@@ -34,26 +34,26 @@ public class FengShenRoundDayNoticeUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null, string _1 = "")
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null, string p3 = "")
 	{
 		if (FengShenGameUtil.CanOpen())
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FengShenRoundDayNoticeUITask).Name);
-			uIIntentReturnable.SetParam("tag", _1);
-			UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);
+			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(FengShenRoundDayNoticeUITask).Name);
+			uIIntentReturnable.SetParam("tag", p3);
+			UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p2);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -77,26 +77,26 @@ public class FengShenRoundDayNoticeUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		bool flag = FengShenGameUtil.IsNextDayBattleDay();
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(flag), _1: true, (UIProcess uIProcess, bool flag2) =>
+		bool p = FengShenGameUtil.IsNextDayBattleDay();
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
-			if (flag2)
+			if (flag)
 			{
 				m_mainCtrl.ProgressTween();
 			}
 		});
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnConfirmBtnClick(UIControllerBase _1)
+	private void OnConfirmBtnClick(UIControllerBase p1)
 	{
 		new FengShenIntoNextDayNetWork().Send((FengShenIntoNextDayNetWork fengShenIntoNextDayNetWork) =>
 		{
@@ -112,8 +112,8 @@ public class FengShenRoundDayNoticeUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 }

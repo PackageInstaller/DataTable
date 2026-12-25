@@ -4,77 +4,77 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufAttachBuf4SelfFromAccumulatedMovement : ActorBufAttachBuf
 {
-	private int _0024AH;
+	private int _0024bH;
 
-	public ActorBufAttachBuf4SelfFromAccumulatedMovement(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAttachBuf4SelfFromAccumulatedMovement(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelf(m_owner);
 	}
 
 	public void _0024Bk()
 	{
-		_0024AH = _0024Ck();
-		_0024tkC();
+		_0024bH = _0024Ck();
+		_0024QlC();
 	}
 
-	public void _0024ck(int _1)
+	public void _0024ck(int p1)
 	{
-		_0024AH = _1;
+		_0024bH = p1;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		m_owner._0024Cab();
-		int num = _0024AH;
-		_0024AH = 0;
+		m_owner._0024hAb();
+		int num = _0024bH;
+		_0024bH = 0;
 		BattleActorChar owner = m_owner;
-		ActorBufBase actorBufBase = owner._0024mgC(_0024NkC());
+		ActorBufBase actorBufBase = owner._0024ihC(_0024llC());
 		if (actorBufBase == null && num > 0)
 		{
-			ActorBufTriggerHelper._0024Xu(owner, _0024NkC(), 0, -1, BufSrcType.BuffApply, m_owner, null, this);
-			actorBufBase = owner._0024mgC(_0024NkC());
+			ActorBufTriggerHelper._0024zu(owner, _0024llC(), 0, -1, BufSrcType.BuffApply, m_owner, null, this);
+			actorBufBase = owner._0024ihC(_0024llC());
 		}
 		bool flag = false;
 		bool flag2 = true;
-		if (actorBufBase != null && actorBufBase._0024xK() + num >= _0024pkC())
+		if (actorBufBase != null && actorBufBase._0024xK() + num >= _0024MlC())
 		{
 			flag = true;
-			owner.BattleActorBufContainer._0024fGC(actorBufBase);
+			owner.BattleActorBufContainer._0024bHC(actorBufBase);
 			flag2 = false;
 		}
 		if (flag)
 		{
-			ActorBufTriggerHelper._0024Xu(owner, _0024PkC(), 1, -1, BufSrcType.BuffApply, m_owner, null, this);
+			ActorBufTriggerHelper._0024zu(owner, _0024nlC(), 1, -1, BufSrcType.BuffApply, m_owner, null, this);
 		}
 		if (flag2 && num > 0)
 		{
-			ActorBufTriggerHelper._0024Xu(owner, _0024NkC(), num, -1, BufSrcType.BuffApply, m_owner, null, this);
+			ActorBufTriggerHelper._0024zu(owner, _0024llC(), num, -1, BufSrcType.BuffApply, m_owner, null, this);
 		}
-		m_owner._0024Cab();
+		m_owner._0024hAb();
 	}
 
-	protected virtual int _0024pkC()
+	protected virtual int _0024MlC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected virtual int _0024PkC()
+	protected virtual int _0024nlC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int _0024NkC()
+	protected override int _0024llC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
 	private int _0024Ck()
 	{
-		return m_owner._0024CjC();
+		return m_owner._0024YJC();
 	}
 }

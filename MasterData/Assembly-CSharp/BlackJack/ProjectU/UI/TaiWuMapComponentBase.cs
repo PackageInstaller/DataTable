@@ -6,9 +6,9 @@ public abstract class TaiWuMapComponentBase
 
 	protected TaiWuMapLayerBase Owner => m_owner;
 
-	public virtual void Init(TaiWuMapLayerBase _1)
+	public virtual void Init(TaiWuMapLayerBase p1)
 	{
-		m_owner = _1;
+		m_owner = p1;
 	}
 
 	public virtual void Clear()

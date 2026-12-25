@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HallRestUITask(string _1) : UITask(typeof(HallRestUITask).Name)
+public class HallRestUITask(string p1) : UITask(typeof(HallRestUITask).Name)
 {
 	private HallRestUIController m_mainCtrl;
 
@@ -51,22 +51,22 @@ public class HallRestUITask(string _1) : UITask(typeof(HallRestUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action _1 = null)
+	public static void StartUITask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HallRestUITask).Name);
-		UIManager.Instance.StartUITask(uIIntentReturnable, true);
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(HallRestUITask).Name);
+		UIManager.Instance.StartUITask(p3, p2: true);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -109,52 +109,52 @@ public class HallRestUITask(string _1) : UITask(typeof(HallRestUITask).Name)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdatePanel();
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		SouShenDayPeriod dayPeriod = m_mainCtrl.DayPeriod;
-		if (dayPeriod != GameStaticVar.gamePlayer._0024vee().DLCTime.DayPeriod)
+		if (dayPeriod != GameStaticVar.gamePlayer._0024DFe().DLCTime.DayPeriod)
 		{
 			StartRest(dayPeriod);
 		}
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
 	}
 
-	private void OnClose2Click(UIControllerBase _1)
+	private void OnClose2Click(UIControllerBase p1)
 	{
-		PlayUIProcess(m_restTipCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_restTipCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
-	private void StartRest(SouShenDayPeriod _1)
+	private void StartRest(SouShenDayPeriod p1)
 	{
-		SouShenDayPeriod prePeriod = GameStaticVar.gamePlayer._0024vee().DLCTime.DayPeriod;
-		SouShenRestNetTask souShenRestNetTask = new SouShenRestNetTask(m_playerContext.GamePlayer._0024bEe(_1));
+		SouShenDayPeriod prePeriod = GameStaticVar.gamePlayer._0024DFe().DLCTime.DayPeriod;
+		SouShenRestNetTask souShenRestNetTask = new SouShenRestNetTask(m_playerContext.GamePlayer._0024JFe(p1));
 		souShenRestNetTask.EventOnStop += (Task task) =>
 		{
 			if ((task as SouShenRestNetTask).Result == 0)
 			{
-				SouShenDayPeriod dayPeriod = GameStaticVar.gamePlayer._0024vee().DLCTime.DayPeriod;
-				ShowOrHideLayer(_1: true, m_layerArray.GetValueSafely(1));
-				Singleton<EventManager>.Instance._0024vNb(EventID.Hall_Rest);
+				SouShenDayPeriod dayPeriod = GameStaticVar.gamePlayer._0024DFe().DLCTime.DayPeriod;
+				ShowOrHideLayer(p1: true, m_layerArray.GetValueSafely(1));
+				Singleton<EventManager>.Instance._0024bOb(EventID.Hall_Rest);
 				m_restTipCtrl.UpdatePanel(prePeriod, dayPeriod);
 			}
 		};

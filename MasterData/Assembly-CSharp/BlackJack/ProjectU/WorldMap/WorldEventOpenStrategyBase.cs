@@ -9,17 +9,17 @@ public abstract class WorldEventOpenStrategyBase
 {
 	protected ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public virtual WorldWayPointEventInfo GetHappeningEventInfoOnWayPoint(int _1)
+	public virtual WorldWayPointEventInfo GetHappeningEventInfoOnWayPoint(int p1)
 	{
 		return null;
 	}
 
-	public virtual int GetHappeningEventCountOnWayPoint(int _1)
+	public virtual int GetHappeningEventCountOnWayPoint(int p1)
 	{
 		return 0;
 	}
 
-	public virtual bool CanEventStart(IPointEvent _1)
+	public virtual bool CanEventStart(IPointEvent p1)
 	{
 		return false;
 	}

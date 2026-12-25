@@ -31,18 +31,18 @@ public class JiuRuProRankRewardUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<JiuRuProRankRewardItemUIController>(m_rewardItemObj);
 		m_itemPool.Setup(m_rewardItemObj, m_rewardRoot);
-		m_rewardItemObj.SetActiveSafely(_1: false);
+		m_rewardItemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
 	public void UpdatePanel()
 	{
 		int num = 0;
-		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024sce();
+		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024ude();
 		if (jiuRuProEntryInfo != null && jiuRuProEntryInfo.Config != null)
 		{
 			num = jiuRuProEntryInfo.Config.NormalGroupId;
@@ -52,9 +52,9 @@ public class JiuRuProRankRewardUIController : UIControllerBase
 		{
 			if (value.GroupID == num)
 			{
-				bool  = false;
-				JiuRuProRankRewardItemUIController jiuRuProRankRewardItemUIController = m_itemPool.Allocate(out );
-				if ()
+				bool p = false;
+				JiuRuProRankRewardItemUIController jiuRuProRankRewardItemUIController = m_itemPool.Allocate(out p);
+				if (p)
 				{
 					jiuRuProRankRewardItemUIController.Init();
 				}

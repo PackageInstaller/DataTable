@@ -28,31 +28,31 @@ public class JianghuFaBaoEnergyTipUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
 		m_scrollView.verticalNormalizedPosition = 1f;
-		ConfigDataFaBaoAttachEnergyInfo configDataFaBaoAttachEnergyInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoAttachEnergyInfo(_1);
+		ConfigDataFaBaoAttachEnergyInfo configDataFaBaoAttachEnergyInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoAttachEnergyInfo(p1);
 		if (configDataFaBaoAttachEnergyInfo != null)
 		{
 			m_descText.SetTextSafely(configDataFaBaoAttachEnergyInfo.EffectDesc);
 		}
 	}
 
-	public void UpdatePos(GameObject _1, int _1)
+	public void UpdatePos(GameObject p1, int p2)
 	{
-		Vector2 pivot = _1 switch
+		Vector2 pivot = p2 switch
 		{
 			0 => new Vector2(0.5f, 1.1f), 
 			1 => new Vector2(0.5f, -0.1f), 
 			_ => new Vector2(0.5f, 0.5f), 
 		};
 		m_rootRect.pivot = pivot;
-		Vector3 position = _1.transform.position;
+		Vector3 position = p1.transform.position;
 		m_rootRect.position = position;
 		_ = gameObject.transform;
 		LayoutRebuilder.ForceRebuildLayoutImmediate(gameObject.transform as RectTransform);

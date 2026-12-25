@@ -63,20 +63,20 @@ public class FlopGameGridUIController : UIControllerBase
 
 	public bool IsShow { get; private set; }
 
-	public void Init(GameObject _1, GameObject _1, GameObject _1, GameObject _1, GameObject _1, GameObject _1, int _1 = 6, int _1 = 5)
+	public void Init(GameObject p1, GameObject p2, GameObject p3, GameObject p4, GameObject p5, GameObject p6, int p7 = 6, int p8 = 5)
 	{
-		m_gridObj = _1;
-		m_actObj = _1;
-		m_doorObj = _1;
-		m_doorRedObj = _1;
-		m_doorPurpleObj = _1;
-		m_ItemDummyObj = _1;
-		m_width = _1;
-		m_height = _1;
+		m_gridObj = p1;
+		m_actObj = p2;
+		m_doorObj = p3;
+		m_doorRedObj = p4;
+		m_doorPurpleObj = p5;
+		m_ItemDummyObj = p6;
+		m_width = p7;
+		m_height = p8;
 		m_poolItem.Setup(m_gridObj, m_itemGroup.gameObject);
 		m_actorPool.Setup(m_actObj, m_itemGroup2);
 		m_dummyPool.Setup(m_ItemDummyObj, m_itemGroup2);
-		m_buttonMain.SetActiveSafely(_1: false);
+		m_buttonMain.SetActiveSafely(p2: false);
 	}
 
 	public int GetSize()
@@ -84,14 +84,14 @@ public class FlopGameGridUIController : UIControllerBase
 		return m_width * m_height;
 	}
 
-	public void SetContext(FlopGameContext _1)
+	public void SetContext(FlopGameContext p1)
 	{
-		m_context = _1;
+		m_context = p1;
 	}
 
 	public void Show()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		IsShow = true;
 		ShowDummy();
 		ShowGrid();
@@ -101,7 +101,7 @@ public class FlopGameGridUIController : UIControllerBase
 
 	public void Hide()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		IsShow = false;
 	}
 
@@ -121,79 +121,79 @@ public class FlopGameGridUIController : UIControllerBase
 		m_doorCtrl = null;
 	}
 
-	public void GetGridByGridInfo(Grid2D _1, out FlopGameGridItemUIBaseController _1, out FlopGameActorController _1)
+	public void GetGridByGridInfo(Grid2D p1, out FlopGameGridItemUIBaseController p2, out FlopGameActorController p3)
 	{
-		_1 = GetItemCtrlByGrid(_1);
+		p2 = GetItemCtrlByGrid(p1);
 		List<FlopGameActorController> list = m_actorPool.GetList();
-		_1 = null;
+		p3 = null;
 		foreach (FlopGameActorController item in list)
 		{
-			if (item.gameObject.activeSelf && item.m_gridInfo != null && item.m_gridInfo.Pos.Equals(_1))
+			if (item.gameObject.activeSelf && item.m_gridInfo != null && item.m_gridInfo.Pos.Equals(p1))
 			{
-				_1 = item;
+				p3 = item;
 				break;
 			}
 		}
 	}
 
-	public void SetAllMonsterActorSelect(bool _1, ConfigDataTearlessGateItemInfo _1)
+	public void SetAllMonsterActorSelect(bool p1, ConfigDataTearlessGateItemInfo p2)
 	{
 		foreach (FlopGameActorController item in m_actorPool.GetList())
 		{
 			if (item.m_gridInfo.GridType == TearlessGateGridType.Battle)
 			{
 				ActorSign signRestraint = ActorSign.ActorSign_None;
-				if (_1 != null)
+				if (p2 != null)
 				{
-					signRestraint = _1.Sign;
+					signRestraint = p2.Sign;
 				}
 				item.SetSignRestraint(signRestraint);
-				if (!_1 || _1 == null || GameStaticVar.gamePlayer._0024vCD(_1.ID, item.m_gridInfo.Pos, out var _))
+				if (!p1 || p2 == null || GameStaticVar.gamePlayer._0024xDD(p2.ID, item.m_gridInfo.Pos, out var _))
 				{
-					item.SetSelect(_1);
+					item.SetSelect(p1);
 				}
 			}
 		}
 	}
 
-	public void SetGridChoose(bool _1, Grid2D _1, ConfigDataTearlessGateItemInfo _1)
+	public void SetGridChoose(bool p1, Grid2D p2, ConfigDataTearlessGateItemInfo p3)
 	{
 		foreach (FlopGameActorController item in m_actorPool.GetList())
 		{
-			item.ShowGridChooseSel(false, false);
+			item.ShowGridChooseSel(p1: false, p2: false);
 		}
 		foreach (FlopGameGridItemUIController item2 in m_poolItem.GetList())
 		{
-			item2.ShowGridChooseSel(false, false);
+			item2.ShowGridChooseSel(p1: false, p2: false);
 		}
-		if (!_1)
+		if (!p1)
 		{
 			return;
 		}
-		ConfigDataTearlessGateDamageInfo gateDamageInfo = FlopGameUtils.GetGateDamageInfo(_1.ID);
-		foreach (Grid2D item3 in GameStaticVar.gamePlayer._0024FdD(gateDamageInfo.DamageFormType, _1))
+		ConfigDataTearlessGateDamageInfo gateDamageInfo = FlopGameUtils.GetGateDamageInfo(p3.ID);
+		foreach (Grid2D item3 in GameStaticVar.gamePlayer._0024HeD(gateDamageInfo.DamageFormType, p2))
 		{
 			Grid2D grid2D = item3;
 			Debug.Log("grid is " + grid2D.ToString());
-			GetGridByGridInfo(item3, out var _2, out var _3);
-			if (_2.m_gateState != TearlessGateGridState.Init)
+			GetGridByGridInfo(item3, out var p4, out var p5);
+			if (p4.m_gateState != TearlessGateGridState.Init)
 			{
-				_2.ShowGridChooseSel(_1: true, item3.Equals(_1));
-				if (_3 != null)
+				p4.ShowGridChooseSel(p1: true, item3.Equals(p2));
+				if (p5 != null)
 				{
-					_3.ShowGridChooseSel(_1: true, item3.Equals(_1));
+					p5.ShowGridChooseSel(p1: true, item3.Equals(p2));
 				}
 			}
 		}
 	}
 
-	public void SetAllMonsterSignRestraint(ActorSign _1)
+	public void SetAllMonsterSignRestraint(ActorSign p1)
 	{
 		foreach (FlopGameActorController item in m_actorPool.GetList())
 		{
 			if (item.m_gridInfo.GridType == TearlessGateGridType.Battle)
 			{
-				item.SetSignRestraint(_1);
+				item.SetSignRestraint(p1);
 			}
 		}
 	}
@@ -216,12 +216,12 @@ public class FlopGameGridUIController : UIControllerBase
 		m_maskImage1.onClick.AddListener(OnCharMaskCb);
 		m_buttonMain.onClick.AddListener(OnMainCb);
 		m_maskImage.onClick.AddListener(OnMask1Cb);
-		m_maskImage.SetActiveSafely(_1: false);
+		m_maskImage.SetActiveSafely(p2: false);
 	}
 
 	private void ShowGrid()
 	{
-		m_doorCtrl.SetActiveSafely(_1: false);
+		m_doorCtrl.SetActiveSafely(p2: false);
 		m_poolItem.Deactive();
 		int num = 0;
 		int siblingIndex = 0;
@@ -238,15 +238,15 @@ public class FlopGameGridUIController : UIControllerBase
 				{
 					m_doorCtrl = CreateDoorCtrl(tearlessGateGridInfo);
 				}
-				m_doorCtrl.SetActiveSafely(_1: true);
+				m_doorCtrl.SetActiveSafely(p2: true);
 				m_doorCtrl.ShowView(tearlessGateGridInfo);
 				siblingIndex = num;
 			}
 			else
 			{
-				bool  = false;
-				FlopGameGridItemUIController flopGameGridItemUIController = m_poolItem.Allocate(out );
-				flopGameGridItemUIController.SetActiveSafely(_1: true);
+				bool p = false;
+				FlopGameGridItemUIController flopGameGridItemUIController = m_poolItem.Allocate(out p);
+				flopGameGridItemUIController.SetActiveSafely(p2: true);
 				flopGameGridItemUIController.EventOnClick = CtrlOnEventOnClick;
 				flopGameGridItemUIController.ShowView(tearlessGateGridInfo);
 			}
@@ -261,16 +261,16 @@ public class FlopGameGridUIController : UIControllerBase
 		}
 	}
 
-	private FlopGameGridDoorItemUIController CreateDoorCtrl(TearlessGateGridInfo _1)
+	private FlopGameGridDoorItemUIController CreateDoorCtrl(TearlessGateGridInfo p1)
 	{
-		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1.EventId);
+		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p1.EventId);
 		GameObject gameObject = m_doorObj;
 		if (configDataTearlessGateEventInfo != null && configDataTearlessGateEventInfo.Param2 != 0)
 		{
 			gameObject = ((configDataTearlessGateEventInfo.Param2 == 1) ? m_doorRedObj : m_doorPurpleObj);
 		}
 		GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(gameObject);
-		gameObject2.SetActiveSafely(_1: true);
+		gameObject2.SetActiveSafely(p2: true);
 		gameObject2.transform.SetParent(m_itemGroup.transform, worldPositionStays: false);
 		gameObject2.transform.localPosition = Vector3.zero;
 		FlopGameGridDoorItemUIController flopGameGridDoorItemUIController = GameObjectUtility.AddControllerToGameObject<FlopGameGridDoorItemUIController>(gameObject2);
@@ -279,9 +279,9 @@ public class FlopGameGridUIController : UIControllerBase
 		return flopGameGridDoorItemUIController;
 	}
 
-	private GameObject GetDoorAssetObj(TearlessGateGridInfo _1)
+	private GameObject GetDoorAssetObj(TearlessGateGridInfo p1)
 	{
-		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1.EventId);
+		ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p1.EventId);
 		GameObject result = m_doorObj;
 		if (configDataTearlessGateEventInfo != null && configDataTearlessGateEventInfo.Param2 != 0)
 		{
@@ -301,15 +301,15 @@ public class FlopGameGridUIController : UIControllerBase
 			for (int j = gridInfo.GetLowerBound(1); j <= upperBound2; j++)
 			{
 				_ = gridInfo[i, j];
-				bool  = false;
-				m_dummyPool.Allocate(out );
+				bool p = false;
+				m_dummyPool.Allocate(out p);
 			}
 		}
 	}
 
-	public GameObject GetDummyObj(Grid2D _1)
+	public GameObject GetDummyObj(Grid2D p1)
 	{
-		int num = _1.m_x * m_width + _1.m_y;
+		int num = p1.m_x * m_width + p1.m_y;
 		if (num >= m_dummyPool.GetList().Count)
 		{
 			Debug.LogError(" in GetDummyObj ,conf error !!!" + num);
@@ -328,12 +328,12 @@ public class FlopGameGridUIController : UIControllerBase
 			{
 				continue;
 			}
-			bool  = false;
+			bool p = false;
 			GameObject dummyObj = GetDummyObj(tearlessGateGridInfo.Pos);
 			if (!(dummyObj == null))
 			{
-				FlopGameActorController flopGameActorController = m_actorPool.Allocate(out , dummyObj);
-				if ()
+				FlopGameActorController flopGameActorController = m_actorPool.Allocate(out p, dummyObj);
+				if (p)
 				{
 					flopGameActorController.EventOnClick += CtrlOnEventActorOnClick;
 				}
@@ -343,52 +343,52 @@ public class FlopGameGridUIController : UIControllerBase
 		}
 	}
 
-	public FlopGameGridItemUIBaseController GetItemCtrlByGrid(Grid2D _1)
+	public FlopGameGridItemUIBaseController GetItemCtrlByGrid(Grid2D p1)
 	{
-		if (m_doorCtrl != null && Grid2D._0024bfb(_1, m_doorCtrl.m_gridInfo.Pos))
+		if (m_doorCtrl != null && Grid2D._0024hFb(p1, m_doorCtrl.m_gridInfo.Pos))
 		{
 			return m_doorCtrl;
 		}
-		return m_poolItem.GetList().Find((FlopGameGridItemUIController flopGameGridItemUIController) => flopGameGridItemUIController.m_gridInfo != null && flopGameGridItemUIController.m_gridInfo.Pos.Equals(_1));
+		return m_poolItem.GetList().Find((FlopGameGridItemUIController flopGameGridItemUIController) => flopGameGridItemUIController.m_gridInfo != null && flopGameGridItemUIController.m_gridInfo.Pos.Equals(p1));
 	}
 
-	private void CtrlOnEventOnClick(TearlessGateGridInfo _1)
+	private void CtrlOnEventOnClick(TearlessGateGridInfo p1)
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.FlopGame_ClickGrid, _1);
+		Singleton<EventManager>.Instance._0024BOb(EventID.FlopGame_ClickGrid, p1);
 	}
 
-	private void CtrlOnEventActorOnClick(TearlessGateGridInfo _1)
+	private void CtrlOnEventActorOnClick(TearlessGateGridInfo p1)
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.FlopGame_CharClick, _1);
+		Singleton<EventManager>.Instance._0024BOb(EventID.FlopGame_CharClick, p1);
 	}
 
-	public void SetGridMaskActive(bool _1)
+	public void SetGridMaskActive(bool p1)
 	{
-		m_maskImage1.SetActiveSafely(_1);
+		m_maskImage1.SetActiveSafely(p1);
 	}
 
-	public void SetButtonMain(bool _1)
+	public void SetButtonMain(bool p1)
 	{
-		m_buttonMain.SetActiveSafely(_1);
+		m_buttonMain.SetActiveSafely(p1);
 	}
 
-	public void SetBottomMask(bool _1)
+	public void SetBottomMask(bool p1)
 	{
-		m_maskImage.SetActiveSafely(_1);
+		m_maskImage.SetActiveSafely(p1);
 	}
 
 	private void OnCharMaskCb()
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.FlopGame_CharMaskClick);
+		Singleton<EventManager>.Instance._0024bOb(EventID.FlopGame_CharMaskClick);
 	}
 
 	private void OnMask1Cb()
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.FlopGame_Mask1Click);
+		Singleton<EventManager>.Instance._0024bOb(EventID.FlopGame_Mask1Click);
 	}
 
 	private void OnMainCb()
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.FlopGame_GridBgMainClick);
+		Singleton<EventManager>.Instance._0024bOb(EventID.FlopGame_GridBgMainClick);
 	}
 }

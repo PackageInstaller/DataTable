@@ -57,12 +57,12 @@ public sealed class ConfigDataCharacterGroupSkinInfo : IMessage<ConfigDataCharac
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterGroupSkinInfo(ConfigDataCharacterGroupSkinInfo _1)
+	public ConfigDataCharacterGroupSkinInfo(ConfigDataCharacterGroupSkinInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SKinIds_ = _1.SKinIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SKinIds_ = p1.SKinIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -72,31 +72,31 @@ public sealed class ConfigDataCharacterGroupSkinInfo : IMessage<ConfigDataCharac
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterGroupSkinInfo);
+		return Equals(p1 as ConfigDataCharacterGroupSkinInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterGroupSkinInfo _1)
+	public bool Equals(ConfigDataCharacterGroupSkinInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!SKinIds_.Equals(_1.SKinIds_))
+		if (!SKinIds_.Equals(p1.SKinIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -122,17 +122,17 @@ public sealed class ConfigDataCharacterGroupSkinInfo : IMessage<ConfigDataCharac
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		SKinIds_.WriteTo(_1, _repeated_SKinIds_codec);
+		SKinIds_.WriteTo(p1, _repeated_SKinIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -153,20 +153,20 @@ public sealed class ConfigDataCharacterGroupSkinInfo : IMessage<ConfigDataCharac
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterGroupSkinInfo _1)
+	public void MergeFrom(ConfigDataCharacterGroupSkinInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (SKinIds_ == CommonFields.DefaultInts)
 		{
 			SKinIds_ = CommonFields.TempInts;
-			SKinIds_.Add(_1.SKinIds_);
+			SKinIds_.Add(p1.SKinIds_);
 			if (SKinIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -178,31 +178,31 @@ public sealed class ConfigDataCharacterGroupSkinInfo : IMessage<ConfigDataCharac
 		}
 		else
 		{
-			SKinIds_.Add(_1.SKinIds_);
+			SKinIds_.Add(p1.SKinIds_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (SKinIds_ == CommonFields.DefaultInts)
 				{
 					SKinIds_ = CommonFields.TempInts;
-					SKinIds_.AddEntriesFrom(_1, _repeated_SKinIds_codec);
+					SKinIds_.AddEntriesFrom(p1, _repeated_SKinIds_codec);
 					if (SKinIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -214,7 +214,7 @@ public sealed class ConfigDataCharacterGroupSkinInfo : IMessage<ConfigDataCharac
 				}
 				else
 				{
-					SKinIds_.AddEntriesFrom(_1, _repeated_SKinIds_codec);
+					SKinIds_.AddEntriesFrom(p1, _repeated_SKinIds_codec);
 				}
 				break;
 			}

@@ -17,14 +17,14 @@ public class WwiseProvider : IWwiseProvider
 
 		private const int DelayTime = 120;
 
-		public void AddRef(bool _1, float _1 = 0f)
+		public void AddRef(bool p1, float p2 = 0f)
 		{
-			if (_1)
+			if (p1)
 			{
 				m_refCount++;
 				return;
 			}
-			DateTime dateTime = DateTime.Now.AddSeconds(_1 + 120f);
+			DateTime dateTime = DateTime.Now.AddSeconds(p2 + 120f);
 			if (dateTime > m_outDateTime)
 			{
 				m_outDateTime = dateTime;
@@ -45,11 +45,11 @@ public class WwiseProvider : IWwiseProvider
 			}
 		}
 
-		public bool IsDead(DateTime _1)
+		public bool IsDead(DateTime p1)
 		{
 			if (!HasAnyRef() && m_outDateTime != DateTime.MinValue)
 			{
-				return m_outDateTime < _1;
+				return m_outDateTime < p1;
 			}
 			return false;
 		}
@@ -124,11 +124,11 @@ public class WwiseProvider : IWwiseProvider
 		}
 	}
 
-	public void SetLocalization(string _1)
+	public void SetLocalization(string p1)
 	{
-		if (IsInit && !string.IsNullOrEmpty(_1) && AkSoundEngine.SetCurrentLanguage(m_localization) == AKRESULT.AK_Success)
+		if (IsInit && !string.IsNullOrEmpty(p1) && AkSoundEngine.SetCurrentLanguage(m_localization) == AKRESULT.AK_Success)
 		{
-			m_localization = _1;
+			m_localization = p1;
 		}
 	}
 
@@ -160,150 +160,150 @@ public class WwiseProvider : IWwiseProvider
 		}
 	}
 
-	public uint PlaySound(string _1, GameObject _1 = null, int _1 = 0, uint _1 = 0u, Action _1 = null)
+	public uint PlaySound(string p1, GameObject p2 = null, int p3 = 0, uint p4 = 0u, Action p5 = null)
 	{
 		if (!IsInit)
 		{
 			return 0u;
 		}
-		_1 = ((_1 == null) ? m_soundGameObject : _1);
-		return PostEvent(_1, _1, _1, _1, _1, null, _1 != m_soundGameObject);
+		p2 = ((p2 == null) ? m_soundGameObject : p2);
+		return PostEvent(p1, p2, p3, p4, p5, null, p2 != m_soundGameObject);
 	}
 
-	public uint PlaySound(string _1, GameObject _1 = null, int _1 = 0, uint _1 = 0u, AkCallbackManager.EventCallback _1 = null)
+	public uint PlaySound(string p1, GameObject p2 = null, int p3 = 0, uint p4 = 0u, AkCallbackManager.EventCallback p5 = null)
 	{
 		if (!IsInit)
 		{
 			return 0u;
 		}
-		_1 = ((_1 == null) ? m_soundGameObject : _1);
-		return PostEvent(_1, _1, _1, _1, null, _1, _1 != m_soundGameObject);
+		p2 = ((p2 == null) ? m_soundGameObject : p2);
+		return PostEvent(p1, p2, p3, p4, null, p5, p2 != m_soundGameObject);
 	}
 
-	public uint PlayVoice(string _1, GameObject _1 = null, Action _1 = null, int _1 = 0)
+	public uint PlayVoice(string p1, GameObject p2 = null, Action p3 = null, int p4 = 0)
 	{
 		if (!IsInit)
 		{
 			return 0u;
 		}
-		_1 = ((_1 == null) ? m_voiceGameObject : _1);
-		return PostEvent(_1, _1, _1, 1u, _1, null, _1 != m_voiceGameObject);
+		p2 = ((p2 == null) ? m_voiceGameObject : p2);
+		return PostEvent(p1, p2, p4, 1u, p3, null, p2 != m_voiceGameObject);
 	}
 
-	public uint PlayVoice(string _1, GameObject _1 = null, uint _1 = 0u, AkCallbackManager.EventCallback _1 = null, int _1 = 0)
+	public uint PlayVoice(string p1, GameObject p2 = null, uint p3 = 0u, AkCallbackManager.EventCallback p4 = null, int p5 = 0)
 	{
 		if (!IsInit)
 		{
 			return 0u;
 		}
-		_1 = ((_1 == null) ? m_voiceGameObject : _1);
-		return PostEvent(_1, _1, _1, _1, null, _1, _1 != m_voiceGameObject);
+		p2 = ((p2 == null) ? m_voiceGameObject : p2);
+		return PostEvent(p1, p2, p5, p3, null, p4, p2 != m_voiceGameObject);
 	}
 
-	public uint PlayUISound(string _1, GameObject _1 = null, int _1 = 0)
+	public uint PlayUISound(string p1, GameObject p2 = null, int p3 = 0)
 	{
 		if (!IsInit)
 		{
 			return 0u;
 		}
-		_1 = ((_1 == null) ? m_soundGameObject : _1);
-		return PostEvent(_1, _1, _1, 0u, null, null, _1: false);
+		p2 = ((p2 == null) ? m_soundGameObject : p2);
+		return PostEvent(p1, p2, p3, 0u, null, null, p7: false);
 	}
 
-	public uint PostEvent(uint _1, GameObject _1)
+	public uint PostEvent(uint p1, GameObject p2)
 	{
 		if (!IsInit)
 		{
 			return 0u;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			Debug.LogError("WwiseProvider: Error: event emitter GameObject is null.");
 			return 0u;
 		}
-		string eventNameFromID = GetEventNameFromID(_1);
+		string eventNameFromID = GetEventNameFromID(p1);
 		if (string.IsNullOrEmpty(eventNameFromID))
 		{
 			return 0u;
 		}
-		return PostEvent(eventNameFromID, _1);
+		return PostEvent(eventNameFromID, p2);
 	}
 
-	public uint PostEvent(uint _1, GameObject _1, uint _1, AkCallbackManager.EventCallback _1, object _1 = null)
+	public uint PostEvent(uint p1, GameObject p2, uint p3, AkCallbackManager.EventCallback p4, object p5 = null)
 	{
 		if (!IsInit)
 		{
 			return 0u;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			Debug.LogError("WwiseProvider: Error: event emitter GameObject is null.");
 			return 0u;
 		}
-		string eventNameFromID = GetEventNameFromID(_1);
+		string eventNameFromID = GetEventNameFromID(p1);
 		if (string.IsNullOrEmpty(eventNameFromID))
 		{
 			return 0u;
 		}
-		return PostEventImp(eventNameFromID, _1, _1, null, _1, 0, _1);
+		return PostEventImp(eventNameFromID, p2, p3, null, p4, 0, p5);
 	}
 
-	public AKRESULT ExecuteActionOnEvent(uint _1, AkActionOnEventType _1, GameObject _1, int _1, AkCurveInterpolation _1)
+	public AKRESULT ExecuteActionOnEvent(uint p1, AkActionOnEventType p2, GameObject p3, int p4, AkCurveInterpolation p5)
 	{
 		if (!IsInit)
 		{
 			return AKRESULT.AK_Fail;
 		}
-		if (!IsEventValid(_1))
+		if (!IsEventValid(p1))
 		{
 			return AKRESULT.AK_Fail;
 		}
-		if (_1 == null)
+		if (p3 == null)
 		{
 			Debug.LogError("WwiseProvider: Error: event emitter GameObject is null.");
 			return AKRESULT.AK_Fail;
 		}
-		if (!AkGameObjManager.RegisterGameObj(_1))
+		if (!AkGameObjManager.RegisterGameObj(p3))
 		{
 			return AKRESULT.AK_Fail;
 		}
-		return AkSoundEngine.ExecuteActionOnEvent(_1, _1, _1, _1, _1);
+		return AkSoundEngine.ExecuteActionOnEvent(p1, p2, p3, p4, p5);
 	}
 
-	public bool ExecuteActionOnPlayingID(AkActionOnEventType _1, uint _1, int _1 = 0)
+	public bool ExecuteActionOnPlayingID(AkActionOnEventType p1, uint p2, int p3 = 0)
 	{
 		if (!IsInit)
 		{
 			return false;
 		}
-		AkSoundEngine.ExecuteActionOnPlayingID(_1, _1, _1);
+		AkSoundEngine.ExecuteActionOnPlayingID(p1, p2, p3);
 		return true;
 	}
 
-	public void StopSound(GameObject _1 = null, string _1 = "", int _1 = 0)
+	public void StopSound(GameObject p1 = null, string p2 = "", int p3 = 0)
 	{
 		if (!IsInit)
 		{
 			return;
 		}
-		_1 = ((_1 == null) ? m_soundGameObject : _1);
-		if (!AkGameObjManager.IsGameObjectRegister(_1))
+		p1 = ((p1 == null) ? m_soundGameObject : p1);
+		if (!AkGameObjManager.IsGameObjectRegister(p1))
 		{
 			return;
 		}
-		uint _2 = 0u;
-		uint[] playingIDsFromGameObject = GetPlayingIDsFromGameObject(_1, ref _2);
+		uint p4 = 0u;
+		uint[] playingIDsFromGameObject = GetPlayingIDsFromGameObject(p1, ref p4);
 		uint[] array;
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p2))
 		{
 			array = playingIDsFromGameObject;
 			for (int i = 0; i < array.Length; i++)
 			{
-				AkSoundEngine.StopPlayingID(array[i], _1);
+				AkSoundEngine.StopPlayingID(array[i], p3);
 			}
 			return;
 		}
-		uint iDFromEventName = GetIDFromEventName(_1);
+		uint iDFromEventName = GetIDFromEventName(p2);
 		if (iDFromEventName == 0)
 		{
 			return;
@@ -313,25 +313,25 @@ public class WwiseProvider : IWwiseProvider
 		{
 			if (AkSoundEngine.GetEventIDFromPlayingID(in_playingID) == iDFromEventName)
 			{
-				AkSoundEngine.StopPlayingID(in_playingID, _1);
+				AkSoundEngine.StopPlayingID(in_playingID, p3);
 			}
 		}
 	}
 
-	public void StopAudio(AudioType _1, string _1 = "")
+	public void StopAudio(AudioType p1, string p2 = "")
 	{
 		if (IsInit)
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case AudioType.NpcSpeech:
-				StopSound(m_voiceGameObject, _1);
+				StopSound(m_voiceGameObject, p2);
 				break;
 			case AudioType.BGMusic:
 				StopMusic();
 				break;
 			case AudioType.Sound:
-				StopSound(null, _1);
+				StopSound(null, p2);
 				break;
 			case AudioType.PlayerVoice:
 				break;
@@ -339,11 +339,11 @@ public class WwiseProvider : IWwiseProvider
 		}
 	}
 
-	public void StopPlayingID(uint _1, int _1 = 0)
+	public void StopPlayingID(uint p1, int p2 = 0)
 	{
 		if (IsInit)
 		{
-			AkSoundEngine.StopPlayingID(_1, _1);
+			AkSoundEngine.StopPlayingID(p1, p2);
 		}
 	}
 
@@ -356,40 +356,40 @@ public class WwiseProvider : IWwiseProvider
 		}
 	}
 
-	public bool IsAudioPlaying(AudioType _1, string _1 = "")
+	public bool IsAudioPlaying(AudioType p1, string p2 = "")
 	{
 		if (!IsInit)
 		{
 			return false;
 		}
-		return _1 switch
+		return p1 switch
 		{
 			AudioType.BGMusic => IsMusicPlaying(), 
-			AudioType.NpcSpeech => IsSoundEventPlaying(m_voiceGameObject, _1), 
+			AudioType.NpcSpeech => IsSoundEventPlaying(m_voiceGameObject, p2), 
 			AudioType.PlayerVoice => false, 
-			AudioType.Sound => IsSoundEventPlaying(null, _1), 
+			AudioType.Sound => IsSoundEventPlaying(null, p2), 
 			_ => false, 
 		};
 	}
 
-	public bool IsSoundEventPlaying(GameObject _1 = null, string _1 = "")
+	public bool IsSoundEventPlaying(GameObject p1 = null, string p2 = "")
 	{
 		if (!IsInit)
 		{
 			return false;
 		}
-		_1 = ((_1 == null) ? m_soundGameObject : _1);
-		if (!AkGameObjManager.IsGameObjectRegister(_1))
+		p1 = ((p1 == null) ? m_soundGameObject : p1);
+		if (!AkGameObjManager.IsGameObjectRegister(p1))
 		{
 			return false;
 		}
-		uint _2 = 0u;
-		uint[] playingIDsFromGameObject = GetPlayingIDsFromGameObject(_1, ref _2);
-		if (string.IsNullOrEmpty(_1))
+		uint p3 = 0u;
+		uint[] playingIDsFromGameObject = GetPlayingIDsFromGameObject(p1, ref p3);
+		if (string.IsNullOrEmpty(p2))
 		{
 			return playingIDsFromGameObject.Length != 0;
 		}
-		uint iDFromEventName = GetIDFromEventName(_1);
+		uint iDFromEventName = GetIDFromEventName(p2);
 		uint[] array = playingIDsFromGameObject;
 		for (int i = 0; i < array.Length; i++)
 		{
@@ -401,24 +401,24 @@ public class WwiseProvider : IWwiseProvider
 		return false;
 	}
 
-	public bool PlayMusic(string _1)
+	public bool PlayMusic(string p1)
 	{
 		if (!IsInit)
 		{
 			return false;
 		}
-		if (m_currentMusicEvent == _1)
+		if (m_currentMusicEvent == p1)
 		{
 			return true;
 		}
-		if (_1 == BGMEnterEventName && m_isBGMEnterEventTrigger)
+		if (p1 == BGMEnterEventName && m_isBGMEnterEventTrigger)
 		{
 			return true;
 		}
-		if (PostEvent(_1, m_musicGameObject, 0, 0u, null, null, _1: false) != 0)
+		if (PostEvent(p1, m_musicGameObject, 0, 0u, null, null, p7: false) != 0)
 		{
-			m_currentMusicEvent = _1;
-			if (_1 == BGMEnterEventName)
+			m_currentMusicEvent = p1;
+			if (p1 == BGMEnterEventName)
 			{
 				m_isBGMEnterEventTrigger = true;
 			}
@@ -454,85 +454,85 @@ public class WwiseProvider : IWwiseProvider
 		}
 	}
 
-	public bool SetState(string _1, string _1)
+	public bool SetState(string p1, string p2)
 	{
 		if (!IsInit)
 		{
 			return false;
 		}
-		if (AkSoundEngine.SetState(_1, _1) == AKRESULT.AK_Success)
+		if (AkSoundEngine.SetState(p1, p2) == AKRESULT.AK_Success)
 		{
 			return true;
 		}
-		Debug.LogError($"WwiseProvider: Error: SetState fail! StateGroup \"{_1}\", StateName \"{_1}\".");
+		Debug.LogError($"WwiseProvider: Error: SetState fail! StateGroup \"{p1}\", StateName \"{p2}\".");
 		return false;
 	}
 
-	public bool SetSwitch(string _1, string _1, GameObject _1 = null)
+	public bool SetSwitch(string p1, string p2, GameObject p3 = null)
 	{
 		if (!IsInit)
 		{
 			return false;
 		}
-		if (!IsSwitchGroupValid(_1, _1))
+		if (!IsSwitchGroupValid(p1, p2))
 		{
 			return false;
 		}
-		GameObject gameObject = ((_1 != null) ? _1 : m_soundGameObject);
-		if (!AkGameObjManager.RegisterGameObj(_1))
+		GameObject gameObject = ((p3 != null) ? p3 : m_soundGameObject);
+		if (!AkGameObjManager.RegisterGameObj(p3))
 		{
 			return false;
 		}
-		if (AkSoundEngine.SetSwitch(_1, _1, gameObject) == AKRESULT.AK_Success)
+		if (AkSoundEngine.SetSwitch(p1, p2, gameObject) == AKRESULT.AK_Success)
 		{
 			return true;
 		}
-		Debug.LogError($"Wwise: Error: SetSwitch fail! GroupName: \"{_1}\", SwitchName: \"{_1}\", GameObject: \"{gameObject.name}\".");
+		Debug.LogError($"Wwise: Error: SetSwitch fail! GroupName: \"{p1}\", SwitchName: \"{p2}\", GameObject: \"{gameObject.name}\".");
 		return false;
 	}
 
-	public bool SetRTPC(string _1, float _1, GameObject _1 = null)
+	public bool SetRTPC(string p1, float p2, GameObject p3 = null)
 	{
 		if (!IsInit)
 		{
 			return false;
 		}
-		if ((bool)_1)
+		if ((bool)p3)
 		{
-			AkGameObjManager.RegisterGameObj(_1);
+			AkGameObjManager.RegisterGameObj(p3);
 		}
-		if (((_1 == null) ? AkSoundEngine.SetRTPCValue(_1, _1) : AkSoundEngine.SetRTPCValue(_1, _1, _1)) == AKRESULT.AK_Success)
-		{
-			return true;
-		}
-		return false;
-	}
-
-	public bool SetGameObjectVolume(GameObject _1, float _1)
-	{
-		if (!IsInit)
-		{
-			return false;
-		}
-		if (!AkGameObjManager.RegisterGameObj(_1))
-		{
-			return false;
-		}
-		_1 = ((_1 < 0f) ? 0f : _1);
-		_1 = ((_1 > 1f) ? 1f : _1);
-		if (AkSoundEngine.SetGameObjectOutputBusVolume(_1, m_audioListener, _1) == AKRESULT.AK_Success)
+		if (((p3 == null) ? AkSoundEngine.SetRTPCValue(p1, p2) : AkSoundEngine.SetRTPCValue(p1, p2, p3)) == AKRESULT.AK_Success)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public void UpdateAudioListenerLocation(Vector3 _1, Quaternion _1)
+	public bool SetGameObjectVolume(GameObject p1, float p2)
+	{
+		if (!IsInit)
+		{
+			return false;
+		}
+		if (!AkGameObjManager.RegisterGameObj(p1))
+		{
+			return false;
+		}
+		p2 = ((p2 < 0f) ? 0f : p2);
+		p2 = ((p2 > 1f) ? 1f : p2);
+		if (AkSoundEngine.SetGameObjectOutputBusVolume(p1, m_audioListener, p2) == AKRESULT.AK_Success)
+		{
+			return true;
+		}
+		return false;
+	}
+
+	public void UpdateAudioListenerLocation(Vector3 p1, Quaternion p2)
 	{
 		if (IsInit && !(m_audioListener == null))
 		{
-			m_audioListener.transform.position = _1;
-			m_audioListener.transform.rotation = _1;
+			m_audioListener.transform.position = p1;
+			m_audioListener.transform.rotation = p2;
 		}
 	}
 
@@ -709,39 +709,39 @@ public class WwiseProvider : IWwiseProvider
 		}
 	}
 
-	private bool IsLoadedBank(string _1)
+	private bool IsLoadedBank(string p1)
 	{
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p1))
 		{
-			return m_loadedBankItems.ContainsKey(_1);
+			return m_loadedBankItems.ContainsKey(p1);
 		}
 		return false;
 	}
 
-	private void IncBanksRef(HashSet<string> _1, bool _1, float _1 = 0f)
+	private void IncBanksRef(HashSet<string> p1, bool p2, float p3 = 0f)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (string item in _1)
+		foreach (string item in p1)
 		{
 			if (!m_loadedBankItems.TryGetValue(item, out var value))
 			{
 				value = AllocCachedBankItem();
 				m_loadedBankItems.set_Item(item, value);
 			}
-			value.AddRef(_1, _1);
+			value.AddRef(p2, p3);
 		}
 	}
 
-	private void DecBanksRef(HashSet<string> _1)
+	private void DecBanksRef(HashSet<string> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (string item in _1)
+		foreach (string item in p1)
 		{
 			if (m_loadedBankItems.TryGetValue(item, out var value))
 			{
@@ -765,43 +765,43 @@ public class WwiseProvider : IWwiseProvider
 		return wwiseBankLoadedItem;
 	}
 
-	private void FreeLoadedBankItem(WwiseBankLoadedItem _1)
+	private void FreeLoadedBankItem(WwiseBankLoadedItem p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.Reset();
-			m_cachedLoadedBankItems.Add(_1);
+			p1.Reset();
+			m_cachedLoadedBankItems.Add(p1);
 		}
 	}
 
-	private uint PostEvent(string _1, GameObject _1, int _1 = 0, uint _1 = 0u, Action _1 = null, AkCallbackManager.EventCallback _1 = null, bool _1 = true)
+	private uint PostEvent(string p1, GameObject p2, int p3 = 0, uint p4 = 0u, Action p5 = null, AkCallbackManager.EventCallback p6 = null, bool p7 = true)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			Debug.LogError("WwiseProvider: Error: event emitter GameObject is null.");
 			return 0u;
 		}
-		if (!IsEventValid(_1))
+		if (!IsEventValid(p1))
 		{
-			if (_1 == 1)
+			if (p4 == 1)
 			{
-				_1?.Invoke();
-				_1?.Invoke(null, AkCallbackType.AK_EndOfEvent, null);
+				p5?.Invoke();
+				p6?.Invoke(null, AkCallbackType.AK_EndOfEvent, null);
 			}
 			return 0u;
 		}
-		uint num = PostEventImp(_1, _1, _1, _1, _1, _1, null, _1);
-		if (num == 0 && _1 == 1)
+		uint num = PostEventImp(p1, p2, p4, p5, p6, p3, null, p7);
+		if (num == 0 && p4 == 1)
 		{
-			_1?.Invoke();
-			_1?.Invoke(null, AkCallbackType.AK_EndOfEvent, null);
+			p5?.Invoke();
+			p6?.Invoke(null, AkCallbackType.AK_EndOfEvent, null);
 		}
 		return num;
 	}
 
-	private uint PostEventImp(string _1, GameObject _1, uint _1 = 0u, Action _1 = null, AkCallbackManager.EventCallback _1 = null, int _1 = 0, object _1 = null, bool _1 = true)
+	private uint PostEventImp(string p1, GameObject p2, uint p3 = 0u, Action p4 = null, AkCallbackManager.EventCallback p5 = null, int p6 = 0, object p7 = null, bool p8 = true)
 	{
-		WwiseBanksManifestAsset.WwiseAkEvent eventDependencyInfo = GetEventDependencyInfo(_1);
+		WwiseBanksManifestAsset.WwiseAkEvent eventDependencyInfo = GetEventDependencyInfo(p1);
 		bool flag = eventDependencyInfo.DurationType != WwiseBanksManifestAsset.WwiseAkEvent.DurationTypeEnum.OneShot;
 		foreach (string soundBank in eventDependencyInfo.SoundBankList)
 		{
@@ -814,79 +814,79 @@ public class WwiseProvider : IWwiseProvider
 				AkBankManager.LoadBank(soundBank, decodeBank: false, saveDecodedBank: false);
 			}
 		}
-		AkCallbackManager.EventCallback in_pfnCallback = CreateEventCallBack(_1, _1, _1, flag);
+		AkCallbackManager.EventCallback in_pfnCallback = CreateEventCallBack(p3, p4, p5, flag);
 		if (flag)
 		{
-			_1 |= 1;
+			p3 |= 1;
 		}
-		if (!AkGameObjManager.RegisterGameObj(_1, _1))
+		if (!AkGameObjManager.RegisterGameObj(p2, p8))
 		{
 			return 0u;
 		}
-		uint num = AkSoundEngine.PostEvent(eventDependencyInfo.ID, _1, _1, in_pfnCallback, _1);
+		uint num = AkSoundEngine.PostEvent(eventDependencyInfo.ID, p2, p3, in_pfnCallback, p7);
 		if (num == 0)
 		{
-			IncBanksRef(eventDependencyInfo.SoundBankList, false);
+			IncBanksRef(eventDependencyInfo.SoundBankList, p2: false);
 			return num;
 		}
-		if (_1 != 0)
+		if (p6 != 0)
 		{
-			AkSoundEngine.Seek(num, _1, in_bSeekToNearestMarker: false);
+			AkSoundEngine.Seek(num, p6, in_bSeekToNearestMarker: false);
 		}
 		IncBanksRef(eventDependencyInfo.SoundBankList, flag, eventDependencyInfo.Duration);
 		return num;
 	}
 
-	private AkCallbackManager.EventCallback CreatePostEventCallBack(Action _1, bool _1 = false)
+	private AkCallbackManager.EventCallback CreatePostEventCallBack(Action p1, bool p2 = false)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			return _1 ? m_decBanksRefCallback : null;
+			return p2 ? m_decBanksRefCallback : null;
 		}
 		return (object in_cookie, AkCallbackType akCallbackType, AkCallbackInfo in_info) =>
 		{
-			if (_1)
+			if (p2)
 			{
 				m_decBanksRefCallback(in_cookie, akCallbackType, in_info);
 			}
 			if (akCallbackType == AkCallbackType.AK_EndOfEvent)
 			{
-				_1();
+				p1();
 			}
 		};
 	}
 
-	private AkCallbackManager.EventCallback CreatePostEventCallBack(AkCallbackManager.EventCallback _1, bool _1 = false)
+	private AkCallbackManager.EventCallback CreatePostEventCallBack(AkCallbackManager.EventCallback p1, bool p2 = false)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			return _1 ? m_decBanksRefCallback : null;
+			return p2 ? m_decBanksRefCallback : null;
 		}
 		return (object in_cookie, AkCallbackType in_type, AkCallbackInfo in_info) =>
 		{
-			if (_1)
+			if (p2)
 			{
 				m_decBanksRefCallback(in_cookie, in_type, in_info);
 			}
-			_1(in_cookie, in_type, in_info);
+			p1(in_cookie, in_type, in_info);
 		};
 	}
 
-	private AkCallbackManager.EventCallback CreateEventCallBack(uint _1, Action _1, AkCallbackManager.EventCallback _1, bool _1 = false)
+	private AkCallbackManager.EventCallback CreateEventCallBack(uint p1, Action p2, AkCallbackManager.EventCallback p3, bool p4 = false)
 	{
-		if (_1)
+		if (p4)
 		{
 			return (object in_cookie, AkCallbackType akCallbackType, AkCallbackInfo in_info) =>
 			{
-				if ((_1 & (uint)akCallbackType) != 0)
+				if ((p1 & (uint)akCallbackType) != 0)
 				{
-					if (_1 != null)
+					if (p2 != null)
 					{
-						_1();
+						p2();
 					}
-					if (_1 != null)
+					if (p3 != null)
 					{
-						_1(in_cookie, akCallbackType, in_info);
+						p3(in_cookie, akCallbackType, in_info);
 					}
 				}
 				if (akCallbackType == AkCallbackType.AK_EndOfEvent && m_decBanksRefCallback != null)
@@ -895,29 +895,29 @@ public class WwiseProvider : IWwiseProvider
 				}
 			};
 		}
-		if ((_1 == null && _1 == null) || _1 == 0)
+		if ((p2 == null && p3 == null) || p1 == 0)
 		{
 			return null;
 		}
 		return (object in_cookie, AkCallbackType akCallbackType, AkCallbackInfo in_info) =>
 		{
-			if ((_1 & (uint)akCallbackType) != 0)
+			if ((p1 & (uint)akCallbackType) != 0)
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1(in_cookie, akCallbackType, in_info);
+					p3(in_cookie, akCallbackType, in_info);
 				}
 			}
 		};
 	}
 
-	private void DecBanksRefCallback(object _1, AkCallbackType _1, AkCallbackInfo _1)
+	private void DecBanksRefCallback(object p1, AkCallbackType p2, AkCallbackInfo p3)
 	{
-		if (_1 == AkCallbackType.AK_EndOfEvent && _1 is AkEventCallbackInfo akEventCallbackInfo)
+		if (p2 == AkCallbackType.AK_EndOfEvent && p3 is AkEventCallbackInfo akEventCallbackInfo)
 		{
 			string eventNameFromID = GetEventNameFromID(akEventCallbackInfo.eventID);
 			WwiseBanksManifestAsset.WwiseAkEvent eventDependencyInfo = GetEventDependencyInfo(eventNameFromID);
@@ -928,109 +928,109 @@ public class WwiseProvider : IWwiseProvider
 		}
 	}
 
-	private uint[] GetPlayingIDsFromGameObject(GameObject _1, ref uint _1)
+	private uint[] GetPlayingIDsFromGameObject(GameObject p1, ref uint p2)
 	{
-		if (!AkGameObjManager.IsGameObjectRegister(_1))
+		if (!AkGameObjManager.IsGameObjectRegister(p1))
 		{
 			return m_emptyPlayingIDs;
 		}
-		_1 = ((_1 == 0) ? 512u : _1);
-		AkSoundEngine.GetPlayingIDsFromGameObject(_1, ref _1, m_playingIDs);
+		p2 = ((p2 == 0) ? 512u : p2);
+		AkSoundEngine.GetPlayingIDsFromGameObject(p1, ref p2, m_playingIDs);
 		return m_playingIDs;
 	}
 
-	private WwiseBanksManifestAsset.WwiseAkEvent GetEventDependencyInfo(string _1)
+	private WwiseBanksManifestAsset.WwiseAkEvent GetEventDependencyInfo(string p1)
 	{
-		if (string.IsNullOrEmpty(_1) || !IsInit)
+		if (string.IsNullOrEmpty(p1) || !IsInit)
 		{
 			return null;
 		}
-		if (!IsEventValid(_1))
+		if (!IsEventValid(p1))
 		{
 			return null;
 		}
-		return m_eventDictionary.get_Item(_1);
+		return m_eventDictionary.get_Item(p1);
 	}
 
-	public uint GetIDFromEventName(string _1)
+	public uint GetIDFromEventName(string p1)
 	{
-		if (string.IsNullOrEmpty(_1) || !IsInit)
+		if (string.IsNullOrEmpty(p1) || !IsInit)
 		{
 			return 0u;
 		}
-		if (!IsEventValid(_1))
+		if (!IsEventValid(p1))
 		{
 			return 0u;
 		}
-		return m_eventDictionary.get_Item(_1).ID;
+		return m_eventDictionary.get_Item(p1).ID;
 	}
 
-	private string GetEventNameFromID(uint _1)
+	private string GetEventNameFromID(uint p1)
 	{
-		if (_1 == 0 || !IsInit)
+		if (p1 == 0 || !IsInit)
 		{
 			return string.Empty;
 		}
-		if (!IsEventValid(_1))
+		if (!IsEventValid(p1))
 		{
 			return string.Empty;
 		}
-		return m_eventIDToNameDictionary.get_Item(_1);
+		return m_eventIDToNameDictionary.get_Item(p1);
 	}
 
-	public float GetEventLength(string _1)
+	public float GetEventLength(string p1)
 	{
-		if (string.IsNullOrEmpty(_1) || !IsInit)
+		if (string.IsNullOrEmpty(p1) || !IsInit)
 		{
 			return 0f;
 		}
-		if (!IsEventValid(_1))
+		if (!IsEventValid(p1))
 		{
 			return 0f;
 		}
-		if (m_eventDictionary.get_Item(_1).DurationType == WwiseBanksManifestAsset.WwiseAkEvent.DurationTypeEnum.Infinite)
+		if (m_eventDictionary.get_Item(p1).DurationType == WwiseBanksManifestAsset.WwiseAkEvent.DurationTypeEnum.Infinite)
 		{
 			return -1f;
 		}
-		return m_eventDictionary.get_Item(_1).Duration;
+		return m_eventDictionary.get_Item(p1).Duration;
 	}
 
-	private bool IsEventValid(string _1)
+	private bool IsEventValid(string p1)
 	{
-		if (string.IsNullOrEmpty(_1) || !IsInit)
+		if (string.IsNullOrEmpty(p1) || !IsInit)
 		{
 			return false;
 		}
-		return m_eventDictionary.ContainsKey(_1);
+		return m_eventDictionary.ContainsKey(p1);
 	}
 
-	private bool IsEventValid(uint _1)
+	private bool IsEventValid(uint p1)
 	{
-		if (_1 == 0 || !IsInit)
+		if (p1 == 0 || !IsInit)
 		{
 			return false;
 		}
-		return m_eventIDToNameDictionary.ContainsKey(_1);
+		return m_eventIDToNameDictionary.ContainsKey(p1);
 	}
 
-	private bool IsSwitchGroupValid(string _1, string _1)
+	private bool IsSwitchGroupValid(string p1, string p2)
 	{
-		if (string.IsNullOrEmpty(_1) || string.IsNullOrEmpty(_1) || !IsInit)
+		if (string.IsNullOrEmpty(p1) || string.IsNullOrEmpty(p2) || !IsInit)
 		{
 			return false;
 		}
-		if (m_switchGroupDictionary.ContainsKey(_1))
+		if (m_switchGroupDictionary.ContainsKey(p1))
 		{
-			return m_switchGroupDictionary.get_Item(_1).Contains(_1);
+			return m_switchGroupDictionary.get_Item(p1).Contains(p2);
 		}
 		return false;
 	}
 
-	private void CreateEventDictionary(List<WwiseBanksManifestAsset.WwiseAkBank> _1)
+	private void CreateEventDictionary(List<WwiseBanksManifestAsset.WwiseAkBank> p1)
 	{
 		m_eventDictionary = new Dictionary<string, WwiseBanksManifestAsset.WwiseAkEvent>();
 		m_eventIDToNameDictionary = new Dictionary<uint, string>();
-		foreach (WwiseBanksManifestAsset.WwiseAkBank item in _1)
+		foreach (WwiseBanksManifestAsset.WwiseAkBank item in p1)
 		{
 			foreach (WwiseBanksManifestAsset.WwiseAkEvent @event in item.EventList)
 			{
@@ -1050,10 +1050,10 @@ public class WwiseProvider : IWwiseProvider
 		}
 	}
 
-	private void CreateSwitchGroupDictionary(List<WwiseBanksManifestAsset.WwiseAkSwitch> _1)
+	private void CreateSwitchGroupDictionary(List<WwiseBanksManifestAsset.WwiseAkSwitch> p1)
 	{
 		m_switchGroupDictionary = new Dictionary<string, HashSet<string>>();
-		foreach (WwiseBanksManifestAsset.WwiseAkSwitch item in _1)
+		foreach (WwiseBanksManifestAsset.WwiseAkSwitch item in p1)
 		{
 			if (!m_switchGroupDictionary.ContainsKey(item.GroupName))
 			{

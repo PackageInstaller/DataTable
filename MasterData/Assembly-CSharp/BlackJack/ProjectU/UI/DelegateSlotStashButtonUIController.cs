@@ -30,14 +30,14 @@ public class DelegateSlotStashButtonUIController : UIControllerBase
 		m_btn.onClick.AddListener(OnBtnClicked);
 	}
 
-	public void SetCount(int _1)
+	public void SetCount(int p1)
 	{
-		m_countText.text = _1.ToString();
+		m_countText.text = p1.ToString();
 	}
 
-	public void SetState(EState _1, bool _1 = false, bool _1 = true, Action<bool> _1 = null)
+	public void SetState(EState p1, bool p2 = false, bool p3 = true, Action<bool> p4 = null)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(GetStateName(_1), _1, _1, _1);
+		m_mainStateCtrl.SetToUIStateExtra(GetStateName(p1), p2, p3, p4);
 	}
 
 	private void OnBtnClicked()
@@ -48,9 +48,9 @@ public class DelegateSlotStashButtonUIController : UIControllerBase
 		}
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.Disable => "Gray", 
 			EState.Normal => "Harvest", 

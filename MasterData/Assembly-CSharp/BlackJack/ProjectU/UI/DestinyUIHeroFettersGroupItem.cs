@@ -35,10 +35,10 @@ public class DestinyUIHeroFettersGroupItem : UIControllerBase
 		m_btn.OnClick.AddListener(OnSelect);
 	}
 
-	public void Show(ConfigDataCharacterFettersGroupInfo _1)
+	public void Show(ConfigDataCharacterFettersGroupInfo p1)
 	{
-		m_Cfg = _1;
-		m_txtName.text = ConfigDataUtils._0024MGb(m_Cfg.NameStrKey);
+		m_Cfg = p1;
+		m_txtName.text = ConfigDataUtils._0024Shb(m_Cfg.NameStrKey);
 		UpdateView();
 	}
 
@@ -52,7 +52,7 @@ public class DestinyUIHeroFettersGroupItem : UIControllerBase
 		int num = 0;
 		for (int i = 0; i < m_Cfg.Characters.Count; i++)
 		{
-			if (PlayerContext.GamePlayer._0024qmD(m_Cfg.Characters.get_Item(i)) != null)
+			if (PlayerContext.GamePlayer._0024snD(m_Cfg.Characters.get_Item(i)) != null)
 			{
 				num++;
 			}
@@ -60,9 +60,9 @@ public class DestinyUIHeroFettersGroupItem : UIControllerBase
 		m_txtValue.text = $"{num}/{count}";
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_uiState.SetToUIStateExtra(_1 ? "Select" : "Normal");
+		m_uiState.SetToUIStateExtra(p1 ? "Select" : "Normal");
 	}
 
 	private void OnSelect()

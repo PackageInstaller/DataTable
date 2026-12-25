@@ -78,13 +78,13 @@ public sealed class AbyssReappearDamageReward : IMessage<AbyssReappearDamageRewa
 	}
 
 	[DebuggerNonUserCode]
-	public AbyssReappearDamageReward(AbyssReappearDamageReward _1)
+	public AbyssReappearDamageReward(AbyssReappearDamageReward p1)
 		: this()
 	{
-		EvaluateValue_ = _1.EvaluateValue_;
-		DropId_ = _1.DropId_;
-		Rarity_ = _1.Rarity_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EvaluateValue_ = p1.EvaluateValue_;
+		DropId_ = p1.DropId_;
+		Rarity_ = p1.Rarity_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class AbyssReappearDamageReward : IMessage<AbyssReappearDamageRewa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as AbyssReappearDamageReward);
+		return Equals(p1 as AbyssReappearDamageReward);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(AbyssReappearDamageReward _1)
+	public bool Equals(AbyssReappearDamageReward p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EvaluateValue != _1.EvaluateValue)
+		if (EvaluateValue != p1.EvaluateValue)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class AbyssReappearDamageReward : IMessage<AbyssReappearDamageRewa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EvaluateValue != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EvaluateValue);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EvaluateValue);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(DropId);
 		}
 		if (Rarity != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Rarity);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Rarity);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class AbyssReappearDamageReward : IMessage<AbyssReappearDamageRewa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(AbyssReappearDamageReward _1)
+	public void MergeFrom(AbyssReappearDamageReward p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EvaluateValue != 0)
+			if (p1.EvaluateValue != 0)
 			{
-				EvaluateValue = _1.EvaluateValue;
+				EvaluateValue = p1.EvaluateValue;
 			}
-			if (_1.DropId != 0)
+			if (p1.DropId != 0)
 			{
-				DropId = _1.DropId;
+				DropId = p1.DropId;
 			}
-			if (_1.Rarity != 0)
+			if (p1.Rarity != 0)
 			{
-				Rarity = _1.Rarity;
+				Rarity = p1.Rarity;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EvaluateValue = _1.ReadInt32();
+				EvaluateValue = p1.ReadInt32();
 				break;
 			case 16u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			case 24u:
-				Rarity = _1.ReadInt32();
+				Rarity = p1.ReadInt32();
 				break;
 			}
 		}

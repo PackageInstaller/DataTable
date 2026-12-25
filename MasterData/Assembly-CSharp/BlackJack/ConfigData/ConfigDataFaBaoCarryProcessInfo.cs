@@ -94,17 +94,17 @@ public sealed class ConfigDataFaBaoCarryProcessInfo : IMessage<ConfigDataFaBaoCa
 		return m_nextProcess;
 	}
 
-	public static void RegistProcess(ConfigDataFaBaoCarryProcessInfo _1)
+	public static void RegistProcess(ConfigDataFaBaoCarryProcessInfo p1)
 	{
-		if (_1 != null && !s_allProcess.Contains(_1))
+		if (p1 != null && !s_allProcess.Contains(p1))
 		{
-			s_allProcess.Add(_1);
+			s_allProcess.Add(p1);
 		}
 	}
 
 	public static void SortProcess()
 	{
-		s_allProcess.Sort((ConfigDataFaBaoCarryProcessInfo configDataFaBaoCarryProcessInfo2, ConfigDataFaBaoCarryProcessInfo configDataFaBaoCarryProcessInfo3) => configDataFaBaoCarryProcessInfo2.UnlockSortId - configDataFaBaoCarryProcessInfo3.UnlockSortId);
+		s_allProcess.Sort((ConfigDataFaBaoCarryProcessInfo p1, ConfigDataFaBaoCarryProcessInfo p2) => p1.UnlockSortId - p2.UnlockSortId);
 		for (int num = 0; num < s_allProcess.Count; num++)
 		{
 			ConfigDataFaBaoCarryProcessInfo configDataFaBaoCarryProcessInfo = s_allProcess.get_Item(num);
@@ -118,9 +118,9 @@ public sealed class ConfigDataFaBaoCarryProcessInfo : IMessage<ConfigDataFaBaoCa
 		return s_allProcess;
 	}
 
-	public static ConfigDataFaBaoCarryProcessInfo GetProcessOfCarryId(int _1)
+	public static ConfigDataFaBaoCarryProcessInfo GetProcessOfCarryId(int p1)
 	{
-		return s_allProcess.Find((ConfigDataFaBaoCarryProcessInfo configDataFaBaoCarryProcessInfo) => configDataFaBaoCarryProcessInfo.ID == _1);
+		return s_allProcess.Find((ConfigDataFaBaoCarryProcessInfo configDataFaBaoCarryProcessInfo) => configDataFaBaoCarryProcessInfo.ID == p1);
 	}
 
 	public static ConfigDataFaBaoCarryProcessInfo GetDefaultCarryProcess()
@@ -138,14 +138,14 @@ public sealed class ConfigDataFaBaoCarryProcessInfo : IMessage<ConfigDataFaBaoCa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFaBaoCarryProcessInfo(ConfigDataFaBaoCarryProcessInfo _1)
+	public ConfigDataFaBaoCarryProcessInfo(ConfigDataFaBaoCarryProcessInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockSortId_ = _1.UnlockSortId_;
-		UnlockConds_ = _1.UnlockConds_.Clone();
-		UnlockCondStr_ = _1.UnlockCondStr_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockSortId_ = p1.UnlockSortId_;
+		UnlockConds_ = p1.UnlockConds_.Clone();
+		UnlockCondStr_ = p1.UnlockCondStr_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,39 +155,39 @@ public sealed class ConfigDataFaBaoCarryProcessInfo : IMessage<ConfigDataFaBaoCa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFaBaoCarryProcessInfo);
+		return Equals(p1 as ConfigDataFaBaoCarryProcessInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFaBaoCarryProcessInfo _1)
+	public bool Equals(ConfigDataFaBaoCarryProcessInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UnlockSortId != _1.UnlockSortId)
+		if (UnlockSortId != p1.UnlockSortId)
 		{
 			return false;
 		}
-		if (!UnlockConds_.Equals(_1.UnlockConds_))
+		if (!UnlockConds_.Equals(p1.UnlockConds_))
 		{
 			return false;
 		}
-		if (UnlockCondStr != _1.UnlockCondStr)
+		if (UnlockCondStr != p1.UnlockCondStr)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -221,27 +221,27 @@ public sealed class ConfigDataFaBaoCarryProcessInfo : IMessage<ConfigDataFaBaoCa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UnlockSortId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(UnlockSortId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(UnlockSortId);
 		}
-		UnlockConds_.WriteTo(_1, _repeated_UnlockConds_codec);
+		UnlockConds_.WriteTo(p1, _repeated_UnlockConds_codec);
 		if (UnlockCondStr.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(UnlockCondStr);
+			p1.WriteRawTag(42);
+			p1.WriteString(UnlockCondStr);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -270,24 +270,24 @@ public sealed class ConfigDataFaBaoCarryProcessInfo : IMessage<ConfigDataFaBaoCa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFaBaoCarryProcessInfo _1)
+	public void MergeFrom(ConfigDataFaBaoCarryProcessInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.UnlockSortId != 0)
+		if (p1.UnlockSortId != 0)
 		{
-			UnlockSortId = _1.UnlockSortId;
+			UnlockSortId = p1.UnlockSortId;
 		}
 		if (UnlockConds_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockConds_ = CommonFields.TempConditionInfos;
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 			if (UnlockConds_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -299,37 +299,37 @@ public sealed class ConfigDataFaBaoCarryProcessInfo : IMessage<ConfigDataFaBaoCa
 		}
 		else
 		{
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 		}
-		if (_1.UnlockCondStr.Length != 0)
+		if (p1.UnlockCondStr.Length != 0)
 		{
-			UnlockCondStr = _1.UnlockCondStr;
+			UnlockCondStr = p1.UnlockCondStr;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				UnlockSortId = _1.ReadInt32();
+				UnlockSortId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (UnlockConds_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockConds_ = CommonFields.TempConditionInfos;
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 					if (UnlockConds_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -341,11 +341,11 @@ public sealed class ConfigDataFaBaoCarryProcessInfo : IMessage<ConfigDataFaBaoCa
 				}
 				else
 				{
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 				}
 				break;
 			case 42u:
-				UnlockCondStr = string.Intern(_1.ReadString());
+				UnlockCondStr = string.Intern(p1.ReadString());
 				break;
 			}
 		}

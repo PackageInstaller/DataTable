@@ -28,11 +28,11 @@ public class GDTribulationFaBaoSlotNodeUIController : UIControllerBase
 		m_nodeBtn.AddClickListener(OnNodeClick);
 	}
 
-	public void UpdateNodeInfo(int _1, GDTribulationFaBaoUnlockState _1)
+	public void UpdateNodeInfo(int p1, GDTribulationFaBaoUnlockState p2)
 	{
-		FaBaoId = _1;
-		m_mainStateCtrl.SetToUIStateExtra(_1.ToString());
-		ConfigDataGDTribulationFaBaoInfo configDataGDTribulationFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationFaBaoInfo(_1);
+		FaBaoId = p1;
+		m_mainStateCtrl.SetToUIStateExtra(p2.ToString());
+		ConfigDataGDTribulationFaBaoInfo configDataGDTribulationFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationFaBaoInfo(p1);
 		if (configDataGDTribulationFaBaoInfo != null && !string.IsNullOrEmpty(configDataGDTribulationFaBaoInfo.Icon))
 		{
 			m_fabaoIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataGDTribulationFaBaoInfo.Icon));

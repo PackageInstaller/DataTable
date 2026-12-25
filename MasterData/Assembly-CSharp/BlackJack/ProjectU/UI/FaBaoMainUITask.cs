@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
+public class FaBaoMainUITask(string p1) : UITask(typeof(FaBaoMainUITask).Name)
 {
 	private FaBaoMainUIController m_mainCtrl;
 
@@ -58,24 +58,24 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FaBaoMainUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static FaBaoMainUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FaBaoMainUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as FaBaoMainUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(FaBaoMainUITask).Name);
+		return UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) as FaBaoMainUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_JinYu");
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_JinYu");
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -101,14 +101,14 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 			m_mainCtrl.m_lockCtrl.EventWeaponShowMat += MainCtrl_OnPathCb;
 			m_mainCtrl.SetButtonClickListener("m_showButton", OnShowTipCb);
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
 		m_unLockCtrl = m_uiCtrlArray[1] as FaoBaoUnLockSuccessUICtrl;
 		m_unLockLayer = m_layerArray[1];
 	}
 
-	private void MainCtrl_OnPathCb(ItemType _1, int _1, int _1)
+	private void MainCtrl_OnPathCb(ItemType p1, int p2, int p3)
 	{
-		ItemGetApproachUITask.StartUITask(_1, _1, m_currIntent, _1, OnPathGotoCb);
+		ItemGetApproachUITask.StartUITask(p1, p2, m_currIntent, p3, OnPathGotoCb);
 	}
 
 	private void OnPathGotoCb()
@@ -124,16 +124,16 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 			m_mainCtrl.EventOnFaBaoCb -= MainCtrlOnEventOnFaBaoIconCb;
 			m_mainCtrl.m_lockCtrl.EventWeaponShowMat -= MainCtrl_OnPathCb;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
 		base.ClearAllContextAndRes();
 	}
 
-	private void OnDescCb(UIControllerBase _1)
+	private void OnDescCb(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_FaBao);
 	}
 
-	private void OnShowTipCb(UIControllerBase _1)
+	private void OnShowTipCb(UIControllerBase p1)
 	{
 		FaBaoDescUITask.StartUITask(m_currIntent);
 	}
@@ -150,21 +150,21 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 	protected override void UpdateView()
 	{
 		FaBaoUtility.UpdateRedPoint();
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoVideo);
+		int p = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_FaBaoVideo);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			if (FaBaoUtility.IsFirstEnter(GameFunctionType.GameFunctionType_FaBao) && ConfigDataLoader.Instance.GetConfigDataCutInVideo(num) != null)
+			if (FaBaoUtility.IsFirstEnter(GameFunctionType.GameFunctionType_FaBao) && ConfigDataLoader.Instance.GetConfigDataCutInVideo(p) != null)
 			{
-				ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(num);
+				ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(p);
 				CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, () =>
 				{
-					PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+					PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 					ShowUI();
 				});
 			}
 			else
 			{
-				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 				ShowUI();
 			}
 			CheckFaBaoUnLock();
@@ -181,7 +181,7 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 		m_showFaBaoId = 0;
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
 		m_mainCtrl.CleanCache();
 		Pause();
@@ -189,29 +189,29 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 		ReleaseOnLowMemory();
 	}
 
-	private void OnFaCb(UIControllerBase _1)
+	private void OnFaCb(UIControllerBase p1)
 	{
 		int iD = m_mainCtrl.CurFaBaoConf.ID;
-		if (m_playerContext.GamePlayer._0024WsD(iD) is FaBaoActor faBaoActor && faBaoActor._0024SNC())
+		if (m_playerContext.GamePlayer._0024YtD(iD) is FaBaoActor faBaoActor && faBaoActor._0024rOC())
 		{
 			FaoBaoUITask.StartUITask(iD, FaoBaoUITask.FaBaoUIType.Soul, m_currIntent);
 			Pause();
 		}
 	}
 
-	private void MainCtrlOnEventOnUnLockCb(int _1)
+	private void MainCtrlOnEventOnUnLockCb(int p1)
 	{
-		StartFaBaoUnlockTask(_1);
+		StartFaBaoUnlockTask(p1);
 	}
 
-	private void MainCtrlOnEventOnFaBaoIconCb(ConfigDataFaBaoInfo _1)
+	private void MainCtrlOnEventOnFaBaoIconCb(ConfigDataFaBaoInfo p1)
 	{
-		FaBaoActor faBaoActor = m_playerContext.GamePlayer._0024WsD(_1.ID) as FaBaoActor;
-		int num = faBaoActor?._0024sNC() ?? 1;
-		ConfigDataFaBaoLevelInfo levelInfo = _1.GetLevelInfo(num);
+		FaBaoActor faBaoActor = m_playerContext.GamePlayer._0024YtD(p1.ID) as FaBaoActor;
+		int p2 = faBaoActor?._0024QOC() ?? 1;
+		ConfigDataFaBaoLevelInfo levelInfo = p1.GetLevelInfo(p2);
 		if (levelInfo == null)
 		{
-			Debug.LogError("In fabaoConf,get level error ,fabao id is " + _1.ID + "  level is" + num);
+			Debug.LogError("In fabaoConf,get level error ,fabao id is " + p1.ID + "  level is" + p2);
 		}
 		else
 		{
@@ -219,21 +219,21 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 		}
 	}
 
-	private bool StartFaBaoUnlockTask(int _1, bool _1 = true)
+	private bool StartFaBaoUnlockTask(int p1, bool p2 = true)
 	{
-		bool flag = m_playerContext.GamePlayer._0024xsD(_1, out var _2);
-		if (!flag & _1)
+		bool flag = m_playerContext.GamePlayer._0024ztD(p1, out var p3);
+		if (!flag & p2)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p3);
 		}
-		FaBaoUnlockNetTask faBaoUnlockNetTask = new FaBaoUnlockNetTask(_1);
+		FaBaoUnlockNetTask faBaoUnlockNetTask = new FaBaoUnlockNetTask(p1);
 		faBaoUnlockNetTask.EventOnStop += (Task task) =>
 		{
 			FaBaoUnlockNetTask faBaoUnlockNetTask2 = task as FaBaoUnlockNetTask;
 			if (faBaoUnlockNetTask2.Result == 0)
 			{
-				ShowFaBaoUnLock(_1);
-				m_showFaBaoId = _1;
+				ShowFaBaoUnLock(p1);
+				m_showFaBaoId = p1;
 				UpdateView();
 			}
 			else
@@ -245,9 +245,9 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 		return flag;
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void OnItemChangeCb()
@@ -258,12 +258,12 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 		}
 	}
 
-	private void ShowFaBaoUnLock(int _1)
+	private void ShowFaBaoUnLock(int p1)
 	{
-		ShowOrHideLayer(_1: true, m_unLockLayer);
-		m_unLockCtrl.UpdatePanel(_1, () =>
+		ShowOrHideLayer(p1: true, m_unLockLayer);
+		m_unLockCtrl.UpdatePanel(p1, () =>
 		{
-			ShowOrHideLayer(_1: false, m_unLockLayer);
+			ShowOrHideLayer(p1: false, m_unLockLayer);
 		});
 	}
 
@@ -272,10 +272,10 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 		foreach (KeyValuePair<int, ConfigDataFaBaoInfo> item in ConfigDataLoader.Instance.GetAllConfigDataFaBaoInfo())
 		{
 			ConfigDataFaBaoInfo value = item.Value;
-			int  = 0;
-			if (m_playerContext.GamePlayer._0024xsD(item.Key, out ) && value.UnlockNeedItems.Count == 0 && value.UnlockCondInfoList.Count != 0)
+			int p = 0;
+			if (m_playerContext.GamePlayer._0024ztD(item.Key, out p) && value.UnlockNeedItems.Count == 0 && value.UnlockCondInfoList.Count != 0)
 			{
-				StartFaBaoUnlockTask(item.Key, _1: false);
+				StartFaBaoUnlockTask(item.Key, p2: false);
 				break;
 			}
 		}
@@ -283,7 +283,7 @@ public class FaBaoMainUITask(string _1) : UITask(typeof(FaBaoMainUITask).Name)
 
 	private void ReleaseOnLowMemory()
 	{
-		if (DeviceInfoRatingHelper._0024mNb())
+		if (DeviceInfoRatingHelper._0024sob())
 		{
 			UIManager.Instance.StopUITask(typeof(FaBaoMainUITask).Name);
 			UIManager.Instance.StopUITask(typeof(FaoBaoUITask).Name);

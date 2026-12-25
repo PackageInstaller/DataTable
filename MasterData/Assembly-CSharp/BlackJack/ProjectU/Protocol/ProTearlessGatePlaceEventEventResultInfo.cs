@@ -61,12 +61,12 @@ public sealed class ProTearlessGatePlaceEventEventResultInfo : IMessage<ProTearl
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGatePlaceEventEventResultInfo(ProTearlessGatePlaceEventEventResultInfo _1)
+	public ProTearlessGatePlaceEventEventResultInfo(ProTearlessGatePlaceEventEventResultInfo p1)
 		: this()
 	{
-		BasicEventResultInfo_ = ((_1.BasicEventResultInfo_ != null) ? _1.BasicEventResultInfo_.Clone() : null);
-		PlacedGridInfo_ = ((_1.PlacedGridInfo_ != null) ? _1.PlacedGridInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BasicEventResultInfo_ = ((p1.BasicEventResultInfo_ != null) ? p1.BasicEventResultInfo_.Clone() : null);
+		PlacedGridInfo_ = ((p1.PlacedGridInfo_ != null) ? p1.PlacedGridInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProTearlessGatePlaceEventEventResultInfo : IMessage<ProTearl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGatePlaceEventEventResultInfo);
+		return Equals(p1 as ProTearlessGatePlaceEventEventResultInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGatePlaceEventEventResultInfo _1)
+	public bool Equals(ProTearlessGatePlaceEventEventResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(BasicEventResultInfo, _1.BasicEventResultInfo))
+		if (!object.Equals(BasicEventResultInfo, p1.BasicEventResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(PlacedGridInfo, _1.PlacedGridInfo))
+		if (!object.Equals(PlacedGridInfo, p1.PlacedGridInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProTearlessGatePlaceEventEventResultInfo : IMessage<ProTearl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BasicEventResultInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(BasicEventResultInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(BasicEventResultInfo);
 		}
 		if (PlacedGridInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(PlacedGridInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(PlacedGridInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,55 +167,55 @@ public sealed class ProTearlessGatePlaceEventEventResultInfo : IMessage<ProTearl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGatePlaceEventEventResultInfo _1)
+	public void MergeFrom(ProTearlessGatePlaceEventEventResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.BasicEventResultInfo_ != null)
+		if (p1.BasicEventResultInfo_ != null)
 		{
 			if (BasicEventResultInfo_ == null)
 			{
 				BasicEventResultInfo_ = new ProTearlessGateEventResultInfo();
 			}
-			BasicEventResultInfo.MergeFrom(_1.BasicEventResultInfo);
+			BasicEventResultInfo.MergeFrom(p1.BasicEventResultInfo);
 		}
-		if (_1.PlacedGridInfo_ != null)
+		if (p1.PlacedGridInfo_ != null)
 		{
 			if (PlacedGridInfo_ == null)
 			{
 				PlacedGridInfo_ = new ProTearlessGateGridInfo();
 			}
-			PlacedGridInfo.MergeFrom(_1.PlacedGridInfo);
+			PlacedGridInfo.MergeFrom(p1.PlacedGridInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (BasicEventResultInfo_ == null)
 				{
 					BasicEventResultInfo_ = new ProTearlessGateEventResultInfo();
 				}
-				_1.ReadMessage(BasicEventResultInfo_);
+				p1.ReadMessage(BasicEventResultInfo_);
 				break;
 			case 18u:
 				if (PlacedGridInfo_ == null)
 				{
 					PlacedGridInfo_ = new ProTearlessGateGridInfo();
 				}
-				_1.ReadMessage(PlacedGridInfo_);
+				p1.ReadMessage(PlacedGridInfo_);
 				break;
 			}
 		}

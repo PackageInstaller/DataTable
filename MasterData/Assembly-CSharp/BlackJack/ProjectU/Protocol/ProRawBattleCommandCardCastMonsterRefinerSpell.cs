@@ -112,15 +112,15 @@ public sealed class ProRawBattleCommandCardCastMonsterRefinerSpell : IMessage<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public ProRawBattleCommandCardCastMonsterRefinerSpell(ProRawBattleCommandCardCastMonsterRefinerSpell _1)
+	public ProRawBattleCommandCardCastMonsterRefinerSpell(ProRawBattleCommandCardCastMonsterRefinerSpell p1)
 		: this()
 	{
-		ControllerId_ = _1.ControllerId_;
-		Param1_ = ((_1.Param1_ != null) ? _1.Param1_.Clone() : null);
-		Param2_ = ((_1.Param2_ != null) ? _1.Param2_.Clone() : null);
-		FightStep_ = _1.FightStep_;
-		ExtraIntParam_ = _1.ExtraIntParam_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ControllerId_ = p1.ControllerId_;
+		Param1_ = ((p1.Param1_ != null) ? p1.Param1_.Clone() : null);
+		Param2_ = ((p1.Param2_ != null) ? p1.Param2_.Clone() : null);
+		FightStep_ = p1.FightStep_;
+		ExtraIntParam_ = p1.ExtraIntParam_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProRawBattleCommandCardCastMonsterRefinerSpell : IMessage<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRawBattleCommandCardCastMonsterRefinerSpell);
+		return Equals(p1 as ProRawBattleCommandCardCastMonsterRefinerSpell);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRawBattleCommandCardCastMonsterRefinerSpell _1)
+	public bool Equals(ProRawBattleCommandCardCastMonsterRefinerSpell p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ControllerId != _1.ControllerId)
+		if (ControllerId != p1.ControllerId)
 		{
 			return false;
 		}
-		if (!object.Equals(Param1, _1.Param1))
+		if (!object.Equals(Param1, p1.Param1))
 		{
 			return false;
 		}
-		if (!object.Equals(Param2, _1.Param2))
+		if (!object.Equals(Param2, p1.Param2))
 		{
 			return false;
 		}
-		if (FightStep != _1.FightStep)
+		if (FightStep != p1.FightStep)
 		{
 			return false;
 		}
-		if (ExtraIntParam != _1.ExtraIntParam)
+		if (ExtraIntParam != p1.ExtraIntParam)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProRawBattleCommandCardCastMonsterRefinerSpell : IMessage<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ControllerId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ControllerId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ControllerId);
 		}
 		if (Param1_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(Param1);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(Param1);
 		}
 		if (Param2_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(Param2);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(Param2);
 		}
 		if (FightStep != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(FightStep);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(FightStep);
 		}
 		if (ExtraIntParam != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ExtraIntParam);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ExtraIntParam);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,76 +272,76 @@ public sealed class ProRawBattleCommandCardCastMonsterRefinerSpell : IMessage<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRawBattleCommandCardCastMonsterRefinerSpell _1)
+	public void MergeFrom(ProRawBattleCommandCardCastMonsterRefinerSpell p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ControllerId != 0)
+		if (p1.ControllerId != 0)
 		{
-			ControllerId = _1.ControllerId;
+			ControllerId = p1.ControllerId;
 		}
-		if (_1.Param1_ != null)
+		if (p1.Param1_ != null)
 		{
 			if (Param1_ == null)
 			{
 				Param1_ = new ProGrid2D();
 			}
-			Param1.MergeFrom(_1.Param1);
+			Param1.MergeFrom(p1.Param1);
 		}
-		if (_1.Param2_ != null)
+		if (p1.Param2_ != null)
 		{
 			if (Param2_ == null)
 			{
 				Param2_ = new ProGrid2D();
 			}
-			Param2.MergeFrom(_1.Param2);
+			Param2.MergeFrom(p1.Param2);
 		}
-		if (_1.FightStep != 0)
+		if (p1.FightStep != 0)
 		{
-			FightStep = _1.FightStep;
+			FightStep = p1.FightStep;
 		}
-		if (_1.ExtraIntParam != 0)
+		if (p1.ExtraIntParam != 0)
 		{
-			ExtraIntParam = _1.ExtraIntParam;
+			ExtraIntParam = p1.ExtraIntParam;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ControllerId = _1.ReadInt32();
+				ControllerId = p1.ReadInt32();
 				break;
 			case 26u:
 				if (Param1_ == null)
 				{
 					Param1_ = new ProGrid2D();
 				}
-				_1.ReadMessage(Param1_);
+				p1.ReadMessage(Param1_);
 				break;
 			case 34u:
 				if (Param2_ == null)
 				{
 					Param2_ = new ProGrid2D();
 				}
-				_1.ReadMessage(Param2_);
+				p1.ReadMessage(Param2_);
 				break;
 			case 40u:
-				FightStep = _1.ReadInt32();
+				FightStep = p1.ReadInt32();
 				break;
 			case 48u:
-				ExtraIntParam = _1.ReadInt32();
+				ExtraIntParam = p1.ReadInt32();
 				break;
 			}
 		}

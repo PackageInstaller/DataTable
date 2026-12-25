@@ -40,43 +40,43 @@ public class TeamReadyPlayerSlotUIController : UIControllerBase
 		m_dialogText.Init(m_smallExpression, m_emojiImage);
 	}
 
-	public void Init(GameObject _1, int _1)
+	public void Init(GameObject p1, int p2)
 	{
-		m_slotId = _1;
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(_1, m_attachRoot.transform);
+		m_slotId = p2;
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(p1, m_attachRoot.transform);
 		gameObject.transform.localPosition = Vector3.zero;
 		m_playerCtrl = GameObjectUtility.AddControllerToGameObject<TeamReadyPlayerUIController>(gameObject);
 		m_playerCtrl.SetIndex(m_slotId);
 	}
 
-	public void SetPlayer(TeamPlayerContext _1)
+	public void SetPlayer(TeamPlayerContext p1)
 	{
-		m_context = _1;
-		if (_1.isEmpty)
+		m_context = p1;
+		if (p1.isEmpty)
 		{
 			SetEmpty();
 			return;
 		}
-		m_playerCtrl.SetActiveSafely(_1: true);
-		m_playerCtrl.SetPlayer(_1);
+		m_playerCtrl.SetActiveSafely(p2: true);
+		m_playerCtrl.SetPlayer(p1);
 		HideChatBubble();
 	}
 
 	public void SetEmpty()
 	{
-		m_playerCtrl.SetActiveSafely(_1: false);
+		m_playerCtrl.SetActiveSafely(p2: false);
 		HideChatBubble();
 	}
 
-	public void ShowChatBubble(string _1)
+	public void ShowChatBubble(string p1)
 	{
-		m_chatStateCtrl.SetActiveSafely(_1: true);
+		m_chatStateCtrl.SetActiveSafely(p2: true);
 		m_chatStateCtrl.SetToUIStateExtra(m_context.isHost ? "Me" : "Other");
-		m_dialogText.SetContent(_1);
+		m_dialogText.SetContent(p1);
 	}
 
 	public void HideChatBubble()
 	{
-		m_chatStateCtrl.SetActiveSafely(_1: false);
+		m_chatStateCtrl.SetActiveSafely(p2: false);
 	}
 }

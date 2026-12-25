@@ -13,56 +13,56 @@ public class TickManager : Singleton<TickManager>
 
 	private List<Action<float>> m_tempFloatActionList = new List<Action<float>>();
 
-	public void RegisterGlobalTick(Action<float> _1)
+	public void RegisterGlobalTick(Action<float> p1)
 	{
-		RegisterGlobalTick(0, _1);
+		RegisterGlobalTick(0, p1);
 	}
 
-	public void UnregisterGlobalTick(Action<float> _1)
+	public void UnregisterGlobalTick(Action<float> p1)
 	{
-		UnregisterGlobalTick(0, _1);
+		UnregisterGlobalTick(0, p1);
 	}
 
-	public void RegisterGlobalTick(int _1, Action<float> _1)
+	public void RegisterGlobalTick(int p1, Action<float> p2)
 	{
-		if (!m_globalTickListMap.TryGetValue(_1, out var value))
+		if (!m_globalTickListMap.TryGetValue(p1, out var value))
 		{
 			value = new List<Action<float>>();
-			m_globalTickListMap.Add(_1, value);
-			m_globalIdList.Add(_1);
+			m_globalTickListMap.Add(p1, value);
+			m_globalIdList.Add(p1);
 			m_globalIdList.Sort();
 		}
-		if (!value.Contains(_1))
+		if (!value.Contains(p2))
 		{
-			value.Add(_1);
+			value.Add(p2);
 		}
 	}
 
-	public void UnregisterGlobalTick(int _1, Action<float> _1)
+	public void UnregisterGlobalTick(int p1, Action<float> p2)
 	{
-		if (m_globalTickListMap.TryGetValue(_1, out var value))
+		if (m_globalTickListMap.TryGetValue(p1, out var value))
 		{
-			value.Remove(_1);
+			value.Remove(p2);
 		}
 	}
 
-	public void CreateTickProcess(int _1, float _1)
+	public void CreateTickProcess(int p1, float p2)
 	{
-		TickProcess tickProcess = GetTickProcess(_1);
+		TickProcess tickProcess = GetTickProcess(p1);
 		if (tickProcess != null)
 		{
 			Debug.LogError("Error: Trying Create TickProcess has same Id");
 		}
-		tickProcess = new TickProcess(_1);
-		m_tickProcessMap.Add(_1, tickProcess);
+		tickProcess = new TickProcess(p2);
+		m_tickProcessMap.Add(p1, tickProcess);
 	}
 
-	public void RegisterTickProcess(int _1, Action<TickProcess> _1)
+	public void RegisterTickProcess(int p1, Action<TickProcess> p2)
 	{
-		TickProcess tickProcess = GetTickProcess(_1);
+		TickProcess tickProcess = GetTickProcess(p1);
 		if (tickProcess != null)
 		{
-			tickProcess.RegisterListener(_1);
+			tickProcess.RegisterListener(p2);
 		}
 		else
 		{
@@ -70,63 +70,63 @@ public class TickManager : Singleton<TickManager>
 		}
 	}
 
-	public void UnregisterTickProcess(int _1, Action<TickProcess> _1)
+	public void UnregisterTickProcess(int p1, Action<TickProcess> p2)
 	{
-		GetTickProcess(_1)?.UnregisterListener(_1);
+		GetTickProcess(p1)?.UnregisterListener(p2);
 	}
 
-	public void StartTickProcess(int _1)
+	public void StartTickProcess(int p1)
 	{
-		GetTickProcess(_1)?.Start();
+		GetTickProcess(p1)?.Start();
 	}
 
-	public void StopTickProcess(int _1)
+	public void StopTickProcess(int p1)
 	{
-		GetTickProcess(_1)?.Stop();
+		GetTickProcess(p1)?.Stop();
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
-		TickGlobal(_1, _1: false);
+		TickGlobal(p1, p2: false);
 		Dictionary<int, TickProcess>.Enumerator enumerator = m_tickProcessMap.GetEnumerator();
 		while (enumerator.MoveNext())
 		{
-			enumerator.Current.Value.Tick(_1);
+			enumerator.Current.Value.Tick(p1);
 		}
 		enumerator.Dispose();
-		TickGlobal(_1, _1: true);
+		TickGlobal(p1, p2: true);
 	}
 
-	private void TickGlobal(float _1, bool _1)
+	private void TickGlobal(float p1, bool p2)
 	{
 		for (int i = 0; i < m_globalIdList.Count; i++)
 		{
 			int num = m_globalIdList.get_Item(i);
-			if (_1 == num > 0 && m_globalTickListMap.TryGetValue(num, out var value))
+			if (p2 == num > 0 && m_globalTickListMap.TryGetValue(num, out var value))
 			{
 				m_tempFloatActionList.AddRange(value);
 				for (int j = 0; j < m_tempFloatActionList.Count; j++)
 				{
-					m_tempFloatActionList.get_Item(j)?.Invoke(_1);
+					m_tempFloatActionList.get_Item(j)?.Invoke(p1);
 				}
 				m_tempFloatActionList.Clear();
 			}
 		}
 	}
 
-	private TickProcess GetTickProcess(int _1)
+	private TickProcess GetTickProcess(int p1)
 	{
-		m_tickProcessMap.TryGetValue(_1, out var value);
+		m_tickProcessMap.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	private TickProcess GetTickProcess(Action<TickProcess> _1)
+	private TickProcess GetTickProcess(Action<TickProcess> p1)
 	{
 		Dictionary<int, TickProcess>.Enumerator enumerator = m_tickProcessMap.GetEnumerator();
 		while (enumerator.MoveNext())
 		{
 			TickProcess value = enumerator.Current.Value;
-			if (value.ContainsAction(_1))
+			if (value.ContainsAction(p1))
 			{
 				return value;
 			}

@@ -25,11 +25,11 @@ public class SoulStoneLabelIconUICtrl : UIControllerBase
 	[AutoBind("./ImageLight", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_lockOpen;
 
-	public void ShowIcon(int _1, bool _1)
+	public void ShowIcon(int p1, bool p2)
 	{
-		m_labelId = _1;
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Light" : "Normal");
-		ConfigDataSoulStoneLabelInfo configDataSoulStoneLabelInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneLabelInfo(_1);
+		m_labelId = p1;
+		m_stateCtrl.SetToUIStateExtra(p2 ? "Light" : "Normal");
+		ConfigDataSoulStoneLabelInfo configDataSoulStoneLabelInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneLabelInfo(p1);
 		if (configDataSoulStoneLabelInfo != null)
 		{
 			m_image.sprite = AssetUtility.GetSprite(configDataSoulStoneLabelInfo.GrayImg);

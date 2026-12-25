@@ -312,30 +312,30 @@ public sealed class SelfBuildSectDataSectionNtf : IMessage<SelfBuildSectDataSect
 	}
 
 	[DebuggerNonUserCode]
-	public SelfBuildSectDataSectionNtf(SelfBuildSectDataSectionNtf _1)
+	public SelfBuildSectDataSectionNtf(SelfBuildSectDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		SBSectInited_ = _1.SBSectInited_;
-		SectCharList_ = _1.SectCharList_.Clone();
-		ShiTuRelationIsReady_ = _1.ShiTuRelationIsReady_;
-		CustomizedActorInfo_ = ((_1.CustomizedActorInfo_ != null) ? _1.CustomizedActorInfo_.Clone() : null);
-		HomeStyleId_ = _1.HomeStyleId_;
-		PlaqueStyleId_ = _1.PlaqueStyleId_;
-		HomeStyleIds_ = _1.HomeStyleIds_.Clone();
-		PlaqueStyleIds_ = _1.PlaqueStyleIds_.Clone();
-		ShiFuInfos_ = _1.ShiFuInfos_.Clone();
-		TuDiInfos_ = _1.TuDiInfos_.Clone();
-		CurSeasonInfo_ = ((_1.CurSeasonInfo_ != null) ? _1.CurSeasonInfo_.Clone() : null);
-		ReputationClaimedLevel_ = _1.ReputationClaimedLevel_;
-		OrganSurgeryInfos_ = _1.OrganSurgeryInfos_.Clone();
-		OrganInfos_ = _1.OrganInfos_.Clone();
-		HuanShouCommonInfo_ = ((_1.HuanShouCommonInfo_ != null) ? _1.HuanShouCommonInfo_.Clone() : null);
-		ServerSeasonId_ = _1.ServerSeasonId_;
-		ServerSeasonStage_ = _1.ServerSeasonStage_;
-		Force_ = _1.Force_;
-		IsServerInited_ = _1.IsServerInited_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		SBSectInited_ = p1.SBSectInited_;
+		SectCharList_ = p1.SectCharList_.Clone();
+		ShiTuRelationIsReady_ = p1.ShiTuRelationIsReady_;
+		CustomizedActorInfo_ = ((p1.CustomizedActorInfo_ != null) ? p1.CustomizedActorInfo_.Clone() : null);
+		HomeStyleId_ = p1.HomeStyleId_;
+		PlaqueStyleId_ = p1.PlaqueStyleId_;
+		HomeStyleIds_ = p1.HomeStyleIds_.Clone();
+		PlaqueStyleIds_ = p1.PlaqueStyleIds_.Clone();
+		ShiFuInfos_ = p1.ShiFuInfos_.Clone();
+		TuDiInfos_ = p1.TuDiInfos_.Clone();
+		CurSeasonInfo_ = ((p1.CurSeasonInfo_ != null) ? p1.CurSeasonInfo_.Clone() : null);
+		ReputationClaimedLevel_ = p1.ReputationClaimedLevel_;
+		OrganSurgeryInfos_ = p1.OrganSurgeryInfos_.Clone();
+		OrganInfos_ = p1.OrganInfos_.Clone();
+		HuanShouCommonInfo_ = ((p1.HuanShouCommonInfo_ != null) ? p1.HuanShouCommonInfo_.Clone() : null);
+		ServerSeasonId_ = p1.ServerSeasonId_;
+		ServerSeasonStage_ = p1.ServerSeasonStage_;
+		Force_ = p1.Force_;
+		IsServerInited_ = p1.IsServerInited_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -345,103 +345,103 @@ public sealed class SelfBuildSectDataSectionNtf : IMessage<SelfBuildSectDataSect
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SelfBuildSectDataSectionNtf);
+		return Equals(p1 as SelfBuildSectDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SelfBuildSectDataSectionNtf _1)
+	public bool Equals(SelfBuildSectDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (SBSectInited != _1.SBSectInited)
+		if (SBSectInited != p1.SBSectInited)
 		{
 			return false;
 		}
-		if (!SectCharList_.Equals(_1.SectCharList_))
+		if (!SectCharList_.Equals(p1.SectCharList_))
 		{
 			return false;
 		}
-		if (ShiTuRelationIsReady != _1.ShiTuRelationIsReady)
+		if (ShiTuRelationIsReady != p1.ShiTuRelationIsReady)
 		{
 			return false;
 		}
-		if (!object.Equals(CustomizedActorInfo, _1.CustomizedActorInfo))
+		if (!object.Equals(CustomizedActorInfo, p1.CustomizedActorInfo))
 		{
 			return false;
 		}
-		if (HomeStyleId != _1.HomeStyleId)
+		if (HomeStyleId != p1.HomeStyleId)
 		{
 			return false;
 		}
-		if (PlaqueStyleId != _1.PlaqueStyleId)
+		if (PlaqueStyleId != p1.PlaqueStyleId)
 		{
 			return false;
 		}
-		if (!HomeStyleIds_.Equals(_1.HomeStyleIds_))
+		if (!HomeStyleIds_.Equals(p1.HomeStyleIds_))
 		{
 			return false;
 		}
-		if (!PlaqueStyleIds_.Equals(_1.PlaqueStyleIds_))
+		if (!PlaqueStyleIds_.Equals(p1.PlaqueStyleIds_))
 		{
 			return false;
 		}
-		if (!ShiFuInfos_.Equals(_1.ShiFuInfos_))
+		if (!ShiFuInfos_.Equals(p1.ShiFuInfos_))
 		{
 			return false;
 		}
-		if (!TuDiInfos_.Equals(_1.TuDiInfos_))
+		if (!TuDiInfos_.Equals(p1.TuDiInfos_))
 		{
 			return false;
 		}
-		if (!object.Equals(CurSeasonInfo, _1.CurSeasonInfo))
+		if (!object.Equals(CurSeasonInfo, p1.CurSeasonInfo))
 		{
 			return false;
 		}
-		if (ReputationClaimedLevel != _1.ReputationClaimedLevel)
+		if (ReputationClaimedLevel != p1.ReputationClaimedLevel)
 		{
 			return false;
 		}
-		if (!OrganSurgeryInfos_.Equals(_1.OrganSurgeryInfos_))
+		if (!OrganSurgeryInfos_.Equals(p1.OrganSurgeryInfos_))
 		{
 			return false;
 		}
-		if (!OrganInfos_.Equals(_1.OrganInfos_))
+		if (!OrganInfos_.Equals(p1.OrganInfos_))
 		{
 			return false;
 		}
-		if (!object.Equals(HuanShouCommonInfo, _1.HuanShouCommonInfo))
+		if (!object.Equals(HuanShouCommonInfo, p1.HuanShouCommonInfo))
 		{
 			return false;
 		}
-		if (ServerSeasonId != _1.ServerSeasonId)
+		if (ServerSeasonId != p1.ServerSeasonId)
 		{
 			return false;
 		}
-		if (ServerSeasonStage != _1.ServerSeasonStage)
+		if (ServerSeasonStage != p1.ServerSeasonStage)
 		{
 			return false;
 		}
-		if (Force != _1.Force)
+		if (Force != p1.Force)
 		{
 			return false;
 		}
-		if (IsServerInited != _1.IsServerInited)
+		if (IsServerInited != p1.IsServerInited)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -521,83 +521,83 @@ public sealed class SelfBuildSectDataSectionNtf : IMessage<SelfBuildSectDataSect
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (SBSectInited)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(SBSectInited);
+			p1.WriteRawTag(16);
+			p1.WriteBool(SBSectInited);
 		}
-		SectCharList_.WriteTo(_1, _repeated_SectCharList_codec);
+		SectCharList_.WriteTo(p1, _repeated_SectCharList_codec);
 		if (ShiTuRelationIsReady)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(ShiTuRelationIsReady);
+			p1.WriteRawTag(32);
+			p1.WriteBool(ShiTuRelationIsReady);
 		}
 		if (CustomizedActorInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(CustomizedActorInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(CustomizedActorInfo);
 		}
 		if (HomeStyleId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(HomeStyleId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(HomeStyleId);
 		}
 		if (PlaqueStyleId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(PlaqueStyleId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(PlaqueStyleId);
 		}
-		HomeStyleIds_.WriteTo(_1, _repeated_HomeStyleIds_codec);
-		PlaqueStyleIds_.WriteTo(_1, _repeated_PlaqueStyleIds_codec);
-		ShiFuInfos_.WriteTo(_1, _repeated_ShiFuInfos_codec);
-		TuDiInfos_.WriteTo(_1, _repeated_TuDiInfos_codec);
+		HomeStyleIds_.WriteTo(p1, _repeated_HomeStyleIds_codec);
+		PlaqueStyleIds_.WriteTo(p1, _repeated_PlaqueStyleIds_codec);
+		ShiFuInfos_.WriteTo(p1, _repeated_ShiFuInfos_codec);
+		TuDiInfos_.WriteTo(p1, _repeated_TuDiInfos_codec);
 		if (CurSeasonInfo_ != null)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteMessage(CurSeasonInfo);
+			p1.WriteRawTag(98);
+			p1.WriteMessage(CurSeasonInfo);
 		}
 		if (ReputationClaimedLevel != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(ReputationClaimedLevel);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(ReputationClaimedLevel);
 		}
-		OrganSurgeryInfos_.WriteTo(_1, _repeated_OrganSurgeryInfos_codec);
-		OrganInfos_.WriteTo(_1, _repeated_OrganInfos_codec);
+		OrganSurgeryInfos_.WriteTo(p1, _repeated_OrganSurgeryInfos_codec);
+		OrganInfos_.WriteTo(p1, _repeated_OrganInfos_codec);
 		if (HuanShouCommonInfo_ != null)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteMessage(HuanShouCommonInfo);
+			p1.WriteRawTag(130, 1);
+			p1.WriteMessage(HuanShouCommonInfo);
 		}
 		if (ServerSeasonId != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(ServerSeasonId);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(ServerSeasonId);
 		}
 		if (ServerSeasonStage != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(ServerSeasonStage);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(ServerSeasonStage);
 		}
 		if (Force != 0)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt32(Force);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt32(Force);
 		}
 		if (IsServerInited)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteBool(IsServerInited);
+			p1.WriteRawTag(160, 1);
+			p1.WriteBool(IsServerInited);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -672,170 +672,170 @@ public sealed class SelfBuildSectDataSectionNtf : IMessage<SelfBuildSectDataSect
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SelfBuildSectDataSectionNtf _1)
+	public void MergeFrom(SelfBuildSectDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		if (_1.SBSectInited)
+		if (p1.SBSectInited)
 		{
-			SBSectInited = _1.SBSectInited;
+			SBSectInited = p1.SBSectInited;
 		}
-		SectCharList_.Add(_1.SectCharList_);
-		if (_1.ShiTuRelationIsReady)
+		SectCharList_.Add(p1.SectCharList_);
+		if (p1.ShiTuRelationIsReady)
 		{
-			ShiTuRelationIsReady = _1.ShiTuRelationIsReady;
+			ShiTuRelationIsReady = p1.ShiTuRelationIsReady;
 		}
-		if (_1.CustomizedActorInfo_ != null)
+		if (p1.CustomizedActorInfo_ != null)
 		{
 			if (CustomizedActorInfo_ == null)
 			{
 				CustomizedActorInfo_ = new ProSBSectCustomizedActorInfo();
 			}
-			CustomizedActorInfo.MergeFrom(_1.CustomizedActorInfo);
+			CustomizedActorInfo.MergeFrom(p1.CustomizedActorInfo);
 		}
-		if (_1.HomeStyleId != 0)
+		if (p1.HomeStyleId != 0)
 		{
-			HomeStyleId = _1.HomeStyleId;
+			HomeStyleId = p1.HomeStyleId;
 		}
-		if (_1.PlaqueStyleId != 0)
+		if (p1.PlaqueStyleId != 0)
 		{
-			PlaqueStyleId = _1.PlaqueStyleId;
+			PlaqueStyleId = p1.PlaqueStyleId;
 		}
-		HomeStyleIds_.Add(_1.HomeStyleIds_);
-		PlaqueStyleIds_.Add(_1.PlaqueStyleIds_);
-		ShiFuInfos_.Add(_1.ShiFuInfos_);
-		TuDiInfos_.Add(_1.TuDiInfos_);
-		if (_1.CurSeasonInfo_ != null)
+		HomeStyleIds_.Add(p1.HomeStyleIds_);
+		PlaqueStyleIds_.Add(p1.PlaqueStyleIds_);
+		ShiFuInfos_.Add(p1.ShiFuInfos_);
+		TuDiInfos_.Add(p1.TuDiInfos_);
+		if (p1.CurSeasonInfo_ != null)
 		{
 			if (CurSeasonInfo_ == null)
 			{
 				CurSeasonInfo_ = new ProSBSectSeasonInfo();
 			}
-			CurSeasonInfo.MergeFrom(_1.CurSeasonInfo);
+			CurSeasonInfo.MergeFrom(p1.CurSeasonInfo);
 		}
-		if (_1.ReputationClaimedLevel != 0)
+		if (p1.ReputationClaimedLevel != 0)
 		{
-			ReputationClaimedLevel = _1.ReputationClaimedLevel;
+			ReputationClaimedLevel = p1.ReputationClaimedLevel;
 		}
-		OrganSurgeryInfos_.Add(_1.OrganSurgeryInfos_);
-		OrganInfos_.Add(_1.OrganInfos_);
-		if (_1.HuanShouCommonInfo_ != null)
+		OrganSurgeryInfos_.Add(p1.OrganSurgeryInfos_);
+		OrganInfos_.Add(p1.OrganInfos_);
+		if (p1.HuanShouCommonInfo_ != null)
 		{
 			if (HuanShouCommonInfo_ == null)
 			{
 				HuanShouCommonInfo_ = new ProSBSectHuanShouCommonInfo();
 			}
-			HuanShouCommonInfo.MergeFrom(_1.HuanShouCommonInfo);
+			HuanShouCommonInfo.MergeFrom(p1.HuanShouCommonInfo);
 		}
-		if (_1.ServerSeasonId != 0)
+		if (p1.ServerSeasonId != 0)
 		{
-			ServerSeasonId = _1.ServerSeasonId;
+			ServerSeasonId = p1.ServerSeasonId;
 		}
-		if (_1.ServerSeasonStage != 0)
+		if (p1.ServerSeasonStage != 0)
 		{
-			ServerSeasonStage = _1.ServerSeasonStage;
+			ServerSeasonStage = p1.ServerSeasonStage;
 		}
-		if (_1.Force != 0)
+		if (p1.Force != 0)
 		{
-			Force = _1.Force;
+			Force = p1.Force;
 		}
-		if (_1.IsServerInited)
+		if (p1.IsServerInited)
 		{
-			IsServerInited = _1.IsServerInited;
+			IsServerInited = p1.IsServerInited;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 16u:
-				SBSectInited = _1.ReadBool();
+				SBSectInited = p1.ReadBool();
 				break;
 			case 26u:
-				SectCharList_.AddEntriesFrom(_1, _repeated_SectCharList_codec);
+				SectCharList_.AddEntriesFrom(p1, _repeated_SectCharList_codec);
 				break;
 			case 32u:
-				ShiTuRelationIsReady = _1.ReadBool();
+				ShiTuRelationIsReady = p1.ReadBool();
 				break;
 			case 42u:
 				if (CustomizedActorInfo_ == null)
 				{
 					CustomizedActorInfo_ = new ProSBSectCustomizedActorInfo();
 				}
-				_1.ReadMessage(CustomizedActorInfo_);
+				p1.ReadMessage(CustomizedActorInfo_);
 				break;
 			case 48u:
-				HomeStyleId = _1.ReadInt32();
+				HomeStyleId = p1.ReadInt32();
 				break;
 			case 56u:
-				PlaqueStyleId = _1.ReadInt32();
+				PlaqueStyleId = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
-				HomeStyleIds_.AddEntriesFrom(_1, _repeated_HomeStyleIds_codec);
+				HomeStyleIds_.AddEntriesFrom(p1, _repeated_HomeStyleIds_codec);
 				break;
 			case 72u:
 			case 74u:
-				PlaqueStyleIds_.AddEntriesFrom(_1, _repeated_PlaqueStyleIds_codec);
+				PlaqueStyleIds_.AddEntriesFrom(p1, _repeated_PlaqueStyleIds_codec);
 				break;
 			case 82u:
-				ShiFuInfos_.AddEntriesFrom(_1, _repeated_ShiFuInfos_codec);
+				ShiFuInfos_.AddEntriesFrom(p1, _repeated_ShiFuInfos_codec);
 				break;
 			case 90u:
-				TuDiInfos_.AddEntriesFrom(_1, _repeated_TuDiInfos_codec);
+				TuDiInfos_.AddEntriesFrom(p1, _repeated_TuDiInfos_codec);
 				break;
 			case 98u:
 				if (CurSeasonInfo_ == null)
 				{
 					CurSeasonInfo_ = new ProSBSectSeasonInfo();
 				}
-				_1.ReadMessage(CurSeasonInfo_);
+				p1.ReadMessage(CurSeasonInfo_);
 				break;
 			case 104u:
-				ReputationClaimedLevel = _1.ReadInt32();
+				ReputationClaimedLevel = p1.ReadInt32();
 				break;
 			case 114u:
-				OrganSurgeryInfos_.AddEntriesFrom(_1, _repeated_OrganSurgeryInfos_codec);
+				OrganSurgeryInfos_.AddEntriesFrom(p1, _repeated_OrganSurgeryInfos_codec);
 				break;
 			case 122u:
-				OrganInfos_.AddEntriesFrom(_1, _repeated_OrganInfos_codec);
+				OrganInfos_.AddEntriesFrom(p1, _repeated_OrganInfos_codec);
 				break;
 			case 130u:
 				if (HuanShouCommonInfo_ == null)
 				{
 					HuanShouCommonInfo_ = new ProSBSectHuanShouCommonInfo();
 				}
-				_1.ReadMessage(HuanShouCommonInfo_);
+				p1.ReadMessage(HuanShouCommonInfo_);
 				break;
 			case 136u:
-				ServerSeasonId = _1.ReadInt32();
+				ServerSeasonId = p1.ReadInt32();
 				break;
 			case 144u:
-				ServerSeasonStage = _1.ReadInt32();
+				ServerSeasonStage = p1.ReadInt32();
 				break;
 			case 152u:
-				Force = _1.ReadInt32();
+				Force = p1.ReadInt32();
 				break;
 			case 160u:
-				IsServerInited = _1.ReadBool();
+				IsServerInited = p1.ReadBool();
 				break;
 			}
 		}

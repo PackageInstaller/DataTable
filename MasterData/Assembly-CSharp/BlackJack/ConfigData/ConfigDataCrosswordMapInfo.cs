@@ -88,14 +88,14 @@ public sealed class ConfigDataCrosswordMapInfo : IMessage<ConfigDataCrosswordMap
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCrosswordMapInfo(ConfigDataCrosswordMapInfo _1)
+	public ConfigDataCrosswordMapInfo(ConfigDataCrosswordMapInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SizeX_ = _1.SizeX_;
-		SizeY_ = _1.SizeY_;
-		DefaultUnlockWordList_ = _1.DefaultUnlockWordList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SizeX_ = p1.SizeX_;
+		SizeY_ = p1.SizeY_;
+		DefaultUnlockWordList_ = p1.DefaultUnlockWordList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataCrosswordMapInfo : IMessage<ConfigDataCrosswordMap
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCrosswordMapInfo);
+		return Equals(p1 as ConfigDataCrosswordMapInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCrosswordMapInfo _1)
+	public bool Equals(ConfigDataCrosswordMapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SizeX != _1.SizeX)
+		if (SizeX != p1.SizeX)
 		{
 			return false;
 		}
-		if (SizeY != _1.SizeY)
+		if (SizeY != p1.SizeY)
 		{
 			return false;
 		}
-		if (!DefaultUnlockWordList_.Equals(_1.DefaultUnlockWordList_))
+		if (!DefaultUnlockWordList_.Equals(p1.DefaultUnlockWordList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataCrosswordMapInfo : IMessage<ConfigDataCrosswordMap
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SizeX != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SizeX);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SizeX);
 		}
 		if (SizeY != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SizeY);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SizeY);
 		}
-		DefaultUnlockWordList_.WriteTo(_1, _repeated_DefaultUnlockWordList_codec);
+		DefaultUnlockWordList_.WriteTo(p1, _repeated_DefaultUnlockWordList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,28 +220,28 @@ public sealed class ConfigDataCrosswordMapInfo : IMessage<ConfigDataCrosswordMap
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCrosswordMapInfo _1)
+	public void MergeFrom(ConfigDataCrosswordMapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SizeX != 0)
+		if (p1.SizeX != 0)
 		{
-			SizeX = _1.SizeX;
+			SizeX = p1.SizeX;
 		}
-		if (_1.SizeY != 0)
+		if (p1.SizeY != 0)
 		{
-			SizeY = _1.SizeY;
+			SizeY = p1.SizeY;
 		}
 		if (DefaultUnlockWordList_ == CommonFields.DefaultInts)
 		{
 			DefaultUnlockWordList_ = CommonFields.TempInts;
-			DefaultUnlockWordList_.Add(_1.DefaultUnlockWordList_);
+			DefaultUnlockWordList_.Add(p1.DefaultUnlockWordList_);
 			if (DefaultUnlockWordList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -253,37 +253,37 @@ public sealed class ConfigDataCrosswordMapInfo : IMessage<ConfigDataCrosswordMap
 		}
 		else
 		{
-			DefaultUnlockWordList_.Add(_1.DefaultUnlockWordList_);
+			DefaultUnlockWordList_.Add(p1.DefaultUnlockWordList_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SizeX = _1.ReadInt32();
+				SizeX = p1.ReadInt32();
 				break;
 			case 32u:
-				SizeY = _1.ReadInt32();
+				SizeY = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (DefaultUnlockWordList_ == CommonFields.DefaultInts)
 				{
 					DefaultUnlockWordList_ = CommonFields.TempInts;
-					DefaultUnlockWordList_.AddEntriesFrom(_1, _repeated_DefaultUnlockWordList_codec);
+					DefaultUnlockWordList_.AddEntriesFrom(p1, _repeated_DefaultUnlockWordList_codec);
 					if (DefaultUnlockWordList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -295,7 +295,7 @@ public sealed class ConfigDataCrosswordMapInfo : IMessage<ConfigDataCrosswordMap
 				}
 				else
 				{
-					DefaultUnlockWordList_.AddEntriesFrom(_1, _repeated_DefaultUnlockWordList_codec);
+					DefaultUnlockWordList_.AddEntriesFrom(p1, _repeated_DefaultUnlockWordList_codec);
 				}
 				break;
 			}

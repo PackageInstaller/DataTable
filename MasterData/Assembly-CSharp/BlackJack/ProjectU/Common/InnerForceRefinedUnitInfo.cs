@@ -7,19 +7,19 @@ namespace BlackJack.ProjectU.Common;
 public class InnerForceRefinedUnitInfo
 {
 	[CompilerGenerated]
-	private int _0024qjA;
+	private int _0024iJA;
 
 	[CompilerGenerated]
-	private bool _0024QjA;
+	private bool _0024IJA;
 
 	[CompilerGenerated]
-	private int _0024rjA;
+	private int _0024jJA;
 
 	[CompilerGenerated]
-	private bool _0024RjA;
+	private bool _0024JJA;
 
 	[CompilerGenerated]
-	private int _0024sjA;
+	private int _0024kJA;
 
 	[JsonIgnore]
 	public ConfigDataInnerForcePropertiesPointInfo Config => ConfigDataLoader.Instance.GetConfigDataInnerForcePropertiesPointInfo(Id);
@@ -29,12 +29,12 @@ public class InnerForceRefinedUnitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qjA;
+			return _0024iJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qjA = value;
+			_0024iJA = value;
 		}
 	}
 
@@ -43,12 +43,12 @@ public class InnerForceRefinedUnitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QjA;
+			return _0024IJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QjA = value;
+			_0024IJA = value;
 		}
 	}
 
@@ -57,12 +57,12 @@ public class InnerForceRefinedUnitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rjA;
+			return _0024jJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rjA = value;
+			_0024jJA = value;
 		}
 	}
 
@@ -71,12 +71,12 @@ public class InnerForceRefinedUnitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RjA;
+			return _0024JJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RjA = value;
+			_0024JJA = value;
 		}
 	}
 
@@ -85,12 +85,12 @@ public class InnerForceRefinedUnitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sjA;
+			return _0024kJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sjA = value;
+			_0024kJA = value;
 		}
 	}
 
@@ -98,16 +98,16 @@ public class InnerForceRefinedUnitInfo
 	{
 	}
 
-	public InnerForceRefinedUnitInfo(int _1, int _1)
+	public InnerForceRefinedUnitInfo(int p1, int p2)
 	{
-		SlotId = _1;
+		SlotId = p1;
 		IsEmpty = false;
-		Id = _1;
+		Id = p2;
 		IsLight = false;
-		ConfigDataInnerForcePropertiesPointInfo configDataInnerForcePropertiesPointInfo = ConfigDataLoader.Instance.GetConfigDataInnerForcePropertiesPointInfo(_1);
+		ConfigDataInnerForcePropertiesPointInfo configDataInnerForcePropertiesPointInfo = ConfigDataLoader.Instance.GetConfigDataInnerForcePropertiesPointInfo(p2);
 		if (configDataInnerForcePropertiesPointInfo == null)
 		{
-			DebugUtility._0024rdb("InnerForceRefinedUnitInfo create error: pointConf not find. slotId={0} pointId={1}", _1, _1);
+			DebugUtility._0024WDb("InnerForceRefinedUnitInfo create error: pointConf not find. slotId={0} pointId={1}", p1, p2);
 			IsEmpty = true;
 		}
 		else
@@ -116,16 +116,16 @@ public class InnerForceRefinedUnitInfo
 		}
 	}
 
-	public static InnerForceRefinedUnitInfo _0024fjb(int _1)
+	public static InnerForceRefinedUnitInfo _0024lJb(int p1)
 	{
 		return new InnerForceRefinedUnitInfo
 		{
-			SlotId = _1,
+			SlotId = p1,
 			IsEmpty = true
 		};
 	}
 
-	public InnerForceRefinedUnitInfo _0024Fjb()
+	public InnerForceRefinedUnitInfo _0024LJb()
 	{
 		return new InnerForceRefinedUnitInfo
 		{

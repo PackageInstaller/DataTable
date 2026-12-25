@@ -8,73 +8,73 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerOperationalActivityBase : IGamePlayerOperationalActivityMakeMoneyBase, IGamePlayerOperationalActivityLionDanceBase, IGamePlayerCompOperationalActiveBaseDecorateHouse, IGamePlayerCompOperationalActiveBasePrayer
 {
-	IEnumerable<ILBOperationalActivityBase> _0024tYD();
+	IEnumerable<ILBOperationalActivityBase> _0024vZD();
 
-	IEnumerable<ILBOperationalActivityBase> _0024TYD(OperationalActivityType _1);
+	IEnumerable<ILBOperationalActivityBase> _0024VZD(OperationalActivityType p1);
 
-	IEnumerable<ILBOperationalActivityBase> _0024uYD(OperationalActivityType _1, ActivtyOpenLimitFlag _1);
+	IEnumerable<ILBOperationalActivityBase> _0024wZD(OperationalActivityType p1, ActivtyOpenLimitFlag p2);
 
-	ILBOperationalActivityBase _0024xYD(OperationalActivityType _1, Predicate<ILBOperationalActivityBase> _1 = null);
+	ILBOperationalActivityBase _0024zZD(OperationalActivityType p1, Predicate<ILBOperationalActivityBase> p2 = null);
 
-	T _0024WYD<T>(OperationalActivityType _1) where T : class, ILBOperationalActivityBase;
+	T _0024YZD<T>(OperationalActivityType p1) where T : class, ILBOperationalActivityBase;
 
-	ILBOperationalActivityBase _0024UYD(OperationalActivityType _1, ActivtyOpenLimitFlag _1);
+	ILBOperationalActivityBase _0024WZD(OperationalActivityType p1, ActivtyOpenLimitFlag p2);
 
-	ILBOperationalActivityBase _0024vYD(ulong _1);
+	ILBOperationalActivityBase _0024xZD(ulong p1);
 
-	ILBOperationalActivityBase _0024VYD(int _1, Predicate<ILBOperationalActivityBase> _1 = null);
+	ILBOperationalActivityBase _0024XZD(int p1, Predicate<ILBOperationalActivityBase> p2 = null);
 
-	ILBOperationalActivityBase _0024wYD(int _1, ActivtyOpenLimitFlag _1);
+	ILBOperationalActivityBase _0024yZD(int p1, ActivtyOpenLimitFlag p2);
 
-	bool _0024kAe(OperationalActivityType _1, out int _1, ActivtyOpenLimitFlag _1);
+	bool _0024mBe(OperationalActivityType p1, out int p2, ActivtyOpenLimitFlag p3);
 
-	bool _0024KAe(int _1, out int _1, ActivtyOpenLimitFlag _1);
+	bool _0024MBe(int p1, out int p2, ActivtyOpenLimitFlag p3);
 
-	bool _0024zYD(int _1, out int _1);
+	bool _0024bae(int p1, out int p2);
 
-	void _0024ZYD(bool _1);
+	void _0024Bae(bool p1);
 
-	bool _0024azD();
+	bool _0024cae();
 
-	bool _0024XYD();
+	bool _0024ZZD();
 
-	bool _0024yYD();
+	bool _0024aae();
 
-	bool _0024YYD();
+	bool _0024Aae();
 
-	bool _0024AzD(ulong _1, int _1, List<ProDictionary> _1, out int _1);
+	bool _0024Cae(ulong p1, int p2, List<ProDictionary> p3, out int p4);
 
-	bool _0024bzD(ulong _1, int _1);
+	bool _0024dae(ulong p1, int p2);
 
-	bool _0024BzD(int _1, out int _1);
+	bool _0024Dae(int p1, out int p2);
 
-	bool _0024czD(out int _1);
+	bool _0024eae(out int p1);
 
-	bool _0024CzD(int _1, out int _1);
+	bool _0024Eae(int p1, out int p2);
 
-	bool _0024dzD(int _1, int _1, out int _1);
+	bool _0024fae(int p1, int p2, out int p3);
 
-	bool _0024DzD(int _1, bool _1, DateTime _1, out int _1);
+	bool _0024Fae(int p1, bool p2, DateTime p3, out int p4);
 
-	DateTime _0024ezD(int _1, DateTime _1);
+	DateTime _0024gae(int p1, DateTime p2);
 
-	GameFunctionType _0024lAe(OperationalActivityType _1);
+	GameFunctionType _0024nBe(OperationalActivityType p1);
 
-	bool _0024LAe(int _1, out int _1);
+	bool _0024NBe(int p1, out int p2);
 
-	bool _0024mAe(ulong _1, int _1, int _1, out int _1);
+	bool _0024oBe(ulong p1, int p2, int p3, out int p4);
 
-	void _0024MAe(ulong _1, int _1, int _1);
+	void _0024OBe(ulong p1, int p2, int p3);
 
-	UTuple<bool, int> _0024nAe(MultiDropFuncType _1);
+	UTuple<bool, int> _0024pBe(MultiDropFuncType p1);
 
-	int _0024NAe(int _1);
+	int _0024PBe(int p1);
 
-	List<LinearGiftItem> _0024oAe(ulong _1);
+	List<LinearGiftItem> _0024qBe(ulong p1);
 
-	ILBOperationalActivityBase _0024Yae(int _1);
+	ILBOperationalActivityBase _0024ABe(int p1);
 
-	bool _0024zae(ulong _1, int _1, AccumulateSelectCardReceiveRewardType _1, out int _1);
+	bool _0024bBe(ulong p1, int p2, AccumulateSelectCardReceiveRewardType p3, out int p4);
 
-	bool _0024Zae(ulong _1, out int _1);
+	bool _0024BBe(ulong p1, out int p2);
 }

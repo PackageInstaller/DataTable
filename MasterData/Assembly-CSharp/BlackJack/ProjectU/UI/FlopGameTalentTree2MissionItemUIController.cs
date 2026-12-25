@@ -49,9 +49,9 @@ public class FlopGameTalentTree2MissionItemUIController : RollScrollItem
 		m_button.onClick.AddListener(OnMissionItemClick);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_missionId = _1;
+		m_missionId = p1;
 		ConfigDataTearlessGateFaBaoFacultyMissionEffectInfo configDataTearlessGateFaBaoFacultyMissionEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyMissionEffectInfo(m_missionId);
 		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(m_missionId);
 		ConfigDataTearlessGateFacultyEffectInfo configDataTearlessGateFacultyEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFacultyEffectInfo(configDataTearlessGateFaBaoFacultyMissionEffectInfo?.EffectId ?? 0);
@@ -59,22 +59,22 @@ public class FlopGameTalentTree2MissionItemUIController : RollScrollItem
 		{
 			m_image.sprite = AssetUtility.GetSprite(configDataTearlessGateFacultyEffectInfo.Icon);
 			m_image.SetNativeSize();
-			m_nameText.text = ConfigDataUtils._0024MGb(configDataTearlessGateFacultyEffectInfo.NameStrKey);
-			m_buffDescText.text = ConfigDataUtils._0024MGb(configDataTearlessGateFacultyEffectInfo.DescStrKey);
+			m_nameText.text = ConfigDataUtils._0024Shb(configDataTearlessGateFacultyEffectInfo.NameStrKey);
+			m_buffDescText.text = ConfigDataUtils._0024Shb(configDataTearlessGateFacultyEffectInfo.DescStrKey);
 		}
 		if (configDataMissionInfo != null)
 		{
-			m_missionDescText.text = ConfigDataUtils._0024MGb(configDataMissionInfo.DescStrKey);
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(configDataMissionInfo.ID);
-			int num = configDataMissionInfo._0024tjb(0);
-			int num2 = iLBGamePlayerProcessingMissionBase?._0024THe() ?? num;
+			m_missionDescText.text = ConfigDataUtils._0024Shb(configDataMissionInfo.DescStrKey);
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024oyD(configDataMissionInfo.ID);
+			int num = configDataMissionInfo._0024zJb(0);
+			int num2 = iLBGamePlayerProcessingMissionBase?._0024Ije() ?? num;
 			m_processText.text = $"{num2}/{num}";
 			m_processImage.fillAmount = (float)num2 * 1f / (float)num;
 			m_stateCtrl.SetToUIStateExtra((iLBGamePlayerProcessingMissionBase == null) ? "Activate" : "Inactivate");
 		}
 	}
 
-	public override void SetSelectState(bool _1)
+	public override void SetSelectState(bool p1)
 	{
 	}
 

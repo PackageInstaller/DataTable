@@ -10,37 +10,37 @@ public class DecoratorFrames : DecoratorNode
 
 		private int _0024KE;
 
-		public override void _0024TYc(BehaviorTask _1)
+		public override void _0024OZc(BehaviorTask p1)
 		{
-			base._0024TYc(_1);
-			DecoratorFramesTask decoratorFramesTask = (DecoratorFramesTask)_1;
+			base._0024OZc(p1);
+			DecoratorFramesTask decoratorFramesTask = (DecoratorFramesTask)p1;
 			decoratorFramesTask._0024kE = _0024kE;
 			decoratorFramesTask._0024KE = _0024KE;
 		}
 
-		public override void _0024uYc(ISerializableNode _1)
+		public override void _0024pZc(ISerializableNode p1)
 		{
-			base._0024uYc(_1);
-			CSerializationID cSerializationID = new CSerializationID("start");
-			_1._0024gYc(cSerializationID, _0024kE);
-			CSerializationID cSerializationID2 = new CSerializationID("frames");
-			_1._0024gYc(cSerializationID2, _0024KE);
+			base._0024pZc(p1);
+			CSerializationID p2 = new CSerializationID("start");
+			p1._0024bZc(p2, _0024kE);
+			CSerializationID p3 = new CSerializationID("frames");
+			p1._0024bZc(p3, _0024KE);
 		}
 
-		public override void _0024UYc(ISerializableNode _1)
+		public override void _0024PZc(ISerializableNode p1)
 		{
-			base._0024UYc(_1);
+			base._0024PZc(p1);
 		}
 
-		protected override bool _0024YYc(Agent _1)
+		protected override bool _0024TZc(Agent p1)
 		{
-			base._0024YYc(_1);
+			base._0024TZc(p1);
 			_0024kE = Workspace.Instance.FrameSinceStartup;
-			_0024KE = _0024qe(_1);
+			_0024KE = _0024qe(p1);
 			return _0024KE >= 0;
 		}
 
-		protected override EBTStatus _0024bzc(EBTStatus _1)
+		protected override EBTStatus _0024wZc(EBTStatus p1)
 		{
 			if (Workspace.Instance.FrameSinceStartup - _0024kE + 1 >= _0024KE)
 			{
@@ -49,20 +49,20 @@ public class DecoratorFrames : DecoratorNode
 			return EBTStatus.BT_RUNNING;
 		}
 
-		private int _0024qe(Agent _1)
+		private int _0024qe(Agent p1)
 		{
-			return ((DecoratorFrames)_0024rD())?._0024Ezc(_1) ?? 0;
+			return ((DecoratorFrames)_0024rD())?._0024ZZc(p1) ?? 0;
 		}
 	}
 
 	protected IInstanceMember m_frames;
 
-	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
+	protected override void _0024gZc(int p1, string p2, List<property_t> p3)
 	{
-		base._0024lYc(_1, _1, _1);
-		for (int i = 0; i < _1.Count; i++)
+		base._0024gZc(p1, p2, p3);
+		for (int i = 0; i < p3.Count; i++)
 		{
-			property_t property_t2 = _1.get_Item(i);
+			property_t property_t2 = p3.get_Item(i);
 			if (property_t2.name == "Frames")
 			{
 				if (property_t2.value.IndexOf('(') == -1)
@@ -77,16 +77,16 @@ public class DecoratorFrames : DecoratorNode
 		}
 	}
 
-	protected virtual int _0024Ezc(Agent _1)
+	protected virtual int _0024ZZc(Agent p1)
 	{
 		if (m_frames != null)
 		{
-			return ((CInstanceMember<int>)m_frames)._0024Tyc(_1);
+			return ((CInstanceMember<int>)m_frames)._0024Ozc(p1);
 		}
 		return 0;
 	}
 
-	protected override BehaviorTask _0024MYc()
+	protected override BehaviorTask _0024HZc()
 	{
 		return new DecoratorFramesTask();
 	}

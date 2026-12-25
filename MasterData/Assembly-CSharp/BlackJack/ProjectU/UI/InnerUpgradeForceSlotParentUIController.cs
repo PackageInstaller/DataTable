@@ -90,13 +90,13 @@ public class InnerUpgradeForceSlotParentUIController : MonoBehaviour
 		}
 	}
 
-	public void SetSlotPrefab(Transform _1, Transform _1, Transform _1, Transform _1, Transform _1)
+	public void SetSlotPrefab(Transform p1, Transform p2, Transform p3, Transform p4, Transform p5)
 	{
-		m_prefab = _1;
-		m_availableEffectPrefab = _1;
-		m_completeEffectPrefab = _1;
-		m_resultEffectPrefab = _1;
-		m_failEffectPrefab = _1;
+		m_prefab = p1;
+		m_availableEffectPrefab = p2;
+		m_completeEffectPrefab = p3;
+		m_resultEffectPrefab = p4;
+		m_failEffectPrefab = p5;
 	}
 
 	public void Close()
@@ -104,7 +104,7 @@ public class InnerUpgradeForceSlotParentUIController : MonoBehaviour
 		m_selectSlotId = -1;
 	}
 
-	public void UpdateView(int _1, InnerForceRefinedInfo _1, bool _1)
+	public void UpdateView(int p1, InnerForceRefinedInfo p2, bool p3)
 	{
 		for (int i = 0; i < m_tempLineUIStates.Count; i++)
 		{
@@ -113,8 +113,8 @@ public class InnerUpgradeForceSlotParentUIController : MonoBehaviour
 		InnerUpgradeForceSlotItemUIController innerUpgradeForceSlotItemUIController = null;
 		for (int j = 0; j < m_pointParent.transform.childCount; j++)
 		{
-			InnerForceRefinedUnitInfo innerForceRefinedUnitInfo = ((_1 != null && _1.UnitInfos != null && _1.UnitInfos.Count > j) ? _1.UnitInfos.get_Item(j) : null);
-			ENInnerUpgradeForceUnitUIState eNInnerUpgradeForceUnitUIState = ((innerForceRefinedUnitInfo != null && !innerForceRefinedUnitInfo.IsEmpty) ? GetUnitUIState(_1, innerForceRefinedUnitInfo) : ENInnerUpgradeForceUnitUIState.Hide);
+			InnerForceRefinedUnitInfo innerForceRefinedUnitInfo = ((p2 != null && p2.UnitInfos != null && p2.UnitInfos.Count > j) ? p2.UnitInfos.get_Item(j) : null);
+			ENInnerUpgradeForceUnitUIState eNInnerUpgradeForceUnitUIState = ((innerForceRefinedUnitInfo != null && !innerForceRefinedUnitInfo.IsEmpty) ? GetUnitUIState(p2, innerForceRefinedUnitInfo) : ENInnerUpgradeForceUnitUIState.Hide);
 			InnerUpgradeForceSlotItemUIController innerUpgradeForceSlotItemUIController2 = null;
 			if (m_pointParent.GetChild(j).childCount > 0)
 			{
@@ -130,7 +130,7 @@ public class InnerUpgradeForceSlotParentUIController : MonoBehaviour
 			UpdateLineState(j, eNInnerUpgradeForceUnitUIState);
 			if (null != innerUpgradeForceSlotItemUIController2)
 			{
-				innerUpgradeForceSlotItemUIController2.UpdateView(_1, innerForceRefinedUnitInfo?.SlotId ?? (-1), eNInnerUpgradeForceUnitUIState, m_selectSlotId);
+				innerUpgradeForceSlotItemUIController2.UpdateView(p1, innerForceRefinedUnitInfo?.SlotId ?? (-1), eNInnerUpgradeForceUnitUIState, m_selectSlotId);
 			}
 			if (null != innerUpgradeForceSlotItemUIController2 && eNInnerUpgradeForceUnitUIState == ENInnerUpgradeForceUnitUIState.Available)
 			{
@@ -138,7 +138,7 @@ public class InnerUpgradeForceSlotParentUIController : MonoBehaviour
 			}
 		}
 		UpdateLineStates();
-		if (_1 && null != innerUpgradeForceSlotItemUIController)
+		if (p3 && null != innerUpgradeForceSlotItemUIController)
 		{
 			Vector3 vector = transform.worldToLocalMatrix.MultiplyPoint3x4(innerUpgradeForceSlotItemUIController.transform.position);
 			float num = transform.parent.GetComponent<RectTransform>().rect.size.y / 2f;
@@ -148,7 +148,7 @@ public class InnerUpgradeForceSlotParentUIController : MonoBehaviour
 		}
 	}
 
-	public void GetSkillActiveEffects(List<UIPlayingEffectInfo> _1, int _1, bool _1 = true)
+	public void GetSkillActiveEffects(List<UIPlayingEffectInfo> p1, int p2, bool p3 = true)
 	{
 		for (int i = 0; i < m_pointParent.transform.childCount; i++)
 		{
@@ -156,26 +156,26 @@ public class InnerUpgradeForceSlotParentUIController : MonoBehaviour
 			{
 				InnerUpgradeForceSlotItemUIController component = m_pointParent.GetChild(i).GetChild(0).GetComponent<InnerUpgradeForceSlotItemUIController>();
 				InnerForceRefinedUnitInfo innerForceRefinedUnitInfo = ((null != component) ? component.UnitInfo : null);
-				if (innerForceRefinedUnitInfo != null && innerForceRefinedUnitInfo.SlotId == _1)
+				if (innerForceRefinedUnitInfo != null && innerForceRefinedUnitInfo.SlotId == p2)
 				{
-					component.GetActiveEffects(_1, _1);
-					m_selectSlotId = ((innerForceRefinedUnitInfo.IsLight && m_selectSlotId == _1) ? (-1) : m_selectSlotId);
+					component.GetActiveEffects(p1, p3);
+					m_selectSlotId = ((innerForceRefinedUnitInfo.IsLight && m_selectSlotId == p2) ? (-1) : m_selectSlotId);
 				}
 			}
 		}
 	}
 
-	private void UpdateLineState(int _1, ENInnerUpgradeForceUnitUIState _1)
+	private void UpdateLineState(int p1, ENInnerUpgradeForceUnitUIState p2)
 	{
-		if (_1 >= m_pointParent.childCount)
+		if (p1 >= m_pointParent.childCount)
 		{
 			return;
 		}
-		int[] array = ((_1 < m_pointInLineIdxs.Length) ? m_pointInLineIdxs[_1] : null);
-		int[] array2 = ((_1 < m_pointOutLineIdxs.Length) ? m_pointOutLineIdxs[_1] : null);
+		int[] array = ((p1 < m_pointInLineIdxs.Length) ? m_pointInLineIdxs[p1] : null);
+		int[] array2 = ((p1 < m_pointOutLineIdxs.Length) ? m_pointOutLineIdxs[p1] : null);
 		ENInnerUpgradeForceUnitUIState eNInnerUpgradeForceUnitUIState = ENInnerUpgradeForceUnitUIState.PostChoose;
 		ENInnerUpgradeForceUnitUIState eNInnerUpgradeForceUnitUIState2 = ENInnerUpgradeForceUnitUIState.PostChoose;
-		switch (_1)
+		switch (p2)
 		{
 		case ENInnerUpgradeForceUnitUIState.Hide:
 		case ENInnerUpgradeForceUnitUIState.CantReach:
@@ -220,7 +220,7 @@ public class InnerUpgradeForceSlotParentUIController : MonoBehaviour
 	{
 		for (int i = 0; i < m_lineParent.childCount; i++)
 		{
-			string text = "Inactive";
+			string p = "Inactive";
 			ENInnerUpgradeForceUnitUIState eNInnerUpgradeForceUnitUIState = ENInnerUpgradeForceUnitUIState.CantReach;
 			if (i < m_tempLineUIStates.Count)
 			{
@@ -229,54 +229,54 @@ public class InnerUpgradeForceSlotParentUIController : MonoBehaviour
 			switch (eNInnerUpgradeForceUnitUIState)
 			{
 			case ENInnerUpgradeForceUnitUIState.Hide:
-				text = "None";
+				p = "None";
 				break;
 			case ENInnerUpgradeForceUnitUIState.Complete:
-				text = "Activate";
+				p = "Activate";
 				break;
 			case ENInnerUpgradeForceUnitUIState.PostChoose:
-				text = "Inactive";
+				p = "Inactive";
 				break;
 			case ENInnerUpgradeForceUnitUIState.Available:
-				text = "Available";
+				p = "Available";
 				break;
 			}
-			m_lineParent.GetChild(i).GetComponent<CommonUIStateController>().SetToUIStateExtra(text, false, false);
+			m_lineParent.GetChild(i).GetComponent<CommonUIStateController>().SetToUIStateExtra(p, p2: false, p3: false);
 		}
 	}
 
-	private ENInnerUpgradeForceUnitUIState GetUnitUIState(InnerForceRefinedInfo _1, InnerForceRefinedUnitInfo _1)
+	private ENInnerUpgradeForceUnitUIState GetUnitUIState(InnerForceRefinedInfo p1, InnerForceRefinedUnitInfo p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p2 == null || p1 == null)
 		{
 			return ENInnerUpgradeForceUnitUIState.CantReach;
 		}
-		if (_1.IsLight)
+		if (p2.IsLight)
 		{
 			return ENInnerUpgradeForceUnitUIState.Complete;
 		}
-		ConfigDataInnerForceRefinedSlotInfo configDataInnerForceRefinedSlotInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedSlotInfo(_1.SlotId);
-		if (_1 == null || configDataInnerForceRefinedSlotInfo == null || configDataInnerForceRefinedSlotInfo.PreSlotId.Count < 1)
+		ConfigDataInnerForceRefinedSlotInfo configDataInnerForceRefinedSlotInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedSlotInfo(p2.SlotId);
+		if (p2 == null || configDataInnerForceRefinedSlotInfo == null || configDataInnerForceRefinedSlotInfo.PreSlotId.Count < 1)
 		{
 			return ENInnerUpgradeForceUnitUIState.Available;
 		}
-		foreach (int sameLayerId in GetSameLayerIds(_1))
+		foreach (int sameLayerId in GetSameLayerIds(p2))
 		{
-			if (_1.UnitInfos.get_Item(sameLayerId).IsLight)
+			if (p1.UnitInfos.get_Item(sameLayerId).IsLight)
 			{
 				return ENInnerUpgradeForceUnitUIState.CantReach;
 			}
 		}
 		foreach (int item in configDataInnerForceRefinedSlotInfo.PreSlotId)
 		{
-			if (_1.UnitInfos.get_Item(item).IsLight)
+			if (p1.UnitInfos.get_Item(item).IsLight)
 			{
 				return ENInnerUpgradeForceUnitUIState.Available;
 			}
 		}
 		foreach (int item2 in configDataInnerForceRefinedSlotInfo.PreSlotId)
 		{
-			if (GetUnitUIState(_1, _1.UnitInfos.get_Item(item2)) != ENInnerUpgradeForceUnitUIState.CantReach)
+			if (GetUnitUIState(p1, p1.UnitInfos.get_Item(item2)) != ENInnerUpgradeForceUnitUIState.CantReach)
 			{
 				return ENInnerUpgradeForceUnitUIState.PostChoose;
 			}
@@ -284,9 +284,9 @@ public class InnerUpgradeForceSlotParentUIController : MonoBehaviour
 		return ENInnerUpgradeForceUnitUIState.CantReach;
 	}
 
-	private List<int> GetSameLayerIds(InnerForceRefinedUnitInfo _1)
+	private List<int> GetSameLayerIds(InnerForceRefinedUnitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return EnumerableEmptyRefs.EmptyListInts;
 		}
@@ -316,7 +316,7 @@ public class InnerUpgradeForceSlotParentUIController : MonoBehaviour
 		}
 		foreach (List<int> layId in m_layIds)
 		{
-			if (layId.Contains(_1.SlotId))
+			if (layId.Contains(p1.SlotId))
 			{
 				return layId;
 			}
@@ -324,7 +324,7 @@ public class InnerUpgradeForceSlotParentUIController : MonoBehaviour
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	private void OnSelectItem(InnerForceRefinedUnitInfo _1)
+	private void OnSelectItem(InnerForceRefinedUnitInfo p1)
 	{
 		for (int i = 0; i < m_pointParent.transform.childCount; i++)
 		{
@@ -333,18 +333,18 @@ public class InnerUpgradeForceSlotParentUIController : MonoBehaviour
 				InnerUpgradeForceSlotItemUIController component = m_pointParent.GetChild(i).GetChild(0).GetComponent<InnerUpgradeForceSlotItemUIController>();
 				if (null != component)
 				{
-					component.Select(component.UnitInfo == _1);
+					component.Select(component.UnitInfo == p1);
 				}
 			}
 		}
-		m_selectSlotId = _1?.SlotId ?? (-1);
+		m_selectSlotId = p1?.SlotId ?? (-1);
 	}
 
-	private void OnClickItem(InnerForceRefinedUnitInfo _1)
+	private void OnClickItem(InnerForceRefinedUnitInfo p1)
 	{
-		if (_1 != null && EventLightUnitBtnClick != null)
+		if (p1 != null && EventLightUnitBtnClick != null)
 		{
-			EventLightUnitBtnClick(_1.SlotId);
+			EventLightUnitBtnClick(p1.SlotId);
 		}
 	}
 }

@@ -10,8 +10,8 @@ public class ActionProcessPassiveMove : ActionProcess
 
 	public bool m_hideInMoveProcess;
 
-	public ActionProcessPassiveMove(int _1)
-		: base(_1)
+	public ActionProcessPassiveMove(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_PassiveMove;
 	}

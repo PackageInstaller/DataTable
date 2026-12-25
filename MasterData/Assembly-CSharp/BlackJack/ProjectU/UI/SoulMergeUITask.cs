@@ -12,7 +12,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).Name)
+public sealed class SoulMergeUITask(string p1) : UITask(typeof(SoulMergeUITask).Name)
 {
 	public enum SoulMergeUIType
 	{
@@ -53,13 +53,13 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SoulMergeUITask StartTask(UIIntent _1, SoulMergeUIType _1 = SoulMergeUIType.Merge, Action<bool> _1 = null, int _1 = -1)
+	public static SoulMergeUITask StartTask(UIIntent p1, SoulMergeUIType p2 = SoulMergeUIType.Merge, Action<bool> p3 = null, int p4 = -1)
 	{
 		AudioPlayUtility.PlaySoundIndependently("UI_Character_BingRen_ZhuhunWin_Open");
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SoulMergeUITask).Name);
-		uIIntentReturnable.SetParam("type", _1);
-		uIIntentReturnable.SetParam("p", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) is SoulMergeUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SoulMergeUITask).Name);
+		uIIntentReturnable.SetParam("type", p2);
+		uIIntentReturnable.SetParam("p", p4);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3) is SoulMergeUITask result))
 		{
 			Debug.LogError("start SoulInsertUITask error! ");
 			return null;
@@ -67,12 +67,12 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1);
+		InitIntent(p1);
 		RegisterEvent();
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -87,33 +87,33 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1);
+		InitIntent(p1);
 		RegisterEvent();
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1);
+		InitIntent(p1);
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	private void RegisterEvent()
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
 		PlayerContext.EventOnPlayerInfoInitEnd += PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void UnRegisterEvent()
 	{
-		m_mainCtrl.SaveSuhunLocalData(m_mergeUIType == SoulMergeUIType.Su, _1: true);
+		m_mainCtrl.SaveSuhunLocalData(m_mergeUIType == SoulMergeUIType.Su, p2: true);
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void PlayerContext_OnPlayerInfoInitEnd()
@@ -132,9 +132,9 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 		}
 	}
 
-	private void InitIntent(UIIntent _1)
+	private void InitIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_mergeUIType = uIIntentCustom.GetStructParam<SoulMergeUIType>("type");
 			m_priority = uIIntentCustom.GetStructParam<int>("p");
@@ -158,7 +158,7 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<string> list = new List<string>();
-		foreach (BagItem item in m_playerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Soul))
+		foreach (BagItem item in m_playerContext.GamePlayer._0024Tud<BagItem>(ItemType.ItemType_Soul))
 		{
 			CollectSprite(list, UIUtility.GetItemIcon(item.m_itemId, item.m_type));
 		}
@@ -233,7 +233,7 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 		bool flag = m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine;
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowPanelState(), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateShowPanelState(), p2: true, (UIProcess p1, bool p2) =>
 			{
 				Singleton<FunctionOpenManager>.Instance.RefreshUI(m_mainCtrl.gameObject.name);
 			});
@@ -241,7 +241,7 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 		}
 		if (m_mergeUIType == SoulMergeUIType.Merge)
 		{
-			m_mainCtrl.UpdateView(0L, _1: true);
+			m_mainCtrl.UpdateView(0L, p2: true);
 			RefreshResUI();
 		}
 		else
@@ -257,7 +257,7 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 		ReturnPrevUITask();
 	}
 
-	private void OnExplain(UIControllerBase _1)
+	private void OnExplain(UIControllerBase p1)
 	{
 		if (m_mergeUIType == SoulMergeUIType.Merge)
 		{
@@ -269,9 +269,9 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 		}
 	}
 
-	private void OnToggleBtnClick(SoulMergeUIType _1)
+	private void OnToggleBtnClick(SoulMergeUIType p1)
 	{
-		m_mergeUIType = _1;
+		m_mergeUIType = p1;
 		(m_currIntent as UIIntentCustom).SetParam("type", m_mergeUIType);
 		if (m_mergeUIType == SoulMergeUIType.Merge)
 		{
@@ -279,56 +279,56 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 		}
 		else
 		{
-			m_mainCtrl.UpdateSuHun(true, true);
+			m_mainCtrl.UpdateSuHun(p1: true, p2: true);
 		}
 	}
 
-	private void OnItemGetApproach(int _1, int _1)
+	private void OnItemGetApproach(int p1, int p2)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo != null)
 		{
-			int num = GameStaticVar.gamePlayer._0024jhD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID)?.m_count ?? 0;
-			int num2 = ((num < _1) ? (_1 - num) : (-1));
-			ItemGetApproachUITask.StartUITask(configDataItemInfo.ItemType, configDataItemInfo.ID, CurrentIntent, num2);
+			int num = GameStaticVar.gamePlayer._0024liD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID)?.m_count ?? 0;
+			int p3 = ((num < p2) ? (p2 - num) : (-1));
+			ItemGetApproachUITask.StartUITask(configDataItemInfo.ItemType, configDataItemInfo.ID, CurrentIntent, p3);
 		}
 	}
 
-	private void OnBuySoulItem(int _1)
+	private void OnBuySoulItem(int p1)
 	{
-		StoreItemBuyUITask_Helper.BuySoulStoneItem(_1, m_currIntent, (bool flag) =>
+		StoreItemBuyUITask_Helper.BuySoulStoneItem(p1, m_currIntent, (bool flag) =>
 		{
 			if (flag)
 			{
-				m_mainCtrl.UpdateSuHun(false, true);
+				m_mainCtrl.UpdateSuHun(p1: false, p2: true);
 			}
 		});
 	}
 
-	private void OnWatchSoulGetApproach(ConfigDataSoulSuitInfo _1, List<SoulItemInfo> _1)
+	private void OnWatchSoulGetApproach(ConfigDataSoulSuitInfo p1, List<SoulItemInfo> p2)
 	{
-		TongHunGetApproachUITask.StartUITask(_1, CurrentIntent, _1);
+		TongHunGetApproachUITask.StartUITask(p1, CurrentIntent, p2);
 	}
 
-	private void OnSuHunClick(List<long> _1, List<int> _1, List<int> _1, string _1, bool _1 = false)
+	private void OnSuHunClick(List<long> p1, List<int> p2, List<int> p3, string p4, bool p5 = false)
 	{
-		if (!GameStaticVar.gamePlayer._0024CiD(_1, _1, _1, out var _2, out var _3, out var _))
+		if (!GameStaticVar.gamePlayer._0024EjD(p1, p2, p5, out var p6, out var p7, out var _))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
-			if (_2 == 5235)
+			CommonUtility.ShowErrorCodeStringInfo(p6);
+			if (p6 == 5235)
 			{
-				OnItemGetApproach(_3.get_Item(0).ItemId, _3.get_Item(0).Count);
+				OnItemGetApproach(p7.get_Item(0).ItemId, p7.get_Item(0).Count);
 			}
 			return;
 		}
-		Action action = () =>
+		Action p9 = () =>
 		{
-			new SoulSuhunReqNetTask(_1, _1, _1).Send((SoulSuhunReqNetTask soulSuhunReqNetTask) =>
+			new SoulSuhunReqNetTask(p1, p2, p5).Send((SoulSuhunReqNetTask soulSuhunReqNetTask) =>
 			{
 				if (soulSuhunReqNetTask.Result == 0 && soulSuhunReqNetTask.NewSoulItem != null)
 				{
 					m_mainCtrl.UpdateSuHunResult(soulSuhunReqNetTask.NewSoulItem);
-					PlayUIProcess(m_mainCtrl.SuHunSuccessCtrl.GetSuccessUIProcess(soulSuhunReqNetTask.NewSoulItem, soulSuhunReqNetTask.LockedProperties), _1: true, delegate
+					PlayUIProcess(m_mainCtrl.SuHunSuccessCtrl.GetSuccessUIProcess(soulSuhunReqNetTask.NewSoulItem, soulSuhunReqNetTask.LockedProperties), p2: true, (UIProcess uIProcess, bool flag2) =>
 					{
 						List<BagItem> list = new List<BagItem>();
 						list.Add(soulSuhunReqNetTask.NewSoulItem);
@@ -343,20 +343,20 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 			});
 		};
 		bool flag = false;
-		foreach (long item in _1)
+		foreach (long item in p1)
 		{
-			SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(item);
+			SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024LiD<SoulItemInfo>(item);
 			if (soulItemInfo != null && soulItemInfo.IsLocked)
 			{
 				flag = true;
 				break;
 			}
 		}
-		int num = _1?.Count ?? 0;
+		int num = p3?.Count ?? 0;
 		StringBuilder stringBuilder = ((num > 0) ? new StringBuilder() : null);
 		for (int num2 = 0; num2 < num; num2++)
 		{
-			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo(_1.get_Item(num2));
+			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo(p3.get_Item(num2));
 			if (num2 > 0)
 			{
 				stringBuilder.Append("、");
@@ -364,9 +364,9 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 			stringBuilder.Append(configDataPropertiesInfo.Name);
 		}
 		StringBuilder stringBuilder2 = new StringBuilder();
-		for (int num3 = 0; num3 < _1.Count; num3++)
+		for (int num3 = 0; num3 < p2.Count; num3++)
 		{
-			ConfigDataPropertiesInfo configDataPropertiesInfo2 = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo(_1.get_Item(num3));
+			ConfigDataPropertiesInfo configDataPropertiesInfo2 = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo(p2.get_Item(num3));
 			if (num3 > 0)
 			{
 				stringBuilder2.Append("、");
@@ -374,11 +374,11 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 			stringBuilder2.Append(configDataPropertiesInfo2.Name);
 		}
 		string empty = string.Empty;
-		empty = ((num > 0) ? string.Format((flag ? StringTableId.StringTableId_DuanHunConfirm3 : StringTableId.StringTableId_DuanHunConfirm4).GetString(), stringBuilder2, stringBuilder, _1) : string.Format((flag ? StringTableId.StringTableId_DuanHunConfirm2 : StringTableId.StringTableId_DuanHunConfirm1).GetString(), stringBuilder2, _1));
-		MessageBox.Show(empty, action, null, MessageBoxType.Normal, _1: true);
+		empty = ((num > 0) ? string.Format((flag ? StringTableId.StringTableId_DuanHunConfirm3 : StringTableId.StringTableId_DuanHunConfirm4).GetString(), stringBuilder2, stringBuilder, p4) : string.Format((flag ? StringTableId.StringTableId_DuanHunConfirm2 : StringTableId.StringTableId_DuanHunConfirm1).GetString(), stringBuilder2, p4));
+		MessageBox.Show(empty, p9, null, MessageBoxType.Normal, p5: true);
 	}
 
-	private void OnMerge(long _1, long _1, int _1)
+	private void OnMerge(long p1, long p2, int p3)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulRemakeFunc))
 		{
@@ -387,7 +387,7 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 		KeyValuePair<int, ConfigDataSoulRemakeMaterialInfo> keyValuePair = ConfigDataHelper.ConfigDataLoader.GetAllConfigDataSoulRemakeMaterialInfo().FirstOrDefault();
 		if (keyValuePair.Value != null || keyValuePair.Value.MaterialList.Count > 0)
 		{
-			int num = m_playerContext.GamePlayer._0024Qtd(keyValuePair.Value.MaterialList.get_Item(0).ItemId, keyValuePair.Value.MaterialList.get_Item(0).ItemType);
+			int num = m_playerContext.GamePlayer._0024Sud(keyValuePair.Value.MaterialList.get_Item(0).ItemId, keyValuePair.Value.MaterialList.get_Item(0).ItemType);
 			int count = keyValuePair.Value.MaterialList.get_Item(0).Count;
 			if (count > num)
 			{
@@ -395,8 +395,8 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 				return;
 			}
 		}
-		Debug.Log("SoulMerge:" + _1 + " " + _1 + " " + _1);
-		List<SoulPlanInfo> list = m_playerContext.GamePlayer._0024Sae(_1);
+		Debug.Log("SoulMerge:" + p1 + " " + p2 + " " + p3);
+		List<SoulPlanInfo> list = m_playerContext.GamePlayer._0024Ube(p1);
 		bool flag = false;
 		if (list != null && list.Count > 0)
 		{
@@ -404,21 +404,21 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 		}
 		if (!flag)
 		{
-			list = m_playerContext.GamePlayer._0024Sae(_1);
+			list = m_playerContext.GamePlayer._0024Ube(p2);
 			if (list != null && list.Count > 0)
 			{
 				flag = true;
 			}
 		}
-		SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(_1);
-		SoulItemInfo soulItemInfo2 = GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(_1);
+		SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024LiD<SoulItemInfo>(p1);
+		SoulItemInfo soulItemInfo2 = GameStaticVar.gamePlayer._0024LiD<SoulItemInfo>(p2);
 		bool flag2 = soulItemInfo.IsLocked || soulItemInfo2.IsLocked;
 		if (flag | flag2)
 		{
 			StringBuilder stringBuilder = new StringBuilder();
 			if (flag)
 			{
-				stringBuilder.AppendLine(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name));
+				stringBuilder.AppendLine(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name));
 			}
 			if (flag2)
 			{
@@ -426,20 +426,20 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 			}
 			MessageBox.Show(stringBuilder.ToString(), () =>
 			{
-				StartMergeProcess(_1, _1, _1);
+				StartMergeProcess(p1, p2, p3);
 			}, null);
 		}
 		else
 		{
-			StartMergeProcess(_1, _1, _1);
+			StartMergeProcess(p1, p2, p3);
 		}
 	}
 
-	public void StartMergeProcess(long _1, long _1, int _1)
+	public void StartMergeProcess(long p1, long p2, int p3)
 	{
-		PlayUIProcess(m_mainCtrl.CreateStartMergeShowProcess(), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateStartMergeShowProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
-			SoulStoneMergeMakeNetTask soulStoneMergeMakeNetTask = new SoulStoneMergeMakeNetTask(_1, _1, _1);
+			SoulStoneMergeMakeNetTask soulStoneMergeMakeNetTask = new SoulStoneMergeMakeNetTask(p1, p2, p3);
 			soulStoneMergeMakeNetTask.EventOnStop += (Task task) =>
 			{
 				SoulStoneMergeMakeNetTask soulStoneMergeMakeNetTask2 = task as SoulStoneMergeMakeNetTask;
@@ -447,13 +447,13 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 				{
 					if (State == TaskState.Running && !RefreshResUI())
 					{
-						m_mainCtrl.UpdateView(0L, _1: false);
+						m_mainCtrl.UpdateView(0L, p2: false);
 					}
 				}
 				else
 				{
 					CommonUtility.ShowErrorCodeStringInfo(soulStoneMergeMakeNetTask2.Result);
-					m_mainCtrl.UpdateView(0L, _1: false);
+					m_mainCtrl.UpdateView(0L, p2: false);
 				}
 			};
 			soulStoneMergeMakeNetTask.Start();
@@ -462,23 +462,23 @@ public sealed class SoulMergeUITask(string _1) : UITask(typeof(SoulMergeUITask).
 
 	public bool RefreshResUI()
 	{
-		IEnumerable<SoulRemakeWaitSelectItemInfo> enumerable = m_playerContext.GamePlayer._0024PHD();
+		IEnumerable<SoulRemakeWaitSelectItemInfo> enumerable = m_playerContext.GamePlayer._0024RID();
 		if (enumerable != null && enumerable.Count() > 0)
 		{
 			List<SoulItemInfo> list = new List<SoulItemInfo>(3);
-			SoulItemInfo soulItemInfo = null;
+			SoulItemInfo p = null;
 			foreach (SoulRemakeWaitSelectItemInfo item in enumerable)
 			{
 				if (item.IsNew)
 				{
-					soulItemInfo = item.SoulItem;
+					p = item.SoulItem;
 				}
 				else
 				{
 					list.Add(item.SoulItem);
 				}
 			}
-			m_mainCtrl.ShowResSouls(list, soulItemInfo);
+			m_mainCtrl.ShowResSouls(list, p);
 			return true;
 		}
 		return false;

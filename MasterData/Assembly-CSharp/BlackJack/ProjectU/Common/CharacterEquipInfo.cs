@@ -9,31 +9,31 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterEquipInfo
 {
 	[CompilerGenerated]
-	private int _0024lCA;
+	private int _0024ddA;
 
 	[CompilerGenerated]
-	private CharacterEquipType _0024LCA;
+	private CharacterEquipType _0024DdA;
 
 	[CompilerGenerated]
-	private int _0024mCA;
+	private int _0024edA;
 
 	[CompilerGenerated]
-	private long _0024MCA;
+	private long _0024EdA;
 
 	[CompilerGenerated]
-	private int _0024nCA;
+	private int _0024fdA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024lCA;
+			return _0024ddA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lCA = value;
+			_0024ddA = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public class CharacterEquipInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LCA;
+			return _0024DdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LCA = value;
+			_0024DdA = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public class CharacterEquipInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mCA;
+			return _0024edA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mCA = value;
+			_0024edA = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class CharacterEquipInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MCA;
+			return _0024EdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MCA = value;
+			_0024EdA = value;
 		}
 	}
 
@@ -84,50 +84,50 @@ public class CharacterEquipInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nCA;
+			return _0024fdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nCA = value;
+			_0024fdA = value;
 		}
 	}
 
-	public static CharacterEquipInfo _0024pgb(int _1, CharacterEquipType _1)
+	public static CharacterEquipInfo _0024vGb(int p1, CharacterEquipType p2)
 	{
-		int equipSectionMax = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1).EquipType2Infos.get_Item(_1).GetEquipSectionMax();
-		return new CharacterEquipInfo(_1, _1, equipSectionMax);
+		int equipSectionMax = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(p1).EquipType2Infos.get_Item(p2).GetEquipSectionMax();
+		return new CharacterEquipInfo(p1, p2, equipSectionMax);
 	}
 
-	public static CharacterEquipInfo _0024Pgb(CharacterEquipInstanceInfo _1)
+	public static CharacterEquipInfo _0024VGb(CharacterEquipInstanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		CharacterEquipInfo characterEquipInfo = new CharacterEquipInfo(_1.m_charId, _1.m_equipType, _1.m_section);
-		if (_1.m_scrollInfo != null)
+		CharacterEquipInfo characterEquipInfo = new CharacterEquipInfo(p1.m_charId, p1.m_equipType, p1.m_section);
+		if (p1.m_scrollInfo != null)
 		{
-			characterEquipInfo.ScrollId = _1.m_scrollInfo.m_itemId;
-			characterEquipInfo.ScrollInstanceId = _1.m_scrollInfo.InstanceId;
+			characterEquipInfo.ScrollId = p1.m_scrollInfo.m_itemId;
+			characterEquipInfo.ScrollInstanceId = p1.m_scrollInfo.InstanceId;
 		}
 		return characterEquipInfo;
 	}
 
-	protected CharacterEquipInfo(int _1, CharacterEquipType _1, int _1)
+	protected CharacterEquipInfo(int p1, CharacterEquipType p2, int p3)
 	{
-		ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1).EquipType2Infos.get_Item(_1).GetEquipSectionMax();
-		CharId = _1;
-		EquipType = _1;
-		Section = _1;
+		ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(p1).EquipType2Infos.get_Item(p2).GetEquipSectionMax();
+		CharId = p1;
+		EquipType = p2;
+		Section = p3;
 	}
 
-	public CharacterEquipInfo(int _1, CharacterEquipType _1)
-		: this(_1, _1, 1)
+	public CharacterEquipInfo(int p1, CharacterEquipType p2)
+		: this(p1, p2, 1)
 	{
 	}
 
-	public CharacterEquipInfo _0024qgb()
+	public CharacterEquipInfo _0024wGb()
 	{
 		return new CharacterEquipInfo(CharId, EquipType)
 		{
@@ -137,17 +137,17 @@ public class CharacterEquipInfo
 		};
 	}
 
-	public Rarity _0024Qgb(out int _1)
+	public Rarity _0024WGb(out int p1)
 	{
 		ConfigDataCharacterEquipInfo configDataCharacterEquipInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(CharId).EquipType2Infos.get_Item(EquipType);
 		Rarity result = Rarity.Rarity_None;
-		_1 = Section;
+		p1 = Section;
 		foreach (ConfigDataCharacterEquipRarityInfo rarityInfo in configDataCharacterEquipInfo.RarityInfos)
 		{
 			int num = rarityInfo.Section2EnhanceInfo.Keys.Max();
 			if (Section > num)
 			{
-				_1 = Section - num;
+				p1 = Section - num;
 			}
 			if (num >= Section)
 			{

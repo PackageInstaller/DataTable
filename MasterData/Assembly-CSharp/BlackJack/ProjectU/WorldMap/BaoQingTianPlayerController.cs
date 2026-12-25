@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.WorldMap;
 
 public class BaoQingTianPlayerController : WorldMapPlayerController
 {
-	public new static BaoQingTianPlayerController CreateMapPlayerController(int _1, Transform _1, WorldMapTaskBase _1)
+	public new static BaoQingTianPlayerController CreateMapPlayerController(int p1, Transform p2, WorldMapTaskBase p3)
 	{
 		GameObject resource = Singleton<LoaderManager>.Instance.GetResource<GameObject>("Assets/GameProject/RuntimeAssets/Scenes/WorldMap/BaoQingTianMap/BaoQingTianMap_Player.prefab");
 		if (resource == null)
@@ -14,8 +14,8 @@ public class BaoQingTianPlayerController : WorldMapPlayerController
 			Debug.LogError("in CreateMapPlayerController , asset error !");
 			return null;
 		}
-		BaoQingTianPlayerController baoQingTianPlayerController = GameObjectUtility.AddControllerToGameObject<BaoQingTianPlayerController>(GameObjectUtility.CreateObject(resource, _1).gameObject);
-		baoQingTianPlayerController.Init(_1);
+		BaoQingTianPlayerController baoQingTianPlayerController = GameObjectUtility.AddControllerToGameObject<BaoQingTianPlayerController>(GameObjectUtility.CreateObject(resource, p2).gameObject);
+		baoQingTianPlayerController.Init(p3);
 		return baoQingTianPlayerController;
 	}
 

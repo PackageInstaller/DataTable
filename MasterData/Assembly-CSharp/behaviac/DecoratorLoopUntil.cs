@@ -6,22 +6,22 @@ public class DecoratorLoopUntil : DecoratorCount
 {
 	private class DecoratorLoopUntilTask : DecoratorCountTask
 	{
-		public override void _0024TYc(BehaviorTask _1)
+		public override void _0024OZc(BehaviorTask p1)
 		{
-			base._0024TYc(_1);
+			base._0024OZc(p1);
 		}
 
-		public override void _0024uYc(ISerializableNode _1)
+		public override void _0024pZc(ISerializableNode p1)
 		{
-			base._0024uYc(_1);
+			base._0024pZc(p1);
 		}
 
-		public override void _0024UYc(ISerializableNode _1)
+		public override void _0024PZc(ISerializableNode p1)
 		{
-			base._0024UYc(_1);
+			base._0024PZc(p1);
 		}
 
-		protected override EBTStatus _0024bzc(EBTStatus _1)
+		protected override EBTStatus _0024wZc(EBTStatus p1)
 		{
 			if (m_n > 0)
 			{
@@ -33,12 +33,12 @@ public class DecoratorLoopUntil : DecoratorCount
 			}
 			if (((DecoratorLoopUntil)_0024rD()).m_until)
 			{
-				if (_1 == EBTStatus.BT_SUCCESS)
+				if (p1 == EBTStatus.BT_SUCCESS)
 				{
 					return EBTStatus.BT_SUCCESS;
 				}
 			}
-			else if (_1 == EBTStatus.BT_FAILURE)
+			else if (p1 == EBTStatus.BT_FAILURE)
 			{
 				return EBTStatus.BT_FAILURE;
 			}
@@ -53,12 +53,12 @@ public class DecoratorLoopUntil : DecoratorCount
 		m_until = true;
 	}
 
-	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
+	protected override void _0024gZc(int p1, string p2, List<property_t> p3)
 	{
-		base._0024lYc(_1, _1, _1);
-		for (int i = 0; i < _1.Count; i++)
+		base._0024gZc(p1, p2, p3);
+		for (int i = 0; i < p3.Count; i++)
 		{
-			property_t property_t2 = _1.get_Item(i);
+			property_t property_t2 = p3.get_Item(i);
 			if (property_t2.name == "Until")
 			{
 				if (property_t2.value == "true")
@@ -73,7 +73,7 @@ public class DecoratorLoopUntil : DecoratorCount
 		}
 	}
 
-	protected override BehaviorTask _0024MYc()
+	protected override BehaviorTask _0024HZc()
 	{
 		return new DecoratorLoopUntilTask();
 	}

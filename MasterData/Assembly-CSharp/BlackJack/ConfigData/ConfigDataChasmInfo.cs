@@ -215,7 +215,7 @@ public sealed class ConfigDataChasmInfo : IMessage<ConfigDataChasmInfo>, IMessag
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -230,7 +230,7 @@ public sealed class ConfigDataChasmInfo : IMessage<ConfigDataChasmInfo>, IMessag
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataChasmInfo()
@@ -238,23 +238,23 @@ public sealed class ConfigDataChasmInfo : IMessage<ConfigDataChasmInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataChasmInfo(ConfigDataChasmInfo _1)
+	public ConfigDataChasmInfo(ConfigDataChasmInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MaxPoint_ = _1.MaxPoint_;
-		PlayerMaxPoint_ = _1.PlayerMaxPoint_;
-		ItemId_ = _1.ItemId_;
-		ExchangePoint_ = _1.ExchangePoint_;
-		Drop_ = _1.Drop_;
-		ProgressInfo_ = _1.ProgressInfo_.Clone();
-		ShowDoublePoint_ = _1.ShowDoublePoint_;
-		Nodes_ = _1.Nodes_.Clone();
-		SubmitItemMax_ = _1.SubmitItemMax_;
-		OldRegionBroadcastMin_ = _1.OldRegionBroadcastMin_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MaxPoint_ = p1.MaxPoint_;
+		PlayerMaxPoint_ = p1.PlayerMaxPoint_;
+		ItemId_ = p1.ItemId_;
+		ExchangePoint_ = p1.ExchangePoint_;
+		Drop_ = p1.Drop_;
+		ProgressInfo_ = p1.ProgressInfo_.Clone();
+		ShowDoublePoint_ = p1.ShowDoublePoint_;
+		Nodes_ = p1.Nodes_.Clone();
+		SubmitItemMax_ = p1.SubmitItemMax_;
+		OldRegionBroadcastMin_ = p1.OldRegionBroadcastMin_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -264,75 +264,75 @@ public sealed class ConfigDataChasmInfo : IMessage<ConfigDataChasmInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataChasmInfo);
+		return Equals(p1 as ConfigDataChasmInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataChasmInfo _1)
+	public bool Equals(ConfigDataChasmInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MaxPoint != _1.MaxPoint)
+		if (MaxPoint != p1.MaxPoint)
 		{
 			return false;
 		}
-		if (PlayerMaxPoint != _1.PlayerMaxPoint)
+		if (PlayerMaxPoint != p1.PlayerMaxPoint)
 		{
 			return false;
 		}
-		if (ItemId != _1.ItemId)
+		if (ItemId != p1.ItemId)
 		{
 			return false;
 		}
-		if (ExchangePoint != _1.ExchangePoint)
+		if (ExchangePoint != p1.ExchangePoint)
 		{
 			return false;
 		}
-		if (Drop != _1.Drop)
+		if (Drop != p1.Drop)
 		{
 			return false;
 		}
-		if (!ProgressInfo_.Equals(_1.ProgressInfo_))
+		if (!ProgressInfo_.Equals(p1.ProgressInfo_))
 		{
 			return false;
 		}
-		if (ShowDoublePoint != _1.ShowDoublePoint)
+		if (ShowDoublePoint != p1.ShowDoublePoint)
 		{
 			return false;
 		}
-		if (!Nodes_.Equals(_1.Nodes_))
+		if (!Nodes_.Equals(p1.Nodes_))
 		{
 			return false;
 		}
-		if (SubmitItemMax != _1.SubmitItemMax)
+		if (SubmitItemMax != p1.SubmitItemMax)
 		{
 			return false;
 		}
-		if (OldRegionBroadcastMin != _1.OldRegionBroadcastMin)
+		if (OldRegionBroadcastMin != p1.OldRegionBroadcastMin)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -399,68 +399,68 @@ public sealed class ConfigDataChasmInfo : IMessage<ConfigDataChasmInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MaxPoint != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MaxPoint);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MaxPoint);
 		}
 		if (PlayerMaxPoint != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PlayerMaxPoint);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PlayerMaxPoint);
 		}
 		if (ItemId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ItemId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ItemId);
 		}
 		if (ExchangePoint != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ExchangePoint);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ExchangePoint);
 		}
 		if (Drop != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Drop);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Drop);
 		}
-		ProgressInfo_.WriteTo(_1, _repeated_ProgressInfo_codec);
+		ProgressInfo_.WriteTo(p1, _repeated_ProgressInfo_codec);
 		if (ShowDoublePoint != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(ShowDoublePoint);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(ShowDoublePoint);
 		}
-		Nodes_.WriteTo(_1, _repeated_Nodes_codec);
+		Nodes_.WriteTo(p1, _repeated_Nodes_codec);
 		if (SubmitItemMax != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(SubmitItemMax);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(SubmitItemMax);
 		}
 		if (OldRegionBroadcastMin != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(OldRegionBroadcastMin);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(OldRegionBroadcastMin);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -522,40 +522,40 @@ public sealed class ConfigDataChasmInfo : IMessage<ConfigDataChasmInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataChasmInfo _1)
+	public void MergeFrom(ConfigDataChasmInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.MaxPoint != 0)
+		if (p1.MaxPoint != 0)
 		{
-			MaxPoint = _1.MaxPoint;
+			MaxPoint = p1.MaxPoint;
 		}
-		if (_1.PlayerMaxPoint != 0)
+		if (p1.PlayerMaxPoint != 0)
 		{
-			PlayerMaxPoint = _1.PlayerMaxPoint;
+			PlayerMaxPoint = p1.PlayerMaxPoint;
 		}
-		if (_1.ItemId != 0)
+		if (p1.ItemId != 0)
 		{
-			ItemId = _1.ItemId;
+			ItemId = p1.ItemId;
 		}
-		if (_1.ExchangePoint != 0)
+		if (p1.ExchangePoint != 0)
 		{
-			ExchangePoint = _1.ExchangePoint;
+			ExchangePoint = p1.ExchangePoint;
 		}
-		if (_1.Drop != 0)
+		if (p1.Drop != 0)
 		{
-			Drop = _1.Drop;
+			Drop = p1.Drop;
 		}
 		if (ProgressInfo_ == CommonFields.DefaultInts)
 		{
 			ProgressInfo_ = CommonFields.TempInts;
-			ProgressInfo_.Add(_1.ProgressInfo_);
+			ProgressInfo_.Add(p1.ProgressInfo_);
 			if (ProgressInfo_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -567,16 +567,16 @@ public sealed class ConfigDataChasmInfo : IMessage<ConfigDataChasmInfo>, IMessag
 		}
 		else
 		{
-			ProgressInfo_.Add(_1.ProgressInfo_);
+			ProgressInfo_.Add(p1.ProgressInfo_);
 		}
-		if (_1.ShowDoublePoint != 0)
+		if (p1.ShowDoublePoint != 0)
 		{
-			ShowDoublePoint = _1.ShowDoublePoint;
+			ShowDoublePoint = p1.ShowDoublePoint;
 		}
 		if (Nodes_ == CommonFields.DefaultInts)
 		{
 			Nodes_ = CommonFields.TempInts;
-			Nodes_.Add(_1.Nodes_);
+			Nodes_.Add(p1.Nodes_);
 			if (Nodes_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -588,62 +588,62 @@ public sealed class ConfigDataChasmInfo : IMessage<ConfigDataChasmInfo>, IMessag
 		}
 		else
 		{
-			Nodes_.Add(_1.Nodes_);
+			Nodes_.Add(p1.Nodes_);
 		}
-		if (_1.SubmitItemMax != 0)
+		if (p1.SubmitItemMax != 0)
 		{
-			SubmitItemMax = _1.SubmitItemMax;
+			SubmitItemMax = p1.SubmitItemMax;
 		}
-		if (_1.OldRegionBroadcastMin != 0)
+		if (p1.OldRegionBroadcastMin != 0)
 		{
-			OldRegionBroadcastMin = _1.OldRegionBroadcastMin;
+			OldRegionBroadcastMin = p1.OldRegionBroadcastMin;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				MaxPoint = _1.ReadInt32();
+				MaxPoint = p1.ReadInt32();
 				break;
 			case 32u:
-				PlayerMaxPoint = _1.ReadInt32();
+				PlayerMaxPoint = p1.ReadInt32();
 				break;
 			case 40u:
-				ItemId = _1.ReadInt32();
+				ItemId = p1.ReadInt32();
 				break;
 			case 48u:
-				ExchangePoint = _1.ReadInt32();
+				ExchangePoint = p1.ReadInt32();
 				break;
 			case 56u:
-				Drop = _1.ReadInt32();
+				Drop = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
 				if (ProgressInfo_ == CommonFields.DefaultInts)
 				{
 					ProgressInfo_ = CommonFields.TempInts;
-					ProgressInfo_.AddEntriesFrom(_1, _repeated_ProgressInfo_codec);
+					ProgressInfo_.AddEntriesFrom(p1, _repeated_ProgressInfo_codec);
 					if (ProgressInfo_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -655,18 +655,18 @@ public sealed class ConfigDataChasmInfo : IMessage<ConfigDataChasmInfo>, IMessag
 				}
 				else
 				{
-					ProgressInfo_.AddEntriesFrom(_1, _repeated_ProgressInfo_codec);
+					ProgressInfo_.AddEntriesFrom(p1, _repeated_ProgressInfo_codec);
 				}
 				break;
 			case 72u:
-				ShowDoublePoint = _1.ReadInt32();
+				ShowDoublePoint = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
 				if (Nodes_ == CommonFields.DefaultInts)
 				{
 					Nodes_ = CommonFields.TempInts;
-					Nodes_.AddEntriesFrom(_1, _repeated_Nodes_codec);
+					Nodes_.AddEntriesFrom(p1, _repeated_Nodes_codec);
 					if (Nodes_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -678,20 +678,20 @@ public sealed class ConfigDataChasmInfo : IMessage<ConfigDataChasmInfo>, IMessag
 				}
 				else
 				{
-					Nodes_.AddEntriesFrom(_1, _repeated_Nodes_codec);
+					Nodes_.AddEntriesFrom(p1, _repeated_Nodes_codec);
 				}
 				break;
 			case 88u:
-				SubmitItemMax = _1.ReadInt32();
+				SubmitItemMax = p1.ReadInt32();
 				break;
 			case 96u:
-				OldRegionBroadcastMin = _1.ReadInt32();
+				OldRegionBroadcastMin = p1.ReadInt32();
 				break;
 			case 106u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

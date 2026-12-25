@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class HomeBagUITask(string _1) : UITask(typeof(HomeBagUITask).Name)
+public sealed class HomeBagUITask(string p1) : UITask(typeof(HomeBagUITask).Name)
 {
 	public HomeBagUIController m_mainCtrl;
 
@@ -54,10 +54,10 @@ public sealed class HomeBagUITask(string _1) : UITask(typeof(HomeBagUITask).Name
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HomeBagUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static HomeBagUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HomeBagUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is HomeBagUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(HomeBagUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is HomeBagUITask result))
 		{
 			Debug.LogError("start HomeBagUITask error! ");
 			return null;
@@ -65,10 +65,10 @@ public sealed class HomeBagUITask(string _1) : UITask(typeof(HomeBagUITask).Name
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		HomeBGMHelper.PlayHomeBGM();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -81,10 +81,10 @@ public sealed class HomeBagUITask(string _1) : UITask(typeof(HomeBagUITask).Name
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		HomeBGMHelper.PlayHomeBGM();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -99,11 +99,11 @@ public sealed class HomeBagUITask(string _1) : UITask(typeof(HomeBagUITask).Name
 		{
 			m_displayType = ItemType.ItemType_HomeIngredient;
 		}
-		IEnumerable<BagItem> collection = m_playerContext.GamePlayer._0024Rtd<BagItem>(m_displayType);
+		IEnumerable<BagItem> collection = m_playerContext.GamePlayer._0024Tud<BagItem>(m_displayType);
 		m_bagCache.AddRange(collection);
 		if (m_displayType == ItemType.ItemType_HomeGift)
 		{
-			IEnumerable<BagItem> enumerable = m_playerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_HomeFood);
+			IEnumerable<BagItem> enumerable = m_playerContext.GamePlayer._0024Tud<BagItem>(ItemType.ItemType_HomeFood);
 			if (enumerable != null)
 			{
 				m_bagCache.AddRange(enumerable);
@@ -112,9 +112,9 @@ public sealed class HomeBagUITask(string _1) : UITask(typeof(HomeBagUITask).Name
 		m_bagCache.Sort(SortBagItems);
 	}
 
-	private int SortBagItems(BagItem _1, BagItem _1)
+	private int SortBagItems(BagItem p1, BagItem p2)
 	{
-		return _1.m_itemId - _1.m_itemId;
+		return p1.m_itemId - p2.m_itemId;
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -170,15 +170,15 @@ public sealed class HomeBagUITask(string _1) : UITask(typeof(HomeBagUITask).Name
 		base.ClearAllContextAndRes();
 	}
 
-	private void OnBack(UIControllerBase _1)
+	private void OnBack(UIControllerBase p1)
 	{
 		Stop();
 		ReturnPrevUITask();
 	}
 
-	private void OnToggleCb(ItemType _1)
+	private void OnToggleCb(ItemType p1)
 	{
-		m_displayType = _1;
+		m_displayType = p1;
 		m_clickBagItemBase = null;
 		StartUpdatePipeLine();
 	}

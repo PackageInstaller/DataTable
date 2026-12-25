@@ -19,21 +19,21 @@ public class EnchantmentFiltrateTypeEnumItemUIController : UIControllerBase
 
 	public event Action<Type, int> EventOnButtonClick;
 
-	public void InitItem(Type _1, int _1)
+	public void InitItem(Type p1, int p2)
 	{
-		m_filtrateType = _1;
-		m_filtrateTypeEnum = _1;
+		m_filtrateType = p1;
+		m_filtrateTypeEnum = p2;
 		EventOnButtonClick = null;
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(List<int> _1)
+	public void UpdateItem(List<int> p1)
 	{
 		bool flag = EnchantmentFiltrateInfo.IsFiltrateTypeEnumUnlock(m_filtrateType, m_filtrateTypeEnum);
 		gameObject.SetActiveSafely(flag);
 		if (flag)
 		{
-			m_stateCtrl.SetToUIStateExtra((_1 != null && _1.Contains(m_filtrateTypeEnum)) ? "Select" : "Normal");
+			m_stateCtrl.SetToUIStateExtra((p1 != null && p1.Contains(m_filtrateTypeEnum)) ? "Select" : "Normal");
 		}
 	}
 

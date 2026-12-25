@@ -13,12 +13,12 @@ internal class SouShenModifyCardGroupReqNetWork : NetWorkTaskBase
 
 	private bool m_isRefiner;
 
-	public SouShenModifyCardGroupReqNetWork(bool _1, int _1, int _1, bool _1)
+	public SouShenModifyCardGroupReqNetWork(bool p1, int p2, int p3, bool p4)
 	{
-		m_isAdd = _1;
-		m_isRefiner = _1;
-		m_groupId = _1;
-		m_cardId = _1;
+		m_isAdd = p1;
+		m_isRefiner = p4;
+		m_groupId = p2;
+		m_cardId = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -49,9 +49,9 @@ internal class SouShenModifyCardGroupReqNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

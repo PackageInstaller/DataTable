@@ -90,7 +90,7 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 		{
 			if (m_crystal != null)
 			{
-				return m_crystal._0024kme() != null;
+				return m_crystal._0024zne() != null;
 			}
 			return false;
 		}
@@ -109,18 +109,18 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_costItemDummyPrefab.SetActiveSafely(_1: false);
+		m_costItemDummyPrefab.SetActiveSafely(p2: false);
 		SetButtonClickListener("m_smeltBtn", OnSmeltBtnClick);
 		SetButtonClickListener("m_discardBtn", OnDiscardBtnClick);
 		SetButtonClickListener("m_saveBtn", OnSaveBtnClick);
-		m_smeltItemCtrls[0] = InitSmeltItem(m_entry1, _1: false);
-		m_smeltItemCtrls[1] = InitSmeltItem(m_entry2, _1: false);
-		m_smeltItemCtrls[2] = InitSmeltItem(m_entry3, _1: false);
-		m_smeltItemCtrls[3] = InitSmeltItem(m_entry4, _1: false);
-		m_c2cCtrlA = InitSmeltItem(m_c2cEntryA, _1: false);
-		m_c2cCtrlB = InitSmeltItem(m_c2cEntryB, _1: false);
-		m_t2tCtrlA = InitSmeltItem(m_t2tEntryA, _1: true);
-		m_t2tCtrlB = InitSmeltItem(m_t2tEntryB, _1: true);
+		m_smeltItemCtrls[0] = InitSmeltItem(m_entry1, p2: false);
+		m_smeltItemCtrls[1] = InitSmeltItem(m_entry2, p2: false);
+		m_smeltItemCtrls[2] = InitSmeltItem(m_entry3, p2: false);
+		m_smeltItemCtrls[3] = InitSmeltItem(m_entry4, p2: false);
+		m_c2cCtrlA = InitSmeltItem(m_c2cEntryA, p2: false);
+		m_c2cCtrlB = InitSmeltItem(m_c2cEntryB, p2: false);
+		m_t2tCtrlA = InitSmeltItem(m_t2tEntryA, p2: true);
+		m_t2tCtrlB = InitSmeltItem(m_t2tEntryB, p2: true);
 	}
 
 	public override void Clear()
@@ -141,15 +141,15 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetUIProcess(bool _1, bool _1 = true)
+	public UIProcess GetUIProcess(bool p1, bool p2 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", _1: false, _1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p2);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(SBSectHuanShouCrystalInstance _1)
+	public void RefreshView(SBSectHuanShouCrystalInstance p1)
 	{
-		m_crystal = _1;
+		m_crystal = p1;
 		if (m_selectIndex > 0 && !IsSmeltSlotUnlock(m_selectIndex))
 		{
 			m_selectIndex = 0;
@@ -170,18 +170,18 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 	{
 		if (hasPendingTerm)
 		{
-			if (m_crystal._0024kme().SlotIdx == 4)
+			if (m_crystal._0024zne().SlotIdx == 4)
 			{
-				m_panelStateCtrl.SetToUIStateExtra("Group2", true);
+				m_panelStateCtrl.SetToUIStateExtra("Group2", p2: true);
 			}
 			else
 			{
-				m_panelStateCtrl.SetToUIStateExtra("Group3", true);
+				m_panelStateCtrl.SetToUIStateExtra("Group3", p2: true);
 			}
 		}
 		else
 		{
-			m_panelStateCtrl.SetToUIStateExtra("Group1", true);
+			m_panelStateCtrl.SetToUIStateExtra("Group1", p2: true);
 		}
 		RefreshAbilitys();
 		RefreshBtnGroup();
@@ -192,29 +192,29 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 	{
 		if (hasPendingTerm)
 		{
-			SBSectHuanShouCrystalTermInfo sBSectHuanShouCrystalTermInfo = m_crystal._0024kme();
-			SBSectHuanShouCrystalTermInfo sBSectHuanShouCrystalTermInfo2 = null;
-			List<SBSectHuanShouCrystalTermInfo> list = m_crystal._0024Jme();
+			SBSectHuanShouCrystalTermInfo sBSectHuanShouCrystalTermInfo = m_crystal._0024zne();
+			SBSectHuanShouCrystalTermInfo p = null;
+			List<SBSectHuanShouCrystalTermInfo> list = m_crystal._0024Yne();
 			if (list != null)
 			{
 				for (int i = 0; i < list.Count; i++)
 				{
 					if (list.get_Item(i).SlotIdx == sBSectHuanShouCrystalTermInfo.SlotIdx)
 					{
-						sBSectHuanShouCrystalTermInfo2 = list.get_Item(i);
+						p = list.get_Item(i);
 						break;
 					}
 				}
 			}
 			if (sBSectHuanShouCrystalTermInfo.SlotIdx == 4)
 			{
-				m_t2tCtrlA.RefreshForSmelting(3, _1: true, sBSectHuanShouCrystalTermInfo2);
-				m_t2tCtrlB.RefreshForSmelting(3, _1: false, sBSectHuanShouCrystalTermInfo);
+				m_t2tCtrlA.RefreshForSmelting(3, p2: true, p);
+				m_t2tCtrlB.RefreshForSmelting(3, p2: false, sBSectHuanShouCrystalTermInfo);
 			}
 			else
 			{
-				m_c2cCtrlA.RefreshForSmelting(sBSectHuanShouCrystalTermInfo.SlotIdx - 1, _1: true, sBSectHuanShouCrystalTermInfo2);
-				m_c2cCtrlB.RefreshForSmelting(sBSectHuanShouCrystalTermInfo.SlotIdx - 1, _1: false, sBSectHuanShouCrystalTermInfo);
+				m_c2cCtrlA.RefreshForSmelting(sBSectHuanShouCrystalTermInfo.SlotIdx - 1, p2: true, p);
+				m_c2cCtrlB.RefreshForSmelting(sBSectHuanShouCrystalTermInfo.SlotIdx - 1, p2: false, sBSectHuanShouCrystalTermInfo);
 			}
 			return;
 		}
@@ -232,12 +232,12 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 	{
 		if (hasPendingTerm)
 		{
-			m_btnGroupStateCtrl.SetToUIStateExtra("2Buttons", true);
+			m_btnGroupStateCtrl.SetToUIStateExtra("2Buttons", p2: true);
 		}
 		else
 		{
-			m_btnGroupStateCtrl.SetToUIStateExtra("1Button", true);
-			m_smeltBtnStateCtrl.SetToUIStateExtra(CanSmelt() ? "Normal" : "Gray", true);
+			m_btnGroupStateCtrl.SetToUIStateExtra("1Button", p2: true);
+			m_smeltBtnStateCtrl.SetToUIStateExtra(CanSmelt() ? "Normal" : "Gray", p2: true);
 		}
 		m_libraryBtn.SetActiveSafely(m_crystal != null);
 	}
@@ -253,7 +253,7 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 		int num2 = num - m_materialCtrls.Count;
 		for (int i = 0; i < num2; i++)
 		{
-			CommonItemIconUIController commonItemIconUIController = CommonItemIconUIController.CreateItemIcon(GameObjectInstanteUtil.Instantiate(m_costItemDummyPrefab, m_costGroup.transform, _1: false).transform, null);
+			CommonItemIconUIController commonItemIconUIController = CommonItemIconUIController.CreateItemIcon(GameObjectInstanteUtil.Instantiate(m_costItemDummyPrefab, m_costGroup.transform, p3: false).transform, null);
 			commonItemIconUIController.Init();
 			commonItemIconUIController.RegisterItemClickEvent(OnSmeltMaterialClick);
 			m_materialCtrls.Add(commonItemIconUIController);
@@ -263,28 +263,28 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 			if (j < num)
 			{
 				long itemNum = BagUtilty.GetItemNum(smeltCostMaterials.get_Item(j).ItemId, smeltCostMaterials.get_Item(j).ItemType);
-				m_materialCtrls.get_Item(j).transform.parent.SetActiveSafely(_1: true);
+				m_materialCtrls.get_Item(j).transform.parent.SetActiveSafely(p2: true);
 				m_materialCtrls.get_Item(j).SetItemInfo(smeltCostMaterials.get_Item(j));
 				m_materialCtrls.get_Item(j).SetItemCountStr(UIUtility.GetNumberStr((int)itemNum, smeltCostMaterials.get_Item(j).Count));
 			}
 			else
 			{
-				m_materialCtrls.get_Item(j).transform.parent.SetActiveSafely(_1: false);
+				m_materialCtrls.get_Item(j).transform.parent.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	private void OnLibraryBtnClick(UIControllerBase _1)
+	private void OnLibraryBtnClick(UIControllerBase p1)
 	{
 	}
 
-	private void OnSmeltBtnClick(UIControllerBase _1)
+	private void OnSmeltBtnClick(UIControllerBase p1)
 	{
-		if (!CanSmelt(_1: true))
+		if (!CanSmelt(p1: true))
 		{
 			return;
 		}
-		new SBSectHuanShouCrystalSmeltReqNetTask(m_crystal._0024gme(), m_selectIndex + 1).Send((SBSectHuanShouCrystalSmeltReqNetTask sBSectHuanShouCrystalSmeltReqNetTask) =>
+		new SBSectHuanShouCrystalSmeltReqNetTask(m_crystal._0024vne(), m_selectIndex + 1).Send((SBSectHuanShouCrystalSmeltReqNetTask sBSectHuanShouCrystalSmeltReqNetTask) =>
 		{
 			if (sBSectHuanShouCrystalSmeltReqNetTask.Result == 0)
 			{
@@ -305,16 +305,16 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 		});
 	}
 
-	private void OnDiscardBtnClick(UIControllerBase _1)
+	private void OnDiscardBtnClick(UIControllerBase p1)
 	{
 		if (m_crystal == null)
 		{
 			return;
 		}
-		long crystalInsId = m_crystal._0024gme();
-		HuanShouMessageBoxUITask.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg6), () =>
+		long crystalInsId = m_crystal._0024vne();
+		HuanShouMessageBoxUITask.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectMsg6), () =>
 		{
-			new SBSectHuanShouCrystalConfirmSmeltReqNetTask(crystalInsId, _1: false).Send((SBSectHuanShouCrystalConfirmSmeltReqNetTask sBSectHuanShouCrystalConfirmSmeltReqNetTask) =>
+			new SBSectHuanShouCrystalConfirmSmeltReqNetTask(crystalInsId, p2: false).Send((SBSectHuanShouCrystalConfirmSmeltReqNetTask sBSectHuanShouCrystalConfirmSmeltReqNetTask) =>
 			{
 				if (sBSectHuanShouCrystalConfirmSmeltReqNetTask.Result == 0)
 				{
@@ -328,13 +328,13 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 		}, null);
 	}
 
-	private void OnSaveBtnClick(UIControllerBase _1)
+	private void OnSaveBtnClick(UIControllerBase p1)
 	{
 		if (m_crystal == null)
 		{
 			return;
 		}
-		new SBSectHuanShouCrystalConfirmSmeltReqNetTask(m_crystal._0024gme(), _1: true).Send((SBSectHuanShouCrystalConfirmSmeltReqNetTask sBSectHuanShouCrystalConfirmSmeltReqNetTask) =>
+		new SBSectHuanShouCrystalConfirmSmeltReqNetTask(m_crystal._0024vne(), p2: true).Send((SBSectHuanShouCrystalConfirmSmeltReqNetTask sBSectHuanShouCrystalConfirmSmeltReqNetTask) =>
 		{
 			if (sBSectHuanShouCrystalConfirmSmeltReqNetTask.Result == 0)
 			{
@@ -347,47 +347,47 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 		});
 	}
 
-	private void OnEventEntrySelect(HuanShouCrystalSmeltItemUIController _1)
+	private void OnEventEntrySelect(HuanShouCrystalSmeltItemUIController p1)
 	{
-		if (_1.index == m_selectIndex)
+		if (p1.index == m_selectIndex)
 		{
 			m_selectIndex = -1;
 		}
 		else
 		{
-			if (!IsSmeltSlotUnlock(_1.index))
+			if (!IsSmeltSlotUnlock(p1.index))
 			{
 				return;
 			}
-			m_selectIndex = _1.index;
+			m_selectIndex = p1.index;
 		}
 		RefreshRightPanel();
 	}
 
-	private void OnSmeltMaterialClick(UIControllerBase _1)
+	private void OnSmeltMaterialClick(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (commonItemIconUIController != null)
 		{
 			ShowItemGetPath(commonItemIconUIController.ItemType, commonItemIconUIController.ItemId, commonItemIconUIController.ItemCount);
 		}
 	}
 
-	private HuanShouCrystalSmeltItemUIController InitSmeltItem(GameObject _1, bool _1)
+	private HuanShouCrystalSmeltItemUIController InitSmeltItem(GameObject p1, bool p2)
 	{
-		HuanShouCrystalSmeltItemUIController huanShouCrystalSmeltItemUIController = GameObjectUtility.AddControllerToGameObject<HuanShouCrystalSmeltItemUIController>(_1);
-		huanShouCrystalSmeltItemUIController.Init(_1);
+		HuanShouCrystalSmeltItemUIController huanShouCrystalSmeltItemUIController = GameObjectUtility.AddControllerToGameObject<HuanShouCrystalSmeltItemUIController>(p1);
+		huanShouCrystalSmeltItemUIController.Init(p2);
 		huanShouCrystalSmeltItemUIController.EventOnSelect += OnEventEntrySelect;
 		return huanShouCrystalSmeltItemUIController;
 	}
 
-	private bool CanSmelt(bool _1 = false)
+	private bool CanSmelt(bool p1 = false)
 	{
 		if (m_crystal == null)
 		{
-			if (_1)
+			if (p1)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg8));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectMsg8));
 			}
 			return false;
 		}
@@ -395,49 +395,49 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 		{
 			return false;
 		}
-		if (!IsCrystalEvolveStageCanSmelt(_1))
+		if (!IsCrystalEvolveStageCanSmelt(p1))
 		{
 			return false;
 		}
-		if (!IsSmeltSlotUnlock(m_selectIndex, _1))
+		if (!IsSmeltSlotUnlock(m_selectIndex, p1))
 		{
 			return false;
 		}
-		if (!IsSmeltNeedMaterialEnough(_1))
+		if (!IsSmeltNeedMaterialEnough(p1))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private bool IsCrystalEvolveStageCanSmelt(bool _1 = false)
+	private bool IsCrystalEvolveStageCanSmelt(bool p1 = false)
 	{
 		if (m_crystal == null)
 		{
 			return false;
 		}
-		int num = m_crystal._0024hme() + 1;
-		int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalReforgeEvolveReq) + 1;
+		int num = m_crystal._0024wne() + 1;
+		int num2 = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalReforgeEvolveReq) + 1;
 		if (num < num2)
 		{
-			if (_1)
+			if (p1)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectHuanShouCrystalReforgeNeedEvolveStage), UIUtility.GetComplexChineseNumber(num2)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectHuanShouCrystalReforgeNeedEvolveStage), UIUtility.GetComplexChineseNumber(num2)));
 			}
 			return false;
 		}
 		return true;
 	}
 
-	private bool IsSmeltSlotUnlock(int _1, bool _1 = false)
+	private bool IsSmeltSlotUnlock(int p1, bool p2 = false)
 	{
 		if (m_crystal == null)
 		{
 			return false;
 		}
-		if (!m_crystal._0024Kme(_1 + 1))
+		if (!m_crystal._0024Zne(p1 + 1))
 		{
-			if (_1)
+			if (p2)
 			{
 				TipWindowUITask.ShowTipWindow(13581, TipWindowUITask.TipType.Normal);
 			}
@@ -446,18 +446,18 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 		return true;
 	}
 
-	private bool IsSmeltNeedMaterialEnough(bool _1 = false)
+	private bool IsSmeltNeedMaterialEnough(bool p1 = false)
 	{
 		List<ItemInfo> smeltCostMaterials = GetSmeltCostMaterials(m_selectIndex);
 		if (smeltCostMaterials != null)
 		{
 			for (int i = 0; i < smeltCostMaterials.Count; i++)
 			{
-				if (GameStaticVar.gamePlayer._0024thD(smeltCostMaterials.get_Item(i)))
+				if (GameStaticVar.gamePlayer._0024viD(smeltCostMaterials.get_Item(i)))
 				{
 					continue;
 				}
-				if (_1)
+				if (p1)
 				{
 					if (smeltCostMaterials.get_Item(i).ItemType == ItemType.ItemType_Currency)
 					{
@@ -474,20 +474,20 @@ public class HuanShouCrystalSmeltUIController : UIControllerBase
 		return true;
 	}
 
-	private List<ItemInfo> GetSmeltCostMaterials(int _1)
+	private List<ItemInfo> GetSmeltCostMaterials(int p1)
 	{
-		if (_1 < 0)
+		if (p1 < 0)
 		{
 			return null;
 		}
-		return ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermSlotInfo(_1 + 1)?.ReforgeCost;
+		return ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermSlotInfo(p1 + 1)?.ReforgeCost;
 	}
 
-	private void ShowItemGetPath(ItemType _1, int _1, int _1)
+	private void ShowItemGetPath(ItemType p1, int p2, int p3)
 	{
 		if (EventOnShowItemGetPath != null)
 		{
-			EventOnShowItemGetPath(_1, _1, _1);
+			EventOnShowItemGetPath(p1, p2, p3);
 		}
 	}
 }

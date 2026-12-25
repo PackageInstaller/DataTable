@@ -45,9 +45,9 @@ public class XuanYuanSwordUITest : MonoBehaviour
 		GUILayout.BeginArea(new Rect(300f, 350f, 200f, 500f));
 		if (GUILayout.Button("打开轩辕塔", m_buttonStyle, GUILayout.Width(200f), GUILayout.Height(80f)))
 		{
-			XuanYuanSwordTowerEvents.CheckTeamAndOpenTower(1, null, (bool flag) =>
+			XuanYuanSwordTowerEvents.CheckTeamAndOpenTower(1, null, (bool p1) =>
 			{
-				Debug.Log("!!!!事件!! ", flag);
+				Debug.Log("!!!!事件!! ", p1);
 			});
 		}
 		GUILayout.EndArea();

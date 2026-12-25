@@ -57,24 +57,24 @@ public sealed class LevelEnterUIController : UIControllerBase
 
 	public UIProcess CreateShowUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void InitLevelInfo(EnterLevelInfo _1)
+	public void InitLevelInfo(EnterLevelInfo p1)
 	{
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.m_battleSceneId);
-		m_nameText.text = _1.m_levelName;
-		m_mapImage.sprite = AssetUtility.GetSprite(_1.m_minMap);
-		string text = _1.m_levelDesc;
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.m_battleSceneId);
+		m_nameText.text = p1.m_levelName;
+		m_mapImage.sprite = AssetUtility.GetSprite(p1.m_minMap);
+		string text = p1.m_levelDesc;
 		if (text.Contains("\\n"))
 		{
 			text = text.Replace("\\n", "\n");
 		}
 		m_descText.text = text;
-		m_difficultValueText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterLevel) + configDataBattleSceneInfo.DefaultNpcLevel;
-		m_winConditionText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
-		m_energyValueText.text = _1.m_energyCost.ToString();
+		m_difficultValueText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterLevel) + configDataBattleSceneInfo.DefaultNpcLevel;
+		m_winConditionText.text = ConfigDataUtils._0024Shb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		m_energyValueText.text = p1.m_energyCost.ToString();
 	}
 
 	protected override void OnBindFiledsCompleted()

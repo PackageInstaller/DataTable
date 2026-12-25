@@ -50,15 +50,15 @@ public class CaveRaidLotteryUIController : UIControllerBase
 		m_backButton.onClick.AddListener(OnReturnBtnClicked);
 	}
 
-	public void UpdateView(MountainEventInfo _1)
+	public void UpdateView(MountainEventInfo p1)
 	{
 		m_canClick = true;
-		ConfigDataMountainLotteryEventInfo configDataMountainLotteryEventInfo = ConfigDataLoader.Instance.GetConfigDataMountainLotteryEventInfo(_1.EventId);
+		ConfigDataMountainLotteryEventInfo configDataMountainLotteryEventInfo = ConfigDataLoader.Instance.GetConfigDataMountainLotteryEventInfo(p1.EventId);
 		if (configDataMountainLotteryEventInfo != null && configDataMountainLotteryEventInfo.Price.Count > 0)
 		{
 			ItemInfo itemInfo = configDataMountainLotteryEventInfo.Price.get_Item(0);
 			UIUtility.SetItemRarityIcon(m_iconImage, itemInfo.ItemId, itemInfo.ItemType);
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidLotteryText);
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_CaveRaidLotteryText);
 			m_confirmText.text = string.Format(format, UIUtility.GetItemName(itemInfo.ItemId, itemInfo.ItemType), itemInfo.Count);
 		}
 		PlayShow();
@@ -71,15 +71,15 @@ public class CaveRaidLotteryUIController : UIControllerBase
 		m_itemStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
 		m_canClick = false;
 		m_boxStateCtrl.SetToUIStateExtra("Close");
-		m_itemStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_itemStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

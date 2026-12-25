@@ -52,7 +52,7 @@ public class ArenaRankRewardItemUIController : UIControllerBase
 		foreach (CommonItemIconUIController itemCtrl in m_itemCtrls)
 		{
 			itemCtrl.RegisterDefaultItemClick();
-			itemCtrl.SetActiveSafely(_1: false);
+			itemCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -67,32 +67,32 @@ public class ArenaRankRewardItemUIController : UIControllerBase
 		m_itemCtrls.Clear();
 	}
 
-	public void UpdateView(ConfigDataArenaRankRewardInfo _1, int _1)
+	public void UpdateView(ConfigDataArenaRankRewardInfo p1, int p2)
 	{
-		m_switchState.SetToUIStateExtra((_1 % 2 == 1) ? "White" : "Normal");
-		if (_1.HighRank == _1.LowRank)
+		m_switchState.SetToUIStateExtra((p2 % 2 == 1) ? "White" : "Normal");
+		if (p1.HighRank == p1.LowRank)
 		{
-			m_numState.SetToUIStateExtra(ArenaHelper._0024GDb(_1.HighRank), true);
-			m_rankValue.SetActiveSafely(_1: false);
+			m_numState.SetToUIStateExtra(ArenaHelper._0024meb(p1.HighRank), p2: true);
+			m_rankValue.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_numState.SetToUIStateExtra(ArenaHelper._0024GDb(_1.HighRank), true);
-			m_rankValue.text = $"{_1.HighRank}-{_1.LowRank}";
-			m_rankValue.SetActiveSafely(_1: true);
+			m_numState.SetToUIStateExtra(ArenaHelper._0024meb(p1.HighRank), p2: true);
+			m_rankValue.text = $"{p1.HighRank}-{p1.LowRank}";
+			m_rankValue.SetActiveSafely(p2: true);
 		}
-		ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(_1.MailTemplateId);
+		ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(p1.MailTemplateId);
 		if (configDataMailInfo != null && configDataMailInfo.Attachments != null && configDataMailInfo.Attachments.Count > 0)
 		{
-			for (_1 = 0; _1 < configDataMailInfo.Attachments.Count; _1++)
+			for (p2 = 0; p2 < configDataMailInfo.Attachments.Count; p2++)
 			{
-				m_itemCtrls.get_Item(_1).SetItemInfo(configDataMailInfo.Attachments.get_Item(_1));
-				m_itemCtrls.get_Item(_1).RegisterDefaultItemClick();
-				m_itemCtrls.get_Item(_1).SetActiveSafely(_1: true);
+				m_itemCtrls.get_Item(p2).SetItemInfo(configDataMailInfo.Attachments.get_Item(p2));
+				m_itemCtrls.get_Item(p2).RegisterDefaultItemClick();
+				m_itemCtrls.get_Item(p2).SetActiveSafely(p2: true);
 			}
-			while (_1 < m_itemCtrls.Count)
+			while (p2 < m_itemCtrls.Count)
 			{
-				m_itemCtrls.get_Item(_1++).SetActiveSafely(_1: false);
+				m_itemCtrls.get_Item(p2++).SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -103,12 +103,12 @@ public class ArenaRankRewardItemUIController : UIControllerBase
 		ScrollItemCtrl.Init(this);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		if (ScrollItemCtrl == null)
 		{
 			ScrollItemCtrl = gameObject.GetComponent<ScrollItemBaseUIController>();
 		}
-		ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+		ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 }

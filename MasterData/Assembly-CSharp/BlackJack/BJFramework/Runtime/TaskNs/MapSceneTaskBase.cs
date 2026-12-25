@@ -88,8 +88,8 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 
 	public event Action<MapSceneTaskBase> EventLoadOnCompleted;
 
-	public MapSceneTaskBase(string _1)
-		: base(_1)
+	public MapSceneTaskBase(string p1)
+		: base(p1)
 	{
 		InitPipeCtxDefault();
 	}
@@ -99,7 +99,7 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 		m_pipeCtxDefault = new MapSceneUpdatePipeLineCtxBase();
 	}
 
-	protected override bool OnStart(object _1, Action<bool> _1)
+	protected override bool OnStart(object p1, Action<bool> p2)
 	{
 		return StartUpdatePipeLine();
 	}
@@ -120,45 +120,45 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 		ClearContextOnPause();
 	}
 
-	protected virtual bool StartUpdatePipeLine(MapSceneUpdatePipeLineCtxBase _1 = null)
+	protected virtual bool StartUpdatePipeLine(MapSceneUpdatePipeLineCtxBase p1 = null)
 	{
 		if (m_pipeCtxDefault.IsRunning())
 		{
-			m_pipeLineWait2Start.Add(_1);
+			m_pipeLineWait2Start.Add(p1);
 			return true;
 		}
-		_1 = ((_1 == null) ? m_pipeCtxDefault : _1);
-		if (!StartPipeLineCtx(_1))
+		p1 = ((p1 == null) ? m_pipeCtxDefault : p1);
+		if (!StartPipeLineCtx(p1))
 		{
-			Debug.LogError($"StartPipeLineCtx fail maybe is already runing ctx={_1}");
+			Debug.LogError($"StartPipeLineCtx fail maybe is already runing ctx={p1}");
 			return false;
 		}
-		if (IsNeedUpdateDataCache(_1))
+		if (IsNeedUpdateDataCache(p1))
 		{
-			UpdateDataCache(_1);
+			UpdateDataCache(p1);
 		}
-		bool flag = _1 == m_pipeCtxDefault && IsNeedLoadStaticRes();
-		bool flag2 = IsNeedCollectAllDynamicResForLoad(_1);
-		List<string> list = null;
-		if (IsNeedCollectAllDynamicResForLoad(_1))
+		bool flag = p1 == m_pipeCtxDefault && IsNeedLoadStaticRes();
+		bool flag2 = IsNeedCollectAllDynamicResForLoad(p1);
+		List<string> p2 = null;
+		if (IsNeedCollectAllDynamicResForLoad(p1))
 		{
-			list = CollectAllDynamicResForLoad(_1);
+			p2 = CollectAllDynamicResForLoad(p1);
 		}
-		PreProcessBeforeResLoad(_1);
+		PreProcessBeforeResLoad(p1);
 		if (flag | flag2)
 		{
 			if (flag)
 			{
-				StartLoadStaticRes(_1);
+				StartLoadStaticRes(p1);
 			}
 			if (flag2)
 			{
-				StartLoadDynamicRes(list, _1);
+				StartLoadDynamicRes(p2, p1);
 			}
 			return true;
 		}
-		StartUpdateView(_1);
-		ReleasePipeLineCtx(_1);
+		StartUpdateView(p1);
+		ReleasePipeLineCtx(p1);
 		return true;
 	}
 
@@ -182,36 +182,36 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 		return new MapSceneUpdatePipeLineCtxBase();
 	}
 
-	protected virtual bool StartPipeLineCtx(MapSceneUpdatePipeLineCtxBase _1)
+	protected virtual bool StartPipeLineCtx(MapSceneUpdatePipeLineCtxBase p1)
 	{
-		if (_1 == null || !_1.Start())
+		if (p1 == null || !p1.Start())
 		{
 			return false;
 		}
-		m_runingPipeLineCtxList.Add(_1);
+		m_runingPipeLineCtxList.Add(p1);
 		return true;
 	}
 
-	protected virtual void ReleasePipeLineCtx(MapSceneUpdatePipeLineCtxBase _1)
+	protected virtual void ReleasePipeLineCtx(MapSceneUpdatePipeLineCtxBase p1)
 	{
-		_1.Clear();
-		m_runingPipeLineCtxList.Remove(_1);
-		if (_1 != m_pipeCtxDefault)
+		p1.Clear();
+		m_runingPipeLineCtxList.Remove(p1);
+		if (p1 != m_pipeCtxDefault)
 		{
-			m_unusingPipeLineCtxList.Add(_1);
+			m_unusingPipeLineCtxList.Add(p1);
 		}
 	}
 
-	protected virtual bool IsNeedUpdateDataCache(MapSceneUpdatePipeLineCtxBase _1)
+	protected virtual bool IsNeedUpdateDataCache(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		return false;
 	}
 
-	protected virtual void UpdateDataCache(MapSceneUpdatePipeLineCtxBase _1)
+	protected virtual void UpdateDataCache(MapSceneUpdatePipeLineCtxBase p1)
 	{
 	}
 
-	protected virtual void PreProcessBeforeResLoad(MapSceneUpdatePipeLineCtxBase _1)
+	protected virtual void PreProcessBeforeResLoad(MapSceneUpdatePipeLineCtxBase p1)
 	{
 	}
 
@@ -220,7 +220,7 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 		return m_mainLayer == null;
 	}
 
-	protected virtual void StartLoadStaticRes(MapSceneUpdatePipeLineCtxBase _1)
+	protected virtual void StartLoadStaticRes(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		LayerDesc[] layerDescArray = LayerDescArray;
 		if (layerDescArray == null || layerDescArray.Length == 0)
@@ -234,7 +234,7 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 			string layerName = layerDescArray[i].m_layerName;
 			string layerResPath = layerDescArray[i].m_layerResPath;
 			bool isUILayer = layerDescArray[i].m_isUILayer;
-			_1.m_loadingStaticResCorutineCount++;
+			p1.m_loadingStaticResCorutineCount++;
 			int index = i;
 			if (!isUILayer)
 			{
@@ -249,9 +249,9 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 						else
 						{
 							m_layerArray[index] = sceneLayerBase;
-							_1.m_loadingStaticResCorutineCount--;
+							p1.m_loadingStaticResCorutineCount--;
 							HandleResourceInLoading4Stop(sceneLayerBase);
-							OnLoadStaticResCompleted(_1);
+							OnLoadStaticResCompleted(p1);
 						}
 					});
 					continue;
@@ -265,8 +265,8 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 					else
 					{
 						m_layerArray[index] = sceneLayerBase;
-						_1.m_loadingStaticResCorutineCount--;
-						OnLoadStaticResCompleted(_1);
+						p1.m_loadingStaticResCorutineCount--;
+						OnLoadStaticResCompleted(p1);
 					}
 				});
 				continue;
@@ -280,54 +280,54 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 				else
 				{
 					m_layerArray[index] = sceneLayerBase;
-					_1.m_loadingStaticResCorutineCount--;
-					OnLoadStaticResCompleted(_1);
+					p1.m_loadingStaticResCorutineCount--;
+					OnLoadStaticResCompleted(p1);
 				}
 			});
 		}
 	}
 
-	protected virtual void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase _1)
+	protected virtual void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase p1)
 	{
-		if (IsLoadAllResCompleted(_1))
+		if (IsLoadAllResCompleted(p1))
 		{
-			OnLoadAllResCompleted(_1);
+			OnLoadAllResCompleted(p1);
 		}
 	}
 
-	protected virtual bool IsNeedCollectAllDynamicResForLoad(MapSceneUpdatePipeLineCtxBase _1)
+	protected virtual bool IsNeedCollectAllDynamicResForLoad(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		return false;
 	}
 
-	protected virtual List<string> CollectAllDynamicResForLoad(MapSceneUpdatePipeLineCtxBase _1)
+	protected virtual List<string> CollectAllDynamicResForLoad(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		return null;
 	}
 
-	protected virtual void StartLoadDynamicRes(List<string> _1, MapSceneUpdatePipeLineCtxBase _1)
+	protected virtual void StartLoadDynamicRes(List<string> p1, MapSceneUpdatePipeLineCtxBase p2)
 	{
-		HashSet<string> hashSet = CalculateDynamicResReallyNeedLoad(_1);
+		HashSet<string> hashSet = CalculateDynamicResReallyNeedLoad(p1);
 		if (hashSet == null || hashSet.Count == 0)
 		{
-			OnLoadDynamicResCompleted(null, _1);
+			OnLoadDynamicResCompleted(null, p2);
 			return;
 		}
 		Dictionary<string, UnityEngine.Object> resDict = new Dictionary<string, UnityEngine.Object>();
-		_1.m_loadingDynamicResCorutineCount++;
+		p2.m_loadingDynamicResCorutineCount++;
 		ResourceManager.Instance.StartLoadAssetsCorutine(hashSet, resDict, () =>
 		{
-			_1.m_loadingDynamicResCorutineCount--;
-			OnLoadDynamicResCompleted(resDict, _1);
-		}, _1: true);
+			p2.m_loadingDynamicResCorutineCount--;
+			OnLoadDynamicResCompleted(resDict, p2);
+		}, p4: true);
 	}
 
-	protected HashSet<string> CalculateDynamicResReallyNeedLoad(List<string> _1)
+	protected HashSet<string> CalculateDynamicResReallyNeedLoad(List<string> p1)
 	{
 		HashSet<string> hashSet = new HashSet<string>();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			string text = _1.get_Item(i);
+			string text = p1.get_Item(i);
 			if (!m_dynamicResCacheDict.TryGetValue(text, out var _))
 			{
 				hashSet.Add(text);
@@ -336,11 +336,11 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 		return hashSet;
 	}
 
-	protected virtual void OnLoadDynamicResCompleted(Dictionary<string, UnityEngine.Object> _1, MapSceneUpdatePipeLineCtxBase _1)
+	protected virtual void OnLoadDynamicResCompleted(Dictionary<string, UnityEngine.Object> p1, MapSceneUpdatePipeLineCtxBase p2)
 	{
-		if (_1 != null && _1.Count != 0)
+		if (p1 != null && p1.Count != 0)
 		{
-			foreach (KeyValuePair<string, UnityEngine.Object> item in _1)
+			foreach (KeyValuePair<string, UnityEngine.Object> item in p1)
 			{
 				if (item.Value != null)
 				{
@@ -350,46 +350,46 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 						m_dynamicResCacheDict.Add(item.Key, value);
 					}
 					value.m_res = item.Value;
-					value.m_isLocked = _1.m_lockResCache;
+					value.m_isLocked = p2.m_lockResCache;
 				}
 			}
 		}
-		if (IsLoadAllResCompleted(_1))
+		if (IsLoadAllResCompleted(p2))
 		{
-			OnLoadAllResCompleted(_1);
+			OnLoadAllResCompleted(p2);
 		}
 	}
 
-	protected virtual bool IsLoadAllResCompleted(MapSceneUpdatePipeLineCtxBase _1)
+	protected virtual bool IsLoadAllResCompleted(MapSceneUpdatePipeLineCtxBase p1)
 	{
-		if (_1.m_loadingStaticResCorutineCount == 0)
+		if (p1.m_loadingStaticResCorutineCount == 0)
 		{
-			return _1.m_loadingDynamicResCorutineCount == 0;
+			return p1.m_loadingDynamicResCorutineCount == 0;
 		}
 		return false;
 	}
 
-	protected virtual void OnLoadAllResCompleted(MapSceneUpdatePipeLineCtxBase _1)
+	protected virtual void OnLoadAllResCompleted(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		if (State == TaskState.Stopped)
 		{
 			ClearAllContextAndRes();
-			if (_1.m_updateViewAction != null)
+			if (p1.m_updateViewAction != null)
 			{
-				_1.m_updateViewAction();
+				p1.m_updateViewAction();
 			}
 			return;
 		}
-		if (_1 == m_pipeCtxDefault)
+		if (p1 == m_pipeCtxDefault)
 		{
-			InitLayerStateOnLoadAllResCompleted(_1);
+			InitLayerStateOnLoadAllResCompleted(p1);
 		}
-		StartUpdateView(_1);
-		ReleasePipeLineCtx(_1);
+		StartUpdateView(p1);
+		ReleasePipeLineCtx(p1);
 		IsAllLoaded = true;
 	}
 
-	protected virtual void InitLayerStateOnLoadAllResCompleted(MapSceneUpdatePipeLineCtxBase _1)
+	protected virtual void InitLayerStateOnLoadAllResCompleted(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		if (m_mainLayer.State != SceneLayerBase.LayerState.InStack)
 		{
@@ -397,21 +397,21 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 		}
 	}
 
-	protected virtual void StartUpdateView(MapSceneUpdatePipeLineCtxBase _1)
+	protected virtual void StartUpdateView(MapSceneUpdatePipeLineCtxBase p1)
 	{
-		UpdateView(_1);
-		PostUpdateView(_1);
+		UpdateView(p1);
+		PostUpdateView(p1);
 	}
 
-	protected virtual void UpdateView(MapSceneUpdatePipeLineCtxBase _1)
+	protected virtual void UpdateView(MapSceneUpdatePipeLineCtxBase p1)
 	{
-		if (_1.m_updateViewAction != null)
+		if (p1.m_updateViewAction != null)
 		{
-			_1.m_updateViewAction();
+			p1.m_updateViewAction();
 		}
 	}
 
-	protected virtual void PostUpdateView(MapSceneUpdatePipeLineCtxBase _1)
+	protected virtual void PostUpdateView(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		if (EventLoadOnCompleted != null)
 		{
@@ -424,9 +424,9 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 		if (m_layerArray != null && m_layerArray.Length != 0)
 		{
 			SceneLayerBase[] layerArray = m_layerArray;
-			foreach (SceneLayerBase sceneLayerBase in layerArray)
+			foreach (SceneLayerBase p in layerArray)
 			{
-				SceneManager.Instance.PopLayer(sceneLayerBase);
+				SceneManager.Instance.PopLayer(p);
 			}
 		}
 	}
@@ -436,9 +436,9 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 		if (m_layerArray != null)
 		{
 			SceneLayerBase[] layerArray = m_layerArray;
-			foreach (SceneLayerBase sceneLayerBase in layerArray)
+			foreach (SceneLayerBase p in layerArray)
 			{
-				SceneManager.Instance.FreeLayer(sceneLayerBase);
+				SceneManager.Instance.FreeLayer(p);
 			}
 		}
 		m_dynamicResCacheDict.Clear();
@@ -475,17 +475,17 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 		m_corutineHelper.Tick();
 	}
 
-	protected virtual void HandleResourceInLoading4Stop(SceneLayerBase _1)
+	protected virtual void HandleResourceInLoading4Stop(SceneLayerBase p1)
 	{
 		if (State == TaskState.Stopped)
 		{
-			SceneManager.Instance.FreeLayer(_1);
+			SceneManager.Instance.FreeLayer(p1);
 		}
 	}
 
-	protected void ReleaseDynamicResCache(string _1)
+	protected void ReleaseDynamicResCache(string p1)
 	{
-		if (m_dynamicResCacheDict.TryGetValue(_1, out var value))
+		if (m_dynamicResCacheDict.TryGetValue(p1, out var value))
 		{
 			value.m_ref--;
 			if (value.m_ref == 0 && !value.m_isLocked)
@@ -495,17 +495,17 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 		}
 	}
 
-	protected void LockDynamicResCache(string _1)
+	protected void LockDynamicResCache(string p1)
 	{
-		if (m_dynamicResCacheDict.TryGetValue(_1, out var value))
+		if (m_dynamicResCacheDict.TryGetValue(p1, out var value))
 		{
 			value.m_isLocked = true;
 		}
 	}
 
-	protected void UnlockDynamicResCache(string _1)
+	protected void UnlockDynamicResCache(string p1)
 	{
-		if (m_dynamicResCacheDict.TryGetValue(_1, out var value))
+		if (m_dynamicResCacheDict.TryGetValue(p1, out var value))
 		{
 			value.m_isLocked = false;
 			if (value.m_ref == 0)
@@ -552,9 +552,9 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 		m_wait2ReleaseResList.Clear();
 	}
 
-	UnityEngine.Object IDynamicAssetProvider.AllocDynamicAsset(string _1)
+	UnityEngine.Object IDynamicAssetProvider.AllocDynamicAsset(string p1)
 	{
-		if (m_dynamicResCacheDict.TryGetValue(_1, out var value))
+		if (m_dynamicResCacheDict.TryGetValue(p1, out var value))
 		{
 			value.m_ref++;
 			value.m_waitForRelease = false;
@@ -563,9 +563,9 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 		return null;
 	}
 
-	T IDynamicAssetProvider.AllocDynamicAsset<T>(string _1)
+	T IDynamicAssetProvider.AllocDynamicAsset<T>(string p1)
 	{
-		if (!string.IsNullOrEmpty(_1) && m_dynamicResCacheDict.TryGetValue(_1, out var value))
+		if (!string.IsNullOrEmpty(p1) && m_dynamicResCacheDict.TryGetValue(p1, out var value))
 		{
 			T val = value.m_res as T;
 			if (val != null)
@@ -578,14 +578,14 @@ public class MapSceneTaskBase : Task, IDynamicAssetProvider
 		return null;
 	}
 
-	void IDynamicAssetProvider.ReleaseDynamicAsset(string _1)
+	void IDynamicAssetProvider.ReleaseDynamicAsset(string p1)
 	{
-		ReleaseDynamicResCache(_1);
+		ReleaseDynamicResCache(p1);
 	}
 
-	bool IDynamicAssetProvider.CheckAsset(string _1)
+	bool IDynamicAssetProvider.CheckAsset(string p1)
 	{
 		DynamicResCacheItem value;
-		return m_dynamicResCacheDict.TryGetValue(_1, out value);
+		return m_dynamicResCacheDict.TryGetValue(p1, out value);
 	}
 }

@@ -1070,6 +1070,11 @@
     "ID": 7001,
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "MapDummyName": "Dummy1",
+    "ResidentCompensation": [
+      6,
+      0,
+      50
+    ],
     "MapIndex": 1
   },
   {
@@ -1077,6 +1082,11 @@
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "PreLevelID": 7001,
     "MapDummyName": "Dummy2",
+    "ResidentCompensation": [
+      6,
+      0,
+      50
+    ],
     "MapIndex": 1
   },
   {
@@ -1084,6 +1094,11 @@
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "PreLevelID": 7002,
     "MapDummyName": "Dummy3",
+    "ResidentCompensation": [
+      6,
+      1,
+      50
+    ],
     "MapIndex": 1
   },
   {
@@ -1091,6 +1106,11 @@
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "PreLevelID": 7003,
     "MapDummyName": "Dummy4",
+    "ResidentCompensation": [
+      6,
+      0,
+      50
+    ],
     "MapIndex": 1
   },
   {
@@ -1098,6 +1118,11 @@
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "PreLevelID": 7004,
     "MapDummyName": "Dummy5",
+    "ResidentCompensation": [
+      6,
+      0,
+      50
+    ],
     "MapIndex": 1
   },
   {
@@ -1105,6 +1130,11 @@
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "PreLevelID": 7005,
     "MapDummyName": "Dummy6",
+    "ResidentCompensation": [
+      9,
+      0,
+      50
+    ],
     "MapIndex": 1
   },
   {
@@ -1112,6 +1142,11 @@
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "PreLevelID": 7006,
     "MapDummyName": "Dummy7",
+    "ResidentCompensation": [
+      9,
+      1,
+      50
+    ],
     "MapIndex": 1
   },
   {
@@ -1119,6 +1154,11 @@
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "PreLevelID": 7007,
     "MapDummyName": "Dummy8",
+    "ResidentCompensation": [
+      9,
+      0,
+      50
+    ],
     "MapIndex": 1
   },
   {
@@ -1126,6 +1166,11 @@
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "PreLevelID": 7008,
     "MapDummyName": "Dummy9",
+    "ResidentCompensation": [
+      9,
+      0,
+      50
+    ],
     "MapIndex": 1
   },
   {
@@ -1164,79 +1209,114 @@
     "ID": 7101,
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "PreLevelID": 7010,
-    "StartWeeks": 4,
     "MapDummyName": "Dummy11",
+    "ResidentCompensation": [
+      6,
+      0,
+      50
+    ],
     "MapIndex": 2
   },
   {
     "ID": 7102,
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "PreLevelID": 7101,
-    "StartWeeks": 4,
     "MapDummyName": "Dummy12",
+    "ResidentCompensation": [
+      6,
+      0,
+      50
+    ],
     "MapIndex": 2
   },
   {
     "ID": 7103,
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "PreLevelID": 7102,
-    "StartWeeks": 4,
     "MapDummyName": "Dummy13",
+    "ResidentCompensation": [
+      6,
+      1,
+      50
+    ],
     "MapIndex": 2
   },
   {
     "ID": 7104,
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "PreLevelID": 7103,
-    "StartWeeks": 4,
     "MapDummyName": "Dummy14",
+    "ResidentCompensation": [
+      6,
+      0,
+      50
+    ],
     "MapIndex": 2
   },
   {
     "ID": 7105,
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "PreLevelID": 7104,
-    "StartWeeks": 4,
     "MapDummyName": "Dummy15",
+    "ResidentCompensation": [
+      6,
+      0,
+      50
+    ],
     "MapIndex": 2
   },
   {
     "ID": 7106,
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "PreLevelID": 7105,
-    "StartWeeks": 4,
     "MapDummyName": "Dummy16",
+    "ResidentCompensation": [
+      9,
+      0,
+      50
+    ],
     "MapIndex": 2
   },
   {
     "ID": 7107,
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "PreLevelID": 7106,
-    "StartWeeks": 4,
     "MapDummyName": "Dummy17",
+    "ResidentCompensation": [
+      9,
+      1,
+      50
+    ],
     "MapIndex": 2
   },
   {
     "ID": 7108,
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "PreLevelID": 7107,
-    "StartWeeks": 4,
     "MapDummyName": "Dummy18",
+    "ResidentCompensation": [
+      9,
+      0,
+      50
+    ],
     "MapIndex": 2
   },
   {
     "ID": 7109,
     "LevelType": "GDTribulationLevelType_NormalBattle",
     "PreLevelID": 7108,
-    "StartWeeks": 4,
     "MapDummyName": "Dummy19",
+    "ResidentCompensation": [
+      9,
+      0,
+      50
+    ],
     "MapIndex": 2
   },
   {
     "ID": 7110,
     "LevelType": "GDTribulationLevelType_ChallengeBattle",
     "PreLevelID": 7109,
-    "StartWeeks": 4,
     "MapDummyName": "Dummy20",
     "MapIndex": 2,
     "TDJourneyNameStrKey": "ST:265791"
@@ -1245,7 +1325,6 @@
     "ID": 7201,
     "LevelType": "GDTribulationLevelType_BossBattle",
     "PreLevelID": 7110,
-    "StartWeeks": 8,
     "MapDummyName": "Dummy21",
     "MapIndex": 3
   },
@@ -1253,14 +1332,12 @@
     "ID": 7202,
     "LevelType": "GDTribulationLevelType_BossBattle",
     "PreLevelID": 7110,
-    "StartWeeks": 8,
     "MapIndex": 3
   },
   {
     "ID": 7203,
     "LevelType": "GDTribulationLevelType_BossBattle",
     "PreLevelID": 7110,
-    "StartWeeks": 8,
     "MapIndex": 3
   }
 ]

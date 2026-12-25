@@ -13,10 +13,10 @@ public class GuildExpedtionGetRewardNetWork : NetWorkTaskBase
 
 	public List<BagItem> m_rewards { get; private set; }
 
-	public GuildExpedtionGetRewardNetWork(ulong _1, int _1)
+	public GuildExpedtionGetRewardNetWork(ulong p1, int p2)
 	{
-		m_activityInstanceId = _1;
-		m_bossId = _1;
+		m_activityInstanceId = p1;
+		m_bossId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -47,10 +47,10 @@ public class GuildExpedtionGetRewardNetWork : NetWorkTaskBase
 		return result;
 	}
 
-	private void OnGuildExpeditionGetRewardAck(int _1, List<BagItem> _1)
+	private void OnGuildExpeditionGetRewardAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		m_rewards = _1;
+		Result = p1;
+		m_rewards = p2;
 		OnTransactionComplete();
 	}
 }

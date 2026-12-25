@@ -42,34 +42,34 @@ public class XYSTreasureCardItemUIController : UIControllerBase
 		}
 	}
 
-	public void SetTreasureInfo(XYSTreasureItem _1)
+	public void SetTreasureInfo(XYSTreasureItem p1)
 	{
-		m_treasureItem = _1;
+		m_treasureItem = p1;
 		UpdateView();
 	}
 
-	public void SetSelectImage(bool _1)
+	public void SetSelectImage(bool p1)
 	{
-		m_selectImageObj.SetActiveSafely(_1);
+		m_selectImageObj.SetActiveSafely(p1);
 	}
 
-	public void RegisterItemClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemClickEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemClick = _1;
+		m_scrollItemCtrl.EventOnUIItemClick = p1;
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemNeedFill = _1;
+		m_scrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
-	public void SetEmptyItem(bool _1 = true)
+	public void SetEmptyItem(bool p1 = true)
 	{
 		m_treasureItem = default;
 		m_uiStateController.SetToUIStateExtra("Empty");
-		m_numTxt.SetActiveSafely(_1: false);
-		SetSelectImage(_1: false);
-		if (_1)
+		m_numTxt.SetActiveSafely(p2: false);
+		SetSelectImage(p1: false);
+		if (p1)
 		{
 			m_treasureIconBtn.OnClick.RemoveAllListeners();
 		}
@@ -98,8 +98,8 @@ public class XYSTreasureCardItemUIController : UIControllerBase
 
 	private void SetQualityImage()
 	{
-		Rarity rarity = (Rarity)(m_treasureItem.m_treasureConfig.Rarity + 1);
-		m_quailtyImage.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(UIUtility.GetItemFrame(rarity));
+		Rarity p = (Rarity)(m_treasureItem.m_treasureConfig.Rarity + 1);
+		m_quailtyImage.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(UIUtility.GetItemFrame(p));
 	}
 
 	private void SetTreasureUIState()
@@ -122,10 +122,10 @@ public class XYSTreasureCardItemUIController : UIControllerBase
 	{
 		if (m_treasureItem.m_num == 0)
 		{
-			m_numTxt.SetActiveSafely(_1: false);
+			m_numTxt.SetActiveSafely(p2: false);
 			return;
 		}
-		m_numTxt.SetActiveSafely(_1: true);
+		m_numTxt.SetActiveSafely(p2: true);
 		m_numTxt.text = m_treasureItem.m_num.ToString();
 	}
 }

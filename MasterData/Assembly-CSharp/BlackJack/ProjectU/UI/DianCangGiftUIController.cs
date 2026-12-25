@@ -33,16 +33,16 @@ public class DianCangGiftUIController : UIControllerBase
 		SetButtonClickListener("m_button", OnButtonClick);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_cardPoolId = _1;
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(_1);
+		m_cardPoolId = p1;
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024cyD(p1);
 		if (cardPoolInfo.Config.TeXuanFengLiTriggerTimes == 0 || cardPoolInfo.Config.TeXuanFengLiId == 0)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		m_stateCtrl.SetToUIStateExtra("Normal");
 		List<ItemInfo> list = new List<ItemInfo>();
 		UIUtility.AddItemInfoToListByDropGroup(cardPoolInfo.Config.TeXuanFengLiId, list);
@@ -56,15 +56,15 @@ public class DianCangGiftUIController : UIControllerBase
 		int num = 0;
 		foreach (int cardPoolId in configDataTeXuanFengLiGroupInfo.CardPoolIds)
 		{
-			CardPoolInfo cardPoolInfo2 = GameStaticVar.gamePlayer._0024axD(cardPoolId);
-			num += cardPoolInfo2._0024OKb();
+			CardPoolInfo cardPoolInfo2 = GameStaticVar.gamePlayer._0024cyD(cardPoolId);
+			num += cardPoolInfo2._0024Ulb();
 		}
-		m_leftTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SummonGiftDrawTimes), cardPoolInfo.Config.TeXuanFengLiTriggerTimes - num % cardPoolInfo.Config.TeXuanFengLiTriggerTimes));
+		m_leftTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SummonGiftDrawTimes), cardPoolInfo.Config.TeXuanFengLiTriggerTimes - num % cardPoolInfo.Config.TeXuanFengLiTriggerTimes));
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(m_cardPoolId);
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024cyD(m_cardPoolId);
 		if (cardPoolInfo != null)
 		{
 			List<ItemInfo> list = new List<ItemInfo>();

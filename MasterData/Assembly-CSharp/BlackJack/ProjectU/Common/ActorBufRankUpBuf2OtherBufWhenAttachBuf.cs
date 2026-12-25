@@ -5,26 +5,26 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufRankUpBuf2OtherBufWhenAttachBuf : ActorBufRankUpBuf2OtherBuf, IActorBufTriggerableWhenAttachBuf
 {
-	public ActorBufRankUpBuf2OtherBufWhenAttachBuf(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufRankUpBuf2OtherBufWhenAttachBuf(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public void _0024TkC(ActorBufBase _1)
+	public void _0024rlC(ActorBufBase p1)
 	{
-		List<BufCategory> list = new List<BufCategory>();
-		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024ukC());
+		List<BufCategory> p2 = new List<BufCategory>();
+		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024RlC());
 		if (configDataBufCategorySetInfo != null)
 		{
-			list = configDataBufCategorySetInfo.Categories;
+			p2 = configDataBufCategorySetInfo.Categories;
 		}
-		if (_1._0024Dl(list))
+		if (p1._0024Dl(p2))
 		{
-			_0024tkC();
+			_0024QlC();
 		}
 	}
 
-	public int _0024ukC()
+	public int _0024RlC()
 	{
 		return m_confInfo.FuncParams.get_Item(5);
 	}

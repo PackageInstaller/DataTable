@@ -6,16 +6,16 @@ public class MoziRoadScoreSkill : MoziRoadScoreBase
 {
 	public override MoziRoadScoreType scoreType => MoziRoadScoreType.Kill;
 
-	public override int GetScore(ConfigDataMoziBossScore _1, int[] _1)
+	public override int GetScore(ConfigDataMoziBossScore p1, int[] p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 0;
 		}
-		if (_1[0] <= 0)
+		if (p2[0] <= 0)
 		{
 			return 0;
 		}
-		return _1.KillScore;
+		return p1.KillScore;
 	}
 }

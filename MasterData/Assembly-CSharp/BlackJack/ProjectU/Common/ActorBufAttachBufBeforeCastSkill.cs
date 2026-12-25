@@ -16,12 +16,12 @@ public class ActorBufAttachBufBeforeCastSkill : ActorBufAttachBuf
 		}
 	}
 
-	public ActorBufAttachBufBeforeCastSkill(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAttachBufBeforeCastSkill(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override bool _0024OkC()
+	protected override bool _0024mlC()
 	{
 		if (m_confInfo.FuncParams.Count > 5)
 		{

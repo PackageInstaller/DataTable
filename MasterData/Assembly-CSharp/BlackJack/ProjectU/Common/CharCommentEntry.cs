@@ -6,37 +6,37 @@ namespace BlackJack.ProjectU.Common;
 public class CharCommentEntry
 {
 	[CompilerGenerated]
-	private ulong _0024EeA;
+	private ulong _0024WeA;
 
 	[CompilerGenerated]
-	private string _0024feA;
+	private string _0024xeA;
 
 	[CompilerGenerated]
-	private string _0024FeA;
+	private string _0024XeA;
 
 	[CompilerGenerated]
-	private string _0024geA;
+	private string _0024yeA;
 
 	[CompilerGenerated]
-	private int _0024GeA;
+	private int _0024YeA;
 
 	[CompilerGenerated]
-	private int _0024heA;
+	private int _0024zeA;
 
 	[CompilerGenerated]
-	private DateTime _0024HeA;
+	private DateTime _0024ZeA;
 
 	public ulong InstanceId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024EeA;
+			return _0024WeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EeA = value;
+			_0024WeA = value;
 		}
 	}
 
@@ -45,12 +45,12 @@ public class CharCommentEntry
 		[CompilerGenerated]
 		get
 		{
-			return _0024feA;
+			return _0024xeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024feA = value;
+			_0024xeA = value;
 		}
 	}
 
@@ -59,12 +59,12 @@ public class CharCommentEntry
 		[CompilerGenerated]
 		get
 		{
-			return _0024FeA;
+			return _0024XeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FeA = value;
+			_0024XeA = value;
 		}
 	}
 
@@ -73,12 +73,12 @@ public class CharCommentEntry
 		[CompilerGenerated]
 		get
 		{
-			return _0024geA;
+			return _0024yeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024geA = value;
+			_0024yeA = value;
 		}
 	}
 
@@ -87,12 +87,12 @@ public class CharCommentEntry
 		[CompilerGenerated]
 		get
 		{
-			return _0024GeA;
+			return _0024YeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GeA = value;
+			_0024YeA = value;
 		}
 	}
 
@@ -101,12 +101,12 @@ public class CharCommentEntry
 		[CompilerGenerated]
 		get
 		{
-			return _0024heA;
+			return _0024zeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024heA = value;
+			_0024zeA = value;
 		}
 	}
 
@@ -115,12 +115,12 @@ public class CharCommentEntry
 		[CompilerGenerated]
 		get
 		{
-			return _0024HeA;
+			return _0024ZeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HeA = value;
+			_0024ZeA = value;
 		}
 	}
 }

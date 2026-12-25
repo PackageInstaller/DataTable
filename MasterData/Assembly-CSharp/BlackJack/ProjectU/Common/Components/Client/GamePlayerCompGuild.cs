@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompGuild : GamePlayerCompGuildBase, IGamePlayerCompGuild, IGamePlayerCompGuildBase, IGamePlayerComp, IGamePlayerGuildBase, IGamePlayerGuild
 {
-	private IGuild _0024KDb;
+	private IGuild _0024ieb;
 
-	public GamePlayerCompGuild(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompGuild(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -22,59 +22,59 @@ public class GamePlayerCompGuild : GamePlayerCompGuildBase, IGamePlayerCompGuild
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
 		m_compBasicCtxBase.EventOnDailyRefresh += () =>
 		{
 		};
-		m_compBasicCtxBase.EventOnPlayerLevelUp += delegate
+		m_compBasicCtxBase.EventOnPlayerLevelUp += (int p1) =>
 		{
-			if (_0024KDb != null)
+			if (_0024ieb != null)
 			{
-				_0024KDb.ResetTalentTodayItemNextRefreshTime();
+				_0024ieb.ResetTalentTodayItemNextRefreshTime();
 			}
 		};
 		return true;
 	}
 
-	public override void _0024DUd(uint _1)
+	public override void _0024FVd(uint p1)
 	{
-		_0024mxd()?.Tick();
-		base._0024DUd(_1);
+		_0024oyd()?.Tick();
+		base._0024FVd(p1);
 	}
 
-	public IGuild _0024mxd()
+	public IGuild _0024oyd()
 	{
-		return _0024KDb;
+		return _0024ieb;
 	}
 
-	public void _0024Mxd(IGuild _1)
+	public void _0024Oyd(IGuild p1)
 	{
-		_0024KDb = _1;
+		_0024ieb = p1;
 	}
 
-	public override List<int> _0024nxd()
+	public override List<int> _0024pyd()
 	{
-		if (_0024KDb == null)
+		if (_0024ieb == null)
 		{
 			return EnumerableEmptyRefs.EmptyListInts;
 		}
-		return _0024KDb.GetInCoolingCharIds();
+		return _0024ieb.GetInCoolingCharIds();
 	}
 
-	protected void _0024cIB()
+	protected void _0024KjB()
 	{
 	}
 
-	protected void _0024CIB(int _1)
+	protected void _0024ljB(int p1)
 	{
-		if (_0024KDb != null)
+		if (_0024ieb != null)
 		{
-			_0024KDb.ResetTalentTodayItemNextRefreshTime();
+			_0024ieb.ResetTalentTodayItemNextRefreshTime();
 		}
 	}
 }

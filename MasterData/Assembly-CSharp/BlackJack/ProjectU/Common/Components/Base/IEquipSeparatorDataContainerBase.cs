@@ -5,13 +5,13 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IEquipSeparatorDataContainerBase
 {
-	IEnumerable<EquipSeparatorEntityInfo> _0024KXe();
+	IEnumerable<EquipSeparatorEntityInfo> _0024ZYe();
 
-	EquipSeparatorEntityInfo _0024lXe(EquipSeparatorType _1);
+	EquipSeparatorEntityInfo _0024aze(EquipSeparatorType p1);
 
-	bool _0024LXe(EquipSeparatorEntityInfo _1);
+	bool _0024Aze(EquipSeparatorEntityInfo p1);
 
-	void _0024mXe(EquipSeparatorType _1);
+	void _0024bze(EquipSeparatorType p1);
 
-	void _0024MXe(EquipSeparatorEntityInfo _1);
+	void _0024Bze(EquipSeparatorEntityInfo p1);
 }

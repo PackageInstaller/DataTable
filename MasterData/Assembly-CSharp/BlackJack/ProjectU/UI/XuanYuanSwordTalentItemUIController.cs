@@ -34,18 +34,18 @@ public class XuanYuanSwordTalentItemUIController : UIControllerBase
 
 	public event Action<int> EventOnButtonClick;
 
-	public void Init(Action<int> _1)
+	public void Init(Action<int> p1)
 	{
 		m_button.onClick.RemoveAllListeners();
 		m_button.onClick.AddListener(OnButtonClick);
 		EventOnButtonClick = null;
-		EventOnButtonClick += _1;
+		EventOnButtonClick += p1;
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_talentNodeId = _1;
-		ConfigDataClimbTowerTalentTreeNodeInfo configDataClimbTowerTalentTreeNodeInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTalentTreeNodeInfo(_1);
+		m_talentNodeId = p1;
+		ConfigDataClimbTowerTalentTreeNodeInfo configDataClimbTowerTalentTreeNodeInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTalentTreeNodeInfo(p1);
 		if (configDataClimbTowerTalentTreeNodeInfo == null)
 		{
 			IsAllUnlock = false;
@@ -53,32 +53,32 @@ public class XuanYuanSwordTalentItemUIController : UIControllerBase
 			return;
 		}
 		m_icon.sprite = AssetUtility.GetSprite(configDataClimbTowerTalentTreeNodeInfo.ImagePath);
-		Level = XuanYuanSwordTalentTreeUIUtil.GetTalentNodeLevel(_1);
-		bool flag = configDataClimbTowerTalentTreeNodeInfo.UsedTalentPoints > GameStaticVar.gamePlayer._0024rUd();
+		Level = XuanYuanSwordTalentTreeUIUtil.GetTalentNodeLevel(p1);
+		bool flag = configDataClimbTowerTalentTreeNodeInfo.UsedTalentPoints > GameStaticVar.gamePlayer._0024tVd();
 		bool flag2 = Level > 0;
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
+		string p2;
 		if (flag)
 		{
-			text = "Black";
+			p2 = "Black";
 		}
 		else
 		{
-			text = (flag2 ? "Light" : "Gray");
+			p2 = (flag2 ? "Light" : "Gray");
 		}
-		stateCtrl.SetToUIStateExtra(text);
+		stateCtrl.SetToUIStateExtra(p2);
 		m_text.text = $"{Level}/{configDataClimbTowerTalentTreeNodeInfo.TalentIDList.Count}";
 		IsAllUnlock = Level == configDataClimbTowerTalentTreeNodeInfo.TalentIDList.Count;
 	}
 
-	public void SetSelected(int _1)
+	public void SetSelected(int p1)
 	{
-		m_selectObj.SetActiveSafely(_1 == m_talentNodeId && m_talentNodeId != 0);
+		m_selectObj.SetActiveSafely(p1 == m_talentNodeId && m_talentNodeId != 0);
 	}
 
-	public void ShowLevelUp(int _1)
+	public void ShowLevelUp(int p1)
 	{
-		if (m_talentNodeId == _1)
+		if (m_talentNodeId == p1)
 		{
 			m_stateCtrl.SetToUIStateExtra("Active");
 		}

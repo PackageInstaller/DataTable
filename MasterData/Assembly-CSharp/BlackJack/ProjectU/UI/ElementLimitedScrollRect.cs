@@ -48,17 +48,17 @@ public class ElementLimitedScrollRect : ScrollRect
 		InitializeLimit();
 	}
 
-	public override void OnBeginDrag(PointerEventData _1)
+	public override void OnBeginDrag(PointerEventData p1)
 	{
-		base.OnBeginDrag(_1);
+		base.OnBeginDrag(p1);
 		isDragging = true;
 		isElasticScrolling = false;
 		elasticTimer = 0f;
 	}
 
-	public override void OnEndDrag(PointerEventData _1)
+	public override void OnEndDrag(PointerEventData p1)
 	{
-		base.OnEndDrag(_1);
+		base.OnEndDrag(p1);
 		isDragging = false;
 		if (verticalNormalizedPosition > maxNormalizedPosition)
 		{
@@ -120,10 +120,10 @@ public class ElementLimitedScrollRect : ScrollRect
 		}
 	}
 
-	public void SetLimitElement(RectTransform _1, float _1 = 0.5f)
+	public void SetLimitElement(RectTransform p1, float p2 = 0.5f)
 	{
-		limitElement = _1;
-		screenHeightPercentage = Mathf.Clamp01(_1);
+		limitElement = p1;
+		screenHeightPercentage = Mathf.Clamp01(p2);
 		InitializeLimit();
 	}
 

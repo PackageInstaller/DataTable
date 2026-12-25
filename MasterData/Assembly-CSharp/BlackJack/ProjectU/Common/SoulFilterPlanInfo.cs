@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class SoulFilterPlanInfo
 {
 	[CompilerGenerated]
-	private string _0024ISA;
+	private string _0024BtA;
 
 	public List<int> NameIds = new List<int>();
 
@@ -17,12 +17,12 @@ public class SoulFilterPlanInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ISA;
+			return _0024BtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ISA = value;
+			_0024BtA = value;
 		}
 	}
 }

@@ -71,13 +71,13 @@ public sealed class GDTribulationBossBattleRecordInfoReq : IMessage<GDTribulatio
 	}
 
 	[DebuggerNonUserCode]
-	public GDTribulationBossBattleRecordInfoReq(GDTribulationBossBattleRecordInfoReq _1)
+	public GDTribulationBossBattleRecordInfoReq(GDTribulationBossBattleRecordInfoReq p1)
 		: this()
 	{
-		UserId_ = _1.UserId_.Clone();
-		EntryId_ = _1.EntryId_;
-		ChallengeLevelId_ = _1.ChallengeLevelId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_.Clone();
+		EntryId_ = p1.EntryId_;
+		ChallengeLevelId_ = p1.ChallengeLevelId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class GDTribulationBossBattleRecordInfoReq : IMessage<GDTribulatio
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GDTribulationBossBattleRecordInfoReq);
+		return Equals(p1 as GDTribulationBossBattleRecordInfoReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GDTribulationBossBattleRecordInfoReq _1)
+	public bool Equals(GDTribulationBossBattleRecordInfoReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!UserId_.Equals(_1.UserId_))
+		if (!UserId_.Equals(p1.UserId_))
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (ChallengeLevelId != _1.ChallengeLevelId)
+		if (ChallengeLevelId != p1.ChallengeLevelId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class GDTribulationBossBattleRecordInfoReq : IMessage<GDTribulatio
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		UserId_.WriteTo(_1, _repeated_UserId_codec);
+		UserId_.WriteTo(p1, _repeated_UserId_codec);
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EntryId);
 		}
 		if (ChallengeLevelId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ChallengeLevelId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ChallengeLevelId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class GDTribulationBossBattleRecordInfoReq : IMessage<GDTribulatio
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GDTribulationBossBattleRecordInfoReq _1)
+	public void MergeFrom(GDTribulationBossBattleRecordInfoReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			UserId_.Add(_1.UserId_);
-			if (_1.EntryId != 0)
+			UserId_.Add(p1.UserId_);
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.ChallengeLevelId != 0)
+			if (p1.ChallengeLevelId != 0)
 			{
-				ChallengeLevelId = _1.ChallengeLevelId;
+				ChallengeLevelId = p1.ChallengeLevelId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 18u:
-				UserId_.AddEntriesFrom(_1, _repeated_UserId_codec);
+				UserId_.AddEntriesFrom(p1, _repeated_UserId_codec);
 				break;
 			case 24u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 32u:
-				ChallengeLevelId = _1.ReadInt32();
+				ChallengeLevelId = p1.ReadInt32();
 				break;
 			}
 		}

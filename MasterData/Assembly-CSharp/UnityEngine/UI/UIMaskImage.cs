@@ -5,42 +5,42 @@ namespace UnityEngine.UI;
 [AddComponentMenu("UI/UIMaskImage")]
 public class UIMaskImage : Image
 {
-	protected override void OnPopulateMesh(VertexHelper _1)
+	protected override void OnPopulateMesh(VertexHelper p1)
 	{
 		if (overrideSprite == null)
 		{
-			base.OnPopulateMesh(_1);
+			base.OnPopulateMesh(p1);
 		}
 		else if (type == Type.Simple)
 		{
-			GenerateSimpleSprite(_1, preserveAspect);
+			GenerateSimpleSprite(p1, preserveAspect);
 		}
 		else
 		{
-			base.OnPopulateMesh(_1);
+			base.OnPopulateMesh(p1);
 		}
 	}
 
-	private void GenerateSimpleSprite(VertexHelper _1, bool _1)
+	private void GenerateSimpleSprite(VertexHelper p1, bool p2)
 	{
-		Vector4 drawingDimensions = GetDrawingDimensions(_1);
+		Vector4 drawingDimensions = GetDrawingDimensions(p2);
 		Vector4 vector = ((overrideSprite != null) ? DataUtility.GetOuterUV(overrideSprite) : Vector4.zero);
 		Color color = this.color;
-		_1.Clear();
-		_1.AddVert(new Vector3(drawingDimensions.x, drawingDimensions.y), color, new Vector2(vector.x, vector.y), new Vector2(0f, 0f), Vector3.zero, Vector4.zero);
-		_1.AddVert(new Vector3(drawingDimensions.x, drawingDimensions.w), color, new Vector2(vector.x, vector.w), new Vector2(0f, 1f), Vector3.zero, Vector4.zero);
-		_1.AddVert(new Vector3(drawingDimensions.z, drawingDimensions.w), color, new Vector2(vector.z, vector.w), new Vector2(1f, 1f), Vector3.zero, Vector4.zero);
-		_1.AddVert(new Vector3(drawingDimensions.z, drawingDimensions.y), color, new Vector2(vector.z, vector.y), new Vector2(1f, 0f), Vector3.zero, Vector4.zero);
-		_1.AddTriangle(0, 1, 2);
-		_1.AddTriangle(2, 3, 0);
+		p1.Clear();
+		p1.AddVert(new Vector3(drawingDimensions.x, drawingDimensions.y), color, new Vector2(vector.x, vector.y), new Vector2(0f, 0f), Vector3.zero, Vector4.zero);
+		p1.AddVert(new Vector3(drawingDimensions.x, drawingDimensions.w), color, new Vector2(vector.x, vector.w), new Vector2(0f, 1f), Vector3.zero, Vector4.zero);
+		p1.AddVert(new Vector3(drawingDimensions.z, drawingDimensions.w), color, new Vector2(vector.z, vector.w), new Vector2(1f, 1f), Vector3.zero, Vector4.zero);
+		p1.AddVert(new Vector3(drawingDimensions.z, drawingDimensions.y), color, new Vector2(vector.z, vector.y), new Vector2(1f, 0f), Vector3.zero, Vector4.zero);
+		p1.AddTriangle(0, 1, 2);
+		p1.AddTriangle(2, 3, 0);
 	}
 
-	private new Vector4 GetDrawingDimensions(bool _1)
+	private new Vector4 GetDrawingDimensions(bool p1)
 	{
 		Vector2 vector = ((overrideSprite == null) ? Vector2.zero : new Vector2(overrideSprite.rect.width, overrideSprite.rect.height));
 		Rect pixelAdjustedRect = GetPixelAdjustedRect();
 		Vector4 vector2 = new Vector4(0f, 0f, 1f, 1f);
-		if (_1 && vector.sqrMagnitude > 0f)
+		if (p1 && vector.sqrMagnitude > 0f)
 		{
 			Vector4 vector3 = ((overrideSprite == null) ? Vector4.zero : DataUtility.GetPadding(overrideSprite));
 			int num = Mathf.RoundToInt(vector.x);

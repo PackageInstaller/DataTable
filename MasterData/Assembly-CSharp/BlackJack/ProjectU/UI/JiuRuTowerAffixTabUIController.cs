@@ -34,12 +34,12 @@ public class JiuRuTowerAffixTabUIController : UIControllerBase
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1, JiuruTowerType _1)
+	public void UpdateItem(int p1, JiuruTowerType p2)
 	{
-		AffixId = _1;
-		ConfigDataJiuruAffixInfo configDataJiuruAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuruAffixInfo(_1);
-		m_nameText.text = ConfigDataUtils._0024MGb(configDataJiuruAffixInfo.NameStrKey);
-		string text = ((configDataJiuruAffixInfo.EffectType != JiuruAffixEffectType.JiuruAffixEffectType_Property) ? "Common" : (_1 switch
+		AffixId = p1;
+		ConfigDataJiuruAffixInfo configDataJiuruAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuruAffixInfo(p1);
+		m_nameText.text = ConfigDataUtils._0024Shb(configDataJiuruAffixInfo.NameStrKey);
+		string p3 = ((configDataJiuruAffixInfo.EffectType != JiuruAffixEffectType.JiuruAffixEffectType_Property) ? "Common" : (p2 switch
 		{
 			JiuruTowerType.JiuruTowerType_Light => "Light", 
 			JiuruTowerType.JiuruTowerType_Shadow => "Dark", 
@@ -48,14 +48,14 @@ public class JiuRuTowerAffixTabUIController : UIControllerBase
 			JiuruTowerType.JiuruTowerType_Ice => "Ice", 
 			_ => "Common", 
 		}));
-		m_stateCtrl.SetToUIStateExtra(text);
+		m_stateCtrl.SetToUIStateExtra(p3);
 	}
 
-	public void UpdateCompanionItem(int _1)
+	public void UpdateCompanionItem(int p1)
 	{
-		AffixId = _1;
-		ConfigDataJiuruCompanionAffixInfo configDataJiuruCompanionAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionAffixInfo(_1);
-		m_nameText.text = ConfigDataUtils._0024MGb(configDataJiuruCompanionAffixInfo.NameStrKey);
+		AffixId = p1;
+		ConfigDataJiuruCompanionAffixInfo configDataJiuruCompanionAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuruCompanionAffixInfo(p1);
+		m_nameText.text = ConfigDataUtils._0024Shb(configDataJiuruCompanionAffixInfo.NameStrKey);
 		string text = null;
 		text = configDataJiuruCompanionAffixInfo.EnterType switch
 		{
@@ -70,12 +70,12 @@ public class JiuRuTowerAffixTabUIController : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra(text);
 	}
 
-	public void UpdateJiuRuPro(int _1, string _1)
+	public void UpdateJiuRuPro(int p1, string p2)
 	{
-		AffixId = _1;
-		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
+		AffixId = p1;
+		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p1);
 		m_nameText.SetTextSafely(configDataBattleAssistInfo.AssistName);
-		m_stateCtrl.SetToUIStateExtra(_1);
+		m_stateCtrl.SetToUIStateExtra(p2);
 	}
 
 	private void OnButtonClick()

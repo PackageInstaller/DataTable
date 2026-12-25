@@ -88,14 +88,14 @@ public sealed class ProXiyouGameRecordSaveInfo : IMessage<ProXiyouGameRecordSave
 	}
 
 	[DebuggerNonUserCode]
-	public ProXiyouGameRecordSaveInfo(ProXiyouGameRecordSaveInfo _1)
+	public ProXiyouGameRecordSaveInfo(ProXiyouGameRecordSaveInfo p1)
 		: this()
 	{
-		DifficultyConfId_ = _1.DifficultyConfId_;
-		GameConfId_ = _1.GameConfId_;
-		CardGroup_ = ((_1.CardGroup_ != null) ? _1.CardGroup_.Clone() : null);
-		RelicInfos_ = _1.RelicInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		DifficultyConfId_ = p1.DifficultyConfId_;
+		GameConfId_ = p1.GameConfId_;
+		CardGroup_ = ((p1.CardGroup_ != null) ? p1.CardGroup_.Clone() : null);
+		RelicInfos_ = p1.RelicInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProXiyouGameRecordSaveInfo : IMessage<ProXiyouGameRecordSave
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProXiyouGameRecordSaveInfo);
+		return Equals(p1 as ProXiyouGameRecordSaveInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProXiyouGameRecordSaveInfo _1)
+	public bool Equals(ProXiyouGameRecordSaveInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (DifficultyConfId != _1.DifficultyConfId)
+		if (DifficultyConfId != p1.DifficultyConfId)
 		{
 			return false;
 		}
-		if (GameConfId != _1.GameConfId)
+		if (GameConfId != p1.GameConfId)
 		{
 			return false;
 		}
-		if (!object.Equals(CardGroup, _1.CardGroup))
+		if (!object.Equals(CardGroup, p1.CardGroup))
 		{
 			return false;
 		}
-		if (!RelicInfos_.Equals(_1.RelicInfos_))
+		if (!RelicInfos_.Equals(p1.RelicInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProXiyouGameRecordSaveInfo : IMessage<ProXiyouGameRecordSave
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (DifficultyConfId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(DifficultyConfId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(DifficultyConfId);
 		}
 		if (GameConfId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(GameConfId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(GameConfId);
 		}
 		if (CardGroup_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(CardGroup);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(CardGroup);
 		}
-		RelicInfos_.WriteTo(_1, _repeated_RelicInfos_codec);
+		RelicInfos_.WriteTo(p1, _repeated_RelicInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,58 +220,58 @@ public sealed class ProXiyouGameRecordSaveInfo : IMessage<ProXiyouGameRecordSave
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProXiyouGameRecordSaveInfo _1)
+	public void MergeFrom(ProXiyouGameRecordSaveInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.DifficultyConfId != 0)
+		if (p1.DifficultyConfId != 0)
 		{
-			DifficultyConfId = _1.DifficultyConfId;
+			DifficultyConfId = p1.DifficultyConfId;
 		}
-		if (_1.GameConfId != 0)
+		if (p1.GameConfId != 0)
 		{
-			GameConfId = _1.GameConfId;
+			GameConfId = p1.GameConfId;
 		}
-		if (_1.CardGroup_ != null)
+		if (p1.CardGroup_ != null)
 		{
 			if (CardGroup_ == null)
 			{
 				CardGroup_ = new ProSouShenCardGroupInfo();
 			}
-			CardGroup.MergeFrom(_1.CardGroup);
+			CardGroup.MergeFrom(p1.CardGroup);
 		}
-		RelicInfos_.Add(_1.RelicInfos_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		RelicInfos_.Add(p1.RelicInfos_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				DifficultyConfId = _1.ReadInt32();
+				DifficultyConfId = p1.ReadInt32();
 				break;
 			case 16u:
-				GameConfId = _1.ReadInt32();
+				GameConfId = p1.ReadInt32();
 				break;
 			case 26u:
 				if (CardGroup_ == null)
 				{
 					CardGroup_ = new ProSouShenCardGroupInfo();
 				}
-				_1.ReadMessage(CardGroup_);
+				p1.ReadMessage(CardGroup_);
 				break;
 			case 34u:
-				RelicInfos_.AddEntriesFrom(_1, _repeated_RelicInfos_codec);
+				RelicInfos_.AddEntriesFrom(p1, _repeated_RelicInfos_codec);
 				break;
 			}
 		}

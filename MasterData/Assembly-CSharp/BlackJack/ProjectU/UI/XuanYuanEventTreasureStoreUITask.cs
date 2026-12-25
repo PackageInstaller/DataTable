@@ -10,7 +10,7 @@ using ProjectU.LogicComp.Comp.Base.ClimbTower;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XuanYuanEventTreasureStoreUITask(string _1) : UITask("XuanYuanEventTreasureStoreUITask")
+public class XuanYuanEventTreasureStoreUITask(string p1) : UITask("XuanYuanEventTreasureStoreUITask")
 {
 	private XuanYuanEventTreasureStoreUIController m_mainCtrl;
 
@@ -43,12 +43,12 @@ public class XuanYuanEventTreasureStoreUITask(string _1) : UITask("XuanYuanEvent
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrls;
 
-	public static void StartTask(int _1, int _1, int _1)
+	public static void StartTask(int p1, int p2, int p3)
 	{
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, "XuanYuanEventTreasureStoreUITask");
-		uIIntentReturnable.SetParam("towerid", _1);
-		uIIntentReturnable.SetParam("eventid", _1);
-		uIIntentReturnable.SetParam("storeid", _1);
+		uIIntentReturnable.SetParam("towerid", p1);
+		uIIntentReturnable.SetParam("eventid", p2);
+		uIIntentReturnable.SetParam("storeid", p3);
 		UIManager.Instance.StartUITask(uIIntentReturnable);
 	}
 
@@ -77,7 +77,7 @@ public class XuanYuanEventTreasureStoreUITask(string _1) : UITask("XuanYuanEvent
 		int structParam2 = obj.GetStructParam<int>("towerid");
 		int structParam3 = obj.GetStructParam<int>("eventid");
 		ConfigDataClimbTowerTreasureCardStoreEventInfo configDataClimbTowerTreasureCardStoreEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardStoreEventInfo(structParam);
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(structParam2) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024GpD(structParam2) : null);
 		ClimbTowerEventInfo currEventInfo = climbTowerGame.GetCurrEventInfo();
 		m_treasureItemIds.Clear();
 		if (climbTowerGame == null || configDataClimbTowerTreasureCardStoreEventInfo == null || currEventInfo == null)
@@ -89,7 +89,7 @@ public class XuanYuanEventTreasureStoreUITask(string _1) : UITask("XuanYuanEvent
 		m_mainCtrl.UpdateItems(structParam2, structParam3, m_treasureItemIds);
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		CloseTask();
 		UIIntentReturnable obj = m_currIntent as UIIntentReturnable;
@@ -98,22 +98,22 @@ public class XuanYuanEventTreasureStoreUITask(string _1) : UITask("XuanYuanEvent
 		XuanYuanSwordTowerEvents.SendCommonWaypointEventReq(structParam, structParam2);
 	}
 
-	private void OnEventBuyTreasure(int _1)
+	private void OnEventBuyTreasure(int p1)
 	{
 		UIIntentReturnable obj = m_currIntent as UIIntentReturnable;
 		int structParam = obj.GetStructParam<int>("towerid");
 		int structParam2 = obj.GetStructParam<int>("eventid");
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			int _2 = 0;
-			if (!projectUPlayerContext.GamePlayer._0024koD(structParam, structParam2, _1, out _2))
+			int p2 = 0;
+			if (!projectUPlayerContext.GamePlayer._0024mpD(structParam, structParam2, p1, out p2))
 			{
-				CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
-				Debug.Log($"buyTreasureFail {structParam},{structParam2},{_1},{_2}");
+				CommonUtility.ShowErroCodesStringInfoAndSpecial(p2);
+				Debug.Log($"buyTreasureFail {structParam},{structParam2},{p1},{p2}");
 			}
 			else
 			{
-				ClimbTowerBuyTreasureCardReqNetTask climbTowerBuyTreasureCardReqNetTask = new ClimbTowerBuyTreasureCardReqNetTask(structParam, structParam2, _1);
+				ClimbTowerBuyTreasureCardReqNetTask climbTowerBuyTreasureCardReqNetTask = new ClimbTowerBuyTreasureCardReqNetTask(structParam, structParam2, p1);
 				climbTowerBuyTreasureCardReqNetTask.EventOnStop += OnBuyTreasureCardReqAck;
 				climbTowerBuyTreasureCardReqNetTask.Start();
 			}
@@ -123,19 +123,19 @@ public class XuanYuanEventTreasureStoreUITask(string _1) : UITask("XuanYuanEvent
 	private void CloseTask()
 	{
 		m_tmpProcess = m_mainCtrl.CreateUIProcess();
-		PlayUIProcess(m_tmpProcess, _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_tmpProcess, p2: true, (UIProcess p1, bool p2) =>
 		{
 			m_tmpProcess = null;
-			if (flag)
+			if (p2)
 			{
 				Pause();
 			}
 		});
 	}
 
-	private void OnBuyTreasureCardReqAck(Task _1)
+	private void OnBuyTreasureCardReqAck(Task p1)
 	{
-		ClimbTowerBuyTreasureCardReqNetTask climbTowerBuyTreasureCardReqNetTask = _1 as ClimbTowerBuyTreasureCardReqNetTask;
+		ClimbTowerBuyTreasureCardReqNetTask climbTowerBuyTreasureCardReqNetTask = p1 as ClimbTowerBuyTreasureCardReqNetTask;
 		if (climbTowerBuyTreasureCardReqNetTask.Result == 0)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_RechargePaySuccess);

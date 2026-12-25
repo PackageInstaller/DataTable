@@ -12,24 +12,24 @@ public class BattleCtriditionalStyleWarningUICtrl : UIControllerBase
 	[AutoBind("./Detail/TitleText/TextShu", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_numberTxt;
 
-	public UIProcess CreateUIProcess(bool _1, bool _1 = false)
+	public UIProcess CreateUIProcess(bool p1, bool p2 = false)
 	{
 		CommonUIStateController mainStateCtrl = m_mainStateCtrl;
-		string text;
-		if (_1)
+		string p3;
+		if (p1)
 		{
-			text = (_1 ? "Show2" : "Show1");
+			p3 = (p2 ? "Show2" : "Show1");
 		}
 		else
 		{
-			text = "Close";
+			p3 = "Close";
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(mainStateCtrl, text);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(mainStateCtrl, p3);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_numberTxt.SetTextSafely(_1);
+		m_numberTxt.SetTextSafely(p1);
 	}
 }

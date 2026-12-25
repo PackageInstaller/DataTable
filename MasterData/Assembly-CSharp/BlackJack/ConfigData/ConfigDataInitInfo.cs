@@ -165,19 +165,19 @@ public sealed class ConfigDataInitInfo : IMessage<ConfigDataInitInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataInitInfo(ConfigDataInitInfo _1)
+	public ConfigDataInitInfo(ConfigDataInitInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CharacterIds_ = _1.CharacterIds_.Clone();
-		Gold_ = _1.Gold_;
-		Crystal_ = _1.Crystal_;
-		StartWorld_ = _1.StartWorld_;
-		StartWayPointEventId_ = _1.StartWayPointEventId_;
-		StartXiJianWayPointEventId_ = _1.StartXiJianWayPointEventId_;
-		Items_ = _1.Items_.Clone();
-		ArenaTicket_ = _1.ArenaTicket_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CharacterIds_ = p1.CharacterIds_.Clone();
+		Gold_ = p1.Gold_;
+		Crystal_ = p1.Crystal_;
+		StartWorld_ = p1.StartWorld_;
+		StartWayPointEventId_ = p1.StartWayPointEventId_;
+		StartXiJianWayPointEventId_ = p1.StartXiJianWayPointEventId_;
+		Items_ = p1.Items_.Clone();
+		ArenaTicket_ = p1.ArenaTicket_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -187,59 +187,59 @@ public sealed class ConfigDataInitInfo : IMessage<ConfigDataInitInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataInitInfo);
+		return Equals(p1 as ConfigDataInitInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataInitInfo _1)
+	public bool Equals(ConfigDataInitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!CharacterIds_.Equals(_1.CharacterIds_))
+		if (!CharacterIds_.Equals(p1.CharacterIds_))
 		{
 			return false;
 		}
-		if (Gold != _1.Gold)
+		if (Gold != p1.Gold)
 		{
 			return false;
 		}
-		if (Crystal != _1.Crystal)
+		if (Crystal != p1.Crystal)
 		{
 			return false;
 		}
-		if (StartWorld != _1.StartWorld)
+		if (StartWorld != p1.StartWorld)
 		{
 			return false;
 		}
-		if (StartWayPointEventId != _1.StartWayPointEventId)
+		if (StartWayPointEventId != p1.StartWayPointEventId)
 		{
 			return false;
 		}
-		if (StartXiJianWayPointEventId != _1.StartXiJianWayPointEventId)
+		if (StartXiJianWayPointEventId != p1.StartXiJianWayPointEventId)
 		{
 			return false;
 		}
-		if (!Items_.Equals(_1.Items_))
+		if (!Items_.Equals(p1.Items_))
 		{
 			return false;
 		}
-		if (ArenaTicket != _1.ArenaTicket)
+		if (ArenaTicket != p1.ArenaTicket)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -290,48 +290,48 @@ public sealed class ConfigDataInitInfo : IMessage<ConfigDataInitInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		CharacterIds_.WriteTo(_1, _repeated_CharacterIds_codec);
+		CharacterIds_.WriteTo(p1, _repeated_CharacterIds_codec);
 		if (Gold != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Gold);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Gold);
 		}
 		if (Crystal != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Crystal);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Crystal);
 		}
 		if (StartWorld != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(StartWorld);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(StartWorld);
 		}
 		if (StartWayPointEventId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(StartWayPointEventId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(StartWayPointEventId);
 		}
 		if (StartXiJianWayPointEventId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(StartXiJianWayPointEventId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(StartXiJianWayPointEventId);
 		}
-		Items_.WriteTo(_1, _repeated_Items_codec);
+		Items_.WriteTo(p1, _repeated_Items_codec);
 		if (ArenaTicket != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(ArenaTicket);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(ArenaTicket);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,20 +377,20 @@ public sealed class ConfigDataInitInfo : IMessage<ConfigDataInitInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataInitInfo _1)
+	public void MergeFrom(ConfigDataInitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (CharacterIds_ == CommonFields.DefaultInts)
 		{
 			CharacterIds_ = CommonFields.TempInts;
-			CharacterIds_.Add(_1.CharacterIds_);
+			CharacterIds_.Add(p1.CharacterIds_);
 			if (CharacterIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -402,32 +402,32 @@ public sealed class ConfigDataInitInfo : IMessage<ConfigDataInitInfo>, IMessage,
 		}
 		else
 		{
-			CharacterIds_.Add(_1.CharacterIds_);
+			CharacterIds_.Add(p1.CharacterIds_);
 		}
-		if (_1.Gold != 0)
+		if (p1.Gold != 0)
 		{
-			Gold = _1.Gold;
+			Gold = p1.Gold;
 		}
-		if (_1.Crystal != 0)
+		if (p1.Crystal != 0)
 		{
-			Crystal = _1.Crystal;
+			Crystal = p1.Crystal;
 		}
-		if (_1.StartWorld != 0)
+		if (p1.StartWorld != 0)
 		{
-			StartWorld = _1.StartWorld;
+			StartWorld = p1.StartWorld;
 		}
-		if (_1.StartWayPointEventId != 0)
+		if (p1.StartWayPointEventId != 0)
 		{
-			StartWayPointEventId = _1.StartWayPointEventId;
+			StartWayPointEventId = p1.StartWayPointEventId;
 		}
-		if (_1.StartXiJianWayPointEventId != 0)
+		if (p1.StartXiJianWayPointEventId != 0)
 		{
-			StartXiJianWayPointEventId = _1.StartXiJianWayPointEventId;
+			StartXiJianWayPointEventId = p1.StartXiJianWayPointEventId;
 		}
 		if (Items_ == CommonFields.DefaultItemInfos)
 		{
 			Items_ = CommonFields.TempItemInfos;
-			Items_.Add(_1.Items_);
+			Items_.Add(p1.Items_);
 			if (Items_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -439,35 +439,35 @@ public sealed class ConfigDataInitInfo : IMessage<ConfigDataInitInfo>, IMessage,
 		}
 		else
 		{
-			Items_.Add(_1.Items_);
+			Items_.Add(p1.Items_);
 		}
-		if (_1.ArenaTicket != 0)
+		if (p1.ArenaTicket != 0)
 		{
-			ArenaTicket = _1.ArenaTicket;
+			ArenaTicket = p1.ArenaTicket;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (CharacterIds_ == CommonFields.DefaultInts)
 				{
 					CharacterIds_ = CommonFields.TempInts;
-					CharacterIds_.AddEntriesFrom(_1, _repeated_CharacterIds_codec);
+					CharacterIds_.AddEntriesFrom(p1, _repeated_CharacterIds_codec);
 					if (CharacterIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -479,29 +479,29 @@ public sealed class ConfigDataInitInfo : IMessage<ConfigDataInitInfo>, IMessage,
 				}
 				else
 				{
-					CharacterIds_.AddEntriesFrom(_1, _repeated_CharacterIds_codec);
+					CharacterIds_.AddEntriesFrom(p1, _repeated_CharacterIds_codec);
 				}
 				break;
 			case 32u:
-				Gold = _1.ReadInt32();
+				Gold = p1.ReadInt32();
 				break;
 			case 40u:
-				Crystal = _1.ReadInt32();
+				Crystal = p1.ReadInt32();
 				break;
 			case 48u:
-				StartWorld = _1.ReadInt32();
+				StartWorld = p1.ReadInt32();
 				break;
 			case 56u:
-				StartWayPointEventId = _1.ReadInt32();
+				StartWayPointEventId = p1.ReadInt32();
 				break;
 			case 64u:
-				StartXiJianWayPointEventId = _1.ReadInt32();
+				StartXiJianWayPointEventId = p1.ReadInt32();
 				break;
 			case 74u:
 				if (Items_ == CommonFields.DefaultItemInfos)
 				{
 					Items_ = CommonFields.TempItemInfos;
-					Items_.AddEntriesFrom(_1, _repeated_Items_codec);
+					Items_.AddEntriesFrom(p1, _repeated_Items_codec);
 					if (Items_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -513,11 +513,11 @@ public sealed class ConfigDataInitInfo : IMessage<ConfigDataInitInfo>, IMessage,
 				}
 				else
 				{
-					Items_.AddEntriesFrom(_1, _repeated_Items_codec);
+					Items_.AddEntriesFrom(p1, _repeated_Items_codec);
 				}
 				break;
 			case 80u:
-				ArenaTicket = _1.ReadInt32();
+				ArenaTicket = p1.ReadInt32();
 				break;
 			}
 		}

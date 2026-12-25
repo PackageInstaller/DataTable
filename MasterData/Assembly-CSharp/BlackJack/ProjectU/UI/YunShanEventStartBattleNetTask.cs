@@ -4,9 +4,9 @@ public class YunShanEventStartBattleNetTask : NetWorkTaskBase
 {
 	private int m_eventId;
 
-	public YunShanEventStartBattleNetTask(int _1)
+	public YunShanEventStartBattleNetTask(int p1)
 	{
-		m_eventId = _1;
+		m_eventId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -26,11 +26,11 @@ public class YunShanEventStartBattleNetTask : NetWorkTaskBase
 		m_playerContext.EventOnYunShanEventBattleStartAck -= OnBattleStartAck;
 	}
 
-	private void OnBattleStartAck(int _1, int _1)
+	private void OnBattleStartAck(int p1, int p2)
 	{
-		if (m_eventId == _1)
+		if (m_eventId == p2)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

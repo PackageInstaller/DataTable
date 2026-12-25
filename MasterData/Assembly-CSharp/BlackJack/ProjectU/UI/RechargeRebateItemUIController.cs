@@ -45,24 +45,24 @@ public class RechargeRebateItemUIController : UIControllerBase
 		m_rewardPreviewBtn.AddClickListener(OnPreviewBtnClick);
 	}
 
-	public void FillInfo(int _1, string _1)
+	public void FillInfo(int p1, string p2)
 	{
-		DropId = _1;
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out var _2);
+		DropId = p1;
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1, out var p3);
 		m_itemCtrl = m_rewardDummy.GetComponentInChildren<CommonItemIconUIController>();
-		if (m_itemCtrl == null && _2 != null && _2.Count > 0)
+		if (m_itemCtrl == null && p3 != null && p3.Count > 0)
 		{
-			m_itemCtrl = CommonItemIconUIController.CreateItemIcon(m_rewardDummy, _2.get_Item(0));
+			m_itemCtrl = CommonItemIconUIController.CreateItemIcon(m_rewardDummy, p3.get_Item(0));
 			m_itemCtrl.Init();
-			m_itemCtrl.CustomData = _1;
+			m_itemCtrl.CustomData = p1;
 			m_itemCtrl.RegisterItemClickEvent(OnItemClicked);
 		}
-		m_rewardTitleText.SetTextSafely(_1);
+		m_rewardTitleText.SetTextSafely(p2);
 	}
 
-	public void UpdateSelectedState(bool _1, bool _1 = true)
+	public void UpdateSelectedState(bool p1, bool p2 = true)
 	{
-		CanSelect = _1;
+		CanSelect = p2;
 		if (!(m_itemCtrl == null))
 		{
 			if (!CanSelect)
@@ -73,7 +73,7 @@ public class RechargeRebateItemUIController : UIControllerBase
 			{
 				m_itemCtrl.ShowNorState();
 			}
-			m_itemCtrl.ShowFrame(CanSelect & _1);
+			m_itemCtrl.ShowFrame(CanSelect & p1);
 		}
 	}
 
@@ -85,7 +85,7 @@ public class RechargeRebateItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemClicked(UIControllerBase _1)
+	private void OnItemClicked(UIControllerBase p1)
 	{
 		ActionOnRewardSelect?.Invoke(this);
 	}

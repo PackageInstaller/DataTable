@@ -109,11 +109,11 @@ public class SpriteText : MaskableGraphic
 		float num4 = mainTexture.height;
 		for (int i = 0; i < m_text.Length; i++)
 		{
-			if (!m_font.TryGetCharactorInfo(m_text.get_Chars(i), out var ))
+			if (!m_font.TryGetCharactorInfo(m_text.get_Chars(i), out var p))
 			{
 				continue;
 			}
-			Rect textureRect = .sprite.textureRect;
+			Rect textureRect = p.sprite.textureRect;
 			Vector2 vector = new Vector2(textureRect.xMax / num3, textureRect.yMax / num4);
 			Vector2 vector2 = new Vector2(textureRect.xMin / num3, textureRect.yMin / num4);
 			Vector2 vector3 = new Vector2(vector2.x, vector.y);
@@ -133,8 +133,8 @@ public class SpriteText : MaskableGraphic
 				m_tempList.Clear();
 			}
 			Vector2 vector5 = new Vector2(zero.x + num5 / 2f, zero.y - num2 / 2f);
-			float y = vector5.y + (0.5f + .offsetY) * num6;
-			float y2 = vector5.y - (0.5f + .offsetY) * num6;
+			float y = vector5.y + (0.5f + p.offsetY) * num6;
+			float y2 = vector5.y - (0.5f + p.offsetY) * num6;
 			float x = vector5.x - 0.5f * num5;
 			float x2 = vector5.x + 0.5f * num5;
 			UIVertex item = new UIVertex
@@ -208,14 +208,14 @@ public class SpriteText : MaskableGraphic
 		return zero;
 	}
 
-	protected override void OnPopulateMesh(VertexHelper _1)
+	protected override void OnPopulateMesh(VertexHelper p1)
 	{
 		if (m_font == null || m_font.matertial == null)
 		{
 			return;
 		}
 		UpdatePreferedSize();
-		_1.Clear();
+		p1.Clear();
 		int num = 0;
 		Vector3 offset = GetOffset();
 		for (int i = 0; i < m_vList.Count; i++)
@@ -225,7 +225,7 @@ public class SpriteText : MaskableGraphic
 			m_tempVerts[i % 4] = uIVertex;
 			if (i % 4 == 3)
 			{
-				_1.AddUIVertexQuad(m_tempVerts);
+				p1.AddUIVertexQuad(m_tempVerts);
 				num++;
 				if (num == m_showCount)
 				{

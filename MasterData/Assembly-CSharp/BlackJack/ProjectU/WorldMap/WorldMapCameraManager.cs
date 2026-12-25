@@ -29,17 +29,17 @@ public class WorldMapCameraManager : MonoSingleton<WorldMapCameraManager>
 
 	public bool IsInit => m_isInit;
 
-	public bool Initialize(GameObject _1, ConfigDataWorldMapInfo _1 = null, GameObject _1 = null)
+	public bool Initialize(GameObject p1, ConfigDataWorldMapInfo p2 = null, GameObject p3 = null)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		m_root = _1;
+		m_root = p1;
 		m_baseCameraRoot = m_root.FindChild("BaseCameraRoot").transform;
-		m_mapSceneRoot = _1;
+		m_mapSceneRoot = p3;
 		m_worldMapMapCamera = new WorldMapCamera(m_baseCameraRoot.gameObject);
-		m_worldMapMapCamera.Initialize(_1);
+		m_worldMapMapCamera.Initialize(p2);
 		m_worldMapMapCamera.Enable();
 		m_mainCamera = GetMainCamera();
 		if (m_mainCamera != null)
@@ -78,9 +78,9 @@ public class WorldMapCameraManager : MonoSingleton<WorldMapCameraManager>
 		}
 	}
 
-	public void LockCamera(bool _1)
+	public void LockCamera(bool p1)
 	{
-		m_worldMapMapCamera.ProcessLock4TouchMove(TouchLockType.Worldmap, _1);
+		m_worldMapMapCamera.ProcessLock4TouchMove(TouchLockType.Worldmap, p1);
 	}
 
 	public Camera GetMainCamera()
@@ -92,24 +92,24 @@ public class WorldMapCameraManager : MonoSingleton<WorldMapCameraManager>
 		return null;
 	}
 
-	public void SetCameraLookAtPos(Vector3 _1, Action _1 = null, bool _1 = false)
+	public void SetCameraLookAtPos(Vector3 p1, Action p2 = null, bool p3 = false)
 	{
-		m_worldMapMapCamera.SetCameraPosition(_1, 0f, _1, _1);
+		m_worldMapMapCamera.SetCameraPosition(p1, 0f, p3, p2);
 	}
 
-	public void SetFollowActor(Transform _1)
+	public void SetFollowActor(Transform p1)
 	{
 		if (WorldMapCamera != null)
 		{
-			WorldMapCamera.SetFollowActorMode(_1, (_1 != null) ? CameraFollowMode.Follow : CameraFollowMode.Default);
+			WorldMapCamera.SetFollowActorMode(p1, (p1 != null) ? CameraFollowMode.Follow : CameraFollowMode.Default);
 		}
 	}
 
-	public float GetCameraDis(Vector3 _1)
+	public float GetCameraDis(Vector3 p1)
 	{
 		if (WorldMapCamera != null)
 		{
-			return WorldMapCamera.GetCameraDis(_1);
+			return WorldMapCamera.GetCameraDis(p1);
 		}
 		return 0f;
 	}

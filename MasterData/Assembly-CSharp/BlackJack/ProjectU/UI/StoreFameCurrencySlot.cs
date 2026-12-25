@@ -16,14 +16,14 @@ public class StoreFameCurrencySlot : UIControllerBase, IPointerClickHandler, IEv
 
 	public void Show()
 	{
-		this.SetActiveSafely(_1: true);
+		this.SetActiveSafely(p2: true);
 		Refresh();
 	}
 
 	public void Refresh()
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		HomeBuilding homeBuilding = gamePlayer._0024zAe<HomeBuilding>(HomeBuildingType.HomeBuildingType_Prestige);
+		HomeBuilding homeBuilding = gamePlayer._0024bce<HomeBuilding>(HomeBuildingType.HomeBuildingType_Prestige);
 		int num = 0;
 		if (homeBuilding != null)
 		{
@@ -36,11 +36,11 @@ public class StoreFameCurrencySlot : UIControllerBase, IPointerClickHandler, IEv
 				}
 			}
 		}
-		int num2 = (int)gamePlayer._0024GJD(CurrencyType.CurrencyType_OldWorldCoin2);
+		int num2 = (int)gamePlayer._0024IKD(CurrencyType.CurrencyType_OldWorldCoin2);
 		m_txtValue.text = $"{num2}/{ConfigDataCurrencyInfo.Type2Data.get_Item(CurrencyType.CurrencyType_OldWorldCoin2).GotMaxDaily + num}";
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		ItemGetApproachUITask.StartFromCurrency(ItemType.ItemType_Currency, 34, null);
 	}

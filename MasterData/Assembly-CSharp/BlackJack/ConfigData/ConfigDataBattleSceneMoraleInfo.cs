@@ -197,20 +197,20 @@ public sealed class ConfigDataBattleSceneMoraleInfo : IMessage<ConfigDataBattleS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleSceneMoraleInfo(ConfigDataBattleSceneMoraleInfo _1)
+	public ConfigDataBattleSceneMoraleInfo(ConfigDataBattleSceneMoraleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		IsFirstConfig_ = _1.IsFirstConfig_;
-		MoraleType_ = _1.MoraleType_;
-		InitPoint_ = _1.InitPoint_;
-		MinPoint_ = _1.MinPoint_;
-		MaxPoint_ = _1.MaxPoint_;
-		TurnStartAddPoint_ = _1.TurnStartAddPoint_;
-		TurnEndAddPoint_ = _1.TurnEndAddPoint_;
-		EffectInfo_ = _1.EffectInfo_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		IsFirstConfig_ = p1.IsFirstConfig_;
+		MoraleType_ = p1.MoraleType_;
+		InitPoint_ = p1.InitPoint_;
+		MinPoint_ = p1.MinPoint_;
+		MaxPoint_ = p1.MaxPoint_;
+		TurnStartAddPoint_ = p1.TurnStartAddPoint_;
+		TurnEndAddPoint_ = p1.TurnEndAddPoint_;
+		EffectInfo_ = p1.EffectInfo_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -220,63 +220,63 @@ public sealed class ConfigDataBattleSceneMoraleInfo : IMessage<ConfigDataBattleS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleSceneMoraleInfo);
+		return Equals(p1 as ConfigDataBattleSceneMoraleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleSceneMoraleInfo _1)
+	public bool Equals(ConfigDataBattleSceneMoraleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (IsFirstConfig != _1.IsFirstConfig)
+		if (IsFirstConfig != p1.IsFirstConfig)
 		{
 			return false;
 		}
-		if (MoraleType != _1.MoraleType)
+		if (MoraleType != p1.MoraleType)
 		{
 			return false;
 		}
-		if (InitPoint != _1.InitPoint)
+		if (InitPoint != p1.InitPoint)
 		{
 			return false;
 		}
-		if (MinPoint != _1.MinPoint)
+		if (MinPoint != p1.MinPoint)
 		{
 			return false;
 		}
-		if (MaxPoint != _1.MaxPoint)
+		if (MaxPoint != p1.MaxPoint)
 		{
 			return false;
 		}
-		if (TurnStartAddPoint != _1.TurnStartAddPoint)
+		if (TurnStartAddPoint != p1.TurnStartAddPoint)
 		{
 			return false;
 		}
-		if (TurnEndAddPoint != _1.TurnEndAddPoint)
+		if (TurnEndAddPoint != p1.TurnEndAddPoint)
 		{
 			return false;
 		}
-		if (EffectInfo != _1.EffectInfo)
+		if (EffectInfo != p1.EffectInfo)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -337,61 +337,61 @@ public sealed class ConfigDataBattleSceneMoraleInfo : IMessage<ConfigDataBattleS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (IsFirstConfig != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(IsFirstConfig);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(IsFirstConfig);
 		}
 		if (MoraleType != MoraleType.MoraleType_None)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)MoraleType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)MoraleType);
 		}
 		if (InitPoint != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(InitPoint);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(InitPoint);
 		}
 		if (MinPoint != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(MinPoint);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(MinPoint);
 		}
 		if (MaxPoint != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(MaxPoint);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(MaxPoint);
 		}
 		if (TurnStartAddPoint != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(TurnStartAddPoint);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(TurnStartAddPoint);
 		}
 		if (TurnEndAddPoint != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(TurnEndAddPoint);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(TurnEndAddPoint);
 		}
 		if (EffectInfo != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(EffectInfo);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(EffectInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -447,94 +447,94 @@ public sealed class ConfigDataBattleSceneMoraleInfo : IMessage<ConfigDataBattleS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleSceneMoraleInfo _1)
+	public void MergeFrom(ConfigDataBattleSceneMoraleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.BattleSceneId != 0)
+			if (p1.BattleSceneId != 0)
 			{
-				BattleSceneId = _1.BattleSceneId;
+				BattleSceneId = p1.BattleSceneId;
 			}
-			if (_1.IsFirstConfig != 0)
+			if (p1.IsFirstConfig != 0)
 			{
-				IsFirstConfig = _1.IsFirstConfig;
+				IsFirstConfig = p1.IsFirstConfig;
 			}
-			if (_1.MoraleType != MoraleType.MoraleType_None)
+			if (p1.MoraleType != MoraleType.MoraleType_None)
 			{
-				MoraleType = _1.MoraleType;
+				MoraleType = p1.MoraleType;
 			}
-			if (_1.InitPoint != 0)
+			if (p1.InitPoint != 0)
 			{
-				InitPoint = _1.InitPoint;
+				InitPoint = p1.InitPoint;
 			}
-			if (_1.MinPoint != 0)
+			if (p1.MinPoint != 0)
 			{
-				MinPoint = _1.MinPoint;
+				MinPoint = p1.MinPoint;
 			}
-			if (_1.MaxPoint != 0)
+			if (p1.MaxPoint != 0)
 			{
-				MaxPoint = _1.MaxPoint;
+				MaxPoint = p1.MaxPoint;
 			}
-			if (_1.TurnStartAddPoint != 0)
+			if (p1.TurnStartAddPoint != 0)
 			{
-				TurnStartAddPoint = _1.TurnStartAddPoint;
+				TurnStartAddPoint = p1.TurnStartAddPoint;
 			}
-			if (_1.TurnEndAddPoint != 0)
+			if (p1.TurnEndAddPoint != 0)
 			{
-				TurnEndAddPoint = _1.TurnEndAddPoint;
+				TurnEndAddPoint = p1.TurnEndAddPoint;
 			}
-			if (_1.EffectInfo != 0)
+			if (p1.EffectInfo != 0)
 			{
-				EffectInfo = _1.EffectInfo;
+				EffectInfo = p1.EffectInfo;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 32u:
-				IsFirstConfig = _1.ReadInt32();
+				IsFirstConfig = p1.ReadInt32();
 				break;
 			case 40u:
-				MoraleType_ = (MoraleType)_1.ReadEnum();
+				MoraleType_ = (MoraleType)p1.ReadEnum();
 				break;
 			case 48u:
-				InitPoint = _1.ReadInt32();
+				InitPoint = p1.ReadInt32();
 				break;
 			case 56u:
-				MinPoint = _1.ReadInt32();
+				MinPoint = p1.ReadInt32();
 				break;
 			case 64u:
-				MaxPoint = _1.ReadInt32();
+				MaxPoint = p1.ReadInt32();
 				break;
 			case 72u:
-				TurnStartAddPoint = _1.ReadInt32();
+				TurnStartAddPoint = p1.ReadInt32();
 				break;
 			case 80u:
-				TurnEndAddPoint = _1.ReadInt32();
+				TurnEndAddPoint = p1.ReadInt32();
 				break;
 			case 88u:
-				EffectInfo = _1.ReadInt32();
+				EffectInfo = p1.ReadInt32();
 				break;
 			}
 		}

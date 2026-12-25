@@ -24,10 +24,10 @@ public class SBSectDefenseRewardNetTask : NetWorkTaskBase
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnSBSectGetEmbattleReward(int _1, List<BagItem> _1)
+	private void OnSBSectGetEmbattleReward(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		RewardBagItems = _1;
+		Result = p1;
+		RewardBagItems = p2;
 		OnTransactionComplete();
 	}
 }

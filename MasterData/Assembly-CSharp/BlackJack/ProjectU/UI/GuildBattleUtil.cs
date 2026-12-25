@@ -20,26 +20,26 @@ public static class GuildBattleUtil
 
 	private static ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public static bool IsGuildBattleOpen(bool _1 = false)
+	public static bool IsGuildBattleOpen(bool p1 = false)
 	{
-		if (!PlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_GuildBattle, out var _) && _1)
+		if (!PlayerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_GuildBattle, out var _) && p1)
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_GuildBattle);
 		}
-		UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_GuildBattle, _1);
+		UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_GuildBattle, p1);
 		return true;
 	}
 
 	public static string GetSweepCoinIconPath()
 	{
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildBattleSweepShowItem);
-		return ConfigDataLoader.Instance.GetConfigDataItemInfo(num).ItemIcon;
+		int p = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_GuildBattleSweepShowItem);
+		return ConfigDataLoader.Instance.GetConfigDataItemInfo(p).ItemIcon;
 	}
 
 	public static ConfigDataItemInfo GetSweepCoinIconItemCnf()
 	{
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildBattleSweepShowItem);
-		return ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
+		int p = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_GuildBattleSweepShowItem);
+		return ConfigDataLoader.Instance.GetConfigDataItemInfo(p);
 	}
 
 	public static int GetDeployBattleSceneId()
@@ -49,7 +49,7 @@ public static class GuildBattleUtil
 
 	public static bool CanManageDefendSetting()
 	{
-		GuildMemberInfo guildMemberInfo = PlayerContext.GamePlayer._0024mxd()._0024FBC(PlayerContext.GamePlayer._0024ojD());
+		GuildMemberInfo guildMemberInfo = PlayerContext.GamePlayer._0024oyd()._0024ACC(PlayerContext.GamePlayer._0024qkD());
 		if (guildMemberInfo == null)
 		{
 			return false;
@@ -67,12 +67,12 @@ public static class GuildBattleUtil
 
 	public static bool CanEditDefFormation()
 	{
-		return PlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().SeasonInfo.Stage == GuildBattleStage.Deploy;
+		return PlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo().SeasonInfo.Stage == GuildBattleStage.Deploy;
 	}
 
 	public static bool IsInBattleStage()
 	{
-		GuildBattleStage stage = PlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().SeasonInfo.Stage;
+		GuildBattleStage stage = PlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo().SeasonInfo.Stage;
 		if (stage >= GuildBattleStage.Battle_1)
 		{
 			return stage < GuildBattleStage.Balance;
@@ -80,14 +80,14 @@ public static class GuildBattleUtil
 		return false;
 	}
 
-	public static List<GuildBattleDefFormationSimpleInfo> GetDefFormationInfo(ulong _1 = 0uL)
+	public static List<GuildBattleDefFormationSimpleInfo> GetDefFormationInfo(ulong p1 = 0uL)
 	{
-		GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = PlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo();
-		if (_1 == 0L)
+		GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = PlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo();
+		if (p1 == 0L)
 		{
 			return guildBattleEntityDynamicInfo.FormationInfo.ClientFormationList;
 		}
-		GuildBattleEntityGroupInfo.EntitySummary guildBattleEntitySummaryInfo = GetGuildBattleEntitySummaryInfo(_1);
+		GuildBattleEntityGroupInfo.EntitySummary guildBattleEntitySummaryInfo = GetGuildBattleEntitySummaryInfo(p1);
 		if (guildBattleEntitySummaryInfo == null)
 		{
 			return guildBattleEntityDynamicInfo.FormationInfo.ClientFormationList;
@@ -95,14 +95,14 @@ public static class GuildBattleUtil
 		return guildBattleEntitySummaryInfo.FormationList;
 	}
 
-	public static GuildBattleAttackIndexInfo GetGuildBattleAttackIndexInfo(ulong _1 = 0uL)
+	public static GuildBattleAttackIndexInfo GetGuildBattleAttackIndexInfo(ulong p1 = 0uL)
 	{
-		GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = PlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo();
-		if (_1 == 0L)
+		GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = PlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo();
+		if (p1 == 0L)
 		{
 			return guildBattleEntityDynamicInfo.AttackInfo.AttackIndexInfo;
 		}
-		GuildBattleEntityGroupInfo.EntitySummary guildBattleEntitySummaryInfo = GetGuildBattleEntitySummaryInfo(_1);
+		GuildBattleEntityGroupInfo.EntitySummary guildBattleEntitySummaryInfo = GetGuildBattleEntitySummaryInfo(p1);
 		if (guildBattleEntitySummaryInfo == null)
 		{
 			return guildBattleEntityDynamicInfo.AttackInfo.AttackIndexInfo;
@@ -110,11 +110,11 @@ public static class GuildBattleUtil
 		return guildBattleEntitySummaryInfo.AttackIndexInfo;
 	}
 
-	public static GuildBattleEntityGroupInfo.EntitySummary GetGuildBattleEntitySummaryInfo(ulong _1)
+	public static GuildBattleEntityGroupInfo.EntitySummary GetGuildBattleEntitySummaryInfo(ulong p1)
 	{
-		foreach (GuildBattleEntityGroupInfo.EntitySummary clientEntity in PlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList)
+		foreach (GuildBattleEntityGroupInfo.EntitySummary clientEntity in PlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList)
 		{
-			if (clientEntity.GuildInfo.GuildId == _1)
+			if (clientEntity.GuildInfo.GuildId == p1)
 			{
 				return clientEntity;
 			}
@@ -122,12 +122,12 @@ public static class GuildBattleUtil
 		return null;
 	}
 
-	public static bool IsDefIndexLock(int _1, int _1)
+	public static bool IsDefIndexLock(int p1, int p2)
 	{
 		List<GuildBattleDefFormationSimpleInfo> defFormationInfo = GetDefFormationInfo(0uL);
-		for (int i = 0; i < _1; i++)
+		for (int i = 0; i < p1; i++)
 		{
-			if (defFormationInfo.get_Item(0) != null && _1 >= _1)
+			if (defFormationInfo.get_Item(0) != null && p1 >= p2)
 			{
 				return false;
 			}
@@ -135,14 +135,14 @@ public static class GuildBattleUtil
 		return true;
 	}
 
-	public static int GetGuildTalentEffectValue(GuildTalentTreeEffectType _1)
+	public static int GetGuildTalentEffectValue(GuildTalentTreeEffectType p1)
 	{
-		return PlayerContext.GamePlayer._0024mxd()._0024aBC(_1);
+		return PlayerContext.GamePlayer._0024oyd()._0024vcC(p1);
 	}
 
-	public static List<ItemInfo> GetRewardItemList(int _1)
+	public static List<ItemInfo> GetRewardItemList(int p1)
 	{
-		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(_1);
+		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(p1);
 		ConfigDataDropRewardInfo configDataDropRewardInfo = ((configDataDropGroupInfo == null || configDataDropGroupInfo.ConstantDropIds.Count <= 0) ? null : ConfigDataLoader.Instance.GetConfigDataDropRewardInfo(configDataDropGroupInfo.ConstantDropIds.get_Item(0)));
 		if (configDataDropRewardInfo != null)
 		{
@@ -151,14 +151,14 @@ public static class GuildBattleUtil
 		return new List<ItemInfo>();
 	}
 
-	public static DateTime GetStageStartTime(GuildBattleStage _1)
+	public static DateTime GetStageStartTime(GuildBattleStage p1)
 	{
-		ConfigDataGuildBattleInfo configDataGuildBattleInfo = GuildBattleHelper._0024TIb(PlayerContext.GetCurrServerTime());
+		ConfigDataGuildBattleInfo configDataGuildBattleInfo = GuildBattleHelper._0024Zjb(PlayerContext.GetCurrServerTime());
 		if (configDataGuildBattleInfo == null)
 		{
 			return DateTime.MinValue;
 		}
-		return _1 switch
+		return p1 switch
 		{
 			GuildBattleStage.Start => configDataGuildBattleInfo.StartTime, 
 			GuildBattleStage.Match => configDataGuildBattleInfo.MatchStartTime, 
@@ -174,9 +174,9 @@ public static class GuildBattleUtil
 		};
 	}
 
-	public static string GetGradeIconResPath(GuildBattleGrade _1)
+	public static string GetGradeIconResPath(GuildBattleGrade p1)
 	{
-		ConfigDataGuildBattleGradeInfo configDataGuildBattleGradeInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int)_1);
+		ConfigDataGuildBattleGradeInfo configDataGuildBattleGradeInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int)p1);
 		if (configDataGuildBattleGradeInfo == null)
 		{
 			return string.Empty;
@@ -184,80 +184,80 @@ public static class GuildBattleUtil
 		return configDataGuildBattleGradeInfo.ResPath;
 	}
 
-	public static TimeSpan GetLeftTimeToTargetState(GuildBattleStage _1)
+	public static TimeSpan GetLeftTimeToTargetState(GuildBattleStage p1)
 	{
-		if (GuildBattleMainUIUtil.GetStage() >= _1)
+		if (GuildBattleMainUIUtil.GetStage() >= p1)
 		{
 			return TimeSpan.MinValue;
 		}
-		return GetStageStartTime(_1) - PlayerContext.GetCurrServerTime();
+		return GetStageStartTime(p1) - PlayerContext.GetCurrServerTime();
 	}
 
-	public static int GetGradeMaxStarCount(GuildBattleGrade _1)
+	public static int GetGradeMaxStarCount(GuildBattleGrade p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int)_1)?.StarLimit ?? 0;
+		return ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int)p1)?.StarLimit ?? 0;
 	}
 
-	public static void GetStageInfo(GuildBattleStage _1, out string _1, out TimeSpan _1, out bool _1, out float _1)
+	public static void GetStageInfo(GuildBattleStage p1, out string p2, out TimeSpan p3, out bool p4, out float p5)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case GuildBattleStage.Start:
 		case GuildBattleStage.Match:
 		case GuildBattleStage.Deploy:
 		case GuildBattleStage.DeployFinish:
-			_1 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DefendSettingStage);
-			_1 = true;
-			_1 = GetLeftTimeToTargetState(GuildBattleStage.Battle_1);
-			_1 = 0f;
+			p2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_DefendSettingStage);
+			p4 = true;
+			p3 = GetLeftTimeToTargetState(GuildBattleStage.Battle_1);
+			p5 = 0f;
 			break;
 		case GuildBattleStage.Battle_1:
-			_1 = GetBattleStageName(1);
-			_1 = true;
-			_1 = GetLeftTimeToTargetState(GuildBattleStage.Battle_2);
-			_1 = 0.25f;
+			p2 = GetBattleStageName(1);
+			p4 = true;
+			p3 = GetLeftTimeToTargetState(GuildBattleStage.Battle_2);
+			p5 = 0.25f;
 			break;
 		case GuildBattleStage.Battle_2:
-			_1 = GetBattleStageName(2);
-			_1 = true;
-			_1 = GetLeftTimeToTargetState(GuildBattleStage.Battle_3);
-			_1 = 0.5f;
+			p2 = GetBattleStageName(2);
+			p4 = true;
+			p3 = GetLeftTimeToTargetState(GuildBattleStage.Battle_3);
+			p5 = 0.5f;
 			break;
 		case GuildBattleStage.Battle_3:
-			_1 = GetBattleStageName(3);
-			_1 = true;
-			_1 = GetLeftTimeToTargetState(GuildBattleStage.Battle_4);
-			_1 = 0.75f;
+			p2 = GetBattleStageName(3);
+			p4 = true;
+			p3 = GetLeftTimeToTargetState(GuildBattleStage.Battle_4);
+			p5 = 0.75f;
 			break;
 		case GuildBattleStage.Battle_4:
-			_1 = GetBattleStageName(4);
-			_1 = true;
-			_1 = GetLeftTimeToTargetState(GuildBattleStage.Balance);
-			_1 = 1f;
+			p2 = GetBattleStageName(4);
+			p4 = true;
+			p3 = GetLeftTimeToTargetState(GuildBattleStage.Balance);
+			p5 = 1f;
 			break;
 		default:
-			_1 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageEndTip);
-			_1 = false;
-			_1 = TimeSpan.MinValue;
-			_1 = 1f;
+			p2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleStageEndTip);
+			p4 = false;
+			p3 = TimeSpan.MinValue;
+			p5 = 1f;
 			break;
 		}
 	}
 
-	private static string GetBattleStageName(int _1)
+	private static string GetBattleStageName(int p1)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleStage));
+		stringBuilder.Append(ConfigDataUtils._0024thb(StringTableId.StringTableId_BattleStage));
 		stringBuilder.Append("·");
-		stringBuilder.Append(UIUtility.GetSingleChineseNumber(_1));
+		stringBuilder.Append(UIUtility.GetSingleChineseNumber(p1));
 		return stringBuilder.ToString();
 	}
 
-	public static List<int> GetFetterIdList(List<int> _1)
+	public static List<int> GetFetterIdList(List<int> p1)
 	{
 		List<int> list = new List<int>();
 		Dictionary<GuildBattleFetterAttrType, int> dictionary = new Dictionary<GuildBattleFetterAttrType, int>();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataGuildBattleActorFetterInfo configDataGuildBattleActorFetterInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleActorFetterInfo(item);
 			if (configDataGuildBattleActorFetterInfo == null)
@@ -287,22 +287,22 @@ public static class GuildBattleUtil
 		return list;
 	}
 
-	public static int GetLeftDefCount(ulong _1)
+	public static int GetLeftDefCount(ulong p1)
 	{
-		int attackIdx = GetGuildBattleAttackIndexInfo(_1).AttackIdx;
-		return GetDefFormationInfo(_1).Count - attackIdx;
+		int attackIdx = GetGuildBattleAttackIndexInfo(p1).AttackIdx;
+		return GetDefFormationInfo(p1).Count - attackIdx;
 	}
 
-	public static List<GuildBattleEntityGroupInfo.EntitySummary> GetGuildBattleRankList(bool _1 = false)
+	public static List<GuildBattleEntityGroupInfo.EntitySummary> GetGuildBattleRankList(bool p1 = false)
 	{
 		List<IGuildBattleBalanceUnit> list = new List<IGuildBattleBalanceUnit>();
-		foreach (GuildBattleEntityGroupInfo.EntitySummary clientEntity in PlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList)
+		foreach (GuildBattleEntityGroupInfo.EntitySummary clientEntity in PlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList)
 		{
 			list.Add(clientEntity);
 		}
 		GuildBattleEntityGroupInfo.EntitySummary entitySummary = new GuildBattleEntityGroupInfo.EntitySummary();
-		GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = PlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityStaticInfo();
-		GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = PlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo();
+		GuildBattleEntityStaticInfo guildBattleEntityStaticInfo = PlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityStaticInfo();
+		GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = PlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo();
 		entitySummary.GuildInfo = guildBattleEntityStaticInfo.BasicInfo.GuildInfo;
 		entitySummary.GradeScore = guildBattleEntityStaticInfo.BasicInfo.GradeScore;
 		entitySummary.Score = guildBattleEntityDynamicInfo.ScoreInfo.Score;
@@ -311,13 +311,13 @@ public static class GuildBattleUtil
 		entitySummary.ReachDestinationTime = guildBattleEntityDynamicInfo.ScoreInfo.ReachDestinationTime;
 		entitySummary.SeasonTotalScore = guildBattleEntityDynamicInfo.ScoreInfo.SeasonTotalScore;
 		list.Add(entitySummary);
-		if (_1)
+		if (p1)
 		{
-			GuildBattleHelper._0024XIb(list);
+			GuildBattleHelper._0024DJb(list);
 		}
 		else
 		{
-			GuildBattleHelper._0024xIb(list);
+			GuildBattleHelper._0024dJb(list);
 		}
 		List<GuildBattleEntityGroupInfo.EntitySummary> list2 = new List<GuildBattleEntityGroupInfo.EntitySummary>();
 		foreach (IGuildBattleBalanceUnit item in list)
@@ -327,9 +327,9 @@ public static class GuildBattleUtil
 		return list2;
 	}
 
-	public static List<int> GetGradeRankRewardDropGroupIdList(GuildBattleGrade _1)
+	public static List<int> GetGradeRankRewardDropGroupIdList(GuildBattleGrade p1)
 	{
-		int num = (int)(_1 - 1);
+		int num = (int)(p1 - 1);
 		List<int> list = new List<int>();
 		List<ConfigDataGuildBattleBalanceInfo> list2 = new List<ConfigDataGuildBattleBalanceInfo>(ConfigDataLoader.Instance.GetAllConfigDataGuildBattleBalanceInfo().Values);
 		list2.Sort((ConfigDataGuildBattleBalanceInfo configDataGuildBattleBalanceInfo, ConfigDataGuildBattleBalanceInfo configDataGuildBattleBalanceInfo2) => configDataGuildBattleBalanceInfo.ID - configDataGuildBattleBalanceInfo2.ID);
@@ -347,88 +347,88 @@ public static class GuildBattleUtil
 		return list;
 	}
 
-	public static void ParseGradeScore(int _1, out GuildBattleGrade _1, out int _1)
+	public static void ParseGradeScore(int p1, out GuildBattleGrade p2, out int p3)
 	{
-		if (!GuildBattleHelper._0024tIb(_1, out _1, out _1))
+		if (!GuildBattleHelper._0024zjb(p1, out p2, out p3))
 		{
-			_1 = GuildBattleGrade.GuildBattleGrade_Bronze;
-			_1 = 0;
+			p2 = GuildBattleGrade.GuildBattleGrade_Bronze;
+			p3 = 0;
 		}
 	}
 
-	public static bool CanOpenGradeSettle(bool _1 = true)
+	public static bool CanOpenGradeSettle(bool p1 = true)
 	{
-		if (!IsGuildBattleOpen(_1))
+		if (!IsGuildBattleOpen(p1))
 		{
 			return false;
 		}
-		int configId = GameStaticVar.gamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().SeasonInfo.ConfigId;
-		int _2 = 0;
-		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_GuildBattle, 100, out _2);
-		GuildBattleEntityBalanceInfo balanceInfo = GameStaticVar.gamePlayer._0024mxd().GetGuildBattleEntityStaticInfo().BalanceInfo;
-		if (configId < 0 || _2 == configId || balanceInfo.GetRewardState == GuildBattleGetRewardState.GuildNotParticipate || balanceInfo.LastSeasonRank <= 0)
+		int configId = GameStaticVar.gamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo().SeasonInfo.ConfigId;
+		int p2 = 0;
+		GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_GuildBattle, 100, out p2);
+		GuildBattleEntityBalanceInfo balanceInfo = GameStaticVar.gamePlayer._0024oyd().GetGuildBattleEntityStaticInfo().BalanceInfo;
+		if (configId < 0 || p2 == configId || balanceInfo.GetRewardState == GuildBattleGetRewardState.GuildNotParticipate || balanceInfo.LastSeasonRank <= 0)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static void ShowDistanceDesc(GameObject _1)
+	public static void ShowDistanceDesc(GameObject p1)
 	{
-		CommonUITask.Instance.ShowItemDescView(ItemType.ItemType_SpecialItem, 402011900, _1);
+		CommonUITask.Instance.ShowItemDescView(ItemType.ItemType_SpecialItem, 402011900, p1);
 	}
 
-	public static void ShowScoreItemDesc(GameObject _1)
+	public static void ShowScoreItemDesc(GameObject p1)
 	{
-		CommonUITask.Instance.ShowItemDescView(ItemType.ItemType_SpecialItem, 402011800, _1);
+		CommonUITask.Instance.ShowItemDescView(ItemType.ItemType_SpecialItem, 402011800, p1);
 	}
 
-	public static void ReplayGuildBattleReport(GuildBattleReportInfo _1, Action<bool> _1 = null)
+	public static void ReplayGuildBattleReport(GuildBattleReportInfo p1, Action<bool> p2 = null)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(obj: false);
+				p2(obj: false);
 			}
 			return;
 		}
-		if (_1.BattleReportVersion != ConfigDataLoader.Instance.GetConfigDataVersionInfo(3).Value)
+		if (p1.BattleReportVersion != ConfigDataLoader.Instance.GetConfigDataVersionInfo(3).Value)
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(obj: false);
+				p2(obj: false);
 			}
 			return;
 		}
-		GuildBattleGetBattleRecordReqNetTask guildBattleGetBattleRecordReqNetTask = new GuildBattleGetBattleRecordReqNetTask(_1.InstanceId);
+		GuildBattleGetBattleRecordReqNetTask guildBattleGetBattleRecordReqNetTask = new GuildBattleGetBattleRecordReqNetTask(p1.InstanceId);
 		guildBattleGetBattleRecordReqNetTask.EventOnStop += (Task task) =>
 		{
 			GuildBattleGetBattleRecordReqNetTask guildBattleGetBattleRecordReqNetTask2 = task as GuildBattleGetBattleRecordReqNetTask;
 			if (guildBattleGetBattleRecordReqNetTask2.IsNetworkError)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(guildBattleGetBattleRecordReqNetTask2.Result));
-				if (_1 != null)
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(guildBattleGetBattleRecordReqNetTask2.Result));
+				if (p2 != null)
 				{
-					_1(obj: false);
+					p2(obj: false);
 				}
 			}
 			else if (guildBattleGetBattleRecordReqNetTask2.Result == 0)
 			{
 				BattleType battleType = BattleType.BattleType_None;
-				if (_1.BattleType == GuildBattleReportBattleType.GuildAttack)
+				if (p1.BattleType == GuildBattleReportBattleType.GuildAttack)
 				{
 					battleType = BattleType.BattleType_GuildBattleAttack;
 				}
-				else if (_1.BattleType == GuildBattleReportBattleType.PveMonster)
+				else if (p1.BattleType == GuildBattleReportBattleType.PveMonster)
 				{
 					battleType = BattleType.BattleType_GuildBattlePveMonster;
 				}
-				else if (_1.BattleType == GuildBattleReportBattleType.PveHero)
+				else if (p1.BattleType == GuildBattleReportBattleType.PveHero)
 				{
 					battleType = BattleType.BattleType_GuildBattlePveHero;
 				}
-				BattleReplayContext battleReplayContext = new BattleReplayContext
+				BattleReplayContext p3 = new BattleReplayContext
 				{
 					battleType = battleType,
 					battleRecord = guildBattleGetBattleRecordReqNetTask2.battleRecord,
@@ -439,29 +439,29 @@ public static class GuildBattleUtil
 					isReplayReport = true,
 					isArena = false
 				};
-				Singleton<BattleManager>.Instance.StartBattle(battleReplayContext, _1: false);
+				Singleton<BattleManager>.Instance.StartBattle(p3, p2: false);
 			}
 		};
 		guildBattleGetBattleRecordReqNetTask.Start();
 	}
 
-	public static void ReplayGuildBattleReportForGuildBattleAttack(ulong _1, Action<bool> _1 = null)
+	public static void ReplayGuildBattleReportForGuildBattleAttack(ulong p1, Action<bool> p2 = null)
 	{
-		GuildBattleGetBattleRecordReqNetTask guildBattleGetBattleRecordReqNetTask = new GuildBattleGetBattleRecordReqNetTask(_1);
+		GuildBattleGetBattleRecordReqNetTask guildBattleGetBattleRecordReqNetTask = new GuildBattleGetBattleRecordReqNetTask(p1);
 		guildBattleGetBattleRecordReqNetTask.EventOnStop += (Task task) =>
 		{
 			GuildBattleGetBattleRecordReqNetTask guildBattleGetBattleRecordReqNetTask2 = task as GuildBattleGetBattleRecordReqNetTask;
 			if (guildBattleGetBattleRecordReqNetTask2.IsNetworkError)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(guildBattleGetBattleRecordReqNetTask2.Result));
-				if (_1 != null)
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(guildBattleGetBattleRecordReqNetTask2.Result));
+				if (p2 != null)
 				{
-					_1(obj: false);
+					p2(obj: false);
 				}
 			}
 			else if (guildBattleGetBattleRecordReqNetTask2.Result == 0)
 			{
-				BattleReplayContext battleReplayContext = new BattleReplayContext
+				BattleReplayContext p3 = new BattleReplayContext
 				{
 					battleType = BattleType.BattleType_GuildBattleAttack,
 					battleRecord = guildBattleGetBattleRecordReqNetTask2.battleRecord,
@@ -472,22 +472,22 @@ public static class GuildBattleUtil
 					isReplayReport = true,
 					isArena = false
 				};
-				Singleton<BattleManager>.Instance.StartBattle(battleReplayContext, _1: false);
+				Singleton<BattleManager>.Instance.StartBattle(p3, p2: false);
 			}
 		};
 		guildBattleGetBattleRecordReqNetTask.Start();
 	}
 
-	public static ulong GetLastBattleReportId(ulong _1)
+	public static ulong GetLastBattleReportId(ulong p1)
 	{
-		return GetGuildBattleAttackIndexInfo(_1)?.LastRecordInstanceId ?? 0;
+		return GetGuildBattleAttackIndexInfo(p1)?.LastRecordInstanceId ?? 0;
 	}
 
 	public static bool HasSelfFormation()
 	{
 		foreach (GuildBattleDefFormationSimpleInfo item in GetDefFormationInfo(0uL))
 		{
-			if (item != null && item.DeployerSummary.UserId == PlayerContext.GamePlayer._0024ojD())
+			if (item != null && item.DeployerSummary.UserId == PlayerContext.GamePlayer._0024qkD())
 			{
 				return true;
 			}

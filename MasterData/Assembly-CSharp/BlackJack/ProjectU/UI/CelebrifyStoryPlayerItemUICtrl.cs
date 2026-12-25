@@ -132,25 +132,25 @@ public class CelebrifyStoryPlayerItemUICtrl : UIControllerBase
 		m_isInit = true;
 	}
 
-	public void UpdateItem(RankingListPlayerInfo _1, CelebrityStoryBattleCompletedInfo _1, CelebrifyStoryOriginPropType _1, bool _1)
+	public void UpdateItem(RankingListPlayerInfo p1, CelebrityStoryBattleCompletedInfo p2, CelebrifyStoryOriginPropType p3, bool p4)
 	{
 		if (!m_isInit)
 		{
 			Init();
 		}
-		m_rankInfo = _1;
-		m_playerInfo = _1;
+		m_rankInfo = p2;
+		m_playerInfo = p1;
 		m_nameText.SetTextSafely(m_playerInfo.UserSummary.Name);
-		m_valText.SetTextSafely(m_rankInfo.CelebrityProps.get_Item((int)_1));
-		if (_1)
+		m_valText.SetTextSafely(m_rankInfo.CelebrityProps.get_Item((int)p3));
+		if (p4)
 		{
-			m_titleState.SetToUIStateExtra(CelebrifyStoryUtility.GetRankTitleStateByType(_1));
+			m_titleState.SetToUIStateExtra(CelebrifyStoryUtility.GetRankTitleStateByType(p3));
 		}
 		else
 		{
-			m_titleObj.SetActiveSafely(_1: false);
+			m_titleObj.SetActiveSafely(p2: false);
 		}
-		m_valState.SetToUIStateExtra(CelebrifyStoryUtility.GetRankTitleStateByType(_1));
+		m_valState.SetToUIStateExtra(CelebrifyStoryUtility.GetRankTitleStateByType(p3));
 		UpdateDecoration();
 		ConfigDataCelebrifyStorySpineInfo configDataCelebrifyStorySpineInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStorySpineInfo(m_rankInfo.SpineId);
 		if (configDataCelebrifyStorySpineInfo != null && configDataCelebrifyStorySpineInfo.SpinePath.Length > 0)
@@ -171,12 +171,12 @@ public class CelebrifyStoryPlayerItemUICtrl : UIControllerBase
 		{
 			if (decorationRarity.ContainsKey((int)decorationType) && decorationRarity.get_Item((int)decorationType) > Rarity.Rarity_N)
 			{
-				m_decorationShowStateList.get_Item(decorationType).SetToUIStateExtra("Show", false, false);
-				m_decorationRarityStateList.get_Item(decorationType).SetToUIStateExtra(UIUtility.GetRarityStateName(decorationRarity.get_Item((int)decorationType)), false, false);
+				m_decorationShowStateList.get_Item(decorationType).SetToUIStateExtra("Show", p2: false, p3: false);
+				m_decorationRarityStateList.get_Item(decorationType).SetToUIStateExtra(UIUtility.GetRarityStateName(decorationRarity.get_Item((int)decorationType)), p2: false, p3: false);
 			}
 			else
 			{
-				m_decorationShowStateList.get_Item(decorationType).SetToUIStateExtra("None", false, false);
+				m_decorationShowStateList.get_Item(decorationType).SetToUIStateExtra("None", p2: false, p3: false);
 			}
 		}
 	}

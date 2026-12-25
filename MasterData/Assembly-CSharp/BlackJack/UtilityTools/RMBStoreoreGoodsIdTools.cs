@@ -2,9 +2,9 @@ namespace BlackJack.UtilityTools;
 
 public class RMBStoreoreGoodsIdTools
 {
-	public static int GetRealGoodsId(string _1)
+	public static int GetRealGoodsId(string p1)
 	{
-		string[] array = _1.Split('_');
+		string[] array = p1.Split('_');
 		if (array.Length != 2)
 		{
 			return 0;
@@ -16,9 +16,9 @@ public class RMBStoreoreGoodsIdTools
 		return 0;
 	}
 
-	public static int GetStoreTypeId(string _1)
+	public static int GetStoreTypeId(string p1)
 	{
-		string[] array = _1.Split('_');
+		string[] array = p1.Split('_');
 		if (array.Length != 2)
 		{
 			return 0;
@@ -30,8 +30,8 @@ public class RMBStoreoreGoodsIdTools
 		return 0;
 	}
 
-	public static string GetGoodsId(int _1, int _1)
+	public static string GetGoodsId(int p1, int p2)
 	{
-		return $"{_1}_{_1}";
+		return $"{p1}_{p2}";
 	}
 }

@@ -4,14 +4,14 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufAddBuffLifeTimeWhenAttachingBuffToTargetByMe : ActorBufBase
 {
-	public ActorBufAddBuffLifeTimeWhenAttachingBuffToTargetByMe(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAddBuffLifeTimeWhenAttachingBuffToTargetByMe(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		base._0024HkC();
+		base._0024flC();
 	}
 
 	public int _0024jJ()

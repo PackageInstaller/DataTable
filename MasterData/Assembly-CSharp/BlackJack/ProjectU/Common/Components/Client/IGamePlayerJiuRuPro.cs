@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerJiuRuPro : IGamePlayerJiuRuProBase
 {
-	void _0024lXd(int _1, int _1, List<int> _1, int _1);
+	void _0024nYd(int p1, int p2, List<int> p3, int p4);
 
-	void _0024LXd(int _1, int _1, int _1, int _1, BattleRecord _1, BattleResultStatInfo _1);
+	void _0024NYd(int p1, int p2, int p3, int p4, BattleRecord p5, BattleResultStatInfo p6);
 }

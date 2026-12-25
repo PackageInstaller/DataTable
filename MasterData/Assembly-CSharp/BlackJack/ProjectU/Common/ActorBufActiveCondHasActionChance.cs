@@ -4,19 +4,19 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufActiveCondHasActionChance : ActorBufActiveCondBase
 {
-	public ActorBufActiveCondHasActionChance(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondHasActionChance(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		BattleActorChar battleActorChar = _1._0024al();
-		if (battleActorChar._0024HFC())
+		BattleActorChar battleActorChar = p1._0024al();
+		if (battleActorChar._0024dGC())
 		{
 			return true;
 		}
-		FightCtx fightCtx = battleActorChar._0024kgC();
+		FightCtx fightCtx = battleActorChar._0024ghC();
 		if (fightCtx == null)
 		{
 			return false;
@@ -26,6 +26,6 @@ public class ActorBufActiveCondHasActionChance : ActorBufActiveCondBase
 		{
 			return false;
 		}
-		return battleActorChar._0024AFC() == actionInitiator._0024AFC();
+		return battleActorChar._0024wgC() == actionInitiator._0024wgC();
 	}
 }

@@ -10,21 +10,21 @@ namespace BlackJack.ProjectU.UI;
 
 public class FillColorMuralRegionUI : UIControllerBase
 {
-	public struct Vector4Int(int _1, int _1, int _1, int _1)
+	public struct Vector4Int(int p1, int p2, int p3, int p4)
 	{
-		public int x = _1;
+		public int x = p1;
 
-		public int y = _1;
+		public int y = p2;
 
-		public int z = _1;
+		public int z = p3;
 
-		public int w = _1;
+		public int w = p4;
 
-		public bool Equals(Vector4Int _1)
+		public bool Equals(Vector4Int p1)
 		{
-			if (x == _1.x && y == _1.y && z == _1.z)
+			if (x == p1.x && y == p1.y && z == p1.z)
 			{
-				return w == _1.w;
+				return w == p1.w;
 			}
 			return false;
 		}
@@ -73,19 +73,19 @@ public class FillColorMuralRegionUI : UIControllerBase
 		m_areaImage = GetComponent<Image>();
 	}
 
-	public void Init(int _1)
+	public void Init(int p1)
 	{
-		m_regionId = _1;
+		m_regionId = p1;
 	}
 
-	public void ShowCompleteUI(bool _1)
+	public void ShowCompleteUI(bool p1)
 	{
-		m_mainUIState.SetToUIStateExtra("completed", _1, false);
+		m_mainUIState.SetToUIStateExtra("completed", p1, p3: false);
 	}
 
-	public void ShowNoneUI(bool _1)
+	public void ShowNoneUI(bool p1)
 	{
-		m_mainUIState.SetToUIStateExtra("None", _1, false);
+		m_mainUIState.SetToUIStateExtra("None", p1, p3: false);
 	}
 
 	public void ShowSelectUI()
@@ -93,17 +93,17 @@ public class FillColorMuralRegionUI : UIControllerBase
 		m_mainUIState.SetToUIStateExtra("Selected");
 	}
 
-	public void SetColor(int _1, int _1, int _1, int _1)
+	public void SetColor(int p1, int p2, int p3, int p4)
 	{
-		m_colorValue = new Vector4Int(_1, _1, _1, _1);
+		m_colorValue = new Vector4Int(p1, p2, p3, p4);
 		Image areaImage = m_areaImage;
-		Color color = (m_sinnyImage.color = new Color((float)_1 / 255f, (float)_1 / 255f, (float)_1 / 255f, (float)_1 / 255f));
+		Color color = (m_sinnyImage.color = new Color((float)p1 / 255f, (float)p2 / 255f, (float)p3 / 255f, (float)p4 / 255f));
 		areaImage.color = color;
 	}
 
-	public void SetColor(DunHuangPaintColorRGBInfo _1, int _1)
+	public void SetColor(DunHuangPaintColorRGBInfo p1, int p2)
 	{
-		SetColor(_1.P1, _1.P2, _1.P3, _1);
+		SetColor(p1.P1, p1.P2, p1.P3, p2);
 	}
 
 	public void ReSetToNoColor()
@@ -118,18 +118,18 @@ public class FillColorMuralRegionUI : UIControllerBase
 		SetColor(defaultRGB.get_Item(0), defaultRGB.get_Item(1), defaultRGB.get_Item(2), 255);
 	}
 
-	public bool IsDiffColor(DunHuangPaintColorRGBInfo _1)
+	public bool IsDiffColor(DunHuangPaintColorRGBInfo p1)
 	{
-		if (_1.P1 == m_colorValue.x && _1.P2 == m_colorValue.y && _1.P3 == m_colorValue.z)
+		if (p1.P1 == m_colorValue.x && p1.P2 == m_colorValue.y && p1.P3 == m_colorValue.z)
 		{
-			return _1.P4 != m_colorValue.w;
+			return p1.P4 != m_colorValue.w;
 		}
 		return true;
 	}
 
-	public void Painting(float _1)
+	public void Painting(float p1)
 	{
-		m_paintingTime += _1;
+		m_paintingTime += p1;
 		if (!(m_paintingTime - m_lastPaintingTIme < m_paintOnceTime))
 		{
 			m_lastPaintingTIme = m_paintingTime;
@@ -144,14 +144,14 @@ public class FillColorMuralRegionUI : UIControllerBase
 		}
 	}
 
-	public void PaintingStart(int _1)
+	public void PaintingStart(int p1)
 	{
 		if (!m_isStartPainting)
 		{
-			ConfigDataDunHuangMuralColorInfo configDataDunHuangMuralColorInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralColorInfo(_1);
-			if (_1 != m_selectColorConfigId)
+			ConfigDataDunHuangMuralColorInfo configDataDunHuangMuralColorInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralColorInfo(p1);
+			if (p1 != m_selectColorConfigId)
 			{
-				m_selectColorConfigId = _1;
+				m_selectColorConfigId = p1;
 				SetColor(configDataDunHuangMuralColorInfo.RGBInitial.get_Item(0), configDataDunHuangMuralColorInfo.AlphaInitial);
 			}
 			int num;

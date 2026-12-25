@@ -6,78 +6,78 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompSkill4FaBao : BattleActorCompSkill4Char, ILogicEventListener
 {
-	private IBattleActorCompBasicCtx _0024LL;
+	private IBattleActorCompBasicCtx _0024mL;
 
-	public BattleActorCompSkill4FaBao(IBattleActorCompOwner _1)
-		: base(_1)
+	public BattleActorCompSkill4FaBao(IBattleActorCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
-		_0024LL = m_owner._0024rsC();
-		_0024SX();
+		_0024mL = m_owner._0024PtC();
+		_0024vX();
 		return true;
 	}
 
-	public new LogicEventCategory _0024wOC()
+	public new LogicEventCategory _0024UPC()
 	{
 		return LogicEventCategory.LogicEventCategory_Battle;
 	}
 
-	public new void _0024WOC(LogicEvent _1)
+	public new void _0024vPC(LogicEvent p1)
 	{
-		if (_1.m_eventId != LogicEventIDDefine.LogicEventIDDefine_BattleStart && _1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_BattleTurnEnd)
+		if (p1.m_eventId != LogicEventIDDefine.LogicEventIDDefine_BattleStart && p1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_BattleTurnEnd)
 		{
-			_0024TqC();
+			_0024srC();
 		}
 	}
 
-	private void _0024SX()
+	private void _0024vX()
 	{
 		foreach (ActorSkillBase skill in m_skills)
 		{
-			ConfigDataFaBaoSkillInfo configDataFaBaoSkillInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoSkillInfo(skill._0024XsC());
+			ConfigDataFaBaoSkillInfo configDataFaBaoSkillInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoSkillInfo(skill._0024wtC());
 			if (configDataFaBaoSkillInfo == null)
 			{
-				DebugUtility._0024rdb("No fabao skill config for:{0}", skill._0024XsC());
+				DebugUtility._0024WDb("No fabao skill config for:{0}", skill._0024wtC());
 			}
 			else if (configDataFaBaoSkillInfo.InitialSkillCD > 0)
 			{
-				skill._0024zsC(configDataFaBaoSkillInfo.InitialSkillCD);
+				skill._0024XtC(configDataFaBaoSkillInfo.InitialSkillCD);
 			}
 		}
 	}
 
-	public override bool _0024whC(int _1, out int _1, List<int> _1 = null)
+	public override bool _0024siC(int p1, out int p2, List<int> p3 = null)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataFaBaoSkillInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataFaBaoSkillInfo(p1) == null)
 		{
-			_1 = 1096;
+			p2 = 1096;
 			return false;
 		}
 		if (BattleAutoCastSkillManager.IsInAutoPlaying())
 		{
-			_1 = 0;
+			p2 = 0;
 			return true;
 		}
-		if (!base._0024whC(_1, out _1, _1))
+		if (!base._0024siC(p1, out p2, p3))
 		{
 			return false;
 		}
-		BattleTeamBase battleTeamBase = _0024LL._0024GFC();
-		if (battleTeamBase._0024suC() > 0)
+		BattleTeamBase battleTeamBase = _0024mL._0024cGC();
+		if (battleTeamBase._0024SvC() > 0)
 		{
-			_1 = 1097;
+			p2 = 1097;
 			return false;
 		}
-		if (battleTeamBase._0024TuC() < battleTeamBase._0024tuC(_1))
+		if (battleTeamBase._0024uvC() < battleTeamBase._0024TvC(p1))
 		{
-			_1 = 1098;
+			p2 = 1098;
 			return false;
 		}
 		return true;

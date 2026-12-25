@@ -60,18 +60,18 @@ public class OPATPanelGDChallengeRankItem : UIControllerBase
 		m_itemBtn.AddClickListener(OnRankItemBtnClick);
 	}
 
-	public void UpdateInfo(UserSummary _1, int _1, string _1, int _1, bool _1)
+	public void UpdateInfo(UserSummary p1, int p2, string p3, int p4, bool p5)
 	{
-		m_userInfo = _1;
-		if (_1)
+		m_userInfo = p1;
+		if (p5)
 		{
-			m_selfNumText.SetTextSafely((_1 <= 3) ? UIUtility.GetComplexChineseNumber(_1) : UIUtility.GetChineseNumbers(_1));
+			m_selfNumText.SetTextSafely((p2 <= 3) ? UIUtility.GetComplexChineseNumber(p2) : UIUtility.GetChineseNumbers(p2));
 			m_rankNumState.SetToUIStateExtra("NumSelf");
 		}
 		else
 		{
-			m_rankNumText.SetTextSafely(UIUtility.GetChineseNumbers(_1));
-			m_rankNumState.SetToUIStateExtra(_1 switch
+			m_rankNumText.SetTextSafely(UIUtility.GetChineseNumbers(p2));
+			m_rankNumState.SetToUIStateExtra(p2 switch
 			{
 				3 => "three", 
 				2 => "two", 
@@ -79,19 +79,19 @@ public class OPATPanelGDChallengeRankItem : UIControllerBase
 				_ => "Num", 
 			});
 		}
-		UIUtility.SetPlayerHead(_1, m_charImg, m_rarityImg, m_headDummy.transform, _1: false);
-		UIUtility.SetPlayerNameplate(m_namePlateDummy.transform, _1.EquipTitleId);
-		m_playerNameText.SetTextSafely(_1.Name);
-		m_levelText.SetTextSafely(_1.Level);
-		m_serverNameText.SetTextSafely(_1);
-		m_turnCountText.SetTextSafely(string.Format(StringTableId.StringTableId_GDTurnCont.GetString(), _1));
+		UIUtility.SetPlayerHead(p1, m_charImg, m_rarityImg, m_headDummy.transform, p5: false);
+		UIUtility.SetPlayerNameplate(m_namePlateDummy.transform, p1.EquipTitleId);
+		m_playerNameText.SetTextSafely(p1.Name);
+		m_levelText.SetTextSafely(p1.Level);
+		m_serverNameText.SetTextSafely(p3);
+		m_turnCountText.SetTextSafely(string.Format(StringTableId.StringTableId_GDTurnCont.GetString(), p4));
 		m_itemState.SetToUIStateExtra("Normal");
 	}
 
-	public void ShowEmptyState(int _1)
+	public void ShowEmptyState(int p1)
 	{
-		m_rankNumText.SetTextSafely(UIUtility.GetChineseNumbers(_1));
-		m_rankNumState.SetToUIStateExtra(_1 switch
+		m_rankNumText.SetTextSafely(UIUtility.GetChineseNumbers(p1));
+		m_rankNumState.SetToUIStateExtra(p1 switch
 		{
 			3 => "three", 
 			2 => "two", 

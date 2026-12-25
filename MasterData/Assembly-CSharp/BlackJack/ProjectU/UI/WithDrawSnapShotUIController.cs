@@ -97,25 +97,25 @@ public class WithDrawSnapShotUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_sanpShoImgPool = new GameObjectPool<WithDrawSnapShotImgItemUI>();
 		m_sanpShoImgPool.Setup(m_itemPrefab, m_content);
-		m_itemPrefab.SetActiveSafely(_1: false);
+		m_itemPrefab.SetActiveSafely(p2: false);
 		m_enemyPool = new GameObjectPool<WithDrawSnapShotEnemyItemUI>();
 		m_enemyPool.Setup(m_enemyPrefab, m_enemeyGroup);
-		m_enemyPrefab.SetActiveSafely(_1: false);
+		m_enemyPrefab.SetActiveSafely(p2: false);
 		m_playerHeroPool = new GameObjectPool<WithDrawSnapShotPlayerHeroItemUI>();
 		m_playerHeroPool.Setup(m_heroPrefab, m_heroGroup);
-		m_heroPrefab.SetActiveSafely(_1: false);
+		m_heroPrefab.SetActiveSafely(p2: false);
 		m_skillDesUI = SkillDescUIController.Create(transform);
-		m_skillDesUI.SetActiveSafely(_1: false);
+		m_skillDesUI.SetActiveSafely(p2: false);
 	}
 
-	public static WithDrawSnapShotUIController Create(Transform _1)
+	public static WithDrawSnapShotUIController Create(Transform p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<WithDrawSnapShotUIController>(Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/RegretChessPrefab.prefab"), _1));
+		return GameObjectUtility.AddControllerToGameObject<WithDrawSnapShotUIController>(Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/RegretChessPrefab.prefab"), p1));
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			RefreshScrollViewPadding();
 		}
@@ -123,8 +123,8 @@ public class WithDrawSnapShotUIController : UIControllerBase
 		{
 			TryStopRunningCoroutine();
 		}
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.WithDrawUI, !_1);
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.WithDrawUI, !p1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -150,12 +150,12 @@ public class WithDrawSnapShotUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshBottomUIByTurnIndex(int _1)
+	public void RefreshBottomUIByTurnIndex(int p1)
 	{
-		int key = _1 + 1;
+		int key = p1 + 1;
 		if (!m_snapShotDic.TryGetValue(key, out var value))
 		{
-			Debug.LogError($"找不到悔棋快照 turnIndex:{_1}");
+			Debug.LogError($"找不到悔棋快照 turnIndex:{p1}");
 			return;
 		}
 		m_aliveEnemyNumText.text = value.TurnData.AliveEnemies.Count.ToString();
@@ -163,37 +163,37 @@ public class WithDrawSnapShotUIController : UIControllerBase
 		RefreshPlayerHeroScrollView(value);
 	}
 
-	public void OnPanelOpen(int _1)
+	public void OnPanelOpen(int p1)
 	{
-		StartCoroutine(OnPanelOpenCoroutine(_1));
+		StartCoroutine(OnPanelOpenCoroutine(p1));
 	}
 
-	public void CenterOnItem(int _1, bool _1 = false)
+	public void CenterOnItem(int p1, bool p2 = false)
 	{
 		if (m_waitForPanelOpen)
 		{
 			return;
 		}
 		float x = m_centralScrollView.content.sizeDelta.x;
-		float value = (float)_1 * (m_itemWith + m_spacing) / x;
+		float value = (float)p1 * (m_itemWith + m_spacing) / x;
 		value = Mathf.Clamp(value, 0f, 1f);
 		float num = Mathf.Abs(m_centralScrollView.horizontalNormalizedPosition - value);
-		if (_1)
+		if (p2)
 		{
 			m_centralScrollView.horizontalNormalizedPosition = value;
-			SetSelectImg(_1);
+			SetSelectImg(p1);
 			return;
 		}
 		if (num > 0.02f)
 		{
 			m_centralScrollView.DOHorizontalNormalizedPos(value, 0.5f);
 		}
-		SetSelectImg(_1);
+		SetSelectImg(p1);
 	}
 
-	private IEnumerator OnPanelOpenCoroutine(int _1)
+	private IEnumerator OnPanelOpenCoroutine(int p1)
 	{
-		CenterOnItem(_1);
+		CenterOnItem(p1);
 		m_waitForPanelOpen = true;
 		yield return new WaitForSeconds(0.5f);
 		m_waitForPanelOpen = false;
@@ -227,11 +227,11 @@ public class WithDrawSnapShotUIController : UIControllerBase
 		return result;
 	}
 
-	private void SetSelectImg(int _1)
+	private void SetSelectImg(int p1)
 	{
 		for (int i = 0; i < m_sanpShoImgPool.GetList().Count; i++)
 		{
-			m_sanpShoImgPool.GetList().get_Item(i).SetSelectUI(i == _1);
+			m_sanpShoImgPool.GetList().get_Item(i).SetSelectUI(i == p1);
 		}
 	}
 
@@ -280,24 +280,24 @@ public class WithDrawSnapShotUIController : UIControllerBase
 		return false;
 	}
 
-	private void RefreshEnemyScrollView(WithDrawSnapShot _1)
+	private void RefreshEnemyScrollView(WithDrawSnapShot p1)
 	{
 		m_enemyPool.Deactive();
 		m_enemyScrollView.ScrollToTop();
-		RefreshEnemy(_1, _1: true);
-		RefreshEnemy(_1, _1: false);
+		RefreshEnemy(p1, p2: true);
+		RefreshEnemy(p1, p2: false);
 	}
 
-	private void RefreshEnemy(WithDrawSnapShot _1, bool _1)
+	private void RefreshEnemy(WithDrawSnapShot p1, bool p2)
 	{
-		foreach (WithDrawSnapShotActorData aliveEnemy in _1.TurnData.AliveEnemies)
+		foreach (WithDrawSnapShotActorData aliveEnemy in p1.TurnData.AliveEnemies)
 		{
-			if (aliveEnemy.IsBoss != _1)
+			if (aliveEnemy.IsBoss != p2)
 			{
 				continue;
 			}
-			WithDrawSnapShotEnemyItemUI item = m_enemyPool.Allocate(out var _2);
-			if (_2)
+			WithDrawSnapShotEnemyItemUI item = m_enemyPool.Allocate(out var p3);
+			if (p3)
 			{
 				item.m_btn.AddClickListener(() =>
 				{
@@ -310,25 +310,25 @@ public class WithDrawSnapShotUIController : UIControllerBase
 			}
 			item.RefreshUI(aliveEnemy);
 		}
-		m_enemyNoneGroup.SetActiveSafely(_1.TurnData.AliveEnemies.Count == 0);
+		m_enemyNoneGroup.SetActiveSafely(p1.TurnData.AliveEnemies.Count == 0);
 	}
 
-	private void OnItemBtnClick(WithDrawSnapShotEnemyItemUI _1)
+	private void OnItemBtnClick(WithDrawSnapShotEnemyItemUI p1)
 	{
-		if (_1.m_actorData.IsBoss)
+		if (p1.m_actorData.IsBoss)
 		{
-			m_skillDesUI.ShowWithDrawSnapShotActorSkillDes(_1.m_actorData, _1: false);
+			m_skillDesUI.ShowWithDrawSnapShotActorSkillDes(p1.m_actorData, p2: false);
 		}
 	}
 
-	private void RefreshPlayerHeroScrollView(WithDrawSnapShot _1)
+	private void RefreshPlayerHeroScrollView(WithDrawSnapShot p1)
 	{
 		m_playerHeroPool.Deactive();
 		m_playerHeroScrollView.ScrollToTop();
-		foreach (WithDrawSnapShotActorData playerDeadActor in _1.TurnData.PlayerDeadActors)
+		foreach (WithDrawSnapShotActorData playerDeadActor in p1.TurnData.PlayerDeadActors)
 		{
 			m_playerHeroPool.Allocate().RefreshUI(playerDeadActor);
 		}
-		m_playerNoneGroup.SetActiveSafely(_1.TurnData.PlayerDeadActors.Count == 0);
+		m_playerNoneGroup.SetActiveSafely(p1.TurnData.PlayerDeadActors.Count == 0);
 	}
 }

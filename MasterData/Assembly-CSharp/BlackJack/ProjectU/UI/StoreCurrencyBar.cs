@@ -57,32 +57,32 @@ public class StoreCurrencyBar : UIControllerBase
 		{
 			m_voucherSlotCtrl = GameObjectUtility.AddControllerToGameObject<StoreVoucherCurrencySlot>(m_voucherSlot);
 		}
-		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024jod(OnChange);
+		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024lpd(OnChange);
 	}
 
 	public override void Clear()
 	{
-		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024Jod(OnChange);
+		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024Lpd(OnChange);
 		base.Clear();
 	}
 
-	public void OnChange(CurrencyType _1, long _1)
+	public void OnChange(CurrencyType p1, long p2)
 	{
 		for (int i = 0; i < m_currencySlotCtrl.Count; i++)
 		{
 			if (!(m_currencySlotCtrl.get_Item(i) == null))
 			{
-				m_currencySlotCtrl.get_Item(i).OnChange(_1, _1);
+				m_currencySlotCtrl.get_Item(i).OnChange(p1, p2);
 			}
 		}
 	}
 
-	public void Show(List<CurrencyType> _1, bool _1 = false)
+	public void Show(List<CurrencyType> p1, bool p2 = false)
 	{
 		List<int> list = new List<int>();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			foreach (CurrencyType item in _1)
+			foreach (CurrencyType item in p1)
 			{
 				list.Add((int)item);
 			}
@@ -90,19 +90,19 @@ public class StoreCurrencyBar : UIControllerBase
 		ShowItems(list);
 		if (m_voucherSlotCtrl != null)
 		{
-			m_voucherSlotCtrl.SetShowState(_1);
+			m_voucherSlotCtrl.SetShowState(p2);
 		}
 	}
 
-	public void ShowItems(List<int> _1)
+	public void ShowItems(List<int> p1)
 	{
 		m_showCurrency.Clear();
-		m_currencyFameSlotCtrl.SetActiveSafely(_1: false);
-		if (_1 != null)
+		m_currencyFameSlotCtrl.SetActiveSafely(p2: false);
+		if (p1 != null)
 		{
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p1.Count; i++)
 			{
-				int num = _1.get_Item(i);
+				int num = p1.get_Item(i);
 				if (m_currencyFameSlotCtrl != null && num == 34)
 				{
 					m_currencyFameSlotCtrl.Show();
@@ -138,10 +138,10 @@ public class StoreCurrencyBar : UIControllerBase
 			{
 				if (i >= m_showCurrency.Count)
 				{
-					m_currencySlotCtrl.get_Item(i).SetActiveSafely(_1: false);
+					m_currencySlotCtrl.get_Item(i).SetActiveSafely(p2: false);
 					continue;
 				}
-				m_currencySlotCtrl.get_Item(i).SetActiveSafely(_1: true);
+				m_currencySlotCtrl.get_Item(i).SetActiveSafely(p2: true);
 				m_currencySlotCtrl.get_Item(i).ShowItem(m_showCurrency.get_Item(i));
 			}
 		}

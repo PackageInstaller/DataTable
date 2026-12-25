@@ -1,5 +1,12 @@
 [
   {
+    "ID": 611086073,
+    "ReturnToIdle": true,
+    "Path": "Assets/GameProject/RuntimeAssets/Characters/Common_ABS/SkillAnnounceDrama_Fx.prefab",
+    "SkillSound": 611086071,
+    "StartEffect": 108600066
+  },
+  {
     "ID": 611086074,
     "ReturnToIdle": true,
     "Path": "Assets/GameProject/RuntimeAssets/Characters/Common_ABS/SkillAnnounceDrama_Fx.prefab",
@@ -2449,22 +2456,5 @@
       100
     ],
     "SkillSound": 611102221
-  },
-  {
-    "ID": 611102231,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill03",
-    "CastEffect": [
-      110200200,
-      810601280
-    ],
-    "OnHitEffect": [
-      10000002
-    ],
-    "BloodDamageShow": [
-      100
-    ],
-    "SkillSound": 611102231
   }
 ]

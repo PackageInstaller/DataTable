@@ -1,5 +1,61 @@
 [
   {
+    "ID": 1402011,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100140200,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1402_Voice_Line_Interaction",
+    "NameStrKey": "ST:52091",
+    "WordStrKey": "ST:245452"
+  },
+  {
+    "ID": 1402012,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100140200,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1402_Voice_Line_Interaction_2",
+    "NameStrKey": "ST:52091",
+    "WordStrKey": "ST:245453"
+  },
+  {
+    "ID": 1402013,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100140200,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1402_Voice_Line_Victory",
+    "NameStrKey": "ST:52088",
+    "WordStrKey": "ST:245454"
+  },
+  {
+    "ID": 1402014,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100140200,
+        "P2": 1
+      }
+    ],
+    "Animation": "idle_Smile",
+    "Voice": "HO_1402_Voice_Line_Victory_2",
+    "NameStrKey": "ST:52088",
+    "WordStrKey": "ST:245455"
+  },
+  {
     "ID": 1402015,
     "UnlockValue": [
       {
@@ -1030,61 +1086,5 @@
     "Voice": "HO_1404_Voice_Line_Failure_2",
     "NameStrKey": "ST:52090",
     "WordStrKey": "ST:259073"
-  },
-  {
-    "ID": 1404018,
-    "UnlockValue": [
-      {
-        "CondType": "ConditionType_CharacterLevel",
-        "P1": 100140400,
-        "P2": 1
-      }
-    ],
-    "Animation": "idle_Sad",
-    "Voice": "HO_1404_Voice_Line_Failure_3",
-    "NameStrKey": "ST:52090",
-    "WordStrKey": "ST:259074"
-  },
-  {
-    "ID": 1404019,
-    "UnlockValue": [
-      {
-        "CondType": "ConditionType_CharacterLevel",
-        "P1": 100140400,
-        "P2": 1
-      }
-    ],
-    "Animation": "idle_Smile",
-    "Voice": "HO_1404_Voice_Line_Call",
-    "NameStrKey": "ST:52086",
-    "WordStrKey": "ST:259070"
-  },
-  {
-    "ID": 1404020,
-    "UnlockValue": [
-      {
-        "CondType": "ConditionType_CharacterLevel",
-        "P1": 100140400,
-        "P2": 1
-      }
-    ],
-    "Animation": "idle_Normal",
-    "Voice": "HO_1404_Voice_Line_Break",
-    "NameStrKey": "ST:52091",
-    "WordStrKey": "ST:259071"
-  },
-  {
-    "ID": 1404021,
-    "UnlockValue": [
-      {
-        "CondType": "ConditionType_CharacterLevel",
-        "P1": 100140400,
-        "P2": 10
-      }
-    ],
-    "Animation": "idle_Normal",
-    "Voice": "HO_1404_Voice_Line_Speech",
-    "NameStrKey": "ST:52091",
-    "WordStrKey": "ST:259075"
   }
 ]

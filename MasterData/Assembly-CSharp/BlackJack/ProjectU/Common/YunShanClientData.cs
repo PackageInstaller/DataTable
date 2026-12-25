@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class YunShanClientData
 {
 	[CompilerGenerated]
-	private int _0024exA;
+	private int _0024ZxA;
 
 	[CompilerGenerated]
-	private int _0024ExA;
+	private int _0024aXA;
 
 	public List<int> TeamMemberList = new List<int>();
 
@@ -18,12 +18,12 @@ public class YunShanClientData
 		[CompilerGenerated]
 		get
 		{
-			return _0024exA;
+			return _0024ZxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024exA = value;
+			_0024ZxA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class YunShanClientData
 		[CompilerGenerated]
 		get
 		{
-			return _0024ExA;
+			return _0024aXA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ExA = value;
+			_0024aXA = value;
 		}
 	}
 }

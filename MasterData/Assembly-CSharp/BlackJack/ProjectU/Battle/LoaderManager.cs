@@ -37,23 +37,23 @@ public class LoaderManager : Singleton<LoaderManager>
 		}
 	}
 
-	public bool AddLoader(LoaderBase _1)
+	public bool AddLoader(LoaderBase p1)
 	{
-		int num = _1.ID();
+		int num = p1.ID();
 		if (!LoaderDict.ContainsKey(num) && !MonoSingleton<CharacterResourceManager>.Instance.ContainCharacter(num))
 		{
-			LoaderDict.Add(num, _1);
+			LoaderDict.Add(num, p1);
 			return true;
 		}
 		return false;
 	}
 
-	public void StartLoad(Action _1, bool _1 = false)
+	public void StartLoad(Action p1, bool p2 = false)
 	{
 		meState = E_STATE.E_LOADING;
-		if (_1 != null)
+		if (p1 != null)
 		{
-			mFinishLoaderCBList.Add(_1);
+			mFinishLoaderCBList.Add(p1);
 		}
 		miLoadCount = 0;
 		miLoadTick = 0;
@@ -61,7 +61,7 @@ public class LoaderManager : Singleton<LoaderManager>
 		{
 			if (value.LoadState != LoaderBase.LoaderState.Running && value.LoadState != LoaderBase.LoaderState.End)
 			{
-				miLoadCount += value.StartLoad(OnCompleteLoadAll, _1);
+				miLoadCount += value.StartLoad(OnCompleteLoadAll, p2);
 			}
 		}
 		if (miLoadCount == 0)
@@ -90,43 +90,43 @@ public class LoaderManager : Singleton<LoaderManager>
 		}
 	}
 
-	public UnityEngine.Object GetResource(string _1, bool _1 = true)
+	public UnityEngine.Object GetResource(string p1, bool p2 = true)
 	{
-		return GetResource<UnityEngine.Object>(_1);
+		return GetResource<UnityEngine.Object>(p1);
 	}
 
-	public T GetResource<T>(string _1) where T : UnityEngine.Object
+	public T GetResource<T>(string p1) where T : UnityEngine.Object
 	{
-		if (!TryGetResource<T>(_1, out var _2))
+		if (!TryGetResource<T>(p1, out var p2))
 		{
 			bool hasInstance = Singleton<BattleResourceScheduler>.HasInstance;
 			if (hasInstance)
 			{
-				Singleton<BattleResourceScheduler>.Instance.LogSyncFallback(_1, "LoaderManager.GetResource");
+				Singleton<BattleResourceScheduler>.Instance.LogSyncFallback(p1, "LoaderManager.GetResource");
 			}
-			_2 = ResourceManager.Instance.LoadAssetSync<T>(_1);
+			p2 = ResourceManager.Instance.LoadAssetSync<T>(p1);
 			if (hasInstance)
 			{
-				Singleton<BattleResourceScheduler>.Instance.RegisterSyncResource(_1, _2);
+				Singleton<BattleResourceScheduler>.Instance.RegisterSyncResource(p1, p2);
 			}
 		}
-		return _2;
+		return p2;
 	}
 
-	public bool TryGetResource<T>(string _1, out T _1) where T : UnityEngine.Object
+	public bool TryGetResource<T>(string p1, out T p2) where T : UnityEngine.Object
 	{
-		_1 = MonoSingleton<CharacterResourceManager>.Instance.GetResource<T>(_1);
-		bool flag = _1 != null;
+		p2 = MonoSingleton<CharacterResourceManager>.Instance.GetResource<T>(p1);
+		bool flag = p2 != null;
 		if (!flag && Singleton<BattleResourceScheduler>.HasInstance)
 		{
-			flag = Singleton<BattleResourceScheduler>.Instance.TryGetResource<T>(_1, out _1);
+			flag = Singleton<BattleResourceScheduler>.Instance.TryGetResource<T>(p1, out p2);
 		}
 		return flag;
 	}
 
-	private void OnCompleteLoadAll(LoaderBase _1)
+	private void OnCompleteLoadAll(LoaderBase p1)
 	{
-		MonoSingleton<CharacterResourceManager>.Instance.AddCharacter(_1.ID(), _1.GetResObjMap());
+		MonoSingleton<CharacterResourceManager>.Instance.AddCharacter(p1.ID(), p1.GetResObjMap());
 		miLoadTick++;
 		if (miLoadTick == miLoadCount)
 		{

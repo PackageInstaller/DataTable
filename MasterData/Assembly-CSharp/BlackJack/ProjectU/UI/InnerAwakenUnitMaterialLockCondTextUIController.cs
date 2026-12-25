@@ -19,30 +19,30 @@ public class InnerAwakenUnitMaterialLockCondTextUIController : MonoBehaviour
 		m_colorStateCtrl = transform.GetComponent<CommonUIStateController>();
 	}
 
-	public void UpdateViewFroSkill(int _1, bool _1)
+	public void UpdateViewFroSkill(int p1, bool p2)
 	{
-		m_colorStateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Red");
-		string text = _1 switch
+		m_colorStateCtrl.SetToUIStateExtra(p2 ? "Normal" : "Red");
+		string text = p1 switch
 		{
-			1 => ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerForceSkill1), 
-			0 => ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerForceSkill0), 
-			_ => ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerForceSkill2), 
+			1 => ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerForceSkill1), 
+			0 => ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerForceSkill0), 
+			_ => ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerForceSkill2), 
 		};
-		m_descTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerForceSkillTip) + " " + text;
+		m_descTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerForceSkillTip) + " " + text;
 	}
 
-	public void UpdateViewForInner(InnerPowerType _1, int _1, int _1)
+	public void UpdateViewForInner(InnerPowerType p1, int p2, int p3)
 	{
-		m_colorStateCtrl.SetToUIStateExtra((_1 >= _1) ? "Normal" : "Red");
-		string text = ((_1 != InnerPowerType.InnerPowerType_Unknow) ? CharacterInnerUIUtil.TypeStrs[(int)(_1 - 1)] : string.Empty);
-		string text2 = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNeedInnerLevel), text + "-", UIUtility.GetComplexChineseNumber(_1));
+		m_colorStateCtrl.SetToUIStateExtra((p3 >= p2) ? "Normal" : "Red");
+		string text = ((p1 != InnerPowerType.InnerPowerType_Unknow) ? CharacterInnerUIUtil.TypeStrs[(int)(p1 - 1)] : string.Empty);
+		string text2 = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerNeedInnerLevel), text + "-", UIUtility.GetComplexChineseNumber(p2));
 		m_descTxt.text = text2;
 	}
 
-	public void UpdateViewForHeroLv(int _1, int _1)
+	public void UpdateViewForHeroLv(int p1, int p2)
 	{
-		m_colorStateCtrl.SetToUIStateExtra((_1 >= _1) ? "Normal" : "Red");
-		string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNeedCharLevel), _1);
+		m_colorStateCtrl.SetToUIStateExtra((p2 >= p1) ? "Normal" : "Red");
+		string text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerNeedCharLevel), p1);
 		m_descTxt.text = text;
 	}
 }

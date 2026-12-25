@@ -9,10 +9,10 @@ public class FriendFindNetTask : NetWorkTaskBase
 
 	private string m_partialName;
 
-	public FriendFindNetTask(int _1, string _1)
+	public FriendFindNetTask(int p1, string p2)
 	{
-		m_bornChannelID = _1;
-		m_partialName = _1;
+		m_bornChannelID = p1;
+		m_partialName = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -39,9 +39,9 @@ public class FriendFindNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendPlayerFindReq(m_bornChannelID, m_partialName);
 	}
 
-	protected void OnFriendFindAck(int _1)
+	protected void OnFriendFindAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

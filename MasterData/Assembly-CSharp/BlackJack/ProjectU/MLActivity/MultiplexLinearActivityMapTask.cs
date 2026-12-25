@@ -22,7 +22,7 @@ using UnityEngine.SceneManagement;
 
 namespace BlackJack.ProjectU.MLActivity;
 
-public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
+public class MultiplexLinearActivityMapTask(string p1) : MapSceneTaskBase(p1)
 {
 	private static bool testb;
 
@@ -80,12 +80,12 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 
 	protected override LayerDesc[] LayerDescArray => m_layerDes;
 
-	public static MultiplexLinearActivityMapTask StartTask(int _1)
+	public static MultiplexLinearActivityMapTask StartTask(int p1)
 	{
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = null;
 		foreach (KeyValuePair<int, ConfigDataUnrealSeaSetting> item in ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaSetting())
 		{
-			if (item.Value.ActivityID == _1)
+			if (item.Value.ActivityID == p1)
 			{
 				configDataUnrealSeaSetting = item.Value;
 				break;
@@ -111,36 +111,36 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 		return multiplexLinearActivityMapTask;
 	}
 
-	public MultiplexLinearActivityUITask StartUITask(UIIntent _1)
+	public MultiplexLinearActivityUITask StartUITask(UIIntent p1)
 	{
-		mUITask = MultiplexLinearActivityUITask.StartTask(_1);
+		mUITask = MultiplexLinearActivityUITask.StartTask(p1);
 		mUITask.MapTask = this;
 		return mUITask;
 	}
 
-	public void ReturnToPrevMapTask(Action _1)
+	public void ReturnToPrevMapTask(Action p1)
 	{
 		if (mbRetCampOrWorld)
 		{
 			CommonUITask.Instance.EnterCamp(() =>
 			{
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1();
+					p1();
 				}
 				return true;
 			});
 		}
 		else
 		{
-			CommonUITask.Instance.EnterWorldMap(0, 0, _1: true, _1);
+			CommonUITask.Instance.EnterWorldMap(0, 0, p3: true, p1);
 		}
 	}
 
-	public void Close(Action _1)
+	public void Close(Action p1)
 	{
 		Stop();
-		ReturnToPrevMapTask(_1);
+		ReturnToPrevMapTask(p1);
 	}
 
 	public void Initial()
@@ -158,7 +158,7 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 
 	public void Enter()
 	{
-		ShowScene(_1: true);
+		ShowScene(p1: true);
 		CreateCharacters();
 		mMoveSetting.Initial(this);
 		ShowHud();
@@ -169,7 +169,7 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 			AudioPlayUtility.PlayBackGroundMusic(mSetting.BGM);
 		}
 		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(mSetting.Video);
-		if (IsFirstEnter(_1: true) && (!string.IsNullOrEmpty(mSetting.StartTimeline) || configDataCutInVideo != null))
+		if (IsFirstEnter(p1: true) && (!string.IsNullOrEmpty(mSetting.StartTimeline) || configDataCutInVideo != null))
 		{
 			if (configDataCutInVideo != null)
 			{
@@ -193,11 +193,11 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 	public void RefreshRedMark()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		int dayOfYear = UnnaturalTimeCalculator._0024vMb(projectUPlayerContext.GetCurrServerTime()).DayOfYear;
-		if (!projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
+		int dayOfYear = UnnaturalTimeCalculator._0024bNb(projectUPlayerContext.GetCurrServerTime()).DayOfYear;
+		if (!projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear))
 		{
-			projectUPlayerContext.GamePlayer._0024wzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
-			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
+			projectUPlayerContext.GamePlayer._0024yaD(GameFunctionType.GameFunctionType_UnrealSeaStarReward);
+			projectUPlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_UnrealSeaStarReward, dayOfYear);
 		}
 	}
 
@@ -229,20 +229,20 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 		return false;
 	}
 
-	protected override void PostUpdateView(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void PostUpdateView(MapSceneUpdatePipeLineCtxBase p1)
 	{
-		base.PostUpdateView(_1);
+		base.PostUpdateView(p1);
 		if (m_mainLayer.State != SceneLayerBase.LayerState.InStack)
 		{
 			BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.PushLayer(m_mainLayer);
 		}
 	}
 
-	public bool CanInteractionWithScene(bool _1 = false)
+	public bool CanInteractionWithScene(bool p1 = false)
 	{
 		if (!IsUpdatePipeLineEnd)
 		{
-			if (_1)
+			if (p1)
 			{
 				Debug.Log("CanInteractionWithScene:IsUpdatePipeLineEnd");
 			}
@@ -251,34 +251,34 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 		return true;
 	}
 
-	public void ShowScene(bool _1)
+	public void ShowScene(bool p1)
 	{
 		UnitySceneLayer unitySceneLayer = m_layerArray[0] as UnitySceneLayer;
 		if (unitySceneLayer != null)
 		{
 			foreach (GameObject unitySceneRootObj in unitySceneLayer.UnitySceneRootObjs)
 			{
-				unitySceneRootObj.SetActiveSafely(_1);
+				unitySceneRootObj.SetActiveSafely(p1);
 			}
 		}
-		if (_1)
+		if (p1)
 		{
 			UnityEngine.SceneManagement.SceneManager.SetActiveScene(unitySceneLayer.Scene);
 		}
 	}
 
-	protected override void StartLoadStaticRes(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void StartLoadStaticRes(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		m_layerDes = new LayerDesc[1];
 		m_layerDes[0].m_isUILayer = false;
 		m_layerDes[0].m_layerName = Path.GetFileName(msScenePrefab);
 		m_layerDes[0].m_layerResPath = msScenePrefab;
-		base.StartLoadStaticRes(_1);
+		base.StartLoadStaticRes(p1);
 	}
 
-	protected override bool OnStart(object _1, Action<bool> _1)
+	protected override bool OnStart(object p1, Action<bool> p2)
 	{
-		mSetting = (ConfigDataUnrealSeaSetting)_1;
+		mSetting = (ConfigDataUnrealSeaSetting)p1;
 		mCfgs.Clear();
 		foreach (KeyValuePair<int, ConfigDataUnrealSeaInfo> item in ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaInfo())
 		{
@@ -289,13 +289,13 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		UnRegisterEvent();
 		RegisterEvent();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(object _1 = null, Action<bool> _1 = null)
+	protected override bool OnResume(object p1 = null, Action<bool> p2 = null)
 	{
 		StartUpdatePipeLine();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnUpdate()
@@ -345,12 +345,12 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	protected override bool IsNeedCollectAllDynamicResForLoad(MapSceneUpdatePipeLineCtxBase _1)
+	protected override bool IsNeedCollectAllDynamicResForLoad(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		return mSlotSettings != null;
 	}
 
-	protected override List<string> CollectAllDynamicResForLoad(MapSceneUpdatePipeLineCtxBase _1)
+	protected override List<string> CollectAllDynamicResForLoad(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		dynamicResPrefab.Clear();
 		for (int i = 0; i < mSlotSettings.Length; i++)
@@ -363,12 +363,12 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 		return dynamicResPrefab;
 	}
 
-	protected override void StartLoadDynamicRes(List<string> _1, MapSceneUpdatePipeLineCtxBase _1)
+	protected override void StartLoadDynamicRes(List<string> p1, MapSceneUpdatePipeLineCtxBase p2)
 	{
-		base.StartLoadDynamicRes(_1, _1);
+		base.StartLoadDynamicRes(p1, p2);
 	}
 
-	protected override void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		mSlotSettings = null;
 		UnitySceneLayer unitySceneLayer = m_layerArray[0] as UnitySceneLayer;
@@ -410,12 +410,12 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 			m_newCharacterManager = new NewCharacterManager();
 			m_newCharacterManager.Init(null, camera);
 		}
-		base.OnLoadStaticResCompleted(_1);
+		base.OnLoadStaticResCompleted(p1);
 	}
 
-	protected override void UpdateView(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void UpdateView(MapSceneUpdatePipeLineCtxBase p1)
 	{
-		base.UpdateView(_1);
+		base.UpdateView(p1);
 	}
 
 	public void ShowHud()
@@ -433,14 +433,14 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	public void FocusToMoveCharacter(bool _1 = true)
+	public void FocusToMoveCharacter(bool p1 = true)
 	{
-		mCameraCtrl.SetCameraPosition(mMoveSetting.MoveTrans.position, 0f, _1: true, null, -1f);
+		mCameraCtrl.SetCameraPosition(mMoveSetting.MoveTrans.position, 0f, p3: true, null, -1f);
 	}
 
-	public void FollowMoveCharacter(bool _1)
+	public void FollowMoveCharacter(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			mCameraCtrl.SetFollowActorMode(mMoveSetting.MoveTrans, CameraFollowMode.Follow);
 		}
@@ -450,23 +450,23 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	public void FocusToNode(int _1)
+	public void FocusToNode(int p1)
 	{
-		if (_1 >= 0 && _1 < mMoveSetting.Nodes.Length)
+		if (p1 >= 0 && p1 < mMoveSetting.Nodes.Length)
 		{
-			MLCharacterSlotSetting mLCharSlotSetting = mMoveSetting.Nodes[_1].MLCharSlotSetting;
+			MLCharacterSlotSetting mLCharSlotSetting = mMoveSetting.Nodes[p1].MLCharSlotSetting;
 			if (mLCharSlotSetting != null && mLCharSlotSetting.Character != null && mLCharSlotSetting.Character.ChrObj != null)
 			{
-				mCameraCtrl.SetCameraPosition(mMoveSetting.Nodes[_1].MLCharSlotSetting.Character.ChrObj.transform.position, 0f, _1: false, null, -1f);
+				mCameraCtrl.SetCameraPosition(mMoveSetting.Nodes[p1].MLCharSlotSetting.Character.ChrObj.transform.position, 0f, p3: false, null, -1f);
 			}
 		}
 	}
 
-	public MLCharacter GetNodeCharacter(int _1)
+	public MLCharacter GetNodeCharacter(int p1)
 	{
-		if (_1 >= 0 && _1 < mMoveSetting.Nodes.Length)
+		if (p1 >= 0 && p1 < mMoveSetting.Nodes.Length)
 		{
-			MLCharacterSlotSetting mLCharSlotSetting = mMoveSetting.Nodes[_1].MLCharSlotSetting;
+			MLCharacterSlotSetting mLCharSlotSetting = mMoveSetting.Nodes[p1].MLCharSlotSetting;
 			if (mLCharSlotSetting != null && mLCharSlotSetting.Character != null && mLCharSlotSetting.Character.ChrObj != null)
 			{
 				return mLCharSlotSetting.Character;
@@ -475,15 +475,15 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 		return null;
 	}
 
-	public void ActivateSceneNodeByIdx(int _1, bool _1)
+	public void ActivateSceneNodeByIdx(int p1, bool p2)
 	{
-		if (!(mScnObjSetting == null) && mScnObjSetting.SceneObjs != null && mScnObjSetting.SceneObjs.Count != 0 && _1 >= 0 && _1 < mScnObjSetting.SceneObjs.Count && !(mScnObjSetting.SceneObjs.get_Item(_1) == null))
+		if (!(mScnObjSetting == null) && mScnObjSetting.SceneObjs != null && mScnObjSetting.SceneObjs.Count != 0 && p1 >= 0 && p1 < mScnObjSetting.SceneObjs.Count && !(mScnObjSetting.SceneObjs.get_Item(p1) == null))
 		{
-			mScnObjSetting.SceneObjs.get_Item(_1).SetActiveSafely(_1);
+			mScnObjSetting.SceneObjs.get_Item(p1).SetActiveSafely(p2);
 		}
 	}
 
-	public void ActivateSceneNodeByName(string _1, bool _1)
+	public void ActivateSceneNodeByName(string p1, bool p2)
 	{
 		if (mScnObjSetting == null || mScnObjSetting.SceneObjs == null || mScnObjSetting.SceneObjs.Count == 0)
 		{
@@ -491,9 +491,9 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		for (int i = 0; i < mScnObjSetting.SceneObjs.Count; i++)
 		{
-			if (mScnObjSetting.SceneObjs.get_Item(i) != null && mScnObjSetting.SceneObjs.get_Item(i).name == _1)
+			if (mScnObjSetting.SceneObjs.get_Item(i) != null && mScnObjSetting.SceneObjs.get_Item(i).name == p1)
 			{
-				mScnObjSetting.SceneObjs.get_Item(i).SetActiveSafely(_1);
+				mScnObjSetting.SceneObjs.get_Item(i).SetActiveSafely(p2);
 			}
 		}
 	}
@@ -545,57 +545,57 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	protected IEnumerator StartViewCoroutine(bool _1 = true)
+	protected IEnumerator StartViewCoroutine(bool p1 = true)
 	{
-		_ = _1;
+		_ = p1;
 		yield return 0;
 	}
 
-	public bool IsFirstEnter(bool _1 = false)
+	public bool IsFirstEnter(bool p1 = false)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (mSetting != null && !projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSea, mSetting.ActivityID))
+		if (mSetting != null && !projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_UnrealSea, mSetting.ActivityID))
 		{
-			if (_1)
+			if (p1)
 			{
-				projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSea, mSetting.ActivityID);
+				projectUPlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_UnrealSea, mSetting.ActivityID);
 			}
 			return true;
 		}
 		return false;
 	}
 
-	public static bool IsFirstUnLockNode(int _1, bool _1 = false)
+	public static bool IsFirstUnLockNode(int p1, bool p2 = false)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (!projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_UnrealSeaDialog, _1))
+		if (!projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_UnrealSeaDialog, p1))
 		{
-			if (_1)
+			if (p2)
 			{
-				projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_UnrealSeaDialog, _1);
+				projectUPlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_UnrealSeaDialog, p1);
 			}
 			return true;
 		}
 		return false;
 	}
 
-	public bool PlayTimeLine(string _1, Action _1)
+	public bool PlayTimeLine(string p1, Action p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return true;
 		}
-		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(_1);
+		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(p1);
 		if (gameObject != null)
 		{
-			GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(gameObject);
+			GameObject p3 = GameObjectInstanteUtil.Instantiate(gameObject);
 			mUITask.m_ctrl.Hide();
-			mTimelinePlayer.PlayTimeLine(gameObject2, _1: true, mCameraCtrl.MainCamera.GetComponent<CinemachineBrain>(), () =>
+			mTimelinePlayer.PlayTimeLine(p3, p2: true, mCameraCtrl.MainCamera.GetComponent<CinemachineBrain>(), () =>
 			{
 				mUITask.m_ctrl.Show();
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			}, null);
 			return true;
@@ -603,10 +603,10 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 		return false;
 	}
 
-	public void CollapseActionState(int _1)
+	public void CollapseActionState(int p1)
 	{
 		mMapActionState.Clear();
-		for (int num = _1; num >= 0; num--)
+		for (int num = p1; num >= 0; num--)
 		{
 			RepeatedField<int> unLockAfterAction = mMoveSetting.Nodes[num].Cfg.UnLockAfterAction;
 			for (int num2 = unLockAfterAction.Count - 1; num2 >= 0; num2--)
@@ -639,7 +639,7 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 
 	public void OnEnterEnd()
 	{
-		if (IsFirstUnLockNode(mMoveSetting.Nodes[mMoveSetting.CurNodeIdx].Cfg.ID, _1: true))
+		if (IsFirstUnLockNode(mMoveSetting.Nodes[mMoveSetting.CurNodeIdx].Cfg.ID, p2: true))
 		{
 			CollapseActionState(mMoveSetting.CurNodeIdx - 1);
 			if (mMoveSetting.CurNodeIdx == mMoveSetting.Nodes.Length - 1)
@@ -664,7 +664,7 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	public void OnCurNodeFinish(ConfigDataUnrealSeaInfo _1)
+	public void OnCurNodeFinish(ConfigDataUnrealSeaInfo p1)
 	{
 		int num = -1;
 		for (int i = 0; i < mMoveSetting.Nodes.Length && mMoveSetting.Nodes[i].Cfg != null && mMoveSetting.Nodes[i].IsComplete(); i++)
@@ -676,7 +676,7 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 			mCameraCtrl.SetMaxRightMargin(mMoveSetting.Nodes[num].transform.position.x);
 		}
 		mFinishAllNode = num == mMoveSetting.Nodes.Length - 1;
-		if (!IsFirstUnLockNode(_1.ID, _1: true))
+		if (!IsFirstUnLockNode(p1.ID, p2: true))
 		{
 			return;
 		}
@@ -687,28 +687,28 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 			{
 				CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, () =>
 				{
-					mSceneActionPlayer.PlayActionList(_1.UnLockAfterAction, null);
+					mSceneActionPlayer.PlayActionList(p1.UnLockAfterAction, null);
 				});
 			}
 			else
 			{
-				mSceneActionPlayer.PlayActionList(_1.UnLockAfterAction, null);
+				mSceneActionPlayer.PlayActionList(p1.UnLockAfterAction, null);
 			}
 		}
 		else
 		{
-			mSceneActionPlayer.PlayActionList(_1.UnLockAfterAction, null);
+			mSceneActionPlayer.PlayActionList(p1.UnLockAfterAction, null);
 		}
 	}
 
-	public void SetScene(string _1)
+	public void SetScene(string p1)
 	{
-		msScenePrefab = "Assets/GameProject/RuntimeAssets/Scenes/" + _1;
+		msScenePrefab = "Assets/GameProject/RuntimeAssets/Scenes/" + p1;
 	}
 
-	public void StartCoroutine(IEnumerator _1)
+	public void StartCoroutine(IEnumerator p1)
 	{
-		m_corutineHelper.StartCorutine(_1);
+		m_corutineHelper.StartCorutine(p1);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -718,11 +718,11 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 		base.ClearAllContextAndRes();
 	}
 
-	public void OnClick(Transform _1)
+	public void OnClick(Transform p1)
 	{
 		for (int i = 0; i < mSlotSettings.Length; i++)
 		{
-			if (mSlotSettings[i].GetClickChr(_1) != null)
+			if (mSlotSettings[i].GetClickChr(p1) != null)
 			{
 				if (mSlotSettings[i].Node != null)
 				{
@@ -731,17 +731,17 @@ public class MultiplexLinearActivityMapTask(string _1) : MapSceneTaskBase(_1)
 				return;
 			}
 		}
-		if (_1 == mMoveSetting.MoveTrans || _1.IsChildOf(mMoveSetting.MoveTrans))
+		if (p1 == mMoveSetting.MoveTrans || p1.IsChildOf(mMoveSetting.MoveTrans))
 		{
 			mMoveSetting.mMoveCharacter.OnInteraction();
 		}
 	}
 
-	public void InteractionWithNode(MLMovePathNode _1)
+	public void InteractionWithNode(MLMovePathNode p1)
 	{
 		if (mSceneActionPlayer.IsActionFinish())
 		{
-			mMoveSetting.OnClickNode(_1);
+			mMoveSetting.OnClickNode(p1);
 		}
 	}
 

@@ -31,18 +31,18 @@ public class SelectBuffProcessClip : ActionProcessClip
 		BattleCTriditionalStyleBufSelectUITask.StartTask(null, actionProcessSelectBuff.m_isLevelUp, actionProcessSelectBuff.m_level, actionProcessSelectBuff.m_bufList, OnSelectBufEnd);
 	}
 
-	protected void OnSelectBufEnd(int _1)
+	protected void OnSelectBufEnd(int p1)
 	{
-		Singleton<BattleManager>.Instance.mainBattle._0024fXA(0, _1, 1);
+		Singleton<BattleManager>.Instance.mainBattle._0024zXA(0, p1, 1);
 		End();
 	}
 
 	private BattleRecord GetReplayRecord()
 	{
 		BattleBase curBattle = Singleton<BattleManager>.Instance.curBattle;
-		if (curBattle != null && curBattle._0024xCd() != null)
+		if (curBattle != null && curBattle._0024zDd() != null)
 		{
-			return curBattle._0024xCd()._0024zBd();
+			return curBattle._0024zDd()._0024add();
 		}
 		return null;
 	}

@@ -61,12 +61,12 @@ public sealed class ProStatisticalData : IMessage<ProStatisticalData>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ProStatisticalData(ProStatisticalData _1)
+	public ProStatisticalData(ProStatisticalData p1)
 		: this()
 	{
-		TypeId_ = _1.TypeId_;
-		Nums_ = _1.Nums_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TypeId_ = p1.TypeId_;
+		Nums_ = p1.Nums_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProStatisticalData : IMessage<ProStatisticalData>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProStatisticalData);
+		return Equals(p1 as ProStatisticalData);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProStatisticalData _1)
+	public bool Equals(ProStatisticalData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TypeId != _1.TypeId)
+		if (TypeId != p1.TypeId)
 		{
 			return false;
 		}
-		if (Nums != _1.Nums)
+		if (Nums != p1.Nums)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProStatisticalData : IMessage<ProStatisticalData>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TypeId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TypeId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TypeId);
 		}
 		if (Nums != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(Nums);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(Nums);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProStatisticalData : IMessage<ProStatisticalData>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProStatisticalData _1)
+	public void MergeFrom(ProStatisticalData p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TypeId != 0)
+			if (p1.TypeId != 0)
 			{
-				TypeId = _1.TypeId;
+				TypeId = p1.TypeId;
 			}
-			if (_1.Nums != 0L)
+			if (p1.Nums != 0L)
 			{
-				Nums = _1.Nums;
+				Nums = p1.Nums;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TypeId = _1.ReadInt32();
+				TypeId = p1.ReadInt32();
 				break;
 			case 16u:
-				Nums = _1.ReadInt64();
+				Nums = p1.ReadInt64();
 				break;
 			}
 		}

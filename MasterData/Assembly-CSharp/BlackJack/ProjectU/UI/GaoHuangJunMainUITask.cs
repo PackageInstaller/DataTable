@@ -49,14 +49,14 @@ public class GaoHuangJunMainUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GaoHuangJunMainUITask StartUITask(UIIntent _1, int _1, Action _1 = null, bool _1 = false, int _1 = 0, int _1 = 0)
+	public static GaoHuangJunMainUITask StartUITask(UIIntent p1, int p2, Action p3 = null, bool p4 = false, int p5 = 0, int p6 = 0)
 	{
-		activityID = _1;
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GaoHuangJunMainUITask).Name);
-		uIIntentReturnable.SetParam("isBattleBack", _1);
-		uIIntentReturnable.SetParam("chapterIndex", _1);
-		uIIntentReturnable.SetParam("SeaInfoID", _1);
-		GaoHuangJunMainUITask gaoHuangJunMainUITask = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as GaoHuangJunMainUITask;
+		activityID = p2;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(GaoHuangJunMainUITask).Name);
+		uIIntentReturnable.SetParam("isBattleBack", p4);
+		uIIntentReturnable.SetParam("chapterIndex", p5);
+		uIIntentReturnable.SetParam("SeaInfoID", p6);
+		GaoHuangJunMainUITask gaoHuangJunMainUITask = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) as GaoHuangJunMainUITask;
 		if (gaoHuangJunMainUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(GaoHuangJunMainUITask).Name);
@@ -64,35 +64,35 @@ public class GaoHuangJunMainUITask : UITask
 		return gaoHuangJunMainUITask;
 	}
 
-	public GaoHuangJunMainUITask(string _1)
-		: base(_1)
+	public GaoHuangJunMainUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_needPlayShow = true;
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_isBattleBack = uIIntentCustom.GetStructParam<bool>("isBattleBack");
 			m_lastChapter = uIIntentCustom.GetStructParam<int>("chapterIndex");
@@ -171,7 +171,7 @@ public class GaoHuangJunMainUITask : UITask
 			mainCtrl.EventOnPlayAnimEndShowUI = (Action)Delegate.Combine(mainCtrl.EventOnPlayAnimEndShowUI, new Action(OnEventPlaySceneAnimEnd));
 			if (m_isBattleBack)
 			{
-				m_mainCtrl.HideUI(_1: true);
+				m_mainCtrl.HideUI(p1: true);
 			}
 		}
 	}
@@ -205,18 +205,18 @@ public class GaoHuangJunMainUITask : UITask
 			}
 			else if (m_needPlayShow)
 			{
-				PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 				m_mainCtrl.PlayShowOnOpen(m_chapter);
 			}
 			else
 			{
-				PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 				m_mainCtrl.PlayShowIdle(m_chapter);
 			}
 		}
 		else
 		{
-			m_mainCtrl.HideUI(_1: false);
+			m_mainCtrl.HideUI(p1: false);
 			m_mainCtrl.PlayShowIdle(m_chapter);
 		}
 		m_isBattleBack = false;
@@ -225,22 +225,22 @@ public class GaoHuangJunMainUITask : UITask
 		ShowOrHideMiniGameBtn();
 	}
 
-	private void OnClose(UIControllerBase _1)
+	private void OnClose(UIControllerBase p1)
 	{
 		m_needPlayShow = true;
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_FuYunZhaoLu);
 	}
 
-	private void OnWanLiHanBtnClick(UIControllerBase _1)
+	private void OnWanLiHanBtnClick(UIControllerBase p1)
 	{
 		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_ShiLiPoGame) || !UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ShilipoMiniGame))
 		{
@@ -248,7 +248,7 @@ public class GaoHuangJunMainUITask : UITask
 		}
 		if (!MiniGameShiLiPoHelper.IsMiniGameOpen())
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityNotOpen));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityNotOpen));
 			return;
 		}
 		Debug.Log("OnWanLiHanBtnClick " + UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ShilipoMiniGame));
@@ -261,7 +261,7 @@ public class GaoHuangJunMainUITask : UITask
 		});
 	}
 
-	private void OnSummonBtnClick(UIControllerBase _1)
+	private void OnSummonBtnClick(UIControllerBase p1)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterSelect))
 		{
@@ -271,12 +271,12 @@ public class GaoHuangJunMainUITask : UITask
 		{
 			Pause();
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(activityID);
-			if (activityInfo != null && OperateActivityUIUtil.IsActivityOpen(activityInfo) && activityInfo._0024QIe() != null && activityInfo._0024QIe().OperationalActivityParms.Count > 0)
+			if (activityInfo != null && OperateActivityUIUtil.IsActivityOpen(activityInfo) && activityInfo._0024Fke() != null && activityInfo._0024Fke().OperationalActivityParms.Count > 0)
 			{
 				SelectCardUITask.StartTask(CurrentIntent, () =>
 				{
 					UITask_OnLoadAllResCompleted(typeof(SelectCardUITask));
-				}, activityInfo._0024QIe().OperationalActivityParms.get_Item(0).P2);
+				}, activityInfo._0024Fke().OperationalActivityParms.get_Item(0).P2);
 			}
 			else
 			{
@@ -288,13 +288,13 @@ public class GaoHuangJunMainUITask : UITask
 		});
 	}
 
-	private void OnStoreBtnClick(UIControllerBase _1)
+	private void OnStoreBtnClick(UIControllerBase p1)
 	{
-		int num = activityID;
-		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(num);
+		int p2 = activityID;
+		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(p2);
 		if (!storeId.HasValue)
 		{
-			Debug.LogError("GaoHuangJunActivity storeId is null ! ActivityId=" + num);
+			Debug.LogError("GaoHuangJunActivity storeId is null ! ActivityId=" + p2);
 			return;
 		}
 		StartShowFadeOutLoadingFadeIn(() =>
@@ -307,7 +307,7 @@ public class GaoHuangJunMainUITask : UITask
 		});
 	}
 
-	private void OnStartBtnClick(UIControllerBase _1)
+	private void OnStartBtnClick(UIControllerBase p1)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_UnrealSea))
 		{
@@ -350,7 +350,7 @@ public class GaoHuangJunMainUITask : UITask
 		{
 			m_chapter = m_lastChapter + 1;
 			int num = value.StartID + m_chapter;
-			while (num <= value.EndID && m_playerContext.GamePlayer._0024OzD(num))
+			while (num <= value.EndID && m_playerContext.GamePlayer._0024Qae(num))
 			{
 				num++;
 				m_chapter++;
@@ -360,7 +360,7 @@ public class GaoHuangJunMainUITask : UITask
 		m_lastChapter = -1;
 		m_chapter = 0;
 		int num2 = value.StartID + m_chapter;
-		while (num2 <= value.EndID && m_playerContext.GamePlayer._0024OzD(num2))
+		while (num2 <= value.EndID && m_playerContext.GamePlayer._0024Qae(num2))
 		{
 			m_lastChapter = m_chapter;
 			num2++;
@@ -379,14 +379,14 @@ public class GaoHuangJunMainUITask : UITask
 		return value.BGM;
 	}
 
-	private void StartShowFadeOutLoadingFadeIn(Action _1, FadeStyle _1 = FadeStyle.Black)
+	private void StartShowFadeOutLoadingFadeIn(Action p1, FadeStyle p2 = FadeStyle.Black)
 	{
-		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(_1, _1);
+		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(p1, p2);
 	}
 
-	private void UITask_OnLoadAllResCompleted(Type _1)
+	private void UITask_OnLoadAllResCompleted(Type p1)
 	{
 		CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-		UIUtility.FindUITaskWithType(_1)?.ReturnFromRedirectPipLineOnLoadAllResCompleted();
+		UIUtility.FindUITaskWithType(p1)?.ReturnFromRedirectPipLineOnLoadAllResCompleted();
 	}
 }

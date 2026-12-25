@@ -25,9 +25,9 @@ public class JiuRuCompanionResetNetTask : NetWorkTaskBase
 		m_playerContext.EventOnJiuruCompanionResetAck -= OnJiuRuTowerBattleFinishAck;
 	}
 
-	private void OnJiuRuTowerBattleFinishAck(int _1)
+	private void OnJiuRuTowerBattleFinishAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

@@ -58,9 +58,9 @@ public class AppointMainUIController : UIControllerBase
 
 	public event Action<ConfigDataAppointInfo> EventOnGoToAction;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close"));
 	}
 
 	public void UpdatePanel()
@@ -78,7 +78,7 @@ public class AppointMainUIController : UIControllerBase
 		});
 		m_currencyUICtrl = GameObjectUtility.AddControllerToGameObject<AppointTitleUIController>(m_contentGroup.gameObject);
 		m_ctrls.Setup(m_itemGroup.gameObject, m_content);
-		m_itemGroup.SetActiveSafely(_1: false);
+		m_itemGroup.SetActiveSafely(p2: false);
 	}
 
 	private void ShowTitle()
@@ -127,23 +127,23 @@ public class AppointMainUIController : UIControllerBase
 			AppointType key = (AppointType)value;
 			if (m_dicInfos.ContainsKey(key))
 			{
-				bool  = false;
-				AppointUnitInfo appointUnitInfo3 = m_dicInfos.get_Item(key);
-				AppointMainItemUICtrl appointMainItemUICtrl = m_ctrls.Allocate(out );
-				if ()
+				bool p = false;
+				AppointUnitInfo p2 = m_dicInfos.get_Item(key);
+				AppointMainItemUICtrl appointMainItemUICtrl = m_ctrls.Allocate(out p);
+				if (p)
 				{
 					appointMainItemUICtrl.EventOnGoToAction += OnEventOnGoToAction;
 				}
-				appointMainItemUICtrl.ShowItem(appointUnitInfo3);
+				appointMainItemUICtrl.ShowItem(p2);
 			}
 		}
 	}
 
-	private void OnEventOnGoToAction(AppointMainItemUICtrl _1)
+	private void OnEventOnGoToAction(AppointMainItemUICtrl p1)
 	{
-		if (_1.m_appointInfo.m_isComplete && EventOnGoToAction != null)
+		if (p1.m_appointInfo.m_isComplete && EventOnGoToAction != null)
 		{
-			EventOnGoToAction(_1.m_appointInfo.m_config);
+			EventOnGoToAction(p1.m_appointInfo.m_config);
 		}
 	}
 }

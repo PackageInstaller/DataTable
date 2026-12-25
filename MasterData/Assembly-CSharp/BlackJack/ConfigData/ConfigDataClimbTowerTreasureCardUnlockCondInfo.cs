@@ -117,7 +117,7 @@ public sealed class ConfigDataClimbTowerTreasureCardUnlockCondInfo : IMessage<Co
 		}
 	}
 
-	public string UnlockDescript => ConfigDataUtils._0024MGb(UnlockDescriptStrKey);
+	public string UnlockDescript => ConfigDataUtils._0024Shb(UnlockDescriptStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataClimbTowerTreasureCardUnlockCondInfo()
@@ -125,16 +125,16 @@ public sealed class ConfigDataClimbTowerTreasureCardUnlockCondInfo : IMessage<Co
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataClimbTowerTreasureCardUnlockCondInfo(ConfigDataClimbTowerTreasureCardUnlockCondInfo _1)
+	public ConfigDataClimbTowerTreasureCardUnlockCondInfo(ConfigDataClimbTowerTreasureCardUnlockCondInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockCondType_ = _1.UnlockCondType_;
-		P1_ = _1.P1_;
-		P2_ = _1.P2_;
-		PList1_ = _1.PList1_.Clone();
-		UnlockDescriptStrKey_ = _1.UnlockDescriptStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockCondType_ = p1.UnlockCondType_;
+		P1_ = p1.P1_;
+		P2_ = p1.P2_;
+		PList1_ = p1.PList1_.Clone();
+		UnlockDescriptStrKey_ = p1.UnlockDescriptStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -144,47 +144,47 @@ public sealed class ConfigDataClimbTowerTreasureCardUnlockCondInfo : IMessage<Co
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataClimbTowerTreasureCardUnlockCondInfo);
+		return Equals(p1 as ConfigDataClimbTowerTreasureCardUnlockCondInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataClimbTowerTreasureCardUnlockCondInfo _1)
+	public bool Equals(ConfigDataClimbTowerTreasureCardUnlockCondInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UnlockCondType != _1.UnlockCondType)
+		if (UnlockCondType != p1.UnlockCondType)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (P2 != _1.P2)
+		if (P2 != p1.P2)
 		{
 			return false;
 		}
-		if (!PList1_.Equals(_1.PList1_))
+		if (!PList1_.Equals(p1.PList1_))
 		{
 			return false;
 		}
-		if (UnlockDescriptStrKey != _1.UnlockDescriptStrKey)
+		if (UnlockDescriptStrKey != p1.UnlockDescriptStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -226,37 +226,37 @@ public sealed class ConfigDataClimbTowerTreasureCardUnlockCondInfo : IMessage<Co
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UnlockCondType != ClimbTowerTreasureCardUnlockCondType.ClimbTowerTreasureCardUnlockCondType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)UnlockCondType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)UnlockCondType);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(P1);
 		}
 		if (P2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(P2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(P2);
 		}
-		PList1_.WriteTo(_1, _repeated_PList1_codec);
+		PList1_.WriteTo(p1, _repeated_PList1_codec);
 		if (UnlockDescriptStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(UnlockDescriptStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(UnlockDescriptStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -293,32 +293,32 @@ public sealed class ConfigDataClimbTowerTreasureCardUnlockCondInfo : IMessage<Co
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataClimbTowerTreasureCardUnlockCondInfo _1)
+	public void MergeFrom(ConfigDataClimbTowerTreasureCardUnlockCondInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.UnlockCondType != ClimbTowerTreasureCardUnlockCondType.ClimbTowerTreasureCardUnlockCondType_None)
+		if (p1.UnlockCondType != ClimbTowerTreasureCardUnlockCondType.ClimbTowerTreasureCardUnlockCondType_None)
 		{
-			UnlockCondType = _1.UnlockCondType;
+			UnlockCondType = p1.UnlockCondType;
 		}
-		if (_1.P1 != 0)
+		if (p1.P1 != 0)
 		{
-			P1 = _1.P1;
+			P1 = p1.P1;
 		}
-		if (_1.P2 != 0)
+		if (p1.P2 != 0)
 		{
-			P2 = _1.P2;
+			P2 = p1.P2;
 		}
 		if (PList1_ == CommonFields.DefaultInts)
 		{
 			PList1_ = CommonFields.TempInts;
-			PList1_.Add(_1.PList1_);
+			PList1_.Add(p1.PList1_);
 			if (PList1_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -330,44 +330,44 @@ public sealed class ConfigDataClimbTowerTreasureCardUnlockCondInfo : IMessage<Co
 		}
 		else
 		{
-			PList1_.Add(_1.PList1_);
+			PList1_.Add(p1.PList1_);
 		}
-		if (_1.UnlockDescriptStrKey.Length != 0)
+		if (p1.UnlockDescriptStrKey.Length != 0)
 		{
-			UnlockDescriptStrKey = _1.UnlockDescriptStrKey;
+			UnlockDescriptStrKey = p1.UnlockDescriptStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				UnlockCondType_ = (ClimbTowerTreasureCardUnlockCondType)_1.ReadEnum();
+				UnlockCondType_ = (ClimbTowerTreasureCardUnlockCondType)p1.ReadEnum();
 				break;
 			case 32u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 40u:
-				P2 = _1.ReadInt32();
+				P2 = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (PList1_ == CommonFields.DefaultInts)
 				{
 					PList1_ = CommonFields.TempInts;
-					PList1_.AddEntriesFrom(_1, _repeated_PList1_codec);
+					PList1_.AddEntriesFrom(p1, _repeated_PList1_codec);
 					if (PList1_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -379,11 +379,11 @@ public sealed class ConfigDataClimbTowerTreasureCardUnlockCondInfo : IMessage<Co
 				}
 				else
 				{
-					PList1_.AddEntriesFrom(_1, _repeated_PList1_codec);
+					PList1_.AddEntriesFrom(p1, _repeated_PList1_codec);
 				}
 				break;
 			case 58u:
-				UnlockDescriptStrKey = string.Intern(_1.ReadString());
+				UnlockDescriptStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

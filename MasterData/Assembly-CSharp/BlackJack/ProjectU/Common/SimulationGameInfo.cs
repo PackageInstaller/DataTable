@@ -7,49 +7,49 @@ namespace BlackJack.ProjectU.Common;
 public class SimulationGameInfo
 {
 	[CompilerGenerated]
-	private int _0024erA;
+	private int _0024xrA;
 
 	[CompilerGenerated]
-	private Dictionary<int, SimulationGameHallTechInfo> _0024ErA;
+	private Dictionary<int, SimulationGameHallTechInfo> _0024XrA;
 
 	[CompilerGenerated]
-	private Dictionary<int, SimulationGameTuneTitleInfo> _0024frA;
+	private Dictionary<int, SimulationGameTuneTitleInfo> _0024yrA;
 
 	[CompilerGenerated]
-	private HashSet<int> _0024FrA;
+	private HashSet<int> _0024YrA;
 
 	[CompilerGenerated]
-	private HashSet<int> _0024grA;
+	private HashSet<int> _0024zrA;
 
 	[CompilerGenerated]
-	private Dictionary<int, bool> _0024GrA;
+	private Dictionary<int, bool> _0024ZrA;
 
 	[CompilerGenerated]
-	private int _0024hrA;
+	private int _0024aRA;
 
 	[CompilerGenerated]
-	private int _0024HrA;
+	private int _0024ARA;
 
 	[CompilerGenerated]
-	private int _0024irA;
+	private int _0024bRA;
 
 	[CompilerGenerated]
-	private int _0024IrA;
+	private int _0024BRA;
 
 	[CompilerGenerated]
-	private ConfigDataSimulationGameEntryInfo _0024jrA;
+	private ConfigDataSimulationGameEntryInfo _0024cRA;
 
 	public int EntryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024erA;
+			return _0024xrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024erA = value;
+			_0024xrA = value;
 		}
 	}
 
@@ -58,12 +58,12 @@ public class SimulationGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ErA;
+			return _0024XrA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024ErA = value;
+			_0024XrA = value;
 		}
 	}
 
@@ -72,12 +72,12 @@ public class SimulationGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024frA;
+			return _0024yrA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024frA = value;
+			_0024yrA = value;
 		}
 	}
 
@@ -86,12 +86,12 @@ public class SimulationGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FrA;
+			return _0024YrA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024FrA = value;
+			_0024YrA = value;
 		}
 	}
 
@@ -100,12 +100,12 @@ public class SimulationGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024grA;
+			return _0024zrA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024grA = value;
+			_0024zrA = value;
 		}
 	}
 
@@ -114,12 +114,12 @@ public class SimulationGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GrA;
+			return _0024ZrA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024GrA = value;
+			_0024ZrA = value;
 		}
 	}
 
@@ -128,12 +128,12 @@ public class SimulationGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hrA;
+			return _0024aRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hrA = value;
+			_0024aRA = value;
 		}
 	}
 
@@ -142,12 +142,12 @@ public class SimulationGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HrA;
+			return _0024ARA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HrA = value;
+			_0024ARA = value;
 		}
 	}
 
@@ -156,12 +156,12 @@ public class SimulationGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024irA;
+			return _0024bRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024irA = value;
+			_0024bRA = value;
 		}
 	}
 
@@ -170,12 +170,12 @@ public class SimulationGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024IrA;
+			return _0024BRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IrA = value;
+			_0024BRA = value;
 		}
 	}
 
@@ -184,19 +184,19 @@ public class SimulationGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jrA;
+			return _0024cRA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024jrA = value;
+			_0024cRA = value;
 		}
 	}
 
-	public SimulationGameInfo(int _1)
+	public SimulationGameInfo(int p1)
 	{
-		EntryId = _1;
-		Conf = ConfigDataLoader.Instance.GetConfigDataSimulationGameEntryInfo(_1);
+		EntryId = p1;
+		Conf = ConfigDataLoader.Instance.GetConfigDataSimulationGameEntryInfo(p1);
 		HallTechs = new Dictionary<int, SimulationGameHallTechInfo>();
 		UnlockedTuneTitles = new Dictionary<int, SimulationGameTuneTitleInfo>();
 		UnlockedActorIds = new HashSet<int>();
@@ -205,12 +205,12 @@ public class SimulationGameInfo
 		CurDay = 1;
 	}
 
-	public bool _0024zlb()
+	public bool _0024fmb()
 	{
 		return CurDay >= Conf.MaxDays;
 	}
 
-	public List<int> _0024Zlb()
+	public List<int> _0024Fmb()
 	{
 		List<int> list = new List<int>();
 		foreach (int unlockedActorId in UnlockedActorIds)

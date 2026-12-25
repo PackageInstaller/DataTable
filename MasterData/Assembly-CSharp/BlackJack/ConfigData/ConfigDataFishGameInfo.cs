@@ -199,21 +199,21 @@ public sealed class ConfigDataFishGameInfo : IMessage<ConfigDataFishGameInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFishGameInfo(ConfigDataFishGameInfo _1)
+	public ConfigDataFishGameInfo(ConfigDataFishGameInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		InitGroupInfoId_ = _1.InitGroupInfoId_.Clone();
-		MoveHeight_ = _1.MoveHeight_;
-		OriginVal_ = _1.OriginVal_;
-		ClickSpeed_ = _1.ClickSpeed_;
-		AddSpeed_ = _1.AddSpeed_;
-		MinusSpeed_ = _1.MinusSpeed_;
-		MaxSpeed_ = _1.MaxSpeed_;
-		TaskList_ = _1.TaskList_.Clone();
-		ReboundCheckSpeed_ = _1.ReboundCheckSpeed_;
-		ReboundRate_ = _1.ReboundRate_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		InitGroupInfoId_ = p1.InitGroupInfoId_.Clone();
+		MoveHeight_ = p1.MoveHeight_;
+		OriginVal_ = p1.OriginVal_;
+		ClickSpeed_ = p1.ClickSpeed_;
+		AddSpeed_ = p1.AddSpeed_;
+		MinusSpeed_ = p1.MinusSpeed_;
+		MaxSpeed_ = p1.MaxSpeed_;
+		TaskList_ = p1.TaskList_.Clone();
+		ReboundCheckSpeed_ = p1.ReboundCheckSpeed_;
+		ReboundRate_ = p1.ReboundRate_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,67 +223,67 @@ public sealed class ConfigDataFishGameInfo : IMessage<ConfigDataFishGameInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFishGameInfo);
+		return Equals(p1 as ConfigDataFishGameInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFishGameInfo _1)
+	public bool Equals(ConfigDataFishGameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!InitGroupInfoId_.Equals(_1.InitGroupInfoId_))
+		if (!InitGroupInfoId_.Equals(p1.InitGroupInfoId_))
 		{
 			return false;
 		}
-		if (MoveHeight != _1.MoveHeight)
+		if (MoveHeight != p1.MoveHeight)
 		{
 			return false;
 		}
-		if (OriginVal != _1.OriginVal)
+		if (OriginVal != p1.OriginVal)
 		{
 			return false;
 		}
-		if (ClickSpeed != _1.ClickSpeed)
+		if (ClickSpeed != p1.ClickSpeed)
 		{
 			return false;
 		}
-		if (AddSpeed != _1.AddSpeed)
+		if (AddSpeed != p1.AddSpeed)
 		{
 			return false;
 		}
-		if (MinusSpeed != _1.MinusSpeed)
+		if (MinusSpeed != p1.MinusSpeed)
 		{
 			return false;
 		}
-		if (MaxSpeed != _1.MaxSpeed)
+		if (MaxSpeed != p1.MaxSpeed)
 		{
 			return false;
 		}
-		if (!TaskList_.Equals(_1.TaskList_))
+		if (!TaskList_.Equals(p1.TaskList_))
 		{
 			return false;
 		}
-		if (ReboundCheckSpeed != _1.ReboundCheckSpeed)
+		if (ReboundCheckSpeed != p1.ReboundCheckSpeed)
 		{
 			return false;
 		}
-		if (ReboundRate != _1.ReboundRate)
+		if (ReboundRate != p1.ReboundRate)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -342,58 +342,58 @@ public sealed class ConfigDataFishGameInfo : IMessage<ConfigDataFishGameInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		InitGroupInfoId_.WriteTo(_1, _repeated_InitGroupInfoId_codec);
+		InitGroupInfoId_.WriteTo(p1, _repeated_InitGroupInfoId_codec);
 		if (MoveHeight != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MoveHeight);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MoveHeight);
 		}
 		if (OriginVal != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(OriginVal);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(OriginVal);
 		}
 		if (ClickSpeed != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ClickSpeed);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ClickSpeed);
 		}
 		if (AddSpeed != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(AddSpeed);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(AddSpeed);
 		}
 		if (MinusSpeed != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(MinusSpeed);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(MinusSpeed);
 		}
 		if (MaxSpeed != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(MaxSpeed);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(MaxSpeed);
 		}
-		TaskList_.WriteTo(_1, _repeated_TaskList_codec);
+		TaskList_.WriteTo(p1, _repeated_TaskList_codec);
 		if (ReboundCheckSpeed != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(ReboundCheckSpeed);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(ReboundCheckSpeed);
 		}
 		if (ReboundRate != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(ReboundRate);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(ReboundRate);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -447,20 +447,20 @@ public sealed class ConfigDataFishGameInfo : IMessage<ConfigDataFishGameInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFishGameInfo _1)
+	public void MergeFrom(ConfigDataFishGameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (InitGroupInfoId_ == CommonFields.DefaultInts)
 		{
 			InitGroupInfoId_ = CommonFields.TempInts;
-			InitGroupInfoId_.Add(_1.InitGroupInfoId_);
+			InitGroupInfoId_.Add(p1.InitGroupInfoId_);
 			if (InitGroupInfoId_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -472,36 +472,36 @@ public sealed class ConfigDataFishGameInfo : IMessage<ConfigDataFishGameInfo>, I
 		}
 		else
 		{
-			InitGroupInfoId_.Add(_1.InitGroupInfoId_);
+			InitGroupInfoId_.Add(p1.InitGroupInfoId_);
 		}
-		if (_1.MoveHeight != 0)
+		if (p1.MoveHeight != 0)
 		{
-			MoveHeight = _1.MoveHeight;
+			MoveHeight = p1.MoveHeight;
 		}
-		if (_1.OriginVal != 0)
+		if (p1.OriginVal != 0)
 		{
-			OriginVal = _1.OriginVal;
+			OriginVal = p1.OriginVal;
 		}
-		if (_1.ClickSpeed != 0)
+		if (p1.ClickSpeed != 0)
 		{
-			ClickSpeed = _1.ClickSpeed;
+			ClickSpeed = p1.ClickSpeed;
 		}
-		if (_1.AddSpeed != 0)
+		if (p1.AddSpeed != 0)
 		{
-			AddSpeed = _1.AddSpeed;
+			AddSpeed = p1.AddSpeed;
 		}
-		if (_1.MinusSpeed != 0)
+		if (p1.MinusSpeed != 0)
 		{
-			MinusSpeed = _1.MinusSpeed;
+			MinusSpeed = p1.MinusSpeed;
 		}
-		if (_1.MaxSpeed != 0)
+		if (p1.MaxSpeed != 0)
 		{
-			MaxSpeed = _1.MaxSpeed;
+			MaxSpeed = p1.MaxSpeed;
 		}
 		if (TaskList_ == CommonFields.DefaultInts)
 		{
 			TaskList_ = CommonFields.TempInts;
-			TaskList_.Add(_1.TaskList_);
+			TaskList_.Add(p1.TaskList_);
 			if (TaskList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -513,39 +513,39 @@ public sealed class ConfigDataFishGameInfo : IMessage<ConfigDataFishGameInfo>, I
 		}
 		else
 		{
-			TaskList_.Add(_1.TaskList_);
+			TaskList_.Add(p1.TaskList_);
 		}
-		if (_1.ReboundCheckSpeed != 0)
+		if (p1.ReboundCheckSpeed != 0)
 		{
-			ReboundCheckSpeed = _1.ReboundCheckSpeed;
+			ReboundCheckSpeed = p1.ReboundCheckSpeed;
 		}
-		if (_1.ReboundRate != 0)
+		if (p1.ReboundRate != 0)
 		{
-			ReboundRate = _1.ReboundRate;
+			ReboundRate = p1.ReboundRate;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (InitGroupInfoId_ == CommonFields.DefaultInts)
 				{
 					InitGroupInfoId_ = CommonFields.TempInts;
-					InitGroupInfoId_.AddEntriesFrom(_1, _repeated_InitGroupInfoId_codec);
+					InitGroupInfoId_.AddEntriesFrom(p1, _repeated_InitGroupInfoId_codec);
 					if (InitGroupInfoId_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -557,33 +557,33 @@ public sealed class ConfigDataFishGameInfo : IMessage<ConfigDataFishGameInfo>, I
 				}
 				else
 				{
-					InitGroupInfoId_.AddEntriesFrom(_1, _repeated_InitGroupInfoId_codec);
+					InitGroupInfoId_.AddEntriesFrom(p1, _repeated_InitGroupInfoId_codec);
 				}
 				break;
 			case 32u:
-				MoveHeight = _1.ReadInt32();
+				MoveHeight = p1.ReadInt32();
 				break;
 			case 40u:
-				OriginVal = _1.ReadInt32();
+				OriginVal = p1.ReadInt32();
 				break;
 			case 48u:
-				ClickSpeed = _1.ReadInt32();
+				ClickSpeed = p1.ReadInt32();
 				break;
 			case 56u:
-				AddSpeed = _1.ReadInt32();
+				AddSpeed = p1.ReadInt32();
 				break;
 			case 64u:
-				MinusSpeed = _1.ReadInt32();
+				MinusSpeed = p1.ReadInt32();
 				break;
 			case 72u:
-				MaxSpeed = _1.ReadInt32();
+				MaxSpeed = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
 				if (TaskList_ == CommonFields.DefaultInts)
 				{
 					TaskList_ = CommonFields.TempInts;
-					TaskList_.AddEntriesFrom(_1, _repeated_TaskList_codec);
+					TaskList_.AddEntriesFrom(p1, _repeated_TaskList_codec);
 					if (TaskList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -595,14 +595,14 @@ public sealed class ConfigDataFishGameInfo : IMessage<ConfigDataFishGameInfo>, I
 				}
 				else
 				{
-					TaskList_.AddEntriesFrom(_1, _repeated_TaskList_codec);
+					TaskList_.AddEntriesFrom(p1, _repeated_TaskList_codec);
 				}
 				break;
 			case 88u:
-				ReboundCheckSpeed = _1.ReadInt32();
+				ReboundCheckSpeed = p1.ReadInt32();
 				break;
 			case 96u:
-				ReboundRate = _1.ReadInt32();
+				ReboundRate = p1.ReadInt32();
 				break;
 			}
 		}

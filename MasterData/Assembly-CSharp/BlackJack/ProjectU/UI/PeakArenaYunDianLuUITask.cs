@@ -8,7 +8,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class PeakArenaYunDianLuUITask(string _1) : UITask(typeof(PeakArenaYunDianLuUITask).Name)
+public class PeakArenaYunDianLuUITask(string p1) : UITask(typeof(PeakArenaYunDianLuUITask).Name)
 {
 	private static readonly Comparison<PeakArenaYunDianLuItemData> s_compareItemDataDesc = CompareItemDataDesc;
 
@@ -45,10 +45,10 @@ public class PeakArenaYunDianLuUITask(string _1) : UITask(typeof(PeakArenaYunDia
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PeakArenaYunDianLuUITask StartUITask(UIIntent _1)
+	public static PeakArenaYunDianLuUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "PeakArenaYunDianLuUITask");
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as PeakArenaYunDianLuUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, "PeakArenaYunDianLuUITask");
+		return UIManager.Instance.StartUITask(p2, p2: true) as PeakArenaYunDianLuUITask;
 	}
 
 	protected override void OnStop()
@@ -95,7 +95,7 @@ public class PeakArenaYunDianLuUITask(string _1) : UITask(typeof(PeakArenaYunDia
 		RefreshView(m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume);
 		if (m_mainCtrl != null && (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume))
 		{
-			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: true);
+			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(p1: true);
 			if (uIProcess != null)
 			{
 				PlayUIProcess(uIProcess);
@@ -105,16 +105,16 @@ public class PeakArenaYunDianLuUITask(string _1) : UITask(typeof(PeakArenaYunDia
 
 	private void RequestAllSeasonChampions()
 	{
-		new PeakArenaAllSeasonChampionsReqNetTask().Send((PeakArenaAllSeasonChampionsReqNetTask peakArenaAllSeasonChampionsReqNetTask) =>
+		new PeakArenaAllSeasonChampionsReqNetTask().Send((PeakArenaAllSeasonChampionsReqNetTask p1) =>
 		{
-			if (peakArenaAllSeasonChampionsReqNetTask != null && peakArenaAllSeasonChampionsReqNetTask.Result == 0)
+			if (p1 != null && p1.Result == 0)
 			{
 				m_championInfoMap.Clear();
-				if (peakArenaAllSeasonChampionsReqNetTask.Champions != null)
+				if (p1.Champions != null)
 				{
-					for (int i = 0; i < peakArenaAllSeasonChampionsReqNetTask.Champions.Count; i++)
+					for (int i = 0; i < p1.Champions.Count; i++)
 					{
-						PeakArenaChampionInfo peakArenaChampionInfo = peakArenaAllSeasonChampionsReqNetTask.Champions.get_Item(i);
+						PeakArenaChampionInfo peakArenaChampionInfo = p1.Champions.get_Item(i);
 						if (peakArenaChampionInfo != null)
 						{
 							m_championInfoMap.set_Item(peakArenaChampionInfo.SeasonId, peakArenaChampionInfo);
@@ -122,14 +122,14 @@ public class PeakArenaYunDianLuUITask(string _1) : UITask(typeof(PeakArenaYunDia
 					}
 				}
 				Debug.LogWarning("PeakArenaYunDianLuUITask RequestAllSeasonChampions success, champion count: " + m_championInfoMap.Count);
-				RefreshView(_1: false);
+				RefreshView(p1: false);
 			}
 		});
 	}
 
-	private void RefreshView(bool _1)
+	private void RefreshView(bool p1)
 	{
-		m_mainCtrl?.UpdatePanel(BuildItemDatas(), _1);
+		m_mainCtrl?.UpdatePanel(BuildItemDatas(), p1);
 	}
 
 	private List<PeakArenaYunDianLuItemData> BuildItemDatas()
@@ -162,12 +162,12 @@ public class PeakArenaYunDianLuUITask(string _1) : UITask(typeof(PeakArenaYunDia
 		return m_itemDatas;
 	}
 
-	private PeakArenaYunDianLuItemData GetOrCreateItemData(int _1)
+	private PeakArenaYunDianLuItemData GetOrCreateItemData(int p1)
 	{
-		if (!m_itemDataCache.TryGetValue(_1, out var value))
+		if (!m_itemDataCache.TryGetValue(p1, out var value))
 		{
 			value = new PeakArenaYunDianLuItemData();
-			m_itemDataCache.Add(_1, value);
+			m_itemDataCache.Add(p1, value);
 		}
 		return value;
 	}
@@ -198,41 +198,41 @@ public class PeakArenaYunDianLuUITask(string _1) : UITask(typeof(PeakArenaYunDia
 		}
 	}
 
-	private bool CanJoinConsecutiveWin(PeakArenaYunDianLuItemData _1)
+	private bool CanJoinConsecutiveWin(PeakArenaYunDianLuItemData p1)
 	{
-		if (_1 == null || !_1.IsSeasonFinished || _1.ChampionInfo == null)
+		if (p1 == null || !p1.IsSeasonFinished || p1.ChampionInfo == null)
 		{
 			return false;
 		}
-		if (!string.IsNullOrEmpty(_1.ChampionInfo.UserId))
+		if (!string.IsNullOrEmpty(p1.ChampionInfo.UserId))
 		{
-			return _1.ChampionInfo.UserId != "0";
+			return p1.ChampionInfo.UserId != "0";
 		}
 		return false;
 	}
 
-	private static int CompareItemDataDesc(PeakArenaYunDianLuItemData _1, PeakArenaYunDianLuItemData _1)
+	private static int CompareItemDataDesc(PeakArenaYunDianLuItemData p1, PeakArenaYunDianLuItemData p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
 				return 1;
 			}
 			return 0;
 		}
-		return _1?.PlayOffSeasonNum.CompareTo(_1.PlayOffSeasonNum) ?? (-1);
+		return p2?.PlayOffSeasonNum.CompareTo(p1.PlayOffSeasonNum) ?? (-1);
 	}
 
-	private void OnBackClick(UIControllerBase _1)
+	private void OnBackClick(UIControllerBase p1)
 	{
-		UIProcess uIProcess = m_mainCtrl?.CreateUIProcess(_1: false);
+		UIProcess uIProcess = m_mainCtrl?.CreateUIProcess(p1: false);
 		if (uIProcess == null)
 		{
 			Pause();
 			return;
 		}
-		PlayUIProcess(uIProcess, _1: true, (UIProcess uIProcess2, bool flag) =>
+		PlayUIProcess(uIProcess, p2: true, (UIProcess uIProcess2, bool flag) =>
 		{
 			if (flag)
 			{
@@ -241,25 +241,25 @@ public class PeakArenaYunDianLuUITask(string _1) : UITask(typeof(PeakArenaYunDia
 		});
 	}
 
-	private void OnSkinClick(int _1)
+	private void OnSkinClick(int p1)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			ConfigDataCharacterSkinInfo configDataCharacterSkinInfo = ConfigDataLoader.Instance.GetConfigDataCharacterSkinInfo(_1);
+			ConfigDataCharacterSkinInfo configDataCharacterSkinInfo = ConfigDataLoader.Instance.GetConfigDataCharacterSkinInfo(p1);
 			if (configDataCharacterSkinInfo != null)
 			{
-				CharacterSkinUITask.StartTask(configDataCharacterSkinInfo, CurrentIntent, null, CharacterSkinShowMode.SkinShow, null, _1: false);
+				CharacterSkinUITask.StartTask(configDataCharacterSkinInfo, CurrentIntent, null, CharacterSkinShowMode.SkinShow, null, p6: false);
 			}
 		}
 	}
 
-	private void OnChampionClick(PeakArenaChampionInfo _1)
+	private void OnChampionClick(PeakArenaChampionInfo p1)
 	{
-		if (_1 == null || GameStaticVar.gamePlayer == null || string.IsNullOrEmpty(_1.UserId) || _1.UserId == "0" || _1.UserId == GameStaticVar.gamePlayer._0024ojD())
+		if (p1 == null || GameStaticVar.gamePlayer == null || string.IsNullOrEmpty(p1.UserId) || p1.UserId == "0" || p1.UserId == GameStaticVar.gamePlayer._0024qkD())
 		{
 			return;
 		}
-		PlayerSimpleInfoUITask.ShowPlayerSimpleInfoWithNet(_1.UserId, Vector3.zero, PostionType.Left, CurrentIntent, PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Friend, () =>
+		PlayerSimpleInfoUITask.ShowPlayerSimpleInfoWithNet(p1.UserId, Vector3.zero, PostionType.Left, CurrentIntent, PlayerSimpleInfoUITask.PlayerSimpleInfoFromType.Friend, () =>
 		{
 			if (UIManager.Instance.FindUITaskWithName(typeof(PlayerSimpleInfoUITask).Name) is PlayerSimpleInfoUITask playerSimpleInfoUITask)
 			{
@@ -269,20 +269,20 @@ public class PeakArenaYunDianLuUITask(string _1) : UITask(typeof(PeakArenaYunDia
 		});
 	}
 
-	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask _1)
+	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
-			_1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
+			p1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
+			p1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask _1, UserSummary _1)
+	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask p1, UserSummary p2)
 	{
-		if (_1 != null)
+		if (p2 != null)
 		{
-			PlayerCardUITask.GetBussinessCardAndStartUITask(CurrentIntent, _1.UserId);
+			PlayerCardUITask.GetBussinessCardAndStartUITask(CurrentIntent, p2.UserId);
 		}
 	}
 }

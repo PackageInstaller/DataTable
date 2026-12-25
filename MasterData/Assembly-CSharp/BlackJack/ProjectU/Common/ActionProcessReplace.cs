@@ -31,8 +31,8 @@ public class ActionProcessReplace : ActionProcess
 
 	public List<int> m_disabledByNoSensationBufInstanceIdList;
 
-	public ActionProcessReplace(int _1)
-		: base(_1)
+	public ActionProcessReplace(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_Replace;
 	}

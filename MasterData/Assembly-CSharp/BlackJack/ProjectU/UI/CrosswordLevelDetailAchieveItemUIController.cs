@@ -51,18 +51,18 @@ public class CrosswordLevelDetailAchieveItemUIController : UIControllerBase
 		m_rewardButton.onClick.AddListener(OnRewardButtonClick);
 	}
 
-	public void UpdateItem(int _1, CrosswordUnlockInfo _1)
+	public void UpdateItem(int p1, CrosswordUnlockInfo p2)
 	{
-		m_levelId = _1;
-		m_achievementId = _1.AchieveId;
+		m_levelId = p1;
+		m_achievementId = p2.AchieveId;
 		m_rewardIList.Clear();
 		ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(m_achievementId);
-		ConfigDataLoader.Instance.GetConfigDataCrosswordLevelInfo(_1);
+		ConfigDataLoader.Instance.GetConfigDataCrosswordLevelInfo(p1);
 		UIUtility.AddItemInfoToListByDropGroup(configDataBattleAchievementInfo.Reward, m_rewardIList);
 		m_titleText.SetTextSafely(configDataBattleAchievementInfo.Name);
 		m_descText.SetTextSafely(configDataBattleAchievementInfo.Desc);
-		ConfigDataCrosswordDictionaryInfo configDataCrosswordDictionaryInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordDictionaryInfo(_1.Word1);
-		ConfigDataCrosswordDictionaryInfo configDataCrosswordDictionaryInfo2 = ConfigDataLoader.Instance.GetConfigDataCrosswordDictionaryInfo(_1.Word2);
+		ConfigDataCrosswordDictionaryInfo configDataCrosswordDictionaryInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordDictionaryInfo(p2.Word1);
+		ConfigDataCrosswordDictionaryInfo configDataCrosswordDictionaryInfo2 = ConfigDataLoader.Instance.GetConfigDataCrosswordDictionaryInfo(p2.Word2);
 		if (configDataCrosswordDictionaryInfo != null)
 		{
 			m_wordText1.SetTextSafely(configDataCrosswordDictionaryInfo.WordStr);

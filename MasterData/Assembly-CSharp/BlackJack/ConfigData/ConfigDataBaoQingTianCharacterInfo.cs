@@ -87,7 +87,7 @@ public sealed class ConfigDataBaoQingTianCharacterInfo : IMessage<ConfigDataBaoQ
 		}
 	}
 
-	public string CharacterName => ConfigDataUtils._0024MGb(CharacterNameStrKey);
+	public string CharacterName => ConfigDataUtils._0024Shb(CharacterNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -102,7 +102,7 @@ public sealed class ConfigDataBaoQingTianCharacterInfo : IMessage<ConfigDataBaoQ
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBaoQingTianCharacterInfo()
@@ -110,15 +110,15 @@ public sealed class ConfigDataBaoQingTianCharacterInfo : IMessage<ConfigDataBaoQ
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBaoQingTianCharacterInfo(ConfigDataBaoQingTianCharacterInfo _1)
+	public ConfigDataBaoQingTianCharacterInfo(ConfigDataBaoQingTianCharacterInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockCond_ = _1.UnlockCond_.Clone();
-		CharacterID_ = _1.CharacterID_;
-		CharacterNameStrKey_ = _1.CharacterNameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockCond_ = p1.UnlockCond_.Clone();
+		CharacterID_ = p1.CharacterID_;
+		CharacterNameStrKey_ = p1.CharacterNameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -128,43 +128,43 @@ public sealed class ConfigDataBaoQingTianCharacterInfo : IMessage<ConfigDataBaoQ
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBaoQingTianCharacterInfo);
+		return Equals(p1 as ConfigDataBaoQingTianCharacterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBaoQingTianCharacterInfo _1)
+	public bool Equals(ConfigDataBaoQingTianCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!UnlockCond_.Equals(_1.UnlockCond_))
+		if (!UnlockCond_.Equals(p1.UnlockCond_))
 		{
 			return false;
 		}
-		if (CharacterID != _1.CharacterID)
+		if (CharacterID != p1.CharacterID)
 		{
 			return false;
 		}
-		if (CharacterNameStrKey != _1.CharacterNameStrKey)
+		if (CharacterNameStrKey != p1.CharacterNameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,32 +202,32 @@ public sealed class ConfigDataBaoQingTianCharacterInfo : IMessage<ConfigDataBaoQ
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		UnlockCond_.WriteTo(_1, _repeated_UnlockCond_codec);
+		UnlockCond_.WriteTo(p1, _repeated_UnlockCond_codec);
 		if (CharacterID != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CharacterID);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CharacterID);
 		}
 		if (CharacterNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(CharacterNameStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(CharacterNameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -260,20 +260,20 @@ public sealed class ConfigDataBaoQingTianCharacterInfo : IMessage<ConfigDataBaoQ
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBaoQingTianCharacterInfo _1)
+	public void MergeFrom(ConfigDataBaoQingTianCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockCond_ = CommonFields.TempConditionInfos;
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 			if (UnlockCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -285,42 +285,42 @@ public sealed class ConfigDataBaoQingTianCharacterInfo : IMessage<ConfigDataBaoQ
 		}
 		else
 		{
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 		}
-		if (_1.CharacterID != 0)
+		if (p1.CharacterID != 0)
 		{
-			CharacterID = _1.CharacterID;
+			CharacterID = p1.CharacterID;
 		}
-		if (_1.CharacterNameStrKey.Length != 0)
+		if (p1.CharacterNameStrKey.Length != 0)
 		{
-			CharacterNameStrKey = _1.CharacterNameStrKey;
+			CharacterNameStrKey = p1.CharacterNameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockCond_ = CommonFields.TempConditionInfos;
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 					if (UnlockCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -332,17 +332,17 @@ public sealed class ConfigDataBaoQingTianCharacterInfo : IMessage<ConfigDataBaoQ
 				}
 				else
 				{
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 				}
 				break;
 			case 32u:
-				CharacterID = _1.ReadInt32();
+				CharacterID = p1.ReadInt32();
 				break;
 			case 42u:
-				CharacterNameStrKey = string.Intern(_1.ReadString());
+				CharacterNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

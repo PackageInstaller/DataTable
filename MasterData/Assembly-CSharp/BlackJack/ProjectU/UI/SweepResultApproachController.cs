@@ -29,19 +29,19 @@ public class SweepResultApproachController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_itemIconDummy);
-		m_itemCtrl = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
+		GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_itemIconDummy);
+		m_itemCtrl = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(p);
 		m_itemCtrl.RegisterDefaultItemClick();
 	}
 
-	public void UpdateView(ItemGetApproachData _1)
+	public void UpdateView(ItemGetApproachData p1)
 	{
-		int num = _1.bagCount();
-		m_nameText.text = UIUtility.GetItemName(_1.NeedItemId, _1.NeedItemType);
-		string format = ((num >= _1.NeedCount) ? "<color=#00FF00FF>{0}</color><size=32>/{1}</size>" : "<color=#F29148FF>{0}</color><size=32>/{1}</size>");
-		m_valueText.text = string.Format(format, num, _1.NeedCount);
-		m_fillImage.fillAmount = (float)_1.bagCount() / ((float)_1.NeedCount * 1f);
-		m_Enough.SetActiveSafely(_1.bagCount() >= _1.NeedCount);
-		m_itemCtrl.SetItemInfo(_1.NeedItemType, _1.NeedItemId, string.Empty, _1: false);
+		int num = p1.bagCount();
+		m_nameText.text = UIUtility.GetItemName(p1.NeedItemId, p1.NeedItemType);
+		string format = ((num >= p1.NeedCount) ? "<color=#00FF00FF>{0}</color><size=32>/{1}</size>" : "<color=#F29148FF>{0}</color><size=32>/{1}</size>");
+		m_valueText.text = string.Format(format, num, p1.NeedCount);
+		m_fillImage.fillAmount = (float)p1.bagCount() / ((float)p1.NeedCount * 1f);
+		m_Enough.SetActiveSafely(p1.bagCount() >= p1.NeedCount);
+		m_itemCtrl.SetItemInfo(p1.NeedItemType, p1.NeedItemId, string.Empty, p4: false);
 	}
 }

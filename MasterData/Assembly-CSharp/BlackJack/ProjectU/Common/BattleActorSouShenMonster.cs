@@ -2,51 +2,51 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public class BattleActorSouShenMonster(ConfigDataCharacterInfo _1) : BattleActorSouShenCharacterBase(_1)
+public class BattleActorSouShenMonster(ConfigDataCharacterInfo p1) : BattleActorSouShenCharacterBase(p1)
 {
-	private ConfigDataSouShenMonsterCardInfo _0024jP;
+	private ConfigDataSouShenMonsterCardInfo _0024tP;
 
-	private int _0024JP = -1;
+	private int _0024TP = -1;
 
-	protected override void _0024muC()
+	protected override void _0024MvC()
 	{
 		if (m_instanceCardInfo != null)
 		{
-			_0024jP = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterCardInfo(m_instanceCardInfo._0024rLA());
-			if (_0024jP != null)
+			_0024tP = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterCardInfo(m_instanceCardInfo._0024hmA());
+			if (_0024tP != null)
 			{
-				_0024JP = _0024jP.LifeTurn;
-				_0024thA();
+				_0024TP = _0024tP.LifeTurn;
+				_0024HHA();
 			}
 		}
 	}
 
-	protected override bool _0024MuC()
+	protected override bool _0024nvC()
 	{
-		if (_0024jP.CanFirstTurnAction > 0)
+		if (_0024tP.CanFirstTurnAction > 0)
 		{
 			return true;
 		}
-		return base._0024MuC();
+		return base._0024nvC();
 	}
 
-	protected override IBattleActorCompAction _0024HIC()
+	protected override IBattleActorCompAction _0024DJC()
 	{
 		return new BattleActorCompAction4SouShenMonster(this);
 	}
 
-	public void _0024ThA()
+	public void _0024iHA()
 	{
-		if (_0024JP > 0)
+		if (_0024TP > 0)
 		{
-			if (_0024JP > 0)
+			if (_0024TP > 0)
 			{
-				_0024JP--;
+				_0024TP--;
 			}
-			if (_0024JP <= 0)
+			if (_0024TP <= 0)
 			{
-				_0024OjC();
-				m_actorEnv._0024Pab(this, false);
+				_0024KkC();
+				m_actorEnv._0024uAb(this, p3: false);
 			}
 		}
 	}

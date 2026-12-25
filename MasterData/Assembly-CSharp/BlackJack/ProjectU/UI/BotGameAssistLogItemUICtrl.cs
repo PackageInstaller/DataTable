@@ -29,13 +29,13 @@ public class BotGameAssistLogItemUICtrl : UIControllerBase
 
 	public void Init()
 	{
-		m_scrollItemCtrl.Init(this, _1: false);
+		m_scrollItemCtrl.Init(this, p2: false);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollItemCtrl = m_scrollItemCtrl;
-		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, _1);
+		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, p1);
 	}
 
 	public int GetItemIndex()
@@ -43,21 +43,21 @@ public class BotGameAssistLogItemUICtrl : UIControllerBase
 		return m_scrollItemCtrl.ItemIndex;
 	}
 
-	public void UpdateInfo(BotGameAidLogInfo _1)
+	public void UpdateInfo(BotGameAidLogInfo p1)
 	{
-		m_levelText.SetTextSafely(_1.AidUserLevel);
-		m_nameText.SetTextSafely(_1.AidUserName);
+		m_levelText.SetTextSafely(p1.AidUserLevel);
+		m_nameText.SetTextSafely(p1.AidUserName);
 		LocalUserConfigData data = LocalUserConfig.Instance.Data;
-		m_bubbleGo.SetActiveSafely(_1.Id >= data.BotGameAssistLogRecord.lastId);
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.BattleSceneId);
+		m_bubbleGo.SetActiveSafely(p1.Id >= data.BotGameAssistLogRecord.lastId);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.BattleSceneId);
 		StringBuilder stringBuilder = new StringBuilder();
-		foreach (int item in _1.AidCharId)
+		foreach (int item in p1.AidCharId)
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(item);
 			stringBuilder.Append(configDataCharacterInfo.Name).Append("、");
 		}
 		stringBuilder.Remove(stringBuilder.Length - 1, 1);
-		string text = string.Format(StringTableId.StringTableId_BotGameAssistLogInfo.GetString(), stringBuilder, configDataBattleSceneInfo.SceneName, configDataBattleSceneInfo.DefaultNpcLevel);
-		m_infoText.SetTextSafely(text);
+		string p2 = string.Format(StringTableId.StringTableId_BotGameAssistLogInfo.GetString(), stringBuilder, configDataBattleSceneInfo.SceneName, configDataBattleSceneInfo.DefaultNpcLevel);
+		m_infoText.SetTextSafely(p2);
 	}
 }

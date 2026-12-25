@@ -30,29 +30,29 @@ public class EquipSeparatorChuanGongUI : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<EquipSeparatorChuanGongHeroUI>(m_iconGroup);
 		m_chuanGongHeroPool.Setup(m_iconGroup, m_iconGroupRoot);
-		m_iconGroup.SetActiveSafely(_1: false);
+		m_iconGroup.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess ShowUI(bool _1)
+	public UIProcess ShowUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void RefreshUI(EquipSeparatorType _1)
+	public void RefreshUI(EquipSeparatorType p1)
 	{
 		int num = 0;
-		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = ConfigDataLoader.Instance.GetConfigDataEquipSeparatorTypeInfo((int)_1);
+		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = ConfigDataLoader.Instance.GetConfigDataEquipSeparatorTypeInfo((int)p1);
 		if (configDataEquipSeparatorTypeInfo == null)
 		{
-			Debug.LogError($"config = null equipSeparatorType:{_1}");
+			Debug.LogError($"config = null equipSeparatorType:{p1}");
 			return;
 		}
 		m_chuanGongHeroPool.Deactive();
 		foreach (int characterId in configDataEquipSeparatorTypeInfo.KongFuConfig.CharacterIds)
 		{
-			bool _2 = false;
-			EquipSeparatorChuanGongHeroUI equipSeparatorChuanGongHeroUI = m_chuanGongHeroPool.Allocate(out _2);
+			bool p2 = false;
+			EquipSeparatorChuanGongHeroUI equipSeparatorChuanGongHeroUI = m_chuanGongHeroPool.Allocate(out p2);
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(characterId);
 			equipSeparatorChuanGongHeroUI.RefreshUI(configDataCharacterInfo);
 			num++;

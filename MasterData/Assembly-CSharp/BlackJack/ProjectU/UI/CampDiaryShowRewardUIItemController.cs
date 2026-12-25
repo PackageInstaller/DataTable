@@ -26,21 +26,21 @@ public class CampDiaryShowRewardUIItemController : UIControllerBase
 
 	protected ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public void UpdateView(ConfigDataPlayerCampLevelInfo _1)
+	public void UpdateView(ConfigDataPlayerCampLevelInfo p1)
 	{
-		string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampDiaryTip5), _1.ID);
+		string text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_CampDiaryTip5), p1.ID);
 		m_rewardTitleText.text = text;
-		List<BagItem> _2 = new List<BagItem>();
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.Reward, out _2);
+		List<BagItem> p2 = new List<BagItem>();
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1.Reward, out p2);
 		m_itemPool.Deactive();
-		for (int i = 0; i < _2.Count; i++)
+		for (int i = 0; i < p2.Count; i++)
 		{
 			CommonItemIconUIController commonItemIconUIController = m_itemPool.Allocate(out var _);
-			commonItemIconUIController.SetItemInfo(_2.get_Item(i));
+			commonItemIconUIController.SetItemInfo(p2.get_Item(i));
 			commonItemIconUIController.RegisterDefaultItemClick();
 		}
-		int num = m_playerContext.GamePlayer._0024ulD();
-		m_receivedState.SetToUIStateExtra((num > _1.ID) ? "Received" : "Normal");
+		int num = m_playerContext.GamePlayer._0024wmD();
+		m_receivedState.SetToUIStateExtra((num > p1.ID) ? "Received" : "Normal");
 	}
 
 	protected override void OnBindFiledsCompleted()

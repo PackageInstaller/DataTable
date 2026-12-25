@@ -61,12 +61,12 @@ public sealed class ProHomeTravelNoteInfo : IMessage<ProHomeTravelNoteInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ProHomeTravelNoteInfo(ProHomeTravelNoteInfo _1)
+	public ProHomeTravelNoteInfo(ProHomeTravelNoteInfo p1)
 		: this()
 	{
-		NoteId_ = _1.NoteId_;
-		IsReceiveReward_ = _1.IsReceiveReward_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		NoteId_ = p1.NoteId_;
+		IsReceiveReward_ = p1.IsReceiveReward_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProHomeTravelNoteInfo : IMessage<ProHomeTravelNoteInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProHomeTravelNoteInfo);
+		return Equals(p1 as ProHomeTravelNoteInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProHomeTravelNoteInfo _1)
+	public bool Equals(ProHomeTravelNoteInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (NoteId != _1.NoteId)
+		if (NoteId != p1.NoteId)
 		{
 			return false;
 		}
-		if (IsReceiveReward != _1.IsReceiveReward)
+		if (IsReceiveReward != p1.IsReceiveReward)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProHomeTravelNoteInfo : IMessage<ProHomeTravelNoteInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (NoteId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(NoteId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(NoteId);
 		}
 		if (IsReceiveReward)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsReceiveReward);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsReceiveReward);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProHomeTravelNoteInfo : IMessage<ProHomeTravelNoteInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProHomeTravelNoteInfo _1)
+	public void MergeFrom(ProHomeTravelNoteInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.NoteId != 0)
+			if (p1.NoteId != 0)
 			{
-				NoteId = _1.NoteId;
+				NoteId = p1.NoteId;
 			}
-			if (_1.IsReceiveReward)
+			if (p1.IsReceiveReward)
 			{
-				IsReceiveReward = _1.IsReceiveReward;
+				IsReceiveReward = p1.IsReceiveReward;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				NoteId = _1.ReadInt32();
+				NoteId = p1.ReadInt32();
 				break;
 			case 16u:
-				IsReceiveReward = _1.ReadBool();
+				IsReceiveReward = p1.ReadBool();
 				break;
 			}
 		}

@@ -37,9 +37,9 @@ public class CaveRaidSliderUIController : UIControllerBase
 		m_battleItemPool.Init(OnItemInit);
 	}
 
-	public void UpdateView(CaveRaidChapterInfo _1, int _1)
+	public void UpdateView(CaveRaidChapterInfo p1, int p2)
 	{
-		m_chapterInfo = _1;
+		m_chapterInfo = p1;
 		m_bossItemPool.ReleaseAll();
 		m_eventItemPool.ReleaseAll();
 		m_battleItemPool.ReleaseAll();
@@ -47,22 +47,22 @@ public class CaveRaidSliderUIController : UIControllerBase
 		int count = m_chapterInfo.nodeInfoList.Count;
 		for (int i = 0; i < count; i++)
 		{
-			CaveRaidNodeInfo caveRaidNodeInfo = m_chapterInfo.nodeInfoList.get_Item(i);
-			CaveRaidSliderItemUIController itemCtrl = GetItemCtrl(caveRaidNodeInfo);
+			CaveRaidNodeInfo p3 = m_chapterInfo.nodeInfoList.get_Item(i);
+			CaveRaidSliderItemUIController itemCtrl = GetItemCtrl(p3);
 			float horzRatePos = (float)(i + 1) / (float)count;
 			itemCtrl.SetHorzRatePos(horzRatePos);
 			m_itemCtrlList.Add(itemCtrl);
 		}
-		SetFillAmmount(_1, 0f);
-		SetItemState(_1, CaveRaidSliderItemUIController.EState.NotArrived);
+		SetFillAmmount(p2, 0f);
+		SetItemState(p2, CaveRaidSliderItemUIController.EState.NotArrived);
 	}
 
-	public CaveRaidSliderItemUIController GetItemCtrl(CaveRaidNodeInfo _1)
+	public CaveRaidSliderItemUIController GetItemCtrl(CaveRaidNodeInfo p1)
 	{
-		switch (_1.nodeType)
+		switch (p1.nodeType)
 		{
 		case MountainNodeType.MountainNodeType_Battle:
-			if (_1 is CaveRaidBattleNodeInfo caveRaidBattleNodeInfo && caveRaidBattleNodeInfo.config.Type == MountainBattleNodeType.MountainBattleNodeType_Boss)
+			if (p1 is CaveRaidBattleNodeInfo caveRaidBattleNodeInfo && caveRaidBattleNodeInfo.config.Type == MountainBattleNodeType.MountainBattleNodeType_Boss)
 			{
 				return m_bossItemPool.FetchComponent<CaveRaidSliderItemUIController>();
 			}
@@ -74,64 +74,64 @@ public class CaveRaidSliderUIController : UIControllerBase
 		}
 	}
 
-	public void SetFillAmmount(int _1, float _1)
+	public void SetFillAmmount(int p1, float p2)
 	{
-		SetFillAmmount(((float)_1 + _1) / (float)m_chapterInfo.nodeInfoList.Count);
+		SetFillAmmount(((float)p1 + p2) / (float)m_chapterInfo.nodeInfoList.Count);
 	}
 
-	public void SetFillAmmount(CaveRaidNodeInfo _1, float _1)
+	public void SetFillAmmount(CaveRaidNodeInfo p1, float p2)
 	{
-		int num = m_chapterInfo.nodeInfoList.IndexOf(_1);
-		SetFillAmmount(((float)num + _1) / (float)m_chapterInfo.nodeInfoList.Count);
+		int num = m_chapterInfo.nodeInfoList.IndexOf(p1);
+		SetFillAmmount(((float)num + p2) / (float)m_chapterInfo.nodeInfoList.Count);
 	}
 
-	public void SetItemState(int _1, CaveRaidSliderItemUIController.EState _1)
+	public void SetItemState(int p1, CaveRaidSliderItemUIController.EState p2)
 	{
 		for (int i = 0; i < m_itemCtrlList.Count; i++)
 		{
 			CaveRaidSliderItemUIController caveRaidSliderItemUIController = m_itemCtrlList.get_Item(i);
-			if (i < _1)
+			if (i < p1)
 			{
 				caveRaidSliderItemUIController.SetState(CaveRaidSliderItemUIController.EState.Completed);
 			}
-			else if (i > _1)
+			else if (i > p1)
 			{
 				caveRaidSliderItemUIController.SetState(CaveRaidSliderItemUIController.EState.NotArrived);
 			}
 			else
 			{
-				caveRaidSliderItemUIController.SetState(_1);
+				caveRaidSliderItemUIController.SetState(p2);
 			}
 		}
 	}
 
-	public void SetPos(float _1)
+	public void SetPos(float p1)
 	{
-		float t = Mathf.InverseLerp(m_curNodeInfo.startPos, m_curNodeInfo.endPos, _1);
+		float t = Mathf.InverseLerp(m_curNodeInfo.startPos, m_curNodeInfo.endPos, p1);
 		t = Mathf.Lerp(m_curNodeInfo.startRate, m_curNodeInfo.endRate, t);
 		SetFillAmmount(m_curNodeInfo.index, t);
 	}
 
-	public void AddSliderNode(int _1, float _1, float _1, float _1, float _1)
+	public void AddSliderNode(int p1, float p2, float p3, float p4, float p5)
 	{
-		m_curNodeInfo.index = _1;
-		m_curNodeInfo.startPos = _1;
-		m_curNodeInfo.endPos = _1;
-		m_curNodeInfo.startRate = _1;
-		m_curNodeInfo.endRate = _1;
+		m_curNodeInfo.index = p1;
+		m_curNodeInfo.startPos = p2;
+		m_curNodeInfo.endPos = p3;
+		m_curNodeInfo.startRate = p4;
+		m_curNodeInfo.endRate = p5;
 	}
 
-	private void SetFillAmmount(float _1)
+	private void SetFillAmmount(float p1)
 	{
-		if ((double)Mathf.Abs(m_fillImage.fillAmount - _1) > 0.0001)
+		if ((double)Mathf.Abs(m_fillImage.fillAmount - p1) > 0.0001)
 		{
-			m_fillImage.fillAmount = _1;
+			m_fillImage.fillAmount = p1;
 		}
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		CaveRaidSliderItemUIController caveRaidSliderItemUIController = GameObjectUtility.AddControllerToGameObject<CaveRaidSliderItemUIController>(_1.obj);
-		_1.AddComponent(caveRaidSliderItemUIController);
+		CaveRaidSliderItemUIController p2 = GameObjectUtility.AddControllerToGameObject<CaveRaidSliderItemUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 }

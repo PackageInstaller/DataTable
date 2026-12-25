@@ -17,11 +17,11 @@ public class TianLuNaCaiGameCompleteNetTask : NetWorkTaskBase
 
 	private new ProjectUPlayerContext m_playerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public TianLuNaCaiGameCompleteNetTask(Dictionary<int, int> _1, int _1, long _1)
+	public TianLuNaCaiGameCompleteNetTask(Dictionary<int, int> p1, int p2, long p3)
 	{
-		m_dropCollectedStatistics = _1;
-		m_offsetScore = _1;
-		m_instanceId = _1;
+		m_dropCollectedStatistics = p1;
+		m_offsetScore = p2;
+		m_instanceId = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -42,10 +42,10 @@ public class TianLuNaCaiGameCompleteNetTask : NetWorkTaskBase
 		return m_playerContext.SendCompletedMakeMoneyReq(m_dropCollectedStatistics, m_offsetScore);
 	}
 
-	private void OnCompletedGameAck(int _1, List<BagItem> _1)
+	private void OnCompletedGameAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		m_rewards = _1;
+		Result = p1;
+		m_rewards = p2;
 		OnTransactionComplete();
 	}
 }

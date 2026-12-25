@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HuanShouHangUpUITask(string _1) : UITask(typeof(HuanShouHangUpUITask).Name)
+public class HuanShouHangUpUITask(string p1) : UITask(typeof(HuanShouHangUpUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -69,20 +69,20 @@ public class HuanShouHangUpUITask(string _1) : UITask(typeof(HuanShouHangUpUITas
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HuanShouHangUpUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static HuanShouHangUpUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou, out _2))
+		int p3 = 0;
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou, out p3))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SelfBuildSectHuanShou);
 			return null;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_HuanShouHangUp, _1: false))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_HuanShouHangUp, p2: false))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HuanShouHangUpUITask).Name);
-		HuanShouHangUpUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as HuanShouHangUpUITask;
+		UIIntentReturnable p4 = new UIIntentReturnable(p1, typeof(HuanShouHangUpUITask).Name);
+		HuanShouHangUpUITask obj = UIManager.Instance.StartUITask(p4, p2: true, p3: false, p2) as HuanShouHangUpUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start HuanShouHangUpUITask failed.");
@@ -90,22 +90,22 @@ public class HuanShouHangUpUITask(string _1) : UITask(typeof(HuanShouHangUpUITas
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -196,11 +196,11 @@ public class HuanShouHangUpUITask(string _1) : UITask(typeof(HuanShouHangUpUITas
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ShowRewardPreviewPanel))
 		{
-			PlayUIProcess(m_rewardPreviewPanelCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_rewardPreviewPanelCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
@@ -219,33 +219,33 @@ public class HuanShouHangUpUITask(string _1) : UITask(typeof(HuanShouHangUpUITas
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("HuanShouHangUpUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnResourcePointClick(int _1)
+	private void OnResourcePointClick(int p1)
 	{
 		Debug.Log("HuanShouHangUpUITask.OnResourcePointClick");
-		if (GameStaticVar.gamePlayer._0024Dde(_1) <= 0)
+		if (GameStaticVar.gamePlayer._0024mee(p1) <= 0)
 		{
 			return;
 		}
-		int fragmentItemId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalFragId);
+		int fragmentItemId = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalFragId);
 		ConfigDataItemInfo fragmentItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(fragmentItemId);
-		int preFragmentCount = ((fragmentItemInfo != null) ? GameStaticVar.gamePlayer._0024Qtd(fragmentItemInfo.ID, fragmentItemInfo.ItemType) : 0);
+		int preFragmentCount = ((fragmentItemInfo != null) ? GameStaticVar.gamePlayer._0024Sud(fragmentItemInfo.ID, fragmentItemInfo.ItemType) : 0);
 		HuanShouTakeResourcePointNetTask huanShouTakeResourcePointNetTask = new HuanShouTakeResourcePointNetTask();
 		huanShouTakeResourcePointNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is HuanShouTakeResourcePointNetTask { Result: 0 } huanShouTakeResourcePointNetTask2)
 			{
 				ShowRewardUITask.StartUITask(huanShouTakeResourcePointNetTask2.ItemList);
-				int num = ((fragmentItemInfo != null) ? GameStaticVar.gamePlayer._0024Qtd(fragmentItemInfo.ID, fragmentItemInfo.ItemType) : 0);
+				int num = ((fragmentItemInfo != null) ? GameStaticVar.gamePlayer._0024Sud(fragmentItemInfo.ID, fragmentItemInfo.ItemType) : 0);
 				int fragmentCount = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalComposeInfo(m_composeIdList.Last()).FragmentCount;
 				if (preFragmentCount < fragmentCount && num >= fragmentCount)
 				{
@@ -264,18 +264,18 @@ public class HuanShouHangUpUITask(string _1) : UITask(typeof(HuanShouHangUpUITas
 		huanShouTakeResourcePointNetTask.Start();
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("HuanShouHangUpUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SelfBuildSectHuanShouHangUp);
 	}
 
-	private void OnWishButtonClick(UIControllerBase _1)
+	private void OnWishButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("HuanShouHangUpUITask.OnWishButtonClick");
 	}
 
-	private void OnShowRewardPreviewButtonClick(UIControllerBase _1)
+	private void OnShowRewardPreviewButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("HuanShouHangUpUITask.OnRewardPreviewButtonClick");
 		if (m_layerArray[1].State == SceneLayerBase.LayerState.Unused)
@@ -286,20 +286,20 @@ public class HuanShouHangUpUITask(string _1) : UITask(typeof(HuanShouHangUpUITas
 		StartUpdatePipeLine();
 	}
 
-	private void OnRewardPreviewPanelTabClick(int _1)
+	private void OnRewardPreviewPanelTabClick(int p1)
 	{
 		Debug.Log("HuanShouHangUpUITask.OnRewardPreviewPanelTabClick");
-		if (m_resourcePointIdList.Contains(_1) && m_rewardPreviewPanelSelectId != _1)
+		if (m_resourcePointIdList.Contains(p1) && m_rewardPreviewPanelSelectId != p1)
 		{
-			m_rewardPreviewPanelSelectId = _1;
+			m_rewardPreviewPanelSelectId = p1;
 			EnablePipelineStateMask(PipeLineStateMaskType.RefreshRewardPreviewPanel);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnCloseRewardPreviewButtonClick(UIControllerBase _1)
+	private void OnCloseRewardPreviewButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_rewardPreviewPanelCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_rewardPreviewPanelCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (m_layerArray[1].State == SceneLayerBase.LayerState.InStack)
 			{
@@ -308,16 +308,16 @@ public class HuanShouHangUpUITask(string _1) : UITask(typeof(HuanShouHangUpUITas
 		});
 	}
 
-	private void OnComposeRewardItemClick(int _1, GameObject _1)
+	private void OnComposeRewardItemClick(int p1, GameObject p2)
 	{
 		Debug.Log("HuanShouHangUpUITask.OnComposeRewardItemClick");
-		ConfigDataSBSectHuanShouCrystalComposeInfo configDataSBSectHuanShouCrystalComposeInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalComposeInfo(_1);
-		int num = m_composeIdList.IndexOf(_1) + 1;
+		ConfigDataSBSectHuanShouCrystalComposeInfo configDataSBSectHuanShouCrystalComposeInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalComposeInfo(p1);
+		int num = m_composeIdList.IndexOf(p1) + 1;
 		if (num <= 0 || configDataSBSectHuanShouCrystalComposeInfo == null)
 		{
 			return;
 		}
-		if (GameStaticVar.gamePlayer._0024tde(num, out var _))
+		if (GameStaticVar.gamePlayer._0024BEe(num, out var _))
 		{
 			HuanShouCrystalComposeNetTask huanShouCrystalComposeNetTask = new HuanShouCrystalComposeNetTask(num);
 			huanShouCrystalComposeNetTask.EventOnStop += (Task task) =>
@@ -332,24 +332,24 @@ public class HuanShouHangUpUITask(string _1) : UITask(typeof(HuanShouHangUpUITas
 		}
 		else
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataSBSectHuanShouCrystalComposeInfo.RewardDropId, out var _3);
-			PreviewRewardUITask.StartUITask(m_currIntent, _3);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataSBSectHuanShouCrystalComposeInfo.RewardDropId, out var p4);
+			PreviewRewardUITask.StartUITask(m_currIntent, p4);
 		}
 	}
 
-	private void OnCrystalFragmentItemClick(UIControllerBase _1)
+	private void OnCrystalFragmentItemClick(UIControllerBase p1)
 	{
 		Debug.Log("HuanShouHangUpUITask.OnCrystalFragmentItemClick");
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalFragId));
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalFragId));
 		if (configDataItemInfo != null)
 		{
 			ItemGetApproachUITask.StartUITask(configDataItemInfo.ItemType, configDataItemInfo.ID, m_currIntent);
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()
@@ -360,13 +360,13 @@ public class HuanShouHangUpUITask(string _1) : UITask(typeof(HuanShouHangUpUITas
 	{
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

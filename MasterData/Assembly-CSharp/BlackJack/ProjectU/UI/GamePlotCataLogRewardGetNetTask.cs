@@ -13,10 +13,10 @@ internal class GamePlotCataLogRewardGetNetTask : NetWorkTaskBase<GamePlotCataLog
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public GamePlotCataLogRewardGetNetTask(int _1, int _1)
+	public GamePlotCataLogRewardGetNetTask(int p1, int p2)
 	{
-		CatalogId = _1;
-		Percent = _1;
+		CatalogId = p1;
+		Percent = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,10 +40,10 @@ internal class GamePlotCataLogRewardGetNetTask : NetWorkTaskBase<GamePlotCataLog
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendStorySummaryCataLogRewardGetReq(CatalogId, Percent);
 	}
 
-	private void OnStorySummaryCataLogRewardGetAck(int _1, List<BagItem> _1)
+	private void OnStorySummaryCataLogRewardGetAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Rewards = _1;
+		Result = p1;
+		Rewards = p2;
 		OnTransactionComplete();
 	}
 }

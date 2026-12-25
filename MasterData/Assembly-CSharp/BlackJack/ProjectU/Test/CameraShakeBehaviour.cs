@@ -15,16 +15,16 @@ public class CameraShakeBehaviour : PlayableBehaviour
 
 	public Tweener m_tweener;
 
-	public override void OnPlayableCreate(Playable _1)
+	public override void OnPlayableCreate(Playable p1)
 	{
 	}
 
-	public override void OnBehaviourPlay(Playable _1, FrameData _1)
+	public override void OnBehaviourPlay(Playable p1, FrameData p2)
 	{
 		Debug.LogError("OnBehaviourPlay " + m_desc);
 	}
 
-	public override void OnBehaviourPause(Playable _1, FrameData _1)
+	public override void OnBehaviourPause(Playable p1, FrameData p2)
 	{
 		if (m_tweener != null)
 		{

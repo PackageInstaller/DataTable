@@ -54,12 +54,12 @@ public sealed class ProPlayerBanPickCharInfo : IMessage<ProPlayerBanPickCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProPlayerBanPickCharInfo(ProPlayerBanPickCharInfo _1)
+	public ProPlayerBanPickCharInfo(ProPlayerBanPickCharInfo p1)
 		: this()
 	{
-		ControllerId_ = _1.ControllerId_;
-		CharInfoList_ = _1.CharInfoList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ControllerId_ = p1.ControllerId_;
+		CharInfoList_ = p1.CharInfoList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProPlayerBanPickCharInfo : IMessage<ProPlayerBanPickCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPlayerBanPickCharInfo);
+		return Equals(p1 as ProPlayerBanPickCharInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPlayerBanPickCharInfo _1)
+	public bool Equals(ProPlayerBanPickCharInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ControllerId != _1.ControllerId)
+		if (ControllerId != p1.ControllerId)
 		{
 			return false;
 		}
-		if (!CharInfoList_.Equals(_1.CharInfoList_))
+		if (!CharInfoList_.Equals(p1.CharInfoList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProPlayerBanPickCharInfo : IMessage<ProPlayerBanPickCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ControllerId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ControllerId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ControllerId);
 		}
-		CharInfoList_.WriteTo(_1, _repeated_CharInfoList_codec);
+		CharInfoList_.WriteTo(p1, _repeated_CharInfoList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProPlayerBanPickCharInfo : IMessage<ProPlayerBanPickCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPlayerBanPickCharInfo _1)
+	public void MergeFrom(ProPlayerBanPickCharInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ControllerId != 0)
+			if (p1.ControllerId != 0)
 			{
-				ControllerId = _1.ControllerId;
+				ControllerId = p1.ControllerId;
 			}
-			CharInfoList_.Add(_1.CharInfoList_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CharInfoList_.Add(p1.CharInfoList_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ControllerId = _1.ReadInt32();
+				ControllerId = p1.ReadInt32();
 				break;
 			case 18u:
-				CharInfoList_.AddEntriesFrom(_1, _repeated_CharInfoList_codec);
+				CharInfoList_.AddEntriesFrom(p1, _repeated_CharInfoList_codec);
 				break;
 			}
 		}

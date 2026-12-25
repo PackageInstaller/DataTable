@@ -47,17 +47,17 @@ public class DesitnyUISkillItemCtrl : UIControllerBase
 		base.Clear();
 	}
 
-	public void Show(ConfigDataCharacterStargazingStepInfo _1, int _1, bool _1 = false)
+	public void Show(ConfigDataCharacterStargazingStepInfo p1, int p2, bool p3 = false)
 	{
-		StepInfo = _1;
-		Level = _1;
-		if (StepInfo == null || _1 < 0)
+		StepInfo = p1;
+		Level = p2;
+		if (StepInfo == null || p2 < 0)
 		{
 			m_commonUIState.SetToUIStateExtra("Locked2");
 			return;
 		}
 		Text txtname = m_txtname;
-		string text = (m_darktxtname.text = ConfigDataUtils._0024MGb(_1.NameStrKey));
+		string text = (m_darktxtname.text = ConfigDataUtils._0024Shb(p1.NameStrKey));
 		txtname.text = text;
 		if (IsLocked)
 		{
@@ -69,19 +69,19 @@ public class DesitnyUISkillItemCtrl : UIControllerBase
 			{
 				m_commonUIState.SetToUIStateExtra("Locked");
 			}
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnLockFetter);
-			m_txtunlock.text = string.Format(format, _1.CharacterLevel);
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_UnLockFetter);
+			m_txtunlock.text = string.Format(format, p1.CharacterLevel);
 			return;
 		}
-		if (!_1)
+		if (!p3)
 		{
 			bSelected = false;
 		}
 		if (!bSelected)
 		{
-			if (_1)
+			if (p3)
 			{
-				m_commonUIState.SetToUIStateExtra("Normal", true);
+				m_commonUIState.SetToUIStateExtra("Normal", p2: true);
 				m_commonUIState.SetToUIStateExtra((Level > 0) ? "LevelUp" : "OpenAni");
 			}
 			else
@@ -89,9 +89,9 @@ public class DesitnyUISkillItemCtrl : UIControllerBase
 				m_commonUIState.SetToUIStateExtra("Normal");
 			}
 		}
-		else if (_1)
+		else if (p3)
 		{
-			m_commonUIState.SetToUIStateExtra("Selected", true);
+			m_commonUIState.SetToUIStateExtra("Selected", p2: true);
 			m_commonUIState.SetToUIStateExtra((Level > 0) ? "LevelUp" : "OpenAni");
 		}
 		else
@@ -101,19 +101,19 @@ public class DesitnyUISkillItemCtrl : UIControllerBase
 		m_levelvalue.text = Level.ToString();
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
 		if (!IsLocked && StepInfo != null && Level >= 0)
 		{
-			if (_1)
+			if (p1)
 			{
-				m_commonUIState.SetToUIStateExtra("Selected", true);
+				m_commonUIState.SetToUIStateExtra("Selected", p2: true);
 			}
 			else
 			{
-				m_commonUIState.SetToUIStateExtra("Normal", true);
+				m_commonUIState.SetToUIStateExtra("Normal", p2: true);
 			}
-			bSelected = _1;
+			bSelected = p1;
 		}
 	}
 }

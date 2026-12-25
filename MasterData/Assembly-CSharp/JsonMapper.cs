@@ -61,21 +61,21 @@ public class JsonMapper
 		RegisterBaseImporters();
 	}
 
-	private static void AddArrayMetadata(Type _1)
+	private static void AddArrayMetadata(Type p1)
 	{
-		if (array_metadata.ContainsKey(_1))
+		if (array_metadata.ContainsKey(p1))
 		{
 			return;
 		}
 		ArrayMetadata value = new ArrayMetadata
 		{
-			IsArray = _1.IsArray
+			IsArray = p1.IsArray
 		};
-		if (_1.GetInterface("System.Collections.IList") != null)
+		if (p1.GetInterface("System.Collections.IList") != null)
 		{
 			value.IsList = true;
 		}
-		PropertyInfo[] properties = _1.GetProperties();
+		PropertyInfo[] properties = p1.GetProperties();
 		foreach (PropertyInfo propertyInfo in properties)
 		{
 			if (!(propertyInfo.Name != "Item"))
@@ -91,7 +91,7 @@ public class JsonMapper
 		{
 			try
 			{
-				array_metadata.Add(_1, value);
+				array_metadata.Add(p1, value);
 			}
 			catch (ArgumentException)
 			{
@@ -99,19 +99,19 @@ public class JsonMapper
 		}
 	}
 
-	private static void AddObjectMetadata(Type _1)
+	private static void AddObjectMetadata(Type p1)
 	{
-		if (object_metadata.ContainsKey(_1))
+		if (object_metadata.ContainsKey(p1))
 		{
 			return;
 		}
 		ObjectMetadata value = default;
-		if (_1.GetInterface("System.Collections.IDictionary") != null)
+		if (p1.GetInterface("System.Collections.IDictionary") != null)
 		{
 			value.IsDictionary = true;
 		}
 		value.Properties = new Dictionary<string, PropertyMetadata>();
-		PropertyInfo[] properties = _1.GetProperties();
+		PropertyInfo[] properties = p1.GetProperties();
 		foreach (PropertyInfo propertyInfo in properties)
 		{
 			if (propertyInfo.Name == "Item")
@@ -132,7 +132,7 @@ public class JsonMapper
 				value.Properties.Add(propertyInfo.Name, value2);
 			}
 		}
-		FieldInfo[] fields = _1.GetFields();
+		FieldInfo[] fields = p1.GetFields();
 		foreach (FieldInfo fieldInfo in fields)
 		{
 			PropertyMetadata value3 = new PropertyMetadata
@@ -147,7 +147,7 @@ public class JsonMapper
 		{
 			try
 			{
-				object_metadata.Add(_1, value);
+				object_metadata.Add(p1, value);
 			}
 			catch (ArgumentException)
 			{
@@ -155,14 +155,14 @@ public class JsonMapper
 		}
 	}
 
-	private static void AddTypeProperties(Type _1)
+	private static void AddTypeProperties(Type p1)
 	{
-		if (type_properties.ContainsKey(_1))
+		if (type_properties.ContainsKey(p1))
 		{
 			return;
 		}
 		IList<PropertyMetadata> list = new List<PropertyMetadata>();
-		PropertyInfo[] properties = _1.GetProperties();
+		PropertyInfo[] properties = p1.GetProperties();
 		foreach (PropertyInfo propertyInfo in properties)
 		{
 			if (!(propertyInfo.Name == "Item"))
@@ -174,7 +174,7 @@ public class JsonMapper
 				});
 			}
 		}
-		FieldInfo[] fields = _1.GetFields();
+		FieldInfo[] fields = p1.GetFields();
 		foreach (FieldInfo info in fields)
 		{
 			list.Add(new PropertyMetadata
@@ -187,7 +187,7 @@ public class JsonMapper
 		{
 			try
 			{
-				type_properties.Add(_1, list);
+				type_properties.Add(p1, list);
 			}
 			catch (ArgumentException)
 			{
@@ -195,100 +195,100 @@ public class JsonMapper
 		}
 	}
 
-	private static MethodInfo GetConvOp(Type _1, Type _1)
+	private static MethodInfo GetConvOp(Type p1, Type p2)
 	{
 		lock (conv_ops_lock)
 		{
-			if (!conv_ops.ContainsKey(_1))
+			if (!conv_ops.ContainsKey(p1))
 			{
-				conv_ops.Add(_1, new Dictionary<Type, MethodInfo>());
+				conv_ops.Add(p1, new Dictionary<Type, MethodInfo>());
 			}
 		}
-		if (conv_ops.get_Item(_1).ContainsKey(_1))
+		if (conv_ops.get_Item(p1).ContainsKey(p2))
 		{
-			return conv_ops.get_Item(_1).get_Item(_1);
+			return conv_ops.get_Item(p1).get_Item(p2);
 		}
-		MethodInfo method = _1.GetMethod("op_Implicit", new Type[1] { _1 });
+		MethodInfo method = p1.GetMethod("op_Implicit", new Type[1] { p2 });
 		lock (conv_ops_lock)
 		{
 			try
 			{
-				conv_ops.get_Item(_1).Add(_1, method);
+				conv_ops.get_Item(p1).Add(p2, method);
 				return method;
 			}
 			catch (ArgumentException)
 			{
-				return conv_ops.get_Item(_1).get_Item(_1);
+				return conv_ops.get_Item(p1).get_Item(p2);
 			}
 		}
 	}
 
-	private static object ReadValue(Type _1, JsonReader _1)
+	private static object ReadValue(Type p1, JsonReader p2)
 	{
-		_1.Read();
-		if (_1.Token == JsonToken.ArrayEnd)
+		p2.Read();
+		if (p2.Token == JsonToken.ArrayEnd)
 		{
 			return null;
 		}
-		if (_1.Token == JsonToken.Null)
+		if (p2.Token == JsonToken.Null)
 		{
-			if (!_1.IsClass)
+			if (!p1.IsClass)
 			{
-				throw new JsonException($"Can't assign null to an instance of type {_1}");
+				throw new JsonException($"Can't assign null to an instance of type {p1}");
 			}
 			return null;
 		}
-		if (_1.Token == JsonToken.Double || _1.Token == JsonToken.Int || _1.Token == JsonToken.Long || _1.Token == JsonToken.String || _1.Token == JsonToken.Boolean)
+		if (p2.Token == JsonToken.Double || p2.Token == JsonToken.Int || p2.Token == JsonToken.Long || p2.Token == JsonToken.String || p2.Token == JsonToken.Boolean)
 		{
-			Type type = _1.Value.GetType();
-			if (_1.IsAssignableFrom(type))
+			Type type = p2.Value.GetType();
+			if (p1.IsAssignableFrom(type))
 			{
-				return _1.Value;
+				return p2.Value;
 			}
-			if (custom_importers_table.ContainsKey(type) && custom_importers_table.get_Item(type).ContainsKey(_1))
+			if (custom_importers_table.ContainsKey(type) && custom_importers_table.get_Item(type).ContainsKey(p1))
 			{
-				return custom_importers_table.get_Item(type).get_Item(_1)(_1.Value);
+				return custom_importers_table.get_Item(type).get_Item(p1)(p2.Value);
 			}
-			if (base_importers_table.ContainsKey(type) && base_importers_table.get_Item(type).ContainsKey(_1))
+			if (base_importers_table.ContainsKey(type) && base_importers_table.get_Item(type).ContainsKey(p1))
 			{
-				return base_importers_table.get_Item(type).get_Item(_1)(_1.Value);
+				return base_importers_table.get_Item(type).get_Item(p1)(p2.Value);
 			}
-			if (_1.IsEnum)
+			if (p1.IsEnum)
 			{
-				return Enum.ToObject(_1, _1.Value);
+				return Enum.ToObject(p1, p2.Value);
 			}
-			MethodInfo convOp = GetConvOp(_1, type);
+			MethodInfo convOp = GetConvOp(p1, type);
 			if (convOp != null)
 			{
-				return convOp.Invoke(null, new object[1] { _1.Value });
+				return convOp.Invoke(null, new object[1] { p2.Value });
 			}
-			throw new JsonException($"Can't assign value '{_1.Value}' (type {type}) to type {_1}");
+			throw new JsonException($"Can't assign value '{p2.Value}' (type {type}) to type {p1}");
 		}
 		object obj = null;
-		if (_1.Token == JsonToken.ArrayStart)
+		if (p2.Token == JsonToken.ArrayStart)
 		{
-			AddArrayMetadata(_1);
-			ArrayMetadata arrayMetadata = array_metadata.get_Item(_1);
+			AddArrayMetadata(p1);
+			ArrayMetadata arrayMetadata = array_metadata.get_Item(p1);
 			if (!arrayMetadata.IsArray && !arrayMetadata.IsList)
 			{
-				throw new JsonException($"Type {_1} can't act as an array");
+				throw new JsonException($"Type {p1} can't act as an array");
 			}
 			IList list;
 			Type elementType;
 			if (!arrayMetadata.IsArray)
 			{
-				list = (IList)Activator.CreateInstance(_1);
+				list = (IList)Activator.CreateInstance(p1);
 				elementType = arrayMetadata.ElementType;
 			}
 			else
 			{
 				list = new ArrayList();
-				elementType = _1.GetElementType();
+				elementType = p1.GetElementType();
 			}
 			while (true)
 			{
-				object value = ReadValue(elementType, _1);
-				if (_1.Token == JsonToken.ArrayEnd)
+				object value = ReadValue(elementType, p2);
+				if (p2.Token == JsonToken.ArrayEnd)
 				{
 					break;
 				}
@@ -308,108 +308,108 @@ public class JsonMapper
 				obj = list;
 			}
 		}
-		else if (_1.Token == JsonToken.ObjectStart)
+		else if (p2.Token == JsonToken.ObjectStart)
 		{
-			AddObjectMetadata(_1);
-			ObjectMetadata objectMetadata = object_metadata.get_Item(_1);
-			obj = Activator.CreateInstance(_1);
+			AddObjectMetadata(p1);
+			ObjectMetadata objectMetadata = object_metadata.get_Item(p1);
+			obj = Activator.CreateInstance(p1);
 			while (true)
 			{
-				_1.Read();
-				if (_1.Token == JsonToken.ObjectEnd)
+				p2.Read();
+				if (p2.Token == JsonToken.ObjectEnd)
 				{
 					break;
 				}
-				string text = (string)_1.Value;
+				string text = (string)p2.Value;
 				if (objectMetadata.Properties.ContainsKey(text))
 				{
 					PropertyMetadata propertyMetadata = objectMetadata.Properties.get_Item(text);
 					if (propertyMetadata.IsField)
 					{
-						((FieldInfo)propertyMetadata.Info).SetValue(obj, ReadValue(propertyMetadata.Type, _1));
+						((FieldInfo)propertyMetadata.Info).SetValue(obj, ReadValue(propertyMetadata.Type, p2));
 						continue;
 					}
 					PropertyInfo propertyInfo = (PropertyInfo)propertyMetadata.Info;
 					if (propertyInfo.CanWrite)
 					{
-						propertyInfo.SetValue(obj, ReadValue(propertyMetadata.Type, _1), null);
+						propertyInfo.SetValue(obj, ReadValue(propertyMetadata.Type, p2), null);
 					}
 					else
 					{
-						ReadValue(propertyMetadata.Type, _1);
+						ReadValue(propertyMetadata.Type, p2);
 					}
 				}
 				else
 				{
 					if (!objectMetadata.IsDictionary)
 					{
-						throw new JsonException($"The type {_1} doesn't have the property '{text}'");
+						throw new JsonException($"The type {p1} doesn't have the property '{text}'");
 					}
-					((IDictionary)obj).Add(text, ReadValue(objectMetadata.ElementType, _1));
+					((IDictionary)obj).Add(text, ReadValue(objectMetadata.ElementType, p2));
 				}
 			}
 		}
 		return obj;
 	}
 
-	private static IJsonWrapper ReadValue(WrapperFactory _1, JsonReader _1)
+	private static IJsonWrapper ReadValue(WrapperFactory p1, JsonReader p2)
 	{
-		_1.Read();
-		if (_1.Token == JsonToken.ArrayEnd || _1.Token == JsonToken.Null)
+		p2.Read();
+		if (p2.Token == JsonToken.ArrayEnd || p2.Token == JsonToken.Null)
 		{
 			return null;
 		}
-		IJsonWrapper jsonWrapper = _1();
-		if (_1.Token == JsonToken.String)
+		IJsonWrapper jsonWrapper = p1();
+		if (p2.Token == JsonToken.String)
 		{
-			jsonWrapper.SetString((string)_1.Value);
+			jsonWrapper.SetString((string)p2.Value);
 			return jsonWrapper;
 		}
-		if (_1.Token == JsonToken.Double)
+		if (p2.Token == JsonToken.Double)
 		{
-			jsonWrapper.SetDouble((double)_1.Value);
+			jsonWrapper.SetDouble((double)p2.Value);
 			return jsonWrapper;
 		}
-		if (_1.Token == JsonToken.Int)
+		if (p2.Token == JsonToken.Int)
 		{
-			jsonWrapper.SetInt((int)_1.Value);
+			jsonWrapper.SetInt((int)p2.Value);
 			return jsonWrapper;
 		}
-		if (_1.Token == JsonToken.Long)
+		if (p2.Token == JsonToken.Long)
 		{
-			jsonWrapper.SetLong((long)_1.Value);
+			jsonWrapper.SetLong((long)p2.Value);
 			return jsonWrapper;
 		}
-		if (_1.Token == JsonToken.Boolean)
+		if (p2.Token == JsonToken.Boolean)
 		{
-			jsonWrapper.SetBoolean((bool)_1.Value);
+			jsonWrapper.SetBoolean((bool)p2.Value);
 			return jsonWrapper;
 		}
-		if (_1.Token == JsonToken.ArrayStart)
+		if (p2.Token == JsonToken.ArrayStart)
 		{
 			jsonWrapper.SetJsonType(JsonType.Array);
 			while (true)
 			{
-				IJsonWrapper value = ReadValue(_1, _1);
-				if (_1.Token == JsonToken.ArrayEnd)
+				IJsonWrapper value = ReadValue(p1, p2);
+				if (p2.Token == JsonToken.ArrayEnd)
 				{
 					break;
 				}
 				jsonWrapper.Add(value);
 			}
 		}
-		else if (_1.Token == JsonToken.ObjectStart)
+		else if (p2.Token == JsonToken.ObjectStart)
 		{
 			jsonWrapper.SetJsonType(JsonType.Object);
 			while (true)
 			{
-				_1.Read();
-				if (_1.Token == JsonToken.ObjectEnd)
+				p2.Read();
+				if (p2.Token == JsonToken.ObjectEnd)
 				{
 					break;
 				}
-				string key = (string)_1.Value;
-				((IDictionary)jsonWrapper).set_Item((object)key, (object)ReadValue(_1, _1));
+				string key = (string)p2.Value;
+				((IDictionary)jsonWrapper).set_Item((object)key, (object)ReadValue(p1, p2));
 			}
 		}
 		return jsonWrapper;
@@ -417,277 +417,277 @@ public class JsonMapper
 
 	private static void RegisterBaseExporters()
 	{
-		base_exporters_table.set_Item(typeof(byte), (ExporterFunc)((object obj, JsonWriter jsonWriter) =>
+		base_exporters_table.set_Item(typeof(byte), (ExporterFunc)((object p1, JsonWriter p2) =>
 		{
-			jsonWriter.Write(Convert.ToInt32((byte)obj));
+			p2.Write(Convert.ToInt32((byte)p1));
 		}));
-		base_exporters_table.set_Item(typeof(char), (ExporterFunc)((object obj, JsonWriter jsonWriter) =>
+		base_exporters_table.set_Item(typeof(char), (ExporterFunc)((object p1, JsonWriter p2) =>
 		{
-			jsonWriter.Write(Convert.ToString((char)obj));
+			p2.Write(Convert.ToString((char)p1));
 		}));
-		base_exporters_table.set_Item(typeof(DateTime), (ExporterFunc)((object obj, JsonWriter jsonWriter) =>
+		base_exporters_table.set_Item(typeof(DateTime), (ExporterFunc)((object p1, JsonWriter p2) =>
 		{
-			jsonWriter.Write(Convert.ToString((DateTime)obj, datetime_format));
+			p2.Write(Convert.ToString((DateTime)p1, datetime_format));
 		}));
-		base_exporters_table.set_Item(typeof(decimal), (ExporterFunc)((object obj, JsonWriter jsonWriter) =>
+		base_exporters_table.set_Item(typeof(decimal), (ExporterFunc)((object p1, JsonWriter p2) =>
 		{
-			jsonWriter.Write((decimal)obj);
+			p2.Write((decimal)p1);
 		}));
-		base_exporters_table.set_Item(typeof(sbyte), (ExporterFunc)((object obj, JsonWriter jsonWriter) =>
+		base_exporters_table.set_Item(typeof(sbyte), (ExporterFunc)((object p1, JsonWriter p2) =>
 		{
-			jsonWriter.Write(Convert.ToInt32((sbyte)obj));
+			p2.Write(Convert.ToInt32((sbyte)p1));
 		}));
-		base_exporters_table.set_Item(typeof(short), (ExporterFunc)((object obj, JsonWriter jsonWriter) =>
+		base_exporters_table.set_Item(typeof(short), (ExporterFunc)((object p1, JsonWriter p2) =>
 		{
-			jsonWriter.Write(Convert.ToInt32((short)obj));
+			p2.Write(Convert.ToInt32((short)p1));
 		}));
-		base_exporters_table.set_Item(typeof(ushort), (ExporterFunc)((object obj, JsonWriter jsonWriter) =>
+		base_exporters_table.set_Item(typeof(ushort), (ExporterFunc)((object p1, JsonWriter p2) =>
 		{
-			jsonWriter.Write(Convert.ToInt32((ushort)obj));
+			p2.Write(Convert.ToInt32((ushort)p1));
 		}));
-		base_exporters_table.set_Item(typeof(uint), (ExporterFunc)((object obj, JsonWriter jsonWriter) =>
+		base_exporters_table.set_Item(typeof(uint), (ExporterFunc)((object p1, JsonWriter p2) =>
 		{
-			jsonWriter.Write(Convert.ToUInt64((uint)obj));
+			p2.Write(Convert.ToUInt64((uint)p1));
 		}));
-		base_exporters_table.set_Item(typeof(ulong), (ExporterFunc)((object obj, JsonWriter jsonWriter) =>
+		base_exporters_table.set_Item(typeof(ulong), (ExporterFunc)((object p1, JsonWriter p2) =>
 		{
-			jsonWriter.Write((ulong)obj);
+			p2.Write((ulong)p1);
 		}));
 	}
 
 	private static void RegisterBaseImporters()
 	{
-		ImporterFunc importerFunc = (object obj) => Convert.ToByte((int)obj);
-		RegisterImporter(base_importers_table, typeof(int), typeof(byte), importerFunc);
-		importerFunc = (object obj) => Convert.ToUInt64((int)obj);
-		RegisterImporter(base_importers_table, typeof(int), typeof(ulong), importerFunc);
-		importerFunc = (object obj) => Convert.ToSByte((int)obj);
-		RegisterImporter(base_importers_table, typeof(int), typeof(sbyte), importerFunc);
-		importerFunc = (object obj) => Convert.ToInt16((int)obj);
-		RegisterImporter(base_importers_table, typeof(int), typeof(short), importerFunc);
-		importerFunc = (object obj) => Convert.ToUInt16((int)obj);
-		RegisterImporter(base_importers_table, typeof(int), typeof(ushort), importerFunc);
-		importerFunc = (object obj) => Convert.ToUInt32((int)obj);
-		RegisterImporter(base_importers_table, typeof(int), typeof(uint), importerFunc);
-		importerFunc = (object obj) => Convert.ToSingle((int)obj);
-		RegisterImporter(base_importers_table, typeof(int), typeof(float), importerFunc);
-		importerFunc = (object obj) => Convert.ToDouble((int)obj);
-		RegisterImporter(base_importers_table, typeof(int), typeof(double), importerFunc);
-		importerFunc = (object obj) => Convert.ToDecimal((double)obj);
-		RegisterImporter(base_importers_table, typeof(double), typeof(decimal), importerFunc);
-		importerFunc = (object obj) => Convert.ToUInt32((long)obj);
-		RegisterImporter(base_importers_table, typeof(long), typeof(uint), importerFunc);
-		importerFunc = (object obj) => Convert.ToChar((string)obj);
-		RegisterImporter(base_importers_table, typeof(string), typeof(char), importerFunc);
-		importerFunc = (object obj) => Convert.ToDateTime((string)obj, datetime_format);
-		RegisterImporter(base_importers_table, typeof(string), typeof(DateTime), importerFunc);
+		ImporterFunc p = (object obj) => Convert.ToByte((int)obj);
+		RegisterImporter(base_importers_table, typeof(int), typeof(byte), p);
+		p = (object obj) => Convert.ToUInt64((int)obj);
+		RegisterImporter(base_importers_table, typeof(int), typeof(ulong), p);
+		p = (object obj) => Convert.ToSByte((int)obj);
+		RegisterImporter(base_importers_table, typeof(int), typeof(sbyte), p);
+		p = (object obj) => Convert.ToInt16((int)obj);
+		RegisterImporter(base_importers_table, typeof(int), typeof(short), p);
+		p = (object obj) => Convert.ToUInt16((int)obj);
+		RegisterImporter(base_importers_table, typeof(int), typeof(ushort), p);
+		p = (object obj) => Convert.ToUInt32((int)obj);
+		RegisterImporter(base_importers_table, typeof(int), typeof(uint), p);
+		p = (object obj) => Convert.ToSingle((int)obj);
+		RegisterImporter(base_importers_table, typeof(int), typeof(float), p);
+		p = (object obj) => Convert.ToDouble((int)obj);
+		RegisterImporter(base_importers_table, typeof(int), typeof(double), p);
+		p = (object obj) => Convert.ToDecimal((double)obj);
+		RegisterImporter(base_importers_table, typeof(double), typeof(decimal), p);
+		p = (object obj) => Convert.ToUInt32((long)obj);
+		RegisterImporter(base_importers_table, typeof(long), typeof(uint), p);
+		p = (object obj) => Convert.ToChar((string)obj);
+		RegisterImporter(base_importers_table, typeof(string), typeof(char), p);
+		p = (object obj) => Convert.ToDateTime((string)obj, datetime_format);
+		RegisterImporter(base_importers_table, typeof(string), typeof(DateTime), p);
 	}
 
-	private static void RegisterImporter(IDictionary<Type, IDictionary<Type, ImporterFunc>> _1, Type _1, Type _1, ImporterFunc _1)
+	private static void RegisterImporter(IDictionary<Type, IDictionary<Type, ImporterFunc>> p1, Type p2, Type p3, ImporterFunc p4)
 	{
-		if (!_1.ContainsKey(_1))
+		if (!p1.ContainsKey(p2))
 		{
-			_1.Add(_1, new Dictionary<Type, ImporterFunc>());
+			p1.Add(p2, new Dictionary<Type, ImporterFunc>());
 		}
-		_1.get_Item(_1).set_Item(_1, _1);
+		p1.get_Item(p2).set_Item(p3, p4);
 	}
 
-	private static void WriteValue(object _1, JsonWriter _1, bool _1, int _1)
+	private static void WriteValue(object p1, JsonWriter p2, bool p3, int p4)
 	{
-		if (_1 > max_nesting_depth)
+		if (p4 > max_nesting_depth)
 		{
-			throw new JsonException($"Max allowed object depth reached while trying to export from type {_1.GetType()}");
+			throw new JsonException($"Max allowed object depth reached while trying to export from type {p1.GetType()}");
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1.Write(null);
+			p2.Write(null);
 			return;
 		}
-		if (_1 is IJsonWrapper)
+		if (p1 is IJsonWrapper)
 		{
-			if (_1)
+			if (p3)
 			{
-				_1.TextWriter.Write(((IJsonWrapper)_1).ToJson());
+				p2.TextWriter.Write(((IJsonWrapper)p1).ToJson());
 			}
 			else
 			{
-				((IJsonWrapper)_1).ToJson(_1);
+				((IJsonWrapper)p1).ToJson(p2);
 			}
 			return;
 		}
-		if (_1 is string)
+		if (p1 is string)
 		{
-			_1.Write((string)_1);
+			p2.Write((string)p1);
 			return;
 		}
-		if (_1 is double)
+		if (p1 is double)
 		{
-			_1.Write((double)_1);
+			p2.Write((double)p1);
 			return;
 		}
-		if (_1 is int)
+		if (p1 is int)
 		{
-			_1.Write((int)_1);
+			p2.Write((int)p1);
 			return;
 		}
-		if (_1 is bool)
+		if (p1 is bool)
 		{
-			_1.Write((bool)_1);
+			p2.Write((bool)p1);
 			return;
 		}
-		if (_1 is long)
+		if (p1 is long)
 		{
-			_1.Write((long)_1);
+			p2.Write((long)p1);
 			return;
 		}
-		if (_1 is Array)
+		if (p1 is Array)
 		{
-			_1.WriteArrayStart();
-			foreach (object item in (Array)_1)
+			p2.WriteArrayStart();
+			foreach (object item in (Array)p1)
 			{
-				WriteValue(item, _1, _1, _1 + 1);
+				WriteValue(item, p2, p3, p4 + 1);
 			}
-			_1.WriteArrayEnd();
+			p2.WriteArrayEnd();
 			return;
 		}
-		if (_1 is IList)
+		if (p1 is IList)
 		{
-			_1.WriteArrayStart();
-			foreach (object item2 in (IList)_1)
+			p2.WriteArrayStart();
+			foreach (object item2 in (IList)p1)
 			{
-				WriteValue(item2, _1, _1, _1 + 1);
+				WriteValue(item2, p2, p3, p4 + 1);
 			}
-			_1.WriteArrayEnd();
+			p2.WriteArrayEnd();
 			return;
 		}
-		if (_1 is IDictionary)
+		if (p1 is IDictionary)
 		{
-			_1.WriteObjectStart();
-			foreach (DictionaryEntry item3 in (IDictionary)_1)
+			p2.WriteObjectStart();
+			foreach (DictionaryEntry item3 in (IDictionary)p1)
 			{
-				_1.WritePropertyName((string)item3.Key);
-				WriteValue(item3.Value, _1, _1, _1 + 1);
+				p2.WritePropertyName((string)item3.Key);
+				WriteValue(item3.Value, p2, p3, p4 + 1);
 			}
-			_1.WriteObjectEnd();
+			p2.WriteObjectEnd();
 			return;
 		}
-		Type type = _1.GetType();
+		Type type = p1.GetType();
 		if (custom_exporters_table.ContainsKey(type))
 		{
-			custom_exporters_table.get_Item(type)(_1, _1);
+			custom_exporters_table.get_Item(type)(p1, p2);
 			return;
 		}
 		if (base_exporters_table.ContainsKey(type))
 		{
-			base_exporters_table.get_Item(type)(_1, _1);
+			base_exporters_table.get_Item(type)(p1, p2);
 			return;
 		}
-		if (_1 is Enum)
+		if (p1 is Enum)
 		{
 			Type underlyingType = Enum.GetUnderlyingType(type);
 			if (underlyingType == typeof(long) || underlyingType == typeof(uint) || underlyingType == typeof(ulong))
 			{
-				_1.Write((ulong)_1);
+				p2.Write((ulong)p1);
 			}
 			else
 			{
-				_1.Write((int)_1);
+				p2.Write((int)p1);
 			}
 			return;
 		}
 		AddTypeProperties(type);
 		IList<PropertyMetadata> list = type_properties.get_Item(type);
-		_1.WriteObjectStart();
+		p2.WriteObjectStart();
 		foreach (PropertyMetadata item4 in list)
 		{
 			if (item4.IsField)
 			{
-				_1.WritePropertyName(item4.Info.Name);
-				WriteValue(((FieldInfo)item4.Info).GetValue(_1), _1, _1, _1 + 1);
+				p2.WritePropertyName(item4.Info.Name);
+				WriteValue(((FieldInfo)item4.Info).GetValue(p1), p2, p3, p4 + 1);
 				continue;
 			}
 			PropertyInfo propertyInfo = (PropertyInfo)item4.Info;
 			if (propertyInfo.CanRead)
 			{
-				_1.WritePropertyName(item4.Info.Name);
-				WriteValue(propertyInfo.GetValue(_1, null), _1, _1, _1 + 1);
+				p2.WritePropertyName(item4.Info.Name);
+				WriteValue(propertyInfo.GetValue(p1, null), p2, p3, p4 + 1);
 			}
 		}
-		_1.WriteObjectEnd();
+		p2.WriteObjectEnd();
 	}
 
-	public static string ToJson(object _1)
+	public static string ToJson(object p1)
 	{
 		lock (static_writer_lock)
 		{
 			static_writer.Reset();
-			WriteValue(_1, static_writer, _1: true, 0);
+			WriteValue(p1, static_writer, p3: true, 0);
 			return static_writer.ToString();
 		}
 	}
 
-	public static void ToJson(object _1, JsonWriter _1)
+	public static void ToJson(object p1, JsonWriter p2)
 	{
-		WriteValue(_1, _1, _1: false, 0);
+		WriteValue(p1, p2, p3: false, 0);
 	}
 
-	public static JsonData ToObject(JsonReader _1)
+	public static JsonData ToObject(JsonReader p1)
 	{
-		return (JsonData)ToWrapper(() => new JsonData(), _1);
+		return (JsonData)ToWrapper(() => new JsonData(), p1);
 	}
 
-	public static JsonData ToObject(TextReader _1)
+	public static JsonData ToObject(TextReader p1)
 	{
-		JsonReader jsonReader = new JsonReader(_1);
-		return (JsonData)ToWrapper(() => new JsonData(), jsonReader);
+		JsonReader p2 = new JsonReader(p1);
+		return (JsonData)ToWrapper(() => new JsonData(), p2);
 	}
 
-	public static JsonData ToObject(string _1)
+	public static JsonData ToObject(string p1)
 	{
-		return (JsonData)ToWrapper(() => new JsonData(), _1);
+		return (JsonData)ToWrapper(() => new JsonData(), p1);
 	}
 
-	public static T ToObject<T>(JsonReader _1)
+	public static T ToObject<T>(JsonReader p1)
 	{
-		return (T)ReadValue(typeof(T), _1);
+		return (T)ReadValue(typeof(T), p1);
 	}
 
-	public static T ToObject<T>(TextReader _1)
+	public static T ToObject<T>(TextReader p1)
 	{
-		JsonReader jsonReader = new JsonReader(_1);
-		return (T)ReadValue(typeof(T), jsonReader);
+		JsonReader p2 = new JsonReader(p1);
+		return (T)ReadValue(typeof(T), p2);
 	}
 
-	public static T ToObject<T>(string _1)
+	public static T ToObject<T>(string p1)
 	{
-		JsonReader jsonReader = new JsonReader(_1);
-		return (T)ReadValue(typeof(T), jsonReader);
+		JsonReader p2 = new JsonReader(p1);
+		return (T)ReadValue(typeof(T), p2);
 	}
 
-	public static IJsonWrapper ToWrapper(WrapperFactory _1, JsonReader _1)
+	public static IJsonWrapper ToWrapper(WrapperFactory p1, JsonReader p2)
 	{
-		return ReadValue(_1, _1);
+		return ReadValue(p1, p2);
 	}
 
-	public static IJsonWrapper ToWrapper(WrapperFactory _1, string _1)
+	public static IJsonWrapper ToWrapper(WrapperFactory p1, string p2)
 	{
-		JsonReader jsonReader = new JsonReader(_1);
-		return ReadValue(_1, jsonReader);
+		JsonReader p3 = new JsonReader(p2);
+		return ReadValue(p1, p3);
 	}
 
-	public static void RegisterExporter<T>(ExporterFunc<T> _1)
+	public static void RegisterExporter<T>(ExporterFunc<T> p1)
 	{
-		ExporterFunc value = (object obj, JsonWriter jsonWriter) =>
+		ExporterFunc value = (object obj, JsonWriter p2) =>
 		{
-			_1((T)obj, jsonWriter);
+			p1((T)obj, p2);
 		};
 		custom_exporters_table.set_Item(typeof(T), value);
 	}
 
-	public static void RegisterImporter<TJson, TValue>(ImporterFunc<TJson, TValue> _1)
+	public static void RegisterImporter<TJson, TValue>(ImporterFunc<TJson, TValue> p1)
 	{
-		ImporterFunc importerFunc = (object obj) => _1((TJson)obj);
-		RegisterImporter(custom_importers_table, typeof(TJson), typeof(TValue), importerFunc);
+		ImporterFunc p2 = (object obj) => p1((TJson)obj);
+		RegisterImporter(custom_importers_table, typeof(TJson), typeof(TValue), p2);
 	}
 
 	public static void UnregisterExporters()

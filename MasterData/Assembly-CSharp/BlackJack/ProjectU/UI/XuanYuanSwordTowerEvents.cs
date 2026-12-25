@@ -17,63 +17,63 @@ public static class XuanYuanSwordTowerEvents
 {
 	public static int m_showDebugInfo;
 
-	public static void CheckTeamAndOpenTower(int _1, UIIntent _1 = null, Action<bool> _1 = null)
+	public static void CheckTeamAndOpenTower(int p1, UIIntent p2 = null, Action<bool> p3 = null)
 	{
 		if (!XuanYuanSwordMainUtil.IsXuanYuanSwordOpen())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
-			_1?.Invoke(obj: false);
+			p3?.Invoke(obj: false);
 			return;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IClimbTowerGame climbTowerGame = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
+		IClimbTowerGame climbTowerGame = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024GpD(p1) : null);
 		if (climbTowerGame != null)
 		{
-			XuanYuanSwordTowerUITask.StartTaskFromTeam(_1, _1, _1);
+			XuanYuanSwordTowerUITask.StartTaskFromTeam(p1, p2, p3);
 		}
-		else if (projectUPlayerContext.GamePlayer._0024NoD(_1) <= 0)
+		else if (projectUPlayerContext.GamePlayer._0024PpD(p1) <= 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordChallgeLimit));
-			_1?.Invoke(obj: false);
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_XuanYuanSwordChallgeLimit));
+			p3?.Invoke(obj: false);
 		}
 		else
 		{
-			XuanYuanSelectDifficultyUITask.StartTask(_1);
+			XuanYuanSelectDifficultyUITask.StartTask(p2);
 		}
 	}
 
-	public static void OnSelectDifficultyConfirm(int _1, bool _1)
+	public static void OnSelectDifficultyConfirm(int p1, bool p2)
 	{
-		XuanYuanSwordTowerClimbData.Instance.SelectDifficulty = _1;
-		if (!_1)
+		XuanYuanSwordTowerClimbData.Instance.SelectDifficulty = p1;
+		if (!p2)
 		{
 			XuanYuanSwordTowerClimbData.Instance.SetRestrictIds(null);
 		}
 		XYSCharacterSelectUITask.StartUITask(new UIIntentReturnable(UIManager.Instance.FindUITaskWithName(typeof(XuanYuanSelectDifficultyUITask).Name)?.CurrentIntent, typeof(XYSCharacterSelectUITask).Name));
 	}
 
-	public static void OnSelectCharactersConfirm(List<int> _1, Action<bool> _1 = null)
+	public static void OnSelectCharactersConfirm(List<int> p1, Action<bool> p2 = null)
 	{
-		XuanYuanSwordTowerClimbData.Instance.SelectHeroIds = _1;
+		XuanYuanSwordTowerClimbData.Instance.SelectHeroIds = p1;
 		int towerId = XuanYuanSwordTowerClimbData.Instance.TowerId;
-		UIIntent uIIntent = UIManager.Instance.FindUITaskWithName(typeof(XuanYuanSwordMainUITask).Name)?.CurrentIntent;
-		XuanYuanSwordTowerUITask.StartTaskFromTeam(towerId, uIIntent, _1);
+		UIIntent p3 = UIManager.Instance.FindUITaskWithName(typeof(XuanYuanSwordMainUITask).Name)?.CurrentIntent;
+		XuanYuanSwordTowerUITask.StartTaskFromTeam(towerId, p3, p2);
 	}
 
-	public static bool IsTreasureSeldout(int _1, int _1, int _1)
+	public static bool IsTreasureSeldout(int p1, int p2, int p3)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		int _2 = 0;
-		projectUPlayerContext.GamePlayer._0024koD(_1, _1, _1, out _2);
-		return _2 == 10015;
+		int p4 = 0;
+		projectUPlayerContext.GamePlayer._0024mpD(p1, p2, p3, out p4);
+		return p4 == 10015;
 	}
 
-	public static bool CanReviveChar(int _1)
+	public static bool CanReviveChar(int p1)
 	{
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024GpD(p1) : null);
 		if (climbTowerGame == null)
 		{
 			return false;
@@ -81,9 +81,9 @@ public static class XuanYuanSwordTowerEvents
 		return climbTowerGame.GetDeadCharIds().Count() > 0;
 	}
 
-	public static bool IsInLastWaypoint(int _1)
+	public static bool IsInLastWaypoint(int p1)
 	{
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024GpD(p1) : null);
 		if (climbTowerGame == null)
 		{
 			return false;
@@ -104,45 +104,45 @@ public static class XuanYuanSwordTowerEvents
 		return flag;
 	}
 
-	public static bool IsInBattleEvent(int _1)
+	public static bool IsInBattleEvent(int p1)
 	{
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024GpD(p1) : null);
 		if (climbTowerGame == null)
 		{
 			return false;
 		}
 		ClimbTowerEventInfo currEventInfo = climbTowerGame.GetCurrEventInfo();
-		int num = currEventInfo?.EventId ?? 0;
-		bool num2 = currEventInfo?.IsCompleted ?? false;
-		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(num);
-		if (!num2 && configDataClimbTowerEventInfo != null && configDataClimbTowerEventInfo.EventType == ClimbTowerEventType.ClimbTowerEventType_Battle)
+		int p2 = currEventInfo?.EventId ?? 0;
+		bool num = currEventInfo?.IsCompleted ?? false;
+		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(p2);
+		if (!num && configDataClimbTowerEventInfo != null && configDataClimbTowerEventInfo.EventType == ClimbTowerEventType.ClimbTowerEventType_Battle)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public static bool IsEventType(int _1, ClimbTowerEventType _1)
+	public static bool IsEventType(int p1, ClimbTowerEventType p2)
 	{
-		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(_1);
+		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(p1);
 		if (configDataClimbTowerEventInfo != null)
 		{
-			return configDataClimbTowerEventInfo.EventType == _1;
+			return configDataClimbTowerEventInfo.EventType == p2;
 		}
 		return false;
 	}
 
-	public static bool IsLastWaypointComplete(int _1, bool _1 = true)
+	public static bool IsLastWaypointComplete(int p1, bool p2 = true)
 	{
 		if (!XuanYuanSwordMainUtil.IsXuanYuanSwordOpen())
 		{
-			if (_1)
+			if (p2)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			}
 			return true;
 		}
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024GpD(p1) : null);
 		if (climbTowerGame == null)
 		{
 			return true;
@@ -155,23 +155,23 @@ public static class XuanYuanSwordTowerEvents
 		return false;
 	}
 
-	public static void ExecuteEvent(int _1, int _1, int _1)
+	public static void ExecuteEvent(int p1, int p2, int p3)
 	{
-		ClimbTowerEventInfo climbTowerEventInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null)?.GetCurrEventInfo();
-		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(_1);
+		ClimbTowerEventInfo climbTowerEventInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024GpD(p1) : null)?.GetCurrEventInfo();
+		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(p3);
 		if (configDataClimbTowerEventInfo == null)
 		{
-			Debug.LogError($"事件：配置错误id={_1}");
+			Debug.LogError($"事件：配置错误id={p3}");
 			return;
 		}
 		ClimbTowerEventType eventType = configDataClimbTowerEventInfo.EventType;
 		switch (eventType)
 		{
 		case ClimbTowerEventType.ClimbTowerEventType_Battle:
-			SendStartBattleReq(_1, _1);
+			SendStartBattleReq(p1, p3);
 			break;
 		case ClimbTowerEventType.ClimbTowerEventType_Choose:
-			XuanYuanEventChoiceEventUITask.StartTask(_1, _1);
+			XuanYuanEventChoiceEventUITask.StartTask(p1, p3);
 			break;
 		case ClimbTowerEventType.ClimbTowerEventType_Dialog:
 			DialogUITask.StartDialogUITask(configDataClimbTowerEventInfo.DialogConfig.Dialog, DialogCallType.Normal, OnDialogEnd);
@@ -179,56 +179,56 @@ public static class XuanYuanSwordTowerEvents
 		case ClimbTowerEventType.ClimbTowerEventType_TreasureCardDrop:
 			if (configDataClimbTowerEventInfo.TreasureCardDropConfig.IsCurse)
 			{
-				XuanYuanEventChoiceCurseUITask.StartTask(_1, _1, climbTowerEventInfo.TreasureCardDropCards);
+				XuanYuanEventChoiceCurseUITask.StartTask(p1, p3, climbTowerEventInfo.TreasureCardDropCards);
 			}
 			else
 			{
-				XuanYuanEventChoiceTreasureUITask.StartTask(_1, _1, climbTowerEventInfo.TreasureCardDropCards);
+				XuanYuanEventChoiceTreasureUITask.StartTask(p1, p3, climbTowerEventInfo.TreasureCardDropCards);
 			}
 			break;
 		case ClimbTowerEventType.ClimbTowerEventType_TreasureCardStore:
-			XuanYuanEventTreasureStoreUITask.StartTask(_1, _1, configDataClimbTowerEventInfo.TreasureCardStoreConfig.ID);
+			XuanYuanEventTreasureStoreUITask.StartTask(p1, p3, configDataClimbTowerEventInfo.TreasureCardStoreConfig.ID);
 			break;
 		case ClimbTowerEventType.ClimbTowerEventType_TreaureBox:
-			SendCommonWaypointEventReq(_1, _1);
+			SendCommonWaypointEventReq(p1, p3);
 			break;
 		default:
-			Debug.LogError($"事件：配置错误id={_1},type={eventType}");
+			Debug.LogError($"事件：配置错误id={p3},type={eventType}");
 			break;
 		}
 	}
 
-	public static void SendCommonWaypointEventReq(int _1, int _1)
+	public static void SendCommonWaypointEventReq(int p1, int p2)
 	{
-		ClimbTowerCompletedWayPointEventReqNetTask climbTowerCompletedWayPointEventReqNetTask = new ClimbTowerCompletedWayPointEventReqNetTask(_1, _1);
+		ClimbTowerCompletedWayPointEventReqNetTask climbTowerCompletedWayPointEventReqNetTask = new ClimbTowerCompletedWayPointEventReqNetTask(p1, p2);
 		climbTowerCompletedWayPointEventReqNetTask.EventOnStop += CommonWayPointEventReqAck;
 		climbTowerCompletedWayPointEventReqNetTask.Start();
 	}
 
-	public static void WayPointEventReqAckImp(int _1, int _1, int _1, ClimbTowerCompletedWayPointEventResult _1)
+	public static void WayPointEventReqAckImp(int p1, int p2, int p3, ClimbTowerCompletedWayPointEventResult p4)
 	{
 		XuanYuanSwordTowerUITask xuanYuanSwordTowerUITask = UIManager.Instance.FindUITaskWithName(XuanYuanSwordTowerUITask.m_sXuanYuanSwordTowerTaskName) as XuanYuanSwordTowerUITask;
 		bool flag = xuanYuanSwordTowerUITask != null && xuanYuanSwordTowerUITask.State == Task.TaskState.Running;
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			CommonUtility.ShowErroCodesStringInfoAndSpecial(_1);
+			CommonUtility.ShowErroCodesStringInfoAndSpecial(p1);
 		}
-		if (_1 != null && _1.TreaureBoxEventResult != null)
+		if (p4 != null && p4.TreaureBoxEventResult != null)
 		{
-			ShowRewardUITask.StartUITask(_1.TreaureBoxEventResult.CompletedRewards, _1: false, OnShowRewardUITaskStopOrPause);
+			ShowRewardUITask.StartUITask(p4.TreaureBoxEventResult.CompletedRewards, p2: false, OnShowRewardUITaskStopOrPause);
 			return;
 		}
-		if (_1 != null && _1.ChooseEventResult != null && _1.ChooseEventResult.ReviveCharId > 0)
+		if (p4 != null && p4.ChooseEventResult != null && p4.ChooseEventResult.ReviveCharId > 0)
 		{
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.ChooseEventResult.ReviveCharId);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p4.ChooseEventResult.ReviveCharId);
 			if (configDataCharacterInfo != null)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanTowerReviveSuccess), ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XuanYuanTowerReviveSuccess), ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey)));
 			}
 		}
 		if (flag)
 		{
-			if (_1 != 0)
+			if (p1 != 0)
 			{
 				xuanYuanSwordTowerUITask.ReflashTower();
 			}
@@ -243,7 +243,7 @@ public static class XuanYuanSwordTowerEvents
 	{
 		if (UIManager.Instance.FindUITaskWithName(XuanYuanSwordTowerUITask.m_sXuanYuanSwordTowerTaskName) is XuanYuanSwordTowerUITask { State: Task.TaskState.Running } xuanYuanSwordTowerUITask && !(null == xuanYuanSwordTowerUITask.m_contextCmp))
 		{
-			IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(xuanYuanSwordTowerUITask.m_contextCmp.m_towerId) : null);
+			IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024GpD(xuanYuanSwordTowerUITask.m_contextCmp.m_towerId) : null);
 			if (climbTowerGame != null)
 			{
 				xuanYuanSwordTowerUITask.CheckAndExecuteEvent();
@@ -251,13 +251,13 @@ public static class XuanYuanSwordTowerEvents
 		}
 	}
 
-	private static void OnDialogEnd(int _1)
+	private static void OnDialogEnd(int p1)
 	{
 		if (!(UIManager.Instance.FindUITaskWithName(XuanYuanSwordTowerUITask.m_sXuanYuanSwordTowerTaskName) is XuanYuanSwordTowerUITask { State: Task.TaskState.Running } xuanYuanSwordTowerUITask) || null == xuanYuanSwordTowerUITask.m_contextCmp)
 		{
 			return;
 		}
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(xuanYuanSwordTowerUITask.m_contextCmp.m_towerId) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024GpD(xuanYuanSwordTowerUITask.m_contextCmp.m_towerId) : null);
 		if (climbTowerGame != null)
 		{
 			ClimbTowerEventInfo currEventInfo = climbTowerGame.GetCurrEventInfo();
@@ -269,43 +269,43 @@ public static class XuanYuanSwordTowerEvents
 		}
 	}
 
-	private static void CommonWayPointEventReqAck(Task _1)
+	private static void CommonWayPointEventReqAck(Task p1)
 	{
-		if (_1 is ClimbTowerCompletedWayPointEventReqNetTask climbTowerCompletedWayPointEventReqNetTask)
+		if (p1 is ClimbTowerCompletedWayPointEventReqNetTask climbTowerCompletedWayPointEventReqNetTask)
 		{
 			WayPointEventReqAckImp(climbTowerCompletedWayPointEventReqNetTask.Result, climbTowerCompletedWayPointEventReqNetTask.m_towerId, climbTowerCompletedWayPointEventReqNetTask.m_eventId, climbTowerCompletedWayPointEventReqNetTask.m_eventResult);
 		}
 	}
 
-	private static void SendStartBattleReq(int _1, int _1)
+	private static void SendStartBattleReq(int p1, int p2)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null })
 		{
-			ClimbTowerBattleStartReqNetTask climbTowerBattleStartReqNetTask = new ClimbTowerBattleStartReqNetTask(_1, _1);
+			ClimbTowerBattleStartReqNetTask climbTowerBattleStartReqNetTask = new ClimbTowerBattleStartReqNetTask(p1, p2);
 			climbTowerBattleStartReqNetTask.EventOnStop += BattleStartNetworkOnStop;
 			climbTowerBattleStartReqNetTask.Start();
 		}
 	}
 
-	private static void BattleStartNetworkOnStop(Task _1)
+	private static void BattleStartNetworkOnStop(Task p1)
 	{
-		ClimbTowerBattleStartReqNetTask climbTowerBattleStartReqNetTask = _1 as ClimbTowerBattleStartReqNetTask;
+		ClimbTowerBattleStartReqNetTask climbTowerBattleStartReqNetTask = p1 as ClimbTowerBattleStartReqNetTask;
 		if (climbTowerBattleStartReqNetTask.Result != 0)
 		{
 			WayPointEventReqAckImp(climbTowerBattleStartReqNetTask.Result, climbTowerBattleStartReqNetTask.m_towerId, climbTowerBattleStartReqNetTask.m_eventId, null);
 			return;
 		}
 		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(climbTowerBattleStartReqNetTask.m_eventId);
-		Singleton<BattleManager>.Instance.StartBattle(configDataClimbTowerEventInfo.BattleConfig.BattleSceneId, false, true);
+		Singleton<BattleManager>.Instance.StartBattle(configDataClimbTowerEventInfo.BattleConfig.BattleSceneId, p2: false, p3: true);
 	}
 
-	public static float GetBgScrollNormalPos(int _1, int _1)
+	public static float GetBgScrollNormalPos(int p1, int p2)
 	{
-		if (_1 > 1)
+		if (p2 > 1)
 		{
-			if (_1 >= 1)
+			if (p1 >= 1)
 			{
-				return 1f / (float)(_1 - 1) * (float)(_1 - 1);
+				return 1f / (float)(p2 - 1) * (float)(p1 - 1);
 			}
 			return 0f;
 		}

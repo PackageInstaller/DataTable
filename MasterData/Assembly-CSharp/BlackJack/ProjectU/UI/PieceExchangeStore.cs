@@ -50,11 +50,11 @@ public class PieceExchangeStore : UIControllerBase
 		m_goodsItems.Create(m_itemRoot, m_itemRoot.transform, m_itemProtype, 5);
 	}
 
-	public void Show(ConfigDataCardPoolInfo _1, List<(List<ItemInfo> before, List<ItemInfo> after, int cfgId, bool isNew)> _1)
+	public void Show(ConfigDataCardPoolInfo p1, List<(List<ItemInfo> before, List<ItemInfo> after, int cfgId, bool isNew)> p2)
 	{
-		m_curPool = _1;
-		m_exchangeItems = _1;
-		UpdateView(_1);
+		m_curPool = p1;
+		m_exchangeItems = p2;
+		UpdateView(p2);
 	}
 
 	public void OnClose()
@@ -65,11 +65,11 @@ public class PieceExchangeStore : UIControllerBase
 		}
 	}
 
-	public UIProcess CreateShowUIProcess(bool _1)
+	public UIProcess CreateShowUIProcess(bool p1)
 	{
 		if (m_uiState != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, _1 ? "Show" : "Close", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, p1 ? "Show" : "Close", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 		}
 		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
@@ -79,28 +79,28 @@ public class PieceExchangeStore : UIControllerBase
 		});
 	}
 
-	public void UpdateView(List<(List<ItemInfo> before, List<ItemInfo> after, int cfgId, bool isNew)> _1)
+	public void UpdateView(List<(List<ItemInfo> before, List<ItemInfo> after, int cfgId, bool isNew)> p1)
 	{
 		m_goodsItems.ClearItem();
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		int num = 0;
-		CommonLogicUtil.ConvertDropIdToBagItemBase(m_curPool.SelectMaxStarUpCharacterExtraDropId, out var _2);
-		if (_2 != null && _2.Count > 0)
+		int p2 = 0;
+		CommonLogicUtil.ConvertDropIdToBagItemBase(m_curPool.SelectMaxStarUpCharacterExtraDropId, out var p3);
+		if (p3 != null && p3.Count > 0)
 		{
-			num = playerContext.GamePlayer._0024Qtd(_2.get_Item(0).m_itemId, _2.get_Item(0).m_type);
+			p2 = playerContext.GamePlayer._0024Sud(p3.get_Item(0).m_itemId, p3.get_Item(0).m_type);
 		}
-		m_txtExhcangeItemNum.text = num.ToString();
+		m_txtExhcangeItemNum.text = p2.ToString();
 		ConfigDataConfigableConst configDataConfigableConst = ConfigDataLoader.Instance.GetConfigDataConfigableConst(668);
 		if (configDataConfigableConst != null)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataConfigableConst.Value, out _2);
-			if (_2 != null && _2.Count > 0)
+			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataConfigableConst.Value, out p3);
+			if (p3 != null && p3.Count > 0)
 			{
-				num = playerContext.GamePlayer._0024Qtd(_2.get_Item(0).m_itemId, _2.get_Item(0).m_type);
+				p2 = playerContext.GamePlayer._0024Sud(p3.get_Item(0).m_itemId, p3.get_Item(0).m_type);
 			}
-			m_txtExhcangeItem1Num.SetTextSafely(num);
+			m_txtExhcangeItem1Num.SetTextSafely(p2);
 		}
-		foreach (var item in _1)
+		foreach (var item in p1)
 		{
 			ExchangePiecesItem exchangePiecesItem = m_goodsItems.CreateItem();
 			exchangePiecesItem.Show(item);

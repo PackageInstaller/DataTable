@@ -428,11 +428,11 @@ public class BattleUIController : UIControllerBase
 	{
 		get
 		{
-			if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_FightView, out var _))
+			if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_FightView, out var _))
 			{
 				return false;
 			}
-			RepeatedField<int> cameraVisions = Singleton<BattleManager>.Instance.mainBattle._0024gdd().CameraVisions;
+			RepeatedField<int> cameraVisions = Singleton<BattleManager>.Instance.mainBattle._0024ied().CameraVisions;
 			if (cameraVisions == null || cameraVisions.Count < 2)
 			{
 				return false;
@@ -451,7 +451,7 @@ public class BattleUIController : UIControllerBase
 			}
 			if (BattleCardGameHelper.IsCardGame())
 			{
-				return BattleHelper._0024nUb();
+				return BattleHelper._0024Uvb();
 			}
 			return true;
 		}
@@ -493,7 +493,7 @@ public class BattleUIController : UIControllerBase
 			{
 				return false;
 			}
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
+			ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024ied();
 			if (configDataBattleSceneInfo != null)
 			{
 				return !configDataBattleSceneInfo.IsHideAutoBattle;
@@ -560,7 +560,7 @@ public class BattleUIController : UIControllerBase
 			{
 				return false;
 			}
-			if (!IsAutoFight && !BattleStaticVar.isPlayerTurnEnd && !BattleStaticVar.isTeamUpMode && !BattleHelper._0024NUb() && BattleStaticVar.battleType != BattleType.BattleType_ArenaBattle && !Singleton<BattleManager>.Instance.isReportReplay)
+			if (!IsAutoFight && !BattleStaticVar.isPlayerTurnEnd && !BattleStaticVar.isTeamUpMode && !BattleHelper._0024vvb() && BattleStaticVar.battleType != BattleType.BattleType_ArenaBattle && !Singleton<BattleManager>.Instance.isReportReplay)
 			{
 				return ControllerUtility.HasControllerPermission(BattleStaticVar.activeTeam);
 			}
@@ -585,7 +585,7 @@ public class BattleUIController : UIControllerBase
 			{
 				return false;
 			}
-			return charInstanceInfo.m_divineWeaponUnitInfo._0024yFb() > 0;
+			return charInstanceInfo.m_divineWeaponUnitInfo._0024eGb() > 0;
 		}
 	}
 
@@ -597,8 +597,8 @@ public class BattleUIController : UIControllerBase
 			{
 				return false;
 			}
-			ConfigDataSouShenMonsterCardInfo ;
-			return BattleCardGameHelper.IsSouShenMonsterWithEffect(CurrentActiveActor.BattleActor, out );
+			ConfigDataSouShenMonsterCardInfo p;
+			return BattleCardGameHelper.IsSouShenMonsterWithEffect(CurrentActiveActor.BattleActor, out p);
 		}
 	}
 
@@ -610,7 +610,7 @@ public class BattleUIController : UIControllerBase
 			{
 				return false;
 			}
-			return CurrentActiveActor.BattleActor._0024aFC() == BattleActorType.HuanShou;
+			return CurrentActiveActor.BattleActor._0024VgC() == BattleActorType.HuanShou;
 		}
 	}
 
@@ -622,7 +622,7 @@ public class BattleUIController : UIControllerBase
 			{
 				return false;
 			}
-			return CurrentActiveActor._0024aTb();
+			return CurrentActiveActor._0024Hub();
 		}
 	}
 
@@ -634,7 +634,7 @@ public class BattleUIController : UIControllerBase
 			{
 				return false;
 			}
-			return CurrentActiveActor.BattleActor._0024ZJC();
+			return CurrentActiveActor.BattleActor._0024xKC();
 		}
 	}
 
@@ -674,33 +674,35 @@ public class BattleUIController : UIControllerBase
 
 	public bool BattleUIActiveState { get; private set; }
 
+	public MajorBattleFieldSuppliesGroupUIController SuppliesUIController { get; private set; }
+
 	public event Action<bool, BattleActorChar, bool> EventOnSixXuanXuUIShowOrHide;
 
 	public event Action EventOnBeastPreviewUIBgBtnClick;
 
 	public event Action<BattleCardDetailInfoUIBase> EventOnCardDetailUIClose;
 
-	private void NotifySixXuanXuUIShowOrHide(bool _1, bool _1 = false)
+	private void NotifySixXuanXuUIShowOrHide(bool p1, bool p2 = false)
 	{
 		if (EventOnSixXuanXuUIShowOrHide != null)
 		{
-			EventOnSixXuanXuUIShowOrHide(_1, CurrentActiveActor?.BattleActor, _1);
+			EventOnSixXuanXuUIShowOrHide(p1, CurrentActiveActor?.BattleActor, p2);
 		}
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_withdrawBtnPosState.SetToUIStateExtra("Normal", true);
+		m_withdrawBtnPosState.SetToUIStateExtra("Normal", p2: true);
 		GameObject assetInContainer = GetAssetInContainer<GameObject>("BattleRoundPrefab");
 		m_battleRoundUIController = GameObjectUtility.AddControllerToGameObject<BattleRoundUIController>(GameObjectInstanteUtil.Instantiate(assetInContainer, m_componentRoot));
 		GameObject assetInContainer2 = GetAssetInContainer<GameObject>("BattleBeginUIPrefab");
 		m_battleConditionUIController = GameObjectUtility.AddControllerToGameObject<BattleWinConditionUIController>(GameObjectInstanteUtil.Instantiate(assetInContainer2, m_componentRoot));
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("BattleActorDetailUIPrefab"), m_bottomRoot);
-		m_battleActorDetailUICtrl = GameObjectUtility.AddControllerToGameObject<BattleActorDetailUIController>(gameObject);
-		GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("BattleActorGodWeaponDetailUIPrefab"), m_bottomRoot);
-		m_battleActorDetailDivineUICtrl = GameObjectUtility.AddControllerToGameObject<BattleActorDetailDivineUIController>(gameObject2);
-		if (BattleStaticVar.mainBattle._0024UwA() > 0)
+		GameObject p = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("BattleActorDetailUIPrefab"), m_bottomRoot);
+		m_battleActorDetailUICtrl = GameObjectUtility.AddControllerToGameObject<BattleActorDetailUIController>(p);
+		GameObject p2 = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("BattleActorGodWeaponDetailUIPrefab"), m_bottomRoot);
+		m_battleActorDetailDivineUICtrl = GameObjectUtility.AddControllerToGameObject<BattleActorDetailDivineUIController>(p2);
+		if (BattleStaticVar.mainBattle._0024OWA() > 0)
 		{
 			m_battleBossUIController = BattleBossBasicInfoUICtrl.Create(m_topRoot.transform);
 		}
@@ -711,15 +713,15 @@ public class BattleUIController : UIControllerBase
 		}
 		m_curMainBattle = BattleStaticVar.mainBattle;
 		m_curMainBattle.EventBigBloodBossChanged += InitBossBasicInfo;
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.ShowSceneActorBlood, OnBigBloodActorShown);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.ShowSceneActorBlood, OnBigBloodActorShown);
 		GameObject assetInContainer3 = GetAssetInContainer<GameObject>("BossSkillWarningUIPrefab");
 		m_bossSkillWarningUIController = GameObjectUtility.AddControllerToGameObject<BossSkillWarningUIController>(GameObjectInstanteUtil.Instantiate(assetInContainer3, m_componentRoot0));
 		if (BattleStaticVar.battleType == BattleType.BattleType_GuildBattleAttack && !Singleton<BattleManager>.Instance.isReportReplay)
 		{
 			GameObject assetInContainer4 = GetAssetInContainer<GameObject>("GuildBattleFetterUIPrefab");
 			m_guildBattleFetterUIController = GameObjectUtility.AddControllerToGameObject<GuildBattleFetterUIController>(GameObjectInstanteUtil.Instantiate(assetInContainer4, m_marginRoot));
-			m_guildBattleFetterUIController.UpdateTitleText(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleEnemyFetter));
-			m_guildBattleFetterUIController.UpdateFetterButtonUIState(_1: true);
+			m_guildBattleFetterUIController.UpdateTitleText(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleEnemyFetter));
+			m_guildBattleFetterUIController.UpdateFetterButtonUIState(p1: true);
 			m_guildBattleFetterUIController.Hide();
 		}
 		m_facilityUIController = GameObjectUtility.AddControllerToGameObject<FacilityUIController>(m_facilityRoot);
@@ -732,19 +734,19 @@ public class BattleUIController : UIControllerBase
 		SetButtonClickListener("m_visionButton", OnVisionButtonClick);
 		SetButtonClickListener("m_weatherSkillButton", OnWeatherSkillButtonClick);
 		SetButtonClickListener("m_enclosureSkillButton", OnEnclosureSkillButtonClick);
-		m_danmuInputField.characterLimit = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxLevelDanmakuEntryLength);
+		m_danmuInputField.characterLimit = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_MaxLevelDanmakuEntryLength);
 		m_danmuInputField.onEndEdit.AddListener(OnEditEnd);
-		MaxCameraVisionIndex = Singleton<BattleManager>.Instance.mainBattle._0024gdd().CameraVisions.Count;
+		MaxCameraVisionIndex = Singleton<BattleManager>.Instance.mainBattle._0024ied().CameraVisions.Count;
 		RegisterEvents();
-		ShowOrHideBattleUI(_1: false);
-		m_danmuInputGroup.SetActiveSafely(_1: false);
+		ShowOrHideBattleUI(p1: false);
+		m_danmuInputGroup.SetActiveSafely(p2: false);
 		InitAffixUI();
 		InitCTriditionalStyleUI();
 		InitBattleUIByBattleMode();
 		SetCommonButtonState(BattleUILayoutEnum.None);
-		m_chatUIState.SetToUIStateExtra(((BattleHelper._0024NUb(_1: false) || BattleHelper._0024nUb()) && !Singleton<BattleManager>.Instance.isReportReplay) ? "Expression" : "Chat");
-		m_cardHistoryBtn.SetActiveSafely(_1: false);
-		m_couponButton.SetActiveSafely(BattleHelper._0024Dvb());
+		m_chatUIState.SetToUIStateExtra(((BattleHelper._0024vvb(p1: false) || BattleHelper._0024Uvb()) && !Singleton<BattleManager>.Instance.isReportReplay) ? "Expression" : "Chat");
+		m_cardHistoryBtn.SetActiveSafely(p2: false);
+		m_couponButton.SetActiveSafely(BattleHelper._0024lVb());
 		m_couponButtonTxt.SetTextSafely(BagUtilty.GetWorldRiftBattleTicketNum());
 		m_resetBattleBtn.SetActiveSafely(BattleStaticVar.battleType == BattleType.BattleType_SkillEffectPreview);
 		InitBeastUI();
@@ -755,12 +757,18 @@ public class BattleUIController : UIControllerBase
 
 	public override void Clear()
 	{
+		if (SuppliesUIController != null)
+		{
+			SuppliesUIController.Clear();
+			UnityEngine.Object.Destroy(SuppliesUIController.gameObject);
+			SuppliesUIController = null;
+		}
 		if (m_curMainBattle != null)
 		{
 			m_curMainBattle.EventBigBloodBossChanged -= InitBossBasicInfo;
 			m_curMainBattle = null;
 		}
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.ShowSceneActorBlood, OnBigBloodActorShown);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.ShowSceneActorBlood, OnBigBloodActorShown);
 		base.Clear();
 		UnregisterEvents();
 		if (m_skillFunctionUIController != null)
@@ -832,9 +840,9 @@ public class BattleUIController : UIControllerBase
 		ClearEnclosureSkill();
 	}
 
-	public void UpdateLingHangSkillInfo(int _1)
+	public void UpdateLingHangSkillInfo(int p1)
 	{
-		if (!BattleHelper._0024uUb() || _1 <= 0)
+		if (!BattleHelper._0024BVb() || p1 <= 0)
 		{
 			if (m_lingHangSkillUICtrl != null)
 			{
@@ -844,96 +852,96 @@ public class BattleUIController : UIControllerBase
 		}
 		if (m_lingHangSkillUICtrl == null)
 		{
-			m_lingHangSkillUICtrl = BattleLingHangSkillUIController.Create(m_topRoot.transform, _1: false);
+			m_lingHangSkillUICtrl = BattleLingHangSkillUIController.Create(m_topRoot.transform, p2: false);
 		}
-		m_lingHangSkillUICtrl.UpdateView(_1);
+		m_lingHangSkillUICtrl.UpdateView(p1);
 	}
 
 	protected void RegisterEvents()
 	{
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.CombatFlow_OnMoveSectionBegin, EventOnMoveSectionBegin);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.CombatFlow_OnMoveSectionEnd, EventOnMoveSectionEnd);
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.Change_BattleBgm, EventOnBattleBgmChanged);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Update_BattleBgm, UpdateCurBgm);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Reset_BattleBgm, EventOnBattleBgmResetted);
-		Singleton<EventManager>.Instance._0024qNb(EventID.SET_BATTLE_CHANGE, EventOnSettingChange);
-		Singleton<EventManager>.Instance._0024sNb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, EventOnCampActionStarting);
-		Singleton<EventManager>.Instance._0024QNb<Action>(EventID.BattleMessage_ShowBattleCondition, EventOnBattleConditionShow);
-		Singleton<EventManager>.Instance._0024qNb(EventID.UnityTimelineBegin, EventOnUnityTimelineBegin);
-		Singleton<EventManager>.Instance._0024qNb(EventID.UnityTimelineEnd, EventOnUnityTimelineEnd);
-		Singleton<EventManager>.Instance._0024RNb<long, bool, string>(EventID.BattleEvent_BossSkillWarning, EventOnBossSkillWarning);
-		Singleton<EventManager>.Instance._0024rNb<ControllerId, bool>(EventID.Battle_OnTeamTrusteeshipStatusChange, OnAutoBattleUIStateChange);
-		Singleton<EventManager>.Instance._0024QNb<BattleActorWeatherBuf>(EventID.BattleEvent_WeatherSkillChange, EventOnWeatherSkillChange);
-		Singleton<EventManager>.Instance._0024RNb<BattleActorEnclosureBuf, int, int>(EventID.BattleEvent_EnclosureSkillChange, EventOnEnclosureSkillChange);
-		Singleton<EventManager>.Instance._0024QNb<BattleActorEnclosureBuf>(EventID.BattleEvent_EnclosureSkillRetreat, EventOnEnclosureSkillRetreat);
-		Singleton<EventManager>.Instance._0024qNb(EventID.BattleTreasureBoxGained, UpdateBattleSkipButtonState);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.CombatFlow_OnMoveSectionBegin, EventOnMoveSectionBegin);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.CombatFlow_OnMoveSectionEnd, EventOnMoveSectionEnd);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.Change_BattleBgm, EventOnBattleBgmChanged);
+		Singleton<EventManager>.Instance._0024wob(EventID.Update_BattleBgm, UpdateCurBgm);
+		Singleton<EventManager>.Instance._0024wob(EventID.Reset_BattleBgm, EventOnBattleBgmResetted);
+		Singleton<EventManager>.Instance._0024wob(EventID.SET_BATTLE_CHANGE, EventOnSettingChange);
+		Singleton<EventManager>.Instance._0024yob<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, EventOnCampActionStarting);
+		Singleton<EventManager>.Instance._0024Wob<Action>(EventID.BattleMessage_ShowBattleCondition, EventOnBattleConditionShow);
+		Singleton<EventManager>.Instance._0024wob(EventID.UnityTimelineBegin, EventOnUnityTimelineBegin);
+		Singleton<EventManager>.Instance._0024wob(EventID.UnityTimelineEnd, EventOnUnityTimelineEnd);
+		Singleton<EventManager>.Instance._0024Xob<long, bool, string>(EventID.BattleEvent_BossSkillWarning, EventOnBossSkillWarning);
+		Singleton<EventManager>.Instance._0024xob<ControllerId, bool>(EventID.Battle_OnTeamTrusteeshipStatusChange, OnAutoBattleUIStateChange);
+		Singleton<EventManager>.Instance._0024Wob<BattleActorWeatherBuf>(EventID.BattleEvent_WeatherSkillChange, EventOnWeatherSkillChange);
+		Singleton<EventManager>.Instance._0024Xob<BattleActorEnclosureBuf, int, int>(EventID.BattleEvent_EnclosureSkillChange, EventOnEnclosureSkillChange);
+		Singleton<EventManager>.Instance._0024Wob<BattleActorEnclosureBuf>(EventID.BattleEvent_EnclosureSkillRetreat, EventOnEnclosureSkillRetreat);
+		Singleton<EventManager>.Instance._0024wob(EventID.BattleTreasureBoxGained, UpdateBattleSkipButtonState);
 	}
 
 	protected void UnregisterEvents()
 	{
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.CombatFlow_OnMoveSectionBegin, EventOnMoveSectionBegin);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.CombatFlow_OnMoveSectionEnd, EventOnMoveSectionEnd);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.Change_BattleBgm, EventOnBattleBgmChanged);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Update_BattleBgm, UpdateCurBgm);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Reset_BattleBgm, EventOnBattleBgmResetted);
-		Singleton<EventManager>.Instance._0024UNb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, EventOnCampActionStarting);
-		Singleton<EventManager>.Instance._0024tNb<Action>(EventID.BattleMessage_ShowBattleCondition, EventOnBattleConditionShow);
-		Singleton<EventManager>.Instance._0024SNb(EventID.SET_BATTLE_CHANGE, EventOnSettingChange);
-		Singleton<EventManager>.Instance._0024SNb(EventID.UnityTimelineBegin, EventOnUnityTimelineBegin);
-		Singleton<EventManager>.Instance._0024SNb(EventID.UnityTimelineEnd, EventOnUnityTimelineEnd);
-		Singleton<EventManager>.Instance._0024uNb<long, bool, string>(EventID.BattleEvent_BossSkillWarning, EventOnBossSkillWarning);
-		Singleton<EventManager>.Instance._0024TNb<ControllerId, bool>(EventID.Battle_OnTeamTrusteeshipStatusChange, OnAutoBattleUIStateChange);
-		Singleton<EventManager>.Instance._0024tNb<BattleActorWeatherBuf>(EventID.BattleEvent_WeatherSkillChange, EventOnWeatherSkillChange);
-		Singleton<EventManager>.Instance._0024uNb<BattleActorEnclosureBuf, int, int>(EventID.BattleEvent_EnclosureSkillChange, EventOnEnclosureSkillChange);
-		Singleton<EventManager>.Instance._0024tNb<BattleActorEnclosureBuf>(EventID.BattleEvent_EnclosureSkillRetreat, EventOnEnclosureSkillRetreat);
-		Singleton<EventManager>.Instance._0024SNb(EventID.BattleTreasureBoxGained, UpdateBattleSkipButtonState);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.CombatFlow_OnMoveSectionBegin, EventOnMoveSectionBegin);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.CombatFlow_OnMoveSectionEnd, EventOnMoveSectionEnd);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.Change_BattleBgm, EventOnBattleBgmChanged);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Update_BattleBgm, UpdateCurBgm);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Reset_BattleBgm, EventOnBattleBgmResetted);
+		Singleton<EventManager>.Instance._0024AOb<BattleCamp, bool, bool, Action>(EventID.BattleMessage_CampActionStarting, EventOnCampActionStarting);
+		Singleton<EventManager>.Instance._0024zob<Action>(EventID.BattleMessage_ShowBattleCondition, EventOnBattleConditionShow);
+		Singleton<EventManager>.Instance._0024Yob(EventID.SET_BATTLE_CHANGE, EventOnSettingChange);
+		Singleton<EventManager>.Instance._0024Yob(EventID.UnityTimelineBegin, EventOnUnityTimelineBegin);
+		Singleton<EventManager>.Instance._0024Yob(EventID.UnityTimelineEnd, EventOnUnityTimelineEnd);
+		Singleton<EventManager>.Instance._0024aOb<long, bool, string>(EventID.BattleEvent_BossSkillWarning, EventOnBossSkillWarning);
+		Singleton<EventManager>.Instance._0024Zob<ControllerId, bool>(EventID.Battle_OnTeamTrusteeshipStatusChange, OnAutoBattleUIStateChange);
+		Singleton<EventManager>.Instance._0024zob<BattleActorWeatherBuf>(EventID.BattleEvent_WeatherSkillChange, EventOnWeatherSkillChange);
+		Singleton<EventManager>.Instance._0024aOb<BattleActorEnclosureBuf, int, int>(EventID.BattleEvent_EnclosureSkillChange, EventOnEnclosureSkillChange);
+		Singleton<EventManager>.Instance._0024zob<BattleActorEnclosureBuf>(EventID.BattleEvent_EnclosureSkillRetreat, EventOnEnclosureSkillRetreat);
+		Singleton<EventManager>.Instance._0024Yob(EventID.BattleTreasureBoxGained, UpdateBattleSkipButtonState);
 	}
 
 	public void UpdateButtonDefaultState()
 	{
-		m_skipBattleButton.SetActiveSafely(_1: false);
-		if (Singleton<BattleManager>.Instance.mainBattle._0024iCd())
+		m_skipBattleButton.SetActiveSafely(p2: false);
+		if (Singleton<BattleManager>.Instance.mainBattle._0024kDd())
 		{
 			Debug.Log("[Tip]竞技场强制自动战斗开启");
-			OnAutoBattleStateChange(BattleStaticVar.hostTeamControllerId, true, false);
+			OnAutoBattleStateChange(BattleStaticVar.hostTeamControllerId, p2: true);
 		}
 		else if (Singleton<BattleManager>.Instance.IsActiveContinuousBattle)
 		{
-			OnAutoBattleStateChange(BattleStaticVar.hostTeamControllerId, true, false);
+			OnAutoBattleStateChange(BattleStaticVar.hostTeamControllerId, p2: true);
 		}
 		else
 		{
-			OnAutoBattleStateChange(BattleStaticVar.hostTeamControllerId, BattleStaticVar.isHostTeamTrusteeship, _1: true);
+			OnAutoBattleStateChange(BattleStaticVar.hostTeamControllerId, BattleStaticVar.isHostTeamTrusteeship, p3: true);
 		}
-		ShowOrHideContinueBattleButton(BattleHelper._0024LUb());
+		ShowOrHideContinueBattleButton(BattleHelper._0024tvb());
 		UpdateContinueBattleState(Singleton<BattleManager>.Instance.IsActiveContinuousBattle);
-		int ;
+		int p;
 		if (BattleStaticVar.battleType == BattleType.BattleType_OldRegionTeam)
 		{
-			m_speedGrayComponent.SetGrayState(_1: false);
+			m_speedGrayComponent.SetGrayState(p1: false);
 			Singleton<TimeScaleManager>.Instance.SetPerformTimeScaleMode(EPerformTimeScaleMode.SpeedX2);
 			m_speedUIState.SetToUIStateExtra("2TimesFast");
 			SetAnimationSwitchButtonState(CombatAniMode.Close);
 		}
 		else
 		{
-			bool flag = GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_TwoTimesSpeed, out );
-			UpdateBattleSpeed(_1: false, !flag);
+			bool flag = GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_TwoTimesSpeed, out p);
+			UpdateBattleSpeed(p1: false, !flag);
 			SetAnimationSwitchButtonState((CombatAniMode)BattleStaticVar.CombatAniMode);
 		}
-		m_autoCombatGrayComponent.SetGrayState(!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_FightAuto, out ));
+		m_autoCombatGrayComponent.SetGrayState(!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_FightAuto, out p));
 		m_cameraVisionIndex = 0;
 		UpdateVisionButtonUIState(m_cameraVisionIndex);
-		bool flag2 = BattleHelper._0024jUb();
-		m_danmuUIState.SetActiveSafely(_1: true);
+		bool flag2 = BattleHelper._0024Qvb();
+		m_danmuUIState.SetActiveSafely(p2: true);
 		m_danmuWriteButton.SetActiveSafely(flag2);
 		m_danmuButton.SetActiveSafely(flag2);
 		if (flag2)
 		{
-			bool flag3 = BattleHelper._0024JUb();
+			bool flag3 = BattleHelper._0024rvb();
 			m_danmuUIState.SetToUIStateExtra(flag3 ? "Open" : "Close");
 		}
-		m_strategyButton.SetActiveSafely(BattleHelper._0024IUb());
+		m_strategyButton.SetActiveSafely(BattleHelper._0024qvb());
 		InitFaBaoSkillFunctionUIController();
 		UpdateBattleRoundInfo();
 	}
@@ -953,16 +961,25 @@ public class BattleUIController : UIControllerBase
 		m_currentWeatherSkillId = -1;
 		ResetMoraleUI();
 		ClearEnclosureSkill();
+		if (BattleStaticVar.battleType == BattleType.BattleType_MajorBattleField)
+		{
+			if (SuppliesUIController == null)
+			{
+				SuppliesUIController = MajorBattleFieldSuppliesGroupUIController.Create(m_topRoot.transform);
+				SuppliesUIController.SetActiveSafely(p2: false);
+			}
+			SuppliesUIController.InitSupply();
+		}
 	}
 
-	public void UpdateConditionValue(string _1)
+	public void UpdateConditionValue(string p1)
 	{
-		m_conditionText.text = _1;
+		m_conditionText.text = p1;
 	}
 
 	public void UpdateBattleTeamInfo()
 	{
-		if (BattleHelper._0024pUb())
+		if (BattleHelper._0024Wvb())
 		{
 			if (m_battleTeamUIController == null)
 			{
@@ -983,23 +1000,23 @@ public class BattleUIController : UIControllerBase
 
 	public void CloseDanmuInputFieldPanel()
 	{
-		m_danmuInputGroup.SetActiveSafely(_1: false);
+		m_danmuInputGroup.SetActiveSafely(p2: false);
 		m_danmuInputField.text = "";
-		ShowOrHideFaBaoSkillFunctionUI(true, false, true);
+		ShowOrHideFaBaoSkillFunctionUI(p1: true);
 	}
 
-	public void ShowActorInfoUI(BattleActorInfo _1, bool _1 = false)
+	public void ShowActorInfoUI(BattleActorInfo p1, bool p2 = false)
 	{
 		if (!(m_battleActorUIController == null))
 		{
-			m_battleActorUIController.UpdateAndShowActorBaseUI(_1);
+			m_battleActorUIController.UpdateAndShowActorBaseUI(p1);
 		}
 	}
 
-	public void UpdateBattleSpeed(bool _1, bool _1 = false)
+	public void UpdateBattleSpeed(bool p1, bool p2 = false)
 	{
-		m_speedGrayComponent.SetGrayState(_1);
-		if (_1)
+		m_speedGrayComponent.SetGrayState(p2);
+		if (p1)
 		{
 			int num = BattleStaticVar.CombatSpeed++;
 			int combatSpeed = BattleStaticVar.CombatSpeed;
@@ -1010,7 +1027,7 @@ public class BattleUIController : UIControllerBase
 			}
 			else if (num2 != combatSpeed)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CombatSpeedLimitTip), num2));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_CombatSpeedLimitTip), num2));
 			}
 		}
 		switch (BattleStaticVar.CombatSpeed)
@@ -1030,14 +1047,14 @@ public class BattleUIController : UIControllerBase
 		}
 	}
 
-	public void SetAnimationSwitchButtonState(CombatAniMode _1)
+	public void SetAnimationSwitchButtonState(CombatAniMode p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SkipAnimation, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_SkipAnimation, out var _))
 		{
 			m_animationControlUIState.SetToUIStateExtra("Gray");
 			return;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case CombatAniMode.Open:
 			m_animationControlUIState.SetToUIStateExtra("Open");
@@ -1051,17 +1068,17 @@ public class BattleUIController : UIControllerBase
 		}
 	}
 
-	public void OnAutoBattleStateChange(ControllerId _1, bool _1, bool _1 = false)
+	public void OnAutoBattleStateChange(ControllerId p1, bool p2, bool p3 = false)
 	{
 		bool isAutoFight = IsAutoFight;
-		OnAutoBattleUIStateChange(_1, _1);
-		if (isAutoFight != _1 && !_1)
+		OnAutoBattleUIStateChange(p1, p2);
+		if (isAutoFight != p2 && !p3)
 		{
-			ManualActionCtxMakeSetTrusteeship(_1, IsAutoFight);
+			ManualActionCtxMakeSetTrusteeship(p1, IsAutoFight);
 			if (BattleStaticVar.battleType == BattleType.BattleType_GMTest)
 			{
-				BattleTeamPlayer battleTeamPlayer = Singleton<BattleManager>.Instance.mainBattle._0024zUC(ProjectUPlayerContext.GmPlayerCtxKey);
-				ManualActionCtxMakeSetTrusteeship(battleTeamPlayer._0024oHA(), IsAutoFight);
+				BattleTeamPlayer battleTeamPlayer = Singleton<BattleManager>.Instance.mainBattle._0024ZVC(ProjectUPlayerContext.GmPlayerCtxKey);
+				ManualActionCtxMakeSetTrusteeship(battleTeamPlayer._0024CiA(), IsAutoFight);
 			}
 			SetCommonButtonState(CurrentLayoutState, CurrentActiveActor);
 			if (BattleStaticVar.isHostTeamTrusteeship)
@@ -1071,45 +1088,45 @@ public class BattleUIController : UIControllerBase
 		}
 	}
 
-	private void ManualActionCtxMakeSetTrusteeship(ControllerId _1, bool _1)
+	private void ManualActionCtxMakeSetTrusteeship(ControllerId p1, bool p2)
 	{
-		if (GameStaticVar.playerContext.ManualActionCtxMakeSetTrusteeship(_1, _1, out var _))
+		if (GameStaticVar.playerContext.ManualActionCtxMakeSetTrusteeship(p1, p2, out var _))
 		{
-			if (_1)
+			if (p2)
 			{
-				ExpandOrShrinkFaBaoSkillFunctionUI(false, false, false);
+				ExpandOrShrinkFaBaoSkillFunctionUI(p1: false, p2: false, p3: false);
 			}
-			Debug.Log(string.Format("[BattleAction] AutoFight{0}, ControllerId: {1}", _1 ? "Begin" : "End", _1));
+			Debug.Log(string.Format("[BattleAction] AutoFight{0}, ControllerId: {1}", p2 ? "Begin" : "End", p1));
 		}
 	}
 
-	public void UpdateSmartFocusButtonInfo(int _1, int _1)
+	public void UpdateSmartFocusButtonInfo(int p1, int p2)
 	{
-		m_smartFocusButtonText.text = $"{_1}/{_1}";
+		m_smartFocusButtonText.text = $"{p1}/{p2}";
 	}
 
-	public void ShowFacilitieInfo(List<BattleActorChar> _1)
+	public void ShowFacilitieInfo(List<BattleActorChar> p1)
 	{
-		m_facilityUIController.ShowFacilityInfo(_1);
+		m_facilityUIController.ShowFacilityInfo(p1);
 		if (BattleStaticVar.battleType == BattleType.BattleType_SixXuanXu)
 		{
-			if (_1.Count > 0 && BattleUIActiveState)
+			if (p1.Count > 0 && BattleUIActiveState)
 			{
-				NotifySixXuanXuUIShowOrHide(false, true);
+				NotifySixXuanXuUIShowOrHide(p1: false, p2: true);
 			}
 			else
 			{
-				ShowOrHideUIByBattleType(_1.Count == 0);
+				ShowOrHideUIByBattleType(p1.Count == 0);
 			}
 		}
 	}
 
-	public void ShowOrHideBattleUI(bool _1)
+	public void ShowOrHideBattleUI(bool p1)
 	{
-		BattleUIActiveState = _1;
+		BattleUIActiveState = p1;
 		if (BattleStaticVar.battleType == BattleType.BattleType_SixXuanXu)
 		{
-			ShowOrHideUIByBattleType(_1);
+			ShowOrHideUIByBattleType(p1);
 		}
 		gameObject.SetActiveSafely(BattleUIActiveState);
 	}
@@ -1132,25 +1149,25 @@ public class BattleUIController : UIControllerBase
 		HandleSwitchActorDetailUIInSouShen();
 	}
 
-	public void UpdateDanmuUIState(bool _1, bool _1)
+	public void UpdateDanmuUIState(bool p1, bool p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_danmuUIState.SetToUIStateExtra(_1 ? "Open" : "Close");
+			m_danmuUIState.SetToUIStateExtra(p2 ? "Open" : "Close");
 			return;
 		}
-		m_danmuWriteButton.SetActiveSafely(_1: false);
-		m_danmuButton.SetActiveSafely(_1: false);
+		m_danmuWriteButton.SetActiveSafely(p2: false);
+		m_danmuButton.SetActiveSafely(p2: false);
 	}
 
-	public void HideBossSkillWarningTip(int _1, bool _1 = false)
+	public void HideBossSkillWarningTip(int p1, bool p2 = false)
 	{
-		m_bossSkillWarningUIController.HideBossSkillWarningTip(_1, _1);
+		m_bossSkillWarningUIController.HideBossSkillWarningTip(p1, p2);
 	}
 
-	public void StartActorActionRemainTiming(ControllerId _1)
+	public void StartActorActionRemainTiming(ControllerId p1)
 	{
-		m_actionRemainTimeUIController.StartActorActionRemainTiming(_1);
+		m_actionRemainTimeUIController.StartActorActionRemainTiming(p1);
 	}
 
 	public void FinishActorActionRemainTiming()
@@ -1158,85 +1175,85 @@ public class BattleUIController : UIControllerBase
 		m_actionRemainTimeUIController.FinishActorActionRemainTiming();
 	}
 
-	public void TryShowOrHideRemainTime(bool _1)
+	public void TryShowOrHideRemainTime(bool p1)
 	{
-		m_actionRemainTimeUIController.TryShowOrHideRemainTime(_1, false, false);
+		m_actionRemainTimeUIController.TryShowOrHideRemainTime(p1, p2: false, p3: false);
 	}
 
-	public void UpdateActorActionRemainTime(float _1, float _1, ControllerId _1)
+	public void UpdateActorActionRemainTime(float p1, float p2, ControllerId p3)
 	{
-		m_actionRemainTimeUIController.UpdateActorActionRemainTimeText(_1, _1, _1);
+		m_actionRemainTimeUIController.UpdateActorActionRemainTimeText(p1, p2, p3);
 	}
 
-	public void ShowOrHideContinueBattleButton(bool _1)
+	public void ShowOrHideContinueBattleButton(bool p1)
 	{
-		m_continueBattleGroup.SetActiveSafely(_1 && IsAutoFight);
+		m_continueBattleGroup.SetActiveSafely(p1 && IsAutoFight);
 	}
 
-	public void UpdateContinueBattleState(bool _1)
+	public void UpdateContinueBattleState(bool p1)
 	{
-		m_continueUIState.SetToUIStateExtra(_1 ? "Select" : "Unselect");
-		int num = GameStaticVar.playerContext.GamePlayer._0024YiD();
-		int num2 = GameStaticVar.playerContext.GamePlayer._0024aID();
+		m_continueUIState.SetToUIStateExtra(p1 ? "Select" : "Unselect");
+		int num = GameStaticVar.playerContext.GamePlayer._0024AJD();
+		int num2 = GameStaticVar.playerContext.GamePlayer._0024cJD();
 		m_energyValueText.text = $"{num}/{num2}";
-		m_energyGroup.SetActiveSafely(_1: true);
+		m_energyGroup.SetActiveSafely(p2: true);
 	}
 
-	public void ShowOrHideGridBorderButton(bool _1)
+	public void ShowOrHideGridBorderButton(bool p1)
 	{
-		m_gridBorderButton.SetActiveSafely(_1);
-		if (_1)
+		m_gridBorderButton.SetActiveSafely(p1);
+		if (p1)
 		{
-			UpdateGridBorderButtonUIState(_1: false);
+			UpdateGridBorderButtonUIState(p1: false);
 		}
 	}
 
-	public void UpdateGridBorderButtonUIState(bool _1)
+	public void UpdateGridBorderButtonUIState(bool p1)
 	{
-		m_gridBorderUIState.SetToUIStateExtra(_1 ? "Open" : "Close");
+		m_gridBorderUIState.SetToUIStateExtra(p1 ? "Open" : "Close");
 	}
 
-	public void UpdateGuildFetterInfo(List<int> _1)
+	public void UpdateGuildFetterInfo(List<int> p1)
 	{
 		if (m_guildBattleFetterUIController != null)
 		{
-			m_guildBattleFetterUIController.UpdateView(_1);
+			m_guildBattleFetterUIController.UpdateView(p1);
 		}
 	}
 
-	public void ShowOrHideGuildAttackRemainTime(bool _1)
+	public void ShowOrHideGuildAttackRemainTime(bool p1)
 	{
-		m_mineActionTip.SetActiveSafely(_1);
+		m_mineActionTip.SetActiveSafely(p1);
 	}
 
-	public void UpdateGuildAttackTimeText(int _1)
+	public void UpdateGuildAttackTimeText(int p1)
 	{
-		m_timeText.text = _1.ToString();
+		m_timeText.text = p1.ToString();
 	}
 
-	public void UpdateWeatherSkill(BattleActorWeatherBuf _1)
+	public void UpdateWeatherSkill(BattleActorWeatherBuf p1)
 	{
-		UpdateWeatherSkillInternal(_1);
+		UpdateWeatherSkillInternal(p1);
 	}
 
-	public void InitBossDamageNum(int _1, AbysslChallengeLevel _1)
+	public void InitBossDamageNum(int p1, AbysslChallengeLevel p2)
 	{
-		m_abyssBossDamageUIController.InitAbyssDamageInfo(_1, _1);
+		m_abyssBossDamageUIController.InitAbyssDamageInfo(p1, p2);
 	}
 
 	public void DisableBossDamageNum()
 	{
-		m_abyssBossDamageUIController.SetActiveSafely(_1: false);
+		m_abyssBossDamageUIController.SetActiveSafely(p2: false);
 	}
 
-	public void ShowOrHideBossDamageNum(bool _1)
+	public void ShowOrHideBossDamageNum(bool p1)
 	{
 		if (IsBossDamageNumSupported())
 		{
-			if (_1)
+			if (p1)
 			{
-				int num = BattleStaticVar.mainBattle._0024Wed(BattleStaticVar.hostUserId);
-				m_abyssBossDamageUIController.ShowBossTotalDamage(num);
+				int p2 = BattleStaticVar.mainBattle._0024Yfd(BattleStaticVar.hostUserId);
+				m_abyssBossDamageUIController.ShowBossTotalDamage(p2);
 			}
 			else
 			{
@@ -1259,9 +1276,9 @@ public class BattleUIController : UIControllerBase
 		case BattleType.BattleType_BotGameRewardOldWorld:
 			return true;
 		case BattleType.BattleType_AbysslChallengeNewHard:
-			return !BattleHelper._0024ZUb();
+			return !BattleHelper._0024hVb();
 		case BattleType.BattleType_BossChallenge:
-			return BattleHelper._0024Evb();
+			return BattleHelper._0024mVb();
 		case BattleType.BattleType_SixXuanXu:
 			return SixXuanXuUtil.IsChallengeBattle();
 		default:
@@ -1269,50 +1286,50 @@ public class BattleUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateFaBaoSkillFunctionInfo(bool _1)
+	public void UpdateFaBaoSkillFunctionInfo(bool p1)
 	{
 		if (!(m_faBaoSkillFunctionUIController == null) && !IsImmediatelyReplaying)
 		{
-			m_faBaoSkillFunctionUIController.ShowAndUpdateInfo(_1);
+			m_faBaoSkillFunctionUIController.ShowAndUpdateInfo(p1);
 		}
 	}
 
-	public void ShowOrHideFaBaoSkillFunctionUI(bool _1, bool _1 = false, bool _1 = true)
+	public void ShowOrHideFaBaoSkillFunctionUI(bool p1, bool p2 = false, bool p3 = true)
 	{
 		if (m_faBaoSkillFunctionUIController == null || IsImmediatelyReplaying)
 		{
 			return;
 		}
-		if (_1)
+		if (p1)
 		{
 			if (BattleStaticVar.hostTeamCamp == BattleStaticVar.activeCamp)
 			{
-				m_faBaoSkillFunctionUIController.ShowOrCloseUI(_1: true, _1, _1);
+				m_faBaoSkillFunctionUIController.ShowOrCloseUI(p1: true, p2, p3);
 			}
 		}
 		else
 		{
-			m_faBaoSkillFunctionUIController.ShowOrCloseUI(_1: false, _1, _1);
+			m_faBaoSkillFunctionUIController.ShowOrCloseUI(p1: false, p2, p3);
 		}
 	}
 
-	public void ExpandOrShrinkFaBaoSkillFunctionUI(bool _1, bool _1 = false, bool _1 = true)
+	public void ExpandOrShrinkFaBaoSkillFunctionUI(bool p1, bool p2 = false, bool p3 = true)
 	{
 		if (!(m_faBaoSkillFunctionUIController == null) && !IsImmediatelyReplaying)
 		{
-			m_faBaoSkillFunctionUIController.ExpandOrShrinkUI(_1, _1, _1);
+			m_faBaoSkillFunctionUIController.ExpandOrShrinkUI(p1, p2, p3);
 		}
 	}
 
-	public void ShowOrHideBeastPreviewUI(bool _1, bool _1)
+	public void ShowOrHideBeastPreviewUI(bool p1, bool p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_beastInfoPreviewUI.ShowAndUpdatePlayerBeastUI(_1);
+			m_beastInfoPreviewUI.ShowAndUpdatePlayerBeastUI(p2);
 		}
 		else
 		{
-			m_beastInfoPreviewUI.HideUI(_1);
+			m_beastInfoPreviewUI.HideUI(p2);
 		}
 	}
 
@@ -1321,34 +1338,34 @@ public class BattleUIController : UIControllerBase
 		return m_beastInfoPreviewUI.m_isOpen;
 	}
 
-	public void SwitchToPutHandToHandUI(Action<bool> _1 = null)
+	public void SwitchToPutHandToHandUI(Action<bool> p1 = null)
 	{
 		SetCommonButtonState(BattleUILayoutEnum.SouShenHandCard);
 		Singleton<BattleModeHandler>.Instance.ResetActionActor();
-		ShowBattleCardUIMode(BattleCardUIMask.HandUI | BattleCardUIMask.CardHistoryBtn, _1: true, _1);
+		ShowBattleCardUIMode(BattleCardUIMask.HandUI | BattleCardUIMask.CardHistoryBtn, p2: true, p1);
 	}
 
 	public void InitBossBasicInfo()
 	{
 		m_hasBigBloodActor = false;
-		int num = BattleStaticVar.mainBattle._0024UwA();
+		int num = BattleStaticVar.mainBattle._0024OWA();
 		if (num <= 0)
 		{
 			if (m_battleBossUIController != null)
 			{
-				m_battleBossUIController.SetActiveSafely(_1: false);
+				m_battleBossUIController.SetActiveSafely(p2: false);
 			}
 			if (m_battleActorUIController == null)
 			{
 				m_battleActorUIController = GameObjectUtility.AddControllerToGameObject<BattleActorUIController>(m_actorInfoRoot);
 				m_battleActorUIController.SetButtonClickListener("m_actorHeadButton", OnActorHeadButtonClick);
 			}
-			m_actorInfoRoot.SetActiveSafely(_1: true);
+			m_actorInfoRoot.SetActiveSafely(p2: true);
 			m_battleActorUIController.UpdateAndShowActorBaseUI(null);
 			return;
 		}
-		m_actorInfoRoot.SetActiveSafely(_1: false);
-		m_armyRelationUIState.SetActiveSafely(_1: false);
+		m_actorInfoRoot.SetActiveSafely(p2: false);
+		m_armyRelationUIState.SetActiveSafely(p2: false);
 		if (m_battleBossUIController == null)
 		{
 			m_battleBossUIController = BattleBossBasicInfoUICtrl.Create(m_topRoot.transform);
@@ -1356,19 +1373,19 @@ public class BattleUIController : UIControllerBase
 		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(ControllerId.ControllerId_AI, num, CharInstanceSourceFrom.SourceFrom_None);
 		if (actor == null || BattleSceneActorManager.Instance.GetSceneActor(actor.ActorId) == null)
 		{
-			m_battleBossUIController.SetActiveSafely(_1: false);
+			m_battleBossUIController.SetActiveSafely(p2: false);
 			return;
 		}
 		m_battleBossUIController.SetBossActorInfo(actor);
 		m_battleBossUIController.UpdateBossUI();
 		m_hasBigBloodActor = true;
-		m_battleBossUIController.SetActiveSafely(_1: true);
+		m_battleBossUIController.SetActiveSafely(p2: true);
 	}
 
-	private void OnBigBloodActorShown(int _1)
+	private void OnBigBloodActorShown(int p1)
 	{
-		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1);
-		if (sceneActor != null && sceneActor.BattleActorInfo.CharacterId == BattleStaticVar.mainBattle._0024UwA())
+		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p1);
+		if (sceneActor != null && sceneActor.BattleActorInfo.CharacterId == BattleStaticVar.mainBattle._0024OWA())
 		{
 			InitBossBasicInfo();
 		}
@@ -1382,92 +1399,92 @@ public class BattleUIController : UIControllerBase
 		}
 	}
 
-	public void SetCommonButtonState(BattleUILayoutEnum _1, BattleActorInfo _1 = null, bool _1 = false)
+	public void SetCommonButtonState(BattleUILayoutEnum p1, BattleActorInfo p2 = null, bool p3 = false)
 	{
 		m_isShowActorDetailUI = false;
-		CurrentLayoutState = _1;
-		CurrentActiveActor = _1;
+		CurrentLayoutState = p1;
+		CurrentActiveActor = p2;
 		if (IsImmediatelyReplaying)
 		{
-			m_commonButtonRoot.SetActiveSafely(_1: false);
-			m_menuButton.SetActiveSafely(_1: false);
-			m_resetBattleBtn.SetActiveSafely(_1: false);
-			m_speedButton.SetActiveSafely(_1: false);
-			m_animationControlButton.SetActiveSafely(_1: false);
-			m_autoCombatButton.SetActiveSafely(_1: false);
-			m_smartFocusButton.SetActiveSafely(_1: false);
-			m_turnFinishButton.SetActiveSafely(_1: false);
+			m_commonButtonRoot.SetActiveSafely(p2: false);
+			m_menuButton.SetActiveSafely(p2: false);
+			m_resetBattleBtn.SetActiveSafely(p2: false);
+			m_speedButton.SetActiveSafely(p2: false);
+			m_animationControlButton.SetActiveSafely(p2: false);
+			m_autoCombatButton.SetActiveSafely(p2: false);
+			m_smartFocusButton.SetActiveSafely(p2: false);
+			m_turnFinishButton.SetActiveSafely(p2: false);
 			m_skillFunctionUIController.HideAllButton();
-			ShowOrHideActorInfoUI(_1: false, null, _1: false);
+			ShowOrHideActorInfoUI(p1: false);
 			HideActorDetailInfo();
-			ShowOrHideBossDamageNum(_1: true);
-			ShowOrHideUIByBattleType(_1: false);
-			m_visionButton.SetActiveSafely(_1: false);
+			ShowOrHideBossDamageNum(p1: true);
+			ShowOrHideUIByBattleType(p1: false);
+			m_visionButton.SetActiveSafely(p2: false);
 			m_facilityUIController.HideFacilityInfo();
-			m_withdrawButton.SetActiveSafely(_1: false);
-			m_affixInBattleUIController.SetActiveSafely(_1: false);
-			m_xunZiButton.SetActiveSafely(_1: false);
-			RefreshBeastBtnUI(_1: false);
-			ShowBattleCardUIMode(BattleCardUIMask.None, true);
-			ShowOrHideMoraleUI(_1: true);
+			m_withdrawButton.SetActiveSafely(p2: false);
+			m_affixInBattleUIController.SetActiveSafely(p2: false);
+			m_xunZiButton.SetActiveSafely(p2: false);
+			RefreshBeastBtnUI(p1: false);
+			ShowBattleCardUIMode(BattleCardUIMask.None, p2: true);
+			ShowOrHideMoraleUI(p1: true);
 			return;
 		}
-		Singleton<EventManager>.Instance._0024VNb(EventID.BattleFocusActor, _1);
+		Singleton<EventManager>.Instance._0024BOb(EventID.BattleFocusActor, p2);
 		m_chatButton.SetActiveSafely(IsShowChatButton);
 		m_dangerRangeButton.SetActiveSafely(IsShowDangerRangeButton);
 		HandleLayoutStateInSouShen();
 		switch (CurrentLayoutState)
 		{
 		case BattleUILayoutEnum.None:
-			m_commonButtonRoot.SetActiveSafely(_1: false);
-			m_menuButton.SetActiveSafely(_1: false);
-			m_resetBattleBtn.SetActiveSafely(_1: false);
-			m_speedButton.SetActiveSafely(_1: false);
-			m_animationControlButton.SetActiveSafely(_1: false);
-			m_autoCombatButton.SetActiveSafely(_1: false);
-			m_smartFocusButton.SetActiveSafely(_1: false);
-			m_turnFinishButton.SetActiveSafely(_1: false);
-			m_withdrawButton.SetActiveSafely(_1: false);
+			m_commonButtonRoot.SetActiveSafely(p2: false);
+			m_menuButton.SetActiveSafely(p2: false);
+			m_resetBattleBtn.SetActiveSafely(p2: false);
+			m_speedButton.SetActiveSafely(p2: false);
+			m_animationControlButton.SetActiveSafely(p2: false);
+			m_autoCombatButton.SetActiveSafely(p2: false);
+			m_smartFocusButton.SetActiveSafely(p2: false);
+			m_turnFinishButton.SetActiveSafely(p2: false);
+			m_withdrawButton.SetActiveSafely(p2: false);
 			m_skillFunctionUIController.HideAllButton();
-			ShowOrHideActorInfoUI(_1: false, null, _1: false);
+			ShowOrHideActorInfoUI(p1: false);
 			HideActorDetailInfo();
-			ShowOrHideBossDamageNum(_1: false);
-			ShowOrHideUIByBattleType(_1: false);
+			ShowOrHideBossDamageNum(p1: false);
+			ShowOrHideUIByBattleType(p1: false);
 			m_visionButton.SetActiveSafely(IsShowFightViewButton);
-			ShowOrHideArmyRelationUI(false, false, false);
+			ShowOrHideArmyRelationUI(p1: false);
 			m_facilityUIController.HideFacilityInfo();
-			m_xunZiButton.SetActiveSafely(_1: false);
-			RefreshBeastBtnUI(_1: false);
+			m_xunZiButton.SetActiveSafely(p2: false);
+			RefreshBeastBtnUI(p1: false);
 			RefreshAutoBattleBtnUI();
-			ShowBattleCardUIMode(BattleCardUIMask.HideCardTips | BattleCardUIMask.HideCardHistoryTips, true);
-			ShowOrHideMoraleUI(_1: false);
+			ShowBattleCardUIMode(BattleCardUIMask.HideCardTips | BattleCardUIMask.HideCardHistoryTips, p2: true);
+			ShowOrHideMoraleUI(p1: false);
 			break;
 		case BattleUILayoutEnum.BasicCommonButton:
-			m_commonButtonRoot.SetActiveSafely(_1: true);
-			m_menuButton.SetActiveSafely(_1: true);
+			m_commonButtonRoot.SetActiveSafely(p2: true);
+			m_menuButton.SetActiveSafely(p2: true);
 			m_resetBattleBtn.SetActiveSafely(BattleStaticVar.battleType == BattleType.BattleType_SkillEffectPreview);
-			m_speedButton.SetActiveSafely(_1: true);
-			m_animationControlButton.SetActiveSafely(_1: true);
+			m_speedButton.SetActiveSafely(p2: true);
+			m_animationControlButton.SetActiveSafely(p2: true);
 			m_autoCombatButton.SetActiveSafely(IsShowAutoButtonButton);
 			m_withdrawButton.SetActiveSafely(IsShowWithdrawButton);
 			m_xunZiButton.SetActiveSafely(IsShowXunZiButton);
-			m_skillFunctionUIController.ShowOrHideSkillButtonInfo(_1: false, CurrentActiveActor);
-			ShowOrHideActorInfoUI(_1: false, null, _1: true);
+			m_skillFunctionUIController.ShowOrHideSkillButtonInfo(p1: false, CurrentActiveActor);
+			ShowOrHideActorInfoUI(p1: false, null, p3: true);
 			ShowOrHideArmyRelationUI(CurrentActiveActor == null);
 			UpdateAndShowCurrentActorDetailUI();
 			ShowOrHideBossDamageNum(CurrentActiveActor == null);
-			ShowOrHideMoraleUI(_1: true);
-			ShowOrHideUIByBattleType(_1: true);
+			ShowOrHideMoraleUI(p1: true);
+			ShowOrHideUIByBattleType(p1: true);
 			if (CurrentActiveActor != null)
 			{
-				m_chatButton.SetActiveSafely(_1: false);
-				m_dangerRangeButton.SetActiveSafely(_1: false);
-				m_visionButton.SetActiveSafely(_1: false);
-				m_turnFinishButton.SetActiveSafely(_1: false);
-				m_smartFocusButton.SetActiveSafely(_1: false);
-				TryShowOrHideRemainTime(BattleHelper._0024nUb());
-				ShowOrHideFaBaoSkillFunctionUI(false, false, false);
-				RefreshBeastBtnUI(_1: false);
+				m_chatButton.SetActiveSafely(p2: false);
+				m_dangerRangeButton.SetActiveSafely(p2: false);
+				m_visionButton.SetActiveSafely(p2: false);
+				m_turnFinishButton.SetActiveSafely(p2: false);
+				m_smartFocusButton.SetActiveSafely(p2: false);
+				TryShowOrHideRemainTime(BattleHelper._0024Uvb());
+				ShowOrHideFaBaoSkillFunctionUI(p1: false, p2: false, p3: false);
+				RefreshBeastBtnUI(p1: false);
 				ShowBattleCardUIMode(BattleCardUIMask.CardHistoryBtn);
 			}
 			else
@@ -1475,203 +1492,203 @@ public class BattleUIController : UIControllerBase
 				m_smartFocusButton.SetActiveSafely(IsShowSmartFocusButton);
 				m_turnFinishButton.SetActiveSafely(IsShowTurnFinishButton);
 				m_visionButton.SetActiveSafely(IsShowFightViewButton);
-				TryShowOrHideRemainTime(_1: true);
+				TryShowOrHideRemainTime(p1: true);
 				RefreshBeastBtnUI(IsShowBeastBtn);
-				ShowOrHideFaBaoSkillFunctionUI(CanShowFaBaoUI, false, false);
+				ShowOrHideFaBaoSkillFunctionUI(CanShowFaBaoUI, p2: false, p3: false);
 				ShowBattleCardUIMode(BattleCardUIMask.InvokeBtn | BattleCardUIMask.CardHistoryBtn);
 			}
 			break;
 		case BattleUILayoutEnum.Actor_Skill:
-			m_commonButtonRoot.SetActiveSafely(_1: true);
-			m_menuButton.SetActiveSafely(_1: true);
+			m_commonButtonRoot.SetActiveSafely(p2: true);
+			m_menuButton.SetActiveSafely(p2: true);
 			m_resetBattleBtn.SetActiveSafely(BattleStaticVar.battleType == BattleType.BattleType_SkillEffectPreview);
-			m_speedButton.SetActiveSafely(_1: true);
-			m_animationControlButton.SetActiveSafely(_1: true);
+			m_speedButton.SetActiveSafely(p2: true);
+			m_animationControlButton.SetActiveSafely(p2: true);
 			m_autoCombatButton.SetActiveSafely(IsShowAutoButtonButton);
 			m_smartFocusButton.SetActiveSafely(IsShowSmartFocusButton);
 			m_turnFinishButton.SetActiveSafely(IsShowTurnFinishButton);
 			m_withdrawButton.SetActiveSafely(IsShowWithdrawButton);
 			m_xunZiButton.SetActiveSafely(IsShowXunZiButton);
-			m_skillFunctionUIController.ShowOrHideSkillButtonInfo(!IsAutoFight, CurrentActiveActor, Singleton<BattleModeHandler>.Instance.ParentSkillId, _1);
-			ShowOrHideActorInfoUI(_1: true, CurrentActiveActor);
+			m_skillFunctionUIController.ShowOrHideSkillButtonInfo(!IsAutoFight, CurrentActiveActor, Singleton<BattleModeHandler>.Instance.ParentSkillId, p3);
+			ShowOrHideActorInfoUI(p1: true, CurrentActiveActor);
 			HideActorDetailInfo();
-			ShowOrHideBossDamageNum(_1: true);
-			ShowOrHideUIByBattleType(_1: true);
+			ShowOrHideBossDamageNum(p1: true);
+			ShowOrHideUIByBattleType(p1: true);
 			m_visionButton.SetActiveSafely(IsShowFightViewButton);
 			ShowOrHideArmyRelationUI(CurrentActiveActor == null);
-			TryShowOrHideRemainTime(_1: true);
-			ShowOrHideFaBaoSkillFunctionUI(CanShowFaBaoUI, false, false);
+			TryShowOrHideRemainTime(p1: true);
+			ShowOrHideFaBaoSkillFunctionUI(CanShowFaBaoUI, p2: false, p3: false);
 			RefreshBeastBtnUI(IsShowBeastBtn);
 			HandleSwitchActorDetailUIInSouShen();
-			ShowOrHideMoraleUI(_1: true);
+			ShowOrHideMoraleUI(p1: true);
 			break;
 		case BattleUILayoutEnum.Actor_CastExtraSkill:
-			m_commonButtonRoot.SetActiveSafely(_1: true);
-			m_menuButton.SetActiveSafely(_1: true);
+			m_commonButtonRoot.SetActiveSafely(p2: true);
+			m_menuButton.SetActiveSafely(p2: true);
 			m_resetBattleBtn.SetActiveSafely(BattleStaticVar.battleType == BattleType.BattleType_SkillEffectPreview);
-			m_speedButton.SetActiveSafely(_1: true);
-			m_animationControlButton.SetActiveSafely(_1: true);
+			m_speedButton.SetActiveSafely(p2: true);
+			m_animationControlButton.SetActiveSafely(p2: true);
 			m_autoCombatButton.SetActiveSafely(IsShowAutoButtonButton);
 			m_smartFocusButton.SetActiveSafely(IsShowSmartFocusButton);
 			m_turnFinishButton.SetActiveSafely(IsShowTurnFinishButton);
 			m_withdrawButton.SetActiveSafely(IsShowWithdrawButton);
 			m_xunZiButton.SetActiveSafely(IsShowXunZiButton);
 			m_skillFunctionUIController.ShowExtraSkillButtonInfo(CurrentActiveActor);
-			ShowOrHideActorInfoUI(_1: true, CurrentActiveActor);
+			ShowOrHideActorInfoUI(p1: true, CurrentActiveActor);
 			HideActorDetailInfo();
-			ShowOrHideBossDamageNum(_1: true);
-			ShowOrHideUIByBattleType(_1: true);
+			ShowOrHideBossDamageNum(p1: true);
+			ShowOrHideUIByBattleType(p1: true);
 			m_visionButton.SetActiveSafely(IsShowFightViewButton);
 			ShowOrHideArmyRelationUI(CurrentActiveActor == null);
-			TryShowOrHideRemainTime(_1: true);
-			ShowOrHideFaBaoSkillFunctionUI(true, false, false);
-			RefreshBeastBtnUI(_1: false);
-			ShowBattleCardUIMode(BattleCardUIMask.CardHistoryBtn, true);
-			ShowOrHideMoraleUI(_1: true);
+			TryShowOrHideRemainTime(p1: true);
+			ShowOrHideFaBaoSkillFunctionUI(p1: true, p2: false, p3: false);
+			RefreshBeastBtnUI(p1: false);
+			ShowBattleCardUIMode(BattleCardUIMask.CardHistoryBtn, p2: true);
+			ShowOrHideMoraleUI(p1: true);
 			break;
 		case BattleUILayoutEnum.Actor_OnlyStandby:
-			m_commonButtonRoot.SetActiveSafely(_1: true);
-			m_menuButton.SetActiveSafely(_1: true);
+			m_commonButtonRoot.SetActiveSafely(p2: true);
+			m_menuButton.SetActiveSafely(p2: true);
 			m_resetBattleBtn.SetActiveSafely(BattleStaticVar.battleType == BattleType.BattleType_SkillEffectPreview);
-			m_speedButton.SetActiveSafely(_1: true);
-			m_animationControlButton.SetActiveSafely(_1: true);
+			m_speedButton.SetActiveSafely(p2: true);
+			m_animationControlButton.SetActiveSafely(p2: true);
 			m_autoCombatButton.SetActiveSafely(IsShowAutoButtonButton);
 			m_smartFocusButton.SetActiveSafely(IsShowSmartFocusButton);
 			m_turnFinishButton.SetActiveSafely(IsShowTurnFinishButton);
 			m_withdrawButton.SetActiveSafely(IsShowWithdrawButton);
 			m_xunZiButton.SetActiveSafely(IsShowXunZiButton);
 			m_skillFunctionUIController.ShowOrHideActorStandbyButton(CurrentActiveActor, !IsAutoFight);
-			ShowOrHideActorInfoUI(_1: true, CurrentActiveActor);
+			ShowOrHideActorInfoUI(p1: true, CurrentActiveActor);
 			HideActorDetailInfo();
-			ShowOrHideBossDamageNum(_1: true);
-			ShowOrHideUIByBattleType(_1: true);
+			ShowOrHideBossDamageNum(p1: true);
+			ShowOrHideUIByBattleType(p1: true);
 			m_visionButton.SetActiveSafely(IsShowFightViewButton);
 			ShowOrHideArmyRelationUI(CurrentActiveActor == null);
-			TryShowOrHideRemainTime(_1: true);
-			ShowOrHideFaBaoSkillFunctionUI(true, false, false);
-			RefreshBeastBtnUI(_1: true);
+			TryShowOrHideRemainTime(p1: true);
+			ShowOrHideFaBaoSkillFunctionUI(p1: true, p2: false, p3: false);
+			RefreshBeastBtnUI(p1: true);
 			ShowBattleCardUIMode(BattleCardUIMask.CardHistoryBtn);
-			ShowOrHideMoraleUI(_1: true);
+			ShowOrHideMoraleUI(p1: true);
 			break;
 		case BattleUILayoutEnum.Actor_CastSkillConfirmBtn:
-			m_commonButtonRoot.SetActiveSafely(_1: true);
-			m_menuButton.SetActiveSafely(_1: false);
-			m_resetBattleBtn.SetActiveSafely(_1: false);
-			m_speedButton.SetActiveSafely(_1: false);
-			m_animationControlButton.SetActiveSafely(_1: false);
-			m_autoCombatButton.SetActiveSafely(_1: false);
-			m_smartFocusButton.SetActiveSafely(_1: false);
-			m_turnFinishButton.SetActiveSafely(_1: false);
-			m_withdrawButton.SetActiveSafely(_1: false);
-			m_skillFunctionUIController.ShowOrHideConfirmAndCancelButton(_1: true);
-			ShowOrHideActorInfoUI(_1: false, null, _1: false);
+			m_commonButtonRoot.SetActiveSafely(p2: true);
+			m_menuButton.SetActiveSafely(p2: false);
+			m_resetBattleBtn.SetActiveSafely(p2: false);
+			m_speedButton.SetActiveSafely(p2: false);
+			m_animationControlButton.SetActiveSafely(p2: false);
+			m_autoCombatButton.SetActiveSafely(p2: false);
+			m_smartFocusButton.SetActiveSafely(p2: false);
+			m_turnFinishButton.SetActiveSafely(p2: false);
+			m_withdrawButton.SetActiveSafely(p2: false);
+			m_skillFunctionUIController.ShowOrHideConfirmAndCancelButton(p1: true);
+			ShowOrHideActorInfoUI(p1: false);
 			HideActorDetailInfo();
-			ShowOrHideBossDamageNum(_1: true);
-			ShowOrHideUIByBattleType(_1: true);
+			ShowOrHideBossDamageNum(p1: true);
+			ShowOrHideUIByBattleType(p1: true);
 			m_visionButton.SetActiveSafely(IsShowFightViewButton);
-			ShowOrHideArmyRelationUI(false, true);
+			ShowOrHideArmyRelationUI(p1: false, p2: true);
 			m_facilityUIController.HideFacilityInfo();
-			TryShowOrHideRemainTime(_1: true);
-			ShowOrHideFaBaoSkillFunctionUI(false, false, false);
-			RefreshBeastBtnUI(_1: false);
+			TryShowOrHideRemainTime(p1: true);
+			ShowOrHideFaBaoSkillFunctionUI(p1: false, p2: false, p3: false);
+			RefreshBeastBtnUI(p1: false);
 			ShowBattleCardUIMode(BattleCardUIMask.CardHistoryBtn);
-			ShowOrHideMoraleUI(_1: true);
-			m_xunZiButton.SetActiveSafely(_1: false);
+			ShowOrHideMoraleUI(p1: true);
+			m_xunZiButton.SetActiveSafely(p2: false);
 			break;
 		case BattleUILayoutEnum.Actor_SelectSkillTargetBtn:
-			m_commonButtonRoot.SetActiveSafely(_1: true);
-			m_menuButton.SetActiveSafely(_1: false);
-			m_resetBattleBtn.SetActiveSafely(_1: false);
-			m_speedButton.SetActiveSafely(_1: false);
-			m_animationControlButton.SetActiveSafely(_1: false);
-			m_autoCombatButton.SetActiveSafely(_1: false);
-			m_smartFocusButton.SetActiveSafely(_1: false);
-			m_turnFinishButton.SetActiveSafely(_1: false);
-			m_withdrawButton.SetActiveSafely(_1: false);
-			m_skillFunctionUIController.ShowOrHideSelectTargetCancelButton(_1: true);
-			ShowOrHideActorInfoUI(_1: false, null, _1: false);
+			m_commonButtonRoot.SetActiveSafely(p2: true);
+			m_menuButton.SetActiveSafely(p2: false);
+			m_resetBattleBtn.SetActiveSafely(p2: false);
+			m_speedButton.SetActiveSafely(p2: false);
+			m_animationControlButton.SetActiveSafely(p2: false);
+			m_autoCombatButton.SetActiveSafely(p2: false);
+			m_smartFocusButton.SetActiveSafely(p2: false);
+			m_turnFinishButton.SetActiveSafely(p2: false);
+			m_withdrawButton.SetActiveSafely(p2: false);
+			m_skillFunctionUIController.ShowOrHideSelectTargetCancelButton(p1: true);
+			ShowOrHideActorInfoUI(p1: false);
 			HideActorDetailInfo();
-			ShowOrHideBossDamageNum(_1: true);
-			ShowOrHideUIByBattleType(_1: true);
+			ShowOrHideBossDamageNum(p1: true);
+			ShowOrHideUIByBattleType(p1: true);
 			m_visionButton.SetActiveSafely(IsShowFightViewButton);
-			ShowOrHideArmyRelationUI(false, true);
+			ShowOrHideArmyRelationUI(p1: false, p2: true);
 			m_facilityUIController.HideFacilityInfo();
-			TryShowOrHideRemainTime(_1: true);
-			ShowOrHideFaBaoSkillFunctionUI(false, false, false);
-			RefreshBeastBtnUI(_1: false);
+			TryShowOrHideRemainTime(p1: true);
+			ShowOrHideFaBaoSkillFunctionUI(p1: false, p2: false, p3: false);
+			RefreshBeastBtnUI(p1: false);
 			ShowBattleCardUIMode(BattleCardUIMask.CardHistoryBtn);
-			ShowOrHideMoraleUI(_1: true);
-			m_xunZiButton.SetActiveSafely(_1: false);
+			ShowOrHideMoraleUI(p1: true);
+			m_xunZiButton.SetActiveSafely(p2: false);
 			break;
 		case BattleUILayoutEnum.CastSkill:
-			m_commonButtonRoot.SetActiveSafely(_1: true);
-			m_menuButton.SetActiveSafely(_1: false);
-			m_resetBattleBtn.SetActiveSafely(_1: false);
-			m_speedButton.SetActiveSafely(_1: false);
-			m_animationControlButton.SetActiveSafely(_1: false);
+			m_commonButtonRoot.SetActiveSafely(p2: true);
+			m_menuButton.SetActiveSafely(p2: false);
+			m_resetBattleBtn.SetActiveSafely(p2: false);
+			m_speedButton.SetActiveSafely(p2: false);
+			m_animationControlButton.SetActiveSafely(p2: false);
 			m_autoCombatButton.SetActiveSafely(IsAutoFight && IsShowAutoButtonButton);
-			m_smartFocusButton.SetActiveSafely(_1: false);
-			m_turnFinishButton.SetActiveSafely(_1: false);
-			m_withdrawButton.SetActiveSafely(_1: false);
+			m_smartFocusButton.SetActiveSafely(p2: false);
+			m_turnFinishButton.SetActiveSafely(p2: false);
+			m_withdrawButton.SetActiveSafely(p2: false);
 			m_skillFunctionUIController.HideAllButton();
-			ShowOrHideActorInfoUI(_1: false, null, _1: false);
+			ShowOrHideActorInfoUI(p1: false);
 			HideActorDetailInfo();
-			ShowOrHideBossDamageNum(_1: true);
-			ShowOrHideUIByBattleType(_1: true);
-			m_visionButton.SetActiveSafely(_1: false);
-			ShowOrHideArmyRelationUI(false, true);
+			ShowOrHideBossDamageNum(p1: true);
+			ShowOrHideUIByBattleType(p1: true);
+			m_visionButton.SetActiveSafely(p2: false);
+			ShowOrHideArmyRelationUI(p1: false, p2: true);
 			m_facilityUIController.HideFacilityInfo();
-			ShowOrHideFaBaoSkillFunctionUI(false, false, false);
-			RefreshBeastBtnUI(_1: false);
+			ShowOrHideFaBaoSkillFunctionUI(p1: false, p2: false, p3: false);
+			RefreshBeastBtnUI(p1: false);
 			ShowBattleCardUIMode(BattleCardUIMask.None);
-			ShowOrHideMoraleUI(_1: false);
-			m_xunZiButton.SetActiveSafely(_1: false);
+			ShowOrHideMoraleUI(p1: false);
+			m_xunZiButton.SetActiveSafely(p2: false);
 			break;
 		case BattleUILayoutEnum.Withdrew:
-			m_commonButtonRoot.SetActiveSafely(_1: false);
+			m_commonButtonRoot.SetActiveSafely(p2: false);
 			m_facilityUIController.HideFacilityInfo();
-			ShowOrHideArmyRelationUI(false, true);
+			ShowOrHideArmyRelationUI(p1: false, p2: true);
 			m_skillFunctionUIController.HideAllButton();
-			m_withdrawButton.SetActiveSafely(_1: false);
-			m_xunZiButton.SetActiveSafely(_1: false);
-			ShowOrHideActorInfoUI(_1: false, null, _1: false);
+			m_withdrawButton.SetActiveSafely(p2: false);
+			m_xunZiButton.SetActiveSafely(p2: false);
+			ShowOrHideActorInfoUI(p1: false);
 			HideActorDetailInfo();
-			ShowOrHideBossDamageNum(_1: true);
-			ShowOrHideUIByBattleType(_1: false);
-			RefreshBeastBtnUI(_1: false);
+			ShowOrHideBossDamageNum(p1: true);
+			ShowOrHideUIByBattleType(p1: false);
+			RefreshBeastBtnUI(p1: false);
 			ShowBattleCardUIMode(BattleCardUIMask.HideCardTips | BattleCardUIMask.HideCardHistoryTips);
-			ShowOrHideMoraleUI(_1: true);
+			ShowOrHideMoraleUI(p1: true);
 			break;
 		case BattleUILayoutEnum.BattleReplay:
-			ShowOrHideFaBaoSkillFunctionUI(false, false, false);
-			RefreshBeastBtnUI(_1: false);
+			ShowOrHideFaBaoSkillFunctionUI(p1: false, p2: false, p3: false);
+			RefreshBeastBtnUI(p1: false);
 			ShowBattleCardUIMode(BattleCardUIMask.None);
 			break;
 		case BattleUILayoutEnum.SouShenHandCard:
-			m_commonButtonRoot.SetActiveSafely(_1: true);
-			m_menuButton.SetActiveSafely(_1: true);
+			m_commonButtonRoot.SetActiveSafely(p2: true);
+			m_menuButton.SetActiveSafely(p2: true);
 			m_resetBattleBtn.SetActiveSafely(BattleStaticVar.battleType == BattleType.BattleType_SkillEffectPreview);
-			m_speedButton.SetActiveSafely(_1: true);
-			m_animationControlButton.SetActiveSafely(_1: true);
+			m_speedButton.SetActiveSafely(p2: true);
+			m_animationControlButton.SetActiveSafely(p2: true);
 			m_autoCombatButton.SetActiveSafely(IsShowAutoButtonButton);
 			m_withdrawButton.SetActiveSafely(IsShowWithdrawButton);
 			m_xunZiButton.SetActiveSafely(IsShowXunZiButton);
-			m_skillFunctionUIController.ShowOrHideSkillButtonInfo(_1: false, CurrentActiveActor);
-			ShowOrHideActorInfoUI(_1: false, null, _1: false);
+			m_skillFunctionUIController.ShowOrHideSkillButtonInfo(p1: false, CurrentActiveActor);
+			ShowOrHideActorInfoUI(p1: false);
 			ShowOrHideArmyRelationUI(CurrentActiveActor == null);
-			ShowOrHideBossDamageNum(_1: true);
-			ShowOrHideUIByBattleType(_1: true);
+			ShowOrHideBossDamageNum(p1: true);
+			ShowOrHideUIByBattleType(p1: true);
 			UpdateAndShowCurrentActorDetailUI();
 			if (CurrentActiveActor != null)
 			{
-				m_chatButton.SetActiveSafely(_1: false);
-				m_dangerRangeButton.SetActiveSafely(_1: false);
-				m_visionButton.SetActiveSafely(_1: false);
-				m_turnFinishButton.SetActiveSafely(_1: false);
-				m_smartFocusButton.SetActiveSafely(_1: false);
-				TryShowOrHideRemainTime(BattleHelper._0024nUb());
-				ShowOrHideFaBaoSkillFunctionUI(false, false, false);
-				RefreshBeastBtnUI(_1: false);
+				m_chatButton.SetActiveSafely(p2: false);
+				m_dangerRangeButton.SetActiveSafely(p2: false);
+				m_visionButton.SetActiveSafely(p2: false);
+				m_turnFinishButton.SetActiveSafely(p2: false);
+				m_smartFocusButton.SetActiveSafely(p2: false);
+				TryShowOrHideRemainTime(BattleHelper._0024Uvb());
+				ShowOrHideFaBaoSkillFunctionUI(p1: false, p2: false, p3: false);
+				RefreshBeastBtnUI(p1: false);
 				ShowBattleCardUIMode(BattleCardUIMask.CardHistoryBtn);
 			}
 			else
@@ -1679,34 +1696,34 @@ public class BattleUIController : UIControllerBase
 				m_smartFocusButton.SetActiveSafely(IsShowSmartFocusButton);
 				m_turnFinishButton.SetActiveSafely(IsShowTurnFinishButton);
 				m_visionButton.SetActiveSafely(IsShowFightViewButton);
-				TryShowOrHideRemainTime(_1: true);
+				TryShowOrHideRemainTime(p1: true);
 				RefreshBeastBtnUI(IsShowBeastBtn);
 				ShowBattleCardUIMode(BattleCardUIMask.HandUI | BattleCardUIMask.CardHistoryBtn);
 			}
 			break;
 		case BattleUILayoutEnum.SouShenBasicBasicCommon:
-			m_commonButtonRoot.SetActiveSafely(_1: true);
-			m_menuButton.SetActiveSafely(_1: true);
+			m_commonButtonRoot.SetActiveSafely(p2: true);
+			m_menuButton.SetActiveSafely(p2: true);
 			m_resetBattleBtn.SetActiveSafely(BattleStaticVar.battleType == BattleType.BattleType_SkillEffectPreview);
-			m_speedButton.SetActiveSafely(_1: true);
-			m_animationControlButton.SetActiveSafely(_1: true);
+			m_speedButton.SetActiveSafely(p2: true);
+			m_animationControlButton.SetActiveSafely(p2: true);
 			m_autoCombatButton.SetActiveSafely(IsShowAutoButtonButton);
 			m_withdrawButton.SetActiveSafely(IsShowWithdrawButton);
 			m_xunZiButton.SetActiveSafely(IsShowXunZiButton);
-			m_skillFunctionUIController.ShowOrHideSkillButtonInfo(_1: false, CurrentActiveActor);
-			ShowOrHideActorInfoUI(_1: false, null, _1: false);
+			m_skillFunctionUIController.ShowOrHideSkillButtonInfo(p1: false, CurrentActiveActor);
+			ShowOrHideActorInfoUI(p1: false);
 			ShowOrHideArmyRelationUI(CurrentActiveActor == null);
 			UpdateAndShowCurrentActorDetailUI();
 			if (CurrentActiveActor != null)
 			{
-				m_chatButton.SetActiveSafely(_1: false);
-				m_dangerRangeButton.SetActiveSafely(_1: false);
-				m_visionButton.SetActiveSafely(_1: false);
-				m_turnFinishButton.SetActiveSafely(_1: false);
-				m_smartFocusButton.SetActiveSafely(_1: false);
-				TryShowOrHideRemainTime(BattleHelper._0024nUb());
-				ShowOrHideFaBaoSkillFunctionUI(false, false, false);
-				RefreshBeastBtnUI(_1: false);
+				m_chatButton.SetActiveSafely(p2: false);
+				m_dangerRangeButton.SetActiveSafely(p2: false);
+				m_visionButton.SetActiveSafely(p2: false);
+				m_turnFinishButton.SetActiveSafely(p2: false);
+				m_smartFocusButton.SetActiveSafely(p2: false);
+				TryShowOrHideRemainTime(BattleHelper._0024Uvb());
+				ShowOrHideFaBaoSkillFunctionUI(p1: false, p2: false, p3: false);
+				RefreshBeastBtnUI(p1: false);
 				ShowBattleCardUIMode(BattleCardUIMask.CardHistoryBtn);
 			}
 			else
@@ -1714,7 +1731,7 @@ public class BattleUIController : UIControllerBase
 				m_smartFocusButton.SetActiveSafely(IsShowSmartFocusButton);
 				m_turnFinishButton.SetActiveSafely(IsShowTurnFinishButton);
 				m_visionButton.SetActiveSafely(IsShowFightViewButton);
-				TryShowOrHideRemainTime(_1: true);
+				TryShowOrHideRemainTime(p1: true);
 				RefreshBeastBtnUI(IsShowBeastBtn);
 				ShowBattleCardUIMode(BattleCardUIMask.HandUI | BattleCardUIMask.CardHistoryBtn);
 			}
@@ -1722,33 +1739,33 @@ public class BattleUIController : UIControllerBase
 		}
 		if (BuddhaAffixInBattleUIController.IsNeedShowUI())
 		{
-			m_affixInBattleUIController.ShowOrHideUIByBattleUILayoutEnum(_1);
+			m_affixInBattleUIController.ShowOrHideUIByBattleUILayoutEnum(p1);
 		}
-		RefreshActivityUIByLayoutState(_1);
+		RefreshActivityUIByLayoutState(p1);
 	}
 
 	public void RefreshCommonButtonState()
 	{
-		SetCommonButtonState(CurrentLayoutState, CurrentActiveActor, _1: true);
+		SetCommonButtonState(CurrentLayoutState, CurrentActiveActor, p3: true);
 	}
 
-	private void RefreshActivityUIByLayoutState(BattleUILayoutEnum _1)
+	private void RefreshActivityUIByLayoutState(BattleUILayoutEnum p1)
 	{
-		bool flag = _1 == BattleUILayoutEnum.BasicCommonButton || _1 == BattleUILayoutEnum.Actor_Skill;
-		if (BattleHelper._0024XUb())
+		bool p2 = p1 == BattleUILayoutEnum.BasicCommonButton || p1 == BattleUILayoutEnum.Actor_Skill;
+		if (BattleHelper._0024fVb())
 		{
-			ShowOrHideFaBaoChallengeBattleTipUI(flag);
+			ShowOrHideFaBaoChallengeBattleTipUI(p2);
 		}
 	}
 
-	private void ShowOrHideFaBaoChallengeBattleTipUI(bool _1)
+	private void ShowOrHideFaBaoChallengeBattleTipUI(bool p1)
 	{
 		if (!m_faBaoChallengeTipUI)
 		{
 			m_faBaoChallengeTipUI = GameObjectUtility.AddControllerToGameObject<FaBaoChallengeTipUIController>(m_fabaoChallengeTipGroup);
 			m_faBaoChallengeTipUI.Init();
 		}
-		m_faBaoChallengeTipUI.SetActiveSafely(_1);
+		m_faBaoChallengeTipUI.SetActiveSafely(p1);
 	}
 
 	private void HandleLayoutStateInSouShen()
@@ -1765,22 +1782,22 @@ public class BattleUIController : UIControllerBase
 
 	private void RefreshAutoBattleBtnUI()
 	{
-		Debug.Log($"RefreshAutoBattleBtnUI AutoBattleType:{BattleStaticVar.mainBattle._0024gdd().AutoBattleType}");
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = BattleStaticVar.mainBattle._0024gdd();
+		Debug.Log($"RefreshAutoBattleBtnUI AutoBattleType:{BattleStaticVar.mainBattle._0024ied().AutoBattleType}");
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = BattleStaticVar.mainBattle._0024ied();
 		bool flag = false;
 		flag = BattleCardGameHelper.IsCardGame();
 		if (configDataBattleSceneInfo.IsHideAutoBattle | flag)
 		{
-			m_autoCombatButton.SetActiveSafely(_1: false);
+			m_autoCombatButton.SetActiveSafely(p2: false);
 		}
-		else if (BattleStaticVar.mainBattle._0024gdd().AutoBattleType == BattleAutoPlayType.BattleAutoPlayType_Disable)
+		else if (BattleStaticVar.mainBattle._0024ied().AutoBattleType == BattleAutoPlayType.BattleAutoPlayType_Disable)
 		{
-			m_autoCombatButton.SetActiveSafely(_1: true);
-			m_autoBattleButtonUIState.SetToUIStateExtra("Gray", true);
+			m_autoCombatButton.SetActiveSafely(p2: true);
+			m_autoBattleButtonUIState.SetToUIStateExtra("Gray", p2: true);
 		}
 		else
 		{
-			m_autoBattleButtonUIState.SetToUIStateExtra(IsAutoFight ? "Open" : "Close", true);
+			m_autoBattleButtonUIState.SetToUIStateExtra(IsAutoFight ? "Open" : "Close", p2: true);
 		}
 	}
 
@@ -1795,13 +1812,13 @@ public class BattleUIController : UIControllerBase
 		{
 			if (!Singleton<BattleManager>.Instance.IsHuanShouOpenAndHasHuanShou())
 			{
-				m_beastButton.SetActiveSafely(_1: false);
+				m_beastButton.SetActiveSafely(p2: false);
 				return;
 			}
-			m_beastButton.SetActiveSafely(_1: false);
-			GameObject gameObject = UnityEngine.Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BattleSBVBeastPrefab/BeastInfoDescUIPrefab.prefab"), m_componentRoot);
-			m_beastInfoPreviewUI = GameObjectUtility.AddControllerToGameObject<InBattlePlayerSBVBeastInfoPreviewUI>(gameObject);
-			m_beastInfoPreviewUI.SetActiveSafely(_1: false);
+			m_beastButton.SetActiveSafely(p2: false);
+			GameObject p = UnityEngine.Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BattleSBVBeastPrefab/BeastInfoDescUIPrefab.prefab"), m_componentRoot);
+			m_beastInfoPreviewUI = GameObjectUtility.AddControllerToGameObject<InBattlePlayerSBVBeastInfoPreviewUI>(p);
+			m_beastInfoPreviewUI.SetActiveSafely(p2: false);
 			m_beastInfoPreviewUI.m_bGButton.OnClick.AddListener(() =>
 			{
 				if (EventOnBeastPreviewUIBgBtnClick != null)
@@ -1816,18 +1833,18 @@ public class BattleUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshBeastBtnUI(bool _1)
+	public void RefreshBeastBtnUI(bool p1)
 	{
 		if (!Singleton<BattleManager>.Instance.IsHuanShouOpenAndHasHuanShou())
 		{
 			return;
 		}
-		if (!_1)
+		if (!p1)
 		{
-			m_beastButton.SetActiveSafely(_1: false);
+			m_beastButton.SetActiveSafely(p2: false);
 			return;
 		}
-		int huanShouId = Singleton<BattleManager>.Instance.mainBattle._0024CyC(BattleStaticVar.hostTeamControllerId).HuanShouId;
+		int huanShouId = Singleton<BattleManager>.Instance.mainBattle._0024dzC(BattleStaticVar.hostTeamControllerId).HuanShouId;
 		ConfigDataSBSectHuanShouBaseInfo configDataSBSectHuanShouBaseInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(huanShouId);
 		if (configDataSBSectHuanShouBaseInfo == null)
 		{
@@ -1841,34 +1858,34 @@ public class BattleUIController : UIControllerBase
 			return;
 		}
 		m_beastBtnImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath());
-		m_beastButton.SetActiveSafely(_1: true);
-		int num = Singleton<BattleManager>.Instance.mainBattle._0024LzC(BattleStaticVar.hostTeamControllerId);
+		m_beastButton.SetActiveSafely(p2: true);
+		int num = Singleton<BattleManager>.Instance.mainBattle._0024Mad(BattleStaticVar.hostTeamControllerId);
 		if (num == 0)
 		{
-			m_beastButtonUIState.SetToUIStateExtra("Normal", true);
+			m_beastButtonUIState.SetToUIStateExtra("Normal", p2: true);
 			return;
 		}
-		m_beastButtonUIState.SetToUIStateExtra("Count", true);
+		m_beastButtonUIState.SetToUIStateExtra("Count", p2: true);
 		m_beastBtnCdText.text = num.ToString();
 	}
 
 	private void InitBattleUIByBattleMode()
 	{
-		m_turnFinishButtonUIState.SetToUIStateExtra("Normal", true);
+		m_turnFinishButtonUIState.SetToUIStateExtra("Normal", p2: true);
 		if (BattleCardGameHelper.IsCardGame())
 		{
 			if (BattleStaticVar.isSpectator || Singleton<BattleManager>.Instance.isReportReplay)
 			{
 				m_buttonPositionStateCtrl.SetToUIStateExtra("Position3");
 			}
-			else if (BattleHelper._0024nUb())
+			else if (BattleHelper._0024Uvb())
 			{
 				m_buttonPositionStateCtrl.SetToUIStateExtra("Position2");
 			}
 			else
 			{
 				m_buttonPositionStateCtrl.SetToUIStateExtra("Postition1");
-				m_visionBtnPosUIState.SetToUIStateExtra("Position2", true);
+				m_visionBtnPosUIState.SetToUIStateExtra("Position2", p2: true);
 			}
 			InitSouShenUI();
 		}
@@ -1881,16 +1898,16 @@ public class BattleUIController : UIControllerBase
 	private void InitSouShenUI()
 	{
 		m_battleCardGameHandUIController = BattleCardGameHandUIController.Create(m_bottomRoot);
-		m_battleCardGameHandUIController.ShowMainUI(false, true);
-		m_battleCardGameHandUIController.SetActiveSafely(_1: false);
+		m_battleCardGameHandUIController.ShowMainUI(p1: false, p2: true);
+		m_battleCardGameHandUIController.SetActiveSafely(p2: false);
 		m_cardHandInvokeBtnUI = BattleCardHandInvokeBtnUI.Create(m_bottomRoot);
-		m_cardHandInvokeBtnUI.SetActiveSafely(_1: false);
+		m_cardHandInvokeBtnUI.SetActiveSafely(p2: false);
 		dragHandItemRootUI = BattleSouShenHandItemRootUI.Create(m_dragingRoot.transform);
-		dragHandItemRootUI.SetActiveSafely(_1: false);
+		dragHandItemRootUI.SetActiveSafely(p2: false);
 		m_cardHistoryUIController = BattleCardHistoryUIController.Create(m_componentRoot);
 		m_battleCardCharInfoUI = BattleCardCharInfoUI.Create(m_componentRoot);
-		m_battleCardCharInfoUI.SetActiveSafely(_1: false);
-		m_battleCardCharInfoUI.EventOnCardDetailUIClose += delegate
+		m_battleCardCharInfoUI.SetActiveSafely(p2: false);
+		m_battleCardCharInfoUI.EventOnCardDetailUIClose += (BattleCardDetailInfoUIBase p1) =>
 		{
 			if (EventOnCardDetailUIClose != null)
 			{
@@ -1898,8 +1915,8 @@ public class BattleUIController : UIControllerBase
 			}
 		};
 		m_battleCardYokaiInfoUI = BattleCardYokaiInfoUI.Create(m_componentRoot);
-		m_battleCardYokaiInfoUI.SetActiveSafely(_1: false);
-		m_battleCardYokaiInfoUI.EventOnCardDetailUIClose += delegate
+		m_battleCardYokaiInfoUI.SetActiveSafely(p2: false);
+		m_battleCardYokaiInfoUI.EventOnCardDetailUIClose += (BattleCardDetailInfoUIBase p1) =>
 		{
 			if (EventOnCardDetailUIClose != null)
 			{
@@ -1907,8 +1924,8 @@ public class BattleUIController : UIControllerBase
 			}
 		};
 		m_battleCardSpellInfoUI = BattleCardSpellInfoUI.Create(m_componentRoot);
-		m_battleCardSpellInfoUI.SetActiveSafely(_1: false);
-		m_battleCardSpellInfoUI.EventOnCardDetailUIClose += delegate
+		m_battleCardSpellInfoUI.SetActiveSafely(p2: false);
+		m_battleCardSpellInfoUI.EventOnCardDetailUIClose += (BattleCardDetailInfoUIBase p1) =>
 		{
 			if (EventOnCardDetailUIClose != null)
 			{
@@ -1918,11 +1935,11 @@ public class BattleUIController : UIControllerBase
 		m_cardHistoryUIController.m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(m_battleCardCharInfoUI.m_bGImage.gameObject);
 		m_cardHistoryUIController.m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(m_battleCardYokaiInfoUI.m_bGImage.gameObject);
 		m_cardHistoryUIController.m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(m_battleCardSpellInfoUI.m_bGImage.gameObject);
-		m_cardHistoryUIController.SetActiveSafely(_1: false);
+		m_cardHistoryUIController.SetActiveSafely(p2: false);
 		m_skillDescUIController = SkillDescUIController.Create(m_componentRoot);
-		m_skillDescUIController.SetActiveSafely(_1: false);
+		m_skillDescUIController.SetActiveSafely(p2: false);
 		mDragDragRefinerSkillUI = UnityEngine.Object.Instantiate(m_battleCardGameHandUIController.mDragRefinerSKillItemUI.gameObject, m_dragingRoot.transform).GetComponent<BattleSouShenDragRefinerSKillItemUI>();
-		mDragDragRefinerSkillUI.SetActiveSafely(_1: false);
+		mDragDragRefinerSkillUI.SetActiveSafely(p2: false);
 		m_battleCardCharInfoUI.m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(m_skillDescUIController.m_quit.gameObject);
 		m_battleCardYokaiInfoUI.m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(m_skillDescUIController.m_quit.gameObject);
 		m_souShenCardCustomBufId = GetSouShenCardCustomBufId();
@@ -1937,7 +1954,7 @@ public class BattleUIController : UIControllerBase
 			m_buffGroupCloseSelfUIWhenClickOut.m_selfUIObjs.Add(m_battleBuffButton.gameObject);
 			m_buffGroupCloseSelfUIWhenClickOut.EventOnCloseUI += () =>
 			{
-				m_buffGroupRoot.SetActiveSafely(_1: false);
+				m_buffGroupRoot.SetActiveSafely(p2: false);
 			};
 			m_battleBuffButton.AddClickListener(() =>
 			{
@@ -1948,7 +1965,7 @@ public class BattleUIController : UIControllerBase
 				else
 				{
 					m_buffGroupCloseSelfUIWhenClickOut.OpenUI();
-					m_buffGroupRoot.SetActiveSafely(_1: true);
+					m_buffGroupRoot.SetActiveSafely(p2: true);
 				}
 			});
 		}
@@ -1957,11 +1974,11 @@ public class BattleUIController : UIControllerBase
 
 	private int GetSouShenCardCustomBufId()
 	{
-		FormationPlayerInfo formationPlayerInfo = BattleStaticVar.mainBattle._0024UxC(ControllerId.ControllerId_AttackPlayer0);
-		FormationPlayerInfo formationPlayerInfo2 = BattleStaticVar.mainBattle._0024UxC(ControllerId.ControllerId_DefendPlayer0);
+		FormationPlayerInfo formationPlayerInfo = BattleStaticVar.mainBattle._0024vyC(ControllerId.ControllerId_AttackPlayer0);
+		FormationPlayerInfo formationPlayerInfo2 = BattleStaticVar.mainBattle._0024vyC(ControllerId.ControllerId_DefendPlayer0);
 		if (formationPlayerInfo != null)
 		{
-			using IEnumerator<int> enumerator = BattleStaticVar.mainBattle._0024yed(formationPlayerInfo.UserId, BufSrcType.SouShenCardCustomBuf).GetEnumerator();
+			using IEnumerator<int> enumerator = BattleStaticVar.mainBattle._0024aFd(formationPlayerInfo.UserId, BufSrcType.SouShenCardCustomBuf).GetEnumerator();
 			if (enumerator.MoveNext())
 			{
 				return enumerator.Current;
@@ -1969,7 +1986,7 @@ public class BattleUIController : UIControllerBase
 		}
 		if (formationPlayerInfo2 != null)
 		{
-			using IEnumerator<int> enumerator = BattleStaticVar.mainBattle._0024yed(formationPlayerInfo2.UserId, BufSrcType.SouShenCardCustomBuf).GetEnumerator();
+			using IEnumerator<int> enumerator = BattleStaticVar.mainBattle._0024aFd(formationPlayerInfo2.UserId, BufSrcType.SouShenCardCustomBuf).GetEnumerator();
 			if (enumerator.MoveNext())
 			{
 				return enumerator.Current;
@@ -1980,15 +1997,15 @@ public class BattleUIController : UIControllerBase
 
 	private void InitClasicSRPGUI()
 	{
-		m_visionBtnPosUIState.SetToUIStateExtra("Position1", true);
+		m_visionBtnPosUIState.SetToUIStateExtra("Position1", p2: true);
 	}
 
-	public void HandleUIStateInSouShenCardBattle(BattleUILayoutEnum _1)
+	public void HandleUIStateInSouShenCardBattle(BattleUILayoutEnum p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case BattleUILayoutEnum.None:
-			ShowBattleCardUIMode(BattleCardUIMask.None, true);
+			ShowBattleCardUIMode(BattleCardUIMask.None, p2: true);
 			break;
 		case BattleUILayoutEnum.BasicCommonButton:
 			if (CurrentActiveActor != null)
@@ -2003,60 +2020,60 @@ public class BattleUIController : UIControllerBase
 		}
 	}
 
-	public void ShowBattleCardUIMode(BattleCardUIMask _1, bool _1 = false, Action<bool> _1 = null)
+	public void ShowBattleCardUIMode(BattleCardUIMask p1, bool p2 = false, Action<bool> p3 = null)
 	{
 		if (!BattleCardGameHelper.IsCardGame() || IsImmediatelyReplaying)
 		{
 			return;
 		}
-		if (_1.IsMaskEnable(BattleCardUIMask.InvokeBtn) != m_currentBattleCardUIMask.IsMaskEnable(BattleCardUIMask.InvokeBtn))
+		if (p1.IsMaskEnable(BattleCardUIMask.InvokeBtn) != m_currentBattleCardUIMask.IsMaskEnable(BattleCardUIMask.InvokeBtn))
 		{
-			if (_1.IsMaskEnable(BattleCardUIMask.InvokeBtn))
+			if (p1.IsMaskEnable(BattleCardUIMask.InvokeBtn))
 			{
 				m_cardHandInvokeBtnUI.UpdateUI();
-				m_cardHandInvokeBtnUI.ShowOrHide(_1: true, _1);
+				m_cardHandInvokeBtnUI.ShowOrHide(p1: true, p2);
 			}
 			else
 			{
-				m_cardHandInvokeBtnUI.ShowOrHide(_1: false, _1);
+				m_cardHandInvokeBtnUI.ShowOrHide(p1: false, p2);
 			}
 		}
-		if (_1.IsMaskEnable(BattleCardUIMask.HandUI) != m_currentBattleCardUIMask.IsMaskEnable(BattleCardUIMask.HandUI))
+		if (p1.IsMaskEnable(BattleCardUIMask.HandUI) != m_currentBattleCardUIMask.IsMaskEnable(BattleCardUIMask.HandUI))
 		{
-			if (_1.IsMaskEnable(BattleCardUIMask.HandUI))
+			if (p1.IsMaskEnable(BattleCardUIMask.HandUI))
 			{
-				m_battleCardGameHandUIController.ShowMainUI(_1: true, _1, _1);
+				m_battleCardGameHandUIController.ShowMainUI(p1: true, p2, p3);
 				m_battleCardGameHandUIController.RefreshUI();
 			}
 			else
 			{
-				dragHandItemRootUI.SetActiveSafely(_1: false);
-				mDragDragRefinerSkillUI.SetActiveSafely(_1: false);
-				m_battleCardGameHandUIController.ShowMainUI(_1: false, _1, _1);
+				dragHandItemRootUI.SetActiveSafely(p2: false);
+				mDragDragRefinerSkillUI.SetActiveSafely(p2: false);
+				m_battleCardGameHandUIController.ShowMainUI(p1: false, p2, p3);
 			}
 		}
 		else
 		{
-			if (_1.IsMaskEnable(BattleCardUIMask.HandUI))
+			if (p1.IsMaskEnable(BattleCardUIMask.HandUI))
 			{
 				m_battleCardGameHandUIController.RefreshUI();
 			}
-			_1?.Invoke(obj: true);
+			p3?.Invoke(obj: true);
 		}
-		if (_1.IsMaskEnable(BattleCardUIMask.CardHistoryBtn) != m_currentBattleCardUIMask.IsMaskEnable(BattleCardUIMask.CardHistoryBtn))
+		if (p1.IsMaskEnable(BattleCardUIMask.CardHistoryBtn) != m_currentBattleCardUIMask.IsMaskEnable(BattleCardUIMask.CardHistoryBtn))
 		{
-			if (_1.IsMaskEnable(BattleCardUIMask.CardHistoryBtn))
+			if (p1.IsMaskEnable(BattleCardUIMask.CardHistoryBtn))
 			{
-				m_cardHistoryBtn.SetActiveSafely(_1: true);
+				m_cardHistoryBtn.SetActiveSafely(p2: true);
 				m_battleBuffButton.SetActiveSafely(m_souShenCardCustomBufId != 0);
 			}
 			else
 			{
-				m_cardHistoryBtn.SetActiveSafely(_1: false);
-				m_battleBuffButton.SetActiveSafely(_1: false);
+				m_cardHistoryBtn.SetActiveSafely(p2: false);
+				m_battleBuffButton.SetActiveSafely(p2: false);
 			}
 		}
-		if (_1.IsMaskEnable(BattleCardUIMask.HideCardTips))
+		if (p1.IsMaskEnable(BattleCardUIMask.HideCardTips))
 		{
 			if (m_battleCardCharInfoUI.m_closeSelfUIWhenClickOut.m_isOpen)
 			{
@@ -2071,7 +2088,7 @@ public class BattleUIController : UIControllerBase
 				m_battleCardSpellInfoUI.m_closeSelfUIWhenClickOut.Close();
 			}
 		}
-		if (_1.IsMaskEnable(BattleCardUIMask.HideCardHistoryTips))
+		if (p1.IsMaskEnable(BattleCardUIMask.HideCardHistoryTips))
 		{
 			if (m_cardHistoryUIController.m_closeSelfUIWhenClickOut.m_isOpen)
 			{
@@ -2082,7 +2099,7 @@ public class BattleUIController : UIControllerBase
 				m_buffGroupCloseSelfUIWhenClickOut.Close();
 			}
 		}
-		m_currentBattleCardUIMask = _1;
+		m_currentBattleCardUIMask = p1;
 	}
 
 	public void RefreshFinishBtnUIInSouShen()
@@ -2090,7 +2107,7 @@ public class BattleUIController : UIControllerBase
 		if (BattleCardGameHelper.IsCardGame() && IsShowTurnFinishButton)
 		{
 			string stateName = m_turnFinishButtonUIState.GetCurrentUIState().StateName;
-			m_turnFinishButtonUIState.SetToUIStateExtra((!BattleCardGameHelper.HasCanDoActionsInSouShen()) ? "Highlight" : "Normal", true, false);
+			m_turnFinishButtonUIState.SetToUIStateExtra((!BattleCardGameHelper.HasCanDoActionsInSouShen()) ? "Highlight" : "Normal", p2: true, p3: false);
 			if (!BattleCardGameHelper.HasCanDoActionsInSouShen() && stateName != "Highlight")
 			{
 				AudioPlayUtility.PlayUISound("UI_SSBX_KaPai_TiShi");
@@ -2098,11 +2115,11 @@ public class BattleUIController : UIControllerBase
 		}
 	}
 
-	private void ShowOrHideCardHandUI(bool _1, bool _1)
+	private void ShowOrHideCardHandUI(bool p1, bool p2)
 	{
 		if (!(m_cardHandInvokeBtnUI == null))
 		{
-			m_cardHandInvokeBtnUI.ShowOrHide(_1, _1);
+			m_cardHandInvokeBtnUI.ShowOrHide(p1, p2);
 		}
 	}
 
@@ -2128,42 +2145,42 @@ public class BattleUIController : UIControllerBase
 
 	private void TryInitXiYouUI()
 	{
-		if (BattleHelper._0024wUb())
+		if (BattleHelper._0024DVb())
 		{
-			m_xiyouRelicBagBtn.SetActiveSafely(_1: true);
+			m_xiyouRelicBagBtn.SetActiveSafely(p2: true);
 			m_xiyouRelicBagUI = BattleXiYouRelicBagUIController.Create(m_componentRoot);
 			m_xiyouRelicBagUI.m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(m_xiyouRelicBagBtn.gameObject);
 		}
 	}
 
-	private void ShowOrHideMoraleUI(bool _1)
+	private void ShowOrHideMoraleUI(bool p1)
 	{
 		if (!(m_moraleProcessUI == null))
 		{
-			m_moraleProcessUI.ShowOrHide(_1);
+			m_moraleProcessUI.ShowOrHide(p1);
 		}
 	}
 
-	public void UpdateMoraleInfo(int _1, int _1)
+	public void UpdateMoraleInfo(int p1, int p2)
 	{
 		if (!(m_moraleProcessUI == null))
 		{
-			int num = Singleton<BattleManager>.Instance.mainBattle._0024AEd();
-			int num2 = Singleton<BattleManager>.Instance.mainBattle._0024bEd();
-			m_moraleProcessUI.RefreshInfo(_1, num, num2);
+			int p3 = Singleton<BattleManager>.Instance.mainBattle._0024CFd();
+			int p4 = Singleton<BattleManager>.Instance.mainBattle._0024dFd();
+			m_moraleProcessUI.RefreshInfo(p1, p3, p4);
 		}
 	}
 
 	private void ResetMoraleUI()
 	{
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
-		ConfigDataBattleSceneMoraleInfo moraleInitConfig = ConfigDataLoader.Instance.GetMoraleInitConfig(mainBattle._0024ADd());
-		if (!mainBattle._0024dEd() || moraleInitConfig == null)
+		ConfigDataBattleSceneMoraleInfo moraleInitConfig = ConfigDataLoader.Instance.GetMoraleInitConfig(mainBattle._0024CEd());
+		if (!mainBattle._0024fFd() || moraleInitConfig == null)
 		{
 			if (m_moraleProcessUI != null)
 			{
 				m_moraleProcessUI.ChangeInfo(0);
-				m_moraleProcessUI.SetActiveSafely(_1: false);
+				m_moraleProcessUI.SetActiveSafely(p2: false);
 			}
 		}
 		else if (m_moraleProcessUI == null)
@@ -2172,50 +2189,50 @@ public class BattleUIController : UIControllerBase
 		}
 		else
 		{
-			m_moraleProcessUI.SetActiveSafely(_1: true);
+			m_moraleProcessUI.SetActiveSafely(p2: true);
 			m_moraleProcessUI.ChangeInfo(moraleInitConfig.ID);
-			m_moraleProcessUI.RefreshInfo(mainBattle._0024aEd(), mainBattle._0024AEd(), mainBattle._0024bEd());
+			m_moraleProcessUI.RefreshInfo(mainBattle._0024cFd(), mainBattle._0024CFd(), mainBattle._0024dFd());
 		}
 	}
 
-	public void ChangeMoraleBar(int _1)
+	public void ChangeMoraleBar(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			if (m_moraleProcessUI != null)
 			{
-				m_moraleProcessUI.ChangeInfo(_1);
-				m_moraleProcessUI.SetActiveSafely(_1: false);
+				m_moraleProcessUI.ChangeInfo(p1);
+				m_moraleProcessUI.SetActiveSafely(p2: false);
 			}
 			return;
 		}
 		if (m_moraleProcessUI == null)
 		{
-			InitMoraleUI(_1);
+			InitMoraleUI(p1);
 		}
 		if (!(m_moraleProcessUI == null))
 		{
-			m_moraleProcessUI.ChangeInfo(_1);
+			m_moraleProcessUI.ChangeInfo(p1);
 		}
 	}
 
-	private void InitMoraleUI(int _1 = 0)
+	private void InitMoraleUI(int p1 = 0)
 	{
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
-		bool flag = mainBattle._0024dEd();
+		bool flag = mainBattle._0024fFd();
 		ConfigDataBattleSceneMoraleInfo configDataBattleSceneMoraleInfo = null;
-		configDataBattleSceneMoraleInfo = ((_1 != 0) ? ConfigDataLoader.Instance.GetConfigDataBattleSceneMoraleInfo(_1) : ConfigDataLoader.Instance.GetMoraleInitConfig(mainBattle._0024ADd()));
+		configDataBattleSceneMoraleInfo = ((p1 != 0) ? ConfigDataLoader.Instance.GetConfigDataBattleSceneMoraleInfo(p1) : ConfigDataLoader.Instance.GetMoraleInitConfig(mainBattle._0024CEd()));
 		if (flag && configDataBattleSceneMoraleInfo != null)
 		{
 			m_moraleProcessUI = BattleMoraleProcessUICtrl.Create(m_topRoot.transform);
 			if (!(m_moraleProcessUI == null))
 			{
 				m_moraleProcessUI.InitInfo(configDataBattleSceneMoraleInfo);
-				int num = mainBattle._0024aEd();
-				int num2 = mainBattle._0024AEd();
-				int num3 = mainBattle._0024bEd();
-				m_moraleProcessUI.RefreshInfo(num, num2, num3);
-				m_moraleProcessUI.SetActiveSafely(_1: false);
+				int p2 = mainBattle._0024cFd();
+				int p3 = mainBattle._0024CFd();
+				int p4 = mainBattle._0024dFd();
+				m_moraleProcessUI.RefreshInfo(p2, p3, p4);
+				m_moraleProcessUI.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -2229,23 +2246,23 @@ public class BattleUIController : UIControllerBase
 		}
 	}
 
-	private void EventOnWeatherSkillChange(BattleActorWeatherBuf _1)
+	private void EventOnWeatherSkillChange(BattleActorWeatherBuf p1)
 	{
-		UpdateWeatherSkillInternal(_1);
+		UpdateWeatherSkillInternal(p1);
 	}
 
-	private void UpdateWeatherSkillInternal(BattleActorWeatherBuf _1)
+	private void UpdateWeatherSkillInternal(BattleActorWeatherBuf p1)
 	{
 		if (IsImmediatelyReplaying)
 		{
 			return;
 		}
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_defaultBG.SetActiveSafely(_1: false);
-			if (m_currentWeatherSkillId != _1.WeatherBufLevelInfoId)
+			m_defaultBG.SetActiveSafely(p2: false);
+			if (m_currentWeatherSkillId != p1.WeatherBufLevelInfoId)
 			{
-				ConfigDataWeatherBufLevelInfo configDataWeatherBufLevelInfo = ConfigDataLoader.Instance.GetConfigDataWeatherBufLevelInfo(_1.WeatherBufLevelInfoId);
+				ConfigDataWeatherBufLevelInfo configDataWeatherBufLevelInfo = ConfigDataLoader.Instance.GetConfigDataWeatherBufLevelInfo(p1.WeatherBufLevelInfoId);
 				if (configDataWeatherBufLevelInfo != null)
 				{
 					if (!string.IsNullOrEmpty(configDataWeatherBufLevelInfo.Icon))
@@ -2264,58 +2281,58 @@ public class BattleUIController : UIControllerBase
 					}
 				}
 			}
-			if (!TeamUtility.IsFriendTeamType(_1._0024gFC()))
+			if (!TeamUtility.IsFriendTeamType(p1._0024BGC()))
 			{
-				m_weatherSkillEnemySign.SetActiveSafely(_1: true);
+				m_weatherSkillEnemySign.SetActiveSafely(p2: true);
 				m_weatherSkillIconUIState.SetToUIStateExtra("Enemy");
 			}
 			else
 			{
-				m_weatherSkillEnemySign.SetActiveSafely(_1: false);
+				m_weatherSkillEnemySign.SetActiveSafely(p2: false);
 				m_weatherSkillIconUIState.SetToUIStateExtra("Player");
 			}
-			m_weatherSkillIconGroup.SetActiveSafely(_1: true);
-			m_weatherSkillLifeTime.text = _1.ElapseTurn.ToString();
-			m_currentWeatherSkillId = _1.WeatherBufLevelInfoId;
+			m_weatherSkillIconGroup.SetActiveSafely(p2: true);
+			m_weatherSkillLifeTime.text = p1.ElapseTurn.ToString();
+			m_currentWeatherSkillId = p1.WeatherBufLevelInfoId;
 		}
 		else
 		{
-			m_defaultBG.SetActiveSafely(_1: true);
+			m_defaultBG.SetActiveSafely(p2: true);
 			m_defaultBGUIState.SetToUIStateExtra("Show");
-			m_weatherSkillIconGroup.SetActiveSafely(_1: false);
+			m_weatherSkillIconGroup.SetActiveSafely(p2: false);
 			TryDestroyWeatherSkillEffect();
 			m_currentWeatherSkillId = -1;
 		}
 	}
 
-	private void OnAutoBattleUIStateChange(ControllerId _1, bool _1)
+	private void OnAutoBattleUIStateChange(ControllerId p1, bool p2)
 	{
-		if (_1 == BattleStaticVar.hostTeamControllerId)
+		if (p1 == BattleStaticVar.hostTeamControllerId)
 		{
-			Debug.Log("OnAutoBattleUIStateChange {0}", _1);
-			IsAutoFight = _1;
-			if ((BattleStaticVar.mainBattle._0024gdd().AutoBattleType == BattleAutoPlayType.BattleAutoPlayType_Disable) & _1)
+			Debug.Log("OnAutoBattleUIStateChange {0}", p2);
+			IsAutoFight = p2;
+			if ((BattleStaticVar.mainBattle._0024ied().AutoBattleType == BattleAutoPlayType.BattleAutoPlayType_Disable) & p2)
 			{
-				Debug.LogError($"开启自动战斗错误 battleSceneId:{BattleStaticVar.mainBattle._0024ADd()}");
+				Debug.LogError($"开启自动战斗错误 battleSceneId:{BattleStaticVar.mainBattle._0024CEd()}");
 			}
 			RefreshAutoBattleBtnUI();
 		}
 		UpdateBattleSkipButtonState();
 	}
 
-	private void OnEditEnd(string _1)
+	private void OnEditEnd(string p1)
 	{
-		m_danmuInputField.text = CommonUtility.FilterEmoji(_1);
+		m_danmuInputField.text = CommonUtility.FilterEmoji(p1);
 	}
 
-	private void EventOnBattleConditionShow(Action _1)
+	private void EventOnBattleConditionShow(Action p1)
 	{
-		Action action = () =>
+		Action p2 = () =>
 		{
 			if (BattleStaticVar.battleType == BattleType.BattleType_Mountain)
 			{
-				IEnumerable<int> source = GameStaticVar.gamePlayer._0024JYD();
-				int num = (source.Any() ? source.First() : 0);
+				IEnumerable<int> source = GameStaticVar.gamePlayer._0024LZD();
+				int p3 = (source.Any() ? source.First() : 0);
 				if (m_battleSceneBuffUIController == null)
 				{
 					GameObject assetInContainer = GetAssetInContainer<GameObject>("BattleSceneBuffPrefab");
@@ -2323,14 +2340,14 @@ public class BattleUIController : UIControllerBase
 				}
 				if (m_battleSceneBuffUIController != null)
 				{
-					m_battleSceneBuffUIController.ShowBattleCondition(num, _1);
+					m_battleSceneBuffUIController.ShowBattleCondition(p3, p1);
 				}
-				else if (_1 != null)
+				else if (p1 != null)
 				{
-					_1();
+					p1();
 				}
 			}
-			else if ((BattleHelper._0024NUb() || BattleHelper._0024nUb()) && !Singleton<BattleManager>.Instance.isReportReplay)
+			else if ((BattleHelper._0024vvb() || BattleHelper._0024Uvb()) && !Singleton<BattleManager>.Instance.isReportReplay)
 			{
 				if (m_battlePourUIController == null)
 				{
@@ -2339,37 +2356,41 @@ public class BattleUIController : UIControllerBase
 				}
 				if (m_battlePourUIController != null)
 				{
-					m_battlePourUIController.ShowBattleCondition(_1);
+					m_battlePourUIController.ShowBattleCondition(p1);
 				}
-				else if (_1 != null)
+				else if (p1 != null)
 				{
-					_1();
+					p1();
 				}
 			}
-			else if (_1 != null)
+			else if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		};
-		m_battleConditionUIController.ShowBattleCondition(action);
+		m_battleConditionUIController.ShowBattleCondition(p2);
 	}
 
-	private void EventOnCampActionStarting(BattleCamp _1, bool _1, bool _1, Action _1)
+	private void EventOnCampActionStarting(BattleCamp p1, bool p2, bool p3, Action p4)
 	{
+		if (SuppliesUIController != null)
+		{
+			SuppliesUIController.RefreshTurnCost();
+		}
 		UpdateBattleRoundInfo();
 		UpdateCurBgm();
 	}
 
-	private void EventOnBattleBgmChanged(string _1)
+	private void EventOnBattleBgmChanged(string p1)
 	{
-		if (!_1.Contains(','))
+		if (!p1.Contains(','))
 		{
-			m_overrideAttackBgm = _1;
-			m_overrideDefendBgm = _1;
+			m_overrideAttackBgm = p1;
+			m_overrideDefendBgm = p1;
 		}
 		else
 		{
-			string[] array = _1.Split(',');
+			string[] array = p1.Split(',');
 			if (array.Length == 2)
 			{
 				m_overrideAttackBgm = array[0].Trim();
@@ -2377,7 +2398,7 @@ public class BattleUIController : UIControllerBase
 			}
 			else
 			{
-				Debug.LogError("播放Bgm错误 " + _1);
+				Debug.LogError("播放Bgm错误 " + p1);
 			}
 		}
 		UpdateCurBgm();
@@ -2389,21 +2410,21 @@ public class BattleUIController : UIControllerBase
 		m_overrideDefendBgm = string.Empty;
 	}
 
-	private void EventOnMoveSectionBegin(int _1)
+	private void EventOnMoveSectionBegin(int p1)
 	{
-		m_skillFunctionUIController.EnableOrDisableSkillButtons(_1: false);
+		m_skillFunctionUIController.EnableOrDisableSkillButtons(p1: false);
 	}
 
-	private void EventOnMoveSectionEnd(int _1)
+	private void EventOnMoveSectionEnd(int p1)
 	{
-		m_skillFunctionUIController.EnableOrDisableSkillButtons(_1: true);
+		m_skillFunctionUIController.EnableOrDisableSkillButtons(p1: true);
 	}
 
 	private void EventOnSettingChange()
 	{
 		if (BattleStaticVar.battleType != BattleType.BattleType_OldRegionTeam)
 		{
-			UpdateBattleSpeed(false, false);
+			UpdateBattleSpeed(p1: false);
 			SetAnimationSwitchButtonState((CombatAniMode)BattleStaticVar.CombatAniMode);
 		}
 	}
@@ -2412,7 +2433,7 @@ public class BattleUIController : UIControllerBase
 	{
 		if (Singleton<BattleSceneManager>.Instance.CurrentMapType == MapType.E_MAIN && !BattleStaticVar.isPerformanceBattle && BattleStaticVar.isInMainBattleState)
 		{
-			ShowOrHideBattleUI(_1: false);
+			ShowOrHideBattleUI(p1: false);
 		}
 	}
 
@@ -2420,7 +2441,7 @@ public class BattleUIController : UIControllerBase
 	{
 		if (Singleton<BattleSceneManager>.Instance.CurrentMapType == MapType.E_MAIN && !BattleStaticVar.isPerformanceBattle && BattleStaticVar.isInMainBattleState)
 		{
-			ShowOrHideBattleUI(_1: true);
+			ShowOrHideBattleUI(p1: true);
 		}
 	}
 
@@ -2430,80 +2451,80 @@ public class BattleUIController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024ied();
 		if (configDataBattleSceneInfo != null)
 		{
-			string text;
+			string p;
 			if (TeamUtility.IsTeamCamp(TeamUtility.GetHostTeamType(), BattleStaticVar.activeCamp))
 			{
-				text = (string.IsNullOrEmpty(m_overrideAttackBgm) ? configDataBattleSceneInfo.AttackTeamBGM : m_overrideAttackBgm);
+				p = (string.IsNullOrEmpty(m_overrideAttackBgm) ? configDataBattleSceneInfo.AttackTeamBGM : m_overrideAttackBgm);
 			}
 			else
 			{
-				text = (string.IsNullOrEmpty(m_overrideDefendBgm) ? configDataBattleSceneInfo.DefendTeamBGM : m_overrideDefendBgm);
+				p = (string.IsNullOrEmpty(m_overrideDefendBgm) ? configDataBattleSceneInfo.DefendTeamBGM : m_overrideDefendBgm);
 			}
-			AudioPlayUtility.PlayBackGroundMusic(text);
+			AudioPlayUtility.PlayBackGroundMusic(p);
 		}
 	}
 
-	private void ShowOrHideArmyRelationUI(bool _1, bool _1 = false, bool _1 = false)
+	private void ShowOrHideArmyRelationUI(bool p1, bool p2 = false, bool p3 = false)
 	{
-		if (BattleStaticVar.mainBattle._0024UwA() > 0)
+		if (BattleStaticVar.mainBattle._0024OWA() > 0)
 		{
-			m_armyRelationUIState.SetActiveSafely(_1: false);
+			m_armyRelationUIState.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_armyRelationUIState.SetToUIStateExtra(_1 ? "Show" : "Close", _1, _1);
+			m_armyRelationUIState.SetToUIStateExtra(p1 ? "Show" : "Close", p2, p3);
 		}
 	}
 
 	private void UpdateBattleRoundInfo()
 	{
-		int num = Singleton<BattleManager>.Instance.mainBattle._0024izC() + 1;
-		int num2 = Singleton<BattleManager>.Instance.mainBattle._0024Ved();
+		int num = Singleton<BattleManager>.Instance.mainBattle._0024jad() + 1;
+		int num2 = Singleton<BattleManager>.Instance.mainBattle._0024Xfd();
 		UpdateBattleSkipButtonState();
 		m_roundNumText.text = $"{num}/{num2}";
-		m_roundNumRoot.SetActiveSafely(_1: true);
+		m_roundNumRoot.SetActiveSafely(p2: true);
 	}
 
 	private void UpdateBattleSkipButtonState()
 	{
-		bool flag = Singleton<BattleManager>.Instance.mainBattle._0024izC() + 1 >= ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaSkipBattleTurnNum);
-		bool flag2 = Singleton<BattleManager>.Instance.mainBattle._0024iCd();
-		ConfigDataWayPointEventInfo configDataWayPointEventInfo = BattleHelper._0024HUb(BattleStaticVar.battleType, BattleStaticVar.battleSceneId);
+		bool flag = Singleton<BattleManager>.Instance.mainBattle._0024jad() + 1 >= ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ArenaSkipBattleTurnNum);
+		bool flag2 = Singleton<BattleManager>.Instance.mainBattle._0024kDd();
+		ConfigDataWayPointEventInfo configDataWayPointEventInfo = BattleHelper._0024pvb(BattleStaticVar.battleType, BattleStaticVar.battleSceneId);
 		bool flag3 = configDataWayPointEventInfo != null && configDataWayPointEventInfo.EventType == WayPointEventType.WayPointEventType_Fortuitous;
-		IEnumerable<int> source = BattleStaticVar.mainBattle._0024hXA();
-		IEnumerable<int> source2 = BattleStaticVar.mainBattle._0024HXA();
+		IEnumerable<int> source = BattleStaticVar.mainBattle._0024byA();
+		IEnumerable<int> source2 = BattleStaticVar.mainBattle._0024ByA();
 		bool flag4 = source.Count() == source2.Count();
 		if (flag && (flag2 || ((flag3 && IsAutoFight) & flag4)))
 		{
-			m_skipBattleButton.SetActiveSafely(_1: true);
+			m_skipBattleButton.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_skipBattleButton.SetActiveSafely(_1: false);
+			m_skipBattleButton.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void ShowOrHideActorInfo(bool _1)
+	private void ShowOrHideActorInfo(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_skillFunctionUIController.HideAllButton();
-			ShowOrHideActorInfoUI(_1: false, null, _1: true);
-			RefreshBeastBtnUI(_1: false);
-			UpdateAndShowCurrentActorDetailUI(_1: false);
-			ShowOrHideFaBaoSkillFunctionUI(false, false, false);
-			ShowOrHideCardHandUI(false, false);
+			ShowOrHideActorInfoUI(p1: false, null, p3: true);
+			RefreshBeastBtnUI(p1: false);
+			UpdateAndShowCurrentActorDetailUI(p1: false);
+			ShowOrHideFaBaoSkillFunctionUI(p1: false, p2: false, p3: false);
+			ShowOrHideCardHandUI(p1: false, p2: false);
 			ShowOrHideBossDamageNum(CurrentActiveActor == null);
-			ShowOrHideUIByBattleType(_1: false);
-			m_chatButton.SetActiveSafely(_1: false);
-			m_dangerRangeButton.SetActiveSafely(_1: false);
-			m_visionButton.SetActiveSafely(_1: false);
-			m_turnFinishButton.SetActiveSafely(_1: false);
-			m_smartFocusButton.SetActiveSafely(_1: false);
-			TryShowOrHideRemainTime(_1: false);
+			ShowOrHideUIByBattleType(p1: false);
+			m_chatButton.SetActiveSafely(p2: false);
+			m_dangerRangeButton.SetActiveSafely(p2: false);
+			m_visionButton.SetActiveSafely(p2: false);
+			m_turnFinishButton.SetActiveSafely(p2: false);
+			m_smartFocusButton.SetActiveSafely(p2: false);
+			TryShowOrHideRemainTime(p1: false);
 		}
 		else
 		{
@@ -2544,11 +2565,11 @@ public class BattleUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateAndShowCurrentActorDetailUI(bool _1 = true)
+	private void UpdateAndShowCurrentActorDetailUI(bool p1 = true)
 	{
 		if (CurrentActorIsHuansHou)
 		{
-			if (_1)
+			if (p1)
 			{
 				m_battleActorDetailUICtrl.HideActorDetailUI();
 				m_battleActorDetailDivineUICtrl.HideActorDetailUI();
@@ -2558,7 +2579,7 @@ public class BattleUIController : UIControllerBase
 		}
 		else if (CurrentActorIsSBSectOrgan)
 		{
-			if (_1)
+			if (p1)
 			{
 				m_battleActorDetailUICtrl.HideActorDetailUI();
 				m_battleActorDetailDivineUICtrl.HideActorDetailUI();
@@ -2568,7 +2589,7 @@ public class BattleUIController : UIControllerBase
 		}
 		else if (CurrentActorIsMRI)
 		{
-			if (_1)
+			if (p1)
 			{
 				m_battleActorDetailUICtrl.HideActorDetailUI();
 				m_battleActorDetailDivineUICtrl.HideActorDetailUI();
@@ -2577,7 +2598,7 @@ public class BattleUIController : UIControllerBase
 		}
 		else if (IsDivineWeaponSkillAccessible || IsSouShenMonsterWithEffect)
 		{
-			if (_1)
+			if (p1)
 			{
 				m_battleActorDetailUICtrl.HideActorDetailUI();
 				HideHuanShouDetailUI();
@@ -2588,7 +2609,7 @@ public class BattleUIController : UIControllerBase
 		}
 		else
 		{
-			if (_1)
+			if (p1)
 			{
 				m_battleActorDetailDivineUICtrl.HideActorDetailUI();
 				HideHuanShouDetailUI();
@@ -2599,13 +2620,13 @@ public class BattleUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateAndShowHuanShouDetailUI(BattleActorInfo _1)
+	private void UpdateAndShowHuanShouDetailUI(BattleActorInfo p1)
 	{
 		if (m_battleActorHuanShouDetailUICtrl == null)
 		{
 			m_battleActorHuanShouDetailUICtrl = BattleActorHuanShouDetailUIController.CreateUIController(m_bottomRoot);
 		}
-		m_battleActorHuanShouDetailUICtrl.UpdateAndShowActorDetailUI(_1);
+		m_battleActorHuanShouDetailUICtrl.UpdateAndShowActorDetailUI(p1);
 	}
 
 	private void HideHuanShouDetailUI()
@@ -2616,13 +2637,13 @@ public class BattleUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateAndShowSBSectTrapDetailUI(BattleActorInfo _1)
+	private void UpdateAndShowSBSectTrapDetailUI(BattleActorInfo p1)
 	{
 		if (m_battleActorSbSectTrapDetailUIController == null)
 		{
 			m_battleActorSbSectTrapDetailUIController = BattleActorSBSectTrapDetailUIController.CreateUIController(m_bottomRoot);
 		}
-		m_battleActorSbSectTrapDetailUIController.UpdateAndShowActorDetailUI(_1);
+		m_battleActorSbSectTrapDetailUIController.UpdateAndShowActorDetailUI(p1);
 	}
 
 	private void HideSBSectTrapDetailUI()
@@ -2633,13 +2654,13 @@ public class BattleUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateAndShowMRIDetailUI(BattleActorInfo _1)
+	private void UpdateAndShowMRIDetailUI(BattleActorInfo p1)
 	{
 		if (m_battleActorMRIDetailUICtrl == null)
 		{
 			m_battleActorMRIDetailUICtrl = BattleActorMRIDetailUICtrl.CreateUIController(m_bottomRoot);
 		}
-		m_battleActorMRIDetailUICtrl.UpdateAndShowActorDetailUI(_1);
+		m_battleActorMRIDetailUICtrl.UpdateAndShowActorDetailUI(p1);
 	}
 
 	private void HideMRIDetailUI()
@@ -2650,19 +2671,19 @@ public class BattleUIController : UIControllerBase
 		}
 	}
 
-	private void EventOnBossSkillWarning(long _1, bool _1, string _1)
+	private void EventOnBossSkillWarning(long p1, bool p2, string p3)
 	{
-		if (_1)
+		if (p2)
 		{
-			m_bossSkillWarningUIController.ShowBossSkillWarningTip(_1, _1);
+			m_bossSkillWarningUIController.ShowBossSkillWarningTip(p1, p3);
 		}
 		else
 		{
-			m_bossSkillWarningUIController.HideBossSkillWarningTip(_1);
+			m_bossSkillWarningUIController.HideBossSkillWarningTip(p1);
 		}
 	}
 
-	private void UpdateVisionButtonUIState(int _1)
+	private void UpdateVisionButtonUIState(int p1)
 	{
 		if (IsShowFightViewButton)
 		{
@@ -2679,7 +2700,7 @@ public class BattleUIController : UIControllerBase
 
 	private void InitFaBaoSkillFunctionUIController()
 	{
-		if (BattleHelper._0024XUb())
+		if (BattleHelper._0024fVb())
 		{
 			InitFaBaoSkillFunctionUIControllerInternal();
 		}
@@ -2730,16 +2751,16 @@ public class BattleUIController : UIControllerBase
 		if (m_affixInBattleUIController != null)
 		{
 			m_affixInBattleUIController.InitByCurrentBattle();
-			m_affixInBattleUIController.ShowUI(false, true);
+			m_affixInBattleUIController.ShowUI(p1: false, p2: true);
 			return;
 		}
 		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SealUIPrefab.prefab");
 		if (!(gameObject == null))
 		{
-			GameObject gameObject2 = UnityEngine.Object.Instantiate(gameObject, transform);
-			m_affixInBattleUIController = GameObjectUtility.AddControllerToGameObject<BuddhaAffixInBattleUIController>(gameObject2);
+			GameObject p = UnityEngine.Object.Instantiate(gameObject, transform);
+			m_affixInBattleUIController = GameObjectUtility.AddControllerToGameObject<BuddhaAffixInBattleUIController>(p);
 			m_affixInBattleUIController.InitByCurrentBattle();
-			m_affixInBattleUIController.ShowUI(false, true);
+			m_affixInBattleUIController.ShowUI(p1: false, p2: true);
 			m_affixInBattleUIController.m_sealButton.OnClick.AddListener(() =>
 			{
 				Singleton<BattleModeHandler>.Instance.SetUIState2Default();
@@ -2747,28 +2768,28 @@ public class BattleUIController : UIControllerBase
 		}
 	}
 
-	private void OnDanmuWriteButtonClick(UIControllerBase _1)
+	private void OnDanmuWriteButtonClick(UIControllerBase p1)
 	{
-		m_danmuInputGroup.SetActiveSafely(_1: true);
+		m_danmuInputGroup.SetActiveSafely(p2: true);
 		m_danmuInputField.text = "";
 		m_danmuInputField.ActivateInputField();
-		ShowOrHideFaBaoSkillFunctionUI(false, false, true);
+		ShowOrHideFaBaoSkillFunctionUI(p1: false);
 	}
 
-	private void OnDanmuInputFieldCloseButtonClick(UIControllerBase _1)
+	private void OnDanmuInputFieldCloseButtonClick(UIControllerBase p1)
 	{
-		m_danmuInputGroup.SetActiveSafely(_1: false);
+		m_danmuInputGroup.SetActiveSafely(p2: false);
 		m_danmuInputField.text = "";
-		ShowOrHideFaBaoSkillFunctionUI(true, false, true);
+		ShowOrHideFaBaoSkillFunctionUI(p1: true);
 	}
 
-	private void OnVisionButtonClick(UIControllerBase _1)
+	private void OnVisionButtonClick(UIControllerBase p1)
 	{
 		if (MonoSingleton<BattleSceneCameraManager>.Instance.IsBlending())
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_FightView, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_FightView, out var _))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_FightView);
 			return;
@@ -2779,7 +2800,7 @@ public class BattleUIController : UIControllerBase
 			m_cameraVisionIndex -= MaxCameraVisionIndex;
 		}
 		UpdateVisionButtonUIState(m_cameraVisionIndex);
-		RepeatedField<int> cameraVisions = Singleton<BattleManager>.Instance.mainBattle._0024gdd().CameraVisions;
+		RepeatedField<int> cameraVisions = Singleton<BattleManager>.Instance.mainBattle._0024ied().CameraVisions;
 		if (m_cameraVisionIndex >= cameraVisions.Count)
 		{
 			m_cameraVisionIndex = 0;
@@ -2787,21 +2808,21 @@ public class BattleUIController : UIControllerBase
 		MonoSingleton<BattleSceneCameraManager>.Instance.SwitchSceneMapCamera(cameraVisions.get_Item(m_cameraVisionIndex));
 	}
 
-	private void OnActorHeadButtonClick(UIControllerBase _1)
+	private void OnActorHeadButtonClick(UIControllerBase p1)
 	{
 		m_isShowActorDetailUI = true;
 		HideCurrentActorDetailInfo();
-		ShowOrHideActorInfo(_1: true);
+		ShowOrHideActorInfo(p1: true);
 	}
 
-	private void OnClickGMButton(UIControllerBase _1)
+	private void OnClickGMButton(UIControllerBase p1)
 	{
 	}
 
-	private void OnWeatherSkillButtonClick(UIControllerBase _1)
+	private void OnWeatherSkillButtonClick(UIControllerBase p1)
 	{
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		list.Add(Singleton<BattleManager>.Instance.mainBattle._0024Vdd());
+		list.Add(Singleton<BattleManager>.Instance.mainBattle._0024Xed());
 		m_facilityUIController.ShowFacilityInfo(list);
 	}
 
@@ -2809,9 +2830,9 @@ public class BattleUIController : UIControllerBase
 	{
 		if (BattleStaticVar.battleType == BattleType.BattleType_RelicBattle)
 		{
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/LingQiZhanZhanZhongPanel.prefab"), m_relicMissionDummy);
-			m_relicMissionUI = GameObjectUtility.AddControllerToGameObject<BattleRelicBattleMissionUICtrl>(gameObject);
-			m_relicMissionUI.SetActiveSafely(_1: false);
+			GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/LingQiZhanZhanZhongPanel.prefab"), m_relicMissionDummy);
+			m_relicMissionUI = GameObjectUtility.AddControllerToGameObject<BattleRelicBattleMissionUICtrl>(p);
+			m_relicMissionUI.SetActiveSafely(p2: false);
 			UpdateRelicMissionInfo();
 		}
 	}
@@ -2822,80 +2843,83 @@ public class BattleUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = GameStaticVar.gamePlayer._0024gZd();
+		int num = GameStaticVar.gamePlayer._0024iAD();
 		if (num != 0)
 		{
 			ConfigDataRelicBattleLevelInfo configDataRelicBattleLevelInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleLevelInfo(num);
 			if (configDataRelicBattleLevelInfo != null)
 			{
-				IEnumerable<int> source = Singleton<BattleManager>.Instance.mainBattle._0024GXA();
+				IEnumerable<int> source = Singleton<BattleManager>.Instance.mainBattle._0024AyA();
 				m_relicMissionText.SetTextSafely($"{source.Count()}/{configDataRelicBattleLevelInfo.BattleAchievement.Count}");
 			}
 		}
 	}
 
-	public void ShowOrHideRelicUI(bool _1)
+	public void ShowOrHideRelicUI(bool p1)
 	{
 		if (BattleStaticVar.battleType != BattleType.BattleType_RelicBattle || !(Singleton<BattleManager>.Instance.mainBattle is Battle4Relic battle4Relic))
 		{
 			return;
 		}
-		m_relicScoreGroup.SetActiveSafely(_1);
-		m_relicMissionBtn.SetActiveSafely(_1);
-		if (battle4Relic._0024bFd(out var _2, out var _3))
+		m_relicScoreGroup.SetActiveSafely(p1);
+		m_relicMissionBtn.SetActiveSafely(p1);
+		if (battle4Relic._0024dGd(out var p2, out var p3))
 		{
-			m_relicScoreTxt1.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(_2));
-			m_relicScoreTxt0.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(_3));
-			if (_1)
+			m_relicScoreTxt1.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(p2));
+			m_relicScoreTxt0.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(p3));
+			if (p1)
 			{
 				UpdateRelicMissionInfo();
 			}
 		}
 	}
 
-	public void ShowRelicMissionUI(int _1, Action _1, bool _1)
+	public void ShowRelicMissionUI(int p1, Action p2, bool p3)
 	{
 		if (!(m_relicMissionUI == null))
 		{
-			m_relicMissionUI.ShowOrHideUI(_1, _1, _1);
-			if (_1)
+			m_relicMissionUI.ShowOrHideUI(p3, p1, p2);
+			if (p3)
 			{
 				UpdateRelicMissionInfo();
 			}
 		}
 	}
 
-	public void ShowOrHideUIByBattleType(bool _1)
+	public void ShowOrHideUIByBattleType(bool p1)
 	{
 		switch (BattleStaticVar.battleType)
 		{
 		case BattleType.BattleType_RelicBattle:
-			ShowOrHideRelicUI(_1);
+			ShowOrHideRelicUI(p1);
 			break;
 		case BattleType.BattleType_CTriditionalStyle:
-			ShowOrHideCtriditionStyleUI(_1);
+			ShowOrHideCtriditionStyleUI(p1);
 			break;
 		case BattleType.BattleType_GDTribulation:
-			m_lingHangSkillUICtrl?.SetActiveSafely(_1);
+			m_lingHangSkillUICtrl?.SetActiveSafely(p1);
 			break;
 		case BattleType.BattleType_SixXuanXu:
-			_1 &= BattleUIActiveState;
-			NotifySixXuanXuUIShowOrHide(_1, _1 && m_facilityUIController.hasFacilityShow);
+			p1 &= BattleUIActiveState;
+			NotifySixXuanXuUIShowOrHide(p1, p1 && m_facilityUIController.hasFacilityShow);
+			break;
+		case BattleType.BattleType_MajorBattleField:
+			SuppliesUIController?.SetActiveSafely(p1);
 			break;
 		}
 	}
 
-	private void ShowOrHideActorInfoUI(bool _1, BattleActorInfo _1 = null, bool _1 = false)
+	private void ShowOrHideActorInfoUI(bool p1, BattleActorInfo p2 = null, bool p3 = false)
 	{
-		if (_1)
+		if (p1)
 		{
 			if (m_battleActorUIController != null)
 			{
-				m_battleActorUIController.UpdateAndShowActorBaseUI(_1);
+				m_battleActorUIController.UpdateAndShowActorBaseUI(p2);
 			}
 			if (m_battleBossUIController != null && m_hasBigBloodActor)
 			{
-				m_battleBossUIController.SetActiveSafely(_1: true);
+				m_battleBossUIController.SetActiveSafely(p2: true);
 			}
 		}
 		else
@@ -2904,19 +2928,19 @@ public class BattleUIController : UIControllerBase
 			{
 				m_battleActorUIController.HideActorBaseUI();
 			}
-			if (m_battleBossUIController != null && !_1)
+			if (m_battleBossUIController != null && !p3)
 			{
-				m_battleBossUIController.SetActiveSafely(_1: false);
+				m_battleBossUIController.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	public void PlayCtriditionalExpAni(ActionProcessGetKillExp _1, Action _1)
+	public void PlayCtriditionalExpAni(ActionProcessGetKillExp p1, Action p2)
 	{
 		if (!(m_ctriditionalStyleUICtrl == null))
 		{
-			m_ctriditionalStyleUICtrl.PlayExpAni(_1, _1);
-			m_ctriditionalStyleUICtrl.PlayScoreAni(_1);
+			m_ctriditionalStyleUICtrl.PlayExpAni(p1, p2);
+			m_ctriditionalStyleUICtrl.PlayScoreAni(p1);
 			m_ctriditionalStyleUICtrl.UpdateView();
 		}
 	}
@@ -2925,7 +2949,7 @@ public class BattleUIController : UIControllerBase
 	{
 		if (BattleStaticVar.battleType == BattleType.BattleType_CTriditionalStyle)
 		{
-			m_withdrawBtnPosState.SetToUIStateExtra("Activity", true);
+			m_withdrawBtnPosState.SetToUIStateExtra("Activity", p2: true);
 			string text = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SanGuoBattlePanel.prefab";
 			GameObject asset = AssetUtility.GetAsset<GameObject>(text);
 			if (null == asset)
@@ -2933,18 +2957,18 @@ public class BattleUIController : UIControllerBase
 				Debug.LogError("InitCTriditionalStyleUI, assetPrefab is null, path = " + text);
 				return;
 			}
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, m_commonDummy);
-			m_ctriditionalStyleUICtrl = GameObjectUtility.AddControllerToGameObject<BattleCtriditionalStyleUICtrl>(gameObject);
-			m_ctriditionalStyleUICtrl.SetActiveSafely(_1: false);
+			GameObject p = GameObjectInstanteUtil.Instantiate(asset, m_commonDummy);
+			m_ctriditionalStyleUICtrl = GameObjectUtility.AddControllerToGameObject<BattleCtriditionalStyleUICtrl>(p);
+			m_ctriditionalStyleUICtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void ShowOrHideCtriditionStyleUI(bool _1)
+	private void ShowOrHideCtriditionStyleUI(bool p1)
 	{
 		if (!(m_ctriditionalStyleUICtrl == null))
 		{
-			m_ctriditionalStyleUICtrl.SetActiveSafely(_1);
-			if (_1)
+			m_ctriditionalStyleUICtrl.SetActiveSafely(p1);
+			if (p1)
 			{
 				m_ctriditionalStyleUICtrl.UpdateView();
 			}
@@ -2955,34 +2979,34 @@ public class BattleUIController : UIControllerBase
 	{
 		if (!(m_ctriditionalStyleUICtrl == null))
 		{
-			m_ctriditionalStyleUICtrl.UpdateView(_1: true);
+			m_ctriditionalStyleUICtrl.UpdateView(p1: true);
 		}
 	}
 
-	public void UpdateEnclosureSkill(BattleActorEnclosureBuf _1)
+	public void UpdateEnclosureSkill(BattleActorEnclosureBuf p1)
 	{
-		EventOnEnclosureSkillChange(_1, _1?.EnclosureLevel ?? 0, _1?.ElapseTurn ?? 0);
+		EventOnEnclosureSkillChange(p1, p1?.EnclosureLevel ?? 0, p1?.ElapseTurn ?? 0);
 	}
 
-	private void EventOnEnclosureSkillChange(BattleActorEnclosureBuf _1, int _1, int _1)
+	private void EventOnEnclosureSkillChange(BattleActorEnclosureBuf p1, int p2, int p3)
 	{
 		if (IsImmediatelyReplaying)
 		{
 			return;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			ClearEnclosureSkill();
 			return;
 		}
-		LevelInfo levelInfo = _1.Config.LevelInfos.Find((LevelInfo levelInfo2) => levelInfo2.Level == _1);
+		LevelInfo levelInfo = p1.Config.LevelInfos.Find((LevelInfo levelInfo2) => levelInfo2.Level == p2);
 		ConfigDataEnclosureBufLevelInfo configDataEnclosureBufLevelInfo = ((levelInfo == null) ? null : ConfigDataLoader.Instance.GetConfigDataEnclosureBufLevelInfo(levelInfo.LevelConfigId));
 		if (configDataEnclosureBufLevelInfo == null)
 		{
 			ClearEnclosureSkill();
 			return;
 		}
-		if (m_currentEnclosureBuf != _1 || m_currentEnclosureLevelInfo != configDataEnclosureBufLevelInfo)
+		if (m_currentEnclosureBuf != p1 || m_currentEnclosureLevelInfo != configDataEnclosureBufLevelInfo)
 		{
 			m_enclosureSkillIcon.sprite = (string.IsNullOrEmpty(configDataEnclosureBufLevelInfo.Icon) ? null : Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataEnclosureBufLevelInfo.Icon));
 			m_enclosureSkillIcon.enabled = m_enclosureSkillIcon.sprite != null;
@@ -2992,7 +3016,8 @@ public class BattleUIController : UIControllerBase
 				GameObject resource = Singleton<LoaderManager>.Instance.GetResource<GameObject>(configDataEnclosureBufLevelInfo.UIEffectPath);
 				if (resource != null)
 				{
-					m_enclosureSkillUIEffect = GameObjectInstanteUtil.Instantiate(resource, m_enclosureEffectParent);
+					Transform screenEffectRoot = BattlePerformUITask.Instance.ScreenEffectRoot;
+					m_enclosureSkillUIEffect = GameObjectInstanteUtil.Instantiate(resource, screenEffectRoot);
 					CommonUIStateController component = m_enclosureSkillUIEffect.GetComponent<CommonUIStateController>();
 					if (component != null && component.GetUIStateDescByName("Show") != null)
 					{
@@ -3001,33 +3026,33 @@ public class BattleUIController : UIControllerBase
 				}
 			}
 		}
-		if (m_currentEnclosureBuf != null && m_currentEnclosureBuf != _1 && m_facilityUIController.ShowingEnclosure == m_currentEnclosureBuf)
+		if (m_currentEnclosureBuf != null && m_currentEnclosureBuf != p1 && m_facilityUIController.ShowingEnclosure == m_currentEnclosureBuf)
 		{
 			m_facilityUIController.HideFacilityInfo();
 		}
-		bool flag = !TeamUtility.IsFriendTeamType(_1._0024gFC());
+		bool flag = !TeamUtility.IsFriendTeamType(p1._0024BGC());
 		m_enclosureSkillEnemySign.SetActiveSafely(flag);
 		m_enclosureSkillIconUIState.SetToUIStateExtra(flag ? "Enemy" : "Player");
-		m_enclosureSkillLifeTime.text = ((_1 < 0) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_Forever) : _1.ToString());
-		m_enclosureSkillIconGroup.SetActiveSafely(_1: true);
-		m_currentEnclosureBuf = _1;
+		m_enclosureSkillLifeTime.text = ((p3 < 0) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_Forever) : p3.ToString());
+		m_enclosureSkillIconGroup.SetActiveSafely(p2: true);
+		m_currentEnclosureBuf = p1;
 		m_currentEnclosureLevelInfo = configDataEnclosureBufLevelInfo;
-		m_currentEnclosureLifeTime = _1;
-		if (m_facilityUIController.ShowingEnclosure == _1)
+		m_currentEnclosureLifeTime = p3;
+		if (m_facilityUIController.ShowingEnclosure == p1)
 		{
-			m_facilityUIController.ShowEnclosureInfo(_1, configDataEnclosureBufLevelInfo, _1);
+			m_facilityUIController.ShowEnclosureInfo(p1, configDataEnclosureBufLevelInfo, p3);
 		}
 	}
 
-	private void EventOnEnclosureSkillRetreat(BattleActorEnclosureBuf _1)
+	private void EventOnEnclosureSkillRetreat(BattleActorEnclosureBuf p1)
 	{
-		if (!IsImmediatelyReplaying && m_currentEnclosureBuf == _1)
+		if (!IsImmediatelyReplaying && m_currentEnclosureBuf == p1)
 		{
 			ClearEnclosureSkill();
 		}
 	}
 
-	private void OnEnclosureSkillButtonClick(UIControllerBase _1)
+	private void OnEnclosureSkillButtonClick(UIControllerBase p1)
 	{
 		if (m_currentEnclosureBuf != null && m_currentEnclosureLevelInfo != null)
 		{
@@ -3035,10 +3060,10 @@ public class BattleUIController : UIControllerBase
 		}
 	}
 
-	private void ClearEnclosureSkill()
+	internal void ClearEnclosureSkill()
 	{
-		m_enclosureSkillIconGroup.SetActiveSafely(_1: false);
-		m_enclosureSkillEnemySign.SetActiveSafely(_1: false);
+		m_enclosureSkillIconGroup.SetActiveSafely(p2: false);
+		m_enclosureSkillEnemySign.SetActiveSafely(p2: false);
 		m_enclosureSkillIcon.sprite = null;
 		m_enclosureSkillIcon.enabled = false;
 		m_enclosureSkillLifeTime.text = string.Empty;

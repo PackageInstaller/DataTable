@@ -95,14 +95,14 @@ public sealed class PVPLobbyGetBattleRecordAck : IMessage<PVPLobbyGetBattleRecor
 	}
 
 	[DebuggerNonUserCode]
-	public PVPLobbyGetBattleRecordAck(PVPLobbyGetBattleRecordAck _1)
+	public PVPLobbyGetBattleRecordAck(PVPLobbyGetBattleRecordAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		InstanceId_ = _1.InstanceId_;
-		Record_ = ((_1.Record_ != null) ? _1.Record_.Clone() : null);
-		ReportInfo_ = ((_1.ReportInfo_ != null) ? _1.ReportInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		InstanceId_ = p1.InstanceId_;
+		Record_ = ((p1.Record_ != null) ? p1.Record_.Clone() : null);
+		ReportInfo_ = ((p1.ReportInfo_ != null) ? p1.ReportInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class PVPLobbyGetBattleRecordAck : IMessage<PVPLobbyGetBattleRecor
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PVPLobbyGetBattleRecordAck);
+		return Equals(p1 as PVPLobbyGetBattleRecordAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PVPLobbyGetBattleRecordAck _1)
+	public bool Equals(PVPLobbyGetBattleRecordAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (!object.Equals(Record, _1.Record))
+		if (!object.Equals(Record, p1.Record))
 		{
 			return false;
 		}
-		if (!object.Equals(ReportInfo, _1.ReportInfo))
+		if (!object.Equals(ReportInfo, p1.ReportInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class PVPLobbyGetBattleRecordAck : IMessage<PVPLobbyGetBattleRecor
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteUInt64(InstanceId);
+			p1.WriteRawTag(16);
+			p1.WriteUInt64(InstanceId);
 		}
 		if (Record_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(Record);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(Record);
 		}
 		if (ReportInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(ReportInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(ReportInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,69 +237,69 @@ public sealed class PVPLobbyGetBattleRecordAck : IMessage<PVPLobbyGetBattleRecor
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PVPLobbyGetBattleRecordAck _1)
+	public void MergeFrom(PVPLobbyGetBattleRecordAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.InstanceId != 0L)
+		if (p1.InstanceId != 0L)
 		{
-			InstanceId = _1.InstanceId;
+			InstanceId = p1.InstanceId;
 		}
-		if (_1.Record_ != null)
+		if (p1.Record_ != null)
 		{
 			if (Record_ == null)
 			{
 				Record_ = new ProBattleRecord();
 			}
-			Record.MergeFrom(_1.Record);
+			Record.MergeFrom(p1.Record);
 		}
-		if (_1.ReportInfo_ != null)
+		if (p1.ReportInfo_ != null)
 		{
 			if (ReportInfo_ == null)
 			{
 				ReportInfo_ = new ProPVPLobbyBattleReportInfo();
 			}
-			ReportInfo.MergeFrom(_1.ReportInfo);
+			ReportInfo.MergeFrom(p1.ReportInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				InstanceId = _1.ReadUInt64();
+				InstanceId = p1.ReadUInt64();
 				break;
 			case 26u:
 				if (Record_ == null)
 				{
 					Record_ = new ProBattleRecord();
 				}
-				_1.ReadMessage(Record_);
+				p1.ReadMessage(Record_);
 				break;
 			case 34u:
 				if (ReportInfo_ == null)
 				{
 					ReportInfo_ = new ProPVPLobbyBattleReportInfo();
 				}
-				_1.ReadMessage(ReportInfo_);
+				p1.ReadMessage(ReportInfo_);
 				break;
 			}
 		}

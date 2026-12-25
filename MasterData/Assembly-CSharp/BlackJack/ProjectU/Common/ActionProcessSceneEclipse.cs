@@ -14,8 +14,8 @@ public class ActionProcessSceneEclipse : ActionProcess
 
 	public int m_eclipseStyle;
 
-	public ActionProcessSceneEclipse(int _1)
-		: base(_1)
+	public ActionProcessSceneEclipse(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_SceneEclipse;
 	}

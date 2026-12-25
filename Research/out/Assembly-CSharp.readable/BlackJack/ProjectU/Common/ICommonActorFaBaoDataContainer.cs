@@ -1,0 +1,5 @@
+namespace BlackJack.ProjectU.Common;
+
+public interface ICommonActorFaBaoDataContainer : ICommonActorFaBaoBasicDataContainer, ICommonActorFaBaoForgeDataContainer, ICommonActorFaBaoSoulDataContainer, ICommonActorSkillDataContainer, ICommonActorBattlePowerDataContainer
+{
+}

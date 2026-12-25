@@ -6,45 +6,45 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ISBSectHuanShouPrefabCommonInfo
 {
-	int _0024dMe();
+	int _0024sNe();
 
-	int _0024cMe();
+	int _0024rNe();
 
-	List<SBSectHuanShouCrystalInstance> _0024CMe();
+	List<SBSectHuanShouCrystalInstance> _0024RNe();
 
-	bool _0024DMe();
+	bool _0024SNe();
 
-	int _0024eMe();
+	int _0024tNe();
 
-	Fix64 _0024EMe();
+	Fix64 _0024TNe();
 
-	SkillFormType _0024fMe();
+	SkillFormType _0024uNe();
 
-	Fix64 _0024FMe();
+	Fix64 _0024UNe();
 
-	Fix64 _0024gMe();
+	Fix64 _0024vNe();
 
-	Fix64 _0024GMe();
+	Fix64 _0024VNe();
 
-	Fix64 _0024hMe();
+	Fix64 _0024wNe();
 
-	Fix64 _0024HMe();
+	Fix64 _0024WNe();
 
-	Fix64 _0024iMe();
+	Fix64 _0024xNe();
 
-	Fix64 _0024IMe();
+	Fix64 _0024XNe();
 
-	Fix64 _0024jMe();
+	Fix64 _0024yNe();
 
-	Fix64 _0024JMe();
+	Fix64 _0024YNe();
 
-	Fix64 _0024kMe();
+	Fix64 _0024zNe();
 
-	Fix64 _0024KMe();
+	Fix64 _0024ZNe();
 
-	Fix64 _0024lMe();
+	Fix64 _0024aoe();
 
-	int _0024LMe(ActorSign _1);
+	int _0024Aoe(ActorSign p1);
 
-	List<KeyValuePair<int, int>> _0024mMe();
+	List<KeyValuePair<int, int>> _0024boe();
 }

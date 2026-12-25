@@ -12,16 +12,16 @@ public class OldRegionGroupInfo : UnchartedGroupInfo
 
 	public override int id => 0;
 
-	public override string name => ConfigDataUtils._0024MGb(config.NameDescStrKey);
+	public override string name => ConfigDataUtils._0024Shb(config.NameDescStrKey);
 
 	public override bool canTeamWork => true;
 
-	public void Init(ConfigDataOldRegionCopyInfo _1)
+	public void Init(ConfigDataOldRegionCopyInfo p1)
 	{
-		config = _1;
-		if (_1 != null)
+		config = p1;
+		if (p1 != null)
 		{
-			foreach (int level in _1.LevelList)
+			foreach (int level in p1.LevelList)
 			{
 				ConfigDataOldRegionLevelInfo configDataOldRegionLevelInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionLevelInfo(level);
 				if (configDataOldRegionLevelInfo != null)
@@ -35,12 +35,12 @@ public class OldRegionGroupInfo : UnchartedGroupInfo
 		itemInfoList.Sort(UnchartedGroupItemInfo.SortByLevel);
 	}
 
-	public override void UpdateState(List<int> _1)
+	public override void UpdateState(List<int> p1)
 	{
 		isOpened = OldRegionUtils.GetOldRegionInfoByType(OldRegionCopyType.OldRegionCopyType_Team) == config;
 		foreach (UnchartedGroupItemInfo itemInfo in itemInfoList)
 		{
-			itemInfo.UpdateState(_1);
+			itemInfo.UpdateState(p1);
 		}
 	}
 }

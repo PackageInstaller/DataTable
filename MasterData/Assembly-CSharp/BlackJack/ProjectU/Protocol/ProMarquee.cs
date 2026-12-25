@@ -78,13 +78,13 @@ public sealed class ProMarquee : IMessage<ProMarquee>, IMessage, IEquatable<ProM
 	}
 
 	[DebuggerNonUserCode]
-	public ProMarquee(ProMarquee _1)
+	public ProMarquee(ProMarquee p1)
 		: this()
 	{
-		SendTime_ = _1.SendTime_;
-		Title_ = _1.Title_;
-		Content_ = _1.Content_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SendTime_ = p1.SendTime_;
+		Title_ = p1.Title_;
+		Content_ = p1.Content_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProMarquee : IMessage<ProMarquee>, IMessage, IEquatable<ProM
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProMarquee);
+		return Equals(p1 as ProMarquee);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProMarquee _1)
+	public bool Equals(ProMarquee p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SendTime != _1.SendTime)
+		if (SendTime != p1.SendTime)
 		{
 			return false;
 		}
-		if (Title != _1.Title)
+		if (Title != p1.Title)
 		{
 			return false;
 		}
-		if (Content != _1.Content)
+		if (Content != p1.Content)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProMarquee : IMessage<ProMarquee>, IMessage, IEquatable<ProM
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SendTime != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt64(SendTime);
+			p1.WriteRawTag(8);
+			p1.WriteInt64(SendTime);
 		}
 		if (Title.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(Title);
+			p1.WriteRawTag(18);
+			p1.WriteString(Title);
 		}
 		if (Content.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Content);
+			p1.WriteRawTag(26);
+			p1.WriteString(Content);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProMarquee : IMessage<ProMarquee>, IMessage, IEquatable<ProM
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProMarquee _1)
+	public void MergeFrom(ProMarquee p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SendTime != 0L)
+			if (p1.SendTime != 0L)
 			{
-				SendTime = _1.SendTime;
+				SendTime = p1.SendTime;
 			}
-			if (_1.Title.Length != 0)
+			if (p1.Title.Length != 0)
 			{
-				Title = _1.Title;
+				Title = p1.Title;
 			}
-			if (_1.Content.Length != 0)
+			if (p1.Content.Length != 0)
 			{
-				Content = _1.Content;
+				Content = p1.Content;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SendTime = _1.ReadInt64();
+				SendTime = p1.ReadInt64();
 				break;
 			case 18u:
-				Title = _1.ReadString();
+				Title = p1.ReadString();
 				break;
 			case 26u:
-				Content = _1.ReadString();
+				Content = p1.ReadString();
 				break;
 			}
 		}

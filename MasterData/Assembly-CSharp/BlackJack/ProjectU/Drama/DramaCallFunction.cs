@@ -17,9 +17,9 @@ public class DramaCallFunction : DramaBase
 		return base.ParseData();
 	}
 
-	public void SetAction(Action<Dictionary<string, object>> _1)
+	public void SetAction(Action<Dictionary<string, object>> p1)
 	{
-		mAct = _1;
+		mAct = p1;
 	}
 
 	protected override void OnStart()
@@ -31,9 +31,9 @@ public class DramaCallFunction : DramaBase
 		base.OnStart();
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		mbCheckEnd = true;
-		base.OnTick(_1);
+		base.OnTick(p1);
 	}
 }

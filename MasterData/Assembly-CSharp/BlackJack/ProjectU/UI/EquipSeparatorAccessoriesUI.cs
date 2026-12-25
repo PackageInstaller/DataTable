@@ -44,16 +44,16 @@ public class EquipSeparatorAccessoriesUI : UIControllerBase
 		m_equipmentCtrlArr[3] = InitEquipmentCtrl(m_equipItem4.gameObject);
 	}
 
-	public void RefreshUI(StaticActor _1)
+	public void RefreshUI(StaticActor p1)
 	{
-		m_staticActor = _1;
+		m_staticActor = p1;
 		try
 		{
-			if (_1 == null)
+			if (p1 == null)
 			{
 				return;
 			}
-			IEnumerable<CharacterEquipInfo> enumerable = _1._0024eLd();
+			IEnumerable<CharacterEquipInfo> enumerable = p1._0024gMd();
 			if (enumerable == null)
 			{
 				Debug.LogError("PeakArenaHeroDetailsUIController, equiptInfos is null ! ");
@@ -65,7 +65,7 @@ public class EquipSeparatorAccessoriesUI : UIControllerBase
 			{
 				if (num < m_equipmentCtrlArr.Length)
 				{
-					m_equipmentCtrlArr[num++].ShowOrnament(item, _1);
+					m_equipmentCtrlArr[num++].ShowOrnament(item, p1);
 					if (item != null && item.ScrollId > 0 && ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(item.ScrollId) != null)
 					{
 						num2++;
@@ -76,9 +76,9 @@ public class EquipSeparatorAccessoriesUI : UIControllerBase
 			}
 			for (int i = num; i < m_equipmentCtrlArr.Length; i++)
 			{
-				m_equipmentCtrlArr[i].ShowOrnament(null, _1);
+				m_equipmentCtrlArr[i].ShowOrnament(null, p1);
 			}
-			m_enchantment.SetToUIStateExtra((num2 > 0) ? "Normal" : "None", true, false);
+			m_enchantment.SetToUIStateExtra((num2 > 0) ? "Normal" : "None", p2: true, p3: false);
 		}
 		catch (Exception ex)
 		{
@@ -86,19 +86,19 @@ public class EquipSeparatorAccessoriesUI : UIControllerBase
 		}
 	}
 
-	private PeakArenaHeroDetailsEquipmentUIController InitEquipmentCtrl(GameObject _1)
+	private PeakArenaHeroDetailsEquipmentUIController InitEquipmentCtrl(GameObject p1)
 	{
-		PeakArenaHeroDetailsEquipmentUIController peakArenaHeroDetailsEquipmentUIController = GameObjectUtility.AddControllerToGameObject<PeakArenaHeroDetailsEquipmentUIController>(_1);
+		PeakArenaHeroDetailsEquipmentUIController peakArenaHeroDetailsEquipmentUIController = GameObjectUtility.AddControllerToGameObject<PeakArenaHeroDetailsEquipmentUIController>(p1);
 		peakArenaHeroDetailsEquipmentUIController.EventOnItemClick = OnEventEquipClick;
 		return peakArenaHeroDetailsEquipmentUIController;
 	}
 
-	private void OnEventEquipClick(PeakArenaHeroDetailsEquipmentUIController _1)
+	private void OnEventEquipClick(PeakArenaHeroDetailsEquipmentUIController p1)
 	{
-		CharacterEquipInfo equipInfo = _1.equipInfo;
+		CharacterEquipInfo equipInfo = p1.equipInfo;
 		if (equipInfo != null && ((equipInfo.ScrollId > 0) ? ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(equipInfo.ScrollId) : null) != null)
 		{
-			EnchantmentTipUITask.StartUITask(equipInfo, EnchantmentTipMode.TipMode, _1.gameObject);
+			EnchantmentTipUITask.StartUITask(equipInfo, EnchantmentTipMode.TipMode, p1.gameObject);
 		}
 	}
 }

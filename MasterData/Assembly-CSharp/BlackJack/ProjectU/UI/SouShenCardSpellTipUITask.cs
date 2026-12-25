@@ -4,7 +4,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SouShenCardSpellTipUITask(string _1) : UITask(typeof(SouShenCardSpellTipUITask).Name)
+public class SouShenCardSpellTipUITask(string p1) : UITask(typeof(SouShenCardSpellTipUITask).Name)
 {
 	private static string ParamKey_Param = "Param";
 
@@ -45,11 +45,11 @@ public class SouShenCardSpellTipUITask(string _1) : UITask(typeof(SouShenCardSpe
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SouShenCardSpellTipUITask StartRefinerUITask(int _1, bool _1)
+	public static SouShenCardSpellTipUITask StartRefinerUITask(int p1, bool p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(SouShenCardSpellTipUITask).Name);
-		uIIntentCustom.SetParam(ParamKey_Param, _1);
-		uIIntentCustom.SetParam(ParamKey_IsRight, _1);
+		uIIntentCustom.SetParam(ParamKey_Param, p1);
+		uIIntentCustom.SetParam(ParamKey_IsRight, p2);
 		uIIntentCustom.SetParam(ParamKey_ModeName, "Refiner");
 		SouShenCardSpellTipUITask obj = UIManager.Instance.StartUITask(uIIntentCustom) as SouShenCardSpellTipUITask;
 		if (obj == null)
@@ -59,22 +59,22 @@ public class SouShenCardSpellTipUITask(string _1) : UITask(typeof(SouShenCardSpe
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -114,22 +114,22 @@ public class SouShenCardSpellTipUITask(string _1) : UITask(typeof(SouShenCardSpe
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
 	private void OnBackButtonClick()
 	{
 		Debug.Log("SouShenCardSpellTipUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_param = uIIntentCustom.GetStructParam<int>(ParamKey_Param);
 			m_isRight = uIIntentCustom.GetStructParam<bool>(ParamKey_IsRight);

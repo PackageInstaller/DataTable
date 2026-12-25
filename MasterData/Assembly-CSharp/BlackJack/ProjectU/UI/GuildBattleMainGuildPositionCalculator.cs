@@ -45,11 +45,11 @@ public class GuildBattleMainGuildPositionCalculator
 		}
 	}
 
-	public void Init(Transform _1, Transform _1, Transform _1)
+	public void Init(Transform p1, Transform p2, Transform p3)
 	{
-		m_pveGroup = _1;
-		m_pvpGroup = _1;
-		m_pvpGroupEnd = _1;
+		m_pveGroup = p1;
+		m_pvpGroup = p2;
+		m_pvpGroupEnd = p3;
 		if (null != m_pvpGroup && m_pvpGroup.childCount > 0)
 		{
 			m_overlapIds = new List<List<int>>();
@@ -65,9 +65,9 @@ public class GuildBattleMainGuildPositionCalculator
 		m_inserctContents = new List<GuildBattleInserctContent>(3);
 	}
 
-	public void Calculate(List<int> _1, List<int> _1)
+	public void Calculate(List<int> p1, List<int> p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
@@ -75,9 +75,9 @@ public class GuildBattleMainGuildPositionCalculator
 		{
 			m_scores.get_Item(i).Reset();
 		}
-		for (int j = 0; j < _1.Count && j < m_scores.Count; j++)
+		for (int j = 0; j < p1.Count && j < m_scores.Count; j++)
 		{
-			m_scores.get_Item(j).SetScore(_1.get_Item(j), j, (_1 != null && _1.Count > j) ? _1.get_Item(j) : 0);
+			m_scores.get_Item(j).SetScore(p1.get_Item(j), j, (p2 != null && p2.Count > j) ? p2.get_Item(j) : 0);
 		}
 		m_scores.Sort((GuildBattleScoreAndPostion guildBattleScoreAndPostion2, GuildBattleScoreAndPostion guildBattleScoreAndPostion3) =>
 		{
@@ -95,7 +95,7 @@ public class GuildBattleMainGuildPositionCalculator
 		CalculatePos();
 		m_pvpResults.Clear();
 		int i2;
-		for (i2 = 0; i2 < _1.Count; i2++)
+		for (i2 = 0; i2 < p1.Count; i2++)
 		{
 			GuildBattleScoreAndPostion guildBattleScoreAndPostion = m_scores.Find((GuildBattleScoreAndPostion guildBattleScoreAndPostion2) => guildBattleScoreAndPostion2.m_initIdx == i2);
 			if (guildBattleScoreAndPostion != null)
@@ -156,9 +156,9 @@ public class GuildBattleMainGuildPositionCalculator
 		}
 	}
 
-	private void CalculateWithInsectList(List<int> _1, List<int> _1)
+	private void CalculateWithInsectList(List<int> p1, List<int> p2)
 	{
-		if (_1 == null || _1.Count < 1 || _1 == null)
+		if (p1 == null || p1.Count < 1 || p2 == null)
 		{
 			return;
 		}
@@ -166,119 +166,119 @@ public class GuildBattleMainGuildPositionCalculator
 		float battleGroupYSpace = GuildBattleMainUIUtil.GetBattleGroupYSpace();
 		int battleGroupMaxScore = GuildBattleMainUIUtil.GetBattleGroupMaxScore();
 		int battleOverlapDistance = GuildBattleMainUIUtil.GetBattleOverlapDistance();
-		List<int> list = m_overlapIds.get_Item(_1.get_Item(0));
+		List<int> list = m_overlapIds.get_Item(p1.get_Item(0));
 		GuildBattleInserctContent guildBattleInserctContent = new GuildBattleInserctContent();
-		guildBattleInserctContent.m_inserctIdxs.AddRange(_1);
-		guildBattleInserctContent.m_startFillPos = ((list.Count != _1.Count) ? 5 : 0);
+		guildBattleInserctContent.m_inserctIdxs.AddRange(p1);
+		guildBattleInserctContent.m_startFillPos = ((list.Count != p1.Count) ? 5 : 0);
 		m_inserctContents.Add(guildBattleInserctContent);
 		int num = 0;
-		_1.Clear();
+		p2.Clear();
 		for (int i = 0; i < m_inserctContents.Count; i++)
 		{
 			GuildBattleInserctContent guildBattleInserctContent2 = m_inserctContents.get_Item(i);
 			if (guildBattleInserctContent2.m_startFillPos <= 0)
 			{
-				num = _1.Count - 1;
-				_1.Clear();
+				num = p2.Count - 1;
+				p2.Clear();
 			}
 			for (int j = 0; j < guildBattleInserctContent2.m_inserctIdxs.Count; j++)
 			{
-				_1.Add(guildBattleInserctContent2.m_inserctIdxs.get_Item(j));
+				p2.Add(guildBattleInserctContent2.m_inserctIdxs.get_Item(j));
 			}
 		}
-		guildBattleInserctContent.m_startFillPos = _1.IndexOf(_1.get_Item(0));
+		guildBattleInserctContent.m_startFillPos = p2.IndexOf(p1.get_Item(0));
 		int num2 = 0;
 		int num3 = 0;
 		float num4 = 0f;
+		float p3 = 0f;
 		float num5 = 0f;
-		float num6 = 0f;
 		if (guildBattleInserctContent.m_startFillPos < 3)
 		{
-			GetYInserctInfo(_1, guildBattleInserctContent);
+			GetYInserctInfo(p1, guildBattleInserctContent);
 		}
-		for (int k = 0; k < _1.Count; k++)
+		for (int k = 0; k < p1.Count; k++)
 		{
-			num3 = _1.get_Item(k);
-			num2 = _1.IndexOf(num3);
+			num3 = p1.get_Item(k);
+			num2 = p2.IndexOf(num3);
 			m_haveHandledList.Add(num3);
 			switch (num2)
 			{
 			case 0:
 			{
 				Random.Range(-battleRandomHalf, battleRandomHalf);
-				int num8 = Random.Range(-battleRandomHalf, battleRandomHalf);
-				num6 = (guildBattleInserctContent.m_inserctWithTop ? (-guildBattleInserctContent.m_inserctTop) : (guildBattleInserctContent.m_inserctWithBottom ? guildBattleInserctContent.m_inserctBottom : 0));
-				num4 = m_scores.get_Item(num3).m_position.x + (float)((list.Count == 1) ? num8 : 0);
-				num5 = ((list.Count == 1) ? ((float)(((num3 & 1) == 0) ? 40 : (-40))) : num6);
+				int num7 = Random.Range(-battleRandomHalf, battleRandomHalf);
+				num5 = (guildBattleInserctContent.m_inserctWithTop ? (-guildBattleInserctContent.m_inserctTop) : (guildBattleInserctContent.m_inserctWithBottom ? guildBattleInserctContent.m_inserctBottom : 0));
+				num4 = m_scores.get_Item(num3).m_position.x + (float)((list.Count == 1) ? num7 : 0);
+				p3 = ((list.Count == 1) ? ((float)(((num3 & 1) == 0) ? 40 : (-40))) : num5);
 				break;
 			}
 			case 1:
-				num6 = m_scores.get_Item(_1.get_Item(0)).m_position.y;
+				num5 = m_scores.get_Item(p2.get_Item(0)).m_position.y;
 				num4 = m_scores.get_Item(num3).m_position.x;
-				num5 = battleGroupYSpace + num6;
+				p3 = battleGroupYSpace + num5;
 				break;
 			case 2:
-				num6 = ((_1.Count <= 2) ? ((float)(guildBattleInserctContent.m_inserctWithBottom ? guildBattleInserctContent.m_inserctBottom : 0)) : m_scores.get_Item(_1.get_Item(0)).m_position.y);
+				num5 = ((p1.Count <= 2) ? ((float)(guildBattleInserctContent.m_inserctWithBottom ? guildBattleInserctContent.m_inserctBottom : 0)) : m_scores.get_Item(p2.get_Item(0)).m_position.y);
 				num4 = m_scores.get_Item(num3).m_position.x;
-				num5 = 0f - battleGroupYSpace + num6;
+				p3 = 0f - battleGroupYSpace + num5;
 				break;
 			case 3:
 			{
-				int num9 = _1.get_Item(1);
-				if (m_scores.get_Item(num9).m_score == battleGroupMaxScore)
+				int num8 = p2.get_Item(1);
+				if (m_scores.get_Item(num8).m_score == battleGroupMaxScore)
 				{
-					num9 = 0;
+					num8 = 0;
 				}
-				bool flag2 = m_scores.get_Item(num9).m_score < m_scores.get_Item(num3).m_score + battleOverlapDistance;
-				num5 = ((flag2 && num9 != 0) ? (m_scores.get_Item(num9).m_position.y - battleGroupYSpace / 2f) : (battleGroupYSpace / 2f));
-				num4 = (flag2 ? (m_scores.get_Item(num9).m_position.x - guildRectSize.x) : m_scores.get_Item(num3).m_position.x);
+				bool flag2 = m_scores.get_Item(num8).m_score < m_scores.get_Item(num3).m_score + battleOverlapDistance;
+				p3 = ((flag2 && num8 != 0) ? (m_scores.get_Item(num8).m_position.y - battleGroupYSpace / 2f) : (battleGroupYSpace / 2f));
+				num4 = (flag2 ? (m_scores.get_Item(num8).m_position.x - guildRectSize.x) : m_scores.get_Item(num3).m_position.x);
 				break;
 			}
 			case 4:
 			{
-				int num7 = _1.get_Item(2);
-				if (m_scores.get_Item(num7).m_score == battleGroupMaxScore)
+				int num6 = p2.get_Item(2);
+				if (m_scores.get_Item(num6).m_score == battleGroupMaxScore)
 				{
-					num7 = 0;
+					num6 = 0;
 				}
-				bool flag = m_scores.get_Item(num7).m_score < m_scores.get_Item(num3).m_score + battleOverlapDistance;
-				num5 = ((flag && num7 != 0) ? (m_scores.get_Item(num7).m_position.y + battleGroupYSpace / 2f) : ((0f - battleGroupYSpace) / 2f));
-				num4 = (flag ? (m_scores.get_Item(num7).m_position.x - guildRectSize.x) : m_scores.get_Item(num3).m_position.x);
+				bool flag = m_scores.get_Item(num6).m_score < m_scores.get_Item(num3).m_score + battleOverlapDistance;
+				p3 = ((flag && num6 != 0) ? (m_scores.get_Item(num6).m_position.y + battleGroupYSpace / 2f) : ((0f - battleGroupYSpace) / 2f));
+				num4 = (flag ? (m_scores.get_Item(num6).m_position.x - guildRectSize.x) : m_scores.get_Item(num3).m_position.x);
 				break;
 			}
 			}
 			num4 = ((num > 2) ? (num4 - guildRectSize.x) : num4);
-			UpdatePosition(num3, num4, num5);
+			UpdatePosition(num3, num4, p3);
 		}
 	}
 
-	private void UpdatePosition(int _1, float _1, float _1)
+	private void UpdatePosition(int p1, float p2, float p3)
 	{
-		if (_1 >= 0 && _1 < m_scores.Count)
+		if (p1 >= 0 && p1 < m_scores.Count)
 		{
 			int battleGroupMaxScore = GuildBattleMainUIUtil.GetBattleGroupMaxScore();
-			if (m_scores.get_Item(_1).m_score == battleGroupMaxScore && _1 < m_pvpGroupEnd.childCount)
+			if (m_scores.get_Item(p1).m_score == battleGroupMaxScore && p1 < m_pvpGroupEnd.childCount)
 			{
-				m_scores.get_Item(_1).m_position = m_pvpGroupEnd.GetChild(_1).GetComponent<RectTransform>().anchoredPosition;
+				m_scores.get_Item(p1).m_position = m_pvpGroupEnd.GetChild(p1).GetComponent<RectTransform>().anchoredPosition;
 			}
 			else
 			{
-				m_scores.get_Item(_1).m_position = new Vector2(_1, _1);
+				m_scores.get_Item(p1).m_position = new Vector2(p2, p3);
 			}
 		}
 	}
 
-	private void GetYInserctInfo(List<int> _1, GuildBattleInserctContent _1)
+	private void GetYInserctInfo(List<int> p1, GuildBattleInserctContent p2)
 	{
-		if (_1 == null || _1 == null || _1.Count < 1)
+		if (p1 == null || p2 == null || p1.Count < 1)
 		{
 			return;
 		}
-		int index = _1.get_Item(0);
+		int index = p1.get_Item(0);
 		Vector2 vector = new Vector2(m_scores.get_Item(index).m_position.x, 0f);
 		float battlePosxPerScore = GuildBattleMainUIUtil.GetBattlePosxPerScore();
-		int num = ((_1 != null && _1.Count > 0) ? (_1.Count - 1) : (-1));
-		float num2 = (float)((num >= 0) ? (m_scores.get_Item(index).m_score - m_scores.get_Item(_1.get_Item(num)).m_score) : 0) * battlePosxPerScore;
+		int num = ((p1 != null && p1.Count > 0) ? (p1.Count - 1) : (-1));
+		float num2 = (float)((num >= 0) ? (m_scores.get_Item(index).m_score - m_scores.get_Item(p1.get_Item(num)).m_score) : 0) * battlePosxPerScore;
 		float num3 = GuildBattleMainUIUtil.GetBattleGroupYSpace() + guildRectSize.y / 2f;
 		float num4 = vector.x - num2 - guildRectSize.x / 2f;
 		float num5 = vector.x + guildRectSize.x / 2f;
@@ -294,13 +294,13 @@ public class GuildBattleMainGuildPositionCalculator
 			{
 				if (vector.y + num3 > num10 && vector.y + num3 < num9)
 				{
-					_1.m_inserctWithTop = true;
-					_1.m_inserctTop = (int)(vector.y + num3 - num10 + 1f);
+					p2.m_inserctWithTop = true;
+					p2.m_inserctTop = (int)(vector.y + num3 - num10 + 1f);
 				}
 				if (vector.y - num3 < num9 && vector.y - num3 > num10)
 				{
-					_1.m_inserctWithBottom = true;
-					_1.m_inserctBottom = (int)(num9 - (vector.y - num3) + 1f);
+					p2.m_inserctWithBottom = true;
+					p2.m_inserctBottom = (int)(num9 - (vector.y - num3) + 1f);
 				}
 			}
 		}

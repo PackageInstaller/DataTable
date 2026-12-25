@@ -18,25 +18,25 @@ public class OPATPanelWatchUIController : OPATPanelBaseUIController
 
 	public Transform m_rewardItemGroup;
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		if (_1 != null)
+		base.UpdateInfo(p1);
+		if (p1 != null)
 		{
-			ActivityParam activityParam = _1._0024QIe().OperationalActivityParms.get_Item(0);
-			OperateActivityUIUtil.SetItemGroup(m_rewardItemGroup, _1, _1._0024QIe().OperationalActivityParms.get_Item(0));
-			bool flag = OperateActivityUIUtil.CanMissionGetReward(_1, activityParam);
-			string text;
-			if (OperateActivityUIUtil.GetMissionStatus(_1, activityParam) == OperationalActivityMissionStatus.GetReward)
+			ActivityParam p2 = p1._0024Fke().OperationalActivityParms.get_Item(0);
+			OperateActivityUIUtil.SetItemGroup(m_rewardItemGroup, p1, p1._0024Fke().OperationalActivityParms.get_Item(0));
+			bool flag = OperateActivityUIUtil.CanMissionGetReward(p1, p2);
+			string p3;
+			if (OperateActivityUIUtil.GetMissionStatus(p1, p2) == OperationalActivityMissionStatus.GetReward)
 			{
-				text = "Got";
+				p3 = "Got";
 			}
 			else
 			{
-				text = (flag ? "Normal" : "Grey");
+				p3 = (flag ? "Normal" : "Grey");
 			}
 			m_getBtn.GetComponent<Button>().interactable = flag;
-			m_getBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(text);
+			m_getBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra(p3);
 		}
 	}
 
@@ -62,7 +62,7 @@ public class OPATPanelWatchUIController : OPATPanelBaseUIController
 	{
 		if (m_onPanelItemClickCb != null)
 		{
-			m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024QIe().OperationalActivityParms.get_Item(0));
+			m_onPanelItemClickCb(ActivityInfo, ActivityInfo._0024Fke().OperationalActivityParms.get_Item(0));
 		}
 	}
 }

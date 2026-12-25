@@ -121,7 +121,7 @@ public sealed class ConfigDataXiyouChooseEventInfo : IMessage<ConfigDataXiyouCho
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -136,7 +136,7 @@ public sealed class ConfigDataXiyouChooseEventInfo : IMessage<ConfigDataXiyouCho
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouChooseEventInfo()
@@ -144,17 +144,17 @@ public sealed class ConfigDataXiyouChooseEventInfo : IMessage<ConfigDataXiyouCho
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXiyouChooseEventInfo(ConfigDataXiyouChooseEventInfo _1)
+	public ConfigDataXiyouChooseEventInfo(ConfigDataXiyouChooseEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		XiyouEffectList_ = _1.XiyouEffectList_.Clone();
-		Background_ = _1.Background_;
-		BgPosX_ = _1.BgPosX_;
-		BgPosY_ = _1.BgPosY_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		XiyouEffectList_ = p1.XiyouEffectList_.Clone();
+		Background_ = p1.Background_;
+		BgPosX_ = p1.BgPosX_;
+		BgPosY_ = p1.BgPosY_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,51 +164,51 @@ public sealed class ConfigDataXiyouChooseEventInfo : IMessage<ConfigDataXiyouCho
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXiyouChooseEventInfo);
+		return Equals(p1 as ConfigDataXiyouChooseEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXiyouChooseEventInfo _1)
+	public bool Equals(ConfigDataXiyouChooseEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!XiyouEffectList_.Equals(_1.XiyouEffectList_))
+		if (!XiyouEffectList_.Equals(p1.XiyouEffectList_))
 		{
 			return false;
 		}
-		if (Background != _1.Background)
+		if (Background != p1.Background)
 		{
 			return false;
 		}
-		if (BgPosX != _1.BgPosX)
+		if (BgPosX != p1.BgPosX)
 		{
 			return false;
 		}
-		if (BgPosY != _1.BgPosY)
+		if (BgPosY != p1.BgPosY)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -254,42 +254,42 @@ public sealed class ConfigDataXiyouChooseEventInfo : IMessage<ConfigDataXiyouCho
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		XiyouEffectList_.WriteTo(_1, _repeated_XiyouEffectList_codec);
+		XiyouEffectList_.WriteTo(p1, _repeated_XiyouEffectList_codec);
 		if (Background.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Background);
+			p1.WriteRawTag(34);
+			p1.WriteString(Background);
 		}
 		if (BgPosX != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(BgPosX);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(BgPosX);
 		}
 		if (BgPosY != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BgPosY);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BgPosY);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -330,20 +330,20 @@ public sealed class ConfigDataXiyouChooseEventInfo : IMessage<ConfigDataXiyouCho
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXiyouChooseEventInfo _1)
+	public void MergeFrom(ConfigDataXiyouChooseEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (XiyouEffectList_ == CommonFields.DefaultInts)
 		{
 			XiyouEffectList_ = CommonFields.TempInts;
-			XiyouEffectList_.Add(_1.XiyouEffectList_);
+			XiyouEffectList_.Add(p1.XiyouEffectList_);
 			if (XiyouEffectList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -355,51 +355,51 @@ public sealed class ConfigDataXiyouChooseEventInfo : IMessage<ConfigDataXiyouCho
 		}
 		else
 		{
-			XiyouEffectList_.Add(_1.XiyouEffectList_);
+			XiyouEffectList_.Add(p1.XiyouEffectList_);
 		}
-		if (_1.Background.Length != 0)
+		if (p1.Background.Length != 0)
 		{
-			Background = _1.Background;
+			Background = p1.Background;
 		}
-		if (_1.BgPosX != 0)
+		if (p1.BgPosX != 0)
 		{
-			BgPosX = _1.BgPosX;
+			BgPosX = p1.BgPosX;
 		}
-		if (_1.BgPosY != 0)
+		if (p1.BgPosY != 0)
 		{
-			BgPosY = _1.BgPosY;
+			BgPosY = p1.BgPosY;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (XiyouEffectList_ == CommonFields.DefaultInts)
 				{
 					XiyouEffectList_ = CommonFields.TempInts;
-					XiyouEffectList_.AddEntriesFrom(_1, _repeated_XiyouEffectList_codec);
+					XiyouEffectList_.AddEntriesFrom(p1, _repeated_XiyouEffectList_codec);
 					if (XiyouEffectList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -411,23 +411,23 @@ public sealed class ConfigDataXiyouChooseEventInfo : IMessage<ConfigDataXiyouCho
 				}
 				else
 				{
-					XiyouEffectList_.AddEntriesFrom(_1, _repeated_XiyouEffectList_codec);
+					XiyouEffectList_.AddEntriesFrom(p1, _repeated_XiyouEffectList_codec);
 				}
 				break;
 			case 34u:
-				Background = string.Intern(_1.ReadString());
+				Background = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				BgPosX = _1.ReadInt32();
+				BgPosX = p1.ReadInt32();
 				break;
 			case 48u:
-				BgPosY = _1.ReadInt32();
+				BgPosY = p1.ReadInt32();
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

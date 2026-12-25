@@ -9,8 +9,8 @@ public class FixedCamera : ManualCamera
 {
 	private CameraConditionShake m_cameraShake;
 
-	public FixedCamera(GameObject _1)
-		: base(_1)
+	public FixedCamera(GameObject p1)
+		: base(p1)
 	{
 	}
 
@@ -29,9 +29,9 @@ public class FixedCamera : ManualCamera
 		m_cameraShake = m_root.GetComponent<CameraConditionShake>();
 	}
 
-	public override void Tick(float _1)
+	public override void Tick(float p1)
 	{
-		UpdateTouch(_1);
+		UpdateTouch(p1);
 		if (MainCamera != null)
 		{
 			AudioPlayUtility.Set3DListener(MainCamera.transform.position, MainCamera.transform.rotation);
@@ -40,12 +40,12 @@ public class FixedCamera : ManualCamera
 
 	public override void Enable()
 	{
-		m_root.SetActiveSafely(_1: true);
+		m_root.SetActiveSafely(p2: true);
 	}
 
 	public override void Disable()
 	{
-		m_root.SetActiveSafely(_1: false);
+		m_root.SetActiveSafely(p2: false);
 	}
 
 	public override void UpdateCameraNoise()

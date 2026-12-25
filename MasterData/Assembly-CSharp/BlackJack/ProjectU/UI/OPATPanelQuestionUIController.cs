@@ -9,26 +9,26 @@ public class OPATPanelQuestionUIController : OPATPanelBaseUIController
 {
 	public Transform[] m_questionItems;
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		if (_1 == null)
+		base.UpdateInfo(p1);
+		if (p1 == null)
 		{
 			return;
 		}
-		RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
+		RepeatedField<ActivityParam> operationalActivityParms = p1._0024Fke().OperationalActivityParms;
 		for (int i = 0; i < m_questionItems.Length; i++)
 		{
 			ActivityParam activityParam = ((i < operationalActivityParms.Count) ? operationalActivityParms.get_Item(i) : null);
 			OPATItemQuestionUIController component = m_questionItems[i].GetComponent<OPATItemQuestionUIController>();
 			if (activityParam != null)
 			{
-				component.SetActiveSafely(_1: true);
-				component.SetInfo(_1, activityParam, m_onPanelItemClickCb);
+				component.SetActiveSafely(p2: true);
+				component.SetInfo(p1, activityParam, m_onPanelItemClickCb);
 			}
 			else
 			{
-				component.SetActiveSafely(_1: false);
+				component.SetActiveSafely(p2: false);
 			}
 		}
 	}

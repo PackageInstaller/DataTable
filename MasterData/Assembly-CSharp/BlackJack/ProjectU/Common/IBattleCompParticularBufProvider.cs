@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompParticularBufProvider : IBattleCompBase
 {
-	List<IBufProvider> _0024qFd(BattleActorChar _1);
+	List<IBufProvider> _0024sGd(BattleActorChar p1);
 
-	void _0024QFd(BattleTeamType _1, ParticularBufInfo _1);
+	void _0024SGd(BattleTeamType p1, ParticularBufInfo p2);
 
-	void _0024rFd(BattleTeamType _1, int _1, int _1, BufSrcType _1);
+	void _0024tGd(BattleTeamType p1, int p2, int p3, BufSrcType p4);
 }

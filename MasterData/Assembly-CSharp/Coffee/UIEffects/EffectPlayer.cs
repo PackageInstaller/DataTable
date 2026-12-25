@@ -35,7 +35,7 @@ public class EffectPlayer
 
 	private Action<float> _callback;
 
-	public void OnEnable(Action<float> _1 = null)
+	public void OnEnable(Action<float> p1 = null)
 	{
 		if (s_UpdateActions == null)
 		{
@@ -58,7 +58,7 @@ public class EffectPlayer
 		{
 			_time = 0f;
 		}
-		_callback = _1;
+		_callback = p1;
 	}
 
 	public void OnDisable()
@@ -67,22 +67,22 @@ public class EffectPlayer
 		s_UpdateActions.Remove(OnWillRenderCanvases);
 	}
 
-	public void Play(bool _1, Action<float> _1 = null)
+	public void Play(bool p1, Action<float> p2 = null)
 	{
-		if (_1)
+		if (p1)
 		{
 			_time = 0f;
 		}
 		play = true;
-		if (_1 != null)
+		if (p2 != null)
 		{
-			_callback = _1;
+			_callback = p2;
 		}
 	}
 
-	public void Stop(bool _1)
+	public void Stop(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			_time = 0f;
 			if (_callback != null)

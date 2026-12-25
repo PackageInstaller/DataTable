@@ -15,15 +15,15 @@ public class DataSection
 
 	public ushort PersistentVersion => m_persistentVersion;
 
-	public virtual void InitWithPersistentVersion(ushort _1)
+	public virtual void InitWithPersistentVersion(ushort p1)
 	{
-		m_persistentVersion = _1;
+		m_persistentVersion = p1;
 		m_version = m_persistentVersion;
 	}
 
-	public void SetVersion(ushort _1)
+	public void SetVersion(ushort p1)
 	{
-		m_version = _1;
+		m_version = p1;
 	}
 
 	public void SetDirty()
@@ -47,7 +47,7 @@ public class DataSection
 	}
 
 	[OnDeserialized]
-	private void OnDeserialized(StreamingContext _1)
+	private void OnDeserialized(StreamingContext p1)
 	{
 		InitWithPersistentVersion(m_persistentVersion);
 	}

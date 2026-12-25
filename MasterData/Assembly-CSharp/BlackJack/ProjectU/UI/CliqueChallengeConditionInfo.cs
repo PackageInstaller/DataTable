@@ -32,19 +32,19 @@ public abstract class CliqueChallengeConditionInfo
 	{
 	}
 
-	protected virtual void OnAnalyzeParams(DelegateAcceptCondInfo _1)
+	protected virtual void OnAnalyzeParams(DelegateAcceptCondInfo p1)
 	{
 	}
 
-	protected void AddParamInfo(ECliqueConditionParamType _1)
+	protected void AddParamInfo(ECliqueConditionParamType p1)
 	{
-		CliqueChallengeCondParamInfo conditionParamInfo = CliqueChallengeUIUtility.GetConditionParamInfo(_1);
+		CliqueChallengeCondParamInfo conditionParamInfo = CliqueChallengeUIUtility.GetConditionParamInfo(p1);
 		m_paramInfoList.Add(conditionParamInfo);
 	}
 
-	protected void AddParam(int _1)
+	protected void AddParam(int p1)
 	{
-		m_paramList.Add(_1);
+		m_paramList.Add(p1);
 	}
 
 	protected void ClearParams()
@@ -52,49 +52,49 @@ public abstract class CliqueChallengeConditionInfo
 		m_paramList.Clear();
 	}
 
-	protected int GetParam(int _1)
+	protected int GetParam(int p1)
 	{
-		if (m_paramList != null && _1 >= 0 && _1 < m_paramList.Count)
+		if (m_paramList != null && p1 >= 0 && p1 < m_paramList.Count)
 		{
-			return m_paramList.get_Item(_1);
+			return m_paramList.get_Item(p1);
 		}
 		return 0;
 	}
 
-	public abstract int GetCount(IStaticActor _1);
+	public abstract int GetCount(IStaticActor p1);
 
-	public abstract bool CheckCountComplete(int _1, int _1);
+	public abstract bool CheckCountComplete(int p1, int p2);
 
-	public string GetProgressStr(DelegateAcceptCondInfo _1, int _1)
+	public string GetProgressStr(DelegateAcceptCondInfo p1, int p2)
 	{
-		return GetStr(_1, _1: true, _1);
+		return GetStr(p1, p2: true, p2);
 	}
 
-	public string GetTargetStr(DelegateAcceptCondInfo _1)
+	public string GetTargetStr(DelegateAcceptCondInfo p1)
 	{
-		return GetStr(_1, _1: false, 0);
+		return GetStr(p1, p2: false, 0);
 	}
 
-	public void AnalyzeParams(DelegateAcceptCondInfo _1)
-	{
-		ClearParams();
-		OnAnalyzeParams(_1);
-	}
-
-	public void AnalyzeParams(int _1, int _1)
+	public void AnalyzeParams(DelegateAcceptCondInfo p1)
 	{
 		ClearParams();
-		AddParam(_1);
-		AddParam(_1);
+		OnAnalyzeParams(p1);
 	}
 
-	public string GetTargetStr(int _1)
+	public void AnalyzeParams(int p1, int p2)
+	{
+		ClearParams();
+		AddParam(p1);
+		AddParam(p2);
+	}
+
+	public string GetTargetStr(int p1)
 	{
 		try
 		{
 			string descFormat = m_descFormat;
 			object[] array = new object[m_paramInfoList.Count + 1];
-			array[m_paramInfoList.Count] = _1.ToString();
+			array[m_paramInfoList.Count] = p1.ToString();
 			for (int i = 0; i < m_paramInfoList.Count; i++)
 			{
 				CliqueChallengeCondParamInfo cliqueChallengeCondParamInfo = m_paramInfoList.get_Item(i);
@@ -108,14 +108,14 @@ public abstract class CliqueChallengeConditionInfo
 		return string.Empty;
 	}
 
-	public string GetProgressStr(int _1, int _1)
+	public string GetProgressStr(int p1, int p2)
 	{
 		try
 		{
 			string progressFormat = m_progressFormat;
 			object[] array = new object[m_paramInfoList.Count + 2];
-			array[m_paramInfoList.Count] = _1.ToString();
-			array[m_paramInfoList.Count + 1] = _1.ToString();
+			array[m_paramInfoList.Count] = p1.ToString();
+			array[m_paramInfoList.Count + 1] = p2.ToString();
 			for (int i = 0; i < m_paramInfoList.Count; i++)
 			{
 				CliqueChallengeCondParamInfo cliqueChallengeCondParamInfo = m_paramInfoList.get_Item(i);
@@ -129,30 +129,30 @@ public abstract class CliqueChallengeConditionInfo
 		return string.Empty;
 	}
 
-	public virtual int GetMaxCount(DelegateAcceptCondInfo _1)
+	public virtual int GetMaxCount(DelegateAcceptCondInfo p1)
 	{
-		return _1.Count;
+		return p1.Count;
 	}
 
-	private string GetStr(DelegateAcceptCondInfo _1, bool _1, int _1)
+	private string GetStr(DelegateAcceptCondInfo p1, bool p2, int p3)
 	{
-		AnalyzeParams(_1);
+		AnalyzeParams(p1);
 		try
 		{
 			string format;
 			object[] array;
-			if (_1)
+			if (p2)
 			{
 				format = m_progressFormat;
 				array = new object[m_paramInfoList.Count + 2];
-				array[m_paramInfoList.Count] = _1.ToString();
-				array[m_paramInfoList.Count + 1] = GetMaxCount(_1).ToString();
+				array[m_paramInfoList.Count] = p3.ToString();
+				array[m_paramInfoList.Count + 1] = GetMaxCount(p1).ToString();
 			}
 			else
 			{
 				format = m_descFormat;
 				array = new object[m_paramInfoList.Count + 1];
-				array[m_paramInfoList.Count] = GetMaxCount(_1).ToString();
+				array[m_paramInfoList.Count] = GetMaxCount(p1).ToString();
 			}
 			for (int i = 0; i < m_paramInfoList.Count; i++)
 			{

@@ -6,25 +6,25 @@ public class ActorBufRemoveTrigerCD4BufByBufId : ActorBufTriggerable
 {
 	protected int Mode => m_confInfo.FuncParams.get_Item(2);
 
-	public ActorBufRemoveTrigerCD4BufByBufId(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufRemoveTrigerCD4BufByBufId(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override bool _0024rkC()
+	public override bool _0024OlC()
 	{
-		if (!base._0024rkC())
+		if (!base._0024OlC())
 		{
 			return false;
 		}
-		int num = _0024Mr();
+		int num = _0024Nr();
 		if (num == 0)
 		{
 			return false;
 		}
-		foreach (ActorBufBase item in m_owner._0024PgC())
+		foreach (ActorBufBase item in m_owner._0024LhC())
 		{
-			if (_0024nr() != item._0024wK())
+			if (_0024or() != item._0024wK())
 			{
 				continue;
 			}
@@ -57,9 +57,9 @@ public class ActorBufRemoveTrigerCD4BufByBufId : ActorBufTriggerable
 		return false;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		foreach (ActorBufBase item in m_owner._0024PgC())
+		foreach (ActorBufBase item in m_owner._0024LhC())
 		{
 			if (Mode == 0)
 			{
@@ -72,20 +72,20 @@ public class ActorBufRemoveTrigerCD4BufByBufId : ActorBufTriggerable
 			{
 				continue;
 			}
-			if (_0024nr() == item._0024wK())
+			if (_0024or() == item._0024wK())
 			{
-				item._0024ll(_0024Mr());
+				item._0024ll(_0024Nr());
 				break;
 			}
 		}
 	}
 
-	protected int _0024Mr()
+	protected int _0024Nr()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024nr()
+	protected int _0024or()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

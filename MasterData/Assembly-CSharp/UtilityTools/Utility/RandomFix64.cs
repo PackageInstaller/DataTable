@@ -24,15 +24,15 @@ public class RandomFix64
 		SetSeed(Fix64.Zero);
 	}
 
-	public RandomFix64(Fix64 _1)
+	public RandomFix64(Fix64 p1)
 	{
-		SetSeed(_1);
+		SetSeed(p1);
 	}
 
-	public void SetSeed(Fix64 _1)
+	public void SetSeed(Fix64 p1)
 	{
-		m_seed = _1;
-		int num = (int)(long)((_1 == Fix64.MinValue) ? Fix64.MaxValue : Fix64.Abs(_1));
+		m_seed = p1;
+		int num = (int)(long)((p1 == Fix64.MinValue) ? Fix64.MaxValue : Fix64.Abs(p1));
 		int num2 = 161803398 - num;
 		SeedArray[55] = num2;
 		int num3 = 1;
@@ -105,32 +105,32 @@ public class RandomFix64
 		return (int)(long)Next();
 	}
 
-	public Fix64 Next(Fix64 _1, Fix64 _1)
+	public Fix64 Next(Fix64 p1, Fix64 p2)
 	{
-		if (_1 > _1)
+		if (p1 > p2)
 		{
 			throw new ArgumentOutOfRangeException("minValue");
 		}
-		Fix64 fix = _1 - _1;
+		Fix64 fix = p2 - p1;
 		if (fix > (Fix64)2147483647L)
 		{
 			fix = (Fix64)2147483647L;
 		}
-		return Sample() * fix + _1;
+		return Sample() * fix + p1;
 	}
 
-	public int Next(int _1, int _1)
+	public int Next(int p1, int p2)
 	{
-		return (int)(long)Next((Fix64)_1, (Fix64)_1);
+		return (int)(long)Next((Fix64)p1, (Fix64)p2);
 	}
 
-	public Fix64 Next(Fix64 _1)
+	public Fix64 Next(Fix64 p1)
 	{
-		if (_1 < Fix64.Zero)
+		if (p1 < Fix64.Zero)
 		{
 			throw new ArgumentOutOfRangeException("maxValue");
 		}
-		return Sample() * _1;
+		return Sample() * p1;
 	}
 
 	public Fix64 GetLastResult()
@@ -138,13 +138,13 @@ public class RandomFix64
 		return m_lastResult;
 	}
 
-	public int Next(int _1)
+	public int Next(int p1)
 	{
-		if ((Fix64)_1 < Fix64.Zero)
+		if ((Fix64)p1 < Fix64.Zero)
 		{
 			throw new ArgumentOutOfRangeException("maxValue");
 		}
-		return (int)(long)(Sample() * (Fix64)_1);
+		return (int)(long)(Sample() * (Fix64)p1);
 	}
 
 	public override string ToString()

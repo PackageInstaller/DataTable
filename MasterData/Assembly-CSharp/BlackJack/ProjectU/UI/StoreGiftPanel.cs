@@ -16,6 +16,26 @@ namespace BlackJack.ProjectU.UI;
 
 public class StoreGiftPanel : StoreNormalPanel<StoreGiftWareItem, GiftWareItemData>, IStore
 {
+	private UIItemList<StoreGiftWareItem> m_normalItemList;
+
+	private UIItemList<ShevlesUI> m_normalShelvesList;
+
+	private UIItemList<StoreGiftWareItem> m_everyDayItemList = new UIItemList<StoreGiftWareItem>();
+
+	private UIItemList<ShevlesUI> m_everyDayShelvesList = new UIItemList<ShevlesUI>();
+
+	[AutoBind("./ItemListScrollViewEveryDay", AutoBindAttribute.InitState.NotInit, true)]
+	private ScrollRect m_everyDayScrollrc;
+
+	[AutoBind("./ItemListScrollViewEveryDay/Viewport/Content/ItemGroup", AutoBindAttribute.InitState.NotInit, true)]
+	private GameObject m_everyDayItemRoot;
+
+	[AutoBind("./ItemListScrollViewEveryDay/Viewport/Content/LineGroup", AutoBindAttribute.InitState.NotInit, true)]
+	private GameObject m_everyDayShelvesRoot;
+
+	[AutoBind("./ItemListScrollViewEveryDay/Viewport/Content/LineGroup/Line", AutoBindAttribute.InitState.NotInit, true)]
+	private GameObject m_everyDayShelvesItem;
+
 	private HashSet<int> m_currentFilter;
 
 	private Dictionary<int, int> m_backFlowGiftSortDict = new Dictionary<int, int>();
@@ -42,7 +62,7 @@ public class StoreGiftPanel : StoreNormalPanel<StoreGiftWareItem, GiftWareItemDa
 	[AutoBind("./ItemListScrollView/Viewport/Content/ItemGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_goitemRoot;
 
-	[AutoBind("./ItemListScrollView/Viewport/Content/ItemGroup/PackageItem", AutoBindAttribute.InitState.NotInit, false)]
+	[AutoBind("./Prefab/PackageItem", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_goitem;
 
 	[AutoBind("./BGImages/WheelGroup", AutoBindAttribute.InitState.NotInit, false)]
@@ -51,40 +71,54 @@ public class StoreGiftPanel : StoreNormalPanel<StoreGiftWareItem, GiftWareItemDa
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		Create(m_goshelvesRoot, m_goshelvesItem, m_scrollrc.gameObject, m_goitemRoot, m_goitem, 4, 32, OnItemCreated);
+		Create(m_goshelvesRoot, m_goshelvesItem, m_scrollrc.gameObject, m_goitemRoot, m_goitem, 4, 12, OnItemCreated);
 		CreateeGeer(new Animator[1] { m_tweenAnimator }, m_scrollrc);
+		m_normalItemList = m_ItemList;
+		m_normalShelvesList = m_ItemShelvesList;
+		if (m_everyDayScrollrc != null)
+		{
+			m_everyDayItemList.Create(m_everyDayScrollrc.gameObject, m_everyDayItemRoot.transform, m_goitem, 3, p5: false, OnItemCreated);
+			m_everyDayShelvesList.Create(m_everyDayShelvesRoot, m_everyDayShelvesRoot.transform, m_everyDayShelvesItem, 2);
+		}
 	}
 
-	private void OnItemCreated(GameObject _1, bool _1)
+	private void OnItemCreated(GameObject p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			StoreGiftWareItem ctrl = GameObjectUtility.AddControllerToGameObject<StoreGiftWareItem>(_1);
+			StoreGiftWareItem ctrl = GameObjectUtility.AddControllerToGameObject<StoreGiftWareItem>(p1);
 			ctrl.BuyOperation = OnBuy;
-			_1.GetComponent<PoolObject>().EventOnScrollCellIndex += (int num) =>
+			p1.GetComponent<PoolObject>().EventOnScrollCellIndex += (int p3) =>
 			{
-				FillItem(ctrl, num);
+				FillItem(ctrl, p3);
 			};
 		}
 	}
 
-	public void FillItem(StoreGiftWareItem _1, int _1)
+	public void FillItem(StoreGiftWareItem p1, int p2)
 	{
-		if (_1 >= 0 && _1 < m_itemdts.Count)
+		if (p2 >= 0 && p2 < m_itemdts.Count)
 		{
-			_1.FillItem(m_itemdts.get_Item(_1));
+			p1.FillItem(m_itemdts.get_Item(p2));
 		}
 	}
 
-	public void UpdateContent(StoreId _1)
+	public void UpdateContent(StoreId p1)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		OnSelectStore(_1);
+		gameObject.SetActiveSafely(p2: true);
+		OnSelectStore(p1);
 	}
 
-	public void OnSelectStore(StoreId _1)
+	public void OnSelectStore(StoreId p1)
 	{
-		m_showStoreId = _1;
+		m_showStoreId = p1;
+		bool flag = p1 == StoreId.StoreId_EveryStore && m_everyDayScrollrc != null;
+		m_scrollrc.SetActiveSafely(!flag);
+		m_everyDayScrollrc.SetActiveSafely(flag);
+		m_ItemList = (flag ? m_everyDayItemList : m_normalItemList);
+		m_ItemShelvesList = (flag ? m_everyDayShelvesList : m_normalShelvesList);
+		m_iItemColumnCount = (flag ? 3 : 4);
+		CreateeGeer(new Animator[1] { m_tweenAnimator }, flag ? m_everyDayScrollrc : m_scrollrc);
 		if (!StoreGiftUtility.ShowFilterStoreIds.Contains(m_showStoreId))
 		{
 			m_currentFilter = null;
@@ -92,10 +126,10 @@ public class StoreGiftPanel : StoreNormalPanel<StoreGiftWareItem, GiftWareItemDa
 		UpdateView();
 	}
 
-	public void ResetFilter(HashSet<int> _1, bool _1 = false)
+	public void ResetFilter(HashSet<int> p1, bool p2 = false)
 	{
-		m_currentFilter = _1;
-		if (_1)
+		m_currentFilter = p1;
+		if (p2)
 		{
 			OnRefresh();
 		}
@@ -106,20 +140,20 @@ public class StoreGiftPanel : StoreNormalPanel<StoreGiftWareItem, GiftWareItemDa
 		UpdateView();
 	}
 
-	public override void SelectGoods(int _1)
+	public override void SelectGoods(int p1)
 	{
 		for (int i = 0; i < m_itemdts.Count; i++)
 		{
 			GiftWareItemData obj = m_itemdts.get_Item(i);
 			if (obj.IsFixStoreItem)
 			{
-				if (obj.ItemGold.storeitemId == _1)
+				if (obj.ItemGold.storeitemId == p1)
 				{
 					BuyOperation(obj);
 					break;
 				}
 			}
-			else if (obj.ItemCfg != null && obj.ItemCfg.ID == _1 && obj.CanBuy)
+			else if (obj.ItemCfg != null && obj.ItemCfg.ID == p1 && obj.CanBuy)
 			{
 				BuyOperation(obj);
 				break;
@@ -127,22 +161,31 @@ public class StoreGiftPanel : StoreNormalPanel<StoreGiftWareItem, GiftWareItemDa
 		}
 	}
 
-	public static bool IsValidGiftGood(ConfigDataGiftStoreItemInfo _1, GiftStoreItem _1, DateTime _1, bool _1 = false)
+	public static bool IsValidGiftGood(ConfigDataGiftStoreItemInfo p1, GiftStoreItem p2, DateTime p3, bool p4 = false)
 	{
+		if (p1.StoreId == StoreId.StoreId_SpGift)
+		{
+			ConfigDataGiftStoreItemInfo p5 = null;
+			GiftStoreItem p6 = null;
+			if (StoreGiftWareItem.IsGiftItemSellOut(p2, p1, ref p5, ref p6))
+			{
+				return false;
+			}
+		}
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		if (playerContext.GamePlayer._0024uiD() < _1.PlayerBuyMinLevel)
+		if (playerContext.GamePlayer._0024wjD() < p1.PlayerBuyMinLevel)
 		{
 			return false;
 		}
 		DateTime currServerTime = playerContext.GetCurrServerTime();
-		if (_1.GiftType == GiftType.GiftType_BackFlow)
+		if (p1.GiftType == GiftType.GiftType_BackFlow)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = playerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_BackFlow);
+			ILBOperationalActivityBase iLBOperationalActivityBase = playerContext.GamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_BackFlow);
 			if (iLBOperationalActivityBase == null)
 			{
 				return false;
 			}
-			if (iLBOperationalActivityBase._0024sIe() < currServerTime || iLBOperationalActivityBase._0024RIe() > currServerTime)
+			if (iLBOperationalActivityBase._0024hke() < currServerTime || iLBOperationalActivityBase._0024Gke() > currServerTime)
 			{
 				return false;
 			}
@@ -151,7 +194,7 @@ public class StoreGiftPanel : StoreNormalPanel<StoreGiftWareItem, GiftWareItemDa
 			{
 				return false;
 			}
-			if (backFlowActivityBase._0024fIe() == null)
+			if (backFlowActivityBase._0024uJe() == null)
 			{
 				return false;
 			}
@@ -160,40 +203,40 @@ public class StoreGiftPanel : StoreNormalPanel<StoreGiftWareItem, GiftWareItemDa
 				return false;
 			}
 		}
-		if (!_1 && _1.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_Forever && _1 != null && _1.Count > 0 && _1.BoughtNum >= _1.Count)
+		if (!p4 && p1.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_Forever && p2 != null && p1.Count > 0 && p2.BoughtNum >= p1.Count)
 		{
 			return false;
 		}
-		if (_1.ShowStartDateTime > _1 && _1.ShowPreview == 0)
+		if (p1.ShowStartDateTime > p3 && p1.ShowPreview == 0)
 		{
 			return false;
 		}
 		bool flag = false;
-		switch (_1.StoreItemUnlockType)
+		switch (p1.StoreItemUnlockType)
 		{
 		case StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel:
-			flag = (int)playerContext.GamePlayer._0024IxD((DistrictType)_1.StoreItemUnlockParam1) < _1.StoreItemUnlockParam2;
+			flag = (int)playerContext.GamePlayer._0024KyD((DistrictType)p1.StoreItemUnlockParam1) < p1.StoreItemUnlockParam2;
 			break;
 		case StoreItemUnlockType.StoreItemUnlockType_PlayerLevel:
-			flag = playerContext.GamePlayer._0024uiD() < _1.StoreItemUnlockParam1;
+			flag = playerContext.GamePlayer._0024wjD() < p1.StoreItemUnlockParam1;
 			break;
 		case StoreItemUnlockType.StoreItemUnlockType_WayPointEvent:
-			flag = !playerContext.GamePlayer._0024dWD(_1.StoreItemUnlockParam1);
+			flag = !playerContext.GamePlayer._0024fXD(p1.StoreItemUnlockParam1);
 			break;
 		case StoreItemUnlockType.StoreItemUnlockType_BuildingLevel:
 		{
-			IHomeBuilding homeBuilding = playerContext.GamePlayer._0024ZAe<IHomeBuilding>(_1.StoreItemUnlockParam1);
+			IHomeBuilding homeBuilding = playerContext.GamePlayer._0024Bce<IHomeBuilding>(p1.StoreItemUnlockParam1);
 			if (homeBuilding != null)
 			{
-				flag = homeBuilding.GetLevel() < _1.StoreItemUnlockParam2;
+				flag = homeBuilding.GetLevel() < p1.StoreItemUnlockParam2;
 			}
 			break;
 		}
 		case StoreItemUnlockType.StoreItemUnlockType_NewPlayer:
 		{
-			int storeItemUnlockParam = _1.StoreItemUnlockParam1;
-			DateTime dateTime = playerContext.GamePlayer._0024DID(playerContext.GamePlayer._0024cID()).AddDays(storeItemUnlockParam);
-			flag = playerContext.GamePlayer._0024NTd() > dateTime;
+			int storeItemUnlockParam = p1.StoreItemUnlockParam1;
+			DateTime dateTime = playerContext.GamePlayer._0024FJD(playerContext.GamePlayer._0024eJD()).AddDays(storeItemUnlockParam);
+			flag = playerContext.GamePlayer._0024PUd() > dateTime;
 			break;
 		}
 		}
@@ -201,7 +244,7 @@ public class StoreGiftPanel : StoreNormalPanel<StoreGiftWareItem, GiftWareItemDa
 		{
 			return false;
 		}
-		return _1.ShowEndDateTime > _1;
+		return p1.ShowEndDateTime > p3;
 	}
 
 	public void UpdateView()
@@ -227,7 +270,18 @@ public class StoreGiftPanel : StoreNormalPanel<StoreGiftWareItem, GiftWareItemDa
 			m_itemdts.Sort(SortDefault);
 		}
 		FillContent(m_itemdts);
-		m_scrollrc.verticalNormalizedPosition = 1f;
+		if (m_showStoreId == StoreId.StoreId_EveryStore && m_everyDayScrollrc != null)
+		{
+			m_everyDayScrollrc.verticalNormalizedPosition = 1f;
+		}
+		else
+		{
+			m_scrollrc.verticalNormalizedPosition = 1f;
+		}
+		if (m_showStoreId == StoreId.StoreId_EveryStore)
+		{
+			StoreUITask.UpdateRedPoint();
+		}
 		for (int i = 0; i < m_itemdts.Count; i++)
 		{
 			m_ItemList.m_ItemList.get_Item(i).BuyOperation = OnBuy;
@@ -238,25 +292,25 @@ public class StoreGiftPanel : StoreNormalPanel<StoreGiftWareItem, GiftWareItemDa
 		}
 	}
 
-	public int SortDefault(GiftWareItemData _1, GiftWareItemData _1)
+	public int SortDefault(GiftWareItemData p1, GiftWareItemData p2)
 	{
-		if (_1.IsFixStoreItem && _1.IsFixStoreItem)
+		if (p1.IsFixStoreItem && p2.IsFixStoreItem)
 		{
-			return _1.ItemGold.storeitemIdx - _1.ItemGold.storeitemIdx;
+			return p1.ItemGold.storeitemIdx - p2.ItemGold.storeitemIdx;
 		}
-		if (_1.IsFixStoreItem)
+		if (p1.IsFixStoreItem)
 		{
 			return -1;
 		}
-		if (_1.IsFixStoreItem)
+		if (p2.IsFixStoreItem)
 		{
 			return 1;
 		}
-		ConfigDataGiftStoreItemInfo _2 = null;
-		GiftStoreItem _3 = null;
+		ConfigDataGiftStoreItemInfo p3 = null;
+		GiftStoreItem p4 = null;
 		DateTime currServerTime = PlayerContext.GetCurrServerTime();
-		bool flag = StoreGiftWareItem.IsGiftItemSellOut(_1.StoreItem, _1.ItemCfg, ref _2, ref _3) || !(_1.EndSaleTime > currServerTime);
-		bool flag2 = StoreGiftWareItem.IsGiftItemSellOut(_1.StoreItem, _1.ItemCfg, ref _2, ref _3) || !(_1.EndSaleTime > currServerTime);
+		bool flag = StoreGiftWareItem.IsGiftItemSellOut(p1.StoreItem, p1.ItemCfg, ref p3, ref p4) || !(p1.EndSaleTime > currServerTime);
+		bool flag2 = StoreGiftWareItem.IsGiftItemSellOut(p2.StoreItem, p2.ItemCfg, ref p3, ref p4) || !(p2.EndSaleTime > currServerTime);
 		if (flag && !flag2)
 		{
 			return 1;
@@ -265,59 +319,59 @@ public class StoreGiftPanel : StoreNormalPanel<StoreGiftWareItem, GiftWareItemDa
 		{
 			return -1;
 		}
-		int num = _1.Sort - _1.Sort;
+		int num = p1.Sort - p2.Sort;
 		if (num != 0)
 		{
 			return num;
 		}
-		return _1.ItemCfg.ID - _1.ItemCfg.ID;
+		return p1.ItemCfg.ID - p2.ItemCfg.ID;
 	}
 
-	public int SortForLevelGift(GiftWareItemData _1, GiftWareItemData _1)
+	public int SortForLevelGift(GiftWareItemData p1, GiftWareItemData p2)
 	{
-		int playerBuyMinLevel = _1.PlayerBuyMinLevel;
-		int playerBuyMinLevel2 = _1.PlayerBuyMinLevel;
+		int playerBuyMinLevel = p1.PlayerBuyMinLevel;
+		int playerBuyMinLevel2 = p2.PlayerBuyMinLevel;
 		if (playerBuyMinLevel != playerBuyMinLevel2)
 		{
 			return playerBuyMinLevel.CompareTo(playerBuyMinLevel2);
 		}
-		int num = ((!(_1.Price <= 0.0)) ? 1 : 0);
-		int num2 = ((!(_1.Price <= 0.0)) ? 1 : 0);
+		int num = ((!(p1.Price <= 0.0)) ? 1 : 0);
+		int num2 = ((!(p2.Price <= 0.0)) ? 1 : 0);
 		if (num != num2)
 		{
 			return num.CompareTo(num2);
 		}
-		int sort = _1.Sort;
-		int sort2 = _1.Sort;
+		int sort = p1.Sort;
+		int sort2 = p2.Sort;
 		if (sort != sort2)
 		{
 			return sort.CompareTo(sort2);
 		}
-		int num3 = (_1.IsFixStoreItem ? _1.ItemGold.itemfix.Cfg.ID : _1.ItemCfg.ID);
-		int value = (_1.IsFixStoreItem ? _1.ItemGold.itemfix.Cfg.ID : _1.ItemCfg.ID);
+		int num3 = (p1.IsFixStoreItem ? p1.ItemGold.itemfix.Cfg.ID : p1.ItemCfg.ID);
+		int value = (p2.IsFixStoreItem ? p2.ItemGold.itemfix.Cfg.ID : p2.ItemCfg.ID);
 		return num3.CompareTo(value);
 	}
 
-	private int SortForBackGift(GiftWareItemData _1, GiftWareItemData _1)
+	private int SortForBackGift(GiftWareItemData p1, GiftWareItemData p2)
 	{
-		if (_1.SellOut ^ _1.SellOut)
+		if (p1.SellOut ^ p2.SellOut)
 		{
-			return _1.SellOut.CompareTo(_1.SellOut);
+			return p1.SellOut.CompareTo(p2.SellOut);
 		}
-		m_backFlowGiftSortDict.TryGetValue(_1.ItemCfg.ID, out var value);
-		m_backFlowGiftSortDict.TryGetValue(_1.ItemCfg.ID, out var value2);
+		m_backFlowGiftSortDict.TryGetValue(p1.ItemCfg.ID, out var value);
+		m_backFlowGiftSortDict.TryGetValue(p2.ItemCfg.ID, out var value2);
 		return value.CompareTo(value2);
 	}
 
-	public void OnBuy(StoreGiftWareItem _1)
+	public void OnBuy(StoreGiftWareItem p1)
 	{
 		if (BuyOperation != null)
 		{
-			BuyOperation(_1.m_data);
+			BuyOperation(p1.m_data);
 		}
 	}
 
-	public bool HasValidGoods(int _1, ref string _1)
+	public bool HasValidGoods(int p1, ref string p2)
 	{
 		return false;
 	}
@@ -334,7 +388,7 @@ public class StoreGiftPanel : StoreNormalPanel<StoreGiftWareItem, GiftWareItemDa
 
 	public void LateUpdate()
 	{
-		if (m_showStoreId == StoreId.StoreId_SpGift)
+		if (m_showStoreId == StoreId.StoreId_None)
 		{
 			return;
 		}

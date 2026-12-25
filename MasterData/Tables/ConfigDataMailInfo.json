@@ -782,8 +782,28 @@
     "ReadExpiredTime": 259200,
     "GotDeleted": true,
     "FuncType": "GameFunctionType_ExchangeStore",
-    "TitleStrKey": "ST:272711",
-    "ContentStrKey": "ST:272712"
+    "TitleStrKey": "ST:272714",
+    "ContentStrKey": "ST:272715"
+  },
+  {
+    "ID": 308,
+    "MailType": "MailType_GameFunc",
+    "ExpiredTime": 259200,
+    "ReadExpiredTime": 259200,
+    "GotDeleted": true,
+    "FuncType": "GameFunctionType_CatDiceTable",
+    "TitleStrKey": "ST:106458",
+    "ContentStrKey": "ST:123210"
+  },
+  {
+    "ID": 309,
+    "MailType": "MailType_GameFunc",
+    "ExpiredTime": 259200,
+    "ReadExpiredTime": 259200,
+    "GotDeleted": true,
+    "FuncType": "GameFunctionType_ExchangeStore",
+    "TitleStrKey": "ST:274790",
+    "ContentStrKey": "ST:274791"
   },
   {
     "ID": 2001,
@@ -16276,5 +16296,377 @@
     "GotDeleted": true,
     "TitleStrKey": "ST:230906",
     "ContentStrKey": "ST:234464"
+  },
+  {
+    "ID": 10075100,
+    "MailType": "MailType_GameFunc",
+    "Attachments": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 201200201,
+        "Count": 1
+      },
+      {
+        "ItemType": "ItemType_Currency",
+        "ItemId": 2,
+        "Count": 880
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 5551844,
+        "Count": 6
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403089002,
+        "Count": 30
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 591000009,
+        "Count": 60
+      }
+    ],
+    "ExpiredTime": 2419200,
+    "ReadExpiredTime": 259200,
+    "GotDeleted": true,
+    "FuncType": "GameFunctionType_BotGame",
+    "TitleStrKey": "ST:245209",
+    "ContentStrKey": "ST:245212"
+  },
+  {
+    "ID": 10075101,
+    "MailType": "MailType_GameFunc",
+    "Attachments": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 201200201,
+        "Count": 1
+      },
+      {
+        "ItemType": "ItemType_Currency",
+        "ItemId": 2,
+        "Count": 660
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 5551844,
+        "Count": 6
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403089002,
+        "Count": 24
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 591000009,
+        "Count": 60
+      }
+    ],
+    "ExpiredTime": 2419200,
+    "ReadExpiredTime": 259200,
+    "GotDeleted": true,
+    "FuncType": "GameFunctionType_BotGame",
+    "TitleStrKey": "ST:245209",
+    "ContentStrKey": "ST:245213"
+  },
+  {
+    "ID": 10075102,
+    "MailType": "MailType_GameFunc",
+    "Attachments": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 201200201,
+        "Count": 1
+      },
+      {
+        "ItemType": "ItemType_Currency",
+        "ItemId": 2,
+        "Count": 660
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 5551844,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403089002,
+        "Count": 24
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 591000009,
+        "Count": 60
+      }
+    ],
+    "ExpiredTime": 2419200,
+    "ReadExpiredTime": 259200,
+    "GotDeleted": true,
+    "FuncType": "GameFunctionType_BotGame",
+    "TitleStrKey": "ST:245209",
+    "ContentStrKey": "ST:245214"
+  },
+  {
+    "ID": 10075103,
+    "MailType": "MailType_GameFunc",
+    "Attachments": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 201200200,
+        "Count": 1
+      },
+      {
+        "ItemType": "ItemType_Currency",
+        "ItemId": 2,
+        "Count": 440
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 5551844,
+        "Count": 5
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403089002,
+        "Count": 18
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 591000009,
+        "Count": 40
+      }
+    ],
+    "ExpiredTime": 2419200,
+    "ReadExpiredTime": 259200,
+    "GotDeleted": true,
+    "FuncType": "GameFunctionType_BotGame",
+    "TitleStrKey": "ST:245209",
+    "ContentStrKey": "ST:245215"
+  },
+  {
+    "ID": 10075104,
+    "MailType": "MailType_GameFunc",
+    "Attachments": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 201200200,
+        "Count": 1
+      },
+      {
+        "ItemType": "ItemType_Currency",
+        "ItemId": 2,
+        "Count": 440
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 5551844,
+        "Count": 4
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403089002,
+        "Count": 18
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 591000009,
+        "Count": 40
+      }
+    ],
+    "ExpiredTime": 2419200,
+    "ReadExpiredTime": 259200,
+    "GotDeleted": true,
+    "FuncType": "GameFunctionType_BotGame",
+    "TitleStrKey": "ST:245209",
+    "ContentStrKey": "ST:245216"
+  },
+  {
+    "ID": 10075105,
+    "MailType": "MailType_GameFunc",
+    "Attachments": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 201200200,
+        "Count": 1
+      },
+      {
+        "ItemType": "ItemType_Currency",
+        "ItemId": 2,
+        "Count": 288
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 5551844,
+        "Count": 4
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403089002,
+        "Count": 12
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 591000009,
+        "Count": 40
+      }
+    ],
+    "ExpiredTime": 2419200,
+    "ReadExpiredTime": 259200,
+    "GotDeleted": true,
+    "FuncType": "GameFunctionType_BotGame",
+    "TitleStrKey": "ST:245209",
+    "ContentStrKey": "ST:245217"
+  },
+  {
+    "ID": 10075106,
+    "MailType": "MailType_GameFunc",
+    "Attachments": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 201200199,
+        "Count": 1
+      },
+      {
+        "ItemType": "ItemType_Currency",
+        "ItemId": 2,
+        "Count": 288
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 5551844,
+        "Count": 3
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403089002,
+        "Count": 12
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 591000009,
+        "Count": 20
+      }
+    ],
+    "ExpiredTime": 2419200,
+    "ReadExpiredTime": 259200,
+    "GotDeleted": true,
+    "FuncType": "GameFunctionType_BotGame",
+    "TitleStrKey": "ST:245209",
+    "ContentStrKey": "ST:245218"
+  },
+  {
+    "ID": 10075107,
+    "MailType": "MailType_GameFunc",
+    "Attachments": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 201200199,
+        "Count": 1
+      },
+      {
+        "ItemType": "ItemType_Currency",
+        "ItemId": 2,
+        "Count": 188
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 5551844,
+        "Count": 3
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403089002,
+        "Count": 6
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 591000009,
+        "Count": 20
+      }
+    ],
+    "ExpiredTime": 2419200,
+    "ReadExpiredTime": 259200,
+    "GotDeleted": true,
+    "FuncType": "GameFunctionType_BotGame",
+    "TitleStrKey": "ST:245209",
+    "ContentStrKey": "ST:245219"
+  },
+  {
+    "ID": 10075108,
+    "MailType": "MailType_GameFunc",
+    "Attachments": [
+      {
+        "ItemType": "ItemType_Currency",
+        "ItemId": 2,
+        "Count": 188
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 5551844,
+        "Count": 2
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 403089002,
+        "Count": 6
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 591000009,
+        "Count": 20
+      }
+    ],
+    "ExpiredTime": 2419200,
+    "ReadExpiredTime": 259200,
+    "GotDeleted": true,
+    "FuncType": "GameFunctionType_BotGame",
+    "TitleStrKey": "ST:245209",
+    "ContentStrKey": "ST:245220"
+  },
+  {
+    "ID": 10075109,
+    "MailType": "MailType_GameFunc",
+    "Attachments": [
+      {
+        "ItemType": "ItemType_Currency",
+        "ItemId": 2,
+        "Count": 88
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 5551844,
+        "Count": 2
+      },
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 591000009,
+        "Count": 20
+      }
+    ],
+    "ExpiredTime": 2419200,
+    "ReadExpiredTime": 259200,
+    "GotDeleted": true,
+    "FuncType": "GameFunctionType_BotGame",
+    "TitleStrKey": "ST:245209",
+    "ContentStrKey": "ST:245221"
+  },
+  {
+    "ID": 10075110,
+    "MailType": "MailType_GameFunc",
+    "Attachments": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400010582,
+        "Count": 1
+      }
+    ],
+    "ExpiredTime": 2419200,
+    "ReadExpiredTime": 259200,
+    "GotDeleted": true,
+    "FuncType": "GameFunctionType_BotGame",
+    "TitleStrKey": "ST:276482",
+    "ContentStrKey": "ST:276832"
   }
 ]

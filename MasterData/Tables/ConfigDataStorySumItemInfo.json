@@ -338,6 +338,39 @@
     "DescStrKey": "ST:269013"
   },
   {
+    "ID": 10307,
+    "GameFunType": "GameFunctionType_GDTribulation",
+    "JumpGameFunType": [
+      {
+        "GameFuncType": "GameFunctionType_GDTribulation",
+        "P1": 5
+      }
+    ],
+    "OpenCondition": [
+      {
+        "CondType": "ConditionType_PlayerLevel",
+        "P1": 35
+      }
+    ],
+    "FunParam": [
+      {
+        "Key": 5
+      }
+    ],
+    "ItemIds": [
+      400000003,
+      402022001,
+      402024901,
+      403062003
+    ],
+    "BGImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/HeroBookImageOB75_ABS/ShareBanner/SharePic_Chongyunwushan.png@SharePic_Chongyunwushan",
+    "SubSmallBGImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/SingleStoryRiftImage_ABS/Danji_35.png@Danji_35",
+    "TitleStrKey": "ST:274507",
+    "TitleTagStrKey": "ST:26365",
+    "SubTitleStrKey": "ST:274508",
+    "DescStrKey": "ST:276166"
+  },
+  {
     "ID": 20100,
     "GameFunType": "GameFunctionType_Rift",
     "JumpGameFunType": [
@@ -603,7 +636,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 12
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -646,7 +679,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 12
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -689,7 +722,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 12
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -732,7 +765,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 12
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -775,7 +808,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 12
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -818,7 +851,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 12
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -861,7 +894,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 12
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -904,7 +937,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 17
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -945,7 +978,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 17
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -986,7 +1019,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 17
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -1027,7 +1060,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 17
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -1068,7 +1101,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 17
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -1109,7 +1142,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 17
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -1139,6 +1172,47 @@
     "SubBottomTagStrKey": "ST:254225"
   },
   {
+    "ID": 40207,
+    "GameFunType": "GameFunctionType_UnrealSea",
+    "JumpGameFunType": [
+      {
+        "GameFuncType": "GameFunctionType_UnrealSea",
+        "P1": 1676
+      }
+    ],
+    "OpenCondition": [
+      {
+        "CondType": "ConditionType_PlayerLevel",
+        "P1": 10
+      }
+    ],
+    "FunParam": [
+      {
+        "Key": 79,
+        "P1": 1
+      }
+    ],
+    "ItemIds": [
+      2
+    ],
+    "BGImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/HeroBookImageOB56_ABS/ShareBanner/SharePic_Icon_89.png@SharePic_Icon_89",
+    "SubSmallBGImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/UnchartedBanner_ABS/Mystsries_062.png@Mystsries_062",
+    "SubBorderTag": "解\n锁\n开\n启\n国\n风\n卡\n池",
+    "AdjustPos": [
+      {
+        "posX": -148.0,
+        "posY": 78.0,
+        "scaleX": 1.05,
+        "scaleY": 1.05
+      }
+    ],
+    "TitleStrKey": "ST:274702",
+    "TitleTagStrKey": "ST:254171",
+    "SubTitleStrKey": "ST:274703",
+    "DescStrKey": "ST:275799",
+    "SubBottomTagStrKey": "ST:254225"
+  },
+  {
     "ID": 40301,
     "GameFunType": "GameFunctionType_UnrealSea",
     "JumpGameFunType": [
@@ -1150,7 +1224,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 17
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -1190,7 +1264,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 17
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -1231,7 +1305,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 17
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -1272,7 +1346,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 17
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -1312,7 +1386,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 17
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -1354,7 +1428,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 17
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -1396,7 +1470,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 17
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -1438,7 +1512,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 17
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -1480,7 +1554,7 @@
     "OpenCondition": [
       {
         "CondType": "ConditionType_PlayerLevel",
-        "P1": 17
+        "P1": 10
       }
     ],
     "FunParam": [
@@ -1588,10 +1662,10 @@
         "scaleY": 1.1
       }
     ],
-    "TitleStrKey": "ST:273397",
+    "TitleStrKey": "ST:273155",
     "TitleTagStrKey": "ST:254171",
-    "SubTitleStrKey": "ST:273398",
-    "DescStrKey": "ST:273399",
+    "SubTitleStrKey": "ST:273156",
+    "DescStrKey": "ST:273157",
     "SubBottomTagStrKey": "ST:94052"
   }
 ]

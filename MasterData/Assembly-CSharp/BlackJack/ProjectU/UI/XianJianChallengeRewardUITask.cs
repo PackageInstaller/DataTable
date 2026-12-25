@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class XianJianChallengeRewardUITask(string _1) : UITask(typeof(XianJianChallengeRewardUITask).Name)
+public sealed class XianJianChallengeRewardUITask(string p1) : UITask(typeof(XianJianChallengeRewardUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -34,10 +34,10 @@ public sealed class XianJianChallengeRewardUITask(string _1) : UITask(typeof(Xia
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static XianJianChallengeRewardUITask StartUITask(UIIntent _1)
+	public static XianJianChallengeRewardUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XianJianChallengeRewardUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is XianJianChallengeRewardUITask result))
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(XianJianChallengeRewardUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p2, p2: true) is XianJianChallengeRewardUITask result))
 		{
 			Debug.LogError("start XianJianChallengeRewardUITask error! ");
 			return null;
@@ -45,10 +45,10 @@ public sealed class XianJianChallengeRewardUITask(string _1) : UITask(typeof(Xia
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -61,10 +61,10 @@ public sealed class XianJianChallengeRewardUITask(string _1) : UITask(typeof(Xia
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -134,17 +134,17 @@ public sealed class XianJianChallengeRewardUITask(string _1) : UITask(typeof(Xia
 	{
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		Stop();
 		ReturnPrevUITask();
 	}
 
-	private void MainCtrlOnEventOnRewardCb(XJChallengeRewardItemUIController _1)
+	private void MainCtrlOnEventOnRewardCb(XJChallengeRewardItemUIController p1)
 	{
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
 	}
 }

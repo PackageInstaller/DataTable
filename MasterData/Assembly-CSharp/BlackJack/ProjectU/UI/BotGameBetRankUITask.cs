@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BotGameBetRankUITask(string _1) : UITask(typeof(BotGameBetRankUITask).Name)
+public class BotGameBetRankUITask(string p1) : UITask(typeof(BotGameBetRankUITask).Name)
 {
 	private static string ParamKey_EntryId = "EntryId";
 
@@ -49,45 +49,45 @@ public class BotGameBetRankUITask(string _1) : UITask(typeof(BotGameBetRankUITas
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, int _1, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, int p2, Action<bool> p3 = null, Action<bool> p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(BotGameBetRankUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(BotGameBetRankUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_EntryId, p2);
+		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, p3, p3: true, p4);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		if (!(_1 is UIIntentCustom uIIntentCustom))
+		if (!(p1 is UIIntentCustom uIIntentCustom))
 		{
 			return;
 		}
 		int entryId = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
-		if (_1 != null)
+		if (p2 != null)
 		{
-			CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_BotGameBotPointLS, entryId, (bool flag) =>
+			CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_BotGameBotPointLS, entryId, (bool p3) =>
 			{
-				OnBringWealthRankNetAck(flag, entryId, _1);
+				OnBringWealthRankNetAck(p3, entryId, p2);
 			});
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -128,7 +128,7 @@ public class BotGameBetRankUITask(string _1) : UITask(typeof(BotGameBetRankUITas
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_entryId = GameStaticVar.gamePlayer._0024RkD();
+			m_entryId = GameStaticVar.gamePlayer._0024TlD();
 		}
 	}
 
@@ -139,47 +139,47 @@ public class BotGameBetRankUITask(string _1) : UITask(typeof(BotGameBetRankUITas
 		{
 		case "BringWealth":
 		{
-			string text2 = RankingListHelper._0024Ykb(RankingListType.RankingListType_BotGameBotPointLS, m_entryId);
-			RankingListInfo rankingListInfo2 = GameStaticVar.gamePlayer._0024Lzd(text2);
-			m_mainCtrl.UpdateBringWealthRank(rankingListInfo2, m_userRanksDic);
+			string p3 = RankingListHelper._0024Elb(RankingListType.RankingListType_BotGameBotPointLS, m_entryId);
+			RankingListInfo p4 = GameStaticVar.gamePlayer._0024NaD(p3);
+			m_mainCtrl.UpdateBringWealthRank(p4, m_userRanksDic);
 			break;
 		}
 		case "SpendWealth":
 		{
-			string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_BotGameBotDistributeLS, m_entryId);
-			RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
-			m_mainCtrl.UpdateSpendWealthRank(rankingListInfo);
+			string p = RankingListHelper._0024Elb(RankingListType.RankingListType_BotGameBotDistributeLS, m_entryId);
+			RankingListInfo p2 = GameStaticVar.gamePlayer._0024NaD(p);
+			m_mainCtrl.UpdateSpendWealthRank(p2);
 			break;
 		}
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameBetRankUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnBringWealthTabButtonClick(UIControllerBase _1, bool _1)
+	private void OnBringWealthTabButtonClick(UIControllerBase p1, bool p2)
 	{
 		Debug.Log("BotGameBetRankUITask.OnBringWealthTabButtonClick");
-		if (!_1 || m_currMode == "BringWealth")
+		if (!p2 || m_currMode == "BringWealth")
 		{
 			return;
 		}
-		CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_BotGameBotPointLS, m_entryId, (bool flag) =>
+		CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_BotGameBotPointLS, m_entryId, (bool p3) =>
 		{
-			OnBringWealthRankNetAck(flag, m_entryId, (bool flag2) =>
+			OnBringWealthRankNetAck(p3, m_entryId, (bool flag) =>
 			{
-				if (flag2)
+				if (flag)
 				{
 					m_currMode = "BringWealth";
 					StartUpdatePipeLine();
@@ -188,10 +188,10 @@ public class BotGameBetRankUITask(string _1) : UITask(typeof(BotGameBetRankUITas
 		});
 	}
 
-	private void OnSpendWealthTabButtonClick(UIControllerBase _1, bool _1)
+	private void OnSpendWealthTabButtonClick(UIControllerBase p1, bool p2)
 	{
 		Debug.Log("BotGameBetRankUITask.OnSpendWealthTabButtonClick");
-		if (!_1 || m_currMode == "SpendWealth")
+		if (!p2 || m_currMode == "SpendWealth")
 		{
 			return;
 		}
@@ -205,12 +205,12 @@ public class BotGameBetRankUITask(string _1) : UITask(typeof(BotGameBetRankUITas
 		});
 	}
 
-	private void OnRankingListItemClick(UserSummary _1)
+	private void OnRankingListItemClick(UserSummary p1)
 	{
 		Debug.Log("BotGameBetRankUITask.OnRankingListItemClick");
-		if (_1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024ojD()))
+		if (p1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && p1 != null && !(p1.UserId == projectUPlayerContext.GamePlayer._0024qkD()))
 		{
-			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(_1, Vector3.zero, PostionType.Left, m_currIntent);
+			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(p1, Vector3.zero, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)
 			{
 				playerSimpleInfoUITask.EventOnClose += PlayerSimpleInfoUITask_OnClose;
@@ -219,37 +219,37 @@ public class BotGameBetRankUITask(string _1) : UITask(typeof(BotGameBetRankUITas
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask _1)
+	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
-			_1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
+			p1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
+			p1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask _1, UserSummary _1)
+	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask p1, UserSummary p2)
 	{
-		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, _1.UserId);
+		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, p2.UserId);
 	}
 
-	private void OnBringWealthRankNetAck(bool _1, int _1, Action<bool> _1)
+	private void OnBringWealthRankNetAck(bool p1, int p2, Action<bool> p3)
 	{
-		if (!_1)
+		if (!p1)
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1(obj: false);
+				p3(obj: false);
 			}
 			return;
 		}
-		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_BotGameBotPointLS, _1);
-		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+		string p4 = RankingListHelper._0024Elb(RankingListType.RankingListType_BotGameBotPointLS, p2);
+		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p4);
 		if (rankingListInfo == null || rankingListInfo.PlayerList == null || rankingListInfo.PlayerList.Count == 0)
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1(obj: true);
+				p3(obj: true);
 			}
 			return;
 		}
@@ -258,7 +258,7 @@ public class BotGameBetRankUITask(string _1) : UITask(typeof(BotGameBetRankUITas
 		{
 			list.Add(player.UserSummary.UserId);
 		}
-		BotGameRankQueryNetTask botGameRankQueryNetTask = new BotGameRankQueryNetTask(_1, list);
+		BotGameRankQueryNetTask botGameRankQueryNetTask = new BotGameRankQueryNetTask(p2, list);
 		botGameRankQueryNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is BotGameRankQueryNetTask botGameRankQueryNetTask2)
@@ -266,23 +266,23 @@ public class BotGameBetRankUITask(string _1) : UITask(typeof(BotGameBetRankUITas
 				if (botGameRankQueryNetTask2.Result == 0)
 				{
 					m_userRanksDic = botGameRankQueryNetTask2.UserRanks;
-					if (_1 != null)
+					if (p3 != null)
 					{
-						_1(obj: true);
+						p3(obj: true);
 					}
 				}
-				else if (_1 != null)
+				else if (p3 != null)
 				{
-					_1(obj: false);
+					p3(obj: false);
 				}
 			}
 		};
 		botGameRankQueryNetTask.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 		m_currMode = "BringWealth";
 	}
 

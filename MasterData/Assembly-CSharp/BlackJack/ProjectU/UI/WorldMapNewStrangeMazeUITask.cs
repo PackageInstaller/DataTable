@@ -13,7 +13,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class WorldMapNewStrangeMazeUITask(string _1) : UITask(typeof(WorldMapNewStrangeMazeUITask).Name)
+public class WorldMapNewStrangeMazeUITask(string p1) : UITask(typeof(WorldMapNewStrangeMazeUITask).Name)
 {
 	protected ConfigDataWorldMapInfo m_worldMap;
 
@@ -44,10 +44,10 @@ public class WorldMapNewStrangeMazeUITask(string _1) : UITask(typeof(WorldMapNew
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static WorldMapNewStrangeMazeUITask StartUITask(UIIntent _1 = null)
+	public static WorldMapNewStrangeMazeUITask StartUITask(UIIntent p1 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(WorldMapNewStrangeMazeUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is WorldMapNewStrangeMazeUITask result))
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(WorldMapNewStrangeMazeUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p2, p2: true) is WorldMapNewStrangeMazeUITask result))
 		{
 			Debug.LogError("start WorldMapNewStrangeMazeUITask error! ");
 			return null;
@@ -55,11 +55,11 @@ public class WorldMapNewStrangeMazeUITask(string _1) : UITask(typeof(WorldMapNew
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -72,11 +72,11 @@ public class WorldMapNewStrangeMazeUITask(string _1) : UITask(typeof(WorldMapNew
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -133,16 +133,16 @@ public class WorldMapNewStrangeMazeUITask(string _1) : UITask(typeof(WorldMapNew
 		}
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		CommonUITask.Instance.EnterCamp(() =>
 		{
-			OperateActivityUIUtil.JumpToActivityIntegrationEntry(GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_ActivityIntegrationEntry).LastOrDefault(), CampMapTask.Instance.m_mapUITask.CurrentIntent, CampMapTask.Instance.m_mapUITask.Pause);
+			OperateActivityUIUtil.JumpToActivityIntegrationEntry(GameStaticVar.gamePlayer._0024VZD(OperationalActivityType.OperationalActivityType_ActivityIntegrationEntry).LastOrDefault(), CampMapTask.Instance.m_mapUITask.CurrentIntent, CampMapTask.Instance.m_mapUITask.Pause);
 			return true;
 		});
 	}
 
-	private void OnShopCb(UIControllerBase _1)
+	private void OnShopCb(UIControllerBase p1)
 	{
 		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(NewStrangeMazeUtils.GetStrangeMazeConf().ActivityId);
 		if (!recycleStoreInstanceId.HasValue)
@@ -150,7 +150,7 @@ public class WorldMapNewStrangeMazeUITask(string _1) : UITask(typeof(WorldMapNew
 			Debug.LogError("StrangeMazeUIController_OnShop storeId is null !");
 			return;
 		}
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Axd(recycleStoreInstanceId.Value);
 		if (exchangeStore == null)
 		{
 			Debug.LogError("ActivityStoreExchangeUITask storeInfo is null !!!");
@@ -160,9 +160,9 @@ public class WorldMapNewStrangeMazeUITask(string _1) : UITask(typeof(WorldMapNew
 		Pause();
 	}
 
-	protected void OnBossCb(UIControllerBase _1)
+	protected void OnBossCb(UIControllerBase p1)
 	{
-		if (!XianJianChallengeUtils.CheckXianJianChallenge(_1: true))
+		if (!XianJianChallengeUtils.CheckXianJianChallenge(p1: true))
 		{
 			AudioPlayUtility.PlayUISound("UI_General_ButtonClick_6");
 			return;
@@ -188,17 +188,17 @@ public class WorldMapNewStrangeMazeUITask(string _1) : UITask(typeof(WorldMapNew
 		NewStrangeMazeUtils.ReocordStrangeMazeTime();
 	}
 
-	public void ShowUIState(WorldUIShowState _1, Action<UIProcess, bool> _1 = null)
+	public void ShowUIState(WorldUIShowState p1, Action<UIProcess, bool> p2 = null)
 	{
 		if (MainLayer.State != SceneLayerBase.LayerState.InStack || State != TaskState.Running)
 		{
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(), _1: true, (UIProcess arg, bool arg2) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(), p2: true, (UIProcess arg, bool arg2) =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(arg, arg2);
+				p2(arg, arg2);
 			}
 		});
 	}
@@ -214,7 +214,7 @@ public class WorldMapNewStrangeMazeUITask(string _1) : UITask(typeof(WorldMapNew
 		NewStrangeMazeUtils.UpdateStrangeMazeMission();
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
 	}
 

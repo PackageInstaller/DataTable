@@ -4,22 +4,22 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public abstract class GuildSelfDataSectionBase : DataSectionBase, IGuildSelfDataSectionBase
 {
-	public abstract GuildDataSectionId _0024WdC();
+	public abstract GuildDataSectionId _0024ReC();
 
-	public int _0024aDC()
+	public int _0024veC()
 	{
 		return ClientVersion;
 	}
 
-	public virtual void _0024ADC()
+	public virtual void _0024VeC()
 	{
 		m_clientVersion++;
 		m_clientVersion = (ushort)((m_clientVersion == 0) ? 1 : m_clientVersion);
 	}
 
-	public virtual bool _0024bDC(int _1)
+	public virtual bool _0024weC(int p1)
 	{
-		if (_1 == 0 || ClientVersion != _1)
+		if (p1 == 0 || ClientVersion != p1)
 		{
 			return true;
 		}

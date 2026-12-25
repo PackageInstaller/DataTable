@@ -35,28 +35,28 @@ public sealed class UnRealSeaStarBonusUICtrl : UIControllerBase
 		}
 	}
 
-	public void Show(ConfigDataUnrealSeaSetting _1)
+	public void Show(ConfigDataUnrealSeaSetting p1)
 	{
-		if (_1 == null || _1.RewardStartID <= 0 || _1.RewardEndID < _1.RewardStartID)
+		if (p1 == null || p1.RewardStartID <= 0 || p1.RewardEndID < p1.RewardStartID)
 		{
-			SetBonusGroupActive(_1: false);
+			SetBonusGroupActive(p1: false);
 			m_RwdInfos.Clear();
 			m_txtTotalStarCount.SetTextSafely(string.Empty);
 			return;
 		}
-		SetBonusGroupActive(_1: true);
+		SetBonusGroupActive(p1: true);
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		if (playerContext == null || playerContext.GamePlayer == null)
 		{
-			SetBonusGroupActive(_1: false);
+			SetBonusGroupActive(p1: false);
 			m_RwdInfos.Clear();
 			m_txtTotalStarCount.SetTextSafely(string.Empty);
 			return;
 		}
-		int num = playerContext.GamePlayer._0024UzD(_1.ActivityID);
+		int num = playerContext.GamePlayer._0024Wae(p1.ActivityID);
 		int i = 0;
 		m_RwdInfos.Clear();
-		for (int j = _1.RewardStartID; j <= _1.RewardEndID; j++)
+		for (int j = p1.RewardStartID; j <= p1.RewardEndID; j++)
 		{
 			ConfigDataUnrealSeaStarRewardInfo configDataUnrealSeaStarRewardInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaStarRewardInfo(j);
 			if (configDataUnrealSeaStarRewardInfo != null)
@@ -66,35 +66,35 @@ public sealed class UnRealSeaStarBonusUICtrl : UIControllerBase
 		}
 		if (m_RwdInfos.Count == 0)
 		{
-			SetBonusGroupActive(_1: false);
+			SetBonusGroupActive(p1: false);
 			m_txtTotalStarCount.SetTextSafely(num.ToString());
 			return;
 		}
 		if (m_goItemRoot != null)
 		{
-			int num2 = 0;
+			int p2 = 0;
 			foreach (ConfigDataUnrealSeaStarRewardInfo rwdInfo in m_RwdInfos)
 			{
 				if (i < m_goItemRoot.transform.childCount)
 				{
 					Transform child = m_goItemRoot.transform.GetChild(i);
-					child.SetActiveSafely(_1: true);
-					child.GetComponent<UnRealSeaStarItemUICtrl>().Show(rwdInfo, _1.ActivityID, num, num2, num >= rwdInfo.StarCount, playerContext.GamePlayer._0024TzD(rwdInfo.ID));
+					child.SetActiveSafely(p2: true);
+					child.GetComponent<UnRealSeaStarItemUICtrl>().Show(rwdInfo, p1.ActivityID, num, p2, num >= rwdInfo.StarCount, playerContext.GamePlayer._0024Vae(rwdInfo.ID));
 				}
-				num2 = rwdInfo.StarCount;
+				p2 = rwdInfo.StarCount;
 				i++;
 			}
 			for (; i < m_goItemRoot.transform.childCount; i++)
 			{
-				m_goItemRoot.transform.GetChild(i).SetActiveSafely(_1: false);
+				m_goItemRoot.transform.GetChild(i).SetActiveSafely(p2: false);
 			}
 		}
 		m_txtTotalStarCount.SetTextSafely(num.ToString());
 	}
 
-	private void SetBonusGroupActive(bool _1)
+	private void SetBonusGroupActive(bool p1)
 	{
-		m_gotGroup.SetActiveSafely(_1);
-		m_goItemRoot.SetActiveSafely(_1);
+		m_gotGroup.SetActiveSafely(p1);
+		m_goItemRoot.SetActiveSafely(p1);
 	}
 }

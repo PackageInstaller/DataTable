@@ -8,65 +8,65 @@ public class BattleEventTrigger
 {
 	public readonly ConfigDataBattleEventTriggerInfo m_triggerInfo;
 
-	private BattleEventTriggerStatus _0024BV;
+	private BattleEventTriggerStatus _0024nV;
 
-	private int _0024Aq;
+	private int _0024NV;
 
-	private HashSet<int> _0024bq;
+	private HashSet<int> _0024oV;
 
-	public BattleEventTrigger(ConfigDataBattleEventTriggerInfo _1)
+	public BattleEventTrigger(ConfigDataBattleEventTriggerInfo p1)
 	{
-		m_triggerInfo = _1;
+		m_triggerInfo = p1;
 	}
 
-	public BattleEventTriggerStatus _0024CYA()
+	public BattleEventTriggerStatus _0024WYA()
 	{
-		return _0024BV;
+		return _0024nV;
 	}
 
-	public int _0024dYA()
+	public int _0024xYA()
 	{
 		return m_triggerInfo.ID;
 	}
 
-	public BattleEventTriggerType _0024DYA()
+	public BattleEventTriggerType _0024XYA()
 	{
 		return m_triggerInfo.TriggerType;
 	}
 
-	public void _0024eYA()
+	public void _0024yYA()
 	{
-		_0024BV = BattleEventTriggerStatus.Success;
+		_0024nV = BattleEventTriggerStatus.Success;
 	}
 
-	public bool _0024BOA(int _1, bool _1, int _1)
+	public bool _0024YYA(int p1, bool p2, int p3)
 	{
-		if (!_1)
+		if (!p2)
 		{
-			if (_0024bq == null)
+			if (_0024oV == null)
 			{
-				_0024bq = new HashSet<int>();
+				_0024oV = new HashSet<int>();
 			}
-			if (!_0024bq.Add(_1))
+			if (!_0024oV.Add(p1))
 			{
 				return false;
 			}
 		}
-		_0024Aq++;
-		return _0024Aq >= _1;
+		_0024NV++;
+		return _0024NV >= p3;
 	}
 
-	public void _0024EYA()
+	public void _0024zYA()
 	{
-		_0024BV = BattleEventTriggerStatus.Fail;
+		_0024nV = BattleEventTriggerStatus.Fail;
 	}
 
-	public void _0024fYA(BattleEventTriggerStatus _1)
+	public void _0024ZYA(BattleEventTriggerStatus p1)
 	{
-		_0024BV = _1;
+		_0024nV = p1;
 	}
 
-	public virtual ConfigDataSceneActionGroup _0024rEd(Dictionary<int, bool> _1, IBattleCompBasicCtx _1)
+	public virtual ConfigDataSceneActionGroup _0024tFd(Dictionary<int, bool> p1, IBattleCompBasicCtx p2)
 	{
 		if (m_triggerInfo.TriggerSceneActionGroupList.Count == 0)
 		{
@@ -74,7 +74,7 @@ public class BattleEventTrigger
 		}
 		if (m_triggerInfo.TriggerSceneActionGroupList.Count == 1)
 		{
-			if (_1.ContainsKey(m_triggerInfo.TriggerSceneActionGroupList.get_Item(0).ConfigSceneActionGroup.ID))
+			if (p1.ContainsKey(m_triggerInfo.TriggerSceneActionGroupList.get_Item(0).ConfigSceneActionGroup.ID))
 			{
 				return null;
 			}
@@ -87,8 +87,8 @@ public class BattleEventTrigger
 			{
 				return -1;
 			}
-			return (!_1.ContainsKey(configDataSceneActionGroup.ConfigSceneActionGroup.ID)) ? configDataSceneActionGroup.Weight : 0;
-		}, (int num2) => _1._0024fDC(num2));
+			return (!p1.ContainsKey(configDataSceneActionGroup.ConfigSceneActionGroup.ID)) ? configDataSceneActionGroup.Weight : 0;
+		}, (int p3) => p2._0024aEC(p3));
 		if (num < 0 || num >= m_triggerInfo.TriggerSceneActionGroupList.Count)
 		{
 			return null;

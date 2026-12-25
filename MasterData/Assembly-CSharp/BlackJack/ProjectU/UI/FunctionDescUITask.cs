@@ -8,7 +8,7 @@ using UnityEngine.Events;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FunctionDescUITask(string _1) : UITask(typeof(FunctionDescUITask).Name)
+public class FunctionDescUITask(string p1) : UITask(typeof(FunctionDescUITask).Name)
 {
 	private enum ShowEnum
 	{
@@ -54,36 +54,36 @@ public class FunctionDescUITask(string _1) : UITask(typeof(FunctionDescUITask).N
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FunctionDescUITask StartTask(GameFunctionType _1)
+	public static FunctionDescUITask StartTask(GameFunctionType p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(FunctionDescUITask).Name);
-		uIIntentCustom.SetParam("functionType", _1);
+		uIIntentCustom.SetParam("functionType", p1);
 		uIIntentCustom.SetParam("showType", ShowEnum.Function);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as FunctionDescUITask;
 	}
 
-	public static FunctionDescUITask StartTask(ConfigDataOperationalActivityDescription _1)
+	public static FunctionDescUITask StartTask(ConfigDataOperationalActivityDescription p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(FunctionDescUITask).Name);
-		uIIntentCustom.SetParam("operationDescInfo", _1);
+		uIIntentCustom.SetParam("operationDescInfo", p1);
 		uIIntentCustom.SetParam("showType", ShowEnum.OperationActivity);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as FunctionDescUITask;
 	}
 
-	public static FunctionDescUITask StartTask(ConfigDataCardContentDescription _1, UnityAction<string, string> _1 = null)
+	public static FunctionDescUITask StartTask(ConfigDataCardContentDescription p1, UnityAction<string, string> p2 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(FunctionDescUITask).Name);
-		uIIntentCustom.SetParam("cardDesc", _1);
-		uIIntentCustom.SetParam("cardDescClickEvent", _1);
+		uIIntentCustom.SetParam("cardDesc", p1);
+		uIIntentCustom.SetParam("cardDescClickEvent", p2);
 		uIIntentCustom.SetParam("showType", ShowEnum.CardDesc);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as FunctionDescUITask;
 	}
 
-	public static ConfigDataExplainDescription GetFunctionExplainConfig(GameFunctionType _1)
+	public static ConfigDataExplainDescription GetFunctionExplainConfig(GameFunctionType p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataExplainDescription> item in ConfigDataLoader.Instance.GetAllConfigDataExplainDescription())
 		{
-			if (item.Value.GameFunctionType == _1)
+			if (item.Value.GameFunctionType == p1)
 			{
 				return item.Value;
 			}
@@ -91,27 +91,27 @@ public class FunctionDescUITask(string _1) : UITask(typeof(FunctionDescUITask).N
 		return null;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		Singleton<EventManager>.Instance._0024qNb(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
-		return base.OnStart(_1, _1);
+		Singleton<EventManager>.Instance._0024wob(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		Singleton<EventManager>.Instance._0024qNb(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
-		return base.OnResume(_1, _1);
+		Singleton<EventManager>.Instance._0024wob(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.GuideGraphicShowEnd, OnGraphicShowEnd);
 		base.OnStop();
 		if (m_controller != null)
 		{
@@ -126,7 +126,7 @@ public class FunctionDescUITask(string _1) : UITask(typeof(FunctionDescUITask).N
 		m_controller = m_uiCtrlArray[0] as FunctionDescUIController;
 		if (m_controller != null)
 		{
-			m_controller.SetButtonClickListener("m_blackBGButton", delegate
+			m_controller.SetButtonClickListener("m_blackBGButton", (UIControllerBase p1) =>
 			{
 				CloseTask();
 			});
@@ -161,7 +161,7 @@ public class FunctionDescUITask(string _1) : UITask(typeof(FunctionDescUITask).N
 		}
 	}
 
-	private void OnGuideGraphicButtonClick(UIControllerBase _1)
+	private void OnGuideGraphicButtonClick(UIControllerBase p1)
 	{
 		UIIntentCustom uIIntentCustom = m_currIntent as UIIntentCustom;
 		ShowEnum structParam = uIIntentCustom.GetStructParam<ShowEnum>("showType");
@@ -183,14 +183,14 @@ public class FunctionDescUITask(string _1) : UITask(typeof(FunctionDescUITask).N
 		}
 		if (list.Count != 0)
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.GuideGraphicShow, list);
+			Singleton<EventManager>.Instance._0024BOb(EventID.GuideGraphicShow, list);
 			PlayUIProcess(m_controller.CreateUIProcess());
 		}
 	}
 
 	private void CloseTask()
 	{
-		PlayUIProcess(m_controller.CreateUIProcess(), _1: true, delegate
+		PlayUIProcess(m_controller.CreateUIProcess(), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 		});

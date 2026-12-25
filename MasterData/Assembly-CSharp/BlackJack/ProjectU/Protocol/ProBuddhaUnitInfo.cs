@@ -114,16 +114,16 @@ public sealed class ProBuddhaUnitInfo : IMessage<ProBuddhaUnitInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProBuddhaUnitInfo(ProBuddhaUnitInfo _1)
+	public ProBuddhaUnitInfo(ProBuddhaUnitInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		NextRefreshTime_ = _1.NextRefreshTime_;
-		TodayDailyLevelId_ = _1.TodayDailyLevelId_;
-		SupportPoint_ = _1.SupportPoint_;
-		BoughtAffixIds_ = _1.BoughtAffixIds_.Clone();
-		LevelGroupInfos_ = _1.LevelGroupInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		NextRefreshTime_ = p1.NextRefreshTime_;
+		TodayDailyLevelId_ = p1.TodayDailyLevelId_;
+		SupportPoint_ = p1.SupportPoint_;
+		BoughtAffixIds_ = p1.BoughtAffixIds_.Clone();
+		LevelGroupInfos_ = p1.LevelGroupInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,47 +133,47 @@ public sealed class ProBuddhaUnitInfo : IMessage<ProBuddhaUnitInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBuddhaUnitInfo);
+		return Equals(p1 as ProBuddhaUnitInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBuddhaUnitInfo _1)
+	public bool Equals(ProBuddhaUnitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (NextRefreshTime != _1.NextRefreshTime)
+		if (NextRefreshTime != p1.NextRefreshTime)
 		{
 			return false;
 		}
-		if (TodayDailyLevelId != _1.TodayDailyLevelId)
+		if (TodayDailyLevelId != p1.TodayDailyLevelId)
 		{
 			return false;
 		}
-		if (SupportPoint != _1.SupportPoint)
+		if (SupportPoint != p1.SupportPoint)
 		{
 			return false;
 		}
-		if (!BoughtAffixIds_.Equals(_1.BoughtAffixIds_))
+		if (!BoughtAffixIds_.Equals(p1.BoughtAffixIds_))
 		{
 			return false;
 		}
-		if (!LevelGroupInfos_.Equals(_1.LevelGroupInfos_))
+		if (!LevelGroupInfos_.Equals(p1.LevelGroupInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,33 +212,33 @@ public sealed class ProBuddhaUnitInfo : IMessage<ProBuddhaUnitInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (NextRefreshTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(NextRefreshTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(NextRefreshTime);
 		}
 		if (TodayDailyLevelId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(TodayDailyLevelId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(TodayDailyLevelId);
 		}
 		if (SupportPoint != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SupportPoint);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SupportPoint);
 		}
-		BoughtAffixIds_.WriteTo(_1, _repeated_BoughtAffixIds_codec);
-		LevelGroupInfos_.WriteTo(_1, _repeated_LevelGroupInfos_codec);
+		BoughtAffixIds_.WriteTo(p1, _repeated_BoughtAffixIds_codec);
+		LevelGroupInfos_.WriteTo(p1, _repeated_LevelGroupInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,61 +272,61 @@ public sealed class ProBuddhaUnitInfo : IMessage<ProBuddhaUnitInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBuddhaUnitInfo _1)
+	public void MergeFrom(ProBuddhaUnitInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.NextRefreshTime != 0L)
+			if (p1.NextRefreshTime != 0L)
 			{
-				NextRefreshTime = _1.NextRefreshTime;
+				NextRefreshTime = p1.NextRefreshTime;
 			}
-			if (_1.TodayDailyLevelId != 0)
+			if (p1.TodayDailyLevelId != 0)
 			{
-				TodayDailyLevelId = _1.TodayDailyLevelId;
+				TodayDailyLevelId = p1.TodayDailyLevelId;
 			}
-			if (_1.SupportPoint != 0)
+			if (p1.SupportPoint != 0)
 			{
-				SupportPoint = _1.SupportPoint;
+				SupportPoint = p1.SupportPoint;
 			}
-			BoughtAffixIds_.Add(_1.BoughtAffixIds_);
-			LevelGroupInfos_.Add(_1.LevelGroupInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			BoughtAffixIds_.Add(p1.BoughtAffixIds_);
+			LevelGroupInfos_.Add(p1.LevelGroupInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				NextRefreshTime = _1.ReadInt64();
+				NextRefreshTime = p1.ReadInt64();
 				break;
 			case 24u:
-				TodayDailyLevelId = _1.ReadInt32();
+				TodayDailyLevelId = p1.ReadInt32();
 				break;
 			case 32u:
-				SupportPoint = _1.ReadInt32();
+				SupportPoint = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
-				BoughtAffixIds_.AddEntriesFrom(_1, _repeated_BoughtAffixIds_codec);
+				BoughtAffixIds_.AddEntriesFrom(p1, _repeated_BoughtAffixIds_codec);
 				break;
 			case 50u:
-				LevelGroupInfos_.AddEntriesFrom(_1, _repeated_LevelGroupInfos_codec);
+				LevelGroupInfos_.AddEntriesFrom(p1, _repeated_LevelGroupInfos_codec);
 				break;
 			}
 		}

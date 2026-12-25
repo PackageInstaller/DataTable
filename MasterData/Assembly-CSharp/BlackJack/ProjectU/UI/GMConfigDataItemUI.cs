@@ -29,21 +29,21 @@ public class GMConfigDataItemUI : ScrollItemBaseUIController
 	[AutoBind("./text6", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_totalConfigNumText;
 
-	public void SetItemData(ConfigDataLoadInfo _1)
+	public void SetItemData(ConfigDataLoadInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			this.SetActiveSafely(_1: false);
+			this.SetActiveSafely(p2: false);
 			return;
 		}
-		this.SetActiveSafely(_1: true);
+		this.SetActiveSafely(p2: true);
 		m_image.SetAlpha((m_itemIndex % 2 == 0) ? 0.5f : 0.25f);
 		m_indexText.text = m_itemIndex.ToString();
-		m_configNametext.text = _1.ConfigName;
-		m_allLoadedConfigNumText.text = _1.AllLoadedConfigNum.ToString();
-		m_usedConfigNumText.text = _1.UsedConfigNum.ToString();
-		m_loadedAssetNumText.text = _1.LoadedAssetNum.ToString();
-		m_allAssetNumText.text = _1.AllAssetNum.ToString();
-		m_totalConfigNumText.text = _1.AllConfigNum.ToString();
+		m_configNametext.text = p1.ConfigName;
+		m_allLoadedConfigNumText.text = p1.AllLoadedConfigNum.ToString();
+		m_usedConfigNumText.text = p1.UsedConfigNum.ToString();
+		m_loadedAssetNumText.text = p1.LoadedAssetNum.ToString();
+		m_allAssetNumText.text = p1.AllAssetNum.ToString();
+		m_totalConfigNumText.text = p1.AllConfigNum.ToString();
 	}
 }

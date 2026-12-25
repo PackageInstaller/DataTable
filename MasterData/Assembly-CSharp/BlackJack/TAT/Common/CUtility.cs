@@ -10,33 +10,33 @@ public class CUtility : Singleton<CUtility>
 		Singleton<CTimerManager>.Instance().Update();
 	}
 
-	public void CreateTriangleGroups(List<CTriangle> _1, Vector3[] _1, ICollection<CTriangleGroup> _1, bool _1 = false)
+	public void CreateTriangleGroups(List<CTriangle> p1, Vector3[] p2, ICollection<CTriangleGroup> p3, bool p4 = false)
 	{
-		if (_1 != null)
+		if (p3 != null)
 		{
-			List<CTriangle> list = new List<CTriangle>(_1);
+			List<CTriangle> list = new List<CTriangle>(p1);
 			while (list.Count > 0)
 			{
 				CTriangleGroup cTriangleGroup = new CTriangleGroup();
-				cTriangleGroup.Merge(list, _1, _1);
-				_1.Add(cTriangleGroup);
+				cTriangleGroup.Merge(list, p2, p4);
+				p3.Add(cTriangleGroup);
 			}
 		}
 	}
 
-	public void CreateTriangleGroups(List<int> _1, Vector3[] _1, ICollection<CTriangleGroup> _1, bool _1 = false)
+	public void CreateTriangleGroups(List<int> p1, Vector3[] p2, ICollection<CTriangleGroup> p3, bool p4 = false)
 	{
-		List<CTriangle> list = new List<CTriangle>(_1.Count / 3);
-		for (int i = 0; i < _1.Count; i += 3)
+		List<CTriangle> list = new List<CTriangle>(p1.Count / 3);
+		for (int i = 0; i < p1.Count; i += 3)
 		{
-			int[] array = new int[3]
+			int[] p5 = new int[3]
 			{
-				_1.get_Item(i),
-				_1.get_Item(i + 1),
-				_1.get_Item(i + 2)
+				p1.get_Item(i),
+				p1.get_Item(i + 1),
+				p1.get_Item(i + 2)
 			};
-			list.Add(new CTriangle(array));
+			list.Add(new CTriangle(p5));
 		}
-		CreateTriangleGroups(list, _1, _1, _1);
+		CreateTriangleGroups(list, p2, p3, p4);
 	}
 }

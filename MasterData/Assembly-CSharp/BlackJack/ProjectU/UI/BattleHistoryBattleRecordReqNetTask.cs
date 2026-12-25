@@ -13,11 +13,11 @@ public class BattleHistoryBattleRecordReqNetTask : BattleHistoryNetTaskBase<Batt
 
 	public BattleRecord battleRecord { get; private set; }
 
-	public BattleHistoryBattleRecordReqNetTask(BattleType _1, int _1, ulong _1)
+	public BattleHistoryBattleRecordReqNetTask(BattleType p1, int p2, ulong p3)
 	{
-		battleType = _1;
-		battleSceneId = _1;
-		recordInstanceId = _1;
+		battleType = p1;
+		battleSceneId = p2;
+		recordInstanceId = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,10 +32,10 @@ public class BattleHistoryBattleRecordReqNetTask : BattleHistoryNetTaskBase<Batt
 		m_playerContext.EventOnGetPassLevelRecordBattleRecordAck -= OnRecordReqAck;
 	}
 
-	protected void OnRecordReqAck(int _1, BattleType _1, int _1, ulong _1, BattleRecord _1)
+	protected void OnRecordReqAck(int p1, BattleType p2, int p3, ulong p4, BattleRecord p5)
 	{
-		Result = _1;
-		battleRecord = _1;
+		Result = p1;
+		battleRecord = p5;
 		OnTransactionComplete();
 	}
 

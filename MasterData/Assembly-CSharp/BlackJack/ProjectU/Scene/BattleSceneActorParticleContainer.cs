@@ -16,9 +16,9 @@ public class BattleSceneActorParticleContainer : MonoBehaviour
 
 	private SceneActorMaterialHandle.ActorMaterialType m_actorMaterialState;
 
-	public void Init(ActorBase _1)
+	public void Init(ActorBase p1)
 	{
-		m_sceneActor = _1;
+		m_sceneActor = p1;
 		m_sceneActor.SceneActorMaterialHandle.EventOnValueChange += EventOnChangeMaterial;
 	}
 
@@ -38,28 +38,28 @@ public class BattleSceneActorParticleContainer : MonoBehaviour
 		UnInit();
 	}
 
-	public void AddParticle(ParticleActor _1)
+	public void AddParticle(ParticleActor p1)
 	{
-		if (!mParticleActors.Contains(_1))
+		if (!mParticleActors.Contains(p1))
 		{
-			mParticleActors.Add(_1);
+			mParticleActors.Add(p1);
 			SetParticle();
 			if (m_actorMaterialState == SceneActorMaterialHandle.ActorMaterialType.Transparent)
 			{
-				_1._0024wob();
+				p1._0024cpb();
 			}
 		}
 	}
 
-	public void RemoveParticle(ParticleActor _1)
+	public void RemoveParticle(ParticleActor p1)
 	{
-		mParticleActors.Remove(_1);
+		mParticleActors.Remove(p1);
 	}
 
-	public void SetParticlePlayback(float _1, bool _1)
+	public void SetParticlePlayback(float p1, bool p2)
 	{
-		m_speed = _1;
-		m_useUnscaledTime = !_1;
+		m_speed = p1;
+		m_useUnscaledTime = !p2;
 		SetParticle();
 	}
 
@@ -83,10 +83,10 @@ public class BattleSceneActorParticleContainer : MonoBehaviour
 		}
 	}
 
-	public void EventOnChangeMaterial(SceneActorMaterialHandle.ActorMaterialType _1, float _1, params object[] _1)
+	public void EventOnChangeMaterial(SceneActorMaterialHandle.ActorMaterialType p1, float p2, params object[] p3)
 	{
-		m_actorMaterialState = _1;
-		switch (_1)
+		m_actorMaterialState = p1;
+		switch (p1)
 		{
 		case SceneActorMaterialHandle.ActorMaterialType.Normal:
 		case SceneActorMaterialHandle.ActorMaterialType.ActionEndGray:
@@ -104,7 +104,7 @@ public class BattleSceneActorParticleContainer : MonoBehaviour
 		{
 			if (!(mParticleActor == null))
 			{
-				mParticleActor._0024wob();
+				mParticleActor._0024cpb();
 			}
 		}
 	}
@@ -115,7 +115,7 @@ public class BattleSceneActorParticleContainer : MonoBehaviour
 		{
 			if (!(mParticleActor == null))
 			{
-				mParticleActor._0024Wob();
+				mParticleActor._0024Cpb();
 			}
 		}
 	}

@@ -4,13 +4,13 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IJewelryPlanDataContainerBase
 {
-	List<JewelryPlanInfo> _0024mbE(int _1);
+	List<JewelryPlanInfo> _0024bCE(int p1);
 
-	JewelryPlanInfo _0024MbE(int _1);
+	JewelryPlanInfo _0024BCE(int p1);
 
-	JewelryPlanInfo _0024nbE(int _1, int _1);
+	JewelryPlanInfo _0024cCE(int p1, int p2);
 
-	bool _0024NbE(JewelryPlanInfo _1);
+	bool _0024CCE(JewelryPlanInfo p1);
 
-	bool _0024obE(int _1, int _1);
+	bool _0024dCE(int p1, int p2);
 }

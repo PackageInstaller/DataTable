@@ -58,58 +58,58 @@ public sealed class ShowRewardUIController : UIControllerBase
 
 	public event Action EventOnCloseCb;
 
-	public UIProcess CreateUIProcess(bool _1 = false)
+	public UIProcess CreateUIProcess(bool p1 = false)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "ShowFirst" : "ShowNormal", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "ShowFirst" : "ShowNormal", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void PlayRewardState(bool _1, bool _1, Action _1 = null)
+	public void PlayRewardState(bool p1, bool p2, Action p3 = null)
 	{
-		m_panelState.SetToUIStateExtra(_1 ? "ShowFirst" : "ShowNormal", _1, _1: true, delegate
+		m_panelState.SetToUIStateExtra(p2 ? "ShowFirst" : "ShowNormal", p1, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 		});
 	}
 
 	public void CleanInfo()
 	{
-		m_smallGroup.SetActiveSafely(_1: false);
-		m_loopScrollView.SetActiveSafely(_1: false);
+		m_smallGroup.SetActiveSafely(p2: false);
+		m_loopScrollView.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateRewardBg(List<BagItem> _1)
+	public void UpdateRewardBg(List<BagItem> p1)
 	{
-		m_smallGroup.SetActiveSafely(_1: false);
-		m_loopScrollView.SetActiveSafely(_1: false);
-		if (_1.Count <= 5)
+		m_smallGroup.SetActiveSafely(p2: false);
+		m_loopScrollView.SetActiveSafely(p2: false);
+		if (p1.Count <= 5)
 		{
-			m_smallGroup.SetActiveSafely(_1: true);
+			m_smallGroup.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_loopScrollView.SetActiveSafely(_1: true);
+			m_loopScrollView.SetActiveSafely(p2: true);
 		}
 	}
 
-	public void UpdateReward(List<BagItem> _1, bool _1, bool _1)
+	public void UpdateReward(List<BagItem> p1, bool p2, bool p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("in ShowRewardUIController, UpdateReward error!");
 			return;
 		}
-		m_canItemClick = _1;
+		m_canItemClick = p2;
 		m_listItems.Clear();
-		m_listItems.AddRange(_1);
-		if (_1)
+		m_listItems.AddRange(p1);
+		if (p3)
 		{
 			m_listItems.Sort(SortBagItems);
 		}
-		if (_1.Count <= 5)
+		if (p1.Count <= 5)
 		{
 			ShowSmallItems(m_listItems);
 		}
@@ -119,26 +119,26 @@ public sealed class ShowRewardUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateModeType(string _1)
+	public void UpdateModeType(string p1)
 	{
-		m_itemReturnTip.SetActiveSafely(_1: false);
-		if (_1 == "ItemReturn")
+		m_itemReturnTip.SetActiveSafely(p2: false);
+		if (p1 == "ItemReturn")
 		{
-			m_itemReturnTip.SetActiveSafely(_1: true);
+			m_itemReturnTip.SetActiveSafely(p2: true);
 		}
 	}
 
-	private int SortBagItems(BagItem _1, BagItem _1)
+	private int SortBagItems(BagItem p1, BagItem p2)
 	{
-		Rarity itemRarity = UIUtility.GetItemRarity(_1.m_itemId, _1.m_type);
-		Rarity itemRarity2 = UIUtility.GetItemRarity(_1.m_itemId, _1.m_type);
-		int num = ((_1.ItemConfig != null) ? _1.ItemConfig.RewardSortIndex : 0);
-		int num2 = ((_1.ItemConfig != null) ? _1.ItemConfig.RewardSortIndex : 0);
+		Rarity itemRarity = UIUtility.GetItemRarity(p1.m_itemId, p1.m_type);
+		Rarity itemRarity2 = UIUtility.GetItemRarity(p2.m_itemId, p2.m_type);
+		int num = ((p1.ItemConfig != null) ? p1.ItemConfig.RewardSortIndex : 0);
+		int num2 = ((p2.ItemConfig != null) ? p2.ItemConfig.RewardSortIndex : 0);
 		int num3 = 0;
 		int num4 = 0;
 		int num5 = 0;
-		IRewardItem rewardItem = _1 as IRewardItem;
-		IRewardItem rewardItem2 = _1 as IRewardItem;
+		IRewardItem rewardItem = p1 as IRewardItem;
+		IRewardItem rewardItem2 = p2 as IRewardItem;
 		if (rewardItem != null && rewardItem.RwdState == RewardItemWithTagUIController.ERewardState.ExtraReward)
 		{
 			num4 = (int)rewardItem.RwdState;
@@ -149,7 +149,7 @@ public sealed class ShowRewardUIController : UIControllerBase
 		}
 		int num6 = num2 - num;
 		int num7 = itemRarity2 - itemRarity;
-		int result = _1.m_itemId - _1.m_itemId;
+		int result = p1.m_itemId - p2.m_itemId;
 		num3 = num4 - num5;
 		int num8 = 0;
 		if (num3 != 0)
@@ -167,15 +167,15 @@ public sealed class ShowRewardUIController : UIControllerBase
 		return result;
 	}
 
-	private void ShowSmallItems(List<BagItem> _1)
+	private void ShowSmallItems(List<BagItem> p1)
 	{
-		m_smallGroup.SetActiveSafely(_1: true);
+		m_smallGroup.SetActiveSafely(p2: true);
 		m_smallItemPool.Deactive();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
 			RewardItemWithTagUIController rewardItemWithTagUIController = m_smallItemPool.Allocate(out var _);
 			rewardItemWithTagUIController.Init();
-			BagItem bagItem = _1.get_Item(i);
+			BagItem bagItem = p1.get_Item(i);
 			if (bagItem.m_type == ItemType.ItemType_Soul)
 			{
 				rewardItemWithTagUIController.SetItemInfo(bagItem, bagItem.m_count > 1);
@@ -189,48 +189,48 @@ public sealed class ShowRewardUIController : UIControllerBase
 			int num = i % 5;
 			if (num == 0 || num == 2 || num == 4)
 			{
-				rewardItemWithTagUIController.ItemCtrl.ShowListUpState(_1: true);
+				rewardItemWithTagUIController.ItemCtrl.ShowListUpState(p1: true);
 			}
 			else
 			{
-				rewardItemWithTagUIController.ItemCtrl.ShowListUpState(_1: false);
+				rewardItemWithTagUIController.ItemCtrl.ShowListUpState(p1: false);
 			}
 		}
 	}
 
-	private void ShowBigItems(List<BagItem> _1)
+	private void ShowBigItems(List<BagItem> p1)
 	{
-		m_loopScrollView.SetActiveSafely(_1: true);
+		m_loopScrollView.SetActiveSafely(p2: true);
 		m_pointObjPool.Deactive();
-		int count = _1.Count;
-		if (_1.Count <= 10)
+		int count = p1.Count;
+		if (p1.Count <= 10)
 		{
 			count = 10;
 		}
 		else
 		{
-			count = ((_1.Count % 5 == 0) ? _1.Count : (_1.Count / 5 * 5 + 5));
+			count = ((p1.Count % 5 == 0) ? p1.Count : (p1.Count / 5 * 5 + 5));
 		}
-		m_bagCache = _1;
+		m_bagCache = p1;
 		m_loopScrollView.totalCount = count;
 		m_loopScrollView.RefillCells();
 		m_loopScrollView.normalizedPosition = Vector2.one;
 		m_loopScrollView.enabled = true;
-		if (_1.Count <= 10)
+		if (p1.Count <= 10)
 		{
 			m_loopScrollView.enabled = false;
 		}
 		UpdatePointScrollViewRect();
 	}
 
-	public void SetCloseBtnActive(bool _1)
+	public void SetCloseBtnActive(bool p1)
 	{
-		m_clickButton.SetActiveSafely(_1);
+		m_clickButton.SetActiveSafely(p1);
 	}
 
-	public void SetCloseBtnTextActive(bool _1)
+	public void SetCloseBtnTextActive(bool p1)
 	{
-		m_clickBtnText.SetActiveSafely(_1);
+		m_clickBtnText.SetActiveSafely(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -240,10 +240,10 @@ public sealed class ShowRewardUIController : UIControllerBase
 		GameObject asset = AssetUtility.GetAsset<GameObject>(ConstDefine.m_rewardItemWithTagResPath);
 		m_smallItemPool.Setup(asset, m_smallGroup);
 		InitLoopScrollViewRect();
-		m_pointListObj.SetActiveSafely(_1: true);
-		m_pointImage.SetActiveSafely(_1: false);
+		m_pointListObj.SetActiveSafely(p2: true);
+		m_pointImage.SetActiveSafely(p2: false);
 		m_pointObjPool.Setup(m_pointImage.gameObject, m_pointListObj);
-		m_loopScrollView.onValueChanged.AddListener(delegate
+		m_loopScrollView.onValueChanged.AddListener((Vector2 p1) =>
 		{
 			RectTransform component = m_pointListObj.GetComponent<RectTransform>();
 			RectTransform component2 = m_contentObj.GetComponent<RectTransform>();
@@ -256,24 +256,24 @@ public sealed class ShowRewardUIController : UIControllerBase
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_rewardItemWithTagResPath));
 		PrefabControllerCreater.CreateAllControllers(gameObject);
 		gameObject.transform.SetParent(m_extraRwardPanelObj.transform, worldPositionStays: false);
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		m_listItemPool.GetPoolInfoByName("bagItem").prefab = gameObject;
 		m_listItemPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_listItemPool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		RewardItemWithTagUIController component = _1.gameObject.GetComponent<RewardItemWithTagUIController>();
+		RewardItemWithTagUIController component = p2.gameObject.GetComponent<RewardItemWithTagUIController>();
 		component.Init();
 		component.ItemCtrl.RegisterDefaultItemClick();
 		component.ItemCtrl.SetEnableItemClick(m_canItemClick);
 		component.RegisterItemNeedFillEvent(OnBagItemNeedFill);
 	}
 
-	private void OnBagItemNeedFill(UIControllerBase _1)
+	private void OnBagItemNeedFill(UIControllerBase p1)
 	{
-		RewardItemWithTagUIController rewardItemWithTagUIController = _1 as RewardItemWithTagUIController;
+		RewardItemWithTagUIController rewardItemWithTagUIController = p1 as RewardItemWithTagUIController;
 		if (rewardItemWithTagUIController == null)
 		{
 			return;
@@ -282,11 +282,11 @@ public sealed class ShowRewardUIController : UIControllerBase
 		int num = itemIndex % 5;
 		if (num == 0 || num == 2 || num == 4)
 		{
-			rewardItemWithTagUIController.ItemCtrl.ShowListUpState(_1: true);
+			rewardItemWithTagUIController.ItemCtrl.ShowListUpState(p1: true);
 		}
 		else
 		{
-			rewardItemWithTagUIController.ItemCtrl.ShowListUpState(_1: false);
+			rewardItemWithTagUIController.ItemCtrl.ShowListUpState(p1: false);
 		}
 		if (itemIndex < m_bagCache.Count)
 		{
@@ -304,7 +304,7 @@ public sealed class ShowRewardUIController : UIControllerBase
 		else
 		{
 			rewardItemWithTagUIController.ItemCtrl.SetNoItemInfo();
-			rewardItemWithTagUIController.ItemCtrl.SetNoItemState(_1: false);
+			rewardItemWithTagUIController.ItemCtrl.SetNoItemState(p1: false);
 		}
 	}
 

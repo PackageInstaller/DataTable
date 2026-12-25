@@ -9,8 +9,8 @@ public class BattlePassTabGreyItemUIController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_nameText;
 
-	public void UpdatePanel(string _1)
+	public void UpdatePanel(string p1)
 	{
-		m_nameText.text = _1;
+		m_nameText.text = p1;
 	}
 }

@@ -8,9 +8,9 @@ public sealed class CharacterInnerForceRefinedStartNetTask : NetWorkTaskBase
 {
 	public int CharId { get; private set; }
 
-	public CharacterInnerForceRefinedStartNetTask(int _1)
+	public CharacterInnerForceRefinedStartNetTask(int p1)
 	{
-		CharId = _1;
+		CharId = p1;
 		m_autoRetry = false;
 	}
 
@@ -32,9 +32,9 @@ public sealed class CharacterInnerForceRefinedStartNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnInnerForceRefinedStart(int _1, int _1, InnerForceRefinedInfo _1)
+	private void OnInnerForceRefinedStart(int p1, int p2, InnerForceRefinedInfo p3)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

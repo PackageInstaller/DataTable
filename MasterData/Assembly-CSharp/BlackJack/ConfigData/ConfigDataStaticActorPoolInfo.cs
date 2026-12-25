@@ -105,15 +105,15 @@ public sealed class ConfigDataStaticActorPoolInfo : IMessage<ConfigDataStaticAct
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataStaticActorPoolInfo(ConfigDataStaticActorPoolInfo _1)
+	public ConfigDataStaticActorPoolInfo(ConfigDataStaticActorPoolInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PoolType_ = _1.PoolType_;
-		Param1_ = _1.Param1_;
-		FilterType_ = _1.FilterType_;
-		FilterParams_ = _1.FilterParams_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PoolType_ = p1.PoolType_;
+		Param1_ = p1.Param1_;
+		FilterType_ = p1.FilterType_;
+		FilterParams_ = p1.FilterParams_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ConfigDataStaticActorPoolInfo : IMessage<ConfigDataStaticAct
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataStaticActorPoolInfo);
+		return Equals(p1 as ConfigDataStaticActorPoolInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataStaticActorPoolInfo _1)
+	public bool Equals(ConfigDataStaticActorPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PoolType != _1.PoolType)
+		if (PoolType != p1.PoolType)
 		{
 			return false;
 		}
-		if (Param1 != _1.Param1)
+		if (Param1 != p1.Param1)
 		{
 			return false;
 		}
-		if (FilterType != _1.FilterType)
+		if (FilterType != p1.FilterType)
 		{
 			return false;
 		}
-		if (!FilterParams_.Equals(_1.FilterParams_))
+		if (!FilterParams_.Equals(p1.FilterParams_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ConfigDataStaticActorPoolInfo : IMessage<ConfigDataStaticAct
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PoolType != StaticActorPoolType.StaticActorPoolType_Player)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)PoolType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)PoolType);
 		}
 		if (Param1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Param1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Param1);
 		}
 		if (FilterType != StaticActorPoolFilterType.StaticActorPoolFilterType_Default)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)FilterType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)FilterType);
 		}
-		FilterParams_.WriteTo(_1, _repeated_FilterParams_codec);
+		FilterParams_.WriteTo(p1, _repeated_FilterParams_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,32 +255,32 @@ public sealed class ConfigDataStaticActorPoolInfo : IMessage<ConfigDataStaticAct
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataStaticActorPoolInfo _1)
+	public void MergeFrom(ConfigDataStaticActorPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.PoolType != StaticActorPoolType.StaticActorPoolType_Player)
+		if (p1.PoolType != StaticActorPoolType.StaticActorPoolType_Player)
 		{
-			PoolType = _1.PoolType;
+			PoolType = p1.PoolType;
 		}
-		if (_1.Param1 != 0)
+		if (p1.Param1 != 0)
 		{
-			Param1 = _1.Param1;
+			Param1 = p1.Param1;
 		}
-		if (_1.FilterType != StaticActorPoolFilterType.StaticActorPoolFilterType_Default)
+		if (p1.FilterType != StaticActorPoolFilterType.StaticActorPoolFilterType_Default)
 		{
-			FilterType = _1.FilterType;
+			FilterType = p1.FilterType;
 		}
 		if (FilterParams_ == CommonFields.DefaultInts)
 		{
 			FilterParams_ = CommonFields.TempInts;
-			FilterParams_.Add(_1.FilterParams_);
+			FilterParams_.Add(p1.FilterParams_);
 			if (FilterParams_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -292,40 +292,40 @@ public sealed class ConfigDataStaticActorPoolInfo : IMessage<ConfigDataStaticAct
 		}
 		else
 		{
-			FilterParams_.Add(_1.FilterParams_);
+			FilterParams_.Add(p1.FilterParams_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				PoolType_ = (StaticActorPoolType)_1.ReadEnum();
+				PoolType_ = (StaticActorPoolType)p1.ReadEnum();
 				break;
 			case 32u:
-				Param1 = _1.ReadInt32();
+				Param1 = p1.ReadInt32();
 				break;
 			case 40u:
-				FilterType_ = (StaticActorPoolFilterType)_1.ReadEnum();
+				FilterType_ = (StaticActorPoolFilterType)p1.ReadEnum();
 				break;
 			case 48u:
 			case 50u:
 				if (FilterParams_ == CommonFields.DefaultInts)
 				{
 					FilterParams_ = CommonFields.TempInts;
-					FilterParams_.AddEntriesFrom(_1, _repeated_FilterParams_codec);
+					FilterParams_.AddEntriesFrom(p1, _repeated_FilterParams_codec);
 					if (FilterParams_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -337,7 +337,7 @@ public sealed class ConfigDataStaticActorPoolInfo : IMessage<ConfigDataStaticAct
 				}
 				else
 				{
-					FilterParams_.AddEntriesFrom(_1, _repeated_FilterParams_codec);
+					FilterParams_.AddEntriesFrom(p1, _repeated_FilterParams_codec);
 				}
 				break;
 			}

@@ -36,8 +36,8 @@ public class catmullTest : MonoBehaviour
 			Gizmos.color = Color.green;
 			for (int j = 0; j < 100; j++)
 			{
-				Vector3 vector = CatmullRom._0024Lqb(array, (float)j / 100f);
-				Vector3 to = CatmullRom._0024Lqb(array, (float)(j + 1) / 100f);
+				Vector3 vector = CatmullRom._0024tQb(array, (float)j / 100f);
+				Vector3 to = CatmullRom._0024tQb(array, (float)(j + 1) / 100f);
 				Gizmos.DrawLine(vector, to);
 			}
 		}

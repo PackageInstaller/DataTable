@@ -78,13 +78,13 @@ public sealed class ProHomeTravelEventTextProcessInfo : IMessage<ProHomeTravelEv
 	}
 
 	[DebuggerNonUserCode]
-	public ProHomeTravelEventTextProcessInfo(ProHomeTravelEventTextProcessInfo _1)
+	public ProHomeTravelEventTextProcessInfo(ProHomeTravelEventTextProcessInfo p1)
 		: this()
 	{
-		TextId_ = _1.TextId_;
-		EndTime_ = _1.EndTime_;
-		IsCompleted_ = _1.IsCompleted_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TextId_ = p1.TextId_;
+		EndTime_ = p1.EndTime_;
+		IsCompleted_ = p1.IsCompleted_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProHomeTravelEventTextProcessInfo : IMessage<ProHomeTravelEv
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProHomeTravelEventTextProcessInfo);
+		return Equals(p1 as ProHomeTravelEventTextProcessInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProHomeTravelEventTextProcessInfo _1)
+	public bool Equals(ProHomeTravelEventTextProcessInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TextId != _1.TextId)
+		if (TextId != p1.TextId)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		if (IsCompleted != _1.IsCompleted)
+		if (IsCompleted != p1.IsCompleted)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProHomeTravelEventTextProcessInfo : IMessage<ProHomeTravelEv
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TextId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TextId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TextId);
 		}
 		if (EndTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(EndTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(EndTime);
 		}
 		if (IsCompleted)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsCompleted);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsCompleted);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProHomeTravelEventTextProcessInfo : IMessage<ProHomeTravelEv
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProHomeTravelEventTextProcessInfo _1)
+	public void MergeFrom(ProHomeTravelEventTextProcessInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TextId != 0)
+			if (p1.TextId != 0)
 			{
-				TextId = _1.TextId;
+				TextId = p1.TextId;
 			}
-			if (_1.EndTime != 0L)
+			if (p1.EndTime != 0L)
 			{
-				EndTime = _1.EndTime;
+				EndTime = p1.EndTime;
 			}
-			if (_1.IsCompleted)
+			if (p1.IsCompleted)
 			{
-				IsCompleted = _1.IsCompleted;
+				IsCompleted = p1.IsCompleted;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TextId = _1.ReadInt32();
+				TextId = p1.ReadInt32();
 				break;
 			case 16u:
-				EndTime = _1.ReadInt64();
+				EndTime = p1.ReadInt64();
 				break;
 			case 24u:
-				IsCompleted = _1.ReadBool();
+				IsCompleted = p1.ReadBool();
 				break;
 			}
 		}

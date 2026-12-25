@@ -14,8 +14,8 @@ public class ConfinerCamera : ManualCamera
 
 	public Bounds localConfinerBounds => m_localBounds;
 
-	public ConfinerCamera(GameObject _1)
-		: base(_1)
+	public ConfinerCamera(GameObject p1)
+		: base(p1)
 	{
 	}
 
@@ -102,9 +102,9 @@ public class ConfinerCamera : ManualCamera
 		return new Bounds(Vector3.one * -15f, Vector3.one * 30f);
 	}
 
-	public override void Tick(float _1)
+	public override void Tick(float p1)
 	{
-		base.Tick(_1);
+		base.Tick(p1);
 		if (MainCamera != null)
 		{
 			AudioPlayUtility.Set3DListener(MainCamera.transform.position, MainCamera.transform.rotation);

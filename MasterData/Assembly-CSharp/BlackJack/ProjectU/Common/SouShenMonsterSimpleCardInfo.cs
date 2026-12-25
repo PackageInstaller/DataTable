@@ -4,16 +4,16 @@ namespace BlackJack.ProjectU.Common;
 
 public class SouShenMonsterSimpleCardInfo : SouShenSimpleCardInfo
 {
-	private readonly ConfigDataSouShenMonsterCardInfo _0024HSA;
+	private readonly ConfigDataSouShenMonsterCardInfo _0024AtA;
 
-	public SouShenMonsterSimpleCardInfo(ConfigDataSouShenCardInfo _1)
-		: base(_1)
+	public SouShenMonsterSimpleCardInfo(ConfigDataSouShenCardInfo p1)
+		: base(p1)
 	{
-		_0024HSA = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterCardInfo(_1.ID);
+		_0024AtA = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterCardInfo(p1.ID);
 	}
 
-	public override int _0024YHd()
+	public override int _0024Ajd()
 	{
-		return _0024HSA.CharacterId;
+		return _0024AtA.CharacterId;
 	}
 }

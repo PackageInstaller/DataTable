@@ -5,37 +5,37 @@ namespace BlackJack.ProjectU.Common;
 public class CardRecord
 {
 	[CompilerGenerated]
-	private ControllerId _0024XQ;
+	private ControllerId _0024Hr;
 
 	[CompilerGenerated]
-	private BattleSouShenCard _0024yQ;
+	private BattleSouShenCard _0024ir;
 
 	[CompilerGenerated]
-	private RecordType _0024YQ;
+	private RecordType _0024Ir;
 
 	[CompilerGenerated]
-	private int _0024zQ;
+	private int _0024jr;
 
 	[CompilerGenerated]
-	private int _0024ZQ;
+	private int _0024Jr;
 
 	[CompilerGenerated]
-	private int _0024ar;
+	private int _0024kr;
 
 	[CompilerGenerated]
-	private int _0024Ar;
+	private int _0024Kr;
 
 	public ControllerId ControllerId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024XQ;
+			return _0024Hr;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XQ = value;
+			_0024Hr = value;
 		}
 	}
 
@@ -44,12 +44,12 @@ public class CardRecord
 		[CompilerGenerated]
 		get
 		{
-			return _0024yQ;
+			return _0024ir;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yQ = value;
+			_0024ir = value;
 		}
 	}
 
@@ -58,12 +58,12 @@ public class CardRecord
 		[CompilerGenerated]
 		get
 		{
-			return _0024YQ;
+			return _0024Ir;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YQ = value;
+			_0024Ir = value;
 		}
 	}
 
@@ -72,12 +72,12 @@ public class CardRecord
 		[CompilerGenerated]
 		get
 		{
-			return _0024zQ;
+			return _0024jr;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zQ = value;
+			_0024jr = value;
 		}
 	}
 
@@ -86,12 +86,12 @@ public class CardRecord
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZQ;
+			return _0024Jr;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZQ = value;
+			_0024Jr = value;
 		}
 	}
 
@@ -100,12 +100,12 @@ public class CardRecord
 		[CompilerGenerated]
 		get
 		{
-			return _0024ar;
+			return _0024kr;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ar = value;
+			_0024kr = value;
 		}
 	}
 
@@ -114,12 +114,12 @@ public class CardRecord
 		[CompilerGenerated]
 		get
 		{
-			return _0024Ar;
+			return _0024Kr;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Ar = value;
+			_0024Kr = value;
 		}
 	}
 }

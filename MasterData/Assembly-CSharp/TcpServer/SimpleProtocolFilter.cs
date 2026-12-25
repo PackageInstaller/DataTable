@@ -12,9 +12,9 @@ public class SimpleProtocolFilter : ProtoFilter
 
 	private List<string> msgs = new List<string>();
 
-	public void input(byte[] _1)
+	public void input(byte[] p1)
 	{
-		buf = Combine(buf, _1);
+		buf = Combine(buf, p1);
 		while (buf.Length > HEADER_SIZE)
 		{
 			int num = BitConverter.ToInt32(buf, 0);
@@ -37,30 +37,30 @@ public class SimpleProtocolFilter : ProtoFilter
 		return result;
 	}
 
-	public byte[] pack(string _1)
+	public byte[] pack(string p1)
 	{
-		byte[] bytes = BitConverter.GetBytes(_1.Length);
+		byte[] bytes = BitConverter.GetBytes(p1.Length);
 		if (!BitConverter.IsLittleEndian)
 		{
 			Array.Reverse((Array)bytes);
 		}
-		byte[] bytes2 = Encoding.Default.GetBytes(_1);
+		byte[] bytes2 = Encoding.Default.GetBytes(p1);
 		return Combine(bytes, bytes2);
 	}
 
-	private static byte[] Combine(byte[] _1, byte[] _1)
+	private static byte[] Combine(byte[] p1, byte[] p2)
 	{
-		byte[] array = new byte[_1.Length + _1.Length];
-		Buffer.BlockCopy(_1, 0, array, 0, _1.Length);
-		Buffer.BlockCopy(_1, 0, array, _1.Length, _1.Length);
+		byte[] array = new byte[p1.Length + p2.Length];
+		Buffer.BlockCopy(p1, 0, array, 0, p1.Length);
+		Buffer.BlockCopy(p2, 0, array, p1.Length, p2.Length);
 		return array;
 	}
 
-	public byte[] Slice(byte[] _1, int _1, int _1)
+	public byte[] Slice(byte[] p1, int p2, int p3)
 	{
-		int num = _1 - _1;
+		int num = p3 - p2;
 		byte[] array = new byte[num];
-		Array.Copy(_1, _1, array, 0, num);
+		Array.Copy(p1, p2, array, 0, num);
 		return array;
 	}
 }

@@ -58,19 +58,19 @@ public class ActorMorphMouthController : MonoBehaviour
 		}
 	}
 
-	private void OnFadeFinish(int _1, float _1)
+	private void OnFadeFinish(int p1, float p2)
 	{
-		m_anim.SetOverrideValue(_1, 100f, _1);
+		m_anim.SetOverrideValue(p1, 100f, p2);
 	}
 
-	private void OnAnimStartPlay(ActorMorphAnimClipInfo _1, float _1, ActorMorphLayer _1)
+	private void OnAnimStartPlay(ActorMorphAnimClipInfo p1, float p2, ActorMorphLayer p3)
 	{
 		ActorMorphMouthInfo actorMorphMouthInfo = null;
-		if (_1 != null)
+		if (p1 != null)
 		{
 			for (int i = 0; i < m_customInfoList.Count; i++)
 			{
-				if (m_customInfoList.get_Item(i).clipName == _1.name)
+				if (m_customInfoList.get_Item(i).clipName == p1.name)
 				{
 					actorMorphMouthInfo = m_customInfoList.get_Item(i);
 					break;
@@ -88,18 +88,18 @@ public class ActorMorphMouthController : MonoBehaviour
 		}
 	}
 
-	public void StartTalk(bool _1 = true, bool _1 = true, string _1 = null)
+	public void StartTalk(bool p1 = true, bool p2 = true, string p3 = null)
 	{
 		m_isStopping = false;
-		m_needMouthAnimation = _1;
-		m_ignoreSound = _1;
+		m_needMouthAnimation = p1;
+		m_ignoreSound = p2;
 		if (m_ignoreSound)
 		{
 			StartTalkInternal();
 		}
 		if (m_needMouthAnimation && !m_ignoreSound)
 		{
-			m_soundChecker.Start(_1);
+			m_soundChecker.Start(p3);
 		}
 	}
 
@@ -122,9 +122,9 @@ public class ActorMorphMouthController : MonoBehaviour
 		m_isStopping = true;
 	}
 
-	private void OnPlayMouthAnimBySoundChecker(bool _1)
+	private void OnPlayMouthAnimBySoundChecker(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			StartTalkInternal();
 		}
@@ -134,49 +134,49 @@ public class ActorMorphMouthController : MonoBehaviour
 		}
 	}
 
-	private void AddMouthInfo(ActorMorphMouthShapeInfo _1)
+	private void AddMouthInfo(ActorMorphMouthShapeInfo p1)
 	{
 		int num = -1;
-		if (_1 != null)
+		if (p1 != null)
 		{
-			num = m_anim.GetBlendShapeIndex(_1.blendShapeName);
+			num = m_anim.GetBlendShapeIndex(p1.blendShapeName);
 			if (num < 0)
 			{
 				return;
 			}
 		}
-		float num2 = m_mouthPeriod + Random.RandomRange(-0.5f, 0.5f) * m_mouthPeriodRandomRange;
+		float p2 = m_mouthPeriod + Random.RandomRange(-0.5f, 0.5f) * m_mouthPeriodRandomRange;
 		if (m_preShapeInfo != null)
 		{
 			int blendShapeIndex = m_anim.GetBlendShapeIndex(m_preShapeInfo.blendShapeName);
 			if (blendShapeIndex >= 0)
 			{
-				ActorMorphFadeHandler fadeHandler = m_factorFadePool.GetFadeHandler(blendShapeIndex, _1: false);
+				ActorMorphFadeHandler fadeHandler = m_factorFadePool.GetFadeHandler(blendShapeIndex, p2: false);
 				if (fadeHandler == null)
 				{
-					fadeHandler = m_factorFadePool.GetFadeHandler(blendShapeIndex, _1: true);
-					fadeHandler.Start(blendShapeIndex, m_preShapeInfo.value, 0f, num2);
+					fadeHandler = m_factorFadePool.GetFadeHandler(blendShapeIndex, p2: true);
+					fadeHandler.Start(blendShapeIndex, m_preShapeInfo.value, 0f, p2);
 				}
 				else
 				{
-					fadeHandler.Start(blendShapeIndex, fadeHandler.curValue, 0f, num2);
+					fadeHandler.Start(blendShapeIndex, fadeHandler.curValue, 0f, p2);
 				}
 			}
 		}
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ActorMorphFadeHandler fadeHandler2 = m_factorFadePool.GetFadeHandler(num, _1: false);
+			ActorMorphFadeHandler fadeHandler2 = m_factorFadePool.GetFadeHandler(num, p2: false);
 			if (fadeHandler2 == null)
 			{
-				fadeHandler2 = m_factorFadePool.GetFadeHandler(num, _1: true);
-				fadeHandler2.Start(num, 0f, _1.value, num2);
+				fadeHandler2 = m_factorFadePool.GetFadeHandler(num, p2: true);
+				fadeHandler2.Start(num, 0f, p1.value, p2);
 			}
 			else
 			{
-				fadeHandler2.Start(num, fadeHandler2.curValue, _1.value, num2);
+				fadeHandler2.Start(num, fadeHandler2.curValue, p1.value, p2);
 			}
 		}
-		m_preShapeInfo = _1;
+		m_preShapeInfo = p1;
 	}
 
 	private ActorMorphMouthShapeInfo GetRandomShapeInfo()

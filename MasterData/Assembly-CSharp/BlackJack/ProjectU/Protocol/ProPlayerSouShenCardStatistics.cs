@@ -293,27 +293,27 @@ public sealed class ProPlayerSouShenCardStatistics : IMessage<ProPlayerSouShenCa
 	}
 
 	[DebuggerNonUserCode]
-	public ProPlayerSouShenCardStatistics(ProPlayerSouShenCardStatistics _1)
+	public ProPlayerSouShenCardStatistics(ProPlayerSouShenCardStatistics p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		RemainLibCardCount_ = _1.RemainLibCardCount_;
-		CardStats_ = _1.CardStats_.Clone();
-		MonsterRefinerCharId_ = _1.MonsterRefinerCharId_;
-		MonsterRefinerHpPercent_ = _1.MonsterRefinerHpPercent_;
-		SkillId2Damage_ = _1.SkillId2Damage_.Clone();
-		MaxSummonedExistCount_ = _1.MaxSummonedExistCount_;
-		TeamAccBuffLayer_ = _1.TeamAccBuffLayer_.Clone();
-		PlaceFacilityCount_ = _1.PlaceFacilityCount_;
-		MonsterRefinerKillSourceInfo_ = ((_1.MonsterRefinerKillSourceInfo_ != null) ? _1.MonsterRefinerKillSourceInfo_.Clone() : null);
-		TotalAbsoluteDamage_ = _1.TotalAbsoluteDamage_;
-		TotalHeal_ = _1.TotalHeal_;
-		GuardAttackTriggerTimesOneTurn_ = _1.GuardAttackTriggerTimesOneTurn_;
-		CoDefendTriggerTimes_ = _1.CoDefendTriggerTimes_;
-		MonsterRefinerSpellUseCount_ = _1.MonsterRefinerSpellUseCount_;
-		MonsterRefinerId_ = _1.MonsterRefinerId_;
-		MillingCardCount_ = _1.MillingCardCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		RemainLibCardCount_ = p1.RemainLibCardCount_;
+		CardStats_ = p1.CardStats_.Clone();
+		MonsterRefinerCharId_ = p1.MonsterRefinerCharId_;
+		MonsterRefinerHpPercent_ = p1.MonsterRefinerHpPercent_;
+		SkillId2Damage_ = p1.SkillId2Damage_.Clone();
+		MaxSummonedExistCount_ = p1.MaxSummonedExistCount_;
+		TeamAccBuffLayer_ = p1.TeamAccBuffLayer_.Clone();
+		PlaceFacilityCount_ = p1.PlaceFacilityCount_;
+		MonsterRefinerKillSourceInfo_ = ((p1.MonsterRefinerKillSourceInfo_ != null) ? p1.MonsterRefinerKillSourceInfo_.Clone() : null);
+		TotalAbsoluteDamage_ = p1.TotalAbsoluteDamage_;
+		TotalHeal_ = p1.TotalHeal_;
+		GuardAttackTriggerTimesOneTurn_ = p1.GuardAttackTriggerTimesOneTurn_;
+		CoDefendTriggerTimes_ = p1.CoDefendTriggerTimes_;
+		MonsterRefinerSpellUseCount_ = p1.MonsterRefinerSpellUseCount_;
+		MonsterRefinerId_ = p1.MonsterRefinerId_;
+		MillingCardCount_ = p1.MillingCardCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -323,91 +323,91 @@ public sealed class ProPlayerSouShenCardStatistics : IMessage<ProPlayerSouShenCa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPlayerSouShenCardStatistics);
+		return Equals(p1 as ProPlayerSouShenCardStatistics);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPlayerSouShenCardStatistics _1)
+	public bool Equals(ProPlayerSouShenCardStatistics p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (RemainLibCardCount != _1.RemainLibCardCount)
+		if (RemainLibCardCount != p1.RemainLibCardCount)
 		{
 			return false;
 		}
-		if (!CardStats_.Equals(_1.CardStats_))
+		if (!CardStats_.Equals(p1.CardStats_))
 		{
 			return false;
 		}
-		if (MonsterRefinerCharId != _1.MonsterRefinerCharId)
+		if (MonsterRefinerCharId != p1.MonsterRefinerCharId)
 		{
 			return false;
 		}
-		if (MonsterRefinerHpPercent != _1.MonsterRefinerHpPercent)
+		if (MonsterRefinerHpPercent != p1.MonsterRefinerHpPercent)
 		{
 			return false;
 		}
-		if (!SkillId2Damage.Equals(_1.SkillId2Damage))
+		if (!SkillId2Damage.Equals(p1.SkillId2Damage))
 		{
 			return false;
 		}
-		if (MaxSummonedExistCount != _1.MaxSummonedExistCount)
+		if (MaxSummonedExistCount != p1.MaxSummonedExistCount)
 		{
 			return false;
 		}
-		if (!TeamAccBuffLayer.Equals(_1.TeamAccBuffLayer))
+		if (!TeamAccBuffLayer.Equals(p1.TeamAccBuffLayer))
 		{
 			return false;
 		}
-		if (PlaceFacilityCount != _1.PlaceFacilityCount)
+		if (PlaceFacilityCount != p1.PlaceFacilityCount)
 		{
 			return false;
 		}
-		if (!object.Equals(MonsterRefinerKillSourceInfo, _1.MonsterRefinerKillSourceInfo))
+		if (!object.Equals(MonsterRefinerKillSourceInfo, p1.MonsterRefinerKillSourceInfo))
 		{
 			return false;
 		}
-		if (TotalAbsoluteDamage != _1.TotalAbsoluteDamage)
+		if (TotalAbsoluteDamage != p1.TotalAbsoluteDamage)
 		{
 			return false;
 		}
-		if (TotalHeal != _1.TotalHeal)
+		if (TotalHeal != p1.TotalHeal)
 		{
 			return false;
 		}
-		if (GuardAttackTriggerTimesOneTurn != _1.GuardAttackTriggerTimesOneTurn)
+		if (GuardAttackTriggerTimesOneTurn != p1.GuardAttackTriggerTimesOneTurn)
 		{
 			return false;
 		}
-		if (CoDefendTriggerTimes != _1.CoDefendTriggerTimes)
+		if (CoDefendTriggerTimes != p1.CoDefendTriggerTimes)
 		{
 			return false;
 		}
-		if (MonsterRefinerSpellUseCount != _1.MonsterRefinerSpellUseCount)
+		if (MonsterRefinerSpellUseCount != p1.MonsterRefinerSpellUseCount)
 		{
 			return false;
 		}
-		if (MonsterRefinerId != _1.MonsterRefinerId)
+		if (MonsterRefinerId != p1.MonsterRefinerId)
 		{
 			return false;
 		}
-		if (MillingCardCount != _1.MillingCardCount)
+		if (MillingCardCount != p1.MillingCardCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -487,84 +487,84 @@ public sealed class ProPlayerSouShenCardStatistics : IMessage<ProPlayerSouShenCa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (RemainLibCardCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(RemainLibCardCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(RemainLibCardCount);
 		}
-		CardStats_.WriteTo(_1, _repeated_CardStats_codec);
+		CardStats_.WriteTo(p1, _repeated_CardStats_codec);
 		if (MonsterRefinerCharId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MonsterRefinerCharId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MonsterRefinerCharId);
 		}
 		if (MonsterRefinerHpPercent != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(MonsterRefinerHpPercent);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(MonsterRefinerHpPercent);
 		}
-		SkillId2Damage_.WriteTo(_1, _map_SkillId2Damage_codec);
+		SkillId2Damage_.WriteTo(p1, _map_SkillId2Damage_codec);
 		if (MaxSummonedExistCount != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(MaxSummonedExistCount);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(MaxSummonedExistCount);
 		}
-		TeamAccBuffLayer_.WriteTo(_1, _map_TeamAccBuffLayer_codec);
+		TeamAccBuffLayer_.WriteTo(p1, _map_TeamAccBuffLayer_codec);
 		if (PlaceFacilityCount != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(PlaceFacilityCount);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(PlaceFacilityCount);
 		}
 		if (MonsterRefinerKillSourceInfo_ != null)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteMessage(MonsterRefinerKillSourceInfo);
+			p1.WriteRawTag(82);
+			p1.WriteMessage(MonsterRefinerKillSourceInfo);
 		}
 		if (TotalAbsoluteDamage != 0L)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteUInt64(TotalAbsoluteDamage);
+			p1.WriteRawTag(88);
+			p1.WriteUInt64(TotalAbsoluteDamage);
 		}
 		if (TotalHeal != 0L)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteUInt64(TotalHeal);
+			p1.WriteRawTag(96);
+			p1.WriteUInt64(TotalHeal);
 		}
 		if (GuardAttackTriggerTimesOneTurn != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(GuardAttackTriggerTimesOneTurn);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(GuardAttackTriggerTimesOneTurn);
 		}
 		if (CoDefendTriggerTimes != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(CoDefendTriggerTimes);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(CoDefendTriggerTimes);
 		}
 		if (MonsterRefinerSpellUseCount != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(MonsterRefinerSpellUseCount);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(MonsterRefinerSpellUseCount);
 		}
 		if (MonsterRefinerId != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(MonsterRefinerId);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(MonsterRefinerId);
 		}
 		if (MillingCardCount != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(MillingCardCount);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(MillingCardCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -639,143 +639,143 @@ public sealed class ProPlayerSouShenCardStatistics : IMessage<ProPlayerSouShenCa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPlayerSouShenCardStatistics _1)
+	public void MergeFrom(ProPlayerSouShenCardStatistics p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.UserId.Length != 0)
+		if (p1.UserId.Length != 0)
 		{
-			UserId = _1.UserId;
+			UserId = p1.UserId;
 		}
-		if (_1.RemainLibCardCount != 0)
+		if (p1.RemainLibCardCount != 0)
 		{
-			RemainLibCardCount = _1.RemainLibCardCount;
+			RemainLibCardCount = p1.RemainLibCardCount;
 		}
-		CardStats_.Add(_1.CardStats_);
-		if (_1.MonsterRefinerCharId != 0)
+		CardStats_.Add(p1.CardStats_);
+		if (p1.MonsterRefinerCharId != 0)
 		{
-			MonsterRefinerCharId = _1.MonsterRefinerCharId;
+			MonsterRefinerCharId = p1.MonsterRefinerCharId;
 		}
-		if (_1.MonsterRefinerHpPercent != 0)
+		if (p1.MonsterRefinerHpPercent != 0)
 		{
-			MonsterRefinerHpPercent = _1.MonsterRefinerHpPercent;
+			MonsterRefinerHpPercent = p1.MonsterRefinerHpPercent;
 		}
-		SkillId2Damage_.Add(_1.SkillId2Damage_);
-		if (_1.MaxSummonedExistCount != 0)
+		SkillId2Damage_.Add(p1.SkillId2Damage_);
+		if (p1.MaxSummonedExistCount != 0)
 		{
-			MaxSummonedExistCount = _1.MaxSummonedExistCount;
+			MaxSummonedExistCount = p1.MaxSummonedExistCount;
 		}
-		TeamAccBuffLayer_.Add(_1.TeamAccBuffLayer_);
-		if (_1.PlaceFacilityCount != 0)
+		TeamAccBuffLayer_.Add(p1.TeamAccBuffLayer_);
+		if (p1.PlaceFacilityCount != 0)
 		{
-			PlaceFacilityCount = _1.PlaceFacilityCount;
+			PlaceFacilityCount = p1.PlaceFacilityCount;
 		}
-		if (_1.MonsterRefinerKillSourceInfo_ != null)
+		if (p1.MonsterRefinerKillSourceInfo_ != null)
 		{
 			if (MonsterRefinerKillSourceInfo_ == null)
 			{
 				MonsterRefinerKillSourceInfo_ = new ProDamageSourceInfo();
 			}
-			MonsterRefinerKillSourceInfo.MergeFrom(_1.MonsterRefinerKillSourceInfo);
+			MonsterRefinerKillSourceInfo.MergeFrom(p1.MonsterRefinerKillSourceInfo);
 		}
-		if (_1.TotalAbsoluteDamage != 0L)
+		if (p1.TotalAbsoluteDamage != 0L)
 		{
-			TotalAbsoluteDamage = _1.TotalAbsoluteDamage;
+			TotalAbsoluteDamage = p1.TotalAbsoluteDamage;
 		}
-		if (_1.TotalHeal != 0L)
+		if (p1.TotalHeal != 0L)
 		{
-			TotalHeal = _1.TotalHeal;
+			TotalHeal = p1.TotalHeal;
 		}
-		if (_1.GuardAttackTriggerTimesOneTurn != 0)
+		if (p1.GuardAttackTriggerTimesOneTurn != 0)
 		{
-			GuardAttackTriggerTimesOneTurn = _1.GuardAttackTriggerTimesOneTurn;
+			GuardAttackTriggerTimesOneTurn = p1.GuardAttackTriggerTimesOneTurn;
 		}
-		if (_1.CoDefendTriggerTimes != 0)
+		if (p1.CoDefendTriggerTimes != 0)
 		{
-			CoDefendTriggerTimes = _1.CoDefendTriggerTimes;
+			CoDefendTriggerTimes = p1.CoDefendTriggerTimes;
 		}
-		if (_1.MonsterRefinerSpellUseCount != 0)
+		if (p1.MonsterRefinerSpellUseCount != 0)
 		{
-			MonsterRefinerSpellUseCount = _1.MonsterRefinerSpellUseCount;
+			MonsterRefinerSpellUseCount = p1.MonsterRefinerSpellUseCount;
 		}
-		if (_1.MonsterRefinerId != 0)
+		if (p1.MonsterRefinerId != 0)
 		{
-			MonsterRefinerId = _1.MonsterRefinerId;
+			MonsterRefinerId = p1.MonsterRefinerId;
 		}
-		if (_1.MillingCardCount != 0)
+		if (p1.MillingCardCount != 0)
 		{
-			MillingCardCount = _1.MillingCardCount;
+			MillingCardCount = p1.MillingCardCount;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 16u:
-				RemainLibCardCount = _1.ReadInt32();
+				RemainLibCardCount = p1.ReadInt32();
 				break;
 			case 26u:
-				CardStats_.AddEntriesFrom(_1, _repeated_CardStats_codec);
+				CardStats_.AddEntriesFrom(p1, _repeated_CardStats_codec);
 				break;
 			case 32u:
-				MonsterRefinerCharId = _1.ReadInt32();
+				MonsterRefinerCharId = p1.ReadInt32();
 				break;
 			case 40u:
-				MonsterRefinerHpPercent = _1.ReadInt32();
+				MonsterRefinerHpPercent = p1.ReadInt32();
 				break;
 			case 50u:
-				SkillId2Damage_.AddEntriesFrom(_1, _map_SkillId2Damage_codec);
+				SkillId2Damage_.AddEntriesFrom(p1, _map_SkillId2Damage_codec);
 				break;
 			case 56u:
-				MaxSummonedExistCount = _1.ReadInt32();
+				MaxSummonedExistCount = p1.ReadInt32();
 				break;
 			case 66u:
-				TeamAccBuffLayer_.AddEntriesFrom(_1, _map_TeamAccBuffLayer_codec);
+				TeamAccBuffLayer_.AddEntriesFrom(p1, _map_TeamAccBuffLayer_codec);
 				break;
 			case 72u:
-				PlaceFacilityCount = _1.ReadInt32();
+				PlaceFacilityCount = p1.ReadInt32();
 				break;
 			case 82u:
 				if (MonsterRefinerKillSourceInfo_ == null)
 				{
 					MonsterRefinerKillSourceInfo_ = new ProDamageSourceInfo();
 				}
-				_1.ReadMessage(MonsterRefinerKillSourceInfo_);
+				p1.ReadMessage(MonsterRefinerKillSourceInfo_);
 				break;
 			case 88u:
-				TotalAbsoluteDamage = _1.ReadUInt64();
+				TotalAbsoluteDamage = p1.ReadUInt64();
 				break;
 			case 96u:
-				TotalHeal = _1.ReadUInt64();
+				TotalHeal = p1.ReadUInt64();
 				break;
 			case 104u:
-				GuardAttackTriggerTimesOneTurn = _1.ReadInt32();
+				GuardAttackTriggerTimesOneTurn = p1.ReadInt32();
 				break;
 			case 112u:
-				CoDefendTriggerTimes = _1.ReadInt32();
+				CoDefendTriggerTimes = p1.ReadInt32();
 				break;
 			case 120u:
-				MonsterRefinerSpellUseCount = _1.ReadInt32();
+				MonsterRefinerSpellUseCount = p1.ReadInt32();
 				break;
 			case 128u:
-				MonsterRefinerId = _1.ReadInt32();
+				MonsterRefinerId = p1.ReadInt32();
 				break;
 			case 136u:
-				MillingCardCount = _1.ReadInt32();
+				MillingCardCount = p1.ReadInt32();
 				break;
 			}
 		}

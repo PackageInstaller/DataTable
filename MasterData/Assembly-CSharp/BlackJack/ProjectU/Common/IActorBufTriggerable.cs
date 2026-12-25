@@ -2,9 +2,9 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IActorBufTriggerable
 {
-	bool _0024tkC();
+	bool _0024QlC();
 
-	bool _0024sMC(bool _1 = false);
+	bool _0024QNC(bool p1 = false);
 
-	bool _0024SMC(params object[] _1);
+	bool _0024rNC(params object[] p1);
 }

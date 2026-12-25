@@ -5,5 +5,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorCondition
 {
-	bool _0024rld(List<CharConditionInfo> _1, out int _1);
+	bool _0024tmd(List<CharConditionInfo> p1, out int p2);
 }

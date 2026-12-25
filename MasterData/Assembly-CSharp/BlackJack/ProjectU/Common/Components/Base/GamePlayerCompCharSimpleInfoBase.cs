@@ -4,8 +4,8 @@ public abstract class GamePlayerCompCharSimpleInfoBase : GamePlayerCompBase, IGa
 {
 	protected ICharSimpleInfoDataContainerBase m_dcBase;
 
-	protected GamePlayerCompCharSimpleInfoBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompCharSimpleInfoBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -20,7 +20,7 @@ public abstract class GamePlayerCompCharSimpleInfoBase : GamePlayerCompBase, IGa
 		{
 			return false;
 		}
-		m_dcBase = _0024fQB()._0024Gqd();
+		m_dcBase = _0024NrB()._0024Ird();
 		return true;
 	}
 }

@@ -8,9 +8,9 @@ public class FaBaoExchangeNetTask : NetWorkTaskBase
 {
 	public Dictionary<int, int> m_faBaoDic;
 
-	public FaBaoExchangeNetTask(Dictionary<int, int> _1)
+	public FaBaoExchangeNetTask(Dictionary<int, int> p1)
 	{
-		m_faBaoDic = _1;
+		m_faBaoDic = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -28,10 +28,10 @@ public class FaBaoExchangeNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnItemUserAck(int _1, Dictionary<int, int> _1)
+	protected void OnItemUserAck(int p1, Dictionary<int, int> p2)
 	{
-		Result = _1;
-		m_faBaoDic = _1;
+		Result = p1;
+		m_faBaoDic = p2;
 		OnTransactionComplete();
 	}
 

@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class PVPLobbyBattleReport
 {
 	[CompilerGenerated]
-	private PVPLobbyBattleReportInfo _0024dNA;
+	private PVPLobbyBattleReportInfo _0024wNA;
 
 	[CompilerGenerated]
-	private BattleRecord _0024DNA;
+	private BattleRecord _0024WNA;
 
 	public PVPLobbyBattleReportInfo ReportInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024dNA;
+			return _0024wNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dNA = value;
+			_0024wNA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class PVPLobbyBattleReport
 		[CompilerGenerated]
 		get
 		{
-			return _0024DNA;
+			return _0024WNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DNA = value;
+			_0024WNA = value;
 		}
 	}
 }

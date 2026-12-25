@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUITask).Name)
+public sealed class FestivalWordUITask(string p1) : UITask(typeof(FestivalWordUITask).Name)
 {
 	public enum SendWordUIType
 	{
@@ -52,8 +52,8 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 
 	public static FestivalWordUITask StartUITask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(FestivalWordUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is FestivalWordUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(FestivalWordUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is FestivalWordUITask result))
 		{
 			Debug.LogError("start FestivalEnvelopeUITask error! ");
 			return null;
@@ -61,10 +61,10 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -77,10 +77,10 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -149,16 +149,16 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 		base.ClearAllContextAndRes();
 	}
 
-	private void OnReceiveRewardCb(UIControllerBase _1)
+	private void OnReceiveRewardCb(UIControllerBase p1)
 	{
 		StartReceiveWordsRewardNetTask();
 	}
 
-	private void OnChgShowType(SendWordUIType _1)
+	private void OnChgShowType(SendWordUIType p1)
 	{
-		if (_1 == SendWordUIType.MyWord)
+		if (p1 == SendWordUIType.MyWord)
 		{
-			m_curType = _1;
+			m_curType = p1;
 			UpdatePanel();
 		}
 		else
@@ -169,22 +169,22 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 
 	protected override void UpdateView()
 	{
-		bool flag = false;
+		bool p = false;
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
 			PlayUIProcess(m_mainCtrl.CreateUIProcess());
-			flag = true;
+			p = true;
 		}
-		UpdatePanel(flag);
+		UpdatePanel(p);
 	}
 
 	protected override void PostUpdateView()
 	{
 	}
 
-	private void UpdatePanel(bool _1 = false)
+	private void UpdatePanel(bool p1 = false)
 	{
-		m_mainCtrl.ShowView(m_curType, _1);
+		m_mainCtrl.ShowView(m_curType, p1);
 		if (m_curType == SendWordUIType.MyWord)
 		{
 			m_mainCtrl.UpdateMyWord();
@@ -195,33 +195,33 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 		}
 	}
 
-	private void OnCloseCb(UIControllerBase _1)
+	private void OnCloseCb(UIControllerBase p1)
 	{
 		m_curType = SendWordUIType.MyWord;
-		Singleton<EventManager>.Instance._0024vNb(EventID.SpringFestival_RedPointUpdate);
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		Singleton<EventManager>.Instance._0024bOb(EventID.SpringFestival_RedPointUpdate);
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
 	}
 
-	private void OnAskWordCb(int _1)
+	private void OnAskWordCb(int p1)
 	{
-		StartAskWordNetTask(_1);
+		StartAskWordNetTask(p1);
 	}
 
-	private void StartAskWordNetTask(int _1)
+	private void StartAskWordNetTask(int p1)
 	{
-		if (!m_playerContext.GamePlayer._0024ouD(_1, out var _2))
+		if (!m_playerContext.GamePlayer._0024qvD(p1, out var p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
-		WordsAuspiciousSetAskWordNetTask wordsAuspiciousSetAskWordNetTask = new WordsAuspiciousSetAskWordNetTask(_1);
+		WordsAuspiciousSetAskWordNetTask wordsAuspiciousSetAskWordNetTask = new WordsAuspiciousSetAskWordNetTask(p1);
 		wordsAuspiciousSetAskWordNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is WordsAuspiciousSetAskWordNetTask { IsNetworkError: false } wordsAuspiciousSetAskWordNetTask2)
@@ -243,17 +243,17 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 		wordsAuspiciousSetAskWordNetTask.Start();
 	}
 
-	private void OnEventOnFillWord(FestivalWordItemMyUIController _1)
+	private void OnEventOnFillWord(FestivalWordItemMyUIController p1)
 	{
-		StartAuspiciousFillWordNetTask(_1);
+		StartAuspiciousFillWordNetTask(p1);
 	}
 
-	private void OnSendWordAction(EnvelopeSendItemUIController _1)
+	private void OnSendWordAction(EnvelopeSendItemUIController p1)
 	{
-		StartAuspiciousGiveWordNetTask(_1.m_userSummary.UserId, _1.m_askWordId);
+		StartAuspiciousGiveWordNetTask(p1.m_userSummary.UserId, p1.m_askWordId);
 	}
 
-	private void OnWordItemClick(EnvelopeSendItemUIController _1)
+	private void OnWordItemClick(EnvelopeSendItemUIController p1)
 	{
 	}
 
@@ -261,15 +261,15 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 	{
 		List<ShowRewardListInfo> list = new List<ShowRewardListInfo>();
 		Dictionary<int, ConfigDataWordsAuspiciousCoupletsInfo> allConfigDataWordsAuspiciousCoupletsInfo = ConfigDataLoader.Instance.GetAllConfigDataWordsAuspiciousCoupletsInfo();
-		List<int> list2 = m_playerContext.GamePlayer._0024quD().ToList();
+		List<int> list2 = m_playerContext.GamePlayer._0024svD().ToList();
 		foreach (KeyValuePair<int, ConfigDataWordsAuspiciousCoupletsInfo> item2 in allConfigDataWordsAuspiciousCoupletsInfo)
 		{
-			List<BagItem>  = new List<BagItem>();
+			List<BagItem> p = new List<BagItem>();
 			int reward = item2.Value.Reward;
-			string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpringFestivalTip7), item2.Key);
-			CommonLogicUtil.ConvertDropIdToBagItemBase(reward, out );
-			bool flag = list2.Contains(item2.Key);
-			ShowRewardListInfo item = new ShowRewardListInfo(, text, flag, 0);
+			string p2 = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SpringFestivalTip7), item2.Key);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(reward, out p);
+			bool p3 = list2.Contains(item2.Key);
+			ShowRewardListInfo item = new ShowRewardListInfo(p, p2, p3, 0);
 			list.Add(item);
 		}
 		ShowRewardListUITask.StartUITask(list);
@@ -277,7 +277,7 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 
 	private void StartReceiveWordsRewardNetTask()
 	{
-		if (!GameStaticVar.gamePlayer._0024NuD(out var _))
+		if (!GameStaticVar.gamePlayer._0024PvD(out var _))
 		{
 			ShowRewardList();
 			return;
@@ -305,14 +305,14 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 		receiveWordsAuspiciousRewardNetTask.Start();
 	}
 
-	private void StartAuspiciousFillWordNetTask(FestivalWordItemMyUIController _1)
+	private void StartAuspiciousFillWordNetTask(FestivalWordItemMyUIController p1)
 	{
-		CoupletsScrollType scrollType = _1.ScrollType;
-		int wordId = _1.m_wordId;
-		int wordIndex = _1.FillInfo.WordIndex;
-		if (!GameStaticVar.gamePlayer._0024nuD(scrollType, wordId, wordIndex, out var _2))
+		CoupletsScrollType scrollType = p1.ScrollType;
+		int wordId = p1.m_wordId;
+		int wordIndex = p1.FillInfo.WordIndex;
+		if (!GameStaticVar.gamePlayer._0024pvD(scrollType, wordId, wordIndex, out var p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
 		WordsAuspiciousFillWordNetTask wordsAuspiciousFillWordNetTask = new WordsAuspiciousFillWordNetTask(scrollType, wordId, wordIndex);
@@ -322,7 +322,7 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 			{
 				if (wordsAuspiciousFillWordNetTask2.Result == 0)
 				{
-					_1.PlayLightAni(() =>
+					p1.PlayLightAni(() =>
 					{
 						StartUpdatePipeLine();
 					});
@@ -340,14 +340,14 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 		wordsAuspiciousFillWordNetTask.Start();
 	}
 
-	private void StartAuspiciousGiveWordNetTask(string _1, int _1)
+	private void StartAuspiciousGiveWordNetTask(string p1, int p2)
 	{
-		if (!GameStaticVar.gamePlayer._0024puD(_1, _1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024rvD(p1, p2, out var p3))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p3);
 			return;
 		}
-		WordsAuspiciousGiveWordNetTask wordsAuspiciousGiveWordNetTask = new WordsAuspiciousGiveWordNetTask(_1, _1);
+		WordsAuspiciousGiveWordNetTask wordsAuspiciousGiveWordNetTask = new WordsAuspiciousGiveWordNetTask(p1, p2);
 		wordsAuspiciousGiveWordNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is WordsAuspiciousGiveWordNetTask { IsNetworkError: false } wordsAuspiciousGiveWordNetTask2)
@@ -359,15 +359,15 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 					List<BagItem> list = new List<BagItem>();
 					if (configDataWordsAuspiciousInfo != null && configDataWordsAuspiciousInfo.WordItem != 0)
 					{
-						List<BagItem> _3 = new List<BagItem>();
-						CommonLogicUtil.ConvertDropIdToBagItemBase(configDataWordsAuspiciousInfo.WordItem, out _3);
-						list.AddRange(_3);
+						List<BagItem> p4 = new List<BagItem>();
+						CommonLogicUtil.ConvertDropIdToBagItemBase(configDataWordsAuspiciousInfo.WordItem, out p4);
+						list.AddRange(p4);
 					}
 					list.AddRange(wordsAuspiciousGiveWordNetTask2.m_rewardItems);
 					ShowRewardUITask.StartUITask(list);
 					foreach (AskWordInfo askWordInfo in m_askWordInfos)
 					{
-						if (askWordInfo.m_playerUserId == _1)
+						if (askWordInfo.m_playerUserId == p1)
 						{
 							m_askWordInfos.Remove(askWordInfo);
 							break;
@@ -391,9 +391,9 @@ public sealed class FestivalWordUITask(string _1) : UITask(typeof(FestivalWordUI
 	private void StartAuspiciousGetAskWordOfFriendsNetTask()
 	{
 		WordsAuspiciousGetAskWordOfFriendsNetTask wordsAuspiciousGetAskWordOfFriendsNetTask = new WordsAuspiciousGetAskWordOfFriendsNetTask();
-		wordsAuspiciousGetAskWordOfFriendsNetTask.EventOnStop += (Task task) =>
+		wordsAuspiciousGetAskWordOfFriendsNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is WordsAuspiciousGetAskWordOfFriendsNetTask { IsNetworkError: false } wordsAuspiciousGetAskWordOfFriendsNetTask2)
+			if (p1 is WordsAuspiciousGetAskWordOfFriendsNetTask { IsNetworkError: false } wordsAuspiciousGetAskWordOfFriendsNetTask2)
 			{
 				if (wordsAuspiciousGetAskWordOfFriendsNetTask2.Result == 0)
 				{

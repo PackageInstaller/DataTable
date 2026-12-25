@@ -13,10 +13,10 @@ public class HallCharActor : HallCharActorBase
 
 	public ConfigDataSouShenMonsterRefinerInfo m_confMonsterRefineInfo;
 
-	private void InitData(SouShenGuildHallMonsterRefinerInfo _1)
+	private void InitData(SouShenGuildHallMonsterRefinerInfo p1)
 	{
-		m_refinerInfo = _1;
-		m_confMonsterRefineInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1.NPCMonsterRefinerConf.MonsterRefiner);
+		m_refinerInfo = p1;
+		m_confMonsterRefineInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(p1.NPCMonsterRefinerConf.MonsterRefiner);
 	}
 
 	protected override void OnInit()
@@ -26,41 +26,41 @@ public class HallCharActor : HallCharActorBase
 		DefaultAni();
 	}
 
-	public static HallCharActor CreateActor(SouShenGuildHallMonsterRefinerInfo _1, HallCharSlotSetting _1)
+	public static HallCharActor CreateActor(SouShenGuildHallMonsterRefinerInfo p1, HallCharSlotSetting p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1.NPCMonsterRefinerConf.MonsterRefiner);
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(p1.NPCMonsterRefinerConf.MonsterRefiner);
 		if (configDataSouShenMonsterRefinerInfo.NPCCharId == 0)
 		{
-			Debug.LogError("In HallCharActor CreateActor, charId is null, info.NPCMonsterRefinerConf.id is  " + _1.NPCMonsterRefinerConf.ID);
+			Debug.LogError("In HallCharActor CreateActor, charId is null, info.NPCMonsterRefinerConf.id is  " + p1.NPCMonsterRefinerConf.ID);
 			return null;
 		}
-		HallCharActor hallCharActor = HomeActorBase.Create<HallCharActor>(configDataSouShenMonsterRefinerInfo.NPCCharId, _1.gameObject);
-		hallCharActor.InitData(_1);
-		hallCharActor.Init(_1);
+		HallCharActor hallCharActor = HomeActorBase.Create<HallCharActor>(configDataSouShenMonsterRefinerInfo.NPCCharId, p2.gameObject);
+		hallCharActor.InitData(p1);
+		hallCharActor.Init(p2);
 		return hallCharActor;
 	}
 
 	public void Refresh()
 	{
-		DefaultAni(_1: false);
+		DefaultAni(p1: false);
 	}
 
-	private void DefaultAni(bool _1 = true)
+	private void DefaultAni(bool p1 = true)
 	{
 		RepeatedField<string> defaultActionList = m_confMonsterRefineInfo.DefaultActionList;
 		if (!string.IsNullOrEmpty(HallCharSlotSetting.DefaultAni))
 		{
-			PlayAnimation(HallCharSlotSetting.DefaultAni, _1);
+			PlayAnimation(HallCharSlotSetting.DefaultAni, p1);
 		}
 		if (defaultActionList.Count > 0 && m_animator != null)
 		{
 			int index = new System.Random().Next(defaultActionList.Count);
-			string text = defaultActionList.get_Item(index);
-			PlayAnimation(text, _1);
+			string p2 = defaultActionList.get_Item(index);
+			PlayAnimation(p2, p1);
 		}
 	}
 

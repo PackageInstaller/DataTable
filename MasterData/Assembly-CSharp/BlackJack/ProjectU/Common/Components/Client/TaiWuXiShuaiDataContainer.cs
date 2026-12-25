@@ -5,21 +5,21 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class TaiWuXiShuaiDataContainer : TaiWuXiShuaiDataContainerBase, ITaiWuXiShuaiDataContainer, ITaiWuXiShuaiDataContainerBase
 {
-	private TaiWuXiShuaiDataSection _0024ngb;
+	private TaiWuXiShuaiDataSection _0024KGb;
 
-	public double _0024kfD()
+	public double _0024mgD()
 	{
-		return _0024ngb.m_serverUtcOffsetHours;
+		return _0024KGb.m_serverUtcOffsetHours;
 	}
 
-	public override void _0024lfD(TaiWuXiShuaiDataSectionBase _1)
+	public override void _0024ngD(TaiWuXiShuaiDataSectionBase p1)
 	{
-		base._0024lfD(_1);
-		_0024ngb = _1 as TaiWuXiShuaiDataSection;
+		base._0024ngD(p1);
+		_0024KGb = p1 as TaiWuXiShuaiDataSection;
 	}
 
-	public IEnumerable<TaiWuXiShuaiEntryInfo> _0024KfD()
+	public IEnumerable<TaiWuXiShuaiEntryInfo> _0024MgD()
 	{
-		return _0024ngb.m_entryInfos.Values;
+		return _0024KGb.m_entryInfos.Values;
 	}
 }

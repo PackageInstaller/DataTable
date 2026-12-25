@@ -84,37 +84,37 @@ public class XiYouRogueRefinerInfoUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_refinerCommonCtrl = GameObjectUtility.AddControllerToGameObject<XiYouRogueRefinerInfoCommonController>(gameObject);
-		m_refinerCommonCtrl.InitRefinerTransforms(m_skillDummy, m_skillDesc, m_heroImg, null, null, m_cardScroll, _1: true);
+		m_refinerCommonCtrl.InitRefinerTransforms(m_skillDummy, m_skillDesc, m_heroImg, null, null, m_cardScroll, p7: true);
 		m_refinerCommonCtrl.EventOnCardClick = m_refinerCommonCtrl.OnCardDetailButtonClick;
 		m_tagList.Clear();
 		foreach (GameObject child in m_tagRoot.GetChildren())
 		{
 			m_tagList.Add(child);
-			child.SetActiveSafely(_1: false);
+			child.SetActiveSafely(p2: false);
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanelInfo(bool _1, int _1, Vector3 _1)
+	public void UpdatePanelInfo(bool p1, int p2, Vector3 p3)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_groupInfo = SouShenCardGroupInfo._0024FLb(_1);
+			m_groupInfo = SouShenCardGroupInfo._0024Lmb(p2);
 			UISceneLayer componentInParent = m_rootTrans.GetComponentInParent<UISceneLayer>();
-			Vector3 vector = componentInParent.transform.InverseTransformPoint(_1);
+			Vector3 vector = componentInParent.transform.InverseTransformPoint(p3);
 			float num = componentInParent.GetComponent<RectTransform>().rect.width / 2f - (1f - m_rootTrans.pivot.x) * m_rootTrans.rect.width;
 			float num2 = vector.x + m_rootTrans.pivot.x * m_rootTrans.rect.width + 200f;
 			float num3 = vector.x - (1f - m_rootTrans.pivot.x) * m_rootTrans.rect.width - 200f;
 			float x = ((num2 > num) ? num3 : num2);
 			m_rootTrans.anchoredPosition = new Vector2(x, 0f);
 		}
-		m_refinerCommonCtrl.UpdatePanelInfo(_1, m_groupInfo);
+		m_refinerCommonCtrl.UpdatePanelInfo(p1, m_groupInfo);
 		SouShenUIUtility.ShowRefinerSkillDescByInfoTool(m_groupInfo.MonsterRefinerId, m_buffAttr2Text, m_buffAttr1Text, m_buffAttr4Text, m_buffAttr3Text, m_buffAttr2.gameObject, m_buffAttr1.gameObject, m_buffAttr4.gameObject, m_buffAttr3.gameObject);
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ((m_groupInfo == null) ? null : ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(m_groupInfo._0024QLb()));
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ((m_groupInfo == null) ? null : ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(m_groupInfo._0024Wmb()));
 		m_nameTxt.text = ((configDataSouShenMonsterRefinerInfo != null) ? configDataSouShenMonsterRefinerInfo.Name : "?");
 		ConfigDataSouShenTagDesc configDataSouShenTagDesc = ConfigDataLoader.Instance.GetConfigDataSouShenTagDesc((int)(configDataSouShenMonsterRefinerInfo?.InitTag ?? SouShenTag.SouShenTag_None));
 		if (configDataSouShenTagDesc != null && m_tagList.Count > 0)

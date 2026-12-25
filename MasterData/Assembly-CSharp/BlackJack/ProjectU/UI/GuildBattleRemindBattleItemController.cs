@@ -55,25 +55,25 @@ public class GuildBattleRemindBattleItemController : ScrollItemBaseUIController
 		m_stageValueTxt = transform.Find("StageValueText").GetComponent<Text>();
 	}
 
-	public void UpdateView(GuildMemberInfo _1, Action<GuildMemberInfo> _1, Action<string> _1)
+	public void UpdateView(GuildMemberInfo p1, Action<GuildMemberInfo> p2, Action<string> p3)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024mxd() : null);
-		m_memberInfo = _1;
+		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024oyd() : null);
+		m_memberInfo = p1;
 		if (m_memberInfo != null && m_memberInfo.Summary != null && guild != null)
 		{
-			m_eventOnPlayerItemClick = _1;
-			m_eventOnRemindBtnClick = _1;
-			string text = ((ItemIndex % 2 == 0) ? "WithWhiteBG" : "WithNoWhiteBG");
-			if (m_memberInfo.UserId == projectUPlayerContext.GamePlayer._0024ojD())
+			m_eventOnPlayerItemClick = p3;
+			m_eventOnRemindBtnClick = p2;
+			string p4 = ((ItemIndex % 2 == 0) ? "WithWhiteBG" : "WithNoWhiteBG");
+			if (m_memberInfo.UserId == projectUPlayerContext.GamePlayer._0024qkD())
 			{
-				text = "WithOrangeBG";
+				p4 = "WithOrangeBG";
 			}
-			m_stateCtrl.SetToUIStateExtra(text, true, false);
+			m_stateCtrl.SetToUIStateExtra(p4, p2: true, p3: false);
 			UIUtility.SetPlayerHeadIcon(m_memberInfo.Summary, m_head, m_rarity, m_headFrame);
 			m_leveTxt.text = m_memberInfo.Summary.Level.ToString();
 			m_playerNameTxt.text = m_memberInfo.Summary.Name;
-			bool flag = m_memberInfo.GuildBattleStageBattleTimes >= guild._0024RbC();
+			bool flag = m_memberInfo.GuildBattleStageBattleTimes >= guild._0024McC();
 			m_remindBtn.interactable = !m_memberInfo.IsUrgeAttack && !flag;
 			m_remindBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra((!m_remindBtn.interactable) ? "Grey" : "Normal");
 			m_stageValueTxt.text = m_memberInfo.GuildBattleStageBattleTimes.ToString();

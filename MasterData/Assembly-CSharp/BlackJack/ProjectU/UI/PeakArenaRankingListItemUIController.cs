@@ -68,29 +68,29 @@ public class PeakArenaRankingListItemUIController : UIControllerBase
 		return 999;
 	}
 
-	public void SetPlayer(PeakArenaRankListUserSummary _1, int _1, bool _1 = false)
+	public void SetPlayer(PeakArenaRankListUserSummary p1, int p2, bool p3 = false)
 	{
 		Text playerNameText = m_playerNameText;
-		string text = (m_playerNameTextSelf.text = _1.UserSummary.Name);
+		string text = (m_playerNameTextSelf.text = p1.UserSummary.Name);
 		playerNameText.text = text;
-		UIUtility.SetPlayerNameplate(m_nameTagDummy, _1.UserSummary.EquipTitleId);
-		UIUtility.SetPlayerHeadIcon(_1.UserSummary, m_playerIconImage, m_playerRarityImage, m_playerHeadFrameTransform);
-		m_playerLevelText.text = _1.UserSummary.Level.ToString();
-		if (_1)
+		UIUtility.SetPlayerNameplate(m_nameTagDummy, p1.UserSummary.EquipTitleId);
+		UIUtility.SetPlayerHeadIcon(p1.UserSummary, m_playerIconImage, m_playerRarityImage, m_playerHeadFrameTransform);
+		m_playerLevelText.text = p1.UserSummary.Level.ToString();
+		if (p3)
 		{
 			m_panelState.SetToUIStateExtra("Self");
 		}
 		else
 		{
-			m_panelState.SetToUIStateExtra((_1 % 2 == 0) ? "White" : "Empty");
+			m_panelState.SetToUIStateExtra((p2 % 2 == 0) ? "White" : "Empty");
 		}
-		SetRanking(_1.Grade, _1.Star, _1.Score);
-		if (_1 < 0)
+		SetRanking(p1.Grade, p1.Star, p1.Score);
+		if (p2 < 0)
 		{
-			if (!_1)
+			if (!p3)
 			{
 				m_numState.SetToUIStateExtra("Num");
-				m_txtNum.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotInRank);
+				m_txtNum.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_NotInRank);
 			}
 			else
 			{
@@ -98,7 +98,7 @@ public class PeakArenaRankingListItemUIController : UIControllerBase
 			}
 			return;
 		}
-		switch (_1)
+		switch (p2)
 		{
 		case 0:
 			m_numState.SetToUIStateExtra("one");
@@ -107,41 +107,41 @@ public class PeakArenaRankingListItemUIController : UIControllerBase
 			m_numState.SetToUIStateExtra("two");
 			return;
 		case 2:
-			if (_1 == 2)
+			if (p2 == 2)
 			{
 				m_numState.SetToUIStateExtra("three");
 			}
 			return;
 		}
-		if (_1 < 0)
+		if (p2 < 0)
 		{
 			return;
 		}
-		if (!_1)
+		if (!p3)
 		{
 			m_numState.SetToUIStateExtra("Num");
-			m_txtNum.text = (_1 + 1).ToString();
+			m_txtNum.text = (p2 + 1).ToString();
 			return;
 		}
 		m_numState.SetToUIStateExtra("NumSelf");
-		if (_1 >= MaxIdx())
+		if (p2 >= MaxIdx())
 		{
 			m_txtNumSelf.text = $"{MaxIdx()}+";
 		}
 		else
 		{
-			m_txtNumSelf.text = (_1 + 1).ToString();
+			m_txtNumSelf.text = (p2 + 1).ToString();
 		}
 	}
 
-	private void SetRanking(int _1, int _1, int _1)
+	private void SetRanking(int p1, int p2, int p3)
 	{
-		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(_1);
+		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(p1);
 		if (configDataPeakArenaDanInfo != null)
 		{
-			PeakArenaUtils.AttachGradeIcon(_1, m_goRankRoot.transform, _1: true);
-			m_txtRankingScore.text = _1.ToString();
-			ShowStar(_1, configDataPeakArenaDanInfo.BaselineStar);
+			PeakArenaUtils.AttachGradeIcon(p1, m_goRankRoot.transform, p3: true);
+			m_txtRankingScore.text = p3.ToString();
+			ShowStar(p2, configDataPeakArenaDanInfo.BaselineStar);
 			if (configDataPeakArenaDanInfo.DanGroup >= PeakArenaUITask.TopDanRank)
 			{
 				m_rankState.SetToUIStateExtra("Peak");
@@ -153,7 +153,7 @@ public class PeakArenaRankingListItemUIController : UIControllerBase
 		}
 	}
 
-	public void ShowStar(int _1, int _1)
+	public void ShowStar(int p1, int p2)
 	{
 		if (m_goStarRoot == null)
 		{
@@ -162,16 +162,16 @@ public class PeakArenaRankingListItemUIController : UIControllerBase
 		for (int i = 0; i < m_goStarRoot.transform.childCount; i++)
 		{
 			Transform child = m_goStarRoot.transform.GetChild(i);
-			if (i >= _1)
+			if (i >= p2)
 			{
-				child.SetActiveSafely(_1: false);
+				child.SetActiveSafely(p2: false);
 				continue;
 			}
-			child.SetActiveSafely(_1: true);
+			child.SetActiveSafely(p2: true);
 			Transform child2 = child.GetChild(1);
 			if (!(child2 == null))
 			{
-				child2.SetActiveSafely(_1 > i);
+				child2.SetActiveSafely(p1 > i);
 			}
 		}
 	}

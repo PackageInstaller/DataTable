@@ -59,9 +59,9 @@ public class CloudGallerySelectDifficultyUI : UIControllerBase
 
 	public const string m_resPath = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/YiShiJiHuiPrefab_ABS/YIShiJiHuiDifficultySelectionUIPrefab.prefab";
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -78,10 +78,10 @@ public class CloudGallerySelectDifficultyUI : UIControllerBase
 		m_descText.text = entryInfo.BonusDesc1;
 	}
 
-	public void SetDifficulty(CloudGalleryDifficultyType _1)
+	public void SetDifficulty(CloudGalleryDifficultyType p1)
 	{
-		m_selectHardDifficulty = _1;
-		m_normalBtnGroup.SetToUIStateExtra((_1 == CloudGalleryDifficultyType.CloudGalleryDifficultyType_Normal) ? "Select" : "UnSelect", true);
-		m_hardBtnGroup.SetToUIStateExtra((_1 == CloudGalleryDifficultyType.CloudGalleryDifficultyType_Hard) ? "Select" : "UnSelect", true);
+		m_selectHardDifficulty = p1;
+		m_normalBtnGroup.SetToUIStateExtra((p1 == CloudGalleryDifficultyType.CloudGalleryDifficultyType_Normal) ? "Select" : "UnSelect", p2: true);
+		m_hardBtnGroup.SetToUIStateExtra((p1 == CloudGalleryDifficultyType.CloudGalleryDifficultyType_Hard) ? "Select" : "UnSelect", p2: true);
 	}
 }

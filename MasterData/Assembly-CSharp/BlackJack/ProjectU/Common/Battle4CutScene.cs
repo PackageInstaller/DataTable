@@ -5,72 +5,72 @@ namespace BlackJack.ProjectU.Common;
 
 public class Battle4CutScene : BattleBase, IBattle4CutScene
 {
-	private bool _0024Fv;
+	private bool _0024rv;
 
-	private readonly IBattleParamCtx _0024gv;
+	private readonly IBattleParamCtx _0024Rv;
 
-	public Battle4CutScene(IBattleParamCtx _1)
+	public Battle4CutScene(IBattleParamCtx p1)
 	{
-		_0024gv = _1;
+		_0024Rv = p1;
 	}
 
-	public bool _0024MwA(ConfigDataBattleSceneInfo _1, List<int> _1)
+	public bool _0024GWA(ConfigDataBattleSceneInfo p1, List<int> p2)
 	{
-		m_battleSceneInfo = _1;
-		m_completedAchievementIds = _1;
-		if (!_0024bCd(null))
+		m_battleSceneInfo = p1;
+		m_completedAchievementIds = p2;
+		if (!_0024dDd(null))
 		{
 			return false;
 		}
-		return _0024cCd();
+		return _0024eDd();
 	}
 
-	protected override BattleCompBasicCtx _0024xcd(BattleInitInfo _1)
+	protected override BattleCompBasicCtx _0024zdd(BattleInitInfo p1)
 	{
-		return new BattleCompBasicCtx4CutScene(this, m_battleSceneInfo, _0024gv, null, 0u, (_1 == null) ? new Dictionary<GameInitParamType, int>() : _1.m_battleParamExts);
+		return new BattleCompBasicCtx4CutScene(this, m_battleSceneInfo, _0024Rv, null, 0u, (p1 == null) ? new Dictionary<GameInitParamType, int>() : p1.m_battleParamExts);
 	}
 
-	protected override BattleCompFormationSetupBase _0024Xcd()
+	protected override BattleCompFormationSetupBase _0024Zdd()
 	{
 		return new BattleCompFormationSetupCutScene(this, null);
 	}
 
-	protected override BattleCompFightBase _0024ycd()
+	protected override BattleCompFightBase _0024aDd()
 	{
 		return new BattleCompFight4CutScene(this);
 	}
 
-	protected override IBattleCompFaBao _0024Ycd()
+	protected override IBattleCompFaBao _0024ADd()
 	{
 		return new BattleCompFaBaoFake(this);
 	}
 
-	public bool _0024Vcd()
+	public bool _0024Xdd()
 	{
-		if (m_compFight._0024GzC())
+		if (m_compFight._0024Had())
 		{
-			return !m_compProcessQueue._0024XDC();
+			return !m_compProcessQueue._0024SEC();
 		}
 		return false;
 	}
 
-	public bool _0024wcd()
+	public bool _0024ydd()
 	{
-		return _0024Fv;
+		return _0024rv;
 	}
 
-	public void _0024Wcd()
+	public void _0024Ydd()
 	{
-		_0024Fv = true;
-		((IBattleCompOwner)this)._0024VCd()._0024xAd();
+		_0024rv = true;
+		((IBattleCompOwner)this)._0024XDd()._0024yBd();
 	}
 
-	protected override BattleCompRuleBase _0024zcd()
+	protected override BattleCompRuleBase _0024bDd()
 	{
 		return new BattleCompRuleFake(this);
 	}
 
-	public override bool _0024Zcd()
+	public override bool _0024BDd()
 	{
 		return false;
 	}

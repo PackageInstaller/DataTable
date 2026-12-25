@@ -110,40 +110,40 @@ public sealed class PlayerInfoHeadSuitBoxUIController : UIControllerBase
 
 	private ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public void ShowInfo(ConfigDataHeadFrameNameplateSuitInfo _1)
+	public void ShowInfo(ConfigDataHeadFrameNameplateSuitInfo p1)
 	{
-		m_panel.SetActiveSafely(_1: true);
-		m_suitConfig = _1;
+		m_panel.SetActiveSafely(p2: true);
+		m_suitConfig = p1;
 		RefreshData();
 		RefreshView();
-		m_headPanelState.SetToUIStateExtra("Taozhuang", true);
+		m_headPanelState.SetToUIStateExtra("Taozhuang", p2: true);
 		if (m_playerContext != null && m_playerContext.GamePlayer != null)
 		{
-			string text = m_playerContext.GamePlayer._0024tiD();
+			string text = m_playerContext.GamePlayer._0024vjD();
 			m_playerNameText.text = text;
 			m_nameTagNormalNameText.text = text;
 		}
 	}
 
-	public UIProcess CreateShowUIProcess(bool _1)
+	public UIProcess CreateShowUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
 	public UIProcess CloseInfo()
 	{
-		return CreateShowUIProcess(_1: false);
+		return CreateShowUIProcess(p1: false);
 	}
 
 	public void OnCloseInfoEnd()
 	{
 		ResetData();
-		m_panel.SetActiveSafely(_1: false);
+		m_panel.SetActiveSafely(p2: false);
 	}
 
-	public bool GetConfirmResult(out PlayerInfoHeadSuitConfirmResult _1)
+	public bool GetConfirmResult(out PlayerInfoHeadSuitConfirmResult p1)
 	{
-		_1 = new PlayerInfoHeadSuitConfirmResult
+		p1 = new PlayerInfoHeadSuitConfirmResult
 		{
 			HeadPortraitId = m_headPortraitId,
 			HeadFrameId = m_headFrameId,
@@ -153,9 +153,9 @@ public sealed class PlayerInfoHeadSuitBoxUIController : UIControllerBase
 			UseHeadFrame = (m_useHeadFrame && m_canUseHeadFrame),
 			UseNameplate = (m_useNameplate && m_canUseNameplate)
 		};
-		if (!_1.UseHeadPortrait && !_1.UseHeadFrame)
+		if (!p1.UseHeadPortrait && !p1.UseHeadFrame)
 		{
-			return _1.UseNameplate;
+			return p1.UseNameplate;
 		}
 		return true;
 	}
@@ -166,7 +166,7 @@ public sealed class PlayerInfoHeadSuitBoxUIController : UIControllerBase
 		m_headPortraitToggleButton.onClick.AddListener(OnHeadPortraitToggleButtonClick);
 		m_headFrameToggleButton.onClick.AddListener(OnHeadFrameToggleButtonClick);
 		m_nameplateToggleButton.onClick.AddListener(OnNameplateToggleButtonClick);
-		m_panel.SetActiveSafely(_1: false);
+		m_panel.SetActiveSafely(p2: false);
 	}
 
 	private void RefreshData()
@@ -231,20 +231,20 @@ public sealed class PlayerInfoHeadSuitBoxUIController : UIControllerBase
 		RefreshPartItem(m_nameplateToggleState, m_nameplateId != 0, m_useNameplate, m_canUseNameplate);
 	}
 
-	private void RefreshPartItem(CommonUIStateController _1, bool _1, bool _1, bool _1)
+	private void RefreshPartItem(CommonUIStateController p1, bool p2, bool p3, bool p4)
 	{
-		if (_1)
+		if (p2)
 		{
-			string text;
-			if (_1)
+			string p5;
+			if (p4)
 			{
-				text = (_1 ? "Select" : "Unselect");
+				p5 = (p3 ? "Select" : "Unselect");
 			}
 			else
 			{
-				text = "Lock";
+				p5 = "Lock";
 			}
-			_1.SetToUIStateExtra(text, true);
+			p1.SetToUIStateExtra(p5, p2: true);
 		}
 	}
 
@@ -288,9 +288,9 @@ public sealed class PlayerInfoHeadSuitBoxUIController : UIControllerBase
 
 	private void OnHeadPortraitToggleButtonClick()
 	{
-		if (!PlayerInfoHeadSuitUIUtility.IsHeadPortraitAvailable(m_headPortraitId, m_isCustomHeadPortrait, m_playerContext, out var ))
+		if (!PlayerInfoHeadSuitUIUtility.IsHeadPortraitAvailable(m_headPortraitId, m_isCustomHeadPortrait, m_playerContext, out var p))
 		{
-			PlayerInfoHeadSuitUIUtility.ShowUnavailableTip(, StringTableId.StringTableId_ULRBadgeName);
+			PlayerInfoHeadSuitUIUtility.ShowUnavailableTip(p, StringTableId.StringTableId_ULRBadgeName);
 			return;
 		}
 		m_canUseHeadPortrait = true;
@@ -300,9 +300,9 @@ public sealed class PlayerInfoHeadSuitBoxUIController : UIControllerBase
 
 	private void OnHeadFrameToggleButtonClick()
 	{
-		if (!PlayerInfoHeadSuitUIUtility.IsHeadFrameAvailable(m_headFrameId, m_playerContext, out var ))
+		if (!PlayerInfoHeadSuitUIUtility.IsHeadFrameAvailable(m_headFrameId, m_playerContext, out var p))
 		{
-			PlayerInfoHeadSuitUIUtility.ShowUnavailableTip(, StringTableId.StringTableId_SpecialCollectionHeadFrame);
+			PlayerInfoHeadSuitUIUtility.ShowUnavailableTip(p, StringTableId.StringTableId_SpecialCollectionHeadFrame);
 			return;
 		}
 		m_canUseHeadFrame = true;
@@ -312,9 +312,9 @@ public sealed class PlayerInfoHeadSuitBoxUIController : UIControllerBase
 
 	private void OnNameplateToggleButtonClick()
 	{
-		if (!PlayerInfoHeadSuitUIUtility.IsNameplateAvailable(m_nameplateId, m_playerContext, out var ))
+		if (!PlayerInfoHeadSuitUIUtility.IsNameplateAvailable(m_nameplateId, m_playerContext, out var p))
 		{
-			PlayerInfoHeadSuitUIUtility.ShowUnavailableTip(, StringTableId.StringTableId_SpecialCollectionNameplate);
+			PlayerInfoHeadSuitUIUtility.ShowUnavailableTip(p, StringTableId.StringTableId_SpecialCollectionNameplate);
 			return;
 		}
 		m_canUseNameplate = true;

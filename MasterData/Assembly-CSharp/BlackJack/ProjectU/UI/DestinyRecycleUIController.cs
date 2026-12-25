@@ -26,22 +26,22 @@ public class DestinyRecycleUIController : UIControllerBase
 	[AutoBind("./Detail/IconGroup/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_numText;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
 	public void Hide()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
-	public void UpdatePanel(int _1, int _1)
+	public void UpdatePanel(int p1, int p2)
 	{
 		m_mainStateController.SetToUIStateExtra("Show");
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		m_numText.text = _1.ToString();
+		m_numText.text = p2.ToString();
 	}
 
 	protected override void OnBindFiledsCompleted()

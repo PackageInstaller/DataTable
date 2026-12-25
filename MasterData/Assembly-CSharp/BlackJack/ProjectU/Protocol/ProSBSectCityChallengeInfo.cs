@@ -88,14 +88,14 @@ public sealed class ProSBSectCityChallengeInfo : IMessage<ProSBSectCityChallenge
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectCityChallengeInfo(ProSBSectCityChallengeInfo _1)
+	public ProSBSectCityChallengeInfo(ProSBSectCityChallengeInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		Status_ = _1.Status_;
-		Reputation_ = _1.Reputation_;
-		GainAchievements_ = _1.GainAchievements_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		Status_ = p1.Status_;
+		Reputation_ = p1.Reputation_;
+		GainAchievements_ = p1.GainAchievements_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProSBSectCityChallengeInfo : IMessage<ProSBSectCityChallenge
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectCityChallengeInfo);
+		return Equals(p1 as ProSBSectCityChallengeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectCityChallengeInfo _1)
+	public bool Equals(ProSBSectCityChallengeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (Status != _1.Status)
+		if (Status != p1.Status)
 		{
 			return false;
 		}
-		if (Reputation != _1.Reputation)
+		if (Reputation != p1.Reputation)
 		{
 			return false;
 		}
-		if (!GainAchievements_.Equals(_1.GainAchievements_))
+		if (!GainAchievements_.Equals(p1.GainAchievements_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProSBSectCityChallengeInfo : IMessage<ProSBSectCityChallenge
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (Status != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Status);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Status);
 		}
 		if (Reputation != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Reputation);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Reputation);
 		}
-		GainAchievements_.WriteTo(_1, _repeated_GainAchievements_codec);
+		GainAchievements_.WriteTo(p1, _repeated_GainAchievements_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,50 +220,50 @@ public sealed class ProSBSectCityChallengeInfo : IMessage<ProSBSectCityChallenge
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectCityChallengeInfo _1)
+	public void MergeFrom(ProSBSectCityChallengeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.Status != 0)
+			if (p1.Status != 0)
 			{
-				Status = _1.Status;
+				Status = p1.Status;
 			}
-			if (_1.Reputation != 0)
+			if (p1.Reputation != 0)
 			{
-				Reputation = _1.Reputation;
+				Reputation = p1.Reputation;
 			}
-			GainAchievements_.Add(_1.GainAchievements_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			GainAchievements_.Add(p1.GainAchievements_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				Status = _1.ReadInt32();
+				Status = p1.ReadInt32();
 				break;
 			case 24u:
-				Reputation = _1.ReadInt32();
+				Reputation = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				GainAchievements_.AddEntriesFrom(_1, _repeated_GainAchievements_codec);
+				GainAchievements_.AddEntriesFrom(p1, _repeated_GainAchievements_codec);
 				break;
 			}
 		}

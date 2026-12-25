@@ -28,8 +28,8 @@ public abstract class ReloginBySessionUITaskBase : UITaskBase
 
 	public static event Action EventOnReloginSuccess;
 
-	public ReloginBySessionUITaskBase(string _1)
-		: base(_1)
+	public ReloginBySessionUITaskBase(string p1)
+		: base(p1)
 	{
 	}
 
@@ -39,17 +39,17 @@ public abstract class ReloginBySessionUITaskBase : UITaskBase
 		RegisterModesDefine("WaitForReloginConfirm", "WaitForReloginProcessing", "WaitReturnToLoginConfirm", "PromptToLoginAgain", "TryToReconnectAutomatically", "BundleDataVersionMisMatch");
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		EventOnReloginSuccess += (_1 as ReloginBySessionUIIntent).m_onReloginSuccessCallBack;
+		EventOnReloginSuccess += (p1 as ReloginBySessionUIIntent).m_onReloginSuccessCallBack;
 		RegisterNetworkEvent();
 		m_raiseCriticalDataCacheDirty = false;
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is ReloginBySessionUIIntent { m_onReloginSuccessCallBack: not null } reloginBySessionUIIntent)
+		if (p1 is ReloginBySessionUIIntent { m_onReloginSuccessCallBack: not null } reloginBySessionUIIntent)
 		{
 			EventOnReloginSuccess += reloginBySessionUIIntent.m_onReloginSuccessCallBack;
 		}
@@ -98,7 +98,7 @@ public abstract class ReloginBySessionUITaskBase : UITaskBase
 		}
 	}
 
-	protected virtual void ShowErrorMsg(string _1)
+	protected virtual void ShowErrorMsg(string p1)
 	{
 		throw new NotImplementedException();
 	}
@@ -113,49 +113,49 @@ public abstract class ReloginBySessionUITaskBase : UITaskBase
 		else
 		{
 			SetCurrentMode("WaitForReloginConfirm");
-			StartUpdatePipeLine(null, true);
+			StartUpdatePipeLine(null, p2: true);
 		}
 	}
 
 	protected virtual void ShowCloseUI()
 	{
 		SetCurrentMode("Close");
-		StartUpdatePipeLine(null, true);
+		StartUpdatePipeLine(null, p2: true);
 	}
 
 	protected virtual void ShowWaitForReloginProcessingUI()
 	{
 		SetCurrentMode("WaitForReloginProcessing");
-		StartUpdatePipeLine(null, true);
+		StartUpdatePipeLine(null, p2: true);
 	}
 
 	protected void ShowWaitReturnToLoginConfirmUI()
 	{
 		SetCurrentMode("WaitReturnToLoginConfirm");
-		StartUpdatePipeLine(null, true);
+		StartUpdatePipeLine(null, p2: true);
 	}
 
 	protected void ShowBundleDataVersionMisMatchUI()
 	{
 		SetCurrentMode("BundleDataVersionMisMatch");
-		StartUpdatePipeLine(null, true);
+		StartUpdatePipeLine(null, p2: true);
 	}
 
-	protected virtual void OnRetryLoginButtonClicked(UIControllerBase _1)
+	protected virtual void OnRetryLoginButtonClicked(UIControllerBase p1)
 	{
 		Debug.Log("OnRetryLoginButtonClicked");
 		if (IsUIInputEnable)
 		{
-			EnableUIInput(_1: false);
+			EnableUIInput(p1: false);
 			ShowWaitForReloginProcessingUI();
 			StartRelogin();
 		}
 	}
 
-	protected virtual void OnReturnToLoginConfirmButtonClicked(UIControllerBase _1)
+	protected virtual void OnReturnToLoginConfirmButtonClicked(UIControllerBase p1)
 	{
 		Debug.Log("OnReturnToLoginConfirmButtonClicked");
-		EnableUIInput(_1: false);
+		EnableUIInput(p1: false);
 		Stop();
 		GameManager.Instance.Return2Login(m_raiseCriticalDataCacheDirty);
 	}
@@ -190,10 +190,10 @@ public abstract class ReloginBySessionUITaskBase : UITaskBase
 		Debug.Log("ReLogin::UnregisterNetworkEvent");
 	}
 
-	protected virtual bool OnLoginBySessionTokenAck(int _1)
+	protected virtual bool OnLoginBySessionTokenAck(int p1)
 	{
-		Debug.Log("ReloginBySessionUITaskBase OnLoginBySessionTokenAck lret=" + _1);
-		switch (_1)
+		Debug.Log("ReloginBySessionUITaskBase OnLoginBySessionTokenAck lret=" + p1);
+		switch (p1)
 		{
 		case 0:
 			if (!GameManager.Instance.PlayerContext.SendPlayerInfoReqOnReloginBySession(IsNeedCheckLocalDataCache()))
@@ -212,27 +212,27 @@ public abstract class ReloginBySessionUITaskBase : UITaskBase
 			ShowWaitForReloginConfirmUI();
 			return false;
 		default:
-			Debug.LogError($"OnLoginBySessionTokenAck {_1}");
+			Debug.LogError($"OnLoginBySessionTokenAck {p1}");
 			ShowWaitReturnToLoginConfirmUI();
 			return false;
 		}
 	}
 
-	protected virtual void OnPlayerInfoInitAck(object _1)
+	protected virtual void OnPlayerInfoInitAck(object p1)
 	{
 		Debug.Log("ReloginBySessionUITaskBase OnPlayerInfoInitAck");
-		if (!GameManager.Instance.PlayerContext.IsPlayerInfoInitAck4CheckOnly(_1))
+		if (!GameManager.Instance.PlayerContext.IsPlayerInfoInitAck4CheckOnly(p1))
 		{
 			return;
 		}
-		if (GameManager.Instance.PlayerContext.IsDataCacheDirtyByPlayerInfoInitAck(_1, out m_raiseCriticalDataCacheDirty) && m_raiseCriticalDataCacheDirty)
+		if (GameManager.Instance.PlayerContext.IsDataCacheDirtyByPlayerInfoInitAck(p1, out m_raiseCriticalDataCacheDirty) && m_raiseCriticalDataCacheDirty)
 		{
 			Debug.Log("CriticalDataCacheDirty");
 			ShowWaitReturnToLoginConfirmUI();
 			return;
 		}
 		GameManager.Instance.Clear4Relogin();
-		if (!GameManager.Instance.PlayerContext.SendPlayerInfoReqOnReloginBySession(_1: false))
+		if (!GameManager.Instance.PlayerContext.SendPlayerInfoReqOnReloginBySession(p1: false))
 		{
 			Debug.LogError("ReloginBySessionUITaskBase SendPlayerInfoReqOnReloginBySession fail");
 			ShowWaitForReloginConfirmUI();

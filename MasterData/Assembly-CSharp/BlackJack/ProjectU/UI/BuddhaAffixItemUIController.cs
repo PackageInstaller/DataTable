@@ -40,44 +40,44 @@ public class BuddhaAffixItemUIController : ScrollItemBaseUIController
 
 	public int m_levelId { get; private set; }
 
-	public void SetAffixInfo(int _1, int _1, BuddhaParameterComp _1)
+	public void SetAffixInfo(int p1, int p2, BuddhaParameterComp p3)
 	{
-		SetAffixData(_1, _1, _1);
-		UpdateState(_1);
+		SetAffixData(p1, p2, p3);
+		UpdateState(p3);
 	}
 
-	public void SetAffixInfoForTipUI(int _1, int _1, BuddhaParameterComp _1)
+	public void SetAffixInfoForTipUI(int p1, int p2, BuddhaParameterComp p3)
 	{
-		m_levelId = _1;
-		m_affixId = _1;
+		m_levelId = p2;
+		m_affixId = p1;
 		bool flag = BuddhaUIUtil.isEnemyAffix(m_levelId, m_affixId);
 		if (flag)
 		{
-			m_diffcultScoreTxt.text = BuddhaHelper._0024snB(_1, _1).ToString();
+			m_diffcultScoreTxt.text = BuddhaHelper._0024AoB(p2, p1).ToString();
 		}
 		if (BuddhaUIUtil.IsNewUI(m_levelId))
 		{
 			BuddhaUIUtil.IsAffixSuffix(m_affixId);
-			bool flag2 = null == _1 || _1.IsAffixUnlockDepend(m_affixId);
+			bool flag2 = null == p3 || p3.IsAffixUnlockDepend(m_affixId);
 			ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(m_affixId);
 			ConfigDataBuddhaCityInfo buddhaCityConfig = BuddhaUIUtil.GetBuddhaCityConfig(m_levelId);
 			ConfigDataBuddhaAffixEffectGroupInfo configDataBuddhaAffixEffectGroupInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixEffectGroupInfo(buddhaCityConfig.AffixEffectGroup);
-			string text = ((!flag2) ? configDataBuddhaAffixEffectGroupInfo.HiddenImage : configDataBuddhaAffixInfo.Icon);
-			string text2;
+			string p4 = ((!flag2) ? configDataBuddhaAffixEffectGroupInfo.HiddenImage : configDataBuddhaAffixInfo.Icon);
+			string p5;
 			if (flag2)
 			{
-				text2 = (flag ? configDataBuddhaAffixEffectGroupInfo.DebufBgImage : configDataBuddhaAffixEffectGroupInfo.BufBgImage);
+				p5 = (flag ? configDataBuddhaAffixEffectGroupInfo.DebufBgImage : configDataBuddhaAffixEffectGroupInfo.BufBgImage);
 			}
 			else
 			{
-				text2 = configDataBuddhaAffixEffectGroupInfo.HiddenBgImage;
+				p5 = configDataBuddhaAffixEffectGroupInfo.HiddenBgImage;
 			}
-			m_icon.SetSpriteSafely(AssetUtility.GetSprite(text));
-			m_bgImage.SetSpriteSafely(AssetUtility.GetSprite(text2));
-			string text3 = ((!flag || !flag2) ? "Buff" : "Debuff");
+			m_icon.SetSpriteSafely(AssetUtility.GetSprite(p4));
+			m_bgImage.SetSpriteSafely(AssetUtility.GetSprite(p5));
+			string p6 = ((!flag || !flag2) ? "Buff" : "Debuff");
 			if (null != m_typeStateCtrl)
 			{
-				m_typeStateCtrl.SetToUIStateExtra(text3);
+				m_typeStateCtrl.SetToUIStateExtra(p6);
 			}
 			if (null != m_iconStateCtrl)
 			{
@@ -96,32 +96,32 @@ public class BuddhaAffixItemUIController : ScrollItemBaseUIController
 		}
 	}
 
-	public void UpdateState(BuddhaParameterComp _1)
+	public void UpdateState(BuddhaParameterComp p1)
 	{
 		if (BuddhaUIUtil.IsNewUI(m_levelId))
 		{
-			UpdateStateVersionNew(_1);
+			UpdateStateVersionNew(p1);
 		}
 		else
 		{
-			UpdateStateVersionOld(_1);
+			UpdateStateVersionOld(p1);
 		}
 	}
 
-	private void SetAffixData(int _1, int _1, BuddhaParameterComp _1)
+	private void SetAffixData(int p1, int p2, BuddhaParameterComp p3)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(_1);
+		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(p1);
 		if (configDataBuddhaAffixInfo == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
 		{
 			return;
 		}
-		m_levelId = _1;
-		m_affixId = _1;
+		m_levelId = p2;
+		m_affixId = p1;
 		bool flag = BuddhaUIUtil.IsAffixUnLock(m_levelId, m_affixId);
 		if (BuddhaUIUtil.isEnemyAffix(m_levelId, m_affixId))
 		{
-			m_diffcultScoreTxt.text = BuddhaHelper._0024snB(_1, _1).ToString();
+			m_diffcultScoreTxt.text = BuddhaHelper._0024AoB(p2, p1).ToString();
 		}
 		if (!flag)
 		{
@@ -131,19 +131,19 @@ public class BuddhaAffixItemUIController : ScrollItemBaseUIController
 			}
 			else
 			{
-				m_difficultLockTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuddhaTips5), configDataBuddhaAffixInfo.UnlockScore);
+				m_difficultLockTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_BuddhaTips5), configDataBuddhaAffixInfo.UnlockScore);
 			}
 		}
 	}
 
-	private void UpdateStateVersionOld(BuddhaParameterComp _1)
+	private void UpdateStateVersionOld(BuddhaParameterComp p1)
 	{
 		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(m_affixId);
 		m_icon.SetSpriteSafely(AssetUtility.GetSprite(configDataBuddhaAffixInfo.Icon));
 		bool flag = BuddhaUIUtil.IsAffixUnLock(m_levelId, m_affixId);
 		bool flag2 = BuddhaUIUtil.isEnemyAffix(m_levelId, m_affixId);
-		bool flag3 = null != _1 && _1.ExistMutexAffix(m_affixId);
-		bool num = null != _1 && _1.selectAffixIds.Contains(m_affixId);
+		bool flag3 = null != p1 && p1.ExistMutexAffix(m_affixId);
+		bool num = null != p1 && p1.selectAffixIds.Contains(m_affixId);
 		string text;
 		if (flag2)
 		{
@@ -174,76 +174,76 @@ public class BuddhaAffixItemUIController : ScrollItemBaseUIController
 		}
 		if (!m_stateCtrl.CheckCurrentUIState(text))
 		{
-			m_stateCtrl.SetToUIStateExtra(text, false, false);
+			m_stateCtrl.SetToUIStateExtra(text, p2: false, p3: false);
 		}
 	}
 
-	private void UpdateStateVersionNew(BuddhaParameterComp _1)
+	private void UpdateStateVersionNew(BuddhaParameterComp p1)
 	{
 		bool flag = BuddhaUIUtil.IsAffixUnLock(m_levelId, m_affixId);
 		bool flag2 = BuddhaUIUtil.isEnemyAffix(m_levelId, m_affixId);
 		bool flag3 = BuddhaUIUtil.IsAffixPrefix(m_affixId);
 		bool flag4 = BuddhaUIUtil.IsAffixSuffix(m_affixId);
-		bool flag5 = null == _1 || _1.IsAffixUnlockDepend(m_affixId);
-		bool flag6 = null != _1 && _1.ExistMutexAffix(m_affixId);
-		bool flag7 = null != _1 && _1.selectAffixIds.Contains(m_affixId);
+		bool flag5 = null == p1 || p1.IsAffixUnlockDepend(m_affixId);
+		bool flag6 = null != p1 && p1.ExistMutexAffix(m_affixId);
+		bool flag7 = null != p1 && p1.selectAffixIds.Contains(m_affixId);
 		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(m_affixId);
 		ConfigDataBuddhaCityInfo buddhaCityConfig = BuddhaUIUtil.GetBuddhaCityConfig(m_levelId);
 		ConfigDataBuddhaAffixEffectGroupInfo configDataBuddhaAffixEffectGroupInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixEffectGroupInfo(buddhaCityConfig.AffixEffectGroup);
-		string text = ((!flag5) ? configDataBuddhaAffixEffectGroupInfo.HiddenImage : configDataBuddhaAffixInfo.Icon);
-		string text2;
+		string p2 = ((!flag5) ? configDataBuddhaAffixEffectGroupInfo.HiddenImage : configDataBuddhaAffixInfo.Icon);
+		string p3;
 		if (flag5)
 		{
 			if (flag7)
 			{
 				if (flag2)
 				{
-					text2 = (flag4 ? configDataBuddhaAffixEffectGroupInfo.DebufSuffixSelectBgImage : configDataBuddhaAffixEffectGroupInfo.DebufSelectBgImage);
+					p3 = (flag4 ? configDataBuddhaAffixEffectGroupInfo.DebufSuffixSelectBgImage : configDataBuddhaAffixEffectGroupInfo.DebufSelectBgImage);
 				}
 				else
 				{
-					text2 = (flag4 ? configDataBuddhaAffixEffectGroupInfo.BufSuffixSelectBgImage : configDataBuddhaAffixEffectGroupInfo.BufSelectBgImage);
+					p3 = (flag4 ? configDataBuddhaAffixEffectGroupInfo.BufSuffixSelectBgImage : configDataBuddhaAffixEffectGroupInfo.BufSelectBgImage);
 				}
 			}
 			else if (flag2)
 			{
-				text2 = (flag3 ? configDataBuddhaAffixEffectGroupInfo.DebufPrefixBgImage : configDataBuddhaAffixEffectGroupInfo.DebufBgImage);
+				p3 = (flag3 ? configDataBuddhaAffixEffectGroupInfo.DebufPrefixBgImage : configDataBuddhaAffixEffectGroupInfo.DebufBgImage);
 			}
 			else
 			{
-				text2 = (flag3 ? configDataBuddhaAffixEffectGroupInfo.BufPrefixBgImage : configDataBuddhaAffixEffectGroupInfo.BufBgImage);
+				p3 = (flag3 ? configDataBuddhaAffixEffectGroupInfo.BufPrefixBgImage : configDataBuddhaAffixEffectGroupInfo.BufBgImage);
 			}
 		}
 		else
 		{
-			text2 = configDataBuddhaAffixEffectGroupInfo.HiddenBgImage;
+			p3 = configDataBuddhaAffixEffectGroupInfo.HiddenBgImage;
 		}
-		m_icon.SetSpriteSafely(AssetUtility.GetSprite(text));
-		m_bgImage.SetSpriteSafely(AssetUtility.GetSprite(text2));
-		string text3 = ((!flag2 || !flag5) ? "Buff" : "Debuff");
+		m_icon.SetSpriteSafely(AssetUtility.GetSprite(p2));
+		m_bgImage.SetSpriteSafely(AssetUtility.GetSprite(p3));
+		string p4 = ((!flag2 || !flag5) ? "Buff" : "Debuff");
 		if (null != m_typeStateCtrl)
 		{
-			m_typeStateCtrl.SetToUIStateExtra(text3);
+			m_typeStateCtrl.SetToUIStateExtra(p4);
 		}
-		string text4;
+		string p5;
 		if (flag5)
 		{
 			if (flag)
 			{
-				text4 = ((!flag6) ? "Normal" : "Mutex");
+				p5 = ((!flag6) ? "Normal" : "Mutex");
 			}
 			else
 			{
-				text4 = (flag2 ? "DebuffLock" : "BuffLock");
+				p5 = (flag2 ? "DebuffLock" : "BuffLock");
 			}
 		}
 		else
 		{
-			text4 = "Normal";
+			p5 = "Normal";
 		}
 		if (null != m_stateCtrl)
 		{
-			m_stateCtrl.SetToUIStateExtra(text4);
+			m_stateCtrl.SetToUIStateExtra(p5);
 		}
 		if (flag5)
 		{
@@ -251,40 +251,40 @@ public class BuddhaAffixItemUIController : ScrollItemBaseUIController
 			{
 				if (flag2)
 				{
-					text4 = (flag4 ? "DebuffSuffixSelect" : "DebuffSelect");
+					p5 = (flag4 ? "DebuffSuffixSelect" : "DebuffSelect");
 				}
 				else
 				{
-					text4 = (flag4 ? "BuffSuffixSelect" : "BuffSelect");
+					p5 = (flag4 ? "BuffSuffixSelect" : "BuffSelect");
 				}
 			}
 			else if (flag2)
 			{
 				if (flag3)
 				{
-					text4 = "DebuffPrefix";
+					p5 = "DebuffPrefix";
 				}
 				else
 				{
-					text4 = (flag4 ? "DebuffNotice" : "Debuff");
+					p5 = (flag4 ? "DebuffNotice" : "Debuff");
 				}
 			}
 			else if (flag4)
 			{
-				text4 = "BuffPrefix";
+				p5 = "BuffPrefix";
 			}
 			else
 			{
-				text4 = (flag4 ? "BuffNotice" : "Buff");
+				p5 = (flag4 ? "BuffNotice" : "Buff");
 			}
 		}
 		else
 		{
-			text4 = (flag2 ? "Debuff" : "Buff");
+			p5 = (flag2 ? "Debuff" : "Buff");
 		}
 		if (null != m_iconStateCtrl)
 		{
-			m_iconStateCtrl.SetToUIStateExtra(text4);
+			m_iconStateCtrl.SetToUIStateExtra(p5);
 		}
 	}
 }

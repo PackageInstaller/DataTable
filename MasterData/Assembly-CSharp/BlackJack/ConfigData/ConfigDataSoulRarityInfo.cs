@@ -200,20 +200,20 @@ public sealed class ConfigDataSoulRarityInfo : IMessage<ConfigDataSoulRarityInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSoulRarityInfo(ConfigDataSoulRarityInfo _1)
+	public ConfigDataSoulRarityInfo(ConfigDataSoulRarityInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Rarity_ = _1.Rarity_;
-		Count_ = _1.Count_;
-		LevelLimit_ = _1.LevelLimit_;
-		SmeltExp_ = _1.SmeltExp_;
-		SoulParticleId_ = _1.SoulParticleId_;
-		SoulParticleCount_ = _1.SoulParticleCount_;
-		Result_ = _1.Result_;
-		MeltedItem_ = _1.MeltedItem_;
-		MeltedItemQuant_ = _1.MeltedItemQuant_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Rarity_ = p1.Rarity_;
+		Count_ = p1.Count_;
+		LevelLimit_ = p1.LevelLimit_;
+		SmeltExp_ = p1.SmeltExp_;
+		SoulParticleId_ = p1.SoulParticleId_;
+		SoulParticleCount_ = p1.SoulParticleCount_;
+		Result_ = p1.Result_;
+		MeltedItem_ = p1.MeltedItem_;
+		MeltedItemQuant_ = p1.MeltedItemQuant_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,63 +223,63 @@ public sealed class ConfigDataSoulRarityInfo : IMessage<ConfigDataSoulRarityInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSoulRarityInfo);
+		return Equals(p1 as ConfigDataSoulRarityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSoulRarityInfo _1)
+	public bool Equals(ConfigDataSoulRarityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (Count != _1.Count)
+		if (Count != p1.Count)
 		{
 			return false;
 		}
-		if (LevelLimit != _1.LevelLimit)
+		if (LevelLimit != p1.LevelLimit)
 		{
 			return false;
 		}
-		if (SmeltExp != _1.SmeltExp)
+		if (SmeltExp != p1.SmeltExp)
 		{
 			return false;
 		}
-		if (SoulParticleId != _1.SoulParticleId)
+		if (SoulParticleId != p1.SoulParticleId)
 		{
 			return false;
 		}
-		if (SoulParticleCount != _1.SoulParticleCount)
+		if (SoulParticleCount != p1.SoulParticleCount)
 		{
 			return false;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (MeltedItem != _1.MeltedItem)
+		if (MeltedItem != p1.MeltedItem)
 		{
 			return false;
 		}
-		if (MeltedItemQuant != _1.MeltedItemQuant)
+		if (MeltedItemQuant != p1.MeltedItemQuant)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -340,61 +340,61 @@ public sealed class ConfigDataSoulRarityInfo : IMessage<ConfigDataSoulRarityInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Rarity);
 		}
 		if (Count != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Count);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Count);
 		}
 		if (LevelLimit != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(LevelLimit);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(LevelLimit);
 		}
 		if (SmeltExp != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SmeltExp);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SmeltExp);
 		}
 		if (SoulParticleId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(SoulParticleId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(SoulParticleId);
 		}
 		if (SoulParticleCount != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SoulParticleCount);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SoulParticleCount);
 		}
 		if (Result != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(Result);
 		}
 		if (MeltedItem != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(MeltedItem);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(MeltedItem);
 		}
 		if (MeltedItemQuant != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(MeltedItemQuant);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(MeltedItemQuant);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -450,94 +450,94 @@ public sealed class ConfigDataSoulRarityInfo : IMessage<ConfigDataSoulRarityInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSoulRarityInfo _1)
+	public void MergeFrom(ConfigDataSoulRarityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Rarity != Rarity.Rarity_None)
+			if (p1.Rarity != Rarity.Rarity_None)
 			{
-				Rarity = _1.Rarity;
+				Rarity = p1.Rarity;
 			}
-			if (_1.Count != 0)
+			if (p1.Count != 0)
 			{
-				Count = _1.Count;
+				Count = p1.Count;
 			}
-			if (_1.LevelLimit != 0)
+			if (p1.LevelLimit != 0)
 			{
-				LevelLimit = _1.LevelLimit;
+				LevelLimit = p1.LevelLimit;
 			}
-			if (_1.SmeltExp != 0)
+			if (p1.SmeltExp != 0)
 			{
-				SmeltExp = _1.SmeltExp;
+				SmeltExp = p1.SmeltExp;
 			}
-			if (_1.SoulParticleId != 0)
+			if (p1.SoulParticleId != 0)
 			{
-				SoulParticleId = _1.SoulParticleId;
+				SoulParticleId = p1.SoulParticleId;
 			}
-			if (_1.SoulParticleCount != 0)
+			if (p1.SoulParticleCount != 0)
 			{
-				SoulParticleCount = _1.SoulParticleCount;
+				SoulParticleCount = p1.SoulParticleCount;
 			}
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.MeltedItem != 0)
+			if (p1.MeltedItem != 0)
 			{
-				MeltedItem = _1.MeltedItem;
+				MeltedItem = p1.MeltedItem;
 			}
-			if (_1.MeltedItemQuant != 0)
+			if (p1.MeltedItemQuant != 0)
 			{
-				MeltedItemQuant = _1.MeltedItemQuant;
+				MeltedItemQuant = p1.MeltedItemQuant;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 32u:
-				Count = _1.ReadInt32();
+				Count = p1.ReadInt32();
 				break;
 			case 40u:
-				LevelLimit = _1.ReadInt32();
+				LevelLimit = p1.ReadInt32();
 				break;
 			case 48u:
-				SmeltExp = _1.ReadInt32();
+				SmeltExp = p1.ReadInt32();
 				break;
 			case 56u:
-				SoulParticleId = _1.ReadInt32();
+				SoulParticleId = p1.ReadInt32();
 				break;
 			case 64u:
-				SoulParticleCount = _1.ReadInt32();
+				SoulParticleCount = p1.ReadInt32();
 				break;
 			case 72u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 80u:
-				MeltedItem = _1.ReadInt32();
+				MeltedItem = p1.ReadInt32();
 				break;
 			case 88u:
-				MeltedItemQuant = _1.ReadInt32();
+				MeltedItemQuant = p1.ReadInt32();
 				break;
 			}
 		}

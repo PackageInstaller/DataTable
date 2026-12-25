@@ -14,8 +14,8 @@ public class ActionProcessLoopEffect : ActionProcess
 
 	public int m_bufId;
 
-	public ActionProcessLoopEffect(int _1)
-		: base(_1)
+	public ActionProcessLoopEffect(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_LoopEffect;
 	}

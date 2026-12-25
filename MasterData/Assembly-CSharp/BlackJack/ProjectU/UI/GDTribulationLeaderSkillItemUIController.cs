@@ -33,19 +33,19 @@ public class GDTribulationLeaderSkillItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		if (null != m_descText)
 		{
-			m_descText.SetContentAutoData(new LinkClickAutoShowData(false));
+			m_descText.SetContentAutoData(new LinkClickAutoShowData(p1: false));
 		}
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		ConfigDataGDTribulationLeaderSkillInfo configDataGDTribulationLeaderSkillInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLeaderSkillInfo(_1);
+		ConfigDataGDTribulationLeaderSkillInfo configDataGDTribulationLeaderSkillInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLeaderSkillInfo(p1);
 		if (configDataGDTribulationLeaderSkillInfo == null)
 		{
 			m_stateCtrl.SetToUIStateExtra("None");
 			return;
 		}
-		bool flag = GameStaticVar.gamePlayer._0024FUD(_1);
+		bool flag = GameStaticVar.gamePlayer._0024HVD(p1);
 		if (m_stateCtrl != null)
 		{
 			m_stateCtrl.SetToUIStateExtra(flag ? "Normal" : "Lock");
@@ -57,6 +57,6 @@ public class GDTribulationLeaderSkillItemUIController : UIControllerBase
 		{
 			m_iconImage.sprite = (string.IsNullOrEmpty(configDataGDTribulationLeaderSkillInfo.SkillIcon) ? null : AssetUtility.GetSprite(configDataGDTribulationLeaderSkillInfo.SkillIcon));
 		}
-		m_leaderObj.SetActiveSafely(_1: true);
+		m_leaderObj.SetActiveSafely(p2: true);
 	}
 }

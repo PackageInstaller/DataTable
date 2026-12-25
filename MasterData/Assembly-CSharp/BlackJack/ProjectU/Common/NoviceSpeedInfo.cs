@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class NoviceSpeedInfo
 {
 	[CompilerGenerated]
-	private NoviceSpeedBuffInfo _0024pKA;
+	private NoviceSpeedBuffInfo _0024ilA;
 
 	public List<int> HistoryBuffIds = new List<int>();
 
@@ -15,12 +15,12 @@ public class NoviceSpeedInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pKA;
+			return _0024ilA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pKA = value;
+			_0024ilA = value;
 		}
 	}
 }

@@ -106,8 +106,8 @@ public class RotaryTableBaseUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_oneBtnCostValueTxt = UIUtility.FindChildComponent<Text>(gameObject, "Detail/OneTimeButton/IconImage/ValueText", _1: false);
-		m_tenBtnCostValueTxt = UIUtility.FindChildComponent<Text>(gameObject, "Detail/TenTimesButton/IconImage/ValueText", _1: false);
+		m_oneBtnCostValueTxt = UIUtility.FindChildComponent<Text>(gameObject, "Detail/OneTimeButton/IconImage/ValueText", p3: false);
+		m_tenBtnCostValueTxt = UIUtility.FindChildComponent<Text>(gameObject, "Detail/TenTimesButton/IconImage/ValueText", p3: false);
 		SetButtonClickListener("m_oneBtn", OnOneBtnClick);
 		SetButtonClickListener("m_tenBtn", OnTenBtnClick);
 		InitLuckyProgress();
@@ -116,13 +116,13 @@ public class RotaryTableBaseUIController : UIControllerBase
 		InitCurrencyBar();
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public virtual void SetRewardGroupShow(bool _1, bool _1 = false)
+	public virtual void SetRewardGroupShow(bool p1, bool p2 = false)
 	{
 	}
 
@@ -135,12 +135,12 @@ public class RotaryTableBaseUIController : UIControllerBase
 		RefreshLuckyProgress();
 	}
 
-	private void OnArrowBtnClick(UIControllerBase _1)
+	private void OnArrowBtnClick(UIControllerBase p1)
 	{
 		SetRewardGroupShow(!m_isRewardGroupShow);
 	}
 
-	private void OnOneBtnClick(UIControllerBase _1)
+	private void OnOneBtnClick(UIControllerBase p1)
 	{
 		if (!m_isPlaying && EventOnRollButtonClick != null)
 		{
@@ -148,7 +148,7 @@ public class RotaryTableBaseUIController : UIControllerBase
 		}
 	}
 
-	private void OnTenBtnClick(UIControllerBase _1)
+	private void OnTenBtnClick(UIControllerBase p1)
 	{
 		if (!m_isPlaying && EventOnRollButtonClick != null)
 		{
@@ -166,8 +166,8 @@ public class RotaryTableBaseUIController : UIControllerBase
 		ItemInfo curDiceConsumeItem = RotaryTableUtils.GetCurDiceConsumeItem();
 		if (curDiceConsumeItem != null)
 		{
-			m_costItemNumText.SetTextSafely((curDiceConsumeItem.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ajD((CurrencyType)curDiceConsumeItem.ItemId).ToString() : GameStaticVar.gamePlayer._0024Qtd(curDiceConsumeItem.ItemId, curDiceConsumeItem.ItemType).ToString());
-			m_catDiceItemNumText.text = GameStaticVar.gamePlayer._0024Qtd(RotaryTableUtils.ExchangeTicketId, ItemType.ItemType_Item).ToString();
+			m_costItemNumText.SetTextSafely((curDiceConsumeItem.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ckD((CurrencyType)curDiceConsumeItem.ItemId).ToString() : GameStaticVar.gamePlayer._0024Sud(curDiceConsumeItem.ItemId, curDiceConsumeItem.ItemType).ToString());
+			m_catDiceItemNumText.text = GameStaticVar.gamePlayer._0024Sud(RotaryTableUtils.ExchangeTicketId, ItemType.ItemType_Item).ToString();
 		}
 	}
 
@@ -189,7 +189,7 @@ public class RotaryTableBaseUIController : UIControllerBase
 		if (curDiceConsumeItem != null)
 		{
 			UIUtility.SetItemIcon(m_costItemImage, curDiceConsumeItem.ItemId, curDiceConsumeItem.ItemType);
-			m_catDiceItemImage.sprite = AssetUtility.GetSprite(BagItemHelper._0024kLB(ItemType.ItemType_Item, RotaryTableUtils.ExchangeTicketId));
+			m_catDiceItemImage.sprite = AssetUtility.GetSprite(BagItemHelper._0024SmB(ItemType.ItemType_Item, RotaryTableUtils.ExchangeTicketId));
 		}
 	}
 
@@ -207,53 +207,53 @@ public class RotaryTableBaseUIController : UIControllerBase
 
 	protected virtual void RefreshPlayBtn()
 	{
-		bool flag = RotaryTableUtils.IsFuncOpen(_1: false) && RotaryTableUtils.IsActivityInOperation(_1: false);
-		bool flag2 = GameStaticVar.gamePlayer._0024bQD() > 0;
+		bool flag = RotaryTableUtils.IsFuncOpen(p1: false) && RotaryTableUtils.IsActivityInOperation(p1: false);
+		bool flag2 = GameStaticVar.gamePlayer._0024dRD() > 0;
 		m_oneBtnCostValueTxt.text = RotaryTableUtils.GetOnePrice().ToString();
 		m_oneBtnCostIcon.SetActiveSafely(flag && !flag2);
 		m_oneBtnCostValueTxt.SetActiveSafely(flag && !flag2);
 		m_oneBtnTitleObj.SetActiveSafely(flag);
 		m_oneBtnOverObj.SetActiveSafely(!flag);
 		m_oneBtnFreeObj.SetActiveSafely(flag & flag2);
-		m_oneBtnRedPointObj.SetActiveSafely(_1: false);
+		m_oneBtnRedPointObj.SetActiveSafely(p2: false);
 		m_tenBtnCostValueTxt.text = RotaryTableUtils.GetTenPrice().ToString();
 		m_tenBtnCostIcon.SetActiveSafely(flag);
 		m_tenBtnCostValueTxt.SetActiveSafely(flag);
 		m_tenBtnTitleObj.SetActiveSafely(flag);
 		m_tenBtnOverObj.SetActiveSafely(!flag);
-		m_tenBtnFreeObj.SetActiveSafely(_1: false);
-		m_tenBtnRedPointObj.SetActiveSafely(_1: false);
+		m_tenBtnFreeObj.SetActiveSafely(p2: false);
+		m_tenBtnRedPointObj.SetActiveSafely(p2: false);
 	}
 
-	public void Play(int _1, bool _1, int _1, int _1, bool _1, Action _1)
+	public void Play(int p1, bool p2, int p3, int p4, bool p5, Action p6)
 	{
 		RefreshLuckyProgress();
 		StopAllCoroutines();
 		if (m_skipAnim)
 		{
-			_1?.Invoke();
+			p6?.Invoke();
 		}
 		else
 		{
-			StartCoroutine(PlayAnimCoroutine(_1, _1, _1, _1, _1, _1));
+			StartCoroutine(PlayAnimCoroutine(p1, p2, p3, p4, p5, p6));
 		}
 	}
 
-	protected virtual IEnumerator PlayAnimCoroutine(int _1, bool _1, int _1, int _1, bool _1, Action _1)
+	protected virtual IEnumerator PlayAnimCoroutine(int p1, bool p2, int p3, int p4, bool p5, Action p6)
 	{
 		m_isPlaying = true;
 		yield return null;
 		m_isPlaying = false;
-		_1?.Invoke();
+		p6?.Invoke();
 	}
 
 	protected int GetCurrentLuckyValue()
 	{
-		return GameStaticVar.gamePlayer._0024BQD();
+		return GameStaticVar.gamePlayer._0024DRD();
 	}
 
 	protected int GetMaxLuckyValue()
 	{
-		return ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DiceMaxLuckyValue);
+		return ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_DiceMaxLuckyValue);
 	}
 }

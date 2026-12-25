@@ -10,10 +10,10 @@ public class BattleResultArenaReplay : BattleResultBase
 
 	private bool m_isArena;
 
-	public BattleResultArenaReplay(ArenaBattleReport _1, bool _1)
+	public BattleResultArenaReplay(ArenaBattleReport p1, bool p2)
 	{
-		m_report = _1;
-		m_isArena = _1;
+		m_report = p1;
+		m_isArena = p2;
 	}
 
 	protected override void OnStartResult()

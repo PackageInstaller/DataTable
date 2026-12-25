@@ -46,10 +46,10 @@ public class TianDiZhanJiHomeUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_centerRootStateCtrl, _1 ? "Show" : "Close", false, true);
-		new UIPlayingEffectInfo(m_bottomRootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_centerRootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
+		new UIPlayingEffectInfo(m_bottomRootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
@@ -61,19 +61,19 @@ public class TianDiZhanJiHomeUIController : UIControllerBase
 
 	private void RefreshCenter()
 	{
-		if (!TianDiZhanJiUtils.IsChallengeModeUnlocked(_1: false))
+		if (!TianDiZhanJiUtils.IsChallengeModeUnlocked(p1: false))
 		{
-			m_centerBgStateCtrl.SetToUIStateExtra("BG_Morning", true, false);
-			m_centerTitleStateCtrl.SetToUIStateExtra("Image1", true, false);
-			m_ruShiBtnStateCtrl.SetToUIStateExtra("Selected", true, false);
-			m_duoMoBtnStateCtrl.SetToUIStateExtra("Lock", true, false);
+			m_centerBgStateCtrl.SetToUIStateExtra("BG_Morning", p2: true, p3: false);
+			m_centerTitleStateCtrl.SetToUIStateExtra("Image1", p2: true, p3: false);
+			m_ruShiBtnStateCtrl.SetToUIStateExtra("Selected", p2: true, p3: false);
+			m_duoMoBtnStateCtrl.SetToUIStateExtra("Lock", p2: true, p3: false);
 		}
 		else
 		{
-			m_centerBgStateCtrl.SetToUIStateExtra("BG_Night", true, false);
-			m_centerTitleStateCtrl.SetToUIStateExtra("Image2", true, false);
-			m_ruShiBtnStateCtrl.SetToUIStateExtra("UnSelected", true, false);
-			m_duoMoBtnStateCtrl.SetToUIStateExtra("Selected", true, false);
+			m_centerBgStateCtrl.SetToUIStateExtra("BG_Night", p2: true, p3: false);
+			m_centerTitleStateCtrl.SetToUIStateExtra("Image2", p2: true, p3: false);
+			m_ruShiBtnStateCtrl.SetToUIStateExtra("UnSelected", p2: true, p3: false);
+			m_duoMoBtnStateCtrl.SetToUIStateExtra("Selected", p2: true, p3: false);
 		}
 	}
 

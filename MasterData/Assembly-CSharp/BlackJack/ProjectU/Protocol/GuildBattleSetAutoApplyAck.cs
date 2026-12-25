@@ -78,13 +78,13 @@ public sealed class GuildBattleSetAutoApplyAck : IMessage<GuildBattleSetAutoAppl
 	}
 
 	[DebuggerNonUserCode]
-	public GuildBattleSetAutoApplyAck(GuildBattleSetAutoApplyAck _1)
+	public GuildBattleSetAutoApplyAck(GuildBattleSetAutoApplyAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		Auto_ = _1.Auto_;
-		IsApply_ = _1.IsApply_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		Auto_ = p1.Auto_;
+		IsApply_ = p1.IsApply_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class GuildBattleSetAutoApplyAck : IMessage<GuildBattleSetAutoAppl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildBattleSetAutoApplyAck);
+		return Equals(p1 as GuildBattleSetAutoApplyAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildBattleSetAutoApplyAck _1)
+	public bool Equals(GuildBattleSetAutoApplyAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (Auto != _1.Auto)
+		if (Auto != p1.Auto)
 		{
 			return false;
 		}
-		if (IsApply != _1.IsApply)
+		if (IsApply != p1.IsApply)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class GuildBattleSetAutoApplyAck : IMessage<GuildBattleSetAutoAppl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (Auto)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(Auto);
+			p1.WriteRawTag(16);
+			p1.WriteBool(Auto);
 		}
 		if (IsApply)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsApply);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsApply);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class GuildBattleSetAutoApplyAck : IMessage<GuildBattleSetAutoAppl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildBattleSetAutoApplyAck _1)
+	public void MergeFrom(GuildBattleSetAutoApplyAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.Auto)
+			if (p1.Auto)
 			{
-				Auto = _1.Auto;
+				Auto = p1.Auto;
 			}
-			if (_1.IsApply)
+			if (p1.IsApply)
 			{
-				IsApply = _1.IsApply;
+				IsApply = p1.IsApply;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				Auto = _1.ReadBool();
+				Auto = p1.ReadBool();
 				break;
 			case 24u:
-				IsApply = _1.ReadBool();
+				IsApply = p1.ReadBool();
 				break;
 			}
 		}

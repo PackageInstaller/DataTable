@@ -13,18 +13,18 @@ public class BattleResultRift : BattleResultLocal
 
 	protected override bool IsLevelCompleted()
 	{
-		return GameStaticVar.gamePlayer._0024RWD(m_sectionId);
+		return GameStaticVar.gamePlayer._0024TXD(m_sectionId);
 	}
 
 	protected override void OnInit()
 	{
-		m_sectionId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_sectionId = GameStaticVar.gamePlayer._0024KKd(0);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
 	{
-		bool flag = Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.UseWorldRiftTicket;
-		return new RiftBattleSectionFinishedNetTask(m_sectionId, m_record, flag);
+		bool p = Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.UseWorldRiftTicket;
+		return new RiftBattleSectionFinishedNetTask(m_sectionId, m_record, p);
 	}
 
 	protected override bool SendStartBattleNetTask()
@@ -41,9 +41,9 @@ public class BattleResultRift : BattleResultLocal
 		m_battleEndStepParamMap.Add("ConfigDataRiftSectionInfo", configDataRiftSectionInfo);
 	}
 
-	protected virtual void OnNetTaskEnd(Task _1)
+	protected virtual void OnNetTaskEnd(Task p1)
 	{
-		RiftSectionStartNetTask riftSectionStartNetTask = _1 as RiftSectionStartNetTask;
+		RiftSectionStartNetTask riftSectionStartNetTask = p1 as RiftSectionStartNetTask;
 		HandleRestartBattleNetTask(riftSectionStartNetTask.IsNetworkError, riftSectionStartNetTask.Result);
 	}
 }

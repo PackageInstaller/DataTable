@@ -104,17 +104,17 @@ public class TianDiZhanJiChallengeUIController : UIControllerBase
 		m_leftBtnStateCtrl.SetToUIStateExtra("StoreButton");
 	}
 
-	public void RefreshView(ConfigDataTianDiZhanJiEntryInfo _1, int _1, int _1, List<int> _1)
+	public void RefreshView(ConfigDataTianDiZhanJiEntryInfo p1, int p2, int p3, List<int> p4)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_levelListUICtrl.RefreshView(_1);
+			m_levelListUICtrl.RefreshView(p1);
 		}
-		SelectLevel(_1, _1);
+		SelectLevel(p2, p3);
 		m_levelListUICtrl.KeepSelectedLevelInCenter(m_levelId);
-		if (ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiChallengeLevelInfo(_1).ChallengeType == TianDiZhanJiChallengeLeveType.TianDiZhanJiChallengeLeveType_Big)
+		if (ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiChallengeLevelInfo(p2).ChallengeType == TianDiZhanJiChallengeLeveType.TianDiZhanJiChallengeLeveType_Big)
 		{
-			SetSelectedAffix(_1);
+			SetSelectedAffix(p4);
 		}
 		UpdateRecordScore();
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(TianDiZhanJiUITask.CurrencyItemId);
@@ -122,23 +122,23 @@ public class TianDiZhanJiChallengeUIController : UIControllerBase
 		UpdateCurrencyCount();
 	}
 
-	public void SelectLevel(int _1, int _1)
+	public void SelectLevel(int p1, int p2)
 	{
-		if (_1 == m_levelId)
+		if (p1 == m_levelId)
 		{
 			return;
 		}
-		m_levelId = _1;
+		m_levelId = p1;
 		m_levelListUICtrl.SetSelectedLevel(m_levelId);
 		m_affixIdList.Clear();
 		ConfigDataTianDiZhanJiChallengeLevelInfo configDataTianDiZhanJiChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiChallengeLevelInfo(m_levelId);
-		m_level = _1;
+		m_level = p2;
 		if (configDataTianDiZhanJiChallengeLevelInfo.ChallengeType == TianDiZhanJiChallengeLeveType.TianDiZhanJiChallengeLeveType_Small)
 		{
 			bool flag = TianDiZhanJiUtils.CanChanllengeLevelSweep(m_levelId);
 			bool flag2 = TianDiZhanJiUtils.HasChanllengeLevelPassed(m_levelId);
-			m_smallLevelBottomGroup.SetActiveSafely(_1: true);
-			m_bigLevelBottomGroup.SetActiveSafely(_1: false);
+			m_smallLevelBottomGroup.SetActiveSafely(p2: true);
+			m_bigLevelBottomGroup.SetActiveSafely(p2: false);
 			m_smallLevelBottomUICtrl.RefreshView(m_levelId, !flag2);
 			if (flag)
 			{
@@ -154,9 +154,9 @@ public class TianDiZhanJiChallengeUIController : UIControllerBase
 		else if (configDataTianDiZhanJiChallengeLevelInfo.ChallengeType == TianDiZhanJiChallengeLeveType.TianDiZhanJiChallengeLeveType_Big)
 		{
 			bool flag3 = TianDiZhanJiUtils.HasChanllengeLevelPassed(m_levelId);
-			m_smallLevelBottomGroup.SetActiveSafely(_1: false);
-			m_bigLevelBottomGroup.SetActiveSafely(_1: true);
-			m_bigLevelBottomUICtrl.Refresh4SelectNewLevel(_1, m_level);
+			m_smallLevelBottomGroup.SetActiveSafely(p2: false);
+			m_bigLevelBottomGroup.SetActiveSafely(p2: true);
+			m_bigLevelBottomUICtrl.Refresh4SelectNewLevel(p1, m_level);
 			if (flag3)
 			{
 				m_buttonStateCtrl.SetToUIStateExtra("RechallengeButton");
@@ -170,64 +170,64 @@ public class TianDiZhanJiChallengeUIController : UIControllerBase
 		}
 	}
 
-	public void SelectAffixOption(int _1)
+	public void SelectAffixOption(int p1)
 	{
-		if (!m_affixIdList.Contains(_1))
+		if (!m_affixIdList.Contains(p1))
 		{
-			m_affixIdList.Add(_1);
-			m_bigLevelBottomUICtrl.SelectAffix(_1);
+			m_affixIdList.Add(p1);
+			m_bigLevelBottomUICtrl.SelectAffix(p1);
 		}
 	}
 
-	public void SetSelectedAffix(IEnumerable<int> _1)
+	public void SetSelectedAffix(IEnumerable<int> p1)
 	{
 		m_affixIdList.Clear();
-		m_affixIdList.AddRange(_1);
-		m_bigLevelBottomUICtrl.SetSelectedAffix(_1);
+		m_affixIdList.AddRange(p1);
+		m_bigLevelBottomUICtrl.SetSelectedAffix(p1);
 	}
 
-	public void SelectLevelOption(int _1)
+	public void SelectLevelOption(int p1)
 	{
-		m_level = _1;
-		m_bigLevelBottomUICtrl.SelectLevel(_1);
+		m_level = p1;
+		m_bigLevelBottomUICtrl.SelectLevel(p1);
 	}
 
-	public void UnselectAffixOption(int _1)
+	public void UnselectAffixOption(int p1)
 	{
-		if (m_affixIdList.Contains(_1))
+		if (m_affixIdList.Contains(p1))
 		{
-			m_affixIdList.Remove(_1);
-			m_bigLevelBottomUICtrl.UnselectAffix(_1);
+			m_affixIdList.Remove(p1);
+			m_bigLevelBottomUICtrl.UnselectAffix(p1);
 		}
 	}
 
 	public void UpdateCurrencyCount()
 	{
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(TianDiZhanJiUITask.CurrencyItemId);
-		m_currencyCountText.text = GameStaticVar.gamePlayer._0024rtd(configDataItemInfo.ItemType, configDataItemInfo.ID).ToString();
+		m_currencyCountText.text = GameStaticVar.gamePlayer._0024tud(configDataItemInfo.ItemType, configDataItemInfo.ID).ToString();
 	}
 
-	private void OnSelectLevel(int _1)
+	private void OnSelectLevel(int p1)
 	{
 		if (EventOnSelectLevelId != null)
 		{
-			EventOnSelectLevelId(_1);
+			EventOnSelectLevelId(p1);
 		}
 	}
 
-	private void OnClickLevelOption(int _1)
+	private void OnClickLevelOption(int p1)
 	{
 		if (EventOnClickLevelOption != null)
 		{
-			EventOnClickLevelOption(_1);
+			EventOnClickLevelOption(p1);
 		}
 	}
 
-	private void OnClickAffixOption(int _1)
+	private void OnClickAffixOption(int p1)
 	{
 		if (EventOnClickAffix != null)
 		{
-			EventOnClickAffix(_1);
+			EventOnClickAffix(p1);
 		}
 	}
 
@@ -248,9 +248,9 @@ public class TianDiZhanJiChallengeUIController : UIControllerBase
 		}
 	}
 
-	private bool HasRecord(int _1)
+	private bool HasRecord(int p1)
 	{
-		return GameStaticVar.gamePlayer._0024WBe(_1) != null;
+		return GameStaticVar.gamePlayer._0024YCe(p1) != null;
 	}
 
 	private void UpdateRecordScore()
@@ -258,12 +258,12 @@ public class TianDiZhanJiChallengeUIController : UIControllerBase
 		m_recordScoreText.text = TianDiZhanJiUtils.GetChallengeHistoryMaxScore().ToString();
 	}
 
-	private void OnClickRecordScore(UIControllerBase _1)
+	private void OnClickRecordScore(UIControllerBase p1)
 	{
 		TianDiZhanJiChallengeRewardUITask.StartUITask();
 	}
 
-	private void OnClickSweep(UIControllerBase _1)
+	private void OnClickSweep(UIControllerBase p1)
 	{
 		if (EventOnSweep != null)
 		{
@@ -271,7 +271,7 @@ public class TianDiZhanJiChallengeUIController : UIControllerBase
 		}
 	}
 
-	private void OnClickRechallenge(UIControllerBase _1)
+	private void OnClickRechallenge(UIControllerBase p1)
 	{
 		if (EventOnEnterBattle != null)
 		{
@@ -279,7 +279,7 @@ public class TianDiZhanJiChallengeUIController : UIControllerBase
 		}
 	}
 
-	private void OnClickAttack(UIControllerBase _1)
+	private void OnClickAttack(UIControllerBase p1)
 	{
 		if (EventOnEnterBattle != null)
 		{

@@ -26,7 +26,7 @@ public class JianghuPracticeStarButtonAddPropCtrl : UIControllerBase
 	[AutoBind("./PropertyGroup/CR/AddValueText", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_criticalAddVal;
 
-	public void RefreshPanel(JianghuPracticeDataModel _1, CliqueChallengeCliqueType _1)
+	public void RefreshPanel(JianghuPracticeDataModel p1, CliqueChallengeCliqueType p2)
 	{
 		int num = 0;
 		int num2 = 0;
@@ -34,14 +34,14 @@ public class JianghuPracticeStarButtonAddPropCtrl : UIControllerBase
 		int num4 = 0;
 		int num5 = 0;
 		int num6 = 0;
-		foreach (CliqueChallengeEventInfo item in _1.ProvideAllCopiedEventsByCliqueType(_1))
+		foreach (CliqueChallengeEventInfo item in p1.ProvideAllCopiedEventsByCliqueType(p2))
 		{
-			if (!_1.CanEventHasBonus(item.LevelId, item.CharIds, out var _))
+			if (!p1.CanEventHasBonus(item.LevelId, item.CharIds, out var _))
 			{
 				continue;
 			}
-			int eventBonusAssistId = _1.GetEventBonusAssistId(item.LevelId);
-			foreach (CommonPropertyInfo item2 in _1.GetBuffPropertiesByBattleAssist(eventBonusAssistId))
+			int eventBonusAssistId = p1.GetEventBonusAssistId(item.LevelId);
+			foreach (CommonPropertyInfo item2 in p1.GetBuffPropertiesByBattleAssist(eventBonusAssistId))
 			{
 				switch (item2.Id)
 				{

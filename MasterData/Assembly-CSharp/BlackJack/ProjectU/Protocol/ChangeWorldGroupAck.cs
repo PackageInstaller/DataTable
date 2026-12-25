@@ -78,13 +78,13 @@ public sealed class ChangeWorldGroupAck : IMessage<ChangeWorldGroupAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ChangeWorldGroupAck(ChangeWorldGroupAck _1)
+	public ChangeWorldGroupAck(ChangeWorldGroupAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		WorldGroupId_ = _1.WorldGroupId_;
-		WorldId_ = _1.WorldId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		WorldGroupId_ = p1.WorldGroupId_;
+		WorldId_ = p1.WorldId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ChangeWorldGroupAck : IMessage<ChangeWorldGroupAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ChangeWorldGroupAck);
+		return Equals(p1 as ChangeWorldGroupAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ChangeWorldGroupAck _1)
+	public bool Equals(ChangeWorldGroupAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (WorldGroupId != _1.WorldGroupId)
+		if (WorldGroupId != p1.WorldGroupId)
 		{
 			return false;
 		}
-		if (WorldId != _1.WorldId)
+		if (WorldId != p1.WorldId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ChangeWorldGroupAck : IMessage<ChangeWorldGroupAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (WorldGroupId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(WorldGroupId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(WorldGroupId);
 		}
 		if (WorldId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(WorldId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(WorldId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ChangeWorldGroupAck : IMessage<ChangeWorldGroupAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ChangeWorldGroupAck _1)
+	public void MergeFrom(ChangeWorldGroupAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.WorldGroupId != 0)
+			if (p1.WorldGroupId != 0)
 			{
-				WorldGroupId = _1.WorldGroupId;
+				WorldGroupId = p1.WorldGroupId;
 			}
-			if (_1.WorldId != 0)
+			if (p1.WorldId != 0)
 			{
-				WorldId = _1.WorldId;
+				WorldId = p1.WorldId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				WorldGroupId = _1.ReadInt32();
+				WorldGroupId = p1.ReadInt32();
 				break;
 			case 24u:
-				WorldId = _1.ReadInt32();
+				WorldId = p1.ReadInt32();
 				break;
 			}
 		}

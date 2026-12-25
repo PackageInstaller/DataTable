@@ -31,21 +31,21 @@ internal sealed class TaiWuXiShuaiHandbookRewardItemUIController : UIControllerB
 	[AutoBind("./ProgressBar", AutoBindAttribute.InitState.NotInit, true)]
 	public Image m_progressBar;
 
-	public void Refresh(TaiWuXSHandBookInfo _1, TaiWuXiShuaiHandbookRewardState _1, int _1, int _1)
+	public void Refresh(TaiWuXSHandBookInfo p1, TaiWuXiShuaiHandbookRewardState p2, int p3, int p4)
 	{
-		m_rewardInfo = _1;
-		gameObject.SetActiveSafely(_1 != null);
-		if (_1 == null)
+		m_rewardInfo = p1;
+		gameObject.SetActiveSafely(p1 != null);
+		if (p1 == null)
 		{
 			RefreshProgress(0, 0, 0);
 			return;
 		}
-		SetState(GetStateName(_1));
+		SetState(GetStateName(p2));
 		if (m_thresholdText != null)
 		{
-			m_thresholdText.text = _1.XiShuaiNum.ToString();
+			m_thresholdText.text = p1.XiShuaiNum.ToString();
 		}
-		RefreshProgress(_1, _1, _1.XiShuaiNum);
+		RefreshProgress(p3, p4, p1.XiShuaiNum);
 		if (m_button != null)
 		{
 			m_button.interactable = true;
@@ -80,33 +80,33 @@ internal sealed class TaiWuXiShuaiHandbookRewardItemUIController : UIControllerB
 		}
 	}
 
-	private void SetState(string _1)
+	private void SetState(string p1)
 	{
-		if (!(m_state == null) && !string.IsNullOrEmpty(_1) && m_state.GetUIStateDescByName(_1) != null)
+		if (!(m_state == null) && !string.IsNullOrEmpty(p1) && m_state.GetUIStateDescByName(p1) != null)
 		{
-			m_state.SetToUIStateExtra(_1);
+			m_state.SetToUIStateExtra(p1);
 		}
 	}
 
-	private void RefreshProgress(int _1, int _1, int _1)
+	private void RefreshProgress(int p1, int p2, int p3)
 	{
 		if (!(m_progressBar == null))
 		{
-			int num = _1 - _1;
+			int num = p3 - p2;
 			if (num <= 0)
 			{
-				m_progressBar.fillAmount = ((_1 >= _1 && _1 > 0) ? 1f : 0f);
+				m_progressBar.fillAmount = ((p1 >= p3 && p3 > 0) ? 1f : 0f);
 			}
 			else
 			{
-				m_progressBar.fillAmount = Mathf.Clamp01((float)(_1 - _1) / (float)num);
+				m_progressBar.fillAmount = Mathf.Clamp01((float)(p1 - p2) / (float)num);
 			}
 		}
 	}
 
-	private static string GetStateName(TaiWuXiShuaiHandbookRewardState _1)
+	private static string GetStateName(TaiWuXiShuaiHandbookRewardState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			TaiWuXiShuaiHandbookRewardState.CanReceive => "CanOpen", 
 			TaiWuXiShuaiHandbookRewardState.Received => "Opened", 

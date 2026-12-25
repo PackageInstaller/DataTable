@@ -54,12 +54,12 @@ public sealed class ProTearlessGateHealResultInfo : IMessage<ProTearlessGateHeal
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateHealResultInfo(ProTearlessGateHealResultInfo _1)
+	public ProTearlessGateHealResultInfo(ProTearlessGateHealResultInfo p1)
 		: this()
 	{
-		BasicResultInfo_ = ((_1.BasicResultInfo_ != null) ? _1.BasicResultInfo_.Clone() : null);
-		HealViewInfos_ = _1.HealViewInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BasicResultInfo_ = ((p1.BasicResultInfo_ != null) ? p1.BasicResultInfo_.Clone() : null);
+		HealViewInfos_ = p1.HealViewInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProTearlessGateHealResultInfo : IMessage<ProTearlessGateHeal
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateHealResultInfo);
+		return Equals(p1 as ProTearlessGateHealResultInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateHealResultInfo _1)
+	public bool Equals(ProTearlessGateHealResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(BasicResultInfo, _1.BasicResultInfo))
+		if (!object.Equals(BasicResultInfo, p1.BasicResultInfo))
 		{
 			return false;
 		}
-		if (!HealViewInfos_.Equals(_1.HealViewInfos_))
+		if (!HealViewInfos_.Equals(p1.HealViewInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProTearlessGateHealResultInfo : IMessage<ProTearlessGateHeal
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BasicResultInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(BasicResultInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(BasicResultInfo);
 		}
-		HealViewInfos_.WriteTo(_1, _repeated_HealViewInfos_codec);
+		HealViewInfos_.WriteTo(p1, _repeated_HealViewInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,44 +150,44 @@ public sealed class ProTearlessGateHealResultInfo : IMessage<ProTearlessGateHeal
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateHealResultInfo _1)
+	public void MergeFrom(ProTearlessGateHealResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.BasicResultInfo_ != null)
+		if (p1.BasicResultInfo_ != null)
 		{
 			if (BasicResultInfo_ == null)
 			{
 				BasicResultInfo_ = new ProTearlessGateResultInfo();
 			}
-			BasicResultInfo.MergeFrom(_1.BasicResultInfo);
+			BasicResultInfo.MergeFrom(p1.BasicResultInfo);
 		}
-		HealViewInfos_.Add(_1.HealViewInfos_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		HealViewInfos_.Add(p1.HealViewInfos_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (BasicResultInfo_ == null)
 				{
 					BasicResultInfo_ = new ProTearlessGateResultInfo();
 				}
-				_1.ReadMessage(BasicResultInfo_);
+				p1.ReadMessage(BasicResultInfo_);
 				break;
 			case 18u:
-				HealViewInfos_.AddEntriesFrom(_1, _repeated_HealViewInfos_codec);
+				HealViewInfos_.AddEntriesFrom(p1, _repeated_HealViewInfos_codec);
 				break;
 			}
 		}

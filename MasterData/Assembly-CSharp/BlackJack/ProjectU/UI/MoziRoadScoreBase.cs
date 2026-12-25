@@ -6,5 +6,5 @@ public abstract class MoziRoadScoreBase
 {
 	public abstract MoziRoadScoreType scoreType { get; }
 
-	public abstract int GetScore(ConfigDataMoziBossScore _1, int[] _1);
+	public abstract int GetScore(ConfigDataMoziBossScore p1, int[] p2);
 }

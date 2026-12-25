@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class FengShenRoundInfo
 {
 	[CompilerGenerated]
-	private int _0024LfA;
+	private int _0024DFA;
 
 	[CompilerGenerated]
-	private int _0024mfA;
+	private int _0024eFA;
 
 	[CompilerGenerated]
-	private int _0024MfA;
+	private int _0024EFA;
 
 	[CompilerGenerated]
-	private int _0024nfA;
+	private int _0024fFA;
 
 	[CompilerGenerated]
-	private int _0024NfA;
+	private int _0024FFA;
 
 	[CompilerGenerated]
-	private int _0024ofA;
+	private int _0024gFA;
 
 	[CompilerGenerated]
-	private int _0024OfA;
+	private int _0024GFA;
 
 	[CompilerGenerated]
-	private bool _0024pfA;
+	private bool _0024hFA;
 
 	public Dictionary<int, FengShenActorInfo> Actors = new Dictionary<int, FengShenActorInfo>();
 
@@ -38,12 +38,12 @@ public class FengShenRoundInfo
 	public HashSet<int> LearnedPracticeNodes = new HashSet<int>();
 
 	[CompilerGenerated]
-	private int _0024PfA;
+	private int _0024HFA;
 
 	public List<FengShenDailyExtraAddGoldEffectInfo> DailyExtraAddGoldInfos = new List<FengShenDailyExtraAddGoldEffectInfo>();
 
 	[CompilerGenerated]
-	private FengShenTrainingInfo _0024qfA;
+	private FengShenTrainingInfo _0024iFA;
 
 	public List<FengShenMapEventInfo> MapEvents = new List<FengShenMapEventInfo>();
 
@@ -56,12 +56,12 @@ public class FengShenRoundInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LfA;
+			return _0024DFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LfA = value;
+			_0024DFA = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class FengShenRoundInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mfA;
+			return _0024eFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mfA = value;
+			_0024eFA = value;
 		}
 	}
 
@@ -84,12 +84,12 @@ public class FengShenRoundInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MfA;
+			return _0024EFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MfA = value;
+			_0024EFA = value;
 		}
 	}
 
@@ -98,12 +98,12 @@ public class FengShenRoundInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nfA;
+			return _0024fFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nfA = value;
+			_0024fFA = value;
 		}
 	}
 
@@ -112,12 +112,12 @@ public class FengShenRoundInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NfA;
+			return _0024FFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NfA = value;
+			_0024FFA = value;
 		}
 	}
 
@@ -126,12 +126,12 @@ public class FengShenRoundInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ofA;
+			return _0024gFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ofA = value;
+			_0024gFA = value;
 		}
 	}
 
@@ -140,12 +140,12 @@ public class FengShenRoundInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OfA;
+			return _0024GFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OfA = value;
+			_0024GFA = value;
 		}
 	}
 
@@ -154,12 +154,12 @@ public class FengShenRoundInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pfA;
+			return _0024hFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pfA = value;
+			_0024hFA = value;
 		}
 	}
 
@@ -168,12 +168,12 @@ public class FengShenRoundInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PfA;
+			return _0024HFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PfA = value;
+			_0024HFA = value;
 		}
 	}
 
@@ -182,12 +182,12 @@ public class FengShenRoundInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qfA;
+			return _0024iFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qfA = value;
+			_0024iFA = value;
 		}
 	}
 }

@@ -8,15 +8,15 @@ public class CinemachineSmoothPathContainer : MonoBehaviour
 {
 	public List<CinemachineSmoothPath> m_smoothPaths = new List<CinemachineSmoothPath>();
 
-	public CinemachineSmoothPath this[int _1]
+	public CinemachineSmoothPath this[int p1]
 	{
 		get
 		{
-			if (_1 >= m_smoothPaths.Count)
+			if (p1 >= m_smoothPaths.Count)
 			{
 				return m_smoothPaths.get_Item(0);
 			}
-			return m_smoothPaths.get_Item(_1);
+			return m_smoothPaths.get_Item(p1);
 		}
 	}
 

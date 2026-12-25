@@ -66,8 +66,8 @@ public class RelicBattleRankUIController : CommonActivityRankUIController
 		{
 			if (null == m_allTipCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/LingQiZhanPrefab_ABS/LingQiShangHaiUIPrefab.prefab"), transform);
-				m_allTipCtrl = GameObjectUtility.AddControllerToGameObject<RelicBattleRankUIAllTipController>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/LingQiZhanPrefab_ABS/LingQiShangHaiUIPrefab.prefab"), transform);
+				m_allTipCtrl = GameObjectUtility.AddControllerToGameObject<RelicBattleRankUIAllTipController>(p);
 			}
 			return m_allTipCtrl;
 		}
@@ -84,19 +84,19 @@ public class RelicBattleRankUIController : CommonActivityRankUIController
 		m_seasonCtrl.OnSelectSeasonEvent = OnSeasonSelectBtnClick;
 	}
 
-	protected override void OnPoolObjectCreated(string _1, GameObject _1)
+	protected override void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		RankingListItemController component = _1.GetComponent<RankingListItemController>();
+		RankingListItemController component = p2.GetComponent<RankingListItemController>();
 		component.Init(component);
 		component.EventOnUIItemNeedFill = OnUIItemNeedFill;
 		component.EventOnUIItemClick = OnUIItemClick;
 		component.EventOnPlayerStrongCharClick = OnPlayerDetailBtnClick;
 	}
 
-	protected override void OnUIItemNeedFill(UIControllerBase _1)
+	protected override void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		base.OnUIItemNeedFill(_1);
-		RelicBattleRankListItemController relicBattleRankListItemController = _1 as RelicBattleRankListItemController;
+		base.OnUIItemNeedFill(p1);
+		RelicBattleRankListItemController relicBattleRankListItemController = p1 as RelicBattleRankListItemController;
 		RankingListPlayerInfo playerInfo = RankingListUIUtil.GetPlayerInfo(m_rankingListInfo, relicBattleRankListItemController.ItemIndex);
 		if (playerInfo != null && playerInfo.UserSummary != null)
 		{
@@ -104,50 +104,50 @@ public class RelicBattleRankUIController : CommonActivityRankUIController
 		}
 	}
 
-	public void UpdateRelicRank(RankingListType _1, int _1, RankingListInfo _1, List<RelicBattleCompletedInfo> _1)
+	public void UpdateRelicRank(RankingListType p1, int p2, RankingListInfo p3, List<RelicBattleCompletedInfo> p4)
 	{
-		m_records = _1;
-		m_seasonCtrl.UpdatePanel(_1);
-		m_seasonCtrl.ShowOrHidePanel(false, true);
-		UpdateRankingList(_1, _1);
-		(m_selfItemCtrl as RelicBattleRankListItemController).UpdateRelicBattleRecordInfo(GameStaticVar.gamePlayer._0024ojD(), _1, _1, m_records);
+		m_records = p4;
+		m_seasonCtrl.UpdatePanel(p2);
+		m_seasonCtrl.ShowOrHidePanel(p1: false, p2: true);
+		UpdateRankingList(p1, p3);
+		(m_selfItemCtrl as RelicBattleRankListItemController).UpdateRelicBattleRecordInfo(GameStaticVar.gamePlayer._0024qkD(), p1, p3, m_records);
 	}
 
-	public void ShowDetailTip(RankingListType _1, int _1, RelicBattleCompletedInfo _1)
+	public void ShowDetailTip(RankingListType p1, int p2, RelicBattleCompletedInfo p3)
 	{
-		if (_1 == null)
+		if (p3 == null)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_RelicBattleRankNoRecordTip);
 			return;
 		}
-		if (_1 == RankingListType.RankingListType_RelicBattleTotalDamage)
+		if (p1 == RankingListType.RankingListType_RelicBattleTotalDamage)
 		{
-			AllTipCtrl.ShowOrHidePanel(true, false);
-			AllTipCtrl.UpdatePanel(_1, _1);
+			AllTipCtrl.ShowOrHidePanel(p1: true, p2: false);
+			AllTipCtrl.UpdatePanel(p3, p2);
 		}
-		if (_1 == RankingListType.RankingListType_RelicBattleSkillDamage)
+		if (p1 == RankingListType.RankingListType_RelicBattleSkillDamage)
 		{
-			SkillTipCtrl.ShowOrHidePanel(true, false);
-			Vector2 alignAnchorPos = CommonUITask.GetAlignAnchorPos(SkillTipCtrl.m_detailRoot, m_clickCtrlWorldPos, false, true);
-			SkillTipCtrl.UpdatePanel(_1, _1);
+			SkillTipCtrl.ShowOrHidePanel(p1: true, p2: false);
+			Vector2 alignAnchorPos = CommonUITask.GetAlignAnchorPos(SkillTipCtrl.m_detailRoot, m_clickCtrlWorldPos, p3: false, p4: true);
+			SkillTipCtrl.UpdatePanel(p3, p2);
 			SkillTipCtrl.m_detailRoot.anchoredPosition = alignAnchorPos;
 		}
-		if (_1 == RankingListType.RankingListType_RelicBattleCharDamage)
+		if (p1 == RankingListType.RankingListType_RelicBattleCharDamage)
 		{
-			CharTipCtrl.ShowOrHidePanel(true, false);
-			Vector2 alignAnchorPos2 = CommonUITask.GetAlignAnchorPos(CharTipCtrl.m_detailRoot, m_clickCtrlWorldPos, false, true);
-			CharTipCtrl.UpdatePanel(_1, _1);
+			CharTipCtrl.ShowOrHidePanel(p1: true, p2: false);
+			Vector2 alignAnchorPos2 = CommonUITask.GetAlignAnchorPos(CharTipCtrl.m_detailRoot, m_clickCtrlWorldPos, p3: false, p4: true);
+			CharTipCtrl.UpdatePanel(p3, p2);
 			CharTipCtrl.m_detailRoot.anchoredPosition = alignAnchorPos2;
 		}
 	}
 
-	private void OnPlayerDetailBtnClick(UIControllerBase _1)
+	private void OnPlayerDetailBtnClick(UIControllerBase p1)
 	{
-		RankingListItemController rankingListItemController = _1 as RankingListItemController;
+		RankingListItemController rankingListItemController = p1 as RankingListItemController;
 		RankingListPlayerInfo rankingListPlayerInfo = ((m_rankingListInfo != null && m_rankingListInfo.PlayerList.Count > rankingListItemController.ItemIndex) ? m_rankingListInfo.PlayerList.get_Item(rankingListItemController.ItemIndex) : null);
 		if (rankingListPlayerInfo != null)
 		{
-			m_clickCtrlWorldPos = _1.transform.position;
+			m_clickCtrlWorldPos = p1.transform.position;
 			if (EventOnDetailBtnClick != null)
 			{
 				EventOnDetailBtnClick(rankingListPlayerInfo.UserSummary.UserId);
@@ -155,20 +155,20 @@ public class RelicBattleRankUIController : CommonActivityRankUIController
 		}
 	}
 
-	private void OnSelfDetailBtnClick(UIControllerBase _1)
+	private void OnSelfDetailBtnClick(UIControllerBase p1)
 	{
-		m_clickCtrlWorldPos = _1.transform.position;
+		m_clickCtrlWorldPos = p1.transform.position;
 		if (EventOnDetailBtnClick != null)
 		{
-			EventOnDetailBtnClick(GameStaticVar.gamePlayer._0024ojD());
+			EventOnDetailBtnClick(GameStaticVar.gamePlayer._0024qkD());
 		}
 	}
 
-	private void OnSeasonSelectBtnClick(int _1)
+	private void OnSeasonSelectBtnClick(int p1)
 	{
 		if (EventOnSeasonBtnClick != null)
 		{
-			EventOnSeasonBtnClick(_1);
+			EventOnSeasonBtnClick(p1);
 		}
 	}
 }

@@ -14,16 +14,16 @@ public class FestivalShiTangSceneActorController
 
 	private UnrealSeaShenMoSceneActorController m_interalCtrl;
 
-	public FestivalShiTangSceneActorController(ShenMoActorInfo _1, Transform _1)
+	public FestivalShiTangSceneActorController(ShenMoActorInfo p1, Transform p2)
 	{
-		m_actorInfo = _1;
-		int actorId = _1.ActorId;
+		m_actorInfo = p1;
+		int actorId = p1.ActorId;
 		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(actorId);
 		int ownerCharId = configDataCharacterShowInfo.OwnerCharId;
 		int weaponGrade = GameStaticVar.playerContext.GetWeaponGrade(ownerCharId);
-		NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(ownerCharId, weaponGrade, actorId, _1);
+		NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(ownerCharId, weaponGrade, actorId, p2);
 		normalSceneActor.transform.localPosition = Vector3.zero;
-		m_interalCtrl = new UnrealSeaShenMoSceneActorController(_1, normalSceneActor);
+		m_interalCtrl = new UnrealSeaShenMoSceneActorController(p1, normalSceneActor);
 		m_motions = AssetUtility.GetAsset<CharacterMotionsSetting>(configDataCharacterShowInfo.MotionSettingPath);
 	}
 
@@ -37,27 +37,27 @@ public class FestivalShiTangSceneActorController
 		}
 	}
 
-	public void SetAlpha(float _1)
+	public void SetAlpha(float p1)
 	{
 		if (m_interalCtrl != null)
 		{
 			BattleSceneActorChangeMaterial[] componentsInChildren = m_interalCtrl.Actor.GetComponentsInChildren<BattleSceneActorChangeMaterial>();
-			m_interalCtrl.SetFxAlphaValue(_1);
+			m_interalCtrl.SetFxAlphaValue(p1);
 			BattleSceneActorChangeMaterial[] array = componentsInChildren;
 			for (int i = 0; i < array.Length; i++)
 			{
-				array[i].SetTransparentAlpha(_1, true);
+				array[i].SetTransparentAlpha(p1, p2: true);
 			}
 		}
 	}
 
-	public float PlayAnimation(string _1 = "")
+	public float PlayAnimation(string p1 = "")
 	{
-		if (string.IsNullOrEmpty(_1) && m_actorInfo != null)
+		if (string.IsNullOrEmpty(p1) && m_actorInfo != null)
 		{
-			_1 = m_actorInfo.Animation;
+			p1 = m_actorInfo.Animation;
 		}
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return 0f;
 		}
@@ -68,7 +68,7 @@ public class FestivalShiTangSceneActorController
 		AnimationClip animationClip = null;
 		foreach (AnimationClip animationClip2 in m_motions.m_animationClips)
 		{
-			if (string.Compare(animationClip2.name, _1, ignoreCase: true) == 0)
+			if (string.Compare(animationClip2.name, p1, ignoreCase: true) == 0)
 			{
 				animationClip = animationClip2;
 				break;

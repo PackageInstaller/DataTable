@@ -81,35 +81,35 @@ public class CriManaClip : PlayableAsset, ITimelineClipAsset
 		}
 	}
 
-	private MovieInfoStruct? StructToMovieInfo(MovieInfo _1)
+	private MovieInfoStruct? StructToMovieInfo(MovieInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
 		return new MovieInfoStruct
 		{
-			width = _1.width,
-			height = _1.height,
-			dispWidth = _1.dispWidth,
-			dispHeight = _1.dispHeight,
-			framerateN = _1.framerateN,
-			framerateD = _1.framerateD,
-			totalFrames = _1.totalFrames,
-			_codecType = _1.codecType,
-			_alphaCodecType = _1.alphaCodecType
+			width = p1.width,
+			height = p1.height,
+			dispWidth = p1.dispWidth,
+			dispHeight = p1.dispHeight,
+			framerateN = p1.framerateN,
+			framerateD = p1.framerateD,
+			totalFrames = p1.totalFrames,
+			_codecType = p1.codecType,
+			_alphaCodecType = p1.alphaCodecType
 		};
 	}
 
-	public override Playable CreatePlayable(PlayableGraph _1, GameObject _1)
+	public override Playable CreatePlayable(PlayableGraph p1, GameObject p2)
 	{
-		return ScriptPlayable<CriManaBehaviour>.Create(_1, m_manaBehaviour);
+		return ScriptPlayable<CriManaBehaviour>.Create(p1, m_manaBehaviour);
 	}
 
-	public void ReplaceMovieInfo(MovieInfo _1)
+	public void ReplaceMovieInfo(MovieInfo p1)
 	{
-		MovieInfoStruct? movieInfoStruct = StructToMovieInfo(_1);
-		if (_1 != null && !movieInfoStruct.Equals(m_movieInfoStruct))
+		MovieInfoStruct? movieInfoStruct = StructToMovieInfo(p1);
+		if (p1 != null && !movieInfoStruct.Equals(m_movieInfoStruct))
 		{
 			m_movieInfoStruct = movieInfoStruct;
 			m_movieFrameRate = (double)m_movieInfoStruct.Value.framerateN / (double)m_movieInfoStruct.Value.framerateD;
@@ -117,21 +117,21 @@ public class CriManaClip : PlayableAsset, ITimelineClipAsset
 		}
 	}
 
-	public bool IsSameMovie(MovieInfo _1)
+	public bool IsSameMovie(MovieInfo p1)
 	{
-		if (!IsMovieInfoReady || _1 == null)
+		if (!IsMovieInfoReady || p1 == null)
 		{
 			return false;
 		}
-		return StructToMovieInfo(_1).Equals(m_movieInfoStruct);
+		return StructToMovieInfo(p1).Equals(m_movieInfoStruct);
 	}
 
-	public int GetSeekFrame(double _1, bool _1)
+	public int GetSeekFrame(double p1, bool p2)
 	{
 		if (m_movieInfoStruct.HasValue)
 		{
-			double num = _1 * m_movieFrameRate;
-			num = (_1 ? (num % (double)m_movieInfoStruct.Value.totalFrames) : Math.Min(num, m_movieInfoStruct.Value.totalFrames - 1));
+			double num = p1 * m_movieFrameRate;
+			num = (p2 ? (num % (double)m_movieInfoStruct.Value.totalFrames) : Math.Min(num, m_movieInfoStruct.Value.totalFrames - 1));
 			return (int)num;
 		}
 		return 0;

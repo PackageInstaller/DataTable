@@ -13,10 +13,10 @@ public sealed class TearlessGateUseFaBaoItemNetTask : NetWorkTaskBase
 
 	public Grid2D m_pos;
 
-	public TearlessGateUseFaBaoItemNetTask(int _1, Grid2D _1)
+	public TearlessGateUseFaBaoItemNetTask(int p1, Grid2D p2)
 	{
-		m_faBaoId = _1;
-		m_pos = _1;
+		m_faBaoId = p1;
+		m_pos = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -43,11 +43,11 @@ public sealed class TearlessGateUseFaBaoItemNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendTearlessGateUseFaBaoItemReq(m_faBaoId, m_pos);
 	}
 
-	private void OnTearlessGateUseItemAck(int _1, int _1, Grid2D _1, List<TearlessGateResultInfo> _1)
+	private void OnTearlessGateUseItemAck(int p1, int p2, Grid2D p3, List<TearlessGateResultInfo> p4)
 	{
-		Result = _1;
-		m_pos = _1;
-		m_resultInfo = _1;
+		Result = p1;
+		m_pos = p3;
+		m_resultInfo = p4;
 		OnTransactionComplete();
 	}
 }

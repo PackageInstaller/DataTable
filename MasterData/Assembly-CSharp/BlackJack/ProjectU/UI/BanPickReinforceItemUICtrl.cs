@@ -26,14 +26,14 @@ public class BanPickReinforceItemUICtrl : UIControllerBase
 		m_mainState.SetToUIStateExtra("Empty");
 	}
 
-	public void UpdateInfo(PlayerTeamBattleFormationInfo.ReInforceItem _1)
+	public void UpdateInfo(PlayerTeamBattleFormationInfo.ReInforceItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_mainState.SetToUIStateExtra("Empty", true, false);
+			m_mainState.SetToUIStateExtra("Empty", p2: true, p3: false);
 			return;
 		}
-		m_reinforceItem = _1;
+		m_reinforceItem = p1;
 		m_icon.sprite = AssetUtility.GetSprite(UIUtility.GetPlayerSmallHeadIconImageName(m_reinforceItem.m_charId, m_reinforceItem.m_skinId));
 		m_mainState.SetToUIStateExtra("Normal");
 	}

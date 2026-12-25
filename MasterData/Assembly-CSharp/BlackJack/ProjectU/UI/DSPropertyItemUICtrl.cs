@@ -14,13 +14,13 @@ public class DSPropertyItemUICtrl : UIControllerBase
 	[AutoBind("./ValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_propvalue;
 
-	public void ShowProperty(ConfigDataPropertiesInfo _1, int _1, string _1)
+	public void ShowProperty(ConfigDataPropertiesInfo p1, int p2, string p3)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_propname.text = ((_1 != null) ? _1 : ConfigDataUtils._0024MGb(_1.NameStrKey));
-			m_propvalue.text = "+" + CharacterUtil.GetPropertyValueById(_1.ID, _1);
-			m_propvalue.SetActiveSafely(_1: true);
+			m_propname.text = ((p3 != null) ? p3 : ConfigDataUtils._0024Shb(p1.NameStrKey));
+			m_propvalue.text = "+" + CharacterUtil.GetPropertyValueById(p1.ID, p2);
+			m_propvalue.SetActiveSafely(p2: true);
 		}
 	}
 }

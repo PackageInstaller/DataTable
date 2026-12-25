@@ -163,18 +163,18 @@ public sealed class ProSouShenPVPBattleReportInfo : IMessage<ProSouShenPVPBattle
 	}
 
 	[DebuggerNonUserCode]
-	public ProSouShenPVPBattleReportInfo(ProSouShenPVPBattleReportInfo _1)
+	public ProSouShenPVPBattleReportInfo(ProSouShenPVPBattleReportInfo p1)
 		: this()
 	{
-		InstanceId_ = _1.InstanceId_;
-		CreateTime_ = _1.CreateTime_;
-		BattleReportVersion_ = _1.BattleReportVersion_;
-		BattleType_ = _1.BattleType_;
-		AttackerInfo_ = ((_1.AttackerInfo_ != null) ? _1.AttackerInfo_.Clone() : null);
-		DefenderInfo_ = ((_1.DefenderInfo_ != null) ? _1.DefenderInfo_.Clone() : null);
-		WinUserId_ = _1.WinUserId_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InstanceId_ = p1.InstanceId_;
+		CreateTime_ = p1.CreateTime_;
+		BattleReportVersion_ = p1.BattleReportVersion_;
+		BattleType_ = p1.BattleType_;
+		AttackerInfo_ = ((p1.AttackerInfo_ != null) ? p1.AttackerInfo_.Clone() : null);
+		DefenderInfo_ = ((p1.DefenderInfo_ != null) ? p1.DefenderInfo_.Clone() : null);
+		WinUserId_ = p1.WinUserId_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class ProSouShenPVPBattleReportInfo : IMessage<ProSouShenPVPBattle
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSouShenPVPBattleReportInfo);
+		return Equals(p1 as ProSouShenPVPBattleReportInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSouShenPVPBattleReportInfo _1)
+	public bool Equals(ProSouShenPVPBattleReportInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (CreateTime != _1.CreateTime)
+		if (CreateTime != p1.CreateTime)
 		{
 			return false;
 		}
-		if (BattleReportVersion != _1.BattleReportVersion)
+		if (BattleReportVersion != p1.BattleReportVersion)
 		{
 			return false;
 		}
-		if (BattleType != _1.BattleType)
+		if (BattleType != p1.BattleType)
 		{
 			return false;
 		}
-		if (!object.Equals(AttackerInfo, _1.AttackerInfo))
+		if (!object.Equals(AttackerInfo, p1.AttackerInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(DefenderInfo, _1.DefenderInfo))
+		if (!object.Equals(DefenderInfo, p1.DefenderInfo))
 		{
 			return false;
 		}
-		if (WinUserId != _1.WinUserId)
+		if (WinUserId != p1.WinUserId)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,51 +285,51 @@ public sealed class ProSouShenPVPBattleReportInfo : IMessage<ProSouShenPVPBattle
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(InstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(InstanceId);
 		}
 		if (CreateTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(CreateTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(CreateTime);
 		}
 		if (BattleReportVersion != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleReportVersion);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleReportVersion);
 		}
 		if (BattleType != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BattleType);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BattleType);
 		}
 		if (AttackerInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(AttackerInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(AttackerInfo);
 		}
 		if (DefenderInfo_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(DefenderInfo);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(DefenderInfo);
 		}
 		if (WinUserId.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(WinUserId);
+			p1.WriteRawTag(58);
+			p1.WriteString(WinUserId);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,97 +377,97 @@ public sealed class ProSouShenPVPBattleReportInfo : IMessage<ProSouShenPVPBattle
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSouShenPVPBattleReportInfo _1)
+	public void MergeFrom(ProSouShenPVPBattleReportInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.InstanceId != 0L)
+		if (p1.InstanceId != 0L)
 		{
-			InstanceId = _1.InstanceId;
+			InstanceId = p1.InstanceId;
 		}
-		if (_1.CreateTime != 0L)
+		if (p1.CreateTime != 0L)
 		{
-			CreateTime = _1.CreateTime;
+			CreateTime = p1.CreateTime;
 		}
-		if (_1.BattleReportVersion != 0)
+		if (p1.BattleReportVersion != 0)
 		{
-			BattleReportVersion = _1.BattleReportVersion;
+			BattleReportVersion = p1.BattleReportVersion;
 		}
-		if (_1.BattleType != 0)
+		if (p1.BattleType != 0)
 		{
-			BattleType = _1.BattleType;
+			BattleType = p1.BattleType;
 		}
-		if (_1.AttackerInfo_ != null)
+		if (p1.AttackerInfo_ != null)
 		{
 			if (AttackerInfo_ == null)
 			{
 				AttackerInfo_ = new ProSouShenPVPPlayerSimpleInfo();
 			}
-			AttackerInfo.MergeFrom(_1.AttackerInfo);
+			AttackerInfo.MergeFrom(p1.AttackerInfo);
 		}
-		if (_1.DefenderInfo_ != null)
+		if (p1.DefenderInfo_ != null)
 		{
 			if (DefenderInfo_ == null)
 			{
 				DefenderInfo_ = new ProSouShenPVPPlayerSimpleInfo();
 			}
-			DefenderInfo.MergeFrom(_1.DefenderInfo);
+			DefenderInfo.MergeFrom(p1.DefenderInfo);
 		}
-		if (_1.WinUserId.Length != 0)
+		if (p1.WinUserId.Length != 0)
 		{
-			WinUserId = _1.WinUserId;
+			WinUserId = p1.WinUserId;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				InstanceId = _1.ReadUInt64();
+				InstanceId = p1.ReadUInt64();
 				break;
 			case 16u:
-				CreateTime = _1.ReadInt64();
+				CreateTime = p1.ReadInt64();
 				break;
 			case 24u:
-				BattleReportVersion = _1.ReadInt32();
+				BattleReportVersion = p1.ReadInt32();
 				break;
 			case 32u:
-				BattleType = _1.ReadInt32();
+				BattleType = p1.ReadInt32();
 				break;
 			case 42u:
 				if (AttackerInfo_ == null)
 				{
 					AttackerInfo_ = new ProSouShenPVPPlayerSimpleInfo();
 				}
-				_1.ReadMessage(AttackerInfo_);
+				p1.ReadMessage(AttackerInfo_);
 				break;
 			case 50u:
 				if (DefenderInfo_ == null)
 				{
 					DefenderInfo_ = new ProSouShenPVPPlayerSimpleInfo();
 				}
-				_1.ReadMessage(DefenderInfo_);
+				p1.ReadMessage(DefenderInfo_);
 				break;
 			case 58u:
-				WinUserId = _1.ReadString();
+				WinUserId = p1.ReadString();
 				break;
 			case 64u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			}
 		}

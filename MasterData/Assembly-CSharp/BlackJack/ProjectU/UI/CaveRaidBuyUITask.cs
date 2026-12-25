@@ -42,13 +42,13 @@ public class CaveRaidBuyUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CaveRaidBuyUITask StartTask(ItemInfoWithWeight _1, int _1, Action _1)
+	public static CaveRaidBuyUITask StartTask(ItemInfoWithWeight p1, int p2, Action p3)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CaveRaidBuyUITask).Name);
-		uIIntentCustom.SetParam("index", _1);
-		uIIntentCustom.SetParam("config", _1);
-		uIIntentCustom.SetParam("actionOnSuccess", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is CaveRaidBuyUITask result))
+		uIIntentCustom.SetParam("index", p2);
+		uIIntentCustom.SetParam("config", p1);
+		uIIntentCustom.SetParam("actionOnSuccess", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is CaveRaidBuyUITask result))
 		{
 			Debug.LogError("start CaveRaidBuyUITask error! ");
 			return null;
@@ -56,28 +56,28 @@ public class CaveRaidBuyUITask : UITask
 		return result;
 	}
 
-	public CaveRaidBuyUITask(string _1)
-		: base(_1)
+	public CaveRaidBuyUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_index = _1.GetStructParam<int>("index");
-		m_config = _1.GetClassParam<ItemInfoWithWeight>("config");
-		m_actionOnSuccess = _1.GetClassParam<Action>("actionOnSuccess");
+		m_index = p1.GetStructParam<int>("index");
+		m_config = p1.GetClassParam<ItemInfoWithWeight>("config");
+		m_actionOnSuccess = p1.GetClassParam<Action>("actionOnSuccess");
 	}
 
 	protected override void InitAllUIControllers()

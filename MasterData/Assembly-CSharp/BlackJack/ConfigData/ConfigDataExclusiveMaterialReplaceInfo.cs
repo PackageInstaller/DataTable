@@ -282,25 +282,25 @@ public sealed class ConfigDataExclusiveMaterialReplaceInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataExclusiveMaterialReplaceInfo(ConfigDataExclusiveMaterialReplaceInfo _1)
+	public ConfigDataExclusiveMaterialReplaceInfo(ConfigDataExclusiveMaterialReplaceInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		InnerPowerMaterialId_ = _1.InnerPowerMaterialId_;
-		DivineWeaponMaterialId_ = _1.DivineWeaponMaterialId_;
-		InnerForceMaterialId_ = _1.InnerForceMaterialId_;
-		ArcaneSkillMaterialId_ = _1.ArcaneSkillMaterialId_;
-		InnerPowerRecycleMailId_ = _1.InnerPowerRecycleMailId_;
-		DivineWeaponRecycleMailId_ = _1.DivineWeaponRecycleMailId_;
-		InnerForceRecycleMailId_ = _1.InnerForceRecycleMailId_;
-		ArcaneSkillRecycleMailId_ = _1.ArcaneSkillRecycleMailId_;
-		StarCrystalAttackSSR_ = _1.StarCrystalAttackSSR_;
-		StarCrystalDefendSSR_ = _1.StarCrystalDefendSSR_;
-		StarCrystalHpSSR_ = _1.StarCrystalHpSSR_;
-		StarCrystalAttackRecycleMailId_ = _1.StarCrystalAttackRecycleMailId_;
-		StarCrystalDefendRecycleMailId_ = _1.StarCrystalDefendRecycleMailId_;
-		StarCrystalHpRecycleMailId_ = _1.StarCrystalHpRecycleMailId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		InnerPowerMaterialId_ = p1.InnerPowerMaterialId_;
+		DivineWeaponMaterialId_ = p1.DivineWeaponMaterialId_;
+		InnerForceMaterialId_ = p1.InnerForceMaterialId_;
+		ArcaneSkillMaterialId_ = p1.ArcaneSkillMaterialId_;
+		InnerPowerRecycleMailId_ = p1.InnerPowerRecycleMailId_;
+		DivineWeaponRecycleMailId_ = p1.DivineWeaponRecycleMailId_;
+		InnerForceRecycleMailId_ = p1.InnerForceRecycleMailId_;
+		ArcaneSkillRecycleMailId_ = p1.ArcaneSkillRecycleMailId_;
+		StarCrystalAttackSSR_ = p1.StarCrystalAttackSSR_;
+		StarCrystalDefendSSR_ = p1.StarCrystalDefendSSR_;
+		StarCrystalHpSSR_ = p1.StarCrystalHpSSR_;
+		StarCrystalAttackRecycleMailId_ = p1.StarCrystalAttackRecycleMailId_;
+		StarCrystalDefendRecycleMailId_ = p1.StarCrystalDefendRecycleMailId_;
+		StarCrystalHpRecycleMailId_ = p1.StarCrystalHpRecycleMailId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -310,83 +310,83 @@ public sealed class ConfigDataExclusiveMaterialReplaceInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataExclusiveMaterialReplaceInfo);
+		return Equals(p1 as ConfigDataExclusiveMaterialReplaceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataExclusiveMaterialReplaceInfo _1)
+	public bool Equals(ConfigDataExclusiveMaterialReplaceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (InnerPowerMaterialId != _1.InnerPowerMaterialId)
+		if (InnerPowerMaterialId != p1.InnerPowerMaterialId)
 		{
 			return false;
 		}
-		if (DivineWeaponMaterialId != _1.DivineWeaponMaterialId)
+		if (DivineWeaponMaterialId != p1.DivineWeaponMaterialId)
 		{
 			return false;
 		}
-		if (InnerForceMaterialId != _1.InnerForceMaterialId)
+		if (InnerForceMaterialId != p1.InnerForceMaterialId)
 		{
 			return false;
 		}
-		if (ArcaneSkillMaterialId != _1.ArcaneSkillMaterialId)
+		if (ArcaneSkillMaterialId != p1.ArcaneSkillMaterialId)
 		{
 			return false;
 		}
-		if (InnerPowerRecycleMailId != _1.InnerPowerRecycleMailId)
+		if (InnerPowerRecycleMailId != p1.InnerPowerRecycleMailId)
 		{
 			return false;
 		}
-		if (DivineWeaponRecycleMailId != _1.DivineWeaponRecycleMailId)
+		if (DivineWeaponRecycleMailId != p1.DivineWeaponRecycleMailId)
 		{
 			return false;
 		}
-		if (InnerForceRecycleMailId != _1.InnerForceRecycleMailId)
+		if (InnerForceRecycleMailId != p1.InnerForceRecycleMailId)
 		{
 			return false;
 		}
-		if (ArcaneSkillRecycleMailId != _1.ArcaneSkillRecycleMailId)
+		if (ArcaneSkillRecycleMailId != p1.ArcaneSkillRecycleMailId)
 		{
 			return false;
 		}
-		if (StarCrystalAttackSSR != _1.StarCrystalAttackSSR)
+		if (StarCrystalAttackSSR != p1.StarCrystalAttackSSR)
 		{
 			return false;
 		}
-		if (StarCrystalDefendSSR != _1.StarCrystalDefendSSR)
+		if (StarCrystalDefendSSR != p1.StarCrystalDefendSSR)
 		{
 			return false;
 		}
-		if (StarCrystalHpSSR != _1.StarCrystalHpSSR)
+		if (StarCrystalHpSSR != p1.StarCrystalHpSSR)
 		{
 			return false;
 		}
-		if (StarCrystalAttackRecycleMailId != _1.StarCrystalAttackRecycleMailId)
+		if (StarCrystalAttackRecycleMailId != p1.StarCrystalAttackRecycleMailId)
 		{
 			return false;
 		}
-		if (StarCrystalDefendRecycleMailId != _1.StarCrystalDefendRecycleMailId)
+		if (StarCrystalDefendRecycleMailId != p1.StarCrystalDefendRecycleMailId)
 		{
 			return false;
 		}
-		if (StarCrystalHpRecycleMailId != _1.StarCrystalHpRecycleMailId)
+		if (StarCrystalHpRecycleMailId != p1.StarCrystalHpRecycleMailId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -467,86 +467,86 @@ public sealed class ConfigDataExclusiveMaterialReplaceInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (InnerPowerMaterialId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(InnerPowerMaterialId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(InnerPowerMaterialId);
 		}
 		if (DivineWeaponMaterialId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DivineWeaponMaterialId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DivineWeaponMaterialId);
 		}
 		if (InnerForceMaterialId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(InnerForceMaterialId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(InnerForceMaterialId);
 		}
 		if (ArcaneSkillMaterialId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ArcaneSkillMaterialId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ArcaneSkillMaterialId);
 		}
 		if (InnerPowerRecycleMailId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(InnerPowerRecycleMailId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(InnerPowerRecycleMailId);
 		}
 		if (DivineWeaponRecycleMailId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(DivineWeaponRecycleMailId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(DivineWeaponRecycleMailId);
 		}
 		if (InnerForceRecycleMailId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(InnerForceRecycleMailId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(InnerForceRecycleMailId);
 		}
 		if (ArcaneSkillRecycleMailId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(ArcaneSkillRecycleMailId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(ArcaneSkillRecycleMailId);
 		}
 		if (StarCrystalAttackSSR != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(StarCrystalAttackSSR);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(StarCrystalAttackSSR);
 		}
 		if (StarCrystalDefendSSR != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(StarCrystalDefendSSR);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(StarCrystalDefendSSR);
 		}
 		if (StarCrystalHpSSR != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(StarCrystalHpSSR);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(StarCrystalHpSSR);
 		}
 		if (StarCrystalAttackRecycleMailId != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(StarCrystalAttackRecycleMailId);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(StarCrystalAttackRecycleMailId);
 		}
 		if (StarCrystalDefendRecycleMailId != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(StarCrystalDefendRecycleMailId);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(StarCrystalDefendRecycleMailId);
 		}
 		if (StarCrystalHpRecycleMailId != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(StarCrystalHpRecycleMailId);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(StarCrystalHpRecycleMailId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -622,129 +622,129 @@ public sealed class ConfigDataExclusiveMaterialReplaceInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataExclusiveMaterialReplaceInfo _1)
+	public void MergeFrom(ConfigDataExclusiveMaterialReplaceInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.InnerPowerMaterialId != 0)
+			if (p1.InnerPowerMaterialId != 0)
 			{
-				InnerPowerMaterialId = _1.InnerPowerMaterialId;
+				InnerPowerMaterialId = p1.InnerPowerMaterialId;
 			}
-			if (_1.DivineWeaponMaterialId != 0)
+			if (p1.DivineWeaponMaterialId != 0)
 			{
-				DivineWeaponMaterialId = _1.DivineWeaponMaterialId;
+				DivineWeaponMaterialId = p1.DivineWeaponMaterialId;
 			}
-			if (_1.InnerForceMaterialId != 0)
+			if (p1.InnerForceMaterialId != 0)
 			{
-				InnerForceMaterialId = _1.InnerForceMaterialId;
+				InnerForceMaterialId = p1.InnerForceMaterialId;
 			}
-			if (_1.ArcaneSkillMaterialId != 0)
+			if (p1.ArcaneSkillMaterialId != 0)
 			{
-				ArcaneSkillMaterialId = _1.ArcaneSkillMaterialId;
+				ArcaneSkillMaterialId = p1.ArcaneSkillMaterialId;
 			}
-			if (_1.InnerPowerRecycleMailId != 0)
+			if (p1.InnerPowerRecycleMailId != 0)
 			{
-				InnerPowerRecycleMailId = _1.InnerPowerRecycleMailId;
+				InnerPowerRecycleMailId = p1.InnerPowerRecycleMailId;
 			}
-			if (_1.DivineWeaponRecycleMailId != 0)
+			if (p1.DivineWeaponRecycleMailId != 0)
 			{
-				DivineWeaponRecycleMailId = _1.DivineWeaponRecycleMailId;
+				DivineWeaponRecycleMailId = p1.DivineWeaponRecycleMailId;
 			}
-			if (_1.InnerForceRecycleMailId != 0)
+			if (p1.InnerForceRecycleMailId != 0)
 			{
-				InnerForceRecycleMailId = _1.InnerForceRecycleMailId;
+				InnerForceRecycleMailId = p1.InnerForceRecycleMailId;
 			}
-			if (_1.ArcaneSkillRecycleMailId != 0)
+			if (p1.ArcaneSkillRecycleMailId != 0)
 			{
-				ArcaneSkillRecycleMailId = _1.ArcaneSkillRecycleMailId;
+				ArcaneSkillRecycleMailId = p1.ArcaneSkillRecycleMailId;
 			}
-			if (_1.StarCrystalAttackSSR != 0)
+			if (p1.StarCrystalAttackSSR != 0)
 			{
-				StarCrystalAttackSSR = _1.StarCrystalAttackSSR;
+				StarCrystalAttackSSR = p1.StarCrystalAttackSSR;
 			}
-			if (_1.StarCrystalDefendSSR != 0)
+			if (p1.StarCrystalDefendSSR != 0)
 			{
-				StarCrystalDefendSSR = _1.StarCrystalDefendSSR;
+				StarCrystalDefendSSR = p1.StarCrystalDefendSSR;
 			}
-			if (_1.StarCrystalHpSSR != 0)
+			if (p1.StarCrystalHpSSR != 0)
 			{
-				StarCrystalHpSSR = _1.StarCrystalHpSSR;
+				StarCrystalHpSSR = p1.StarCrystalHpSSR;
 			}
-			if (_1.StarCrystalAttackRecycleMailId != 0)
+			if (p1.StarCrystalAttackRecycleMailId != 0)
 			{
-				StarCrystalAttackRecycleMailId = _1.StarCrystalAttackRecycleMailId;
+				StarCrystalAttackRecycleMailId = p1.StarCrystalAttackRecycleMailId;
 			}
-			if (_1.StarCrystalDefendRecycleMailId != 0)
+			if (p1.StarCrystalDefendRecycleMailId != 0)
 			{
-				StarCrystalDefendRecycleMailId = _1.StarCrystalDefendRecycleMailId;
+				StarCrystalDefendRecycleMailId = p1.StarCrystalDefendRecycleMailId;
 			}
-			if (_1.StarCrystalHpRecycleMailId != 0)
+			if (p1.StarCrystalHpRecycleMailId != 0)
 			{
-				StarCrystalHpRecycleMailId = _1.StarCrystalHpRecycleMailId;
+				StarCrystalHpRecycleMailId = p1.StarCrystalHpRecycleMailId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				InnerPowerMaterialId = _1.ReadInt32();
+				InnerPowerMaterialId = p1.ReadInt32();
 				break;
 			case 32u:
-				DivineWeaponMaterialId = _1.ReadInt32();
+				DivineWeaponMaterialId = p1.ReadInt32();
 				break;
 			case 40u:
-				InnerForceMaterialId = _1.ReadInt32();
+				InnerForceMaterialId = p1.ReadInt32();
 				break;
 			case 48u:
-				ArcaneSkillMaterialId = _1.ReadInt32();
+				ArcaneSkillMaterialId = p1.ReadInt32();
 				break;
 			case 56u:
-				InnerPowerRecycleMailId = _1.ReadInt32();
+				InnerPowerRecycleMailId = p1.ReadInt32();
 				break;
 			case 64u:
-				DivineWeaponRecycleMailId = _1.ReadInt32();
+				DivineWeaponRecycleMailId = p1.ReadInt32();
 				break;
 			case 72u:
-				InnerForceRecycleMailId = _1.ReadInt32();
+				InnerForceRecycleMailId = p1.ReadInt32();
 				break;
 			case 80u:
-				ArcaneSkillRecycleMailId = _1.ReadInt32();
+				ArcaneSkillRecycleMailId = p1.ReadInt32();
 				break;
 			case 88u:
-				StarCrystalAttackSSR = _1.ReadInt32();
+				StarCrystalAttackSSR = p1.ReadInt32();
 				break;
 			case 96u:
-				StarCrystalDefendSSR = _1.ReadInt32();
+				StarCrystalDefendSSR = p1.ReadInt32();
 				break;
 			case 104u:
-				StarCrystalHpSSR = _1.ReadInt32();
+				StarCrystalHpSSR = p1.ReadInt32();
 				break;
 			case 112u:
-				StarCrystalAttackRecycleMailId = _1.ReadInt32();
+				StarCrystalAttackRecycleMailId = p1.ReadInt32();
 				break;
 			case 120u:
-				StarCrystalDefendRecycleMailId = _1.ReadInt32();
+				StarCrystalDefendRecycleMailId = p1.ReadInt32();
 				break;
 			case 128u:
-				StarCrystalHpRecycleMailId = _1.ReadInt32();
+				StarCrystalHpRecycleMailId = p1.ReadInt32();
 				break;
 			}
 		}

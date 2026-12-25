@@ -78,13 +78,13 @@ public sealed class ProWishJewelrySelectRecordInfo : IMessage<ProWishJewelrySele
 	}
 
 	[DebuggerNonUserCode]
-	public ProWishJewelrySelectRecordInfo(ProWishJewelrySelectRecordInfo _1)
+	public ProWishJewelrySelectRecordInfo(ProWishJewelrySelectRecordInfo p1)
 		: this()
 	{
-		WishJewelryItemId_ = _1.WishJewelryItemId_;
-		GroupId_ = _1.GroupId_;
-		SelectedTime_ = _1.SelectedTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		WishJewelryItemId_ = p1.WishJewelryItemId_;
+		GroupId_ = p1.GroupId_;
+		SelectedTime_ = p1.SelectedTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProWishJewelrySelectRecordInfo : IMessage<ProWishJewelrySele
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProWishJewelrySelectRecordInfo);
+		return Equals(p1 as ProWishJewelrySelectRecordInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProWishJewelrySelectRecordInfo _1)
+	public bool Equals(ProWishJewelrySelectRecordInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (WishJewelryItemId != _1.WishJewelryItemId)
+		if (WishJewelryItemId != p1.WishJewelryItemId)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (SelectedTime != _1.SelectedTime)
+		if (SelectedTime != p1.SelectedTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProWishJewelrySelectRecordInfo : IMessage<ProWishJewelrySele
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (WishJewelryItemId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(WishJewelryItemId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(WishJewelryItemId);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(GroupId);
 		}
 		if (SelectedTime != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(SelectedTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(SelectedTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProWishJewelrySelectRecordInfo : IMessage<ProWishJewelrySele
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProWishJewelrySelectRecordInfo _1)
+	public void MergeFrom(ProWishJewelrySelectRecordInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.WishJewelryItemId != 0)
+			if (p1.WishJewelryItemId != 0)
 			{
-				WishJewelryItemId = _1.WishJewelryItemId;
+				WishJewelryItemId = p1.WishJewelryItemId;
 			}
-			if (_1.GroupId != 0)
+			if (p1.GroupId != 0)
 			{
-				GroupId = _1.GroupId;
+				GroupId = p1.GroupId;
 			}
-			if (_1.SelectedTime != 0L)
+			if (p1.SelectedTime != 0L)
 			{
-				SelectedTime = _1.SelectedTime;
+				SelectedTime = p1.SelectedTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				WishJewelryItemId = _1.ReadInt32();
+				WishJewelryItemId = p1.ReadInt32();
 				break;
 			case 16u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 24u:
-				SelectedTime = _1.ReadInt64();
+				SelectedTime = p1.ReadInt64();
 				break;
 			}
 		}

@@ -4,9 +4,9 @@ namespace ProjectU.LogicComp.DataStruct;
 
 public static class RiftConfigInfoExtension
 {
-	public static int GetStarCount(this RiftSectionGradeType _1)
+	public static int GetStarCount(this RiftSectionGradeType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			RiftSectionGradeType.RiftSectionGradeType_S => 3, 
 			RiftSectionGradeType.RiftSectionGradeType_A => 2, 

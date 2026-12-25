@@ -8,12 +8,12 @@ public class TaskNotifyUIProcess : UIProcess
 
 	protected string m_notifyDesc;
 
-	public TaskNotifyUIProcess(string _1, string _1, string _1, ProcessExecMode _1)
-		: base(_1)
+	public TaskNotifyUIProcess(string p1, string p2, string p3, ProcessExecMode p4)
+		: base(p4)
 	{
-		m_taskName = _1;
-		m_notifyType = _1;
-		m_notifyDesc = _1;
+		m_taskName = p1;
+		m_notifyType = p2;
+		m_notifyDesc = p3;
 	}
 
 	protected override void OnStart()
@@ -22,9 +22,9 @@ public class TaskNotifyUIProcess : UIProcess
 		base.OnStart();
 	}
 
-	protected void OnUITaskNotify(UITaskBase _1, string _1, string _1)
+	protected void OnUITaskNotify(UITaskBase p1, string p2, string p3)
 	{
-		if (!(_1.Name != m_taskName) && !(_1 != m_notifyType) && !(_1 != m_notifyDesc))
+		if (!(p1.Name != m_taskName) && !(p2 != m_notifyType) && !(p3 != m_notifyDesc))
 		{
 			UIManager.Instance.EventOnUITaskNotify -= OnUITaskNotify;
 			OnStop(StopOption.Complete);

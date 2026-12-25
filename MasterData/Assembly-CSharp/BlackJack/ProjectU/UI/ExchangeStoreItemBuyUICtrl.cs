@@ -88,9 +88,9 @@ public class ExchangeStoreItemBuyUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_itemBuyCtrl = GameObjectUtility.AddControllerToGameObject<ExchangeItemBuyCtrl>(m_ItemDes);
 		m_itemInputBuyCtrl = GameObjectUtility.AddControllerToGameObject<ExchangeItemBuyInputCtrl>(m_ItemInputDes);
-		m_ChestDes.SetActiveSafely(_1: false);
-		m_MonthCardDes.SetActiveSafely(_1: false);
-		m_itemInputBuyCtrl.SetButtonClickListener("m_btnCancel", delegate
+		m_ChestDes.SetActiveSafely(p2: false);
+		m_MonthCardDes.SetActiveSafely(p2: false);
+		m_itemInputBuyCtrl.SetButtonClickListener("m_btnCancel", (UIControllerBase p1) =>
 		{
 			if (OnCloseTask != null)
 			{
@@ -101,9 +101,9 @@ public class ExchangeStoreItemBuyUICtrl : UIControllerBase
 		m_itemInputBuyCtrl.OnBuyOperation = OnBuy;
 	}
 
-	public void ShowExchangeItem(ExchangeStoreItem _1, int _1)
+	public void ShowExchangeItem(ExchangeStoreItem p1, int p2)
 	{
-		bool flag = _1._0024khb() > 0;
+		bool flag = p1._0024qHb() > 0;
 		m_commonUIState.SetToUIStateExtra("Show");
 		m_leftUIState.SetToUIStateExtra("Item");
 		if (flag)
@@ -115,33 +115,33 @@ public class ExchangeStoreItemBuyUICtrl : UIControllerBase
 			m_rightUIState.SetToUIStateExtra("ItemDesc");
 		}
 		m_leftItemUIState.SetToUIStateExtra("Have");
-		ItemUIInfo itemUIInfo = UIUtility.GetItemUIInfo(_1._0024ihb().ItemId, _1._0024ihb().ItemType);
+		ItemUIInfo itemUIInfo = UIUtility.GetItemUIInfo(p1._0024oHb().ItemId, p1._0024oHb().ItemType);
 		m_imgItem.sprite = AssetUtility.GetSprite(itemUIInfo.m_icon);
-		m_txtCount.text = _1._0024ihb().Count.ToString();
+		m_txtCount.text = p1._0024oHb().Count.ToString();
 		m_txtItemName.text = itemUIInfo.m_name;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1._0024ihb().ItemType != ItemType.ItemType_Currency)
+		if (p1._0024oHb().ItemType != ItemType.ItemType_Currency)
 		{
-			m_txtHasValue.text = projectUPlayerContext.GamePlayer._0024Qtd(_1._0024ihb().ItemId, _1._0024ihb().ItemType).ToString();
+			m_txtHasValue.text = projectUPlayerContext.GamePlayer._0024Sud(p1._0024oHb().ItemId, p1._0024oHb().ItemType).ToString();
 		}
 		else
 		{
-			m_txtHasValue.text = projectUPlayerContext.GamePlayer._0024ajD((CurrencyType)_1._0024ihb().ItemId).ToString();
+			m_txtHasValue.text = projectUPlayerContext.GamePlayer._0024ckD((CurrencyType)p1._0024oHb().ItemId).ToString();
 		}
 		if (flag)
 		{
-			int num = ((_1._0024Jhb() > 0) ? (_1._0024Jhb() - _1._0024jhb()) : int.MaxValue);
-			m_itemInputBuyCtrl.Show(num, itemUIInfo, _1);
+			int p3 = ((p1._0024PHb() > 0) ? (p1._0024PHb() - p1._0024pHb()) : int.MaxValue);
+			m_itemInputBuyCtrl.Show(p3, itemUIInfo, p2);
 		}
 		else
 		{
-			m_itemBuyCtrl.Show(_1, itemUIInfo, _1);
+			m_itemBuyCtrl.Show(p1, itemUIInfo, p2);
 		}
 	}
 
-	public void ShowExchangeItem(FixedStoreItem _1, int _1)
+	public void ShowExchangeItem(FixedStoreItem p1, int p2)
 	{
-		bool flag = _1._0024UHb() > 0;
+		bool flag = p1._0024AIb() > 0;
 		m_commonUIState.SetToUIStateExtra("Show");
 		m_leftUIState.SetToUIStateExtra("Item");
 		if (flag)
@@ -153,44 +153,44 @@ public class ExchangeStoreItemBuyUICtrl : UIControllerBase
 			m_rightUIState.SetToUIStateExtra("ItemDesc");
 		}
 		m_leftItemUIState.SetToUIStateExtra("Have");
-		ItemUIInfo itemUIInfo = UIUtility.GetItemUIInfo(_1._0024MHb().ItemId, _1._0024MHb().ItemType);
+		ItemUIInfo itemUIInfo = UIUtility.GetItemUIInfo(p1._0024Sib().ItemId, p1._0024Sib().ItemType);
 		m_imgItem.sprite = AssetUtility.GetSprite(itemUIInfo.m_icon);
-		m_txtCount.text = _1._0024MHb().Count.ToString();
+		m_txtCount.text = p1._0024Sib().Count.ToString();
 		m_txtItemName.text = itemUIInfo.m_name;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1._0024MHb().ItemType != ItemType.ItemType_Currency)
+		if (p1._0024Sib().ItemType != ItemType.ItemType_Currency)
 		{
-			m_txtHasValue.text = projectUPlayerContext.GamePlayer._0024Qtd(_1._0024MHb().ItemId, _1._0024MHb().ItemType).ToString();
+			m_txtHasValue.text = projectUPlayerContext.GamePlayer._0024Sud(p1._0024Sib().ItemId, p1._0024Sib().ItemType).ToString();
 		}
 		else
 		{
-			m_txtHasValue.text = projectUPlayerContext.GamePlayer._0024ajD((CurrencyType)_1._0024MHb().ItemId).ToString();
+			m_txtHasValue.text = projectUPlayerContext.GamePlayer._0024ckD((CurrencyType)p1._0024Sib().ItemId).ToString();
 		}
 		if (flag)
 		{
-			int num = ((_1._0024uHb() > 0) ? (_1._0024uHb() - _1._0024THb()) : int.MaxValue);
-			m_itemInputBuyCtrl.Show(num, itemUIInfo, _1);
+			int p3 = ((p1._0024aIb() > 0) ? (p1._0024aIb() - p1._0024Zib()) : int.MaxValue);
+			m_itemInputBuyCtrl.Show(p3, itemUIInfo, p2);
 		}
 		else
 		{
-			m_itemBuyCtrl.Show(_1, itemUIInfo, _1);
+			m_itemBuyCtrl.Show(p1, itemUIInfo, p2);
 		}
 	}
 
-	public void OnClose(Action _1)
+	public void OnClose(Action p1)
 	{
-		m_commonUIState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_commonUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			_1();
+			p1();
 		});
 	}
 
-	public void OnBuy(int _1)
+	public void OnBuy(int p1)
 	{
 		bool flag = true;
 		if (OnBuyConfirm != null)
 		{
-			flag = OnBuyConfirm(_1);
+			flag = OnBuyConfirm(p1);
 		}
 		if (flag && OnCloseTask != null)
 		{
@@ -208,7 +208,7 @@ public class ExchangeStoreItemBuyUICtrl : UIControllerBase
 		}
 	}
 
-	public void OnItemOrMonthCardBuy(UIControllerBase _1)
+	public void OnItemOrMonthCardBuy(UIControllerBase p1)
 	{
 		OnBuy(1);
 	}

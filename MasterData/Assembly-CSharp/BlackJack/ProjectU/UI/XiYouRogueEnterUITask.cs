@@ -12,7 +12,7 @@ using UnityEngine.SceneManagement;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XiYouRogueEnterUITask(string _1) : UITask(typeof(XiYouRogueEnterUITask).Name)
+public class XiYouRogueEnterUITask(string p1) : UITask(typeof(XiYouRogueEnterUITask).Name)
 {
 	private XiYouRogueEnterUIController m_mainCtrl;
 
@@ -62,7 +62,7 @@ public class XiYouRogueEnterUITask(string _1) : UITask(typeof(XiYouRogueEnterUIT
 		return true;
 	}
 
-	public static void StartRogue(UIIntent _1, Action<bool> _1 = null)
+	public static void StartRogue(UIIntent p1, Action<bool> p2 = null)
 	{
 		if (GameStaticVar.gamePlayer == null)
 		{
@@ -70,53 +70,53 @@ public class XiYouRogueEnterUITask(string _1) : UITask(typeof(XiYouRogueEnterUIT
 		}
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_XiYouRogue))
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(obj: false);
+				p2(obj: false);
 			}
 			return;
 		}
 		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_XiyouRogue))
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(obj: false);
+				p2(obj: false);
 			}
 			return;
 		}
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024nbe();
 		if (xiyouGameInfo == null)
 		{
-			StartUITask(_1, _1);
+			StartUITask(p1, p2);
 			return;
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			XiYouRogueUITask.StartUITask(_1, _1: false, () =>
+			XiYouRogueUITask.StartUITask(p1, p2: false, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(XiYouRogueUITask));
-			}, _1);
+			}, p2);
 		});
 	}
 
-	public static XiYouRogueEnterUITask StartUITask(UIIntent _1, Action<bool> _1 = null, Action _1 = null)
+	public static XiYouRogueEnterUITask StartUITask(UIIntent p1, Action<bool> p2 = null, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouRogueEnterUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1, _1) as XiYouRogueEnterUITask;
+		UIIntentReturnable p4 = new UIIntentReturnable(p1, typeof(XiYouRogueEnterUITask).Name);
+		return UIManager.Instance.StartUITask(p4, p2: true, p3: false, p3, p2) as XiYouRogueEnterUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
 		UnitySceneLayer unitySceneLayer = ((m_layerArray.Length > 1) ? (m_layerArray[1] as UnitySceneLayer) : null);
 		if (unitySceneLayer != null)
@@ -127,16 +127,16 @@ public class XiYouRogueEnterUITask(string _1) : UITask(typeof(XiYouRogueEnterUIT
 			{
 				if (gameObject != null)
 				{
-					gameObject.SetActiveSafely(_1: true);
+					gameObject.SetActiveSafely(p2: true);
 				}
 			}
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -160,7 +160,7 @@ public class XiYouRogueEnterUITask(string _1) : UITask(typeof(XiYouRogueEnterUIT
 		{
 			if (gameObject != null)
 			{
-				gameObject.SetActiveSafely(_1: false);
+				gameObject.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -168,8 +168,8 @@ public class XiYouRogueEnterUITask(string _1) : UITask(typeof(XiYouRogueEnterUIT
 	protected override void InitAllUIControllers()
 	{
 		base.InitAllUIControllers();
-		GameObject gameObject = (m_layerArray[1] as UnitySceneLayer).UnitySceneRootObjs.get_Item(0);
-		m_3dCtrl = GameObjectUtility.AddControllerToGameObject<XiYouRogueEnter3DController>(gameObject);
+		GameObject p = (m_layerArray[1] as UnitySceneLayer).UnitySceneRootObjs.get_Item(0);
+		m_3dCtrl = GameObjectUtility.AddControllerToGameObject<XiYouRogueEnter3DController>(p);
 		if (m_uiCtrlArray.Length != 0)
 		{
 			m_mainCtrl = m_uiCtrlArray[0] as XiYouRogueEnterUIController;
@@ -186,7 +186,7 @@ public class XiYouRogueEnterUITask(string _1) : UITask(typeof(XiYouRogueEnterUIT
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
 	{
-		ShowOrHideLayer(_1: true, m_layerArray[1]);
+		ShowOrHideLayer(p1: true, m_layerArray[1]);
 		base.InitLayerStateOnLoadAllResCompleted();
 	}
 
@@ -214,41 +214,41 @@ public class XiYouRogueEnterUITask(string _1) : UITask(typeof(XiYouRogueEnterUIT
 		}
 		else
 		{
-			UpdatePanelInfo(_1: false);
+			UpdatePanelInfo(p1: false);
 		}
 	}
 
 	private void UpdatePanelForInit()
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
-		UpdatePanelInfo(_1: true);
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
+		UpdatePanelInfo(p1: true);
 	}
 
-	private void UpdatePanelInfo(bool _1)
+	private void UpdatePanelInfo(bool p1)
 	{
-		m_mainCtrl.UpdatePanelInfo(_1);
+		m_mainCtrl.UpdatePanelInfo(p1);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
 	}
 
-	private void OnHintButtonClick(UIControllerBase _1)
+	private void OnHintButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_XiYouRogue);
 	}
 
-	private void OnPlayButtonClick(UIControllerBase _1)
+	private void OnPlayButtonClick(UIControllerBase p1)
 	{
 		PlayPv();
 	}
 
-	private void OnTalentButtonClick(UIControllerBase _1)
+	private void OnTalentButtonClick(UIControllerBase p1)
 	{
 		XiYouRogueTalentUITask.StartUITask(m_currIntent, (bool flag) =>
 		{
@@ -259,7 +259,7 @@ public class XiYouRogueEnterUITask(string _1) : UITask(typeof(XiYouRogueEnterUIT
 		});
 	}
 
-	private void OnAchieveButtonClick(UIControllerBase _1)
+	private void OnAchieveButtonClick(UIControllerBase p1)
 	{
 		ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(XiYouRogueEnterUIUtil.GameId);
 		CommonActivityAchievementUITask.StartUITask(m_currIntent, configDataXiyouGameInfo.MissionList, UpdateAchieveRedPoint);
@@ -270,14 +270,14 @@ public class XiYouRogueEnterUITask(string _1) : UITask(typeof(XiYouRogueEnterUIT
 		StartUpdatePipeLine();
 	}
 
-	private void OnBossButtonClick(UIControllerBase _1)
+	private void OnBossButtonClick(UIControllerBase p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_XiYouBossChallenge, out var _2))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_XiYouBossChallenge, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024JFe())
+		if (!GameStaticVar.gamePlayer._0024uGe())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_XiYouGuardChallengeUnlockTip);
 			return;
@@ -286,12 +286,12 @@ public class XiYouRogueEnterUITask(string _1) : UITask(typeof(XiYouRogueEnterUIT
 		Pause();
 	}
 
-	private void OnStartButtonClick(UIControllerBase _1)
+	private void OnStartButtonClick(UIControllerBase p1)
 	{
-		EnableUIInput(false, false);
+		EnableUIInput(p1: false, p2: false);
 		m_3dCtrl.PlayOpenTimeLine(() =>
 		{
-			EnableUIInput(true, true);
+			EnableUIInput(p1: true, p2: true);
 			XiYouRogueEnterRelicsSelectUITask.StartUITask(m_currIntent, (bool flag) =>
 			{
 				if (flag)
@@ -303,19 +303,19 @@ public class XiYouRogueEnterUITask(string _1) : UITask(typeof(XiYouRogueEnterUIT
 		});
 	}
 
-	private void OnDifficultButtonClick(UIControllerBase _1)
+	private void OnDifficultButtonClick(UIControllerBase p1)
 	{
 		XiYouRogueDifficultUITask.StartUITask(m_currIntent);
 	}
 
-	private void PlayPv(Action _1 = null)
+	private void PlayPv(Action p1 = null)
 	{
 		ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(XiYouRogueEnterUIUtil.GameId);
 		if (configDataXiyouGameInfo == null)
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 			return;
 		}
@@ -324,21 +324,21 @@ public class XiYouRogueEnterUITask(string _1) : UITask(typeof(XiYouRogueEnterUIT
 		{
 			CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, () =>
 			{
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1();
+					p1();
 				}
 			});
 		}
-		else if (_1 != null)
+		else if (p1 != null)
 		{
-			_1();
+			p1();
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()

@@ -40,9 +40,9 @@ public sealed class XianJianReviewUIController : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_panelState;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -60,8 +60,8 @@ public sealed class XianJianReviewUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_tab.SetActiveSafely(_1: false);
-		m_reviewInfoItem.SetActiveSafely(_1: false);
+		m_tab.SetActiveSafely(p2: false);
+		m_reviewInfoItem.SetActiveSafely(p2: false);
 		m_chapterBtnPool.Setup(m_tab.gameObject, m_tabGroup);
 		m_eventItemPool.Setup(m_reviewInfoItem, m_content);
 	}
@@ -78,11 +78,11 @@ public sealed class XianJianReviewUIController : UIControllerBase
 		int num = 0;
 		foreach (ConfigDataWayPointEventInfo item in events)
 		{
-			bool  = false;
-			GameStaticVar.gamePlayer._0024dWD(item.ID);
-			if (CampDiaryUtils.CanShowChapterList(item) && item.FuncType != WayPointEventFuncType.WayPointEventFuncType_Dialog && GameStaticVar.gamePlayer._0024dWD(item.ID))
+			bool p = false;
+			GameStaticVar.gamePlayer._0024fXD(item.ID);
+			if (CampDiaryUtils.CanShowChapterList(item) && item.FuncType != WayPointEventFuncType.WayPointEventFuncType_Dialog && GameStaticVar.gamePlayer._0024fXD(item.ID))
 			{
-				m_eventItemPool.Allocate(out ).ShowView(item, m_curChapterBtnCtrl.ChapterConf, ++num);
+				m_eventItemPool.Allocate(out p).ShowView(item, m_curChapterBtnCtrl.ChapterConf, ++num);
 			}
 		}
 	}
@@ -97,17 +97,17 @@ public sealed class XianJianReviewUIController : UIControllerBase
 		int num = 0;
 		foreach (ConfigDataWayPointChapterInfo item in list)
 		{
-			bool  = false;
-			bool flag = GameStaticVar.gamePlayer._0024cLD(item.ID);
+			bool p = false;
+			bool flag = GameStaticVar.gamePlayer._0024eMD(item.ID);
 			if (ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(item.WorldMapID) == null || item.WorldMapID != 16 || !flag)
 			{
 				continue;
 			}
 			List<ConfigDataWayPointEventInfo> list2 = item.Events.FindAll((ConfigDataWayPointEventInfo configDataWayPointEventInfo) => configDataWayPointEventInfo.FuncType == WayPointEventFuncType.WayPointEventFuncType_Battle || configDataWayPointEventInfo.FuncType == WayPointEventFuncType.WayPointEventFuncType_DirectBattle || configDataWayPointEventInfo.FuncType == WayPointEventFuncType.WayPointEventFuncType_Monster);
-			if (list2.Count != 0 && list2.FindAll((ConfigDataWayPointEventInfo configDataWayPointEventInfo) => GameStaticVar.gamePlayer._0024dWD(configDataWayPointEventInfo.ID)).Count != 0)
+			if (list2.Count != 0 && list2.FindAll((ConfigDataWayPointEventInfo configDataWayPointEventInfo) => GameStaticVar.gamePlayer._0024fXD(configDataWayPointEventInfo.ID)).Count != 0)
 			{
-				XianJianReviewChapterBtnUIController xianJianReviewChapterBtnUIController = m_chapterBtnPool.Allocate(out );
-				if ()
+				XianJianReviewChapterBtnUIController xianJianReviewChapterBtnUIController = m_chapterBtnPool.Allocate(out p);
+				if (p)
 				{
 					xianJianReviewChapterBtnUIController.EventOnClick += OnChapterItemClick;
 				}
@@ -120,30 +120,30 @@ public sealed class XianJianReviewUIController : UIControllerBase
 		}
 		if (m_curChapterBtnCtrl != null)
 		{
-			m_curChapterBtnCtrl.SetSelect(_1: true);
+			m_curChapterBtnCtrl.SetSelect(p1: true);
 		}
 	}
 
-	private void OnChapterItemClick(XianJianReviewChapterBtnUIController _1)
+	private void OnChapterItemClick(XianJianReviewChapterBtnUIController p1)
 	{
-		if (!m_curChapterBtnCtrl.Equals(_1))
+		if (!m_curChapterBtnCtrl.Equals(p1))
 		{
-			m_curChapterBtnCtrl.SetSelect(_1: false);
-			m_curChapterBtnCtrl = _1;
-			m_curChapterBtnCtrl.SetSelect(_1: true);
+			m_curChapterBtnCtrl.SetSelect(p1: false);
+			m_curChapterBtnCtrl = p1;
+			m_curChapterBtnCtrl.SetSelect(p1: true);
 			ShowEventList();
 		}
 	}
 
-	public static int SortOperationInCamp(ConfigDataWayPointChapterInfo _1, ConfigDataWayPointChapterInfo _1)
+	public static int SortOperationInCamp(ConfigDataWayPointChapterInfo p1, ConfigDataWayPointChapterInfo p2)
 	{
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		bool flag = obj.GamePlayer._0024cLD(_1.ID);
-		bool flag2 = obj.GamePlayer._0024cLD(_1.ID);
+		bool flag = obj.GamePlayer._0024eMD(p1.ID);
+		bool flag2 = obj.GamePlayer._0024eMD(p2.ID);
 		if (flag != flag2)
 		{
 			return flag2.CompareTo(flag);
 		}
-		return _1.ID - _1.ID;
+		return p1.ID - p2.ID;
 	}
 }

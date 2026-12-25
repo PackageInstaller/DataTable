@@ -105,15 +105,15 @@ public sealed class ConfigDataEverydaySignRewardInfo : IMessage<ConfigDataEveryd
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataEverydaySignRewardInfo(ConfigDataEverydaySignRewardInfo _1)
+	public ConfigDataEverydaySignRewardInfo(ConfigDataEverydaySignRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MonthType_ = _1.MonthType_;
-		SignDays_ = _1.SignDays_;
-		Reward_ = _1.Reward_.Clone();
-		SpecialMark_ = _1.SpecialMark_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MonthType_ = p1.MonthType_;
+		SignDays_ = p1.SignDays_;
+		Reward_ = p1.Reward_.Clone();
+		SpecialMark_ = p1.SpecialMark_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ConfigDataEverydaySignRewardInfo : IMessage<ConfigDataEveryd
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataEverydaySignRewardInfo);
+		return Equals(p1 as ConfigDataEverydaySignRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataEverydaySignRewardInfo _1)
+	public bool Equals(ConfigDataEverydaySignRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MonthType != _1.MonthType)
+		if (MonthType != p1.MonthType)
 		{
 			return false;
 		}
-		if (SignDays != _1.SignDays)
+		if (SignDays != p1.SignDays)
 		{
 			return false;
 		}
-		if (!Reward_.Equals(_1.Reward_))
+		if (!Reward_.Equals(p1.Reward_))
 		{
 			return false;
 		}
-		if (SpecialMark != _1.SpecialMark)
+		if (SpecialMark != p1.SpecialMark)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ConfigDataEverydaySignRewardInfo : IMessage<ConfigDataEveryd
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MonthType != MonthType.MonthType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)MonthType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)MonthType);
 		}
 		if (SignDays != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SignDays);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SignDays);
 		}
-		Reward_.WriteTo(_1, _repeated_Reward_codec);
+		Reward_.WriteTo(p1, _repeated_Reward_codec);
 		if (SpecialMark)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(SpecialMark);
+			p1.WriteRawTag(48);
+			p1.WriteBool(SpecialMark);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,28 +255,28 @@ public sealed class ConfigDataEverydaySignRewardInfo : IMessage<ConfigDataEveryd
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataEverydaySignRewardInfo _1)
+	public void MergeFrom(ConfigDataEverydaySignRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.MonthType != MonthType.MonthType_None)
+		if (p1.MonthType != MonthType.MonthType_None)
 		{
-			MonthType = _1.MonthType;
+			MonthType = p1.MonthType;
 		}
-		if (_1.SignDays != 0)
+		if (p1.SignDays != 0)
 		{
-			SignDays = _1.SignDays;
+			SignDays = p1.SignDays;
 		}
 		if (Reward_ == CommonFields.DefaultItemInfos)
 		{
 			Reward_ = CommonFields.TempItemInfos;
-			Reward_.Add(_1.Reward_);
+			Reward_.Add(p1.Reward_);
 			if (Reward_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -288,40 +288,40 @@ public sealed class ConfigDataEverydaySignRewardInfo : IMessage<ConfigDataEveryd
 		}
 		else
 		{
-			Reward_.Add(_1.Reward_);
+			Reward_.Add(p1.Reward_);
 		}
-		if (_1.SpecialMark)
+		if (p1.SpecialMark)
 		{
-			SpecialMark = _1.SpecialMark;
+			SpecialMark = p1.SpecialMark;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				MonthType_ = (MonthType)_1.ReadEnum();
+				MonthType_ = (MonthType)p1.ReadEnum();
 				break;
 			case 32u:
-				SignDays = _1.ReadInt32();
+				SignDays = p1.ReadInt32();
 				break;
 			case 42u:
 				if (Reward_ == CommonFields.DefaultItemInfos)
 				{
 					Reward_ = CommonFields.TempItemInfos;
-					Reward_.AddEntriesFrom(_1, _repeated_Reward_codec);
+					Reward_.AddEntriesFrom(p1, _repeated_Reward_codec);
 					if (Reward_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -333,11 +333,11 @@ public sealed class ConfigDataEverydaySignRewardInfo : IMessage<ConfigDataEveryd
 				}
 				else
 				{
-					Reward_.AddEntriesFrom(_1, _repeated_Reward_codec);
+					Reward_.AddEntriesFrom(p1, _repeated_Reward_codec);
 				}
 				break;
 			case 48u:
-				SpecialMark = _1.ReadBool();
+				SpecialMark = p1.ReadBool();
 				break;
 			}
 		}

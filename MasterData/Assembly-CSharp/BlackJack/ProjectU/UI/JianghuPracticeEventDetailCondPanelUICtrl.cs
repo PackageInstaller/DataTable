@@ -22,13 +22,13 @@ public class JianghuPracticeEventDetailCondPanelUICtrl : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_condPool.Setup(m_condItem.gameObject, m_condRoot);
-		m_condItem.SetActiveSafely(_1: false);
+		m_condItem.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateView(ConfigDataCliqueChallengeEventInfo _1)
+	public void UpdateView(ConfigDataCliqueChallengeEventInfo p1)
 	{
 		m_condPool.Deactive();
-		foreach (int completeCond in _1.CompleteCondList)
+		foreach (int completeCond in p1.CompleteCondList)
 		{
 			JianghuPracticeEventCondItemUICtrl jianghuPracticeEventCondItemUICtrl = m_condPool.Allocate();
 			ConfigDataCliqueChallengeEventCompleteInfo configDataCliqueChallengeEventCompleteInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeEventCompleteInfo(completeCond);
@@ -36,11 +36,11 @@ public class JianghuPracticeEventDetailCondPanelUICtrl : UIControllerBase
 		}
 	}
 
-	public void SwitchCondItemStatus(List<int> _1)
+	public void SwitchCondItemStatus(List<int> p1)
 	{
 		foreach (JianghuPracticeEventCondItemUICtrl item in m_condPool.GetList())
 		{
-			item.ChangeStatus(_1);
+			item.ChangeStatus(p1);
 		}
 	}
 }

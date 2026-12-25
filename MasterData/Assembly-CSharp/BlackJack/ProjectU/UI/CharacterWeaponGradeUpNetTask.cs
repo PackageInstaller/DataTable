@@ -9,14 +9,14 @@ public sealed class CharacterWeaponGradeUpNetTask : NetWorkTaskBase
 
 	public int CharId => m_charId;
 
-	public CharacterWeaponGradeUpNetTask(int _1)
+	public CharacterWeaponGradeUpNetTask(int p1)
 	{
-		m_charId = _1;
+		m_charId = p1;
 	}
 
-	public new void SetBlockUI(bool _1)
+	public new void SetBlockUI(bool p1)
 	{
-		m_blockedUI = _1;
+		m_blockedUI = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -37,10 +37,10 @@ public sealed class CharacterWeaponGradeUpNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnWeaponGradeU(int _1, int _1)
+	private void OnWeaponGradeU(int p1, int p2)
 	{
-		Result = _1;
-		m_charId = _1;
+		Result = p1;
+		m_charId = p2;
 		Stop();
 	}
 

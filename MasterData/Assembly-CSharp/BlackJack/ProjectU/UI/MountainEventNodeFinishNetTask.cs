@@ -32,9 +32,9 @@ public class MountainEventNodeFinishNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnMountainCurEventNodeFinish(int _1)
+	private void OnMountainCurEventNodeFinish(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

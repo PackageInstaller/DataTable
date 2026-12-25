@@ -61,77 +61,77 @@ public class CharacterEvaluateItemUIController : UIControllerBase
 	[AutoBind("./AstrolabeLevel", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_DestinyLv;
 
-	public void ShowView(IStaticActor _1, bool _1)
+	public void ShowView(IStaticActor p1, bool p2)
 	{
 		m_panelState.SetToUIStateExtra("Show");
-		m_growupBtn.SetActiveSafely(_1: false);
-		if (CharacterUtil.GetCharacterEvaluateInfoById(_1._0024MIC()) == null)
+		m_growupBtn.SetActiveSafely(p2: false);
+		if (CharacterUtil.GetCharacterEvaluateInfoById(p1._0024IJC()) == null)
 		{
 			Debug.LogError("in CharacterEvaluateItemUIController, get confEvaluateInfo error!");
 			return;
 		}
-		ConfigDataCharacterShowInfo characterShowInfo = _1._0024Old().GetCharacterShowInfo(_1._0024NIC());
+		ConfigDataCharacterShowInfo characterShowInfo = p1._0024Qmd().GetCharacterShowInfo(p1._0024JJC());
 		m_imgChar.SetSpriteSafely(AssetUtility.GetSprite(characterShowInfo.EyesImage));
-		ActorSignCareerCtrl.SetInfo(_1 as StaticActor, m_propertyDummy);
-		switch (_1._0024Old().ActorSign)
+		ActorSignCareerCtrl.SetInfo(p1 as StaticActor, m_propertyDummy);
+		switch (p1._0024Qmd().ActorSign)
 		{
 		case ActorSign.ActorSign_Electricity:
-			m_propState.SetToUIStateExtra("Electricty", true);
+			m_propState.SetToUIStateExtra("Electricty", p2: true);
 			break;
 		case ActorSign.ActorSign_Fire:
-			m_propState.SetToUIStateExtra("Fire", true);
+			m_propState.SetToUIStateExtra("Fire", p2: true);
 			break;
 		case ActorSign.ActorSign_Ice:
-			m_propState.SetToUIStateExtra("Ice", true);
+			m_propState.SetToUIStateExtra("Ice", p2: true);
 			break;
 		case ActorSign.ActorSign_Light:
-			m_propState.SetToUIStateExtra("Light", true);
+			m_propState.SetToUIStateExtra("Light", p2: true);
 			break;
 		case ActorSign.ActorSign_Shadow:
-			m_propState.SetToUIStateExtra("Shadow", true);
+			m_propState.SetToUIStateExtra("Shadow", p2: true);
 			break;
 		case ActorSign.ActorSign_Dusk:
-			m_propState.SetToUIStateExtra("You", true);
+			m_propState.SetToUIStateExtra("You", p2: true);
 			break;
 		default:
-			m_propState.SetToUIStateExtra("Light", true);
+			m_propState.SetToUIStateExtra("Light", p2: true);
 			break;
 		}
-		m_txtLevel.SetTextSafely(_1._0024bFC().ToString());
-		m_txtName.SetTextSafely(ConfigDataUtils._0024MGb(_1._0024Old().NameStrKey));
+		m_txtLevel.SetTextSafely(p1._0024WgC().ToString());
+		m_txtName.SetTextSafely(ConfigDataUtils._0024Shb(p1._0024Qmd().NameStrKey));
 		for (int i = 0; i < m_goStarRoot.transform.childCount; i++)
 		{
-			m_goStarRoot.transform.GetChild(i).SetActiveSafely(i < _1._0024BFC());
+			m_goStarRoot.transform.GetChild(i).SetActiveSafely(i < p1._0024xgC());
 		}
-		m_txtPower.SetTextSafely(_1._0024dJC().ToString());
-		ConfigDataCharacterEvaluateInfo characterEvaluateInfoById = CharacterUtil.GetCharacterEvaluateInfoById(_1._0024MIC());
-		int _2 = 0;
-		int _3 = 0;
-		CharacterUtil.EvaluateLv characterPowerLevel = CharacterUtil.GetCharacterPowerLevel(_1._0024MIC(), characterEvaluateInfoById, ref _2, ref _3);
-		if (_2 < _3)
+		m_txtPower.SetTextSafely(p1._0024AKC().ToString());
+		ConfigDataCharacterEvaluateInfo characterEvaluateInfoById = CharacterUtil.GetCharacterEvaluateInfoById(p1._0024IJC());
+		int p3 = 0;
+		int p4 = 0;
+		CharacterUtil.EvaluateLv characterPowerLevel = CharacterUtil.GetCharacterPowerLevel(p1._0024IJC(), characterEvaluateInfoById, ref p3, ref p4);
+		if (p3 < p4)
 		{
-			m_powerState.SetToUIStateExtra("Down", true);
+			m_powerState.SetToUIStateExtra("Down", p2: true);
 		}
 		else
 		{
-			m_powerState.SetToUIStateExtra("Normal", true);
+			m_powerState.SetToUIStateExtra("Normal", p2: true);
 		}
-		characterPowerLevel = CharacterUtil.GetCharacterEvaluateWeaponEnhance(_1._0024MIC(), characterEvaluateInfoById, ref _2);
+		characterPowerLevel = CharacterUtil.GetCharacterEvaluateWeaponEnhance(p1._0024IJC(), characterEvaluateInfoById, ref p3);
 		CharacterEvaluateTipUIController.SetELvState(m_WpLv, characterPowerLevel);
-		characterPowerLevel = CharacterUtil.GetCharacterEvaluateEquipLv(_1._0024MIC(), characterEvaluateInfoById, ref _2);
+		characterPowerLevel = CharacterUtil.GetCharacterEvaluateEquipLv(p1._0024IJC(), characterEvaluateInfoById, ref p3);
 		CharacterEvaluateTipUIController.SetELvState(m_EquipLv, characterPowerLevel);
-		characterPowerLevel = CharacterUtil.GetCharacterEvaluateSoulLevel(_1._0024MIC(), characterEvaluateInfoById, ref _2);
+		characterPowerLevel = CharacterUtil.GetCharacterEvaluateSoulLevel(p1._0024IJC(), characterEvaluateInfoById, ref p3);
 		CharacterEvaluateTipUIController.SetELvState(m_SoulLv, characterPowerLevel);
-		if (GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterStargazingUI, out var _))
+		if (GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_CharacterStargazingUI, out var _))
 		{
-			characterPowerLevel = CharacterUtil.GetCharacterEvaluateDestinyLevel(_1._0024MIC(), characterEvaluateInfoById, ref _2);
+			characterPowerLevel = CharacterUtil.GetCharacterEvaluateDestinyLevel(p1._0024IJC(), characterEvaluateInfoById, ref p3);
 			CharacterEvaluateTipUIController.SetELvState(m_DestinyLv, characterPowerLevel);
 		}
 		else
 		{
-			m_DestinyLv.SetToUIStateExtra("NotOpen", true);
+			m_DestinyLv.SetToUIStateExtra("NotOpen", p2: true);
 		}
-		m_growupBtn.SetActiveSafely(_1);
+		m_growupBtn.SetActiveSafely(p2);
 	}
 
 	protected override void OnBindFiledsCompleted()

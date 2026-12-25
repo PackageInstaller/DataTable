@@ -34,18 +34,18 @@ public class SouShenAchievementTabUIController : UIControllerBase
 
 	private event Action<int> EventOnButtonClick;
 
-	public void Init(Action<int> _1)
+	public void Init(Action<int> p1)
 	{
 		EventOnButtonClick = null;
-		EventOnButtonClick = _1;
+		EventOnButtonClick = p1;
 		m_button.onClick.RemoveListener(OnButtonClick);
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_tabId = _1;
-		ConfigDataSouShenAchieveTypeInfo configDataSouShenAchieveTypeInfo = ConfigDataLoader.Instance.GetConfigDataSouShenAchieveTypeInfo(_1);
+		m_tabId = p1;
+		ConfigDataSouShenAchieveTypeInfo configDataSouShenAchieveTypeInfo = ConfigDataLoader.Instance.GetConfigDataSouShenAchieveTypeInfo(p1);
 		m_nameText.text = configDataSouShenAchieveTypeInfo.Name;
 		m_nameTextGray.text = configDataSouShenAchieveTypeInfo.Name;
 		RedPointComponent component = gameObject.GetComponent<RedPointComponent>();
@@ -59,20 +59,20 @@ public class SouShenAchievementTabUIController : UIControllerBase
 			{
 				component.mDynamicParams.Clear();
 			}
-			component.mDynamicParams.Add(_1.ToString());
-			component._0024Fpb();
+			component.mDynamicParams.Add(p1.ToString());
+			component._0024nPb();
 		}
 	}
 
-	public void RefreshSelectState(int _1, int _1, int _1)
+	public void RefreshSelectState(int p1, int p2, int p3)
 	{
-		m_selectStateCtrl.SetToUIStateExtra((m_tabId == _1) ? "Selected" : "Normal");
-		m_processText.text = $"{_1}/{_1}";
-		m_processTextGray.text = $"{_1}/{_1}";
+		m_selectStateCtrl.SetToUIStateExtra((m_tabId == p1) ? "Selected" : "Normal");
+		m_processText.text = $"{p2}/{p3}";
+		m_processTextGray.text = $"{p2}/{p3}";
 		RedPointComponent component = gameObject.GetComponent<RedPointComponent>();
 		if (component != null)
 		{
-			component._0024Fpb();
+			component._0024nPb();
 		}
 	}
 

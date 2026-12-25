@@ -185,7 +185,7 @@ public sealed class ConfigDataSelfBuildSectRobotDefenceInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSelfBuildSectRobotDefenceInfo()
@@ -193,20 +193,20 @@ public sealed class ConfigDataSelfBuildSectRobotDefenceInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSelfBuildSectRobotDefenceInfo(ConfigDataSelfBuildSectRobotDefenceInfo _1)
+	public ConfigDataSelfBuildSectRobotDefenceInfo(ConfigDataSelfBuildSectRobotDefenceInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Force_ = _1.Force_;
-		ChiefInfo_ = _1.ChiefInfo_;
-		HomeStyleId_ = _1.HomeStyleId_;
-		PlaqueStyleId_ = _1.PlaqueStyleId_;
-		CityList_ = _1.CityList_.Clone();
-		HeadInfo_ = _1.HeadInfo_;
-		HeadFrameInfo_ = _1.HeadFrameInfo_;
-		Nameplate_ = _1.Nameplate_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Force_ = p1.Force_;
+		ChiefInfo_ = p1.ChiefInfo_;
+		HomeStyleId_ = p1.HomeStyleId_;
+		PlaqueStyleId_ = p1.PlaqueStyleId_;
+		CityList_ = p1.CityList_.Clone();
+		HeadInfo_ = p1.HeadInfo_;
+		HeadFrameInfo_ = p1.HeadFrameInfo_;
+		Nameplate_ = p1.Nameplate_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -216,63 +216,63 @@ public sealed class ConfigDataSelfBuildSectRobotDefenceInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSelfBuildSectRobotDefenceInfo);
+		return Equals(p1 as ConfigDataSelfBuildSectRobotDefenceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSelfBuildSectRobotDefenceInfo _1)
+	public bool Equals(ConfigDataSelfBuildSectRobotDefenceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Force != _1.Force)
+		if (Force != p1.Force)
 		{
 			return false;
 		}
-		if (ChiefInfo != _1.ChiefInfo)
+		if (ChiefInfo != p1.ChiefInfo)
 		{
 			return false;
 		}
-		if (HomeStyleId != _1.HomeStyleId)
+		if (HomeStyleId != p1.HomeStyleId)
 		{
 			return false;
 		}
-		if (PlaqueStyleId != _1.PlaqueStyleId)
+		if (PlaqueStyleId != p1.PlaqueStyleId)
 		{
 			return false;
 		}
-		if (!CityList_.Equals(_1.CityList_))
+		if (!CityList_.Equals(p1.CityList_))
 		{
 			return false;
 		}
-		if (HeadInfo != _1.HeadInfo)
+		if (HeadInfo != p1.HeadInfo)
 		{
 			return false;
 		}
-		if (HeadFrameInfo != _1.HeadFrameInfo)
+		if (HeadFrameInfo != p1.HeadFrameInfo)
 		{
 			return false;
 		}
-		if (Nameplate != _1.Nameplate)
+		if (Nameplate != p1.Nameplate)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -330,57 +330,57 @@ public sealed class ConfigDataSelfBuildSectRobotDefenceInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Force != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Force);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Force);
 		}
 		if (ChiefInfo != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ChiefInfo);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ChiefInfo);
 		}
 		if (HomeStyleId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(HomeStyleId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(HomeStyleId);
 		}
 		if (PlaqueStyleId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(PlaqueStyleId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(PlaqueStyleId);
 		}
-		CityList_.WriteTo(_1, _repeated_CityList_codec);
+		CityList_.WriteTo(p1, _repeated_CityList_codec);
 		if (HeadInfo != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(HeadInfo);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(HeadInfo);
 		}
 		if (HeadFrameInfo != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(HeadFrameInfo);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(HeadFrameInfo);
 		}
 		if (Nameplate != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Nameplate);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Nameplate);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -433,36 +433,36 @@ public sealed class ConfigDataSelfBuildSectRobotDefenceInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSelfBuildSectRobotDefenceInfo _1)
+	public void MergeFrom(ConfigDataSelfBuildSectRobotDefenceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Force != 0)
+		if (p1.Force != 0)
 		{
-			Force = _1.Force;
+			Force = p1.Force;
 		}
-		if (_1.ChiefInfo != 0)
+		if (p1.ChiefInfo != 0)
 		{
-			ChiefInfo = _1.ChiefInfo;
+			ChiefInfo = p1.ChiefInfo;
 		}
-		if (_1.HomeStyleId != 0)
+		if (p1.HomeStyleId != 0)
 		{
-			HomeStyleId = _1.HomeStyleId;
+			HomeStyleId = p1.HomeStyleId;
 		}
-		if (_1.PlaqueStyleId != 0)
+		if (p1.PlaqueStyleId != 0)
 		{
-			PlaqueStyleId = _1.PlaqueStyleId;
+			PlaqueStyleId = p1.PlaqueStyleId;
 		}
 		if (CityList_ == CommonFields.DefaultInts)
 		{
 			CityList_ = CommonFields.TempInts;
-			CityList_.Add(_1.CityList_);
+			CityList_.Add(p1.CityList_);
 			if (CityList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -474,59 +474,59 @@ public sealed class ConfigDataSelfBuildSectRobotDefenceInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			CityList_.Add(_1.CityList_);
+			CityList_.Add(p1.CityList_);
 		}
-		if (_1.HeadInfo != 0)
+		if (p1.HeadInfo != 0)
 		{
-			HeadInfo = _1.HeadInfo;
+			HeadInfo = p1.HeadInfo;
 		}
-		if (_1.HeadFrameInfo != 0)
+		if (p1.HeadFrameInfo != 0)
 		{
-			HeadFrameInfo = _1.HeadFrameInfo;
+			HeadFrameInfo = p1.HeadFrameInfo;
 		}
-		if (_1.Nameplate != 0)
+		if (p1.Nameplate != 0)
 		{
-			Nameplate = _1.Nameplate;
+			Nameplate = p1.Nameplate;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Force = _1.ReadInt32();
+				Force = p1.ReadInt32();
 				break;
 			case 32u:
-				ChiefInfo = _1.ReadInt32();
+				ChiefInfo = p1.ReadInt32();
 				break;
 			case 40u:
-				HomeStyleId = _1.ReadInt32();
+				HomeStyleId = p1.ReadInt32();
 				break;
 			case 48u:
-				PlaqueStyleId = _1.ReadInt32();
+				PlaqueStyleId = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (CityList_ == CommonFields.DefaultInts)
 				{
 					CityList_ = CommonFields.TempInts;
-					CityList_.AddEntriesFrom(_1, _repeated_CityList_codec);
+					CityList_.AddEntriesFrom(p1, _repeated_CityList_codec);
 					if (CityList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -538,20 +538,20 @@ public sealed class ConfigDataSelfBuildSectRobotDefenceInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					CityList_.AddEntriesFrom(_1, _repeated_CityList_codec);
+					CityList_.AddEntriesFrom(p1, _repeated_CityList_codec);
 				}
 				break;
 			case 64u:
-				HeadInfo = _1.ReadInt32();
+				HeadInfo = p1.ReadInt32();
 				break;
 			case 72u:
-				HeadFrameInfo = _1.ReadInt32();
+				HeadFrameInfo = p1.ReadInt32();
 				break;
 			case 80u:
-				Nameplate = _1.ReadInt32();
+				Nameplate = p1.ReadInt32();
 				break;
 			case 90u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

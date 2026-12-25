@@ -42,18 +42,18 @@ public class LiuYanBanUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		SetButtonClickListener("m_blackBGButton", OnQuitButtonClickCallBack);
 		SetButtonClickListener("m_closeButton", OnQuitButtonClickCallBack);
-		m_mainUIState.SetToUIStateExtra("Close", true);
+		m_mainUIState.SetToUIStateExtra("Close", p2: true);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_messagePrefab);
 		GameObjectUtility.AddControllerToGameObject<DanmakuItemUIController>(m_messagePrefab);
 		m_easyPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyPool.CreatePools();
 	}
 
-	public void UpdateViewWithUserDanmu(LevelDanmaku _1)
+	public void UpdateViewWithUserDanmu(LevelDanmaku p1)
 	{
-		m_playerContext.GamePlayer._0024Rvd();
+		m_playerContext.GamePlayer._0024Twd();
 		m_danmus.Clear();
-		foreach (TurnDanmaku turnDanmaku in _1.TurnDanmakus)
+		foreach (TurnDanmaku turnDanmaku in p1.TurnDanmakus)
 		{
 			foreach (DanmakuEntry entry in turnDanmaku.Entries)
 			{
@@ -75,7 +75,7 @@ public class LiuYanBanUIController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024ied();
 		if (configDataBattleSceneInfo == null)
 		{
 			return;
@@ -102,7 +102,7 @@ public class LiuYanBanUIController : UIControllerBase
 					m_turn = num,
 					m_danmakuEntry = new DanmakuEntry
 					{
-						Content = ConfigDataUtils._0024MGb(configDataDanmuInfo.DescStrKey)
+						Content = ConfigDataUtils._0024Shb(configDataDanmuInfo.DescStrKey)
 					}
 				});
 			}
@@ -112,16 +112,16 @@ public class LiuYanBanUIController : UIControllerBase
 		m_scrollViewPanel.RefillCells();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		DanmakuItemUIController component = _1.gameObject.GetComponent<DanmakuItemUIController>();
+		DanmakuItemUIController component = p2.gameObject.GetComponent<DanmakuItemUIController>();
 		component.Init();
 		component.RegisterItemNeedFillEvent(OnMissionItemNeedFill);
 	}
 
-	private void OnMissionItemNeedFill(UIControllerBase _1)
+	private void OnMissionItemNeedFill(UIControllerBase p1)
 	{
-		DanmakuItemUIController danmakuItemUIController = _1 as DanmakuItemUIController;
+		DanmakuItemUIController danmakuItemUIController = p1 as DanmakuItemUIController;
 		if (!(danmakuItemUIController == null))
 		{
 			int itemIndex = danmakuItemUIController.ScrollItemCtrl.ItemIndex;
@@ -133,7 +133,7 @@ public class LiuYanBanUIController : UIControllerBase
 		}
 	}
 
-	private void OnQuitButtonClickCallBack(UIControllerBase _1)
+	private void OnQuitButtonClickCallBack(UIControllerBase p1)
 	{
 		m_mainUIState.SetToUIStateExtra("Close");
 	}

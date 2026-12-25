@@ -15,10 +15,10 @@ public class DestinyCharacterGetAchieveRwdNetTask : NetWorkTaskBase
 
 	private int m_AcvID;
 
-	public DestinyCharacterGetAchieveRwdNetTask(int _1, int _1)
+	public DestinyCharacterGetAchieveRwdNetTask(int p1, int p2)
 	{
-		m_ChrID = _1;
-		m_AcvID = _1;
+		m_ChrID = p1;
+		m_AcvID = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,16 +36,16 @@ public class DestinyCharacterGetAchieveRwdNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnGetAcvRwdAck(int _1, int _1, int _1, List<BagItem> _1)
+	private void OnGetAcvRwdAck(int p1, int p2, int p3, List<BagItem> p4)
 	{
 		Stop();
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 		}
 		else if (EventOnGetAchieveRwdAck != null)
 		{
-			EventOnGetAchieveRwdAck(_1, _1, _1, _1);
+			EventOnGetAchieveRwdAck(p1, p2, p3, p4);
 		}
 	}
 

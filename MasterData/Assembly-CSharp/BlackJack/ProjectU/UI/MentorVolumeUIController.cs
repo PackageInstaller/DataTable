@@ -51,56 +51,56 @@ public class MentorVolumeUIController : UIControllerBase
 		m_bgClose.AddClickListener(OnCloseBtnClick);
 		m_mentorItemScrollRect.prefabPool.EventOnPoolObjectCreated += OnSkinItemCreate;
 		m_mentorItemScrollRect.prefabPool.CreatePools();
-		m_itemProto.SetActiveSafely(_1: false);
+		m_itemProto.SetActiveSafely(p2: false);
 	}
 
-	public void ShowUI(List<SouShenFengYaoLuInfo> _1, Dictionary<int, IEnumerable<int>> _1, int _1 = -1)
+	public void ShowUI(List<SouShenFengYaoLuInfo> p1, Dictionary<int, IEnumerable<int>> p2, int p3 = -1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			m_mainState.SetToUIStateExtra("Show");
 			return;
 		}
-		_1.Sort(ComparisonMentorItem);
-		m_allMentorItems = _1;
-		m_newItemDict = _1;
-		m_newItemIds = new HashSet<int>(_1.SelectMany((KeyValuePair<int, IEnumerable<int>> keyValuePair2) => keyValuePair2.Value));
+		p1.Sort(ComparisonMentorItem);
+		m_allMentorItems = p1;
+		m_newItemDict = p2;
+		m_newItemIds = new HashSet<int>(p2.SelectMany((KeyValuePair<int, IEnumerable<int>> keyValuePair2) => keyValuePair2.Value));
 		m_showedItemIds.Clear();
-		if (_1 > 0)
+		if (p3 > 0)
 		{
-			int num = _1.FindIndex((SouShenFengYaoLuInfo souShenFengYaoLuInfo) => souShenFengYaoLuInfo.ID == _1);
+			int num = p1.FindIndex((SouShenFengYaoLuInfo souShenFengYaoLuInfo) => souShenFengYaoLuInfo.ID == p3);
 			if (num % 2 != 0)
 			{
 				num = Math.Max(0, num - 1);
 			}
-			m_mentorItemScrollRect.totalCount = _1.Count;
+			m_mentorItemScrollRect.totalCount = p1.Count;
 			m_mentorItemScrollRect.RefillCells(num);
 		}
 		else
 		{
-			KeyValuePair<int, IEnumerable<int>> keyValuePair = _1.FirstOrDefault((KeyValuePair<int, IEnumerable<int>> keyValuePair2) => keyValuePair2.Value.Any());
+			KeyValuePair<int, IEnumerable<int>> keyValuePair = p2.FirstOrDefault((KeyValuePair<int, IEnumerable<int>> keyValuePair2) => keyValuePair2.Value.Any());
 			int firstNewItemId = ((keyValuePair.Value != null) ? keyValuePair.Value.FirstOrDefault() : 0);
-			int num2 = _1.FindIndex((SouShenFengYaoLuInfo souShenFengYaoLuInfo) => souShenFengYaoLuInfo.ID == firstNewItemId);
+			int num2 = p1.FindIndex((SouShenFengYaoLuInfo souShenFengYaoLuInfo) => souShenFengYaoLuInfo.ID == firstNewItemId);
 			if (num2 % 2 != 0)
 			{
 				num2 = Math.Max(0, num2 - 1);
 			}
-			bool flag = firstNewItemId == 0;
-			m_mentorItemScrollRect.totalCount = _1.Count;
-			m_mentorItemScrollRect.RefillCells(num2, flag);
+			bool p4 = firstNewItemId == 0;
+			m_mentorItemScrollRect.totalCount = p1.Count;
+			m_mentorItemScrollRect.RefillCells(num2, p4);
 		}
 		m_totalMentorCount.SetTextSafely("/" + ConfigDataLoader.Instance.GetAllConfigDataSouShenFengYaoLuInfo().Count);
-		m_unlockMentorCount.SetTextSafely(Enumerable.Count(_1, (SouShenFengYaoLuInfo souShenFengYaoLuInfo) => souShenFengYaoLuInfo.UnlockInGallery && souShenFengYaoLuInfo.UnlockHeadImg && souShenFengYaoLuInfo.UnlockName && souShenFengYaoLuInfo.UnlockAppearPlace && souShenFengYaoLuInfo.UnlockAppearTime));
+		m_unlockMentorCount.SetTextSafely(Enumerable.Count(p1, (SouShenFengYaoLuInfo souShenFengYaoLuInfo) => souShenFengYaoLuInfo.UnlockInGallery && souShenFengYaoLuInfo.UnlockHeadImg && souShenFengYaoLuInfo.UnlockName && souShenFengYaoLuInfo.UnlockAppearPlace && souShenFengYaoLuInfo.UnlockAppearTime));
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -114,16 +114,16 @@ public class MentorVolumeUIController : UIControllerBase
 		}
 	}
 
-	private void OnSkinItemCreate(string _1, GameObject _1)
+	private void OnSkinItemCreate(string p1, GameObject p2)
 	{
-		MentorVolumeItemUIController mentorVolumeItemUIController = GameObjectUtility.AddControllerToGameObject<MentorVolumeItemUIController>(_1);
+		MentorVolumeItemUIController mentorVolumeItemUIController = GameObjectUtility.AddControllerToGameObject<MentorVolumeItemUIController>(p2);
 		mentorVolumeItemUIController.Init(mentorVolumeItemUIController);
 		mentorVolumeItemUIController.EventOnUIItemNeedFill = OnItemNeedFill;
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		MentorVolumeItemUIController mentorVolumeItemUIController = _1 as MentorVolumeItemUIController;
+		MentorVolumeItemUIController mentorVolumeItemUIController = p1 as MentorVolumeItemUIController;
 		if (mentorVolumeItemUIController == null || m_allMentorItems == null || mentorVolumeItemUIController.ItemIndex >= m_allMentorItems.Count)
 		{
 			return;
@@ -147,67 +147,67 @@ public class MentorVolumeUIController : UIControllerBase
 		}
 	}
 
-	private int ComparisonMentorItem(SouShenFengYaoLuInfo _1, SouShenFengYaoLuInfo _1)
+	private int ComparisonMentorItem(SouShenFengYaoLuInfo p1, SouShenFengYaoLuInfo p2)
 	{
-		if (!_1.UnlockInGallery || !_1.UnlockInGallery)
+		if (!p1.UnlockInGallery || !p2.UnlockInGallery)
 		{
-			if (!_1.UnlockInGallery)
+			if (!p1.UnlockInGallery)
 			{
 				return 1;
 			}
 			return -1;
 		}
-		if (!_1.UnlockHeadImg || !_1.UnlockHeadImg)
+		if (!p1.UnlockHeadImg || !p2.UnlockHeadImg)
 		{
-			if (!_1.UnlockHeadImg)
+			if (!p1.UnlockHeadImg)
 			{
 				return 1;
 			}
 			return -1;
 		}
-		if (!_1.UnlockName || !_1.UnlockName)
+		if (!p1.UnlockName || !p2.UnlockName)
 		{
-			if (!_1.UnlockName)
+			if (!p1.UnlockName)
 			{
 				return 1;
 			}
 			return -1;
 		}
-		if (!_1.UnlockAppearPlace || !_1.UnlockAppearPlace)
+		if (!p1.UnlockAppearPlace || !p2.UnlockAppearPlace)
 		{
-			if (!_1.UnlockAppearPlace)
+			if (!p1.UnlockAppearPlace)
 			{
 				return 1;
 			}
 			return -1;
 		}
-		if (!_1.UnlockAppearTime || !_1.UnlockAppearTime)
+		if (!p1.UnlockAppearTime || !p2.UnlockAppearTime)
 		{
-			if (!_1.UnlockAppearTime)
+			if (!p1.UnlockAppearTime)
 			{
 				return 1;
 			}
 			return -1;
 		}
-		return _1.ID - _1.ID;
+		return p1.ID - p2.ID;
 	}
 
 	private void ClearShowedRedPoint()
 	{
 		foreach (KeyValuePair<int, HashSet<int>> showedItemId in m_showedItemIds)
 		{
-			GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_SouShenMentorVolume, showedItemId.Key, out var );
-			if ( != null)
+			GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_SouShenMentorVolume, showedItemId.Key, out var p);
+			if (p != null)
 			{
-				.AddRange(showedItemId.Value);
+				p.AddRange(showedItemId.Value);
 			}
 			else
 			{
-				 = showedItemId.Value.ToList();
+				p = showedItemId.Value.ToList();
 			}
-			 = .Distinct().ToList();
-			GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_SouShenMentorVolume, showedItemId.Key);
-			GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_SouShenMentorVolume, showedItemId.Key, );
+			p = p.Distinct().ToList();
+			GameStaticVar.gamePlayer._0024dAD(GameFunctionType.GameFunctionType_SouShenMentorVolume, showedItemId.Key);
+			GameStaticVar.gamePlayer._0024CAD(GameFunctionType.GameFunctionType_SouShenMentorVolume, showedItemId.Key, p);
 		}
 	}
 }

@@ -28,9 +28,9 @@ public class SoulDissolveToggle : UIControllerBase
 		m_btnCheck.AddClickListener(OnClick);
 	}
 
-	public void UpdateView(Rarity _1)
+	public void UpdateView(Rarity p1)
 	{
-		m_soulRarity = _1;
+		m_soulRarity = p1;
 		if (m_bChecked)
 		{
 			m_uiStateCtrl.SetToUIStateExtra("Select");
@@ -40,11 +40,11 @@ public class SoulDissolveToggle : UIControllerBase
 			m_uiStateCtrl.SetToUIStateExtra("Unselect");
 		}
 		List<Rarity> list = new List<Rarity>();
-		if (_1 != Rarity.Rarity_None)
+		if (p1 != Rarity.Rarity_None)
 		{
-			list.Add(_1);
+			list.Add(p1);
 		}
-		int count = GameStaticVar.gamePlayer.GetCanDecomposeSouls(list, _1 == Rarity.Rarity_None).Count;
+		int count = GameStaticVar.gamePlayer.GetCanDecomposeSouls(list, p1 == Rarity.Rarity_None).Count;
 		m_itemCount.SetTextSafely(count);
 	}
 

@@ -41,15 +41,15 @@ public class ItemWidthUIController : MonoBehaviour
 		}
 	}
 
-	public void ExpendItem(bool _1, bool _1 = false, GameObject _1 = null, GameObject _1 = null)
+	public void ExpendItem(bool p1, bool p2 = false, GameObject p3 = null, GameObject p4 = null)
 	{
-		if (_1 != null)
+		if (p3 != null)
 		{
-			m_expendRect = _1.GetComponent<RectTransform>();
+			m_expendRect = p3.GetComponent<RectTransform>();
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
-			m_foldRect = _1.GetComponent<RectTransform>();
+			m_foldRect = p4.GetComponent<RectTransform>();
 		}
 		if (FoldSize > ExpendSize)
 		{
@@ -57,9 +57,9 @@ public class ItemWidthUIController : MonoBehaviour
 			FoldSize = ExpendSize;
 			ExpendSize = foldSize;
 		}
-		m_targetSize = (_1 ? ExpendSize : FoldSize);
-		m_startSize = (_1 ? FoldSize : ExpendSize);
-		if (_1)
+		m_targetSize = (p1 ? ExpendSize : FoldSize);
+		m_startSize = (p1 ? FoldSize : ExpendSize);
+		if (p2)
 		{
 			m_isExpending = false;
 			SetItemWidth(m_targetSize);
@@ -71,20 +71,20 @@ public class ItemWidthUIController : MonoBehaviour
 		}
 	}
 
-	private void SetItemWidth(float _1)
+	private void SetItemWidth(float p1)
 	{
-		Rect.SetWidth(_1);
+		Rect.SetWidth(p1);
 		if (LayoutElement != null)
 		{
-			LayoutElement.preferredWidth = _1;
+			LayoutElement.preferredWidth = p1;
 		}
 		if (m_expendRect != null)
 		{
-			m_expendRect.localScale = new Vector3(_1 / m_expendRect.rect.width, 1f);
+			m_expendRect.localScale = new Vector3(p1 / m_expendRect.rect.width, 1f);
 		}
 		if (m_foldRect != null)
 		{
-			m_foldRect.localScale = new Vector3(_1 / m_foldRect.rect.width, 1f);
+			m_foldRect.localScale = new Vector3(p1 / m_foldRect.rect.width, 1f);
 		}
 	}
 

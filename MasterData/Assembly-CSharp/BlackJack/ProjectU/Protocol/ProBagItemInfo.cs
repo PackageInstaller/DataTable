@@ -146,17 +146,17 @@ public sealed class ProBagItemInfo : IMessage<ProBagItemInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public ProBagItemInfo(ProBagItemInfo _1)
+	public ProBagItemInfo(ProBagItemInfo p1)
 		: this()
 	{
-		ItemType_ = _1.ItemType_;
-		ID_ = _1.ID_;
-		Count_ = _1.Count_;
-		IsLocked_ = _1.IsLocked_;
-		SoulInfo_ = ((_1.SoulInfo_ != null) ? _1.SoulInfo_.Clone() : null);
-		InstanceInfo_ = ((_1.InstanceInfo_ != null) ? _1.InstanceInfo_.Clone() : null);
-		SBSectHuanShouCrystalInfo_ = ((_1.SBSectHuanShouCrystalInfo_ != null) ? _1.SBSectHuanShouCrystalInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ItemType_ = p1.ItemType_;
+		ID_ = p1.ID_;
+		Count_ = p1.Count_;
+		IsLocked_ = p1.IsLocked_;
+		SoulInfo_ = ((p1.SoulInfo_ != null) ? p1.SoulInfo_.Clone() : null);
+		InstanceInfo_ = ((p1.InstanceInfo_ != null) ? p1.InstanceInfo_.Clone() : null);
+		SBSectHuanShouCrystalInfo_ = ((p1.SBSectHuanShouCrystalInfo_ != null) ? p1.SBSectHuanShouCrystalInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ProBagItemInfo : IMessage<ProBagItemInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBagItemInfo);
+		return Equals(p1 as ProBagItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBagItemInfo _1)
+	public bool Equals(ProBagItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ItemType != _1.ItemType)
+		if (ItemType != p1.ItemType)
 		{
 			return false;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Count != _1.Count)
+		if (Count != p1.Count)
 		{
 			return false;
 		}
-		if (IsLocked != _1.IsLocked)
+		if (IsLocked != p1.IsLocked)
 		{
 			return false;
 		}
-		if (!object.Equals(SoulInfo, _1.SoulInfo))
+		if (!object.Equals(SoulInfo, p1.SoulInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(InstanceInfo, _1.InstanceInfo))
+		if (!object.Equals(InstanceInfo, p1.InstanceInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(SBSectHuanShouCrystalInfo, _1.SBSectHuanShouCrystalInfo))
+		if (!object.Equals(SBSectHuanShouCrystalInfo, p1.SBSectHuanShouCrystalInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,46 +259,46 @@ public sealed class ProBagItemInfo : IMessage<ProBagItemInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ItemType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ItemType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ItemType);
 		}
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Count != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Count);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Count);
 		}
 		if (IsLocked)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsLocked);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsLocked);
 		}
 		if (SoulInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(SoulInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(SoulInfo);
 		}
 		if (InstanceInfo_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(InstanceInfo);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(InstanceInfo);
 		}
 		if (SBSectHuanShouCrystalInfo_ != null)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteMessage(SBSectHuanShouCrystalInfo);
+			p1.WriteRawTag(58);
+			p1.WriteMessage(SBSectHuanShouCrystalInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,98 +342,98 @@ public sealed class ProBagItemInfo : IMessage<ProBagItemInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBagItemInfo _1)
+	public void MergeFrom(ProBagItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ItemType != 0)
+		if (p1.ItemType != 0)
 		{
-			ItemType = _1.ItemType;
+			ItemType = p1.ItemType;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Count != 0)
+		if (p1.Count != 0)
 		{
-			Count = _1.Count;
+			Count = p1.Count;
 		}
-		if (_1.IsLocked)
+		if (p1.IsLocked)
 		{
-			IsLocked = _1.IsLocked;
+			IsLocked = p1.IsLocked;
 		}
-		if (_1.SoulInfo_ != null)
+		if (p1.SoulInfo_ != null)
 		{
 			if (SoulInfo_ == null)
 			{
 				SoulInfo_ = new ProSoulItemInfo();
 			}
-			SoulInfo.MergeFrom(_1.SoulInfo);
+			SoulInfo.MergeFrom(p1.SoulInfo);
 		}
-		if (_1.InstanceInfo_ != null)
+		if (p1.InstanceInfo_ != null)
 		{
 			if (InstanceInfo_ == null)
 			{
 				InstanceInfo_ = new ProInstanceBagItemInfo();
 			}
-			InstanceInfo.MergeFrom(_1.InstanceInfo);
+			InstanceInfo.MergeFrom(p1.InstanceInfo);
 		}
-		if (_1.SBSectHuanShouCrystalInfo_ != null)
+		if (p1.SBSectHuanShouCrystalInfo_ != null)
 		{
 			if (SBSectHuanShouCrystalInfo_ == null)
 			{
 				SBSectHuanShouCrystalInfo_ = new ProSBSectHuanShouCrystalItemInfo();
 			}
-			SBSectHuanShouCrystalInfo.MergeFrom(_1.SBSectHuanShouCrystalInfo);
+			SBSectHuanShouCrystalInfo.MergeFrom(p1.SBSectHuanShouCrystalInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ItemType = _1.ReadInt32();
+				ItemType = p1.ReadInt32();
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Count = _1.ReadInt32();
+				Count = p1.ReadInt32();
 				break;
 			case 32u:
-				IsLocked = _1.ReadBool();
+				IsLocked = p1.ReadBool();
 				break;
 			case 42u:
 				if (SoulInfo_ == null)
 				{
 					SoulInfo_ = new ProSoulItemInfo();
 				}
-				_1.ReadMessage(SoulInfo_);
+				p1.ReadMessage(SoulInfo_);
 				break;
 			case 50u:
 				if (InstanceInfo_ == null)
 				{
 					InstanceInfo_ = new ProInstanceBagItemInfo();
 				}
-				_1.ReadMessage(InstanceInfo_);
+				p1.ReadMessage(InstanceInfo_);
 				break;
 			case 58u:
 				if (SBSectHuanShouCrystalInfo_ == null)
 				{
 					SBSectHuanShouCrystalInfo_ = new ProSBSectHuanShouCrystalItemInfo();
 				}
-				_1.ReadMessage(SBSectHuanShouCrystalInfo_);
+				p1.ReadMessage(SBSectHuanShouCrystalInfo_);
 				break;
 			}
 		}

@@ -9,9 +9,9 @@ public class WishJewelryClaimGiftItemsNetTask : NetWorkTaskBase
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public WishJewelryClaimGiftItemsNetTask(ulong _1)
+	public WishJewelryClaimGiftItemsNetTask(ulong p1)
 	{
-		m_instanceId = _1;
+		m_instanceId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,10 +31,10 @@ public class WishJewelryClaimGiftItemsNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSelectWishJewelryClaimGiftItemsAck -= OnAck;
 	}
 
-	private void OnAck(int _1, List<BagItem> _1)
+	private void OnAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Rewards = _1;
+		Result = p1;
+		Rewards = p2;
 		OnTransactionComplete();
 	}
 }

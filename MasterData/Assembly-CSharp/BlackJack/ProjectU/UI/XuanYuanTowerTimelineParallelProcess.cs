@@ -11,15 +11,15 @@ public class XuanYuanTowerTimelineParallelProcess
 
 	public Action m_onEnd;
 
-	public void AddChild(XuanYuanTowerTimelineProcessInfoBase _1)
+	public void AddChild(XuanYuanTowerTimelineProcessInfoBase p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			if (m_childList == null)
 			{
 				m_childList = new List<XuanYuanTowerTimelineProcessInfoBase>();
 			}
-			m_childList.Add(_1);
+			m_childList.Add(p1);
 		}
 	}
 

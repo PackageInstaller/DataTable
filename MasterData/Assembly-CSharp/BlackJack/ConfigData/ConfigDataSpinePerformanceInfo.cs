@@ -112,15 +112,15 @@ public sealed class ConfigDataSpinePerformanceInfo : IMessage<ConfigDataSpinePer
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSpinePerformanceInfo(ConfigDataSpinePerformanceInfo _1)
+	public ConfigDataSpinePerformanceInfo(ConfigDataSpinePerformanceInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		Word_ = _1.Word_;
-		Animation_ = _1.Animation_;
-		Voice_ = _1.Voice_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		Word_ = p1.Word_;
+		Animation_ = p1.Animation_;
+		Voice_ = p1.Voice_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ConfigDataSpinePerformanceInfo : IMessage<ConfigDataSpinePer
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSpinePerformanceInfo);
+		return Equals(p1 as ConfigDataSpinePerformanceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSpinePerformanceInfo _1)
+	public bool Equals(ConfigDataSpinePerformanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (Word != _1.Word)
+		if (Word != p1.Word)
 		{
 			return false;
 		}
-		if (Animation != _1.Animation)
+		if (Animation != p1.Animation)
 		{
 			return false;
 		}
-		if (Voice != _1.Voice)
+		if (Voice != p1.Voice)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ConfigDataSpinePerformanceInfo : IMessage<ConfigDataSpinePer
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (Word.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Word);
+			p1.WriteRawTag(34);
+			p1.WriteString(Word);
 		}
 		if (Animation.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Animation);
+			p1.WriteRawTag(42);
+			p1.WriteString(Animation);
 		}
 		if (Voice.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Voice);
+			p1.WriteRawTag(50);
+			p1.WriteString(Voice);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ConfigDataSpinePerformanceInfo : IMessage<ConfigDataSpinePer
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSpinePerformanceInfo _1)
+	public void MergeFrom(ConfigDataSpinePerformanceInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			if (_1.Word.Length != 0)
+			if (p1.Word.Length != 0)
 			{
-				Word = _1.Word;
+				Word = p1.Word;
 			}
-			if (_1.Animation.Length != 0)
+			if (p1.Animation.Length != 0)
 			{
-				Animation = _1.Animation;
+				Animation = p1.Animation;
 			}
-			if (_1.Voice.Length != 0)
+			if (p1.Voice.Length != 0)
 			{
-				Voice = _1.Voice;
+				Voice = p1.Voice;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				Word = string.Intern(_1.ReadString());
+				Word = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				Animation = string.Intern(_1.ReadString());
+				Animation = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				Voice = string.Intern(_1.ReadString());
+				Voice = string.Intern(p1.ReadString());
 				break;
 			}
 		}

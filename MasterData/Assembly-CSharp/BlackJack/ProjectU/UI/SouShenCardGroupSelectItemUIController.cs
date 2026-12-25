@@ -59,21 +59,21 @@ public class SouShenCardGroupSelectItemUIController : ScrollItemBaseUIController
 		m_nameTxt.interactable = false;
 	}
 
-	public void UpdateView(SouShenCardGroupInfo _1)
+	public void UpdateView(SouShenCardGroupInfo p1)
 	{
-		GroupId = _1.GroupId;
-		m_nameTxt.text = SouShenCardGroupEditUtil.GetGroupName(_1);
-		int groupCardCount = SouShenCardGroupEditUtil.GetGroupCardCount(_1);
+		GroupId = p1.GroupId;
+		m_nameTxt.text = SouShenCardGroupEditUtil.GetGroupName(p1);
+		int groupCardCount = SouShenCardGroupEditUtil.GetGroupCardCount(p1);
 		string text = "<color=#FF1818FF>{0}/{1}</color>";
 		string text2 = "<color=#6B4129FF>{0}/{1}</color>";
 		string format = ((groupCardCount >= ConfigDataSouShenConstInfo.ConstValue.CardGroupCardNum) ? text2 : text);
 		m_numTxt.text = string.Format(format, groupCardCount, ConfigDataSouShenConstInfo.ConstValue.CardGroupCardNum);
-		m_refinerCtrl.SetToUIStateExtra((_1.MonsterRefinerId > 0) ? "Normal" : "Empty");
-		if (_1.MonsterRefinerId > 0)
+		m_refinerCtrl.SetToUIStateExtra((p1.MonsterRefinerId > 0) ? "Normal" : "Empty");
+		if (p1.MonsterRefinerId > 0)
 		{
-			m_refineSkillCtrl.UpdateView(_1.MonsterRefinerId);
+			m_refineSkillCtrl.UpdateView(p1.MonsterRefinerId);
 		}
-		m_previewCtrl.UpdateView(_1);
+		m_previewCtrl.UpdateView(p1);
 	}
 
 	private void OnEditBtnClick()
@@ -84,12 +84,12 @@ public class SouShenCardGroupSelectItemUIController : ScrollItemBaseUIController
 		}
 	}
 
-	private void OnChangeGroupName(string _1)
+	private void OnChangeGroupName(string p1)
 	{
-		SouShenCardGroupEditUtil.SendRenameReq(GroupId, _1, delegate
+		SouShenCardGroupEditUtil.SendRenameReq(GroupId, p1, (bool flag) =>
 		{
-			SouShenCardGroupInfo souShenCardGroupInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024aEe(GroupId) : null);
-			m_nameTxt.text = SouShenCardGroupEditUtil.GetGroupName(souShenCardGroupInfo);
+			SouShenCardGroupInfo p2 = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024IFe(GroupId) : null);
+			m_nameTxt.text = SouShenCardGroupEditUtil.GetGroupName(p2);
 		});
 	}
 }

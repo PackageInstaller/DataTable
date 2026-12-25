@@ -14,21 +14,21 @@ internal sealed class TaiWuXiShuaiHandbookDisplayItem
 
 	public TaiWuXiShuaiHandbookKey Key { get; private set; }
 
-	public TaiWuXiShuaiHandbookDisplayItem(TaiWuXiShuaiHandbookKey _1)
+	public TaiWuXiShuaiHandbookDisplayItem(TaiWuXiShuaiHandbookKey p1)
 	{
-		Key = _1;
+		Key = p1;
 	}
 
-	public TaiWuXiShuaiHandbookDisplayItem(TaiWuXiShuaiHandbookKey _1, TaiWuXiShuaiHandbookInfo _1)
-		: this(_1)
+	public TaiWuXiShuaiHandbookDisplayItem(TaiWuXiShuaiHandbookKey p1, TaiWuXiShuaiHandbookInfo p2)
+		: this(p1)
 	{
-		SetRuntimeHandbookInfo(_1, _1: true);
+		SetRuntimeHandbookInfo(p2, p2: true);
 	}
 
-	public TaiWuXiShuaiHandbookDisplayItem(TaiWuXiShuaiHandbookKey _1, TaiWuXiShuaiHandbookInfo _1, bool _1)
-		: this(_1)
+	public TaiWuXiShuaiHandbookDisplayItem(TaiWuXiShuaiHandbookKey p1, TaiWuXiShuaiHandbookInfo p2, bool p3)
+		: this(p1)
 	{
-		SetRuntimeHandbookInfo(_1, _1);
+		SetRuntimeHandbookInfo(p2, p3);
 	}
 
 	public int GetGrade()
@@ -144,35 +144,35 @@ internal sealed class TaiWuXiShuaiHandbookDisplayItem
 		return string.Empty;
 	}
 
-	public bool TryGetRuntimeHandbookInfo(int _1, out TaiWuXiShuaiHandbookInfo _1)
+	public bool TryGetRuntimeHandbookInfo(int p1, out TaiWuXiShuaiHandbookInfo p2)
 	{
 		if (m_runtimeHandbookInfoResolved)
 		{
-			_1 = m_runtimeHandbookInfo;
+			p2 = m_runtimeHandbookInfo;
 			return m_hasRuntimeHandbookInfo;
 		}
-		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024afe(_1);
+		TaiWuXiShuaiEntryInfo taiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024Ige(p1);
 		if (taiWuXiShuaiEntryInfo?.HandbookInfos != null)
 		{
 			foreach (TaiWuXiShuaiHandbookInfo handbookInfo in taiWuXiShuaiEntryInfo.HandbookInfos)
 			{
 				if (TaiWuXiShuaiHandbookKey.FromHandbookInfo(handbookInfo).Equals(Key))
 				{
-					SetRuntimeHandbookInfo(handbookInfo, _1: true);
-					_1 = m_runtimeHandbookInfo;
+					SetRuntimeHandbookInfo(handbookInfo, p2: true);
+					p2 = m_runtimeHandbookInfo;
 					return true;
 				}
 			}
 		}
-		SetRuntimeHandbookInfo(default, _1: false);
-		_1 = default;
+		SetRuntimeHandbookInfo(default, p2: false);
+		p2 = default;
 		return false;
 	}
 
-	private void SetRuntimeHandbookInfo(TaiWuXiShuaiHandbookInfo _1, bool _1)
+	private void SetRuntimeHandbookInfo(TaiWuXiShuaiHandbookInfo p1, bool p2)
 	{
 		m_runtimeHandbookInfoResolved = true;
-		m_hasRuntimeHandbookInfo = _1;
-		m_runtimeHandbookInfo = _1;
+		m_hasRuntimeHandbookInfo = p2;
+		m_runtimeHandbookInfo = p1;
 	}
 }

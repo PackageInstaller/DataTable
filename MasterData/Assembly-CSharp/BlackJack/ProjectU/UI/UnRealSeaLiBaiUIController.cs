@@ -80,7 +80,7 @@ public class UnRealSeaLiBaiUIController : UIControllerBase
 		m_currencyCtrl.InitCurrencyInfo(ShowCurrencyType.Energy);
 		if (GameStaticVar.gamePlayer != null)
 		{
-			GameStaticVar.gamePlayer._0024lod(PlayerContext_OnEnergyChange);
+			GameStaticVar.gamePlayer._0024npd(PlayerContext_OnEnergyChange);
 		}
 	}
 
@@ -89,122 +89,122 @@ public class UnRealSeaLiBaiUIController : UIControllerBase
 		base.Clear();
 		if (GameStaticVar.gamePlayer != null)
 		{
-			GameStaticVar.gamePlayer._0024Lod(PlayerContext_OnEnergyChange);
+			GameStaticVar.gamePlayer._0024Npd(PlayerContext_OnEnergyChange);
 		}
 	}
 
-	private void PlayerContext_OnEnergyChange(int _1, int _1)
+	private void PlayerContext_OnEnergyChange(int p1, int p2)
 	{
 		m_currencyCtrl.UpdatePlayerResource();
 	}
 
-	public UIProcess GetShowUIProcess(bool _1)
+	public UIProcess GetShowUIProcess(bool p1)
 	{
-		m_dingchangShiStateCtrl.SetActiveSafely(_1: false);
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Show", _1: false, _1));
+		m_dingchangShiStateCtrl.SetActiveSafely(p2: false);
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Show", p3: false, p1));
 	}
 
-	public UIProcess GetCloseUIProcess(bool _1 = false)
+	public UIProcess GetCloseUIProcess(bool p1 = false)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close", _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close", p1));
 	}
 
-	public UIProcess GetDingchangShiUIProcess(bool _1, bool _1, bool _1 = false)
+	public UIProcess GetDingchangShiUIProcess(bool p1, bool p2, bool p3 = false)
 	{
-		string text = (_1 ? "Show" : "Show1");
-		string text2 = (_1 ? "Close" : "Close1");
-		if (!_1 && !m_dingchangShiStateCtrl.CheckCurrentUIState(text))
+		string text = (p2 ? "Show" : "Show1");
+		string text2 = (p2 ? "Close" : "Close1");
+		if (!p1 && !m_dingchangShiStateCtrl.CheckCurrentUIState(text))
 		{
 			return null;
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_dingchangShiStateCtrl, _1 ? text : text2, _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_dingchangShiStateCtrl, p1 ? text : text2, p3));
 	}
 
-	public void UpdatePanel(bool _1, int _1, List<ConfigDataUnrealSeaInfo> _1)
+	public void UpdatePanel(bool p1, int p2, List<ConfigDataUnrealSeaInfo> p3)
 	{
-		m_settingId = _1;
-		for (int i = 0; i < _1.Count; i++)
+		m_settingId = p2;
+		for (int i = 0; i < p3.Count; i++)
 		{
-			ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = _1.get_Item(i);
-			UnRealSeaLiBaiLevelItemUIController unRealSeaLiBaiLevelItemUIController = m_levelItemPool.Refresh(i, out var _2);
-			if (_2)
+			ConfigDataUnrealSeaInfo p4 = p3.get_Item(i);
+			UnRealSeaLiBaiLevelItemUIController unRealSeaLiBaiLevelItemUIController = m_levelItemPool.Refresh(i, out var p5);
+			if (p5)
 			{
 				unRealSeaLiBaiLevelItemUIController.OnLevelItemClick = OnLevelItemClick;
 			}
-			unRealSeaLiBaiLevelItemUIController.UpdateLevel(_1, configDataUnrealSeaInfo);
+			unRealSeaLiBaiLevelItemUIController.UpdateLevel(p2, p4);
 		}
-		m_levelItemPool.DeactiveFrom(_1.Count);
+		m_levelItemPool.DeactiveFrom(p3.Count);
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_settingId);
 		m_shopRedPoint.SetActiveSafely(UnRealSeaLiBaiUITask.HaveStoreRedPoint(configDataUnrealSeaSetting.ActivityID));
 		m_currencyCtrl.UpdatePlayerResource();
 	}
 
-	public void UpdateSelectLevel(ConfigDataUnrealSeaInfo _1, bool _1 = true)
+	public void UpdateSelectLevel(ConfigDataUnrealSeaInfo p1, bool p2 = true)
 	{
 		List<UnRealSeaLiBaiLevelItemUIController> list = m_levelItemPool.GetList();
-		int num = 0;
-		for (int num2 = list.Count - 1; num2 >= 0; num2--)
+		int p3 = 0;
+		for (int num = list.Count - 1; num >= 0; num--)
 		{
-			UnRealSeaLiBaiLevelItemUIController unRealSeaLiBaiLevelItemUIController = list.get_Item(num2);
-			if (unRealSeaLiBaiLevelItemUIController.SeaInfoCnf == _1)
+			UnRealSeaLiBaiLevelItemUIController unRealSeaLiBaiLevelItemUIController = list.get_Item(num);
+			if (unRealSeaLiBaiLevelItemUIController.SeaInfoCnf == p1)
 			{
-				num = num2;
+				p3 = num;
 				SelectLevelItem(unRealSeaLiBaiLevelItemUIController);
 				break;
 			}
 		}
-		if (_1)
+		if (p2)
 		{
-			m_levelScroll.ResetScrollNormalizedPosition(num, _1: false);
+			m_levelScroll.ResetScrollNormalizedPosition(p3, p3: false);
 		}
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_settingId);
-		bool flag = GameStaticVar.gamePlayer._0024PzD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _) && !GameStaticVar.gamePlayer._0024OzD(_1.ID);
+		bool flag = GameStaticVar.gamePlayer._0024Rae(configDataUnrealSeaSetting.ActivityID, p1.ID, out var _) && !GameStaticVar.gamePlayer._0024Qae(p1.ID);
 		m_energeGroup.SetActiveSafely(flag);
 		if (flag)
 		{
-			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.BattleSectionId);
+			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(p1.BattleSectionId);
 			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ((configDataUnrealSeaBattleSectionInfo == null) ? null : ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel));
 			m_energeTxt.SetTextSafely((configDataUnrealSeaLevelInfo != null) ? configDataUnrealSeaLevelInfo.FirstEnergySuccess.ToString() : "0");
 		}
 	}
 
-	public void UpdateDingChangShi(ConfigDataUnrealSeaInfo _1)
+	public void UpdateDingChangShi(ConfigDataUnrealSeaInfo p1)
 	{
-		string[] array = _1.Scenario.Split('|');
-		m_dingChangShiTxtList.get_Item(0).SetActiveSafely(_1: true);
-		m_dingChangShiTxtList.get_Item(0).SetTextSafely(_1.Name);
+		string[] array = p1.Scenario.Split('|');
+		m_dingChangShiTxtList.get_Item(0).SetActiveSafely(p2: true);
+		m_dingChangShiTxtList.get_Item(0).SetTextSafely(p1.Name);
 		for (int i = 1; i < m_dingChangShiTxtList.Count; i++)
 		{
 			bool flag = i - 1 < array.Length;
-			string text = (flag ? array[i - 1] : string.Empty);
+			string p2 = (flag ? array[i - 1] : string.Empty);
 			if (null != m_dingChangShiTxtList.get_Item(i))
 			{
 				m_dingChangShiTxtList.get_Item(i).transform.parent.SetActiveSafely(flag);
 			}
-			m_dingChangShiTxtList.get_Item(i).SetTextSafely(text);
+			m_dingChangShiTxtList.get_Item(i).SetTextSafely(p2);
 		}
 	}
 
-	private void OnLevelItemClick(UnRealSeaLiBaiLevelItemUIController _1)
+	private void OnLevelItemClick(UnRealSeaLiBaiLevelItemUIController p1)
 	{
 		if (OnLevelClick != null)
 		{
-			OnLevelClick(_1.SeaInfoCnf);
+			OnLevelClick(p1.SeaInfoCnf);
 		}
 	}
 
-	private void SelectLevelItem(UnRealSeaLiBaiLevelItemUIController _1)
+	private void SelectLevelItem(UnRealSeaLiBaiLevelItemUIController p1)
 	{
-		if (!(m_selectedLevelItem == _1))
+		if (!(m_selectedLevelItem == p1))
 		{
-			if (m_selectedLevelItem != _1 && null != m_selectedLevelItem)
+			if (m_selectedLevelItem != p1 && null != m_selectedLevelItem)
 			{
-				m_selectedLevelItem.SetSelected(_1: false);
+				m_selectedLevelItem.SetSelected(p1: false);
 			}
-			m_selectedLevelItem = _1;
+			m_selectedLevelItem = p1;
 			if (null != m_selectedLevelItem)
 			{
-				m_selectedLevelItem.SetSelected(_1: true);
+				m_selectedLevelItem.SetSelected(p1: true);
 			}
 		}
 	}

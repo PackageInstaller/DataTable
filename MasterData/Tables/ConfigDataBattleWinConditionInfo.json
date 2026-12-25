@@ -23207,6 +23207,420 @@
     "Param1": 1
   },
   {
+    "ID": 275001011,
+    "WinConditionType": "BattleWinConditionType_Turn",
+    "Param1": 99
+  },
+  {
+    "ID": 275001021,
+    "WinConditionType": "BattleWinConditionType_TeamActorCountLessEqual",
+    "Param1": 1,
+    "Param2": 5,
+    "Param4": [
+      0
+    ]
+  },
+  {
+    "ID": 275001031,
+    "WinConditionType": "BattleWinConditionType_Turn",
+    "Param1": 3
+  },
+  {
+    "ID": 275001041,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 104
+  },
+  {
+    "ID": 275002011,
+    "WinConditionType": "BattleWinConditionType_Turn",
+    "Param1": 2
+  },
+  {
+    "ID": 275003011,
+    "WinConditionType": "BattleWinConditionType_SceneActionCompleteTime",
+    "Param2": 4,
+    "Param4": [
+      27500303,
+      27500304,
+      27500305,
+      27500306
+    ]
+  },
+  {
+    "ID": 275003021,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 101
+  },
+  {
+    "ID": 275003022,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 102
+  },
+  {
+    "ID": 275003023,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 103
+  },
+  {
+    "ID": 275003024,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 104
+  },
+  {
+    "ID": 275003025,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 105
+  },
+  {
+    "ID": 275003031,
+    "WinConditionType": "BattleWinConditionType_ActorReachZone",
+    "Param1": 104,
+    "Param3": [
+      {
+        "X": 8,
+        "Y": 19
+      },
+      {
+        "X": 7,
+        "Y": 20
+      },
+      {
+        "X": 9,
+        "Y": 20
+      },
+      {
+        "X": 8,
+        "Y": 21
+      }
+    ]
+  },
+  {
+    "ID": 275003041,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 104
+  },
+  {
+    "ID": 275004011,
+    "WinConditionType": "BattleWinConditionType_TeamActorReachZone",
+    "Param1": 1,
+    "Param2": 2,
+    "Param3": [
+      {
+        "X": 8,
+        "Y": 20
+      },
+      {
+        "X": 8,
+        "Y": 22
+      },
+      {
+        "X": 7,
+        "Y": 21
+      },
+      {
+        "X": 9,
+        "Y": 21
+      }
+    ]
+  },
+  {
+    "ID": 275004021,
+    "WinConditionType": "BattleWinConditionType_TeamActorCountLessEqual",
+    "Param1": 1,
+    "Param2": 1
+  },
+  {
+    "ID": 275006011,
+    "WinConditionType": "BattleWinConditionType_ActorReachZone",
+    "Param1": 499,
+    "Param3": [
+      {
+        "X": 6
+      },
+      {
+        "X": 7
+      },
+      {
+        "X": 8
+      }
+    ]
+  },
+  {
+    "ID": 275006012,
+    "WinConditionType": "BattleWinConditionType_TeamActorCountLessEqual",
+    "Param1": 1
+  },
+  {
+    "ID": 275006021,
+    "WinConditionType": "BattleWinConditionType_TeamActorCountLessEqual",
+    "Param1": 1
+  },
+  {
+    "ID": 275009011,
+    "WinConditionType": "BattleWinConditionType_TeamActorReachActor",
+    "Param1": 1,
+    "Param2": 411
+  },
+  {
+    "ID": 275009021,
+    "WinConditionType": "BattleWinConditionType_TeamActorReachActor",
+    "Param1": 2,
+    "Param2": 411
+  },
+  {
+    "ID": 275011011,
+    "WinConditionType": "BattleWinConditionType_ActorHpLessPercent",
+    "Param1": 401,
+    "Param2": 4000
+  },
+  {
+    "ID": 275014011,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 451
+  },
+  {
+    "ID": 275015011,
+    "WinConditionType": "BattleWinConditionType_ActorHpLessPercent",
+    "Param1": 401,
+    "Param2": 5000
+  },
+  {
+    "ID": 275016011,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 401
+  },
+  {
+    "ID": 275018011,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 411
+  },
+  {
+    "ID": 275019011,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 101
+  },
+  {
+    "ID": 275019021,
+    "WinConditionType": "BattleWinConditionType_Turn",
+    "Param1": 99
+  },
+  {
+    "ID": 275056011,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 401
+  },
+  {
+    "ID": 275056021,
+    "WinConditionType": "BattleWinConditionType_SceneActionCompleteTime",
+    "Param2": 1,
+    "Param4": [
+      27505608
+    ]
+  },
+  {
+    "ID": 275056031,
+    "WinConditionType": "BattleWinConditionType_TeamIDActorCountLessEqual",
+    "Param1": 41
+  },
+  {
+    "ID": 275056032,
+    "WinConditionType": "BattleWinConditionType_TeamIDActorCountLessEqual",
+    "Param1": 42
+  },
+  {
+    "ID": 275056033,
+    "WinConditionType": "BattleWinConditionType_TeamIDActorCountLessEqual",
+    "Param1": 43
+  },
+  {
+    "ID": 275062011,
+    "WinConditionType": "BattleWinConditionType_Turn",
+    "Param1": 5
+  },
+  {
+    "ID": 275062021,
+    "WinConditionType": "BattleWinConditionType_TeamActorCountLessEqual",
+    "Param1": 1,
+    "Param4": [
+      1
+    ]
+  },
+  {
+    "ID": 275076011,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 211
+  },
+  {
+    "ID": 275076021,
+    "WinConditionType": "BattleWinConditionType_SceneActionCompleteTime",
+    "Param2": 1,
+    "Param4": [
+      27507601
+    ]
+  },
+  {
+    "ID": 275077011,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 211
+  },
+  {
+    "ID": 275077021,
+    "WinConditionType": "BattleWinConditionType_SceneActionCompleteTime",
+    "Param2": 1,
+    "Param4": [
+      27507701
+    ]
+  },
+  {
+    "ID": 275078011,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 211
+  },
+  {
+    "ID": 275078021,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 212
+  },
+  {
+    "ID": 275078031,
+    "WinConditionType": "BattleWinConditionType_SceneActionCompleteTime",
+    "Param2": 2,
+    "Param4": [
+      27507801,
+      27507802
+    ]
+  },
+  {
+    "ID": 275082011,
+    "WinConditionType": "BattleWinConditionType_SceneActionCompleteTime",
+    "Param2": 2,
+    "Param4": [
+      27508201,
+      27508202,
+      27508203
+    ]
+  },
+  {
+    "ID": 275083011,
+    "WinConditionType": "BattleWinConditionType_SceneActionCompleteTime",
+    "Param2": 2,
+    "Param4": [
+      27508301,
+      27508302,
+      27508303
+    ]
+  },
+  {
+    "ID": 275084011,
+    "WinConditionType": "BattleWinConditionType_SceneActionCompleteTime",
+    "Param2": 2,
+    "Param4": [
+      27508401,
+      27508402,
+      27508403
+    ]
+  },
+  {
+    "ID": 275091011,
+    "WinConditionType": "BattleWinConditionType_SceneActionCompleteTime",
+    "Param2": 2,
+    "Param4": [
+      27509101,
+      27509102,
+      27509103,
+      27509104,
+      27509105
+    ]
+  },
+  {
+    "ID": 275092011,
+    "WinConditionType": "BattleWinConditionType_SceneActionCompleteTime",
+    "Param2": 2,
+    "Param4": [
+      27509201,
+      27509202,
+      27509203,
+      27509204,
+      27509205
+    ]
+  },
+  {
+    "ID": 275093011,
+    "WinConditionType": "BattleWinConditionType_SceneActionCompleteTime",
+    "Param2": 2,
+    "Param4": [
+      27509301,
+      27509302,
+      27509303,
+      27509304,
+      27509305
+    ]
+  },
+  {
+    "ID": 275094011,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 211
+  },
+  {
+    "ID": 275094021,
+    "WinConditionType": "BattleWinConditionType_SceneActionCompleteTime",
+    "Param2": 1,
+    "Param4": [
+      27509401
+    ]
+  },
+  {
+    "ID": 275095011,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 211
+  },
+  {
+    "ID": 275095021,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 212
+  },
+  {
+    "ID": 275095031,
+    "WinConditionType": "BattleWinConditionType_SceneActionCompleteTime",
+    "Param2": 2,
+    "Param4": [
+      27509501,
+      27509502
+    ]
+  },
+  {
+    "ID": 275096011,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 211
+  },
+  {
+    "ID": 275096021,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 212
+  },
+  {
+    "ID": 275096031,
+    "WinConditionType": "BattleWinConditionType_SceneActionCompleteTime",
+    "Param2": 2,
+    "Param4": [
+      27509601,
+      27509602
+    ]
+  },
+  {
+    "ID": 275099011,
+    "WinConditionType": "BattleWinConditionType_TeamActorCountLessEqual",
+    "Param1": 4,
+    "Param4": [
+      1
+    ]
+  },
+  {
+    "ID": 275099012,
+    "WinConditionType": "BattleWinConditionType_ActorDead",
+    "Param1": 424
+  },
+  {
     "ID": 280104011,
     "WinConditionType": "BattleWinConditionType_ActorReachZone",
     "Param1": 111,

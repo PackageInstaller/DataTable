@@ -19,24 +19,24 @@ public class GuildBattlePveGlobalInfo
 		}
 	}
 
-	public GuildBattleLevelGroupInfo _0024RIb(int _1, int _1)
+	public GuildBattleLevelGroupInfo _0024Xjb(int p1, int p2)
 	{
-		if (_1 < 0 || _1 >= 3)
+		if (p2 < 0 || p2 >= 3)
 		{
 			return null;
 		}
-		return _1 switch
+		return p1 switch
 		{
-			1 => Library1[_1], 
-			2 => Library2[_1], 
+			1 => Library1[p2], 
+			2 => Library2[p2], 
 			_ => null, 
 		};
 	}
 
-	public GuildBattleLevelGroupInfo _0024sIb(int _1, int _1)
+	public GuildBattleLevelGroupInfo _0024yjb(int p1, int p2)
 	{
 		GuildBattleLevelGroupInfo[] array = null;
-		switch (_1)
+		switch (p1)
 		{
 		case 1:
 			array = Library1;
@@ -52,7 +52,7 @@ public class GuildBattlePveGlobalInfo
 		int num = -1;
 		for (int i = 0; i < 3; i++)
 		{
-			if (array[i].LevelGroupId == _1)
+			if (array[i].LevelGroupId == p2)
 			{
 				num = i;
 				break;

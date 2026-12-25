@@ -110,17 +110,17 @@ public sealed class ConfigDataCardPoolGroupInfo : IMessage<ConfigDataCardPoolGro
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCardPoolGroupInfo(ConfigDataCardPoolGroupInfo _1)
+	public ConfigDataCardPoolGroupInfo(ConfigDataCardPoolGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CardItems_ = _1.CardItems_.Clone();
-		IsRare_ = _1.IsRare_;
-		UpCardItemIds_ = _1.UpCardItemIds_.Clone();
-		ChoicenessItemIds_ = _1.ChoicenessItemIds_.Clone();
-		FiveTimesSelect_ = _1.FiveTimesSelect_.Clone();
-		GuaranteeSPItemIds_ = _1.GuaranteeSPItemIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CardItems_ = p1.CardItems_.Clone();
+		IsRare_ = p1.IsRare_;
+		UpCardItemIds_ = p1.UpCardItemIds_.Clone();
+		ChoicenessItemIds_ = p1.ChoicenessItemIds_.Clone();
+		FiveTimesSelect_ = p1.FiveTimesSelect_.Clone();
+		GuaranteeSPItemIds_ = p1.GuaranteeSPItemIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,51 +130,51 @@ public sealed class ConfigDataCardPoolGroupInfo : IMessage<ConfigDataCardPoolGro
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCardPoolGroupInfo);
+		return Equals(p1 as ConfigDataCardPoolGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCardPoolGroupInfo _1)
+	public bool Equals(ConfigDataCardPoolGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!CardItems_.Equals(_1.CardItems_))
+		if (!CardItems_.Equals(p1.CardItems_))
 		{
 			return false;
 		}
-		if (IsRare != _1.IsRare)
+		if (IsRare != p1.IsRare)
 		{
 			return false;
 		}
-		if (!UpCardItemIds_.Equals(_1.UpCardItemIds_))
+		if (!UpCardItemIds_.Equals(p1.UpCardItemIds_))
 		{
 			return false;
 		}
-		if (!ChoicenessItemIds_.Equals(_1.ChoicenessItemIds_))
+		if (!ChoicenessItemIds_.Equals(p1.ChoicenessItemIds_))
 		{
 			return false;
 		}
-		if (!FiveTimesSelect_.Equals(_1.FiveTimesSelect_))
+		if (!FiveTimesSelect_.Equals(p1.FiveTimesSelect_))
 		{
 			return false;
 		}
-		if (!GuaranteeSPItemIds_.Equals(_1.GuaranteeSPItemIds_))
+		if (!GuaranteeSPItemIds_.Equals(p1.GuaranteeSPItemIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -208,26 +208,26 @@ public sealed class ConfigDataCardPoolGroupInfo : IMessage<ConfigDataCardPoolGro
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		CardItems_.WriteTo(_1, _repeated_CardItems_codec);
+		CardItems_.WriteTo(p1, _repeated_CardItems_codec);
 		if (IsRare)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsRare);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsRare);
 		}
-		UpCardItemIds_.WriteTo(_1, _repeated_UpCardItemIds_codec);
-		ChoicenessItemIds_.WriteTo(_1, _repeated_ChoicenessItemIds_codec);
-		FiveTimesSelect_.WriteTo(_1, _repeated_FiveTimesSelect_codec);
-		GuaranteeSPItemIds_.WriteTo(_1, _repeated_GuaranteeSPItemIds_codec);
+		UpCardItemIds_.WriteTo(p1, _repeated_UpCardItemIds_codec);
+		ChoicenessItemIds_.WriteTo(p1, _repeated_ChoicenessItemIds_codec);
+		FiveTimesSelect_.WriteTo(p1, _repeated_FiveTimesSelect_codec);
+		GuaranteeSPItemIds_.WriteTo(p1, _repeated_GuaranteeSPItemIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -256,20 +256,20 @@ public sealed class ConfigDataCardPoolGroupInfo : IMessage<ConfigDataCardPoolGro
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCardPoolGroupInfo _1)
+	public void MergeFrom(ConfigDataCardPoolGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (CardItems_ == CommonFields.DefaultInts)
 		{
 			CardItems_ = CommonFields.TempInts;
-			CardItems_.Add(_1.CardItems_);
+			CardItems_.Add(p1.CardItems_);
 			if (CardItems_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -281,16 +281,16 @@ public sealed class ConfigDataCardPoolGroupInfo : IMessage<ConfigDataCardPoolGro
 		}
 		else
 		{
-			CardItems_.Add(_1.CardItems_);
+			CardItems_.Add(p1.CardItems_);
 		}
-		if (_1.IsRare)
+		if (p1.IsRare)
 		{
-			IsRare = _1.IsRare;
+			IsRare = p1.IsRare;
 		}
 		if (UpCardItemIds_ == CommonFields.DefaultInts)
 		{
 			UpCardItemIds_ = CommonFields.TempInts;
-			UpCardItemIds_.Add(_1.UpCardItemIds_);
+			UpCardItemIds_.Add(p1.UpCardItemIds_);
 			if (UpCardItemIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -302,12 +302,12 @@ public sealed class ConfigDataCardPoolGroupInfo : IMessage<ConfigDataCardPoolGro
 		}
 		else
 		{
-			UpCardItemIds_.Add(_1.UpCardItemIds_);
+			UpCardItemIds_.Add(p1.UpCardItemIds_);
 		}
 		if (ChoicenessItemIds_ == CommonFields.DefaultInts)
 		{
 			ChoicenessItemIds_ = CommonFields.TempInts;
-			ChoicenessItemIds_.Add(_1.ChoicenessItemIds_);
+			ChoicenessItemIds_.Add(p1.ChoicenessItemIds_);
 			if (ChoicenessItemIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -319,12 +319,12 @@ public sealed class ConfigDataCardPoolGroupInfo : IMessage<ConfigDataCardPoolGro
 		}
 		else
 		{
-			ChoicenessItemIds_.Add(_1.ChoicenessItemIds_);
+			ChoicenessItemIds_.Add(p1.ChoicenessItemIds_);
 		}
 		if (FiveTimesSelect_ == CommonFields.DefaultInts)
 		{
 			FiveTimesSelect_ = CommonFields.TempInts;
-			FiveTimesSelect_.Add(_1.FiveTimesSelect_);
+			FiveTimesSelect_.Add(p1.FiveTimesSelect_);
 			if (FiveTimesSelect_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -336,12 +336,12 @@ public sealed class ConfigDataCardPoolGroupInfo : IMessage<ConfigDataCardPoolGro
 		}
 		else
 		{
-			FiveTimesSelect_.Add(_1.FiveTimesSelect_);
+			FiveTimesSelect_.Add(p1.FiveTimesSelect_);
 		}
 		if (GuaranteeSPItemIds_ == CommonFields.DefaultInts)
 		{
 			GuaranteeSPItemIds_ = CommonFields.TempInts;
-			GuaranteeSPItemIds_.Add(_1.GuaranteeSPItemIds_);
+			GuaranteeSPItemIds_.Add(p1.GuaranteeSPItemIds_);
 			if (GuaranteeSPItemIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -353,31 +353,31 @@ public sealed class ConfigDataCardPoolGroupInfo : IMessage<ConfigDataCardPoolGro
 		}
 		else
 		{
-			GuaranteeSPItemIds_.Add(_1.GuaranteeSPItemIds_);
+			GuaranteeSPItemIds_.Add(p1.GuaranteeSPItemIds_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (CardItems_ == CommonFields.DefaultInts)
 				{
 					CardItems_ = CommonFields.TempInts;
-					CardItems_.AddEntriesFrom(_1, _repeated_CardItems_codec);
+					CardItems_.AddEntriesFrom(p1, _repeated_CardItems_codec);
 					if (CardItems_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -389,18 +389,18 @@ public sealed class ConfigDataCardPoolGroupInfo : IMessage<ConfigDataCardPoolGro
 				}
 				else
 				{
-					CardItems_.AddEntriesFrom(_1, _repeated_CardItems_codec);
+					CardItems_.AddEntriesFrom(p1, _repeated_CardItems_codec);
 				}
 				break;
 			case 32u:
-				IsRare = _1.ReadBool();
+				IsRare = p1.ReadBool();
 				break;
 			case 40u:
 			case 42u:
 				if (UpCardItemIds_ == CommonFields.DefaultInts)
 				{
 					UpCardItemIds_ = CommonFields.TempInts;
-					UpCardItemIds_.AddEntriesFrom(_1, _repeated_UpCardItemIds_codec);
+					UpCardItemIds_.AddEntriesFrom(p1, _repeated_UpCardItemIds_codec);
 					if (UpCardItemIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -412,7 +412,7 @@ public sealed class ConfigDataCardPoolGroupInfo : IMessage<ConfigDataCardPoolGro
 				}
 				else
 				{
-					UpCardItemIds_.AddEntriesFrom(_1, _repeated_UpCardItemIds_codec);
+					UpCardItemIds_.AddEntriesFrom(p1, _repeated_UpCardItemIds_codec);
 				}
 				break;
 			case 48u:
@@ -420,7 +420,7 @@ public sealed class ConfigDataCardPoolGroupInfo : IMessage<ConfigDataCardPoolGro
 				if (ChoicenessItemIds_ == CommonFields.DefaultInts)
 				{
 					ChoicenessItemIds_ = CommonFields.TempInts;
-					ChoicenessItemIds_.AddEntriesFrom(_1, _repeated_ChoicenessItemIds_codec);
+					ChoicenessItemIds_.AddEntriesFrom(p1, _repeated_ChoicenessItemIds_codec);
 					if (ChoicenessItemIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -432,7 +432,7 @@ public sealed class ConfigDataCardPoolGroupInfo : IMessage<ConfigDataCardPoolGro
 				}
 				else
 				{
-					ChoicenessItemIds_.AddEntriesFrom(_1, _repeated_ChoicenessItemIds_codec);
+					ChoicenessItemIds_.AddEntriesFrom(p1, _repeated_ChoicenessItemIds_codec);
 				}
 				break;
 			case 56u:
@@ -440,7 +440,7 @@ public sealed class ConfigDataCardPoolGroupInfo : IMessage<ConfigDataCardPoolGro
 				if (FiveTimesSelect_ == CommonFields.DefaultInts)
 				{
 					FiveTimesSelect_ = CommonFields.TempInts;
-					FiveTimesSelect_.AddEntriesFrom(_1, _repeated_FiveTimesSelect_codec);
+					FiveTimesSelect_.AddEntriesFrom(p1, _repeated_FiveTimesSelect_codec);
 					if (FiveTimesSelect_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -452,7 +452,7 @@ public sealed class ConfigDataCardPoolGroupInfo : IMessage<ConfigDataCardPoolGro
 				}
 				else
 				{
-					FiveTimesSelect_.AddEntriesFrom(_1, _repeated_FiveTimesSelect_codec);
+					FiveTimesSelect_.AddEntriesFrom(p1, _repeated_FiveTimesSelect_codec);
 				}
 				break;
 			case 64u:
@@ -460,7 +460,7 @@ public sealed class ConfigDataCardPoolGroupInfo : IMessage<ConfigDataCardPoolGro
 				if (GuaranteeSPItemIds_ == CommonFields.DefaultInts)
 				{
 					GuaranteeSPItemIds_ = CommonFields.TempInts;
-					GuaranteeSPItemIds_.AddEntriesFrom(_1, _repeated_GuaranteeSPItemIds_codec);
+					GuaranteeSPItemIds_.AddEntriesFrom(p1, _repeated_GuaranteeSPItemIds_codec);
 					if (GuaranteeSPItemIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -472,7 +472,7 @@ public sealed class ConfigDataCardPoolGroupInfo : IMessage<ConfigDataCardPoolGro
 				}
 				else
 				{
-					GuaranteeSPItemIds_.AddEntriesFrom(_1, _repeated_GuaranteeSPItemIds_codec);
+					GuaranteeSPItemIds_.AddEntriesFrom(p1, _repeated_GuaranteeSPItemIds_codec);
 				}
 				break;
 			}

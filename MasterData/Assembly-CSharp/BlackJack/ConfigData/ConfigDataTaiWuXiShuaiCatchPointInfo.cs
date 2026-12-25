@@ -173,19 +173,19 @@ public sealed class ConfigDataTaiWuXiShuaiCatchPointInfo : IMessage<ConfigDataTa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTaiWuXiShuaiCatchPointInfo(ConfigDataTaiWuXiShuaiCatchPointInfo _1)
+	public ConfigDataTaiWuXiShuaiCatchPointInfo(ConfigDataTaiWuXiShuaiCatchPointInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Weight_ = _1.Weight_;
-		ColorWeights_ = _1.ColorWeights_.Clone();
-		NormalColorGroupId_ = _1.NormalColorGroupId_;
-		NormalPartGroupId_ = _1.NormalPartGroupId_;
-		TrueColorGroupId_ = _1.TrueColorGroupId_;
-		RareCricketGroupId_ = _1.RareCricketGroupId_;
-		CatchPointIcon_ = _1.CatchPointIcon_;
-		CatchPointPrefab_ = _1.CatchPointPrefab_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Weight_ = p1.Weight_;
+		ColorWeights_ = p1.ColorWeights_.Clone();
+		NormalColorGroupId_ = p1.NormalColorGroupId_;
+		NormalPartGroupId_ = p1.NormalPartGroupId_;
+		TrueColorGroupId_ = p1.TrueColorGroupId_;
+		RareCricketGroupId_ = p1.RareCricketGroupId_;
+		CatchPointIcon_ = p1.CatchPointIcon_;
+		CatchPointPrefab_ = p1.CatchPointPrefab_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -195,59 +195,59 @@ public sealed class ConfigDataTaiWuXiShuaiCatchPointInfo : IMessage<ConfigDataTa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTaiWuXiShuaiCatchPointInfo);
+		return Equals(p1 as ConfigDataTaiWuXiShuaiCatchPointInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTaiWuXiShuaiCatchPointInfo _1)
+	public bool Equals(ConfigDataTaiWuXiShuaiCatchPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		if (!ColorWeights_.Equals(_1.ColorWeights_))
+		if (!ColorWeights_.Equals(p1.ColorWeights_))
 		{
 			return false;
 		}
-		if (NormalColorGroupId != _1.NormalColorGroupId)
+		if (NormalColorGroupId != p1.NormalColorGroupId)
 		{
 			return false;
 		}
-		if (NormalPartGroupId != _1.NormalPartGroupId)
+		if (NormalPartGroupId != p1.NormalPartGroupId)
 		{
 			return false;
 		}
-		if (TrueColorGroupId != _1.TrueColorGroupId)
+		if (TrueColorGroupId != p1.TrueColorGroupId)
 		{
 			return false;
 		}
-		if (RareCricketGroupId != _1.RareCricketGroupId)
+		if (RareCricketGroupId != p1.RareCricketGroupId)
 		{
 			return false;
 		}
-		if (CatchPointIcon != _1.CatchPointIcon)
+		if (CatchPointIcon != p1.CatchPointIcon)
 		{
 			return false;
 		}
-		if (CatchPointPrefab != _1.CatchPointPrefab)
+		if (CatchPointPrefab != p1.CatchPointPrefab)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -301,52 +301,52 @@ public sealed class ConfigDataTaiWuXiShuaiCatchPointInfo : IMessage<ConfigDataTa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Weight);
 		}
-		ColorWeights_.WriteTo(_1, _repeated_ColorWeights_codec);
+		ColorWeights_.WriteTo(p1, _repeated_ColorWeights_codec);
 		if (NormalColorGroupId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(NormalColorGroupId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(NormalColorGroupId);
 		}
 		if (NormalPartGroupId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(NormalPartGroupId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(NormalPartGroupId);
 		}
 		if (TrueColorGroupId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(TrueColorGroupId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(TrueColorGroupId);
 		}
 		if (RareCricketGroupId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(RareCricketGroupId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(RareCricketGroupId);
 		}
 		if (CatchPointIcon.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(CatchPointIcon);
+			p1.WriteRawTag(74);
+			p1.WriteString(CatchPointIcon);
 		}
 		if (CatchPointPrefab.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(CatchPointPrefab);
+			p1.WriteRawTag(82);
+			p1.WriteString(CatchPointPrefab);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -395,24 +395,24 @@ public sealed class ConfigDataTaiWuXiShuaiCatchPointInfo : IMessage<ConfigDataTa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTaiWuXiShuaiCatchPointInfo _1)
+	public void MergeFrom(ConfigDataTaiWuXiShuaiCatchPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Weight != 0)
+		if (p1.Weight != 0)
 		{
-			Weight = _1.Weight;
+			Weight = p1.Weight;
 		}
 		if (ColorWeights_ == CommonFields.DefaultTaiWuXSColorInfos)
 		{
 			ColorWeights_ = CommonFields.TempTaiWuXSColorInfos;
-			ColorWeights_.Add(_1.ColorWeights_);
+			ColorWeights_.Add(p1.ColorWeights_);
 			if (ColorWeights_.Count != 0)
 			{
 				CommonFields.TempTaiWuXSColorInfos = new RepeatedField<TaiWuXSColorInfo>();
@@ -424,57 +424,57 @@ public sealed class ConfigDataTaiWuXiShuaiCatchPointInfo : IMessage<ConfigDataTa
 		}
 		else
 		{
-			ColorWeights_.Add(_1.ColorWeights_);
+			ColorWeights_.Add(p1.ColorWeights_);
 		}
-		if (_1.NormalColorGroupId != 0)
+		if (p1.NormalColorGroupId != 0)
 		{
-			NormalColorGroupId = _1.NormalColorGroupId;
+			NormalColorGroupId = p1.NormalColorGroupId;
 		}
-		if (_1.NormalPartGroupId != 0)
+		if (p1.NormalPartGroupId != 0)
 		{
-			NormalPartGroupId = _1.NormalPartGroupId;
+			NormalPartGroupId = p1.NormalPartGroupId;
 		}
-		if (_1.TrueColorGroupId != 0)
+		if (p1.TrueColorGroupId != 0)
 		{
-			TrueColorGroupId = _1.TrueColorGroupId;
+			TrueColorGroupId = p1.TrueColorGroupId;
 		}
-		if (_1.RareCricketGroupId != 0)
+		if (p1.RareCricketGroupId != 0)
 		{
-			RareCricketGroupId = _1.RareCricketGroupId;
+			RareCricketGroupId = p1.RareCricketGroupId;
 		}
-		if (_1.CatchPointIcon.Length != 0)
+		if (p1.CatchPointIcon.Length != 0)
 		{
-			CatchPointIcon = _1.CatchPointIcon;
+			CatchPointIcon = p1.CatchPointIcon;
 		}
-		if (_1.CatchPointPrefab.Length != 0)
+		if (p1.CatchPointPrefab.Length != 0)
 		{
-			CatchPointPrefab = _1.CatchPointPrefab;
+			CatchPointPrefab = p1.CatchPointPrefab;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			case 34u:
 				if (ColorWeights_ == CommonFields.DefaultTaiWuXSColorInfos)
 				{
 					ColorWeights_ = CommonFields.TempTaiWuXSColorInfos;
-					ColorWeights_.AddEntriesFrom(_1, _repeated_ColorWeights_codec);
+					ColorWeights_.AddEntriesFrom(p1, _repeated_ColorWeights_codec);
 					if (ColorWeights_.Count != 0)
 					{
 						CommonFields.TempTaiWuXSColorInfos = new RepeatedField<TaiWuXSColorInfo>();
@@ -486,26 +486,26 @@ public sealed class ConfigDataTaiWuXiShuaiCatchPointInfo : IMessage<ConfigDataTa
 				}
 				else
 				{
-					ColorWeights_.AddEntriesFrom(_1, _repeated_ColorWeights_codec);
+					ColorWeights_.AddEntriesFrom(p1, _repeated_ColorWeights_codec);
 				}
 				break;
 			case 40u:
-				NormalColorGroupId = _1.ReadInt32();
+				NormalColorGroupId = p1.ReadInt32();
 				break;
 			case 48u:
-				NormalPartGroupId = _1.ReadInt32();
+				NormalPartGroupId = p1.ReadInt32();
 				break;
 			case 56u:
-				TrueColorGroupId = _1.ReadInt32();
+				TrueColorGroupId = p1.ReadInt32();
 				break;
 			case 64u:
-				RareCricketGroupId = _1.ReadInt32();
+				RareCricketGroupId = p1.ReadInt32();
 				break;
 			case 74u:
-				CatchPointIcon = string.Intern(_1.ReadString());
+				CatchPointIcon = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				CatchPointPrefab = string.Intern(_1.ReadString());
+				CatchPointPrefab = string.Intern(p1.ReadString());
 				break;
 			}
 		}

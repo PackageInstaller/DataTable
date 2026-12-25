@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class XiyouBossBattleInfo
 {
 	[CompilerGenerated]
-	private int _0024kWA;
+	private int _0024FxA;
 
 	[CompilerGenerated]
-	private ConfigDataXiyouBossChallengeInfo _0024KWA;
+	private ConfigDataXiyouBossChallengeInfo _0024gxA;
 
 	public int Id => BossConf.ID;
 
@@ -18,12 +18,12 @@ public class XiyouBossBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kWA;
+			return _0024FxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kWA = value;
+			_0024FxA = value;
 		}
 	}
 
@@ -32,22 +32,22 @@ public class XiyouBossBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KWA;
+			return _0024gxA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024KWA = value;
+			_0024gxA = value;
 		}
 	}
 
-	public XiyouBossBattleInfo(int _1, int _1 = 0)
+	public XiyouBossBattleInfo(int p1, int p2 = 0)
 	{
-		BossConf = ConfigDataLoader.Instance.GetConfigDataXiyouBossChallengeInfo(_1);
-		DamageMax = _1;
+		BossConf = ConfigDataLoader.Instance.GetConfigDataXiyouBossChallengeInfo(p1);
+		DamageMax = p2;
 	}
 
-	public int _0024pnb()
+	public int _0024vNb()
 	{
 		return BossConf.UnlockDays;
 	}

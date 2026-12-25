@@ -6,10 +6,10 @@ public class BattleEventChangeMoralePoint : BattleEvent
 
 	public int NewValue => (int)m_params[1];
 
-	public BattleEventChangeMoralePoint(int _1, int _1)
+	public BattleEventChangeMoralePoint(int p1, int p2)
 	{
 		m_type = BattleEventType.BattleEventType_ChangeMoralePoint;
-		m_params[0] = _1;
-		m_params[1] = _1;
+		m_params[0] = p1;
+		m_params[1] = p2;
 	}
 }

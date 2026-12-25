@@ -144,15 +144,15 @@ public sealed class FlowerPoolUIController : UIControllerBase
 	[AutoBind("./Detail/LeftGroup/LineGroup/Item1", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_groupLine1;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public void UpdateView()
 	{
-		m_homeBuilding = GameStaticVar.gamePlayer._0024zAe<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
+		m_homeBuilding = GameStaticVar.gamePlayer._0024bce<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
 		UpdateLeftGroup();
 		UpdateCurNodes();
 	}
@@ -185,17 +185,17 @@ public sealed class FlowerPoolUIController : UIControllerBase
 		m_lineStateCtrls = new List<CommonUIStateController> { m_groupLine1, m_groupLine2, m_groupLine3, m_groupLine4, m_groupLine5 };
 		m_flowerDummyList = new List<GameObject> { m_fowerDummyGroup1, m_fowerDummyGroup2, m_fowerDummyGroup3, m_fowerDummyGroup4, m_fowerDummyGroup5, m_fowerDummyGroup6 };
 		m_lineDummyList = new List<GameObject> { m_lineGroup1, m_lineGroup2, m_lineGroup3, m_lineGroup4, m_lineGroup5, m_lineGroup6 };
-		m_flowerItem.SetActiveSafely(_1: false);
+		m_flowerItem.SetActiveSafely(p2: false);
 		m_explainButton.onClick.AddListener(OnExplainCb);
 	}
 
-	private void OnLeftGroupItemClick(FlowerPoolGroupItemController _1)
+	private void OnLeftGroupItemClick(FlowerPoolGroupItemController p1)
 	{
-		if (!(_1 == m_curGroupItem))
+		if (!(p1 == m_curGroupItem))
 		{
-			m_curGroupItem.SetSelect(_1: false);
-			m_curGroupItem = _1;
-			_1.SetSelect(_1: true);
+			m_curGroupItem.SetSelect(p1: false);
+			m_curGroupItem = p1;
+			p1.SetSelect(p1: true);
 			UpdateCurNodes();
 			UpdateBg(m_curGroupItem.GroupConf.ID);
 		}
@@ -221,7 +221,7 @@ public sealed class FlowerPoolUIController : UIControllerBase
 			if (num2 < m_itemPool.Count)
 			{
 				FlowerPoolGroupItemController flowerPoolGroupItemController = m_itemPool.get_Item(num2);
-				flowerPoolGroupItemController.SetActiveSafely(_1: true);
+				flowerPoolGroupItemController.SetActiveSafely(p2: true);
 				if (num == item2.Key)
 				{
 					m_curGroupItem = flowerPoolGroupItemController;
@@ -237,11 +237,11 @@ public sealed class FlowerPoolUIController : UIControllerBase
 		}
 	}
 
-	private bool IsGroupUnLock(ConfigDataFlowerPooGroupInfo _1)
+	private bool IsGroupUnLock(ConfigDataFlowerPooGroupInfo p1)
 	{
-		foreach (ConfigDataFlowerPoolNodeInfo item in _1.NodesConf)
+		foreach (ConfigDataFlowerPoolNodeInfo item in p1.NodesConf)
 		{
-			if (GameStaticVar.gamePlayer._0024aPD(item.ConditionInfos, out var _))
+			if (GameStaticVar.gamePlayer._0024cQD(item.ConditionInfos, out var _))
 			{
 				return true;
 			}
@@ -249,11 +249,11 @@ public sealed class FlowerPoolUIController : UIControllerBase
 		return false;
 	}
 
-	private void UpdateBg(int _1)
+	private void UpdateBg(int p1)
 	{
 		for (int i = 0; i < m_bgImages.Count; i++)
 		{
-			m_bgImages.get_Item(i).SetActiveSafely(_1 - 1 == i);
+			m_bgImages.get_Item(i).SetActiveSafely(p1 - 1 == i);
 		}
 	}
 
@@ -273,8 +273,8 @@ public sealed class FlowerPoolUIController : UIControllerBase
 			return;
 		}
 		SetFlowerDummyVis(-1);
-		gameObject.SetActiveSafely(_1: true);
-		gameObject2.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
+		gameObject2.SetActiveSafely(p2: true);
 		List<ConfigDataFlowerPoolNodeInfo> nodesConf = groupConf.NodesConf;
 		m_curItemList.Clear();
 		foreach (ConfigDataFlowerPoolNodeInfo item in nodesConf)
@@ -284,9 +284,9 @@ public sealed class FlowerPoolUIController : UIControllerBase
 			{
 				continue;
 			}
-			bool  = false;
-			FlowerPoolUItemIController flowerPoolUItemIController = CreateOrGetItemCtrlByUnitId(item, gameObject3, ref );
-			if ()
+			bool p = false;
+			FlowerPoolUItemIController flowerPoolUItemIController = CreateOrGetItemCtrlByUnitId(item, gameObject3, ref p);
+			if (p)
 			{
 				flowerPoolUItemIController.EventOnClick += OnItemOnClick;
 			}
@@ -299,9 +299,9 @@ public sealed class FlowerPoolUIController : UIControllerBase
 				continue;
 			}
 			string[] array = lineNames.Split('|');
-			foreach (string text in array)
+			foreach (string p2 in array)
 			{
-				GameObject gameObject4 = UIUtility.FindChildGameObject(gameObject2, text);
+				GameObject gameObject4 = UIUtility.FindChildGameObject(gameObject2, p2);
 				if (!(gameObject4 == null) || gameObject4.transform.childCount != 0)
 				{
 					GameObjectUtility.AddControllerToGameObject<FlowerPoolItemLineUIController>(gameObject4.transform.GetChild(0).gameObject).ShowView(item);
@@ -310,42 +310,42 @@ public sealed class FlowerPoolUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemOnClick(FlowerPoolUItemIController _1)
+	private void OnItemOnClick(FlowerPoolUItemIController p1)
 	{
 		if (m_curItemCtrl != null)
 		{
-			m_curItemCtrl.SetSelect(_1: false);
+			m_curItemCtrl.SetSelect(p1: false);
 		}
-		m_curItemCtrl = _1;
+		m_curItemCtrl = p1;
 		m_curItemCtrl.SetSelectIng();
-		FlowerPoolTipUITask.StartUITask(_1.NodeInfoConf.ID, null);
+		FlowerPoolTipUITask.StartUITask(p1.NodeInfoConf.ID, null);
 	}
 
-	private FlowerPoolUItemIController CreateOrGetItemCtrlByUnitId(ConfigDataFlowerPoolNodeInfo _1, GameObject _1, ref bool _1)
+	private FlowerPoolUItemIController CreateOrGetItemCtrlByUnitId(ConfigDataFlowerPoolNodeInfo p1, GameObject p2, ref bool p3)
 	{
-		_1 = false;
+		p3 = false;
 		FlowerPoolUItemIController flowerPoolUItemIController = null;
-		flowerPoolUItemIController = _1.GetComponentInChildren<FlowerPoolUItemIController>(includeInactive: true);
+		flowerPoolUItemIController = p2.GetComponentInChildren<FlowerPoolUItemIController>(includeInactive: true);
 		if (flowerPoolUItemIController != null)
 		{
 			return flowerPoolUItemIController;
 		}
-		_1 = true;
+		p3 = true;
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_flowerItem.gameObject);
 		flowerPoolUItemIController = GameObjectUtility.AddControllerToGameObject<FlowerPoolUItemIController>(gameObject);
-		gameObject.transform.SetParent(_1.transform, worldPositionStays: false);
+		gameObject.transform.SetParent(p2.transform, worldPositionStays: false);
 		gameObject.transform.localPosition = Vector3.zero;
 		return flowerPoolUItemIController;
 	}
 
-	private void SetFlowerDummyVis(int _1)
+	private void SetFlowerDummyVis(int p1)
 	{
 		for (int i = 0; i < m_flowerDummyList.Count; i++)
 		{
-			GameObject gameObject = m_flowerDummyList.get_Item(i);
-			GameObject gameObject2 = m_lineDummyList.get_Item(i);
-			gameObject.SetActiveSafely(i == _1);
-			gameObject2.SetActiveSafely(i == _1);
+			GameObject p2 = m_flowerDummyList.get_Item(i);
+			GameObject p3 = m_lineDummyList.get_Item(i);
+			p2.SetActiveSafely(i == p1);
+			p3.SetActiveSafely(i == p1);
 		}
 	}
 

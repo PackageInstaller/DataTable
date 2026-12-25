@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleGmProcessException : Exception
 {
-	public BattleGmProcessException(string _1)
-		: base(_1)
+	public BattleGmProcessException(string p1)
+		: base(p1)
 	{
 	}
 }

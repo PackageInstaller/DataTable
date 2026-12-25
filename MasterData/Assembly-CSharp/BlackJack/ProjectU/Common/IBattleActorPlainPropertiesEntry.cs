@@ -5,39 +5,39 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorPlainPropertiesEntry
 {
-	Fix64 _0024KHC();
+	Fix64 _0024GIC();
 
-	Fix64 _0024lHC();
+	Fix64 _0024hIC();
 
-	Fix64 _0024LHC();
+	Fix64 _0024HIC();
 
-	Fix64 _0024mHC();
+	Fix64 _0024iIC();
 
-	Fix64 _0024MHC();
+	Fix64 _0024IIC();
 
-	Fix64 _0024nHC();
+	Fix64 _0024jIC();
 
-	Fix64 _0024NHC();
+	Fix64 _0024JIC();
 
-	Fix64 _0024oHC();
+	Fix64 _0024kIC();
 
-	Fix64 _0024OHC();
+	Fix64 _0024KIC();
 
-	Fix64 _0024pHC();
+	Fix64 _0024lIC();
 
-	Fix64 _0024PHC();
+	Fix64 _0024LIC();
 
-	Fix64 _0024qHC();
+	Fix64 _0024mIC();
 
-	Fix64 _0024QHC();
+	Fix64 _0024MIC();
 
-	Fix64 _0024rHC();
+	Fix64 _0024nIC();
 
-	int _0024RHC();
+	int _0024NIC();
 
-	int _0024sHC();
+	int _0024oIC();
 
-	int _0024SHC();
+	int _0024OIC();
 
-	Fix64 _0024tHC(PropertiesId _1);
+	Fix64 _0024pIC(PropertiesId p1);
 }

@@ -46,9 +46,9 @@ public class UnityNode : AbstractNode
 
 	private Camera camera;
 
-	public UnityNode(GameObject _1)
+	public UnityNode(GameObject p1)
 	{
-		gameObject = _1;
+		gameObject = p1;
 		this.camera = Camera.main;
 		Camera[] allCameras = Camera.allCameras;
 		foreach (Camera camera in allCameras)
@@ -80,9 +80,9 @@ public class UnityNode : AbstractNode
 		return list;
 	}
 
-	public override object getAttr(string _1)
+	public override object getAttr(string p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			"name" => (object)gameObject.name, 
 			"type" => GuessObjectTypeFromComponentNames(components), 
@@ -183,9 +183,9 @@ public class UnityNode : AbstractNode
 		};
 	}
 
-	private string GuessObjectTypeFromComponentNames(List<string> _1)
+	private string GuessObjectTypeFromComponentNames(List<string> p1)
 	{
-		List<string> list = new List<string>(_1);
+		List<string> list = new List<string>(p1);
 		list.Reverse();
 		foreach (string item in list)
 		{
@@ -197,21 +197,21 @@ public class UnityNode : AbstractNode
 		return DefaultTypeName;
 	}
 
-	private bool GameObjectVisible(Renderer _1, List<string> _1)
+	private bool GameObjectVisible(Renderer p1, List<string> p2)
 	{
 		if (gameObject.activeInHierarchy)
 		{
-			bool flag = _1.Contains("Light");
-			bool flag2 = _1.Contains("ParticleSystem") && _1.Contains("ParticleSystemRenderer");
+			bool flag = p2.Contains("Light");
+			bool flag2 = p2.Contains("ParticleSystem") && p2.Contains("ParticleSystemRenderer");
 			if (flag | flag2)
 			{
 				return false;
 			}
-			if (!_1)
+			if (!p1)
 			{
 				return true;
 			}
-			return _1.isVisible;
+			return p1.isVisible;
 		}
 		return false;
 	}
@@ -226,7 +226,7 @@ public class UnityNode : AbstractNode
 		return LayerMask.LayerToName(gameObject.layer);
 	}
 
-	private bool GameObjectClickable(List<string> _1)
+	private bool GameObjectClickable(List<string> p1)
 	{
 		Button component = gameObject.GetComponent<Button>();
 		if (!component)
@@ -293,60 +293,60 @@ public class UnityNode : AbstractNode
 		};
 	}
 
-	private Rect GameObjectRect(Renderer _1, RectTransform _1)
+	private Rect GameObjectRect(Renderer p1, RectTransform p2)
 	{
 		Rect result = new Rect(0f, 0f, 0f, 0f);
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			return RendererToScreenSpace(camera, _1);
+			return RendererToScreenSpace(camera, p1);
 		}
-		if ((bool)_1)
+		if ((bool)p2)
 		{
-			return RectTransformToScreenSpace(_1);
+			return RectTransformToScreenSpace(p2);
 		}
 		return result;
 	}
 
-	private float[] GameObjectPosInScreen(Vector3 _1, Renderer _1, RectTransform _1, Rect _1)
+	private float[] GameObjectPosInScreen(Vector3 p1, Renderer p2, RectTransform p3, Rect p4)
 	{
 		float[] array = new float[2];
-		if ((bool)_1)
+		if ((bool)p2)
 		{
-			array[0] = _1.x / (float)Screen.width;
-			array[1] = _1.y / (float)Screen.height;
+			array[0] = p1.x / (float)Screen.width;
+			array[1] = p1.y / (float)Screen.height;
 		}
-		else if ((bool)_1)
+		else if ((bool)p3)
 		{
 			Canvas rootCanvas = GetRootCanvas(gameObject);
 			switch ((rootCanvas != null) ? rootCanvas.renderMode : RenderMode.ScreenSpaceOverlay)
 			{
 			case RenderMode.ScreenSpaceCamera:
 			{
-				Vector2 vector2 = RectTransformUtility.WorldToScreenPoint(rootCanvas.worldCamera, _1.transform.position);
-				vector2.Set(vector2.x - _1.rect.width * rootCanvas.scaleFactor * (_1.pivot.x - 0.5f), (float)Screen.height - (vector2.y - _1.rect.height * rootCanvas.scaleFactor * (_1.pivot.y - 0.5f)));
+				Vector2 vector2 = RectTransformUtility.WorldToScreenPoint(rootCanvas.worldCamera, p3.transform.position);
+				vector2.Set(vector2.x - p3.rect.width * rootCanvas.scaleFactor * (p3.pivot.x - 0.5f), (float)Screen.height - (vector2.y - p3.rect.height * rootCanvas.scaleFactor * (p3.pivot.y - 0.5f)));
 				array[0] = vector2.x / (float)Screen.width;
 				array[1] = vector2.y / (float)Screen.height;
 				break;
 			}
 			case RenderMode.WorldSpace:
 			{
-				Vector2 vector = RectTransformUtility.WorldToScreenPoint(rootCanvas.worldCamera, _1.transform.position);
+				Vector2 vector = RectTransformUtility.WorldToScreenPoint(rootCanvas.worldCamera, p3.transform.position);
 				array[0] = vector.x / (float)Screen.width;
 				array[1] = ((float)Screen.height - vector.y) / (float)Screen.height;
 				break;
 			}
 			default:
-				array[0] = _1.center.x / (float)Screen.width;
-				array[1] = _1.center.y / (float)Screen.height;
+				array[0] = p4.center.x / (float)Screen.width;
+				array[1] = p4.center.y / (float)Screen.height;
 				break;
 			}
 		}
 		return array;
 	}
 
-	private Canvas GetRootCanvas(GameObject _1)
+	private Canvas GetRootCanvas(GameObject p1)
 	{
-		Canvas componentInParent = _1.GetComponentInParent<Canvas>();
+		Canvas componentInParent = p1.GetComponentInParent<Canvas>();
 		if ((bool)componentInParent && componentInParent.isRootCanvas)
 		{
 			return componentInParent;
@@ -358,17 +358,17 @@ public class UnityNode : AbstractNode
 		return null;
 	}
 
-	private float[] GameObjectSizeInScreen(Rect _1, RectTransform _1)
+	private float[] GameObjectSizeInScreen(Rect p1, RectTransform p2)
 	{
 		float[] array = new float[2];
-		if ((bool)_1)
+		if ((bool)p2)
 		{
 			Canvas rootCanvas = GetRootCanvas(gameObject);
 			switch ((rootCanvas != null) ? rootCanvas.renderMode : RenderMode.ScreenSpaceOverlay)
 			{
 			case RenderMode.ScreenSpaceCamera:
 			{
-				Rect rect2 = RectTransformUtility.PixelAdjustRect(_1, rootCanvas);
+				Rect rect2 = RectTransformUtility.PixelAdjustRect(p2, rootCanvas);
 				return new float[2]
 				{
 					rect2.width * rootCanvas.scaleFactor / (float)Screen.width,
@@ -377,7 +377,7 @@ public class UnityNode : AbstractNode
 			}
 			case RenderMode.WorldSpace:
 			{
-				Rect rect = _1.rect;
+				Rect rect = p2.rect;
 				RectTransform component = rootCanvas.GetComponent<RectTransform>();
 				return new float[2]
 				{
@@ -388,19 +388,19 @@ public class UnityNode : AbstractNode
 			default:
 				return new float[2]
 				{
-					_1.width / (float)Screen.width,
-					_1.height / (float)Screen.height
+					p1.width / (float)Screen.width,
+					p1.height / (float)Screen.height
 				};
 			}
 		}
 		return new float[2]
 		{
-			_1.width / (float)Screen.width,
-			_1.height / (float)Screen.height
+			p1.width / (float)Screen.width,
+			p1.height / (float)Screen.height
 		};
 	}
 
-	private float[] GameObjectAnchorInScreen(Renderer _1, Rect _1, Vector3 _1)
+	private float[] GameObjectAnchorInScreen(Renderer p1, Rect p2, Vector3 p3)
 	{
 		float[] array = new float[2] { 0.5f, 0.5f };
 		if ((bool)rectTransform)
@@ -410,14 +410,14 @@ public class UnityNode : AbstractNode
 			array[1] = 1f - pivot.get_Item(1);
 			return array;
 		}
-		if (!_1)
+		if (!p1)
 		{
 			return array;
 		}
 		float[] array2 = new float[2]
 		{
-			(_1.x - _1.xMin) / _1.width,
-			(_1.y - _1.yMin) / _1.height
+			(p3.x - p2.xMin) / p2.width,
+			(p3.y - p2.yMin) / p2.height
 		};
 		if (double.IsNaN(array2[0]) || double.IsNaN(array2[1]))
 		{
@@ -459,31 +459,31 @@ public class UnityNode : AbstractNode
 		return null;
 	}
 
-	protected static Vector2 WorldToGUIPoint(Camera _1, Vector3 _1)
+	protected static Vector2 WorldToGUIPoint(Camera p1, Vector3 p2)
 	{
 		Vector2 result = Vector2.zero;
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.WorldToScreenPoint(_1);
+			result = p1.WorldToScreenPoint(p2);
 			result.y = (float)Screen.height - result.y;
 		}
 		return result;
 	}
 
-	protected static Rect RendererToScreenSpace(Camera _1, Renderer _1)
+	protected static Rect RendererToScreenSpace(Camera p1, Renderer p2)
 	{
-		Vector3 center = _1.bounds.center;
-		Vector3 extents = _1.bounds.extents;
+		Vector3 center = p2.bounds.center;
+		Vector3 extents = p2.bounds.extents;
 		Vector2[] array = new Vector2[8]
 		{
-			WorldToGUIPoint(_1, new Vector3(center.x - extents.x, center.y - extents.y, center.z - extents.z)),
-			WorldToGUIPoint(_1, new Vector3(center.x + extents.x, center.y - extents.y, center.z - extents.z)),
-			WorldToGUIPoint(_1, new Vector3(center.x - extents.x, center.y - extents.y, center.z + extents.z)),
-			WorldToGUIPoint(_1, new Vector3(center.x + extents.x, center.y - extents.y, center.z + extents.z)),
-			WorldToGUIPoint(_1, new Vector3(center.x - extents.x, center.y + extents.y, center.z - extents.z)),
-			WorldToGUIPoint(_1, new Vector3(center.x + extents.x, center.y + extents.y, center.z - extents.z)),
-			WorldToGUIPoint(_1, new Vector3(center.x - extents.x, center.y + extents.y, center.z + extents.z)),
-			WorldToGUIPoint(_1, new Vector3(center.x + extents.x, center.y + extents.y, center.z + extents.z))
+			WorldToGUIPoint(p1, new Vector3(center.x - extents.x, center.y - extents.y, center.z - extents.z)),
+			WorldToGUIPoint(p1, new Vector3(center.x + extents.x, center.y - extents.y, center.z - extents.z)),
+			WorldToGUIPoint(p1, new Vector3(center.x - extents.x, center.y - extents.y, center.z + extents.z)),
+			WorldToGUIPoint(p1, new Vector3(center.x + extents.x, center.y - extents.y, center.z + extents.z)),
+			WorldToGUIPoint(p1, new Vector3(center.x - extents.x, center.y + extents.y, center.z - extents.z)),
+			WorldToGUIPoint(p1, new Vector3(center.x + extents.x, center.y + extents.y, center.z - extents.z)),
+			WorldToGUIPoint(p1, new Vector3(center.x - extents.x, center.y + extents.y, center.z + extents.z)),
+			WorldToGUIPoint(p1, new Vector3(center.x + extents.x, center.y + extents.y, center.z + extents.z))
 		};
 		Vector2 lhs = array[0];
 		Vector2 lhs2 = array[0];
@@ -496,23 +496,23 @@ public class UnityNode : AbstractNode
 		return new Rect(lhs.x, lhs.y, lhs2.x - lhs.x, lhs2.y - lhs.y);
 	}
 
-	protected static Rect RectTransformToScreenSpace(RectTransform _1)
+	protected static Rect RectTransformToScreenSpace(RectTransform p1)
 	{
-		Vector2 vector = Vector2.Scale(_1.rect.size, _1.lossyScale);
-		Rect result = new Rect(_1.position.x, (float)Screen.height - _1.position.y, vector.x, vector.y);
-		result.x -= _1.pivot.x * vector.x;
-		result.y -= (1f - _1.pivot.y) * vector.y;
+		Vector2 vector = Vector2.Scale(p1.rect.size, p1.lossyScale);
+		Rect result = new Rect(p1.position.x, (float)Screen.height - p1.position.y, vector.x, vector.y);
+		result.x -= p1.pivot.x * vector.x;
+		result.y -= (1f - p1.pivot.y) * vector.y;
 		return result;
 	}
 
-	public static bool SetText(GameObject _1, string _1)
+	public static bool SetText(GameObject p1, string p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			InputField component = _1.GetComponent<InputField>();
+			InputField component = p1.GetComponent<InputField>();
 			if (component != null)
 			{
-				component.text = _1;
+				component.text = p2;
 				return true;
 			}
 		}

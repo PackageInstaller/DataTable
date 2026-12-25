@@ -229,23 +229,23 @@ public sealed class ConfigDataInnerForceArcaneSkillInfo : IMessage<ConfigDataInn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataInnerForceArcaneSkillInfo(ConfigDataInnerForceArcaneSkillInfo _1)
+	public ConfigDataInnerForceArcaneSkillInfo(ConfigDataInnerForceArcaneSkillInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SkillId_ = _1.SkillId_;
-		CharacterId_ = _1.CharacterId_;
-		IsActive_ = _1.IsActive_;
-		Skill1_ = _1.Skill1_;
-		IsActive1_ = _1.IsActive1_;
-		NeedProperties1_ = _1.NeedProperties1_.Clone();
-		NeedInnerForcePoint1_ = _1.NeedInnerForcePoint1_;
-		SkillMaterials1_ = _1.SkillMaterials1_.Clone();
-		Skill2_ = _1.Skill2_;
-		IsActive2_ = _1.IsActive2_;
-		NeedProperties2_ = _1.NeedProperties2_.Clone();
-		SkillMaterials2_ = _1.SkillMaterials2_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SkillId_ = p1.SkillId_;
+		CharacterId_ = p1.CharacterId_;
+		IsActive_ = p1.IsActive_;
+		Skill1_ = p1.Skill1_;
+		IsActive1_ = p1.IsActive1_;
+		NeedProperties1_ = p1.NeedProperties1_.Clone();
+		NeedInnerForcePoint1_ = p1.NeedInnerForcePoint1_;
+		SkillMaterials1_ = p1.SkillMaterials1_.Clone();
+		Skill2_ = p1.Skill2_;
+		IsActive2_ = p1.IsActive2_;
+		NeedProperties2_ = p1.NeedProperties2_.Clone();
+		SkillMaterials2_ = p1.SkillMaterials2_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -255,75 +255,75 @@ public sealed class ConfigDataInnerForceArcaneSkillInfo : IMessage<ConfigDataInn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataInnerForceArcaneSkillInfo);
+		return Equals(p1 as ConfigDataInnerForceArcaneSkillInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataInnerForceArcaneSkillInfo _1)
+	public bool Equals(ConfigDataInnerForceArcaneSkillInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SkillId != _1.SkillId)
+		if (SkillId != p1.SkillId)
 		{
 			return false;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (IsActive != _1.IsActive)
+		if (IsActive != p1.IsActive)
 		{
 			return false;
 		}
-		if (Skill1 != _1.Skill1)
+		if (Skill1 != p1.Skill1)
 		{
 			return false;
 		}
-		if (IsActive1 != _1.IsActive1)
+		if (IsActive1 != p1.IsActive1)
 		{
 			return false;
 		}
-		if (!NeedProperties1_.Equals(_1.NeedProperties1_))
+		if (!NeedProperties1_.Equals(p1.NeedProperties1_))
 		{
 			return false;
 		}
-		if (NeedInnerForcePoint1 != _1.NeedInnerForcePoint1)
+		if (NeedInnerForcePoint1 != p1.NeedInnerForcePoint1)
 		{
 			return false;
 		}
-		if (!SkillMaterials1_.Equals(_1.SkillMaterials1_))
+		if (!SkillMaterials1_.Equals(p1.SkillMaterials1_))
 		{
 			return false;
 		}
-		if (Skill2 != _1.Skill2)
+		if (Skill2 != p1.Skill2)
 		{
 			return false;
 		}
-		if (IsActive2 != _1.IsActive2)
+		if (IsActive2 != p1.IsActive2)
 		{
 			return false;
 		}
-		if (!NeedProperties2_.Equals(_1.NeedProperties2_))
+		if (!NeedProperties2_.Equals(p1.NeedProperties2_))
 		{
 			return false;
 		}
-		if (!SkillMaterials2_.Equals(_1.SkillMaterials2_))
+		if (!SkillMaterials2_.Equals(p1.SkillMaterials2_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -384,60 +384,60 @@ public sealed class ConfigDataInnerForceArcaneSkillInfo : IMessage<ConfigDataInn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SkillId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SkillId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SkillId);
 		}
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CharacterId);
 		}
 		if (IsActive)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsActive);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsActive);
 		}
 		if (Skill1 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Skill1);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Skill1);
 		}
 		if (IsActive1)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsActive1);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsActive1);
 		}
-		NeedProperties1_.WriteTo(_1, _repeated_NeedProperties1_codec);
+		NeedProperties1_.WriteTo(p1, _repeated_NeedProperties1_codec);
 		if (NeedInnerForcePoint1 != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(NeedInnerForcePoint1);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(NeedInnerForcePoint1);
 		}
-		SkillMaterials1_.WriteTo(_1, _repeated_SkillMaterials1_codec);
+		SkillMaterials1_.WriteTo(p1, _repeated_SkillMaterials1_codec);
 		if (Skill2 != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(Skill2);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(Skill2);
 		}
 		if (IsActive2)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteBool(IsActive2);
+			p1.WriteRawTag(96);
+			p1.WriteBool(IsActive2);
 		}
-		NeedProperties2_.WriteTo(_1, _repeated_NeedProperties2_codec);
-		SkillMaterials2_.WriteTo(_1, _repeated_SkillMaterials2_codec);
+		NeedProperties2_.WriteTo(p1, _repeated_NeedProperties2_codec);
+		SkillMaterials2_.WriteTo(p1, _repeated_SkillMaterials2_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -493,40 +493,40 @@ public sealed class ConfigDataInnerForceArcaneSkillInfo : IMessage<ConfigDataInn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataInnerForceArcaneSkillInfo _1)
+	public void MergeFrom(ConfigDataInnerForceArcaneSkillInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SkillId != 0)
+		if (p1.SkillId != 0)
 		{
-			SkillId = _1.SkillId;
+			SkillId = p1.SkillId;
 		}
-		if (_1.CharacterId != 0)
+		if (p1.CharacterId != 0)
 		{
-			CharacterId = _1.CharacterId;
+			CharacterId = p1.CharacterId;
 		}
-		if (_1.IsActive)
+		if (p1.IsActive)
 		{
-			IsActive = _1.IsActive;
+			IsActive = p1.IsActive;
 		}
-		if (_1.Skill1 != 0)
+		if (p1.Skill1 != 0)
 		{
-			Skill1 = _1.Skill1;
+			Skill1 = p1.Skill1;
 		}
-		if (_1.IsActive1)
+		if (p1.IsActive1)
 		{
-			IsActive1 = _1.IsActive1;
+			IsActive1 = p1.IsActive1;
 		}
 		if (NeedProperties1_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			NeedProperties1_ = CommonFields.TempCommonPropertyInfos;
-			NeedProperties1_.Add(_1.NeedProperties1_);
+			NeedProperties1_.Add(p1.NeedProperties1_);
 			if (NeedProperties1_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -538,16 +538,16 @@ public sealed class ConfigDataInnerForceArcaneSkillInfo : IMessage<ConfigDataInn
 		}
 		else
 		{
-			NeedProperties1_.Add(_1.NeedProperties1_);
+			NeedProperties1_.Add(p1.NeedProperties1_);
 		}
-		if (_1.NeedInnerForcePoint1 != 0)
+		if (p1.NeedInnerForcePoint1 != 0)
 		{
-			NeedInnerForcePoint1 = _1.NeedInnerForcePoint1;
+			NeedInnerForcePoint1 = p1.NeedInnerForcePoint1;
 		}
 		if (SkillMaterials1_ == CommonFields.DefaultItemInfos)
 		{
 			SkillMaterials1_ = CommonFields.TempItemInfos;
-			SkillMaterials1_.Add(_1.SkillMaterials1_);
+			SkillMaterials1_.Add(p1.SkillMaterials1_);
 			if (SkillMaterials1_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -559,20 +559,20 @@ public sealed class ConfigDataInnerForceArcaneSkillInfo : IMessage<ConfigDataInn
 		}
 		else
 		{
-			SkillMaterials1_.Add(_1.SkillMaterials1_);
+			SkillMaterials1_.Add(p1.SkillMaterials1_);
 		}
-		if (_1.Skill2 != 0)
+		if (p1.Skill2 != 0)
 		{
-			Skill2 = _1.Skill2;
+			Skill2 = p1.Skill2;
 		}
-		if (_1.IsActive2)
+		if (p1.IsActive2)
 		{
-			IsActive2 = _1.IsActive2;
+			IsActive2 = p1.IsActive2;
 		}
 		if (NeedProperties2_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			NeedProperties2_ = CommonFields.TempCommonPropertyInfos;
-			NeedProperties2_.Add(_1.NeedProperties2_);
+			NeedProperties2_.Add(p1.NeedProperties2_);
 			if (NeedProperties2_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -584,12 +584,12 @@ public sealed class ConfigDataInnerForceArcaneSkillInfo : IMessage<ConfigDataInn
 		}
 		else
 		{
-			NeedProperties2_.Add(_1.NeedProperties2_);
+			NeedProperties2_.Add(p1.NeedProperties2_);
 		}
 		if (SkillMaterials2_ == CommonFields.DefaultItemInfos)
 		{
 			SkillMaterials2_ = CommonFields.TempItemInfos;
-			SkillMaterials2_.Add(_1.SkillMaterials2_);
+			SkillMaterials2_.Add(p1.SkillMaterials2_);
 			if (SkillMaterials2_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -601,45 +601,45 @@ public sealed class ConfigDataInnerForceArcaneSkillInfo : IMessage<ConfigDataInn
 		}
 		else
 		{
-			SkillMaterials2_.Add(_1.SkillMaterials2_);
+			SkillMaterials2_.Add(p1.SkillMaterials2_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SkillId = _1.ReadInt32();
+				SkillId = p1.ReadInt32();
 				break;
 			case 32u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 40u:
-				IsActive = _1.ReadBool();
+				IsActive = p1.ReadBool();
 				break;
 			case 48u:
-				Skill1 = _1.ReadInt32();
+				Skill1 = p1.ReadInt32();
 				break;
 			case 56u:
-				IsActive1 = _1.ReadBool();
+				IsActive1 = p1.ReadBool();
 				break;
 			case 66u:
 				if (NeedProperties1_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					NeedProperties1_ = CommonFields.TempCommonPropertyInfos;
-					NeedProperties1_.AddEntriesFrom(_1, _repeated_NeedProperties1_codec);
+					NeedProperties1_.AddEntriesFrom(p1, _repeated_NeedProperties1_codec);
 					if (NeedProperties1_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -651,17 +651,17 @@ public sealed class ConfigDataInnerForceArcaneSkillInfo : IMessage<ConfigDataInn
 				}
 				else
 				{
-					NeedProperties1_.AddEntriesFrom(_1, _repeated_NeedProperties1_codec);
+					NeedProperties1_.AddEntriesFrom(p1, _repeated_NeedProperties1_codec);
 				}
 				break;
 			case 72u:
-				NeedInnerForcePoint1 = _1.ReadInt32();
+				NeedInnerForcePoint1 = p1.ReadInt32();
 				break;
 			case 82u:
 				if (SkillMaterials1_ == CommonFields.DefaultItemInfos)
 				{
 					SkillMaterials1_ = CommonFields.TempItemInfos;
-					SkillMaterials1_.AddEntriesFrom(_1, _repeated_SkillMaterials1_codec);
+					SkillMaterials1_.AddEntriesFrom(p1, _repeated_SkillMaterials1_codec);
 					if (SkillMaterials1_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -673,20 +673,20 @@ public sealed class ConfigDataInnerForceArcaneSkillInfo : IMessage<ConfigDataInn
 				}
 				else
 				{
-					SkillMaterials1_.AddEntriesFrom(_1, _repeated_SkillMaterials1_codec);
+					SkillMaterials1_.AddEntriesFrom(p1, _repeated_SkillMaterials1_codec);
 				}
 				break;
 			case 88u:
-				Skill2 = _1.ReadInt32();
+				Skill2 = p1.ReadInt32();
 				break;
 			case 96u:
-				IsActive2 = _1.ReadBool();
+				IsActive2 = p1.ReadBool();
 				break;
 			case 106u:
 				if (NeedProperties2_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					NeedProperties2_ = CommonFields.TempCommonPropertyInfos;
-					NeedProperties2_.AddEntriesFrom(_1, _repeated_NeedProperties2_codec);
+					NeedProperties2_.AddEntriesFrom(p1, _repeated_NeedProperties2_codec);
 					if (NeedProperties2_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -698,14 +698,14 @@ public sealed class ConfigDataInnerForceArcaneSkillInfo : IMessage<ConfigDataInn
 				}
 				else
 				{
-					NeedProperties2_.AddEntriesFrom(_1, _repeated_NeedProperties2_codec);
+					NeedProperties2_.AddEntriesFrom(p1, _repeated_NeedProperties2_codec);
 				}
 				break;
 			case 114u:
 				if (SkillMaterials2_ == CommonFields.DefaultItemInfos)
 				{
 					SkillMaterials2_ = CommonFields.TempItemInfos;
-					SkillMaterials2_.AddEntriesFrom(_1, _repeated_SkillMaterials2_codec);
+					SkillMaterials2_.AddEntriesFrom(p1, _repeated_SkillMaterials2_codec);
 					if (SkillMaterials2_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -717,7 +717,7 @@ public sealed class ConfigDataInnerForceArcaneSkillInfo : IMessage<ConfigDataInn
 				}
 				else
 				{
-					SkillMaterials2_.AddEntriesFrom(_1, _repeated_SkillMaterials2_codec);
+					SkillMaterials2_.AddEntriesFrom(p1, _repeated_SkillMaterials2_codec);
 				}
 				break;
 			}

@@ -5,35 +5,35 @@ namespace BlackJack.ProjectU.Common;
 
 public class SwordLevelMercenaryStaticActorPool : StaticActorPoolBase
 {
-	public SwordLevelMercenaryStaticActorPool(int _1, int _1)
+	public SwordLevelMercenaryStaticActorPool(int p1, int p2)
 	{
-		ConfigDataSwordCompetitionBattleInfo configDataSwordCompetitionBattleInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionBattleInfo(_1);
+		ConfigDataSwordCompetitionBattleInfo configDataSwordCompetitionBattleInfo = ConfigDataLoader.Instance.GetConfigDataSwordCompetitionBattleInfo(p2);
 		if (configDataSwordCompetitionBattleInfo == null)
 		{
 			return;
 		}
 		if (configDataSwordCompetitionBattleInfo.YongLevelInc > 0)
 		{
-			_1 += configDataSwordCompetitionBattleInfo.YongLevelInc;
+			p1 += configDataSwordCompetitionBattleInfo.YongLevelInc;
 		}
-		if (_1 > ConfigDataCharacterLevelInfo.CharLevelMax)
+		if (p1 > ConfigDataCharacterLevelInfo.CharLevelMax)
 		{
-			_1 = ConfigDataCharacterLevelInfo.CharLevelMax;
+			p1 = ConfigDataCharacterLevelInfo.CharLevelMax;
 		}
 		foreach (int yongId in configDataSwordCompetitionBattleInfo.YongIds)
 		{
-			IStaticActor staticActor = StaticActor.Builder._0024OoB(yongId, _1, StaticActorSourceFromType.Mercenary);
+			IStaticActor staticActor = StaticActor.Builder._0024xOB(yongId, p1, StaticActorSourceFromType.Mercenary);
 			if (staticActor != null)
 			{
-				_0024eRb(staticActor);
+				_0024Lsb(staticActor);
 				continue;
 			}
-			DebugUtility._0024rdb("SwordLevelMercenaryStaticActorPool BuildCustomNpcInfo fail charId:{0}", yongId);
+			DebugUtility._0024WDb("SwordLevelMercenaryStaticActorPool BuildCustomNpcInfo fail charId:{0}", yongId);
 		}
 	}
 
-	public override bool _0024pPd(StaticActorPoolType _1)
+	public override bool _0024rQd(StaticActorPoolType p1)
 	{
-		return _1 == StaticActorPoolType.StaticActorPoolType_SwordCompetitionMercenary;
+		return p1 == StaticActorPoolType.StaticActorPoolType_SwordCompetitionMercenary;
 	}
 }

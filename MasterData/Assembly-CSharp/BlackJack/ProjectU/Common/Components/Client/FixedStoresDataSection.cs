@@ -6,15 +6,15 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class FixedStoresDataSection : FixedStoresDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		FixedStoresDataSectionNtf fixedStoresDataSectionNtf = _1 as FixedStoresDataSectionNtf;
-		_0024Kcb((ushort)fixedStoresDataSectionNtf.Version, (ushort)fixedStoresDataSectionNtf.Version);
-		foreach (ProFixedStoreInfo fixedStore2 in fixedStoresDataSectionNtf.FixedStores)
+		FixedStoresDataSectionNtf fixedStoresDataSectionNtf = p1 as FixedStoresDataSectionNtf;
+		_0024PCb((ushort)fixedStoresDataSectionNtf.Version, (ushort)fixedStoresDataSectionNtf.Version);
+		foreach (ProFixedStoreInfo fixedStore in fixedStoresDataSectionNtf.FixedStores)
 		{
-			FixedStore fixedStore = PBTransformer._0024KZb(fixedStore2);
-			_0024Kvc(fixedStore);
+			FixedStore p2 = PBTransformer._0024saB(fixedStore);
+			_0024Fwc(p2);
 		}
 	}
 }

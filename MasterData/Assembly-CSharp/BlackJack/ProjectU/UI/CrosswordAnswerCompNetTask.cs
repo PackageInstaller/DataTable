@@ -10,19 +10,19 @@ public class CrosswordAnswerCompNetTask : NetWorkTaskBase
 
 	private List<int> m_answerList;
 
-	public CrosswordAnswerCompNetTask(int _1, List<int> _1)
+	public CrosswordAnswerCompNetTask(int p1, List<int> p2)
 	{
-		m_mapId = _1;
+		m_mapId = p1;
 		List<int> list = new List<int>();
-		foreach (int item in GameStaticVar.gamePlayer._0024dPD())
+		foreach (int item in GameStaticVar.gamePlayer._0024fQD())
 		{
 			ConfigDataCrosswordAnswerInfo configDataCrosswordAnswerInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordAnswerInfo(item);
-			if (configDataCrosswordAnswerInfo != null && configDataCrosswordAnswerInfo.MapId != _1)
+			if (configDataCrosswordAnswerInfo != null && configDataCrosswordAnswerInfo.MapId != p1)
 			{
 				list.Add(item);
 			}
 		}
-		list.AddRange(_1);
+		list.AddRange(p2);
 		m_answerList = list;
 	}
 
@@ -43,9 +43,9 @@ public class CrosswordAnswerCompNetTask : NetWorkTaskBase
 		m_playerContext.EventOnCrosswordSentenceGameFinishAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

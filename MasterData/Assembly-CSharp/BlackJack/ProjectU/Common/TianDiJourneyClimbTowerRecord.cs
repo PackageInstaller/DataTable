@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiJourneyClimbTowerRecord
 {
 	[CompilerGenerated]
-	private int _0024wuA;
+	private int _0024pUA;
 
 	[CompilerGenerated]
-	private int _0024WuA;
+	private int _0024PUA;
 
 	public int TowerId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024wuA;
+			return _0024pUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wuA = value;
+			_0024pUA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class TianDiJourneyClimbTowerRecord
 		[CompilerGenerated]
 		get
 		{
-			return _0024WuA;
+			return _0024PUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WuA = value;
+			_0024PUA = value;
 		}
 	}
 }

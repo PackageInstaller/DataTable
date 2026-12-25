@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Scene;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BattlePassPurchaseUITask(string _1) : UITask(_1)
+public class BattlePassPurchaseUITask(string p1) : UITask(p1)
 {
 	private bool m_isBattlePassBuyGiftNtf;
 
@@ -69,26 +69,26 @@ public class BattlePassPurchaseUITask(string _1) : UITask(_1)
 		if (UIManager.Instance.FindUITaskWithName(TaskName) is BattlePassPurchaseUITask battlePassPurchaseUITask && battlePassPurchaseUITask.m_mainCtrl != null && battlePassPurchaseUITask.m_mainCtrl.m_heroWrap != null)
 		{
 			battlePassPurchaseUITask.m_mainCtrl.m_heroWrap.ClearCachedRes();
-			MonoSingleton<CharacterPrefabPoolManager>.Instance.CleanUnusedPool(CharResType.Spine, _1: true);
+			MonoSingleton<CharacterPrefabPoolManager>.Instance.CleanUnusedPool(CharResType.Spine, p2: true);
 		}
 	}
 
-	public static void StartUITask(UIIntent _1, int _1, Action _1 = null)
+	public static void StartUITask(UIIntent p1, int p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		uIIntentReturnable.SetParam("BattlePassId", _1);
-		uIIntentReturnable.SetParam("EventOnActionBought", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, TaskName);
+		uIIntentReturnable.SetParam("BattlePassId", p2);
+		uIIntentReturnable.SetParam("EventOnActionBought", p3);
 		if (!(UIManager.Instance.StartUITask(uIIntentReturnable) is BattlePassPurchaseUITask))
 		{
 			Debug.LogError("BattlePassPurchaseUITask.StartUITask start fail");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterEvent();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -108,10 +108,10 @@ public class BattlePassPurchaseUITask(string _1) : UITask(_1)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -164,16 +164,16 @@ public class BattlePassPurchaseUITask(string _1) : UITask(_1)
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_openedUITasks.Clear();
-			PlayUIProcess(m_mainCtrl.GetShowOrHideUIProcess(_1: true, m_battlePassInfo), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.GetShowOrHideUIProcess(p1: true, m_battlePassInfo), p2: true, (UIProcess p1, bool p2) =>
 			{
 				m_mainCtrl.PlayVoice();
 			});
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_battlePassId = uIIntentCustom.GetStructParam<int>("BattlePassId");
 			EventOnActionBought = uIIntentCustom.GetClassParam<Action>("EventOnActionBought");
@@ -186,25 +186,25 @@ public class BattlePassPurchaseUITask(string _1) : UITask(_1)
 	{
 		m_playerContext.EventOnBattlePassBuyGiftNtf += OnBattlePassBuyGiftNtf;
 		m_playerContext.EventOnGiftStoreBuyItemNtf += OnGiftStoreBuyItemNtf;
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnStart, OnUITaskStartOrResume);
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnResume, OnUITaskStartOrResume);
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskPauseOrStop);
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnStop, OnUITaskPauseOrStop);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnStart, OnUITaskStartOrResume);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnResume, OnUITaskStartOrResume);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnPause, OnUITaskPauseOrStop);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnStop, OnUITaskPauseOrStop);
 	}
 
 	private void UnRegisterEvent()
 	{
 		m_playerContext.EventOnBattlePassBuyGiftNtf -= OnBattlePassBuyGiftNtf;
 		m_playerContext.EventOnGiftStoreBuyItemNtf -= OnGiftStoreBuyItemNtf;
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStart, OnUITaskStartOrResume);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnResume, OnUITaskStartOrResume);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskPauseOrStop);
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnStop, OnUITaskPauseOrStop);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnStart, OnUITaskStartOrResume);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnResume, OnUITaskStartOrResume);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskPauseOrStop);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnStop, OnUITaskPauseOrStop);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrHideUIProcess(_1: false, m_battlePassInfo), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrHideUIProcess(p1: false, m_battlePassInfo), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -214,48 +214,48 @@ public class BattlePassPurchaseUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnBattlePassItemPurchaseButtonClick(UIControllerBase _1)
+	private void OnBattlePassItemPurchaseButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BattlePassPurchaseUITask.OnBattlePassItemPurchaseButtonClick");
-		BattlePassPurchaseItemUIController battlePassPurchaseItemUIController = _1 as BattlePassPurchaseItemUIController;
+		BattlePassPurchaseItemUIController battlePassPurchaseItemUIController = p1 as BattlePassPurchaseItemUIController;
 		if (!(battlePassPurchaseItemUIController == null) && battlePassPurchaseItemUIController.GiftConfig != null && (BattlePassUtil.HasAdvanceActivation() || m_battlePassInfo.NormalActivation == battlePassPurchaseItemUIController.GiftConfig.ID) && GameDoPay.GiftStoreBuyReq(battlePassPurchaseItemUIController.GiftConfig, 1))
 		{
 			Debug.Log("BattlePassPurchaseUITask.OnBattlePassItemPurchaseButtonClick success");
 		}
 	}
 
-	private void OnUITaskStartOrResume(string _1)
+	private void OnUITaskStartOrResume(string p1)
 	{
-		if (State == TaskState.Running && !(_1 == TaskName) && !(null == m_mainCtrl))
+		if (State == TaskState.Running && !(p1 == TaskName) && !(null == m_mainCtrl))
 		{
-			if (!m_openedUITasks.Contains(_1))
+			if (!m_openedUITasks.Contains(p1))
 			{
-				m_openedUITasks.Add(_1);
+				m_openedUITasks.Add(p1);
 			}
-			m_mainCtrl.SetSpineSwitchStop(true, false);
+			m_mainCtrl.SetSpineSwitchStop(p1: true);
 		}
 	}
 
-	private void OnUITaskPauseOrStop(string _1)
+	private void OnUITaskPauseOrStop(string p1)
 	{
-		if (State == TaskState.Running && !(_1 == TaskName) && !(null == m_mainCtrl))
+		if (State == TaskState.Running && !(p1 == TaskName) && !(null == m_mainCtrl))
 		{
-			if (m_openedUITasks.Contains(_1))
+			if (m_openedUITasks.Contains(p1))
 			{
-				m_openedUITasks.Remove(_1);
+				m_openedUITasks.Remove(p1);
 			}
 			if (m_openedUITasks.Count == 0)
 			{
-				m_mainCtrl.SetSpineSwitchStop(false, true);
+				m_mainCtrl.SetSpineSwitchStop(p1: false, p2: true);
 			}
 		}
 	}
 
-	private void OnBattlePassBuyGiftNtf(int _1, bool _1, List<BagItem> _1)
+	private void OnBattlePassBuyGiftNtf(int p1, bool p2, List<BagItem> p3)
 	{
-		if (_1 != null && _1.Count > 0)
+		if (p3 != null && p3.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(_1, _1: false, () =>
+			ShowRewardUITask.StartUITask(p3, p2: false, () =>
 			{
 				m_isBattlePassBuyGiftNtf = true;
 				OnNtfAchieve();
@@ -263,7 +263,7 @@ public class BattlePassPurchaseUITask(string _1) : UITask(_1)
 		}
 		else
 		{
-			PlayUIProcess(m_mainCtrl.GetShowActiveProcess(), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.GetShowActiveProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				m_isBattlePassBuyGiftNtf = true;
 				OnNtfAchieve();
@@ -271,7 +271,7 @@ public class BattlePassPurchaseUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnGiftStoreBuyItemNtf(string _1)
+	private void OnGiftStoreBuyItemNtf(string p1)
 	{
 		m_mainCtrl.RefreshBattlePassItem();
 		m_isGiftStoreBuyItemNtf = true;
@@ -284,9 +284,9 @@ public class BattlePassPurchaseUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.GetShowOrHideUIProcess(_1: false, m_battlePassInfo), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrHideUIProcess(p1: false, m_battlePassInfo), p2: true, (UIProcess p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				m_mainCtrl.StopVoice();
 				Pause();

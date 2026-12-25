@@ -14,12 +14,12 @@ public class GodDemonCharJoinReqNetTask : NetWorkTaskBase<GodDemonCharJoinReqNet
 
 	public int OldGodDemonId { get; private set; }
 
-	public GodDemonCharJoinReqNetTask(int _1, int _1, int _1, bool _1)
+	public GodDemonCharJoinReqNetTask(int p1, int p2, int p3, bool p4)
 	{
-		m_charId = _1;
-		m_slotCharId = _1;
-		m_slot = _1;
-		m_isAttack = _1;
+		m_charId = p1;
+		m_slotCharId = p2;
+		m_slot = p3;
+		m_isAttack = p4;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,13 +40,13 @@ public class GodDemonCharJoinReqNetTask : NetWorkTaskBase<GodDemonCharJoinReqNet
 		return GameStaticVar.playerContext.SendCharacterGodDemonCharJoinReq(m_charId, m_isAttack, m_slot, m_slotCharId);
 	}
 
-	protected void OnEquipAck(int _1, int _1, int _1, int _1, int _1)
+	protected void OnEquipAck(int p1, int p2, int p3, int p4, int p5)
 	{
-		Result = _1;
-		OldGodDemonId = _1;
-		m_charId = _1;
-		m_slot = _1;
-		m_slotCharId = _1;
+		Result = p1;
+		OldGodDemonId = p5;
+		m_charId = p2;
+		m_slot = p3;
+		m_slotCharId = p4;
 		OnTransactionComplete();
 	}
 }

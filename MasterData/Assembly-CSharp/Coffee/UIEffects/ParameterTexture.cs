@@ -25,11 +25,11 @@ public class ParameterTexture
 
 	private static List<Action> updates;
 
-	public ParameterTexture(int _1, int _1, string _1)
+	public ParameterTexture(int p1, int p2, string p3)
 	{
-		_propertyName = _1;
-		_channels = ((_1 - 1) / 4 + 1) * 4;
-		_instanceLimit = ((_1 - 1) / 2 + 1) * 2;
+		_propertyName = p3;
+		_channels = ((p1 - 1) / 4 + 1) * 4;
+		_instanceLimit = ((p2 - 1) / 2 + 1) * 2;
 		_data = new byte[_channels * _instanceLimit];
 		_stack = new Stack<int>(_instanceLimit);
 		for (int i = 1; i < _instanceLimit + 1; i++)
@@ -38,54 +38,54 @@ public class ParameterTexture
 		}
 	}
 
-	public void Register(IParameterTexture _1)
+	public void Register(IParameterTexture p1)
 	{
 		Initialize();
-		if (_1.parameterIndex <= 0 && 0 < _stack.Count)
+		if (p1.parameterIndex <= 0 && 0 < _stack.Count)
 		{
-			_1.parameterIndex = _stack.Pop();
+			p1.parameterIndex = _stack.Pop();
 		}
 	}
 
-	public void Unregister(IParameterTexture _1)
+	public void Unregister(IParameterTexture p1)
 	{
-		if (0 < _1.parameterIndex)
+		if (0 < p1.parameterIndex)
 		{
-			_stack.Push(_1.parameterIndex);
-			_1.parameterIndex = 0;
+			_stack.Push(p1.parameterIndex);
+			p1.parameterIndex = 0;
 		}
 	}
 
-	public void SetData(IParameterTexture _1, int _1, byte _1)
+	public void SetData(IParameterTexture p1, int p2, byte p3)
 	{
-		int num = (_1.parameterIndex - 1) * _channels + _1;
-		if (0 < _1.parameterIndex && _data[num] != _1)
+		int num = (p1.parameterIndex - 1) * _channels + p2;
+		if (0 < p1.parameterIndex && _data[num] != p3)
 		{
-			_data[num] = _1;
+			_data[num] = p3;
 			_needUpload = true;
 		}
 	}
 
-	public void SetData(IParameterTexture _1, int _1, float _1)
+	public void SetData(IParameterTexture p1, int p2, float p3)
 	{
-		SetData(_1, _1, (byte)(Mathf.Clamp01(_1) * 255f));
+		SetData(p1, p2, (byte)(Mathf.Clamp01(p3) * 255f));
 	}
 
-	public void RegisterMaterial(Material _1)
+	public void RegisterMaterial(Material p1)
 	{
 		if (_propertyId == 0)
 		{
 			_propertyId = Shader.PropertyToID(_propertyName);
 		}
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			_1.SetTexture(_propertyId, _texture);
+			p1.SetTexture(_propertyId, _texture);
 		}
 	}
 
-	public float GetNormalizedIndex(IParameterTexture _1)
+	public float GetNormalizedIndex(IParameterTexture p1)
 	{
-		return ((float)_1.parameterIndex - 0.5f) / (float)_instanceLimit;
+		return ((float)p1.parameterIndex - 0.5f) / (float)_instanceLimit;
 	}
 
 	private void Initialize()

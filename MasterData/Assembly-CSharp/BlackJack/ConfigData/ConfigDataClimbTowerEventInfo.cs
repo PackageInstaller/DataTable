@@ -222,7 +222,7 @@ public sealed class ConfigDataClimbTowerEventInfo : IMessage<ConfigDataClimbTowe
 		}
 	}
 
-	public string WayPointTitle => ConfigDataUtils._0024MGb(WayPointTitleStrKey);
+	public string WayPointTitle => ConfigDataUtils._0024Shb(WayPointTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string WayPointTextStrKey
@@ -237,7 +237,7 @@ public sealed class ConfigDataClimbTowerEventInfo : IMessage<ConfigDataClimbTowe
 		}
 	}
 
-	public string WayPointText => ConfigDataUtils._0024MGb(WayPointTextStrKey);
+	public string WayPointText => ConfigDataUtils._0024Shb(WayPointTextStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataClimbTowerEventInfo()
@@ -245,22 +245,22 @@ public sealed class ConfigDataClimbTowerEventInfo : IMessage<ConfigDataClimbTowe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataClimbTowerEventInfo(ConfigDataClimbTowerEventInfo _1)
+	public ConfigDataClimbTowerEventInfo(ConfigDataClimbTowerEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EventType_ = _1.EventType_;
-		EventId_ = _1.EventId_;
-		PostEventId_ = _1.PostEventId_;
-		ChooseConds_ = _1.ChooseConds_.Clone();
-		IsHideWayPoint_ = _1.IsHideWayPoint_;
-		PopIcon_ = _1.PopIcon_;
-		WayPointEffect_ = _1.WayPointEffect_;
-		WayPointIcon_ = _1.WayPointIcon_;
-		HardMysteryShow_ = _1.HardMysteryShow_;
-		WayPointTitleStrKey_ = _1.WayPointTitleStrKey_;
-		WayPointTextStrKey_ = _1.WayPointTextStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EventType_ = p1.EventType_;
+		EventId_ = p1.EventId_;
+		PostEventId_ = p1.PostEventId_;
+		ChooseConds_ = p1.ChooseConds_.Clone();
+		IsHideWayPoint_ = p1.IsHideWayPoint_;
+		PopIcon_ = p1.PopIcon_;
+		WayPointEffect_ = p1.WayPointEffect_;
+		WayPointIcon_ = p1.WayPointIcon_;
+		HardMysteryShow_ = p1.HardMysteryShow_;
+		WayPointTitleStrKey_ = p1.WayPointTitleStrKey_;
+		WayPointTextStrKey_ = p1.WayPointTextStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -270,71 +270,71 @@ public sealed class ConfigDataClimbTowerEventInfo : IMessage<ConfigDataClimbTowe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataClimbTowerEventInfo);
+		return Equals(p1 as ConfigDataClimbTowerEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataClimbTowerEventInfo _1)
+	public bool Equals(ConfigDataClimbTowerEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (EventType != _1.EventType)
+		if (EventType != p1.EventType)
 		{
 			return false;
 		}
-		if (EventId != _1.EventId)
+		if (EventId != p1.EventId)
 		{
 			return false;
 		}
-		if (PostEventId != _1.PostEventId)
+		if (PostEventId != p1.PostEventId)
 		{
 			return false;
 		}
-		if (!ChooseConds_.Equals(_1.ChooseConds_))
+		if (!ChooseConds_.Equals(p1.ChooseConds_))
 		{
 			return false;
 		}
-		if (IsHideWayPoint != _1.IsHideWayPoint)
+		if (IsHideWayPoint != p1.IsHideWayPoint)
 		{
 			return false;
 		}
-		if (PopIcon != _1.PopIcon)
+		if (PopIcon != p1.PopIcon)
 		{
 			return false;
 		}
-		if (WayPointEffect != _1.WayPointEffect)
+		if (WayPointEffect != p1.WayPointEffect)
 		{
 			return false;
 		}
-		if (WayPointIcon != _1.WayPointIcon)
+		if (WayPointIcon != p1.WayPointIcon)
 		{
 			return false;
 		}
-		if (HardMysteryShow != _1.HardMysteryShow)
+		if (HardMysteryShow != p1.HardMysteryShow)
 		{
 			return false;
 		}
-		if (WayPointTitleStrKey != _1.WayPointTitleStrKey)
+		if (WayPointTitleStrKey != p1.WayPointTitleStrKey)
 		{
 			return false;
 		}
-		if (WayPointTextStrKey != _1.WayPointTextStrKey)
+		if (WayPointTextStrKey != p1.WayPointTextStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -400,67 +400,67 @@ public sealed class ConfigDataClimbTowerEventInfo : IMessage<ConfigDataClimbTowe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (EventType != ClimbTowerEventType.ClimbTowerEventType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)EventType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)EventType);
 		}
 		if (EventId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(EventId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(EventId);
 		}
 		if (PostEventId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PostEventId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PostEventId);
 		}
-		ChooseConds_.WriteTo(_1, _repeated_ChooseConds_codec);
+		ChooseConds_.WriteTo(p1, _repeated_ChooseConds_codec);
 		if (IsHideWayPoint)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsHideWayPoint);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsHideWayPoint);
 		}
 		if (PopIcon.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(PopIcon);
+			p1.WriteRawTag(66);
+			p1.WriteString(PopIcon);
 		}
 		if (WayPointEffect != ClimbTowerEventShow.ClimbTowerEventShow_Unknow)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteEnum((int)WayPointEffect);
+			p1.WriteRawTag(72);
+			p1.WriteEnum((int)WayPointEffect);
 		}
 		if (WayPointIcon.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(WayPointIcon);
+			p1.WriteRawTag(82);
+			p1.WriteString(WayPointIcon);
 		}
 		if (HardMysteryShow != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(HardMysteryShow);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(HardMysteryShow);
 		}
 		if (WayPointTitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(WayPointTitleStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(WayPointTitleStrKey);
 		}
 		if (WayPointTextStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(WayPointTextStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(WayPointTextStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -521,32 +521,32 @@ public sealed class ConfigDataClimbTowerEventInfo : IMessage<ConfigDataClimbTowe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataClimbTowerEventInfo _1)
+	public void MergeFrom(ConfigDataClimbTowerEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.EventType != ClimbTowerEventType.ClimbTowerEventType_None)
+		if (p1.EventType != ClimbTowerEventType.ClimbTowerEventType_None)
 		{
-			EventType = _1.EventType;
+			EventType = p1.EventType;
 		}
-		if (_1.EventId != 0)
+		if (p1.EventId != 0)
 		{
-			EventId = _1.EventId;
+			EventId = p1.EventId;
 		}
-		if (_1.PostEventId != 0)
+		if (p1.PostEventId != 0)
 		{
-			PostEventId = _1.PostEventId;
+			PostEventId = p1.PostEventId;
 		}
 		if (ChooseConds_ == CommonFields.DefaultChooseCondInfos)
 		{
 			ChooseConds_ = CommonFields.TempChooseCondInfos;
-			ChooseConds_.Add(_1.ChooseConds_);
+			ChooseConds_.Add(p1.ChooseConds_);
 			if (ChooseConds_.Count != 0)
 			{
 				CommonFields.TempChooseCondInfos = new RepeatedField<ChooseCondInfo>();
@@ -558,67 +558,67 @@ public sealed class ConfigDataClimbTowerEventInfo : IMessage<ConfigDataClimbTowe
 		}
 		else
 		{
-			ChooseConds_.Add(_1.ChooseConds_);
+			ChooseConds_.Add(p1.ChooseConds_);
 		}
-		if (_1.IsHideWayPoint)
+		if (p1.IsHideWayPoint)
 		{
-			IsHideWayPoint = _1.IsHideWayPoint;
+			IsHideWayPoint = p1.IsHideWayPoint;
 		}
-		if (_1.PopIcon.Length != 0)
+		if (p1.PopIcon.Length != 0)
 		{
-			PopIcon = _1.PopIcon;
+			PopIcon = p1.PopIcon;
 		}
-		if (_1.WayPointEffect != ClimbTowerEventShow.ClimbTowerEventShow_Unknow)
+		if (p1.WayPointEffect != ClimbTowerEventShow.ClimbTowerEventShow_Unknow)
 		{
-			WayPointEffect = _1.WayPointEffect;
+			WayPointEffect = p1.WayPointEffect;
 		}
-		if (_1.WayPointIcon.Length != 0)
+		if (p1.WayPointIcon.Length != 0)
 		{
-			WayPointIcon = _1.WayPointIcon;
+			WayPointIcon = p1.WayPointIcon;
 		}
-		if (_1.HardMysteryShow != 0)
+		if (p1.HardMysteryShow != 0)
 		{
-			HardMysteryShow = _1.HardMysteryShow;
+			HardMysteryShow = p1.HardMysteryShow;
 		}
-		if (_1.WayPointTitleStrKey.Length != 0)
+		if (p1.WayPointTitleStrKey.Length != 0)
 		{
-			WayPointTitleStrKey = _1.WayPointTitleStrKey;
+			WayPointTitleStrKey = p1.WayPointTitleStrKey;
 		}
-		if (_1.WayPointTextStrKey.Length != 0)
+		if (p1.WayPointTextStrKey.Length != 0)
 		{
-			WayPointTextStrKey = _1.WayPointTextStrKey;
+			WayPointTextStrKey = p1.WayPointTextStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				EventType_ = (ClimbTowerEventType)_1.ReadEnum();
+				EventType_ = (ClimbTowerEventType)p1.ReadEnum();
 				break;
 			case 32u:
-				EventId = _1.ReadInt32();
+				EventId = p1.ReadInt32();
 				break;
 			case 40u:
-				PostEventId = _1.ReadInt32();
+				PostEventId = p1.ReadInt32();
 				break;
 			case 50u:
 				if (ChooseConds_ == CommonFields.DefaultChooseCondInfos)
 				{
 					ChooseConds_ = CommonFields.TempChooseCondInfos;
-					ChooseConds_.AddEntriesFrom(_1, _repeated_ChooseConds_codec);
+					ChooseConds_.AddEntriesFrom(p1, _repeated_ChooseConds_codec);
 					if (ChooseConds_.Count != 0)
 					{
 						CommonFields.TempChooseCondInfos = new RepeatedField<ChooseCondInfo>();
@@ -630,29 +630,29 @@ public sealed class ConfigDataClimbTowerEventInfo : IMessage<ConfigDataClimbTowe
 				}
 				else
 				{
-					ChooseConds_.AddEntriesFrom(_1, _repeated_ChooseConds_codec);
+					ChooseConds_.AddEntriesFrom(p1, _repeated_ChooseConds_codec);
 				}
 				break;
 			case 56u:
-				IsHideWayPoint = _1.ReadBool();
+				IsHideWayPoint = p1.ReadBool();
 				break;
 			case 66u:
-				PopIcon = string.Intern(_1.ReadString());
+				PopIcon = string.Intern(p1.ReadString());
 				break;
 			case 72u:
-				WayPointEffect_ = (ClimbTowerEventShow)_1.ReadEnum();
+				WayPointEffect_ = (ClimbTowerEventShow)p1.ReadEnum();
 				break;
 			case 82u:
-				WayPointIcon = string.Intern(_1.ReadString());
+				WayPointIcon = string.Intern(p1.ReadString());
 				break;
 			case 88u:
-				HardMysteryShow = _1.ReadInt32();
+				HardMysteryShow = p1.ReadInt32();
 				break;
 			case 98u:
-				WayPointTitleStrKey = string.Intern(_1.ReadString());
+				WayPointTitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				WayPointTextStrKey = string.Intern(_1.ReadString());
+				WayPointTextStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

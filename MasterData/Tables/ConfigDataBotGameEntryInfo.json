@@ -1325,6 +1325,176 @@
     "NameStrKey": "ST:244712"
   },
   {
+    "ID": 9,
+    "DisplaySeasonId": 9,
+    "StartTime": "2026/12/16 10:00:00",
+    "StartExchangeTime": "2026/12/23 10:00:00",
+    "EndTime": "2027/1/19 23:59:59",
+    "BotPointId": 591000009,
+    "InitBotPoints": 10,
+    "DemoLevelID": 27506300,
+    "BattleSceneId": 27506200,
+    "RewardBattleSceneId": 27506400,
+    "BattleRewardInfo": [
+      {
+        "Score": 50000,
+        "DropId": 351751101,
+        "Rarity": "Rarity_N"
+      },
+      {
+        "Score": 100000,
+        "DropId": 351751102,
+        "Rarity": "Rarity_N"
+      },
+      {
+        "Score": 150000,
+        "DropId": 351751103,
+        "Rarity": "Rarity_N"
+      },
+      {
+        "Score": 230000,
+        "DropId": 351751104,
+        "Rarity": "Rarity_N"
+      },
+      {
+        "Score": 320000,
+        "DropId": 351751105,
+        "Rarity": "Rarity_R"
+      },
+      {
+        "Score": 400000,
+        "DropId": 351751106,
+        "Rarity": "Rarity_R"
+      },
+      {
+        "Score": 530000,
+        "DropId": 351751107,
+        "Rarity": "Rarity_R"
+      },
+      {
+        "Score": 670000,
+        "DropId": 351751108,
+        "Rarity": "Rarity_R"
+      },
+      {
+        "Score": 800000,
+        "DropId": 351751109,
+        "Rarity": "Rarity_SR"
+      },
+      {
+        "Score": 1030000,
+        "DropId": 351751110,
+        "Rarity": "Rarity_SR"
+      },
+      {
+        "Score": 1270000,
+        "DropId": 351751111,
+        "Rarity": "Rarity_SR"
+      },
+      {
+        "Score": 1500000,
+        "DropId": 351751112,
+        "Rarity": "Rarity_SR"
+      },
+      {
+        "Score": 1830000,
+        "DropId": 351751113,
+        "Rarity": "Rarity_SSR"
+      },
+      {
+        "Score": 2170000,
+        "DropId": 351751114,
+        "Rarity": "Rarity_SSR"
+      },
+      {
+        "Score": 2500000,
+        "DropId": 351751115,
+        "Rarity": "Rarity_SSR"
+      },
+      {
+        "Score": 2900000,
+        "DropId": 351751116,
+        "Rarity": "Rarity_SSR"
+      },
+      {
+        "Score": 3300000,
+        "DropId": 351751117,
+        "Rarity": "Rarity_LLR"
+      },
+      {
+        "Score": 3700000,
+        "DropId": 351751118,
+        "Rarity": "Rarity_LLR"
+      },
+      {
+        "Score": 4100000,
+        "DropId": 351751119,
+        "Rarity": "Rarity_LLR"
+      },
+      {
+        "Score": 4500000,
+        "DropId": 351751120,
+        "Rarity": "Rarity_LLR"
+      }
+    ],
+    "MatchStageDays": 7,
+    "JoinConditions": [
+      {
+        "CondType": "ConditionType_PlayerLevel",
+        "P1": 70
+      }
+    ],
+    "AttackFomationNum": 8,
+    "JoinModes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "MissionIds": [
+      7501,
+      7502,
+      7503,
+      7504,
+      7505,
+      7506,
+      7507,
+      7508
+    ],
+    "BattleStageDays": 21,
+    "BattleMissionIds": [
+      7501,
+      7502,
+      7503,
+      7504,
+      7505,
+      7506,
+      7507,
+      7508
+    ],
+    "BotDistributeGroupId": 9,
+    "RankRewardGroupId": 9,
+    "DistributeType": 1,
+    "ESType": "EquipSeparatorType_BotGame9",
+    "BossId": 153010701,
+    "TianDiJourneyZhanJiResPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/BadgeImage_ABS/NoTag/CourseActivityIcon_WenDingDuoKui_09.png@CourseActivityIcon_WenDingDuoKui_09",
+    "TianDiJourneyFenJinResPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/BadgeImage_ABS/NoTag/CourseActivityIcon_HuiyanshikuiJi1_02.png@CourseActivityIcon_HuiyanshikuiJi1_02",
+    "BossIconPath": "Assets/GameProject/RuntimeAssets/UI/UIImage/XiaZhuImage_ABS/Kuixince_boss_09.png@Kuixince_boss_09",
+    "KillEffectId": 26,
+    "ResidentRewardInfo": [
+      7501,
+      7502,
+      7503,
+      7504
+    ],
+    "PopularityRewardMailTemplateId": 10075110,
+    "NameStrKey": "ST:244712"
+  },
+  {
     "ID": 101,
     "DisplaySeasonId": 1,
     "GameModeType": "BotGameGameModeType_OldWorld",

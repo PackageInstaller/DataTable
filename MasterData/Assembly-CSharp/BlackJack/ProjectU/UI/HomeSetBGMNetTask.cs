@@ -7,9 +7,9 @@ public class HomeSetBGMNetTask : NetWorkTaskBase
 {
 	private int m_bgmId;
 
-	public HomeSetBGMNetTask(int _1)
+	public HomeSetBGMNetTask(int p1)
 	{
-		m_bgmId = _1;
+		m_bgmId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -27,9 +27,9 @@ public class HomeSetBGMNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnSetHomeBgmSongAck(int _1)
+	protected void OnSetHomeBgmSongAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

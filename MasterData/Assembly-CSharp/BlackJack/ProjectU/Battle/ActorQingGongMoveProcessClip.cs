@@ -35,9 +35,9 @@ public class ActorQingGongMoveProcessClip : ProcessClip
 			End();
 			return;
 		}
-		Vector3 vector = destPos - battleSceneActor.transform.position;
-		vector.y = 0f;
-		battleSceneActor.UpdateActorPhysicalDir(vector);
+		Vector3 p = destPos - battleSceneActor.transform.position;
+		p.y = 0f;
+		battleSceneActor.UpdateActorPhysicalDir(p);
 		if (isInstant || isRapid)
 		{
 			battleSceneActor.transform.position = destPos;
@@ -45,13 +45,13 @@ public class ActorQingGongMoveProcessClip : ProcessClip
 			End();
 			return;
 		}
-		battleSceneActor.SetAnimatorParam("Move", _1: false);
+		battleSceneActor.SetAnimatorParam("Move", p2: false);
 		float horizontalMotionRootRatio = Vector3.Distance(battleSceneActor.transform.position, destPos);
-		float num = battleSceneActor.PlayAnimation(isLarge ? "Jump.JumpLarge" : "Jump.JumpSmall", true);
+		float p2 = battleSceneActor.PlayAnimation(isLarge ? "Jump.JumpLarge" : "Jump.JumpSmall", p2: true);
 		battleSceneActor.SetHorizontalMotionRootRatio(horizontalMotionRootRatio);
 		battleSceneActor.SetVerticalMotionRootRatio(1f);
 		battleSceneActor.SetRootMotionEnable();
-		DelayEnd(num);
+		DelayEnd(p2);
 	}
 
 	protected override void OnEndClip()

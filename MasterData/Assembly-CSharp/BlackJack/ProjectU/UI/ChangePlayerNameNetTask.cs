@@ -9,10 +9,10 @@ public class ChangePlayerNameNetTask : NetWorkTaskBase
 
 	private bool m_bSystemChanged;
 
-	public ChangePlayerNameNetTask(string _1, bool _1 = false)
+	public ChangePlayerNameNetTask(string p1, bool p2 = false)
 	{
-		m_playerNewName = _1;
-		m_bSystemChanged = _1;
+		m_playerNewName = p1;
+		m_bSystemChanged = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,9 +36,9 @@ public class ChangePlayerNameNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendPlayerNameChangeReq(m_playerNewName, m_bSystemChanged);
 	}
 
-	protected void OnPlayerNameChangeAck(int _1)
+	protected void OnPlayerNameChangeAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

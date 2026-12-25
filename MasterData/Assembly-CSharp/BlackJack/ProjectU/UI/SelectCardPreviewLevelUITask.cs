@@ -11,7 +11,7 @@ using BlackJack.UtilityTools;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SelectCardPreviewLevelUITask(string _1) : UITask("SelectCardPreviewLevelUITask")
+public class SelectCardPreviewLevelUITask(string p1) : UITask("SelectCardPreviewLevelUITask")
 {
 	private SelectCardPreviewLevelUIController m_mainCtrl;
 
@@ -52,18 +52,18 @@ public class SelectCardPreviewLevelUITask(string _1) : UITask("SelectCardPreview
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(int _1, int _1)
+	public static void StartUITask(int p1, int p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("SelectCardPreviewLevelUITask");
-		uIIntentCustom.SetParam("ParamKeyCardPoolId", _1);
-		uIIntentCustom.SetParam("ParamKeyLevelGroupId", _1);
+		uIIntentCustom.SetParam("ParamKeyCardPoolId", p1);
+		uIIntentCustom.SetParam("ParamKeyLevelGroupId", p2);
 		UIManager.Instance.StartUITask(uIIntentCustom);
 	}
 
-	public static void StartUITask(List<UTuple<int, int>> _1)
+	public static void StartUITask(List<UTuple<int, int>> p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("SelectCardPreviewLevelUITask");
-		uIIntentCustom.SetParam("0", _1);
+		uIIntentCustom.SetParam("0", p1);
 		UIManager.Instance.StartUITask(uIIntentCustom);
 	}
 
@@ -89,7 +89,7 @@ public class SelectCardPreviewLevelUITask(string _1) : UITask("SelectCardPreview
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		if (m_cardLevelGroup.IsNullOrEmpty())
 		{
@@ -101,21 +101,21 @@ public class SelectCardPreviewLevelUITask(string _1) : UITask("SelectCardPreview
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnStart(_1, _1);
+		InitFromIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnResume(_1, _1);
+		InitFromIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	private void InitFromIntent(UIIntent _1)
+	private void InitFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_cardLevelGroup = uIIntentCustom.GetClassParam<List<UTuple<int, int>>>("0");
 			if (m_cardLevelGroup == null)
@@ -126,17 +126,17 @@ public class SelectCardPreviewLevelUITask(string _1) : UITask("SelectCardPreview
 		}
 	}
 
-	private void OnClickClose(UIControllerBase _1)
+	private void OnClickClose(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
 	}
 
-	private void OnClickItemCombat(UIControllerBase _1)
+	private void OnClickItemCombat(UIControllerBase p1)
 	{
-		SelectCardPreviewLevelItemUIController selectCardPreviewLevelItemUIController = _1 as SelectCardPreviewLevelItemUIController;
+		SelectCardPreviewLevelItemUIController selectCardPreviewLevelItemUIController = p1 as SelectCardPreviewLevelItemUIController;
 		if (selectCardPreviewLevelItemUIController == null || selectCardPreviewLevelItemUIController.LevelInfo == null)
 		{
 			return;

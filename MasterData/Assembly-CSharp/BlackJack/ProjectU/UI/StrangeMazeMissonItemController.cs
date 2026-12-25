@@ -49,72 +49,72 @@ public class StrangeMazeMissonItemController : UIControllerBase
 	[AutoBind("./ItemGroup", AutoBindAttribute.InitState.NotInit, false)]
 	private GameObject m_itemGroup;
 
-	public void UpdateView(ILBGamePlayerProcessingMissionBase _1)
+	public void UpdateView(ILBGamePlayerProcessingMissionBase p1)
 	{
-		m_mission = _1;
-		m_missionConfigId = m_mission._0024SHe();
-		m_missionInfo = m_mission._0024RHe();
+		m_mission = p1;
+		m_missionConfigId = m_mission._0024Hje();
+		m_missionInfo = m_mission._0024Gje();
 		UpdateInfo();
 	}
 
-	public void UpdateView(ConfigDataMissionInfo _1)
+	public void UpdateView(ConfigDataMissionInfo p1)
 	{
-		m_missionInfo = _1;
+		m_missionInfo = p1;
 		m_mission = null;
 		m_missionConfigId = m_missionInfo.ID;
 		UpdateInfo();
 	}
 
-	public void RegisterItemGetRewardEvent(Action<int> _1)
+	public void RegisterItemGetRewardEvent(Action<int> p1)
 	{
-		OnGetMissionReward = _1;
+		OnGetMissionReward = p1;
 		GameObject asset = AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath);
 		m_itempPool.Setup(asset, m_itemGroup);
 	}
 
 	private void UpdateInfo()
 	{
-		m_titleText.text = ConfigDataUtils._0024MGb(m_missionInfo.TitleStrKey);
-		m_descText.text = ConfigDataUtils._0024MGb(m_missionInfo.DescStrKey);
-		FillDropItemInfo(GameStaticVar.gamePlayer._0024SXD(m_missionConfigId));
-		float num = (float)m_missionInfo._0024tjb(0) * 1f;
-		float num2 = ((m_mission != null) ? ((float)m_mission._0024THe() * 1f) : num);
-		bool flag = m_mission != null && m_mission._0024tHe();
-		FillProgressInfo(num2, num, flag, m_mission == null);
+		m_titleText.text = ConfigDataUtils._0024Shb(m_missionInfo.TitleStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(m_missionInfo.DescStrKey);
+		FillDropItemInfo(GameStaticVar.gamePlayer._0024UYD(m_missionConfigId));
+		float num = (float)m_missionInfo._0024zJb(0) * 1f;
+		float p = ((m_mission != null) ? ((float)m_mission._0024Ije() * 1f) : num);
+		bool p2 = m_mission != null && m_mission._0024ije();
+		FillProgressInfo(p, num, p2, m_mission == null);
 	}
 
-	protected virtual void FillProgressInfo(float _1, float _1, bool _1, bool _1)
+	protected virtual void FillProgressInfo(float p1, float p2, bool p3, bool p4)
 	{
-		m_progessBar.fillAmount = _1 * 1f / _1;
-		m_valueText.text = $"<size=40><color=#F19149FF>{_1}</color></size>/{_1}";
-		if (_1)
+		m_progessBar.fillAmount = p1 * 1f / p2;
+		m_valueText.text = $"<size=40><color=#F19149FF>{p1}</color></size>/{p2}";
+		if (p4)
 		{
-			m_getRewardButtonUIState.SetActiveSafely(_1: false);
-			m_completedUIState.SetActiveSafely(_1: true);
+			m_getRewardButtonUIState.SetActiveSafely(p2: false);
+			m_completedUIState.SetActiveSafely(p2: true);
 			m_completedUIState.SetToUIStateExtra(UnityEngine.Random.Range(1, 3).ToString());
 			m_getRewardButton.interactable = false;
 		}
 		else
 		{
-			m_getRewardButtonUIState.SetActiveSafely(_1: true);
-			m_getRewardButtonUIState.SetToUIStateExtra(_1 ? "Normal" : "Grey");
-			m_completedUIState.SetActiveSafely(_1: false);
-			m_getRewardButton.interactable = _1;
+			m_getRewardButtonUIState.SetActiveSafely(p2: true);
+			m_getRewardButtonUIState.SetToUIStateExtra(p3 ? "Normal" : "Grey");
+			m_completedUIState.SetActiveSafely(p2: false);
+			m_getRewardButton.interactable = p3;
 		}
 	}
 
-	protected virtual void FillDropItemInfo(int _1)
+	protected virtual void FillDropItemInfo(int p1)
 	{
 		m_itempPool.Deactive();
-		if (ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(p1) == null)
 		{
 			return;
 		}
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out var _2);
-		foreach (BagItem item in _2)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1, out var p2);
+		foreach (BagItem item in p2)
 		{
-			bool _3 = false;
-			CommonItemIconUIController commonItemIconUIController = m_itempPool.Allocate(out _3);
+			bool p3 = false;
+			CommonItemIconUIController commonItemIconUIController = m_itempPool.Allocate(out p3);
 			commonItemIconUIController.SetItemInfo(item);
 			commonItemIconUIController.RegisterDefaultItemClick();
 		}

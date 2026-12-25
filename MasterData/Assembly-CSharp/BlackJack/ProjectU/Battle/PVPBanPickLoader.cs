@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Battle;
 
 public class PVPBanPickLoader : BattleStateLoader
 {
-	protected override void OnStartLoad(object[] _1)
+	protected override void OnStartLoad(object[] p1)
 	{
 		MonoSingleton<TimelineManager>.Instance.StopTimeline();
 		BattleSceneActorManager.Instance.ClearDeadList();
@@ -19,7 +19,7 @@ public class PVPBanPickLoader : BattleStateLoader
 		}
 		if (!BattleLocalManager.Instance.needSkipPerform)
 		{
-			Singleton<BattleSceneManager>.Instance.UpdateBattleSceneCamera(m_battleState.battleInstance, _1: true);
+			Singleton<BattleSceneManager>.Instance.UpdateBattleSceneCamera(m_battleState.battleInstance, p2: true);
 		}
 		if (BattleSceneTask.Instance != null)
 		{
@@ -36,11 +36,11 @@ public class PVPBanPickLoader : BattleStateLoader
 		LoadEnd();
 	}
 
-	protected override void OnStartUnload(object[] _1)
+	protected override void OnStartUnload(object[] p1)
 	{
 		if (Singleton<SceneActorLoadTask>.HasInstance && Singleton<SceneActorLoadTask>.Instance.IsLoadingCharacter)
 		{
-			Singleton<EventManager>.Instance._0024qNb(EventID.Formation_SceneActorLoadEnd, OnSceneActorLoadEnd);
+			Singleton<EventManager>.Instance._0024wob(EventID.Formation_SceneActorLoadEnd, OnSceneActorLoadEnd);
 		}
 		else
 		{
@@ -50,7 +50,7 @@ public class PVPBanPickLoader : BattleStateLoader
 
 	private void OnSceneActorLoadEnd()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.Formation_SceneActorLoadEnd, OnSceneActorLoadEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Formation_SceneActorLoadEnd, OnSceneActorLoadEnd);
 		UnloadEnd();
 	}
 }

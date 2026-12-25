@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class YunShanEventBattleParam
 {
 	[CompilerGenerated]
-	private BattleRecord _0024fxA;
+	private BattleRecord _0024AXA;
 
 	[CompilerGenerated]
-	private BattleStatisticsInfo _0024FxA;
+	private BattleStatisticsInfo _0024bXA;
 
 	public BattleRecord Record
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024fxA;
+			return _0024AXA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fxA = value;
+			_0024AXA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class YunShanEventBattleParam
 		[CompilerGenerated]
 		get
 		{
-			return _0024FxA;
+			return _0024bXA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FxA = value;
+			_0024bXA = value;
 		}
 	}
 }

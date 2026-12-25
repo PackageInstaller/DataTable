@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class TeamSimpleInfo
 {
 	[CompilerGenerated]
-	private int _0024AtA;
+	private int _0024TtA;
 
 	[CompilerGenerated]
-	private GameFunctionType _0024btA;
+	private GameFunctionType _0024utA;
 
 	[CompilerGenerated]
-	private int _0024BtA;
+	private int _0024UtA;
 
 	[CompilerGenerated]
-	private TeamAuthority _0024ctA;
+	private TeamAuthority _0024vtA;
 
 	public int TeamId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024AtA;
+			return _0024TtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AtA = value;
+			_0024TtA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class TeamSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024btA;
+			return _0024utA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024btA = value;
+			_0024utA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class TeamSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BtA;
+			return _0024UtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BtA = value;
+			_0024UtA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class TeamSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ctA;
+			return _0024vtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ctA = value;
+			_0024vtA = value;
 		}
 	}
 }

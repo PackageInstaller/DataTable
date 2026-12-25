@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class ActivityCampDataContainer : ActivityCampDataContainerBase, IActivityCampDataContainer, IActivityCampDataContainerBase
 {
-	private ActivityCampDataSection _0024nFb;
+	private ActivityCampDataSection _0024Kgb;
 
-	public override void _0024teD(ActivityCampDataSectionBase _1)
+	public override void _0024vfD(ActivityCampDataSectionBase p1)
 	{
-		base._0024teD(_1);
-		_0024nFb = _1 as ActivityCampDataSection;
+		base._0024vfD(p1);
+		_0024Kgb = p1 as ActivityCampDataSection;
 	}
 }

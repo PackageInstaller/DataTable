@@ -39,12 +39,12 @@ public class TeamInviteDialogUIController : UIControllerBase
 		m_cancelBtn.onClick.AddListener(OnCancelBtnClicked);
 	}
 
-	public void UpdateView(TeamInviteInfo _1)
+	public void UpdateView(TeamInviteInfo p1)
 	{
-		m_inviteInfo = _1;
-		m_playerLevelText.text = _1.Inviter.Summary.Sumamry.Level.ToString();
-		m_playerNameText.text = _1.Inviter.Summary.Sumamry.Name;
-		UnchartedGroupItemInfo groupItem = Singleton<UnchartedManager>.Instance.GetGroupItem(_1.GameFunctionType, _1.SectionId);
+		m_inviteInfo = p1;
+		m_playerLevelText.text = p1.Inviter.Summary.Sumamry.Level.ToString();
+		m_playerNameText.text = p1.Inviter.Summary.Sumamry.Name;
+		UnchartedGroupItemInfo groupItem = Singleton<UnchartedManager>.Instance.GetGroupItem(p1.GameFunctionType, p1.SectionId);
 		m_levelNameText.text = groupItem.groupInfo.name;
 		m_levelLevelText.text = groupItem.level.ToString();
 	}

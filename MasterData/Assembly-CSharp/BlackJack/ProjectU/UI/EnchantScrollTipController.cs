@@ -9,8 +9,8 @@ public class EnchantScrollTipController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Show(bool _1)
+	public void Show(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 }

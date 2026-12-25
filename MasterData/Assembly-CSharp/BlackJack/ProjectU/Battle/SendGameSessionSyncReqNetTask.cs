@@ -4,9 +4,9 @@ public class SendGameSessionSyncReqNetTask : BattleNetTaskBase
 {
 	private readonly ulong m_gameSessionId;
 
-	public SendGameSessionSyncReqNetTask(ulong _1)
+	public SendGameSessionSyncReqNetTask(ulong p1)
 	{
-		m_gameSessionId = _1;
+		m_gameSessionId = p1;
 		m_autoRetry = false;
 	}
 

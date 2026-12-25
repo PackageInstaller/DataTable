@@ -36,10 +36,10 @@ public class JiuRuProLevelPassIconInfo : UIControllerBase
 		m_passHeroIconBtn.AddClickListener(OnPassHeroIconClick);
 	}
 
-	public void SetItemInfo(CharSimpleInfo _1)
+	public void SetItemInfo(CharSimpleInfo p1)
 	{
-		m_charInfo = _1;
-		m_yongBingGroup.SetActiveSafely(_1: false);
+		m_charInfo = p1;
+		m_yongBingGroup.SetActiveSafely(p2: false);
 		if (m_charInfo != null)
 		{
 			m_mainState.SetToUIStateExtra("CharImage");

@@ -16,7 +16,7 @@ public class BattleResultPeakArenaWatchQuit : BattleResultBase
 		m_isStartResult = true;
 		GameStaticVar.playerContext.m_replay = null;
 		GameStaticVar.playerContext.SetGameSessionOperateProxy(null);
-		GameStaticVar.playerContext.GamePlayer._0024RTd();
+		GameStaticVar.playerContext.GamePlayer._0024TUd();
 		CommonUtility.SetReconnectBattleId(0);
 		HandleResult();
 	}
@@ -28,13 +28,13 @@ public class BattleResultPeakArenaWatchQuit : BattleResultBase
 		m_battleEndStepParamMap.Add("ArenaKnockoutsGroupType", GetKnockoutGroup(m_record));
 	}
 
-	private ArenaKnockoutsGroupType GetKnockoutGroup(BattleRecord _1)
+	private ArenaKnockoutsGroupType GetKnockoutGroup(BattleRecord p1)
 	{
-		if (_1 == null || _1.m_playerFormationList.Count < 1)
+		if (p1 == null || p1.m_playerFormationList.Count < 1)
 		{
 			return ArenaKnockoutsGroupType.GroupNone;
 		}
-		string userId = _1.m_playerFormationList.get_Item(0).m_playerInfo.UserId;
-		return GameStaticVar.gamePlayer._0024OYd(userId, _1: true);
+		string userId = p1.m_playerFormationList.get_Item(0).m_playerInfo.UserId;
+		return GameStaticVar.gamePlayer._0024QZd(userId, p2: true);
 	}
 }

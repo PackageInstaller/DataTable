@@ -40,25 +40,25 @@ public class SoulAbyssNewHardSweepProgressRewardItemUIController : UIControllerB
 		m_itemBtn.AddClickListener(OnItemBtnClick);
 	}
 
-	public void FillItemInfo(BagItem _1, int _1, int _1)
+	public void FillItemInfo(BagItem p1, int p2, int p3)
 	{
-		m_sweepTimes = _1;
-		UIUtility.SetItemIcon(m_itemIcon, _1.m_itemId);
-		UIUtility.SetItemRarityIcon(m_itemRarityImg, _1.m_itemId);
-		m_itemCount.SetTextSafely(_1.m_count);
-		m_sweepTimesText.SetTextSafely(_1.ToString());
-		m_sweepTimesLightText.SetTextSafely(_1.ToString());
+		m_sweepTimes = p2;
+		UIUtility.SetItemIcon(m_itemIcon, p1.m_itemId);
+		UIUtility.SetItemRarityIcon(m_itemRarityImg, p1.m_itemId);
+		m_itemCount.SetTextSafely(p1.m_count);
+		m_sweepTimesText.SetTextSafely(p2.ToString());
+		m_sweepTimesLightText.SetTextSafely(p2.ToString());
 		CommonUIStateController itemState = m_itemState;
-		string text;
-		if (_1 != 0)
+		string p4;
+		if (p3 != 0)
 		{
-			text = ((_1 > 0) ? "Open" : "Normal");
+			p4 = ((p3 > 0) ? "Open" : "Normal");
 		}
 		else
 		{
-			text = "CanOpen";
+			p4 = "CanOpen";
 		}
-		itemState.SetToUIStateExtra(text);
+		itemState.SetToUIStateExtra(p4);
 	}
 
 	private void OnItemBtnClick()

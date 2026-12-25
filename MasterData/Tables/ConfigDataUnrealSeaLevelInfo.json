@@ -9726,7 +9726,7 @@
     "FirstPlayerExp": 10,
     "FirstRewardDropId": 351743101,
     "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
-    "DescStrKey": "ST:272541"
+    "DescStrKey": "ST:272607"
   },
   {
     "ID": 7602,
@@ -9739,7 +9739,7 @@
     "FirstPlayerExp": 10,
     "FirstRewardDropId": 351743103,
     "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
-    "DescStrKey": "ST:272678"
+    "DescStrKey": "ST:272608"
   },
   {
     "ID": 7603,
@@ -9752,7 +9752,7 @@
     "FirstPlayerExp": 10,
     "FirstRewardDropId": 351743105,
     "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
-    "DescStrKey": "ST:272679"
+    "DescStrKey": "ST:272609"
   },
   {
     "ID": 7604,
@@ -9776,7 +9776,7 @@
     "FirstPlayerExp": 10,
     "FirstRewardDropId": 351743109,
     "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
-    "DescStrKey": "ST:272680"
+    "DescStrKey": "ST:272610"
   },
   {
     "ID": 7606,
@@ -9788,7 +9788,7 @@
     "FirstPlayerExp": 10,
     "FirstRewardDropId": 351743111,
     "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
-    "DescStrKey": "ST:272681"
+    "DescStrKey": "ST:272611"
   },
   {
     "ID": 7607,
@@ -9800,7 +9800,7 @@
     "FirstPlayerExp": 10,
     "FirstRewardDropId": 351743113,
     "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
-    "DescStrKey": "ST:272682"
+    "DescStrKey": "ST:272612"
   },
   {
     "ID": 7701,
@@ -9892,6 +9892,240 @@
     "FirstRewardDropId": 351749108,
     "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
     "DescStrKey": "ST:167178"
+  },
+  {
+    "ID": 7802,
+    "Next": 78021,
+    "DialogBeforeId": 275001100,
+    "DialogAfterId": 275001115,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27500100,
+    "FirstCharExp": 60,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351757011,
+    "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
+    "DescStrKey": "ST:274853"
+  },
+  {
+    "ID": 7803,
+    "Next": 78031,
+    "DialogBeforeId": 275003100,
+    "DialogAfterId": 275003131,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27500300,
+    "FirstCharExp": 60,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351757021,
+    "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
+    "DescStrKey": "ST:274854"
+  },
+  {
+    "ID": 7804,
+    "Next": 78041,
+    "DialogBeforeId": 275005100,
+    "DialogAfterId": 275005125,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27500500,
+    "FirstCharExp": 60,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351757031,
+    "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
+    "DescStrKey": "ST:274855"
+  },
+  {
+    "ID": 7805,
+    "Next": 78051,
+    "DialogBeforeId": 275007100,
+    "DialogAfterId": 275007128,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27500700,
+    "FirstCharExp": 60,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351757041,
+    "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
+    "DescStrKey": "ST:274856"
+  },
+  {
+    "ID": 7806,
+    "Next": 78061,
+    "DialogBeforeId": 275009100,
+    "DialogAfterId": 275009109,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27500900,
+    "FirstCharExp": 60,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351757051,
+    "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
+    "DescStrKey": "ST:274374"
+  },
+  {
+    "ID": 7807,
+    "Next": 78071,
+    "DialogBeforeId": 275011100,
+    "DialogAfterId": 275011122,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27501100,
+    "FirstCharExp": 60,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351757061,
+    "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
+    "DescStrKey": "ST:209653"
+  },
+  {
+    "ID": 7808,
+    "Next": 78081,
+    "DialogBeforeId": 275013100,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27501300,
+    "FirstCharExp": 60,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351757071,
+    "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
+    "DescStrKey": "ST:274465"
+  },
+  {
+    "ID": 7809,
+    "Next": 78091,
+    "DialogBeforeId": 275015100,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27501500,
+    "FirstCharExp": 60,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351757081,
+    "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
+    "DescStrKey": "ST:274857"
+  },
+  {
+    "ID": 7810,
+    "Next": 78101,
+    "DialogBeforeId": 275017100,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27501700,
+    "FirstCharExp": 60,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351757091,
+    "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
+    "DescStrKey": "ST:274858"
+  },
+  {
+    "ID": 7811,
+    "Next": 78111,
+    "DialogAfterId": 275019115,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27501900,
+    "FirstCharExp": 60,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351757101,
+    "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
+    "DescStrKey": "ST:197952"
+  },
+  {
+    "ID": 7812,
+    "DialogBeforeId": 275021100,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27502100,
+    "FirstCharExp": 60,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351757111,
+    "ShowType": "UnrealSeaLevelInfotShowType_Scenario",
+    "DescStrKey": "ST:261125"
+  },
+  {
+    "ID": 7901,
+    "DialogBeforeId": 462061701,
+    "DialogAfterId": 462061901,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27590100,
+    "FirstCharExp": 10,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351759101,
+    "DescStrKey": "ST:237815"
+  },
+  {
+    "ID": 7902,
+    "DialogBeforeId": 462071701,
+    "DialogAfterId": 462071901,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27590200,
+    "FirstCharExp": 24,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351759102,
+    "DescStrKey": "ST:239407"
+  },
+  {
+    "ID": 7903,
+    "DialogBeforeId": 462081701,
+    "DialogAfterId": 462081901,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27590300,
+    "FirstCharExp": 35,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351759103,
+    "DescStrKey": "ST:238238"
+  },
+  {
+    "ID": 7904,
+    "DialogBeforeId": 462091701,
+    "DialogAfterId": 462091901,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27590400,
+    "FirstCharExp": 35,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351759104,
+    "DescStrKey": "ST:141807"
+  },
+  {
+    "ID": 7905,
+    "DialogBeforeId": 462101701,
+    "DialogAfterId": 462101901,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27590500,
+    "FirstCharExp": 60,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351759105,
+    "DescStrKey": "ST:238611"
+  },
+  {
+    "ID": 7906,
+    "DialogAfterId": 462111901,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27590600,
+    "FirstCharExp": 60,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351759106,
+    "DescStrKey": "ST:238760"
+  },
+  {
+    "ID": 7907,
+    "DialogBeforeId": 462121701,
+    "DialogAfterId": 462121901,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27590700,
+    "FirstCharExp": 60,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351759107,
+    "DescStrKey": "ST:237805"
+  },
+  {
+    "ID": 7908,
+    "DialogBeforeId": 462131701,
+    "DialogAfterId": 462131901,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27590800,
+    "FirstCharExp": 60,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351759108,
+    "DescStrKey": "ST:239408"
+  },
+  {
+    "ID": 7909,
+    "DialogBeforeId": 462141701,
+    "FirstEnergySuccess": 10,
+    "BattleSceneId": 27590900,
+    "FirstCharExp": 60,
+    "FirstPlayerExp": 10,
+    "FirstRewardDropId": 351759109,
+    "DescStrKey": "ST:237054"
   },
   {
     "ID": 38011,
@@ -10162,6 +10396,106 @@
     "DescStrKey": "ST:267871"
   },
   {
+    "ID": 78021,
+    "FirstEnergySuccess": 20,
+    "BattleSceneId": 27500200,
+    "FirstCharExp": 120,
+    "FirstPlayerExp": 20,
+    "FirstRewardDropId": 351757012,
+    "ShowType": "UnrealSeaLevelInfotShowType_Hard",
+    "DescStrKey": "ST:274853"
+  },
+  {
+    "ID": 78031,
+    "FirstEnergySuccess": 20,
+    "BattleSceneId": 27500400,
+    "FirstCharExp": 120,
+    "FirstPlayerExp": 20,
+    "FirstRewardDropId": 351757022,
+    "ShowType": "UnrealSeaLevelInfotShowType_Hard",
+    "DescStrKey": "ST:274854"
+  },
+  {
+    "ID": 78041,
+    "FirstEnergySuccess": 20,
+    "BattleSceneId": 27500600,
+    "FirstCharExp": 120,
+    "FirstPlayerExp": 20,
+    "FirstRewardDropId": 351757032,
+    "ShowType": "UnrealSeaLevelInfotShowType_Hard",
+    "DescStrKey": "ST:274855"
+  },
+  {
+    "ID": 78051,
+    "FirstEnergySuccess": 20,
+    "BattleSceneId": 27500800,
+    "FirstCharExp": 120,
+    "FirstPlayerExp": 20,
+    "FirstRewardDropId": 351757042,
+    "ShowType": "UnrealSeaLevelInfotShowType_Hard",
+    "DescStrKey": "ST:274856"
+  },
+  {
+    "ID": 78061,
+    "FirstEnergySuccess": 20,
+    "BattleSceneId": 27501000,
+    "FirstCharExp": 120,
+    "FirstPlayerExp": 20,
+    "FirstRewardDropId": 351757052,
+    "ShowType": "UnrealSeaLevelInfotShowType_Hard",
+    "DescStrKey": "ST:274374"
+  },
+  {
+    "ID": 78071,
+    "FirstEnergySuccess": 20,
+    "BattleSceneId": 27501200,
+    "FirstCharExp": 120,
+    "FirstPlayerExp": 20,
+    "FirstRewardDropId": 351757062,
+    "ShowType": "UnrealSeaLevelInfotShowType_Hard",
+    "DescStrKey": "ST:209653"
+  },
+  {
+    "ID": 78081,
+    "FirstEnergySuccess": 20,
+    "BattleSceneId": 27501400,
+    "FirstCharExp": 120,
+    "FirstPlayerExp": 20,
+    "FirstRewardDropId": 351757072,
+    "ShowType": "UnrealSeaLevelInfotShowType_Hard",
+    "DescStrKey": "ST:274465"
+  },
+  {
+    "ID": 78091,
+    "FirstEnergySuccess": 20,
+    "BattleSceneId": 27501600,
+    "FirstCharExp": 120,
+    "FirstPlayerExp": 20,
+    "FirstRewardDropId": 351757082,
+    "ShowType": "UnrealSeaLevelInfotShowType_Hard",
+    "DescStrKey": "ST:274857"
+  },
+  {
+    "ID": 78101,
+    "FirstEnergySuccess": 20,
+    "BattleSceneId": 27501800,
+    "FirstCharExp": 120,
+    "FirstPlayerExp": 20,
+    "FirstRewardDropId": 351757092,
+    "ShowType": "UnrealSeaLevelInfotShowType_Hard",
+    "DescStrKey": "ST:274858"
+  },
+  {
+    "ID": 78111,
+    "FirstEnergySuccess": 20,
+    "BattleSceneId": 27502000,
+    "FirstCharExp": 120,
+    "FirstPlayerExp": 20,
+    "FirstRewardDropId": 351757102,
+    "ShowType": "UnrealSeaLevelInfotShowType_Hard",
+    "DescStrKey": "ST:197952"
+  },
+  {
     "ID": 740101,
     "FirstEnergySuccess": 20,
     "BattleSceneId": 27300200,
@@ -10219,7 +10553,7 @@
     "FirstPlayerExp": 20,
     "FirstRewardDropId": 351743102,
     "ShowType": "UnrealSeaLevelInfotShowType_Challlenge",
-    "DescStrKey": "ST:272683"
+    "DescStrKey": "ST:272613"
   },
   {
     "ID": 760201,
@@ -10229,7 +10563,7 @@
     "FirstPlayerExp": 20,
     "FirstRewardDropId": 351743104,
     "ShowType": "UnrealSeaLevelInfotShowType_Challlenge",
-    "DescStrKey": "ST:272684"
+    "DescStrKey": "ST:272614"
   },
   {
     "ID": 760301,
@@ -10239,7 +10573,7 @@
     "FirstPlayerExp": 20,
     "FirstRewardDropId": 351743106,
     "ShowType": "UnrealSeaLevelInfotShowType_Challlenge",
-    "DescStrKey": "ST:272685"
+    "DescStrKey": "ST:272615"
   },
   {
     "ID": 760401,
@@ -10249,7 +10583,7 @@
     "FirstPlayerExp": 20,
     "FirstRewardDropId": 351743108,
     "ShowType": "UnrealSeaLevelInfotShowType_Challlenge",
-    "DescStrKey": "ST:272686"
+    "DescStrKey": "ST:272616"
   },
   {
     "ID": 760501,
@@ -10259,7 +10593,7 @@
     "FirstPlayerExp": 20,
     "FirstRewardDropId": 351743110,
     "ShowType": "UnrealSeaLevelInfotShowType_Challlenge",
-    "DescStrKey": "ST:272687"
+    "DescStrKey": "ST:272617"
   },
   {
     "ID": 760601,
@@ -10269,7 +10603,7 @@
     "FirstPlayerExp": 20,
     "FirstRewardDropId": 351743112,
     "ShowType": "UnrealSeaLevelInfotShowType_Challlenge",
-    "DescStrKey": "ST:272688"
+    "DescStrKey": "ST:272618"
   },
   {
     "ID": 760701,
@@ -10279,7 +10613,7 @@
     "FirstPlayerExp": 20,
     "FirstRewardDropId": 351743114,
     "ShowType": "UnrealSeaLevelInfotShowType_Challlenge",
-    "DescStrKey": "ST:272689"
+    "DescStrKey": "ST:272619"
   },
   {
     "ID": 3202101,

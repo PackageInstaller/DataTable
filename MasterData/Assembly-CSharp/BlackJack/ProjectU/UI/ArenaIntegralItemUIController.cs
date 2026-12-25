@@ -49,7 +49,7 @@ public class ArenaIntegralItemUIController : UIControllerBase
 		foreach (CommonItemIconUIController itemCtrl in m_itemCtrls)
 		{
 			itemCtrl.RegisterDefaultItemClick();
-			itemCtrl.SetActiveSafely(_1: false);
+			itemCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -64,22 +64,22 @@ public class ArenaIntegralItemUIController : UIControllerBase
 		m_itemCtrls.Clear();
 	}
 
-	public void UpdateView(ConfigDataArenaLevelInfo _1, int _1)
+	public void UpdateView(ConfigDataArenaLevelInfo p1, int p2)
 	{
-		m_switchState.SetToUIStateExtra((_1 % 2 == 1) ? "White" : "Normal");
-		m_integralValue.text = _1.UpgradePoints.ToString();
-		ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(_1.LevelRewardMailTemplateId);
+		m_switchState.SetToUIStateExtra((p2 % 2 == 1) ? "White" : "Normal");
+		m_integralValue.text = p1.UpgradePoints.ToString();
+		ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(p1.LevelRewardMailTemplateId);
 		if (configDataMailInfo != null && configDataMailInfo.Attachments != null && configDataMailInfo.Attachments.Count > 0)
 		{
-			for (_1 = 0; _1 < configDataMailInfo.Attachments.Count; _1++)
+			for (p2 = 0; p2 < configDataMailInfo.Attachments.Count; p2++)
 			{
-				m_itemCtrls.get_Item(_1).SetItemInfo(configDataMailInfo.Attachments.get_Item(_1));
-				m_itemCtrls.get_Item(_1).RegisterDefaultItemClick();
-				m_itemCtrls.get_Item(_1).SetActiveSafely(_1: true);
+				m_itemCtrls.get_Item(p2).SetItemInfo(configDataMailInfo.Attachments.get_Item(p2));
+				m_itemCtrls.get_Item(p2).RegisterDefaultItemClick();
+				m_itemCtrls.get_Item(p2).SetActiveSafely(p2: true);
 			}
-			while (_1 < m_itemCtrls.Count)
+			while (p2 < m_itemCtrls.Count)
 			{
-				m_itemCtrls.get_Item(_1++).SetActiveSafely(_1: false);
+				m_itemCtrls.get_Item(p2++).SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -90,12 +90,12 @@ public class ArenaIntegralItemUIController : UIControllerBase
 		ScrollItemCtrl.Init(this);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		if (ScrollItemCtrl == null)
 		{
 			ScrollItemCtrl = gameObject.GetComponent<ScrollItemBaseUIController>();
 		}
-		ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+		ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 }

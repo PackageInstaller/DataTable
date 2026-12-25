@@ -32,7 +32,7 @@ public sealed class ConfigDataCreateLifeInfo : IMessage<ConfigDataCreateLifeInfo
 
 	public const int SuperioritySignActorsFieldNumber = 5;
 
-	private static readonly FieldCodec<ActorSign> _repeated_SuperioritySignActors_codec = FieldCodec.ForEnum(42u, (ActorSign result) => (int)result, (int result) => (ActorSign)result);
+	private static readonly FieldCodec<ActorSign> _repeated_SuperioritySignActors_codec = FieldCodec.ForEnum(42u, (ActorSign p1) => (int)p1, (int p1) => (ActorSign)p1);
 
 	private RepeatedField<ActorSign> SuperioritySignActors_ = CommonFields.DefaultActorSigns;
 
@@ -131,7 +131,7 @@ public sealed class ConfigDataCreateLifeInfo : IMessage<ConfigDataCreateLifeInfo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -146,7 +146,7 @@ public sealed class ConfigDataCreateLifeInfo : IMessage<ConfigDataCreateLifeInfo
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCreateLifeInfo()
@@ -154,19 +154,19 @@ public sealed class ConfigDataCreateLifeInfo : IMessage<ConfigDataCreateLifeInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCreateLifeInfo(ConfigDataCreateLifeInfo _1)
+	public ConfigDataCreateLifeInfo(ConfigDataCreateLifeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LevelList_ = _1.LevelList_.Clone();
-		StartTimeList_ = _1.StartTimeList_.Clone();
-		SuperioritySignActors_ = _1.SuperioritySignActors_.Clone();
-		SpineCharId_ = _1.SpineCharId_;
-		Fx_ = _1.Fx_;
-		SoulGroup_ = _1.SoulGroup_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LevelList_ = p1.LevelList_.Clone();
+		StartTimeList_ = p1.StartTimeList_.Clone();
+		SuperioritySignActors_ = p1.SuperioritySignActors_.Clone();
+		SpineCharId_ = p1.SpineCharId_;
+		Fx_ = p1.Fx_;
+		SoulGroup_ = p1.SoulGroup_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -176,59 +176,59 @@ public sealed class ConfigDataCreateLifeInfo : IMessage<ConfigDataCreateLifeInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCreateLifeInfo);
+		return Equals(p1 as ConfigDataCreateLifeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCreateLifeInfo _1)
+	public bool Equals(ConfigDataCreateLifeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!LevelList_.Equals(_1.LevelList_))
+		if (!LevelList_.Equals(p1.LevelList_))
 		{
 			return false;
 		}
-		if (!StartTimeList_.Equals(_1.StartTimeList_))
+		if (!StartTimeList_.Equals(p1.StartTimeList_))
 		{
 			return false;
 		}
-		if (!SuperioritySignActors_.Equals(_1.SuperioritySignActors_))
+		if (!SuperioritySignActors_.Equals(p1.SuperioritySignActors_))
 		{
 			return false;
 		}
-		if (SpineCharId != _1.SpineCharId)
+		if (SpineCharId != p1.SpineCharId)
 		{
 			return false;
 		}
-		if (Fx != _1.Fx)
+		if (Fx != p1.Fx)
 		{
 			return false;
 		}
-		if (!SoulGroup_.Equals(_1.SoulGroup_))
+		if (!SoulGroup_.Equals(p1.SoulGroup_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -273,40 +273,40 @@ public sealed class ConfigDataCreateLifeInfo : IMessage<ConfigDataCreateLifeInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		LevelList_.WriteTo(_1, _repeated_LevelList_codec);
-		StartTimeList_.WriteTo(_1, _repeated_StartTimeList_codec);
-		SuperioritySignActors_.WriteTo(_1, _repeated_SuperioritySignActors_codec);
+		LevelList_.WriteTo(p1, _repeated_LevelList_codec);
+		StartTimeList_.WriteTo(p1, _repeated_StartTimeList_codec);
+		SuperioritySignActors_.WriteTo(p1, _repeated_SuperioritySignActors_codec);
 		if (SpineCharId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SpineCharId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SpineCharId);
 		}
 		if (Fx.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(Fx);
+			p1.WriteRawTag(58);
+			p1.WriteString(Fx);
 		}
-		SoulGroup_.WriteTo(_1, _repeated_SoulGroup_codec);
+		SoulGroup_.WriteTo(p1, _repeated_SoulGroup_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -346,20 +346,20 @@ public sealed class ConfigDataCreateLifeInfo : IMessage<ConfigDataCreateLifeInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCreateLifeInfo _1)
+	public void MergeFrom(ConfigDataCreateLifeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (LevelList_ == CommonFields.DefaultInts)
 		{
 			LevelList_ = CommonFields.TempInts;
-			LevelList_.Add(_1.LevelList_);
+			LevelList_.Add(p1.LevelList_);
 			if (LevelList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -371,12 +371,12 @@ public sealed class ConfigDataCreateLifeInfo : IMessage<ConfigDataCreateLifeInfo
 		}
 		else
 		{
-			LevelList_.Add(_1.LevelList_);
+			LevelList_.Add(p1.LevelList_);
 		}
 		if (StartTimeList_ == CommonFields.DefaultInts)
 		{
 			StartTimeList_ = CommonFields.TempInts;
-			StartTimeList_.Add(_1.StartTimeList_);
+			StartTimeList_.Add(p1.StartTimeList_);
 			if (StartTimeList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -388,12 +388,12 @@ public sealed class ConfigDataCreateLifeInfo : IMessage<ConfigDataCreateLifeInfo
 		}
 		else
 		{
-			StartTimeList_.Add(_1.StartTimeList_);
+			StartTimeList_.Add(p1.StartTimeList_);
 		}
 		if (SuperioritySignActors_ == CommonFields.DefaultActorSigns)
 		{
 			SuperioritySignActors_ = CommonFields.TempActorSigns;
-			SuperioritySignActors_.Add(_1.SuperioritySignActors_);
+			SuperioritySignActors_.Add(p1.SuperioritySignActors_);
 			if (SuperioritySignActors_.Count != 0)
 			{
 				CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -405,20 +405,20 @@ public sealed class ConfigDataCreateLifeInfo : IMessage<ConfigDataCreateLifeInfo
 		}
 		else
 		{
-			SuperioritySignActors_.Add(_1.SuperioritySignActors_);
+			SuperioritySignActors_.Add(p1.SuperioritySignActors_);
 		}
-		if (_1.SpineCharId != 0)
+		if (p1.SpineCharId != 0)
 		{
-			SpineCharId = _1.SpineCharId;
+			SpineCharId = p1.SpineCharId;
 		}
-		if (_1.Fx.Length != 0)
+		if (p1.Fx.Length != 0)
 		{
-			Fx = _1.Fx;
+			Fx = p1.Fx;
 		}
 		if (SoulGroup_ == CommonFields.DefaultInts)
 		{
 			SoulGroup_ = CommonFields.TempInts;
-			SoulGroup_.Add(_1.SoulGroup_);
+			SoulGroup_.Add(p1.SoulGroup_);
 			if (SoulGroup_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -430,39 +430,39 @@ public sealed class ConfigDataCreateLifeInfo : IMessage<ConfigDataCreateLifeInfo
 		}
 		else
 		{
-			SoulGroup_.Add(_1.SoulGroup_);
+			SoulGroup_.Add(p1.SoulGroup_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (LevelList_ == CommonFields.DefaultInts)
 				{
 					LevelList_ = CommonFields.TempInts;
-					LevelList_.AddEntriesFrom(_1, _repeated_LevelList_codec);
+					LevelList_.AddEntriesFrom(p1, _repeated_LevelList_codec);
 					if (LevelList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -474,7 +474,7 @@ public sealed class ConfigDataCreateLifeInfo : IMessage<ConfigDataCreateLifeInfo
 				}
 				else
 				{
-					LevelList_.AddEntriesFrom(_1, _repeated_LevelList_codec);
+					LevelList_.AddEntriesFrom(p1, _repeated_LevelList_codec);
 				}
 				break;
 			case 32u:
@@ -482,7 +482,7 @@ public sealed class ConfigDataCreateLifeInfo : IMessage<ConfigDataCreateLifeInfo
 				if (StartTimeList_ == CommonFields.DefaultInts)
 				{
 					StartTimeList_ = CommonFields.TempInts;
-					StartTimeList_.AddEntriesFrom(_1, _repeated_StartTimeList_codec);
+					StartTimeList_.AddEntriesFrom(p1, _repeated_StartTimeList_codec);
 					if (StartTimeList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -494,7 +494,7 @@ public sealed class ConfigDataCreateLifeInfo : IMessage<ConfigDataCreateLifeInfo
 				}
 				else
 				{
-					StartTimeList_.AddEntriesFrom(_1, _repeated_StartTimeList_codec);
+					StartTimeList_.AddEntriesFrom(p1, _repeated_StartTimeList_codec);
 				}
 				break;
 			case 40u:
@@ -502,7 +502,7 @@ public sealed class ConfigDataCreateLifeInfo : IMessage<ConfigDataCreateLifeInfo
 				if (SuperioritySignActors_ == CommonFields.DefaultActorSigns)
 				{
 					SuperioritySignActors_ = CommonFields.TempActorSigns;
-					SuperioritySignActors_.AddEntriesFrom(_1, _repeated_SuperioritySignActors_codec);
+					SuperioritySignActors_.AddEntriesFrom(p1, _repeated_SuperioritySignActors_codec);
 					if (SuperioritySignActors_.Count != 0)
 					{
 						CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -514,21 +514,21 @@ public sealed class ConfigDataCreateLifeInfo : IMessage<ConfigDataCreateLifeInfo
 				}
 				else
 				{
-					SuperioritySignActors_.AddEntriesFrom(_1, _repeated_SuperioritySignActors_codec);
+					SuperioritySignActors_.AddEntriesFrom(p1, _repeated_SuperioritySignActors_codec);
 				}
 				break;
 			case 48u:
-				SpineCharId = _1.ReadInt32();
+				SpineCharId = p1.ReadInt32();
 				break;
 			case 58u:
-				Fx = string.Intern(_1.ReadString());
+				Fx = string.Intern(p1.ReadString());
 				break;
 			case 64u:
 			case 66u:
 				if (SoulGroup_ == CommonFields.DefaultInts)
 				{
 					SoulGroup_ = CommonFields.TempInts;
-					SoulGroup_.AddEntriesFrom(_1, _repeated_SoulGroup_codec);
+					SoulGroup_.AddEntriesFrom(p1, _repeated_SoulGroup_codec);
 					if (SoulGroup_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -540,14 +540,14 @@ public sealed class ConfigDataCreateLifeInfo : IMessage<ConfigDataCreateLifeInfo
 				}
 				else
 				{
-					SoulGroup_.AddEntriesFrom(_1, _repeated_SoulGroup_codec);
+					SoulGroup_.AddEntriesFrom(p1, _repeated_SoulGroup_codec);
 				}
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

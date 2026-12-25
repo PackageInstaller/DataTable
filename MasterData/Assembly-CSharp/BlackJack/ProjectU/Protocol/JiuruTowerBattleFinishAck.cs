@@ -131,17 +131,17 @@ public sealed class JiuruTowerBattleFinishAck : IMessage<JiuruTowerBattleFinishA
 	}
 
 	[DebuggerNonUserCode]
-	public JiuruTowerBattleFinishAck(JiuruTowerBattleFinishAck _1)
+	public JiuruTowerBattleFinishAck(JiuruTowerBattleFinishAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		TowerType_ = _1.TowerType_;
-		LevelId_ = _1.LevelId_;
-		SubLevelId_ = _1.SubLevelId_;
-		IsWin_ = _1.IsWin_;
-		AchievementIds_ = _1.AchievementIds_.Clone();
-		CompletedRewards_ = _1.CompletedRewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		TowerType_ = p1.TowerType_;
+		LevelId_ = p1.LevelId_;
+		SubLevelId_ = p1.SubLevelId_;
+		IsWin_ = p1.IsWin_;
+		AchievementIds_ = p1.AchievementIds_.Clone();
+		CompletedRewards_ = p1.CompletedRewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,51 +151,51 @@ public sealed class JiuruTowerBattleFinishAck : IMessage<JiuruTowerBattleFinishA
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as JiuruTowerBattleFinishAck);
+		return Equals(p1 as JiuruTowerBattleFinishAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(JiuruTowerBattleFinishAck _1)
+	public bool Equals(JiuruTowerBattleFinishAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (TowerType != _1.TowerType)
+		if (TowerType != p1.TowerType)
 		{
 			return false;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (SubLevelId != _1.SubLevelId)
+		if (SubLevelId != p1.SubLevelId)
 		{
 			return false;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		if (!AchievementIds_.Equals(_1.AchievementIds_))
+		if (!AchievementIds_.Equals(p1.AchievementIds_))
 		{
 			return false;
 		}
-		if (!CompletedRewards_.Equals(_1.CompletedRewards_))
+		if (!CompletedRewards_.Equals(p1.CompletedRewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,38 +238,38 @@ public sealed class JiuruTowerBattleFinishAck : IMessage<JiuruTowerBattleFinishA
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (TowerType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(TowerType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(TowerType);
 		}
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LevelId);
 		}
 		if (SubLevelId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SubLevelId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SubLevelId);
 		}
 		if (IsWin)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsWin);
 		}
-		AchievementIds_.WriteTo(_1, _repeated_AchievementIds_codec);
-		CompletedRewards_.WriteTo(_1, _repeated_CompletedRewards_codec);
+		AchievementIds_.WriteTo(p1, _repeated_AchievementIds_codec);
+		CompletedRewards_.WriteTo(p1, _repeated_CompletedRewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,68 +307,68 @@ public sealed class JiuruTowerBattleFinishAck : IMessage<JiuruTowerBattleFinishA
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(JiuruTowerBattleFinishAck _1)
+	public void MergeFrom(JiuruTowerBattleFinishAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.TowerType != 0)
+			if (p1.TowerType != 0)
 			{
-				TowerType = _1.TowerType;
+				TowerType = p1.TowerType;
 			}
-			if (_1.LevelId != 0)
+			if (p1.LevelId != 0)
 			{
-				LevelId = _1.LevelId;
+				LevelId = p1.LevelId;
 			}
-			if (_1.SubLevelId != 0)
+			if (p1.SubLevelId != 0)
 			{
-				SubLevelId = _1.SubLevelId;
+				SubLevelId = p1.SubLevelId;
 			}
-			if (_1.IsWin)
+			if (p1.IsWin)
 			{
-				IsWin = _1.IsWin;
+				IsWin = p1.IsWin;
 			}
-			AchievementIds_.Add(_1.AchievementIds_);
-			CompletedRewards_.Add(_1.CompletedRewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			AchievementIds_.Add(p1.AchievementIds_);
+			CompletedRewards_.Add(p1.CompletedRewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				TowerType = _1.ReadInt32();
+				TowerType = p1.ReadInt32();
 				break;
 			case 24u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 32u:
-				SubLevelId = _1.ReadInt32();
+				SubLevelId = p1.ReadInt32();
 				break;
 			case 40u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			case 48u:
 			case 50u:
-				AchievementIds_.AddEntriesFrom(_1, _repeated_AchievementIds_codec);
+				AchievementIds_.AddEntriesFrom(p1, _repeated_AchievementIds_codec);
 				break;
 			case 58u:
-				CompletedRewards_.AddEntriesFrom(_1, _repeated_CompletedRewards_codec);
+				CompletedRewards_.AddEntriesFrom(p1, _repeated_CompletedRewards_codec);
 				break;
 			}
 		}

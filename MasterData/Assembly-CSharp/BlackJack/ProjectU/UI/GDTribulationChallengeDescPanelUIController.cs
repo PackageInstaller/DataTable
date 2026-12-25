@@ -38,24 +38,24 @@ public class GDTribulationChallengeDescPanelUIController : UIControllerBase
 		m_button.OnClick.AddListener(OnButtonClick);
 	}
 
-	public void ShowOrHidePanel(bool _1, bool _1)
+	public void ShowOrHidePanel(bool p1, bool p2)
 	{
-		gameObject.SetActiveSafely(_1);
-		if (_1)
+		gameObject.SetActiveSafely(p1);
+		if (p1)
 		{
-			m_stateCtrl.SetToUIStateExtra("Show", _1, false);
+			m_stateCtrl.SetToUIStateExtra("Show", p2, p3: false);
 		}
 	}
 
-	public void UpdatePanel(int _1, int _1)
+	public void UpdatePanel(int p1, int p2)
 	{
-		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
-		ConfigDataGDTribulationChallengeBattleInfo configDataGDTribulationChallengeBattleInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationChallengeBattleInfo(_1);
+		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1);
+		ConfigDataGDTribulationChallengeBattleInfo configDataGDTribulationChallengeBattleInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationChallengeBattleInfo(p2);
 		if (configDataGDTribulationChallengeBattleInfo == null)
 		{
 			return;
 		}
-		GDTribulationLevelInfo gDTribulationLevelInfo = GameStaticVar.gamePlayer._0024YWd(_1, _1);
+		GDTribulationLevelInfo gDTribulationLevelInfo = GameStaticVar.gamePlayer._0024Ayd(p1, p2);
 		int index = ((gDTribulationLevelInfo != null) ? ((gDTribulationLevelInfo.BattleRecordInfos.Count < configDataGDTribulationChallengeBattleInfo.BattleSceneIDS.Count) ? gDTribulationLevelInfo.BattleRecordInfos.Count : (configDataGDTribulationChallengeBattleInfo.BattleSceneIDS.Count - 1)) : 0);
 		GDChallengeLevelInfo gDChallengeLevelInfo = configDataGDTribulationChallengeBattleInfo.BattleSceneIDS.get_Item(index);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(gDChallengeLevelInfo.BattleSceneId);
@@ -65,7 +65,7 @@ public class GDTribulationChallengeDescPanelUIController : UIControllerBase
 		{
 			if (item.EndWeeks > 0)
 			{
-				DateTime challengeTreasureEndTime = GDTribulationMainUtil.GetChallengeTreasureEndTime(_1, item);
+				DateTime challengeTreasureEndTime = GDTribulationMainUtil.GetChallengeTreasureEndTime(p1, item);
 				if (dateTime < challengeTreasureEndTime)
 				{
 					dateTime = challengeTreasureEndTime;
@@ -77,7 +77,7 @@ public class GDTribulationChallengeDescPanelUIController : UIControllerBase
 		m_limitRewardRoot.SetActiveSafely(flag);
 		if (flag)
 		{
-			m_limitRewardTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_InvalidTip), UIUtility.TimeSpanToString(dateTime - currServerTime)));
+			m_limitRewardTimeText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_InvalidTip), UIUtility.TimeSpanToString(dateTime - currServerTime)));
 		}
 		m_image.sprite = AssetUtility.GetSprite(configDataGDTribulationChallengeBattleInfo.MapDescResPath);
 	}

@@ -296,30 +296,30 @@ public sealed class ProPeakArenaPlayerInfo : IMessage<ProPeakArenaPlayerInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaPlayerInfo(ProPeakArenaPlayerInfo _1)
+	public ProPeakArenaPlayerInfo(ProPeakArenaPlayerInfo p1)
 		: this()
 	{
-		Score_ = _1.Score_;
-		PreRankingScore_ = _1.PreRankingScore_;
-		Grade_ = _1.Grade_;
-		Hot_ = _1.Hot_;
-		Star_ = _1.Star_;
-		TodaysQuickLeavingCount_ = _1.TodaysQuickLeavingCount_;
-		MatchmakingBannedTime_ = _1.MatchmakingBannedTime_;
-		SharedBattleRecordTimes_ = _1.SharedBattleRecordTimes_;
-		IsInherit_ = _1.IsInherit_;
-		SelectedPublicBoxCharInfos_ = _1.SelectedPublicBoxCharInfos_.Clone();
-		SelectedSelfBoxCharInfos_ = _1.SelectedSelfBoxCharInfos_.Clone();
-		PublicBoxCharInfos_ = _1.PublicBoxCharInfos_.Clone();
-		SelfPreparedCharInfos_ = _1.SelfPreparedCharInfos_.Clone();
-		UseProtectItemType_ = _1.UseProtectItemType_;
-		SelectedSelfBoxCharInfosOfPlus_ = _1.SelectedSelfBoxCharInfosOfPlus_.Clone();
-		ActivityProtectItemCount_ = _1.ActivityProtectItemCount_;
-		PublicBoxCharCustomInfos_ = _1.PublicBoxCharCustomInfos_.Clone();
-		SelectedReInforceIds_ = _1.SelectedReInforceIds_.Clone();
-		SelectedReInforceIdsOfPlus_ = _1.SelectedReInforceIdsOfPlus_.Clone();
-		SelectedSelfBoxCharInfosOfOldWorld_ = _1.SelectedSelfBoxCharInfosOfOldWorld_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Score_ = p1.Score_;
+		PreRankingScore_ = p1.PreRankingScore_;
+		Grade_ = p1.Grade_;
+		Hot_ = p1.Hot_;
+		Star_ = p1.Star_;
+		TodaysQuickLeavingCount_ = p1.TodaysQuickLeavingCount_;
+		MatchmakingBannedTime_ = p1.MatchmakingBannedTime_;
+		SharedBattleRecordTimes_ = p1.SharedBattleRecordTimes_;
+		IsInherit_ = p1.IsInherit_;
+		SelectedPublicBoxCharInfos_ = p1.SelectedPublicBoxCharInfos_.Clone();
+		SelectedSelfBoxCharInfos_ = p1.SelectedSelfBoxCharInfos_.Clone();
+		PublicBoxCharInfos_ = p1.PublicBoxCharInfos_.Clone();
+		SelfPreparedCharInfos_ = p1.SelfPreparedCharInfos_.Clone();
+		UseProtectItemType_ = p1.UseProtectItemType_;
+		SelectedSelfBoxCharInfosOfPlus_ = p1.SelectedSelfBoxCharInfosOfPlus_.Clone();
+		ActivityProtectItemCount_ = p1.ActivityProtectItemCount_;
+		PublicBoxCharCustomInfos_ = p1.PublicBoxCharCustomInfos_.Clone();
+		SelectedReInforceIds_ = p1.SelectedReInforceIds_.Clone();
+		SelectedReInforceIdsOfPlus_ = p1.SelectedReInforceIdsOfPlus_.Clone();
+		SelectedSelfBoxCharInfosOfOldWorld_ = p1.SelectedSelfBoxCharInfosOfOldWorld_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -329,103 +329,103 @@ public sealed class ProPeakArenaPlayerInfo : IMessage<ProPeakArenaPlayerInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaPlayerInfo);
+		return Equals(p1 as ProPeakArenaPlayerInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaPlayerInfo _1)
+	public bool Equals(ProPeakArenaPlayerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (PreRankingScore != _1.PreRankingScore)
+		if (PreRankingScore != p1.PreRankingScore)
 		{
 			return false;
 		}
-		if (Grade != _1.Grade)
+		if (Grade != p1.Grade)
 		{
 			return false;
 		}
-		if (Hot != _1.Hot)
+		if (Hot != p1.Hot)
 		{
 			return false;
 		}
-		if (Star != _1.Star)
+		if (Star != p1.Star)
 		{
 			return false;
 		}
-		if (TodaysQuickLeavingCount != _1.TodaysQuickLeavingCount)
+		if (TodaysQuickLeavingCount != p1.TodaysQuickLeavingCount)
 		{
 			return false;
 		}
-		if (MatchmakingBannedTime != _1.MatchmakingBannedTime)
+		if (MatchmakingBannedTime != p1.MatchmakingBannedTime)
 		{
 			return false;
 		}
-		if (SharedBattleRecordTimes != _1.SharedBattleRecordTimes)
+		if (SharedBattleRecordTimes != p1.SharedBattleRecordTimes)
 		{
 			return false;
 		}
-		if (IsInherit != _1.IsInherit)
+		if (IsInherit != p1.IsInherit)
 		{
 			return false;
 		}
-		if (!SelectedPublicBoxCharInfos_.Equals(_1.SelectedPublicBoxCharInfos_))
+		if (!SelectedPublicBoxCharInfos_.Equals(p1.SelectedPublicBoxCharInfos_))
 		{
 			return false;
 		}
-		if (!SelectedSelfBoxCharInfos_.Equals(_1.SelectedSelfBoxCharInfos_))
+		if (!SelectedSelfBoxCharInfos_.Equals(p1.SelectedSelfBoxCharInfos_))
 		{
 			return false;
 		}
-		if (!PublicBoxCharInfos_.Equals(_1.PublicBoxCharInfos_))
+		if (!PublicBoxCharInfos_.Equals(p1.PublicBoxCharInfos_))
 		{
 			return false;
 		}
-		if (!SelfPreparedCharInfos_.Equals(_1.SelfPreparedCharInfos_))
+		if (!SelfPreparedCharInfos_.Equals(p1.SelfPreparedCharInfos_))
 		{
 			return false;
 		}
-		if (UseProtectItemType != _1.UseProtectItemType)
+		if (UseProtectItemType != p1.UseProtectItemType)
 		{
 			return false;
 		}
-		if (!SelectedSelfBoxCharInfosOfPlus_.Equals(_1.SelectedSelfBoxCharInfosOfPlus_))
+		if (!SelectedSelfBoxCharInfosOfPlus_.Equals(p1.SelectedSelfBoxCharInfosOfPlus_))
 		{
 			return false;
 		}
-		if (ActivityProtectItemCount != _1.ActivityProtectItemCount)
+		if (ActivityProtectItemCount != p1.ActivityProtectItemCount)
 		{
 			return false;
 		}
-		if (!PublicBoxCharCustomInfos_.Equals(_1.PublicBoxCharCustomInfos_))
+		if (!PublicBoxCharCustomInfos_.Equals(p1.PublicBoxCharCustomInfos_))
 		{
 			return false;
 		}
-		if (!SelectedReInforceIds_.Equals(_1.SelectedReInforceIds_))
+		if (!SelectedReInforceIds_.Equals(p1.SelectedReInforceIds_))
 		{
 			return false;
 		}
-		if (!SelectedReInforceIdsOfPlus_.Equals(_1.SelectedReInforceIdsOfPlus_))
+		if (!SelectedReInforceIdsOfPlus_.Equals(p1.SelectedReInforceIdsOfPlus_))
 		{
 			return false;
 		}
-		if (!SelectedSelfBoxCharInfosOfOldWorld_.Equals(_1.SelectedSelfBoxCharInfosOfOldWorld_))
+		if (!SelectedSelfBoxCharInfosOfOldWorld_.Equals(p1.SelectedSelfBoxCharInfosOfOldWorld_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -499,75 +499,75 @@ public sealed class ProPeakArenaPlayerInfo : IMessage<ProPeakArenaPlayerInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Score != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Score);
 		}
 		if (PreRankingScore != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(PreRankingScore);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(PreRankingScore);
 		}
 		if (Grade != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Grade);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Grade);
 		}
 		if (Hot != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Hot);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Hot);
 		}
 		if (Star != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Star);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Star);
 		}
 		if (TodaysQuickLeavingCount != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TodaysQuickLeavingCount);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TodaysQuickLeavingCount);
 		}
 		if (MatchmakingBannedTime != 0L)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt64(MatchmakingBannedTime);
+			p1.WriteRawTag(56);
+			p1.WriteInt64(MatchmakingBannedTime);
 		}
 		if (SharedBattleRecordTimes != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SharedBattleRecordTimes);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SharedBattleRecordTimes);
 		}
 		if (IsInherit)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(IsInherit);
+			p1.WriteRawTag(72);
+			p1.WriteBool(IsInherit);
 		}
-		SelectedPublicBoxCharInfos_.WriteTo(_1, _repeated_SelectedPublicBoxCharInfos_codec);
-		SelectedSelfBoxCharInfos_.WriteTo(_1, _repeated_SelectedSelfBoxCharInfos_codec);
-		PublicBoxCharInfos_.WriteTo(_1, _repeated_PublicBoxCharInfos_codec);
-		SelfPreparedCharInfos_.WriteTo(_1, _repeated_SelfPreparedCharInfos_codec);
+		SelectedPublicBoxCharInfos_.WriteTo(p1, _repeated_SelectedPublicBoxCharInfos_codec);
+		SelectedSelfBoxCharInfos_.WriteTo(p1, _repeated_SelectedSelfBoxCharInfos_codec);
+		PublicBoxCharInfos_.WriteTo(p1, _repeated_PublicBoxCharInfos_codec);
+		SelfPreparedCharInfos_.WriteTo(p1, _repeated_SelfPreparedCharInfos_codec);
 		if (UseProtectItemType != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(UseProtectItemType);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(UseProtectItemType);
 		}
-		SelectedSelfBoxCharInfosOfPlus_.WriteTo(_1, _repeated_SelectedSelfBoxCharInfosOfPlus_codec);
+		SelectedSelfBoxCharInfosOfPlus_.WriteTo(p1, _repeated_SelectedSelfBoxCharInfosOfPlus_codec);
 		if (ActivityProtectItemCount != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(ActivityProtectItemCount);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(ActivityProtectItemCount);
 		}
-		PublicBoxCharCustomInfos_.WriteTo(_1, _repeated_PublicBoxCharCustomInfos_codec);
-		SelectedReInforceIds_.WriteTo(_1, _repeated_SelectedReInforceIds_codec);
-		SelectedReInforceIdsOfPlus_.WriteTo(_1, _repeated_SelectedReInforceIdsOfPlus_codec);
-		SelectedSelfBoxCharInfosOfOldWorld_.WriteTo(_1, _repeated_SelectedSelfBoxCharInfosOfOldWorld_codec);
+		PublicBoxCharCustomInfos_.WriteTo(p1, _repeated_PublicBoxCharCustomInfos_codec);
+		SelectedReInforceIds_.WriteTo(p1, _repeated_SelectedReInforceIds_codec);
+		SelectedReInforceIdsOfPlus_.WriteTo(p1, _repeated_SelectedReInforceIdsOfPlus_codec);
+		SelectedSelfBoxCharInfosOfOldWorld_.WriteTo(p1, _repeated_SelectedSelfBoxCharInfosOfOldWorld_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -636,144 +636,144 @@ public sealed class ProPeakArenaPlayerInfo : IMessage<ProPeakArenaPlayerInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaPlayerInfo _1)
+	public void MergeFrom(ProPeakArenaPlayerInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			if (_1.PreRankingScore != 0)
+			if (p1.PreRankingScore != 0)
 			{
-				PreRankingScore = _1.PreRankingScore;
+				PreRankingScore = p1.PreRankingScore;
 			}
-			if (_1.Grade != 0)
+			if (p1.Grade != 0)
 			{
-				Grade = _1.Grade;
+				Grade = p1.Grade;
 			}
-			if (_1.Hot != 0)
+			if (p1.Hot != 0)
 			{
-				Hot = _1.Hot;
+				Hot = p1.Hot;
 			}
-			if (_1.Star != 0)
+			if (p1.Star != 0)
 			{
-				Star = _1.Star;
+				Star = p1.Star;
 			}
-			if (_1.TodaysQuickLeavingCount != 0)
+			if (p1.TodaysQuickLeavingCount != 0)
 			{
-				TodaysQuickLeavingCount = _1.TodaysQuickLeavingCount;
+				TodaysQuickLeavingCount = p1.TodaysQuickLeavingCount;
 			}
-			if (_1.MatchmakingBannedTime != 0L)
+			if (p1.MatchmakingBannedTime != 0L)
 			{
-				MatchmakingBannedTime = _1.MatchmakingBannedTime;
+				MatchmakingBannedTime = p1.MatchmakingBannedTime;
 			}
-			if (_1.SharedBattleRecordTimes != 0)
+			if (p1.SharedBattleRecordTimes != 0)
 			{
-				SharedBattleRecordTimes = _1.SharedBattleRecordTimes;
+				SharedBattleRecordTimes = p1.SharedBattleRecordTimes;
 			}
-			if (_1.IsInherit)
+			if (p1.IsInherit)
 			{
-				IsInherit = _1.IsInherit;
+				IsInherit = p1.IsInherit;
 			}
-			SelectedPublicBoxCharInfos_.Add(_1.SelectedPublicBoxCharInfos_);
-			SelectedSelfBoxCharInfos_.Add(_1.SelectedSelfBoxCharInfos_);
-			PublicBoxCharInfos_.Add(_1.PublicBoxCharInfos_);
-			SelfPreparedCharInfos_.Add(_1.SelfPreparedCharInfos_);
-			if (_1.UseProtectItemType != 0)
+			SelectedPublicBoxCharInfos_.Add(p1.SelectedPublicBoxCharInfos_);
+			SelectedSelfBoxCharInfos_.Add(p1.SelectedSelfBoxCharInfos_);
+			PublicBoxCharInfos_.Add(p1.PublicBoxCharInfos_);
+			SelfPreparedCharInfos_.Add(p1.SelfPreparedCharInfos_);
+			if (p1.UseProtectItemType != 0)
 			{
-				UseProtectItemType = _1.UseProtectItemType;
+				UseProtectItemType = p1.UseProtectItemType;
 			}
-			SelectedSelfBoxCharInfosOfPlus_.Add(_1.SelectedSelfBoxCharInfosOfPlus_);
-			if (_1.ActivityProtectItemCount != 0)
+			SelectedSelfBoxCharInfosOfPlus_.Add(p1.SelectedSelfBoxCharInfosOfPlus_);
+			if (p1.ActivityProtectItemCount != 0)
 			{
-				ActivityProtectItemCount = _1.ActivityProtectItemCount;
+				ActivityProtectItemCount = p1.ActivityProtectItemCount;
 			}
-			PublicBoxCharCustomInfos_.Add(_1.PublicBoxCharCustomInfos_);
-			SelectedReInforceIds_.Add(_1.SelectedReInforceIds_);
-			SelectedReInforceIdsOfPlus_.Add(_1.SelectedReInforceIdsOfPlus_);
-			SelectedSelfBoxCharInfosOfOldWorld_.Add(_1.SelectedSelfBoxCharInfosOfOldWorld_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			PublicBoxCharCustomInfos_.Add(p1.PublicBoxCharCustomInfos_);
+			SelectedReInforceIds_.Add(p1.SelectedReInforceIds_);
+			SelectedReInforceIdsOfPlus_.Add(p1.SelectedReInforceIdsOfPlus_);
+			SelectedSelfBoxCharInfosOfOldWorld_.Add(p1.SelectedSelfBoxCharInfosOfOldWorld_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 16u:
-				PreRankingScore = _1.ReadInt32();
+				PreRankingScore = p1.ReadInt32();
 				break;
 			case 24u:
-				Grade = _1.ReadInt32();
+				Grade = p1.ReadInt32();
 				break;
 			case 32u:
-				Hot = _1.ReadInt32();
+				Hot = p1.ReadInt32();
 				break;
 			case 40u:
-				Star = _1.ReadInt32();
+				Star = p1.ReadInt32();
 				break;
 			case 48u:
-				TodaysQuickLeavingCount = _1.ReadInt32();
+				TodaysQuickLeavingCount = p1.ReadInt32();
 				break;
 			case 56u:
-				MatchmakingBannedTime = _1.ReadInt64();
+				MatchmakingBannedTime = p1.ReadInt64();
 				break;
 			case 64u:
-				SharedBattleRecordTimes = _1.ReadInt32();
+				SharedBattleRecordTimes = p1.ReadInt32();
 				break;
 			case 72u:
-				IsInherit = _1.ReadBool();
+				IsInherit = p1.ReadBool();
 				break;
 			case 80u:
 			case 82u:
-				SelectedPublicBoxCharInfos_.AddEntriesFrom(_1, _repeated_SelectedPublicBoxCharInfos_codec);
+				SelectedPublicBoxCharInfos_.AddEntriesFrom(p1, _repeated_SelectedPublicBoxCharInfos_codec);
 				break;
 			case 88u:
 			case 90u:
-				SelectedSelfBoxCharInfos_.AddEntriesFrom(_1, _repeated_SelectedSelfBoxCharInfos_codec);
+				SelectedSelfBoxCharInfos_.AddEntriesFrom(p1, _repeated_SelectedSelfBoxCharInfos_codec);
 				break;
 			case 98u:
-				PublicBoxCharInfos_.AddEntriesFrom(_1, _repeated_PublicBoxCharInfos_codec);
+				PublicBoxCharInfos_.AddEntriesFrom(p1, _repeated_PublicBoxCharInfos_codec);
 				break;
 			case 104u:
 			case 106u:
-				SelfPreparedCharInfos_.AddEntriesFrom(_1, _repeated_SelfPreparedCharInfos_codec);
+				SelfPreparedCharInfos_.AddEntriesFrom(p1, _repeated_SelfPreparedCharInfos_codec);
 				break;
 			case 112u:
-				UseProtectItemType = _1.ReadInt32();
+				UseProtectItemType = p1.ReadInt32();
 				break;
 			case 120u:
 			case 122u:
-				SelectedSelfBoxCharInfosOfPlus_.AddEntriesFrom(_1, _repeated_SelectedSelfBoxCharInfosOfPlus_codec);
+				SelectedSelfBoxCharInfosOfPlus_.AddEntriesFrom(p1, _repeated_SelectedSelfBoxCharInfosOfPlus_codec);
 				break;
 			case 128u:
-				ActivityProtectItemCount = _1.ReadInt32();
+				ActivityProtectItemCount = p1.ReadInt32();
 				break;
 			case 138u:
-				PublicBoxCharCustomInfos_.AddEntriesFrom(_1, _repeated_PublicBoxCharCustomInfos_codec);
+				PublicBoxCharCustomInfos_.AddEntriesFrom(p1, _repeated_PublicBoxCharCustomInfos_codec);
 				break;
 			case 144u:
 			case 146u:
-				SelectedReInforceIds_.AddEntriesFrom(_1, _repeated_SelectedReInforceIds_codec);
+				SelectedReInforceIds_.AddEntriesFrom(p1, _repeated_SelectedReInforceIds_codec);
 				break;
 			case 152u:
 			case 154u:
-				SelectedReInforceIdsOfPlus_.AddEntriesFrom(_1, _repeated_SelectedReInforceIdsOfPlus_codec);
+				SelectedReInforceIdsOfPlus_.AddEntriesFrom(p1, _repeated_SelectedReInforceIdsOfPlus_codec);
 				break;
 			case 160u:
 			case 162u:
-				SelectedSelfBoxCharInfosOfOldWorld_.AddEntriesFrom(_1, _repeated_SelectedSelfBoxCharInfosOfOldWorld_codec);
+				SelectedSelfBoxCharInfosOfOldWorld_.AddEntriesFrom(p1, _repeated_SelectedSelfBoxCharInfosOfOldWorld_codec);
 				break;
 			}
 		}

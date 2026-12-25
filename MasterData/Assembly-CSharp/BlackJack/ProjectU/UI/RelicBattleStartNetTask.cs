@@ -6,10 +6,10 @@ public class RelicBattleStartNetTask : NetWorkTaskBase<RelicBattleStartNetTask>
 
 	private int m_levelId;
 
-	public RelicBattleStartNetTask(int _1, int _1)
+	public RelicBattleStartNetTask(int p1, int p2)
 	{
-		m_entryId = _1;
-		m_levelId = _1;
+		m_entryId = p1;
+		m_levelId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,9 +29,9 @@ public class RelicBattleStartNetTask : NetWorkTaskBase<RelicBattleStartNetTask>
 		m_playerContext.EventOnRelicBattleStartBattleAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

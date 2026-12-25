@@ -13,7 +13,7 @@ public class BattleResultBossChallenge : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024KKd(0);
 	}
 
 	protected override bool IsLevelCompleted()
@@ -55,9 +55,9 @@ public class BattleResultBossChallenge : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		BossChallengeBattleStartNetTask bossChallengeBattleStartNetTask = _1 as BossChallengeBattleStartNetTask;
+		BossChallengeBattleStartNetTask bossChallengeBattleStartNetTask = p1 as BossChallengeBattleStartNetTask;
 		HandleRestartBattleNetTask(bossChallengeBattleStartNetTask.IsNetworkError, bossChallengeBattleStartNetTask.Result);
 	}
 

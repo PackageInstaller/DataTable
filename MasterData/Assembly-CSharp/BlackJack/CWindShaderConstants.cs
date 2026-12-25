@@ -10,21 +10,21 @@ public class CWindShaderConstants
 
 		protected CShaderParameter[] m_shaderParameters;
 
-		internal CBase(int _1)
+		internal CBase(int p1)
 		{
-			m_shaderParameters = new CShaderParameter[_1];
-			for (int i = 0; i < _1; i++)
+			m_shaderParameters = new CShaderParameter[p1];
+			for (int i = 0; i < p1; i++)
 			{
 				m_shaderParameters[i] = new CShaderParameter();
 			}
 		}
 
-		internal CBase(CWindShaderConstants _1, int _1, int _1, int _1)
+		internal CBase(CWindShaderConstants p1, int p2, int p3, int p4)
 		{
-			m_shaderParameters = new CShaderParameter[_1];
-			for (int i = 0; i < _1; i++)
+			m_shaderParameters = new CShaderParameter[p3];
+			for (int i = 0; i < p3; i++)
 			{
-				m_shaderParameters[i] = new CShaderParameter(_1.m_shaderParameter, _1 + _1 * _1 + i);
+				m_shaderParameters[i] = new CShaderParameter(p1.m_shaderParameter, p2 + p4 * p3 + i);
 			}
 		}
 
@@ -47,9 +47,9 @@ public class CWindShaderConstants
 			m_intensity = 0f;
 		}
 
-		internal virtual void CopyFrom(CBase _1)
+		internal virtual void CopyFrom(CBase p1)
 		{
-			m_intensity = _1.m_intensity;
+			m_intensity = p1.m_intensity;
 		}
 	}
 
@@ -59,13 +59,13 @@ public class CWindShaderConstants
 
 		public float m_keep = 0.0001f;
 
-		internal CBaseWind(int _1)
-			: base(_1)
+		internal CBaseWind(int p1)
+			: base(p1)
 		{
 		}
 
-		internal CBaseWind(CWindShaderConstants _1, int _1, int _1, int _1)
-			: base(_1, _1, _1, _1)
+		internal CBaseWind(CWindShaderConstants p1, int p2, int p3, int p4)
+			: base(p1, p2, p3, p4)
 		{
 		}
 
@@ -85,11 +85,11 @@ public class CWindShaderConstants
 			base.RestoreDefault();
 		}
 
-		internal override void CopyFrom(CBase _1)
+		internal override void CopyFrom(CBase p1)
 		{
-			m_speed = ((CBaseWind)_1).m_speed;
-			m_keep = ((CBaseWind)_1).m_keep;
-			base.CopyFrom(_1);
+			m_speed = ((CBaseWind)p1).m_speed;
+			m_keep = ((CBaseWind)p1).m_keep;
+			base.CopyFrom(p1);
 		}
 	}
 
@@ -97,13 +97,13 @@ public class CWindShaderConstants
 	{
 		public float m_interval = 1f;
 
-		internal CPersistenceWind(int _1)
-			: base(_1)
+		internal CPersistenceWind(int p1)
+			: base(p1)
 		{
 		}
 
-		internal CPersistenceWind(CWindShaderConstants _1, int _1, int _1, int _1)
-			: base(_1, _1, _1, _1)
+		internal CPersistenceWind(CWindShaderConstants p1, int p2, int p3, int p4)
+			: base(p1, p2, p3, p4)
 		{
 		}
 
@@ -113,10 +113,10 @@ public class CWindShaderConstants
 			base.RestoreDefault();
 		}
 
-		internal override void CopyFrom(CBase _1)
+		internal override void CopyFrom(CBase p1)
 		{
-			m_interval = ((CPersistenceWind)_1).m_interval;
-			base.CopyFrom(_1);
+			m_interval = ((CPersistenceWind)p1).m_interval;
+			base.CopyFrom(p1);
 		}
 	}
 
@@ -131,8 +131,8 @@ public class CWindShaderConstants
 		{
 		}
 
-		internal CDirectionalWind(CWindShaderConstants _1, int _1)
-			: base(_1, _1.WindDirectionalConstantOffset, 2, _1)
+		internal CDirectionalWind(CWindShaderConstants p1, int p2)
+			: base(p1, p1.WindDirectionalConstantOffset, 2, p2)
 		{
 		}
 
@@ -159,11 +159,11 @@ public class CWindShaderConstants
 			base.RestoreDefault();
 		}
 
-		internal override void CopyFrom(CBase _1)
+		internal override void CopyFrom(CBase p1)
 		{
-			m_direction = ((CDirectionalWind)_1).m_direction;
-			m_startDistance = ((CDirectionalWind)_1).m_startDistance;
-			base.CopyFrom(_1);
+			m_direction = ((CDirectionalWind)p1).m_direction;
+			m_startDistance = ((CDirectionalWind)p1).m_startDistance;
+			base.CopyFrom(p1);
 		}
 	}
 
@@ -178,8 +178,8 @@ public class CWindShaderConstants
 		{
 		}
 
-		internal CPointWind(CWindShaderConstants _1, int _1)
-			: base(_1, _1.WindPointConstantOffset, 2, _1)
+		internal CPointWind(CWindShaderConstants p1, int p2)
+			: base(p1, p1.WindPointConstantOffset, 2, p2)
 		{
 		}
 
@@ -205,11 +205,11 @@ public class CWindShaderConstants
 			base.RestoreDefault();
 		}
 
-		internal override void CopyFrom(CBase _1)
+		internal override void CopyFrom(CBase p1)
 		{
-			m_position = ((CPointWind)_1).m_position;
-			m_distance = ((CPointWind)_1).m_distance;
-			base.CopyFrom(_1);
+			m_position = ((CPointWind)p1).m_position;
+			m_distance = ((CPointWind)p1).m_distance;
+			base.CopyFrom(p1);
 		}
 	}
 
@@ -219,13 +219,13 @@ public class CWindShaderConstants
 
 		public float m_distance;
 
-		public CGustWind(int _1)
-			: base(_1)
+		public CGustWind(int p1)
+			: base(p1)
 		{
 		}
 
-		internal CGustWind(CWindShaderConstants _1, int _1, int _1, int _1)
-			: base(_1, _1, _1, _1)
+		internal CGustWind(CWindShaderConstants p1, int p2, int p3, int p4)
+			: base(p1, p2, p3, p4)
 		{
 		}
 
@@ -236,11 +236,11 @@ public class CWindShaderConstants
 			base.RestoreDefault();
 		}
 
-		internal override void CopyFrom(CBase _1)
+		internal override void CopyFrom(CBase p1)
 		{
-			m_startTime = ((CGustWind)_1).m_startTime;
-			m_distance = ((CGustWind)_1).m_distance;
-			base.CopyFrom(_1);
+			m_startTime = ((CGustWind)p1).m_startTime;
+			m_distance = ((CGustWind)p1).m_distance;
+			base.CopyFrom(p1);
 		}
 	}
 
@@ -255,8 +255,8 @@ public class CWindShaderConstants
 		{
 		}
 
-		internal CGustDirectionalWind(CWindShaderConstants _1, int _1)
-			: base(_1, _1.GustWindDirectionalConstartOffset, 2, _1)
+		internal CGustDirectionalWind(CWindShaderConstants p1, int p2)
+			: base(p1, p1.GustWindDirectionalConstartOffset, 2, p2)
 		{
 		}
 
@@ -292,11 +292,11 @@ public class CWindShaderConstants
 			base.RestoreDefault();
 		}
 
-		internal override void CopyFrom(CBase _1)
+		internal override void CopyFrom(CBase p1)
 		{
-			m_direction = ((CGustDirectionalWind)_1).m_direction;
-			m_startDistance = ((CGustDirectionalWind)_1).m_startDistance;
-			base.CopyFrom(_1);
+			m_direction = ((CGustDirectionalWind)p1).m_direction;
+			m_startDistance = ((CGustDirectionalWind)p1).m_startDistance;
+			base.CopyFrom(p1);
 		}
 	}
 
@@ -309,8 +309,8 @@ public class CWindShaderConstants
 		{
 		}
 
-		internal CGustPointWind(CWindShaderConstants _1, int _1)
-			: base(_1, _1.GustWindPointConstantOffset, 2, _1)
+		internal CGustPointWind(CWindShaderConstants p1, int p2)
+			: base(p1, p1.GustWindPointConstantOffset, 2, p2)
 		{
 		}
 
@@ -334,10 +334,10 @@ public class CWindShaderConstants
 			base.RestoreDefault();
 		}
 
-		internal override void CopyFrom(CBase _1)
+		internal override void CopyFrom(CBase p1)
 		{
-			m_position = ((CGustPointWind)_1).m_position;
-			base.CopyFrom(_1);
+			m_position = ((CGustPointWind)p1).m_position;
+			base.CopyFrom(p1);
 		}
 	}
 
@@ -352,8 +352,8 @@ public class CWindShaderConstants
 		{
 		}
 
-		internal CPointPressure(CWindShaderConstants _1, int _1)
-			: base(_1, _1.PressurePointConstantOffset, 2, _1)
+		internal CPointPressure(CWindShaderConstants p1, int p2)
+			: base(p1, p1.PressurePointConstantOffset, 2, p2)
 		{
 		}
 
@@ -384,11 +384,11 @@ public class CWindShaderConstants
 			base.RestoreDefault();
 		}
 
-		internal override void CopyFrom(CBase _1)
+		internal override void CopyFrom(CBase p1)
 		{
-			m_position = ((CPointPressure)_1).m_position;
-			m_radius = ((CPointPressure)_1).m_radius;
-			base.CopyFrom(_1);
+			m_position = ((CPointPressure)p1).m_position;
+			m_radius = ((CPointPressure)p1).m_radius;
+			base.CopyFrom(p1);
 		}
 	}
 
@@ -430,14 +430,14 @@ public class CWindShaderConstants
 
 	internal int UniformWindConstantOffset => PressurePointConstantOffset + m_numPressurePoint * 2;
 
-	public CWindShaderConstants(int _1 = 4, int _1 = 4, int _1 = 4, int _1 = 4, int _1 = 4)
+	public CWindShaderConstants(int p1 = 4, int p2 = 4, int p3 = 4, int p4 = 4, int p5 = 4)
 	{
-		m_numDirectionalWind = _1;
-		m_numPointWind = _1;
-		m_numGustDirectionalWind = _1;
-		m_numGustPointWind = _1;
-		m_numPressurePoint = _1;
-		m_shaderParameter = new CArrayShaderParameter("_GlobalWindConstants", m_numDirectionalWind * 2 + m_numPointWind * 2 + m_numGustDirectionalWind * 2 + m_numGustPointWind * 2 + _1 * 2 + 1);
+		m_numDirectionalWind = p1;
+		m_numPointWind = p2;
+		m_numGustDirectionalWind = p3;
+		m_numGustPointWind = p4;
+		m_numPressurePoint = p5;
+		m_shaderParameter = new CArrayShaderParameter("_GlobalWindConstants", m_numDirectionalWind * 2 + m_numPointWind * 2 + m_numGustDirectionalWind * 2 + m_numGustPointWind * 2 + p5 * 2 + 1);
 		m_winds = new CBase[m_numDirectionalWind + m_numPointWind + m_numGustDirectionalWind + m_numPressurePoint + m_numGustPointWind];
 		int num = 0;
 		for (int i = 0; i < m_numDirectionalWind; i++)
@@ -477,53 +477,53 @@ public class CWindShaderConstants
 		m_shaderParameter.UpdateShaderParameter();
 	}
 
-	public CDirectionalWind GetDirectionalWind(int _1 = 0)
+	public CDirectionalWind GetDirectionalWind(int p1 = 0)
 	{
-		if (_1 >= m_numDirectionalWind)
+		if (p1 >= m_numDirectionalWind)
 		{
 			return null;
 		}
-		return m_winds[_1] as CDirectionalWind;
+		return m_winds[p1] as CDirectionalWind;
 	}
 
-	public CPointWind GetPointWind(int _1 = 0)
+	public CPointWind GetPointWind(int p1 = 0)
 	{
 		int numDirectionalWind = m_numDirectionalWind;
-		if (_1 >= m_numPointWind)
+		if (p1 >= m_numPointWind)
 		{
 			return null;
 		}
-		return m_winds[numDirectionalWind + _1] as CPointWind;
+		return m_winds[numDirectionalWind + p1] as CPointWind;
 	}
 
-	public CGustDirectionalWind GetGustDirectionalWind(int _1 = 0)
+	public CGustDirectionalWind GetGustDirectionalWind(int p1 = 0)
 	{
 		int num = m_numDirectionalWind + m_numPointWind;
-		if (_1 >= m_numGustDirectionalWind)
+		if (p1 >= m_numGustDirectionalWind)
 		{
 			return null;
 		}
-		return m_winds[num + _1] as CGustDirectionalWind;
+		return m_winds[num + p1] as CGustDirectionalWind;
 	}
 
-	public CGustPointWind GetGustPointWind(int _1 = 0)
+	public CGustPointWind GetGustPointWind(int p1 = 0)
 	{
 		int num = m_numDirectionalWind + m_numPointWind + m_numGustDirectionalWind;
-		if (_1 >= m_numGustPointWind)
+		if (p1 >= m_numGustPointWind)
 		{
 			return null;
 		}
-		return m_winds[num + _1] as CGustPointWind;
+		return m_winds[num + p1] as CGustPointWind;
 	}
 
-	public CPointPressure GetPressurePoint(int _1 = 0)
+	public CPointPressure GetPressurePoint(int p1 = 0)
 	{
 		int num = m_numDirectionalWind + m_numPointWind + m_numGustDirectionalWind + m_numGustPointWind;
-		if (_1 >= m_numPressurePoint)
+		if (p1 >= m_numPressurePoint)
 		{
 			return null;
 		}
-		return m_winds[num + _1] as CPointPressure;
+		return m_winds[num + p1] as CPointPressure;
 	}
 
 	public void RestoreDefault()

@@ -223,7 +223,7 @@ public class MoziRoadMainUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_levelScrollItem.SetActiveSafely(_1: false);
+		m_levelScrollItem.SetActiveSafely(p2: false);
 		m_mapCtrl = m_bgMap.GetOrAddComponent<MoziRoadMapUIController>();
 		InitSlot(m_slotObj1, 0);
 		InitSlot(m_slotObj2, 1);
@@ -258,46 +258,46 @@ public class MoziRoadMainUIController : UIControllerBase
 		{
 			GameObjectUtility.AddControllerToGameObject<MoziRoadRecommandHeroItemUIController>(m_recommondHeroItemObj);
 			m_recommendHeroPool.Setup(m_recommondHeroItemObj, m_recommondHeroListRoot);
-			m_recommondHeroItemObj.SetActiveSafely(_1: false);
+			m_recommondHeroItemObj.SetActiveSafely(p2: false);
 		}
 		if (m_recommendHeroTipText != null)
 		{
-			m_recommendHeroTipText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziRecommendHeroTip));
+			m_recommendHeroTipText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_MoziRecommendHeroTip));
 		}
 	}
 
-	public UIProcess GetOpenProcess(bool _1, bool _1)
+	public UIProcess GetOpenProcess(bool p1, bool p2)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "ShowStory" : "ShowChallenge", _1, _1: true);
-		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_wheelStateCtrl, _1 ? "StartStroy" : "StartChallenge", _1, _1: true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "ShowStory" : "ShowChallenge", p2, p4: true);
+		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_wheelStateCtrl, p1 ? "StartStroy" : "StartChallenge", p2, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo, uIPlayingEffectInfo2);
 	}
 
 	public UIProcess GetGoChallengeProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_goChallengeStateCtrl, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_goChallengeStateCtrl, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public UIProcess GetSlotFocusProcess(int _1, bool _1)
+	public UIProcess GetSlotFocusProcess(int p1, bool p2)
 	{
-		int num = (_1 ? (_1 * 2) : (_1 * 2 + 1));
+		int num = (p2 ? (p1 * 2) : (p1 * 2 + 1));
 		if (num < 0 || num >= m_slotPlayInfoCacheArr.Length)
 		{
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel);
 		}
 		if (m_slotPlayInfoCacheArr[num] == null)
 		{
-			string text = string.Format("{0}{1}", _1 ? "OpenSlot" : "CloseSlot", _1 + 1);
-			m_slotPlayInfoCacheArr[num] = new UIPlayingEffectInfo(m_middleGroupStateCtrl, text, false, true);
+			string p3 = string.Format("{0}{1}", p2 ? "OpenSlot" : "CloseSlot", p1 + 1);
+			m_slotPlayInfoCacheArr[num] = new UIPlayingEffectInfo(m_middleGroupStateCtrl, p3, p3: false, p4: true);
 		}
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, m_slotPlayInfoCacheArr[num]);
 	}
 
-	public void SwitchView(bool _1)
+	public void SwitchView(bool p1)
 	{
-		m_switchStateCtrl.SetToUIStateExtra(_1 ? "Story" : "Challenge");
-		m_wheelStateCtrl.SetToUIStateExtra(_1 ? "SelectStory" : "SelectChallenge");
+		m_switchStateCtrl.SetToUIStateExtra(p1 ? "Story" : "Challenge");
+		m_wheelStateCtrl.SetToUIStateExtra(p1 ? "SelectStory" : "SelectChallenge");
 	}
 
 	public void PlayCantChange()
@@ -312,37 +312,37 @@ public class MoziRoadMainUIController : UIControllerBase
 
 	public void Freeze()
 	{
-		m_mapCtrl.SetMapFreeze(_1: true);
+		m_mapCtrl.SetMapFreeze(p1: true);
 		m_rootStateCtrl.SetToUIStateExtra("ShowStory");
 		m_rootStateCtrl.Pause();
 	}
 
 	public void UnFreeze()
 	{
-		m_mapCtrl.SetMapFreeze(_1: false);
+		m_mapCtrl.SetMapFreeze(p1: false);
 		UpdateMapCtrl();
 	}
 
-	public void UpdateStoryView(List<MoziRoadStoryLevelItemData> _1, int _1)
+	public void UpdateStoryView(List<MoziRoadStoryLevelItemData> p1, int p2)
 	{
 		m_isShowStory = true;
 		m_levelDatas.Clear();
-		m_levelDatas.AddRange(_1);
-		UpdateScrollList(_1);
+		m_levelDatas.AddRange(p1);
+		UpdateScrollList(p2);
 		UpdateBtns();
 		UpdateRedPoints();
 	}
 
-	public void UpdateChallengeView(int[] _1, bool _1)
+	public void UpdateChallengeView(int[] p1, bool p2)
 	{
 		m_isShowStory = false;
 		m_isCanPlayScoreAnim = false;
 		m_bossInfoId = 0;
 		UpdateBossInfo();
 		UpdateRecommendHeroList();
-		UpdateChallengeInfo(_1, _1);
-		UpdateSlots(_1);
-		UpdateCoreQuality(_1);
+		UpdateChallengeInfo(p1, p2);
+		UpdateSlots(p1);
+		UpdateCoreQuality(p1);
 		UpdateBtns();
 		UpdateRedPoints();
 		ConfigDataEquipSeparatorTypeInfo equipSeparatorTypeInfoByActivity = EquipSeparatorWrapper.GetEquipSeparatorTypeInfoByActivity(OperationalActivityType.OperationalActivityType_MotseTheroy, MoziRoadUITask.s_moziActivityId);
@@ -355,18 +355,18 @@ public class MoziRoadMainUIController : UIControllerBase
 		m_rewardBtnRedPoint.SetActive(MoziRoadUtils.IsScoreRewardShowRedPoint(MoziRoadUITask.s_moziContentId));
 	}
 
-	private void InitSlot(GameObject _1, int _1)
+	private void InitSlot(GameObject p1, int p2)
 	{
-		MoziRoadMainUISlotController moziRoadMainUISlotController = GameObjectUtility.AddControllerToGameObject<MoziRoadMainUISlotController>(_1);
-		moziRoadMainUISlotController.Init(_1);
+		MoziRoadMainUISlotController moziRoadMainUISlotController = GameObjectUtility.AddControllerToGameObject<MoziRoadMainUISlotController>(p1);
+		moziRoadMainUISlotController.Init(p2);
 		moziRoadMainUISlotController.EventOnSlotBtnClick = OnSlotBtnClick;
-		m_slots[_1] = moziRoadMainUISlotController;
+		m_slots[p2] = moziRoadMainUISlotController;
 	}
 
-	private void UpdateScrollList(int _1)
+	private void UpdateScrollList(int p1)
 	{
 		ClearLevelList();
-		int num = 0;
+		int p2 = 0;
 		for (int i = 0; i < m_levelDatas.Count; i++)
 		{
 			MoziRoadLevelItemController item = GetItem(i);
@@ -374,25 +374,25 @@ public class MoziRoadMainUIController : UIControllerBase
 			m_rollScrollView.m_listRollItems.Add(item);
 			if (m_levelDatas.get_Item(i).isLevelUnlock)
 			{
-				num = i;
+				p2 = i;
 			}
 		}
-		m_rollScrollView.Initlize(num);
+		m_rollScrollView.Initlize(p2);
 	}
 
 	private void ClearLevelList()
 	{
 		for (int i = 0; i < m_levelItems.Count; i++)
 		{
-			m_levelItems.get_Item(i).SetActiveSafely(_1: false);
+			m_levelItems.get_Item(i).SetActiveSafely(p2: false);
 		}
 		m_rollScrollView.Clear();
 		m_curLevelItem = null;
 	}
 
-	private MoziRoadLevelItemController GetItem(int _1)
+	private MoziRoadLevelItemController GetItem(int p1)
 	{
-		if (m_levelItems.Count <= _1)
+		if (m_levelItems.Count <= p1)
 		{
 			GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_levelScrollItem);
 			gameObject.transform.SetParent(m_rollScrollView.transform, worldPositionStays: false);
@@ -404,7 +404,7 @@ public class MoziRoadMainUIController : UIControllerBase
 			m_levelItems.Add(moziRoadLevelItemController);
 			return moziRoadLevelItemController;
 		}
-		MoziRoadLevelItemController moziRoadLevelItemController2 = m_levelItems.get_Item(_1);
+		MoziRoadLevelItemController moziRoadLevelItemController2 = m_levelItems.get_Item(p1);
 		moziRoadLevelItemController2.gameObject.SetActive(value: true);
 		return moziRoadLevelItemController2;
 	}
@@ -433,19 +433,19 @@ public class MoziRoadMainUIController : UIControllerBase
 		{
 			foreach (MoziRoadBossFeatureItemUIController bossFeatureObj in m_bossFeatureObjList)
 			{
-				bossFeatureObj.SetActiveSafely(_1: false);
+				bossFeatureObj.SetActiveSafely(p2: false);
 			}
 			int num = 0;
 			string[] array3 = array;
-			foreach (string text in array3)
+			foreach (string p in array3)
 			{
 				if (!m_bossFeatureObjList.IsIndexValid(num))
 				{
 					break;
 				}
 				MoziRoadBossFeatureItemUIController moziRoadBossFeatureItemUIController = m_bossFeatureObjList.get_Item(num);
-				moziRoadBossFeatureItemUIController.UpdateItem(num, text);
-				moziRoadBossFeatureItemUIController.SetActiveSafely(_1: true);
+				moziRoadBossFeatureItemUIController.UpdateItem(num, p);
+				moziRoadBossFeatureItemUIController.SetActiveSafely(p2: true);
 				num++;
 			}
 		}
@@ -458,7 +458,7 @@ public class MoziRoadMainUIController : UIControllerBase
 		{
 			if (!array.IsIndexValid(num2) || !array2.IsIndexValid(num2))
 			{
-				bossFeatureDescObj.SetActiveSafely(_1: false);
+				bossFeatureDescObj.SetActiveSafely(p2: false);
 			}
 			else
 			{
@@ -466,11 +466,11 @@ public class MoziRoadMainUIController : UIControllerBase
 				Text component2 = bossFeatureDescObj.transform.GetChild(2).GetComponent<Text>();
 				component.SetTextSafely(array[num2]);
 				component2.SetTextSafely(array2[num2]);
-				bossFeatureDescObj.SetActiveSafely(_1: true);
+				bossFeatureDescObj.SetActiveSafely(p2: true);
 			}
 			num2++;
 		}
-		m_bossFeatureDetailPanelStateCtrl.SetToUIStateExtra("Close", true);
+		m_bossFeatureDetailPanelStateCtrl.SetToUIStateExtra("Close", p2: true);
 	}
 
 	private void UpdateRecommendHeroList()
@@ -483,9 +483,9 @@ public class MoziRoadMainUIController : UIControllerBase
 		m_recommendHeroPool.Deactive();
 		foreach (int item in recommendHeroList)
 		{
-			bool  = false;
-			MoziRoadRecommandHeroItemUIController moziRoadRecommandHeroItemUIController = m_recommendHeroPool.Allocate(out );
-			if ()
+			bool p = false;
+			MoziRoadRecommandHeroItemUIController moziRoadRecommandHeroItemUIController = m_recommendHeroPool.Allocate(out p);
+			if (p)
 			{
 				moziRoadRecommandHeroItemUIController.Init();
 			}
@@ -493,25 +493,25 @@ public class MoziRoadMainUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateChallengeInfo(int[] _1, bool _1)
+	private void UpdateChallengeInfo(int[] p1, bool p2)
 	{
 		int num = 0;
-		int num2 = playerContext.GamePlayer._0024dZD(MoziRoadUITask.s_moziContentId);
-		int num3 = _1[0];
+		int num2 = playerContext.GamePlayer._0024fAe(MoziRoadUITask.s_moziContentId);
+		int num3 = p1[0];
 		ConfigDataMoziCoreUnit configDataMoziCoreUnit = ((num3 > 0) ? ConfigDataLoader.Instance.GetConfigDataMoziCoreUnit(num3) : null);
 		if (configDataMoziCoreUnit != null)
 		{
 			m_tempIntList.Clear();
-			for (int i = 1; i < _1.Length; i++)
+			for (int i = 1; i < p1.Length; i++)
 			{
-				if (_1[i] > 0)
+				if (p1[i] > 0)
 				{
-					m_tempIntList.Add(_1[i]);
+					m_tempIntList.Add(p1[i]);
 				}
 			}
 			int count = m_tempIntList.Count;
 			m_bossInfoId = MoziRoadSkillTree.ResolveMapid(MoziRoadUITask.s_moziContentId, num3, m_tempIntList, null);
-			num = playerContext.GamePlayer._0024nZD(m_bossInfoId);
+			num = playerContext.GamePlayer._0024pAe(m_bossInfoId);
 			m_bossLevelText.text = configDataMoziCoreUnit.BossLevel.ToString();
 			m_bossSkillNumText.text = count.ToString();
 		}
@@ -522,10 +522,10 @@ public class MoziRoadMainUIController : UIControllerBase
 			m_bossSkillNumText.text = "0";
 		}
 		m_bestScoreText.text = num2.ToString();
-		SetMaxScore(num, _1);
+		SetMaxScore(num, p2);
 		if (MoziRoadUtils.IsNeedTicket(MoziRoadUITask.s_moziContentId))
 		{
-			m_leftTimeObj.SetActiveSafely(_1: true);
+			m_leftTimeObj.SetActiveSafely(p2: true);
 			int maxTicket = MoziRoadUtils.GetMaxTicket(MoziRoadUITask.s_moziContentId);
 			int num4 = Mathf.Min(MoziRoadUtils.GetUsedTicket(MoziRoadUITask.s_moziContentId), maxTicket);
 			int num5 = maxTicket - num4;
@@ -540,48 +540,48 @@ public class MoziRoadMainUIController : UIControllerBase
 		}
 		else
 		{
-			m_leftTimeObj.SetActiveSafely(_1: false);
+			m_leftTimeObj.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void UpdateSlots(int[] _1)
+	private void UpdateSlots(int[] p1)
 	{
-		int num = _1[0];
+		int num = p1[0];
 		ConfigDataMoziCoreUnit configDataMoziCoreUnit = ((num > 0) ? ConfigDataLoader.Instance.GetConfigDataMoziCoreUnit(num) : null);
 		if (configDataMoziCoreUnit != null)
 		{
 			MoziRoadMainUISlotController obj = m_slots[0];
 			obj.SetUIState(MoziRoadMainUISlotController.UIState.Normal);
 			obj.SetIcon(configDataMoziCoreUnit.Icon);
-			obj.SetRedPoint(_1: false);
+			obj.SetRedPoint(p1: false);
 			int num2 = 0;
 			for (int i = 1; i < m_slots.Length; i++)
 			{
-				if (_1[i] > 0)
+				if (p1[i] > 0)
 				{
 					num2++;
 					MoziRoadMainUISlotController obj2 = m_slots[i];
-					ConfigDataMoziSkillUnit configDataMoziSkillUnit = ConfigDataLoader.Instance.GetConfigDataMoziSkillUnit(_1[i]);
+					ConfigDataMoziSkillUnit configDataMoziSkillUnit = ConfigDataLoader.Instance.GetConfigDataMoziSkillUnit(p1[i]);
 					obj2.SetUIState(MoziRoadMainUISlotController.UIState.Normal);
 					obj2.SetIcon((configDataMoziSkillUnit != null) ? configDataMoziSkillUnit.Icon : string.Empty);
-					obj2.SetRedPoint(_1: false);
+					obj2.SetRedPoint(p1: false);
 				}
 			}
 			for (int j = 1; j < m_slots.Length; j++)
 			{
-				if (_1[j] <= 0)
+				if (p1[j] <= 0)
 				{
 					MoziRoadMainUISlotController moziRoadMainUISlotController = m_slots[j];
 					if (num2 < configDataMoziCoreUnit.BossSkillNum)
 					{
 						num2++;
 						moziRoadMainUISlotController.SetUIState(MoziRoadMainUISlotController.UIState.Empty);
-						moziRoadMainUISlotController.SetRedPoint(_1: false);
+						moziRoadMainUISlotController.SetRedPoint(p1: false);
 					}
 					else
 					{
 						moziRoadMainUISlotController.SetUIState(MoziRoadMainUISlotController.UIState.Lock);
-						moziRoadMainUISlotController.SetRedPoint(_1: false);
+						moziRoadMainUISlotController.SetRedPoint(p1: false);
 					}
 				}
 			}
@@ -590,58 +590,58 @@ public class MoziRoadMainUIController : UIControllerBase
 		{
 			MoziRoadMainUISlotController obj3 = m_slots[0];
 			obj3.SetUIState(MoziRoadMainUISlotController.UIState.Empty);
-			obj3.SetRedPoint(_1: false);
+			obj3.SetRedPoint(p1: false);
 			for (int k = 1; k < m_slots.Length; k++)
 			{
 				m_slots[k].SetUIState(MoziRoadMainUISlotController.UIState.Lock);
-				m_slots[k].SetRedPoint(_1: false);
+				m_slots[k].SetRedPoint(p1: false);
 			}
 		}
 	}
 
-	private void UpdateCoreQuality(int[] _1)
+	private void UpdateCoreQuality(int[] p1)
 	{
-		int num = _1[0];
+		int num = p1[0];
 		ConfigDataMoziCoreUnit configDataMoziCoreUnit = ((num > 0) ? ConfigDataLoader.Instance.GetConfigDataMoziCoreUnit(num) : null);
-		string text = "None";
+		string p2 = "None";
 		m_chanllengeAttackTipsText.SetActiveSafely(configDataMoziCoreUnit != null && configDataMoziCoreUnit.SkillStage == 1);
 		if (configDataMoziCoreUnit != null)
 		{
 			switch (configDataMoziCoreUnit.CoreQuality)
 			{
 			case 1:
-				text = "None";
+				p2 = "None";
 				break;
 			case 2:
-				text = "N";
+				p2 = "N";
 				break;
 			case 3:
-				text = "R";
+				p2 = "R";
 				break;
 			case 4:
-				text = "SR";
+				p2 = "SR";
 				break;
 			case 5:
-				text = "SSR";
+				p2 = "SSR";
 				break;
 			}
 		}
 		if (m_coreQualityStateCtrl != null)
 		{
-			m_coreQualityStateCtrl.SetToUIStateExtra(text);
+			m_coreQualityStateCtrl.SetToUIStateExtra(p2);
 		}
 	}
 
 	private void UpdateBtns()
 	{
-		string text = ((!OperateActivityUIUtil.GetActivityInfo(MoziRoadUITask.s_moziActivityId)._0024QIe().IsResident) ? "Normal" : "None");
+		string p = ((!OperateActivityUIUtil.GetActivityInfo(MoziRoadUITask.s_moziActivityId)._0024Fke().IsResident) ? "Normal" : "None");
 		if (m_rankBtnStateCtrl != null)
 		{
-			m_rankBtnStateCtrl.SetToUIStateExtra(text);
+			m_rankBtnStateCtrl.SetToUIStateExtra(p);
 		}
 		if (m_rankBtnStateCtrl2 != null)
 		{
-			m_rankBtnStateCtrl2.SetToUIStateExtra(text);
+			m_rankBtnStateCtrl2.SetToUIStateExtra(p);
 		}
 		if (!m_isShowStory)
 		{
@@ -659,17 +659,17 @@ public class MoziRoadMainUIController : UIControllerBase
 		}
 	}
 
-	private void SetMaxScore(int _1, bool _1)
+	private void SetMaxScore(int p1, bool p2)
 	{
-		if (!_1 || m_maxScore == _1)
+		if (!p2 || m_maxScore == p1)
 		{
-			m_curScore = (m_maxScore = _1);
+			m_curScore = (m_maxScore = p1);
 			m_maxScoreText.text = m_maxScore.ToString();
 			return;
 		}
 		m_isCanPlayScoreAnim = false;
 		m_curScore = m_maxScore;
-		m_maxScore = _1;
+		m_maxScore = p1;
 		m_timer = 0f;
 		float num = Mathf.Ceil(m_timerDuration / m_timerInterval);
 		m_scoreIncrease = Mathf.CeilToInt((float)Mathf.Abs(m_maxScore - m_curScore) / num);
@@ -698,46 +698,46 @@ public class MoziRoadMainUIController : UIControllerBase
 		}
 	}
 
-	private void OnLevelItemClick(MoziRoadLevelItemController _1)
+	private void OnLevelItemClick(MoziRoadLevelItemController p1)
 	{
-		if (m_curLevelItem == _1)
+		if (m_curLevelItem == p1)
 		{
 			if (ItemClickCallback != null)
 			{
-				ItemClickCallback(_1.Data);
+				ItemClickCallback(p1.Data);
 			}
 		}
 		else
 		{
-			m_rollScrollView.SetTargetItemIndex(_1);
-			m_curLevelItem = _1;
+			m_rollScrollView.SetTargetItemIndex(p1);
+			m_curLevelItem = p1;
 			UpdateMapCtrl();
 		}
 	}
 
-	private void OnLevelItemSelect(MoziRoadLevelItemController _1)
+	private void OnLevelItemSelect(MoziRoadLevelItemController p1)
 	{
-		bool flag = m_curLevelItem != _1;
-		m_curLevelItem = _1;
+		bool flag = m_curLevelItem != p1;
+		m_curLevelItem = p1;
 		if (flag)
 		{
 			UpdateMapCtrl();
 			if (ItemSelectCallback != null)
 			{
-				ItemSelectCallback(_1.Data);
+				ItemSelectCallback(p1.Data);
 			}
 		}
 	}
 
-	private void OnSlotBtnClick(int _1, MoziRoadMainUISlotController _1)
+	private void OnSlotBtnClick(int p1, MoziRoadMainUISlotController p2)
 	{
 		if (SlotClickCallback != null)
 		{
-			SlotClickCallback(_1, _1);
+			SlotClickCallback(p1, p2);
 		}
 	}
 
-	private void OnBossFeatureButtonClick(int _1)
+	private void OnBossFeatureButtonClick(int p1)
 	{
 		if (MoziRoadUtils.GetBossFeatureInfo(MoziRoadUITask.s_moziContentId) != null && !(m_bossFeatureDetailPanelStateCtrl == null))
 		{
@@ -745,7 +745,7 @@ public class MoziRoadMainUIController : UIControllerBase
 		}
 	}
 
-	private void OnBossFeaturePanelCloseButtonClick(UIControllerBase _1)
+	private void OnBossFeaturePanelCloseButtonClick(UIControllerBase p1)
 	{
 		if (!(m_bossFeatureDetailPanelStateCtrl == null))
 		{
@@ -753,7 +753,7 @@ public class MoziRoadMainUIController : UIControllerBase
 		}
 	}
 
-	private void OnRecommendHeroDescButtonClick(UIControllerBase _1)
+	private void OnRecommendHeroDescButtonClick(UIControllerBase p1)
 	{
 		if (!(m_recommendHeroDescPanelStateCtrl == null))
 		{
@@ -771,30 +771,30 @@ public class MoziRoadMainUIController : UIControllerBase
 	[ContextMenu("删除保存技能")]
 	private void ClearLocalSavedSlotID()
 	{
-		PlayerPrefs.DeleteKey(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadSlotIDArr, playerContext.GamePlayer._0024ojD(), MoziRoadUITask.s_moziContentId));
+		PlayerPrefs.DeleteKey(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadSlotIDArr, playerContext.GamePlayer._0024qkD(), MoziRoadUITask.s_moziContentId));
 	}
 
 	[ContextMenu("删除通关")]
 	private void ClearLocalSavedPassLevel()
 	{
-		PlayerPrefs.DeleteKey(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadPassLevel, playerContext.GamePlayer._0024ojD(), MoziRoadUITask.s_moziContentId));
+		PlayerPrefs.DeleteKey(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadPassLevel, playerContext.GamePlayer._0024qkD(), MoziRoadUITask.s_moziContentId));
 	}
 
 	[ContextMenu("删除每日任务")]
 	private void ClearLocalSavedDailyMission()
 	{
-		PlayerPrefs.DeleteKey(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadDailyMissionCheck, playerContext.GamePlayer._0024ojD(), MoziRoadUITask.s_moziContentId));
+		PlayerPrefs.DeleteKey(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadDailyMissionCheck, playerContext.GamePlayer._0024qkD(), MoziRoadUITask.s_moziContentId));
 	}
 
 	[ContextMenu("删除首次打开")]
 	private void ClearFirstOpen()
 	{
-		PlayerPrefs.SetInt(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadOpenDialog_1, playerContext.GamePlayer._0024ojD(), MoziRoadUITask.s_moziContentId), -1);
+		PlayerPrefs.SetInt(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadOpenDialog_1, playerContext.GamePlayer._0024qkD(), MoziRoadUITask.s_moziContentId), -1);
 	}
 
 	[ContextMenu("删除每日墨子道")]
 	private void ClearDailyMoziRoad()
 	{
-		PlayerPrefs.DeleteKey(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadDailyCheck, playerContext.GamePlayer._0024ojD(), MoziRoadUITask.s_moziContentId, MoziRoadUITask.s_moziContentId));
+		PlayerPrefs.DeleteKey(string.Format(MoziRoadUtils.s_playerPrefsMoziRoadDailyCheck, playerContext.GamePlayer._0024qkD(), MoziRoadUITask.s_moziContentId, MoziRoadUITask.s_moziContentId));
 	}
 }

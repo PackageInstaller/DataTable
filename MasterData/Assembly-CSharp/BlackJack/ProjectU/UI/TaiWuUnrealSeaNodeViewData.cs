@@ -166,10 +166,10 @@ public class TaiWuUnrealSeaNodeViewData
 	{
 		get
 		{
-			int ;
+			int p;
 			if (GameStaticVar.gamePlayer != null)
 			{
-				return GameStaticVar.gamePlayer._0024PzD(ActivityId, UnrealSeaInfoId, out );
+				return GameStaticVar.gamePlayer._0024Rae(ActivityId, UnrealSeaInfoId, out p);
 			}
 			return false;
 		}
@@ -181,7 +181,7 @@ public class TaiWuUnrealSeaNodeViewData
 		{
 			if (GameStaticVar.gamePlayer != null)
 			{
-				return GameStaticVar.gamePlayer._0024OzD(UnrealSeaInfoId);
+				return GameStaticVar.gamePlayer._0024Qae(UnrealSeaInfoId);
 			}
 			return false;
 		}
@@ -285,10 +285,10 @@ public class TaiWuUnrealSeaNodeViewData
 
 	public Vector2Int Grid => new Vector2Int(GridX, GridY);
 
-	public TaiWuUnrealSeaNodeViewData(TaiWuUnrealSeaViewData _1, ConfigDataTaiWuUnrealSeaNodeClientInfo _1)
+	public TaiWuUnrealSeaNodeViewData(TaiWuUnrealSeaViewData p1, ConfigDataTaiWuUnrealSeaNodeClientInfo p2)
 	{
-		Owner = _1;
-		NodeConfig = _1;
+		Owner = p1;
+		NodeConfig = p2;
 	}
 
 	public int GetDialogId()
@@ -301,7 +301,7 @@ public class TaiWuUnrealSeaNodeViewData
 		List<int> levelIdList = LevelIdList;
 		for (int i = 0; i < levelIdList.Count; i++)
 		{
-			if (GameStaticVar.gamePlayer == null || !GameStaticVar.gamePlayer._0024ozD(levelIdList.get_Item(i)))
+			if (GameStaticVar.gamePlayer == null || !GameStaticVar.gamePlayer._0024qae(levelIdList.get_Item(i)))
 			{
 				return levelIdList.get_Item(i);
 			}
@@ -330,16 +330,16 @@ public class TaiWuUnrealSeaNodeViewData
 		{
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024ozD(levelIdList.get_Item(0));
+		return GameStaticVar.gamePlayer._0024qae(levelIdList.get_Item(0));
 	}
 
-	public bool TryBuildMovePassGrids(Vector2Int _1, List<Vector2Int> _1)
+	public bool TryBuildMovePassGrids(Vector2Int p1, List<Vector2Int> p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return false;
 		}
-		_1.Clear();
+		p2.Clear();
 		if (NodeConfig == null || NodeConfig.Gridlist == null || NodeConfig.Gridlist.Count == 0)
 		{
 			return true;
@@ -352,9 +352,9 @@ public class TaiWuUnrealSeaNodeViewData
 		for (int i = 0; i < NodeConfig.Gridlist.Count; i += 2)
 		{
 			Vector2Int vector2Int = new Vector2Int(NodeConfig.Gridlist.get_Item(i), NodeConfig.Gridlist.get_Item(i + 1));
-			if (!(vector2Int == _1))
+			if (!(vector2Int == p1))
 			{
-				_1.Add(vector2Int);
+				p2.Add(vector2Int);
 			}
 		}
 		return true;

@@ -61,66 +61,66 @@ public class GiftBuyCtrl : UIControllerBase
 		});
 	}
 
-	public void Show(GiftWareItemData _1)
+	public void Show(GiftWareItemData p1)
 	{
-		if (_1.ItemCfg.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_FixedTime && _1.ItemCfg.StoreItemRefreshParam == 1)
+		if (p1.ItemCfg.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_FixedTime && p1.ItemCfg.StoreItemRefreshParam == 1)
 		{
-			m_goBuyOneDay.SetActiveSafely(_1: true);
-			m_btnBuyOne.SetActiveSafely(_1: true);
-			string text = "NTD";
-			double price = _1.ItemCfg.Price;
-			m_buyOneState.ShowBuyPrice(CurrencyType.CurrencyType_Unknow, price, text);
-			m_buyOneState.CheckShowVoucher(_1.ItemCfg);
-			ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1.ItemCfg.Group);
+			m_goBuyOneDay.SetActiveSafely(p2: true);
+			m_btnBuyOne.SetActiveSafely(p2: true);
+			string p2 = "NTD";
+			double price = p1.ItemCfg.Price;
+			m_buyOneState.ShowBuyPrice(CurrencyType.CurrencyType_Unknow, price, p2);
+			m_buyOneState.CheckShowVoucher(p1.ItemCfg);
+			ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p1.ItemCfg.Group);
 			if (configDataGiftStoreItemInfo != null)
 			{
-				m_goBuySevenDay.SetActiveSafely(_1: true);
-				m_btnBuySeven.SetActiveSafely(_1: true);
-				text = "NTD";
+				m_goBuySevenDay.SetActiveSafely(p2: true);
+				m_btnBuySeven.SetActiveSafely(p2: true);
+				p2 = "NTD";
 				price = configDataGiftStoreItemInfo.Price;
-				m_buySevenState.ShowBuyPrice(CurrencyType.CurrencyType_Unknow, price, text);
+				m_buySevenState.ShowBuyPrice(CurrencyType.CurrencyType_Unknow, price, p2);
 				m_buySevenState.CheckShowVoucher(configDataGiftStoreItemInfo);
 				m_stateBuyOne.SetToUIStateExtra("Left");
 			}
 			else
 			{
-				m_goBuySevenDay.SetActiveSafely(_1: false);
-				m_btnBuySeven.SetActiveSafely(_1: false);
+				m_goBuySevenDay.SetActiveSafely(p2: false);
+				m_btnBuySeven.SetActiveSafely(p2: false);
 				m_stateBuyOne.SetToUIStateExtra("Middle");
 			}
 		}
 		else
 		{
 			m_stateBuyOne.SetToUIStateExtra("Middle");
-			m_goBuyOneDay.SetActiveSafely(_1: false);
-			m_btnBuyOne.SetActiveSafely(_1: true);
-			m_goBuySevenDay.SetActiveSafely(_1: false);
-			m_btnBuySeven.SetActiveSafely(_1: false);
-			string text2 = "NTD";
-			double price2 = _1.ItemCfg.Price;
-			bool flag = _1.IsLevelGift || _1.IsNewPlayerLimitGift;
-			m_buyOneState.ShowBuyPrice(CurrencyType.CurrencyType_Unknow, price2, text2, flag);
-			m_buyOneState.CheckShowVoucher(_1.ItemCfg);
+			m_goBuyOneDay.SetActiveSafely(p2: false);
+			m_btnBuyOne.SetActiveSafely(p2: true);
+			m_goBuySevenDay.SetActiveSafely(p2: false);
+			m_btnBuySeven.SetActiveSafely(p2: false);
+			string p3 = "NTD";
+			double price2 = p1.ItemCfg.Price;
+			bool p4 = p1.IsLevelGift || p1.IsNewPlayerLimitGift;
+			m_buyOneState.ShowBuyPrice(CurrencyType.CurrencyType_Unknow, price2, p3, p4);
+			m_buyOneState.CheckShowVoucher(p1.ItemCfg);
 		}
-		ShowContent(_1);
+		ShowContent(p1);
 	}
 
-	public void ShowContent(GiftWareItemData _1)
+	public void ShowContent(GiftWareItemData p1)
 	{
 		m_chestItemList.ClearItem();
 		if (m_descContent != null)
 		{
-			m_descContent.SetActiveSafely(_1: false);
-			if (_1.ItemCfg.GiftType == GiftType.GiftType_NoviceLevelMission)
+			m_descContent.SetActiveSafely(p2: false);
+			if (p1.ItemCfg.GiftType == GiftType.GiftType_NoviceLevelMission)
 			{
-				m_descContent.SetActiveSafely(_1: true);
-				m_descContent.SetTextSafely(ConfigDataUtils._0024MGb(_1.ItemCfg.DescStrKey));
+				m_descContent.SetActiveSafely(p2: true);
+				m_descContent.SetTextSafely(ConfigDataUtils._0024Shb(p1.ItemCfg.DescStrKey));
 				return;
 			}
 		}
-		for (int i = 0; i < _1.ItemCfg.Reward.Count; i++)
+		for (int i = 0; i < p1.ItemCfg.Reward.Count; i++)
 		{
-			m_chestItemList.CreateItem().Show(_1.ItemCfg.Reward.get_Item(i));
+			m_chestItemList.CreateItem().Show(p1.ItemCfg.Reward.get_Item(i));
 		}
 	}
 
@@ -131,14 +131,14 @@ public class GiftBuyCtrl : UIControllerBase
 	public bool HasGiftGroupBuyKey()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		return PlayerPrefs.HasKey("GiftBuyGroup_" + projectUPlayerContext.GamePlayer._0024ojD());
+		return PlayerPrefs.HasKey("GiftBuyGroup_" + projectUPlayerContext.GamePlayer._0024qkD());
 	}
 
-	public void ClearGiftGroupBuyKey(bool _1)
+	public void ClearGiftGroupBuyKey(bool p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		string key = "GiftBuyGroup_" + projectUPlayerContext.GamePlayer._0024ojD();
-		if (_1)
+		string key = "GiftBuyGroup_" + projectUPlayerContext.GamePlayer._0024qkD();
+		if (p1)
 		{
 			PlayerPrefs.SetInt(key, 1);
 		}
@@ -148,33 +148,33 @@ public class GiftBuyCtrl : UIControllerBase
 		}
 	}
 
-	public void OnGiftItemBuy(int _1)
+	public void OnGiftItemBuy(int p1)
 	{
-		if (_1 > 1)
+		if (p1 > 1)
 		{
 			if (!HasGiftGroupBuyKey())
 			{
-				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GiftBuyGroup), () =>
+				MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GiftBuyGroup), () =>
 				{
 					if (OnBuyOperation != null)
 					{
-						OnBuyOperation(_1);
+						OnBuyOperation(p1);
 					}
 				}, () =>
 				{
-				}, (bool flag) =>
+				}, (bool p2) =>
 				{
-					ClearGiftGroupBuyKey(flag);
-				}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_ConfirmDefaultSince));
+					ClearGiftGroupBuyKey(p2);
+				}, ConfigDataUtils._0024thb(StringTableId.StringTableId_ConfirmDefaultSince));
 			}
 			else if (OnBuyOperation != null)
 			{
-				OnBuyOperation(_1);
+				OnBuyOperation(p1);
 			}
 		}
 		else if (OnBuyOperation != null)
 		{
-			OnBuyOperation(_1);
+			OnBuyOperation(p1);
 		}
 	}
 }

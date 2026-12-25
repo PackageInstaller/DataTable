@@ -104,7 +104,7 @@ public class PVPLobbyRoomChatUIController : UIControllerBase
 	public void ClearAndFocusInputField()
 	{
 		m_inputField.text = "";
-		m_emotionGroupUIController.ShowOrHideExpressionPanel(_1: false);
+		m_emotionGroupUIController.ShowOrHideExpressionPanel(p1: false);
 	}
 
 	public string GetChatMessage()
@@ -112,30 +112,30 @@ public class PVPLobbyRoomChatUIController : UIControllerBase
 		return m_inputField.text;
 	}
 
-	public void UpdateInfo(List<ChatInfo> _1, int _1, bool _1 = false)
+	public void UpdateInfo(List<ChatInfo> p1, int p2, bool p3 = false)
 	{
-		bool num = _1 || IsScrollViewInEnd();
+		bool num = p3 || IsScrollViewInEnd();
 		m_chatItemInfos.Clear();
-		m_chatItemInfos.AddRange(_1);
+		m_chatItemInfos.AddRange(p1);
 		m_loopScrollView.totalCount = m_chatItemInfos.Count;
 		if (num)
 		{
-			m_loopScrollView.RefillCellsFromEnd(_1: false);
+			m_loopScrollView.RefillCellsFromEnd(p1: false);
 			NewMessageNotice(0);
 		}
 		else
 		{
-			NewMessageNotice(_1);
+			NewMessageNotice(p2);
 		}
 		m_noneTip.SetActiveSafely(m_chatItemInfos.Count == 0);
 	}
 
-	private void EventOnExpressionSelect(int _1)
+	private void EventOnExpressionSelect(int p1)
 	{
-		m_inputField.text += $"#{_1}";
+		m_inputField.text += $"#{p1}";
 	}
 
-	private void OnInputFieldBtnClick(GameObject _1)
+	private void OnInputFieldBtnClick(GameObject p1)
 	{
 		if (!m_inputFieldIsFocused)
 		{
@@ -152,19 +152,19 @@ public class PVPLobbyRoomChatUIController : UIControllerBase
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (_1 == "ChatItemManager")
+		if (p1 == "ChatItemManager")
 		{
-			ScrollItemBaseUIController component = _1.gameObject.GetComponent<ScrollItemBaseUIController>();
-			component.Init(component, _1: false);
+			ScrollItemBaseUIController component = p2.gameObject.GetComponent<ScrollItemBaseUIController>();
+			component.Init(component, p2: false);
 			component.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnChatItemNeedFill));
 		}
 	}
 
-	private void OnChatItemNeedFill(UIControllerBase _1)
+	private void OnChatItemNeedFill(UIControllerBase p1)
 	{
-		ScrollItemBaseUIController scrollItemBaseUIController = _1 as ScrollItemBaseUIController;
+		ScrollItemBaseUIController scrollItemBaseUIController = p1 as ScrollItemBaseUIController;
 		if (scrollItemBaseUIController == null || scrollItemBaseUIController.ItemIndex >= m_chatItemInfos.Count)
 		{
 			return;
@@ -175,17 +175,17 @@ public class PVPLobbyRoomChatUIController : UIControllerBase
 			return;
 		}
 		ChatInfo chatInfo = m_chatItemInfos.get_Item(scrollItemBaseUIController.ItemIndex);
-		bool flag = false;
+		bool p2 = false;
 		if (scrollItemBaseUIController.ItemIndex > 0)
 		{
 			if (m_chatItemInfos.get_Item(scrollItemBaseUIController.ItemIndex - 1) is ChatContentText chatContentText)
 			{
-				flag = chatInfo.m_sendTime.Subtract(chatContentText.m_sendTime).TotalMinutes >= 2.0;
+				p2 = chatInfo.m_sendTime.Subtract(chatContentText.m_sendTime).TotalMinutes >= 2.0;
 			}
 		}
 		else
 		{
-			flag = true;
+			p2 = true;
 		}
 		string showChatItemPoolName4Info = GetShowChatItemPoolName4Info(chatInfo);
 		if (!component.IsHasNeedChatItemPrefab(showChatItemPoolName4Info))
@@ -211,64 +211,64 @@ public class PVPLobbyRoomChatUIController : UIControllerBase
 			}
 			component2.EventOnShowPlayerDetailInfo = OnShowPlayerDetailInfo;
 			component2.EventOnLinkTextClick = OnLinkTextClick;
-			component2.UpdateView(chatInfo, flag, ChatChannelType.Team);
-			component.SetActiveSafely(_1: true);
+			component2.UpdateView(chatInfo, p2, ChatChannelType.Team);
+			component.SetActiveSafely(p2: true);
 			LayoutRebuilder.ForceRebuildLayoutImmediate(m_loopScrollView.content);
 		}
 	}
 
-	private string GetShowChatItemPoolName4Info(ChatInfo _1)
+	private string GetShowChatItemPoolName4Info(ChatInfo p1)
 	{
-		string text = GameStaticVar.gamePlayer._0024ojD();
-		if (!(_1.m_playerInfo.UserId == text))
+		string text = GameStaticVar.gamePlayer._0024qkD();
+		if (!(p1.m_playerInfo.UserId == text))
 		{
 			return "LeftChatItem";
 		}
 		return "RightChatItem";
 	}
 
-	private void OnShowPlayerDetailInfo(UserSummary _1)
+	private void OnShowPlayerDetailInfo(UserSummary p1)
 	{
 		if (EventOnShowPlayerDetail != null)
 		{
-			EventOnShowPlayerDetail(_1);
+			EventOnShowPlayerDetail(p1);
 		}
 	}
 
-	private void OnLinkTextClick(LinkTextType _1, object _1)
+	private void OnLinkTextClick(LinkTextType p1, object p2)
 	{
 		if (EventOnLinkTextClick != null)
 		{
-			EventOnLinkTextClick(_1, _1);
+			EventOnLinkTextClick(p1, p2);
 		}
 	}
 
-	private void OnNewMessageButtonClick(UIControllerBase _1)
+	private void OnNewMessageButtonClick(UIControllerBase p1)
 	{
 		m_loopScrollView.RefillCellsFromEnd();
 		NewMessageNotice(0);
 	}
 
-	private void NewMessageNotice(int _1)
+	private void NewMessageNotice(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			m_newMessageCount = 0;
-			m_newMessageButton.SetActiveSafely(_1: false);
+			m_newMessageButton.SetActiveSafely(p2: false);
 			return;
 		}
-		m_newMessageCount += _1;
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnreadXCountMsg);
+		m_newMessageCount += p1;
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_UnreadXCountMsg);
 		m_newMessageText.text = string.Format(format, m_newMessageCount);
-		m_newMessageButton.SetActiveSafely(_1: true);
+		m_newMessageButton.SetActiveSafely(p2: true);
 	}
 
-	private void OnEmotionButtonClick(UIControllerBase _1)
+	private void OnEmotionButtonClick(UIControllerBase p1)
 	{
 		m_emotionGroupUIController.SwitchExpressionPanel();
 	}
 
-	private void OnSafetyTipCloseButtonClick(UIControllerBase _1)
+	private void OnSafetyTipCloseButtonClick(UIControllerBase p1)
 	{
 		LocalUserConfig.Instance.Data.ChatSafetyWarningTime = GameStaticVar.playerContext.GetCurrServerTime();
 		LocalUserConfig.Instance.Save();

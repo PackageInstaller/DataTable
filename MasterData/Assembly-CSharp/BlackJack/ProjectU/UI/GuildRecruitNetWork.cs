@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.UI;
 public class GuildRecruitNetWork : NetWorkTaskBase
 {
 	public GuildRecruitNetWork()
-		: base(10f, true, false)
+		: base(10f, p2: true, p3: false)
 	{
 	}
 
@@ -38,9 +38,9 @@ public class GuildRecruitNetWork : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGuildRecruitAck(int _1)
+	private void OnGuildRecruitAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

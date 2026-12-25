@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterStargazingStepInfo
 {
 	[CompilerGenerated]
-	private int _0024NCA;
+	private int _0024FdA;
 
 	public int Level;
 
@@ -15,18 +15,18 @@ public class CharacterStargazingStepInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NCA;
+			return _0024FdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NCA = value;
+			_0024FdA = value;
 		}
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is CharacterStargazingStepInfo characterStargazingStepInfo))
+		if (!(p1 is CharacterStargazingStepInfo characterStargazingStepInfo))
 		{
 			return false;
 		}
@@ -42,17 +42,17 @@ public class CharacterStargazingStepInfo
 		return base.GetHashCode();
 	}
 
-	public static CharacterStargazingStepInfo _0024rgb(int _1)
+	public static CharacterStargazingStepInfo _0024xGb(int p1)
 	{
-		ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(_1);
+		ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(p1);
 		return new CharacterStargazingStepInfo
 		{
-			StepId = _1,
+			StepId = p1,
 			Level = configDataCharacterStargazingStepInfo.LevelNum
 		};
 	}
 
-	public bool _0024Rgb()
+	public bool _0024XGb()
 	{
 		ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(StepId);
 		if (configDataCharacterStargazingStepInfo == null)

@@ -6,8 +6,8 @@ namespace ProjectU.LogicComp.DC.Client;
 
 public class RaffleDataContainer : RaffleDataContainerBase, IRaffleDataContainer, IRaffleDataContainerBase
 {
-	public void Init(RaffleDataSection _1)
+	public void Init(RaffleDataSection p1)
 	{
-		Init((RaffleDataSectionBase)_1);
+		Init((RaffleDataSectionBase)p1);
 	}
 }

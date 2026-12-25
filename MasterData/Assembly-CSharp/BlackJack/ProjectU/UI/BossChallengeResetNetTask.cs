@@ -7,9 +7,9 @@ public class BossChallengeResetNetTask : NetWorkTaskBase
 {
 	private int m_copyId;
 
-	public BossChallengeResetNetTask(int _1)
+	public BossChallengeResetNetTask(int p1)
 	{
-		m_copyId = _1;
+		m_copyId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -27,10 +27,10 @@ public class BossChallengeResetNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnBossChallengeRese(int _1, int _1)
+	protected void OnBossChallengeRese(int p1, int p2)
 	{
-		Result = _1;
-		m_copyId = _1;
+		Result = p1;
+		m_copyId = p2;
 		OnTransactionComplete();
 	}
 

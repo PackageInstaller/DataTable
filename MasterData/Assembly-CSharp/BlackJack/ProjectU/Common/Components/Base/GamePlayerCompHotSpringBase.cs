@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompHotSpringBase : GamePlayerCompBase, IGamePlayerCompHotSpringBase, IGamePlayerComp, IGamePlayerHotSpringBase
 {
-	private IHotSpringDataContainerBase _0024Wmb;
+	private IHotSpringDataContainerBase _0024uMb;
 
 	protected IGamePlayerCompOperationalActivityBase m_compActivityBase;
 
@@ -16,8 +16,8 @@ public abstract class GamePlayerCompHotSpringBase : GamePlayerCompBase, IGamePla
 
 	protected IGamePlayerCompEventPipeBase m_compEventPipeBase;
 
-	protected GamePlayerCompHotSpringBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompHotSpringBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -26,18 +26,18 @@ public abstract class GamePlayerCompHotSpringBase : GamePlayerCompBase, IGamePla
 		return "HotSpring";
 	}
 
-	public override void _0024ZVd()
+	public override void _0024Bxd()
 	{
-		base._0024ZVd();
+		base._0024Bxd();
 		if (m_compActivityBase == null)
 		{
 			return;
 		}
-		m_compActivityBase.EventOnRuntimeRemoveOperationActivity -= (ILBOperationalActivityBase iLBOperationalActivityBase) =>
+		m_compActivityBase.EventOnRuntimeRemoveOperationActivity -= (ILBOperationalActivityBase p1) =>
 		{
-			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_HotSpring)
+			if (p1._0024fke() == OperationalActivityType.OperationalActivityType_HotSpring)
 			{
-				_0024Wmb._0024oAE();
+				_0024uMb._0024dcE();
 			}
 		};
 	}
@@ -48,29 +48,29 @@ public abstract class GamePlayerCompHotSpringBase : GamePlayerCompBase, IGamePla
 		{
 			return false;
 		}
-		_0024Wmb = _0024fQB()._0024OQd();
-		m_compActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compConditionBase = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
-		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
+		_0024uMb = _0024NrB()._0024QRd();
+		m_compActivityBase = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compFuncOpenBase = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compConditionBase = _0024NrB()._0024aQD<IGamePlayerCompConditionBase>("Condition");
+		m_compEventPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase p1) =>
 		{
-			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_HotSpring)
+			if (p1._0024fke() == OperationalActivityType.OperationalActivityType_HotSpring)
 			{
-				_0024Wmb._0024oAE();
+				_0024uMb._0024dcE();
 			}
 		};
 		return true;
 	}
 
-	public ConfigDataHotSpringGameInfo _0024tce()
+	public ConfigDataHotSpringGameInfo _0024vde()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compActivityBase._0024UYD(OperationalActivityType.OperationalActivityType_HotSpring, ActivtyOpenLimitFlag.InOperation);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compActivityBase._0024WZD(OperationalActivityType.OperationalActivityType_HotSpring, ActivtyOpenLimitFlag.InOperation);
 		if (iLBOperationalActivityBase == null)
 		{
 			return null;
 		}
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBOperationalActivityBase._0024QIe();
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = iLBOperationalActivityBase._0024Fke();
 		if (configDataOperationalActivityInfo == null)
 		{
 			return null;
@@ -83,215 +83,215 @@ public abstract class GamePlayerCompHotSpringBase : GamePlayerCompBase, IGamePla
 		return ConfigDataLoader.Instance.GetConfigDataHotSpringGameInfo(p);
 	}
 
-	public bool _0024Tce(int _1, out int _1)
+	public bool _0024Vde(int p1, out int p2)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_HotSpring, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_HotSpring, out p2))
 		{
 			return false;
 		}
-		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = _0024tce();
+		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = _0024vde();
 		if (configDataHotSpringGameInfo == null)
 		{
-			_1 = 15050;
+			p2 = 15050;
 			return false;
 		}
-		if (!configDataHotSpringGameInfo.LevelList.Contains(_1))
+		if (!configDataHotSpringGameInfo.LevelList.Contains(p1))
 		{
-			_1 = 15051;
+			p2 = 15051;
 			return false;
 		}
-		ConfigDataHotSpringLevelInfo configDataHotSpringLevelInfo = ConfigDataLoader.Instance.GetConfigDataHotSpringLevelInfo(_1);
+		ConfigDataHotSpringLevelInfo configDataHotSpringLevelInfo = ConfigDataLoader.Instance.GetConfigDataHotSpringLevelInfo(p1);
 		if (configDataHotSpringLevelInfo == null)
 		{
-			_1 = 15051;
+			p2 = 15051;
 			return false;
 		}
 		if (configDataHotSpringLevelInfo.PreId != 0)
 		{
 			ConfigDataHotSpringLevelInfo configDataHotSpringLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataHotSpringLevelInfo(configDataHotSpringLevelInfo.PreId);
-			if (configDataHotSpringLevelInfo2 == null || _0024Wmb._0024OAE(configDataHotSpringLevelInfo2.ID) < configDataHotSpringLevelInfo2.PassSocre)
+			if (configDataHotSpringLevelInfo2 == null || _0024uMb._0024DcE(configDataHotSpringLevelInfo2.ID) < configDataHotSpringLevelInfo2.PassSocre)
 			{
-				_1 = 15052;
+				p2 = 15052;
 				return false;
 			}
 		}
-		if (configDataHotSpringLevelInfo.SpringFestivalLevel > 0 && (!(m_compActivityBase._0024UYD(OperationalActivityType.OperationalActivityType_SpringFestival, ActivtyOpenLimitFlag.RewardEnd) is ILBSpringFestivalOperationalBase iLBSpringFestivalOperationalBase) || iLBSpringFestivalOperationalBase._0024sje() < configDataHotSpringLevelInfo.SpringFestivalLevel))
+		if (configDataHotSpringLevelInfo.SpringFestivalLevel > 0 && (!(m_compActivityBase._0024WZD(OperationalActivityType.OperationalActivityType_SpringFestival, ActivtyOpenLimitFlag.RewardEnd) is ILBSpringFestivalOperationalBase iLBSpringFestivalOperationalBase) || iLBSpringFestivalOperationalBase._0024hKe() < configDataHotSpringLevelInfo.SpringFestivalLevel))
 		{
-			_1 = 15053;
+			p2 = 15053;
 			return false;
 		}
-		if (!m_compConditionBase._0024aPD(configDataHotSpringLevelInfo.UnlockConditions, out _1))
+		if (!m_compConditionBase._0024cQD(configDataHotSpringLevelInfo.UnlockConditions, out p2))
 		{
 			return false;
 		}
-		if (_0024hYB(configDataHotSpringLevelInfo.GetNextLevelId()) && _0024Wmb._0024OAE(_1) >= configDataHotSpringLevelInfo.PassSocre)
+		if (_0024SzB(configDataHotSpringLevelInfo.GetNextLevelId()) && _0024uMb._0024DcE(p1) >= configDataHotSpringLevelInfo.PassSocre)
 		{
-			_1 = 15062;
+			p2 = 15062;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024uce(int _1, int _1, HotSpringGameStatisticInfo _1, out int _1)
+	public bool _0024wde(int p1, int p2, HotSpringGameStatisticInfo p3, out int p4)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_HotSpring, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_HotSpring, out p4))
 		{
 			return false;
 		}
-		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = _0024tce();
+		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = _0024vde();
 		if (configDataHotSpringGameInfo == null)
 		{
-			_1 = 15050;
+			p4 = 15050;
 			return false;
 		}
-		if (_1 != _0024Wmb._0024SAE() || _1 != _0024Wmb._0024tAE())
+		if (p1 != _0024uMb._0024HcE() || p2 != _0024uMb._0024icE())
 		{
-			_1 = -33;
+			p4 = -33;
 			return false;
 		}
-		if (_1 == null)
+		if (p3 == null)
 		{
-			_1 = 15054;
+			p4 = 15054;
 			return false;
 		}
-		if (_1.Score < 0 || _1.Score > configDataHotSpringGameInfo.LevelScoreLimit)
+		if (p3.Score < 0 || p3.Score > configDataHotSpringGameInfo.LevelScoreLimit)
 		{
-			_1 = 15055;
+			p4 = 15055;
 			return false;
 		}
-		foreach (HotSpringRoleInteractInfo roleInfo in _1.RoleInfos)
+		foreach (HotSpringRoleInteractInfo roleInfo in p3.RoleInfos)
 		{
-			if (!_0024Wmb._0024TAE(roleInfo.RoleId))
+			if (!_0024uMb._0024IcE(roleInfo.RoleId))
 			{
-				_1 = 15056;
+				p4 = 15056;
 				return false;
 			}
 			if (roleInfo.Feeling > configDataHotSpringGameInfo.LevelFeelingLimit)
 			{
-				_1 = 15057;
+				p4 = 15057;
 				return false;
 			}
 		}
 		return true;
 	}
 
-	public bool _0024Uce(out int _1)
+	public bool _0024Wde(out int p1)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_HotSpring, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_HotSpring, out p1))
 		{
 			return false;
 		}
-		if (_0024tce() == null)
+		if (_0024vde() == null)
 		{
-			_1 = 15050;
+			p1 = 15050;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024vce(int _1, int _1, out int _1)
+	public bool _0024xde(int p1, int p2, out int p3)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_HotSpring, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_HotSpring, out p3))
 		{
 			return false;
 		}
-		if (_0024tce() == null)
+		if (_0024vde() == null)
 		{
-			_1 = 15050;
+			p3 = 15050;
 			return false;
 		}
-		ConfigDataHotSpringRoleInfo configDataHotSpringRoleInfo = ConfigDataLoader.Instance.GetConfigDataHotSpringRoleInfo(_1);
+		ConfigDataHotSpringRoleInfo configDataHotSpringRoleInfo = ConfigDataLoader.Instance.GetConfigDataHotSpringRoleInfo(p1);
 		if (configDataHotSpringRoleInfo == null)
 		{
-			_1 = 15059;
+			p3 = 15059;
 			return false;
 		}
-		if (_1 < 0 || _1 >= configDataHotSpringRoleInfo.FeelingRewards.Count)
+		if (p2 < 0 || p2 >= configDataHotSpringRoleInfo.FeelingRewards.Count)
 		{
-			_1 = -33;
+			p3 = -33;
 			return false;
 		}
-		if (_0024Wmb._0024PAE(_1) < configDataHotSpringRoleInfo.FeelingRewards.get_Item(_1).Key)
+		if (_0024uMb._0024EcE(p1) < configDataHotSpringRoleInfo.FeelingRewards.get_Item(p2).Key)
 		{
-			_1 = 15060;
+			p3 = 15060;
 			return false;
 		}
-		if (_0024Wmb._0024rAE(_1, _1))
+		if (_0024uMb._0024gcE(p1, p2))
 		{
-			_1 = 15061;
-			return false;
-		}
-		return true;
-	}
-
-	public bool _0024Vce(out int _1)
-	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_HotSpring, out _1))
-		{
-			return false;
-		}
-		if (_0024tce() == null)
-		{
-			_1 = 15050;
+			p3 = 15061;
 			return false;
 		}
 		return true;
 	}
 
-	public int _0024wce(int _1)
+	public bool _0024Xde(out int p1)
 	{
-		return _0024Wmb._0024PAE(_1);
-	}
-
-	public int _0024Wce(int _1)
-	{
-		return _0024Wmb._0024sAE(_1);
-	}
-
-	private void _0024GYB(ILBOperationalActivityBase _1)
-	{
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_HotSpring)
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_HotSpring, out p1))
 		{
-			_0024Wmb._0024oAE();
+			return false;
+		}
+		if (_0024vde() == null)
+		{
+			p1 = 15050;
+			return false;
+		}
+		return true;
+	}
+
+	public int _0024yde(int p1)
+	{
+		return _0024uMb._0024EcE(p1);
+	}
+
+	public int _0024Yde(int p1)
+	{
+		return _0024uMb._0024hcE(p1);
+	}
+
+	private void _0024szB(ILBOperationalActivityBase p1)
+	{
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_HotSpring)
+		{
+			_0024uMb._0024dcE();
 		}
 	}
 
-	private bool _0024hYB(int _1)
+	private bool _0024SzB(int p1)
 	{
-		ConfigDataHotSpringLevelInfo configDataHotSpringLevelInfo = ConfigDataLoader.Instance.GetConfigDataHotSpringLevelInfo(_1);
+		ConfigDataHotSpringLevelInfo configDataHotSpringLevelInfo = ConfigDataLoader.Instance.GetConfigDataHotSpringLevelInfo(p1);
 		if (configDataHotSpringLevelInfo == null)
 		{
 			return false;
 		}
-		if (configDataHotSpringLevelInfo.SpringFestivalLevel > 0 && (!(m_compActivityBase._0024UYD(OperationalActivityType.OperationalActivityType_SpringFestival, ActivtyOpenLimitFlag.RewardEnd) is ILBSpringFestivalOperationalBase iLBSpringFestivalOperationalBase) || iLBSpringFestivalOperationalBase._0024sje() < configDataHotSpringLevelInfo.SpringFestivalLevel))
+		if (configDataHotSpringLevelInfo.SpringFestivalLevel > 0 && (!(m_compActivityBase._0024WZD(OperationalActivityType.OperationalActivityType_SpringFestival, ActivtyOpenLimitFlag.RewardEnd) is ILBSpringFestivalOperationalBase iLBSpringFestivalOperationalBase) || iLBSpringFestivalOperationalBase._0024hKe() < configDataHotSpringLevelInfo.SpringFestivalLevel))
 		{
 			return false;
 		}
-		int _2;
-		return m_compConditionBase._0024aPD(configDataHotSpringLevelInfo.UnlockConditions, out _2);
+		int p2;
+		return m_compConditionBase._0024cQD(configDataHotSpringLevelInfo.UnlockConditions, out p2);
 	}
 
-	protected void _0024HYB(int _1, int _1, List<int> _1)
+	protected void _0024tzB(int p1, int p2, List<int> p3)
 	{
-		_0024Wmb._0024uAE(_1, _1, _1);
-		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.HotSpringStartGame));
+		_0024uMb._0024jcE(p1, p2, p3);
+		m_compEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.HotSpringStartGame));
 	}
 
-	protected void _0024iYB(int _1, HotSpringGameStatisticInfo _1)
+	protected void _0024TzB(int p1, HotSpringGameStatisticInfo p2)
 	{
-		_0024Wmb._0024UAE();
-		if (_1 == null)
+		_0024uMb._0024JcE();
+		if (p2 == null)
 		{
 			return;
 		}
-		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = _0024tce();
+		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = _0024vde();
 		if (configDataHotSpringGameInfo == null)
 		{
 			return;
 		}
-		if (_1.Score > _0024Wmb._0024OAE(_1))
+		if (p2.Score > _0024uMb._0024DcE(p1))
 		{
-			_0024Wmb._0024pAE(_1, _1.Score);
+			_0024uMb._0024ecE(p1, p2.Score);
 		}
 		int val = 1000;
 		int num = 99999;
@@ -303,7 +303,7 @@ public abstract class GamePlayerCompHotSpringBase : GamePlayerCompBase, IGamePla
 		int maxFeeling = configDataHotSpringGameInfo.MaxFeeling;
 		int num4 = 0;
 		int num5 = 0;
-		foreach (HotSpringRoleInteractInfo roleInfo in _1.RoleInfos)
+		foreach (HotSpringRoleInteractInfo roleInfo in p2.RoleInfos)
 		{
 			int val4 = Math.Min(roleInfo.HeartCount, val);
 			int val5 = Math.Min(roleInfo.FinishWishCount, val2);
@@ -315,7 +315,7 @@ public abstract class GamePlayerCompHotSpringBase : GamePlayerCompBase, IGamePla
 			val7 = Math.Max(0, val7);
 			num4 += val5;
 			num5 += val7;
-			HotSpringRoleInfo hotSpringRoleInfo = _0024Wmb._0024qAE(roleInfo.RoleId);
+			HotSpringRoleInfo hotSpringRoleInfo = _0024uMb._0024fcE(roleInfo.RoleId);
 			if (hotSpringRoleInfo != null)
 			{
 				val4 += hotSpringRoleInfo.HeartCount;
@@ -339,19 +339,19 @@ public abstract class GamePlayerCompHotSpringBase : GamePlayerCompBase, IGamePla
 			{
 				val7 = maxFeeling;
 			}
-			_0024Wmb._0024QAE(roleInfo.RoleId, val4, val5, val6, val7);
+			_0024uMb._0024FcE(roleInfo.RoleId, val4, val5, val6, val7);
 		}
-		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.HotSpringFinishGame, _1, _1.Score, num4, num5);
-		m_compEventPipeBase._0024QsD(gameEventDefault);
+		GameEventDefault p3 = new GameEventDefault(GameEventIdDefine.HotSpringFinishGame, p1, p2.Score, num4, num5);
+		m_compEventPipeBase._0024StD(p3);
 	}
 
-	protected void _0024IYB()
+	protected void _0024uzB()
 	{
-		_0024Wmb._0024UAE();
+		_0024uMb._0024JcE();
 	}
 
-	protected void _0024jYB(int _1, int _1)
+	protected void _0024UzB(int p1, int p2)
 	{
-		_0024Wmb._0024RAE(_1, _1);
+		_0024uMb._0024GcE(p1, p2);
 	}
 }

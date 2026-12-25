@@ -43,7 +43,7 @@ public class BattleResultPeakArenaBo3WatchUIController : BattleResultProcessUICo
 
 	protected override void OnStartProcess()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 		{
 			m_canClick = true;
 		});
@@ -61,10 +61,10 @@ public class BattleResultPeakArenaBo3WatchUIController : BattleResultProcessUICo
 		}
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		BattleResultPlayerInfo valueSafely = _1.playerInfoList.GetValueSafely(0);
-		BattleResultPlayerInfo valueSafely2 = _1.playerInfoList.GetValueSafely(1);
+		BattleResultPlayerInfo valueSafely = p1.playerInfoList.GetValueSafely(0);
+		BattleResultPlayerInfo valueSafely2 = p1.playerInfoList.GetValueSafely(1);
 		m_leftPlayerCtrl.UpdateView(valueSafely);
 		m_rightPlayerCtrl.UpdateView(valueSafely2);
 	}
@@ -76,7 +76,7 @@ public class BattleResultPeakArenaBo3WatchUIController : BattleResultProcessUICo
 
 	public void PlayClose()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			End();
 		});

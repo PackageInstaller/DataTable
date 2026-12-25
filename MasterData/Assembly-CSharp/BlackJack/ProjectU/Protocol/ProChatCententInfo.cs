@@ -180,19 +180,19 @@ public sealed class ProChatCententInfo : IMessage<ProChatCententInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ProChatCententInfo(ProChatCententInfo _1)
+	public ProChatCententInfo(ProChatCententInfo p1)
 		: this()
 	{
-		ChatContentText_ = ((_1.ChatContentText_ != null) ? _1.ChatContentText_.Clone() : null);
-		ChatContentVoice_ = ((_1.ChatContentVoice_ != null) ? _1.ChatContentVoice_.Clone() : null);
-		ChatVoiceSimpleInfo_ = ((_1.ChatVoiceSimpleInfo_ != null) ? _1.ChatVoiceSimpleInfo_.Clone() : null);
-		ChatContentGuildDelegateMission_ = ((_1.ChatContentGuildDelegateMission_ != null) ? _1.ChatContentGuildDelegateMission_.Clone() : null);
-		ChatContentArenaSharedReport_ = ((_1.ChatContentArenaSharedReport_ != null) ? _1.ChatContentArenaSharedReport_.Clone() : null);
-		ChatContentGuildHelpDelegateMission_ = ((_1.ChatContentGuildHelpDelegateMission_ != null) ? _1.ChatContentGuildHelpDelegateMission_.Clone() : null);
-		ChatContentVoiceFile_ = ((_1.ChatContentVoiceFile_ != null) ? _1.ChatContentVoiceFile_.Clone() : null);
-		ChatContentGuildRecruit_ = ((_1.ChatContentGuildRecruit_ != null) ? _1.ChatContentGuildRecruit_.Clone() : null);
-		ChatContentSharedBattleReportCommon_ = ((_1.ChatContentSharedBattleReportCommon_ != null) ? _1.ChatContentSharedBattleReportCommon_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ChatContentText_ = ((p1.ChatContentText_ != null) ? p1.ChatContentText_.Clone() : null);
+		ChatContentVoice_ = ((p1.ChatContentVoice_ != null) ? p1.ChatContentVoice_.Clone() : null);
+		ChatVoiceSimpleInfo_ = ((p1.ChatVoiceSimpleInfo_ != null) ? p1.ChatVoiceSimpleInfo_.Clone() : null);
+		ChatContentGuildDelegateMission_ = ((p1.ChatContentGuildDelegateMission_ != null) ? p1.ChatContentGuildDelegateMission_.Clone() : null);
+		ChatContentArenaSharedReport_ = ((p1.ChatContentArenaSharedReport_ != null) ? p1.ChatContentArenaSharedReport_.Clone() : null);
+		ChatContentGuildHelpDelegateMission_ = ((p1.ChatContentGuildHelpDelegateMission_ != null) ? p1.ChatContentGuildHelpDelegateMission_.Clone() : null);
+		ChatContentVoiceFile_ = ((p1.ChatContentVoiceFile_ != null) ? p1.ChatContentVoiceFile_.Clone() : null);
+		ChatContentGuildRecruit_ = ((p1.ChatContentGuildRecruit_ != null) ? p1.ChatContentGuildRecruit_.Clone() : null);
+		ChatContentSharedBattleReportCommon_ = ((p1.ChatContentSharedBattleReportCommon_ != null) ? p1.ChatContentSharedBattleReportCommon_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,59 +202,59 @@ public sealed class ProChatCententInfo : IMessage<ProChatCententInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProChatCententInfo);
+		return Equals(p1 as ProChatCententInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProChatCententInfo _1)
+	public bool Equals(ProChatCententInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(ChatContentText, _1.ChatContentText))
+		if (!object.Equals(ChatContentText, p1.ChatContentText))
 		{
 			return false;
 		}
-		if (!object.Equals(ChatContentVoice, _1.ChatContentVoice))
+		if (!object.Equals(ChatContentVoice, p1.ChatContentVoice))
 		{
 			return false;
 		}
-		if (!object.Equals(ChatVoiceSimpleInfo, _1.ChatVoiceSimpleInfo))
+		if (!object.Equals(ChatVoiceSimpleInfo, p1.ChatVoiceSimpleInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(ChatContentGuildDelegateMission, _1.ChatContentGuildDelegateMission))
+		if (!object.Equals(ChatContentGuildDelegateMission, p1.ChatContentGuildDelegateMission))
 		{
 			return false;
 		}
-		if (!object.Equals(ChatContentArenaSharedReport, _1.ChatContentArenaSharedReport))
+		if (!object.Equals(ChatContentArenaSharedReport, p1.ChatContentArenaSharedReport))
 		{
 			return false;
 		}
-		if (!object.Equals(ChatContentGuildHelpDelegateMission, _1.ChatContentGuildHelpDelegateMission))
+		if (!object.Equals(ChatContentGuildHelpDelegateMission, p1.ChatContentGuildHelpDelegateMission))
 		{
 			return false;
 		}
-		if (!object.Equals(ChatContentVoiceFile, _1.ChatContentVoiceFile))
+		if (!object.Equals(ChatContentVoiceFile, p1.ChatContentVoiceFile))
 		{
 			return false;
 		}
-		if (!object.Equals(ChatContentGuildRecruit, _1.ChatContentGuildRecruit))
+		if (!object.Equals(ChatContentGuildRecruit, p1.ChatContentGuildRecruit))
 		{
 			return false;
 		}
-		if (!object.Equals(ChatContentSharedBattleReportCommon, _1.ChatContentSharedBattleReportCommon))
+		if (!object.Equals(ChatContentSharedBattleReportCommon, p1.ChatContentSharedBattleReportCommon))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -311,56 +311,56 @@ public sealed class ProChatCententInfo : IMessage<ProChatCententInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ChatContentText_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(ChatContentText);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(ChatContentText);
 		}
 		if (ChatContentVoice_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(ChatContentVoice);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(ChatContentVoice);
 		}
 		if (ChatVoiceSimpleInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(ChatVoiceSimpleInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(ChatVoiceSimpleInfo);
 		}
 		if (ChatContentGuildDelegateMission_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(ChatContentGuildDelegateMission);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(ChatContentGuildDelegateMission);
 		}
 		if (ChatContentArenaSharedReport_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(ChatContentArenaSharedReport);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(ChatContentArenaSharedReport);
 		}
 		if (ChatContentGuildHelpDelegateMission_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(ChatContentGuildHelpDelegateMission);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(ChatContentGuildHelpDelegateMission);
 		}
 		if (ChatContentVoiceFile_ != null)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteMessage(ChatContentVoiceFile);
+			p1.WriteRawTag(58);
+			p1.WriteMessage(ChatContentVoiceFile);
 		}
 		if (ChatContentGuildRecruit_ != null)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteMessage(ChatContentGuildRecruit);
+			p1.WriteRawTag(66);
+			p1.WriteMessage(ChatContentGuildRecruit);
 		}
 		if (ChatContentSharedBattleReportCommon_ != null)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteMessage(ChatContentSharedBattleReportCommon);
+			p1.WriteRawTag(74);
+			p1.WriteMessage(ChatContentSharedBattleReportCommon);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -412,160 +412,160 @@ public sealed class ProChatCententInfo : IMessage<ProChatCententInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProChatCententInfo _1)
+	public void MergeFrom(ProChatCententInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ChatContentText_ != null)
+		if (p1.ChatContentText_ != null)
 		{
 			if (ChatContentText_ == null)
 			{
 				ChatContentText_ = new ProChatContentText();
 			}
-			ChatContentText.MergeFrom(_1.ChatContentText);
+			ChatContentText.MergeFrom(p1.ChatContentText);
 		}
-		if (_1.ChatContentVoice_ != null)
+		if (p1.ChatContentVoice_ != null)
 		{
 			if (ChatContentVoice_ == null)
 			{
 				ChatContentVoice_ = new ProChatContentVoice();
 			}
-			ChatContentVoice.MergeFrom(_1.ChatContentVoice);
+			ChatContentVoice.MergeFrom(p1.ChatContentVoice);
 		}
-		if (_1.ChatVoiceSimpleInfo_ != null)
+		if (p1.ChatVoiceSimpleInfo_ != null)
 		{
 			if (ChatVoiceSimpleInfo_ == null)
 			{
 				ChatVoiceSimpleInfo_ = new ProChatVoiceSimpleInfo();
 			}
-			ChatVoiceSimpleInfo.MergeFrom(_1.ChatVoiceSimpleInfo);
+			ChatVoiceSimpleInfo.MergeFrom(p1.ChatVoiceSimpleInfo);
 		}
-		if (_1.ChatContentGuildDelegateMission_ != null)
+		if (p1.ChatContentGuildDelegateMission_ != null)
 		{
 			if (ChatContentGuildDelegateMission_ == null)
 			{
 				ChatContentGuildDelegateMission_ = new ProChatContentGuildDelegateMission();
 			}
-			ChatContentGuildDelegateMission.MergeFrom(_1.ChatContentGuildDelegateMission);
+			ChatContentGuildDelegateMission.MergeFrom(p1.ChatContentGuildDelegateMission);
 		}
-		if (_1.ChatContentArenaSharedReport_ != null)
+		if (p1.ChatContentArenaSharedReport_ != null)
 		{
 			if (ChatContentArenaSharedReport_ == null)
 			{
 				ChatContentArenaSharedReport_ = new ProChatContentArenaSharedReport();
 			}
-			ChatContentArenaSharedReport.MergeFrom(_1.ChatContentArenaSharedReport);
+			ChatContentArenaSharedReport.MergeFrom(p1.ChatContentArenaSharedReport);
 		}
-		if (_1.ChatContentGuildHelpDelegateMission_ != null)
+		if (p1.ChatContentGuildHelpDelegateMission_ != null)
 		{
 			if (ChatContentGuildHelpDelegateMission_ == null)
 			{
 				ChatContentGuildHelpDelegateMission_ = new ProChatContentGuildHelpDelegateMission();
 			}
-			ChatContentGuildHelpDelegateMission.MergeFrom(_1.ChatContentGuildHelpDelegateMission);
+			ChatContentGuildHelpDelegateMission.MergeFrom(p1.ChatContentGuildHelpDelegateMission);
 		}
-		if (_1.ChatContentVoiceFile_ != null)
+		if (p1.ChatContentVoiceFile_ != null)
 		{
 			if (ChatContentVoiceFile_ == null)
 			{
 				ChatContentVoiceFile_ = new ProChatContentVoiceFile();
 			}
-			ChatContentVoiceFile.MergeFrom(_1.ChatContentVoiceFile);
+			ChatContentVoiceFile.MergeFrom(p1.ChatContentVoiceFile);
 		}
-		if (_1.ChatContentGuildRecruit_ != null)
+		if (p1.ChatContentGuildRecruit_ != null)
 		{
 			if (ChatContentGuildRecruit_ == null)
 			{
 				ChatContentGuildRecruit_ = new ProChatContentGuildRecruit();
 			}
-			ChatContentGuildRecruit.MergeFrom(_1.ChatContentGuildRecruit);
+			ChatContentGuildRecruit.MergeFrom(p1.ChatContentGuildRecruit);
 		}
-		if (_1.ChatContentSharedBattleReportCommon_ != null)
+		if (p1.ChatContentSharedBattleReportCommon_ != null)
 		{
 			if (ChatContentSharedBattleReportCommon_ == null)
 			{
 				ChatContentSharedBattleReportCommon_ = new ProChatContentSharedBattleReportCommon();
 			}
-			ChatContentSharedBattleReportCommon.MergeFrom(_1.ChatContentSharedBattleReportCommon);
+			ChatContentSharedBattleReportCommon.MergeFrom(p1.ChatContentSharedBattleReportCommon);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (ChatContentText_ == null)
 				{
 					ChatContentText_ = new ProChatContentText();
 				}
-				_1.ReadMessage(ChatContentText_);
+				p1.ReadMessage(ChatContentText_);
 				break;
 			case 18u:
 				if (ChatContentVoice_ == null)
 				{
 					ChatContentVoice_ = new ProChatContentVoice();
 				}
-				_1.ReadMessage(ChatContentVoice_);
+				p1.ReadMessage(ChatContentVoice_);
 				break;
 			case 26u:
 				if (ChatVoiceSimpleInfo_ == null)
 				{
 					ChatVoiceSimpleInfo_ = new ProChatVoiceSimpleInfo();
 				}
-				_1.ReadMessage(ChatVoiceSimpleInfo_);
+				p1.ReadMessage(ChatVoiceSimpleInfo_);
 				break;
 			case 34u:
 				if (ChatContentGuildDelegateMission_ == null)
 				{
 					ChatContentGuildDelegateMission_ = new ProChatContentGuildDelegateMission();
 				}
-				_1.ReadMessage(ChatContentGuildDelegateMission_);
+				p1.ReadMessage(ChatContentGuildDelegateMission_);
 				break;
 			case 42u:
 				if (ChatContentArenaSharedReport_ == null)
 				{
 					ChatContentArenaSharedReport_ = new ProChatContentArenaSharedReport();
 				}
-				_1.ReadMessage(ChatContentArenaSharedReport_);
+				p1.ReadMessage(ChatContentArenaSharedReport_);
 				break;
 			case 50u:
 				if (ChatContentGuildHelpDelegateMission_ == null)
 				{
 					ChatContentGuildHelpDelegateMission_ = new ProChatContentGuildHelpDelegateMission();
 				}
-				_1.ReadMessage(ChatContentGuildHelpDelegateMission_);
+				p1.ReadMessage(ChatContentGuildHelpDelegateMission_);
 				break;
 			case 58u:
 				if (ChatContentVoiceFile_ == null)
 				{
 					ChatContentVoiceFile_ = new ProChatContentVoiceFile();
 				}
-				_1.ReadMessage(ChatContentVoiceFile_);
+				p1.ReadMessage(ChatContentVoiceFile_);
 				break;
 			case 66u:
 				if (ChatContentGuildRecruit_ == null)
 				{
 					ChatContentGuildRecruit_ = new ProChatContentGuildRecruit();
 				}
-				_1.ReadMessage(ChatContentGuildRecruit_);
+				p1.ReadMessage(ChatContentGuildRecruit_);
 				break;
 			case 74u:
 				if (ChatContentSharedBattleReportCommon_ == null)
 				{
 					ChatContentSharedBattleReportCommon_ = new ProChatContentSharedBattleReportCommon();
 				}
-				_1.ReadMessage(ChatContentSharedBattleReportCommon_);
+				p1.ReadMessage(ChatContentSharedBattleReportCommon_);
 				break;
 			}
 		}

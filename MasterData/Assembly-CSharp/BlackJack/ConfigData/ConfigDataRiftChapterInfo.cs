@@ -229,7 +229,7 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 		}
 	}
 
-	public string ChapterIndex => ConfigDataUtils._0024MGb(ChapterIndexStrKey);
+	public string ChapterIndex => ConfigDataUtils._0024Shb(ChapterIndexStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -244,7 +244,7 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -259,7 +259,7 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 		}
 	}
 
-	public string ChapterDesc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string ChapterDesc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRiftChapterInfo()
@@ -267,25 +267,25 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRiftChapterInfo(ConfigDataRiftChapterInfo _1)
+	public ConfigDataRiftChapterInfo(ConfigDataRiftChapterInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockConditions_ = _1.UnlockConditions_.Clone();
-		OpenGMT_ = _1.OpenGMT_;
-		Hard_ = _1.Hard_;
-		RelatedChapter_ = _1.RelatedChapter_;
-		RiftSectionIds_ = _1.RiftSectionIds_.Clone();
-		RewardNeedStarCounts_ = _1.RewardNeedStarCounts_.Clone();
-		Rewards_ = _1.Rewards_.Clone();
-		Image_ = _1.Image_;
-		ChapterBGPrefabName_ = _1.ChapterBGPrefabName_;
-		ChapterMapPrefabName_ = _1.ChapterMapPrefabName_;
-		IsOpened_ = _1.IsOpened_;
-		ChapterIndexStrKey_ = _1.ChapterIndexStrKey_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockConditions_ = p1.UnlockConditions_.Clone();
+		OpenGMT_ = p1.OpenGMT_;
+		Hard_ = p1.Hard_;
+		RelatedChapter_ = p1.RelatedChapter_;
+		RiftSectionIds_ = p1.RiftSectionIds_.Clone();
+		RewardNeedStarCounts_ = p1.RewardNeedStarCounts_.Clone();
+		Rewards_ = p1.Rewards_.Clone();
+		Image_ = p1.Image_;
+		ChapterBGPrefabName_ = p1.ChapterBGPrefabName_;
+		ChapterMapPrefabName_ = p1.ChapterMapPrefabName_;
+		IsOpened_ = p1.IsOpened_;
+		ChapterIndexStrKey_ = p1.ChapterIndexStrKey_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -295,83 +295,83 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRiftChapterInfo);
+		return Equals(p1 as ConfigDataRiftChapterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRiftChapterInfo _1)
+	public bool Equals(ConfigDataRiftChapterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!UnlockConditions_.Equals(_1.UnlockConditions_))
+		if (!UnlockConditions_.Equals(p1.UnlockConditions_))
 		{
 			return false;
 		}
-		if (OpenGMT != _1.OpenGMT)
+		if (OpenGMT != p1.OpenGMT)
 		{
 			return false;
 		}
-		if (Hard != _1.Hard)
+		if (Hard != p1.Hard)
 		{
 			return false;
 		}
-		if (RelatedChapter != _1.RelatedChapter)
+		if (RelatedChapter != p1.RelatedChapter)
 		{
 			return false;
 		}
-		if (!RiftSectionIds_.Equals(_1.RiftSectionIds_))
+		if (!RiftSectionIds_.Equals(p1.RiftSectionIds_))
 		{
 			return false;
 		}
-		if (!RewardNeedStarCounts_.Equals(_1.RewardNeedStarCounts_))
+		if (!RewardNeedStarCounts_.Equals(p1.RewardNeedStarCounts_))
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		if (Image != _1.Image)
+		if (Image != p1.Image)
 		{
 			return false;
 		}
-		if (ChapterBGPrefabName != _1.ChapterBGPrefabName)
+		if (ChapterBGPrefabName != p1.ChapterBGPrefabName)
 		{
 			return false;
 		}
-		if (ChapterMapPrefabName != _1.ChapterMapPrefabName)
+		if (ChapterMapPrefabName != p1.ChapterMapPrefabName)
 		{
 			return false;
 		}
-		if (IsOpened != _1.IsOpened)
+		if (IsOpened != p1.IsOpened)
 		{
 			return false;
 		}
-		if (ChapterIndexStrKey != _1.ChapterIndexStrKey)
+		if (ChapterIndexStrKey != p1.ChapterIndexStrKey)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -440,70 +440,70 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		UnlockConditions_.WriteTo(_1, _repeated_UnlockConditions_codec);
+		UnlockConditions_.WriteTo(p1, _repeated_UnlockConditions_codec);
 		if (OpenGMT.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(OpenGMT);
+			p1.WriteRawTag(34);
+			p1.WriteString(OpenGMT);
 		}
 		if (Hard != RiftChapterDifficult.RiftChapterDifficult_Normal)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)Hard);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)Hard);
 		}
 		if (RelatedChapter != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(RelatedChapter);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(RelatedChapter);
 		}
-		RiftSectionIds_.WriteTo(_1, _repeated_RiftSectionIds_codec);
-		RewardNeedStarCounts_.WriteTo(_1, _repeated_RewardNeedStarCounts_codec);
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
+		RiftSectionIds_.WriteTo(p1, _repeated_RiftSectionIds_codec);
+		RewardNeedStarCounts_.WriteTo(p1, _repeated_RewardNeedStarCounts_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
 		if (Image.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(Image);
+			p1.WriteRawTag(82);
+			p1.WriteString(Image);
 		}
 		if (ChapterBGPrefabName.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(ChapterBGPrefabName);
+			p1.WriteRawTag(90);
+			p1.WriteString(ChapterBGPrefabName);
 		}
 		if (ChapterMapPrefabName.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(ChapterMapPrefabName);
+			p1.WriteRawTag(98);
+			p1.WriteString(ChapterMapPrefabName);
 		}
 		if (IsOpened)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteBool(IsOpened);
+			p1.WriteRawTag(104);
+			p1.WriteBool(IsOpened);
 		}
 		if (ChapterIndexStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(ChapterIndexStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(ChapterIndexStrKey);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -567,20 +567,20 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRiftChapterInfo _1)
+	public void MergeFrom(ConfigDataRiftChapterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (UnlockConditions_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockConditions_ = CommonFields.TempConditionInfos;
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 			if (UnlockConditions_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -592,24 +592,24 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 		}
 		else
 		{
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 		}
-		if (_1.OpenGMT.Length != 0)
+		if (p1.OpenGMT.Length != 0)
 		{
-			OpenGMT = _1.OpenGMT;
+			OpenGMT = p1.OpenGMT;
 		}
-		if (_1.Hard != RiftChapterDifficult.RiftChapterDifficult_Normal)
+		if (p1.Hard != RiftChapterDifficult.RiftChapterDifficult_Normal)
 		{
-			Hard = _1.Hard;
+			Hard = p1.Hard;
 		}
-		if (_1.RelatedChapter != 0)
+		if (p1.RelatedChapter != 0)
 		{
-			RelatedChapter = _1.RelatedChapter;
+			RelatedChapter = p1.RelatedChapter;
 		}
 		if (RiftSectionIds_ == CommonFields.DefaultInts)
 		{
 			RiftSectionIds_ = CommonFields.TempInts;
-			RiftSectionIds_.Add(_1.RiftSectionIds_);
+			RiftSectionIds_.Add(p1.RiftSectionIds_);
 			if (RiftSectionIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -621,12 +621,12 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 		}
 		else
 		{
-			RiftSectionIds_.Add(_1.RiftSectionIds_);
+			RiftSectionIds_.Add(p1.RiftSectionIds_);
 		}
 		if (RewardNeedStarCounts_ == CommonFields.DefaultInts)
 		{
 			RewardNeedStarCounts_ = CommonFields.TempInts;
-			RewardNeedStarCounts_.Add(_1.RewardNeedStarCounts_);
+			RewardNeedStarCounts_.Add(p1.RewardNeedStarCounts_);
 			if (RewardNeedStarCounts_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -638,12 +638,12 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 		}
 		else
 		{
-			RewardNeedStarCounts_.Add(_1.RewardNeedStarCounts_);
+			RewardNeedStarCounts_.Add(p1.RewardNeedStarCounts_);
 		}
 		if (Rewards_ == CommonFields.DefaultInts)
 		{
 			Rewards_ = CommonFields.TempInts;
-			Rewards_.Add(_1.Rewards_);
+			Rewards_.Add(p1.Rewards_);
 			if (Rewards_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -655,58 +655,58 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 		}
 		else
 		{
-			Rewards_.Add(_1.Rewards_);
+			Rewards_.Add(p1.Rewards_);
 		}
-		if (_1.Image.Length != 0)
+		if (p1.Image.Length != 0)
 		{
-			Image = _1.Image;
+			Image = p1.Image;
 		}
-		if (_1.ChapterBGPrefabName.Length != 0)
+		if (p1.ChapterBGPrefabName.Length != 0)
 		{
-			ChapterBGPrefabName = _1.ChapterBGPrefabName;
+			ChapterBGPrefabName = p1.ChapterBGPrefabName;
 		}
-		if (_1.ChapterMapPrefabName.Length != 0)
+		if (p1.ChapterMapPrefabName.Length != 0)
 		{
-			ChapterMapPrefabName = _1.ChapterMapPrefabName;
+			ChapterMapPrefabName = p1.ChapterMapPrefabName;
 		}
-		if (_1.IsOpened)
+		if (p1.IsOpened)
 		{
-			IsOpened = _1.IsOpened;
+			IsOpened = p1.IsOpened;
 		}
-		if (_1.ChapterIndexStrKey.Length != 0)
+		if (p1.ChapterIndexStrKey.Length != 0)
 		{
-			ChapterIndexStrKey = _1.ChapterIndexStrKey;
+			ChapterIndexStrKey = p1.ChapterIndexStrKey;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (UnlockConditions_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockConditions_ = CommonFields.TempConditionInfos;
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 					if (UnlockConditions_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -718,24 +718,24 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 				}
 				else
 				{
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 				}
 				break;
 			case 34u:
-				OpenGMT = string.Intern(_1.ReadString());
+				OpenGMT = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				Hard_ = (RiftChapterDifficult)_1.ReadEnum();
+				Hard_ = (RiftChapterDifficult)p1.ReadEnum();
 				break;
 			case 48u:
-				RelatedChapter = _1.ReadInt32();
+				RelatedChapter = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (RiftSectionIds_ == CommonFields.DefaultInts)
 				{
 					RiftSectionIds_ = CommonFields.TempInts;
-					RiftSectionIds_.AddEntriesFrom(_1, _repeated_RiftSectionIds_codec);
+					RiftSectionIds_.AddEntriesFrom(p1, _repeated_RiftSectionIds_codec);
 					if (RiftSectionIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -747,7 +747,7 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 				}
 				else
 				{
-					RiftSectionIds_.AddEntriesFrom(_1, _repeated_RiftSectionIds_codec);
+					RiftSectionIds_.AddEntriesFrom(p1, _repeated_RiftSectionIds_codec);
 				}
 				break;
 			case 64u:
@@ -755,7 +755,7 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 				if (RewardNeedStarCounts_ == CommonFields.DefaultInts)
 				{
 					RewardNeedStarCounts_ = CommonFields.TempInts;
-					RewardNeedStarCounts_.AddEntriesFrom(_1, _repeated_RewardNeedStarCounts_codec);
+					RewardNeedStarCounts_.AddEntriesFrom(p1, _repeated_RewardNeedStarCounts_codec);
 					if (RewardNeedStarCounts_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -767,7 +767,7 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 				}
 				else
 				{
-					RewardNeedStarCounts_.AddEntriesFrom(_1, _repeated_RewardNeedStarCounts_codec);
+					RewardNeedStarCounts_.AddEntriesFrom(p1, _repeated_RewardNeedStarCounts_codec);
 				}
 				break;
 			case 72u:
@@ -775,7 +775,7 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 				if (Rewards_ == CommonFields.DefaultInts)
 				{
 					Rewards_ = CommonFields.TempInts;
-					Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+					Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 					if (Rewards_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -787,29 +787,29 @@ public sealed class ConfigDataRiftChapterInfo : IMessage<ConfigDataRiftChapterIn
 				}
 				else
 				{
-					Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+					Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				}
 				break;
 			case 82u:
-				Image = string.Intern(_1.ReadString());
+				Image = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				ChapterBGPrefabName = string.Intern(_1.ReadString());
+				ChapterBGPrefabName = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				ChapterMapPrefabName = string.Intern(_1.ReadString());
+				ChapterMapPrefabName = string.Intern(p1.ReadString());
 				break;
 			case 104u:
-				IsOpened = _1.ReadBool();
+				IsOpened = p1.ReadBool();
 				break;
 			case 114u:
-				ChapterIndexStrKey = string.Intern(_1.ReadString());
+				ChapterIndexStrKey = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

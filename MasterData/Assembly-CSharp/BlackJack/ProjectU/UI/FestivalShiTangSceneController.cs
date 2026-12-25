@@ -24,15 +24,15 @@ public class FestivalShiTangSceneController : UIControllerBase
 		DespawnActors();
 	}
 
-	public void InitLayer(UnitySceneLayer _1)
+	public void InitLayer(UnitySceneLayer p1)
 	{
-		GameObject gameObject = _1.UnitySceneRootObjs.Find((GameObject gameObject3) => string.Equals(gameObject3.name, "CampMapCinemachineCamera", StringComparison.OrdinalIgnoreCase));
+		GameObject gameObject = p1.UnitySceneRootObjs.Find((GameObject gameObject3) => string.Equals(gameObject3.name, "CampMapCinemachineCamera", StringComparison.OrdinalIgnoreCase));
 		if (null != gameObject)
 		{
-			m_customCamera = new CustomFlexibleCamera(gameObject.gameObject, _1: false);
+			m_customCamera = new CustomFlexibleCamera(gameObject.gameObject, p2: false);
 		}
 		m_actorRootDic.Clear();
-		GameObject gameObject2 = _1.UnitySceneRootObjs.Find((GameObject gameObject3) => string.Equals(gameObject3.name, "CampConfig", StringComparison.OrdinalIgnoreCase));
+		GameObject gameObject2 = p1.UnitySceneRootObjs.Find((GameObject gameObject3) => string.Equals(gameObject3.name, "CampConfig", StringComparison.OrdinalIgnoreCase));
 		if (null != gameObject2)
 		{
 			for (int num = 0; num < gameObject2.transform.childCount; num++)
@@ -43,12 +43,12 @@ public class FestivalShiTangSceneController : UIControllerBase
 		}
 	}
 
-	public void ShowEffect(ConfigDataUnrealSeaInfo _1, Action _1)
+	public void ShowEffect(ConfigDataUnrealSeaInfo p1, Action p2)
 	{
-		ConfigDataFestiveShiTang configDataFestiveShiTang = ((_1 == null) ? null : ConfigDataLoader.Instance.GetConfigDataFestiveShiTang(_1.ID));
+		ConfigDataFestiveShiTang configDataFestiveShiTang = ((p1 == null) ? null : ConfigDataLoader.Instance.GetConfigDataFestiveShiTang(p1.ID));
 		if (configDataFestiveShiTang == null)
 		{
-			_1?.Invoke();
+			p2?.Invoke();
 			return;
 		}
 		foreach (ShenMoActorInfo actor in configDataFestiveShiTang.ActorList)
@@ -60,7 +60,7 @@ public class FestivalShiTangSceneController : UIControllerBase
 				m_actorsDic.set_Item(actorId, new FestivalShiTangSceneActorController(actor, gameObject.transform));
 			}
 		}
-		m_effectEndCb = _1;
+		m_effectEndCb = p2;
 		StartCoroutine(StartPlayEffect());
 	}
 

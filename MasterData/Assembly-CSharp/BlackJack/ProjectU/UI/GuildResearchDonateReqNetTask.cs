@@ -9,10 +9,10 @@ internal class GuildResearchDonateReqNetTask : NetWorkTaskBase
 
 	private bool m_isItem;
 
-	public GuildResearchDonateReqNetTask(int _1, bool _1)
+	public GuildResearchDonateReqNetTask(int p1, bool p2)
 	{
-		m_researchNodeId = _1;
-		m_isItem = _1;
+		m_researchNodeId = p1;
+		m_isItem = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -40,9 +40,9 @@ internal class GuildResearchDonateReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnGuildResearchDonateAck(int _1)
+	private void OnGuildResearchDonateAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

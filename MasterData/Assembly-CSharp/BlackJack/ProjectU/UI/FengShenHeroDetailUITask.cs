@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FengShenHeroDetailUITask(string _1) : UITask(_1)
+public class FengShenHeroDetailUITask(string p1) : UITask(p1)
 {
 	private FengShenHeroDetailUIController m_mainCtrl;
 
@@ -53,8 +53,8 @@ public class FengShenHeroDetailUITask(string _1) : UITask(_1)
 		{
 			if (null == m_skillCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab_ABS/SkillChangeUIPrefab.prefab"), MainLayer.transform);
-				m_skillCtrl = GameObjectUtility.AddControllerToGameObject<CharacterSelectSkillUIController>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab_ABS/SkillChangeUIPrefab.prefab"), MainLayer.transform);
+				m_skillCtrl = GameObjectUtility.AddControllerToGameObject<CharacterSelectSkillUIController>(p);
 				m_skillCtrl.EventOnClose += OnEventCloseCharacterSelectSkill;
 				m_skillCtrl.EventOnHeroSkillsSelect += OnEventCharacterSkillSelect;
 			}
@@ -68,37 +68,37 @@ public class FengShenHeroDetailUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, IStaticActor _1, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, IStaticActor p2, Action<bool> p3 = null)
 	{
 		if (FengShenGameUtil.CanOpen())
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FengShenHeroDetailUITask).Name);
-			uIIntentReturnable.SetParam("sactor", _1);
+			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(FengShenHeroDetailUITask).Name);
+			uIIntentReturnable.SetParam("sactor", p2);
 			uIIntentReturnable.SetParam("mode", 0);
-			UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);
+			UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3);
 		}
 	}
 
-	public static void StartUITaskForTeam(UIIntent _1, Action<bool> _1 = null)
+	public static void StartUITaskForTeam(UIIntent p1, Action<bool> p2 = null)
 	{
 		if (FengShenGameUtil.CanOpen())
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FengShenHeroDetailUITask).Name);
+			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(FengShenHeroDetailUITask).Name);
 			uIIntentReturnable.SetParam("mode", 1);
-			UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);
+			UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p2);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -126,7 +126,7 @@ public class FengShenHeroDetailUITask(string _1) : UITask(_1)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		if (m_mode == 0)
 		{
@@ -138,21 +138,21 @@ public class FengShenHeroDetailUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		if ((m_currIntent as UIIntentReturnable).PrevTaskIntent != null)
 		{
 			ReturnPrevUITask();
 		}
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (!(_1 is UIIntentCustom uIIntentCustom))
+		if (!(p1 is UIIntentCustom uIIntentCustom))
 		{
 			return;
 		}
@@ -160,14 +160,14 @@ public class FengShenHeroDetailUITask(string _1) : UITask(_1)
 		if (m_mode == 0)
 		{
 			IStaticActor classParam = uIIntentCustom.GetClassParam<IStaticActor>("sactor");
-			m_previewInfo = new CharacterShowInfo(classParam as StaticActor, _1: true);
+			m_previewInfo = new CharacterShowInfo(classParam as StaticActor, p2: true);
 			return;
 		}
-		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024ptD();
+		IEnumerable<IStaticActor> enumerable = GameStaticVar.gamePlayer._0024ruD();
 		m_teamCharacters.Clear();
 		foreach (IStaticActor item in enumerable)
 		{
-			m_teamCharacters.Add(new CharacterShowInfo(item as StaticActor, _1: true));
+			m_teamCharacters.Add(new CharacterShowInfo(item as StaticActor, p2: true));
 		}
 		m_teamCharacters.Sort((CharacterShowInfo characterShowInfo, CharacterShowInfo characterShowInfo2) =>
 		{
@@ -192,9 +192,9 @@ public class FengShenHeroDetailUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		FengShenLearnSkillUITask.StartUITask(m_currIntent, (bool flag) =>
+		FengShenLearnSkillUITask.StartUITask(m_currIntent, (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				Pause();
 			}
@@ -209,17 +209,17 @@ public class FengShenHeroDetailUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnJobClick(CareerType _1, GameObject _1)
+	private void OnJobClick(CareerType p1, GameObject p2)
 	{
-		CareerDescUITask.StartUITask(_1, new Vector2(0.3f, 1.1f), _1, null);
+		CareerDescUITask.StartUITask(p1, new Vector2(0.3f, 1.1f), p2, null);
 	}
 
 	private void OnEventCloseCharacterSelectSkill()
 	{
-		m_skillCtrl.SetActiveSafely(_1: false);
+		m_skillCtrl.SetActiveSafely(p2: false);
 	}
 
-	private void OnEventCharacterSkillSelect(int _1, int _1, bool _1, bool _1, string _1)
+	private void OnEventCharacterSkillSelect(int p1, int p2, bool p3, bool p4, string p5)
 	{
 		if (m_mode != 0)
 		{

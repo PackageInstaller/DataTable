@@ -64,18 +64,18 @@ public class YunShanHeroInfoListItemUIController : UIControllerBase
 		m_data = null;
 	}
 
-	public void RefreshView(int _1, int _1, YunShanHeroInfoUIController.HeroUIData _1, bool _1)
+	public void RefreshView(int p1, int p2, YunShanHeroInfoUIController.HeroUIData p3, bool p4)
 	{
-		m_itemIndex = _1;
-		m_entryId = _1;
-		m_data = _1;
+		m_itemIndex = p1;
+		m_entryId = p2;
+		m_data = p3;
 		RefreshHero();
-		RefreshEscorts(_1);
+		RefreshEscorts(p4);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_rootStateCtrl.SetToUIStateExtra(_1 ? "Selected" : "Unselected", false, false);
+		m_rootStateCtrl.SetToUIStateExtra(p1 ? "Selected" : "Unselected", p2: false, p3: false);
 	}
 
 	private void RefreshHero()
@@ -85,43 +85,43 @@ public class YunShanHeroInfoListItemUIController : UIControllerBase
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_data.charId);
 			if (configDataCharacterInfo != null)
 			{
-				m_heroImg.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath(m_data.actor._0024NIC()));
+				m_heroImg.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath(m_data.actor._0024JJC()));
 				m_heroNameTxt.text = configDataCharacterInfo.Name;
 			}
-			SetBg(m_data.actor._0024cFC());
+			SetBg(m_data.actor._0024XgC());
 		}
 	}
 
-	private void SetBg(ActorSign _1)
+	private void SetBg(ActorSign p1)
 	{
-		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)_1);
+		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)p1);
 		if (m_bgImg != null && configDataActorSignInfo != null)
 		{
 			m_bgImg.sprite = AssetUtility.GetSprite(configDataActorSignInfo.EscortBgRectIconPath);
 		}
 	}
 
-	private void RefreshEscorts(bool _1)
+	private void RefreshEscorts(bool p1)
 	{
-		m_escort1StateCtrl.SetActiveSafely(_1);
-		m_escort2StateCtrl.SetActiveSafely(_1);
-		if (_1)
+		m_escort1StateCtrl.SetActiveSafely(p1);
+		m_escort2StateCtrl.SetActiveSafely(p1);
+		if (p1)
 		{
 			if (m_data != null)
 			{
-				m_escort1StateCtrl.SetToUIStateExtra((m_data.guard1 != null) ? "Normal" : "Empty", true, false);
-				m_escort2StateCtrl.SetToUIStateExtra((m_data.guard2 != null) ? "Normal" : "Empty", true, false);
+				m_escort1StateCtrl.SetToUIStateExtra((m_data.guard1 != null) ? "Normal" : "Empty", p2: true, p3: false);
+				m_escort2StateCtrl.SetToUIStateExtra((m_data.guard2 != null) ? "Normal" : "Empty", p2: true, p3: false);
 			}
 			else
 			{
-				m_escort1StateCtrl.SetToUIStateExtra("Empty", true, false);
-				m_escort2StateCtrl.SetToUIStateExtra("Empty", true, false);
+				m_escort1StateCtrl.SetToUIStateExtra("Empty", p2: true, p3: false);
+				m_escort2StateCtrl.SetToUIStateExtra("Empty", p2: true, p3: false);
 			}
 		}
-		m_redPointObj.SetActiveSafely(_1 && m_data != null && (m_data.guard1 == null || m_data.guard2 == null) && YunShanUIUtility.HasFreeEscort(m_entryId));
+		m_redPointObj.SetActiveSafely(p1 && m_data != null && (m_data.guard1 == null || m_data.guard2 == null) && YunShanUIUtility.HasFreeEscort(m_entryId));
 	}
 
-	private void OnItemClick(UIControllerBase _1)
+	private void OnItemClick(UIControllerBase p1)
 	{
 		if (EventOnItemClick != null)
 		{

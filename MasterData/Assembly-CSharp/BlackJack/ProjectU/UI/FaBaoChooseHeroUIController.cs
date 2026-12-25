@@ -119,8 +119,8 @@ public class FaBaoChooseHeroUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_objPool.EventOnPoolObjectCreated += OnHeroItemCreate;
 		m_objPool.CreatePools();
-		m_heroPrefab.SetActiveSafely(_1: false);
-		m_filterStateCtrl.SetActiveSafely(_1: false);
+		m_heroPrefab.SetActiveSafely(p2: false);
+		m_filterStateCtrl.SetActiveSafely(p2: false);
 		m_filterSelects = new bool[Enum.GetNames(typeof(CareerType)).Length + 1];
 		m_filterItems = new FaBaoChooseHeroFilterItemUIController[m_filterSelects.Length - 1];
 		m_filterItems[0] = CreateFilterItem(m_tieWei, CareerType.CareerType_Guard);
@@ -146,15 +146,15 @@ public class FaBaoChooseHeroUIController : UIControllerBase
 		m_cacheHeroDatas.Clear();
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(bool _1)
+	public void RefreshView(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			SetFilterSelect(-1);
 		}
@@ -179,61 +179,61 @@ public class FaBaoChooseHeroUIController : UIControllerBase
 		}
 	}
 
-	private void RefreshHeroListView(bool _1 = true)
+	private void RefreshHeroListView(bool p1 = true)
 	{
 		m_heroListView.totalCount = m_showHeroDatas.Count;
-		m_heroListView.RefillCells((!_1) ? m_heroListView.StartItemIndex : 0, _1);
+		m_heroListView.RefillCells((!p1) ? m_heroListView.StartItemIndex : 0, p1);
 		m_usedByHeroNumTxt.text = $"{m_chooseHeros.Count}/{m_usedByHeroMaxNum}";
 	}
 
-	private void OnFilterBtnClick(UIControllerBase _1)
+	private void OnFilterBtnClick(UIControllerBase p1)
 	{
-		m_filterStateCtrl.SetToUIStateExtra("Show", false, false);
+		m_filterStateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
 	}
 
 	private void OnCloseFilterBtnClick()
 	{
-		m_filterStateCtrl.SetToUIStateExtra("Close", false, false);
+		m_filterStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 	}
 
-	private void OnEventFilterItemClick(CareerType _1)
+	private void OnEventFilterItemClick(CareerType p1)
 	{
-		if (SetFilterSelect((int)_1))
+		if (SetFilterSelect((int)p1))
 		{
-			RefreshView(_1: false);
+			RefreshView(p1: false);
 		}
 	}
 
-	private void OnChangeBtnClick(UIControllerBase _1)
+	private void OnChangeBtnClick(UIControllerBase p1)
 	{
 		if (EventOnClose != null)
 		{
-			EventOnClose(_1);
+			EventOnClose(p1);
 		}
 	}
 
-	private void OnHeroItemCreate(string _1, GameObject _1)
+	private void OnHeroItemCreate(string p1, GameObject p2)
 	{
-		FaBaoChooseHeroItemUIController faBaoChooseHeroItemUIController = GameObjectUtility.AddControllerToGameObject<FaBaoChooseHeroItemUIController>(_1);
+		FaBaoChooseHeroItemUIController faBaoChooseHeroItemUIController = GameObjectUtility.AddControllerToGameObject<FaBaoChooseHeroItemUIController>(p2);
 		faBaoChooseHeroItemUIController.EventOnItemUpdate = (Action<FaBaoChooseHeroItemUIController>)Delegate.Combine(faBaoChooseHeroItemUIController.EventOnItemUpdate, new Action<FaBaoChooseHeroItemUIController>(OnHeroItemUpdate));
 		faBaoChooseHeroItemUIController.EventOnClick = (Action<FaBaoChooseHeroItemUIController>)Delegate.Combine(faBaoChooseHeroItemUIController.EventOnClick, new Action<FaBaoChooseHeroItemUIController>(OnHeroItemClick));
 	}
 
-	private void OnHeroItemUpdate(FaBaoChooseHeroItemUIController _1)
+	private void OnHeroItemUpdate(FaBaoChooseHeroItemUIController p1)
 	{
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			_1.Refresh(m_showHeroDatas.GetValueSafely(_1.ItemIndex));
+			p1.Refresh(m_showHeroDatas.GetValueSafely(p1.ItemIndex));
 		}
 	}
 
-	private void OnHeroItemClick(FaBaoChooseHeroItemUIController _1)
+	private void OnHeroItemClick(FaBaoChooseHeroItemUIController p1)
 	{
-		if (!_1 || _1.Data == null)
+		if (!p1 || p1.Data == null)
 		{
 			return;
 		}
-		HeroUIData data = _1.Data;
+		HeroUIData data = p1.Data;
 		if (data.isSelect)
 		{
 			data.isSelect = false;
@@ -243,31 +243,31 @@ public class FaBaoChooseHeroUIController : UIControllerBase
 		{
 			if (m_chooseHeros.Count >= m_usedByHeroMaxNum)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoFuMoCantUsedByMoreHero));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_FaBaoFuMoCantUsedByMoreHero));
 				return;
 			}
 			data.isSelect = true;
 			m_chooseHeros.Add(data.m_heroCfg.ID);
 		}
-		RefreshHeroListView(_1: false);
+		RefreshHeroListView(p1: false);
 	}
 
-	private FaBaoChooseHeroFilterItemUIController CreateFilterItem(GameObject _1, CareerType _1)
+	private FaBaoChooseHeroFilterItemUIController CreateFilterItem(GameObject p1, CareerType p2)
 	{
-		FaBaoChooseHeroFilterItemUIController faBaoChooseHeroFilterItemUIController = GameObjectUtility.AddControllerToGameObject<FaBaoChooseHeroFilterItemUIController>(_1);
-		faBaoChooseHeroFilterItemUIController.careerType = _1;
+		FaBaoChooseHeroFilterItemUIController faBaoChooseHeroFilterItemUIController = GameObjectUtility.AddControllerToGameObject<FaBaoChooseHeroFilterItemUIController>(p1);
+		faBaoChooseHeroFilterItemUIController.careerType = p2;
 		faBaoChooseHeroFilterItemUIController.EventOnClick = OnEventFilterItemClick;
 		return faBaoChooseHeroFilterItemUIController;
 	}
 
-	private bool SetFilterSelect(int _1)
+	private bool SetFilterSelect(int p1)
 	{
 		if (m_filterSelects == null || m_filterSelects.Length <= 1)
 		{
 			return false;
 		}
 		bool result = false;
-		if (_1 < 0)
+		if (p1 < 0)
 		{
 			result = !m_filterSelects[m_filterSelects.Length - 1];
 			m_filterSelects[m_filterSelects.Length - 1] = true;
@@ -276,10 +276,10 @@ public class FaBaoChooseHeroUIController : UIControllerBase
 				m_filterSelects[i] = false;
 			}
 		}
-		else if (_1 < m_filterSelects.Length - 1)
+		else if (p1 < m_filterSelects.Length - 1)
 		{
-			m_filterSelects[_1] = !m_filterSelects[_1];
-			bool flag = !m_filterSelects[_1];
+			m_filterSelects[p1] = !m_filterSelects[p1];
+			bool flag = !m_filterSelects[p1];
 			if (flag)
 			{
 				for (int j = 0; j < m_filterSelects.Length - 1; j++)
@@ -297,9 +297,9 @@ public class FaBaoChooseHeroUIController : UIControllerBase
 		return result;
 	}
 
-	private bool IsFilterSelect(CareerType _1)
+	private bool IsFilterSelect(CareerType p1)
 	{
-		if (!m_filterSelects[(int)_1])
+		if (!m_filterSelects[(int)p1])
 		{
 			return m_filterSelects[m_filterSelects.Length - 1];
 		}
@@ -313,12 +313,12 @@ public class FaBaoChooseHeroUIController : UIControllerBase
 			m_cacheHeroDatas.AddRange(m_showHeroDatas);
 			m_showHeroDatas.Clear();
 		}
-		foreach (IStaticActor item in playerContext.GamePlayer._0024QmD())
+		foreach (IStaticActor item in playerContext.GamePlayer._0024SnD())
 		{
 			if (item is StaticActor staticActor)
 			{
-				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(staticActor._0024MIC());
-				if (configDataCharacterInfo != null && IsFilterSelect(staticActor._0024eFC()))
+				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(staticActor._0024IJC());
+				if (configDataCharacterInfo != null && IsFilterSelect(staticActor._0024ZgC()))
 				{
 					HeroUIData orCreateHeroData = GetOrCreateHeroData();
 					orCreateHeroData.sActor = staticActor;
@@ -344,21 +344,21 @@ public class FaBaoChooseHeroUIController : UIControllerBase
 		return new HeroUIData();
 	}
 
-	private int HeroDataSorter(HeroUIData _1, HeroUIData _1)
+	private int HeroDataSorter(HeroUIData p1, HeroUIData p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return -1;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 1;
 		}
-		if (_1.alreadyInUse == _1.alreadyInUse)
+		if (p1.alreadyInUse == p2.alreadyInUse)
 		{
-			return _1.m_heroCfg.ID - _1.m_heroCfg.ID;
+			return p1.m_heroCfg.ID - p2.m_heroCfg.ID;
 		}
-		if (!_1.alreadyInUse)
+		if (!p1.alreadyInUse)
 		{
 			return 0;
 		}

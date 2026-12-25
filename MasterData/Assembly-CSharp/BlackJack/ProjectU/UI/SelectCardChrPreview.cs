@@ -39,16 +39,16 @@ public sealed class SelectCardChrPreview : UIControllerBase
 		m_previewBtn.onClick.AddListener(OnPreviewChr);
 	}
 
-	public void ShowChar(int _1)
+	public void ShowChar(int p1)
 	{
-		mChrID = _1;
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		mChrID = p1;
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo == null)
 		{
 			return;
 		}
-		m_heroWrap.SetActor(_1, EFlatActorRootType.SelectCard, EFlatActorResourceType.Character, EFlatActorType.Spine);
-		string text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+		m_heroWrap.SetActor(p1, EFlatActorRootType.SelectCard, EFlatActorResourceType.Character, EFlatActorType.Spine);
+		string text = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
 		for (int i = 0; i < text.Length && i < 3; i++)
 		{
 			switch (i)

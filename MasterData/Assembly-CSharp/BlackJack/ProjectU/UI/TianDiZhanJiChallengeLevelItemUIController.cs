@@ -26,15 +26,15 @@ public class TianDiZhanJiChallengeLevelItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void RefreshView(int _1)
+	public void RefreshView(int p1)
 	{
-		m_level = _1;
-		m_levelText.text = _1.ToString();
+		m_level = p1;
+		m_levelText.text = p1.ToString();
 	}
 
-	public void SetSelected(bool _1)
+	public void SetSelected(bool p1)
 	{
-		m_selectUIStateCtrl.SetToUIStateExtra(_1 ? "Selected" : "Unselected");
+		m_selectUIStateCtrl.SetToUIStateExtra(p1 ? "Selected" : "Unselected");
 	}
 
 	public int GetLevel()

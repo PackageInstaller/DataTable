@@ -7,61 +7,61 @@ public class GuildMomentDataContainerBase : IGuildMomentDataContainerBase
 {
 	protected GuildMomentDataSectionBase m_dsBase;
 
-	public virtual void _0024RdC(GuildMomentDataSectionBase _1)
+	public virtual void _0024MeC(GuildMomentDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public bool _0024odC(GuildMomentInfo _1)
+	public bool _0024jeC(GuildMomentInfo p1)
 	{
-		m_dsBase.m_momentInfos.Add(_1);
-		m_dsBase._0024uGd();
+		m_dsBase.m_momentInfos.Add(p1);
+		m_dsBase._0024wHd();
 		return true;
 	}
 
-	public GuildMomentInfo _0024OdC(ulong _1)
+	public GuildMomentInfo _0024JeC(ulong p1)
 	{
-		return m_dsBase.m_momentInfos.Find((GuildMomentInfo guildMomentInfo) => guildMomentInfo.Seq == _1);
+		return m_dsBase.m_momentInfos.Find((GuildMomentInfo guildMomentInfo) => guildMomentInfo.Seq == p1);
 	}
 
-	public bool _0024pdC(ulong _1)
+	public bool _0024keC(ulong p1)
 	{
-		GuildMomentInfo guildMomentInfo = _0024OdC(_1);
+		GuildMomentInfo guildMomentInfo = _0024JeC(p1);
 		if (guildMomentInfo == null)
 		{
 			return false;
 		}
 		m_dsBase.m_momentInfos.Remove(guildMomentInfo);
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 		return true;
 	}
 
-	public List<GuildMomentInfo> _0024PdC()
+	public List<GuildMomentInfo> _0024KeC()
 	{
 		return m_dsBase.m_momentInfos;
 	}
 
-	public void _0024qdC()
+	public void _0024leC()
 	{
 		m_dsBase.m_momentInfos.Clear();
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024QdC(ulong _1, string _1)
+	public void _0024LeC(ulong p1, string p2)
 	{
-		if (_0024OdC(_1) is MomentOfAssistDelegateMission momentOfAssistDelegateMission)
+		if (_0024JeC(p1) is MomentOfAssistDelegateMission momentOfAssistDelegateMission)
 		{
-			momentOfAssistDelegateMission.AssistMembers.Add(_1);
-			m_dsBase._0024uGd();
+			momentOfAssistDelegateMission.AssistMembers.Add(p2);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024rdC(ulong _1, string _1)
+	public void _0024meC(ulong p1, string p2)
 	{
-		if (_0024OdC(_1) is MomentOfCooperateDelegateMission momentOfCooperateDelegateMission)
+		if (_0024JeC(p1) is MomentOfCooperateDelegateMission momentOfCooperateDelegateMission)
 		{
-			momentOfCooperateDelegateMission.AssistUser = _1;
-			m_dsBase._0024uGd();
+			momentOfCooperateDelegateMission.AssistUser = p2;
+			m_dsBase._0024wHd();
 		}
 	}
 }

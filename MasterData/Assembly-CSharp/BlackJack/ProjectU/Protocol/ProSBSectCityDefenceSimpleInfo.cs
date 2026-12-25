@@ -97,15 +97,15 @@ public sealed class ProSBSectCityDefenceSimpleInfo : IMessage<ProSBSectCityDefen
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectCityDefenceSimpleInfo(ProSBSectCityDefenceSimpleInfo _1)
+	public ProSBSectCityDefenceSimpleInfo(ProSBSectCityDefenceSimpleInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		Strategy_ = _1.Strategy_;
-		BattleAssistId_ = _1.BattleAssistId_;
-		CharSimpleInfos_ = _1.CharSimpleInfos_.Clone();
-		OrganSimpleInfos_ = _1.OrganSimpleInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		Strategy_ = p1.Strategy_;
+		BattleAssistId_ = p1.BattleAssistId_;
+		CharSimpleInfos_ = p1.CharSimpleInfos_.Clone();
+		OrganSimpleInfos_ = p1.OrganSimpleInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class ProSBSectCityDefenceSimpleInfo : IMessage<ProSBSectCityDefen
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectCityDefenceSimpleInfo);
+		return Equals(p1 as ProSBSectCityDefenceSimpleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectCityDefenceSimpleInfo _1)
+	public bool Equals(ProSBSectCityDefenceSimpleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (Strategy != _1.Strategy)
+		if (Strategy != p1.Strategy)
 		{
 			return false;
 		}
-		if (BattleAssistId != _1.BattleAssistId)
+		if (BattleAssistId != p1.BattleAssistId)
 		{
 			return false;
 		}
-		if (!CharSimpleInfos_.Equals(_1.CharSimpleInfos_))
+		if (!CharSimpleInfos_.Equals(p1.CharSimpleInfos_))
 		{
 			return false;
 		}
-		if (!OrganSimpleInfos_.Equals(_1.OrganSimpleInfos_))
+		if (!OrganSimpleInfos_.Equals(p1.OrganSimpleInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class ProSBSectCityDefenceSimpleInfo : IMessage<ProSBSectCityDefen
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (Strategy != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Strategy);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Strategy);
 		}
 		if (BattleAssistId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleAssistId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleAssistId);
 		}
-		CharSimpleInfos_.WriteTo(_1, _repeated_CharSimpleInfos_codec);
-		OrganSimpleInfos_.WriteTo(_1, _repeated_OrganSimpleInfos_codec);
+		CharSimpleInfos_.WriteTo(p1, _repeated_CharSimpleInfos_codec);
+		OrganSimpleInfos_.WriteTo(p1, _repeated_OrganSimpleInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,53 +237,53 @@ public sealed class ProSBSectCityDefenceSimpleInfo : IMessage<ProSBSectCityDefen
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectCityDefenceSimpleInfo _1)
+	public void MergeFrom(ProSBSectCityDefenceSimpleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.Strategy != 0)
+			if (p1.Strategy != 0)
 			{
-				Strategy = _1.Strategy;
+				Strategy = p1.Strategy;
 			}
-			if (_1.BattleAssistId != 0)
+			if (p1.BattleAssistId != 0)
 			{
-				BattleAssistId = _1.BattleAssistId;
+				BattleAssistId = p1.BattleAssistId;
 			}
-			CharSimpleInfos_.Add(_1.CharSimpleInfos_);
-			OrganSimpleInfos_.Add(_1.OrganSimpleInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CharSimpleInfos_.Add(p1.CharSimpleInfos_);
+			OrganSimpleInfos_.Add(p1.OrganSimpleInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				Strategy = _1.ReadInt32();
+				Strategy = p1.ReadInt32();
 				break;
 			case 24u:
-				BattleAssistId = _1.ReadInt32();
+				BattleAssistId = p1.ReadInt32();
 				break;
 			case 34u:
-				CharSimpleInfos_.AddEntriesFrom(_1, _repeated_CharSimpleInfos_codec);
+				CharSimpleInfos_.AddEntriesFrom(p1, _repeated_CharSimpleInfos_codec);
 				break;
 			case 42u:
-				OrganSimpleInfos_.AddEntriesFrom(_1, _repeated_OrganSimpleInfos_codec);
+				OrganSimpleInfos_.AddEntriesFrom(p1, _repeated_OrganSimpleInfos_codec);
 				break;
 			}
 		}

@@ -71,13 +71,13 @@ public sealed class ProRelicBattleCompletedInfo : IMessage<ProRelicBattleComplet
 	}
 
 	[DebuggerNonUserCode]
-	public ProRelicBattleCompletedInfo(ProRelicBattleCompletedInfo _1)
+	public ProRelicBattleCompletedInfo(ProRelicBattleCompletedInfo p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		EntryId_ = _1.EntryId_;
-		RecordInfos_ = _1.RecordInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		EntryId_ = p1.EntryId_;
+		RecordInfos_ = p1.RecordInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProRelicBattleCompletedInfo : IMessage<ProRelicBattleComplet
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRelicBattleCompletedInfo);
+		return Equals(p1 as ProRelicBattleCompletedInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRelicBattleCompletedInfo _1)
+	public bool Equals(ProRelicBattleCompletedInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (!RecordInfos_.Equals(_1.RecordInfos_))
+		if (!RecordInfos_.Equals(p1.RecordInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProRelicBattleCompletedInfo : IMessage<ProRelicBattleComplet
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EntryId);
 		}
-		RecordInfos_.WriteTo(_1, _repeated_RecordInfos_codec);
+		RecordInfos_.WriteTo(p1, _repeated_RecordInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProRelicBattleCompletedInfo : IMessage<ProRelicBattleComplet
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRelicBattleCompletedInfo _1)
+	public void MergeFrom(ProRelicBattleCompletedInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.EntryId != 0)
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			RecordInfos_.Add(_1.RecordInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			RecordInfos_.Add(p1.RecordInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 16u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 26u:
-				RecordInfos_.AddEntriesFrom(_1, _repeated_RecordInfos_codec);
+				RecordInfos_.AddEntriesFrom(p1, _repeated_RecordInfos_codec);
 				break;
 			}
 		}

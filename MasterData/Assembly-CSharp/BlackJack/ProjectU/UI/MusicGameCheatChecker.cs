@@ -22,9 +22,9 @@ public class MusicGameCheatChecker
 		};
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		Debug.Log(_1 ? $"[MusicGameCheatChecker] <color=#FF3535>{_1}</color>" : $"[MusicGameCheatChecker] {_1}");
+		Debug.Log(p2 ? $"[MusicGameCheatChecker] <color=#FF3535>{p1}</color>" : $"[MusicGameCheatChecker] {p1}");
 	}
 
 	public void Start()
@@ -62,30 +62,30 @@ public class MusicGameCheatChecker
 		};
 	}
 
-	public void Add(float _1)
+	public void Add(float p1)
 	{
-		if (_1 > 0f)
+		if (p1 > 0f)
 		{
-			m_playingDuration.Value += _1;
-			Log(string.Format("AddPlayingDuration: add {0}s, m_playingDuration = {1}s", _1, m_playingDuration.Value.ToString("F4")));
+			m_playingDuration.Value += p1;
+			Log(string.Format("AddPlayingDuration: add {0}s, m_playingDuration = {1}s", p1, m_playingDuration.Value.ToString("F4")));
 		}
 	}
 
-	public void AddRange(DateTime _1, DateTime _1)
+	public void AddRange(DateTime p1, DateTime p2)
 	{
-		double totalSeconds = (_1 - _1).TotalSeconds;
+		double totalSeconds = (p2 - p1).TotalSeconds;
 		Add((float)totalSeconds);
 	}
 
-	public bool CheckCheating(float _1)
+	public bool CheckCheating(float p1)
 	{
-		if (_1 <= 0f)
+		if (p1 <= 0f)
 		{
 			return false;
 		}
-		float num = Mathf.Abs(_1 - m_playingDuration.Value);
+		float num = Mathf.Abs(p1 - m_playingDuration.Value);
 		bool flag = num > m_threshold.Value;
-		Log(string.Format("CheckCheating: reference {0}s, playing {1}s, delta is {2}s", _1, m_playingDuration.Value.ToString("F4"), num), flag);
+		Log(string.Format("CheckCheating: reference {0}s, playing {1}s, delta is {2}s", p1, m_playingDuration.Value.ToString("F4"), num), flag);
 		return flag;
 	}
 }

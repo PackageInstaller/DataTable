@@ -122,16 +122,16 @@ public sealed class ConfigDataCrosswordLevelInfo : IMessage<ConfigDataCrosswordL
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCrosswordLevelInfo(ConfigDataCrosswordLevelInfo _1)
+	public ConfigDataCrosswordLevelInfo(ConfigDataCrosswordLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SceneId_ = _1.SceneId_;
-		FirstEnergySuccess_ = _1.FirstEnergySuccess_;
-		UnlockDay_ = _1.UnlockDay_;
-		MapId_ = _1.MapId_;
-		UnlockWordList_ = _1.UnlockWordList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SceneId_ = p1.SceneId_;
+		FirstEnergySuccess_ = p1.FirstEnergySuccess_;
+		UnlockDay_ = p1.UnlockDay_;
+		MapId_ = p1.MapId_;
+		UnlockWordList_ = p1.UnlockWordList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ConfigDataCrosswordLevelInfo : IMessage<ConfigDataCrosswordL
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCrosswordLevelInfo);
+		return Equals(p1 as ConfigDataCrosswordLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCrosswordLevelInfo _1)
+	public bool Equals(ConfigDataCrosswordLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SceneId != _1.SceneId)
+		if (SceneId != p1.SceneId)
 		{
 			return false;
 		}
-		if (FirstEnergySuccess != _1.FirstEnergySuccess)
+		if (FirstEnergySuccess != p1.FirstEnergySuccess)
 		{
 			return false;
 		}
-		if (UnlockDay != _1.UnlockDay)
+		if (UnlockDay != p1.UnlockDay)
 		{
 			return false;
 		}
-		if (MapId != _1.MapId)
+		if (MapId != p1.MapId)
 		{
 			return false;
 		}
-		if (!UnlockWordList_.Equals(_1.UnlockWordList_))
+		if (!UnlockWordList_.Equals(p1.UnlockWordList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ConfigDataCrosswordLevelInfo : IMessage<ConfigDataCrosswordL
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SceneId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SceneId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SceneId);
 		}
 		if (FirstEnergySuccess != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(FirstEnergySuccess);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(FirstEnergySuccess);
 		}
 		if (UnlockDay != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(UnlockDay);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(UnlockDay);
 		}
 		if (MapId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MapId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MapId);
 		}
-		UnlockWordList_.WriteTo(_1, _repeated_UnlockWordList_codec);
+		UnlockWordList_.WriteTo(p1, _repeated_UnlockWordList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,36 +290,36 @@ public sealed class ConfigDataCrosswordLevelInfo : IMessage<ConfigDataCrosswordL
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCrosswordLevelInfo _1)
+	public void MergeFrom(ConfigDataCrosswordLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SceneId != 0)
+		if (p1.SceneId != 0)
 		{
-			SceneId = _1.SceneId;
+			SceneId = p1.SceneId;
 		}
-		if (_1.FirstEnergySuccess != 0)
+		if (p1.FirstEnergySuccess != 0)
 		{
-			FirstEnergySuccess = _1.FirstEnergySuccess;
+			FirstEnergySuccess = p1.FirstEnergySuccess;
 		}
-		if (_1.UnlockDay != 0)
+		if (p1.UnlockDay != 0)
 		{
-			UnlockDay = _1.UnlockDay;
+			UnlockDay = p1.UnlockDay;
 		}
-		if (_1.MapId != 0)
+		if (p1.MapId != 0)
 		{
-			MapId = _1.MapId;
+			MapId = p1.MapId;
 		}
 		if (UnlockWordList_ == CommonFields.DefaultCrosswordUnlockInfos)
 		{
 			UnlockWordList_ = CommonFields.TempCrosswordUnlockInfos;
-			UnlockWordList_.Add(_1.UnlockWordList_);
+			UnlockWordList_.Add(p1.UnlockWordList_);
 			if (UnlockWordList_.Count != 0)
 			{
 				CommonFields.TempCrosswordUnlockInfos = new RepeatedField<CrosswordUnlockInfo>();
@@ -331,42 +331,42 @@ public sealed class ConfigDataCrosswordLevelInfo : IMessage<ConfigDataCrosswordL
 		}
 		else
 		{
-			UnlockWordList_.Add(_1.UnlockWordList_);
+			UnlockWordList_.Add(p1.UnlockWordList_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SceneId = _1.ReadInt32();
+				SceneId = p1.ReadInt32();
 				break;
 			case 32u:
-				FirstEnergySuccess = _1.ReadInt32();
+				FirstEnergySuccess = p1.ReadInt32();
 				break;
 			case 40u:
-				UnlockDay = _1.ReadInt32();
+				UnlockDay = p1.ReadInt32();
 				break;
 			case 48u:
-				MapId = _1.ReadInt32();
+				MapId = p1.ReadInt32();
 				break;
 			case 58u:
 				if (UnlockWordList_ == CommonFields.DefaultCrosswordUnlockInfos)
 				{
 					UnlockWordList_ = CommonFields.TempCrosswordUnlockInfos;
-					UnlockWordList_.AddEntriesFrom(_1, _repeated_UnlockWordList_codec);
+					UnlockWordList_.AddEntriesFrom(p1, _repeated_UnlockWordList_codec);
 					if (UnlockWordList_.Count != 0)
 					{
 						CommonFields.TempCrosswordUnlockInfos = new RepeatedField<CrosswordUnlockInfo>();
@@ -378,7 +378,7 @@ public sealed class ConfigDataCrosswordLevelInfo : IMessage<ConfigDataCrosswordL
 				}
 				else
 				{
-					UnlockWordList_.AddEntriesFrom(_1, _repeated_UnlockWordList_codec);
+					UnlockWordList_.AddEntriesFrom(p1, _repeated_UnlockWordList_codec);
 				}
 				break;
 			}

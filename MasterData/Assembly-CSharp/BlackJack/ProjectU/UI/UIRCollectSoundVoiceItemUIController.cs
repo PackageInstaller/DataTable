@@ -51,29 +51,29 @@ public class UIRCollectSoundVoiceItemUIController : RollScrollItem
 		m_button.OnClick.AddListener(OnButtonClick);
 	}
 
-	public override void SetSelectState(bool _1)
+	public override void SetSelectState(bool p1)
 	{
-		base.SetSelectState(_1);
+		base.SetSelectState(p1);
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		m_voiceId = _1;
-		m_index = _1;
-		m_indexText.SetTextSafely(_1 + 1);
+		m_voiceId = p1;
+		m_index = p2;
+		m_indexText.SetTextSafely(p2 + 1);
 		ConfigDataULRBoxCDVoiceInfo configDataULRBoxCDVoiceInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxCDVoiceInfo(m_voiceId);
 		m_titleText.SetTextSafely(configDataULRBoxCDVoiceInfo.Title);
 		m_titleText2.SetTextSafely(configDataULRBoxCDVoiceInfo.Title);
 		m_typeStateCtrl.SetToUIStateExtra((configDataULRBoxCDVoiceInfo.VoiceType == ULRBoxCDVoiceType.ULRBoxCDVoiceType_Music) ? "Music" : "Voice");
-		int voiceLength = UIRCollectSoundUtils.GetVoiceLength(_1);
+		int voiceLength = UIRCollectSoundUtils.GetVoiceLength(p1);
 		TimeSpan timeSpan = new TimeSpan(0, 0, voiceLength);
 		m_timeText.SetTextSafely($"{timeSpan.Minutes:D2}:{timeSpan.Seconds:D2}");
 		m_timeText2.SetTextSafely($"{timeSpan.Minutes:D2}:{timeSpan.Seconds:D2}");
 	}
 
-	public void RefreshItem(int _1)
+	public void RefreshItem(int p1)
 	{
-		m_selectStateCtrl.SetToUIStateExtra((_1 == m_voiceId) ? "Selected" : "Common");
+		m_selectStateCtrl.SetToUIStateExtra((p1 == m_voiceId) ? "Selected" : "Common");
 	}
 
 	private void OnButtonClick()

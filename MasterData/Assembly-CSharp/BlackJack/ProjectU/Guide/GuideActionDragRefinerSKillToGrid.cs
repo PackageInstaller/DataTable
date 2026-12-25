@@ -47,11 +47,11 @@ public class GuideActionDragRefinerSKillToGrid : GuideAction
 			m_vertexList.get_Item(i) += gridItem.BattleGridDecal.Position;
 		}
 		BattleCardGameHelper.SetEventOnCanDragCardOrRefinerSkill(OnDragCardEnd);
-		Singleton<EventManager>.Instance._0024rNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillDragEnd, OnRefinerSKillDragEnd);
-		Singleton<EventManager>.Instance._0024wNb(EventID.GuideDragActorToGrid, refinerSkillItemUI.gameObject, m_vertexList);
+		Singleton<EventManager>.Instance._0024xob<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillDragEnd, OnRefinerSKillDragEnd);
+		Singleton<EventManager>.Instance._0024cOb(EventID.GuideDragActorToGrid, refinerSkillItemUI.gameObject, m_vertexList);
 	}
 
-	private void OnRefinerSKillDragEnd(BattleSouShenRefinerSKillItemUI _1, Vector2 _1)
+	private void OnRefinerSKillDragEnd(BattleSouShenRefinerSKillItemUI p1, Vector2 p2)
 	{
 		if (m_canEnd)
 		{
@@ -59,10 +59,10 @@ public class GuideActionDragRefinerSKillToGrid : GuideAction
 		}
 	}
 
-	private bool OnDragCardEnd(Grid2D _1)
+	private bool OnDragCardEnd(Grid2D p1)
 	{
 		m_canEnd = false;
-		if (m_grid.X == _1.X && m_grid.Y == _1.Y)
+		if (m_grid.X == p1.X && m_grid.Y == p1.Y)
 		{
 			m_canEnd = true;
 			return true;
@@ -74,7 +74,7 @@ public class GuideActionDragRefinerSKillToGrid : GuideAction
 	{
 		base.OnEnd();
 		BattleCardGameHelper.SetEventOnCanDragCardOrRefinerSkill(null);
-		Singleton<EventManager>.Instance._0024vNb(EventID.GuideDragActorToGridEnd);
-		Singleton<EventManager>.Instance._0024TNb<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillDragEnd, OnRefinerSKillDragEnd);
+		Singleton<EventManager>.Instance._0024bOb(EventID.GuideDragActorToGridEnd);
+		Singleton<EventManager>.Instance._0024Zob<BattleSouShenRefinerSKillItemUI, Vector2>(EventID.SouShenBattleRefinerSKillDragEnd, OnRefinerSKillDragEnd);
 	}
 }

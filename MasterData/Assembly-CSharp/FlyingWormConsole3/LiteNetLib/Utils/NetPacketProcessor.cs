@@ -22,7 +22,7 @@ public class NetPacketProcessor
 		}
 	}
 
-	protected delegate void SubscribeDelegate(NetDataReader _1, object _1);
+	protected delegate void SubscribeDelegate(NetDataReader p1, object p2);
 
 	private readonly NetSerializer _netSerializer;
 
@@ -35,9 +35,9 @@ public class NetPacketProcessor
 		_netSerializer = new NetSerializer();
 	}
 
-	public NetPacketProcessor(int _1)
+	public NetPacketProcessor(int p1)
 	{
-		_netSerializer = new NetSerializer(_1);
+		_netSerializer = new NetSerializer(p1);
 	}
 
 	protected virtual ulong GetHash<T>()
@@ -45,9 +45,9 @@ public class NetPacketProcessor
 		return HashCache<T>.Id;
 	}
 
-	protected virtual SubscribeDelegate GetCallbackFromData(NetDataReader _1)
+	protected virtual SubscribeDelegate GetCallbackFromData(NetDataReader p1)
 	{
-		ulong uLong = _1.GetULong();
+		ulong uLong = p1.GetULong();
 		if (!_callbacks.TryGetValue(uLong, out var value))
 		{
 			throw new ParseException("Undefined packet in NetDataReader");
@@ -55,9 +55,9 @@ public class NetPacketProcessor
 		return value;
 	}
 
-	protected virtual void WriteHash<T>(NetDataWriter _1)
+	protected virtual void WriteHash<T>(NetDataWriter p1)
 	{
-		_1.Put(GetHash<T>());
+		p1.Put(GetHash<T>());
 	}
 
 	public void RegisterNestedType<T>() where T : struct, INetSerializable
@@ -65,179 +65,179 @@ public class NetPacketProcessor
 		_netSerializer.RegisterNestedType<T>();
 	}
 
-	public void RegisterNestedType<T>(Action<NetDataWriter, T> _1, Func<NetDataReader, T> _1)
+	public void RegisterNestedType<T>(Action<NetDataWriter, T> p1, Func<NetDataReader, T> p2)
 	{
-		_netSerializer.RegisterNestedType(_1, _1);
+		_netSerializer.RegisterNestedType(p1, p2);
 	}
 
-	public void RegisterNestedType<T>(Func<T> _1) where T : class, INetSerializable
+	public void RegisterNestedType<T>(Func<T> p1) where T : class, INetSerializable
 	{
-		_netSerializer.RegisterNestedType(_1);
+		_netSerializer.RegisterNestedType(p1);
 	}
 
-	public void ReadAllPackets(NetDataReader _1)
+	public void ReadAllPackets(NetDataReader p1)
 	{
-		while (_1.AvailableBytes > 0)
+		while (p1.AvailableBytes > 0)
 		{
-			ReadPacket(_1);
+			ReadPacket(p1);
 		}
 	}
 
-	public void ReadAllPackets(NetDataReader _1, object _1)
+	public void ReadAllPackets(NetDataReader p1, object p2)
 	{
-		while (_1.AvailableBytes > 0)
+		while (p1.AvailableBytes > 0)
 		{
-			ReadPacket(_1, _1);
+			ReadPacket(p1, p2);
 		}
 	}
 
-	public void ReadPacket(NetDataReader _1)
+	public void ReadPacket(NetDataReader p1)
 	{
-		ReadPacket(_1, null);
+		ReadPacket(p1, null);
 	}
 
-	public void Send<T>(NetPeer _1, T _1, DeliveryMethod _1) where T : class, new()
-	{
-		_netDataWriter.Reset();
-		Write(_netDataWriter, _1);
-		_1.Send(_netDataWriter, _1);
-	}
-
-	public void SendNetSerializable<T>(NetPeer _1, T _1, DeliveryMethod _1) where T : INetSerializable
+	public void Send<T>(NetPeer p1, T p2, DeliveryMethod p3) where T : class, new()
 	{
 		_netDataWriter.Reset();
-		WriteNetSerializable(_netDataWriter, _1);
-		_1.Send(_netDataWriter, _1);
+		Write(_netDataWriter, p2);
+		p1.Send(_netDataWriter, p3);
 	}
 
-	public void Send<T>(NetManager _1, T _1, DeliveryMethod _1) where T : class, new()
+	public void SendNetSerializable<T>(NetPeer p1, T p2, DeliveryMethod p3) where T : INetSerializable
 	{
 		_netDataWriter.Reset();
-		Write(_netDataWriter, _1);
-		_1.SendToAll(_netDataWriter, _1);
+		WriteNetSerializable(_netDataWriter, p2);
+		p1.Send(_netDataWriter, p3);
 	}
 
-	public void SendNetSerializable<T>(NetManager _1, T _1, DeliveryMethod _1) where T : INetSerializable
+	public void Send<T>(NetManager p1, T p2, DeliveryMethod p3) where T : class, new()
 	{
 		_netDataWriter.Reset();
-		WriteNetSerializable(_netDataWriter, _1);
-		_1.SendToAll(_netDataWriter, _1);
+		Write(_netDataWriter, p2);
+		p1.SendToAll(_netDataWriter, p3);
 	}
 
-	public void Write<T>(NetDataWriter _1, T _1) where T : class, new()
-	{
-		WriteHash<T>(_1);
-		_netSerializer.Serialize(_1, _1);
-	}
-
-	public void WriteNetSerializable<T>(NetDataWriter _1, T _1) where T : INetSerializable
-	{
-		WriteHash<T>(_1);
-		_1.Serialize(_1);
-	}
-
-	public byte[] Write<T>(T _1) where T : class, new()
+	public void SendNetSerializable<T>(NetManager p1, T p2, DeliveryMethod p3) where T : INetSerializable
 	{
 		_netDataWriter.Reset();
-		WriteHash<T>(_netDataWriter);
-		_netSerializer.Serialize(_netDataWriter, _1);
-		return _netDataWriter.CopyData();
+		WriteNetSerializable(_netDataWriter, p2);
+		p1.SendToAll(_netDataWriter, p3);
 	}
 
-	public byte[] WriteNetSerializable<T>(T _1) where T : INetSerializable
+	public void Write<T>(NetDataWriter p1, T p2) where T : class, new()
+	{
+		WriteHash<T>(p1);
+		_netSerializer.Serialize(p1, p2);
+	}
+
+	public void WriteNetSerializable<T>(NetDataWriter p1, T p2) where T : INetSerializable
+	{
+		WriteHash<T>(p1);
+		p2.Serialize(p1);
+	}
+
+	public byte[] Write<T>(T p1) where T : class, new()
 	{
 		_netDataWriter.Reset();
 		WriteHash<T>(_netDataWriter);
-		_1.Serialize(_netDataWriter);
+		_netSerializer.Serialize(_netDataWriter, p1);
 		return _netDataWriter.CopyData();
 	}
 
-	public void ReadPacket(NetDataReader _1, object _1)
+	public byte[] WriteNetSerializable<T>(T p1) where T : INetSerializable
 	{
-		GetCallbackFromData(_1)(_1, _1);
+		_netDataWriter.Reset();
+		WriteHash<T>(_netDataWriter);
+		p1.Serialize(_netDataWriter);
+		return _netDataWriter.CopyData();
 	}
 
-	public void Subscribe<T>(Action<T> _1, Func<T> _1) where T : class, new()
+	public void ReadPacket(NetDataReader p1, object p2)
+	{
+		GetCallbackFromData(p1)(p1, p2);
+	}
+
+	public void Subscribe<T>(Action<T> p1, Func<T> p2) where T : class, new()
 	{
 		_netSerializer.Register<T>();
-		_callbacks.set_Item(GetHash<T>(), (SubscribeDelegate)((NetDataReader netDataReader, object obj) =>
+		_callbacks.set_Item(GetHash<T>(), (SubscribeDelegate)((NetDataReader p3, object obj) =>
 		{
-			T val = _1();
-			_netSerializer.Deserialize(netDataReader, val);
-			_1(val);
+			T val = p2();
+			_netSerializer.Deserialize(p3, val);
+			p1(val);
 		}));
 	}
 
-	public void Subscribe<T, TUserData>(Action<T, TUserData> _1, Func<T> _1) where T : class, new()
+	public void Subscribe<T, TUserData>(Action<T, TUserData> p1, Func<T> p2) where T : class, new()
 	{
 		_netSerializer.Register<T>();
-		_callbacks.set_Item(GetHash<T>(), (SubscribeDelegate)((NetDataReader netDataReader, object obj) =>
+		_callbacks.set_Item(GetHash<T>(), (SubscribeDelegate)((NetDataReader p3, object obj) =>
 		{
-			T val = _1();
-			_netSerializer.Deserialize(netDataReader, val);
-			_1(val, (TUserData)obj);
+			T val = p2();
+			_netSerializer.Deserialize(p3, val);
+			p1(val, (TUserData)obj);
 		}));
 	}
 
-	public void SubscribeReusable<T>(Action<T> _1) where T : class, new()
-	{
-		_netSerializer.Register<T>();
-		T reference = new T();
-		_callbacks.set_Item(GetHash<T>(), (SubscribeDelegate)((NetDataReader netDataReader, object obj) =>
-		{
-			_netSerializer.Deserialize(netDataReader, reference);
-			_1(reference);
-		}));
-	}
-
-	public void SubscribeReusable<T, TUserData>(Action<T, TUserData> _1) where T : class, new()
+	public void SubscribeReusable<T>(Action<T> p1) where T : class, new()
 	{
 		_netSerializer.Register<T>();
 		T reference = new T();
-		_callbacks.set_Item(GetHash<T>(), (SubscribeDelegate)((NetDataReader netDataReader, object obj) =>
+		_callbacks.set_Item(GetHash<T>(), (SubscribeDelegate)((NetDataReader p2, object obj) =>
 		{
-			_netSerializer.Deserialize(netDataReader, reference);
-			_1(reference, (TUserData)obj);
+			_netSerializer.Deserialize(p2, reference);
+			p1(reference);
 		}));
 	}
 
-	public void SubscribeNetSerializable<T, TUserData>(Action<T, TUserData> _1, Func<T> _1) where T : INetSerializable
+	public void SubscribeReusable<T, TUserData>(Action<T, TUserData> p1) where T : class, new()
 	{
-		_callbacks.set_Item(GetHash<T>(), (SubscribeDelegate)((NetDataReader netDataReader, object obj) =>
+		_netSerializer.Register<T>();
+		T reference = new T();
+		_callbacks.set_Item(GetHash<T>(), (SubscribeDelegate)((NetDataReader p2, object obj) =>
 		{
-			T arg = _1();
-			arg.Deserialize(netDataReader);
-			_1(arg, (TUserData)obj);
+			_netSerializer.Deserialize(p2, reference);
+			p1(reference, (TUserData)obj);
 		}));
 	}
 
-	public void SubscribeNetSerializable<T>(Action<T> _1, Func<T> _1) where T : INetSerializable
+	public void SubscribeNetSerializable<T, TUserData>(Action<T, TUserData> p1, Func<T> p2) where T : INetSerializable
 	{
-		_callbacks.set_Item(GetHash<T>(), (SubscribeDelegate)((NetDataReader netDataReader, object obj2) =>
+		_callbacks.set_Item(GetHash<T>(), (SubscribeDelegate)((NetDataReader p3, object obj) =>
 		{
-			T obj = _1();
-			obj.Deserialize(netDataReader);
-			_1(obj);
+			T arg = p2();
+			arg.Deserialize(p3);
+			p1(arg, (TUserData)obj);
 		}));
 	}
 
-	public void SubscribeNetSerializable<T, TUserData>(Action<T, TUserData> _1) where T : INetSerializable, new()
+	public void SubscribeNetSerializable<T>(Action<T> p1, Func<T> p2) where T : INetSerializable
+	{
+		_callbacks.set_Item(GetHash<T>(), (SubscribeDelegate)((NetDataReader p3, object obj2) =>
+		{
+			T obj = p2();
+			obj.Deserialize(p3);
+			p1(obj);
+		}));
+	}
+
+	public void SubscribeNetSerializable<T, TUserData>(Action<T, TUserData> p1) where T : INetSerializable, new()
 	{
 		T reference = new T();
-		_callbacks.set_Item(GetHash<T>(), (SubscribeDelegate)((NetDataReader netDataReader, object obj) =>
+		_callbacks.set_Item(GetHash<T>(), (SubscribeDelegate)((NetDataReader p2, object obj) =>
 		{
-			reference.Deserialize(netDataReader);
-			_1(reference, (TUserData)obj);
+			reference.Deserialize(p2);
+			p1(reference, (TUserData)obj);
 		}));
 	}
 
-	public void SubscribeNetSerializable<T>(Action<T> _1) where T : INetSerializable, new()
+	public void SubscribeNetSerializable<T>(Action<T> p1) where T : INetSerializable, new()
 	{
 		T reference = new T();
-		_callbacks.set_Item(GetHash<T>(), (SubscribeDelegate)((NetDataReader netDataReader, object obj) =>
+		_callbacks.set_Item(GetHash<T>(), (SubscribeDelegate)((NetDataReader p2, object obj) =>
 		{
-			reference.Deserialize(netDataReader);
-			_1(reference);
+			reference.Deserialize(p2);
+			p1(reference);
 		}));
 	}
 

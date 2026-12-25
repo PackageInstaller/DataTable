@@ -3,23 +3,23 @@ namespace UnityEngine.UI;
 [AddComponentMenu("ScrollRect/LoopVerticalScrollRect")]
 public class LoopVerticalScrollRect : LoopScrollRect
 {
-	protected override float GetSize(RectTransform _1)
+	protected override float GetSize(RectTransform p1)
 	{
 		if (calcuteSizeDynamic)
 		{
-			return LayoutUtility.GetPreferredHeight(_1) + contentSpacing;
+			return LayoutUtility.GetPreferredHeight(p1) + contentSpacing;
 		}
-		return _1.sizeDelta.y + contentSpacing;
+		return p1.sizeDelta.y + contentSpacing;
 	}
 
-	protected override float GetDimension(Vector2 _1)
+	protected override float GetDimension(Vector2 p1)
 	{
-		return _1.y;
+		return p1.y;
 	}
 
-	protected override Vector2 GetVector(float _1)
+	protected override Vector2 GetVector(float p1)
 	{
-		return new Vector2(0f, _1);
+		return new Vector2(0f, p1);
 	}
 
 	protected override void Awake()
@@ -36,10 +36,10 @@ public class LoopVerticalScrollRect : LoopScrollRect
 		}
 	}
 
-	protected override bool UpdateItems(Bounds _1, Bounds _1)
+	protected override bool UpdateItems(Bounds p1, Bounds p2)
 	{
 		bool result = false;
-		if (_1.min.y < _1.min.y + 1f)
+		if (p1.min.y < p2.min.y + 1f)
 		{
 			float num = NewItemAtEnd();
 			if (num > 0f)
@@ -51,11 +51,11 @@ public class LoopVerticalScrollRect : LoopScrollRect
 				result = true;
 			}
 		}
-		else if (_1.min.y > _1.min.y + threshold && DeleteItemAtEnd() > 0f)
+		else if (p1.min.y > p2.min.y + threshold && DeleteItemAtEnd() > 0f)
 		{
 			result = true;
 		}
-		if (_1.max.y > _1.max.y - 1f)
+		if (p1.max.y > p2.max.y - 1f)
 		{
 			float num2 = NewItemAtStart();
 			if (num2 > 0f)
@@ -67,7 +67,7 @@ public class LoopVerticalScrollRect : LoopScrollRect
 				result = true;
 			}
 		}
-		else if (_1.max.y < _1.max.y - threshold && DeleteItemAtStart() > 0f)
+		else if (p1.max.y < p2.max.y - threshold && DeleteItemAtStart() > 0f)
 		{
 			result = true;
 		}

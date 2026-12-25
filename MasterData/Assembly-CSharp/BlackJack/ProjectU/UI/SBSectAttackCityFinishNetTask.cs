@@ -13,10 +13,10 @@ public class SBSectAttackCityFinishNetTask : PeakArenaNetTaskBase<SBSectAttackCi
 
 	public List<int> ReputationInfos { get; private set; }
 
-	public SBSectAttackCityFinishNetTask(int _1, BattleRecord _1)
+	public SBSectAttackCityFinishNetTask(int p1, BattleRecord p2)
 	{
-		m_cityId = _1;
-		m_battleRecord = _1;
+		m_cityId = p1;
+		m_battleRecord = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -36,20 +36,20 @@ public class SBSectAttackCityFinishNetTask : PeakArenaNetTaskBase<SBSectAttackCi
 		m_playerContext.EventOnSBSectAttackCityFinishAck -= OnSBSectAttackCityFinishAck;
 	}
 
-	private void OnSBSectAttackCityFinishAck(int _1, int _1, SBSectAttackCityBattleResult _1, List<int> _1)
+	private void OnSBSectAttackCityFinishAck(int p1, int p2, SBSectAttackCityBattleResult p3, List<int> p4)
 	{
-		if (m_cityId == _1)
+		if (m_cityId == p2)
 		{
-			if (_1 != null && _1.IsTimeout)
+			if (p3 != null && p3.IsTimeout)
 			{
 				Result = 13616;
 			}
 			else
 			{
-				Result = _1;
+				Result = p1;
 			}
-			m_battleResult = _1;
-			ReputationInfos = _1;
+			m_battleResult = p3;
+			ReputationInfos = p4;
 			OnTransactionComplete();
 		}
 	}

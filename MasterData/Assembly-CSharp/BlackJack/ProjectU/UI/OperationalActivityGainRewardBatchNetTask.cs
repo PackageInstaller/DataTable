@@ -14,9 +14,9 @@ public class OperationalActivityGainRewardBatchNetTask : NetWorkTaskBase
 
 	public List<BagItem> RewardItems => m_rewardList;
 
-	public OperationalActivityGainRewardBatchNetTask(ILBOperationalActivityBase _1)
+	public OperationalActivityGainRewardBatchNetTask(ILBOperationalActivityBase p1)
 	{
-		m_activityInfo = _1;
+		m_activityInfo = p1;
 		m_autoRetry = false;
 	}
 
@@ -43,17 +43,17 @@ public class OperationalActivityGainRewardBatchNetTask : NetWorkTaskBase
 		bool flag = base.StartNetWorking();
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			flag |= projectUPlayerContext.SendOperationalActivityGainRewardBatchReq(m_activityInfo._0024PIe());
+			flag |= projectUPlayerContext.SendOperationalActivityGainRewardBatchReq(m_activityInfo._0024Eke());
 		}
 		return flag;
 	}
 
-	private void OnAck(int _1, List<BagItem> _1)
+	private void OnAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		if (_1 != null)
+		Result = p1;
+		if (p2 != null)
 		{
-			m_rewardList.AddRange(_1);
+			m_rewardList.AddRange(p2);
 		}
 		OnTransactionComplete();
 	}

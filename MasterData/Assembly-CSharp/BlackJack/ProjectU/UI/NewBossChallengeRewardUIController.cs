@@ -43,20 +43,20 @@ public class NewBossChallengeRewardUIController : UIControllerBase
 	[AutoBind("./Char", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_charSpineRoot;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(int _1, bool _1)
+	public void UpdatePanel(int p1, bool p2)
 	{
-		m_serverRewardState.SetToUIStateExtra(_1 ? "Light" : "Gray");
-		m_rankRewardState.SetToUIStateExtra((!_1) ? "Light" : "Gray");
-		m_panelStateCtrl.SetToUIStateExtra(_1 ? "ServerRewardPanel" : "RankRewardPanel");
-		m_titleStateCtrl.SetToUIStateExtra(_1 ? "ServerRewardText" : "RankRewardText");
+		m_serverRewardState.SetToUIStateExtra(p2 ? "Light" : "Gray");
+		m_rankRewardState.SetToUIStateExtra((!p2) ? "Light" : "Gray");
+		m_panelStateCtrl.SetToUIStateExtra(p2 ? "ServerRewardPanel" : "RankRewardPanel");
+		m_titleStateCtrl.SetToUIStateExtra(p2 ? "ServerRewardText" : "RankRewardText");
 		if (m_spine == null)
 		{
-			GameObject asset = AssetUtility.GetAsset<GameObject>(ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(_1).RewardCharResPath);
+			GameObject asset = AssetUtility.GetAsset<GameObject>(ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(p1).RewardCharResPath);
 			if (asset != null)
 			{
 				m_spine = Object.Instantiate(asset, m_charSpineRoot.transform);

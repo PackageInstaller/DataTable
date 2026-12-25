@@ -8,28 +8,28 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 public class SuhunAutoFillItem : IEquatable<SuhunAutoFillItem>, IComparable<SuhunAutoFillItem>
 {
 	[CompilerGenerated]
-	private SoulItemInfo _0024SHb;
+	private SoulItemInfo _0024qib;
 
 	[CompilerGenerated]
-	private int _0024tHb;
+	private int _0024Qib;
 
 	[CompilerGenerated]
-	private List<PropertiesId> _0024THb;
+	private List<PropertiesId> _0024rib;
 
 	[CompilerGenerated]
-	private int _0024uHb;
+	private int _0024Rib;
 
 	public SoulItemInfo SoulItem
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024SHb;
+			return _0024qib;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024SHb = value;
+			_0024qib = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class SuhunAutoFillItem : IEquatable<SuhunAutoFillItem>, IComparable<Suhu
 		[CompilerGenerated]
 		get
 		{
-			return _0024tHb;
+			return _0024Qib;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024tHb = value;
+			_0024Qib = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class SuhunAutoFillItem : IEquatable<SuhunAutoFillItem>, IComparable<Suhu
 		[CompilerGenerated]
 		get
 		{
-			return _0024THb;
+			return _0024rib;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024THb = value;
+			_0024rib = value;
 		}
 	}
 
@@ -66,76 +66,76 @@ public class SuhunAutoFillItem : IEquatable<SuhunAutoFillItem>, IComparable<Suhu
 		[CompilerGenerated]
 		get
 		{
-			return _0024uHb;
+			return _0024Rib;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uHb = value;
+			_0024Rib = value;
 		}
 	}
 
-	public SuhunAutoFillItem(SoulItemInfo _1, int _1)
+	public SuhunAutoFillItem(SoulItemInfo p1, int p2)
 	{
-		SoulItem = _1;
-		MatchPropertyCount = _1;
+		SoulItem = p1;
+		MatchPropertyCount = p2;
 		Properties = new List<PropertiesId>();
-		foreach (CommonPropertyInfo advanceProperty in _1.AdvanceProperties)
+		foreach (CommonPropertyInfo advanceProperty in p1.AdvanceProperties)
 		{
 			Properties.Add(advanceProperty.Id);
 		}
 	}
 
-	public void _0024rmB(int _1)
+	public void _0024ZMB(int p1)
 	{
-		Priority = _1;
+		Priority = p1;
 	}
 
-	public int CompareTo(SuhunAutoFillItem _1)
+	public int CompareTo(SuhunAutoFillItem p1)
 	{
-		if (this == _1)
+		if (this == p1)
 		{
 			return 0;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 1;
 		}
-		return Priority.CompareTo(_1.Priority);
+		return Priority.CompareTo(p1.Priority);
 	}
 
-	public bool Equals(SuhunAutoFillItem _1)
+	public bool Equals(SuhunAutoFillItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (this == _1)
+		if (this == p1)
 		{
 			return true;
 		}
-		if (object.Equals(SoulItem, _1.SoulItem) && MatchPropertyCount == _1.MatchPropertyCount)
+		if (object.Equals(SoulItem, p1.SoulItem) && MatchPropertyCount == p1.MatchPropertyCount)
 		{
-			return Priority == _1.Priority;
+			return Priority == p1.Priority;
 		}
 		return false;
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (this == _1)
+		if (this == p1)
 		{
 			return true;
 		}
-		if (_1.GetType() != GetType())
+		if (p1.GetType() != GetType())
 		{
 			return false;
 		}
-		return Equals((SuhunAutoFillItem)_1);
+		return Equals((SuhunAutoFillItem)p1);
 	}
 
 	public override int GetHashCode()

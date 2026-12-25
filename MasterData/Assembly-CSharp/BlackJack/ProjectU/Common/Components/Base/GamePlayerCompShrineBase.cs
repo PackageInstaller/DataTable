@@ -16,8 +16,8 @@ public abstract class GamePlayerCompShrineBase : GamePlayerCompBase, IGamePlayer
 
 	protected IShrineDataContainerBase m_dcBase;
 
-	protected GamePlayerCompShrineBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompShrineBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -26,254 +26,254 @@ public abstract class GamePlayerCompShrineBase : GamePlayerCompBase, IGamePlayer
 		return "Shrine";
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		m_dcBase = _0024fQB()._0024lqd();
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
-		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compConditionBase = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
-		m_compEventPipeBase._0024PsD(this);
+		m_dcBase = _0024NrB()._0024nrd();
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_operateLog = _0024NrB()._0024bQD().GetOperateLog();
+		m_compEventPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compConditionBase = _0024NrB()._0024aQD<IGamePlayerCompConditionBase>("Condition");
+		m_compEventPipeBase._0024RtD(this);
 		m_compBasicCtxBase.EventOnDailyRefresh += () =>
 		{
-			if (m_dcBase._0024FhE() == ShrineState.Concealment)
+			if (m_dcBase._0024wiE() == ShrineState.Concealment)
 			{
-				m_dcBase._0024fhE(ShrineState.Demand);
+				m_dcBase._0024ViE(ShrineState.Demand);
 			}
-			if (m_dcBase._0024FhE() == ShrineState.Work || m_dcBase._0024FhE() == ShrineState.DailyReward)
+			if (m_dcBase._0024wiE() == ShrineState.Work || m_dcBase._0024wiE() == ShrineState.DailyReward)
 			{
-				m_dcBase._0024ghE(m_dcBase._0024FhE());
-				m_dcBase._0024EhE(m_dcBase._0024AhE());
-				m_dcBase._0024fhE(ShrineState.None);
+				m_dcBase._0024WiE(m_dcBase._0024wiE());
+				m_dcBase._0024viE(m_dcBase._0024riE());
+				m_dcBase._0024ViE(ShrineState.None);
 			}
-			m_dcBase._0024chE();
-			m_dcBase._0024ihE();
-			m_dcBase._0024KhE();
-			_0024gQB("OnDailyRefresh GameUserId={0} ShrineState={1} CurShrineTributePeriod={2} DailyTributeTimes={3} AccumulateTimes={4} LastShrineState={5} LastTributeTimes={6}", m_compBasicCtxBase._0024ojD(), m_dcBase._0024FhE(), m_dcBase._0024WGE(), m_dcBase._0024AhE(), m_dcBase._0024ChE(), m_dcBase._0024GhE(), m_dcBase._0024ehE());
+			m_dcBase._0024SiE();
+			m_dcBase._0024YiE();
+			m_dcBase._0024bIE();
+			_0024OrB("OnDailyRefresh GameUserId={0} ShrineState={1} CurShrineTributePeriod={2} DailyTributeTimes={3} AccumulateTimes={4} LastShrineState={5} LastTributeTimes={6}", m_compBasicCtxBase._0024qkD(), m_dcBase._0024wiE(), m_dcBase._0024niE(), m_dcBase._0024riE(), m_dcBase._0024tiE(), m_dcBase._0024xiE(), m_dcBase._0024UiE());
 		};
-		m_dcBase._0024ahE(m_compBasicCtxBase._0024NTd());
+		m_dcBase._0024QiE(m_compBasicCtxBase._0024PUd());
 		return true;
 	}
 
-	private int _0024Bic()
+	private int _0024PIc()
 	{
-		return (int)(m_compBasicCtxBase._0024NTd() - m_dcBase._0024ZGE()).TotalMilliseconds;
+		return (int)(m_compBasicCtxBase._0024PUd() - m_dcBase._0024qiE()).TotalMilliseconds;
 	}
 
-	public override void _0024DUd(uint _1)
+	public override void _0024FVd(uint p1)
 	{
-		base._0024DUd(_1);
-		if (m_dcBase._0024GhE() == ShrineState.Work)
+		base._0024FVd(p1);
+		if (m_dcBase._0024xiE() == ShrineState.Work)
 		{
-			m_dcBase._0024xGE(_0024Bic());
-			if (_0024Cic())
+			m_dcBase._0024NiE(_0024PIc());
+			if (_0024QIc())
 			{
-				m_dcBase._0024ghE(ShrineState.DailyReward);
+				m_dcBase._0024WiE(ShrineState.DailyReward);
 			}
 		}
-		else if (m_dcBase._0024FhE() == ShrineState.Work)
+		else if (m_dcBase._0024wiE() == ShrineState.Work)
 		{
-			m_dcBase._0024xGE(_0024Bic());
-			if (_0024cic())
+			m_dcBase._0024NiE(_0024PIc());
+			if (_0024qIc())
 			{
-				m_dcBase._0024fhE(ShrineState.DailyReward);
+				m_dcBase._0024ViE(ShrineState.DailyReward);
 			}
 		}
 	}
 
-	public void _0024UMe()
+	public void _0024Joe()
 	{
-		if (m_dcBase._0024GhE() == ShrineState.Work)
+		if (m_dcBase._0024xiE() == ShrineState.Work)
 		{
-			if (!_0024Cic())
+			if (!_0024QIc())
 			{
-				ConfigDataShrineReward configDataShrineReward = ConfigDataLoader.Instance.GetConfigDataShrineReward(m_dcBase._0024ehE());
+				ConfigDataShrineReward configDataShrineReward = ConfigDataLoader.Instance.GetConfigDataShrineReward(m_dcBase._0024UiE());
 				if (configDataShrineReward != null)
 				{
-					m_dcBase._0024xGE(configDataShrineReward.OnlineTime * 1000);
-					m_dcBase._0024ghE(ShrineState.DailyReward);
+					m_dcBase._0024NiE(configDataShrineReward.OnlineTime * 1000);
+					m_dcBase._0024WiE(ShrineState.DailyReward);
 				}
 			}
 		}
-		else if (m_dcBase._0024FhE() == ShrineState.Work && !_0024cic())
+		else if (m_dcBase._0024wiE() == ShrineState.Work && !_0024qIc())
 		{
-			ConfigDataShrineReward configDataShrineReward2 = ConfigDataLoader.Instance.GetConfigDataShrineReward(m_dcBase._0024AhE());
+			ConfigDataShrineReward configDataShrineReward2 = ConfigDataLoader.Instance.GetConfigDataShrineReward(m_dcBase._0024riE());
 			if (configDataShrineReward2 != null)
 			{
-				m_dcBase._0024xGE(configDataShrineReward2.OnlineTime * 1000);
-				m_dcBase._0024fhE(ShrineState.DailyReward);
+				m_dcBase._0024NiE(configDataShrineReward2.OnlineTime * 1000);
+				m_dcBase._0024ViE(ShrineState.DailyReward);
 			}
 		}
 	}
 
-	public bool _0024vMe(int _1, out int _1)
+	public bool _0024koe(int p1, out int p2)
 	{
-		if (m_dcBase._0024FhE() != ShrineState.Demand)
+		if (m_dcBase._0024wiE() != ShrineState.Demand)
 		{
-			_1 = 6607;
+			p2 = 6607;
 			return false;
 		}
-		m_dcBase._0024bhE();
-		m_dcBase._0024fhE(ShrineState.Work);
-		m_dcBase._0024XGE();
-		m_dcBase._0024zGE();
-		m_dcBase._0024ahE(m_compBasicCtxBase._0024NTd());
-		m_dcBase._0024DhE(_1);
+		m_dcBase._0024RiE();
+		m_dcBase._0024ViE(ShrineState.Work);
+		m_dcBase._0024oiE();
+		m_dcBase._0024PiE();
+		m_dcBase._0024QiE(m_compBasicCtxBase._0024PUd());
+		m_dcBase._0024uiE(p1);
 		foreach (KeyValuePair<int, ConfigDataShrineAccumulateReward> item in ConfigDataLoader.Instance.GetAllConfigDataShrineAccumulateReward())
 		{
-			if (item.Value.Count <= m_dcBase._0024ChE())
+			if (item.Value.Count <= m_dcBase._0024tiE())
 			{
-				m_dcBase._0024IhE(item.Key);
+				m_dcBase._0024ziE(item.Key);
 			}
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	private bool _0024cic()
+	private bool _0024qIc()
 	{
-		int num = m_dcBase._0024AhE();
-		ConfigDataShrineReward configDataShrineReward = ConfigDataLoader.Instance.GetConfigDataShrineReward(num);
+		int p = m_dcBase._0024riE();
+		ConfigDataShrineReward configDataShrineReward = ConfigDataLoader.Instance.GetConfigDataShrineReward(p);
 		if (configDataShrineReward == null)
 		{
 			return false;
 		}
-		return _0024VMe(configDataShrineReward);
+		return _0024Koe(configDataShrineReward);
 	}
 
-	private bool _0024Cic()
+	private bool _0024QIc()
 	{
-		int num = m_dcBase._0024ehE();
-		ConfigDataShrineReward configDataShrineReward = ConfigDataLoader.Instance.GetConfigDataShrineReward(num);
+		int p = m_dcBase._0024UiE();
+		ConfigDataShrineReward configDataShrineReward = ConfigDataLoader.Instance.GetConfigDataShrineReward(p);
 		if (configDataShrineReward == null)
 		{
 			return false;
 		}
-		return _0024VMe(configDataShrineReward);
+		return _0024Koe(configDataShrineReward);
 	}
 
-	protected virtual bool _0024VMe(ConfigDataShrineReward _1)
+	protected virtual bool _0024Koe(ConfigDataShrineReward p1)
 	{
-		return m_dcBase._0024WGE() + m_dcBase._0024yGE() >= _1.OnlineTime * 1000;
+		return m_dcBase._0024niE() + m_dcBase._0024OiE() >= p1.OnlineTime * 1000;
 	}
 
-	public int _0024LYD()
+	public int _0024NZD()
 	{
-		return m_dcBase._0024WGE() + m_dcBase._0024yGE();
+		return m_dcBase._0024niE() + m_dcBase._0024OiE();
 	}
 
-	public int _0024mYD()
+	public int _0024oZD()
 	{
-		return m_dcBase._0024ChE();
+		return m_dcBase._0024tiE();
 	}
 
-	public bool _0024MYD(out int _1)
+	public bool _0024OZD(out int p1)
 	{
 		int dailyTributeTimesMax = ConfigDataShrineReward.GetDailyTributeTimesMax();
-		if (m_dcBase._0024AhE() >= dailyTributeTimesMax)
+		if (m_dcBase._0024riE() >= dailyTributeTimesMax)
 		{
-			_1 = 6601;
+			p1 = 6601;
 			return false;
 		}
-		int num = m_dcBase._0024AhE() + 1;
-		int cost = ConfigDataLoader.Instance.GetConfigDataShrineReward(num).Cost;
-		if (!m_compBasicCtxBase._0024PjD(CurrencyType.CurrencyType_Gold, cost))
+		int p2 = m_dcBase._0024riE() + 1;
+		int cost = ConfigDataLoader.Instance.GetConfigDataShrineReward(p2).Cost;
+		if (!m_compBasicCtxBase._0024RkD(CurrencyType.CurrencyType_Gold, cost))
 		{
-			_1 = 2018;
+			p1 = 2018;
 			return false;
 		}
-		if (m_dcBase._0024FhE() != ShrineState.Demand)
+		if (m_dcBase._0024wiE() != ShrineState.Demand)
 		{
-			_1 = 6607;
+			p1 = 6607;
 			return false;
 		}
-		_1 = 0;
+		p1 = 0;
 		return true;
 	}
 
-	public bool _0024nYD(out int _1)
+	public bool _0024pZD(out int p1)
 	{
-		if (m_dcBase._0024FhE() != ShrineState.DailyReward)
+		if (m_dcBase._0024wiE() != ShrineState.DailyReward)
 		{
-			_1 = 6606;
+			p1 = 6606;
 			return false;
 		}
-		_1 = 0;
+		p1 = 0;
 		return true;
 	}
 
-	public bool _0024NYD(out int _1)
+	public bool _0024PZD(out int p1)
 	{
-		if (m_dcBase._0024GhE() != ShrineState.DailyReward)
+		if (m_dcBase._0024xiE() != ShrineState.DailyReward)
 		{
-			_1 = 6606;
+			p1 = 6606;
 			return false;
 		}
-		_1 = 0;
+		p1 = 0;
 		return true;
 	}
 
-	public bool _0024oYD(out int _1)
+	public bool _0024qZD(out int p1)
 	{
-		if (m_dcBase._0024FhE() != ShrineState.AccumulateReward)
+		if (m_dcBase._0024wiE() != ShrineState.AccumulateReward)
 		{
-			_1 = 6606;
+			p1 = 6606;
 			return false;
 		}
-		_1 = 0;
+		p1 = 0;
 		return true;
 	}
 
-	public void _0024OYD()
+	public void _0024QZD()
 	{
-		if (m_dcBase._0024FhE() == ShrineState.Demand)
+		if (m_dcBase._0024wiE() == ShrineState.Demand)
 		{
-			int num = m_dcBase._0024AhE() + 1;
-			int cost = ConfigDataLoader.Instance.GetConfigDataShrineReward(num).Cost;
-			m_compBasicCtxBase._0024eID(CurrencyType.CurrencyType_Gold, -cost, GameFunctionType.GameFunctionType_Shrine, num.ToString());
-			m_dcBase._0024bhE();
-			m_dcBase._0024dhE();
-			m_dcBase._0024fhE(ShrineState.Work);
-			m_dcBase._0024XGE();
-			m_dcBase._0024zGE();
-			m_dcBase._0024ahE(m_compBasicCtxBase._0024NTd());
+			int p = m_dcBase._0024riE() + 1;
+			int cost = ConfigDataLoader.Instance.GetConfigDataShrineReward(p).Cost;
+			m_compBasicCtxBase._0024gJD(CurrencyType.CurrencyType_Gold, -cost, GameFunctionType.GameFunctionType_Shrine, p.ToString());
+			m_dcBase._0024RiE();
+			m_dcBase._0024TiE();
+			m_dcBase._0024ViE(ShrineState.Work);
+			m_dcBase._0024oiE();
+			m_dcBase._0024PiE();
+			m_dcBase._0024QiE(m_compBasicCtxBase._0024PUd());
 			m_operateLog.OutputWebActivityOperateLog("finishtask", WebActivityEventId.WebActivityEventId_ShrineTribute);
-			_0024gQB("DailyTributeTimes={0}, AccumulateTributeTimes={1} ShrineState={2}", m_dcBase._0024AhE(), m_dcBase._0024ChE(), m_dcBase._0024FhE());
+			_0024OrB("DailyTributeTimes={0}, AccumulateTributeTimes={1} ShrineState={2}", m_dcBase._0024riE(), m_dcBase._0024tiE(), m_dcBase._0024wiE());
 		}
 	}
 
-	public bool _0024pYD(int _1, out int _1)
+	public bool _0024rZD(int p1, out int p2)
 	{
-		_1 = 0;
-		ConfigDataShrineShowInfo configDataShrineShowInfo = ConfigDataLoader.Instance.GetConfigDataShrineShowInfo(_1);
+		p2 = 0;
+		ConfigDataShrineShowInfo configDataShrineShowInfo = ConfigDataLoader.Instance.GetConfigDataShrineShowInfo(p1);
 		if (configDataShrineShowInfo == null)
 		{
-			_1 = -111;
+			p2 = -111;
 			return false;
 		}
-		if (!m_compConditionBase._0024aPD(configDataShrineShowInfo.UnlockCondition, out _1))
+		if (!m_compConditionBase._0024cQD(configDataShrineShowInfo.UnlockCondition, out p2))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024dic(int _1)
+	protected void _0024rIc(int p1)
 	{
-		m_dcBase._0024LhE(_1);
+		m_dcBase._0024cIE(p1);
 	}
 
-	public List<int> _0024PYD()
+	public List<int> _0024RZD()
 	{
 		List<int> list = new List<int>();
 		foreach (KeyValuePair<int, ConfigDataShrineShowInfo> item in ConfigDataLoader.Instance.GetAllConfigDataShrineShowInfo())
 		{
 			ConfigDataShrineShowInfo value = item.Value;
-			if (m_compConditionBase._0024aPD(value.UnlockCondition, out var _))
+			if (m_compConditionBase._0024cQD(value.UnlockCondition, out var _))
 			{
 				list.Add(value.ID);
 			}
@@ -281,14 +281,14 @@ public abstract class GamePlayerCompShrineBase : GamePlayerCompBase, IGamePlayer
 		return list;
 	}
 
-	public int _0024qYD()
+	public int _0024sZD()
 	{
-		return m_dcBase._0024lhE();
+		return m_dcBase._0024BIE();
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
+		return EventPipeHelper._0024KHb()._0024mHb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
@@ -296,37 +296,37 @@ public abstract class GamePlayerCompShrineBase : GamePlayerCompBase, IGamePlayer
 		return new List<GameEventIdDefine> { GameEventIdDefine.PlayerLogout };
 	}
 
-	public void OnEvent(GameEvent _1)
+	public void OnEvent(GameEvent p1)
 	{
-		if (_1.m_eventId == GameEventIdDefine.PlayerLogout)
+		if (p1.m_eventId == GameEventIdDefine.PlayerLogout)
 		{
-			_0024fic();
+			_0024tIc();
 		}
 	}
 
-	private void _0024Dic()
+	private void _0024RIc()
 	{
-		if (m_dcBase._0024FhE() == ShrineState.Concealment)
+		if (m_dcBase._0024wiE() == ShrineState.Concealment)
 		{
-			m_dcBase._0024fhE(ShrineState.Demand);
+			m_dcBase._0024ViE(ShrineState.Demand);
 		}
-		if (m_dcBase._0024FhE() == ShrineState.Work || m_dcBase._0024FhE() == ShrineState.DailyReward)
+		if (m_dcBase._0024wiE() == ShrineState.Work || m_dcBase._0024wiE() == ShrineState.DailyReward)
 		{
-			m_dcBase._0024ghE(m_dcBase._0024FhE());
-			m_dcBase._0024EhE(m_dcBase._0024AhE());
-			m_dcBase._0024fhE(ShrineState.None);
+			m_dcBase._0024WiE(m_dcBase._0024wiE());
+			m_dcBase._0024viE(m_dcBase._0024riE());
+			m_dcBase._0024ViE(ShrineState.None);
 		}
-		m_dcBase._0024chE();
-		m_dcBase._0024ihE();
-		m_dcBase._0024KhE();
-		_0024gQB("OnDailyRefresh GameUserId={0} ShrineState={1} CurShrineTributePeriod={2} DailyTributeTimes={3} AccumulateTimes={4} LastShrineState={5} LastTributeTimes={6}", m_compBasicCtxBase._0024ojD(), m_dcBase._0024FhE(), m_dcBase._0024WGE(), m_dcBase._0024AhE(), m_dcBase._0024ChE(), m_dcBase._0024GhE(), m_dcBase._0024ehE());
+		m_dcBase._0024SiE();
+		m_dcBase._0024YiE();
+		m_dcBase._0024bIE();
+		_0024OrB("OnDailyRefresh GameUserId={0} ShrineState={1} CurShrineTributePeriod={2} DailyTributeTimes={3} AccumulateTimes={4} LastShrineState={5} LastTributeTimes={6}", m_compBasicCtxBase._0024qkD(), m_dcBase._0024wiE(), m_dcBase._0024niE(), m_dcBase._0024riE(), m_dcBase._0024tiE(), m_dcBase._0024xiE(), m_dcBase._0024UiE());
 	}
 
-	protected bool _0024eic()
+	protected bool _0024sIc()
 	{
 		foreach (KeyValuePair<int, ConfigDataShrineAccumulateReward> item in ConfigDataLoader.Instance.GetAllConfigDataShrineAccumulateReward())
 		{
-			if (item.Value.Count <= m_dcBase._0024ChE() && !m_dcBase._0024jhE().Contains(item.Key))
+			if (item.Value.Count <= m_dcBase._0024tiE() && !m_dcBase._0024ZiE().Contains(item.Key))
 			{
 				return true;
 			}
@@ -334,12 +334,12 @@ public abstract class GamePlayerCompShrineBase : GamePlayerCompBase, IGamePlayer
 		return false;
 	}
 
-	protected ConfigDataShrineAccumulateReward _0024Eic()
+	protected ConfigDataShrineAccumulateReward _0024SIc()
 	{
-		int num = m_dcBase._0024ChE();
+		int num = m_dcBase._0024tiE();
 		foreach (KeyValuePair<int, ConfigDataShrineAccumulateReward> item in ConfigDataLoader.Instance.GetAllConfigDataShrineAccumulateReward())
 		{
-			if (item.Value.Count <= num && !m_dcBase._0024jhE().Contains(item.Key))
+			if (item.Value.Count <= num && !m_dcBase._0024ZiE().Contains(item.Key))
 			{
 				return item.Value;
 			}
@@ -347,9 +347,9 @@ public abstract class GamePlayerCompShrineBase : GamePlayerCompBase, IGamePlayer
 		return null;
 	}
 
-	private void _0024fic()
+	private void _0024tIc()
 	{
-		m_dcBase._0024YGE(m_dcBase._0024WGE());
-		m_dcBase._0024XGE();
+		m_dcBase._0024piE(m_dcBase._0024niE());
+		m_dcBase._0024oiE();
 	}
 }

@@ -44,11 +44,11 @@ public sealed class ProExchangeOperationalActivityInfo : IMessage<ProExchangeOpe
 	}
 
 	[DebuggerNonUserCode]
-	public ProExchangeOperationalActivityInfo(ProExchangeOperationalActivityInfo _1)
+	public ProExchangeOperationalActivityInfo(ProExchangeOperationalActivityInfo p1)
 		: this()
 	{
-		Test1_ = _1.Test1_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Test1_ = p1.Test1_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class ProExchangeOperationalActivityInfo : IMessage<ProExchangeOpe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProExchangeOperationalActivityInfo);
+		return Equals(p1 as ProExchangeOperationalActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProExchangeOperationalActivityInfo _1)
+	public bool Equals(ProExchangeOperationalActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Test1 != _1.Test1)
+		if (Test1 != p1.Test1)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class ProExchangeOperationalActivityInfo : IMessage<ProExchangeOpe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Test1 != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Test1);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Test1);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class ProExchangeOperationalActivityInfo : IMessage<ProExchangeOpe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProExchangeOperationalActivityInfo _1)
+	public void MergeFrom(ProExchangeOperationalActivityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Test1 != 0)
+			if (p1.Test1 != 0)
 			{
-				Test1 = _1.Test1;
+				Test1 = p1.Test1;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				Test1 = _1.ReadInt32();
+				Test1 = p1.ReadInt32();
 			}
 		}
 	}

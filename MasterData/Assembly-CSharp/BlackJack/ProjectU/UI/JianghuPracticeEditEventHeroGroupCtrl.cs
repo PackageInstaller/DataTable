@@ -87,7 +87,7 @@ public class JianghuPracticeEditEventHeroGroupCtrl : UIControllerBase
 		gameObject.transform.localPosition = new Vector3(0f, 0f, 0f);
 		gameObject2.transform.localPosition = new Vector3(0f, 0f, 0f);
 		gameObject3.transform.localPosition = new Vector3(0f, 0f, 0f);
-		m_heroItem.SetActiveSafely(_1: false);
+		m_heroItem.SetActiveSafely(p2: false);
 		m_slot0 = GameObjectUtility.AddControllerToGameObject<DelegateActorSlotUIController>(gameObject);
 		m_slot0.AddClickCbToIcon(OnRightPanelEventActorIconClicked);
 		m_slot1 = GameObjectUtility.AddControllerToGameObject<DelegateActorSlotUIController>(gameObject2);
@@ -126,47 +126,47 @@ public class JianghuPracticeEditEventHeroGroupCtrl : UIControllerBase
 		m_heroRootList.Add(m_hero2);
 	}
 
-	public void InitSlots(List<int> _1, int _1)
+	public void InitSlots(List<int> p1, int p2)
 	{
-		m_displayLimit = _1;
-		if (_1.Count > _1)
+		m_displayLimit = p2;
+		if (p1.Count > p2)
 		{
 			return;
 		}
-		for (int i = 0; i < _1; i++)
+		for (int i = 0; i < p2; i++)
 		{
-			m_bgImageList.get_Item(i).SetActiveSafely(_1: true);
-			m_heroRootList.get_Item(i).SetActiveSafely(_1: true);
+			m_bgImageList.get_Item(i).SetActiveSafely(p2: true);
+			m_heroRootList.get_Item(i).SetActiveSafely(p2: true);
 		}
-		for (int j = _1; j < m_allSlots.Count; j++)
+		for (int j = p2; j < m_allSlots.Count; j++)
 		{
-			m_bgImageList.get_Item(j).SetActiveSafely(_1: false);
-			m_heroRootList.get_Item(j).SetActiveSafely(_1: false);
+			m_bgImageList.get_Item(j).SetActiveSafely(p2: false);
+			m_heroRootList.get_Item(j).SetActiveSafely(p2: false);
 			m_allSlots.RemoveAt(j);
 		}
-		for (int k = 0; k < _1.Count; k++)
+		for (int k = 0; k < p1.Count; k++)
 		{
 			if (k < s_maxIconCount)
 			{
-				m_allSlots.get_Item(k).SetActorNormal(_1.get_Item(k));
-				m_allStarNumbers.get_Item(k).SetStarNumber(_1.get_Item(k));
+				m_allSlots.get_Item(k).SetActorNormal(p1.get_Item(k));
+				m_allStarNumbers.get_Item(k).SetStarNumber(p1.get_Item(k));
 			}
 		}
-		for (int l = _1.Count; l < m_allSlots.Count; l++)
+		for (int l = p1.Count; l < m_allSlots.Count; l++)
 		{
 			m_allSlots.get_Item(l).SetEmptyNormal();
-			m_allStarNumbers.get_Item(l).SetActiveSafely(_1: false);
+			m_allStarNumbers.get_Item(l).SetActiveSafely(p2: false);
 		}
 		UpdateLoadStatus();
 	}
 
-	public void UpdateLoadStatus(bool _1 = false)
+	public void UpdateLoadStatus(bool p1 = false)
 	{
 		for (int i = 0; i < m_allSlots.Count; i++)
 		{
 			if (!m_allSlots.get_Item(i).isEmpty)
 			{
-				m_dummyStates.get_Item(i).SetToUIStateExtra(_1 ? "Load" : "Normal");
+				m_dummyStates.get_Item(i).SetToUIStateExtra(p1 ? "Load" : "Normal");
 			}
 			else
 			{
@@ -211,7 +211,7 @@ public class JianghuPracticeEditEventHeroGroupCtrl : UIControllerBase
 		return num == m_displayLimit;
 	}
 
-	private void OnRightPanelEventActorIconClicked(int _1)
+	private void OnRightPanelEventActorIconClicked(int p1)
 	{
 		if (EventOnGetCurEditState != null && EventOnGetCurEditState() != EventEditState.ChangeButtonClicked)
 		{
@@ -220,19 +220,19 @@ public class JianghuPracticeEditEventHeroGroupCtrl : UIControllerBase
 		for (int i = 0; i < m_allSlots.Count; i++)
 		{
 			DelegateActorSlotUIController delegateActorSlotUIController = m_allSlots.get_Item(i);
-			if (delegateActorSlotUIController.actorId == _1 && !delegateActorSlotUIController.isEmpty)
+			if (delegateActorSlotUIController.actorId == p1 && !delegateActorSlotUIController.isEmpty)
 			{
 				m_dummyStates.get_Item(i).SetToUIStateExtra("Normal");
-				Singleton<EventManager>.Instance._0024wNb(EventID.JiangHuPracticeActorItemSlotClicked, _1, _1: true);
+				Singleton<EventManager>.Instance._0024cOb(EventID.JiangHuPracticeActorItemSlotClicked, p1, p3: true);
 			}
 		}
 	}
 
-	private void OnRightPanelEventActorUnloadImageClicked(int _1)
+	private void OnRightPanelEventActorUnloadImageClicked(int p1)
 	{
-		if (_1 >= 0 && _1 <= m_allSlots.Count)
+		if (p1 >= 0 && p1 <= m_allSlots.Count)
 		{
-			DelegateActorSlotUIController delegateActorSlotUIController = m_allSlots.get_Item(_1);
+			DelegateActorSlotUIController delegateActorSlotUIController = m_allSlots.get_Item(p1);
 			OnRightPanelEventActorIconClicked(delegateActorSlotUIController.actorId);
 		}
 	}

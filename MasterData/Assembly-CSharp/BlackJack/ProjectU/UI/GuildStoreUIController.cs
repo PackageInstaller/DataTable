@@ -63,27 +63,27 @@ public class GuildStoreUIController : UIControllerBase
 
 	public void Close()
 	{
-		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, false, true);
+		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, p2: false);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		GuildStoreItemUIController component = _1.GetComponent<GuildStoreItemUIController>();
+		GuildStoreItemUIController component = p2.GetComponent<GuildStoreItemUIController>();
 		component.Init(component);
 		component.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnUIItemNeedFill));
 		component.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemClick, new Action<UIControllerBase>(OnUIItemClick));
 	}
 
-	private void OnUIItemNeedFill(UIControllerBase _1)
+	private void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		GuildStoreItemUIController guildStoreItemUIController = _1 as GuildStoreItemUIController;
-		FixedStoreItem fixedStoreItem = ((m_itemList != null && m_itemList.Count > guildStoreItemUIController.ItemIndex) ? m_itemList.get_Item(guildStoreItemUIController.ItemIndex) : null);
-		guildStoreItemUIController.UpdateItemInfo(fixedStoreItem);
+		GuildStoreItemUIController guildStoreItemUIController = p1 as GuildStoreItemUIController;
+		FixedStoreItem p2 = ((m_itemList != null && m_itemList.Count > guildStoreItemUIController.ItemIndex) ? m_itemList.get_Item(guildStoreItemUIController.ItemIndex) : null);
+		guildStoreItemUIController.UpdateItemInfo(p2);
 	}
 
-	private void OnUIItemClick(UIControllerBase _1)
+	private void OnUIItemClick(UIControllerBase p1)
 	{
-		GuildStoreItemUIController guildStoreItemUIController = _1 as GuildStoreItemUIController;
+		GuildStoreItemUIController guildStoreItemUIController = p1 as GuildStoreItemUIController;
 		FixedStoreItem obj = ((m_itemList != null && m_itemList.Count > guildStoreItemUIController.ItemIndex) ? m_itemList.get_Item(guildStoreItemUIController.ItemIndex) : null);
 		if (EventOnItemClick != null)
 		{

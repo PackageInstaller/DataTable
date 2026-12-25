@@ -95,14 +95,14 @@ public sealed class FaBaoStrengthLevelInfo : IMessage<FaBaoStrengthLevelInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public FaBaoStrengthLevelInfo(FaBaoStrengthLevelInfo _1)
+	public FaBaoStrengthLevelInfo(FaBaoStrengthLevelInfo p1)
 		: this()
 	{
-		Level_ = _1.Level_;
-		NeedPoints_ = _1.NeedPoints_;
-		EffectNum_ = _1.EffectNum_;
-		FaBaoLevel_ = _1.FaBaoLevel_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Level_ = p1.Level_;
+		NeedPoints_ = p1.NeedPoints_;
+		EffectNum_ = p1.EffectNum_;
+		FaBaoLevel_ = p1.FaBaoLevel_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class FaBaoStrengthLevelInfo : IMessage<FaBaoStrengthLevelInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FaBaoStrengthLevelInfo);
+		return Equals(p1 as FaBaoStrengthLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FaBaoStrengthLevelInfo _1)
+	public bool Equals(FaBaoStrengthLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (NeedPoints != _1.NeedPoints)
+		if (NeedPoints != p1.NeedPoints)
 		{
 			return false;
 		}
-		if (EffectNum != _1.EffectNum)
+		if (EffectNum != p1.EffectNum)
 		{
 			return false;
 		}
-		if (FaBaoLevel != _1.FaBaoLevel)
+		if (FaBaoLevel != p1.FaBaoLevel)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class FaBaoStrengthLevelInfo : IMessage<FaBaoStrengthLevelInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Level != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Level);
 		}
 		if (NeedPoints != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(NeedPoints);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(NeedPoints);
 		}
 		if (EffectNum != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EffectNum);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EffectNum);
 		}
 		if (FaBaoLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(FaBaoLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(FaBaoLevel);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class FaBaoStrengthLevelInfo : IMessage<FaBaoStrengthLevelInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FaBaoStrengthLevelInfo _1)
+	public void MergeFrom(FaBaoStrengthLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.NeedPoints != 0)
+			if (p1.NeedPoints != 0)
 			{
-				NeedPoints = _1.NeedPoints;
+				NeedPoints = p1.NeedPoints;
 			}
-			if (_1.EffectNum != 0)
+			if (p1.EffectNum != 0)
 			{
-				EffectNum = _1.EffectNum;
+				EffectNum = p1.EffectNum;
 			}
-			if (_1.FaBaoLevel != 0)
+			if (p1.FaBaoLevel != 0)
 			{
-				FaBaoLevel = _1.FaBaoLevel;
+				FaBaoLevel = p1.FaBaoLevel;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 16u:
-				NeedPoints = _1.ReadInt32();
+				NeedPoints = p1.ReadInt32();
 				break;
 			case 24u:
-				EffectNum = _1.ReadInt32();
+				EffectNum = p1.ReadInt32();
 				break;
 			case 32u:
-				FaBaoLevel = _1.ReadInt32();
+				FaBaoLevel = p1.ReadInt32();
 				break;
 			}
 		}

@@ -31,18 +31,18 @@ public class BattleCTriditionalStyleBufExplainUIController : UIControllerBase
 		m_itemPool.Setup(m_itemPrefab, m_content);
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdatePanel(List<int> _1)
+	public void UpdatePanel(List<int> p1)
 	{
 		int i = 0;
-		for (int num = _1?.Count ?? 0; i < num; i++)
+		for (int num = p1?.Count ?? 0; i < num; i++)
 		{
-			m_itemPool.Refresh(i, out var _).UpdateItem(_1.get_Item(i), i);
+			m_itemPool.Refresh(i, out var _).UpdateItem(p1.get_Item(i), i);
 		}
 		m_itemPool.DeactiveFrom(i);
 	}

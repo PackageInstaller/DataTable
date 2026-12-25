@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class TravelMissionUITask(string _1) : UITask(typeof(TravelMissionUITask).Name)
+public class TravelMissionUITask(string p1) : UITask(typeof(TravelMissionUITask).Name)
 {
 	private static string ParamKey_ActivityInfo = "ActivityInfo";
 
@@ -55,12 +55,12 @@ public class TravelMissionUITask(string _1) : UITask(typeof(TravelMissionUITask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool IsOpen(bool _1 = false)
+	public static bool IsOpen(bool p1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SouShenActiveTask, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_SouShenActiveTask, out var _))
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SouShenActiveTask);
 			}
@@ -68,13 +68,13 @@ public class TravelMissionUITask(string _1) : UITask(typeof(TravelMissionUITask)
 		}
 		if (OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_SouShenActiveTask) == null)
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
 			result = false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SouShenActiveTask, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SouShenActiveTask, p1))
 		{
 			result = false;
 		}
@@ -85,36 +85,36 @@ public class TravelMissionUITask(string _1) : UITask(typeof(TravelMissionUITask)
 	{
 		if (OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_SouShenActiveTask) == null)
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall_TravelMission, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall_TravelMission, 0);
 			return;
 		}
-		int  = 0;
-		bool flag = GameStaticVar.gamePlayer._0024PEe(out );
+		int p = 0;
+		bool flag = GameStaticVar.gamePlayer._0024yFe(out p);
 		bool flag2 = false;
-		if (!GameStaticVar.gamePlayer._0024hBD())
+		if (!GameStaticVar.gamePlayer._0024jCD())
 		{
-			foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_SouShenActiveTask))
+			foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024nyD(MissionType.MissionType_SouShenActiveTask))
 			{
-				if (item._0024tHe())
+				if (item._0024ije())
 				{
 					flag2 = true;
 					break;
 				}
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall_TravelMission, (flag2 | flag) ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_SOUSHEN_GuildHall_TravelMission, (flag2 | flag) ? 1 : 0);
 	}
 
-	public static TravelMissionUITask StartUITask(UIIntent _1)
+	public static TravelMissionUITask StartUITask(UIIntent p1)
 	{
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_SouShenActiveTask);
 		if (activityInfo == null)
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(TravelMissionUITask).Name);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(TravelMissionUITask).Name);
 		uIIntentReturnable.SetParam(ParamKey_ActivityInfo, activityInfo);
-		TravelMissionUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as TravelMissionUITask;
+		TravelMissionUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as TravelMissionUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start TravelMissionUITask failed.");
@@ -122,22 +122,22 @@ public class TravelMissionUITask(string _1) : UITask(typeof(TravelMissionUITask)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -181,8 +181,8 @@ public class TravelMissionUITask(string _1) : UITask(typeof(TravelMissionUITask)
 	protected override void UpdateDataCache()
 	{
 		m_tickCounter = 0f;
-		m_gotScore = GameStaticVar.gamePlayer._0024iBD();
-		m_curScore = GameStaticVar.gamePlayer._0024HBD();
+		m_gotScore = GameStaticVar.gamePlayer._0024kCD();
+		m_curScore = GameStaticVar.gamePlayer._0024JCD();
 		CommonActivityAchievementUITask.GetMissionList(MissionType.MissionType_SouShenActiveTask, ref m_processingMissions, ref m_completedMissionList);
 	}
 
@@ -196,7 +196,7 @@ public class TravelMissionUITask(string _1) : UITask(typeof(TravelMissionUITask)
 		m_mainCtrl.UpdateMissionList(m_processingMissions, m_completedMissionList, m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
@@ -209,53 +209,53 @@ public class TravelMissionUITask(string _1) : UITask(typeof(TravelMissionUITask)
 			m_tickCounter = 1f;
 			if (m_mainCtrl != null)
 			{
-				m_mainCtrl.UpdateTime(m_activityInfo._0024sIe());
+				m_mainCtrl.UpdateTime(m_activityInfo._0024hke());
 			}
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("TravelMissionUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("TravelMissionUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SouShenTravelMission);
 	}
 
-	private void OnQuickEnterClick(UIControllerBase _1)
+	private void OnQuickEnterClick(UIControllerBase p1)
 	{
 		Debug.Log("TravelMissionUITask.OnQuickEnterClick");
 		QuickEnterUITask.SetBelongUITask(this);
 	}
 
-	private void OnGetRewardButtonClick(UIControllerBase _1)
+	private void OnGetRewardButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("TravelMissionUITask.OnGetRewardButtonClick");
-		if (m_activityInfo._0024uIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (m_activityInfo._0024jke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 		}
 		else
 		{
-			if (GameStaticVar.gamePlayer._0024hBD())
+			if (GameStaticVar.gamePlayer._0024jCD())
 			{
 				return;
 			}
-			TravelMissionItemUIController itemCtrl = _1 as TravelMissionItemUIController;
+			TravelMissionItemUIController itemCtrl = p1 as TravelMissionItemUIController;
 			if (itemCtrl == null)
 			{
 				return;
 			}
 			MissionCompletedConfirmReqNetTask netTask = new MissionCompletedConfirmReqNetTask(itemCtrl.MissionId);
-			netTask.EventOnStop += delegate
+			netTask.EventOnStop += (Task task) =>
 			{
 				if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null })
 				{
@@ -271,11 +271,11 @@ public class TravelMissionUITask(string _1) : UITask(typeof(TravelMissionUITask)
 					else if (missionCompletedConfirmReqNetTask.Result == 0)
 					{
 						itemCtrl.UpdateItem(itemCtrl.MissionInfo);
-						m_mainCtrl.PlayGetEffect(_1, () =>
+						m_mainCtrl.PlayGetEffect(p1, () =>
 						{
 							StartUpdatePipeLine();
 						});
-						Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+						Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
 					}
 					else
 					{
@@ -287,46 +287,46 @@ public class TravelMissionUITask(string _1) : UITask(typeof(TravelMissionUITask)
 		}
 	}
 
-	private void OnMissionItemGoToButtonClickCallBack(int _1)
+	private void OnMissionItemGoToButtonClickCallBack(int p1)
 	{
 		Debug.Log("TravelMissionUITask.OnMissionItemGoToButtonClickCallBack");
-		if (m_activityInfo._0024uIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (m_activityInfo._0024jke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			return;
 		}
-		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
-		if (configDataMissionInfo != null && configDataMissionInfo.GoToFunction != GameFunctionType.GameFunctionType_DailyMission && configDataMissionInfo.GoToFunction != GameFunctionType.GameFunctionType_None && WindowJump.CanOpenJumpFunction(configDataMissionInfo.GoToFunction, 0, 0, _1: true))
+		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p1);
+		if (configDataMissionInfo != null && configDataMissionInfo.GoToFunction != GameFunctionType.GameFunctionType_DailyMission && configDataMissionInfo.GoToFunction != GameFunctionType.GameFunctionType_None && WindowJump.CanOpenJumpFunction(configDataMissionInfo.GoToFunction, 0, 0, p4: true))
 		{
 			UIIntentReturnable prevIntent = m_currIntent as UIIntentReturnable;
-			WindowJumpIntent windowJumpIntent = new WindowJumpIntent
+			WindowJumpIntent p2 = new WindowJumpIntent
 			{
 				m_prevIntent = prevIntent
 			};
-			WindowJump.JumpTo(configDataMissionInfo.GoToFunction, windowJumpIntent, _1: true, Pause);
+			WindowJump.JumpTo(configDataMissionInfo.GoToFunction, p2, p3: true, Pause);
 		}
 	}
 
-	private void OnActiveTaskItemClick(int _1, GameObject _1)
+	private void OnActiveTaskItemClick(int p1, GameObject p2)
 	{
 		Debug.Log("TravelMissionUITask.OnActiveTaskItemClick");
-		if (m_activityInfo._0024uIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (m_activityInfo._0024jke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			return;
 		}
-		ConfigDataSouShenActiveTaskRewardInfo configDataSouShenActiveTaskRewardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenActiveTaskRewardInfo(_1);
+		ConfigDataSouShenActiveTaskRewardInfo configDataSouShenActiveTaskRewardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenActiveTaskRewardInfo(p1);
 		if (configDataSouShenActiveTaskRewardInfo == null)
 		{
 			return;
 		}
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024PEe(out _2))
+		int p3 = 0;
+		if (!GameStaticVar.gamePlayer._0024yFe(out p3))
 		{
 			ConfigDataItemInfo configDataItemInfo = ((configDataSouShenActiveTaskRewardInfo.Rewards.Count > 0) ? ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataSouShenActiveTaskRewardInfo.Rewards.get_Item(0).ItemId) : null);
 			if (configDataItemInfo != null)
 			{
-				CommonUITask.Instance.ShowItemDescView(configDataItemInfo.ItemType, configDataItemInfo.ID, _1);
+				CommonUITask.Instance.ShowItemDescView(configDataItemInfo.ItemType, configDataItemInfo.ID, p2);
 			}
 			return;
 		}
@@ -349,9 +349,9 @@ public class TravelMissionUITask(string _1) : UITask(typeof(TravelMissionUITask)
 		souShenActiveTaskGetRewardNetTask.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_activityInfo = uIIntentCustom.GetClassParam<ILBOperationalActivityBase>(ParamKey_ActivityInfo);
 		}

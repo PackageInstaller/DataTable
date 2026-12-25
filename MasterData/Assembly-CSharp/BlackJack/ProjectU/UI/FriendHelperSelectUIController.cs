@@ -48,24 +48,24 @@ public class FriendHelperSelectUIController : UIControllerBase
 	{
 		base.Clear();
 		m_aidCharList.Clear();
-		m_aidItemList.ForEach((FriendHelperSelectItemUIController friendHelperSelectItemUIController) =>
+		m_aidItemList.ForEach((FriendHelperSelectItemUIController p1) =>
 		{
-			friendHelperSelectItemUIController.Clear();
+			p1.Clear();
 		});
 		m_aidItemList.Clear();
 	}
 
-	public void UpdateFriendHelperSelectPanel(List<FriendAidCharSimpleInfo> _1)
+	public void UpdateFriendHelperSelectPanel(List<FriendAidCharSimpleInfo> p1)
 	{
 		m_aidCharList.Clear();
-		m_aidCharList.AddRange(_1);
+		m_aidCharList.AddRange(p1);
 		for (int i = 0; i < m_aidCharList.Count; i++)
 		{
 			if (m_aidItemList.Count <= i)
 			{
-				GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_friendHelperItem, m_friendHelperRoot);
-				gameObject.SetActiveSafely(_1: true);
-				FriendHelperSelectItemUIController friendHelperSelectItemUIController = GameObjectUtility.AddControllerToGameObject<FriendHelperSelectItemUIController>(gameObject);
+				GameObject p2 = GameObjectInstanteUtil.Instantiate(m_friendHelperItem, m_friendHelperRoot);
+				p2.SetActiveSafely(p2: true);
+				FriendHelperSelectItemUIController friendHelperSelectItemUIController = GameObjectUtility.AddControllerToGameObject<FriendHelperSelectItemUIController>(p2);
 				friendHelperSelectItemUIController.EventOnInspectBtnClick += OnActorDetailShow;
 				friendHelperSelectItemUIController.EventOnFriendHelperSelect += OnFriendHelperSelect;
 				m_aidItemList.Add(friendHelperSelectItemUIController);
@@ -76,24 +76,24 @@ public class FriendHelperSelectUIController : UIControllerBase
 		m_changeToFriendBtn.SetActiveSafely(BotGameAssistUIUtil.IsFuncOpen());
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close"));
 	}
 
-	private void OnActorDetailShow(FriendAidCharSimpleInfo _1)
+	private void OnActorDetailShow(FriendAidCharSimpleInfo p1)
 	{
 		if (EventOnActorDetailShow != null)
 		{
-			EventOnActorDetailShow(_1);
+			EventOnActorDetailShow(p1);
 		}
 	}
 
-	private void OnFriendHelperSelect(string _1, string _1, bool _1, int _1)
+	private void OnFriendHelperSelect(string p1, string p2, bool p3, int p4)
 	{
 		if (EventOnFriendHelperSelect != null)
 		{
-			EventOnFriendHelperSelect(_1, _1, _1, _1);
+			EventOnFriendHelperSelect(p1, p2, p3, p4);
 		}
 	}
 }

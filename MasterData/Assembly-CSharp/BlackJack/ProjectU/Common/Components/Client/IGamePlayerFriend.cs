@@ -6,59 +6,59 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerFriend : IGamePlayerFriendBase
 {
-	void _0024BWd(UserSocialRelationInfo _1);
+	void _0024DXd(UserSocialRelationInfo p1);
 
-	void _0024cWd(FriendSocialRelationFlag _1, bool _1, List<UserSummary> _1);
+	void _0024eXd(FriendSocialRelationFlag p1, bool p2, List<UserSummary> p3);
 
-	List<UserSummary> _0024CWd();
+	List<UserSummary> _0024EXd();
 
-	List<UserSummary> _0024dWd();
+	List<UserSummary> _0024fXd();
 
-	void _0024DWd(List<UserSummary> _1);
+	void _0024FXd(List<UserSummary> p1);
 
-	void _0024eWd(List<UserSummary> _1);
+	void _0024gXd(List<UserSummary> p1);
 
-	bool _0024fWd(string _1);
+	bool _0024hXd(string p1);
 
-	List<UserSummary> _0024zwd();
+	List<UserSummary> _0024bXd();
 
-	List<UserSummary> _0024Zwd();
+	List<UserSummary> _0024BXd();
 
-	List<UserSummary> _0024aWd();
+	List<UserSummary> _0024cXd();
 
-	List<UserSummary> _0024AWd();
+	List<UserSummary> _0024CXd();
 
-	List<UserSummary> _0024bWd();
+	List<UserSummary> _0024dXd();
 
-	void _0024FWd(Dictionary<BusinessCardDisPlayCharacterSite, int> _1);
+	void _0024HXd(Dictionary<BusinessCardDisPlayCharacterSite, int> p1);
 
-	void _0024gWd(List<string> _1);
+	void _0024iXd(List<string> p1);
 
-	bool _0024nWd(out int _1);
+	bool _0024pXd(out int p1);
 
-	void _0024GWd(CoupletsScrollType _1, int _1, int _1);
+	void _0024IXd(CoupletsScrollType p1, int p2, int p3);
 
-	void _0024hWd();
+	void _0024jXd();
 
-	void _0024HWd(string _1, int _1, int _1);
+	void _0024JXd(string p1, int p2, int p3);
 
-	void _0024iWd(List<int> _1);
+	void _0024kXd(List<int> p1);
 
-	void _0024IWd(List<int> _1);
+	void _0024KXd(List<int> p1);
 
-	void _0024jWd();
+	void _0024lXd();
 
-	void _0024JWd();
+	void _0024LXd();
 
-	void _0024kWd(List<FriendAidCharSimpleInfo> _1);
+	void _0024mXd(List<FriendAidCharSimpleInfo> p1);
 
-	List<FriendAidCharSimpleInfo> _0024KWd();
+	List<FriendAidCharSimpleInfo> _0024MXd();
 
-	void _0024lWd(string _1, CharInstanceInfo _1);
+	void _0024nXd(string p1, CharInstanceInfo p2);
 
-	CharInstanceInfo _0024LWd(string _1, int _1);
+	CharInstanceInfo _0024NXd(string p1, int p2);
 
-	IStaticActor _0024mWd(string _1, int _1);
+	IStaticActor _0024oXd(string p1, int p2);
 
-	long _0024MWd(long _1, bool _1);
+	long _0024OXd(long p1, bool p2);
 }

@@ -13,11 +13,11 @@ public class SendChatReportReqNetTask : NetWorkTaskBase
 
 	public string UserId => m_userId;
 
-	public SendChatReportReqNetTask(string _1, int _1, string _1)
+	public SendChatReportReqNetTask(string p1, int p2, string p3)
 	{
-		m_userId = _1;
-		m_reportItemId = _1;
-		m_reportReason = _1;
+		m_userId = p1;
+		m_reportItemId = p2;
+		m_reportReason = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -48,9 +48,9 @@ public class SendChatReportReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnChatMessageAck(int _1)
+	protected void OnChatMessageAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

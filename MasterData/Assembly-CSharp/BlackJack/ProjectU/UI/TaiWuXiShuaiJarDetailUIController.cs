@@ -41,30 +41,30 @@ public sealed class TaiWuXiShuaiJarDetailUIController : UIControllerBase
 	[AutoBind("./CommonDetailRoot/DescPanel/Detail/TopGroup/ValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_sellPriceText;
 
-	public void Show(int _1, TaiWuXiShuaiCricketInfo _1, GameObject _1)
+	public void Show(int p1, TaiWuXiShuaiCricketInfo p2, GameObject p3)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			Hide();
 			return;
 		}
 		m_isShowing = true;
-		gameObject.SetActiveSafely(_1: true);
-		m_descCtrl?.Show(_1, _1);
-		RefreshIdentifyButton(_1);
+		gameObject.SetActiveSafely(p2: true);
+		m_descCtrl?.Show(p2, p3);
+		RefreshIdentifyButton(p2);
 	}
 
-	public void Refresh(int _1, TaiWuXiShuaiCricketInfo _1)
+	public void Refresh(int p1, TaiWuXiShuaiCricketInfo p2)
 	{
 		if (m_isShowing)
 		{
-			if (_1 == null)
+			if (p2 == null)
 			{
 				Hide();
 				return;
 			}
-			m_descCtrl?.Show(_1, null);
-			RefreshIdentifyButton(_1);
+			m_descCtrl?.Show(p2, null);
+			RefreshIdentifyButton(p2);
 		}
 	}
 
@@ -72,7 +72,7 @@ public sealed class TaiWuXiShuaiJarDetailUIController : UIControllerBase
 	{
 		m_isShowing = false;
 		m_descCtrl?.DeSpawnSpine();
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -112,33 +112,33 @@ public sealed class TaiWuXiShuaiJarDetailUIController : UIControllerBase
 		ActionOnClose?.Invoke();
 	}
 
-	private void RefreshIdentifyButton(TaiWuXiShuaiCricketInfo _1)
+	private void RefreshIdentifyButton(TaiWuXiShuaiCricketInfo p1)
 	{
-		ConfigDataTaiWuXiShuaiIdentifyInfo configDataTaiWuXiShuaiIdentifyInfo = TaiWuXiShuaiViewDataUtility.FindIdentifyConfig(_1);
-		bool flag = _1 != null && _1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Normal && !_1.Identified && configDataTaiWuXiShuaiIdentifyInfo != null;
-		string text;
-		if (_1 != null && _1.Identified)
+		ConfigDataTaiWuXiShuaiIdentifyInfo configDataTaiWuXiShuaiIdentifyInfo = TaiWuXiShuaiViewDataUtility.FindIdentifyConfig(p1);
+		bool flag = p1 != null && p1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Normal && !p1.Identified && configDataTaiWuXiShuaiIdentifyInfo != null;
+		string p2;
+		if (p1 != null && p1.Identified)
 		{
-			text = "Done";
+			p2 = "Done";
 		}
 		else
 		{
-			text = (flag ? "Normal" : "Gray");
+			p2 = (flag ? "Normal" : "Gray");
 		}
-		SetState(m_identifyButtonState, text);
+		SetState(m_identifyButtonState, p2);
 		m_identifyCostText.SetTextSafely(flag ? configDataTaiWuXiShuaiIdentifyInfo.CostItemCount : 0);
 		if (!(m_sellPriceText == null))
 		{
-			int cricketSellPrice = TaiWuXiShuaiViewDataUtility.GetCricketSellPrice(_1);
+			int cricketSellPrice = TaiWuXiShuaiViewDataUtility.GetCricketSellPrice(p1);
 			m_sellPriceText.SetTextSafely(cricketSellPrice.ToString());
 		}
 	}
 
-	private static void SetState(CommonUIStateController _1, string _1)
+	private static void SetState(CommonUIStateController p1, string p2)
 	{
-		if (!(_1 == null) && !string.IsNullOrEmpty(_1) && _1.GetUIStateDescByName(_1) != null)
+		if (!(p1 == null) && !string.IsNullOrEmpty(p2) && p1.GetUIStateDescByName(p2) != null)
 		{
-			_1.SetToUIStateExtra(_1);
+			p1.SetToUIStateExtra(p2);
 		}
 	}
 }

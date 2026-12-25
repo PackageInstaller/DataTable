@@ -6,24 +6,24 @@ namespace BlackJack.ProjectU.Common;
 public class GuildExpeditionFightInfo
 {
 	[CompilerGenerated]
-	private string _0024iiA;
+	private string _0024aIA;
 
 	public List<int> Characters = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024IiA;
+	private int _0024AIA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024iiA;
+			return _0024aIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iiA = value;
+			_0024aIA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class GuildExpeditionFightInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024IiA;
+			return _0024AIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IiA = value;
+			_0024AIA = value;
 		}
 	}
 }

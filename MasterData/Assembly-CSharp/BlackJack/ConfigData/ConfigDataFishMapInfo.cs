@@ -131,17 +131,17 @@ public sealed class ConfigDataFishMapInfo : IMessage<ConfigDataFishMapInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFishMapInfo(ConfigDataFishMapInfo _1)
+	public ConfigDataFishMapInfo(ConfigDataFishMapInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MapWidth_ = _1.MapWidth_;
-		MapHeight_ = _1.MapHeight_;
-		RefreshTime_ = _1.RefreshTime_;
-		FishPointWeightList_ = _1.FishPointWeightList_.Clone();
-		FishPointSpecialWeightList_ = _1.FishPointSpecialWeightList_.Clone();
-		MaxFishPoint_ = _1.MaxFishPoint_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MapWidth_ = p1.MapWidth_;
+		MapHeight_ = p1.MapHeight_;
+		RefreshTime_ = p1.RefreshTime_;
+		FishPointWeightList_ = p1.FishPointWeightList_.Clone();
+		FishPointSpecialWeightList_ = p1.FishPointSpecialWeightList_.Clone();
+		MaxFishPoint_ = p1.MaxFishPoint_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,51 +151,51 @@ public sealed class ConfigDataFishMapInfo : IMessage<ConfigDataFishMapInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFishMapInfo);
+		return Equals(p1 as ConfigDataFishMapInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFishMapInfo _1)
+	public bool Equals(ConfigDataFishMapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MapWidth != _1.MapWidth)
+		if (MapWidth != p1.MapWidth)
 		{
 			return false;
 		}
-		if (MapHeight != _1.MapHeight)
+		if (MapHeight != p1.MapHeight)
 		{
 			return false;
 		}
-		if (RefreshTime != _1.RefreshTime)
+		if (RefreshTime != p1.RefreshTime)
 		{
 			return false;
 		}
-		if (!FishPointWeightList_.Equals(_1.FishPointWeightList_))
+		if (!FishPointWeightList_.Equals(p1.FishPointWeightList_))
 		{
 			return false;
 		}
-		if (!FishPointSpecialWeightList_.Equals(_1.FishPointSpecialWeightList_))
+		if (!FishPointSpecialWeightList_.Equals(p1.FishPointSpecialWeightList_))
 		{
 			return false;
 		}
-		if (MaxFishPoint != _1.MaxFishPoint)
+		if (MaxFishPoint != p1.MaxFishPoint)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,38 +238,38 @@ public sealed class ConfigDataFishMapInfo : IMessage<ConfigDataFishMapInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MapWidth != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MapWidth);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MapWidth);
 		}
 		if (MapHeight != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MapHeight);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MapHeight);
 		}
 		if (RefreshTime != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(RefreshTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(RefreshTime);
 		}
-		FishPointWeightList_.WriteTo(_1, _repeated_FishPointWeightList_codec);
-		FishPointSpecialWeightList_.WriteTo(_1, _repeated_FishPointSpecialWeightList_codec);
+		FishPointWeightList_.WriteTo(p1, _repeated_FishPointWeightList_codec);
+		FishPointSpecialWeightList_.WriteTo(p1, _repeated_FishPointSpecialWeightList_codec);
 		if (MaxFishPoint != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(MaxFishPoint);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(MaxFishPoint);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,32 +307,32 @@ public sealed class ConfigDataFishMapInfo : IMessage<ConfigDataFishMapInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFishMapInfo _1)
+	public void MergeFrom(ConfigDataFishMapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.MapWidth != 0)
+		if (p1.MapWidth != 0)
 		{
-			MapWidth = _1.MapWidth;
+			MapWidth = p1.MapWidth;
 		}
-		if (_1.MapHeight != 0)
+		if (p1.MapHeight != 0)
 		{
-			MapHeight = _1.MapHeight;
+			MapHeight = p1.MapHeight;
 		}
-		if (_1.RefreshTime != 0)
+		if (p1.RefreshTime != 0)
 		{
-			RefreshTime = _1.RefreshTime;
+			RefreshTime = p1.RefreshTime;
 		}
 		if (FishPointWeightList_ == CommonFields.DefaultFishPointRandomInfos)
 		{
 			FishPointWeightList_ = CommonFields.TempFishPointRandomInfos;
-			FishPointWeightList_.Add(_1.FishPointWeightList_);
+			FishPointWeightList_.Add(p1.FishPointWeightList_);
 			if (FishPointWeightList_.Count != 0)
 			{
 				CommonFields.TempFishPointRandomInfos = new RepeatedField<FishPointRandomInfo>();
@@ -344,12 +344,12 @@ public sealed class ConfigDataFishMapInfo : IMessage<ConfigDataFishMapInfo>, IMe
 		}
 		else
 		{
-			FishPointWeightList_.Add(_1.FishPointWeightList_);
+			FishPointWeightList_.Add(p1.FishPointWeightList_);
 		}
 		if (FishPointSpecialWeightList_ == CommonFields.DefaultFishPointRandomInfos)
 		{
 			FishPointSpecialWeightList_ = CommonFields.TempFishPointRandomInfos;
-			FishPointSpecialWeightList_.Add(_1.FishPointSpecialWeightList_);
+			FishPointSpecialWeightList_.Add(p1.FishPointSpecialWeightList_);
 			if (FishPointSpecialWeightList_.Count != 0)
 			{
 				CommonFields.TempFishPointRandomInfos = new RepeatedField<FishPointRandomInfo>();
@@ -361,43 +361,43 @@ public sealed class ConfigDataFishMapInfo : IMessage<ConfigDataFishMapInfo>, IMe
 		}
 		else
 		{
-			FishPointSpecialWeightList_.Add(_1.FishPointSpecialWeightList_);
+			FishPointSpecialWeightList_.Add(p1.FishPointSpecialWeightList_);
 		}
-		if (_1.MaxFishPoint != 0)
+		if (p1.MaxFishPoint != 0)
 		{
-			MaxFishPoint = _1.MaxFishPoint;
+			MaxFishPoint = p1.MaxFishPoint;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				MapWidth = _1.ReadInt32();
+				MapWidth = p1.ReadInt32();
 				break;
 			case 32u:
-				MapHeight = _1.ReadInt32();
+				MapHeight = p1.ReadInt32();
 				break;
 			case 40u:
-				RefreshTime = _1.ReadInt32();
+				RefreshTime = p1.ReadInt32();
 				break;
 			case 50u:
 				if (FishPointWeightList_ == CommonFields.DefaultFishPointRandomInfos)
 				{
 					FishPointWeightList_ = CommonFields.TempFishPointRandomInfos;
-					FishPointWeightList_.AddEntriesFrom(_1, _repeated_FishPointWeightList_codec);
+					FishPointWeightList_.AddEntriesFrom(p1, _repeated_FishPointWeightList_codec);
 					if (FishPointWeightList_.Count != 0)
 					{
 						CommonFields.TempFishPointRandomInfos = new RepeatedField<FishPointRandomInfo>();
@@ -409,14 +409,14 @@ public sealed class ConfigDataFishMapInfo : IMessage<ConfigDataFishMapInfo>, IMe
 				}
 				else
 				{
-					FishPointWeightList_.AddEntriesFrom(_1, _repeated_FishPointWeightList_codec);
+					FishPointWeightList_.AddEntriesFrom(p1, _repeated_FishPointWeightList_codec);
 				}
 				break;
 			case 58u:
 				if (FishPointSpecialWeightList_ == CommonFields.DefaultFishPointRandomInfos)
 				{
 					FishPointSpecialWeightList_ = CommonFields.TempFishPointRandomInfos;
-					FishPointSpecialWeightList_.AddEntriesFrom(_1, _repeated_FishPointSpecialWeightList_codec);
+					FishPointSpecialWeightList_.AddEntriesFrom(p1, _repeated_FishPointSpecialWeightList_codec);
 					if (FishPointSpecialWeightList_.Count != 0)
 					{
 						CommonFields.TempFishPointRandomInfos = new RepeatedField<FishPointRandomInfo>();
@@ -428,11 +428,11 @@ public sealed class ConfigDataFishMapInfo : IMessage<ConfigDataFishMapInfo>, IMe
 				}
 				else
 				{
-					FishPointSpecialWeightList_.AddEntriesFrom(_1, _repeated_FishPointSpecialWeightList_codec);
+					FishPointSpecialWeightList_.AddEntriesFrom(p1, _repeated_FishPointSpecialWeightList_codec);
 				}
 				break;
 			case 64u:
-				MaxFishPoint = _1.ReadInt32();
+				MaxFishPoint = p1.ReadInt32();
 				break;
 			}
 		}

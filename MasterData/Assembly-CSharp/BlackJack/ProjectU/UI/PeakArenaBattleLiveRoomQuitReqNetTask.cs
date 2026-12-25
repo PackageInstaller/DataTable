@@ -4,9 +4,9 @@ public class PeakArenaBattleLiveRoomQuitReqNetTask : PeakArenaNetTaskBase<PeakAr
 {
 	public ulong RoomId { get; private set; }
 
-	public PeakArenaBattleLiveRoomQuitReqNetTask(ulong _1)
+	public PeakArenaBattleLiveRoomQuitReqNetTask(ulong p1)
 	{
-		RoomId = _1;
+		RoomId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -26,9 +26,9 @@ public class PeakArenaBattleLiveRoomQuitReqNetTask : PeakArenaNetTaskBase<PeakAr
 		m_playerContext.EventOnPeakArenaBattleLiveRoomQuitAck -= OnReqQuitLiveRoomAck;
 	}
 
-	private void OnReqQuitLiveRoomAck(int _1)
+	private void OnReqQuitLiveRoomAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

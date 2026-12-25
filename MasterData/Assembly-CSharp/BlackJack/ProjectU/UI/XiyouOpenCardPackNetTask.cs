@@ -13,9 +13,9 @@ public class XiyouOpenCardPackNetTask : NetWorkTaskBase<XiyouOpenCardPackNetTask
 
 	public List<int> CardList { get; private set; }
 
-	public XiyouOpenCardPackNetTask(int _1)
+	public XiyouOpenCardPackNetTask(int p1)
 	{
-		m_packId = _1;
+		m_packId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -35,14 +35,14 @@ public class XiyouOpenCardPackNetTask : NetWorkTaskBase<XiyouOpenCardPackNetTask
 		m_playerContext.EventOnXiyouOpenCardPackAck -= OnFinishAck;
 	}
 
-	private void OnFinishAck(int _1, XiyouOpenedCardPackInfo _1, int _1)
+	private void OnFinishAck(int p1, XiyouOpenedCardPackInfo p2, int p3)
 	{
-		if (_1.PackId == m_packId)
+		if (p2.PackId == m_packId)
 		{
-			Result = _1;
-			CardList = _1.PackCards;
-			IsLucky = _1.IsLucky;
-			m_addCardPackCount = _1;
+			Result = p1;
+			CardList = p2.PackCards;
+			IsLucky = p2.IsLucky;
+			m_addCardPackCount = p3;
 			OnTransactionComplete();
 		}
 	}

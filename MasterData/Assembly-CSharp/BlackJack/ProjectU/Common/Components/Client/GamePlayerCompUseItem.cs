@@ -6,47 +6,47 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompUseItem : GamePlayerCompUseItemBase, IGamePlayerCompUseItem, IGamePlayerCompUseItemBase, IGamePlayerUseItemBase, IGamePlayerComp, IGamePlayerUseItem
 {
-	public GamePlayerCompUseItem(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompUseItem(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public bool _0024iDD(ItemType _1, int _1, long _1, int _1, List<int> _1, bool _1, GameFunctionType _1, string _1)
+	public bool _0024kED(ItemType p1, int p2, long p3, int p4, List<int> p5, bool p6, GameFunctionType p7, string p8)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
-		if (!_0024fkB(configDataItemInfo.FunType))
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
+		if (!_0024NKB(configDataItemInfo.FunType))
 		{
-			if (!_0024Xpc(_1, _1, _1, _1, _1, out var _2, _1))
+			if (!_0024Rqc(p1, p2, p3, p4, p5, out var p9, p6))
 			{
 				return false;
 			}
-			if (!_0024IDD(_1, _1, _1, _1, _1, null, out _2, _1, _1))
+			if (!_0024KED(p1, p2, p3, p4, p5, null, out p9, p7, p8))
 			{
 				return false;
 			}
 		}
-		if (!_1)
+		if (!p6)
 		{
-			_0024APc(_1, _1, _1, _1, _1);
+			_0024Uqc(p1, p2, p4, p3, p8);
 		}
 		return true;
 	}
 
-	protected override bool _0024IDD(ItemType _1, int _1, long _1, int _1, List<int> _1, List<BagItem> _1, out int _1, GameFunctionType _1, string _1)
+	protected override bool _0024KED(ItemType p1, int p2, long p3, int p4, List<int> p5, List<BagItem> p6, out int p7, GameFunctionType p8, string p9)
 	{
-		_1 = 0;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
-		if (_0024fkB(configDataItemInfo.FunType))
+		p7 = 0;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
+		if (_0024NKB(configDataItemInfo.FunType))
 		{
 			return true;
 		}
-		base._0024IDD(_1, _1, _1, _1, _1, _1, out _1, _1, _1);
+		base._0024KED(p1, p2, p3, p4, p5, p6, out p7, p8, p9);
 		return true;
 	}
 
-	private bool _0024fkB(ItemFunType _1)
+	private bool _0024NKB(ItemFunType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case ItemFunType.ItemFunType_TreasureBox:
 		case ItemFunType.ItemFunType_SelfTreasureBox:

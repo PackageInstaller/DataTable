@@ -64,10 +64,10 @@ public class ChasmMapUIController : UIControllerBase
 		m_closeBtn.interactable = false;
 		UpdateOpenCount();
 		SetMapCtrl(m_openCount - m_openEffectCount);
-		m_stateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, OnShowStateEnd);
+		m_stateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, OnShowStateEnd);
 	}
 
-	private void OnShowStateEnd(bool _1)
+	private void OnShowStateEnd(bool p1)
 	{
 		m_closeBtn.interactable = true;
 		if (m_openEffectCount > 0)
@@ -80,22 +80,22 @@ public class ChasmMapUIController : UIControllerBase
 		}
 	}
 
-	private void PlayMapOpenEffectSerial(int _1, int _1)
+	private void PlayMapOpenEffectSerial(int p1, int p2)
 	{
 		Image[] array = new Image[4] { m_map1, m_map2, m_map3, m_map4 };
 		List<UIPlayingEffectInfo> list = new List<UIPlayingEffectInfo>();
-		for (int i = _1; i < _1 + _1 && i < 4; i++)
+		for (int i = p1; i < p2 + p1 && i < 4; i++)
 		{
 			_ = array[i];
 			ConfigDataChasmNodeInfo configDataChasmNodeInfo = ((m_mapNodes != null && i >= 0 && m_mapNodes.Count > i) ? m_mapNodes.get_Item(i) : null);
-			string text = "Map" + (i + 1);
-			list.Add(new UIPlayingEffectInfo(m_mapCtrl, text, false, true));
+			string p3 = "Map" + (i + 1);
+			list.Add(new UIPlayingEffectInfo(m_mapCtrl, p3, p3: false, p4: true));
 			if (configDataChasmNodeInfo != null)
 			{
 				ChasmUIUtil.SetMapOpenEffectRedPoint(configDataChasmNodeInfo.ID);
 			}
 		}
-		UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, list.ToArray()).Start(delegate
+		UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, list.ToArray()).Start((UIProcess uIProcess, bool flag) =>
 		{
 			PlayMapOpenEffectEnd();
 		});
@@ -107,10 +107,10 @@ public class ChasmMapUIController : UIControllerBase
 		{
 			if (ChasmUIUtil.NeedpPlayMapAllOpenEffect())
 			{
-				ChasmUIUtil.SetMapOpenEffectRedPoint(0, _1: true);
+				ChasmUIUtil.SetMapOpenEffectRedPoint(0, p2: true);
 				m_mapCtrl.SetToUIStateExtra("AllOpen");
 				m_mapTextCtrl.SetToUIStateExtra("Open");
-				SetOldRegionOpenTimeTxt(_1: true);
+				SetOldRegionOpenTimeTxt(p1: true);
 			}
 			else
 			{
@@ -123,30 +123,30 @@ public class ChasmMapUIController : UIControllerBase
 		}
 	}
 
-	private void SetMapCtrl(int _1)
+	private void SetMapCtrl(int p1)
 	{
-		m_mapCtrl.SetToUIStateExtra(_1 switch
+		m_mapCtrl.SetToUIStateExtra(p1 switch
 		{
 			3 => "Map3", 
 			2 => "Map2", 
 			1 => "Map1", 
 			4 => "Map4", 
 			_ => "NotOpen", 
-		}, false, false);
-		m_mapTextCtrl.SetToUIStateExtra((_1 >= 4) ? "Open" : "NotOpen", false, false);
-		SetOldRegionOpenTimeTxt(_1 >= 4);
+		}, p2: false, p3: false);
+		m_mapTextCtrl.SetToUIStateExtra((p1 >= 4) ? "Open" : "NotOpen", p2: false, p3: false);
+		SetOldRegionOpenTimeTxt(p1 >= 4);
 	}
 
-	private void SetOldRegionOpenTimeTxt(bool _1)
+	private void SetOldRegionOpenTimeTxt(bool p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		IGlobalEventOfChasm chasm = ChasmUIUtil.GetChasm();
 		DateTime dateTime = projectUPlayerContext?.GetCurrServerTime() ?? DateTime.Now;
-		bool flag = projectUPlayerContext != null && chasm != null && chasm._0024dHd(dateTime);
-		DateTime? dateTime2 = ((chasm != null && projectUPlayerContext != null) ? chasm._0024DHd() : new DateTime?(dateTime));
+		bool flag = projectUPlayerContext != null && chasm != null && chasm._0024fId(dateTime);
+		DateTime? dateTime2 = ((chasm != null && projectUPlayerContext != null) ? chasm._0024FId() : new DateTime?(dateTime));
 		DateTime dateTime3 = (dateTime2.HasValue ? dateTime2.Value : dateTime);
-		m_openTimeTxt.SetActiveSafely(_1 && !flag);
-		m_openTimeTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossUnlock), UIUtility.TimeSpanToString3(dateTime3 - dateTime, "00:00:00"));
+		m_openTimeTxt.SetActiveSafely(p1 && !flag);
+		m_openTimeTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ChasmBossUnlock), UIUtility.TimeSpanToString3(dateTime3 - dateTime, "00:00:00"));
 	}
 
 	private void UpdateOpenCount()
@@ -162,7 +162,7 @@ public class ChasmMapUIController : UIControllerBase
 		if (m_mapNodes == null)
 		{
 			m_mapNodes = new List<ConfigDataChasmNodeInfo>();
-			ConfigDataChasmClientInfo configDataChasmClientInfo = ConfigDataLoader.Instance.GetConfigDataChasmClientInfo(chasm._0024eHd());
+			ConfigDataChasmClientInfo configDataChasmClientInfo = ConfigDataLoader.Instance.GetConfigDataChasmClientInfo(chasm._0024gId());
 			int num = configDataChasmClientInfo?.MapNodes.Count ?? 0;
 			for (int i = 0; i < num; i++)
 			{
@@ -173,10 +173,10 @@ public class ChasmMapUIController : UIControllerBase
 		{
 			for (int j = 0; j < m_mapNodes.Count; j++)
 			{
-				IChasmNodeBase chasmNodeBase = chasm._0024zhd(m_mapNodes.get_Item(j).ID);
-				bool flag = chasmNodeBase != null && ChasmUIUtil.NeedPlayMapOpenEffect(chasmNodeBase._0024shd());
-				m_openCount += ((chasmNodeBase != null && chasmNodeBase._0024Shd()) ? 1 : 0);
-				m_openEffectCount += ((flag && chasmNodeBase._0024Shd()) ? 1 : 0);
+				IChasmNodeBase chasmNodeBase = chasm._0024bId(m_mapNodes.get_Item(j).ID);
+				bool flag = chasmNodeBase != null && ChasmUIUtil.NeedPlayMapOpenEffect(chasmNodeBase._0024uid());
+				m_openCount += ((chasmNodeBase != null && chasmNodeBase._0024Uid()) ? 1 : 0);
+				m_openEffectCount += ((flag && chasmNodeBase._0024Uid()) ? 1 : 0);
 			}
 		}
 	}
@@ -184,7 +184,7 @@ public class ChasmMapUIController : UIControllerBase
 	private void OnCloseBtnClick()
 	{
 		m_closeBtn.interactable = false;
-		m_stateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_stateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			m_closeBtn.interactable = true;
 		});

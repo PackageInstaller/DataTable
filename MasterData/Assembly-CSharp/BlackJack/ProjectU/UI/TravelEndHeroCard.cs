@@ -31,28 +31,28 @@ public class TravelEndHeroCard : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
-	public void SetLeaderStyle(bool _1)
+	public void SetLeaderStyle(bool p1)
 	{
-		m_leaderTextGroup.SetActiveSafely(_1);
+		m_leaderTextGroup.SetActiveSafely(p1);
 	}
 
-	public void SetExpSlider(float _1)
+	public void SetExpSlider(float p1)
 	{
-		m_imgExpProgress.SetFillAmountSafely(Mathf.Clamp01(_1));
+		m_imgExpProgress.SetFillAmountSafely(Mathf.Clamp01(p1));
 	}
 
-	public void SetExpIncreaseText(int _1)
+	public void SetExpIncreaseText(int p1)
 	{
-		m_txtExpIncrease.SetTextSafely(_1);
+		m_txtExpIncrease.SetTextSafely(p1);
 	}
 
-	public void SetLevelText(int _1)
+	public void SetLevelText(int p1)
 	{
-		m_txtLevel.SetTextSafely(_1);
+		m_txtLevel.SetTextSafely(p1);
 	}
 }

@@ -455,7 +455,7 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	public bool IsSupportLeader()
 	{
@@ -466,31 +466,31 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 		return false;
 	}
 
-	public static void RegistEntryInfo(ConfigDataGDTribulationEntryInfo _1)
+	public static void RegistEntryInfo(ConfigDataGDTribulationEntryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			s_activityId2EntryInfos.set_Item(_1.ActivityID, _1);
+			s_activityId2EntryInfos.set_Item(p1.ActivityID, p1);
 		}
 	}
 
-	public static ConfigDataGDTribulationEntryInfo GetEntryConfigByActivityId(int _1)
+	public static ConfigDataGDTribulationEntryInfo GetEntryConfigByActivityId(int p1)
 	{
-		if (s_activityId2EntryInfos.TryGetValue(_1, out var value))
+		if (s_activityId2EntryInfos.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
 		return null;
 	}
 
-	public static int GetMapFxGroupId(int _1)
+	public static int GetMapFxGroupId(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1).MapFxGroupId;
+		return ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1).MapFxGroupId;
 	}
 
-	public static int GetBossChallengeFxGroupId(int _1)
+	public static int GetBossChallengeFxGroupId(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1).BossChallengeFxGroupId;
+		return ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1).BossChallengeFxGroupId;
 	}
 
 	[DebuggerNonUserCode]
@@ -499,37 +499,37 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGDTribulationEntryInfo(ConfigDataGDTribulationEntryInfo _1)
+	public ConfigDataGDTribulationEntryInfo(ConfigDataGDTribulationEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		IsResident_ = _1.IsResident_;
-		KillEffectId_ = _1.KillEffectId_;
-		ActivityID_ = _1.ActivityID_;
-		Levelds_ = _1.Levelds_.Clone();
-		FaBaoSetup_ = _1.FaBaoSetup_;
-		SPItemID_ = _1.SPItemID_;
-		SPCharSetup_ = _1.SPCharSetup_;
-		TreasureIds_ = _1.TreasureIds_.Clone();
-		BossCreditGroupId_ = _1.BossCreditGroupId_;
-		SeaonRankRewardGroupID_ = _1.SeaonRankRewardGroupID_;
-		BossBattleRankType_ = _1.BossBattleRankType_;
-		ESType_ = _1.ESType_;
-		TianDiJourneyIcon1_ = _1.TianDiJourneyIcon1_;
-		TianDiJourneyIcon2_ = _1.TianDiJourneyIcon2_;
-		CloudUnlockInfoList_ = _1.CloudUnlockInfoList_.Clone();
-		MapResPath_ = _1.MapResPath_;
-		BossMapResPath_ = _1.BossMapResPath_;
-		Type_ = _1.Type_;
-		MapFxGroupId_ = _1.MapFxGroupId_;
-		BossChallengeFxGroupId_ = _1.BossChallengeFxGroupId_;
-		Scene3DItemGroupId_ = _1.Scene3DItemGroupId_;
-		DialogBeforeId_ = _1.DialogBeforeId_;
-		LeaderBtnUnlockCond_ = _1.LeaderBtnUnlockCond_.Clone();
-		LeaderIds_ = _1.LeaderIds_.Clone();
-		DefaultLeaderId_ = _1.DefaultLeaderId_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		IsResident_ = p1.IsResident_;
+		KillEffectId_ = p1.KillEffectId_;
+		ActivityID_ = p1.ActivityID_;
+		Levelds_ = p1.Levelds_.Clone();
+		FaBaoSetup_ = p1.FaBaoSetup_;
+		SPItemID_ = p1.SPItemID_;
+		SPCharSetup_ = p1.SPCharSetup_;
+		TreasureIds_ = p1.TreasureIds_.Clone();
+		BossCreditGroupId_ = p1.BossCreditGroupId_;
+		SeaonRankRewardGroupID_ = p1.SeaonRankRewardGroupID_;
+		BossBattleRankType_ = p1.BossBattleRankType_;
+		ESType_ = p1.ESType_;
+		TianDiJourneyIcon1_ = p1.TianDiJourneyIcon1_;
+		TianDiJourneyIcon2_ = p1.TianDiJourneyIcon2_;
+		CloudUnlockInfoList_ = p1.CloudUnlockInfoList_.Clone();
+		MapResPath_ = p1.MapResPath_;
+		BossMapResPath_ = p1.BossMapResPath_;
+		Type_ = p1.Type_;
+		MapFxGroupId_ = p1.MapFxGroupId_;
+		BossChallengeFxGroupId_ = p1.BossChallengeFxGroupId_;
+		Scene3DItemGroupId_ = p1.Scene3DItemGroupId_;
+		DialogBeforeId_ = p1.DialogBeforeId_;
+		LeaderBtnUnlockCond_ = p1.LeaderBtnUnlockCond_.Clone();
+		LeaderIds_ = p1.LeaderIds_.Clone();
+		DefaultLeaderId_ = p1.DefaultLeaderId_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -539,131 +539,131 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGDTribulationEntryInfo);
+		return Equals(p1 as ConfigDataGDTribulationEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGDTribulationEntryInfo _1)
+	public bool Equals(ConfigDataGDTribulationEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (IsResident != _1.IsResident)
+		if (IsResident != p1.IsResident)
 		{
 			return false;
 		}
-		if (KillEffectId != _1.KillEffectId)
+		if (KillEffectId != p1.KillEffectId)
 		{
 			return false;
 		}
-		if (ActivityID != _1.ActivityID)
+		if (ActivityID != p1.ActivityID)
 		{
 			return false;
 		}
-		if (!Levelds_.Equals(_1.Levelds_))
+		if (!Levelds_.Equals(p1.Levelds_))
 		{
 			return false;
 		}
-		if (FaBaoSetup != _1.FaBaoSetup)
+		if (FaBaoSetup != p1.FaBaoSetup)
 		{
 			return false;
 		}
-		if (SPItemID != _1.SPItemID)
+		if (SPItemID != p1.SPItemID)
 		{
 			return false;
 		}
-		if (SPCharSetup != _1.SPCharSetup)
+		if (SPCharSetup != p1.SPCharSetup)
 		{
 			return false;
 		}
-		if (!TreasureIds_.Equals(_1.TreasureIds_))
+		if (!TreasureIds_.Equals(p1.TreasureIds_))
 		{
 			return false;
 		}
-		if (BossCreditGroupId != _1.BossCreditGroupId)
+		if (BossCreditGroupId != p1.BossCreditGroupId)
 		{
 			return false;
 		}
-		if (SeaonRankRewardGroupID != _1.SeaonRankRewardGroupID)
+		if (SeaonRankRewardGroupID != p1.SeaonRankRewardGroupID)
 		{
 			return false;
 		}
-		if (BossBattleRankType != _1.BossBattleRankType)
+		if (BossBattleRankType != p1.BossBattleRankType)
 		{
 			return false;
 		}
-		if (ESType != _1.ESType)
+		if (ESType != p1.ESType)
 		{
 			return false;
 		}
-		if (TianDiJourneyIcon1 != _1.TianDiJourneyIcon1)
+		if (TianDiJourneyIcon1 != p1.TianDiJourneyIcon1)
 		{
 			return false;
 		}
-		if (TianDiJourneyIcon2 != _1.TianDiJourneyIcon2)
+		if (TianDiJourneyIcon2 != p1.TianDiJourneyIcon2)
 		{
 			return false;
 		}
-		if (!CloudUnlockInfoList_.Equals(_1.CloudUnlockInfoList_))
+		if (!CloudUnlockInfoList_.Equals(p1.CloudUnlockInfoList_))
 		{
 			return false;
 		}
-		if (MapResPath != _1.MapResPath)
+		if (MapResPath != p1.MapResPath)
 		{
 			return false;
 		}
-		if (BossMapResPath != _1.BossMapResPath)
+		if (BossMapResPath != p1.BossMapResPath)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (MapFxGroupId != _1.MapFxGroupId)
+		if (MapFxGroupId != p1.MapFxGroupId)
 		{
 			return false;
 		}
-		if (BossChallengeFxGroupId != _1.BossChallengeFxGroupId)
+		if (BossChallengeFxGroupId != p1.BossChallengeFxGroupId)
 		{
 			return false;
 		}
-		if (Scene3DItemGroupId != _1.Scene3DItemGroupId)
+		if (Scene3DItemGroupId != p1.Scene3DItemGroupId)
 		{
 			return false;
 		}
-		if (DialogBeforeId != _1.DialogBeforeId)
+		if (DialogBeforeId != p1.DialogBeforeId)
 		{
 			return false;
 		}
-		if (!LeaderBtnUnlockCond_.Equals(_1.LeaderBtnUnlockCond_))
+		if (!LeaderBtnUnlockCond_.Equals(p1.LeaderBtnUnlockCond_))
 		{
 			return false;
 		}
-		if (!LeaderIds_.Equals(_1.LeaderIds_))
+		if (!LeaderIds_.Equals(p1.LeaderIds_))
 		{
 			return false;
 		}
-		if (DefaultLeaderId != _1.DefaultLeaderId)
+		if (DefaultLeaderId != p1.DefaultLeaderId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -777,126 +777,126 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (IsResident)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsResident);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsResident);
 		}
 		if (KillEffectId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(KillEffectId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(KillEffectId);
 		}
 		if (ActivityID != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ActivityID);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ActivityID);
 		}
-		Levelds_.WriteTo(_1, _repeated_Levelds_codec);
+		Levelds_.WriteTo(p1, _repeated_Levelds_codec);
 		if (FaBaoSetup != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(FaBaoSetup);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(FaBaoSetup);
 		}
 		if (SPItemID != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SPItemID);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SPItemID);
 		}
 		if (SPCharSetup != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SPCharSetup);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SPCharSetup);
 		}
-		TreasureIds_.WriteTo(_1, _repeated_TreasureIds_codec);
+		TreasureIds_.WriteTo(p1, _repeated_TreasureIds_codec);
 		if (BossCreditGroupId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(BossCreditGroupId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(BossCreditGroupId);
 		}
 		if (SeaonRankRewardGroupID != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(SeaonRankRewardGroupID);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(SeaonRankRewardGroupID);
 		}
 		if (BossBattleRankType != RankingListType.RankingListType_None)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteEnum((int)BossBattleRankType);
+			p1.WriteRawTag(104);
+			p1.WriteEnum((int)BossBattleRankType);
 		}
 		if (ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteEnum((int)ESType);
+			p1.WriteRawTag(112);
+			p1.WriteEnum((int)ESType);
 		}
 		if (TianDiJourneyIcon1.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(TianDiJourneyIcon1);
+			p1.WriteRawTag(122);
+			p1.WriteString(TianDiJourneyIcon1);
 		}
 		if (TianDiJourneyIcon2.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(TianDiJourneyIcon2);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(TianDiJourneyIcon2);
 		}
-		CloudUnlockInfoList_.WriteTo(_1, _repeated_CloudUnlockInfoList_codec);
+		CloudUnlockInfoList_.WriteTo(p1, _repeated_CloudUnlockInfoList_codec);
 		if (MapResPath.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(MapResPath);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(MapResPath);
 		}
 		if (BossMapResPath.Length != 0)
 		{
-			_1.WriteRawTag(154, 1);
-			_1.WriteString(BossMapResPath);
+			p1.WriteRawTag(154, 1);
+			p1.WriteString(BossMapResPath);
 		}
 		if (Type != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(Type);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(Type);
 		}
 		if (MapFxGroupId != 0)
 		{
-			_1.WriteRawTag(168, 1);
-			_1.WriteInt32(MapFxGroupId);
+			p1.WriteRawTag(168, 1);
+			p1.WriteInt32(MapFxGroupId);
 		}
 		if (BossChallengeFxGroupId != 0)
 		{
-			_1.WriteRawTag(176, 1);
-			_1.WriteInt32(BossChallengeFxGroupId);
+			p1.WriteRawTag(176, 1);
+			p1.WriteInt32(BossChallengeFxGroupId);
 		}
 		if (Scene3DItemGroupId != 0)
 		{
-			_1.WriteRawTag(184, 1);
-			_1.WriteInt32(Scene3DItemGroupId);
+			p1.WriteRawTag(184, 1);
+			p1.WriteInt32(Scene3DItemGroupId);
 		}
 		if (DialogBeforeId != 0)
 		{
-			_1.WriteRawTag(192, 1);
-			_1.WriteInt32(DialogBeforeId);
+			p1.WriteRawTag(192, 1);
+			p1.WriteInt32(DialogBeforeId);
 		}
-		LeaderBtnUnlockCond_.WriteTo(_1, _repeated_LeaderBtnUnlockCond_codec);
-		LeaderIds_.WriteTo(_1, _repeated_LeaderIds_codec);
+		LeaderBtnUnlockCond_.WriteTo(p1, _repeated_LeaderBtnUnlockCond_codec);
+		LeaderIds_.WriteTo(p1, _repeated_LeaderIds_codec);
 		if (DefaultLeaderId != 0)
 		{
-			_1.WriteRawTag(216, 1);
-			_1.WriteInt32(DefaultLeaderId);
+			p1.WriteRawTag(216, 1);
+			p1.WriteInt32(DefaultLeaderId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(226, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(226, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -1005,32 +1005,32 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGDTribulationEntryInfo _1)
+	public void MergeFrom(ConfigDataGDTribulationEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.IsResident)
+		if (p1.IsResident)
 		{
-			IsResident = _1.IsResident;
+			IsResident = p1.IsResident;
 		}
-		if (_1.KillEffectId != 0)
+		if (p1.KillEffectId != 0)
 		{
-			KillEffectId = _1.KillEffectId;
+			KillEffectId = p1.KillEffectId;
 		}
-		if (_1.ActivityID != 0)
+		if (p1.ActivityID != 0)
 		{
-			ActivityID = _1.ActivityID;
+			ActivityID = p1.ActivityID;
 		}
 		if (Levelds_ == CommonFields.DefaultInts)
 		{
 			Levelds_ = CommonFields.TempInts;
-			Levelds_.Add(_1.Levelds_);
+			Levelds_.Add(p1.Levelds_);
 			if (Levelds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1042,24 +1042,24 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 		}
 		else
 		{
-			Levelds_.Add(_1.Levelds_);
+			Levelds_.Add(p1.Levelds_);
 		}
-		if (_1.FaBaoSetup != 0)
+		if (p1.FaBaoSetup != 0)
 		{
-			FaBaoSetup = _1.FaBaoSetup;
+			FaBaoSetup = p1.FaBaoSetup;
 		}
-		if (_1.SPItemID != 0)
+		if (p1.SPItemID != 0)
 		{
-			SPItemID = _1.SPItemID;
+			SPItemID = p1.SPItemID;
 		}
-		if (_1.SPCharSetup != 0)
+		if (p1.SPCharSetup != 0)
 		{
-			SPCharSetup = _1.SPCharSetup;
+			SPCharSetup = p1.SPCharSetup;
 		}
 		if (TreasureIds_ == CommonFields.DefaultInts)
 		{
 			TreasureIds_ = CommonFields.TempInts;
-			TreasureIds_.Add(_1.TreasureIds_);
+			TreasureIds_.Add(p1.TreasureIds_);
 			if (TreasureIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1071,36 +1071,36 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 		}
 		else
 		{
-			TreasureIds_.Add(_1.TreasureIds_);
+			TreasureIds_.Add(p1.TreasureIds_);
 		}
-		if (_1.BossCreditGroupId != 0)
+		if (p1.BossCreditGroupId != 0)
 		{
-			BossCreditGroupId = _1.BossCreditGroupId;
+			BossCreditGroupId = p1.BossCreditGroupId;
 		}
-		if (_1.SeaonRankRewardGroupID != 0)
+		if (p1.SeaonRankRewardGroupID != 0)
 		{
-			SeaonRankRewardGroupID = _1.SeaonRankRewardGroupID;
+			SeaonRankRewardGroupID = p1.SeaonRankRewardGroupID;
 		}
-		if (_1.BossBattleRankType != RankingListType.RankingListType_None)
+		if (p1.BossBattleRankType != RankingListType.RankingListType_None)
 		{
-			BossBattleRankType = _1.BossBattleRankType;
+			BossBattleRankType = p1.BossBattleRankType;
 		}
-		if (_1.ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
+		if (p1.ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			ESType = _1.ESType;
+			ESType = p1.ESType;
 		}
-		if (_1.TianDiJourneyIcon1.Length != 0)
+		if (p1.TianDiJourneyIcon1.Length != 0)
 		{
-			TianDiJourneyIcon1 = _1.TianDiJourneyIcon1;
+			TianDiJourneyIcon1 = p1.TianDiJourneyIcon1;
 		}
-		if (_1.TianDiJourneyIcon2.Length != 0)
+		if (p1.TianDiJourneyIcon2.Length != 0)
 		{
-			TianDiJourneyIcon2 = _1.TianDiJourneyIcon2;
+			TianDiJourneyIcon2 = p1.TianDiJourneyIcon2;
 		}
 		if (CloudUnlockInfoList_ == CommonFields.DefaultGDTCloudUnlockInfos)
 		{
 			CloudUnlockInfoList_ = CommonFields.TempGDTCloudUnlockInfos;
-			CloudUnlockInfoList_.Add(_1.CloudUnlockInfoList_);
+			CloudUnlockInfoList_.Add(p1.CloudUnlockInfoList_);
 			if (CloudUnlockInfoList_.Count != 0)
 			{
 				CommonFields.TempGDTCloudUnlockInfos = new RepeatedField<GDTCloudUnlockInfo>();
@@ -1112,40 +1112,40 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 		}
 		else
 		{
-			CloudUnlockInfoList_.Add(_1.CloudUnlockInfoList_);
+			CloudUnlockInfoList_.Add(p1.CloudUnlockInfoList_);
 		}
-		if (_1.MapResPath.Length != 0)
+		if (p1.MapResPath.Length != 0)
 		{
-			MapResPath = _1.MapResPath;
+			MapResPath = p1.MapResPath;
 		}
-		if (_1.BossMapResPath.Length != 0)
+		if (p1.BossMapResPath.Length != 0)
 		{
-			BossMapResPath = _1.BossMapResPath;
+			BossMapResPath = p1.BossMapResPath;
 		}
-		if (_1.Type != 0)
+		if (p1.Type != 0)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
-		if (_1.MapFxGroupId != 0)
+		if (p1.MapFxGroupId != 0)
 		{
-			MapFxGroupId = _1.MapFxGroupId;
+			MapFxGroupId = p1.MapFxGroupId;
 		}
-		if (_1.BossChallengeFxGroupId != 0)
+		if (p1.BossChallengeFxGroupId != 0)
 		{
-			BossChallengeFxGroupId = _1.BossChallengeFxGroupId;
+			BossChallengeFxGroupId = p1.BossChallengeFxGroupId;
 		}
-		if (_1.Scene3DItemGroupId != 0)
+		if (p1.Scene3DItemGroupId != 0)
 		{
-			Scene3DItemGroupId = _1.Scene3DItemGroupId;
+			Scene3DItemGroupId = p1.Scene3DItemGroupId;
 		}
-		if (_1.DialogBeforeId != 0)
+		if (p1.DialogBeforeId != 0)
 		{
-			DialogBeforeId = _1.DialogBeforeId;
+			DialogBeforeId = p1.DialogBeforeId;
 		}
 		if (LeaderBtnUnlockCond_ == CommonFields.DefaultConditionInfos)
 		{
 			LeaderBtnUnlockCond_ = CommonFields.TempConditionInfos;
-			LeaderBtnUnlockCond_.Add(_1.LeaderBtnUnlockCond_);
+			LeaderBtnUnlockCond_.Add(p1.LeaderBtnUnlockCond_);
 			if (LeaderBtnUnlockCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1157,12 +1157,12 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 		}
 		else
 		{
-			LeaderBtnUnlockCond_.Add(_1.LeaderBtnUnlockCond_);
+			LeaderBtnUnlockCond_.Add(p1.LeaderBtnUnlockCond_);
 		}
 		if (LeaderIds_ == CommonFields.DefaultInts)
 		{
 			LeaderIds_ = CommonFields.TempInts;
-			LeaderIds_.Add(_1.LeaderIds_);
+			LeaderIds_.Add(p1.LeaderIds_);
 			if (LeaderIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1174,48 +1174,48 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 		}
 		else
 		{
-			LeaderIds_.Add(_1.LeaderIds_);
+			LeaderIds_.Add(p1.LeaderIds_);
 		}
-		if (_1.DefaultLeaderId != 0)
+		if (p1.DefaultLeaderId != 0)
 		{
-			DefaultLeaderId = _1.DefaultLeaderId;
+			DefaultLeaderId = p1.DefaultLeaderId;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				IsResident = _1.ReadBool();
+				IsResident = p1.ReadBool();
 				break;
 			case 32u:
-				KillEffectId = _1.ReadInt32();
+				KillEffectId = p1.ReadInt32();
 				break;
 			case 40u:
-				ActivityID = _1.ReadInt32();
+				ActivityID = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (Levelds_ == CommonFields.DefaultInts)
 				{
 					Levelds_ = CommonFields.TempInts;
-					Levelds_.AddEntriesFrom(_1, _repeated_Levelds_codec);
+					Levelds_.AddEntriesFrom(p1, _repeated_Levelds_codec);
 					if (Levelds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1227,24 +1227,24 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 				}
 				else
 				{
-					Levelds_.AddEntriesFrom(_1, _repeated_Levelds_codec);
+					Levelds_.AddEntriesFrom(p1, _repeated_Levelds_codec);
 				}
 				break;
 			case 56u:
-				FaBaoSetup = _1.ReadInt32();
+				FaBaoSetup = p1.ReadInt32();
 				break;
 			case 64u:
-				SPItemID = _1.ReadInt32();
+				SPItemID = p1.ReadInt32();
 				break;
 			case 72u:
-				SPCharSetup = _1.ReadInt32();
+				SPCharSetup = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
 				if (TreasureIds_ == CommonFields.DefaultInts)
 				{
 					TreasureIds_ = CommonFields.TempInts;
-					TreasureIds_.AddEntriesFrom(_1, _repeated_TreasureIds_codec);
+					TreasureIds_.AddEntriesFrom(p1, _repeated_TreasureIds_codec);
 					if (TreasureIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1256,32 +1256,32 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 				}
 				else
 				{
-					TreasureIds_.AddEntriesFrom(_1, _repeated_TreasureIds_codec);
+					TreasureIds_.AddEntriesFrom(p1, _repeated_TreasureIds_codec);
 				}
 				break;
 			case 88u:
-				BossCreditGroupId = _1.ReadInt32();
+				BossCreditGroupId = p1.ReadInt32();
 				break;
 			case 96u:
-				SeaonRankRewardGroupID = _1.ReadInt32();
+				SeaonRankRewardGroupID = p1.ReadInt32();
 				break;
 			case 104u:
-				BossBattleRankType_ = (RankingListType)_1.ReadEnum();
+				BossBattleRankType_ = (RankingListType)p1.ReadEnum();
 				break;
 			case 112u:
-				ESType_ = (EquipSeparatorType)_1.ReadEnum();
+				ESType_ = (EquipSeparatorType)p1.ReadEnum();
 				break;
 			case 122u:
-				TianDiJourneyIcon1 = string.Intern(_1.ReadString());
+				TianDiJourneyIcon1 = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				TianDiJourneyIcon2 = string.Intern(_1.ReadString());
+				TianDiJourneyIcon2 = string.Intern(p1.ReadString());
 				break;
 			case 138u:
 				if (CloudUnlockInfoList_ == CommonFields.DefaultGDTCloudUnlockInfos)
 				{
 					CloudUnlockInfoList_ = CommonFields.TempGDTCloudUnlockInfos;
-					CloudUnlockInfoList_.AddEntriesFrom(_1, _repeated_CloudUnlockInfoList_codec);
+					CloudUnlockInfoList_.AddEntriesFrom(p1, _repeated_CloudUnlockInfoList_codec);
 					if (CloudUnlockInfoList_.Count != 0)
 					{
 						CommonFields.TempGDTCloudUnlockInfos = new RepeatedField<GDTCloudUnlockInfo>();
@@ -1293,35 +1293,35 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 				}
 				else
 				{
-					CloudUnlockInfoList_.AddEntriesFrom(_1, _repeated_CloudUnlockInfoList_codec);
+					CloudUnlockInfoList_.AddEntriesFrom(p1, _repeated_CloudUnlockInfoList_codec);
 				}
 				break;
 			case 146u:
-				MapResPath = string.Intern(_1.ReadString());
+				MapResPath = string.Intern(p1.ReadString());
 				break;
 			case 154u:
-				BossMapResPath = string.Intern(_1.ReadString());
+				BossMapResPath = string.Intern(p1.ReadString());
 				break;
 			case 160u:
-				Type = _1.ReadInt32();
+				Type = p1.ReadInt32();
 				break;
 			case 168u:
-				MapFxGroupId = _1.ReadInt32();
+				MapFxGroupId = p1.ReadInt32();
 				break;
 			case 176u:
-				BossChallengeFxGroupId = _1.ReadInt32();
+				BossChallengeFxGroupId = p1.ReadInt32();
 				break;
 			case 184u:
-				Scene3DItemGroupId = _1.ReadInt32();
+				Scene3DItemGroupId = p1.ReadInt32();
 				break;
 			case 192u:
-				DialogBeforeId = _1.ReadInt32();
+				DialogBeforeId = p1.ReadInt32();
 				break;
 			case 202u:
 				if (LeaderBtnUnlockCond_ == CommonFields.DefaultConditionInfos)
 				{
 					LeaderBtnUnlockCond_ = CommonFields.TempConditionInfos;
-					LeaderBtnUnlockCond_.AddEntriesFrom(_1, _repeated_LeaderBtnUnlockCond_codec);
+					LeaderBtnUnlockCond_.AddEntriesFrom(p1, _repeated_LeaderBtnUnlockCond_codec);
 					if (LeaderBtnUnlockCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1333,7 +1333,7 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 				}
 				else
 				{
-					LeaderBtnUnlockCond_.AddEntriesFrom(_1, _repeated_LeaderBtnUnlockCond_codec);
+					LeaderBtnUnlockCond_.AddEntriesFrom(p1, _repeated_LeaderBtnUnlockCond_codec);
 				}
 				break;
 			case 208u:
@@ -1341,7 +1341,7 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 				if (LeaderIds_ == CommonFields.DefaultInts)
 				{
 					LeaderIds_ = CommonFields.TempInts;
-					LeaderIds_.AddEntriesFrom(_1, _repeated_LeaderIds_codec);
+					LeaderIds_.AddEntriesFrom(p1, _repeated_LeaderIds_codec);
 					if (LeaderIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1353,14 +1353,14 @@ public sealed class ConfigDataGDTribulationEntryInfo : IMessage<ConfigDataGDTrib
 				}
 				else
 				{
-					LeaderIds_.AddEntriesFrom(_1, _repeated_LeaderIds_codec);
+					LeaderIds_.AddEntriesFrom(p1, _repeated_LeaderIds_codec);
 				}
 				break;
 			case 216u:
-				DefaultLeaderId = _1.ReadInt32();
+				DefaultLeaderId = p1.ReadInt32();
 				break;
 			case 226u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

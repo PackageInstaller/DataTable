@@ -114,7 +114,7 @@ public class LoginUIController : UIControllerBase
 
 	public UIProcess CreateUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_root, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_root, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -152,7 +152,7 @@ public class LoginUIController : UIControllerBase
 		SetButtonClickListener("m_ageTipsOpenButton", AgeTipDescOpenButtonClick);
 		SetButtonClickListener("m_ageTipsCloseButton", AgeTipDescCloseButtonClick);
 		m_versionText.text = CommonUtility.GetVersionData();
-		m_serverState.SetActiveSafely(_1: false);
+		m_serverState.SetActiveSafely(p2: false);
 		UpdateQrButton();
 		if (m_goVideo != null)
 		{
@@ -171,64 +171,64 @@ public class LoginUIController : UIControllerBase
 		return m_passwordtInputField.text;
 	}
 
-	public void SetServerInfo(LoginUIServerInfo.ServerInfo _1, bool _1, string _1)
+	public void SetServerInfo(LoginUIServerInfo.ServerInfo p1, bool p2, string p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(-20);
 			return;
 		}
-		m_currentSelectedServerId = _1;
+		m_currentSelectedServerId = p1;
 		m_serverName.text = m_currentSelectedServerId.m_serverName;
-		if (_1.GetState() == LoginUIServerInfo.ServerInfo.State.Hot)
+		if (p1.GetState() == LoginUIServerInfo.ServerInfo.State.Hot)
 		{
-			m_serverState.SetActiveSafely(_1: true);
+			m_serverState.SetActiveSafely(p2: true);
 			m_serverState.SetToUIStateExtra("Hot");
 		}
-		else if (_1.GetState() == LoginUIServerInfo.ServerInfo.State.Crowded)
+		else if (p1.GetState() == LoginUIServerInfo.ServerInfo.State.Crowded)
 		{
-			m_serverState.SetActiveSafely(_1: true);
+			m_serverState.SetActiveSafely(p2: true);
 			m_serverState.SetToUIStateExtra("Crowd");
 		}
-		else if (_1.GetState() == LoginUIServerInfo.ServerInfo.State.Normal)
+		else if (p1.GetState() == LoginUIServerInfo.ServerInfo.State.Normal)
 		{
-			m_serverState.SetActiveSafely(_1: true);
+			m_serverState.SetActiveSafely(p2: true);
 			m_serverState.SetToUIStateExtra("Fluency");
 		}
-		else if (_1.GetState() == LoginUIServerInfo.ServerInfo.State.Maintain)
+		else if (p1.GetState() == LoginUIServerInfo.ServerInfo.State.Maintain)
 		{
-			m_serverState.SetActiveSafely(_1: true);
+			m_serverState.SetActiveSafely(p2: true);
 			m_serverState.SetToUIStateExtra("Safeguard");
 		}
 		else
 		{
-			m_serverState.SetActiveSafely(_1: false);
+			m_serverState.SetActiveSafely(p2: false);
 		}
-		if (!_1)
+		if (!p2)
 		{
-			m_serverOpenObj.SetActiveSafely(_1: true);
-			m_serverOpenText.text = _1;
+			m_serverOpenObj.SetActiveSafely(p2: true);
+			m_serverOpenText.text = p3;
 		}
 		else
 		{
-			m_serverOpenObj.SetActiveSafely(_1: false);
+			m_serverOpenObj.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void ShowAgreementToggle(bool _1)
+	public void ShowAgreementToggle(bool p1)
 	{
-		m_agreeImage.gameObject.SetActiveSafely(_1);
+		m_agreeImage.gameObject.SetActiveSafely(p1);
 	}
 
 	public void UpdateQrButton()
 	{
 		if (Singleton<SDKProxy>.Instance.IsOfficalSDK() && (Application.platform == RuntimePlatform.Android || Application.platform == RuntimePlatform.IPhonePlayer || Application.platform.ToString().Contains("OpenHarmony")))
 		{
-			m_qRButton.SetActiveSafely(_1: true);
+			m_qRButton.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_qRButton.SetActiveSafely(_1: false);
+			m_qRButton.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -237,7 +237,7 @@ public class LoginUIController : UIControllerBase
 		Application.OpenURL("https://beian.miit.gov.cn");
 	}
 
-	private void LoginButtonClick(UIControllerBase _1)
+	private void LoginButtonClick(UIControllerBase p1)
 	{
 		if (!string.IsNullOrEmpty(m_userNameInputField.text))
 		{
@@ -249,7 +249,7 @@ public class LoginUIController : UIControllerBase
 		}
 	}
 
-	public void SwitchUserButtonClick(UIControllerBase _1)
+	public void SwitchUserButtonClick(UIControllerBase p1)
 	{
 		if (EventOnSwitchUserButtonClick != null)
 		{
@@ -257,7 +257,7 @@ public class LoginUIController : UIControllerBase
 		}
 	}
 
-	private void ServerListOpenButtonClick(UIControllerBase _1)
+	private void ServerListOpenButtonClick(UIControllerBase p1)
 	{
 		if (EventOnServerListOpenButtonClick != null)
 		{
@@ -265,7 +265,7 @@ public class LoginUIController : UIControllerBase
 		}
 	}
 
-	private void AnnouncementOpenButtonClick(UIControllerBase _1)
+	private void AnnouncementOpenButtonClick(UIControllerBase p1)
 	{
 		if (EventOnAnnouncementOpenButtonClick != null)
 		{
@@ -273,7 +273,7 @@ public class LoginUIController : UIControllerBase
 		}
 	}
 
-	public void OnFinishShow(bool _1)
+	public void OnFinishShow(bool p1)
 	{
 		if (EventOnFinishShowUI != null)
 		{
@@ -281,14 +281,14 @@ public class LoginUIController : UIControllerBase
 		}
 	}
 
-	private void LogButtonClick(UIControllerBase _1)
+	private void LogButtonClick(UIControllerBase p1)
 	{
 		PlayerSettingUITask.StartTask();
 	}
 
-	private void ClearButtonClick(UIControllerBase _1)
+	private void ClearButtonClick(UIControllerBase p1)
 	{
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MsgBox_LoginClearData), () =>
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_MsgBox_LoginClearData), () =>
 		{
 			Debug.Log("[Login] ClearButtonClick DelAllLocal");
 			BattleLocalManager.Instance.DelAllLocal();
@@ -306,12 +306,12 @@ public class LoginUIController : UIControllerBase
 		}, null);
 	}
 
-	private void QRButtonClick(UIControllerBase _1)
+	private void QRButtonClick(UIControllerBase p1)
 	{
 		Singleton<SDKProxy>.Instance.StartQRLogin();
 	}
 
-	private void AgreeToggleButtonClick(UIControllerBase _1)
+	private void AgreeToggleButtonClick(UIControllerBase p1)
 	{
 		if (EventOnToggleAgreement != null)
 		{
@@ -319,34 +319,34 @@ public class LoginUIController : UIControllerBase
 		}
 	}
 
-	private void AgreeOpenButtonClick(UIControllerBase _1)
+	private void AgreeOpenButtonClick(UIControllerBase p1)
 	{
 		Singleton<SDKProxy>.Instance.AgreementShow();
 	}
 
-	private void PrivacyOpenButtonClick(UIControllerBase _1)
+	private void PrivacyOpenButtonClick(UIControllerBase p1)
 	{
 		Singleton<SDKProxy>.Instance.PrivacyShow();
 	}
 
-	private void AgeTipDescOpenButtonClick(UIControllerBase _1)
+	private void AgeTipDescOpenButtonClick(UIControllerBase p1)
 	{
 		mbDescOpen = true;
-		m_descUIGo.SetActiveSafely(_1: true);
+		m_descUIGo.SetActiveSafely(p2: true);
 		if (m_descUIGo != null)
 		{
 			m_descUIGo.SetToUIStateExtra("Show");
 		}
 	}
 
-	private void AgeTipDescCloseButtonClick(UIControllerBase _1)
+	private void AgeTipDescCloseButtonClick(UIControllerBase p1)
 	{
 		mbDescOpen = false;
 		if (m_descUIGo != null)
 		{
-			m_descUIGo.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_descUIGo.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 			{
-				m_descUIGo.SetActiveSafely(_1: false);
+				m_descUIGo.SetActiveSafely(p2: false);
 			});
 		}
 	}

@@ -29,13 +29,13 @@ public class OPATPanelXiYouCollectionUIController : OPATPanelBaseUIController
 		m_gotoBtn = transform.Find("BottomGroup/GotoButton").GetComponent<ButtonEx>();
 		m_gotoBtn.onClick.AddListener(OnGotoBtnClick);
 		m_itemPools.Setup(m_itemProto.gameObject, m_itemRoot.gameObject);
-		m_itemProto.SetActiveSafely(_1: false);
+		m_itemProto.SetActiveSafely(p2: false);
 	}
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
+		base.UpdateInfo(p1);
+		RepeatedField<ActivityParam> operationalActivityParms = p1._0024Fke().OperationalActivityParms;
 		m_itemPools.Deactive();
 		foreach (ActivityParam item in operationalActivityParms)
 		{
@@ -44,7 +44,7 @@ public class OPATPanelXiYouCollectionUIController : OPATPanelBaseUIController
 				m_itemPools.Allocate().FillInfo(item.P1, item.P2);
 			}
 		}
-		m_activityTime.SetTextSafely(OperateActivityUIUtil.GetTimeStr(_1));
+		m_activityTime.SetTextSafely(OperateActivityUIUtil.GetTimeStr(p1));
 	}
 
 	private void OnGotoBtnClick()

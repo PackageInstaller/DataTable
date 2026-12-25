@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface IGuildEventPipeBase
 {
-	void _0024rbC(GameEvent _1);
+	void _0024mcC(GameEvent p1);
 }

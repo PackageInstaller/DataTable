@@ -19,11 +19,11 @@ public class CampDialogNetTask : NetWorkTaskBase
 
 	public List<BagItem> m_rewardItems;
 
-	public CampDialogNetTask(int _1, int _1, int _1 = -1)
+	public CampDialogNetTask(int p1, int p2, int p3 = -1)
 	{
-		m_operationInCampId = _1;
-		m_charId = _1;
-		m_selectIndex = _1;
+		m_operationInCampId = p1;
+		m_charId = p2;
+		m_selectIndex = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -41,13 +41,13 @@ public class CampDialogNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnCampsiteDialog(int _1, int _1, int _1, int _1, int _1, List<BagItem> _1)
+	protected void OnCampsiteDialog(int p1, int p2, int p3, int p4, int p5, List<BagItem> p6)
 	{
-		Result = _1;
-		m_operationInCampId = _1;
-		m_selectIndex = _1;
-		m_charId = _1;
-		m_rewardItems = _1;
+		Result = p1;
+		m_operationInCampId = p4;
+		m_selectIndex = p5;
+		m_charId = p3;
+		m_rewardItems = p6;
 		OnTransactionComplete();
 	}
 

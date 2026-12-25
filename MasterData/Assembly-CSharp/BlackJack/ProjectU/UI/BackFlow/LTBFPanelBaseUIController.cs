@@ -13,14 +13,14 @@ public class LTBFPanelBaseUIController : UIControllerBase
 
 	public ConfigDataBackFlowActivity BackFlowInfo => m_backFlowInfo;
 
-	public virtual void UpdatePanel(ConfigDataBackFlowActivity _1, bool _1)
+	public virtual void UpdatePanel(ConfigDataBackFlowActivity p1, bool p2)
 	{
-		m_backFlowInfo = _1;
-		OperateBackFlowUtil.SetRedPoint(_1);
+		m_backFlowInfo = p1;
+		OperateBackFlowUtil.SetRedPoint(p1);
 	}
 
-	public virtual void SetBackFlowType(BackFlowType _1)
+	public virtual void SetBackFlowType(BackFlowType p1)
 	{
-		m_backFlowType = _1;
+		m_backFlowType = p1;
 	}
 }

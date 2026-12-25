@@ -33,86 +33,86 @@ public class DramaOnHit : DramaBase
 
 	public bool isOther => (m_dramaOnHitType & DramaOnHitType.Other) != 0;
 
-	public override bool TryGet(string _1, ref bool _1)
+	public override bool TryGet(string p1, ref bool p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "DisableAnim":
-			_1 = m_disableAnim;
+			p2 = m_disableAnim;
 			return true;
 		case "DisableDamage":
-			_1 = m_disableDamage;
+			p2 = m_disableDamage;
 			return true;
 		case "DisableEffect":
-			_1 = m_disableEffect;
+			p2 = m_disableEffect;
 			return true;
 		case "DisableDamageZero":
-			_1 = m_disableDamageZero;
+			p2 = m_disableDamageZero;
 			return true;
 		case "DisableDamageZeroFriend":
-			_1 = m_disableDamageZeroFriend;
+			p2 = m_disableDamageZeroFriend;
 			return true;
 		case "DisableAllPerformance":
-			_1 = m_disableAllPerformance;
+			p2 = m_disableAllPerformance;
 			return true;
 		default:
-			return base.TryGet(_1, ref _1);
+			return base.TryGet(p1, ref p2);
 		}
 	}
 
-	public override bool TryGet(string _1, ref int _1)
+	public override bool TryGet(string p1, ref int p2)
 	{
-		if (_1 != null && _1 == "OnHitType")
+		if (p1 != null && p1 == "OnHitType")
 		{
-			_1 = (int)m_dramaOnHitType;
+			p2 = (int)m_dramaOnHitType;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public bool TryGet(string _1, ref DramaOnHitType _1)
+	public bool TryGet(string p1, ref DramaOnHitType p2)
 	{
-		if (_1 != null && _1 == "OnHitType")
+		if (p1 != null && p1 == "OnHitType")
 		{
-			_1 = m_dramaOnHitType;
+			p2 = m_dramaOnHitType;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override void Set(string _1, bool _1)
+	public override void Set(string p1, bool p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "DisableAnim":
-			m_disableAnim = _1;
+			m_disableAnim = p2;
 			break;
 		case "DisableDamage":
-			m_disableDamage = _1;
+			m_disableDamage = p2;
 			break;
 		case "DisableEffect":
-			m_disableEffect = _1;
+			m_disableEffect = p2;
 			break;
 		case "DisableDamageZero":
-			m_disableDamageZero = _1;
+			m_disableDamageZero = p2;
 			break;
 		case "DisableDamageZeroFriend":
-			m_disableDamageZeroFriend = _1;
+			m_disableDamageZeroFriend = p2;
 			break;
 		case "DisableAllPerformance":
-			m_disableAllPerformance = _1;
+			m_disableAllPerformance = p2;
 			break;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
-	public override void Set(string _1, int _1)
+	public override void Set(string p1, int p2)
 	{
-		if (_1 != null && _1 == "OnHitType")
+		if (p1 != null && p1 == "OnHitType")
 		{
-			m_dramaOnHitType = (DramaOnHitType)_1;
+			m_dramaOnHitType = (DramaOnHitType)p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -127,16 +127,16 @@ public class DramaOnHit : DramaBase
 	{
 		if (m_onHitInstances != null)
 		{
-			m_onHitInstances.ForEach((OnHitBaseHandler onHitBaseHandler) =>
+			m_onHitInstances.ForEach((OnHitBaseHandler p1) =>
 			{
-				onHitBaseHandler.OnStart();
+				p1.OnStart();
 			});
 		}
 		InvokeStartEvent();
 		base.OnStart();
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		bool flag = true;
 		if (m_onHitInstances != null && m_onHitInstances.Count > 0)
@@ -162,10 +162,10 @@ public class DramaOnHit : DramaBase
 		base.OnEnd();
 	}
 
-	public OnHitBaseHandler CreateInstance(DramaOnHitType _1)
+	public OnHitBaseHandler CreateInstance(DramaOnHitType p1)
 	{
 		OnHitBaseHandler onHitBaseHandler = null;
-		switch (_1)
+		switch (p1)
 		{
 		case DramaOnHitType.NormalDamage:
 			onHitBaseHandler = new OnHitDamageHandler(this);
@@ -187,9 +187,9 @@ public class DramaOnHit : DramaBase
 		return onHitBaseHandler;
 	}
 
-	public void SetStartCallBack(Action _1)
+	public void SetStartCallBack(Action p1)
 	{
-		m_eventOnStart = (Action)Delegate.Combine(m_eventOnStart, _1);
+		m_eventOnStart = (Action)Delegate.Combine(m_eventOnStart, p1);
 	}
 
 	public void InvokeStartEvent()
@@ -202,8 +202,8 @@ public class DramaOnHit : DramaBase
 		}
 	}
 
-	public void SetFinishCallBack(Action _1)
+	public void SetFinishCallBack(Action p1)
 	{
-		m_eventOnFinish = (Action)Delegate.Combine(m_eventOnFinish, _1);
+		m_eventOnFinish = (Action)Delegate.Combine(m_eventOnFinish, p1);
 	}
 }

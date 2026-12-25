@@ -16,21 +16,21 @@ public class BannerExplainPanelCtrl : UIControllerBase
 	[AutoBind("./Desc", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_desc;
 
-	public void ShowDesc(string _1, string _1)
+	public void ShowDesc(string p1, string p2)
 	{
 		m_panelState.SetToUIStateExtra("Show");
-		m_nameText.text = _1;
-		m_desc.text = _1;
+		m_nameText.text = p1;
+		m_desc.text = p2;
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
 		PointDescComponent pointDescComponent = GameObjectUtility.AddControllerToGameObject<PointDescComponent>(gameObject);
-		pointDescComponent.SetGameObject(gameObject, _1: true, null, m_panelState.gameObject);
+		pointDescComponent.SetGameObject(gameObject, p2: true, null, m_panelState.gameObject);
 		pointDescComponent.EventOnClose += () =>
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		};
 	}
 }

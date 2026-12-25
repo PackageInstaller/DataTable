@@ -17,25 +17,25 @@ public class TypeMetaInfoAttribute : Attribute
 
 	public ERefType RefType => _0024eb;
 
-	public TypeMetaInfoAttribute(string _1, string _1)
+	public TypeMetaInfoAttribute(string p1, string p2)
 	{
-		_0024db = _1;
-		_0024Db = _1;
+		_0024db = p1;
+		_0024Db = p2;
 	}
 
-	public TypeMetaInfoAttribute(string _1, string _1, ERefType _1)
+	public TypeMetaInfoAttribute(string p1, string p2, ERefType p3)
 	{
-		_0024db = _1;
-		_0024Db = _1;
-		_0024eb = _1;
+		_0024db = p1;
+		_0024Db = p2;
+		_0024eb = p3;
 	}
 
 	public TypeMetaInfoAttribute()
 	{
 	}
 
-	public TypeMetaInfoAttribute(ERefType _1)
+	public TypeMetaInfoAttribute(ERefType p1)
 	{
-		_0024eb = _1;
+		_0024eb = p1;
 	}
 }

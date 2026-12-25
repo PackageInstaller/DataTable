@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HotSpringGameResultUITask(string _1) : UITask("HotSpringGameResultUITask")
+public class HotSpringGameResultUITask(string p1) : UITask("HotSpringGameResultUITask")
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -50,13 +50,13 @@ public class HotSpringGameResultUITask(string _1) : UITask("HotSpringGameResultU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HotSpringGameResultUITask StartUITask(int _1, HotSpringGameStatisticInfo _1, UIIntent _1 = null, Action _1 = null, Action<bool> _1 = null, Action _1 = null)
+	public static HotSpringGameResultUITask StartUITask(int p1, HotSpringGameStatisticInfo p2, UIIntent p3 = null, Action p4 = null, Action<bool> p5 = null, Action p6 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "HotSpringGameResultUITask");
-		uIIntentReturnable.SetParam("HotSpringGameStatisticInfo", _1);
-		uIIntentReturnable.SetParam("LevelID", _1);
-		uIIntentReturnable.SetParam("ParamKey4OnClose", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1, _1) is HotSpringGameResultUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, "HotSpringGameResultUITask");
+		uIIntentReturnable.SetParam("HotSpringGameStatisticInfo", p2);
+		uIIntentReturnable.SetParam("LevelID", p1);
+		uIIntentReturnable.SetParam("ParamKey4OnClose", p6);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4, p5) is HotSpringGameResultUITask result))
 		{
 			Debug.LogError("start HotSpringGameResultUITask failure");
 			return null;
@@ -64,10 +64,10 @@ public class HotSpringGameResultUITask(string _1) : UITask("HotSpringGameResultU
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -76,11 +76,11 @@ public class HotSpringGameResultUITask(string _1) : UITask("HotSpringGameResultU
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -113,7 +113,7 @@ public class HotSpringGameResultUITask(string _1) : UITask("HotSpringGameResultU
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainUICtrl.CreateUIProcess(), _1: true, delegate
+			PlayUIProcess(m_mainUICtrl.CreateUIProcess(), p2: true, (UIProcess p1, bool p2) =>
 			{
 				m_mainUICtrl.PlayHeroItemFirstShowAnim();
 			});
@@ -121,9 +121,9 @@ public class HotSpringGameResultUITask(string _1) : UITask("HotSpringGameResultU
 		m_mainUICtrl.UpdateView(m_levelID, m_statisticInfo);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_levelID = uIIntentCustom.GetStructParam<int>("LevelID");
 			m_statisticInfo = uIIntentCustom.GetClassParam<HotSpringGameStatisticInfo>("HotSpringGameStatisticInfo");
@@ -149,9 +149,9 @@ public class HotSpringGameResultUITask(string _1) : UITask("HotSpringGameResultU
 		}
 	}
 
-	private void OnCloseBtnClicked(UIControllerBase _1)
+	private void OnCloseBtnClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			if (m_onClose != null)

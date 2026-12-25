@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class BotGameBetRuleUITask(string _1) : UITask(typeof(BotGameBetRuleUITask).Name)
+public sealed class BotGameBetRuleUITask(string p1) : UITask(typeof(BotGameBetRuleUITask).Name)
 {
 	private BotGameBetRuleUIController m_betRuleCtrl;
 
@@ -36,13 +36,13 @@ public sealed class BotGameBetRuleUITask(string _1) : UITask(typeof(BotGameBetRu
 
 	public static BotGameBetRuleUITask StartUITask()
 	{
-		UIIntent uIIntent = new UIIntent("BotGameBetRuleUITask");
-		return UIManager.Instance.StartUITask(uIIntent) as BotGameBetRuleUITask;
+		UIIntent p = new UIIntent("BotGameBetRuleUITask");
+		return UIManager.Instance.StartUITask(p) as BotGameBetRuleUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -55,9 +55,9 @@ public sealed class BotGameBetRuleUITask(string _1) : UITask(typeof(BotGameBetRu
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()

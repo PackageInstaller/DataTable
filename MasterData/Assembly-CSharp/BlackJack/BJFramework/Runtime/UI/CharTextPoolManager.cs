@@ -17,11 +17,11 @@ public class CharTextPoolManager
 		return m_charPool.Request();
 	}
 
-	public static void Recycle(Text _1)
+	public static void Recycle(Text p1)
 	{
 		SetRootTrans();
-		_1.transform.SetParent(m_charPoolRootTrans, worldPositionStays: true);
-		m_charPool.Recycle(_1.gameObject);
+		p1.transform.SetParent(m_charPoolRootTrans, worldPositionStays: true);
+		m_charPool.Recycle(p1.gameObject);
 	}
 
 	private static void SetRootTrans()

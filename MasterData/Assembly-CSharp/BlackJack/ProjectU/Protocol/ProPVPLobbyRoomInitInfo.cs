@@ -131,17 +131,17 @@ public sealed class ProPVPLobbyRoomInitInfo : IMessage<ProPVPLobbyRoomInitInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ProPVPLobbyRoomInitInfo(ProPVPLobbyRoomInitInfo _1)
+	public ProPVPLobbyRoomInitInfo(ProPVPLobbyRoomInitInfo p1)
 		: this()
 	{
-		GameInitParams_ = _1.GameInitParams_.Clone();
-		IgnoreCharIds_ = _1.IgnoreCharIds_.Clone();
-		RoomName_ = _1.RoomName_;
-		RoomType_ = _1.RoomType_;
-		RoomPwd_ = _1.RoomPwd_;
-		DanAtLeast_ = _1.DanAtLeast_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GameInitParams_ = p1.GameInitParams_.Clone();
+		IgnoreCharIds_ = p1.IgnoreCharIds_.Clone();
+		RoomName_ = p1.RoomName_;
+		RoomType_ = p1.RoomType_;
+		RoomPwd_ = p1.RoomPwd_;
+		DanAtLeast_ = p1.DanAtLeast_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,51 +151,51 @@ public sealed class ProPVPLobbyRoomInitInfo : IMessage<ProPVPLobbyRoomInitInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPVPLobbyRoomInitInfo);
+		return Equals(p1 as ProPVPLobbyRoomInitInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPVPLobbyRoomInitInfo _1)
+	public bool Equals(ProPVPLobbyRoomInitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!GameInitParams.Equals(_1.GameInitParams))
+		if (!GameInitParams.Equals(p1.GameInitParams))
 		{
 			return false;
 		}
-		if (!IgnoreCharIds_.Equals(_1.IgnoreCharIds_))
+		if (!IgnoreCharIds_.Equals(p1.IgnoreCharIds_))
 		{
 			return false;
 		}
-		if (RoomName != _1.RoomName)
+		if (RoomName != p1.RoomName)
 		{
 			return false;
 		}
-		if (RoomType != _1.RoomType)
+		if (RoomType != p1.RoomType)
 		{
 			return false;
 		}
-		if (RoomPwd != _1.RoomPwd)
+		if (RoomPwd != p1.RoomPwd)
 		{
 			return false;
 		}
-		if (DanAtLeast != _1.DanAtLeast)
+		if (DanAtLeast != p1.DanAtLeast)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,38 +238,38 @@ public sealed class ProPVPLobbyRoomInitInfo : IMessage<ProPVPLobbyRoomInitInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		GameInitParams_.WriteTo(_1, _map_GameInitParams_codec);
-		IgnoreCharIds_.WriteTo(_1, _repeated_IgnoreCharIds_codec);
+		GameInitParams_.WriteTo(p1, _map_GameInitParams_codec);
+		IgnoreCharIds_.WriteTo(p1, _repeated_IgnoreCharIds_codec);
 		if (RoomName.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(RoomName);
+			p1.WriteRawTag(26);
+			p1.WriteString(RoomName);
 		}
 		if (RoomType != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RoomType);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RoomType);
 		}
 		if (RoomPwd.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(RoomPwd);
+			p1.WriteRawTag(42);
+			p1.WriteString(RoomPwd);
 		}
 		if (DanAtLeast != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DanAtLeast);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DanAtLeast);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,68 +307,68 @@ public sealed class ProPVPLobbyRoomInitInfo : IMessage<ProPVPLobbyRoomInitInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPVPLobbyRoomInitInfo _1)
+	public void MergeFrom(ProPVPLobbyRoomInitInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			GameInitParams_.Add(_1.GameInitParams_);
-			IgnoreCharIds_.Add(_1.IgnoreCharIds_);
-			if (_1.RoomName.Length != 0)
+			GameInitParams_.Add(p1.GameInitParams_);
+			IgnoreCharIds_.Add(p1.IgnoreCharIds_);
+			if (p1.RoomName.Length != 0)
 			{
-				RoomName = _1.RoomName;
+				RoomName = p1.RoomName;
 			}
-			if (_1.RoomType != 0)
+			if (p1.RoomType != 0)
 			{
-				RoomType = _1.RoomType;
+				RoomType = p1.RoomType;
 			}
-			if (_1.RoomPwd.Length != 0)
+			if (p1.RoomPwd.Length != 0)
 			{
-				RoomPwd = _1.RoomPwd;
+				RoomPwd = p1.RoomPwd;
 			}
-			if (_1.DanAtLeast != 0)
+			if (p1.DanAtLeast != 0)
 			{
-				DanAtLeast = _1.DanAtLeast;
+				DanAtLeast = p1.DanAtLeast;
 			}
-			if (_1.BattleSceneId != 0)
+			if (p1.BattleSceneId != 0)
 			{
-				BattleSceneId = _1.BattleSceneId;
+				BattleSceneId = p1.BattleSceneId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				GameInitParams_.AddEntriesFrom(_1, _map_GameInitParams_codec);
+				GameInitParams_.AddEntriesFrom(p1, _map_GameInitParams_codec);
 				break;
 			case 16u:
 			case 18u:
-				IgnoreCharIds_.AddEntriesFrom(_1, _repeated_IgnoreCharIds_codec);
+				IgnoreCharIds_.AddEntriesFrom(p1, _repeated_IgnoreCharIds_codec);
 				break;
 			case 26u:
-				RoomName = _1.ReadString();
+				RoomName = p1.ReadString();
 				break;
 			case 32u:
-				RoomType = _1.ReadInt32();
+				RoomType = p1.ReadInt32();
 				break;
 			case 42u:
-				RoomPwd = _1.ReadString();
+				RoomPwd = p1.ReadString();
 				break;
 			case 48u:
-				DanAtLeast = _1.ReadInt32();
+				DanAtLeast = p1.ReadInt32();
 				break;
 			case 56u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			}
 		}

@@ -33,10 +33,10 @@ public sealed class TearlessGateLevelStoreRefreshNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendTearlessGateLevelStoreRefreshReq();
 	}
 
-	private void OnTearlessGateLevelStoreRefreshNtf(int _1, List<TearlessGateStoreItem> _1)
+	private void OnTearlessGateLevelStoreRefreshNtf(int p1, List<TearlessGateStoreItem> p2)
 	{
-		Result = _1;
-		m_returnItems = _1;
+		Result = p1;
+		m_returnItems = p2;
 		OnTransactionComplete();
 	}
 }

@@ -227,37 +227,37 @@ public class StarCrystalUIController : UIControllerBase
 
 	public bool chooseBatch => m_chooseBatch;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1, int _1)
+	public void UpdateView(int p1, int p2)
 	{
-		m_charId = _1;
+		m_charId = p1;
 		m_PropItems.ClearItem();
-		ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = (mCfg = ConfigDataLoader.Instance.GetConfigDataDivineWeaponEnhanceUnitInfo(_1));
+		ConfigDataDivineWeaponEnhanceUnitInfo configDataDivineWeaponEnhanceUnitInfo = (mCfg = ConfigDataLoader.Instance.GetConfigDataDivineWeaponEnhanceUnitInfo(p2));
 		if (configDataDivineWeaponEnhanceUnitInfo == null)
 		{
 			return;
 		}
-		ConfigDataDivineWeaponEnhanceUnitLevelInfo unitLevelConf = ArtifactUtils.GetUnitLevelConf(_1, _1);
+		ConfigDataDivineWeaponEnhanceUnitLevelInfo unitLevelConf = ArtifactUtils.GetUnitLevelConf(p1, p2);
 		if (unitLevelConf != null)
 		{
 			m_imgSlot.SetSpriteSafely(AssetUtility.GetSprite(unitLevelConf.OutIcon));
 		}
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(_1);
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024snD(p1);
 		if (staticActor == null)
 		{
 			return;
 		}
-		int num = staticActor._0024eOC(_1);
-		m_fSparkValue = staticActor._0024Xmd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType);
+		int num = staticActor._0024CPC(p2);
+		m_fSparkValue = staticActor._0024Znd((int)configDataDivineWeaponEnhanceUnitInfo.SlotType);
 		m_progressBar.fillAmount = m_fSparkValue / 100f;
 		m_textProgress.text = $"{m_fSparkValue}%";
-		m_progressBarNext.SetActiveSafely(_1: false);
-		m_textProgressNext.SetActiveSafely(_1: false);
+		m_progressBarNext.SetActiveSafely(p2: false);
+		m_textProgressNext.SetActiveSafely(p2: false);
 		if (num == 0)
 		{
 			m_itemInfoGroup.SetToUIStateExtra("Empty");
@@ -273,7 +273,7 @@ public class StarCrystalUIController : UIControllerBase
 			m_iconImage.SetSpriteSafely(AssetUtility.GetSprite(configDataStarCrystalInfo.Icon));
 			m_iconImageBk.SetSpriteSafely(AssetUtility.GetSprite(configDataStarCrystalInfo.RarityBg));
 			m_levelValueText.SetTextSafely(configDataStarCrystalInfo.Level.ToString());
-			m_txtName.SetTextSafely(ConfigDataUtils._0024MGb(configDataStarCrystalInfo.NameStrKey));
+			m_txtName.SetTextSafely(ConfigDataUtils._0024Shb(configDataStarCrystalInfo.NameStrKey));
 			UIUtility.SetRareImg(m_qualityImage, configDataStarCrystalInfo.Rarity);
 			for (int i = 0; i < configDataStarCrystalInfo.PropertiesList.Count; i++)
 			{
@@ -304,7 +304,7 @@ public class StarCrystalUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		InitLoopScrollViewRect();
-		m_loopScrollView.onValueChanged.AddListener(delegate
+		m_loopScrollView.onValueChanged.AddListener((Vector2 p1) =>
 		{
 		});
 		m_PropItems.Create(m_propertyGroup, m_propertyGroup.transform, m_propertyItem, 3);
@@ -328,21 +328,21 @@ public class StarCrystalUIController : UIControllerBase
 		StarCrystalGetUITask.StartUITask(BelongTask.CurrentIntent, mCfg.SlotType);
 	}
 
-	public void UpdateBagList(StarCrystalSlotType _1)
+	public void UpdateBagList(StarCrystalSlotType p1)
 	{
-		List<int> _2 = BoxItemIds();
-		StarCrystalUtils.GetAllStarCrystalItems(ref m_bagCache, ref _2, _1);
+		List<int> p2 = BoxItemIds();
+		StarCrystalUtils.GetAllStarCrystalItems(ref m_bagCache, ref p2, p1);
 		InsertExclusiveMaterials(m_bagCache);
 		if (m_curbagItem != null)
 		{
 			m_curbagItem = m_bagCache.Find((BagItem bagItem2) => bagItem2.m_itemId == m_curbagItem.m_itemId);
 		}
-		if (m_bagCache.Count > 0 && m_curbagItem == null && ConfigDataLoader.Instance.GetStarCrystalSlotType2ConsumeItemId().TryGetValue(_1, out var value))
+		if (m_bagCache.Count > 0 && m_curbagItem == null && ConfigDataLoader.Instance.GetStarCrystalSlotType2ConsumeItemId().TryGetValue(p1, out var value))
 		{
 			for (int num = 0; num < m_bagCache.Count; num++)
 			{
 				BagItem bagItem = m_bagCache.get_Item(num);
-				if (value.Contains(bagItem.m_itemId) || IsExclusiveStarCrystal(bagItem.m_itemId, _1, out var _))
+				if (value.Contains(bagItem.m_itemId) || IsExclusiveStarCrystal(bagItem.m_itemId, p1, out var _))
 				{
 					m_curbagItem = bagItem;
 					break;
@@ -370,9 +370,9 @@ public class StarCrystalUIController : UIControllerBase
 		UpdateCurMat();
 	}
 
-	private void InsertExclusiveMaterials(List<BagItem> _1)
+	private void InsertExclusiveMaterials(List<BagItem> p1)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return;
 		}
@@ -394,25 +394,25 @@ public class StarCrystalUIController : UIControllerBase
 		};
 		foreach (int originStarCrystalId in dictionary.Keys)
 		{
-			int num = _1.FindIndex((BagItem bagItem) => bagItem.m_itemId == originStarCrystalId);
+			int num = p1.FindIndex((BagItem bagItem) => bagItem.m_itemId == originStarCrystalId);
 			if (num == -1)
 			{
 				continue;
 			}
 			foreach (int item in dictionary.get_Item(originStarCrystalId))
 			{
-				int num2 = GameStaticVar.gamePlayer._0024Qtd(item, ItemType.ItemType_Material);
+				int num2 = GameStaticVar.gamePlayer._0024Sud(item, ItemType.ItemType_Material);
 				if (num2 > 0)
 				{
-					_1.Insert(num, new BagItem(ItemType.ItemType_Material, item, num2));
+					p1.Insert(num, new BagItem(ItemType.ItemType_Material, item, num2));
 				}
 			}
 		}
 	}
 
-	private bool IsExclusiveStarCrystal(int _1, StarCrystalSlotType _1, out int _1)
+	private bool IsExclusiveStarCrystal(int p1, StarCrystalSlotType p2, out int p3)
 	{
-		_1 = 0;
+		p3 = 0;
 		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(m_charId);
 		if (configDataCharacterExclusiveMaterialInfo == null)
 		{
@@ -423,20 +423,20 @@ public class StarCrystalUIController : UIControllerBase
 		{
 			return false;
 		}
-		switch (_1)
+		switch (p2)
 		{
 		case StarCrystalSlotType.StarCrystalSlotType_AttackPhysic:
 		case StarCrystalSlotType.StarCrystalSlotType_AttackMagic:
-			_1 = value.StarCrystalAttackSSR;
-			return configDataCharacterExclusiveMaterialInfo.StarCrystalAttackSSR.Contains(_1);
+			p3 = value.StarCrystalAttackSSR;
+			return configDataCharacterExclusiveMaterialInfo.StarCrystalAttackSSR.Contains(p1);
 		case StarCrystalSlotType.StarCrystalSlotType_DefendPhysic:
 		case StarCrystalSlotType.StarCrystalSlotType_DefendMagic:
-			_1 = value.StarCrystalDefendSSR;
-			return configDataCharacterExclusiveMaterialInfo.StarCrystalDefendSSR.Contains(_1);
+			p3 = value.StarCrystalDefendSSR;
+			return configDataCharacterExclusiveMaterialInfo.StarCrystalDefendSSR.Contains(p1);
 		case StarCrystalSlotType.StarCrystalSlotType_HpPhysic:
 		case StarCrystalSlotType.StarCrystalSlotType_HpMagic:
-			_1 = value.StarCrystalHpSSR;
-			return configDataCharacterExclusiveMaterialInfo.StarCrystalHpSSR.Contains(_1);
+			p3 = value.StarCrystalHpSSR;
+			return configDataCharacterExclusiveMaterialInfo.StarCrystalHpSSR.Contains(p1);
 		default:
 			return false;
 		}
@@ -450,18 +450,18 @@ public class StarCrystalUIController : UIControllerBase
 		m_listItemPool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		CommonItemIconUIController commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(_1);
+		CommonItemIconUIController commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(p2);
 		commonItemIconUIController.Init();
 		commonItemIconUIController.RegisterItemClickEvent(OnBagItemClick);
 		commonItemIconUIController.RegisterItemNeedFillEvent(OnBagItemNeedFill);
 		m_itemCtrlList.Add(commonItemIconUIController);
 	}
 
-	private void OnBagItemClick(UIControllerBase _1)
+	private void OnBagItemClick(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (commonItemIconUIController == null || commonItemIconUIController.BagItem == null)
 		{
 			return;
@@ -487,9 +487,9 @@ public class StarCrystalUIController : UIControllerBase
 		{
 			foreach (CommonItemIconUIController itemCtrl in m_itemCtrlList)
 			{
-				itemCtrl.ShowFrame(_1: false);
+				itemCtrl.ShowFrame(p1: false);
 			}
-			commonItemIconUIController.ShowFrame(_1: true);
+			commonItemIconUIController.ShowFrame(p1: true);
 			m_curbagItem = commonItemIconUIController.BagItem;
 			m_rMaterialUseNum = (m_srMaterialUseNum = 0);
 			UpdateCurMat();
@@ -500,9 +500,9 @@ public class StarCrystalUIController : UIControllerBase
 		}
 	}
 
-	private void OnBagItemNeedFill(UIControllerBase _1)
+	private void OnBagItemNeedFill(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (commonItemIconUIController == null)
 		{
 			return;
@@ -511,17 +511,17 @@ public class StarCrystalUIController : UIControllerBase
 		int num = itemIndex % 5;
 		if (num == 0 || num == 2 || num == 4)
 		{
-			commonItemIconUIController.ShowListUpState(_1: true);
+			commonItemIconUIController.ShowListUpState(p1: true);
 		}
 		else
 		{
-			commonItemIconUIController.ShowListUpState(_1: false);
+			commonItemIconUIController.ShowListUpState(p1: false);
 		}
 		if (itemIndex < m_bagCache.Count)
 		{
 			BagItem bagItem = m_bagCache.get_Item(itemIndex);
 			commonItemIconUIController.SetItemInfo(bagItem);
-			commonItemIconUIController.ShowFrame(m_curbagItem != null && (BagItemHelper._0024OLB(bagItem.m_type) ? (m_curbagItem.InstanceId == bagItem.InstanceId) : (m_curbagItem.m_itemId == bagItem.m_itemId)));
+			commonItemIconUIController.ShowFrame(m_curbagItem != null && (BagItemHelper._0024xmB(bagItem.m_type) ? (m_curbagItem.InstanceId == bagItem.InstanceId) : (m_curbagItem.m_itemId == bagItem.m_itemId)));
 			string stringValue = ConfigDataLoader.Instance.GetConfigDataConfigableConst(616).StringValue;
 			ConfigDataLoader.Instance.GetStarCrystalSlotType2ConsumeItemId().TryGetValue(mCfg.SlotType, out var value);
 			bool flag = stringValue.Contains(bagItem.m_itemId.ToString()) || (value != null && value.Contains(bagItem.m_itemId)) || IsExclusiveStarCrystal(bagItem.m_itemId, mCfg.SlotType, out var _);
@@ -534,7 +534,7 @@ public class StarCrystalUIController : UIControllerBase
 		else
 		{
 			commonItemIconUIController.SetNoItemInfo();
-			commonItemIconUIController.SetNoItemState(_1: true);
+			commonItemIconUIController.SetNoItemState(p1: true);
 		}
 	}
 
@@ -605,17 +605,17 @@ public class StarCrystalUIController : UIControllerBase
 		if (CanMaterialBatch(m_curbagItem))
 		{
 			m_chooseBatch = LocalUserConfig.Instance.Data.StarCrystalCondenseAutoChooseBatch;
-			m_singleToggleStateCtrl.SetActiveSafely(_1: true);
-			m_singleToggleStateCtrl.SetToUIStateExtra(m_chooseBatch ? "Unselected" : "Selected", true, false);
-			m_batchToggleStateCtrl.SetActiveSafely(_1: true);
-			m_batchToggleStateCtrl.SetToUIStateExtra(m_chooseBatch ? "Selected" : "Unselected", true, false);
+			m_singleToggleStateCtrl.SetActiveSafely(p2: true);
+			m_singleToggleStateCtrl.SetToUIStateExtra(m_chooseBatch ? "Unselected" : "Selected", p2: true, p3: false);
+			m_batchToggleStateCtrl.SetActiveSafely(p2: true);
+			m_batchToggleStateCtrl.SetToUIStateExtra(m_chooseBatch ? "Selected" : "Unselected", p2: true, p3: false);
 		}
 		else
 		{
 			m_chooseBatch = false;
-			m_singleToggleStateCtrl.SetActiveSafely(_1: true);
-			m_singleToggleStateCtrl.SetToUIStateExtra("Selected", true, false);
-			m_batchToggleStateCtrl.SetActiveSafely(_1: false);
+			m_singleToggleStateCtrl.SetActiveSafely(p2: true);
+			m_singleToggleStateCtrl.SetToUIStateExtra("Selected", p2: true, p3: false);
+			m_batchToggleStateCtrl.SetActiveSafely(p2: false);
 		}
 		m_matState.SetActiveSafely(!m_chooseBatch);
 		m_batchGroup.SetActiveSafely(m_chooseBatch);
@@ -637,21 +637,21 @@ public class StarCrystalUIController : UIControllerBase
 			m_matState.SetToUIStateExtra("Empty");
 			m_moneyText.text = "";
 			m_stateBtn.SetToUIStateExtra("Grey");
-			m_progressBarNext.SetActiveSafely(_1: false);
-			m_textProgressNext.SetActiveSafely(_1: false);
-			m_timeLimitText.SetActiveSafely(_1: false);
+			m_progressBarNext.SetActiveSafely(p2: false);
+			m_textProgressNext.SetActiveSafely(p2: false);
+			m_timeLimitText.SetActiveSafely(p2: false);
 			return;
 		}
 		m_matState.SetToUIStateExtra("Normal");
 		m_stateBtn.SetToUIStateExtra("Normal");
-		m_progressBarNext.SetActiveSafely(_1: true);
-		m_textProgressNext.SetActiveSafely(_1: true);
-		m_timeLimitText.SetActiveSafely(_1: true);
-		m_txtMatName.text = ConfigDataUtils._0024MGb(m_curbagItem.ItemConfig.ItemNameStrKey);
-		m_txtMatDes.text = ConfigDataUtils._0024MGb(m_curbagItem.ItemConfig.ItemDescStrKey);
-		bool flag = SpecificMaterialUtility.IsTimeLimitItem(m_curbagItem.m_itemId, out var );
-		m_timeLimitText.SetTextSafely();
-		m_timeLimitText.SetActiveSafely(flag);
+		m_progressBarNext.SetActiveSafely(p2: true);
+		m_textProgressNext.SetActiveSafely(p2: true);
+		m_timeLimitText.SetActiveSafely(p2: true);
+		m_txtMatName.text = ConfigDataUtils._0024Shb(m_curbagItem.ItemConfig.ItemNameStrKey);
+		m_txtMatDes.text = ConfigDataUtils._0024Shb(m_curbagItem.ItemConfig.ItemDescStrKey);
+		bool p = SpecificMaterialUtility.IsTimeLimitItem(m_curbagItem.m_itemId, out var p2);
+		m_timeLimitText.SetTextSafely(p2);
+		m_timeLimitText.SetActiveSafely(p);
 		Transform transform = ((m_itemDummy.transform.childCount > 0) ? m_itemDummy.transform.GetChild(0) : null);
 		CommonItemIconUIController commonItemIconUIController = null;
 		if (transform != null)
@@ -672,7 +672,7 @@ public class StarCrystalUIController : UIControllerBase
 			commonItemIconUIController.SetItemCountStr("1");
 		}
 		m_moneyText.text = "";
-		ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024wnD(m_charId, mCfg.SlotType, m_curbagItem.m_itemId);
+		ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024yoD(m_charId, mCfg.SlotType, m_curbagItem.m_itemId);
 		if (configDataStarCrystalCondense == null)
 		{
 			return;
@@ -681,7 +681,7 @@ public class StarCrystalUIController : UIControllerBase
 		{
 			if (configDataStarCrystalCondense.NeedItems.get_Item(i).ItemType == ItemType.ItemType_Currency)
 			{
-				if (PlayerContext.GamePlayer._0024ajD((CurrencyType)configDataStarCrystalCondense.NeedItems.get_Item(i).ItemId) >= configDataStarCrystalCondense.NeedItems.get_Item(i).Count)
+				if (PlayerContext.GamePlayer._0024ckD((CurrencyType)configDataStarCrystalCondense.NeedItems.get_Item(i).ItemId) >= configDataStarCrystalCondense.NeedItems.get_Item(i).Count)
 				{
 					m_moneyText.text = configDataStarCrystalCondense.NeedItems.get_Item(i).Count.ToString();
 					break;
@@ -731,7 +731,7 @@ public class StarCrystalUIController : UIControllerBase
 		}
 		if (m_ssrMaterialItemCtrl == null)
 		{
-			m_ssrMaterialItemCtrl = CommonItemIconUIController.CreateItemIcon(m_batchMaterial3ItemDummy.transform, m_curbagItem, true, true);
+			m_ssrMaterialItemCtrl = CommonItemIconUIController.CreateItemIcon(m_batchMaterial3ItemDummy.transform, m_curbagItem, p3: true, p4: true);
 		}
 		else
 		{
@@ -740,34 +740,34 @@ public class StarCrystalUIController : UIControllerBase
 		m_batchMaterial3NumTxt.text = ((m_curbagItem.m_count > 0) ? "1" : UIUtility.AddColorTag("1", Color.red));
 		if (m_srMaterialItemCtrl == null)
 		{
-			m_srMaterialItemCtrl = CommonItemIconUIController.CreateItemIcon(m_batchMaterial2ItemDummy.transform, null, true, true);
+			m_srMaterialItemCtrl = CommonItemIconUIController.CreateItemIcon(m_batchMaterial2ItemDummy.transform, null, p3: true, p4: true);
 		}
 		if (m_srMaterialHasNum > 0)
 		{
-			BagItem bagItem = PlayerContext.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_Material, m_srMaterialItemCfg.ID);
-			m_srMaterialItemCtrl.SetItemInfo(bagItem);
-			m_srMaterialItemCtrl.SetDark(_1: false);
+			BagItem p = PlayerContext.GamePlayer._0024liD<BagItem>(ItemType.ItemType_Material, m_srMaterialItemCfg.ID);
+			m_srMaterialItemCtrl.SetItemInfo(p);
+			m_srMaterialItemCtrl.SetDark(p1: false);
 		}
 		else
 		{
 			m_srMaterialItemCtrl.SetItemInfo(m_srMaterialItemCfg);
-			m_srMaterialItemCtrl.SetDark(_1: true);
+			m_srMaterialItemCtrl.SetDark(p1: true);
 		}
 		m_batchMaterial2NumTxt.text = m_srMaterialUseNum.ToString();
 		if (m_rMaterialItemCtrl == null)
 		{
-			m_rMaterialItemCtrl = CommonItemIconUIController.CreateItemIcon(m_batchMaterial1ItemDummy.transform, null, true, true);
+			m_rMaterialItemCtrl = CommonItemIconUIController.CreateItemIcon(m_batchMaterial1ItemDummy.transform, null, p3: true, p4: true);
 		}
 		if (m_rMaterialHasNum > 0)
 		{
-			BagItem bagItem2 = PlayerContext.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_Material, m_rMaterialItemCfg.ID);
-			m_rMaterialItemCtrl.SetItemInfo(bagItem2);
-			m_rMaterialItemCtrl.SetDark(_1: false);
+			BagItem p2 = PlayerContext.GamePlayer._0024liD<BagItem>(ItemType.ItemType_Material, m_rMaterialItemCfg.ID);
+			m_rMaterialItemCtrl.SetItemInfo(p2);
+			m_rMaterialItemCtrl.SetDark(p1: false);
 		}
 		else
 		{
 			m_rMaterialItemCtrl.SetItemInfo(m_rMaterialItemCfg);
-			m_rMaterialItemCtrl.SetDark(_1: true);
+			m_rMaterialItemCtrl.SetDark(p1: true);
 		}
 		m_batchMaterial1NumTxt.text = m_rMaterialUseNum.ToString();
 		m_batchMaterial1AddBtn.interactable = m_rMaterialUseNum < m_rMaterialHasNum && CanAddBatchMaterial(m_rMaterialCondenseCfg);
@@ -778,19 +778,19 @@ public class StarCrystalUIController : UIControllerBase
 		float num3 = m_fSparkValue + num2;
 		m_progressBarNext.fillAmount = Mathf.Clamp01(num3 / 100f);
 		m_textProgressNext.text = $"+{num2}%";
-		m_progressBarNext.SetActiveSafely(_1: true);
-		m_textProgressNext.SetActiveSafely(_1: true);
-		m_prgState.SetToUIStateExtra((num3 >= 100f) ? "Full" : "normal", false, false);
+		m_progressBarNext.SetActiveSafely(p2: true);
+		m_textProgressNext.SetActiveSafely(p2: true);
+		m_prgState.SetToUIStateExtra((num3 >= 100f) ? "Full" : "normal", p2: false, p3: false);
 		int batchTotalGoldCost = GetBatchTotalGoldCost();
-		if (PlayerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Gold) >= batchTotalGoldCost)
+		if (PlayerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_Gold) >= batchTotalGoldCost)
 		{
 			m_moneyText.text = batchTotalGoldCost.ToString();
-			m_stateBtn.SetToUIStateExtra((m_curbagItem.m_count > 0 && num3 >= 100f) ? "Normal" : "Grey", true, false);
+			m_stateBtn.SetToUIStateExtra((m_curbagItem.m_count > 0 && num3 >= 100f) ? "Normal" : "Grey", p2: true, p3: false);
 		}
 		else
 		{
 			m_moneyText.text = UIUtility.AddColorTag(batchTotalGoldCost.ToString(), Color.red);
-			m_stateBtn.SetToUIStateExtra("Grey", true, false);
+			m_stateBtn.SetToUIStateExtra("Grey", p2: true, p3: false);
 		}
 	}
 
@@ -814,14 +814,14 @@ public class StarCrystalUIController : UIControllerBase
 			{
 				if (configDataItemInfo.Rarity == Rarity.Rarity_R)
 				{
-					BagItem bagItem = PlayerContext.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_Material, item.Value.ConsumeItemID);
+					BagItem bagItem = PlayerContext.GamePlayer._0024liD<BagItem>(ItemType.ItemType_Material, item.Value.ConsumeItemID);
 					m_rMaterialCondenseCfg = item.Value;
 					m_rMaterialItemCfg = configDataItemInfo;
 					m_rMaterialHasNum = bagItem?.m_count ?? 0;
 				}
 				else if (configDataItemInfo.Rarity == Rarity.Rarity_SR)
 				{
-					BagItem bagItem2 = PlayerContext.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_Material, item.Value.ConsumeItemID);
+					BagItem bagItem2 = PlayerContext.GamePlayer._0024liD<BagItem>(ItemType.ItemType_Material, item.Value.ConsumeItemID);
 					m_srMaterialCondenseCfg = item.Value;
 					m_srMaterialItemCfg = configDataItemInfo;
 					m_srMaterialHasNum = bagItem2?.m_count ?? 0;
@@ -845,18 +845,18 @@ public class StarCrystalUIController : UIControllerBase
 		}
 	}
 
-	private Rarity GetMaterialRarity(int _1)
+	private Rarity GetMaterialRarity(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataItemInfo(_1)?.Rarity ?? Rarity.Rarity_None;
+		return ConfigDataLoader.Instance.GetConfigDataItemInfo(p1)?.Rarity ?? Rarity.Rarity_None;
 	}
 
-	private bool CanMaterialBatch(BagItem _1)
+	private bool CanMaterialBatch(BagItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		Rarity materialRarity = GetMaterialRarity(_1.m_itemId);
+		Rarity materialRarity = GetMaterialRarity(p1.m_itemId);
 		if (materialRarity != Rarity.Rarity_R && materialRarity != Rarity.Rarity_SR)
 		{
 			return materialRarity == Rarity.Rarity_SSR;
@@ -864,27 +864,27 @@ public class StarCrystalUIController : UIControllerBase
 		return true;
 	}
 
-	private bool CanAddBatchMaterial(ConfigDataStarCrystalCondense _1)
+	private bool CanAddBatchMaterial(ConfigDataStarCrystalCondense p1)
 	{
-		if (_1 == null || m_fSparkValue + (float)GetBatchTotalSparkleAdd() >= 100f)
+		if (p1 == null || m_fSparkValue + (float)GetBatchTotalSparkleAdd() >= 100f)
 		{
 			return false;
 		}
 		int num = ((m_rMaterialCondenseCfg != null) ? (m_rMaterialCondenseCfg.SparkleAdd * m_rMaterialUseNum) : 0) + ((m_srMaterialCondenseCfg != null) ? (m_srMaterialCondenseCfg.SparkleAdd * m_srMaterialUseNum) : 0);
-		return m_fSparkValue + (float)num + (float)_1.SparkleAdd < 100f;
+		return m_fSparkValue + (float)num + (float)p1.SparkleAdd < 100f;
 	}
 
-	private int GetMaterialCondenseCurrencyCost(ConfigDataStarCrystalCondense _1, CurrencyType _1)
+	private int GetMaterialCondenseCurrencyCost(ConfigDataStarCrystalCondense p1, CurrencyType p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 0;
 		}
-		for (int i = 0; i < _1.NeedItems.Count; i++)
+		for (int i = 0; i < p1.NeedItems.Count; i++)
 		{
-			if (_1.NeedItems.get_Item(i).ItemType == ItemType.ItemType_Currency && _1.NeedItems.get_Item(i).ItemId == (int)_1)
+			if (p1.NeedItems.get_Item(i).ItemType == ItemType.ItemType_Currency && p1.NeedItems.get_Item(i).ItemId == (int)p2)
 			{
-				return _1.NeedItems.get_Item(i).Count;
+				return p1.NeedItems.get_Item(i).Count;
 			}
 		}
 		return 0;
@@ -892,7 +892,7 @@ public class StarCrystalUIController : UIControllerBase
 
 	public int GetBatchTotalSparkleAdd()
 	{
-		ConfigDataStarCrystalCondense configDataStarCrystalCondense = ((mCfg != null && m_curbagItem != null) ? GameStaticVar.gamePlayer._0024wnD(m_charId, mCfg.SlotType, m_curbagItem.m_itemId) : null);
+		ConfigDataStarCrystalCondense configDataStarCrystalCondense = ((mCfg != null && m_curbagItem != null) ? GameStaticVar.gamePlayer._0024yoD(m_charId, mCfg.SlotType, m_curbagItem.m_itemId) : null);
 		int num = ((m_rMaterialCondenseCfg != null) ? m_rMaterialCondenseCfg.SparkleAdd : 0);
 		int num2 = ((m_srMaterialCondenseCfg != null) ? m_srMaterialCondenseCfg.SparkleAdd : 0);
 		int num3 = configDataStarCrystalCondense?.SparkleAdd ?? 0;
@@ -905,68 +905,68 @@ public class StarCrystalUIController : UIControllerBase
 		{
 			return 0;
 		}
-		ConfigDataStarCrystalCondense configDataStarCrystalCondense = GameStaticVar.gamePlayer._0024wnD(m_charId, mCfg.SlotType, m_curbagItem.m_itemId);
-		return GetMaterialCondenseCurrencyCost(configDataStarCrystalCondense, CurrencyType.CurrencyType_Gold) + ((m_rMaterialUseNum > 0) ? (m_rMaterialUseNum * GetMaterialCondenseCurrencyCost(m_rMaterialCondenseCfg, CurrencyType.CurrencyType_Gold)) : 0) + ((m_srMaterialUseNum > 0) ? (m_srMaterialUseNum * GetMaterialCondenseCurrencyCost(m_srMaterialCondenseCfg, CurrencyType.CurrencyType_Gold)) : 0);
+		ConfigDataStarCrystalCondense p = GameStaticVar.gamePlayer._0024yoD(m_charId, mCfg.SlotType, m_curbagItem.m_itemId);
+		return GetMaterialCondenseCurrencyCost(p, CurrencyType.CurrencyType_Gold) + ((m_rMaterialUseNum > 0) ? (m_rMaterialUseNum * GetMaterialCondenseCurrencyCost(m_rMaterialCondenseCfg, CurrencyType.CurrencyType_Gold)) : 0) + ((m_srMaterialUseNum > 0) ? (m_srMaterialUseNum * GetMaterialCondenseCurrencyCost(m_srMaterialCondenseCfg, CurrencyType.CurrencyType_Gold)) : 0);
 	}
 
-	public void GetLowLevelMaterialUseNum(List<BagItem> _1)
+	public void GetLowLevelMaterialUseNum(List<BagItem> p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.Clear();
+			p1.Clear();
 			if (m_srMaterialUseNum > 0 && m_srMaterialItemCfg != null)
 			{
-				_1.Add(new BagItem(m_srMaterialItemCfg.ItemType, m_srMaterialItemCfg.ID, m_srMaterialUseNum));
+				p1.Add(new BagItem(m_srMaterialItemCfg.ItemType, m_srMaterialItemCfg.ID, m_srMaterialUseNum));
 			}
 			if (m_rMaterialUseNum > 0 && m_rMaterialItemCfg != null)
 			{
-				_1.Add(new BagItem(m_rMaterialItemCfg.ItemType, m_rMaterialItemCfg.ID, m_rMaterialUseNum));
+				p1.Add(new BagItem(m_rMaterialItemCfg.ItemType, m_rMaterialItemCfg.ID, m_rMaterialUseNum));
 			}
 		}
 	}
 
-	private void GetUseNum(int _1, int _1, int _1, out int _1, out int _1)
+	private void GetUseNum(int p1, int p2, int p3, out int p4, out int p5)
 	{
-		_1 = (_1 = 0);
-		if (_1 <= 0)
+		p4 = (p5 = 0);
+		if (p1 <= 0)
 		{
 			return;
 		}
 		int num = 10;
 		int num2 = 30;
-		_1 = Mathf.Min(_1, _1 / num2);
-		_1 -= _1;
-		_1 -= _1 * num2;
-		_1 = Mathf.Min(_1, _1 / num);
-		_1 -= _1;
-		_1 -= _1 * num;
-		if (_1 == 0)
+		p5 = Mathf.Min(p3, p1 / num2);
+		p3 -= p5;
+		p1 -= p5 * num2;
+		p4 = Mathf.Min(p2, p1 / num);
+		p2 -= p4;
+		p1 -= p4 * num;
+		if (p1 == 0)
 		{
 			return;
 		}
-		if (_1 > 0)
+		if (p3 > 0)
 		{
-			if (_1 > 0)
+			if (p2 > 0)
 			{
-				if (num - _1 > num2 - (_1 + _1 * num))
+				if (num - p1 > num2 - (p1 + p4 * num))
 				{
-					_1++;
-					_1 = 0;
+					p5++;
+					p4 = 0;
 				}
 				else
 				{
-					_1++;
+					p4++;
 				}
 			}
 			else
 			{
-				_1++;
-				_1 = 0;
+				p5++;
+				p4 = 0;
 			}
 		}
-		else if (_1 > 0)
+		else if (p2 > 0)
 		{
-			_1++;
+			p4++;
 		}
 	}
 

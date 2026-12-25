@@ -123,17 +123,17 @@ public sealed class ProGDTribulationBattleRecordInfo : IMessage<ProGDTribulation
 	}
 
 	[DebuggerNonUserCode]
-	public ProGDTribulationBattleRecordInfo(ProGDTribulationBattleRecordInfo _1)
+	public ProGDTribulationBattleRecordInfo(ProGDTribulationBattleRecordInfo p1)
 		: this()
 	{
-		CharInfos_ = _1.CharInfos_.Clone();
-		Difficulty_ = _1.Difficulty_;
-		SPCharIds_ = _1.SPCharIds_.Clone();
-		Score_ = _1.Score_;
-		TurnCount_ = _1.TurnCount_;
-		DiedCharNum_ = _1.DiedCharNum_;
-		ReInforceSkills_ = _1.ReInforceSkills_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharInfos_ = p1.CharInfos_.Clone();
+		Difficulty_ = p1.Difficulty_;
+		SPCharIds_ = p1.SPCharIds_.Clone();
+		Score_ = p1.Score_;
+		TurnCount_ = p1.TurnCount_;
+		DiedCharNum_ = p1.DiedCharNum_;
+		ReInforceSkills_ = p1.ReInforceSkills_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -143,51 +143,51 @@ public sealed class ProGDTribulationBattleRecordInfo : IMessage<ProGDTribulation
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGDTribulationBattleRecordInfo);
+		return Equals(p1 as ProGDTribulationBattleRecordInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGDTribulationBattleRecordInfo _1)
+	public bool Equals(ProGDTribulationBattleRecordInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!CharInfos_.Equals(_1.CharInfos_))
+		if (!CharInfos_.Equals(p1.CharInfos_))
 		{
 			return false;
 		}
-		if (Difficulty != _1.Difficulty)
+		if (Difficulty != p1.Difficulty)
 		{
 			return false;
 		}
-		if (!SPCharIds_.Equals(_1.SPCharIds_))
+		if (!SPCharIds_.Equals(p1.SPCharIds_))
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (TurnCount != _1.TurnCount)
+		if (TurnCount != p1.TurnCount)
 		{
 			return false;
 		}
-		if (DiedCharNum != _1.DiedCharNum)
+		if (DiedCharNum != p1.DiedCharNum)
 		{
 			return false;
 		}
-		if (!ReInforceSkills_.Equals(_1.ReInforceSkills_))
+		if (!ReInforceSkills_.Equals(p1.ReInforceSkills_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -227,34 +227,34 @@ public sealed class ProGDTribulationBattleRecordInfo : IMessage<ProGDTribulation
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		CharInfos_.WriteTo(_1, _repeated_CharInfos_codec);
+		CharInfos_.WriteTo(p1, _repeated_CharInfos_codec);
 		if (Difficulty != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Difficulty);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Difficulty);
 		}
-		SPCharIds_.WriteTo(_1, _repeated_SPCharIds_codec);
+		SPCharIds_.WriteTo(p1, _repeated_SPCharIds_codec);
 		if (Score != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Score);
 		}
 		if (TurnCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(TurnCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(TurnCount);
 		}
 		if (DiedCharNum != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DiedCharNum);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DiedCharNum);
 		}
-		ReInforceSkills_.WriteTo(_1, _repeated_ReInforceSkills_codec);
+		ReInforceSkills_.WriteTo(p1, _repeated_ReInforceSkills_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -289,64 +289,64 @@ public sealed class ProGDTribulationBattleRecordInfo : IMessage<ProGDTribulation
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGDTribulationBattleRecordInfo _1)
+	public void MergeFrom(ProGDTribulationBattleRecordInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			CharInfos_.Add(_1.CharInfos_);
-			if (_1.Difficulty != 0)
+			CharInfos_.Add(p1.CharInfos_);
+			if (p1.Difficulty != 0)
 			{
-				Difficulty = _1.Difficulty;
+				Difficulty = p1.Difficulty;
 			}
-			SPCharIds_.Add(_1.SPCharIds_);
-			if (_1.Score != 0)
+			SPCharIds_.Add(p1.SPCharIds_);
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			if (_1.TurnCount != 0)
+			if (p1.TurnCount != 0)
 			{
-				TurnCount = _1.TurnCount;
+				TurnCount = p1.TurnCount;
 			}
-			if (_1.DiedCharNum != 0)
+			if (p1.DiedCharNum != 0)
 			{
-				DiedCharNum = _1.DiedCharNum;
+				DiedCharNum = p1.DiedCharNum;
 			}
-			ReInforceSkills_.Add(_1.ReInforceSkills_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ReInforceSkills_.Add(p1.ReInforceSkills_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				CharInfos_.AddEntriesFrom(_1, _repeated_CharInfos_codec);
+				CharInfos_.AddEntriesFrom(p1, _repeated_CharInfos_codec);
 				break;
 			case 16u:
-				Difficulty = _1.ReadInt32();
+				Difficulty = p1.ReadInt32();
 				break;
 			case 26u:
-				SPCharIds_.AddEntriesFrom(_1, _repeated_SPCharIds_codec);
+				SPCharIds_.AddEntriesFrom(p1, _repeated_SPCharIds_codec);
 				break;
 			case 32u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 40u:
-				TurnCount = _1.ReadInt32();
+				TurnCount = p1.ReadInt32();
 				break;
 			case 48u:
-				DiedCharNum = _1.ReadInt32();
+				DiedCharNum = p1.ReadInt32();
 				break;
 			case 58u:
-				ReInforceSkills_.AddEntriesFrom(_1, _repeated_ReInforceSkills_codec);
+				ReInforceSkills_.AddEntriesFrom(p1, _repeated_ReInforceSkills_codec);
 				break;
 			}
 		}

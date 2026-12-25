@@ -7,40 +7,40 @@ namespace BlackJack.ProjectU.Common;
 public class RankingListInfo
 {
 	[CompilerGenerated]
-	private RankingListType _0024OoA;
+	private RankingListType _0024HOA;
 
 	[CompilerGenerated]
-	private int _0024poA;
+	private int _0024iOA;
 
 	[CompilerGenerated]
-	private int _0024PoA;
+	private int _0024IOA;
 
 	[CompilerGenerated]
-	private int _0024qoA;
+	private int _0024jOA;
 
 	[CompilerGenerated]
-	private int _0024QoA;
+	private int _0024JOA;
 
 	[CompilerGenerated]
-	private List<RankingListPlayerInfo> _0024roA;
+	private List<RankingListPlayerInfo> _0024kOA;
 
 	[CompilerGenerated]
-	private List<GuildSimpleInfo> _0024RoA;
+	private List<GuildSimpleInfo> _0024KOA;
 
 	[CompilerGenerated]
-	private int _0024soA;
+	private int _0024lOA;
 
 	public RankingListType RankingListType
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024OoA;
+			return _0024HOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OoA = value;
+			_0024HOA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class RankingListInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024poA;
+			return _0024iOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024poA = value;
+			_0024iOA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class RankingListInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PoA;
+			return _0024IOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PoA = value;
+			_0024IOA = value;
 		}
 	}
 
@@ -77,12 +77,12 @@ public class RankingListInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qoA;
+			return _0024jOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qoA = value;
+			_0024jOA = value;
 		}
 	}
 
@@ -91,12 +91,12 @@ public class RankingListInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QoA;
+			return _0024JOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QoA = value;
+			_0024JOA = value;
 		}
 	}
 
@@ -105,12 +105,12 @@ public class RankingListInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024roA;
+			return _0024kOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024roA = value;
+			_0024kOA = value;
 		}
 	}
 
@@ -119,12 +119,12 @@ public class RankingListInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RoA;
+			return _0024KOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RoA = value;
+			_0024KOA = value;
 		}
 	}
 
@@ -133,12 +133,12 @@ public class RankingListInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024soA;
+			return _0024lOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024soA = value;
+			_0024lOA = value;
 		}
 	}
 

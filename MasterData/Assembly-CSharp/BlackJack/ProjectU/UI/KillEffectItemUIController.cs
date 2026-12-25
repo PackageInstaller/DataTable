@@ -47,75 +47,75 @@ public class KillEffectItemUIController : UIControllerBase
 	[AutoBind("./GuanMing", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_guanMingObj;
 
-	public void RefreshUI(int _1, int _1)
+	public void RefreshUI(int p1, int p2)
 	{
-		m_killEffectId = _1;
-		ConfigDataCharacterKillEffectInfo configDataCharacterKillEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterKillEffectInfo(_1);
+		m_killEffectId = p1;
+		ConfigDataCharacterKillEffectInfo configDataCharacterKillEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterKillEffectInfo(p1);
 		if (configDataCharacterKillEffectInfo == null)
 		{
-			Debug.LogError($"killEffectConfig==null killEffectConfigId:{_1}");
+			Debug.LogError($"killEffectConfig==null killEffectConfigId:{p1}");
 			return;
 		}
-		bool flag = GameStaticVar.gamePlayer._0024uud(_1);
-		m_lockState.SetToUIStateExtra(flag ? "Normal" : "Darken", true);
+		bool flag = GameStaticVar.gamePlayer._0024wvd(p1);
+		m_lockState.SetToUIStateExtra(flag ? "Normal" : "Darken", p2: true);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataCharacterKillEffectInfo.UnlockItemId);
-		m_mainUIState.SetToUIStateExtra((configDataItemInfo.Rarity == Rarity.Rarity_SSR) ? "DianCang" : "Normal", true);
+		m_mainUIState.SetToUIStateExtra((configDataItemInfo.Rarity == Rarity.Rarity_SSR) ? "DianCang" : "Normal", p2: true);
 		m_nameText.text = configDataCharacterKillEffectInfo.Name;
 		m_cardImage.sprite = AssetUtility.GetSprite(configDataCharacterKillEffectInfo.Icon);
 		m_zhuanshuObj.SetActiveSafely(configDataCharacterKillEffectInfo.OwnerCharIdList.Count > 0);
-		HashSet<int> hashSet = GameStaticVar.gamePlayer._0024vud(_1);
+		HashSet<int> hashSet = GameStaticVar.gamePlayer._0024xvd(p1);
 		if (flag)
 		{
-			int slotCount = GameStaticVar.gamePlayer._0024onD(_1).SlotCount;
+			int slotCount = GameStaticVar.gamePlayer._0024qoD(p1).SlotCount;
 			int num = hashSet?.Count ?? 0;
-			m_equipObj.SetActiveSafely(_1: true);
+			m_equipObj.SetActiveSafely(p2: true);
 			m_equipText.text = $"{num}/{slotCount}";
 		}
 		else
 		{
-			m_equipObj.SetActiveSafely(_1: false);
+			m_equipObj.SetActiveSafely(p2: false);
 		}
-		if (hashSet != null && _1 != 0 && hashSet.Contains(_1))
+		if (hashSet != null && p2 != 0 && hashSet.Contains(p2))
 		{
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p2);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2);
 			if (staticActor == null)
 			{
-				Debug.LogError($"actor==null showCharId:{_1}");
-				m_heroHeadImage.SetActiveSafely(_1: false);
+				Debug.LogError($"actor==null showCharId:{p2}");
+				m_heroHeadImage.SetActiveSafely(p2: false);
 				return;
 			}
-			m_heroHeadImage.SetActiveSafely(_1: true);
-			m_heroHeadImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath(staticActor._0024NIC()));
+			m_heroHeadImage.SetActiveSafely(p2: true);
+			m_heroHeadImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath(staticActor._0024JJC()));
 		}
 		else
 		{
-			m_heroHeadImage.SetActiveSafely(_1: false);
+			m_heroHeadImage.SetActiveSafely(p2: false);
 		}
 		m_guanMingObj.SetActiveSafely(!string.IsNullOrEmpty(configDataCharacterKillEffectInfo.VerticalLabel));
 	}
 
-	public void RefreshSkillEffectUI(int _1, int _1)
+	public void RefreshSkillEffectUI(int p1, int p2)
 	{
-		m_killEffectId = _1;
-		ConfigDataCharacterSkillEffectInfo configDataCharacterSkillEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterSkillEffectInfo(_1);
+		m_killEffectId = p1;
+		ConfigDataCharacterSkillEffectInfo configDataCharacterSkillEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterSkillEffectInfo(p1);
 		if (configDataCharacterSkillEffectInfo == null)
 		{
-			Debug.LogError($"skillEffectConfig==null killEffectConfigId:{_1}");
+			Debug.LogError($"skillEffectConfig==null killEffectConfigId:{p1}");
 			return;
 		}
 		m_lockState.SetToUIStateExtra("Normal");
 		m_mainUIState.SetToUIStateExtra("Normal");
 		m_nameText.text = configDataCharacterSkillEffectInfo.Name;
 		m_cardImage.sprite = AssetUtility.GetSprite(configDataCharacterSkillEffectInfo.Icon);
-		m_zhuanshuObj.SetActiveSafely(_1: false);
-		m_equipObj.SetActiveSafely(_1: false);
-		m_heroHeadImage.SetActiveSafely(_1: false);
-		m_guanMingObj.SetActiveSafely(_1: false);
+		m_zhuanshuObj.SetActiveSafely(p2: false);
+		m_equipObj.SetActiveSafely(p2: false);
+		m_heroHeadImage.SetActiveSafely(p2: false);
+		m_guanMingObj.SetActiveSafely(p2: false);
 	}
 
-	public void SetSelectUI(bool _1)
+	public void SetSelectUI(bool p1)
 	{
-		m_selectImage.SetActiveSafely(_1);
+		m_selectImage.SetActiveSafely(p1);
 	}
 }

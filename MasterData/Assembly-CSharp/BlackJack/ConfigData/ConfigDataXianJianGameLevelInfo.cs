@@ -111,38 +111,38 @@ public sealed class ConfigDataXianJianGameLevelInfo : IMessage<ConfigDataXianJia
 		}
 	}
 
-	public static void CalShilipoGameLevel(int _1, int _1, int _1, int _1, out int _1, out int _1)
+	public static void CalShilipoGameLevel(int p1, int p2, int p3, int p4, out int p5, out int p6)
 	{
-		_1 = _1;
-		_1 = _1;
-		if (_1 <= 0)
+		p5 = p2;
+		p6 = p3;
+		if (p4 <= 0)
 		{
 			return;
 		}
-		GroupLevel2ConfigDic.TryGetValue(GetKeyOfGroupLevel2ConfigDic(_1, _1), out var value);
+		GroupLevel2ConfigDic.TryGetValue(GetKeyOfGroupLevel2ConfigDic(p1, p5), out var value);
 		int num = value?.Exp ?? 0;
 		if (num <= 0)
 		{
 			return;
 		}
-		_1 += _1;
-		while (_1 >= num)
+		p6 = p4 + p3;
+		while (p6 >= num)
 		{
-			_1 -= num;
-			_1++;
-			GroupLevel2ConfigDic.TryGetValue(GetKeyOfGroupLevel2ConfigDic(_1, _1), out value);
+			p6 -= num;
+			p5++;
+			GroupLevel2ConfigDic.TryGetValue(GetKeyOfGroupLevel2ConfigDic(p1, p5), out value);
 			num = value?.Exp ?? 0;
 			if (num <= 0)
 			{
-				_1 = 0;
+				p6 = 0;
 				break;
 			}
 		}
 	}
 
-	public static long GetKeyOfGroupLevel2ConfigDic(int _1, int _1)
+	public static long GetKeyOfGroupLevel2ConfigDic(int p1, int p2)
 	{
-		return ((long)_1 << 32) + _1;
+		return ((long)p1 << 32) + p2;
 	}
 
 	[DebuggerNonUserCode]
@@ -151,15 +151,15 @@ public sealed class ConfigDataXianJianGameLevelInfo : IMessage<ConfigDataXianJia
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXianJianGameLevelInfo(ConfigDataXianJianGameLevelInfo _1)
+	public ConfigDataXianJianGameLevelInfo(ConfigDataXianJianGameLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Group_ = _1.Group_;
-		Level_ = _1.Level_;
-		Exp_ = _1.Exp_;
-		AttackDamage_ = _1.AttackDamage_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Group_ = p1.Group_;
+		Level_ = p1.Level_;
+		Exp_ = p1.Exp_;
+		AttackDamage_ = p1.AttackDamage_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -169,43 +169,43 @@ public sealed class ConfigDataXianJianGameLevelInfo : IMessage<ConfigDataXianJia
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXianJianGameLevelInfo);
+		return Equals(p1 as ConfigDataXianJianGameLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXianJianGameLevelInfo _1)
+	public bool Equals(ConfigDataXianJianGameLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Group != _1.Group)
+		if (Group != p1.Group)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Exp != _1.Exp)
+		if (Exp != p1.Exp)
 		{
 			return false;
 		}
-		if (AttackDamage != _1.AttackDamage)
+		if (AttackDamage != p1.AttackDamage)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -246,36 +246,36 @@ public sealed class ConfigDataXianJianGameLevelInfo : IMessage<ConfigDataXianJia
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Group != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Group);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Group);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (Exp != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Exp);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Exp);
 		}
 		if (AttackDamage != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(AttackDamage);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(AttackDamage);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -311,59 +311,59 @@ public sealed class ConfigDataXianJianGameLevelInfo : IMessage<ConfigDataXianJia
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXianJianGameLevelInfo _1)
+	public void MergeFrom(ConfigDataXianJianGameLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Group != 0)
+			if (p1.Group != 0)
 			{
-				Group = _1.Group;
+				Group = p1.Group;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.Exp != 0)
+			if (p1.Exp != 0)
 			{
-				Exp = _1.Exp;
+				Exp = p1.Exp;
 			}
-			if (_1.AttackDamage != 0)
+			if (p1.AttackDamage != 0)
 			{
-				AttackDamage = _1.AttackDamage;
+				AttackDamage = p1.AttackDamage;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Group = _1.ReadInt32();
+				Group = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
-				Exp = _1.ReadInt32();
+				Exp = p1.ReadInt32();
 				break;
 			case 48u:
-				AttackDamage = _1.ReadInt32();
+				AttackDamage = p1.ReadInt32();
 				break;
 			}
 		}

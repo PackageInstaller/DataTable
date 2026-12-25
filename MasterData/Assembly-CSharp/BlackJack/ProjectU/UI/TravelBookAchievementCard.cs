@@ -60,51 +60,51 @@ public class TravelBookAchievementCard : UIControllerBase
 		RefreshLines();
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
-	public void SetStyle(bool _1, bool _1)
+	public void SetStyle(bool p1, bool p2)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_stateCtrl.SetToUIStateExtra("Normal");
-			m_rewardStateCtrl.SetToUIStateExtra(_1 ? "Received" : "Normal");
-			m_redMark.SetActiveSafely(!_1);
+			m_rewardStateCtrl.SetToUIStateExtra(p2 ? "Received" : "Normal");
+			m_redMark.SetActiveSafely(!p2);
 		}
 		else
 		{
 			m_rewardStateCtrl.SetToUIStateExtra("Normal");
 			m_stateCtrl.SetToUIStateExtra("Gray");
-			m_redMark.SetActiveSafely(_1: false);
+			m_redMark.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void SetTitle(string _1)
+	public void SetTitle(string p1)
 	{
-		m_txtTitle.text = _1;
-		m_txtTitleGray.text = _1;
+		m_txtTitle.text = p1;
+		m_txtTitleGray.text = p1;
 	}
 
-	public void SetContent(string _1, int _1, DateTime _1)
+	public void SetContent(string p1, int p2, DateTime p3)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			m_txtContent.text = string.Empty;
 		}
 		else
 		{
-			string text = _1;
+			string text = p1;
 			if (text.Contains("{NAME}"))
 			{
-				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
-				string newValue = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey) : string.Empty);
+				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2);
+				string newValue = ((configDataCharacterInfo != null) ? ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey) : string.Empty);
 				text = text.Replace("{NAME}", newValue);
 			}
 			if (text.Contains("{DATE}"))
 			{
-				string newValue2 = $"{_1.Year:D4}/{_1.Month:D2}/{_1.Day:D2}";
+				string newValue2 = $"{p3.Year:D4}/{p3.Month:D2}/{p3.Day:D2}";
 				text = text.Replace("{DATE}", newValue2);
 			}
 			m_txtContent.text = text;
@@ -112,25 +112,25 @@ public class TravelBookAchievementCard : UIControllerBase
 		Invoke("RefreshLines", 0.05f);
 	}
 
-	public void SetRewardInfo(List<BagItem> _1)
+	public void SetRewardInfo(List<BagItem> p1)
 	{
-		BagItem bagItem = (_1.IsNullOrEmpty() ? null : _1.get_Item(0));
+		BagItem bagItem = (p1.IsNullOrEmpty() ? null : p1.get_Item(0));
 		if (bagItem == null)
 		{
-			m_rewardStateCtrl.gameObject.SetActiveSafely(_1: false);
+			m_rewardStateCtrl.gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		m_rewardStateCtrl.gameObject.SetActiveSafely(_1: true);
+		m_rewardStateCtrl.gameObject.SetActiveSafely(p2: true);
 		m_txtRewardAmount.SetTextSafely(bagItem.m_count);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(bagItem.m_itemId);
 		if (configDataItemInfo != null)
 		{
-			m_imgRewardIcon.SetActiveSafely(_1: true);
+			m_imgRewardIcon.SetActiveSafely(p2: true);
 			m_imgRewardIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
 		}
 		else
 		{
-			m_imgRewardIcon.SetActiveSafely(_1: false);
+			m_imgRewardIcon.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -149,11 +149,11 @@ public class TravelBookAchievementCard : UIControllerBase
 				gameObject = GameObjectInstanteUtil.Instantiate(m_prefabLine, m_lineLayout.transform);
 				m_lines.Add(gameObject);
 			}
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 		}
 		for (int j = num; j < m_lines.Count; j++)
 		{
-			m_lines.get_Item(j).SetActiveSafely(_1: false);
+			m_lines.get_Item(j).SetActiveSafely(p2: false);
 		}
 	}
 }

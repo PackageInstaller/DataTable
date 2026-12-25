@@ -1,5 +1,10 @@
 [
   {
+    "ID": 100200020,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1002/Prefab/playEFx_0_Hero1002_Combat_FightBackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
     "ID": 100200021,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1002/Prefab/playEFx_1_Hero1002_Combat_FightBackRootMotion.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
@@ -502,10 +507,5 @@
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1014/Prefab/PlayEFx_1_Hero1114_CastSkill02.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot",
     "IsFollow": true
-  },
-  {
-    "ID": 101400600,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1014/Prefab/PlayEFx_0_Hero1014_CastSkill03.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
   }
 ]

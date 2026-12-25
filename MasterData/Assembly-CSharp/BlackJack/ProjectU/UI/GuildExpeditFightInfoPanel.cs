@@ -47,30 +47,30 @@ public class GuildExpeditFightInfoPanel : MonoBehaviour
 		m_stateCtrl.SetToUIStateExtra("Close");
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		_1.AddComponent<GuildExpeditDynamicItemNew>().EventOnScrollCellIndex += OnScrollCellIndex;
+		p2.AddComponent<GuildExpeditDynamicItemNew>().EventOnScrollCellIndex += OnScrollCellIndex;
 	}
 
-	private void OnScrollCellIndex(GuildExpeditDynamicItemNew _1)
+	private void OnScrollCellIndex(GuildExpeditDynamicItemNew p1)
 	{
-		_1.ShowDynamicInfo((m_tempFightInfoList.Count > _1.ItemIndex) ? m_tempFightInfoList.get_Item(_1.ItemIndex) : null);
+		p1.ShowDynamicInfo((m_tempFightInfoList.Count > p1.ItemIndex) ? m_tempFightInfoList.get_Item(p1.ItemIndex) : null);
 	}
 
 	private List<GuildExpeditionFightInfo> GetFightInfoList()
 	{
 		m_tempFightInfoList.Clear();
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024oyd() == null)
 		{
 			return m_tempFightInfoList;
 		}
-		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC();
-		ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase?._0024AAC((m_bossInfo != null) ? m_bossInfo.ID : 0);
+		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = projectUPlayerContext.GamePlayer._0024oyd()._0024mBC();
+		ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase?._0024VbC((m_bossInfo != null) ? m_bossInfo.ID : 0);
 		if (iLBGuildExpeditionActivityBase == null || iLBExpeditionBossBase == null)
 		{
 			return m_tempFightInfoList;
 		}
-		List<GuildExpeditionFightInfo> list = iLBExpeditionBossBase._0024yaC();
+		List<GuildExpeditionFightInfo> list = iLBExpeditionBossBase._0024tbC();
 		int count = list.Count;
 		for (int i = 0; i < count; i++)
 		{
@@ -83,13 +83,13 @@ public class GuildExpeditFightInfoPanel : MonoBehaviour
 		return m_tempFightInfoList;
 	}
 
-	public void UpdateDynamicInfo(ConfigDataGuildExpeditionBossInfo _1)
+	public void UpdateDynamicInfo(ConfigDataGuildExpeditionBossInfo p1)
 	{
 		m_stateCtrl.SetToUIStateExtra("Show");
-		m_bossInfo = _1;
+		m_bossInfo = p1;
 		int num = GetFightInfoList()?.Count ?? 0;
 		m_teamDynamicView.totalCount = num;
-		m_teamDynamicView.RefillCellsFromEnd(_1: false);
+		m_teamDynamicView.RefillCellsFromEnd(p1: false);
 		m_teamDynamicNone.SetActiveSafely(num <= 0);
 	}
 }

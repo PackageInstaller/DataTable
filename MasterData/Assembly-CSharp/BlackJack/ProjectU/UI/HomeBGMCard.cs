@@ -43,21 +43,21 @@ public class HomeBGMCard : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Inflate(int _1, ConfigDataBgmSongInfo _1, int _1, int _1)
+	public void Inflate(int p1, ConfigDataBgmSongInfo p2, int p3, int p4)
 	{
-		DataIndex = _1;
-		m_txtName.SetTextSafely(_1.GetLocName());
-		if (!HomeBGMHelper.IsBGMUnlock(_1))
+		DataIndex = p1;
+		m_txtName.SetTextSafely(p2.GetLocName());
+		if (!HomeBGMHelper.IsBGMUnlock(p2))
 		{
 			SetStyle(eState.Lock);
 		}
-		else if (_1.ID == _1)
+		else if (p2.ID == p3)
 		{
-			SetStyle((DataIndex == _1) ? eState.PlayWhileSelect : eState.Play);
+			SetStyle((DataIndex == p4) ? eState.PlayWhileSelect : eState.Play);
 		}
 		else
 		{
-			SetStyle((DataIndex == _1) ? eState.Selected : eState.Normal);
+			SetStyle((DataIndex == p4) ? eState.Selected : eState.Normal);
 		}
 	}
 
@@ -67,20 +67,20 @@ public class HomeBGMCard : UIControllerBase
 		SetCardClickListener(null);
 	}
 
-	public void SetStyle(eState _1)
+	public void SetStyle(eState p1)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1.ToString());
+		m_stateCtrl.SetToUIStateExtra(p1.ToString());
 	}
 
-	public void SetCardClickListener(Action<UIControllerBase> _1)
+	public void SetCardClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btnCard", _1);
+		SetButtonClickListener("m_btnCard", p1);
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
-		if (!_1)
+		gameObject.SetActiveSafely(p1);
+		if (!p1)
 		{
 			Reset();
 		}

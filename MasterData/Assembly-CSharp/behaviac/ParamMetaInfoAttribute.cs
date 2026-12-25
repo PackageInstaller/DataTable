@@ -21,19 +21,19 @@ public class ParamMetaInfoAttribute : TypeMetaInfoAttribute
 	{
 	}
 
-	public ParamMetaInfoAttribute(string _1, string _1, string _1)
-		: base(_1, _1)
+	public ParamMetaInfoAttribute(string p1, string p2, string p3)
+		: base(p1, p2)
 	{
-		_0024Fb = _1;
+		_0024Fb = p3;
 		_0024gb = float.MinValue;
 		_0024Gb = float.MaxValue;
 	}
 
-	public ParamMetaInfoAttribute(string _1, string _1, string _1, float _1, float _1)
-		: base(_1, _1)
+	public ParamMetaInfoAttribute(string p1, string p2, string p3, float p4, float p5)
+		: base(p1, p2)
 	{
-		_0024Fb = _1;
-		_0024gb = _1;
-		_0024Gb = _1;
+		_0024Fb = p3;
+		_0024gb = p4;
+		_0024Gb = p5;
 	}
 }

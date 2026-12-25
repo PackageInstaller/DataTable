@@ -192,23 +192,23 @@ public class UILineRenderer : UIPrimitiveBase
 		}
 	}
 
-	private void PopulateMesh(VertexHelper _1, Vector2[] _1)
+	private void PopulateMesh(VertexHelper p1, Vector2[] p2)
 	{
-		if (BezierMode != BezierType.None && BezierMode != BezierType.Catenary && _1.Length > 3)
+		if (BezierMode != BezierType.None && BezierMode != BezierType.Catenary && p2.Length > 3)
 		{
 			BezierPath bezierPath = new BezierPath();
-			bezierPath.SetControlPoints(_1);
+			bezierPath.SetControlPoints(p2);
 			bezierPath.SegmentsPerCurve = bezierSegmentsPerCurve;
-			_1 = (BezierMode switch
+			p2 = (BezierMode switch
 			{
 				BezierType.Basic => bezierPath.GetDrawingPoints0(), 
 				BezierType.Improved => bezierPath.GetDrawingPoints1(), 
 				_ => bezierPath.GetDrawingPoints2(), 
 			}).ToArray();
 		}
-		if (BezierMode == BezierType.Catenary && _1.Length == 2)
+		if (BezierMode == BezierType.Catenary && p2.Length == 2)
 		{
-			_1 = new CableCurve(_1)
+			p2 = new CableCurve(p2)
 			{
 				slack = Resoloution,
 				steps = BezierSegmentsPerCurve
@@ -216,10 +216,10 @@ public class UILineRenderer : UIPrimitiveBase
 		}
 		if (ImproveResolution != ResolutionMode.None)
 		{
-			_1 = IncreaseResolution(_1);
+			p2 = IncreaseResolution(p2);
 		}
 		m_drawingPoints.Clear();
-		m_drawingPoints.AddRange(_1);
+		m_drawingPoints.AddRange(p2);
 		float num = ((!relativeSize) ? 1f : rectTransform.rect.width);
 		float num2 = ((!relativeSize) ? 1f : rectTransform.rect.height);
 		float num3 = (0f - rectTransform.pivot.x) * num;
@@ -227,10 +227,10 @@ public class UILineRenderer : UIPrimitiveBase
 		List<UIVertex[]> list = new List<UIVertex[]>();
 		if (lineList)
 		{
-			for (int i = 1; i < _1.Length; i += 2)
+			for (int i = 1; i < p2.Length; i += 2)
 			{
-				Vector2 vector = _1[i - 1];
-				Vector2 vector2 = _1[i];
+				Vector2 vector = p2[i - 1];
+				Vector2 vector2 = p2[i];
 				vector = new Vector2(vector.x * num + num3, vector.y * num2 + num4);
 				vector2 = new Vector2(vector2.x * num + num3, vector2.y * num2 + num4);
 				if (lineCaps)
@@ -246,10 +246,10 @@ public class UILineRenderer : UIPrimitiveBase
 		}
 		else
 		{
-			for (int j = 1; j < _1.Length; j++)
+			for (int j = 1; j < p2.Length; j++)
 			{
-				Vector2 vector3 = _1[j - 1];
-				Vector2 vector4 = _1[j];
+				Vector2 vector3 = p2[j - 1];
+				Vector2 vector4 = p2[j];
 				vector3 = new Vector2(vector3.x * num + num3, vector3.y * num2 + num4);
 				vector4 = new Vector2(vector4.x * num + num3, vector4.y * num2 + num4);
 				if (lineCaps && j == 1)
@@ -257,7 +257,7 @@ public class UILineRenderer : UIPrimitiveBase
 					list.Add(CreateLineCap(vector3, vector4, SegmentType.Start));
 				}
 				list.Add(CreateLineSegment(vector3, vector4, SegmentType.Middle));
-				if (lineCaps && j == _1.Length - 1)
+				if (lineCaps && j == p2.Length - 1)
 				{
 					list.Add(CreateLineCap(vector3, vector4, SegmentType.End));
 				}
@@ -311,51 +311,51 @@ public class UILineRenderer : UIPrimitiveBase
 						list.get_Item(k + 1)[0],
 						list.get_Item(k + 1)[1]
 					};
-					_1.AddUIVertexQuad(verts);
+					p1.AddUIVertexQuad(verts);
 				}
 			}
-			_1.AddUIVertexQuad(list.get_Item(k));
+			p1.AddUIVertexQuad(list.get_Item(k));
 		}
-		if (_1.currentVertCount > 64000)
+		if (p1.currentVertCount > 64000)
 		{
-			Debug.LogError("Max Verticies size is 64000, current mesh vertcies count is [" + _1.currentVertCount + "] - Cannot Draw");
-			_1.Clear();
+			Debug.LogError("Max Verticies size is 64000, current mesh vertcies count is [" + p1.currentVertCount + "] - Cannot Draw");
+			p1.Clear();
 		}
 	}
 
-	protected override void OnPopulateMesh(VertexHelper _1)
+	protected override void OnPopulateMesh(VertexHelper p1)
 	{
 		if (m_points != null && m_points.Length != 0)
 		{
 			GeneratedUVs();
-			_1.Clear();
-			PopulateMesh(_1, m_points);
+			p1.Clear();
+			PopulateMesh(p1, m_points);
 		}
 		else if (m_segments != null && m_segments.Count > 0)
 		{
 			GeneratedUVs();
-			_1.Clear();
+			p1.Clear();
 			for (int i = 0; i < m_segments.Count; i++)
 			{
-				Vector2[] array = m_segments.get_Item(i);
-				PopulateMesh(_1, array);
+				Vector2[] p2 = m_segments.get_Item(i);
+				PopulateMesh(p1, p2);
 			}
 		}
 	}
 
-	private UIVertex[] CreateLineCap(Vector2 _1, Vector2 _1, SegmentType _1)
+	private UIVertex[] CreateLineCap(Vector2 p1, Vector2 p2, SegmentType p3)
 	{
-		switch (_1)
+		switch (p3)
 		{
 		case SegmentType.Start:
 		{
-			Vector2 vector2 = _1 - (_1 - _1).normalized * lineThickness / 2f;
-			return CreateLineSegment(vector2, _1, SegmentType.Start);
+			Vector2 p5 = p1 - (p2 - p1).normalized * lineThickness / 2f;
+			return CreateLineSegment(p5, p1, SegmentType.Start);
 		}
 		case SegmentType.End:
 		{
-			Vector2 vector = _1 + (_1 - _1).normalized * lineThickness / 2f;
-			return CreateLineSegment(_1, vector, SegmentType.End);
+			Vector2 p4 = p2 + (p2 - p1).normalized * lineThickness / 2f;
+			return CreateLineSegment(p2, p4, SegmentType.End);
 		}
 		default:
 			Debug.LogError("Bad SegmentType passed in to CreateLineCap. Must be SegmentType.Start or SegmentType.End");
@@ -363,24 +363,24 @@ public class UILineRenderer : UIPrimitiveBase
 		}
 	}
 
-	protected virtual UIVertex[] CreateLineSegment(Vector2 _1, Vector2 _1, SegmentType _1, UIVertex[] _1 = null)
+	protected virtual UIVertex[] CreateLineSegment(Vector2 p1, Vector2 p2, SegmentType p3, UIVertex[] p4 = null)
 	{
-		Vector2 vector = new Vector2(_1.y - _1.y, _1.x - _1.x).normalized * lineThickness / 2f;
+		Vector2 vector = new Vector2(p1.y - p2.y, p2.x - p1.x).normalized * lineThickness / 2f;
 		Vector2 zero = Vector2.zero;
 		Vector2 zero2 = Vector2.zero;
-		if (_1 != null)
+		if (p4 != null)
 		{
-			zero = new Vector2(_1[3].position.x, _1[3].position.y);
-			zero2 = new Vector2(_1[2].position.x, _1[2].position.y);
+			zero = new Vector2(p4[3].position.x, p4[3].position.y);
+			zero2 = new Vector2(p4[2].position.x, p4[2].position.y);
 		}
 		else
 		{
-			zero = _1 - vector;
-			zero2 = _1 + vector;
+			zero = p1 - vector;
+			zero2 = p1 + vector;
 		}
-		Vector2 vector2 = _1 + vector;
-		Vector2 vector3 = _1 - vector;
-		return _1 switch
+		Vector2 vector2 = p2 + vector;
+		Vector2 vector3 = p2 - vector;
+		return p3 switch
 		{
 			SegmentType.Start => SetVbo(new Vector2[4] { zero, zero2, vector2, vector3 }, startUvs), 
 			SegmentType.End => SetVbo(new Vector2[4] { zero, zero2, vector2, vector3 }, endUvs), 
@@ -421,11 +421,11 @@ public class UILineRenderer : UIPrimitiveBase
 		fullUvs = new Vector2[4] { UV_TOP_LEFT, UV_BOTTOM_LEFT, UV_BOTTOM_RIGHT, UV_TOP_RIGHT };
 	}
 
-	protected override void ResolutionToNativeSize(float _1)
+	protected override void ResolutionToNativeSize(float p1)
 	{
 		if (UseNativeSize)
 		{
-			m_Resolution = _1 / (activeSprite.rect.width / pixelsPerUnit);
+			m_Resolution = p1 / (activeSprite.rect.width / pixelsPerUnit);
 			lineThickness = activeSprite.rect.height / pixelsPerUnit;
 		}
 	}
@@ -446,16 +446,16 @@ public class UILineRenderer : UIPrimitiveBase
 		return Points.Length;
 	}
 
-	public Vector2 GetPosition(int _1, int _1 = 0)
+	public Vector2 GetPosition(int p1, int p2 = 0)
 	{
-		if (_1 > 0)
+		if (p2 > 0)
 		{
-			return Segments.get_Item(_1 - 1)[_1 - 1];
+			return Segments.get_Item(p2 - 1)[p1 - 1];
 		}
 		if (Segments.Count > 0)
 		{
 			int num = 0;
-			int num2 = _1;
+			int num2 = p1;
 			foreach (Vector2[] segment in Segments)
 			{
 				if (num2 - segment.Length > 0)
@@ -468,19 +468,19 @@ public class UILineRenderer : UIPrimitiveBase
 			}
 			return Segments.get_Item(num)[num2 - 1];
 		}
-		return Points[_1 - 1];
+		return Points[p1 - 1];
 	}
 
-	public Vector2 GetPositionBySegment(int _1, int _1)
+	public Vector2 GetPositionBySegment(int p1, int p2)
 	{
-		return Segments.get_Item(_1)[_1 - 1];
+		return Segments.get_Item(p2)[p1 - 1];
 	}
 
-	public Vector2 GetClosestPoint(Vector2 _1, Vector2 _1, Vector2 _1)
+	public Vector2 GetClosestPoint(Vector2 p1, Vector2 p2, Vector2 p3)
 	{
-		Vector2 lhs = _1 - _1;
-		Vector2 vector = _1 - _1;
+		Vector2 lhs = p3 - p1;
+		Vector2 vector = p2 - p1;
 		float num = Mathf.Clamp01(Vector2.Dot(lhs, vector.normalized) / vector.magnitude);
-		return _1 + vector * num;
+		return p1 + vector * num;
 	}
 }

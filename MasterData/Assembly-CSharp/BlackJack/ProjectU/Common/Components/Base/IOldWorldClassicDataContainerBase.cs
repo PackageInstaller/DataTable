@@ -6,23 +6,23 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IOldWorldClassicDataContainerBase
 {
-	bool _0024ddE();
+	bool _0024TeE();
 
-	void _0024DdE(bool _1);
+	void _0024ueE(bool p1);
 
-	List<GameFunctionType> _0024edE();
+	List<GameFunctionType> _0024UeE();
 
-	void _0024EdE(GameFunctionType _1);
+	void _0024veE(GameFunctionType p1);
 
-	void _0024fdE();
+	void _0024VeE();
 
-	List<List<GameFunctionType>> _0024FdE();
+	List<List<GameFunctionType>> _0024weE();
 
-	void _0024gdE(List<GameFunctionType> _1);
+	void _0024WeE(List<GameFunctionType> p1);
 
-	void _0024GdE();
+	void _0024xeE();
 
-	void _0024hdE(DateTime _1);
+	void _0024XeE(DateTime p1);
 
-	DateTime _0024HdE();
+	DateTime _0024yeE();
 }

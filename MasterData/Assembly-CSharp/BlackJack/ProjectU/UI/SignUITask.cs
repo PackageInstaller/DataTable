@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SignUITask(string _1) : UITask(typeof(SignUITask).Name)
+public sealed class SignUITask(string p1) : UITask(typeof(SignUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -40,11 +40,11 @@ public sealed class SignUITask(string _1) : UITask(typeof(SignUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SignUITask StartTask(UIIntent _1, Action _1 = null)
+	public static SignUITask StartTask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SignUITask).Name);
-		uIIntentReturnable.SetParam("actionOnEnd", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is SignUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SignUITask).Name);
+		uIIntentReturnable.SetParam("actionOnEnd", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is SignUITask result))
 		{
 			Debug.LogError("start SignUITask error! ");
 			return null;
@@ -52,11 +52,11 @@ public sealed class SignUITask(string _1) : UITask(typeof(SignUITask).Name)
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeParams(_1 as UIIntentCustom);
+		AnalyzeParams(p1 as UIIntentCustom);
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -69,22 +69,22 @@ public sealed class SignUITask(string _1) : UITask(typeof(SignUITask).Name)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeParams(_1 as UIIntentCustom);
+		AnalyzeParams(p1 as UIIntentCustom);
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyzeParams(UIIntentCustom _1)
+	private void AnalyzeParams(UIIntentCustom p1)
 	{
-		m_actionOnEnd = _1.GetClassParam<Action>("actionOnEnd");
+		m_actionOnEnd = p1.GetClassParam<Action>("actionOnEnd");
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -170,17 +170,17 @@ public sealed class SignUITask(string _1) : UITask(typeof(SignUITask).Name)
 
 	private void OnTodaySignItemClick()
 	{
-		OnTodaySign(false);
+		OnTodaySign(p1: false);
 	}
 
-	private void OnTodaySignBoxClick(ItemType _1, int _1, int _1)
+	private void OnTodaySignBoxClick(ItemType p1, int p2, int p3)
 	{
-		OnTodaySign(_1: true, _1, _1, _1);
+		OnTodaySign(p1: true, p1, p2, p3);
 	}
 
-	private void OnTodaySign(bool _1, ItemType _1 = ItemType.ItemType_Item, int _1 = 0, int _1 = 0)
+	private void OnTodaySign(bool p1, ItemType p2 = ItemType.ItemType_Item, int p3 = 0, int p4 = 0)
 	{
-		if (m_playerContext.GamePlayer._0024ssD())
+		if (m_playerContext.GamePlayer._0024utD())
 		{
 			EverydaySignNetTask everydaySignNetTask = new EverydaySignNetTask();
 			everydaySignNetTask.EventOnStop += (Task task) =>
@@ -194,13 +194,13 @@ public sealed class SignUITask(string _1) : UITask(typeof(SignUITask).Name)
 						{
 							ShowRewardUITask.StartUITask(new List<BagItem> { returnTask.Rewards });
 							UpdateView();
-							m_mainCtrl.EnableCloseButton(_1: true);
+							m_mainCtrl.EnableCloseButton(p1: true);
 						});
 					}
 				}
 				else
 				{
-					m_mainCtrl.EnableCloseButton(_1: true);
+					m_mainCtrl.EnableCloseButton(p1: true);
 					CommonUtility.ShowErrorCodeStringInfo(returnTask.Result);
 				}
 			};

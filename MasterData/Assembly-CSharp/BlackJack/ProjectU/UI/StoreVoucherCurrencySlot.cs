@@ -24,22 +24,22 @@ public class StoreVoucherCurrencySlot : UIControllerBase, IPointerClickHandler, 
 		m_tipBtn.AddClickListener(OnTipBtnClick);
 	}
 
-	public void SetShowState(bool _1)
+	public void SetShowState(bool p1)
 	{
-		m_showIfHaveVoucher = _1;
+		m_showIfHaveVoucher = p1;
 		Refresh();
 	}
 
 	public void Refresh()
 	{
-		int num = GameStaticVar.gamePlayer._0024iJD();
+		int num = GameStaticVar.gamePlayer._0024kKD();
 		m_txtValue.SetTextSafely(num);
 		gameObject.SetActiveSafely(m_showIfHaveVoucher && num > 0);
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
-		MessageBox.Show(StringTableId.StringTableId_VoucherUseTip.GetString().Replace("\\n", "\n"), null, MessageBoxType.Normal, _1: true);
+		MessageBox.Show(StringTableId.StringTableId_VoucherUseTip.GetString().Replace("\\n", "\n"), null, MessageBoxType.Normal, p4: true);
 	}
 
 	private void OnTipBtnClick()

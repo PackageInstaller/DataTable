@@ -69,18 +69,18 @@ public class ScrollSnapCenter : MonoBehaviour, IBeginDragHandler, IEventSystemHa
 		}
 	}
 
-	public void SetItemCount(int _1)
+	public void SetItemCount(int p1)
 	{
-		m_itemCount = _1;
+		m_itemCount = p1;
 		if (m_scrollRect != null)
 		{
 			if (m_scrollSnapDir == ScrollSnapDirection.Horizontal)
 			{
-				m_scrollRect.content.sizeDelta = new Vector2((float)(_1 - 1) * m_itemSize + m_scrollRect.viewport.rect.width, m_scrollRect.content.sizeDelta.y);
+				m_scrollRect.content.sizeDelta = new Vector2((float)(p1 - 1) * m_itemSize + m_scrollRect.viewport.rect.width, m_scrollRect.content.sizeDelta.y);
 			}
 			else
 			{
-				m_scrollRect.content.sizeDelta = new Vector2(m_scrollRect.content.sizeDelta.x, (float)(_1 - 1) * m_itemSize + m_scrollRect.viewport.rect.height);
+				m_scrollRect.content.sizeDelta = new Vector2(m_scrollRect.content.sizeDelta.x, (float)(p1 - 1) * m_itemSize + m_scrollRect.viewport.rect.height);
 			}
 		}
 	}
@@ -90,13 +90,13 @@ public class ScrollSnapCenter : MonoBehaviour, IBeginDragHandler, IEventSystemHa
 		return m_itemCount;
 	}
 
-	public Vector2 ComputeItemPosition(int _1)
+	public Vector2 ComputeItemPosition(int p1)
 	{
 		if (m_scrollSnapDir == ScrollSnapDirection.Horizontal)
 		{
-			return new Vector2((float)_1 * m_itemSize + m_scrollRect.viewport.rect.width * 0.5f, 0f);
+			return new Vector2((float)p1 * m_itemSize + m_scrollRect.viewport.rect.width * 0.5f, 0f);
 		}
-		return new Vector2(0f, 0f - ((float)_1 * m_itemSize + m_scrollRect.viewport.rect.height * 0.5f));
+		return new Vector2(0f, 0f - ((float)p1 * m_itemSize + m_scrollRect.viewport.rect.height * 0.5f));
 	}
 
 	public int GetCenterItemIndexUnclamped()
@@ -131,12 +131,12 @@ public class ScrollSnapCenter : MonoBehaviour, IBeginDragHandler, IEventSystemHa
 		return num;
 	}
 
-	public void Snap(int _1, bool _1 = true)
+	public void Snap(int p1, bool p2 = true)
 	{
 		if (!(m_scrollRect == null))
 		{
-			Snap(ComputeSnapCenterPosition(_1));
-			if (!_1)
+			Snap(ComputeSnapCenterPosition(p1));
+			if (!p2)
 			{
 				m_scrollRect.content.anchoredPosition = m_snapPosition;
 				m_isSnaping = false;
@@ -185,29 +185,29 @@ public class ScrollSnapCenter : MonoBehaviour, IBeginDragHandler, IEventSystemHa
 		return num;
 	}
 
-	private Vector2 ComputeSnapCenterPosition(int _1)
+	private Vector2 ComputeSnapCenterPosition(int p1)
 	{
 		if (m_scrollSnapDir == ScrollSnapDirection.Horizontal)
 		{
-			return new Vector2((float)_1 * (0f - m_itemSize), m_scrollRect.content.anchoredPosition.y);
+			return new Vector2((float)p1 * (0f - m_itemSize), m_scrollRect.content.anchoredPosition.y);
 		}
-		return new Vector2(m_scrollRect.content.anchoredPosition.x, (float)_1 * m_itemSize);
+		return new Vector2(m_scrollRect.content.anchoredPosition.x, (float)p1 * m_itemSize);
 	}
 
-	private void Snap(Vector2 _1)
+	private void Snap(Vector2 p1)
 	{
-		m_snapPosition = _1;
+		m_snapPosition = p1;
 		m_scrollRect.velocity = Vector2.zero;
 		m_isSnaping = true;
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
 		m_isSnaping = false;
 		m_beginDragPosition = m_scrollRect.content.anchoredPosition;
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		m_endFragPosition = m_scrollRect.content.anchoredPosition;
 		if (m_scrollSnapPageType == ScrollSnapPageType.HalfOfItem)

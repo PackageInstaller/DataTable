@@ -73,14 +73,14 @@ public class AppointBorrowUIController : UIControllerBase
 	[AutoBind("./Content/StrengthGroup/PasteButton", AutoBindAttribute.InitState.NotInit, false)]
 	private ButtonEx m_foodBoxAllocateBtn;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(AppointInfo _1)
+	public void UpdatePanel(AppointInfo p1)
 	{
-		m_appointInfo = _1;
+		m_appointInfo = p1;
 		ShowTitle();
 		ShowList();
 	}
@@ -109,27 +109,27 @@ public class AppointBorrowUIController : UIControllerBase
 		});
 	}
 
-	private void OnItemClick(AppointBorrowItemCtrl _1)
+	private void OnItemClick(AppointBorrowItemCtrl p1)
 	{
 		if (EventOnItemClick != null)
 		{
-			EventOnItemClick(_1);
+			EventOnItemClick(p1);
 		}
 	}
 
-	private void OnBorrowClick(AppointBorrowItemCtrl _1)
+	private void OnBorrowClick(AppointBorrowItemCtrl p1)
 	{
 		if (EventOnBorrowCb != null)
 		{
-			EventOnBorrowCb(_1);
+			EventOnBorrowCb(p1);
 		}
 	}
 
-	private ConfigDataSecretsInfo GetSecretsInfo(SecretsCopyType _1)
+	private ConfigDataSecretsInfo GetSecretsInfo(SecretsCopyType p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataSecretsInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSecretsInfo())
 		{
-			if (item.Value.CopyType == _1)
+			if (item.Value.CopyType == p1)
 			{
 				return item.Value;
 			}
@@ -137,9 +137,9 @@ public class AppointBorrowUIController : UIControllerBase
 		return null;
 	}
 
-	private ConfigDataAppointInfo GetAppointConf(SecretsCopyType _1)
+	private ConfigDataAppointInfo GetAppointConf(SecretsCopyType p1)
 	{
-		GameFunctionType gameFunctionType = UnchartedUIUtility.AdaptGameFunctionType(_1);
+		GameFunctionType gameFunctionType = UnchartedUIUtility.AdaptGameFunctionType(p1);
 		foreach (KeyValuePair<int, ConfigDataAppointInfo> item in ConfigDataLoader.Instance.GetAllConfigDataAppointInfo())
 		{
 			if (item.Value.FunctionType == gameFunctionType)
@@ -163,25 +163,25 @@ public class AppointBorrowUIController : UIControllerBase
 	private void ShowTitle()
 	{
 		m_currencyUICtrl.ShowTitle();
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_EngeryFishItemId);
-		int num2 = GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Item);
-		m_hasCountText.text = num2.ToString();
-		m_FishText.text = GameStaticVar.gamePlayer._0024btd().ToString();
-		m_foodBoxEnergyText.SetTextSafely(GameStaticVar.gamePlayer._0024ziD());
-		m_foodBox2AppointEnergyText.SetTextSafely(GameStaticVar.gamePlayer._0024Btd());
-		int  = 0;
-		AppointUtils.GetAppointTotalCount(out var _2, out );
-		m_curTDailyRemainText.text = _2 + "/" + ;
-		AppointUtils.GetTotalCount(out _2, out );
-		m_highText.text = _2 + "/" + ;
-		MonthCard monthCard = GameStaticVar.gamePlayer._0024aZD(2);
+		int p = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_EngeryFishItemId);
+		int num = GameStaticVar.gamePlayer._0024Sud(p, ItemType.ItemType_Item);
+		m_hasCountText.text = num.ToString();
+		m_FishText.text = GameStaticVar.gamePlayer._0024dud().ToString();
+		m_foodBoxEnergyText.SetTextSafely(GameStaticVar.gamePlayer._0024bJD());
+		m_foodBox2AppointEnergyText.SetTextSafely(GameStaticVar.gamePlayer._0024Dud());
+		int p2 = 0;
+		AppointUtils.GetAppointTotalCount(out var p3, out p2);
+		m_curTDailyRemainText.text = p3 + "/" + p2;
+		AppointUtils.GetTotalCount(out p3, out p2);
+		m_highText.text = p3 + "/" + p2;
+		MonthCard monthCard = GameStaticVar.gamePlayer._0024cAe(2);
 		if (monthCard != null)
 		{
 			m_borrowText.SetActiveSafely(monthCard.ExpiredTime >= GameStaticVar.playerContext.GetCurrServerTime());
 		}
 		else
 		{
-			m_borrowText.SetActiveSafely(_1: false);
+			m_borrowText.SetActiveSafely(p2: false);
 		}
 	}
 }

@@ -6,14 +6,14 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class YunShanDataSection : YunShanDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		YunShanDataSectionNtf yunShanDataSectionNtf = _1 as YunShanDataSectionNtf;
-		_0024Kcb((ushort)yunShanDataSectionNtf.Version, (ushort)yunShanDataSectionNtf.Version);
+		YunShanDataSectionNtf yunShanDataSectionNtf = p1 as YunShanDataSectionNtf;
+		_0024PCb((ushort)yunShanDataSectionNtf.Version, (ushort)yunShanDataSectionNtf.Version);
 		foreach (ProYunShanEntryInfo entry in yunShanDataSectionNtf.Entries)
 		{
-			YunShanEntryInfo yunShanEntryInfo = PBTransformer._0024dhB(entry);
+			YunShanEntryInfo yunShanEntryInfo = PBTransformer._0024KHB(entry);
 			m_entries.Add(yunShanEntryInfo.Id, yunShanEntryInfo);
 		}
 	}

@@ -1,5 +1,30 @@
 [
   {
+    "ID": 611150101,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "Combat_CastSkill01_3C",
+    "SkillSound": 611150100,
+    "AttackWeapon": [
+      "WeaponType_BroadSword",
+      "WeaponType_BroadSword",
+      "WeaponType_BroadSword"
+    ],
+    "AttackAngle": [
+      "AttackAngleType_Stab",
+      "AttackAngleType_Slash",
+      "AttackAngleType_Slash",
+      "AttackAngleType_Slash"
+    ],
+    "AttackStrength": [
+      "AttackStrengthType_Hvy",
+      "AttackStrengthType_Med",
+      "AttackStrengthType_Lit",
+      "AttackStrengthType_Med"
+    ],
+    "SkillAnnounce3CTimelineId": 11500010
+  },
+  {
     "ID": 611150200,
     "ShowFlash": true,
     "ReturnToIdle": true,
@@ -2313,18 +2338,5 @@
     ],
     "SkillSound": 600000031,
     "StartEffect": 120400051
-  },
-  {
-    "ID": 611204152,
-    "ReturnToIdle": true,
-    "Animation": "SkillAnnounce",
-    "OnHitEffect": [
-      26800004
-    ],
-    "BloodDamageShow": [
-      100
-    ],
-    "SkillSound": 600000031,
-    "StartEffect": 120400032
   }
 ]

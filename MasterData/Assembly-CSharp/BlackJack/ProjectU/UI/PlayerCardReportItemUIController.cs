@@ -40,11 +40,11 @@ public class PlayerCardReportItemUIController : UIControllerBase
 	[AutoBind("./RankGroup/NoneGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_noneGroup;
 
-	public void ShowView(PeakArenaInfo _1, bool _1, int _1)
+	public void ShowView(PeakArenaInfo p1, bool p2, int p3)
 	{
-		m_arenaInfo = _1;
-		m_isMyself = _1;
-		m_index = _1;
+		m_arenaInfo = p1;
+		m_isMyself = p2;
+		m_index = p3;
 		ShowInternal();
 	}
 
@@ -59,7 +59,7 @@ public class PlayerCardReportItemUIController : UIControllerBase
 		m_sessionNumberText.text = ((configDataPeakArenaSeasonInfo != null) ? configDataPeakArenaSeasonInfo.PlayOffSeasonNum.ToString() : m_arenaInfo.SeasonId.ToString());
 		m_textNum.text = m_arenaInfo.Score.ToString();
 		m_textNum.SetActiveSafely(m_arenaInfo.Grade >= 16);
-		PeakArenaUtils.AttachGradeIcon(m_arenaInfo.Grade, m_gradeIconDummy.transform, _1: true);
+		PeakArenaUtils.AttachGradeIcon(m_arenaInfo.Grade, m_gradeIconDummy.transform, p3: true);
 		int playOffRank = m_arenaInfo.PlayOffRank;
 		if (playOffRank == 0)
 		{
@@ -73,7 +73,7 @@ public class PlayerCardReportItemUIController : UIControllerBase
 		else
 		{
 			m_rankGroup.SetToUIStateExtra("RegularRank");
-			m_rankText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOGrade), m_arenaInfo.PlayOffRank);
+			m_rankText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaKOGrade), m_arenaInfo.PlayOffRank);
 		}
 		int num = m_index % 2;
 		m_panelState.SetToUIStateExtra((num == 0) ? "WithWhiteBG" : "WithOrangeBG");

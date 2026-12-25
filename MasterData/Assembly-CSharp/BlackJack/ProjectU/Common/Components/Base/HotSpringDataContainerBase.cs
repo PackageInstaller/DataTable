@@ -4,86 +4,86 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class HotSpringDataContainerBase : IHotSpringDataContainerBase
 {
-	private HotSpringDataSectionBase _0024Ssb;
+	private HotSpringDataSectionBase _0024pSb;
 
-	public virtual void _0024NED(HotSpringDataSectionBase _1)
+	public virtual void _0024PFD(HotSpringDataSectionBase p1)
 	{
-		_0024Ssb = _1;
+		_0024pSb = p1;
 	}
 
-	public void _0024oAE()
+	public void _0024dcE()
 	{
-		_0024Ssb._0024zvc();
+		_0024pSb._0024uwc();
 	}
 
-	public int _0024OAE(int _1)
+	public int _0024DcE(int p1)
 	{
-		_0024Ssb.m_levelScores.TryGetValue(_1, out var value);
+		_0024pSb.m_levelScores.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public void _0024pAE(int _1, int _1)
+	public void _0024ecE(int p1, int p2)
 	{
-		_0024Ssb.m_levelScores.set_Item(_1, _1);
-		_0024Ssb._0024uGd();
+		_0024pSb.m_levelScores.set_Item(p1, p2);
+		_0024pSb._0024wHd();
 	}
 
-	public int _0024PAE(int _1)
+	public int _0024EcE(int p1)
 	{
-		if (!_0024Ssb.m_roleInfos.TryGetValue(_1, out var value))
+		if (!_0024pSb.m_roleInfos.TryGetValue(p1, out var value))
 		{
 			return 0;
 		}
 		return value.Feeling;
 	}
 
-	public HotSpringRoleInfo _0024qAE(int _1)
+	public HotSpringRoleInfo _0024fcE(int p1)
 	{
-		_0024Ssb.m_roleInfos.TryGetValue(_1, out var value);
+		_0024pSb.m_roleInfos.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public void _0024QAE(int _1, int _1, int _1, int _1, int _1)
+	public void _0024FcE(int p1, int p2, int p3, int p4, int p5)
 	{
-		if (!_0024Ssb.m_roleInfos.TryGetValue(_1, out var value))
+		if (!_0024pSb.m_roleInfos.TryGetValue(p1, out var value))
 		{
 			value = new HotSpringRoleInfo
 			{
-				RoleId = _1
+				RoleId = p1
 			};
-			_0024Ssb.m_roleInfos.Add(_1, value);
+			_0024pSb.m_roleInfos.Add(p1, value);
 		}
 		value.MeetCount++;
-		value.HeartCount = _1;
-		value.FinishWishCount = _1;
-		value.FinishTimeLimitWishCount = _1;
-		value.Feeling = _1;
-		_0024Ssb._0024uGd();
+		value.HeartCount = p2;
+		value.FinishWishCount = p3;
+		value.FinishTimeLimitWishCount = p4;
+		value.Feeling = p5;
+		_0024pSb._0024wHd();
 	}
 
-	public bool _0024rAE(int _1, int _1)
+	public bool _0024gcE(int p1, int p2)
 	{
-		if (!_0024Ssb.m_roleInfos.TryGetValue(_1, out var value))
+		if (!_0024pSb.m_roleInfos.TryGetValue(p1, out var value))
 		{
 			return false;
 		}
-		return value.FeelingRewardRecords.Contains(_1);
+		return value.FeelingRewardRecords.Contains(p2);
 	}
 
-	public void _0024RAE(int _1, int _1)
+	public void _0024GcE(int p1, int p2)
 	{
-		if (_0024Ssb.m_roleInfos.TryGetValue(_1, out var value) && value.FeelingRewardRecords.Add(_1))
+		if (_0024pSb.m_roleInfos.TryGetValue(p1, out var value) && value.FeelingRewardRecords.Add(p2))
 		{
-			_0024Ssb._0024uGd();
+			_0024pSb._0024wHd();
 		}
 	}
 
-	public int _0024sAE(int _1)
+	public int _0024hcE(int p1)
 	{
 		int num = 0;
-		foreach (HotSpringRoleInfo value in _0024Ssb.m_roleInfos.Values)
+		foreach (HotSpringRoleInfo value in _0024pSb.m_roleInfos.Values)
 		{
-			if (value.Feeling >= _1)
+			if (value.Feeling >= p1)
 			{
 				num++;
 			}
@@ -91,41 +91,41 @@ public class HotSpringDataContainerBase : IHotSpringDataContainerBase
 		return num;
 	}
 
-	public int _0024SAE()
+	public int _0024HcE()
 	{
-		return _0024Ssb.StartLevelId;
+		return _0024pSb.StartLevelId;
 	}
 
-	public int _0024tAE()
+	public int _0024icE()
 	{
-		return _0024Ssb.StartRandomSeed;
+		return _0024pSb.StartRandomSeed;
 	}
 
-	public bool _0024TAE(int _1)
+	public bool _0024IcE(int p1)
 	{
-		return _0024Ssb.m_randomRoles.Contains(_1);
+		return _0024pSb.m_randomRoles.Contains(p1);
 	}
 
-	public void _0024uAE(int _1, int _1, List<int> _1)
+	public void _0024jcE(int p1, int p2, List<int> p3)
 	{
-		_0024Ssb.StartLevelId = _1;
-		_0024Ssb.StartRandomSeed = _1;
-		if (_1 != null)
+		_0024pSb.StartLevelId = p1;
+		_0024pSb.StartRandomSeed = p2;
+		if (p3 != null)
 		{
-			_0024Ssb.m_randomRoles.Clear();
-			foreach (int item in _1)
+			_0024pSb.m_randomRoles.Clear();
+			foreach (int item in p3)
 			{
-				_0024Ssb.m_randomRoles.Add(item);
+				_0024pSb.m_randomRoles.Add(item);
 			}
 		}
-		_0024Ssb._0024uGd();
+		_0024pSb._0024wHd();
 	}
 
-	public void _0024UAE()
+	public void _0024JcE()
 	{
-		_0024Ssb.StartLevelId = 0;
-		_0024Ssb.StartRandomSeed = 0;
-		_0024Ssb.m_randomRoles.Clear();
-		_0024Ssb._0024uGd();
+		_0024pSb.StartLevelId = 0;
+		_0024pSb.StartRandomSeed = 0;
+		_0024pSb.m_randomRoles.Clear();
+		_0024pSb._0024wHd();
 	}
 }

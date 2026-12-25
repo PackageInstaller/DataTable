@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class EightDiagramRewardInfo
 {
 	[CompilerGenerated]
-	private int _0024XeA;
+	private int _0024PEA;
 
 	[CompilerGenerated]
-	private bool _0024yeA;
+	private bool _0024qEA;
 
 	[CompilerGenerated]
-	private bool _0024YeA;
+	private bool _0024QEA;
 
 	public int LevelId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024XeA;
+			return _0024PEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XeA = value;
+			_0024PEA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class EightDiagramRewardInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yeA;
+			return _0024qEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yeA = value;
+			_0024qEA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class EightDiagramRewardInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YeA;
+			return _0024QEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YeA = value;
+			_0024QEA = value;
 		}
 	}
 }

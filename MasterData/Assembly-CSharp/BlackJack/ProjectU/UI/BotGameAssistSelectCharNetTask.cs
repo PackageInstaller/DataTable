@@ -8,10 +8,10 @@ public class BotGameAssistSelectCharNetTask : NetWorkTaskBase<BotGameAssistSelec
 
 	private int m_charId;
 
-	public BotGameAssistSelectCharNetTask(int _1, string _1)
+	public BotGameAssistSelectCharNetTask(int p1, string p2)
 	{
-		m_userId = _1;
-		m_charId = _1;
+		m_userId = p2;
+		m_charId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,9 +32,9 @@ public class BotGameAssistSelectCharNetTask : NetWorkTaskBase<BotGameAssistSelec
 		return GameStaticVar.playerContext.SendBotGameAssistSelectCharReq($"{m_userId}_{m_charId}");
 	}
 
-	protected void OnNetWorkAck(int _1)
+	protected void OnNetWorkAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

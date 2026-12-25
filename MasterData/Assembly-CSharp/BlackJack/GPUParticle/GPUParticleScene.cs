@@ -45,31 +45,31 @@ public class GPUParticleScene : MonoBehaviour
 		{
 			foreach (GPUParticle item in componentsInChildren[i].Generate())
 			{
-				item.FillMesh(out var , out var _2, out var _3, out var _4, out var _5, out var _6, out var _7, out var _8, out var _9);
-				for (int j = 0; j < _2.Length; j++)
+				item.FillMesh(out var p, out var p2, out var p3, out var p4, out var p5, out var p6, out var p7, out var p8, out var p9);
+				for (int j = 0; j < p2.Length; j++)
 				{
-					_2[j] += list.Count;
+					p2[j] += list.Count;
 				}
-				list.AddRange();
-				list2.AddRange(_3);
-				list9.AddRange(_2);
-				list3.AddRange(_4);
-				list4.AddRange(_5);
-				if (_6 != null)
+				list.AddRange(p);
+				list2.AddRange(p3);
+				list9.AddRange(p2);
+				list3.AddRange(p4);
+				list4.AddRange(p5);
+				if (p6 != null)
 				{
-					list5.AddRange(_6);
+					list5.AddRange(p6);
 				}
-				if (_7 != null)
+				if (p7 != null)
 				{
-					list6.AddRange(_7);
+					list6.AddRange(p7);
 				}
-				if (_8 != null)
+				if (p8 != null)
 				{
-					list7.AddRange(_8);
+					list7.AddRange(p8);
 				}
-				if (_9 != null)
+				if (p9 != null)
 				{
-					list8.AddRange(_9);
+					list8.AddRange(p9);
 				}
 			}
 		}

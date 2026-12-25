@@ -33,7 +33,7 @@ public class OPATNewBtnBGUIController : MonoBehaviour
 			{
 				return null;
 			}
-			return projectUPlayerContext.GamePlayer._0024vYD(ActivityInstanceId);
+			return projectUPlayerContext.GamePlayer._0024xZD(ActivityInstanceId);
 		}
 	}
 
@@ -47,10 +47,10 @@ public class OPATNewBtnBGUIController : MonoBehaviour
 		m_redMark = transform.Find("Detail/RedMark").gameObject;
 	}
 
-	public static string GetSizeCtrlName(int _1)
+	public static string GetSizeCtrlName(int p1)
 	{
-		_1 %= 4;
-		switch (_1)
+		p1 %= 4;
+		switch (p1)
 		{
 		case 0:
 			return "Small";
@@ -62,10 +62,10 @@ public class OPATNewBtnBGUIController : MonoBehaviour
 		}
 	}
 
-	public static string GetPosCtrlName(int _1)
+	public static string GetPosCtrlName(int p1)
 	{
-		_1 %= 4;
-		switch (_1)
+		p1 %= 4;
+		switch (p1)
 		{
 		case 0:
 			return "Middle";
@@ -77,23 +77,23 @@ public class OPATNewBtnBGUIController : MonoBehaviour
 		}
 	}
 
-	public static void UpdateStateCtrls(CommonUIStateController _1, CommonUIStateController _1, int _1)
+	public static void UpdateStateCtrls(CommonUIStateController p1, CommonUIStateController p2, int p3)
 	{
-		_1.SetToUIStateExtra(GetPosCtrlName(_1));
-		_1.SetToUIStateExtra(GetSizeCtrlName(_1));
+		p1.SetToUIStateExtra(GetPosCtrlName(p3));
+		p2.SetToUIStateExtra(GetSizeCtrlName(p3));
 	}
 
-	public static void UpdateTitle(Text _1, ILBOperationalActivityBase _1)
+	public static void UpdateTitle(Text p1, ILBOperationalActivityBase p2)
 	{
-		_1.text = ((_1 != null) ? ConfigDataUtils._0024MGb(_1._0024QIe().TitleStrKey) : _1.text);
+		p1.text = ((p2 != null) ? ConfigDataUtils._0024Shb(p2._0024Fke().TitleStrKey) : p1.text);
 	}
 
-	public void UpdateInfo(ILBOperationalActivityBase _1)
+	public void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		ActivityInstanceId = _1?._0024PIe() ?? 0;
-		m_redMark.SetActiveSafely(OperateActivityUIUtil.HaveRedPoint(_1));
+		ActivityInstanceId = p1?._0024Eke() ?? 0;
+		m_redMark.SetActiveSafely(OperateActivityUIUtil.HaveRedPoint(p1));
 		UpdateStateCtrls(m_statePosCtrl, m_stateSizeCtrl, transform.GetSiblingIndex());
-		UpdateTitle(m_titleTxt, _1);
+		UpdateTitle(m_titleTxt, p1);
 	}
 
 	private void BtnClick()

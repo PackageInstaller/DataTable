@@ -63,46 +63,46 @@ public class SouShenPVPBattleReportUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_reportPool.EventOnPoolObjectCreated += OnReportItemCreate;
 		m_reportPool.CreatePools();
-		m_reportPrefabObj.SetActiveSafely(_1: false);
-		m_shareTipStateCtrl.SetActiveSafely(_1: false);
+		m_reportPrefabObj.SetActiveSafely(p2: false);
+		m_shareTipStateCtrl.SetActiveSafely(p2: false);
 		SetButtonClickListener("m_shareTipCloseBtn", OnShareTipCloseBtnClick);
 		SetButtonClickListener("m_share2GuildBtn", OnShare2GuildBtnClick);
 		SetButtonClickListener("m_share2WorldChatBtn", OnShare2WorldChatBtnClick);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1, bool _1 = false)
+	public UIProcess GetShowOrCloseUIProcess(bool p1, bool p2 = false)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_rootStateCtrl, (!_1) ? "Close" : (_1 ? "ShowNone" : "Show"), false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_rootStateCtrl, (!p1) ? "Close" : (p2 ? "ShowNone" : "Show"), p3: false, p4: true));
 	}
 
-	public void UpdateListView(List<SouShenPVPBattleReportInfo> _1, bool _1 = true)
+	public void UpdateListView(List<SouShenPVPBattleReportInfo> p1, bool p2 = true)
 	{
-		m_reportList = _1;
+		m_reportList = p1;
 		m_scrollView.totalCount = m_reportList.Count;
-		m_scrollView.RefillCells((!_1) ? m_scrollView.StartItemIndex : 0, _1);
+		m_scrollView.RefillCells((!p2) ? m_scrollView.StartItemIndex : 0, p2);
 	}
 
-	private void OnReportItemCreate(string _1, GameObject _1)
+	private void OnReportItemCreate(string p1, GameObject p2)
 	{
-		SouShenPVPBattleReportItemUIController souShenPVPBattleReportItemUIController = GameObjectUtility.AddControllerToGameObject<SouShenPVPBattleReportItemUIController>(_1);
-		souShenPVPBattleReportItemUIController.Init(souShenPVPBattleReportItemUIController, _1: false);
+		SouShenPVPBattleReportItemUIController souShenPVPBattleReportItemUIController = GameObjectUtility.AddControllerToGameObject<SouShenPVPBattleReportItemUIController>(p2);
+		souShenPVPBattleReportItemUIController.Init(souShenPVPBattleReportItemUIController, p2: false);
 		souShenPVPBattleReportItemUIController.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(souShenPVPBattleReportItemUIController.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnItemNeedFill));
 		souShenPVPBattleReportItemUIController.EventOnShareBtnClick = OnEventReportShare;
 		souShenPVPBattleReportItemUIController.EventOnReplayBtnClick = OnEventReportReplay;
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		SouShenPVPBattleReportItemUIController souShenPVPBattleReportItemUIController = _1 as SouShenPVPBattleReportItemUIController;
+		SouShenPVPBattleReportItemUIController souShenPVPBattleReportItemUIController = p1 as SouShenPVPBattleReportItemUIController;
 		if (souShenPVPBattleReportItemUIController != null)
 		{
 			souShenPVPBattleReportItemUIController.UpdateItem(m_reportList.GetValueSafely(souShenPVPBattleReportItemUIController.ItemIndex));
 		}
 	}
 
-	private void OnEventReportShare(UIControllerBase _1)
+	private void OnEventReportShare(UIControllerBase p1)
 	{
-		SouShenPVPBattleReportItemUIController souShenPVPBattleReportItemUIController = _1 as SouShenPVPBattleReportItemUIController;
+		SouShenPVPBattleReportItemUIController souShenPVPBattleReportItemUIController = p1 as SouShenPVPBattleReportItemUIController;
 		if (!(souShenPVPBattleReportItemUIController == null) && souShenPVPBattleReportItemUIController.Data != null)
 		{
 			ConfigDataVersionInfo configDataVersionInfo = ConfigDataLoader.Instance.GetConfigDataVersionInfo(3);
@@ -116,9 +116,9 @@ public class SouShenPVPBattleReportUIController : UIControllerBase
 		}
 	}
 
-	private void OnEventReportReplay(UIControllerBase _1)
+	private void OnEventReportReplay(UIControllerBase p1)
 	{
-		SouShenPVPBattleReportItemUIController souShenPVPBattleReportItemUIController = _1 as SouShenPVPBattleReportItemUIController;
+		SouShenPVPBattleReportItemUIController souShenPVPBattleReportItemUIController = p1 as SouShenPVPBattleReportItemUIController;
 		if (souShenPVPBattleReportItemUIController == null || souShenPVPBattleReportItemUIController.Data == null)
 		{
 			return;
@@ -142,41 +142,41 @@ public class SouShenPVPBattleReportUIController : UIControllerBase
 		}
 	}
 
-	private void OnShareTipCloseBtnClick(UIControllerBase _1)
+	private void OnShareTipCloseBtnClick(UIControllerBase p1)
 	{
 		m_shareTipStateCtrl.SetToUIStateExtra("Close");
 	}
 
-	private void OnShare2GuildBtnClick(UIControllerBase _1)
+	private void OnShare2GuildBtnClick(UIControllerBase p1)
 	{
 		OnShareTipCloseBtnClick(null);
 		Debug.Log("分享" + m_shareReportID + "到天地阁");
 		ShareReport(m_shareReportID, SharePeakArenaRecordDestination.Guild);
 	}
 
-	private void OnShare2WorldChatBtnClick(UIControllerBase _1)
+	private void OnShare2WorldChatBtnClick(UIControllerBase p1)
 	{
 		OnShareTipCloseBtnClick(null);
 		ShareReport(m_shareReportID, SharePeakArenaRecordDestination.WorldChat);
 	}
 
-	private void ShareReport(ulong _1, SharePeakArenaRecordDestination _1)
+	private void ShareReport(ulong p1, SharePeakArenaRecordDestination p2)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 != 0 && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && PeakArenaBattleReportUIController.IsCanShareTo(_1))
+		if (p1 != 0 && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && PeakArenaBattleReportUIController.IsCanShareTo(p2))
 		{
-			SendShareMsg(_1, _1);
+			SendShareMsg(p1, p2);
 		}
 	}
 
-	private void SendShareMsg(ulong _1, SharePeakArenaRecordDestination _1)
+	private void SendShareMsg(ulong p1, SharePeakArenaRecordDestination p2)
 	{
-		new SouShenBattleReportShareReqNetTask(_1, (int)_1).Send((SouShenBattleReportShareReqNetTask souShenBattleReportShareReqNetTask) =>
+		new SouShenBattleReportShareReqNetTask(p1, (int)p2).Send((SouShenBattleReportShareReqNetTask souShenBattleReportShareReqNetTask) =>
 		{
 			if (souShenBattleReportShareReqNetTask.Result == 0)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PeakArenaCommonTips_6);
-				Debug.Log($"搜神战报（{_1}）已成功分享到 {_1}");
+				Debug.Log($"搜神战报（{p1}）已成功分享到 {p2}");
 			}
 		});
 	}

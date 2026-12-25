@@ -4,9 +4,9 @@ public class PeakArenaKOInfoReqNetTask : PeakArenaNetTaskBase<PeakArenaKOInfoReq
 {
 	private int m_seasonId;
 
-	public PeakArenaKOInfoReqNetTask(int _1 = 0)
+	public PeakArenaKOInfoReqNetTask(int p1 = 0)
 	{
-		m_seasonId = _1;
+		m_seasonId = p1;
 	}
 
 	protected override bool StartNetWorking()

@@ -88,14 +88,14 @@ public sealed class GetCharacterStargazingLevelRewardAck : IMessage<GetCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public GetCharacterStargazingLevelRewardAck(GetCharacterStargazingLevelRewardAck _1)
+	public GetCharacterStargazingLevelRewardAck(GetCharacterStargazingLevelRewardAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		CharId_ = _1.CharId_;
-		RewardLevel_ = _1.RewardLevel_;
-		Rewards_ = _1.Rewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		CharId_ = p1.CharId_;
+		RewardLevel_ = p1.RewardLevel_;
+		Rewards_ = p1.Rewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class GetCharacterStargazingLevelRewardAck : IMessage<GetCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GetCharacterStargazingLevelRewardAck);
+		return Equals(p1 as GetCharacterStargazingLevelRewardAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GetCharacterStargazingLevelRewardAck _1)
+	public bool Equals(GetCharacterStargazingLevelRewardAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (RewardLevel != _1.RewardLevel)
+		if (RewardLevel != p1.RewardLevel)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class GetCharacterStargazingLevelRewardAck : IMessage<GetCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CharId);
 		}
 		if (RewardLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RewardLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RewardLevel);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,49 +220,49 @@ public sealed class GetCharacterStargazingLevelRewardAck : IMessage<GetCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GetCharacterStargazingLevelRewardAck _1)
+	public void MergeFrom(GetCharacterStargazingLevelRewardAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.RewardLevel != 0)
+			if (p1.RewardLevel != 0)
 			{
-				RewardLevel = _1.RewardLevel;
+				RewardLevel = p1.RewardLevel;
 			}
-			Rewards_.Add(_1.Rewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Rewards_.Add(p1.Rewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 24u:
-				RewardLevel = _1.ReadInt32();
+				RewardLevel = p1.ReadInt32();
 				break;
 			case 34u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			}
 		}

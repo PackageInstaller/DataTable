@@ -26,9 +26,9 @@ public class CharTextPool
 		return text;
 	}
 
-	public void Recycle(GameObject _1)
+	public void Recycle(GameObject p1)
 	{
-		m_unusedText.Push(_1);
+		m_unusedText.Push(p1);
 	}
 
 	public void Release()

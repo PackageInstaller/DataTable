@@ -146,17 +146,17 @@ public class NetPeer
 
 	internal double ResendDelay => _resendDelay;
 
-	internal NetPeer(NetManager _1, IPEndPoint _1, int _1)
+	internal NetPeer(NetManager p1, IPEndPoint p2, int p3)
 	{
-		Id = _1;
+		Id = p3;
 		Statistics = new NetStatistics();
-		_packetPool = _1.NetPacketPool;
-		NetManager = _1;
-		if (_1.MtuOverride > 0)
+		_packetPool = p1.NetPacketPool;
+		NetManager = p1;
+		if (p1.MtuOverride > 0)
 		{
-			OverrideMtu(_1.MtuOverride);
+			OverrideMtu(p1.MtuOverride);
 		}
-		else if (_1.UseSafeMtu)
+		else if (p1.UseSafeMtu)
 		{
 			SetMtu(0);
 		}
@@ -164,7 +164,7 @@ public class NetPeer
 		{
 			SetMtu(1);
 		}
-		EndPoint = _1;
+		EndPoint = p2;
 		_connectionState = ConnectionState.Connected;
 		_mergeData = new NetPacket(PacketProperty.Merged, NetConstants.MaxPacketSize);
 		_pongPacket = new NetPacket(PacketProperty.Pong, 0);
@@ -175,25 +175,25 @@ public class NetPeer
 		_unreliableChannel = new Queue<NetPacket>(64);
 		_holdedFragments = new Dictionary<ushort, IncomingFragments>();
 		_deliveredFragments = new Dictionary<ushort, ushort>();
-		_channels = new BaseChannel[_1.ChannelsCount * 4];
-		_channelSendQueue = new Queue<BaseChannel>(_1.ChannelsCount * 4);
+		_channels = new BaseChannel[p1.ChannelsCount * 4];
+		_channelSendQueue = new Queue<BaseChannel>(p1.ChannelsCount * 4);
 	}
 
-	private void SetMtu(int _1)
+	private void SetMtu(int p1)
 	{
-		_mtuIdx = _1;
-		_mtu = NetConstants.PossibleMtu[_1] - NetManager.ExtraPacketSizeForLayer;
+		_mtuIdx = p1;
+		_mtu = NetConstants.PossibleMtu[p1] - NetManager.ExtraPacketSizeForLayer;
 	}
 
-	private void OverrideMtu(int _1)
+	private void OverrideMtu(int p1)
 	{
-		_mtu = _1;
+		_mtu = p1;
 		_finishMtu = true;
 	}
 
-	public int GetPacketsCountInReliableQueue(byte _1, bool _1)
+	public int GetPacketsCountInReliableQueue(byte p1, bool p2)
 	{
-		int num = _1 * 4 + (_1 ? 2 : 0);
+		int num = p1 * 4 + (p2 ? 2 : 0);
 		BaseChannel baseChannel = _channels[num];
 		if (baseChannel == null)
 		{
@@ -202,29 +202,29 @@ public class NetPeer
 		return ((ReliableChannel)baseChannel).PacketsInQueue;
 	}
 
-	private BaseChannel CreateChannel(byte _1)
+	private BaseChannel CreateChannel(byte p1)
 	{
-		BaseChannel baseChannel = _channels[_1];
+		BaseChannel baseChannel = _channels[p1];
 		if (baseChannel != null)
 		{
 			return baseChannel;
 		}
-		switch ((DeliveryMethod)(byte)(_1 % 4))
+		switch ((DeliveryMethod)(byte)(p1 % 4))
 		{
 		case DeliveryMethod.ReliableUnordered:
-			baseChannel = new ReliableChannel(this, _1: false, _1);
+			baseChannel = new ReliableChannel(this, p2: false, p1);
 			break;
 		case DeliveryMethod.Sequenced:
-			baseChannel = new SequencedChannel(this, _1: false, _1);
+			baseChannel = new SequencedChannel(this, p2: false, p1);
 			break;
 		case DeliveryMethod.ReliableOrdered:
-			baseChannel = new ReliableChannel(this, _1: true, _1);
+			baseChannel = new ReliableChannel(this, p2: true, p1);
 			break;
 		case DeliveryMethod.ReliableSequenced:
-			baseChannel = new SequencedChannel(this, _1: true, _1);
+			baseChannel = new SequencedChannel(this, p2: true, p1);
 			break;
 		}
-		BaseChannel baseChannel2 = Interlocked.CompareExchange(ref _channels[_1], baseChannel, null);
+		BaseChannel baseChannel2 = Interlocked.CompareExchange(ref _channels[p1], baseChannel, null);
 		if (baseChannel2 != null)
 		{
 			return baseChannel2;
@@ -232,139 +232,139 @@ public class NetPeer
 		return baseChannel;
 	}
 
-	internal NetPeer(NetManager _1, IPEndPoint _1, int _1, byte _1, NetDataWriter _1)
-		: this(_1, _1, _1)
+	internal NetPeer(NetManager p1, IPEndPoint p2, int p3, byte p4, NetDataWriter p5)
+		: this(p1, p2, p3)
 	{
 		_connectTime = DateTime.UtcNow.Ticks;
 		_connectionState = ConnectionState.Outgoing;
-		ConnectionNum = _1;
-		_connectRequestPacket = NetConnectRequestPacket.Make(_1, _1.Serialize(), _connectTime);
-		_connectRequestPacket.ConnectionNumber = _1;
+		ConnectionNum = p4;
+		_connectRequestPacket = NetConnectRequestPacket.Make(p5, p2.Serialize(), _connectTime);
+		_connectRequestPacket.ConnectionNumber = p4;
 		NetManager.SendRaw(_connectRequestPacket, EndPoint);
 	}
 
-	internal NetPeer(NetManager _1, IPEndPoint _1, int _1, long _1, byte _1)
-		: this(_1, _1, _1)
+	internal NetPeer(NetManager p1, IPEndPoint p2, int p3, long p4, byte p5)
+		: this(p1, p2, p3)
 	{
-		_connectTime = _1;
+		_connectTime = p4;
 		_connectionState = ConnectionState.Connected;
-		ConnectionNum = _1;
-		_connectAcceptPacket = NetConnectAcceptPacket.Make(_connectTime, _1, _1: false);
+		ConnectionNum = p5;
+		_connectAcceptPacket = NetConnectAcceptPacket.Make(_connectTime, p5, p3: false);
 		NetManager.SendRaw(_connectAcceptPacket, EndPoint);
 	}
 
-	internal void Reject(long _1, byte _1, byte[] _1, int _1, int _1)
+	internal void Reject(long p1, byte p2, byte[] p3, int p4, int p5)
 	{
-		_connectTime = _1;
-		_connectNum = _1;
-		Shutdown(_1, _1, _1, _1: false);
+		_connectTime = p1;
+		_connectNum = p2;
+		Shutdown(p3, p4, p5, p4: false);
 	}
 
-	internal bool ProcessConnectAccept(NetConnectAcceptPacket _1)
+	internal bool ProcessConnectAccept(NetConnectAcceptPacket p1)
 	{
 		if (_connectionState != ConnectionState.Outgoing)
 		{
 			return false;
 		}
-		if (_1.ConnectionId != _connectTime)
+		if (p1.ConnectionId != _connectTime)
 		{
 			return false;
 		}
-		ConnectionNum = _1.ConnectionNumber;
+		ConnectionNum = p1.ConnectionNumber;
 		Interlocked.Exchange(ref _timeSinceLastPacket, 0);
 		_connectionState = ConnectionState.Connected;
 		return true;
 	}
 
-	public int GetMaxSinglePacketSize(DeliveryMethod _1)
+	public int GetMaxSinglePacketSize(DeliveryMethod p1)
 	{
-		return _mtu - NetPacket.GetHeaderSize((_1 != DeliveryMethod.Unreliable) ? PacketProperty.Channeled : PacketProperty.Unreliable);
+		return _mtu - NetPacket.GetHeaderSize((p1 != DeliveryMethod.Unreliable) ? PacketProperty.Channeled : PacketProperty.Unreliable);
 	}
 
-	public void SendWithDeliveryEvent(byte[] _1, byte _1, DeliveryMethod _1, object _1)
+	public void SendWithDeliveryEvent(byte[] p1, byte p2, DeliveryMethod p3, object p4)
 	{
-		if (_1 != DeliveryMethod.ReliableOrdered && _1 != DeliveryMethod.ReliableUnordered)
+		if (p3 != DeliveryMethod.ReliableOrdered && p3 != DeliveryMethod.ReliableUnordered)
 		{
 			throw new ArgumentException("Delivery event will work only for ReliableOrdered/Unordered packets");
 		}
-		SendInternal(_1, 0, _1.Length, _1, _1, _1);
+		SendInternal(p1, 0, p1.Length, p2, p3, p4);
 	}
 
-	public void SendWithDeliveryEvent(byte[] _1, int _1, int _1, byte _1, DeliveryMethod _1, object _1)
+	public void SendWithDeliveryEvent(byte[] p1, int p2, int p3, byte p4, DeliveryMethod p5, object p6)
 	{
-		if (_1 != DeliveryMethod.ReliableOrdered && _1 != DeliveryMethod.ReliableUnordered)
+		if (p5 != DeliveryMethod.ReliableOrdered && p5 != DeliveryMethod.ReliableUnordered)
 		{
 			throw new ArgumentException("Delivery event will work only for ReliableOrdered/Unordered packets");
 		}
-		SendInternal(_1, _1, _1, _1, _1, _1);
+		SendInternal(p1, p2, p3, p4, p5, p6);
 	}
 
-	public void SendWithDeliveryEvent(NetDataWriter _1, byte _1, DeliveryMethod _1, object _1)
+	public void SendWithDeliveryEvent(NetDataWriter p1, byte p2, DeliveryMethod p3, object p4)
 	{
-		if (_1 != DeliveryMethod.ReliableOrdered && _1 != DeliveryMethod.ReliableUnordered)
+		if (p3 != DeliveryMethod.ReliableOrdered && p3 != DeliveryMethod.ReliableUnordered)
 		{
 			throw new ArgumentException("Delivery event will work only for ReliableOrdered/Unordered packets");
 		}
-		SendInternal(_1.Data, 0, _1.Length, _1, _1, _1);
+		SendInternal(p1.Data, 0, p1.Length, p2, p3, p4);
 	}
 
-	public void Send(byte[] _1, DeliveryMethod _1)
+	public void Send(byte[] p1, DeliveryMethod p2)
 	{
-		SendInternal(_1, 0, _1.Length, 0, _1, null);
+		SendInternal(p1, 0, p1.Length, 0, p2, null);
 	}
 
-	public void Send(NetDataWriter _1, DeliveryMethod _1)
+	public void Send(NetDataWriter p1, DeliveryMethod p2)
 	{
-		SendInternal(_1.Data, 0, _1.Length, 0, _1, null);
+		SendInternal(p1.Data, 0, p1.Length, 0, p2, null);
 	}
 
-	public void Send(byte[] _1, int _1, int _1, DeliveryMethod _1)
+	public void Send(byte[] p1, int p2, int p3, DeliveryMethod p4)
 	{
-		SendInternal(_1, _1, _1, 0, _1, null);
+		SendInternal(p1, p2, p3, 0, p4, null);
 	}
 
-	public void Send(byte[] _1, byte _1, DeliveryMethod _1)
+	public void Send(byte[] p1, byte p2, DeliveryMethod p3)
 	{
-		SendInternal(_1, 0, _1.Length, _1, _1, null);
+		SendInternal(p1, 0, p1.Length, p2, p3, null);
 	}
 
-	public void Send(NetDataWriter _1, byte _1, DeliveryMethod _1)
+	public void Send(NetDataWriter p1, byte p2, DeliveryMethod p3)
 	{
-		SendInternal(_1.Data, 0, _1.Length, _1, _1, null);
+		SendInternal(p1.Data, 0, p1.Length, p2, p3, null);
 	}
 
-	public void Send(byte[] _1, int _1, int _1, byte _1, DeliveryMethod _1)
+	public void Send(byte[] p1, int p2, int p3, byte p4, DeliveryMethod p5)
 	{
-		SendInternal(_1, _1, _1, _1, _1, null);
+		SendInternal(p1, p2, p3, p4, p5, null);
 	}
 
-	private void SendInternal(byte[] _1, int _1, int _1, byte _1, DeliveryMethod _1, object _1)
+	private void SendInternal(byte[] p1, int p2, int p3, byte p4, DeliveryMethod p5, object p6)
 	{
-		if (_connectionState != ConnectionState.Connected || _1 >= _channels.Length)
+		if (_connectionState != ConnectionState.Connected || p4 >= _channels.Length)
 		{
 			return;
 		}
 		BaseChannel baseChannel = null;
 		PacketProperty packetProperty;
-		if (_1 == DeliveryMethod.Unreliable)
+		if (p5 == DeliveryMethod.Unreliable)
 		{
 			packetProperty = PacketProperty.Unreliable;
 		}
 		else
 		{
 			packetProperty = PacketProperty.Channeled;
-			baseChannel = CreateChannel((byte)((uint)(_1 * 4) + (uint)_1));
+			baseChannel = CreateChannel((byte)((uint)(p4 * 4) + (uint)p5));
 		}
 		int headerSize = NetPacket.GetHeaderSize(packetProperty);
 		int mtu = _mtu;
-		if (_1 + headerSize > mtu)
+		if (p3 + headerSize > mtu)
 		{
-			if (_1 != DeliveryMethod.ReliableOrdered && _1 != DeliveryMethod.ReliableUnordered)
+			if (p5 != DeliveryMethod.ReliableOrdered && p5 != DeliveryMethod.ReliableUnordered)
 			{
 				throw new TooBigPacketException("Unreliable or ReliableSequenced packet size exceeded maximum of " + (mtu - headerSize) + " bytes, Check allowed size by GetMaxSinglePacketSize()");
 			}
 			int num = mtu - headerSize - 6;
-			int num2 = _1 / num + ((_1 % num != 0) ? 1 : 0);
+			int num2 = p3 / num + ((p3 % num != 0) ? 1 : 0);
 			if (num2 > 65535)
 			{
 				throw new TooBigPacketException("Data was split in " + num2 + " fragments, which exceeds " + ushort.MaxValue);
@@ -372,24 +372,24 @@ public class NetPeer
 			ushort fragmentId = (ushort)Interlocked.Increment(ref _fragmentId);
 			for (ushort num3 = 0; num3 < num2; num3++)
 			{
-				int num4 = ((_1 > num) ? num : _1);
+				int num4 = ((p3 > num) ? num : p3);
 				NetPacket packet = _packetPool.GetPacket(headerSize + num4 + 6);
 				packet.Property = packetProperty;
-				packet.UserData = _1;
+				packet.UserData = p6;
 				packet.FragmentId = fragmentId;
 				packet.FragmentPart = num3;
 				packet.FragmentsTotal = (ushort)num2;
 				packet.MarkFragmented();
-				Buffer.BlockCopy(_1, _1 + num3 * num, packet.RawData, 10, num4);
+				Buffer.BlockCopy(p1, p2 + num3 * num, packet.RawData, 10, num4);
 				baseChannel.AddToQueue(packet);
-				_1 -= num4;
+				p3 -= num4;
 			}
 			return;
 		}
-		NetPacket packet2 = _packetPool.GetPacket(headerSize + _1);
+		NetPacket packet2 = _packetPool.GetPacket(headerSize + p3);
 		packet2.Property = packetProperty;
-		Buffer.BlockCopy(_1, _1, packet2.RawData, headerSize, _1);
-		packet2.UserData = _1;
+		Buffer.BlockCopy(p1, p2, packet2.RawData, headerSize, p3);
+		packet2.UserData = p6;
 		if (baseChannel == null)
 		{
 			lock (_unreliableChannel)
@@ -401,19 +401,19 @@ public class NetPeer
 		baseChannel.AddToQueue(packet2);
 	}
 
-	public void Disconnect(byte[] _1)
+	public void Disconnect(byte[] p1)
 	{
-		NetManager.DisconnectPeer(this, _1);
+		NetManager.DisconnectPeer(this, p1);
 	}
 
-	public void Disconnect(NetDataWriter _1)
+	public void Disconnect(NetDataWriter p1)
 	{
-		NetManager.DisconnectPeer(this, _1);
+		NetManager.DisconnectPeer(this, p1);
 	}
 
-	public void Disconnect(byte[] _1, int _1, int _1)
+	public void Disconnect(byte[] p1, int p2, int p3)
 	{
-		NetManager.DisconnectPeer(this, _1, _1, _1);
+		NetManager.DisconnectPeer(this, p1, p2, p3);
 	}
 
 	public void Disconnect()
@@ -421,9 +421,9 @@ public class NetPeer
 		NetManager.DisconnectPeer(this);
 	}
 
-	internal DisconnectResult ProcessDisconnect(NetPacket _1)
+	internal DisconnectResult ProcessDisconnect(NetPacket p1)
 	{
-		if ((_connectionState == ConnectionState.Connected || _connectionState == ConnectionState.Outgoing) && _1.Size >= 9 && BitConverter.ToInt64(_1.RawData, 1) == _connectTime && _1.ConnectionNumber == _connectNum)
+		if ((_connectionState == ConnectionState.Connected || _connectionState == ConnectionState.Outgoing) && p1.Size >= 9 && BitConverter.ToInt64(p1.RawData, 1) == _connectTime && p1.ConnectionNumber == _connectNum)
 		{
 			if (_connectionState != ConnectionState.Connected)
 			{
@@ -434,15 +434,15 @@ public class NetPeer
 		return DisconnectResult.None;
 	}
 
-	internal void AddToReliableChannelSendQueue(BaseChannel _1)
+	internal void AddToReliableChannelSendQueue(BaseChannel p1)
 	{
 		lock (_channelSendQueue)
 		{
-			_channelSendQueue.Enqueue(_1);
+			_channelSendQueue.Enqueue(p1);
 		}
 	}
 
-	internal ShutdownResult Shutdown(byte[] _1, int _1, int _1, bool _1)
+	internal ShutdownResult Shutdown(byte[] p1, int p2, int p3, bool p4)
 	{
 		lock (_shutdownLock)
 		{
@@ -451,13 +451,13 @@ public class NetPeer
 				return ShutdownResult.None;
 			}
 			ShutdownResult result = ((_connectionState != ConnectionState.Connected) ? ShutdownResult.Success : ShutdownResult.WasConnected);
-			if (_1)
+			if (p4)
 			{
 				_connectionState = ConnectionState.Disconnected;
 				return result;
 			}
 			Interlocked.Exchange(ref _timeSinceLastPacket, 0);
-			_shutdownPacket = new NetPacket(PacketProperty.Disconnect, _1)
+			_shutdownPacket = new NetPacket(PacketProperty.Disconnect, p3)
 			{
 				ConnectionNumber = _connectNum
 			};
@@ -466,9 +466,9 @@ public class NetPeer
 			{
 				NetDebug.WriteError("[Peer] Disconnect additional data size more than MTU - 8!");
 			}
-			else if (_1 != null && _1 > 0)
+			else if (p1 != null && p3 > 0)
 			{
-				Buffer.BlockCopy(_1, _1, _shutdownPacket.RawData, 9, _1);
+				Buffer.BlockCopy(p1, p2, _shutdownPacket.RawData, 9, p3);
 			}
 			_connectionState = ConnectionState.ShutdownRequested;
 			NetManager.SendRaw(_shutdownPacket, EndPoint);
@@ -476,38 +476,38 @@ public class NetPeer
 		}
 	}
 
-	private void UpdateRoundTripTime(int _1)
+	private void UpdateRoundTripTime(int p1)
 	{
-		_rtt += _1;
+		_rtt += p1;
 		_rttCount++;
 		_avgRtt = _rtt / _rttCount;
 		_resendDelay = 25.0 + (double)_avgRtt * 2.1;
 	}
 
-	internal void AddReliablePacket(DeliveryMethod _1, NetPacket _1)
+	internal void AddReliablePacket(DeliveryMethod p1, NetPacket p2)
 	{
-		if (_1.IsFragmented)
+		if (p2.IsFragmented)
 		{
-			ushort fragmentId = _1.FragmentId;
+			ushort fragmentId = p2.FragmentId;
 			if (!_holdedFragments.TryGetValue(fragmentId, out var value))
 			{
 				value = new IncomingFragments
 				{
-					Fragments = new NetPacket[_1.FragmentsTotal],
-					ChannelId = _1.ChannelId
+					Fragments = new NetPacket[p2.FragmentsTotal],
+					ChannelId = p2.ChannelId
 				};
 				_holdedFragments.Add(fragmentId, value);
 			}
 			NetPacket[] fragments = value.Fragments;
-			if (_1.FragmentPart >= fragments.Length || fragments[_1.FragmentPart] != null || _1.ChannelId != value.ChannelId)
+			if (p2.FragmentPart >= fragments.Length || fragments[p2.FragmentPart] != null || p2.ChannelId != value.ChannelId)
 			{
-				_packetPool.Recycle(_1);
+				_packetPool.Recycle(p2);
 				NetDebug.WriteError("Invalid fragment packet");
 				return;
 			}
-			fragments[_1.FragmentPart] = _1;
+			fragments[p2.FragmentPart] = p2;
 			value.ReceivedCount++;
-			value.TotalSize += _1.Size - 10;
+			value.TotalSize += p2.Size - 10;
 			if (value.ReceivedCount != fragments.Length)
 			{
 				return;
@@ -530,31 +530,31 @@ public class NetPeer
 				fragments[i] = null;
 			}
 			_holdedFragments.Remove(fragmentId);
-			NetManager.CreateReceiveEvent(packet, _1, 0, this);
+			NetManager.CreateReceiveEvent(packet, p1, 0, this);
 		}
 		else
 		{
-			NetManager.CreateReceiveEvent(_1, _1, 4, this);
+			NetManager.CreateReceiveEvent(p2, p1, 4, this);
 		}
 	}
 
-	private void ProcessMtuPacket(NetPacket _1)
+	private void ProcessMtuPacket(NetPacket p1)
 	{
-		if (_1.Size < NetConstants.PossibleMtu[0])
+		if (p1.Size < NetConstants.PossibleMtu[0])
 		{
 			return;
 		}
-		int num = BitConverter.ToInt32(_1.RawData, 1);
-		int num2 = BitConverter.ToInt32(_1.RawData, _1.Size - 4);
-		if (num != _1.Size || num != num2 || num > NetConstants.MaxPacketSize)
+		int num = BitConverter.ToInt32(p1.RawData, 1);
+		int num2 = BitConverter.ToInt32(p1.RawData, p1.Size - 4);
+		if (num != p1.Size || num != num2 || num > NetConstants.MaxPacketSize)
 		{
-			NetDebug.WriteError("[MTU] Broken packet. RMTU {0}, EMTU {1}, PSIZE {2}", num, num2, _1.Size);
+			NetDebug.WriteError("[MTU] Broken packet. RMTU {0}, EMTU {1}, PSIZE {2}", num, num2, p1.Size);
 		}
-		else if (_1.Property == PacketProperty.MtuCheck)
+		else if (p1.Property == PacketProperty.MtuCheck)
 		{
 			_mtuCheckAttempts = 0;
-			_1.Property = PacketProperty.MtuOk;
-			NetManager.SendRawAndRecycle(_1, EndPoint);
+			p1.Property = PacketProperty.MtuOk;
+			NetManager.SendRawAndRecycle(p1, EndPoint);
 		}
 		else if (num > _mtu && !_finishMtu && num == NetConstants.PossibleMtu[_mtuIdx + 1])
 		{
@@ -569,13 +569,13 @@ public class NetPeer
 		}
 	}
 
-	private void UpdateMtuLogic(int _1)
+	private void UpdateMtuLogic(int p1)
 	{
 		if (_finishMtu)
 		{
 			return;
 		}
-		_mtuCheckTimer += _1;
+		_mtuCheckTimer += p1;
 		if (_mtuCheckTimer < 1000)
 		{
 			return;
@@ -604,22 +604,22 @@ public class NetPeer
 		}
 	}
 
-	internal ConnectRequestResult ProcessConnectRequest(NetConnectRequestPacket _1)
+	internal ConnectRequestResult ProcessConnectRequest(NetConnectRequestPacket p1)
 	{
 		switch (_connectionState)
 		{
 		case ConnectionState.Outgoing:
 		{
-			if (_1.ConnectionTime < _connectTime)
+			if (p1.ConnectionTime < _connectTime)
 			{
 				return ConnectRequestResult.P2PLose;
 			}
-			if (_1.ConnectionTime != _connectTime)
+			if (p1.ConnectionTime != _connectTime)
 			{
 				break;
 			}
 			SocketAddress socketAddress = EndPoint.Serialize();
-			byte[] targetAddress = _1.TargetAddress;
+			byte[] targetAddress = p1.TargetAddress;
 			for (int num = socketAddress.Size - 1; num >= 0; num--)
 			{
 				byte b = socketAddress.get_Item(num);
@@ -631,18 +631,18 @@ public class NetPeer
 			break;
 		}
 		case ConnectionState.Connected:
-			if (_1.ConnectionTime == _connectTime)
+			if (p1.ConnectionTime == _connectTime)
 			{
 				NetManager.SendRaw(_connectAcceptPacket, EndPoint);
 			}
-			else if (_1.ConnectionTime > _connectTime)
+			else if (p1.ConnectionTime > _connectTime)
 			{
 				return ConnectRequestResult.Reconnection;
 			}
 			break;
 		case ConnectionState.ShutdownRequested:
 		case ConnectionState.Disconnected:
-			if (_1.ConnectionTime >= _connectTime)
+			if (p1.ConnectionTime >= _connectTime)
 			{
 				return ConnectRequestResult.NewConnection;
 			}
@@ -651,43 +651,43 @@ public class NetPeer
 		return ConnectRequestResult.None;
 	}
 
-	internal void ProcessPacket(NetPacket _1)
+	internal void ProcessPacket(NetPacket p1)
 	{
 		if (_connectionState == ConnectionState.Outgoing || _connectionState == ConnectionState.Disconnected)
 		{
-			_packetPool.Recycle(_1);
+			_packetPool.Recycle(p1);
 			return;
 		}
-		if (_1.Property == PacketProperty.ShutdownOk)
+		if (p1.Property == PacketProperty.ShutdownOk)
 		{
 			if (_connectionState == ConnectionState.ShutdownRequested)
 			{
 				_connectionState = ConnectionState.Disconnected;
 			}
-			_packetPool.Recycle(_1);
+			_packetPool.Recycle(p1);
 			return;
 		}
-		if (_1.ConnectionNumber != _connectNum)
+		if (p1.ConnectionNumber != _connectNum)
 		{
-			_packetPool.Recycle(_1);
+			_packetPool.Recycle(p1);
 			return;
 		}
 		Interlocked.Exchange(ref _timeSinceLastPacket, 0);
-		switch (_1.Property)
+		switch (p1.Property)
 		{
 		case PacketProperty.Merged:
 		{
 			int num2 = 1;
-			while (num2 < _1.Size)
+			while (num2 < p1.Size)
 			{
-				ushort num3 = BitConverter.ToUInt16(_1.RawData, num2);
+				ushort num3 = BitConverter.ToUInt16(p1.RawData, num2);
 				num2 += 2;
-				if (_1.RawData.Length - num2 < num3)
+				if (p1.RawData.Length - num2 < num3)
 				{
 					break;
 				}
 				NetPacket packet = _packetPool.GetPacket(num3);
-				Buffer.BlockCopy(_1.RawData, num2, packet.RawData, 0, num3);
+				Buffer.BlockCopy(p1.RawData, num2, packet.RawData, 0, num3);
 				packet.Size = num3;
 				if (!packet.Verify())
 				{
@@ -696,53 +696,53 @@ public class NetPeer
 				num2 += num3;
 				ProcessPacket(packet);
 			}
-			_packetPool.Recycle(_1);
+			_packetPool.Recycle(p1);
 			break;
 		}
 		case PacketProperty.Ping:
-			if (NetUtils.RelativeSequenceNumber(_1.Sequence, _pongPacket.Sequence) > 0)
+			if (NetUtils.RelativeSequenceNumber(p1.Sequence, _pongPacket.Sequence) > 0)
 			{
 				FastBitConverter.GetBytes(_pongPacket.RawData, 3, DateTime.UtcNow.Ticks);
-				_pongPacket.Sequence = _1.Sequence;
+				_pongPacket.Sequence = p1.Sequence;
 				NetManager.SendRaw(_pongPacket, EndPoint);
 			}
-			_packetPool.Recycle(_1);
+			_packetPool.Recycle(p1);
 			break;
 		case PacketProperty.Pong:
-			if (_1.Sequence == _pingPacket.Sequence)
+			if (p1.Sequence == _pingPacket.Sequence)
 			{
 				_pingTimer.Stop();
 				int num = (int)_pingTimer.ElapsedMilliseconds;
-				_remoteDelta = BitConverter.ToInt64(_1.RawData, 3) + (long)num * 10000L / 2 - DateTime.UtcNow.Ticks;
+				_remoteDelta = BitConverter.ToInt64(p1.RawData, 3) + (long)num * 10000L / 2 - DateTime.UtcNow.Ticks;
 				UpdateRoundTripTime(num);
 				NetManager.ConnectionLatencyUpdated(this, num / 2);
 			}
-			_packetPool.Recycle(_1);
+			_packetPool.Recycle(p1);
 			break;
 		case PacketProperty.Channeled:
 		case PacketProperty.Ack:
 		{
-			if (_1.ChannelId > _channels.Length)
+			if (p1.ChannelId > _channels.Length)
 			{
-				_packetPool.Recycle(_1);
+				_packetPool.Recycle(p1);
 				break;
 			}
-			BaseChannel baseChannel = _channels[_1.ChannelId] ?? ((_1.Property == PacketProperty.Ack) ? null : CreateChannel(_1.ChannelId));
-			if (baseChannel != null && !baseChannel.ProcessPacket(_1))
+			BaseChannel baseChannel = _channels[p1.ChannelId] ?? ((p1.Property == PacketProperty.Ack) ? null : CreateChannel(p1.ChannelId));
+			if (baseChannel != null && !baseChannel.ProcessPacket(p1))
 			{
-				_packetPool.Recycle(_1);
+				_packetPool.Recycle(p1);
 			}
 			break;
 		}
 		case PacketProperty.Unreliable:
-			NetManager.CreateReceiveEvent(_1, DeliveryMethod.Unreliable, 1, this);
+			NetManager.CreateReceiveEvent(p1, DeliveryMethod.Unreliable, 1, this);
 			break;
 		case PacketProperty.MtuCheck:
 		case PacketProperty.MtuOk:
-			ProcessMtuPacket(_1);
+			ProcessMtuPacket(p1);
 			break;
 		default:
-			NetDebug.WriteError("Error! Unexpected packet type: " + _1.Property);
+			NetDebug.WriteError("Error! Unexpected packet type: " + p1.Property);
 			break;
 		}
 	}
@@ -762,13 +762,13 @@ public class NetPeer
 		}
 	}
 
-	internal void SendUserData(NetPacket _1)
+	internal void SendUserData(NetPacket p1)
 	{
-		_1.ConnectionNumber = _connectNum;
-		int num = 1 + _1.Size + 2;
+		p1.ConnectionNumber = _connectNum;
+		int num = 1 + p1.Size + 2;
 		if (num + 20 >= _mtu)
 		{
-			int num2 = NetManager.SendRaw(_1, EndPoint);
+			int num2 = NetManager.SendRaw(p1, EndPoint);
 			if (NetManager.EnableStatistics)
 			{
 				Statistics.IncrementPacketsSent();
@@ -780,15 +780,15 @@ public class NetPeer
 		{
 			SendMerged();
 		}
-		FastBitConverter.GetBytes(_mergeData.RawData, _mergePos + 1, (ushort)_1.Size);
-		Buffer.BlockCopy(_1.RawData, 0, _mergeData.RawData, _mergePos + 1 + 2, _1.Size);
-		_mergePos += _1.Size + 2;
+		FastBitConverter.GetBytes(_mergeData.RawData, _mergePos + 1, (ushort)p1.Size);
+		Buffer.BlockCopy(p1.RawData, 0, _mergeData.RawData, _mergePos + 1 + 2, p1.Size);
+		_mergePos += p1.Size + 2;
 		_mergeCount++;
 	}
 
-	internal void Update(int _1)
+	internal void Update(int p1)
 	{
-		Interlocked.Add(ref _timeSinceLastPacket, _1);
+		Interlocked.Add(ref _timeSinceLastPacket, p1);
 		switch (_connectionState)
 		{
 		case ConnectionState.Connected:
@@ -804,7 +804,7 @@ public class NetPeer
 				_connectionState = ConnectionState.Disconnected;
 				return;
 			}
-			_shutdownTimer += _1;
+			_shutdownTimer += p1;
 			if (_shutdownTimer >= 300)
 			{
 				_shutdownTimer = 0;
@@ -812,7 +812,7 @@ public class NetPeer
 			}
 			return;
 		case ConnectionState.Outgoing:
-			_connectTimer += _1;
+			_connectTimer += p1;
 			if (_connectTimer > NetManager.ReconnectDelay)
 			{
 				_connectTimer = 0;
@@ -830,7 +830,7 @@ public class NetPeer
 		case ConnectionState.Disconnected:
 			return;
 		}
-		_pingSendTimer += _1;
+		_pingSendTimer += p1;
 		if (_pingSendTimer >= NetManager.PingInterval)
 		{
 			_pingSendTimer = 0;
@@ -843,14 +843,14 @@ public class NetPeer
 			_pingTimer.Start();
 			NetManager.SendRaw(_pingPacket, EndPoint);
 		}
-		_rttResetTimer += _1;
+		_rttResetTimer += p1;
 		if (_rttResetTimer >= NetManager.PingInterval * 3)
 		{
 			_rttResetTimer = 0;
 			_rtt = _avgRtt;
 			_rttCount = 1;
 		}
-		UpdateMtuLogic(_1);
+		UpdateMtuLogic(p1);
 		if (_channelSendQueue.Count > 0)
 		{
 			lock (_channelSendQueue)
@@ -872,39 +872,39 @@ public class NetPeer
 			{
 				while (_unreliableChannel.Count > 0)
 				{
-					NetPacket netPacket = _unreliableChannel.Dequeue();
-					SendUserData(netPacket);
-					NetManager.NetPacketPool.Recycle(netPacket);
+					NetPacket p2 = _unreliableChannel.Dequeue();
+					SendUserData(p2);
+					NetManager.NetPacketPool.Recycle(p2);
 				}
 			}
 		}
 		SendMerged();
 	}
 
-	internal void RecycleAndDeliver(NetPacket _1)
+	internal void RecycleAndDeliver(NetPacket p1)
 	{
-		if (_1.UserData != null)
+		if (p1.UserData != null)
 		{
-			if (_1.IsFragmented)
+			if (p1.IsFragmented)
 			{
-				_deliveredFragments.TryGetValue(_1.FragmentId, out var value);
+				_deliveredFragments.TryGetValue(p1.FragmentId, out var value);
 				value++;
-				if (value == _1.FragmentsTotal)
+				if (value == p1.FragmentsTotal)
 				{
-					NetManager.MessageDelivered(this, _1.UserData);
-					_deliveredFragments.Remove(_1.FragmentId);
+					NetManager.MessageDelivered(this, p1.UserData);
+					_deliveredFragments.Remove(p1.FragmentId);
 				}
 				else
 				{
-					_deliveredFragments.set_Item(_1.FragmentId, value);
+					_deliveredFragments.set_Item(p1.FragmentId, value);
 				}
 			}
 			else
 			{
-				NetManager.MessageDelivered(this, _1.UserData);
+				NetManager.MessageDelivered(this, p1.UserData);
 			}
-			_1.UserData = null;
+			p1.UserData = null;
 		}
-		_packetPool.Recycle(_1);
+		_packetPool.Recycle(p1);
 	}
 }

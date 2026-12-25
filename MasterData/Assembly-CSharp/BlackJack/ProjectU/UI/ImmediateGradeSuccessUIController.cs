@@ -28,17 +28,17 @@ public class ImmediateGradeSuccessUIController : UIControllerBase
 	[AutoBind("./Detail/GetScrollView/Viewport/Content/Info1", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_info1;
 
-	public UIProcess CreateUIState(bool _1 = true)
+	public UIProcess CreateUIState(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ShowItem(StaticActor _1, List<FuncItemInfo> _1)
+	public void ShowItem(StaticActor p1, List<FuncItemInfo> p2)
 	{
-		m_actor = _1;
+		m_actor = p1;
 		m_funcLst.Clear();
-		m_funcLst.AddRange(_1);
+		m_funcLst.AddRange(p2);
 		ShowInternal();
 	}
 
@@ -46,7 +46,7 @@ public class ImmediateGradeSuccessUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_pool.Setup(m_info1.gameObject, m_content);
-		m_info1.SetActiveSafely(_1: false);
+		m_info1.SetActiveSafely(p2: false);
 	}
 
 	private void ShowInternal()
@@ -54,8 +54,8 @@ public class ImmediateGradeSuccessUIController : UIControllerBase
 		m_pool.Deactive();
 		foreach (FuncItemInfo item in m_funcLst)
 		{
-			bool  = false;
-			m_pool.Allocate(out ).ShowItem(item);
+			bool p = false;
+			m_pool.Allocate(out p).ShowItem(item);
 		}
 	}
 }

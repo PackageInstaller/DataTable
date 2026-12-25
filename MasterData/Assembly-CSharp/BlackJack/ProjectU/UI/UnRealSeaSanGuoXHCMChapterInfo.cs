@@ -14,7 +14,9 @@ public class UnRealSeaSanGuoXHCMChapterInfo
 
 	private List<int> m_levelIdList = new List<int>();
 
-	public bool IsCompleted => GameStaticVar.gamePlayer._0024OzD(ChapterId);
+	public int PreferredLevelId { get; set; }
+
+	public bool IsCompleted => GameStaticVar.gamePlayer._0024Qae(ChapterId);
 
 	public bool IsDialgueChapter
 	{
@@ -63,18 +65,22 @@ public class UnRealSeaSanGuoXHCMChapterInfo
 		}
 	}
 
-	public bool IsUnlocked(out int _1)
+	public bool IsUnlocked(out int p1)
 	{
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(SettingId);
-		return GameStaticVar.gamePlayer._0024PzD(configDataUnrealSeaSetting.ActivityID, ChapterId, out _1);
+		return GameStaticVar.gamePlayer._0024Rae(configDataUnrealSeaSetting.ActivityID, ChapterId, out p1);
 	}
 
 	public int GetShowLevelID()
 	{
 		List<int> levelIdList = LevelIdList;
+		if (PreferredLevelId > 0 && levelIdList.Contains(PreferredLevelId))
+		{
+			return PreferredLevelId;
+		}
 		foreach (int item in levelIdList)
 		{
-			if (!GameStaticVar.gamePlayer._0024ozD(item))
+			if (!GameStaticVar.gamePlayer._0024qae(item))
 			{
 				return item;
 			}
@@ -92,6 +98,6 @@ public class UnRealSeaSanGuoXHCMChapterInfo
 		{
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024ozD(LevelIdList.get_Item(0));
+		return GameStaticVar.gamePlayer._0024qae(LevelIdList.get_Item(0));
 	}
 }

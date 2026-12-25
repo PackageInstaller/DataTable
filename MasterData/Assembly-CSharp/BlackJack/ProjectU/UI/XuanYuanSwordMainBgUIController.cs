@@ -45,18 +45,18 @@ public class XuanYuanSwordMainBgUIController : UIControllerBase
 
 	private event Action EventOnChainBreakEnd;
 
-	public void SetWangZuoAngleImmediately(bool _1)
+	public void SetWangZuoAngleImmediately(bool p1)
 	{
-		m_monsterObj.SetActiveSafely(!_1);
+		m_monsterObj.SetActiveSafely(!p1);
 		Vector3 eulerAngles = m_wangZuoObj.transform.eulerAngles;
-		eulerAngles.y = (_1 ? m_wangZuoParam.frontAngle : m_wangZuoParam.backAngle);
+		eulerAngles.y = (p1 ? m_wangZuoParam.frontAngle : m_wangZuoParam.backAngle);
 		m_wangZuoObj.transform.eulerAngles = eulerAngles;
 	}
 
-	public void InitChainList(int _1)
+	public void InitChainList(int p1)
 	{
 		m_chainCtrlList.Clear();
-		List<int> endingIdList = XuanYuanSwordMainUtil.GetEndingIdList(_1);
+		List<int> endingIdList = XuanYuanSwordMainUtil.GetEndingIdList(p1);
 		List<GameObject> list = new List<GameObject>(m_chainRoot.GetChildren());
 		for (int i = 0; i < Enumerable.Count(list); i++)
 		{
@@ -68,22 +68,22 @@ public class XuanYuanSwordMainBgUIController : UIControllerBase
 			}
 			else
 			{
-				list.get_Item(i).SetActiveSafely(_1: false);
+				list.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	public void InitObjState(Dictionary<int, bool> _1)
+	public void InitObjState(Dictionary<int, bool> p1)
 	{
 		bool wangZuoAngleImmediately = false;
 		foreach (XuanYuanSwordBGChainController chainCtrl in m_chainCtrlList)
 		{
-			if (_1.ContainsKey(chainCtrl.EndingId) && _1.get_Item(chainCtrl.EndingId) && PlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_ClimbTower, chainCtrl.EndingId))
+			if (p1.ContainsKey(chainCtrl.EndingId) && p1.get_Item(chainCtrl.EndingId) && PlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_ClimbTower, chainCtrl.EndingId))
 			{
-				chainCtrl.SetActive(_1: false);
+				chainCtrl.SetActive(p1: false);
 				continue;
 			}
-			chainCtrl.SetActive(_1: true);
+			chainCtrl.SetActive(p1: true);
 			wangZuoAngleImmediately = true;
 		}
 		SetWangZuoAngleImmediately(wangZuoAngleImmediately);
@@ -94,29 +94,29 @@ public class XuanYuanSwordMainBgUIController : UIControllerBase
 		return m_chainCtrlList.Count;
 	}
 
-	public void PlaySingleChainBreakForEditor(int _1)
+	public void PlaySingleChainBreakForEditor(int p1)
 	{
-		m_chainCtrlList.get_Item(_1).SetActive(_1: true);
-		m_chainCtrlList.get_Item(_1).PlayDisappearEffect(m_wangZuoParam, OnSingleChainBreakEnd);
+		m_chainCtrlList.get_Item(p1).SetActive(p1: true);
+		m_chainCtrlList.get_Item(p1).PlayDisappearEffect(m_wangZuoParam, OnSingleChainBreakEnd);
 	}
 
-	public void PlayChainBreakEffect(List<int> _1, Action _1)
+	public void PlayChainBreakEffect(List<int> p1, Action p2)
 	{
 		if (m_isBreakingChains)
 		{
 			return;
 		}
 		m_isBreakingChains = true;
-		EventOnChainBreakEnd = _1;
+		EventOnChainBreakEnd = p2;
 		m_needBreakChainList.Clear();
 		m_chainBreakFinnishList.Clear();
 		foreach (XuanYuanSwordBGChainController chainCtrl in m_chainCtrlList)
 		{
-			if (_1.Contains(chainCtrl.EndingId))
+			if (p1.Contains(chainCtrl.EndingId))
 			{
 				m_needBreakChainList.Add(chainCtrl.EndingId);
 				chainCtrl.PlayDisappearEffect(m_wangZuoParam, OnSingleChainBreakEnd);
-				PlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_ClimbTower, chainCtrl.EndingId);
+				PlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_ClimbTower, chainCtrl.EndingId);
 			}
 		}
 	}
@@ -129,8 +129,8 @@ public class XuanYuanSwordMainBgUIController : UIControllerBase
 			return;
 		}
 		AudioPlayUtility.PlayUISound("EFT_Throne_of_rotating");
-		SetWangZuoAngleImmediately(_1: true);
-		m_monsterObj.SetActiveSafely(_1: true);
+		SetWangZuoAngleImmediately(p1: true);
+		m_monsterObj.SetActiveSafely(p2: true);
 		m_targetAngle = m_wangZuoParam.backAngle;
 		m_beginningAngle = m_wangZuoParam.frontAngle;
 		m_isNeedSpin = true;
@@ -155,9 +155,9 @@ public class XuanYuanSwordMainBgUIController : UIControllerBase
 		}
 	}
 
-	private void OnSingleChainBreakEnd(int _1)
+	private void OnSingleChainBreakEnd(int p1)
 	{
-		m_chainBreakFinnishList.Add(_1);
+		m_chainBreakFinnishList.Add(p1);
 		if (m_chainBreakFinnishList.Count >= m_needBreakChainList.Count)
 		{
 			if (EventOnChainBreakEnd != null)

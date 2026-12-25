@@ -20,10 +20,10 @@ public class TianDiZhanJiChallengeBattleFinishNetTask : BattleFinishedNetTask
 
 	public TianDiZhanJiChallengeLevelInfo LevelInfo { get; private set; }
 
-	public TianDiZhanJiChallengeBattleFinishNetTask(int _1, BattleRecord _1)
+	public TianDiZhanJiChallengeBattleFinishNetTask(int p1, BattleRecord p2)
 	{
-		m_levelId = _1;
-		m_battleRecord = _1;
+		m_levelId = p1;
+		m_battleRecord = p2;
 		m_autoRetry = true;
 	}
 
@@ -55,14 +55,14 @@ public class TianDiZhanJiChallengeBattleFinishNetTask : BattleFinishedNetTask
 		return flag;
 	}
 
-	private void OnTianDiZhanJiChallengeBattleFinishAck(int _1, TianDiZhanJiChallengeLevelInfo _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1)
+	private void OnTianDiZhanJiChallengeBattleFinishAck(int p1, TianDiZhanJiChallengeLevelInfo p2, List<BagItem> p3, List<BagItem> p4, List<BagItem> p5, List<BagItem> p6)
 	{
-		Result = _1;
-		LevelInfo = _1;
-		LevelRewards = _1;
-		AchievementRewards = _1;
-		TreasureRewards = _1;
-		ScoreRewards = _1;
+		Result = p1;
+		LevelInfo = p2;
+		LevelRewards = p3;
+		AchievementRewards = p4;
+		TreasureRewards = p5;
+		ScoreRewards = p6;
 		OnTransactionComplete();
 	}
 }

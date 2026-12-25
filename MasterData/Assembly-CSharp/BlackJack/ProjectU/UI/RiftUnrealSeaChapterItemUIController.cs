@@ -72,15 +72,15 @@ public class RiftUnrealSeaChapterItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnCatalogueItemClick);
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		m_chapterId = _1;
-		m_activityId = _1;
-		m_unlock = RiftUnrealSeaUtil.IsChapterUnlock(_1, _1);
-		m_isPass = RiftUnrealSeaUtil.IsChapterPass(_1);
-		m_isPrefectPass = RiftUnrealSeaUtil.IsChapterPrefectPass(_1);
-		ConfigDataRiftUnrealSeaChapterInfo configDataRiftUnrealSeaChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftUnrealSeaChapterInfo(_1);
-		m_numText.text = ConfigDataUtils._0024MGb(configDataRiftUnrealSeaChapterInfo.NameStrKey);
+		m_chapterId = p2;
+		m_activityId = p1;
+		m_unlock = RiftUnrealSeaUtil.IsChapterUnlock(p1, p2);
+		m_isPass = RiftUnrealSeaUtil.IsChapterPass(p2);
+		m_isPrefectPass = RiftUnrealSeaUtil.IsChapterPrefectPass(p2);
+		ConfigDataRiftUnrealSeaChapterInfo configDataRiftUnrealSeaChapterInfo = ConfigDataLoader.Instance.GetConfigDataRiftUnrealSeaChapterInfo(p2);
+		m_numText.text = ConfigDataUtils._0024Shb(configDataRiftUnrealSeaChapterInfo.NameStrKey);
 		m_greyImage.SetSpriteSafely(AssetUtility.GetAsset<Sprite>(configDataRiftUnrealSeaChapterInfo.ImageBefore));
 		m_lightImage.SetSpriteSafely(AssetUtility.GetAsset<Sprite>(configDataRiftUnrealSeaChapterInfo.Image));
 		RefreshItem();
@@ -89,27 +89,27 @@ public class RiftUnrealSeaChapterItemUIController : UIControllerBase
 	public void RefreshItem()
 	{
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
+		string p;
 		if (IsUnlock)
 		{
-			text = (IsPrefectPass ? "Normal" : "Alpha");
+			p = (IsPrefectPass ? "Normal" : "Alpha");
 		}
 		else
 		{
-			text = "Grey";
+			p = "Grey";
 		}
-		stateCtrl.SetToUIStateExtra(text);
+		stateCtrl.SetToUIStateExtra(p);
 	}
 
-	public void UpdateRedPoint(bool _1)
+	public void UpdateRedPoint(bool p1)
 	{
 		m_redPoint.SetActiveSafely(IsUnlock && !IsPass);
 	}
 
-	public void PlayShowState(float _1)
+	public void PlayShowState(float p1)
 	{
 		StopAllCoroutines();
-		StartCoroutine(DelayPlayState(_1));
+		StartCoroutine(DelayPlayState(p1));
 	}
 
 	public void HideItem()
@@ -117,13 +117,13 @@ public class RiftUnrealSeaChapterItemUIController : UIControllerBase
 		m_group.alpha = 0f;
 	}
 
-	private IEnumerator DelayPlayState(float _1)
+	private IEnumerator DelayPlayState(float p1)
 	{
-		if (_1 > 0f)
+		if (p1 > 0f)
 		{
-			yield return new WaitForSecondsRealtime(_1);
+			yield return new WaitForSecondsRealtime(p1);
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		m_uiShowState.SetToUIStateExtra("Show");
 	}
 

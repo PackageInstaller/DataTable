@@ -1,5 +1,39 @@
 [
   {
+    "ID": 51011,
+    "VersionTag": 51,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BattleAsssit_046.png@BattleAsssit_046",
+    "AssistType": "BattleAssistType_PlayerAssist",
+    "EyeCharacter": 100104800,
+    "AssistActiveCondGroup": 15,
+    "AssistEffect": [
+      {
+        "BuffId": 745000460,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:171197",
+    "AssistDescStrKey": "ST:229445"
+  },
+  {
+    "ID": 51012,
+    "VersionTag": 51,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BattleAsssit_061.png@BattleAsssit_061",
+    "AssistType": "BattleAssistType_PlayerAssist",
+    "EyeCharacter": 100107900,
+    "AssistActiveCondGroup": 42,
+    "AssistEffect": [
+      {
+        "BuffId": 745000600,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:200757",
+    "AssistDescStrKey": "ST:229446"
+  },
+  {
     "ID": 51013,
     "VersionTag": 51,
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BattleAsssit_048.png@BattleAsssit_048",
@@ -1313,33 +1347,5 @@
     "EffectCareer": "CareerType_All",
     "SceneNameStrKey": "ST:232155",
     "AssistDescStrKey": "ST:236276"
-  },
-  {
-    "ID": 54007,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/BattleAsssit_015.png@BattleAsssit_015",
-    "AssistType": "BattleAssistType_GDTribulation",
-    "AssistEffect": [
-      {
-        "BuffId": 749000018,
-        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:232156",
-    "AssistDescStrKey": "ST:236277"
-  },
-  {
-    "ID": 54008,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/BattleAsssit_015.png@BattleAsssit_015",
-    "AssistType": "BattleAssistType_GDTribulation",
-    "AssistEffect": [
-      {
-        "BuffId": 749000019,
-        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:232157",
-    "AssistDescStrKey": "ST:236278"
   }
 ]

@@ -25,25 +25,25 @@ public class CTriditionalStyleRankLevelToggleCtrl : UIControllerBase
 
 	private event Action<int> EventOnValueChange;
 
-	public void Init(Action<int> _1)
+	public void Init(Action<int> p1)
 	{
 		m_button.onClick.RemoveListener(OnButtonClick);
 		m_button.onClick.AddListener(OnButtonClick);
 		EventOnValueChange = null;
-		EventOnValueChange += _1;
+		EventOnValueChange += p1;
 	}
 
-	public void UpdateToggle(int _1, int _1, string _1)
+	public void UpdateToggle(int p1, int p2, string p3)
 	{
-		m_index = _1;
-		m_levelId = _1;
-		m_levelNameText.SetTextSafely(_1);
-		m_lightLevelNameText.SetTextSafely(_1);
+		m_index = p1;
+		m_levelId = p2;
+		m_levelNameText.SetTextSafely(p3);
+		m_lightLevelNameText.SetTextSafely(p3);
 	}
 
-	public void RefreshToggle(int _1)
+	public void RefreshToggle(int p1)
 	{
-		m_stateCtrl.SetToUIStateExtra((m_index == _1) ? "Select" : "Unselect");
+		m_stateCtrl.SetToUIStateExtra((m_index == p1) ? "Select" : "Unselect");
 	}
 
 	private void OnButtonClick()

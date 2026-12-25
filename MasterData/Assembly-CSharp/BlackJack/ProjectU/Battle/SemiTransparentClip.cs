@@ -7,11 +7,11 @@ public class SemiTransparentClip : ActionProcessClip
 {
 	protected override void OnStartClip()
 	{
-		int num = m_actionProcess.m_owner._0024AFC();
-		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num);
+		int p = m_actionProcess.m_owner._0024wgC();
+		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p);
 		if (sceneActor == null)
 		{
-			Debug.LogError("[Error] SemiTransparentClip: Can't Find Actor: " + num);
+			Debug.LogError("[Error] SemiTransparentClip: Can't Find Actor: " + p);
 			End();
 			return;
 		}
@@ -21,8 +21,8 @@ public class SemiTransparentClip : ActionProcessClip
 			End();
 			return;
 		}
-		SceneActorMaterialHandle.TransparentType transparentType = SceneActorMaterialHandle.TransparentType.SemiTransparent;
-		SceneActorMaterialHandle.TransparentStruct transparent = new SceneActorMaterialHandle.TransparentStruct(transparentType, (float)actionProcessSemiTransparent.m_fadeDuration / 1000f);
+		SceneActorMaterialHandle.TransparentType p2 = SceneActorMaterialHandle.TransparentType.SemiTransparent;
+		SceneActorMaterialHandle.TransparentStruct transparent = new SceneActorMaterialHandle.TransparentStruct(p2, (float)actionProcessSemiTransparent.m_fadeDuration / 1000f);
 		transparent.m_transValue = actionProcessSemiTransparent.m_transparentValue;
 		sceneActor.SceneActorMaterialHandle.TransparentValue = transparent.m_transValue;
 		sceneActor.SceneActorMaterialHandle.Transparent = transparent;

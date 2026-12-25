@@ -78,13 +78,13 @@ public sealed class ProActivityOperationInfo : IMessage<ProActivityOperationInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProActivityOperationInfo(ProActivityOperationInfo _1)
+	public ProActivityOperationInfo(ProActivityOperationInfo p1)
 		: this()
 	{
-		OperationId_ = _1.OperationId_;
-		CharInCampId_ = _1.CharInCampId_;
-		SelectIndex_ = _1.SelectIndex_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		OperationId_ = p1.OperationId_;
+		CharInCampId_ = p1.CharInCampId_;
+		SelectIndex_ = p1.SelectIndex_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProActivityOperationInfo : IMessage<ProActivityOperationInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProActivityOperationInfo);
+		return Equals(p1 as ProActivityOperationInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProActivityOperationInfo _1)
+	public bool Equals(ProActivityOperationInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (OperationId != _1.OperationId)
+		if (OperationId != p1.OperationId)
 		{
 			return false;
 		}
-		if (CharInCampId != _1.CharInCampId)
+		if (CharInCampId != p1.CharInCampId)
 		{
 			return false;
 		}
-		if (SelectIndex != _1.SelectIndex)
+		if (SelectIndex != p1.SelectIndex)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProActivityOperationInfo : IMessage<ProActivityOperationInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (OperationId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(OperationId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(OperationId);
 		}
 		if (CharInCampId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CharInCampId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CharInCampId);
 		}
 		if (SelectIndex != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SelectIndex);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SelectIndex);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProActivityOperationInfo : IMessage<ProActivityOperationInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProActivityOperationInfo _1)
+	public void MergeFrom(ProActivityOperationInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.OperationId != 0)
+			if (p1.OperationId != 0)
 			{
-				OperationId = _1.OperationId;
+				OperationId = p1.OperationId;
 			}
-			if (_1.CharInCampId != 0)
+			if (p1.CharInCampId != 0)
 			{
-				CharInCampId = _1.CharInCampId;
+				CharInCampId = p1.CharInCampId;
 			}
-			if (_1.SelectIndex != 0)
+			if (p1.SelectIndex != 0)
 			{
-				SelectIndex = _1.SelectIndex;
+				SelectIndex = p1.SelectIndex;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				OperationId = _1.ReadInt32();
+				OperationId = p1.ReadInt32();
 				break;
 			case 16u:
-				CharInCampId = _1.ReadInt32();
+				CharInCampId = p1.ReadInt32();
 				break;
 			case 24u:
-				SelectIndex = _1.ReadInt32();
+				SelectIndex = p1.ReadInt32();
 				break;
 			}
 		}

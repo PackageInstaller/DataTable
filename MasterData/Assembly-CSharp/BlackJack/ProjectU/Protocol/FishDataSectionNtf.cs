@@ -63,13 +63,13 @@ public sealed class FishDataSectionNtf : IMessage<FishDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public FishDataSectionNtf(FishDataSectionNtf _1)
+	public FishDataSectionNtf(FishDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		LevelId2HighestScore_ = _1.LevelId2HighestScore_.Clone();
-		FishId2CatchCount_ = _1.FishId2CatchCount_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		LevelId2HighestScore_ = p1.LevelId2HighestScore_.Clone();
+		FishId2CatchCount_ = p1.FishId2CatchCount_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class FishDataSectionNtf : IMessage<FishDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FishDataSectionNtf);
+		return Equals(p1 as FishDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FishDataSectionNtf _1)
+	public bool Equals(FishDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!LevelId2HighestScore.Equals(_1.LevelId2HighestScore))
+		if (!LevelId2HighestScore.Equals(p1.LevelId2HighestScore))
 		{
 			return false;
 		}
-		if (!FishId2CatchCount.Equals(_1.FishId2CatchCount))
+		if (!FishId2CatchCount.Equals(p1.FishId2CatchCount))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class FishDataSectionNtf : IMessage<FishDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		LevelId2HighestScore_.WriteTo(_1, _map_LevelId2HighestScore_codec);
-		FishId2CatchCount_.WriteTo(_1, _map_FishId2CatchCount_codec);
+		LevelId2HighestScore_.WriteTo(p1, _map_LevelId2HighestScore_codec);
+		FishId2CatchCount_.WriteTo(p1, _map_FishId2CatchCount_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,39 +167,39 @@ public sealed class FishDataSectionNtf : IMessage<FishDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FishDataSectionNtf _1)
+	public void MergeFrom(FishDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			LevelId2HighestScore_.Add(_1.LevelId2HighestScore_);
-			FishId2CatchCount_.Add(_1.FishId2CatchCount_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			LevelId2HighestScore_.Add(p1.LevelId2HighestScore_);
+			FishId2CatchCount_.Add(p1.FishId2CatchCount_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				LevelId2HighestScore_.AddEntriesFrom(_1, _map_LevelId2HighestScore_codec);
+				LevelId2HighestScore_.AddEntriesFrom(p1, _map_LevelId2HighestScore_codec);
 				break;
 			case 26u:
-				FishId2CatchCount_.AddEntriesFrom(_1, _map_FishId2CatchCount_codec);
+				FishId2CatchCount_.AddEntriesFrom(p1, _map_FishId2CatchCount_codec);
 				break;
 			}
 		}

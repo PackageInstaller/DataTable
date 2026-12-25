@@ -27,9 +27,9 @@ public sealed class SimulationGameRecruitActorSuccessUIController : UIController
 	[AutoBind("./Root/SecondPart/NameGroup/PropertyGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public Transform m_actorPropertyGroup;
 
-	public UIProcess CreateShowPanelState(bool _1)
+	public UIProcess CreateShowPanelState(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -37,14 +37,14 @@ public sealed class SimulationGameRecruitActorSuccessUIController : UIController
 	{
 	}
 
-	public void UpdateActorInfo(int _1)
+	public void UpdateActorInfo(int p1)
 	{
-		ConfigDataSimulationGameActorInfo configDataSimulationGameActorInfo = ConfigDataLoader.Instance.GetConfigDataSimulationGameActorInfo(_1);
+		ConfigDataSimulationGameActorInfo configDataSimulationGameActorInfo = ConfigDataLoader.Instance.GetConfigDataSimulationGameActorInfo(p1);
 		if (configDataSimulationGameActorInfo == null)
 		{
 			return;
 		}
-		m_actorId = _1;
+		m_actorId = p1;
 		if (m_actorNameText != null)
 		{
 			m_actorNameText.text = configDataSimulationGameActorInfo.Name;

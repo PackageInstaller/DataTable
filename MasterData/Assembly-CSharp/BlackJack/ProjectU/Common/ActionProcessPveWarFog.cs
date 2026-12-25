@@ -24,36 +24,36 @@ public class ActionProcessPveWarFog : ActionProcess
 
 	public BattleGrid m_actorToPos;
 
-	public ActionProcessPveWarFog(int _1)
-		: base(_1)
+	public ActionProcessPveWarFog(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_PveWarFog;
 	}
 
-	public void _0024NZA(List<BattleGrid> _1)
+	public void _0024sab(List<BattleGrid> p1)
 	{
-		m_visualFieldGridListOld = _1;
+		m_visualFieldGridListOld = p1;
 	}
 
-	public void _0024oZA(List<BattleGrid> _1)
+	public void _0024Sab(List<BattleGrid> p1)
 	{
-		m_visualFieldGridListNow = _1;
+		m_visualFieldGridListNow = p1;
 	}
 
-	public void _0024OZA()
+	public void _0024tab()
 	{
 		List<BattleGrid> second = m_visualFieldGridListNow.Intersect(m_visualFieldGridListOld).ToList();
 		m_warFog2VisualField = m_visualFieldGridListNow.Except(second).ToList();
 		m_visualField2WarFog = m_visualFieldGridListOld.Except(second).ToList();
 	}
 
-	public void _0024pZA(List<BattleGrid> _1)
+	public void _0024Tab(List<BattleGrid> p1)
 	{
-		m_warFogGridListOld = _1.Except(m_visualFieldGridListOld).ToList();
+		m_warFogGridListOld = p1.Except(m_visualFieldGridListOld).ToList();
 	}
 
-	public void _0024PZA(List<BattleGrid> _1)
+	public void _0024uab(List<BattleGrid> p1)
 	{
-		m_warFogGridListNow = _1.Except(m_visualFieldGridListNow).ToList();
+		m_warFogGridListNow = p1.Except(m_visualFieldGridListNow).ToList();
 	}
 }

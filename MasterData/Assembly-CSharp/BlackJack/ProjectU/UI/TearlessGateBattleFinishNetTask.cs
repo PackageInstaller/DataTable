@@ -12,10 +12,10 @@ public sealed class TearlessGateBattleFinishNetTask : NetWorkTaskBase
 
 	public TearlessGateBattleFinishResult finishResult;
 
-	public TearlessGateBattleFinishNetTask(Grid2D _1, BattleRecord _1)
+	public TearlessGateBattleFinishNetTask(Grid2D p1, BattleRecord p2)
 	{
-		m_pos = _1;
-		m_record = _1;
+		m_pos = p1;
+		m_record = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -42,10 +42,10 @@ public sealed class TearlessGateBattleFinishNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendTearlessGateBattleFinishReq(m_pos, m_record);
 	}
 
-	private void OnTearlessGateBattleFinishAck(int _1, Grid2D _1, TearlessGateBattleFinishResult _1)
+	private void OnTearlessGateBattleFinishAck(int p1, Grid2D p2, TearlessGateBattleFinishResult p3)
 	{
-		Result = _1;
-		finishResult = _1;
+		Result = p1;
+		finishResult = p3;
 		OnTransactionComplete();
 	}
 }

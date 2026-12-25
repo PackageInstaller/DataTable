@@ -126,17 +126,17 @@ public sealed class ConfigDataGuildConveneInfo : IMessage<ConfigDataGuildConvene
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGuildConveneInfo(ConfigDataGuildConveneInfo _1)
+	public ConfigDataGuildConveneInfo(ConfigDataGuildConveneInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		OperationalId_ = _1.OperationalId_;
-		Missions_ = _1.Missions_.Clone();
-		ContributionRewardInfos_ = _1.ContributionRewardInfos_.Clone();
-		PlayerContributionLimit_ = _1.PlayerContributionLimit_;
-		GuildContributionLimit_ = _1.GuildContributionLimit_;
-		ContributionDayShow_ = _1.ContributionDayShow_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		OperationalId_ = p1.OperationalId_;
+		Missions_ = p1.Missions_.Clone();
+		ContributionRewardInfos_ = p1.ContributionRewardInfos_.Clone();
+		PlayerContributionLimit_ = p1.PlayerContributionLimit_;
+		GuildContributionLimit_ = p1.GuildContributionLimit_;
+		ContributionDayShow_ = p1.ContributionDayShow_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -146,51 +146,51 @@ public sealed class ConfigDataGuildConveneInfo : IMessage<ConfigDataGuildConvene
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGuildConveneInfo);
+		return Equals(p1 as ConfigDataGuildConveneInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGuildConveneInfo _1)
+	public bool Equals(ConfigDataGuildConveneInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (OperationalId != _1.OperationalId)
+		if (OperationalId != p1.OperationalId)
 		{
 			return false;
 		}
-		if (!Missions_.Equals(_1.Missions_))
+		if (!Missions_.Equals(p1.Missions_))
 		{
 			return false;
 		}
-		if (!ContributionRewardInfos_.Equals(_1.ContributionRewardInfos_))
+		if (!ContributionRewardInfos_.Equals(p1.ContributionRewardInfos_))
 		{
 			return false;
 		}
-		if (PlayerContributionLimit != _1.PlayerContributionLimit)
+		if (PlayerContributionLimit != p1.PlayerContributionLimit)
 		{
 			return false;
 		}
-		if (GuildContributionLimit != _1.GuildContributionLimit)
+		if (GuildContributionLimit != p1.GuildContributionLimit)
 		{
 			return false;
 		}
-		if (!ContributionDayShow_.Equals(_1.ContributionDayShow_))
+		if (!ContributionDayShow_.Equals(p1.ContributionDayShow_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -230,34 +230,34 @@ public sealed class ConfigDataGuildConveneInfo : IMessage<ConfigDataGuildConvene
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (OperationalId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(OperationalId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(OperationalId);
 		}
-		Missions_.WriteTo(_1, _repeated_Missions_codec);
-		ContributionRewardInfos_.WriteTo(_1, _repeated_ContributionRewardInfos_codec);
+		Missions_.WriteTo(p1, _repeated_Missions_codec);
+		ContributionRewardInfos_.WriteTo(p1, _repeated_ContributionRewardInfos_codec);
 		if (PlayerContributionLimit != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(PlayerContributionLimit);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(PlayerContributionLimit);
 		}
 		if (GuildContributionLimit != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(GuildContributionLimit);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(GuildContributionLimit);
 		}
-		ContributionDayShow_.WriteTo(_1, _repeated_ContributionDayShow_codec);
+		ContributionDayShow_.WriteTo(p1, _repeated_ContributionDayShow_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -292,24 +292,24 @@ public sealed class ConfigDataGuildConveneInfo : IMessage<ConfigDataGuildConvene
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGuildConveneInfo _1)
+	public void MergeFrom(ConfigDataGuildConveneInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.OperationalId != 0)
+		if (p1.OperationalId != 0)
 		{
-			OperationalId = _1.OperationalId;
+			OperationalId = p1.OperationalId;
 		}
 		if (Missions_ == CommonFields.DefaultInts)
 		{
 			Missions_ = CommonFields.TempInts;
-			Missions_.Add(_1.Missions_);
+			Missions_.Add(p1.Missions_);
 			if (Missions_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -321,12 +321,12 @@ public sealed class ConfigDataGuildConveneInfo : IMessage<ConfigDataGuildConvene
 		}
 		else
 		{
-			Missions_.Add(_1.Missions_);
+			Missions_.Add(p1.Missions_);
 		}
 		if (ContributionRewardInfos_ == CommonFields.DefaultGuildConveneContributionRewardInfos)
 		{
 			ContributionRewardInfos_ = CommonFields.TempGuildConveneContributionRewardInfos;
-			ContributionRewardInfos_.Add(_1.ContributionRewardInfos_);
+			ContributionRewardInfos_.Add(p1.ContributionRewardInfos_);
 			if (ContributionRewardInfos_.Count != 0)
 			{
 				CommonFields.TempGuildConveneContributionRewardInfos = new RepeatedField<GuildConveneContributionRewardInfo>();
@@ -338,20 +338,20 @@ public sealed class ConfigDataGuildConveneInfo : IMessage<ConfigDataGuildConvene
 		}
 		else
 		{
-			ContributionRewardInfos_.Add(_1.ContributionRewardInfos_);
+			ContributionRewardInfos_.Add(p1.ContributionRewardInfos_);
 		}
-		if (_1.PlayerContributionLimit != 0)
+		if (p1.PlayerContributionLimit != 0)
 		{
-			PlayerContributionLimit = _1.PlayerContributionLimit;
+			PlayerContributionLimit = p1.PlayerContributionLimit;
 		}
-		if (_1.GuildContributionLimit != 0)
+		if (p1.GuildContributionLimit != 0)
 		{
-			GuildContributionLimit = _1.GuildContributionLimit;
+			GuildContributionLimit = p1.GuildContributionLimit;
 		}
 		if (ContributionDayShow_ == CommonFields.DefaultInts)
 		{
 			ContributionDayShow_ = CommonFields.TempInts;
-			ContributionDayShow_.Add(_1.ContributionDayShow_);
+			ContributionDayShow_.Add(p1.ContributionDayShow_);
 			if (ContributionDayShow_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -363,34 +363,34 @@ public sealed class ConfigDataGuildConveneInfo : IMessage<ConfigDataGuildConvene
 		}
 		else
 		{
-			ContributionDayShow_.Add(_1.ContributionDayShow_);
+			ContributionDayShow_.Add(p1.ContributionDayShow_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				OperationalId = _1.ReadInt32();
+				OperationalId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (Missions_ == CommonFields.DefaultInts)
 				{
 					Missions_ = CommonFields.TempInts;
-					Missions_.AddEntriesFrom(_1, _repeated_Missions_codec);
+					Missions_.AddEntriesFrom(p1, _repeated_Missions_codec);
 					if (Missions_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -402,14 +402,14 @@ public sealed class ConfigDataGuildConveneInfo : IMessage<ConfigDataGuildConvene
 				}
 				else
 				{
-					Missions_.AddEntriesFrom(_1, _repeated_Missions_codec);
+					Missions_.AddEntriesFrom(p1, _repeated_Missions_codec);
 				}
 				break;
 			case 42u:
 				if (ContributionRewardInfos_ == CommonFields.DefaultGuildConveneContributionRewardInfos)
 				{
 					ContributionRewardInfos_ = CommonFields.TempGuildConveneContributionRewardInfos;
-					ContributionRewardInfos_.AddEntriesFrom(_1, _repeated_ContributionRewardInfos_codec);
+					ContributionRewardInfos_.AddEntriesFrom(p1, _repeated_ContributionRewardInfos_codec);
 					if (ContributionRewardInfos_.Count != 0)
 					{
 						CommonFields.TempGuildConveneContributionRewardInfos = new RepeatedField<GuildConveneContributionRewardInfo>();
@@ -421,21 +421,21 @@ public sealed class ConfigDataGuildConveneInfo : IMessage<ConfigDataGuildConvene
 				}
 				else
 				{
-					ContributionRewardInfos_.AddEntriesFrom(_1, _repeated_ContributionRewardInfos_codec);
+					ContributionRewardInfos_.AddEntriesFrom(p1, _repeated_ContributionRewardInfos_codec);
 				}
 				break;
 			case 48u:
-				PlayerContributionLimit = _1.ReadInt32();
+				PlayerContributionLimit = p1.ReadInt32();
 				break;
 			case 56u:
-				GuildContributionLimit = _1.ReadInt32();
+				GuildContributionLimit = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
 				if (ContributionDayShow_ == CommonFields.DefaultInts)
 				{
 					ContributionDayShow_ = CommonFields.TempInts;
-					ContributionDayShow_.AddEntriesFrom(_1, _repeated_ContributionDayShow_codec);
+					ContributionDayShow_.AddEntriesFrom(p1, _repeated_ContributionDayShow_codec);
 					if (ContributionDayShow_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -447,7 +447,7 @@ public sealed class ConfigDataGuildConveneInfo : IMessage<ConfigDataGuildConvene
 				}
 				else
 				{
-					ContributionDayShow_.AddEntriesFrom(_1, _repeated_ContributionDayShow_codec);
+					ContributionDayShow_.AddEntriesFrom(p1, _repeated_ContributionDayShow_codec);
 				}
 				break;
 			}

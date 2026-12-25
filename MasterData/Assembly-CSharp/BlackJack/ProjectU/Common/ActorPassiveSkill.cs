@@ -5,47 +5,47 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorPassiveSkill : ISkill, IBufProvider
 {
-	private readonly ConfigDataPassiveSkillInfo _0024Xo;
+	private readonly ConfigDataPassiveSkillInfo _0024fO;
 
-	private readonly ISkillEnv _0024Yo;
+	private readonly ISkillEnv _0024gO;
 
-	private readonly BattleActorBase _0024zo;
+	private readonly BattleActorBase _0024GO;
 
-	public ActorPassiveSkill(ConfigDataPassiveSkillInfo _1, ISkillEnv _1)
+	public ActorPassiveSkill(ConfigDataPassiveSkillInfo p1, ISkillEnv p2)
 	{
-		_0024Xo = _1;
-		_0024Yo = _1;
-		_0024zo = _1._0024AuC();
+		_0024fO = p1;
+		_0024gO = p2;
+		_0024GO = p2._0024bvC();
 	}
 
-	public SkillTypeEnum _0024wsC()
+	public SkillTypeEnum _0024UtC()
 	{
 		return SkillTypeEnum.PassiveSkill;
 	}
 
-	public bool _0024WsC()
+	public bool _0024vtC()
 	{
 		return false;
 	}
 
-	public bool _0024xsC()
+	public bool _0024VtC()
 	{
 		return true;
 	}
 
-	public int _0024XsC()
+	public int _0024wtC()
 	{
-		return _0024Xo.ID;
+		return _0024fO.ID;
 	}
 
-	public BattleActorBase _0024ysC()
+	public BattleActorBase _0024WtC()
 	{
-		return _0024zo;
+		return _0024GO;
 	}
 
-	public int _0024YsC()
+	public int _0024xtC()
 	{
-		foreach (ActorBufBase item in _0024zo._0024PgC())
+		foreach (ActorBufBase item in _0024GO._0024LhC())
 		{
 			if ((item.SrcType == BufSrcType.PassiveSkill || item.SrcType == BufSrcType.TalentPassiveSkill) && item._0024zK() == null && item._0024cl() == this && item.Config.TrigerCD != 0)
 			{
@@ -55,77 +55,77 @@ public class ActorPassiveSkill : ISkill, IBufProvider
 		return 0;
 	}
 
-	public void _0024zsC(int _1)
+	public void _0024XtC(int p1)
 	{
-		foreach (ActorBufBase item in _0024zo._0024PgC())
+		foreach (ActorBufBase item in _0024GO._0024LhC())
 		{
 			if (item.SrcType == BufSrcType.PassiveSkill && item._0024zK() == null && item._0024cl() == this)
 			{
-				item._0024Ml(_1);
+				item._0024Ml(p1);
 			}
 		}
 	}
 
-	public void _0024ZsC(int _1, bool _1 = true, bool _1 = false)
+	public void _0024ytC(int p1, bool p2 = true, bool p3 = false)
 	{
-		foreach (ActorBufBase item in _0024zo._0024PgC())
+		foreach (ActorBufBase item in _0024GO._0024LhC())
 		{
 			if (item.SrcType == BufSrcType.PassiveSkill && item._0024zK() == null && item._0024cl() == this)
 			{
-				item._0024ll(_1, _1);
+				item._0024ll(p1, p2);
 			}
 		}
 	}
 
-	public bool _0024aSC()
+	public bool _0024YtC()
 	{
-		return _0024Xo.SkillSwap > 0;
+		return _0024fO.SkillSwap > 0;
 	}
 
-	public int _0024ASC()
+	public int _0024ztC()
 	{
-		return _0024Xo.SkillSwap;
+		return _0024fO.SkillSwap;
 	}
 
-	public List<int> _0024bSC()
+	public List<int> _0024ZtC()
 	{
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	public bool _0024BSC()
+	public bool _0024aTC()
 	{
-		return _0024Xo.AngerSlot > 0;
+		return _0024fO.AngerSlot > 0;
 	}
 
-	public int _0024cSC()
+	public int _0024ATC()
 	{
-		return _0024Xo.AngerSlot;
+		return _0024fO.AngerSlot;
 	}
 
-	public int _0024vcA()
+	public int _0024aCA()
 	{
-		if (!_0024BSC())
+		if (!_0024aTC())
 		{
 			return -1;
 		}
-		return ConfigDataLoader.Instance.GetConfigDataSkillAngerSlotInfo(_0024Xo.AngerSlot).AngerSkillIds.IndexOf(_0024XsC());
+		return ConfigDataLoader.Instance.GetConfigDataSkillAngerSlotInfo(_0024fO.AngerSlot).AngerSkillIds.IndexOf(_0024wtC());
 	}
 
-	public bool _0024CSC(out int _1, List<int> _1 = null)
+	public bool _0024bTC(out int p1, List<int> p2 = null)
 	{
-		if (_0024zo._0024bGC(FightLogicFlag.FightLogicFlag_BanPassiveSkill))
+		if (_0024GO._0024xhC(FightLogicFlag.FightLogicFlag_BanPassiveSkill))
 		{
-			_1 = 3215;
+			p1 = 3215;
 			return false;
 		}
-		_1 = 0;
+		p1 = 0;
 		return true;
 	}
 
-	public IEnumerable<int> _0024dSC()
+	public IEnumerable<int> _0024BTC()
 	{
 		List<int> list = null;
-		foreach (ActorBufBase item in _0024zo._0024PgC())
+		foreach (ActorBufBase item in _0024GO._0024LhC())
 		{
 			if (item.SrcType == BufSrcType.PassiveSkill && item._0024cl() == this)
 			{
@@ -143,35 +143,35 @@ public class ActorPassiveSkill : ISkill, IBufProvider
 		return list;
 	}
 
-	public IEnumerable<int> _0024DSC()
+	public IEnumerable<int> _0024cTC()
 	{
-		return _0024Xo.BufIds;
+		return _0024fO.BufIds;
 	}
 
-	public void _0024eSC(ISkill _1)
+	public void _0024CTC(ISkill p1)
 	{
-		if (_1._0024BSC())
+		if (p1._0024aTC())
 		{
-			_0024zsC(_1._0024YsC());
+			_0024XtC(p1._0024xtC());
 		}
 	}
 
-	public bool _0024ESC()
+	public bool _0024dTC()
 	{
 		return false;
 	}
 
-	public void _0024fSC(ISkill _1)
+	public void _0024DTC(ISkill p1)
 	{
 	}
 
-	public BufSrcType _0024KnC()
+	public BufSrcType _0024joC()
 	{
 		return BufSrcType.PassiveSkill;
 	}
 
-	public IEnumerable<int> _0024lnC()
+	public IEnumerable<int> _0024JoC()
 	{
-		return _0024Xo.BufIds;
+		return _0024fO.BufIds;
 	}
 }

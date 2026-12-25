@@ -69,12 +69,12 @@ public abstract class FlatActor : MonoBehaviour
 
 	protected virtual bool canPlayEyeAnim => false;
 
-	public void Init(object _1 = null)
+	public void Init(object p1 = null)
 	{
 		if (!m_isInialized)
 		{
 			m_isInialized = true;
-			OnInit(_1);
+			OnInit(p1);
 		}
 	}
 
@@ -83,11 +83,11 @@ public abstract class FlatActor : MonoBehaviour
 		OnClear();
 	}
 
-	public virtual void SetRes(UnityEngine.Object _1)
+	public virtual void SetRes(UnityEngine.Object p1)
 	{
 	}
 
-	public virtual void StartMouthOpenClose(float _1, float _1, float _1, float _1, bool _1)
+	public virtual void StartMouthOpenClose(float p1, float p2, float p3, float p4, bool p5)
 	{
 	}
 
@@ -125,7 +125,7 @@ public abstract class FlatActor : MonoBehaviour
 		}
 	}
 
-	public virtual void SetParticleActive(bool _1)
+	public virtual void SetParticleActive(bool p1)
 	{
 	}
 
@@ -139,17 +139,17 @@ public abstract class FlatActor : MonoBehaviour
 		SetColor(m_disableColor);
 	}
 
-	public void UpdatePos(Vector3 _1)
+	public void UpdatePos(Vector3 p1)
 	{
-		transform.localPosition = -new Vector3(_1.x * transform.localScale.x, _1.y * transform.localScale.y, _1.z * transform.localScale.z);
+		transform.localPosition = -new Vector3(p1.x * transform.localScale.x, p1.y * transform.localScale.y, p1.z * transform.localScale.z);
 	}
 
-	public void UpdateScale(Vector3 _1)
+	public void UpdateScale(Vector3 p1)
 	{
-		transform.localScale = _1;
+		transform.localScale = p1;
 	}
 
-	public virtual void SetColor(Color _1)
+	public virtual void SetColor(Color p1)
 	{
 	}
 
@@ -157,15 +157,15 @@ public abstract class FlatActor : MonoBehaviour
 	{
 	}
 
-	public virtual void Play(string _1, float _1, bool _1, Action _1 = null)
+	public virtual void Play(string p1, float p2, bool p3, Action p4 = null)
 	{
 	}
 
-	public virtual void Play(string _1, string _1, float _1, bool _1)
+	public virtual void Play(string p1, string p2, float p3, bool p4)
 	{
 	}
 
-	public virtual void Stop(float _1)
+	public virtual void Stop(float p1)
 	{
 	}
 
@@ -177,7 +177,7 @@ public abstract class FlatActor : MonoBehaviour
 	{
 	}
 
-	protected virtual void OnInit(object _1)
+	protected virtual void OnInit(object p1)
 	{
 	}
 

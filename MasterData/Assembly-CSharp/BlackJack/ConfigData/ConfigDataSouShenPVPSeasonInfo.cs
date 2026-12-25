@@ -134,7 +134,7 @@ public sealed class ConfigDataSouShenPVPSeasonInfo : IMessage<ConfigDataSouShenP
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenPVPSeasonInfo()
@@ -142,17 +142,17 @@ public sealed class ConfigDataSouShenPVPSeasonInfo : IMessage<ConfigDataSouShenP
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenPVPSeasonInfo(ConfigDataSouShenPVPSeasonInfo _1)
+	public ConfigDataSouShenPVPSeasonInfo(ConfigDataSouShenPVPSeasonInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SeasonStartTime_ = _1.SeasonStartTime_;
-		SeasonEndTime_ = _1.SeasonEndTime_;
-		CardGroupType_ = _1.CardGroupType_;
-		AlterEffectId_ = _1.AlterEffectId_;
-		PreCardGroupIds_ = _1.PreCardGroupIds_.Clone();
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SeasonStartTime_ = p1.SeasonStartTime_;
+		SeasonEndTime_ = p1.SeasonEndTime_;
+		CardGroupType_ = p1.CardGroupType_;
+		AlterEffectId_ = p1.AlterEffectId_;
+		PreCardGroupIds_ = p1.PreCardGroupIds_.Clone();
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -162,51 +162,51 @@ public sealed class ConfigDataSouShenPVPSeasonInfo : IMessage<ConfigDataSouShenP
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenPVPSeasonInfo);
+		return Equals(p1 as ConfigDataSouShenPVPSeasonInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenPVPSeasonInfo _1)
+	public bool Equals(ConfigDataSouShenPVPSeasonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SeasonStartTime != _1.SeasonStartTime)
+		if (SeasonStartTime != p1.SeasonStartTime)
 		{
 			return false;
 		}
-		if (SeasonEndTime != _1.SeasonEndTime)
+		if (SeasonEndTime != p1.SeasonEndTime)
 		{
 			return false;
 		}
-		if (CardGroupType != _1.CardGroupType)
+		if (CardGroupType != p1.CardGroupType)
 		{
 			return false;
 		}
-		if (AlterEffectId != _1.AlterEffectId)
+		if (AlterEffectId != p1.AlterEffectId)
 		{
 			return false;
 		}
-		if (!PreCardGroupIds_.Equals(_1.PreCardGroupIds_))
+		if (!PreCardGroupIds_.Equals(p1.PreCardGroupIds_))
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -252,42 +252,42 @@ public sealed class ConfigDataSouShenPVPSeasonInfo : IMessage<ConfigDataSouShenP
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SeasonStartTime.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(SeasonStartTime);
+			p1.WriteRawTag(26);
+			p1.WriteString(SeasonStartTime);
 		}
 		if (SeasonEndTime.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(SeasonEndTime);
+			p1.WriteRawTag(34);
+			p1.WriteString(SeasonEndTime);
 		}
 		if (CardGroupType != SouShenPVPCardGroupType.SouShenPVPCardGroupType_Unknow)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)CardGroupType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)CardGroupType);
 		}
 		if (AlterEffectId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(AlterEffectId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(AlterEffectId);
 		}
-		PreCardGroupIds_.WriteTo(_1, _repeated_PreCardGroupIds_codec);
+		PreCardGroupIds_.WriteTo(p1, _repeated_PreCardGroupIds_codec);
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -328,36 +328,36 @@ public sealed class ConfigDataSouShenPVPSeasonInfo : IMessage<ConfigDataSouShenP
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenPVPSeasonInfo _1)
+	public void MergeFrom(ConfigDataSouShenPVPSeasonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SeasonStartTime.Length != 0)
+		if (p1.SeasonStartTime.Length != 0)
 		{
-			SeasonStartTime = _1.SeasonStartTime;
+			SeasonStartTime = p1.SeasonStartTime;
 		}
-		if (_1.SeasonEndTime.Length != 0)
+		if (p1.SeasonEndTime.Length != 0)
 		{
-			SeasonEndTime = _1.SeasonEndTime;
+			SeasonEndTime = p1.SeasonEndTime;
 		}
-		if (_1.CardGroupType != SouShenPVPCardGroupType.SouShenPVPCardGroupType_Unknow)
+		if (p1.CardGroupType != SouShenPVPCardGroupType.SouShenPVPCardGroupType_Unknow)
 		{
-			CardGroupType = _1.CardGroupType;
+			CardGroupType = p1.CardGroupType;
 		}
-		if (_1.AlterEffectId != 0)
+		if (p1.AlterEffectId != 0)
 		{
-			AlterEffectId = _1.AlterEffectId;
+			AlterEffectId = p1.AlterEffectId;
 		}
 		if (PreCardGroupIds_ == CommonFields.DefaultInts)
 		{
 			PreCardGroupIds_ = CommonFields.TempInts;
-			PreCardGroupIds_.Add(_1.PreCardGroupIds_);
+			PreCardGroupIds_.Add(p1.PreCardGroupIds_);
 			if (PreCardGroupIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -369,47 +369,47 @@ public sealed class ConfigDataSouShenPVPSeasonInfo : IMessage<ConfigDataSouShenP
 		}
 		else
 		{
-			PreCardGroupIds_.Add(_1.PreCardGroupIds_);
+			PreCardGroupIds_.Add(p1.PreCardGroupIds_);
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				SeasonStartTime = string.Intern(_1.ReadString());
+				SeasonStartTime = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				SeasonEndTime = string.Intern(_1.ReadString());
+				SeasonEndTime = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				CardGroupType_ = (SouShenPVPCardGroupType)_1.ReadEnum();
+				CardGroupType_ = (SouShenPVPCardGroupType)p1.ReadEnum();
 				break;
 			case 48u:
-				AlterEffectId = _1.ReadInt32();
+				AlterEffectId = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (PreCardGroupIds_ == CommonFields.DefaultInts)
 				{
 					PreCardGroupIds_ = CommonFields.TempInts;
-					PreCardGroupIds_.AddEntriesFrom(_1, _repeated_PreCardGroupIds_codec);
+					PreCardGroupIds_.AddEntriesFrom(p1, _repeated_PreCardGroupIds_codec);
 					if (PreCardGroupIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -421,11 +421,11 @@ public sealed class ConfigDataSouShenPVPSeasonInfo : IMessage<ConfigDataSouShenP
 				}
 				else
 				{
-					PreCardGroupIds_.AddEntriesFrom(_1, _repeated_PreCardGroupIds_codec);
+					PreCardGroupIds_.AddEntriesFrom(p1, _repeated_PreCardGroupIds_codec);
 				}
 				break;
 			case 66u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

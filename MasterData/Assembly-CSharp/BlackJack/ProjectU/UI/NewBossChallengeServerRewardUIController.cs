@@ -38,29 +38,29 @@ public class NewBossChallengeServerRewardUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObject gameObject = UnityEngine.Object.Instantiate(m_missionItemPrefab);
 		gameObject.transform.SetParent(m_missionItemRoot.transform, worldPositionStays: false);
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(gameObject);
 		GameObjectUtility.AddControllerToGameObject<MissionItemUIController>(gameObject);
 		m_easyObjectPool.GetPoolInfoByName("missionItem").prefab = gameObject;
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
-		m_missionItemRoot.SetActiveSafely(_1: false);
+		m_missionItemRoot.SetActiveSafely(p2: false);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("missionItem" != _1))
+		if (!("missionItem" != p1))
 		{
-			MissionItemUIController component = _1.GetComponent<MissionItemUIController>();
+			MissionItemUIController component = p2.GetComponent<MissionItemUIController>();
 			component.Init();
 			component.RegisterItemGetRewardEvent(OnGetRewardButtonClick);
 			component.RegisterItemNeedFillEvent(OnMissionItemFill);
 		}
 	}
 
-	private void OnMissionItemFill(UIControllerBase _1)
+	private void OnMissionItemFill(UIControllerBase p1)
 	{
-		MissionItemUIController missionItemUIController = _1 as MissionItemUIController;
+		MissionItemUIController missionItemUIController = p1 as MissionItemUIController;
 		if (missionItemUIController != null)
 		{
 			int itemIndex = missionItemUIController.ScrollItemCtrl.ItemIndex;
@@ -76,19 +76,19 @@ public class NewBossChallengeServerRewardUIController : UIControllerBase
 		}
 	}
 
-	public void UpdatePanel(List<ILBGamePlayerProcessingMissionBase> _1, List<ConfigDataMissionInfo> _1)
+	public void UpdatePanel(List<ILBGamePlayerProcessingMissionBase> p1, List<ConfigDataMissionInfo> p2)
 	{
-		m_processingMissionList = _1;
-		m_completedMissionList = _1;
+		m_processingMissionList = p1;
+		m_completedMissionList = p2;
 		m_scrollRect.totalCount = m_processingMissionList.Count + m_completedMissionList.Count;
 		m_scrollRect.RefillCells();
 	}
 
-	private void OnGetRewardButtonClick(int _1)
+	private void OnGetRewardButtonClick(int p1)
 	{
 		if (EventOnGetRewardButtonClick != null)
 		{
-			EventOnGetRewardButtonClick(_1);
+			EventOnGetRewardButtonClick(p1);
 		}
 	}
 }

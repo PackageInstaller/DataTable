@@ -58,30 +58,30 @@ public class CropEffectGenerator
 
 	private CommonUIStateController m_state;
 
-	public CropEffectGenerator(CommonUIStateController _1)
+	public CropEffectGenerator(CommonUIStateController p1)
 	{
-		m_state = _1;
+		m_state = p1;
 	}
 
-	public void UpdateBloomStageState(SeedType _1)
+	public void UpdateBloomStageState(SeedType p1)
 	{
-		if (s_justSeedDict.TryGetValue(_1, out var value))
+		if (s_justSeedDict.TryGetValue(p1, out var value))
 		{
 			m_state.SetToUIStateExtra(value);
 		}
 	}
 
-	public void UpdateSeedingStageState(SeedType _1)
+	public void UpdateSeedingStageState(SeedType p1)
 	{
-		if (s_seedingDict.TryGetValue(_1, out var value))
+		if (s_seedingDict.TryGetValue(p1, out var value))
 		{
 			m_state.SetToUIStateExtra(value);
 		}
 	}
 
-	private void SetRawImage(Image _1, string _1)
+	private void SetRawImage(Image p1, string p2)
 	{
-		_1.sprite = AssetUtility.GetSprite(_1);
-		_1.SetNativeSize();
+		p1.sprite = AssetUtility.GetSprite(p2);
+		p1.SetNativeSize();
 	}
 }

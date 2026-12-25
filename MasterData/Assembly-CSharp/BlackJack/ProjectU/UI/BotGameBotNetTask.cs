@@ -15,11 +15,11 @@ public class BotGameBotNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public BotGameBotNetTask(string _1, int _1, bool _1 = false)
+	public BotGameBotNetTask(string p1, int p2, bool p3 = false)
 	{
-		m_userId = _1;
-		m_totalBotCount = _1;
-		m_showErrorCode = _1;
+		m_userId = p1;
+		m_totalBotCount = p2;
+		m_showErrorCode = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -44,9 +44,9 @@ public class BotGameBotNetTask : NetWorkTaskBase
 		m_playerContext.EventOnBotGameBotAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1)
+	private void OnNetAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0 && m_showErrorCode)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

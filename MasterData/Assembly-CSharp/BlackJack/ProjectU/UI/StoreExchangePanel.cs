@@ -44,7 +44,7 @@ public class StoreExchangePanel : StoreNormalPanel<StoreExchangeWareItem, StoreE
 		return m_sortedItems.Count;
 	}
 
-	public bool HasValidGoods(int _1, ref string _1)
+	public bool HasValidGoods(int p1, ref string p2)
 	{
 		return GoodsCount() > 0;
 	}
@@ -61,22 +61,22 @@ public class StoreExchangePanel : StoreNormalPanel<StoreExchangeWareItem, StoreE
 		UpdateContent(m_storeId);
 	}
 
-	public void UpdateContent(StoreId _1)
+	public void UpdateContent(StoreId p1)
 	{
-		m_storeId = _1;
-		FixedStore storeInfo = PlayerContext.GamePlayer._0024duD((int)_1);
-		List<StoreExchangeItemData> list = (from fixedStoreItem in storeInfo._0024kib()
-			where storeInfo._0024Kib(fixedStoreItem, 1, out var _)
+		m_storeId = p1;
+		FixedStore storeInfo = PlayerContext.GamePlayer._0024fvD((int)p1);
+		List<StoreExchangeItemData> list = (from fixedStoreItem in storeInfo._0024qIb()
+			where storeInfo._0024QIb(fixedStoreItem, 1, out var _)
 			select new StoreExchangeItemData
 			{
-				materialItemInfos = fixedStoreItem._0024sHb(),
-				goodsItemInfo = fixedStoreItem._0024MHb(),
-				currentExchangeTimes = fixedStoreItem._0024THb(),
-				maxLimitExchangeTimes = fixedStoreItem._0024uHb(),
+				materialItemInfos = fixedStoreItem._0024yib(),
+				goodsItemInfo = fixedStoreItem._0024Sib(),
+				currentExchangeTimes = fixedStoreItem._0024Zib(),
+				maxLimitExchangeTimes = fixedStoreItem._0024aIb(),
 				refreshType = fixedStoreItem.RefreshType,
 				lockedType = fixedStoreItem.LockType,
-				lockParam1 = fixedStoreItem._0024dib(),
-				lockLevel = fixedStoreItem._0024Dib(),
+				lockParam1 = fixedStoreItem._0024jIb(),
+				lockLevel = fixedStoreItem._0024JIb(),
 				satisfy = getSatify(fixedStoreItem),
 				itemfix = fixedStoreItem
 			}).ToList();
@@ -108,18 +108,18 @@ public class StoreExchangePanel : StoreNormalPanel<StoreExchangeWareItem, StoreE
 		FillContent(m_sortedItems);
 	}
 
-	private bool getSatify(FixedStoreItem _1)
+	private bool getSatify(FixedStoreItem p1)
 	{
-		foreach (ItemInfo item in _1._0024sHb())
+		foreach (ItemInfo item in p1._0024yib())
 		{
 			if (item.ItemType == ItemType.ItemType_Currency)
 			{
-				if (PlayerContext.GamePlayer._0024ajD((CurrencyType)item.ItemId) < item.Count)
+				if (PlayerContext.GamePlayer._0024ckD((CurrencyType)item.ItemId) < item.Count)
 				{
 					return false;
 				}
 			}
-			else if (PlayerContext.GamePlayer._0024Qtd(item.ItemId, item.ItemType) < item.Count)
+			else if (PlayerContext.GamePlayer._0024Sud(item.ItemId, item.ItemType) < item.Count)
 			{
 				return false;
 			}
@@ -127,13 +127,13 @@ public class StoreExchangePanel : StoreNormalPanel<StoreExchangeWareItem, StoreE
 		return true;
 	}
 
-	private void OnItemCreated(GameObject _1, bool _1)
+	private void OnItemCreated(GameObject p1, bool p2)
 	{
-		if (!_1)
+		if (!p2)
 		{
 			return;
 		}
-		GameObjectUtility.AddControllerToGameObject<StoreExchangeWareItem>(_1).OnBuyOperation = (StoreExchangeItemData obj) =>
+		GameObjectUtility.AddControllerToGameObject<StoreExchangeWareItem>(p1).OnBuyOperation = (StoreExchangeItemData obj) =>
 		{
 			if (BuyOperation != null)
 			{

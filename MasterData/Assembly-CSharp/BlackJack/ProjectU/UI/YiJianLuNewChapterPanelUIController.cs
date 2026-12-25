@@ -45,48 +45,48 @@ public class YiJianLuNewChapterPanelUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<YiJianLuNewChapterRewardItemUIController>(m_rewardItemObj);
-		m_rewardItemObj.SetActiveSafely(_1: false);
+		m_rewardItemObj.SetActiveSafely(p2: false);
 		m_rewardItemPool.Setup(m_rewardItemObj, m_rewardItemRoot.gameObject);
 		SetButtonClickListener("m_goToButton", OnGoToButtonClick);
 	}
 
-	public void UpdatePanel(ILBOperationalActivityBase _1)
+	public void UpdatePanel(ILBOperationalActivityBase p1)
 	{
-		if (!(_1 is LBMissionOperationalActivityBase lBMissionOperationalActivityBase))
+		if (!(p1 is LBMissionOperationalActivityBase lBMissionOperationalActivityBase))
 		{
 			return;
 		}
-		m_activityTimeText.SetTextSafely(OperateActivityUIUtil.GetTimeStr(_1));
-		m_rewardTimeText.SetTextSafely(OperateActivityUIUtil.GetRewardTimeStr(_1));
-		RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
-		List<EmbedMissionInfoForClient> list = lBMissionOperationalActivityBase._0024NIe();
+		m_activityTimeText.SetTextSafely(OperateActivityUIUtil.GetTimeStr(p1));
+		m_rewardTimeText.SetTextSafely(OperateActivityUIUtil.GetRewardTimeStr(p1));
+		RepeatedField<ActivityParam> operationalActivityParms = p1._0024Fke().OperationalActivityParms;
+		List<EmbedMissionInfoForClient> list = lBMissionOperationalActivityBase._0024Cke();
 		int num = 0;
 		float num2 = 0f;
 		m_rewardItemPool.Deactive();
 		for (int i = 0; i < operationalActivityParms.Count; i++)
 		{
-			ActivityParam activityParam = operationalActivityParms.get_Item(i);
+			ActivityParam p2 = operationalActivityParms.get_Item(i);
 			EmbedMissionInfoForClient embedMissionInfoForClient = list.get_Item(i);
 			num = Mathf.Max(num, embedMissionInfoForClient.Progress);
 			if (embedMissionInfoForClient.Progress >= embedMissionInfoForClient.MaxProgress)
 			{
 				num2++;
 			}
-			bool _2 = false;
-			YiJianLuNewChapterRewardItemUIController yiJianLuNewChapterRewardItemUIController = m_rewardItemPool.Refresh(i, out _2);
-			if (_2)
+			bool p3 = false;
+			YiJianLuNewChapterRewardItemUIController yiJianLuNewChapterRewardItemUIController = m_rewardItemPool.Refresh(i, out p3);
+			if (p3)
 			{
 				yiJianLuNewChapterRewardItemUIController.Init();
 				yiJianLuNewChapterRewardItemUIController.EventOnItemClick += OnMissionItemClick;
 			}
-			yiJianLuNewChapterRewardItemUIController.UpdateItem(_1, embedMissionInfoForClient, activityParam);
+			yiJianLuNewChapterRewardItemUIController.UpdateItem(p1, embedMissionInfoForClient, p2);
 			yiJianLuNewChapterRewardItemUIController.UpdatePos(m_rewardItemRoot.rect.width / (float)operationalActivityParms.Count * (float)(i + 1));
 		}
 		m_processImage.fillAmount = Mathf.Clamp01(num2 / (float)operationalActivityParms.Count);
 		m_achCompText.SetTextSafely(num);
 	}
 
-	private void OnGoToButtonClick(UIControllerBase _1)
+	private void OnGoToButtonClick(UIControllerBase p1)
 	{
 		if (EventOnGoToButtonClick != null)
 		{
@@ -94,11 +94,11 @@ public class YiJianLuNewChapterPanelUIController : UIControllerBase
 		}
 	}
 
-	private void OnMissionItemClick(ActivityParam _1)
+	private void OnMissionItemClick(ActivityParam p1)
 	{
 		if (EventOnMissionItemClick != null)
 		{
-			EventOnMissionItemClick(_1);
+			EventOnMissionItemClick(p1);
 		}
 	}
 }

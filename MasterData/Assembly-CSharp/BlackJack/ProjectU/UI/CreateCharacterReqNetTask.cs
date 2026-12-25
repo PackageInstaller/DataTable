@@ -10,9 +10,9 @@ public class CreateCharacterReqNetTask : NetWorkTransactionTask
 
 	public int Result { get; protected set; }
 
-	public CreateCharacterReqNetTask(string _1)
+	public CreateCharacterReqNetTask(string p1)
 	{
-		m_playerName = _1;
+		m_playerName = p1;
 		Result = -99;
 	}
 
@@ -44,9 +44,9 @@ public class CreateCharacterReqNetTask : NetWorkTransactionTask
 		return false;
 	}
 
-	private void OnCreateCharacterAck(int _1)
+	private void OnCreateCharacterAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 }

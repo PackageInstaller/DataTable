@@ -29,19 +29,19 @@ public class GDTribulationMapChallengePathPointUIController : GDTribulationMapPa
 
 	protected override bool IsBigPoint => true;
 
-	public override void Init(int _1, JianghuStoryMapPathPointParam _1, GameObject _1, Vector3 _1)
+	public override void Init(int p1, JianghuStoryMapPathPointParam p2, GameObject p3, Vector3 p4)
 	{
-		base.Init(_1, _1, _1, _1);
-		Transform transform = _1.transform.Find("BossImage");
+		base.Init(p1, p2, p3, p4);
+		Transform transform = p3.transform.Find("BossImage");
 		if (transform != null)
 		{
-			transform.transform.Find("RedMark").SetActiveSafely(_1: false);
+			transform.transform.Find("RedMark").SetActiveSafely(p2: false);
 		}
 	}
 
-	public void InitChallengeDescPanel(GameObject _1)
+	public void InitChallengeDescPanel(GameObject p1)
 	{
-		m_panelCtrl = GameObjectUtility.AddControllerToGameObject<GDTribulationChallengeDescPanelUIController>(_1);
+		m_panelCtrl = GameObjectUtility.AddControllerToGameObject<GDTribulationChallengeDescPanelUIController>(p1);
 		m_panelCtrl.EventOnButtonClick -= OnDescPanelButtonClick;
 		m_panelCtrl.EventOnButtonClick += OnDescPanelButtonClick;
 	}
@@ -52,11 +52,11 @@ public class GDTribulationMapChallengePathPointUIController : GDTribulationMapPa
 		if (!IsUnlock)
 		{
 			m_signStateCtrl.SetToUIStateExtra("None");
-			m_panelCtrl.ShowOrHidePanel(false, true);
+			m_panelCtrl.ShowOrHidePanel(p1: false, p2: true);
 			return;
 		}
 		bool isDescPanelShow = IsDescPanelShow;
-		m_panelCtrl.ShowOrHidePanel(isDescPanelShow, _1: false);
+		m_panelCtrl.ShowOrHidePanel(isDescPanelShow, p2: false);
 		if (isDescPanelShow)
 		{
 			m_panelCtrl.gameObject.transform.localPosition = gameObject.transform.localPosition;

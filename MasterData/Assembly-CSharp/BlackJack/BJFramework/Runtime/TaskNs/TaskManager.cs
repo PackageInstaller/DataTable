@@ -46,59 +46,59 @@ public class TaskManager : ITickable
 		m_taskRegDict.Clear();
 	}
 
-	public bool RegisterTask(Task _1)
+	public bool RegisterTask(Task p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("Task is null!!");
 			return false;
 		}
-		if (!string.IsNullOrEmpty(_1.Name))
+		if (!string.IsNullOrEmpty(p1.Name))
 		{
-			if (m_taskRegDict.ContainsKey(_1.Name))
+			if (m_taskRegDict.ContainsKey(p1.Name))
 			{
-				if (m_taskRegDict.get_Item(_1.Name) != _1)
+				if (m_taskRegDict.get_Item(p1.Name) != p1)
 				{
-					Debug.LogError($"Task name collision. Name: {_1.Name}.");
+					Debug.LogError($"Task name collision. Name: {p1.Name}.");
 				}
 				else
 				{
-					Debug.LogError($"Readding task. Name: {_1.Name}.");
+					Debug.LogError($"Readding task. Name: {p1.Name}.");
 				}
 				return false;
 			}
-			if (m_taskRegDict.ContainsValue(_1))
+			if (m_taskRegDict.ContainsValue(p1))
 			{
-				Debug.LogError($"Re-adding same task with different name. Task name {_1.Name}");
+				Debug.LogError($"Re-adding same task with different name. Task name {p1.Name}");
 				return false;
 			}
-			m_taskRegDict.Add(_1.Name, _1);
+			m_taskRegDict.Add(p1.Name, p1);
 		}
-		m_taskList.Add(_1);
+		m_taskList.Add(p1);
 		return true;
 	}
 
-	public void UnregisterTask(Task _1)
+	public void UnregisterTask(Task p1)
 	{
-		if (m_taskList.Remove(_1))
+		if (m_taskList.Remove(p1))
 		{
-			if (!string.IsNullOrEmpty(_1.Name))
+			if (!string.IsNullOrEmpty(p1.Name))
 			{
-				m_taskRegDict.Remove(_1.Name);
+				m_taskRegDict.Remove(p1.Name);
 			}
 		}
 		else
 		{
-			Debug.LogWarning("Can't find task " + _1.Name + " in task manager.");
+			Debug.LogWarning("Can't find task " + p1.Name + " in task manager.");
 		}
 	}
 
-	public void StopTaskWithTaskName(string _1)
+	public void StopTaskWithTaskName(string p1)
 	{
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p1))
 		{
 			Task value = null;
-			if (m_taskRegDict.TryGetValue(_1, out value))
+			if (m_taskRegDict.TryGetValue(p1, out value))
 			{
 				value.Stop();
 				UnregisterTask(value);
@@ -106,26 +106,26 @@ public class TaskManager : ITickable
 		}
 	}
 
-	public void PauseTaskWithTaskName(string _1)
+	public void PauseTaskWithTaskName(string p1)
 	{
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p1))
 		{
 			Task value = null;
-			if (m_taskRegDict.TryGetValue(_1, out value))
+			if (m_taskRegDict.TryGetValue(p1, out value))
 			{
 				value.Pause();
 			}
 		}
 	}
 
-	public T FindTaskByName<T>(string _1) where T : Task
+	public T FindTaskByName<T>(string p1) where T : Task
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return null;
 		}
 		Task value = null;
-		if (m_taskRegDict.TryGetValue(_1, out value))
+		if (m_taskRegDict.TryGetValue(p1, out value))
 		{
 			return value as T;
 		}

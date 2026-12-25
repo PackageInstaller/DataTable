@@ -8,10 +8,10 @@ public class SkillEffectEquipNetTask : NetWorkTaskBase<SkillEffectEquipNetTask>
 
 	public int m_skillEffectId;
 
-	public SkillEffectEquipNetTask(int _1, int _1)
+	public SkillEffectEquipNetTask(int p1, int p2)
 	{
-		m_characterId = _1;
-		m_skillEffectId = _1;
+		m_characterId = p1;
+		m_skillEffectId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -32,9 +32,9 @@ public class SkillEffectEquipNetTask : NetWorkTaskBase<SkillEffectEquipNetTask>
 		return GameStaticVar.playerContext.SendCharSkillEffectChangeReq(m_characterId, m_skillEffectId);
 	}
 
-	protected void OnEquipSkillAck(int _1, int _1, int _1)
+	protected void OnEquipSkillAck(int p1, int p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

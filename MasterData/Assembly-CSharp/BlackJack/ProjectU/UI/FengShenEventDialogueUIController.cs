@@ -158,23 +158,23 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		SetButtonClickListener("m_skipButton", OnSkipButtonClickCallBack);
 		SetButtonClickListener("m_autoPlayButton", OnAutoPlayButtonClickCallBack);
 		m_autoButtonUIState.SetToUIStateExtra(IsAutoPlayDialog ? "On" : "Off");
-		m_debugMain.SetActiveSafely(_1: false);
-		m_debugButton.SetActiveSafely(_1: false);
-		m_optionItemPrefab.SetActiveSafely(_1: false);
+		m_debugMain.SetActiveSafely(p2: false);
+		m_debugButton.SetActiveSafely(p2: false);
+		m_optionItemPrefab.SetActiveSafely(p2: false);
 	}
 
 	public void Clean()
 	{
 		ClearDialogShowContext();
 		m_curDialogInfo = null;
-		m_leftCharUIController.SetToUIStateExtra(false, true, true);
-		m_centerCharUIController.SetToUIStateExtra(false, true, true);
-		m_rightCharUIController.SetToUIStateExtra(false, true, true);
+		m_leftCharUIController.SetToUIStateExtra(p1: false, p2: true, p3: true);
+		m_centerCharUIController.SetToUIStateExtra(p1: false, p2: true, p3: true);
+		m_rightCharUIController.SetToUIStateExtra(p1: false, p2: true, p3: true);
 		m_leftCharUIController.ClearFlatActorWrap();
 		m_centerCharUIController.ClearFlatActorWrap();
 		m_rightCharUIController.ClearFlatActorWrap();
 		m_dialogBoxUIController.Clean();
-		m_optionGroup.SetActiveSafely(_1: false);
+		m_optionGroup.SetActiveSafely(p2: false);
 		m_currentDialogueIsEnd = true;
 		if (m_effectObject != null)
 		{
@@ -198,10 +198,10 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		List<UIPlayingEffectInfo> list = new List<UIPlayingEffectInfo>();
 		if (configDataBackgroundInfo != null)
 		{
-			list.Add(string.IsNullOrEmpty(configDataBackgroundInfo.PlaceName) ? new UIPlayingEffectInfo(m_titleUIState, "Close", _1: true) : new UIPlayingEffectInfo(m_titleUIState, "Show"));
+			list.Add(string.IsNullOrEmpty(configDataBackgroundInfo.PlaceName) ? new UIPlayingEffectInfo(m_titleUIState, "Close", p3: true) : new UIPlayingEffectInfo(m_titleUIState, "Show"));
 			list.Add(new UIPlayingEffectInfo(m_backGroundUIState, "Show"));
 		}
-		list.Add(GetDialogEffectUIProcess(_1: true));
+		list.Add(GetDialogEffectUIProcess(p1: true));
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, list.ToArray());
 	}
 
@@ -216,7 +216,7 @@ public class FengShenEventDialogueUIController : UIControllerBase
 
 	public UIProcess CreateDialogBoxUIProcess()
 	{
-		UIPlayingEffectInfo dialogBoxUIProcess = m_dialogBoxUIController.GetDialogBoxUIProcess(_1: true, (m_curDialogInfo != null) ? m_curDialogInfo.FrameType : FrameType.FrameType_Empty, m_curDialogInfo != null && m_curDialogInfo.WordFrameShake);
+		UIPlayingEffectInfo dialogBoxUIProcess = m_dialogBoxUIController.GetDialogBoxUIProcess(p1: true, (m_curDialogInfo != null) ? m_curDialogInfo.FrameType : FrameType.FrameType_Empty, m_curDialogInfo != null && m_curDialogInfo.WordFrameShake);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, dialogBoxUIProcess);
 	}
 
@@ -228,12 +228,12 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateEventInfo(int _1)
+	public void UpdateEventInfo(int p1)
 	{
-		m_eventId = _1;
+		m_eventId = p1;
 	}
 
-	public List<UIPlayingEffectInfo> UpdateDialogueInfo(ConfigDataDialogueInfo _1, DialogCallType _1, List<int> _1, Dictionary<string, UnityEngine.Object> _1)
+	public List<UIPlayingEffectInfo> UpdateDialogueInfo(ConfigDataDialogueInfo p1, DialogCallType p2, List<int> p3, Dictionary<string, UnityEngine.Object> p4)
 	{
 		if (m_endDialogTimerCallBackId != 0)
 		{
@@ -243,32 +243,32 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		m_isOpened = false;
 		m_currentPlayDialogueId = 0;
 		List<UIPlayingEffectInfo> result = new List<UIPlayingEffectInfo>();
-		m_dynamicRes = _1;
-		if (_1 != null)
+		m_dynamicRes = p4;
+		if (p1 != null)
 		{
-			m_currentPlayDialogueId = _1.ID;
-			ProcessDialogAudio(_1.BeginAudio);
-			InjectionAndRaiseProcess(_1.BeginEvents);
-			UpdateBackgroundImage(_1);
-			UpdateCharImageInfo(_1);
-			m_dialogBoxUIController.UpdateInfo(_1);
-			UpdatePanelComp(_1, _1);
+			m_currentPlayDialogueId = p1.ID;
+			ProcessDialogAudio(p1.BeginAudio);
+			InjectionAndRaiseProcess(p1.BeginEvents);
+			UpdateBackgroundImage(p1);
+			UpdateCharImageInfo(p1);
+			m_dialogBoxUIController.UpdateInfo(p1);
+			UpdatePanelComp(p1, p2);
 			m_currentDialogueIsEnd = false;
-			m_currentPlayDialogueId = _1.ID;
+			m_currentPlayDialogueId = p1.ID;
 		}
-		m_ignoreOptions = _1;
+		m_ignoreOptions = p3;
 		m_preDialogInfo = m_curDialogInfo;
-		m_curDialogInfo = _1;
+		m_curDialogInfo = p1;
 		return result;
 	}
 
-	public void PlayDialogueText(int _1)
+	public void PlayDialogueText(int p1)
 	{
 		if (m_curDialogInfo == null)
 		{
-			Debug.LogError("[Dialog] 当前Dialog播放时，对象已被销毁，id = " + _1);
+			Debug.LogError("[Dialog] 当前Dialog播放时，对象已被销毁，id = " + p1);
 		}
-		else if (_1 == m_curDialogInfo.ID && !(m_dialogBoxUIController == null))
+		else if (p1 == m_curDialogInfo.ID && !(m_dialogBoxUIController == null))
 		{
 			m_textPlayFinish = false;
 			m_dialogBoxUIController.Play(TextPlayFinishCallBack);
@@ -291,26 +291,26 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		return dialogRecordInfo;
 	}
 
-	public UIProcess GetDialogueEndProcess(bool _1 = false)
+	public UIProcess GetDialogueEndProcess(bool p1 = false)
 	{
 		List<UIPlayingEffectInfo> list = new List<UIPlayingEffectInfo>();
-		m_topButtonUIState.SetActiveSafely(_1: false);
-		list.Add(m_leftCharUIController.GetCharUIPlayingInfo(_1: false, _1));
-		list.Add(m_centerCharUIController.GetCharUIPlayingInfo(_1: false, _1));
-		list.Add(m_rightCharUIController.GetCharUIPlayingInfo(_1: false, _1));
-		list.Add(m_dialogBoxUIController.GetDialogBoxUIProcess(_1: false, m_curDialogInfo.FrameType, _1));
+		m_topButtonUIState.SetActiveSafely(p2: false);
+		list.Add(m_leftCharUIController.GetCharUIPlayingInfo(p1: false, p1));
+		list.Add(m_centerCharUIController.GetCharUIPlayingInfo(p1: false, p1));
+		list.Add(m_rightCharUIController.GetCharUIPlayingInfo(p1: false, p1));
+		list.Add(m_dialogBoxUIController.GetDialogBoxUIProcess(p1: false, m_curDialogInfo.FrameType, p1));
 		if (m_curDialogInfo != null && m_curDialogInfo.Background > 0 && ConfigDataLoader.Instance.GetConfigDataBackgroundInfo(m_curDialogInfo.Background) != null)
 		{
-			list.Add(new UIPlayingEffectInfo(m_titleUIState, "Close", _1));
-			list.Add(new UIPlayingEffectInfo(m_backGroundUIState, "Close", _1));
+			list.Add(new UIPlayingEffectInfo(m_titleUIState, "Close", p1));
+			list.Add(new UIPlayingEffectInfo(m_backGroundUIState, "Close", p1));
 		}
-		list.Add(GetDialogEffectUIProcess(_1: false));
+		list.Add(GetDialogEffectUIProcess(p1: false));
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, list.ToArray());
 	}
 
 	public UIProcess GetDialogueTextFadeOutProcess()
 	{
-		UIPlayingEffectInfo dialogBoxUIProcess = m_dialogBoxUIController.GetDialogBoxUIProcess(_1: false, m_curDialogInfo.FrameType);
+		UIPlayingEffectInfo dialogBoxUIProcess = m_dialogBoxUIController.GetDialogBoxUIProcess(p1: false, m_curDialogInfo.FrameType);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, dialogBoxUIProcess);
 	}
 
@@ -333,7 +333,7 @@ public class FengShenEventDialogueUIController : UIControllerBase
 			IsEnabledBackgroundMusic = false;
 			AudioPlayUtility.ExitCurrentDialogAndPlayLastMusic();
 		}
-		AudioPlayUtility.PlayBackGroundMusic("BGM_SkipStory", false, false);
+		AudioPlayUtility.PlayBackGroundMusic("BGM_SkipStory", p2: false, p3: false);
 		ProcessDialogEndEvent();
 		ClearDialogShowContext();
 		if (EventOnSkip != null)
@@ -343,28 +343,28 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		}
 	}
 
-	public void TextFrameAnimationPlayFinishCallBack(int _1)
+	public void TextFrameAnimationPlayFinishCallBack(int p1)
 	{
-		if (!m_textFrameAnimationPlayFinish && m_curDialogInfo != null && m_curDialogInfo.ID == _1)
+		if (!m_textFrameAnimationPlayFinish && m_curDialogInfo != null && m_curDialogInfo.ID == p1)
 		{
 			m_textFrameAnimationPlayFinish = true;
 			DialogPlayFinishCallBack();
 		}
 	}
 
-	private void UpdateBackgroundImage(ConfigDataDialogueInfo _1)
+	private void UpdateBackgroundImage(ConfigDataDialogueInfo p1)
 	{
-		ConfigDataBackgroundInfo configDataBackgroundInfo = ((_1.Background > 0) ? ConfigDataLoader.Instance.GetConfigDataBackgroundInfo(_1.Background) : null);
+		ConfigDataBackgroundInfo configDataBackgroundInfo = ((p1.Background > 0) ? ConfigDataLoader.Instance.GetConfigDataBackgroundInfo(p1.Background) : null);
 		if (configDataBackgroundInfo != null)
 		{
-			m_titleText.text = ConfigDataUtils._0024MGb(configDataBackgroundInfo.PlaceNameStrKey);
+			m_titleText.text = ConfigDataUtils._0024Shb(configDataBackgroundInfo.PlaceNameStrKey);
 			if (!string.IsNullOrEmpty(configDataBackgroundInfo.MatResPath))
 			{
 				m_backGroundImage.sprite = null;
 				if (m_dynamicRes.ContainsKey(configDataBackgroundInfo.MatResPath))
 				{
 					m_backGroundImage.material = m_dynamicRes.get_Item(configDataBackgroundInfo.MatResPath) as Material;
-					if (_1.BackgroundBlur)
+					if (p1.BackgroundBlur)
 					{
 						if (m_backGroundImage.material != null)
 						{
@@ -401,36 +401,36 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateCharImageInfo(ConfigDataDialogueInfo _1)
+	private void UpdateCharImageInfo(ConfigDataDialogueInfo p1)
 	{
-		m_leftCharUIController.UpdateCharImageType(_1.SpineType);
-		m_leftCharUIController.UpdateCharImage(_1.LeftCharImageId, _1.SpineType, _1: false);
-		bool flag = _1.Position == PositionType.PositionType_Left;
-		m_leftCharUIController.UpdateCharImageColor(flag);
-		m_leftCharUIController.UpdateCharEmotion(flag, _1.MotionName, _1.EmotionName);
-		if (m_curDialogInfo != null && m_curDialogInfo.LeftCharImageId != _1.LeftCharImageId)
+		m_leftCharUIController.UpdateCharImageType(p1.SpineType);
+		m_leftCharUIController.UpdateCharImage(p1.LeftCharImageId, p1.SpineType, p3: false);
+		bool p2 = p1.Position == PositionType.PositionType_Left;
+		m_leftCharUIController.UpdateCharImageColor(p2);
+		m_leftCharUIController.UpdateCharEmotion(p2, p1.MotionName, p1.EmotionName);
+		if (m_curDialogInfo != null && m_curDialogInfo.LeftCharImageId != p1.LeftCharImageId)
 		{
-			m_leftCharUIController.SetToUIStateExtra(false, true);
+			m_leftCharUIController.SetToUIStateExtra(p1: false, p2: true);
 		}
 		m_centerCharUIController.UpdateCharImageType(1);
-		m_centerCharUIController.UpdateCharImage(_1.CenterCharImageId, 1, _1.BackgroundBlur);
-		bool flag2 = _1.Position == PositionType.PositionType_Center;
-		m_centerCharUIController.UpdateCharImageColor(flag2);
-		m_centerCharUIController.UpdateCharEmotion(flag2, _1.MotionName, _1.EmotionName);
-		if (m_curDialogInfo != null && m_curDialogInfo.CenterCharImageId != _1.CenterCharImageId)
+		m_centerCharUIController.UpdateCharImage(p1.CenterCharImageId, 1, p1.BackgroundBlur);
+		bool p3 = p1.Position == PositionType.PositionType_Center;
+		m_centerCharUIController.UpdateCharImageColor(p3);
+		m_centerCharUIController.UpdateCharEmotion(p3, p1.MotionName, p1.EmotionName);
+		if (m_curDialogInfo != null && m_curDialogInfo.CenterCharImageId != p1.CenterCharImageId)
 		{
-			m_centerCharUIController.SetToUIStateExtra(false, true);
+			m_centerCharUIController.SetToUIStateExtra(p1: false, p2: true);
 		}
-		m_rightCharUIController.UpdateCharImageType(_1.SpineType);
-		m_rightCharUIController.UpdateCharImage(_1.RightCharImageId, _1.SpineType, _1: false);
-		bool flag3 = _1.Position == PositionType.PositionType_Right;
-		m_rightCharUIController.UpdateCharImageColor(flag3);
-		m_rightCharUIController.UpdateCharEmotion(flag3, _1.MotionName, _1.EmotionName);
-		if (m_curDialogInfo != null && m_curDialogInfo.RightCharImageId != _1.RightCharImageId)
+		m_rightCharUIController.UpdateCharImageType(p1.SpineType);
+		m_rightCharUIController.UpdateCharImage(p1.RightCharImageId, p1.SpineType, p3: false);
+		bool p4 = p1.Position == PositionType.PositionType_Right;
+		m_rightCharUIController.UpdateCharImageColor(p4);
+		m_rightCharUIController.UpdateCharEmotion(p4, p1.MotionName, p1.EmotionName);
+		if (m_curDialogInfo != null && m_curDialogInfo.RightCharImageId != p1.RightCharImageId)
 		{
-			m_rightCharUIController.SetToUIStateExtra(false, true);
+			m_rightCharUIController.SetToUIStateExtra(p1: false, p2: true);
 		}
-		switch (_1.Position)
+		switch (p1.Position)
 		{
 		case PositionType.PositionType_Left:
 			m_leftCharUIController.transform.SetAsLastSibling();
@@ -444,22 +444,22 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		}
 	}
 
-	private void SpineTalkMorphAnimation(bool _1, int _1)
+	private void SpineTalkMorphAnimation(bool p1, int p2)
 	{
 		if (m_curDialogInfo != null)
 		{
-			m_leftCharUIController.UpdateCharMonthAnimation(_1 && m_curDialogInfo.Position == PositionType.PositionType_Left, _1, m_soundPlayFinish);
-			m_centerCharUIController.UpdateCharMonthAnimation(_1 && m_curDialogInfo.Position == PositionType.PositionType_Center, _1, m_soundPlayFinish);
-			m_rightCharUIController.UpdateCharMonthAnimation(_1 && m_curDialogInfo.Position == PositionType.PositionType_Right, _1, m_soundPlayFinish);
+			m_leftCharUIController.UpdateCharMonthAnimation(p1 && m_curDialogInfo.Position == PositionType.PositionType_Left, p2, m_soundPlayFinish);
+			m_centerCharUIController.UpdateCharMonthAnimation(p1 && m_curDialogInfo.Position == PositionType.PositionType_Center, p2, m_soundPlayFinish);
+			m_rightCharUIController.UpdateCharMonthAnimation(p1 && m_curDialogInfo.Position == PositionType.PositionType_Right, p2, m_soundPlayFinish);
 		}
 	}
 
-	private void StartSceneActorTalkMorphAnimation(int _1)
+	private void StartSceneActorTalkMorphAnimation(int p1)
 	{
 		StopSceneActorTalkMorphAnimation();
 		if (BattleSceneActorManager.Instance != null)
 		{
-			BattleSceneActor battleSceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1) as BattleSceneActor;
+			BattleSceneActor battleSceneActor = BattleSceneActorManager.Instance.GetSceneActor(p1) as BattleSceneActor;
 			if (battleSceneActor != null)
 			{
 				battleSceneActor.StartTalkMorphAnimation(IsNeedMouthAnimation(), m_soundPlayFinish);
@@ -503,16 +503,16 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		}
 	}
 
-	private void PlayNPCSpeechSound(int _1, string _1)
+	private void PlayNPCSpeechSound(int p1, string p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p2))
 		{
 			return;
 		}
 		m_soundPlayFinish = false;
-		AudioPlayUtility.PlaySpeechSound(_1, () =>
+		AudioPlayUtility.PlaySpeechSound(p2, () =>
 		{
-			if (_1 == m_currentPlayDialogueId)
+			if (p1 == m_currentPlayDialogueId)
 			{
 				SoundPlayFinishCallBack();
 			}
@@ -524,39 +524,39 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		AudioPlayUtility.StopAudio(BlackJack.BJFramework.Runtime.AudioType.NpcSpeech);
 	}
 
-	private void UpdatePanelComp(ConfigDataDialogueInfo _1, DialogCallType _1)
+	private void UpdatePanelComp(ConfigDataDialogueInfo p1, DialogCallType p2)
 	{
-		m_topButtonUIState.SetActiveSafely(_1 == DialogCallType.Normal);
-		m_optionGroup.SetActiveSafely(_1: false);
+		m_topButtonUIState.SetActiveSafely(p2 == DialogCallType.Normal);
+		m_optionGroup.SetActiveSafely(p2: false);
 		if (BattleStaticVar.isInCutSceneState)
 		{
-			if (Singleton<BattleManager>.Instance.curBattle._0024gdd().IsCanSkipSceneAction)
+			if (Singleton<BattleManager>.Instance.curBattle._0024ied().IsCanSkipSceneAction)
 			{
-				if (_1.PlayMode == DialogPlayMode.DialogPlayMode_Semiautomatic)
+				if (p1.PlayMode == DialogPlayMode.DialogPlayMode_Semiautomatic)
 				{
-					m_topButtonUIState.SetToUIStateExtra("AutoEmpty", true);
+					m_topButtonUIState.SetToUIStateExtra("AutoEmpty", p2: true);
 				}
 				else
 				{
-					m_topButtonUIState.SetActiveSafely(_1: false);
+					m_topButtonUIState.SetActiveSafely(p2: false);
 				}
 			}
-			else if (_1.PlayMode == DialogPlayMode.DialogPlayMode_Semiautomatic)
+			else if (p1.PlayMode == DialogPlayMode.DialogPlayMode_Semiautomatic)
 			{
-				m_topButtonUIState.SetToUIStateExtra("Auto", true);
+				m_topButtonUIState.SetToUIStateExtra("Auto", p2: true);
 			}
 			else
 			{
-				m_topButtonUIState.SetActiveSafely(_1: false);
+				m_topButtonUIState.SetActiveSafely(p2: false);
 			}
 		}
 		else
 		{
-			m_topButtonUIState.SetToUIStateExtra("All", true);
-			m_skipButton.SetActiveSafely(_1.PlayMode != DialogPlayMode.DialogPlayMode_Automatic && !_1.ForbidSkip);
-			m_autoPlayButton.SetActiveSafely(_1.PlayMode == DialogPlayMode.DialogPlayMode_Semiautomatic);
+			m_topButtonUIState.SetToUIStateExtra("All", p2: true);
+			m_skipButton.SetActiveSafely(p1.PlayMode != DialogPlayMode.DialogPlayMode_Automatic && !p1.ForbidSkip);
+			m_autoPlayButton.SetActiveSafely(p1.PlayMode == DialogPlayMode.DialogPlayMode_Semiautomatic);
 		}
-		m_recordButton.SetActiveSafely(_1 != DialogCallType.Timeline && _1 != DialogCallType.Guide && _1.PlayMode != DialogPlayMode.DialogPlayMode_Automatic);
+		m_recordButton.SetActiveSafely(p2 != DialogCallType.Timeline && p2 != DialogCallType.Guide && p1.PlayMode != DialogPlayMode.DialogPlayMode_Automatic);
 	}
 
 	private void ClearDialogShowContext()
@@ -565,25 +565,25 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		m_textPlayFinish = true;
 		m_textFrameAnimationPlayFinish = true;
 		StopSceneActorMorphAnimationQueue();
-		SpineTalkMorphAnimation(_1: false, 0);
+		SpineTalkMorphAnimation(p1: false, 0);
 		StopSceneActorTalkMorphAnimation();
 		StopNPCSpeechSound();
 	}
 
-	private void GetCharImageUIEffectInfo(int _1, int _1, DialogCharUIController _1, out UIPlayingEffectInfo _1)
+	private void GetCharImageUIEffectInfo(int p1, int p2, DialogCharUIController p3, out UIPlayingEffectInfo p4)
 	{
-		_1 = null;
-		ConfigDataCharacterPicture configDataCharacterPicture = ConfigDataLoader.Instance.GetConfigDataCharacterPicture(_1);
-		ConfigDataCharacterPicture configDataCharacterPicture2 = ConfigDataLoader.Instance.GetConfigDataCharacterPicture(_1);
+		p4 = null;
+		ConfigDataCharacterPicture configDataCharacterPicture = ConfigDataLoader.Instance.GetConfigDataCharacterPicture(p1);
+		ConfigDataCharacterPicture configDataCharacterPicture2 = ConfigDataLoader.Instance.GetConfigDataCharacterPicture(p2);
 		if ((configDataCharacterPicture != null) ^ (configDataCharacterPicture2 != null))
 		{
 			if (configDataCharacterPicture == null)
 			{
-				_1 = _1.GetCharUIPlayingInfo(configDataCharacterPicture2.ValidSpine);
+				p4 = p3.GetCharUIPlayingInfo(configDataCharacterPicture2.ValidSpine);
 			}
 			else
 			{
-				_1 = _1.GetCharUIPlayingInfo(_1: false, !configDataCharacterPicture.ValidSpine);
+				p4 = p3.GetCharUIPlayingInfo(p1: false, !configDataCharacterPicture.ValidSpine);
 			}
 		}
 		else if (configDataCharacterPicture != null)
@@ -592,23 +592,23 @@ public class FengShenEventDialogueUIController : UIControllerBase
 			{
 				if (configDataCharacterPicture.ValidSpine ^ configDataCharacterPicture2.ValidSpine)
 				{
-					_1 = _1.GetCharUIPlayingInfo(configDataCharacterPicture2.ValidSpine);
+					p4 = p3.GetCharUIPlayingInfo(configDataCharacterPicture2.ValidSpine);
 				}
 				else if (configDataCharacterPicture2.ValidSpine)
 				{
-					_1 = _1.GetCharUIPlayingInfo(true, false, true);
+					p4 = p3.GetCharUIPlayingInfo(p1: true, p2: false, p3: true);
 				}
 			}
 		}
 		else
 		{
-			_1 = _1.GetCharUIPlayingInfo(false, true);
+			p4 = p3.GetCharUIPlayingInfo(p1: false, p2: true);
 		}
 	}
 
-	private UIPlayingEffectInfo GetDialogEffectUIProcess(bool _1)
+	private UIPlayingEffectInfo GetDialogEffectUIProcess(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			if (m_curDialogInfo == null || m_curDialogInfo.DialogEffect == 0)
 			{
@@ -649,7 +649,7 @@ public class FengShenEventDialogueUIController : UIControllerBase
 			CommonUIStateController component = m_effectObject.GetComponent<CommonUIStateController>();
 			if (component != null)
 			{
-				result = new UIPlayingEffectInfo(component, _1 ? "Show" : "Close");
+				result = new UIPlayingEffectInfo(component, p1 ? "Show" : "Close");
 			}
 		}
 		return result;
@@ -745,7 +745,7 @@ public class FengShenEventDialogueUIController : UIControllerBase
 			}
 			if (m_dialogBoxUIController != null && m_curDialogInfo != null && m_curDialogInfo.PlayMode != DialogPlayMode.DialogPlayMode_Automatic)
 			{
-				m_dialogBoxUIController.ShowOrHideNextSign(_1: true);
+				m_dialogBoxUIController.ShowOrHideNextSign(p1: true);
 			}
 			if (!m_soundPlayFinish)
 			{
@@ -759,7 +759,7 @@ public class FengShenEventDialogueUIController : UIControllerBase
 			float num = (float)m_curDialogInfo.AutoPlayDelayTime / 1000f;
 			if (IsAutoPlayDialog && m_curDialogInfo.PlayMode != DialogPlayMode.DialogPlayMode_Automatic && string.IsNullOrEmpty(m_curDialogInfo.Voice))
 			{
-				num += (float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DialogDelayExtraTime) / 1000f;
+				num += (float)ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_DialogDelayExtraTime) / 1000f;
 			}
 			int curDialogId = m_curDialogInfo.ID;
 			m_endDialogTimerCallBackId = Singleton<TimerManager>.Instance.Start(num, () =>
@@ -773,13 +773,13 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		}
 	}
 
-	private void ProcessDialogAudio(string _1)
+	private void ProcessDialogAudio(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return;
 		}
-		string[] array = _1.Split('/');
+		string[] array = p1.Split('/');
 		for (int i = 0; i < array.Length; i++)
 		{
 			string text = array[i].Trim();
@@ -798,18 +798,18 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		}
 	}
 
-	private void InjectionAndRaiseProcess([NotNull] List<int> _1)
+	private void InjectionAndRaiseProcess([NotNull] List<int> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("eventList");
 		}
-		if (_1.Count == 0)
+		if (p1.Count == 0)
 		{
 			return;
 		}
 		List<ActionProcess> list = new List<ActionProcess>();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			list.Add(GetProcessFromEvent(item));
 		}
@@ -819,9 +819,9 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		}
 	}
 
-	private ActionProcess GetProcessFromEvent(int _1)
+	private ActionProcess GetProcessFromEvent(int p1)
 	{
-		ConfigDataBattleSceneActionInfo configDataBattleSceneActionInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneActionInfo(_1);
+		ConfigDataBattleSceneActionInfo configDataBattleSceneActionInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneActionInfo(p1);
 		if (configDataBattleSceneActionInfo == null)
 		{
 			return null;
@@ -831,7 +831,7 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		{
 		case BattleSceneActionType.BattleSceneActionType_TimeLine:
 		{
-			actionProcess = ProcessFactory._0024QZA<ActionProcessTimeLine>(ProcessType.ProcessType_TimeLine);
+			actionProcess = ProcessFactory._0024vab<ActionProcessTimeLine>(ProcessType.ProcessType_TimeLine);
 			int param1OrDefault = configDataBattleSceneActionInfo.GetParam1OrDefault(0);
 			int actor = ((param1OrDefault != 0) ? configDataBattleSceneActionInfo.GetParam2OrDefault(0) : 0);
 			if (param1OrDefault != 0 && configDataBattleSceneActionInfo.Param3 != null && configDataBattleSceneActionInfo.Param3.Count > 0)
@@ -845,18 +845,18 @@ public class FengShenEventDialogueUIController : UIControllerBase
 			break;
 		}
 		case BattleSceneActionType.BattleSceneActionType_MorphAnimation:
-			actionProcess = ProcessFactory._0024QZA<ActionProcessMorphAnimation>(ProcessType.ProcessType_MorphAnimation);
+			actionProcess = ProcessFactory._0024vab<ActionProcessMorphAnimation>(ProcessType.ProcessType_MorphAnimation);
 			((ActionProcessMorphAnimation)actionProcess).m_fadeTime = configDataBattleSceneActionInfo.Param1.get_Item(0);
 			((ActionProcessMorphAnimation)actionProcess).m_actorId = configDataBattleSceneActionInfo.Param2.get_Item(0);
 			((ActionProcessMorphAnimation)actionProcess).m_res = configDataBattleSceneActionInfo.Param5;
 			break;
 		case BattleSceneActionType.BattleSceneActionType_MorphAnimationQueue:
-			actionProcess = ProcessFactory._0024QZA<ActionProcessMorphAnimationQueue>(ProcessType.ProcessType_MorphAnimationQueue);
+			actionProcess = ProcessFactory._0024vab<ActionProcessMorphAnimationQueue>(ProcessType.ProcessType_MorphAnimationQueue);
 			((ActionProcessMorphAnimationQueue)actionProcess).m_actorId = configDataBattleSceneActionInfo.Param2.get_Item(0);
 			((ActionProcessMorphAnimationQueue)actionProcess).m_eventStr = configDataBattleSceneActionInfo.Param5;
 			break;
 		case BattleSceneActionType.BattleSceneActionType_ActorAnimation:
-			actionProcess = ProcessFactory._0024QZA<ActionProcessActorAnimation>(ProcessType.ProcessType_ActorAnimation);
+			actionProcess = ProcessFactory._0024vab<ActionProcessActorAnimation>(ProcessType.ProcessType_ActorAnimation);
 			((ActionProcessActorAnimation)actionProcess).m_actorId = configDataBattleSceneActionInfo.Param1.get_Item(0);
 			((ActionProcessActorAnimation)actionProcess).m_dramaBehaviorId = configDataBattleSceneActionInfo.Param2.get_Item(0);
 			((ActionProcessActorAnimation)actionProcess).m_lifeTime = 0;
@@ -867,19 +867,19 @@ public class FengShenEventDialogueUIController : UIControllerBase
 			}
 			break;
 		case BattleSceneActionType.BattleSceneActionType_ActorAnimationEnd:
-			actionProcess = ProcessFactory._0024QZA<ActionProcessActorAnimationEnd>(ProcessType.ProcessType_ActorAnimationEnd);
+			actionProcess = ProcessFactory._0024vab<ActionProcessActorAnimationEnd>(ProcessType.ProcessType_ActorAnimationEnd);
 			((ActionProcessActorAnimationEnd)actionProcess).m_actorId = configDataBattleSceneActionInfo.Param1.get_Item(0);
 			break;
 		case BattleSceneActionType.BattleSceneActionType_Sound:
-			actionProcess = ProcessFactory._0024QZA<ActionProcessPlaySound>(ProcessType.ProcessType_PlaySound);
+			actionProcess = ProcessFactory._0024vab<ActionProcessPlaySound>(ProcessType.ProcessType_PlaySound);
 			((ActionProcessPlaySound)actionProcess).m_resName = configDataBattleSceneActionInfo.Param5;
 			break;
 		case BattleSceneActionType.BattleSceneActionType_Music:
-			actionProcess = ProcessFactory._0024QZA<ActionProcessPlayMusic>(ProcessType.ProcessType_PlayMusic);
+			actionProcess = ProcessFactory._0024vab<ActionProcessPlayMusic>(ProcessType.ProcessType_PlayMusic);
 			((ActionProcessPlayMusic)actionProcess).m_bgm = configDataBattleSceneActionInfo.Param5;
 			break;
 		case BattleSceneActionType.BattleSceneActionType_CameraShake:
-			actionProcess = ProcessFactory._0024QZA<ActionProcessCameraShake>(ProcessType.ProcessType_CameraShake);
+			actionProcess = ProcessFactory._0024vab<ActionProcessCameraShake>(ProcessType.ProcessType_CameraShake);
 			((ActionProcessCameraShake)actionProcess).m_amplitude = configDataBattleSceneActionInfo.GetParam1OrDefault(0);
 			((ActionProcessCameraShake)actionProcess).m_frequency = configDataBattleSceneActionInfo.GetParam2OrDefault(0);
 			((ActionProcessCameraShake)actionProcess).m_duration = configDataBattleSceneActionInfo.GetParam4OrDefault(0);
@@ -917,7 +917,7 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		{
 			if (m_ignoreOptions == null || !m_ignoreOptions.Contains(i))
 			{
-				ConfigDataDialogChooseItem configDataDialogChooseItem = m_curDialogInfo.ChooseItems.get_Item(i);
+				ConfigDataDialogChooseItem p = m_curDialogInfo.ChooseItems.get_Item(i);
 				FengShenDialogueOptionItemUIController fengShenDialogueOptionItemUIController;
 				if (num < componentsInChildren.Length)
 				{
@@ -925,32 +925,32 @@ public class FengShenEventDialogueUIController : UIControllerBase
 				}
 				else
 				{
-					GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_optionItemPrefab, m_optionContent);
-					gameObject.SetActiveSafely(_1: true);
-					fengShenDialogueOptionItemUIController = GameObjectUtility.AddControllerToGameObject<FengShenDialogueOptionItemUIController>(gameObject);
+					GameObject p2 = GameObjectInstanteUtil.Instantiate(m_optionItemPrefab, m_optionContent);
+					p2.SetActiveSafely(p2: true);
+					fengShenDialogueOptionItemUIController = GameObjectUtility.AddControllerToGameObject<FengShenDialogueOptionItemUIController>(p2);
 				}
-				fengShenDialogueOptionItemUIController.UpdateInfo(configDataDialogChooseItem, i, OnOptionButtonClickCallBack);
+				fengShenDialogueOptionItemUIController.UpdateInfo(p, i, OnOptionButtonClickCallBack);
 				fengShenDialogueOptionItemUIController.UpdatePropInfo(m_eventId, i);
 				num++;
 			}
 		}
 		while (num < componentsInChildren.Length)
 		{
-			componentsInChildren[num++].ShowOrHideItem(_1: false);
+			componentsInChildren[num++].ShowOrHideItem(p1: false);
 		}
-		m_optionGroup.SetActiveSafely(_1: true);
+		m_optionGroup.SetActiveSafely(p2: true);
 	}
 
-	private bool IsNeedShowChoiceFrame(ConfigDataDialogueInfo _1)
+	private bool IsNeedShowChoiceFrame(ConfigDataDialogueInfo p1)
 	{
-		if (_1 == null || _1.ChooseItems == null)
+		if (p1 == null || p1.ChooseItems == null)
 		{
 			return false;
 		}
-		return _1.ChooseItems.Count > 0;
+		return p1.ChooseItems.Count > 0;
 	}
 
-	private void OnContinueButtonClickCallBack(UIControllerBase _1)
+	private void OnContinueButtonClickCallBack(UIControllerBase p1)
 	{
 		if (IsCanSkipCurDialog() && m_curDialogInfo.PlayMode != DialogPlayMode.DialogPlayMode_Automatic && !(m_dialogBoxUIController == null))
 		{
@@ -969,7 +969,7 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		}
 	}
 
-	private void OnSkipButtonClickCallBack(UIControllerBase _1)
+	private void OnSkipButtonClickCallBack(UIControllerBase p1)
 	{
 		if (IsCanSkipCurDialog())
 		{
@@ -992,10 +992,10 @@ public class FengShenEventDialogueUIController : UIControllerBase
 	{
 		if (m_autoPlayButton.gameObject.activeSelf && IsAutoPlayDialog)
 		{
-			SetAutoPlayDialogueInternal(_1: false);
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Skip);
-			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MessageBoxCancel);
-			DialogSkipBoxUITask.ShowDialogSkipBox(m_curDialogInfo.SkipMessageID, text, text2, () =>
+			SetAutoPlayDialogueInternal(p1: false);
+			string p = ConfigDataUtils._0024thb(StringTableId.StringTableId_Skip);
+			string p2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_MessageBoxCancel);
+			DialogSkipBoxUITask.ShowDialogSkipBox(m_curDialogInfo.SkipMessageID, p, p2, () =>
 			{
 				OnHandleSkipCurDialog();
 				IsAutoPlayDialog = true;
@@ -1003,20 +1003,20 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		}
 		else
 		{
-			string text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Skip);
-			string text4 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_MessageBoxCancel);
-			DialogSkipBoxUITask.ShowDialogSkipBox(m_curDialogInfo.SkipMessageID, text3, text4, OnHandleSkipCurDialog, null);
+			string p3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Skip);
+			string p4 = ConfigDataUtils._0024thb(StringTableId.StringTableId_MessageBoxCancel);
+			DialogSkipBoxUITask.ShowDialogSkipBox(m_curDialogInfo.SkipMessageID, p3, p4, OnHandleSkipCurDialog, null);
 		}
 	}
 
-	private void SetAutoPlayDialogueInternal(bool _1)
+	private void SetAutoPlayDialogueInternal(bool p1)
 	{
 		if (m_endDialogTimerCallBackId != 0)
 		{
 			Singleton<TimerManager>.Instance.Stop(m_endDialogTimerCallBackId);
 			m_endDialogTimerCallBackId = 0;
 		}
-		if (_1)
+		if (p1)
 		{
 			IsAutoPlayDialog = true;
 			m_autoButtonUIState.SetToUIStateExtra("On");
@@ -1032,7 +1032,7 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		}
 	}
 
-	private void OnOptionButtonClickCallBack(int _1, int _1)
+	private void OnOptionButtonClickCallBack(int p1, int p2)
 	{
 		if (!m_currentDialogueIsEnd)
 		{
@@ -1041,12 +1041,12 @@ public class FengShenEventDialogueUIController : UIControllerBase
 			if (IsNeedShowChoiceFrame(m_curDialogInfo) && EventOnChoose != null)
 			{
 				m_currentDialogueIsEnd = true;
-				EventOnChoose(_1, _1);
+				EventOnChoose(p1, p2);
 			}
 		}
 	}
 
-	private void OnAutoPlayButtonClickCallBack(UIControllerBase _1)
+	private void OnAutoPlayButtonClickCallBack(UIControllerBase p1)
 	{
 		if (m_endDialogTimerCallBackId != 0)
 		{
@@ -1061,7 +1061,7 @@ public class FengShenEventDialogueUIController : UIControllerBase
 		m_autoButtonUIState.SetToUIStateExtra(IsAutoPlayDialog ? "On" : "Off");
 	}
 
-	private void OnDebugButtonClickCallBack(UIControllerBase _1)
+	private void OnDebugButtonClickCallBack(UIControllerBase p1)
 	{
 		m_debugMain.SetActiveSafely(!m_debugMain.gameObject.activeSelf);
 	}

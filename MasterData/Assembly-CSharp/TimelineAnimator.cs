@@ -10,69 +10,69 @@ public class TimelineAnimator : MonoBehaviour
 		TryGetAnimator();
 	}
 
-	public void PlayAnimator(string _1)
+	public void PlayAnimator(string p1)
 	{
 		TryGetAnimator();
 		if (mAnim != null)
 		{
-			mAnim.Play(_1);
+			mAnim.Play(p1);
 		}
 	}
 
-	public void PlayAnimatorWithFade(string _1)
+	public void PlayAnimatorWithFade(string p1)
 	{
 		TryGetAnimator();
 		if (mAnim != null)
 		{
 			int num = 0;
-			if (!mAnim.GetCurrentAnimatorStateInfo(num).IsName(_1))
+			if (!mAnim.GetCurrentAnimatorStateInfo(num).IsName(p1))
 			{
-				mAnim.CrossFadeInFixedTime(_1, 0.2f, num, 0f);
+				mAnim.CrossFadeInFixedTime(p1, 0.2f, num, 0f);
 				mAnim.Update(0f);
 				AnimatorStateInfo nextAnimatorStateInfo = mAnim.GetNextAnimatorStateInfo(num);
 			}
 			else
 			{
-				mAnim.Play(_1, num);
+				mAnim.Play(p1, num);
 				mAnim.Update(0f);
 				AnimatorStateInfo nextAnimatorStateInfo = mAnim.GetCurrentAnimatorStateInfo(num);
 			}
 		}
 	}
 
-	public void SetTransition(string _1, bool _1)
+	public void SetTransition(string p1, bool p2)
 	{
 		TryGetAnimator();
 		if (mAnim != null)
 		{
-			mAnim.SetBool(_1, _1);
+			mAnim.SetBool(p1, p2);
 		}
 	}
 
-	public void SetTransitionTrue(string _1)
+	public void SetTransitionTrue(string p1)
 	{
 		TryGetAnimator();
 		if (mAnim != null)
 		{
-			mAnim.SetBool(_1, value: true);
+			mAnim.SetBool(p1, value: true);
 		}
 	}
 
-	public void SetTransitionFalse(string _1)
+	public void SetTransitionFalse(string p1)
 	{
 		TryGetAnimator();
 		if (mAnim != null)
 		{
-			mAnim.SetBool(_1, value: false);
+			mAnim.SetBool(p1, value: false);
 		}
 	}
 
-	public void SetTrigger(string _1)
+	public void SetTrigger(string p1)
 	{
 		TryGetAnimator();
 		if (mAnim != null)
 		{
-			mAnim.SetTrigger(_1);
+			mAnim.SetTrigger(p1);
 		}
 	}
 

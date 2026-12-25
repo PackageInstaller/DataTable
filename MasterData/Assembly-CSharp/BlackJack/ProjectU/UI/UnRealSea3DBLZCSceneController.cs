@@ -24,66 +24,66 @@ public class UnRealSea3DBLZCSceneController : UIControllerBase
 
 	public List<UnRealSea3DBLZCSceneItemController> ClickableItems => m_clickableItems;
 
-	public void InitLayer(UnitySceneLayer _1, Dictionary<string, UnRealSea3DBLZCSceneItemInfo> _1)
+	public void InitLayer(UnitySceneLayer p1, Dictionary<string, UnRealSea3DBLZCSceneItemInfo> p2)
 	{
 		if (m_isInit)
 		{
 			return;
 		}
 		m_isInit = true;
-		GameObject gameObject = _1.UnitySceneRootObjs.Find((GameObject gameObject3) => string.Equals(gameObject3.name, "BLZCCinemachineCameraPrefab", StringComparison.OrdinalIgnoreCase));
-		m_cameraManager.Init(gameObject);
+		GameObject p3 = p1.UnitySceneRootObjs.Find((GameObject gameObject2) => string.Equals(gameObject2.name, "BLZCCinemachineCameraPrefab", StringComparison.OrdinalIgnoreCase));
+		m_cameraManager.Init(p3);
 		m_cameraManager.EventOnFocusCameraTouchEnd = OnFocusCameraTouchedEnd;
-		Camera layerCamera = _1.LayerCamera;
-		GameObject gameObject2 = _1.UnitySceneRootObjs.Find((GameObject gameObject3) => string.Equals(gameObject3.name, "DynamicObjectsPrefab", StringComparison.OrdinalIgnoreCase));
-		if (null != gameObject2)
+		Camera layerCamera = p1.LayerCamera;
+		GameObject gameObject = p1.UnitySceneRootObjs.Find((GameObject gameObject2) => string.Equals(gameObject2.name, "DynamicObjectsPrefab", StringComparison.OrdinalIgnoreCase));
+		if (null != gameObject)
 		{
-			for (int num = 0; num < gameObject2.transform.childCount; num++)
+			for (int num = 0; num < gameObject.transform.childCount; num++)
 			{
-				Transform child = gameObject2.transform.GetChild(num);
+				Transform child = gameObject.transform.GetChild(num);
 				UnRealSea3DBLZCSceneItemController unRealSea3DBLZCSceneItemController = GameObjectUtility.AddControllerToGameObject<UnRealSea3DBLZCSceneItemController>(child.gameObject);
-				UnRealSea3DBLZCSceneItemInfo unRealSea3DBLZCSceneItemInfo = (_1.ContainsKey(child.name) ? _1.get_Item(child.name) : null);
-				unRealSea3DBLZCSceneItemController.SetSceneItemInfo(layerCamera, unRealSea3DBLZCSceneItemInfo);
+				UnRealSea3DBLZCSceneItemInfo p4 = (p2.ContainsKey(child.name) ? p2.get_Item(child.name) : null);
+				unRealSea3DBLZCSceneItemController.SetSceneItemInfo(layerCamera, p4);
 				unRealSea3DBLZCSceneItemController.EventOnClick = OnClickableItemClick;
 				m_clickableItems.Add(unRealSea3DBLZCSceneItemController);
 			}
 		}
 	}
 
-	public void FaceToSceneItem(UnRealSea3DBLZCSceneItemController _1, Action<bool> _1)
+	public void FaceToSceneItem(UnRealSea3DBLZCSceneItemController p1, Action<bool> p2)
 	{
-		if (null == _1)
+		if (null == p1)
 		{
-			_1?.Invoke(obj: false);
+			p2?.Invoke(obj: false);
 		}
 		else
 		{
-			m_cameraManager.OrbitToTarget(_1.gameObject, _1);
+			m_cameraManager.OrbitToTarget(p1.gameObject, p2);
 		}
 	}
 
-	public void FaceFocusSceneItem(UnRealSea3DBLZCSceneItemController _1, Action<bool> _1)
+	public void FaceFocusSceneItem(UnRealSea3DBLZCSceneItemController p1, Action<bool> p2)
 	{
-		if (null == _1)
+		if (null == p1)
 		{
-			_1?.Invoke(obj: false);
+			p2?.Invoke(obj: false);
 		}
 		else
 		{
-			m_cameraManager.OrbitFaceTarget(_1.gameObject, _1);
+			m_cameraManager.OrbitFaceTarget(p1.gameObject, p2);
 		}
 	}
 
-	public void SwitchToOrbitCamera(Action<bool> _1)
+	public void SwitchToOrbitCamera(Action<bool> p1)
 	{
-		m_cameraManager.SwitchCamera(UnRealSea3DBLZCSceneCameraManager.CameraMode.scene, _1);
+		m_cameraManager.SwitchCamera(UnRealSea3DBLZCSceneCameraManager.CameraMode.scene, p1);
 	}
 
-	public UnRealSea3DBLZCSceneItemController GetSceneItemCtrlByConfigId(UnRealSea3DBLZCSceneItemType _1, int _1)
+	public UnRealSea3DBLZCSceneItemController GetSceneItemCtrlByConfigId(UnRealSea3DBLZCSceneItemType p1, int p2)
 	{
 		foreach (UnRealSea3DBLZCSceneItemController clickableItem in m_clickableItems)
 		{
-			if (clickableItem.SceneItemInfo != null && clickableItem.SceneItemInfo.ConfigID == _1 && clickableItem.SceneItemInfo.ItemType == _1)
+			if (clickableItem.SceneItemInfo != null && clickableItem.SceneItemInfo.ConfigID == p2 && clickableItem.SceneItemInfo.ItemType == p1)
 			{
 				return clickableItem;
 			}
@@ -91,14 +91,14 @@ public class UnRealSea3DBLZCSceneController : UIControllerBase
 		return null;
 	}
 
-	public void OrbitSetting(OrbitCameraMoveMode _1, float _1)
+	public void OrbitSetting(OrbitCameraMoveMode p1, float p2)
 	{
-		m_cameraManager.OrbitSetting(_1, _1);
+		m_cameraManager.OrbitSetting(p1, p2);
 	}
 
-	public void CameraStatusSetting(UnRealSea3DBLZCSceneCameraManager.CameraStatus _1, UnRealSea3DBLZCSceneCameraManager.CameraStatus? _1, Action<UnRealSea3DBLZCSceneCameraManager.CameraStatus, bool> _1)
+	public void CameraStatusSetting(UnRealSea3DBLZCSceneCameraManager.CameraStatus p1, UnRealSea3DBLZCSceneCameraManager.CameraStatus? p2, Action<UnRealSea3DBLZCSceneCameraManager.CameraStatus, bool> p3)
 	{
-		m_cameraManager.CameraStatusSetting(_1, _1, _1);
+		m_cameraManager.CameraStatusSetting(p1, p2, p3);
 	}
 
 	public void UpdateSceneItems()
@@ -114,18 +114,18 @@ public class UnRealSea3DBLZCSceneController : UIControllerBase
 		m_cameraManager.Tick(Time.deltaTime);
 	}
 
-	private void OnClickableItemClick(UnRealSea3DBLZCSceneItemController _1)
+	private void OnClickableItemClick(UnRealSea3DBLZCSceneItemController p1)
 	{
 		if (EventOn3DSceneItemClick != null)
 		{
-			EventOn3DSceneItemClick(_1);
+			EventOn3DSceneItemClick(p1);
 		}
 	}
 
-	private void OnFocusCameraTouchedEnd(List<Transform> _1)
+	private void OnFocusCameraTouchedEnd(List<Transform> p1)
 	{
 		m_touchedItems.Clear();
-		foreach (Transform item in _1)
+		foreach (Transform item in p1)
 		{
 			UnRealSea3DBLZCSceneItemController component = item.GetComponent<UnRealSea3DBLZCSceneItemController>();
 			if (null != component)

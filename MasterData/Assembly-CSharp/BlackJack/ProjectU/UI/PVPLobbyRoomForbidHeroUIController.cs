@@ -32,33 +32,33 @@ public class PVPLobbyRoomForbidHeroUIController : ScrollItemBaseUIController
 	[AutoBind("./ForbiddenTip/DeleteButton", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_deleteBtn;
 
-	public void Init(GameObject _1)
+	public void Init(GameObject p1)
 	{
-		Init(this, _1: false);
+		Init(this, p2: false);
 		m_deleteBtn.OnClick.AddListener(OnDeleteBtnClick);
 		m_addBtn.OnClick.AddListener(OnAddBtnClick);
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(_1, m_heroItemDummy);
-		m_actorCtrl = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(gameObject);
+		GameObject p2 = GameObjectInstanteUtil.Instantiate(p1, m_heroItemDummy);
+		m_actorCtrl = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(p2);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		if (m_heroId != _1)
+		if (m_heroId != p1)
 		{
 			m_showInfo = null;
-			if (_1 > 0)
+			if (p1 > 0)
 			{
-				ConfigDataCharacterStarGrowInfo configDataCharacterStarGrowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStarGrowInfo(_1);
+				ConfigDataCharacterStarGrowInfo configDataCharacterStarGrowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStarGrowInfo(p1);
 				m_showInfo = new CharacterShowInfo(configDataCharacterStarGrowInfo);
 			}
 		}
-		m_heroId = _1;
-		m_heroStateCtrl.SetToUIStateExtra((_1 > 0) ? "Normal" : "None");
+		m_heroId = p1;
+		m_heroStateCtrl.SetToUIStateExtra((p1 > 0) ? "Normal" : "None");
 		m_deleteBtn.gameObject.SetActive(PVPLobbyRoomUtil.IsHost());
 		if (m_showInfo != null)
 		{
 			m_actorCtrl.Initialize(m_showInfo, ItemIndex, CharacterListItemUIController.CharacterListItemType.Cfg);
-			m_actorCtrl.SetLevelAndStarGroup(_1: false);
+			m_actorCtrl.SetLevelAndStarGroup(p1: false);
 		}
 	}
 

@@ -5,30 +5,30 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleAssistBufProvider : IBufProvider, IGetIdentity
 {
-	private int _0024bv;
+	private int _0024Mv;
 
-	private BattleActorChar _0024Bv;
+	private BattleActorChar _0024nv;
 
-	public BattleAssistBufProvider(int _1, BattleActorChar _1)
+	public BattleAssistBufProvider(int p1, BattleActorChar p2)
 	{
-		_0024bv = _1;
-		_0024Bv = _1;
+		_0024Mv = p1;
+		_0024nv = p2;
 	}
 
-	public BufSrcType _0024KnC()
+	public BufSrcType _0024joC()
 	{
 		return BufSrcType.BattleAssist;
 	}
 
-	public IEnumerable<int> _0024lnC()
+	public IEnumerable<int> _0024JoC()
 	{
 		List<int> list = new List<int>();
-		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_0024bv);
-		if (configDataBattleAssistInfo != null && _0024JwA(configDataBattleAssistInfo, _0024Bv))
+		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_0024Mv);
+		if (configDataBattleAssistInfo != null && _0024DWA(configDataBattleAssistInfo, _0024nv))
 		{
 			foreach (BattleAssistEffectInfo item in configDataBattleAssistInfo.AssistEffect)
 			{
-				if (_0024kwA(item, _0024Bv))
+				if (_0024eWA(item, _0024nv))
 				{
 					list.Add(item.BuffId);
 				}
@@ -37,40 +37,40 @@ public class BattleAssistBufProvider : IBufProvider, IGetIdentity
 		return list;
 	}
 
-	private bool _0024JwA(ConfigDataBattleAssistInfo _1, BattleActorChar _1)
+	private bool _0024DWA(ConfigDataBattleAssistInfo p1, BattleActorChar p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return false;
 		}
-		if (_1.EffectCareer == CareerType.CareerType_All)
+		if (p1.EffectCareer == CareerType.CareerType_All)
 		{
 			return true;
 		}
-		return _1.EffectCareer == _1._0024eFC();
+		return p1.EffectCareer == p2._0024ZgC();
 	}
 
-	private bool _0024kwA(BattleAssistEffectInfo _1, BattleActorChar _1)
+	private bool _0024eWA(BattleAssistEffectInfo p1, BattleActorChar p2)
 	{
-		switch (_1.BuffTarget)
+		switch (p1.BuffTarget)
 		{
 		case BattleAssistBufTargetType.BattleAssistBufTargetType_PlayerAndNPC:
-			if (!_1._0024jIC())
+			if (!p2._0024fJC())
 			{
-				return _1._0024IIC();
+				return p2._0024EJC();
 			}
 			return true;
 		case BattleAssistBufTargetType.BattleAssistBufTargetType_OnlyPlayer:
-			return _1._0024jIC();
+			return p2._0024fJC();
 		case BattleAssistBufTargetType.BattleAssistBufTargetType_OnlyFaBao:
-			return _1._0024kIC();
+			return p2._0024gJC();
 		default:
 			return false;
 		}
 	}
 
-	public int _0024Pcd()
+	public int _0024Qdd()
 	{
-		return _0024bv;
+		return _0024Mv;
 	}
 }

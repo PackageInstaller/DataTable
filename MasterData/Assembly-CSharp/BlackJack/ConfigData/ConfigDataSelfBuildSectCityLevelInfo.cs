@@ -189,71 +189,71 @@ public sealed class ConfigDataSelfBuildSectCityLevelInfo : IMessage<ConfigDataSe
 		}
 	}
 
-	public string MajorCityEffectDesc => ConfigDataUtils._0024MGb(MajorCityEffectDescStrKey);
+	public string MajorCityEffectDesc => ConfigDataUtils._0024Shb(MajorCityEffectDescStrKey);
 
-	public void AddStrategyInfo(AssistTargetInfo _1)
+	public void AddStrategyInfo(AssistTargetInfo p1)
 	{
 		if (m_strategyInfos == null)
 		{
 			m_strategyInfos = new Dictionary<int, AssistTargetInfo>();
 		}
-		if (!m_strategyInfos.ContainsKey(_1.AssistId))
+		if (!m_strategyInfos.ContainsKey(p1.AssistId))
 		{
-			m_strategyInfos.Add(_1.AssistId, _1);
+			m_strategyInfos.Add(p1.AssistId, p1);
 		}
 	}
 
-	public AssistTargetInfo GetStrategyInfo(int _1)
+	public AssistTargetInfo GetStrategyInfo(int p1)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectCityLevelInfo();
 		if (m_strategyInfos == null)
 		{
 			return null;
 		}
-		m_strategyInfos.TryGetValue(_1, out var value);
+		m_strategyInfos.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public static void SetCityLevelInfo(ConfigDataSelfBuildSectCityLevelInfo _1)
+	public static void SetCityLevelInfo(ConfigDataSelfBuildSectCityLevelInfo p1)
 	{
 		if (m_cityLevelInfos == null)
 		{
 			m_cityLevelInfos = new Dictionary<int, Dictionary<int, ConfigDataSelfBuildSectCityLevelInfo>>();
 		}
-		if (!m_cityLevelInfos.TryGetValue(_1.CityId, out var value))
+		if (!m_cityLevelInfos.TryGetValue(p1.CityId, out var value))
 		{
 			value = new Dictionary<int, ConfigDataSelfBuildSectCityLevelInfo>();
-			m_cityLevelInfos.Add(_1.CityId, value);
+			m_cityLevelInfos.Add(p1.CityId, value);
 		}
-		if (!value.ContainsKey(_1.Level))
+		if (!value.ContainsKey(p1.Level))
 		{
-			value.Add(_1.Level, _1);
+			value.Add(p1.Level, p1);
 		}
 	}
 
-	public static ConfigDataSelfBuildSectCityLevelInfo GetCityLevelInfo(int _1, int _1)
+	public static ConfigDataSelfBuildSectCityLevelInfo GetCityLevelInfo(int p1, int p2)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectCityLevelInfo();
 		if (m_cityLevelInfos == null)
 		{
 			return null;
 		}
-		if (!m_cityLevelInfos.TryGetValue(_1, out var value))
+		if (!m_cityLevelInfos.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
-		value.TryGetValue(_1, out var value2);
+		value.TryGetValue(p2, out var value2);
 		return value2;
 	}
 
-	public static void ProcessStrategyUnlockLevel(Dictionary<int, ConfigDataSelfBuildSectCityLevelInfo> _1)
+	public static void ProcessStrategyUnlockLevel(Dictionary<int, ConfigDataSelfBuildSectCityLevelInfo> p1)
 	{
 		if (m_cityStrategyUnlockLevelMap == null)
 		{
 			m_cityStrategyUnlockLevelMap = new Dictionary<int, Dictionary<int, int>>();
 		}
 		Dictionary<int, List<ConfigDataSelfBuildSectCityLevelInfo>> dictionary = new Dictionary<int, List<ConfigDataSelfBuildSectCityLevelInfo>>();
-		foreach (ConfigDataSelfBuildSectCityLevelInfo value in _1.Values)
+		foreach (ConfigDataSelfBuildSectCityLevelInfo value in p1.Values)
 		{
 			if (!dictionary.ContainsKey(value.CityId))
 			{
@@ -286,16 +286,16 @@ public sealed class ConfigDataSelfBuildSectCityLevelInfo : IMessage<ConfigDataSe
 		}
 	}
 
-	public static int GetStrategyUnlockedLevel(int _1, int _1)
+	public static int GetStrategyUnlockedLevel(int p1, int p2)
 	{
-		if (!m_cityStrategyUnlockLevelMap.TryGetValue(_1, out var value) || value == null)
+		if (!m_cityStrategyUnlockLevelMap.TryGetValue(p1, out var value) || value == null)
 		{
-			Debug.LogError($"城池id：{_1} 不存在");
+			Debug.LogError($"城池id：{p1} 不存在");
 			return 0;
 		}
-		if (!value.TryGetValue(_1, out var value2))
+		if (!value.TryGetValue(p2, out var value2))
 		{
-			Debug.LogError($"策略id：{_1} 不存在");
+			Debug.LogError($"策略id：{p2} 不存在");
 			return 0;
 		}
 		return value2;
@@ -314,21 +314,21 @@ public sealed class ConfigDataSelfBuildSectCityLevelInfo : IMessage<ConfigDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSelfBuildSectCityLevelInfo(ConfigDataSelfBuildSectCityLevelInfo _1)
+	public ConfigDataSelfBuildSectCityLevelInfo(ConfigDataSelfBuildSectCityLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CityId_ = _1.CityId_;
-		Level_ = _1.Level_;
-		MaxActor_ = _1.MaxActor_;
-		MaxOrganCost_ = _1.MaxOrganCost_;
-		Strategy_ = _1.Strategy_.Clone();
-		MajorCityAssist_ = _1.MajorCityAssist_.Clone();
-		MajorCityTrigger_ = _1.MajorCityTrigger_.Clone();
-		UnlockStrategyList_ = _1.UnlockStrategyList_.Clone();
-		MainHallPrefabPath_ = _1.MainHallPrefabPath_;
-		MajorCityEffectDescStrKey_ = _1.MajorCityEffectDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CityId_ = p1.CityId_;
+		Level_ = p1.Level_;
+		MaxActor_ = p1.MaxActor_;
+		MaxOrganCost_ = p1.MaxOrganCost_;
+		Strategy_ = p1.Strategy_.Clone();
+		MajorCityAssist_ = p1.MajorCityAssist_.Clone();
+		MajorCityTrigger_ = p1.MajorCityTrigger_.Clone();
+		UnlockStrategyList_ = p1.UnlockStrategyList_.Clone();
+		MainHallPrefabPath_ = p1.MainHallPrefabPath_;
+		MajorCityEffectDescStrKey_ = p1.MajorCityEffectDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -338,67 +338,67 @@ public sealed class ConfigDataSelfBuildSectCityLevelInfo : IMessage<ConfigDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSelfBuildSectCityLevelInfo);
+		return Equals(p1 as ConfigDataSelfBuildSectCityLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSelfBuildSectCityLevelInfo _1)
+	public bool Equals(ConfigDataSelfBuildSectCityLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CityId != _1.CityId)
+		if (CityId != p1.CityId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (MaxActor != _1.MaxActor)
+		if (MaxActor != p1.MaxActor)
 		{
 			return false;
 		}
-		if (MaxOrganCost != _1.MaxOrganCost)
+		if (MaxOrganCost != p1.MaxOrganCost)
 		{
 			return false;
 		}
-		if (!Strategy_.Equals(_1.Strategy_))
+		if (!Strategy_.Equals(p1.Strategy_))
 		{
 			return false;
 		}
-		if (!MajorCityAssist_.Equals(_1.MajorCityAssist_))
+		if (!MajorCityAssist_.Equals(p1.MajorCityAssist_))
 		{
 			return false;
 		}
-		if (!MajorCityTrigger_.Equals(_1.MajorCityTrigger_))
+		if (!MajorCityTrigger_.Equals(p1.MajorCityTrigger_))
 		{
 			return false;
 		}
-		if (!UnlockStrategyList_.Equals(_1.UnlockStrategyList_))
+		if (!UnlockStrategyList_.Equals(p1.UnlockStrategyList_))
 		{
 			return false;
 		}
-		if (MainHallPrefabPath != _1.MainHallPrefabPath)
+		if (MainHallPrefabPath != p1.MainHallPrefabPath)
 		{
 			return false;
 		}
-		if (MajorCityEffectDescStrKey != _1.MajorCityEffectDescStrKey)
+		if (MajorCityEffectDescStrKey != p1.MajorCityEffectDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -451,50 +451,50 @@ public sealed class ConfigDataSelfBuildSectCityLevelInfo : IMessage<ConfigDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CityId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CityId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CityId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (MaxActor != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(MaxActor);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(MaxActor);
 		}
 		if (MaxOrganCost != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MaxOrganCost);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MaxOrganCost);
 		}
-		Strategy_.WriteTo(_1, _repeated_Strategy_codec);
-		MajorCityAssist_.WriteTo(_1, _repeated_MajorCityAssist_codec);
-		MajorCityTrigger_.WriteTo(_1, _repeated_MajorCityTrigger_codec);
-		UnlockStrategyList_.WriteTo(_1, _repeated_UnlockStrategyList_codec);
+		Strategy_.WriteTo(p1, _repeated_Strategy_codec);
+		MajorCityAssist_.WriteTo(p1, _repeated_MajorCityAssist_codec);
+		MajorCityTrigger_.WriteTo(p1, _repeated_MajorCityTrigger_codec);
+		UnlockStrategyList_.WriteTo(p1, _repeated_UnlockStrategyList_codec);
 		if (MainHallPrefabPath.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(MainHallPrefabPath);
+			p1.WriteRawTag(90);
+			p1.WriteString(MainHallPrefabPath);
 		}
 		if (MajorCityEffectDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(MajorCityEffectDescStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(MajorCityEffectDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -542,36 +542,36 @@ public sealed class ConfigDataSelfBuildSectCityLevelInfo : IMessage<ConfigDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSelfBuildSectCityLevelInfo _1)
+	public void MergeFrom(ConfigDataSelfBuildSectCityLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CityId != 0)
+		if (p1.CityId != 0)
 		{
-			CityId = _1.CityId;
+			CityId = p1.CityId;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.MaxActor != 0)
+		if (p1.MaxActor != 0)
 		{
-			MaxActor = _1.MaxActor;
+			MaxActor = p1.MaxActor;
 		}
-		if (_1.MaxOrganCost != 0)
+		if (p1.MaxOrganCost != 0)
 		{
-			MaxOrganCost = _1.MaxOrganCost;
+			MaxOrganCost = p1.MaxOrganCost;
 		}
 		if (Strategy_ == CommonFields.DefaultAssistTargetInfos)
 		{
 			Strategy_ = CommonFields.TempAssistTargetInfos;
-			Strategy_.Add(_1.Strategy_);
+			Strategy_.Add(p1.Strategy_);
 			if (Strategy_.Count != 0)
 			{
 				CommonFields.TempAssistTargetInfos = new RepeatedField<AssistTargetInfo>();
@@ -583,12 +583,12 @@ public sealed class ConfigDataSelfBuildSectCityLevelInfo : IMessage<ConfigDataSe
 		}
 		else
 		{
-			Strategy_.Add(_1.Strategy_);
+			Strategy_.Add(p1.Strategy_);
 		}
 		if (MajorCityAssist_ == CommonFields.DefaultAssistTargetInfos)
 		{
 			MajorCityAssist_ = CommonFields.TempAssistTargetInfos;
-			MajorCityAssist_.Add(_1.MajorCityAssist_);
+			MajorCityAssist_.Add(p1.MajorCityAssist_);
 			if (MajorCityAssist_.Count != 0)
 			{
 				CommonFields.TempAssistTargetInfos = new RepeatedField<AssistTargetInfo>();
@@ -600,12 +600,12 @@ public sealed class ConfigDataSelfBuildSectCityLevelInfo : IMessage<ConfigDataSe
 		}
 		else
 		{
-			MajorCityAssist_.Add(_1.MajorCityAssist_);
+			MajorCityAssist_.Add(p1.MajorCityAssist_);
 		}
 		if (MajorCityTrigger_ == CommonFields.DefaultInts)
 		{
 			MajorCityTrigger_ = CommonFields.TempInts;
-			MajorCityTrigger_.Add(_1.MajorCityTrigger_);
+			MajorCityTrigger_.Add(p1.MajorCityTrigger_);
 			if (MajorCityTrigger_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -617,12 +617,12 @@ public sealed class ConfigDataSelfBuildSectCityLevelInfo : IMessage<ConfigDataSe
 		}
 		else
 		{
-			MajorCityTrigger_.Add(_1.MajorCityTrigger_);
+			MajorCityTrigger_.Add(p1.MajorCityTrigger_);
 		}
 		if (UnlockStrategyList_ == CommonFields.DefaultInts)
 		{
 			UnlockStrategyList_ = CommonFields.TempInts;
-			UnlockStrategyList_.Add(_1.UnlockStrategyList_);
+			UnlockStrategyList_.Add(p1.UnlockStrategyList_);
 			if (UnlockStrategyList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -634,50 +634,50 @@ public sealed class ConfigDataSelfBuildSectCityLevelInfo : IMessage<ConfigDataSe
 		}
 		else
 		{
-			UnlockStrategyList_.Add(_1.UnlockStrategyList_);
+			UnlockStrategyList_.Add(p1.UnlockStrategyList_);
 		}
-		if (_1.MainHallPrefabPath.Length != 0)
+		if (p1.MainHallPrefabPath.Length != 0)
 		{
-			MainHallPrefabPath = _1.MainHallPrefabPath;
+			MainHallPrefabPath = p1.MainHallPrefabPath;
 		}
-		if (_1.MajorCityEffectDescStrKey.Length != 0)
+		if (p1.MajorCityEffectDescStrKey.Length != 0)
 		{
-			MajorCityEffectDescStrKey = _1.MajorCityEffectDescStrKey;
+			MajorCityEffectDescStrKey = p1.MajorCityEffectDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CityId = _1.ReadInt32();
+				CityId = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
-				MaxActor = _1.ReadInt32();
+				MaxActor = p1.ReadInt32();
 				break;
 			case 48u:
-				MaxOrganCost = _1.ReadInt32();
+				MaxOrganCost = p1.ReadInt32();
 				break;
 			case 58u:
 				if (Strategy_ == CommonFields.DefaultAssistTargetInfos)
 				{
 					Strategy_ = CommonFields.TempAssistTargetInfos;
-					Strategy_.AddEntriesFrom(_1, _repeated_Strategy_codec);
+					Strategy_.AddEntriesFrom(p1, _repeated_Strategy_codec);
 					if (Strategy_.Count != 0)
 					{
 						CommonFields.TempAssistTargetInfos = new RepeatedField<AssistTargetInfo>();
@@ -689,14 +689,14 @@ public sealed class ConfigDataSelfBuildSectCityLevelInfo : IMessage<ConfigDataSe
 				}
 				else
 				{
-					Strategy_.AddEntriesFrom(_1, _repeated_Strategy_codec);
+					Strategy_.AddEntriesFrom(p1, _repeated_Strategy_codec);
 				}
 				break;
 			case 66u:
 				if (MajorCityAssist_ == CommonFields.DefaultAssistTargetInfos)
 				{
 					MajorCityAssist_ = CommonFields.TempAssistTargetInfos;
-					MajorCityAssist_.AddEntriesFrom(_1, _repeated_MajorCityAssist_codec);
+					MajorCityAssist_.AddEntriesFrom(p1, _repeated_MajorCityAssist_codec);
 					if (MajorCityAssist_.Count != 0)
 					{
 						CommonFields.TempAssistTargetInfos = new RepeatedField<AssistTargetInfo>();
@@ -708,7 +708,7 @@ public sealed class ConfigDataSelfBuildSectCityLevelInfo : IMessage<ConfigDataSe
 				}
 				else
 				{
-					MajorCityAssist_.AddEntriesFrom(_1, _repeated_MajorCityAssist_codec);
+					MajorCityAssist_.AddEntriesFrom(p1, _repeated_MajorCityAssist_codec);
 				}
 				break;
 			case 72u:
@@ -716,7 +716,7 @@ public sealed class ConfigDataSelfBuildSectCityLevelInfo : IMessage<ConfigDataSe
 				if (MajorCityTrigger_ == CommonFields.DefaultInts)
 				{
 					MajorCityTrigger_ = CommonFields.TempInts;
-					MajorCityTrigger_.AddEntriesFrom(_1, _repeated_MajorCityTrigger_codec);
+					MajorCityTrigger_.AddEntriesFrom(p1, _repeated_MajorCityTrigger_codec);
 					if (MajorCityTrigger_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -728,7 +728,7 @@ public sealed class ConfigDataSelfBuildSectCityLevelInfo : IMessage<ConfigDataSe
 				}
 				else
 				{
-					MajorCityTrigger_.AddEntriesFrom(_1, _repeated_MajorCityTrigger_codec);
+					MajorCityTrigger_.AddEntriesFrom(p1, _repeated_MajorCityTrigger_codec);
 				}
 				break;
 			case 80u:
@@ -736,7 +736,7 @@ public sealed class ConfigDataSelfBuildSectCityLevelInfo : IMessage<ConfigDataSe
 				if (UnlockStrategyList_ == CommonFields.DefaultInts)
 				{
 					UnlockStrategyList_ = CommonFields.TempInts;
-					UnlockStrategyList_.AddEntriesFrom(_1, _repeated_UnlockStrategyList_codec);
+					UnlockStrategyList_.AddEntriesFrom(p1, _repeated_UnlockStrategyList_codec);
 					if (UnlockStrategyList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -748,14 +748,14 @@ public sealed class ConfigDataSelfBuildSectCityLevelInfo : IMessage<ConfigDataSe
 				}
 				else
 				{
-					UnlockStrategyList_.AddEntriesFrom(_1, _repeated_UnlockStrategyList_codec);
+					UnlockStrategyList_.AddEntriesFrom(p1, _repeated_UnlockStrategyList_codec);
 				}
 				break;
 			case 90u:
-				MainHallPrefabPath = string.Intern(_1.ReadString());
+				MainHallPrefabPath = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				MajorCityEffectDescStrKey = string.Intern(_1.ReadString());
+				MajorCityEffectDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -4,8 +4,8 @@ namespace FlyingWormConsole3.LiteNetLib;
 
 public class InvalidPacketException : ArgumentException
 {
-	public InvalidPacketException(string _1)
-		: base(_1)
+	public InvalidPacketException(string p1)
+		: base(p1)
 	{
 	}
 }

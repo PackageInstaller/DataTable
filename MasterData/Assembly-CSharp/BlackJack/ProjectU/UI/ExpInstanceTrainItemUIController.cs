@@ -75,9 +75,9 @@ public class ExpInstanceTrainItemUIController : UnchartedDailyTrainItemUIControl
 		InstantiateItemCtrl(m_itemSlotObj4);
 	}
 
-	public override void UpdateView(UnchartedDailyGroupItemInfo _1)
+	public override void UpdateView(UnchartedDailyGroupItemInfo p1)
 	{
-		base.UpdateView(_1);
-		m_unlockText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SeaArrestLevelUnlock), _1.openedLevel);
+		base.UpdateView(p1);
+		m_unlockText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SeaArrestLevelUnlock), p1.openedLevel);
 	}
 }

@@ -7,10 +7,10 @@ public class CameraSwitchProcessClip : ProcessClip
 {
 	public bool isOwnerTeam;
 
-	public static CameraSwitchProcessClip Create(bool _1)
+	public static CameraSwitchProcessClip Create(bool p1)
 	{
 		CameraSwitchProcessClip cameraSwitchProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<CameraSwitchProcessClip>();
-		cameraSwitchProcessClip.isOwnerTeam = _1;
+		cameraSwitchProcessClip.isOwnerTeam = p1;
 		return cameraSwitchProcessClip;
 	}
 

@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompBackFlowBase : GamePlayerCompBase, IGamePlayerCompBackFlowBase, IGamePlayerComp, IGamePlayerBackFlowBase, IGameEventPipeListener
 {
-	private IBackFlowDataContainerBase _0024mHb;
+	private IBackFlowDataContainerBase _0024Jib;
 
 	protected IGamePlayerCompEventPipeBase m_compEventPipeBase;
 
@@ -17,14 +17,14 @@ public abstract class GamePlayerCompBackFlowBase : GamePlayerCompBase, IGamePlay
 
 	protected IGamePlayerCompExchangeStoreBase m_compExchangeStoreBase;
 
-	private static readonly List<GameEventIdDefine> _0024MHb = new List<GameEventIdDefine>
+	private static readonly List<GameEventIdDefine> _0024kib = new List<GameEventIdDefine>
 	{
 		GameEventIdDefine.OperationalActivityAdded,
 		GameEventIdDefine.OperationalActivityRemoved
 	};
 
-	protected GamePlayerCompBackFlowBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompBackFlowBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -39,51 +39,51 @@ public abstract class GamePlayerCompBackFlowBase : GamePlayerCompBase, IGamePlay
 		{
 			return false;
 		}
-		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compConditionBase = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
-		m_compOperationalActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compExchangeStoreBase = _0024fQB()._0024ypD<IGamePlayerCompExchangeStoreBase>("ExchangeStore");
-		_0024mHb = _0024fQB()._0024fQd();
-		m_compEventPipeBase._0024PsD(this);
+		m_compEventPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compConditionBase = _0024NrB()._0024aQD<IGamePlayerCompConditionBase>("Condition");
+		m_compOperationalActivityBase = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compExchangeStoreBase = _0024NrB()._0024aQD<IGamePlayerCompExchangeStoreBase>("ExchangeStore");
+		_0024Jib = _0024NrB()._0024hRd();
+		m_compEventPipeBase._0024RtD(this);
 		return true;
 	}
 
-	public bool _0024ihD(int _1, out int _1)
+	public bool _0024kiD(int p1, out int p2)
 	{
-		if (!_0024mHb._0024fte().Contains(_1))
+		if (!_0024Jib._0024uue().Contains(p1))
 		{
-			_1 = 13201;
+			p2 = 13201;
 			return false;
 		}
-		if (_0024mHb._0024gte().Contains(_1))
+		if (_0024Jib._0024vue().Contains(p1))
 		{
-			_1 = 13202;
+			p2 = 13202;
 			return false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024xYD(OperationalActivityType.OperationalActivityType_BackFlow);
-		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024UIe(m_compBasicCtxBase._0024NTd()) || iLBOperationalActivityBase._0024pIe() != _0024mHb._0024ete())
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024zZD(OperationalActivityType.OperationalActivityType_BackFlow);
+		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024Jke(m_compBasicCtxBase._0024PUd()) || iLBOperationalActivityBase._0024eke() != _0024Jib._0024tue())
 		{
-			_1 = 6906;
+			p2 = 6906;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public List<int> _0024IhD(BackFlowBlessFunType _1)
+	public List<int> _0024KiD(BackFlowBlessFunType p1)
 	{
 		List<int> list = new List<int>();
-		if (m_compOperationalActivityBase._0024azD())
+		if (m_compOperationalActivityBase._0024cae())
 		{
 			return null;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024xYD(OperationalActivityType.OperationalActivityType_BackFlow);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(m_compBasicCtxBase._0024NTd()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_compOperationalActivityBase._0024zZD(OperationalActivityType.OperationalActivityType_BackFlow);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024ike(m_compBasicCtxBase._0024PUd()))
 		{
 			return null;
 		}
-		ConfigDataBackFlowActivity configDataBackFlowActivity = OperationalActivityHelper._0024Wjb(iLBOperationalActivityBase._0024pIe(), BackFlowType.BackFlowType_Bless);
+		ConfigDataBackFlowActivity configDataBackFlowActivity = OperationalActivityHelper._0024Ckb(iLBOperationalActivityBase._0024eke(), BackFlowType.BackFlowType_Bless);
 		if (configDataBackFlowActivity == null)
 		{
 			return null;
@@ -91,14 +91,14 @@ public abstract class GamePlayerCompBackFlowBase : GamePlayerCompBase, IGamePlay
 		foreach (ActivityParam operationalActivityParm in configDataBackFlowActivity.OperationalActivityParms)
 		{
 			ConfigDataBackFlowBlessItemInfo configDataBackFlowBlessItemInfo = ConfigDataLoader.Instance.GetConfigDataBackFlowBlessItemInfo(operationalActivityParm.P1);
-			if (configDataBackFlowBlessItemInfo == null || (configDataBackFlowBlessItemInfo.UnlockConds.Count > 0 && !m_compConditionBase._0024aPD(configDataBackFlowBlessItemInfo.UnlockConds, out var _)))
+			if (configDataBackFlowBlessItemInfo == null || (configDataBackFlowBlessItemInfo.UnlockConds.Count > 0 && !m_compConditionBase._0024cQD(configDataBackFlowBlessItemInfo.UnlockConds, out var _)))
 			{
 				continue;
 			}
 			foreach (int item in configDataBackFlowBlessItemInfo.FunBless)
 			{
 				ConfigDataBackFlowBlessInfo configDataBackFlowBlessInfo = ConfigDataLoader.Instance.GetConfigDataBackFlowBlessInfo(item);
-				if (configDataBackFlowBlessInfo != null && configDataBackFlowBlessInfo.FunType == _1 && (configDataBackFlowBlessInfo.Conditions.Count <= 0 || m_compConditionBase._0024aPD(configDataBackFlowBlessInfo.Conditions, out var _)) && configDataBackFlowBlessInfo.AssistIds.Count > 0)
+				if (configDataBackFlowBlessInfo != null && configDataBackFlowBlessInfo.FunType == p1 && (configDataBackFlowBlessInfo.Conditions.Count <= 0 || m_compConditionBase._0024cQD(configDataBackFlowBlessInfo.Conditions, out var _)) && configDataBackFlowBlessInfo.AssistIds.Count > 0)
 				{
 					list.AddRange(configDataBackFlowBlessInfo.AssistIds);
 				}
@@ -107,42 +107,42 @@ public abstract class GamePlayerCompBackFlowBase : GamePlayerCompBase, IGamePlay
 		return list;
 	}
 
-	protected void _0024aLB(int _1)
+	protected void _0024ImB(int p1)
 	{
-		_0024mHb._0024Gte(_1);
+		_0024Jib._0024Vue(p1);
 	}
 
-	protected void _0024ALB()
+	protected void _0024jmB()
 	{
-		_0024mHb._0024Ete(0);
-		_0024mHb._0024Fte(null);
-		_0024mHb._0024hte();
+		_0024Jib._0024Tue(0);
+		_0024Jib._0024Uue(null);
+		_0024Jib._0024wue();
 	}
 
-	protected void _0024bLB(int _1)
+	protected void _0024JmB(int p1)
 	{
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1);
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(p1);
 		if (configDataOperationalActivityInfo != null && configDataOperationalActivityInfo.ActivityType == OperationalActivityType.OperationalActivityType_BackFlow)
 		{
-			_0024ALB();
+			_0024jmB();
 		}
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
+		return EventPipeHelper._0024KHb()._0024mHb(GetSupportEventIds());
 	}
 
-	public virtual void OnEvent(GameEvent _1)
+	public virtual void OnEvent(GameEvent p1)
 	{
-		if (_1.m_eventId == GameEventIdDefine.OperationalActivityRemoved)
+		if (p1.m_eventId == GameEventIdDefine.OperationalActivityRemoved)
 		{
-			_0024bLB(((GameEventDefault)_1).m_p1);
+			_0024JmB(((GameEventDefault)p1).m_p1);
 		}
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
 	{
-		return _0024MHb;
+		return _0024kib;
 	}
 }

@@ -2,31 +2,31 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class LBXiyouRelicTriggerEffectOnEnterWayPointWithCardPackCoinLimit : LBXiyouRelic, IEventListener<XiyouEvent>
 {
-	public LBXiyouRelicTriggerEffectOnEnterWayPointWithCardPackCoinLimit(XiyouRelicInfo _1, IXiyouGameEnv _1)
-		: base(_1, _1)
+	public LBXiyouRelicTriggerEffectOnEnterWayPointWithCardPackCoinLimit(XiyouRelicInfo p1, IXiyouGameEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	public void _0024lHd(XiyouEvent _1)
+	public void _0024nId(XiyouEvent p1)
 	{
-		if (_1 is XiyouEventSelectWayPoint && m_env._0024lQe() < _0024prc())
+		if (p1 is XiyouEventSelectWayPoint && m_env._0024ase() < _0024jsc())
 		{
-			_0024orc();
+			_0024isc();
 		}
 	}
 
-	private void _0024orc()
+	private void _0024isc()
 	{
-		m_env._0024kQe(_0024Orc());
+		m_env._0024zRe(_0024Isc());
 	}
 
-	private int _0024Orc()
+	private int _0024Isc()
 	{
-		return _0024Irc().P1;
+		return _0024Csc().P1;
 	}
 
-	private int _0024prc()
+	private int _0024jsc()
 	{
-		return _0024Irc().P2;
+		return _0024Csc().P2;
 	}
 }

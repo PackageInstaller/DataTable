@@ -4,37 +4,37 @@ namespace BlackJack.ProjectU.Common;
 
 public class TearlessGateDamagePropertiesProvider : CommonPropertiesProvider
 {
-	public void _0024Wbb(ConfigDataTearlessGateDamageInfo _1)
+	public void _0024Bcb(ConfigDataTearlessGateDamageInfo p1)
 	{
-		_0024Pbb(new CommonPropertyInfo
+		_0024UBb(new CommonPropertyInfo
 		{
 			Id = PropertiesId.PropertiesId_TearlessGateDamageCount,
-			Value = _1.Count
+			Value = p1.Count
 		});
-		if (_1.Probability > 0)
+		if (p1.Probability > 0)
 		{
-			_0024Pbb(new CommonPropertyInfo
+			_0024UBb(new CommonPropertyInfo
 			{
 				Id = PropertiesId.PropertiesId_TearlessGateDamageProbability,
-				Value = _1.Probability
+				Value = p1.Probability
 			});
 		}
-		if (_1.Critical > 0)
+		if (p1.Critical > 0)
 		{
-			_0024Pbb(new CommonPropertyInfo
+			_0024UBb(new CommonPropertyInfo
 			{
 				Id = PropertiesId.PropertiesId_TearlessGateDamageCritical,
-				Value = _1.Critical
+				Value = p1.Critical
 			});
 		}
-		if (_1.CriticalDamageMultiplier > 0)
+		if (p1.CriticalDamageMultiplier > 0)
 		{
-			_0024Pbb(new CommonPropertyInfo
+			_0024UBb(new CommonPropertyInfo
 			{
 				Id = PropertiesId.PropertiesId_TearlessGateCriticalDamageMultiplierAdd_NC,
-				Value = _1.CriticalDamageMultiplier
+				Value = p1.CriticalDamageMultiplier
 			});
 		}
-		_0024pbb();
+		_0024uBb();
 	}
 }

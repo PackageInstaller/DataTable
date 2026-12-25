@@ -55,9 +55,9 @@ public class HuanShouCrystalTipUIController : UIControllerBase
 
 	public event Action<SBSectHuanShouCrystalInstance> EventOnLockButtonClick;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1, E_HuanShouCrystalTip _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1, E_HuanShouCrystalTip p2)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, (!_1) ? "Close" : ((_1 != E_HuanShouCrystalTip.FromTo) ? "ShowRight" : ((m_compCrystalIns == null) ? "ShowLeft" : "Show2"))));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, (!p1) ? "Close" : ((p2 != E_HuanShouCrystalTip.FromTo) ? "ShowRight" : ((m_compCrystalIns == null) ? "ShowLeft" : "Show2"))));
 	}
 
 	public override void Clear()
@@ -72,42 +72,42 @@ public class HuanShouCrystalTipUIController : UIControllerBase
 		}
 	}
 
-	public void UpdatePanel(SBSectHuanShouCrystalInstance _1, SBSectHuanShouCrystalInstance _1, E_HuanShouCrystalTip _1, GameObject _1, bool _1)
+	public void UpdatePanel(SBSectHuanShouCrystalInstance p1, SBSectHuanShouCrystalInstance p2, E_HuanShouCrystalTip p3, GameObject p4, bool p5)
 	{
-		m_crystalIns = _1;
-		m_compCrystalIns = _1;
-		m_tipMode = _1;
+		m_crystalIns = p1;
+		m_compCrystalIns = p2;
+		m_tipMode = p3;
 		switch (m_tipMode)
 		{
 		case E_HuanShouCrystalTip.Tip:
-			m_tipRightCtrl.UpdatePanel(_1, _1);
-			m_tipRightCtrl.SetButtonState(_1: false);
-			m_tipRightCtrl.SetActiveSafely(_1: true);
-			m_tipLeftCtrl.SetActiveSafely(_1: false);
+			m_tipRightCtrl.UpdatePanel(p1, p5);
+			m_tipRightCtrl.SetButtonState(p1: false);
+			m_tipRightCtrl.SetActiveSafely(p2: true);
+			m_tipLeftCtrl.SetActiveSafely(p2: false);
 			break;
 		case E_HuanShouCrystalTip.ShowBtn:
-			m_tipRightCtrl.UpdatePanel(_1, _1);
-			m_tipRightCtrl.SetButtonState(true, false, false, true);
-			m_tipRightCtrl.SetActiveSafely(_1: true);
-			m_tipLeftCtrl.SetActiveSafely(_1: false);
+			m_tipRightCtrl.UpdatePanel(p1, p5);
+			m_tipRightCtrl.SetButtonState(p1: true, p2: false, p3: false, p4: true);
+			m_tipRightCtrl.SetActiveSafely(p2: true);
+			m_tipLeftCtrl.SetActiveSafely(p2: false);
 			break;
 		case E_HuanShouCrystalTip.FromTo:
-			m_tipLeftCtrl.UpdatePanel(_1);
-			m_tipLeftCtrl.SetButtonState(_1: true, m_compCrystalIns == null, m_compCrystalIns != null);
-			m_tipLeftCtrl.SetActiveSafely(_1: true);
-			m_tipRightCtrl.SetActiveSafely(_1: false);
-			if (_1 != null)
+			m_tipLeftCtrl.UpdatePanel(p1);
+			m_tipLeftCtrl.SetButtonState(p1: true, m_compCrystalIns == null, m_compCrystalIns != null);
+			m_tipLeftCtrl.SetActiveSafely(p2: true);
+			m_tipRightCtrl.SetActiveSafely(p2: false);
+			if (p2 != null)
 			{
-				m_tipRightCtrl.UpdatePanel(_1);
-				m_tipRightCtrl.SetButtonState(_1: false);
-				m_tipRightCtrl.SetActiveSafely(_1: true);
+				m_tipRightCtrl.UpdatePanel(p2);
+				m_tipRightCtrl.SetButtonState(p1: false);
+				m_tipRightCtrl.SetActiveSafely(p2: true);
 			}
 			break;
 		default:
 			Debug.LogError("HuanShouCrystalTipUIController.UpdatePanel invalid tip mode");
 			break;
 		}
-		UpdatePos(_1);
+		UpdatePos(p4);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -142,54 +142,54 @@ public class HuanShouCrystalTipUIController : UIControllerBase
 		m_parentTransform = transform.GetComponentInParent<Canvas>().GetComponent<RectTransform>();
 	}
 
-	private void OnRongLianButtonClick(SBSectHuanShouCrystalInstance _1)
+	private void OnRongLianButtonClick(SBSectHuanShouCrystalInstance p1)
 	{
 		if (EventOnRongLianButtonClick != null)
 		{
-			EventOnRongLianButtonClick(_1);
+			EventOnRongLianButtonClick(p1);
 		}
 	}
 
-	private void OnLevelUpButtonClick(SBSectHuanShouCrystalInstance _1)
+	private void OnLevelUpButtonClick(SBSectHuanShouCrystalInstance p1)
 	{
 		if (EventOnLevelUpButtonClick != null)
 		{
-			EventOnLevelUpButtonClick(_1);
+			EventOnLevelUpButtonClick(p1);
 		}
 	}
 
-	private void OnInstallButtonClick(SBSectHuanShouCrystalInstance _1)
+	private void OnInstallButtonClick(SBSectHuanShouCrystalInstance p1)
 	{
 		if (EventOnInstallButtonClick != null)
 		{
-			EventOnInstallButtonClick(_1);
+			EventOnInstallButtonClick(p1);
 		}
 	}
 
-	private void OnRemoveButtonClick(SBSectHuanShouCrystalInstance _1)
+	private void OnRemoveButtonClick(SBSectHuanShouCrystalInstance p1)
 	{
 		if (EventOnRemoveButtonClick != null)
 		{
-			EventOnRemoveButtonClick(_1);
+			EventOnRemoveButtonClick(p1);
 		}
 	}
 
-	private void OnLockButtonClick(SBSectHuanShouCrystalInstance _1)
+	private void OnLockButtonClick(SBSectHuanShouCrystalInstance p1)
 	{
 		if (EventOnLockButtonClick != null)
 		{
-			EventOnLockButtonClick(_1);
+			EventOnLockButtonClick(p1);
 		}
 	}
 
-	public void UpdatePos(GameObject _1)
+	public void UpdatePos(GameObject p1)
 	{
 		ResetDetailTransform();
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			_ = _1.transform.position;
+			_ = p1.transform.position;
 			RectTransform rectTransform = m_detail.transform as RectTransform;
-			Vector3 vector = m_canvasCamera.WorldToScreenPoint(_1.transform.position);
+			Vector3 vector = m_canvasCamera.WorldToScreenPoint(p1.transform.position);
 			if (RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, vector, m_canvasCamera, out var localPoint))
 			{
 				rectTransform.anchoredPosition = new Vector2(localPoint.x, rectTransform.anchoredPosition.y);

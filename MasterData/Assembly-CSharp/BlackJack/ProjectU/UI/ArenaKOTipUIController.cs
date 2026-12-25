@@ -31,22 +31,22 @@ public class ArenaKOTipUIController : UIControllerBase
 		m_confirmBtn.SetActiveSafely(!flag);
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (bIgnore)
 		{
 			return;
 		}
-		mfTimer += _1;
+		mfTimer += p1;
 		if (!(mfTimer > 2f))
 		{
 			return;
 		}
 		mfTimer = 0f;
-		PeakArenaUIController.RefreshKOState(_1: true);
+		PeakArenaUIController.RefreshKOState(p1: true);
 		if (PeakArenaUIController.mKOState.IsParticpant() && !PeakArenaUIController.mKOState.IsKOEnd() && PeakArenaDataUtils.GetMatchupInfoState(PeakArenaUIController.mKOState.MatchInfo.MatchupId) == ArenaKnockoutsMatchState.NotStarted)
 		{
-			int seconds = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayOffPushSendBeforeTime_ForPlayer);
+			int seconds = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PlayOffPushSendBeforeTime_ForPlayer);
 			if (PeakArenaUIController.mKOState.IsRoundStart(PeakArenaDataUtils.GetCurrServerTime() + new TimeSpan(0, 0, seconds)))
 			{
 				Show();
@@ -60,7 +60,7 @@ public class ArenaKOTipUIController : UIControllerBase
 
 	public void Show()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		UpdateView();
 	}
 
@@ -79,7 +79,7 @@ public class ArenaKOTipUIController : UIControllerBase
 		{
 			return;
 		}
-		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(PeakArenaUITask).Name, _1: false);
+		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(PeakArenaUITask).Name, p2: false);
 		if (uITaskBase != null && (uITaskBase.State == Task.TaskState.Running || uITaskBase.State == Task.TaskState.Init))
 		{
 			return;
@@ -94,16 +94,16 @@ public class ArenaKOTipUIController : UIControllerBase
 		});
 	}
 
-	private void StartShowFadeOutLoadingFadeIn(Action _1)
+	private void StartShowFadeOutLoadingFadeIn(Action p1)
 	{
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
-		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(_1);
+		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(p1);
 	}
 
-	private void OnUITaskLoadAllResCompleted(Type _1, bool _1 = true)
+	private void OnUITaskLoadAllResCompleted(Type p1, bool p2 = true)
 	{
 		CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-		UIUtility.FindUITaskWithType(_1)?.ReturnFromRedirectPipLineOnLoadAllResCompleted();
+		UIUtility.FindUITaskWithType(p1)?.ReturnFromRedirectPipLineOnLoadAllResCompleted();
 	}
 
 	private void OnCancelBtnClicked()
@@ -114,6 +114,6 @@ public class ArenaKOTipUIController : UIControllerBase
 
 	public void ClosePanel()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 }

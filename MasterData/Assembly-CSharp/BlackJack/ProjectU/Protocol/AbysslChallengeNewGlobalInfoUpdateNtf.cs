@@ -54,12 +54,12 @@ public sealed class AbysslChallengeNewGlobalInfoUpdateNtf : IMessage<AbysslChall
 	}
 
 	[DebuggerNonUserCode]
-	public AbysslChallengeNewGlobalInfoUpdateNtf(AbysslChallengeNewGlobalInfoUpdateNtf _1)
+	public AbysslChallengeNewGlobalInfoUpdateNtf(AbysslChallengeNewGlobalInfoUpdateNtf p1)
 		: this()
 	{
-		CurRoundInfo_ = ((_1.CurRoundInfo_ != null) ? _1.CurRoundInfo_.Clone() : null);
-		Boss2RankP1_ = _1.Boss2RankP1_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CurRoundInfo_ = ((p1.CurRoundInfo_ != null) ? p1.CurRoundInfo_.Clone() : null);
+		Boss2RankP1_ = p1.Boss2RankP1_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class AbysslChallengeNewGlobalInfoUpdateNtf : IMessage<AbysslChall
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as AbysslChallengeNewGlobalInfoUpdateNtf);
+		return Equals(p1 as AbysslChallengeNewGlobalInfoUpdateNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(AbysslChallengeNewGlobalInfoUpdateNtf _1)
+	public bool Equals(AbysslChallengeNewGlobalInfoUpdateNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(CurRoundInfo, _1.CurRoundInfo))
+		if (!object.Equals(CurRoundInfo, p1.CurRoundInfo))
 		{
 			return false;
 		}
-		if (!Boss2RankP1.Equals(_1.Boss2RankP1))
+		if (!Boss2RankP1.Equals(p1.Boss2RankP1))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class AbysslChallengeNewGlobalInfoUpdateNtf : IMessage<AbysslChall
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CurRoundInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(CurRoundInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(CurRoundInfo);
 		}
-		Boss2RankP1_.WriteTo(_1, _map_Boss2RankP1_codec);
+		Boss2RankP1_.WriteTo(p1, _map_Boss2RankP1_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,44 +150,44 @@ public sealed class AbysslChallengeNewGlobalInfoUpdateNtf : IMessage<AbysslChall
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(AbysslChallengeNewGlobalInfoUpdateNtf _1)
+	public void MergeFrom(AbysslChallengeNewGlobalInfoUpdateNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.CurRoundInfo_ != null)
+		if (p1.CurRoundInfo_ != null)
 		{
 			if (CurRoundInfo_ == null)
 			{
 				CurRoundInfo_ = new ProAbyssChallengeRoundGlobalInfo();
 			}
-			CurRoundInfo.MergeFrom(_1.CurRoundInfo);
+			CurRoundInfo.MergeFrom(p1.CurRoundInfo);
 		}
-		Boss2RankP1_.Add(_1.Boss2RankP1_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		Boss2RankP1_.Add(p1.Boss2RankP1_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (CurRoundInfo_ == null)
 				{
 					CurRoundInfo_ = new ProAbyssChallengeRoundGlobalInfo();
 				}
-				_1.ReadMessage(CurRoundInfo_);
+				p1.ReadMessage(CurRoundInfo_);
 				break;
 			case 18u:
-				Boss2RankP1_.AddEntriesFrom(_1, _map_Boss2RankP1_codec);
+				Boss2RankP1_.AddEntriesFrom(p1, _map_Boss2RankP1_codec);
 				break;
 			}
 		}

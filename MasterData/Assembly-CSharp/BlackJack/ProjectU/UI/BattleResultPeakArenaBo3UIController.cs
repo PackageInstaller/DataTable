@@ -54,7 +54,7 @@ public class BattleResultPeakArenaBo3UIController : BattleResultProcessUIControl
 	protected override void OnStartProcess()
 	{
 		m_buttonStateCtrl.SetToUIStateExtra("Normal");
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 		{
 			m_canClick = true;
 		});
@@ -72,24 +72,24 @@ public class BattleResultPeakArenaBo3UIController : BattleResultProcessUIControl
 		}
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		BattleResultPlayerInfo battleResultPlayerInfo = null;
-		BattleResultPlayerInfo battleResultPlayerInfo2 = null;
-		foreach (BattleResultPlayerInfo playerInfo in _1.playerInfoList)
+		BattleResultPlayerInfo p2 = null;
+		BattleResultPlayerInfo p3 = null;
+		foreach (BattleResultPlayerInfo playerInfo in p1.playerInfoList)
 		{
 			if (playerInfo.userId == BattleStaticVar.hostUserId)
 			{
-				battleResultPlayerInfo = playerInfo;
+				p2 = playerInfo;
 			}
 			else
 			{
-				battleResultPlayerInfo2 = playerInfo;
+				p3 = playerInfo;
 			}
 		}
-		m_leftPlayerCtrl.UpdateView(battleResultPlayerInfo);
-		m_rightPlayerCtrl.UpdateView(battleResultPlayerInfo2);
-		m_tarDateTime = _1.peakArenaResultFeatureData.peakArenaBo3ContinueStartTime;
+		m_leftPlayerCtrl.UpdateView(p2);
+		m_rightPlayerCtrl.UpdateView(p3);
+		m_tarDateTime = p1.peakArenaResultFeatureData.peakArenaBo3ContinueStartTime;
 	}
 
 	public void ResetState()
@@ -100,23 +100,23 @@ public class BattleResultPeakArenaBo3UIController : BattleResultProcessUIControl
 	public void StartCountDown()
 	{
 		m_buttonStateCtrl.SetToUIStateExtra("Grey");
-		UpdateLeftTime(_1: false);
+		UpdateLeftTime(p1: false);
 		m_isStartCountDown = true;
 	}
 
 	public void PlayClose()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			End();
 		});
 	}
 
-	private void UpdateLeftTime(bool _1)
+	private void UpdateLeftTime(bool p1)
 	{
 		int b = (int)(m_tarDateTime - GameStaticVar.playerContext.GetCurrServerTime()).TotalSeconds;
 		b = Mathf.Max(0, b);
-		if (b != m_leftSec || !_1)
+		if (b != m_leftSec || !p1)
 		{
 			m_leftSec = b;
 			m_countDownText.text = m_leftSec.ToString();
@@ -127,7 +127,7 @@ public class BattleResultPeakArenaBo3UIController : BattleResultProcessUIControl
 	{
 		if (m_isStartCountDown)
 		{
-			UpdateLeftTime(_1: true);
+			UpdateLeftTime(p1: true);
 		}
 	}
 }

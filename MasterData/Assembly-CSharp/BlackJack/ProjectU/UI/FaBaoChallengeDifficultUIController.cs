@@ -53,28 +53,28 @@ public class FaBaoChallengeDifficultUIController : UIControllerBase
 		m_challengeButton.OnClick.AddListener(OnChallengeBtnClick);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(int _1, List<int> _1)
+	public void UpdatePanel(int p1, List<int> p2)
 	{
-		OnSelectIdx(_1);
-		int num = _1?.Count ?? 0;
+		OnSelectIdx(p1);
+		int num = p2?.Count ?? 0;
 		m_middleCtrl.SetActiveSafely(num > 0);
-		m_middleCtrl.SetToUIStateExtra(_1 switch
+		m_middleCtrl.SetToUIStateExtra(p1 switch
 		{
 			1 => "Hard", 
 			0 => "Normal", 
 			_ => "Challenge", 
 		});
 		m_normalButton.SetActiveSafely(num > 0);
-		m_normalButton.transform.Find("LevelGroup/LevelText").GetComponent<Text>().text = ((num > 0) ? _1.get_Item(0).ToString() : string.Empty);
+		m_normalButton.transform.Find("LevelGroup/LevelText").GetComponent<Text>().text = ((num > 0) ? p2.get_Item(0).ToString() : string.Empty);
 		m_hardButton.SetActiveSafely(num > 1);
-		m_hardButton.transform.Find("LevelGroup/LevelText").GetComponent<Text>().text = ((num > 1) ? _1.get_Item(1).ToString() : string.Empty);
+		m_hardButton.transform.Find("LevelGroup/LevelText").GetComponent<Text>().text = ((num > 1) ? p2.get_Item(1).ToString() : string.Empty);
 		m_challengeButton.SetActiveSafely(num > 2);
-		m_challengeButton.transform.Find("LevelGroup/LevelText").GetComponent<Text>().text = ((num > 2) ? _1.get_Item(2).ToString() : string.Empty);
+		m_challengeButton.transform.Find("LevelGroup/LevelText").GetComponent<Text>().text = ((num > 2) ? p2.get_Item(2).ToString() : string.Empty);
 	}
 
 	private void OnNormalBtnClick()
@@ -92,16 +92,16 @@ public class FaBaoChallengeDifficultUIController : UIControllerBase
 		OnSelectIdx(2);
 	}
 
-	private void UpdateSelectState(int _1)
+	private void UpdateSelectState(int p1)
 	{
-		m_normalCtrl.SetToUIStateExtra((_1 == 0) ? "Select" : "UnSelect");
-		m_hardCtrl.SetToUIStateExtra((_1 == 1) ? "Select" : "UnSelect");
-		m_challengeCtrl.SetToUIStateExtra((_1 == 2) ? "Select" : "UnSelect");
+		m_normalCtrl.SetToUIStateExtra((p1 == 0) ? "Select" : "UnSelect");
+		m_hardCtrl.SetToUIStateExtra((p1 == 1) ? "Select" : "UnSelect");
+		m_challengeCtrl.SetToUIStateExtra((p1 == 2) ? "Select" : "UnSelect");
 	}
 
-	private void OnSelectIdx(int _1)
+	private void OnSelectIdx(int p1)
 	{
-		UpdateSelectState(_1);
-		selectIdx = _1;
+		UpdateSelectState(p1);
+		selectIdx = p1;
 	}
 }

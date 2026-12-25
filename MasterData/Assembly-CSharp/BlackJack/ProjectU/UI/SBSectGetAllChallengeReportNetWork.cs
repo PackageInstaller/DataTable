@@ -39,9 +39,9 @@ internal class SBSectGetAllChallengeReportNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

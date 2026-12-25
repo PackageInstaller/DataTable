@@ -53,19 +53,19 @@ public class CaveRaidActorController : MonoBehaviour
 
 	public bool isEmpty => m_isEmpty;
 
-	public void Init(int _1, NewCharacterManager _1)
+	public void Init(int p1, NewCharacterManager p2)
 	{
-		m_actorId = _1;
-		m_newCharacterManager = _1;
+		m_actorId = p1;
+		m_newCharacterManager = p2;
 		Empty();
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
-		m_sceneActor = SceneActorUtility.CreateNormalSceneActor(staticActor._0024MIC(), staticActor._0024RiC(), staticActor._0024NIC(), transform);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1);
+		m_sceneActor = SceneActorUtility.CreateNormalSceneActor(staticActor._0024IJC(), staticActor._0024NjC(), staticActor._0024JJC(), transform);
 		if (m_sceneActor != null)
 		{
 			m_sceneActor.gameObject.SetLayer(LayerMask.NameToLayer("Character"));
 			m_anim = m_sceneActor.GetComponentInChildren<Animator>();
 			m_isEmpty = false;
-			m_newCharacterManager.AddActor(staticActor._0024MIC(), m_sceneActor);
+			m_newCharacterManager.AddActor(staticActor._0024IJC(), m_sceneActor);
 		}
 		else
 		{
@@ -93,58 +93,58 @@ public class CaveRaidActorController : MonoBehaviour
 		m_anim = null;
 	}
 
-	public void PlayPickDown(float _1, Action _1)
+	public void PlayPickDown(float p1, Action p2)
 	{
 		m_cmdList.Add(EState.PickDown);
-		m_fadeTime = _1;
+		m_fadeTime = p1;
 		m_waitTime = 0.533f;
-		m_actionOnEnd = _1;
+		m_actionOnEnd = p2;
 		m_isPlaying = true;
 	}
 
-	public void PlayPickUp(float _1, Action _1)
+	public void PlayPickUp(float p1, Action p2)
 	{
 		m_cmdList.Add(EState.PickUp);
-		m_fadeTime = _1;
+		m_fadeTime = p1;
 		m_waitTime = 0.967f;
-		m_actionOnEnd = _1;
+		m_actionOnEnd = p2;
 		m_isPlaying = true;
 	}
 
-	public void StartMove(float _1)
+	public void StartMove(float p1)
 	{
 		if (m_anim != null)
 		{
 			m_anim.SetFloat("Direction", 1f);
 		}
 		m_cmdList.Add(EState.StartMove);
-		m_fadeTime = _1;
+		m_fadeTime = p1;
 		m_isPlaying = true;
 	}
 
-	public void StopMove(float _1)
+	public void StopMove(float p1)
 	{
 		m_cmdList.Add(EState.StopMove);
-		m_fadeTime = _1;
+		m_fadeTime = p1;
 		m_isPlaying = true;
 	}
 
-	private void PlayAnimInternal(string _1)
+	private void PlayAnimInternal(string p1)
 	{
-		if (m_anim != null && !m_anim.GetCurrentAnimatorStateInfo(0).IsName(_1))
+		if (m_anim != null && !m_anim.GetCurrentAnimatorStateInfo(0).IsName(p1))
 		{
 			if (m_fadeTime > 0f)
 			{
-				m_anim.CrossFadeInFixedTime(_1, m_fadeTime);
+				m_anim.CrossFadeInFixedTime(p1, m_fadeTime);
 			}
 			else
 			{
-				m_anim.Play(_1);
+				m_anim.Play(p1);
 			}
 		}
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (m_cmdList.Count > 0)
 		{
@@ -169,7 +169,7 @@ public class CaveRaidActorController : MonoBehaviour
 		{
 			return;
 		}
-		m_waitTime -= _1;
+		m_waitTime -= p1;
 		if (m_waitTime < 0f)
 		{
 			m_isPlaying = false;

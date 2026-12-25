@@ -37,40 +37,40 @@ public class UnrealSeaShenMoLevelItemUIController : UIControllerBase
 
 	private event Action<int> EventOnButtonClick;
 
-	public void Init(int _1, int _1, int _1, Action<int> _1)
+	public void Init(int p1, int p2, int p3, Action<int> p4)
 	{
-		m_index = _1;
-		m_activityId = _1;
-		m_unrealSeaId = _1;
+		m_index = p1;
+		m_activityId = p2;
+		m_unrealSeaId = p3;
 		m_button.onClick.RemoveListener(OnButtonClick);
 		m_button.onClick.AddListener(OnButtonClick);
 		EventOnButtonClick = null;
-		EventOnButtonClick = _1;
-		m_posStateCtrl.SetToUIStateExtra((_1 % 2 == 0) ? "Shang" : "Xia");
+		EventOnButtonClick = p4;
+		m_posStateCtrl.SetToUIStateExtra((p1 % 2 == 0) ? "Shang" : "Xia");
 		m_text.SetTextSafely(UIUtility.GetComplexChineseNumber(m_index + 1));
 		m_text2.SetTextSafely(UIUtility.GetComplexChineseNumber(m_index + 1));
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		bool flag = !GameStaticVar.gamePlayer._0024PzD(m_activityId, m_unrealSeaId, out var _);
-		bool flag2 = GameStaticVar.gamePlayer._0024OzD(m_unrealSeaId);
-		bool flag3 = _1 == m_unrealSeaId;
+		bool flag = !GameStaticVar.gamePlayer._0024Rae(m_activityId, m_unrealSeaId, out var _);
+		bool flag2 = GameStaticVar.gamePlayer._0024Qae(m_unrealSeaId);
+		bool flag3 = p1 == m_unrealSeaId;
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
+		string p3;
 		if (flag)
 		{
-			text = "Lock";
+			p3 = "Lock";
 		}
 		else if (flag3)
 		{
-			text = "Light";
+			p3 = "Light";
 		}
 		else
 		{
-			text = (flag2 ? "TongGuan" : "Common");
+			p3 = (flag2 ? "TongGuan" : "Common");
 		}
-		stateCtrl.SetToUIStateExtra(text);
+		stateCtrl.SetToUIStateExtra(p3);
 	}
 
 	private void OnButtonClick()

@@ -8,10 +8,10 @@ public class SixXuanXuEquipTalismansNetTask : NetWorkTaskBase<SixXuanXuEquipTali
 
 	private readonly List<int> m_talismanIds;
 
-	public SixXuanXuEquipTalismansNetTask(int _1, IEnumerable<int> _1)
+	public SixXuanXuEquipTalismansNetTask(int p1, IEnumerable<int> p2)
 	{
-		m_entryId = _1;
-		m_talismanIds = ((_1 == null) ? new List<int>() : new List<int>(_1));
+		m_entryId = p1;
+		m_talismanIds = ((p2 == null) ? new List<int>() : new List<int>(p2));
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -31,9 +31,9 @@ public class SixXuanXuEquipTalismansNetTask : NetWorkTaskBase<SixXuanXuEquipTali
 		return m_playerContext.SendSixXuanXuEquipTalismansReq(m_entryId, m_talismanIds);
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -119,5 +119,9 @@ public enum SkillFuncType
 	[OriginalName("SkillFuncType_NonNormalWithOtherCharacterV2")]
 	SkillFuncType_NonNormalWithOtherCharacterV2,
 	[OriginalName("SkillFuncType_NonNormalWithFirstTargetPerLine")]
-	SkillFuncType_NonNormalWithFirstTargetPerLine
+	SkillFuncType_NonNormalWithFirstTargetPerLine,
+	[OriginalName("SkillFuncType_SelectTargetAndDirWithOtherCharacter")]
+	SkillFuncType_SelectTargetAndDirWithOtherCharacter,
+	[OriginalName("SkillFuncType_DivertBufBetweenTwoSelect")]
+	SkillFuncType_DivertBufBetweenTwoSelect
 }

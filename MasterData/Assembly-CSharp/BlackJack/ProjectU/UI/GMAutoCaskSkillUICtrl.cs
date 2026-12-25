@@ -54,14 +54,14 @@ public class GMAutoCaskSkillUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_heroObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_heroObjectPool.CreatePools();
-		m_heroObjectPool.poolInfo[0].prefab.SetActiveSafely(_1: false);
+		m_heroObjectPool.poolInfo[0].prefab.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateView(List<GMAutoCaskSkillInfo> _1, int _1 = 0)
+	public void UpdateView(List<GMAutoCaskSkillInfo> p1, int p2 = 0)
 	{
-		m_data = _1;
-		m_heroScrollRect.totalCount = _1.Count;
-		m_heroScrollRect.RefillCells(_1, _1 <= 0);
+		m_data = p1;
+		m_heroScrollRect.totalCount = p1.Count;
+		m_heroScrollRect.RefillCells(p2, p2 <= 0);
 		m_pauseBtn.SetActiveSafely(!Singleton<BattleAutoCastSkillManager>.Instance.IsStop());
 		if (BattleAutoCastSkillManager.IsInAutoPlaying())
 		{
@@ -73,23 +73,23 @@ public class GMAutoCaskSkillUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		GMACSHeroItemCtrl gMACSHeroItemCtrl = GameObjectUtility.AddControllerToGameObject<GMACSHeroItemCtrl>(_1);
+		GMACSHeroItemCtrl gMACSHeroItemCtrl = GameObjectUtility.AddControllerToGameObject<GMACSHeroItemCtrl>(p2);
 		gMACSHeroItemCtrl.Init(gMACSHeroItemCtrl);
 		gMACSHeroItemCtrl.EventOnUIItemNeedFill = OnUIItemNeedFill;
 	}
 
-	private void OnUIItemNeedFill(UIControllerBase _1)
+	private void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		GMACSHeroItemCtrl gMACSHeroItemCtrl = _1 as GMACSHeroItemCtrl;
+		GMACSHeroItemCtrl gMACSHeroItemCtrl = p1 as GMACSHeroItemCtrl;
 		if (gMACSHeroItemCtrl.ItemIndex >= m_data.Count)
 		{
-			gMACSHeroItemCtrl.SetActiveSafely(_1: false);
+			gMACSHeroItemCtrl.SetActiveSafely(p2: false);
 			return;
 		}
 		gMACSHeroItemCtrl.EventOnSelectClick = EventOnItemSelectAction;
-		gMACSHeroItemCtrl.SetActiveSafely(_1: true);
+		gMACSHeroItemCtrl.SetActiveSafely(p2: true);
 		gMACSHeroItemCtrl.UpdateInfo(m_data.get_Item(gMACSHeroItemCtrl.ItemIndex));
 	}
 }

@@ -28,9 +28,9 @@ public class BattlePracticeAcceptNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendArenaBattleAcceptReq();
 	}
 
-	protected void OnBattlePracticeAcceptAck(int _1)
+	protected void OnBattlePracticeAcceptAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

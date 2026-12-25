@@ -48,26 +48,26 @@ public class SouShenDrawCardUICtrl : UIControllerBase
 		m_cardItemPool.Setup(SouShenCardItemUIController.GetCardGameObject(), m_cardGroup);
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "None", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "None", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(List<int> _1)
+	public void UpdateView(List<int> p1)
 	{
 		m_cardItemPool.Deactive();
 		m_cardCtrlList.Clear();
 		int num = 0;
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			SouShenCardItemUIController souShenCardItemUIController = m_cardItemPool.Allocate(out var _2);
-			if (_2)
+			SouShenCardItemUIController souShenCardItemUIController = m_cardItemPool.Allocate(out var p2);
+			if (p2)
 			{
 				souShenCardItemUIController.Init();
 				souShenCardItemUIController.EventOnClick = OnCardClick;
 			}
-			souShenCardItemUIController.UpdateItem(num, item, false, 1, IsCardNew(item, _1), false);
+			souShenCardItemUIController.UpdateItem(num, item, p3: false, 1, IsCardNew(item, p1), p6: false);
 			num++;
 			m_cardCtrlList.Add(souShenCardItemUIController);
 		}
@@ -75,18 +75,18 @@ public class SouShenDrawCardUICtrl : UIControllerBase
 		m_buttonState.SetToUIStateExtra("Normal");
 	}
 
-	public void PlayCardAni(Action _1)
+	public void PlayCardAni(Action p1)
 	{
 		int count = m_cardCtrlList.Count;
-		Action action = null;
+		Action p2 = null;
 		for (int i = 0; i < count; i++)
 		{
 			SouShenCardItemUIController souShenCardItemUIController = m_cardCtrlList.get_Item(i);
 			if (i == count - 1)
 			{
-				action = _1;
+				p2 = p1;
 			}
-			souShenCardItemUIController.SetTurn(_1: true, _1: true, _1: false, action);
+			souShenCardItemUIController.SetTurn(p1: true, p2: true, p3: false, p2);
 		}
 	}
 
@@ -97,27 +97,27 @@ public class SouShenDrawCardUICtrl : UIControllerBase
 
 	private void InnerUpdateView()
 	{
-		int num = GameStaticVar.gamePlayer._0024cEe() * ConfigDataSouShenConstInfo.ConstValue.RollOnceNeedYaoChen;
+		int num = GameStaticVar.gamePlayer._0024KFe() * ConfigDataSouShenConstInfo.ConstValue.RollOnceNeedYaoChen;
 		m_valueText.text = num.ToString();
 		m_continueBtnState.SetToUIStateExtra((num > 0) ? "Normal" : "Grey");
 	}
 
-	private void OnCardClick(int _1, int _1)
+	private void OnCardClick(int p1, int p2)
 	{
 		int count = m_cardCtrlList.Count;
 		int num = count >> 1;
-		bool flag = _1 > num;
+		bool p3 = p1 > num;
 		if (count % 2 == 0)
 		{
-			flag = _1 >= num;
+			p3 = p1 >= num;
 		}
-		SouShenCardDetailUITask.StartUITask(null, 0, _1, _1: false, flag);
+		SouShenCardDetailUITask.StartUITask(null, 0, p2, p4: false, p3);
 	}
 
-	private bool IsCardNew(int _1, List<int> _1)
+	private bool IsCardNew(int p1, List<int> p2)
 	{
-		int num = GameStaticVar.gamePlayer._0024kbD(_1);
-		int num2 = Enumerable.Count(_1, (int num3) => num3 == _1);
+		int num = GameStaticVar.gamePlayer._0024mcD(p1);
+		int num2 = Enumerable.Count(p2, (int num3) => num3 == p1);
 		return num == num2;
 	}
 }

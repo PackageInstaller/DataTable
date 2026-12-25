@@ -6,10 +6,10 @@ public class GDTribulationFaBaoResetNetTask : NetWorkTaskBase<GDTribulationFaBao
 
 	private int m_resetType;
 
-	public GDTribulationFaBaoResetNetTask(int _1, int _1)
+	public GDTribulationFaBaoResetNetTask(int p1, int p2)
 	{
-		m_entryId = _1;
-		m_resetType = _1;
+		m_entryId = p1;
+		m_resetType = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,9 +29,9 @@ public class GDTribulationFaBaoResetNetTask : NetWorkTaskBase<GDTribulationFaBao
 		m_playerContext.EventOnGDTribulationFaBaoResetAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

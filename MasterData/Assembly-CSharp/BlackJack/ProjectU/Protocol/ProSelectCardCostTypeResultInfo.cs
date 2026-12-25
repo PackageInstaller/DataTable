@@ -112,15 +112,15 @@ public sealed class ProSelectCardCostTypeResultInfo : IMessage<ProSelectCardCost
 	}
 
 	[DebuggerNonUserCode]
-	public ProSelectCardCostTypeResultInfo(ProSelectCardCostTypeResultInfo _1)
+	public ProSelectCardCostTypeResultInfo(ProSelectCardCostTypeResultInfo p1)
 		: this()
 	{
-		CanSelect_ = _1.CanSelect_;
-		CostType_ = _1.CostType_;
-		GiftId_ = _1.GiftId_;
-		SpecialTicketId_ = _1.SpecialTicketId_;
-		LeftFreeTimes_ = _1.LeftFreeTimes_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CanSelect_ = p1.CanSelect_;
+		CostType_ = p1.CostType_;
+		GiftId_ = p1.GiftId_;
+		SpecialTicketId_ = p1.SpecialTicketId_;
+		LeftFreeTimes_ = p1.LeftFreeTimes_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProSelectCardCostTypeResultInfo : IMessage<ProSelectCardCost
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSelectCardCostTypeResultInfo);
+		return Equals(p1 as ProSelectCardCostTypeResultInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSelectCardCostTypeResultInfo _1)
+	public bool Equals(ProSelectCardCostTypeResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CanSelect != _1.CanSelect)
+		if (CanSelect != p1.CanSelect)
 		{
 			return false;
 		}
-		if (CostType != _1.CostType)
+		if (CostType != p1.CostType)
 		{
 			return false;
 		}
-		if (GiftId != _1.GiftId)
+		if (GiftId != p1.GiftId)
 		{
 			return false;
 		}
-		if (SpecialTicketId != _1.SpecialTicketId)
+		if (SpecialTicketId != p1.SpecialTicketId)
 		{
 			return false;
 		}
-		if (LeftFreeTimes != _1.LeftFreeTimes)
+		if (LeftFreeTimes != p1.LeftFreeTimes)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProSelectCardCostTypeResultInfo : IMessage<ProSelectCardCost
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CanSelect)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteBool(CanSelect);
+			p1.WriteRawTag(8);
+			p1.WriteBool(CanSelect);
 		}
 		if (CostType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CostType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CostType);
 		}
 		if (GiftId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GiftId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GiftId);
 		}
 		if (SpecialTicketId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SpecialTicketId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SpecialTicketId);
 		}
 		if (LeftFreeTimes != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(LeftFreeTimes);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(LeftFreeTimes);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ProSelectCardCostTypeResultInfo : IMessage<ProSelectCardCost
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSelectCardCostTypeResultInfo _1)
+	public void MergeFrom(ProSelectCardCostTypeResultInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CanSelect)
+			if (p1.CanSelect)
 			{
-				CanSelect = _1.CanSelect;
+				CanSelect = p1.CanSelect;
 			}
-			if (_1.CostType != 0)
+			if (p1.CostType != 0)
 			{
-				CostType = _1.CostType;
+				CostType = p1.CostType;
 			}
-			if (_1.GiftId != 0)
+			if (p1.GiftId != 0)
 			{
-				GiftId = _1.GiftId;
+				GiftId = p1.GiftId;
 			}
-			if (_1.SpecialTicketId != 0)
+			if (p1.SpecialTicketId != 0)
 			{
-				SpecialTicketId = _1.SpecialTicketId;
+				SpecialTicketId = p1.SpecialTicketId;
 			}
-			if (_1.LeftFreeTimes != 0)
+			if (p1.LeftFreeTimes != 0)
 			{
-				LeftFreeTimes = _1.LeftFreeTimes;
+				LeftFreeTimes = p1.LeftFreeTimes;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CanSelect = _1.ReadBool();
+				CanSelect = p1.ReadBool();
 				break;
 			case 16u:
-				CostType = _1.ReadInt32();
+				CostType = p1.ReadInt32();
 				break;
 			case 24u:
-				GiftId = _1.ReadInt32();
+				GiftId = p1.ReadInt32();
 				break;
 			case 32u:
-				SpecialTicketId = _1.ReadInt32();
+				SpecialTicketId = p1.ReadInt32();
 				break;
 			case 40u:
-				LeftFreeTimes = _1.ReadInt32();
+				LeftFreeTimes = p1.ReadInt32();
 				break;
 			}
 		}

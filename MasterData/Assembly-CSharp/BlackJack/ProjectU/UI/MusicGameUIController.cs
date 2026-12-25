@@ -228,18 +228,18 @@ public class MusicGameUIController : UIControllerBase
 
 	public List<CommonUIStateControllerPoolObj> SerialStatePool { get; private set; }
 
-	public UIProcess CreateSwitchPanelProcess(eMusicGamePanelType _1, eMusicGamePanelType _1)
+	public UIProcess CreateSwitchPanelProcess(eMusicGamePanelType p1, eMusicGamePanelType p2)
 	{
-		string text = ((_1 == eMusicGamePanelType.SelectionPanel) ? "ShowDetail1" : "ShowDetail2");
-		if (_1 == eMusicGamePanelType.GamePanel && _1 == eMusicGamePanelType.SelectionPanel)
+		string p3 = ((p1 == eMusicGamePanelType.SelectionPanel) ? "ShowDetail1" : "ShowDetail2");
+		if (p2 == eMusicGamePanelType.GamePanel && p1 == eMusicGamePanelType.SelectionPanel)
 		{
-			text = "HideDetail";
+			p3 = "HideDetail";
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, text, false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p3, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void SetTitleText(string _1)
+	public void SetTitleText(string p1)
 	{
 		GameObject[] array = new GameObject[4] { m_txtTitle1, m_txtTitle2, m_txtTitle3, m_txtTitle4 };
 		for (int i = 0; i < array.Length; i++)
@@ -253,9 +253,9 @@ public class MusicGameUIController : UIControllerBase
 			Text component2 = obj.GetComponent<Text>();
 			if (component2 != null)
 			{
-				if (_1 != null && _1.Length > i)
+				if (p1 != null && p1.Length > i)
 				{
-					component2.text = _1.get_Chars(i).ToString();
+					component2.text = p1.get_Chars(i).ToString();
 				}
 				else
 				{
@@ -265,29 +265,29 @@ public class MusicGameUIController : UIControllerBase
 		}
 	}
 
-	public void PlayReadyProcess(Action _1)
+	public void PlayReadyProcess(Action p1)
 	{
 		StopReadyProcess();
 		if (m_doPlayReadyProcess == null)
 		{
-			m_doPlayReadyProcess = DoPlayReadyProcess(_1);
+			m_doPlayReadyProcess = DoPlayReadyProcess(p1);
 			StartCoroutine(m_doPlayReadyProcess);
 		}
 	}
 
-	private IEnumerator DoPlayReadyProcess(Action _1)
+	private IEnumerator DoPlayReadyProcess(Action p1)
 	{
 		yield return new WaitForSeconds(0.5f);
 		bool isEnd = false;
-		m_readyCountDown.gameObject.SetActiveSafely(_1: true);
-		UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_readyCountDown, "Round", false, true)).Start(delegate
+		m_readyCountDown.gameObject.SetActiveSafely(p2: true);
+		UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_readyCountDown, "Round", p3: false, p4: true)).Start((UIProcess uIProcess, bool flag) =>
 		{
 			isEnd = true;
 		});
 		yield return new WaitUntil(() => isEnd);
-		m_readyCountDown.gameObject.SetActiveSafely(_1: false);
+		m_readyCountDown.gameObject.SetActiveSafely(p2: false);
 		yield return null;
-		_1?.Invoke();
+		p1?.Invoke();
 	}
 
 	public void StopReadyProcess()
@@ -297,91 +297,91 @@ public class MusicGameUIController : UIControllerBase
 			StopCoroutine(m_doPlayReadyProcess);
 			m_doPlayReadyProcess = null;
 		}
-		m_readyCountDown.gameObject.SetActiveSafely(_1: false);
+		m_readyCountDown.gameObject.SetActiveSafely(p2: false);
 	}
 
-	public void SwitchDifficultyButtonStyle(MusicalDifficultyType _1)
+	public void SwitchDifficultyButtonStyle(MusicalDifficultyType p1)
 	{
-		bool flag = _1 == MusicalDifficultyType.MusicalDifficultyType_Easy;
+		bool flag = p1 == MusicalDifficultyType.MusicalDifficultyType_Easy;
 		m_easyButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(flag ? "Normal" : "Grey");
 		m_hardButton.GetComponent<CommonUIStateController>().SetToUIStateExtra((!flag) ? "Normal" : "Grey");
 	}
 
-	public void SwitchTopStyle(bool _1)
+	public void SwitchTopStyle(bool p1)
 	{
-		m_topStateGroup.SetToUIStateExtra(_1 ? "Normal" : "None");
+		m_topStateGroup.SetToUIStateExtra(p1 ? "Normal" : "None");
 	}
 
-	public void SetEasyBestScore(int _1, MusicalEvaluateType _1)
+	public void SetEasyBestScore(int p1, MusicalEvaluateType p2)
 	{
-		m_topEasyBestScore.text = _1.ToString();
-		m_topEasyBestScore.gameObject.SetActiveSafely(_1 > 0);
-		m_topEasyBestScoreEmpty.gameObject.SetActiveSafely(_1 <= 0);
-		m_topEasyBestEvaluateIcon.gameObject.SetActiveSafely(_1 > 0);
-		if (_1 > 0)
+		m_topEasyBestScore.text = p1.ToString();
+		m_topEasyBestScore.gameObject.SetActiveSafely(p1 > 0);
+		m_topEasyBestScoreEmpty.gameObject.SetActiveSafely(p1 <= 0);
+		m_topEasyBestEvaluateIcon.gameObject.SetActiveSafely(p1 > 0);
+		if (p1 > 0)
 		{
-			MusicGameUIUtils.SetSongEvaluateIcon(m_topEasyBestEvaluateIcon, _1);
+			MusicGameUIUtils.SetSongEvaluateIcon(m_topEasyBestEvaluateIcon, p2);
 		}
 	}
 
-	public void SetHardBestScore(int _1, MusicalEvaluateType _1)
+	public void SetHardBestScore(int p1, MusicalEvaluateType p2)
 	{
-		m_topHardBestScore.text = _1.ToString();
-		m_topHardBestScore.gameObject.SetActiveSafely(_1 > 0);
-		m_topHardBestScoreEmpty.gameObject.SetActiveSafely(_1 <= 0);
-		m_topHardBestEvaluateIcon.gameObject.SetActiveSafely(_1 > 0);
-		if (_1 > 0)
+		m_topHardBestScore.text = p1.ToString();
+		m_topHardBestScore.gameObject.SetActiveSafely(p1 > 0);
+		m_topHardBestScoreEmpty.gameObject.SetActiveSafely(p1 <= 0);
+		m_topHardBestEvaluateIcon.gameObject.SetActiveSafely(p1 > 0);
+		if (p1 > 0)
 		{
-			MusicGameUIUtils.SetSongEvaluateIcon(m_topHardBestEvaluateIcon, _1);
+			MusicGameUIUtils.SetSongEvaluateIcon(m_topHardBestEvaluateIcon, p2);
 		}
 	}
 
-	public void SetScoreText(int _1, int _1)
+	public void SetScoreText(int p1, int p2)
 	{
-		SetScoreText(_1);
+		SetScoreText(p1);
 	}
 
-	public void SetScoreText(int _1)
+	public void SetScoreText(int p1)
 	{
-		m_txtScore.text = _1.ToString();
+		m_txtScore.text = p1.ToString();
 	}
 
-	public void SetEvaluateText(MusicalEvaluateType _1, MusicalNoteType _1, int _1, int _1)
+	public void SetEvaluateText(MusicalEvaluateType p1, MusicalNoteType p2, int p3, int p4)
 	{
-		SetEvaluateText(_1, _1);
+		SetEvaluateText(p1, p3);
 	}
 
-	public void SetEvaluateText(MusicalEvaluateType _1, int _1)
+	public void SetEvaluateText(MusicalEvaluateType p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case MusicalEvaluateType.MusicalEvaluateType_Excellent:
-			m_txtExcellent.text = _1.ToString();
+			m_txtExcellent.text = p2.ToString();
 			break;
 		case MusicalEvaluateType.MusicalEvaluateType_Perfect:
-			m_txtPerfect.text = _1.ToString();
+			m_txtPerfect.text = p2.ToString();
 			break;
 		case MusicalEvaluateType.MusicalEvaluateType_Good:
-			m_txtGood.text = _1.ToString();
+			m_txtGood.text = p2.ToString();
 			break;
 		case MusicalEvaluateType.MusicalEvaluateType_Miss:
-			m_txtMiss.text = _1.ToString();
+			m_txtMiss.text = p2.ToString();
 			break;
 		}
 	}
 
-	public void TryShowComboTips(int _1, int _1)
+	public void TryShowComboTips(int p1, int p2)
 	{
 		int conditionForShowComboText = m_conditionForShowComboText;
-		if (_1 >= conditionForShowComboText)
+		if (p1 >= conditionForShowComboText)
 		{
-			m_txtCombo.text = _1.ToString();
-			m_combStateGroup.gameObject.SetActiveSafely(_1: true);
-			m_combStateGroup.SetToUIStateExtra((_1 > conditionForShowComboText) ? "Contain" : "Serial");
+			m_txtCombo.text = p1.ToString();
+			m_combStateGroup.gameObject.SetActiveSafely(p2: true);
+			m_combStateGroup.SetToUIStateExtra((p1 > conditionForShowComboText) ? "Contain" : "Serial");
 		}
-		else if (_1 >= conditionForShowComboText && _1 == 0)
+		else if (p2 >= conditionForShowComboText && p1 == 0)
 		{
-			UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_combStateGroup, "Disappear", false, true)).Start(delegate
+			UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_combStateGroup, "Disappear", p3: false, p4: true)).Start((UIProcess uIProcess, bool flag) =>
 			{
 				HideComboTips();
 			});
@@ -390,129 +390,129 @@ public class MusicGameUIController : UIControllerBase
 
 	public void HideComboTips()
 	{
-		m_combStateGroup.gameObject.SetActiveSafely(_1: false);
+		m_combStateGroup.gameObject.SetActiveSafely(p2: false);
 		m_txtCombo.text = string.Empty;
 	}
 
-	public void ShowHitClickCountTips(int _1)
+	public void ShowHitClickCountTips(int p1)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
 			CommonUIStateControllerPoolObj commonUIStateControllerPoolObj = HitClickCountTipsPool.Pop();
-			commonUIStateControllerPoolObj.StateCtrl.gameObject.SetActiveSafely(_1: true);
-			commonUIStateControllerPoolObj.StateCtrl.transform.Find("Text2").GetComponent<Text>().text = $"{_1}！";
+			commonUIStateControllerPoolObj.StateCtrl.gameObject.SetActiveSafely(p2: true);
+			commonUIStateControllerPoolObj.StateCtrl.transform.Find("Text2").GetComponent<Text>().text = $"{p1}！";
 			commonUIStateControllerPoolObj.PlayState("Ani");
 		}
 	}
 
-	public void HideHitClickCountTips(CommonUIStateController _1)
+	public void HideHitClickCountTips(CommonUIStateController p1)
 	{
-		_1.gameObject.SetActiveSafely(_1: false);
-		_1.transform.Find("Text2").GetComponent<Text>().text = "0";
+		p1.gameObject.SetActiveSafely(p2: false);
+		p1.transform.Find("Text2").GetComponent<Text>().text = "0";
 	}
 
-	public void ShowEvaluateTips(MusicalEvaluateType _1)
+	public void ShowEvaluateTips(MusicalEvaluateType p1)
 	{
 		CommonUIStateControllerPoolObj commonUIStateControllerPoolObj = EvaluateTipsPool.Pop();
 		CommonUIStateController stateCtrl = commonUIStateControllerPoolObj.StateCtrl;
 		stateCtrl.transform.SetAsLastSibling();
-		stateCtrl.gameObject.SetActiveSafely(_1: true);
+		stateCtrl.gameObject.SetActiveSafely(p2: true);
 		List<ParticleSystem> list = new List<ParticleSystem>();
 		Transform transform = null;
-		string text = string.Empty;
-		switch (_1)
+		string p2 = string.Empty;
+		switch (p1)
 		{
 		case MusicalEvaluateType.MusicalEvaluateType_Excellent:
-			text = "SSR";
+			p2 = "SSR";
 			transform = stateCtrl.transform.Find("Fx/SSR");
 			break;
 		case MusicalEvaluateType.MusicalEvaluateType_Perfect:
-			text = "SR";
+			p2 = "SR";
 			transform = stateCtrl.transform.Find("Fx/SR");
 			break;
 		case MusicalEvaluateType.MusicalEvaluateType_Good:
-			text = "R";
+			p2 = "R";
 			transform = stateCtrl.transform.Find("Fx/R");
 			break;
 		case MusicalEvaluateType.MusicalEvaluateType_Miss:
-			text = "Miss";
+			p2 = "Miss";
 			transform = stateCtrl.transform.Find("Fx/MissFx");
 			break;
 		}
 		transform.GetComponentsInChildren(includeInactive: true, list);
-		transform.gameObject.SetActiveSafely(_1: true);
+		transform.gameObject.SetActiveSafely(p2: true);
 		foreach (ParticleSystem item in list)
 		{
-			item.SetParticlePlayOnAwake(_1: true);
+			item.SetParticlePlayOnAwake(p2: true);
 		}
-		commonUIStateControllerPoolObj.PlayState(text);
+		commonUIStateControllerPoolObj.PlayState(p2);
 	}
 
-	public void HideEvaluateTips(CommonUIStateController _1)
+	public void HideEvaluateTips(CommonUIStateController p1)
 	{
-		_1.gameObject.SetActiveSafely(_1: false);
-		_1.transform.Find("SSR").gameObject.SetActiveSafely(_1: false);
-		_1.transform.Find("SR").gameObject.SetActiveSafely(_1: false);
-		_1.transform.Find("R").gameObject.SetActiveSafely(_1: false);
-		_1.transform.Find("Miss").gameObject.SetActiveSafely(_1: false);
-		_1.transform.Find("Fx/R").gameObject.SetActiveSafely(_1: false);
-		_1.transform.Find("Fx/SR").gameObject.SetActiveSafely(_1: false);
-		_1.transform.Find("Fx/SSR").gameObject.SetActiveSafely(_1: false);
-		_1.transform.Find("Fx/MissFx").gameObject.SetActiveSafely(_1: false);
+		p1.gameObject.SetActiveSafely(p2: false);
+		p1.transform.Find("SSR").gameObject.SetActiveSafely(p2: false);
+		p1.transform.Find("SR").gameObject.SetActiveSafely(p2: false);
+		p1.transform.Find("R").gameObject.SetActiveSafely(p2: false);
+		p1.transform.Find("Miss").gameObject.SetActiveSafely(p2: false);
+		p1.transform.Find("Fx/R").gameObject.SetActiveSafely(p2: false);
+		p1.transform.Find("Fx/SR").gameObject.SetActiveSafely(p2: false);
+		p1.transform.Find("Fx/SSR").gameObject.SetActiveSafely(p2: false);
+		p1.transform.Find("Fx/MissFx").gameObject.SetActiveSafely(p2: false);
 		List<ParticleSystem> list = new List<ParticleSystem>();
-		_1.transform.GetComponentsInChildren(includeInactive: true, list);
+		p1.transform.GetComponentsInChildren(includeInactive: true, list);
 		foreach (ParticleSystem item in list)
 		{
-			item.SetParticlePlayOnAwake(_1: false);
+			item.SetParticlePlayOnAwake(p2: false);
 		}
 	}
 
-	public void InitHitMusicalNoteView(RectTransform _1)
+	public void InitHitMusicalNoteView(RectTransform p1)
 	{
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			Transform transform = _1.Find("ImgBurst");
+			Transform transform = p1.Find("ImgBurst");
 			transform.GetComponent<CanvasGroup>().alpha = 1f;
-			transform.gameObject.SetActiveSafely(_1: true);
-			Transform transform2 = _1.Find("Lize");
+			transform.gameObject.SetActiveSafely(p2: true);
+			Transform transform2 = p1.Find("Lize");
 			ParticleSystem[] componentsInChildren = transform2.GetComponentsInChildren<ParticleSystem>(includeInactive: true);
 			for (int i = 0; i < componentsInChildren.Length; i++)
 			{
-				componentsInChildren[i].SetParticlePlayOnAwake(_1: false);
+				componentsInChildren[i].SetParticlePlayOnAwake(p2: false);
 			}
 			transform2.gameObject.SetActive(value: false);
-			SetHitMusicalNoteScale(_1, 1f);
+			SetHitMusicalNoteScale(p1, 1f);
 		}
 	}
 
-	public void SetHitMusicalNoteScale(RectTransform _1, float _1)
+	public void SetHitMusicalNoteScale(RectTransform p1, float p2)
 	{
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			Transform transform = _1.Find("ImgBurst");
+			Transform transform = p1.Find("ImgBurst");
 			if ((bool)transform)
 			{
-				transform.localScale = Vector3.one * Mathf.Min(_1, m_hitMaxScale);
+				transform.localScale = Vector3.one * Mathf.Min(p2, m_hitMaxScale);
 			}
 		}
 	}
 
-	public void IncreaseHitMusicalNoteScale(RectTransform _1, int _1)
+	public void IncreaseHitMusicalNoteScale(RectTransform p1, int p2)
 	{
-		if (_1 <= 0)
+		if (p2 <= 0)
 		{
 			return;
 		}
 		int hitMaxScaleReachCount = m_hitMaxScaleReachCount;
-		if (_1 <= hitMaxScaleReachCount && (bool)_1)
+		if (p2 <= hitMaxScaleReachCount && (bool)p1)
 		{
-			Transform transform = _1.Find("ImgBurst");
+			Transform transform = p1.Find("ImgBurst");
 			if ((bool)transform)
 			{
 				TweenScale orAddComponent = transform.gameObject.GetOrAddComponent<TweenScale>();
 				float num = 1f;
 				float num2 = 1f * (m_hitMaxScale - num) / (float)hitMaxScaleReachCount;
-				float num3 = num2 * (float)_1 + num;
+				float num3 = num2 * (float)p2 + num;
 				orAddComponent.enabled = true;
 				orAddComponent.fromOffset = false;
 				orAddComponent.toOffset = false;
@@ -526,57 +526,57 @@ public class MusicGameUIController : UIControllerBase
 		}
 	}
 
-	public void PlayHitMusicalNoteBurstAnim(RectTransform _1)
+	public void PlayHitMusicalNoteBurstAnim(RectTransform p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			return;
 		}
-		CommonUIStateController component = _1.GetComponent<CommonUIStateController>();
+		CommonUIStateController component = p1.GetComponent<CommonUIStateController>();
 		if (!component)
 		{
-			_1.gameObject.SetActive(value: false);
+			p1.gameObject.SetActive(value: false);
 			return;
 		}
-		string text = "BurstAni";
-		Transform transform = _1.Find("Lize");
+		string p2 = "BurstAni";
+		Transform transform = p1.Find("Lize");
 		ParticleSystem[] componentsInChildren = transform.GetComponentsInChildren<ParticleSystem>(includeInactive: true);
 		for (int i = 0; i < componentsInChildren.Length; i++)
 		{
-			componentsInChildren[i].SetParticlePlayOnAwake(_1: true);
+			componentsInChildren[i].SetParticlePlayOnAwake(p2: true);
 		}
 		transform.gameObject.SetActive(value: true);
-		UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(component, text, false, true)).Start(delegate
+		UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(component, p2, p3: false, p4: true)).Start((UIProcess uIProcess, bool flag) =>
 		{
-			StartCoroutine(WaitForBurstToHide(_1, 1f));
+			StartCoroutine(WaitForBurstToHide(p1, 1f));
 		});
 	}
 
-	private IEnumerator WaitForBurstToHide(RectTransform _1, float _1)
+	private IEnumerator WaitForBurstToHide(RectTransform p1, float p2)
 	{
-		yield return new WaitForSeconds(_1);
-		_1.gameObject.SetActive(value: false);
+		yield return new WaitForSeconds(p2);
+		p1.gameObject.SetActive(value: false);
 	}
 
-	private void ResetSerialEffect(CommonUIStateController _1)
+	private void ResetSerialEffect(CommonUIStateController p1)
 	{
-		_1.gameObject.SetActiveSafely(_1: false);
-		_1.transform.Find("LizeRed").gameObject.SetActiveSafely(_1: false);
-		_1.transform.Find("LizeBlue").gameObject.SetActiveSafely(_1: false);
-		_1.transform.Find("Lize").gameObject.SetActiveSafely(_1: false);
+		p1.gameObject.SetActiveSafely(p2: false);
+		p1.transform.Find("LizeRed").gameObject.SetActiveSafely(p2: false);
+		p1.transform.Find("LizeBlue").gameObject.SetActiveSafely(p2: false);
+		p1.transform.Find("Lize").gameObject.SetActiveSafely(p2: false);
 	}
 
 	public void ResetAllSerialEffects()
 	{
-		SerialStatePool.ForEach((CommonUIStateControllerPoolObj commonUIStateControllerPoolObj) =>
+		SerialStatePool.ForEach((CommonUIStateControllerPoolObj p1) =>
 		{
-			commonUIStateControllerPoolObj.Reset();
+			p1.Reset();
 		});
 	}
 
 	private CommonUIStateControllerPoolObj GetFreeSerialEffect()
 	{
-		CommonUIStateControllerPoolObj commonUIStateControllerPoolObj = SerialStatePool.Find((CommonUIStateControllerPoolObj commonUIStateControllerPoolObj2) => commonUIStateControllerPoolObj2.IsFree);
+		CommonUIStateControllerPoolObj commonUIStateControllerPoolObj = SerialStatePool.Find((CommonUIStateControllerPoolObj p1) => p1.IsFree);
 		if (commonUIStateControllerPoolObj == null)
 		{
 			CommonUIStateController commonUIStateController = UnityEngine.Object.Instantiate(m_serialStateGroup, m_serialStateGroup.transform.parent);
@@ -587,17 +587,17 @@ public class MusicGameUIController : UIControllerBase
 		return commonUIStateControllerPoolObj;
 	}
 
-	public CommonUIStateControllerPoolObj ShowSerialEffect(MusicalNoteType _1)
+	public CommonUIStateControllerPoolObj ShowSerialEffect(MusicalNoteType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case MusicalNoteType.MusicalNoteType_LeftLong:
 		{
 			CommonUIStateControllerPoolObj freeSerialEffect3 = GetFreeSerialEffect();
 			freeSerialEffect3.StateCtrl.gameObject.SetActive(value: true);
-			freeSerialEffect3.StateCtrl.transform.Find("LizeRed").gameObject.SetActiveSafely(_1: false);
-			freeSerialEffect3.StateCtrl.transform.Find("LizeBlue").gameObject.SetActiveSafely(_1: true);
-			freeSerialEffect3.StateCtrl.transform.Find("Lize").gameObject.SetActiveSafely(_1: false);
+			freeSerialEffect3.StateCtrl.transform.Find("LizeRed").gameObject.SetActiveSafely(p2: false);
+			freeSerialEffect3.StateCtrl.transform.Find("LizeBlue").gameObject.SetActiveSafely(p2: true);
+			freeSerialEffect3.StateCtrl.transform.Find("Lize").gameObject.SetActiveSafely(p2: false);
 			freeSerialEffect3.PlayStateRaw("Blue");
 			return freeSerialEffect3;
 		}
@@ -605,9 +605,9 @@ public class MusicGameUIController : UIControllerBase
 		{
 			CommonUIStateControllerPoolObj freeSerialEffect2 = GetFreeSerialEffect();
 			freeSerialEffect2.StateCtrl.gameObject.SetActive(value: true);
-			freeSerialEffect2.StateCtrl.transform.Find("LizeRed").gameObject.SetActiveSafely(_1: true);
-			freeSerialEffect2.StateCtrl.transform.Find("LizeBlue").gameObject.SetActiveSafely(_1: false);
-			freeSerialEffect2.StateCtrl.transform.Find("Lize").gameObject.SetActiveSafely(_1: false);
+			freeSerialEffect2.StateCtrl.transform.Find("LizeRed").gameObject.SetActiveSafely(p2: true);
+			freeSerialEffect2.StateCtrl.transform.Find("LizeBlue").gameObject.SetActiveSafely(p2: false);
+			freeSerialEffect2.StateCtrl.transform.Find("Lize").gameObject.SetActiveSafely(p2: false);
 			freeSerialEffect2.PlayStateRaw("Red");
 			return freeSerialEffect2;
 		}
@@ -616,9 +616,9 @@ public class MusicGameUIController : UIControllerBase
 		{
 			CommonUIStateControllerPoolObj freeSerialEffect = GetFreeSerialEffect();
 			freeSerialEffect.StateCtrl.gameObject.SetActive(value: true);
-			freeSerialEffect.StateCtrl.transform.Find("LizeRed").gameObject.SetActiveSafely(_1: false);
-			freeSerialEffect.StateCtrl.transform.Find("LizeBlue").gameObject.SetActiveSafely(_1: false);
-			freeSerialEffect.StateCtrl.transform.Find("Lize").gameObject.SetActiveSafely(_1: true);
+			freeSerialEffect.StateCtrl.transform.Find("LizeRed").gameObject.SetActiveSafely(p2: false);
+			freeSerialEffect.StateCtrl.transform.Find("LizeBlue").gameObject.SetActiveSafely(p2: false);
+			freeSerialEffect.StateCtrl.transform.Find("Lize").gameObject.SetActiveSafely(p2: true);
 			freeSerialEffect.PlayStateRaw("Black");
 			StartCoroutine(AutoReleaseSerialEffect(freeSerialEffect));
 			return freeSerialEffect;
@@ -628,10 +628,10 @@ public class MusicGameUIController : UIControllerBase
 		}
 	}
 
-	private IEnumerator AutoReleaseSerialEffect(CommonUIStateControllerPoolObj _1)
+	private IEnumerator AutoReleaseSerialEffect(CommonUIStateControllerPoolObj p1)
 	{
 		yield return new WaitForSeconds(0.45f);
-		_1.Reset();
+		p1.Reset();
 	}
 
 	public void FitSpawnPoint()
@@ -647,21 +647,21 @@ public class MusicGameUIController : UIControllerBase
 		m_rightSpawnPoint.anchoredPosition = new Vector2(0f - m_leftSpawnPoint.anchoredPosition.x, m_leftSpawnPoint.anchoredPosition.y);
 	}
 
-	public void LoopPlayMusicGameMusic(ConfigDataMusicalSongInfo _1)
+	public void LoopPlayMusicGameMusic(ConfigDataMusicalSongInfo p1)
 	{
 		StopLoopPlayMusicGameMusic();
-		m_doLoopPlayMusicGameMusic = DoLoopPlayMusicGameMusic(_1);
+		m_doLoopPlayMusicGameMusic = DoLoopPlayMusicGameMusic(p1);
 		StartCoroutine(m_doLoopPlayMusicGameMusic);
 	}
 
-	private IEnumerator DoLoopPlayMusicGameMusic(ConfigDataMusicalSongInfo _1)
+	private IEnumerator DoLoopPlayMusicGameMusic(ConfigDataMusicalSongInfo p1)
 	{
-		string musicRes = _1.MusicRes;
-		float duration = _1.GetSongDuration();
+		string musicRes = p1.MusicRes;
+		float duration = p1.GetSongDuration();
 		if (string.IsNullOrEmpty(musicRes) || duration <= 0f)
 		{
 			AudioPlayUtility.StopMusicGameMusic();
-			BaseMusicGameUITask.Log($"无法播放曲目：{musicRes}，时长：{duration}s", _1: true);
+			BaseMusicGameUITask.Log($"无法播放曲目：{musicRes}，时长：{duration}s", p2: true);
 			yield break;
 		}
 		float wait = duration + 0.5f;
@@ -740,7 +740,7 @@ public class MusicGameUIController : UIControllerBase
 		FitSpawnPoint();
 		CardPool = new GameObjectPool<SpringMusicCardController>();
 		CardPool.Setup(m_prefabCard, m_enhanceScrollView.gameObject);
-		m_prefabCard.SetActiveSafely(_1: false);
+		m_prefabCard.SetActiveSafely(p2: false);
 		MusicalNotePools = new Dictionary<MusicalNoteType, GameObjectPool<MusicalNoteView>>(7);
 		MusicalNotePools.set_Item(MusicalNoteType.MusicalNoteType_Left, new GameObjectPool<MusicalNoteView>());
 		MusicalNotePools.get_Item(MusicalNoteType.MusicalNoteType_Left).Setup(m_prefabBlue, m_pathway.gameObject);

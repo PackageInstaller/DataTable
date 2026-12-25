@@ -26,27 +26,27 @@ public class DialogOptionItemUIController : UIControllerBase
 		SetButtonClickListener("m_button", OnButtonClickCallBack);
 	}
 
-	public virtual void UpdateInfo(ConfigDataDialogChooseItem _1, int _1, Action<int, int> _1)
+	public virtual void UpdateInfo(ConfigDataDialogChooseItem p1, int p2, Action<int, int> p3)
 	{
-		m_configData = _1;
-		EventOnButtonClick = _1;
-		m_index = _1;
+		m_configData = p1;
+		EventOnButtonClick = p3;
+		m_index = p2;
 		if (m_configData == null)
 		{
 			Debug.LogError("ConfigDataDialogChooseItem == null");
 		}
 		else
 		{
-			m_text.text = _1.Words;
+			m_text.text = p1.Words;
 		}
 	}
 
-	public void ShowOrHideItem(bool _1)
+	public void ShowOrHideItem(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
-	private void OnButtonClickCallBack(UIControllerBase _1)
+	private void OnButtonClickCallBack(UIControllerBase p1)
 	{
 		int arg = 0;
 		if (m_configData != null)

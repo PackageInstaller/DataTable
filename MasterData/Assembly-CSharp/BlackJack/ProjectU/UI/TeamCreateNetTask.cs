@@ -18,11 +18,11 @@ public class TeamCreateNetTask : ProjectUNetWorkTansactionTask
 
 	public ISectionTeam sectionTeam => m_sectionTeam;
 
-	public TeamCreateNetTask(GameFunctionType _1, int _1, TeamSetting _1)
+	public TeamCreateNetTask(GameFunctionType p1, int p2, TeamSetting p3)
 	{
-		m_functionType = _1;
-		m_sectionId = _1;
-		m_setting = _1;
+		m_functionType = p1;
+		m_sectionId = p2;
+		m_setting = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -53,10 +53,10 @@ public class TeamCreateNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnTeamCreateAck(int _1, ISectionTeam _1)
+	private void OnTeamCreateAck(int p1, ISectionTeam p2)
 	{
-		m_result = _1;
-		m_sectionTeam = _1;
+		m_result = p1;
+		m_sectionTeam = p2;
 		OnTransactionComplete();
 	}
 }

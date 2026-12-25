@@ -77,27 +77,27 @@ public sealed class ConfigDataSoulExtraCapacityInfo : IMessage<ConfigDataSoulExt
 		}
 	}
 
-	public static void AddExtraCapacityInfo(ConfigDataSoulExtraCapacityInfo _1)
+	public static void AddExtraCapacityInfo(ConfigDataSoulExtraCapacityInfo p1)
 	{
-		if (_1.ID > 0)
+		if (p1.ID > 0)
 		{
 			if (m_sortedExtraCapacityInfos == null)
 			{
 				m_sortedExtraCapacityInfos = new List<ConfigDataSoulExtraCapacityInfo>();
 			}
-			m_sortedExtraCapacityInfos.Add(_1);
+			m_sortedExtraCapacityInfos.Add(p1);
 			m_sortedExtraCapacityInfos.Sort((ConfigDataSoulExtraCapacityInfo configDataSoulExtraCapacityInfo, ConfigDataSoulExtraCapacityInfo configDataSoulExtraCapacityInfo2) => configDataSoulExtraCapacityInfo.ID - configDataSoulExtraCapacityInfo2.ID);
 		}
 	}
 
-	public static int GetExtraCapacity(int _1)
+	public static int GetExtraCapacity(int p1)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataSoulExtraCapacityInfo();
 		if (m_sortedExtraCapacityInfos == null)
 		{
 			return 0;
 		}
-		return m_sortedExtraCapacityInfos.FindLast((ConfigDataSoulExtraCapacityInfo configDataSoulExtraCapacityInfo) => configDataSoulExtraCapacityInfo.ID <= _1)?.ExtraCapacity ?? 0;
+		return m_sortedExtraCapacityInfos.FindLast((ConfigDataSoulExtraCapacityInfo configDataSoulExtraCapacityInfo) => configDataSoulExtraCapacityInfo.ID <= p1)?.ExtraCapacity ?? 0;
 	}
 
 	[DebuggerNonUserCode]
@@ -106,13 +106,13 @@ public sealed class ConfigDataSoulExtraCapacityInfo : IMessage<ConfigDataSoulExt
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSoulExtraCapacityInfo(ConfigDataSoulExtraCapacityInfo _1)
+	public ConfigDataSoulExtraCapacityInfo(ConfigDataSoulExtraCapacityInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ExtraCapacity_ = _1.ExtraCapacity_;
-		SoulCapacityWarningLine_ = _1.SoulCapacityWarningLine_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ExtraCapacity_ = p1.ExtraCapacity_;
+		SoulCapacityWarningLine_ = p1.SoulCapacityWarningLine_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -122,35 +122,35 @@ public sealed class ConfigDataSoulExtraCapacityInfo : IMessage<ConfigDataSoulExt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSoulExtraCapacityInfo);
+		return Equals(p1 as ConfigDataSoulExtraCapacityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSoulExtraCapacityInfo _1)
+	public bool Equals(ConfigDataSoulExtraCapacityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ExtraCapacity != _1.ExtraCapacity)
+		if (ExtraCapacity != p1.ExtraCapacity)
 		{
 			return false;
 		}
-		if (SoulCapacityWarningLine != _1.SoulCapacityWarningLine)
+		if (SoulCapacityWarningLine != p1.SoulCapacityWarningLine)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -183,26 +183,26 @@ public sealed class ConfigDataSoulExtraCapacityInfo : IMessage<ConfigDataSoulExt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ExtraCapacity != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ExtraCapacity);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ExtraCapacity);
 		}
 		if (SoulCapacityWarningLine != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SoulCapacityWarningLine);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SoulCapacityWarningLine);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -230,45 +230,45 @@ public sealed class ConfigDataSoulExtraCapacityInfo : IMessage<ConfigDataSoulExt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSoulExtraCapacityInfo _1)
+	public void MergeFrom(ConfigDataSoulExtraCapacityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ExtraCapacity != 0)
+			if (p1.ExtraCapacity != 0)
 			{
-				ExtraCapacity = _1.ExtraCapacity;
+				ExtraCapacity = p1.ExtraCapacity;
 			}
-			if (_1.SoulCapacityWarningLine != 0)
+			if (p1.SoulCapacityWarningLine != 0)
 			{
-				SoulCapacityWarningLine = _1.SoulCapacityWarningLine;
+				SoulCapacityWarningLine = p1.SoulCapacityWarningLine;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ExtraCapacity = _1.ReadInt32();
+				ExtraCapacity = p1.ReadInt32();
 				break;
 			case 32u:
-				SoulCapacityWarningLine = _1.ReadInt32();
+				SoulCapacityWarningLine = p1.ReadInt32();
 				break;
 			}
 		}

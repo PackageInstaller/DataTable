@@ -25,89 +25,89 @@ public class DramaSkillPullScreen : DramaBase
 
 	public int buffId => m_buffId;
 
-	public override bool TryGet(string _1, ref bool _1)
+	public override bool TryGet(string p1, ref bool p2)
 	{
-		if (_1 != null && _1 == "useBig")
+		if (p1 != null && p1 == "useBig")
 		{
-			_1 = m_useBig;
+			p2 = m_useBig;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override bool TryGet(string _1, ref int _1)
+	public override bool TryGet(string p1, ref int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "skillId":
-			_1 = m_skillId;
+			p2 = m_skillId;
 			return true;
 		case "buffId":
-			_1 = m_buffId;
+			p2 = m_buffId;
 			return true;
 		case "characterId":
-			_1 = m_characterId;
+			p2 = m_characterId;
 			return true;
 		case "actorId":
-			_1 = m_actorId;
+			p2 = m_actorId;
 			return true;
 		case "processType":
-			_1 = (int)m_processType;
+			p2 = (int)m_processType;
 			return true;
 		default:
-			return base.TryGet(_1, ref _1);
+			return base.TryGet(p1, ref p2);
 		}
 	}
 
-	public bool TryGet(string _1, ref ProcessType _1)
+	public bool TryGet(string p1, ref ProcessType p2)
 	{
-		if (_1 != null && _1 == "processType")
+		if (p1 != null && p1 == "processType")
 		{
-			_1 = m_processType;
+			p2 = m_processType;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override void Set(string _1, bool _1)
+	public override void Set(string p1, bool p2)
 	{
-		if (_1 != null && _1 == "useBig")
+		if (p1 != null && p1 == "useBig")
 		{
-			m_useBig = _1;
+			m_useBig = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
-	public override void Set(string _1, int _1)
+	public override void Set(string p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "skillId":
-			m_skillId = _1;
+			m_skillId = p2;
 			break;
 		case "buffId":
-			m_buffId = _1;
+			m_buffId = p2;
 			break;
 		case "characterId":
-			m_characterId = _1;
+			m_characterId = p2;
 			break;
 		case "actorId":
-			m_actorId = _1;
+			m_actorId = p2;
 			break;
 		case "processType":
-			m_processType = (ProcessType)_1;
+			m_processType = (ProcessType)p2;
 			break;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
-	public void Set(string _1, ProcessType _1)
+	public void Set(string p1, ProcessType p2)
 	{
-		if (_1 != null && _1 == "processType")
+		if (p1 != null && p1 == "processType")
 		{
-			m_processType = _1;
+			m_processType = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -130,7 +130,7 @@ public class DramaSkillPullScreen : DramaBase
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(m_skillId);
 			if (configDataSkillInfo != null)
 			{
-				CheckBuffNameIcon("Skill", m_skillId, ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey), configDataSkillInfo.Icon);
+				CheckBuffNameIcon("Skill", m_skillId, ConfigDataUtils._0024Shb(configDataSkillInfo.NameStrKey), configDataSkillInfo.Icon);
 				if (m_useBig)
 				{
 					BattlePerformUITask.Instance.PullSkillScreen(m_actorId, EAnnounceType.Skill, m_skillId, m_processType);
@@ -146,22 +146,22 @@ public class DramaSkillPullScreen : DramaBase
 			ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(m_buffId);
 			if (configDataActorBufInfo != null)
 			{
-				CheckBuffNameIcon("Buff", m_buffId, ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey), configDataActorBufInfo.Icon);
+				CheckBuffNameIcon("Buff", m_buffId, ConfigDataUtils._0024Shb(configDataActorBufInfo.NameDescStrKey), configDataActorBufInfo.Icon);
 				BattlePerformUITask.Instance.ShowAnnounce(m_actorId, EAnnounceType.Buff, m_buffId, 0);
 			}
 		}
 		base.OnStart();
 	}
 
-	private void CheckBuffNameIcon(string _1, int _1, string _1, string _1)
+	private void CheckBuffNameIcon(string p1, int p2, string p3, string p4)
 	{
-		if (string.IsNullOrEmpty(_1) || AssetUtility.GetAsset<Sprite>(_1) == null)
+		if (string.IsNullOrEmpty(p4) || AssetUtility.GetAsset<Sprite>(p4) == null)
 		{
-			Debug.LogError("{0}：{1} Icon或者名字是空的", _1, _1);
+			Debug.LogError("{0}：{1} Icon或者名字是空的", p1, p2);
 		}
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		mbCheckEnd = true;
 	}

@@ -54,38 +54,38 @@ public class DelegateRewardUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = AssetUtility.GetAsset(ConstDefine.m_bagItemResPath) as GameObject;
-		m_itemPool.Init(gameObject, OnItemInit);
+		GameObject p = AssetUtility.GetAsset(ConstDefine.m_bagItemResPath) as GameObject;
+		m_itemPool.Init(p, OnItemInit);
 		m_returnBtn.onClick.AddListener(OnReturnBtnClicked);
 		m_actorPool.Init(OnActorInit);
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		PrefabControllerCreater.CreateAllControllers(_1.obj);
-		_1.CollectComponents();
-		_1.GetComponent<CommonItemIconUIController>().RegisterDefaultItemClick();
+		PrefabControllerCreater.CreateAllControllers(p1.obj);
+		p1.CollectComponents();
+		p1.GetComponent<CommonItemIconUIController>().RegisterDefaultItemClick();
 	}
 
-	private void OnActorInit(GameObjectPool.PoolObjHolder _1)
+	private void OnActorInit(GameObjectPool.PoolObjHolder p1)
 	{
-		BattleResultActorRewardUIController battleResultActorRewardUIController = GameObjectUtility.AddControllerToGameObject<BattleResultActorRewardUIController>(_1.obj);
+		BattleResultActorRewardUIController battleResultActorRewardUIController = GameObjectUtility.AddControllerToGameObject<BattleResultActorRewardUIController>(p1.obj);
 		battleResultActorRewardUIController.actionOnEnd = (Action<ActorRewardBaseUIController>)Delegate.Combine(battleResultActorRewardUIController.actionOnEnd, new Action<ActorRewardBaseUIController>(OnActorAnimEnd));
-		_1.AddComponent(battleResultActorRewardUIController);
+		p1.AddComponent(battleResultActorRewardUIController);
 	}
 
 	private void OnReturnBtnClicked()
 	{
 		if (m_isShowEnd)
 		{
-			this.SetActiveSafely(_1: false);
+			this.SetActiveSafely(p2: false);
 			if (m_actionOnEnd != null)
 			{
 				m_actionOnEnd();
 			}
 			return;
 		}
-		m_mainStateCtrl.StopStateChanging(false, true);
+		m_mainStateCtrl.StopStateChanging(p1: false);
 		for (int i = 0; i < m_actorCtrlList.Count; i++)
 		{
 			m_actorCtrlList.get_Item(i).ImmediateEnd();
@@ -94,32 +94,32 @@ public class DelegateRewardUIController : UIControllerBase
 		m_isShowEnd = true;
 	}
 
-	public void Show(int _1, long _1, int _1, DelegateDistrictInfo _1, List<BagItem> _1, List<BagItem> _1, List<BattleResultDataCollection.ActorResultInfo> _1, Action _1, bool _1)
+	public void Show(int p1, long p2, int p3, DelegateDistrictInfo p4, List<BagItem> p5, List<BagItem> p6, List<BattleResultDataCollection.ActorResultInfo> p7, Action p8, bool p9)
 	{
 		HaveSoulReward = false;
 		m_isShowEnd = false;
-		m_actionOnEnd = _1;
+		m_actionOnEnd = p8;
 		m_itemPool.ReleaseAll();
-		if (_1 == null)
+		if (p5 == null)
 		{
-			_1 = new List<BagItem>();
+			p5 = new List<BagItem>();
 		}
-		if (_1 == null)
+		if (p6 == null)
 		{
-			_1 = new List<BagItem>();
+			p6 = new List<BagItem>();
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1) != null)
+		if (ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1) != null)
 		{
-			_1.RemoveAll(CheckShowItem);
-			_1.RemoveAll(CheckShowItem);
-			if (_1 > 0)
+			p5.RemoveAll(CheckShowItem);
+			p6.RemoveAll(CheckShowItem);
+			if (p2 > 0)
 			{
 				BagItem bagItem = new BagItem(ItemType.ItemType_Currency, 1);
-				bagItem.m_count = (int)_1;
-				_1.Insert(0, bagItem);
+				bagItem.m_count = (int)p2;
+				p5.Insert(0, bagItem);
 			}
 		}
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p5)
 		{
 			m_itemPool.FetchComponent<CommonItemIconUIController>().SetItemInfo(item);
 			if (item.m_type == ItemType.ItemType_Soul)
@@ -127,7 +127,7 @@ public class DelegateRewardUIController : UIControllerBase
 				HaveSoulReward = true;
 			}
 		}
-		foreach (BagItem item2 in _1)
+		foreach (BagItem item2 in p6)
 		{
 			m_itemPool.FetchComponent<CommonItemIconUIController>().SetItemInfo(item2);
 			if (item2.m_type == ItemType.ItemType_Soul)
@@ -135,29 +135,29 @@ public class DelegateRewardUIController : UIControllerBase
 				HaveSoulReward = true;
 			}
 		}
-		this.SetActiveSafely(_1: true);
-		UpdateActorView(_1);
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Show" : "ShowRepeat", _1: false, _1: true, delegate
+		this.SetActiveSafely(p2: true);
+		UpdateActorView(p7);
+		m_mainStateCtrl.SetToUIStateExtra(p9 ? "Show" : "ShowRepeat", p2: false, p3: true, (bool flag) =>
 		{
 			PlayActorResult();
 		});
-		m_prestigeRoot1.SetActiveSafely(_1.hasPrestige);
-		m_prestigeRoot2.SetActiveSafely(_1.hasPrestige);
-		int prestigeValue = _1.prestigeValue;
-		int num = ((_1.prestigeInfo != null) ? _1.prestigeInfo.MaxValue : 0);
+		m_prestigeRoot1.SetActiveSafely(p4.hasPrestige);
+		m_prestigeRoot2.SetActiveSafely(p4.hasPrestige);
+		int prestigeValue = p4.prestigeValue;
+		int num = ((p4.prestigeInfo != null) ? p4.prestigeInfo.MaxValue : 0);
 		m_prestigeText.text = $"{prestigeValue}/{num}";
-		m_prestigeAddText.text = _1.ToString();
-		m_prestigeNameText.text = ((_1.prestigeInfo != null) ? (_1.prestigeInfo.Name + "：") : string.Empty);
+		m_prestigeAddText.text = p3.ToString();
+		m_prestigeNameText.text = ((p4.prestigeInfo != null) ? (p4.prestigeInfo.Name + "：") : string.Empty);
 	}
 
-	private void UpdateActorView(List<BattleResultDataCollection.ActorResultInfo> _1)
+	private void UpdateActorView(List<BattleResultDataCollection.ActorResultInfo> p1)
 	{
 		m_actorPool.ReleaseAll();
 		m_actorCtrlList.Clear();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
 			BattleResultActorRewardUIController battleResultActorRewardUIController = m_actorPool.FetchComponent<BattleResultActorRewardUIController>();
-			battleResultActorRewardUIController.SetInfo(_1.get_Item(i));
+			battleResultActorRewardUIController.SetInfo(p1.get_Item(i));
 			m_actorCtrlList.Add(battleResultActorRewardUIController);
 		}
 	}
@@ -175,24 +175,24 @@ public class DelegateRewardUIController : UIControllerBase
 		}
 	}
 
-	private void OnActorAnimEnd(ActorRewardBaseUIController _1)
+	private void OnActorAnimEnd(ActorRewardBaseUIController p1)
 	{
-		m_waitAnimActorCtrlList.Remove(_1);
+		m_waitAnimActorCtrlList.Remove(p1);
 		if (m_waitAnimActorCtrlList.Count == 0)
 		{
 			m_isShowEnd = true;
 		}
 	}
 
-	private bool CheckShowItem(BagItem _1)
+	private bool CheckShowItem(BagItem p1)
 	{
-		if (_1.m_type == ItemType.ItemType_Currency)
+		if (p1.m_type == ItemType.ItemType_Currency)
 		{
-			return _1.m_itemId == 1;
+			return p1.m_itemId == 1;
 		}
-		if (_1.ItemConfig.DirectUse)
+		if (p1.ItemConfig.DirectUse)
 		{
-			return ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.m_itemId).FunType == ItemFunType.ItemFunType_TreasureBox;
+			return ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.m_itemId).FunType == ItemFunType.ItemFunType_TreasureBox;
 		}
 		return false;
 	}

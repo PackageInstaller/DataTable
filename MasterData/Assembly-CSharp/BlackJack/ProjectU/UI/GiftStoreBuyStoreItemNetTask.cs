@@ -18,11 +18,11 @@ public class GiftStoreBuyStoreItemNetTask : NetWorkTaskBase
 
 	public int GoodsId => m_goodsId;
 
-	public GiftStoreBuyStoreItemNetTask(ConfigDataGiftStoreItemInfo _1, int _1, string _1 = "")
+	public GiftStoreBuyStoreItemNetTask(ConfigDataGiftStoreItemInfo p1, int p2, string p3 = "")
 	{
-		m_giftStoreItemGoodsCfg = _1;
-		GoodsIDInStore = _1;
-		CustomParams = _1;
+		m_giftStoreItemGoodsCfg = p1;
+		GoodsIDInStore = p2;
+		CustomParams = p3;
 		m_autoRetry = false;
 	}
 
@@ -47,11 +47,11 @@ public class GiftStoreBuyStoreItemNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendGiftStoreItemBuyReq(m_giftStoreItemGoodsCfg.ID, CustomParams);
 	}
 
-	protected void OnGiftStoreBuyStoreItemAck(int _1, int _1, string _1, long _1)
+	protected void OnGiftStoreBuyStoreItemAck(int p1, int p2, string p3, long p4)
 	{
-		Result = _1;
-		m_goodsId = _1;
-		InstanceId = _1;
+		Result = p1;
+		m_goodsId = p2;
+		InstanceId = p4;
 		Stop();
 	}
 }

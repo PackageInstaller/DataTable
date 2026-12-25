@@ -10,14 +10,14 @@ public class ActionProcessPutCardIntoHand : ActionProcess
 
 	public SouShenCardSrcType m_src;
 
-	public ActionProcessPutCardIntoHand(int _1)
-		: base(_1)
+	public ActionProcessPutCardIntoHand(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_PutCardIntoHand;
 	}
 
 	public override string ToString()
 	{
-		return $"{base.ToString()}, instanceId:{m_card._0024sLA()}, cardId:{m_card._0024rLA()} src:{m_src}";
+		return $"{base.ToString()}, instanceId:{m_card._0024imA()}, cardId:{m_card._0024hmA()} src:{m_src}";
 	}
 }

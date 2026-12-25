@@ -29,12 +29,12 @@ public class GuildBattleAttackFinishNetTask : NetWorkTaskBase
 		}
 	}
 
-	public GuildBattleAttackFinishNetTask(ulong _1, int _1, int _1, BattleRecord _1)
+	public GuildBattleAttackFinishNetTask(ulong p1, int p2, int p3, BattleRecord p4)
 	{
-		m_teamId = _1;
-		m_targetGuildId = _1;
-		m_attackIndex = _1;
-		m_record = _1;
+		m_teamId = p3;
+		m_targetGuildId = p1;
+		m_attackIndex = p2;
+		m_record = p4;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -65,10 +65,10 @@ public class GuildBattleAttackFinishNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	private void OnGetInfoAck(int _1, GuildBattleAttackFormationFinishInterfaceInfo _1)
+	private void OnGetInfoAck(int p1, GuildBattleAttackFormationFinishInterfaceInfo p2)
 	{
-		m_attackSimpleInfo = _1;
-		Result = _1;
+		m_attackSimpleInfo = p2;
+		Result = p1;
 		Stop();
 	}
 }

@@ -34,31 +34,31 @@ public class TimelineSyncController : MonoBehaviour
 		}
 	}
 
-	private void SyncByInfo(Info _1)
+	private void SyncByInfo(Info p1)
 	{
-		if (_1.rootType == Info.RootType.SceneObj)
+		if (p1.rootType == Info.RootType.SceneObj)
 		{
-			SyncByInfoOfSceneObj(_1);
+			SyncByInfoOfSceneObj(p1);
 		}
 	}
 
-	private void SyncByInfoOfSceneObj(Info _1)
+	private void SyncByInfoOfSceneObj(Info p1)
 	{
-		GameObject sceneObj = Singleton<BattleSceneManager>.Instance.GetSceneObj(_1.root.name);
+		GameObject sceneObj = Singleton<BattleSceneManager>.Instance.GetSceneObj(p1.root.name);
 		if (!(sceneObj == null))
 		{
-			SyncRoot(_1, sceneObj);
+			SyncRoot(p1, sceneObj);
 		}
 	}
 
-	private void SyncRoot(Info _1, GameObject _1)
+	private void SyncRoot(Info p1, GameObject p2)
 	{
-		GameObject root = _1.root;
+		GameObject root = p1.root;
 		if (root == null)
 		{
 			return;
 		}
-		foreach (GameObject child in _1.childList)
+		foreach (GameObject child in p1.childList)
 		{
 			if (child == null || child == root)
 			{
@@ -67,7 +67,7 @@ public class TimelineSyncController : MonoBehaviour
 			string childPath = GetChildPath(root, child);
 			if (!string.IsNullOrEmpty(childPath))
 			{
-				Transform transform = _1.transform.Find(childPath);
+				Transform transform = p2.transform.Find(childPath);
 				if (!(transform == null))
 				{
 					child.SetActiveSafely(transform.gameObject.activeSelf);
@@ -76,10 +76,10 @@ public class TimelineSyncController : MonoBehaviour
 		}
 	}
 
-	private string GetChildPath(GameObject _1, GameObject _1)
+	private string GetChildPath(GameObject p1, GameObject p2)
 	{
-		Transform transform = _1.transform;
-		Transform parent = _1.transform;
+		Transform transform = p1.transform;
+		Transform parent = p2.transform;
 		string text = parent.name;
 		bool flag = false;
 		while (true)

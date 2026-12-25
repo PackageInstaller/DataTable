@@ -7,31 +7,31 @@ namespace BlackJack.ProjectU.Common;
 public class XiyouGameInfo
 {
 	[CompilerGenerated]
-	private int _0024PwA;
+	private int _0024lWA;
 
 	[CompilerGenerated]
-	private int _0024qwA;
+	private int _0024LWA;
 
 	[CompilerGenerated]
-	private int _0024QwA;
+	private int _0024mWA;
 
 	[CompilerGenerated]
-	private int _0024rwA;
+	private int _0024MWA;
 
 	[CompilerGenerated]
-	private bool _0024RwA;
+	private bool _0024nWA;
 
 	[CompilerGenerated]
-	private int _0024swA;
+	private int _0024NWA;
 
 	[CompilerGenerated]
-	private SouShenCardGroupInfo _0024SwA;
+	private SouShenCardGroupInfo _0024oWA;
 
 	[CompilerGenerated]
-	private XiyouWayPointInfo _0024twA;
+	private XiyouWayPointInfo _0024OWA;
 
 	[CompilerGenerated]
-	private XiyouMapInfo _0024TwA;
+	private XiyouMapInfo _0024pWA;
 
 	public List<int> SelectedWayPointIdxList = new List<int>();
 
@@ -44,16 +44,16 @@ public class XiyouGameInfo
 	public List<int> FacultyIds = new List<int>();
 
 	[CompilerGenerated]
-	private bool _0024uwA;
+	private bool _0024PWA;
 
 	[CompilerGenerated]
-	private int _0024UwA;
+	private int _0024qWA;
 
 	[CompilerGenerated]
-	private int _0024vwA;
+	private int _0024QWA;
 
 	[CompilerGenerated]
-	private int _0024VwA;
+	private int _0024rWA;
 
 	public HashSet<int> CompleteEventIds = new HashSet<int>();
 
@@ -62,12 +62,12 @@ public class XiyouGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PwA;
+			return _0024lWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PwA = value;
+			_0024lWA = value;
 		}
 	}
 
@@ -76,12 +76,12 @@ public class XiyouGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qwA;
+			return _0024LWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qwA = value;
+			_0024LWA = value;
 		}
 	}
 
@@ -90,12 +90,12 @@ public class XiyouGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QwA;
+			return _0024mWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QwA = value;
+			_0024mWA = value;
 		}
 	}
 
@@ -104,12 +104,12 @@ public class XiyouGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rwA;
+			return _0024MWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rwA = value;
+			_0024MWA = value;
 		}
 	}
 
@@ -118,12 +118,12 @@ public class XiyouGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RwA;
+			return _0024nWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RwA = value;
+			_0024nWA = value;
 		}
 	}
 
@@ -132,12 +132,12 @@ public class XiyouGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024swA;
+			return _0024NWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024swA = value;
+			_0024NWA = value;
 		}
 	}
 
@@ -146,12 +146,12 @@ public class XiyouGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SwA;
+			return _0024oWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SwA = value;
+			_0024oWA = value;
 		}
 	}
 
@@ -160,12 +160,12 @@ public class XiyouGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024twA;
+			return _0024OWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024twA = value;
+			_0024OWA = value;
 		}
 	}
 
@@ -174,12 +174,12 @@ public class XiyouGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TwA;
+			return _0024pWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TwA = value;
+			_0024pWA = value;
 		}
 	}
 
@@ -188,12 +188,12 @@ public class XiyouGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024uwA;
+			return _0024PWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uwA = value;
+			_0024PWA = value;
 		}
 	}
 
@@ -202,12 +202,12 @@ public class XiyouGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UwA;
+			return _0024qWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UwA = value;
+			_0024qWA = value;
 		}
 	}
 
@@ -216,12 +216,12 @@ public class XiyouGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vwA;
+			return _0024QWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vwA = value;
+			_0024QWA = value;
 		}
 	}
 
@@ -230,34 +230,34 @@ public class XiyouGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VwA;
+			return _0024rWA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VwA = value;
+			_0024rWA = value;
 		}
 	}
 
-	public XiyouGameRecordInfo _0024Mnb()
+	public XiyouGameRecordInfo _0024SNb()
 	{
-		XiyouGameRecordInfo xiyouGameRecordInfo = new XiyouGameRecordInfo(CardGroupInfo._0024hLb());
+		XiyouGameRecordInfo xiyouGameRecordInfo = new XiyouGameRecordInfo(CardGroupInfo._0024nmb());
 		xiyouGameRecordInfo.GameConfId = GameConfId;
 		xiyouGameRecordInfo.DifficultyConfId = DifficultyConfId;
 		foreach (XiyouRelicInfo relicInfo in RelicInfos)
 		{
-			xiyouGameRecordInfo.RelicInfos.Add(relicInfo._0024rnb());
+			xiyouGameRecordInfo.RelicInfos.Add(relicInfo._0024xNb());
 		}
 		return xiyouGameRecordInfo;
 	}
 
-	public static bool _0024nnb(XiyouRelicInfo _1)
+	public static bool _0024tNb(XiyouRelicInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		switch (_1._0024snb())
+		switch (p1._0024yNb())
 		{
 		case XiyouRelicsFuncType.XiyouRelicsFuncType_LuckyOpenCardPackage:
 		case XiyouRelicsFuncType.XiyouRelicsFuncType_ShopItemPriceFix:
@@ -278,25 +278,25 @@ public class XiyouGameInfo
 		}
 	}
 
-	public List<XiyouRelicInfo> _0024Nnb()
+	public List<XiyouRelicInfo> _0024TNb()
 	{
 		List<XiyouRelicInfo> list = new List<XiyouRelicInfo>();
 		foreach (XiyouRelicInfo relicInfo in RelicInfos)
 		{
-			if (!_0024nnb(relicInfo))
+			if (!_0024tNb(relicInfo))
 			{
 				continue;
 			}
-			if (relicInfo._0024snb() == XiyouRelicsFuncType.XiyouRelicsFuncType_BufToMonsterRefinerByCoin)
+			if (relicInfo._0024yNb() == XiyouRelicsFuncType.XiyouRelicsFuncType_BufToMonsterRefinerByCoin)
 			{
-				if (Gold < relicInfo._0024Rnb().P1)
+				if (Gold < relicInfo._0024XNb().P1)
 				{
 					list.Add(relicInfo);
 				}
 			}
-			else if (relicInfo._0024snb() == XiyouRelicsFuncType.XiyouRelicsFuncType_GoodLuckCharmByHp)
+			else if (relicInfo._0024yNb() == XiyouRelicsFuncType.XiyouRelicsFuncType_GoodLuckCharmByHp)
 			{
-				if ((long)MosterRefinerCurHp * 10000L / MosterRefinerHpMax < relicInfo._0024Rnb().P1)
+				if ((long)MosterRefinerCurHp * 10000L / MosterRefinerHpMax < relicInfo._0024XNb().P1)
 				{
 					list.Add(relicInfo);
 				}

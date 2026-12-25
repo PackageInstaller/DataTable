@@ -8,11 +8,11 @@ public class DestinyOneGradeNetTask : NetWorkTaskBase
 
 	public int m_targetLevel;
 
-	public DestinyOneGradeNetTask(int _1, int _1, int _1)
+	public DestinyOneGradeNetTask(int p1, int p2, int p3)
 	{
-		m_charId = _1;
-		m_stepId = _1;
-		m_targetLevel = _1;
+		m_charId = p1;
+		m_stepId = p2;
+		m_targetLevel = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +33,9 @@ public class DestinyOneGradeNetTask : NetWorkTaskBase
 		return m_playerContext.SendGazingLevelUpOneClickReq(m_charId, m_stepId, m_targetLevel);
 	}
 
-	private void OnGazingLevelUpOneClickAck(int _1)
+	private void OnGazingLevelUpOneClickAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

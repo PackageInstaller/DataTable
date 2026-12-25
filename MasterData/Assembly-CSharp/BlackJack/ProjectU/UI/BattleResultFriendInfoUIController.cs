@@ -48,35 +48,35 @@ public class BattleResultFriendInfoUIController : UIControllerBase
 		m_addButton.onClick.AddListener(OnAddBtnClicked);
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		if (_1.friendAidRewardInfo == null)
+		if (p1.friendAidRewardInfo == null)
 		{
-			this.SetActiveSafely(_1: false);
+			this.SetActiveSafely(p2: false);
 			return;
 		}
-		m_userId = _1.friendAidRewardInfo.FriendUserId;
-		UIUtility.SetPlayerHeadIcon(_1.friendAidRewardInfo.HeadIcon, m_heroImage, m_patternImage, m_frameDummy.transform);
-		m_playerNameText.text = _1.friendAidRewardInfo.FriendUserName;
-		m_levelText.text = _1.friendAidRewardInfo.CharLevel.ToString();
-		if (_1.friendAidRewardInfo.IsFriend)
+		m_userId = p1.friendAidRewardInfo.FriendUserId;
+		UIUtility.SetPlayerHeadIcon(p1.friendAidRewardInfo.HeadIcon, m_heroImage, m_patternImage, m_frameDummy.transform);
+		m_playerNameText.text = p1.friendAidRewardInfo.FriendUserName;
+		m_levelText.text = p1.friendAidRewardInfo.CharLevel.ToString();
+		if (p1.friendAidRewardInfo.IsFriend)
 		{
-			m_reputationText.text = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FriendAssistanceFriendReward).ToString();
+			m_reputationText.text = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_FriendAssistanceFriendReward).ToString();
 		}
 		else
 		{
-			m_reputationText.text = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FriendAssistanceStrangerReward).ToString();
+			m_reputationText.text = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_FriendAssistanceStrangerReward).ToString();
 		}
 		m_mainStateCtrl.SetToUIStateExtra("Show");
-		m_switchStateCtrl.SetToUIStateExtra(_1.friendAidRewardInfo.IsFriend ? "Friend" : "NotFriend");
+		m_switchStateCtrl.SetToUIStateExtra(p1.friendAidRewardInfo.IsFriend ? "Friend" : "NotFriend");
 	}
 
 	private void OnAddBtnClicked()
 	{
 		FriendAddNetTask friendAddNetTask = new FriendAddNetTask(new List<string> { m_userId });
-		friendAddNetTask.EventOnStop += (Task task) =>
+		friendAddNetTask.EventOnStop += (Task p1) =>
 		{
-			FriendAddNetTask friendAddNetTask2 = task as FriendAddNetTask;
+			FriendAddNetTask friendAddNetTask2 = p1 as FriendAddNetTask;
 			if (friendAddNetTask2.Result == 0)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_Friend_InviteFriendSuccess);

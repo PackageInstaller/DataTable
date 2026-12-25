@@ -5,5 +5,5 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface IGuildLogBase
 {
-	IEnumerable<GuildLogInfo> _0024bBC();
+	IEnumerable<GuildLogInfo> _0024wcC();
 }

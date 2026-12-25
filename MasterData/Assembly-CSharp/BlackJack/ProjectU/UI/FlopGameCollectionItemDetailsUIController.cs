@@ -94,57 +94,57 @@ public class FlopGameCollectionItemDetailsUIController : UIControllerBase
 		isOpen = false;
 	}
 
-	public void Show(FlopGameCollectionItemData _1)
+	public void Show(FlopGameCollectionItemData p1)
 	{
 		isOpen = true;
-		m_data = _1;
-		m_rootStateCtrl.SetToUIStateExtra("Show", false, false);
-		if (_1 != null)
+		m_data = p1;
+		m_rootStateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
+		if (p1 != null)
 		{
-			m_itemImg.sprite = AssetUtility.GetSprite(_1.iconRes);
-			m_getWayTxt.text = _1.howToGet;
-			if (_1.isCollected)
+			m_itemImg.sprite = AssetUtility.GetSprite(p1.iconRes);
+			m_getWayTxt.text = p1.howToGet;
+			if (p1.isCollected)
 			{
-				m_nameTxt.text = _1.name;
-				m_descTxt.text = _1.desc;
-				m_itemImgStateCtrl.SetToUIStateExtra("Normal", true, false);
-				m_rewardBtnStateCtrl.SetToUIStateExtra((_1.rewardState == FlopGameRewardState.CanGet) ? "WithReward" : "Normal", true, false);
+				m_nameTxt.text = p1.name;
+				m_descTxt.text = p1.desc;
+				m_itemImgStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+				m_rewardBtnStateCtrl.SetToUIStateExtra((p1.rewardState == FlopGameRewardState.CanGet) ? "WithReward" : "Normal", p2: true, p3: false);
 			}
 			else
 			{
-				m_nameTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotCollected);
-				m_descTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotCollected);
-				m_itemImgStateCtrl.SetToUIStateExtra("Unknown", true, false);
-				m_rewardBtnStateCtrl.SetToUIStateExtra("Gray", true, false);
+				m_nameTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_NotCollected);
+				m_descTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_NotCollected);
+				m_itemImgStateCtrl.SetToUIStateExtra("Unknown", p2: true, p3: false);
+				m_rewardBtnStateCtrl.SetToUIStateExtra("Gray", p2: true, p3: false);
 			}
 		}
 		else
 		{
 			m_itemImg.sprite = null;
 			m_getWayTxt.text = string.Empty;
-			m_nameTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotCollected);
-			m_descTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotCollected);
-			m_itemImgStateCtrl.SetToUIStateExtra("Unknown", true, false);
-			m_rewardBtnStateCtrl.SetToUIStateExtra("Gray", true, false);
+			m_nameTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_NotCollected);
+			m_descTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_NotCollected);
+			m_itemImgStateCtrl.SetToUIStateExtra("Unknown", p2: true, p3: false);
+			m_rewardBtnStateCtrl.SetToUIStateExtra("Gray", p2: true, p3: false);
 		}
-		RefreshReward(_1);
+		RefreshReward(p1);
 	}
 
 	public void Close()
 	{
 		isOpen = false;
-		m_rootStateCtrl.SetToUIStateExtra("Close", _1: false, _1: false, delegate
+		m_rootStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false, (bool p1) =>
 		{
 			gameObject.SetActive(value: false);
 		});
 	}
 
-	private void RefreshReward(FlopGameCollectionItemData _1)
+	private void RefreshReward(FlopGameCollectionItemData p1)
 	{
-		if (_1 == null || _1.rewardState != FlopGameRewardState.CanGet)
+		if (p1 == null || p1.rewardState != FlopGameRewardState.CanGet)
 		{
-			m_rewardObj1.SetActiveSafely(_1: false);
-			m_rewardObj2.SetActiveSafely(_1: false);
+			m_rewardObj1.SetActiveSafely(p2: false);
+			m_rewardObj2.SetActiveSafely(p2: false);
 			return;
 		}
 		if (m_rewards == null)
@@ -152,12 +152,12 @@ public class FlopGameCollectionItemDetailsUIController : UIControllerBase
 			m_rewards = new List<BagItem>(1);
 		}
 		m_rewards.Clear();
-		_1.GetReward(m_rewards);
+		p1.GetReward(m_rewards);
 		m_rewardObj1.SetActiveSafely(m_rewards.Count <= 1);
 		if (m_rewards.Count == 1)
 		{
-			string text = BagItemHelper._0024kLB(m_rewards.get_Item(0).m_type, m_rewards.get_Item(0).m_itemId);
-			m_rewardImg.sprite = AssetUtility.GetSprite(text);
+			string p2 = BagItemHelper._0024SmB(m_rewards.get_Item(0).m_type, m_rewards.get_Item(0).m_itemId);
+			m_rewardImg.sprite = AssetUtility.GetSprite(p2);
 			m_rewardNumTxt.text = Mathf.Max(1, m_rewards.get_Item(0).m_count).ToString();
 		}
 		else
@@ -168,21 +168,21 @@ public class FlopGameCollectionItemDetailsUIController : UIControllerBase
 		m_rewardObj2.SetActiveSafely(m_rewards.Count > 1);
 		if (m_rewards.Count > 1)
 		{
-			string text2 = BagItemHelper._0024kLB(m_rewards.get_Item(0).m_type, m_rewards.get_Item(0).m_itemId);
-			m_rewardImg2A.sprite = AssetUtility.GetSprite(text2);
+			string p3 = BagItemHelper._0024SmB(m_rewards.get_Item(0).m_type, m_rewards.get_Item(0).m_itemId);
+			m_rewardImg2A.sprite = AssetUtility.GetSprite(p3);
 			m_rewardNumTxt2A.text = Mathf.Max(1, m_rewards.get_Item(0).m_count).ToString();
-			string text3 = BagItemHelper._0024kLB(m_rewards.get_Item(1).m_type, m_rewards.get_Item(1).m_itemId);
-			m_rewardImg2B.sprite = AssetUtility.GetSprite(text3);
+			string p4 = BagItemHelper._0024SmB(m_rewards.get_Item(1).m_type, m_rewards.get_Item(1).m_itemId);
+			m_rewardImg2B.sprite = AssetUtility.GetSprite(p4);
 			m_rewardNumTxt2B.text = Mathf.Max(1, m_rewards.get_Item(1).m_count).ToString();
 		}
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Close();
 	}
 
-	private void OnRewardBtnClick(UIControllerBase _1)
+	private void OnRewardBtnClick(UIControllerBase p1)
 	{
 		if (EventOnGetReward != null)
 		{

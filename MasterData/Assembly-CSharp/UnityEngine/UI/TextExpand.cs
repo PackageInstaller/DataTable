@@ -79,34 +79,34 @@ public class TextExpand : Text, IPointerClickHandler, IEventSystemHandler, IPoin
 		}
 	}
 
-	protected override void OnPopulateMesh(VertexHelper _1)
+	protected override void OnPopulateMesh(VertexHelper p1)
 	{
 		string text = m_Text;
 		m_Text = m_OutputText;
-		base.OnPopulateMesh(_1);
+		base.OnPopulateMesh(p1);
 		m_Text = text;
 		UIVertex vertex = default;
 		foreach (LinkInfo linkInfo in m_LinkInfos)
 		{
 			linkInfo.boxes.Clear();
-			if (linkInfo.startIndex >= _1.currentVertCount)
+			if (linkInfo.startIndex >= p1.currentVertCount)
 			{
 				continue;
 			}
-			_1.PopulateUIVertex(ref vertex, linkInfo.startIndex);
+			p1.PopulateUIVertex(ref vertex, linkInfo.startIndex);
 			Vector3 position = vertex.position;
 			Bounds bounds = new Bounds(position, Vector3.zero);
 			int i = linkInfo.startIndex;
-			for (int endIndex = linkInfo.endIndex; i < endIndex && i < _1.currentVertCount; i++)
+			for (int endIndex = linkInfo.endIndex; i < endIndex && i < p1.currentVertCount; i++)
 			{
-				_1.PopulateUIVertex(ref vertex, i);
-				_1.SetUIVertex(vertex, i);
+				p1.PopulateUIVertex(ref vertex, i);
+				p1.SetUIVertex(vertex, i);
 				position = vertex.position;
 				bool flag = true;
 				if (i > 4 && (i - linkInfo.startIndex) % 4 == 0)
 				{
 					UIVertex vertex2 = default;
-					_1.PopulateUIVertex(ref vertex2, i - 4);
+					p1.PopulateUIVertex(ref vertex2, i - 4);
 					Vector3 position2 = vertex2.position;
 					if (position.x < position2.x && position.y < position2.y)
 					{
@@ -131,13 +131,13 @@ public class TextExpand : Text, IPointerClickHandler, IEventSystemHandler, IPoin
 		UpdateOutputText();
 	}
 
-	public virtual void OnPointerClick(PointerEventData _1)
+	public virtual void OnPointerClick(PointerEventData p1)
 	{
 		if (!IsActive())
 		{
 			return;
 		}
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(rectTransform, _1.position, _1.pressEventCamera, out var localPoint);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(rectTransform, p1.position, p1.pressEventCamera, out var localPoint);
 		foreach (LinkInfo linkInfo in m_LinkInfos)
 		{
 			if (!linkInfo.isCareClick)
@@ -157,11 +157,11 @@ public class TextExpand : Text, IPointerClickHandler, IEventSystemHandler, IPoin
 		}
 	}
 
-	public virtual void OnPointerUp(PointerEventData _1)
+	public virtual void OnPointerUp(PointerEventData p1)
 	{
 	}
 
-	public void OnPointerDown(PointerEventData _1)
+	public void OnPointerDown(PointerEventData p1)
 	{
 	}
 
@@ -170,20 +170,20 @@ public class TextExpand : Text, IPointerClickHandler, IEventSystemHandler, IPoin
 		m_OutputText = GetOutputText(text);
 	}
 
-	protected virtual string GetOutputText(string _1)
+	protected virtual string GetOutputText(string p1)
 	{
 		s_TextBuilder.Length = 0;
 		m_LinkInfos.Clear();
 		int num = 0;
 		int num2 = 0;
-		foreach (Match item in s_LinkRegex.Matches(_1))
+		foreach (Match item in s_LinkRegex.Matches(p1))
 		{
 			MatchCollection matchCollection = s_LinkRegexDetail.Matches(item.Groups.get_Item("DETAIL").Value);
 			if (matchCollection.Count == 0)
 			{
 				continue;
 			}
-			string text = _1.Substring(num, item.Index - num);
+			string text = p1.Substring(num, item.Index - num);
 			s_TextBuilder.Append(text);
 			num2 += text.Length - text.Replace(" ", "").Replace("\n", "").Length;
 			for (int i = 0; i < _uguiSymbols1.Length; i++)
@@ -222,7 +222,7 @@ public class TextExpand : Text, IPointerClickHandler, IEventSystemHandler, IPoin
 			s_TextBuilder.Append(item.Groups.get_Item("CONTENT").Value);
 			num = item.Index + item.Length;
 		}
-		s_TextBuilder.Append(_1.Substring(num, _1.Length - num));
+		s_TextBuilder.Append(p1.Substring(num, p1.Length - num));
 		return s_TextBuilder.ToString();
 	}
 }

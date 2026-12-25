@@ -8,15 +8,15 @@ public class ActorBufAttachBufAfterCastSkill2Probability : ActorBufAttachBuf
 
 	private int _0024A => m_confInfo.FuncParams.get_Item(4);
 
-	public ActorBufAttachBufAfterCastSkill2Probability(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAttachBufAfterCastSkill2Probability(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override bool _0024rkC()
+	public override bool _0024OlC()
 	{
-		int num = ((IBattleActorCompOwner)_0024al())._0024qsC()._0024Pfd(10000);
-		if (base._0024rkC())
+		int num = ((IBattleActorCompOwner)_0024al())._0024OtC()._0024Rgd(10000);
+		if (base._0024OlC())
 		{
 			if (num < _0024A)
 			{
@@ -30,12 +30,12 @@ public class ActorBufAttachBufAfterCastSkill2Probability : ActorBufAttachBuf
 		return false;
 	}
 
-	protected override int _0024NkC()
+	protected override int _0024llC()
 	{
 		return m_confInfo.FuncParams.get_Item(5);
 	}
 
-	protected override int _0024okC()
+	protected override int _0024LlC()
 	{
 		return m_confInfo.FuncParams.get_Item(6);
 	}

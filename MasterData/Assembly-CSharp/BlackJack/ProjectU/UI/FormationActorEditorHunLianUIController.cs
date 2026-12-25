@@ -66,11 +66,11 @@ public class FormationActorEditorHunLianUIController : UIControllerBase
 	{
 		m_attackChgBtn.OnClick.AddListener(() =>
 		{
-			OpenEditTask(_1: true);
+			OpenEditTask(p1: true);
 		});
 		m_defenseChgBtn.OnClick.AddListener(() =>
 		{
-			OpenEditTask(_1: false);
+			OpenEditTask(p1: false);
 		});
 		m_attackCharList.Add(InstantSlotObj(m_attackSlot1));
 		m_attackCharList.Add(InstantSlotObj(m_attackSlot2));
@@ -80,56 +80,54 @@ public class FormationActorEditorHunLianUIController : UIControllerBase
 		m_defendCharList.Add(InstantSlotObj(m_defenseSlot3));
 	}
 
-	public void ShowInfo(StaticActor _1, EquipSeparatorType _1, CharacterDetailDataType _1, bool _1, List<int> _1)
+	public void ShowInfo(StaticActor p1, EquipSeparatorType p2, CharacterDetailDataType p3, bool p4, List<int> p5)
 	{
-		m_actor = _1;
-		m_equipType = _1;
-		m_detailType = _1;
-		m_formulationList = _1;
-		m_isEdit = _1;
-		m_attackChgBtn.SetActiveSafely(_1);
-		m_defenseChgBtn.SetActiveSafely(_1);
+		m_actor = p1;
+		m_equipType = p2;
+		m_detailType = p3;
+		m_formulationList = p5;
+		m_isEdit = p4;
+		m_attackChgBtn.SetActiveSafely(p4);
+		m_defenseChgBtn.SetActiveSafely(p4);
 		UpdateSlotInfo();
 	}
 
 	private void UpdateSlotInfo()
 	{
 		StaticActor actor = m_actor;
-		List<int> list = actor._0024YiC(_1: true);
-		List<int> list2 = actor._0024YiC(_1: false);
+		List<int> list = actor._0024UjC(p1: true);
+		List<int> list2 = actor._0024UjC(p1: false);
 		for (int i = 0; i < m_attackCharList.Count && i < list.Count; i++)
 		{
 			GodDemonChangeJoinSlotCharUIController godDemonChangeJoinSlotCharUIController = m_attackCharList.get_Item(i);
-			int num = list.get_Item(i);
-			int num2 = actor?._0024wiC(_1: true, num) ?? 0;
-			godDemonChangeJoinSlotCharUIController.UpdateView(actor, num, CustomizedCharacterUIUtility.GetStaticActorPreview(m_detailType, num2) as StaticActor);
+			int p = list.get_Item(i);
+			godDemonChangeJoinSlotCharUIController.UpdateView(actor, p, CustomizedCharacterUIUtility.GetStaticActorPreview(p2: actor?._0024sjC(p1: true, p) ?? 0, p1: m_detailType) as StaticActor);
 			godDemonChangeJoinSlotCharUIController.SetCanEdit(m_isEdit);
 		}
 		for (int j = 0; j < m_defendCharList.Count && j < list2.Count; j++)
 		{
 			GodDemonChangeJoinSlotCharUIController godDemonChangeJoinSlotCharUIController2 = m_defendCharList.get_Item(j);
-			int num3 = list2.get_Item(j);
-			int num4 = actor?._0024wiC(_1: false, num3) ?? 0;
-			godDemonChangeJoinSlotCharUIController2.UpdateView(actor, num3, CustomizedCharacterUIUtility.GetStaticActorPreview(m_detailType, num4) as StaticActor);
+			int p2 = list2.get_Item(j);
+			godDemonChangeJoinSlotCharUIController2.UpdateView(actor, p2, CustomizedCharacterUIUtility.GetStaticActorPreview(p2: actor?._0024sjC(p1: false, p2) ?? 0, p1: m_detailType) as StaticActor);
 			godDemonChangeJoinSlotCharUIController2.SetCanEdit(m_isEdit);
 		}
 	}
 
-	private void OpenEditTask(bool _1)
+	private void OpenEditTask(bool p1)
 	{
-		if (m_isEdit && m_actor != null && GodDemonUIUtil.IsGodDemon(m_actor._0024MIC()))
+		if (m_isEdit && m_actor != null && GodDemonUIUtil.IsGodDemon(m_actor._0024IJC()))
 		{
-			ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)m_actor._0024cFC());
-			int num = (_1 ? configDataCharacterBaseGodDemonInfo.AttackLinkSlotIds.get_Item(0) : configDataCharacterBaseGodDemonInfo.DefendLinkSlotIds.get_Item(0));
-			GodDemonChangeJoinUITask.StartTask(m_actor, null, new GodDemonChangeJoinIntentData(num, m_equipType, m_detailType, OnSlotCharChange, OnSlotCharChangeClose, m_formulationList, 100));
+			ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)m_actor._0024XgC());
+			int p2 = (p1 ? configDataCharacterBaseGodDemonInfo.AttackLinkSlotIds.get_Item(0) : configDataCharacterBaseGodDemonInfo.DefendLinkSlotIds.get_Item(0));
+			GodDemonChangeJoinUITask.StartTask(m_actor, null, new GodDemonChangeJoinIntentData(p2, m_equipType, m_detailType, OnSlotCharChange, OnSlotCharChangeClose, m_formulationList, 100));
 		}
 	}
 
-	private void OnSlotCharChange(int _1, int _1, int _1, int _1)
+	private void OnSlotCharChange(int p1, int p2, int p3, int p4)
 	{
 		if (EventOnSlotCharChange != null)
 		{
-			EventOnSlotCharChange(_1, _1, _1, _1);
+			EventOnSlotCharChange(p1, p2, p3, p4);
 		}
 	}
 
@@ -141,18 +139,18 @@ public class FormationActorEditorHunLianUIController : UIControllerBase
 		}
 	}
 
-	private GodDemonChangeJoinSlotCharUIController InstantSlotObj(GameObject _1)
+	private GodDemonChangeJoinSlotCharUIController InstantSlotObj(GameObject p1)
 	{
-		GodDemonChangeJoinSlotCharUIController godDemonChangeJoinSlotCharUIController = GameObjectUtility.AddControllerToGameObject<GodDemonChangeJoinSlotCharUIController>(GameObjectUtility.CloneGameObject(m_prefab, _1.transform).gameObject);
+		GodDemonChangeJoinSlotCharUIController godDemonChangeJoinSlotCharUIController = GameObjectUtility.AddControllerToGameObject<GodDemonChangeJoinSlotCharUIController>(GameObjectUtility.CloneGameObject(m_prefab, p1.transform).gameObject);
 		godDemonChangeJoinSlotCharUIController.EventOnSlotClick = ClickSlot;
 		return godDemonChangeJoinSlotCharUIController;
 	}
 
-	private void ClickSlot(GodDemonChangeJoinSlotCharUIController _1)
+	private void ClickSlot(GodDemonChangeJoinSlotCharUIController p1)
 	{
 		if (m_isEdit)
 		{
-			int slotId = _1.SlotId;
+			int slotId = p1.SlotId;
 			GodDemonChangeJoinUITask.StartTask(m_actor, null, new GodDemonChangeJoinIntentData(slotId, m_equipType, m_detailType, OnSlotCharChange, OnSlotCharChangeClose, m_formulationList, 100));
 		}
 	}

@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompRule : IBattleCompBase, IBattleEventProcessor
 {
-	IEnumerator _0024Sad();
+	IEnumerator _0024Tbd();
 
-	string _0024tad();
+	string _0024ubd();
 
-	BattleCamp _0024Tad();
+	BattleCamp _0024Ubd();
 
-	void _0024uad(BattleCamp _1);
+	void _0024vbd(BattleCamp p1);
 
-	void _0024Uad(BattleTeamBase _1);
+	void _0024Vbd(BattleTeamBase p1);
 
-	bool _0024vad(BattleTeamBase _1);
+	bool _0024wbd(BattleTeamBase p1);
 }

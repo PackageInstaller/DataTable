@@ -12,10 +12,10 @@ public class AttackForceGetProgressDetailItemUICtrl : UIControllerBase
 	[AutoBind("./ValueText2", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_forceGet;
 
-	public void SetInfo(int _1, int _1, int _1)
+	public void SetInfo(int p1, int p2, int p3)
 	{
-		string text = $"{_1}-{_1}";
-		m_moraleRange.SetTextSafely(text);
-		m_forceGet.SetTextSafely($"{_1:+#;-#;0}");
+		string p4 = $"{p1}-{p2}";
+		m_moraleRange.SetTextSafely(p4);
+		m_forceGet.SetTextSafely($"{p3:+#;-#;0}");
 	}
 }

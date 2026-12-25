@@ -229,15 +229,15 @@ public sealed class ConfigDataYunShanAreaInfo : IMessage<ConfigDataYunShanAreaIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
-	public void AddEventInProgress(int _1)
+	public void AddEventInProgress(int p1)
 	{
 		if (m_eventInProgress == null)
 		{
 			m_eventInProgress = new List<int>();
 		}
-		m_eventInProgress.Add(_1);
+		m_eventInProgress.Add(p1);
 	}
 
 	public IEnumerable<int> GetEventInProgress()
@@ -259,22 +259,22 @@ public sealed class ConfigDataYunShanAreaInfo : IMessage<ConfigDataYunShanAreaIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataYunShanAreaInfo(ConfigDataYunShanAreaInfo _1)
+	public ConfigDataYunShanAreaInfo(ConfigDataYunShanAreaInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EntryId_ = _1.EntryId_;
-		Type_ = _1.Type_;
-		UnlockEventId_ = _1.UnlockEventId_;
-		DelayDays_ = _1.DelayDays_;
-		Reward_ = _1.Reward_;
-		ScenePath_ = _1.ScenePath_;
-		CutInVideoID_ = _1.CutInVideoID_;
-		OutVideoID_ = _1.OutVideoID_;
-		LastEventId_ = _1.LastEventId_;
-		BackgroundMusic_ = _1.BackgroundMusic_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EntryId_ = p1.EntryId_;
+		Type_ = p1.Type_;
+		UnlockEventId_ = p1.UnlockEventId_;
+		DelayDays_ = p1.DelayDays_;
+		Reward_ = p1.Reward_;
+		ScenePath_ = p1.ScenePath_;
+		CutInVideoID_ = p1.CutInVideoID_;
+		OutVideoID_ = p1.OutVideoID_;
+		LastEventId_ = p1.LastEventId_;
+		BackgroundMusic_ = p1.BackgroundMusic_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -284,71 +284,71 @@ public sealed class ConfigDataYunShanAreaInfo : IMessage<ConfigDataYunShanAreaIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataYunShanAreaInfo);
+		return Equals(p1 as ConfigDataYunShanAreaInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataYunShanAreaInfo _1)
+	public bool Equals(ConfigDataYunShanAreaInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (UnlockEventId != _1.UnlockEventId)
+		if (UnlockEventId != p1.UnlockEventId)
 		{
 			return false;
 		}
-		if (DelayDays != _1.DelayDays)
+		if (DelayDays != p1.DelayDays)
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (ScenePath != _1.ScenePath)
+		if (ScenePath != p1.ScenePath)
 		{
 			return false;
 		}
-		if (CutInVideoID != _1.CutInVideoID)
+		if (CutInVideoID != p1.CutInVideoID)
 		{
 			return false;
 		}
-		if (OutVideoID != _1.OutVideoID)
+		if (OutVideoID != p1.OutVideoID)
 		{
 			return false;
 		}
-		if (LastEventId != _1.LastEventId)
+		if (LastEventId != p1.LastEventId)
 		{
 			return false;
 		}
-		if (BackgroundMusic != _1.BackgroundMusic)
+		if (BackgroundMusic != p1.BackgroundMusic)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -417,71 +417,71 @@ public sealed class ConfigDataYunShanAreaInfo : IMessage<ConfigDataYunShanAreaIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EntryId);
 		}
 		if (Type != YunShanAreaType.YunShanAreaType_Explore)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)Type);
 		}
 		if (UnlockEventId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(UnlockEventId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(UnlockEventId);
 		}
 		if (DelayDays != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DelayDays);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DelayDays);
 		}
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Reward);
 		}
 		if (ScenePath.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(ScenePath);
+			p1.WriteRawTag(66);
+			p1.WriteString(ScenePath);
 		}
 		if (CutInVideoID != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(CutInVideoID);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(CutInVideoID);
 		}
 		if (OutVideoID != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(OutVideoID);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(OutVideoID);
 		}
 		if (LastEventId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(LastEventId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(LastEventId);
 		}
 		if (BackgroundMusic.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(BackgroundMusic);
+			p1.WriteRawTag(98);
+			p1.WriteString(BackgroundMusic);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -545,108 +545,108 @@ public sealed class ConfigDataYunShanAreaInfo : IMessage<ConfigDataYunShanAreaIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataYunShanAreaInfo _1)
+	public void MergeFrom(ConfigDataYunShanAreaInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.EntryId != 0)
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.Type != YunShanAreaType.YunShanAreaType_Explore)
+			if (p1.Type != YunShanAreaType.YunShanAreaType_Explore)
 			{
-				Type = _1.Type;
+				Type = p1.Type;
 			}
-			if (_1.UnlockEventId != 0)
+			if (p1.UnlockEventId != 0)
 			{
-				UnlockEventId = _1.UnlockEventId;
+				UnlockEventId = p1.UnlockEventId;
 			}
-			if (_1.DelayDays != 0)
+			if (p1.DelayDays != 0)
 			{
-				DelayDays = _1.DelayDays;
+				DelayDays = p1.DelayDays;
 			}
-			if (_1.Reward != 0)
+			if (p1.Reward != 0)
 			{
-				Reward = _1.Reward;
+				Reward = p1.Reward;
 			}
-			if (_1.ScenePath.Length != 0)
+			if (p1.ScenePath.Length != 0)
 			{
-				ScenePath = _1.ScenePath;
+				ScenePath = p1.ScenePath;
 			}
-			if (_1.CutInVideoID != 0)
+			if (p1.CutInVideoID != 0)
 			{
-				CutInVideoID = _1.CutInVideoID;
+				CutInVideoID = p1.CutInVideoID;
 			}
-			if (_1.OutVideoID != 0)
+			if (p1.OutVideoID != 0)
 			{
-				OutVideoID = _1.OutVideoID;
+				OutVideoID = p1.OutVideoID;
 			}
-			if (_1.LastEventId != 0)
+			if (p1.LastEventId != 0)
 			{
-				LastEventId = _1.LastEventId;
+				LastEventId = p1.LastEventId;
 			}
-			if (_1.BackgroundMusic.Length != 0)
+			if (p1.BackgroundMusic.Length != 0)
 			{
-				BackgroundMusic = _1.BackgroundMusic;
+				BackgroundMusic = p1.BackgroundMusic;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 32u:
-				Type_ = (YunShanAreaType)_1.ReadEnum();
+				Type_ = (YunShanAreaType)p1.ReadEnum();
 				break;
 			case 40u:
-				UnlockEventId = _1.ReadInt32();
+				UnlockEventId = p1.ReadInt32();
 				break;
 			case 48u:
-				DelayDays = _1.ReadInt32();
+				DelayDays = p1.ReadInt32();
 				break;
 			case 56u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 66u:
-				ScenePath = string.Intern(_1.ReadString());
+				ScenePath = string.Intern(p1.ReadString());
 				break;
 			case 72u:
-				CutInVideoID = _1.ReadInt32();
+				CutInVideoID = p1.ReadInt32();
 				break;
 			case 80u:
-				OutVideoID = _1.ReadInt32();
+				OutVideoID = p1.ReadInt32();
 				break;
 			case 88u:
-				LastEventId = _1.ReadInt32();
+				LastEventId = p1.ReadInt32();
 				break;
 			case 98u:
-				BackgroundMusic = string.Intern(_1.ReadString());
+				BackgroundMusic = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

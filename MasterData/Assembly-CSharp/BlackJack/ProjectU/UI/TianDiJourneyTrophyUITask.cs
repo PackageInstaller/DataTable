@@ -58,22 +58,22 @@ public class TianDiJourneyTrophyUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_controllers;
 
-	public static bool CanOpen(bool _1)
+	public static bool CanOpen(bool p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		int _2 = 0;
-		if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_TiandiJourneyMilestone, out _2))
+		int p2 = 0;
+		if (!projectUPlayerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_TiandiJourneyMilestone, out p2))
 		{
-			if (_1)
+			if (p1)
 			{
-				CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
+				CommonUtility.ShowErroCodesStringInfoAndSpecial(p2);
 			}
 			return false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_TiandiJourney, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_TiandiJourney, p1))
 		{
 			return false;
 		}
@@ -87,7 +87,7 @@ public class TianDiJourneyTrophyUITask : UITask
 			return false;
 		}
 		bool flag = false;
-		if (CanOpen(_1: false))
+		if (CanOpen(p1: false))
 		{
 			foreach (MissionType missionType in m_missionTypeList)
 			{
@@ -98,20 +98,20 @@ public class TianDiJourneyTrophyUITask : UITask
 				}
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_TIANDIJOURNEY_TROPHY, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_TIANDIJOURNEY_TROPHY, flag ? 1 : 0);
 		return flag;
 	}
 
-	public static void StartTask(UIIntent _1, Action _1 = null)
+	public static void StartTask(UIIntent p1, Action p2 = null)
 	{
-		if (CanOpen(_1: true))
+		if (CanOpen(p1: true))
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(TianDiJourneyTrophyUITask).Name);
-			UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1);
+			UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(TianDiJourneyTrophyUITask).Name);
+			UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2);
 		}
 	}
 
-	public TianDiJourneyTrophyUITask(string _1)
+	public TianDiJourneyTrophyUITask(string p1)
 		: base("TianDiJourneyTrophyUITask")
 	{
 	}
@@ -158,9 +158,9 @@ public class TianDiJourneyTrophyUITask : UITask
 		}
 	}
 
-	private void OnMissionTypeConfirmAck(Task _1)
+	private void OnMissionTypeConfirmAck(Task p1)
 	{
-		MissionCompletedAllConfirmReqNetTask missionCompletedAllConfirmReqNetTask = _1 as MissionCompletedAllConfirmReqNetTask;
+		MissionCompletedAllConfirmReqNetTask missionCompletedAllConfirmReqNetTask = p1 as MissionCompletedAllConfirmReqNetTask;
 		m_sendMsgMissionTypes.Remove(missionCompletedAllConfirmReqNetTask.MissionType);
 		if (missionCompletedAllConfirmReqNetTask.Result == 0)
 		{
@@ -186,9 +186,9 @@ public class TianDiJourneyTrophyUITask : UITask
 		}
 	}
 
-	private void SendMissionTypeCompleteMsg(MissionType _1)
+	private void SendMissionTypeCompleteMsg(MissionType p1)
 	{
-		MissionCompletedAllConfirmReqNetTask missionCompletedAllConfirmReqNetTask = new MissionCompletedAllConfirmReqNetTask(_1);
+		MissionCompletedAllConfirmReqNetTask missionCompletedAllConfirmReqNetTask = new MissionCompletedAllConfirmReqNetTask(p1);
 		missionCompletedAllConfirmReqNetTask.EventOnStop += OnMissionTypeConfirmAck;
 		missionCompletedAllConfirmReqNetTask.Start();
 	}
@@ -199,10 +199,10 @@ public class TianDiJourneyTrophyUITask : UITask
 		{
 			return;
 		}
-		BusinessCardGetNetTask netTask = new BusinessCardGetNetTask(projectUPlayerContext.GamePlayer._0024ojD());
-		netTask.EventOnStop += (Task task) =>
+		BusinessCardGetNetTask netTask = new BusinessCardGetNetTask(projectUPlayerContext.GamePlayer._0024qkD());
+		netTask.EventOnStop += (Task p1) =>
 		{
-			if ((task as BusinessCardGetNetTask).Result != 0)
+			if ((p1 as BusinessCardGetNetTask).Result != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(netTask.Result);
 			}
@@ -222,15 +222,15 @@ public class TianDiJourneyTrophyUITask : UITask
 		SendUpdateBusinessCardMsg();
 	}
 
-	private static bool IsMissionWaitForComplete(MissionType _1)
+	private static bool IsMissionWaitForComplete(MissionType p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		foreach (ILBGamePlayerProcessingMissionBase item in projectUPlayerContext.GamePlayer._0024KxD())
+		foreach (ILBGamePlayerProcessingMissionBase item in projectUPlayerContext.GamePlayer._0024MyD())
 		{
-			if (item._0024RHe().MissionType == _1 && item._0024tHe())
+			if (item._0024Gje().MissionType == p1 && item._0024ije())
 			{
 				return true;
 			}
@@ -238,18 +238,18 @@ public class TianDiJourneyTrophyUITask : UITask
 		return false;
 	}
 
-	private void OnBackBtnClick(UIControllerBase _1)
+	private void OnBackBtnClick(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
 		Pause();
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_TiandiJourneyMilestone);
 	}
 
-	private void OnTianDiJourneyBtnClick(UIControllerBase _1)
+	private void OnTianDiJourneyBtnClick(UIControllerBase p1)
 	{
 		TianDiJourneyUITask.StartTask(m_currIntent, () =>
 		{

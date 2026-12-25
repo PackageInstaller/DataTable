@@ -1,0 +1,219 @@
+using System;
+using System.Diagnostics;
+using Google.Protobuf;
+using Google.Protobuf.Collections;
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+[Serializable]
+public sealed class ConfigDataSelfSelectedBoxInfo : IMessage<ConfigDataSelfSelectedBoxInfo>, IMessage, IEquatable<ConfigDataSelfSelectedBoxInfo>, IDeepCloneable<ConfigDataSelfSelectedBoxInfo>
+{
+	private static readonly MessageParser<ConfigDataSelfSelectedBoxInfo> _parser = new MessageParser<ConfigDataSelfSelectedBoxInfo>(() => new ConfigDataSelfSelectedBoxInfo());
+
+	private UnknownFieldSet _unknownFields;
+
+	public const int IDFieldNumber = 2;
+
+	private int ID_;
+
+	public const int InnerItemsFieldNumber = 3;
+
+	private static readonly FieldCodec<ItemInfo> _repeated_InnerItems_codec = FieldCodec.ForMessage(26u, ItemInfo.Parser);
+
+	private RepeatedField<ItemInfo> InnerItems_ = CommonFields.DefaultItemInfos;
+
+	[DebuggerNonUserCode]
+	public static MessageParser<ConfigDataSelfSelectedBoxInfo> Parser => _parser;
+
+	[DebuggerNonUserCode]
+	public static MessageDescriptor Descriptor => ConfigDataSelfSelectedBoxInfoReflection.Descriptor.MessageTypes.get_Item(0);
+
+	[DebuggerNonUserCode]
+	MessageDescriptor IMessage.Descriptor => Descriptor;
+
+	[DebuggerNonUserCode]
+	public int ID
+	{
+		get
+		{
+			return ID_;
+		}
+		set
+		{
+			ID_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public RepeatedField<ItemInfo> InnerItems => InnerItems_;
+
+	[DebuggerNonUserCode]
+	public ConfigDataSelfSelectedBoxInfo()
+	{
+	}
+
+	[DebuggerNonUserCode]
+	public ConfigDataSelfSelectedBoxInfo(ConfigDataSelfSelectedBoxInfo p1)
+		: this()
+	{
+		ID_ = p1.ID_;
+		InnerItems_ = p1.InnerItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public ConfigDataSelfSelectedBoxInfo Clone()
+	{
+		return new ConfigDataSelfSelectedBoxInfo(this);
+	}
+
+	[DebuggerNonUserCode]
+	public override bool Equals(object p1)
+	{
+		return Equals(p1 as ConfigDataSelfSelectedBoxInfo);
+	}
+
+	[DebuggerNonUserCode]
+	public bool Equals(ConfigDataSelfSelectedBoxInfo p1)
+	{
+		if (p1 == null)
+		{
+			return false;
+		}
+		if (p1 == this)
+		{
+			return true;
+		}
+		if (ID != p1.ID)
+		{
+			return false;
+		}
+		if (!InnerItems_.Equals(p1.InnerItems_))
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, p1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public override int GetHashCode()
+	{
+		int num = 1;
+		if (ID != 0)
+		{
+			num ^= ID.GetHashCode();
+		}
+		num ^= InnerItems_.GetHashCode();
+		if (_unknownFields != null)
+		{
+			num ^= _unknownFields.GetHashCode();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public override string ToString()
+	{
+		return JsonFormatter.ToDiagnosticString(this);
+	}
+
+	[DebuggerNonUserCode]
+	public void WriteTo(CodedOutputStream p1)
+	{
+		if (ID != 0)
+		{
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
+		}
+		InnerItems_.WriteTo(p1, _repeated_InnerItems_codec);
+		if (_unknownFields != null)
+		{
+			_unknownFields.WriteTo(p1);
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public int CalculateSize()
+	{
+		int num = 0;
+		if (ID != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeInt32Size(ID);
+		}
+		num += InnerItems_.CalculateSize(_repeated_InnerItems_codec);
+		if (_unknownFields != null)
+		{
+			num += _unknownFields.CalculateSize();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(ConfigDataSelfSelectedBoxInfo p1)
+	{
+		if (p1 == null)
+		{
+			return;
+		}
+		if (p1.ID != 0)
+		{
+			ID = p1.ID;
+		}
+		if (InnerItems_ == CommonFields.DefaultItemInfos)
+		{
+			InnerItems_ = CommonFields.TempItemInfos;
+			InnerItems_.Add(p1.InnerItems_);
+			if (InnerItems_.Count != 0)
+			{
+				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
+			}
+			else
+			{
+				InnerItems_ = CommonFields.DefaultItemInfos;
+			}
+		}
+		else
+		{
+			InnerItems_.Add(p1.InnerItems_);
+		}
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(CodedInputStream p1)
+	{
+		uint num;
+		while ((num = p1.ReadTag()) != 0)
+		{
+			switch (num)
+			{
+			default:
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
+				break;
+			case 16u:
+				ID = p1.ReadInt32();
+				break;
+			case 26u:
+				if (InnerItems_ == CommonFields.DefaultItemInfos)
+				{
+					InnerItems_ = CommonFields.TempItemInfos;
+					InnerItems_.AddEntriesFrom(p1, _repeated_InnerItems_codec);
+					if (InnerItems_.Count != 0)
+					{
+						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
+					}
+					else
+					{
+						InnerItems_ = CommonFields.DefaultItemInfos;
+					}
+				}
+				else
+				{
+					InnerItems_.AddEntriesFrom(p1, _repeated_InnerItems_codec);
+				}
+				break;
+			}
+		}
+	}
+}

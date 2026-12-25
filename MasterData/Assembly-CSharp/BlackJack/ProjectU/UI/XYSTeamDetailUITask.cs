@@ -13,7 +13,7 @@ using Google.Protobuf.Collections;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask).Name)
+public class XYSTeamDetailUITask(string p1) : UITask(typeof(XYSTeamDetailUITask).Name)
 {
 	private enum PipeLineStateMaskType
 	{
@@ -76,7 +76,7 @@ public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask)
 			{
 				return m_selectHeroTreasures;
 			}
-			IEnumerable<KeyValuePair<int, int>> gameTreasureCards = m_playerContext.GamePlayer._0024EoD(XuanYuanSwordTowerClimbData.Instance.TowerId).GetGameTreasureCards();
+			IEnumerable<KeyValuePair<int, int>> gameTreasureCards = m_playerContext.GamePlayer._0024GpD(XuanYuanSwordTowerClimbData.Instance.TowerId).GetGameTreasureCards();
 			int charId = m_mainController.m_currentSelectHeroItemUIController.m_heroItemInfo.CharId;
 			foreach (KeyValuePair<int, int> item in gameTreasureCards)
 			{
@@ -94,9 +94,9 @@ public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static XYSTeamDetailUITask StartUITask(UIIntentReturnable _1, Action _1 = null)
+	public static XYSTeamDetailUITask StartUITask(UIIntentReturnable p1, Action p2 = null)
 	{
-		if (!(UIManager.Instance.StartUITask(_1, _1: true, _1: false, _1) is XYSTeamDetailUITask result))
+		if (!(UIManager.Instance.StartUITask(p1, p2: true, p3: false, p2) is XYSTeamDetailUITask result))
 		{
 			Debug.LogError("start XYSTreasureCardUITask Error!");
 			return null;
@@ -110,17 +110,17 @@ public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask)
 		UIUtility.SetLayerProperty(MainLayer, 100);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_currPipeLineCtx = GetPipeLineCtx();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void ClearContextOnPause()
@@ -223,9 +223,9 @@ public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask)
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = _1 as UIIntentReturnable;
+		UIIntentReturnable uIIntentReturnable = p1 as UIIntentReturnable;
 		m_isInClimbTower = uIIntentReturnable.GetStructParam<int>("IsInTowerClimb") == 1;
 		m_initSelectCharId = uIIntentReturnable.GetStructParam<int>("SelectCharId");
 		EnablePipelineStateMask(PipeLineStateMaskType.TeamDetailInit);
@@ -258,19 +258,19 @@ public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask)
 	{
 		m_mainController.SetButtonClickListener("m_backButton", OnBackBtnClick);
 		m_mainController.SetButtonClickListener("m_explainButton", OnExplainBtnClick);
-		m_mainController.SetToggleValueChangedListener("m_heroDetailToggle", (UIControllerBase uIControllerBase, bool flag) =>
+		m_mainController.SetToggleValueChangedListener("m_heroDetailToggle", (UIControllerBase p1, bool p2) =>
 		{
-			OnToggleClick(TeamDetailToggleType.HeroDetail, flag);
+			OnToggleClick(TeamDetailToggleType.HeroDetail, p2);
 		});
-		m_mainController.SetToggleValueChangedListener("m_heroTreasureToggle", (UIControllerBase uIControllerBase, bool flag) =>
+		m_mainController.SetToggleValueChangedListener("m_heroTreasureToggle", (UIControllerBase p1, bool p2) =>
 		{
-			OnToggleClick(TeamDetailToggleType.Treasure, flag);
+			OnToggleClick(TeamDetailToggleType.Treasure, p2);
 		});
 		m_mainController.EventOnHeroItemClick += OnHeroItemClick;
 		m_mainController.EventOnSkillItemClick += OnSkillItemClick;
 		m_mainController.m_skillDescUIControllder.EventOnClose += OnSKillDescBackBtnClick;
 		m_mainController.EventOnTreasureItemClick += OnTreasureItemClick;
-		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024wob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void UnRegisterListener()
@@ -279,7 +279,7 @@ public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask)
 		m_mainController.EventOnSkillItemClick -= OnSkillItemClick;
 		m_mainController.m_skillDescUIControllder.EventOnClose -= OnSKillDescBackBtnClick;
 		m_mainController.EventOnTreasureItemClick -= OnTreasureItemClick;
-		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void OnReconnectPlayerInfoInitEnd()
@@ -290,7 +290,7 @@ public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask)
 		}
 	}
 
-	private void OnBackBtnClick(UIControllerBase _1)
+	private void OnBackBtnClick(UIControllerBase p1)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
@@ -299,24 +299,24 @@ public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask)
 		}, FadeStyle.Black, -1f, 0f);
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_ClimbTowerTeam);
 	}
 
-	private void OnToggleClick(TeamDetailToggleType _1, bool _1)
+	private void OnToggleClick(TeamDetailToggleType p1, bool p2)
 	{
-		if (_1 && _1 != m_currentToggleType)
+		if (p2 && p1 != m_currentToggleType)
 		{
-			m_currentToggleType = _1;
+			m_currentToggleType = p1;
 			EnablePipelineStateMask(PipeLineStateMaskType.ToggleCLick);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnHeroItemClick(BaseHeroItemUIController _1)
+	private void OnHeroItemClick(BaseHeroItemUIController p1)
 	{
-		XYSHeroItemUIController xYSHeroItemUIController = _1 as XYSHeroItemUIController;
+		XYSHeroItemUIController xYSHeroItemUIController = p1 as XYSHeroItemUIController;
 		if (xYSHeroItemUIController == null)
 		{
 			Debug.LogError("XYSHeroItemUIController is null");
@@ -327,24 +327,24 @@ public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask)
 		}
 	}
 
-	private void OnSkillItemClick(CharacterSkillItemUIController _1)
+	private void OnSkillItemClick(CharacterSkillItemUIController p1)
 	{
-		Debug.Log($"skillItemUIController click skillId: {_1.SkillId.ToString()}");
-		if (_1.SkillId > 0)
+		Debug.Log($"skillItemUIController click skillId: {p1.SkillId.ToString()}");
+		if (p1.SkillId > 0)
 		{
-			m_mainController.m_skillDescUIControllder.ShowSkillDesc(_1.SkillId, _1.SkillType);
+			m_mainController.m_skillDescUIControllder.ShowSkillDesc(p1.SkillId, p1.SkillType);
 		}
 	}
 
 	private void OnSKillDescBackBtnClick()
 	{
-		m_mainController.m_skillDescUIControllder.SetActiveSafely(_1: false);
+		m_mainController.m_skillDescUIControllder.SetActiveSafely(p2: false);
 	}
 
-	private void OnTreasureItemClick(UIControllerBase _1)
+	private void OnTreasureItemClick(UIControllerBase p1)
 	{
 		Debug.Log("OnTreasureItemClick");
-		XYSTreasureCardItemUIController xYSTreasureCardItemUIController = _1 as XYSTreasureCardItemUIController;
+		XYSTreasureCardItemUIController xYSTreasureCardItemUIController = p1 as XYSTreasureCardItemUIController;
 		if (xYSTreasureCardItemUIController == null)
 		{
 			Debug.LogError("treasureItemUIController is null");
@@ -361,38 +361,38 @@ public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask)
 		ReturnPrevUITask();
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 
-	private void SelectHeroItem(XYSHeroItemUIController _1)
+	private void SelectHeroItem(XYSHeroItemUIController p1)
 	{
-		m_mainController.SetSelectHero(_1);
+		m_mainController.SetSelectHero(p1);
 		EnablePipelineStateMask(PipeLineStateMaskType.CharacterClick);
 		StartUpdatePipeLine();
 	}
 
-	private void LoadInTowerActorData(RepeatedField<int> _1)
+	private void LoadInTowerActorData(RepeatedField<int> p1)
 	{
-		IEnumerable<int> deadCharIds = m_playerContext.GamePlayer._0024EoD(XuanYuanSwordTowerClimbData.Instance.TowerId).GetDeadCharIds();
-		IEnumerable<int> formationCharIds = m_playerContext.GamePlayer._0024EoD(XuanYuanSwordTowerClimbData.Instance.TowerId).GetFormationCharIds();
-		foreach (int item in _1)
+		IEnumerable<int> deadCharIds = m_playerContext.GamePlayer._0024GpD(XuanYuanSwordTowerClimbData.Instance.TowerId).GetDeadCharIds();
+		IEnumerable<int> formationCharIds = m_playerContext.GamePlayer._0024GpD(XuanYuanSwordTowerClimbData.Instance.TowerId).GetFormationCharIds();
+		foreach (int item in p1)
 		{
 			if (formationCharIds.Contains(item))
 			{
 				if (!deadCharIds.Contains(item))
 				{
-					m_liveStaticActors.Add(m_playerContext.GamePlayer._0024EoD(XuanYuanSwordTowerClimbData.Instance.TowerId).GetStaticActor(item));
+					m_liveStaticActors.Add(m_playerContext.GamePlayer._0024GpD(XuanYuanSwordTowerClimbData.Instance.TowerId).GetStaticActor(item));
 				}
 				else
 				{
-					m_deadStaticActors.Add(m_playerContext.GamePlayer._0024EoD(XuanYuanSwordTowerClimbData.Instance.TowerId).GetStaticActor(item));
+					m_deadStaticActors.Add(m_playerContext.GamePlayer._0024GpD(XuanYuanSwordTowerClimbData.Instance.TowerId).GetStaticActor(item));
 				}
 			}
 		}
@@ -410,18 +410,18 @@ public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask)
 		}
 	}
 
-	private void LoadPreviewActorData(RepeatedField<int> _1)
+	private void LoadPreviewActorData(RepeatedField<int> p1)
 	{
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			IStaticActor staticActor = m_playerContext.GamePlayer._0024PUd(XuanYuanSwordTowerClimbData.Instance.TowerId, item);
-			if (m_playerContext.GamePlayer._0024qUd(XuanYuanSwordTowerClimbData.Instance.TowerId, item))
+			IStaticActor p2 = m_playerContext.GamePlayer._0024RVd(XuanYuanSwordTowerClimbData.Instance.TowerId, item);
+			if (m_playerContext.GamePlayer._0024sVd(XuanYuanSwordTowerClimbData.Instance.TowerId, item))
 			{
-				m_heroItemInfos.Add(new XYSHeroInfo(staticActor, XuanYuanSwordTowerClimbData.Instance.TowerId));
+				m_heroItemInfos.Add(new XYSHeroInfo(p2, XuanYuanSwordTowerClimbData.Instance.TowerId));
 			}
 			else
 			{
-				m_heroItemInfos.Add(new XYSHeroInfo(staticActor, XuanYuanSwordTowerClimbData.Instance.TowerId, HeroItemState.Lock));
+				m_heroItemInfos.Add(new XYSHeroInfo(p2, XuanYuanSwordTowerClimbData.Instance.TowerId, HeroItemState.Lock));
 			}
 		}
 	}
@@ -431,7 +431,7 @@ public class XYSTeamDetailUITask(string _1) : UITask(typeof(XYSTeamDetailUITask)
 		m_currentToggleType = TeamDetailToggleType.HeroDetail;
 		m_mainController.m_heroDetailToggle.isOn = true;
 		m_mainController.m_heroTreasureToggle.isOn = false;
-		m_mainController.m_treasureDescUIController.SetActiveSafely(_1: false);
-		m_mainController.m_skillDescUIControllder.SetActiveSafely(_1: false);
+		m_mainController.m_treasureDescUIController.SetActiveSafely(p2: false);
+		m_mainController.m_skillDescUIControllder.SetActiveSafely(p2: false);
 	}
 }

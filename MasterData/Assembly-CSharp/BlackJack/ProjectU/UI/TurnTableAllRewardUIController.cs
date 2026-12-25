@@ -15,13 +15,13 @@ namespace BlackJack.ProjectU.UI;
 
 public class TurnTableAllRewardUIController : UIControllerBase
 {
-	private struct STTurnRewardInfo(BagItem _1, bool _1, int _1)
+	private struct STTurnRewardInfo(BagItem p1, bool p2, int p3)
 	{
-		public BagItem m_item = _1;
+		public BagItem m_item = p1;
 
-		public int m_weight = _1;
+		public int m_weight = p3;
 
-		public bool m_haveGot = _1;
+		public bool m_haveGot = p2;
 	}
 
 	private Comparison<STTurnRewardInfo> m_comparison;
@@ -30,44 +30,44 @@ public class TurnTableAllRewardUIController : UIControllerBase
 
 	private List<STTurnRewardInfo> m_rewards = new List<STTurnRewardInfo>(10);
 
-	public void ShowTurnPoolRewards(GameObject _1, ulong _1)
+	public void ShowTurnPoolRewards(GameObject p1, ulong p2)
 	{
-		m_itemParent = _1;
+		m_itemParent = p1;
 		GameObjectUtility.SetGameObjectChildrenActiveCount(m_itemParent, 0);
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = projectUPlayerContext.GamePlayer._0024vYD(_1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = projectUPlayerContext.GamePlayer._0024xZD(p2);
 		if (iLBOperationalActivityBase == null)
 		{
 			return;
 		}
 		LBTurntableOperationalActivityBase lBTurntableOperationalActivityBase = iLBOperationalActivityBase as LBTurntableOperationalActivityBase;
-		int num = lBTurntableOperationalActivityBase?._0024bje() ?? 0;
-		ConfigDataFateTurntablePool configDataFateTurntablePool = ConfigDataLoader.Instance.GetConfigDataFateTurntablePool(num);
+		int p3 = lBTurntableOperationalActivityBase?._0024qke() ?? 0;
+		ConfigDataFateTurntablePool configDataFateTurntablePool = ConfigDataLoader.Instance.GetConfigDataFateTurntablePool(p3);
 		if (lBTurntableOperationalActivityBase == null || configDataFateTurntablePool == null || null == m_itemParent)
 		{
 			return;
 		}
 		RepeatedField<int> poolConf = configDataFateTurntablePool.PoolConf;
-		int num2 = 0;
+		int num = 0;
 		m_rewards.Clear();
 		if (m_comparison == null)
 		{
 			m_comparison = CompareItem;
 		}
-		for (int num3 = poolConf.Count - 1; num3 >= 0; num3--)
+		for (int num2 = poolConf.Count - 1; num2 >= 0; num2--)
 		{
-			ConfigDataFateTurntableRewardInfo configDataFateTurntableRewardInfo = ConfigDataLoader.Instance.GetConfigDataFateTurntableRewardInfo(poolConf.get_Item(num3));
-			bool flag = lBTurntableOperationalActivityBase._0024Aje().Contains(configDataFateTurntableRewardInfo.ID);
+			ConfigDataFateTurntableRewardInfo configDataFateTurntableRewardInfo = ConfigDataLoader.Instance.GetConfigDataFateTurntableRewardInfo(poolConf.get_Item(num2));
+			bool p4 = lBTurntableOperationalActivityBase._0024Pke().Contains(configDataFateTurntableRewardInfo.ID);
 			if (configDataFateTurntableRewardInfo != null)
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(configDataFateTurntableRewardInfo.Reward, out var _2);
-				num2 = ((!(configDataFateTurntableRewardInfo.Title == "SSR")) ? ((configDataFateTurntableRewardInfo.Title == "SR") ? 1 : ((configDataFateTurntableRewardInfo.Title == "R") ? 2 : 3)) : 0);
-				if (_2 != null && _2.Count > 0)
+				CommonLogicUtil.ConvertDropIdToBagItemBase(configDataFateTurntableRewardInfo.Reward, out var p5);
+				num = ((!(configDataFateTurntableRewardInfo.Title == "SSR")) ? ((configDataFateTurntableRewardInfo.Title == "SR") ? 1 : ((configDataFateTurntableRewardInfo.Title == "R") ? 2 : 3)) : 0);
+				if (p5 != null && p5.Count > 0)
 				{
-					m_rewards.Add(new STTurnRewardInfo(_2.get_Item(0), flag, num2));
+					m_rewards.Add(new STTurnRewardInfo(p5.get_Item(0), p4, num));
 				}
 			}
 		}
@@ -77,20 +77,20 @@ public class TurnTableAllRewardUIController : UIControllerBase
 		{
 			STTurnRewardInfo sTTurnRewardInfo = m_rewards.get_Item(i);
 			Transform child = m_itemParent.transform.GetChild(i);
-			child.gameObject.SetActiveSafely(_1: true);
+			child.gameObject.SetActiveSafely(p2: true);
 			child.gameObject.GetOrAddComponent<OPATTurnTableRewardItemUIController>().ShowItemInfo(sTTurnRewardInfo.m_item, sTTurnRewardInfo.m_haveGot);
 		}
 	}
 
-	private int CompareItem(STTurnRewardInfo _1, STTurnRewardInfo _1)
+	private int CompareItem(STTurnRewardInfo p1, STTurnRewardInfo p2)
 	{
-		if (_1.m_weight != _1.m_weight)
+		if (p1.m_weight != p2.m_weight)
 		{
-			return _1.m_weight - _1.m_weight;
+			return p1.m_weight - p2.m_weight;
 		}
-		if (_1.m_item != null && _1.m_item != null)
+		if (p1.m_item != null && p2.m_item != null)
 		{
-			return _1.m_item.m_itemId - _1.m_item.m_itemId;
+			return p1.m_item.m_itemId - p2.m_item.m_itemId;
 		}
 		return 0;
 	}

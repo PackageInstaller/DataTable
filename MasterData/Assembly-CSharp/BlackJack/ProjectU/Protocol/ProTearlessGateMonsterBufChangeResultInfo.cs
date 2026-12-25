@@ -78,13 +78,13 @@ public sealed class ProTearlessGateMonsterBufChangeResultInfo : IMessage<ProTear
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateMonsterBufChangeResultInfo(ProTearlessGateMonsterBufChangeResultInfo _1)
+	public ProTearlessGateMonsterBufChangeResultInfo(ProTearlessGateMonsterBufChangeResultInfo p1)
 		: this()
 	{
-		BasicResultInfo_ = ((_1.BasicResultInfo_ != null) ? _1.BasicResultInfo_.Clone() : null);
-		IsAdd_ = _1.IsAdd_;
-		BufId_ = _1.BufId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BasicResultInfo_ = ((p1.BasicResultInfo_ != null) ? p1.BasicResultInfo_.Clone() : null);
+		IsAdd_ = p1.IsAdd_;
+		BufId_ = p1.BufId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProTearlessGateMonsterBufChangeResultInfo : IMessage<ProTear
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateMonsterBufChangeResultInfo);
+		return Equals(p1 as ProTearlessGateMonsterBufChangeResultInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateMonsterBufChangeResultInfo _1)
+	public bool Equals(ProTearlessGateMonsterBufChangeResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(BasicResultInfo, _1.BasicResultInfo))
+		if (!object.Equals(BasicResultInfo, p1.BasicResultInfo))
 		{
 			return false;
 		}
-		if (IsAdd != _1.IsAdd)
+		if (IsAdd != p1.IsAdd)
 		{
 			return false;
 		}
-		if (BufId != _1.BufId)
+		if (BufId != p1.BufId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProTearlessGateMonsterBufChangeResultInfo : IMessage<ProTear
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BasicResultInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(BasicResultInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(BasicResultInfo);
 		}
 		if (IsAdd)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsAdd);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsAdd);
 		}
 		if (BufId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BufId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BufId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class ProTearlessGateMonsterBufChangeResultInfo : IMessage<ProTear
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateMonsterBufChangeResultInfo _1)
+	public void MergeFrom(ProTearlessGateMonsterBufChangeResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.BasicResultInfo_ != null)
+		if (p1.BasicResultInfo_ != null)
 		{
 			if (BasicResultInfo_ == null)
 			{
 				BasicResultInfo_ = new ProTearlessGateResultInfo();
 			}
-			BasicResultInfo.MergeFrom(_1.BasicResultInfo);
+			BasicResultInfo.MergeFrom(p1.BasicResultInfo);
 		}
-		if (_1.IsAdd)
+		if (p1.IsAdd)
 		{
-			IsAdd = _1.IsAdd;
+			IsAdd = p1.IsAdd;
 		}
-		if (_1.BufId != 0)
+		if (p1.BufId != 0)
 		{
-			BufId = _1.BufId;
+			BufId = p1.BufId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (BasicResultInfo_ == null)
 				{
 					BasicResultInfo_ = new ProTearlessGateResultInfo();
 				}
-				_1.ReadMessage(BasicResultInfo_);
+				p1.ReadMessage(BasicResultInfo_);
 				break;
 			case 16u:
-				IsAdd = _1.ReadBool();
+				IsAdd = p1.ReadBool();
 				break;
 			case 24u:
-				BufId = _1.ReadInt32();
+				BufId = p1.ReadInt32();
 				break;
 			}
 		}

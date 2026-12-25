@@ -6,10 +6,10 @@ public class EnchantmentSetApplyReq : NetWorkTaskBase
 
 	private int m_index;
 
-	public EnchantmentSetApplyReq(int _1, int _1)
+	public EnchantmentSetApplyReq(int p1, int p2)
 	{
-		m_charId = _1;
-		m_index = _1;
+		m_charId = p1;
+		m_index = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -35,9 +35,9 @@ public class EnchantmentSetApplyReq : NetWorkTaskBase
 		base.OnGameServerDisconnected();
 	}
 
-	private void OnEnchantmentSetApplyAck(int _1)
+	private void OnEnchantmentSetApplyAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 }

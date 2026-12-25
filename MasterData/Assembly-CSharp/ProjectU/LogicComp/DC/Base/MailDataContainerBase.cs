@@ -11,47 +11,47 @@ public class MailDataContainerBase : IMailDataContainerBase
 
 	protected MailDataSectionBase m_ds;
 
-	public void Init(MailDataSectionBase _1)
+	public void Init(MailDataSectionBase p1)
 	{
-		m_ds = _1;
+		m_ds = p1;
 	}
 
 	public void ClearInitedData()
 	{
-		m_ds.m_mailCache._0024Enb();
+		m_ds.m_mailCache._0024KNb();
 		m_ds.m_instanceId2CacheIndex.Clear();
 	}
 
-	public Mail AddMail(Mail _1)
+	public Mail AddMail(Mail p1)
 	{
-		int value = m_ds.m_mailCache._0024Bnb(_1);
-		m_ds.m_instanceId2CacheIndex.Add(_1.InstanceId, value);
-		m_ds._0024uGd();
-		return _1;
+		int value = m_ds.m_mailCache._0024HNb(p1);
+		m_ds.m_instanceId2CacheIndex.Add(p1.InstanceId, value);
+		m_ds._0024wHd();
+		return p1;
 	}
 
-	public void RemoveMail(ulong _1)
+	public void RemoveMail(ulong p1)
 	{
-		if (m_ds.m_instanceId2CacheIndex.ContainsKey(_1))
+		if (m_ds.m_instanceId2CacheIndex.ContainsKey(p1))
 		{
-			int num = m_ds.m_instanceId2CacheIndex.get_Item(_1);
-			m_ds.m_mailCache._0024Cnb(num);
-			m_ds._0024uGd();
+			int p2 = m_ds.m_instanceId2CacheIndex.get_Item(p1);
+			m_ds.m_mailCache._0024INb(p2);
+			m_ds._0024wHd();
 		}
 	}
 
 	public void ClearMailBox()
 	{
-		m_ds.m_mailCache._0024Enb();
+		m_ds.m_mailCache._0024KNb();
 		m_ds.m_instanceId2CacheIndex.Clear();
-		m_ds._0024uGd();
+		m_ds._0024wHd();
 	}
 
-	public Mail FindMailByTemplateId(int _1)
+	public Mail FindMailByTemplateId(int p1)
 	{
-		foreach (Mail item in m_ds.m_mailCache._0024Fnb())
+		foreach (Mail item in m_ds.m_mailCache._0024LNb())
 		{
-			if (item._0024THd() == _1)
+			if (item._0024VId() == p1)
 			{
 				return item;
 			}
@@ -59,45 +59,45 @@ public class MailDataContainerBase : IMailDataContainerBase
 		return null;
 	}
 
-	public Mail FindMail(ulong _1)
+	public Mail FindMail(ulong p1)
 	{
-		if (m_ds.m_instanceId2CacheIndex.ContainsKey(_1))
+		if (m_ds.m_instanceId2CacheIndex.ContainsKey(p1))
 		{
-			int num = m_ds.m_instanceId2CacheIndex.get_Item(_1);
-			return m_ds.m_mailCache._0024enb(num).Data;
+			int p2 = m_ds.m_instanceId2CacheIndex.get_Item(p1);
+			return m_ds.m_mailCache._0024kNb(p2).Data;
 		}
 		return null;
 	}
 
-	public void ReadMail(ulong _1, DateTime _1)
+	public void ReadMail(ulong p1, DateTime p2)
 	{
-		if (m_ds.m_instanceId2CacheIndex.ContainsKey(_1))
+		if (m_ds.m_instanceId2CacheIndex.ContainsKey(p1))
 		{
-			int num = m_ds.m_instanceId2CacheIndex.get_Item(_1);
-			UpdateCache<Mail> updateCache = m_ds.m_mailCache._0024enb(num);
-			updateCache.Data._0024Mjb();
-			updateCache.Data.ReadTime = _1;
+			int p3 = m_ds.m_instanceId2CacheIndex.get_Item(p1);
+			UpdateCache<Mail> updateCache = m_ds.m_mailCache._0024kNb(p3);
+			updateCache.Data._0024SJb();
+			updateCache.Data.ReadTime = p2;
 			updateCache.Dirty = true;
-			m_ds._0024uGd();
+			m_ds._0024wHd();
 		}
 	}
 
-	public void SetGotAttachments(ulong _1)
+	public void SetGotAttachments(ulong p1)
 	{
-		if (m_ds.m_instanceId2CacheIndex.ContainsKey(_1))
+		if (m_ds.m_instanceId2CacheIndex.ContainsKey(p1))
 		{
-			int num = m_ds.m_instanceId2CacheIndex.get_Item(_1);
-			UpdateCache<Mail> updateCache = m_ds.m_mailCache._0024enb(num);
-			updateCache.Data._0024Ljb();
+			int p2 = m_ds.m_instanceId2CacheIndex.get_Item(p1);
+			UpdateCache<Mail> updateCache = m_ds.m_mailCache._0024kNb(p2);
+			updateCache.Data._0024RJb();
 			updateCache.Dirty = true;
-			m_ds._0024uGd();
+			m_ds._0024wHd();
 		}
 	}
 
-	public void SetGlobalMailId(int _1)
+	public void SetGlobalMailId(int p1)
 	{
-		m_ds.m_globalMailId = _1;
-		m_ds._0024uGd();
+		m_ds.m_globalMailId = p1;
+		m_ds._0024wHd();
 	}
 
 	public int GlobalMailId()
@@ -108,7 +108,7 @@ public class MailDataContainerBase : IMailDataContainerBase
 	public Mail GetFirstMail()
 	{
 		Mail mail = null;
-		foreach (Mail item in m_ds.m_mailCache._0024Fnb())
+		foreach (Mail item in m_ds.m_mailCache._0024LNb())
 		{
 			if (mail == null)
 			{
@@ -129,6 +129,6 @@ public class MailDataContainerBase : IMailDataContainerBase
 
 	public List<Mail> GetMails()
 	{
-		return m_ds.m_mailCache._0024fnb();
+		return m_ds.m_mailCache._0024lNb();
 	}
 }

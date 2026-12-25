@@ -6,10 +6,10 @@ public sealed class TaiWuXiShuaiCaptureLeaveNetTask : NetWorkTaskBase<TaiWuXiShu
 
 	private readonly long m_sessionId;
 
-	public TaiWuXiShuaiCaptureLeaveNetTask(int _1, long _1)
+	public TaiWuXiShuaiCaptureLeaveNetTask(int p1, long p2)
 	{
-		m_entryId = _1;
-		m_sessionId = _1;
+		m_entryId = p1;
+		m_sessionId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,11 +29,11 @@ public sealed class TaiWuXiShuaiCaptureLeaveNetTask : NetWorkTaskBase<TaiWuXiShu
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnAck(int _1, int _1, long _1)
+	private void OnAck(int p1, int p2, long p3)
 	{
-		if (_1 == m_entryId && _1 == m_sessionId)
+		if (p2 == m_entryId && p3 == m_sessionId)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

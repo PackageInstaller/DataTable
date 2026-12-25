@@ -111,7 +111,7 @@ public sealed class ConfigDataGuildBattleFetterInfo : IMessage<ConfigDataGuildBa
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024Shb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -126,7 +126,7 @@ public sealed class ConfigDataGuildBattleFetterInfo : IMessage<ConfigDataGuildBa
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024Shb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGuildBattleFetterInfo()
@@ -134,16 +134,16 @@ public sealed class ConfigDataGuildBattleFetterInfo : IMessage<ConfigDataGuildBa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGuildBattleFetterInfo(ConfigDataGuildBattleFetterInfo _1)
+	public ConfigDataGuildBattleFetterInfo(ConfigDataGuildBattleFetterInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FetterAttrType_ = _1.FetterAttrType_;
-		UnlockActorCount_ = _1.UnlockActorCount_;
-		BattleEventTriggerId_ = _1.BattleEventTriggerId_;
-		TitleStrKey_ = _1.TitleStrKey_;
-		DescriptionStrKey_ = _1.DescriptionStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FetterAttrType_ = p1.FetterAttrType_;
+		UnlockActorCount_ = p1.UnlockActorCount_;
+		BattleEventTriggerId_ = p1.BattleEventTriggerId_;
+		TitleStrKey_ = p1.TitleStrKey_;
+		DescriptionStrKey_ = p1.DescriptionStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -153,47 +153,47 @@ public sealed class ConfigDataGuildBattleFetterInfo : IMessage<ConfigDataGuildBa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGuildBattleFetterInfo);
+		return Equals(p1 as ConfigDataGuildBattleFetterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGuildBattleFetterInfo _1)
+	public bool Equals(ConfigDataGuildBattleFetterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FetterAttrType != _1.FetterAttrType)
+		if (FetterAttrType != p1.FetterAttrType)
 		{
 			return false;
 		}
-		if (UnlockActorCount != _1.UnlockActorCount)
+		if (UnlockActorCount != p1.UnlockActorCount)
 		{
 			return false;
 		}
-		if (BattleEventTriggerId != _1.BattleEventTriggerId)
+		if (BattleEventTriggerId != p1.BattleEventTriggerId)
 		{
 			return false;
 		}
-		if (TitleStrKey != _1.TitleStrKey)
+		if (TitleStrKey != p1.TitleStrKey)
 		{
 			return false;
 		}
-		if (DescriptionStrKey != _1.DescriptionStrKey)
+		if (DescriptionStrKey != p1.DescriptionStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,41 +238,41 @@ public sealed class ConfigDataGuildBattleFetterInfo : IMessage<ConfigDataGuildBa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FetterAttrType != GuildBattleFetterAttrType.GuildBattleFetterAttrType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)FetterAttrType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)FetterAttrType);
 		}
 		if (UnlockActorCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(UnlockActorCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(UnlockActorCount);
 		}
 		if (BattleEventTriggerId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(BattleEventTriggerId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(BattleEventTriggerId);
 		}
 		if (TitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(TitleStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(TitleStrKey);
 		}
 		if (DescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(DescriptionStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(DescriptionStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -312,66 +312,66 @@ public sealed class ConfigDataGuildBattleFetterInfo : IMessage<ConfigDataGuildBa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGuildBattleFetterInfo _1)
+	public void MergeFrom(ConfigDataGuildBattleFetterInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.FetterAttrType != GuildBattleFetterAttrType.GuildBattleFetterAttrType_Unknow)
+			if (p1.FetterAttrType != GuildBattleFetterAttrType.GuildBattleFetterAttrType_Unknow)
 			{
-				FetterAttrType = _1.FetterAttrType;
+				FetterAttrType = p1.FetterAttrType;
 			}
-			if (_1.UnlockActorCount != 0)
+			if (p1.UnlockActorCount != 0)
 			{
-				UnlockActorCount = _1.UnlockActorCount;
+				UnlockActorCount = p1.UnlockActorCount;
 			}
-			if (_1.BattleEventTriggerId != 0)
+			if (p1.BattleEventTriggerId != 0)
 			{
-				BattleEventTriggerId = _1.BattleEventTriggerId;
+				BattleEventTriggerId = p1.BattleEventTriggerId;
 			}
-			if (_1.TitleStrKey.Length != 0)
+			if (p1.TitleStrKey.Length != 0)
 			{
-				TitleStrKey = _1.TitleStrKey;
+				TitleStrKey = p1.TitleStrKey;
 			}
-			if (_1.DescriptionStrKey.Length != 0)
+			if (p1.DescriptionStrKey.Length != 0)
 			{
-				DescriptionStrKey = _1.DescriptionStrKey;
+				DescriptionStrKey = p1.DescriptionStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FetterAttrType_ = (GuildBattleFetterAttrType)_1.ReadEnum();
+				FetterAttrType_ = (GuildBattleFetterAttrType)p1.ReadEnum();
 				break;
 			case 32u:
-				UnlockActorCount = _1.ReadInt32();
+				UnlockActorCount = p1.ReadInt32();
 				break;
 			case 40u:
-				BattleEventTriggerId = _1.ReadInt32();
+				BattleEventTriggerId = p1.ReadInt32();
 				break;
 			case 50u:
-				TitleStrKey = string.Intern(_1.ReadString());
+				TitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				DescriptionStrKey = string.Intern(_1.ReadString());
+				DescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

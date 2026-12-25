@@ -26,11 +26,11 @@ public class WordsAuspiciousConfirmWordNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnItemUserAck(int _1, List<int> _1, List<BagItem> _1)
+	protected void OnItemUserAck(int p1, List<int> p2, List<BagItem> p3)
 	{
-		Result = _1;
-		m_wordList = _1;
-		m_rewardItems = _1;
+		Result = p1;
+		m_wordList = p2;
+		m_rewardItems = p3;
 		OnTransactionComplete();
 	}
 

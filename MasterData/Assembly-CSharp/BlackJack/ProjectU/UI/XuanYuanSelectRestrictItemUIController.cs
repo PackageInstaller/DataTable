@@ -29,29 +29,29 @@ public class XuanYuanSelectRestrictItemUIController : MonoBehaviour
 		}
 	}
 
-	public void UpdateView(int _1, int _1, Action<XuanYuanSelectRestrictItemUIController> _1)
+	public void UpdateView(int p1, int p2, Action<XuanYuanSelectRestrictItemUIController> p3)
 	{
-		m_eventOnClick = _1;
-		m_assistId = _1;
+		m_eventOnClick = p3;
+		m_assistId = p1;
 		ConfigDataClimbTowerLimitatorInfo configDataClimbTowerLimitatorInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerLimitatorInfo(m_assistId);
 		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ((configDataClimbTowerLimitatorInfo != null) ? ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(configDataClimbTowerLimitatorInfo.Param) : null);
 		if (configDataBattleAssistInfo != null)
 		{
 			m_image.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);
-			UpdateState(_1);
+			UpdateState(p2);
 		}
 	}
 
-	public void UpdateState(int _1)
+	public void UpdateState(int p1)
 	{
 		List<int> selectRestrictIds = XuanYuanSwordTowerClimbData.Instance.SelectRestrictIds;
 		if (selectRestrictIds != null && selectRestrictIds.Contains(m_assistId))
 		{
-			m_stateCtrl.SetToUIStateExtra((m_assistId == _1) ? "TipAndSelected" : "Tip", true, false);
+			m_stateCtrl.SetToUIStateExtra((m_assistId == p1) ? "TipAndSelected" : "Tip", p2: true, p3: false);
 		}
 		else
 		{
-			m_stateCtrl.SetToUIStateExtra((m_assistId == _1) ? "Selected" : "Normal", true, false);
+			m_stateCtrl.SetToUIStateExtra((m_assistId == p1) ? "Selected" : "Normal", p2: true, p3: false);
 		}
 	}
 

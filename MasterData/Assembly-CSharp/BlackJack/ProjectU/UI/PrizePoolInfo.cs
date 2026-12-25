@@ -71,13 +71,13 @@ public class PrizePoolInfo
 				return false;
 			}
 			int affiliatedActivityId = m_pinBallSlotMachine.GetAffiliatedActivityId();
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(affiliatedActivityId);
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(affiliatedActivityId);
 			if (iLBOperationalActivityBase == null)
 			{
 				return false;
 			}
 			DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-			return m_pinBallSlotMachine.IsPrizePoolOpen(currServerTime, iLBOperationalActivityBase._0024RIe(), PoolId);
+			return m_pinBallSlotMachine.IsPrizePoolOpen(currServerTime, iLBOperationalActivityBase._0024Gke(), PoolId);
 		}
 	}
 
@@ -93,7 +93,7 @@ public class PrizePoolInfo
 		}
 	}
 
-	public IEnumerable<CatBoxRewardItem> BigRewardItems => RewardItems.Where((CatBoxRewardItem catBoxRewardItem) => catBoxRewardItem.IsGrandPrize || catBoxRewardItem.IsSecondPrize);
+	public IEnumerable<CatBoxRewardItem> BigRewardItems => RewardItems.Where((CatBoxRewardItem p1) => p1.IsGrandPrize || p1.IsSecondPrize);
 
 	public IEnumerable<PrizeHistoryInfo> PoolRewardRecords
 	{
@@ -136,16 +136,16 @@ public class PrizePoolInfo
 			{
 				return 0;
 			}
-			return PinBallPrizePool.GetAllLeftPrizeIds().Count((int key) => m_rewardDict.ContainsKey(key) && !m_rewardDict.get_Item(key).IsGrandPrize && !m_rewardDict.get_Item(key).IsSecondPrize);
+			return PinBallPrizePool.GetAllLeftPrizeIds().Count((int p1) => m_rewardDict.ContainsKey(p1) && !m_rewardDict.get_Item(p1).IsGrandPrize && !m_rewardDict.get_Item(p1).IsSecondPrize);
 		}
 	}
 
-	public PrizePoolInfo(IReadyOnlyPinBallPrizePool _1, IReadOnlyPinBallSlotMachine _1)
+	public PrizePoolInfo(IReadyOnlyPinBallPrizePool p1, IReadOnlyPinBallSlotMachine p2)
 	{
-		PinBallPrizePool = _1;
-		m_pinBallSlotMachine = _1;
+		PinBallPrizePool = p1;
+		m_pinBallSlotMachine = p2;
 		m_rewardDict = new Dictionary<int, CatBoxRewardItem>();
-		IEnumerable<int> allPrizesConfIdByPrizePoolConfId = ConfigDataLoader.Instance.GetAllPrizesConfIdByPrizePoolConfId(_1.GetId());
+		IEnumerable<int> allPrizesConfIdByPrizePoolConfId = ConfigDataLoader.Instance.GetAllPrizesConfIdByPrizePoolConfId(p1.GetId());
 		List<CatBoxRewardItem> list = new List<CatBoxRewardItem>();
 		foreach (int item in allPrizesConfIdByPrizePoolConfId)
 		{
@@ -156,20 +156,20 @@ public class PrizePoolInfo
 		RewardItems = list;
 	}
 
-	public void SetSelfNode(LinkedListNode<PrizePoolInfo> _1)
+	public void SetSelfNode(LinkedListNode<PrizePoolInfo> p1)
 	{
-		Node = _1;
+		Node = p1;
 	}
 
-	public List<BagItem> GetSplitItemsByDrawHistory(int _1)
+	public List<BagItem> GetSplitItemsByDrawHistory(int p1)
 	{
 		List<BagItem> list = new List<BagItem>();
-		if (PoolRewardRecords.Count() - _1 < 0)
+		if (PoolRewardRecords.Count() - p1 < 0)
 		{
 			Debug.LogError("PoolRewardRecords.Count() - drawCount < 0");
 			return list;
 		}
-		foreach (PrizeHistoryInfo item in PoolRewardRecords.Skip(PoolRewardRecords.Count() - _1))
+		foreach (PrizeHistoryInfo item in PoolRewardRecords.Skip(PoolRewardRecords.Count() - p1))
 		{
 			if (m_rewardDict.TryGetValue(item.PrizeInfoId, out var value))
 			{

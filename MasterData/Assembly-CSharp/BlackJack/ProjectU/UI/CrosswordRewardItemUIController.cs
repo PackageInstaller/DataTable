@@ -37,26 +37,26 @@ public class CrosswordRewardItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1, int _1, int _1, int _1)
+	public void UpdateItem(int p1, int p2, int p3, int p4)
 	{
-		int _2 = 0;
-		m_index = _1;
-		bool flag = GameStaticVar.gamePlayer._0024Lce(_1, _1);
-		bool flag2 = GameStaticVar.gamePlayer._0024lce(_1, _1, out _2);
+		int p5 = 0;
+		m_index = p1;
+		bool flag = GameStaticVar.gamePlayer._0024Nde(p2, p3);
+		bool flag2 = GameStaticVar.gamePlayer._0024nde(p2, p3, out p5);
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
+		string p6;
 		if (flag)
 		{
-			text = "Got";
+			p6 = "Got";
 		}
 		else
 		{
-			text = (flag2 ? "CanGet" : "Normal");
+			p6 = (flag2 ? "CanGet" : "Normal");
 		}
-		stateCtrl.SetToUIStateExtra(text);
-		m_levelText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip), _1 + 1));
+		stateCtrl.SetToUIStateExtra(p6);
+		m_levelText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelTip), p1 + 1));
 		List<ItemInfo> list = new List<ItemInfo>();
-		UIUtility.AddItemInfoToListByDropGroup(_1, list);
+		UIUtility.AddItemInfoToListByDropGroup(p4, list);
 		if (list != null && list.Count > 0)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(list.get_Item(0).ItemId);

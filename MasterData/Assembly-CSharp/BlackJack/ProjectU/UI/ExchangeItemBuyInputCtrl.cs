@@ -57,11 +57,11 @@ public class ExchangeItemBuyInputCtrl : UIControllerBase
 		}
 	}
 
-	public void Show(int _1, ItemUIInfo _1, int _1 = 0)
+	public void Show(int p1, ItemUIInfo p2, int p3 = 0)
 	{
-		m_remainCount = _1;
-		m_maxCount = _1;
-		string desc = _1.m_desc;
+		m_remainCount = p1;
+		m_maxCount = p3;
+		string desc = p2.m_desc;
 		if (m_txtItemDes is UnderscoreLinkText)
 		{
 			((UnderscoreLinkText)m_txtItemDes).SetContentText(desc);
@@ -83,9 +83,9 @@ public class ExchangeItemBuyInputCtrl : UIControllerBase
 		}
 	}
 
-	public void OnInputEnd(string _1)
+	public void OnInputEnd(string p1)
 	{
-		if (int.TryParse(_1, out var result))
+		if (int.TryParse(p1, out var result))
 		{
 			if (result <= 0)
 			{
@@ -100,7 +100,7 @@ public class ExchangeItemBuyInputCtrl : UIControllerBase
 		}
 	}
 
-	public void OnInputChange(string _1)
+	public void OnInputChange(string p1)
 	{
 	}
 
@@ -134,13 +134,13 @@ public class ExchangeItemBuyInputCtrl : UIControllerBase
 		m_buyState.ShowBuyState2(m_maxCount > 0);
 	}
 
-	public int MaxCount(int _1)
+	public int MaxCount(int p1)
 	{
-		return Math.Min(m_remainCount, Math.Max(1, Math.Min(m_maxCount, _1)));
+		return Math.Min(m_remainCount, Math.Max(1, Math.Min(m_maxCount, p1)));
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		UIUtility.OnContentLinkTextClick(_1, _1, m_txtItemDes.gameObject);
+		UIUtility.OnContentLinkTextClick(p1, p2, m_txtItemDes.gameObject);
 	}
 }

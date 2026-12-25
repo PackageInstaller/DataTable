@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ExchangeCodeUITask(string _1) : UITask(typeof(ExchangeCodeUITask).Name)
+public sealed class ExchangeCodeUITask(string p1) : UITask(typeof(ExchangeCodeUITask).Name)
 {
 	private ExchangeCodeUIController m_mainCtrl;
 
@@ -40,8 +40,8 @@ public sealed class ExchangeCodeUITask(string _1) : UITask(typeof(ExchangeCodeUI
 
 	public static ExchangeCodeUITask StartUITask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(ExchangeCodeUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is ExchangeCodeUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(ExchangeCodeUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is ExchangeCodeUITask result))
 		{
 			Debug.LogError("start ExchangeCodeUITask error! ");
 			return null;
@@ -49,9 +49,9 @@ public sealed class ExchangeCodeUITask(string _1) : UITask(typeof(ExchangeCodeUI
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -64,9 +64,9 @@ public sealed class ExchangeCodeUITask(string _1) : UITask(typeof(ExchangeCodeUI
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -125,7 +125,7 @@ public sealed class ExchangeCodeUITask(string _1) : UITask(typeof(ExchangeCodeUI
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowPanelState(), false);
+			PlayUIProcess(m_mainCtrl.CreateShowPanelState(), p2: false);
 		}
 		Singleton<TimerManager>.Instance.Start(0.5f, m_mainCtrl.UpdateView);
 	}
@@ -137,20 +137,20 @@ public sealed class ExchangeCodeUITask(string _1) : UITask(typeof(ExchangeCodeUI
 
 	private void ExchangeCodeCtrl_OnQuit()
 	{
-		PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 		});
 	}
 
-	private void ExchangeCodeCtrl_OnConfirm(string _1)
+	private void ExchangeCodeCtrl_OnConfirm(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_GiftCDKey_Empty);
 			return;
 		}
-		GiftCDKeyExchangeNetTask giftCDKeyExchangeNetTask = new GiftCDKeyExchangeNetTask(_1);
+		GiftCDKeyExchangeNetTask giftCDKeyExchangeNetTask = new GiftCDKeyExchangeNetTask(p1);
 		giftCDKeyExchangeNetTask.EventOnStop += (Task task) =>
 		{
 			GiftCDKeyExchangeNetTask giftCDKeyExchangeNetTask2 = task as GiftCDKeyExchangeNetTask;
@@ -167,76 +167,76 @@ public sealed class ExchangeCodeUITask(string _1) : UITask(typeof(ExchangeCodeUI
 		giftCDKeyExchangeNetTask.Start();
 	}
 
-	private void ShowConfirmTip(int _1)
+	private void ShowConfirmTip(int p1)
 	{
-		Debug.LogWarning("exchange code is ", _1);
-		StringTableId stringTableId = StringTableId.StringTableId_GiftCDKey_Empty;
-		switch (_1)
+		Debug.LogWarning("exchange code is ", p1);
+		StringTableId p2 = StringTableId.StringTableId_GiftCDKey_Empty;
+		switch (p1)
 		{
 		case 10:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_ParamError;
+			p2 = StringTableId.StringTableId_GiftCDKey_ParamError;
 			break;
 		case 11:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_Exception1;
+			p2 = StringTableId.StringTableId_GiftCDKey_Exception1;
 			break;
 		case 17:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_SignError;
+			p2 = StringTableId.StringTableId_GiftCDKey_SignError;
 			break;
 		case 101:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_NotExist2;
+			p2 = StringTableId.StringTableId_GiftCDKey_NotExist2;
 			break;
 		case 102:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_UnUsed1;
+			p2 = StringTableId.StringTableId_GiftCDKey_UnUsed1;
 			break;
 		case 103:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_Used;
+			p2 = StringTableId.StringTableId_GiftCDKey_Used;
 			break;
 		case 104:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_NotExist3;
+			p2 = StringTableId.StringTableId_GiftCDKey_NotExist3;
 			break;
 		case 105:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_UnUsed2;
+			p2 = StringTableId.StringTableId_GiftCDKey_UnUsed2;
 			break;
 		case 106:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_NotOpen;
+			p2 = StringTableId.StringTableId_GiftCDKey_NotOpen;
 			break;
 		case 107:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_Invalid;
+			p2 = StringTableId.StringTableId_GiftCDKey_Invalid;
 			break;
 		case 108:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_TypeError;
+			p2 = StringTableId.StringTableId_GiftCDKey_TypeError;
 			break;
 		case 109:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_TypeUnUsed;
+			p2 = StringTableId.StringTableId_GiftCDKey_TypeUnUsed;
 			break;
 		case 110:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_SubTypeLimmited1;
+			p2 = StringTableId.StringTableId_GiftCDKey_SubTypeLimmited1;
 			break;
 		case 111:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_SubTypeLimmited2;
+			p2 = StringTableId.StringTableId_GiftCDKey_SubTypeLimmited2;
 			break;
 		case 112:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_UnUsed3;
+			p2 = StringTableId.StringTableId_GiftCDKey_UnUsed3;
 			break;
 		case 113:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_UnUsed4;
+			p2 = StringTableId.StringTableId_GiftCDKey_UnUsed4;
 			break;
 		case 114:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_UseOver;
+			p2 = StringTableId.StringTableId_GiftCDKey_UseOver;
 			break;
 		case 115:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_OK;
+			p2 = StringTableId.StringTableId_GiftCDKey_OK;
 			break;
 		case 116:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_Exception2;
+			p2 = StringTableId.StringTableId_GiftCDKey_Exception2;
 			break;
 		case 120:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_Limit;
+			p2 = StringTableId.StringTableId_GiftCDKey_Limit;
 			break;
 		case 121:
-			stringTableId = StringTableId.StringTableId_GiftCDKey_LimitOver;
+			p2 = StringTableId.StringTableId_GiftCDKey_LimitOver;
 			break;
 		}
-		TipWindowUITask.ShowTipWindow(stringTableId);
+		TipWindowUITask.ShowTipWindow(p2);
 	}
 }

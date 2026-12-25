@@ -5,33 +5,33 @@ namespace BlackJack.ProjectU.CommonDefine.CommonDefine;
 
 public interface ITravelHomeBuilding : IHomeBuilding
 {
-	void InitAdditionData(List<int> _1);
+	void InitAdditionData(List<int> p1);
 
-	HomeTravelInfo GetTravelInfo(int _1);
+	HomeTravelInfo GetTravelInfo(int p1);
 
 	IEnumerable<HomeTravelInfo> GetTravelInfos();
 
-	bool IsCharacterInTravel(int _1);
+	bool IsCharacterInTravel(int p1);
 
-	void AddTravelInfo(HomeTravelInfo _1);
+	void AddTravelInfo(HomeTravelInfo p1);
 
-	void RemoveTravelInfo(HomeTravelInfo _1);
+	void RemoveTravelInfo(HomeTravelInfo p1);
 
-	bool IsCharacterLevelMax(int _1);
+	bool IsCharacterLevelMax(int p1);
 
-	HomeTravelCharacterInfo GetCharacterInfo(int _1);
+	HomeTravelCharacterInfo GetCharacterInfo(int p1);
 
-	void AddCharactersExp(int _1, int _1);
+	void AddCharactersExp(int p1, int p2);
 
-	bool IsCityLevelMax(int _1);
+	bool IsCityLevelMax(int p1);
 
-	HomeTravelCityInfo GetCityInfo(int _1);
+	HomeTravelCityInfo GetCityInfo(int p1);
 
-	void AddCityExp(int _1, int _1);
+	void AddCityExp(int p1, int p2);
 
-	HomeTravelNoteInfo GetNote(int _1);
+	HomeTravelNoteInfo GetNote(int p1);
 
-	void ReceiveNoteReward(int _1);
+	void ReceiveNoteReward(int p1);
 
 	IEnumerable<HomeTravelCharacterInfo> GetCharacterInfos();
 
@@ -39,39 +39,39 @@ public interface ITravelHomeBuilding : IHomeBuilding
 
 	IEnumerable<HomeTravelNoteInfo> GetNoteInfos();
 
-	void AddCharacter(HomeTravelCharacterInfo _1);
+	void AddCharacter(HomeTravelCharacterInfo p1);
 
 	int GetCharacterLevelLimit();
 
-	void CompleteAchievement(int _1, int _1, int _1, DateTime _1);
+	void CompleteAchievement(int p1, int p2, int p3, DateTime p4);
 
-	void ReceiveAchievementReward(int _1);
+	void ReceiveAchievementReward(int p1);
 
-	HomeTravelNoteAchievementInfo GetAchievementInfo(int _1);
+	HomeTravelNoteAchievementInfo GetAchievementInfo(int p1);
 
 	IEnumerable<HomeTravelNoteAchievementInfo> GetAchievementInfos();
 
-	List<HomeTravelNoteAchievementInfo> GetAchievementInfosByNoteId(int _1);
+	List<HomeTravelNoteAchievementInfo> GetAchievementInfosByNoteId(int p1);
 
-	void AddTravelHistoryInfo(HomeTravelHistoryInfo _1);
+	void AddTravelHistoryInfo(HomeTravelHistoryInfo p1);
 
 	IEnumerable<HomeTravelHistoryInfo> GetTravelHistoryInfos();
 
-	void SetEventTextComplete(int _1, int _1);
+	void SetEventTextComplete(int p1, int p2);
 
 	int GetCurrTravelCharacterCount();
 
 	int GetTravelCount();
 
-	void UpdateCharacterDailyMission(int _1, int _1);
+	void UpdateCharacterDailyMission(int p1, int p2);
 
-	void GiveGift(int _1, int _1, int _1);
+	void GiveGift(int p1, int p2, int p3);
 
-	void ReceiveCharacterLevelReward(int _1, int _1);
+	void ReceiveCharacterLevelReward(int p1, int p2);
 
-	void UpdateCharacterDailyReceivedGiftCount(int _1, int _1);
+	void UpdateCharacterDailyReceivedGiftCount(int p1, int p2);
 
-	void GmSetCharacterLevel(int _1, int _1);
+	void GmSetCharacterLevel(int p1, int p2);
 
-	void GmSetCityLevel(int _1, int _1);
+	void GmSetCityLevel(int p1, int p2);
 }

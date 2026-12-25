@@ -11,8 +11,8 @@
       }
     ],
     "SmallTitleStrKey": "ST:80409",
-    "TitleStrKey": "ST:272555",
-    "ContentStrKey": "ST:272559"
+    "TitleStrKey": "ST:272746",
+    "ContentStrKey": "ST:272750"
   },
   {
     "ID": 767,
@@ -26,8 +26,8 @@
       }
     ],
     "SmallTitleStrKey": "ST:80410",
-    "TitleStrKey": "ST:272556",
-    "ContentStrKey": "ST:272560"
+    "TitleStrKey": "ST:272747",
+    "ContentStrKey": "ST:272751"
   },
   {
     "ID": 768,
@@ -41,8 +41,8 @@
       }
     ],
     "SmallTitleStrKey": "ST:80411",
-    "TitleStrKey": "ST:272557",
-    "ContentStrKey": "ST:272561"
+    "TitleStrKey": "ST:272748",
+    "ContentStrKey": "ST:272752"
   },
   {
     "ID": 769,
@@ -56,7 +56,127 @@
       }
     ],
     "SmallTitleStrKey": "ST:80412",
-    "TitleStrKey": "ST:272558",
-    "ContentStrKey": "ST:272562"
+    "TitleStrKey": "ST:272749",
+    "ContentStrKey": "ST:272753"
+  },
+  {
+    "ID": 770,
+    "CharId": 100203400,
+    "VersionTag": 75,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100203400,
+        "P2": 1
+      }
+    ],
+    "SmallTitleStrKey": "ST:80409",
+    "TitleStrKey": "ST:275758",
+    "ContentStrKey": "ST:275766"
+  },
+  {
+    "ID": 771,
+    "CharId": 100203400,
+    "VersionTag": 75,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100203400,
+        "P2": 20
+      }
+    ],
+    "SmallTitleStrKey": "ST:80410",
+    "TitleStrKey": "ST:275759",
+    "ContentStrKey": "ST:275767"
+  },
+  {
+    "ID": 772,
+    "CharId": 100203400,
+    "VersionTag": 75,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100203400,
+        "P2": 40
+      }
+    ],
+    "SmallTitleStrKey": "ST:80411",
+    "TitleStrKey": "ST:275760",
+    "ContentStrKey": "ST:275768"
+  },
+  {
+    "ID": 773,
+    "CharId": 100203400,
+    "VersionTag": 75,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100203400,
+        "P2": 60
+      }
+    ],
+    "SmallTitleStrKey": "ST:80412",
+    "TitleStrKey": "ST:275761",
+    "ContentStrKey": "ST:275769"
+  },
+  {
+    "ID": 774,
+    "CharId": 100203600,
+    "VersionTag": 75,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100203600,
+        "P2": 1
+      }
+    ],
+    "SmallTitleStrKey": "ST:80409",
+    "TitleStrKey": "ST:275762",
+    "ContentStrKey": "ST:275770"
+  },
+  {
+    "ID": 775,
+    "CharId": 100203600,
+    "VersionTag": 75,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100203600,
+        "P2": 20
+      }
+    ],
+    "SmallTitleStrKey": "ST:80410",
+    "TitleStrKey": "ST:275763",
+    "ContentStrKey": "ST:275771"
+  },
+  {
+    "ID": 776,
+    "CharId": 100203600,
+    "VersionTag": 75,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100203600,
+        "P2": 40
+      }
+    ],
+    "SmallTitleStrKey": "ST:80411",
+    "TitleStrKey": "ST:275764",
+    "ContentStrKey": "ST:275772"
+  },
+  {
+    "ID": 777,
+    "CharId": 100203600,
+    "VersionTag": 75,
+    "UnlockValue": [
+      {
+        "CondType": "ConditionType_CharacterLevel",
+        "P1": 100203600,
+        "P2": 60
+      }
+    ],
+    "SmallTitleStrKey": "ST:80412",
+    "TitleStrKey": "ST:275765",
+    "ContentStrKey": "ST:275773"
   }
 ]

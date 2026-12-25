@@ -39,9 +39,9 @@ public class PeakArenaUIController : UIControllerBase
 			return false;
 		}
 
-		public bool IsRoundStart(DateTime _1)
+		public bool IsRoundStart(DateTime p1)
 		{
-			return _1 >= StartTime;
+			return p1 >= StartTime;
 		}
 
 		public bool IsKOEnd()
@@ -376,11 +376,11 @@ public class PeakArenaUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		gameObject.GetOrAddComponent<EmptyImage>();
-		m_buildTeamGuideHandObj.SetActiveSafely(_1: false);
+		m_buildTeamGuideHandObj.SetActiveSafely(p2: false);
 		playerresourceUIController = GameObjectUtility.AddControllerToGameObject<PlayerCurrencyUIController>(m_goCurrencyObj);
 		playerresourceUIController.InitCurrencyInfo(ShowCurrencyType.Crystal, ShowCurrencyType.OldWorldCoin2, ShowCurrencyType.RankProtect);
 		SetUIListeners();
-		m_mapBtn.SetActiveSafely(_1: true);
+		m_mapBtn.SetActiveSafely(p2: true);
 		SetButtonClickListener("m_mapBtn", OnMapClick);
 		m_extraScoreBtn.AddClickListener(OnExtraScoreClick);
 		m_protectStarBtn.AddClickListener(OnProtectStarClick);
@@ -398,51 +398,51 @@ public class PeakArenaUIController : UIControllerBase
 		m_matchingNowCancelButton.onClick.AddListener(OnMatchingNowCancelButtonClick);
 	}
 
-	public void UpdatePeakArena(bool _1 = false)
+	public void UpdatePeakArena(bool p1 = false)
 	{
 		RefreshKOState();
 		RefreshBottomActivityState();
 		if (mKOState.CurrentRound > 0)
 		{
-			UpdatePeakPlusChallengeState(_1: true);
-			UpdatePeakOldWorldChallengeState(_1: true);
+			UpdatePeakPlusChallengeState(p1: true);
+			UpdatePeakOldWorldChallengeState(p1: true);
 			SetKnockOutState();
-			if (_1)
+			if (p1)
 			{
-				ResetRightChallengeState(_1: true);
+				ResetRightChallengeState(p1: true);
 			}
 		}
 		else
 		{
-			UpdatePeakPlusChallengeState(_1: false);
-			UpdatePeakOldWorldChallengeState(_1: false);
+			UpdatePeakPlusChallengeState(p1: false);
+			UpdatePeakOldWorldChallengeState(p1: false);
 			SetPeakClashLadderMatchMode();
-			if (_1)
+			if (p1)
 			{
-				ResetRightChallengeState(_1: false);
+				ResetRightChallengeState(p1: false);
 			}
 		}
 		UpdateRightClashLadderMatchModeState();
 		SetLeftPlayerInfo();
 		playerresourceUIController.UpdatePlayerResource();
 		m_matchModeBtn.SetActiveSafely(PeakArenaUtils.CanMultiMatch());
-		string text = (PeakArenaUtils.IsOldWorldFuncOpen(_1: false) ? StringTableId.StringTableId_PeakArenaOldWorldTitle.GetString() : StringTableId.StringTableId_PeakArenaPlusTitle.GetString());
-		m_peakPlusFightText.SetTextSafely(text);
+		string p2 = (PeakArenaUtils.IsOldWorldFuncOpen(p1: false) ? StringTableId.StringTableId_PeakArenaOldWorldTitle.GetString() : StringTableId.StringTableId_PeakArenaPlusTitle.GetString());
+		m_peakPlusFightText.SetTextSafely(p2);
 	}
 
 	private void RefreshBottomActivityState()
 	{
-		bool flag = PeakArenaUtils.IsExtraScoreActivityValid(out var , out var _2);
-		m_extraScoreBtn.SetActiveSafely(_2);
-		m_upArrow.gameObject.SetActiveSafely(flag);
-		PeakArenaUtils.IsProtectStarActivityValid(out , out var _, out var _4);
-		m_protectStarBtn.SetActiveSafely(_4);
+		bool p = PeakArenaUtils.IsExtraScoreActivityValid(out var p2, out var p3);
+		m_extraScoreBtn.SetActiveSafely(p3);
+		m_upArrow.gameObject.SetActiveSafely(p);
+		PeakArenaUtils.IsProtectStarActivityValid(out p2, out var _, out var p5);
+		m_protectStarBtn.SetActiveSafely(p5);
 	}
 
-	private void ResetRightChallengeState(bool _1)
+	private void ResetRightChallengeState(bool p1)
 	{
-		m_switchModeBtnRoot.SetActiveSafely(_1);
-		if (!_1)
+		m_switchModeBtnRoot.SetActiveSafely(p1);
+		if (!p1)
 		{
 			m_rightModeCanSwitch = false;
 			m_currentXiuXianMode = true;
@@ -474,7 +474,7 @@ public class PeakArenaUIController : UIControllerBase
 
 	private void SetLeftPlayerInfo()
 	{
-		PeakArenaPlayerInfo peakArenaPlayerInfo = PlayerContext.GamePlayer._0024AFD();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = PlayerContext.GamePlayer._0024CGD();
 		if (peakArenaPlayerInfo == null)
 		{
 			Debug.LogError("Missing PeakArenaPlayerInfo");
@@ -486,14 +486,14 @@ public class PeakArenaUIController : UIControllerBase
 			Debug.LogError("Missing PeakArenaDanInfo " + peakArenaPlayerInfo.Grade);
 			return;
 		}
-		PeakArenaUtils.AttachGradeIcon(configDataPeakArenaDanInfo.ID, m_goDanIcon.transform, _1: true);
+		PeakArenaUtils.AttachGradeIcon(configDataPeakArenaDanInfo.ID, m_goDanIcon.transform, p3: true);
 		Text txtScoreKo = m_txtScoreKo;
 		string text = (m_txtScore.text = "");
 		txtScoreKo.text = text;
 		bool flag = false;
 		if (configDataPeakArenaDanInfo.DanGroup >= PeakArenaUITask.TopDanRank)
 		{
-			m_playerinfostate.SetToUIStateExtra("Peak", true);
+			m_playerinfostate.SetToUIStateExtra("Peak", p2: true);
 			Text txtScoreKo2 = m_txtScoreKo;
 			text = (m_txtScore.text = peakArenaPlayerInfo.Score.ToString());
 			txtScoreKo2.text = text;
@@ -501,7 +501,7 @@ public class PeakArenaUIController : UIControllerBase
 		}
 		else
 		{
-			m_playerinfostate.SetToUIStateExtra("Normal", true);
+			m_playerinfostate.SetToUIStateExtra("Normal", p2: true);
 			int hot = peakArenaPlayerInfo.Hot;
 			int hotScoreRange = configDataPeakArenaDanInfo.HotScoreRange;
 			m_progressValorscore.value = (float)hot / (float)hotScoreRange;
@@ -509,19 +509,19 @@ public class PeakArenaUIController : UIControllerBase
 			ShowStar(peakArenaPlayerInfo.Star, configDataPeakArenaDanInfo.BaselineStar);
 		}
 		PeakArenaSeasonInfo peakArenaSeasonInfo = PeakArenaDataUtils.GetPeakArenaSeasonInfo();
-		bool flag2 = false;
+		bool p = false;
 		if (peakArenaSeasonInfo != null)
 		{
 			foreach (KeyValuePair<int, ConfigDataPeakArenaDanInfo> item in ConfigDataLoader.Instance.GetAllConfigDataPeakArenaDanInfo())
 			{
 				if (item.Value.FirstDanRewardDropId > 0 && peakArenaSeasonInfo.ReachGradeRewardAcquired.Contains(item.Key))
 				{
-					flag2 = true;
+					p = true;
 					break;
 				}
 			}
 		}
-		m_goRedMark.SetActiveSafely(flag2);
+		m_goRedMark.SetActiveSafely(p);
 		int num = 10;
 		int num2 = 5;
 		if (peakArenaSeasonInfo != null && peakArenaSeasonInfo.RankingMatch != null)
@@ -541,34 +541,34 @@ public class PeakArenaUIController : UIControllerBase
 		}
 		if (mKOState.MatchInfo != null)
 		{
-			m_txtScoreKo.SetActiveSafely(_1: true);
-			m_goKOLeft.SetActiveSafely(_1: true);
-			m_goNPGrp.SetActiveSafely(_1: false);
+			m_txtScoreKo.SetActiveSafely(p2: true);
+			m_goKOLeft.SetActiveSafely(p2: true);
+			m_goNPGrp.SetActiveSafely(p2: false);
 			if (flag)
 			{
-				m_goGradeTxt1.SetActiveSafely(_1: false);
-				m_goGradeTxt2.SetActiveSafely(_1: false);
+				m_goGradeTxt1.SetActiveSafely(p2: false);
+				m_goGradeTxt2.SetActiveSafely(p2: false);
 			}
 			m_txtSeasonNum.SetTextSafely(mSeasonCfg.PlayOffSeasonNum.ToString());
 			int num3 = 1;
-			bool flag3 = true;
+			bool flag2 = true;
 			if (mKOState.MatchInfo.IsWinner())
 			{
 				num3 = mKOState.MatchInfo.Round + 1;
-				flag3 = PeakArenaDataUtils.GetMatchupInfoState(mKOState.MatchInfo.NextMatchupId) == ArenaKnockoutsMatchState.HasResult;
+				flag2 = PeakArenaDataUtils.GetMatchupInfoState(mKOState.MatchInfo.NextMatchupId) == ArenaKnockoutsMatchState.HasResult;
 			}
 			else
 			{
 				num3 = mKOState.MatchInfo.Round;
-				flag3 = PeakArenaDataUtils.GetMatchupInfoState(mKOState.MatchInfo.MatchupId) == ArenaKnockoutsMatchState.HasResult;
+				flag2 = PeakArenaDataUtils.GetMatchupInfoState(mKOState.MatchInfo.MatchupId) == ArenaKnockoutsMatchState.HasResult;
 			}
-			m_txtSeasonGrade.SetTextSafely(PeakArenaUtils.GetKORankString(num3, flag3));
+			m_txtSeasonGrade.SetTextSafely(PeakArenaUtils.GetKORankString(num3, flag2));
 		}
 		else
 		{
-			m_goKOLeft.SetActiveSafely(_1: false);
-			m_goNPGrp.SetActiveSafely(_1: true);
-			m_txtScoreKo.SetActiveSafely(_1: false);
+			m_goKOLeft.SetActiveSafely(p2: false);
+			m_goNPGrp.SetActiveSafely(p2: true);
+			m_txtScoreKo.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -581,25 +581,25 @@ public class PeakArenaUIController : UIControllerBase
 		{
 			return;
 		}
-		m_txtSeasonInfo.SetActiveSafely(_1: true);
-		m_txtKOSeasonInfo.SetActiveSafely(_1: false);
+		m_txtSeasonInfo.SetActiveSafely(p2: true);
+		m_txtKOSeasonInfo.SetActiveSafely(p2: false);
 		int peakArenaCurrentSeasonId = PeakArenaDataUtils.GetPeakArenaCurrentSeasonId();
 		mSeasonCfg = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(peakArenaCurrentSeasonId);
 		if (mSeasonCfg != null)
 		{
-			m_goBottomRoot.SetActiveSafely(_1: true);
+			m_goBottomRoot.SetActiveSafely(p2: true);
 			if (mSeasonCfg.StartDate > PeakArenaDataUtils.GetCurrServerTime())
 			{
 				_ = PeakArenaDataUtils.GetCurrServerTime() - mSeasonCfg.StartDate;
 				m_midUIState.SetToUIStateExtra("NotOpen");
-				TimeSpan timeSpan = mSeasonCfg.StartDate - PeakArenaDataUtils.GetCurrServerTime();
-				m_txtSeasonInfo.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaSeasonComingSoon), ConfigDataUtils._0024MGb(mSeasonCfg.DescStrKey), UIUtility.TimeSpanToStringJustDay(timeSpan));
+				TimeSpan p = mSeasonCfg.StartDate - PeakArenaDataUtils.GetCurrServerTime();
+				m_txtSeasonInfo.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaSeasonComingSoon), ConfigDataUtils._0024Shb(mSeasonCfg.DescStrKey), UIUtility.TimeSpanToStringJustDay(p));
 			}
 			else if (mSeasonCfg.FinishDate < PeakArenaDataUtils.GetCurrServerTime())
 			{
 				m_midUIState.SetToUIStateExtra("NotOpen");
-				m_txtSeasonInfo.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaSeasonEnd);
-				m_goBottomRoot.SetActiveSafely(_1: false);
+				m_txtSeasonInfo.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaSeasonEnd);
+				m_goBottomRoot.SetActiveSafely(p2: false);
 			}
 			else
 			{
@@ -614,15 +614,15 @@ public class PeakArenaUIController : UIControllerBase
 				else
 				{
 					m_midUIState.SetToUIStateExtra("NotOpenActivity1");
-					m_txtOpenTime.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaMatchTime), dateTime.ToString("HH:mm"), dateTime2.ToString("HH:mm"));
+					m_txtOpenTime.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaMatchTime), dateTime.ToString("HH:mm"), dateTime2.ToString("HH:mm"));
 				}
-				TimeSpan timeSpan2 = mSeasonCfg.LadderFinishDate - PeakArenaDataUtils.GetCurrServerTime();
-				m_txtSeasonInfo.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaSeasonRemain), ConfigDataUtils._0024MGb(mSeasonCfg.DescStrKey), UIUtility.TimeSpanToStringJustDay(timeSpan2));
+				TimeSpan p2 = mSeasonCfg.LadderFinishDate - PeakArenaDataUtils.GetCurrServerTime();
+				m_txtSeasonInfo.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaSeasonRemain), ConfigDataUtils._0024Shb(mSeasonCfg.DescStrKey), UIUtility.TimeSpanToStringJustDay(p2));
 				if (mSeasonCfg.LadderFinishDate < PeakArenaDataUtils.GetCurrServerTime())
 				{
 					if (string.IsNullOrEmpty(mSeasonCfg.PlayOff256StartTime))
 					{
-						m_txtSeasonInfo.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaSeasonEnd);
+						m_txtSeasonInfo.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaSeasonEnd);
 					}
 					else
 					{
@@ -630,11 +630,11 @@ public class PeakArenaUIController : UIControllerBase
 						m_txtKOSeasonNum.SetTextSafely(mSeasonCfg.PlayOffSeasonNum.ToString());
 						if (mSeasonCfg.PlayOff256StartDateTime > PeakArenaDataUtils.GetCurrServerTime())
 						{
-							m_txtKOSeasonInfo.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaSeasonComingSoon), ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_10), UIUtility.TimeSpanToStringJustDay(mSeasonCfg.PlayOff256StartDateTime - PeakArenaDataUtils.GetCurrServerTime()));
+							m_txtKOSeasonInfo.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaSeasonComingSoon), ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaCommonTips_10), UIUtility.TimeSpanToStringJustDay(mSeasonCfg.PlayOff256StartDateTime - PeakArenaDataUtils.GetCurrServerTime()));
 						}
 						else
 						{
-							m_txtKOSeasonInfo.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOEnd));
+							m_txtKOSeasonInfo.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaKOEnd));
 						}
 					}
 				}
@@ -644,9 +644,9 @@ public class PeakArenaUIController : UIControllerBase
 		{
 			m_midUIState.SetToUIStateExtra("NotOpenActivity");
 			m_txtSeasonInfo.text = "";
-			m_goBottomRoot.SetActiveSafely(_1: false);
+			m_goBottomRoot.SetActiveSafely(p2: false);
 		}
-		m_goPeakGetFirstRedMark.SetActiveSafely(_1: false);
+		m_goPeakGetFirstRedMark.SetActiveSafely(p2: false);
 		if (m_peakGetFirstWinRwd.isActiveAndEnabled)
 		{
 			if (peakArenaSeasonInfo.WeekFirstWinRewardStatus < 0)
@@ -655,7 +655,7 @@ public class PeakArenaUIController : UIControllerBase
 			}
 			else if (peakArenaSeasonInfo.WeekFirstWinRewardStatus > 0)
 			{
-				m_goPeakGetFirstRedMark.SetActiveSafely(_1: true);
+				m_goPeakGetFirstRedMark.SetActiveSafely(p2: true);
 				m_peakGetFirstWinState.SetToUIStateExtra("CanGet");
 			}
 			else
@@ -663,9 +663,9 @@ public class PeakArenaUIController : UIControllerBase
 				m_peakGetFirstWinState.SetToUIStateExtra("Normal");
 			}
 		}
-		m_imgKoOpponent.SetActiveSafely(_1: false);
-		m_btnKo.SetActiveSafely(_1: false);
-		m_peakKOBtn.SetActiveSafely(_1: false);
+		m_imgKoOpponent.SetActiveSafely(p2: false);
+		m_btnKo.SetActiveSafely(p2: false);
+		m_peakKOBtn.SetActiveSafely(p2: false);
 	}
 
 	private void UpdateRightClashLadderMatchModeState()
@@ -694,24 +694,24 @@ public class PeakArenaUIController : UIControllerBase
 		else
 		{
 			m_rightModeState.SetToUIStateExtra("ActivityNotOpen");
-			m_activityNotOpenTip.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaMatchTime), dateTime.ToString("HH:mm"), dateTime2.ToString("HH:mm"));
+			m_activityNotOpenTip.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaMatchTime), dateTime.ToString("HH:mm"), dateTime2.ToString("HH:mm"));
 		}
 	}
 
-	private void UpdatePeakPlusChallengeState(bool _1)
+	private void UpdatePeakPlusChallengeState(bool p1)
 	{
-		bool flag = PeakArenaUtils.IsOldWorldFuncOpen(_1: false);
-		_1 &= PeakArenaUtils.IsPlusFuncOpen(_1: false) | flag;
-		m_peakPlusShowState.SetToUIStateExtra(_1 ? "New" : "Normal", true);
-		if ((mSeasonCfg != null) & _1)
+		bool flag = PeakArenaUtils.IsOldWorldFuncOpen(p1: false);
+		p1 &= PeakArenaUtils.IsPlusFuncOpen(p1: false) | flag;
+		m_peakPlusShowState.SetToUIStateExtra(p1 ? "New" : "Normal", p2: true);
+		if ((mSeasonCfg != null) & p1)
 		{
-			PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024AFD();
+			PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024CGD();
 			int num = (flag ? mSeasonCfg.OldWorldNeedGrade : mSeasonCfg.PlusNeedGrade);
 			if (peakArenaPlayerInfo.Grade < num)
 			{
 				ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(num);
 				m_gradeConditionText.SetTextSafely(string.Format(StringTableId.StringTableId_peakPlusChallengeBlockTip.GetString(), configDataPeakArenaDanInfo?.Name ?? ""));
-				m_peakPlusChallengeBlockState.SetToUIStateExtra("NoTime", true);
+				m_peakPlusChallengeBlockState.SetToUIStateExtra("NoTime", p2: true);
 				m_peakPlusChallengeState.SetToUIStateExtra("ActivityNotOpen");
 			}
 			else
@@ -721,13 +721,13 @@ public class PeakArenaUIController : UIControllerBase
 				DateTime dateTime2 = currServerTime.Date + mSeasonCfg.MatchFinishHour;
 				if (dateTime2 == dateTime || (dateTime2 > dateTime && currServerTime.TimeOfDay > dateTime.TimeOfDay && currServerTime.TimeOfDay < dateTime2.TimeOfDay))
 				{
-					m_peakPlusChallengeBlockState.SetActiveSafely(_1: false);
+					m_peakPlusChallengeBlockState.SetActiveSafely(p2: false);
 					m_peakPlusChallengeState.SetToUIStateExtra("Open");
 				}
 				else
 				{
-					m_peakPlusChallengeOpenTime.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaMatchTime), dateTime.ToString("HH:mm"), dateTime2.ToString("HH:mm")));
-					m_peakPlusChallengeBlockState.SetToUIStateExtra("Time", true);
+					m_peakPlusChallengeOpenTime.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaMatchTime), dateTime.ToString("HH:mm"), dateTime2.ToString("HH:mm")));
+					m_peakPlusChallengeBlockState.SetToUIStateExtra("Time", p2: true);
 					m_peakPlusChallengeState.SetToUIStateExtra("ActivityNotOpen");
 				}
 			}
@@ -737,17 +737,17 @@ public class PeakArenaUIController : UIControllerBase
 
 	public void UpdatePeakPlusAchieveBoxState()
 	{
-		m_plusAchieveBoxRedMark.SetActiveSafely(_1: false);
-		MissionType missionType = (PeakArenaUtils.IsOldWorldFuncOpen(_1: false) ? MissionType.MissionType_PeakArenaOldWorld : MissionType.MissionType_PeakArenaPlus);
-		List<ILBGamePlayerProcessingMissionBase> list = GameStaticVar.gamePlayer._0024lxD(missionType).ToList();
+		m_plusAchieveBoxRedMark.SetActiveSafely(p2: false);
+		MissionType p = (PeakArenaUtils.IsOldWorldFuncOpen(p1: false) ? MissionType.MissionType_PeakArenaOldWorld : MissionType.MissionType_PeakArenaPlus);
+		List<ILBGamePlayerProcessingMissionBase> list = GameStaticVar.gamePlayer._0024nyD(p).ToList();
 		if (list.Count == 0)
 		{
 			m_plusAchieveBoxState.SetToUIStateExtra("Got");
 		}
-		else if (list.Any((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024tHe()))
+		else if (list.Any((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024ije()))
 		{
 			m_plusAchieveBoxState.SetToUIStateExtra("CanGet");
-			m_plusAchieveBoxRedMark.SetActiveSafely(_1: true);
+			m_plusAchieveBoxRedMark.SetActiveSafely(p2: true);
 		}
 		else
 		{
@@ -755,12 +755,12 @@ public class PeakArenaUIController : UIControllerBase
 		}
 	}
 
-	private void UpdatePeakOldWorldChallengeState(bool _1)
+	private void UpdatePeakOldWorldChallengeState(bool p1)
 	{
-		_1 &= PeakArenaUtils.IsOldWorldFuncOpen(_1: false);
-		if ((mSeasonCfg != null) & _1)
+		p1 &= PeakArenaUtils.IsOldWorldFuncOpen(p1: false);
+		if ((mSeasonCfg != null) & p1)
 		{
-			PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024AFD();
+			PeakArenaPlayerInfo peakArenaPlayerInfo = GameStaticVar.gamePlayer._0024CGD();
 			int oldWorldNeedGrade = mSeasonCfg.OldWorldNeedGrade;
 			if (peakArenaPlayerInfo.Grade < oldWorldNeedGrade)
 			{
@@ -772,7 +772,7 @@ public class PeakArenaUIController : UIControllerBase
 
 	public void UpdatePeakOldWorldAchieveBoxState()
 	{
-		GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_PeakArenaOldWorld).ToList().Any((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024tHe());
+		GameStaticVar.gamePlayer._0024nyD(MissionType.MissionType_PeakArenaOldWorld).ToList().Any((ILBGamePlayerProcessingMissionBase p1) => p1._0024ije());
 	}
 
 	public void OnReturnButtonClick()
@@ -826,24 +826,24 @@ public class PeakArenaUIController : UIControllerBase
 		}
 	}
 
-	public void ShowDanChange(int _1)
+	public void ShowDanChange(int p1)
 	{
 		_ = GameManager.Instance.ConfigDataLoader;
 	}
 
-	public void ShowMatchingFailed(int _1)
+	public void ShowMatchingFailed(int p1)
 	{
-		TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+		TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 	}
 
-	public void ShowMatchingNow(bool _1, bool _1)
+	public void ShowMatchingNow(bool p1, bool p2)
 	{
 		if (!m_isMatchingNow)
 		{
 			m_matchingNowUIStateController.SetToUIStateExtra("Show");
 			m_isMatchingNow = true;
-			m_matchingNowUpiPeiGroup.SetActiveSafely(_1);
-			m_matchingQunXiongState.SetToUIStateExtra(_1 ? "Yes" : "No");
+			m_matchingNowUpiPeiGroup.SetActiveSafely(p1);
+			m_matchingQunXiongState.SetToUIStateExtra(p2 ? "Yes" : "No");
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.ArenaMatch);
 		}
 	}
@@ -852,26 +852,26 @@ public class PeakArenaUIController : UIControllerBase
 	{
 		if (m_isMatchingNow)
 		{
-			m_matchingNowUIStateController.gameObject.SetActiveSafely(_1: false);
+			m_matchingNowUIStateController.gameObject.SetActiveSafely(p2: false);
 			m_isMatchingNow = false;
 			CommonUITask.Instance.UnLockTeamInvite(ETeamInviteLockType.ArenaMatch);
 		}
 	}
 
-	public void SetMatchingNowTime(TimeSpan _1)
+	public void SetMatchingNowTime(TimeSpan p1)
 	{
-		m_matchingNowTimeText.text = $"{_1.Minutes:d2}:{_1.Seconds:d2}";
+		m_matchingNowTimeText.text = $"{p1.Minutes:d2}:{p1.Seconds:d2}";
 	}
 
-	public void SetMatchingPredictTime(TimeSpan _1)
+	public void SetMatchingPredictTime(TimeSpan p1)
 	{
-		if (_1 == TimeSpan.MinValue)
+		if (p1 == TimeSpan.MinValue)
 		{
 			m_matchingNowPredictTimeGameObject.SetActive(value: false);
 			return;
 		}
 		m_matchingNowPredictTimeGameObject.SetActive(value: true);
-		m_matchingNowPredictTimeText.text = $"{_1.Minutes:d2}:{_1.Seconds:d2}";
+		m_matchingNowPredictTimeText.text = $"{p1.Minutes:d2}:{p1.Seconds:d2}";
 	}
 
 	public bool IsMatchingNowPredictTimeActive()
@@ -891,13 +891,13 @@ public class PeakArenaUIController : UIControllerBase
 	{
 	}
 
-	public void ShowStar(int _1, int _1)
+	public void ShowStar(int p1, int p2)
 	{
 		if (m_goStarRoot == null)
 		{
 			return;
 		}
-		m_starstate.SetToUIStateExtra(_1.ToString(), true);
+		m_starstate.SetToUIStateExtra(p2.ToString(), p2: true);
 		int num = 0;
 		for (int i = 0; i < m_goStarRoot.transform.childCount; i++)
 		{
@@ -910,7 +910,7 @@ public class PeakArenaUIController : UIControllerBase
 					Transform child3 = child2.GetChild(1);
 					if (!(child3 == null))
 					{
-						child3.SetActiveSafely(_1 > num);
+						child3.SetActiveSafely(p1 > num);
 						num++;
 					}
 				}
@@ -923,7 +923,7 @@ public class PeakArenaUIController : UIControllerBase
 		if (m_buildTeamGuideHandObj != null && !m_buildTeamGuideHandObj.activeSelf)
 		{
 			(m_buildTeamGuideHandObj.GetComponent<PeakArenaUITimer>() ?? m_buildTeamGuideHandObj.AddComponent<PeakArenaUITimer>()).StartHideTimer(3f);
-			m_buildTeamGuideHandObj.SetActiveSafely(_1: true);
+			m_buildTeamGuideHandObj.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -934,16 +934,16 @@ public class PeakArenaUIController : UIControllerBase
 			if (PeakArenaUtils.IsShowGuideToSpareTeam())
 			{
 				(m_buildTeamGuideHandObj.GetComponent<PeakArenaUITimer>() ?? m_buildTeamGuideHandObj.AddComponent<PeakArenaUITimer>()).DisableTimer();
-				m_buildTeamGuideHandObj.SetActiveSafely(_1: true);
+				m_buildTeamGuideHandObj.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_buildTeamGuideHandObj.SetActiveSafely(_1: false);
+				m_buildTeamGuideHandObj.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	public static void RefreshKOState(bool _1 = false)
+	public static void RefreshKOState(bool p1 = false)
 	{
 		mKOState.CurrentRound = -1;
 		mKOState.MatchInfo = null;
@@ -1005,7 +1005,7 @@ public class PeakArenaUIController : UIControllerBase
 		int num2 = mKOState.CurrentRound;
 		if (num2 < 0)
 		{
-			if (_1)
+			if (p1)
 			{
 				return;
 			}
@@ -1015,12 +1015,12 @@ public class PeakArenaUIController : UIControllerBase
 		{
 			foreach (PeakArenaPlayOffMatchupInfo item2 in PeakArenaDataUtils.GetPlayOffMatchupInfosByRound(num3))
 			{
-				if (item2.PlayerOnLeft != null && item2.PlayerOnLeft.UserId == GameStaticVar.playerContext.GamePlayer._0024ojD())
+				if (item2.PlayerOnLeft != null && item2.PlayerOnLeft.UserId == GameStaticVar.playerContext.GamePlayer._0024qkD())
 				{
 					mKOState.MatchInfo = item2;
 					mKOState.SelfReady = item2.BattleInfos.Count >= 0 && item2.BattleInfos.get_Item(0).PlayerOnLeftReady;
 				}
-				else if (item2.PlayerOnRight != null && item2.PlayerOnRight.UserId == GameStaticVar.playerContext.GamePlayer._0024ojD())
+				else if (item2.PlayerOnRight != null && item2.PlayerOnRight.UserId == GameStaticVar.playerContext.GamePlayer._0024qkD())
 				{
 					mKOState.MatchInfo = item2;
 					mKOState.SelfReady = item2.BattleInfos.Count >= 0 && item2.BattleInfos.get_Item(0).PlayerOnRightReady;
@@ -1036,7 +1036,7 @@ public class PeakArenaUIController : UIControllerBase
 			}
 		}
 		mKOState.NextMatchInfo = null;
-		if (_1 || mKOState.MatchInfo == null)
+		if (p1 || mKOState.MatchInfo == null)
 		{
 			return;
 		}
@@ -1068,20 +1068,20 @@ public class PeakArenaUIController : UIControllerBase
 		string arg = UIUtility.TimeSpanToString(mKOState.StartTime + new TimeSpan(0, 0, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_PeakArenaPlayOffReadyTime)) - PeakArenaDataUtils.GetCurrServerTime());
 		if (m_txtKoNextTime.isActiveAndEnabled)
 		{
-			m_txtKoNextTime.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOWaitStart), arg));
+			m_txtKoNextTime.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaKOWaitStart), arg));
 		}
 		if (m_txtKoWaitOpReady.isActiveAndEnabled)
 		{
-			m_txtKoWaitOpReady.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOWaitOp), arg));
+			m_txtKoWaitOpReady.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaKOWaitOp), arg));
 		}
 	}
 
-	public void UpdateNextRoundText(DateTime _1)
+	public void UpdateNextRoundText(DateTime p1)
 	{
 		if (m_txtKoNextRound.isActiveAndEnabled)
 		{
-			string arg = UIUtility.TimeSpanToString(_1 - PeakArenaDataUtils.GetCurrServerTime());
-			m_txtKoNextRound.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKONextRound), arg));
+			string arg = UIUtility.TimeSpanToString(p1 - PeakArenaDataUtils.GetCurrServerTime());
+			m_txtKoNextRound.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaKONextRound), arg));
 		}
 	}
 
@@ -1093,7 +1093,7 @@ public class PeakArenaUIController : UIControllerBase
 			if (!mKOState.IsRoundStart(PeakArenaDataUtils.GetCurrServerTime()))
 			{
 				string arg = UIUtility.TimeSpanToString(mKOState.StartTime - PeakArenaDataUtils.GetCurrServerTime());
-				m_txtKOSeasonInfo.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKORound), PeakArenaUtils.MakeKORoundRaceString(mKOState.CurrentRound), arg));
+				m_txtKOSeasonInfo.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaKORound), PeakArenaUtils.MakeKORoundRaceString(mKOState.CurrentRound), arg));
 				UpdateNextRoundText(mKOState.StartTime);
 			}
 			else if (mKOState.IsParticpant())
@@ -1122,24 +1122,24 @@ public class PeakArenaUIController : UIControllerBase
 		{
 			string arg2 = UIUtility.TimeSpanToString(result - GameStaticVar.playerContext.GetCurrServerTime());
 			m_plusEndTimeTip.SetTextSafely(string.Format(StringTableId.StringTableId_PeakArenaPVPPlusEndTimeTip.GetString(), arg2));
-			m_plusEndTimeTipGroup.SetActiveSafely(_1: true);
+			m_plusEndTimeTipGroup.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_plusEndTimeTipGroup.SetActiveSafely(_1: false);
+			m_plusEndTimeTipGroup.SetActiveSafely(p2: false);
 		}
 	}
 
 	public void SetKnockOutState()
 	{
 		m_stateBottomRoot.SetToUIStateExtra("KnckOut");
-		m_goPeakGetFirstRedMark.SetActiveSafely(_1: false);
+		m_goPeakGetFirstRedMark.SetActiveSafely(p2: false);
 		if (mSeasonCfg == null)
 		{
 			return;
 		}
-		m_FightBtnBG.SetActiveSafely(_1: true);
-		m_goEmptyKoTip.SetActiveSafely(_1: false);
+		m_FightBtnBG.SetActiveSafely(p2: true);
+		m_goEmptyKoTip.SetActiveSafely(p2: false);
 		if (mKOState.IsParticpant() && !mKOState.IsKOEnd())
 		{
 			switch (PeakArenaDataUtils.GetMatchupInfoState(mKOState.MatchInfo.MatchupId))
@@ -1167,16 +1167,16 @@ public class PeakArenaUIController : UIControllerBase
 		m_txtKOSeasonNum.SetTextSafely(mSeasonCfg.PlayOffSeasonNum.ToString());
 		if (mKOState.IsKOEnd())
 		{
-			m_txtKOSeasonInfo.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOEnd));
+			m_txtKOSeasonInfo.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaKOEnd));
 		}
 		else if (!mKOState.IsRoundStart(PeakArenaDataUtils.GetCurrServerTime()))
 		{
 			string arg = UIUtility.TimeSpanToString(mKOState.StartTime - PeakArenaDataUtils.GetCurrServerTime());
-			m_txtKOSeasonInfo.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKORound), PeakArenaUtils.MakeKORoundRaceString(mKOState.CurrentRound), arg));
+			m_txtKOSeasonInfo.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaKORound), PeakArenaUtils.MakeKORoundRaceString(mKOState.CurrentRound), arg));
 		}
 		else
 		{
-			m_txtKOSeasonInfo.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOProcessing), PeakArenaUtils.MakeKORoundRaceString(mKOState.CurrentRound)));
+			m_txtKOSeasonInfo.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaKOProcessing), PeakArenaUtils.MakeKORoundRaceString(mKOState.CurrentRound)));
 		}
 	}
 
@@ -1192,40 +1192,40 @@ public class PeakArenaUIController : UIControllerBase
 			else
 			{
 				m_midUIState.SetToUIStateExtra("KnockOutNotReady");
-				m_txtKoNextTime.SetActiveSafely(_1: true);
+				m_txtKoNextTime.SetActiveSafely(p2: true);
 			}
-			m_txtKoNextRound.SetActiveSafely(_1: false);
+			m_txtKoNextRound.SetActiveSafely(p2: false);
 			UpdateReadyText();
 		}
 		else
 		{
 			m_midUIState.SetToUIStateExtra("KnockOutEmpty");
-			m_txtKoNextTime.SetActiveSafely(_1: false);
-			m_goEmptyKoTip.SetActiveSafely(_1: false);
+			m_txtKoNextTime.SetActiveSafely(p2: false);
+			m_goEmptyKoTip.SetActiveSafely(p2: false);
 			UpdateNextRoundText(mKOState.StartTime);
 		}
-		SetOppPropByMatch(mKOState.MatchInfo, _1: false);
+		SetOppPropByMatch(mKOState.MatchInfo, p2: false);
 	}
 
-	public void SetOppPropByMatch(PeakArenaPlayOffMatchupInfo _1, bool _1)
+	public void SetOppPropByMatch(PeakArenaPlayOffMatchupInfo p1, bool p2)
 	{
-		Debug.Log("SetOppPropByMatch:" + _1);
-		string opponent = _1.GetOpponent(PlayerContext.GamePlayer._0024ojD());
-		SetOppProp(opponent, _1);
+		Debug.Log("SetOppPropByMatch:" + p2);
+		string opponent = p1.GetOpponent(PlayerContext.GamePlayer._0024qkD());
+		SetOppProp(opponent, p2);
 	}
 
 	public void SetPromotionState()
 	{
 		m_midUIState.SetToUIStateExtra("KnockOutEmpty");
 		Debug.Log("SetPromotionState");
-		m_goEmptyKoTip.SetActiveSafely(_1: false);
+		m_goEmptyKoTip.SetActiveSafely(p2: false);
 		if (mKOState.NextMatchInfo != null)
 		{
-			SetOppPropByMatch(mKOState.NextMatchInfo, _1: true);
+			SetOppPropByMatch(mKOState.NextMatchInfo, p2: true);
 		}
 		else
 		{
-			SetOppProp(null, _1: true);
+			SetOppProp(null, p2: true);
 		}
 		UpdateNextRoundText(mKOState.NextStartTime);
 	}
@@ -1237,8 +1237,8 @@ public class PeakArenaUIController : UIControllerBase
 		SetOppProp(null);
 		if (mKOState.IsKOEnd() || mKOState.IsRoundStart(PeakArenaDataUtils.GetCurrServerTime()))
 		{
-			m_txtKoNextRound.SetActiveSafely(_1: false);
-			m_FightBtnBG.SetActiveSafely(_1: false);
+			m_txtKoNextRound.SetActiveSafely(p2: false);
+			m_FightBtnBG.SetActiveSafely(p2: false);
 		}
 		else
 		{
@@ -1246,65 +1246,65 @@ public class PeakArenaUIController : UIControllerBase
 		}
 	}
 
-	public void SetOppProp(string _1, bool _1 = false)
+	public void SetOppProp(string p1, bool p2 = false)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_txtKoNextOp.SetActiveSafely(_1: false);
-			m_txtKoOpName.SetActiveSafely(_1: false);
-			m_imgKoOpponent.SetActiveSafely(_1: false);
-			m_txtKoOpNameTitle.SetActiveSafely(_1: false);
-			m_txtKoOpNameTitleNext.SetActiveSafely(_1: false);
-			m_txtKoOpNameBK.SetActiveSafely(_1: false);
+			m_txtKoNextOp.SetActiveSafely(p2: false);
+			m_txtKoOpName.SetActiveSafely(p2: false);
+			m_imgKoOpponent.SetActiveSafely(p2: false);
+			m_txtKoOpNameTitle.SetActiveSafely(p2: false);
+			m_txtKoOpNameTitleNext.SetActiveSafely(p2: false);
+			m_txtKoOpNameBK.SetActiveSafely(p2: false);
 			return;
 		}
 		string text = "OppName";
 		long num = 0L;
-		UserSummary userSummary = PlayerContext.GamePlayer._0024mYd(_1);
+		UserSummary userSummary = PlayerContext.GamePlayer._0024oZd(p1);
 		if (userSummary != null)
 		{
 			text = userSummary.Name;
 			num = userSummary.HeadIcon;
-			m_txtKoNextOp.SetActiveSafely(_1: false);
-			m_txtKoOpName.SetActiveSafely(_1: true);
+			m_txtKoNextOp.SetActiveSafely(p2: false);
+			m_txtKoOpName.SetActiveSafely(p2: true);
 			m_txtKoOpName.SetTextSafely(text);
-			m_imgKoOpponent.SetActiveSafely(_1: true);
+			m_imgKoOpponent.SetActiveSafely(p2: true);
 			m_imgKoOpponent.SetSpriteSafely(AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(num, userSummary.BattleShowIcon)));
-			m_txtKoOpNameTitle.SetActiveSafely(!_1);
-			m_txtKoOpNameTitleNext.SetActiveSafely(_1);
-			m_txtKoOpNameBK.SetActiveSafely(_1: true);
+			m_txtKoOpNameTitle.SetActiveSafely(!p2);
+			m_txtKoOpNameTitleNext.SetActiveSafely(p2);
+			m_txtKoOpNameBK.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_txtKoNextOp.SetActiveSafely(_1: true);
-			m_txtKoOpName.SetActiveSafely(_1: false);
-			m_imgKoOpponent.SetActiveSafely(_1: true);
+			m_txtKoNextOp.SetActiveSafely(p2: true);
+			m_txtKoOpName.SetActiveSafely(p2: false);
+			m_imgKoOpponent.SetActiveSafely(p2: true);
 			m_imgKoOpponent.SetSpriteSafely(AssetUtility.GetSprite(s_strPathImgOppDef));
-			m_txtKoOpNameTitle.SetActiveSafely(_1: false);
-			m_txtKoOpNameTitleNext.SetActiveSafely(_1: false);
-			m_txtKoOpNameBK.SetActiveSafely(_1: false);
+			m_txtKoOpNameTitle.SetActiveSafely(p2: false);
+			m_txtKoOpNameTitleNext.SetActiveSafely(p2: false);
+			m_txtKoOpNameBK.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void RefreshRankProtectionUIOnEnter(bool _1)
+	public void RefreshRankProtectionUIOnEnter(bool p1)
 	{
-		if (PeakArenaUtils.IsProtectStarActivityValid(out var _2, out var _3, out var _))
+		if (PeakArenaUtils.IsProtectStarActivityValid(out var p2, out var p3, out var _))
 		{
-			m_rankProtectionState.SetToUIStateExtra("EveryDay", true);
+			m_rankProtectionState.SetToUIStateExtra("EveryDay", p2: true);
 			m_rankProtectionToggle.isOn = true;
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = _2._0024QIe();
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = p2._0024Fke();
 			ConfigDataPeakArenaProtectStarActivityInfo configDataPeakArenaProtectStarActivityInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaProtectStarActivityInfo(configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P1);
-			m_rankProtectionTicketValueText.SetTextSafely($"{_3}/{configDataPeakArenaProtectStarActivityInfo.ProtectCountDaily}");
+			m_rankProtectionTicketValueText.SetTextSafely($"{p3}/{configDataPeakArenaProtectStarActivityInfo.ProtectCountDaily}");
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataPeakArenaProtectStarActivityInfo.ProtectItemID);
 			m_protectTicketIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
 			return;
 		}
-		m_rankProtectionState.SetToUIStateExtra("JiFen", true);
+		m_rankProtectionState.SetToUIStateExtra("JiFen", p2: true);
 		ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(ConfigDataLoader.Instance.GetConfigDataConfigableConst(595).Value);
 		m_protectTicketIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo2.ItemIcon));
 		m_rankProtectionToggle.enabled = true;
 		RefreshRankProtectionTicketNum();
-		if (_1)
+		if (p1)
 		{
 			ReSetRankProtectionToggle();
 		}
@@ -1312,29 +1312,29 @@ public class PeakArenaUIController : UIControllerBase
 
 	public void RefreshRedPointOnEnter()
 	{
-		GameStaticVar.gamePlayer._0024wZD(out var , out List<int> _2, out _2, out _2);
-		bool flag = HasBrokenEquipSeparatorCharacter(PeakArenaUtils.GetPeakArenaEquipSeparatorType(_1: false), );
-		if (!flag && PeakArenaUtils.IsOldWorldFuncOpen(false, true))
+		GameStaticVar.gamePlayer._0024yAe(out var p, out List<int> p2, out p2, out p2);
+		bool flag = HasBrokenEquipSeparatorCharacter(PeakArenaUtils.GetPeakArenaEquipSeparatorType(p1: false), p);
+		if (!flag && PeakArenaUtils.IsOldWorldFuncOpen(p1: false, p2: true))
 		{
-			EquipSeparatorType peakArenaEquipSeparatorType = PeakArenaUtils.GetPeakArenaEquipSeparatorType(_1: true);
-			if (GameStaticVar.gamePlayer._0024FVd(peakArenaEquipSeparatorType))
+			EquipSeparatorType peakArenaEquipSeparatorType = PeakArenaUtils.GetPeakArenaEquipSeparatorType(p1: true);
+			if (GameStaticVar.gamePlayer._0024HWd(peakArenaEquipSeparatorType))
 			{
-				GameStaticVar.gamePlayer._0024xZD(out var _3);
-				flag = HasBrokenEquipSeparatorCharacter(peakArenaEquipSeparatorType, _3);
+				GameStaticVar.gamePlayer._0024zAe(out var p3);
+				flag = HasBrokenEquipSeparatorCharacter(peakArenaEquipSeparatorType, p3);
 			}
 		}
 		m_buildTeamRedMark.SetActiveSafely(flag);
 	}
 
-	private static bool HasBrokenEquipSeparatorCharacter(EquipSeparatorType _1, IEnumerable<int> _1)
+	private static bool HasBrokenEquipSeparatorCharacter(EquipSeparatorType p1, IEnumerable<int> p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return false;
 		}
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			if (GameStaticVar.gamePlayer._0024qVd(_1, item, out var _, out var _, out var _))
+			if (GameStaticVar.gamePlayer._0024sWd(p1, item, out var _, out var _, out var _))
 			{
 				return true;
 			}
@@ -1344,7 +1344,7 @@ public class PeakArenaUIController : UIControllerBase
 
 	public void RefreshRankProtectionTicketNum()
 	{
-		m_rankProtectionTicketValueText.text = Mathf.Max(0, GameStaticVar.gamePlayer._0024DXD()).ToString();
+		m_rankProtectionTicketValueText.text = Mathf.Max(0, GameStaticVar.gamePlayer._0024FYD()).ToString();
 	}
 
 	public void ReSetRankProtectionToggle()
@@ -1352,33 +1352,31 @@ public class PeakArenaUIController : UIControllerBase
 		m_rankProtectionToggle.isOn = false;
 	}
 
-	private void OnMapClick(UIControllerBase _1)
+	private void OnMapClick(UIControllerBase p1)
 	{
 		PeakArenaMapsUITask.StartTask();
 	}
 
 	private void OnExtraScoreClick()
 	{
-		PeakArenaUtils.IsExtraScoreActivityValid(out var , out var _2);
-		if (_2)
+		PeakArenaUtils.IsExtraScoreActivityValid(out var p, out var p2);
+		if (p2)
 		{
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ._0024QIe();
-			ConfigDataPeakArenaExtraScoreActivityInfo configDataPeakArenaExtraScoreActivityInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaExtraScoreActivityInfo(._0024QIe().OperationalActivityParms.get_Item(0).P1);
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = p._0024Fke();
+			ConfigDataPeakArenaExtraScoreActivityInfo configDataPeakArenaExtraScoreActivityInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaExtraScoreActivityInfo(p._0024Fke().OperationalActivityParms.get_Item(0).P1);
 			ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(configDataPeakArenaExtraScoreActivityInfo.MaxGrade);
-			string text = string.Format(StringTableId.StringTableId_TopArenaExtraScoreMessageBoxContent.GetString(), configDataPeakArenaDanInfo.Name, configDataPeakArenaDanInfo.ActivityHotScore);
-			MessageTipBoxUITask.StartUITask(configDataOperationalActivityInfo.Title, text, ._0024sIe());
+			MessageTipBoxUITask.StartUITask(p2: string.Format(StringTableId.StringTableId_TopArenaExtraScoreMessageBoxContent.GetString(), configDataPeakArenaDanInfo.Name, configDataPeakArenaDanInfo.ActivityHotScore), p1: configDataOperationalActivityInfo.Title, p3: p._0024hke());
 		}
 	}
 
 	private void OnProtectStarClick()
 	{
-		PeakArenaUtils.IsProtectStarActivityValid(out var , out var _, out var _3);
-		if (_3)
+		PeakArenaUtils.IsProtectStarActivityValid(out var p, out var _, out var p3);
+		if (p3)
 		{
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ._0024QIe();
-			ConfigDataPeakArenaProtectStarActivityInfo configDataPeakArenaProtectStarActivityInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaProtectStarActivityInfo(._0024QIe().OperationalActivityParms.get_Item(0).P1);
-			string text = string.Format(arg0: ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(configDataPeakArenaProtectStarActivityInfo.MaxGrade).Name, format: StringTableId.StringTableId_TopArenaProtectLevelMessageBoxContent.GetString());
-			MessageTipBoxUITask.StartUITask(configDataOperationalActivityInfo.Title, text, ._0024sIe());
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = p._0024Fke();
+			ConfigDataPeakArenaProtectStarActivityInfo configDataPeakArenaProtectStarActivityInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaProtectStarActivityInfo(p._0024Fke().OperationalActivityParms.get_Item(0).P1);
+			MessageTipBoxUITask.StartUITask(p2: string.Format(arg0: ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(configDataPeakArenaProtectStarActivityInfo.MaxGrade).Name, format: StringTableId.StringTableId_TopArenaProtectLevelMessageBoxContent.GetString()), p1: configDataOperationalActivityInfo.Title, p3: p._0024hke());
 		}
 	}
 

@@ -37,10 +37,10 @@ public class TaiWuUnrealSeaViewData
 
 	public List<TaiWuUnrealSeaNodeViewData> Nodes => m_nodes;
 
-	public TaiWuUnrealSeaViewData(int _1, ConfigDataUnrealSeaSetting _1, ConfigDataTaiWuUnrealSeaClientInfo _1)
+	public TaiWuUnrealSeaViewData(int p1, ConfigDataUnrealSeaSetting p2, ConfigDataTaiWuUnrealSeaClientInfo p3)
 	{
-		SettingId = _1;
-		SettingConfig = _1;
-		ClientConfig = _1;
+		SettingId = p1;
+		SettingConfig = p2;
+		ClientConfig = p3;
 	}
 }

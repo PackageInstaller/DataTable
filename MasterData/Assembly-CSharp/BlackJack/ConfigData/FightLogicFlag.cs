@@ -229,5 +229,7 @@ public enum FightLogicFlag
 	[OriginalName("FightLogicFlag_BanDivineWeaponSkill")]
 	FightLogicFlag_BanDivineWeaponSkill,
 	[OriginalName("FightLogicFlag_BanCritical")]
-	FightLogicFlag_BanCritical
+	FightLogicFlag_BanCritical,
+	[OriginalName("FightLogicFlag_ImmuneDamageAfterAttackCountEachTurn")]
+	FightLogicFlag_ImmuneDamageAfterAttackCountEachTurn
 }

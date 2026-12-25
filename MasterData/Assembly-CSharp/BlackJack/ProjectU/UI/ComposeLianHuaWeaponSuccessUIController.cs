@@ -81,70 +81,70 @@ public class ComposeLianHuaWeaponSuccessUIController : UIControllerBase
 	[AutoBind("./Detail/ItemGroup/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_weaponNameText;
 
-	public void ShowWeaponSuccess(StaticActor _1)
+	public void ShowWeaponSuccess(StaticActor p1)
 	{
 		m_composeSuccessStateCtrl.SetToUIStateExtra("Show");
-		WeaponInfo weaponInfo = _1._0024HMd();
+		WeaponInfo weaponInfo = p1._0024JNd();
 		int grade = weaponInfo.Grade;
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024siC();
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo2 = (m_preGradeInfo = weaponInfo.Config.GradeInfos.get_Item(grade - 1));
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = p1._0024ojC();
+		ConfigDataWeaponGradeInfo p2 = (m_preGradeInfo = weaponInfo.Config.GradeInfos.get_Item(grade - 1));
 		m_curGradeInfo = configDataWeaponGradeInfo;
 		m_hasNewProp = false;
-		m_weaponNameText.text = ConfigDataUtils._0024MGb(configDataWeaponGradeInfo.NameStrKey);
+		m_weaponNameText.text = ConfigDataUtils._0024Shb(configDataWeaponGradeInfo.NameStrKey);
 		if (!string.IsNullOrEmpty(configDataWeaponGradeInfo.Image))
 		{
 			m_weaponImage.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Image);
 		}
 		UIUtility.SetRareImg(m_qualityImage, configDataWeaponGradeInfo.Rarity);
-		UpdateSkill(configDataWeaponGradeInfo2, configDataWeaponGradeInfo);
+		UpdateSkill(p2, configDataWeaponGradeInfo);
 		UpdateAttribute();
 		UpdateProp(weaponInfo);
 		m_newPropRect.SetActiveSafely(m_hasNewProp);
 	}
 
-	private void UpdateSkill(ConfigDataWeaponGradeInfo _1, ConfigDataWeaponGradeInfo _1)
+	private void UpdateSkill(ConfigDataWeaponGradeInfo p1, ConfigDataWeaponGradeInfo p2)
 	{
-		m_skillIcon1.SetActiveSafely(_1: false);
-		m_arrowImage.SetActiveSafely(_1: false);
-		if (_1.ReplaceSkillId > 0)
+		m_skillIcon1.SetActiveSafely(p2: false);
+		m_arrowImage.SetActiveSafely(p2: false);
+		if (p1.ReplaceSkillId > 0)
 		{
-			SkillUIInfo skillUIInfo = new SkillUIInfo(_1.ReplaceSkillId, _1.ReplaceIsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
+			SkillUIInfo skillUIInfo = new SkillUIInfo(p1.ReplaceSkillId, p1.ReplaceIsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
 			m_skillIcon1.GetComponent<Image>().sprite = AssetUtility.GetSprite(skillUIInfo.m_icon);
-			m_skillIcon1.SetActiveSafely(_1: true);
-			m_arrowImage.SetActiveSafely(_1: true);
+			m_skillIcon1.SetActiveSafely(p2: true);
+			m_arrowImage.SetActiveSafely(p2: true);
 		}
-		m_skillIcon2.SetActiveSafely(_1: false);
-		if (_1.ReplaceSkillId > 0)
+		m_skillIcon2.SetActiveSafely(p2: false);
+		if (p2.ReplaceSkillId > 0)
 		{
-			SkillUIInfo skillUIInfo2 = new SkillUIInfo(_1.ReplaceSkillId, _1.ReplaceIsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
+			SkillUIInfo skillUIInfo2 = new SkillUIInfo(p2.ReplaceSkillId, p2.ReplaceIsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
 			m_skillIcon2.GetComponent<Image>().sprite = AssetUtility.GetSprite(skillUIInfo2.m_icon);
-			m_skillIcon2.SetActiveSafely(_1: true);
+			m_skillIcon2.SetActiveSafely(p2: true);
 			m_hasNewProp = true;
 		}
 	}
 
-	private void UpdateProp(WeaponInfo _1)
+	private void UpdateProp(WeaponInfo p1)
 	{
-		int enhanceLevel = _1.EnhanceLevel;
+		int enhanceLevel = p1.EnhanceLevel;
 		ConfigDataWeaponEnhanceInfo configDataWeaponEnhanceInfo = ConfigDataLoader.Instance.GetConfigDataWeaponEnhanceInfo(enhanceLevel);
-		int num = ((configDataWeaponEnhanceInfo.Properties.Count > 0) ? configDataWeaponEnhanceInfo.Properties.get_Item(0).Value : 0);
-		int weaponHpMax = WeaponUtils.GetWeaponHpMax(m_preGradeInfo.Porperties, num);
-		int weaponHpMax2 = WeaponUtils.GetWeaponHpMax(m_curGradeInfo.Porperties, num);
+		int p2 = ((configDataWeaponEnhanceInfo.Properties.Count > 0) ? configDataWeaponEnhanceInfo.Properties.get_Item(0).Value : 0);
+		int weaponHpMax = WeaponUtils.GetWeaponHpMax(m_preGradeInfo.Porperties, p2);
+		int weaponHpMax2 = WeaponUtils.GetWeaponHpMax(m_curGradeInfo.Porperties, p2);
 		m_propCtrlList.get_Item(0).ShowProp(weaponHpMax != 0 && weaponHpMax != weaponHpMax2, PropertiesId.PropertiesId_HpBaseMax, weaponHpMax, weaponHpMax2);
-		weaponHpMax = WeaponUtils.GetWeaponPhyDef(m_preGradeInfo.Porperties, num);
-		weaponHpMax2 = WeaponUtils.GetWeaponPhyDef(m_curGradeInfo.Porperties, num);
+		weaponHpMax = WeaponUtils.GetWeaponPhyDef(m_preGradeInfo.Porperties, p2);
+		weaponHpMax2 = WeaponUtils.GetWeaponPhyDef(m_curGradeInfo.Porperties, p2);
 		m_propCtrlList.get_Item(1).ShowProp(weaponHpMax != 0 && weaponHpMax != weaponHpMax2, PropertiesId.PropertiesId_PhysicDefendWeapon_F, weaponHpMax, weaponHpMax2);
-		weaponHpMax = WeaponUtils.GetWeaponMagicDef(m_preGradeInfo.Porperties, num);
-		weaponHpMax2 = WeaponUtils.GetWeaponMagicDef(m_curGradeInfo.Porperties, num);
+		weaponHpMax = WeaponUtils.GetWeaponMagicDef(m_preGradeInfo.Porperties, p2);
+		weaponHpMax2 = WeaponUtils.GetWeaponMagicDef(m_curGradeInfo.Porperties, p2);
 		m_propCtrlList.get_Item(2).ShowProp(weaponHpMax != 0 && weaponHpMax != weaponHpMax2, PropertiesId.PropertiesId_MagicDefendWeapon_F, weaponHpMax, weaponHpMax2);
-		weaponHpMax = WeaponUtils.GetWeaponAttack(m_preGradeInfo.Porperties, num);
-		weaponHpMax2 = WeaponUtils.GetWeaponAttack(m_curGradeInfo.Porperties, num);
+		weaponHpMax = WeaponUtils.GetWeaponAttack(m_preGradeInfo.Porperties, p2);
+		weaponHpMax2 = WeaponUtils.GetWeaponAttack(m_curGradeInfo.Porperties, p2);
 		m_propCtrlList.get_Item(3).ShowProp(weaponHpMax != 0 && weaponHpMax != weaponHpMax2, PropertiesId.PropertiesId_Attack_F, weaponHpMax, weaponHpMax2);
-		weaponHpMax = WeaponUtils.GetWeaponSprite(m_preGradeInfo.Porperties, num);
-		weaponHpMax2 = WeaponUtils.GetWeaponSprite(m_curGradeInfo.Porperties, num);
+		weaponHpMax = WeaponUtils.GetWeaponSprite(m_preGradeInfo.Porperties, p2);
+		weaponHpMax2 = WeaponUtils.GetWeaponSprite(m_curGradeInfo.Porperties, p2);
 		m_propCtrlList.get_Item(4).ShowProp(weaponHpMax != 0 && weaponHpMax != weaponHpMax2, PropertiesId.PropertiesId_SpiritWeapon_F, weaponHpMax, weaponHpMax2);
-		weaponHpMax = WeaponUtils.GetCriticalRate(m_preGradeInfo.Porperties, num);
-		weaponHpMax2 = WeaponUtils.GetCriticalRate(m_curGradeInfo.Porperties, num);
+		weaponHpMax = WeaponUtils.GetCriticalRate(m_preGradeInfo.Porperties, p2);
+		weaponHpMax2 = WeaponUtils.GetCriticalRate(m_curGradeInfo.Porperties, p2);
 		m_propCtrlList.get_Item(5).ShowProp(weaponHpMax != 0 && weaponHpMax != weaponHpMax2, PropertiesId.PropertiesId_CriticalRateWeapon_F, weaponHpMax, weaponHpMax2);
 	}
 
@@ -153,28 +153,28 @@ public class ComposeLianHuaWeaponSuccessUIController : UIControllerBase
 		Text[] array = new Text[3] { m_attributeText1, m_attributeText2, m_attributeText3 };
 		for (int i = 0; i < array.Length; i++)
 		{
-			Text text = array[i];
-			string text2 = "";
+			Text p = array[i];
+			string text = "";
 			bool flag = false;
 			switch (i)
 			{
 			case 0:
 				_ = m_curGradeInfo.ActorBuffId1;
-				text2 = ConfigDataUtils._0024MGb(m_curGradeInfo.BuffId1DesStrKey);
+				text = ConfigDataUtils._0024Shb(m_curGradeInfo.BuffId1DesStrKey);
 				flag = m_curGradeInfo.ActorBuffId1 != m_preGradeInfo.ActorBuffId1;
 				break;
 			case 1:
 				_ = m_curGradeInfo.ActorBuffId2;
-				text2 = ConfigDataUtils._0024MGb(m_curGradeInfo.BuffId2DesStrKey);
+				text = ConfigDataUtils._0024Shb(m_curGradeInfo.BuffId2DesStrKey);
 				flag = m_curGradeInfo.ActorBuffId2 != m_preGradeInfo.ActorBuffId2;
 				break;
 			default:
 				_ = m_curGradeInfo.ActorBuffId3;
-				text2 = ConfigDataUtils._0024MGb(m_curGradeInfo.BuffId3DesStrKey);
+				text = ConfigDataUtils._0024Shb(m_curGradeInfo.BuffId3DesStrKey);
 				flag = m_curGradeInfo.ActorBuffId3 != m_preGradeInfo.ActorBuffId3;
 				break;
 			}
-			UpdateSingleAttribute(text, flag, text2);
+			UpdateSingleAttribute(p, flag, text);
 			if (flag)
 			{
 				m_hasNewProp = true;
@@ -182,16 +182,16 @@ public class ComposeLianHuaWeaponSuccessUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateSingleAttribute(Text _1, bool _1, string _1)
+	private void UpdateSingleAttribute(Text p1, bool p2, string p3)
 	{
-		if (_1)
+		if (p2)
 		{
-			_1.SetActiveSafely(_1: true);
-			_1.text = _1;
+			p1.SetActiveSafely(p2: true);
+			p1.text = p3;
 		}
 		else
 		{
-			_1.SetActiveSafely(_1: false);
+			p1.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -217,13 +217,13 @@ public class ComposeLianHuaWeaponSuccessUIController : UIControllerBase
 
 	private void OnComposeSuccessCloseCb()
 	{
-		m_composeSuccessStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_composeSuccessStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			m_composeSuccessStateCtrl.SetActiveSafely(_1: false);
+			m_composeSuccessStateCtrl.SetActiveSafely(p2: false);
 		});
 	}
 
-	private void ShowSkillIcon(ConfigDataWeaponGradeInfo _1)
+	private void ShowSkillIcon(ConfigDataWeaponGradeInfo p1)
 	{
 	}
 }

@@ -54,80 +54,80 @@ public class SpecificMaterialUtility
 		}
 	}
 
-	public static bool HaveCorrespondingExclusiveMaterial(int _1, int _1, out int _1, out int[] _1)
+	public static bool HaveCorrespondingExclusiveMaterial(int p1, int p2, out int p3, out int[] p4)
 	{
-		_1 = 0;
-		_1 = null;
+		p3 = 0;
+		p4 = null;
 		KeyValuePair<int, ConfigDataExclusiveMaterialReplaceInfo> keyValuePair = ConfigDataLoader.Instance.GetAllConfigDataExclusiveMaterialReplaceInfo().LastOrDefault();
 		if (keyValuePair.Value == null)
 		{
 			return false;
 		}
-		if (keyValuePair.Value.InnerPowerMaterialId == _1)
+		if (keyValuePair.Value.InnerPowerMaterialId == p2)
 		{
-			return HaveExclusiveInnerPowerMaterial(_1, out _1, out _1);
+			return HaveExclusiveInnerPowerMaterial(p1, out p3, out p4);
 		}
-		if (keyValuePair.Value.DivineWeaponMaterialId == _1)
+		if (keyValuePair.Value.DivineWeaponMaterialId == p2)
 		{
-			return HaveExclusiveDivineWeaponMaterial(_1, out _1, out _1);
+			return HaveExclusiveDivineWeaponMaterial(p1, out p3, out p4);
 		}
-		if (keyValuePair.Value.InnerForceMaterialId == _1)
+		if (keyValuePair.Value.InnerForceMaterialId == p2)
 		{
-			return HaveExclusiveInnerForceMaterial(_1, out _1, out _1);
+			return HaveExclusiveInnerForceMaterial(p1, out p3, out p4);
 		}
-		if (keyValuePair.Value.ArcaneSkillMaterialId == _1)
+		if (keyValuePair.Value.ArcaneSkillMaterialId == p2)
 		{
-			return HaveExclusiveArcaneSkillMaterial(_1, out _1, out _1);
+			return HaveExclusiveArcaneSkillMaterial(p1, out p3, out p4);
 		}
-		if (keyValuePair.Value.StarCrystalAttackSSR == _1)
+		if (keyValuePair.Value.StarCrystalAttackSSR == p2)
 		{
-			return HaveExclusiveStarCrystalAttackSSR(_1, out _1, out _1);
+			return HaveExclusiveStarCrystalAttackSSR(p1, out p3, out p4);
 		}
-		if (keyValuePair.Value.StarCrystalDefendSSR == _1)
+		if (keyValuePair.Value.StarCrystalDefendSSR == p2)
 		{
-			return HaveExclusiveStarCrystalDefendSSR(_1, out _1, out _1);
+			return HaveExclusiveStarCrystalDefendSSR(p1, out p3, out p4);
 		}
-		if (keyValuePair.Value.StarCrystalHpSSR == _1)
+		if (keyValuePair.Value.StarCrystalHpSSR == p2)
 		{
-			return HaveExclusiveStarCrystalHpSSR(_1, out _1, out _1);
+			return HaveExclusiveStarCrystalHpSSR(p1, out p3, out p4);
 		}
 		return false;
 	}
 
-	public static bool CanBeReplacedByExclusiveMaterial(int _1, out SpecificMaterialType _1)
+	public static bool CanBeReplacedByExclusiveMaterial(int p1, out SpecificMaterialType p2)
 	{
-		_1 = SpecificMaterialType.UnKnow;
+		p2 = SpecificMaterialType.UnKnow;
 		KeyValuePair<int, ConfigDataExclusiveMaterialReplaceInfo> keyValuePair = ConfigDataLoader.Instance.GetAllConfigDataExclusiveMaterialReplaceInfo().LastOrDefault();
 		if (keyValuePair.Value == null)
 		{
 			return false;
 		}
-		if (keyValuePair.Value.InnerPowerMaterialId == _1)
+		if (keyValuePair.Value.InnerPowerMaterialId == p1)
 		{
-			_1 = SpecificMaterialType.YunShi;
+			p2 = SpecificMaterialType.YunShi;
 			return true;
 		}
-		if (keyValuePair.Value.DivineWeaponMaterialId == _1)
+		if (keyValuePair.Value.DivineWeaponMaterialId == p1)
 		{
-			_1 = SpecificMaterialType.QiRenShi;
+			p2 = SpecificMaterialType.QiRenShi;
 			return true;
 		}
-		if (keyValuePair.Value.InnerForceMaterialId == _1)
+		if (keyValuePair.Value.InnerForceMaterialId == p1)
 		{
-			_1 = SpecificMaterialType.HuanSuiPo;
+			p2 = SpecificMaterialType.HuanSuiPo;
 			return true;
 		}
-		if (keyValuePair.Value.ArcaneSkillMaterialId == _1)
+		if (keyValuePair.Value.ArcaneSkillMaterialId == p1)
 		{
-			_1 = SpecificMaterialType.MiChuanShiKe;
+			p2 = SpecificMaterialType.MiChuanShiKe;
 			return true;
 		}
 		return false;
 	}
 
-	public static bool HaveExclusiveMaterial(int _1)
+	public static bool HaveExclusiveMaterial(int p1)
 	{
-		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 		if (configDataCharacterExclusiveMaterialInfo == null)
 		{
 			return false;
@@ -142,7 +142,7 @@ public class SpecificMaterialUtility
 		hashSet.AddRange(configDataCharacterExclusiveMaterialInfo.StarCrystalHpSSR);
 		foreach (int item in hashSet)
 		{
-			if (GameStaticVar.gamePlayer._0024Qtd(item, ItemType.ItemType_Material) > 0)
+			if (GameStaticVar.gamePlayer._0024Sud(item, ItemType.ItemType_Material) > 0)
 			{
 				return true;
 			}
@@ -150,167 +150,167 @@ public class SpecificMaterialUtility
 		return false;
 	}
 
-	public static bool HaveExclusiveArcaneSkillMaterial(int _1, out int _1, out int[] _1)
+	public static bool HaveExclusiveArcaneSkillMaterial(int p1, out int p2, out int[] p3)
 	{
-		_1 = 0;
-		_1 = null;
-		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+		p2 = 0;
+		p3 = null;
+		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 		if (configDataCharacterExclusiveMaterialInfo == null)
 		{
 			return false;
 		}
-		_1 = new int[configDataCharacterExclusiveMaterialInfo.ArcaneSkillMaterialId.Count];
+		p3 = new int[configDataCharacterExclusiveMaterialInfo.ArcaneSkillMaterialId.Count];
 		for (int i = 0; i < configDataCharacterExclusiveMaterialInfo.ArcaneSkillMaterialId.Count; i++)
 		{
 			int num = configDataCharacterExclusiveMaterialInfo.ArcaneSkillMaterialId.get_Item(i);
-			_1 += GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Material);
-			_1[i] = num;
+			p2 += GameStaticVar.gamePlayer._0024Sud(num, ItemType.ItemType_Material);
+			p3[i] = num;
 		}
-		return _1 > 0;
+		return p2 > 0;
 	}
 
-	public static bool HaveExclusiveDivineWeaponMaterial(int _1, out int _1, out int[] _1)
+	public static bool HaveExclusiveDivineWeaponMaterial(int p1, out int p2, out int[] p3)
 	{
-		_1 = 0;
-		_1 = null;
-		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+		p2 = 0;
+		p3 = null;
+		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 		if (configDataCharacterExclusiveMaterialInfo == null)
 		{
 			return false;
 		}
-		_1 = new int[configDataCharacterExclusiveMaterialInfo.DivineWeaponMaterialId.Count];
+		p3 = new int[configDataCharacterExclusiveMaterialInfo.DivineWeaponMaterialId.Count];
 		for (int i = 0; i < configDataCharacterExclusiveMaterialInfo.DivineWeaponMaterialId.Count; i++)
 		{
 			int num = configDataCharacterExclusiveMaterialInfo.DivineWeaponMaterialId.get_Item(i);
-			_1 += GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Material);
-			_1[i] = num;
+			p2 += GameStaticVar.gamePlayer._0024Sud(num, ItemType.ItemType_Material);
+			p3[i] = num;
 		}
-		return _1 > 0;
+		return p2 > 0;
 	}
 
-	public static bool HaveExclusiveInnerForceMaterial(int _1, out int _1, out int[] _1)
+	public static bool HaveExclusiveInnerForceMaterial(int p1, out int p2, out int[] p3)
 	{
-		_1 = 0;
-		_1 = null;
-		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+		p2 = 0;
+		p3 = null;
+		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 		if (configDataCharacterExclusiveMaterialInfo == null)
 		{
 			return false;
 		}
-		_1 = new int[configDataCharacterExclusiveMaterialInfo.InnerForceMaterialId.Count];
+		p3 = new int[configDataCharacterExclusiveMaterialInfo.InnerForceMaterialId.Count];
 		for (int i = 0; i < configDataCharacterExclusiveMaterialInfo.InnerForceMaterialId.Count; i++)
 		{
 			int num = configDataCharacterExclusiveMaterialInfo.InnerForceMaterialId.get_Item(i);
-			_1 += GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Material);
-			_1[i] = num;
+			p2 += GameStaticVar.gamePlayer._0024Sud(num, ItemType.ItemType_Material);
+			p3[i] = num;
 		}
-		return _1 > 0;
+		return p2 > 0;
 	}
 
-	public static bool HaveExclusiveInnerPowerMaterial(int _1, out int _1, out int[] _1)
+	public static bool HaveExclusiveInnerPowerMaterial(int p1, out int p2, out int[] p3)
 	{
-		_1 = 0;
-		_1 = null;
-		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+		p2 = 0;
+		p3 = null;
+		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 		if (configDataCharacterExclusiveMaterialInfo == null)
 		{
 			return false;
 		}
-		_1 = new int[configDataCharacterExclusiveMaterialInfo.InnerPowerMaterialId.Count];
+		p3 = new int[configDataCharacterExclusiveMaterialInfo.InnerPowerMaterialId.Count];
 		for (int i = 0; i < configDataCharacterExclusiveMaterialInfo.InnerPowerMaterialId.Count; i++)
 		{
 			int num = configDataCharacterExclusiveMaterialInfo.InnerPowerMaterialId.get_Item(i);
-			_1 += GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Material);
-			_1[i] = num;
+			p2 += GameStaticVar.gamePlayer._0024Sud(num, ItemType.ItemType_Material);
+			p3[i] = num;
 		}
-		return _1 > 0;
+		return p2 > 0;
 	}
 
-	public static bool HaveExclusiveStarCrystalAttackSSR(int _1, out int _1, out int[] _1)
+	public static bool HaveExclusiveStarCrystalAttackSSR(int p1, out int p2, out int[] p3)
 	{
-		_1 = 0;
-		_1 = null;
-		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+		p2 = 0;
+		p3 = null;
+		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 		if (configDataCharacterExclusiveMaterialInfo == null)
 		{
 			return false;
 		}
-		_1 = new int[configDataCharacterExclusiveMaterialInfo.StarCrystalAttackSSR.Count];
+		p3 = new int[configDataCharacterExclusiveMaterialInfo.StarCrystalAttackSSR.Count];
 		for (int i = 0; i < configDataCharacterExclusiveMaterialInfo.StarCrystalAttackSSR.Count; i++)
 		{
 			int num = configDataCharacterExclusiveMaterialInfo.StarCrystalAttackSSR.get_Item(i);
-			_1 += GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Material);
-			_1[i] = num;
+			p2 += GameStaticVar.gamePlayer._0024Sud(num, ItemType.ItemType_Material);
+			p3[i] = num;
 		}
-		return _1 > 0;
+		return p2 > 0;
 	}
 
-	public static bool HaveExclusiveStarCrystalDefendSSR(int _1, out int _1, out int[] _1)
+	public static bool HaveExclusiveStarCrystalDefendSSR(int p1, out int p2, out int[] p3)
 	{
-		_1 = 0;
-		_1 = null;
-		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+		p2 = 0;
+		p3 = null;
+		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 		if (configDataCharacterExclusiveMaterialInfo == null)
 		{
 			return false;
 		}
-		_1 = new int[configDataCharacterExclusiveMaterialInfo.StarCrystalDefendSSR.Count];
+		p3 = new int[configDataCharacterExclusiveMaterialInfo.StarCrystalDefendSSR.Count];
 		for (int i = 0; i < configDataCharacterExclusiveMaterialInfo.StarCrystalDefendSSR.Count; i++)
 		{
 			int num = configDataCharacterExclusiveMaterialInfo.StarCrystalDefendSSR.get_Item(i);
-			_1 += GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Material);
-			_1[i] = num;
+			p2 += GameStaticVar.gamePlayer._0024Sud(num, ItemType.ItemType_Material);
+			p3[i] = num;
 		}
-		return _1 > 0;
+		return p2 > 0;
 	}
 
-	public static bool HaveExclusiveStarCrystalHpSSR(int _1, out int _1, out int[] _1)
+	public static bool HaveExclusiveStarCrystalHpSSR(int p1, out int p2, out int[] p3)
 	{
-		_1 = 0;
-		_1 = null;
-		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+		p2 = 0;
+		p3 = null;
+		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 		if (configDataCharacterExclusiveMaterialInfo == null)
 		{
 			return false;
 		}
-		_1 = new int[configDataCharacterExclusiveMaterialInfo.StarCrystalHpSSR.Count];
+		p3 = new int[configDataCharacterExclusiveMaterialInfo.StarCrystalHpSSR.Count];
 		for (int i = 0; i < configDataCharacterExclusiveMaterialInfo.StarCrystalHpSSR.Count; i++)
 		{
 			int num = configDataCharacterExclusiveMaterialInfo.StarCrystalHpSSR.get_Item(i);
-			_1 += GameStaticVar.gamePlayer._0024Qtd(num, ItemType.ItemType_Material);
-			_1[i] = num;
+			p2 += GameStaticVar.gamePlayer._0024Sud(num, ItemType.ItemType_Material);
+			p3[i] = num;
 		}
-		return _1 > 0;
+		return p2 > 0;
 	}
 
-	public static bool IsExclusiveMaterial(int _1, out SpecificMaterialType _1)
+	public static bool IsExclusiveMaterial(int p1, out SpecificMaterialType p2)
 	{
-		_1 = SpecificMaterialType.UnKnow;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		p2 = SpecificMaterialType.UnKnow;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo == null)
 		{
 			return false;
 		}
-		return SpecificItemFunTypes.TryGetValue(configDataItemInfo.FunType, out _1);
+		return SpecificItemFunTypes.TryGetValue(configDataItemInfo.FunType, out p2);
 	}
 
-	public static string GetExclusiveMaterialNames(int[] _1)
+	public static string GetExclusiveMaterialNames(int[] p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
 		StringBuilder stringBuilder = new StringBuilder();
-		foreach (int num in _1)
+		foreach (int p2 in p1)
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
 			stringBuilder.Append(configDataItemInfo.ItemName);
 			stringBuilder.Append(" ");
 		}
 		return stringBuilder.ToString();
 	}
 
-	public static bool NeedExclusiveDivineWeaponMaterial(int _1, DivineWeaponEnhanceGroupType _1, int _1)
+	public static bool NeedExclusiveDivineWeaponMaterial(int p1, DivineWeaponEnhanceGroupType p2, int p3)
 	{
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataExclusiveMaterialReplaceInfo> item in ConfigDataLoader.Instance.GetAllConfigDataExclusiveMaterialReplaceInfo())
@@ -324,7 +324,7 @@ public class SpecificMaterialUtility
 		{
 			return false;
 		}
-		foreach (ItemInfo needItem in GameStaticVar.gamePlayer._0024qmD(_1)._0024Uld(_1, _1).NeedItems)
+		foreach (ItemInfo needItem in GameStaticVar.gamePlayer._0024snD(p1)._0024Wmd(p2, p3).NeedItems)
 		{
 			if (needItem.ItemId == num)
 			{
@@ -334,7 +334,7 @@ public class SpecificMaterialUtility
 		return false;
 	}
 
-	public static bool NeedExclusiveDivineWeaponMaterial(int _1, List<ItemInfo> _1)
+	public static bool NeedExclusiveDivineWeaponMaterial(int p1, List<ItemInfo> p2)
 	{
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataExclusiveMaterialReplaceInfo> item in ConfigDataLoader.Instance.GetAllConfigDataExclusiveMaterialReplaceInfo())
@@ -348,7 +348,7 @@ public class SpecificMaterialUtility
 		{
 			return false;
 		}
-		foreach (ItemInfo item2 in _1)
+		foreach (ItemInfo item2 in p2)
 		{
 			if (item2.ItemId == num)
 			{
@@ -358,7 +358,7 @@ public class SpecificMaterialUtility
 		return false;
 	}
 
-	public static bool NeedExclusiveArcaneSkillMaterial(int _1, int _1)
+	public static bool NeedExclusiveArcaneSkillMaterial(int p1, int p2)
 	{
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataExclusiveMaterialReplaceInfo> item in ConfigDataLoader.Instance.GetAllConfigDataExclusiveMaterialReplaceInfo())
@@ -372,8 +372,8 @@ public class SpecificMaterialUtility
 		{
 			return false;
 		}
-		ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = GameStaticVar.gamePlayer._0024qmD(_1)._0024yJC(_1);
-		foreach (ItemInfo item2 in (configDataInnerForceArcaneSkillInfo.Skill1 == _1) ? configDataInnerForceArcaneSkillInfo.SkillMaterials1 : configDataInnerForceArcaneSkillInfo.SkillMaterials2)
+		ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = GameStaticVar.gamePlayer._0024snD(p1)._0024VKC(p2);
+		foreach (ItemInfo item2 in (configDataInnerForceArcaneSkillInfo.Skill1 == p2) ? configDataInnerForceArcaneSkillInfo.SkillMaterials1 : configDataInnerForceArcaneSkillInfo.SkillMaterials2)
 		{
 			if (item2.ItemId == num)
 			{
@@ -383,7 +383,7 @@ public class SpecificMaterialUtility
 		return false;
 	}
 
-	public static bool NeedExclusiveInnerForceMaterial(int _1)
+	public static bool NeedExclusiveInnerForceMaterial(int p1)
 	{
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataExclusiveMaterialReplaceInfo> item in ConfigDataLoader.Instance.GetAllConfigDataExclusiveMaterialReplaceInfo())
@@ -397,7 +397,7 @@ public class SpecificMaterialUtility
 		{
 			return false;
 		}
-		foreach (ItemInfo material in GameStaticVar.gamePlayer._0024qmD(_1)._0024Hmd().Materials)
+		foreach (ItemInfo material in GameStaticVar.gamePlayer._0024snD(p1)._0024Jnd().Materials)
 		{
 			if (material.ItemId == num)
 			{
@@ -407,7 +407,7 @@ public class SpecificMaterialUtility
 		return false;
 	}
 
-	public static bool NeedExclusiveInnerPowerMaterial(IEnumerable<ItemInfo> _1)
+	public static bool NeedExclusiveInnerPowerMaterial(IEnumerable<ItemInfo> p1)
 	{
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataExclusiveMaterialReplaceInfo> item in ConfigDataLoader.Instance.GetAllConfigDataExclusiveMaterialReplaceInfo())
@@ -421,7 +421,7 @@ public class SpecificMaterialUtility
 		{
 			return false;
 		}
-		foreach (ItemInfo item2 in _1)
+		foreach (ItemInfo item2 in p1)
 		{
 			if (item2.ItemId == num)
 			{
@@ -431,14 +431,14 @@ public class SpecificMaterialUtility
 		return false;
 	}
 
-	public static bool NeedShowExclusiveMaterialItem(int _1, bool _1 = false)
+	public static bool NeedShowExclusiveMaterialItem(int p1, bool p2 = false)
 	{
-		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(_1);
+		ConfigDataCharacterExclusiveMaterialInfo configDataCharacterExclusiveMaterialInfo = ConfigDataLoader.Instance.GetConfigDataCharacterExclusiveMaterialInfo(p1);
 		if (configDataCharacterExclusiveMaterialInfo == null)
 		{
 			return false;
 		}
-		if (_1)
+		if (p2)
 		{
 			return true;
 		}
@@ -458,59 +458,59 @@ public class SpecificMaterialUtility
 		return false;
 	}
 
-	public static bool IsTimeLimitItem(int _1, out DateTime _1, out string _1)
+	public static bool IsTimeLimitItem(int p1, out DateTime p2, out string p3)
 	{
-		_1 = DateTime.MaxValue;
-		_1 = string.Empty;
-		ConfigDataItemTimeLimitInfo configDataItemTimeLimitInfo = ConfigDataLoader.Instance.GetConfigDataItemTimeLimitInfo(_1);
+		p2 = DateTime.MaxValue;
+		p3 = string.Empty;
+		ConfigDataItemTimeLimitInfo configDataItemTimeLimitInfo = ConfigDataLoader.Instance.GetConfigDataItemTimeLimitInfo(p1);
 		if (configDataItemTimeLimitInfo == null)
 		{
 			return false;
 		}
-		_1 = configDataItemTimeLimitInfo.OvertimeDateTime;
+		p2 = configDataItemTimeLimitInfo.OvertimeDateTime;
 		TimeSpan timeSpan = configDataItemTimeLimitInfo.OvertimeDateTime - GameStaticVar.playerContext.GetCurrServerTime();
 		if (timeSpan.Days > configDataItemTimeLimitInfo.ExpiredWarning1)
 		{
-			_1 = TimeLimitStateGreen;
+			p3 = TimeLimitStateGreen;
 		}
 		else if (timeSpan.Days > configDataItemTimeLimitInfo.ExpiredWarning2)
 		{
-			_1 = TimeLimitStateOrange;
+			p3 = TimeLimitStateOrange;
 		}
 		else
 		{
-			_1 = TimeLimitStateRed;
+			p3 = TimeLimitStateRed;
 		}
 		return true;
 	}
 
-	public static bool IsTimeLimitItem(int _1, out string _1)
+	public static bool IsTimeLimitItem(int p1, out string p2)
 	{
-		_1 = string.Empty;
-		ConfigDataItemTimeLimitInfo configDataItemTimeLimitInfo = ConfigDataLoader.Instance.GetConfigDataItemTimeLimitInfo(_1);
+		p2 = string.Empty;
+		ConfigDataItemTimeLimitInfo configDataItemTimeLimitInfo = ConfigDataLoader.Instance.GetConfigDataItemTimeLimitInfo(p1);
 		if (configDataItemTimeLimitInfo == null)
 		{
 			return false;
 		}
 		TimeSpan timeSpan = configDataItemTimeLimitInfo.OvertimeDateTime - GameStaticVar.playerContext.GetCurrServerTime();
-		_1 = string.Format(StringTableId.StringTableId_TimeLimitItemExpiredTip.GetString(), UIUtility.TimeSpanToString((timeSpan > TimeSpan.Zero) ? timeSpan : TimeSpan.Zero));
+		p2 = string.Format(StringTableId.StringTableId_TimeLimitItemExpiredTip.GetString(), UIUtility.TimeSpanToString((timeSpan > TimeSpan.Zero) ? timeSpan : TimeSpan.Zero));
 		return true;
 	}
 
-	public static bool HaveTimeLimitItemInBag(out string _1)
+	public static bool HaveTimeLimitItemInBag(out string p1)
 	{
-		_1 = string.Empty;
-		DateTime _2 = DateTime.MaxValue;
-		int num = 0;
+		p1 = string.Empty;
+		DateTime p2 = DateTime.MaxValue;
+		int p3 = 0;
 		foreach (KeyValuePair<int, ConfigDataItemTimeLimitInfo> item in ConfigDataLoader.Instance.GetAllConfigDataItemTimeLimitInfo())
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.Key);
-			if (configDataItemInfo != null && GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType) > 0 && item.Value.OvertimeDateTime < _2)
+			if (configDataItemInfo != null && GameStaticVar.gamePlayer._0024Sud(configDataItemInfo.ID, configDataItemInfo.ItemType) > 0 && item.Value.OvertimeDateTime < p2)
 			{
-				num = item.Key;
-				_2 = item.Value.OvertimeDateTime;
+				p3 = item.Key;
+				p2 = item.Value.OvertimeDateTime;
 			}
 		}
-		return IsTimeLimitItem(num, out _2, out _1);
+		return IsTimeLimitItem(p3, out p2, out p1);
 	}
 }

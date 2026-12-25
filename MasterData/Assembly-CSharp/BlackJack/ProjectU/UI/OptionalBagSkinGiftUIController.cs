@@ -18,10 +18,10 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 {
 	public class ComparerTreasureId : IComparer<int>
 	{
-		public int Compare(int _1, int _1)
+		public int Compare(int p1, int p2)
 		{
-			ConfigDataOptionalSkinTreasuresTag configDataOptionalSkinTreasuresTag = ConfigDataLoader.Instance.GetConfigDataOptionalSkinTreasuresTag(_1);
-			ConfigDataOptionalSkinTreasuresTag configDataOptionalSkinTreasuresTag2 = ConfigDataLoader.Instance.GetConfigDataOptionalSkinTreasuresTag(_1);
+			ConfigDataOptionalSkinTreasuresTag configDataOptionalSkinTreasuresTag = ConfigDataLoader.Instance.GetConfigDataOptionalSkinTreasuresTag(p1);
+			ConfigDataOptionalSkinTreasuresTag configDataOptionalSkinTreasuresTag2 = ConfigDataLoader.Instance.GetConfigDataOptionalSkinTreasuresTag(p2);
 			int num = configDataOptionalSkinTreasuresTag.SortId - configDataOptionalSkinTreasuresTag2.SortId;
 			if (num != 0)
 			{
@@ -40,9 +40,9 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 			return configDataOptionalSkinTreasuresTag.ID - configDataOptionalSkinTreasuresTag2.ID;
 		}
 
-		private bool IsSkinCoupon(int _1)
+		private bool IsSkinCoupon(int p1)
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 			if (configDataItemInfo != null)
 			{
 				return configDataItemInfo.ItemType == ItemType.ItemType_Currency;
@@ -114,9 +114,9 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 	[AutoBind("./Detail/SelectGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_selectGroup;
 
-	private int TotalSelectedCount => m_selectSkinMap.Values.SelectMany((HashSet<int> result) => result).Count();
+	private int TotalSelectedCount => m_selectSkinMap.Values.SelectMany((HashSet<int> p1) => p1).Count();
 
-	private SkinItemTagUIController SelectTagCtrl => m_tagCtrlPool.GetList().FirstOrDefault((SkinItemTagUIController skinItemTagUIController) => skinItemTagUIController.IsSelect);
+	private SkinItemTagUIController SelectTagCtrl => m_tagCtrlPool.GetList().FirstOrDefault((SkinItemTagUIController p1) => p1.IsSelect);
 
 	private GameObjectPool<CharacterSkinItemUIController> SkinItemCtrlPool
 	{
@@ -150,46 +150,46 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_tagCtrlPool.Setup(m_tagItemProto, m_tagItemRoot);
-		m_tagItemProto.SetActiveSafely(_1: false);
+		m_tagItemProto.SetActiveSafely(p2: false);
 		m_closeBtn.AddClickListener(OnCloseBtnClick);
 		m_bgBtn.AddClickListener(OnCloseBtnClick);
 		m_confirmBtn.AddClickListener(OnConfirmBtnClick);
 	}
 
-	public void ShowUI(BagItem _1, bool _1, bool _1)
+	public void ShowUI(BagItem p1, bool p2, bool p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("treasureBoxBagItem == null:");
 			return;
 		}
-		m_treasureBoxItemInfo = ConfigDataLoader.Instance.GetConfigDataTreasureBoxItemInfo(_1.m_itemId);
+		m_treasureBoxItemInfo = ConfigDataLoader.Instance.GetConfigDataTreasureBoxItemInfo(p1.m_itemId);
 		if (m_treasureBoxItemInfo == null)
 		{
-			Debug.LogError("treasureBoxItemCfg == null:" + _1.m_itemId);
+			Debug.LogError("treasureBoxItemCfg == null:" + p1.m_itemId);
 			return;
 		}
-		m_readOnlyMode = _1;
-		if (_1)
+		m_readOnlyMode = p2;
+		if (p2)
 		{
 			m_selectSkinMap.Clear();
 		}
 		m_selectCountTip.SetTextSafely(string.Format(StringTableId.StringTableId_SkinGiftTip1.GetString(), m_treasureBoxItemInfo.SelectCount));
-		bool flag = _1 || (m_treasureBoxBagItem != null && _1.m_itemId != m_treasureBoxBagItem.m_itemId);
+		bool flag = p3 || (m_treasureBoxBagItem != null && p1.m_itemId != m_treasureBoxBagItem.m_itemId);
 		if (flag)
 		{
 			m_selectSkinMap.Clear();
 			m_skinTagScrollPosMap.Clear();
 			m_tagCtrlPool.GetList().ForEach((SkinItemTagUIController skinItemTagUIController2) =>
 			{
-				skinItemTagUIController2.UpdateSelectState(_1: false);
+				skinItemTagUIController2.UpdateSelectState(p1: false);
 			});
 		}
-		m_treasureBoxBagItem = _1;
+		m_treasureBoxBagItem = p1;
 		m_skinId2ItemId.Clear();
 		m_skinTagMap.Clear();
 		List<string> list = new List<string>();
-		int[] optionalSkinTreasureTags = ((ClientConfigDataLoader)ConfigDataLoader.Instance).GetOptionalSkinTreasureTags(_1.m_itemId);
+		int[] optionalSkinTreasureTags = ((ClientConfigDataLoader)ConfigDataLoader.Instance).GetOptionalSkinTreasureTags(p1.m_itemId);
 		if (optionalSkinTreasureTags != null && optionalSkinTreasureTags.Length != 0)
 		{
 			foreach (int item in optionalSkinTreasureTags.OrderBy((int result) => result, new ComparerTreasureId()))
@@ -225,7 +225,7 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 		}
 		else
 		{
-			Debug.LogError("optionalTagCfgIds == null || optionalTagCfgIds.Length == 0:" + _1.m_itemId);
+			Debug.LogError("optionalTagCfgIds == null || optionalTagCfgIds.Length == 0:" + p1.m_itemId);
 		}
 		string text = ((SelectTagCtrl != null) ? SelectTagCtrl.TagName : list.get_Item(0));
 		m_tagCtrlPool.Deactive();
@@ -238,17 +238,17 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 		}
 		RectTransform component = m_tagItemRoot.GetComponent<RectTransform>();
 		component.anchoredPosition = (flag ? new Vector2(0f, component.anchoredPosition.y) : component.anchoredPosition);
-		m_resetPos |= _1;
+		m_resetPos |= p3;
 		m_skinTagScrollPosMap.TryGetValue(text, out var value2);
 		UpdateSkinItems(text, value2, m_resetPos);
 		UpdateSelectCountText();
 		m_resetPos = false;
 		m_mainState.SetToUIStateExtra("Show");
-		m_confirmBtn.SetActiveSafely(!_1);
-		m_selectGroup.SetActiveSafely(!_1);
+		m_confirmBtn.SetActiveSafely(!p2);
+		m_selectGroup.SetActiveSafely(!p2);
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
 		m_selectSkinMap.Clear();
 		m_skinTagScrollPosMap.Clear();
@@ -256,19 +256,19 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 		m_skinTagMap.Clear();
 		m_tagCtrlPool.GetList().ForEach((SkinItemTagUIController skinItemTagUIController) =>
 		{
-			skinItemTagUIController.UpdateSelectState(_1: false);
+			skinItemTagUIController.UpdateSelectState(p1: false);
 		});
 		m_resetPos = true;
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void OnTagToggleSwitch(string _1)
+	private void OnTagToggleSwitch(string p1)
 	{
 		if (!m_skinTagScrollPosMap.TryGetValue(SelectTagCtrl.TagName, out var value))
 		{
@@ -282,25 +282,25 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 		{
 			if (item.isActiveAndEnabled)
 			{
-				if (item.TagName == _1)
+				if (item.TagName == p1)
 				{
-					item.UpdateSelectState(_1: true);
+					item.UpdateSelectState(p1: true);
 				}
 				else
 				{
-					item.UpdateSelectState(_1: false);
+					item.UpdateSelectState(p1: false);
 				}
 			}
 		}
-		m_skinTagScrollPosMap.TryGetValue(_1, out value);
-		UpdateSkinItems(_1, value);
+		m_skinTagScrollPosMap.TryGetValue(p1, out value);
+		UpdateSkinItems(p1, value);
 	}
 
-	private void UpdateSkinItems(string _1, UTuple<int, Vector2> _1, bool _1 = false)
+	private void UpdateSkinItems(string p1, UTuple<int, Vector2> p2, bool p3 = false)
 	{
-		if (!m_skinTagMap.TryGetValue(_1, out var value))
+		if (!m_skinTagMap.TryGetValue(p1, out var value))
 		{
-			Debug.LogError("m_skinTagMap not contain " + _1);
+			Debug.LogError("m_skinTagMap not contain " + p1);
 			return;
 		}
 		m_selectSkinMap.TryGetValue(SelectTagCtrl.TagName, out var value2);
@@ -320,22 +320,22 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 			{
 				continue;
 			}
-			bool _2;
+			bool p4;
 			if (configDataItemInfo.ItemType == ItemType.ItemType_Currency)
 			{
-				BagSkinGiftMoneyItemUIController bagSkinGiftMoneyItemUIController = MoneyItemCtrlPool.Allocate(out _2, m_skinItemsRoot.gameObject);
-				if (_2)
+				BagSkinGiftMoneyItemUIController bagSkinGiftMoneyItemUIController = MoneyItemCtrlPool.Allocate(out p4, m_skinItemsRoot.gameObject);
+				if (p4)
 				{
 					bagSkinGiftMoneyItemUIController.EventOnItemClick += OnMoneyItemCtrlOnEventOnItemClick;
 					bagSkinGiftMoneyItemUIController.EventOnWatchClick += OnWatchSkillEffectItem;
 				}
-				BagItem bagItem = new BagItem
+				BagItem p5 = new BagItem
 				{
 					m_type = itemInfo.ItemType,
 					m_itemId = itemInfo.ItemId,
 					m_count = itemInfo.Count
 				};
-				bagSkinGiftMoneyItemUIController.ShowView(bagItem);
+				bagSkinGiftMoneyItemUIController.ShowView(p5);
 				bagSkinGiftMoneyItemUIController.SetSelect(flag);
 			}
 			else
@@ -349,21 +349,21 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 					ConfigDataCharacterSkinInfo configDataCharacterSkinInfo = ConfigDataLoader.Instance.GetConfigDataCharacterSkinInfo(configDataItemInfo.FunParams.get_Item(0));
 					if (configDataCharacterSkinInfo != null)
 					{
-						CharacterSkinItemUIController characterSkinItemUIController = SkinItemCtrlPool.Allocate(out _2, m_skinItemsRoot.gameObject);
-						if (_2)
+						CharacterSkinItemUIController characterSkinItemUIController = SkinItemCtrlPool.Allocate(out p4, m_skinItemsRoot.gameObject);
+						if (p4)
 						{
 							characterSkinItemUIController.EventOnItemClick += OnSelectSkinItem;
 							characterSkinItemUIController.EventOnWatchClick += OnPreviewSkinItem;
 						}
 						bool flag2 = false;
-						bool flag3 = false;
-						IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(configDataCharacterSkinInfo.OwnCharShowInfo.OwnerCharId);
-						flag2 = GameStaticVar.gamePlayer._0024CMD(configDataCharacterSkinInfo.ID);
+						bool p6 = false;
+						IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(configDataCharacterSkinInfo.OwnCharShowInfo.OwnerCharId);
+						flag2 = GameStaticVar.gamePlayer._0024END(configDataCharacterSkinInfo.ID);
 						if (staticActor != null)
 						{
-							flag3 = staticActor._0024NIC() == configDataCharacterSkinInfo.ID;
+							p6 = staticActor._0024JJC() == configDataCharacterSkinInfo.ID;
 						}
-						characterSkinItemUIController.ShowGiftItem(configDataCharacterSkinInfo, flag2, flag3);
+						characterSkinItemUIController.ShowGiftItem(configDataCharacterSkinInfo, flag2, p6);
 						characterSkinItemUIController.SetSelect2(flag);
 					}
 				}
@@ -379,30 +379,30 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 						Debug.LogError("GetConfigDataCharacterSkillEffectInfo failed for FunParams:" + configDataItemInfo.FunParams.get_Item(0) + " itemId:" + itemId);
 						continue;
 					}
-					BagSkinGiftMoneyItemUIController bagSkinGiftMoneyItemUIController2 = MoneyItemCtrlPool.Allocate(out _2, m_skinItemsRoot.gameObject);
-					if (_2)
+					BagSkinGiftMoneyItemUIController bagSkinGiftMoneyItemUIController2 = MoneyItemCtrlPool.Allocate(out p4, m_skinItemsRoot.gameObject);
+					if (p4)
 					{
 						bagSkinGiftMoneyItemUIController2.EventOnItemClick += OnMoneyItemCtrlOnEventOnItemClick;
 						bagSkinGiftMoneyItemUIController2.EventOnWatchClick += OnWatchSkillEffectItem;
 					}
-					BagItem bagItem2 = new BagItem
+					BagItem p7 = new BagItem
 					{
 						m_type = itemInfo.ItemType,
 						m_itemId = itemInfo.ItemId,
 						m_count = itemInfo.Count
 					};
-					bagSkinGiftMoneyItemUIController2.ShowSkillEffectView(bagItem2, configDataCharacterSkillEffectInfo);
+					bagSkinGiftMoneyItemUIController2.ShowSkillEffectView(p7, configDataCharacterSkillEffectInfo);
 					bagSkinGiftMoneyItemUIController2.SetSelect(flag);
 				}
 			}
 		}
 		LayoutRebuilder.ForceRebuildLayoutImmediate(m_skinItemsRoot);
-		m_skinItemsRoot.anchoredPosition = ((!_1 && _1 != null) ? _1.Item2 : new Vector2(0f, m_skinItemsRoot.anchoredPosition.y));
+		m_skinItemsRoot.anchoredPosition = ((!p3 && p2 != null) ? p2.Item2 : new Vector2(0f, m_skinItemsRoot.anchoredPosition.y));
 	}
 
 	private void UpdateSelectCountText()
 	{
-		int num = m_skinTagMap.Values.SelectMany((List<int> result) => result).Count();
+		int num = m_skinTagMap.Values.SelectMany((List<int> p1) => p1).Count();
 		m_selectCountText.SetTextSafely($"{TotalSelectedCount}/{num}");
 		bool flag = TotalSelectedCount == m_treasureBoxItemInfo.SelectCount;
 		m_confirmBtn.interactable = flag;
@@ -417,7 +417,7 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 		}
 	}
 
-	private void OnMoneyItemCtrlOnEventOnItemClick(BagSkinGiftMoneyItemUIController _1)
+	private void OnMoneyItemCtrlOnEventOnItemClick(BagSkinGiftMoneyItemUIController p1)
 	{
 		if (!m_readOnlyMode && m_treasureBoxItemInfo != null)
 		{
@@ -425,15 +425,15 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 			{
 				m_selectSkinMap.Add(SelectTagCtrl.TagName, new HashSet<int>());
 			}
-			if (_1.IsSelect)
+			if (p1.IsSelect)
 			{
-				_1.SetSelect(_1: false);
-				m_selectSkinMap.get_Item(SelectTagCtrl.TagName).Remove(_1.m_bagItem.m_itemId);
+				p1.SetSelect(p1: false);
+				m_selectSkinMap.get_Item(SelectTagCtrl.TagName).Remove(p1.m_bagItem.m_itemId);
 			}
 			else if (TotalSelectedCount < m_treasureBoxItemInfo.SelectCount)
 			{
-				m_selectSkinMap.get_Item(SelectTagCtrl.TagName).Add(_1.m_bagItem.m_itemId);
-				_1.SetSelect(_1: true);
+				m_selectSkinMap.get_Item(SelectTagCtrl.TagName).Add(p1.m_bagItem.m_itemId);
+				p1.SetSelect(p1: true);
 			}
 			if (SelectTagCtrl != null)
 			{
@@ -443,9 +443,9 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 		}
 	}
 
-	private void OnSelectSkinItem(CharacterSkinItemUIController _1)
+	private void OnSelectSkinItem(CharacterSkinItemUIController p1)
 	{
-		if (_1.IsGet || m_readOnlyMode || m_treasureBoxItemInfo == null)
+		if (p1.IsGet || m_readOnlyMode || m_treasureBoxItemInfo == null)
 		{
 			return;
 		}
@@ -453,21 +453,21 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 		{
 			m_selectSkinMap.Add(SelectTagCtrl.TagName, new HashSet<int>());
 		}
-		int num = (m_skinId2ItemId.ContainsKey(_1.SkinConf.ID) ? m_skinId2ItemId.get_Item(_1.SkinConf.ID) : 0);
+		int num = (m_skinId2ItemId.ContainsKey(p1.SkinConf.ID) ? m_skinId2ItemId.get_Item(p1.SkinConf.ID) : 0);
 		if (num == 0)
 		{
-			Debug.LogError("itemId == 0 for skinId:" + _1.SkinConf.ID);
+			Debug.LogError("itemId == 0 for skinId:" + p1.SkinConf.ID);
 			return;
 		}
-		if (_1.IsSelect)
+		if (p1.IsSelect)
 		{
-			_1.SetSelect2(_1: false);
+			p1.SetSelect2(p1: false);
 			m_selectSkinMap.get_Item(SelectTagCtrl.TagName).Remove(num);
 		}
 		else if (TotalSelectedCount < m_treasureBoxItemInfo.SelectCount)
 		{
 			m_selectSkinMap.get_Item(SelectTagCtrl.TagName).Add(num);
-			_1.SetSelect2(_1: true);
+			p1.SetSelect2(p1: true);
 		}
 		if (SelectTagCtrl != null)
 		{
@@ -476,7 +476,7 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 		UpdateSelectCountText();
 	}
 
-	private void OnPreviewSkinItem(CharacterSkinItemUIController _1)
+	private void OnPreviewSkinItem(CharacterSkinItemUIController p1)
 	{
 		if (!m_skinTagScrollPosMap.TryGetValue(SelectTagCtrl.TagName, out var _))
 		{
@@ -488,11 +488,11 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 		}
 		if (ActionOnPreView != null)
 		{
-			ActionOnPreView(_1.SkinConf);
+			ActionOnPreView(p1.SkinConf);
 		}
 	}
 
-	private void OnWatchSkillEffectItem(BagSkinGiftMoneyItemUIController _1)
+	private void OnWatchSkillEffectItem(BagSkinGiftMoneyItemUIController p1)
 	{
 		if (!m_skinTagScrollPosMap.TryGetValue(SelectTagCtrl.TagName, out var _))
 		{
@@ -504,7 +504,7 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 		}
 		if (ActionOnPreViewSkillEffect != null)
 		{
-			ActionOnPreViewSkillEffect(_1.SkillEffectConf);
+			ActionOnPreViewSkillEffect(p1.SkillEffectConf);
 		}
 	}
 
@@ -515,10 +515,10 @@ public class OptionalBagSkinGiftUIController : UIControllerBase
 			return;
 		}
 		List<int> idxList = new List<int>();
-		List<int> list = m_selectSkinMap.Values.SelectMany((HashSet<int> result) => result).ToList();
+		List<int> list = m_selectSkinMap.Values.SelectMany((HashSet<int> p1) => p1).ToList();
 		foreach (int itemId in list)
 		{
-			int item = m_treasureBoxItemInfo.Items.FindIndex((ItemInfo itemInfo) => itemInfo.ItemId == itemId);
+			int item = m_treasureBoxItemInfo.Items.FindIndex((ItemInfo p1) => p1.ItemId == itemId);
 			idxList.Add(item);
 		}
 		StringBuilder stringBuilder = new StringBuilder();

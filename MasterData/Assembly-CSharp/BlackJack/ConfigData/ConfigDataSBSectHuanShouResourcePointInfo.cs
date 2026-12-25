@@ -143,25 +143,25 @@ public sealed class ConfigDataSBSectHuanShouResourcePointInfo : IMessage<ConfigD
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
-	public static List<ConfigDataSBSectHuanShouResourcePointInfo> GetSeasonAllHuanShouResourcePoint(int _1)
+	public static List<ConfigDataSBSectHuanShouResourcePointInfo> GetSeasonAllHuanShouResourcePoint(int p1)
 	{
 		if (!AllHasInit)
 		{
 			ConfigDataLoader.Instance.GetAllConfigDataSBSectHuanShouResourcePointInfo();
 		}
-		if (s_SeasonHuanShouResourcePointList.ContainsKey(_1))
+		if (s_SeasonHuanShouResourcePointList.ContainsKey(p1))
 		{
-			return s_SeasonHuanShouResourcePointList.get_Item(_1);
+			return s_SeasonHuanShouResourcePointList.get_Item(p1);
 		}
 		return null;
 	}
 
-	public ConfigDataSBSectHuanShouResourcePointRewardInfo GetRewardInfoBySectLevel(int _1)
+	public ConfigDataSBSectHuanShouResourcePointRewardInfo GetRewardInfoBySectLevel(int p1)
 	{
 		ConfigDataSBSectHuanShouResourcePointRewardInfo result = null;
-		for (int i = 0; i < m_rewardInfoList.Count && _1 >= m_rewardInfoList.get_Item(i).SectLevel; i++)
+		for (int i = 0; i < m_rewardInfoList.Count && p1 >= m_rewardInfoList.get_Item(i).SectLevel; i++)
 		{
 			result = m_rewardInfoList.get_Item(i);
 		}
@@ -174,17 +174,17 @@ public sealed class ConfigDataSBSectHuanShouResourcePointInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSBSectHuanShouResourcePointInfo(ConfigDataSBSectHuanShouResourcePointInfo _1)
+	public ConfigDataSBSectHuanShouResourcePointInfo(ConfigDataSBSectHuanShouResourcePointInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SeasonId_ = _1.SeasonId_;
-		Image_ = _1.Image_;
-		RewardInfoList_ = _1.RewardInfoList_.Clone();
-		MaxStoreAmount_ = _1.MaxStoreAmount_;
-		UnlockSectLevel_ = _1.UnlockSectLevel_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SeasonId_ = p1.SeasonId_;
+		Image_ = p1.Image_;
+		RewardInfoList_ = p1.RewardInfoList_.Clone();
+		MaxStoreAmount_ = p1.MaxStoreAmount_;
+		UnlockSectLevel_ = p1.UnlockSectLevel_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -194,51 +194,51 @@ public sealed class ConfigDataSBSectHuanShouResourcePointInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSBSectHuanShouResourcePointInfo);
+		return Equals(p1 as ConfigDataSBSectHuanShouResourcePointInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSBSectHuanShouResourcePointInfo _1)
+	public bool Equals(ConfigDataSBSectHuanShouResourcePointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		if (Image != _1.Image)
+		if (Image != p1.Image)
 		{
 			return false;
 		}
-		if (!RewardInfoList_.Equals(_1.RewardInfoList_))
+		if (!RewardInfoList_.Equals(p1.RewardInfoList_))
 		{
 			return false;
 		}
-		if (MaxStoreAmount != _1.MaxStoreAmount)
+		if (MaxStoreAmount != p1.MaxStoreAmount)
 		{
 			return false;
 		}
-		if (UnlockSectLevel != _1.UnlockSectLevel)
+		if (UnlockSectLevel != p1.UnlockSectLevel)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -284,42 +284,42 @@ public sealed class ConfigDataSBSectHuanShouResourcePointInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SeasonId);
 		}
 		if (Image.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Image);
+			p1.WriteRawTag(34);
+			p1.WriteString(Image);
 		}
-		RewardInfoList_.WriteTo(_1, _repeated_RewardInfoList_codec);
+		RewardInfoList_.WriteTo(p1, _repeated_RewardInfoList_codec);
 		if (MaxStoreAmount != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MaxStoreAmount);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MaxStoreAmount);
 		}
 		if (UnlockSectLevel != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(UnlockSectLevel);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(UnlockSectLevel);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -360,28 +360,28 @@ public sealed class ConfigDataSBSectHuanShouResourcePointInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSBSectHuanShouResourcePointInfo _1)
+	public void MergeFrom(ConfigDataSBSectHuanShouResourcePointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SeasonId != 0)
+		if (p1.SeasonId != 0)
 		{
-			SeasonId = _1.SeasonId;
+			SeasonId = p1.SeasonId;
 		}
-		if (_1.Image.Length != 0)
+		if (p1.Image.Length != 0)
 		{
-			Image = _1.Image;
+			Image = p1.Image;
 		}
 		if (RewardInfoList_ == CommonFields.DefaultInts)
 		{
 			RewardInfoList_ = CommonFields.TempInts;
-			RewardInfoList_.Add(_1.RewardInfoList_);
+			RewardInfoList_.Add(p1.RewardInfoList_);
 			if (RewardInfoList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -393,49 +393,49 @@ public sealed class ConfigDataSBSectHuanShouResourcePointInfo : IMessage<ConfigD
 		}
 		else
 		{
-			RewardInfoList_.Add(_1.RewardInfoList_);
+			RewardInfoList_.Add(p1.RewardInfoList_);
 		}
-		if (_1.MaxStoreAmount != 0)
+		if (p1.MaxStoreAmount != 0)
 		{
-			MaxStoreAmount = _1.MaxStoreAmount;
+			MaxStoreAmount = p1.MaxStoreAmount;
 		}
-		if (_1.UnlockSectLevel != 0)
+		if (p1.UnlockSectLevel != 0)
 		{
-			UnlockSectLevel = _1.UnlockSectLevel;
+			UnlockSectLevel = p1.UnlockSectLevel;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			case 34u:
-				Image = string.Intern(_1.ReadString());
+				Image = string.Intern(p1.ReadString());
 				break;
 			case 40u:
 			case 42u:
 				if (RewardInfoList_ == CommonFields.DefaultInts)
 				{
 					RewardInfoList_ = CommonFields.TempInts;
-					RewardInfoList_.AddEntriesFrom(_1, _repeated_RewardInfoList_codec);
+					RewardInfoList_.AddEntriesFrom(p1, _repeated_RewardInfoList_codec);
 					if (RewardInfoList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -447,17 +447,17 @@ public sealed class ConfigDataSBSectHuanShouResourcePointInfo : IMessage<ConfigD
 				}
 				else
 				{
-					RewardInfoList_.AddEntriesFrom(_1, _repeated_RewardInfoList_codec);
+					RewardInfoList_.AddEntriesFrom(p1, _repeated_RewardInfoList_codec);
 				}
 				break;
 			case 48u:
-				MaxStoreAmount = _1.ReadInt32();
+				MaxStoreAmount = p1.ReadInt32();
 				break;
 			case 56u:
-				UnlockSectLevel = _1.ReadInt32();
+				UnlockSectLevel = p1.ReadInt32();
 				break;
 			case 66u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -4,8 +4,8 @@ public class CharFastUpgradeWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 {
 	public override int TargetLevel => Owner.TargetLevelConf.WeaponLevel;
 
-	public CharFastUpgradeWeaponUnitInfo(CharacterFastUpgradeInfo _1)
-		: base(_1)
+	public CharFastUpgradeWeaponUnitInfo(CharacterFastUpgradeInfo p1)
+		: base(p1)
 	{
 	}
 }

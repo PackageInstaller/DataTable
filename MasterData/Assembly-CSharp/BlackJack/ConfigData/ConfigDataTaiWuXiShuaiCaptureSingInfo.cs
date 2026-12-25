@@ -231,22 +231,22 @@ public sealed class ConfigDataTaiWuXiShuaiCaptureSingInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTaiWuXiShuaiCaptureSingInfo(ConfigDataTaiWuXiShuaiCaptureSingInfo _1)
+	public ConfigDataTaiWuXiShuaiCaptureSingInfo(ConfigDataTaiWuXiShuaiCaptureSingInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EarlySingerMin_ = _1.EarlySingerMin_;
-		EarlySingerMax_ = _1.EarlySingerMax_;
-		EarlyStartTimeMaxMs_ = _1.EarlyStartTimeMaxMs_;
-		LateStartTimeMinMs_ = _1.LateStartTimeMinMs_;
-		LateStartTimeMaxMs_ = _1.LateStartTimeMaxMs_;
-		SilentCountMin_ = _1.SilentCountMin_;
-		SilentCountMax_ = _1.SilentCountMax_;
-		SegmentCountMin_ = _1.SegmentCountMin_;
-		SegmentCountMax_ = _1.SegmentCountMax_;
-		ForceLoudProgress_ = _1.ForceLoudProgress_;
-		LoudLevel_ = _1.LoudLevel_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EarlySingerMin_ = p1.EarlySingerMin_;
+		EarlySingerMax_ = p1.EarlySingerMax_;
+		EarlyStartTimeMaxMs_ = p1.EarlyStartTimeMaxMs_;
+		LateStartTimeMinMs_ = p1.LateStartTimeMinMs_;
+		LateStartTimeMaxMs_ = p1.LateStartTimeMaxMs_;
+		SilentCountMin_ = p1.SilentCountMin_;
+		SilentCountMax_ = p1.SilentCountMax_;
+		SegmentCountMin_ = p1.SegmentCountMin_;
+		SegmentCountMax_ = p1.SegmentCountMax_;
+		ForceLoudProgress_ = p1.ForceLoudProgress_;
+		LoudLevel_ = p1.LoudLevel_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -256,71 +256,71 @@ public sealed class ConfigDataTaiWuXiShuaiCaptureSingInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTaiWuXiShuaiCaptureSingInfo);
+		return Equals(p1 as ConfigDataTaiWuXiShuaiCaptureSingInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTaiWuXiShuaiCaptureSingInfo _1)
+	public bool Equals(ConfigDataTaiWuXiShuaiCaptureSingInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (EarlySingerMin != _1.EarlySingerMin)
+		if (EarlySingerMin != p1.EarlySingerMin)
 		{
 			return false;
 		}
-		if (EarlySingerMax != _1.EarlySingerMax)
+		if (EarlySingerMax != p1.EarlySingerMax)
 		{
 			return false;
 		}
-		if (EarlyStartTimeMaxMs != _1.EarlyStartTimeMaxMs)
+		if (EarlyStartTimeMaxMs != p1.EarlyStartTimeMaxMs)
 		{
 			return false;
 		}
-		if (LateStartTimeMinMs != _1.LateStartTimeMinMs)
+		if (LateStartTimeMinMs != p1.LateStartTimeMinMs)
 		{
 			return false;
 		}
-		if (LateStartTimeMaxMs != _1.LateStartTimeMaxMs)
+		if (LateStartTimeMaxMs != p1.LateStartTimeMaxMs)
 		{
 			return false;
 		}
-		if (SilentCountMin != _1.SilentCountMin)
+		if (SilentCountMin != p1.SilentCountMin)
 		{
 			return false;
 		}
-		if (SilentCountMax != _1.SilentCountMax)
+		if (SilentCountMax != p1.SilentCountMax)
 		{
 			return false;
 		}
-		if (SegmentCountMin != _1.SegmentCountMin)
+		if (SegmentCountMin != p1.SegmentCountMin)
 		{
 			return false;
 		}
-		if (SegmentCountMax != _1.SegmentCountMax)
+		if (SegmentCountMax != p1.SegmentCountMax)
 		{
 			return false;
 		}
-		if (ForceLoudProgress != _1.ForceLoudProgress)
+		if (ForceLoudProgress != p1.ForceLoudProgress)
 		{
 			return false;
 		}
-		if (LoudLevel != _1.LoudLevel)
+		if (LoudLevel != p1.LoudLevel)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -389,71 +389,71 @@ public sealed class ConfigDataTaiWuXiShuaiCaptureSingInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (EarlySingerMin != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EarlySingerMin);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EarlySingerMin);
 		}
 		if (EarlySingerMax != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(EarlySingerMax);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(EarlySingerMax);
 		}
 		if (EarlyStartTimeMaxMs != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(EarlyStartTimeMaxMs);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(EarlyStartTimeMaxMs);
 		}
 		if (LateStartTimeMinMs != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(LateStartTimeMinMs);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(LateStartTimeMinMs);
 		}
 		if (LateStartTimeMaxMs != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(LateStartTimeMaxMs);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(LateStartTimeMaxMs);
 		}
 		if (SilentCountMin != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SilentCountMin);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SilentCountMin);
 		}
 		if (SilentCountMax != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SilentCountMax);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SilentCountMax);
 		}
 		if (SegmentCountMin != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(SegmentCountMin);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(SegmentCountMin);
 		}
 		if (SegmentCountMax != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(SegmentCountMax);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(SegmentCountMax);
 		}
 		if (ForceLoudProgress != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(ForceLoudProgress);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(ForceLoudProgress);
 		}
 		if (LoudLevel != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(LoudLevel);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(LoudLevel);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -517,108 +517,108 @@ public sealed class ConfigDataTaiWuXiShuaiCaptureSingInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTaiWuXiShuaiCaptureSingInfo _1)
+	public void MergeFrom(ConfigDataTaiWuXiShuaiCaptureSingInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.EarlySingerMin != 0)
+			if (p1.EarlySingerMin != 0)
 			{
-				EarlySingerMin = _1.EarlySingerMin;
+				EarlySingerMin = p1.EarlySingerMin;
 			}
-			if (_1.EarlySingerMax != 0)
+			if (p1.EarlySingerMax != 0)
 			{
-				EarlySingerMax = _1.EarlySingerMax;
+				EarlySingerMax = p1.EarlySingerMax;
 			}
-			if (_1.EarlyStartTimeMaxMs != 0)
+			if (p1.EarlyStartTimeMaxMs != 0)
 			{
-				EarlyStartTimeMaxMs = _1.EarlyStartTimeMaxMs;
+				EarlyStartTimeMaxMs = p1.EarlyStartTimeMaxMs;
 			}
-			if (_1.LateStartTimeMinMs != 0)
+			if (p1.LateStartTimeMinMs != 0)
 			{
-				LateStartTimeMinMs = _1.LateStartTimeMinMs;
+				LateStartTimeMinMs = p1.LateStartTimeMinMs;
 			}
-			if (_1.LateStartTimeMaxMs != 0)
+			if (p1.LateStartTimeMaxMs != 0)
 			{
-				LateStartTimeMaxMs = _1.LateStartTimeMaxMs;
+				LateStartTimeMaxMs = p1.LateStartTimeMaxMs;
 			}
-			if (_1.SilentCountMin != 0)
+			if (p1.SilentCountMin != 0)
 			{
-				SilentCountMin = _1.SilentCountMin;
+				SilentCountMin = p1.SilentCountMin;
 			}
-			if (_1.SilentCountMax != 0)
+			if (p1.SilentCountMax != 0)
 			{
-				SilentCountMax = _1.SilentCountMax;
+				SilentCountMax = p1.SilentCountMax;
 			}
-			if (_1.SegmentCountMin != 0)
+			if (p1.SegmentCountMin != 0)
 			{
-				SegmentCountMin = _1.SegmentCountMin;
+				SegmentCountMin = p1.SegmentCountMin;
 			}
-			if (_1.SegmentCountMax != 0)
+			if (p1.SegmentCountMax != 0)
 			{
-				SegmentCountMax = _1.SegmentCountMax;
+				SegmentCountMax = p1.SegmentCountMax;
 			}
-			if (_1.ForceLoudProgress != 0)
+			if (p1.ForceLoudProgress != 0)
 			{
-				ForceLoudProgress = _1.ForceLoudProgress;
+				ForceLoudProgress = p1.ForceLoudProgress;
 			}
-			if (_1.LoudLevel != 0)
+			if (p1.LoudLevel != 0)
 			{
-				LoudLevel = _1.LoudLevel;
+				LoudLevel = p1.LoudLevel;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				EarlySingerMin = _1.ReadInt32();
+				EarlySingerMin = p1.ReadInt32();
 				break;
 			case 32u:
-				EarlySingerMax = _1.ReadInt32();
+				EarlySingerMax = p1.ReadInt32();
 				break;
 			case 40u:
-				EarlyStartTimeMaxMs = _1.ReadInt32();
+				EarlyStartTimeMaxMs = p1.ReadInt32();
 				break;
 			case 48u:
-				LateStartTimeMinMs = _1.ReadInt32();
+				LateStartTimeMinMs = p1.ReadInt32();
 				break;
 			case 56u:
-				LateStartTimeMaxMs = _1.ReadInt32();
+				LateStartTimeMaxMs = p1.ReadInt32();
 				break;
 			case 64u:
-				SilentCountMin = _1.ReadInt32();
+				SilentCountMin = p1.ReadInt32();
 				break;
 			case 72u:
-				SilentCountMax = _1.ReadInt32();
+				SilentCountMax = p1.ReadInt32();
 				break;
 			case 80u:
-				SegmentCountMin = _1.ReadInt32();
+				SegmentCountMin = p1.ReadInt32();
 				break;
 			case 88u:
-				SegmentCountMax = _1.ReadInt32();
+				SegmentCountMax = p1.ReadInt32();
 				break;
 			case 96u:
-				ForceLoudProgress = _1.ReadInt32();
+				ForceLoudProgress = p1.ReadInt32();
 				break;
 			case 104u:
-				LoudLevel = _1.ReadInt32();
+				LoudLevel = p1.ReadInt32();
 				break;
 			}
 		}

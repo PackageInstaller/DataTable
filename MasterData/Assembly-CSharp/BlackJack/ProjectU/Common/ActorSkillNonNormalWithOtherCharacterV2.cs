@@ -1,213 +1,112 @@
+using System;
 using System.Collections.Generic;
+using System.Linq;
 using BlackJack.ConfigData;
-using ProjectU.LogicBase.Utility;
 
 namespace BlackJack.ProjectU.Common;
 
-public class ActorSkillNonNormalWithOtherCharacterV2(ConfigDataSkillInfo _1, ISkillEnv _1) : ActorSkillNonNormalWithOtherCharacter(_1, _1)
+public class ActorSkillNonNormalWithOtherCharacterV2(ConfigDataSkillInfo p1, ISkillEnv p2) : ActorSkillNonNormalWithOtherCharacter(p1, p2)
 {
-	private Grid2D _0024xO = Grid2D.Null;
+	private Grid2D _0024Fp = Grid2D.Null;
 
-	private readonly Dictionary<BattleActorChar, Grid2D> _0024XO = new Dictionary<BattleActorChar, Grid2D>();
+	private readonly Dictionary<BattleActorChar, Grid2D> _0024gp = new Dictionary<BattleActorChar, Grid2D>();
 
-	protected override void _0024tSC()
+	private bool _0024a
 	{
-		base._0024tSC();
-		_0024xO = m_owner._0024lFC();
-		_0024XO.Clear();
-		foreach (BattleActorChar item in m_targetsPassiveMove)
+		get
 		{
-			_0024XO.set_Item(item, Grid2D._0024Efb(item._0024lFC(), _0024xO));
+			if (m_conf.PositiveMove == PositveMoveType.PositveMoveType_TeleportToFar)
+			{
+				return _0024uCA();
+			}
+			return false;
 		}
 	}
 
-	protected override void _0024dTC()
+	public override Dictionary<BattleActorChar, BattleGrid> _0024dUC(BattleGrid p1)
 	{
 		if (PreferMode != 0)
 		{
-			base._0024dTC();
+			return base._0024dUC(p1);
+		}
+		if (p1 == null || m_owner._0024iGC() || m_charOwner._0024kkC())
+		{
+			return new Dictionary<BattleActorChar, BattleGrid>();
+		}
+		BattleGrid battleGrid = _0024XFA(p1);
+		if (battleGrid == null)
+		{
+			return new Dictionary<BattleActorChar, BattleGrid>();
+		}
+		Grid2D grid2D = Grid2D._0024KFb(p1._0024DH(), m_owner._0024GGC());
+		grid2D = new Grid2D(Math.Sign(grid2D.X), Math.Sign(grid2D.Y));
+		List<BattleActorChar> list = (from battleActorChar in _0024agA(grid2D)
+			where battleActorChar != null && battleActorChar != m_owner && !battleActorChar._0024iGC() && !battleActorChar._0024kkC() && battleActorChar._0024oGC() != null
+			select battleActorChar).Distinct().ToList();
+		if (battleGrid == m_owner._0024oGC() && !_0024a)
+		{
+			return list.ToDictionary((BattleActorChar result) => result, (BattleActorChar battleActorChar) => battleActorChar._0024oGC());
+		}
+		Dictionary<BattleActorChar, Grid2D> p2 = list.ToDictionary((BattleActorChar result) => result, (BattleActorChar battleActorChar) => Grid2D._0024KFb(battleActorChar._0024GGC(), m_owner._0024GGC()));
+		return _0024njB(list, p2, m_owner._0024GGC(), p1, battleGrid);
+	}
+
+	protected override void _0024tTC()
+	{
+		base._0024tTC();
+		_0024Fp = m_owner._0024GGC();
+		_0024gp.Clear();
+		foreach (BattleActorChar item in m_targetsPassiveMove)
+		{
+			_0024gp.set_Item(item, Grid2D._0024KFb(item._0024GGC(), _0024Fp));
+		}
+	}
+
+	protected override void _0024DUC()
+	{
+		if (PreferMode != 0)
+		{
+			base._0024DUC();
 		}
 		else
 		{
-			if (Grid2D._0024bfb(m_owner._0024lFC(), _0024xO))
+			if (Grid2D._0024hFb(m_owner._0024GGC(), _0024Fp) && !_0024a)
 			{
 				return;
 			}
 			List<BattleActorChar> list = new List<BattleActorChar>();
 			foreach (BattleActorChar item in m_targetsPassiveMove)
 			{
-				if (item != m_owner && !item._0024MFC() && !item._0024ojC() && item._0024SFC() != null && _0024XO.ContainsKey(item) && !list.Contains(item))
+				if (item != m_owner && !item._0024iGC() && !item._0024kkC() && item._0024oGC() != null && _0024gp.ContainsKey(item) && !list.Contains(item))
 				{
 					list.Add(item);
 				}
 			}
-			Dictionary<BattleActorChar, BattleGrid> dictionary = _0024egA(list);
-			List<BattleActorChar> list2 = new List<BattleActorChar>();
-			foreach (BattleActorChar item2 in list)
-			{
-				if (dictionary.get_Item(item2) != item2._0024SFC())
-				{
-					list2.Add(item2);
-				}
-			}
-			IBattleActorEnv battleActorEnv = _0024rdA();
-			foreach (BattleActorChar item3 in list2)
-			{
-				m_owner._0024XZA(item3, dictionary.get_Item(item3)._0024DH(), _1: false, 0, 0, IsHideTarget);
-			}
-			foreach (BattleActorChar item4 in list2)
-			{
-				battleActorEnv._0024fed(item4, Grid2D.Null, null, false, true);
-				item4._0024kFC(Grid2D.Null);
-			}
-			foreach (BattleActorChar item5 in list2)
-			{
-				battleActorEnv._0024fed(item5, dictionary.get_Item(item5)._0024DH());
-				_0024IeA(item5);
-			}
-			foreach (BattleActorChar item6 in list2)
-			{
-				m_owner._0024IiC(item6);
-				m_owner._0024jiC(item6._0024AFC());
-			}
+			Dictionary<BattleActorChar, BattleGrid> p = _0024njB(list, _0024gp, _0024Fp, m_skillPipeSelectGrid);
+			ActorSkillHelper._0024MFA(this, list, p, IsHideTarget);
 		}
 	}
 
-	private Dictionary<BattleActorChar, BattleGrid> _0024egA(List<BattleActorChar> _1)
+	private Dictionary<BattleActorChar, BattleGrid> _0024njB(List<BattleActorChar> p1, IDictionary<BattleActorChar, Grid2D> p2, Grid2D p3, BattleGrid p4, BattleGrid p5 = null)
 	{
-		HashSet<BattleActorChar> hashSet = new HashSet<BattleActorChar>(_1);
-		Dictionary<BattleActorChar, BattleGrid> dictionary = new Dictionary<BattleActorChar, BattleGrid>();
-		HashSet<Grid2D> hashSet2 = new HashSet<Grid2D>();
-		bool flag;
-		do
+		Grid2D p6 = p5?._0024DH() ?? m_owner._0024GGC();
+		if (_0024a)
 		{
-			flag = false;
-			dictionary.Clear();
-			hashSet2.Clear();
-			foreach (BattleActorChar item in _1)
-			{
-				if (!hashSet.Contains(item))
-				{
-					dictionary.set_Item(item, item._0024SFC());
-					_0024oIA(item, item._0024lFC(), hashSet2);
-				}
-			}
-			foreach (BattleActorChar item2 in _1)
-			{
-				if (hashSet.Contains(item2))
-				{
-					Grid2D grid2D = Grid2D._0024efb(m_owner._0024lFC(), _0024XO.get_Item(item2));
-					BattleGrid battleGrid = _0024rdA()._0024tEd(grid2D);
-					if (_0024DIA(item2, battleGrid, hashSet, hashSet2))
-					{
-						dictionary.set_Item(item2, battleGrid);
-						_0024oIA(item2, battleGrid._0024DH(), hashSet2);
-					}
-				}
-			}
-			foreach (BattleActorChar item3 in _1)
-			{
-				if (!dictionary.ContainsKey(item3))
-				{
-					Grid2D grid2D2 = Grid2D._0024efb(m_owner._0024lFC(), _0024XO.get_Item(item3));
-					BattleGrid battleGrid2 = _0024dIA(item3, grid2D2, hashSet, hashSet2);
-					if (battleGrid2 == null)
-					{
-						hashSet.Remove(item3);
-						flag = true;
-						break;
-					}
-					dictionary.set_Item(item3, battleGrid2);
-					_0024oIA(item3, battleGrid2._0024DH(), hashSet2);
-				}
-			}
+			Grid2D grid2D = Grid2D._0024KFb(p4._0024DH(), p3);
+			p6 = Grid2D._0024kFb(p3, new Grid2D(Math.Sign(grid2D.X) * _0024mCA(), Math.Sign(grid2D.Y) * _0024mCA()));
 		}
-		while (flag);
-		return dictionary;
+		Dictionary<BattleActorChar, Grid2D> dictionary = new Dictionary<BattleActorChar, Grid2D>();
+		foreach (BattleActorChar item in p1)
+		{
+			dictionary.set_Item(item, Grid2D._0024kFb(p6, p2.get_Item(item)));
+		}
+		return ActorSkillHelper._0024KFA(_0024wdA(), p1, dictionary, m_charOwner, p5);
 	}
 
-	private BattleGrid _0024dIA(BattleActorChar _1, Grid2D _1, HashSet<BattleActorChar> _1, HashSet<Grid2D> _1)
+	protected override void _0024ITC(bool p1 = false)
 	{
-		BattleGrid[,] array = _0024rdA()._0024idd();
-		if (_1.X < 0 || _1.Y < 0 || _1.Y >= array.GetLength(0) || _1.X >= array.GetLength(1))
-		{
-			BattleGrid battleGrid = null;
-			int num = int.MaxValue;
-			int num2 = int.MaxValue;
-			BattleGrid[,] array2 = array;
-			foreach (BattleGrid battleGrid2 in array2)
-			{
-				if (_0024DIA(_1, battleGrid2, _1, _1))
-				{
-					int num3 = Grid2D._0024afb(battleGrid2._0024DH(), _1);
-					int hashCode = battleGrid2._0024DH().GetHashCode();
-					if (battleGrid == null || num3 < num || (num3 == num && hashCode < num2))
-					{
-						battleGrid = battleGrid2;
-						num = num3;
-						num2 = hashCode;
-					}
-				}
-			}
-			return battleGrid;
-		}
-		BattleGrid destination = null;
-		GridUtility._0024ef(array, _1, 1, (BattleGrid battleGrid3) =>
-		{
-			if (!_0024DIA(_1, battleGrid3, _1, _1))
-			{
-				return false;
-			}
-			destination = battleGrid3;
-			return true;
-		});
-		return destination;
-	}
-
-	private bool _0024DIA(BattleActorChar _1, BattleGrid _1, HashSet<BattleActorChar> _1, HashSet<Grid2D> _1)
-	{
-		if (_1 == null)
-		{
-			return false;
-		}
-		Grid2D grid2D = _1._0024DH();
-		int num = (_1._0024LI() ? 1 : 0);
-		for (int i = -num; i <= num; i++)
-		{
-			for (int j = -num; j <= num; j++)
-			{
-				Grid2D grid2D2 = Grid2D._0024efb(grid2D, new Grid2D(i, j));
-				BattleGrid battleGrid = _0024rdA()._0024tEd(grid2D2);
-				if (battleGrid == null || _1.Contains(grid2D2) || !_1._0024kjC(battleGrid))
-				{
-					return false;
-				}
-				BattleActorChar battleActorChar = battleGrid._0024JH();
-				if (battleActorChar != null && battleActorChar != _1 && !_1.Contains(battleActorChar) && !BattlePassiveMoveHelper._0024HCb(battleActorChar) && !battleActorChar._0024ojC())
-				{
-					return false;
-				}
-			}
-		}
-		return true;
-	}
-
-	private static void _0024oIA(BattleActorChar _1, Grid2D _1, HashSet<Grid2D> _1)
-	{
-		int num = (_1._0024LI() ? 1 : 0);
-		for (int i = -num; i <= num; i++)
-		{
-			for (int j = -num; j <= num; j++)
-			{
-				_1.Add(Grid2D._0024efb(_1, new Grid2D(i, j)));
-			}
-		}
-	}
-
-	protected override void _0024kSC(bool _1 = false)
-	{
-		base._0024kSC(_1);
-		_0024XO.Clear();
-		_0024xO = Grid2D.Null;
+		base._0024ITC(p1);
+		_0024gp.Clear();
+		_0024Fp = Grid2D.Null;
 	}
 }

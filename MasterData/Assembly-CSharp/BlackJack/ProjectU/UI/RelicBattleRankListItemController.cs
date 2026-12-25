@@ -16,50 +16,50 @@ public class RelicBattleRankListItemController : RankingListItemController
 	[AutoBind("./Item/TextState/YingLingGroup/HeroImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image LingQiHeroImage;
 
-	protected override void ShowPlayerInfoImp(UserSummary _1, RankingListType _1, int _1, string _1)
+	protected override void ShowPlayerInfoImp(UserSummary p1, RankingListType p2, int p3, string p4)
 	{
-		base.ShowPlayerInfoImp(_1, _1, _1, _1);
+		base.ShowPlayerInfoImp(p1, p2, p3, p4);
 		Text relicText = RelicText;
 		Text resultText = ResultText;
-		string text = (ReputationText.text = RelicBattleMainUtil.GetNumWithUnit(_1));
+		string text = (ReputationText.text = RelicBattleMainUtil.GetNumWithUnit(p3));
 		string text2 = (resultText.text = text);
 		relicText.text = text2;
 	}
 
-	public void UpdateRelicBattleRecordInfo(string _1, RankingListType _1, RankingListInfo _1, List<RelicBattleCompletedInfo> _1)
+	public void UpdateRelicBattleRecordInfo(string p1, RankingListType p2, RankingListInfo p3, List<RelicBattleCompletedInfo> p4)
 	{
-		bool flag = _1 == GameStaticVar.gamePlayer._0024ojD();
-		bool flag2 = RankingListUIUtil.IsMeInRank(_1);
-		RelicBattleCompletedInfo completeInfo = RelicBattleRankUITask.GetCompleteInfo(_1, _1);
+		bool flag = p1 == GameStaticVar.gamePlayer._0024qkD();
+		bool flag2 = RankingListUIUtil.IsMeInRank(p3);
+		RelicBattleCompletedInfo completeInfo = RelicBattleRankUITask.GetCompleteInfo(p1, p4);
 		if (flag)
 		{
-			int num = 0;
+			int p5 = 0;
 			if (flag2)
 			{
-				num = _1.Score;
+				p5 = p3.Score;
 			}
 			else if (completeInfo != null)
 			{
-				num = ((_1.RankingListType == RankingListType.RankingListType_RelicBattleSkillDamage) ? completeInfo._0024mKb() : completeInfo._0024LKb());
+				p5 = ((p3.RankingListType == RankingListType.RankingListType_RelicBattleSkillDamage) ? completeInfo._0024slb() : completeInfo._0024Rlb());
 			}
 			Text relicText = RelicText;
 			Text resultTextSelf = ResultTextSelf;
-			string text = (ReputationTextSelf.text = RelicBattleMainUtil.GetNumWithUnit(num));
+			string text = (ReputationTextSelf.text = RelicBattleMainUtil.GetNumWithUnit(p5));
 			string text2 = (resultTextSelf.text = text);
 			relicText.text = text2;
 		}
-		bool flag3 = _1 != RankingListType.RankingListType_RelicBattleTotalDamage && completeInfo != null;
+		bool flag3 = p2 != RankingListType.RankingListType_RelicBattleTotalDamage && completeInfo != null;
 		CommonUIStateController textState = TextState;
-		string text4;
+		string p6;
 		if (flag3)
 		{
-			text4 = "YingLing";
+			p6 = "YingLing";
 		}
 		else
 		{
-			text4 = (flag ? "Self" : "Normal");
+			p6 = (flag ? "Self" : "Normal");
 		}
-		textState.SetToUIStateExtra(text4);
+		textState.SetToUIStateExtra(p6);
 		if (flag3)
 		{
 			LingQiHeroImage.sprite = AssetUtility.GetSprite(UIUtility.GetPlayerHeadIconImageName(completeInfo.RecordInfos.get_Item(0).RelicCharId));

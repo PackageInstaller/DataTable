@@ -121,7 +121,7 @@ public sealed class ConfigDataTaiWuXiShuaiToolInfo : IMessage<ConfigDataTaiWuXiS
 		}
 	}
 
-	public string ToolName => ConfigDataUtils._0024MGb(ToolNameStrKey);
+	public string ToolName => ConfigDataUtils._0024Shb(ToolNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ToolDescStrKey
@@ -136,7 +136,7 @@ public sealed class ConfigDataTaiWuXiShuaiToolInfo : IMessage<ConfigDataTaiWuXiS
 		}
 	}
 
-	public string ToolDesc => ConfigDataUtils._0024MGb(ToolDescStrKey);
+	public string ToolDesc => ConfigDataUtils._0024Shb(ToolDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTaiWuXiShuaiToolInfo()
@@ -144,17 +144,17 @@ public sealed class ConfigDataTaiWuXiShuaiToolInfo : IMessage<ConfigDataTaiWuXiS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTaiWuXiShuaiToolInfo(ConfigDataTaiWuXiShuaiToolInfo _1)
+	public ConfigDataTaiWuXiShuaiToolInfo(ConfigDataTaiWuXiShuaiToolInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ToolEffects_ = _1.ToolEffects_.Clone();
-		CostItemCount_ = _1.CostItemCount_;
-		LimitPerSession_ = _1.LimitPerSession_;
-		ToolIcon_ = _1.ToolIcon_;
-		ToolNameStrKey_ = _1.ToolNameStrKey_;
-		ToolDescStrKey_ = _1.ToolDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ToolEffects_ = p1.ToolEffects_.Clone();
+		CostItemCount_ = p1.CostItemCount_;
+		LimitPerSession_ = p1.LimitPerSession_;
+		ToolIcon_ = p1.ToolIcon_;
+		ToolNameStrKey_ = p1.ToolNameStrKey_;
+		ToolDescStrKey_ = p1.ToolDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,51 +164,51 @@ public sealed class ConfigDataTaiWuXiShuaiToolInfo : IMessage<ConfigDataTaiWuXiS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTaiWuXiShuaiToolInfo);
+		return Equals(p1 as ConfigDataTaiWuXiShuaiToolInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTaiWuXiShuaiToolInfo _1)
+	public bool Equals(ConfigDataTaiWuXiShuaiToolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ToolEffects_.Equals(_1.ToolEffects_))
+		if (!ToolEffects_.Equals(p1.ToolEffects_))
 		{
 			return false;
 		}
-		if (CostItemCount != _1.CostItemCount)
+		if (CostItemCount != p1.CostItemCount)
 		{
 			return false;
 		}
-		if (LimitPerSession != _1.LimitPerSession)
+		if (LimitPerSession != p1.LimitPerSession)
 		{
 			return false;
 		}
-		if (ToolIcon != _1.ToolIcon)
+		if (ToolIcon != p1.ToolIcon)
 		{
 			return false;
 		}
-		if (ToolNameStrKey != _1.ToolNameStrKey)
+		if (ToolNameStrKey != p1.ToolNameStrKey)
 		{
 			return false;
 		}
-		if (ToolDescStrKey != _1.ToolDescStrKey)
+		if (ToolDescStrKey != p1.ToolDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -254,42 +254,42 @@ public sealed class ConfigDataTaiWuXiShuaiToolInfo : IMessage<ConfigDataTaiWuXiS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ToolEffects_.WriteTo(_1, _repeated_ToolEffects_codec);
+		ToolEffects_.WriteTo(p1, _repeated_ToolEffects_codec);
 		if (CostItemCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CostItemCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CostItemCount);
 		}
 		if (LimitPerSession != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(LimitPerSession);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(LimitPerSession);
 		}
 		if (ToolIcon.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(ToolIcon);
+			p1.WriteRawTag(50);
+			p1.WriteString(ToolIcon);
 		}
 		if (ToolNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(ToolNameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(ToolNameStrKey);
 		}
 		if (ToolDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(ToolDescStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(ToolDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -330,20 +330,20 @@ public sealed class ConfigDataTaiWuXiShuaiToolInfo : IMessage<ConfigDataTaiWuXiS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTaiWuXiShuaiToolInfo _1)
+	public void MergeFrom(ConfigDataTaiWuXiShuaiToolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ToolEffects_ == CommonFields.DefaultTaiWuXSToolEffectInfos)
 		{
 			ToolEffects_ = CommonFields.TempTaiWuXSToolEffectInfos;
-			ToolEffects_.Add(_1.ToolEffects_);
+			ToolEffects_.Add(p1.ToolEffects_);
 			if (ToolEffects_.Count != 0)
 			{
 				CommonFields.TempTaiWuXSToolEffectInfos = new RepeatedField<TaiWuXSToolEffectInfo>();
@@ -355,50 +355,50 @@ public sealed class ConfigDataTaiWuXiShuaiToolInfo : IMessage<ConfigDataTaiWuXiS
 		}
 		else
 		{
-			ToolEffects_.Add(_1.ToolEffects_);
+			ToolEffects_.Add(p1.ToolEffects_);
 		}
-		if (_1.CostItemCount != 0)
+		if (p1.CostItemCount != 0)
 		{
-			CostItemCount = _1.CostItemCount;
+			CostItemCount = p1.CostItemCount;
 		}
-		if (_1.LimitPerSession != 0)
+		if (p1.LimitPerSession != 0)
 		{
-			LimitPerSession = _1.LimitPerSession;
+			LimitPerSession = p1.LimitPerSession;
 		}
-		if (_1.ToolIcon.Length != 0)
+		if (p1.ToolIcon.Length != 0)
 		{
-			ToolIcon = _1.ToolIcon;
+			ToolIcon = p1.ToolIcon;
 		}
-		if (_1.ToolNameStrKey.Length != 0)
+		if (p1.ToolNameStrKey.Length != 0)
 		{
-			ToolNameStrKey = _1.ToolNameStrKey;
+			ToolNameStrKey = p1.ToolNameStrKey;
 		}
-		if (_1.ToolDescStrKey.Length != 0)
+		if (p1.ToolDescStrKey.Length != 0)
 		{
-			ToolDescStrKey = _1.ToolDescStrKey;
+			ToolDescStrKey = p1.ToolDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (ToolEffects_ == CommonFields.DefaultTaiWuXSToolEffectInfos)
 				{
 					ToolEffects_ = CommonFields.TempTaiWuXSToolEffectInfos;
-					ToolEffects_.AddEntriesFrom(_1, _repeated_ToolEffects_codec);
+					ToolEffects_.AddEntriesFrom(p1, _repeated_ToolEffects_codec);
 					if (ToolEffects_.Count != 0)
 					{
 						CommonFields.TempTaiWuXSToolEffectInfos = new RepeatedField<TaiWuXSToolEffectInfo>();
@@ -410,23 +410,23 @@ public sealed class ConfigDataTaiWuXiShuaiToolInfo : IMessage<ConfigDataTaiWuXiS
 				}
 				else
 				{
-					ToolEffects_.AddEntriesFrom(_1, _repeated_ToolEffects_codec);
+					ToolEffects_.AddEntriesFrom(p1, _repeated_ToolEffects_codec);
 				}
 				break;
 			case 32u:
-				CostItemCount = _1.ReadInt32();
+				CostItemCount = p1.ReadInt32();
 				break;
 			case 40u:
-				LimitPerSession = _1.ReadInt32();
+				LimitPerSession = p1.ReadInt32();
 				break;
 			case 50u:
-				ToolIcon = string.Intern(_1.ReadString());
+				ToolIcon = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				ToolNameStrKey = string.Intern(_1.ReadString());
+				ToolNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				ToolDescStrKey = string.Intern(_1.ReadString());
+				ToolDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -198,9 +198,9 @@ public class ULRCollectCharacterClayUnitySceneUIController1 : UIControllerBase
 		}
 	}
 
-	private void Rotate(Vector3 _1)
+	private void Rotate(Vector3 p1)
 	{
-		Quaternion quaternion = Quaternion.Euler(new Vector3(0f, _1.x, 0f));
+		Quaternion quaternion = Quaternion.Euler(new Vector3(0f, p1.x, 0f));
 		m_clayTransform.rotation *= quaternion;
 	}
 

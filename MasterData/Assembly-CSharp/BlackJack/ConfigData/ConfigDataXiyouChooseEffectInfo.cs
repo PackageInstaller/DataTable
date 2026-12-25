@@ -117,7 +117,7 @@ public sealed class ConfigDataXiyouChooseEffectInfo : IMessage<ConfigDataXiyouCh
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string NormalDescStrKey
@@ -132,7 +132,7 @@ public sealed class ConfigDataXiyouChooseEffectInfo : IMessage<ConfigDataXiyouCh
 		}
 	}
 
-	public string NormalDesc => ConfigDataUtils._0024MGb(NormalDescStrKey);
+	public string NormalDesc => ConfigDataUtils._0024Shb(NormalDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string SelectDescStrKey
@@ -147,7 +147,7 @@ public sealed class ConfigDataXiyouChooseEffectInfo : IMessage<ConfigDataXiyouCh
 		}
 	}
 
-	public string SelectDesc => ConfigDataUtils._0024MGb(SelectDescStrKey);
+	public string SelectDesc => ConfigDataUtils._0024Shb(SelectDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouChooseEffectInfo()
@@ -155,18 +155,18 @@ public sealed class ConfigDataXiyouChooseEffectInfo : IMessage<ConfigDataXiyouCh
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXiyouChooseEffectInfo(ConfigDataXiyouChooseEffectInfo _1)
+	public ConfigDataXiyouChooseEffectInfo(ConfigDataXiyouChooseEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ConditionList_ = _1.ConditionList_.Clone();
-		EffectList_ = _1.EffectList_.Clone();
-		PostEventId_ = _1.PostEventId_;
-		DialogIdId_ = _1.DialogIdId_;
-		NameStrKey_ = _1.NameStrKey_;
-		NormalDescStrKey_ = _1.NormalDescStrKey_;
-		SelectDescStrKey_ = _1.SelectDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ConditionList_ = p1.ConditionList_.Clone();
+		EffectList_ = p1.EffectList_.Clone();
+		PostEventId_ = p1.PostEventId_;
+		DialogIdId_ = p1.DialogIdId_;
+		NameStrKey_ = p1.NameStrKey_;
+		NormalDescStrKey_ = p1.NormalDescStrKey_;
+		SelectDescStrKey_ = p1.SelectDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -176,55 +176,55 @@ public sealed class ConfigDataXiyouChooseEffectInfo : IMessage<ConfigDataXiyouCh
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXiyouChooseEffectInfo);
+		return Equals(p1 as ConfigDataXiyouChooseEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXiyouChooseEffectInfo _1)
+	public bool Equals(ConfigDataXiyouChooseEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ConditionList_.Equals(_1.ConditionList_))
+		if (!ConditionList_.Equals(p1.ConditionList_))
 		{
 			return false;
 		}
-		if (!EffectList_.Equals(_1.EffectList_))
+		if (!EffectList_.Equals(p1.EffectList_))
 		{
 			return false;
 		}
-		if (PostEventId != _1.PostEventId)
+		if (PostEventId != p1.PostEventId)
 		{
 			return false;
 		}
-		if (DialogIdId != _1.DialogIdId)
+		if (DialogIdId != p1.DialogIdId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (NormalDescStrKey != _1.NormalDescStrKey)
+		if (NormalDescStrKey != p1.NormalDescStrKey)
 		{
 			return false;
 		}
-		if (SelectDescStrKey != _1.SelectDescStrKey)
+		if (SelectDescStrKey != p1.SelectDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -271,43 +271,43 @@ public sealed class ConfigDataXiyouChooseEffectInfo : IMessage<ConfigDataXiyouCh
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ConditionList_.WriteTo(_1, _repeated_ConditionList_codec);
-		EffectList_.WriteTo(_1, _repeated_EffectList_codec);
+		ConditionList_.WriteTo(p1, _repeated_ConditionList_codec);
+		EffectList_.WriteTo(p1, _repeated_EffectList_codec);
 		if (PostEventId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PostEventId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PostEventId);
 		}
 		if (DialogIdId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DialogIdId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DialogIdId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (NormalDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(NormalDescStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(NormalDescStrKey);
 		}
 		if (SelectDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(SelectDescStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(SelectDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -349,20 +349,20 @@ public sealed class ConfigDataXiyouChooseEffectInfo : IMessage<ConfigDataXiyouCh
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXiyouChooseEffectInfo _1)
+	public void MergeFrom(ConfigDataXiyouChooseEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ConditionList_ == CommonFields.DefaultXiyouConditionInfos)
 		{
 			ConditionList_ = CommonFields.TempXiyouConditionInfos;
-			ConditionList_.Add(_1.ConditionList_);
+			ConditionList_.Add(p1.ConditionList_);
 			if (ConditionList_.Count != 0)
 			{
 				CommonFields.TempXiyouConditionInfos = new RepeatedField<XiyouConditionInfo>();
@@ -374,12 +374,12 @@ public sealed class ConfigDataXiyouChooseEffectInfo : IMessage<ConfigDataXiyouCh
 		}
 		else
 		{
-			ConditionList_.Add(_1.ConditionList_);
+			ConditionList_.Add(p1.ConditionList_);
 		}
 		if (EffectList_ == CommonFields.DefaultXiyouChooseEffectItemInfos)
 		{
 			EffectList_ = CommonFields.TempXiyouChooseEffectItemInfos;
-			EffectList_.Add(_1.EffectList_);
+			EffectList_.Add(p1.EffectList_);
 			if (EffectList_.Count != 0)
 			{
 				CommonFields.TempXiyouChooseEffectItemInfos = new RepeatedField<XiyouChooseEffectItemInfo>();
@@ -391,50 +391,50 @@ public sealed class ConfigDataXiyouChooseEffectInfo : IMessage<ConfigDataXiyouCh
 		}
 		else
 		{
-			EffectList_.Add(_1.EffectList_);
+			EffectList_.Add(p1.EffectList_);
 		}
-		if (_1.PostEventId != 0)
+		if (p1.PostEventId != 0)
 		{
-			PostEventId = _1.PostEventId;
+			PostEventId = p1.PostEventId;
 		}
-		if (_1.DialogIdId != 0)
+		if (p1.DialogIdId != 0)
 		{
-			DialogIdId = _1.DialogIdId;
+			DialogIdId = p1.DialogIdId;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.NormalDescStrKey.Length != 0)
+		if (p1.NormalDescStrKey.Length != 0)
 		{
-			NormalDescStrKey = _1.NormalDescStrKey;
+			NormalDescStrKey = p1.NormalDescStrKey;
 		}
-		if (_1.SelectDescStrKey.Length != 0)
+		if (p1.SelectDescStrKey.Length != 0)
 		{
-			SelectDescStrKey = _1.SelectDescStrKey;
+			SelectDescStrKey = p1.SelectDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (ConditionList_ == CommonFields.DefaultXiyouConditionInfos)
 				{
 					ConditionList_ = CommonFields.TempXiyouConditionInfos;
-					ConditionList_.AddEntriesFrom(_1, _repeated_ConditionList_codec);
+					ConditionList_.AddEntriesFrom(p1, _repeated_ConditionList_codec);
 					if (ConditionList_.Count != 0)
 					{
 						CommonFields.TempXiyouConditionInfos = new RepeatedField<XiyouConditionInfo>();
@@ -446,14 +446,14 @@ public sealed class ConfigDataXiyouChooseEffectInfo : IMessage<ConfigDataXiyouCh
 				}
 				else
 				{
-					ConditionList_.AddEntriesFrom(_1, _repeated_ConditionList_codec);
+					ConditionList_.AddEntriesFrom(p1, _repeated_ConditionList_codec);
 				}
 				break;
 			case 34u:
 				if (EffectList_ == CommonFields.DefaultXiyouChooseEffectItemInfos)
 				{
 					EffectList_ = CommonFields.TempXiyouChooseEffectItemInfos;
-					EffectList_.AddEntriesFrom(_1, _repeated_EffectList_codec);
+					EffectList_.AddEntriesFrom(p1, _repeated_EffectList_codec);
 					if (EffectList_.Count != 0)
 					{
 						CommonFields.TempXiyouChooseEffectItemInfos = new RepeatedField<XiyouChooseEffectItemInfo>();
@@ -465,23 +465,23 @@ public sealed class ConfigDataXiyouChooseEffectInfo : IMessage<ConfigDataXiyouCh
 				}
 				else
 				{
-					EffectList_.AddEntriesFrom(_1, _repeated_EffectList_codec);
+					EffectList_.AddEntriesFrom(p1, _repeated_EffectList_codec);
 				}
 				break;
 			case 40u:
-				PostEventId = _1.ReadInt32();
+				PostEventId = p1.ReadInt32();
 				break;
 			case 48u:
-				DialogIdId = _1.ReadInt32();
+				DialogIdId = p1.ReadInt32();
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				NormalDescStrKey = string.Intern(_1.ReadString());
+				NormalDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				SelectDescStrKey = string.Intern(_1.ReadString());
+				SelectDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

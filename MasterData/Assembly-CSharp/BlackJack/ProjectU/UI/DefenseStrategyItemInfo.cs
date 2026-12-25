@@ -8,9 +8,9 @@ public class DefenseStrategyItemInfo
 
 	public bool m_isUnlock;
 
-	public DefenseStrategyItemInfo(int _1, int _1)
+	public DefenseStrategyItemInfo(int p1, int p2)
 	{
-		m_strategyId = _1;
-		m_unlockLevel = _1;
+		m_strategyId = p1;
+		m_unlockLevel = p2;
 	}
 }

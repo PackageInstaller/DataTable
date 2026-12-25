@@ -1,3 +1,4 @@
+using BlackJack.BJFramework.Runtime.TaskNs;
 using BlackJack.ProjectU.Common;
 using BlackJack.ProjectU.UI;
 using BlackJack.ProjectU.Utility;
@@ -23,10 +24,10 @@ public class BattleResultTeamBattleEnd : BattleResultBase
 		GameStaticVar.playerContext.SetGameSessionOperateProxy(null);
 		if (isGiveUp)
 		{
-			bool flag = GameStaticVar.playerContext.IsTeamVoteQuitSuccess();
-			GameStaticVar.playerContext.GamePlayer._0024vJd(flag);
+			bool p = GameStaticVar.playerContext.IsTeamVoteQuitSuccess();
+			GameStaticVar.playerContext.GamePlayer._0024xKd(p);
 		}
-		GameStaticVar.playerContext.GamePlayer._0024RTd();
+		GameStaticVar.playerContext.GamePlayer._0024TUd();
 		CommonUtility.SetReconnectBattleId(0);
 		new GetEnergyNetTask().Start(OnGetEnergyReceive);
 	}
@@ -44,12 +45,12 @@ public class BattleResultTeamBattleEnd : BattleResultBase
 
 	protected override void OnHandleReturn()
 	{
-		if (GameStaticVar.gamePlayer._0024oyD())
+		if (GameStaticVar.gamePlayer._0024qzD())
 		{
 			TeamInfoGetNetTask teamInfoGetNetTask = new TeamInfoGetNetTask();
-			teamInfoGetNetTask.EventOnStop += delegate
+			teamInfoGetNetTask.EventOnStop += (Task p1) =>
 			{
-				Debug.Log("重新获取队伍" + GameStaticVar.gamePlayer._0024jCD());
+				Debug.Log("重新获取队伍" + GameStaticVar.gamePlayer._0024lDD());
 				base.OnHandleReturn();
 			};
 			teamInfoGetNetTask.Start();

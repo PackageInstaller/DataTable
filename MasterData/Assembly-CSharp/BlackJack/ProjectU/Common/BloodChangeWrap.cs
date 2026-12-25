@@ -5,61 +5,61 @@ namespace BlackJack.ProjectU.Common;
 public struct BloodChangeWrap
 {
 	[CompilerGenerated]
-	private int _0024qBb;
+	private int _0024Ncb;
 
 	[CompilerGenerated]
-	private int _0024QBb;
+	private int _0024ocb;
 
 	[CompilerGenerated]
-	private int _0024rBb;
+	private int _0024Ocb;
 
 	[CompilerGenerated]
-	private int _0024RBb;
+	private int _0024pcb;
 
 	[CompilerGenerated]
-	private int _0024sBb;
+	private int _0024Pcb;
 
 	[CompilerGenerated]
-	private bool _0024SBb;
+	private bool _0024qcb;
 
 	[CompilerGenerated]
-	private bool _0024tBb;
+	private bool _0024Qcb;
 
 	[CompilerGenerated]
-	private int _0024TBb;
+	private int _0024rcb;
 
 	[CompilerGenerated]
-	private bool _0024uBb;
+	private bool _0024Rcb;
 
 	[CompilerGenerated]
-	private bool _0024UBb;
+	private bool _0024scb;
 
 	[CompilerGenerated]
-	private bool _0024vBb;
+	private bool _0024Scb;
 
 	[CompilerGenerated]
-	private int _0024VBb;
+	private int _0024tcb;
 
 	[CompilerGenerated]
-	private int _0024wBb;
+	private int _0024Tcb;
 
 	[CompilerGenerated]
-	private int _0024WBb;
+	private int _0024ucb;
 
 	[CompilerGenerated]
-	private Grid2D _0024xBb;
+	private Grid2D _0024Ucb;
 
 	public int ActorId
 	{
 		[CompilerGenerated]
 		readonly get
 		{
-			return _0024qBb;
+			return _0024Ncb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qBb = value;
+			_0024Ncb = value;
 		}
 	}
 
@@ -68,12 +68,12 @@ public struct BloodChangeWrap
 		[CompilerGenerated]
 		readonly get
 		{
-			return _0024QBb;
+			return _0024ocb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QBb = value;
+			_0024ocb = value;
 		}
 	}
 
@@ -82,12 +82,12 @@ public struct BloodChangeWrap
 		[CompilerGenerated]
 		readonly get
 		{
-			return _0024rBb;
+			return _0024Ocb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rBb = value;
+			_0024Ocb = value;
 		}
 	}
 
@@ -96,12 +96,12 @@ public struct BloodChangeWrap
 		[CompilerGenerated]
 		readonly get
 		{
-			return _0024RBb;
+			return _0024pcb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RBb = value;
+			_0024pcb = value;
 		}
 	}
 
@@ -110,12 +110,12 @@ public struct BloodChangeWrap
 		[CompilerGenerated]
 		readonly get
 		{
-			return _0024sBb;
+			return _0024Pcb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sBb = value;
+			_0024Pcb = value;
 		}
 	}
 
@@ -124,12 +124,12 @@ public struct BloodChangeWrap
 		[CompilerGenerated]
 		readonly get
 		{
-			return _0024SBb;
+			return _0024qcb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SBb = value;
+			_0024qcb = value;
 		}
 	}
 
@@ -138,12 +138,12 @@ public struct BloodChangeWrap
 		[CompilerGenerated]
 		readonly get
 		{
-			return _0024tBb;
+			return _0024Qcb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tBb = value;
+			_0024Qcb = value;
 		}
 	}
 
@@ -152,12 +152,12 @@ public struct BloodChangeWrap
 		[CompilerGenerated]
 		readonly get
 		{
-			return _0024TBb;
+			return _0024rcb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TBb = value;
+			_0024rcb = value;
 		}
 	}
 
@@ -166,12 +166,12 @@ public struct BloodChangeWrap
 		[CompilerGenerated]
 		readonly get
 		{
-			return _0024uBb;
+			return _0024Rcb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uBb = value;
+			_0024Rcb = value;
 		}
 	}
 
@@ -180,12 +180,12 @@ public struct BloodChangeWrap
 		[CompilerGenerated]
 		readonly get
 		{
-			return _0024UBb;
+			return _0024scb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UBb = value;
+			_0024scb = value;
 		}
 	}
 
@@ -194,12 +194,12 @@ public struct BloodChangeWrap
 		[CompilerGenerated]
 		readonly get
 		{
-			return _0024vBb;
+			return _0024Scb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vBb = value;
+			_0024Scb = value;
 		}
 	}
 
@@ -208,12 +208,12 @@ public struct BloodChangeWrap
 		[CompilerGenerated]
 		readonly get
 		{
-			return _0024VBb;
+			return _0024tcb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VBb = value;
+			_0024tcb = value;
 		}
 	}
 
@@ -222,12 +222,12 @@ public struct BloodChangeWrap
 		[CompilerGenerated]
 		readonly get
 		{
-			return _0024wBb;
+			return _0024Tcb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wBb = value;
+			_0024Tcb = value;
 		}
 	}
 
@@ -236,12 +236,12 @@ public struct BloodChangeWrap
 		[CompilerGenerated]
 		readonly get
 		{
-			return _0024WBb;
+			return _0024ucb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WBb = value;
+			_0024ucb = value;
 		}
 	}
 
@@ -252,12 +252,12 @@ public struct BloodChangeWrap
 		[CompilerGenerated]
 		readonly get
 		{
-			return _0024xBb;
+			return _0024Ucb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xBb = value;
+			_0024Ucb = value;
 		}
 	}
 }

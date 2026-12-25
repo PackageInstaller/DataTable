@@ -8,29 +8,29 @@ public class GuideConditionCanSignIn : GuideCondition
 {
 	protected override bool OnCheck()
 	{
-		if (GameStaticVar.gamePlayer._0024ssD())
+		if (GameStaticVar.gamePlayer._0024utD())
 		{
 			return true;
 		}
-		if (GetSignInGuideLocalState(out var ) &&  != 5)
+		if (GetSignInGuideLocalState(out var p) && p != 5)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public static bool GetSignInGuideLocalState(out int _1)
+	public static bool GetSignInGuideLocalState(out int p1)
 	{
-		return GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_Sign, -101, out _1);
+		return GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_Sign, -101, out p1);
 	}
 
-	public static void SetSignInGuideLocalState(int _1)
+	public static void SetSignInGuideLocalState(int p1)
 	{
-		GetSignInGuideLocalState(out var _2);
-		if (_2 != _1)
+		GetSignInGuideLocalState(out var p2);
+		if (p2 != p1)
 		{
-			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_Sign, -101);
-			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_Sign, -101, _1);
+			GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_Sign, -101);
+			GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_Sign, -101, p1);
 		}
 	}
 }

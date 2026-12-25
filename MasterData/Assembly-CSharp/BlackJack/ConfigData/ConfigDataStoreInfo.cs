@@ -254,7 +254,7 @@ public sealed class ConfigDataStoreInfo : IMessage<ConfigDataStoreInfo>, IMessag
 		}
 	}
 
-	public string ShowStoreName => ConfigDataUtils._0024MGb(ShowStoreNameStrKey);
+	public string ShowStoreName => ConfigDataUtils._0024Shb(ShowStoreNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataStoreInfo()
@@ -262,25 +262,25 @@ public sealed class ConfigDataStoreInfo : IMessage<ConfigDataStoreInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataStoreInfo(ConfigDataStoreInfo _1)
+	public ConfigDataStoreInfo(ConfigDataStoreInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		StoreID_ = _1.StoreID_;
-		Disable_ = _1.Disable_;
-		Type_ = _1.Type_;
-		StoreName_ = _1.StoreName_;
-		ActivityID_ = _1.ActivityID_;
-		ItemRecycleRule_ = _1.ItemRecycleRule_.Clone();
-		ItemRecycleExchangeInfo_ = _1.ItemRecycleExchangeInfo_.Clone();
-		ItemRecycleMail_ = _1.ItemRecycleMail_;
-		NpcPath_ = _1.NpcPath_;
-		NpcCharId_ = _1.NpcCharId_;
-		EnterDialogId_ = _1.EnterDialogId_;
-		ItemCurrencyShow_ = _1.ItemCurrencyShow_.Clone();
-		SweepId_ = _1.SweepId_;
-		ShowStoreNameStrKey_ = _1.ShowStoreNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		StoreID_ = p1.StoreID_;
+		Disable_ = p1.Disable_;
+		Type_ = p1.Type_;
+		StoreName_ = p1.StoreName_;
+		ActivityID_ = p1.ActivityID_;
+		ItemRecycleRule_ = p1.ItemRecycleRule_.Clone();
+		ItemRecycleExchangeInfo_ = p1.ItemRecycleExchangeInfo_.Clone();
+		ItemRecycleMail_ = p1.ItemRecycleMail_;
+		NpcPath_ = p1.NpcPath_;
+		NpcCharId_ = p1.NpcCharId_;
+		EnterDialogId_ = p1.EnterDialogId_;
+		ItemCurrencyShow_ = p1.ItemCurrencyShow_.Clone();
+		SweepId_ = p1.SweepId_;
+		ShowStoreNameStrKey_ = p1.ShowStoreNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -290,83 +290,83 @@ public sealed class ConfigDataStoreInfo : IMessage<ConfigDataStoreInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataStoreInfo);
+		return Equals(p1 as ConfigDataStoreInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataStoreInfo _1)
+	public bool Equals(ConfigDataStoreInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (StoreID != _1.StoreID)
+		if (StoreID != p1.StoreID)
 		{
 			return false;
 		}
-		if (Disable != _1.Disable)
+		if (Disable != p1.Disable)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (StoreName != _1.StoreName)
+		if (StoreName != p1.StoreName)
 		{
 			return false;
 		}
-		if (ActivityID != _1.ActivityID)
+		if (ActivityID != p1.ActivityID)
 		{
 			return false;
 		}
-		if (!ItemRecycleRule_.Equals(_1.ItemRecycleRule_))
+		if (!ItemRecycleRule_.Equals(p1.ItemRecycleRule_))
 		{
 			return false;
 		}
-		if (!ItemRecycleExchangeInfo_.Equals(_1.ItemRecycleExchangeInfo_))
+		if (!ItemRecycleExchangeInfo_.Equals(p1.ItemRecycleExchangeInfo_))
 		{
 			return false;
 		}
-		if (ItemRecycleMail != _1.ItemRecycleMail)
+		if (ItemRecycleMail != p1.ItemRecycleMail)
 		{
 			return false;
 		}
-		if (NpcPath != _1.NpcPath)
+		if (NpcPath != p1.NpcPath)
 		{
 			return false;
 		}
-		if (NpcCharId != _1.NpcCharId)
+		if (NpcCharId != p1.NpcCharId)
 		{
 			return false;
 		}
-		if (EnterDialogId != _1.EnterDialogId)
+		if (EnterDialogId != p1.EnterDialogId)
 		{
 			return false;
 		}
-		if (!ItemCurrencyShow_.Equals(_1.ItemCurrencyShow_))
+		if (!ItemCurrencyShow_.Equals(p1.ItemCurrencyShow_))
 		{
 			return false;
 		}
-		if (SweepId != _1.SweepId)
+		if (SweepId != p1.SweepId)
 		{
 			return false;
 		}
-		if (ShowStoreNameStrKey != _1.ShowStoreNameStrKey)
+		if (ShowStoreNameStrKey != p1.ShowStoreNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -438,74 +438,74 @@ public sealed class ConfigDataStoreInfo : IMessage<ConfigDataStoreInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (StoreID != StoreId.StoreId_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)StoreID);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)StoreID);
 		}
 		if (Disable)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(Disable);
+			p1.WriteRawTag(32);
+			p1.WriteBool(Disable);
 		}
 		if (Type != StoreType.StoreType_None)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)Type);
 		}
 		if (StoreName.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(StoreName);
+			p1.WriteRawTag(50);
+			p1.WriteString(StoreName);
 		}
 		if (ActivityID != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(ActivityID);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(ActivityID);
 		}
-		ItemRecycleRule_.WriteTo(_1, _repeated_ItemRecycleRule_codec);
-		ItemRecycleExchangeInfo_.WriteTo(_1, _repeated_ItemRecycleExchangeInfo_codec);
+		ItemRecycleRule_.WriteTo(p1, _repeated_ItemRecycleRule_codec);
+		ItemRecycleExchangeInfo_.WriteTo(p1, _repeated_ItemRecycleExchangeInfo_codec);
 		if (ItemRecycleMail != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(ItemRecycleMail);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(ItemRecycleMail);
 		}
 		if (NpcPath.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(NpcPath);
+			p1.WriteRawTag(90);
+			p1.WriteString(NpcPath);
 		}
 		if (NpcCharId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(NpcCharId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(NpcCharId);
 		}
 		if (EnterDialogId != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(EnterDialogId);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(EnterDialogId);
 		}
-		ItemCurrencyShow_.WriteTo(_1, _repeated_ItemCurrencyShow_codec);
+		ItemCurrencyShow_.WriteTo(p1, _repeated_ItemCurrencyShow_codec);
 		if (SweepId != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(SweepId);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(SweepId);
 		}
 		if (ShowStoreNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(ShowStoreNameStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(ShowStoreNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -572,40 +572,40 @@ public sealed class ConfigDataStoreInfo : IMessage<ConfigDataStoreInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataStoreInfo _1)
+	public void MergeFrom(ConfigDataStoreInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.StoreID != StoreId.StoreId_None)
+		if (p1.StoreID != StoreId.StoreId_None)
 		{
-			StoreID = _1.StoreID;
+			StoreID = p1.StoreID;
 		}
-		if (_1.Disable)
+		if (p1.Disable)
 		{
-			Disable = _1.Disable;
+			Disable = p1.Disable;
 		}
-		if (_1.Type != StoreType.StoreType_None)
+		if (p1.Type != StoreType.StoreType_None)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
-		if (_1.StoreName.Length != 0)
+		if (p1.StoreName.Length != 0)
 		{
-			StoreName = _1.StoreName;
+			StoreName = p1.StoreName;
 		}
-		if (_1.ActivityID != 0)
+		if (p1.ActivityID != 0)
 		{
-			ActivityID = _1.ActivityID;
+			ActivityID = p1.ActivityID;
 		}
 		if (ItemRecycleRule_ == CommonFields.DefaultExchangeItemInfos)
 		{
 			ItemRecycleRule_ = CommonFields.TempExchangeItemInfos;
-			ItemRecycleRule_.Add(_1.ItemRecycleRule_);
+			ItemRecycleRule_.Add(p1.ItemRecycleRule_);
 			if (ItemRecycleRule_.Count != 0)
 			{
 				CommonFields.TempExchangeItemInfos = new RepeatedField<ExchangeItemInfo>();
@@ -617,12 +617,12 @@ public sealed class ConfigDataStoreInfo : IMessage<ConfigDataStoreInfo>, IMessag
 		}
 		else
 		{
-			ItemRecycleRule_.Add(_1.ItemRecycleRule_);
+			ItemRecycleRule_.Add(p1.ItemRecycleRule_);
 		}
 		if (ItemRecycleExchangeInfo_ == CommonFields.DefaultItemExchangeInfos)
 		{
 			ItemRecycleExchangeInfo_ = CommonFields.TempItemExchangeInfos;
-			ItemRecycleExchangeInfo_.Add(_1.ItemRecycleExchangeInfo_);
+			ItemRecycleExchangeInfo_.Add(p1.ItemRecycleExchangeInfo_);
 			if (ItemRecycleExchangeInfo_.Count != 0)
 			{
 				CommonFields.TempItemExchangeInfos = new RepeatedField<ItemExchangeInfo>();
@@ -634,28 +634,28 @@ public sealed class ConfigDataStoreInfo : IMessage<ConfigDataStoreInfo>, IMessag
 		}
 		else
 		{
-			ItemRecycleExchangeInfo_.Add(_1.ItemRecycleExchangeInfo_);
+			ItemRecycleExchangeInfo_.Add(p1.ItemRecycleExchangeInfo_);
 		}
-		if (_1.ItemRecycleMail != 0)
+		if (p1.ItemRecycleMail != 0)
 		{
-			ItemRecycleMail = _1.ItemRecycleMail;
+			ItemRecycleMail = p1.ItemRecycleMail;
 		}
-		if (_1.NpcPath.Length != 0)
+		if (p1.NpcPath.Length != 0)
 		{
-			NpcPath = _1.NpcPath;
+			NpcPath = p1.NpcPath;
 		}
-		if (_1.NpcCharId != 0)
+		if (p1.NpcCharId != 0)
 		{
-			NpcCharId = _1.NpcCharId;
+			NpcCharId = p1.NpcCharId;
 		}
-		if (_1.EnterDialogId != 0)
+		if (p1.EnterDialogId != 0)
 		{
-			EnterDialogId = _1.EnterDialogId;
+			EnterDialogId = p1.EnterDialogId;
 		}
 		if (ItemCurrencyShow_ == CommonFields.DefaultExchangeItemInfos)
 		{
 			ItemCurrencyShow_ = CommonFields.TempExchangeItemInfos;
-			ItemCurrencyShow_.Add(_1.ItemCurrencyShow_);
+			ItemCurrencyShow_.Add(p1.ItemCurrencyShow_);
 			if (ItemCurrencyShow_.Count != 0)
 			{
 				CommonFields.TempExchangeItemInfos = new RepeatedField<ExchangeItemInfo>();
@@ -667,53 +667,53 @@ public sealed class ConfigDataStoreInfo : IMessage<ConfigDataStoreInfo>, IMessag
 		}
 		else
 		{
-			ItemCurrencyShow_.Add(_1.ItemCurrencyShow_);
+			ItemCurrencyShow_.Add(p1.ItemCurrencyShow_);
 		}
-		if (_1.SweepId != 0)
+		if (p1.SweepId != 0)
 		{
-			SweepId = _1.SweepId;
+			SweepId = p1.SweepId;
 		}
-		if (_1.ShowStoreNameStrKey.Length != 0)
+		if (p1.ShowStoreNameStrKey.Length != 0)
 		{
-			ShowStoreNameStrKey = _1.ShowStoreNameStrKey;
+			ShowStoreNameStrKey = p1.ShowStoreNameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				StoreID_ = (StoreId)_1.ReadEnum();
+				StoreID_ = (StoreId)p1.ReadEnum();
 				break;
 			case 32u:
-				Disable = _1.ReadBool();
+				Disable = p1.ReadBool();
 				break;
 			case 40u:
-				Type_ = (StoreType)_1.ReadEnum();
+				Type_ = (StoreType)p1.ReadEnum();
 				break;
 			case 50u:
-				StoreName = string.Intern(_1.ReadString());
+				StoreName = string.Intern(p1.ReadString());
 				break;
 			case 56u:
-				ActivityID = _1.ReadInt32();
+				ActivityID = p1.ReadInt32();
 				break;
 			case 66u:
 				if (ItemRecycleRule_ == CommonFields.DefaultExchangeItemInfos)
 				{
 					ItemRecycleRule_ = CommonFields.TempExchangeItemInfos;
-					ItemRecycleRule_.AddEntriesFrom(_1, _repeated_ItemRecycleRule_codec);
+					ItemRecycleRule_.AddEntriesFrom(p1, _repeated_ItemRecycleRule_codec);
 					if (ItemRecycleRule_.Count != 0)
 					{
 						CommonFields.TempExchangeItemInfos = new RepeatedField<ExchangeItemInfo>();
@@ -725,14 +725,14 @@ public sealed class ConfigDataStoreInfo : IMessage<ConfigDataStoreInfo>, IMessag
 				}
 				else
 				{
-					ItemRecycleRule_.AddEntriesFrom(_1, _repeated_ItemRecycleRule_codec);
+					ItemRecycleRule_.AddEntriesFrom(p1, _repeated_ItemRecycleRule_codec);
 				}
 				break;
 			case 74u:
 				if (ItemRecycleExchangeInfo_ == CommonFields.DefaultItemExchangeInfos)
 				{
 					ItemRecycleExchangeInfo_ = CommonFields.TempItemExchangeInfos;
-					ItemRecycleExchangeInfo_.AddEntriesFrom(_1, _repeated_ItemRecycleExchangeInfo_codec);
+					ItemRecycleExchangeInfo_.AddEntriesFrom(p1, _repeated_ItemRecycleExchangeInfo_codec);
 					if (ItemRecycleExchangeInfo_.Count != 0)
 					{
 						CommonFields.TempItemExchangeInfos = new RepeatedField<ItemExchangeInfo>();
@@ -744,26 +744,26 @@ public sealed class ConfigDataStoreInfo : IMessage<ConfigDataStoreInfo>, IMessag
 				}
 				else
 				{
-					ItemRecycleExchangeInfo_.AddEntriesFrom(_1, _repeated_ItemRecycleExchangeInfo_codec);
+					ItemRecycleExchangeInfo_.AddEntriesFrom(p1, _repeated_ItemRecycleExchangeInfo_codec);
 				}
 				break;
 			case 80u:
-				ItemRecycleMail = _1.ReadInt32();
+				ItemRecycleMail = p1.ReadInt32();
 				break;
 			case 90u:
-				NpcPath = string.Intern(_1.ReadString());
+				NpcPath = string.Intern(p1.ReadString());
 				break;
 			case 96u:
-				NpcCharId = _1.ReadInt32();
+				NpcCharId = p1.ReadInt32();
 				break;
 			case 104u:
-				EnterDialogId = _1.ReadInt32();
+				EnterDialogId = p1.ReadInt32();
 				break;
 			case 114u:
 				if (ItemCurrencyShow_ == CommonFields.DefaultExchangeItemInfos)
 				{
 					ItemCurrencyShow_ = CommonFields.TempExchangeItemInfos;
-					ItemCurrencyShow_.AddEntriesFrom(_1, _repeated_ItemCurrencyShow_codec);
+					ItemCurrencyShow_.AddEntriesFrom(p1, _repeated_ItemCurrencyShow_codec);
 					if (ItemCurrencyShow_.Count != 0)
 					{
 						CommonFields.TempExchangeItemInfos = new RepeatedField<ExchangeItemInfo>();
@@ -775,14 +775,14 @@ public sealed class ConfigDataStoreInfo : IMessage<ConfigDataStoreInfo>, IMessag
 				}
 				else
 				{
-					ItemCurrencyShow_.AddEntriesFrom(_1, _repeated_ItemCurrencyShow_codec);
+					ItemCurrencyShow_.AddEntriesFrom(p1, _repeated_ItemCurrencyShow_codec);
 				}
 				break;
 			case 120u:
-				SweepId = _1.ReadInt32();
+				SweepId = p1.ReadInt32();
 				break;
 			case 130u:
-				ShowStoreNameStrKey = string.Intern(_1.ReadString());
+				ShowStoreNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

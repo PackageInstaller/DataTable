@@ -282,25 +282,25 @@ public sealed class ConfigDataTaiWuXiShuaiBattleConstInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTaiWuXiShuaiBattleConstInfo(ConfigDataTaiWuXiShuaiBattleConstInfo _1)
+	public ConfigDataTaiWuXiShuaiBattleConstInfo(ConfigDataTaiWuXiShuaiBattleConstInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MatchCount_ = _1.MatchCount_;
-		WinCountToFinish_ = _1.WinCountToFinish_;
-		DamageMultiplier_ = _1.DamageMultiplier_;
-		MaxRound_ = _1.MaxRound_;
-		MaxStepCount_ = _1.MaxStepCount_;
-		BothTrashWinPercent_ = _1.BothTrashWinPercent_;
-		GradeGapWithoutFightThreshold_ = _1.GradeGapWithoutFightThreshold_;
-		GradeGapWithoutFightPercentPerGrade_ = _1.GradeGapWithoutFightPercentPerGrade_;
-		HighVigorFirstPercent_ = _1.HighVigorFirstPercent_;
-		EqualVigorFirstPercent_ = _1.EqualVigorFirstPercent_;
-		CounterPercentDecayPerTimes_ = _1.CounterPercentDecayPerTimes_;
-		InjuryPropertyPercent_ = _1.InjuryPropertyPercent_;
-		InjuryPropertyValue_ = _1.InjuryPropertyValue_;
-		InjuryHpSpValue_ = _1.InjuryHpSpValue_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MatchCount_ = p1.MatchCount_;
+		WinCountToFinish_ = p1.WinCountToFinish_;
+		DamageMultiplier_ = p1.DamageMultiplier_;
+		MaxRound_ = p1.MaxRound_;
+		MaxStepCount_ = p1.MaxStepCount_;
+		BothTrashWinPercent_ = p1.BothTrashWinPercent_;
+		GradeGapWithoutFightThreshold_ = p1.GradeGapWithoutFightThreshold_;
+		GradeGapWithoutFightPercentPerGrade_ = p1.GradeGapWithoutFightPercentPerGrade_;
+		HighVigorFirstPercent_ = p1.HighVigorFirstPercent_;
+		EqualVigorFirstPercent_ = p1.EqualVigorFirstPercent_;
+		CounterPercentDecayPerTimes_ = p1.CounterPercentDecayPerTimes_;
+		InjuryPropertyPercent_ = p1.InjuryPropertyPercent_;
+		InjuryPropertyValue_ = p1.InjuryPropertyValue_;
+		InjuryHpSpValue_ = p1.InjuryHpSpValue_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -310,83 +310,83 @@ public sealed class ConfigDataTaiWuXiShuaiBattleConstInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTaiWuXiShuaiBattleConstInfo);
+		return Equals(p1 as ConfigDataTaiWuXiShuaiBattleConstInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTaiWuXiShuaiBattleConstInfo _1)
+	public bool Equals(ConfigDataTaiWuXiShuaiBattleConstInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MatchCount != _1.MatchCount)
+		if (MatchCount != p1.MatchCount)
 		{
 			return false;
 		}
-		if (WinCountToFinish != _1.WinCountToFinish)
+		if (WinCountToFinish != p1.WinCountToFinish)
 		{
 			return false;
 		}
-		if (DamageMultiplier != _1.DamageMultiplier)
+		if (DamageMultiplier != p1.DamageMultiplier)
 		{
 			return false;
 		}
-		if (MaxRound != _1.MaxRound)
+		if (MaxRound != p1.MaxRound)
 		{
 			return false;
 		}
-		if (MaxStepCount != _1.MaxStepCount)
+		if (MaxStepCount != p1.MaxStepCount)
 		{
 			return false;
 		}
-		if (BothTrashWinPercent != _1.BothTrashWinPercent)
+		if (BothTrashWinPercent != p1.BothTrashWinPercent)
 		{
 			return false;
 		}
-		if (GradeGapWithoutFightThreshold != _1.GradeGapWithoutFightThreshold)
+		if (GradeGapWithoutFightThreshold != p1.GradeGapWithoutFightThreshold)
 		{
 			return false;
 		}
-		if (GradeGapWithoutFightPercentPerGrade != _1.GradeGapWithoutFightPercentPerGrade)
+		if (GradeGapWithoutFightPercentPerGrade != p1.GradeGapWithoutFightPercentPerGrade)
 		{
 			return false;
 		}
-		if (HighVigorFirstPercent != _1.HighVigorFirstPercent)
+		if (HighVigorFirstPercent != p1.HighVigorFirstPercent)
 		{
 			return false;
 		}
-		if (EqualVigorFirstPercent != _1.EqualVigorFirstPercent)
+		if (EqualVigorFirstPercent != p1.EqualVigorFirstPercent)
 		{
 			return false;
 		}
-		if (CounterPercentDecayPerTimes != _1.CounterPercentDecayPerTimes)
+		if (CounterPercentDecayPerTimes != p1.CounterPercentDecayPerTimes)
 		{
 			return false;
 		}
-		if (InjuryPropertyPercent != _1.InjuryPropertyPercent)
+		if (InjuryPropertyPercent != p1.InjuryPropertyPercent)
 		{
 			return false;
 		}
-		if (InjuryPropertyValue != _1.InjuryPropertyValue)
+		if (InjuryPropertyValue != p1.InjuryPropertyValue)
 		{
 			return false;
 		}
-		if (InjuryHpSpValue != _1.InjuryHpSpValue)
+		if (InjuryHpSpValue != p1.InjuryHpSpValue)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -467,86 +467,86 @@ public sealed class ConfigDataTaiWuXiShuaiBattleConstInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MatchCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MatchCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MatchCount);
 		}
 		if (WinCountToFinish != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(WinCountToFinish);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(WinCountToFinish);
 		}
 		if (DamageMultiplier != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DamageMultiplier);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DamageMultiplier);
 		}
 		if (MaxRound != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MaxRound);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MaxRound);
 		}
 		if (MaxStepCount != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(MaxStepCount);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(MaxStepCount);
 		}
 		if (BothTrashWinPercent != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BothTrashWinPercent);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BothTrashWinPercent);
 		}
 		if (GradeGapWithoutFightThreshold != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(GradeGapWithoutFightThreshold);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(GradeGapWithoutFightThreshold);
 		}
 		if (GradeGapWithoutFightPercentPerGrade != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(GradeGapWithoutFightPercentPerGrade);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(GradeGapWithoutFightPercentPerGrade);
 		}
 		if (HighVigorFirstPercent != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(HighVigorFirstPercent);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(HighVigorFirstPercent);
 		}
 		if (EqualVigorFirstPercent != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(EqualVigorFirstPercent);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(EqualVigorFirstPercent);
 		}
 		if (CounterPercentDecayPerTimes != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(CounterPercentDecayPerTimes);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(CounterPercentDecayPerTimes);
 		}
 		if (InjuryPropertyPercent != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(InjuryPropertyPercent);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(InjuryPropertyPercent);
 		}
 		if (InjuryPropertyValue != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(InjuryPropertyValue);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(InjuryPropertyValue);
 		}
 		if (InjuryHpSpValue != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(InjuryHpSpValue);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(InjuryHpSpValue);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -622,129 +622,129 @@ public sealed class ConfigDataTaiWuXiShuaiBattleConstInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTaiWuXiShuaiBattleConstInfo _1)
+	public void MergeFrom(ConfigDataTaiWuXiShuaiBattleConstInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.MatchCount != 0)
+			if (p1.MatchCount != 0)
 			{
-				MatchCount = _1.MatchCount;
+				MatchCount = p1.MatchCount;
 			}
-			if (_1.WinCountToFinish != 0)
+			if (p1.WinCountToFinish != 0)
 			{
-				WinCountToFinish = _1.WinCountToFinish;
+				WinCountToFinish = p1.WinCountToFinish;
 			}
-			if (_1.DamageMultiplier != 0)
+			if (p1.DamageMultiplier != 0)
 			{
-				DamageMultiplier = _1.DamageMultiplier;
+				DamageMultiplier = p1.DamageMultiplier;
 			}
-			if (_1.MaxRound != 0)
+			if (p1.MaxRound != 0)
 			{
-				MaxRound = _1.MaxRound;
+				MaxRound = p1.MaxRound;
 			}
-			if (_1.MaxStepCount != 0)
+			if (p1.MaxStepCount != 0)
 			{
-				MaxStepCount = _1.MaxStepCount;
+				MaxStepCount = p1.MaxStepCount;
 			}
-			if (_1.BothTrashWinPercent != 0)
+			if (p1.BothTrashWinPercent != 0)
 			{
-				BothTrashWinPercent = _1.BothTrashWinPercent;
+				BothTrashWinPercent = p1.BothTrashWinPercent;
 			}
-			if (_1.GradeGapWithoutFightThreshold != 0)
+			if (p1.GradeGapWithoutFightThreshold != 0)
 			{
-				GradeGapWithoutFightThreshold = _1.GradeGapWithoutFightThreshold;
+				GradeGapWithoutFightThreshold = p1.GradeGapWithoutFightThreshold;
 			}
-			if (_1.GradeGapWithoutFightPercentPerGrade != 0)
+			if (p1.GradeGapWithoutFightPercentPerGrade != 0)
 			{
-				GradeGapWithoutFightPercentPerGrade = _1.GradeGapWithoutFightPercentPerGrade;
+				GradeGapWithoutFightPercentPerGrade = p1.GradeGapWithoutFightPercentPerGrade;
 			}
-			if (_1.HighVigorFirstPercent != 0)
+			if (p1.HighVigorFirstPercent != 0)
 			{
-				HighVigorFirstPercent = _1.HighVigorFirstPercent;
+				HighVigorFirstPercent = p1.HighVigorFirstPercent;
 			}
-			if (_1.EqualVigorFirstPercent != 0)
+			if (p1.EqualVigorFirstPercent != 0)
 			{
-				EqualVigorFirstPercent = _1.EqualVigorFirstPercent;
+				EqualVigorFirstPercent = p1.EqualVigorFirstPercent;
 			}
-			if (_1.CounterPercentDecayPerTimes != 0)
+			if (p1.CounterPercentDecayPerTimes != 0)
 			{
-				CounterPercentDecayPerTimes = _1.CounterPercentDecayPerTimes;
+				CounterPercentDecayPerTimes = p1.CounterPercentDecayPerTimes;
 			}
-			if (_1.InjuryPropertyPercent != 0)
+			if (p1.InjuryPropertyPercent != 0)
 			{
-				InjuryPropertyPercent = _1.InjuryPropertyPercent;
+				InjuryPropertyPercent = p1.InjuryPropertyPercent;
 			}
-			if (_1.InjuryPropertyValue != 0)
+			if (p1.InjuryPropertyValue != 0)
 			{
-				InjuryPropertyValue = _1.InjuryPropertyValue;
+				InjuryPropertyValue = p1.InjuryPropertyValue;
 			}
-			if (_1.InjuryHpSpValue != 0)
+			if (p1.InjuryHpSpValue != 0)
 			{
-				InjuryHpSpValue = _1.InjuryHpSpValue;
+				InjuryHpSpValue = p1.InjuryHpSpValue;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				MatchCount = _1.ReadInt32();
+				MatchCount = p1.ReadInt32();
 				break;
 			case 32u:
-				WinCountToFinish = _1.ReadInt32();
+				WinCountToFinish = p1.ReadInt32();
 				break;
 			case 40u:
-				DamageMultiplier = _1.ReadInt32();
+				DamageMultiplier = p1.ReadInt32();
 				break;
 			case 48u:
-				MaxRound = _1.ReadInt32();
+				MaxRound = p1.ReadInt32();
 				break;
 			case 56u:
-				MaxStepCount = _1.ReadInt32();
+				MaxStepCount = p1.ReadInt32();
 				break;
 			case 64u:
-				BothTrashWinPercent = _1.ReadInt32();
+				BothTrashWinPercent = p1.ReadInt32();
 				break;
 			case 72u:
-				GradeGapWithoutFightThreshold = _1.ReadInt32();
+				GradeGapWithoutFightThreshold = p1.ReadInt32();
 				break;
 			case 80u:
-				GradeGapWithoutFightPercentPerGrade = _1.ReadInt32();
+				GradeGapWithoutFightPercentPerGrade = p1.ReadInt32();
 				break;
 			case 88u:
-				HighVigorFirstPercent = _1.ReadInt32();
+				HighVigorFirstPercent = p1.ReadInt32();
 				break;
 			case 96u:
-				EqualVigorFirstPercent = _1.ReadInt32();
+				EqualVigorFirstPercent = p1.ReadInt32();
 				break;
 			case 104u:
-				CounterPercentDecayPerTimes = _1.ReadInt32();
+				CounterPercentDecayPerTimes = p1.ReadInt32();
 				break;
 			case 112u:
-				InjuryPropertyPercent = _1.ReadInt32();
+				InjuryPropertyPercent = p1.ReadInt32();
 				break;
 			case 120u:
-				InjuryPropertyValue = _1.ReadInt32();
+				InjuryPropertyValue = p1.ReadInt32();
 				break;
 			case 128u:
-				InjuryHpSpValue = _1.ReadInt32();
+				InjuryHpSpValue = p1.ReadInt32();
 				break;
 			}
 		}

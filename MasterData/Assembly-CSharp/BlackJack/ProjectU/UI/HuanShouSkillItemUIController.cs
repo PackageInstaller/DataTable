@@ -28,10 +28,10 @@ public class HuanShouSkillItemUIController : UIControllerBase
 
 	public event Action<int, SkillTypeEnum> EventOnSkill;
 
-	public void ShowSkill(int _1, SkillTypeEnum _1)
+	public void ShowSkill(int p1, SkillTypeEnum p2)
 	{
-		m_skillId = _1;
-		m_skillTypeEnum = _1;
+		m_skillId = p1;
+		m_skillTypeEnum = p2;
 		ShowInternal();
 	}
 

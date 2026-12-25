@@ -40,39 +40,39 @@ public sealed class TaiWuXiShuaiJarSlotUIController : UIControllerBase
 	[AutoBind("./Item", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_itemRoot;
 
-	public void SetSlotIndex(int _1)
+	public void SetSlotIndex(int p1)
 	{
-		m_slotIndex = _1;
+		m_slotIndex = p1;
 	}
 
-	public void Refresh(TaiWuXiShuaiJarPanelState _1, TaiWuXiShuaiCricketInfo _1, bool _1)
+	public void Refresh(TaiWuXiShuaiJarPanelState p1, TaiWuXiShuaiCricketInfo p2, bool p3)
 	{
-		bool flag = _1 != null;
-		string text;
+		bool flag = p2 != null;
+		string p4;
 		if (flag)
 		{
-			text = "Normal";
+			p4 = "Normal";
 		}
 		else
 		{
-			text = ((_1 == TaiWuXiShuaiJarPanelState.BattleSave) ? "Empty" : "Empty_02");
+			p4 = ((p1 == TaiWuXiShuaiJarPanelState.BattleSave) ? "Empty" : "Empty_02");
 		}
-		SetState(m_state, text);
+		SetState(m_state, p4);
 		if (m_selectImage != null)
 		{
-			m_selectImage.SetActiveSafely(_1);
+			m_selectImage.SetActiveSafely(p3);
 		}
 		if (m_cricketItemCtrl != null)
 		{
-			m_cricketItemCtrl.Refresh(_1);
+			m_cricketItemCtrl.Refresh(p2);
 		}
 		if (m_nameText != null)
 		{
-			m_nameText.text = (flag ? TaiWuXiShuaiUIUtility.GetCricketName(_1) : string.Empty);
+			m_nameText.text = (flag ? TaiWuXiShuaiUIUtility.GetCricketName(p2) : string.Empty);
 		}
 		if ((m_qualityState != null) & flag)
 		{
-			SetState(m_qualityState, TaiWuXiShuaiUIUtility.GetCricketQualityStateName(_1.Grade));
+			SetState(m_qualityState, TaiWuXiShuaiUIUtility.GetCricketQualityStateName(p2.Grade));
 		}
 	}
 
@@ -113,16 +113,16 @@ public sealed class TaiWuXiShuaiJarSlotUIController : UIControllerBase
 		ActionOnClick?.Invoke(m_slotIndex);
 	}
 
-	private void OnCricketItemClick(TaiWuXiShuaiCricketInfo _1, GameObject _1)
+	private void OnCricketItemClick(TaiWuXiShuaiCricketInfo p1, GameObject p2)
 	{
 		ActionOnClick?.Invoke(m_slotIndex);
 	}
 
-	private static void SetState(CommonUIStateController _1, string _1)
+	private static void SetState(CommonUIStateController p1, string p2)
 	{
-		if (!(_1 == null) && !string.IsNullOrEmpty(_1) && _1.GetUIStateDescByName(_1) != null)
+		if (!(p1 == null) && !string.IsNullOrEmpty(p2) && p1.GetUIStateDescByName(p2) != null)
 		{
-			_1.SetToUIStateExtra(_1);
+			p1.SetToUIStateExtra(p2);
 		}
 	}
 }

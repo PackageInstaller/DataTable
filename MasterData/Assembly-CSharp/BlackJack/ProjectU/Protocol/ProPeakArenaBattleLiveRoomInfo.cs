@@ -182,20 +182,20 @@ public sealed class ProPeakArenaBattleLiveRoomInfo : IMessage<ProPeakArenaBattle
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaBattleLiveRoomInfo(ProPeakArenaBattleLiveRoomInfo _1)
+	public ProPeakArenaBattleLiveRoomInfo(ProPeakArenaBattleLiveRoomInfo p1)
 		: this()
 	{
-		RoomStatus_ = _1.RoomStatus_;
-		Players_ = _1.Players_.Clone();
-		BattleInfo_ = ((_1.BattleInfo_ != null) ? _1.BattleInfo_.Clone() : null);
-		Mode_ = _1.Mode_;
-		Round_ = _1.Round_;
-		BORound_ = _1.BORound_;
-		BattleStartTurnActionTimeSpan_ = _1.BattleStartTurnActionTimeSpan_;
-		BattleStartPublicTimeSpan_ = _1.BattleStartPublicTimeSpan_.Clone();
-		PickHandTimeOut_ = _1.PickHandTimeOut_;
-		AdjustmentTimeOut_ = _1.AdjustmentTimeOut_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		RoomStatus_ = p1.RoomStatus_;
+		Players_ = p1.Players_.Clone();
+		BattleInfo_ = ((p1.BattleInfo_ != null) ? p1.BattleInfo_.Clone() : null);
+		Mode_ = p1.Mode_;
+		Round_ = p1.Round_;
+		BORound_ = p1.BORound_;
+		BattleStartTurnActionTimeSpan_ = p1.BattleStartTurnActionTimeSpan_;
+		BattleStartPublicTimeSpan_ = p1.BattleStartPublicTimeSpan_.Clone();
+		PickHandTimeOut_ = p1.PickHandTimeOut_;
+		AdjustmentTimeOut_ = p1.AdjustmentTimeOut_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -205,63 +205,63 @@ public sealed class ProPeakArenaBattleLiveRoomInfo : IMessage<ProPeakArenaBattle
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaBattleLiveRoomInfo);
+		return Equals(p1 as ProPeakArenaBattleLiveRoomInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaBattleLiveRoomInfo _1)
+	public bool Equals(ProPeakArenaBattleLiveRoomInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (RoomStatus != _1.RoomStatus)
+		if (RoomStatus != p1.RoomStatus)
 		{
 			return false;
 		}
-		if (!Players_.Equals(_1.Players_))
+		if (!Players_.Equals(p1.Players_))
 		{
 			return false;
 		}
-		if (!object.Equals(BattleInfo, _1.BattleInfo))
+		if (!object.Equals(BattleInfo, p1.BattleInfo))
 		{
 			return false;
 		}
-		if (Mode != _1.Mode)
+		if (Mode != p1.Mode)
 		{
 			return false;
 		}
-		if (Round != _1.Round)
+		if (Round != p1.Round)
 		{
 			return false;
 		}
-		if (BORound != _1.BORound)
+		if (BORound != p1.BORound)
 		{
 			return false;
 		}
-		if (BattleStartTurnActionTimeSpan != _1.BattleStartTurnActionTimeSpan)
+		if (BattleStartTurnActionTimeSpan != p1.BattleStartTurnActionTimeSpan)
 		{
 			return false;
 		}
-		if (!BattleStartPublicTimeSpan_.Equals(_1.BattleStartPublicTimeSpan_))
+		if (!BattleStartPublicTimeSpan_.Equals(p1.BattleStartPublicTimeSpan_))
 		{
 			return false;
 		}
-		if (PickHandTimeOut != _1.PickHandTimeOut)
+		if (PickHandTimeOut != p1.PickHandTimeOut)
 		{
 			return false;
 		}
-		if (AdjustmentTimeOut != _1.AdjustmentTimeOut)
+		if (AdjustmentTimeOut != p1.AdjustmentTimeOut)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -316,53 +316,53 @@ public sealed class ProPeakArenaBattleLiveRoomInfo : IMessage<ProPeakArenaBattle
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (RoomStatus != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(RoomStatus);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(RoomStatus);
 		}
-		Players_.WriteTo(_1, _repeated_Players_codec);
+		Players_.WriteTo(p1, _repeated_Players_codec);
 		if (BattleInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(BattleInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(BattleInfo);
 		}
 		if (Mode != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Mode);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Mode);
 		}
 		if (Round != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Round);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Round);
 		}
 		if (BORound != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BORound);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BORound);
 		}
 		if (BattleStartTurnActionTimeSpan != 0L)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt64(BattleStartTurnActionTimeSpan);
+			p1.WriteRawTag(56);
+			p1.WriteInt64(BattleStartTurnActionTimeSpan);
 		}
-		BattleStartPublicTimeSpan_.WriteTo(_1, _repeated_BattleStartPublicTimeSpan_codec);
+		BattleStartPublicTimeSpan_.WriteTo(p1, _repeated_BattleStartPublicTimeSpan_codec);
 		if (PickHandTimeOut != 0L)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt64(PickHandTimeOut);
+			p1.WriteRawTag(72);
+			p1.WriteInt64(PickHandTimeOut);
 		}
 		if (AdjustmentTimeOut != 0L)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt64(AdjustmentTimeOut);
+			p1.WriteRawTag(80);
+			p1.WriteInt64(AdjustmentTimeOut);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -412,98 +412,98 @@ public sealed class ProPeakArenaBattleLiveRoomInfo : IMessage<ProPeakArenaBattle
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaBattleLiveRoomInfo _1)
+	public void MergeFrom(ProPeakArenaBattleLiveRoomInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.RoomStatus != 0)
+		if (p1.RoomStatus != 0)
 		{
-			RoomStatus = _1.RoomStatus;
+			RoomStatus = p1.RoomStatus;
 		}
-		Players_.Add(_1.Players_);
-		if (_1.BattleInfo_ != null)
+		Players_.Add(p1.Players_);
+		if (p1.BattleInfo_ != null)
 		{
 			if (BattleInfo_ == null)
 			{
 				BattleInfo_ = new ProPeakArenaBattleLiveRoomBattleInfo();
 			}
-			BattleInfo.MergeFrom(_1.BattleInfo);
+			BattleInfo.MergeFrom(p1.BattleInfo);
 		}
-		if (_1.Mode != 0)
+		if (p1.Mode != 0)
 		{
-			Mode = _1.Mode;
+			Mode = p1.Mode;
 		}
-		if (_1.Round != 0)
+		if (p1.Round != 0)
 		{
-			Round = _1.Round;
+			Round = p1.Round;
 		}
-		if (_1.BORound != 0)
+		if (p1.BORound != 0)
 		{
-			BORound = _1.BORound;
+			BORound = p1.BORound;
 		}
-		if (_1.BattleStartTurnActionTimeSpan != 0L)
+		if (p1.BattleStartTurnActionTimeSpan != 0L)
 		{
-			BattleStartTurnActionTimeSpan = _1.BattleStartTurnActionTimeSpan;
+			BattleStartTurnActionTimeSpan = p1.BattleStartTurnActionTimeSpan;
 		}
-		BattleStartPublicTimeSpan_.Add(_1.BattleStartPublicTimeSpan_);
-		if (_1.PickHandTimeOut != 0L)
+		BattleStartPublicTimeSpan_.Add(p1.BattleStartPublicTimeSpan_);
+		if (p1.PickHandTimeOut != 0L)
 		{
-			PickHandTimeOut = _1.PickHandTimeOut;
+			PickHandTimeOut = p1.PickHandTimeOut;
 		}
-		if (_1.AdjustmentTimeOut != 0L)
+		if (p1.AdjustmentTimeOut != 0L)
 		{
-			AdjustmentTimeOut = _1.AdjustmentTimeOut;
+			AdjustmentTimeOut = p1.AdjustmentTimeOut;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				RoomStatus = _1.ReadInt32();
+				RoomStatus = p1.ReadInt32();
 				break;
 			case 18u:
-				Players_.AddEntriesFrom(_1, _repeated_Players_codec);
+				Players_.AddEntriesFrom(p1, _repeated_Players_codec);
 				break;
 			case 26u:
 				if (BattleInfo_ == null)
 				{
 					BattleInfo_ = new ProPeakArenaBattleLiveRoomBattleInfo();
 				}
-				_1.ReadMessage(BattleInfo_);
+				p1.ReadMessage(BattleInfo_);
 				break;
 			case 32u:
-				Mode = _1.ReadInt32();
+				Mode = p1.ReadInt32();
 				break;
 			case 40u:
-				Round = _1.ReadInt32();
+				Round = p1.ReadInt32();
 				break;
 			case 48u:
-				BORound = _1.ReadInt32();
+				BORound = p1.ReadInt32();
 				break;
 			case 56u:
-				BattleStartTurnActionTimeSpan = _1.ReadInt64();
+				BattleStartTurnActionTimeSpan = p1.ReadInt64();
 				break;
 			case 64u:
 			case 66u:
-				BattleStartPublicTimeSpan_.AddEntriesFrom(_1, _repeated_BattleStartPublicTimeSpan_codec);
+				BattleStartPublicTimeSpan_.AddEntriesFrom(p1, _repeated_BattleStartPublicTimeSpan_codec);
 				break;
 			case 72u:
-				PickHandTimeOut = _1.ReadInt64();
+				PickHandTimeOut = p1.ReadInt64();
 				break;
 			case 80u:
-				AdjustmentTimeOut = _1.ReadInt64();
+				AdjustmentTimeOut = p1.ReadInt64();
 				break;
 			}
 		}

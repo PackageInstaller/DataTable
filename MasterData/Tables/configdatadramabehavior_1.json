@@ -1,5 +1,22 @@
 [
   {
+    "ID": 611020013,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill03",
+    "CastEffect": [
+      102000050,
+      102000051
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 611020013
+  },
+  {
     "ID": 611020021,
     "ShowFlash": true,
     "ReturnToIdle": true,
@@ -4024,29 +4041,5 @@
     ],
     "SkillSound": 600000031,
     "StartEffect": 103800081
-  },
-  {
-    "ID": 611038012,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "Combat_CastSkill01_3C",
-    "CastEffect": [
-      103800030,
-      103800031,
-      103800032,
-      103800033
-    ],
-    "OnHitEffect": [
-      26800004,
-      26800004,
-      26800004
-    ],
-    "BloodDamageShow": [
-      30,
-      30,
-      40
-    ],
-    "SkillSound": 611038012,
-    "SkillAnnounce3CTimelineId": 10380010
   }
 ]

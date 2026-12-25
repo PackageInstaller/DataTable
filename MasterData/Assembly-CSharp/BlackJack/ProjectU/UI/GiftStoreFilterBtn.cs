@@ -35,11 +35,11 @@ public class GiftStoreFilterBtn : UIControllerBase
 		});
 	}
 
-	public void FillInfo(ConfigDataGiftItemFilter _1, bool _1)
+	public void FillInfo(ConfigDataGiftItemFilter p1, bool p2)
 	{
-		m_filterIcon.SetSpriteSafely(AssetUtility.GetSprite(_1.FilterIcon));
-		string desc = _1.Desc;
+		m_filterIcon.SetSpriteSafely(AssetUtility.GetSprite(p1.FilterIcon));
+		string desc = p1.Desc;
 		m_filterText.SetTextSafely(desc.Trim());
-		m_mainState.SetToUIStateExtra(_1 ? "Selected" : "Normal");
+		m_mainState.SetToUIStateExtra(p2 ? "Selected" : "Normal");
 	}
 }

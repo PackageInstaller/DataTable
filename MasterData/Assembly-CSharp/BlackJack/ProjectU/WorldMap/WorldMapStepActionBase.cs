@@ -24,19 +24,19 @@ public abstract class WorldMapStepActionBase
 		m_setp = HappeningStep.None;
 	}
 
-	public void SetParam(string _1, object _1)
+	public void SetParam(string p1, object p2)
 	{
-		m_param.SetParam(_1, _1);
+		m_param.SetParam(p1, p2);
 	}
 
-	public T GetClassParam<T>(string _1) where T : class
+	public T GetClassParam<T>(string p1) where T : class
 	{
-		return m_param.GetClassParam<T>(_1);
+		return m_param.GetClassParam<T>(p1);
 	}
 
-	public T GetStructParam<T>(string _1) where T : struct
+	public T GetStructParam<T>(string p1) where T : struct
 	{
-		return m_param.GetStructParam<T>(_1);
+		return m_param.GetStructParam<T>(p1);
 	}
 
 	public void ClearParam()
@@ -44,10 +44,10 @@ public abstract class WorldMapStepActionBase
 		m_param.Clear();
 	}
 
-	public void Start(HappeningManager _1, Action<WorldMapStepActionBase> _1)
+	public void Start(HappeningManager p1, Action<WorldMapStepActionBase> p2)
 	{
-		m_happeningManager = _1;
-		m_actionOnEnd = _1;
+		m_happeningManager = p1;
+		m_actionOnEnd = p2;
 		OnStart();
 	}
 

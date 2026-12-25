@@ -6,32 +6,32 @@ public class ActorBufActiveCondActionInitiatorIsActiveSkillOwner : ActorBufActiv
 {
 	private readonly bool _0024jg;
 
-	public ActorBufActiveCondActionInitiatorIsActiveSkillOwner(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondActionInitiatorIsActiveSkillOwner(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024jg = _1.CondParam1 > 0;
+		_0024jg = p1.CondParam1 > 0;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			DebugUtility._0024rdb("ActorBufActiveCondActionInitiatorIsActiveSkillOwner: 1");
+			DebugUtility._0024WDb("ActorBufActiveCondActionInitiatorIsActiveSkillOwner: 1");
 			return false;
 		}
-		if (_1._0024El()._0024iDd() == null)
+		if (p1._0024El()._0024kEd() == null)
 		{
 			return false;
 		}
-		if (_1._0024al() == null)
+		if (p1._0024al() == null)
 		{
-			DebugUtility._0024rdb("ActorBufActiveCondActionInitiatorIsActiveSkillOwner: 2 " + _1._0024wK());
+			DebugUtility._0024WDb("ActorBufActiveCondActionInitiatorIsActiveSkillOwner: 2 " + p1._0024wK());
 			return false;
 		}
-		FightCtx fightCtx = _1._0024al()._0024kgC();
+		FightCtx fightCtx = p1._0024al()._0024ghC();
 		if (fightCtx == null)
 		{
-			DebugUtility._0024rdb("ActorBufActiveCondActionInitiatorIsActiveSkillOwner: 3 " + _1._0024wK());
+			DebugUtility._0024WDb("ActorBufActiveCondActionInitiatorIsActiveSkillOwner: 3 " + p1._0024wK());
 			return false;
 		}
 		if (fightCtx.CurStage != BattleActionStage.AfterCastSkill && fightCtx.CurStage != BattleActionStage.PostActionExec && fightCtx.CurStage != BattleActionStage.ActionEnd)
@@ -40,13 +40,13 @@ public class ActorBufActiveCondActionInitiatorIsActiveSkillOwner : ActorBufActiv
 		}
 		if (fightCtx.ActiveSkill == null)
 		{
-			DebugUtility._0024rdb("ActorBufActiveCondActionInitiatorIsActiveSkillOwner: 4 " + _1._0024wK());
+			DebugUtility._0024WDb("ActorBufActiveCondActionInitiatorIsActiveSkillOwner: 4 " + p1._0024wK());
 			return false;
 		}
-		if (!_0024jg && fightCtx.ActiveSkill._0024LSC())
+		if (!_0024jg && fightCtx.ActiveSkill._0024kTC())
 		{
 			return false;
 		}
-		return _1._0024El()._0024iDd() == fightCtx.ActiveSkill._0024ysC();
+		return p1._0024El()._0024kEd() == fightCtx.ActiveSkill._0024WtC();
 	}
 }

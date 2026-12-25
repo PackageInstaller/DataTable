@@ -112,15 +112,15 @@ public sealed class ConfigDataCrosswordMapNodeInfo : IMessage<ConfigDataCrosswor
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCrosswordMapNodeInfo(ConfigDataCrosswordMapNodeInfo _1)
+	public ConfigDataCrosswordMapNodeInfo(ConfigDataCrosswordMapNodeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MapId_ = _1.MapId_;
-		PosX_ = _1.PosX_;
-		PosY_ = _1.PosY_;
-		WordId_ = _1.WordId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MapId_ = p1.MapId_;
+		PosX_ = p1.PosX_;
+		PosY_ = p1.PosY_;
+		WordId_ = p1.WordId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ConfigDataCrosswordMapNodeInfo : IMessage<ConfigDataCrosswor
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCrosswordMapNodeInfo);
+		return Equals(p1 as ConfigDataCrosswordMapNodeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCrosswordMapNodeInfo _1)
+	public bool Equals(ConfigDataCrosswordMapNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MapId != _1.MapId)
+		if (MapId != p1.MapId)
 		{
 			return false;
 		}
-		if (PosX != _1.PosX)
+		if (PosX != p1.PosX)
 		{
 			return false;
 		}
-		if (PosY != _1.PosY)
+		if (PosY != p1.PosY)
 		{
 			return false;
 		}
-		if (WordId != _1.WordId)
+		if (WordId != p1.WordId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ConfigDataCrosswordMapNodeInfo : IMessage<ConfigDataCrosswor
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MapId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MapId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MapId);
 		}
 		if (PosX != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PosX);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PosX);
 		}
 		if (PosY != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PosY);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PosY);
 		}
 		if (WordId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(WordId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(WordId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ConfigDataCrosswordMapNodeInfo : IMessage<ConfigDataCrosswor
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCrosswordMapNodeInfo _1)
+	public void MergeFrom(ConfigDataCrosswordMapNodeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.MapId != 0)
+			if (p1.MapId != 0)
 			{
-				MapId = _1.MapId;
+				MapId = p1.MapId;
 			}
-			if (_1.PosX != 0)
+			if (p1.PosX != 0)
 			{
-				PosX = _1.PosX;
+				PosX = p1.PosX;
 			}
-			if (_1.PosY != 0)
+			if (p1.PosY != 0)
 			{
-				PosY = _1.PosY;
+				PosY = p1.PosY;
 			}
-			if (_1.WordId != 0)
+			if (p1.WordId != 0)
 			{
-				WordId = _1.WordId;
+				WordId = p1.WordId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				MapId = _1.ReadInt32();
+				MapId = p1.ReadInt32();
 				break;
 			case 32u:
-				PosX = _1.ReadInt32();
+				PosX = p1.ReadInt32();
 				break;
 			case 40u:
-				PosY = _1.ReadInt32();
+				PosY = p1.ReadInt32();
 				break;
 			case 48u:
-				WordId = _1.ReadInt32();
+				WordId = p1.ReadInt32();
 				break;
 			}
 		}

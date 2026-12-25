@@ -11,43 +11,43 @@ public class NewPlayerGiftWareItem : StoreGiftWareItem
 	[AutoBind("./TimeRemainText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_timeRemain;
 
-	public override void ShowSurplus(GiftWareItemData _1)
+	public override void ShowSurplus(GiftWareItemData p1)
 	{
-		if (_1.HasEndSaleTime && !_1.SellOut)
+		if (p1.HasEndSaleTime && !p1.SellOut)
 		{
-			m_timeRemain.SetActiveSafely(_1: true);
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
-			text = (_1.EndSaleTime - PlayerContext.GetCurrServerTime()).Days + 1 + text;
-			string text2 = string.Format(StringTableId.StringTableId_OperationalActivityRemainTime.GetString(), text);
-			m_timeRemain.SetTextSafely(text2);
+			m_timeRemain.SetActiveSafely(p2: true);
+			string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
+			text = (p1.EndSaleTime - PlayerContext.GetCurrServerTime()).Days + 1 + text;
+			string p2 = string.Format(StringTableId.StringTableId_OperationalActivityRemainTime.GetString(), text);
+			m_timeRemain.SetTextSafely(p2);
 		}
 		else
 		{
-			m_timeRemain.SetActiveSafely(_1: false);
+			m_timeRemain.SetActiveSafely(p2: false);
 		}
-		if (_1.IsFixStoreItem && _1.IsNewPlayerLimitGift && PlayerContext.GamePlayer._0024uiD() < _1.PlayerBuyMinLevel)
+		if (p1.IsFixStoreItem && p1.IsNewPlayerLimitGift && PlayerContext.GamePlayer._0024wjD() < p1.PlayerBuyMinLevel)
 		{
 			m_commonUIState.SetToUIStateExtra("GreyFree");
 		}
 	}
 
-	protected override void UpdateNewState(GiftWareItemData _1)
+	protected override void UpdateNewState(GiftWareItemData p1)
 	{
-		int dayOfYear = UnnaturalTimeCalculator._0024YMb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
-		if (!GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, _1.ItemCfg.ID, out var _) && _1.ItemCfg.SpecialRedPoint != SpecialRedPointType.SpecialRedPointType_UntilGiftDescShow)
+		int dayOfYear = UnnaturalTimeCalculator._0024ENb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
+		if (!GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_NewPlayerLimitGift, p1.ItemCfg.ID, out var _) && p1.ItemCfg.SpecialRedPoint != SpecialRedPointType.SpecialRedPointType_UntilGiftDescShow)
 		{
-			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, _1.ItemCfg.ID);
-			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, _1.ItemCfg.ID, dayOfYear);
+			GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_NewPlayerLimitGift, p1.ItemCfg.ID);
+			GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_NewPlayerLimitGift, p1.ItemCfg.ID, dayOfYear);
 		}
 	}
 
-	protected override void UpdateNewState(GoldWareItemData _1)
+	protected override void UpdateNewState(GoldWareItemData p1)
 	{
-		int dayOfYear = UnnaturalTimeCalculator._0024YMb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
-		if (!GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, _1.itemfix.Cfg.ID, out var _))
+		int dayOfYear = UnnaturalTimeCalculator._0024ENb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
+		if (!GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, p1.itemfix.Cfg.ID, out var _))
 		{
-			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, _1.itemfix.Cfg.ID);
-			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, _1.itemfix.Cfg.ID, dayOfYear);
+			GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, p1.itemfix.Cfg.ID);
+			GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, p1.itemfix.Cfg.ID, dayOfYear);
 		}
 	}
 }

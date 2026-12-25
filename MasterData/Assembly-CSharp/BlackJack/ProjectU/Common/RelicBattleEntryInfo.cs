@@ -8,50 +8,50 @@ namespace BlackJack.ProjectU.Common;
 public class RelicBattleEntryInfo
 {
 	[CompilerGenerated]
-	private readonly int _0024AOA;
+	private readonly int _0024TOA;
 
 	[CompilerGenerated]
-	private readonly Dictionary<int, RelicBattleLevelInfo> _0024bOA;
+	private readonly Dictionary<int, RelicBattleLevelInfo> _0024uOA;
 
 	[CompilerGenerated]
-	private readonly Dictionary<int, int> _0024BOA;
+	private readonly Dictionary<int, int> _0024UOA;
 
 	[CompilerGenerated]
-	private int _0024cOA;
+	private int _0024vOA;
 
 	[CompilerGenerated]
-	private readonly Dictionary<int, int> _0024COA;
+	private readonly Dictionary<int, int> _0024VOA;
 
 	[CompilerGenerated]
-	private int _0024dOA;
+	private int _0024wOA;
 
 	[CompilerGenerated]
-	private int _0024DOA;
+	private int _0024WOA;
 
 	[CompilerGenerated]
-	private readonly Dictionary<int, int> _0024eOA;
+	private readonly Dictionary<int, int> _0024xOA;
 
 	[CompilerGenerated]
-	private int _0024EOA;
+	private int _0024XOA;
 
 	[CompilerGenerated]
-	private int _0024fOA;
+	private int _0024yOA;
 
 	[CompilerGenerated]
-	private DateTime _0024FOA;
+	private DateTime _0024YOA;
 
 	[CompilerGenerated]
-	private DateTime _0024gOA;
+	private DateTime _0024zOA;
 
 	[CompilerGenerated]
-	private readonly ConfigDataRelicBattleEntryInfo _0024GOA;
+	private readonly ConfigDataRelicBattleEntryInfo _0024ZOA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024AOA;
+			return _0024TOA;
 		}
 	}
 
@@ -60,7 +60,7 @@ public class RelicBattleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bOA;
+			return _0024uOA;
 		}
 	}
 
@@ -69,7 +69,7 @@ public class RelicBattleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BOA;
+			return _0024UOA;
 		}
 	}
 
@@ -78,12 +78,12 @@ public class RelicBattleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cOA;
+			return _0024vOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cOA = value;
+			_0024vOA = value;
 		}
 	}
 
@@ -92,7 +92,7 @@ public class RelicBattleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024COA;
+			return _0024VOA;
 		}
 	}
 
@@ -101,12 +101,12 @@ public class RelicBattleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024dOA;
+			return _0024wOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dOA = value;
+			_0024wOA = value;
 		}
 	}
 
@@ -115,12 +115,12 @@ public class RelicBattleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DOA;
+			return _0024WOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DOA = value;
+			_0024WOA = value;
 		}
 	}
 
@@ -129,7 +129,7 @@ public class RelicBattleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024eOA;
+			return _0024xOA;
 		}
 	}
 
@@ -138,12 +138,12 @@ public class RelicBattleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EOA;
+			return _0024XOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EOA = value;
+			_0024XOA = value;
 		}
 	}
 
@@ -152,12 +152,12 @@ public class RelicBattleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fOA;
+			return _0024yOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fOA = value;
+			_0024yOA = value;
 		}
 	}
 
@@ -166,12 +166,12 @@ public class RelicBattleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FOA;
+			return _0024YOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FOA = value;
+			_0024YOA = value;
 		}
 	}
 
@@ -180,12 +180,12 @@ public class RelicBattleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gOA;
+			return _0024zOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gOA = value;
+			_0024zOA = value;
 		}
 	}
 
@@ -194,28 +194,28 @@ public class RelicBattleEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GOA;
+			return _0024ZOA;
 		}
 	}
 
-	public RelicBattleEntryInfo(int _1)
+	public RelicBattleEntryInfo(int p1)
 	{
-		_0024AOA = _1;
-		_0024bOA = new Dictionary<int, RelicBattleLevelInfo>();
-		_0024BOA = new Dictionary<int, int>();
+		_0024TOA = p1;
+		_0024uOA = new Dictionary<int, RelicBattleLevelInfo>();
+		_0024UOA = new Dictionary<int, int>();
 		HisTotalDamageRank = 0;
-		_0024COA = new Dictionary<int, int>();
+		_0024VOA = new Dictionary<int, int>();
 		HisDamageRank = 0;
-		_0024eOA = new Dictionary<int, int>();
+		_0024xOA = new Dictionary<int, int>();
 		HisSkillRank = 0;
 		StartTime = DateTime.MinValue;
 		EndTime = DateTime.MinValue;
-		_0024GOA = ConfigDataLoader.Instance.GetConfigDataRelicBattleEntryInfo(_1);
+		_0024ZOA = ConfigDataLoader.Instance.GetConfigDataRelicBattleEntryInfo(p1);
 	}
 
-	public bool _0024iKb(DateTime _1)
+	public bool _0024olb(DateTime p1)
 	{
-		if (EndTime > _1)
+		if (EndTime > p1)
 		{
 			return false;
 		}
@@ -226,40 +226,40 @@ public class RelicBattleEntryInfo
 		return false;
 	}
 
-	public int _0024IKb(IEnumerable<int> _1)
+	public int _0024Olb(IEnumerable<int> p1)
 	{
 		int num = 0;
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			if (LevelInfos.TryGetValue(item, out var value))
 			{
-				num += value._0024KKb();
+				num += value._0024Qlb();
 			}
 		}
 		return num;
 	}
 
-	public int _0024jKb(int _1)
+	public int _0024plb(int p1)
 	{
-		if (!HisTotalDamage.TryGetValue(_1, out var value))
+		if (!HisTotalDamage.TryGetValue(p1, out var value))
 		{
 			return 0;
 		}
 		return value;
 	}
 
-	public int _0024JKb(int _1)
+	public int _0024Plb(int p1)
 	{
-		if (!HisDamage.TryGetValue(_1, out var value))
+		if (!HisDamage.TryGetValue(p1, out var value))
 		{
 			return 0;
 		}
 		return value;
 	}
 
-	public int _0024kKb(int _1)
+	public int _0024qlb(int p1)
 	{
-		if (!HisSkillDamage.TryGetValue(_1, out var value))
+		if (!HisSkillDamage.TryGetValue(p1, out var value))
 		{
 			return 0;
 		}

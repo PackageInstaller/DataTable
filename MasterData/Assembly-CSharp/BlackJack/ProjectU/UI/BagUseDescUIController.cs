@@ -62,34 +62,34 @@ public sealed class BagUseDescUIController : UIControllerBase
 
 	public event Action EventOnGet;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(BagItem _1, BagGiftUITask.ItemUseType _1, List<int> _1)
+	public void UpdateView(BagItem p1, BagGiftUITask.ItemUseType p2, List<int> p3)
 	{
-		m_itemCtrl.SetItemInfo(_1);
-		m_itemCtrl.SetActiveSafely(_1: true);
-		m_nameText.text = UIUtility.GetItemName(_1.m_itemId, _1.m_type);
-		m_desctText.text = UnderscoreLinkText.ReplaceLink(UIUtility.GetItemDesc(_1.m_itemId, _1.m_type));
-		m_valueText.text = BagUtilty.GetItemNum(_1.m_itemId, _1.m_type).ToString();
-		m_countValueGo.SetActiveSafely(!ShouldHideBagCount(_1.ItemConfig));
-		m_valueTextBg.SetActiveSafely(!ShouldHideBagCount(_1.ItemConfig));
-		m_buttonState.SetToUIStateExtra((_1 == BagGiftUITask.ItemUseType.Bag) ? "Get" : "Buy");
+		m_itemCtrl.SetItemInfo(p1);
+		m_itemCtrl.SetActiveSafely(p2: true);
+		m_nameText.text = UIUtility.GetItemName(p1.m_itemId, p1.m_type);
+		m_desctText.text = UnderscoreLinkText.ReplaceLink(UIUtility.GetItemDesc(p1.m_itemId, p1.m_type));
+		m_valueText.text = BagUtilty.GetItemNum(p1.m_itemId, p1.m_type).ToString();
+		m_countValueGo.SetActiveSafely(!ShouldHideBagCount(p1.ItemConfig));
+		m_valueTextBg.SetActiveSafely(!ShouldHideBagCount(p1.ItemConfig));
+		m_buttonState.SetToUIStateExtra((p2 == BagGiftUITask.ItemUseType.Bag) ? "Get" : "Buy");
 		ResetScrollViewToTop();
-		if (_1 != BagGiftUITask.ItemUseType.Store)
+		if (p2 != BagGiftUITask.ItemUseType.Store)
 		{
 			return;
 		}
-		if (_1.Count > 1)
+		if (p3.Count > 1)
 		{
-			m_buyValueTxt.text = _1.get_Item(1).ToString();
+			m_buyValueTxt.text = p3.get_Item(1).ToString();
 		}
-		if (_1.Count > 2)
+		if (p3.Count > 2)
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.get_Item(2));
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p3.get_Item(2));
 			if (configDataItemInfo != null)
 			{
 				m_buyIconImg.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
@@ -106,11 +106,11 @@ public sealed class BagUseDescUIController : UIControllerBase
 		m_itemCtrl = CommonItemIconUIController.CreateItemIcon(m_itemDummy.transform, null);
 	}
 
-	private bool ShouldHideBagCount(ConfigDataItemInfo _1)
+	private bool ShouldHideBagCount(ConfigDataItemInfo p1)
 	{
-		if (!_1.Hidden)
+		if (!p1.Hidden)
 		{
-			return _1.DirectUse;
+			return p1.DirectUse;
 		}
 		return true;
 	}

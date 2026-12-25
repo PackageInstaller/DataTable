@@ -108,12 +108,12 @@ public class EnScrollDrawUIController : UIControllerBase
 	{
 		if (m_uiStateCtrl != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateCtrl, "Show", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateCtrl, "Show", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 		}
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
@@ -121,12 +121,12 @@ public class EnScrollDrawUIController : UIControllerBase
 	{
 		if (m_uiStateCtrl != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateCtrl, "ShowFaster", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateCtrl, "ShowFaster", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 		}
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
@@ -149,19 +149,19 @@ public class EnScrollDrawUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateInfo(int _1)
+	public void UpdateInfo(int p1)
 	{
-		mActivityID = _1;
+		mActivityID = p1;
 		mCfg = null;
-		ILBEnchantmentScrollSelectOperationalActivityBase iLBEnchantmentScrollSelectOperationalActivityBase = OperateActivityUIUtil.GetActivityInfo(_1) as ILBEnchantmentScrollSelectOperationalActivityBase;
-		int num = iLBEnchantmentScrollSelectOperationalActivityBase?._0024FIe() ?? 0;
+		ILBEnchantmentScrollSelectOperationalActivityBase iLBEnchantmentScrollSelectOperationalActivityBase = OperateActivityUIUtil.GetActivityInfo(p1) as ILBEnchantmentScrollSelectOperationalActivityBase;
+		int num = iLBEnchantmentScrollSelectOperationalActivityBase?._0024UJe() ?? 0;
 		m_btnStateCtrl.SetToUIStateExtra((num > 0) ? "Free" : "Normal");
 		m_freeTxt.SetTextSafely(num.ToString());
 		if (iLBEnchantmentScrollSelectOperationalActivityBase != null)
 		{
-			int p = iLBEnchantmentScrollSelectOperationalActivityBase._0024QIe().OperationalActivityParms.get_Item(0).P1;
-			mCfg = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollSelectInfo(p);
-			m_txtCurTimes.text = iLBEnchantmentScrollSelectOperationalActivityBase._0024gIe().ToString();
+			int p2 = iLBEnchantmentScrollSelectOperationalActivityBase._0024Fke().OperationalActivityParms.get_Item(0).P1;
+			mCfg = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollSelectInfo(p2);
+			m_txtCurTimes.text = iLBEnchantmentScrollSelectOperationalActivityBase._0024vJe().ToString();
 		}
 		if (mCfg == null)
 		{
@@ -176,50 +176,50 @@ public class EnScrollDrawUIController : UIControllerBase
 			}
 			m_txtCost.text = mCfg.NeedItems.get_Item(0).Count.ToString();
 			m_imgCurrency.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
-			m_txtCurrency.text = PlayerContext.GamePlayer._0024Qtd(mCfg.NeedItems.get_Item(0).ItemId, mCfg.NeedItems.get_Item(0).ItemType).ToString();
+			m_txtCurrency.text = PlayerContext.GamePlayer._0024Sud(mCfg.NeedItems.get_Item(0).ItemId, mCfg.NeedItems.get_Item(0).ItemType).ToString();
 		}
-		List<BagItem> _2 = new List<BagItem>(3);
-		CommonLogicUtil.ConvertDropIdToBagItemBase(mCfg.Reward, out _2);
+		List<BagItem> p3 = new List<BagItem>(3);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(mCfg.Reward, out p3);
 		for (int i = 0; i < 4; i++)
 		{
 			BagItem it = null;
-			if (_2.Count > i)
+			if (p3.Count > i)
 			{
-				it = _2.get_Item(i);
+				it = p3.get_Item(i);
 			}
-			Image image = null;
+			Image p4 = null;
 			GameObject go = null;
 			switch (i)
 			{
 			case 0:
 				go = m_goItemUp1;
-				image = m_imgItemUp1;
+				p4 = m_imgItemUp1;
 				break;
 			case 1:
 				go = m_goItemUp2;
-				image = m_imgItemUp2;
+				p4 = m_imgItemUp2;
 				break;
 			case 2:
 				go = m_goItemUp3;
-				image = m_imgItemUp3;
+				p4 = m_imgItemUp3;
 				break;
 			case 3:
 				go = m_goItemUp4;
-				image = m_imgItemUp4;
+				p4 = m_imgItemUp4;
 				break;
 			}
 			if (it == null)
 			{
-				go.SetActiveSafely(_1: false);
+				go.SetActiveSafely(p2: false);
 				continue;
 			}
-			go.SetActiveSafely(_1: true);
+			go.SetActiveSafely(p2: true);
 			ConfigDataItemInfo itemConfig = it.ItemConfig;
 			if (itemConfig == null)
 			{
 				continue;
 			}
-			image.SetSpriteSafely(AssetUtility.GetSprite(itemConfig.ItemIcon));
+			p4.SetSpriteSafely(AssetUtility.GetSprite(itemConfig.ItemIcon));
 			ButtonEx componentInChildren = go.GetComponentInChildren<ButtonEx>(go);
 			if (componentInChildren != null)
 			{
@@ -230,24 +230,24 @@ public class EnScrollDrawUIController : UIControllerBase
 				});
 			}
 		}
-		bool _3 = false;
+		bool p5 = false;
 		for (int num2 = 0; num2 < mCfg.SelectTimesRewardInfos.Count; num2++)
 		{
 			int dropId = mCfg.SelectTimesRewardInfos.get_Item(num2).DropId;
 			int selectTimes = mCfg.SelectTimesRewardInfos.get_Item(num2).SelectTimes;
-			EnScrollDrawItemGet enScrollDrawItemGet = m_itemGetPool.Refresh(num2, out _3);
+			EnScrollDrawItemGet enScrollDrawItemGet = m_itemGetPool.Refresh(num2, out p5);
 			enScrollDrawItemGet.m_count.text = selectTimes.ToString();
-			int num3 = 2;
+			int p6 = 2;
 			enScrollDrawItemGet.OnGetAction = null;
 			if (iLBEnchantmentScrollSelectOperationalActivityBase != null)
 			{
-				if (iLBEnchantmentScrollSelectOperationalActivityBase._0024hIe(num2))
+				if (iLBEnchantmentScrollSelectOperationalActivityBase._0024wJe(num2))
 				{
-					num3 = 1;
+					p6 = 1;
 				}
-				else if (iLBEnchantmentScrollSelectOperationalActivityBase._0024gIe() >= selectTimes)
+				else if (iLBEnchantmentScrollSelectOperationalActivityBase._0024vJe() >= selectTimes)
 				{
-					num3 = 0;
+					p6 = 0;
 					int idx = num2;
 					enScrollDrawItemGet.OnGetAction = () =>
 					{
@@ -255,34 +255,34 @@ public class EnScrollDrawUIController : UIControllerBase
 					};
 				}
 			}
-			enScrollDrawItemGet.Show(dropId, num3);
+			enScrollDrawItemGet.Show(dropId, p6);
 		}
 		m_itemGetPool.DeactiveFrom(mCfg.SelectTimesRewardInfos.Count);
 	}
 
-	public void OnClickItemUP(BagItem _1, GameObject _1)
+	public void OnClickItemUP(BagItem p1, GameObject p2)
 	{
-		CommonUITask.Instance.ShowItemDescView(_1.m_type, _1.m_itemId, _1);
+		CommonUITask.Instance.ShowItemDescView(p1.m_type, p1.m_itemId, p2);
 	}
 
-	public void OnGetAccRwd(int _1)
+	public void OnGetAccRwd(int p1)
 	{
-		int _2 = 0;
-		if (!PlayerContext.GamePlayer._0024CzD(_1, out _2))
+		int p2 = 0;
+		if (!PlayerContext.GamePlayer._0024Eae(p1, out p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		EnScrollDrawAccRedNetTask enScrollDrawAccRedNetTask = new EnScrollDrawAccRedNetTask(_1);
+		EnScrollDrawAccRedNetTask enScrollDrawAccRedNetTask = new EnScrollDrawAccRedNetTask(p1);
 		enScrollDrawAccRedNetTask.EventOnStop += (Task task) =>
 		{
 			EnScrollDrawAccRedNetTask enScrollDrawAccRedNetTask2 = task as EnScrollDrawAccRedNetTask;
 			if (enScrollDrawAccRedNetTask2.Result == 0)
 			{
-				HideTrail(_1: true);
-				ShowRewardUITask.StartUITask(enScrollDrawAccRedNetTask2.rewardItems, _1: false, () =>
+				HideTrail(p1: true);
+				ShowRewardUITask.StartUITask(enScrollDrawAccRedNetTask2.rewardItems, p2: false, () =>
 				{
-					HideTrail(_1: false);
+					HideTrail(p1: false);
 				});
 				UpdateInfo(mActivityID);
 			}
@@ -294,9 +294,9 @@ public class EnScrollDrawUIController : UIControllerBase
 		enScrollDrawAccRedNetTask.Start();
 	}
 
-	public void HideTrail(bool _1)
+	public void HideTrail(bool p1)
 	{
-		m_goTrail1.SetActiveSafely(!_1);
-		m_goTrail2.SetActiveSafely(!_1);
+		m_goTrail1.SetActiveSafely(!p1);
+		m_goTrail2.SetActiveSafely(!p1);
 	}
 }

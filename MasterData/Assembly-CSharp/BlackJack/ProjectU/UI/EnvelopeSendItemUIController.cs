@@ -62,11 +62,11 @@ public class EnvelopeSendItemUIController : UIControllerBase
 
 	public event Action<EnvelopeSendItemUIController> OnActionClick;
 
-	public void ShowItem(UserSummary _1, int _1, int _1)
+	public void ShowItem(UserSummary p1, int p2, int p3)
 	{
-		m_askWordId = _1;
-		m_userSummary = _1;
-		m_hasCount = _1;
+		m_askWordId = p2;
+		m_userSummary = p1;
+		m_hasCount = p3;
 		ShowInternal();
 	}
 

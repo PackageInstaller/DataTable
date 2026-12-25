@@ -6,17 +6,17 @@ public class CondBufFilterBase
 {
 	protected readonly IBattleCompOwner m_owner;
 
-	private readonly List<int> _0024rV = new List<int>();
+	private readonly List<int> _0024Hw = new List<int>();
 
-	public CondBufFilterBase(IBattleCompOwner _1, List<int> _1)
+	public CondBufFilterBase(IBattleCompOwner p1, List<int> p2)
 	{
-		m_owner = _1;
-		_0024rV.AddRange(_1);
+		m_owner = p1;
+		_0024Hw.AddRange(p2);
 	}
 
-	public IEnumerable<int> _0024FzA()
+	public IEnumerable<int> _0024kZA()
 	{
-		foreach (int item in _0024rV)
+		foreach (int item in _0024Hw)
 		{
 			yield return item;
 		}

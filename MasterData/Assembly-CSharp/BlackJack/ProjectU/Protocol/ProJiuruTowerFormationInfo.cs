@@ -54,12 +54,12 @@ public sealed class ProJiuruTowerFormationInfo : IMessage<ProJiuruTowerFormation
 	}
 
 	[DebuggerNonUserCode]
-	public ProJiuruTowerFormationInfo(ProJiuruTowerFormationInfo _1)
+	public ProJiuruTowerFormationInfo(ProJiuruTowerFormationInfo p1)
 		: this()
 	{
-		SubLevelId_ = _1.SubLevelId_;
-		Formations_ = _1.Formations_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SubLevelId_ = p1.SubLevelId_;
+		Formations_ = p1.Formations_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProJiuruTowerFormationInfo : IMessage<ProJiuruTowerFormation
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProJiuruTowerFormationInfo);
+		return Equals(p1 as ProJiuruTowerFormationInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProJiuruTowerFormationInfo _1)
+	public bool Equals(ProJiuruTowerFormationInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SubLevelId != _1.SubLevelId)
+		if (SubLevelId != p1.SubLevelId)
 		{
 			return false;
 		}
-		if (!Formations_.Equals(_1.Formations_))
+		if (!Formations_.Equals(p1.Formations_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProJiuruTowerFormationInfo : IMessage<ProJiuruTowerFormation
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SubLevelId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SubLevelId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SubLevelId);
 		}
-		Formations_.WriteTo(_1, _repeated_Formations_codec);
+		Formations_.WriteTo(p1, _repeated_Formations_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,36 +150,36 @@ public sealed class ProJiuruTowerFormationInfo : IMessage<ProJiuruTowerFormation
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProJiuruTowerFormationInfo _1)
+	public void MergeFrom(ProJiuruTowerFormationInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SubLevelId != 0)
+			if (p1.SubLevelId != 0)
 			{
-				SubLevelId = _1.SubLevelId;
+				SubLevelId = p1.SubLevelId;
 			}
-			Formations_.Add(_1.Formations_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Formations_.Add(p1.Formations_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SubLevelId = _1.ReadInt32();
+				SubLevelId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				Formations_.AddEntriesFrom(_1, _repeated_Formations_codec);
+				Formations_.AddEntriesFrom(p1, _repeated_Formations_codec);
 				break;
 			}
 		}

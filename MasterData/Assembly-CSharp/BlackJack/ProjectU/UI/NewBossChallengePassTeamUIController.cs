@@ -133,27 +133,27 @@ public class NewBossChallengePassTeamUIController : UIControllerBase
 		m_easyObjectPool.GetPoolInfoByName("RankItem").prefab = m_passTeamItem;
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
-		m_passTeamItem.SetActiveSafely(_1: false);
+		m_passTeamItem.SetActiveSafely(p2: false);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("RankItem" != _1))
+		if (!("RankItem" != p1))
 		{
-			_1.GetComponent<BossChallengePassTeamItemUIController>().Init(OnRewardItemFill, OnHeroItemClick);
+			p2.GetComponent<BossChallengePassTeamItemUIController>().Init(OnRewardItemFill, OnHeroItemClick);
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(UserSummary _1, object _1, RankingListType _1)
+	public void UpdatePanel(UserSummary p1, object p2, RankingListType p3)
 	{
-		m_resultInfo = _1;
-		m_rankType = _1;
-		int currChannelIdFromUserId = CommonUtility.GetCurrChannelIdFromUserId(_1.UserId);
+		m_resultInfo = p2;
+		m_rankType = p3;
+		int currChannelIdFromUserId = CommonUtility.GetCurrChannelIdFromUserId(p1.UserId);
 		foreach (LoginUIServerInfo.ServerInfo server in LoginUITask.ServerList)
 		{
 			if (server.m_bornChannelId == currChannelIdFromUserId)
@@ -163,8 +163,8 @@ public class NewBossChallengePassTeamUIController : UIControllerBase
 			}
 		}
 		UpdateLevelTip();
-		m_nameText.text = _1.Name;
-		UIUtility.SetPlayerHead(_1, m_charImage, m_rarityImage, m_headFrameDummy.transform, _1: false);
+		m_nameText.text = p1.Name;
+		UIUtility.SetPlayerHead(p1, m_charImage, m_rarityImage, m_headFrameDummy.transform, p5: false);
 		m_roundText.text = ResultRound.ToString();
 		m_scrollRect.totalCount = ResultLevelInfoCount;
 		m_scrollRect.RefillCells();
@@ -174,47 +174,47 @@ public class NewBossChallengePassTeamUIController : UIControllerBase
 	{
 		if (m_resultInfo is BossChallengeExResultInfo || m_rankType == RankingListType.RankingListType_BossChallengeExTotalScore)
 		{
-			m_levelText.SetActiveSafely(_1: true);
+			m_levelText.SetActiveSafely(p2: true);
 			m_levelText.text = ResultLevelString;
-			m_centerLevelTipText.SetActiveSafely(_1: true);
-			m_centerLevelTipText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordDifficulty), string.Empty);
-			m_barLevelTipText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XuanYuanSwordDifficulty), string.Empty);
+			m_centerLevelTipText.SetActiveSafely(p2: true);
+			m_centerLevelTipText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XuanYuanSwordDifficulty), string.Empty);
+			m_barLevelTipText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XuanYuanSwordDifficulty), string.Empty);
 		}
 		if (m_resultInfo is CliqueChallengeScoreInfoFacade || JianghuPracticeUtil.SwitchRankTypeToCliqueChallengeType(m_rankType) != 0)
 		{
-			m_levelText.SetActiveSafely(_1: false);
-			m_centerLevelTipText.SetActiveSafely(_1: true);
+			m_levelText.SetActiveSafely(p2: false);
+			m_centerLevelTipText.SetActiveSafely(p2: true);
 			m_centerLevelTipText.text = ResultLevelString;
-			m_barLevelTipText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JianghuRankPassTeamLevelTip));
+			m_barLevelTipText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_JianghuRankPassTeamLevelTip));
 		}
 	}
 
-	private void OnRewardItemFill(UIControllerBase _1)
+	private void OnRewardItemFill(UIControllerBase p1)
 	{
-		BossChallengePassTeamItemUIController bossChallengePassTeamItemUIController = _1 as BossChallengePassTeamItemUIController;
+		BossChallengePassTeamItemUIController bossChallengePassTeamItemUIController = p1 as BossChallengePassTeamItemUIController;
 		if (!(bossChallengePassTeamItemUIController == null) && m_resultInfo != null)
 		{
 			bossChallengePassTeamItemUIController.UpdateItem(ResultLevelInfo(bossChallengePassTeamItemUIController.m_scrollCtrl.ItemIndex));
 		}
 	}
 
-	private void OnHeroItemClick(CharSimpleInfo _1)
+	private void OnHeroItemClick(CharSimpleInfo p1)
 	{
 		if (EventOnHeroItemClick != null)
 		{
-			EventOnHeroItemClick(_1);
+			EventOnHeroItemClick(p1);
 		}
 	}
 
-	private object ResultLevelInfo(int _1)
+	private object ResultLevelInfo(int p1)
 	{
 		if (m_resultInfo is BossChallengeExResultInfo bossChallengeExResultInfo)
 		{
-			return bossChallengeExResultInfo.LevelInfos.get_Item(_1);
+			return bossChallengeExResultInfo.LevelInfos.get_Item(p1);
 		}
 		if (m_resultInfo is CliqueChallengeScoreInfoFacade cliqueChallengeScoreInfoFacade)
 		{
-			return cliqueChallengeScoreInfoFacade.ChallengeHighestScoreLevelInfos.get_Item(_1);
+			return cliqueChallengeScoreInfoFacade.ChallengeHighestScoreLevelInfos.get_Item(p1);
 		}
 		return null;
 	}

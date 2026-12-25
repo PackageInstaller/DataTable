@@ -31,20 +31,20 @@ public class BattleResultBotGame : BattleResultLocal
 	protected override void OnStartResult()
 	{
 		m_levelId = 0;
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
 		if (botGameGSEntryInfo != null)
 		{
 			m_collection.preTotalBossDamage = botGameGSEntryInfo.HisBattleScore;
 			if (BattleStaticVar.battleType == BattleType.BattleType_BotGame || BattleStaticVar.battleType == BattleType.BattleType_BotGameOldWorld)
 			{
-				m_collection.botGameBattleResultContext = BotGameBattleResultContext.CreateSnapshot(botGameGSEntryInfo.EntryId, GameStaticVar.gamePlayer._0024gyD(), (botGameGSEntryInfo.DisplayInfo != null) ? botGameGSEntryInfo.DisplayInfo.FormationPosInfos : null, m_collection.isWin);
+				m_collection.botGameBattleResultContext = BotGameBattleResultContext.CreateSnapshot(botGameGSEntryInfo.EntryId, GameStaticVar.gamePlayer._0024izD(), (botGameGSEntryInfo.DisplayInfo != null) ? botGameGSEntryInfo.DisplayInfo.FormationPosInfos : null, m_collection.isWin);
 				if (m_collection.botGameBattleResultContext != null)
 				{
 					foreach (CharSimplestInfo formationInfo in m_collection.botGameBattleResultContext.FormationInfos)
 					{
-						if (GameStaticVar.gamePlayer._0024GsD(BotGameUtility.GetCurEquipSeparatorType(), formationInfo.CharId) is StaticActor staticActor)
+						if (GameStaticVar.gamePlayer._0024ItD(BotGameUtility.GetCurEquipSeparatorType(), formationInfo.CharId) is StaticActor staticActor)
 						{
-							formationInfo.SkinId = staticActor._0024NIC();
+							formationInfo.SkinId = staticActor._0024JJC();
 						}
 					}
 				}
@@ -71,10 +71,10 @@ public class BattleResultBotGame : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
 		NetWorkTaskBase netWorkTaskBase = null;
-		netWorkTaskBase = ((BattleStaticVar.battleType != BattleType.BattleType_BotGameReward && BattleStaticVar.battleType != BattleType.BattleType_BotGameRewardOldWorld) ? ((NetWorkTaskBase)(_1 as BotGameBattleStartNetTask)) : ((NetWorkTaskBase)(_1 as BotGameReBattleStartNetTask)));
+		netWorkTaskBase = ((BattleStaticVar.battleType != BattleType.BattleType_BotGameReward && BattleStaticVar.battleType != BattleType.BattleType_BotGameRewardOldWorld) ? ((NetWorkTaskBase)(p1 as BotGameBattleStartNetTask)) : ((NetWorkTaskBase)(p1 as BotGameReBattleStartNetTask)));
 		if (netWorkTaskBase != null)
 		{
 			HandleRestartBattleNetTask(netWorkTaskBase.IsNetworkError, netWorkTaskBase.Result);

@@ -4,61 +4,61 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerXiyouBase
 {
-	bool _0024hae(int _1, int _1, int _1, int _1, out int _1);
+	bool _0024jbe(int p1, int p2, int p3, int p4, out int p5);
 
-	bool _0024Hae(out int _1);
+	bool _0024Jbe(out int p1);
 
-	bool _0024iae(int _1, out int _1);
+	bool _0024kbe(int p1, out int p2);
 
-	bool _0024Iae(int _1, List<int> _1, out int _1);
+	bool _0024Kbe(int p1, List<int> p2, out int p3);
 
-	bool _0024jae(List<XiyouGetRewardReqParam> _1, out int _1);
+	bool _0024lbe(List<XiyouGetRewardReqParam> p1, out int p2);
 
-	bool _0024GFe(int _1, out int _1);
+	bool _0024rGe(int p1, out int p2);
 
-	bool _0024hFe(BattleRecord _1, out int _1);
+	bool _0024RGe(BattleRecord p1, out int p2);
 
-	bool _0024Jae(int _1, List<int> _1, out int _1);
+	bool _0024Lbe(int p1, List<int> p2, out int p3);
 
-	bool _0024kae(int _1, out int _1);
+	bool _0024mbe(int p1, out int p2);
 
-	bool _0024Kae(List<int> _1, out int _1);
+	bool _0024Mbe(List<int> p1, out int p2);
 
-	XiyouGameInfo _0024lae();
+	XiyouGameInfo _0024nbe();
 
-	XiyouGlobalInfo _0024Lae(int _1);
+	XiyouGlobalInfo _0024Nbe(int p1);
 
-	IEnumerable<int> _0024mae(int _1);
+	IEnumerable<int> _0024obe(int p1);
 
-	IEnumerable<int> _0024Mae(int _1);
+	IEnumerable<int> _0024Obe(int p1);
 
-	IEnumerable<int> _0024nae(int _1);
+	IEnumerable<int> _0024pbe(int p1);
 
-	bool _0024HFe(int _1, out int _1);
+	bool _0024sGe(int p1, out int p2);
 
-	bool _0024iFe(int _1, out int _1);
+	bool _0024SGe(int p1, out int p2);
 
-	IEnumerable<XiyouGameRecordInfo> _0024IFe();
+	IEnumerable<XiyouGameRecordInfo> _0024tGe();
 
-	XiyouGameRecordInfo _0024jFe(int _1);
+	XiyouGameRecordInfo _0024TGe(int p1);
 
-	bool _0024JFe();
+	bool _0024uGe();
 
-	bool _0024kFe(int _1);
+	bool _0024UGe(int p1);
 
-	IEnumerable<XiyouBossBattleInfo> _0024KFe();
+	IEnumerable<XiyouBossBattleInfo> _0024vGe();
 
-	bool _0024lFe(int _1, int _1, out int _1);
+	bool _0024VGe(int p1, int p2, out int p3);
 
-	bool _0024LFe(BattleRecord _1, out int _1);
+	bool _0024wGe(BattleRecord p1, out int p2);
 
-	int _0024mFe(int _1);
+	int _0024WGe(int p1);
 
-	bool _0024MFe(int _1, out int _1);
+	bool _0024xGe(int p1, out int p2);
 
-	void _0024nFe(int _1);
+	void _0024XGe(int p1);
 
-	bool _0024NFe(int _1, out int _1);
+	bool _0024yGe(int p1, out int p2);
 
-	int _0024oFe();
+	int _0024YGe();
 }

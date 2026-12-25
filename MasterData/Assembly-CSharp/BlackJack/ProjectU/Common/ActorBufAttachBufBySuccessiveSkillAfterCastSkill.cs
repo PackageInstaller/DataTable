@@ -4,68 +4,68 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufAttachBufBySuccessiveSkillAfterCastSkill : ActorBufTriggerable
 {
-	private int _0024EH;
+	private int _0024fH;
 
-	public ActorBufAttachBufBySuccessiveSkillAfterCastSkill(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAttachBufBySuccessiveSkillAfterCastSkill(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override void _0024SkC(ActorBufBase _1)
+	public override void _0024qlC(ActorBufBase p1)
 	{
-		base._0024SkC(_1);
-		if (_1 is ActorBufAttachBufBySuccessiveSkillAfterCastSkill actorBufAttachBufBySuccessiveSkillAfterCastSkill)
+		base._0024qlC(p1);
+		if (p1 is ActorBufAttachBufBySuccessiveSkillAfterCastSkill actorBufAttachBufBySuccessiveSkillAfterCastSkill)
 		{
-			_0024EH = actorBufAttachBufBySuccessiveSkillAfterCastSkill._0024EH;
+			_0024fH = actorBufAttachBufBySuccessiveSkillAfterCastSkill._0024fH;
 		}
 	}
 
-	public override bool _0024tkC()
+	public override bool _0024QlC()
 	{
-		if (!_0024Qk(out var ))
+		if (!_0024Qk(out var p))
 		{
 			return false;
 		}
-		if (_0024EH == 0)
+		if (_0024fH == 0)
 		{
-			if (!_0024sMC())
+			if (!_0024QNC())
 			{
 				return false;
 			}
-			_0024EH = ._0024xGA();
+			_0024fH = p._0024LhA();
 			return false;
 		}
-		return base._0024tkC();
+		return base._0024QlC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		ActorSkillBase ;
-		return _0024Qk(out );
+		ActorSkillBase p;
+		return _0024Qk(out p);
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		if (_0024Qk(out var ))
+		if (_0024Qk(out var p))
 		{
-			int num = ._0024xGA();
-			int num2 = ((_0024EH == num) ? _0024rk() : _0024Rk());
-			_0024EH = num;
-			m_owner._0024Cab();
-			ActorBufTriggerHelper._0024Xu(m_owner, num2, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
-			m_owner._0024Cab();
+			int num = p._0024LhA();
+			int p2 = ((_0024fH == num) ? _0024rk() : _0024Rk());
+			_0024fH = num;
+			m_owner._0024hAb();
+			ActorBufTriggerHelper._0024zu(m_owner, p2, 1, -1, BufSrcType.BuffApply, m_owner, null, this);
+			m_owner._0024hAb();
 		}
 	}
 
 	public int _0024qk()
 	{
-		return _0024EH;
+		return _0024fH;
 	}
 
-	private bool _0024Qk(out ActorSkillBase _1)
+	private bool _0024Qk(out ActorSkillBase p1)
 	{
-		_1 = null;
-		FightCtx fightCtx = _0024El()._0024Udd();
+		p1 = null;
+		FightCtx fightCtx = _0024El()._0024Wed();
 		if (fightCtx == null)
 		{
 			return false;
@@ -75,11 +75,11 @@ public class ActorBufAttachBufBySuccessiveSkillAfterCastSkill : ActorBufTriggera
 		{
 			return false;
 		}
-		if (currentContextSkill._0024ysC() != m_owner || currentContextSkill._0024LSC() || currentContextSkill._0024ACA() || currentContextSkill._0024VdA())
+		if (currentContextSkill._0024WtC() != m_owner || currentContextSkill._0024kTC() || currentContextSkill._0024FCA() || currentContextSkill._0024ADA())
 		{
 			return false;
 		}
-		_1 = currentContextSkill;
+		p1 = currentContextSkill;
 		return true;
 	}
 

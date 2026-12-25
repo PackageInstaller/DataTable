@@ -5,26 +5,26 @@ namespace BlackJack.ProjectU.Common;
 public class LogicEventBufIsTrigger : LogicEvent
 {
 	[CompilerGenerated]
-	private ActorBufBase _0024kK;
+	private ActorBufBase _0024KK;
 
 	public ActorBufBase Buf
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024kK;
+			return _0024KK;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024kK = value;
+			_0024KK = value;
 		}
 	}
 
-	public LogicEventBufIsTrigger(ActorBufBase _1)
+	public LogicEventBufIsTrigger(ActorBufBase p1)
 	{
 		m_eventCategory = LogicEventCategory.LogicEventCategory_Skill;
 		m_eventId = LogicEventIDDefine.LogicEventIDDefine_BufIsTrigger;
-		Buf = _1;
+		Buf = p1;
 	}
 }

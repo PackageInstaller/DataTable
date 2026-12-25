@@ -14,14 +14,14 @@ public class TurnTableOB1UIController : UIControllerBase
 	[AutoBind("./Detail/RT/WishRewardGroup/HeroImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_heroImage;
 
-	public void UpdateHeadImage(ulong _1)
+	public void UpdateHeadImage(ulong p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = projectUPlayerContext.GamePlayer._0024vYD(_1);
-		ActivityParam activityParam = ((iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024QIe() != null && iLBOperationalActivityBase._0024QIe().OperationalActivityParms != null && iLBOperationalActivityBase._0024QIe().OperationalActivityParms.Count > 0) ? iLBOperationalActivityBase._0024QIe().OperationalActivityParms.get_Item(0) : null);
+		ILBOperationalActivityBase iLBOperationalActivityBase = projectUPlayerContext.GamePlayer._0024xZD(p1);
+		ActivityParam activityParam = ((iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024Fke() != null && iLBOperationalActivityBase._0024Fke().OperationalActivityParms != null && iLBOperationalActivityBase._0024Fke().OperationalActivityParms.Count > 0) ? iLBOperationalActivityBase._0024Fke().OperationalActivityParms.get_Item(0) : null);
 		if (activityParam != null && activityParam.P3 > 0)
 		{
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(activityParam.P3);
@@ -32,7 +32,7 @@ public class TurnTableOB1UIController : UIControllerBase
 		}
 		else
 		{
-			m_heroImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(projectUPlayerContext.GamePlayer._0024wiD(), 0L));
+			m_heroImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadIconNameByHeadIcon(projectUPlayerContext.GamePlayer._0024yjD(), 0L));
 		}
 	}
 }

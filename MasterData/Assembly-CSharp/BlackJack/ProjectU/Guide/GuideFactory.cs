@@ -5,9 +5,9 @@ namespace BlackJack.ProjectU.Guide;
 
 public static class GuideFactory
 {
-	public static GuideTrigger CreateGuideTrigger(UserGuideTriggerType _1)
+	public static GuideTrigger CreateGuideTrigger(UserGuideTriggerType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			UserGuideTriggerType.UserGuideTriggerType_BattleActorActionEnded => (GuideTrigger)Singleton<ClassPoolManager>.Instance.Fetch<GuideTriggerBattleActorActionEnded>(), 
 			UserGuideTriggerType.UserGuideTriggerType_BattleActorMoveEnded => Singleton<ClassPoolManager>.Instance.Fetch<GuideTriggerBattleActorMoveEnded>(), 
@@ -42,9 +42,9 @@ public static class GuideFactory
 		};
 	}
 
-	public static GuideAction CreateGuideAction(UserGuideTriggerActionType _1)
+	public static GuideAction CreateGuideAction(UserGuideTriggerActionType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			UserGuideTriggerActionType.UserGuideTriggerActionType_BattleCameraLookPos => (GuideAction)Singleton<ClassPoolManager>.Instance.Fetch<GuideActionBattleCameraLookPos>(), 
 			UserGuideTriggerActionType.UserGuideTriggerActionType_BlockTeamActiveProcess => Singleton<ClassPoolManager>.Instance.Fetch<GuideActionBlockTeamActiveProcess>(), 

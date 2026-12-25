@@ -105,15 +105,15 @@ public sealed class TearlessGateBattleStartAck : IMessage<TearlessGateBattleStar
 	}
 
 	[DebuggerNonUserCode]
-	public TearlessGateBattleStartAck(TearlessGateBattleStartAck _1)
+	public TearlessGateBattleStartAck(TearlessGateBattleStartAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		Pos_ = ((_1.Pos_ != null) ? _1.Pos_.Clone() : null);
-		UsedBattleActiveItems_ = _1.UsedBattleActiveItems_.Clone();
-		ChooseIndex_ = _1.ChooseIndex_;
-		BattleBeginInfo_ = ((_1.BattleBeginInfo_ != null) ? _1.BattleBeginInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		Pos_ = ((p1.Pos_ != null) ? p1.Pos_.Clone() : null);
+		UsedBattleActiveItems_ = p1.UsedBattleActiveItems_.Clone();
+		ChooseIndex_ = p1.ChooseIndex_;
+		BattleBeginInfo_ = ((p1.BattleBeginInfo_ != null) ? p1.BattleBeginInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class TearlessGateBattleStartAck : IMessage<TearlessGateBattleStar
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TearlessGateBattleStartAck);
+		return Equals(p1 as TearlessGateBattleStartAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TearlessGateBattleStartAck _1)
+	public bool Equals(TearlessGateBattleStartAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!object.Equals(Pos, _1.Pos))
+		if (!object.Equals(Pos, p1.Pos))
 		{
 			return false;
 		}
-		if (!UsedBattleActiveItems_.Equals(_1.UsedBattleActiveItems_))
+		if (!UsedBattleActiveItems_.Equals(p1.UsedBattleActiveItems_))
 		{
 			return false;
 		}
-		if (ChooseIndex != _1.ChooseIndex)
+		if (ChooseIndex != p1.ChooseIndex)
 		{
 			return false;
 		}
-		if (!object.Equals(BattleBeginInfo, _1.BattleBeginInfo))
+		if (!object.Equals(BattleBeginInfo, p1.BattleBeginInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class TearlessGateBattleStartAck : IMessage<TearlessGateBattleStar
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (Pos_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(Pos);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(Pos);
 		}
-		UsedBattleActiveItems_.WriteTo(_1, _repeated_UsedBattleActiveItems_codec);
+		UsedBattleActiveItems_.WriteTo(p1, _repeated_UsedBattleActiveItems_codec);
 		if (ChooseIndex != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ChooseIndex);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ChooseIndex);
 		}
 		if (BattleBeginInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(BattleBeginInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(BattleBeginInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,74 +255,74 @@ public sealed class TearlessGateBattleStartAck : IMessage<TearlessGateBattleStar
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TearlessGateBattleStartAck _1)
+	public void MergeFrom(TearlessGateBattleStartAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.Pos_ != null)
+		if (p1.Pos_ != null)
 		{
 			if (Pos_ == null)
 			{
 				Pos_ = new ProGrid2D();
 			}
-			Pos.MergeFrom(_1.Pos);
+			Pos.MergeFrom(p1.Pos);
 		}
-		UsedBattleActiveItems_.Add(_1.UsedBattleActiveItems_);
-		if (_1.ChooseIndex != 0)
+		UsedBattleActiveItems_.Add(p1.UsedBattleActiveItems_);
+		if (p1.ChooseIndex != 0)
 		{
-			ChooseIndex = _1.ChooseIndex;
+			ChooseIndex = p1.ChooseIndex;
 		}
-		if (_1.BattleBeginInfo_ != null)
+		if (p1.BattleBeginInfo_ != null)
 		{
 			if (BattleBeginInfo_ == null)
 			{
 				BattleBeginInfo_ = new ProBattleBeginInfo();
 			}
-			BattleBeginInfo.MergeFrom(_1.BattleBeginInfo);
+			BattleBeginInfo.MergeFrom(p1.BattleBeginInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
 				if (Pos_ == null)
 				{
 					Pos_ = new ProGrid2D();
 				}
-				_1.ReadMessage(Pos_);
+				p1.ReadMessage(Pos_);
 				break;
 			case 24u:
 			case 26u:
-				UsedBattleActiveItems_.AddEntriesFrom(_1, _repeated_UsedBattleActiveItems_codec);
+				UsedBattleActiveItems_.AddEntriesFrom(p1, _repeated_UsedBattleActiveItems_codec);
 				break;
 			case 32u:
-				ChooseIndex = _1.ReadInt32();
+				ChooseIndex = p1.ReadInt32();
 				break;
 			case 42u:
 				if (BattleBeginInfo_ == null)
 				{
 					BattleBeginInfo_ = new ProBattleBeginInfo();
 				}
-				_1.ReadMessage(BattleBeginInfo_);
+				p1.ReadMessage(BattleBeginInfo_);
 				break;
 			}
 		}

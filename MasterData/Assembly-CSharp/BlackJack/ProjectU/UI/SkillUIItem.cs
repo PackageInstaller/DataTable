@@ -17,17 +17,17 @@ public class SkillUIItem : UIControllerBase
 	[AutoBind("./PassiveTag", AutoBindAttribute.InitState.NotInit, false)]
 	protected GameObject m_passiveTag;
 
-	public void UpdateInfo(string _1, SkillTypeEnum _1, IStaticActor _1 = null, BattleActorInfo _1 = null)
+	public void UpdateInfo(string p1, SkillTypeEnum p2, IStaticActor p3 = null, BattleActorInfo p4 = null)
 	{
-		_1 = ((_1 != null) ? CommonUtility.GetEffectSkinSkillIcon(_1.BattleActor, _1) : CommonUtility.GetEffectSkinSkillIcon(_1, _1));
-		m_icon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(_1);
-		m_icon.SetActiveSafely(_1: true);
-		m_passiveTag.SetActiveSafely(_1 == SkillTypeEnum.PassiveSkill);
+		p1 = ((p4 != null) ? CommonUtility.GetEffectSkinSkillIcon(p4.BattleActor, p1) : CommonUtility.GetEffectSkinSkillIcon(p3, p1));
+		m_icon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(p1);
+		m_icon.SetActiveSafely(p2: true);
+		m_passiveTag.SetActiveSafely(p2 == SkillTypeEnum.PassiveSkill);
 	}
 
 	public void Hide()
 	{
-		m_icon.SetActiveSafely(_1: false);
-		m_passiveTag.SetActiveSafely(_1: false);
+		m_icon.SetActiveSafely(p2: false);
+		m_passiveTag.SetActiveSafely(p2: false);
 	}
 }

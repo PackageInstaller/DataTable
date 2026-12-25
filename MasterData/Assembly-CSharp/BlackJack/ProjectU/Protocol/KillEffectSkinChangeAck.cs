@@ -112,15 +112,15 @@ public sealed class KillEffectSkinChangeAck : IMessage<KillEffectSkinChangeAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public KillEffectSkinChangeAck(KillEffectSkinChangeAck _1)
+	public KillEffectSkinChangeAck(KillEffectSkinChangeAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		CharacterId_ = _1.CharacterId_;
-		KillEffectId_ = _1.KillEffectId_;
-		IsEquip_ = _1.IsEquip_;
-		DisplacedCharId_ = _1.DisplacedCharId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		CharacterId_ = p1.CharacterId_;
+		KillEffectId_ = p1.KillEffectId_;
+		IsEquip_ = p1.IsEquip_;
+		DisplacedCharId_ = p1.DisplacedCharId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class KillEffectSkinChangeAck : IMessage<KillEffectSkinChangeAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as KillEffectSkinChangeAck);
+		return Equals(p1 as KillEffectSkinChangeAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(KillEffectSkinChangeAck _1)
+	public bool Equals(KillEffectSkinChangeAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (KillEffectId != _1.KillEffectId)
+		if (KillEffectId != p1.KillEffectId)
 		{
 			return false;
 		}
-		if (IsEquip != _1.IsEquip)
+		if (IsEquip != p1.IsEquip)
 		{
 			return false;
 		}
-		if (DisplacedCharId != _1.DisplacedCharId)
+		if (DisplacedCharId != p1.DisplacedCharId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class KillEffectSkinChangeAck : IMessage<KillEffectSkinChangeAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CharacterId);
 		}
 		if (KillEffectId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(KillEffectId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(KillEffectId);
 		}
 		if (IsEquip)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsEquip);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsEquip);
 		}
 		if (DisplacedCharId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DisplacedCharId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DisplacedCharId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class KillEffectSkinChangeAck : IMessage<KillEffectSkinChangeAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(KillEffectSkinChangeAck _1)
+	public void MergeFrom(KillEffectSkinChangeAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.CharacterId != 0)
+			if (p1.CharacterId != 0)
 			{
-				CharacterId = _1.CharacterId;
+				CharacterId = p1.CharacterId;
 			}
-			if (_1.KillEffectId != 0)
+			if (p1.KillEffectId != 0)
 			{
-				KillEffectId = _1.KillEffectId;
+				KillEffectId = p1.KillEffectId;
 			}
-			if (_1.IsEquip)
+			if (p1.IsEquip)
 			{
-				IsEquip = _1.IsEquip;
+				IsEquip = p1.IsEquip;
 			}
-			if (_1.DisplacedCharId != 0)
+			if (p1.DisplacedCharId != 0)
 			{
-				DisplacedCharId = _1.DisplacedCharId;
+				DisplacedCharId = p1.DisplacedCharId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 24u:
-				KillEffectId = _1.ReadInt32();
+				KillEffectId = p1.ReadInt32();
 				break;
 			case 32u:
-				IsEquip = _1.ReadBool();
+				IsEquip = p1.ReadBool();
 				break;
 			case 40u:
-				DisplacedCharId = _1.ReadInt32();
+				DisplacedCharId = p1.ReadInt32();
 				break;
 			}
 		}

@@ -54,12 +54,12 @@ public sealed class SBSectGetAllChallengeReportAck : IMessage<SBSectGetAllChalle
 	}
 
 	[DebuggerNonUserCode]
-	public SBSectGetAllChallengeReportAck(SBSectGetAllChallengeReportAck _1)
+	public SBSectGetAllChallengeReportAck(SBSectGetAllChallengeReportAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		Reports_ = _1.Reports_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		Reports_ = p1.Reports_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class SBSectGetAllChallengeReportAck : IMessage<SBSectGetAllChalle
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SBSectGetAllChallengeReportAck);
+		return Equals(p1 as SBSectGetAllChallengeReportAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SBSectGetAllChallengeReportAck _1)
+	public bool Equals(SBSectGetAllChallengeReportAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!Reports_.Equals(_1.Reports_))
+		if (!Reports_.Equals(p1.Reports_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class SBSectGetAllChallengeReportAck : IMessage<SBSectGetAllChalle
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
-		Reports_.WriteTo(_1, _repeated_Reports_codec);
+		Reports_.WriteTo(p1, _repeated_Reports_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class SBSectGetAllChallengeReportAck : IMessage<SBSectGetAllChalle
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SBSectGetAllChallengeReportAck _1)
+	public void MergeFrom(SBSectGetAllChallengeReportAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			Reports_.Add(_1.Reports_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Reports_.Add(p1.Reports_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
-				Reports_.AddEntriesFrom(_1, _repeated_Reports_codec);
+				Reports_.AddEntriesFrom(p1, _repeated_Reports_codec);
 				break;
 			}
 		}

@@ -90,16 +90,16 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataChasmClientInfo(ConfigDataChasmClientInfo _1)
+	public ConfigDataChasmClientInfo(ConfigDataChasmClientInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ProgressNodes_ = _1.ProgressNodes_.Clone();
-		InformationNodes_ = _1.InformationNodes_.Clone();
-		BossNodes_ = _1.BossNodes_.Clone();
-		MapNodes_ = _1.MapNodes_.Clone();
-		DialogNodes_ = _1.DialogNodes_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ProgressNodes_ = p1.ProgressNodes_.Clone();
+		InformationNodes_ = p1.InformationNodes_.Clone();
+		BossNodes_ = p1.BossNodes_.Clone();
+		MapNodes_ = p1.MapNodes_.Clone();
+		DialogNodes_ = p1.DialogNodes_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -109,47 +109,47 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataChasmClientInfo);
+		return Equals(p1 as ConfigDataChasmClientInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataChasmClientInfo _1)
+	public bool Equals(ConfigDataChasmClientInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ProgressNodes_.Equals(_1.ProgressNodes_))
+		if (!ProgressNodes_.Equals(p1.ProgressNodes_))
 		{
 			return false;
 		}
-		if (!InformationNodes_.Equals(_1.InformationNodes_))
+		if (!InformationNodes_.Equals(p1.InformationNodes_))
 		{
 			return false;
 		}
-		if (!BossNodes_.Equals(_1.BossNodes_))
+		if (!BossNodes_.Equals(p1.BossNodes_))
 		{
 			return false;
 		}
-		if (!MapNodes_.Equals(_1.MapNodes_))
+		if (!MapNodes_.Equals(p1.MapNodes_))
 		{
 			return false;
 		}
-		if (!DialogNodes_.Equals(_1.DialogNodes_))
+		if (!DialogNodes_.Equals(p1.DialogNodes_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -179,21 +179,21 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ProgressNodes_.WriteTo(_1, _repeated_ProgressNodes_codec);
-		InformationNodes_.WriteTo(_1, _repeated_InformationNodes_codec);
-		BossNodes_.WriteTo(_1, _repeated_BossNodes_codec);
-		MapNodes_.WriteTo(_1, _repeated_MapNodes_codec);
-		DialogNodes_.WriteTo(_1, _repeated_DialogNodes_codec);
+		ProgressNodes_.WriteTo(p1, _repeated_ProgressNodes_codec);
+		InformationNodes_.WriteTo(p1, _repeated_InformationNodes_codec);
+		BossNodes_.WriteTo(p1, _repeated_BossNodes_codec);
+		MapNodes_.WriteTo(p1, _repeated_MapNodes_codec);
+		DialogNodes_.WriteTo(p1, _repeated_DialogNodes_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -218,20 +218,20 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataChasmClientInfo _1)
+	public void MergeFrom(ConfigDataChasmClientInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ProgressNodes_ == CommonFields.DefaultInts)
 		{
 			ProgressNodes_ = CommonFields.TempInts;
-			ProgressNodes_.Add(_1.ProgressNodes_);
+			ProgressNodes_.Add(p1.ProgressNodes_);
 			if (ProgressNodes_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -243,12 +243,12 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 		}
 		else
 		{
-			ProgressNodes_.Add(_1.ProgressNodes_);
+			ProgressNodes_.Add(p1.ProgressNodes_);
 		}
 		if (InformationNodes_ == CommonFields.DefaultInts)
 		{
 			InformationNodes_ = CommonFields.TempInts;
-			InformationNodes_.Add(_1.InformationNodes_);
+			InformationNodes_.Add(p1.InformationNodes_);
 			if (InformationNodes_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -260,12 +260,12 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 		}
 		else
 		{
-			InformationNodes_.Add(_1.InformationNodes_);
+			InformationNodes_.Add(p1.InformationNodes_);
 		}
 		if (BossNodes_ == CommonFields.DefaultInts)
 		{
 			BossNodes_ = CommonFields.TempInts;
-			BossNodes_.Add(_1.BossNodes_);
+			BossNodes_.Add(p1.BossNodes_);
 			if (BossNodes_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -277,12 +277,12 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 		}
 		else
 		{
-			BossNodes_.Add(_1.BossNodes_);
+			BossNodes_.Add(p1.BossNodes_);
 		}
 		if (MapNodes_ == CommonFields.DefaultInts)
 		{
 			MapNodes_ = CommonFields.TempInts;
-			MapNodes_.Add(_1.MapNodes_);
+			MapNodes_.Add(p1.MapNodes_);
 			if (MapNodes_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -294,12 +294,12 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 		}
 		else
 		{
-			MapNodes_.Add(_1.MapNodes_);
+			MapNodes_.Add(p1.MapNodes_);
 		}
 		if (DialogNodes_ == CommonFields.DefaultInts)
 		{
 			DialogNodes_ = CommonFields.TempInts;
-			DialogNodes_.Add(_1.DialogNodes_);
+			DialogNodes_.Add(p1.DialogNodes_);
 			if (DialogNodes_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -311,31 +311,31 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 		}
 		else
 		{
-			DialogNodes_.Add(_1.DialogNodes_);
+			DialogNodes_.Add(p1.DialogNodes_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (ProgressNodes_ == CommonFields.DefaultInts)
 				{
 					ProgressNodes_ = CommonFields.TempInts;
-					ProgressNodes_.AddEntriesFrom(_1, _repeated_ProgressNodes_codec);
+					ProgressNodes_.AddEntriesFrom(p1, _repeated_ProgressNodes_codec);
 					if (ProgressNodes_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -347,7 +347,7 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 				}
 				else
 				{
-					ProgressNodes_.AddEntriesFrom(_1, _repeated_ProgressNodes_codec);
+					ProgressNodes_.AddEntriesFrom(p1, _repeated_ProgressNodes_codec);
 				}
 				break;
 			case 32u:
@@ -355,7 +355,7 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 				if (InformationNodes_ == CommonFields.DefaultInts)
 				{
 					InformationNodes_ = CommonFields.TempInts;
-					InformationNodes_.AddEntriesFrom(_1, _repeated_InformationNodes_codec);
+					InformationNodes_.AddEntriesFrom(p1, _repeated_InformationNodes_codec);
 					if (InformationNodes_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -367,7 +367,7 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 				}
 				else
 				{
-					InformationNodes_.AddEntriesFrom(_1, _repeated_InformationNodes_codec);
+					InformationNodes_.AddEntriesFrom(p1, _repeated_InformationNodes_codec);
 				}
 				break;
 			case 40u:
@@ -375,7 +375,7 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 				if (BossNodes_ == CommonFields.DefaultInts)
 				{
 					BossNodes_ = CommonFields.TempInts;
-					BossNodes_.AddEntriesFrom(_1, _repeated_BossNodes_codec);
+					BossNodes_.AddEntriesFrom(p1, _repeated_BossNodes_codec);
 					if (BossNodes_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -387,7 +387,7 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 				}
 				else
 				{
-					BossNodes_.AddEntriesFrom(_1, _repeated_BossNodes_codec);
+					BossNodes_.AddEntriesFrom(p1, _repeated_BossNodes_codec);
 				}
 				break;
 			case 48u:
@@ -395,7 +395,7 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 				if (MapNodes_ == CommonFields.DefaultInts)
 				{
 					MapNodes_ = CommonFields.TempInts;
-					MapNodes_.AddEntriesFrom(_1, _repeated_MapNodes_codec);
+					MapNodes_.AddEntriesFrom(p1, _repeated_MapNodes_codec);
 					if (MapNodes_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -407,7 +407,7 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 				}
 				else
 				{
-					MapNodes_.AddEntriesFrom(_1, _repeated_MapNodes_codec);
+					MapNodes_.AddEntriesFrom(p1, _repeated_MapNodes_codec);
 				}
 				break;
 			case 56u:
@@ -415,7 +415,7 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 				if (DialogNodes_ == CommonFields.DefaultInts)
 				{
 					DialogNodes_ = CommonFields.TempInts;
-					DialogNodes_.AddEntriesFrom(_1, _repeated_DialogNodes_codec);
+					DialogNodes_.AddEntriesFrom(p1, _repeated_DialogNodes_codec);
 					if (DialogNodes_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -427,7 +427,7 @@ public sealed class ConfigDataChasmClientInfo : IMessage<ConfigDataChasmClientIn
 				}
 				else
 				{
-					DialogNodes_.AddEntriesFrom(_1, _repeated_DialogNodes_codec);
+					DialogNodes_.AddEntriesFrom(p1, _repeated_DialogNodes_codec);
 				}
 				break;
 			}

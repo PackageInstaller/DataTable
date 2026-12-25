@@ -46,13 +46,13 @@ public class GuildBattleRankUIController : RankingListUIController
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<CommonRankingToggleUIController>(ToggleItem);
 		m_togglePool.Setup(ToggleItem, ToggleRoot.gameObject);
-		ToggleItem.SetActiveSafely(_1: false);
-		SelfRankChangeRoot.SetActiveSafely(_1: false);
+		ToggleItem.SetActiveSafely(p2: false);
+		SelfRankChangeRoot.SetActiveSafely(p2: false);
 		m_titleName = new List<Text>();
 		m_titleName.Add(TitleName1);
 		m_titleName.Add(TitleName2);
 		m_titleName.Add(TitleName3);
-		StringBuilder stringBuilder = new StringBuilder(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleRankName));
+		StringBuilder stringBuilder = new StringBuilder(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleRankName));
 		if (stringBuilder.Length <= 0)
 		{
 			return;
@@ -66,19 +66,19 @@ public class GuildBattleRankUIController : RankingListUIController
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(StateCtrl, _1 ? "Open" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(StateCtrl, p1 ? "Open" : "Close"));
 	}
 
-	public void UpdateRankingList(List<UserSummary> _1, List<int> _1)
+	public void UpdateRankingList(List<UserSummary> p1, List<int> p2)
 	{
-		m_summaryList = _1;
-		m_scoreList = _1;
+		m_summaryList = p1;
+		m_scoreList = p2;
 		int num = 0;
 		for (int i = 0; i < m_summaryList.Count; i++)
 		{
-			if (m_summaryList.get_Item(i).UserId == GameStaticVar.gamePlayer._0024ojD())
+			if (m_summaryList.get_Item(i).UserId == GameStaticVar.gamePlayer._0024qkD())
 			{
 				num = i + 1;
 				break;
@@ -90,32 +90,32 @@ public class GuildBattleRankUIController : RankingListUIController
 		RankStateCtrl.SetToUIStateExtra("Rank");
 	}
 
-	public void UpdateTitle(StringTableId _1)
+	public void UpdateTitle(StringTableId p1)
 	{
-		RankCharImageTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_RankCharImage);
-		RankCharNameTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_RankCharName);
-		LeadboardName.text = ConfigDataUtils._0024nGb(_1);
+		RankCharImageTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_RankCharImage);
+		RankCharNameTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_RankCharName);
+		LeadboardName.text = ConfigDataUtils._0024thb(p1);
 	}
 
-	public void UpdateTabToggle(List<string> _1)
+	public void UpdateTabToggle(List<string> p1)
 	{
 		m_togglePool.Deactive();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			GuildBattleRankTabUIController guildBattleRankTabUIController = m_togglePool.Allocate(out var _2);
-			if (_2)
+			GuildBattleRankTabUIController guildBattleRankTabUIController = m_togglePool.Allocate(out var p2);
+			if (p2)
 			{
 				guildBattleRankTabUIController.InitToggle();
 				guildBattleRankTabUIController.EventOnToggleClick += OnTabToggleClick;
 			}
-			guildBattleRankTabUIController.UpdateItem(_1.get_Item(i), i);
+			guildBattleRankTabUIController.UpdateItem(p1.get_Item(i), i);
 			guildBattleRankTabUIController.RefreshToggle(i == 0);
 		}
 	}
 
-	protected override void OnUIItemNeedFill(UIControllerBase _1)
+	protected override void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		RankingListItemController rankingListItemController = _1 as RankingListItemController;
+		RankingListItemController rankingListItemController = p1 as RankingListItemController;
 		if (!(rankingListItemController == null))
 		{
 			rankingListItemController.m_curRankCharId = m_curRankCharId;
@@ -123,11 +123,11 @@ public class GuildBattleRankUIController : RankingListUIController
 		}
 	}
 
-	private void OnTabToggleClick(int _1)
+	private void OnTabToggleClick(int p1)
 	{
 		if (EventOnTabToggleClick != null)
 		{
-			EventOnTabToggleClick(_1);
+			EventOnTabToggleClick(p1);
 		}
 	}
 }

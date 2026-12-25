@@ -10,33 +10,33 @@ public interface IAudioManager : ITickable
 
 	void Uninitlize();
 
-	IEnumerator Start(Action<bool> _1, params object[] _1);
+	IEnumerator Start(Action<bool> p1, params object[] p2);
 
-	void SetVolumeToZero(bool _1, bool _1, bool _1, bool _1);
+	void SetVolumeToZero(bool p1, bool p2, bool p3, bool p4);
 
-	void SetMuteState(bool _1, bool _1, bool _1, bool _1);
+	void SetMuteState(bool p1, bool p2, bool p3, bool p4);
 
-	void SetVolume(AudioType _1, float _1);
+	void SetVolume(AudioType p1, float p2);
 
-	void PlayBackGroundMusic(string _1, bool _1 = true);
+	void PlayBackGroundMusic(string p1, bool p2 = true);
 
-	void PlaySpeech(string _1, float _1 = 1f, Action _1 = null);
+	void PlaySpeech(string p1, float p2 = 1f, Action p3 = null);
 
-	void PlayPlayerVoice(AudioClip _1, float _1 = 1f);
+	void PlayPlayerVoice(AudioClip p1, float p2 = 1f);
 
-	void PlaySound(string _1, object _1, PlaySoundOption _1, bool _1 = false, float _1 = 1f);
+	void PlaySound(string p1, object p2, PlaySoundOption p3, bool p4 = false, float p5 = 1f);
 
-	void StopAudio(AudioType _1, string _1 = null);
+	void StopAudio(AudioType p1, string p2 = null);
 
 	void StopAll();
 
-	bool IsAudioPlaying(AudioType _1, string _1 = null);
+	bool IsAudioPlaying(AudioType p1, string p2 = null);
 
-	void SetSoundParameter(string _1, float _1, GameObject _1 = null);
+	void SetSoundParameter(string p1, float p2, GameObject p3 = null);
 
 	void ClearSpeechCache();
 
-	void SetLocalization(string _1);
+	void SetLocalization(string p1);
 
-	void EnableAudioPlugin(bool _1);
+	void EnableAudioPlugin(bool p1);
 }

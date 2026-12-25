@@ -6,10 +6,10 @@ public sealed class FriendAidCharacterFormationConfirmNetTask : NetWorkTaskBase
 
 	private readonly int m_charId;
 
-	public FriendAidCharacterFormationConfirmNetTask(string _1, int _1)
+	public FriendAidCharacterFormationConfirmNetTask(string p1, int p2)
 	{
-		m_userId = _1;
-		m_charId = _1;
+		m_userId = p1;
+		m_charId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -30,9 +30,9 @@ public sealed class FriendAidCharacterFormationConfirmNetTask : NetWorkTaskBase
 		return m_playerContext.SendFriendAidCharacterFormationConfirmReq(m_userId, m_charId);
 	}
 
-	private void OnFriendAidCharacterFormationConfirmAck(int _1)
+	private void OnFriendAidCharacterFormationConfirmAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

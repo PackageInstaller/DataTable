@@ -39,7 +39,7 @@ public sealed class ConfigDataIntegrationActivityJump : IMessage<ConfigDataInteg
 
 	public const int BattleTypeListFieldNumber = 7;
 
-	private static readonly FieldCodec<BattleType> _repeated_BattleTypeList_codec = FieldCodec.ForEnum(58u, (BattleType result) => (int)result, (int result) => (BattleType)result);
+	private static readonly FieldCodec<BattleType> _repeated_BattleTypeList_codec = FieldCodec.ForEnum(58u, (BattleType p1) => (int)p1, (int p1) => (BattleType)p1);
 
 	private RepeatedField<BattleType> BattleTypeList_ = CommonFields.DefaultBattleTypes;
 
@@ -123,17 +123,17 @@ public sealed class ConfigDataIntegrationActivityJump : IMessage<ConfigDataInteg
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataIntegrationActivityJump(ConfigDataIntegrationActivityJump _1)
+	public ConfigDataIntegrationActivityJump(ConfigDataIntegrationActivityJump p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MainJump_ = _1.MainJump_.Clone();
-		BottomJump_ = _1.BottomJump_.Clone();
-		StoreID_ = _1.StoreID_;
-		PrefabPath_ = _1.PrefabPath_;
-		BattleTypeList_ = _1.BattleTypeList_.Clone();
-		EntrySmallImage_ = _1.EntrySmallImage_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MainJump_ = p1.MainJump_.Clone();
+		BottomJump_ = p1.BottomJump_.Clone();
+		StoreID_ = p1.StoreID_;
+		PrefabPath_ = p1.PrefabPath_;
+		BattleTypeList_ = p1.BattleTypeList_.Clone();
+		EntrySmallImage_ = p1.EntrySmallImage_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -143,51 +143,51 @@ public sealed class ConfigDataIntegrationActivityJump : IMessage<ConfigDataInteg
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataIntegrationActivityJump);
+		return Equals(p1 as ConfigDataIntegrationActivityJump);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataIntegrationActivityJump _1)
+	public bool Equals(ConfigDataIntegrationActivityJump p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!MainJump_.Equals(_1.MainJump_))
+		if (!MainJump_.Equals(p1.MainJump_))
 		{
 			return false;
 		}
-		if (!BottomJump_.Equals(_1.BottomJump_))
+		if (!BottomJump_.Equals(p1.BottomJump_))
 		{
 			return false;
 		}
-		if (StoreID != _1.StoreID)
+		if (StoreID != p1.StoreID)
 		{
 			return false;
 		}
-		if (PrefabPath != _1.PrefabPath)
+		if (PrefabPath != p1.PrefabPath)
 		{
 			return false;
 		}
-		if (!BattleTypeList_.Equals(_1.BattleTypeList_))
+		if (!BattleTypeList_.Equals(p1.BattleTypeList_))
 		{
 			return false;
 		}
-		if (EntrySmallImage != _1.EntrySmallImage)
+		if (EntrySmallImage != p1.EntrySmallImage)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -227,34 +227,34 @@ public sealed class ConfigDataIntegrationActivityJump : IMessage<ConfigDataInteg
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		MainJump_.WriteTo(_1, _repeated_MainJump_codec);
-		BottomJump_.WriteTo(_1, _repeated_BottomJump_codec);
+		MainJump_.WriteTo(p1, _repeated_MainJump_codec);
+		BottomJump_.WriteTo(p1, _repeated_BottomJump_codec);
 		if (StoreID != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(StoreID);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(StoreID);
 		}
 		if (PrefabPath.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(PrefabPath);
+			p1.WriteRawTag(50);
+			p1.WriteString(PrefabPath);
 		}
-		BattleTypeList_.WriteTo(_1, _repeated_BattleTypeList_codec);
+		BattleTypeList_.WriteTo(p1, _repeated_BattleTypeList_codec);
 		if (EntrySmallImage.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(EntrySmallImage);
+			p1.WriteRawTag(66);
+			p1.WriteString(EntrySmallImage);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -289,20 +289,20 @@ public sealed class ConfigDataIntegrationActivityJump : IMessage<ConfigDataInteg
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataIntegrationActivityJump _1)
+	public void MergeFrom(ConfigDataIntegrationActivityJump p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (MainJump_ == CommonFields.DefaultJumpInfos)
 		{
 			MainJump_ = CommonFields.TempJumpInfos;
-			MainJump_.Add(_1.MainJump_);
+			MainJump_.Add(p1.MainJump_);
 			if (MainJump_.Count != 0)
 			{
 				CommonFields.TempJumpInfos = new RepeatedField<JumpInfo>();
@@ -314,12 +314,12 @@ public sealed class ConfigDataIntegrationActivityJump : IMessage<ConfigDataInteg
 		}
 		else
 		{
-			MainJump_.Add(_1.MainJump_);
+			MainJump_.Add(p1.MainJump_);
 		}
 		if (BottomJump_ == CommonFields.DefaultJumpInfos)
 		{
 			BottomJump_ = CommonFields.TempJumpInfos;
-			BottomJump_.Add(_1.BottomJump_);
+			BottomJump_.Add(p1.BottomJump_);
 			if (BottomJump_.Count != 0)
 			{
 				CommonFields.TempJumpInfos = new RepeatedField<JumpInfo>();
@@ -331,20 +331,20 @@ public sealed class ConfigDataIntegrationActivityJump : IMessage<ConfigDataInteg
 		}
 		else
 		{
-			BottomJump_.Add(_1.BottomJump_);
+			BottomJump_.Add(p1.BottomJump_);
 		}
-		if (_1.StoreID != 0)
+		if (p1.StoreID != 0)
 		{
-			StoreID = _1.StoreID;
+			StoreID = p1.StoreID;
 		}
-		if (_1.PrefabPath.Length != 0)
+		if (p1.PrefabPath.Length != 0)
 		{
-			PrefabPath = _1.PrefabPath;
+			PrefabPath = p1.PrefabPath;
 		}
 		if (BattleTypeList_ == CommonFields.DefaultBattleTypes)
 		{
 			BattleTypeList_ = CommonFields.TempBattleTypes;
-			BattleTypeList_.Add(_1.BattleTypeList_);
+			BattleTypeList_.Add(p1.BattleTypeList_);
 			if (BattleTypeList_.Count != 0)
 			{
 				CommonFields.TempBattleTypes = new RepeatedField<BattleType>();
@@ -356,34 +356,34 @@ public sealed class ConfigDataIntegrationActivityJump : IMessage<ConfigDataInteg
 		}
 		else
 		{
-			BattleTypeList_.Add(_1.BattleTypeList_);
+			BattleTypeList_.Add(p1.BattleTypeList_);
 		}
-		if (_1.EntrySmallImage.Length != 0)
+		if (p1.EntrySmallImage.Length != 0)
 		{
-			EntrySmallImage = _1.EntrySmallImage;
+			EntrySmallImage = p1.EntrySmallImage;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (MainJump_ == CommonFields.DefaultJumpInfos)
 				{
 					MainJump_ = CommonFields.TempJumpInfos;
-					MainJump_.AddEntriesFrom(_1, _repeated_MainJump_codec);
+					MainJump_.AddEntriesFrom(p1, _repeated_MainJump_codec);
 					if (MainJump_.Count != 0)
 					{
 						CommonFields.TempJumpInfos = new RepeatedField<JumpInfo>();
@@ -395,14 +395,14 @@ public sealed class ConfigDataIntegrationActivityJump : IMessage<ConfigDataInteg
 				}
 				else
 				{
-					MainJump_.AddEntriesFrom(_1, _repeated_MainJump_codec);
+					MainJump_.AddEntriesFrom(p1, _repeated_MainJump_codec);
 				}
 				break;
 			case 34u:
 				if (BottomJump_ == CommonFields.DefaultJumpInfos)
 				{
 					BottomJump_ = CommonFields.TempJumpInfos;
-					BottomJump_.AddEntriesFrom(_1, _repeated_BottomJump_codec);
+					BottomJump_.AddEntriesFrom(p1, _repeated_BottomJump_codec);
 					if (BottomJump_.Count != 0)
 					{
 						CommonFields.TempJumpInfos = new RepeatedField<JumpInfo>();
@@ -414,21 +414,21 @@ public sealed class ConfigDataIntegrationActivityJump : IMessage<ConfigDataInteg
 				}
 				else
 				{
-					BottomJump_.AddEntriesFrom(_1, _repeated_BottomJump_codec);
+					BottomJump_.AddEntriesFrom(p1, _repeated_BottomJump_codec);
 				}
 				break;
 			case 40u:
-				StoreID = _1.ReadInt32();
+				StoreID = p1.ReadInt32();
 				break;
 			case 50u:
-				PrefabPath = string.Intern(_1.ReadString());
+				PrefabPath = string.Intern(p1.ReadString());
 				break;
 			case 56u:
 			case 58u:
 				if (BattleTypeList_ == CommonFields.DefaultBattleTypes)
 				{
 					BattleTypeList_ = CommonFields.TempBattleTypes;
-					BattleTypeList_.AddEntriesFrom(_1, _repeated_BattleTypeList_codec);
+					BattleTypeList_.AddEntriesFrom(p1, _repeated_BattleTypeList_codec);
 					if (BattleTypeList_.Count != 0)
 					{
 						CommonFields.TempBattleTypes = new RepeatedField<BattleType>();
@@ -440,11 +440,11 @@ public sealed class ConfigDataIntegrationActivityJump : IMessage<ConfigDataInteg
 				}
 				else
 				{
-					BattleTypeList_.AddEntriesFrom(_1, _repeated_BattleTypeList_codec);
+					BattleTypeList_.AddEntriesFrom(p1, _repeated_BattleTypeList_codec);
 				}
 				break;
 			case 66u:
-				EntrySmallImage = string.Intern(_1.ReadString());
+				EntrySmallImage = string.Intern(p1.ReadString());
 				break;
 			}
 		}

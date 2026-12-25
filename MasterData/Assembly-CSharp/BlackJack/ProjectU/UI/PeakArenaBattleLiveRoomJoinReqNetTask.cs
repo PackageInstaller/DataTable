@@ -6,9 +6,9 @@ public class PeakArenaBattleLiveRoomJoinReqNetTask : PeakArenaNetTaskBase<PeakAr
 
 	public int MatchId { get; private set; }
 
-	public PeakArenaBattleLiveRoomJoinReqNetTask(ulong _1)
+	public PeakArenaBattleLiveRoomJoinReqNetTask(ulong p1)
 	{
-		RoomId = _1;
+		RoomId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -28,11 +28,11 @@ public class PeakArenaBattleLiveRoomJoinReqNetTask : PeakArenaNetTaskBase<PeakAr
 		m_playerContext.EventOnPeakArenaBattleLiveRoomJoinAck -= OnReqJoinLiveRoomAck;
 	}
 
-	private void OnReqJoinLiveRoomAck(int _1, int _1, ulong _1)
+	private void OnReqJoinLiveRoomAck(int p1, int p2, ulong p3)
 	{
-		Result = _1;
-		MatchId = _1;
-		RoomId = _1;
+		Result = p1;
+		MatchId = p2;
+		RoomId = p3;
 		OnTransactionComplete();
 	}
 }

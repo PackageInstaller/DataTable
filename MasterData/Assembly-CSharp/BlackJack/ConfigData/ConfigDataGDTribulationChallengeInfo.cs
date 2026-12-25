@@ -104,11 +104,11 @@ public sealed class ConfigDataGDTribulationChallengeInfo : IMessage<ConfigDataGD
 	[DebuggerNonUserCode]
 	public RepeatedField<GDCRewardItem> Rewards => Rewards_;
 
-	public static int GetActivityIdFromLevelId(int _1)
+	public static int GetActivityIdFromLevelId(int p1)
 	{
 		foreach (ConfigDataGDTribulationChallengeInfo value in ActivityId2ContentDict.Values)
 		{
-			if (value.JoinLevelId == _1)
+			if (value.JoinLevelId == p1)
 			{
 				return value.ActivityId;
 			}
@@ -116,9 +116,9 @@ public sealed class ConfigDataGDTribulationChallengeInfo : IMessage<ConfigDataGD
 		return 0;
 	}
 
-	public bool CanJoinLeadboard(DateTime _1, DateTime _1)
+	public bool CanJoinLeadboard(DateTime p1, DateTime p2)
 	{
-		return _1.AddDays(JoinDays) > _1;
+		return p2.AddDays(JoinDays) > p1;
 	}
 
 	[DebuggerNonUserCode]
@@ -127,15 +127,15 @@ public sealed class ConfigDataGDTribulationChallengeInfo : IMessage<ConfigDataGD
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGDTribulationChallengeInfo(ConfigDataGDTribulationChallengeInfo _1)
+	public ConfigDataGDTribulationChallengeInfo(ConfigDataGDTribulationChallengeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityId_ = _1.ActivityId_;
-		JoinDays_ = _1.JoinDays_;
-		JoinLevelId_ = _1.JoinLevelId_;
-		Rewards_ = _1.Rewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityId_ = p1.ActivityId_;
+		JoinDays_ = p1.JoinDays_;
+		JoinLevelId_ = p1.JoinLevelId_;
+		Rewards_ = p1.Rewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,43 +145,43 @@ public sealed class ConfigDataGDTribulationChallengeInfo : IMessage<ConfigDataGD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGDTribulationChallengeInfo);
+		return Equals(p1 as ConfigDataGDTribulationChallengeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGDTribulationChallengeInfo _1)
+	public bool Equals(ConfigDataGDTribulationChallengeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (JoinDays != _1.JoinDays)
+		if (JoinDays != p1.JoinDays)
 		{
 			return false;
 		}
-		if (JoinLevelId != _1.JoinLevelId)
+		if (JoinLevelId != p1.JoinLevelId)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -219,32 +219,32 @@ public sealed class ConfigDataGDTribulationChallengeInfo : IMessage<ConfigDataGD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityId);
 		}
 		if (JoinDays != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(JoinDays);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(JoinDays);
 		}
 		if (JoinLevelId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(JoinLevelId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(JoinLevelId);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -277,32 +277,32 @@ public sealed class ConfigDataGDTribulationChallengeInfo : IMessage<ConfigDataGD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGDTribulationChallengeInfo _1)
+	public void MergeFrom(ConfigDataGDTribulationChallengeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
-		if (_1.JoinDays != 0)
+		if (p1.JoinDays != 0)
 		{
-			JoinDays = _1.JoinDays;
+			JoinDays = p1.JoinDays;
 		}
-		if (_1.JoinLevelId != 0)
+		if (p1.JoinLevelId != 0)
 		{
-			JoinLevelId = _1.JoinLevelId;
+			JoinLevelId = p1.JoinLevelId;
 		}
 		if (Rewards_ == CommonFields.DefaultGDCRewardItems)
 		{
 			Rewards_ = CommonFields.TempGDCRewardItems;
-			Rewards_.Add(_1.Rewards_);
+			Rewards_.Add(p1.Rewards_);
 			if (Rewards_.Count != 0)
 			{
 				CommonFields.TempGDCRewardItems = new RepeatedField<GDCRewardItem>();
@@ -314,39 +314,39 @@ public sealed class ConfigDataGDTribulationChallengeInfo : IMessage<ConfigDataGD
 		}
 		else
 		{
-			Rewards_.Add(_1.Rewards_);
+			Rewards_.Add(p1.Rewards_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 32u:
-				JoinDays = _1.ReadInt32();
+				JoinDays = p1.ReadInt32();
 				break;
 			case 40u:
-				JoinLevelId = _1.ReadInt32();
+				JoinLevelId = p1.ReadInt32();
 				break;
 			case 50u:
 				if (Rewards_ == CommonFields.DefaultGDCRewardItems)
 				{
 					Rewards_ = CommonFields.TempGDCRewardItems;
-					Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+					Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 					if (Rewards_.Count != 0)
 					{
 						CommonFields.TempGDCRewardItems = new RepeatedField<GDCRewardItem>();
@@ -358,7 +358,7 @@ public sealed class ConfigDataGDTribulationChallengeInfo : IMessage<ConfigDataGD
 				}
 				else
 				{
-					Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+					Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				}
 				break;
 			}

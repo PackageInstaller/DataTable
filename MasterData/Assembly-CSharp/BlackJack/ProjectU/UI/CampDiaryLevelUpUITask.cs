@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CampDiaryLevelUpUITask(string _1) : UITask(typeof(CampDiaryLevelUpUITask).Name)
+public class CampDiaryLevelUpUITask(string p1) : UITask(typeof(CampDiaryLevelUpUITask).Name)
 {
 	private List<BagItem> m_bagItems = new List<BagItem>();
 
@@ -37,11 +37,11 @@ public class CampDiaryLevelUpUITask(string _1) : UITask(typeof(CampDiaryLevelUpU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CampDiaryLevelUpUITask StartUITask(List<BagItem> _1)
+	public static CampDiaryLevelUpUITask StartUITask(List<BagItem> p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CampDiaryLevelUpUITask).Name);
-		uIIntentCustom.SetParam("BagItem", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is CampDiaryLevelUpUITask result))
+		uIIntentCustom.SetParam("BagItem", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is CampDiaryLevelUpUITask result))
 		{
 			Debug.LogError("start CampDiaryLevelUpUITask error! ");
 			return null;
@@ -49,10 +49,10 @@ public class CampDiaryLevelUpUITask(string _1) : UITask(typeof(CampDiaryLevelUpU
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnStart(_1, _1);
+		InitFromIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -65,10 +65,10 @@ public class CampDiaryLevelUpUITask(string _1) : UITask(typeof(CampDiaryLevelUpU
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnResume(_1, _1);
+		InitFromIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -132,7 +132,7 @@ public class CampDiaryLevelUpUITask(string _1) : UITask(typeof(CampDiaryLevelUpU
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.ShowView();
 	}
@@ -141,9 +141,9 @@ public class CampDiaryLevelUpUITask(string _1) : UITask(typeof(CampDiaryLevelUpU
 	{
 	}
 
-	private void InitFromIntent(UIIntent _1)
+	private void InitFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_bagItems = uIIntentCustom.GetClassParam<List<BagItem>>("BagItem");
 		}

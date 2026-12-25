@@ -5,49 +5,49 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorBasicCtx : ICommonActorBasicCtx
 {
-	BattleActorSourceType _0024ZfC();
+	BattleActorSourceType _0024vgC();
 
-	BattleActorType _0024aFC();
+	BattleActorType _0024VgC();
 
-	int _0024AFC();
+	int _0024wgC();
 
-	void _0024fFC(BattleTeamBase _1);
+	void _0024AGC(BattleTeamBase p1);
 
-	int _0024FFC();
+	int _0024bGC();
 
-	BattleTeamType _0024gFC();
+	BattleTeamType _0024BGC();
 
-	BattleTeamBase _0024GFC();
+	BattleTeamBase _0024cGC();
 
-	bool _0024HFC();
+	bool _0024dGC();
 
-	bool _0024iFC();
+	bool _0024DGC();
 
-	bool _0024IFC();
+	bool _0024eGC();
 
-	List<int> _0024jFC();
+	List<int> _0024EGC();
 
-	void _0024JFC(Grid2D _1, BattleDir _1);
+	void _0024fGC(Grid2D p1, BattleDir p2);
 
-	void _0024kFC(Grid2D _1);
+	void _0024FGC(Grid2D p1);
 
-	void _0024KFC(BattleDir _1);
+	void _0024gGC(BattleDir p1);
 
-	Grid2D _0024lFC();
+	Grid2D _0024GGC();
 
-	BattleDir _0024LFC();
+	BattleDir _0024hGC();
 
-	BattleDir _0024mFC(Grid2D _1);
+	BattleDir _0024HGC(Grid2D p1);
 
-	bool _0024MFC();
+	bool _0024iGC();
 
-	bool _0024nFC();
+	bool _0024IGC();
 
-	int _0024NFC();
+	int _0024jGC();
 
-	void _0024oFC(int _1);
+	void _0024JGC(int p1);
 
-	bool _0024OFC();
+	bool _0024kGC();
 
-	void _0024pFC();
+	void _0024KGC();
 }

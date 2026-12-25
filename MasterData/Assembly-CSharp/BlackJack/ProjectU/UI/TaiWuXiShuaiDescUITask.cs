@@ -5,7 +5,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class TaiWuXiShuaiDescUITask(string _1) : UITask(_1)
+public sealed class TaiWuXiShuaiDescUITask(string p1) : UITask(p1)
 {
 	private const string ParamCricket = "Cricket";
 
@@ -42,11 +42,11 @@ public sealed class TaiWuXiShuaiDescUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static TaiWuXiShuaiDescUITask StartUITask(TaiWuXiShuaiCricketInfo _1, GameObject _1)
+	public static TaiWuXiShuaiDescUITask StartUITask(TaiWuXiShuaiCricketInfo p1, GameObject p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(TaiWuXiShuaiDescUITask).Name);
-		uIIntentCustom.SetParam("Cricket", _1);
-		uIIntentCustom.SetParam("AnchorObject", _1);
+		uIIntentCustom.SetParam("Cricket", p1);
+		uIIntentCustom.SetParam("AnchorObject", p2);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as TaiWuXiShuaiDescUITask;
 	}
 

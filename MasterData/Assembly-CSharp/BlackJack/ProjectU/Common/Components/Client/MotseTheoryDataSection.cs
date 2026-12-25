@@ -6,13 +6,13 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class MotseTheoryDataSection : MotseTheoryDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
-		MotseTheoryDataSectionNtf motseTheoryDataSectionNtf = _1 as MotseTheoryDataSectionNtf;
-		_0024Kcb((ushort)motseTheoryDataSectionNtf.Version, (ushort)motseTheoryDataSectionNtf.Version);
+		MotseTheoryDataSectionNtf motseTheoryDataSectionNtf = p1 as MotseTheoryDataSectionNtf;
+		_0024PCb((ushort)motseTheoryDataSectionNtf.Version, (ushort)motseTheoryDataSectionNtf.Version);
 		foreach (ProMotseTheoryUnit unitInfo in motseTheoryDataSectionNtf.UnitInfos)
 		{
-			MotseTheoryUnit motseTheoryUnit = PBTransformer._0024vBB(unitInfo);
+			MotseTheoryUnit motseTheoryUnit = PBTransformer._0024CCB(unitInfo);
 			m_motseInfos.set_Item(motseTheoryUnit.Id, motseTheoryUnit);
 		}
 	}

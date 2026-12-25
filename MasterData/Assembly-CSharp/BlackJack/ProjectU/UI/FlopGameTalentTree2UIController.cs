@@ -146,14 +146,14 @@ public class FlopGameTalentTree2UIController : UIControllerBase
 	{
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1, string _1 = null)
+	public UIProcess GetShowOrCloseUIProcess(bool p1, string p2 = null)
 	{
-		CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
-		if (_1)
+		CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
+		if (p1)
 		{
 			string empty = string.Empty;
 			bool flag = false;
-			switch (_1)
+			switch (p2)
 			{
 			case "Level":
 				empty = "ZoomIn";
@@ -169,17 +169,17 @@ public class FlopGameTalentTree2UIController : UIControllerBase
 				flag = true;
 				break;
 			}
-			CommonUIStateEffectProcess commonUIStateEffectProcess2 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_subStateCtrl, empty, flag, _1: true));
-			commonUIStateEffectProcess.AddChild(commonUIStateEffectProcess2);
+			CommonUIStateEffectProcess p3 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_subStateCtrl, empty, flag, p4: true));
+			commonUIStateEffectProcess.AddChild(p3);
 		}
 		return commonUIStateEffectProcess;
 	}
 
-	public UIProcess GetModeChangeUIProcess(string _1)
+	public UIProcess GetModeChangeUIProcess(string p1)
 	{
 		UIStateDesc currentUIState = m_subStateCtrl.GetCurrentUIState();
 		string empty = string.Empty;
-		switch (_1)
+		switch (p1)
 		{
 		case "Level":
 			empty = ((!(currentUIState.StateName == "ZoomIn1") && !(currentUIState.StateName == "ZoomInToZoomIn1")) ? "ZoomIn" : "ZoomIn1ToZoomIn");
@@ -196,114 +196,114 @@ public class FlopGameTalentTree2UIController : UIControllerBase
 		{
 			return null;
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_subStateCtrl, empty, false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_subStateCtrl, empty, p3: false, p4: true));
 	}
 
-	public void SwitchPanelState(string _1, bool _1)
+	public void SwitchPanelState(string p1, bool p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "Level":
-			SetShowOrCloseState(m_noneStateCtrl, false, false, false);
-			SetShowOrCloseState(m_tabStateCtrl, false, false, false);
-			SetShowOrCloseState(m_faBaoRootStateCtrl, false, false, false);
-			SetShowOrCloseState(m_rollScrollViewStateCtrl, false, false, false);
-			SetShowOrCloseState(m_levelCtrl.m_rollScrollViewStateCtrl, true, false, false);
-			SetShowOrCloseState(m_missionCtrl.m_rollScrollViewStateCtrl, false, false, false);
-			SetShowOrCloseState(m_gainCtrl.m_rollScrollViewStateCtrl, false, false, false);
-			SetShowOrCloseState(m_shiLianButtonStateCtrl, true, false, false);
+			SetShowOrCloseState(m_noneStateCtrl, p2: false);
+			SetShowOrCloseState(m_tabStateCtrl, p2: false);
+			SetShowOrCloseState(m_faBaoRootStateCtrl, p2: false);
+			SetShowOrCloseState(m_rollScrollViewStateCtrl, p2: false);
+			SetShowOrCloseState(m_levelCtrl.m_rollScrollViewStateCtrl, p2: true);
+			SetShowOrCloseState(m_missionCtrl.m_rollScrollViewStateCtrl, p2: false);
+			SetShowOrCloseState(m_gainCtrl.m_rollScrollViewStateCtrl, p2: false);
+			SetShowOrCloseState(m_shiLianButtonStateCtrl, p2: true);
 			break;
 		case "Mission":
-			SetShowOrCloseState(m_noneStateCtrl, !_1);
-			SetShowOrCloseState(m_tabStateCtrl, true, false, false);
-			SetShowOrCloseState(m_faBaoRootStateCtrl, false, false, false);
-			SetShowOrCloseState(m_rollScrollViewStateCtrl, true, false, false);
-			SetShowOrCloseState(m_levelCtrl.m_rollScrollViewStateCtrl, false, false, false);
-			SetShowOrCloseState(m_missionCtrl.m_rollScrollViewStateCtrl, _1);
-			SetShowOrCloseState(m_gainCtrl.m_rollScrollViewStateCtrl, false, false, false);
-			SetShowOrCloseState(m_shiLianButtonStateCtrl, false, false, false);
+			SetShowOrCloseState(m_noneStateCtrl, !p2);
+			SetShowOrCloseState(m_tabStateCtrl, p2: true);
+			SetShowOrCloseState(m_faBaoRootStateCtrl, p2: false);
+			SetShowOrCloseState(m_rollScrollViewStateCtrl, p2: true);
+			SetShowOrCloseState(m_levelCtrl.m_rollScrollViewStateCtrl, p2: false);
+			SetShowOrCloseState(m_missionCtrl.m_rollScrollViewStateCtrl, p2);
+			SetShowOrCloseState(m_gainCtrl.m_rollScrollViewStateCtrl, p2: false);
+			SetShowOrCloseState(m_shiLianButtonStateCtrl, p2: false);
 			break;
 		case "Gain":
-			SetShowOrCloseState(m_noneStateCtrl, !_1);
-			SetShowOrCloseState(m_tabStateCtrl, true, false, false);
-			SetShowOrCloseState(m_faBaoRootStateCtrl, false, false, false);
-			SetShowOrCloseState(m_rollScrollViewStateCtrl, true, false, false);
-			SetShowOrCloseState(m_levelCtrl.m_rollScrollViewStateCtrl, false, false, false);
-			SetShowOrCloseState(m_missionCtrl.m_rollScrollViewStateCtrl, false, false, false);
-			SetShowOrCloseState(m_gainCtrl.m_rollScrollViewStateCtrl, _1);
-			SetShowOrCloseState(m_shiLianButtonStateCtrl, false, false, false);
+			SetShowOrCloseState(m_noneStateCtrl, !p2);
+			SetShowOrCloseState(m_tabStateCtrl, p2: true);
+			SetShowOrCloseState(m_faBaoRootStateCtrl, p2: false);
+			SetShowOrCloseState(m_rollScrollViewStateCtrl, p2: true);
+			SetShowOrCloseState(m_levelCtrl.m_rollScrollViewStateCtrl, p2: false);
+			SetShowOrCloseState(m_missionCtrl.m_rollScrollViewStateCtrl, p2: false);
+			SetShowOrCloseState(m_gainCtrl.m_rollScrollViewStateCtrl, p2);
+			SetShowOrCloseState(m_shiLianButtonStateCtrl, p2: false);
 			break;
 		default:
-			SetShowOrCloseState(m_noneStateCtrl, false, false, false);
-			SetShowOrCloseState(m_tabStateCtrl, false, false, false);
-			SetShowOrCloseState(m_faBaoRootStateCtrl, true, false, false);
-			SetShowOrCloseState(m_rollScrollViewStateCtrl, false, false, false);
-			SetShowOrCloseState(m_levelCtrl.m_rollScrollViewStateCtrl, false, false, false);
-			SetShowOrCloseState(m_missionCtrl.m_rollScrollViewStateCtrl, false, false, false);
-			SetShowOrCloseState(m_gainCtrl.m_rollScrollViewStateCtrl, false, false, false);
-			SetShowOrCloseState(m_shiLianButtonStateCtrl, false, false, false);
+			SetShowOrCloseState(m_noneStateCtrl, p2: false);
+			SetShowOrCloseState(m_tabStateCtrl, p2: false);
+			SetShowOrCloseState(m_faBaoRootStateCtrl, p2: true);
+			SetShowOrCloseState(m_rollScrollViewStateCtrl, p2: false);
+			SetShowOrCloseState(m_levelCtrl.m_rollScrollViewStateCtrl, p2: false);
+			SetShowOrCloseState(m_missionCtrl.m_rollScrollViewStateCtrl, p2: false);
+			SetShowOrCloseState(m_gainCtrl.m_rollScrollViewStateCtrl, p2: false);
+			SetShowOrCloseState(m_shiLianButtonStateCtrl, p2: false);
 			break;
 		}
 	}
 
-	public void RefreshPanelState(string _1, bool _1)
+	public void RefreshPanelState(string p1, bool p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "Level":
-			SetShowOrCloseState(m_noneStateCtrl, false, false, true);
-			SetShowOrCloseState(m_levelCtrl.m_rollScrollViewStateCtrl, true, false, true);
+			SetShowOrCloseState(m_noneStateCtrl, p2: false, p3: false, p4: true);
+			SetShowOrCloseState(m_levelCtrl.m_rollScrollViewStateCtrl, p2: true, p3: false, p4: true);
 			break;
 		case "Mission":
-			SetShowOrCloseState(m_noneStateCtrl, !_1, _1: false, !_1);
-			SetShowOrCloseState(m_missionCtrl.m_rollScrollViewStateCtrl, _1, _1: false, _1);
+			SetShowOrCloseState(m_noneStateCtrl, !p2, p3: false, !p2);
+			SetShowOrCloseState(m_missionCtrl.m_rollScrollViewStateCtrl, p2, p3: false, p2);
 			break;
 		case "Gain":
-			SetShowOrCloseState(m_noneStateCtrl, !_1, _1: false, !_1);
-			SetShowOrCloseState(m_gainCtrl.m_rollScrollViewStateCtrl, _1, _1: false, _1);
+			SetShowOrCloseState(m_noneStateCtrl, !p2, p3: false, !p2);
+			SetShowOrCloseState(m_gainCtrl.m_rollScrollViewStateCtrl, p2, p3: false, p2);
 			break;
 		}
 	}
 
-	public void UpdateMainPanel(int _1)
+	public void UpdateMainPanel(int p1)
 	{
-		m_levelText.text = _1.ToString();
+		m_levelText.text = p1.ToString();
 	}
 
-	public void UpdateMissionPanel(int _1, int _1, List<int> _1, bool _1)
+	public void UpdateMissionPanel(int p1, int p2, List<int> p3, bool p4)
 	{
 		m_missionTabStateCtrl.SetToUIStateExtra("Activate");
 		m_gainTabStateCtrl.SetToUIStateExtra("Inactivate");
-		FlopGameTalentTree2FaBaoListItemUIController targetItemIndex = m_pool.GetList().Find((FlopGameTalentTree2FaBaoListItemUIController flopGameTalentTree2FaBaoListItemUIController) => flopGameTalentTree2FaBaoListItemUIController.FaBaoId == _1);
+		FlopGameTalentTree2FaBaoListItemUIController targetItemIndex = m_pool.GetList().Find((FlopGameTalentTree2FaBaoListItemUIController flopGameTalentTree2FaBaoListItemUIController) => flopGameTalentTree2FaBaoListItemUIController.FaBaoId == p1);
 		m_rollScrollView.SetTargetItemIndex(targetItemIndex);
-		if (_1)
+		if (p4)
 		{
-			m_missionCtrl.UpdatePanel(_1, _1);
+			m_missionCtrl.UpdatePanel(p2, p3);
 		}
 	}
 
-	public void UpdateLevelPanel(int _1, List<int> _1)
+	public void UpdateLevelPanel(int p1, List<int> p2)
 	{
-		m_levelCtrl.UpdatePanel(_1, _1);
+		m_levelCtrl.UpdatePanel(p1, p2);
 	}
 
-	public void UpdateGainPanel(int _1, int _1, List<int> _1, bool _1)
+	public void UpdateGainPanel(int p1, int p2, List<int> p3, bool p4)
 	{
 		m_missionTabStateCtrl.SetToUIStateExtra("Inactivate");
 		m_gainTabStateCtrl.SetToUIStateExtra("Activate");
-		FlopGameTalentTree2FaBaoListItemUIController targetItemIndex = m_pool.GetList().Find((FlopGameTalentTree2FaBaoListItemUIController flopGameTalentTree2FaBaoListItemUIController) => flopGameTalentTree2FaBaoListItemUIController.FaBaoId == _1);
+		FlopGameTalentTree2FaBaoListItemUIController targetItemIndex = m_pool.GetList().Find((FlopGameTalentTree2FaBaoListItemUIController flopGameTalentTree2FaBaoListItemUIController) => flopGameTalentTree2FaBaoListItemUIController.FaBaoId == p1);
 		m_rollScrollView.SetTargetItemIndex(targetItemIndex);
-		if (_1)
+		if (p4)
 		{
-			m_gainCtrl.UpdatePanel(_1, _1);
+			m_gainCtrl.UpdatePanel(p2, p3);
 		}
 	}
 
-	public void InitPanel(List<int> _1, string _1)
+	public void InitPanel(List<int> p1, string p2)
 	{
 		if (m_bgSpine == null)
 		{
-			GameObject asset = AssetUtility.GetAsset<GameObject>(_1);
+			GameObject asset = AssetUtility.GetAsset<GameObject>(p2);
 			if (asset != null)
 			{
 				m_bgSpine = UnityEngine.Object.Instantiate(asset, m_bgDummy.transform);
@@ -313,19 +313,19 @@ public class FlopGameTalentTree2UIController : UIControllerBase
 		}
 		for (int i = 0; i < m_faBaoList.Count; i++)
 		{
-			if (i < _1.Count)
+			if (i < p1.Count)
 			{
-				m_faBaoList.get_Item(i).SetActiveSafely(_1: true);
-				m_faBaoList.get_Item(i).UpdateItem(_1.get_Item(i), m_centerPoint);
+				m_faBaoList.get_Item(i).SetActiveSafely(p2: true);
+				m_faBaoList.get_Item(i).UpdateItem(p1.get_Item(i), m_centerPoint);
 			}
 		}
 		m_pool.Deactive();
 		m_rollScrollView.Clear();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			bool _2 = false;
-			FlopGameTalentTree2FaBaoListItemUIController flopGameTalentTree2FaBaoListItemUIController = m_pool.Allocate(out _2);
-			if (_2)
+			bool p3 = false;
+			FlopGameTalentTree2FaBaoListItemUIController flopGameTalentTree2FaBaoListItemUIController = m_pool.Allocate(out p3);
+			if (p3)
 			{
 				flopGameTalentTree2FaBaoListItemUIController.Init();
 				flopGameTalentTree2FaBaoListItemUIController.EventOnFaBaoListItemClick += OnFaBaoListItemClick;
@@ -334,7 +334,7 @@ public class FlopGameTalentTree2UIController : UIControllerBase
 			m_rollScrollView.m_listRollItems.Add(flopGameTalentTree2FaBaoListItemUIController);
 		}
 		m_rollScrollView.Initlize(1);
-		CloseAllPanel(_1: true);
+		CloseAllPanel(p1: true);
 		Canvas componentInChildren = transform.root.GetComponentInChildren<Canvas>();
 		if (componentInChildren != null)
 		{
@@ -346,46 +346,46 @@ public class FlopGameTalentTree2UIController : UIControllerBase
 		}
 	}
 
-	public void CloseAllPanel(bool _1 = false)
+	public void CloseAllPanel(bool p1 = false)
 	{
-		SetShowOrCloseState(m_tabStateCtrl, _1: false, _1);
-		SetShowOrCloseState(m_faBaoRootStateCtrl, _1: false, _1);
-		SetShowOrCloseState(m_rollScrollViewStateCtrl, _1: false, _1);
-		SetShowOrCloseState(m_levelCtrl.m_rollScrollViewStateCtrl, _1: false, _1);
-		SetShowOrCloseState(m_missionCtrl.m_rollScrollViewStateCtrl, _1: false, _1);
-		SetShowOrCloseState(m_gainCtrl.m_rollScrollViewStateCtrl, _1: false, _1);
+		SetShowOrCloseState(m_tabStateCtrl, p2: false, p1);
+		SetShowOrCloseState(m_faBaoRootStateCtrl, p2: false, p1);
+		SetShowOrCloseState(m_rollScrollViewStateCtrl, p2: false, p1);
+		SetShowOrCloseState(m_levelCtrl.m_rollScrollViewStateCtrl, p2: false, p1);
+		SetShowOrCloseState(m_missionCtrl.m_rollScrollViewStateCtrl, p2: false, p1);
+		SetShowOrCloseState(m_gainCtrl.m_rollScrollViewStateCtrl, p2: false, p1);
 	}
 
-	public void SetShowOrCloseState(CommonUIStateController _1, bool _1, bool _1 = false, bool _1 = false)
+	public void SetShowOrCloseState(CommonUIStateController p1, bool p2, bool p3 = false, bool p4 = false)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			_1.SetToUIStateExtra(_1 ? "Show" : "Close", _1, _1);
+			p1.SetToUIStateExtra(p2 ? "Show" : "Close", p3, p4);
 		}
 	}
 
-	private void OnFaBaoClick(int _1)
+	private void OnFaBaoClick(int p1)
 	{
 		if (EventOnFaBaoClick != null)
 		{
-			EventOnFaBaoClick(_1);
+			EventOnFaBaoClick(p1);
 		}
 	}
 
-	private void OnFaBaoLevelRewardButtonClick(int _1, GameObject _1)
+	private void OnFaBaoLevelRewardButtonClick(int p1, GameObject p2)
 	{
 		if (EventOnLevelRewardButtonClick != null)
 		{
-			EventOnLevelRewardButtonClick(_1, _1);
+			EventOnLevelRewardButtonClick(p1, p2);
 		}
 	}
 
-	private void OnFaBaoListItemClick(RollScrollItem _1)
+	private void OnFaBaoListItemClick(RollScrollItem p1)
 	{
-		m_rollScrollView.SetTargetItemIndex(_1);
+		m_rollScrollView.SetTargetItemIndex(p1);
 		if (EventOnFaBaoListItemClick != null)
 		{
-			FlopGameTalentTree2FaBaoListItemUIController flopGameTalentTree2FaBaoListItemUIController = _1 as FlopGameTalentTree2FaBaoListItemUIController;
+			FlopGameTalentTree2FaBaoListItemUIController flopGameTalentTree2FaBaoListItemUIController = p1 as FlopGameTalentTree2FaBaoListItemUIController;
 			if (flopGameTalentTree2FaBaoListItemUIController != null)
 			{
 				EventOnFaBaoListItemClick(flopGameTalentTree2FaBaoListItemUIController.FaBaoId);

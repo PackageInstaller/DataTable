@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class GameSessionControllerInfo
 {
 	[CompilerGenerated]
-	private GameSessionControllerBasicInfo _0024ohA;
+	private GameSessionControllerBasicInfo _0024gHA;
 
 	[CompilerGenerated]
-	private int _0024OhA;
+	private int _0024GHA;
 
 	[CompilerGenerated]
-	private object _0024phA;
+	private object _0024hHA;
 
 	public GameSessionControllerBasicInfo BasicInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ohA;
+			return _0024gHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ohA = value;
+			_0024gHA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class GameSessionControllerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OhA;
+			return _0024GHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OhA = value;
+			_0024GHA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class GameSessionControllerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024phA;
+			return _0024hHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024phA = value;
+			_0024hHA = value;
 		}
 	}
 }

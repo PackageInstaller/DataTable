@@ -131,17 +131,17 @@ public sealed class ConfigDataTaiWuUnrealSeaNodeClientInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTaiWuUnrealSeaNodeClientInfo(ConfigDataTaiWuUnrealSeaNodeClientInfo _1)
+	public ConfigDataTaiWuUnrealSeaNodeClientInfo(ConfigDataTaiWuUnrealSeaNodeClientInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MapId_ = _1.MapId_;
-		UnrealSeaInfoId_ = _1.UnrealSeaInfoId_;
-		GridX_ = _1.GridX_;
-		GridY_ = _1.GridY_;
-		ActorIds_ = _1.ActorIds_.Clone();
-		Gridlist_ = _1.Gridlist_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MapId_ = p1.MapId_;
+		UnrealSeaInfoId_ = p1.UnrealSeaInfoId_;
+		GridX_ = p1.GridX_;
+		GridY_ = p1.GridY_;
+		ActorIds_ = p1.ActorIds_.Clone();
+		Gridlist_ = p1.Gridlist_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,51 +151,51 @@ public sealed class ConfigDataTaiWuUnrealSeaNodeClientInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTaiWuUnrealSeaNodeClientInfo);
+		return Equals(p1 as ConfigDataTaiWuUnrealSeaNodeClientInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTaiWuUnrealSeaNodeClientInfo _1)
+	public bool Equals(ConfigDataTaiWuUnrealSeaNodeClientInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MapId != _1.MapId)
+		if (MapId != p1.MapId)
 		{
 			return false;
 		}
-		if (UnrealSeaInfoId != _1.UnrealSeaInfoId)
+		if (UnrealSeaInfoId != p1.UnrealSeaInfoId)
 		{
 			return false;
 		}
-		if (GridX != _1.GridX)
+		if (GridX != p1.GridX)
 		{
 			return false;
 		}
-		if (GridY != _1.GridY)
+		if (GridY != p1.GridY)
 		{
 			return false;
 		}
-		if (!ActorIds_.Equals(_1.ActorIds_))
+		if (!ActorIds_.Equals(p1.ActorIds_))
 		{
 			return false;
 		}
-		if (!Gridlist_.Equals(_1.Gridlist_))
+		if (!Gridlist_.Equals(p1.Gridlist_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,38 +238,38 @@ public sealed class ConfigDataTaiWuUnrealSeaNodeClientInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MapId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MapId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MapId);
 		}
 		if (UnrealSeaInfoId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(UnrealSeaInfoId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(UnrealSeaInfoId);
 		}
 		if (GridX != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(GridX);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(GridX);
 		}
 		if (GridY != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(GridY);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(GridY);
 		}
-		ActorIds_.WriteTo(_1, _repeated_ActorIds_codec);
-		Gridlist_.WriteTo(_1, _repeated_Gridlist_codec);
+		ActorIds_.WriteTo(p1, _repeated_ActorIds_codec);
+		Gridlist_.WriteTo(p1, _repeated_Gridlist_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,36 +307,36 @@ public sealed class ConfigDataTaiWuUnrealSeaNodeClientInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTaiWuUnrealSeaNodeClientInfo _1)
+	public void MergeFrom(ConfigDataTaiWuUnrealSeaNodeClientInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.MapId != 0)
+		if (p1.MapId != 0)
 		{
-			MapId = _1.MapId;
+			MapId = p1.MapId;
 		}
-		if (_1.UnrealSeaInfoId != 0)
+		if (p1.UnrealSeaInfoId != 0)
 		{
-			UnrealSeaInfoId = _1.UnrealSeaInfoId;
+			UnrealSeaInfoId = p1.UnrealSeaInfoId;
 		}
-		if (_1.GridX != 0)
+		if (p1.GridX != 0)
 		{
-			GridX = _1.GridX;
+			GridX = p1.GridX;
 		}
-		if (_1.GridY != 0)
+		if (p1.GridY != 0)
 		{
-			GridY = _1.GridY;
+			GridY = p1.GridY;
 		}
 		if (ActorIds_ == CommonFields.DefaultInts)
 		{
 			ActorIds_ = CommonFields.TempInts;
-			ActorIds_.Add(_1.ActorIds_);
+			ActorIds_.Add(p1.ActorIds_);
 			if (ActorIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -348,12 +348,12 @@ public sealed class ConfigDataTaiWuUnrealSeaNodeClientInfo : IMessage<ConfigData
 		}
 		else
 		{
-			ActorIds_.Add(_1.ActorIds_);
+			ActorIds_.Add(p1.ActorIds_);
 		}
 		if (Gridlist_ == CommonFields.DefaultInts)
 		{
 			Gridlist_ = CommonFields.TempInts;
-			Gridlist_.Add(_1.Gridlist_);
+			Gridlist_.Add(p1.Gridlist_);
 			if (Gridlist_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -365,43 +365,43 @@ public sealed class ConfigDataTaiWuUnrealSeaNodeClientInfo : IMessage<ConfigData
 		}
 		else
 		{
-			Gridlist_.Add(_1.Gridlist_);
+			Gridlist_.Add(p1.Gridlist_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				MapId = _1.ReadInt32();
+				MapId = p1.ReadInt32();
 				break;
 			case 32u:
-				UnrealSeaInfoId = _1.ReadInt32();
+				UnrealSeaInfoId = p1.ReadInt32();
 				break;
 			case 40u:
-				GridX = _1.ReadInt32();
+				GridX = p1.ReadInt32();
 				break;
 			case 48u:
-				GridY = _1.ReadInt32();
+				GridY = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (ActorIds_ == CommonFields.DefaultInts)
 				{
 					ActorIds_ = CommonFields.TempInts;
-					ActorIds_.AddEntriesFrom(_1, _repeated_ActorIds_codec);
+					ActorIds_.AddEntriesFrom(p1, _repeated_ActorIds_codec);
 					if (ActorIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -413,7 +413,7 @@ public sealed class ConfigDataTaiWuUnrealSeaNodeClientInfo : IMessage<ConfigData
 				}
 				else
 				{
-					ActorIds_.AddEntriesFrom(_1, _repeated_ActorIds_codec);
+					ActorIds_.AddEntriesFrom(p1, _repeated_ActorIds_codec);
 				}
 				break;
 			case 64u:
@@ -421,7 +421,7 @@ public sealed class ConfigDataTaiWuUnrealSeaNodeClientInfo : IMessage<ConfigData
 				if (Gridlist_ == CommonFields.DefaultInts)
 				{
 					Gridlist_ = CommonFields.TempInts;
-					Gridlist_.AddEntriesFrom(_1, _repeated_Gridlist_codec);
+					Gridlist_.AddEntriesFrom(p1, _repeated_Gridlist_codec);
 					if (Gridlist_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -433,7 +433,7 @@ public sealed class ConfigDataTaiWuUnrealSeaNodeClientInfo : IMessage<ConfigData
 				}
 				else
 				{
-					Gridlist_.AddEntriesFrom(_1, _repeated_Gridlist_codec);
+					Gridlist_.AddEntriesFrom(p1, _repeated_Gridlist_codec);
 				}
 				break;
 			}

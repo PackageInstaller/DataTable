@@ -14,9 +14,9 @@ public class HuanShouCrystalComposeNetTask : NetWorkTaskBase
 
 	public List<BagItem> ItemList { get; set; }
 
-	public HuanShouCrystalComposeNetTask(int _1)
+	public HuanShouCrystalComposeNetTask(int p1)
 	{
-		m_index = _1;
+		m_index = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -36,10 +36,10 @@ public class HuanShouCrystalComposeNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSBSectHuanShouCrystalGainFragRewardAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, int _1, List<BagItem> _1)
+	private void OnNetAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		ItemList = _1;
+		Result = p1;
+		ItemList = p3;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

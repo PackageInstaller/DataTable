@@ -10,7 +10,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class WorldMirrorUITask(string _1) : UITask(typeof(WorldMirrorUITask).Name)
+public sealed class WorldMirrorUITask(string p1) : UITask(typeof(WorldMirrorUITask).Name)
 {
 	private WorldMirrorUIController m_mainCtrl;
 
@@ -43,12 +43,12 @@ public sealed class WorldMirrorUITask(string _1) : UITask(typeof(WorldMirrorUITa
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static WorldMirrorUITask StartTask(UIIntent _1, IPointNode _1, Action _1)
+	public static WorldMirrorUITask StartTask(UIIntent p1, IPointNode p2, Action p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(WorldMirrorUITask).Name);
-		uIIntentReturnable.SetParam("IPointNode", _1);
-		uIIntentReturnable.SetParam("actionOnEnd", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is WorldMirrorUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(WorldMirrorUITask).Name);
+		uIIntentReturnable.SetParam("IPointNode", p2);
+		uIIntentReturnable.SetParam("actionOnEnd", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is WorldMirrorUITask result))
 		{
 			Debug.LogError("start WorldMirrorUITask error! ");
 			return null;
@@ -56,10 +56,10 @@ public sealed class WorldMirrorUITask(string _1) : UITask(typeof(WorldMirrorUITa
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InintFromIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InintFromIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -72,10 +72,10 @@ public sealed class WorldMirrorUITask(string _1) : UITask(typeof(WorldMirrorUITa
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InintFromIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InintFromIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -151,15 +151,15 @@ public sealed class WorldMirrorUITask(string _1) : UITask(typeof(WorldMirrorUITa
 		ReturnPrevUITask();
 	}
 
-	public void OnLeaveBtnCb(UIControllerBase _1)
+	public void OnLeaveBtnCb(UIControllerBase p1)
 	{
 		PauseTask();
-		Singleton<EventManager>.Instance._0024VNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
+		Singleton<EventManager>.Instance._0024BOb(EventID.WorldMap_OnMoveToPreWayPoint, p2: true);
 	}
 
-	private void MainCtrlOnEventOnEnter(IPointEvent _1)
+	private void MainCtrlOnEventOnEnter(IPointEvent p1)
 	{
-		WorldWayPointEventInfo eventInfo = _1._0024LME();
+		WorldWayPointEventInfo eventInfo = p1._0024doE();
 		if (eventInfo.EventId != 0)
 		{
 			WayPointEventInfo wayPointEventInfo = new WayPointEventInfo(eventInfo.EventId, null);
@@ -171,7 +171,7 @@ public sealed class WorldMirrorUITask(string _1) : UITask(typeof(WorldMirrorUITa
 		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(eventInfo.EventId);
 		if (configDataWayPointEventInfo.DialogBeforeId != 0)
 		{
-			DialogUITask.StartDialogUITask(configDataWayPointEventInfo.DialogBeforeId, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(configDataWayPointEventInfo.DialogBeforeId, DialogCallType.Normal, (int num) =>
 			{
 				StartWayPointNetTask(eventInfo);
 			});
@@ -182,27 +182,27 @@ public sealed class WorldMirrorUITask(string _1) : UITask(typeof(WorldMirrorUITa
 		}
 	}
 
-	private void StartWayPointNetTask(WorldWayPointEventInfo _1)
+	private void StartWayPointNetTask(WorldWayPointEventInfo p1)
 	{
-		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1.EventId);
+		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p1.EventId);
 		int targentWayPoint = configDataWayPointEventInfo.FuncTypeParam;
-		Debug.LogWarning("StartWayPointNetTaskm:   ", _1.EventId, "   wayPointId us  ", targentWayPoint);
-		Singleton<HappeningManager>.Instance.StartWayPointEventStartNetTask(m_pointNode._0024QME().m_id, _1.EventId, 0, delegate
+		Debug.LogWarning("StartWayPointNetTaskm:   ", p1.EventId, "   wayPointId us  ", targentWayPoint);
+		Singleton<HappeningManager>.Instance.StartWayPointEventStartNetTask(m_pointNode._0024ioE().m_id, p1.EventId, 0, (WayPointEventStartNetTask wayPointEventStartNetTask) =>
 		{
 			if (WorldMapTask.Instance() != null)
 			{
 				WorldMapTask.Instance().LoadAndUpdateEventAndWayPoint();
 			}
 			PauseTask();
-			TransferWayPoint(targentWayPoint, _1.EventId);
+			TransferWayPoint(targentWayPoint, p1.EventId);
 			CommonUtility.FireWorldMapEnterEnd();
 		});
 	}
 
-	private void TransferWayPoint(int _1, int _1)
+	private void TransferWayPoint(int p1, int p2)
 	{
-		int funcTypeParam = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1).FuncTypeParam;
-		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(funcTypeParam);
+		int funcTypeParam = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p2).FuncTypeParam;
+		WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024eXD(funcTypeParam);
 		if (wayPointInfo != null)
 		{
 			WorldMapTask.Instance().OnWayPointClick(wayPointInfo);
@@ -215,12 +215,12 @@ public sealed class WorldMirrorUITask(string _1) : UITask(typeof(WorldMirrorUITa
 
 	private void MoveToPre()
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
+		Singleton<EventManager>.Instance._0024BOb(EventID.WorldMap_OnMoveToPreWayPoint, p2: true);
 	}
 
-	private void InintFromIntent(UIIntentCustom _1)
+	private void InintFromIntent(UIIntentCustom p1)
 	{
-		m_pointNode = _1.GetClassParam<IPointNode>("IPointNode");
-		m_actionOnEnd = _1.GetClassParam<Action>("actionOnEnd");
+		m_pointNode = p1.GetClassParam<IPointNode>("IPointNode");
+		m_actionOnEnd = p1.GetClassParam<Action>("actionOnEnd");
 	}
 }

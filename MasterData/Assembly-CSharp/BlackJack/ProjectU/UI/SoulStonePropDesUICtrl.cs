@@ -186,140 +186,140 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 	[AutoBind("./SoulMark/SoulGroup/Icon", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_icon;
 
-	public void ShowSoulView(WeaponInfo _1, int _1, CharacterDetailDataType _1, bool _1, bool _1, bool _1)
+	public void ShowSoulView(WeaponInfo p1, int p2, CharacterDetailDataType p3, bool p4, bool p5, bool p6)
 	{
-		WeaponSlotStatus _2 = WeaponSlotStatus.Inlayed;
-		SoulItemInfo soulItemInfoBySlotIndex = CharacterUtil.GetSoulItemInfoBySlotIndex(_1, _1, _1, ref _2);
+		WeaponSlotStatus p7 = WeaponSlotStatus.Inlayed;
+		SoulItemInfo soulItemInfoBySlotIndex = CharacterUtil.GetSoulItemInfoBySlotIndex(p1, p2, p3, ref p7);
 		UpdateSoulBasicInfo(soulItemInfoBySlotIndex);
 		UpdateLockState(soulItemInfoBySlotIndex);
-		ShowSuitProp(_1, _1, _1);
+		ShowSuitProp(p1, p2, p3);
 		UpdateGetWay();
 		m_panelState.SetToUIStateExtra("Normal");
 		UpdateLabel(soulItemInfoBySlotIndex);
-		m_unloadButton.SetActiveSafely(_1);
+		m_unloadButton.SetActiveSafely(p4);
 		m_removeButtonState.SetToUIStateExtra("Right");
 		m_changeButtonState.SetToUIStateExtra("Right");
-		m_changeButton.SetActiveSafely(_1);
-		m_forgeButton.SetActiveSafely(_1);
-		m_condensedButton.SetActiveSafely(_1: false);
-		m_putButton.SetActiveSafely(_1: false);
-		if (_1)
+		m_changeButton.SetActiveSafely(p6);
+		m_forgeButton.SetActiveSafely(p5);
+		m_condensedButton.SetActiveSafely(p2: false);
+		m_putButton.SetActiveSafely(p2: false);
+		if (p5)
 		{
-			UpdateForgeBtnState(_1);
+			UpdateForgeBtnState(p3);
 		}
-		m_insertButton.SetActiveSafely(_1: false);
+		m_insertButton.SetActiveSafely(p2: false);
 	}
 
-	public void ShowSoulView(WeaponInstanceInfo _1, int _1)
+	public void ShowSoulView(WeaponInstanceInfo p1, int p2)
 	{
-		SoulItemInfo soulItemInfo = _1.SoulItemInfos[_1];
-		UpdateSoulBasicInfo(soulItemInfo);
-		m_lockstate.SetActiveSafely(_1: false);
-		UpdateLabel(soulItemInfo, _1: false);
-		m_refusestate.SetActiveSafely(_1: false);
-		ShowSuitProp(_1, _1);
+		SoulItemInfo p3 = p1.SoulItemInfos[p2];
+		UpdateSoulBasicInfo(p3);
+		m_lockstate.SetActiveSafely(p2: false);
+		UpdateLabel(p3, p2: false);
+		m_refusestate.SetActiveSafely(p2: false);
+		ShowSuitProp(p1, p2);
 		UpdateGetWay();
 		m_panelState.SetToUIStateExtra("Normal");
-		m_unloadButton.SetActiveSafely(_1: false);
-		m_changeButton.SetActiveSafely(_1: false);
-		m_forgeButton.SetActiveSafely(_1: false);
-		m_condensedButton.SetActiveSafely(_1: false);
-		m_insertButton.SetActiveSafely(_1: false);
-		m_putButton.SetActiveSafely(_1: false);
+		m_unloadButton.SetActiveSafely(p2: false);
+		m_changeButton.SetActiveSafely(p2: false);
+		m_forgeButton.SetActiveSafely(p2: false);
+		m_condensedButton.SetActiveSafely(p2: false);
+		m_insertButton.SetActiveSafely(p2: false);
+		m_putButton.SetActiveSafely(p2: false);
 	}
 
-	public void ShowSoulViewInsert(WeaponInfo _1, int _1, CharacterDetailDataType _1 = CharacterDetailDataType.Normal)
+	public void ShowSoulViewInsert(WeaponInfo p1, int p2, CharacterDetailDataType p3 = CharacterDetailDataType.Normal)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("SoulStonePropDesUICtrl::ShowSoulViewInsert  weaponInfo==null");
 			return;
 		}
 		m_panelState.SetToUIStateExtra("NoButton");
-		m_unloadButton.SetActiveSafely(_1: false);
-		m_changeButton.SetActiveSafely(_1: false);
-		m_forgeButton.SetActiveSafely(_1: false);
-		m_condensedButton.SetActiveSafely(_1: false);
-		m_insertButton.SetActiveSafely(_1: false);
-		m_putButton.SetActiveSafely(_1: false);
-		WeaponSlotStatus _2 = WeaponSlotStatus.Inlayed;
-		SoulItemInfo soulItemInfoBySlotIndex = CharacterUtil.GetSoulItemInfoBySlotIndex(_1, _1, _1, ref _2);
+		m_unloadButton.SetActiveSafely(p2: false);
+		m_changeButton.SetActiveSafely(p2: false);
+		m_forgeButton.SetActiveSafely(p2: false);
+		m_condensedButton.SetActiveSafely(p2: false);
+		m_insertButton.SetActiveSafely(p2: false);
+		m_putButton.SetActiveSafely(p2: false);
+		WeaponSlotStatus p4 = WeaponSlotStatus.Inlayed;
+		SoulItemInfo soulItemInfoBySlotIndex = CharacterUtil.GetSoulItemInfoBySlotIndex(p1, p2, p3, ref p4);
 		if (soulItemInfoBySlotIndex != null)
 		{
-			UpdateSoulBasicInfo(soulItemInfoBySlotIndex, (_2 == WeaponSlotStatus.Inlayed) ? eBottomState.Equip : eBottomState.None);
+			UpdateSoulBasicInfo(soulItemInfoBySlotIndex, (p4 == WeaponSlotStatus.Inlayed) ? eBottomState.Equip : eBottomState.None);
 			UpdateLockState(soulItemInfoBySlotIndex);
-			ShowSuitProp(_1, _1, _1);
+			ShowSuitProp(p1, p2, p3);
 			UpdateLabel(soulItemInfoBySlotIndex);
 			UpdateGetWay();
 		}
 	}
 
-	public void ShowSoulViewInsertCampare(WeaponInfo _1, int _1, CharacterDetailDataType _1, SoulItemInfo _1)
+	public void ShowSoulViewInsertCampare(WeaponInfo p1, int p2, CharacterDetailDataType p3, SoulItemInfo p4)
 	{
-		m_butonGroup.SetActiveSafely(_1: false);
-		UpdateSoulBasicInfo(_1);
-		UpdateLockState(_1);
-		ShowSuitProp(_1, _1, _1, _1);
+		m_butonGroup.SetActiveSafely(p2: false);
+		UpdateSoulBasicInfo(p4);
+		UpdateLockState(p4);
+		ShowSuitProp(p1, p2, p3, p4);
 		UpdateGetWay();
-		UpdateLabel(_1);
+		UpdateLabel(p4);
 		m_panelState.SetToUIStateExtra("Normal");
-		m_unloadButton.SetActiveSafely(_1: false);
-		m_changeButton.SetActiveSafely(_1: true);
+		m_unloadButton.SetActiveSafely(p2: false);
+		m_changeButton.SetActiveSafely(p2: true);
 		m_changeButtonState.SetToUIStateExtra("Right");
-		m_forgeButton.SetActiveSafely(_1: true);
-		UpdateForgeBtnState(_1);
-		m_condensedButton.SetActiveSafely(_1: false);
-		m_insertButton.SetActiveSafely(_1: false);
-		m_putButton.SetActiveSafely(_1: false);
+		m_forgeButton.SetActiveSafely(p2: true);
+		UpdateForgeBtnState(p3);
+		m_condensedButton.SetActiveSafely(p2: false);
+		m_insertButton.SetActiveSafely(p2: false);
+		m_putButton.SetActiveSafely(p2: false);
 	}
 
-	public void ShowSoulViewInPlan(SoulPlanInfo _1, int _1, SoulItemInfo _1, bool _1)
+	public void ShowSoulViewInPlan(SoulPlanInfo p1, int p2, SoulItemInfo p3, bool p4)
 	{
-		m_butonGroup.SetActiveSafely(_1: false);
-		UpdateSoulBasicInfo(_1, (!_1) ? eBottomState.Plan : eBottomState.None);
-		UpdateLockState(_1);
-		ShowSuitPropInPlan(_1, _1, _1);
+		m_butonGroup.SetActiveSafely(p2: false);
+		UpdateSoulBasicInfo(p3, (!p4) ? eBottomState.Plan : eBottomState.None);
+		UpdateLockState(p3);
+		ShowSuitPropInPlan(p1, p2, p3);
 		UpdateGetWay();
-		UpdateLabel(_1);
-		m_panelState.SetToUIStateExtra(_1 ? "Normal" : "NoButton");
-		m_unloadButton.SetActiveSafely(_1);
+		UpdateLabel(p3);
+		m_panelState.SetToUIStateExtra(p4 ? "Normal" : "NoButton");
+		m_unloadButton.SetActiveSafely(p4);
 		m_removeButtonState.SetToUIStateExtra("Middle");
-		m_changeButton.SetActiveSafely(_1: false);
-		m_forgeButton.SetActiveSafely(_1: false);
-		m_condensedButton.SetActiveSafely(_1: false);
-		m_insertButton.SetActiveSafely(_1: false);
-		m_putButton.SetActiveSafely(_1: false);
+		m_changeButton.SetActiveSafely(p2: false);
+		m_forgeButton.SetActiveSafely(p2: false);
+		m_condensedButton.SetActiveSafely(p2: false);
+		m_insertButton.SetActiveSafely(p2: false);
+		m_putButton.SetActiveSafely(p2: false);
 	}
 
-	public void ShowSoulViewWillInPlan(SoulPlanInfo _1, int _1, SoulItemInfo _1, bool _1)
+	public void ShowSoulViewWillInPlan(SoulPlanInfo p1, int p2, SoulItemInfo p3, bool p4)
 	{
-		m_butonGroup.SetActiveSafely(_1: false);
-		UpdateSoulBasicInfo(_1);
-		UpdateLockState(_1);
-		ShowSuitPropInPlan(_1, _1, _1);
+		m_butonGroup.SetActiveSafely(p2: false);
+		UpdateSoulBasicInfo(p3);
+		UpdateLockState(p3);
+		ShowSuitPropInPlan(p1, p2, p3);
 		UpdateGetWay();
-		UpdateLabel(_1);
-		m_panelState.SetToUIStateExtra(_1 ? "Normal" : "NoButton");
-		m_unloadButton.SetActiveSafely(_1: false);
+		UpdateLabel(p3);
+		m_panelState.SetToUIStateExtra(p4 ? "Normal" : "NoButton");
+		m_unloadButton.SetActiveSafely(p2: false);
 		m_changeButtonState.SetToUIStateExtra("Middle");
-		m_changeButton.SetActiveSafely(_1);
-		m_forgeButton.SetActiveSafely(_1: false);
-		m_condensedButton.SetActiveSafely(_1: false);
-		m_insertButton.SetActiveSafely(_1: false);
-		m_putButton.SetActiveSafely(_1: false);
+		m_changeButton.SetActiveSafely(p4);
+		m_forgeButton.SetActiveSafely(p2: false);
+		m_condensedButton.SetActiveSafely(p2: false);
+		m_insertButton.SetActiveSafely(p2: false);
+		m_putButton.SetActiveSafely(p2: false);
 	}
 
-	private void UpdateForgeBtnState(CharacterDetailDataType _1)
+	private void UpdateForgeBtnState(CharacterDetailDataType p1)
 	{
 		SoulIntensifyUITask.UpdateSoulLvLimit();
-		if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024bUD(GameFunctionType.GameFunctionType_SoulStarUp, out var _) || _1 != CharacterDetailDataType.Normal)
+		if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024dVD(GameFunctionType.GameFunctionType_SoulStarUp, out var _) || p1 != CharacterDetailDataType.Normal)
 		{
 			CommonUIStateController component = m_forgeButton.GetComponent<CommonUIStateController>();
 			if (component != null)
 			{
 				component.SetToUIStateExtra("Grey");
 			}
-			m_forgeButton.interactable = _1 == CharacterDetailDataType.Normal;
+			m_forgeButton.interactable = p1 == CharacterDetailDataType.Normal;
 			return;
 		}
 		CommonUIStateController component2 = m_forgeButton.GetComponent<CommonUIStateController>();
@@ -331,217 +331,217 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 		m_forgeButton.interactable = true;
 	}
 
-	public void ShowSoulTipDesc(SoulItemInfo _1, bool _1, bool _1 = true)
+	public void ShowSoulTipDesc(SoulItemInfo p1, bool p2, bool p3 = true)
 	{
-		m_butonGroup.SetActiveSafely(_1: false);
-		m_refusestate.SetActiveSafely(_1: false);
-		m_lockstate.SetActiveSafely(_1: false);
-		if (_1)
+		m_butonGroup.SetActiveSafely(p2: false);
+		m_refusestate.SetActiveSafely(p2: false);
+		m_lockstate.SetActiveSafely(p2: false);
+		if (p3)
 		{
-			UpdateLabel(_1, _1: false);
+			UpdateLabel(p1, p2: false);
 		}
 		m_panelState.SetToUIStateExtra("NoButton");
-		bool flag = false;
-		if (_1.AdvanceProperties == null || _1.AdvanceProperties.Count == 0)
+		bool p4 = false;
+		if (p1.AdvanceProperties == null || p1.AdvanceProperties.Count == 0)
 		{
-			flag = true;
+			p4 = true;
 		}
-		else if (_1)
+		else if (p2)
 		{
-			UpdateLockState(_1);
-			UpdateLabel(_1);
+			UpdateLockState(p1);
+			UpdateLabel(p1);
 		}
-		UpdateSoulBasicInfo(_1, eBottomState.None, flag);
-		ShowMaxSuitProp(_1);
+		UpdateSoulBasicInfo(p1, eBottomState.None, p4);
+		ShowMaxSuitProp(p1);
 		UpdateGetWay();
-		m_unloadButton.SetActiveSafely(_1: false);
-		m_changeButton.SetActiveSafely(_1: false);
-		m_forgeButton.SetActiveSafely(_1: false);
-		m_condensedButton.SetActiveSafely(_1: false);
-		m_insertButton.SetActiveSafely(_1: false);
-		m_putButton.SetActiveSafely(_1: false);
+		m_unloadButton.SetActiveSafely(p2: false);
+		m_changeButton.SetActiveSafely(p2: false);
+		m_forgeButton.SetActiveSafely(p2: false);
+		m_condensedButton.SetActiveSafely(p2: false);
+		m_insertButton.SetActiveSafely(p2: false);
+		m_putButton.SetActiveSafely(p2: false);
 	}
 
-	public void ShowSoulTipsInArrange(SoulItemInfo _1)
+	public void ShowSoulTipsInArrange(SoulItemInfo p1)
 	{
-		m_butonGroup.SetActiveSafely(_1: false);
-		m_refusestate.SetActiveSafely(_1: false);
-		m_lockstate.SetActiveSafely(_1: false);
-		UpdateLabel(_1, _1: false);
+		m_butonGroup.SetActiveSafely(p2: false);
+		m_refusestate.SetActiveSafely(p2: false);
+		m_lockstate.SetActiveSafely(p2: false);
+		UpdateLabel(p1, p2: false);
 		m_panelState.SetToUIStateExtra("Normal");
-		bool flag = false;
-		if (_1.AdvanceProperties == null || _1.AdvanceProperties.Count == 0)
+		bool p2 = false;
+		if (p1.AdvanceProperties == null || p1.AdvanceProperties.Count == 0)
 		{
-			flag = true;
+			p2 = true;
 		}
 		else
 		{
-			UpdateLockState(_1);
-			UpdateLabel(_1);
+			UpdateLockState(p1);
+			UpdateLabel(p1);
 		}
-		UpdateSoulBasicInfo(_1, eBottomState.None, flag);
-		ShowMaxSuitProp(_1);
+		UpdateSoulBasicInfo(p1, eBottomState.None, p2);
+		ShowMaxSuitProp(p1);
 		UpdateGetWay();
-		m_unloadButton.SetActiveSafely(_1: false);
-		m_changeButton.SetActiveSafely(_1: false);
-		m_forgeButton.SetActiveSafely(_1: true);
+		m_unloadButton.SetActiveSafely(p2: false);
+		m_changeButton.SetActiveSafely(p2: false);
+		m_forgeButton.SetActiveSafely(p2: true);
 		UpdateForgeBtnState(CharacterDetailDataType.Normal);
 		m_condensedButton.SetActiveSafely(CharacterUIUtility.IsSoulRefineOpen());
-		m_insertButton.SetActiveSafely(_1: false);
-		m_putButton.SetActiveSafely(_1: false);
+		m_insertButton.SetActiveSafely(p2: false);
+		m_putButton.SetActiveSafely(p2: false);
 	}
 
-	public void ShowSoulWeaponDesc(WeaponInfo _1, int _1, CharacterDetailDataType _1, SoulItemInfo _1)
+	public void ShowSoulWeaponDesc(WeaponInfo p1, int p2, CharacterDetailDataType p3, SoulItemInfo p4)
 	{
-		UpdateSoulBasicInfo(_1);
-		UpdateLockState(_1);
-		UpdateLabel(_1);
-		ShowSuitProp(_1, _1, _1, _1);
+		UpdateSoulBasicInfo(p4);
+		UpdateLockState(p4);
+		UpdateLabel(p4);
+		ShowSuitProp(p1, p2, p3, p4);
 		UpdateGetWay();
 		m_panelState.SetToUIStateExtra("Normal");
-		m_unloadButton.SetActiveSafely(_1: false);
-		m_changeButton.SetActiveSafely(_1: false);
-		m_forgeButton.SetActiveSafely(_1: true);
-		UpdateForgeBtnState(_1);
-		m_condensedButton.SetActiveSafely(_1: false);
-		m_insertButton.SetActiveSafely(_1: true);
-		m_putButton.SetActiveSafely(_1: false);
+		m_unloadButton.SetActiveSafely(p2: false);
+		m_changeButton.SetActiveSafely(p2: false);
+		m_forgeButton.SetActiveSafely(p2: true);
+		UpdateForgeBtnState(p3);
+		m_condensedButton.SetActiveSafely(p2: false);
+		m_insertButton.SetActiveSafely(p2: true);
+		m_putButton.SetActiveSafely(p2: false);
 	}
 
-	public void ShowSoulTipDescMergeLeft(SoulItemInfo _1, bool _1)
+	public void ShowSoulTipDescMergeLeft(SoulItemInfo p1, bool p2)
 	{
-		m_butonGroup.SetActiveSafely(_1: false);
-		m_refusestate.SetActiveSafely(_1: false);
-		m_lockstate.SetActiveSafely(_1: false);
-		UpdateLabel(_1);
+		m_butonGroup.SetActiveSafely(p2: false);
+		m_refusestate.SetActiveSafely(p2: false);
+		m_lockstate.SetActiveSafely(p2: false);
+		UpdateLabel(p1);
 		m_panelState.SetToUIStateExtra("Normal");
-		bool flag = false;
-		if (_1.AdvanceProperties == null || _1.AdvanceProperties.Count == 0)
+		bool p3 = false;
+		if (p1.AdvanceProperties == null || p1.AdvanceProperties.Count == 0)
 		{
-			flag = true;
+			p3 = true;
 		}
 		else
 		{
-			UpdateLockState(_1);
+			UpdateLockState(p1);
 		}
-		UpdateSoulBasicInfo(_1, eBottomState.None, flag);
-		ShowMaxSuitProp(_1);
+		UpdateSoulBasicInfo(p1, eBottomState.None, p3);
+		ShowMaxSuitProp(p1);
 		UpdateGetWay();
-		m_unloadButton.SetActiveSafely(_1: false);
-		m_forgeButton.SetActiveSafely(_1: false);
-		m_condensedButton.SetActiveSafely(_1: false);
-		m_insertButton.SetActiveSafely(_1: false);
-		if (!_1)
+		m_unloadButton.SetActiveSafely(p2: false);
+		m_forgeButton.SetActiveSafely(p2: false);
+		m_condensedButton.SetActiveSafely(p2: false);
+		m_insertButton.SetActiveSafely(p2: false);
+		if (!p2)
 		{
-			m_changeButton.SetActiveSafely(_1: false);
+			m_changeButton.SetActiveSafely(p2: false);
 			m_changeButtonState.SetToUIStateExtra("Middle");
-			m_putButton.SetActiveSafely(_1: true);
+			m_putButton.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_changeButton.SetActiveSafely(_1: true);
-			m_putButton.SetActiveSafely(_1: false);
+			m_changeButton.SetActiveSafely(p2: true);
+			m_putButton.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void ShowSoulTipDescMergeRight(SoulItemInfo _1, bool _1)
+	public void ShowSoulTipDescMergeRight(SoulItemInfo p1, bool p2)
 	{
-		m_butonGroup.SetActiveSafely(_1: false);
+		m_butonGroup.SetActiveSafely(p2: false);
 		m_panelState.SetToUIStateExtra("Normal");
-		m_refusestate.SetActiveSafely(_1: false);
-		m_lockstate.SetActiveSafely(_1: false);
-		UpdateLabel(_1);
-		bool flag = false;
-		if (_1.AdvanceProperties == null || _1.AdvanceProperties.Count == 0)
+		m_refusestate.SetActiveSafely(p2: false);
+		m_lockstate.SetActiveSafely(p2: false);
+		UpdateLabel(p1);
+		bool p3 = false;
+		if (p1.AdvanceProperties == null || p1.AdvanceProperties.Count == 0)
 		{
-			flag = true;
+			p3 = true;
 		}
-		UpdateSoulBasicInfo(_1, _1 ? eBottomState.Merge : eBottomState.None, flag);
-		ShowMaxSuitProp(_1);
+		UpdateSoulBasicInfo(p1, p2 ? eBottomState.Merge : eBottomState.None, p3);
+		ShowMaxSuitProp(p1);
 		UpdateGetWay();
-		m_unloadButton.SetActiveSafely(!_1);
-		m_forgeButton.SetActiveSafely(_1: false);
-		m_condensedButton.SetActiveSafely(_1: false);
-		m_insertButton.SetActiveSafely(_1: false);
-		m_putButton.SetActiveSafely(_1: false);
-		m_changeButton.SetActiveSafely(_1: false);
-		if (!_1)
+		m_unloadButton.SetActiveSafely(!p2);
+		m_forgeButton.SetActiveSafely(p2: false);
+		m_condensedButton.SetActiveSafely(p2: false);
+		m_insertButton.SetActiveSafely(p2: false);
+		m_putButton.SetActiveSafely(p2: false);
+		m_changeButton.SetActiveSafely(p2: false);
+		if (!p2)
 		{
 			m_removeButtonState.SetToUIStateExtra("Middle");
 		}
 	}
 
-	private void UpdateLockState(SoulItemInfo _1)
+	private void UpdateLockState(SoulItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("SoulStonePropDesUICtrl::UpdateLockState  slotInfos==null");
 			return;
 		}
-		m_lockstate.SetActiveSafely(_1: true);
-		m_lockstate.SetToUIStateExtra(_1.IsLocked ? "Lock" : "Unlock");
-		bool flag = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024yHD(_1.InstanceId) > 0;
-		bool flag2 = !_1.IsLocked && !flag;
+		m_lockstate.SetActiveSafely(p2: true);
+		m_lockstate.SetToUIStateExtra(p1.IsLocked ? "Lock" : "Unlock");
+		bool flag = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ajD(p1.InstanceId) > 0;
+		bool flag2 = !p1.IsLocked && !flag;
 		m_refusestate.gameObject.SetActiveSafely(flag2);
 		if (flag2)
 		{
-			m_refusestate.SetToUIStateExtra(_1.PreDiscard ? "Lock" : "Unlock");
+			m_refusestate.SetToUIStateExtra(p1.PreDiscard ? "Lock" : "Unlock");
 		}
 	}
 
-	public void UpdateJobBar(SoulItemInfo _1)
+	public void UpdateJobBar(SoulItemInfo p1)
 	{
-		m_gojobState.SetActiveSafely(_1: false);
+		m_gojobState.SetActiveSafely(p2: false);
 	}
 
-	private void UpdateBaseProperty(SoulItemInfo _1, bool _1)
+	private void UpdateBaseProperty(SoulItemInfo p1, bool p2)
 	{
-		ConfigDataItemInfo souItemData = _1.ItemConfig;
-		m_propDescObj.SetActiveSafely(_1: true);
+		ConfigDataItemInfo souItemData = p1.ItemConfig;
+		m_propDescObj.SetActiveSafely(p2: true);
 		m_PropItems.ClearItem();
-		RepeatedField<CommonPropertyInfo> baseProperties = _1.Config.BaseProperties;
-		Dictionary<int, ConfigDataSoulPropertyGrowInfo> dictionary = ConfigDataSoulPropertyGrowInfo.GroupLevel2Infos.get_Item(_1.Config.BaseGrowGroupId);
-		int key = _1.Level;
-		if (_1)
+		RepeatedField<CommonPropertyInfo> baseProperties = p1.Config.BaseProperties;
+		Dictionary<int, ConfigDataSoulPropertyGrowInfo> dictionary = ConfigDataSoulPropertyGrowInfo.GroupLevel2Infos.get_Item(p1.Config.BaseGrowGroupId);
+		int key = p1.Level;
+		if (p2)
 		{
 			key = dictionary.Values.Count;
 		}
 		ConfigDataSoulPropertyGrowInfo configDataSoulPropertyGrowInfo = null;
 		if (dictionary.ContainsKey(key))
 		{
-			configDataSoulPropertyGrowInfo = dictionary.get_Item(_1.Level);
+			configDataSoulPropertyGrowInfo = dictionary.get_Item(p1.Level);
 		}
 		for (int i = 0; i < baseProperties.Count; i++)
 		{
 			PropertyItemCtrl propertyItemCtrl = m_PropItems.CreateItem();
-			Fix64 fix = Fix64.One;
+			Fix64 p3 = Fix64.One;
 			if (configDataSoulPropertyGrowInfo != null)
 			{
-				fix = (Fix64)configDataSoulPropertyGrowInfo.GrowCoefficient / Formula.Fix64_100;
+				p3 = (Fix64)configDataSoulPropertyGrowInfo.GrowCoefficient / Formula.Fix64_100;
 			}
-			propertyItemCtrl.ShowProp(baseProperties.get_Item(i), fix, true, true);
+			propertyItemCtrl.ShowProp(baseProperties.get_Item(i), p3, p3: true, p4: true);
 		}
 		Dictionary<int, ConfigDataSoulLevelInfo> allConfigDataSoulLevelInfo = ConfigDataLoader.Instance.GetAllConfigDataSoulLevelInfo();
-		ConfigDataSoulLevelInfo configDataSoulLevelInfo = ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(_1.Level);
+		ConfigDataSoulLevelInfo configDataSoulLevelInfo = ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(p1.Level);
 		IOrderedEnumerable<KeyValuePair<int, ConfigDataSoulLevelInfo>> source = allConfigDataSoulLevelInfo.OrderBy((KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair4) => keyValuePair4.Key);
 		if (configDataSoulLevelInfo != null)
 		{
-			if (_1.AdvanceProperties.Count > 0)
+			if (p1.AdvanceProperties.Count > 0)
 			{
 				int i2;
-				for (i2 = 0; i2 < _1.AdvanceProperties.Count; i2++)
+				for (i2 = 0; i2 < p1.AdvanceProperties.Count; i2++)
 				{
 					PropertyItemCtrl propertyItemCtrl2 = m_PropItems.CreateItem();
-					CommonPropertyInfo commonPropertyInfo = _1.AdvanceProperties.get_Item(i2);
+					CommonPropertyInfo commonPropertyInfo = p1.AdvanceProperties.get_Item(i2);
 					KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair = source.FirstOrDefault((KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair4) => keyValuePair4.Value.UnlockCount > i2);
-					int num = GameStaticVar.gamePlayer._0024BiD(_1, (int)commonPropertyInfo.Id);
+					int p4 = GameStaticVar.gamePlayer._0024DjD(p1, (int)commonPropertyInfo.Id);
 					if (keyValuePair.Value != null)
 					{
-						propertyItemCtrl2.ShowProp(commonPropertyInfo, Fix64.One, i2 < configDataSoulLevelInfo.UnlockCount, _1: true, keyValuePair.Value.ID, 0, num);
+						propertyItemCtrl2.ShowProp(commonPropertyInfo, Fix64.One, i2 < configDataSoulLevelInfo.UnlockCount, p4: true, keyValuePair.Value.ID, 0, p4);
 					}
 					else
 					{
-						propertyItemCtrl2.ShowProp(commonPropertyInfo, Fix64.One, i2 < configDataSoulLevelInfo.UnlockCount, true);
+						propertyItemCtrl2.ShowProp(commonPropertyInfo, Fix64.One, i2 < configDataSoulLevelInfo.UnlockCount, p4: true);
 					}
 				}
 			}
@@ -566,61 +566,61 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 		m_propScrollRect.verticalNormalizedPosition = 1f;
 	}
 
-	private void UpdateSoulBasicInfo(SoulItemInfo _1, eBottomState _1 = eBottomState.None, bool _1 = false)
+	private void UpdateSoulBasicInfo(SoulItemInfo p1, eBottomState p2 = eBottomState.None, bool p3 = false)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogWarning("SoulStonePropDesUICtrl::UpdateSoulBasicInfo soulItemInfo == null");
 			return;
 		}
-		ConfigDataItemInfo itemConfig = _1.ItemConfig;
-		m_soulstoneItemCtrl.ShowInfo(_1);
-		m_curItemInfo = _1;
-		m_nameText.text = ConfigDataUtils._0024MGb(itemConfig.ItemNameStrKey);
-		m_equipText.SetActiveSafely(_1 == eBottomState.Equip);
-		m_planText.SetActiveSafely(_1 == eBottomState.Merge || _1 == eBottomState.Plan);
+		ConfigDataItemInfo itemConfig = p1.ItemConfig;
+		m_soulstoneItemCtrl.ShowInfo(p1);
+		m_curItemInfo = p1;
+		m_nameText.text = ConfigDataUtils._0024Shb(itemConfig.ItemNameStrKey);
+		m_equipText.SetActiveSafely(p2 == eBottomState.Equip);
+		m_planText.SetActiveSafely(p2 == eBottomState.Merge || p2 == eBottomState.Plan);
 		if (m_equipText.activeSelf)
 		{
-			m_equipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulInEquip);
+			m_equipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulInEquip);
 		}
-		else if (_1)
+		else if (p3)
 		{
-			m_equipTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPreviewMaxLv);
+			m_equipTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulPreviewMaxLv);
 		}
 		else
 		{
 			m_equipTxt.text = "";
 		}
-		switch (_1)
+		switch (p2)
 		{
 		case eBottomState.Plan:
-			m_txtPlan.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPlanUI1);
+			m_txtPlan.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulPlanUI1);
 			break;
 		case eBottomState.Merge:
-			m_txtPlan.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulMergeUI1);
+			m_txtPlan.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulMergeUI1);
 			break;
 		}
-		UpdateJobBar(_1);
-		UpdateBaseProperty(_1, _1);
+		UpdateJobBar(p1);
+		UpdateBaseProperty(p1, p3);
 	}
 
-	public void ShowMaxSuitProp(SoulItemInfo _1)
+	public void ShowMaxSuitProp(SoulItemInfo p1)
 	{
 		_ = GameManager.Instance.PlayerContext;
-		m_suitRoot.SetActiveSafely(_1: false);
-		m_suitItem1.SetActiveSafely(_1: false);
-		m_suitItem2.SetActiveSafely(_1: false);
+		m_suitRoot.SetActiveSafely(p2: false);
+		m_suitItem1.SetActiveSafely(p2: false);
+		m_suitItem2.SetActiveSafely(p2: false);
 		m_suitActiveText.text = "";
 		m_suitText1.text = "";
 		m_suitText2.text = "";
-		if (ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.m_itemId) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.m_itemId) == null)
 		{
 			return;
 		}
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataSoulSuitInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSoulSuitInfo())
 		{
-			if (item.Value.Group == _1.Config.SuitGroupId)
+			if (item.Value.Group == p1.Config.SuitGroupId)
 			{
 				num = item.Key;
 				break;
@@ -633,94 +633,94 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 		}
 	}
 
-	public void ShowSuitProp(WeaponInfo _1, int _1, CharacterDetailDataType _1, SoulItemInfo _1 = null)
+	public void ShowSuitProp(WeaponInfo p1, int p2, CharacterDetailDataType p3, SoulItemInfo p4 = null)
 	{
 		_ = GameManager.Instance.PlayerContext;
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = CustomizedCharacterUIUtility.GetStaticActor(_1, _1.CharacterId)._0024gMd();
-		SoulItemInfo soulItemInfo = ((_1 != null) ? _1 : array[_1].Value);
-		int _2 = 0;
-		m_suitRoot.SetActiveSafely(_1: false);
-		m_suitItem1.SetActiveSafely(_1: false);
-		m_suitItem2.SetActiveSafely(_1: false);
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = CustomizedCharacterUIUtility.GetStaticActor(p3, p1.CharacterId)._0024iNd();
+		SoulItemInfo p5 = ((p4 != null) ? p4 : array[p2].Value);
+		int p6 = 0;
+		m_suitRoot.SetActiveSafely(p2: false);
+		m_suitItem1.SetActiveSafely(p2: false);
+		m_suitItem2.SetActiveSafely(p2: false);
 		m_suitActiveText.text = "";
 		m_suitText1.text = "";
 		m_suitText2.text = "";
 		List<SoulItemInfo> list = array.Select((KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair) => keyValuePair.Value).ToList();
-		if (_1 != null)
+		if (p4 != null)
 		{
-			list.set_Item(_1, _1);
+			list.set_Item(p2, p4);
 		}
-		int soulSuitProp = SoulUIUtil.GetSoulSuitProp(list, soulItemInfo, ref _2);
+		int soulSuitProp = SoulUIUtil.GetSoulSuitProp(list, p5, ref p6);
 		if (soulSuitProp > 0)
 		{
 			ConfigDataSoulSuitInfo configDataSoulSuitInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(soulSuitProp);
-			ShowSuitData(configDataSoulSuitInfo, _2);
+			ShowSuitData(configDataSoulSuitInfo, p6);
 		}
 	}
 
-	public void ShowSuitProp(WeaponInstanceInfo _1, int _1)
+	public void ShowSuitProp(WeaponInstanceInfo p1, int p2)
 	{
-		SoulItemInfo soulItemInfo = _1.SoulItemInfos[_1];
-		int _2 = 0;
-		m_suitRoot.SetActiveSafely(_1: false);
-		m_suitItem1.SetActiveSafely(_1: false);
-		m_suitItem2.SetActiveSafely(_1: false);
+		SoulItemInfo p3 = p1.SoulItemInfos[p2];
+		int p4 = 0;
+		m_suitRoot.SetActiveSafely(p2: false);
+		m_suitItem1.SetActiveSafely(p2: false);
+		m_suitItem2.SetActiveSafely(p2: false);
 		m_suitActiveText.text = "";
 		m_suitText1.text = "";
 		m_suitText2.text = "";
-		int soulSuitProp = SoulUIUtil.GetSoulSuitProp(_1.SoulItemInfos.ToList(), soulItemInfo, ref _2);
+		int soulSuitProp = SoulUIUtil.GetSoulSuitProp(p1.SoulItemInfos.ToList(), p3, ref p4);
 		if (soulSuitProp > 0)
 		{
 			ConfigDataSoulSuitInfo configDataSoulSuitInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(soulSuitProp);
-			ShowSuitData(configDataSoulSuitInfo, _2);
+			ShowSuitData(configDataSoulSuitInfo, p4);
 		}
 	}
 
-	public void ShowSuitPropInPlan(SoulPlanInfo _1, int _1, SoulItemInfo _1 = null)
+	public void ShowSuitPropInPlan(SoulPlanInfo p1, int p2, SoulItemInfo p3 = null)
 	{
 		_ = GameManager.Instance.PlayerContext;
-		List<SoulItemInfo> list = SoulUIUtil.ConvertSoulPlanToItems(_1);
-		SoulItemInfo soulItemInfo = ((_1 != null) ? _1 : list.get_Item(_1));
-		int _2 = 0;
-		m_suitRoot.SetActiveSafely(_1: false);
-		m_suitItem1.SetActiveSafely(_1: false);
-		m_suitItem2.SetActiveSafely(_1: false);
+		List<SoulItemInfo> list = SoulUIUtil.ConvertSoulPlanToItems(p1);
+		SoulItemInfo p4 = ((p3 != null) ? p3 : list.get_Item(p2));
+		int p5 = 0;
+		m_suitRoot.SetActiveSafely(p2: false);
+		m_suitItem1.SetActiveSafely(p2: false);
+		m_suitItem2.SetActiveSafely(p2: false);
 		m_suitActiveText.text = "";
 		m_suitText1.text = "";
 		m_suitText2.text = "";
-		if (_1 != null)
+		if (p3 != null)
 		{
-			list.set_Item(_1, _1);
+			list.set_Item(p2, p3);
 		}
-		int soulSuitProp = SoulUIUtil.GetSoulSuitProp(list, soulItemInfo, ref _2);
+		int soulSuitProp = SoulUIUtil.GetSoulSuitProp(list, p4, ref p5);
 		if (soulSuitProp > 0)
 		{
 			ConfigDataSoulSuitInfo configDataSoulSuitInfo = ConfigDataLoader.Instance.GetConfigDataSoulSuitInfo(soulSuitProp);
-			ShowSuitData(configDataSoulSuitInfo, _2);
+			ShowSuitData(configDataSoulSuitInfo, p5);
 		}
 	}
 
-	private void ShowSuitData(ConfigDataSoulSuitInfo _1, int _1)
+	private void ShowSuitData(ConfigDataSoulSuitInfo p1, int p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_suitRoot.SetActiveSafely(_1: true);
-			m_suitItem1.SetActiveSafely(_1: true);
-			if (_1 <= 1)
+			m_suitRoot.SetActiveSafely(p2: true);
+			m_suitItem1.SetActiveSafely(p2: true);
+			if (p2 <= 1)
 			{
-				m_suitStateActiveObj.SetActiveSafely(_1: false);
+				m_suitStateActiveObj.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				m_suitStateActiveObj.SetActiveSafely(_1: true);
-				m_suitActiveText.gameObject.SetActiveSafely(_1: false);
+				m_suitStateActiveObj.SetActiveSafely(p2: true);
+				m_suitActiveText.gameObject.SetActiveSafely(p2: false);
 			}
-			SoulUIUtil.ShowSuitText(m_suitItem1State, m_suitText1, ConfigDataUtils._0024MGb(_1.TweDesStrKey), _1 >= 2);
-			SoulUIUtil.ShowSuitText(m_suitItem2State, m_suitText2, ConfigDataUtils._0024MGb(_1.ThreeDesStrKey), _1 >= 3);
+			SoulUIUtil.ShowSuitText(m_suitItem1State, m_suitText1, ConfigDataUtils._0024Shb(p1.TweDesStrKey), p2 >= 2);
+			SoulUIUtil.ShowSuitText(m_suitItem2State, m_suitText2, ConfigDataUtils._0024Shb(p1.ThreeDesStrKey), p2 >= 3);
 		}
 		else
 		{
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DidNotFillIn);
+			string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_DidNotFillIn);
 			Text suitText = m_suitText1;
 			string text2 = (m_suitText2.text = text + " ");
 			suitText.text = text2;
@@ -732,31 +732,31 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 		m_getWayItems.ClearItem();
 		if (m_curItemInfo.ItemConfig.GetPathList.Count > 0)
 		{
-			m_goGetWay.SetActiveSafely(_1: true);
+			m_goGetWay.SetActiveSafely(p2: true);
 			for (int i = 0; i < m_curItemInfo.ItemConfig.GetPathList.Count; i++)
 			{
 				GetWayItem getWayItem = m_getWayItems.CreateItem();
-				GetPathData getPathData = m_curItemInfo.ItemConfig.GetPathList.get_Item(i);
-				getWayItem.Show(getPathData);
+				GetPathData p = m_curItemInfo.ItemConfig.GetPathList.get_Item(i);
+				getWayItem.Show(p);
 			}
 		}
 		else
 		{
-			m_goGetWay.SetActiveSafely(_1: false);
+			m_goGetWay.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void UpdateLabel(SoulItemInfo _1, bool _1 = true)
+	private void UpdateLabel(SoulItemInfo p1, bool p2 = true)
 	{
-		m_soulGroup.SetActiveSafely(_1: true);
+		m_soulGroup.SetActiveSafely(p2: true);
 		m_iconPool.Deactive();
 		foreach (KeyValuePair<int, ConfigDataSoulStoneLabelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSoulStoneLabelInfo())
 		{
 			if (item.Key != 0)
 			{
 				SoulStoneLabelIconUICtrl soulStoneLabelIconUICtrl = m_iconPool.Allocate(out var _);
-				soulStoneLabelIconUICtrl.ShowIcon(item.Key, _1.Label == item.Key);
-				if (_1)
+				soulStoneLabelIconUICtrl.ShowIcon(item.Key, p1.Label == item.Key);
+				if (p2)
 				{
 					soulStoneLabelIconUICtrl.OnLabelCb = OnLabel;
 				}
@@ -792,7 +792,7 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 		}
 		m_getWayItems.Create(m_goGetWay, m_goGetWay.transform, m_goGetWayItemProtype, 3);
 		m_iconPool.Setup(m_icon, m_soulGroup);
-		m_icon.SetActiveSafely(_1: false);
+		m_icon.SetActiveSafely(p2: false);
 	}
 
 	private void OnForgeBtnCb()
@@ -805,7 +805,7 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 
 	private void OnSoulPropRefineCb()
 	{
-		if (CharacterUIUtility.IsSoulRefineOpen(_1: true) && EventOnRefineCb != null)
+		if (CharacterUIUtility.IsSoulRefineOpen(p1: true) && EventOnRefineCb != null)
 		{
 			EventOnRefineCb(m_curItemInfo);
 		}
@@ -835,13 +835,13 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnLabel(int _1)
+	private void OnLabel(int p1)
 	{
-		if (m_curItemInfo.Label == _1)
+		if (m_curItemInfo.Label == p1)
 		{
-			_1 = 0;
+			p1 = 0;
 		}
-		SoulArrangeCtrl_OnLabel(_1);
+		SoulArrangeCtrl_OnLabel(p1);
 	}
 
 	private void OnLockSwitch()
@@ -852,9 +852,9 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 			return;
 		}
 		ItemLockNetTask itemLockNetTask = new ItemLockNetTask(m_curItemInfo.InstanceId, !m_curItemInfo.IsLocked);
-		itemLockNetTask.EventOnStop += (Task task) =>
+		itemLockNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is ItemLockNetTask { IsNetworkError: false } itemLockNetTask2)
+			if (p1 is ItemLockNetTask { IsNetworkError: false } itemLockNetTask2)
 			{
 				if (itemLockNetTask2.Result == 0)
 				{
@@ -887,9 +887,9 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 	public void OnDiscardSwitch()
 	{
 		ItemDiscardNetTask itemDiscardNetTask = new ItemDiscardNetTask(m_curItemInfo.InstanceId, !m_curItemInfo.PreDiscard);
-		itemDiscardNetTask.EventOnStop += (Task task) =>
+		itemDiscardNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is ItemDiscardNetTask { IsNetworkError: false } itemDiscardNetTask2)
+			if (p1 is ItemDiscardNetTask { IsNetworkError: false } itemDiscardNetTask2)
 			{
 				if (itemDiscardNetTask2.Result == 0)
 				{
@@ -900,16 +900,16 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 					bool flag = false;
 					if (itemDiscardNetTask2.m_isDiscard)
 					{
-						List<SoulPlanInfo> list = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Sae(m_curItemInfo.InstanceId);
+						List<SoulPlanInfo> list = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Ube(m_curItemInfo.InstanceId);
 						if (list != null && list.Count > 0)
 						{
-							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name));
+							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name));
 							flag = true;
 						}
 					}
 					if (!flag)
 					{
-						TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip2));
+						TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024thb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024thb(StringTableId.StringTableId_BagDisCardTip2));
 					}
 				}
 				else
@@ -925,16 +925,16 @@ public sealed class SoulStonePropDesUICtrl : UIControllerBase
 		itemDiscardNetTask.Start();
 	}
 
-	private void SoulArrangeCtrl_OnLabel(int _1)
+	private void SoulArrangeCtrl_OnLabel(int p1)
 	{
-		ItemLabelNetTask itemLabelNetTask = new ItemLabelNetTask(m_curItemInfo.InstanceId, _1);
+		ItemLabelNetTask itemLabelNetTask = new ItemLabelNetTask(m_curItemInfo.InstanceId, p1);
 		itemLabelNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is ItemLabelNetTask { IsNetworkError: false } itemLabelNetTask2)
 			{
 				if (itemLabelNetTask2.Result == 0)
 				{
-					TipWindowUITask.ShowTipWindow((_1 != 0) ? StringTableId.StringTableId_SoulArrangeTip5 : StringTableId.StringTableId_SoulArrangeTip15);
+					TipWindowUITask.ShowTipWindow((p1 != 0) ? StringTableId.StringTableId_SoulArrangeTip5 : StringTableId.StringTableId_SoulArrangeTip15);
 					UpdateLabel(m_curItemInfo);
 				}
 				else

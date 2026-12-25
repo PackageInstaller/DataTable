@@ -30,29 +30,29 @@ public class PropertyItemCtrl : UIControllerBase
 
 	public Image m_condenIcon;
 
-	public void ShowProp(CommonPropertyInfo _1, Fix64 _1, bool _1, bool _1 = false, int _1 = 0, int _1 = 0, int _1 = 0)
+	public void ShowProp(CommonPropertyInfo p1, Fix64 p2, bool p3, bool p4 = false, int p5 = 0, int p6 = 0, int p7 = 0)
 	{
-		if (_1)
+		if (p3)
 		{
-			m_stateCtrl.SetToUIStateExtra((_1 > 0) ? "Random" : "Normal");
+			m_stateCtrl.SetToUIStateExtra((p5 > 0) ? "Random" : "Normal");
 		}
 		else
 		{
 			m_stateCtrl.SetToUIStateExtra("Grey");
 		}
-		if (_1 > 0)
+		if (p5 > 0)
 		{
-			m_unlocktxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropUnLock), _1);
+			m_unlocktxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulPropUnLock), p5);
 		}
-		PropertiesId id = _1.Id;
+		PropertiesId id = p1.Id;
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)id);
-		bool flag = _1 <= _1.Value && _1 > 0;
+		bool flag = p7 <= p1.Value && p7 > 0;
 		string text = configDataPropertiesInfo.Name;
 		string text2;
-		if (_1)
+		if (p4)
 		{
-			text2 = "+" + CharacterUtil.GetPropertyValueById((int)id, (int)(long)((Fix64)_1.Value * _1));
-			if (_1 == 0)
+			text2 = "+" + CharacterUtil.GetPropertyValueById((int)id, (int)(long)((Fix64)p1.Value * p2));
+			if (p5 == 0)
 			{
 				ConfigDataConstColor configDataConstColor = ConfigDataLoader.Instance.GetConfigDataConstColor(1);
 				if (configDataConstColor != null)
@@ -63,9 +63,9 @@ public class PropertyItemCtrl : UIControllerBase
 		}
 		else
 		{
-			text2 = CharacterUtil.GetPropertyValueById((int)id, (int)(long)((Fix64)_1.Value * _1));
+			text2 = CharacterUtil.GetPropertyValueById((int)id, (int)(long)((Fix64)p1.Value * p2));
 		}
-		if (_1 > 0)
+		if (p5 > 0)
 		{
 			ConfigDataConstColor configDataConstColor2 = ConfigDataLoader.Instance.GetConfigDataConstColor(2);
 			if (configDataConstColor2 != null)
@@ -81,39 +81,39 @@ public class PropertyItemCtrl : UIControllerBase
 		m_txtValue.text = text2;
 		m_txtTitle.text = text;
 		UIUtility.SetCharacterPropImg(m_imgIcon, id);
-		m_condensed.SetActiveSafely(_1: false);
-		if (((m_condensed != null && _1 > 0) & _1) && id == (PropertiesId)_1)
+		m_condensed.SetActiveSafely(p2: false);
+		if (((m_condensed != null && p6 > 0) & p3) && id == (PropertiesId)p6)
 		{
-			m_condensed.SetActiveSafely(_1: true);
+			m_condensed.SetActiveSafely(p2: true);
 		}
 	}
 
-	public void ShowUnKnownProp(int _1 = 0)
+	public void ShowUnKnownProp(int p1 = 0)
 	{
 		m_stateCtrl.SetToUIStateExtra("Unknow");
-		m_unlocktxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropUnLock), _1);
+		m_unlocktxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulPropUnLock), p1);
 	}
 
-	public void ShowProp(PropertiesId _1, int _1, Fix64 _1, bool _1, bool _1 = false)
+	public void ShowProp(PropertiesId p1, int p2, Fix64 p3, bool p4, bool p5 = false)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Grey");
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		m_txtTitle.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
-		if (_1)
+		m_stateCtrl.SetToUIStateExtra(p4 ? "Normal" : "Grey");
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1);
+		m_txtTitle.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
+		if (p5)
 		{
-			m_txtValue.text = "+" + CharacterUtil.GetPropertyValueById((int)_1, (int)(long)((Fix64)_1 * _1));
+			m_txtValue.text = "+" + CharacterUtil.GetPropertyValueById((int)p1, (int)(long)((Fix64)p2 * p3));
 		}
 		else
 		{
-			m_txtValue.text = CharacterUtil.GetPropertyValueById((int)_1, (int)(long)((Fix64)_1 * _1));
+			m_txtValue.text = CharacterUtil.GetPropertyValueById((int)p1, (int)(long)((Fix64)p2 * p3));
 		}
-		UIUtility.SetCharacterPropImg(m_imgIcon, _1);
+		UIUtility.SetCharacterPropImg(m_imgIcon, p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_condensed = UIUtility.FindChildComponent<CommonUIStateController>(gameObject, "Condensed", _1: false);
-		m_condenIcon = UIUtility.FindChildComponent<Image>(gameObject, "Condensed/ImageIcon", _1: false);
+		m_condensed = UIUtility.FindChildComponent<CommonUIStateController>(gameObject, "Condensed", p3: false);
+		m_condenIcon = UIUtility.FindChildComponent<Image>(gameObject, "Condensed/ImageIcon", p3: false);
 	}
 }

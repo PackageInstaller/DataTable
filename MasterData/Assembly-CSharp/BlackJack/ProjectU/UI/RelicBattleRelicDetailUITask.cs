@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class RelicBattleRelicDetailUITask(string _1) : UITask(typeof(RelicBattleRelicDetailUITask).Name)
+public class RelicBattleRelicDetailUITask(string p1) : UITask(typeof(RelicBattleRelicDetailUITask).Name)
 {
 	private static string ParamKey_RelicId = "RelicId";
 
@@ -40,10 +40,10 @@ public class RelicBattleRelicDetailUITask(string _1) : UITask(typeof(RelicBattle
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static RelicBattleRelicDetailUITask StartUITask(int _1)
+	public static RelicBattleRelicDetailUITask StartUITask(int p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(RelicBattleRelicDetailUITask).Name);
-		uIIntentCustom.SetParam(ParamKey_RelicId, _1);
+		uIIntentCustom.SetParam(ParamKey_RelicId, p1);
 		RelicBattleRelicDetailUITask obj = UIManager.Instance.StartUITask(uIIntentCustom) as RelicBattleRelicDetailUITask;
 		if (obj == null)
 		{
@@ -52,22 +52,22 @@ public class RelicBattleRelicDetailUITask(string _1) : UITask(typeof(RelicBattle
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -112,11 +112,11 @@ public class RelicBattleRelicDetailUITask(string _1) : UITask(typeof(RelicBattle
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_resetPos = true;
-			m_mainCtrl.SetScrollRectEnable(_1: false);
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true), _1: true, delegate
+			m_mainCtrl.SetScrollRectEnable(p1: false);
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 			{
 				m_resetPos = false;
-				m_mainCtrl.SetScrollRectEnable(_1: true);
+				m_mainCtrl.SetScrollRectEnable(p1: true);
 			});
 		}
 	}
@@ -130,18 +130,18 @@ public class RelicBattleRelicDetailUITask(string _1) : UITask(typeof(RelicBattle
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("RelicBattleRelicDetailUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_relicId = uIIntentCustom.GetStructParam<int>(ParamKey_RelicId);
 		}

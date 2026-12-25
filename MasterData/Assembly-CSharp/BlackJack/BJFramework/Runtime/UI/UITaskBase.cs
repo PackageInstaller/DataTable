@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.BJFramework.Runtime.UI;
 
-public class UITaskBase(string _1) : Task(_1)
+public class UITaskBase(string p1) : Task(p1)
 {
 	public class PlayingUpdateViewEffectItem
 	{
@@ -163,7 +163,7 @@ public class UITaskBase(string _1) : Task(_1)
 		}
 	}
 
-	public virtual void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public virtual void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
 	}
 
@@ -176,15 +176,15 @@ public class UITaskBase(string _1) : Task(_1)
 		return true;
 	}
 
-	protected sealed override bool OnStart(object _1, Action<bool> _1)
+	protected sealed override bool OnStart(object p1, Action<bool> p2)
 	{
-		return OnStart(_1 as UIIntent, _1);
+		return OnStart(p1 as UIIntent, p2);
 	}
 
-	protected virtual bool OnStart(UIIntent _1, Action<bool> _1)
+	protected virtual bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_currPipeLineCtx = GetPipeLineCtx();
-		return StartUpdatePipeLine(_1, _1: false, _1: false, _1: true, _1);
+		return StartUpdatePipeLine(p1, p2: false, p3: false, p4: true, p2);
 	}
 
 	protected UITaskPipeLineCtx GetPipeLineCtx()
@@ -203,7 +203,7 @@ public class UITaskBase(string _1) : Task(_1)
 
 	protected override void OnStop()
 	{
-		EnableUIInput(true, true);
+		EnableUIInput(p1: true, p2: true);
 		UIManager.Instance.GlobalUIInputBlockClear(Name);
 		ClearAllContextAndRes();
 		if (m_uiCtrlArray == null)
@@ -224,31 +224,31 @@ public class UITaskBase(string _1) : Task(_1)
 	protected override void OnPause()
 	{
 		Debug.Log($"UITask OnPause {Name}");
-		EnableUIInput(true, true);
+		EnableUIInput(p1: true, p2: true);
 		UIManager.Instance.GlobalUIInputBlockClear(Name);
 		SaveContextInIntentOnPause();
 		HideAllView();
 		ClearContextOnPause();
 	}
 
-	protected sealed override bool OnResume(object _1 = null, Action<bool> _1 = null)
+	protected sealed override bool OnResume(object p1 = null, Action<bool> p2 = null)
 	{
-		Debug.Log($"UITask OnResume {Name}    param{_1}");
-		return OnResume(_1 as UIIntent, _1);
+		Debug.Log($"UITask OnResume {Name}    param{p1}");
+		return OnResume(p1 as UIIntent, p2);
 	}
 
-	protected virtual bool OnResume(UIIntent _1, Action<bool> _1 = null)
+	protected virtual bool OnResume(UIIntent p1, Action<bool> p2 = null)
 	{
 		m_currPipeLineCtx.m_isTaskResume = true;
-		return StartUpdatePipeLine(_1, _1: false, _1: false, _1: true, _1);
+		return StartUpdatePipeLine(p1, p2: false, p3: false, p4: true, p2);
 	}
 
-	public virtual bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public virtual bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return StartUpdatePipeLine(_1, _1: false, _1: false, _1: true, _1);
+		return StartUpdatePipeLine(p1, p2: false, p3: false, p4: true, p2);
 	}
 
-	protected bool StartUpdatePipeLine(UIIntent _1 = null, bool _1 = false, bool _1 = false, bool _1 = true, Action<bool> _1 = null)
+	protected bool StartUpdatePipeLine(UIIntent p1 = null, bool p2 = false, bool p3 = false, bool p4 = true, Action<bool> p5 = null)
 	{
 		if (State != TaskState.Running)
 		{
@@ -261,41 +261,41 @@ public class UITaskBase(string _1) : Task(_1)
 		}
 		if (m_currPipeLineCtx.m_isRuning)
 		{
-			if (_1)
+			if (p4)
 			{
 				m_piplineQueue.Add(new PiplineQueueItem
 				{
-					m_canBeSkip = _1,
-					m_intent = _1,
-					m_onlyUpdateView = _1,
-					m_onPipelineEnd = _1
+					m_canBeSkip = p3,
+					m_intent = p1,
+					m_onlyUpdateView = p2,
+					m_onPipelineEnd = p5
 				});
 			}
 			return false;
 		}
-		if (_1 && NeedSkipUpdatePipeLine(_1, _1))
+		if (p3 && NeedSkipUpdatePipeLine(p1, p2))
 		{
 			Debug.Log("UITaskBase.StartUpdatePipeLine Skiped");
 			return true;
 		}
-		if (_1 != null && (m_currIntent != _1 || m_currMode != _1.TargetMode))
+		if (p1 != null && (m_currIntent != p1 || m_currMode != p1.TargetMode))
 		{
-			if (!SetCurrentMode(_1.TargetMode))
+			if (!SetCurrentMode(p1.TargetMode))
 			{
-				Debug.LogError($"UITaskBase.StartUpdatePipeLine fail error mode {_1.TargetMode}");
+				Debug.LogError($"UITaskBase.StartUpdatePipeLine fail error mode {p1.TargetMode}");
 				return false;
 			}
-			ClearContextOnIntentChange(_1);
-			m_currIntent = _1;
+			ClearContextOnIntentChange(p1);
+			m_currIntent = p1;
 		}
 		m_currPipeLineCtx.m_isRuning = true;
-		m_currPipeLineCtx.m_onPipelineEnd = _1;
+		m_currPipeLineCtx.m_onPipelineEnd = p5;
 		m_lastStartUpdatePipeLineTime = Timer.m_currTick;
 		if (m_currPipeLineCtx.m_blockGlobalUIInput)
 		{
-			EnableUIInput(false, false);
+			EnableUIInput(p1: false, p2: false);
 		}
-		if (_1)
+		if (p2)
 		{
 			StartUpdateView();
 			return true;
@@ -328,7 +328,7 @@ public class UITaskBase(string _1) : Task(_1)
 		return true;
 	}
 
-	protected virtual bool NeedSkipUpdatePipeLine(UIIntent _1, bool _1)
+	protected virtual bool NeedSkipUpdatePipeLine(UIIntent p1, bool p2)
 	{
 		if (Timer.m_currTick <= m_lastStartUpdatePipeLineTime)
 		{
@@ -380,15 +380,15 @@ public class UITaskBase(string _1) : Task(_1)
 			if (isUILayer)
 			{
 				m_currPipeLineCtx.m_layerLoadedInPipe = true;
-				SceneManager.Instance.CreateLayer(typeof(UISceneLayer), layerName, layerResPath, (SceneLayerBase sceneLayerBase) =>
+				SceneManager.Instance.CreateLayer(typeof(UISceneLayer), layerName, layerResPath, (SceneLayerBase p1) =>
 				{
-					if (sceneLayerBase == null)
+					if (p1 == null)
 					{
 						Debug.LogError($"Load Layer fail task={ToString()} layer={layerName}");
 					}
 					else
 					{
-						m_layerArray[index] = sceneLayerBase;
+						m_layerArray[index] = p1;
 						m_loadingStaticResCorutineCount--;
 						OnLoadStaticResCompleted();
 					}
@@ -397,15 +397,15 @@ public class UITaskBase(string _1) : Task(_1)
 			}
 			if (layerResPath.EndsWith(".unity"))
 			{
-				SceneManager.Instance.CreateLayer(typeof(UnitySceneLayer), layerName, layerResPath, (SceneLayerBase sceneLayerBase) =>
+				SceneManager.Instance.CreateLayer(typeof(UnitySceneLayer), layerName, layerResPath, (SceneLayerBase p1) =>
 				{
-					if (sceneLayerBase == null)
+					if (p1 == null)
 					{
 						Debug.LogError($"Load Layer fail task={ToString()} layer={layerName}");
 					}
 					else
 					{
-						m_layerArray[index] = sceneLayerBase;
+						m_layerArray[index] = p1;
 						m_loadingStaticResCorutineCount--;
 						OnLoadStaticResCompleted();
 					}
@@ -413,15 +413,15 @@ public class UITaskBase(string _1) : Task(_1)
 				continue;
 			}
 			m_currPipeLineCtx.m_layerLoadedInPipe = true;
-			SceneManager.Instance.CreateLayer(typeof(ThreeDSceneLayer), layerName, layerResPath, (SceneLayerBase sceneLayerBase) =>
+			SceneManager.Instance.CreateLayer(typeof(ThreeDSceneLayer), layerName, layerResPath, (SceneLayerBase p1) =>
 			{
-				if (sceneLayerBase == null)
+				if (p1 == null)
 				{
 					Debug.LogError($"Load Layer fail task={ToString()} layer={layerName}");
 				}
 				else
 				{
-					m_layerArray[index] = sceneLayerBase;
+					m_layerArray[index] = p1;
 					m_loadingStaticResCorutineCount--;
 					OnLoadStaticResCompleted();
 				}
@@ -429,9 +429,9 @@ public class UITaskBase(string _1) : Task(_1)
 		}
 	}
 
-	protected virtual void CheckLayerDescArray(List<LayerDesc> _1)
+	protected virtual void CheckLayerDescArray(List<LayerDesc> p1)
 	{
-		if (_1 == null || _1.Count <= 0)
+		if (p1 == null || p1.Count <= 0)
 		{
 			Debug.LogError("StartLoadStaticRes fail LayerDescArray size error");
 			throw new Exception("StartLoadStaticRes fail LayerDescArray size error");
@@ -448,7 +448,7 @@ public class UITaskBase(string _1) : Task(_1)
 		{
 			Debug.Log("UITaskBase::StartUpdatePipeLine::OnLoadStaticResCompleted TaskState == Paused, Name: " + Name);
 			ClearContextOnUpdateViewEnd();
-			EnableUIInput(true, true);
+			EnableUIInput(p1: true, p2: true);
 			if (m_currPipeLineCtx.m_onPipelineEnd != null)
 			{
 				m_currPipeLineCtx.m_onPipelineEnd(obj: false);
@@ -458,7 +458,7 @@ public class UITaskBase(string _1) : Task(_1)
 		{
 			Debug.Log("UITaskBase::StartUpdatePipeLine::OnLoadStaticResCompleted TaskState == Stopped, Name: " + Name);
 			ClearContextOnUpdateViewEnd();
-			EnableUIInput(true, true);
+			EnableUIInput(p1: true, p2: true);
 			Action<bool> onPipelineEnd = m_currPipeLineCtx.m_onPipelineEnd;
 			ClearAllContextAndRes();
 			onPipelineEnd?.Invoke(obj: false);
@@ -519,10 +519,10 @@ public class UITaskBase(string _1) : Task(_1)
 		return null;
 	}
 
-	protected HashSet<string> CalculateDynamicResReallyNeedLoad(List<string> _1)
+	protected HashSet<string> CalculateDynamicResReallyNeedLoad(List<string> p1)
 	{
 		HashSet<string> hashSet = new HashSet<string>();
-		foreach (string item in _1)
+		foreach (string item in p1)
 		{
 			if (!string.IsNullOrEmpty(item) && !m_dynamicResCacheDict.ContainsKey(item))
 			{
@@ -541,7 +541,7 @@ public class UITaskBase(string _1) : Task(_1)
 		if (State == TaskState.Paused)
 		{
 			ClearContextOnUpdateViewEnd();
-			EnableUIInput(true, true);
+			EnableUIInput(p1: true, p2: true);
 			if (m_currPipeLineCtx.m_onPipelineEnd != null)
 			{
 				m_currPipeLineCtx.m_onPipelineEnd(obj: false);
@@ -550,7 +550,7 @@ public class UITaskBase(string _1) : Task(_1)
 		else if (State == TaskState.Stopped)
 		{
 			ClearContextOnUpdateViewEnd();
-			EnableUIInput(true, true);
+			EnableUIInput(p1: true, p2: true);
 			Action<bool> onPipelineEnd = m_currPipeLineCtx.m_onPipelineEnd;
 			ClearAllContextAndRes();
 			onPipelineEnd?.Invoke(obj: false);
@@ -561,13 +561,13 @@ public class UITaskBase(string _1) : Task(_1)
 		}
 	}
 
-	public void RedirectPipLineOnAllResReady(Action _1)
+	public void RedirectPipLineOnAllResReady(Action p1)
 	{
 		if (m_currPipeLineCtx == null)
 		{
 			m_currPipeLineCtx = CreatePipeLineCtx();
 		}
-		m_currPipeLineCtx.m_redirectPipLineOnAllResReady = _1;
+		m_currPipeLineCtx.m_redirectPipLineOnAllResReady = p1;
 	}
 
 	protected virtual void OnLoadAllResCompleted()
@@ -697,7 +697,7 @@ public class UITaskBase(string _1) : Task(_1)
 			RaiseNotify(UIManager.UITaskNotifyType.UpdateViewComplete, m_currPipeLineCtx.m_taskNotifyDesc);
 			Action<bool> onPipelineEnd = m_currPipeLineCtx.m_onPipelineEnd;
 			ClearContextOnUpdateViewEnd();
-			EnableUIInput(true, true);
+			EnableUIInput(p1: true, p2: true);
 			onPipelineEnd?.Invoke(obj: true);
 			PostUpdateView();
 		}
@@ -712,7 +712,7 @@ public class UITaskBase(string _1) : Task(_1)
 	{
 	}
 
-	protected virtual IEnumerator UpdateViewAsync(Action _1)
+	protected virtual IEnumerator UpdateViewAsync(Action p1)
 	{
 		throw new NotImplementedException();
 	}
@@ -722,44 +722,44 @@ public class UITaskBase(string _1) : Task(_1)
 		m_enableUpdateViewAsync = true;
 	}
 
-	protected void RegUpdateViewPlayingEffect(string _1 = null, int _1 = 0, Action<string> _1 = null)
+	protected void RegUpdateViewPlayingEffect(string p1 = null, int p2 = 0, Action<string> p3 = null)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			m_playingUpdateViewEffectList.Add(null);
 			return;
 		}
 		PlayingUpdateViewEffectItem playingUpdateViewEffectItem = new PlayingUpdateViewEffectItem
 		{
-			m_name = _1
+			m_name = p1
 		};
-		if (_1 != 0)
+		if (p2 != 0)
 		{
-			playingUpdateViewEffectItem.m_timeOutTime = Timer.m_currTime.AddMilliseconds(_1);
-			playingUpdateViewEffectItem.m_onTimeOut = _1;
+			playingUpdateViewEffectItem.m_timeOutTime = Timer.m_currTime.AddMilliseconds(p2);
+			playingUpdateViewEffectItem.m_onTimeOut = p3;
 		}
 		m_playingUpdateViewEffectList.Add(playingUpdateViewEffectItem);
 	}
 
-	protected void UnregUpdateViewPlayingEffect(string _1 = null, bool _1 = false)
+	protected void UnregUpdateViewPlayingEffect(string p1 = null, bool p2 = false)
 	{
 		Action<string> action = null;
-		if (_1 == null)
+		if (p1 == null)
 		{
 			m_playingUpdateViewEffectList.Remove(null);
 		}
 		else
 		{
-			PlayingUpdateViewEffectItem playingUpdateViewEffectItem = m_playingUpdateViewEffectList.Find((PlayingUpdateViewEffectItem playingUpdateViewEffectItem2) => playingUpdateViewEffectItem2 != null && playingUpdateViewEffectItem2.m_name == _1);
+			PlayingUpdateViewEffectItem playingUpdateViewEffectItem = m_playingUpdateViewEffectList.Find((PlayingUpdateViewEffectItem playingUpdateViewEffectItem2) => playingUpdateViewEffectItem2 != null && playingUpdateViewEffectItem2.m_name == p1);
 			if (playingUpdateViewEffectItem != null)
 			{
 				action = playingUpdateViewEffectItem.m_onTimeOut;
 				m_playingUpdateViewEffectList.Remove(playingUpdateViewEffectItem);
 			}
 		}
-		if (_1)
+		if (p2)
 		{
-			action?.Invoke(_1);
+			action?.Invoke(p1);
 		}
 		if (m_playingUpdateViewEffectList.Count == 0)
 		{
@@ -767,48 +767,48 @@ public class UITaskBase(string _1) : Task(_1)
 			RaiseNotify(UIManager.UITaskNotifyType.UpdateViewComplete, m_currPipeLineCtx.m_taskNotifyDesc);
 			Action<bool> onPipelineEnd = m_currPipeLineCtx.m_onPipelineEnd;
 			ClearContextOnUpdateViewEnd();
-			EnableUIInput(true, true);
+			EnableUIInput(p1: true, p2: true);
 			onPipelineEnd?.Invoke(obj: true);
 			PostUpdateView();
 		}
 	}
 
-	public void PlayUIProcess(UIProcess _1, bool _1 = true, Action<UIProcess, bool> _1 = null)
+	public void PlayUIProcess(UIProcess p1, bool p2 = true, Action<UIProcess, bool> p3 = null)
 	{
-		if (_1 == null || State == TaskState.Paused || State == TaskState.Stopped)
+		if (p1 == null || State == TaskState.Paused || State == TaskState.Stopped)
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1(_1, arg2: false);
+				p3(p1, arg2: false);
 			}
 			return;
 		}
 		if (m_currPipeLineCtx.m_isRuning)
 		{
-			RegUpdateViewPlayingEffect(_1.ToString());
-			_1.Start((UIProcess arg, bool arg2) =>
+			RegUpdateViewPlayingEffect(p1.ToString());
+			p1.Start((UIProcess arg, bool arg2) =>
 			{
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1(arg, arg2);
+					p3(arg, arg2);
 				}
-				UnregUpdateViewPlayingEffect(_1.ToString());
+				UnregUpdateViewPlayingEffect(p1.ToString());
 			});
 			return;
 		}
-		if (_1)
+		if (p2)
 		{
-			EnableUIInput(false, false);
+			EnableUIInput(p1: false, p2: false);
 		}
-		_1.Start((UIProcess arg, bool arg2) =>
+		p1.Start((UIProcess arg, bool arg2) =>
 		{
-			if (_1)
+			if (p2)
 			{
-				EnableUIInput(true, true);
+				EnableUIInput(p1: true, p2: true);
 			}
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1(arg, arg2);
+				p3(arg, arg2);
 			}
 		});
 	}
@@ -867,7 +867,7 @@ public class UITaskBase(string _1) : Task(_1)
 	{
 	}
 
-	protected virtual void ClearContextOnIntentChange(UIIntent _1)
+	protected virtual void ClearContextOnIntentChange(UIIntent p1)
 	{
 	}
 
@@ -876,23 +876,23 @@ public class UITaskBase(string _1) : Task(_1)
 		m_currPipeLineCtx.Clear();
 	}
 
-	public virtual void EnableUIInput(bool _1)
+	public virtual void EnableUIInput(bool p1)
 	{
-		m_isUIInputEnable = _1;
+		m_isUIInputEnable = p1;
 	}
 
-	public virtual void EnableUIInput(bool _1, bool _1)
+	public virtual void EnableUIInput(bool p1, bool p2)
 	{
-		m_isUIInputEnable = _1;
-		UIManager.Instance.GlobalUIInputEnable(Name, _1);
+		m_isUIInputEnable = p1;
+		UIManager.Instance.GlobalUIInputEnable(Name, p2);
 	}
 
-	protected LayerDesc GetLayerDescByName(string _1)
+	protected LayerDesc GetLayerDescByName(string p1)
 	{
 		LayerDesc[] layerDescArray = LayerDescArray;
 		foreach (LayerDesc layerDesc in layerDescArray)
 		{
-			if (layerDesc.m_layerName == _1)
+			if (layerDesc.m_layerName == p1)
 			{
 				return layerDesc;
 			}
@@ -900,12 +900,12 @@ public class UITaskBase(string _1) : Task(_1)
 		return null;
 	}
 
-	protected SceneLayerBase GetLayerByName(string _1)
+	protected SceneLayerBase GetLayerByName(string p1)
 	{
 		SceneLayerBase[] layerArray = m_layerArray;
 		foreach (SceneLayerBase sceneLayerBase in layerArray)
 		{
-			if (sceneLayerBase != null && sceneLayerBase.LayerName == _1)
+			if (sceneLayerBase != null && sceneLayerBase.LayerName == p1)
 			{
 				return sceneLayerBase;
 			}
@@ -913,44 +913,44 @@ public class UITaskBase(string _1) : Task(_1)
 		return null;
 	}
 
-	protected void RegisterModesDefine(string _1, params string[] _1)
+	protected void RegisterModesDefine(string p1, params string[] p2)
 	{
 		if (m_modeDefine != null)
 		{
 			throw new Exception("RegisterModesDefine already called");
 		}
-		m_modeDefine = new List<string> { _1 };
-		m_modeDefine.AddRange(_1);
+		m_modeDefine = new List<string> { p1 };
+		m_modeDefine.AddRange(p2);
 	}
 
-	protected virtual bool SetCurrentMode(string _1)
+	protected virtual bool SetCurrentMode(string p1)
 	{
-		if (m_currMode == _1)
+		if (m_currMode == p1)
 		{
 			return true;
 		}
 		if (m_modeDefine != null)
 		{
-			if (string.IsNullOrEmpty(_1))
+			if (string.IsNullOrEmpty(p1))
 			{
 				m_currMode = m_modeDefine.get_Item(0);
 			}
 			else
 			{
-				if (!m_modeDefine.Contains(_1))
+				if (!m_modeDefine.Contains(p1))
 				{
-					Debug.LogError($"UITaskBase.SetCurrentMode fail error mode {_1}");
+					Debug.LogError($"UITaskBase.SetCurrentMode fail error mode {p1}");
 					return false;
 				}
-				m_currMode = _1;
+				m_currMode = p1;
 			}
 		}
 		return true;
 	}
 
-	protected void SetIsNeedPauseTimeOut(bool _1)
+	protected void SetIsNeedPauseTimeOut(bool p1)
 	{
-		IsNeedPauseTimeOut = _1;
+		IsNeedPauseTimeOut = p1;
 	}
 
 	protected override void OnTick()
@@ -993,20 +993,20 @@ public class UITaskBase(string _1) : Task(_1)
 		}
 	}
 
-	public void PostDelayTimeExecuteAction(Action _1, float _1)
+	public void PostDelayTimeExecuteAction(Action p1, float p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1 < 0f)
+		if (p2 < 0f)
 		{
-			_1 = 0f;
+			p2 = 0f;
 		}
 		DelayTimeExecItem delayTimeExecItem = new DelayTimeExecItem
 		{
-			m_execTargetTime = Timer.m_currTime.AddSeconds(_1),
-			m_action = _1
+			m_execTargetTime = Timer.m_currTime.AddSeconds(p2),
+			m_action = p1
 		};
 		if (m_delayTimeExecList.Count == 0 || m_delayTimeExecList.Last.Value.m_execTargetTime <= delayTimeExecItem.m_execTargetTime)
 		{
@@ -1021,30 +1021,30 @@ public class UITaskBase(string _1) : Task(_1)
 		m_delayTimeExecList.AddBefore(linkedListNode, delayTimeExecItem);
 	}
 
-	public void PostDelayTicksExecuteAction(Action _1, ulong _1)
+	public void PostDelayTicksExecuteAction(Action p1, ulong p2)
 	{
-		ExecAfterTicks(_1, _1);
+		ExecAfterTicks(p1, p2);
 	}
 
-	public void SetTag(string _1)
+	public void SetTag(string p1)
 	{
 		if (m_tagList == null)
 		{
 			m_tagList = new List<string>();
 		}
-		if (!m_tagList.Contains(_1))
+		if (!m_tagList.Contains(p1))
 		{
-			m_tagList.Add(_1);
+			m_tagList.Add(p1);
 		}
 	}
 
-	public bool HasTag(string _1)
+	public bool HasTag(string p1)
 	{
 		if (m_tagList == null)
 		{
 			return false;
 		}
-		return m_tagList.Contains(_1);
+		return m_tagList.Contains(p1);
 	}
 
 	public bool IsLayerInStack()
@@ -1064,8 +1064,8 @@ public class UITaskBase(string _1) : Task(_1)
 		return false;
 	}
 
-	protected void RaiseNotify(UIManager.UITaskNotifyType _1, string _1)
+	protected void RaiseNotify(UIManager.UITaskNotifyType p1, string p2)
 	{
-		UIManager.Instance.OnUITaskNotify(this, _1, _1);
+		UIManager.Instance.OnUITaskNotify(this, p1, p2);
 	}
 }

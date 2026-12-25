@@ -121,7 +121,7 @@ public sealed class ConfigDataCampMusicInfo : IMessage<ConfigDataCampMusicInfo>,
 		}
 	}
 
-	public string MusicName => ConfigDataUtils._0024MGb(NameStrKey);
+	public string MusicName => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockErrorStrKey
@@ -136,7 +136,7 @@ public sealed class ConfigDataCampMusicInfo : IMessage<ConfigDataCampMusicInfo>,
 		}
 	}
 
-	public string UnlockError => ConfigDataUtils._0024MGb(UnlockErrorStrKey);
+	public string UnlockError => ConfigDataUtils._0024Shb(UnlockErrorStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCampMusicInfo()
@@ -144,17 +144,17 @@ public sealed class ConfigDataCampMusicInfo : IMessage<ConfigDataCampMusicInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCampMusicInfo(ConfigDataCampMusicInfo _1)
+	public ConfigDataCampMusicInfo(ConfigDataCampMusicInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockCondition_ = _1.UnlockCondition_.Clone();
-		Type_ = _1.Type_;
-		MusicAssetPath_ = _1.MusicAssetPath_;
-		MusicIconPath_ = _1.MusicIconPath_;
-		NameStrKey_ = _1.NameStrKey_;
-		UnlockErrorStrKey_ = _1.UnlockErrorStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockCondition_ = p1.UnlockCondition_.Clone();
+		Type_ = p1.Type_;
+		MusicAssetPath_ = p1.MusicAssetPath_;
+		MusicIconPath_ = p1.MusicIconPath_;
+		NameStrKey_ = p1.NameStrKey_;
+		UnlockErrorStrKey_ = p1.UnlockErrorStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,51 +164,51 @@ public sealed class ConfigDataCampMusicInfo : IMessage<ConfigDataCampMusicInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCampMusicInfo);
+		return Equals(p1 as ConfigDataCampMusicInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCampMusicInfo _1)
+	public bool Equals(ConfigDataCampMusicInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!UnlockCondition_.Equals(_1.UnlockCondition_))
+		if (!UnlockCondition_.Equals(p1.UnlockCondition_))
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (MusicAssetPath != _1.MusicAssetPath)
+		if (MusicAssetPath != p1.MusicAssetPath)
 		{
 			return false;
 		}
-		if (MusicIconPath != _1.MusicIconPath)
+		if (MusicIconPath != p1.MusicIconPath)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (UnlockErrorStrKey != _1.UnlockErrorStrKey)
+		if (UnlockErrorStrKey != p1.UnlockErrorStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -254,42 +254,42 @@ public sealed class ConfigDataCampMusicInfo : IMessage<ConfigDataCampMusicInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		UnlockCondition_.WriteTo(_1, _repeated_UnlockCondition_codec);
+		UnlockCondition_.WriteTo(p1, _repeated_UnlockCondition_codec);
 		if (Type != CampMusicType.CampMusicType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)Type);
 		}
 		if (MusicAssetPath.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(MusicAssetPath);
+			p1.WriteRawTag(42);
+			p1.WriteString(MusicAssetPath);
 		}
 		if (MusicIconPath.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(MusicIconPath);
+			p1.WriteRawTag(50);
+			p1.WriteString(MusicIconPath);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (UnlockErrorStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(UnlockErrorStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(UnlockErrorStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -330,20 +330,20 @@ public sealed class ConfigDataCampMusicInfo : IMessage<ConfigDataCampMusicInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCampMusicInfo _1)
+	public void MergeFrom(ConfigDataCampMusicInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (UnlockCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockCondition_ = CommonFields.TempConditionInfos;
-			UnlockCondition_.Add(_1.UnlockCondition_);
+			UnlockCondition_.Add(p1.UnlockCondition_);
 			if (UnlockCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -355,50 +355,50 @@ public sealed class ConfigDataCampMusicInfo : IMessage<ConfigDataCampMusicInfo>,
 		}
 		else
 		{
-			UnlockCondition_.Add(_1.UnlockCondition_);
+			UnlockCondition_.Add(p1.UnlockCondition_);
 		}
-		if (_1.Type != CampMusicType.CampMusicType_Unknow)
+		if (p1.Type != CampMusicType.CampMusicType_Unknow)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
-		if (_1.MusicAssetPath.Length != 0)
+		if (p1.MusicAssetPath.Length != 0)
 		{
-			MusicAssetPath = _1.MusicAssetPath;
+			MusicAssetPath = p1.MusicAssetPath;
 		}
-		if (_1.MusicIconPath.Length != 0)
+		if (p1.MusicIconPath.Length != 0)
 		{
-			MusicIconPath = _1.MusicIconPath;
+			MusicIconPath = p1.MusicIconPath;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.UnlockErrorStrKey.Length != 0)
+		if (p1.UnlockErrorStrKey.Length != 0)
 		{
-			UnlockErrorStrKey = _1.UnlockErrorStrKey;
+			UnlockErrorStrKey = p1.UnlockErrorStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (UnlockCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockCondition_ = CommonFields.TempConditionInfos;
-					UnlockCondition_.AddEntriesFrom(_1, _repeated_UnlockCondition_codec);
+					UnlockCondition_.AddEntriesFrom(p1, _repeated_UnlockCondition_codec);
 					if (UnlockCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -410,23 +410,23 @@ public sealed class ConfigDataCampMusicInfo : IMessage<ConfigDataCampMusicInfo>,
 				}
 				else
 				{
-					UnlockCondition_.AddEntriesFrom(_1, _repeated_UnlockCondition_codec);
+					UnlockCondition_.AddEntriesFrom(p1, _repeated_UnlockCondition_codec);
 				}
 				break;
 			case 32u:
-				Type_ = (CampMusicType)_1.ReadEnum();
+				Type_ = (CampMusicType)p1.ReadEnum();
 				break;
 			case 42u:
-				MusicAssetPath = string.Intern(_1.ReadString());
+				MusicAssetPath = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				MusicIconPath = string.Intern(_1.ReadString());
+				MusicIconPath = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				UnlockErrorStrKey = string.Intern(_1.ReadString());
+				UnlockErrorStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

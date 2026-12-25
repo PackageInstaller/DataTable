@@ -39,8 +39,8 @@ public class ActionProcessSkillHead : ActionProcess
 
 	public bool m_isBreak;
 
-	public ActionProcessSkillHead(int _1)
-		: base(_1)
+	public ActionProcessSkillHead(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_SkillHead;
 	}

@@ -318,28 +318,28 @@ public sealed class ConfigDataHomeTravelCityLevelInfo : IMessage<ConfigDataHomeT
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHomeTravelCityLevelInfo(ConfigDataHomeTravelCityLevelInfo _1)
+	public ConfigDataHomeTravelCityLevelInfo(ConfigDataHomeTravelCityLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CityId_ = _1.CityId_;
-		Level_ = _1.Level_;
-		NextLevelNeedExp_ = _1.NextLevelNeedExp_;
-		DalegateCountLimit_ = _1.DalegateCountLimit_;
-		Product_ = _1.Product_.Clone();
-		ProductIntervalTime_ = _1.ProductIntervalTime_;
-		ConsumeFood_ = _1.ConsumeFood_.Clone();
-		ConsumeFoodIntervalTime_ = _1.ConsumeFoodIntervalTime_;
-		CityExp_ = _1.CityExp_;
-		CityDalegateExpIntervalTime_ = _1.CityDalegateExpIntervalTime_;
-		CharacterExp_ = _1.CharacterExp_;
-		CharacterExpIntervalTime_ = _1.CharacterExpIntervalTime_;
-		Product2_ = _1.Product2_;
-		Product2IntervalTime_ = _1.Product2IntervalTime_;
-		Product3_ = _1.Product3_;
-		Product3NeedTime_ = _1.Product3NeedTime_;
-		Preview_ = _1.Preview_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CityId_ = p1.CityId_;
+		Level_ = p1.Level_;
+		NextLevelNeedExp_ = p1.NextLevelNeedExp_;
+		DalegateCountLimit_ = p1.DalegateCountLimit_;
+		Product_ = p1.Product_.Clone();
+		ProductIntervalTime_ = p1.ProductIntervalTime_;
+		ConsumeFood_ = p1.ConsumeFood_.Clone();
+		ConsumeFoodIntervalTime_ = p1.ConsumeFoodIntervalTime_;
+		CityExp_ = p1.CityExp_;
+		CityDalegateExpIntervalTime_ = p1.CityDalegateExpIntervalTime_;
+		CharacterExp_ = p1.CharacterExp_;
+		CharacterExpIntervalTime_ = p1.CharacterExpIntervalTime_;
+		Product2_ = p1.Product2_;
+		Product2IntervalTime_ = p1.Product2IntervalTime_;
+		Product3_ = p1.Product3_;
+		Product3NeedTime_ = p1.Product3NeedTime_;
+		Preview_ = p1.Preview_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -349,95 +349,95 @@ public sealed class ConfigDataHomeTravelCityLevelInfo : IMessage<ConfigDataHomeT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHomeTravelCityLevelInfo);
+		return Equals(p1 as ConfigDataHomeTravelCityLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHomeTravelCityLevelInfo _1)
+	public bool Equals(ConfigDataHomeTravelCityLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CityId != _1.CityId)
+		if (CityId != p1.CityId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (NextLevelNeedExp != _1.NextLevelNeedExp)
+		if (NextLevelNeedExp != p1.NextLevelNeedExp)
 		{
 			return false;
 		}
-		if (DalegateCountLimit != _1.DalegateCountLimit)
+		if (DalegateCountLimit != p1.DalegateCountLimit)
 		{
 			return false;
 		}
-		if (!Product_.Equals(_1.Product_))
+		if (!Product_.Equals(p1.Product_))
 		{
 			return false;
 		}
-		if (ProductIntervalTime != _1.ProductIntervalTime)
+		if (ProductIntervalTime != p1.ProductIntervalTime)
 		{
 			return false;
 		}
-		if (!ConsumeFood_.Equals(_1.ConsumeFood_))
+		if (!ConsumeFood_.Equals(p1.ConsumeFood_))
 		{
 			return false;
 		}
-		if (ConsumeFoodIntervalTime != _1.ConsumeFoodIntervalTime)
+		if (ConsumeFoodIntervalTime != p1.ConsumeFoodIntervalTime)
 		{
 			return false;
 		}
-		if (CityExp != _1.CityExp)
+		if (CityExp != p1.CityExp)
 		{
 			return false;
 		}
-		if (CityDalegateExpIntervalTime != _1.CityDalegateExpIntervalTime)
+		if (CityDalegateExpIntervalTime != p1.CityDalegateExpIntervalTime)
 		{
 			return false;
 		}
-		if (CharacterExp != _1.CharacterExp)
+		if (CharacterExp != p1.CharacterExp)
 		{
 			return false;
 		}
-		if (CharacterExpIntervalTime != _1.CharacterExpIntervalTime)
+		if (CharacterExpIntervalTime != p1.CharacterExpIntervalTime)
 		{
 			return false;
 		}
-		if (Product2 != _1.Product2)
+		if (Product2 != p1.Product2)
 		{
 			return false;
 		}
-		if (Product2IntervalTime != _1.Product2IntervalTime)
+		if (Product2IntervalTime != p1.Product2IntervalTime)
 		{
 			return false;
 		}
-		if (Product3 != _1.Product3)
+		if (Product3 != p1.Product3)
 		{
 			return false;
 		}
-		if (Product3NeedTime != _1.Product3NeedTime)
+		if (Product3NeedTime != p1.Product3NeedTime)
 		{
 			return false;
 		}
-		if (Preview != _1.Preview)
+		if (Preview != p1.Preview)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -524,93 +524,93 @@ public sealed class ConfigDataHomeTravelCityLevelInfo : IMessage<ConfigDataHomeT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CityId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CityId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CityId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (NextLevelNeedExp != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(NextLevelNeedExp);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(NextLevelNeedExp);
 		}
 		if (DalegateCountLimit != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DalegateCountLimit);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DalegateCountLimit);
 		}
-		Product_.WriteTo(_1, _repeated_Product_codec);
+		Product_.WriteTo(p1, _repeated_Product_codec);
 		if (ProductIntervalTime != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(ProductIntervalTime);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(ProductIntervalTime);
 		}
-		ConsumeFood_.WriteTo(_1, _repeated_ConsumeFood_codec);
+		ConsumeFood_.WriteTo(p1, _repeated_ConsumeFood_codec);
 		if (ConsumeFoodIntervalTime != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(ConsumeFoodIntervalTime);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(ConsumeFoodIntervalTime);
 		}
 		if (CityExp != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(CityExp);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(CityExp);
 		}
 		if (CityDalegateExpIntervalTime != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(CityDalegateExpIntervalTime);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(CityDalegateExpIntervalTime);
 		}
 		if (CharacterExp != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(CharacterExp);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(CharacterExp);
 		}
 		if (CharacterExpIntervalTime != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(CharacterExpIntervalTime);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(CharacterExpIntervalTime);
 		}
 		if (Product2 != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(Product2);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(Product2);
 		}
 		if (Product2IntervalTime != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(Product2IntervalTime);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(Product2IntervalTime);
 		}
 		if (Product3 != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(Product3);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(Product3);
 		}
 		if (Product3NeedTime != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(Product3NeedTime);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(Product3NeedTime);
 		}
 		if (Preview != 0)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt32(Preview);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt32(Preview);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -692,36 +692,36 @@ public sealed class ConfigDataHomeTravelCityLevelInfo : IMessage<ConfigDataHomeT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHomeTravelCityLevelInfo _1)
+	public void MergeFrom(ConfigDataHomeTravelCityLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CityId != 0)
+		if (p1.CityId != 0)
 		{
-			CityId = _1.CityId;
+			CityId = p1.CityId;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.NextLevelNeedExp != 0)
+		if (p1.NextLevelNeedExp != 0)
 		{
-			NextLevelNeedExp = _1.NextLevelNeedExp;
+			NextLevelNeedExp = p1.NextLevelNeedExp;
 		}
-		if (_1.DalegateCountLimit != 0)
+		if (p1.DalegateCountLimit != 0)
 		{
-			DalegateCountLimit = _1.DalegateCountLimit;
+			DalegateCountLimit = p1.DalegateCountLimit;
 		}
 		if (Product_ == CommonFields.DefaultItemInfos)
 		{
 			Product_ = CommonFields.TempItemInfos;
-			Product_.Add(_1.Product_);
+			Product_.Add(p1.Product_);
 			if (Product_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -733,16 +733,16 @@ public sealed class ConfigDataHomeTravelCityLevelInfo : IMessage<ConfigDataHomeT
 		}
 		else
 		{
-			Product_.Add(_1.Product_);
+			Product_.Add(p1.Product_);
 		}
-		if (_1.ProductIntervalTime != 0)
+		if (p1.ProductIntervalTime != 0)
 		{
-			ProductIntervalTime = _1.ProductIntervalTime;
+			ProductIntervalTime = p1.ProductIntervalTime;
 		}
 		if (ConsumeFood_ == CommonFields.DefaultItemInfos)
 		{
 			ConsumeFood_ = CommonFields.TempItemInfos;
-			ConsumeFood_.Add(_1.ConsumeFood_);
+			ConsumeFood_.Add(p1.ConsumeFood_);
 			if (ConsumeFood_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -754,82 +754,82 @@ public sealed class ConfigDataHomeTravelCityLevelInfo : IMessage<ConfigDataHomeT
 		}
 		else
 		{
-			ConsumeFood_.Add(_1.ConsumeFood_);
+			ConsumeFood_.Add(p1.ConsumeFood_);
 		}
-		if (_1.ConsumeFoodIntervalTime != 0)
+		if (p1.ConsumeFoodIntervalTime != 0)
 		{
-			ConsumeFoodIntervalTime = _1.ConsumeFoodIntervalTime;
+			ConsumeFoodIntervalTime = p1.ConsumeFoodIntervalTime;
 		}
-		if (_1.CityExp != 0)
+		if (p1.CityExp != 0)
 		{
-			CityExp = _1.CityExp;
+			CityExp = p1.CityExp;
 		}
-		if (_1.CityDalegateExpIntervalTime != 0)
+		if (p1.CityDalegateExpIntervalTime != 0)
 		{
-			CityDalegateExpIntervalTime = _1.CityDalegateExpIntervalTime;
+			CityDalegateExpIntervalTime = p1.CityDalegateExpIntervalTime;
 		}
-		if (_1.CharacterExp != 0)
+		if (p1.CharacterExp != 0)
 		{
-			CharacterExp = _1.CharacterExp;
+			CharacterExp = p1.CharacterExp;
 		}
-		if (_1.CharacterExpIntervalTime != 0)
+		if (p1.CharacterExpIntervalTime != 0)
 		{
-			CharacterExpIntervalTime = _1.CharacterExpIntervalTime;
+			CharacterExpIntervalTime = p1.CharacterExpIntervalTime;
 		}
-		if (_1.Product2 != 0)
+		if (p1.Product2 != 0)
 		{
-			Product2 = _1.Product2;
+			Product2 = p1.Product2;
 		}
-		if (_1.Product2IntervalTime != 0)
+		if (p1.Product2IntervalTime != 0)
 		{
-			Product2IntervalTime = _1.Product2IntervalTime;
+			Product2IntervalTime = p1.Product2IntervalTime;
 		}
-		if (_1.Product3 != 0)
+		if (p1.Product3 != 0)
 		{
-			Product3 = _1.Product3;
+			Product3 = p1.Product3;
 		}
-		if (_1.Product3NeedTime != 0)
+		if (p1.Product3NeedTime != 0)
 		{
-			Product3NeedTime = _1.Product3NeedTime;
+			Product3NeedTime = p1.Product3NeedTime;
 		}
-		if (_1.Preview != 0)
+		if (p1.Preview != 0)
 		{
-			Preview = _1.Preview;
+			Preview = p1.Preview;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CityId = _1.ReadInt32();
+				CityId = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
-				NextLevelNeedExp = _1.ReadInt32();
+				NextLevelNeedExp = p1.ReadInt32();
 				break;
 			case 48u:
-				DalegateCountLimit = _1.ReadInt32();
+				DalegateCountLimit = p1.ReadInt32();
 				break;
 			case 58u:
 				if (Product_ == CommonFields.DefaultItemInfos)
 				{
 					Product_ = CommonFields.TempItemInfos;
-					Product_.AddEntriesFrom(_1, _repeated_Product_codec);
+					Product_.AddEntriesFrom(p1, _repeated_Product_codec);
 					if (Product_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -841,17 +841,17 @@ public sealed class ConfigDataHomeTravelCityLevelInfo : IMessage<ConfigDataHomeT
 				}
 				else
 				{
-					Product_.AddEntriesFrom(_1, _repeated_Product_codec);
+					Product_.AddEntriesFrom(p1, _repeated_Product_codec);
 				}
 				break;
 			case 64u:
-				ProductIntervalTime = _1.ReadInt32();
+				ProductIntervalTime = p1.ReadInt32();
 				break;
 			case 74u:
 				if (ConsumeFood_ == CommonFields.DefaultItemInfos)
 				{
 					ConsumeFood_ = CommonFields.TempItemInfos;
-					ConsumeFood_.AddEntriesFrom(_1, _repeated_ConsumeFood_codec);
+					ConsumeFood_.AddEntriesFrom(p1, _repeated_ConsumeFood_codec);
 					if (ConsumeFood_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -863,38 +863,38 @@ public sealed class ConfigDataHomeTravelCityLevelInfo : IMessage<ConfigDataHomeT
 				}
 				else
 				{
-					ConsumeFood_.AddEntriesFrom(_1, _repeated_ConsumeFood_codec);
+					ConsumeFood_.AddEntriesFrom(p1, _repeated_ConsumeFood_codec);
 				}
 				break;
 			case 80u:
-				ConsumeFoodIntervalTime = _1.ReadInt32();
+				ConsumeFoodIntervalTime = p1.ReadInt32();
 				break;
 			case 88u:
-				CityExp = _1.ReadInt32();
+				CityExp = p1.ReadInt32();
 				break;
 			case 96u:
-				CityDalegateExpIntervalTime = _1.ReadInt32();
+				CityDalegateExpIntervalTime = p1.ReadInt32();
 				break;
 			case 104u:
-				CharacterExp = _1.ReadInt32();
+				CharacterExp = p1.ReadInt32();
 				break;
 			case 112u:
-				CharacterExpIntervalTime = _1.ReadInt32();
+				CharacterExpIntervalTime = p1.ReadInt32();
 				break;
 			case 120u:
-				Product2 = _1.ReadInt32();
+				Product2 = p1.ReadInt32();
 				break;
 			case 128u:
-				Product2IntervalTime = _1.ReadInt32();
+				Product2IntervalTime = p1.ReadInt32();
 				break;
 			case 136u:
-				Product3 = _1.ReadInt32();
+				Product3 = p1.ReadInt32();
 				break;
 			case 144u:
-				Product3NeedTime = _1.ReadInt32();
+				Product3NeedTime = p1.ReadInt32();
 				break;
 			case 152u:
-				Preview = _1.ReadInt32();
+				Preview = p1.ReadInt32();
 				break;
 			}
 		}

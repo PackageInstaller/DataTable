@@ -12,7 +12,7 @@ public class WinLibsWrapper
 		DWMWA_EXTENDED_FRAME_BOUNDS = 9u
 	}
 
-	public delegate bool EnumWindowsProc(IntPtr _1, IntPtr _1);
+	public delegate bool EnumWindowsProc(IntPtr p1, IntPtr p2);
 
 	public enum SystemMetric
 	{
@@ -28,9 +28,9 @@ public class WinLibsWrapper
 
 		public int Y;
 
-		public static implicit operator Vector2(Point _1)
+		public static implicit operator Vector2(Point p1)
 		{
-			return new Vector2(_1.X, _1.Y);
+			return new Vector2(p1.X, p1.Y);
 		}
 
 		public override string ToString()
@@ -59,32 +59,32 @@ public class WinLibsWrapper
 			return Bottom - Top;
 		}
 
-		public override bool Equals(object _1)
+		public override bool Equals(object p1)
 		{
-			if (_1 is Rect)
+			if (p1 is Rect)
 			{
-				return Equals((Rect)_1);
+				return Equals((Rect)p1);
 			}
 			return false;
 		}
 
-		public bool Equals(Rect _1)
+		public bool Equals(Rect p1)
 		{
-			if (Top == _1.Top && Bottom == _1.Bottom && Right == _1.Right)
+			if (Top == p1.Top && Bottom == p1.Bottom && Right == p1.Right)
 			{
-				return Left == _1.Left;
+				return Left == p1.Left;
 			}
 			return false;
 		}
 
-		public static bool operator ==(Rect _1, Rect _1)
+		public static bool operator ==(Rect p1, Rect p2)
 		{
-			return _1.Equals(_1);
+			return p1.Equals(p2);
 		}
 
-		public static bool operator !=(Rect _1, Rect _1)
+		public static bool operator !=(Rect p1, Rect p2)
 		{
-			return !_1.Equals(_1);
+			return !p1.Equals(p2);
 		}
 
 		public override string ToString()
@@ -93,9 +93,9 @@ public class WinLibsWrapper
 		}
 	}
 
-	public delegate IntPtr WndProcDelegate(IntPtr _1, uint _1, IntPtr _1, IntPtr _1);
+	public delegate IntPtr WndProcDelegate(IntPtr p1, uint p2, IntPtr p3, IntPtr p4);
 
-	public delegate void WinEventDelegate(IntPtr _1, uint _1, IntPtr _1, int _1, int _1, uint _1, uint _1);
+	public delegate void WinEventDelegate(IntPtr p1, uint p2, IntPtr p3, int p4, int p5, uint p6, uint p7);
 
 	public class WinEventConstants
 	{
@@ -105,50 +105,50 @@ public class WinLibsWrapper
 	}
 
 	[DllImport("user32.dll", CharSet = CharSet.Auto, SetLastError = true)]
-	public static extern int MessageBox(IntPtr _1, string _1, string _1, uint _1);
+	public static extern int MessageBox(IntPtr p1, string p2, string p3, uint p4);
 
 	[DllImport("user32.dll")]
-	public static extern IntPtr SetWinEventHook(uint _1, uint _1, IntPtr _1, WinEventDelegate _1, uint _1, uint _1, uint _1);
+	public static extern IntPtr SetWinEventHook(uint p1, uint p2, IntPtr p3, WinEventDelegate p4, uint p5, uint p6, uint p7);
 
 	[DllImport("user32.dll")]
-	public static extern bool UnhookWinEvent(IntPtr _1);
+	public static extern bool UnhookWinEvent(IntPtr p1);
 
 	[DllImport("user32.dll")]
-	public static extern IntPtr SetWindowLongPtr(IntPtr _1, int _1, IntPtr _1);
+	public static extern IntPtr SetWindowLongPtr(IntPtr p1, int p2, IntPtr p3);
 
 	[DllImport("user32.dll")]
-	public static extern IntPtr CallWindowProc(IntPtr _1, IntPtr _1, uint _1, IntPtr _1, IntPtr _1);
+	public static extern IntPtr CallWindowProc(IntPtr p1, IntPtr p2, uint p3, IntPtr p4, IntPtr p5);
 
 	[DllImport("user32.dll")]
-	public static extern bool GetCursorPos(out Point _1);
+	public static extern bool GetCursorPos(out Point p1);
 
 	[DllImport("user32.dll")]
-	public static extern int GetSystemMetrics(SystemMetric _1);
+	public static extern int GetSystemMetrics(SystemMetric p1);
 
 	[DllImport("user32.dll", CharSet = CharSet.Auto, SetLastError = true)]
-	public static extern int GetClassName(IntPtr _1, StringBuilder _1, int _1);
+	public static extern int GetClassName(IntPtr p1, StringBuilder p2, int p3);
 
 	[DllImport("user32.dll")]
 	[return: MarshalAs(UnmanagedType.Bool)]
-	public static extern bool EnumThreadWindows(uint _1, EnumWindowsProc _1, IntPtr _1);
+	public static extern bool EnumThreadWindows(uint p1, EnumWindowsProc p2, IntPtr p3);
 
 	[DllImport("User32.dll")]
-	public static extern bool MoveWindow(IntPtr _1, int _1, int _1, int _1, int _1, bool _1);
+	public static extern bool MoveWindow(IntPtr p1, int p2, int p3, int p4, int p5, bool p6);
 
 	[DllImport("user32.dll")]
-	private static extern bool SetWindowPos(IntPtr _1, int _1, int _1, int _1, int _1, int _1, int _1);
-
-	[DllImport("user32.dll")]
-	[return: MarshalAs(UnmanagedType.Bool)]
-	public static extern bool GetWindowRect(IntPtr _1, out Rect _1);
+	private static extern bool SetWindowPos(IntPtr p1, int p2, int p3, int p4, int p5, int p6, int p7);
 
 	[DllImport("user32.dll")]
 	[return: MarshalAs(UnmanagedType.Bool)]
-	public static extern bool GetClientRect(IntPtr _1, out Rect _1);
+	public static extern bool GetWindowRect(IntPtr p1, out Rect p2);
+
+	[DllImport("user32.dll")]
+	[return: MarshalAs(UnmanagedType.Bool)]
+	public static extern bool GetClientRect(IntPtr p1, out Rect p2);
 
 	[DllImport("kernel32.dll")]
 	public static extern uint GetCurrentThreadId();
 
 	[DllImport("dwmapi.dll")]
-	public static extern int DwmGetWindowAttribute(IntPtr _1, int _1, out Rect _1, int _1);
+	public static extern int DwmGetWindowAttribute(IntPtr p1, int p2, out Rect p3, int p4);
 }

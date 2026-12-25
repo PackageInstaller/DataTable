@@ -10,8 +10,8 @@ public class ActionProcessDamageToMonsterRefiner : ActionProcess
 
 	public float m_effectDuration;
 
-	public ActionProcessDamageToMonsterRefiner(int _1)
-		: base(_1)
+	public ActionProcessDamageToMonsterRefiner(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_DamageToMonsterRefiner;
 	}

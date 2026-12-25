@@ -5,1299 +5,1311 @@ namespace BlackJack.ProjectU.Common;
 
 public class DataContainerProvider : IDataContainerProvider
 {
-	private IPlayerBasicInfoDataContainerBase _0024dab;
+	private IPlayerBasicInfoDataContainerBase _0024AAb;
 
-	private IWorldMapDataContainerBase _0024Dab;
+	private IWorldMapDataContainerBase _0024bAb;
 
-	private ICharacterDataContainerBase _0024eab;
+	private ICharacterDataContainerBase _0024BAb;
 
-	private IBagDataContainerBase _0024Eab;
+	private IBagDataContainerBase _0024cAb;
 
-	private IRiftDataContainerBase _0024fab;
+	private IRiftDataContainerBase _0024CAb;
 
-	private IBattleDataContainerBase _0024Fab;
+	private IBattleDataContainerBase _0024dAb;
 
-	private ISelectCardDataContainerBase _0024gab;
+	private ISelectCardDataContainerBase _0024DAb;
 
-	private IMailDataContainerBase _0024Gab;
+	private IMailDataContainerBase _0024eAb;
 
-	private IChatDataContainerBase _0024hab;
+	private IChatDataContainerBase _0024EAb;
 
-	private IFriendDataContainerBase _0024Hab;
+	private IFriendDataContainerBase _0024fAb;
 
-	private IDelegateMissionDataContainerBase _0024iab;
+	private IDelegateMissionDataContainerBase _0024FAb;
 
-	private IPrestigeDataContainerBase _0024Iab;
+	private IPrestigeDataContainerBase _0024gAb;
 
-	private IEveryDaySignDataContainerBase _0024jab;
+	private IEveryDaySignDataContainerBase _0024GAb;
 
-	private IArenaDataContainerBase _0024Jab;
+	private IArenaDataContainerBase _0024hAb;
 
-	private IPeakArenaDataContainerBase _0024kab;
+	private IPeakArenaDataContainerBase _0024HAb;
 
-	private IPushDataContainerBase _0024Kab;
+	private IPushDataContainerBase _0024iAb;
 
-	private IMissionDataContainerBase _0024lab;
+	private IMissionDataContainerBase _0024IAb;
 
-	private IDataStatisticsDataContainerBase _0024Lab;
+	private IDataStatisticsDataContainerBase _0024jAb;
 
-	private IFixedStoresDataContainerBase _0024mab;
+	private IFixedStoresDataContainerBase _0024JAb;
 
-	private IRandomStoresDataContainerBase _0024Mab;
+	private IRandomStoresDataContainerBase _0024kAb;
 
-	private ISecretsDailyCopyDataContainerBase _0024nab;
+	private ISecretsDailyCopyDataContainerBase _0024KAb;
 
-	private ISummaryDataContainerBase _0024Nab;
+	private ISummaryDataContainerBase _0024lAb;
 
-	private IBusinessCardDataContainerBase _0024oab;
+	private IBusinessCardDataContainerBase _0024LAb;
 
-	private IUserSimpleInfoDataContainerBase _0024Oab;
+	private IUserSimpleInfoDataContainerBase _0024mAb;
 
-	private ICharSimpleInfoDataContainerBase _0024pab;
+	private ICharSimpleInfoDataContainerBase _0024MAb;
 
-	private IComposeDataContainerBase _0024Pab;
+	private IComposeDataContainerBase _0024nAb;
 
-	private ISurveyDataContainerBase _0024qab;
+	private ISurveyDataContainerBase _0024NAb;
 
-	private ICampsiteDataContainerBase _0024Qab;
+	private ICampsiteDataContainerBase _0024oAb;
 
-	private IDanmakuDataContainerBase _0024rab;
+	private IDanmakuDataContainerBase _0024OAb;
 
-	private IGuildDataContainerBase _0024Rab;
+	private IGuildDataContainerBase _0024pAb;
 
-	private ICommentDataContainerBase _0024sab;
+	private ICommentDataContainerBase _0024PAb;
 
-	private IMountainDataContainerBase _0024Sab;
+	private IMountainDataContainerBase _0024qAb;
 
-	private ICliqueManualDataContainerBase _0024tab;
+	private ICliqueManualDataContainerBase _0024QAb;
 
-	private IShrineDataContainerBase _0024Tab;
+	private IShrineDataContainerBase _0024rAb;
 
-	private IHalloweenDataContainerBase _0024uab;
+	private IHalloweenDataContainerBase _0024RAb;
 
-	private IOperationalActivityDataContainerBase _0024Uab;
+	private IOperationalActivityDataContainerBase _0024sAb;
 
-	private IShareBookDataContainerBase _0024vab;
+	private IShareBookDataContainerBase _0024SAb;
 
-	private IRankingListDataContainerBase _0024Vab;
+	private IRankingListDataContainerBase _0024tAb;
 
-	private IResourceDataContainerBase _0024wab;
+	private IResourceDataContainerBase _0024TAb;
 
-	private IGiftStoreDataContainerBase _0024Wab;
+	private IGiftStoreDataContainerBase _0024uAb;
 
-	private IRechargeStoreDataContainerBase _0024xab;
+	private IRechargeStoreDataContainerBase _0024UAb;
 
-	private IUnrealSeaDataContainerBase _0024Xab;
+	private IUnrealSeaDataContainerBase _0024vAb;
 
-	private ITeamDataContainerBase _0024yab;
+	private ITeamDataContainerBase _0024VAb;
 
-	private IMotseTheoryDataContainerBase _0024Yab;
+	private IMotseTheoryDataContainerBase _0024wAb;
 
-	private IExchangeStoreDataContainerBase _0024zab;
+	private IExchangeStoreDataContainerBase _0024WAb;
 
-	private IChasmDataContainerBase _0024Zab;
+	private IChasmDataContainerBase _0024xAb;
 
-	private IOldRegionDataContainerBase _0024aAb;
+	private IOldRegionDataContainerBase _0024XAb;
 
-	private IBuddhaDataContainerBase _0024AAb;
+	private IBuddhaDataContainerBase _0024yAb;
 
-	private ISoulPlanDataContainerBase _0024bAb;
+	private ISoulPlanDataContainerBase _0024YAb;
 
-	private IActivityCampDataContainerBase _0024BAb;
+	private IActivityCampDataContainerBase _0024zAb;
 
-	private IShilipoGameDataContainerBase _0024cAb;
+	private IShilipoGameDataContainerBase _0024ZAb;
 
-	private IBossChallengeDataContainerBase _0024CAb;
+	private IBossChallengeDataContainerBase _0024abb;
 
-	private IBattlePassDataContainerBase _0024dAb;
+	private IBattlePassDataContainerBase _0024Abb;
 
-	private IDiceDataContainerBase _0024DAb;
+	private IDiceDataContainerBase _0024bbb;
 
-	private IClimbTowerDataContainerBase _0024eAb;
+	private IClimbTowerDataContainerBase _0024Bbb;
 
-	private IJiuruTowerDataContainerBase _0024EAb;
+	private IJiuruTowerDataContainerBase _0024cbb;
 
-	private IFundDataContainerBase _0024fAb;
+	private IFundDataContainerBase _0024Cbb;
 
-	private IGuildBattleDataContainerBase _0024FAb;
+	private IGuildBattleDataContainerBase _0024dbb;
 
-	private IHomeDataContainerBase _0024gAb;
+	private IHomeDataContainerBase _0024Dbb;
 
-	private IBaoQingTianDataContainerBase _0024GAb;
+	private IBaoQingTianDataContainerBase _0024ebb;
 
-	private IBossChallengeExDataContainerBase _0024hAb;
+	private IBossChallengeExDataContainerBase _0024Ebb;
 
-	private ICliqueChallengeDataContainerBase _0024HAb;
+	private ICliqueChallengeDataContainerBase _0024fbb;
 
-	private IAbysslChallengeDataContainerBase _0024iAb;
+	private IAbysslChallengeDataContainerBase _0024Fbb;
 
-	private ISwordCompetitionDataContainerBase _0024IAb;
+	private ISwordCompetitionDataContainerBase _0024gbb;
 
-	private IRaffleDataContainerBase _0024jAb;
+	private IRaffleDataContainerBase _0024Gbb;
 
-	private IJewelryPlanDataContainerBase _0024JAb;
+	private IJewelryPlanDataContainerBase _0024hbb;
 
-	private ITianDiZhanJiDataContainerBase _0024kAb;
+	private ITianDiZhanJiDataContainerBase _0024Hbb;
 
-	private ITianDiJourneyDataContainerBase _0024KAb;
+	private ITianDiJourneyDataContainerBase _0024ibb;
 
-	private ITearlessGateDataContainerBase _0024lAb;
+	private ITearlessGateDataContainerBase _0024Ibb;
 
-	private IDunHuangMuralDataContainerBase _0024LAb;
+	private IDunHuangMuralDataContainerBase _0024jbb;
 
-	private IFishDataContainerBase _0024mAb;
+	private IFishDataContainerBase _0024Jbb;
 
-	private IFaBaoDataContainerBase _0024MAb;
+	private IFaBaoDataContainerBase _0024kbb;
 
-	private IYunShanDataContainerBase _0024nAb;
+	private IYunShanDataContainerBase _0024Kbb;
 
-	private IBackFlowDataContainerBase _0024NAb;
+	private IBackFlowDataContainerBase _0024lbb;
 
-	private IProgressRewardDataContainerBase _0024oAb;
+	private IProgressRewardDataContainerBase _0024Lbb;
 
-	private ICustomizedCharacterDataContainerBase _0024OAb;
+	private ICustomizedCharacterDataContainerBase _0024mbb;
 
-	private ISelfBuildSectDataContainerBase _0024pAb;
+	private ISelfBuildSectDataContainerBase _0024Mbb;
 
-	private IPreviewLevelDataContainerBase _0024PAb;
+	private IPreviewLevelDataContainerBase _0024nbb;
 
-	private ISouShenDataContainerBase _0024qAb;
+	private ISouShenDataContainerBase _0024Nbb;
 
-	private IAppointDataContainerBase _0024QAb;
+	private IAppointDataContainerBase _0024obb;
 
-	private IXiyouDataContainerBase _0024rAb;
+	private IXiyouDataContainerBase _0024Obb;
 
-	private IEquipSeparatorDataContainerBase _0024RAb;
+	private IEquipSeparatorDataContainerBase _0024pbb;
 
-	private IStarShiftDataContainerBase _0024sAb;
+	private IStarShiftDataContainerBase _0024Pbb;
 
-	private IRiftReviewDataContainerBase _0024SAb;
+	private IRiftReviewDataContainerBase _0024qbb;
 
-	private IJiuruCompanionDataContainerBase _0024tAb;
+	private IJiuruCompanionDataContainerBase _0024Qbb;
 
-	private IULRBoxDataContainerBase _0024TAb;
+	private IULRBoxDataContainerBase _0024rbb;
 
-	private IFaBaoChallengeDataContainerBase _0024uAb;
+	private IFaBaoChallengeDataContainerBase _0024Rbb;
 
-	private IEightDiagramDataContainerBase _0024UAb;
+	private IEightDiagramDataContainerBase _0024sbb;
 
-	private IAbyssReappearDataContainerBase _0024vAb;
+	private IAbyssReappearDataContainerBase _0024Sbb;
 
-	private ICloudGalleryDataContainerBase _0024VAb;
+	private ICloudGalleryDataContainerBase _0024tbb;
 
-	private IFengShenDataContainerBase _0024wAb;
+	private IFengShenDataContainerBase _0024Tbb;
 
-	private ICrosswordDataContainerBase _0024WAb;
+	private ICrosswordDataContainerBase _0024ubb;
 
-	private IHotSpringDataContainerBase _0024xAb;
+	private IHotSpringDataContainerBase _0024Ubb;
 
-	private ISelectWishJewelryDataContainerBase _0024XAb;
+	private ISelectWishJewelryDataContainerBase _0024vbb;
 
-	private IGDTribulationDataContainerBase _0024yAb;
+	private IGDTribulationDataContainerBase _0024Vbb;
 
-	private IRelicBattleDataContainerBase _0024YAb;
+	private IRelicBattleDataContainerBase _0024wbb;
 
-	private ICTriditionalStyleDataContainerBase _0024zAb;
+	private ICTriditionalStyleDataContainerBase _0024Wbb;
 
-	private IBotGameDataContainerBase _0024ZAb;
+	private IBotGameDataContainerBase _0024xbb;
 
-	private IVoteDataContainerBase _0024abb;
+	private IVoteDataContainerBase _0024Xbb;
 
-	private IJiuRuProDataContainerBase _0024Abb;
+	private IJiuRuProDataContainerBase _0024ybb;
 
-	private ICelebrityStoryDataContainerBase _0024bbb;
+	private ICelebrityStoryDataContainerBase _0024Ybb;
 
-	private IStorySummaryDataContainerBase _0024Bbb;
+	private IStorySummaryDataContainerBase _0024zbb;
 
-	private IOldWorldClassicDataContainerBase _0024cbb;
+	private IOldWorldClassicDataContainerBase _0024Zbb;
 
-	private IRedPointDataContainerBase _0024Cbb;
+	private IRedPointDataContainerBase _0024aBb;
 
-	private ISimulationGameDataContainerBase _0024dbb;
+	private ISimulationGameDataContainerBase _0024ABb;
 
-	private IWuDaoCupDataContainerBase _0024Dbb;
+	private IWuDaoCupDataContainerBase _0024bBb;
 
-	private ISixXuanXuDataContainerBase _0024ebb;
+	private ISixXuanXuDataContainerBase _0024BBb;
 
-	private ITaiWuXiShuaiDataContainerBase _0024Ebb;
+	private ITaiWuXiShuaiDataContainerBase _0024cBb;
 
-	public IPlayerBasicInfoDataContainerBase _0024UPd()
-	{
-		return _0024dab;
-	}
+	private IMajorBattleFieldDataContainerBase _0024dBb;
 
-	public IWorldMapDataContainerBase _0024vPd()
-	{
-		return _0024Dab;
-	}
-
-	public ICharacterDataContainerBase _0024VPd()
-	{
-		return _0024eab;
-	}
-
-	public IBagDataContainerBase _0024wPd()
-	{
-		return _0024Eab;
-	}
-
-	public IRiftDataContainerBase _0024WPd()
-	{
-		return _0024fab;
-	}
-
-	public IBattleDataContainerBase _0024xPd()
-	{
-		return _0024Fab;
-	}
-
-	public ISelectCardDataContainerBase _0024XPd()
-	{
-		return _0024gab;
-	}
-
-	public IMailDataContainerBase _0024yPd()
-	{
-		return _0024Gab;
-	}
-
-	public IChatDataContainerBase _0024YPd()
-	{
-		return _0024hab;
-	}
-
-	public IFriendDataContainerBase _0024zPd()
-	{
-		return _0024Hab;
-	}
-
-	public IDelegateMissionDataContainerBase _0024ZPd()
-	{
-		return _0024iab;
-	}
-
-	public IPrestigeDataContainerBase _0024aqd()
-	{
-		return _0024Iab;
-	}
-
-	public IEveryDaySignDataContainerBase _0024Aqd()
-	{
-		return _0024jab;
-	}
-
-	public IArenaDataContainerBase _0024bqd()
-	{
-		return _0024Jab;
-	}
-
-	public IPeakArenaDataContainerBase _0024Bqd()
-	{
-		return _0024kab;
-	}
-
-	public IPushDataContainerBase _0024cqd()
-	{
-		return _0024Kab;
-	}
-
-	public IMissionDataContainerBase _0024Cqd()
-	{
-		return _0024lab;
-	}
-
-	public IDataStatisticsDataContainerBase _0024dqd()
-	{
-		return _0024Lab;
-	}
-
-	public IFixedStoresDataContainerBase _0024Dqd()
-	{
-		return _0024mab;
-	}
-
-	public IRandomStoresDataContainerBase _0024eqd()
-	{
-		return _0024Mab;
-	}
-
-	public ISecretsDailyCopyDataContainerBase _0024Eqd()
-	{
-		return _0024nab;
-	}
-
-	public ISummaryDataContainerBase _0024fqd()
-	{
-		return _0024Nab;
-	}
-
-	public IBusinessCardDataContainerBase _0024Fqd()
-	{
-		return _0024oab;
-	}
-
-	public IUserSimpleInfoDataContainerBase _0024gqd()
-	{
-		return _0024Oab;
-	}
-
-	public ICharSimpleInfoDataContainerBase _0024Gqd()
-	{
-		return _0024pab;
-	}
-
-	public IComposeDataContainerBase _0024hqd()
-	{
-		return _0024Pab;
-	}
-
-	public ISurveyDataContainerBase _0024Hqd()
-	{
-		return _0024qab;
-	}
-
-	public ICampsiteDataContainerBase _0024iqd()
-	{
-		return _0024Qab;
-	}
-
-	public IDanmakuDataContainerBase _0024Iqd()
-	{
-		return _0024rab;
-	}
-
-	public IGuildDataContainerBase _0024jqd()
-	{
-		return _0024Rab;
-	}
-
-	public ICommentDataContainerBase _0024Jqd()
-	{
-		return _0024sab;
-	}
-
-	public IMountainDataContainerBase _0024kqd()
-	{
-		return _0024Sab;
-	}
-
-	public ICliqueManualDataContainerBase _0024Kqd()
-	{
-		return _0024tab;
-	}
-
-	public IShrineDataContainerBase _0024lqd()
-	{
-		return _0024Tab;
-	}
-
-	public IHalloweenDataContainerBase _0024Lqd()
-	{
-		return _0024uab;
-	}
-
-	public IOperationalActivityDataContainerBase _0024mqd()
-	{
-		return _0024Uab;
-	}
-
-	public IShareBookDataContainerBase _0024Mqd()
-	{
-		return _0024vab;
-	}
-
-	public IRankingListDataContainerBase _0024nqd()
-	{
-		return _0024Vab;
-	}
-
-	public IResourceDataContainerBase _0024Nqd()
-	{
-		return _0024wab;
-	}
-
-	public IGiftStoreDataContainerBase _0024oqd()
-	{
-		return _0024Wab;
-	}
-
-	public IRechargeStoreDataContainerBase _0024Oqd()
-	{
-		return _0024xab;
-	}
-
-	public IUnrealSeaDataContainerBase _0024pqd()
-	{
-		return _0024Xab;
-	}
-
-	public ITeamDataContainerBase _0024Pqd()
-	{
-		return _0024yab;
-	}
-
-	public IMotseTheoryDataContainerBase _0024qqd()
-	{
-		return _0024Yab;
-	}
-
-	public IExchangeStoreDataContainerBase _0024Qqd()
-	{
-		return _0024zab;
-	}
-
-	public IChasmDataContainerBase _0024rqd()
-	{
-		return _0024Zab;
-	}
-
-	public IOldRegionDataContainerBase _0024Rqd()
-	{
-		return _0024aAb;
-	}
-
-	public IBuddhaDataContainerBase _0024sqd()
+	public IPlayerBasicInfoDataContainerBase _0024WQd()
 	{
 		return _0024AAb;
 	}
 
-	public ISoulPlanDataContainerBase _0024Sqd()
+	public IWorldMapDataContainerBase _0024xQd()
 	{
 		return _0024bAb;
 	}
 
-	public IActivityCampDataContainerBase _0024tqd()
+	public ICharacterDataContainerBase _0024XQd()
 	{
 		return _0024BAb;
 	}
 
-	public IShilipoGameDataContainerBase _0024Tqd()
+	public IBagDataContainerBase _0024yQd()
 	{
 		return _0024cAb;
 	}
 
-	public IBossChallengeDataContainerBase _0024uqd()
+	public IRiftDataContainerBase _0024YQd()
 	{
 		return _0024CAb;
 	}
 
-	public IBattlePassDataContainerBase _0024Uqd()
+	public IBattleDataContainerBase _0024zQd()
 	{
 		return _0024dAb;
 	}
 
-	public IDiceDataContainerBase _0024vqd()
+	public ISelectCardDataContainerBase _0024ZQd()
 	{
 		return _0024DAb;
 	}
 
-	public IClimbTowerDataContainerBase _0024Vqd()
+	public IMailDataContainerBase _0024ard()
 	{
 		return _0024eAb;
 	}
 
-	public IJiuruTowerDataContainerBase _0024wqd()
+	public IChatDataContainerBase _0024Ard()
 	{
 		return _0024EAb;
 	}
 
-	public IFundDataContainerBase _0024Wqd()
+	public IFriendDataContainerBase _0024brd()
 	{
 		return _0024fAb;
 	}
 
-	public IGuildBattleDataContainerBase _0024xqd()
+	public IDelegateMissionDataContainerBase _0024Brd()
 	{
 		return _0024FAb;
 	}
 
-	public IHomeDataContainerBase _0024Xqd()
+	public IPrestigeDataContainerBase _0024crd()
 	{
 		return _0024gAb;
 	}
 
-	public IBaoQingTianDataContainerBase _0024yqd()
+	public IEveryDaySignDataContainerBase _0024Crd()
 	{
 		return _0024GAb;
 	}
 
-	public IBossChallengeExDataContainerBase _0024Yqd()
+	public IArenaDataContainerBase _0024drd()
 	{
 		return _0024hAb;
 	}
 
-	public ICliqueChallengeDataContainerBase _0024zqd()
+	public IPeakArenaDataContainerBase _0024Drd()
 	{
 		return _0024HAb;
 	}
 
-	public IAbysslChallengeDataContainerBase _0024Zqd()
+	public IPushDataContainerBase _0024erd()
 	{
 		return _0024iAb;
 	}
 
-	public ISwordCompetitionDataContainerBase _0024aQd()
+	public IMissionDataContainerBase _0024Erd()
 	{
 		return _0024IAb;
 	}
 
-	public IRaffleDataContainerBase _0024AQd()
+	public IDataStatisticsDataContainerBase _0024frd()
 	{
 		return _0024jAb;
 	}
 
-	public IJewelryPlanDataContainerBase _0024bQd()
+	public IFixedStoresDataContainerBase _0024Frd()
 	{
 		return _0024JAb;
 	}
 
-	public ITianDiZhanJiDataContainerBase _0024BQd()
+	public IRandomStoresDataContainerBase _0024grd()
 	{
 		return _0024kAb;
 	}
 
-	public ITianDiJourneyDataContainerBase _0024cQd()
+	public ISecretsDailyCopyDataContainerBase _0024Grd()
 	{
 		return _0024KAb;
 	}
 
-	public ITearlessGateDataContainerBase _0024CQd()
+	public ISummaryDataContainerBase _0024hrd()
 	{
 		return _0024lAb;
 	}
 
-	public IDunHuangMuralDataContainerBase _0024dQd()
+	public IBusinessCardDataContainerBase _0024Hrd()
 	{
 		return _0024LAb;
 	}
 
-	public IFishDataContainerBase _0024DQd()
+	public IUserSimpleInfoDataContainerBase _0024ird()
 	{
 		return _0024mAb;
 	}
 
-	public IFaBaoDataContainerBase _0024eQd()
+	public ICharSimpleInfoDataContainerBase _0024Ird()
 	{
 		return _0024MAb;
 	}
 
-	public IYunShanDataContainerBase _0024EQd()
+	public IComposeDataContainerBase _0024jrd()
 	{
 		return _0024nAb;
 	}
 
-	public IBackFlowDataContainerBase _0024fQd()
+	public ISurveyDataContainerBase _0024Jrd()
 	{
 		return _0024NAb;
 	}
 
-	public IProgressRewardDataContainerBase _0024FQd()
+	public ICampsiteDataContainerBase _0024krd()
 	{
 		return _0024oAb;
 	}
 
-	public ICustomizedCharacterDataContainerBase _0024gQd()
+	public IDanmakuDataContainerBase _0024Krd()
 	{
 		return _0024OAb;
 	}
 
-	public ISelfBuildSectDataContainerBase _0024GQd()
+	public IGuildDataContainerBase _0024lrd()
 	{
 		return _0024pAb;
 	}
 
-	public IPreviewLevelDataContainerBase _0024hQd()
+	public ICommentDataContainerBase _0024Lrd()
 	{
 		return _0024PAb;
 	}
 
-	public ISouShenDataContainerBase _0024HQd()
+	public IMountainDataContainerBase _0024mrd()
 	{
 		return _0024qAb;
 	}
 
-	public IAppointDataContainerBase _0024iQd()
+	public ICliqueManualDataContainerBase _0024Mrd()
 	{
 		return _0024QAb;
 	}
 
-	public IXiyouDataContainerBase _0024IQd()
+	public IShrineDataContainerBase _0024nrd()
 	{
 		return _0024rAb;
 	}
 
-	public IEquipSeparatorDataContainerBase _0024jQd()
+	public IHalloweenDataContainerBase _0024Nrd()
 	{
 		return _0024RAb;
 	}
 
-	public IStarShiftDataContainerBase _0024JQd()
+	public IOperationalActivityDataContainerBase _0024ord()
 	{
 		return _0024sAb;
 	}
 
-	public IRiftReviewDataContainerBase _0024kQd()
+	public IShareBookDataContainerBase _0024Ord()
 	{
 		return _0024SAb;
 	}
 
-	public IJiuruCompanionDataContainerBase _0024KQd()
+	public IRankingListDataContainerBase _0024prd()
 	{
 		return _0024tAb;
 	}
 
-	public IULRBoxDataContainerBase _0024lQd()
+	public IResourceDataContainerBase _0024Prd()
 	{
 		return _0024TAb;
 	}
 
-	public IFaBaoChallengeDataContainerBase _0024LQd()
+	public IGiftStoreDataContainerBase _0024qrd()
 	{
 		return _0024uAb;
 	}
 
-	public IEightDiagramDataContainerBase _0024mQd()
+	public IRechargeStoreDataContainerBase _0024Qrd()
 	{
 		return _0024UAb;
 	}
 
-	public IAbyssReappearDataContainerBase _0024MQd()
+	public IUnrealSeaDataContainerBase _0024rrd()
 	{
 		return _0024vAb;
 	}
 
-	public ICloudGalleryDataContainerBase _0024nQd()
+	public ITeamDataContainerBase _0024Rrd()
 	{
 		return _0024VAb;
 	}
 
-	public IFengShenDataContainerBase _0024NQd()
+	public IMotseTheoryDataContainerBase _0024srd()
 	{
 		return _0024wAb;
 	}
 
-	public ICrosswordDataContainerBase _0024oQd()
+	public IExchangeStoreDataContainerBase _0024Srd()
 	{
 		return _0024WAb;
 	}
 
-	public IHotSpringDataContainerBase _0024OQd()
+	public IChasmDataContainerBase _0024trd()
 	{
 		return _0024xAb;
 	}
 
-	public ISelectWishJewelryDataContainerBase _0024pQd()
+	public IOldRegionDataContainerBase _0024Trd()
 	{
 		return _0024XAb;
 	}
 
-	public IGDTribulationDataContainerBase _0024PQd()
+	public IBuddhaDataContainerBase _0024urd()
 	{
 		return _0024yAb;
 	}
 
-	public IRelicBattleDataContainerBase _0024qQd()
+	public ISoulPlanDataContainerBase _0024Urd()
 	{
 		return _0024YAb;
 	}
 
-	public ICTriditionalStyleDataContainerBase _0024QQd()
+	public IActivityCampDataContainerBase _0024vrd()
 	{
 		return _0024zAb;
 	}
 
-	public IBotGameDataContainerBase _0024rQd()
+	public IShilipoGameDataContainerBase _0024Vrd()
 	{
 		return _0024ZAb;
 	}
 
-	public IVoteDataContainerBase _0024RQd()
+	public IBossChallengeDataContainerBase _0024wrd()
 	{
 		return _0024abb;
 	}
 
-	public IJiuRuProDataContainerBase _0024sQd()
+	public IBattlePassDataContainerBase _0024Wrd()
 	{
 		return _0024Abb;
 	}
 
-	public ICelebrityStoryDataContainerBase _0024SQd()
+	public IDiceDataContainerBase _0024xrd()
 	{
 		return _0024bbb;
 	}
 
-	public IStorySummaryDataContainerBase _0024tQd()
+	public IClimbTowerDataContainerBase _0024Xrd()
 	{
 		return _0024Bbb;
 	}
 
-	public IOldWorldClassicDataContainerBase _0024TQd()
+	public IJiuruTowerDataContainerBase _0024yrd()
 	{
 		return _0024cbb;
 	}
 
-	public IRedPointDataContainerBase _0024uQd()
+	public IFundDataContainerBase _0024Yrd()
 	{
 		return _0024Cbb;
 	}
 
-	public ISimulationGameDataContainerBase _0024UQd()
+	public IGuildBattleDataContainerBase _0024zrd()
 	{
 		return _0024dbb;
 	}
 
-	public IWuDaoCupDataContainerBase _0024vQd()
+	public IHomeDataContainerBase _0024Zrd()
 	{
 		return _0024Dbb;
 	}
 
-	public ISixXuanXuDataContainerBase _0024VQd()
+	public IBaoQingTianDataContainerBase _0024aRd()
 	{
 		return _0024ebb;
 	}
 
-	public ITaiWuXiShuaiDataContainerBase _0024wQd()
+	public IBossChallengeExDataContainerBase _0024ARd()
 	{
 		return _0024Ebb;
 	}
 
-	public void _0024HRb(IChasmDataContainerBase _1)
+	public ICliqueChallengeDataContainerBase _0024bRd()
 	{
-		_0024Zab = _1;
+		return _0024fbb;
 	}
 
-	public void _0024iRb(IPlayerBasicInfoDataContainerBase _1)
+	public IAbysslChallengeDataContainerBase _0024BRd()
 	{
-		_0024dab = _1;
+		return _0024Fbb;
 	}
 
-	public void _0024IRb(IWorldMapDataContainerBase _1)
+	public ISwordCompetitionDataContainerBase _0024cRd()
 	{
-		_0024Dab = _1;
+		return _0024gbb;
 	}
 
-	public void _0024jRb(ICharacterDataContainerBase _1)
+	public IRaffleDataContainerBase _0024CRd()
 	{
-		_0024eab = _1;
+		return _0024Gbb;
 	}
 
-	public void _0024JRb(IBagDataContainerBase _1)
+	public IJewelryPlanDataContainerBase _0024dRd()
 	{
-		_0024Eab = _1;
+		return _0024hbb;
 	}
 
-	public void _0024kRb(IRiftDataContainerBase _1)
+	public ITianDiZhanJiDataContainerBase _0024DRd()
 	{
-		_0024fab = _1;
+		return _0024Hbb;
 	}
 
-	public void _0024KRb(IBattleDataContainerBase _1)
+	public ITianDiJourneyDataContainerBase _0024eRd()
 	{
-		_0024Fab = _1;
+		return _0024ibb;
 	}
 
-	public void _0024lRb(ISelectCardDataContainerBase _1)
+	public ITearlessGateDataContainerBase _0024ERd()
 	{
-		_0024gab = _1;
+		return _0024Ibb;
 	}
 
-	public void _0024LRb(IMailDataContainerBase _1)
+	public IDunHuangMuralDataContainerBase _0024fRd()
 	{
-		_0024Gab = _1;
+		return _0024jbb;
 	}
 
-	public void _0024mRb(IChatDataContainerBase _1)
+	public IFishDataContainerBase _0024FRd()
 	{
-		_0024hab = _1;
+		return _0024Jbb;
 	}
 
-	public void _0024MRb(IFriendDataContainerBase _1)
+	public IFaBaoDataContainerBase _0024gRd()
 	{
-		_0024Hab = _1;
+		return _0024kbb;
 	}
 
-	public void _0024nRb(IDelegateMissionDataContainerBase _1)
+	public IYunShanDataContainerBase _0024GRd()
 	{
-		_0024iab = _1;
+		return _0024Kbb;
 	}
 
-	public void _0024NRb(IPrestigeDataContainerBase _1)
+	public IBackFlowDataContainerBase _0024hRd()
 	{
-		_0024Iab = _1;
+		return _0024lbb;
 	}
 
-	public void _0024oRb(IEveryDaySignDataContainerBase _1)
+	public IProgressRewardDataContainerBase _0024HRd()
 	{
-		_0024jab = _1;
+		return _0024Lbb;
 	}
 
-	public void _0024ORb(IArenaDataContainerBase _1)
+	public ICustomizedCharacterDataContainerBase _0024iRd()
 	{
-		_0024Jab = _1;
+		return _0024mbb;
 	}
 
-	public void _0024pRb(IPeakArenaDataContainerBase _1)
+	public ISelfBuildSectDataContainerBase _0024IRd()
 	{
-		_0024kab = _1;
+		return _0024Mbb;
 	}
 
-	public void _0024PRb(IPushDataContainerBase _1)
+	public IPreviewLevelDataContainerBase _0024jRd()
 	{
-		_0024Kab = _1;
+		return _0024nbb;
 	}
 
-	public void _0024qRb(IMissionDataContainerBase _1)
+	public ISouShenDataContainerBase _0024JRd()
 	{
-		_0024lab = _1;
+		return _0024Nbb;
 	}
 
-	public void _0024QRb(IDataStatisticsDataContainerBase _1)
+	public IAppointDataContainerBase _0024kRd()
 	{
-		_0024Lab = _1;
+		return _0024obb;
 	}
 
-	public void _0024rRb(IFixedStoresDataContainerBase _1)
+	public IXiyouDataContainerBase _0024KRd()
 	{
-		_0024mab = _1;
+		return _0024Obb;
 	}
 
-	public void _0024RRb(IRandomStoresDataContainerBase _1)
+	public IEquipSeparatorDataContainerBase _0024lRd()
 	{
-		_0024Mab = _1;
+		return _0024pbb;
 	}
 
-	public void _0024sRb(ISecretsDailyCopyDataContainerBase _1)
+	public IStarShiftDataContainerBase _0024LRd()
 	{
-		_0024nab = _1;
+		return _0024Pbb;
 	}
 
-	public void _0024SRb(ISummaryDataContainerBase _1)
+	public IRiftReviewDataContainerBase _0024mRd()
 	{
-		_0024Nab = _1;
+		return _0024qbb;
 	}
 
-	public void _0024tRb(IBusinessCardDataContainerBase _1)
+	public IJiuruCompanionDataContainerBase _0024MRd()
 	{
-		_0024oab = _1;
+		return _0024Qbb;
 	}
 
-	public void _0024TRb(IUserSimpleInfoDataContainerBase _1)
+	public IULRBoxDataContainerBase _0024nRd()
 	{
-		_0024Oab = _1;
+		return _0024rbb;
 	}
 
-	public void _0024uRb(ICharSimpleInfoDataContainerBase _1)
+	public IFaBaoChallengeDataContainerBase _0024NRd()
 	{
-		_0024pab = _1;
+		return _0024Rbb;
 	}
 
-	public void _0024URb(IComposeDataContainerBase _1)
+	public IEightDiagramDataContainerBase _0024oRd()
 	{
-		_0024Pab = _1;
+		return _0024sbb;
 	}
 
-	public void _0024vRb(ISurveyDataContainerBase _1)
+	public IAbyssReappearDataContainerBase _0024ORd()
 	{
-		_0024qab = _1;
+		return _0024Sbb;
 	}
 
-	public void _0024VRb(ICampsiteDataContainerBase _1)
+	public ICloudGalleryDataContainerBase _0024pRd()
 	{
-		_0024Qab = _1;
+		return _0024tbb;
 	}
 
-	public void _0024wRb(IDanmakuDataContainerBase _1)
+	public IFengShenDataContainerBase _0024PRd()
 	{
-		_0024rab = _1;
+		return _0024Tbb;
 	}
 
-	public void _0024WRb(IGuildDataContainerBase _1)
+	public ICrosswordDataContainerBase _0024qRd()
 	{
-		_0024Rab = _1;
+		return _0024ubb;
 	}
 
-	public void _0024xRb(ICommentDataContainerBase _1)
+	public IHotSpringDataContainerBase _0024QRd()
 	{
-		_0024sab = _1;
+		return _0024Ubb;
 	}
 
-	public void _0024XRb(IMountainDataContainerBase _1)
+	public ISelectWishJewelryDataContainerBase _0024rRd()
 	{
-		_0024Sab = _1;
+		return _0024vbb;
 	}
 
-	public void _0024yRb(ICliqueManualDataContainerBase _1)
+	public IGDTribulationDataContainerBase _0024RRd()
 	{
-		_0024tab = _1;
+		return _0024Vbb;
 	}
 
-	public void _0024YRb(IShrineDataContainerBase _1)
+	public IRelicBattleDataContainerBase _0024sRd()
 	{
-		_0024Tab = _1;
+		return _0024wbb;
 	}
 
-	public void _0024zRb(IHalloweenDataContainerBase _1)
+	public ICTriditionalStyleDataContainerBase _0024SRd()
 	{
-		_0024uab = _1;
+		return _0024Wbb;
 	}
 
-	public void _0024ZRb(IOperationalActivityDataContainerBase _1)
+	public IBotGameDataContainerBase _0024tRd()
 	{
-		_0024Uab = _1;
+		return _0024xbb;
 	}
 
-	public void _0024asb(IShareBookDataContainerBase _1)
+	public IVoteDataContainerBase _0024TRd()
 	{
-		_0024vab = _1;
+		return _0024Xbb;
 	}
 
-	public void _0024Asb(IRankingListDataContainerBase _1)
+	public IJiuRuProDataContainerBase _0024uRd()
 	{
-		_0024Vab = _1;
+		return _0024ybb;
 	}
 
-	public void _0024bsb(IResourceDataContainerBase _1)
+	public ICelebrityStoryDataContainerBase _0024URd()
 	{
-		_0024wab = _1;
+		return _0024Ybb;
 	}
 
-	public void _0024Bsb(IGiftStoreDataContainerBase _1)
+	public IStorySummaryDataContainerBase _0024vRd()
 	{
-		_0024Wab = _1;
+		return _0024zbb;
 	}
 
-	public void _0024csb(IRechargeStoreDataContainerBase _1)
+	public IOldWorldClassicDataContainerBase _0024VRd()
 	{
-		_0024xab = _1;
+		return _0024Zbb;
 	}
 
-	public void _0024Csb(IUnrealSeaDataContainerBase _1)
+	public IRedPointDataContainerBase _0024wRd()
 	{
-		_0024Xab = _1;
+		return _0024aBb;
 	}
 
-	public void _0024dsb(ITeamDataContainerBase _1)
+	public ISimulationGameDataContainerBase _0024WRd()
 	{
-		_0024yab = _1;
+		return _0024ABb;
 	}
 
-	public void _0024Dsb(IMotseTheoryDataContainerBase _1)
+	public IWuDaoCupDataContainerBase _0024xRd()
 	{
-		_0024Yab = _1;
+		return _0024bBb;
 	}
 
-	public void _0024esb(IExchangeStoreDataContainerBase _1)
+	public ISixXuanXuDataContainerBase _0024XRd()
 	{
-		_0024zab = _1;
+		return _0024BBb;
 	}
 
-	public void _0024Esb(IOldRegionDataContainerBase _1)
+	public ITaiWuXiShuaiDataContainerBase _0024yRd()
 	{
-		_0024aAb = _1;
+		return _0024cBb;
 	}
 
-	public void _0024fsb(IBuddhaDataContainerBase _1)
+	public void _0024psb(IChasmDataContainerBase p1)
 	{
-		_0024AAb = _1;
+		_0024xAb = p1;
 	}
 
-	public void _0024Fsb(ISoulPlanDataContainerBase _1)
+	public void _0024Psb(IPlayerBasicInfoDataContainerBase p1)
 	{
-		_0024bAb = _1;
+		_0024AAb = p1;
 	}
 
-	public void _0024gsb(IActivityCampDataContainerBase _1)
+	public void _0024qsb(IWorldMapDataContainerBase p1)
 	{
-		_0024BAb = _1;
+		_0024bAb = p1;
 	}
 
-	public void _0024Gsb(IShilipoGameDataContainerBase _1)
+	public void _0024Qsb(ICharacterDataContainerBase p1)
 	{
-		_0024cAb = _1;
+		_0024BAb = p1;
 	}
 
-	public void _0024hsb(IBossChallengeDataContainerBase _1)
+	public void _0024rsb(IBagDataContainerBase p1)
 	{
-		_0024CAb = _1;
+		_0024cAb = p1;
 	}
 
-	public void _0024Hsb(IBattlePassDataContainerBase _1)
+	public void _0024Rsb(IRiftDataContainerBase p1)
 	{
-		_0024dAb = _1;
+		_0024CAb = p1;
 	}
 
-	public void _0024isb(IDiceDataContainerBase _1)
+	public void _0024ssb(IBattleDataContainerBase p1)
 	{
-		_0024DAb = _1;
+		_0024dAb = p1;
 	}
 
-	public void _0024Isb(IClimbTowerDataContainerBase _1)
+	public void _0024Ssb(ISelectCardDataContainerBase p1)
 	{
-		_0024eAb = _1;
+		_0024DAb = p1;
 	}
 
-	public void _0024jsb(IJiuruTowerDataContainerBase _1)
+	public void _0024tsb(IMailDataContainerBase p1)
 	{
-		_0024EAb = _1;
+		_0024eAb = p1;
 	}
 
-	public void _0024Jsb(IFundDataContainerBase _1)
+	public void _0024Tsb(IChatDataContainerBase p1)
 	{
-		_0024fAb = _1;
+		_0024EAb = p1;
 	}
 
-	public void _0024ksb(IHomeDataContainerBase _1)
+	public void _0024usb(IFriendDataContainerBase p1)
 	{
-		_0024gAb = _1;
+		_0024fAb = p1;
 	}
 
-	public void _0024Ksb(IBaoQingTianDataContainerBase _1)
+	public void _0024Usb(IDelegateMissionDataContainerBase p1)
 	{
-		_0024GAb = _1;
+		_0024FAb = p1;
 	}
 
-	public void _0024lsb(IBossChallengeExDataContainerBase _1)
+	public void _0024vsb(IPrestigeDataContainerBase p1)
 	{
-		_0024hAb = _1;
+		_0024gAb = p1;
 	}
 
-	public void _0024Lsb(ICliqueChallengeDataContainerBase _1)
+	public void _0024Vsb(IEveryDaySignDataContainerBase p1)
 	{
-		_0024HAb = _1;
+		_0024GAb = p1;
 	}
 
-	public void _0024msb(IAbysslChallengeDataContainerBase _1)
+	public void _0024wsb(IArenaDataContainerBase p1)
 	{
-		_0024iAb = _1;
+		_0024hAb = p1;
 	}
 
-	public void _0024Msb(ISwordCompetitionDataContainerBase _1)
+	public void _0024Wsb(IPeakArenaDataContainerBase p1)
 	{
-		_0024IAb = _1;
+		_0024HAb = p1;
 	}
 
-	public void _0024nsb(IJewelryPlanDataContainerBase _1)
+	public void _0024xsb(IPushDataContainerBase p1)
 	{
-		_0024JAb = _1;
+		_0024iAb = p1;
 	}
 
-	public void _0024Nsb(ITianDiZhanJiDataContainerBase _1)
+	public void _0024Xsb(IMissionDataContainerBase p1)
 	{
-		_0024kAb = _1;
+		_0024IAb = p1;
 	}
 
-	public void _0024osb(ITianDiJourneyDataContainerBase _1)
+	public void _0024ysb(IDataStatisticsDataContainerBase p1)
 	{
-		_0024KAb = _1;
+		_0024jAb = p1;
 	}
 
-	public void _0024Osb(ITearlessGateDataContainerBase _1)
+	public void _0024Ysb(IFixedStoresDataContainerBase p1)
 	{
-		_0024lAb = _1;
+		_0024JAb = p1;
 	}
 
-	public void _0024psb(IDunHuangMuralDataContainerBase _1)
+	public void _0024zsb(IRandomStoresDataContainerBase p1)
 	{
-		_0024LAb = _1;
+		_0024kAb = p1;
 	}
 
-	public void _0024Psb(IFishDataContainerBase _1)
+	public void _0024Zsb(ISecretsDailyCopyDataContainerBase p1)
 	{
-		_0024mAb = _1;
+		_0024KAb = p1;
 	}
 
-	public void _0024qsb(IYunShanDataContainerBase _1)
+	public void _0024aSb(ISummaryDataContainerBase p1)
 	{
-		_0024nAb = _1;
+		_0024lAb = p1;
 	}
 
-	public void _0024Qsb(IBackFlowDataContainerBase _1)
+	public void _0024ASb(IBusinessCardDataContainerBase p1)
 	{
-		_0024NAb = _1;
+		_0024LAb = p1;
 	}
 
-	public void _0024rsb(IProgressRewardDataContainerBase _1)
+	public void _0024bSb(IUserSimpleInfoDataContainerBase p1)
 	{
-		_0024oAb = _1;
+		_0024mAb = p1;
 	}
 
-	public void _0024Rsb(ICustomizedCharacterDataContainerBase _1)
+	public void _0024BSb(ICharSimpleInfoDataContainerBase p1)
 	{
-		_0024OAb = _1;
+		_0024MAb = p1;
 	}
 
-	public void _0024ssb(ISelfBuildSectDataContainerBase _1)
+	public void _0024cSb(IComposeDataContainerBase p1)
 	{
-		_0024pAb = _1;
+		_0024nAb = p1;
 	}
 
-	public void _0024Ssb(IPreviewLevelDataContainerBase _1)
+	public void _0024CSb(ISurveyDataContainerBase p1)
 	{
-		_0024PAb = _1;
+		_0024NAb = p1;
 	}
 
-	public void _0024tsb(ISouShenDataContainerBase _1)
+	public void _0024dSb(ICampsiteDataContainerBase p1)
 	{
-		_0024qAb = _1;
+		_0024oAb = p1;
 	}
 
-	public void _0024Tsb(IAppointDataContainerBase _1)
+	public void _0024DSb(IDanmakuDataContainerBase p1)
 	{
-		_0024QAb = _1;
+		_0024OAb = p1;
 	}
 
-	public void _0024usb(IXiyouDataContainerBase _1)
+	public void _0024eSb(IGuildDataContainerBase p1)
 	{
-		_0024rAb = _1;
+		_0024pAb = p1;
 	}
 
-	public void _0024Usb(IEquipSeparatorDataContainerBase _1)
+	public void _0024ESb(ICommentDataContainerBase p1)
 	{
-		_0024RAb = _1;
+		_0024PAb = p1;
 	}
 
-	public void _0024vsb(IStarShiftDataContainerBase _1)
+	public void _0024fSb(IMountainDataContainerBase p1)
 	{
-		_0024sAb = _1;
+		_0024qAb = p1;
 	}
 
-	public void _0024Vsb(IRiftReviewDataContainerBase _1)
+	public void _0024FSb(ICliqueManualDataContainerBase p1)
 	{
-		_0024SAb = _1;
+		_0024QAb = p1;
 	}
 
-	public void _0024wsb(IJiuruCompanionDataContainerBase _1)
+	public void _0024gSb(IShrineDataContainerBase p1)
 	{
-		_0024tAb = _1;
+		_0024rAb = p1;
 	}
 
-	public void _0024Wsb(IULRBoxDataContainerBase _1)
+	public void _0024GSb(IHalloweenDataContainerBase p1)
 	{
-		_0024TAb = _1;
+		_0024RAb = p1;
 	}
 
-	public void _0024xsb(IFaBaoChallengeDataContainerBase _1)
+	public void _0024hSb(IOperationalActivityDataContainerBase p1)
 	{
-		_0024uAb = _1;
+		_0024sAb = p1;
 	}
 
-	public void _0024Xsb(IEightDiagramDataContainerBase _1)
+	public void _0024HSb(IShareBookDataContainerBase p1)
 	{
-		_0024UAb = _1;
+		_0024SAb = p1;
 	}
 
-	public void _0024ysb(IAbyssReappearDataContainerBase _1)
+	public void _0024iSb(IRankingListDataContainerBase p1)
 	{
-		_0024vAb = _1;
+		_0024tAb = p1;
 	}
 
-	public void _0024Ysb(ICloudGalleryDataContainerBase _1)
+	public void _0024ISb(IResourceDataContainerBase p1)
 	{
-		_0024VAb = _1;
+		_0024TAb = p1;
 	}
 
-	public void _0024zsb(IFengShenDataContainerBase _1)
+	public void _0024jSb(IGiftStoreDataContainerBase p1)
 	{
-		_0024wAb = _1;
+		_0024uAb = p1;
 	}
 
-	public void _0024Zsb(ICrosswordDataContainerBase _1)
+	public void _0024JSb(IRechargeStoreDataContainerBase p1)
 	{
-		_0024WAb = _1;
+		_0024UAb = p1;
 	}
 
-	public void _0024aSb(IHotSpringDataContainerBase _1)
+	public void _0024kSb(IUnrealSeaDataContainerBase p1)
 	{
-		_0024xAb = _1;
+		_0024vAb = p1;
 	}
 
-	public void _0024ASb(ISelectWishJewelryDataContainerBase _1)
+	public void _0024KSb(ITeamDataContainerBase p1)
 	{
-		_0024XAb = _1;
+		_0024VAb = p1;
 	}
 
-	public void _0024bSb(IGDTribulationDataContainerBase _1)
+	public void _0024lSb(IMotseTheoryDataContainerBase p1)
 	{
-		_0024yAb = _1;
+		_0024wAb = p1;
 	}
 
-	public void _0024BSb(IRelicBattleDataContainerBase _1)
+	public void _0024LSb(IExchangeStoreDataContainerBase p1)
 	{
-		_0024YAb = _1;
+		_0024WAb = p1;
 	}
 
-	public void _0024cSb(ICTriditionalStyleDataContainerBase _1)
+	public void _0024mSb(IOldRegionDataContainerBase p1)
 	{
-		_0024zAb = _1;
+		_0024XAb = p1;
 	}
 
-	public void _0024CSb(IBotGameDataContainerBase _1)
+	public void _0024MSb(IBuddhaDataContainerBase p1)
 	{
-		_0024ZAb = _1;
+		_0024yAb = p1;
 	}
 
-	public void _0024dSb(IVoteDataContainerBase _1)
+	public void _0024nSb(ISoulPlanDataContainerBase p1)
 	{
-		_0024abb = _1;
+		_0024YAb = p1;
 	}
 
-	public void _0024DSb(IJiuRuProDataContainerBase _1)
+	public void _0024NSb(IActivityCampDataContainerBase p1)
 	{
-		_0024Abb = _1;
+		_0024zAb = p1;
 	}
 
-	public void _0024eSb(ICelebrityStoryDataContainerBase _1)
+	public void _0024oSb(IShilipoGameDataContainerBase p1)
 	{
-		_0024bbb = _1;
+		_0024ZAb = p1;
 	}
 
-	public void _0024ESb(IStorySummaryDataContainerBase _1)
+	public void _0024OSb(IBossChallengeDataContainerBase p1)
 	{
-		_0024Bbb = _1;
+		_0024abb = p1;
 	}
 
-	public void _0024fSb(IOldWorldClassicDataContainerBase _1)
+	public void _0024pSb(IBattlePassDataContainerBase p1)
 	{
-		_0024cbb = _1;
+		_0024Abb = p1;
 	}
 
-	public void _0024FSb(IRedPointDataContainerBase _1)
+	public void _0024PSb(IDiceDataContainerBase p1)
 	{
-		_0024Cbb = _1;
+		_0024bbb = p1;
 	}
 
-	public void _0024gSb(ISimulationGameDataContainerBase _1)
+	public void _0024qSb(IClimbTowerDataContainerBase p1)
 	{
-		_0024dbb = _1;
+		_0024Bbb = p1;
 	}
 
-	public void _0024GSb(IWuDaoCupDataContainerBase _1)
+	public void _0024QSb(IJiuruTowerDataContainerBase p1)
 	{
-		_0024Dbb = _1;
+		_0024cbb = p1;
 	}
 
-	public void _0024hSb(ISixXuanXuDataContainerBase _1)
+	public void _0024rSb(IFundDataContainerBase p1)
 	{
-		_0024ebb = _1;
+		_0024Cbb = p1;
 	}
 
-	public void _0024HSb(ITaiWuXiShuaiDataContainerBase _1)
+	public void _0024RSb(IHomeDataContainerBase p1)
 	{
-		_0024Ebb = _1;
+		_0024Dbb = p1;
 	}
 
-	public void _0024ISb(IGuildBattleDataContainerBase _1)
+	public void _0024sSb(IBaoQingTianDataContainerBase p1)
 	{
-		_0024FAb = _1;
+		_0024ebb = p1;
 	}
 
-	public void _0024jSb(IRaffleDataContainerBase _1)
+	public void _0024SSb(IBossChallengeExDataContainerBase p1)
 	{
-		_0024jAb = _1;
+		_0024Ebb = p1;
 	}
 
-	public void _0024JSb(IFaBaoDataContainerBase _1)
+	public void _0024tSb(ICliqueChallengeDataContainerBase p1)
 	{
-		_0024MAb = _1;
+		_0024fbb = p1;
+	}
+
+	public void _0024TSb(IAbysslChallengeDataContainerBase p1)
+	{
+		_0024Fbb = p1;
+	}
+
+	public void _0024uSb(ISwordCompetitionDataContainerBase p1)
+	{
+		_0024gbb = p1;
+	}
+
+	public void _0024USb(IJewelryPlanDataContainerBase p1)
+	{
+		_0024hbb = p1;
+	}
+
+	public void _0024vSb(ITianDiZhanJiDataContainerBase p1)
+	{
+		_0024Hbb = p1;
+	}
+
+	public void _0024VSb(ITianDiJourneyDataContainerBase p1)
+	{
+		_0024ibb = p1;
+	}
+
+	public void _0024wSb(ITearlessGateDataContainerBase p1)
+	{
+		_0024Ibb = p1;
+	}
+
+	public void _0024WSb(IDunHuangMuralDataContainerBase p1)
+	{
+		_0024jbb = p1;
+	}
+
+	public void _0024xSb(IFishDataContainerBase p1)
+	{
+		_0024Jbb = p1;
+	}
+
+	public void _0024XSb(IYunShanDataContainerBase p1)
+	{
+		_0024Kbb = p1;
+	}
+
+	public void _0024ySb(IBackFlowDataContainerBase p1)
+	{
+		_0024lbb = p1;
+	}
+
+	public void _0024YSb(IProgressRewardDataContainerBase p1)
+	{
+		_0024Lbb = p1;
+	}
+
+	public void _0024zSb(ICustomizedCharacterDataContainerBase p1)
+	{
+		_0024mbb = p1;
+	}
+
+	public void _0024ZSb(ISelfBuildSectDataContainerBase p1)
+	{
+		_0024Mbb = p1;
+	}
+
+	public void _0024atb(IPreviewLevelDataContainerBase p1)
+	{
+		_0024nbb = p1;
+	}
+
+	public void _0024Atb(ISouShenDataContainerBase p1)
+	{
+		_0024Nbb = p1;
+	}
+
+	public void _0024btb(IAppointDataContainerBase p1)
+	{
+		_0024obb = p1;
+	}
+
+	public void _0024Btb(IXiyouDataContainerBase p1)
+	{
+		_0024Obb = p1;
+	}
+
+	public void _0024ctb(IEquipSeparatorDataContainerBase p1)
+	{
+		_0024pbb = p1;
+	}
+
+	public void _0024Ctb(IStarShiftDataContainerBase p1)
+	{
+		_0024Pbb = p1;
+	}
+
+	public void _0024dtb(IRiftReviewDataContainerBase p1)
+	{
+		_0024qbb = p1;
+	}
+
+	public void _0024Dtb(IJiuruCompanionDataContainerBase p1)
+	{
+		_0024Qbb = p1;
+	}
+
+	public void _0024etb(IULRBoxDataContainerBase p1)
+	{
+		_0024rbb = p1;
+	}
+
+	public void _0024Etb(IFaBaoChallengeDataContainerBase p1)
+	{
+		_0024Rbb = p1;
+	}
+
+	public void _0024ftb(IEightDiagramDataContainerBase p1)
+	{
+		_0024sbb = p1;
+	}
+
+	public void _0024Ftb(IAbyssReappearDataContainerBase p1)
+	{
+		_0024Sbb = p1;
+	}
+
+	public void _0024gtb(ICloudGalleryDataContainerBase p1)
+	{
+		_0024tbb = p1;
+	}
+
+	public void _0024Gtb(IFengShenDataContainerBase p1)
+	{
+		_0024Tbb = p1;
+	}
+
+	public void _0024htb(ICrosswordDataContainerBase p1)
+	{
+		_0024ubb = p1;
+	}
+
+	public void _0024Htb(IHotSpringDataContainerBase p1)
+	{
+		_0024Ubb = p1;
+	}
+
+	public void _0024itb(ISelectWishJewelryDataContainerBase p1)
+	{
+		_0024vbb = p1;
+	}
+
+	public void _0024Itb(IGDTribulationDataContainerBase p1)
+	{
+		_0024Vbb = p1;
+	}
+
+	public void _0024jtb(IRelicBattleDataContainerBase p1)
+	{
+		_0024wbb = p1;
+	}
+
+	public void _0024Jtb(ICTriditionalStyleDataContainerBase p1)
+	{
+		_0024Wbb = p1;
+	}
+
+	public void _0024ktb(IBotGameDataContainerBase p1)
+	{
+		_0024xbb = p1;
+	}
+
+	public void _0024Ktb(IVoteDataContainerBase p1)
+	{
+		_0024Xbb = p1;
+	}
+
+	public void _0024ltb(IJiuRuProDataContainerBase p1)
+	{
+		_0024ybb = p1;
+	}
+
+	public void _0024Ltb(ICelebrityStoryDataContainerBase p1)
+	{
+		_0024Ybb = p1;
+	}
+
+	public void _0024mtb(IStorySummaryDataContainerBase p1)
+	{
+		_0024zbb = p1;
+	}
+
+	public void _0024Mtb(IOldWorldClassicDataContainerBase p1)
+	{
+		_0024Zbb = p1;
+	}
+
+	public void _0024ntb(IRedPointDataContainerBase p1)
+	{
+		_0024aBb = p1;
+	}
+
+	public void _0024Ntb(ISimulationGameDataContainerBase p1)
+	{
+		_0024ABb = p1;
+	}
+
+	public void _0024otb(IWuDaoCupDataContainerBase p1)
+	{
+		_0024bBb = p1;
+	}
+
+	public void _0024Otb(ISixXuanXuDataContainerBase p1)
+	{
+		_0024BBb = p1;
+	}
+
+	public void _0024ptb(ITaiWuXiShuaiDataContainerBase p1)
+	{
+		_0024cBb = p1;
+	}
+
+	public void _0024qtb(IGuildBattleDataContainerBase p1)
+	{
+		_0024dbb = p1;
+	}
+
+	public void _0024Qtb(IRaffleDataContainerBase p1)
+	{
+		_0024Gbb = p1;
+	}
+
+	public void _0024rtb(IFaBaoDataContainerBase p1)
+	{
+		_0024kbb = p1;
+	}
+
+	public IMajorBattleFieldDataContainerBase _0024zRd()
+	{
+		return _0024dBb;
+	}
+
+	public void _0024Rtb(IMajorBattleFieldDataContainerBase p1)
+	{
+		_0024dBb = p1;
 	}
 }

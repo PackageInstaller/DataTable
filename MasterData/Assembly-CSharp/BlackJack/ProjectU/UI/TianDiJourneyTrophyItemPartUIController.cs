@@ -45,19 +45,19 @@ public class TianDiJourneyTrophyItemPartUIController : UIControllerBase
 		m_button.OnClick.AddListener(OnItemBtnClick);
 	}
 
-	public void UpdateView(BadgeType _1, int _1, Action<BadgeType, int, Vector3> _1)
+	public void UpdateView(BadgeType p1, int p2, Action<BadgeType, int, Vector3> p3)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		m_type = _1;
-		m_missionId = _1;
-		m_onItemBtnClick = _1;
-		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
+		m_type = p1;
+		m_missionId = p2;
+		m_onItemBtnClick = p3;
+		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p2);
 		if (null != m_nameTxt)
 		{
-			m_nameTxt.text = ((configDataMissionInfo != null) ? ConfigDataUtils._0024MGb(configDataMissionInfo.TitleStrKey) : string.Empty);
+			m_nameTxt.text = ((configDataMissionInfo != null) ? ConfigDataUtils._0024Shb(configDataMissionInfo.TitleStrKey) : string.Empty);
 		}
 		m_temBagItems.Clear();
 		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(configDataMissionInfo?.DropReward ?? 0, m_temBagItems);
@@ -75,7 +75,7 @@ public class TianDiJourneyTrophyItemPartUIController : UIControllerBase
 		}
 		if (null != m_stateCtrl)
 		{
-			m_stateCtrl.SetToUIStateExtra(projectUPlayerContext.GamePlayer._0024rxD(_1) ? "Got" : "Normal");
+			m_stateCtrl.SetToUIStateExtra(projectUPlayerContext.GamePlayer._0024tyD(p2) ? "Got" : "Normal");
 		}
 	}
 

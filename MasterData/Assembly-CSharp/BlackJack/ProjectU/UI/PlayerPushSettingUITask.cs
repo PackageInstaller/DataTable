@@ -8,7 +8,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class PlayerPushSettingUITask(string _1) : UITask(typeof(PlayerPushSettingUITask).Name)
+public class PlayerPushSettingUITask(string p1) : UITask(typeof(PlayerPushSettingUITask).Name)
 {
 	private PlayerPushSettingUIController m_mainCtrl;
 
@@ -52,8 +52,8 @@ public class PlayerPushSettingUITask(string _1) : UITask(typeof(PlayerPushSettin
 
 	public static PlayerPushSettingUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(PlayerPushSettingUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom) is PlayerPushSettingUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(PlayerPushSettingUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p) is PlayerPushSettingUITask result))
 		{
 			Debug.LogError("start PlayerPushSettingUITask error! ");
 			return null;
@@ -63,20 +63,20 @@ public class PlayerPushSettingUITask(string _1) : UITask(typeof(PlayerPushSettin
 
 	public static void StopUITask()
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(PlayerPushSettingUITask).Name, _1: false) is PlayerPushSettingUITask playerPushSettingUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(PlayerPushSettingUITask).Name, p2: false) is PlayerPushSettingUITask playerPushSettingUITask)
 		{
 			playerPushSettingUITask.Stop();
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -118,22 +118,22 @@ public class PlayerPushSettingUITask(string _1) : UITask(typeof(PlayerPushSettin
 		m_mainCtrl.UpdateView(PlayerPushSettingUIUtil.HaveOpenPushFlag(), PlayerPushSettingUIUtil.HaveGotReward());
 	}
 
-	private void CloseBtnCb(UIControllerBase _1)
+	private void CloseBtnCb(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			PlayerSettingUITask.StartTask(PlayerSettingUIController.SettingPanelType.Push);
 		});
 	}
 
-	private void PushBtnCb(UIControllerBase _1)
+	private void PushBtnCb(UIControllerBase p1)
 	{
 		Debug.Log("PlayerPushSettingUITask openAppSetting");
 		PDSDK.Instance.openAppSetting();
 	}
 
-	private void GetRewardBtnCb(UIControllerBase _1)
+	private void GetRewardBtnCb(UIControllerBase p1)
 	{
 		GetPushRewardNetWork getPushRewardNetWork = new GetPushRewardNetWork();
 		getPushRewardNetWork.EventOnStop += (Task task) =>

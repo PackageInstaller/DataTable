@@ -79,14 +79,14 @@ public class TianDiJourneyTrophyUIController : UIControllerBase
 		m_bigItemCtrl = GameObjectUtility.AddControllerToGameObject<TianDiJourneyTrophyBigItemUIController>(m_detailItem);
 		m_tipCtrl = GameObjectUtility.AddControllerToGameObject<TianDiJourneyTrophyItemPartTipUIController>(m_trophyTip.gameObject);
 		PointDescComponent pointDescComponent = m_trophyTip.gameObject.AddComponent<PointDescComponent>();
-		pointDescComponent.SetGameObject(m_trophyTip.gameObject, false);
+		pointDescComponent.SetGameObject(m_trophyTip.gameObject, p2: false);
 		pointDescComponent.EventOnClose += OnCloseTipBtnClick;
 		Transform child = m_wholeScroll.content.GetChild(0);
-		child.SetActiveSafely(_1: false);
+		child.SetActiveSafely(p2: false);
 		m_wholeItemPool = new GameObjectPool<TianDiJourneyTrophyBigItemUIController>();
 		m_wholeItemPool.Setup(child.gameObject, m_wholeScroll.content.gameObject);
 		Transform child2 = m_detailScroll.content.transform.GetChild(0);
-		child2.SetActiveSafely(_1: false);
+		child2.SetActiveSafely(p2: false);
 		m_detailItemPool = new GameObjectPool<TianDiJourneyTrophyItemUIController>();
 		m_detailItemPool.Setup(child2.gameObject, m_detailScroll.content.gameObject);
 		m_totalBtn.GetComponent<ButtonEx>().OnClick.AddListener(OnTotalBtnClick);
@@ -97,14 +97,14 @@ public class TianDiJourneyTrophyUIController : UIControllerBase
 		m_activityBtn.GetComponent<ButtonEx>().OnClick.AddListener(OnActivityBtnClick);
 	}
 
-	public UIProcess CreateEffect(string _1)
+	public UIProcess CreateEffect(string p1)
 	{
-		return new CommonUIStateEffectProcess(new UIPlayingEffectInfo(m_stateCtrl, _1), UIProcess.ProcessExecMode.Parallel);
+		return new CommonUIStateEffectProcess(new UIPlayingEffectInfo(m_stateCtrl, p1), UIProcess.ProcessExecMode.Parallel);
 	}
 
-	public void UpdateView(bool _1)
+	public void UpdateView(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			OnTotalBtnClick();
 		}
@@ -141,10 +141,10 @@ public class TianDiJourneyTrophyUIController : UIControllerBase
 		OnTypeBtnClick(BadgeType.BadgeType_Activity);
 	}
 
-	private void OnTypeBtnClick(BadgeType _1)
+	private void OnTypeBtnClick(BadgeType p1)
 	{
-		Debug.Log("TianDiJourneyTrophy ChangeType selectType=" + _1);
-		m_selectType = _1;
+		Debug.Log("TianDiJourneyTrophy ChangeType selectType=" + p1);
+		m_selectType = p1;
 		m_detailScroll.verticalNormalizedPosition = 1f;
 		UpdateViewImp();
 	}
@@ -169,8 +169,8 @@ public class TianDiJourneyTrophyUIController : UIControllerBase
 			m_wholeItemPool.Deactive();
 			for (int i = 0; i < trophyConfigInfo.MissionSets.Count; i++)
 			{
-				TianDiJourneyTrophyBigItemUIController component = m_wholeItemPool.Allocate(out var ).GetComponent<TianDiJourneyTrophyBigItemUIController>();
-				if ()
+				TianDiJourneyTrophyBigItemUIController component = m_wholeItemPool.Allocate(out var p).GetComponent<TianDiJourneyTrophyBigItemUIController>();
+				if (p)
 				{
 					component.SetButtonListener(OnTypeBtnClick);
 				}
@@ -191,12 +191,12 @@ public class TianDiJourneyTrophyUIController : UIControllerBase
 		}
 	}
 
-	private int GetTrophyTypeMissionSetId(BadgeType _1)
+	private int GetTrophyTypeMissionSetId(BadgeType p1)
 	{
 		ConfigDataBadgeTypeInfo trophyConfigInfo = TianDiJourneyTrophyUITask.GetTrophyConfigInfo();
 		for (int i = 0; i < trophyConfigInfo.SubTypes.Count; i++)
 		{
-			if (trophyConfigInfo.SubTypes.get_Item(i) == _1)
+			if (trophyConfigInfo.SubTypes.get_Item(i) == p1)
 			{
 				return trophyConfigInfo.MissionSets.get_Item(i);
 			}
@@ -204,10 +204,10 @@ public class TianDiJourneyTrophyUIController : UIControllerBase
 		return 0;
 	}
 
-	private List<int> GetTrophyTypeSubMissionSetIds(BadgeType _1)
+	private List<int> GetTrophyTypeSubMissionSetIds(BadgeType p1)
 	{
 		m_typeMissionSetIds.Clear();
-		switch (_1)
+		switch (p1)
 		{
 		case BadgeType.BadgeType_Activity:
 		{
@@ -243,10 +243,10 @@ public class TianDiJourneyTrophyUIController : UIControllerBase
 		return m_typeMissionSetIds;
 	}
 
-	private void OnItemPartBtnClick(BadgeType _1, int _1, Vector3 _1)
+	private void OnItemPartBtnClick(BadgeType p1, int p2, Vector3 p3)
 	{
 		RectTransform component = m_trophyTip.transform.parent.GetComponent<RectTransform>();
-		Vector3 vector = component.worldToLocalMatrix.MultiplyPoint3x4(_1);
+		Vector3 vector = component.worldToLocalMatrix.MultiplyPoint3x4(p3);
 		Vector2 anchoredPosition = new Vector2(vector.x, 0f);
 		if (vector.y > 50f)
 		{
@@ -268,6 +268,6 @@ public class TianDiJourneyTrophyUIController : UIControllerBase
 		}
 		m_trophyTip.anchoredPosition = anchoredPosition;
 		m_tipCtrl.m_stateCtrl.SetToUIStateExtra("Show");
-		m_tipCtrl.UpdateView(_1, _1);
+		m_tipCtrl.UpdateView(p1, p2);
 	}
 }

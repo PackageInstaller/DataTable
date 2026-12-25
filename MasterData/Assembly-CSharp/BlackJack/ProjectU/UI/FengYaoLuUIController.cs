@@ -21,9 +21,9 @@ public class FengYaoLuUIController : UIControllerBase
 	[AutoBind("./Detail/TextGroup/TextNum", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_capacityText;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
 	public void UpdatePanel()

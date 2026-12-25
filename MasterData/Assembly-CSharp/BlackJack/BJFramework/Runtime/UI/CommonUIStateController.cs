@@ -76,12 +76,12 @@ public class CommonUIStateController : MonoBehaviour
 
 	private void OnDisable()
 	{
-		StopStateChanging(true, false);
+		StopStateChanging(p1: true, p2: false);
 	}
 
 	private void OnDestroy()
 	{
-		StopStateChanging(true, false);
+		StopStateChanging(p1: true, p2: false);
 	}
 
 	private void Start()
@@ -154,40 +154,40 @@ public class CommonUIStateController : MonoBehaviour
 		}
 	}
 
-	public void GetLoopTime(out float _1, out float _1)
+	public void GetLoopTime(out float p1, out float p2)
 	{
-		_1 = m_scaledLoopTime;
-		_1 = m_unscaledLoopTime;
+		p1 = m_scaledLoopTime;
+		p2 = m_unscaledLoopTime;
 	}
 
-	public void SetLoopTime(float _1, float _1)
+	public void SetLoopTime(float p1, float p2)
 	{
-		m_scaledLoopTime = _1;
-		m_unscaledLoopTime = _1;
+		m_scaledLoopTime = p1;
+		m_unscaledLoopTime = p2;
 	}
 
-	public void SetToUIStateExtra(string _1, bool _1 = false, bool _1 = true, Action<bool> _1 = null)
+	public void SetToUIStateExtra(string p1, bool p2 = false, bool p3 = true, Action<bool> p4 = null)
 	{
 		if (m_isDuringState)
 		{
-			StopStateChanging(false, true);
+			StopStateChanging(p1: false);
 		}
-		UIStateDesc uIStateDescByName = GetUIStateDescByName(_1);
+		UIStateDesc uIStateDescByName = GetUIStateDescByName(p1);
 		if (uIStateDescByName == null)
 		{
-			Debug.LogError($"CommonUIStateController::SetToUIState UIState Find Fail:  GoName:{gameObject.name}  stateName:{_1}");
+			Debug.LogError($"CommonUIStateController::SetToUIState UIState Find Fail:  GoName:{gameObject.name}  stateName:{p1}");
 			return;
 		}
 		ReGatherAll();
-		m_actionOnFinished = _1;
-		if (uIStateDescByName == m_currUIState && !_1)
+		m_actionOnFinished = p4;
+		if (uIStateDescByName == m_currUIState && !p3)
 		{
 			OnAllUIStateFinished();
 			return;
 		}
 		if (!gameObject.activeSelf)
 		{
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 		}
 		if (transform.parent != null && transform.parent.gameObject.activeSelf && transform.parent.gameObject.activeInHierarchy && !gameObject.activeInHierarchy && gameObject.activeSelf)
 		{
@@ -196,10 +196,10 @@ public class CommonUIStateController : MonoBehaviour
 		m_currUIState = uIStateDescByName;
 		m_isDuringState = true;
 		m_isPaused = false;
-		PlayState(m_currUIState, _1);
+		PlayState(m_currUIState, p2);
 	}
 
-	private void PlayState(UIStateDesc _1, bool _1)
+	private void PlayState(UIStateDesc p1, bool p2)
 	{
 		m_scaledTime = 0f;
 		m_unscaledTime = 0f;
@@ -207,25 +207,25 @@ public class CommonUIStateController : MonoBehaviour
 		m_unscaledLoopTime = 0f;
 		m_waitTickStart = 2;
 		m_waitTickFinish = 1;
-		_1.TweenFinished = false;
-		_1.AnimationFinished = false;
+		p1.TweenFinished = false;
+		p1.AnimationFinished = false;
 		DisableAllTween();
-		if (!_1 && !string.IsNullOrEmpty(_1.m_enterStateSound))
+		if (!p2 && !string.IsNullOrEmpty(p1.m_enterStateSound))
 		{
-			PlayStateSound(_1.m_enterStateSound);
+			PlayStateSound(p1.m_enterStateSound);
 		}
 		foreach (GameObject showObj in m_showObjList)
 		{
-			bool flag = _1.SetToShowGameObjectList.Contains(showObj);
+			bool flag = p1.SetToShowGameObjectList.Contains(showObj);
 			if (showObj.activeSelf != flag)
 			{
 				showObj.SetActive(flag);
 			}
 		}
-		SetColorChanging(_1);
-		if (_1.StateColorSetIndex >= 0 && UIStateColorSetList.Count > 0 && _1.StateColorSetIndex < UIStateColorSetList.Count)
+		SetColorChanging(p1);
+		if (p1.StateColorSetIndex >= 0 && UIStateColorSetList.Count > 0 && p1.StateColorSetIndex < UIStateColorSetList.Count)
 		{
-			ColorSetDesc colorSetDesc = UIStateColorSetList.get_Item(_1.StateColorSetIndex);
+			ColorSetDesc colorSetDesc = UIStateColorSetList.get_Item(p1.StateColorSetIndex);
 			SetGraphicColor(colorSetDesc.UIStateColorDescList);
 			NotifyColorChanged(colorSetDesc.UIStateColorDescList);
 		}
@@ -234,19 +234,19 @@ public class CommonUIStateController : MonoBehaviour
 		{
 			OnStateExit(m_currUIState.StateName);
 		}
-		if (_1.TweenAnimationList.Count == 0)
+		if (p1.TweenAnimationList.Count == 0)
 		{
 			OnAllUIStateTweensFinished();
 		}
 		else
 		{
-			foreach (TweenMain tweenAnimation in _1.TweenAnimationList)
+			foreach (TweenMain tweenAnimation in p1.TweenAnimationList)
 			{
 				if (!(tweenAnimation == null))
 				{
 					if (!tweenAnimation.gameObject.activeSelf && tweenAnimation.activeOnPlay)
 					{
-						tweenAnimation.gameObject.SetActiveSafely(_1: true);
+						tweenAnimation.gameObject.SetActiveSafely(p2: true);
 					}
 					if (tweenAnimation.style == TweenMain.Style.Once)
 					{
@@ -258,7 +258,7 @@ public class CommonUIStateController : MonoBehaviour
 					}
 				}
 			}
-			if (_1)
+			if (p2)
 			{
 				foreach (TweenMain onceTween in m_onceTweenList)
 				{
@@ -293,11 +293,11 @@ public class CommonUIStateController : MonoBehaviour
 			{
 				AnimationController.ResetTrigger(m_animatorTriggerNameId);
 			}
-			bool flag2 = HasParameter(_1.StateName, AnimationController);
-			m_animatorTriggerNameId = (flag2 ? Animator.StringToHash(_1.StateName) : 0);
+			bool flag2 = HasParameter(p1.StateName, AnimationController);
+			m_animatorTriggerNameId = (flag2 ? Animator.StringToHash(p1.StateName) : 0);
 			if (flag2)
 			{
-				if (_1)
+				if (p2)
 				{
 					AnimationController.Play(m_animatorTriggerNameId, -1, 1f);
 				}
@@ -306,7 +306,7 @@ public class CommonUIStateController : MonoBehaviour
 					AnimationController.SetTrigger(m_animatorTriggerNameId);
 					AnimationController.Update(0f);
 				}
-				if (GetComponent<Animator>() == null || !HasEvent(_1.StateName, AnimationController))
+				if (GetComponent<Animator>() == null || !HasEvent(p1.StateName, AnimationController))
 				{
 					OnAnimationFinished();
 				}
@@ -322,16 +322,16 @@ public class CommonUIStateController : MonoBehaviour
 		}
 	}
 
-	public static bool HasParameter(string _1, Animator _1)
+	public static bool HasParameter(string p1, Animator p2)
 	{
-		if (_1 == null || !_1.gameObject.activeSelf || !_1.gameObject.activeInHierarchy || _1.parameters == null)
+		if (p2 == null || !p2.gameObject.activeSelf || !p2.gameObject.activeInHierarchy || p2.parameters == null)
 		{
 			return false;
 		}
-		AnimatorControllerParameter[] parameters = _1.parameters;
+		AnimatorControllerParameter[] parameters = p2.parameters;
 		for (int i = 0; i < parameters.Length; i++)
 		{
-			if (parameters[i].name == _1)
+			if (parameters[i].name == p1)
 			{
 				return true;
 			}
@@ -339,9 +339,9 @@ public class CommonUIStateController : MonoBehaviour
 		return false;
 	}
 
-	public static bool HasEvent(string _1, Animator _1)
+	public static bool HasEvent(string p1, Animator p2)
 	{
-		AnimatorClipInfo[] currentAnimatorClipInfo = _1.GetCurrentAnimatorClipInfo(0);
+		AnimatorClipInfo[] currentAnimatorClipInfo = p2.GetCurrentAnimatorClipInfo(0);
 		if (currentAnimatorClipInfo != null && currentAnimatorClipInfo.Length != 0)
 		{
 			AnimatorClipInfo[] array = currentAnimatorClipInfo;
@@ -350,7 +350,7 @@ public class CommonUIStateController : MonoBehaviour
 				AnimationEvent[] events = animatorClipInfo.clip.events;
 				foreach (AnimationEvent animationEvent in events)
 				{
-					if (_1 == animationEvent.stringParameter)
+					if (p1 == animationEvent.stringParameter)
 					{
 						return true;
 					}
@@ -360,16 +360,16 @@ public class CommonUIStateController : MonoBehaviour
 		return false;
 	}
 
-	public void StopStateChanging(bool _1, bool _1 = true)
+	public void StopStateChanging(bool p1, bool p2 = true)
 	{
 		if (!m_isDuringState)
 		{
 			return;
 		}
-		m_isStateCancel = _1;
+		m_isStateCancel = p1;
 		foreach (TweenMain onceTween in m_onceTweenList)
 		{
-			if ((!onceTween.gameObject.activeSelf && onceTween.activeOnPlay) & _1)
+			if ((!onceTween.gameObject.activeSelf && onceTween.activeOnPlay) & p2)
 			{
 				onceTween.gameObject.SetActive(value: true);
 			}
@@ -393,10 +393,10 @@ public class CommonUIStateController : MonoBehaviour
 		}
 	}
 
-	private void NotifyColorChanged(List<UIStateColorDesc> _1)
+	private void NotifyColorChanged(List<UIStateColorDesc> p1)
 	{
 		Dictionary<GameObject, Color> dictionary = new Dictionary<GameObject, Color>();
-		foreach (UIStateColorDesc item in _1)
+		foreach (UIStateColorDesc item in p1)
 		{
 			if (item != null && !(item.ChangeColorGo == null))
 			{
@@ -441,16 +441,16 @@ public class CommonUIStateController : MonoBehaviour
 		}
 	}
 
-	public void OnStateExit(string _1)
+	public void OnStateExit(string p1)
 	{
-		UIStateDesc uIStateDescByName = GetUIStateDescByName(_1);
+		UIStateDesc uIStateDescByName = GetUIStateDescByName(p1);
 		if (uIStateDescByName == null)
 		{
-			Debug.LogError($"OnStateExit() receive a unknown stateName: {_1}.");
+			Debug.LogError($"OnStateExit() receive a unknown stateName: {p1}.");
 		}
 		else if (m_currUIState != uIStateDescByName)
 		{
-			Debug.LogError($"Current state is not: {_1}.");
+			Debug.LogError($"Current state is not: {p1}.");
 		}
 		else
 		{
@@ -458,11 +458,11 @@ public class CommonUIStateController : MonoBehaviour
 		}
 	}
 
-	public UIStateDesc GetUIStateDescByName(string _1)
+	public UIStateDesc GetUIStateDescByName(string p1)
 	{
 		foreach (UIStateDesc uIStateDesc in UIStateDescList)
 		{
-			if (uIStateDesc.StateName == _1)
+			if (uIStateDesc.StateName == p1)
 			{
 				return uIStateDesc;
 			}
@@ -475,22 +475,22 @@ public class CommonUIStateController : MonoBehaviour
 		return m_currUIState;
 	}
 
-	public bool CheckCurrentUIStatePlaying(string _1 = null)
+	public bool CheckCurrentUIStatePlaying(string p1 = null)
 	{
-		if (string.IsNullOrEmpty(_1) || m_currUIState == null)
+		if (string.IsNullOrEmpty(p1) || m_currUIState == null)
 		{
 			return m_isDuringState;
 		}
-		if (m_currUIState.StateName == _1)
+		if (m_currUIState.StateName == p1)
 		{
 			return m_isDuringState;
 		}
 		return false;
 	}
 
-	public bool CheckCurrentUIState(string _1)
+	public bool CheckCurrentUIState(string p1)
 	{
-		UIStateDesc uIStateDescByName = GetUIStateDescByName(_1);
+		UIStateDesc uIStateDescByName = GetUIStateDescByName(p1);
 		if (uIStateDescByName == null)
 		{
 			return false;
@@ -498,12 +498,12 @@ public class CommonUIStateController : MonoBehaviour
 		return uIStateDescByName == m_currUIState;
 	}
 
-	public float GetMaxTweenDurationByUIState(string _1)
+	public float GetMaxTweenDurationByUIState(string p1)
 	{
 		float num = 0f;
 		foreach (UIStateDesc uIStateDesc in UIStateDescList)
 		{
-			if (uIStateDesc.StateName != _1)
+			if (uIStateDesc.StateName != p1)
 			{
 				continue;
 			}
@@ -518,13 +518,13 @@ public class CommonUIStateController : MonoBehaviour
 		return num;
 	}
 
-	public GameObject GetMaxTweenDurationObjByUIState(string _1)
+	public GameObject GetMaxTweenDurationObjByUIState(string p1)
 	{
 		float num = 0f;
 		GameObject result = null;
 		foreach (UIStateDesc uIStateDesc in UIStateDescList)
 		{
-			if (uIStateDesc.StateName != _1)
+			if (uIStateDesc.StateName != p1)
 			{
 				continue;
 			}
@@ -684,22 +684,22 @@ public class CommonUIStateController : MonoBehaviour
 		}
 	}
 
-	private void CollectTweenAlpha(TweenMain _1, UIStateDesc _1)
+	private void CollectTweenAlpha(TweenMain p1, UIStateDesc p2)
 	{
-		if (!m_disableGoListByTweenAlpha.TryGetValue(_1, out var value))
+		if (!m_disableGoListByTweenAlpha.TryGetValue(p2, out var value))
 		{
 			value = new List<GameObject>();
-			m_disableGoListByTweenAlpha.Add(_1, value);
+			m_disableGoListByTweenAlpha.Add(p2, value);
 		}
-		if (!value.Contains(_1.gameObject))
+		if (!value.Contains(p1.gameObject))
 		{
-			value.Add(_1.gameObject);
+			value.Add(p1.gameObject);
 		}
 	}
 
-	private void DisableGoListByTweenAlpha(UIStateDesc _1)
+	private void DisableGoListByTweenAlpha(UIStateDesc p1)
 	{
-		if (!m_disableGoListByTweenAlpha.TryGetValue(_1, out var value))
+		if (!m_disableGoListByTweenAlpha.TryGetValue(p1, out var value))
 		{
 			return;
 		}
@@ -712,9 +712,9 @@ public class CommonUIStateController : MonoBehaviour
 		}
 	}
 
-	private void SetGraphicColor(List<UIStateColorDesc> _1)
+	private void SetGraphicColor(List<UIStateColorDesc> p1)
 	{
-		foreach (UIStateColorDesc item in _1)
+		foreach (UIStateColorDesc item in p1)
 		{
 			foreach (Image changeColorImage in item.ChangeColorImageList)
 			{
@@ -727,13 +727,13 @@ public class CommonUIStateController : MonoBehaviour
 		}
 	}
 
-	private void SetColorChanging(UIStateDesc _1)
+	private void SetColorChanging(UIStateDesc p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (UIStateGradientColorDesc gradientDesc in _1.GradientDescList)
+		foreach (UIStateGradientColorDesc gradientDesc in p1.GradientDescList)
 		{
 			if (gradientDesc.GradientComptent != null)
 			{
@@ -743,7 +743,7 @@ public class CommonUIStateController : MonoBehaviour
 				gradientDesc.GradientComptent.enabled = true;
 			}
 		}
-		foreach (UIStateShadowColorDesc shadowColorDesc in _1.ShadowColorDescList)
+		foreach (UIStateShadowColorDesc shadowColorDesc in p1.ShadowColorDescList)
 		{
 			if (shadowColorDesc.ShadowComptent != null && shadowColorDesc.ShadowComptent.enabled)
 			{
@@ -754,19 +754,19 @@ public class CommonUIStateController : MonoBehaviour
 		}
 	}
 
-	private void PlayStateSound(string _1)
+	private void PlayStateSound(string p1)
 	{
 		if (WwiseAudioManager != null)
 		{
-			WwiseAudioManager.PlayUISound(_1, gameObject);
+			WwiseAudioManager.PlayUISound(p1, gameObject);
 		}
 	}
 
-	private void StopStateSound(string _1)
+	private void StopStateSound(string p1)
 	{
 		if (WwiseAudioManager != null)
 		{
-			WwiseAudioManager.StopSound(_1, gameObject);
+			WwiseAudioManager.StopSound(p1, gameObject);
 		}
 	}
 }

@@ -171,7 +171,7 @@ public sealed class ConfigDataFestiveValueInfo : IMessage<ConfigDataFestiveValue
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TitletrKey
@@ -186,77 +186,77 @@ public sealed class ConfigDataFestiveValueInfo : IMessage<ConfigDataFestiveValue
 		}
 	}
 
-	public string PageTitle => ConfigDataUtils._0024MGb(TitletrKey);
+	public string PageTitle => ConfigDataUtils._0024Shb(TitletrKey);
 
-	public static void Init(ConfigDataFestiveValueInfo _1)
+	public static void Init(ConfigDataFestiveValueInfo p1)
 	{
-		InitFestiveId2Infos(_1);
-		InitMaxLevel(_1);
+		InitFestiveId2Infos(p1);
+		InitMaxLevel(p1);
 	}
 
-	private static void InitFestiveId2Infos(ConfigDataFestiveValueInfo _1)
+	private static void InitFestiveId2Infos(ConfigDataFestiveValueInfo p1)
 	{
 		if (m_festiveId2Infos == null)
 		{
 			m_festiveId2Infos = new Dictionary<int, Dictionary<int, ConfigDataFestiveValueInfo>>();
 		}
-		if (!m_festiveId2Infos.TryGetValue(_1.SpringFestivalId, out var value))
+		if (!m_festiveId2Infos.TryGetValue(p1.SpringFestivalId, out var value))
 		{
 			value = new Dictionary<int, ConfigDataFestiveValueInfo>();
-			m_festiveId2Infos.Add(_1.SpringFestivalId, value);
+			m_festiveId2Infos.Add(p1.SpringFestivalId, value);
 		}
-		if (!value.ContainsKey(_1.Level))
+		if (!value.ContainsKey(p1.Level))
 		{
-			value.Add(_1.Level, _1);
+			value.Add(p1.Level, p1);
 		}
 	}
 
-	private static void InitMaxLevel(ConfigDataFestiveValueInfo _1)
+	private static void InitMaxLevel(ConfigDataFestiveValueInfo p1)
 	{
 		if (m_maxLevel == null)
 		{
 			m_maxLevel = new Dictionary<int, int>();
 		}
-		if (!m_maxLevel.TryGetValue(_1.SpringFestivalId, out var value) || value < _1.Level)
+		if (!m_maxLevel.TryGetValue(p1.SpringFestivalId, out var value) || value < p1.Level)
 		{
-			m_maxLevel.set_Item(_1.SpringFestivalId, _1.Level);
+			m_maxLevel.set_Item(p1.SpringFestivalId, p1.Level);
 		}
 	}
 
-	public static Dictionary<int, ConfigDataFestiveValueInfo> GetAllConfig(int _1)
+	public static Dictionary<int, ConfigDataFestiveValueInfo> GetAllConfig(int p1)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataFestiveValueInfo();
 		if (m_festiveId2Infos == null)
 		{
 			return null;
 		}
-		m_festiveId2Infos.TryGetValue(_1, out var value);
+		m_festiveId2Infos.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public static ConfigDataFestiveValueInfo GetConfig(int _1, int _1)
+	public static ConfigDataFestiveValueInfo GetConfig(int p1, int p2)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataFestiveValueInfo();
 		if (m_festiveId2Infos == null)
 		{
 			return null;
 		}
-		if (!m_festiveId2Infos.TryGetValue(_1, out var value))
+		if (!m_festiveId2Infos.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
-		value.TryGetValue(_1, out var value2);
+		value.TryGetValue(p2, out var value2);
 		return value2;
 	}
 
-	public static int GetMaxLevel(int _1)
+	public static int GetMaxLevel(int p1)
 	{
 		ConfigDataLoader.Instance.GetAllConfigDataFestiveValueInfo();
 		if (m_maxLevel == null)
 		{
 			return 0;
 		}
-		m_maxLevel.TryGetValue(_1, out var value);
+		m_maxLevel.TryGetValue(p1, out var value);
 		return value;
 	}
 
@@ -273,19 +273,19 @@ public sealed class ConfigDataFestiveValueInfo : IMessage<ConfigDataFestiveValue
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFestiveValueInfo(ConfigDataFestiveValueInfo _1)
+	public ConfigDataFestiveValueInfo(ConfigDataFestiveValueInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Level_ = _1.Level_;
-		NeedFestiveValue_ = _1.NeedFestiveValue_;
-		FestiveValueRewards_ = _1.FestiveValueRewards_;
-		SpringFestivalId_ = _1.SpringFestivalId_;
-		ScenePath_ = _1.ScenePath_;
-		StartTimeline_ = _1.StartTimeline_;
-		NameStrKey_ = _1.NameStrKey_;
-		TitletrKey_ = _1.TitletrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Level_ = p1.Level_;
+		NeedFestiveValue_ = p1.NeedFestiveValue_;
+		FestiveValueRewards_ = p1.FestiveValueRewards_;
+		SpringFestivalId_ = p1.SpringFestivalId_;
+		ScenePath_ = p1.ScenePath_;
+		StartTimeline_ = p1.StartTimeline_;
+		NameStrKey_ = p1.NameStrKey_;
+		TitletrKey_ = p1.TitletrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -295,59 +295,59 @@ public sealed class ConfigDataFestiveValueInfo : IMessage<ConfigDataFestiveValue
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFestiveValueInfo);
+		return Equals(p1 as ConfigDataFestiveValueInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFestiveValueInfo _1)
+	public bool Equals(ConfigDataFestiveValueInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (NeedFestiveValue != _1.NeedFestiveValue)
+		if (NeedFestiveValue != p1.NeedFestiveValue)
 		{
 			return false;
 		}
-		if (FestiveValueRewards != _1.FestiveValueRewards)
+		if (FestiveValueRewards != p1.FestiveValueRewards)
 		{
 			return false;
 		}
-		if (SpringFestivalId != _1.SpringFestivalId)
+		if (SpringFestivalId != p1.SpringFestivalId)
 		{
 			return false;
 		}
-		if (ScenePath != _1.ScenePath)
+		if (ScenePath != p1.ScenePath)
 		{
 			return false;
 		}
-		if (StartTimeline != _1.StartTimeline)
+		if (StartTimeline != p1.StartTimeline)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (TitletrKey != _1.TitletrKey)
+		if (TitletrKey != p1.TitletrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -404,56 +404,56 @@ public sealed class ConfigDataFestiveValueInfo : IMessage<ConfigDataFestiveValue
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Level);
 		}
 		if (NeedFestiveValue != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(NeedFestiveValue);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(NeedFestiveValue);
 		}
 		if (FestiveValueRewards != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(FestiveValueRewards);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(FestiveValueRewards);
 		}
 		if (SpringFestivalId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SpringFestivalId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SpringFestivalId);
 		}
 		if (ScenePath.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(ScenePath);
+			p1.WriteRawTag(58);
+			p1.WriteString(ScenePath);
 		}
 		if (StartTimeline.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(StartTimeline);
+			p1.WriteRawTag(66);
+			p1.WriteString(StartTimeline);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (TitletrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(TitletrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(TitletrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -505,87 +505,87 @@ public sealed class ConfigDataFestiveValueInfo : IMessage<ConfigDataFestiveValue
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFestiveValueInfo _1)
+	public void MergeFrom(ConfigDataFestiveValueInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.NeedFestiveValue != 0)
+			if (p1.NeedFestiveValue != 0)
 			{
-				NeedFestiveValue = _1.NeedFestiveValue;
+				NeedFestiveValue = p1.NeedFestiveValue;
 			}
-			if (_1.FestiveValueRewards != 0)
+			if (p1.FestiveValueRewards != 0)
 			{
-				FestiveValueRewards = _1.FestiveValueRewards;
+				FestiveValueRewards = p1.FestiveValueRewards;
 			}
-			if (_1.SpringFestivalId != 0)
+			if (p1.SpringFestivalId != 0)
 			{
-				SpringFestivalId = _1.SpringFestivalId;
+				SpringFestivalId = p1.SpringFestivalId;
 			}
-			if (_1.ScenePath.Length != 0)
+			if (p1.ScenePath.Length != 0)
 			{
-				ScenePath = _1.ScenePath;
+				ScenePath = p1.ScenePath;
 			}
-			if (_1.StartTimeline.Length != 0)
+			if (p1.StartTimeline.Length != 0)
 			{
-				StartTimeline = _1.StartTimeline;
+				StartTimeline = p1.StartTimeline;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.TitletrKey.Length != 0)
+			if (p1.TitletrKey.Length != 0)
 			{
-				TitletrKey = _1.TitletrKey;
+				TitletrKey = p1.TitletrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 32u:
-				NeedFestiveValue = _1.ReadInt32();
+				NeedFestiveValue = p1.ReadInt32();
 				break;
 			case 40u:
-				FestiveValueRewards = _1.ReadInt32();
+				FestiveValueRewards = p1.ReadInt32();
 				break;
 			case 48u:
-				SpringFestivalId = _1.ReadInt32();
+				SpringFestivalId = p1.ReadInt32();
 				break;
 			case 58u:
-				ScenePath = string.Intern(_1.ReadString());
+				ScenePath = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				StartTimeline = string.Intern(_1.ReadString());
+				StartTimeline = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				TitletrKey = string.Intern(_1.ReadString());
+				TitletrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

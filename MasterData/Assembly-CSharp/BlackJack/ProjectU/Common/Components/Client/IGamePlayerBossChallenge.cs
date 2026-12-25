@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerBossChallenge : IGamePlayerBossChallengeBase
 {
-	BossChallengeEntryInfo _0024UTd(int _1);
+	BossChallengeEntryInfo _0024WUd(int p1);
 
-	int _0024vTd();
+	int _0024xUd();
 }

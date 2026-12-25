@@ -78,13 +78,13 @@ public sealed class ProFaBaoLinbaoHandbookInfo : IMessage<ProFaBaoLinbaoHandbook
 	}
 
 	[DebuggerNonUserCode]
-	public ProFaBaoLinbaoHandbookInfo(ProFaBaoLinbaoHandbookInfo _1)
+	public ProFaBaoLinbaoHandbookInfo(ProFaBaoLinbaoHandbookInfo p1)
 		: this()
 	{
-		LinbaoHandBookId_ = _1.LinbaoHandBookId_;
-		LinbaoId_ = _1.LinbaoId_;
-		FaBaoId_ = _1.FaBaoId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LinbaoHandBookId_ = p1.LinbaoHandBookId_;
+		LinbaoId_ = p1.LinbaoId_;
+		FaBaoId_ = p1.FaBaoId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProFaBaoLinbaoHandbookInfo : IMessage<ProFaBaoLinbaoHandbook
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProFaBaoLinbaoHandbookInfo);
+		return Equals(p1 as ProFaBaoLinbaoHandbookInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProFaBaoLinbaoHandbookInfo _1)
+	public bool Equals(ProFaBaoLinbaoHandbookInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LinbaoHandBookId != _1.LinbaoHandBookId)
+		if (LinbaoHandBookId != p1.LinbaoHandBookId)
 		{
 			return false;
 		}
-		if (LinbaoId != _1.LinbaoId)
+		if (LinbaoId != p1.LinbaoId)
 		{
 			return false;
 		}
-		if (FaBaoId != _1.FaBaoId)
+		if (FaBaoId != p1.FaBaoId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProFaBaoLinbaoHandbookInfo : IMessage<ProFaBaoLinbaoHandbook
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LinbaoHandBookId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(LinbaoHandBookId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(LinbaoHandBookId);
 		}
 		if (LinbaoId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LinbaoId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LinbaoId);
 		}
 		if (FaBaoId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FaBaoId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FaBaoId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProFaBaoLinbaoHandbookInfo : IMessage<ProFaBaoLinbaoHandbook
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProFaBaoLinbaoHandbookInfo _1)
+	public void MergeFrom(ProFaBaoLinbaoHandbookInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.LinbaoHandBookId != 0)
+			if (p1.LinbaoHandBookId != 0)
 			{
-				LinbaoHandBookId = _1.LinbaoHandBookId;
+				LinbaoHandBookId = p1.LinbaoHandBookId;
 			}
-			if (_1.LinbaoId != 0)
+			if (p1.LinbaoId != 0)
 			{
-				LinbaoId = _1.LinbaoId;
+				LinbaoId = p1.LinbaoId;
 			}
-			if (_1.FaBaoId != 0)
+			if (p1.FaBaoId != 0)
 			{
-				FaBaoId = _1.FaBaoId;
+				FaBaoId = p1.FaBaoId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LinbaoHandBookId = _1.ReadInt32();
+				LinbaoHandBookId = p1.ReadInt32();
 				break;
 			case 16u:
-				LinbaoId = _1.ReadInt32();
+				LinbaoId = p1.ReadInt32();
 				break;
 			case 24u:
-				FaBaoId = _1.ReadInt32();
+				FaBaoId = p1.ReadInt32();
 				break;
 			}
 		}

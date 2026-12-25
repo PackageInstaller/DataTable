@@ -1,0 +1,213 @@
+[
+  {
+    "ID": 1001001,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldPresentationTriggerType_MapEvent",
+        "P1": 10010601
+      }
+    ],
+    "PresentationIds": [
+      105
+    ]
+  },
+  {
+    "ID": 1001002,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldPresentationTriggerType_CaptureGrid",
+        "P1": 6
+      }
+    ],
+    "PresentationIds": [
+      103
+    ]
+  },
+  {
+    "ID": 1001003,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldPresentationTriggerType_CaptureGrid",
+        "P1": 4
+      }
+    ],
+    "PresentationIds": [
+      101
+    ]
+  },
+  {
+    "ID": 1001004,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldPresentationTriggerType_CaptureGrid",
+        "P1": 3
+      }
+    ],
+    "PresentationIds": [
+      102
+    ]
+  },
+  {
+    "ID": 1001005,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldPresentationTriggerType_MapEvent",
+        "P1": 10010307
+      }
+    ],
+    "PresentationIds": [
+      106
+    ]
+  },
+  {
+    "ID": 1001006,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldPresentationTriggerType_MapEvent",
+        "P1": 10010201
+      }
+    ],
+    "PresentationIds": [
+      110
+    ]
+  },
+  {
+    "ID": 1001007,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldPresentationTriggerType_MapEvent",
+        "P1": 10010202
+      }
+    ],
+    "PresentationIds": [
+      110
+    ]
+  },
+  {
+    "ID": 1001008,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldPresentationTriggerType_MapEvent",
+        "P1": 10010205
+      }
+    ],
+    "PresentationIds": [
+      110
+    ]
+  },
+  {
+    "ID": 1001011,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldPresentationTriggerType_DayChanged",
+        "P1": 2,
+        "P2": -1
+      }
+    ],
+    "PresentationIds": [
+      104
+    ]
+  },
+  {
+    "ID": 1001017,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldPresentationTriggerType_MoveSucceeded"
+      }
+    ],
+    "PresentationIds": [
+      114
+    ]
+  },
+  {
+    "ID": 1001018,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldPresentationTriggerType_DayChanged",
+        "P1": 1,
+        "P2": 1
+      }
+    ],
+    "PresentationIds": [
+      115,
+      116
+    ]
+  },
+  {
+    "ID": 1001019,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldPresentationTriggerType_MapEvent",
+        "P1": 10010307
+      }
+    ],
+    "PresentationIds": [
+      121
+    ]
+  },
+  {
+    "ID": 1001020,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldPresentationTriggerType_MapEvent",
+        "P1": 10010202
+      }
+    ],
+    "PresentationIds": [
+      117
+    ]
+  },
+  {
+    "ID": 1001021,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldPresentationTriggerType_MapEvent",
+        "P1": 10010201
+      }
+    ],
+    "PresentationIds": [
+      118
+    ]
+  },
+  {
+    "ID": 1001022,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldPresentationTriggerType_MapEvent",
+        "P1": 10010205
+      }
+    ],
+    "PresentationIds": [
+      119,
+      120
+    ]
+  },
+  {
+    "ID": 1001023,
+    "EntryId": 1001,
+    "Conditions": [
+      {
+        "Type": "MajorBattleFieldPresentationTriggerType_BeforeBattle",
+        "P1": 1101
+      }
+    ],
+    "PresentationIds": [
+      122
+    ]
+  }
+]

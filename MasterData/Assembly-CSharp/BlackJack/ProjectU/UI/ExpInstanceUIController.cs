@@ -71,15 +71,15 @@ public class ExpInstanceUIController : UnchartedDailyUIController
 	{
 		Singleton<UnchartedManager>.Instance.UpdateState(GameFunctionType.GameFunctionType_ExpInstance);
 		Singleton<UnchartedManager>.Instance.UpdateOpenedEntrustList();
-		ExpInstanceGroupInfo expInstanceGroupInfo = Singleton<UnchartedManager>.Instance.GetGroupInfo(GameFunctionType.GameFunctionType_ExpInstance) as ExpInstanceGroupInfo;
+		ExpInstanceGroupInfo p = Singleton<UnchartedManager>.Instance.GetGroupInfo(GameFunctionType.GameFunctionType_ExpInstance) as ExpInstanceGroupInfo;
 		m_actorWrap.SetActor(100100000, EFlatActorRootType.ExpInstance);
-		RefreshItemList(expInstanceGroupInfo, _1: true);
+		RefreshItemList(p, p2: true);
 		RefreshResourceGroup();
 	}
 
-	protected override UnchartedDailyTrainItemUIController AddItemComponent(GameObject _1)
+	protected override UnchartedDailyTrainItemUIController AddItemComponent(GameObject p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<ExpInstanceTrainItemUIController>(_1);
+		return GameObjectUtility.AddControllerToGameObject<ExpInstanceTrainItemUIController>(p1);
 	}
 
 	private void OnReturnBtnClicked()

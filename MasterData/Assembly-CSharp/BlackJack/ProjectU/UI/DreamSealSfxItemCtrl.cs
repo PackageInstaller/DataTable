@@ -21,14 +21,14 @@ public sealed class DreamSealSfxItemCtrl : UIControllerBase
 	[AutoBind("./FuItem/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_txtTagName;
 
-	public void ShowLevel(ConfigDataHalloweenLevelGroup _1, ConfigDataHalloweenLevel _1, Action _1)
+	public void ShowLevel(ConfigDataHalloweenLevelGroup p1, ConfigDataHalloweenLevel p2, Action p3)
 	{
-		m_uiStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_uiStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			_1();
+			p3();
 		});
-		m_Imageicon.sprite = AssetUtility.GetSprite(_1.Icon);
-		m_txtTitleName.text = _1.Name;
-		m_txtTagName.text = _1.LevelTag;
+		m_Imageicon.sprite = AssetUtility.GetSprite(p2.Icon);
+		m_txtTitleName.text = p1.Name;
+		m_txtTagName.text = p2.LevelTag;
 	}
 }

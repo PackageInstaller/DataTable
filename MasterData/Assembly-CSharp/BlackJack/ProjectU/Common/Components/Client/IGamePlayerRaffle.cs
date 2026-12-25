@@ -5,5 +5,5 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerRaffle
 {
-	void _0024izd(int _1, IDictionary<int, int> _1, IEnumerable<PrizeRecord> _1, int _1);
+	void _0024kaD(int p1, IDictionary<int, int> p2, IEnumerable<PrizeRecord> p3, int p4);
 }

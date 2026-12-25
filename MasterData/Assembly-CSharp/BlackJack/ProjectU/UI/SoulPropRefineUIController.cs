@@ -209,13 +209,13 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 
 	public UIProcess CreateShowPanelState()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateProp(long _1)
+	public void UpdateProp(long p1)
 	{
-		m_soulInstanceID = _1;
+		m_soulInstanceID = p1;
 		RefreshProp();
 	}
 
@@ -223,7 +223,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 	{
 		if (m_soulInstanceID > 0)
 		{
-			m_curListSoulItem = m_playerContext.GamePlayer._0024JhD<SoulItemInfo>(m_soulInstanceID);
+			m_curListSoulItem = m_playerContext.GamePlayer._0024LiD<SoulItemInfo>(m_soulInstanceID);
 		}
 	}
 
@@ -232,8 +232,8 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		m_sortAndFilterCtrl.OnReset();
 		m_filterCtrl.ClearSelections();
 		m_txtfilterBtn.text = m_originFilterText;
-		CloseHelperPanel(_1: true);
-		m_returnSortBtn.SetActiveSafely(_1: false);
+		CloseHelperPanel(p1: true);
+		m_returnSortBtn.SetActiveSafely(p2: false);
 		if (m_isAscend == -1)
 		{
 			m_uiSortOrderState.SetToUIStateExtra("Up");
@@ -242,7 +242,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		{
 			m_uiSortOrderState.SetToUIStateExtra("Down");
 		}
-		ShowSoullist(_1: true);
+		ShowSoullist(p1: true);
 		ShowCurItemInfo();
 		ShowProp();
 	}
@@ -262,7 +262,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 
 	public void CleanCache()
 	{
-		m_returnSortBtn.SetActiveSafely(_1: false);
+		m_returnSortBtn.SetActiveSafely(p2: false);
 		m_soulInstanceID = 0L;
 		m_isAscend = 1;
 		m_curListSoulItem = null;
@@ -296,7 +296,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		PrefabControllerCreater.CreateAllControllers(gameObject);
 		gameObject.transform.SetParent(m_itemDummy1Obj.transform, worldPositionStays: false);
 		m_curBigIcon = GameObjectUtility.AddControllerToGameObject<SoulBigIcon>(gameObject);
-		m_curBigIcon.SetActiveSafely(_1: false);
+		m_curBigIcon.SetActiveSafely(p2: false);
 		m_listItemPool.GetPoolInfoByName("bagItem").prefab = m_iconTemplateGo;
 		m_listItemPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_listItemPool.CreatePools();
@@ -307,9 +307,9 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		m_sortAndFilterCtrl = SoulFilterPanel_V2.CreateCtrl(base.gameObject.transform);
 		m_sortAndFilterCtrl.OnClose = OnFilterItemClose;
 		m_sortAndFilterCtrl.SetButtonClickListener("m_closeBtn", OnCloseSortItemfilter);
-		CloseHelperPanel(_1: true);
-		m_filterCtrl.SetActiveSafely(_1: false);
-		m_sortAndFilterCtrl.SetActiveSafely(_1: false);
+		CloseHelperPanel(p1: true);
+		m_filterCtrl.SetActiveSafely(p2: false);
+		m_sortAndFilterCtrl.SetActiveSafely(p2: false);
 		m_originFilterText = m_txtfilterBtn.text;
 		m_btnRefine.AddClickListener(OnRefineBtnCb);
 		m_btnSelect.AddClickListener(OnSelectCb);
@@ -325,9 +325,9 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 			return;
 		}
 		ItemDiscardNetTask itemDiscardNetTask = new ItemDiscardNetTask(m_curListSoulItem.InstanceId, !m_curListSoulItem.PreDiscard);
-		itemDiscardNetTask.EventOnStop += (Task task) =>
+		itemDiscardNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is ItemDiscardNetTask { IsNetworkError: false } itemDiscardNetTask2)
+			if (p1 is ItemDiscardNetTask { IsNetworkError: false } itemDiscardNetTask2)
 			{
 				if (itemDiscardNetTask2.Result == 0)
 				{
@@ -338,16 +338,16 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 					bool flag = false;
 					if (itemDiscardNetTask2.m_isDiscard)
 					{
-						List<SoulPlanInfo> list = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Sae(m_curListSoulItem.InstanceId);
+						List<SoulPlanInfo> list = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Ube(m_curListSoulItem.InstanceId);
 						if (list != null && list.Count > 0)
 						{
-							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name));
+							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name));
 							flag = true;
 						}
 					}
 					if (!flag)
 					{
-						TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip2));
+						TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024thb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024thb(StringTableId.StringTableId_BagDisCardTip2));
 					}
 				}
 				else
@@ -370,9 +370,9 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 			return;
 		}
 		ItemLockNetTask itemLockNetTask = new ItemLockNetTask(m_curListSoulItem.InstanceId, !m_curListSoulItem.IsLocked);
-		itemLockNetTask.EventOnStop += (Task task) =>
+		itemLockNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is ItemLockNetTask { IsNetworkError: false } itemLockNetTask2)
+			if (p1 is ItemLockNetTask { IsNetworkError: false } itemLockNetTask2)
 			{
 				if (itemLockNetTask2.Result == 0)
 				{
@@ -407,7 +407,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		ConfigDataSoulRedefineInfo configDataSoulRedefineInfo = ConfigDataLoader.Instance.GetConfigDataSoulRedefineInfo(1);
 		if (configDataSoulRedefineInfo != null)
 		{
-			int num = m_playerContext.GamePlayer._0024Qtd(configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
+			int num = m_playerContext.GamePlayer._0024Sud(configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
 			int count = configDataSoulRedefineInfo.MaterialList.get_Item(0).Count;
 			if (count > num)
 			{
@@ -420,16 +420,16 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		}
 	}
 
-	private void ShowSoullist(bool _1 = false)
+	private void ShowSoullist(bool p1 = false)
 	{
-		IEnumerable<SoulItemInfo> enumerable = m_playerContext.GamePlayer._0024Rtd<SoulItemInfo>(ItemType.ItemType_Soul);
+		IEnumerable<SoulItemInfo> enumerable = m_playerContext.GamePlayer._0024Tud<SoulItemInfo>(ItemType.ItemType_Soul);
 		m_iTotalSoulCount = enumerable.Count();
 		m_bagItems.Clear();
 		m_itemCtrlList.Clear();
 		m_nofilterbagItems.Clear();
 		foreach (SoulItemInfo item in enumerable)
 		{
-			m_playerContext.GamePlayer._0024XHD(item.InstanceId);
+			m_playerContext.GamePlayer._0024ZID(item.InstanceId);
 			if (item.ItemConfig != null && item.ItemConfig.Rarity >= Rarity.Rarity_SSR && item.Config != null)
 			{
 				m_nofilterbagItems.Add(item);
@@ -442,12 +442,12 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		}
 		if (m_bagItems.Count > 0)
 		{
-			m_emptyDesc.SetActiveSafely(_1: false);
-			m_bagItems.Sort((SoulItemInfo soulItemInfo2, SoulItemInfo soulItemInfo3) => SoulFilterPlanFilterUIUtil.SoulListItemCompare(soulItemInfo2, soulItemInfo3, SoulFilterPlanFilterUIUtil.GetSortType(m_sortAndFilterCtrl.FilterPlanData), m_isAscend));
+			m_emptyDesc.SetActiveSafely(p2: false);
+			m_bagItems.Sort((SoulItemInfo p2, SoulItemInfo p3) => SoulFilterPlanFilterUIUtil.SoulListItemCompare(p2, p3, SoulFilterPlanFilterUIUtil.GetSortType(m_sortAndFilterCtrl.FilterPlanData), m_isAscend));
 		}
 		else
 		{
-			m_emptyDesc.SetActiveSafely(_1: true);
+			m_emptyDesc.SetActiveSafely(p2: true);
 		}
 		if (!m_bagItems.Contains(m_curListSoulItem))
 		{
@@ -457,7 +457,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		int count = m_bagItems.Count;
 		int totalCount = ((count > num) ? count : num);
 		m_loopScrollView.totalCount = totalCount;
-		if (_1)
+		if (p1)
 		{
 			m_loopScrollView.RefillCells();
 		}
@@ -475,25 +475,25 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		m_loopScrollView.normalizedPosition = Vector2.one;
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (_1 == "bagItem")
+		if (p1 == "bagItem")
 		{
-			CommonItemIconUIController component = _1.gameObject.GetComponent<CommonItemIconUIController>();
+			CommonItemIconUIController component = p2.gameObject.GetComponent<CommonItemIconUIController>();
 			component.Init();
 			component.RegisterItemClickEvent(OnBagItemClick);
 			component.RegisterItemNeedFillEvent(OnBagItemNeedFill);
 			m_itemCtrlList.Add(component);
 		}
-		else if (_1 == m_soulTipItemPool && _1.gameObject.GetComponent<SoulTipController>() == null)
+		else if (p1 == m_soulTipItemPool && p2.gameObject.GetComponent<SoulTipController>() == null)
 		{
-			GameObjectUtility.AddControllerToGameObject<SoulTipController>(_1);
+			GameObjectUtility.AddControllerToGameObject<SoulTipController>(p2);
 		}
 	}
 
-	private void OnBagItemNeedFill(UIControllerBase _1)
+	private void OnBagItemNeedFill(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (commonItemIconUIController == null)
 		{
 			return;
@@ -501,7 +501,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		int itemIndex = commonItemIconUIController.ScrollItemCtrl.ItemIndex;
 		if (itemIndex < m_bagItems.Count)
 		{
-			commonItemIconUIController.SetItemInfo(m_bagItems.get_Item(itemIndex), false);
+			commonItemIconUIController.SetItemInfo(m_bagItems.get_Item(itemIndex), p2: false);
 			commonItemIconUIController.ShowFrame(m_curListSoulItem == m_bagItems.get_Item(itemIndex));
 			if (!m_itemCtrlList.Contains(commonItemIconUIController))
 			{
@@ -511,13 +511,13 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		else
 		{
 			commonItemIconUIController.SetNoItemInfo();
-			commonItemIconUIController.SetNoItemState(_1: true);
+			commonItemIconUIController.SetNoItemState(p1: true);
 		}
 	}
 
-	private void OnBagItemClick(UIControllerBase _1)
+	private void OnBagItemClick(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (commonItemIconUIController == null || commonItemIconUIController.BagItem == null)
 		{
 			return;
@@ -531,25 +531,25 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		{
 			foreach (CommonItemIconUIController itemCtrl in m_itemCtrlList)
 			{
-				itemCtrl.ShowFrame(_1: false);
+				itemCtrl.ShowFrame(p1: false);
 			}
-			commonItemIconUIController.ShowFrame(_1: true);
+			commonItemIconUIController.ShowFrame(p1: true);
 			m_curListSoulItem = commonItemIconUIController.BagItem as SoulItemInfo;
 		}
 		ShowCurItemInfo();
 		ShowProp();
 	}
 
-	public static int CompareBool(bool _1, bool _1)
+	public static int CompareBool(bool p1, bool p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			if (!_1)
+			if (!p2)
 			{
 				return -1;
 			}
 		}
-		else if (_1 && !_1)
+		else if (p2 && !p1)
 		{
 			return 1;
 		}
@@ -563,18 +563,18 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 			m_soulInstanceID = m_curListSoulItem.InstanceId;
 			m_stateItemGrp.SetToUIStateExtra("Normal");
 			m_curBigIcon.ShowSoul(m_curListSoulItem);
-			m_curBigIcon.SetActiveSafely(_1: true);
+			m_curBigIcon.SetActiveSafely(p2: true);
 			UpdateLockState();
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_curListSoulItem.m_itemId);
-			m_txtSoulDes.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey);
-			m_txtSoulName.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
+			m_txtSoulDes.text = ConfigDataUtils._0024Shb(configDataItemInfo.ItemDescStrKey);
+			m_txtSoulName.text = ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey);
 			m_txtLevel.text = m_curListSoulItem.Level.ToString();
 			UpdateRefineInfo();
 		}
 		else
 		{
 			m_stateItemGrp.SetToUIStateExtra("None");
-			m_curBigIcon.SetActiveSafely(_1: true);
+			m_curBigIcon.SetActiveSafely(p2: true);
 			m_curBigIcon.ShowSoul(null);
 		}
 		UpdateSortInfo();
@@ -582,7 +582,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 
 	public void UpdateRefineInfo()
 	{
-		int num = m_playerContext.GamePlayer._0024NHD();
+		int num = m_playerContext.GamePlayer._0024PID();
 		Image progress = m_Progress;
 		float fillAmount = (m_ProgressAdd.fillAmount = (float)num / 100f);
 		progress.fillAmount = fillAmount;
@@ -599,7 +599,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		ConfigDataSoulRedefineInfo configDataSoulRedefineInfo = ConfigDataLoader.Instance.GetConfigDataSoulRedefineInfo(1);
 		if (configDataSoulRedefineInfo != null)
 		{
-			int num3 = m_playerContext.GamePlayer._0024Qtd(configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
+			int num3 = m_playerContext.GamePlayer._0024Sud(configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
 			int count = configDataSoulRedefineInfo.MaterialList.get_Item(0).Count;
 			if (count > num3)
 			{
@@ -612,20 +612,20 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 			UIUtility.SetItemIcon(m_imgMatCost, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
 			if (m_curListSoulItem.m_redefineLockPropertyId > 0)
 			{
-				m_txtRate.text = $"{(int)Math.Round((float)(m_playerContext.GamePlayer._0024Utd(m_curListSoulItem.InstanceId) * new Fix64(100)))}%";
+				m_txtRate.text = $"{(int)Math.Round((float)(m_playerContext.GamePlayer._0024Wud(m_curListSoulItem.InstanceId) * new Fix64(100)))}%";
 			}
 		}
 	}
 
 	public void UpdateLockState()
 	{
-		if (!m_playerContext.GamePlayer._0024XHD(m_curListSoulItem.InstanceId) && !m_curListSoulItem.IsLocked)
+		if (!m_playerContext.GamePlayer._0024ZID(m_curListSoulItem.InstanceId) && !m_curListSoulItem.IsLocked)
 		{
 			m_stateDiscard.SetToUIStateExtra(m_curListSoulItem.PreDiscard ? "Lock" : "Unlock");
 		}
 		else
 		{
-			m_stateDiscard.SetActiveSafely(_1: false);
+			m_stateDiscard.SetActiveSafely(p2: false);
 		}
 		m_stateLock.SetToUIStateExtra(m_curListSoulItem.IsLocked ? "Lock" : "Unlock");
 	}
@@ -660,14 +660,14 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 			KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair = source.FirstOrDefault((KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair2) => keyValuePair2.Value.UnlockCount > i);
 			if (configDataSoulLevelInfo.UnlockCount > i)
 			{
-				int num = m_playerContext.GamePlayer._0024Wtd(m_curListSoulItem, (int)m_curListSoulItem.AdvanceProperties.get_Item(i).Id);
+				int p = m_playerContext.GamePlayer._0024Yud(m_curListSoulItem, (int)m_curListSoulItem.AdvanceProperties.get_Item(i).Id);
 				if (redefineLockPropertyId > 0)
 				{
-					propertyRefineItemCtrl.ShowProp(m_curListSoulItem.AdvanceProperties.get_Item(i), 0, redefineLockPropertyId != (int)m_curListSoulItem.AdvanceProperties.get_Item(i).Id, num);
+					propertyRefineItemCtrl.ShowProp(m_curListSoulItem.AdvanceProperties.get_Item(i), 0, redefineLockPropertyId != (int)m_curListSoulItem.AdvanceProperties.get_Item(i).Id, p);
 				}
 				else
 				{
-					propertyRefineItemCtrl.ShowProp(m_curListSoulItem.AdvanceProperties.get_Item(i), 0, SoulUIUtil.IsPropFull(m_curListSoulItem, m_curListSoulItem.AdvanceProperties.get_Item(i).Id, m_curListSoulItem.AdvanceProperties.get_Item(i).Value), num);
+					propertyRefineItemCtrl.ShowProp(m_curListSoulItem.AdvanceProperties.get_Item(i), 0, SoulUIUtil.IsPropFull(m_curListSoulItem, m_curListSoulItem.AdvanceProperties.get_Item(i).Id, m_curListSoulItem.AdvanceProperties.get_Item(i).Value), p);
 				}
 			}
 			else if (keyValuePair.Value != null)
@@ -686,14 +686,14 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 	public void UpdatePropLockState()
 	{
 		int redefineLockPropertyId = m_curListSoulItem.m_redefineLockPropertyId;
-		int num = 0;
+		int p = 0;
 		bool flag = false;
 		for (int i = 0; i < m_PropItems.m_ItemList.Count; i++)
 		{
 			if (m_PropItems.m_ItemList.get_Item(i).mPropID == (PropertiesId)redefineLockPropertyId)
 			{
 				m_PropItems.m_ItemList.get_Item(i).SetSelLock();
-				num = m_PropItems.m_ItemList.get_Item(i).mValue;
+				p = m_PropItems.m_ItemList.get_Item(i).mValue;
 				flag = true;
 				break;
 			}
@@ -701,13 +701,13 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		m_goFull.SetActive(value: false);
 		m_goConsume.SetActive(value: false);
 		m_goSelect.SetActive(value: false);
-		if (flag && SoulUIUtil.IsPropFull(m_curListSoulItem, (PropertiesId)redefineLockPropertyId, num))
+		if (flag && SoulUIUtil.IsPropFull(m_curListSoulItem, (PropertiesId)redefineLockPropertyId, p))
 		{
-			m_goFull.SetActiveSafely(_1: true);
+			m_goFull.SetActiveSafely(p2: true);
 		}
 		else if (flag)
 		{
-			m_goConsume.SetActiveSafely(_1: true);
+			m_goConsume.SetActiveSafely(p2: true);
 			if (CheckRefineCost())
 			{
 				m_stateRefine.SetToUIStateExtra("Normal");
@@ -719,7 +719,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		}
 		else
 		{
-			m_goSelect.SetActiveSafely(_1: true);
+			m_goSelect.SetActiveSafely(p2: true);
 			m_stateSel.SetToUIStateExtra("Grey");
 		}
 	}
@@ -735,7 +735,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		{
 			return true;
 		}
-		int num = m_playerContext.GamePlayer._0024Qtd(configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
+		int num = m_playerContext.GamePlayer._0024Sud(configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
 		if (configDataSoulRedefineInfo.MaterialList.get_Item(0).Count > num)
 		{
 			return false;
@@ -743,19 +743,19 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		return true;
 	}
 
-	public void OnSelProp(PropertyRefineItemCtrl _1)
+	public void OnSelProp(PropertyRefineItemCtrl p1)
 	{
 		if (m_curListSoulItem.m_redefineLockPropertyId <= 0)
 		{
 			for (int i = 0; i < m_PropItems.m_ItemList.Count; i++)
 			{
-				m_PropItems.m_ItemList.get_Item(i).SetSel(_1 == m_PropItems.m_ItemList.get_Item(i));
+				m_PropItems.m_ItemList.get_Item(i).SetSel(p1 == m_PropItems.m_ItemList.get_Item(i));
 			}
 			m_stateSel.SetToUIStateExtra("Normal");
 		}
 	}
 
-	public void ShowRefineRes(bool _1)
+	public void ShowRefineRes(bool p1)
 	{
 		UpdateRefineInfo();
 		ShowProp();
@@ -768,7 +768,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		{
 			if (redefineLockPropertyId == (int)m_PropItems.m_ItemList.get_Item(i).mPropID)
 			{
-				m_PropItems.m_ItemList.get_Item(i).ShowRefineRes(_1);
+				m_PropItems.m_ItemList.get_Item(i).ShowRefineRes(p1);
 			}
 		}
 	}
@@ -776,25 +776,25 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 	private void OnFilterBtnCb()
 	{
 		m_sortAndFilterCtrl.Show();
-		m_returnSortBtn.SetActiveSafely(_1: true);
+		m_returnSortBtn.SetActiveSafely(p2: true);
 	}
 
 	private void OnSortBtnCb()
 	{
 		if (m_sortAndFilterCtrl.mbShow)
 		{
-			m_sortAndFilterCtrl.Close(_1: false);
+			m_sortAndFilterCtrl.Close(p1: false);
 			return;
 		}
 		m_sortAndFilterCtrl.Show();
-		m_returnSortBtn.SetActiveSafely(_1: true);
+		m_returnSortBtn.SetActiveSafely(p2: true);
 	}
 
 	private void OnFilterSuitBtnCb()
 	{
 		AudioPlayUtility.PlaySoundIndependently("UI_Characteri_TongHun_Show");
 		m_filterCtrl.Show(null, m_nofilterbagItems);
-		m_returnSortBtn.SetActiveSafely(_1: true);
+		m_returnSortBtn.SetActiveSafely(p2: true);
 	}
 
 	private void OnSortBtnOrderCb()
@@ -808,26 +808,26 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		{
 			m_uiSortOrderState.SetToUIStateExtra("Down");
 		}
-		ShowSoullist(_1: true);
+		ShowSoullist(p1: true);
 		UpdateSortInfo();
 	}
 
-	private void OnCloseSortItemfilter(UIControllerBase _1)
+	private void OnCloseSortItemfilter(UIControllerBase p1)
 	{
 		CloseHelperPanel();
 	}
 
-	private void CloseHelperPanel(bool _1 = false)
+	private void CloseHelperPanel(bool p1 = false)
 	{
-		if (m_sortAndFilterCtrl.mbShow | _1)
+		if (m_sortAndFilterCtrl.mbShow | p1)
 		{
-			m_sortAndFilterCtrl.Close(_1);
+			m_sortAndFilterCtrl.Close(p1);
 		}
-		if (m_filterCtrl.mbShow | _1)
+		if (m_filterCtrl.mbShow | p1)
 		{
-			m_filterCtrl.Close(_1);
+			m_filterCtrl.Close(p1);
 		}
-		m_returnSortBtn.SetActiveSafely(_1: false);
+		m_returnSortBtn.SetActiveSafely(p2: false);
 	}
 
 	private void Pause()
@@ -850,13 +850,13 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 			return;
 		}
 		int num = -1;
-		int num2 = 0;
+		int p = 0;
 		for (int i = 0; i < m_PropItems.m_ItemList.Count; i++)
 		{
 			if (m_PropItems.m_ItemList.get_Item(i).mbSel)
 			{
 				num = (int)m_PropItems.m_ItemList.get_Item(i).mPropID;
-				num2 = m_PropItems.m_ItemList.get_Item(i).mValue;
+				p = m_PropItems.m_ItemList.get_Item(i).mValue;
 				break;
 			}
 		}
@@ -864,7 +864,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SoulPropRefineWarning2);
 		}
-		else if (SoulUIUtil.IsPropFull(m_curListSoulItem, (PropertiesId)num, num2))
+		else if (SoulUIUtil.IsPropFull(m_curListSoulItem, (PropertiesId)num, p))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SoulPropRefineWarning3);
 		}
@@ -884,7 +884,7 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		ConfigDataSoulRedefineInfo configDataSoulRedefineInfo = ConfigDataLoader.Instance.GetConfigDataSoulRedefineInfo(1);
 		if (configDataSoulRedefineInfo != null)
 		{
-			int num = m_playerContext.GamePlayer._0024Qtd(configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
+			int num = m_playerContext.GamePlayer._0024Sud(configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemId, configDataSoulRedefineInfo.MaterialList.get_Item(0).ItemType);
 			int count = configDataSoulRedefineInfo.MaterialList.get_Item(0).Count;
 			if (count > num)
 			{
@@ -898,66 +898,66 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		}
 	}
 
-	private void OnSoulDesClose(PointerEventData _1)
+	private void OnSoulDesClose(PointerEventData p1)
 	{
 		UpdateItemCtrlLockState();
-		if (_1 != null && _1.pointerCurrentRaycast.gameObject != null)
+		if (p1 != null && p1.pointerCurrentRaycast.gameObject != null)
 		{
-			StartCoroutine(DelayAutoClick(_1));
+			StartCoroutine(DelayAutoClick(p1));
 		}
 	}
 
-	private IEnumerator DelayAutoClick(PointerEventData _1)
+	private IEnumerator DelayAutoClick(PointerEventData p1)
 	{
 		yield return 1;
-		if (_1 == null || !(_1.pointerCurrentRaycast.gameObject != null))
+		if (p1 == null || !(p1.pointerCurrentRaycast.gameObject != null))
 		{
 			yield break;
 		}
 		mRCastResults.Clear();
-		EventSystem.current.RaycastAll(_1, mRCastResults);
+		EventSystem.current.RaycastAll(p1, mRCastResults);
 		for (int i = 0; i < mRCastResults.Count; i++)
 		{
 			if (mRCastResults.get_Item(i).gameObject != null)
 			{
-				AutoClickComponent.Click(mRCastResults.get_Item(i).gameObject, _1);
+				AutoClickComponent.Click(mRCastResults.get_Item(i).gameObject, p1);
 				break;
 			}
 		}
 	}
 
-	private void OnDesDrag(PointerEventData _1, int _1)
+	private void OnDesDrag(PointerEventData p1, int p2)
 	{
-		if (_1 == null || !(_1.pointerCurrentRaycast.gameObject != null))
+		if (p1 == null || !(p1.pointerCurrentRaycast.gameObject != null))
 		{
 			return;
 		}
 		mRCastResults.Clear();
 		if (EventSystem.current != null)
 		{
-			EventSystem.current.RaycastAll(_1, mRCastResults);
+			EventSystem.current.RaycastAll(p1, mRCastResults);
 			for (int i = 0; i < mRCastResults.Count; i++)
 			{
 				if (mRCastResults.get_Item(i).gameObject == m_loopScrollView.gameObject)
 				{
-					switch (_1)
+					switch (p2)
 					{
 					case -1:
-						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, _1, ExecuteEvents.beginDragHandler);
+						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, p1, ExecuteEvents.beginDragHandler);
 						break;
 					case 0:
-						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, _1, ExecuteEvents.dragHandler);
+						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, p1, ExecuteEvents.dragHandler);
 						break;
 					case 1:
-						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, _1, ExecuteEvents.endDragHandler);
+						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, p1, ExecuteEvents.endDragHandler);
 						break;
 					}
 				}
 			}
 		}
-		else if (_1 == 1)
+		else if (p2 == 1)
 		{
-			ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, _1, ExecuteEvents.endDragHandler);
+			ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, p1, ExecuteEvents.endDragHandler);
 		}
 	}
 
@@ -974,34 +974,34 @@ public sealed class SoulPropRefineUIController : UIControllerBase
 		}
 	}
 
-	private void OnFilterClose(bool _1)
+	private void OnFilterClose(bool p1)
 	{
 		m_txtfilterBtn.text = (m_filterCtrl.IsSelectionEmpty() ? m_originFilterText : m_filterCtrl.GetShowNameString());
-		m_returnSortBtn.SetActiveSafely(_1: false);
-		if (_1)
+		m_returnSortBtn.SetActiveSafely(p2: false);
+		if (p1)
 		{
-			ShowSoullist(_1: true);
+			ShowSoullist(p1: true);
 		}
 	}
 
-	private void OnFilterItemWatch(ConfigDataSoulSuitInfo _1, List<SoulItemInfo> _1)
+	private void OnFilterItemWatch(ConfigDataSoulSuitInfo p1, List<SoulItemInfo> p2)
 	{
 		if (EventOnWatchSoulGetApproach != null)
 		{
-			EventOnWatchSoulGetApproach(_1, _1);
+			EventOnWatchSoulGetApproach(p1, p2);
 		}
 	}
 
 	private void OnFilterItemClose()
 	{
-		m_returnSortBtn.SetActiveSafely(_1: false);
-		ShowSoullist(_1: true);
+		m_returnSortBtn.SetActiveSafely(p2: false);
+		ShowSoullist(p1: true);
 	}
 
 	private void OnSortSel()
 	{
 		CloseHelperPanel();
-		ShowSoullist(_1: true);
+		ShowSoullist(p1: true);
 		UpdateSortInfo();
 	}
 }

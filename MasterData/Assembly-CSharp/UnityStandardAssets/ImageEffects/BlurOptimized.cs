@@ -38,7 +38,7 @@ public class BlurOptimized : PostEffectsBase
 
 	public override bool CheckResources()
 	{
-		CheckSupport(_1: false);
+		CheckSupport(p1: false);
 		m_blurMaterial = CheckShaderAndCreateMaterial(m_blurShader, m_blurMaterial);
 		if (!m_isSupported)
 		{
@@ -56,31 +56,31 @@ public class BlurOptimized : PostEffectsBase
 		}
 	}
 
-	public void OnRenderImage(RenderTexture _1, RenderTexture _1)
+	public void OnRenderImage(RenderTexture p1, RenderTexture p2)
 	{
 		if (!CheckResources())
 		{
-			Graphics.Blit(_1, _1);
+			Graphics.Blit(p1, p2);
 			return;
 		}
 		float num = 1f / (1f * (float)(1 << m_downsample));
 		m_blurMaterial.SetVector("_Parameter", new Vector4(m_blurSize * num, (0f - m_blurSize) * num, 0f, 0f));
-		_1.filterMode = FilterMode.Bilinear;
-		int width = _1.width >> m_downsample;
-		int height = _1.height >> m_downsample;
-		RenderTexture renderTexture = RenderTexture.GetTemporary(width, height, 0, _1.format);
+		p1.filterMode = FilterMode.Bilinear;
+		int width = p1.width >> m_downsample;
+		int height = p1.height >> m_downsample;
+		RenderTexture renderTexture = RenderTexture.GetTemporary(width, height, 0, p1.format);
 		if (renderTexture == null)
 		{
 			Debug.LogError("rt == null");
 		}
 		renderTexture.filterMode = FilterMode.Bilinear;
-		Graphics.Blit(_1, renderTexture, m_blurMaterial, 0);
+		Graphics.Blit(p1, renderTexture, m_blurMaterial, 0);
 		int num2 = ((m_blurType != BlurType.StandardGauss) ? 2 : 0);
 		for (int i = 0; i < m_blurIterations; i++)
 		{
 			float num3 = (float)i * 1f;
 			m_blurMaterial.SetVector("_Parameter", new Vector4(m_blurSize * num + num3, (0f - m_blurSize) * num - num3, 0f, 0f));
-			RenderTexture temporary = RenderTexture.GetTemporary(width, height, 0, _1.format);
+			RenderTexture temporary = RenderTexture.GetTemporary(width, height, 0, p1.format);
 			if (temporary == null)
 			{
 				Debug.LogError("rt2 == null  vertical");
@@ -89,7 +89,7 @@ public class BlurOptimized : PostEffectsBase
 			Graphics.Blit(renderTexture, temporary, m_blurMaterial, 1 + num2);
 			RenderTexture.ReleaseTemporary(renderTexture);
 			renderTexture = temporary;
-			temporary = RenderTexture.GetTemporary(width, height, 0, _1.format);
+			temporary = RenderTexture.GetTemporary(width, height, 0, p1.format);
 			if (temporary == null)
 			{
 				Debug.LogError("rt2 == null  horizontal");
@@ -99,7 +99,7 @@ public class BlurOptimized : PostEffectsBase
 			RenderTexture.ReleaseTemporary(renderTexture);
 			renderTexture = temporary;
 		}
-		Graphics.Blit(renderTexture, _1);
+		Graphics.Blit(renderTexture, p2);
 		RenderTexture.ReleaseTemporary(renderTexture);
 	}
 }

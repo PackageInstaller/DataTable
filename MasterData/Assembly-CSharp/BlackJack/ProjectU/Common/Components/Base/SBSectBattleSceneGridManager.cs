@@ -7,23 +7,23 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class SBSectBattleSceneGridManager : IGridEnv<SBSectBattleGrid>
 {
-	private readonly IEnumerable<SBSectBattleGrid> _0024POb;
+	private readonly IEnumerable<SBSectBattleGrid> _0024npb;
 
-	private readonly ListPool<SBSectBattleGrid> _0024qOb;
+	private readonly ListPool<SBSectBattleGrid> _0024Npb;
 
-	public SBSectBattleSceneGridManager(int _1, ListPool<SBSectBattleGrid> _1)
+	public SBSectBattleSceneGridManager(int p1, ListPool<SBSectBattleGrid> p2)
 	{
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1);
 		ConfigDataBattleMapInfo configDataBattleMapInfo = ConfigDataBattleMapLoader.Instance.GetConfigDataBattleMapInfo(configDataBattleSceneInfo.BattleMapId);
-		_0024POb = configDataBattleMapInfo.Grids.Select((BattleGridInfo battleGridInfo) => new SBSectBattleGrid(battleGridInfo));
-		_0024qOb = _1;
+		_0024npb = configDataBattleMapInfo.Grids.Select((BattleGridInfo p3) => new SBSectBattleGrid(p3));
+		_0024Npb = p2;
 	}
 
-	public SBSectBattleGrid _0024jzc(int _1, int _1)
+	public SBSectBattleGrid _0024eaC(int p1, int p2)
 	{
-		foreach (SBSectBattleGrid item in _0024POb)
+		foreach (SBSectBattleGrid item in _0024npb)
 		{
-			if (item._0024ueC() == _1 && item._0024UeC() == _1)
+			if (item._0024PfC() == p1 && item._0024qfC() == p2)
 			{
 				return item;
 			}
@@ -31,13 +31,13 @@ public class SBSectBattleSceneGridManager : IGridEnv<SBSectBattleGrid>
 		return null;
 	}
 
-	public IEnumerable<SBSectBattleGrid> _0024Jzc()
+	public IEnumerable<SBSectBattleGrid> _0024EaC()
 	{
-		return _0024POb;
+		return _0024npb;
 	}
 
-	public ListPool<SBSectBattleGrid> _0024kzc()
+	public ListPool<SBSectBattleGrid> _0024faC()
 	{
-		return _0024qOb;
+		return _0024Npb;
 	}
 }

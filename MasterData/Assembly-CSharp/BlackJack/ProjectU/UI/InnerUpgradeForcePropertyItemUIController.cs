@@ -21,16 +21,16 @@ public class InnerUpgradeForcePropertyItemUIController : MonoBehaviour
 		m_icon = transform.Find("DetailGroup/IconImage").GetComponent<Image>();
 	}
 
-	public void UpdateView(PropertiesId _1, int _1, int _1, bool _1)
+	public void UpdateView(PropertiesId p1, int p2, int p3, bool p4)
 	{
-		transform.SetActiveSafely(_1);
-		if (_1 && !(null == m_valueTxt))
+		transform.SetActiveSafely(p4);
+		if (p4 && !(null == m_valueTxt))
 		{
-			m_valueTxt.text = ((_1 >= _1) ? string.Format("<color=#fff3c2FF>{0}</color>", _1 + "/" + _1) : string.Format("<color=#FFFFFFFF>{0}</color>", _1 + "/" + _1));
-			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
+			m_valueTxt.text = ((p3 >= p2) ? string.Format("<color=#fff3c2FF>{0}</color>", p3 + "/" + p2) : string.Format("<color=#FFFFFFFF>{0}</color>", p3 + "/" + p2));
+			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1);
 			if (configDataPropertiesInfo != null)
 			{
-				m_nameTxt.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
+				m_nameTxt.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
 				m_icon.sprite = AssetUtility.GetSprite(configDataPropertiesInfo.SmallIconImage);
 			}
 		}

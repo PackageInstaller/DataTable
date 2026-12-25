@@ -23,14 +23,14 @@ public class SoulSuSuccessPropUICtrl : UIControllerBase
 
 	public PropertiesId PropId { get; private set; }
 
-	public void ShowProp(PropertiesId _1, bool _1, int _1 = 0)
+	public void ShowProp(PropertiesId p1, bool p2, int p3 = 0)
 	{
-		PropId = _1;
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		UIUtility.SetCharacterPropImg(m_iconImage, _1);
+		PropId = p1;
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1);
+		UIUtility.SetCharacterPropImg(m_iconImage, p1);
 		m_titleText.text = configDataPropertiesInfo.Name;
-		m_text.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropUnLock), _1);
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Locked" : "UnLocked");
+		m_text.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulPropUnLock), p3);
+		m_stateCtrl.SetToUIStateExtra(p2 ? "Locked" : "UnLocked");
 	}
 
 	public void ShowUnLockEff()

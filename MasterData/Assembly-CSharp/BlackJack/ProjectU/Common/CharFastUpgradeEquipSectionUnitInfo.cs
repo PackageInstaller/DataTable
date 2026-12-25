@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common;
 public class CharFastUpgradeEquipSectionUnitInfo : CharFastUpgradeUnitBaseInfo
 {
 	[CompilerGenerated]
-	private readonly Dictionary<CharacterEquipType, int> _0024TcA;
+	private readonly Dictionary<CharacterEquipType, int> _0024LCA;
 
 	public override int TargetLevel => Owner.TargetLevelConf.EquipSectionLevel;
 
@@ -16,21 +16,21 @@ public class CharFastUpgradeEquipSectionUnitInfo : CharFastUpgradeUnitBaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TcA;
+			return _0024LCA;
 		}
 	}
 
-	public CharFastUpgradeEquipSectionUnitInfo(CharacterFastUpgradeInfo _1)
-		: base(_1)
+	public CharFastUpgradeEquipSectionUnitInfo(CharacterFastUpgradeInfo p1)
+		: base(p1)
 	{
-		_0024TcA = new Dictionary<CharacterEquipType, int>(EqualityComparerConfigData.m_characterEquipTypeComparer);
+		_0024LCA = new Dictionary<CharacterEquipType, int>(EqualityComparerConfigData.m_characterEquipTypeComparer);
 		CurSectionLevels.set_Item(CharacterEquipType.CharacterEquipType_Cuirass, 0);
 		CurSectionLevels.set_Item(CharacterEquipType.CharacterEquipType_Helmet, 0);
 		CurSectionLevels.set_Item(CharacterEquipType.CharacterEquipType_Hangings, 0);
 		CurSectionLevels.set_Item(CharacterEquipType.CharacterEquipType_Utensil, 0);
 	}
 
-	public override int _0024qhd()
+	public override int _0024sid()
 	{
 		int num = 0;
 		if (CurSectionLevels == null)
@@ -51,7 +51,7 @@ public class CharFastUpgradeEquipSectionUnitInfo : CharFastUpgradeUnitBaseInfo
 		return num;
 	}
 
-	public override bool _0024Qhd()
+	public override bool _0024Sid()
 	{
 		foreach (KeyValuePair<CharacterEquipType, int> curSectionLevel in CurSectionLevels)
 		{

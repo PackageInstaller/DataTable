@@ -4,7 +4,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XuanYuanSelectDifficultyUITask(string _1) : UITask("XuanYuanSelectDifficultyUITask")
+public class XuanYuanSelectDifficultyUITask(string p1) : UITask("XuanYuanSelectDifficultyUITask")
 {
 	private XuanYuanSelectDifficultyUIController m_mainCtrl;
 
@@ -33,11 +33,11 @@ public class XuanYuanSelectDifficultyUITask(string _1) : UITask("XuanYuanSelectD
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrls;
 
-	public static void StartTask(UIIntent _1 = null)
+	public static void StartTask(UIIntent p1 = null)
 	{
 		XuanYuanSwordTowerClimbData.Instance.ResetSelectDatas();
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "XuanYuanSelectDifficultyUITask");
-		UIManager.Instance.StartUITask(uIIntentReturnable, true);
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, "XuanYuanSelectDifficultyUITask");
+		UIManager.Instance.StartUITask(p2, p2: true);
 	}
 
 	protected override void InitAllUIControllers()
@@ -62,12 +62,12 @@ public class XuanYuanSelectDifficultyUITask(string _1) : UITask("XuanYuanSelectD
 		m_mainCtrl.UpdateView(uIIntentCustom.GetStructParam<int>("difficulty"));
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		CloseTask();
 	}
 
-	private void OnConfirmBtnClick(UIControllerBase _1)
+	private void OnConfirmBtnClick(UIControllerBase p1)
 	{
 		int result = 0;
 		int.TryParse(m_mainCtrl.m_difficultyTxt.text, out result);
@@ -75,28 +75,28 @@ public class XuanYuanSelectDifficultyUITask(string _1) : UITask("XuanYuanSelectD
 		XuanYuanSwordTowerEvents.OnSelectDifficultyConfirm(result, m_mainCtrl.IsRestrictOpen);
 	}
 
-	private void OnSkillBtn1Click(UIControllerBase _1)
+	private void OnSkillBtn1Click(UIControllerBase p1)
 	{
 		OnSkillBtnClick(0);
 	}
 
-	private void OnSkillBtn2Click(UIControllerBase _1)
+	private void OnSkillBtn2Click(UIControllerBase p1)
 	{
 		OnSkillBtnClick(1);
 	}
 
-	private void OnSkillBtn3Click(UIControllerBase _1)
+	private void OnSkillBtn3Click(UIControllerBase p1)
 	{
 		OnSkillBtnClick(2);
 	}
 
-	private void OnSkillBtnClick(int _1)
+	private void OnSkillBtnClick(int p1)
 	{
 		int result = 0;
 		int.TryParse(m_mainCtrl.m_difficultyTxt.text, out result);
 		(m_currIntent as UIIntentCustom).SetParam("difficulty", result);
-		UIProcess uIProcess = m_mainCtrl.CreateUIProcess("Close");
-		PlayUIProcess(uIProcess, _1: true, (UIProcess uIProcess2, bool flag) =>
+		UIProcess p2 = m_mainCtrl.CreateUIProcess("Close");
+		PlayUIProcess(p2, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -104,18 +104,18 @@ public class XuanYuanSelectDifficultyUITask(string _1) : UITask("XuanYuanSelectD
 			}
 		});
 		List<int> selectRestrictIds = XuanYuanSwordTowerClimbData.Instance.SelectRestrictIds;
-		int num = 0;
-		if (selectRestrictIds != null && selectRestrictIds.Count > _1)
+		int p3 = 0;
+		if (selectRestrictIds != null && selectRestrictIds.Count > p1)
 		{
-			num = selectRestrictIds.get_Item(_1);
+			p3 = selectRestrictIds.get_Item(p1);
 		}
-		XuanYuanSelectRestrictUITask.StartTask(m_currIntent, num);
+		XuanYuanSelectRestrictUITask.StartTask(m_currIntent, p3);
 	}
 
 	private void CloseTask()
 	{
-		UIProcess uIProcess = m_mainCtrl.CreateUIProcess("Close");
-		PlayUIProcess(uIProcess, _1: true, (UIProcess uIProcess2, bool flag) =>
+		UIProcess p = m_mainCtrl.CreateUIProcess("Close");
+		PlayUIProcess(p, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

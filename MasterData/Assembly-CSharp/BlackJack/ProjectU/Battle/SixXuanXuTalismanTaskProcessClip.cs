@@ -25,7 +25,7 @@ public class SixXuanXuTalismanTaskProcessClip : ActionProcessClip
 		DelayEnd(1.7f);
 	}
 
-	private void ShowEnd(bool _1)
+	private void ShowEnd(bool p1)
 	{
 		End();
 	}

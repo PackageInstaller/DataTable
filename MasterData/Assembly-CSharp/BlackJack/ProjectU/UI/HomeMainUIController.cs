@@ -67,38 +67,38 @@ public sealed class HomeMainUIController : UIControllerBase
 	[AutoBind("./Buttongroup/XianLingEntryButton/RedMark", AutoBindAttribute.InitState.NotInit, false)]
 	private Image m_redMark;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public UIProcess CreateInOutProcess(bool _1 = true)
+	public UIProcess CreateInOutProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_buttongroup, _1 ? "In" : "Out", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_buttongroup, p1 ? "In" : "Out", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public void UpdateView()
 	{
 		UpdateCampTip();
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit) - GameStaticVar.gamePlayer._0024nbe();
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit) - GameStaticVar.gamePlayer._0024pce();
 		m_valueText.text = UIUtility.GetComplexChineseNumber(num);
 		m_valueText.SetActiveSafely(num != 0);
 		m_patternImage.enabled = num != 0;
-		int num2 = Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_Home);
-		bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_HomeAuto, _1: false);
-		m_xianLingEntryButton.SetActiveSafely(flag && GameStaticVar.gamePlayer._0024mbe());
+		int num2 = Singleton<RedPointSystem>.Instance._0024XPb(RedPointSystem.E_UIList.E_MAIN_Home);
+		bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_HomeAuto, p2: false);
+		m_xianLingEntryButton.SetActiveSafely(flag && GameStaticVar.gamePlayer._0024oce());
 		CommonUIStateController component = m_xianLingEntryButton.GetComponent<CommonUIStateController>();
 		if (flag)
 		{
-			bool flag2 = GameStaticVar.gamePlayer._0024lbe().IsAutoDataFull();
+			bool flag2 = GameStaticVar.gamePlayer._0024nce().IsAutoDataFull();
 			m_redMark.SetActiveSafely(num2 > 0 && !flag2);
 			component.SetToUIStateExtra(flag2 ? "Full" : "Normal");
 		}
 		else
 		{
-			m_redMark.SetActiveSafely(_1: false);
+			m_redMark.SetActiveSafely(p2: false);
 			component.SetToUIStateExtra("Lock");
 		}
 	}
@@ -108,12 +108,12 @@ public sealed class HomeMainUIController : UIControllerBase
 		m_campTipObj = null;
 		if (m_campTipsRoot != null)
 		{
-			bool  = false;
-			bool _2 = false;
-			DialogueShowTypeEnum tipType = CampMapTask.GetTipType(ref , ref _2);
+			bool p = false;
+			bool p2 = false;
+			DialogueShowTypeEnum tipType = CampMapTask.GetTipType(ref p, ref p2);
 			for (int i = 0; i < m_campTipsRoot.transform.childCount; i++)
 			{
-				m_campTipsRoot.transform.GetChild(i).SetActiveSafely(_1: false);
+				m_campTipsRoot.transform.GetChild(i).SetActiveSafely(p2: false);
 			}
 			Transform campTipObj = null;
 			switch (tipType)
@@ -125,12 +125,12 @@ public sealed class HomeMainUIController : UIControllerBase
 				campTipObj = m_campTipsRoot.transform.Find("Branch");
 				break;
 			default:
-				if ()
+				if (p)
 				{
 					campTipObj = m_campTipsRoot.transform.Find("Food");
 					break;
 				}
-				if (_2)
+				if (p2)
 				{
 					campTipObj = m_campTipsRoot.transform.Find("Shrine_1");
 					break;
@@ -158,7 +158,7 @@ public sealed class HomeMainUIController : UIControllerBase
 	{
 		if (m_campButton != null)
 		{
-			m_campButton.GetComponent<RedPointComponent>()._0024Fpb();
+			m_campButton.GetComponent<RedPointComponent>()._0024nPb();
 		}
 		if (!(m_campTipObj != null))
 		{
@@ -167,38 +167,38 @@ public sealed class HomeMainUIController : UIControllerBase
 		CommonUIStateController uiState = m_campTipObj.GetComponent<CommonUIStateController>();
 		if (uiState != null)
 		{
-			uiState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+			uiState.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 			{
 				uiState.SetToUIStateExtra("Standby");
 			});
 		}
 		else
 		{
-			m_campTipObj.SetActiveSafely(_1: true);
+			m_campTipObj.SetActiveSafely(p2: true);
 		}
 	}
 
-	public void Tick(float _1, Camera _1)
+	public void Tick(float p1, Camera p2)
 	{
 		foreach (HomeBuildingItemUIController item in m_itemPool.GetList())
 		{
-			item.Tick(_1, _1);
+			item.Tick(p1, p2);
 		}
 	}
 
-	public void ShowBuildSign(List<BuildingSlotSetting> _1, Camera _1)
+	public void ShowBuildSign(List<BuildingSlotSetting> p1, Camera p2)
 	{
 		m_itemPool.Deactive();
-		foreach (BuildingSlotSetting item in _1)
+		foreach (BuildingSlotSetting item in p1)
 		{
 			if (HomeUtility.CanShowBuildSign(item.BuildType))
 			{
-				bool _2 = false;
-				HomeBuildingItemUIController homeBuildingItemUIController = m_itemPool.Allocate(out _2);
+				bool p3 = false;
+				HomeBuildingItemUIController homeBuildingItemUIController = m_itemPool.Allocate(out p3);
 				homeBuildingItemUIController.name = $"{m_centerSignGroup.gameObject.name}({item.BuildType.ToString()})";
 				homeBuildingItemUIController.ShowItem(item);
-				homeBuildingItemUIController.Tick(0f, _1);
-				if (_2)
+				homeBuildingItemUIController.Tick(0f, p2);
+				if (p3)
 				{
 					homeBuildingItemUIController.EventOnItemClick += OnEventOnItemClick;
 				}
@@ -206,9 +206,9 @@ public sealed class HomeMainUIController : UIControllerBase
 		}
 	}
 
-	private void OnEventOnItemClick(HomeBuildingType _1)
+	private void OnEventOnItemClick(HomeBuildingType p1)
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_Click, _1);
+		Singleton<EventManager>.Instance._0024BOb(EventID.HomeBuilding_Click, p1);
 	}
 
 	protected override void OnBindFiledsCompleted()

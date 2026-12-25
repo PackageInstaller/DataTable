@@ -7,28 +7,28 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiJourneyMilestoneItem
 {
 	[CompilerGenerated]
-	private TianDiJourneyMilestoneType _0024guA;
+	private TianDiJourneyMilestoneType _0024zuA;
 
 	[CompilerGenerated]
-	private DateTime _0024GuA;
+	private DateTime _0024ZuA;
 
 	[CompilerGenerated]
-	private int _0024huA;
+	private int _0024aUA;
 
 	[CompilerGenerated]
-	private int _0024HuA;
+	private int _0024AUA;
 
 	public TianDiJourneyMilestoneType MilestoneItemType
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024guA;
+			return _0024zuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024guA = value;
+			_0024zuA = value;
 		}
 	}
 
@@ -37,12 +37,12 @@ public class TianDiJourneyMilestoneItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024GuA;
+			return _0024ZuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GuA = value;
+			_0024ZuA = value;
 		}
 	}
 
@@ -51,12 +51,12 @@ public class TianDiJourneyMilestoneItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024huA;
+			return _0024aUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024huA = value;
+			_0024aUA = value;
 		}
 	}
 
@@ -65,60 +65,60 @@ public class TianDiJourneyMilestoneItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024HuA;
+			return _0024AUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HuA = value;
+			_0024AUA = value;
 		}
 	}
 
-	public virtual void _0024rid(TianDiJourneyMilestoneItem _1)
+	public virtual void _0024tjd(TianDiJourneyMilestoneItem p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			MilestoneItemType = _1.MilestoneItemType;
-			ReachTime = _1.ReachTime;
-			KeyId = _1.KeyId;
-			Value = _1.Value;
+			MilestoneItemType = p1.MilestoneItemType;
+			ReachTime = p1.ReachTime;
+			KeyId = p1.KeyId;
+			Value = p1.Value;
 		}
 	}
 
-	public virtual bool _0024Rid(TianDiJourneyMilestoneItem _1)
+	public virtual bool _0024Tjd(TianDiJourneyMilestoneItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (MilestoneItemType != _1.MilestoneItemType)
+		if (MilestoneItemType != p1.MilestoneItemType)
 		{
 			return false;
 		}
-		if (KeyId != _1.KeyId)
+		if (KeyId != p1.KeyId)
 		{
 			return false;
 		}
-		if (Value != _1.Value)
+		if (Value != p1.Value)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public virtual int _0024sid(TianDiJourneyMilestoneItem _1)
+	public virtual int _0024ujd(TianDiJourneyMilestoneItem p1)
 	{
-		if (ReachTime != _1.ReachTime)
+		if (ReachTime != p1.ReachTime)
 		{
-			return ReachTime.CompareTo(_1.ReachTime);
+			return ReachTime.CompareTo(p1.ReachTime);
 		}
-		if (MilestoneItemType != _1.MilestoneItemType)
+		if (MilestoneItemType != p1.MilestoneItemType)
 		{
-			return MilestoneItemType.CompareTo(_1.MilestoneItemType);
+			return MilestoneItemType.CompareTo(p1.MilestoneItemType);
 		}
-		if (KeyId != _1.KeyId)
+		if (KeyId != p1.KeyId)
 		{
-			return KeyId.CompareTo(_1.KeyId);
+			return KeyId.CompareTo(p1.KeyId);
 		}
 		return 0;
 	}

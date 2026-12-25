@@ -55,19 +55,19 @@ public class SpringMusicResultUIController : UIControllerBase
 
 	public UIProcess CreateShowUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateHideUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void SetTitle(MusicalEvaluateType _1)
+	public void SetTitle(MusicalEvaluateType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case MusicalEvaluateType.MusicalEvaluateType_Excellent:
 			m_titleStateGroup.SetToUIStateExtra("SSR");
@@ -82,9 +82,9 @@ public class SpringMusicResultUIController : UIControllerBase
 			m_titleStateGroup.SetToUIStateExtra("R");
 			break;
 		}
-		m_titleStateGroup.transform.Find("SSR").gameObject.SetActiveSafely(_1 == MusicalEvaluateType.MusicalEvaluateType_Excellent);
-		m_titleStateGroup.transform.Find("SR").gameObject.SetActiveSafely(_1 == MusicalEvaluateType.MusicalEvaluateType_Perfect);
-		m_titleStateGroup.transform.Find("R").gameObject.SetActiveSafely(_1 == MusicalEvaluateType.MusicalEvaluateType_Good || _1 == MusicalEvaluateType.MusicalEvaluateType_Miss);
+		m_titleStateGroup.transform.Find("SSR").gameObject.SetActiveSafely(p1 == MusicalEvaluateType.MusicalEvaluateType_Excellent);
+		m_titleStateGroup.transform.Find("SR").gameObject.SetActiveSafely(p1 == MusicalEvaluateType.MusicalEvaluateType_Perfect);
+		m_titleStateGroup.transform.Find("R").gameObject.SetActiveSafely(p1 == MusicalEvaluateType.MusicalEvaluateType_Good || p1 == MusicalEvaluateType.MusicalEvaluateType_Miss);
 	}
 
 	protected override void OnBindFiledsCompleted()

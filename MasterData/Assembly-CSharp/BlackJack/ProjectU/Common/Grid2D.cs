@@ -7,163 +7,163 @@ namespace BlackJack.ProjectU.Common;
 
 public struct Grid2D : IEquatable<Grid2D>
 {
-	private static Grid2D _0024DaA = new Grid2D(-1, -1);
+	private static Grid2D _0024VaA = new Grid2D(-1, -1);
 
 	public int m_x;
 
 	public int m_y;
 
-	private static readonly Grid2D _0024eaA = new Grid2D(0, 0);
+	private static readonly Grid2D _0024waA = new Grid2D(0, 0);
 
-	private static readonly Grid2D _0024EaA = new Grid2D(0, 1);
+	private static readonly Grid2D _0024WaA = new Grid2D(0, 1);
 
-	private static readonly Grid2D _0024faA = new Grid2D(0, -1);
+	private static readonly Grid2D _0024xaA = new Grid2D(0, -1);
 
-	private static readonly Grid2D _0024FaA = new Grid2D(1, 0);
+	private static readonly Grid2D _0024XaA = new Grid2D(1, 0);
 
-	private static readonly Grid2D _0024gaA = new Grid2D(-1, 0);
+	private static readonly Grid2D _0024yaA = new Grid2D(-1, 0);
 
-	public static Grid2D Null => _0024DaA;
+	public static Grid2D Null => _0024VaA;
 
-	public static Grid2D Zero => _0024eaA;
+	public static Grid2D Zero => _0024waA;
 
-	public static Grid2D UnitUp => _0024EaA;
+	public static Grid2D UnitUp => _0024WaA;
 
-	public static Grid2D UnitDown => _0024faA;
+	public static Grid2D UnitDown => _0024xaA;
 
-	public static Grid2D UnitRight => _0024FaA;
+	public static Grid2D UnitRight => _0024XaA;
 
-	public static Grid2D UnitLeft => _0024gaA;
+	public static Grid2D UnitLeft => _0024yaA;
 
 	public int X => m_x;
 
 	public int Y => m_y;
 
-	public Grid2D(Grid2D _1)
+	public Grid2D(Grid2D p1)
 	{
-		m_x = _1.m_x;
-		m_y = _1.m_y;
+		m_x = p1.m_x;
+		m_y = p1.m_y;
 	}
 
-	public Grid2D(int _1, int _1)
+	public Grid2D(int p1, int p2)
 	{
-		m_x = _1;
-		m_y = _1;
+		m_x = p1;
+		m_y = p2;
 	}
 
-	public Grid2D(int _1)
+	public Grid2D(int p1)
 	{
-		m_x = _1 / 100;
-		m_y = _1 % 100;
+		m_x = p1 / 100;
+		m_y = p1 % 100;
 	}
 
-	public void _0024XEb(int _1, int _1)
+	public void _0024DFb(int p1, int p2)
 	{
-		m_x = _1;
-		m_y = _1;
+		m_x = p1;
+		m_y = p2;
 	}
 
-	public int _0024yEb()
+	public int _0024eFb()
 	{
 		return m_x * 100 + m_y;
 	}
 
-	public static Grid2D _0024YEb(Grid2D _1, Grid2D _1)
+	public static Grid2D _0024EFb(Grid2D p1, Grid2D p2)
 	{
-		return new Grid2D(_1.m_x + _1.m_x, _1.m_y + _1.m_y);
+		return new Grid2D(p1.m_x + p2.m_x, p1.m_y + p2.m_y);
 	}
 
-	public static Grid2D _0024zEb(Grid2D _1, Grid2D _1)
+	public static Grid2D _0024fFb(Grid2D p1, Grid2D p2)
 	{
-		return new Grid2D(_1.m_x - _1.m_x, _1.m_y - _1.m_y);
+		return new Grid2D(p1.m_x - p2.m_x, p1.m_y - p2.m_y);
 	}
 
-	public static Grid2D _0024ZEb(Grid2D _1, int _1)
+	public static Grid2D _0024FFb(Grid2D p1, int p2)
 	{
-		return new Grid2D(_1.m_x * _1, _1.m_y * _1);
+		return new Grid2D(p1.m_x * p2, p1.m_y * p2);
 	}
 
-	public static int _0024afb(Grid2D _1, Grid2D _1)
+	public static int _0024gFb(Grid2D p1, Grid2D p2)
 	{
-		return Math.Abs(_1.m_x - _1.m_x) + Math.Abs(_1.m_y - _1.m_y);
+		return Math.Abs(p1.m_x - p2.m_x) + Math.Abs(p1.m_y - p2.m_y);
 	}
 
-	public static float _0024Afb(Grid2D _1, Grid2D _1)
+	public static float _0024GFb(Grid2D p1, Grid2D p2)
 	{
-		int num = _1.m_x - _1.m_x;
-		int num2 = _1.m_y - _1.m_y;
+		int num = p1.m_x - p2.m_x;
+		int num2 = p1.m_y - p2.m_y;
 		return (float)Math.Sqrt(num * num + num2 * num2);
 	}
 
 	[SpecialName]
-	public static bool _0024bfb(Grid2D _1, Grid2D _1)
+	public static bool _0024hFb(Grid2D p1, Grid2D p2)
 	{
-		if (_1.m_x == _1.m_x)
+		if (p1.m_x == p2.m_x)
 		{
-			return _1.m_y == _1.m_y;
+			return p1.m_y == p2.m_y;
 		}
 		return false;
 	}
 
 	[SpecialName]
-	public static bool _0024Bfb(Grid2D _1, Grid2D _1)
+	public static bool _0024HFb(Grid2D p1, Grid2D p2)
 	{
-		if (_1.m_x == _1.m_x)
+		if (p1.m_x == p2.m_x)
 		{
-			return _1.m_y != _1.m_y;
+			return p1.m_y != p2.m_y;
 		}
 		return true;
 	}
 
-	public static bool _0024cfb(Grid2D _1, Grid2D _1)
+	public static bool _0024iFb(Grid2D p1, Grid2D p2)
 	{
-		if (_1.m_x != _1.m_x)
+		if (p1.m_x != p2.m_x)
 		{
-			return _1.m_y == _1.m_y;
+			return p1.m_y == p2.m_y;
 		}
 		return true;
 	}
 
-	public static List<Grid2D> _0024Cfb(Grid2D _1, Grid2D _1)
+	public static List<Grid2D> _0024IFb(Grid2D p1, Grid2D p2)
 	{
 		List<Grid2D> list = new List<Grid2D>();
-		if (!_0024cfb(_1, _1) || _0024bfb(_1, _1))
+		if (!_0024iFb(p1, p2) || _0024hFb(p1, p2))
 		{
 			return list;
 		}
-		if (_1.m_x == _1.m_x)
+		if (p1.m_x == p2.m_x)
 		{
-			int num = Math.Min(_1.m_y, _1.m_y);
-			int num2 = Math.Max(_1.m_y, _1.m_y);
+			int num = Math.Min(p1.m_y, p2.m_y);
+			int num2 = Math.Max(p1.m_y, p2.m_y);
 			for (int i = num + 1; i < num2; i++)
 			{
-				list.Add(new Grid2D(_1.m_x, i));
+				list.Add(new Grid2D(p1.m_x, i));
 			}
 		}
-		else if (_1.m_y == _1.m_y)
+		else if (p1.m_y == p2.m_y)
 		{
-			int num3 = Math.Min(_1.m_x, _1.m_x);
-			int num4 = Math.Max(_1.m_x, _1.m_x);
+			int num3 = Math.Min(p1.m_x, p2.m_x);
+			int num4 = Math.Max(p1.m_x, p2.m_x);
 			for (int j = num3 + 1; j < num4; j++)
 			{
-				list.Add(new Grid2D(j, _1.m_y));
+				list.Add(new Grid2D(j, p1.m_y));
 			}
 		}
 		return list;
 	}
 
-	public static bool _0024dfb(Grid2D _1, Grid2D _1, Grid2D _1, Grid2D _1)
+	public static bool _0024jFb(Grid2D p1, Grid2D p2, Grid2D p3, Grid2D p4)
 	{
-		if (_0024bfb(_1, _1) || _0024bfb(_1, _1))
+		if (_0024hFb(p1, p2) || _0024hFb(p3, p4))
 		{
 			return false;
 		}
-		if (!_0024cfb(_1, _1) || !_0024cfb(_1, _1))
+		if (!_0024iFb(p1, p2) || !_0024iFb(p3, p4))
 		{
 			return false;
 		}
-		Grid2D grid2D = _0024Efb(_1, _1);
-		Grid2D grid2D2 = _0024Efb(_1, _1);
+		Grid2D grid2D = _0024KFb(p2, p1);
+		Grid2D grid2D2 = _0024KFb(p4, p3);
 		if (grid2D.m_x == 0)
 		{
 			if (grid2D.m_y > 0 && grid2D2.m_y > 0)
@@ -189,39 +189,39 @@ public struct Grid2D : IEquatable<Grid2D>
 		return false;
 	}
 
-	public static bool _0024Dfb(Grid2D _1, Grid2D _1, Grid2D _1)
+	public static bool _0024JFb(Grid2D p1, Grid2D p2, Grid2D p3)
 	{
-		if (_0024bfb(_1, _1))
+		if (_0024hFb(p1, p2))
 		{
 			return false;
 		}
-		if (_1.m_x != 0 && _1.m_y != 0)
+		if (p3.m_x != 0 && p3.m_y != 0)
 		{
 			return false;
 		}
-		if (!_0024cfb(_1, _1))
+		if (!_0024iFb(p1, p2))
 		{
 			return false;
 		}
-		Grid2D grid2D = _0024Efb(_1, _1);
+		Grid2D grid2D = _0024KFb(p2, p1);
 		if (grid2D.m_x == 0)
 		{
-			if (grid2D.m_y > 0 && _1.m_y > 0)
+			if (grid2D.m_y > 0 && p3.m_y > 0)
 			{
 				return true;
 			}
-			if (grid2D.m_y < 0 && _1.m_y < 0)
+			if (grid2D.m_y < 0 && p3.m_y < 0)
 			{
 				return true;
 			}
 		}
 		if (grid2D.m_y == 0)
 		{
-			if (grid2D.m_x > 0 && _1.m_x > 0)
+			if (grid2D.m_x > 0 && p3.m_x > 0)
 			{
 				return true;
 			}
-			if (grid2D.m_x < 0 && _1.m_x < 0)
+			if (grid2D.m_x < 0 && p3.m_x < 0)
 			{
 				return true;
 			}
@@ -230,29 +230,29 @@ public struct Grid2D : IEquatable<Grid2D>
 	}
 
 	[SpecialName]
-	public static Grid2D _0024efb(Grid2D _1, Grid2D _1)
+	public static Grid2D _0024kFb(Grid2D p1, Grid2D p2)
 	{
-		return new Grid2D(_1.m_x + _1.m_x, _1.m_y + _1.m_y);
+		return new Grid2D(p1.m_x + p2.m_x, p1.m_y + p2.m_y);
 	}
 
 	[SpecialName]
-	public static Grid2D _0024Efb(Grid2D _1, Grid2D _1)
+	public static Grid2D _0024KFb(Grid2D p1, Grid2D p2)
 	{
-		return new Grid2D(_1.m_x - _1.m_x, _1.m_y - _1.m_y);
+		return new Grid2D(p1.m_x - p2.m_x, p1.m_y - p2.m_y);
 	}
 
-	public static Grid2D _0024ffb(float _1, float _1)
+	public static Grid2D _0024lFb(float p1, float p2)
 	{
-		int num = (int)Math.Round(_1);
-		int num2 = (int)Math.Round(_1);
-		return new Grid2D(num, num2);
+		int p3 = (int)Math.Round(p1);
+		int p4 = (int)Math.Round(p2);
+		return new Grid2D(p3, p4);
 	}
 
-	public static Grid2D _0024Ffb(Grid2D _1, Grid2D _1, float _1)
+	public static Grid2D _0024LFb(Grid2D p1, Grid2D p2, float p3)
 	{
-		float num = (float)_1.m_x + (float)(_1.m_x - _1.m_x) * _1;
-		float num2 = (float)_1.m_y + (float)(_1.m_y - _1.m_y) * _1;
-		return _0024ffb(num, num2);
+		float p4 = (float)p1.m_x + (float)(p2.m_x - p1.m_x) * p3;
+		float p5 = (float)p1.m_y + (float)(p2.m_y - p1.m_y) * p3;
+		return _0024lFb(p4, p5);
 	}
 
 	public override string ToString()
@@ -265,9 +265,9 @@ public struct Grid2D : IEquatable<Grid2D>
 		return m_x.GetHashCode() ^ (m_y.GetHashCode() << 13);
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is Grid2D grid2D))
+		if (!(p1 is Grid2D grid2D))
 		{
 			return false;
 		}
@@ -278,61 +278,61 @@ public struct Grid2D : IEquatable<Grid2D>
 		return false;
 	}
 
-	public bool Equals(Grid2D _1)
+	public bool Equals(Grid2D p1)
 	{
-		if (m_x == _1.m_x)
+		if (m_x == p1.m_x)
 		{
-			return m_y == _1.m_y;
+			return m_y == p1.m_y;
 		}
 		return false;
 	}
 
-	public static bool _0024gfb(string _1, out Grid2D _1)
+	public static bool _0024mFb(string p1, out Grid2D p2)
 	{
-		_1 = Null;
-		string[] array = _1.Split(',');
+		p2 = Null;
+		string[] array = p1.Split(',');
 		if (array.Length != 2)
 		{
 			return false;
 		}
-		if (!int.TryParse(array[0], out _1.m_x))
+		if (!int.TryParse(array[0], out p2.m_x))
 		{
 			return false;
 		}
-		if (!int.TryParse(array[1], out _1.m_y))
+		if (!int.TryParse(array[1], out p2.m_y))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static int _0024Gfb(int _1, int _1)
+	public static int _0024MFb(int p1, int p2)
 	{
-		return _1 * 1000 + _1;
+		return p1 * 1000 + p2;
 	}
 
-	public static int _0024hfb(Grid2D _1)
+	public static int _0024nFb(Grid2D p1)
 	{
-		return _1.m_x * 1000 + _1.m_y;
+		return p1.m_x * 1000 + p1.m_y;
 	}
 
-	public static BattleDir? _0024Hfb(Grid2D _1, Grid2D _1)
+	public static BattleDir? _0024NFb(Grid2D p1, Grid2D p2)
 	{
-		if (_0024bfb(_1, _1))
+		if (_0024hFb(p1, p2))
 		{
 			return null;
 		}
-		if (_1.m_x == _1.m_x)
+		if (p1.m_x == p2.m_x)
 		{
-			if (_1.m_y > _1.m_y)
+			if (p1.m_y > p2.m_y)
 			{
 				return BattleDir.BattleDir_Down;
 			}
 			return BattleDir.BattleDir_Up;
 		}
-		if (_1.m_y == _1.m_y)
+		if (p1.m_y == p2.m_y)
 		{
-			if (_1.m_x > _1.m_x)
+			if (p1.m_x > p2.m_x)
 			{
 				return BattleDir.BattleDir_Left;
 			}
@@ -341,33 +341,33 @@ public struct Grid2D : IEquatable<Grid2D>
 		return null;
 	}
 
-	public BattleDir _0024ifb(Grid2D _1)
+	public BattleDir _0024oFb(Grid2D p1)
 	{
-		if (m_x == _1.m_x && m_y == _1.m_y)
+		if (m_x == p1.m_x && m_y == p1.m_y)
 		{
 			return BattleDir.BattleDir_Up;
 		}
-		if (m_x == _1.m_x)
+		if (m_x == p1.m_x)
 		{
-			if (m_y > _1.m_y)
+			if (m_y > p1.m_y)
 			{
 				return BattleDir.BattleDir_Down;
 			}
 			return BattleDir.BattleDir_Up;
 		}
-		if (m_y == _1.m_y)
+		if (m_y == p1.m_y)
 		{
-			if (m_x > _1.m_x)
+			if (m_x > p1.m_x)
 			{
 				return BattleDir.BattleDir_Left;
 			}
 			return BattleDir.BattleDir_Right;
 		}
-		if (m_x > _1.m_x)
+		if (m_x > p1.m_x)
 		{
 			return BattleDir.BattleDir_Up;
 		}
-		if (m_y > _1.m_y)
+		if (m_y > p1.m_y)
 		{
 			return BattleDir.BattleDir_Up;
 		}

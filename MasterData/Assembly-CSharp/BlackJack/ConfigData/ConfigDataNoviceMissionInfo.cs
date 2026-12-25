@@ -88,14 +88,14 @@ public sealed class ConfigDataNoviceMissionInfo : IMessage<ConfigDataNoviceMissi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataNoviceMissionInfo(ConfigDataNoviceMissionInfo _1)
+	public ConfigDataNoviceMissionInfo(ConfigDataNoviceMissionInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		AcceptQuest_ = _1.AcceptQuest_.Clone();
-		ActivateTime_ = _1.ActivateTime_;
-		DeactivateTime_ = _1.DeactivateTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		AcceptQuest_ = p1.AcceptQuest_.Clone();
+		ActivateTime_ = p1.ActivateTime_;
+		DeactivateTime_ = p1.DeactivateTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataNoviceMissionInfo : IMessage<ConfigDataNoviceMissi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataNoviceMissionInfo);
+		return Equals(p1 as ConfigDataNoviceMissionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataNoviceMissionInfo _1)
+	public bool Equals(ConfigDataNoviceMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!AcceptQuest_.Equals(_1.AcceptQuest_))
+		if (!AcceptQuest_.Equals(p1.AcceptQuest_))
 		{
 			return false;
 		}
-		if (ActivateTime != _1.ActivateTime)
+		if (ActivateTime != p1.ActivateTime)
 		{
 			return false;
 		}
-		if (DeactivateTime != _1.DeactivateTime)
+		if (DeactivateTime != p1.DeactivateTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataNoviceMissionInfo : IMessage<ConfigDataNoviceMissi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		AcceptQuest_.WriteTo(_1, _repeated_AcceptQuest_codec);
+		AcceptQuest_.WriteTo(p1, _repeated_AcceptQuest_codec);
 		if (ActivateTime != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ActivateTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ActivateTime);
 		}
 		if (DeactivateTime != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DeactivateTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DeactivateTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,20 +220,20 @@ public sealed class ConfigDataNoviceMissionInfo : IMessage<ConfigDataNoviceMissi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataNoviceMissionInfo _1)
+	public void MergeFrom(ConfigDataNoviceMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (AcceptQuest_ == CommonFields.DefaultInts)
 		{
 			AcceptQuest_ = CommonFields.TempInts;
-			AcceptQuest_.Add(_1.AcceptQuest_);
+			AcceptQuest_.Add(p1.AcceptQuest_);
 			if (AcceptQuest_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -245,39 +245,39 @@ public sealed class ConfigDataNoviceMissionInfo : IMessage<ConfigDataNoviceMissi
 		}
 		else
 		{
-			AcceptQuest_.Add(_1.AcceptQuest_);
+			AcceptQuest_.Add(p1.AcceptQuest_);
 		}
-		if (_1.ActivateTime != 0)
+		if (p1.ActivateTime != 0)
 		{
-			ActivateTime = _1.ActivateTime;
+			ActivateTime = p1.ActivateTime;
 		}
-		if (_1.DeactivateTime != 0)
+		if (p1.DeactivateTime != 0)
 		{
-			DeactivateTime = _1.DeactivateTime;
+			DeactivateTime = p1.DeactivateTime;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (AcceptQuest_ == CommonFields.DefaultInts)
 				{
 					AcceptQuest_ = CommonFields.TempInts;
-					AcceptQuest_.AddEntriesFrom(_1, _repeated_AcceptQuest_codec);
+					AcceptQuest_.AddEntriesFrom(p1, _repeated_AcceptQuest_codec);
 					if (AcceptQuest_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -289,14 +289,14 @@ public sealed class ConfigDataNoviceMissionInfo : IMessage<ConfigDataNoviceMissi
 				}
 				else
 				{
-					AcceptQuest_.AddEntriesFrom(_1, _repeated_AcceptQuest_codec);
+					AcceptQuest_.AddEntriesFrom(p1, _repeated_AcceptQuest_codec);
 				}
 				break;
 			case 32u:
-				ActivateTime = _1.ReadInt32();
+				ActivateTime = p1.ReadInt32();
 				break;
 			case 40u:
-				DeactivateTime = _1.ReadInt32();
+				DeactivateTime = p1.ReadInt32();
 				break;
 			}
 		}

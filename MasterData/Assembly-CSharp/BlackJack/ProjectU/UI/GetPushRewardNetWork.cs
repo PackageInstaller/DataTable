@@ -37,10 +37,10 @@ public class GetPushRewardNetWork : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGetPushRewardAck(int _1, List<BagItem> _1)
+	private void OnGetPushRewardAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		m_rewards = _1;
+		Result = p1;
+		m_rewards = p2;
 		OnTransactionComplete();
 	}
 }

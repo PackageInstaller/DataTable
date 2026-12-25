@@ -49,32 +49,32 @@ public class TianDiJourneyItemGDTribulationBoss : TianDiJourneyUIDetailItemBase
 		m_detailBtn.OnClick.AddListener(OnDetailBtnClick);
 	}
 
-	public override void UpdateView(TianDiJourneyMilestoneItem _1)
+	public override void UpdateView(TianDiJourneyMilestoneItem p1)
 	{
-		UpdateTimeText(_1, m_timeTxt);
-		TianDiJourneyMilestoneItem_GDTribulationBoss tianDiJourneyMilestoneItem_GDTribulationBoss = _1 as TianDiJourneyMilestoneItem_GDTribulationBoss;
-		string text = "Normal";
-		m_stateCtrl.SetToUIStateExtra(text);
-		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1.KeyId);
+		UpdateTimeText(p1, m_timeTxt);
+		TianDiJourneyMilestoneItem_GDTribulationBoss tianDiJourneyMilestoneItem_GDTribulationBoss = p1 as TianDiJourneyMilestoneItem_GDTribulationBoss;
+		string p2 = "Normal";
+		m_stateCtrl.SetToUIStateExtra(p2);
+		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1.KeyId);
 		if (configDataGDTribulationEntryInfo != null)
 		{
-			string text2 = configDataGDTribulationEntryInfo.Name;
-			string arg = ((text2.Length > 0) ? text2.Substring(0, 1) : string.Empty);
+			string text = configDataGDTribulationEntryInfo.Name;
+			string arg = ((text.Length > 0) ? text.Substring(0, 1) : string.Empty);
 			string arg2;
-			if (text2.Length > 2)
+			if (text.Length > 2)
 			{
-				arg2 = text2.Substring(1, text2.Length - 2);
+				arg2 = text.Substring(1, text.Length - 2);
 			}
 			else
 			{
-				arg2 = ((text2.Length > 1) ? text2.Substring(1, text2.Length - 1) : text2);
+				arg2 = ((text.Length > 1) ? text.Substring(1, text.Length - 1) : text);
 			}
-			string arg3 = ((text2.Length > 2) ? text2.Substring(text2.Length - 1, 1) : string.Empty);
+			string arg3 = ((text.Length > 2) ? text.Substring(text.Length - 1, 1) : string.Empty);
 			m_text1.text = $"{arg}<size=45>{arg2}</size>{arg3}";
 			m_icon.sprite = AssetUtility.GetSprite(configDataGDTribulationEntryInfo.TianDiJourneyIcon2);
 			m_seasonTxt.text = configDataGDTribulationEntryInfo.ID.ToString();
 		}
-		m_completeRankText.text = ((tianDiJourneyMilestoneItem_GDTribulationBoss != null && tianDiJourneyMilestoneItem_GDTribulationBoss.Rank != int.MaxValue && tianDiJourneyMilestoneItem_GDTribulationBoss.Rank != 0) ? tianDiJourneyMilestoneItem_GDTribulationBoss.Rank.ToString() : ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeNoCondition));
+		m_completeRankText.text = ((tianDiJourneyMilestoneItem_GDTribulationBoss != null && tianDiJourneyMilestoneItem_GDTribulationBoss.Rank != int.MaxValue && tianDiJourneyMilestoneItem_GDTribulationBoss.Rank != 0) ? tianDiJourneyMilestoneItem_GDTribulationBoss.Rank.ToString() : ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeNoCondition));
 		m_completeScoreText.text = ((tianDiJourneyMilestoneItem_GDTribulationBoss != null) ? tianDiJourneyMilestoneItem_GDTribulationBoss.Score.ToString() : "0");
 	}
 

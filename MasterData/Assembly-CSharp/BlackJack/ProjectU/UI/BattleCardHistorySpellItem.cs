@@ -18,21 +18,21 @@ public class BattleCardHistorySpellItem : BattleCardHistoryItemUIBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void SetLinkTextEvent(Action<string, string> _1)
+	public void SetLinkTextEvent(Action<string, string> p1)
 	{
 		m_skillDecText.OnLinkClick.RemoveAllListeners();
 		m_skillDecText.OnLinkClick.AddListener((string arg, string arg2) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1(arg, arg2);
+				p1(arg, arg2);
 			}
 		});
 	}
 
-	public override void RefreshUI(CardRecord _1)
+	public override void RefreshUI(CardRecord p1)
 	{
-		base.RefreshUI(_1);
+		base.RefreshUI(p1);
 		m_desScrollView.ScrollToTop();
 		m_skillDecText.text = m_cardInstanceIfo.SpellCardConfig.EffectDesc;
 	}

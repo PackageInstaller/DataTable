@@ -122,16 +122,16 @@ public sealed class ConfigDataRiftReviewDifficultyInfo : IMessage<ConfigDataRift
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRiftReviewDifficultyInfo(ConfigDataRiftReviewDifficultyInfo _1)
+	public ConfigDataRiftReviewDifficultyInfo(ConfigDataRiftReviewDifficultyInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Difficulty_ = _1.Difficulty_;
-		RecommendLevel_ = _1.RecommendLevel_;
-		MaxReward_ = _1.MaxReward_.Clone();
-		TreasureBoxIconPath_ = _1.TreasureBoxIconPath_;
-		AchievementIconPath_ = _1.AchievementIconPath_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Difficulty_ = p1.Difficulty_;
+		RecommendLevel_ = p1.RecommendLevel_;
+		MaxReward_ = p1.MaxReward_.Clone();
+		TreasureBoxIconPath_ = p1.TreasureBoxIconPath_;
+		AchievementIconPath_ = p1.AchievementIconPath_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ConfigDataRiftReviewDifficultyInfo : IMessage<ConfigDataRift
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRiftReviewDifficultyInfo);
+		return Equals(p1 as ConfigDataRiftReviewDifficultyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRiftReviewDifficultyInfo _1)
+	public bool Equals(ConfigDataRiftReviewDifficultyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Difficulty != _1.Difficulty)
+		if (Difficulty != p1.Difficulty)
 		{
 			return false;
 		}
-		if (RecommendLevel != _1.RecommendLevel)
+		if (RecommendLevel != p1.RecommendLevel)
 		{
 			return false;
 		}
-		if (!MaxReward_.Equals(_1.MaxReward_))
+		if (!MaxReward_.Equals(p1.MaxReward_))
 		{
 			return false;
 		}
-		if (TreasureBoxIconPath != _1.TreasureBoxIconPath)
+		if (TreasureBoxIconPath != p1.TreasureBoxIconPath)
 		{
 			return false;
 		}
-		if (AchievementIconPath != _1.AchievementIconPath)
+		if (AchievementIconPath != p1.AchievementIconPath)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ConfigDataRiftReviewDifficultyInfo : IMessage<ConfigDataRift
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Difficulty != RiftChapterDifficult.RiftChapterDifficult_Normal)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Difficulty);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Difficulty);
 		}
 		if (RecommendLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RecommendLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RecommendLevel);
 		}
-		MaxReward_.WriteTo(_1, _repeated_MaxReward_codec);
+		MaxReward_.WriteTo(p1, _repeated_MaxReward_codec);
 		if (TreasureBoxIconPath.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(TreasureBoxIconPath);
+			p1.WriteRawTag(50);
+			p1.WriteString(TreasureBoxIconPath);
 		}
 		if (AchievementIconPath.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(AchievementIconPath);
+			p1.WriteRawTag(58);
+			p1.WriteString(AchievementIconPath);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,28 +290,28 @@ public sealed class ConfigDataRiftReviewDifficultyInfo : IMessage<ConfigDataRift
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRiftReviewDifficultyInfo _1)
+	public void MergeFrom(ConfigDataRiftReviewDifficultyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Difficulty != RiftChapterDifficult.RiftChapterDifficult_Normal)
+		if (p1.Difficulty != RiftChapterDifficult.RiftChapterDifficult_Normal)
 		{
-			Difficulty = _1.Difficulty;
+			Difficulty = p1.Difficulty;
 		}
-		if (_1.RecommendLevel != 0)
+		if (p1.RecommendLevel != 0)
 		{
-			RecommendLevel = _1.RecommendLevel;
+			RecommendLevel = p1.RecommendLevel;
 		}
 		if (MaxReward_ == CommonFields.DefaultRiftShowRewards)
 		{
 			MaxReward_ = CommonFields.TempRiftShowRewards;
-			MaxReward_.Add(_1.MaxReward_);
+			MaxReward_.Add(p1.MaxReward_);
 			if (MaxReward_.Count != 0)
 			{
 				CommonFields.TempRiftShowRewards = new RepeatedField<RiftShowReward>();
@@ -323,44 +323,44 @@ public sealed class ConfigDataRiftReviewDifficultyInfo : IMessage<ConfigDataRift
 		}
 		else
 		{
-			MaxReward_.Add(_1.MaxReward_);
+			MaxReward_.Add(p1.MaxReward_);
 		}
-		if (_1.TreasureBoxIconPath.Length != 0)
+		if (p1.TreasureBoxIconPath.Length != 0)
 		{
-			TreasureBoxIconPath = _1.TreasureBoxIconPath;
+			TreasureBoxIconPath = p1.TreasureBoxIconPath;
 		}
-		if (_1.AchievementIconPath.Length != 0)
+		if (p1.AchievementIconPath.Length != 0)
 		{
-			AchievementIconPath = _1.AchievementIconPath;
+			AchievementIconPath = p1.AchievementIconPath;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Difficulty_ = (RiftChapterDifficult)_1.ReadEnum();
+				Difficulty_ = (RiftChapterDifficult)p1.ReadEnum();
 				break;
 			case 32u:
-				RecommendLevel = _1.ReadInt32();
+				RecommendLevel = p1.ReadInt32();
 				break;
 			case 42u:
 				if (MaxReward_ == CommonFields.DefaultRiftShowRewards)
 				{
 					MaxReward_ = CommonFields.TempRiftShowRewards;
-					MaxReward_.AddEntriesFrom(_1, _repeated_MaxReward_codec);
+					MaxReward_.AddEntriesFrom(p1, _repeated_MaxReward_codec);
 					if (MaxReward_.Count != 0)
 					{
 						CommonFields.TempRiftShowRewards = new RepeatedField<RiftShowReward>();
@@ -372,14 +372,14 @@ public sealed class ConfigDataRiftReviewDifficultyInfo : IMessage<ConfigDataRift
 				}
 				else
 				{
-					MaxReward_.AddEntriesFrom(_1, _repeated_MaxReward_codec);
+					MaxReward_.AddEntriesFrom(p1, _repeated_MaxReward_codec);
 				}
 				break;
 			case 50u:
-				TreasureBoxIconPath = string.Intern(_1.ReadString());
+				TreasureBoxIconPath = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				AchievementIconPath = string.Intern(_1.ReadString());
+				AchievementIconPath = string.Intern(p1.ReadString());
 				break;
 			}
 		}

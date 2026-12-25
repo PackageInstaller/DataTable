@@ -176,9 +176,9 @@ public sealed class ConfigDataBattleActorRiderInfo : IMessage<ConfigDataBattleAc
 	[DebuggerNonUserCode]
 	public RepeatedField<int> GetOffRiderAttachBufList => GetOffRiderAttachBufList_;
 
-	public static ConfigDataBattleActorRiderInfo GetCharacterBattleActorRiderInfo(int _1)
+	public static ConfigDataBattleActorRiderInfo GetCharacterBattleActorRiderInfo(int p1)
 	{
-		ConfigDataCharacterRiderInfo configDataCharacterRiderInfo = ConfigDataLoader.Instance.GetConfigDataCharacterRiderInfo(_1);
+		ConfigDataCharacterRiderInfo configDataCharacterRiderInfo = ConfigDataLoader.Instance.GetConfigDataCharacterRiderInfo(p1);
 		if (configDataCharacterRiderInfo == null)
 		{
 			return null;
@@ -186,9 +186,9 @@ public sealed class ConfigDataBattleActorRiderInfo : IMessage<ConfigDataBattleAc
 		return ConfigDataLoader.Instance.GetConfigDataBattleActorRiderInfo(configDataCharacterRiderInfo.RiderId);
 	}
 
-	public static int GetCharacterMaxShiLevel(int _1)
+	public static int GetCharacterMaxShiLevel(int p1)
 	{
-		return GetCharacterBattleActorRiderInfo(_1)?.MaxShiLevel ?? 1;
+		return GetCharacterBattleActorRiderInfo(p1)?.MaxShiLevel ?? 1;
 	}
 
 	[DebuggerNonUserCode]
@@ -197,20 +197,20 @@ public sealed class ConfigDataBattleActorRiderInfo : IMessage<ConfigDataBattleAc
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleActorRiderInfo(ConfigDataBattleActorRiderInfo _1)
+	public ConfigDataBattleActorRiderInfo(ConfigDataBattleActorRiderInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RiderBufId_ = _1.RiderBufId_;
-		ShiBufId_ = _1.ShiBufId_;
-		InitShiLevel_ = _1.InitShiLevel_;
-		MaxShiLevel_ = _1.MaxShiLevel_;
-		MoveLengthToGetShiInRider_ = _1.MoveLengthToGetShiInRider_;
-		RemoveShiInRiderWhenAttacked_ = _1.RemoveShiInRiderWhenAttacked_;
-		MoveLengthToGetShiInNoRider_ = _1.MoveLengthToGetShiInNoRider_;
-		GetOnRiderAttachBufList_ = _1.GetOnRiderAttachBufList_.Clone();
-		GetOffRiderAttachBufList_ = _1.GetOffRiderAttachBufList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RiderBufId_ = p1.RiderBufId_;
+		ShiBufId_ = p1.ShiBufId_;
+		InitShiLevel_ = p1.InitShiLevel_;
+		MaxShiLevel_ = p1.MaxShiLevel_;
+		MoveLengthToGetShiInRider_ = p1.MoveLengthToGetShiInRider_;
+		RemoveShiInRiderWhenAttacked_ = p1.RemoveShiInRiderWhenAttacked_;
+		MoveLengthToGetShiInNoRider_ = p1.MoveLengthToGetShiInNoRider_;
+		GetOnRiderAttachBufList_ = p1.GetOnRiderAttachBufList_.Clone();
+		GetOffRiderAttachBufList_ = p1.GetOffRiderAttachBufList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -220,63 +220,63 @@ public sealed class ConfigDataBattleActorRiderInfo : IMessage<ConfigDataBattleAc
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleActorRiderInfo);
+		return Equals(p1 as ConfigDataBattleActorRiderInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleActorRiderInfo _1)
+	public bool Equals(ConfigDataBattleActorRiderInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (RiderBufId != _1.RiderBufId)
+		if (RiderBufId != p1.RiderBufId)
 		{
 			return false;
 		}
-		if (ShiBufId != _1.ShiBufId)
+		if (ShiBufId != p1.ShiBufId)
 		{
 			return false;
 		}
-		if (InitShiLevel != _1.InitShiLevel)
+		if (InitShiLevel != p1.InitShiLevel)
 		{
 			return false;
 		}
-		if (MaxShiLevel != _1.MaxShiLevel)
+		if (MaxShiLevel != p1.MaxShiLevel)
 		{
 			return false;
 		}
-		if (MoveLengthToGetShiInRider != _1.MoveLengthToGetShiInRider)
+		if (MoveLengthToGetShiInRider != p1.MoveLengthToGetShiInRider)
 		{
 			return false;
 		}
-		if (RemoveShiInRiderWhenAttacked != _1.RemoveShiInRiderWhenAttacked)
+		if (RemoveShiInRiderWhenAttacked != p1.RemoveShiInRiderWhenAttacked)
 		{
 			return false;
 		}
-		if (MoveLengthToGetShiInNoRider != _1.MoveLengthToGetShiInNoRider)
+		if (MoveLengthToGetShiInNoRider != p1.MoveLengthToGetShiInNoRider)
 		{
 			return false;
 		}
-		if (!GetOnRiderAttachBufList_.Equals(_1.GetOnRiderAttachBufList_))
+		if (!GetOnRiderAttachBufList_.Equals(p1.GetOnRiderAttachBufList_))
 		{
 			return false;
 		}
-		if (!GetOffRiderAttachBufList_.Equals(_1.GetOffRiderAttachBufList_))
+		if (!GetOffRiderAttachBufList_.Equals(p1.GetOffRiderAttachBufList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -331,53 +331,53 @@ public sealed class ConfigDataBattleActorRiderInfo : IMessage<ConfigDataBattleAc
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (RiderBufId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RiderBufId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RiderBufId);
 		}
 		if (ShiBufId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ShiBufId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ShiBufId);
 		}
 		if (InitShiLevel != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(InitShiLevel);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(InitShiLevel);
 		}
 		if (MaxShiLevel != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MaxShiLevel);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MaxShiLevel);
 		}
 		if (MoveLengthToGetShiInRider != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(MoveLengthToGetShiInRider);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(MoveLengthToGetShiInRider);
 		}
 		if (RemoveShiInRiderWhenAttacked != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(RemoveShiInRiderWhenAttacked);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(RemoveShiInRiderWhenAttacked);
 		}
 		if (MoveLengthToGetShiInNoRider != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(MoveLengthToGetShiInNoRider);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(MoveLengthToGetShiInNoRider);
 		}
-		GetOnRiderAttachBufList_.WriteTo(_1, _repeated_GetOnRiderAttachBufList_codec);
-		GetOffRiderAttachBufList_.WriteTo(_1, _repeated_GetOffRiderAttachBufList_codec);
+		GetOnRiderAttachBufList_.WriteTo(p1, _repeated_GetOnRiderAttachBufList_codec);
+		GetOffRiderAttachBufList_.WriteTo(p1, _repeated_GetOffRiderAttachBufList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -427,48 +427,48 @@ public sealed class ConfigDataBattleActorRiderInfo : IMessage<ConfigDataBattleAc
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleActorRiderInfo _1)
+	public void MergeFrom(ConfigDataBattleActorRiderInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.RiderBufId != 0)
+		if (p1.RiderBufId != 0)
 		{
-			RiderBufId = _1.RiderBufId;
+			RiderBufId = p1.RiderBufId;
 		}
-		if (_1.ShiBufId != 0)
+		if (p1.ShiBufId != 0)
 		{
-			ShiBufId = _1.ShiBufId;
+			ShiBufId = p1.ShiBufId;
 		}
-		if (_1.InitShiLevel != 0)
+		if (p1.InitShiLevel != 0)
 		{
-			InitShiLevel = _1.InitShiLevel;
+			InitShiLevel = p1.InitShiLevel;
 		}
-		if (_1.MaxShiLevel != 0)
+		if (p1.MaxShiLevel != 0)
 		{
-			MaxShiLevel = _1.MaxShiLevel;
+			MaxShiLevel = p1.MaxShiLevel;
 		}
-		if (_1.MoveLengthToGetShiInRider != 0)
+		if (p1.MoveLengthToGetShiInRider != 0)
 		{
-			MoveLengthToGetShiInRider = _1.MoveLengthToGetShiInRider;
+			MoveLengthToGetShiInRider = p1.MoveLengthToGetShiInRider;
 		}
-		if (_1.RemoveShiInRiderWhenAttacked != 0)
+		if (p1.RemoveShiInRiderWhenAttacked != 0)
 		{
-			RemoveShiInRiderWhenAttacked = _1.RemoveShiInRiderWhenAttacked;
+			RemoveShiInRiderWhenAttacked = p1.RemoveShiInRiderWhenAttacked;
 		}
-		if (_1.MoveLengthToGetShiInNoRider != 0)
+		if (p1.MoveLengthToGetShiInNoRider != 0)
 		{
-			MoveLengthToGetShiInNoRider = _1.MoveLengthToGetShiInNoRider;
+			MoveLengthToGetShiInNoRider = p1.MoveLengthToGetShiInNoRider;
 		}
 		if (GetOnRiderAttachBufList_ == CommonFields.DefaultInts)
 		{
 			GetOnRiderAttachBufList_ = CommonFields.TempInts;
-			GetOnRiderAttachBufList_.Add(_1.GetOnRiderAttachBufList_);
+			GetOnRiderAttachBufList_.Add(p1.GetOnRiderAttachBufList_);
 			if (GetOnRiderAttachBufList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -480,12 +480,12 @@ public sealed class ConfigDataBattleActorRiderInfo : IMessage<ConfigDataBattleAc
 		}
 		else
 		{
-			GetOnRiderAttachBufList_.Add(_1.GetOnRiderAttachBufList_);
+			GetOnRiderAttachBufList_.Add(p1.GetOnRiderAttachBufList_);
 		}
 		if (GetOffRiderAttachBufList_ == CommonFields.DefaultInts)
 		{
 			GetOffRiderAttachBufList_ = CommonFields.TempInts;
-			GetOffRiderAttachBufList_.Add(_1.GetOffRiderAttachBufList_);
+			GetOffRiderAttachBufList_.Add(p1.GetOffRiderAttachBufList_);
 			if (GetOffRiderAttachBufList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -497,52 +497,52 @@ public sealed class ConfigDataBattleActorRiderInfo : IMessage<ConfigDataBattleAc
 		}
 		else
 		{
-			GetOffRiderAttachBufList_.Add(_1.GetOffRiderAttachBufList_);
+			GetOffRiderAttachBufList_.Add(p1.GetOffRiderAttachBufList_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				RiderBufId = _1.ReadInt32();
+				RiderBufId = p1.ReadInt32();
 				break;
 			case 32u:
-				ShiBufId = _1.ReadInt32();
+				ShiBufId = p1.ReadInt32();
 				break;
 			case 40u:
-				InitShiLevel = _1.ReadInt32();
+				InitShiLevel = p1.ReadInt32();
 				break;
 			case 48u:
-				MaxShiLevel = _1.ReadInt32();
+				MaxShiLevel = p1.ReadInt32();
 				break;
 			case 56u:
-				MoveLengthToGetShiInRider = _1.ReadInt32();
+				MoveLengthToGetShiInRider = p1.ReadInt32();
 				break;
 			case 64u:
-				RemoveShiInRiderWhenAttacked = _1.ReadInt32();
+				RemoveShiInRiderWhenAttacked = p1.ReadInt32();
 				break;
 			case 72u:
-				MoveLengthToGetShiInNoRider = _1.ReadInt32();
+				MoveLengthToGetShiInNoRider = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
 				if (GetOnRiderAttachBufList_ == CommonFields.DefaultInts)
 				{
 					GetOnRiderAttachBufList_ = CommonFields.TempInts;
-					GetOnRiderAttachBufList_.AddEntriesFrom(_1, _repeated_GetOnRiderAttachBufList_codec);
+					GetOnRiderAttachBufList_.AddEntriesFrom(p1, _repeated_GetOnRiderAttachBufList_codec);
 					if (GetOnRiderAttachBufList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -554,7 +554,7 @@ public sealed class ConfigDataBattleActorRiderInfo : IMessage<ConfigDataBattleAc
 				}
 				else
 				{
-					GetOnRiderAttachBufList_.AddEntriesFrom(_1, _repeated_GetOnRiderAttachBufList_codec);
+					GetOnRiderAttachBufList_.AddEntriesFrom(p1, _repeated_GetOnRiderAttachBufList_codec);
 				}
 				break;
 			case 88u:
@@ -562,7 +562,7 @@ public sealed class ConfigDataBattleActorRiderInfo : IMessage<ConfigDataBattleAc
 				if (GetOffRiderAttachBufList_ == CommonFields.DefaultInts)
 				{
 					GetOffRiderAttachBufList_ = CommonFields.TempInts;
-					GetOffRiderAttachBufList_.AddEntriesFrom(_1, _repeated_GetOffRiderAttachBufList_codec);
+					GetOffRiderAttachBufList_.AddEntriesFrom(p1, _repeated_GetOffRiderAttachBufList_codec);
 					if (GetOffRiderAttachBufList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -574,7 +574,7 @@ public sealed class ConfigDataBattleActorRiderInfo : IMessage<ConfigDataBattleAc
 				}
 				else
 				{
-					GetOffRiderAttachBufList_.AddEntriesFrom(_1, _repeated_GetOffRiderAttachBufList_codec);
+					GetOffRiderAttachBufList_.AddEntriesFrom(p1, _repeated_GetOffRiderAttachBufList_codec);
 				}
 				break;
 			}

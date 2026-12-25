@@ -59,9 +59,9 @@ public sealed class CampMonsterManualUIControl : UIControllerBase
 
 	public event Action<DiaryUIMode> EventOnShowPanel;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -73,9 +73,9 @@ public sealed class CampMonsterManualUIControl : UIControllerBase
 
 	public void RefreshTipUI()
 	{
-		bool flag = m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Memory, out var );
+		bool flag = m_playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_Memory, out var p);
 		m_memoryTipBtn.SetActiveSafely(!flag);
-		flag = m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Achievement, out );
+		flag = m_playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_Achievement, out p);
 		m_achTipBtn.SetActiveSafely(!flag);
 	}
 
@@ -84,18 +84,18 @@ public sealed class CampMonsterManualUIControl : UIControllerBase
 		m_curChapter = null;
 	}
 
-	public void SetDialogBg(bool _1)
+	public void SetDialogBg(bool p1)
 	{
-		m_dialogImage.SetActiveSafely(_1);
+		m_dialogImage.SetActiveSafely(p1);
 	}
 
-	public void InitToggle(DiaryUIMode _1)
+	public void InitToggle(DiaryUIMode p1)
 	{
-		if (_1 == DiaryUIMode.Chapter)
+		if (p1 == DiaryUIMode.Chapter)
 		{
 			m_chapterToggle.isOn = true;
 		}
-		if (_1 == DiaryUIMode.Memory)
+		if (p1 == DiaryUIMode.Memory)
 		{
 			m_memoryToggle.isOn = true;
 		}
@@ -110,7 +110,7 @@ public sealed class CampMonsterManualUIControl : UIControllerBase
 		m_achToggle.onValueChanged.AddListener(OnAchCb);
 		m_memoryToggle.onValueChanged.AddListener(OnMemoryCb);
 		m_chapterItemPool.Setup(m_chapterItemObj, m_chapterContent);
-		m_chapterItemObj.SetActiveSafely(_1: false);
+		m_chapterItemObj.SetActiveSafely(p2: false);
 		m_achTipBtn.onClick.AddListener(() =>
 		{
 		});
@@ -128,39 +128,39 @@ public sealed class CampMonsterManualUIControl : UIControllerBase
 		}
 	}
 
-	private void OnChapterCb(bool _1)
+	private void OnChapterCb(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			SetToggleMode(DiaryUIMode.Chapter);
 		}
 	}
 
-	private void OnMemoryCb(bool _1)
+	private void OnMemoryCb(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			SetToggleMode(DiaryUIMode.Memory);
 		}
 	}
 
-	private void OnAchCb(bool _1)
+	private void OnAchCb(bool p1)
 	{
 	}
 
-	private void SetToggleMode(DiaryUIMode _1)
+	private void SetToggleMode(DiaryUIMode p1)
 	{
 		if (EventOnShowPanel != null)
 		{
-			EventOnShowPanel(_1);
+			EventOnShowPanel(p1);
 		}
 	}
 
-	private void OnShowFunTip(DiaryUIMode _1)
+	private void OnShowFunTip(DiaryUIMode p1)
 	{
-		if (_1 == DiaryUIMode.Memory)
+		if (p1 == DiaryUIMode.Memory)
 		{
-			if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Memory, out var _))
+			if (!m_playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_Memory, out var _))
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Memory);
 			}
@@ -177,39 +177,39 @@ public sealed class CampMonsterManualUIControl : UIControllerBase
 		foreach (KeyValuePair<int, ConfigDataWayPointChapterInfo> item in ConfigDataLoader.Instance.GetAllConfigDataWayPointChapterInfo())
 		{
 			ConfigDataWayPointChapterInfo value = item.Value;
-			bool  = false;
-			if (m_playerContext.GamePlayer._0024cLD(value.ID))
+			bool p = false;
+			if (m_playerContext.GamePlayer._0024eMD(value.ID))
 			{
-				CampDiaryChapterItemUIController campDiaryChapterItemUIController = m_chapterItemPool.Allocate(out );
-				if ()
+				CampDiaryChapterItemUIController campDiaryChapterItemUIController = m_chapterItemPool.Allocate(out p);
+				if (p)
 				{
 					campDiaryChapterItemUIController.EventOnClock += OnChapterItemClick;
 				}
 				campDiaryChapterItemUIController.ShowView(value);
-				campDiaryChapterItemUIController.SetSelect(_1: false);
+				campDiaryChapterItemUIController.SetSelect(p1: false);
 			}
 		}
 	}
 
-	private void OnChapterItemClick(CampDiaryChapterItemUIController _1)
+	private void OnChapterItemClick(CampDiaryChapterItemUIController p1)
 	{
 		foreach (CampDiaryChapterItemUIController item in m_chapterItemPool.GetList())
 		{
-			item.SetSelect(_1: false);
+			item.SetSelect(p1: false);
 		}
 		if (m_curChapter == null)
 		{
-			_1.SetSelect(_1: true);
-			m_curChapter = _1;
+			p1.SetSelect(p1: true);
+			m_curChapter = p1;
 		}
-		else if (_1 == m_curChapter)
+		else if (p1 == m_curChapter)
 		{
 			m_curChapter = null;
 		}
 		else
 		{
-			_1.SetSelect(_1: true);
-			m_curChapter = _1;
+			p1.SetSelect(p1: true);
+			m_curChapter = p1;
 		}
 	}
 

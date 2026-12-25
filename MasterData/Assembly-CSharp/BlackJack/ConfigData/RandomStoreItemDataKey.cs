@@ -6,10 +6,10 @@ public class RandomStoreItemDataKey
 
 	public int LevelZoneId { get; set; }
 
-	public RandomStoreItemDataKey(int _1, int _1)
+	public RandomStoreItemDataKey(int p1, int p2)
 	{
-		StoreId = _1;
-		LevelZoneId = _1;
+		StoreId = p1;
+		LevelZoneId = p2;
 	}
 
 	public override int GetHashCode()
@@ -17,9 +17,9 @@ public class RandomStoreItemDataKey
 		return (StoreId << 24) | LevelZoneId;
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		RandomStoreItemDataKey randomStoreItemDataKey = _1 as RandomStoreItemDataKey;
+		RandomStoreItemDataKey randomStoreItemDataKey = p1 as RandomStoreItemDataKey;
 		if (StoreId == randomStoreItemDataKey.StoreId && LevelZoneId == randomStoreItemDataKey.LevelZoneId)
 		{
 			return true;

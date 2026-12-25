@@ -4,60 +4,60 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompFormationSetupRelicBattle : BattleCompFormationSetup4SinglePlayer
 {
-	private readonly IRelicBattleEnv _0024BS;
+	private readonly IRelicBattleEnv _0024LS;
 
-	public BattleCompFormationSetupRelicBattle(IBattleCompOwner _1, List<PlayerTeamBattleFormationInfo> _1, uint _1, IRelicBattleEnv _1)
-		: base(_1, _1, _1)
+	public BattleCompFormationSetupRelicBattle(IBattleCompOwner p1, List<PlayerTeamBattleFormationInfo> p2, uint p3, IRelicBattleEnv p4)
+		: base(p1, p2, p3)
 	{
-		_0024BS = _1;
+		_0024LS = p4;
 	}
 
-	protected override bool _0024JXC(int _1, BattleGrid _1, out int _1)
+	protected override bool _0024kYC(int p1, BattleGrid p2, out int p3)
 	{
-		Grid2D grid2D = _0024BS._0024yfd();
-		if (Grid2D._0024bfb(_1._0024DH(), grid2D) && !_0024BS._0024Zfd(_1))
+		Grid2D p4 = _0024LS._0024aGd();
+		if (Grid2D._0024hFb(p2._0024DH(), p4) && !_0024LS._0024BGd(p1))
 		{
-			_1 = 15308;
+			p3 = 15308;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public override bool _0024SXC(ControllerId _1, out int _1)
+	public override bool _0024tYC(ControllerId p1, out int p2)
 	{
-		if (!base._0024SXC(_1, out _1))
+		if (!base._0024tYC(p1, out p2))
 		{
 			return false;
 		}
-		Grid2D grid2D = _0024BS._0024yfd();
-		BattleGrid battleGrid = m_compMap._0024AeC(grid2D);
+		Grid2D p3 = _0024LS._0024aGd();
+		BattleGrid battleGrid = m_compMap._0024wEC(p3);
 		if (battleGrid != null)
 		{
-			_0024BS._0024zfd(battleGrid._0024JH());
+			_0024LS._0024bGd(battleGrid._0024JH());
 		}
 		return true;
 	}
 
-	public override bool _0024tXC(ControllerId _1, out int _1)
+	public override bool _0024TYC(ControllerId p1, out int p2)
 	{
-		if (!base._0024tXC(_1, out _1))
+		if (!base._0024TYC(p1, out p2))
 		{
 			return false;
 		}
-		Grid2D grid2D = _0024BS._0024yfd();
-		BattleGrid battleGrid = m_compMap._0024AeC(grid2D);
+		Grid2D p3 = _0024LS._0024aGd();
+		BattleGrid battleGrid = m_compMap._0024wEC(p3);
 		if (battleGrid == null)
 		{
-			_1 = 1014;
+			p2 = 1014;
 			return false;
 		}
 		if (battleGrid._0024JH() == null)
 		{
-			_1 = 15309;
+			p2 = 15309;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 }

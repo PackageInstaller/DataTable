@@ -95,10 +95,10 @@ public class CharacterWeaponFaBaoItemUIController : UIControllerBase
 		}
 	}
 
-	public void Refresh(CharacterWeaponUseFaBaoUIController.FaBaoUIData _1, StaticActor _1)
+	public void Refresh(CharacterWeaponUseFaBaoUIController.FaBaoUIData p1, StaticActor p2)
 	{
-		m_data = _1;
-		m_forActor = _1;
+		m_data = p1;
+		m_forActor = p2;
 		UpdateData();
 		RefreshFaBao();
 		RefreshSlots();
@@ -111,7 +111,7 @@ public class CharacterWeaponFaBaoItemUIController : UIControllerBase
 		{
 			for (int i = 0; i < m_slotCtrls.Length; i++)
 			{
-				m_slotCtrls[i].SetSelect(_1: false);
+				m_slotCtrls[i].SetSelect(p1: false);
 			}
 		}
 		else
@@ -137,64 +137,64 @@ public class CharacterWeaponFaBaoItemUIController : UIControllerBase
 
 	private void RefreshSlots()
 	{
-		bool flag = m_data != null && FaBaoUtility.IsFaBaoFuMoForCareerOk(m_data.fabaoId, m_forActor);
+		bool p = m_data != null && FaBaoUtility.IsFaBaoFuMoForCareerOk(m_data.fabaoId, m_forActor);
 		for (int i = 0; i < m_slotCtrls.Length; i++)
 		{
 			if (i < m_slotDatas.Count)
 			{
-				m_slotCtrls[i].Refresh(m_slotDatas.get_Item(i), flag);
+				m_slotCtrls[i].Refresh(m_slotDatas.get_Item(i), p);
 			}
 			else
 			{
-				m_slotCtrls[i].Refresh(null, flag);
+				m_slotCtrls[i].Refresh(null, p);
 			}
 		}
 	}
 
-	private void ScrollCellIndex(int _1)
+	private void ScrollCellIndex(int p1)
 	{
-		m_itemIndex = _1;
+		m_itemIndex = p1;
 		if (EventOnItemUpdate != null)
 		{
 			EventOnItemUpdate(this);
 		}
 	}
 
-	private void OnFaBaoIconClick(UIControllerBase _1)
+	private void OnFaBaoIconClick(UIControllerBase p1)
 	{
 		UpdateSelectSlot(FaBaoId, -1);
 		ShowFaBaoTip(0);
 	}
 
-	private void OnEventSlotClick(CharacterWeaponFaBaoItemSlotUIController _1)
+	private void OnEventSlotClick(CharacterWeaponFaBaoItemSlotUIController p1)
 	{
-		if (_1.Index >= 0 && _1.Index < m_slotDatas.Count)
+		if (p1.Index >= 0 && p1.Index < m_slotDatas.Count)
 		{
-			if (m_slotDatas.get_Item(_1.Index).state != FaBaoFuMoSlotState.Locked)
+			if (m_slotDatas.get_Item(p1.Index).state != FaBaoFuMoSlotState.Locked)
 			{
-				UpdateSelectSlot(FaBaoId, _1.Index);
-				ShowFaBaoTip(GetSlotId(_1.Index));
+				UpdateSelectSlot(FaBaoId, p1.Index);
+				ShowFaBaoTip(GetSlotId(p1.Index));
 			}
 		}
 		else
 		{
-			UpdateSelectSlot(FaBaoId, _1.Index);
-			ShowFaBaoTip(GetSlotId(_1.Index));
+			UpdateSelectSlot(FaBaoId, p1.Index);
+			ShowFaBaoTip(GetSlotId(p1.Index));
 		}
 	}
 
-	private void OnEventSlotAddClick(CharacterWeaponFaBaoItemSlotUIController _1)
+	private void OnEventSlotAddClick(CharacterWeaponFaBaoItemSlotUIController p1)
 	{
-		UpdateSelectSlot(FaBaoId, _1.Index);
-		ShowFaBaoTip(GetSlotId(_1.Index));
+		UpdateSelectSlot(FaBaoId, p1.Index);
+		ShowFaBaoTip(GetSlotId(p1.Index));
 	}
 
-	private void OnEventSlotClearClick(CharacterWeaponFaBaoItemSlotUIController _1)
+	private void OnEventSlotClearClick(CharacterWeaponFaBaoItemSlotUIController p1)
 	{
-		UpdateSelectSlot(FaBaoId, _1.Index);
+		UpdateSelectSlot(FaBaoId, p1.Index);
 		if (EventOnCharUnuseFaBao != null)
 		{
-			int slotId = GetSlotId(_1.Index);
+			int slotId = GetSlotId(p1.Index);
 			FaBaoActor faBaoActor = fabaoActor;
 			int arg = faBaoActor?.FaBaoEnchantSlotGetEnchantEx(slotId) ?? 0;
 			EventOnCharUnuseFaBao(arg, faBaoActor, slotId);
@@ -205,16 +205,16 @@ public class CharacterWeaponFaBaoItemUIController : UIControllerBase
 	{
 		for (int i = 1; i < 3; i++)
 		{
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_slotPrefab, transform);
-			m_slotCtrls[i] = CreateSlotCtrl(gameObject, i);
+			GameObject p = GameObjectInstanteUtil.Instantiate(m_slotPrefab, transform);
+			m_slotCtrls[i] = CreateSlotCtrl(p, i);
 		}
 		m_slotCtrls[0] = CreateSlotCtrl(m_slotPrefab, 0);
 	}
 
-	private CharacterWeaponFaBaoItemSlotUIController CreateSlotCtrl(GameObject _1, int _1)
+	private CharacterWeaponFaBaoItemSlotUIController CreateSlotCtrl(GameObject p1, int p2)
 	{
-		CharacterWeaponFaBaoItemSlotUIController characterWeaponFaBaoItemSlotUIController = GameObjectUtility.AddControllerToGameObject<CharacterWeaponFaBaoItemSlotUIController>(_1);
-		characterWeaponFaBaoItemSlotUIController.Init(_1);
+		CharacterWeaponFaBaoItemSlotUIController characterWeaponFaBaoItemSlotUIController = GameObjectUtility.AddControllerToGameObject<CharacterWeaponFaBaoItemSlotUIController>(p1);
+		characterWeaponFaBaoItemSlotUIController.Init(p2);
 		characterWeaponFaBaoItemSlotUIController.EventOnClick += OnEventSlotClick;
 		characterWeaponFaBaoItemSlotUIController.EventOnAddClick += OnEventSlotAddClick;
 		characterWeaponFaBaoItemSlotUIController.EventOnClearClick += OnEventSlotClearClick;
@@ -233,12 +233,12 @@ public class CharacterWeaponFaBaoItemUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateSelectSlot(int _1, int _1)
+	private void UpdateSelectSlot(int p1, int p2)
 	{
-		if (_1 != CharacterWeaponUseFaBaoUIController.s_selectedFaBaoId || _1 != CharacterWeaponUseFaBaoUIController.s_selectedFaBaoSlotIndex)
+		if (p1 != CharacterWeaponUseFaBaoUIController.s_selectedFaBaoId || p2 != CharacterWeaponUseFaBaoUIController.s_selectedFaBaoSlotIndex)
 		{
-			CharacterWeaponUseFaBaoUIController.s_selectedFaBaoId = _1;
-			CharacterWeaponUseFaBaoUIController.s_selectedFaBaoSlotIndex = _1;
+			CharacterWeaponUseFaBaoUIController.s_selectedFaBaoId = p1;
+			CharacterWeaponUseFaBaoUIController.s_selectedFaBaoSlotIndex = p2;
 			if (EventOnRefreshSelectSlot != null)
 			{
 				EventOnRefreshSelectSlot();
@@ -246,19 +246,19 @@ public class CharacterWeaponFaBaoItemUIController : UIControllerBase
 		}
 	}
 
-	private void ShowFaBaoTip(int _1)
+	private void ShowFaBaoTip(int p1)
 	{
 		if (EventOnShowFaBaoTip != null && m_data != null && m_data.fabaoActor != null)
 		{
-			EventOnShowFaBaoTip(m_data.fabaoActor, _1);
+			EventOnShowFaBaoTip(m_data.fabaoActor, p1);
 		}
 	}
 
-	private int GetSlotId(int _1)
+	private int GetSlotId(int p1)
 	{
-		if (_1 >= 0 && _1 < m_slotDatas.Count)
+		if (p1 >= 0 && p1 < m_slotDatas.Count)
 		{
-			return m_slotDatas.get_Item(_1).slotId;
+			return m_slotDatas.get_Item(p1).slotId;
 		}
 		return 0;
 	}

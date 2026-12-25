@@ -42,18 +42,18 @@ public class BattleRelicBattleMissionUICtrl : UIControllerBase
 		m_blackBGButton.onClick.AddListener(OnCloseClick);
 	}
 
-	public void ShowOrHideUI(bool _1, int _1, Action _1)
+	public void ShowOrHideUI(bool p1, int p2, Action p3)
 	{
 		TriggerEndAction();
-		if (!_1)
+		if (!p1)
 		{
-			m_mainStateCtrl.SetToUIStateExtra("Close", false, false);
+			m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 			return;
 		}
-		m_endAction = _1;
-		m_mainStateCtrl.SetToUIStateExtra("Show", false, false);
-		ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(_1);
-		ConfigDataRelicBattleAchieveEffectInfo configDataRelicBattleAchieveEffectInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleAchieveEffectInfo(_1);
+		m_endAction = p3;
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
+		ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(p2);
+		ConfigDataRelicBattleAchieveEffectInfo configDataRelicBattleAchieveEffectInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleAchieveEffectInfo(p2);
 		if (configDataRelicBattleAchieveEffectInfo != null)
 		{
 			m_nameText.SetTextSafely(configDataBattleAchievementInfo.Name);
@@ -68,7 +68,7 @@ public class BattleRelicBattleMissionUICtrl : UIControllerBase
 
 	private void OnCloseClick()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", false, false);
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 		TriggerEndAction();
 	}
 

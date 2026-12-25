@@ -37,10 +37,10 @@ public class HomeXianLinFunItemCtrl : UIControllerBase
 
 	public HomeBuildingState BuildState => m_homeBuilding.GetState(GameStaticVar.playerContext.GetCurrServerTime());
 
-	public void ShowItem(HomeBuilding _1)
+	public void ShowItem(HomeBuilding p1)
 	{
-		m_buildingType = _1.GetBuildingType();
-		m_homeBuilding = _1;
+		m_buildingType = p1.GetBuildingType();
+		m_homeBuilding = p1;
 		ShowInternal();
 	}
 
@@ -64,7 +64,7 @@ public class HomeXianLinFunItemCtrl : UIControllerBase
 		m_numText.text = UIUtility.GetComplexChineseNumber(m_homeBuilding.GetLevel());
 		m_numText.SetActiveSafely(m_homeBuilding.GetLevel() > 0);
 		m_homeBuilding.GetConfig().GetLevelConfInfo(m_homeBuilding.GetLevel());
-		if (BuildState == HomeBuildingState.LevelUpTimeEnd || GameStaticVar.gamePlayer._0024abe(m_homeBuilding.GetId(), out var _))
+		if (BuildState == HomeBuildingState.LevelUpTimeEnd || GameStaticVar.gamePlayer._0024cce(m_homeBuilding.GetId(), out var _))
 		{
 			m_ctrl.SetToUIStateExtra("Level0");
 		}

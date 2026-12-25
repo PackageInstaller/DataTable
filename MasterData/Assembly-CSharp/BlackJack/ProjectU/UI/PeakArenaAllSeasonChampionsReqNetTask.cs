@@ -34,10 +34,10 @@ public class PeakArenaAllSeasonChampionsReqNetTask : PeakArenaNetTaskBase<PeakAr
 		return false;
 	}
 
-	private void OnPeakArenaAllSeasonChampionsAck(int _1, List<PeakArenaChampionInfo> _1)
+	private void OnPeakArenaAllSeasonChampionsAck(int p1, List<PeakArenaChampionInfo> p2)
 	{
-		Result = _1;
-		Champions = _1;
+		Result = p1;
+		Champions = p2;
 		OnTransactionComplete();
 	}
 }

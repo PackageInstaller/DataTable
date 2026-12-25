@@ -7,31 +7,31 @@ public class BattleActorCompSkill4HuanShou : BattleActorCompSkill4Char
 {
 	protected BattleActorCompAction4HuanShou m_compAction4HuanShou;
 
-	public BattleActorCompSkill4HuanShou(IBattleActorCompOwner _1)
-		: base(_1)
+	public BattleActorCompSkill4HuanShou(IBattleActorCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		m_compAction4HuanShou = ((IBattleActorCharCompOwner)m_owner)._0024OsC() as BattleActorCompAction4HuanShou;
+		m_compAction4HuanShou = ((IBattleActorCharCompOwner)m_owner)._0024ntC() as BattleActorCompAction4HuanShou;
 		return true;
 	}
 
-	public override bool _0024whC(int _1, out int _1, List<int> _1 = null)
+	public override bool _0024siC(int p1, out int p2, List<int> p3 = null)
 	{
-		if (!base._0024whC(_1, out _1, _1))
+		if (!base._0024siC(p1, out p2, p3))
 		{
 			return false;
 		}
-		ConfigDataHuanShouSkillInfo configDataHuanShouSkillInfo = ConfigDataLoader.Instance.GetConfigDataHuanShouSkillInfo(_1);
-		if (configDataHuanShouSkillInfo != null && m_compAction4HuanShou._0024Hz() < configDataHuanShouSkillInfo.SkillActionPoint)
+		ConfigDataHuanShouSkillInfo configDataHuanShouSkillInfo = ConfigDataLoader.Instance.GetConfigDataHuanShouSkillInfo(p1);
+		if (configDataHuanShouSkillInfo != null && m_compAction4HuanShou._0024Lz() < configDataHuanShouSkillInfo.SkillActionPoint)
 		{
-			_1 = 13658;
+			p2 = 13658;
 			return false;
 		}
 		return true;

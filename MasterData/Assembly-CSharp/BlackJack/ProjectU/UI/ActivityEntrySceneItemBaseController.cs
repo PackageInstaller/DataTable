@@ -15,15 +15,15 @@ public abstract class ActivityEntrySceneItemBaseController : UIControllerBase
 
 	private bool bUpdateImm;
 
-	public virtual void UpdateItemPos(float _1, Camera _1, GameObject _1, float _1)
+	public virtual void UpdateItemPos(float p1, Camera p2, GameObject p3, float p4)
 	{
-		m_bindObject = _1;
+		m_bindObject = p3;
 		if (!m_bindObject)
 		{
 			return;
 		}
 		Vector3 vector;
-		if (_1 != 0f)
+		if (p1 != 0f)
 		{
 			float num = 0.02f;
 			float num2 = 0.001f;
@@ -37,7 +37,7 @@ public abstract class ActivityEntrySceneItemBaseController : UIControllerBase
 						m_lerptimer = 0.2f;
 					}
 					vector = Vector3.Lerp(m_lastposition, m_bindObject.transform.position, 0.2f);
-					m_lerptimer -= _1;
+					m_lerptimer -= p1;
 				}
 				else
 				{
@@ -62,7 +62,7 @@ public abstract class ActivityEntrySceneItemBaseController : UIControllerBase
 			bUpdateImm = false;
 		}
 		m_lastposition = vector;
-		Vector3 position = _1.WorldToViewportPoint(vector);
+		Vector3 position = p2.WorldToViewportPoint(vector);
 		Camera componentInParent = gameObject.GetComponentInParent<Camera>();
 		if (!(componentInParent == null))
 		{

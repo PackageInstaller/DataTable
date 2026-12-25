@@ -67,36 +67,36 @@ public class SBSectBattleReportUIController : UIControllerBase
 		m_share2WorldChatBtn.OnClick.AddListener(OnShare2WorldChatBtnClick);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanelInfo(bool _1)
+	public void UpdatePanelInfo(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 			{
 				return;
 			}
 			m_reportLst.Clear();
-			m_reportLst.AddRange(projectUPlayerContext.GamePlayer._0024raD());
+			m_reportLst.AddRange(projectUPlayerContext.GamePlayer._0024tbD());
 			m_scroll.totalCount = m_reportLst.Count;
 			m_scroll.RefillCells();
 		}
 		else
 		{
 			float verticalNormalizedPosition = m_scroll.verticalNormalizedPosition;
-			m_scroll.RefillCells((!_1) ? m_scroll.StartItemIndex : 0, _1: false);
+			m_scroll.RefillCells((!p1) ? m_scroll.StartItemIndex : 0, p2: false);
 			m_scroll.verticalNormalizedPosition = verticalNormalizedPosition;
 		}
 		m_none.SetActiveSafely(m_reportLst.Count < 1);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		SBSectReportItemUIController sBSectReportItemUIController = GameObjectUtility.AddControllerToGameObject<SBSectReportItemUIController>(_1);
+		SBSectReportItemUIController sBSectReportItemUIController = GameObjectUtility.AddControllerToGameObject<SBSectReportItemUIController>(p2);
 		sBSectReportItemUIController.Init(sBSectReportItemUIController);
 		sBSectReportItemUIController.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(sBSectReportItemUIController.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnUIItemNeedFill));
 		sBSectReportItemUIController.ActionOnRevengeClick = OnRevengeClick;
@@ -104,35 +104,35 @@ public class SBSectBattleReportUIController : UIControllerBase
 		sBSectReportItemUIController.ActionOnShareClick = OnShareClick;
 	}
 
-	private void OnUIItemNeedFill(UIControllerBase _1)
+	private void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		SBSectReportItemUIController sBSectReportItemUIController = _1 as SBSectReportItemUIController;
+		SBSectReportItemUIController sBSectReportItemUIController = p1 as SBSectReportItemUIController;
 		sBSectReportItemUIController.UpdateView(m_reportLst.get_Item(m_reportLst.Count - 1 - sBSectReportItemUIController.ItemIndex));
 		Debug.Log("OnUIItemNeedFill " + sBSectReportItemUIController.ItemIndex);
 	}
 
-	private void OnRevengeClick(ulong _1)
+	private void OnRevengeClick(ulong p1)
 	{
 		if (ActionOnRevengeClick != null)
 		{
-			ActionOnRevengeClick(_1);
+			ActionOnRevengeClick(p1);
 		}
 	}
 
-	private void OnReplayClick(SBSectChallengeReportInfo _1, SBSectChallengeReportCityInfo _1)
+	private void OnReplayClick(SBSectChallengeReportInfo p1, SBSectChallengeReportCityInfo p2)
 	{
 		if (ActionOnReplayClick != null)
 		{
-			ActionOnReplayClick(_1, _1);
+			ActionOnReplayClick(p1, p2);
 		}
 	}
 
-	private void OnShareClick(SBSectChallengeReportInfo _1, SBSectChallengeReportCityInfo _1)
+	private void OnShareClick(SBSectChallengeReportInfo p1, SBSectChallengeReportCityInfo p2)
 	{
-		if (_1 != null && _1 != null)
+		if (p1 != null && p2 != null)
 		{
-			m_shareInstanceID = _1.Id;
-			m_cityReportID = _1.BattleReportId;
+			m_shareInstanceID = p1.Id;
+			m_cityReportID = p2.BattleReportId;
 			m_shareTipStateCtrl.SetToUIStateExtra("Show");
 		}
 	}
@@ -155,21 +155,21 @@ public class SBSectBattleReportUIController : UIControllerBase
 		ShareReport(m_shareInstanceID, m_cityReportID, SharePeakArenaRecordDestination.WorldChat);
 	}
 
-	private void ShareReport(ulong _1, ulong _1, SharePeakArenaRecordDestination _1)
+	private void ShareReport(ulong p1, ulong p2, SharePeakArenaRecordDestination p3)
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !PeakArenaBattleReportUIController.IsCanShareTo(_1))
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !PeakArenaBattleReportUIController.IsCanShareTo(p3))
 		{
 			return;
 		}
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectCityReportDailySharedLimit);
-		int num2 = projectUPlayerContext.GamePlayer._0024pde();
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SBSectCityReportDailySharedLimit);
+		int num2 = projectUPlayerContext.GamePlayer._0024Xee();
 		if (num2 < num)
 		{
-			MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaCommonTips_4), num - num2), () =>
+			MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaCommonTips_4), num - num2), () =>
 			{
 				if (ActionOnShareClick != null)
 				{
-					ActionOnShareClick(m_shareInstanceID, m_cityReportID, (int)_1);
+					ActionOnShareClick(m_shareInstanceID, m_cityReportID, (int)p3);
 				}
 			}, null);
 		}

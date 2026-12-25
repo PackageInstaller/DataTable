@@ -52,11 +52,11 @@ public class JiuRuProBossCollectionItemUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateCharInfo(int _1, int _1, int _1)
+	public void UpdateCharInfo(int p1, int p2, int p3)
 	{
-		m_charId1 = _1;
-		m_charId2 = _1;
-		m_affixId = _1;
+		m_charId1 = p1;
+		m_charId2 = p2;
+		m_affixId = p3;
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_charId1);
 		ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_charId2);
 		m_bossBtn1.onClick.AddListener(() =>
@@ -78,11 +78,11 @@ public class JiuRuProBossCollectionItemUICtrl : UIControllerBase
 		ActorSignCareerCtrl.SetInfo(configDataCharacterInfo2.ID, m_bossPropertyDummy2);
 	}
 
-	private void OnBossBtnClick(int _1)
+	private void OnBossBtnClick(int p1)
 	{
 		if (EventOnBossBtnClick != null)
 		{
-			EventOnBossBtnClick(_1);
+			EventOnBossBtnClick(p1);
 		}
 	}
 

@@ -59,12 +59,12 @@ public class MoziRoadRewardUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_rewardPool.EventOnPoolObjectCreated += OnRewardItemCreate;
 		m_rewardPool.CreatePools();
-		m_rewardPrefabObj.SetActiveSafely(_1: false);
+		m_rewardPrefabObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -73,41 +73,41 @@ public class MoziRoadRewardUIController : UIControllerBase
 		return m_rootStateCtrl.CheckCurrentUIState("Show");
 	}
 
-	public void UpdateSelfInfo(int _1)
+	public void UpdateSelfInfo(int p1)
 	{
-		m_selfScore = _1;
-		UIUtility.SetSelfPlayerHeadIcon(playerCtx.GamePlayer._0024wiD(), m_charImage, m_rarityImage, m_headFrameDummy);
-		m_levelText.text = playerCtx.GamePlayer._0024uiD().ToString();
-		m_scoreValueText.text = _1.ToString();
+		m_selfScore = p1;
+		UIUtility.SetSelfPlayerHeadIcon(playerCtx.GamePlayer._0024yjD(), m_charImage, m_rarityImage, m_headFrameDummy);
+		m_levelText.text = playerCtx.GamePlayer._0024wjD().ToString();
+		m_scoreValueText.text = p1.ToString();
 	}
 
-	public void UpdateListView(List<MoziRoadRewardItemData> _1, bool _1 = true)
+	public void UpdateListView(List<MoziRoadRewardItemData> p1, bool p2 = true)
 	{
-		m_rewardList = _1;
-		m_scrollView.totalCount = _1?.Count ?? 0;
-		m_scrollView.RefillCells((!_1) ? m_scrollView.StartItemIndex : 0, _1);
+		m_rewardList = p1;
+		m_scrollView.totalCount = p1?.Count ?? 0;
+		m_scrollView.RefillCells((!p2) ? m_scrollView.StartItemIndex : 0, p2);
 	}
 
-	private void OnRewardItemCreate(string _1, GameObject _1)
+	private void OnRewardItemCreate(string p1, GameObject p2)
 	{
-		MoziRoadRewardItemUIController moziRoadRewardItemUIController = GameObjectUtility.AddControllerToGameObject<MoziRoadRewardItemUIController>(_1);
+		MoziRoadRewardItemUIController moziRoadRewardItemUIController = GameObjectUtility.AddControllerToGameObject<MoziRoadRewardItemUIController>(p2);
 		moziRoadRewardItemUIController.EventOnUIItemUpdate = OnRewardItemUpdate;
 		moziRoadRewardItemUIController.EventOnGetBtnClick = OnRewardGetBtnClick;
 	}
 
-	private void OnRewardItemUpdate(MoziRoadRewardItemUIController _1)
+	private void OnRewardItemUpdate(MoziRoadRewardItemUIController p1)
 	{
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			_1.UpdateView(m_rewardList.GetValueSafely(_1.ItemIndex), m_selfScore);
+			p1.UpdateView(m_rewardList.GetValueSafely(p1.ItemIndex), m_selfScore);
 		}
 	}
 
-	private void OnRewardGetBtnClick(MoziRoadRewardItemUIController _1)
+	private void OnRewardGetBtnClick(MoziRoadRewardItemUIController p1)
 	{
-		if (_1 != null && EventOnRewardGetBtnClick != null)
+		if (p1 != null && EventOnRewardGetBtnClick != null)
 		{
-			EventOnRewardGetBtnClick(_1.Data);
+			EventOnRewardGetBtnClick(p1.Data);
 		}
 	}
 }

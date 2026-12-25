@@ -10,8 +10,8 @@ public class ActionProcessEnclosureBufLevelUp : ActionProcess
 
 	public BattleActorEnclosureBuf m_curEnclosureBuf;
 
-	public ActionProcessEnclosureBufLevelUp(int _1)
-		: base(_1)
+	public ActionProcessEnclosureBufLevelUp(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_EnclosureLevel;
 	}

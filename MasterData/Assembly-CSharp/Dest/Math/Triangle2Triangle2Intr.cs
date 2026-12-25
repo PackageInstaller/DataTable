@@ -18,11 +18,11 @@ public struct Triangle2Triangle2Intr
 
 	public Vector2D Point5;
 
-	public Vector2D this[int _1]
+	public Vector2D this[int p1]
 	{
 		get
 		{
-			return _1 switch
+			return p1 switch
 			{
 				0 => Point0, 
 				1 => Point1, 
@@ -35,7 +35,7 @@ public struct Triangle2Triangle2Intr
 		}
 		internal set
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case 0:
 				Point0 = value;

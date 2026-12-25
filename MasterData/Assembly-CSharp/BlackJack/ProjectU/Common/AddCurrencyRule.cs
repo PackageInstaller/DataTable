@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class AddCurrencyRule
 {
 	[CompilerGenerated]
-	private CurrencyType _0024ieA;
+	private CurrencyType _0024aEA;
 
 	[CompilerGenerated]
-	private bool _0024IeA;
+	private bool _0024AEA;
 
 	public CurrencyType Currency
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ieA;
+			return _0024aEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ieA = value;
+			_0024aEA = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class AddCurrencyRule
 		[CompilerGenerated]
 		get
 		{
-			return _0024IeA;
+			return _0024AEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IeA = value;
+			_0024AEA = value;
 		}
 	}
 }

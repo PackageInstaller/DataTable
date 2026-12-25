@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common;
 public class CharFastUpgradeInnerForceRefineUnitInfo : CharFastUpgradeUnitBaseInfo
 {
 	[CompilerGenerated]
-	private int _0024wcA;
+	private int _0024oCA;
 
 	public override int TargetLevel => Owner.TargetLevelConf.InnerForceRefined;
 
@@ -14,36 +14,36 @@ public class CharFastUpgradeInnerForceRefineUnitInfo : CharFastUpgradeUnitBaseIn
 		[CompilerGenerated]
 		get
 		{
-			return _0024wcA;
+			return _0024oCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wcA = value;
+			_0024oCA = value;
 		}
 	}
 
-	public CharFastUpgradeInnerForceRefineUnitInfo(CharacterFastUpgradeInfo _1)
-		: base(_1)
+	public CharFastUpgradeInnerForceRefineUnitInfo(CharacterFastUpgradeInfo p1)
+		: base(p1)
 	{
 	}
 
-	public override int _0024qhd()
+	public override int _0024sid()
 	{
 		return 0;
 	}
 
-	public override int _0024Phd()
+	public override int _0024Rid()
 	{
 		return TargetLevel;
 	}
 
-	public override bool _0024Qhd()
+	public override bool _0024Sid()
 	{
 		return CurRemainCount > TargetLevel;
 	}
 
-	public int _0024Ggb()
+	public int _0024MGb()
 	{
 		int num = CurRemainCount - TargetLevel;
 		if (num < 0)

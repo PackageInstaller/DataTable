@@ -5,37 +5,37 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaRankListPlayerInfo
 {
 	[CompilerGenerated]
-	private string _0024fmA;
+	private string _0024ymA;
 
 	[CompilerGenerated]
-	private string _0024FmA;
+	private string _0024YmA;
 
 	[CompilerGenerated]
-	private int _0024gmA;
+	private int _0024zmA;
 
 	[CompilerGenerated]
-	private long _0024GmA;
+	private long _0024ZmA;
 
 	[CompilerGenerated]
-	private int _0024hmA;
+	private int _0024aMA;
 
 	[CompilerGenerated]
-	private int _0024HmA;
+	private int _0024AMA;
 
 	[CompilerGenerated]
-	private int _0024imA;
+	private int _0024bMA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024fmA;
+			return _0024ymA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fmA = value;
+			_0024ymA = value;
 		}
 	}
 
@@ -44,12 +44,12 @@ public class PeakArenaRankListPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FmA;
+			return _0024YmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FmA = value;
+			_0024YmA = value;
 		}
 	}
 
@@ -58,12 +58,12 @@ public class PeakArenaRankListPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gmA;
+			return _0024zmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gmA = value;
+			_0024zmA = value;
 		}
 	}
 
@@ -72,12 +72,12 @@ public class PeakArenaRankListPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GmA;
+			return _0024ZmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GmA = value;
+			_0024ZmA = value;
 		}
 	}
 
@@ -86,12 +86,12 @@ public class PeakArenaRankListPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hmA;
+			return _0024aMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hmA = value;
+			_0024aMA = value;
 		}
 	}
 
@@ -100,12 +100,12 @@ public class PeakArenaRankListPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HmA;
+			return _0024AMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HmA = value;
+			_0024AMA = value;
 		}
 	}
 
@@ -114,12 +114,12 @@ public class PeakArenaRankListPlayerInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024imA;
+			return _0024bMA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024imA = value;
+			_0024bMA = value;
 		}
 	}
 }

@@ -37,11 +37,11 @@ public sealed class UserSummaryGetReq : IMessage<UserSummaryGetReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public UserSummaryGetReq(UserSummaryGetReq _1)
+	public UserSummaryGetReq(UserSummaryGetReq p1)
 		: this()
 	{
-		UserIds_ = _1.UserIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserIds_ = p1.UserIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class UserSummaryGetReq : IMessage<UserSummaryGetReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as UserSummaryGetReq);
+		return Equals(p1 as UserSummaryGetReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(UserSummaryGetReq _1)
+	public bool Equals(UserSummaryGetReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!UserIds_.Equals(_1.UserIds_))
+		if (!UserIds_.Equals(p1.UserIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class UserSummaryGetReq : IMessage<UserSummaryGetReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		UserIds_.WriteTo(_1, _repeated_UserIds_codec);
+		UserIds_.WriteTo(p1, _repeated_UserIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class UserSummaryGetReq : IMessage<UserSummaryGetReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(UserSummaryGetReq _1)
+	public void MergeFrom(UserSummaryGetReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			UserIds_.Add(_1.UserIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			UserIds_.Add(p1.UserIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				UserIds_.AddEntriesFrom(_1, _repeated_UserIds_codec);
+				UserIds_.AddEntriesFrom(p1, _repeated_UserIds_codec);
 			}
 		}
 	}

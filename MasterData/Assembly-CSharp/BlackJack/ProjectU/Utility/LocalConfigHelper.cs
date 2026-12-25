@@ -15,7 +15,7 @@ public class LocalConfigHelper
 			FileSystemInfo[] fileSystemInfos = new DirectoryInfo(GetLocalDataPath()).GetFileSystemInfos();
 			foreach (FileSystemInfo fileSystemInfo in fileSystemInfos)
 			{
-				if (list.FindIndex((string value) => fileSystemInfo.Name.StartsWith(value)) != -1)
+				if (list.FindIndex((string p1) => fileSystemInfo.Name.StartsWith(p1)) != -1)
 				{
 					fileSystemInfo.Delete();
 				}

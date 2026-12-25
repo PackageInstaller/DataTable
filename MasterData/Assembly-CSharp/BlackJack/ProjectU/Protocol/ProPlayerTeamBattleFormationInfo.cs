@@ -277,27 +277,27 @@ public sealed class ProPlayerTeamBattleFormationInfo : IMessage<ProPlayerTeamBat
 	}
 
 	[DebuggerNonUserCode]
-	public ProPlayerTeamBattleFormationInfo(ProPlayerTeamBattleFormationInfo _1)
+	public ProPlayerTeamBattleFormationInfo(ProPlayerTeamBattleFormationInfo p1)
 		: this()
 	{
-		PlayerCtxKey_ = _1.PlayerCtxKey_;
-		FormationItems_ = _1.FormationItems_.Clone();
-		BattleCamp_ = _1.BattleCamp_;
-		ControllerId_ = _1.ControllerId_;
-		PlayerInfo_ = ((_1.PlayerInfo_ != null) ? _1.PlayerInfo_.Clone() : null);
-		IsRealPlayer_ = _1.IsRealPlayer_;
-		InitBattleAssist_ = _1.InitBattleAssist_;
-		FormationFaBaoItems_ = _1.FormationFaBaoItems_.Clone();
-		HuanShouItem_ = ((_1.HuanShouItem_ != null) ? _1.HuanShouItem_.Clone() : null);
-		CardGroupInfo_ = ((_1.CardGroupInfo_ != null) ? _1.CardGroupInfo_.Clone() : null);
-		SouShenNPCMonsterRefinerId_ = _1.SouShenNPCMonsterRefinerId_;
-		XiyouRelicInfo_ = _1.XiyouRelicInfo_.Clone();
-		FaBaoRuleId_ = _1.FaBaoRuleId_;
-		FabaoCarryId_ = _1.FabaoCarryId_;
-		FabaoAttachEnergyId_ = _1.FabaoAttachEnergyId_;
-		FabaoCustomized_ = _1.FabaoCustomized_.Clone();
-		FormationReInforceItems_ = _1.FormationReInforceItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PlayerCtxKey_ = p1.PlayerCtxKey_;
+		FormationItems_ = p1.FormationItems_.Clone();
+		BattleCamp_ = p1.BattleCamp_;
+		ControllerId_ = p1.ControllerId_;
+		PlayerInfo_ = ((p1.PlayerInfo_ != null) ? p1.PlayerInfo_.Clone() : null);
+		IsRealPlayer_ = p1.IsRealPlayer_;
+		InitBattleAssist_ = p1.InitBattleAssist_;
+		FormationFaBaoItems_ = p1.FormationFaBaoItems_.Clone();
+		HuanShouItem_ = ((p1.HuanShouItem_ != null) ? p1.HuanShouItem_.Clone() : null);
+		CardGroupInfo_ = ((p1.CardGroupInfo_ != null) ? p1.CardGroupInfo_.Clone() : null);
+		SouShenNPCMonsterRefinerId_ = p1.SouShenNPCMonsterRefinerId_;
+		XiyouRelicInfo_ = p1.XiyouRelicInfo_.Clone();
+		FaBaoRuleId_ = p1.FaBaoRuleId_;
+		FabaoCarryId_ = p1.FabaoCarryId_;
+		FabaoAttachEnergyId_ = p1.FabaoAttachEnergyId_;
+		FabaoCustomized_ = p1.FabaoCustomized_.Clone();
+		FormationReInforceItems_ = p1.FormationReInforceItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -307,91 +307,91 @@ public sealed class ProPlayerTeamBattleFormationInfo : IMessage<ProPlayerTeamBat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPlayerTeamBattleFormationInfo);
+		return Equals(p1 as ProPlayerTeamBattleFormationInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPlayerTeamBattleFormationInfo _1)
+	public bool Equals(ProPlayerTeamBattleFormationInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PlayerCtxKey != _1.PlayerCtxKey)
+		if (PlayerCtxKey != p1.PlayerCtxKey)
 		{
 			return false;
 		}
-		if (!FormationItems_.Equals(_1.FormationItems_))
+		if (!FormationItems_.Equals(p1.FormationItems_))
 		{
 			return false;
 		}
-		if (BattleCamp != _1.BattleCamp)
+		if (BattleCamp != p1.BattleCamp)
 		{
 			return false;
 		}
-		if (ControllerId != _1.ControllerId)
+		if (ControllerId != p1.ControllerId)
 		{
 			return false;
 		}
-		if (!object.Equals(PlayerInfo, _1.PlayerInfo))
+		if (!object.Equals(PlayerInfo, p1.PlayerInfo))
 		{
 			return false;
 		}
-		if (IsRealPlayer != _1.IsRealPlayer)
+		if (IsRealPlayer != p1.IsRealPlayer)
 		{
 			return false;
 		}
-		if (InitBattleAssist != _1.InitBattleAssist)
+		if (InitBattleAssist != p1.InitBattleAssist)
 		{
 			return false;
 		}
-		if (!FormationFaBaoItems_.Equals(_1.FormationFaBaoItems_))
+		if (!FormationFaBaoItems_.Equals(p1.FormationFaBaoItems_))
 		{
 			return false;
 		}
-		if (!object.Equals(HuanShouItem, _1.HuanShouItem))
+		if (!object.Equals(HuanShouItem, p1.HuanShouItem))
 		{
 			return false;
 		}
-		if (!object.Equals(CardGroupInfo, _1.CardGroupInfo))
+		if (!object.Equals(CardGroupInfo, p1.CardGroupInfo))
 		{
 			return false;
 		}
-		if (SouShenNPCMonsterRefinerId != _1.SouShenNPCMonsterRefinerId)
+		if (SouShenNPCMonsterRefinerId != p1.SouShenNPCMonsterRefinerId)
 		{
 			return false;
 		}
-		if (!XiyouRelicInfo_.Equals(_1.XiyouRelicInfo_))
+		if (!XiyouRelicInfo_.Equals(p1.XiyouRelicInfo_))
 		{
 			return false;
 		}
-		if (FaBaoRuleId != _1.FaBaoRuleId)
+		if (FaBaoRuleId != p1.FaBaoRuleId)
 		{
 			return false;
 		}
-		if (FabaoCarryId != _1.FabaoCarryId)
+		if (FabaoCarryId != p1.FabaoCarryId)
 		{
 			return false;
 		}
-		if (FabaoAttachEnergyId != _1.FabaoAttachEnergyId)
+		if (FabaoAttachEnergyId != p1.FabaoAttachEnergyId)
 		{
 			return false;
 		}
-		if (!FabaoCustomized_.Equals(_1.FabaoCustomized_))
+		if (!FabaoCustomized_.Equals(p1.FabaoCustomized_))
 		{
 			return false;
 		}
-		if (!FormationReInforceItems_.Equals(_1.FormationReInforceItems_))
+		if (!FormationReInforceItems_.Equals(p1.FormationReInforceItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -465,76 +465,76 @@ public sealed class ProPlayerTeamBattleFormationInfo : IMessage<ProPlayerTeamBat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PlayerCtxKey.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(PlayerCtxKey);
+			p1.WriteRawTag(10);
+			p1.WriteString(PlayerCtxKey);
 		}
-		FormationItems_.WriteTo(_1, _repeated_FormationItems_codec);
+		FormationItems_.WriteTo(p1, _repeated_FormationItems_codec);
 		if (BattleCamp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleCamp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleCamp);
 		}
 		if (ControllerId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ControllerId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ControllerId);
 		}
 		if (PlayerInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(PlayerInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(PlayerInfo);
 		}
 		if (IsRealPlayer)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsRealPlayer);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsRealPlayer);
 		}
 		if (InitBattleAssist != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(InitBattleAssist);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(InitBattleAssist);
 		}
-		FormationFaBaoItems_.WriteTo(_1, _repeated_FormationFaBaoItems_codec);
+		FormationFaBaoItems_.WriteTo(p1, _repeated_FormationFaBaoItems_codec);
 		if (HuanShouItem_ != null)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteMessage(HuanShouItem);
+			p1.WriteRawTag(74);
+			p1.WriteMessage(HuanShouItem);
 		}
 		if (CardGroupInfo_ != null)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteMessage(CardGroupInfo);
+			p1.WriteRawTag(82);
+			p1.WriteMessage(CardGroupInfo);
 		}
 		if (SouShenNPCMonsterRefinerId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(SouShenNPCMonsterRefinerId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(SouShenNPCMonsterRefinerId);
 		}
-		XiyouRelicInfo_.WriteTo(_1, _repeated_XiyouRelicInfo_codec);
+		XiyouRelicInfo_.WriteTo(p1, _repeated_XiyouRelicInfo_codec);
 		if (FaBaoRuleId != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(FaBaoRuleId);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(FaBaoRuleId);
 		}
 		if (FabaoCarryId != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(FabaoCarryId);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(FabaoCarryId);
 		}
 		if (FabaoAttachEnergyId != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(FabaoAttachEnergyId);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(FabaoAttachEnergyId);
 		}
-		FabaoCustomized_.WriteTo(_1, _repeated_FabaoCustomized_codec);
-		FormationReInforceItems_.WriteTo(_1, _repeated_FormationReInforceItems_codec);
+		FabaoCustomized_.WriteTo(p1, _repeated_FabaoCustomized_codec);
+		FormationReInforceItems_.WriteTo(p1, _repeated_FormationReInforceItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -603,153 +603,153 @@ public sealed class ProPlayerTeamBattleFormationInfo : IMessage<ProPlayerTeamBat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPlayerTeamBattleFormationInfo _1)
+	public void MergeFrom(ProPlayerTeamBattleFormationInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.PlayerCtxKey.Length != 0)
+		if (p1.PlayerCtxKey.Length != 0)
 		{
-			PlayerCtxKey = _1.PlayerCtxKey;
+			PlayerCtxKey = p1.PlayerCtxKey;
 		}
-		FormationItems_.Add(_1.FormationItems_);
-		if (_1.BattleCamp != 0)
+		FormationItems_.Add(p1.FormationItems_);
+		if (p1.BattleCamp != 0)
 		{
-			BattleCamp = _1.BattleCamp;
+			BattleCamp = p1.BattleCamp;
 		}
-		if (_1.ControllerId != 0)
+		if (p1.ControllerId != 0)
 		{
-			ControllerId = _1.ControllerId;
+			ControllerId = p1.ControllerId;
 		}
-		if (_1.PlayerInfo_ != null)
+		if (p1.PlayerInfo_ != null)
 		{
 			if (PlayerInfo_ == null)
 			{
 				PlayerInfo_ = new ProFormationPlayerInfo();
 			}
-			PlayerInfo.MergeFrom(_1.PlayerInfo);
+			PlayerInfo.MergeFrom(p1.PlayerInfo);
 		}
-		if (_1.IsRealPlayer)
+		if (p1.IsRealPlayer)
 		{
-			IsRealPlayer = _1.IsRealPlayer;
+			IsRealPlayer = p1.IsRealPlayer;
 		}
-		if (_1.InitBattleAssist != 0)
+		if (p1.InitBattleAssist != 0)
 		{
-			InitBattleAssist = _1.InitBattleAssist;
+			InitBattleAssist = p1.InitBattleAssist;
 		}
-		FormationFaBaoItems_.Add(_1.FormationFaBaoItems_);
-		if (_1.HuanShouItem_ != null)
+		FormationFaBaoItems_.Add(p1.FormationFaBaoItems_);
+		if (p1.HuanShouItem_ != null)
 		{
 			if (HuanShouItem_ == null)
 			{
 				HuanShouItem_ = new ProPlayerTeamBattleFormationHuanShouItem();
 			}
-			HuanShouItem.MergeFrom(_1.HuanShouItem);
+			HuanShouItem.MergeFrom(p1.HuanShouItem);
 		}
-		if (_1.CardGroupInfo_ != null)
+		if (p1.CardGroupInfo_ != null)
 		{
 			if (CardGroupInfo_ == null)
 			{
 				CardGroupInfo_ = new ProSouShenCardGroupInfo();
 			}
-			CardGroupInfo.MergeFrom(_1.CardGroupInfo);
+			CardGroupInfo.MergeFrom(p1.CardGroupInfo);
 		}
-		if (_1.SouShenNPCMonsterRefinerId != 0)
+		if (p1.SouShenNPCMonsterRefinerId != 0)
 		{
-			SouShenNPCMonsterRefinerId = _1.SouShenNPCMonsterRefinerId;
+			SouShenNPCMonsterRefinerId = p1.SouShenNPCMonsterRefinerId;
 		}
-		XiyouRelicInfo_.Add(_1.XiyouRelicInfo_);
-		if (_1.FaBaoRuleId != 0)
+		XiyouRelicInfo_.Add(p1.XiyouRelicInfo_);
+		if (p1.FaBaoRuleId != 0)
 		{
-			FaBaoRuleId = _1.FaBaoRuleId;
+			FaBaoRuleId = p1.FaBaoRuleId;
 		}
-		if (_1.FabaoCarryId != 0)
+		if (p1.FabaoCarryId != 0)
 		{
-			FabaoCarryId = _1.FabaoCarryId;
+			FabaoCarryId = p1.FabaoCarryId;
 		}
-		if (_1.FabaoAttachEnergyId != 0)
+		if (p1.FabaoAttachEnergyId != 0)
 		{
-			FabaoAttachEnergyId = _1.FabaoAttachEnergyId;
+			FabaoAttachEnergyId = p1.FabaoAttachEnergyId;
 		}
-		FabaoCustomized_.Add(_1.FabaoCustomized_);
-		FormationReInforceItems_.Add(_1.FormationReInforceItems_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		FabaoCustomized_.Add(p1.FabaoCustomized_);
+		FormationReInforceItems_.Add(p1.FormationReInforceItems_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				PlayerCtxKey = _1.ReadString();
+				PlayerCtxKey = p1.ReadString();
 				break;
 			case 18u:
-				FormationItems_.AddEntriesFrom(_1, _repeated_FormationItems_codec);
+				FormationItems_.AddEntriesFrom(p1, _repeated_FormationItems_codec);
 				break;
 			case 24u:
-				BattleCamp = _1.ReadInt32();
+				BattleCamp = p1.ReadInt32();
 				break;
 			case 32u:
-				ControllerId = _1.ReadInt32();
+				ControllerId = p1.ReadInt32();
 				break;
 			case 42u:
 				if (PlayerInfo_ == null)
 				{
 					PlayerInfo_ = new ProFormationPlayerInfo();
 				}
-				_1.ReadMessage(PlayerInfo_);
+				p1.ReadMessage(PlayerInfo_);
 				break;
 			case 48u:
-				IsRealPlayer = _1.ReadBool();
+				IsRealPlayer = p1.ReadBool();
 				break;
 			case 56u:
-				InitBattleAssist = _1.ReadInt32();
+				InitBattleAssist = p1.ReadInt32();
 				break;
 			case 66u:
-				FormationFaBaoItems_.AddEntriesFrom(_1, _repeated_FormationFaBaoItems_codec);
+				FormationFaBaoItems_.AddEntriesFrom(p1, _repeated_FormationFaBaoItems_codec);
 				break;
 			case 74u:
 				if (HuanShouItem_ == null)
 				{
 					HuanShouItem_ = new ProPlayerTeamBattleFormationHuanShouItem();
 				}
-				_1.ReadMessage(HuanShouItem_);
+				p1.ReadMessage(HuanShouItem_);
 				break;
 			case 82u:
 				if (CardGroupInfo_ == null)
 				{
 					CardGroupInfo_ = new ProSouShenCardGroupInfo();
 				}
-				_1.ReadMessage(CardGroupInfo_);
+				p1.ReadMessage(CardGroupInfo_);
 				break;
 			case 88u:
-				SouShenNPCMonsterRefinerId = _1.ReadInt32();
+				SouShenNPCMonsterRefinerId = p1.ReadInt32();
 				break;
 			case 98u:
-				XiyouRelicInfo_.AddEntriesFrom(_1, _repeated_XiyouRelicInfo_codec);
+				XiyouRelicInfo_.AddEntriesFrom(p1, _repeated_XiyouRelicInfo_codec);
 				break;
 			case 104u:
-				FaBaoRuleId = _1.ReadInt32();
+				FaBaoRuleId = p1.ReadInt32();
 				break;
 			case 112u:
-				FabaoCarryId = _1.ReadInt32();
+				FabaoCarryId = p1.ReadInt32();
 				break;
 			case 120u:
-				FabaoAttachEnergyId = _1.ReadInt32();
+				FabaoAttachEnergyId = p1.ReadInt32();
 				break;
 			case 130u:
-				FabaoCustomized_.AddEntriesFrom(_1, _repeated_FabaoCustomized_codec);
+				FabaoCustomized_.AddEntriesFrom(p1, _repeated_FabaoCustomized_codec);
 				break;
 			case 138u:
-				FormationReInforceItems_.AddEntriesFrom(_1, _repeated_FormationReInforceItems_codec);
+				FormationReInforceItems_.AddEntriesFrom(p1, _repeated_FormationReInforceItems_codec);
 				break;
 			}
 		}

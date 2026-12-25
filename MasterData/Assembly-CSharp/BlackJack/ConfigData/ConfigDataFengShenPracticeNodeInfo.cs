@@ -266,7 +266,7 @@ public sealed class ConfigDataFengShenPracticeNodeInfo : IMessage<ConfigDataFeng
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -281,7 +281,7 @@ public sealed class ConfigDataFengShenPracticeNodeInfo : IMessage<ConfigDataFeng
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFengShenPracticeNodeInfo()
@@ -289,26 +289,26 @@ public sealed class ConfigDataFengShenPracticeNodeInfo : IMessage<ConfigDataFeng
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFengShenPracticeNodeInfo(ConfigDataFengShenPracticeNodeInfo _1)
+	public ConfigDataFengShenPracticeNodeInfo(ConfigDataFengShenPracticeNodeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ChiefId_ = _1.ChiefId_;
-		RoundId_ = _1.RoundId_;
-		PreNodes_ = _1.PreNodes_.Clone();
-		NeedTrainingProperty_ = _1.NeedTrainingProperty_.Clone();
-		AddTeamExp_ = _1.AddTeamExp_;
-		UnlockFaBaoId_ = _1.UnlockFaBaoId_;
-		UnlockAffixType_ = _1.UnlockAffixType_;
-		EffectType_ = _1.EffectType_;
-		Param_ = _1.Param_;
-		SpecifyBuff_ = _1.SpecifyBuff_;
-		SpecifyCharId_ = _1.SpecifyCharId_;
-		NodeNormalIconResPath_ = _1.NodeNormalIconResPath_;
-		NodeGrayIconResPath_ = _1.NodeGrayIconResPath_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ChiefId_ = p1.ChiefId_;
+		RoundId_ = p1.RoundId_;
+		PreNodes_ = p1.PreNodes_.Clone();
+		NeedTrainingProperty_ = p1.NeedTrainingProperty_.Clone();
+		AddTeamExp_ = p1.AddTeamExp_;
+		UnlockFaBaoId_ = p1.UnlockFaBaoId_;
+		UnlockAffixType_ = p1.UnlockAffixType_;
+		EffectType_ = p1.EffectType_;
+		Param_ = p1.Param_;
+		SpecifyBuff_ = p1.SpecifyBuff_;
+		SpecifyCharId_ = p1.SpecifyCharId_;
+		NodeNormalIconResPath_ = p1.NodeNormalIconResPath_;
+		NodeGrayIconResPath_ = p1.NodeGrayIconResPath_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -318,87 +318,87 @@ public sealed class ConfigDataFengShenPracticeNodeInfo : IMessage<ConfigDataFeng
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFengShenPracticeNodeInfo);
+		return Equals(p1 as ConfigDataFengShenPracticeNodeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFengShenPracticeNodeInfo _1)
+	public bool Equals(ConfigDataFengShenPracticeNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ChiefId != _1.ChiefId)
+		if (ChiefId != p1.ChiefId)
 		{
 			return false;
 		}
-		if (RoundId != _1.RoundId)
+		if (RoundId != p1.RoundId)
 		{
 			return false;
 		}
-		if (!PreNodes_.Equals(_1.PreNodes_))
+		if (!PreNodes_.Equals(p1.PreNodes_))
 		{
 			return false;
 		}
-		if (!NeedTrainingProperty_.Equals(_1.NeedTrainingProperty_))
+		if (!NeedTrainingProperty_.Equals(p1.NeedTrainingProperty_))
 		{
 			return false;
 		}
-		if (AddTeamExp != _1.AddTeamExp)
+		if (AddTeamExp != p1.AddTeamExp)
 		{
 			return false;
 		}
-		if (UnlockFaBaoId != _1.UnlockFaBaoId)
+		if (UnlockFaBaoId != p1.UnlockFaBaoId)
 		{
 			return false;
 		}
-		if (UnlockAffixType != _1.UnlockAffixType)
+		if (UnlockAffixType != p1.UnlockAffixType)
 		{
 			return false;
 		}
-		if (EffectType != _1.EffectType)
+		if (EffectType != p1.EffectType)
 		{
 			return false;
 		}
-		if (Param != _1.Param)
+		if (Param != p1.Param)
 		{
 			return false;
 		}
-		if (SpecifyBuff != _1.SpecifyBuff)
+		if (SpecifyBuff != p1.SpecifyBuff)
 		{
 			return false;
 		}
-		if (SpecifyCharId != _1.SpecifyCharId)
+		if (SpecifyCharId != p1.SpecifyCharId)
 		{
 			return false;
 		}
-		if (NodeNormalIconResPath != _1.NodeNormalIconResPath)
+		if (NodeNormalIconResPath != p1.NodeNormalIconResPath)
 		{
 			return false;
 		}
-		if (NodeGrayIconResPath != _1.NodeGrayIconResPath)
+		if (NodeGrayIconResPath != p1.NodeGrayIconResPath)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -477,83 +477,83 @@ public sealed class ConfigDataFengShenPracticeNodeInfo : IMessage<ConfigDataFeng
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ChiefId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ChiefId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ChiefId);
 		}
 		if (RoundId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RoundId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RoundId);
 		}
-		PreNodes_.WriteTo(_1, _repeated_PreNodes_codec);
-		NeedTrainingProperty_.WriteTo(_1, _repeated_NeedTrainingProperty_codec);
+		PreNodes_.WriteTo(p1, _repeated_PreNodes_codec);
+		NeedTrainingProperty_.WriteTo(p1, _repeated_NeedTrainingProperty_codec);
 		if (AddTeamExp != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(AddTeamExp);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(AddTeamExp);
 		}
 		if (UnlockFaBaoId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(UnlockFaBaoId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(UnlockFaBaoId);
 		}
 		if (UnlockAffixType != AffixType.AffixType_None)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteEnum((int)UnlockAffixType);
+			p1.WriteRawTag(72);
+			p1.WriteEnum((int)UnlockAffixType);
 		}
 		if (EffectType != AffixEffectTarget.AffixEffectTarget_None)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteEnum((int)EffectType);
+			p1.WriteRawTag(80);
+			p1.WriteEnum((int)EffectType);
 		}
 		if (Param != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(Param);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(Param);
 		}
 		if (SpecifyBuff != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(SpecifyBuff);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(SpecifyBuff);
 		}
 		if (SpecifyCharId != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(SpecifyCharId);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(SpecifyCharId);
 		}
 		if (NodeNormalIconResPath.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(NodeNormalIconResPath);
+			p1.WriteRawTag(114);
+			p1.WriteString(NodeNormalIconResPath);
 		}
 		if (NodeGrayIconResPath.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(NodeGrayIconResPath);
+			p1.WriteRawTag(122);
+			p1.WriteString(NodeGrayIconResPath);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -627,28 +627,28 @@ public sealed class ConfigDataFengShenPracticeNodeInfo : IMessage<ConfigDataFeng
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFengShenPracticeNodeInfo _1)
+	public void MergeFrom(ConfigDataFengShenPracticeNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ChiefId != 0)
+		if (p1.ChiefId != 0)
 		{
-			ChiefId = _1.ChiefId;
+			ChiefId = p1.ChiefId;
 		}
-		if (_1.RoundId != 0)
+		if (p1.RoundId != 0)
 		{
-			RoundId = _1.RoundId;
+			RoundId = p1.RoundId;
 		}
 		if (PreNodes_ == CommonFields.DefaultInts)
 		{
 			PreNodes_ = CommonFields.TempInts;
-			PreNodes_.Add(_1.PreNodes_);
+			PreNodes_.Add(p1.PreNodes_);
 			if (PreNodes_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -660,12 +660,12 @@ public sealed class ConfigDataFengShenPracticeNodeInfo : IMessage<ConfigDataFeng
 		}
 		else
 		{
-			PreNodes_.Add(_1.PreNodes_);
+			PreNodes_.Add(p1.PreNodes_);
 		}
 		if (NeedTrainingProperty_ == CommonFields.DefaultFengShenTrainingPropertys)
 		{
 			NeedTrainingProperty_ = CommonFields.TempFengShenTrainingPropertys;
-			NeedTrainingProperty_.Add(_1.NeedTrainingProperty_);
+			NeedTrainingProperty_.Add(p1.NeedTrainingProperty_);
 			if (NeedTrainingProperty_.Count != 0)
 			{
 				CommonFields.TempFengShenTrainingPropertys = new RepeatedField<FengShenTrainingProperty>();
@@ -677,81 +677,81 @@ public sealed class ConfigDataFengShenPracticeNodeInfo : IMessage<ConfigDataFeng
 		}
 		else
 		{
-			NeedTrainingProperty_.Add(_1.NeedTrainingProperty_);
+			NeedTrainingProperty_.Add(p1.NeedTrainingProperty_);
 		}
-		if (_1.AddTeamExp != 0)
+		if (p1.AddTeamExp != 0)
 		{
-			AddTeamExp = _1.AddTeamExp;
+			AddTeamExp = p1.AddTeamExp;
 		}
-		if (_1.UnlockFaBaoId != 0)
+		if (p1.UnlockFaBaoId != 0)
 		{
-			UnlockFaBaoId = _1.UnlockFaBaoId;
+			UnlockFaBaoId = p1.UnlockFaBaoId;
 		}
-		if (_1.UnlockAffixType != AffixType.AffixType_None)
+		if (p1.UnlockAffixType != AffixType.AffixType_None)
 		{
-			UnlockAffixType = _1.UnlockAffixType;
+			UnlockAffixType = p1.UnlockAffixType;
 		}
-		if (_1.EffectType != AffixEffectTarget.AffixEffectTarget_None)
+		if (p1.EffectType != AffixEffectTarget.AffixEffectTarget_None)
 		{
-			EffectType = _1.EffectType;
+			EffectType = p1.EffectType;
 		}
-		if (_1.Param != 0)
+		if (p1.Param != 0)
 		{
-			Param = _1.Param;
+			Param = p1.Param;
 		}
-		if (_1.SpecifyBuff != 0)
+		if (p1.SpecifyBuff != 0)
 		{
-			SpecifyBuff = _1.SpecifyBuff;
+			SpecifyBuff = p1.SpecifyBuff;
 		}
-		if (_1.SpecifyCharId != 0)
+		if (p1.SpecifyCharId != 0)
 		{
-			SpecifyCharId = _1.SpecifyCharId;
+			SpecifyCharId = p1.SpecifyCharId;
 		}
-		if (_1.NodeNormalIconResPath.Length != 0)
+		if (p1.NodeNormalIconResPath.Length != 0)
 		{
-			NodeNormalIconResPath = _1.NodeNormalIconResPath;
+			NodeNormalIconResPath = p1.NodeNormalIconResPath;
 		}
-		if (_1.NodeGrayIconResPath.Length != 0)
+		if (p1.NodeGrayIconResPath.Length != 0)
 		{
-			NodeGrayIconResPath = _1.NodeGrayIconResPath;
+			NodeGrayIconResPath = p1.NodeGrayIconResPath;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ChiefId = _1.ReadInt32();
+				ChiefId = p1.ReadInt32();
 				break;
 			case 32u:
-				RoundId = _1.ReadInt32();
+				RoundId = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (PreNodes_ == CommonFields.DefaultInts)
 				{
 					PreNodes_ = CommonFields.TempInts;
-					PreNodes_.AddEntriesFrom(_1, _repeated_PreNodes_codec);
+					PreNodes_.AddEntriesFrom(p1, _repeated_PreNodes_codec);
 					if (PreNodes_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -763,14 +763,14 @@ public sealed class ConfigDataFengShenPracticeNodeInfo : IMessage<ConfigDataFeng
 				}
 				else
 				{
-					PreNodes_.AddEntriesFrom(_1, _repeated_PreNodes_codec);
+					PreNodes_.AddEntriesFrom(p1, _repeated_PreNodes_codec);
 				}
 				break;
 			case 50u:
 				if (NeedTrainingProperty_ == CommonFields.DefaultFengShenTrainingPropertys)
 				{
 					NeedTrainingProperty_ = CommonFields.TempFengShenTrainingPropertys;
-					NeedTrainingProperty_.AddEntriesFrom(_1, _repeated_NeedTrainingProperty_codec);
+					NeedTrainingProperty_.AddEntriesFrom(p1, _repeated_NeedTrainingProperty_codec);
 					if (NeedTrainingProperty_.Count != 0)
 					{
 						CommonFields.TempFengShenTrainingPropertys = new RepeatedField<FengShenTrainingProperty>();
@@ -782,41 +782,41 @@ public sealed class ConfigDataFengShenPracticeNodeInfo : IMessage<ConfigDataFeng
 				}
 				else
 				{
-					NeedTrainingProperty_.AddEntriesFrom(_1, _repeated_NeedTrainingProperty_codec);
+					NeedTrainingProperty_.AddEntriesFrom(p1, _repeated_NeedTrainingProperty_codec);
 				}
 				break;
 			case 56u:
-				AddTeamExp = _1.ReadInt32();
+				AddTeamExp = p1.ReadInt32();
 				break;
 			case 64u:
-				UnlockFaBaoId = _1.ReadInt32();
+				UnlockFaBaoId = p1.ReadInt32();
 				break;
 			case 72u:
-				UnlockAffixType_ = (AffixType)_1.ReadEnum();
+				UnlockAffixType_ = (AffixType)p1.ReadEnum();
 				break;
 			case 80u:
-				EffectType_ = (AffixEffectTarget)_1.ReadEnum();
+				EffectType_ = (AffixEffectTarget)p1.ReadEnum();
 				break;
 			case 88u:
-				Param = _1.ReadInt32();
+				Param = p1.ReadInt32();
 				break;
 			case 96u:
-				SpecifyBuff = _1.ReadInt32();
+				SpecifyBuff = p1.ReadInt32();
 				break;
 			case 104u:
-				SpecifyCharId = _1.ReadInt32();
+				SpecifyCharId = p1.ReadInt32();
 				break;
 			case 114u:
-				NodeNormalIconResPath = string.Intern(_1.ReadString());
+				NodeNormalIconResPath = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				NodeGrayIconResPath = string.Intern(_1.ReadString());
+				NodeGrayIconResPath = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 138u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

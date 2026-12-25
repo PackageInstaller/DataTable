@@ -16,17 +16,17 @@ public class GuideUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_skipBtn.onClick.AddListener(OnSkipBtnClicked);
-		m_skipBtn.SetActiveSafely(_1: false);
+		m_skipBtn.SetActiveSafely(p2: false);
 	}
 
 	public void ShowSkipBtn()
 	{
-		m_skipBtn.SetActiveSafely(_1: true);
+		m_skipBtn.SetActiveSafely(p2: true);
 	}
 
 	public void HideSkipBtn()
 	{
-		m_skipBtn.SetActiveSafely(_1: false);
+		m_skipBtn.SetActiveSafely(p2: false);
 	}
 
 	private void OnSkipBtnClicked()

@@ -116,44 +116,44 @@ public class FengShenYanYiPlotMainUIController : UIControllerBase
 		SetButtonClickListener("m_battleButton", OnBattleStartButtonClick);
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_levelID = _1;
+		m_levelID = p1;
 		m_unrealSeaInfoList = FengShenYanYiPlotUtil.GetAllUnrealSeaInfos();
-		int num = (m_currentChapterNum = GetCurrentChapterNum());
+		int p2 = (m_currentChapterNum = GetCurrentChapterNum());
 		UpdateChapterButtons();
-		ChooseChapter(num);
+		ChooseChapter(p2);
 		ScrollToCurrentChapter();
 		UpdateLevelInfo();
 		UpdateTips();
 		UpdateSummonBtn();
 	}
 
-	public void ChooseChapter(int _1, bool _1 = false)
+	public void ChooseChapter(int p1, bool p2 = false)
 	{
-		if (m_currentChapterNum != _1)
+		if (m_currentChapterNum != p1)
 		{
-			FengShenYanYiPlotMainUIChapterItemController fengShenYanYiPlotMainUIChapterItemController = m_chapterItemCtrlList.get_Item(_1 - 1);
+			FengShenYanYiPlotMainUIChapterItemController fengShenYanYiPlotMainUIChapterItemController = m_chapterItemCtrlList.get_Item(p1 - 1);
 			fengShenYanYiPlotMainUIChapterItemController.SetChapterUIState("Light");
 			m_currentChapterItemCtrl.SetChapterUIState("Common");
 			m_currentChapterItemCtrl = fengShenYanYiPlotMainUIChapterItemController;
-			m_currentChapterNum = _1;
+			m_currentChapterNum = p1;
 			UpdateLevelInfo();
 			m_isTipsShow = false;
-			if (_1)
+			if (p2)
 			{
 				m_cts.Cancel();
 				UpdateTips();
 			}
 			if (EventOnLevelButtonClick != null)
 			{
-				EventOnLevelButtonClick(_1);
+				EventOnLevelButtonClick(p1);
 			}
 		}
 	}
@@ -176,16 +176,16 @@ public class FengShenYanYiPlotMainUIController : UIControllerBase
 			m_isTipsShow = true;
 			int iD = m_unrealSeaInfoList.get_Item(m_currentChapterNum - 1).ID;
 			ConfigDataFengShenStoreUIComplement configDataFengShenStoreUIComplement = ConfigDataLoader.Instance.GetConfigDataFengShenStoreUIComplement(iD);
-			string text = ConfigDataUtils._0024MGb(configDataFengShenStoreUIComplement.TipsStrKey);
+			string p = ConfigDataUtils._0024Shb(configDataFengShenStoreUIComplement.TipsStrKey);
 			float showTime = configDataFengShenStoreUIComplement.ShowTime;
-			StartCoroutine(ShowTipCoroutine(text, showTime, m_cts.Token));
+			StartCoroutine(ShowTipCoroutine(p, showTime, m_cts.Token));
 		}
 	}
 
 	private void InitLevelButtons()
 	{
 		m_chapterItemPool.Setup(m_chapterItemGO, m_levelContent);
-		m_chapterItemGO.SetActiveSafely(_1: false);
+		m_chapterItemGO.SetActiveSafely(p2: false);
 		m_chapterItemPool.Deactive();
 		int count = FengShenYanYiPlotUtil.GetAllUnrealSeaInfos().Count;
 		for (int i = 1; i <= count; i++)
@@ -202,7 +202,7 @@ public class FengShenYanYiPlotMainUIController : UIControllerBase
 			Transform child = m_rewardGroup.transform.GetChild(i);
 			if (child.name.StartsWith("ItemDummy", StringComparison.OrdinalIgnoreCase))
 			{
-				CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(child, true, false);
+				CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(child, p2: true, p3: false);
 				m_dropItemCtrlList.Add(item);
 			}
 		}
@@ -213,8 +213,8 @@ public class FengShenYanYiPlotMainUIController : UIControllerBase
 		for (int i = 1; i <= m_unrealSeaInfoList.Count; i++)
 		{
 			FengShenYanYiPlotMainUIChapterItemController fengShenYanYiPlotMainUIChapterItemController = m_chapterItemCtrlList.get_Item(i - 1);
-			ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = m_unrealSeaInfoList.get_Item(i - 1);
-			fengShenYanYiPlotMainUIChapterItemController.UpdateView(this, configDataUnrealSeaInfo, i);
+			ConfigDataUnrealSeaInfo p = m_unrealSeaInfoList.get_Item(i - 1);
+			fengShenYanYiPlotMainUIChapterItemController.UpdateView(this, p, i);
 		}
 		m_currentChapterItemCtrl = m_chapterItemCtrlList.get_Item(m_currentChapterNum - 1);
 		m_currentChapterItemCtrl.SetChapterUIState("Light");
@@ -234,12 +234,12 @@ public class FengShenYanYiPlotMainUIController : UIControllerBase
 	{
 		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = m_unrealSeaInfoList.get_Item(m_currentChapterNum - 1);
 		ConfigDataUnrealSeaLevelInfo unrealSeaLevelInfo = FengShenYanYiPlotUtil.GetUnrealSeaLevelInfo(configDataUnrealSeaInfo.ID);
-		m_chapterNameText.text = ConfigDataUtils._0024MGb(unrealSeaLevelInfo.DescStrKey);
+		m_chapterNameText.text = ConfigDataUtils._0024Shb(unrealSeaLevelInfo.DescStrKey);
 		m_chapterNumText.text = string.Format(StringTableId.StringTableId_FengShenChapterNum.GetString(), configDataUnrealSeaInfo.Name);
 		ConfigDataFengShenStoreUIComplement configDataFengShenStoreUIComplement = ConfigDataLoader.Instance.GetConfigDataFengShenStoreUIComplement(configDataUnrealSeaInfo.ID);
-		m_chapterDescText.text = ConfigDataUtils._0024MGb(configDataFengShenStoreUIComplement.ChapterDescStrKey);
+		m_chapterDescText.text = ConfigDataUtils._0024Shb(configDataFengShenStoreUIComplement.ChapterDescStrKey);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(unrealSeaLevelInfo.BattleSceneId);
-		m_battleWinConditionText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		m_battleWinConditionText.text = ConfigDataUtils._0024Shb(configDataBattleSceneInfo.AttackWinDescStrKey);
 		if (m_currentChapterItemCtrl.IsComplete())
 		{
 			m_hungryText.text = unrealSeaLevelInfo.EnergySuccess.ToString();
@@ -254,16 +254,16 @@ public class FengShenYanYiPlotMainUIController : UIControllerBase
 
 	private void UpdateDropItemInfo()
 	{
-		CommonLogicUtil.ConvertDropIdToBagItemBase(FengShenYanYiPlotUtil.GetUnrealSeaLevelInfo(m_unrealSeaInfoList.get_Item(m_currentChapterNum - 1).ID).FirstRewardDropId, out var );
+		CommonLogicUtil.ConvertDropIdToBagItemBase(FengShenYanYiPlotUtil.GetUnrealSeaLevelInfo(m_unrealSeaInfoList.get_Item(m_currentChapterNum - 1).ID).FirstRewardDropId, out var p);
 		bool flag = m_currentChapterItemCtrl.IsComplete();
 		for (int i = 0; i < m_dropItemCtrlList.Count; i++)
 		{
 			CommonItemIconUIController commonItemIconUIController = m_dropItemCtrlList.get_Item(i);
-			commonItemIconUIController.SetActiveSafely(_1: false);
-			if (i < .Count)
+			commonItemIconUIController.SetActiveSafely(p2: false);
+			if (i < p.Count)
 			{
-				BagItem bagItem = .get_Item(i);
-				commonItemIconUIController.SetActiveSafely(_1: true);
+				BagItem bagItem = p.get_Item(i);
+				commonItemIconUIController.SetActiveSafely(p2: true);
 				commonItemIconUIController.SetItemInfo(bagItem, bagItem.m_count > 0);
 				commonItemIconUIController.RegisterDefaultItemClick();
 				if (flag)
@@ -277,36 +277,36 @@ public class FengShenYanYiPlotMainUIController : UIControllerBase
 	private void UpdateTips()
 	{
 		int iD = m_unrealSeaInfoList.get_Item(m_currentChapterNum - 1).ID;
-		m_tipsUIController.SetActiveSafely(_1: false);
+		m_tipsUIController.SetActiveSafely(p2: false);
 		if (!FengShenYanYiPlotUtil.IsUnlockedSectionVisited(iD))
 		{
 			ShowTips();
 		}
 	}
 
-	private IEnumerator ShowTipCoroutine(string _1, float _1, CoroutineCancellationToken _1)
+	private IEnumerator ShowTipCoroutine(string p1, float p2, CoroutineCancellationToken p3)
 	{
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p1))
 		{
-			string[] array = _1.Split(new string[1] { "\\n" }, StringSplitOptions.None);
-			string text = "Show";
+			string[] array = p1.Split(new string[1] { "\\n" }, StringSplitOptions.None);
+			string p4 = "Show";
 			string closeStateName = "Close";
 			if (array.Length == 1)
 			{
 				m_tip2.text = array[0];
-				text = "Show1";
+				p4 = "Show1";
 				closeStateName = "Close1";
 			}
 			else if (array.Length == 2)
 			{
 				m_tip1.text = array[0];
 				m_tip2.text = array[1];
-				text = "Show";
+				p4 = "Show";
 				closeStateName = "Close";
 			}
-			m_tipsUIController.SetToUIStateExtra(text);
-			yield return new WaitForSeconds(_1);
-			if (!_1.IsCanceled)
+			m_tipsUIController.SetToUIStateExtra(p4);
+			yield return new WaitForSeconds(p2);
+			if (!p3.IsCanceled)
 			{
 				m_tipsUIController.SetToUIStateExtra(closeStateName);
 				m_isTipsShow = false;
@@ -316,13 +316,13 @@ public class FengShenYanYiPlotMainUIController : UIControllerBase
 
 	private void UpdateSummonBtn()
 	{
-		m_cardButton.SetActiveSafely(_1: false);
+		m_cardButton.SetActiveSafely(p2: false);
 		ILBOperationalActivityBase activityInfo = FengShenYanYiPlotUtil.GetActivityInfo();
 		if (activityInfo == null)
 		{
 			return;
 		}
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(activityInfo._0024pIe());
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(activityInfo._0024eke());
 		if (configDataOperationalActivityInfo == null || configDataOperationalActivityInfo.OperationalActivityParms.Count == 0)
 		{
 			return;
@@ -334,23 +334,23 @@ public class FengShenYanYiPlotMainUIController : UIControllerBase
 			Debug.LogError("cardPoolConf == null: " + p);
 			return;
 		}
-		int  = 0;
-		if (configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024dxD(p, out ))
+		int p2 = 0;
+		if (configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024fyD(p, out p2))
 		{
-			m_cardButton.SetActiveSafely(_1: true);
+			m_cardButton.SetActiveSafely(p2: true);
 		}
-		else if (GameStaticVar.gamePlayer._0024zWD(p) <= GameStaticVar.playerContext.GetCurrServerTime())
+		else if (GameStaticVar.gamePlayer._0024byD(p) <= GameStaticVar.playerContext.GetCurrServerTime())
 		{
-			m_cardButton.SetActiveSafely(_1: false);
+			m_cardButton.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_cardButton.SetActiveSafely(_1: true);
+			m_cardButton.SetActiveSafely(p2: true);
 		}
-		m_cardBtnText.SetTextSafely(( == 3625) ? StringTableId.StringTableId_CardPoolEnter.GetString() : StringTableId.StringTableId_CardPoolUnlock.GetString());
+		m_cardBtnText.SetTextSafely((p2 == 3625) ? StringTableId.StringTableId_CardPoolEnter.GetString() : StringTableId.StringTableId_CardPoolUnlock.GetString());
 	}
 
-	private void OnBattleStartButtonClick(UIControllerBase _1)
+	private void OnBattleStartButtonClick(UIControllerBase p1)
 	{
 		ConfigDataUnrealSeaLevelInfo unrealSeaLevelInfo = FengShenYanYiPlotUtil.GetUnrealSeaLevelInfo(m_unrealSeaInfoList.get_Item(m_currentChapterNum - 1).ID);
 		if (unrealSeaLevelInfo != null && EventOnBattleStartButtonClick != null)

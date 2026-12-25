@@ -54,12 +54,12 @@ public sealed class TearlessGateGameStartReq : IMessage<TearlessGateGameStartReq
 	}
 
 	[DebuggerNonUserCode]
-	public TearlessGateGameStartReq(TearlessGateGameStartReq _1)
+	public TearlessGateGameStartReq(TearlessGateGameStartReq p1)
 		: this()
 	{
-		GameConfId_ = _1.GameConfId_;
-		UsedFaBaoList_ = _1.UsedFaBaoList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GameConfId_ = p1.GameConfId_;
+		UsedFaBaoList_ = p1.UsedFaBaoList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class TearlessGateGameStartReq : IMessage<TearlessGateGameStartReq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TearlessGateGameStartReq);
+		return Equals(p1 as TearlessGateGameStartReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TearlessGateGameStartReq _1)
+	public bool Equals(TearlessGateGameStartReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GameConfId != _1.GameConfId)
+		if (GameConfId != p1.GameConfId)
 		{
 			return false;
 		}
-		if (!UsedFaBaoList_.Equals(_1.UsedFaBaoList_))
+		if (!UsedFaBaoList_.Equals(p1.UsedFaBaoList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class TearlessGateGameStartReq : IMessage<TearlessGateGameStartReq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GameConfId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(GameConfId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(GameConfId);
 		}
-		UsedFaBaoList_.WriteTo(_1, _repeated_UsedFaBaoList_codec);
+		UsedFaBaoList_.WriteTo(p1, _repeated_UsedFaBaoList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,36 +150,36 @@ public sealed class TearlessGateGameStartReq : IMessage<TearlessGateGameStartReq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TearlessGateGameStartReq _1)
+	public void MergeFrom(TearlessGateGameStartReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GameConfId != 0)
+			if (p1.GameConfId != 0)
 			{
-				GameConfId = _1.GameConfId;
+				GameConfId = p1.GameConfId;
 			}
-			UsedFaBaoList_.Add(_1.UsedFaBaoList_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			UsedFaBaoList_.Add(p1.UsedFaBaoList_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GameConfId = _1.ReadInt32();
+				GameConfId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				UsedFaBaoList_.AddEntriesFrom(_1, _repeated_UsedFaBaoList_codec);
+				UsedFaBaoList_.AddEntriesFrom(p1, _repeated_UsedFaBaoList_codec);
 				break;
 			}
 		}

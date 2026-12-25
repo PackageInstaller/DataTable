@@ -16,12 +16,12 @@ public sealed class FriendAidSelectCharacterNetTask : NetWorkTaskBase
 
 	private int m_charId;
 
-	public FriendAidSelectCharacterNetTask(string _1, string _1, bool _1, int _1)
+	public FriendAidSelectCharacterNetTask(string p1, string p2, bool p3, int p4)
 	{
-		m_userId = _1;
-		m_userName = _1;
-		m_isFriend = _1;
-		m_charId = _1;
+		m_userId = p1;
+		m_userName = p2;
+		m_isFriend = p3;
+		m_charId = p4;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -48,10 +48,10 @@ public sealed class FriendAidSelectCharacterNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendFriendAidSelectCharacterReq(m_userId, m_userName, m_isFriend, m_charId);
 	}
 
-	private void OnFriendAidSelectCharacterAck(int _1, CharInstanceInfo _1)
+	private void OnFriendAidSelectCharacterAck(int p1, CharInstanceInfo p2)
 	{
-		Result = _1;
-		CharInsInfo = _1;
+		Result = p1;
+		CharInsInfo = p2;
 		OnTransactionComplete();
 	}
 }

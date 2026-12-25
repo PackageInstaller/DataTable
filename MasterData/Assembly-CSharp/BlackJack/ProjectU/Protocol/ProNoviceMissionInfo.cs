@@ -69,12 +69,12 @@ public sealed class ProNoviceMissionInfo : IMessage<ProNoviceMissionInfo>, IMess
 			}
 
 			[DebuggerNonUserCode]
-			public NoviceStageInfo(NoviceStageInfo _1)
+			public NoviceStageInfo(NoviceStageInfo p1)
 				: this()
 			{
-				StageId_ = _1.StageId_;
-				Status_ = _1.Status_;
-				_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+				StageId_ = p1.StageId_;
+				Status_ = p1.Status_;
+				_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 			}
 
 			[DebuggerNonUserCode]
@@ -84,31 +84,31 @@ public sealed class ProNoviceMissionInfo : IMessage<ProNoviceMissionInfo>, IMess
 			}
 
 			[DebuggerNonUserCode]
-			public override bool Equals(object _1)
+			public override bool Equals(object p1)
 			{
-				return Equals(_1 as NoviceStageInfo);
+				return Equals(p1 as NoviceStageInfo);
 			}
 
 			[DebuggerNonUserCode]
-			public bool Equals(NoviceStageInfo _1)
+			public bool Equals(NoviceStageInfo p1)
 			{
-				if (_1 == null)
+				if (p1 == null)
 				{
 					return false;
 				}
-				if (_1 == this)
+				if (p1 == this)
 				{
 					return true;
 				}
-				if (StageId != _1.StageId)
+				if (StageId != p1.StageId)
 				{
 					return false;
 				}
-				if (Status != _1.Status)
+				if (Status != p1.Status)
 				{
 					return false;
 				}
-				return object.Equals(_unknownFields, _1._unknownFields);
+				return object.Equals(_unknownFields, p1._unknownFields);
 			}
 
 			[DebuggerNonUserCode]
@@ -137,21 +137,21 @@ public sealed class ProNoviceMissionInfo : IMessage<ProNoviceMissionInfo>, IMess
 			}
 
 			[DebuggerNonUserCode]
-			public void WriteTo(CodedOutputStream _1)
+			public void WriteTo(CodedOutputStream p1)
 			{
 				if (StageId != 0)
 				{
-					_1.WriteRawTag(8);
-					_1.WriteInt32(StageId);
+					p1.WriteRawTag(8);
+					p1.WriteInt32(StageId);
 				}
 				if (Status)
 				{
-					_1.WriteRawTag(16);
-					_1.WriteBool(Status);
+					p1.WriteRawTag(16);
+					p1.WriteBool(Status);
 				}
 				if (_unknownFields != null)
 				{
-					_unknownFields.WriteTo(_1);
+					_unknownFields.WriteTo(p1);
 				}
 			}
 
@@ -175,38 +175,38 @@ public sealed class ProNoviceMissionInfo : IMessage<ProNoviceMissionInfo>, IMess
 			}
 
 			[DebuggerNonUserCode]
-			public void MergeFrom(NoviceStageInfo _1)
+			public void MergeFrom(NoviceStageInfo p1)
 			{
-				if (_1 != null)
+				if (p1 != null)
 				{
-					if (_1.StageId != 0)
+					if (p1.StageId != 0)
 					{
-						StageId = _1.StageId;
+						StageId = p1.StageId;
 					}
-					if (_1.Status)
+					if (p1.Status)
 					{
-						Status = _1.Status;
+						Status = p1.Status;
 					}
-					_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+					_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 				}
 			}
 
 			[DebuggerNonUserCode]
-			public void MergeFrom(CodedInputStream _1)
+			public void MergeFrom(CodedInputStream p1)
 			{
 				uint num;
-				while ((num = _1.ReadTag()) != 0)
+				while ((num = p1.ReadTag()) != 0)
 				{
 					switch (num)
 					{
 					default:
-						_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+						_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 						break;
 					case 8u:
-						StageId = _1.ReadInt32();
+						StageId = p1.ReadInt32();
 						break;
 					case 16u:
-						Status = _1.ReadBool();
+						Status = p1.ReadBool();
 						break;
 					}
 				}
@@ -285,14 +285,14 @@ public sealed class ProNoviceMissionInfo : IMessage<ProNoviceMissionInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProNoviceMissionInfo(ProNoviceMissionInfo _1)
+	public ProNoviceMissionInfo(ProNoviceMissionInfo p1)
 		: this()
 	{
-		NoviceScore_ = _1.NoviceScore_;
-		RewardStatus_ = _1.RewardStatus_.Clone();
-		GroupId_ = _1.GroupId_;
-		ExtraRewards_ = _1.ExtraRewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		NoviceScore_ = p1.NoviceScore_;
+		RewardStatus_ = p1.RewardStatus_.Clone();
+		GroupId_ = p1.GroupId_;
+		ExtraRewards_ = p1.ExtraRewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -302,39 +302,39 @@ public sealed class ProNoviceMissionInfo : IMessage<ProNoviceMissionInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProNoviceMissionInfo);
+		return Equals(p1 as ProNoviceMissionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProNoviceMissionInfo _1)
+	public bool Equals(ProNoviceMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (NoviceScore != _1.NoviceScore)
+		if (NoviceScore != p1.NoviceScore)
 		{
 			return false;
 		}
-		if (!RewardStatus_.Equals(_1.RewardStatus_))
+		if (!RewardStatus_.Equals(p1.RewardStatus_))
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (!ExtraRewards_.Equals(_1.ExtraRewards_))
+		if (!ExtraRewards_.Equals(p1.ExtraRewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -365,23 +365,23 @@ public sealed class ProNoviceMissionInfo : IMessage<ProNoviceMissionInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (NoviceScore != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(NoviceScore);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(NoviceScore);
 		}
-		RewardStatus_.WriteTo(_1, _repeated_RewardStatus_codec);
+		RewardStatus_.WriteTo(p1, _repeated_RewardStatus_codec);
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupId);
 		}
-		ExtraRewards_.WriteTo(_1, _repeated_ExtraRewards_codec);
+		ExtraRewards_.WriteTo(p1, _repeated_ExtraRewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -407,47 +407,47 @@ public sealed class ProNoviceMissionInfo : IMessage<ProNoviceMissionInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProNoviceMissionInfo _1)
+	public void MergeFrom(ProNoviceMissionInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.NoviceScore != 0)
+			if (p1.NoviceScore != 0)
 			{
-				NoviceScore = _1.NoviceScore;
+				NoviceScore = p1.NoviceScore;
 			}
-			RewardStatus_.Add(_1.RewardStatus_);
-			if (_1.GroupId != 0)
+			RewardStatus_.Add(p1.RewardStatus_);
+			if (p1.GroupId != 0)
 			{
-				GroupId = _1.GroupId;
+				GroupId = p1.GroupId;
 			}
-			ExtraRewards_.Add(_1.ExtraRewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ExtraRewards_.Add(p1.ExtraRewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				NoviceScore = _1.ReadInt32();
+				NoviceScore = p1.ReadInt32();
 				break;
 			case 18u:
-				RewardStatus_.AddEntriesFrom(_1, _repeated_RewardStatus_codec);
+				RewardStatus_.AddEntriesFrom(p1, _repeated_RewardStatus_codec);
 				break;
 			case 24u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				ExtraRewards_.AddEntriesFrom(_1, _repeated_ExtraRewards_codec);
+				ExtraRewards_.AddEntriesFrom(p1, _repeated_ExtraRewards_codec);
 				break;
 			}
 		}

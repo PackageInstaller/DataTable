@@ -39,10 +39,10 @@ public class ComposeQualityChooseUIController : UIControllerBase
 	[AutoBind(".", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_panelUICtrl;
 
-	public void ShowView(int _1)
+	public void ShowView(int p1)
 	{
 		m_panelUICtrl.SetToUIStateExtra("Show");
-		m_putValueText.text = _1.ToString();
+		m_putValueText.text = p1.ToString();
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -70,18 +70,18 @@ public class ComposeQualityChooseUIController : UIControllerBase
 		}
 	}
 
-	private void OnSSRToggleChg(bool _1)
+	private void OnSSRToggleChg(bool p1)
 	{
-		m_isSsrSel = _1;
+		m_isSsrSel = p1;
 	}
 
-	private void OnRToggleChg(bool _1)
+	private void OnRToggleChg(bool p1)
 	{
-		m_isRSel = _1;
+		m_isRSel = p1;
 	}
 
-	private void OnSRToggleChg(bool _1)
+	private void OnSRToggleChg(bool p1)
 	{
-		m_isSRSel = _1;
+		m_isSRSel = p1;
 	}
 }

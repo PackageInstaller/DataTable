@@ -20,23 +20,23 @@ public class DramaMoveTimelineObjPos : DramaBase
 
 	public TargetType targetType => m_targetType;
 
-	public override bool TryGet(string _1, ref int _1)
+	public override bool TryGet(string p1, ref int p2)
 	{
-		if (_1 != null && _1 == "targetType")
+		if (p1 != null && p1 == "targetType")
 		{
-			_1 = (int)m_targetType;
+			p2 = (int)m_targetType;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override void Set(string _1, int _1)
+	public override void Set(string p1, int p2)
 	{
-		if (_1 != null && _1 == "targetType")
+		if (p1 != null && p1 == "targetType")
 		{
-			m_targetType = (TargetType)_1;
+			m_targetType = (TargetType)p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()

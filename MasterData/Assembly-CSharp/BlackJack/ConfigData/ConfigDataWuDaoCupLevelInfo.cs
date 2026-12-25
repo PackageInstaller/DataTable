@@ -138,7 +138,7 @@ public sealed class ConfigDataWuDaoCupLevelInfo : IMessage<ConfigDataWuDaoCupLev
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	public static void ClearConfigDataCacheForGM()
 	{
@@ -151,17 +151,17 @@ public sealed class ConfigDataWuDaoCupLevelInfo : IMessage<ConfigDataWuDaoCupLev
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWuDaoCupLevelInfo(ConfigDataWuDaoCupLevelInfo _1)
+	public ConfigDataWuDaoCupLevelInfo(ConfigDataWuDaoCupLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SectId_ = _1.SectId_;
-		Difficulty_ = _1.Difficulty_;
-		Prosperity_ = _1.Prosperity_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		AffixList_ = _1.AffixList_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SectId_ = p1.SectId_;
+		Difficulty_ = p1.Difficulty_;
+		Prosperity_ = p1.Prosperity_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		AffixList_ = p1.AffixList_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,51 +171,51 @@ public sealed class ConfigDataWuDaoCupLevelInfo : IMessage<ConfigDataWuDaoCupLev
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWuDaoCupLevelInfo);
+		return Equals(p1 as ConfigDataWuDaoCupLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWuDaoCupLevelInfo _1)
+	public bool Equals(ConfigDataWuDaoCupLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SectId != _1.SectId)
+		if (SectId != p1.SectId)
 		{
 			return false;
 		}
-		if (Difficulty != _1.Difficulty)
+		if (Difficulty != p1.Difficulty)
 		{
 			return false;
 		}
-		if (Prosperity != _1.Prosperity)
+		if (Prosperity != p1.Prosperity)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (!AffixList_.Equals(_1.AffixList_))
+		if (!AffixList_.Equals(p1.AffixList_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -261,42 +261,42 @@ public sealed class ConfigDataWuDaoCupLevelInfo : IMessage<ConfigDataWuDaoCupLev
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SectId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SectId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SectId);
 		}
 		if (Difficulty != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Difficulty);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Difficulty);
 		}
 		if (Prosperity != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Prosperity);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Prosperity);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BattleSceneId);
 		}
-		AffixList_.WriteTo(_1, _repeated_AffixList_codec);
+		AffixList_.WriteTo(p1, _repeated_AffixList_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -337,36 +337,36 @@ public sealed class ConfigDataWuDaoCupLevelInfo : IMessage<ConfigDataWuDaoCupLev
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWuDaoCupLevelInfo _1)
+	public void MergeFrom(ConfigDataWuDaoCupLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SectId != 0)
+		if (p1.SectId != 0)
 		{
-			SectId = _1.SectId;
+			SectId = p1.SectId;
 		}
-		if (_1.Difficulty != 0)
+		if (p1.Difficulty != 0)
 		{
-			Difficulty = _1.Difficulty;
+			Difficulty = p1.Difficulty;
 		}
-		if (_1.Prosperity != 0)
+		if (p1.Prosperity != 0)
 		{
-			Prosperity = _1.Prosperity;
+			Prosperity = p1.Prosperity;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
 		if (AffixList_ == CommonFields.DefaultInts)
 		{
 			AffixList_ = CommonFields.TempInts;
-			AffixList_.Add(_1.AffixList_);
+			AffixList_.Add(p1.AffixList_);
 			if (AffixList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -378,47 +378,47 @@ public sealed class ConfigDataWuDaoCupLevelInfo : IMessage<ConfigDataWuDaoCupLev
 		}
 		else
 		{
-			AffixList_.Add(_1.AffixList_);
+			AffixList_.Add(p1.AffixList_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SectId = _1.ReadInt32();
+				SectId = p1.ReadInt32();
 				break;
 			case 32u:
-				Difficulty = _1.ReadInt32();
+				Difficulty = p1.ReadInt32();
 				break;
 			case 40u:
-				Prosperity = _1.ReadInt32();
+				Prosperity = p1.ReadInt32();
 				break;
 			case 48u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (AffixList_ == CommonFields.DefaultInts)
 				{
 					AffixList_ = CommonFields.TempInts;
-					AffixList_.AddEntriesFrom(_1, _repeated_AffixList_codec);
+					AffixList_.AddEntriesFrom(p1, _repeated_AffixList_codec);
 					if (AffixList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -430,11 +430,11 @@ public sealed class ConfigDataWuDaoCupLevelInfo : IMessage<ConfigDataWuDaoCupLev
 				}
 				else
 				{
-					AffixList_.AddEntriesFrom(_1, _repeated_AffixList_codec);
+					AffixList_.AddEntriesFrom(p1, _repeated_AffixList_codec);
 				}
 				break;
 			case 66u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

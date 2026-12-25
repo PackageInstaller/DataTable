@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class RelicBattleMainUITask(string _1) : UITask(typeof(RelicBattleMainUITask).Name)
+public class RelicBattleMainUITask(string p1) : UITask(typeof(RelicBattleMainUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -75,22 +75,22 @@ public class RelicBattleMainUITask(string _1) : UITask(typeof(RelicBattleMainUIT
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static RelicBattleMainUITask StartUITask(UIIntent _1, int _1, Action<bool> _1 = null)
+	public static RelicBattleMainUITask StartUITask(UIIntent p1, int p2, Action<bool> p3 = null)
 	{
-		ConfigDataRelicBattleEntryInfo configDataRelicBattleEntryInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleEntryInfo(_1);
+		ConfigDataRelicBattleEntryInfo configDataRelicBattleEntryInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleEntryInfo(p2);
 		if (configDataRelicBattleEntryInfo == null)
 		{
 			return null;
 		}
-		if (!RelicBattleMainUtil.IsFuncOpen(_1: true))
+		if (!RelicBattleMainUtil.IsFuncOpen(p1: true))
 		{
 			return null;
 		}
 		RelicBattleMainUtil.InitHistoryInfo();
 		EquipSeparatorWrapper.SendEnterEquipSeparator(configDataRelicBattleEntryInfo.ESType);
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(RelicBattleMainUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
-		RelicBattleMainUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as RelicBattleMainUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(RelicBattleMainUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_EntryId, p2);
+		RelicBattleMainUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3) as RelicBattleMainUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start RelicBattleMainUITask failed.");
@@ -98,17 +98,17 @@ public class RelicBattleMainUITask(string _1) : UITask(typeof(RelicBattleMainUIT
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		if (!RelicBattleMainUtil.IsFuncOpen())
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
@@ -119,13 +119,13 @@ public class RelicBattleMainUITask(string _1) : UITask(typeof(RelicBattleMainUIT
 			return false;
 		}
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -227,36 +227,36 @@ public class RelicBattleMainUITask(string _1) : UITask(typeof(RelicBattleMainUIT
 
 	protected override void UpdateView()
 	{
-		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume || IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ResetPanel);
-		m_mainCtrl.UpdatePanel(m_entryId, m_activityId, m_difficulty, m_levelIdList, flag);
+		bool p = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume || IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ResetPanel);
+		m_mainCtrl.UpdatePanel(m_entryId, m_activityId, m_difficulty, m_levelIdList, p);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_optionalCharPanelCtrl.ShowOrHidePanel(false, true);
-			m_yongbingPanelCtrl.ShowOrHidePanel(false, true);
+			m_optionalCharPanelCtrl.ShowOrHidePanel(p1: false, p2: true);
+			m_yongbingPanelCtrl.ShowOrHidePanel(p1: false, p2: true);
 			m_mainCtrl.InitRankList(m_entryId, m_rankTypeList);
 			UpdateRankInfo();
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		RelicBattleMainUtil.UpdateRedMark();
 		RelicBattleMainUtil.SetLevelRead();
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("RelicBattleMainUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask(Pause);
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("RelicBattleMainUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_RelicBattle);
 	}
 
-	private void OnDifficultyChangeButtonClick(UIControllerBase _1)
+	private void OnDifficultyChangeButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("RelicBattleMainUITask.OnDifficultyChangeButtonClick");
 		RelicBattleDifficultyChangeUITask.StartUITask(m_entryId, () =>
@@ -266,13 +266,13 @@ public class RelicBattleMainUITask(string _1) : UITask(typeof(RelicBattleMainUIT
 		});
 	}
 
-	private void OnRelicDetailButtonClick(UIControllerBase _1)
+	private void OnRelicDetailButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("RelicBattleMainUITask.OnRelicDetailButtonClick");
 		RelicBattleRelicDetailUITask.StartUITask(RelicBattleMainUtil.GetRelicIdByDifficulty(m_entryId, m_difficulty));
 	}
 
-	private void OnMissionButtonClick(UIControllerBase _1)
+	private void OnMissionButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("RelicBattleMainUITask.OnMissionButtonClick");
 		CommonActivityAchievementUITask.StartUITask(m_currIntent, MissionType.MissionType_RelicBattle, () =>
@@ -281,44 +281,44 @@ public class RelicBattleMainUITask(string _1) : UITask(typeof(RelicBattleMainUIT
 		});
 	}
 
-	private void OnHistoryButtonClick(UIControllerBase _1)
+	private void OnHistoryButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("RelicBattleMainUITask.OnHistoryButtonClick");
 		RelicBattleHistoryUITask.StartUITask(m_entryId);
 	}
 
-	private void OnOptionalCharButtonClick(UIControllerBase _1)
+	private void OnOptionalCharButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("RelicBattleMainUITask.OnOptionalCharButtonClick");
 		ConfigDataRelicBattleEntryInfo configDataRelicBattleEntryInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleEntryInfo(m_entryId);
 		m_optionalCharPanelCtrl.UpdatePanel(configDataRelicBattleEntryInfo.RelicCharIds);
-		m_optionalCharPanelCtrl.ShowOrHidePanel(true, false);
+		m_optionalCharPanelCtrl.ShowOrHidePanel(p1: true, p2: false);
 	}
 
-	private void OnYongBingButtonClick(UIControllerBase _1)
+	private void OnYongBingButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("RelicBattleMainUITask.OnYongBingButtonClick");
 		ConfigDataRelicBattleEntryInfo configDataRelicBattleEntryInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleEntryInfo(m_entryId);
 		m_yongbingPanelCtrl.UpdatePanel(configDataRelicBattleEntryInfo.AllYongCharIds, configDataRelicBattleEntryInfo.YongCharIds);
-		m_yongbingPanelCtrl.ShowOrHidePanel(true, false);
+		m_yongbingPanelCtrl.ShowOrHidePanel(p1: true, p2: false);
 	}
 
-	private void OnOptionalCharCloseButtonClick(UIControllerBase _1)
+	private void OnOptionalCharCloseButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("RelicBattleMainUITask.OnOptionalCharCloseButtonClick");
-		m_optionalCharPanelCtrl.ShowOrHidePanel(false, false);
+		m_optionalCharPanelCtrl.ShowOrHidePanel(p1: false, p2: false);
 	}
 
-	private void OnYongBingCloseButtonClick(UIControllerBase _1)
+	private void OnYongBingCloseButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("RelicBattleMainUITask.OnYongBingCloseButtonClick");
-		m_yongbingPanelCtrl.ShowOrHidePanel(false, false);
+		m_yongbingPanelCtrl.ShowOrHidePanel(p1: false, p2: false);
 	}
 
-	private void OnEquipSeparatorBtnClick(UIControllerBase _1)
+	private void OnEquipSeparatorBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("GDTribulationMainUITask.RelicBattleMainUITask");
-		if (!RelicBattleMainUtil.IsFuncOpen(_1: true))
+		if (!RelicBattleMainUtil.IsFuncOpen(p1: true))
 		{
 			return;
 		}
@@ -336,26 +336,26 @@ public class RelicBattleMainUITask(string _1) : UITask(typeof(RelicBattleMainUIT
 		});
 	}
 
-	private void OnLevelItemClick(int _1)
+	private void OnLevelItemClick(int p1)
 	{
 		Debug.Log("GDTribulationMainUITask.OnLevelItemClick");
-		if (!RelicBattleMainUtil.IsLevelUnlock(m_entryId, _1))
+		if (!RelicBattleMainUtil.IsLevelUnlock(m_entryId, p1))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_LevelLockTip);
 			return;
 		}
 		RelicBattleMainUtil.UpdateRedMark();
-		RelicBattleBattleDetailUITask.StartTask(m_entryId, _1);
+		RelicBattleBattleDetailUITask.StartTask(m_entryId, p1);
 	}
 
-	private void OnRankDetailButtonClick(RankingListType _1, int _1)
+	private void OnRankDetailButtonClick(RankingListType p1, int p2)
 	{
 		Debug.Log("GDTribulationMainUITask.OnRankDetailButtonClick");
-		if (!RelicBattleMainUtil.IsFuncOpen(_1: true))
+		if (!RelicBattleMainUtil.IsFuncOpen(p1: true))
 		{
 			return;
 		}
-		RelicBattleRankUITask.StartTask(m_currIntent, _1, null, (bool flag) =>
+		RelicBattleRankUITask.StartTask(m_currIntent, p1, null, (bool flag) =>
 		{
 			if (flag)
 			{
@@ -364,11 +364,11 @@ public class RelicBattleMainUITask(string _1) : UITask(typeof(RelicBattleMainUIT
 		});
 	}
 
-	private void OnPlayerStrongCharClickCb(UserSummary _1)
+	private void OnPlayerStrongCharClickCb(UserSummary p1)
 	{
-		if (!(_1.UserId == GameStaticVar.gamePlayer._0024ojD()))
+		if (!(p1.UserId == GameStaticVar.gamePlayer._0024qkD()))
 		{
-			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(_1, Vector3.zero, PostionType.Left, m_currIntent);
+			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(p1, Vector3.zero, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)
 			{
 				playerSimpleInfoUITask.EventOnClose += PlayerSimpleInfoUITask_OnClose;
@@ -377,18 +377,18 @@ public class RelicBattleMainUITask(string _1) : UITask(typeof(RelicBattleMainUIT
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask _1)
+	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
-			_1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
+			p1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
+			p1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask _1, UserSummary _1)
+	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask p1, UserSummary p2)
 	{
-		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, _1.UserId);
+		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, p2.UserId);
 	}
 
 	private void UpdateRankInfo()
@@ -399,36 +399,36 @@ public class RelicBattleMainUITask(string _1) : UITask(typeof(RelicBattleMainUIT
 		}
 	}
 
-	private void SendGetUerInfoMsg(RankingListType _1)
+	private void SendGetUerInfoMsg(RankingListType p1)
 	{
-		if (!m_rankTypeList.Contains(_1))
+		if (!m_rankTypeList.Contains(p1))
 		{
 			return;
 		}
-		CommonActivityRankUITask.SendRankingListReq(_1, m_entryId, (bool flag) =>
+		CommonActivityRankUITask.SendRankingListReq(p1, m_entryId, (bool flag) =>
 		{
 			if (flag)
 			{
-				string text = RankingListHelper._0024Ykb(_1, m_entryId);
-				RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+				string p2 = RankingListHelper._0024Elb(p1, m_entryId);
+				RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p2);
 				if (rankingListInfo != null && rankingListInfo.PlayerList != null && rankingListInfo.PlayerList.Count != 0)
 				{
 					List<string> list = new List<string>();
 					string userId = rankingListInfo.PlayerList.get_Item(0).UserSummary.UserId;
 					foreach (RankingListType rankType in m_rankTypeList)
 					{
-						list.Add((rankType == _1) ? userId : "");
+						list.Add((rankType == p1) ? userId : "");
 					}
-					new RelicBattleRecordGetNetTask(list, m_entryId, 1, 0, _1: false).Start();
+					new RelicBattleRecordGetNetTask(list, m_entryId, 1, 0, p5: false).Start();
 				}
 			}
 		});
 	}
 
-	private void OnRecordGetAck(int _1, int _1, int _1, List<RelicBattleCompletedInfo> _1, List<RelicBattleCompletedInfo> _1, List<RelicBattleCompletedInfo> _1)
+	private void OnRecordGetAck(int p1, int p2, int p3, List<RelicBattleCompletedInfo> p4, List<RelicBattleCompletedInfo> p5, List<RelicBattleCompletedInfo> p6)
 	{
 		Debug.Log("RelicBattleMainUITask.OnRecordGetAck");
-		if (_1 != 1 || State != TaskState.Running || _1 != 0 || !(m_mainCtrl != null))
+		if (p2 != 1 || State != TaskState.Running || p1 != 0 || !(m_mainCtrl != null))
 		{
 			return;
 		}
@@ -438,13 +438,13 @@ public class RelicBattleMainUITask(string _1) : UITask(typeof(RelicBattleMainUIT
 			switch (rankType)
 			{
 			case RankingListType.RankingListType_RelicBattleTotalDamage:
-				relicBattleCompletedInfo = _1.GetValueSafely(0);
+				relicBattleCompletedInfo = p4.GetValueSafely(0);
 				break;
 			case RankingListType.RankingListType_RelicBattleCharDamage:
-				relicBattleCompletedInfo = _1.GetValueSafely(0);
+				relicBattleCompletedInfo = p5.GetValueSafely(0);
 				break;
 			case RankingListType.RankingListType_RelicBattleSkillDamage:
-				relicBattleCompletedInfo = _1.GetValueSafely(0);
+				relicBattleCompletedInfo = p6.GetValueSafely(0);
 				break;
 			}
 			if (relicBattleCompletedInfo != null)
@@ -454,9 +454,9 @@ public class RelicBattleMainUITask(string _1) : UITask(typeof(RelicBattleMainUIT
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 		}
@@ -474,22 +474,22 @@ public class RelicBattleMainUITask(string _1) : UITask(typeof(RelicBattleMainUIT
 		m_playerContext.EventOnRelicBattleRecordGetAck -= OnRecordGetAck;
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 
-	private void OnRelicBattleResetBattleAck(int _1)
+	private void OnRelicBattleResetBattleAck(int p1)
 	{
 		Debug.Log("RelicBattleMainUITask.OnRelicBattleResetBattleAck");
-		if (_1 == 0 && State == TaskState.Running && m_mainCtrl != null)
+		if (p1 == 0 && State == TaskState.Running && m_mainCtrl != null)
 		{
-			m_mainCtrl.UpdateLevelList(m_levelIdList, _1: false);
+			m_mainCtrl.UpdateLevelList(m_levelIdList, p2: false);
 		}
 	}
 

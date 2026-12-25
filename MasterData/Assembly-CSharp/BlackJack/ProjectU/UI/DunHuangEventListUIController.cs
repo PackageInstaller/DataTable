@@ -47,25 +47,25 @@ public class DunHuangEventListUIController : UIControllerBase
 
 	public event Action<ConfigDataUnrealSeaLevelInfo> EventOnSweepCb;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataUnrealSeaBattleSectionInfo _1)
+	public void UpdateView(ConfigDataUnrealSeaBattleSectionInfo p1)
 	{
-		ConfUnrealSeaBattleSectionInfo = _1;
+		ConfUnrealSeaBattleSectionInfo = p1;
 		m_sweepItemId = 0;
 		m_itemPool.Deactive();
 		List<ConfigDataUnrealSeaLevelInfo> list = new List<ConfigDataUnrealSeaLevelInfo>();
 		GreenSnakeUtils.GetBattleLevelList(ConfUnrealSeaBattleSectionInfo, list);
 		foreach (ConfigDataUnrealSeaLevelInfo item in list)
 		{
-			bool _2 = false;
-			DunHuangEventItemUIController dunHuangEventItemUIController = m_itemPool.Allocate(out _2);
+			bool p2 = false;
+			DunHuangEventItemUIController dunHuangEventItemUIController = m_itemPool.Allocate(out p2);
 			dunHuangEventItemUIController.ShowItem(item);
-			if (_2)
+			if (p2)
 			{
 				dunHuangEventItemUIController.EventOnItem += OnItemCb;
 				dunHuangEventItemUIController.EventOnBless += OnBlessCb;
@@ -93,7 +93,7 @@ public class DunHuangEventListUIController : UIControllerBase
 		m_bGBlackImage.onClick.AddListener(OnBackCb);
 		m_closeButton.onClick.AddListener(OnBackCb);
 		m_itemPool.Setup(m_item1, m_itemGroup);
-		m_item1.SetActiveSafely(_1: false);
+		m_item1.SetActiveSafely(p2: false);
 	}
 
 	private void OnBackCb()
@@ -104,27 +104,27 @@ public class DunHuangEventListUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemCb(ConfigDataUnrealSeaLevelInfo _1)
+	private void OnItemCb(ConfigDataUnrealSeaLevelInfo p1)
 	{
 		if (EventOnEnter != null)
 		{
-			EventOnEnter(_1);
+			EventOnEnter(p1);
 		}
 	}
 
-	private void OnBlessCb(GameObject _1, ConfigDataUnrealSeaLevelInfo _1)
+	private void OnBlessCb(GameObject p1, ConfigDataUnrealSeaLevelInfo p2)
 	{
 		if (EventOnBless != null)
 		{
-			EventOnBless(_1, _1);
+			EventOnBless(p1, p2);
 		}
 	}
 
-	private void OnEventSweepCb(ConfigDataUnrealSeaLevelInfo _1)
+	private void OnEventSweepCb(ConfigDataUnrealSeaLevelInfo p1)
 	{
 		if (EventOnSweepCb != null)
 		{
-			EventOnSweepCb(_1);
+			EventOnSweepCb(p1);
 		}
 	}
 

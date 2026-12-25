@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class PlayerDiceInfo
 {
 	[CompilerGenerated]
-	private int _0024seA;
+	private int _0024kEA;
 
 	[CompilerGenerated]
-	private int _0024SeA;
+	private int _0024KEA;
 
 	[CompilerGenerated]
-	private int _0024teA;
+	private int _0024lEA;
 
 	[CompilerGenerated]
-	private int _0024TeA;
+	private int _0024LEA;
 
 	[CompilerGenerated]
-	private int _0024ueA;
+	private int _0024mEA;
 
 	[CompilerGenerated]
-	private int _0024UeA;
+	private int _0024MEA;
 
 	public List<int> ClaimedRoundList = new List<int>();
 
@@ -32,12 +32,12 @@ public class PlayerDiceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024seA;
+			return _0024kEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024seA = value;
+			_0024kEA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class PlayerDiceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SeA;
+			return _0024KEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SeA = value;
+			_0024KEA = value;
 		}
 	}
 
@@ -60,12 +60,12 @@ public class PlayerDiceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024teA;
+			return _0024lEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024teA = value;
+			_0024lEA = value;
 		}
 	}
 
@@ -74,12 +74,12 @@ public class PlayerDiceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TeA;
+			return _0024LEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TeA = value;
+			_0024LEA = value;
 		}
 	}
 
@@ -88,12 +88,12 @@ public class PlayerDiceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ueA;
+			return _0024mEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ueA = value;
+			_0024mEA = value;
 		}
 	}
 
@@ -102,18 +102,18 @@ public class PlayerDiceInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UeA;
+			return _0024MEA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UeA = value;
+			_0024MEA = value;
 		}
 	}
 
-	public void _0024UGb(int _1)
+	public void _0024AHb(int p1)
 	{
-		ActivityId = _1;
+		ActivityId = p1;
 		FreeCount = 0;
 		CurrentSlot = 0;
 		DiceRound = 0;

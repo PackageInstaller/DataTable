@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class TurnTable0B1GetRewardUITask(string _1) : TurnTableGetRewardUITask(typeof(TurnTable0B1GetRewardUITask).Name)
+public class TurnTable0B1GetRewardUITask(string p1) : TurnTableGetRewardUITask(typeof(TurnTable0B1GetRewardUITask).Name)
 {
 	protected readonly LayerDesc[] m_layerDescs = new LayerDesc[1]
 	{
@@ -33,12 +33,12 @@ public class TurnTable0B1GetRewardUITask(string _1) : TurnTableGetRewardUITask(t
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrlDess;
 
-	public new static void StartTask(string _1, List<BagItem> _1, Action _1 = null)
+	public new static void StartTask(string p1, List<BagItem> p2, Action p3 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(TurnTable0B1GetRewardUITask).Name);
-		uIIntentCustom.SetParam("UIState", _1);
-		uIIntentCustom.SetParam("ItemList", _1);
-		uIIntentCustom.SetParam("OnClose", _1);
+		uIIntentCustom.SetParam("UIState", p1);
+		uIIntentCustom.SetParam("ItemList", p2);
+		uIIntentCustom.SetParam("OnClose", p3);
 		UIManager.Instance.StartUITask(uIIntentCustom);
 	}
 }

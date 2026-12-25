@@ -12,7 +12,7 @@ public class WeatherBufLevelUpProcessClip : ActionProcessClip
 			return;
 		}
 		BattleActorWeatherBuf curWeatherBuf = actionProcessWeatherBufLevelUp.m_curWeatherBuf;
-		Singleton<EventManager>.Instance._0024VNb(EventID.BattleEvent_WeatherSkillChange, curWeatherBuf);
+		Singleton<EventManager>.Instance._0024BOb(EventID.BattleEvent_WeatherSkillChange, curWeatherBuf);
 		End();
 	}
 }

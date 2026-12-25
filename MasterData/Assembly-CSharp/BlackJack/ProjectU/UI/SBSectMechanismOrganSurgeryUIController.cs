@@ -32,36 +32,36 @@ public class SBSectMechanismOrganSurgeryUIController : UIControllerBase
 			GameObjectUtility.AddControllerToGameObject<SBSectMechanismOrganSurgeryCategoryUIController>(m_organSurgeryCategoryObj);
 		}
 		m_pool.Setup(m_organSurgeryCategoryObj, m_organSurgeryCategoryRoot);
-		m_organSurgeryCategoryObj.SetActiveSafely(_1: false);
+		m_organSurgeryCategoryObj.SetActiveSafely(p2: false);
 	}
 
-	public void UpdatePanel(Dictionary<int, List<int>> _1)
+	public void UpdatePanel(Dictionary<int, List<int>> p1)
 	{
 		m_pool.Deactive();
-		List<int> list = new List<int>(_1.Keys);
-		list.Sort((int num, int num2) =>
+		List<int> list = new List<int>(p1.Keys);
+		list.Sort((int p3, int p4) =>
 		{
-			ConfigDataSelfBuildSectOrganSurgeryCategoryInfo configDataSelfBuildSectOrganSurgeryCategoryInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganSurgeryCategoryInfo(num);
-			ConfigDataSelfBuildSectOrganSurgeryCategoryInfo configDataSelfBuildSectOrganSurgeryCategoryInfo2 = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganSurgeryCategoryInfo(num2);
+			ConfigDataSelfBuildSectOrganSurgeryCategoryInfo configDataSelfBuildSectOrganSurgeryCategoryInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganSurgeryCategoryInfo(p3);
+			ConfigDataSelfBuildSectOrganSurgeryCategoryInfo configDataSelfBuildSectOrganSurgeryCategoryInfo2 = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganSurgeryCategoryInfo(p4);
 			return configDataSelfBuildSectOrganSurgeryCategoryInfo.Sort - configDataSelfBuildSectOrganSurgeryCategoryInfo2.Sort;
 		});
 		foreach (int item in list)
 		{
-			SBSectMechanismOrganSurgeryCategoryUIController sBSectMechanismOrganSurgeryCategoryUIController = m_pool.Allocate(out var _2);
-			if (_2)
+			SBSectMechanismOrganSurgeryCategoryUIController sBSectMechanismOrganSurgeryCategoryUIController = m_pool.Allocate(out var p2);
+			if (p2)
 			{
 				sBSectMechanismOrganSurgeryCategoryUIController.Init();
 				sBSectMechanismOrganSurgeryCategoryUIController.EventOnOrganSurgeryItemClick += OnOrganSurgeryItemButtonClick;
 			}
-			sBSectMechanismOrganSurgeryCategoryUIController.UpdateItem(item, _1.get_Item(item));
+			sBSectMechanismOrganSurgeryCategoryUIController.UpdateItem(item, p1.get_Item(item));
 		}
 	}
 
-	private void OnOrganSurgeryItemButtonClick(int _1)
+	private void OnOrganSurgeryItemButtonClick(int p1)
 	{
 		if (EventOnOrganSurgeryItemClick != null)
 		{
-			EventOnOrganSurgeryItemClick(_1);
+			EventOnOrganSurgeryItemClick(p1);
 		}
 	}
 }

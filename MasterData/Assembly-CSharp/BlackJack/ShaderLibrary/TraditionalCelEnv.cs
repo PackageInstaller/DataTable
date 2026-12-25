@@ -26,12 +26,12 @@ public class TraditionalCelEnv : MonoBehaviour
 	{
 		public string curSelectedProfileName = "";
 
-		public bool Equals(CharacterLightProfile _1)
+		public bool Equals(CharacterLightProfile p1)
 		{
-			return GetHashCode() == _1.GetHashCode();
+			return GetHashCode() == p1.GetHashCode();
 		}
 
-		public CharacterLightProfile(bool _1 = false)
+		public CharacterLightProfile(bool p1 = false)
 		{
 		}
 	}
@@ -62,7 +62,7 @@ public class TraditionalCelEnv : MonoBehaviour
 
 	public bool overrideCharacterLightProfile;
 
-	public CharacterLightProfile characterLightProfile = new CharacterLightProfile(_1: true);
+	public CharacterLightProfile characterLightProfile = new CharacterLightProfile(p1: true);
 
 	private static TraditionalCelEnv sInstanceCache;
 
@@ -88,13 +88,13 @@ public class TraditionalCelEnv : MonoBehaviour
 			{
 				return sGlobalCharacterLightProfileEnv.get_Item(sGlobalCharacterLightProfileEnv.Count - 1).characterLightProfile;
 			}
-			return new CharacterLightProfile(_1: true);
+			return new CharacterLightProfile(p1: true);
 		}
 	}
 
-	public static TraditionalCelEnv GetGlobalInstance(Scene _1)
+	public static TraditionalCelEnv GetGlobalInstance(Scene p1)
 	{
-		if ((bool)sInstanceCache && sInstanceCache.gameObject.scene == _1)
+		if ((bool)sInstanceCache && sInstanceCache.gameObject.scene == p1)
 		{
 			return sInstanceCache;
 		}
@@ -103,7 +103,7 @@ public class TraditionalCelEnv : MonoBehaviour
 		if (sInstances.Count > 0)
 		{
 			int num = sInstances.Count - 1;
-			while ((!traditionalCelEnv || !traditionalCelEnv.isActiveAndEnabled || (bool)traditionalCelEnv.focus || traditionalCelEnv.gameObject.scene != _1) && num >= 0)
+			while ((!traditionalCelEnv || !traditionalCelEnv.isActiveAndEnabled || (bool)traditionalCelEnv.focus || traditionalCelEnv.gameObject.scene != p1) && num >= 0)
 			{
 				traditionalCelEnv = sInstances.get_Item(num);
 				num--;
@@ -116,16 +116,16 @@ public class TraditionalCelEnv : MonoBehaviour
 		return traditionalCelEnv;
 	}
 
-	public static TraditionalCelEnv GetShadingEnvFor(GameObject _1)
+	public static TraditionalCelEnv GetShadingEnvFor(GameObject p1)
 	{
 		for (int i = 0; i < sInstances.Count; i++)
 		{
-			if ((bool)sInstances.get_Item(i) && sInstances.get_Item(i).isActiveAndEnabled && (bool)sInstances.get_Item(i).focus && _1.transform.IsChildOf(sInstances.get_Item(i).focus.transform) && sInstances.get_Item(i).gameObject.scene == _1.scene)
+			if ((bool)sInstances.get_Item(i) && sInstances.get_Item(i).isActiveAndEnabled && (bool)sInstances.get_Item(i).focus && p1.transform.IsChildOf(sInstances.get_Item(i).focus.transform) && sInstances.get_Item(i).gameObject.scene == p1.scene)
 			{
 				return sInstances.get_Item(i);
 			}
 		}
-		return GetGlobalInstance(_1.scene);
+		return GetGlobalInstance(p1.scene);
 	}
 
 	private void Awake()
@@ -179,22 +179,22 @@ public class TraditionalCelEnv : MonoBehaviour
 		return new Vector3(characterLightDir.y, 0f - characterLightDir.x, characterLightDir.z);
 	}
 
-	public void SetPointLightParam(float _1, float _1, float _1, float _1)
+	public void SetPointLightParam(float p1, float p2, float p3, float p4)
 	{
-		pointLightAttenuationMax = _1;
-		pointLightDynamicIntensityMax = _1;
-		pointLightDynamicIntensityMin = _1;
-		pointLightExtraSaturate = _1;
+		pointLightAttenuationMax = p1;
+		pointLightDynamicIntensityMax = p3;
+		pointLightDynamicIntensityMin = p2;
+		pointLightExtraSaturate = p4;
 	}
 
-	public void SetLightRotation(Quaternion _1)
+	public void SetLightRotation(Quaternion p1)
 	{
-		lightEulerAngles = _1.eulerAngles;
-		lightRotation = _1;
+		lightEulerAngles = p1.eulerAngles;
+		lightRotation = p1;
 	}
 
-	public void CopyFrom(TraditionalCelEnv _1)
+	public void CopyFrom(TraditionalCelEnv p1)
 	{
-		lightRotation = _1.lightRotation;
+		lightRotation = p1.lightRotation;
 	}
 }

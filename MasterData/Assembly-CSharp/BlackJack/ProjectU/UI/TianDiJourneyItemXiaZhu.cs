@@ -43,11 +43,11 @@ public class TianDiJourneyItemXiaZhu : TianDiJourneyUIDetailItemBase
 		m_button.OnClick.AddListener(OnBtnClick);
 	}
 
-	public override void UpdateView(TianDiJourneyMilestoneItem _1)
+	public override void UpdateView(TianDiJourneyMilestoneItem p1)
 	{
-		if (_1 is TianDiJourneyMilestoneItem_BotGameSeason tianDiJourneyMilestoneItem_BotGameSeason)
+		if (p1 is TianDiJourneyMilestoneItem_BotGameSeason tianDiJourneyMilestoneItem_BotGameSeason)
 		{
-			UpdateTimeText(_1, m_timeText);
+			UpdateTimeText(p1, m_timeText);
 			ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(tianDiJourneyMilestoneItem_BotGameSeason.KeyId);
 			if (configDataBotGameEntryInfo == null)
 			{
@@ -60,7 +60,7 @@ public class TianDiJourneyItemXiaZhu : TianDiJourneyUIDetailItemBase
 			m_scoreText.SetTextSafely(tianDiJourneyMilestoneItem_BotGameSeason.Score);
 			m_typeStateCtrl.SetToUIStateExtra((tianDiJourneyMilestoneItem_BotGameSeason.Value == 1) ? "ZhanJi" : "FenJin");
 			m_image.sprite = AssetUtility.GetSprite((tianDiJourneyMilestoneItem_BotGameSeason.Value == 1) ? configDataBotGameEntryInfo.TianDiJourneyZhanJiResPath : configDataBotGameEntryInfo.TianDiJourneyFenJinResPath);
-			m_detailRoot.SetActiveSafely(_1: true);
+			m_detailRoot.SetActiveSafely(p2: true);
 		}
 	}
 

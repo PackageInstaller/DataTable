@@ -72,7 +72,7 @@ public class NewStrangeMazeMissionUIController : UIControllerBase
 		{
 			m_panelState.SetToUIStateExtra("Show");
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		m_isShow = true;
 		ResetToTop();
 		UpdateInfo();
@@ -85,21 +85,21 @@ public class NewStrangeMazeMissionUIController : UIControllerBase
 		StrangeMazeUtil.UpdateStrangeMazeMission();
 	}
 
-	public void ChangeTogglePanel(MissionType _1)
+	public void ChangeTogglePanel(MissionType p1)
 	{
-		if (m_missionType == _1)
+		if (m_missionType == p1)
 		{
 			Debug.Log("ChangeTogglePanel, type is same");
 			return;
 		}
-		m_missionType = _1;
+		m_missionType = p1;
 		UpdateInfo();
 	}
 
 	private void CheckMissionType()
 	{
 		m_missionType = MissionType.MissionType_StrangeMazeChallenge;
-		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024lxD(MissionType.MissionType_StrangeMazeChallenge).ToList();
+		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024nyD(MissionType.MissionType_StrangeMazeChallenge).ToList();
 		if (list.Count == 0)
 		{
 			m_missionType = MissionType.MissionType_StrangeMazeDaily;
@@ -110,19 +110,19 @@ public class NewStrangeMazeMissionUIController : UIControllerBase
 	public void Hide()
 	{
 		m_isShow = false;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	private void UpdateToggleGroup()
 	{
 	}
 
-	private void SetBtnSel(Button _1, bool _1)
+	private void SetBtnSel(Button p1, bool p2)
 	{
-		CommonUIStateController component = _1.GetComponent<CommonUIStateController>();
+		CommonUIStateController component = p1.GetComponent<CommonUIStateController>();
 		if ((bool)component)
 		{
-			component.SetToUIStateExtra(_1 ? "Select" : "Unselect");
+			component.SetToUIStateExtra(p2 ? "Select" : "Unselect");
 		}
 	}
 
@@ -138,14 +138,14 @@ public class NewStrangeMazeMissionUIController : UIControllerBase
 		m_closeButton.onClick.AddListener(OnBackCb);
 		m_daliyButton.onClick.AddListener(OnDailyCb);
 		m_challengeButton.onClick.AddListener(OnChallengeCb);
-		m_missionItemPrefab.SetActiveSafely(_1: false);
+		m_missionItemPrefab.SetActiveSafely(p2: false);
 	}
 
 	private void UpdateListInfo()
 	{
-		int num = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_StrangeMaze)?._0024pIe() ?? 0;
-		m_allProcessingMissions = m_playerContext.GamePlayer._0024lxD(m_missionType).ToList();
-		m_allCompletedMissions = m_playerContext.GamePlayer._0024LxD().ToList();
+		int num = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_StrangeMaze)?._0024eke() ?? 0;
+		m_allProcessingMissions = m_playerContext.GamePlayer._0024nyD(m_missionType).ToList();
+		m_allCompletedMissions = m_playerContext.GamePlayer._0024NyD().ToList();
 		m_completedMissions.Clear();
 		m_processingMissions.Clear();
 		m_completedMissionInfos.Clear();
@@ -153,19 +153,19 @@ public class NewStrangeMazeMissionUIController : UIControllerBase
 		m_processeMissionsDic.Clear();
 		foreach (ILBGamePlayerProcessingMissionBase allProcessingMission in m_allProcessingMissions)
 		{
-			ConfigDataMissionInfo configDataMissionInfo = allProcessingMission._0024RHe();
-			if (configDataMissionInfo == null || (!allProcessingMission._0024tHe() && configDataMissionInfo.IsClientHide) || configDataMissionInfo.RelatedActivityId != num)
+			ConfigDataMissionInfo configDataMissionInfo = allProcessingMission._0024Gje();
+			if (configDataMissionInfo == null || (!allProcessingMission._0024ije() && configDataMissionInfo.IsClientHide) || configDataMissionInfo.RelatedActivityId != num)
 			{
 				continue;
 			}
-			if (allProcessingMission._0024tHe())
+			if (allProcessingMission._0024ije())
 			{
 				int groupId = configDataMissionInfo.GroupId;
 				if (groupId != 0)
 				{
 					if (m_completeMissionsDic.ContainsKey(groupId))
 					{
-						if (m_completeMissionsDic.TryGetValue(groupId, out var value) && value._0024SHe() > configDataMissionInfo.ID)
+						if (m_completeMissionsDic.TryGetValue(groupId, out var value) && value._0024Hje() > configDataMissionInfo.ID)
 						{
 							m_completeMissionsDic.set_Item(groupId, allProcessingMission);
 						}
@@ -186,7 +186,7 @@ public class NewStrangeMazeMissionUIController : UIControllerBase
 			{
 				if (m_processeMissionsDic.ContainsKey(groupId2))
 				{
-					if (m_processeMissionsDic.TryGetValue(groupId2, out var value2) && value2._0024SHe() > configDataMissionInfo.ID)
+					if (m_processeMissionsDic.TryGetValue(groupId2, out var value2) && value2._0024Hje() > configDataMissionInfo.ID)
 					{
 						m_processeMissionsDic.set_Item(groupId2, allProcessingMission);
 					}
@@ -242,34 +242,34 @@ public class NewStrangeMazeMissionUIController : UIControllerBase
 		}
 	}
 
-	private int Compare(ILBGamePlayerProcessingMissionBase _1, ILBGamePlayerProcessingMissionBase _1)
+	private int Compare(ILBGamePlayerProcessingMissionBase p1, ILBGamePlayerProcessingMissionBase p2)
 	{
-		return _1._0024RHe().SortId - _1._0024RHe().SortId;
+		return p1._0024Gje().SortId - p2._0024Gje().SortId;
 	}
 
-	private void OnMissionCompleteButtonClick(int _1)
+	private void OnMissionCompleteButtonClick(int p1)
 	{
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_playerContext.GamePlayer._0024mxD(_1);
-		if (m_playerContext.GamePlayer._0024nXD(iLBGamePlayerProcessingMissionBase))
+		ILBGamePlayerProcessingMissionBase p2 = m_playerContext.GamePlayer._0024oyD(p1);
+		if (m_playerContext.GamePlayer._0024pYD(p2))
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_DailyMissionGetReward_ArrestWarrantTicketFullTip), () =>
 			{
-				MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2 = new MissionCompletedConfirmReqNetTask(_1);
+				MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2 = new MissionCompletedConfirmReqNetTask(p1);
 				missionCompletedConfirmReqNetTask2.EventOnStop += OnMissionCompletedConfirmAck;
 				missionCompletedConfirmReqNetTask2.Start();
 			}, null);
 		}
 		else
 		{
-			MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(_1);
+			MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(p1);
 			missionCompletedConfirmReqNetTask.EventOnStop += OnMissionCompletedConfirmAck;
 			missionCompletedConfirmReqNetTask.Start();
 		}
 	}
 
-	private void OnMissionCompletedConfirmAck(Task _1)
+	private void OnMissionCompletedConfirmAck(Task p1)
 	{
-		if (!(_1 is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask))
+		if (!(p1 is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask))
 		{
 			Debug.LogError("MissionCompletedConfirmReqNetTask == null");
 		}
@@ -284,10 +284,10 @@ public class NewStrangeMazeMissionUIController : UIControllerBase
 			{
 				ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask.Rewards);
 			}
-			else if (GameStaticVar.gamePlayer._0024nXD(missionCompletedConfirmReqNetTask.MissionInfo))
+			else if (GameStaticVar.gamePlayer._0024pYD(missionCompletedConfirmReqNetTask.MissionInfo))
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024SXD(missionCompletedConfirmReqNetTask.MissionInfo._0024SHe()), out var _2);
-				ShowRewardUITask.StartUITask(_2);
+				CommonLogicUtil.ConvertDropIdToBagItemBase(m_playerContext.GamePlayer._0024UYD(missionCompletedConfirmReqNetTask.MissionInfo._0024Hje()), out var p2);
+				ShowRewardUITask.StartUITask(p2);
 			}
 		}
 		else
@@ -299,7 +299,7 @@ public class NewStrangeMazeMissionUIController : UIControllerBase
 	private void OnBackCb()
 	{
 		m_isShow = false;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	private void OnDailyCb()

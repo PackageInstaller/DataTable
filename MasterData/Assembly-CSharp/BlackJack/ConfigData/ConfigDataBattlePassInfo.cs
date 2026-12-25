@@ -425,7 +425,7 @@ public sealed class ConfigDataBattlePassInfo : IMessage<ConfigDataBattlePassInfo
 		}
 	}
 
-	public string FreeActivationName => ConfigDataUtils._0024MGb(NameStrKey);
+	public string FreeActivationName => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string RewardNameStrKey
@@ -440,7 +440,7 @@ public sealed class ConfigDataBattlePassInfo : IMessage<ConfigDataBattlePassInfo
 		}
 	}
 
-	public string RewardName => ConfigDataUtils._0024MGb(RewardNameStrKey);
+	public string RewardName => ConfigDataUtils._0024Shb(RewardNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBattlePassInfo()
@@ -448,36 +448,36 @@ public sealed class ConfigDataBattlePassInfo : IMessage<ConfigDataBattlePassInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattlePassInfo(ConfigDataBattlePassInfo _1)
+	public ConfigDataBattlePassInfo(ConfigDataBattlePassInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NormalActivation_ = _1.NormalActivation_;
-		AdvanceActivition_ = _1.AdvanceActivition_;
-		DiffencePriceActivition_ = _1.DiffencePriceActivition_;
-		AdvanceActivitionReward_ = _1.AdvanceActivitionReward_.Clone();
-		CanBuyMaxLevel_ = _1.CanBuyMaxLevel_;
-		LevelMax_ = _1.LevelMax_;
-		ExtraExp_ = _1.ExtraExp_;
-		ExtraNormalReward_ = _1.ExtraNormalReward_;
-		ExtraAdvanceReward_ = _1.ExtraAdvanceReward_;
-		ActivityId_ = _1.ActivityId_;
-		WeekExpLimit_ = _1.WeekExpLimit_;
-		MissionList_ = _1.MissionList_.Clone();
-		RewardMailId_ = _1.RewardMailId_;
-		FreeActivationIcon_ = _1.FreeActivationIcon_;
-		NormalActivationShowID_ = _1.NormalActivationShowID_;
-		AdvanceActivationShowID_ = _1.AdvanceActivationShowID_;
-		DiffencePriceActivitionShowID_ = _1.DiffencePriceActivitionShowID_;
-		RewardQuantShow_ = _1.RewardQuantShow_;
-		RewardItemId_ = _1.RewardItemId_;
-		RewardSkinItemIds_ = _1.RewardSkinItemIds_.Clone();
-		RewardSpinePath_ = _1.RewardSpinePath_;
-		Voice_ = _1.Voice_;
-		SpinePos_ = _1.SpinePos_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		RewardNameStrKey_ = _1.RewardNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NormalActivation_ = p1.NormalActivation_;
+		AdvanceActivition_ = p1.AdvanceActivition_;
+		DiffencePriceActivition_ = p1.DiffencePriceActivition_;
+		AdvanceActivitionReward_ = p1.AdvanceActivitionReward_.Clone();
+		CanBuyMaxLevel_ = p1.CanBuyMaxLevel_;
+		LevelMax_ = p1.LevelMax_;
+		ExtraExp_ = p1.ExtraExp_;
+		ExtraNormalReward_ = p1.ExtraNormalReward_;
+		ExtraAdvanceReward_ = p1.ExtraAdvanceReward_;
+		ActivityId_ = p1.ActivityId_;
+		WeekExpLimit_ = p1.WeekExpLimit_;
+		MissionList_ = p1.MissionList_.Clone();
+		RewardMailId_ = p1.RewardMailId_;
+		FreeActivationIcon_ = p1.FreeActivationIcon_;
+		NormalActivationShowID_ = p1.NormalActivationShowID_;
+		AdvanceActivationShowID_ = p1.AdvanceActivationShowID_;
+		DiffencePriceActivitionShowID_ = p1.DiffencePriceActivitionShowID_;
+		RewardQuantShow_ = p1.RewardQuantShow_;
+		RewardItemId_ = p1.RewardItemId_;
+		RewardSkinItemIds_ = p1.RewardSkinItemIds_.Clone();
+		RewardSpinePath_ = p1.RewardSpinePath_;
+		Voice_ = p1.Voice_;
+		SpinePos_ = p1.SpinePos_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		RewardNameStrKey_ = p1.RewardNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -487,127 +487,127 @@ public sealed class ConfigDataBattlePassInfo : IMessage<ConfigDataBattlePassInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattlePassInfo);
+		return Equals(p1 as ConfigDataBattlePassInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattlePassInfo _1)
+	public bool Equals(ConfigDataBattlePassInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (NormalActivation != _1.NormalActivation)
+		if (NormalActivation != p1.NormalActivation)
 		{
 			return false;
 		}
-		if (AdvanceActivition != _1.AdvanceActivition)
+		if (AdvanceActivition != p1.AdvanceActivition)
 		{
 			return false;
 		}
-		if (DiffencePriceActivition != _1.DiffencePriceActivition)
+		if (DiffencePriceActivition != p1.DiffencePriceActivition)
 		{
 			return false;
 		}
-		if (!AdvanceActivitionReward_.Equals(_1.AdvanceActivitionReward_))
+		if (!AdvanceActivitionReward_.Equals(p1.AdvanceActivitionReward_))
 		{
 			return false;
 		}
-		if (CanBuyMaxLevel != _1.CanBuyMaxLevel)
+		if (CanBuyMaxLevel != p1.CanBuyMaxLevel)
 		{
 			return false;
 		}
-		if (LevelMax != _1.LevelMax)
+		if (LevelMax != p1.LevelMax)
 		{
 			return false;
 		}
-		if (ExtraExp != _1.ExtraExp)
+		if (ExtraExp != p1.ExtraExp)
 		{
 			return false;
 		}
-		if (ExtraNormalReward != _1.ExtraNormalReward)
+		if (ExtraNormalReward != p1.ExtraNormalReward)
 		{
 			return false;
 		}
-		if (ExtraAdvanceReward != _1.ExtraAdvanceReward)
+		if (ExtraAdvanceReward != p1.ExtraAdvanceReward)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (WeekExpLimit != _1.WeekExpLimit)
+		if (WeekExpLimit != p1.WeekExpLimit)
 		{
 			return false;
 		}
-		if (!MissionList_.Equals(_1.MissionList_))
+		if (!MissionList_.Equals(p1.MissionList_))
 		{
 			return false;
 		}
-		if (RewardMailId != _1.RewardMailId)
+		if (RewardMailId != p1.RewardMailId)
 		{
 			return false;
 		}
-		if (FreeActivationIcon != _1.FreeActivationIcon)
+		if (FreeActivationIcon != p1.FreeActivationIcon)
 		{
 			return false;
 		}
-		if (NormalActivationShowID != _1.NormalActivationShowID)
+		if (NormalActivationShowID != p1.NormalActivationShowID)
 		{
 			return false;
 		}
-		if (AdvanceActivationShowID != _1.AdvanceActivationShowID)
+		if (AdvanceActivationShowID != p1.AdvanceActivationShowID)
 		{
 			return false;
 		}
-		if (DiffencePriceActivitionShowID != _1.DiffencePriceActivitionShowID)
+		if (DiffencePriceActivitionShowID != p1.DiffencePriceActivitionShowID)
 		{
 			return false;
 		}
-		if (RewardQuantShow != _1.RewardQuantShow)
+		if (RewardQuantShow != p1.RewardQuantShow)
 		{
 			return false;
 		}
-		if (RewardItemId != _1.RewardItemId)
+		if (RewardItemId != p1.RewardItemId)
 		{
 			return false;
 		}
-		if (!RewardSkinItemIds_.Equals(_1.RewardSkinItemIds_))
+		if (!RewardSkinItemIds_.Equals(p1.RewardSkinItemIds_))
 		{
 			return false;
 		}
-		if (RewardSpinePath != _1.RewardSpinePath)
+		if (RewardSpinePath != p1.RewardSpinePath)
 		{
 			return false;
 		}
-		if (Voice != _1.Voice)
+		if (Voice != p1.Voice)
 		{
 			return false;
 		}
-		if (!SpinePos_.Equals(_1.SpinePos_))
+		if (!SpinePos_.Equals(p1.SpinePos_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (RewardNameStrKey != _1.RewardNameStrKey)
+		if (RewardNameStrKey != p1.RewardNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -720,125 +720,125 @@ public sealed class ConfigDataBattlePassInfo : IMessage<ConfigDataBattlePassInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (NormalActivation != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(NormalActivation);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(NormalActivation);
 		}
 		if (AdvanceActivition != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(AdvanceActivition);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(AdvanceActivition);
 		}
 		if (DiffencePriceActivition != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DiffencePriceActivition);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DiffencePriceActivition);
 		}
-		AdvanceActivitionReward_.WriteTo(_1, _repeated_AdvanceActivitionReward_codec);
+		AdvanceActivitionReward_.WriteTo(p1, _repeated_AdvanceActivitionReward_codec);
 		if (CanBuyMaxLevel != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CanBuyMaxLevel);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CanBuyMaxLevel);
 		}
 		if (LevelMax != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(LevelMax);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(LevelMax);
 		}
 		if (ExtraExp != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(ExtraExp);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(ExtraExp);
 		}
 		if (ExtraNormalReward != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(ExtraNormalReward);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(ExtraNormalReward);
 		}
 		if (ExtraAdvanceReward != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(ExtraAdvanceReward);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(ExtraAdvanceReward);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(ActivityId);
 		}
 		if (WeekExpLimit != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(WeekExpLimit);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(WeekExpLimit);
 		}
-		MissionList_.WriteTo(_1, _repeated_MissionList_codec);
+		MissionList_.WriteTo(p1, _repeated_MissionList_codec);
 		if (RewardMailId != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(RewardMailId);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(RewardMailId);
 		}
 		if (FreeActivationIcon.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(FreeActivationIcon);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(FreeActivationIcon);
 		}
 		if (NormalActivationShowID != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(NormalActivationShowID);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(NormalActivationShowID);
 		}
 		if (AdvanceActivationShowID != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(AdvanceActivationShowID);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(AdvanceActivationShowID);
 		}
 		if (DiffencePriceActivitionShowID != 0)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt32(DiffencePriceActivitionShowID);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt32(DiffencePriceActivitionShowID);
 		}
 		if (RewardQuantShow != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(RewardQuantShow);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(RewardQuantShow);
 		}
 		if (RewardItemId != 0)
 		{
-			_1.WriteRawTag(168, 1);
-			_1.WriteInt32(RewardItemId);
+			p1.WriteRawTag(168, 1);
+			p1.WriteInt32(RewardItemId);
 		}
-		RewardSkinItemIds_.WriteTo(_1, _repeated_RewardSkinItemIds_codec);
+		RewardSkinItemIds_.WriteTo(p1, _repeated_RewardSkinItemIds_codec);
 		if (RewardSpinePath.Length != 0)
 		{
-			_1.WriteRawTag(186, 1);
-			_1.WriteString(RewardSpinePath);
+			p1.WriteRawTag(186, 1);
+			p1.WriteString(RewardSpinePath);
 		}
 		if (Voice.Length != 0)
 		{
-			_1.WriteRawTag(194, 1);
-			_1.WriteString(Voice);
+			p1.WriteRawTag(194, 1);
+			p1.WriteString(Voice);
 		}
-		SpinePos_.WriteTo(_1, _repeated_SpinePos_codec);
+		SpinePos_.WriteTo(p1, _repeated_SpinePos_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(210, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(210, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (RewardNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(218, 1);
-			_1.WriteString(RewardNameStrKey);
+			p1.WriteRawTag(218, 1);
+			p1.WriteString(RewardNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -946,32 +946,32 @@ public sealed class ConfigDataBattlePassInfo : IMessage<ConfigDataBattlePassInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattlePassInfo _1)
+	public void MergeFrom(ConfigDataBattlePassInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.NormalActivation != 0)
+		if (p1.NormalActivation != 0)
 		{
-			NormalActivation = _1.NormalActivation;
+			NormalActivation = p1.NormalActivation;
 		}
-		if (_1.AdvanceActivition != 0)
+		if (p1.AdvanceActivition != 0)
 		{
-			AdvanceActivition = _1.AdvanceActivition;
+			AdvanceActivition = p1.AdvanceActivition;
 		}
-		if (_1.DiffencePriceActivition != 0)
+		if (p1.DiffencePriceActivition != 0)
 		{
-			DiffencePriceActivition = _1.DiffencePriceActivition;
+			DiffencePriceActivition = p1.DiffencePriceActivition;
 		}
 		if (AdvanceActivitionReward_ == CommonFields.DefaultItemInfos)
 		{
 			AdvanceActivitionReward_ = CommonFields.TempItemInfos;
-			AdvanceActivitionReward_.Add(_1.AdvanceActivitionReward_);
+			AdvanceActivitionReward_.Add(p1.AdvanceActivitionReward_);
 			if (AdvanceActivitionReward_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -983,40 +983,40 @@ public sealed class ConfigDataBattlePassInfo : IMessage<ConfigDataBattlePassInfo
 		}
 		else
 		{
-			AdvanceActivitionReward_.Add(_1.AdvanceActivitionReward_);
+			AdvanceActivitionReward_.Add(p1.AdvanceActivitionReward_);
 		}
-		if (_1.CanBuyMaxLevel != 0)
+		if (p1.CanBuyMaxLevel != 0)
 		{
-			CanBuyMaxLevel = _1.CanBuyMaxLevel;
+			CanBuyMaxLevel = p1.CanBuyMaxLevel;
 		}
-		if (_1.LevelMax != 0)
+		if (p1.LevelMax != 0)
 		{
-			LevelMax = _1.LevelMax;
+			LevelMax = p1.LevelMax;
 		}
-		if (_1.ExtraExp != 0)
+		if (p1.ExtraExp != 0)
 		{
-			ExtraExp = _1.ExtraExp;
+			ExtraExp = p1.ExtraExp;
 		}
-		if (_1.ExtraNormalReward != 0)
+		if (p1.ExtraNormalReward != 0)
 		{
-			ExtraNormalReward = _1.ExtraNormalReward;
+			ExtraNormalReward = p1.ExtraNormalReward;
 		}
-		if (_1.ExtraAdvanceReward != 0)
+		if (p1.ExtraAdvanceReward != 0)
 		{
-			ExtraAdvanceReward = _1.ExtraAdvanceReward;
+			ExtraAdvanceReward = p1.ExtraAdvanceReward;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
-		if (_1.WeekExpLimit != 0)
+		if (p1.WeekExpLimit != 0)
 		{
-			WeekExpLimit = _1.WeekExpLimit;
+			WeekExpLimit = p1.WeekExpLimit;
 		}
 		if (MissionList_ == CommonFields.DefaultInts)
 		{
 			MissionList_ = CommonFields.TempInts;
-			MissionList_.Add(_1.MissionList_);
+			MissionList_.Add(p1.MissionList_);
 			if (MissionList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1028,40 +1028,40 @@ public sealed class ConfigDataBattlePassInfo : IMessage<ConfigDataBattlePassInfo
 		}
 		else
 		{
-			MissionList_.Add(_1.MissionList_);
+			MissionList_.Add(p1.MissionList_);
 		}
-		if (_1.RewardMailId != 0)
+		if (p1.RewardMailId != 0)
 		{
-			RewardMailId = _1.RewardMailId;
+			RewardMailId = p1.RewardMailId;
 		}
-		if (_1.FreeActivationIcon.Length != 0)
+		if (p1.FreeActivationIcon.Length != 0)
 		{
-			FreeActivationIcon = _1.FreeActivationIcon;
+			FreeActivationIcon = p1.FreeActivationIcon;
 		}
-		if (_1.NormalActivationShowID != 0)
+		if (p1.NormalActivationShowID != 0)
 		{
-			NormalActivationShowID = _1.NormalActivationShowID;
+			NormalActivationShowID = p1.NormalActivationShowID;
 		}
-		if (_1.AdvanceActivationShowID != 0)
+		if (p1.AdvanceActivationShowID != 0)
 		{
-			AdvanceActivationShowID = _1.AdvanceActivationShowID;
+			AdvanceActivationShowID = p1.AdvanceActivationShowID;
 		}
-		if (_1.DiffencePriceActivitionShowID != 0)
+		if (p1.DiffencePriceActivitionShowID != 0)
 		{
-			DiffencePriceActivitionShowID = _1.DiffencePriceActivitionShowID;
+			DiffencePriceActivitionShowID = p1.DiffencePriceActivitionShowID;
 		}
-		if (_1.RewardQuantShow != 0)
+		if (p1.RewardQuantShow != 0)
 		{
-			RewardQuantShow = _1.RewardQuantShow;
+			RewardQuantShow = p1.RewardQuantShow;
 		}
-		if (_1.RewardItemId != 0)
+		if (p1.RewardItemId != 0)
 		{
-			RewardItemId = _1.RewardItemId;
+			RewardItemId = p1.RewardItemId;
 		}
 		if (RewardSkinItemIds_ == CommonFields.DefaultInts)
 		{
 			RewardSkinItemIds_ = CommonFields.TempInts;
-			RewardSkinItemIds_.Add(_1.RewardSkinItemIds_);
+			RewardSkinItemIds_.Add(p1.RewardSkinItemIds_);
 			if (RewardSkinItemIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1073,20 +1073,20 @@ public sealed class ConfigDataBattlePassInfo : IMessage<ConfigDataBattlePassInfo
 		}
 		else
 		{
-			RewardSkinItemIds_.Add(_1.RewardSkinItemIds_);
+			RewardSkinItemIds_.Add(p1.RewardSkinItemIds_);
 		}
-		if (_1.RewardSpinePath.Length != 0)
+		if (p1.RewardSpinePath.Length != 0)
 		{
-			RewardSpinePath = _1.RewardSpinePath;
+			RewardSpinePath = p1.RewardSpinePath;
 		}
-		if (_1.Voice.Length != 0)
+		if (p1.Voice.Length != 0)
 		{
-			Voice = _1.Voice;
+			Voice = p1.Voice;
 		}
 		if (SpinePos_ == CommonFields.DefaultInts)
 		{
 			SpinePos_ = CommonFields.TempInts;
-			SpinePos_.Add(_1.SpinePos_);
+			SpinePos_.Add(p1.SpinePos_);
 			if (SpinePos_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1098,47 +1098,47 @@ public sealed class ConfigDataBattlePassInfo : IMessage<ConfigDataBattlePassInfo
 		}
 		else
 		{
-			SpinePos_.Add(_1.SpinePos_);
+			SpinePos_.Add(p1.SpinePos_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.RewardNameStrKey.Length != 0)
+		if (p1.RewardNameStrKey.Length != 0)
 		{
-			RewardNameStrKey = _1.RewardNameStrKey;
+			RewardNameStrKey = p1.RewardNameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				NormalActivation = _1.ReadInt32();
+				NormalActivation = p1.ReadInt32();
 				break;
 			case 32u:
-				AdvanceActivition = _1.ReadInt32();
+				AdvanceActivition = p1.ReadInt32();
 				break;
 			case 40u:
-				DiffencePriceActivition = _1.ReadInt32();
+				DiffencePriceActivition = p1.ReadInt32();
 				break;
 			case 50u:
 				if (AdvanceActivitionReward_ == CommonFields.DefaultItemInfos)
 				{
 					AdvanceActivitionReward_ = CommonFields.TempItemInfos;
-					AdvanceActivitionReward_.AddEntriesFrom(_1, _repeated_AdvanceActivitionReward_codec);
+					AdvanceActivitionReward_.AddEntriesFrom(p1, _repeated_AdvanceActivitionReward_codec);
 					if (AdvanceActivitionReward_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -1150,36 +1150,36 @@ public sealed class ConfigDataBattlePassInfo : IMessage<ConfigDataBattlePassInfo
 				}
 				else
 				{
-					AdvanceActivitionReward_.AddEntriesFrom(_1, _repeated_AdvanceActivitionReward_codec);
+					AdvanceActivitionReward_.AddEntriesFrom(p1, _repeated_AdvanceActivitionReward_codec);
 				}
 				break;
 			case 56u:
-				CanBuyMaxLevel = _1.ReadInt32();
+				CanBuyMaxLevel = p1.ReadInt32();
 				break;
 			case 64u:
-				LevelMax = _1.ReadInt32();
+				LevelMax = p1.ReadInt32();
 				break;
 			case 72u:
-				ExtraExp = _1.ReadInt32();
+				ExtraExp = p1.ReadInt32();
 				break;
 			case 80u:
-				ExtraNormalReward = _1.ReadInt32();
+				ExtraNormalReward = p1.ReadInt32();
 				break;
 			case 88u:
-				ExtraAdvanceReward = _1.ReadInt32();
+				ExtraAdvanceReward = p1.ReadInt32();
 				break;
 			case 96u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 104u:
-				WeekExpLimit = _1.ReadInt32();
+				WeekExpLimit = p1.ReadInt32();
 				break;
 			case 112u:
 			case 114u:
 				if (MissionList_ == CommonFields.DefaultInts)
 				{
 					MissionList_ = CommonFields.TempInts;
-					MissionList_.AddEntriesFrom(_1, _repeated_MissionList_codec);
+					MissionList_.AddEntriesFrom(p1, _repeated_MissionList_codec);
 					if (MissionList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1191,36 +1191,36 @@ public sealed class ConfigDataBattlePassInfo : IMessage<ConfigDataBattlePassInfo
 				}
 				else
 				{
-					MissionList_.AddEntriesFrom(_1, _repeated_MissionList_codec);
+					MissionList_.AddEntriesFrom(p1, _repeated_MissionList_codec);
 				}
 				break;
 			case 120u:
-				RewardMailId = _1.ReadInt32();
+				RewardMailId = p1.ReadInt32();
 				break;
 			case 130u:
-				FreeActivationIcon = string.Intern(_1.ReadString());
+				FreeActivationIcon = string.Intern(p1.ReadString());
 				break;
 			case 136u:
-				NormalActivationShowID = _1.ReadInt32();
+				NormalActivationShowID = p1.ReadInt32();
 				break;
 			case 144u:
-				AdvanceActivationShowID = _1.ReadInt32();
+				AdvanceActivationShowID = p1.ReadInt32();
 				break;
 			case 152u:
-				DiffencePriceActivitionShowID = _1.ReadInt32();
+				DiffencePriceActivitionShowID = p1.ReadInt32();
 				break;
 			case 160u:
-				RewardQuantShow = _1.ReadInt32();
+				RewardQuantShow = p1.ReadInt32();
 				break;
 			case 168u:
-				RewardItemId = _1.ReadInt32();
+				RewardItemId = p1.ReadInt32();
 				break;
 			case 176u:
 			case 178u:
 				if (RewardSkinItemIds_ == CommonFields.DefaultInts)
 				{
 					RewardSkinItemIds_ = CommonFields.TempInts;
-					RewardSkinItemIds_.AddEntriesFrom(_1, _repeated_RewardSkinItemIds_codec);
+					RewardSkinItemIds_.AddEntriesFrom(p1, _repeated_RewardSkinItemIds_codec);
 					if (RewardSkinItemIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1232,21 +1232,21 @@ public sealed class ConfigDataBattlePassInfo : IMessage<ConfigDataBattlePassInfo
 				}
 				else
 				{
-					RewardSkinItemIds_.AddEntriesFrom(_1, _repeated_RewardSkinItemIds_codec);
+					RewardSkinItemIds_.AddEntriesFrom(p1, _repeated_RewardSkinItemIds_codec);
 				}
 				break;
 			case 186u:
-				RewardSpinePath = string.Intern(_1.ReadString());
+				RewardSpinePath = string.Intern(p1.ReadString());
 				break;
 			case 194u:
-				Voice = string.Intern(_1.ReadString());
+				Voice = string.Intern(p1.ReadString());
 				break;
 			case 200u:
 			case 202u:
 				if (SpinePos_ == CommonFields.DefaultInts)
 				{
 					SpinePos_ = CommonFields.TempInts;
-					SpinePos_.AddEntriesFrom(_1, _repeated_SpinePos_codec);
+					SpinePos_.AddEntriesFrom(p1, _repeated_SpinePos_codec);
 					if (SpinePos_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1258,14 +1258,14 @@ public sealed class ConfigDataBattlePassInfo : IMessage<ConfigDataBattlePassInfo
 				}
 				else
 				{
-					SpinePos_.AddEntriesFrom(_1, _repeated_SpinePos_codec);
+					SpinePos_.AddEntriesFrom(p1, _repeated_SpinePos_codec);
 				}
 				break;
 			case 210u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 218u:
-				RewardNameStrKey = string.Intern(_1.ReadString());
+				RewardNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

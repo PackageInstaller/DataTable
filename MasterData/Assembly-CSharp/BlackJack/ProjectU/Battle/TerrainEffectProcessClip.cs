@@ -45,47 +45,47 @@ public class TerrainEffectProcessClip : ActionProcessClip
 		}
 	}
 
-	private void PlayTerrainEffects(ActionProcessTerrainEffect _1, List<GridPosition> _1, List<GridPosition> _1)
+	private void PlayTerrainEffects(ActionProcessTerrainEffect p1, List<GridPosition> p2, List<GridPosition> p3)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p2 == null || p2.Count == 0)
 		{
 			return;
 		}
 		Transform transform = Singleton<BattleSceneManager>.Instance.SceneEffectRoot.transform;
 		int num = 0;
-		foreach (GridPosition item in _1)
+		foreach (GridPosition item in p2)
 		{
-			GridPosition valueSafely = _1.GetValueSafely(num, GridPosition.Zero);
-			Grid2D grid2D = item._0024YH();
-			Vector3 physicsPosition = SceneUtility.GetPhysicsPosition(Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(grid2D));
+			GridPosition valueSafely = p3.GetValueSafely(num, GridPosition.Zero);
+			Grid2D p4 = item._0024YH();
+			Vector3 physicsPosition = SceneUtility.GetPhysicsPosition(Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(p4));
 			bool flag = valueSafely.X != 0 || valueSafely.Y != 0;
-			long num2 = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
+			long p5 = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
 			{
-				EfxId = _1.m_effectId,
+				EfxId = p1.m_effectId,
 				Offset = physicsPosition,
 				MapType = MapType.E_MAIN,
 				Parent = transform,
-				EffectInstanceId = _1.m_effectInstance,
+				EffectInstanceId = p1.m_effectInstance,
 				OnlyLoop = isInstant,
 				IsLockRotation = flag
 			});
 			if (flag)
 			{
-				LocalRotation(num2, valueSafely);
+				LocalRotation(p5, valueSafely);
 			}
 			num++;
 		}
 	}
 
-	private void LocalRotation(long _1, GridPosition _1)
+	private void LocalRotation(long p1, GridPosition p2)
 	{
-		Transform effect = Singleton<BattleSceneEffectManager>.Instance.GetEffect(_1);
+		Transform effect = Singleton<BattleSceneEffectManager>.Instance.GetEffect(p1);
 		if (!(effect == null))
 		{
 			LockRotation component = effect.GetComponent<LockRotation>();
 			if (!(component == null))
 			{
-				component.rotation = Quaternion.LookRotation((SceneUtility.GetPhysicsPosition(Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(_1._0024YH())) - effect.localPosition).normalized);
+				component.rotation = Quaternion.LookRotation((SceneUtility.GetPhysicsPosition(Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(p2._0024YH())) - effect.localPosition).normalized);
 			}
 		}
 	}

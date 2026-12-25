@@ -22,9 +22,9 @@ public class HotSpringGameCancelReqNetTask : NetWorkTaskBase<HotSpringGameCancel
 		return GameStaticVar.playerContext.SendHotSpringCancelGameReq();
 	}
 
-	protected void OnNetWorkAck(int _1)
+	protected void OnNetWorkAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

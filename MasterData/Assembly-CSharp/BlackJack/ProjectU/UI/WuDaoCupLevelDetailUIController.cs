@@ -89,67 +89,67 @@ public class WuDaoCupLevelDetailUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		SetButtonClickListener("m_descPopupCloseButton", OnDescPopupCloseButtonClick);
-		m_affixItemPrefab.SetActiveSafely(_1: false);
-		m_descPopupItemPrefab.SetActiveSafely(_1: false);
-		m_descPopup.SetActiveSafely(_1: false);
+		m_affixItemPrefab.SetActiveSafely(p2: false);
+		m_descPopupItemPrefab.SetActiveSafely(p2: false);
+		m_descPopup.SetActiveSafely(p2: false);
 		InitChallengeAchievementItems();
-		m_challengeAchievementGroup.SetActiveSafely(_1: false);
+		m_challengeAchievementGroup.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
 		if (m_mainStateCtrl == null)
 		{
 			return null;
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdatePanel(WuDaoCupSectItemData _1)
+	public void UpdatePanel(WuDaoCupSectItemData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			UpdateMapImage(null);
 			UpdateAffixItems(null);
 			UpdateChallengeAchievements(null, null);
 			return;
 		}
-		ConfigDataWuDaoCupLevelInfo levelConfig = _1.LevelConfig;
+		ConfigDataWuDaoCupLevelInfo levelConfig = p1.LevelConfig;
 		ConfigDataWuDaoCupProsperityInfo configDataWuDaoCupProsperityInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupProsperityInfo(levelConfig.Prosperity);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(levelConfig.BattleSceneId);
-		string text = levelConfig.Name + "·" + configDataWuDaoCupProsperityInfo.Name;
-		m_titleText.SetTextSafely(text);
+		string p2 = levelConfig.Name + "·" + configDataWuDaoCupProsperityInfo.Name;
+		m_titleText.SetTextSafely(p2);
 		m_levelNameText.SetTextSafely(configDataBattleSceneInfo.DefaultNpcLevel);
 		m_descText.SetTextSafely(configDataBattleSceneInfo.AttackWinDesc);
-		m_banDescText.SetTextSafely(_1.SectConfig.BannedDesc);
-		bool canSweep = _1.CanSweep;
+		m_banDescText.SetTextSafely(p1.SectConfig.BannedDesc);
+		bool canSweep = p1.CanSweep;
 		m_sweepButton.SetActiveSafely(canSweep);
-		m_fightButton.SetActiveSafely(!_1.IsFinished && !canSweep);
+		m_fightButton.SetActiveSafely(!p1.IsFinished && !canSweep);
 		HideDescPopup();
 		UpdateMapImage(configDataBattleSceneInfo);
 		UpdateAffixItems(levelConfig);
-		UpdateChallengeAchievements(_1, configDataBattleSceneInfo);
-		if (m_championBuffInfoTxt != null && _1.SectConfig != null && !_1.SectConfig.ChampionBuffIds.IsNullOrEmpty())
+		UpdateChallengeAchievements(p1, configDataBattleSceneInfo);
+		if (m_championBuffInfoTxt != null && p1.SectConfig != null && !p1.SectConfig.ChampionBuffIds.IsNullOrEmpty())
 		{
-			int num = _1.SectConfig.ChampionBuffIds.get_Item(0);
-			ConfigDataWuDaoCupChampionBuffInfo configDataWuDaoCupChampionBuffInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupChampionBuffInfo(num);
+			int p3 = p1.SectConfig.ChampionBuffIds.get_Item(0);
+			ConfigDataWuDaoCupChampionBuffInfo configDataWuDaoCupChampionBuffInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupChampionBuffInfo(p3);
 			m_championBuffInfoTxt.text = ((configDataWuDaoCupChampionBuffInfo != null) ? configDataWuDaoCupChampionBuffInfo.Desc : string.Empty);
 		}
 	}
 
-	private void UpdateMapImage(ConfigDataBattleSceneInfo _1)
+	private void UpdateMapImage(ConfigDataBattleSceneInfo p1)
 	{
 		if (!(m_mapImage == null))
 		{
-			string text = ((_1 != null) ? _1.MinMap : string.Empty);
+			string text = ((p1 != null) ? p1.MinMap : string.Empty);
 			m_mapImage.sprite = ((!string.IsNullOrEmpty(text)) ? AssetUtility.GetSprite(text) : null);
 		}
 	}
 
-	private void UpdateAffixItems(ConfigDataWuDaoCupLevelInfo _1)
+	private void UpdateAffixItems(ConfigDataWuDaoCupLevelInfo p1)
 	{
-		RepeatedField<int> repeatedField = _1?.AffixList;
+		RepeatedField<int> repeatedField = p1?.AffixList;
 		m_currentAffixIdList.Clear();
 		if (repeatedField != null)
 		{
@@ -179,39 +179,39 @@ public class WuDaoCupLevelDetailUIController : UIControllerBase
 		AddChallengeAchievementItem(m_challengeAchievementItem3);
 	}
 
-	private void AddChallengeAchievementItem(GameObject _1)
+	private void AddChallengeAchievementItem(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			WuDaoCupChallengeAchievementItemUIController wuDaoCupChallengeAchievementItemUIController = GameObjectUtility.AddControllerToGameObject<WuDaoCupChallengeAchievementItemUIController>(_1);
+			WuDaoCupChallengeAchievementItemUIController wuDaoCupChallengeAchievementItemUIController = GameObjectUtility.AddControllerToGameObject<WuDaoCupChallengeAchievementItemUIController>(p1);
 			wuDaoCupChallengeAchievementItemUIController.EventOnClick += OnChallengeAchievementItemClick;
 			m_challengeAchievementItemCtrlList.Add(wuDaoCupChallengeAchievementItemUIController);
 		}
 	}
 
-	private void UpdateChallengeAchievements(WuDaoCupSectItemData _1, ConfigDataBattleSceneInfo _1)
+	private void UpdateChallengeAchievements(WuDaoCupSectItemData p1, ConfigDataBattleSceneInfo p2)
 	{
 		if (!(m_challengeAchievementGroup != null) || m_challengeAchievementItemCtrlList.Count <= 0)
 		{
 			return;
 		}
-		bool flag = _1 != null && _1.SectConfig != null && _1.SectConfig.IsChallenge;
+		bool flag = p1 != null && p1.SectConfig != null && p1.SectConfig.IsChallenge;
 		m_challengeAchievementGroup.SetActiveSafely(flag);
 		if (!flag)
 		{
 			m_challengeAchievementBattleConfig = null;
 			return;
 		}
-		m_challengeAchievementBattleConfig = _1;
-		for (int i = UpdateBattleAchievements(_1); i < m_challengeAchievementItemCtrlList.Count; i++)
+		m_challengeAchievementBattleConfig = p2;
+		for (int i = UpdateBattleAchievements(p2); i < m_challengeAchievementItemCtrlList.Count; i++)
 		{
-			m_challengeAchievementItemCtrlList.get_Item(i).SetActiveSafely(_1: false);
+			m_challengeAchievementItemCtrlList.get_Item(i).SetActiveSafely(p2: false);
 		}
 	}
 
-	private int UpdateBattleAchievements(ConfigDataBattleSceneInfo _1)
+	private int UpdateBattleAchievements(ConfigDataBattleSceneInfo p1)
 	{
-		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024avb(_1, BattleType.BattleType_WuDaoCup);
+		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024HVb(p1, BattleType.BattleType_WuDaoCup);
 		if (list == null || list.Count == 0)
 		{
 			return 0;
@@ -225,10 +225,10 @@ public class WuDaoCupLevelDetailUIController : UIControllerBase
 				{
 					break;
 				}
-				string text = ((!string.IsNullOrEmpty(item.Desc)) ? item.Desc : item.Name);
-				bool flag = AchievementUtility.IsAchievementCompleted(item.ID);
-				m_challengeAchievementItemCtrlList.get_Item(num).SetActiveSafely(_1: true);
-				m_challengeAchievementItemCtrlList.get_Item(num).UpdateItem(text, flag);
+				string p2 = ((!string.IsNullOrEmpty(item.Desc)) ? item.Desc : item.Name);
+				bool p3 = AchievementUtility.IsAchievementCompleted(item.ID);
+				m_challengeAchievementItemCtrlList.get_Item(num).SetActiveSafely(p2: true);
+				m_challengeAchievementItemCtrlList.get_Item(num).UpdateItem(p2, p3);
 				num++;
 			}
 		}
@@ -239,41 +239,41 @@ public class WuDaoCupLevelDetailUIController : UIControllerBase
 	{
 		if (m_challengeAchievementBattleConfig != null)
 		{
-			AchievementUITask.Show(m_challengeAchievementBattleConfig, _1: true, BattleType.BattleType_WuDaoCup);
+			AchievementUITask.Show(m_challengeAchievementBattleConfig, p2: true, BattleType.BattleType_WuDaoCup);
 		}
 	}
 
-	private void EnsureAffixItemCount(int _1)
+	private void EnsureAffixItemCount(int p1)
 	{
 		if (!(m_affixItemPrefab == null))
 		{
-			while (m_affixItemCtrlList.Count < _1)
+			while (m_affixItemCtrlList.Count < p1)
 			{
-				GameObject gameObject = Object.Instantiate(m_affixItemPrefab, m_affixItemPrefab.transform.parent, worldPositionStays: false);
-				gameObject.SetActiveSafely(_1: true);
-				WuDaoCupAffixItemUIController wuDaoCupAffixItemUIController = GameObjectUtility.AddControllerToGameObject<WuDaoCupAffixItemUIController>(gameObject);
+				GameObject p2 = Object.Instantiate(m_affixItemPrefab, m_affixItemPrefab.transform.parent, worldPositionStays: false);
+				p2.SetActiveSafely(p2: true);
+				WuDaoCupAffixItemUIController wuDaoCupAffixItemUIController = GameObjectUtility.AddControllerToGameObject<WuDaoCupAffixItemUIController>(p2);
 				wuDaoCupAffixItemUIController.EventOnClick += OnAffixItemClick;
 				m_affixItemCtrlList.Add(wuDaoCupAffixItemUIController);
 			}
 		}
 	}
 
-	private void OnAffixItemClick(int _1)
+	private void OnAffixItemClick(int p1)
 	{
 		ShowDescPopup();
 	}
 
-	private void OnDescPopupCloseButtonClick(UIControllerBase _1)
+	private void OnDescPopupCloseButtonClick(UIControllerBase p1)
 	{
 		HideDescPopup();
 	}
 
 	private void ShowDescPopup()
 	{
-		m_descPopup.SetActiveSafely(_1: true);
+		m_descPopup.SetActiveSafely(p2: true);
 		if (!UpdateDescPopupItems())
 		{
-			m_descPopup.SetActiveSafely(_1: false);
+			m_descPopup.SetActiveSafely(p2: false);
 		}
 		else
 		{
@@ -294,27 +294,27 @@ public class WuDaoCupLevelDetailUIController : UIControllerBase
 				{
 					break;
 				}
-				m_descPopupItemCtrlList.get_Item(num).SetActiveSafely(_1: true);
+				m_descPopupItemCtrlList.get_Item(num).SetActiveSafely(p2: true);
 				m_descPopupItemCtrlList.get_Item(num).UpdateItem(configDataWuDaoCupAffixInfo);
 				num++;
 			}
 		}
 		for (int i = num; i < m_descPopupItemCtrlList.Count; i++)
 		{
-			m_descPopupItemCtrlList.get_Item(i).SetActiveSafely(_1: false);
+			m_descPopupItemCtrlList.get_Item(i).SetActiveSafely(p2: false);
 		}
 		return num > 0;
 	}
 
-	private void EnsureDescPopupItemCount(int _1)
+	private void EnsureDescPopupItemCount(int p1)
 	{
 		if (!(m_descPopupItemPrefab == null))
 		{
-			while (m_descPopupItemCtrlList.Count < _1)
+			while (m_descPopupItemCtrlList.Count < p1)
 			{
-				GameObject gameObject = Object.Instantiate(m_descPopupItemPrefab, m_descPopupItemPrefab.transform.parent, worldPositionStays: false);
-				gameObject.SetActiveSafely(_1: true);
-				WuDaoCupAffixDescItemUIController item = GameObjectUtility.AddControllerToGameObject<WuDaoCupAffixDescItemUIController>(gameObject);
+				GameObject p2 = Object.Instantiate(m_descPopupItemPrefab, m_descPopupItemPrefab.transform.parent, worldPositionStays: false);
+				p2.SetActiveSafely(p2: true);
+				WuDaoCupAffixDescItemUIController item = GameObjectUtility.AddControllerToGameObject<WuDaoCupAffixDescItemUIController>(p2);
 				m_descPopupItemCtrlList.Add(item);
 			}
 		}
@@ -323,6 +323,6 @@ public class WuDaoCupLevelDetailUIController : UIControllerBase
 	private void HideDescPopup()
 	{
 		m_descPopupStateCtrl.SetToUIStateExtra("Close");
-		m_descPopup.SetActiveSafely(_1: false);
+		m_descPopup.SetActiveSafely(p2: false);
 	}
 }

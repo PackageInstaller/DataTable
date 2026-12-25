@@ -16,10 +16,10 @@ public class BattleResultClimbTower : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_sectionId = GameStaticVar.gamePlayer._0024IJd(0);
-		GameStaticVar.gamePlayer._0024IJd(1);
-		m_towerId = GameStaticVar.gamePlayer._0024IJd(2);
-		m_eventId = GameStaticVar.gamePlayer._0024IJd(3);
+		m_sectionId = GameStaticVar.gamePlayer._0024KKd(0);
+		GameStaticVar.gamePlayer._0024KKd(1);
+		m_towerId = GameStaticVar.gamePlayer._0024KKd(2);
+		m_eventId = GameStaticVar.gamePlayer._0024KKd(3);
 	}
 
 	protected override bool IsLevelCompleted()
@@ -40,9 +40,9 @@ public class BattleResultClimbTower : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		ClimbTowerBattleStartReqNetTask climbTowerBattleStartReqNetTask = _1 as ClimbTowerBattleStartReqNetTask;
+		ClimbTowerBattleStartReqNetTask climbTowerBattleStartReqNetTask = p1 as ClimbTowerBattleStartReqNetTask;
 		HandleRestartBattleNetTask(climbTowerBattleStartReqNetTask.IsNetworkError, climbTowerBattleStartReqNetTask.Result);
 	}
 

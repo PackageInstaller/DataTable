@@ -19,47 +19,47 @@ public static class XiYouRogueUIUtil
 {
 	public static ConfigDataXiyouConstInfo ConstInfo => ConfigDataLoader.Instance.GetConfigDataXiyouConstInfo(1);
 
-	public static float GetWayPointGroupRatio(int _1, int _1, int _1, float _1)
+	public static float GetWayPointGroupRatio(int p1, int p2, int p3, float p4)
 	{
-		if (_1 > _1)
+		if (p1 > p2)
 		{
-			_1 = _1;
+			p1 = p2;
 		}
-		return (1f * (float)_1 - 1f + (float)_1 * _1) / (1f * (float)_1 * (float)_1);
+		return (1f * (float)p1 - 1f + (float)p3 * p4) / (1f * (float)p1 * (float)p2);
 	}
 
-	public static void PlayEventVoice(int _1)
+	public static void PlayEventVoice(int p1)
 	{
-		ConfigDataXiyouEventVoiceInfo configDataXiyouEventVoiceInfo = ConfigDataLoader.Instance.GetConfigDataXiyouEventVoiceInfo(_1);
+		ConfigDataXiyouEventVoiceInfo configDataXiyouEventVoiceInfo = ConfigDataLoader.Instance.GetConfigDataXiyouEventVoiceInfo(p1);
 		if (configDataXiyouEventVoiceInfo == null)
 		{
-			Debug.LogError($"cannot find XiyouEventVoiceInfo config by id={_1}");
+			Debug.LogError($"cannot find XiyouEventVoiceInfo config by id={p1}");
 			return;
 		}
 		RepeatedField<string> voices = configDataXiyouEventVoiceInfo.Voices;
-		int num = UnityEngine.Random.Range(0, voices.Count);
-		string valueSafely = voices.GetValueSafely(num);
+		int p2 = UnityEngine.Random.Range(0, voices.Count);
+		string valueSafely = voices.GetValueSafely(p2);
 		AudioPlayUtility.StopAudio(BlackJack.BJFramework.Runtime.AudioType.NpcSpeech);
 		AudioPlayUtility.PlaySpeechSound(valueSafely);
 	}
 
-	public static int GetRelicTimeLimit(int _1)
+	public static int GetRelicTimeLimit(int p1)
 	{
 		return -1;
 	}
 
-	public static int GetRelicLeftTime(XiyouRelicInfo _1)
+	public static int GetRelicLeftTime(XiyouRelicInfo p1)
 	{
 		return -1;
 	}
 
-	public static int GetPlayerRelicCount(int _1)
+	public static int GetPlayerRelicCount(int p1)
 	{
-		List<XiyouRelicInfo> relicInfos = GameStaticVar.gamePlayer._0024lae().RelicInfos;
+		List<XiyouRelicInfo> relicInfos = GameStaticVar.gamePlayer._0024nbe().RelicInfos;
 		int num = 0;
 		foreach (XiyouRelicInfo item in relicInfos)
 		{
-			if (item.m_id == _1)
+			if (item.m_id == p1)
 			{
 				num++;
 			}
@@ -67,15 +67,15 @@ public static class XiYouRogueUIUtil
 		return num;
 	}
 
-	public static void OpenEventTask(UIIntent _1, XiyouEventInfo _1)
+	public static void OpenEventTask(UIIntent p1, XiyouEventInfo p2)
 	{
-		if (_1.EventType == XiyouEventType.XiyouEventType_Choose)
+		if (p2.EventType == XiyouEventType.XiyouEventType_Choose)
 		{
-			if (!(_1 is XiyouChooseEventInfo xiyouChooseEventInfo))
+			if (!(p2 is XiyouChooseEventInfo p3))
 			{
 				return;
 			}
-			ConfigDataXiyouChooseEventInfo configDataXiyouChooseEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEventInfo(_1.EventId);
+			ConfigDataXiyouChooseEventInfo configDataXiyouChooseEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEventInfo(p2.EventId);
 			if (configDataXiyouChooseEventInfo == null)
 			{
 				return;
@@ -92,23 +92,23 @@ public static class XiYouRogueUIUtil
 			}
 			if (flag)
 			{
-				XiYouMonsterRefinerGradeUpUITask.StartUITask(_1, xiyouChooseEventInfo);
+				XiYouMonsterRefinerGradeUpUITask.StartUITask(p1, p3);
 			}
 			else
 			{
-				XiYouChooseEventUITask.StartUITask(_1, xiyouChooseEventInfo);
+				XiYouChooseEventUITask.StartUITask(p1, p3);
 			}
 		}
-		else if (_1.EventType == XiyouEventType.XiyouEventType_Reward)
+		else if (p2.EventType == XiyouEventType.XiyouEventType_Reward)
 		{
-			XiyouRewardEventInfo rewardEventInfo = _1 as XiyouRewardEventInfo;
+			XiyouRewardEventInfo rewardEventInfo = p2 as XiyouRewardEventInfo;
 			if (rewardEventInfo == null)
 			{
 				return;
 			}
 			if (rewardEventInfo.RewardItems.Count == 1 && rewardEventInfo.RewardItems.get_Item(0).Type == XiyouRewardType.XiyouRewardType_RelicChest)
 			{
-				XiYouRelicChooseUITask.StartUITask(_1, rewardEventInfo.RewardItems.get_Item(0).Relics, rewardEventInfo.RewardItems.get_Item(0).Count, (List<int> list, bool flag2) =>
+				XiYouRelicChooseUITask.StartUITask(p1, rewardEventInfo.RewardItems.get_Item(0).Relics, rewardEventInfo.RewardItems.get_Item(0).Count, (List<int> list, bool flag2) =>
 				{
 					if (list != null)
 					{
@@ -130,7 +130,7 @@ public static class XiYouRogueUIUtil
 									{
 										if (xiYouWayPointEventCompleteNetTask.Result == 0)
 										{
-											Singleton<EventManager>.Instance._0024vNb(EventID.XiYouWayPointFinish);
+											Singleton<EventManager>.Instance._0024bOb(EventID.XiYouWayPointFinish);
 										}
 									});
 								}
@@ -142,7 +142,7 @@ public static class XiYouRogueUIUtil
 							{
 								if (xiYouWayPointEventCompleteNetTask.Result == 0)
 								{
-									Singleton<EventManager>.Instance._0024vNb(EventID.XiYouWayPointFinish);
+									Singleton<EventManager>.Instance._0024bOb(EventID.XiYouWayPointFinish);
 								}
 							});
 						}
@@ -154,33 +154,33 @@ public static class XiYouRogueUIUtil
 				XiYouSingleResultUITask.StartTask(rewardEventInfo);
 			}
 		}
-		else if (_1.EventType == XiyouEventType.XiyouEventType_Shop)
+		else if (p2.EventType == XiyouEventType.XiyouEventType_Shop)
 		{
-			if (_1 is XiyouShopEventInfo xiyouShopEventInfo)
+			if (p2 is XiyouShopEventInfo p4)
 			{
-				XiYouRogueStoreUITask.StartUITask(_1, xiyouShopEventInfo);
+				XiYouRogueStoreUITask.StartUITask(p1, p4);
 			}
 		}
-		else if (_1.EventType == XiyouEventType.XiyouEventType_NormalBattle || _1.EventType == XiyouEventType.XiyouEventType_EliteBattle || _1.EventType == XiyouEventType.XiyouEventType_BossBattle)
+		else if (p2.EventType == XiyouEventType.XiyouEventType_NormalBattle || p2.EventType == XiyouEventType.XiyouEventType_EliteBattle || p2.EventType == XiyouEventType.XiyouEventType_BossBattle)
 		{
-			if (!(_1 is XiyouBattleEventInfo xiyouBattleEventInfo))
+			if (!(p2 is XiyouBattleEventInfo p5))
 			{
-				Debug.LogError($"battleEventInfo==null eventId:{_1.EventId}");
+				Debug.LogError($"battleEventInfo==null eventId:{p2.EventId}");
 			}
 			else
 			{
-				StartEventBattle(xiyouBattleEventInfo);
+				StartEventBattle(p5);
 			}
 		}
 		else
 		{
-			Debug.LogError($"未支持的事件类型 eventId:{_1.EventId} eventType:{_1.EventType}");
+			Debug.LogError($"未支持的事件类型 eventId:{p2.EventId} eventType:{p2.EventType}");
 		}
 	}
 
-	public static void StartEventBattle(XiyouBattleEventInfo _1, Action _1 = null)
+	public static void StartEventBattle(XiyouBattleEventInfo p1, Action p2 = null)
 	{
-		XiYouRogueStartBattleNetTask xiYouRogueStartBattleNetTask = new XiYouRogueStartBattleNetTask(_1.EventId);
+		XiYouRogueStartBattleNetTask xiYouRogueStartBattleNetTask = new XiYouRogueStartBattleNetTask(p1.EventId);
 		xiYouRogueStartBattleNetTask.EventOnStop += (Task task) =>
 		{
 			XiYouRogueStartBattleNetTask xiYouRogueStartBattleNetTask2 = task as XiYouRogueStartBattleNetTask;
@@ -188,7 +188,7 @@ public static class XiYouRogueUIUtil
 			{
 				try
 				{
-					ConfigDataXiyouBattleEventInfo configDataXiyouBattleEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouBattleEventInfo(_1.EventId);
+					ConfigDataXiyouBattleEventInfo configDataXiyouBattleEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouBattleEventInfo(p1.EventId);
 					Singleton<BattleManager>.Instance.StartBattle(configDataXiyouBattleEventInfo.BattleSceneId);
 					return;
 				}
@@ -196,18 +196,18 @@ public static class XiYouRogueUIUtil
 				{
 					Debug.LogError(ex);
 					CancelBattle();
-					if (CommonUITask.Instance != null && _1 != null)
+					if (CommonUITask.Instance != null && p2 != null)
 					{
-						_1();
+						p2();
 					}
 					return;
 				}
 			}
 			CommonUtility.ShowErroCodesStringInfoAndSpecial(xiYouRogueStartBattleNetTask2.Result);
 			CancelBattle();
-			if (CommonUITask.Instance != null && _1 != null)
+			if (CommonUITask.Instance != null && p2 != null)
 			{
-				_1();
+				p2();
 			}
 		};
 		xiYouRogueStartBattleNetTask.Start();
@@ -220,14 +220,14 @@ public static class XiYouRogueUIUtil
 
 	public static bool IsVeteran()
 	{
-		int  = 0;
-		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_Xiyou, 100, out );
-		if ( > 0)
+		int p = 0;
+		GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_Xiyou, 100, out p);
+		if (p > 0)
 		{
 			return true;
 		}
-		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024aPD(ConstInfo.VeteranCondition, out _2))
+		int p2 = 0;
+		if (GameStaticVar.gamePlayer._0024cQD(ConstInfo.VeteranCondition, out p2))
 		{
 			return true;
 		}
@@ -236,7 +236,7 @@ public static class XiYouRogueUIUtil
 
 	public static bool IsGamePass()
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024nbe();
 		if (xiyouGameInfo != null && xiyouGameInfo.Level > xiyouGameInfo.MapInfo.WayPointGroupConfIdList.Count - 1)
 		{
 			return true;
@@ -244,9 +244,9 @@ public static class XiYouRogueUIUtil
 		return false;
 	}
 
-	public static int GetXiYouCardFinalCost(int _1)
+	public static int GetXiYouCardFinalCost(int p1)
 	{
-		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
+		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1);
 		if (configDataSouShenCardInfo == null)
 		{
 			return 0;
@@ -254,7 +254,7 @@ public static class XiYouRogueUIUtil
 		int num = configDataSouShenCardInfo.InitCost;
 		if (configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character)
 		{
-			ConfigDataXiyouCardInfo configDataXiyouCardInfo = ConfigDataLoader.Instance.GetConfigDataXiyouCardInfo(_1);
+			ConfigDataXiyouCardInfo configDataXiyouCardInfo = ConfigDataLoader.Instance.GetConfigDataXiyouCardInfo(p1);
 			if (configDataXiyouCardInfo == null)
 			{
 				return num / 100;
@@ -280,20 +280,20 @@ public static class XiYouRogueUIUtil
 		return num / 100;
 	}
 
-	public static void ShowXiYouCardDetailPanel(int _1)
+	public static void ShowXiYouCardDetailPanel(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return;
 		}
-		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
+		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1);
 		if (configDataSouShenCardInfo == null)
 		{
 			return;
 		}
 		if (configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character)
 		{
-			ConfigDataXiyouCardInfo configDataXiyouCardInfo = ConfigDataLoader.Instance.GetConfigDataXiyouCardInfo(_1);
+			ConfigDataXiyouCardInfo configDataXiyouCardInfo = ConfigDataLoader.Instance.GetConfigDataXiyouCardInfo(p1);
 			if (configDataXiyouCardInfo != null)
 			{
 				ConfigDataSouShenNPCCardGroupCharInfo configDataSouShenNPCCardGroupCharInfo = ((configDataXiyouCardInfo.CharacterCardSkillInfoId > 0) ? ConfigDataLoader.Instance.GetConfigDataSouShenNPCCardGroupCharInfo(configDataXiyouCardInfo.CharacterCardSkillInfoId) : null);
@@ -336,22 +336,22 @@ public static class XiYouRogueUIUtil
 							list.Add(item);
 						}
 					}
-					SouShenCardDetailUITask.StartUITask(null, _1, list, list2);
+					SouShenCardDetailUITask.StartUITask(null, p1, list, list2);
 					return;
 				}
 			}
 		}
-		SouShenCardDetailUITask.StartUITask(null, 0, _1, _1: false);
+		SouShenCardDetailUITask.StartUITask(null, 0, p1, p4: false);
 	}
 
-	public static List<XiyouRelicInfo> GetVisibleRelicList(this XiyouGameInfo _1)
+	public static List<XiyouRelicInfo> GetVisibleRelicList(this XiyouGameInfo p1)
 	{
 		List<XiyouRelicInfo> list = new List<XiyouRelicInfo>();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			foreach (XiyouRelicInfo relicInfo in _1.RelicInfos)
+			foreach (XiyouRelicInfo relicInfo in p1.RelicInfos)
 			{
-				if (relicInfo._0024Rnb().RelicsType == XiyouRelicsType.XiyouRelicsType_Normal)
+				if (relicInfo._0024XNb().RelicsType == XiyouRelicsType.XiyouRelicsType_Normal)
 				{
 					list.Add(relicInfo);
 				}
@@ -360,14 +360,14 @@ public static class XiYouRogueUIUtil
 		return list;
 	}
 
-	public static List<XiyouRelicInfo> GetVisibleRelicList(this XiyouGameRecordInfo _1)
+	public static List<XiyouRelicInfo> GetVisibleRelicList(this XiyouGameRecordInfo p1)
 	{
 		List<XiyouRelicInfo> list = new List<XiyouRelicInfo>();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			foreach (XiyouRelicInfo relicInfo in _1.RelicInfos)
+			foreach (XiyouRelicInfo relicInfo in p1.RelicInfos)
 			{
-				if (relicInfo._0024Rnb().RelicsType == XiyouRelicsType.XiyouRelicsType_Normal)
+				if (relicInfo._0024XNb().RelicsType == XiyouRelicsType.XiyouRelicsType_Normal)
 				{
 					list.Add(relicInfo);
 				}
@@ -376,11 +376,11 @@ public static class XiYouRogueUIUtil
 		return list;
 	}
 
-	public static void SetRelicRarityImage(Rarity _1, Image _1, Image _1)
+	public static void SetRelicRarityImage(Rarity p1, Image p2, Image p3)
 	{
 		string empty = string.Empty;
 		string empty2 = string.Empty;
-		switch (_1)
+		switch (p1)
 		{
 		case Rarity.Rarity_SR:
 			empty = "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_SR.png@Font_SR";
@@ -395,13 +395,13 @@ public static class XiYouRogueUIUtil
 			empty2 = "Assets/GameProject/RuntimeAssets/UI/UIImage/XiYouJiImage_ABS/NoTag/Rouge_R_59.png@Rouge_R_59";
 			break;
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
-			_1.sprite = AssetUtility.GetSprite(empty);
+			p2.sprite = AssetUtility.GetSprite(empty);
 		}
-		if (_1 != null)
+		if (p3 != null)
 		{
-			_1.sprite = AssetUtility.GetSprite(empty2);
+			p3.sprite = AssetUtility.GetSprite(empty2);
 		}
 	}
 }

@@ -61,12 +61,12 @@ public sealed class UnrealSeaReceiveStarRewardReq : IMessage<UnrealSeaReceiveSta
 	}
 
 	[DebuggerNonUserCode]
-	public UnrealSeaReceiveStarRewardReq(UnrealSeaReceiveStarRewardReq _1)
+	public UnrealSeaReceiveStarRewardReq(UnrealSeaReceiveStarRewardReq p1)
 		: this()
 	{
-		StarRewardTableId_ = _1.StarRewardTableId_;
-		ActivityId_ = _1.ActivityId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		StarRewardTableId_ = p1.StarRewardTableId_;
+		ActivityId_ = p1.ActivityId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class UnrealSeaReceiveStarRewardReq : IMessage<UnrealSeaReceiveSta
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as UnrealSeaReceiveStarRewardReq);
+		return Equals(p1 as UnrealSeaReceiveStarRewardReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(UnrealSeaReceiveStarRewardReq _1)
+	public bool Equals(UnrealSeaReceiveStarRewardReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (StarRewardTableId != _1.StarRewardTableId)
+		if (StarRewardTableId != p1.StarRewardTableId)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class UnrealSeaReceiveStarRewardReq : IMessage<UnrealSeaReceiveSta
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (StarRewardTableId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(StarRewardTableId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(StarRewardTableId);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ActivityId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class UnrealSeaReceiveStarRewardReq : IMessage<UnrealSeaReceiveSta
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(UnrealSeaReceiveStarRewardReq _1)
+	public void MergeFrom(UnrealSeaReceiveStarRewardReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.StarRewardTableId != 0)
+			if (p1.StarRewardTableId != 0)
 			{
-				StarRewardTableId = _1.StarRewardTableId;
+				StarRewardTableId = p1.StarRewardTableId;
 			}
-			if (_1.ActivityId != 0)
+			if (p1.ActivityId != 0)
 			{
-				ActivityId = _1.ActivityId;
+				ActivityId = p1.ActivityId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				StarRewardTableId = _1.ReadInt32();
+				StarRewardTableId = p1.ReadInt32();
 				break;
 			case 16u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			}
 		}

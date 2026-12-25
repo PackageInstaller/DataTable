@@ -32,11 +32,11 @@ public class InnerUpgradeForceCompleteUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(_1);
-		InnerForceRefinedInfo innerForceRefinedInfo = staticActor?._0024bmd();
-		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024Amd();
+		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(p1);
+		InnerForceRefinedInfo innerForceRefinedInfo = staticActor?._0024dnd();
+		CharacterInnerForceInfo characterInnerForceInfo = staticActor?._0024Cnd();
 		m_upgradeAddPoint = 0;
 		m_lastPoint = 0;
 		if (innerForceRefinedInfo == null || characterInnerForceInfo == null)
@@ -76,7 +76,7 @@ public class InnerUpgradeForceCompleteUIController : UIControllerBase
 				m_upgradeAddPoint += unitInfo.Config.InnerForcePoint;
 			}
 		}
-		if (!innerForceRefinedInfo._0024Ejb())
+		if (!innerForceRefinedInfo._0024KJb())
 		{
 			m_upgradeAddPoint = characterInnerForceInfo.Point - innerForceRefinedInfo.PointSnap;
 			foreach (CommonPropertyInfo item in list)
@@ -87,28 +87,28 @@ public class InnerUpgradeForceCompleteUIController : UIControllerBase
 				}
 			}
 		}
-		CharacterUtil.ShowPropertyGroup(m_propertyParent.gameObject, list, _1: true);
+		CharacterUtil.ShowPropertyGroup(m_propertyParent.gameObject, list, p3: true);
 		m_lastPoint = characterInnerForceInfo.Point - m_upgradeAddPoint;
 		int childCount = m_forceParent.childCount;
 		for (int j = 0; j < m_lastPoint && j < childCount; j++)
 		{
-			m_forceParent.GetChild(childCount - j - 1).GetComponent<CommonUIStateController>().SetToUIStateExtra("Activate", true);
+			m_forceParent.GetChild(childCount - j - 1).GetComponent<CommonUIStateController>().SetToUIStateExtra("Activate", p2: true);
 		}
 		for (int k = m_lastPoint; k < childCount; k++)
 		{
-			m_forceParent.GetChild(childCount - k - 1).GetComponent<CommonUIStateController>().SetToUIStateExtra("Inactivate", true);
+			m_forceParent.GetChild(childCount - k - 1).GetComponent<CommonUIStateController>().SetToUIStateExtra("Inactivate", p2: true);
 		}
 	}
 
-	public void UpdateView(int _1, List<CommonPropertyInfo> _1, int _1)
+	public void UpdateView(int p1, List<CommonPropertyInfo> p2, int p3)
 	{
-		CharacterInnerForceInfo characterInnerForceInfo = InnerFakeStaticActorHelper.GetStaticActor(_1)._0024Amd();
+		CharacterInnerForceInfo characterInnerForceInfo = InnerFakeStaticActorHelper.GetStaticActor(p1)._0024Cnd();
 		List<CommonPropertyInfo> list = new List<CommonPropertyInfo>();
-		m_lastPoint = _1;
-		m_upgradeAddPoint = characterInnerForceInfo.Point - _1;
-		if (_1 != null && _1.Count > 0)
+		m_lastPoint = p3;
+		m_upgradeAddPoint = characterInnerForceInfo.Point - p3;
+		if (p2 != null && p2.Count > 0)
 		{
-			foreach (CommonPropertyInfo item in _1)
+			foreach (CommonPropertyInfo item in p2)
 			{
 				if (characterInnerForceInfo.TotalProperties.ContainsKey(item.Id))
 				{
@@ -120,15 +120,15 @@ public class InnerUpgradeForceCompleteUIController : UIControllerBase
 		{
 			list.AddRange(characterInnerForceInfo.TotalProperties.Select((KeyValuePair<PropertiesId, int> keyValuePair) => new CommonPropertyInfo(keyValuePair.Key, keyValuePair.Value)));
 		}
-		CharacterUtil.ShowPropertyGroup(m_propertyParent.gameObject, list, _1: true);
+		CharacterUtil.ShowPropertyGroup(m_propertyParent.gameObject, list, p3: true);
 		int childCount = m_forceParent.childCount;
 		for (int num = 0; num < m_lastPoint && num < childCount; num++)
 		{
-			m_forceParent.GetChild(childCount - num - 1).GetComponent<CommonUIStateController>().SetToUIStateExtra("Activate", true);
+			m_forceParent.GetChild(childCount - num - 1).GetComponent<CommonUIStateController>().SetToUIStateExtra("Activate", p2: true);
 		}
 		for (int num2 = m_lastPoint; num2 < childCount; num2++)
 		{
-			m_forceParent.GetChild(childCount - num2 - 1).GetComponent<CommonUIStateController>().SetToUIStateExtra("Inactivate", true);
+			m_forceParent.GetChild(childCount - num2 - 1).GetComponent<CommonUIStateController>().SetToUIStateExtra("Inactivate", p2: true);
 		}
 	}
 
@@ -142,14 +142,14 @@ public class InnerUpgradeForceCompleteUIController : UIControllerBase
 		int childCount = m_forceParent.childCount;
 		for (int i = m_lastPoint; i < childCount && i < m_lastPoint + m_upgradeAddPoint; i++)
 		{
-			list.Add(new UIPlayingEffectInfo(m_forceParent.GetChild(childCount - i - 1).GetComponent<CommonUIStateController>(), "Activate", false, true));
+			list.Add(new UIPlayingEffectInfo(m_forceParent.GetChild(childCount - i - 1).GetComponent<CommonUIStateController>(), "Activate", p3: false, p4: true));
 		}
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, list.ToArray());
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 }

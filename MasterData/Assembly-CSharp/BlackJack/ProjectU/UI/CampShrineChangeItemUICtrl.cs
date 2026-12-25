@@ -37,9 +37,9 @@ public class CampShrineChangeItemUICtrl : UIControllerBase
 		m_clickBtn.onClick.AddListener(OnClick);
 	}
 
-	public void UpdateInfo(ConfigDataShrineShowInfo _1, int _1)
+	public void UpdateInfo(ConfigDataShrineShowInfo p1, int p2)
 	{
-		m_shrineShowInfo = _1;
+		m_shrineShowInfo = p1;
 		int characterID = m_shrineShowInfo.CharacterID;
 		string playerSmallHeadIconImageName = UIUtility.GetPlayerSmallHeadIconImageName(characterID);
 		m_itemIcon.sprite = AssetUtility.GetSprite(playerSmallHeadIconImageName);
@@ -48,24 +48,24 @@ public class CampShrineChangeItemUICtrl : UIControllerBase
 		{
 			UIUtility.SetCircleRarityImg((int)configDataCharacterInfo.Rarity, m_rarityIcon);
 		}
-		m_isUnlock = GameStaticVar.gamePlayer._0024pYD(_1.ID, out var _);
-		string text;
-		if (_1.ID == _1)
+		m_isUnlock = GameStaticVar.gamePlayer._0024rZD(p1.ID, out var _);
+		string p4;
+		if (p1.ID == p2)
 		{
-			text = "Selecting";
+			p4 = "Selecting";
 		}
 		else
 		{
-			text = (m_isUnlock ? "Normal" : "Locked");
+			p4 = (m_isUnlock ? "Normal" : "Locked");
 		}
-		m_mainStateCtrl.SetToUIStateExtra(text);
-		UpdateSelectState(_1);
+		m_mainStateCtrl.SetToUIStateExtra(p4);
+		UpdateSelectState(p2);
 	}
 
-	public void UpdateSelectState(int _1)
+	public void UpdateSelectState(int p1)
 	{
-		string text = ((_1 == m_shrineShowInfo.ID) ? "Select" : "Normal");
-		m_selectState.SetToUIStateExtra(text);
+		string p2 = ((p1 == m_shrineShowInfo.ID) ? "Select" : "Normal");
+		m_selectState.SetToUIStateExtra(p2);
 	}
 
 	private void OnClick()

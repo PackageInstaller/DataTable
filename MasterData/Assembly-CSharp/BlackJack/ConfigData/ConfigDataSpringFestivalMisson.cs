@@ -85,7 +85,7 @@ public sealed class ConfigDataSpringFestivalMisson : IMessage<ConfigDataSpringFe
 		}
 	}
 
-	public string MissionNote => ConfigDataUtils._0024MGb(MissionNoteStrKey);
+	public string MissionNote => ConfigDataUtils._0024Shb(MissionNoteStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -100,7 +100,7 @@ public sealed class ConfigDataSpringFestivalMisson : IMessage<ConfigDataSpringFe
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string TripodDesStrKey
@@ -115,7 +115,7 @@ public sealed class ConfigDataSpringFestivalMisson : IMessage<ConfigDataSpringFe
 		}
 	}
 
-	public string TripodDes => ConfigDataUtils._0024MGb(TripodDesStrKey);
+	public string TripodDes => ConfigDataUtils._0024Shb(TripodDesStrKey);
 
 	[DebuggerNonUserCode]
 	public string BatchDesStrKey
@@ -130,7 +130,7 @@ public sealed class ConfigDataSpringFestivalMisson : IMessage<ConfigDataSpringFe
 		}
 	}
 
-	public string BatchDes => ConfigDataUtils._0024MGb(BatchDesStrKey);
+	public string BatchDes => ConfigDataUtils._0024Shb(BatchDesStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSpringFestivalMisson()
@@ -138,16 +138,16 @@ public sealed class ConfigDataSpringFestivalMisson : IMessage<ConfigDataSpringFe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSpringFestivalMisson(ConfigDataSpringFestivalMisson _1)
+	public ConfigDataSpringFestivalMisson(ConfigDataSpringFestivalMisson p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ShowCharId_ = _1.ShowCharId_;
-		MissionNoteStrKey_ = _1.MissionNoteStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		TripodDesStrKey_ = _1.TripodDesStrKey_;
-		BatchDesStrKey_ = _1.BatchDesStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ShowCharId_ = p1.ShowCharId_;
+		MissionNoteStrKey_ = p1.MissionNoteStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		TripodDesStrKey_ = p1.TripodDesStrKey_;
+		BatchDesStrKey_ = p1.BatchDesStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -157,47 +157,47 @@ public sealed class ConfigDataSpringFestivalMisson : IMessage<ConfigDataSpringFe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSpringFestivalMisson);
+		return Equals(p1 as ConfigDataSpringFestivalMisson);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSpringFestivalMisson _1)
+	public bool Equals(ConfigDataSpringFestivalMisson p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ShowCharId != _1.ShowCharId)
+		if (ShowCharId != p1.ShowCharId)
 		{
 			return false;
 		}
-		if (MissionNoteStrKey != _1.MissionNoteStrKey)
+		if (MissionNoteStrKey != p1.MissionNoteStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (TripodDesStrKey != _1.TripodDesStrKey)
+		if (TripodDesStrKey != p1.TripodDesStrKey)
 		{
 			return false;
 		}
-		if (BatchDesStrKey != _1.BatchDesStrKey)
+		if (BatchDesStrKey != p1.BatchDesStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -242,41 +242,41 @@ public sealed class ConfigDataSpringFestivalMisson : IMessage<ConfigDataSpringFe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ShowCharId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ShowCharId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ShowCharId);
 		}
 		if (MissionNoteStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(MissionNoteStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(MissionNoteStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(DescStrKey);
 		}
 		if (TripodDesStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(TripodDesStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(TripodDesStrKey);
 		}
 		if (BatchDesStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(BatchDesStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(BatchDesStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -316,66 +316,66 @@ public sealed class ConfigDataSpringFestivalMisson : IMessage<ConfigDataSpringFe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSpringFestivalMisson _1)
+	public void MergeFrom(ConfigDataSpringFestivalMisson p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ShowCharId != 0)
+			if (p1.ShowCharId != 0)
 			{
-				ShowCharId = _1.ShowCharId;
+				ShowCharId = p1.ShowCharId;
 			}
-			if (_1.MissionNoteStrKey.Length != 0)
+			if (p1.MissionNoteStrKey.Length != 0)
 			{
-				MissionNoteStrKey = _1.MissionNoteStrKey;
+				MissionNoteStrKey = p1.MissionNoteStrKey;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			if (_1.TripodDesStrKey.Length != 0)
+			if (p1.TripodDesStrKey.Length != 0)
 			{
-				TripodDesStrKey = _1.TripodDesStrKey;
+				TripodDesStrKey = p1.TripodDesStrKey;
 			}
-			if (_1.BatchDesStrKey.Length != 0)
+			if (p1.BatchDesStrKey.Length != 0)
 			{
-				BatchDesStrKey = _1.BatchDesStrKey;
+				BatchDesStrKey = p1.BatchDesStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ShowCharId = _1.ReadInt32();
+				ShowCharId = p1.ReadInt32();
 				break;
 			case 34u:
-				MissionNoteStrKey = string.Intern(_1.ReadString());
+				MissionNoteStrKey = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				TripodDesStrKey = string.Intern(_1.ReadString());
+				TripodDesStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				BatchDesStrKey = string.Intern(_1.ReadString());
+				BatchDesStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

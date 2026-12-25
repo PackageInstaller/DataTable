@@ -9,20 +9,20 @@ public class ActorBufActiveCondNumberOfSkillInCD : ActorBufActiveCondBase
 
 	private readonly int _0024Bh;
 
-	public ActorBufActiveCondNumberOfSkillInCD(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondNumberOfSkillInCD(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024bh = _1.CondParam1;
-		_0024Bh = _1.CondParam2;
+		_0024bh = p1.CondParam1;
+		_0024Bh = p1.CondParam2;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (_1._0024al() == null || _1._0024al()._0024fhC() == null)
+		if (p1._0024al() == null || p1._0024al()._0024biC() == null)
 		{
 			return false;
 		}
-		int num = _1._0024al()._0024ghC();
-		return PropertyCompare._0024mf(_0024bh, num, _0024Bh);
+		int p2 = p1._0024al()._0024ciC();
+		return PropertyCompare._0024mf(_0024bh, p2, _0024Bh);
 	}
 }

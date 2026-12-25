@@ -44,11 +44,11 @@ public sealed class SoulRemakeSelectedReq : IMessage<SoulRemakeSelectedReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public SoulRemakeSelectedReq(SoulRemakeSelectedReq _1)
+	public SoulRemakeSelectedReq(SoulRemakeSelectedReq p1)
 		: this()
 	{
-		SelectedSoulInsId_ = _1.SelectedSoulInsId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SelectedSoulInsId_ = p1.SelectedSoulInsId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class SoulRemakeSelectedReq : IMessage<SoulRemakeSelectedReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SoulRemakeSelectedReq);
+		return Equals(p1 as SoulRemakeSelectedReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SoulRemakeSelectedReq _1)
+	public bool Equals(SoulRemakeSelectedReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SelectedSoulInsId != _1.SelectedSoulInsId)
+		if (SelectedSoulInsId != p1.SelectedSoulInsId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class SoulRemakeSelectedReq : IMessage<SoulRemakeSelectedReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SelectedSoulInsId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt64(SelectedSoulInsId);
+			p1.WriteRawTag(8);
+			p1.WriteInt64(SelectedSoulInsId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class SoulRemakeSelectedReq : IMessage<SoulRemakeSelectedReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SoulRemakeSelectedReq _1)
+	public void MergeFrom(SoulRemakeSelectedReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SelectedSoulInsId != 0L)
+			if (p1.SelectedSoulInsId != 0L)
 			{
-				SelectedSoulInsId = _1.SelectedSoulInsId;
+				SelectedSoulInsId = p1.SelectedSoulInsId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				SelectedSoulInsId = _1.ReadInt64();
+				SelectedSoulInsId = p1.ReadInt64();
 			}
 		}
 	}

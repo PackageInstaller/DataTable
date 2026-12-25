@@ -10,61 +10,61 @@ public class EigenData
 
 	public int Size => _size;
 
-	internal EigenData(double[] _1, double[,] _1)
+	internal EigenData(double[] p1, double[,] p2)
 	{
-		_size = _1.Length;
-		_diagonal = _1;
-		_matrix = _1;
+		_size = p1.Length;
+		_diagonal = p1;
+		_matrix = p2;
 	}
 
-	public double GetEigenvalue(int _1)
+	public double GetEigenvalue(int p1)
 	{
-		return _diagonal[_1];
+		return _diagonal[p1];
 	}
 
-	public Vector2D GetEigenvector2(int _1)
+	public Vector2D GetEigenvector2(int p1)
 	{
 		if (_size == 2)
 		{
 			Vector2D result = default;
 			for (int i = 0; i < _size; i++)
 			{
-				result[i] = _matrix[i, _1];
+				result[i] = _matrix[i, p1];
 			}
 			return result;
 		}
 		return Vector2Dex.Zero;
 	}
 
-	public Vector3D GetEigenvector3(int _1)
+	public Vector3D GetEigenvector3(int p1)
 	{
 		if (_size == 3)
 		{
 			Vector3D result = default;
 			for (int i = 0; i < _size; i++)
 			{
-				result[i] = _matrix[i, _1];
+				result[i] = _matrix[i, p1];
 			}
 			return result;
 		}
 		return Vector3Dex.Zero;
 	}
 
-	public double[] GetEigenvector(int _1)
+	public double[] GetEigenvector(int p1)
 	{
 		double[] array = new double[_size];
 		for (int i = 0; i < _size; i++)
 		{
-			array[i] = _matrix[i, _1];
+			array[i] = _matrix[i, p1];
 		}
 		return array;
 	}
 
-	public void GetEigenvector(int _1, double[] _1)
+	public void GetEigenvector(int p1, double[] p2)
 	{
 		for (int i = 0; i < _size; i++)
 		{
-			_1[i] = _matrix[i, _1];
+			p2[i] = _matrix[i, p1];
 		}
 	}
 }

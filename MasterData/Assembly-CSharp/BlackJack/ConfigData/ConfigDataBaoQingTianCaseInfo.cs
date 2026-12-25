@@ -208,21 +208,21 @@ public sealed class ConfigDataBaoQingTianCaseInfo : IMessage<ConfigDataBaoQingTi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBaoQingTianCaseInfo(ConfigDataBaoQingTianCaseInfo _1)
+	public ConfigDataBaoQingTianCaseInfo(ConfigDataBaoQingTianCaseInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockCond_ = _1.UnlockCond_.Clone();
-		BattleSceneId_ = _1.BattleSceneId_;
-		CharacterList_ = _1.CharacterList_.Clone();
-		PlayerExpReward_ = _1.PlayerExpReward_;
-		CharExpReward_ = _1.CharExpReward_;
-		EnergySuccess_ = _1.EnergySuccess_;
-		RewardDropId_ = _1.RewardDropId_;
-		DialogBeforBattleeId_ = _1.DialogBeforBattleeId_;
-		DialogAfterBattleId_ = _1.DialogAfterBattleId_;
-		CutInVideoID_ = _1.CutInVideoID_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockCond_ = p1.UnlockCond_.Clone();
+		BattleSceneId_ = p1.BattleSceneId_;
+		CharacterList_ = p1.CharacterList_.Clone();
+		PlayerExpReward_ = p1.PlayerExpReward_;
+		CharExpReward_ = p1.CharExpReward_;
+		EnergySuccess_ = p1.EnergySuccess_;
+		RewardDropId_ = p1.RewardDropId_;
+		DialogBeforBattleeId_ = p1.DialogBeforBattleeId_;
+		DialogAfterBattleId_ = p1.DialogAfterBattleId_;
+		CutInVideoID_ = p1.CutInVideoID_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -232,67 +232,67 @@ public sealed class ConfigDataBaoQingTianCaseInfo : IMessage<ConfigDataBaoQingTi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBaoQingTianCaseInfo);
+		return Equals(p1 as ConfigDataBaoQingTianCaseInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBaoQingTianCaseInfo _1)
+	public bool Equals(ConfigDataBaoQingTianCaseInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!UnlockCond_.Equals(_1.UnlockCond_))
+		if (!UnlockCond_.Equals(p1.UnlockCond_))
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (!CharacterList_.Equals(_1.CharacterList_))
+		if (!CharacterList_.Equals(p1.CharacterList_))
 		{
 			return false;
 		}
-		if (PlayerExpReward != _1.PlayerExpReward)
+		if (PlayerExpReward != p1.PlayerExpReward)
 		{
 			return false;
 		}
-		if (CharExpReward != _1.CharExpReward)
+		if (CharExpReward != p1.CharExpReward)
 		{
 			return false;
 		}
-		if (EnergySuccess != _1.EnergySuccess)
+		if (EnergySuccess != p1.EnergySuccess)
 		{
 			return false;
 		}
-		if (RewardDropId != _1.RewardDropId)
+		if (RewardDropId != p1.RewardDropId)
 		{
 			return false;
 		}
-		if (DialogBeforBattleeId != _1.DialogBeforBattleeId)
+		if (DialogBeforBattleeId != p1.DialogBeforBattleeId)
 		{
 			return false;
 		}
-		if (DialogAfterBattleId != _1.DialogAfterBattleId)
+		if (DialogAfterBattleId != p1.DialogAfterBattleId)
 		{
 			return false;
 		}
-		if (CutInVideoID != _1.CutInVideoID)
+		if (CutInVideoID != p1.CutInVideoID)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -351,58 +351,58 @@ public sealed class ConfigDataBaoQingTianCaseInfo : IMessage<ConfigDataBaoQingTi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		UnlockCond_.WriteTo(_1, _repeated_UnlockCond_codec);
+		UnlockCond_.WriteTo(p1, _repeated_UnlockCond_codec);
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BattleSceneId);
 		}
-		CharacterList_.WriteTo(_1, _repeated_CharacterList_codec);
+		CharacterList_.WriteTo(p1, _repeated_CharacterList_codec);
 		if (PlayerExpReward != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(PlayerExpReward);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(PlayerExpReward);
 		}
 		if (CharExpReward != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CharExpReward);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CharExpReward);
 		}
 		if (EnergySuccess != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(EnergySuccess);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(EnergySuccess);
 		}
 		if (RewardDropId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(RewardDropId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(RewardDropId);
 		}
 		if (DialogBeforBattleeId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(DialogBeforBattleeId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(DialogBeforBattleeId);
 		}
 		if (DialogAfterBattleId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(DialogAfterBattleId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(DialogAfterBattleId);
 		}
 		if (CutInVideoID != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(CutInVideoID);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(CutInVideoID);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -456,20 +456,20 @@ public sealed class ConfigDataBaoQingTianCaseInfo : IMessage<ConfigDataBaoQingTi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBaoQingTianCaseInfo _1)
+	public void MergeFrom(ConfigDataBaoQingTianCaseInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockCond_ = CommonFields.TempConditionInfos;
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 			if (UnlockCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -481,16 +481,16 @@ public sealed class ConfigDataBaoQingTianCaseInfo : IMessage<ConfigDataBaoQingTi
 		}
 		else
 		{
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
 		if (CharacterList_ == CommonFields.DefaultInts)
 		{
 			CharacterList_ = CommonFields.TempInts;
-			CharacterList_.Add(_1.CharacterList_);
+			CharacterList_.Add(p1.CharacterList_);
 			if (CharacterList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -502,58 +502,58 @@ public sealed class ConfigDataBaoQingTianCaseInfo : IMessage<ConfigDataBaoQingTi
 		}
 		else
 		{
-			CharacterList_.Add(_1.CharacterList_);
+			CharacterList_.Add(p1.CharacterList_);
 		}
-		if (_1.PlayerExpReward != 0)
+		if (p1.PlayerExpReward != 0)
 		{
-			PlayerExpReward = _1.PlayerExpReward;
+			PlayerExpReward = p1.PlayerExpReward;
 		}
-		if (_1.CharExpReward != 0)
+		if (p1.CharExpReward != 0)
 		{
-			CharExpReward = _1.CharExpReward;
+			CharExpReward = p1.CharExpReward;
 		}
-		if (_1.EnergySuccess != 0)
+		if (p1.EnergySuccess != 0)
 		{
-			EnergySuccess = _1.EnergySuccess;
+			EnergySuccess = p1.EnergySuccess;
 		}
-		if (_1.RewardDropId != 0)
+		if (p1.RewardDropId != 0)
 		{
-			RewardDropId = _1.RewardDropId;
+			RewardDropId = p1.RewardDropId;
 		}
-		if (_1.DialogBeforBattleeId != 0)
+		if (p1.DialogBeforBattleeId != 0)
 		{
-			DialogBeforBattleeId = _1.DialogBeforBattleeId;
+			DialogBeforBattleeId = p1.DialogBeforBattleeId;
 		}
-		if (_1.DialogAfterBattleId != 0)
+		if (p1.DialogAfterBattleId != 0)
 		{
-			DialogAfterBattleId = _1.DialogAfterBattleId;
+			DialogAfterBattleId = p1.DialogAfterBattleId;
 		}
-		if (_1.CutInVideoID != 0)
+		if (p1.CutInVideoID != 0)
 		{
-			CutInVideoID = _1.CutInVideoID;
+			CutInVideoID = p1.CutInVideoID;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockCond_ = CommonFields.TempConditionInfos;
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 					if (UnlockCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -565,18 +565,18 @@ public sealed class ConfigDataBaoQingTianCaseInfo : IMessage<ConfigDataBaoQingTi
 				}
 				else
 				{
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 				}
 				break;
 			case 32u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (CharacterList_ == CommonFields.DefaultInts)
 				{
 					CharacterList_ = CommonFields.TempInts;
-					CharacterList_.AddEntriesFrom(_1, _repeated_CharacterList_codec);
+					CharacterList_.AddEntriesFrom(p1, _repeated_CharacterList_codec);
 					if (CharacterList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -588,29 +588,29 @@ public sealed class ConfigDataBaoQingTianCaseInfo : IMessage<ConfigDataBaoQingTi
 				}
 				else
 				{
-					CharacterList_.AddEntriesFrom(_1, _repeated_CharacterList_codec);
+					CharacterList_.AddEntriesFrom(p1, _repeated_CharacterList_codec);
 				}
 				break;
 			case 48u:
-				PlayerExpReward = _1.ReadInt32();
+				PlayerExpReward = p1.ReadInt32();
 				break;
 			case 56u:
-				CharExpReward = _1.ReadInt32();
+				CharExpReward = p1.ReadInt32();
 				break;
 			case 64u:
-				EnergySuccess = _1.ReadInt32();
+				EnergySuccess = p1.ReadInt32();
 				break;
 			case 72u:
-				RewardDropId = _1.ReadInt32();
+				RewardDropId = p1.ReadInt32();
 				break;
 			case 80u:
-				DialogBeforBattleeId = _1.ReadInt32();
+				DialogBeforBattleeId = p1.ReadInt32();
 				break;
 			case 88u:
-				DialogAfterBattleId = _1.ReadInt32();
+				DialogAfterBattleId = p1.ReadInt32();
 				break;
 			case 96u:
-				CutInVideoID = _1.ReadInt32();
+				CutInVideoID = p1.ReadInt32();
 				break;
 			}
 		}

@@ -7,9 +7,9 @@ public class NewBossChallengeFormationClearAllNetTask : NetWorkTaskBase
 {
 	private int m_entryId;
 
-	public NewBossChallengeFormationClearAllNetTask(int _1)
+	public NewBossChallengeFormationClearAllNetTask(int p1)
 	{
-		m_entryId = _1;
+		m_entryId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -27,9 +27,9 @@ public class NewBossChallengeFormationClearAllNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnBossChallengeExFormationResetAck(int _1, int _1)
+	protected void OnBossChallengeExFormationResetAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

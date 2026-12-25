@@ -16,10 +16,10 @@ public class BuyItemFromExchangeStoreBatchNetTask : NetWorkTaskBase
 
 	public List<BagItem> RespChangedItems { get; private set; }
 
-	public BuyItemFromExchangeStoreBatchNetTask(StoreId _1, Dictionary<int, int> _1)
+	public BuyItemFromExchangeStoreBatchNetTask(StoreId p1, Dictionary<int, int> p2)
 	{
-		StoreId = _1;
-		StoreItemDict = _1 ?? new Dictionary<int, int>();
+		StoreId = p1;
+		StoreItemDict = p2 ?? new Dictionary<int, int>();
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -46,11 +46,11 @@ public class BuyItemFromExchangeStoreBatchNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendBuyItemFromExchangeStoreBatchReq((int)StoreId, StoreItemDict);
 	}
 
-	private void OnAck(int _1, int _1, Dictionary<int, int> _1, List<BagItem> _1)
+	private void OnAck(int p1, int p2, Dictionary<int, int> p3, List<BagItem> p4)
 	{
-		m_result = _1;
-		RespStoreItems = _1;
-		RespChangedItems = _1;
+		m_result = p1;
+		RespStoreItems = p3;
+		RespChangedItems = p4;
 		OnTransactionComplete();
 	}
 }

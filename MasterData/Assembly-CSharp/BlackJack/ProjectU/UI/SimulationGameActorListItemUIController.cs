@@ -36,24 +36,24 @@ public sealed class SimulationGameActorListItemUIController : ScrollItemBaseUICo
 	[AutoBind("./Recruitment", AutoBindAttribute.InitState.NotInit, true)]
 	public Transform m_recruitment;
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		UpdateItemCommon(_1);
-		SimulationGameTuneTitleInfo simulationGameTuneTitleInfo = SimulationGameUtility.FindActorTune(_1);
+		UpdateItemCommon(p1);
+		SimulationGameTuneTitleInfo simulationGameTuneTitleInfo = SimulationGameUtility.FindActorTune(p1);
 		m_actorWorkState.SetToUIStateExtra((simulationGameTuneTitleInfo == null) ? "Free" : "Work");
 		if (simulationGameTuneTitleInfo != null)
 		{
 			m_tuneNameText.SetTextSafely(simulationGameTuneTitleInfo.Conf.Name);
 		}
-		m_recruitment.SetActiveSafely(_1: false);
+		m_recruitment.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateItemFromActorList(int _1)
+	public void UpdateItemFromActorList(int p1)
 	{
-		UpdateItemCommon(_1);
+		UpdateItemCommon(p1);
 		m_actorWorkState.SetToUIStateExtra("Free");
-		bool flag = SimulationGameUtility.GetSimulationGameInfo()?.RecuritActorIds.Contains(_1) ?? false;
-		m_recruitment.SetActiveSafely(flag);
+		bool p2 = SimulationGameUtility.GetSimulationGameInfo()?.RecuritActorIds.Contains(p1) ?? false;
+		m_recruitment.SetActiveSafely(p2);
 	}
 
 	public void ClearItem()
@@ -91,10 +91,10 @@ public sealed class SimulationGameActorListItemUIController : ScrollItemBaseUICo
 		}
 	}
 
-	private void UpdateItemCommon(int _1)
+	private void UpdateItemCommon(int p1)
 	{
-		m_actorId = _1;
-		ConfigDataSimulationGameActorInfo configDataSimulationGameActorInfo = ConfigDataLoader.Instance.GetConfigDataSimulationGameActorInfo(_1);
+		m_actorId = p1;
+		ConfigDataSimulationGameActorInfo configDataSimulationGameActorInfo = ConfigDataLoader.Instance.GetConfigDataSimulationGameActorInfo(p1);
 		if (configDataSimulationGameActorInfo == null)
 		{
 			return;

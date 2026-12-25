@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class MiniFishGameAchivementUITask(string _1) : CommonActivityAchievementUITask(typeof(MiniFishGameAchivementUITask).Name)
+public class MiniFishGameAchivementUITask(string p1) : CommonActivityAchievementUITask(typeof(MiniFishGameAchivementUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -32,13 +32,13 @@ public class MiniFishGameAchivementUITask(string _1) : CommonActivityAchievement
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, List<int> _1, Action _1 = null, Action _1 = null, string _1 = null)
+	public static void StartUITask(UIIntent p1, List<int> p2, Action p3 = null, Action p4 = null, string p5 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(MiniFishGameAchivementUITask).Name);
-		uIIntentReturnable.SetParam("id", _1);
-		uIIntentReturnable.SetParam("pause", _1);
-		uIIntentReturnable.SetParam("get", _1);
-		uIIntentReturnable.SetParam("title", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(MiniFishGameAchivementUITask).Name);
+		uIIntentReturnable.SetParam("id", p2);
+		uIIntentReturnable.SetParam("pause", p3);
+		uIIntentReturnable.SetParam("get", p4);
+		uIIntentReturnable.SetParam("title", p5);
 		if (!(UIManager.Instance.StartUITask(uIIntentReturnable) is MiniFishGameAchivementUITask))
 		{
 			Debug.LogError("MiniFishGameAchivementUITask.StartUITask start fail");

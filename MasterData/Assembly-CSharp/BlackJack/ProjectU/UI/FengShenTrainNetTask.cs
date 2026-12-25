@@ -9,10 +9,10 @@ public class FengShenTrainNetTask : NetWorkTaskBase<FengShenTrainNetTask>
 
 	private int m_bufId;
 
-	public FengShenTrainNetTask(List<int> _1, int _1)
+	public FengShenTrainNetTask(List<int> p1, int p2)
 	{
-		m_commandList = _1;
-		m_bufId = _1;
+		m_commandList = p1;
+		m_bufId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +33,9 @@ public class FengShenTrainNetTask : NetWorkTaskBase<FengShenTrainNetTask>
 		return GameStaticVar.playerContext.SendFengShenTrainingReq(m_commandList, m_bufId);
 	}
 
-	protected void OnEquipSkillAck(int _1)
+	protected void OnEquipSkillAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

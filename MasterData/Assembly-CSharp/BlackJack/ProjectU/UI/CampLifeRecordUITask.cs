@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CampLifeRecordUITask(string _1) : UITask(typeof(CampLifeRecordUITask).Name)
+public sealed class CampLifeRecordUITask(string p1) : UITask(typeof(CampLifeRecordUITask).Name)
 {
 	private enum PipeLineStateMaskType
 	{
@@ -50,10 +50,10 @@ public sealed class CampLifeRecordUITask(string _1) : UITask(typeof(CampLifeReco
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CampLifeRecordUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static CampLifeRecordUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CampLifeRecordUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is CampLifeRecordUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(CampLifeRecordUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is CampLifeRecordUITask result))
 		{
 			Debug.LogError("start CampLifeRecordUITask error! ");
 			return null;
@@ -61,7 +61,7 @@ public sealed class CampLifeRecordUITask(string _1) : UITask(typeof(CampLifeReco
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
 		if (CampMapTask.IsActive)
@@ -72,7 +72,7 @@ public sealed class CampLifeRecordUITask(string _1) : UITask(typeof(CampLifeReco
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -85,7 +85,7 @@ public sealed class CampLifeRecordUITask(string _1) : UITask(typeof(CampLifeReco
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
 		if (CampMapTask.IsActive)
@@ -96,10 +96,10 @@ public sealed class CampLifeRecordUITask(string _1) : UITask(typeof(CampLifeReco
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
 		if (CampMapTask.IsActive)
@@ -110,7 +110,7 @@ public sealed class CampLifeRecordUITask(string _1) : UITask(typeof(CampLifeReco
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -168,7 +168,7 @@ public sealed class CampLifeRecordUITask(string _1) : UITask(typeof(CampLifeReco
 			m_mainCtrl.EventOnItemCb += CampLiftRecordUIController_OnShowShareInfoCb;
 			m_mainCtrl.EventOnShareCb += CampLiftRecordUIController_OnShareCb;
 			m_mainCtrl.EventOnCloseShareCb += CampLiftRecordUIController_OnCloseShareInfoCb;
-			m_mainCtrl.SetButtonClickListener("m_explainButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_explainButton", (UIControllerBase p1) =>
 			{
 				FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_ShareBook);
 			});
@@ -191,8 +191,8 @@ public sealed class CampLifeRecordUITask(string _1) : UITask(typeof(CampLifeReco
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			UIProcess uIProcess = m_mainCtrl.CreateUIProcess(_1: true);
-			DelayPlayProcess(uIProcess, 1uL);
+			UIProcess p = m_mainCtrl.CreateUIProcess(p1: true);
+			DelayPlayProcess(p, 1uL);
 		}
 		if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ShowShare) || IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ChangeShare))
 		{
@@ -200,7 +200,7 @@ public sealed class CampLifeRecordUITask(string _1) : UITask(typeof(CampLifeReco
 		}
 		else
 		{
-			m_mainCtrl.UpdateView(_1: true);
+			m_mainCtrl.UpdateView(p1: true);
 		}
 	}
 
@@ -208,9 +208,9 @@ public sealed class CampLifeRecordUITask(string _1) : UITask(typeof(CampLifeReco
 	{
 	}
 
-	private void PictureAlbumShare(int _1)
+	private void PictureAlbumShare(int p1)
 	{
-		PictureAlbumShareNetTask pictureAlbumShareNetTask = new PictureAlbumShareNetTask(_1);
+		PictureAlbumShareNetTask pictureAlbumShareNetTask = new PictureAlbumShareNetTask(p1);
 		pictureAlbumShareNetTask.EventOnStop += (Task task) =>
 		{
 			PictureAlbumShareNetTask pictureAlbumShareNetTask2 = task as PictureAlbumShareNetTask;
@@ -224,7 +224,7 @@ public sealed class CampLifeRecordUITask(string _1) : UITask(typeof(CampLifeReco
 
 	private void CampLiftRecordUIController_OnEventOnCloseCb()
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 			if (CampBookUITask.Instance != null)
@@ -242,16 +242,16 @@ public sealed class CampLifeRecordUITask(string _1) : UITask(typeof(CampLifeReco
 		m_mainCtrl.UpdateView();
 		if (CampBookUITask.Instance != null)
 		{
-			CampBookUITask.Instance.SetBottomCtrlActive(_1: true);
+			CampBookUITask.Instance.SetBottomCtrlActive(p1: true);
 		}
 	}
 
-	private void CampLiftRecordUIController_OnShowShareInfoCb(ConfigDataPictureAlbumOpenInfo _1, bool _1)
+	private void CampLiftRecordUIController_OnShowShareInfoCb(ConfigDataPictureAlbumOpenInfo p1, bool p2)
 	{
-		PlayerPrefs.SetInt(m_playerContext.GamePlayer._0024ojD() + "ConfigDataPictureAlbumOpenInfo" + _1.ID, 1);
+		PlayerPrefs.SetInt(m_playerContext.GamePlayer._0024qkD() + "ConfigDataPictureAlbumOpenInfo" + p1.ID, 1);
 		CampDiaryUtils.UpdateCampRecordRedPoint();
-		m_albumOpenInfo = _1;
-		if (_1)
+		m_albumOpenInfo = p1;
+		if (p2)
 		{
 			EnablePipelineStateMask(PipeLineStateMaskType.ChangeShare);
 		}
@@ -262,23 +262,23 @@ public sealed class CampLifeRecordUITask(string _1) : UITask(typeof(CampLifeReco
 		StartUpdatePipeLine();
 		if (CampBookUITask.Instance != null)
 		{
-			CampBookUITask.Instance.SetBottomCtrlActive(_1: false);
+			CampBookUITask.Instance.SetBottomCtrlActive(p1: false);
 		}
 	}
 
-	private void CampLiftRecordUIController_OnShareCb(ConfigDataPictureAlbumOpenInfo _1)
+	private void CampLiftRecordUIController_OnShareCb(ConfigDataPictureAlbumOpenInfo p1)
 	{
 		ShareUITask.StartTask(null, null, ShareStart, CampLiftRecordUIController_BeforeShare, ShareEnd);
 	}
 
 	private void ShareStart()
 	{
-		m_mainCtrl.SetShareBtnActive(_1: false);
+		m_mainCtrl.SetShareBtnActive(p1: false);
 	}
 
-	private void ShareEnd(int _1)
+	private void ShareEnd(int p1)
 	{
-		m_mainCtrl.SetShareBtnActive(_1: true);
+		m_mainCtrl.SetShareBtnActive(p1: true);
 		m_mainCtrl.UpdatePreAndNextBtn();
 		m_mainCtrl.UpdateShareReward();
 	}
@@ -288,13 +288,13 @@ public sealed class CampLifeRecordUITask(string _1) : UITask(typeof(CampLifeReco
 		PictureAlbumShare(m_albumOpenInfo.ID);
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 }

@@ -55,7 +55,7 @@ public class DelegateMissionDetailUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_reachGroup.SetActiveSafely(_1: false);
+		m_reachGroup.SetActiveSafely(p2: false);
 		m_pool.Init(OnItemInit);
 		IntiCondition(m_conditionItem1, m_nessCondItemList);
 		IntiCondition(m_conditionItem2, m_nessCondItemList);
@@ -65,80 +65,80 @@ public class DelegateMissionDetailUIController : UIControllerBase
 		IntiCondition(m_bonusConditionItem3, m_addCondItemList);
 	}
 
-	private void IntiCondition(GameObject _1, List<DelegateMissionConditionItemUIController> _1)
+	private void IntiCondition(GameObject p1, List<DelegateMissionConditionItemUIController> p2)
 	{
-		_1.Add(GameObjectUtility.AddControllerToGameObject<DelegateMissionConditionItemUIController>(_1));
+		p2.Add(GameObjectUtility.AddControllerToGameObject<DelegateMissionConditionItemUIController>(p1));
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		PrefabControllerCreater.CreateAllControllers(_1.obj);
-		_1.CollectComponents();
-		_1.GetComponent<CommonItemIconUIController>().RegisterDefaultItemClick();
+		PrefabControllerCreater.CreateAllControllers(p1.obj);
+		p1.CollectComponents();
+		p1.GetComponent<CommonItemIconUIController>().RegisterDefaultItemClick();
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1);
-		m_descText.text = ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.DescStrKey);
+		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataDelegateMissionInfo.DescStrKey);
 		m_descScrollRect.verticalNormalizedPosition = 1f;
-		UpdateConditionView(configDataDelegateMissionInfo, _1: false, null);
-		DelegateUIUtility.RefreshItemPool(m_pool, configDataDelegateMissionInfo, null, _1: true);
+		UpdateConditionView(configDataDelegateMissionInfo, p2: false, null);
+		DelegateUIUtility.RefreshItemPool(m_pool, configDataDelegateMissionInfo, null, p4: true);
 		m_itemScrollRect.verticalNormalizedPosition = 1f;
 		m_reachGroup.SetActive(value: false);
 	}
 
-	public void UpdateView(int _1, List<int> _1)
+	public void UpdateView(int p1, List<int> p2)
 	{
-		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1);
-		m_descText.text = ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.DescStrKey);
+		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataDelegateMissionInfo.DescStrKey);
 		m_descScrollRect.verticalNormalizedPosition = 1f;
-		UpdateConditionView(configDataDelegateMissionInfo, _1: true, _1);
-		DelegateUIUtility.RefreshItemPool(m_pool, configDataDelegateMissionInfo, _1, _1: true);
+		UpdateConditionView(configDataDelegateMissionInfo, p2: true, p2);
+		DelegateUIUtility.RefreshItemPool(m_pool, configDataDelegateMissionInfo, p2, p4: true);
 		m_itemScrollRect.verticalNormalizedPosition = 1f;
 	}
 
-	public void SetCompleteObjActive(bool _1)
+	public void SetCompleteObjActive(bool p1)
 	{
-		m_reachGroup.SetActive(_1);
+		m_reachGroup.SetActive(p1);
 	}
 
-	private void UpdateConditionView(ConfigDataDelegateMissionInfo _1, bool _1, IList<int> _1)
+	private void UpdateConditionView(ConfigDataDelegateMissionInfo p1, bool p2, IList<int> p3)
 	{
 		for (int i = 0; i < m_nessCondItemList.Count; i++)
 		{
 			DelegateMissionConditionItemUIController delegateMissionConditionItemUIController = m_nessCondItemList.get_Item(i);
-			if (i < _1.AcceptCondList.Count)
+			if (i < p1.AcceptCondList.Count)
 			{
-				delegateMissionConditionItemUIController.SetActiveSafely(_1: true);
-				if (_1)
+				delegateMissionConditionItemUIController.SetActiveSafely(p2: true);
+				if (p2)
 				{
-					delegateMissionConditionItemUIController.UpdateProgressView(_1.AcceptCondList.get_Item(i), _1);
+					delegateMissionConditionItemUIController.UpdateProgressView(p1.AcceptCondList.get_Item(i), p3);
 				}
 				else
 				{
-					delegateMissionConditionItemUIController.UpdateTargetView(_1.AcceptCondList.get_Item(i));
+					delegateMissionConditionItemUIController.UpdateTargetView(p1.AcceptCondList.get_Item(i));
 				}
 			}
 			else
 			{
-				delegateMissionConditionItemUIController.SetActiveSafely(_1: false);
+				delegateMissionConditionItemUIController.SetActiveSafely(p2: false);
 			}
 		}
 		List<DelegateAcceptCondInfo> list = new List<DelegateAcceptCondInfo>();
-		list.AddRange(_1.BonusCond1);
-		list.AddRange(_1.BonusCond2);
-		list.AddRange(_1.BonusCond3);
+		list.AddRange(p1.BonusCond1);
+		list.AddRange(p1.BonusCond2);
+		list.AddRange(p1.BonusCond3);
 		m_conditionGroup2.SetActiveSafely(list.Count > 0);
 		for (int j = 0; j < m_addCondItemList.Count; j++)
 		{
 			DelegateMissionConditionItemUIController delegateMissionConditionItemUIController2 = m_addCondItemList.get_Item(j);
 			if (j < list.Count)
 			{
-				delegateMissionConditionItemUIController2.SetActiveSafely(_1: true);
-				if (_1)
+				delegateMissionConditionItemUIController2.SetActiveSafely(p2: true);
+				if (p2)
 				{
-					delegateMissionConditionItemUIController2.UpdateProgressView(list.get_Item(j), _1);
+					delegateMissionConditionItemUIController2.UpdateProgressView(list.get_Item(j), p3);
 				}
 				else
 				{
@@ -147,7 +147,7 @@ public class DelegateMissionDetailUIController : UIControllerBase
 			}
 			else
 			{
-				delegateMissionConditionItemUIController2.SetActiveSafely(_1: false);
+				delegateMissionConditionItemUIController2.SetActiveSafely(p2: false);
 			}
 		}
 	}

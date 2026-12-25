@@ -9,7 +9,7 @@ using BlackJack.ProjectU.PlayerContext;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SouShenPVPBattleReportUITask(string _1) : UITask(typeof(SouShenPVPBattleReportUITask).Name)
+public class SouShenPVPBattleReportUITask(string p1) : UITask(typeof(SouShenPVPBattleReportUITask).Name)
 {
 	private SouShenPVPBattleReportUIController m_mainCtrl;
 
@@ -40,29 +40,29 @@ public class SouShenPVPBattleReportUITask(string _1) : UITask(typeof(SouShenPVPB
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SouShenPVPBattleReportUITask StartUITask(UIIntent _1)
+	public static SouShenPVPBattleReportUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SouShenPVPBattleReportUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as SouShenPVPBattleReportUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(SouShenPVPBattleReportUITask).Name);
+		return UIManager.Instance.StartUITask(p2, p2: true) as SouShenPVPBattleReportUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -96,7 +96,7 @@ public class SouShenPVPBattleReportUITask(string _1) : UITask(typeof(SouShenPVPB
 	protected override void UpdateDataCache()
 	{
 		m_reportList.Clear();
-		List<SouShenPVPBattleReportInfo> list = GameStaticVar.gamePlayer._0024EBD().ToList();
+		List<SouShenPVPBattleReportInfo> list = GameStaticVar.gamePlayer._0024GCD().ToList();
 		if (list == null)
 		{
 			return;
@@ -112,13 +112,13 @@ public class SouShenPVPBattleReportUITask(string _1) : UITask(typeof(SouShenPVPB
 		m_reportList.Sort(ReportSortor);
 	}
 
-	private int ReportSortor(SouShenPVPBattleReportInfo _1, SouShenPVPBattleReportInfo _1)
+	private int ReportSortor(SouShenPVPBattleReportInfo p1, SouShenPVPBattleReportInfo p2)
 	{
-		if (_1.CreateTime > _1.CreateTime)
+		if (p1.CreateTime > p2.CreateTime)
 		{
 			return -1;
 		}
-		if (_1.CreateTime < _1.CreateTime)
+		if (p1.CreateTime < p2.CreateTime)
 		{
 			return 1;
 		}
@@ -128,26 +128,26 @@ public class SouShenPVPBattleReportUITask(string _1) : UITask(typeof(SouShenPVPB
 	protected override void UpdateView()
 	{
 		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
-		m_mainCtrl.UpdateListView(GameStaticVar.gamePlayer._0024EBD().ToList(), flag);
+		m_mainCtrl.UpdateListView(GameStaticVar.gamePlayer._0024GCD().ToList(), flag);
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true, m_reportList.Count == 0));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true, m_reportList.Count == 0));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.LogError("SouShenPVPBattleReportUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(false, false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()

@@ -133,19 +133,19 @@ public sealed class ConfigDataBattleMapResInfo : IMessage<ConfigDataBattleMapRes
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleMapResInfo(ConfigDataBattleMapResInfo _1)
+	public ConfigDataBattleMapResInfo(ConfigDataBattleMapResInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BattleMapId_ = _1.BattleMapId_;
-		Res_ = _1.Res_;
-		AttackTeamFormationGrids_ = _1.AttackTeamFormationGrids_.Clone();
-		DefendTeamFormationGrids_ = _1.DefendTeamFormationGrids_.Clone();
-		NeutralTeamFormationGrids_ = _1.NeutralTeamFormationGrids_.Clone();
-		SceneObjectList_ = _1.SceneObjectList_.Clone();
-		FaciliteActorSetups_ = _1.FaciliteActorSetups_.Clone();
-		CameraDefaultPosition_ = _1.CameraDefaultPosition_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BattleMapId_ = p1.BattleMapId_;
+		Res_ = p1.Res_;
+		AttackTeamFormationGrids_ = p1.AttackTeamFormationGrids_.Clone();
+		DefendTeamFormationGrids_ = p1.DefendTeamFormationGrids_.Clone();
+		NeutralTeamFormationGrids_ = p1.NeutralTeamFormationGrids_.Clone();
+		SceneObjectList_ = p1.SceneObjectList_.Clone();
+		FaciliteActorSetups_ = p1.FaciliteActorSetups_.Clone();
+		CameraDefaultPosition_ = p1.CameraDefaultPosition_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,59 +155,59 @@ public sealed class ConfigDataBattleMapResInfo : IMessage<ConfigDataBattleMapRes
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleMapResInfo);
+		return Equals(p1 as ConfigDataBattleMapResInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleMapResInfo _1)
+	public bool Equals(ConfigDataBattleMapResInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BattleMapId != _1.BattleMapId)
+		if (BattleMapId != p1.BattleMapId)
 		{
 			return false;
 		}
-		if (Res != _1.Res)
+		if (Res != p1.Res)
 		{
 			return false;
 		}
-		if (!AttackTeamFormationGrids_.Equals(_1.AttackTeamFormationGrids_))
+		if (!AttackTeamFormationGrids_.Equals(p1.AttackTeamFormationGrids_))
 		{
 			return false;
 		}
-		if (!DefendTeamFormationGrids_.Equals(_1.DefendTeamFormationGrids_))
+		if (!DefendTeamFormationGrids_.Equals(p1.DefendTeamFormationGrids_))
 		{
 			return false;
 		}
-		if (!NeutralTeamFormationGrids_.Equals(_1.NeutralTeamFormationGrids_))
+		if (!NeutralTeamFormationGrids_.Equals(p1.NeutralTeamFormationGrids_))
 		{
 			return false;
 		}
-		if (!SceneObjectList_.Equals(_1.SceneObjectList_))
+		if (!SceneObjectList_.Equals(p1.SceneObjectList_))
 		{
 			return false;
 		}
-		if (!FaciliteActorSetups_.Equals(_1.FaciliteActorSetups_))
+		if (!FaciliteActorSetups_.Equals(p1.FaciliteActorSetups_))
 		{
 			return false;
 		}
-		if (!CameraDefaultPosition_.Equals(_1.CameraDefaultPosition_))
+		if (!CameraDefaultPosition_.Equals(p1.CameraDefaultPosition_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -246,32 +246,32 @@ public sealed class ConfigDataBattleMapResInfo : IMessage<ConfigDataBattleMapRes
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BattleMapId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleMapId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleMapId);
 		}
 		if (Res.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Res);
+			p1.WriteRawTag(34);
+			p1.WriteString(Res);
 		}
-		AttackTeamFormationGrids_.WriteTo(_1, _repeated_AttackTeamFormationGrids_codec);
-		DefendTeamFormationGrids_.WriteTo(_1, _repeated_DefendTeamFormationGrids_codec);
-		NeutralTeamFormationGrids_.WriteTo(_1, _repeated_NeutralTeamFormationGrids_codec);
-		SceneObjectList_.WriteTo(_1, _repeated_SceneObjectList_codec);
-		FaciliteActorSetups_.WriteTo(_1, _repeated_FaciliteActorSetups_codec);
-		CameraDefaultPosition_.WriteTo(_1, _repeated_CameraDefaultPosition_codec);
+		AttackTeamFormationGrids_.WriteTo(p1, _repeated_AttackTeamFormationGrids_codec);
+		DefendTeamFormationGrids_.WriteTo(p1, _repeated_DefendTeamFormationGrids_codec);
+		NeutralTeamFormationGrids_.WriteTo(p1, _repeated_NeutralTeamFormationGrids_codec);
+		SceneObjectList_.WriteTo(p1, _repeated_SceneObjectList_codec);
+		FaciliteActorSetups_.WriteTo(p1, _repeated_FaciliteActorSetups_codec);
+		CameraDefaultPosition_.WriteTo(p1, _repeated_CameraDefaultPosition_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -305,28 +305,28 @@ public sealed class ConfigDataBattleMapResInfo : IMessage<ConfigDataBattleMapRes
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleMapResInfo _1)
+	public void MergeFrom(ConfigDataBattleMapResInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.BattleMapId != 0)
+		if (p1.BattleMapId != 0)
 		{
-			BattleMapId = _1.BattleMapId;
+			BattleMapId = p1.BattleMapId;
 		}
-		if (_1.Res.Length != 0)
+		if (p1.Res.Length != 0)
 		{
-			Res = _1.Res;
+			Res = p1.Res;
 		}
 		if (AttackTeamFormationGrids_ == CommonFields.DefaultMapActorPoses)
 		{
 			AttackTeamFormationGrids_ = CommonFields.TempMapActorPoses;
-			AttackTeamFormationGrids_.Add(_1.AttackTeamFormationGrids_);
+			AttackTeamFormationGrids_.Add(p1.AttackTeamFormationGrids_);
 			if (AttackTeamFormationGrids_.Count != 0)
 			{
 				CommonFields.TempMapActorPoses = new RepeatedField<MapActorPose>();
@@ -338,12 +338,12 @@ public sealed class ConfigDataBattleMapResInfo : IMessage<ConfigDataBattleMapRes
 		}
 		else
 		{
-			AttackTeamFormationGrids_.Add(_1.AttackTeamFormationGrids_);
+			AttackTeamFormationGrids_.Add(p1.AttackTeamFormationGrids_);
 		}
 		if (DefendTeamFormationGrids_ == CommonFields.DefaultMapActorPoses)
 		{
 			DefendTeamFormationGrids_ = CommonFields.TempMapActorPoses;
-			DefendTeamFormationGrids_.Add(_1.DefendTeamFormationGrids_);
+			DefendTeamFormationGrids_.Add(p1.DefendTeamFormationGrids_);
 			if (DefendTeamFormationGrids_.Count != 0)
 			{
 				CommonFields.TempMapActorPoses = new RepeatedField<MapActorPose>();
@@ -355,12 +355,12 @@ public sealed class ConfigDataBattleMapResInfo : IMessage<ConfigDataBattleMapRes
 		}
 		else
 		{
-			DefendTeamFormationGrids_.Add(_1.DefendTeamFormationGrids_);
+			DefendTeamFormationGrids_.Add(p1.DefendTeamFormationGrids_);
 		}
 		if (NeutralTeamFormationGrids_ == CommonFields.DefaultMapActorPoses)
 		{
 			NeutralTeamFormationGrids_ = CommonFields.TempMapActorPoses;
-			NeutralTeamFormationGrids_.Add(_1.NeutralTeamFormationGrids_);
+			NeutralTeamFormationGrids_.Add(p1.NeutralTeamFormationGrids_);
 			if (NeutralTeamFormationGrids_.Count != 0)
 			{
 				CommonFields.TempMapActorPoses = new RepeatedField<MapActorPose>();
@@ -372,12 +372,12 @@ public sealed class ConfigDataBattleMapResInfo : IMessage<ConfigDataBattleMapRes
 		}
 		else
 		{
-			NeutralTeamFormationGrids_.Add(_1.NeutralTeamFormationGrids_);
+			NeutralTeamFormationGrids_.Add(p1.NeutralTeamFormationGrids_);
 		}
 		if (SceneObjectList_ == CommonFields.DefaultBattleSceneObjectInfos)
 		{
 			SceneObjectList_ = CommonFields.TempBattleSceneObjectInfos;
-			SceneObjectList_.Add(_1.SceneObjectList_);
+			SceneObjectList_.Add(p1.SceneObjectList_);
 			if (SceneObjectList_.Count != 0)
 			{
 				CommonFields.TempBattleSceneObjectInfos = new RepeatedField<BattleSceneObjectInfo>();
@@ -389,12 +389,12 @@ public sealed class ConfigDataBattleMapResInfo : IMessage<ConfigDataBattleMapRes
 		}
 		else
 		{
-			SceneObjectList_.Add(_1.SceneObjectList_);
+			SceneObjectList_.Add(p1.SceneObjectList_);
 		}
 		if (FaciliteActorSetups_ == CommonFields.DefaultBattleSceneFaciliteActorSetupInfos)
 		{
 			FaciliteActorSetups_ = CommonFields.TempBattleSceneFaciliteActorSetupInfos;
-			FaciliteActorSetups_.Add(_1.FaciliteActorSetups_);
+			FaciliteActorSetups_.Add(p1.FaciliteActorSetups_);
 			if (FaciliteActorSetups_.Count != 0)
 			{
 				CommonFields.TempBattleSceneFaciliteActorSetupInfos = new RepeatedField<BattleSceneFaciliteActorSetupInfo>();
@@ -406,12 +406,12 @@ public sealed class ConfigDataBattleMapResInfo : IMessage<ConfigDataBattleMapRes
 		}
 		else
 		{
-			FaciliteActorSetups_.Add(_1.FaciliteActorSetups_);
+			FaciliteActorSetups_.Add(p1.FaciliteActorSetups_);
 		}
 		if (CameraDefaultPosition_ == CommonFields.DefaultInts)
 		{
 			CameraDefaultPosition_ = CommonFields.TempInts;
-			CameraDefaultPosition_.Add(_1.CameraDefaultPosition_);
+			CameraDefaultPosition_.Add(p1.CameraDefaultPosition_);
 			if (CameraDefaultPosition_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -423,36 +423,36 @@ public sealed class ConfigDataBattleMapResInfo : IMessage<ConfigDataBattleMapRes
 		}
 		else
 		{
-			CameraDefaultPosition_.Add(_1.CameraDefaultPosition_);
+			CameraDefaultPosition_.Add(p1.CameraDefaultPosition_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BattleMapId = _1.ReadInt32();
+				BattleMapId = p1.ReadInt32();
 				break;
 			case 34u:
-				Res = string.Intern(_1.ReadString());
+				Res = string.Intern(p1.ReadString());
 				break;
 			case 42u:
 				if (AttackTeamFormationGrids_ == CommonFields.DefaultMapActorPoses)
 				{
 					AttackTeamFormationGrids_ = CommonFields.TempMapActorPoses;
-					AttackTeamFormationGrids_.AddEntriesFrom(_1, _repeated_AttackTeamFormationGrids_codec);
+					AttackTeamFormationGrids_.AddEntriesFrom(p1, _repeated_AttackTeamFormationGrids_codec);
 					if (AttackTeamFormationGrids_.Count != 0)
 					{
 						CommonFields.TempMapActorPoses = new RepeatedField<MapActorPose>();
@@ -464,14 +464,14 @@ public sealed class ConfigDataBattleMapResInfo : IMessage<ConfigDataBattleMapRes
 				}
 				else
 				{
-					AttackTeamFormationGrids_.AddEntriesFrom(_1, _repeated_AttackTeamFormationGrids_codec);
+					AttackTeamFormationGrids_.AddEntriesFrom(p1, _repeated_AttackTeamFormationGrids_codec);
 				}
 				break;
 			case 50u:
 				if (DefendTeamFormationGrids_ == CommonFields.DefaultMapActorPoses)
 				{
 					DefendTeamFormationGrids_ = CommonFields.TempMapActorPoses;
-					DefendTeamFormationGrids_.AddEntriesFrom(_1, _repeated_DefendTeamFormationGrids_codec);
+					DefendTeamFormationGrids_.AddEntriesFrom(p1, _repeated_DefendTeamFormationGrids_codec);
 					if (DefendTeamFormationGrids_.Count != 0)
 					{
 						CommonFields.TempMapActorPoses = new RepeatedField<MapActorPose>();
@@ -483,14 +483,14 @@ public sealed class ConfigDataBattleMapResInfo : IMessage<ConfigDataBattleMapRes
 				}
 				else
 				{
-					DefendTeamFormationGrids_.AddEntriesFrom(_1, _repeated_DefendTeamFormationGrids_codec);
+					DefendTeamFormationGrids_.AddEntriesFrom(p1, _repeated_DefendTeamFormationGrids_codec);
 				}
 				break;
 			case 58u:
 				if (NeutralTeamFormationGrids_ == CommonFields.DefaultMapActorPoses)
 				{
 					NeutralTeamFormationGrids_ = CommonFields.TempMapActorPoses;
-					NeutralTeamFormationGrids_.AddEntriesFrom(_1, _repeated_NeutralTeamFormationGrids_codec);
+					NeutralTeamFormationGrids_.AddEntriesFrom(p1, _repeated_NeutralTeamFormationGrids_codec);
 					if (NeutralTeamFormationGrids_.Count != 0)
 					{
 						CommonFields.TempMapActorPoses = new RepeatedField<MapActorPose>();
@@ -502,14 +502,14 @@ public sealed class ConfigDataBattleMapResInfo : IMessage<ConfigDataBattleMapRes
 				}
 				else
 				{
-					NeutralTeamFormationGrids_.AddEntriesFrom(_1, _repeated_NeutralTeamFormationGrids_codec);
+					NeutralTeamFormationGrids_.AddEntriesFrom(p1, _repeated_NeutralTeamFormationGrids_codec);
 				}
 				break;
 			case 66u:
 				if (SceneObjectList_ == CommonFields.DefaultBattleSceneObjectInfos)
 				{
 					SceneObjectList_ = CommonFields.TempBattleSceneObjectInfos;
-					SceneObjectList_.AddEntriesFrom(_1, _repeated_SceneObjectList_codec);
+					SceneObjectList_.AddEntriesFrom(p1, _repeated_SceneObjectList_codec);
 					if (SceneObjectList_.Count != 0)
 					{
 						CommonFields.TempBattleSceneObjectInfos = new RepeatedField<BattleSceneObjectInfo>();
@@ -521,14 +521,14 @@ public sealed class ConfigDataBattleMapResInfo : IMessage<ConfigDataBattleMapRes
 				}
 				else
 				{
-					SceneObjectList_.AddEntriesFrom(_1, _repeated_SceneObjectList_codec);
+					SceneObjectList_.AddEntriesFrom(p1, _repeated_SceneObjectList_codec);
 				}
 				break;
 			case 74u:
 				if (FaciliteActorSetups_ == CommonFields.DefaultBattleSceneFaciliteActorSetupInfos)
 				{
 					FaciliteActorSetups_ = CommonFields.TempBattleSceneFaciliteActorSetupInfos;
-					FaciliteActorSetups_.AddEntriesFrom(_1, _repeated_FaciliteActorSetups_codec);
+					FaciliteActorSetups_.AddEntriesFrom(p1, _repeated_FaciliteActorSetups_codec);
 					if (FaciliteActorSetups_.Count != 0)
 					{
 						CommonFields.TempBattleSceneFaciliteActorSetupInfos = new RepeatedField<BattleSceneFaciliteActorSetupInfo>();
@@ -540,7 +540,7 @@ public sealed class ConfigDataBattleMapResInfo : IMessage<ConfigDataBattleMapRes
 				}
 				else
 				{
-					FaciliteActorSetups_.AddEntriesFrom(_1, _repeated_FaciliteActorSetups_codec);
+					FaciliteActorSetups_.AddEntriesFrom(p1, _repeated_FaciliteActorSetups_codec);
 				}
 				break;
 			case 80u:
@@ -548,7 +548,7 @@ public sealed class ConfigDataBattleMapResInfo : IMessage<ConfigDataBattleMapRes
 				if (CameraDefaultPosition_ == CommonFields.DefaultInts)
 				{
 					CameraDefaultPosition_ = CommonFields.TempInts;
-					CameraDefaultPosition_.AddEntriesFrom(_1, _repeated_CameraDefaultPosition_codec);
+					CameraDefaultPosition_.AddEntriesFrom(p1, _repeated_CameraDefaultPosition_codec);
 					if (CameraDefaultPosition_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -560,7 +560,7 @@ public sealed class ConfigDataBattleMapResInfo : IMessage<ConfigDataBattleMapRes
 				}
 				else
 				{
-					CameraDefaultPosition_.AddEntriesFrom(_1, _repeated_CameraDefaultPosition_codec);
+					CameraDefaultPosition_.AddEntriesFrom(p1, _repeated_CameraDefaultPosition_codec);
 				}
 				break;
 			}

@@ -4,12 +4,12 @@ namespace BlackJack.ProjectU.Battle;
 
 public class ModeOfExtraMove : ModeBase
 {
-	public override void Process(BattleModeHandler _1, Grid2D _1)
+	public override void Process(BattleModeHandler p1, Grid2D p2)
 	{
-		if (BattleActorInfoManager.Instance.GetActor(_1, _1: true) == null && _1.ActionActor._0024TTb().Exists((BattleGridInfo4Move battleGridInfo4Move) => battleGridInfo4Move.m_stayable && Grid2D._0024bfb(battleGridInfo4Move.m_battleGrid._0024DH(), _1)))
+		if (BattleActorInfoManager.Instance.GetActor(p2, p2: true) == null && p1.ActionActor._0024bUb().Exists((BattleGridInfo4Move battleGridInfo4Move) => battleGridInfo4Move.m_stayable && Grid2D._0024hFb(battleGridInfo4Move.m_battleGrid._0024DH(), p2)))
 		{
-			_1.ActionActor._0024mTb(_1);
-			_1.UpdateDangerRange();
+			p1.ActionActor._0024Tub(p2);
+			p1.UpdateDangerRange();
 		}
 	}
 }

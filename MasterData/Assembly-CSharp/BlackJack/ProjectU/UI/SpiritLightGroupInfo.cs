@@ -14,13 +14,13 @@ public class SpiritLightGroupInfo : UnchartedGroupInfo
 
 	public override bool canTeamWork => true;
 
-	public void Init(ConfigDataSpiritLightInfo _1)
+	public void Init(ConfigDataSpiritLightInfo p1)
 	{
-		config = _1;
-		for (int i = 0; i < _1.LevelList.Count; i++)
+		config = p1;
+		for (int i = 0; i < p1.LevelList.Count; i++)
 		{
-			int num = _1.LevelList.get_Item(i);
-			ConfigDataSpiritLightLevelInfo configDataSpiritLightLevelInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightLevelInfo(num);
+			int p2 = p1.LevelList.get_Item(i);
+			ConfigDataSpiritLightLevelInfo configDataSpiritLightLevelInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightLevelInfo(p2);
 			if (configDataSpiritLightLevelInfo != null)
 			{
 				SpiritLightInfo spiritLightInfo = new SpiritLightInfo();

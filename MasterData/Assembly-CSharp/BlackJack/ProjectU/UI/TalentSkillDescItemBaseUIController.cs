@@ -44,28 +44,28 @@ public class TalentSkillDescItemBaseUIController : SKillDescItemBase
 
 	public void Close()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
-	public void UpdatePassiveSkillInfo(int _1, int _1)
+	public void UpdatePassiveSkillInfo(int p1, int p2)
 	{
-		m_skillId = _1;
-		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
+		m_skillId = p1;
+		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p1);
 		if (configDataPassiveSkillInfo != null)
 		{
-			UpdateSkillName(m_skillName, ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey));
-			UpdateSkillDesc(m_skillDesc, ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.DescStrKey));
+			UpdateSkillName(m_skillName, ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.NameStrKey));
+			UpdateSkillDesc(m_skillDesc, ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.DescStrKey));
 			UpdateSkillIcon(m_icon, configDataPassiveSkillInfo.Icon);
 		}
-		m_talentSkillCdRoot.SetActiveSafely(_1 > 0);
-		if (_1 > 0)
+		m_talentSkillCdRoot.SetActiveSafely(p2 > 0);
+		if (p2 > 0)
 		{
-			m_talentSkillCdText.text = _1.ToString();
+			m_talentSkillCdText.text = p2.ToString();
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 	}
 
-	public void OnClick(UIControllerBase _1)
+	public void OnClick(UIControllerBase p1)
 	{
 		m_skillDesc.SetContentText($"<color=#00ff00ff>[Debug:{m_skillId}]</color>{m_skillDesc.text} ");
 	}

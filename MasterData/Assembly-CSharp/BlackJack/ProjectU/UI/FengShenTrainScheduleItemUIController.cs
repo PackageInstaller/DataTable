@@ -35,29 +35,29 @@ public class FengShenTrainScheduleItemUIController : UIControllerBase
 		SetButtonClickListener("m_button", OnButtonClick);
 	}
 
-	public void InitItem(int _1)
+	public void InitItem(int p1)
 	{
-		Index = _1;
+		Index = p1;
 	}
 
-	public void UpdateItem(FengShenTrainingInstructionInfo _1)
+	public void UpdateItem(FengShenTrainingInstructionInfo p1)
 	{
-		m_stateCtrl.SetToUIStateExtra((_1 != null) ? "Normal" : "Empty");
-		if (_1 != null)
+		m_stateCtrl.SetToUIStateExtra((p1 != null) ? "Normal" : "Empty");
+		if (p1 != null)
 		{
-			ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(_1.Id);
+			ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(p1.Id);
 			m_image.sprite = AssetUtility.GetSprite(configDataFengShenTrainingInstructionInfo.Icon);
 			string[] array = configDataFengShenTrainingInstructionInfo.Name.Split('·');
 			m_titleText.SetTextSafely((array.Length != 0) ? array[0] : configDataFengShenTrainingInstructionInfo.Name);
-			m_levelText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip), UIUtility.GetComplexChineseNumber(configDataFengShenTrainingInstructionInfo.Level)));
+			m_levelText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelTip), UIUtility.GetComplexChineseNumber(configDataFengShenTrainingInstructionInfo.Level)));
 		}
 	}
 
-	public void UpdateEfficient(int _1)
+	public void UpdateEfficient(int p1)
 	{
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
 		if (EventActionOnClick != null)
 		{

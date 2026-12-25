@@ -6,17 +6,17 @@ namespace BlackJack.ProjectU.Common;
 public class CelebrityStoryEntryInfo
 {
 	[CompilerGenerated]
-	private int _0024LBA;
+	private int _0024DcA;
 
 	[CompilerGenerated]
-	private CelebrityStoryGameInfo _0024mBA;
+	private CelebrityStoryGameInfo _0024ecA;
 
 	public HashSet<int> UnlockOriginIds = new HashSet<int>();
 
 	public Dictionary<int, int> EndingTimes = new Dictionary<int, int>();
 
 	[CompilerGenerated]
-	private int _0024MBA;
+	private int _0024EcA;
 
 	public Dictionary<int, int> HisHighScore = new Dictionary<int, int>();
 
@@ -25,12 +25,12 @@ public class CelebrityStoryEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LBA;
+			return _0024DcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LBA = value;
+			_0024DcA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class CelebrityStoryEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mBA;
+			return _0024ecA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mBA = value;
+			_0024ecA = value;
 		}
 	}
 
@@ -53,16 +53,16 @@ public class CelebrityStoryEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MBA;
+			return _0024EcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MBA = value;
+			_0024EcA = value;
 		}
 	}
 
-	public bool _0024EFb()
+	public bool _0024Kgb()
 	{
 		if (CurGameInfo != null)
 		{

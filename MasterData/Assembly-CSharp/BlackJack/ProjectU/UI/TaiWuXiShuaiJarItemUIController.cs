@@ -28,21 +28,21 @@ public sealed class TaiWuXiShuaiJarItemUIController : ScrollItemBaseUIController
 	[AutoBind("./BattlePos", AutoBindAttribute.InitState.NotInit, true)]
 	public CommonUIStateController m_battlePosState;
 
-	public void UpdateView(TaiWuXiShuaiCricketInfo _1, int _1, bool _1)
+	public void UpdateView(TaiWuXiShuaiCricketInfo p1, int p2, bool p3)
 	{
 		if (m_cricketItemCtrl != null)
 		{
-			m_cricketItemCtrl.Refresh(_1);
+			m_cricketItemCtrl.Refresh(p1);
 		}
 		if (m_nameText != null)
 		{
-			m_nameText.text = ((_1 == null) ? string.Empty : TaiWuXiShuaiUIUtility.GetCricketName(_1));
+			m_nameText.text = ((p1 == null) ? string.Empty : TaiWuXiShuaiUIUtility.GetCricketName(p1));
 		}
 		if (m_selectImage != null)
 		{
-			m_selectImage.SetActiveSafely(_1);
+			m_selectImage.SetActiveSafely(p3);
 		}
-		RefreshBattlePos(_1);
+		RefreshBattlePos(p2);
 	}
 
 	public override void Clear()
@@ -66,32 +66,32 @@ public sealed class TaiWuXiShuaiJarItemUIController : ScrollItemBaseUIController
 		}
 	}
 
-	private void RefreshBattlePos(int _1)
+	private void RefreshBattlePos(int p1)
 	{
-		bool flag = _1 >= 0 && _1 < BattlePosStates.Length;
+		bool flag = p1 >= 0 && p1 < BattlePosStates.Length;
 		if (m_battlePosRoot != null)
 		{
 			m_battlePosRoot.SetActiveSafely(flag);
 		}
 		if (flag)
 		{
-			SetState(m_battlePosState, BattlePosStates[_1]);
+			SetState(m_battlePosState, BattlePosStates[p1]);
 		}
 	}
 
-	private void OnCricketClick(TaiWuXiShuaiCricketInfo _1, GameObject _1)
+	private void OnCricketClick(TaiWuXiShuaiCricketInfo p1, GameObject p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ActionOnClick?.Invoke(_1.CricketUid, _1);
+			ActionOnClick?.Invoke(p1.CricketUid, p2);
 		}
 	}
 
-	private static void SetState(CommonUIStateController _1, string _1)
+	private static void SetState(CommonUIStateController p1, string p2)
 	{
-		if (!(_1 == null) && !string.IsNullOrEmpty(_1) && _1.GetUIStateDescByName(_1) != null)
+		if (!(p1 == null) && !string.IsNullOrEmpty(p2) && p1.GetUIStateDescByName(p2) != null)
 		{
-			_1.SetToUIStateExtra(_1);
+			p1.SetToUIStateExtra(p2);
 		}
 	}
 }

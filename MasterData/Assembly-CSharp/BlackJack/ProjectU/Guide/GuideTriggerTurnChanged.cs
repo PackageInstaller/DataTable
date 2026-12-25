@@ -13,19 +13,19 @@ public class GuideTriggerTurnChanged : GuideTrigger
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.Battle_TeamActiveChangePerfromOver, OnTeamActiveChangePerfromOver);
+		Singleton<EventManager>.Instance._0024xob<int, int>(EventID.Battle_TeamActiveChangePerfromOver, OnTeamActiveChangePerfromOver);
 	}
 
 	protected override void UnregisterListener()
 	{
 		base.UnregisterListener();
-		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.Battle_TeamActiveChangePerfromOver, OnTeamActiveChangePerfromOver);
+		Singleton<EventManager>.Instance._0024Zob<int, int>(EventID.Battle_TeamActiveChangePerfromOver, OnTeamActiveChangePerfromOver);
 	}
 
-	private void OnTeamActiveChangePerfromOver(int _1, int _1)
+	private void OnTeamActiveChangePerfromOver(int p1, int p2)
 	{
-		m_turn = _1;
-		m_camp = _1;
+		m_turn = p1;
+		m_camp = p2;
 		TryTrigger();
 	}
 
@@ -42,9 +42,9 @@ public class GuideTriggerTurnChanged : GuideTrigger
 		return false;
 	}
 
-	private BattleCamp GetBattleCampFromParam2(int _1)
+	private BattleCamp GetBattleCampFromParam2(int p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			0 => BattleCamp.Attack, 
 			1 => BattleCamp.Defend, 

@@ -236,7 +236,7 @@ public sealed class ConfigDataSBSectHuanShouBaseInfo : IMessage<ConfigDataSBSect
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ArriveDesc1StrKey
@@ -251,7 +251,7 @@ public sealed class ConfigDataSBSectHuanShouBaseInfo : IMessage<ConfigDataSBSect
 		}
 	}
 
-	public string ArriveDesc1 => ConfigDataUtils._0024MGb(ArriveDesc1StrKey);
+	public string ArriveDesc1 => ConfigDataUtils._0024Shb(ArriveDesc1StrKey);
 
 	[DebuggerNonUserCode]
 	public string ArriveDesc2StrKey
@@ -266,7 +266,7 @@ public sealed class ConfigDataSBSectHuanShouBaseInfo : IMessage<ConfigDataSBSect
 		}
 	}
 
-	public string ArriveDesc2 => ConfigDataUtils._0024MGb(ArriveDesc2StrKey);
+	public string ArriveDesc2 => ConfigDataUtils._0024Shb(ArriveDesc2StrKey);
 
 	[DebuggerNonUserCode]
 	public string ArriveDesc3StrKey
@@ -281,17 +281,17 @@ public sealed class ConfigDataSBSectHuanShouBaseInfo : IMessage<ConfigDataSBSect
 		}
 	}
 
-	public string ArriveDesc3 => ConfigDataUtils._0024MGb(ArriveDesc3StrKey);
+	public string ArriveDesc3 => ConfigDataUtils._0024Shb(ArriveDesc3StrKey);
 
-	public static List<ConfigDataSBSectHuanShouBaseInfo> GetSeasonAllHuanShou(int _1)
+	public static List<ConfigDataSBSectHuanShouBaseInfo> GetSeasonAllHuanShou(int p1)
 	{
 		if (!AllHasInit)
 		{
 			ConfigDataLoader.Instance.GetAllConfigDataSBSectHuanShouBaseInfo();
 		}
-		if (s_SeasonHuanShouBaseList.ContainsKey(_1))
+		if (s_SeasonHuanShouBaseList.ContainsKey(p1))
 		{
-			return s_SeasonHuanShouBaseList.get_Item(_1);
+			return s_SeasonHuanShouBaseList.get_Item(p1);
 		}
 		return null;
 	}
@@ -302,25 +302,25 @@ public sealed class ConfigDataSBSectHuanShouBaseInfo : IMessage<ConfigDataSBSect
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSBSectHuanShouBaseInfo(ConfigDataSBSectHuanShouBaseInfo _1)
+	public ConfigDataSBSectHuanShouBaseInfo(ConfigDataSBSectHuanShouBaseInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SeasonId_ = _1.SeasonId_;
-		UnlockSectLevel_ = _1.UnlockSectLevel_;
-		HeadImage_ = _1.HeadImage_;
-		InheritRate_ = _1.InheritRate_.Clone();
-		CharId_ = _1.CharId_;
-		SummonRange_ = _1.SummonRange_;
-		SummonCoolDown_ = _1.SummonCoolDown_;
-		InitActionPoints_ = _1.InitActionPoints_;
-		ActionCost_ = _1.ActionCost_;
-		RetreatEffectId_ = _1.RetreatEffectId_;
-		NameStrKey_ = _1.NameStrKey_;
-		ArriveDesc1StrKey_ = _1.ArriveDesc1StrKey_;
-		ArriveDesc2StrKey_ = _1.ArriveDesc2StrKey_;
-		ArriveDesc3StrKey_ = _1.ArriveDesc3StrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SeasonId_ = p1.SeasonId_;
+		UnlockSectLevel_ = p1.UnlockSectLevel_;
+		HeadImage_ = p1.HeadImage_;
+		InheritRate_ = p1.InheritRate_.Clone();
+		CharId_ = p1.CharId_;
+		SummonRange_ = p1.SummonRange_;
+		SummonCoolDown_ = p1.SummonCoolDown_;
+		InitActionPoints_ = p1.InitActionPoints_;
+		ActionCost_ = p1.ActionCost_;
+		RetreatEffectId_ = p1.RetreatEffectId_;
+		NameStrKey_ = p1.NameStrKey_;
+		ArriveDesc1StrKey_ = p1.ArriveDesc1StrKey_;
+		ArriveDesc2StrKey_ = p1.ArriveDesc2StrKey_;
+		ArriveDesc3StrKey_ = p1.ArriveDesc3StrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -330,83 +330,83 @@ public sealed class ConfigDataSBSectHuanShouBaseInfo : IMessage<ConfigDataSBSect
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSBSectHuanShouBaseInfo);
+		return Equals(p1 as ConfigDataSBSectHuanShouBaseInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSBSectHuanShouBaseInfo _1)
+	public bool Equals(ConfigDataSBSectHuanShouBaseInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		if (UnlockSectLevel != _1.UnlockSectLevel)
+		if (UnlockSectLevel != p1.UnlockSectLevel)
 		{
 			return false;
 		}
-		if (HeadImage != _1.HeadImage)
+		if (HeadImage != p1.HeadImage)
 		{
 			return false;
 		}
-		if (!InheritRate_.Equals(_1.InheritRate_))
+		if (!InheritRate_.Equals(p1.InheritRate_))
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (SummonRange != _1.SummonRange)
+		if (SummonRange != p1.SummonRange)
 		{
 			return false;
 		}
-		if (SummonCoolDown != _1.SummonCoolDown)
+		if (SummonCoolDown != p1.SummonCoolDown)
 		{
 			return false;
 		}
-		if (InitActionPoints != _1.InitActionPoints)
+		if (InitActionPoints != p1.InitActionPoints)
 		{
 			return false;
 		}
-		if (ActionCost != _1.ActionCost)
+		if (ActionCost != p1.ActionCost)
 		{
 			return false;
 		}
-		if (RetreatEffectId != _1.RetreatEffectId)
+		if (RetreatEffectId != p1.RetreatEffectId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (ArriveDesc1StrKey != _1.ArriveDesc1StrKey)
+		if (ArriveDesc1StrKey != p1.ArriveDesc1StrKey)
 		{
 			return false;
 		}
-		if (ArriveDesc2StrKey != _1.ArriveDesc2StrKey)
+		if (ArriveDesc2StrKey != p1.ArriveDesc2StrKey)
 		{
 			return false;
 		}
-		if (ArriveDesc3StrKey != _1.ArriveDesc3StrKey)
+		if (ArriveDesc3StrKey != p1.ArriveDesc3StrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -484,82 +484,82 @@ public sealed class ConfigDataSBSectHuanShouBaseInfo : IMessage<ConfigDataSBSect
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SeasonId);
 		}
 		if (UnlockSectLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(UnlockSectLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(UnlockSectLevel);
 		}
 		if (HeadImage.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(HeadImage);
+			p1.WriteRawTag(42);
+			p1.WriteString(HeadImage);
 		}
-		InheritRate_.WriteTo(_1, _repeated_InheritRate_codec);
+		InheritRate_.WriteTo(p1, _repeated_InheritRate_codec);
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CharId);
 		}
 		if (SummonRange != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SummonRange);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SummonRange);
 		}
 		if (SummonCoolDown != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SummonCoolDown);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SummonCoolDown);
 		}
 		if (InitActionPoints != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(InitActionPoints);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(InitActionPoints);
 		}
 		if (ActionCost != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(ActionCost);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(ActionCost);
 		}
 		if (RetreatEffectId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(RetreatEffectId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(RetreatEffectId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(NameStrKey);
 		}
 		if (ArriveDesc1StrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(ArriveDesc1StrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(ArriveDesc1StrKey);
 		}
 		if (ArriveDesc2StrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(ArriveDesc2StrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(ArriveDesc2StrKey);
 		}
 		if (ArriveDesc3StrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(ArriveDesc3StrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(ArriveDesc3StrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -632,32 +632,32 @@ public sealed class ConfigDataSBSectHuanShouBaseInfo : IMessage<ConfigDataSBSect
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSBSectHuanShouBaseInfo _1)
+	public void MergeFrom(ConfigDataSBSectHuanShouBaseInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SeasonId != 0)
+		if (p1.SeasonId != 0)
 		{
-			SeasonId = _1.SeasonId;
+			SeasonId = p1.SeasonId;
 		}
-		if (_1.UnlockSectLevel != 0)
+		if (p1.UnlockSectLevel != 0)
 		{
-			UnlockSectLevel = _1.UnlockSectLevel;
+			UnlockSectLevel = p1.UnlockSectLevel;
 		}
-		if (_1.HeadImage.Length != 0)
+		if (p1.HeadImage.Length != 0)
 		{
-			HeadImage = _1.HeadImage;
+			HeadImage = p1.HeadImage;
 		}
 		if (InheritRate_ == CommonFields.DefaultInts)
 		{
 			InheritRate_ = CommonFields.TempInts;
-			InheritRate_.Add(_1.InheritRate_);
+			InheritRate_.Add(p1.InheritRate_);
 			if (InheritRate_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -669,80 +669,80 @@ public sealed class ConfigDataSBSectHuanShouBaseInfo : IMessage<ConfigDataSBSect
 		}
 		else
 		{
-			InheritRate_.Add(_1.InheritRate_);
+			InheritRate_.Add(p1.InheritRate_);
 		}
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			CharId = _1.CharId;
+			CharId = p1.CharId;
 		}
-		if (_1.SummonRange != 0)
+		if (p1.SummonRange != 0)
 		{
-			SummonRange = _1.SummonRange;
+			SummonRange = p1.SummonRange;
 		}
-		if (_1.SummonCoolDown != 0)
+		if (p1.SummonCoolDown != 0)
 		{
-			SummonCoolDown = _1.SummonCoolDown;
+			SummonCoolDown = p1.SummonCoolDown;
 		}
-		if (_1.InitActionPoints != 0)
+		if (p1.InitActionPoints != 0)
 		{
-			InitActionPoints = _1.InitActionPoints;
+			InitActionPoints = p1.InitActionPoints;
 		}
-		if (_1.ActionCost != 0)
+		if (p1.ActionCost != 0)
 		{
-			ActionCost = _1.ActionCost;
+			ActionCost = p1.ActionCost;
 		}
-		if (_1.RetreatEffectId != 0)
+		if (p1.RetreatEffectId != 0)
 		{
-			RetreatEffectId = _1.RetreatEffectId;
+			RetreatEffectId = p1.RetreatEffectId;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.ArriveDesc1StrKey.Length != 0)
+		if (p1.ArriveDesc1StrKey.Length != 0)
 		{
-			ArriveDesc1StrKey = _1.ArriveDesc1StrKey;
+			ArriveDesc1StrKey = p1.ArriveDesc1StrKey;
 		}
-		if (_1.ArriveDesc2StrKey.Length != 0)
+		if (p1.ArriveDesc2StrKey.Length != 0)
 		{
-			ArriveDesc2StrKey = _1.ArriveDesc2StrKey;
+			ArriveDesc2StrKey = p1.ArriveDesc2StrKey;
 		}
-		if (_1.ArriveDesc3StrKey.Length != 0)
+		if (p1.ArriveDesc3StrKey.Length != 0)
 		{
-			ArriveDesc3StrKey = _1.ArriveDesc3StrKey;
+			ArriveDesc3StrKey = p1.ArriveDesc3StrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			case 32u:
-				UnlockSectLevel = _1.ReadInt32();
+				UnlockSectLevel = p1.ReadInt32();
 				break;
 			case 42u:
-				HeadImage = string.Intern(_1.ReadString());
+				HeadImage = string.Intern(p1.ReadString());
 				break;
 			case 48u:
 			case 50u:
 				if (InheritRate_ == CommonFields.DefaultInts)
 				{
 					InheritRate_ = CommonFields.TempInts;
-					InheritRate_.AddEntriesFrom(_1, _repeated_InheritRate_codec);
+					InheritRate_.AddEntriesFrom(p1, _repeated_InheritRate_codec);
 					if (InheritRate_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -754,38 +754,38 @@ public sealed class ConfigDataSBSectHuanShouBaseInfo : IMessage<ConfigDataSBSect
 				}
 				else
 				{
-					InheritRate_.AddEntriesFrom(_1, _repeated_InheritRate_codec);
+					InheritRate_.AddEntriesFrom(p1, _repeated_InheritRate_codec);
 				}
 				break;
 			case 56u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 64u:
-				SummonRange = _1.ReadInt32();
+				SummonRange = p1.ReadInt32();
 				break;
 			case 72u:
-				SummonCoolDown = _1.ReadInt32();
+				SummonCoolDown = p1.ReadInt32();
 				break;
 			case 80u:
-				InitActionPoints = _1.ReadInt32();
+				InitActionPoints = p1.ReadInt32();
 				break;
 			case 88u:
-				ActionCost = _1.ReadInt32();
+				ActionCost = p1.ReadInt32();
 				break;
 			case 96u:
-				RetreatEffectId = _1.ReadInt32();
+				RetreatEffectId = p1.ReadInt32();
 				break;
 			case 106u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				ArriveDesc1StrKey = string.Intern(_1.ReadString());
+				ArriveDesc1StrKey = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				ArriveDesc2StrKey = string.Intern(_1.ReadString());
+				ArriveDesc2StrKey = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				ArriveDesc3StrKey = string.Intern(_1.ReadString());
+				ArriveDesc3StrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

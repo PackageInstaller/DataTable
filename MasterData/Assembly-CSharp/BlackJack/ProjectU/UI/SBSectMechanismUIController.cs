@@ -35,18 +35,18 @@ public class SBSectMechanismUIController : UIControllerBase
 			EventOnButtonClick = null;
 		}
 
-		public void UpdateItem(int _1)
+		public void UpdateItem(int p1)
 		{
-			m_itemId = _1;
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+			m_itemId = p1;
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 			if (configDataItemInfo == null)
 			{
-				gameObject.SetActiveSafely(_1: false);
+				gameObject.SetActiveSafely(p2: false);
 				return;
 			}
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 			m_image.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			m_text.text = ((configDataItemInfo.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ajD((CurrencyType)configDataItemInfo.ID).ToString() : GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType).ToString());
+			m_text.text = ((configDataItemInfo.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ckD((CurrencyType)configDataItemInfo.ID).ToString() : GameStaticVar.gamePlayer._0024Sud(configDataItemInfo.ID, configDataItemInfo.ItemType).ToString());
 		}
 
 		private void OnButtonClick()
@@ -105,7 +105,7 @@ public class SBSectMechanismUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		EnableWheel(false);
+		EnableWheel(p1: false);
 		m_costItemCtrlList.Clear();
 		m_costItemCtrlList.Add(GameObjectUtility.AddControllerToGameObject<CostItemUICtrl>(m_costItem1));
 		m_costItemCtrlList.Add(GameObjectUtility.AddControllerToGameObject<CostItemUICtrl>(m_costItem2));
@@ -116,18 +116,18 @@ public class SBSectMechanismUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1, string _1 = null)
+	public UIProcess GetShowOrCloseUIProcess(bool p1, string p2 = null)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? (_1 + "Show") : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? (p2 + "Show") : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanelInfo(bool _1, string _1, int _1, int _1, HashSet<int> _1)
+	public void UpdatePanelInfo(bool p1, string p2, int p3, int p4, HashSet<int> p5)
 	{
-		m_tabStateCtrl.SetToUIStateExtra(_1, _1, false);
-		m_organSurgeryTabStateCtrl.SetToUIStateExtra((_1 == "OrganSurgery") ? "Select" : "Unselect", false, false);
-		m_organTabStateCtrl.SetToUIStateExtra((_1 == "Organ") ? "Select" : "Unselect", false, false);
-		m_organUnlockText.text = $"<size=46>{_1}/</size>{_1}";
-		List<int> list = _1.ToList();
+		m_tabStateCtrl.SetToUIStateExtra(p2, p1, p3: false);
+		m_organSurgeryTabStateCtrl.SetToUIStateExtra((p2 == "OrganSurgery") ? "Select" : "Unselect", p2: false, p3: false);
+		m_organTabStateCtrl.SetToUIStateExtra((p2 == "Organ") ? "Select" : "Unselect", p2: false, p3: false);
+		m_organUnlockText.text = $"<size=46>{p3}/</size>{p4}";
+		List<int> list = p5.ToList();
 		foreach (CostItemUICtrl costItemCtrl in m_costItemCtrlList)
 		{
 			int num = m_costItemCtrlList.IndexOf(costItemCtrl);
@@ -149,24 +149,24 @@ public class SBSectMechanismUIController : UIControllerBase
 			m_fgrigTimeScroll -= Time.deltaTime;
 			if (m_fgrigTimeScroll < 0f)
 			{
-				EnableWheel(false);
+				EnableWheel(p1: false);
 			}
 		}
 	}
 
-	public void TriggerWheelGroup(Vector2 _1)
+	public void TriggerWheelGroup(Vector2 p1)
 	{
-		EnableWheel(_1: true, _1.y);
+		EnableWheel(p1: true, p1.y);
 		m_fgrigTimeScroll = 0.2f;
 	}
 
-	private void EnableWheel(bool _1, float _1 = 0f)
+	private void EnableWheel(bool p1, float p2 = 0f)
 	{
 		if (m_tweenAnimator == null)
 		{
 			return;
 		}
-		if (!_1)
+		if (!p1)
 		{
 			m_tweenAnimator.StopPlayback();
 			m_tweenAnimator.enabled = false;
@@ -177,7 +177,7 @@ public class SBSectMechanismUIController : UIControllerBase
 		}
 		m_tweenAnimator.enabled = true;
 		m_tweenAnimator.StartPlayback();
-		float num = Mathf.Clamp(_1 / 800f, -3f, 3f);
+		float num = Mathf.Clamp(p2 / 800f, -3f, 3f);
 		m_tweenAnimator.speed = num;
 		if ((double)Mathf.Abs(num) < 0.1)
 		{
@@ -199,11 +199,11 @@ public class SBSectMechanismUIController : UIControllerBase
 		}
 	}
 
-	private void OnCostItemClick(int _1, GameObject _1)
+	private void OnCostItemClick(int p1, GameObject p2)
 	{
 		if (EventOnCostItemClick != null)
 		{
-			EventOnCostItemClick(_1, _1);
+			EventOnCostItemClick(p1, p2);
 		}
 	}
 }

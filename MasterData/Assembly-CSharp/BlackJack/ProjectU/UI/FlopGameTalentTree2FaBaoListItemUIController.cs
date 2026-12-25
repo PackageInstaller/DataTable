@@ -65,27 +65,27 @@ public class FlopGameTalentTree2FaBaoListItemUIController : RollScrollItem
 		m_button.onClick.AddListener(OnFaBaoItemClick);
 	}
 
-	public void UpdateItem(int _1, RectTransform _1)
+	public void UpdateItem(int p1, RectTransform p2)
 	{
-		m_faBaoId = _1;
-		m_pointTargetObj = _1;
+		m_faBaoId = p1;
+		m_pointTargetObj = p2;
 		m_isListItem = false;
 		UpdatePointer();
 		UpdateInfo();
-		SetSelectState(_1: false);
+		SetSelectState(p1: false);
 	}
 
-	public void UpdateListItem(int _1, RectTransform _1)
+	public void UpdateListItem(int p1, RectTransform p2)
 	{
-		m_faBaoId = _1;
-		m_pointTargetObj = _1;
+		m_faBaoId = p1;
+		m_pointTargetObj = p2;
 		m_isListItem = true;
 		UpdateInfo();
 	}
 
 	private void UpdateInfo()
 	{
-		m_isUnlock = GameStaticVar.gamePlayer._0024WsD(m_faBaoId)?._0024SNC() ?? false;
+		m_isUnlock = GameStaticVar.gamePlayer._0024YtD(m_faBaoId)?._0024rOC() ?? false;
 		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(m_faBaoId);
 		if (m_spine == null)
 		{
@@ -96,40 +96,40 @@ public class FlopGameTalentTree2FaBaoListItemUIController : RollScrollItem
 		{
 			m_spine.GetComponent<SkeletonGraphic>().color = (m_isUnlock ? Color.white : Color.grey);
 		}
-		m_nameText.text = ConfigDataUtils._0024MGb(configDataFaBaoInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(configDataFaBaoInfo.NameStrKey);
 		ConfigDataTearlessGateFaBaoFacultyInfo configDataTearlessGateFaBaoFacultyInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyInfo(m_faBaoId);
 		int count = configDataTearlessGateFaBaoFacultyInfo.MissionIds.Count;
 		int num = 0;
 		foreach (int missionId in configDataTearlessGateFaBaoFacultyInfo.MissionIds)
 		{
-			if (GameStaticVar.gamePlayer._0024mxD(missionId) == null)
+			if (GameStaticVar.gamePlayer._0024oyD(missionId) == null)
 			{
 				num++;
 			}
 		}
 		m_processText.text = $"{num}/{count}";
-		m_propertyStateCtrl.SetActiveSafely(_1: false);
+		m_propertyStateCtrl.SetActiveSafely(p2: false);
 	}
 
-	public override void SetSelectState(bool _1)
+	public override void SetSelectState(bool p1)
 	{
 		CharacterUIUtility.ShowSign(ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyInfo(m_faBaoId).ActorSign, m_propertyStateCtrl);
 		CommonUIStateController selectStateCtrl = m_selectStateCtrl;
-		string text;
+		string p2;
 		if (m_isUnlock)
 		{
-			text = (_1 ? "Selected" : "UnSelected");
+			p2 = (p1 ? "Selected" : "UnSelected");
 		}
 		else
 		{
-			text = "Grey";
+			p2 = "Grey";
 		}
-		selectStateCtrl.SetToUIStateExtra(text);
-		if (_1 && !m_isUnlock)
+		selectStateCtrl.SetToUIStateExtra(p2);
+		if (p1 && !m_isUnlock)
 		{
-			m_selectEffectObj.SetActiveSafely(_1: true);
+			m_selectEffectObj.SetActiveSafely(p2: true);
 		}
-		if (_1)
+		if (p1)
 		{
 			OnFaBaoItemClick();
 		}

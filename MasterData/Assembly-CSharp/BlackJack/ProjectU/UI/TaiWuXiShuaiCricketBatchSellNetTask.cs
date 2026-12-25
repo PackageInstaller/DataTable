@@ -9,9 +9,9 @@ public sealed class TaiWuXiShuaiCricketBatchSellNetTask : NetWorkTaskBase<TaiWuX
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public TaiWuXiShuaiCricketBatchSellNetTask(int _1)
+	public TaiWuXiShuaiCricketBatchSellNetTask(int p1)
 	{
-		m_entryId = _1;
+		m_entryId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,12 +31,12 @@ public sealed class TaiWuXiShuaiCricketBatchSellNetTask : NetWorkTaskBase<TaiWuX
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnAck(int _1, int _1, List<BagItem> _1)
+	private void OnAck(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 == m_entryId)
+		if (p2 == m_entryId)
 		{
-			Result = _1;
-			Rewards = _1;
+			Result = p1;
+			Rewards = p3;
 			OnTransactionComplete();
 		}
 	}

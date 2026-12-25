@@ -6,10 +6,10 @@ public class PeakArenaBloodTitleUnlockReqNetTask : PeakArenaNetTaskBase<PeakAren
 
 	public int TitleId { get; private set; }
 
-	public PeakArenaBloodTitleUnlockReqNetTask(int _1, int _1)
+	public PeakArenaBloodTitleUnlockReqNetTask(int p1, int p2)
 	{
-		CharId = _1;
-		TitleId = _1;
+		CharId = p1;
+		TitleId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,9 +29,9 @@ public class PeakArenaBloodTitleUnlockReqNetTask : PeakArenaNetTaskBase<PeakAren
 		m_playerContext.EventOnPeakArenaBloodTitleUnlockAck -= PeakArenaBloodTitleUnlockAck;
 	}
 
-	private void PeakArenaBloodTitleUnlockAck(int _1)
+	private void PeakArenaBloodTitleUnlockAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

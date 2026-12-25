@@ -6,10 +6,10 @@ public class SBSectHuanShouCrystalConfirmSmeltReqNetTask : PeakArenaNetTaskBase<
 
 	public bool accept { get; private set; }
 
-	public SBSectHuanShouCrystalConfirmSmeltReqNetTask(long _1, bool _1)
+	public SBSectHuanShouCrystalConfirmSmeltReqNetTask(long p1, bool p2)
 	{
-		crystalInstanceId = _1;
-		accept = _1;
+		crystalInstanceId = p1;
+		accept = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,9 +29,9 @@ public class SBSectHuanShouCrystalConfirmSmeltReqNetTask : PeakArenaNetTaskBase<
 		m_playerContext.EventOnSBSectHuanShouCrystalReforgeConfirmAck -= OnConfrimSmeltAck;
 	}
 
-	private void OnConfrimSmeltAck(int _1, bool _1)
+	private void OnConfrimSmeltAck(int p1, bool p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

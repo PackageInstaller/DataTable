@@ -60,24 +60,24 @@ public sealed class DreamSealItemCtrl : UIControllerBase
 		m_btnIcon.onClick.AddListener(OnSelectRwd);
 	}
 
-	public void Show(ConfigDataHalloweenLevelGroup _1)
+	public void Show(ConfigDataHalloweenLevelGroup p1)
 	{
 		int num = 0;
 		bool flag = true;
 		bool flag2 = false;
 		foreach (KeyValuePair<int, ConfigDataHalloweenLevel> item in ConfigDataLoader.Instance.GetAllConfigDataHalloweenLevel())
 		{
-			if (item.Value.GroupId != _1.ID)
+			if (item.Value.GroupId != p1.ID)
 			{
 				continue;
 			}
-			if (PlayerContext.GamePlayer._0024uxd().Contains(item.Value.ID))
+			if (PlayerContext.GamePlayer._0024wyd().Contains(item.Value.ID))
 			{
 				num++;
 			}
-			else if (PlayerContext.GamePlayer._0024Qtd(item.Value.NeedItemId, ItemType.ItemType_Material) > 0)
+			else if (PlayerContext.GamePlayer._0024Sud(item.Value.NeedItemId, ItemType.ItemType_Material) > 0)
 			{
-				if (!flag2 && !PlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_HalloweenLevel, item.Value.ID))
+				if (!flag2 && !PlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_HalloweenLevel, item.Value.ID))
 				{
 					flag2 = true;
 				}
@@ -86,37 +86,37 @@ public sealed class DreamSealItemCtrl : UIControllerBase
 		}
 		if (num >= 3)
 		{
-			if (PlayerContext.GamePlayer._0024Uxd().Contains(_1.ID))
+			if (PlayerContext.GamePlayer._0024Wyd().Contains(p1.ID))
 			{
 				m_uiStateCtrl.SetToUIStateExtra("BurnOut");
-				m_Image1.SetActiveSafely(_1: false);
-				m_Image2.SetActiveSafely(_1: false);
-				m_Image3.SetActiveSafely(_1: false);
+				m_Image1.SetActiveSafely(p2: false);
+				m_Image2.SetActiveSafely(p2: false);
+				m_Image3.SetActiveSafely(p2: false);
 			}
 			else
 			{
 				m_uiStateCtrl.SetToUIStateExtra("BurnOutIcon");
 				m_proStateCtrl.SetToUIStateExtra("three");
-				m_Image1.SetActiveSafely(_1: true);
-				m_Image2.SetActiveSafely(_1: true);
-				m_Image3.SetActiveSafely(_1: true);
+				m_Image1.SetActiveSafely(p2: true);
+				m_Image2.SetActiveSafely(p2: true);
+				m_Image3.SetActiveSafely(p2: true);
 			}
 		}
 		else if (num >= 2)
 		{
 			m_uiStateCtrl.SetToUIStateExtra("Yellow");
 			m_proStateCtrl.SetToUIStateExtra("Two");
-			m_Image1.SetActiveSafely(_1: true);
-			m_Image2.SetActiveSafely(_1: true);
-			m_Image3.SetActiveSafely(_1: true);
+			m_Image1.SetActiveSafely(p2: true);
+			m_Image2.SetActiveSafely(p2: true);
+			m_Image3.SetActiveSafely(p2: true);
 		}
 		else if (num >= 1)
 		{
 			m_uiStateCtrl.SetToUIStateExtra("Yellow");
 			m_proStateCtrl.SetToUIStateExtra("One");
-			m_Image1.SetActiveSafely(_1: true);
-			m_Image2.SetActiveSafely(_1: true);
-			m_Image3.SetActiveSafely(_1: true);
+			m_Image1.SetActiveSafely(p2: true);
+			m_Image2.SetActiveSafely(p2: true);
+			m_Image3.SetActiveSafely(p2: true);
 		}
 		else
 		{
@@ -126,10 +126,10 @@ public sealed class DreamSealItemCtrl : UIControllerBase
 			m_Image2.SetActiveSafely(!flag);
 			m_Image3.SetActiveSafely(!flag);
 		}
-		m_Imageicon.sprite = AssetUtility.GetSprite(_1.Reward_Icon);
-		m_txtName.text = _1.Name;
+		m_Imageicon.sprite = AssetUtility.GetSprite(p1.Reward_Icon);
+		m_txtName.text = p1.Name;
 		m_redMark.SetActiveSafely(flag2);
-		Cfg = _1;
+		Cfg = p1;
 		mCompleteCount = num;
 	}
 

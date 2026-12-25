@@ -6,19 +6,19 @@ namespace BlackJack.UtilityTools;
 
 public static class IEnumerableExtensions
 {
-	public static string ToString<T>(this IEnumerable<T> _1, char _1)
+	public static string ToString<T>(this IEnumerable<T> p1, char p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
 		StringBuilder stringBuilder = new StringBuilder();
-		foreach (T item in _1)
+		foreach (T item in p1)
 		{
 			if (item != null)
 			{
 				stringBuilder.Append(item.ToString());
-				stringBuilder.Append(_1);
+				stringBuilder.Append(p2);
 			}
 		}
 		if (stringBuilder.Length <= 1)
@@ -28,17 +28,17 @@ public static class IEnumerableExtensions
 		return stringBuilder.ToString(0, stringBuilder.Length - 1);
 	}
 
-	public static bool Equal<T>(this IEnumerable<T> _1, IEnumerable<T> _1, bool _1)
+	public static bool Equal<T>(this IEnumerable<T> p1, IEnumerable<T> p2, bool p3)
 	{
-		if (_1 == null || _1.Count() != _1.Count())
+		if (p2 == null || p1.Count() != p2.Count())
 		{
 			return false;
 		}
-		if (_1)
+		if (p3)
 		{
-			for (int i = 0; i < _1.Count(); i++)
+			for (int i = 0; i < p1.Count(); i++)
 			{
-				if (!_1.ElementAt(i).Equals(_1.ElementAt(i)))
+				if (!p1.ElementAt(i).Equals(p2.ElementAt(i)))
 				{
 					return false;
 				}
@@ -46,13 +46,13 @@ public static class IEnumerableExtensions
 		}
 		else
 		{
-			if (_1.Distinct().Count() != _1.Distinct().Count())
+			if (p1.Distinct().Count() != p2.Distinct().Count())
 			{
 				return false;
 			}
-			foreach (T item in _1)
+			foreach (T item in p1)
 			{
-				if (!_1.Contains(item))
+				if (!p2.Contains(item))
 				{
 					return false;
 				}
@@ -61,11 +61,11 @@ public static class IEnumerableExtensions
 		return true;
 	}
 
-	public static bool ContainsNoLinq<T>(this IEnumerable<T> _1, T _1)
+	public static bool ContainsNoLinq<T>(this IEnumerable<T> p1, T p2)
 	{
-		foreach (T item in _1)
+		foreach (T item in p1)
 		{
-			if (item.Equals(_1))
+			if (item.Equals(p2))
 			{
 				return true;
 			}
@@ -73,11 +73,11 @@ public static class IEnumerableExtensions
 		return false;
 	}
 
-	public static bool HasIntersection<T>(this IEnumerable<T> _1, IEnumerable<T> _1)
+	public static bool HasIntersection<T>(this IEnumerable<T> p1, IEnumerable<T> p2)
 	{
-		foreach (T item in _1)
+		foreach (T item in p1)
 		{
-			if (_1.Contains(item))
+			if (p2.Contains(item))
 			{
 				return true;
 			}

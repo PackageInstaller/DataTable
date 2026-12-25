@@ -84,7 +84,7 @@ public class GDTribulationGroupLevelItemUIUIController : UIControllerBase
 			CommonItemIconUIController component = gameObject.GetComponent<CommonItemIconUIController>();
 			component.RegisterDefaultItemClick();
 			m_itemCtrls.Add(component);
-			m_itemCtrls.get_Item(i).SetActiveSafely(_1: false);
+			m_itemCtrls.get_Item(i).SetActiveSafely(p2: false);
 		}
 	}
 
@@ -95,29 +95,29 @@ public class GDTribulationGroupLevelItemUIUIController : UIControllerBase
 		m_itemCtrls = null;
 	}
 
-	public void UpdateView(ConfigDataGDTribulationLevelInfo _1)
+	public void UpdateView(ConfigDataGDTribulationLevelInfo p1)
 	{
-		LevelInfo = _1;
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.NormalBattleInfo.BattleSceneID);
+		LevelInfo = p1;
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.NormalBattleInfo.BattleSceneID);
 		if (configDataBattleSceneInfo != null)
 		{
 			m_levelTitleText.SetTextSafely(configDataBattleSceneInfo.SceneName);
 			m_levelValueText.SetTextSafely(configDataBattleSceneInfo.DefaultNpcLevel);
-			m_mainStateCtrl.SetToUIStateExtra(GDTribulationMainUtil.IsLevelUnlock(_1.EntryId, _1.ID) ? "Normal" : "Lock");
-			UpdateRewardInfo(_1);
+			m_mainStateCtrl.SetToUIStateExtra(GDTribulationMainUtil.IsLevelUnlock(p1.EntryId, p1.ID) ? "Normal" : "Lock");
+			UpdateRewardInfo(p1);
 			UpdateAchieveInfo(configDataBattleSceneInfo);
 		}
 	}
 
-	private void UpdateRewardInfo(ConfigDataGDTribulationLevelInfo _1)
+	private void UpdateRewardInfo(ConfigDataGDTribulationLevelInfo p1)
 	{
 		for (int i = 0; i < 5; i++)
 		{
-			m_itemCtrls.get_Item(i).SetActiveSafely(_1: false);
-			m_gotObjects[i].SetActiveSafely(_1: false);
+			m_itemCtrls.get_Item(i).SetActiveSafely(p2: false);
+			m_gotObjects[i].SetActiveSafely(p2: false);
 		}
-		UIUtility.RefreshItemCtrlListByDropGroup(m_itemCtrls, _1.NormalBattleInfo.FirstPassDropId, true);
-		bool flag = GDTribulationMainUtil.GetGDTribulationLevelInfo(_1.ID)?.FirstPass ?? false;
+		UIUtility.RefreshItemCtrlListByDropGroup(m_itemCtrls, p1.NormalBattleInfo.FirstPassDropId, p3: true);
+		bool flag = GDTribulationMainUtil.GetGDTribulationLevelInfo(p1.ID)?.FirstPass ?? false;
 		m_passTipTrans.SetActiveSafely(flag);
 		if (!flag)
 		{
@@ -128,14 +128,14 @@ public class GDTribulationGroupLevelItemUIUIController : UIControllerBase
 			if (m_itemCtrls.get_Item(j).gameObject.activeSelf)
 			{
 				m_itemCtrls.get_Item(j).ShowGreyState();
-				m_gotObjects[j].SetActiveSafely(_1: true);
+				m_gotObjects[j].SetActiveSafely(p2: true);
 			}
 		}
 	}
 
-	private void UpdateAchieveInfo(ConfigDataBattleSceneInfo _1)
+	private void UpdateAchieveInfo(ConfigDataBattleSceneInfo p1)
 	{
-		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024avb(_1, BattleType.BattleType_None);
+		List<ConfigDataBattleAchievementInfo> list = BattleHelper._0024HVb(p1, BattleType.BattleType_None);
 		int num = 0;
 		int num2 = 0;
 		foreach (ConfigDataBattleAchievementInfo item in list)

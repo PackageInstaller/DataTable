@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CrosswordRewardUITask(string _1) : UITask(typeof(CrosswordRewardUITask).Name)
+public class CrosswordRewardUITask(string p1) : UITask(typeof(CrosswordRewardUITask).Name)
 {
 	private CrosswordRewardUIController m_mainCtrl;
 
@@ -43,14 +43,14 @@ public class CrosswordRewardUITask(string _1) : UITask(typeof(CrosswordRewardUIT
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CrosswordRewardUITask StartUITask(UIIntent _1, Action<bool> _1)
+	public static CrosswordRewardUITask StartUITask(UIIntent p1, Action<bool> p2)
 	{
 		if (CrosswordUtil.GetProgressRewardInfo() == null)
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CrosswordRewardUITask).Name);
-		CrosswordRewardUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as CrosswordRewardUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(CrosswordRewardUITask).Name);
+		CrosswordRewardUITask obj = UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2) as CrosswordRewardUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start CrosswordRewardUITask failed.");
@@ -58,22 +58,22 @@ public class CrosswordRewardUITask(string _1) : UITask(typeof(CrosswordRewardUIT
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -112,7 +112,7 @@ public class CrosswordRewardUITask(string _1) : UITask(typeof(CrosswordRewardUIT
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_compCount = GameStaticVar.gamePlayer._0024kvd();
+			m_compCount = GameStaticVar.gamePlayer._0024mwd();
 			m_progressRewardInfo = CrosswordUtil.GetProgressRewardInfo();
 		}
 	}
@@ -122,46 +122,46 @@ public class CrosswordRewardUITask(string _1) : UITask(typeof(CrosswordRewardUIT
 		m_mainCtrl.UpdatePanel(m_progressRewardInfo, m_compCount);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CrosswordRewardUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CrosswordRewardUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Crossword);
 	}
 
-	private void OnRewardItemClick(int _1, GameObject _1)
+	private void OnRewardItemClick(int p1, GameObject p2)
 	{
 		Debug.Log("CrosswordRewardUITask.OnRewardItemClick");
-		int num = m_progressRewardInfo.Progress.get_Item(_1);
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024lce(m_progressRewardInfo.ID, num, out _2))
+		int p3 = m_progressRewardInfo.Progress.get_Item(p1);
+		int p4 = 0;
+		if (!GameStaticVar.gamePlayer._0024nde(m_progressRewardInfo.ID, p3, out p4))
 		{
-			int num2 = ((m_progressRewardInfo.Rewards.Count > _1) ? m_progressRewardInfo.Rewards.get_Item(_1) : 0);
+			int p5 = ((m_progressRewardInfo.Rewards.Count > p1) ? m_progressRewardInfo.Rewards.get_Item(p1) : 0);
 			List<ItemInfo> list = new List<ItemInfo>();
-			UIUtility.AddItemInfoToListByDropGroup(num2, list);
+			UIUtility.AddItemInfoToListByDropGroup(p5, list);
 			if (list.Count == 1)
 			{
-				CommonUITask.Instance.ShowItemDescView(list.get_Item(0).ItemType, list.get_Item(0).ItemId, _1);
+				CommonUITask.Instance.ShowItemDescView(list.get_Item(0).ItemType, list.get_Item(0).ItemId, p2);
 				return;
 			}
-			CommonLogicUtil.ConvertDropIdToBagItemBase(num2, out var _3);
-			PreviewRewardUITask.StartUITask(null, _3);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(p5, out var p6);
+			PreviewRewardUITask.StartUITask(null, p6);
 			return;
 		}
-		ProcessRewardReceiveNetTask processRewardReceiveNetTask = new ProcessRewardReceiveNetTask(m_progressRewardInfo.ID, num);
+		ProcessRewardReceiveNetTask processRewardReceiveNetTask = new ProcessRewardReceiveNetTask(m_progressRewardInfo.ID, p3);
 		processRewardReceiveNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is ProcessRewardReceiveNetTask processRewardReceiveNetTask2))
@@ -177,9 +177,9 @@ public class CrosswordRewardUITask(string _1) : UITask(typeof(CrosswordRewardUIT
 		processRewardReceiveNetTask.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()

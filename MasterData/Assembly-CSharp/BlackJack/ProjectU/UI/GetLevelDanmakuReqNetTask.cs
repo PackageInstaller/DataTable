@@ -8,10 +8,10 @@ public class GetLevelDanmakuReqNetTask : NetWorkTaskBase
 
 	private readonly int m_battleSceneId;
 
-	public GetLevelDanmakuReqNetTask(int _1, int _1)
+	public GetLevelDanmakuReqNetTask(int p1, int p2)
 	{
-		m_battleType = _1;
-		m_battleSceneId = _1;
+		m_battleType = p1;
+		m_battleSceneId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class GetLevelDanmakuReqNetTask : NetWorkTaskBase
 		m_playerContext.EventOnGetLevelDanmakuAck -= OnMessageAck;
 	}
 
-	protected void OnMessageAck(int _1)
+	protected void OnMessageAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

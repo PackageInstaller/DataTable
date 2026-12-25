@@ -23,29 +23,29 @@ public class JiuRuTowerBuffPanelItemController : UIControllerBase
 
 	public int UnlockLevel { get; set; }
 
-	public void UpdateBuffItem(int _1, int _1, int _1, string _1, int _1)
+	public void UpdateBuffItem(int p1, int p2, int p3, string p4, int p5)
 	{
-		Level = _1;
-		DescStr = _1;
-		UnlockLevel = _1;
-		m_isUnlock = _1 >= _1;
-		bool flag = _1 == _1;
-		UpdateButtonState(flag);
-		m_levelText.text = _1.ToString();
+		Level = p2;
+		DescStr = p4;
+		UnlockLevel = p3;
+		m_isUnlock = p1 >= p2;
+		bool p6 = p5 == p2;
+		UpdateButtonState(p6);
+		m_levelText.text = p2.ToString();
 	}
 
-	public void UpdateButtonState(bool _1)
+	public void UpdateButtonState(bool p1)
 	{
 		CommonUIStateController stateController = m_stateController;
-		string text;
+		string p2;
 		if (m_isUnlock)
 		{
-			text = (_1 ? "Selected" : "Normal");
+			p2 = (p1 ? "Selected" : "Normal");
 		}
 		else
 		{
-			text = (_1 ? "Lock" : "Grey");
+			p2 = (p1 ? "Lock" : "Grey");
 		}
-		stateController.SetToUIStateExtra(text);
+		stateController.SetToUIStateExtra(p2);
 	}
 }

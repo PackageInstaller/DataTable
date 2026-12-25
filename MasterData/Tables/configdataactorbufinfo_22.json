@@ -1,5 +1,28 @@
 [
   {
+    "ID": 741049451,
+    "LifeTime": -1,
+    "FuncType": "BufFuncType_AttachBuf2SrcActorAfterCastSkill",
+    "FuncParams": [
+      741049446,
+      1
+    ],
+    "ActiveCondIds": [
+      1103,
+      5501,
+      403,
+      500
+    ],
+    "ReplaceRule": "ReplaceRule_Refresh",
+    "LevelMax": 1,
+    "LevelPropertiesMulti": 10000,
+    "Categories": [
+      "BufCategory_None"
+    ],
+    "CanBePreventDisperse": true,
+    "TriggerBehaviorType": "TriggerBehaviorType_None"
+  },
+  {
     "ID": 741049452,
     "FuncType": "BufFuncType_AttachBufImm",
     "FuncParams": [
@@ -384,7 +407,7 @@
     "IconBackgroundType": "IconBackgroundType_Other",
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/EXSkill_1376.png@EXSkill_1376",
     "NameDescStrKey": "ST:103541",
-    "BuffDescStrKey": "ST:160183"
+    "BuffDescStrKey": "ST:274908"
   },
   {
     "ID": 741050025,
@@ -404,7 +427,7 @@
     "IconBackgroundType": "IconBackgroundType_Other",
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/EXSkill_1377.png@EXSkill_1377",
     "NameDescStrKey": "ST:158325",
-    "BuffDescStrKey": "ST:160852"
+    "BuffDescStrKey": "ST:274909"
   },
   {
     "ID": 741050026,
@@ -4470,29 +4493,5 @@
     ],
     "CanBePreventDisperse": true,
     "TriggerBehaviorType": "TriggerBehaviorType_None"
-  },
-  {
-    "ID": 741051290,
-    "LifeTime": 3,
-    "FuncType": "BufFuncType_Pack",
-    "FuncParams": [
-      741051296,
-      741051291,
-      741051292,
-      741051293
-    ],
-    "ReplaceRule": "ReplaceRule_Refresh",
-    "LevelMax": 1,
-    "LevelPropertiesMulti": 10000,
-    "Categories": [
-      "BufCategory_None"
-    ],
-    "CanBePreventDisperse": true,
-    "TriggerBehaviorType": "TriggerBehaviorType_None",
-    "Visible": "BuffShowType_Normal",
-    "IconBackgroundType": "IconBackgroundType_Other",
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/EXSkill_3c_105103.png@EXSkill_3c_105103",
-    "NameDescStrKey": "ST:252532",
-    "BuffDescStrKey": "ST:254011"
   }
 ]

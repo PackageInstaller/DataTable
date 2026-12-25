@@ -106,16 +106,16 @@ public sealed class RiftInfoDataSectionNtf : IMessage<RiftInfoDataSectionNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public RiftInfoDataSectionNtf(RiftInfoDataSectionNtf _1)
+	public RiftInfoDataSectionNtf(RiftInfoDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		CompletedSections_ = _1.CompletedSections_.Clone();
-		LevelInfos_ = _1.LevelInfos_.Clone();
-		ChapterInfos_ = _1.ChapterInfos_.Clone();
-		TotalStarCount_ = _1.TotalStarCount_;
-		TotalAchievementCount_ = _1.TotalAchievementCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		CompletedSections_ = p1.CompletedSections_.Clone();
+		LevelInfos_ = p1.LevelInfos_.Clone();
+		ChapterInfos_ = p1.ChapterInfos_.Clone();
+		TotalStarCount_ = p1.TotalStarCount_;
+		TotalAchievementCount_ = p1.TotalAchievementCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -125,47 +125,47 @@ public sealed class RiftInfoDataSectionNtf : IMessage<RiftInfoDataSectionNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as RiftInfoDataSectionNtf);
+		return Equals(p1 as RiftInfoDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(RiftInfoDataSectionNtf _1)
+	public bool Equals(RiftInfoDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!CompletedSections_.Equals(_1.CompletedSections_))
+		if (!CompletedSections_.Equals(p1.CompletedSections_))
 		{
 			return false;
 		}
-		if (!LevelInfos_.Equals(_1.LevelInfos_))
+		if (!LevelInfos_.Equals(p1.LevelInfos_))
 		{
 			return false;
 		}
-		if (!ChapterInfos_.Equals(_1.ChapterInfos_))
+		if (!ChapterInfos_.Equals(p1.ChapterInfos_))
 		{
 			return false;
 		}
-		if (TotalStarCount != _1.TotalStarCount)
+		if (TotalStarCount != p1.TotalStarCount)
 		{
 			return false;
 		}
-		if (TotalAchievementCount != _1.TotalAchievementCount)
+		if (TotalAchievementCount != p1.TotalAchievementCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -201,29 +201,29 @@ public sealed class RiftInfoDataSectionNtf : IMessage<RiftInfoDataSectionNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		CompletedSections_.WriteTo(_1, _repeated_CompletedSections_codec);
-		LevelInfos_.WriteTo(_1, _repeated_LevelInfos_codec);
-		ChapterInfos_.WriteTo(_1, _repeated_ChapterInfos_codec);
+		CompletedSections_.WriteTo(p1, _repeated_CompletedSections_codec);
+		LevelInfos_.WriteTo(p1, _repeated_LevelInfos_codec);
+		ChapterInfos_.WriteTo(p1, _repeated_ChapterInfos_codec);
 		if (TotalStarCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(TotalStarCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(TotalStarCount);
 		}
 		if (TotalAchievementCount != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TotalAchievementCount);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TotalAchievementCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -254,58 +254,58 @@ public sealed class RiftInfoDataSectionNtf : IMessage<RiftInfoDataSectionNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(RiftInfoDataSectionNtf _1)
+	public void MergeFrom(RiftInfoDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			CompletedSections_.Add(_1.CompletedSections_);
-			LevelInfos_.Add(_1.LevelInfos_);
-			ChapterInfos_.Add(_1.ChapterInfos_);
-			if (_1.TotalStarCount != 0)
+			CompletedSections_.Add(p1.CompletedSections_);
+			LevelInfos_.Add(p1.LevelInfos_);
+			ChapterInfos_.Add(p1.ChapterInfos_);
+			if (p1.TotalStarCount != 0)
 			{
-				TotalStarCount = _1.TotalStarCount;
+				TotalStarCount = p1.TotalStarCount;
 			}
-			if (_1.TotalAchievementCount != 0)
+			if (p1.TotalAchievementCount != 0)
 			{
-				TotalAchievementCount = _1.TotalAchievementCount;
+				TotalAchievementCount = p1.TotalAchievementCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 16u:
 			case 18u:
-				CompletedSections_.AddEntriesFrom(_1, _repeated_CompletedSections_codec);
+				CompletedSections_.AddEntriesFrom(p1, _repeated_CompletedSections_codec);
 				break;
 			case 26u:
-				LevelInfos_.AddEntriesFrom(_1, _repeated_LevelInfos_codec);
+				LevelInfos_.AddEntriesFrom(p1, _repeated_LevelInfos_codec);
 				break;
 			case 34u:
-				ChapterInfos_.AddEntriesFrom(_1, _repeated_ChapterInfos_codec);
+				ChapterInfos_.AddEntriesFrom(p1, _repeated_ChapterInfos_codec);
 				break;
 			case 40u:
-				TotalStarCount = _1.ReadInt32();
+				TotalStarCount = p1.ReadInt32();
 				break;
 			case 48u:
-				TotalAchievementCount = _1.ReadInt32();
+				TotalAchievementCount = p1.ReadInt32();
 				break;
 			}
 		}

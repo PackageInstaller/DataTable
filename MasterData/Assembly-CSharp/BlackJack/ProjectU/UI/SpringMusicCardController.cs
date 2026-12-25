@@ -68,11 +68,11 @@ public class SpringMusicCardController : EnhanceItem
 		HideSongEvaluateIcons();
 	}
 
-	public override void SetSelectState(bool _1)
+	public override void SetSelectState(bool p1)
 	{
-		if (m_isCenter != _1)
+		if (m_isCenter != p1)
 		{
-			m_isCenter = _1;
+			m_isCenter = p1;
 			if (OnSetSelectState != null)
 			{
 				OnSetSelectState(this, m_isCenter);
@@ -80,38 +80,38 @@ public class SpringMusicCardController : EnhanceItem
 		}
 	}
 
-	public void SetCardClickListener(Action<UIControllerBase> _1)
+	public void SetCardClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_itemButton", _1);
+		SetButtonClickListener("m_itemButton", p1);
 	}
 
-	public void Inflate(int _1, ConfigDataMusicalSongInfo _1, int _1, MusicalEvaluateType _1, bool _1)
+	public void Inflate(int p1, ConfigDataMusicalSongInfo p2, int p3, MusicalEvaluateType p4, bool p5)
 	{
-		m_songInfo = _1;
-		m_dataIndex = _1;
-		m_bestScore = _1;
-		m_evaluate = _1;
-		m_isUnlock = _1;
+		m_songInfo = p2;
+		m_dataIndex = p1;
+		m_bestScore = p3;
+		m_evaluate = p4;
+		m_isUnlock = p5;
 		m_isCenter = false;
-		m_txtName.SetTextSafely(ConfigDataUtils._0024MGb(m_songInfo.NameLocKey));
+		m_txtName.SetTextSafely(ConfigDataUtils._0024Shb(m_songInfo.NameLocKey));
 		RefreshCardStyle(m_songInfo.Difficulty, m_isUnlock, m_bestScore, m_evaluate);
 	}
 
-	public void RefreshCardStyle(MusicalDifficultyType _1, bool _1, int _1, MusicalEvaluateType _1)
+	public void RefreshCardStyle(MusicalDifficultyType p1, bool p2, int p3, MusicalEvaluateType p4)
 	{
-		m_bestScore = _1;
-		m_evaluate = _1;
-		RefreshCardStyle(_1, _1);
+		m_bestScore = p3;
+		m_evaluate = p4;
+		RefreshCardStyle(p1, p2);
 	}
 
-	public void RefreshCardStyle(MusicalDifficultyType _1, bool _1)
+	public void RefreshCardStyle(MusicalDifficultyType p1, bool p2)
 	{
-		m_isUnlock = _1;
+		m_isUnlock = p2;
 		if (m_isCenter)
 		{
-			if (_1)
+			if (p2)
 			{
-				switch (_1)
+				switch (p1)
 				{
 				case MusicalDifficultyType.MusicalDifficultyType_Easy:
 					SetCardStyle(eCardStyle.AniYellowAndLight);
@@ -126,7 +126,7 @@ public class SpringMusicCardController : EnhanceItem
 				SetCardStyle(eCardStyle.Gray);
 			}
 		}
-		else if (_1)
+		else if (p2)
 		{
 			SetCardStyle(eCardStyle.UnSelected);
 		}
@@ -136,18 +136,18 @@ public class SpringMusicCardController : EnhanceItem
 		}
 	}
 
-	private void SetCardStyle(eCardStyle _1)
+	private void SetCardStyle(eCardStyle p1)
 	{
-		string text = _1.ToString();
-		m_uiStateController.SetToUIStateExtra(text);
+		string p2 = p1.ToString();
+		m_uiStateController.SetToUIStateExtra(p2);
 		SetSongEvaluateIcon(m_bestScore > 0, m_evaluate);
 	}
 
-	private void SetSongEvaluateIcon(bool _1, MusicalEvaluateType _1)
+	private void SetSongEvaluateIcon(bool p1, MusicalEvaluateType p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			switch (_1)
+			switch (p2)
 			{
 			case MusicalEvaluateType.MusicalEvaluateType_Excellent:
 				m_evaluateStateGroup.SetToUIStateExtra("Tianlai");

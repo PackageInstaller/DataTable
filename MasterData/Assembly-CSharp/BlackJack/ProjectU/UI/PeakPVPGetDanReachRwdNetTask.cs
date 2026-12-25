@@ -11,9 +11,9 @@ public class PeakPVPGetDanReachRwdNetTask : NetWorkTaskBase
 
 	private int m_dan;
 
-	public PeakPVPGetDanReachRwdNetTask(int _1)
+	public PeakPVPGetDanReachRwdNetTask(int p1)
 	{
-		m_dan = _1;
+		m_dan = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -37,10 +37,10 @@ public class PeakPVPGetDanReachRwdNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendPeakArenaGradeRewardReq(m_dan);
 	}
 
-	protected void OnGetDanReachRwdAck(int _1, int _1, List<BagItem> _1)
+	protected void OnGetDanReachRwdAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		m_rwdItems = _1;
+		Result = p1;
+		m_rwdItems = p3;
 		OnTransactionComplete();
 	}
 }

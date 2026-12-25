@@ -12,26 +12,26 @@ public class GameObjectPool<T> where T : MonoBehaviour
 
 	private GameObject m_parent;
 
-	public void Setup(GameObject _1, GameObject _1)
+	public void Setup(GameObject p1, GameObject p2)
 	{
-		m_prefab = _1;
-		m_parent = _1;
+		m_prefab = p1;
+		m_parent = p2;
 	}
 
 	public T Allocate()
 	{
-		bool ;
-		return Allocate(out );
+		bool p;
+		return Allocate(out p);
 	}
 
-	public T Allocate(out bool _1)
+	public T Allocate(out bool p1)
 	{
-		return Allocate(out _1, m_parent);
+		return Allocate(out p1, m_parent);
 	}
 
-	public T Allocate(out bool _1, GameObject _1)
+	public T Allocate(out bool p1, GameObject p2)
 	{
-		_1 = false;
+		p1 = false;
 		if (m_prefab == null)
 		{
 			return null;
@@ -40,10 +40,10 @@ public class GameObjectPool<T> where T : MonoBehaviour
 		{
 			if (!item.gameObject.activeSelf)
 			{
-				item.gameObject.SetActiveSafely(_1: true);
-				if (_1 != null)
+				item.gameObject.SetActiveSafely(p2: true);
+				if (p2 != null)
 				{
-					item.gameObject.transform.SetParent(_1.transform, worldPositionStays: false);
+					item.gameObject.transform.SetParent(p2.transform, worldPositionStays: false);
 				}
 				return item;
 			}
@@ -51,65 +51,65 @@ public class GameObjectPool<T> where T : MonoBehaviour
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_prefab);
 		if (gameObject != null)
 		{
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 			T val = null;
 			val = ((!typeof(T).IsSubclassOf(typeof(PrefabControllerBase))) ? gameObject.GetOrAddComponent<T>() : GameObjectUtility.AddControllerToGameObject<T>(gameObject));
 			if (val != null)
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					gameObject.transform.SetParent(_1.transform, worldPositionStays: false);
+					gameObject.transform.SetParent(p2.transform, worldPositionStays: false);
 				}
 				m_list.Add(val);
-				_1 = true;
+				p1 = true;
 				return val;
 			}
 		}
 		return null;
 	}
 
-	public T Refresh(int _1, out bool _1, GameObject _1 = null)
+	public T Refresh(int p1, out bool p2, GameObject p3 = null)
 	{
-		_1 = false;
+		p2 = false;
 		if (m_prefab == null)
 		{
 			return null;
 		}
-		if (_1 < m_list.Count)
+		if (p1 < m_list.Count)
 		{
-			T val = m_list.get_Item(_1);
+			T val = m_list.get_Item(p1);
 			if (!val.gameObject.activeSelf)
 			{
-				val.gameObject.SetActiveSafely(_1: true);
+				val.gameObject.SetActiveSafely(p2: true);
 			}
 			return val;
 		}
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_prefab);
 		if (gameObject != null)
 		{
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 			T val2 = null;
 			val2 = ((!typeof(T).IsSubclassOf(typeof(PrefabControllerBase))) ? gameObject.GetOrAddComponent<T>() : GameObjectUtility.AddControllerToGameObject<T>(gameObject));
 			if (val2 != null)
 			{
-				GameObject gameObject2 = ((_1 != null) ? _1 : m_parent);
+				GameObject gameObject2 = ((p3 != null) ? p3 : m_parent);
 				gameObject.transform.SetParent(gameObject2.transform, worldPositionStays: false);
 				m_list.Add(val2);
-				_1 = true;
+				p2 = true;
 				return val2;
 			}
 		}
 		return null;
 	}
 
-	public void DeactiveFrom(int _1)
+	public void DeactiveFrom(int p1)
 	{
-		for (int i = _1; i < m_list.Count; i++)
+		for (int i = p1; i < m_list.Count; i++)
 		{
 			T val = m_list.get_Item(i);
 			if (val.gameObject.activeSelf)
 			{
-				val.gameObject.SetActiveSafely(_1: false);
+				val.gameObject.SetActiveSafely(p2: false);
 				if (m_parent != null)
 				{
 					val.gameObject.transform.SetParent(m_parent.transform, worldPositionStays: false);
@@ -118,13 +118,13 @@ public class GameObjectPool<T> where T : MonoBehaviour
 		}
 	}
 
-	public void DeactiveGoByComp(T _1)
+	public void DeactiveGoByComp(T p1)
 	{
 		foreach (T item in m_list)
 		{
-			if (item == _1 && item.gameObject.activeSelf)
+			if (item == p1 && item.gameObject.activeSelf)
 			{
-				item.gameObject.SetActiveSafely(_1: false);
+				item.gameObject.SetActiveSafely(p2: false);
 				if (m_parent != null)
 				{
 					item.gameObject.transform.SetParent(m_parent.transform, worldPositionStays: false);
@@ -134,14 +134,14 @@ public class GameObjectPool<T> where T : MonoBehaviour
 		}
 	}
 
-	public void Deactive(bool _1 = true)
+	public void Deactive(bool p1 = true)
 	{
 		foreach (T item in m_list)
 		{
 			if (item.gameObject.activeSelf)
 			{
-				item.gameObject.SetActiveSafely(_1: false);
-				if ((m_parent != null) & _1)
+				item.gameObject.SetActiveSafely(p2: false);
+				if ((m_parent != null) & p1)
 				{
 					item.gameObject.transform.SetParent(m_parent.transform, worldPositionStays: false);
 				}

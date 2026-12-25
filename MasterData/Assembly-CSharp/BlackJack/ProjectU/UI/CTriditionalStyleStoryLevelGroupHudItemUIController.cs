@@ -9,22 +9,22 @@ public class CTriditionalStyleStoryLevelGroupHudItemUIController : CTriditionalS
 
 	private List<GameObject> m_childHudRootList = new List<GameObject>();
 
-	public void UpdateItem(string _1, List<GameObject> _1, Camera _1)
+	public void UpdateItem(string p1, List<GameObject> p2, Camera p3)
 	{
-		m_sceneCamera = _1;
+		m_sceneCamera = p3;
 		m_childHudRootList.Clear();
-		m_childHudRootList.AddRange(_1);
-		m_groupName = _1;
+		m_childHudRootList.AddRange(p2);
+		m_groupName = p1;
 		m_nameText.SetTextSafely(m_groupName);
 		if (m_stateCtrl != null)
 		{
-			m_stateCtrl.SetToUIStateExtra("Show", true, false);
+			m_stateCtrl.SetToUIStateExtra("Show", p2: true, p3: false);
 		}
 	}
 
-	public override void ShowOrHideItem(int _1)
+	public override void ShowOrHideItem(int p1)
 	{
-		m_stateCtrl.SetToUIStateExtra((_1 == 0) ? "Show" : "Hide", false, false);
+		m_stateCtrl.SetToUIStateExtra((p1 == 0) ? "Show" : "Hide", p2: false, p3: false);
 	}
 
 	protected override void AdjustPos()

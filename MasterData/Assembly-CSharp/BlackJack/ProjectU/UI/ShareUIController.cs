@@ -42,21 +42,21 @@ public class ShareUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Show(int _1)
+	public void Show(int p1)
 	{
-		m_PlayerName.text = PlayerContext.GamePlayer._0024tiD();
+		m_PlayerName.text = PlayerContext.GamePlayer._0024vjD();
 		m_ServerTxt.text = LoginUITask.GetCurrentSelectServerInfo().m_serverName;
-		m_LevelTxt.text = PlayerContext.GamePlayer._0024uiD().ToString();
-		m_lifepoety.SetActiveSafely(_1: false);
-		m_cardheropoety1.SetActiveSafely(_1 == 2);
-		m_cardheropoety2.SetActiveSafely(_1 == 2);
-		m_destinypoety.SetActiveSafely(_1 == 3);
+		m_LevelTxt.text = PlayerContext.GamePlayer._0024wjD().ToString();
+		m_lifepoety.SetActiveSafely(p2: false);
+		m_cardheropoety1.SetActiveSafely(p1 == 2);
+		m_cardheropoety2.SetActiveSafely(p1 == 2);
+		m_destinypoety.SetActiveSafely(p1 == 3);
 		m_objQCode.SetActiveSafely(Singleton<SDKProxy>.Instance.IsOfficalSDK());
 	}
 
-	public void ShowHeroCfg(ConfigDataCharacterInfo _1)
+	public void ShowHeroCfg(ConfigDataCharacterInfo p1)
 	{
-		string[] array = ConfigDataUtils._0024MGb(_1.GetCharacterShowInfo().HeroPoetryStrKey).Split('|');
+		string[] array = ConfigDataUtils._0024Shb(p1.GetCharacterShowInfo().HeroPoetryStrKey).Split('|');
 		if (array.Length != 0)
 		{
 			m_cardheropoety1.text = array[0];

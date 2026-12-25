@@ -159,10 +159,10 @@ public class BattleSceneActorMultiForm : BattleSceneActor
 
 	protected override bool needCacheLookAtTrans => false;
 
-	public override void Initialize(BattleActorInfo _1, bool _1 = true)
+	public override void Initialize(BattleActorInfo p1, bool p2 = true)
 	{
 		InitializeConfig();
-		base.Initialize(_1, _1);
+		base.Initialize(p1, p2);
 		InitActorDivineWeapon();
 	}
 
@@ -201,11 +201,11 @@ public class BattleSceneActorMultiForm : BattleSceneActor
 		}
 	}
 
-	private bool IsClipExist(CharacterMotionsSetting _1, string _1)
+	private bool IsClipExist(CharacterMotionsSetting p1, string p2)
 	{
-		foreach (AnimationClip animationClip in _1.m_animationClips)
+		foreach (AnimationClip animationClip in p1.m_animationClips)
 		{
-			if (!(animationClip == null) && animationClip.name == _1)
+			if (!(animationClip == null) && animationClip.name == p2)
 			{
 				return true;
 			}
@@ -224,16 +224,16 @@ public class BattleSceneActorMultiForm : BattleSceneActor
 	protected override void PostInitBattleSceneActor()
 	{
 		base.PostInitBattleSceneActor();
-		ChangeForm(BattleActorInfo.BattleActor._0024NFC());
+		ChangeForm(BattleActorInfo.BattleActor._0024jGC());
 	}
 
-	private void OnRootAnimatorMove(GameObject _1)
+	private void OnRootAnimatorMove(GameObject p1)
 	{
 		FormInfo formInfo = null;
 		foreach (KeyValuePair<int, FormInfo> item in m_formMap)
 		{
 			FormInfo value = item.Value;
-			if (value.rootObj == _1)
+			if (value.rootObj == p1)
 			{
 				formInfo = value;
 				break;
@@ -279,7 +279,7 @@ public class BattleSceneActorMultiForm : BattleSceneActor
 		foreach (KeyValuePair<int, FormInfo> item in m_formMap)
 		{
 			FormInfo value = item.Value;
-			InitAnimationClipList(value.animCtrl, value.motionsSetting, _1: false);
+			InitAnimationClipList(value.animCtrl, value.motionsSetting, p3: false);
 		}
 	}
 
@@ -303,7 +303,7 @@ public class BattleSceneActorMultiForm : BattleSceneActor
 			FormInfo value = item.Value;
 			if (value.dramaContainer != null)
 			{
-				value.dramaContainer._0024Nub();
+				value.dramaContainer._0024vUb();
 				value.dramaContainer = null;
 			}
 		}
@@ -325,7 +325,7 @@ public class BattleSceneActorMultiForm : BattleSceneActor
 			FormInfo value = item.Value;
 			if (value.boneBinder != null)
 			{
-				value.boneBinder._0024Iub();
+				value.boneBinder._0024qUb();
 				value.boneBinder = null;
 			}
 		}
@@ -437,14 +437,14 @@ public class BattleSceneActorMultiForm : BattleSceneActor
 		return transform;
 	}
 
-	public override float PlayDummyAnimation(string _1, bool _1 = false, float _1 = 0f, EDummyReturnType _1 = EDummyReturnType.None)
+	public override float PlayDummyAnimation(string p1, bool p2 = false, float p3 = 0f, EDummyReturnType p4 = EDummyReturnType.None)
 	{
-		if (_1 == SkillAnnounce_3C && !m_curForm.have3CAnimationClip && m_curForm != m_defaultForm)
+		if (p1 == SkillAnnounce_3C && !m_curForm.have3CAnimationClip && m_curForm != m_defaultForm)
 		{
 			m_defaultForm.rootObj.SetActive(value: true);
-			return m_defaultForm.animCtrl.PlayDummyClip(_1, _1, _1, _1);
+			return m_defaultForm.animCtrl.PlayDummyClip(p1, p2, p3, p4);
 		}
-		return base.PlayDummyAnimation(_1, _1, _1, _1);
+		return base.PlayDummyAnimation(p1, p2, p3, p4);
 	}
 
 	public void Play3CEnd()
@@ -467,24 +467,25 @@ public class BattleSceneActorMultiForm : BattleSceneActor
 		}
 	}
 
-	public void ChangeForm(int _1)
+	public void ChangeForm(int p1)
 	{
-		if (m_formMap.TryGetValue(_1, out var value))
+		if (m_formMap.TryGetValue(p1, out var value))
 		{
 			ChangeForm(value);
 		}
 	}
 
-	private void ChangeForm(FormInfo _1)
+	private void ChangeForm(FormInfo p1)
 	{
-		m_curForm = _1;
+		FormInfo curForm = m_curForm;
+		m_curForm = p1;
 		foreach (KeyValuePair<int, FormInfo> item in m_formMap)
 		{
 			item.Value.rootObj.SetActiveSafely(item.Value == m_curForm);
 		}
 		if (BattleActorInfo != null)
 		{
-			BattleActorInfo._0024qtb(_1.showId);
+			BattleActorInfo._0024XTb(p1.showId);
 		}
 		if (m_curForm == null)
 		{
@@ -493,41 +494,45 @@ public class BattleSceneActorMultiForm : BattleSceneActor
 		foreach (KeyValuePair<int, List<Transform>> item2 in m_socketParticleMap)
 		{
 			CharacterSocketType key = (CharacterSocketType)item2.Key;
-			Transform transform = m_curForm.boneBinder._0024Jub(key);
-			if (!(transform != null))
+			Transform transform = curForm?.boneBinder._0024rUb(key);
+			Transform transform2 = m_curForm.boneBinder._0024rUb(key);
+			if (!(transform2 != null))
 			{
 				continue;
 			}
 			foreach (Transform item3 in item2.Value)
 			{
-				item3.SetParent(transform);
-				item3.localPosition = Vector3.zero;
-				item3.localEulerAngles = Vector3.zero;
-				item3.localScale = Vector3.one;
+				if (!(transform == null) && !(item3.parent != transform))
+				{
+					item3.SetParent(transform2);
+					item3.localPosition = Vector3.zero;
+					item3.localEulerAngles = Vector3.zero;
+					item3.localScale = Vector3.one;
+				}
 			}
 		}
 	}
 
-	public override void AddSocketParticle(CharacterSocketType _1, Transform _1)
+	public override void AddSocketParticle(CharacterSocketType p1, Transform p2)
 	{
-		if (!m_socketParticleMap.TryGetValue((int)_1, out var value))
+		if (!m_socketParticleMap.TryGetValue((int)p1, out var value))
 		{
 			value = new List<Transform>();
-			m_socketParticleMap.Add((int)_1, value);
+			m_socketParticleMap.Add((int)p1, value);
 		}
-		if (!value.Contains(_1))
+		if (!value.Contains(p2))
 		{
-			value.Add(_1);
+			value.Add(p2);
 		}
 	}
 
-	public override void RemoveSocketParticle(Transform _1)
+	public override void RemoveSocketParticle(Transform p1)
 	{
 		foreach (KeyValuePair<int, List<Transform>> item in m_socketParticleMap)
 		{
-			if (item.Value.Contains(_1))
+			if (item.Value.Contains(p1))
 			{
-				item.Value.Remove(_1);
+				item.Value.Remove(p1);
 			}
 		}
 	}

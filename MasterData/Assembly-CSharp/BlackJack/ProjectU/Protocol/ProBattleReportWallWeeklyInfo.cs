@@ -54,12 +54,12 @@ public sealed class ProBattleReportWallWeeklyInfo : IMessage<ProBattleReportWall
 	}
 
 	[DebuggerNonUserCode]
-	public ProBattleReportWallWeeklyInfo(ProBattleReportWallWeeklyInfo _1)
+	public ProBattleReportWallWeeklyInfo(ProBattleReportWallWeeklyInfo p1)
 		: this()
 	{
-		LastRefreshSuccTime_ = _1.LastRefreshSuccTime_;
-		Infos_ = _1.Infos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LastRefreshSuccTime_ = p1.LastRefreshSuccTime_;
+		Infos_ = p1.Infos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProBattleReportWallWeeklyInfo : IMessage<ProBattleReportWall
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBattleReportWallWeeklyInfo);
+		return Equals(p1 as ProBattleReportWallWeeklyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBattleReportWallWeeklyInfo _1)
+	public bool Equals(ProBattleReportWallWeeklyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LastRefreshSuccTime != _1.LastRefreshSuccTime)
+		if (LastRefreshSuccTime != p1.LastRefreshSuccTime)
 		{
 			return false;
 		}
-		if (!Infos_.Equals(_1.Infos_))
+		if (!Infos_.Equals(p1.Infos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProBattleReportWallWeeklyInfo : IMessage<ProBattleReportWall
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LastRefreshSuccTime != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt64(LastRefreshSuccTime);
+			p1.WriteRawTag(8);
+			p1.WriteInt64(LastRefreshSuccTime);
 		}
-		Infos_.WriteTo(_1, _repeated_Infos_codec);
+		Infos_.WriteTo(p1, _repeated_Infos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProBattleReportWallWeeklyInfo : IMessage<ProBattleReportWall
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBattleReportWallWeeklyInfo _1)
+	public void MergeFrom(ProBattleReportWallWeeklyInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.LastRefreshSuccTime != 0L)
+			if (p1.LastRefreshSuccTime != 0L)
 			{
-				LastRefreshSuccTime = _1.LastRefreshSuccTime;
+				LastRefreshSuccTime = p1.LastRefreshSuccTime;
 			}
-			Infos_.Add(_1.Infos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Infos_.Add(p1.Infos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LastRefreshSuccTime = _1.ReadInt64();
+				LastRefreshSuccTime = p1.ReadInt64();
 				break;
 			case 18u:
-				Infos_.AddEntriesFrom(_1, _repeated_Infos_codec);
+				Infos_.AddEntriesFrom(p1, _repeated_Infos_codec);
 				break;
 			}
 		}

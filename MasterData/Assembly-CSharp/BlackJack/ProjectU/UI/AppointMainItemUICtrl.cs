@@ -54,13 +54,13 @@ public class AppointMainItemUICtrl : UIControllerBase
 	[AutoBind("./Icon/Image", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_image;
 
-	public bool IsFunOpen => UIUtility.CheckFunctionOpen(m_appointInfo.m_config.FunctionType, _1: false);
+	public bool IsFunOpen => UIUtility.CheckFunctionOpen(m_appointInfo.m_config.FunctionType, p2: false);
 
 	public event Action<AppointMainItemUICtrl> EventOnGoToAction;
 
-	public void ShowItem(AppointUnitInfo _1)
+	public void ShowItem(AppointUnitInfo p1)
 	{
-		m_appointInfo = _1;
+		m_appointInfo = p1;
 		ShowInternal();
 	}
 

@@ -26,8 +26,8 @@ public class SoulAbyssReinforceInfoCtrl : UIControllerBase
 		m_itemCtrls = new List<SoulAbyssReinforceItemCtrl>(ConstDefine.ReinforceHeroNum);
 		for (int i = 0; i < ConstDefine.ReinforceHeroNum; i++)
 		{
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_itemPrefab, m_itemPrefab.transform.parent);
-			m_itemCtrls.Add(gameObject.AddPrefabController<SoulAbyssReinforceItemCtrl>());
+			GameObject p = GameObjectInstanteUtil.Instantiate(m_itemPrefab, m_itemPrefab.transform.parent);
+			m_itemCtrls.Add(p.AddPrefabController<SoulAbyssReinforceItemCtrl>());
 		}
 		if (m_closeBtn != null)
 		{
@@ -35,33 +35,33 @@ public class SoulAbyssReinforceInfoCtrl : UIControllerBase
 		}
 	}
 
-	public void Show(List<PlayerTeamBattleFormationInfo.ReInforceItem> _1)
+	public void Show(List<PlayerTeamBattleFormationInfo.ReInforceItem> p1)
 	{
-		m_mainState.SetToUIStateExtra("Show", false, false);
+		m_mainState.SetToUIStateExtra("Show", p2: false, p3: false);
 		int i = 0;
-		foreach (PlayerTeamBattleFormationInfo.ReInforceItem item in _1)
+		foreach (PlayerTeamBattleFormationInfo.ReInforceItem item in p1)
 		{
 			if (i >= ConstDefine.ReinforceHeroNum)
 			{
 				break;
 			}
 			m_itemCtrls.get_Item(i).UpdateInfo(item);
-			m_itemCtrls.get_Item(i).SetActiveSafely(_1: true);
+			m_itemCtrls.get_Item(i).SetActiveSafely(p2: true);
 			i++;
 		}
 		for (; i < ConstDefine.ReinforceHeroNum; i++)
 		{
-			m_itemCtrls.get_Item(i).SetActiveSafely(_1: false);
+			m_itemCtrls.get_Item(i).SetActiveSafely(p2: false);
 		}
 	}
 
 	public void Show()
 	{
-		m_mainState.SetToUIStateExtra("Show", false, false);
+		m_mainState.SetToUIStateExtra("Show", p2: false, p3: false);
 	}
 
 	public void Hide()
 	{
-		m_mainState.SetToUIStateExtra("Close", true, false);
+		m_mainState.SetToUIStateExtra("Close", p2: true, p3: false);
 	}
 }

@@ -9,49 +9,49 @@ public static class NetDebug
 
 	private static readonly object DebugLogLock = new object();
 
-	private static void WriteLogic(NetLogLevel _1, string _1, params object[] _1)
+	private static void WriteLogic(NetLogLevel p1, string p2, params object[] p3)
 	{
 		lock (DebugLogLock)
 		{
 			if (Logger == null)
 			{
-				UnityEngine.Debug.Log(string.Format(_1, _1));
+				UnityEngine.Debug.Log(string.Format(p2, p3));
 			}
 			else
 			{
-				Logger.WriteNet(_1, _1, _1);
+				Logger.WriteNet(p1, p2, p3);
 			}
 		}
 	}
 
 	[Conditional("DEBUG_MESSAGES")]
-	internal static void Write(string _1, params object[] _1)
+	internal static void Write(string p1, params object[] p2)
 	{
-		WriteLogic(NetLogLevel.Trace, _1, _1);
+		WriteLogic(NetLogLevel.Trace, p1, p2);
 	}
 
 	[Conditional("DEBUG_MESSAGES")]
-	internal static void Write(NetLogLevel _1, string _1, params object[] _1)
+	internal static void Write(NetLogLevel p1, string p2, params object[] p3)
 	{
-		WriteLogic(_1, _1, _1);
-	}
-
-	[Conditional("DEBUG_MESSAGES")]
-	[Conditional("DEBUG")]
-	internal static void WriteForce(string _1, params object[] _1)
-	{
-		WriteLogic(NetLogLevel.Trace, _1, _1);
+		WriteLogic(p1, p2, p3);
 	}
 
 	[Conditional("DEBUG_MESSAGES")]
 	[Conditional("DEBUG")]
-	internal static void WriteForce(NetLogLevel _1, string _1, params object[] _1)
+	internal static void WriteForce(string p1, params object[] p2)
 	{
-		WriteLogic(_1, _1, _1);
+		WriteLogic(NetLogLevel.Trace, p1, p2);
 	}
 
-	internal static void WriteError(string _1, params object[] _1)
+	[Conditional("DEBUG_MESSAGES")]
+	[Conditional("DEBUG")]
+	internal static void WriteForce(NetLogLevel p1, string p2, params object[] p3)
 	{
-		WriteLogic(NetLogLevel.Error, _1, _1);
+		WriteLogic(p1, p2, p3);
+	}
+
+	internal static void WriteError(string p1, params object[] p2)
+	{
+		WriteLogic(NetLogLevel.Error, p1, p2);
 	}
 }

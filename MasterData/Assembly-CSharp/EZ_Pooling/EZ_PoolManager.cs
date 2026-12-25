@@ -62,26 +62,26 @@ public class EZ_PoolManager : Singleton<EZ_PoolManager>
 		Debug.Log("EZ_PoolManager OnDestroy");
 	}
 
-	private static void CreateMissingPrefabPool(Transform _1, string _1)
+	private static void CreateMissingPrefabPool(Transform p1, string p2)
 	{
 		EZ_PrefabPool eZ_PrefabPool = new EZ_PrefabPool();
 		eZ_PrefabPool.parentTransform = parentTransform;
 		eZ_PrefabPool.poolCanGrow = true;
-		Pools.Add(_1, eZ_PrefabPool);
+		Pools.Add(p2, eZ_PrefabPool);
 		if (Singleton<EZ_PoolManager>.Instance.showDebugLog)
 		{
-			Debug.Log("EZ_PoolManager created Pool Item for missing item : " + _1);
+			Debug.Log("EZ_PoolManager created Pool Item for missing item : " + p2);
 		}
 	}
 
-	public static Transform Spawn(Transform _1, Transform _1 = null, bool _1 = true)
+	public static Transform Spawn(Transform p1, Transform p2 = null, bool p3 = true)
 	{
-		Transform transform = Spawn(_1, Vector3.zero, Quaternion.identity);
+		Transform transform = Spawn(p1, Vector3.zero, Quaternion.identity);
 		if (transform != null)
 		{
-			transform.SetParent((_1 != null) ? _1 : parentTransform);
+			transform.SetParent((p2 != null) ? p2 : parentTransform);
 			transform.localPosition = Vector3.zero;
-			if (_1)
+			if (p3)
 			{
 				transform.localScale = Vector3.one;
 			}
@@ -90,21 +90,21 @@ public class EZ_PoolManager : Singleton<EZ_PoolManager>
 		return transform;
 	}
 
-	public static Transform Spawn(Transform _1, Vector3 _1, Quaternion _1)
+	public static Transform Spawn(Transform p1, Vector3 p2, Quaternion p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogWarning("No Transform passed to Spawn() !");
 			return null;
 		}
 		if (!Singleton<EZ_PoolManager>.Instance.usePoolManager)
 		{
-			Transform transform = GameObjectInstanteUtil.Instantiate(_1, _1, _1);
-			transform.name = _1.name;
+			Transform transform = GameObjectInstanteUtil.Instantiate(p1, p2, p3);
+			transform.name = p1.name;
 			transform.SetParent(parentTransform);
 			return transform;
 		}
-		string name = _1.name;
+		string name = p1.name;
 		if (!Pools.ContainsKey(name))
 		{
 			if (!Singleton<EZ_PoolManager>.Instance.autoAddMissingPrefabPool)
@@ -112,45 +112,45 @@ public class EZ_PoolManager : Singleton<EZ_PoolManager>
 				Debug.LogWarning(name + " passed to Spawn() is not in the Pool Manager.");
 				return null;
 			}
-			CreateMissingPrefabPool(_1, name);
+			CreateMissingPrefabPool(p1, name);
 		}
-		return Pools.get_Item(name).Spawn(_1, _1, _1);
+		return Pools.get_Item(name).Spawn(p1, p2, p3);
 	}
 
-	public static void Despawn(Transform _1)
+	public static void Despawn(Transform p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogWarning("No Transform passed to Despawn() !");
 			return;
 		}
 		if (!Singleton<EZ_PoolManager>.Instance.usePoolManager)
 		{
-			Object.Destroy(_1.gameObject);
+			Object.Destroy(p1.gameObject);
 			return;
 		}
-		string name = _1.name;
+		string name = p1.name;
 		if (!Pools.ContainsKey(name))
 		{
 			Debug.LogWarning(name + " passed to Despawn() is not in the Pool.");
 		}
 		else
 		{
-			Pools.get_Item(name).Despawn(_1);
+			Pools.get_Item(name).Despawn(p1);
 		}
 	}
 
-	public static EZ_PrefabPool GetPool(string _1)
+	public static EZ_PrefabPool GetPool(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return null;
 		}
-		if (!Pools.ContainsKey(_1))
+		if (!Pools.ContainsKey(p1))
 		{
 			return null;
 		}
-		return Pools.get_Item(_1);
+		return Pools.get_Item(p1);
 	}
 
 	public void ClearUnusedPool()

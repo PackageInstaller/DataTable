@@ -61,12 +61,12 @@ public sealed class LeftTime2ScoreRate : IMessage<LeftTime2ScoreRate>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public LeftTime2ScoreRate(LeftTime2ScoreRate _1)
+	public LeftTime2ScoreRate(LeftTime2ScoreRate p1)
 		: this()
 	{
-		Time_ = _1.Time_;
-		Score_ = _1.Score_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Time_ = p1.Time_;
+		Score_ = p1.Score_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class LeftTime2ScoreRate : IMessage<LeftTime2ScoreRate>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as LeftTime2ScoreRate);
+		return Equals(p1 as LeftTime2ScoreRate);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(LeftTime2ScoreRate _1)
+	public bool Equals(LeftTime2ScoreRate p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Time != _1.Time)
+		if (Time != p1.Time)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class LeftTime2ScoreRate : IMessage<LeftTime2ScoreRate>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Time != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Time);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Time);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Score);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class LeftTime2ScoreRate : IMessage<LeftTime2ScoreRate>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(LeftTime2ScoreRate _1)
+	public void MergeFrom(LeftTime2ScoreRate p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Time != 0)
+			if (p1.Time != 0)
 			{
-				Time = _1.Time;
+				Time = p1.Time;
 			}
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Time = _1.ReadInt32();
+				Time = p1.ReadInt32();
 				break;
 			case 16u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			}
 		}

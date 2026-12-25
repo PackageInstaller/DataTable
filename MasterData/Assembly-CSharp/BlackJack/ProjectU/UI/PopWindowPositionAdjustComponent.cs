@@ -9,24 +9,24 @@ public class PopWindowPositionAdjustComponent : MonoBehaviour
 
 	private RectTransform m_parentRect;
 
-	public void Init(Vector2 _1, GameObject _1 = null)
+	public void Init(Vector2 p1, GameObject p2 = null)
 	{
 		m_rootRect = gameObject.GetComponent<RectTransform>();
-		if (_1 == null)
+		if (p2 == null)
 		{
 			m_parentRect = gameObject.transform.parent.GetComponent<RectTransform>();
 		}
 		else
 		{
-			m_parentRect = _1.GetComponent<RectTransform>();
+			m_parentRect = p2.GetComponent<RectTransform>();
 		}
-		m_rootRect.pivot = _1;
+		m_rootRect.pivot = p1;
 	}
 
-	public void AdjustPosition(GameObject _1)
+	public void AdjustPosition(GameObject p1)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		Vector3 position = _1.transform.position;
+		gameObject.SetActiveSafely(p2: true);
+		Vector3 position = p1.transform.position;
 		m_rootRect.position = position;
 		_ = gameObject.transform;
 		LayoutRebuilder.ForceRebuildLayoutImmediate(m_rootRect);
@@ -48,13 +48,13 @@ public class PopWindowPositionAdjustComponent : MonoBehaviour
 		}
 	}
 
-	public void AdjustPositionByCamera(GameObject _1)
+	public void AdjustPositionByCamera(GameObject p1)
 	{
 		Camera componentInParent = gameObject.transform.GetComponentInParent<Camera>();
 		if (!(componentInParent == null))
 		{
-			gameObject.SetActiveSafely(_1: true);
-			Vector3 position = _1.transform.position;
+			gameObject.SetActiveSafely(p2: true);
+			Vector3 position = p1.transform.position;
 			m_rootRect.position = position;
 			LayoutRebuilder.ForceRebuildLayoutImmediate(m_rootRect);
 			Vector3 position2 = componentInParent.WorldToScreenPoint(m_rootRect.position);

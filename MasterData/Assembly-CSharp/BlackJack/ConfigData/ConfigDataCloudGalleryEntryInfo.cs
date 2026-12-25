@@ -167,7 +167,7 @@ public sealed class ConfigDataCloudGalleryEntryInfo : IMessage<ConfigDataCloudGa
 		}
 	}
 
-	public string BonusTitle => ConfigDataUtils._0024MGb(BonusTitleStrKey);
+	public string BonusTitle => ConfigDataUtils._0024Shb(BonusTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string BonusDesc1StrKey
@@ -182,7 +182,7 @@ public sealed class ConfigDataCloudGalleryEntryInfo : IMessage<ConfigDataCloudGa
 		}
 	}
 
-	public string BonusDesc1 => ConfigDataUtils._0024MGb(BonusDesc1StrKey);
+	public string BonusDesc1 => ConfigDataUtils._0024Shb(BonusDesc1StrKey);
 
 	[DebuggerNonUserCode]
 	public string BonusDesc2StrKey
@@ -197,7 +197,7 @@ public sealed class ConfigDataCloudGalleryEntryInfo : IMessage<ConfigDataCloudGa
 		}
 	}
 
-	public string BonusDesc2 => ConfigDataUtils._0024MGb(BonusDesc2StrKey);
+	public string BonusDesc2 => ConfigDataUtils._0024Shb(BonusDesc2StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCloudGalleryEntryInfo()
@@ -205,21 +205,21 @@ public sealed class ConfigDataCloudGalleryEntryInfo : IMessage<ConfigDataCloudGa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCloudGalleryEntryInfo(ConfigDataCloudGalleryEntryInfo _1)
+	public ConfigDataCloudGalleryEntryInfo(ConfigDataCloudGalleryEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityId_ = _1.ActivityId_;
-		DifficultyIdList_ = _1.DifficultyIdList_.Clone();
-		ScoreRewardIdList_ = _1.ScoreRewardIdList_.Clone();
-		CharacterUseCountLimit_ = _1.CharacterUseCountLimit_;
-		ScoreUpCharacterIdList_ = _1.ScoreUpCharacterIdList_.Clone();
-		ScoreUpCharacterAddition_ = _1.ScoreUpCharacterAddition_;
-		ScoreAdditionLimit_ = _1.ScoreAdditionLimit_;
-		BonusTitleStrKey_ = _1.BonusTitleStrKey_;
-		BonusDesc1StrKey_ = _1.BonusDesc1StrKey_;
-		BonusDesc2StrKey_ = _1.BonusDesc2StrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityId_ = p1.ActivityId_;
+		DifficultyIdList_ = p1.DifficultyIdList_.Clone();
+		ScoreRewardIdList_ = p1.ScoreRewardIdList_.Clone();
+		CharacterUseCountLimit_ = p1.CharacterUseCountLimit_;
+		ScoreUpCharacterIdList_ = p1.ScoreUpCharacterIdList_.Clone();
+		ScoreUpCharacterAddition_ = p1.ScoreUpCharacterAddition_;
+		ScoreAdditionLimit_ = p1.ScoreAdditionLimit_;
+		BonusTitleStrKey_ = p1.BonusTitleStrKey_;
+		BonusDesc1StrKey_ = p1.BonusDesc1StrKey_;
+		BonusDesc2StrKey_ = p1.BonusDesc2StrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -229,67 +229,67 @@ public sealed class ConfigDataCloudGalleryEntryInfo : IMessage<ConfigDataCloudGa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCloudGalleryEntryInfo);
+		return Equals(p1 as ConfigDataCloudGalleryEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCloudGalleryEntryInfo _1)
+	public bool Equals(ConfigDataCloudGalleryEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (!DifficultyIdList_.Equals(_1.DifficultyIdList_))
+		if (!DifficultyIdList_.Equals(p1.DifficultyIdList_))
 		{
 			return false;
 		}
-		if (!ScoreRewardIdList_.Equals(_1.ScoreRewardIdList_))
+		if (!ScoreRewardIdList_.Equals(p1.ScoreRewardIdList_))
 		{
 			return false;
 		}
-		if (CharacterUseCountLimit != _1.CharacterUseCountLimit)
+		if (CharacterUseCountLimit != p1.CharacterUseCountLimit)
 		{
 			return false;
 		}
-		if (!ScoreUpCharacterIdList_.Equals(_1.ScoreUpCharacterIdList_))
+		if (!ScoreUpCharacterIdList_.Equals(p1.ScoreUpCharacterIdList_))
 		{
 			return false;
 		}
-		if (ScoreUpCharacterAddition != _1.ScoreUpCharacterAddition)
+		if (ScoreUpCharacterAddition != p1.ScoreUpCharacterAddition)
 		{
 			return false;
 		}
-		if (ScoreAdditionLimit != _1.ScoreAdditionLimit)
+		if (ScoreAdditionLimit != p1.ScoreAdditionLimit)
 		{
 			return false;
 		}
-		if (BonusTitleStrKey != _1.BonusTitleStrKey)
+		if (BonusTitleStrKey != p1.BonusTitleStrKey)
 		{
 			return false;
 		}
-		if (BonusDesc1StrKey != _1.BonusDesc1StrKey)
+		if (BonusDesc1StrKey != p1.BonusDesc1StrKey)
 		{
 			return false;
 		}
-		if (BonusDesc2StrKey != _1.BonusDesc2StrKey)
+		if (BonusDesc2StrKey != p1.BonusDesc2StrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -345,54 +345,54 @@ public sealed class ConfigDataCloudGalleryEntryInfo : IMessage<ConfigDataCloudGa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityId);
 		}
-		DifficultyIdList_.WriteTo(_1, _repeated_DifficultyIdList_codec);
-		ScoreRewardIdList_.WriteTo(_1, _repeated_ScoreRewardIdList_codec);
+		DifficultyIdList_.WriteTo(p1, _repeated_DifficultyIdList_codec);
+		ScoreRewardIdList_.WriteTo(p1, _repeated_ScoreRewardIdList_codec);
 		if (CharacterUseCountLimit != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(CharacterUseCountLimit);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(CharacterUseCountLimit);
 		}
-		ScoreUpCharacterIdList_.WriteTo(_1, _repeated_ScoreUpCharacterIdList_codec);
+		ScoreUpCharacterIdList_.WriteTo(p1, _repeated_ScoreUpCharacterIdList_codec);
 		if (ScoreUpCharacterAddition != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(ScoreUpCharacterAddition);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(ScoreUpCharacterAddition);
 		}
 		if (ScoreAdditionLimit != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(ScoreAdditionLimit);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(ScoreAdditionLimit);
 		}
 		if (BonusTitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(BonusTitleStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(BonusTitleStrKey);
 		}
 		if (BonusDesc1StrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(BonusDesc1StrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(BonusDesc1StrKey);
 		}
 		if (BonusDesc2StrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(BonusDesc2StrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(BonusDesc2StrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -443,24 +443,24 @@ public sealed class ConfigDataCloudGalleryEntryInfo : IMessage<ConfigDataCloudGa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCloudGalleryEntryInfo _1)
+	public void MergeFrom(ConfigDataCloudGalleryEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
 		if (DifficultyIdList_ == CommonFields.DefaultInts)
 		{
 			DifficultyIdList_ = CommonFields.TempInts;
-			DifficultyIdList_.Add(_1.DifficultyIdList_);
+			DifficultyIdList_.Add(p1.DifficultyIdList_);
 			if (DifficultyIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -472,12 +472,12 @@ public sealed class ConfigDataCloudGalleryEntryInfo : IMessage<ConfigDataCloudGa
 		}
 		else
 		{
-			DifficultyIdList_.Add(_1.DifficultyIdList_);
+			DifficultyIdList_.Add(p1.DifficultyIdList_);
 		}
 		if (ScoreRewardIdList_ == CommonFields.DefaultInts)
 		{
 			ScoreRewardIdList_ = CommonFields.TempInts;
-			ScoreRewardIdList_.Add(_1.ScoreRewardIdList_);
+			ScoreRewardIdList_.Add(p1.ScoreRewardIdList_);
 			if (ScoreRewardIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -489,16 +489,16 @@ public sealed class ConfigDataCloudGalleryEntryInfo : IMessage<ConfigDataCloudGa
 		}
 		else
 		{
-			ScoreRewardIdList_.Add(_1.ScoreRewardIdList_);
+			ScoreRewardIdList_.Add(p1.ScoreRewardIdList_);
 		}
-		if (_1.CharacterUseCountLimit != 0)
+		if (p1.CharacterUseCountLimit != 0)
 		{
-			CharacterUseCountLimit = _1.CharacterUseCountLimit;
+			CharacterUseCountLimit = p1.CharacterUseCountLimit;
 		}
 		if (ScoreUpCharacterIdList_ == CommonFields.DefaultInts)
 		{
 			ScoreUpCharacterIdList_ = CommonFields.TempInts;
-			ScoreUpCharacterIdList_.Add(_1.ScoreUpCharacterIdList_);
+			ScoreUpCharacterIdList_.Add(p1.ScoreUpCharacterIdList_);
 			if (ScoreUpCharacterIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -510,54 +510,54 @@ public sealed class ConfigDataCloudGalleryEntryInfo : IMessage<ConfigDataCloudGa
 		}
 		else
 		{
-			ScoreUpCharacterIdList_.Add(_1.ScoreUpCharacterIdList_);
+			ScoreUpCharacterIdList_.Add(p1.ScoreUpCharacterIdList_);
 		}
-		if (_1.ScoreUpCharacterAddition != 0)
+		if (p1.ScoreUpCharacterAddition != 0)
 		{
-			ScoreUpCharacterAddition = _1.ScoreUpCharacterAddition;
+			ScoreUpCharacterAddition = p1.ScoreUpCharacterAddition;
 		}
-		if (_1.ScoreAdditionLimit != 0)
+		if (p1.ScoreAdditionLimit != 0)
 		{
-			ScoreAdditionLimit = _1.ScoreAdditionLimit;
+			ScoreAdditionLimit = p1.ScoreAdditionLimit;
 		}
-		if (_1.BonusTitleStrKey.Length != 0)
+		if (p1.BonusTitleStrKey.Length != 0)
 		{
-			BonusTitleStrKey = _1.BonusTitleStrKey;
+			BonusTitleStrKey = p1.BonusTitleStrKey;
 		}
-		if (_1.BonusDesc1StrKey.Length != 0)
+		if (p1.BonusDesc1StrKey.Length != 0)
 		{
-			BonusDesc1StrKey = _1.BonusDesc1StrKey;
+			BonusDesc1StrKey = p1.BonusDesc1StrKey;
 		}
-		if (_1.BonusDesc2StrKey.Length != 0)
+		if (p1.BonusDesc2StrKey.Length != 0)
 		{
-			BonusDesc2StrKey = _1.BonusDesc2StrKey;
+			BonusDesc2StrKey = p1.BonusDesc2StrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (DifficultyIdList_ == CommonFields.DefaultInts)
 				{
 					DifficultyIdList_ = CommonFields.TempInts;
-					DifficultyIdList_.AddEntriesFrom(_1, _repeated_DifficultyIdList_codec);
+					DifficultyIdList_.AddEntriesFrom(p1, _repeated_DifficultyIdList_codec);
 					if (DifficultyIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -569,7 +569,7 @@ public sealed class ConfigDataCloudGalleryEntryInfo : IMessage<ConfigDataCloudGa
 				}
 				else
 				{
-					DifficultyIdList_.AddEntriesFrom(_1, _repeated_DifficultyIdList_codec);
+					DifficultyIdList_.AddEntriesFrom(p1, _repeated_DifficultyIdList_codec);
 				}
 				break;
 			case 40u:
@@ -577,7 +577,7 @@ public sealed class ConfigDataCloudGalleryEntryInfo : IMessage<ConfigDataCloudGa
 				if (ScoreRewardIdList_ == CommonFields.DefaultInts)
 				{
 					ScoreRewardIdList_ = CommonFields.TempInts;
-					ScoreRewardIdList_.AddEntriesFrom(_1, _repeated_ScoreRewardIdList_codec);
+					ScoreRewardIdList_.AddEntriesFrom(p1, _repeated_ScoreRewardIdList_codec);
 					if (ScoreRewardIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -589,18 +589,18 @@ public sealed class ConfigDataCloudGalleryEntryInfo : IMessage<ConfigDataCloudGa
 				}
 				else
 				{
-					ScoreRewardIdList_.AddEntriesFrom(_1, _repeated_ScoreRewardIdList_codec);
+					ScoreRewardIdList_.AddEntriesFrom(p1, _repeated_ScoreRewardIdList_codec);
 				}
 				break;
 			case 48u:
-				CharacterUseCountLimit = _1.ReadInt32();
+				CharacterUseCountLimit = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (ScoreUpCharacterIdList_ == CommonFields.DefaultInts)
 				{
 					ScoreUpCharacterIdList_ = CommonFields.TempInts;
-					ScoreUpCharacterIdList_.AddEntriesFrom(_1, _repeated_ScoreUpCharacterIdList_codec);
+					ScoreUpCharacterIdList_.AddEntriesFrom(p1, _repeated_ScoreUpCharacterIdList_codec);
 					if (ScoreUpCharacterIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -612,23 +612,23 @@ public sealed class ConfigDataCloudGalleryEntryInfo : IMessage<ConfigDataCloudGa
 				}
 				else
 				{
-					ScoreUpCharacterIdList_.AddEntriesFrom(_1, _repeated_ScoreUpCharacterIdList_codec);
+					ScoreUpCharacterIdList_.AddEntriesFrom(p1, _repeated_ScoreUpCharacterIdList_codec);
 				}
 				break;
 			case 64u:
-				ScoreUpCharacterAddition = _1.ReadInt32();
+				ScoreUpCharacterAddition = p1.ReadInt32();
 				break;
 			case 72u:
-				ScoreAdditionLimit = _1.ReadInt32();
+				ScoreAdditionLimit = p1.ReadInt32();
 				break;
 			case 82u:
-				BonusTitleStrKey = string.Intern(_1.ReadString());
+				BonusTitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				BonusDesc1StrKey = string.Intern(_1.ReadString());
+				BonusDesc1StrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				BonusDesc2StrKey = string.Intern(_1.ReadString());
+				BonusDesc2StrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

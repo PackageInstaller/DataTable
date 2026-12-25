@@ -75,59 +75,59 @@ public class RelicBattleBattleDetailUICtrl : UIControllerBase
 		m_rewardPool.Setup(m_itemPrefab, m_itemPrefab.transform.parent.gameObject);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(RelicBattleLevelInfo _1, ConfigDataRelicBattleLevelInfo _1)
+	public void UpdateView(RelicBattleLevelInfo p1, ConfigDataRelicBattleLevelInfo p2)
 	{
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.BattleSceneId);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p2.BattleSceneId);
 		m_titleText.SetTextSafely(configDataBattleSceneInfo.SceneName);
 		m_mapImage.sprite = AssetUtility.GetSprite(configDataBattleSceneInfo.MinMap);
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelFormat);
-		format = string.Format(format, _1.Difficulty);
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelFormat);
+		format = string.Format(format, p2.Difficulty);
 		m_difficultyText.SetTextSafely(format);
-		m_typeTag.SetToUIStateExtra((_1.LevelType == RelicBattleLevelType.RelicBattleLevelType_FreeBattle) ? "LuanDou" : "GongZhan", true);
-		m_resetButton.SetActiveSafely(_1.BattleRecordInfo != null);
-		m_relicHurtText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(_1._0024KKb()));
-		m_oneHurtText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(_1._0024lKb()));
-		int num = ((_1.BattleRecordInfo != null) ? _1.BattleRecordInfo.CompleteAchIds.Count : 0);
-		int count = _1.BattleAchievement.Count;
+		m_typeTag.SetToUIStateExtra((p2.LevelType == RelicBattleLevelType.RelicBattleLevelType_FreeBattle) ? "LuanDou" : "GongZhan", p2: true);
+		m_resetButton.SetActiveSafely(p1.BattleRecordInfo != null);
+		m_relicHurtText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(p1._0024Qlb()));
+		m_oneHurtText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(p1._0024rlb()));
+		int num = ((p1.BattleRecordInfo != null) ? p1.BattleRecordInfo.CompleteAchIds.Count : 0);
+		int count = p2.BattleAchievement.Count;
 		m_achievementText.SetTextSafely($"{num}/{count}");
-		m_energyGo.SetActiveSafely(!_1.FirstPass);
-		m_energyTxt.SetTextSafely(_1.FirstPassEnergy);
-		RefreshHeroInfo(_1);
-		RefreshRewardInfo(_1, _1);
+		m_energyGo.SetActiveSafely(!p1.FirstPass);
+		m_energyTxt.SetTextSafely(p2.FirstPassEnergy);
+		RefreshHeroInfo(p1);
+		RefreshRewardInfo(p1, p2);
 	}
 
-	private void RefreshHeroInfo(RelicBattleLevelInfo _1)
+	private void RefreshHeroInfo(RelicBattleLevelInfo p1)
 	{
 		m_heroPool.Deactive();
-		bool _2;
-		if (_1.BattleRecordInfo == null || _1.BattleRecordInfo.CharInfos.IsNullOrEmpty())
+		bool p2;
+		if (p1.BattleRecordInfo == null || p1.BattleRecordInfo.CharInfos.IsNullOrEmpty())
 		{
-			m_heroPool.Allocate(out _2).UpdateView(null, 0);
+			m_heroPool.Allocate(out p2).UpdateView(null, 0);
 			return;
 		}
-		foreach (CharSimpleInfo charInfo in _1.BattleRecordInfo.CharInfos)
+		foreach (CharSimpleInfo charInfo in p1.BattleRecordInfo.CharInfos)
 		{
-			m_heroPool.Allocate(out _2).UpdateView(charInfo, _1.BattleRecordInfo.RelicCharId);
+			m_heroPool.Allocate(out p2).UpdateView(charInfo, p1.BattleRecordInfo.RelicCharId);
 		}
 	}
 
-	private void RefreshRewardInfo(RelicBattleLevelInfo _1, ConfigDataRelicBattleLevelInfo _1)
+	private void RefreshRewardInfo(RelicBattleLevelInfo p1, ConfigDataRelicBattleLevelInfo p2)
 	{
 		m_rewardPool.Deactive();
-		if (_1.FirstPass)
+		if (p1.FirstPass)
 		{
-			m_rewardGroup.SetActiveSafely(_1: false);
+			m_rewardGroup.SetActiveSafely(p2: false);
 			return;
 		}
-		m_rewardGroup.SetActiveSafely(_1: true);
+		m_rewardGroup.SetActiveSafely(p2: true);
 		List<ItemInfo> list = new List<ItemInfo>();
-		UIUtility.AddItemInfoToListByDropGroup(_1.FirstPassDropId, list);
+		UIUtility.AddItemInfoToListByDropGroup(p2.FirstPassDropId, list);
 		foreach (ItemInfo item in list)
 		{
 			m_rewardPool.Allocate(out var _).UpdateView(item);

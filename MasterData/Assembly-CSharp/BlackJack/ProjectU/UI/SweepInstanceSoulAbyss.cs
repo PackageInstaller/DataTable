@@ -12,23 +12,23 @@ public class SweepInstanceSoulAbyss : SweepInstanceBase
 
 	protected override bool IsSupportMultiSweep => true;
 
-	public SweepInstanceSoulAbyss(int _1, ItemGetApproachData _1)
-		: base(_1)
+	public SweepInstanceSoulAbyss(int p1, ItemGetApproachData p2)
+		: base(p2)
 	{
-		m_levelId = _1;
+		m_levelId = p1;
 	}
 
-	protected override void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
+	protected override void SendSingleSweepNetTask(BattleResultDataCollection p1, Action<int> p2)
 	{
 	}
 
-	protected override void SendMultiSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
+	protected override void SendMultiSweepNetTask(BattleResultDataCollection p1, Action<int> p2)
 	{
-		if (!GameStaticVar.gamePlayer._0024YFD(m_levelId, SweepTotalCount, out var _2))
+		if (!GameStaticVar.gamePlayer._0024AhD(m_levelId, SweepTotalCount, out var p3))
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(_2);
+				p2(p3);
 			}
 			return;
 		}
@@ -39,19 +39,19 @@ public class SweepInstanceSoulAbyss : SweepInstanceBase
 			{
 				if (soulAbyssSweepNetTask.Result == 0)
 				{
-					_1.CollectFromTaskAfterReceive(netTask);
+					p1.CollectFromTaskAfterReceive(netTask);
 				}
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(soulAbyssSweepNetTask.Result);
+					p2(soulAbyssSweepNetTask.Result);
 				}
 			}
 		};
 		netTask.Start();
 	}
 
-	public override int GetTotalEnergyNeeded(int _1)
+	public override int GetTotalEnergyNeeded(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataAbysslChallengeLevelInfo(m_levelId).SweepEnergy * _1;
+		return ConfigDataLoader.Instance.GetConfigDataAbysslChallengeLevelInfo(m_levelId).SweepEnergy * p1;
 	}
 }

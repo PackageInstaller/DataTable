@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class DialogSkipBoxUITask(string _1) : UITask(_1)
+public class DialogSkipBoxUITask(string p1) : UITask(p1)
 {
 	private DialogSkipBoxUIController m_mainController;
 
@@ -62,33 +62,33 @@ public class DialogSkipBoxUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static DialogSkipBoxUITask ShowDialogSkipBox(int _1, string _1, string _1, Action _1, Action _1)
+	public static DialogSkipBoxUITask ShowDialogSkipBox(int p1, string p2, string p3, Action p4, Action p5)
 	{
-		ConfigDataSkipMessageInfo configDataSkipMessageInfo = ConfigDataLoader.Instance.GetConfigDataSkipMessageInfo(_1);
-		string text;
-		string text2;
+		ConfigDataSkipMessageInfo configDataSkipMessageInfo = ConfigDataLoader.Instance.GetConfigDataSkipMessageInfo(p1);
+		string p6;
+		string p7;
 		if (configDataSkipMessageInfo == null)
 		{
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Error);
-			text2 = "SkipMessageInfo cannot find skip message id = " + _1;
+			p6 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Error);
+			p7 = "SkipMessageInfo cannot find skip message id = " + p1;
 		}
 		else
 		{
-			text = ConfigDataUtils._0024MGb(configDataSkipMessageInfo.TitleStrKey);
-			text2 = ConfigDataUtils._0024MGb(configDataSkipMessageInfo.ContentStrKey);
+			p6 = ConfigDataUtils._0024Shb(configDataSkipMessageInfo.TitleStrKey);
+			p7 = ConfigDataUtils._0024Shb(configDataSkipMessageInfo.ContentStrKey);
 		}
-		return ShowDialogSkipBox(text, text2, _1, _1, _1, _1);
+		return ShowDialogSkipBox(p6, p7, p2, p3, p4, p5);
 	}
 
-	private static DialogSkipBoxUITask ShowDialogSkipBox(string _1, string _1, string _1, string _1, Action _1, Action _1)
+	private static DialogSkipBoxUITask ShowDialogSkipBox(string p1, string p2, string p3, string p4, Action p5, Action p6)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(DialogSkipBoxUITask).Name);
-		uIIntentCustom.SetParam(TitleTextParam, _1);
-		uIIntentCustom.SetParam(ContentTextParam, _1);
-		uIIntentCustom.SetParam(ComfirmButtonTextParam, _1);
-		uIIntentCustom.SetParam(CancelButtonTextParam, _1);
-		uIIntentCustom.SetParam(ActionOnConfirmParam, _1);
-		uIIntentCustom.SetParam(ActionOnCancelParam, _1);
+		uIIntentCustom.SetParam(TitleTextParam, p1);
+		uIIntentCustom.SetParam(ContentTextParam, p2);
+		uIIntentCustom.SetParam(ComfirmButtonTextParam, p3);
+		uIIntentCustom.SetParam(CancelButtonTextParam, p4);
+		uIIntentCustom.SetParam(ActionOnConfirmParam, p5);
+		uIIntentCustom.SetParam(ActionOnCancelParam, p6);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as DialogSkipBoxUITask;
 	}
 
@@ -100,16 +100,16 @@ public class DialogSkipBoxUITask(string _1) : UITask(_1)
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		GetParamFormIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		GetParamFormIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		GetParamFormIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		GetParamFormIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -124,16 +124,16 @@ public class DialogSkipBoxUITask(string _1) : UITask(_1)
 		ClearEvent();
 	}
 
-	private void GetParamFormIntent(UIIntentCustom _1)
+	private void GetParamFormIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_actionOnCancel = _1.GetClassParam<Action>(ActionOnCancelParam);
-			m_actionOnConfirm = _1.GetClassParam<Action>(ActionOnConfirmParam);
-			m_titleText = _1.GetClassParam<string>(TitleTextParam);
-			m_contentText = _1.GetClassParam<string>(ContentTextParam);
-			m_confirmButtonText = _1.GetClassParam<string>(ComfirmButtonTextParam);
-			m_cancelButtonText = _1.GetClassParam<string>(CancelButtonTextParam);
+			m_actionOnCancel = p1.GetClassParam<Action>(ActionOnCancelParam);
+			m_actionOnConfirm = p1.GetClassParam<Action>(ActionOnConfirmParam);
+			m_titleText = p1.GetClassParam<string>(TitleTextParam);
+			m_contentText = p1.GetClassParam<string>(ContentTextParam);
+			m_confirmButtonText = p1.GetClassParam<string>(ComfirmButtonTextParam);
+			m_cancelButtonText = p1.GetClassParam<string>(CancelButtonTextParam);
 		}
 	}
 
@@ -159,7 +159,7 @@ public class DialogSkipBoxUITask(string _1) : UITask(_1)
 		if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.SkipDialogue))
 		{
 			m_mainController.UpdateInfo(m_titleText, m_contentText, m_confirmButtonText, m_cancelButtonText);
-			PlayUIProcess(m_mainController.PanelShowHideUIProcessGet(_1: true));
+			PlayUIProcess(m_mainController.PanelShowHideUIProcessGet(p1: true));
 			return;
 		}
 		if (m_actionOnConfirm != null)
@@ -169,26 +169,26 @@ public class DialogSkipBoxUITask(string _1) : UITask(_1)
 		Pause();
 	}
 
-	private void OnCancelButtonClick(UIControllerBase _1)
+	private void OnCancelButtonClick(UIControllerBase p1)
 	{
 		if (m_actionOnCancel != null)
 		{
 			m_actionOnCancel();
 		}
-		MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.SkipDialogue, _1: true);
-		PlayUIProcess(m_mainController.PanelShowHideUIProcessGet(_1: false), _1: true, delegate
+		MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.SkipDialogue, p2: true);
+		PlayUIProcess(m_mainController.PanelShowHideUIProcessGet(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		if (m_actionOnConfirm != null)
 		{
 			m_actionOnConfirm();
 		}
-		PlayUIProcess(m_mainController.PanelShowHideUIProcessGet(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainController.PanelShowHideUIProcessGet(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});

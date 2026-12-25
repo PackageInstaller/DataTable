@@ -39,26 +39,26 @@ public class XuanYuanEventTreasureStoreItemUIController : UIControllerBase
 
 	public int m_eventId { get; private set; }
 
-	public void UpdateItem(int _1, int _1, int _1)
+	public void UpdateItem(int p1, int p2, int p3)
 	{
-		m_treasureId = _1;
-		m_towerId = _1;
-		m_eventId = _1;
+		m_treasureId = p3;
+		m_towerId = p1;
+		m_eventId = p2;
 		ConfigDataClimbTowerTreasureCardItemInfo configDataClimbTowerTreasureCardItemInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardItemInfo(m_treasureId);
 		ConfigDataClimbTowerTreasureCardInfo configDataClimbTowerTreasureCardInfo = ((configDataClimbTowerTreasureCardItemInfo != null) ? ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardInfo(configDataClimbTowerTreasureCardItemInfo.TreasureCardId) : null);
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024GpD(p1) : null);
 		if (configDataClimbTowerTreasureCardItemInfo != null && configDataClimbTowerTreasureCardInfo != null && climbTowerGame != null)
 		{
-			m_itemName.text = ConfigDataUtils._0024MGb(configDataClimbTowerTreasureCardInfo.NameStrKey);
+			m_itemName.text = ConfigDataUtils._0024Shb(configDataClimbTowerTreasureCardInfo.NameStrKey);
 			m_itemIcon.sprite = AssetUtility.GetSprite(configDataClimbTowerTreasureCardInfo.Icon);
-			m_moneyTxt.text = ClimbTowerDifficultyHelper._0024LGb(climbTowerGame.GetDifficulty(), _1, configDataClimbTowerTreasureCardItemInfo.NormalPrice).ToString();
+			m_moneyTxt.text = ClimbTowerDifficultyHelper._0024Rhb(climbTowerGame.GetDifficulty(), p2, configDataClimbTowerTreasureCardItemInfo.NormalPrice).ToString();
 			UIUtility.SetItemIcon(m_moneyIcon, (int)configDataClimbTowerTreasureCardItemInfo.CurrencyType, ItemType.ItemType_Currency);
 			if (configDataClimbTowerTreasureCardInfo.Rarity > 0 && configDataClimbTowerTreasureCardInfo.Rarity <= ConstDefine.StoreItemRarityBg.Length - 1)
 			{
-				m_qualityImage.SetActiveSafely(_1: true);
+				m_qualityImage.SetActiveSafely(p2: true);
 				m_qualityImage.SetSpriteSafely(AssetUtility.GetSprite(ConstDefine.StoreItemRarityBg[configDataClimbTowerTreasureCardInfo.Rarity]));
 			}
-			if (XuanYuanSwordTowerEvents.IsTreasureSeldout(_1, _1, configDataClimbTowerTreasureCardItemInfo.ID))
+			if (XuanYuanSwordTowerEvents.IsTreasureSeldout(p1, p2, configDataClimbTowerTreasureCardItemInfo.ID))
 			{
 				m_stateCtrl.SetToUIStateExtra("Seldout");
 			}

@@ -9,7 +9,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class LevelUITask(string _1) : UITask(_1)
+public class LevelUITask(string p1) : UITask(p1)
 {
 	private LevelUIController m_mainCtrl;
 
@@ -38,10 +38,10 @@ public class LevelUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		Singleton<HappeningManager>.Instance.Happening.Clear();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void UpdateView()
@@ -50,21 +50,21 @@ public class LevelUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		bool flag = uIIntentCustom.TryGetParam("ShowLevelId", out var );
+		bool flag = uIIntentCustom.TryGetParam("ShowLevelId", out var p);
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			if (flag && (int) != 0)
+			if (flag && (int)p != 0)
 			{
-				int num = (int);
-				m_mainCtrl.ShowSelectByLevelId(num);
-				UIProcess uIProcess = m_mainCtrl.CreatePrepareUIProcess(_1: false);
-				PlayUIProcess(uIProcess);
+				int p2 = (int)p;
+				m_mainCtrl.ShowSelectByLevelId(p2);
+				UIProcess p3 = m_mainCtrl.CreatePrepareUIProcess(p1: false);
+				PlayUIProcess(p3);
 			}
 			else
 			{
 				m_mainCtrl.ShowTypeUI();
-				UIProcess uIProcess2 = m_mainCtrl.CreatePrepareUIProcess();
-				PlayUIProcess(uIProcess2);
+				UIProcess p4 = m_mainCtrl.CreatePrepareUIProcess();
+				PlayUIProcess(p4);
 			}
 		}
 	}
@@ -86,35 +86,35 @@ public class LevelUITask(string _1) : UITask(_1)
 		{
 			m_mainCtrl.SetButtonClickListener("m_backButton", OnBackButtonClick);
 			m_mainCtrl.SetButtonClickListener("m_selectBackButton", OnBackSelectButttonClick);
-			m_mainCtrl.SetButtonClickListener("m_levelItem0", delegate
+			m_mainCtrl.SetButtonClickListener("m_levelItem0", (UIControllerBase p1) =>
 			{
 				OnLevelTypeItem(1);
 			});
-			m_mainCtrl.SetButtonClickListener("m_levelItem1", delegate
+			m_mainCtrl.SetButtonClickListener("m_levelItem1", (UIControllerBase p1) =>
 			{
 				OnLevelTypeItem(2);
 			});
-			m_mainCtrl.SetButtonClickListener("m_levelItem2", delegate
+			m_mainCtrl.SetButtonClickListener("m_levelItem2", (UIControllerBase p1) =>
 			{
 				OnLevelTypeItem(3);
 			});
-			m_mainCtrl.SetButtonClickListener("m_levelItem3", delegate
+			m_mainCtrl.SetButtonClickListener("m_levelItem3", (UIControllerBase p1) =>
 			{
 				OnLevelTypeItem(4);
 			});
-			m_mainCtrl.SetButtonClickListener("m_levelItem4", delegate
+			m_mainCtrl.SetButtonClickListener("m_levelItem4", (UIControllerBase p1) =>
 			{
 				OnLevelTypeItem(5);
 			});
-			m_mainCtrl.SetButtonClickListener("m_levelItem5", delegate
+			m_mainCtrl.SetButtonClickListener("m_levelItem5", (UIControllerBase p1) =>
 			{
 				OnLevelTypeItem(6);
 			});
-			m_mainCtrl.SetButtonClickListener("m_levelItem6", delegate
+			m_mainCtrl.SetButtonClickListener("m_levelItem6", (UIControllerBase p1) =>
 			{
 				OnLevelTypeItem(7);
 			});
-			m_mainCtrl.SetButtonClickListener("m_levelItem7", delegate
+			m_mainCtrl.SetButtonClickListener("m_levelItem7", (UIControllerBase p1) =>
 			{
 				OnLevelTypeItem(8);
 			});
@@ -128,34 +128,34 @@ public class LevelUITask(string _1) : UITask(_1)
 		UIUtility.SetLayerProperty(MainLayer, 100);
 	}
 
-	public static LevelUITask StartLevelUITask(int _1 = 0)
+	public static LevelUITask StartLevelUITask(int p1 = 0)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(LevelUITask).Name);
-		uIIntentCustom.SetParam("ShowLevelId", _1);
+		uIIntentCustom.SetParam("ShowLevelId", p1);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as LevelUITask;
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Stop();
 	}
 
-	private void OnBackSelectButttonClick(UIControllerBase _1)
+	private void OnBackSelectButttonClick(UIControllerBase p1)
 	{
 		m_mainCtrl.ShowTypeUI();
-		UIProcess uIProcess = m_mainCtrl.CreatePrepareUIProcess();
-		PlayUIProcess(uIProcess);
+		UIProcess p2 = m_mainCtrl.CreatePrepareUIProcess();
+		PlayUIProcess(p2);
 	}
 
-	private void OnLevelTypeItem(int _1)
+	private void OnLevelTypeItem(int p1)
 	{
-		ConfigDataBattleLevelGroupInfo configDataBattleLevelGroupInfo = ConfigDataLoader.Instance.GetConfigDataBattleLevelGroupInfo(_1);
+		ConfigDataBattleLevelGroupInfo configDataBattleLevelGroupInfo = ConfigDataLoader.Instance.GetConfigDataBattleLevelGroupInfo(p1);
 		Dictionary<int, ConfigDataBattleLevelGroupInfo> allConfigDataBattleLevelGroupInfo = ConfigDataLoader.Instance.GetAllConfigDataBattleLevelGroupInfo();
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataBattleLevelGroupInfo> item in allConfigDataBattleLevelGroupInfo)
 		{
 			num++;
-			if (num == _1)
+			if (num == p1)
 			{
 				configDataBattleLevelGroupInfo = item.Value;
 				break;
@@ -164,23 +164,23 @@ public class LevelUITask(string _1) : UITask(_1)
 		if (configDataBattleLevelGroupInfo != null)
 		{
 			m_mainCtrl.ShowSelectList(configDataBattleLevelGroupInfo.GroupType);
-			UIProcess uIProcess = m_mainCtrl.CreatePrepareUIProcess(_1: false);
-			PlayUIProcess(uIProcess);
+			UIProcess p2 = m_mainCtrl.CreatePrepareUIProcess(p1: false);
+			PlayUIProcess(p2);
 		}
 	}
 
-	private void SelectBattleLevel(ConfigDataBattleLevelInfo _1)
+	private void SelectBattleLevel(ConfigDataBattleLevelInfo p1)
 	{
-		LevelDesUITask.StartTask(_1, null);
+		LevelDesUITask.StartTask(p1, null);
 	}
 
 	private void RegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024QNb<ConfigDataBattleLevelInfo>(EventID.LevelUI_OnItemClick, SelectBattleLevel);
+		Singleton<EventManager>.Instance._0024Wob<ConfigDataBattleLevelInfo>(EventID.LevelUI_OnItemClick, SelectBattleLevel);
 	}
 
 	private void UnRegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024tNb<ConfigDataBattleLevelInfo>(EventID.LevelUI_OnItemClick, SelectBattleLevel);
+		Singleton<EventManager>.Instance._0024zob<ConfigDataBattleLevelInfo>(EventID.LevelUI_OnItemClick, SelectBattleLevel);
 	}
 }

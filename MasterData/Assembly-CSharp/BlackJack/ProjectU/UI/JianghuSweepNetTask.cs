@@ -23,10 +23,10 @@ public class JianghuSweepNetTask : NetWorkTaskBase
 		{
 			bool flag = false;
 			List<ItemInfo> list = new List<ItemInfo>();
-			UIUtility.AddItemInfoToListByDropGroup(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CliqueAccumulateSweepRewardDropId), list);
+			UIUtility.AddItemInfoToListByDropGroup(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_CliqueAccumulateSweepRewardDropId), list);
 			foreach (ItemInfo itemInfo in list)
 			{
-				if (RewardList.Find((BagItem bagItem) => bagItem.m_itemId == itemInfo.ItemId) != null)
+				if (RewardList.Find((BagItem p1) => p1.m_itemId == itemInfo.ItemId) != null)
 				{
 					flag = true;
 				}
@@ -37,10 +37,10 @@ public class JianghuSweepNetTask : NetWorkTaskBase
 
 	public List<BagItem> RewardList { get; set; }
 
-	public JianghuSweepNetTask(int _1, int _1)
+	public JianghuSweepNetTask(int p1, int p2)
 	{
-		m_cliqueType = _1;
-		m_materialIndex = _1;
+		m_cliqueType = p1;
+		m_materialIndex = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -60,11 +60,11 @@ public class JianghuSweepNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSweepCliqueChallengeLevelAck -= OnSweepAck;
 	}
 
-	private void OnSweepAck(int _1, bool _1, IEnumerable<BagItem> _1)
+	private void OnSweepAck(int p1, bool p2, IEnumerable<BagItem> p3)
 	{
-		Result = _1;
-		m_isBigSuccess = _1;
-		RewardList = new List<BagItem>(_1);
+		Result = p1;
+		m_isBigSuccess = p2;
+		RewardList = new List<BagItem>(p3);
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

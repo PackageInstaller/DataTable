@@ -9,9 +9,9 @@ public class StoreSendRefreshNetTask : NetWorkTaskBase
 {
 	private StoreId m_StoreId;
 
-	public StoreSendRefreshNetTask(StoreId _1)
+	public StoreSendRefreshNetTask(StoreId p1)
 	{
-		m_StoreId = _1;
+		m_StoreId = p1;
 		m_autoRetry = false;
 	}
 
@@ -30,9 +30,9 @@ public class StoreSendRefreshNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnRandStoreRefreshAck(int _1, RandomStore _1)
+	private void OnRandStoreRefreshAck(int p1, RandomStore p2)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

@@ -4,24 +4,24 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorCompStarCrystalPropertiesProvider : ActorCompPropertiesProvider
 {
-	private readonly CharacterStarCrystalPropertiesProvider _0024CK;
+	private readonly CharacterStarCrystalPropertiesProvider _0024dK;
 
-	public ActorCompStarCrystalPropertiesProvider(ICommonActorCompOwner _1, Dictionary<int, int> _1)
-		: base(_1)
+	public ActorCompStarCrystalPropertiesProvider(ICommonActorCompOwner p1, Dictionary<int, int> p2)
+		: base(p1)
 	{
-		int num = _1._0024SGd()._0024MIC();
-		_0024CK = new CharacterStarCrystalPropertiesProvider(num, _1);
-		_0024pV(_0024CK);
+		int p3 = p1._0024UHd()._0024IJC();
+		_0024dK = new CharacterStarCrystalPropertiesProvider(p3, p2);
+		_0024QV(_0024dK);
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		_0024CK._0024cbb();
+		_0024dK._0024hBb();
 		return true;
 	}
 
-	public void _0024zV()
+	public void _0024Aw()
 	{
-		_0024CK._0024Cbb();
+		_0024dK._0024HBb();
 	}
 }

@@ -5,113 +5,113 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class BossChallengeExDataContainerBase : IBossChallengeExDataContainerBase
 {
-	private BossChallengeExDataSectionBase _0024KRb;
+	private BossChallengeExDataSectionBase _0024hsb;
 
-	public virtual void _0024YeD(BossChallengeExDataSectionBase _1)
+	public virtual void _0024AFD(BossChallengeExDataSectionBase p1)
 	{
-		_0024KRb = _1;
+		_0024hsb = p1;
 	}
 
-	public BossChallengeExEntryInfo _0024YTe(int _1)
+	public BossChallengeExEntryInfo _0024Nve(int p1)
 	{
-		return _0024KRb._0024cUc(_1);
+		return _0024hsb._0024xvc(p1);
 	}
 
-	public IEnumerable<BossChallengeExEntryInfo> _0024zTe()
+	public IEnumerable<BossChallengeExEntryInfo> _0024ove()
 	{
-		return _0024KRb._0024CUc();
+		return _0024hsb._0024Xvc();
 	}
 
-	public void _0024ZTe(int _1, BossChallengeExResultInfo _1, bool _1)
+	public void _0024Ove(int p1, BossChallengeExResultInfo p2, bool p3)
 	{
-		BossChallengeExEntryInfo bossChallengeExEntryInfo = _0024YTe(_1);
+		BossChallengeExEntryInfo bossChallengeExEntryInfo = _0024Nve(p1);
 		if (bossChallengeExEntryInfo != null)
 		{
-			if (_1)
+			if (p3)
 			{
-				bossChallengeExEntryInfo.ChallengeBestResult = _1;
-				_0024KRb._0024AUc(_1);
+				bossChallengeExEntryInfo.ChallengeBestResult = p2;
+				_0024hsb._0024Vvc(p1);
 			}
 			else
 			{
-				bossChallengeExEntryInfo.NormalBestResult = _1;
+				bossChallengeExEntryInfo.NormalBestResult = p2;
 			}
-			_0024KRb._0024uGd();
+			_0024hsb._0024wHd();
 		}
 	}
 
-	public BossChallengeExLevelInfo _0024aue(int _1, int _1)
+	public BossChallengeExLevelInfo _0024pve(int p1, int p2)
 	{
-		BossChallengeExEntryInfo bossChallengeExEntryInfo = _0024KRb._0024cUc(_1);
+		BossChallengeExEntryInfo bossChallengeExEntryInfo = _0024hsb._0024xvc(p1);
 		if (bossChallengeExEntryInfo == null)
 		{
 			return null;
 		}
-		if (!bossChallengeExEntryInfo.LevelInfos.TryGetValue(_1, out var value))
+		if (!bossChallengeExEntryInfo.LevelInfos.TryGetValue(p2, out var value))
 		{
 			return null;
 		}
 		return value;
 	}
 
-	public bool _0024Aue(int _1, int _1)
+	public bool _0024Pve(int p1, int p2)
 	{
-		BossChallengeExEntryInfo bossChallengeExEntryInfo = _0024KRb._0024cUc(_1);
+		BossChallengeExEntryInfo bossChallengeExEntryInfo = _0024hsb._0024xvc(p1);
 		if (bossChallengeExEntryInfo == null)
 		{
 			return false;
 		}
-		if (!bossChallengeExEntryInfo.LevelInfos.TryGetValue(_1, out var value))
+		if (!bossChallengeExEntryInfo.LevelInfos.TryGetValue(p2, out var value))
 		{
 			return false;
 		}
 		return value.State == BossChallengeExLevelSate.New;
 	}
 
-	public void _0024bue(int _1, int _1, int? _1 = null, IEnumerable<CharSimpleInfo> _1 = null)
+	public void _0024qve(int p1, int p2, int? p3 = null, IEnumerable<CharSimpleInfo> p4 = null)
 	{
-		BossChallengeExEntryInfo bossChallengeExEntryInfo = _0024KRb._0024cUc(_1);
-		if (bossChallengeExEntryInfo == null || !bossChallengeExEntryInfo.LevelInfos.TryGetValue(_1, out var value))
+		BossChallengeExEntryInfo bossChallengeExEntryInfo = _0024hsb._0024xvc(p1);
+		if (bossChallengeExEntryInfo == null || !bossChallengeExEntryInfo.LevelInfos.TryGetValue(p2, out var value))
 		{
 			return;
 		}
 		value.State = BossChallengeExLevelSate.Cleared;
-		if (_1.HasValue)
+		if (p3.HasValue)
 		{
-			value.RoundNum = _1.Value;
+			value.RoundNum = p3.Value;
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
 			value.UsedCharSimpleInfos.Clear();
-			foreach (CharSimpleInfo item in _1)
+			foreach (CharSimpleInfo item in p4)
 			{
 				value.UsedCharSimpleInfos.Add(item);
 			}
 		}
-		_0024KRb._0024uGd();
+		_0024hsb._0024wHd();
 	}
 
-	public void _0024Bue(int _1, int _1)
+	public void _0024Qve(int p1, int p2)
 	{
-		BossChallengeExEntryInfo bossChallengeExEntryInfo = _0024KRb._0024cUc(_1);
-		if (bossChallengeExEntryInfo != null && bossChallengeExEntryInfo.LevelInfos.TryGetValue(_1, out var value))
+		BossChallengeExEntryInfo bossChallengeExEntryInfo = _0024hsb._0024xvc(p1);
+		if (bossChallengeExEntryInfo != null && bossChallengeExEntryInfo.LevelInfos.TryGetValue(p2, out var value))
 		{
-			value._0024Kfb();
-			_0024KRb._0024uGd();
+			value._0024QFb();
+			_0024hsb._0024wHd();
 		}
 	}
 
-	public List<int> _0024cue(int _1, List<int> _1)
+	public List<int> _0024rve(int p1, List<int> p2)
 	{
 		List<int> list = new List<int>();
-		BossChallengeExEntryInfo bossChallengeExEntryInfo = _0024KRb._0024cUc(_1);
+		BossChallengeExEntryInfo bossChallengeExEntryInfo = _0024hsb._0024xvc(p1);
 		if (bossChallengeExEntryInfo == null)
 		{
 			return list;
 		}
 		foreach (BossChallengeExLevelInfo value in bossChallengeExEntryInfo.LevelInfos.Values)
 		{
-			if (_1.Contains(value.Id))
+			if (p2.Contains(value.Id))
 			{
 				continue;
 			}
@@ -123,35 +123,35 @@ public class BossChallengeExDataContainerBase : IBossChallengeExDataContainerBas
 		return list;
 	}
 
-	public void _0024Cue(int _1, int _1 = 1)
+	public void _0024Rve(int p1, int p2 = 1)
 	{
-		BossChallengeExEntryInfo bossChallengeExEntryInfo = _0024KRb._0024cUc(_1);
+		BossChallengeExEntryInfo bossChallengeExEntryInfo = _0024hsb._0024xvc(p1);
 		if (bossChallengeExEntryInfo != null)
 		{
-			bossChallengeExEntryInfo.SweepTimes += _1;
-			_0024KRb._0024uGd();
+			bossChallengeExEntryInfo.SweepTimes += p2;
+			_0024hsb._0024wHd();
 		}
 	}
 
-	public void _0024due()
+	public void _0024sve()
 	{
-		foreach (BossChallengeExEntryInfo item in _0024KRb._0024CUc())
+		foreach (BossChallengeExEntryInfo item in _0024hsb._0024Xvc())
 		{
 			item.SweepTimes = 0;
 		}
-		_0024KRb._0024uGd();
+		_0024hsb._0024wHd();
 	}
 
-	public List<int> _0024Due(ActorSign _1, int _1 = -1)
+	public List<int> _0024Sve(ActorSign p1, int p2 = -1)
 	{
 		List<int> list = new List<int>();
-		if (!_0024KRb.SignFormationInfos.TryGetValue(_1, out var value))
+		if (!_0024hsb.SignFormationInfos.TryGetValue(p1, out var value))
 		{
 			return list;
 		}
 		foreach (KeyValuePair<int, List<int>> indexFormationInfo in value.IndexFormationInfos)
 		{
-			if ((_1 == -1 || _1 != indexFormationInfo.Key) && indexFormationInfo.Value != null)
+			if ((p2 == -1 || p2 != indexFormationInfo.Key) && indexFormationInfo.Value != null)
 			{
 				list.AddRange(indexFormationInfo.Value);
 			}
@@ -159,14 +159,14 @@ public class BossChallengeExDataContainerBase : IBossChallengeExDataContainerBas
 		return list;
 	}
 
-	public List<int> _0024eue(ActorSign _1, int _1)
+	public List<int> _0024tve(ActorSign p1, int p2)
 	{
 		List<int> list = new List<int>();
-		if (!_0024KRb.SignFormationInfos.TryGetValue(_1, out var value))
+		if (!_0024hsb.SignFormationInfos.TryGetValue(p1, out var value))
 		{
 			return list;
 		}
-		if (!value.IndexFormationInfos.TryGetValue(_1, out var value2))
+		if (!value.IndexFormationInfos.TryGetValue(p2, out var value2))
 		{
 			return list;
 		}
@@ -177,29 +177,29 @@ public class BossChallengeExDataContainerBase : IBossChallengeExDataContainerBas
 		return list;
 	}
 
-	public void _0024Eue(ActorSign _1, int _1, bool _1, bool _1, List<int> _1)
+	public void _0024Tve(ActorSign p1, int p2, bool p3, bool p4, List<int> p5)
 	{
-		if (_1 == ActorSign.ActorSign_None || _1 == null || _1 < 0)
+		if (p1 == ActorSign.ActorSign_None || p5 == null || p2 < 0)
 		{
 			return;
 		}
-		if (!_0024KRb.SignFormationInfos.TryGetValue(_1, out var value))
+		if (!_0024hsb.SignFormationInfos.TryGetValue(p1, out var value))
 		{
 			value = new BossChallengeExSignFormationInfo();
-			_0024KRb.SignFormationInfos.set_Item(_1, value);
+			_0024hsb.SignFormationInfos.set_Item(p1, value);
 		}
-		if (!value.IndexFormationInfos.TryGetValue(_1, out var value2))
+		if (!value.IndexFormationInfos.TryGetValue(p2, out var value2))
 		{
 			value2 = new List<int>();
-			value.IndexFormationInfos.set_Item(_1, value2);
+			value.IndexFormationInfos.set_Item(p2, value2);
 		}
-		if (_1 & _1)
+		if (p3 & p4)
 		{
 			value2.Clear();
 		}
-		foreach (int item in _1)
+		foreach (int item in p5)
 		{
-			if (_1)
+			if (p3)
 			{
 				if (!value2.Contains(item))
 				{
@@ -211,19 +211,19 @@ public class BossChallengeExDataContainerBase : IBossChallengeExDataContainerBas
 				value2.Remove(item);
 			}
 		}
-		_0024KRb._0024uGd();
+		_0024hsb._0024wHd();
 	}
 
-	public void _0024fue(ActorSign _1, int _1, List<int> _1)
+	public void _0024uve(ActorSign p1, int p2, List<int> p3)
 	{
-		if (_1 == ActorSign.ActorSign_None || _1 < 0 || _1 == null)
+		if (p1 == ActorSign.ActorSign_None || p2 < 0 || p3 == null)
 		{
 			return;
 		}
-		_0024Eue(_1, _1, _1: true, _1: true, _1);
-		foreach (KeyValuePair<int, List<int>> indexFormationInfo in _0024KRb.SignFormationInfos.get_Item(_1).IndexFormationInfos)
+		_0024Tve(p1, p2, p3: true, p4: true, p3);
+		foreach (KeyValuePair<int, List<int>> indexFormationInfo in _0024hsb.SignFormationInfos.get_Item(p1).IndexFormationInfos)
 		{
-			if (indexFormationInfo.Key == _1)
+			if (indexFormationInfo.Key == p2)
 			{
 				continue;
 			}
@@ -232,28 +232,28 @@ public class BossChallengeExDataContainerBase : IBossChallengeExDataContainerBas
 			{
 				continue;
 			}
-			foreach (int item in _1)
+			foreach (int item in p3)
 			{
 				value.Remove(item);
 			}
 		}
-		_0024KRb._0024uGd();
+		_0024hsb._0024wHd();
 	}
 
-	public void _0024Fue(ActorSign _1, List<int> _1)
+	public void _0024Uve(ActorSign p1, List<int> p2)
 	{
-		if (_1 == ActorSign.ActorSign_None || _1 == null || !_0024KRb.SignFormationInfos.TryGetValue(_1, out var value))
+		if (p1 == ActorSign.ActorSign_None || p2 == null || !_0024hsb.SignFormationInfos.TryGetValue(p1, out var value))
 		{
 			return;
 		}
 		foreach (KeyValuePair<int, List<int>> indexFormationInfo in value.IndexFormationInfos)
 		{
 			int key = indexFormationInfo.Key;
-			if (_1.Contains(key))
+			if (p2.Contains(key))
 			{
 				indexFormationInfo.Value.Clear();
 			}
 		}
-		_0024KRb._0024uGd();
+		_0024hsb._0024wHd();
 	}
 }

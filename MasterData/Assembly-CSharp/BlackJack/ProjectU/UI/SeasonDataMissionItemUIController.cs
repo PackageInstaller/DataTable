@@ -76,14 +76,14 @@ public class SeasonDataMissionItemUIController : UIControllerBase
 		});
 	}
 
-	public void FillInfo(int _1, int _1, int _1)
+	public void FillInfo(int p1, int p2, int p3)
 	{
-		ConfigDataPeakArenaCharEliteTaskInfo configDataPeakArenaCharEliteTaskInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaCharEliteTaskInfo(_1);
+		ConfigDataPeakArenaCharEliteTaskInfo configDataPeakArenaCharEliteTaskInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaCharEliteTaskInfo(p1);
 		m_missionDesc.SetTextSafely(configDataPeakArenaCharEliteTaskInfo.Descript);
 		m_decorateValue1.SetTextSafely(configDataPeakArenaCharEliteTaskInfo.TargetNum.ElementAtOrDefault(0));
 		m_decorateValue2.SetTextSafely(configDataPeakArenaCharEliteTaskInfo.TargetNum.ElementAtOrDefault(1));
 		m_decorateValue3.SetTextSafely(configDataPeakArenaCharEliteTaskInfo.TargetNum.ElementAtOrDefault(2));
-		int num = GameStaticVar.gamePlayer._0024iXD(_1)?._0024Akb(configDataPeakArenaCharEliteTaskInfo.TaskType) ?? 0;
+		int num = GameStaticVar.gamePlayer._0024kYD(p2)?._0024GKb(configDataPeakArenaCharEliteTaskInfo.TaskType) ?? 0;
 		int count = configDataPeakArenaCharEliteTaskInfo.TargetNum.Count;
 		RectTransform rectTransform = m_progressBar.rectTransform;
 		float width = rectTransform.rect.width;
@@ -141,7 +141,7 @@ public class SeasonDataMissionItemUIController : UIControllerBase
 		m_decorateItem1State.SetToUIStateExtra((num >= configDataPeakArenaCharEliteTaskInfo.TargetNum.ElementAtOrDefault(0)) ? "Got" : "Normal");
 		m_decorateItem2State.SetToUIStateExtra((num >= configDataPeakArenaCharEliteTaskInfo.TargetNum.ElementAtOrDefault(1)) ? "Got" : "Normal");
 		m_decorateItem3State.SetToUIStateExtra((num >= configDataPeakArenaCharEliteTaskInfo.TargetNum.ElementAtOrDefault(2)) ? "Got" : "Normal");
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p3);
 		if (configDataItemInfo == null)
 		{
 			return;
@@ -161,9 +161,9 @@ public class SeasonDataMissionItemUIController : UIControllerBase
 		decorateIcon.sprite = sprite3;
 	}
 
-	private void OnDecorateBtnClick(int _1)
+	private void OnDecorateBtnClick(int p1)
 	{
-		PreviewRewardUITask.StartUITask(null, m_rewardItems.get_Item(_1));
-		ActionOnItemClick?.Invoke(_1);
+		PreviewRewardUITask.StartUITask(null, m_rewardItems.get_Item(p1));
+		ActionOnItemClick?.Invoke(p1);
 	}
 }

@@ -33,28 +33,28 @@ public class BuyChallengeTicketUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		ClosePanel(_1: true);
+		ClosePanel(p1: true);
 		SetButtonClickListener("m_closeButton", OnCloseButtonClick);
 	}
 
 	public void UpdateAndShowBuyInfo()
 	{
-		ConfigDataArenaTicketPriceInfo configDataArenaTicketPriceInfo = m_playerContext.GamePlayer._0024TGD();
-		ArenaPlayerInfo arenaPlayerInfo = m_playerContext.GamePlayer._0024jGD();
+		ConfigDataArenaTicketPriceInfo configDataArenaTicketPriceInfo = m_playerContext.GamePlayer._0024VHD();
+		ArenaPlayerInfo arenaPlayerInfo = m_playerContext.GamePlayer._0024lHD();
 		m_priceText.text = configDataArenaTicketPriceInfo.Price.ToString();
 		m_countText.text = configDataArenaTicketPriceInfo.Count.ToString();
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaTicketBuyNums);
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ArenaTicketBuyNums);
 		m_leftBuyTicketCountText.text = $"{num - arenaPlayerInfo.BoughtTicketTimes}次";
 		m_mainUIState.SetToUIStateExtra("Show");
 	}
 
-	public void ClosePanel(bool _1 = false)
+	public void ClosePanel(bool p1 = false)
 	{
-		m_mainUIState.SetToUIStateExtra("Close", _1);
+		m_mainUIState.SetToUIStateExtra("Close", p1);
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
-		ClosePanel(_1: true);
+		ClosePanel(p1: true);
 	}
 }

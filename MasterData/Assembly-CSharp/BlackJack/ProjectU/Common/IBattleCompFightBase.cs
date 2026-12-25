@@ -7,167 +7,169 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompFightBase : IBattleCompBase, IBattleFightBase, IBattleEventProcessor
 {
-	bool _0024GzC();
+	bool _0024Had();
 
-	bool _0024hzC();
+	bool _0024iad();
 
-	bool _0024HzC();
+	bool _0024Iad();
 
-	BattleTeamBase _0024MzC();
+	BattleTeamBase _0024Nad();
 
-	BattleActorBase _0024nzC();
+	BattleActorBase _0024oad();
 
-	void _0024NzC(BattleActorChar _1);
+	void _0024Oad(BattleActorChar p1);
 
-	void _0024kYC(BattleActorChar _1, ActorSkillBase _1, DamageInfo _1, bool _1, bool _1);
+	void _0024lZC(BattleActorChar p1, ActorSkillBase p2, DamageInfo p3, bool p4, bool p5);
 
-	void _0024iZC(BattleViewProcessType _1);
+	void _0024jAd(BattleViewProcessType p1);
 
-	void _0024IZC(FightCmd _1);
+	void _0024JAd(FightCmd p1);
 
-	void _0024jZC(int _1);
+	void _0024kAd(int p1);
 
-	BattleActorChar _0024JZC();
+	BattleActorChar _0024KAd();
 
-	bool _0024kZC(ControllerId _1, int _1, out int _1);
+	bool _0024lAd(ControllerId p1, int p2, out int p3);
 
-	bool _0024KZC(ControllerId _1, int _1);
+	bool _0024LAd(ControllerId p1, int p2);
 
-	bool _0024lZC(ControllerId _1, int _1);
+	bool _0024mAd(ControllerId p1, int p2);
 
-	bool _0024LZC(ControllerId _1, int _1, Grid2D _1);
+	bool _0024MAd(ControllerId p1, int p2, Grid2D p3);
 
-	bool _0024mZC(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, Grid2D _1, out int _1, List<int> _1 = null, bool _1 = false);
+	bool _0024nAd(ControllerId p1, int p2, int p3, Grid2D p4, Grid2D p5, Grid2D p6, out int p7, List<int> p8 = null, bool p9 = false);
 
-	bool _0024MZC(ControllerId _1, int _1, Grid2D _1, out int _1);
+	bool _0024NAd(ControllerId p1, int p2, Grid2D p3, out int p4);
 
-	bool _0024nZC(ControllerId _1, int _1, Grid2D _1, bool _1, out int _1);
+	bool _0024oAd(ControllerId p1, int p2, Grid2D p3, bool p4, out int p5);
 
-	bool _0024NZC(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, out int _1);
+	bool _0024OAd(ControllerId p1, int p2, int p3, Grid2D p4, Grid2D p5, out int p6);
 
-	bool _0024oZC(ControllerId _1, out int _1);
+	bool _0024pAd(ControllerId p1, out int p2);
 
-	void _0024OZC(ControllerId _1, bool _1);
+	void _0024PAd(ControllerId p1, bool p2);
 
-	bool _0024SyC(ControllerId _1, GiveUpType _1, out int _1);
+	bool _0024TzC(ControllerId p1, GiveUpType p2, out int p3);
 
-	bool _0024pZC(ControllerId _1, int _1, Grid2D _1, out int _1);
+	bool _0024qAd(ControllerId p1, int p2, Grid2D p3, out int p4);
 
-	bool _0024YYC(ControllerId _1, int _1, int _1, Grid2D _1, Grid2D _1, out int _1);
+	bool _0024ZZC(ControllerId p1, int p2, int p3, Grid2D p4, Grid2D p5, out int p6);
 
-	bool _0024zYC(ControllerId _1, int _1, out int _1);
+	bool _0024aad(ControllerId p1, int p2, out int p3);
 
-	bool _0024ZYC(ControllerId _1, int _1, Grid2D _1, Grid2D _1, out int _1);
+	bool _0024Aad(ControllerId p1, int p2, Grid2D p3, Grid2D p4, out int p5);
 
-	bool _0024azC(ControllerId _1, int _1, out int _1);
+	bool _0024bad(ControllerId p1, int p2, out int p3);
 
-	bool _0024bzC(ControllerId _1, Grid2D _1, Grid2D _1, int _1, out int _1);
+	bool _0024cad(ControllerId p1, Grid2D p2, Grid2D p3, int p4, out int p5);
 
-	bool _0024VZC(ControllerId _1, string _1, out int _1);
+	bool _0024WAd(ControllerId p1, string p2, out int p3);
 
-	void _0024gzC();
+	void _0024had();
 
-	void _0024QAd(IEnumerator _1);
+	void _0024RBd(IEnumerator p1);
 
-	BattleActorChar _0024rAd();
+	BattleActorChar _0024sBd();
 
-	void _0024RAd(BattleActorChar _1);
+	void _0024SBd(BattleActorChar p1);
 
-	BattleActorChar _0024sAd();
+	BattleActorChar _0024tBd();
 
-	void _0024SAd(BattleActorChar _1);
+	void _0024TBd(BattleActorChar p1);
 
-	FightCtx _0024qzC();
+	FightCtx _0024rad();
 
-	MovePassThroughInfo _0024QzC();
+	MovePassThroughInfo _0024Rad();
 
-	BattleActorWeatherBuf _0024rzC();
+	BattleActorWeatherBuf _0024sad();
 
-	void _0024RzC(BattleActorWeatherBuf _1);
+	void _0024Sad(BattleActorWeatherBuf p1);
 
-	BattleActorEnclosureBuf _0024szC();
+	BattleActorEnclosureBuf _0024tad();
 
-	void _0024SzC(BattleActorEnclosureBuf _1);
+	void _0024Tad(BattleActorEnclosureBuf p1);
 
-	void _0024uzC(BattleActorBase _1, SkillTypeEnum _1, int _1, bool _1);
+	void _0024vad(BattleActorBase p1, SkillTypeEnum p2, int p3, bool p4);
 
-	void _0024UzC(BattleActorBase _1, CharacterEquipType _1, int _1);
+	void _0024Vad(BattleActorBase p1, CharacterEquipType p2, int p3);
 
-	void _0024vzC(BattleActorBase _1, CharacterEquipType _1);
+	void _0024wad(BattleActorBase p1, CharacterEquipType p2);
 
-	void _0024VzC(BattleActorBase _1);
+	void _0024Wad(BattleActorBase p1);
 
-	void _0024tzC(BattleActorChar _1);
+	void _0024uad(BattleActorChar p1);
 
-	void _0024TzC(BattleActorChar _1);
+	void _0024pFd(BattleActorChar p1);
 
-	void _0024wzC(BattleActorChar _1);
+	void _0024Uad(BattleActorChar p1);
 
-	void _0024WzC();
+	void _0024xad(BattleActorChar p1);
 
-	void _0024xzC();
+	void _0024Xad();
 
-	void _0024XzC();
+	void _0024yad();
 
-	void _0024yzC(ActorBufCreateAreaBySelfLocation _1);
+	void _0024Yad();
 
-	void _0024YzC(ActorBufCreateAreaBySelfLocation _1);
+	void _0024zad(ActorBufCreateAreaBySelfLocation p1);
 
-	void _0024zzC();
+	void _0024Zad(ActorBufCreateAreaBySelfLocation p1);
 
-	void _0024ZzC(BattleGrid _1, BattleGrid _1);
+	void _0024aAd();
 
-	void _0024AZC();
+	void _0024AAd(BattleGrid p1, BattleGrid p2);
 
-	void _0024aZC(int _1);
+	void _0024BAd();
 
-	void _0024vZC(BattleEvent _1);
+	void _0024bAd(int p1);
 
-	string _0024bZC();
+	void _0024wAd(BattleEvent p1);
 
-	void _0024BZC(string _1);
+	string _0024cAd();
 
-	bool _0024cZC(int _1, int _1, int _1, int _1, int _1, int _1, int _1, Dictionary<PropertiesId, Fix64> _1, out BattleActorBase _1, out int _1, BattleActorBase _1 = null, bool _1 = false, int _1 = 0);
+	void _0024CAd(string p1);
 
-	bool _0024CZC(CharInstanceInfo _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorBase _1 = null, Dictionary<PropertiesId, Fix64> _1 = null, bool _1 = false);
+	bool _0024dAd(int p1, int p2, int p3, int p4, int p5, int p6, int p7, Dictionary<PropertiesId, Fix64> p8, out BattleActorBase p9, out int p10, BattleActorBase p11 = null, bool p12 = false, int p13 = 0);
 
-	bool _0024DZC(int _1, int _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorChar _1, bool _1 = false, Dictionary<PropertiesId, Fix64> _1 = null);
+	bool _0024DAd(CharInstanceInfo p1, int p2, int p3, int p4, int p5, int p6, out BattleActorBase p7, out int p8, BattleActorBase p9 = null, Dictionary<PropertiesId, Fix64> p10 = null, bool p11 = false);
 
-	bool _0024eZC(int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1, BattleActorBase _1);
+	bool _0024EAd(int p1, int p2, int p3, int p4, int p5, int p6, int p7, int p8, out BattleActorBase p9, out int p10, BattleActorChar p11, bool p12 = false, Dictionary<PropertiesId, Fix64> p13 = null);
 
-	bool _0024fZC(BattleActorBase _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1);
+	bool _0024fAd(int p1, int p2, int p3, int p4, int p5, int p6, out BattleActorBase p7, out int p8, BattleActorBase p9);
 
-	bool _0024EZC(BattleActorBase _1, int _1, int _1, int _1, int _1, int _1, int _1, out BattleActorBase _1, out int _1);
+	bool _0024gAd(BattleActorBase p1, int p2, int p3, int p4, int p5, int p6, int p7, out BattleActorBase p8, out int p9);
 
-	bool _0024FZC(int _1, BattleTeamBase _1, Grid2D _1, out BattleActorBase _1, out int _1);
+	bool _0024FAd(BattleActorBase p1, int p2, int p3, int p4, int p5, int p6, int p7, out BattleActorBase p8, out int p9);
 
-	bool _0024sYC(BattleTeamBase _1, int _1, out int _1);
+	bool _0024GAd(int p1, BattleTeamBase p2, Grid2D p3, out BattleActorBase p4, out int p5);
 
-	SkillCastPreview _0024gZC();
+	bool _0024tZC(BattleTeamBase p1, int p2, out int p3);
 
-	void _0024GZC(SkillCastPreview _1);
+	SkillCastPreview _0024hAd();
 
-	bool _0024hZC();
+	void _0024HAd(SkillCastPreview p1);
 
-	bool _0024hYC();
+	bool _0024iAd();
 
-	bool _0024AzC();
+	bool _0024iZC();
 
-	ActorSkillBase _0024HZC();
+	bool _0024Bad();
 
-	Grid2D _0024SYC(BattleActorSouShenMonsterRefiner _1, BattleSouShenCard _1, List<Grid2D> _1);
+	ActorSkillBase _0024IAd();
 
-	Grid2D _0024tYC(BattleActorSouShenMonsterRefiner _1, IEnumerable<int> _1, List<Grid2D> _1);
+	Grid2D _0024TZC(BattleActorSouShenMonsterRefiner p1, BattleSouShenCard p2, List<Grid2D> p3);
 
-	void _0024HYC(int _1);
+	Grid2D _0024uZC(BattleActorSouShenMonsterRefiner p1, IEnumerable<int> p2, List<Grid2D> p3);
 
-	int _0024iYC(ControllerId _1);
+	void _0024IZC(int p1);
 
-	void _0024ezC(BattleEvent _1);
+	int _0024jZC(ControllerId p1);
 
-	bool _0024tAd(int _1);
+	void _0024fad(BattleEvent p1);
 
-	void _0024TAd(IBattleMapChangeObserver _1);
+	bool _0024uBd(int p1);
 
-	void _0024uAd(IBattleMapChangeObserver _1);
+	void _0024UBd(IBattleMapChangeObserver p1);
+
+	void _0024vBd(IBattleMapChangeObserver p1);
 }

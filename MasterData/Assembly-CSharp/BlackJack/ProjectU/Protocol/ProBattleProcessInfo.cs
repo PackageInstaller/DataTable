@@ -114,16 +114,16 @@ public sealed class ProBattleProcessInfo : IMessage<ProBattleProcessInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProBattleProcessInfo(ProBattleProcessInfo _1)
+	public ProBattleProcessInfo(ProBattleProcessInfo p1)
 		: this()
 	{
-		BattleType_ = _1.BattleType_;
-		Params_ = _1.Params_.Clone();
-		RandomSeed_ = _1.RandomSeed_;
-		ControllerId_ = _1.ControllerId_;
-		FriendAidBattleInfo_ = ((_1.FriendAidBattleInfo_ != null) ? _1.FriendAidBattleInfo_.Clone() : null);
-		BotGameAidBattleInfos_ = _1.BotGameAidBattleInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BattleType_ = p1.BattleType_;
+		Params_ = p1.Params_.Clone();
+		RandomSeed_ = p1.RandomSeed_;
+		ControllerId_ = p1.ControllerId_;
+		FriendAidBattleInfo_ = ((p1.FriendAidBattleInfo_ != null) ? p1.FriendAidBattleInfo_.Clone() : null);
+		BotGameAidBattleInfos_ = p1.BotGameAidBattleInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,47 +133,47 @@ public sealed class ProBattleProcessInfo : IMessage<ProBattleProcessInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBattleProcessInfo);
+		return Equals(p1 as ProBattleProcessInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBattleProcessInfo _1)
+	public bool Equals(ProBattleProcessInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (BattleType != _1.BattleType)
+		if (BattleType != p1.BattleType)
 		{
 			return false;
 		}
-		if (!Params_.Equals(_1.Params_))
+		if (!Params_.Equals(p1.Params_))
 		{
 			return false;
 		}
-		if (RandomSeed != _1.RandomSeed)
+		if (RandomSeed != p1.RandomSeed)
 		{
 			return false;
 		}
-		if (ControllerId != _1.ControllerId)
+		if (ControllerId != p1.ControllerId)
 		{
 			return false;
 		}
-		if (!object.Equals(FriendAidBattleInfo, _1.FriendAidBattleInfo))
+		if (!object.Equals(FriendAidBattleInfo, p1.FriendAidBattleInfo))
 		{
 			return false;
 		}
-		if (!BotGameAidBattleInfos_.Equals(_1.BotGameAidBattleInfos_))
+		if (!BotGameAidBattleInfos_.Equals(p1.BotGameAidBattleInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,33 +212,33 @@ public sealed class ProBattleProcessInfo : IMessage<ProBattleProcessInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BattleType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(BattleType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(BattleType);
 		}
-		Params_.WriteTo(_1, _repeated_Params_codec);
+		Params_.WriteTo(p1, _repeated_Params_codec);
 		if (RandomSeed != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RandomSeed);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RandomSeed);
 		}
 		if (ControllerId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ControllerId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ControllerId);
 		}
 		if (FriendAidBattleInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(FriendAidBattleInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(FriendAidBattleInfo);
 		}
-		BotGameAidBattleInfos_.WriteTo(_1, _repeated_BotGameAidBattleInfos_codec);
+		BotGameAidBattleInfos_.WriteTo(p1, _repeated_BotGameAidBattleInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,70 +272,70 @@ public sealed class ProBattleProcessInfo : IMessage<ProBattleProcessInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBattleProcessInfo _1)
+	public void MergeFrom(ProBattleProcessInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.BattleType != 0)
+		if (p1.BattleType != 0)
 		{
-			BattleType = _1.BattleType;
+			BattleType = p1.BattleType;
 		}
-		Params_.Add(_1.Params_);
-		if (_1.RandomSeed != 0)
+		Params_.Add(p1.Params_);
+		if (p1.RandomSeed != 0)
 		{
-			RandomSeed = _1.RandomSeed;
+			RandomSeed = p1.RandomSeed;
 		}
-		if (_1.ControllerId != 0)
+		if (p1.ControllerId != 0)
 		{
-			ControllerId = _1.ControllerId;
+			ControllerId = p1.ControllerId;
 		}
-		if (_1.FriendAidBattleInfo_ != null)
+		if (p1.FriendAidBattleInfo_ != null)
 		{
 			if (FriendAidBattleInfo_ == null)
 			{
 				FriendAidBattleInfo_ = new ProFriendAidBattleInfo();
 			}
-			FriendAidBattleInfo.MergeFrom(_1.FriendAidBattleInfo);
+			FriendAidBattleInfo.MergeFrom(p1.FriendAidBattleInfo);
 		}
-		BotGameAidBattleInfos_.Add(_1.BotGameAidBattleInfos_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		BotGameAidBattleInfos_.Add(p1.BotGameAidBattleInfos_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				BattleType = _1.ReadInt32();
+				BattleType = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				Params_.AddEntriesFrom(_1, _repeated_Params_codec);
+				Params_.AddEntriesFrom(p1, _repeated_Params_codec);
 				break;
 			case 24u:
-				RandomSeed = _1.ReadInt32();
+				RandomSeed = p1.ReadInt32();
 				break;
 			case 32u:
-				ControllerId = _1.ReadInt32();
+				ControllerId = p1.ReadInt32();
 				break;
 			case 42u:
 				if (FriendAidBattleInfo_ == null)
 				{
 					FriendAidBattleInfo_ = new ProFriendAidBattleInfo();
 				}
-				_1.ReadMessage(FriendAidBattleInfo_);
+				p1.ReadMessage(FriendAidBattleInfo_);
 				break;
 			case 50u:
-				BotGameAidBattleInfos_.AddEntriesFrom(_1, _repeated_BotGameAidBattleInfos_codec);
+				BotGameAidBattleInfos_.AddEntriesFrom(p1, _repeated_BotGameAidBattleInfos_codec);
 				break;
 			}
 		}

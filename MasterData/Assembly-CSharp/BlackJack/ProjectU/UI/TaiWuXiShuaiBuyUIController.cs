@@ -48,53 +48,53 @@ public sealed class TaiWuXiShuaiBuyUIController : UIControllerBase
 		EnsurePanelControllers();
 	}
 
-	public void UpdateInfo(int _1, IReadOnlyList<ConfigDataTaiWuXiShuaiToolInfo> _1, IReadOnlyDictionary<int, int> _1, IReadOnlyDictionary<int, bool> _1)
+	public void UpdateInfo(int p1, IReadOnlyList<ConfigDataTaiWuXiShuaiToolInfo> p2, IReadOnlyDictionary<int, int> p3, IReadOnlyDictionary<int, bool> p4)
 	{
 		EnsurePanelControllers();
-		RefreshCurrency(_1);
-		RefreshPanel(_1, 0, _1, _1, _1);
-		RefreshPanel(_1, 1, _1, _1, _1);
+		RefreshCurrency(p1);
+		RefreshPanel(p1, 0, p2, p3, p4);
+		RefreshPanel(p1, 1, p2, p3, p4);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
 		if (m_mainState == null)
 		{
 			return null;
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainState, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainState, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void SetPanelButtonClickListener(int _1, string _1, Action<UIControllerBase> _1)
+	public void SetPanelButtonClickListener(int p1, string p2, Action<UIControllerBase> p3)
 	{
-		TaiWuXiShuaiBuyPanelUIController panelController = GetPanelController(_1);
+		TaiWuXiShuaiBuyPanelUIController panelController = GetPanelController(p1);
 		if (panelController != null)
 		{
-			panelController.SetButtonClickListener(_1, _1);
+			panelController.SetButtonClickListener(p2, p3);
 		}
 	}
 
-	public void AddPanelInputValueChangedListener(int _1, UnityAction<string> _1)
+	public void AddPanelInputValueChangedListener(int p1, UnityAction<string> p2)
 	{
-		TaiWuXiShuaiBuyPanelUIController panelController = GetPanelController(_1);
+		TaiWuXiShuaiBuyPanelUIController panelController = GetPanelController(p1);
 		if (panelController != null)
 		{
-			panelController.AddInputValueChangedListener(_1);
+			panelController.AddInputValueChangedListener(p2);
 		}
 	}
 
-	public void RemovePanelInputValueChangedListener(int _1, UnityAction<string> _1)
+	public void RemovePanelInputValueChangedListener(int p1, UnityAction<string> p2)
 	{
-		TaiWuXiShuaiBuyPanelUIController panelController = GetPanelController(_1);
+		TaiWuXiShuaiBuyPanelUIController panelController = GetPanelController(p1);
 		if (panelController != null)
 		{
-			panelController.RemoveInputValueChangedListener(_1);
+			panelController.RemoveInputValueChangedListener(p2);
 		}
 	}
 
-	public string GetPanelInputText(int _1)
+	public string GetPanelInputText(int p1)
 	{
-		TaiWuXiShuaiBuyPanelUIController panelController = GetPanelController(_1);
+		TaiWuXiShuaiBuyPanelUIController panelController = GetPanelController(p1);
 		if (!(panelController == null))
 		{
 			return panelController.GetInputText();
@@ -102,9 +102,9 @@ public sealed class TaiWuXiShuaiBuyUIController : UIControllerBase
 		return string.Empty;
 	}
 
-	private void RefreshCurrency(int _1)
+	private void RefreshCurrency(int p1)
 	{
-		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(_1);
+		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(p1);
 		if (configDataTaiWuXiShuaiEntryInfo == null)
 		{
 			if (m_currencyText != null)
@@ -120,7 +120,7 @@ public sealed class TaiWuXiShuaiBuyUIController : UIControllerBase
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataTaiWuXiShuaiEntryInfo.CurrencyItemId);
 		if (m_currencyText != null)
 		{
-			m_currencyText.text = TaiWuXiShuaiViewDataUtility.GetCurrencyCount(_1).ToString();
+			m_currencyText.text = TaiWuXiShuaiViewDataUtility.GetCurrencyCount(p1).ToString();
 		}
 		if (m_currencyIcon != null)
 		{
@@ -128,34 +128,34 @@ public sealed class TaiWuXiShuaiBuyUIController : UIControllerBase
 		}
 	}
 
-	private void RefreshPanel(int _1, int _1, IReadOnlyList<ConfigDataTaiWuXiShuaiToolInfo> _1, IReadOnlyDictionary<int, int> _1, IReadOnlyDictionary<int, bool> _1)
+	private void RefreshPanel(int p1, int p2, IReadOnlyList<ConfigDataTaiWuXiShuaiToolInfo> p3, IReadOnlyDictionary<int, int> p4, IReadOnlyDictionary<int, bool> p5)
 	{
-		TaiWuXiShuaiBuyPanelUIController panelController = GetPanelController(_1);
+		TaiWuXiShuaiBuyPanelUIController panelController = GetPanelController(p2);
 		if (!(panelController == null))
 		{
-			ConfigDataTaiWuXiShuaiToolInfo configDataTaiWuXiShuaiToolInfo = ((_1 != null && _1 >= 0 && _1 < _1.Count) ? _1.get_Item(_1) : null);
-			int num = 1;
+			ConfigDataTaiWuXiShuaiToolInfo configDataTaiWuXiShuaiToolInfo = ((p3 != null && p2 >= 0 && p2 < p3.Count) ? p3.get_Item(p2) : null);
+			int p6 = 1;
 			bool value = false;
-			if (configDataTaiWuXiShuaiToolInfo != null && _1 != null && _1.TryGetValue(configDataTaiWuXiShuaiToolInfo.ID, out var value2))
+			if (configDataTaiWuXiShuaiToolInfo != null && p4 != null && p4.TryGetValue(configDataTaiWuXiShuaiToolInfo.ID, out var value2))
 			{
-				num = value2;
+				p6 = value2;
 			}
 			if (configDataTaiWuXiShuaiToolInfo != null)
 			{
-				_1?.TryGetValue(configDataTaiWuXiShuaiToolInfo.ID, out value);
+				p5?.TryGetValue(configDataTaiWuXiShuaiToolInfo.ID, out value);
 			}
-			panelController.Refresh(_1, configDataTaiWuXiShuaiToolInfo, num, value);
+			panelController.Refresh(p1, configDataTaiWuXiShuaiToolInfo, p6, value);
 		}
 	}
 
-	private TaiWuXiShuaiBuyPanelUIController GetPanelController(int _1)
+	private TaiWuXiShuaiBuyPanelUIController GetPanelController(int p1)
 	{
 		EnsurePanelControllers();
-		if (_1 < 0 || _1 >= m_panelCtrls.Length)
+		if (p1 < 0 || p1 >= m_panelCtrls.Length)
 		{
 			return null;
 		}
-		return m_panelCtrls[_1];
+		return m_panelCtrls[p1];
 	}
 
 	private void EnsurePanelControllers()

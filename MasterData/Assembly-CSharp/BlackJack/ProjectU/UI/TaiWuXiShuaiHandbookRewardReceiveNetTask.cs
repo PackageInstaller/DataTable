@@ -11,10 +11,10 @@ public sealed class TaiWuXiShuaiHandbookRewardReceiveNetTask : NetWorkTaskBase<T
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public TaiWuXiShuaiHandbookRewardReceiveNetTask(int _1, int _1)
+	public TaiWuXiShuaiHandbookRewardReceiveNetTask(int p1, int p2)
 	{
-		m_entryId = _1;
-		m_xiShuaiNum = _1;
+		m_entryId = p1;
+		m_xiShuaiNum = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -34,12 +34,12 @@ public sealed class TaiWuXiShuaiHandbookRewardReceiveNetTask : NetWorkTaskBase<T
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnAck(int _1, int _1, int _1, List<BagItem> _1)
+	private void OnAck(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		if (_1 == m_entryId && _1 == m_xiShuaiNum)
+		if (p2 == m_entryId && p3 == m_xiShuaiNum)
 		{
-			Result = _1;
-			Rewards = _1;
+			Result = p1;
+			Rewards = p4;
 			OnTransactionComplete();
 		}
 	}

@@ -190,7 +190,7 @@ public sealed class ConfigDataSouShenSelectCardPoolInfo : IMessage<ConfigDataSou
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	public static void ClearConfigDataCacheForGM()
 	{
@@ -203,20 +203,20 @@ public sealed class ConfigDataSouShenSelectCardPoolInfo : IMessage<ConfigDataSou
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenSelectCardPoolInfo(ConfigDataSouShenSelectCardPoolInfo _1)
+	public ConfigDataSouShenSelectCardPoolInfo(ConfigDataSouShenSelectCardPoolInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PoolType_ = _1.PoolType_;
-		MinimumGuarantee_ = _1.MinimumGuarantee_;
-		Ticket_ = _1.Ticket_;
-		TicketNum_ = _1.TicketNum_;
-		Groups_ = _1.Groups_.Clone();
-		SortId_ = _1.SortId_;
-		CardPoolDesc_ = _1.CardPoolDesc_;
-		CardPoolIcon_ = _1.CardPoolIcon_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PoolType_ = p1.PoolType_;
+		MinimumGuarantee_ = p1.MinimumGuarantee_;
+		Ticket_ = p1.Ticket_;
+		TicketNum_ = p1.TicketNum_;
+		Groups_ = p1.Groups_.Clone();
+		SortId_ = p1.SortId_;
+		CardPoolDesc_ = p1.CardPoolDesc_;
+		CardPoolIcon_ = p1.CardPoolIcon_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -226,63 +226,63 @@ public sealed class ConfigDataSouShenSelectCardPoolInfo : IMessage<ConfigDataSou
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenSelectCardPoolInfo);
+		return Equals(p1 as ConfigDataSouShenSelectCardPoolInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenSelectCardPoolInfo _1)
+	public bool Equals(ConfigDataSouShenSelectCardPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PoolType != _1.PoolType)
+		if (PoolType != p1.PoolType)
 		{
 			return false;
 		}
-		if (MinimumGuarantee != _1.MinimumGuarantee)
+		if (MinimumGuarantee != p1.MinimumGuarantee)
 		{
 			return false;
 		}
-		if (Ticket != _1.Ticket)
+		if (Ticket != p1.Ticket)
 		{
 			return false;
 		}
-		if (TicketNum != _1.TicketNum)
+		if (TicketNum != p1.TicketNum)
 		{
 			return false;
 		}
-		if (!Groups_.Equals(_1.Groups_))
+		if (!Groups_.Equals(p1.Groups_))
 		{
 			return false;
 		}
-		if (SortId != _1.SortId)
+		if (SortId != p1.SortId)
 		{
 			return false;
 		}
-		if (CardPoolDesc != _1.CardPoolDesc)
+		if (CardPoolDesc != p1.CardPoolDesc)
 		{
 			return false;
 		}
-		if (CardPoolIcon != _1.CardPoolIcon)
+		if (CardPoolIcon != p1.CardPoolIcon)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -340,57 +340,57 @@ public sealed class ConfigDataSouShenSelectCardPoolInfo : IMessage<ConfigDataSou
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PoolType != SouShenSelectCardPoolType.SouShenSelectCardPoolType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)PoolType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)PoolType);
 		}
 		if (MinimumGuarantee != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MinimumGuarantee);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MinimumGuarantee);
 		}
 		if (Ticket != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Ticket);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Ticket);
 		}
 		if (TicketNum != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TicketNum);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TicketNum);
 		}
-		Groups_.WriteTo(_1, _repeated_Groups_codec);
+		Groups_.WriteTo(p1, _repeated_Groups_codec);
 		if (SortId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SortId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SortId);
 		}
 		if (CardPoolDesc != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(CardPoolDesc);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(CardPoolDesc);
 		}
 		if (CardPoolIcon.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(CardPoolIcon);
+			p1.WriteRawTag(82);
+			p1.WriteString(CardPoolIcon);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -443,36 +443,36 @@ public sealed class ConfigDataSouShenSelectCardPoolInfo : IMessage<ConfigDataSou
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenSelectCardPoolInfo _1)
+	public void MergeFrom(ConfigDataSouShenSelectCardPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.PoolType != SouShenSelectCardPoolType.SouShenSelectCardPoolType_Unknow)
+		if (p1.PoolType != SouShenSelectCardPoolType.SouShenSelectCardPoolType_Unknow)
 		{
-			PoolType = _1.PoolType;
+			PoolType = p1.PoolType;
 		}
-		if (_1.MinimumGuarantee != 0)
+		if (p1.MinimumGuarantee != 0)
 		{
-			MinimumGuarantee = _1.MinimumGuarantee;
+			MinimumGuarantee = p1.MinimumGuarantee;
 		}
-		if (_1.Ticket != 0)
+		if (p1.Ticket != 0)
 		{
-			Ticket = _1.Ticket;
+			Ticket = p1.Ticket;
 		}
-		if (_1.TicketNum != 0)
+		if (p1.TicketNum != 0)
 		{
-			TicketNum = _1.TicketNum;
+			TicketNum = p1.TicketNum;
 		}
 		if (Groups_ == CommonFields.DefaultInts)
 		{
 			Groups_ = CommonFields.TempInts;
-			Groups_.Add(_1.Groups_);
+			Groups_.Add(p1.Groups_);
 			if (Groups_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -484,59 +484,59 @@ public sealed class ConfigDataSouShenSelectCardPoolInfo : IMessage<ConfigDataSou
 		}
 		else
 		{
-			Groups_.Add(_1.Groups_);
+			Groups_.Add(p1.Groups_);
 		}
-		if (_1.SortId != 0)
+		if (p1.SortId != 0)
 		{
-			SortId = _1.SortId;
+			SortId = p1.SortId;
 		}
-		if (_1.CardPoolDesc != 0)
+		if (p1.CardPoolDesc != 0)
 		{
-			CardPoolDesc = _1.CardPoolDesc;
+			CardPoolDesc = p1.CardPoolDesc;
 		}
-		if (_1.CardPoolIcon.Length != 0)
+		if (p1.CardPoolIcon.Length != 0)
 		{
-			CardPoolIcon = _1.CardPoolIcon;
+			CardPoolIcon = p1.CardPoolIcon;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				PoolType_ = (SouShenSelectCardPoolType)_1.ReadEnum();
+				PoolType_ = (SouShenSelectCardPoolType)p1.ReadEnum();
 				break;
 			case 32u:
-				MinimumGuarantee = _1.ReadInt32();
+				MinimumGuarantee = p1.ReadInt32();
 				break;
 			case 40u:
-				Ticket = _1.ReadInt32();
+				Ticket = p1.ReadInt32();
 				break;
 			case 48u:
-				TicketNum = _1.ReadInt32();
+				TicketNum = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (Groups_ == CommonFields.DefaultInts)
 				{
 					Groups_ = CommonFields.TempInts;
-					Groups_.AddEntriesFrom(_1, _repeated_Groups_codec);
+					Groups_.AddEntriesFrom(p1, _repeated_Groups_codec);
 					if (Groups_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -548,20 +548,20 @@ public sealed class ConfigDataSouShenSelectCardPoolInfo : IMessage<ConfigDataSou
 				}
 				else
 				{
-					Groups_.AddEntriesFrom(_1, _repeated_Groups_codec);
+					Groups_.AddEntriesFrom(p1, _repeated_Groups_codec);
 				}
 				break;
 			case 64u:
-				SortId = _1.ReadInt32();
+				SortId = p1.ReadInt32();
 				break;
 			case 72u:
-				CardPoolDesc = _1.ReadInt32();
+				CardPoolDesc = p1.ReadInt32();
 				break;
 			case 82u:
-				CardPoolIcon = string.Intern(_1.ReadString());
+				CardPoolIcon = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

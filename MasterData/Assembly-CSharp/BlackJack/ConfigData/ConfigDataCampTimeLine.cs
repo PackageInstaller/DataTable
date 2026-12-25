@@ -146,17 +146,17 @@ public sealed class ConfigDataCampTimeLine : IMessage<ConfigDataCampTimeLine>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCampTimeLine(ConfigDataCampTimeLine _1)
+	public ConfigDataCampTimeLine(ConfigDataCampTimeLine p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TriggerTimes_ = _1.TriggerTimes_;
-		Prefab_ = _1.Prefab_;
-		HideCharacter_ = _1.HideCharacter_;
-		BindCharacterPos_ = _1.BindCharacterPos_;
-		EffectTip_ = _1.EffectTip_;
-		CameraBlend_ = _1.CameraBlend_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TriggerTimes_ = p1.TriggerTimes_;
+		Prefab_ = p1.Prefab_;
+		HideCharacter_ = p1.HideCharacter_;
+		BindCharacterPos_ = p1.BindCharacterPos_;
+		EffectTip_ = p1.EffectTip_;
+		CameraBlend_ = p1.CameraBlend_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ConfigDataCampTimeLine : IMessage<ConfigDataCampTimeLine>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCampTimeLine);
+		return Equals(p1 as ConfigDataCampTimeLine);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCampTimeLine _1)
+	public bool Equals(ConfigDataCampTimeLine p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TriggerTimes != _1.TriggerTimes)
+		if (TriggerTimes != p1.TriggerTimes)
 		{
 			return false;
 		}
-		if (Prefab != _1.Prefab)
+		if (Prefab != p1.Prefab)
 		{
 			return false;
 		}
-		if (HideCharacter != _1.HideCharacter)
+		if (HideCharacter != p1.HideCharacter)
 		{
 			return false;
 		}
-		if (BindCharacterPos != _1.BindCharacterPos)
+		if (BindCharacterPos != p1.BindCharacterPos)
 		{
 			return false;
 		}
-		if (EffectTip != _1.EffectTip)
+		if (EffectTip != p1.EffectTip)
 		{
 			return false;
 		}
-		if (CameraBlend != _1.CameraBlend)
+		if (CameraBlend != p1.CameraBlend)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,46 +259,46 @@ public sealed class ConfigDataCampTimeLine : IMessage<ConfigDataCampTimeLine>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TriggerTimes != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(TriggerTimes);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(TriggerTimes);
 		}
 		if (Prefab.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Prefab);
+			p1.WriteRawTag(34);
+			p1.WriteString(Prefab);
 		}
 		if (HideCharacter)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(HideCharacter);
+			p1.WriteRawTag(40);
+			p1.WriteBool(HideCharacter);
 		}
 		if (BindCharacterPos)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(BindCharacterPos);
+			p1.WriteRawTag(48);
+			p1.WriteBool(BindCharacterPos);
 		}
 		if (EffectTip != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(EffectTip);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(EffectTip);
 		}
 		if (CameraBlend)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(CameraBlend);
+			p1.WriteRawTag(64);
+			p1.WriteBool(CameraBlend);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,73 +342,73 @@ public sealed class ConfigDataCampTimeLine : IMessage<ConfigDataCampTimeLine>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCampTimeLine _1)
+	public void MergeFrom(ConfigDataCampTimeLine p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.TriggerTimes != 0)
+			if (p1.TriggerTimes != 0)
 			{
-				TriggerTimes = _1.TriggerTimes;
+				TriggerTimes = p1.TriggerTimes;
 			}
-			if (_1.Prefab.Length != 0)
+			if (p1.Prefab.Length != 0)
 			{
-				Prefab = _1.Prefab;
+				Prefab = p1.Prefab;
 			}
-			if (_1.HideCharacter)
+			if (p1.HideCharacter)
 			{
-				HideCharacter = _1.HideCharacter;
+				HideCharacter = p1.HideCharacter;
 			}
-			if (_1.BindCharacterPos)
+			if (p1.BindCharacterPos)
 			{
-				BindCharacterPos = _1.BindCharacterPos;
+				BindCharacterPos = p1.BindCharacterPos;
 			}
-			if (_1.EffectTip != 0)
+			if (p1.EffectTip != 0)
 			{
-				EffectTip = _1.EffectTip;
+				EffectTip = p1.EffectTip;
 			}
-			if (_1.CameraBlend)
+			if (p1.CameraBlend)
 			{
-				CameraBlend = _1.CameraBlend;
+				CameraBlend = p1.CameraBlend;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				TriggerTimes = _1.ReadInt32();
+				TriggerTimes = p1.ReadInt32();
 				break;
 			case 34u:
-				Prefab = string.Intern(_1.ReadString());
+				Prefab = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				HideCharacter = _1.ReadBool();
+				HideCharacter = p1.ReadBool();
 				break;
 			case 48u:
-				BindCharacterPos = _1.ReadBool();
+				BindCharacterPos = p1.ReadBool();
 				break;
 			case 56u:
-				EffectTip = _1.ReadInt32();
+				EffectTip = p1.ReadInt32();
 				break;
 			case 64u:
-				CameraBlend = _1.ReadBool();
+				CameraBlend = p1.ReadBool();
 				break;
 			}
 		}

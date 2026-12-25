@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class StoreSweepUITask(string _1) : UITask("StoreSweepUITask")
+public class StoreSweepUITask(string p1) : UITask("StoreSweepUITask")
 {
 	public enum SweepType
 	{
@@ -62,14 +62,14 @@ public class StoreSweepUITask(string _1) : UITask("StoreSweepUITask")
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static StoreSweepUITask StartUITask(UIIntent _1, int _1, int _1 = 0, SweepType _1 = SweepType.Store, Action _1 = null)
+	public static StoreSweepUITask StartUITask(UIIntent p1, int p2, int p3 = 0, SweepType p4 = SweepType.Store, Action p5 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "StoreSweepUITask");
-		uIIntentReturnable.SetParam("0", _1);
-		uIIntentReturnable.SetParam("1", _1);
-		uIIntentReturnable.SetParam("2", _1);
-		uIIntentReturnable.SetParam("3", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is StoreSweepUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "StoreSweepUITask");
+		uIIntentReturnable.SetParam("0", p2);
+		uIIntentReturnable.SetParam("1", p3);
+		uIIntentReturnable.SetParam("2", p4);
+		uIIntentReturnable.SetParam("3", p5);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is StoreSweepUITask result))
 		{
 			Debug.LogError("start StoreSweepUITask error! ");
 			return null;
@@ -77,9 +77,9 @@ public class StoreSweepUITask(string _1) : UITask("StoreSweepUITask")
 		return result;
 	}
 
-	protected void ExtractParams(UIIntent _1)
+	protected void ExtractParams(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_storeId = uIIntentCustom.GetStructParam<int>("0");
 			m_sweepId = uIIntentCustom.GetStructParam<int>("1");
@@ -88,16 +88,16 @@ public class StoreSweepUITask(string _1) : UITask("StoreSweepUITask")
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParams(_1);
-		return base.OnStart(_1, _1);
+		ExtractParams(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParams(_1);
-		return base.OnResume(_1, _1);
+		ExtractParams(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -157,20 +157,20 @@ public class StoreSweepUITask(string _1) : UITask("StoreSweepUITask")
 		m_sweepUICtrl.CloseUI(Pause);
 	}
 
-	private void OnSweepBtnClick(int _1)
+	private void OnSweepBtnClick(int p1)
 	{
 		if (m_sweepType == SweepType.SpiritLight)
 		{
 			onSweepSpiritLightClick();
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024TsD(m_storeId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024VtD(m_storeId, out var p2))
 		{
-			if (_2 == 2005)
+			if (p2 == 2005)
 			{
 				BuyEnergyUITask.StartUITask();
 			}
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		BattleResultDataCollection collection = new BattleResultDataCollection();
@@ -179,12 +179,12 @@ public class StoreSweepUITask(string _1) : UITask("StoreSweepUITask")
 		StoreSweepNetTask storeSweepNetTask = new StoreSweepNetTask(m_storeId);
 		storeSweepNetTask.EventOnStop += (Task task) =>
 		{
-			if (task is StoreSweepNetTask storeSweepNetTask2)
+			if (task is StoreSweepNetTask p3)
 			{
-				collection.CollectFromTaskAfterReceive(storeSweepNetTask2);
-				SweepResultUITask.StartTaskStoreSweep(m_storeId, collection, null, delegate
+				collection.CollectFromTaskAfterReceive(p3);
+				SweepResultUITask.StartTaskStoreSweep(m_storeId, collection, null, (bool flag) =>
 				{
-					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+					Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
 					if (State == TaskState.Running)
 					{
 						Stop();

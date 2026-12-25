@@ -9,9 +9,9 @@ public class EnScrollDrawAccRedNetTask : NetWorkTaskBase
 
 	public List<BagItem> rewardItems { get; private set; }
 
-	public EnScrollDrawAccRedNetTask(int _1)
+	public EnScrollDrawAccRedNetTask(int p1)
 	{
-		mIdx = _1;
+		mIdx = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,10 +31,10 @@ public class EnScrollDrawAccRedNetTask : NetWorkTaskBase
 		m_playerContext.EventOnEnchantmentScrollSelectReceiveRewardAck -= OnReceiveAck;
 	}
 
-	private void OnReceiveAck(int _1, int _1, List<BagItem> _1)
+	private void OnReceiveAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		rewardItems = _1;
+		Result = p1;
+		rewardItems = p3;
 		OnTransactionComplete();
 	}
 }

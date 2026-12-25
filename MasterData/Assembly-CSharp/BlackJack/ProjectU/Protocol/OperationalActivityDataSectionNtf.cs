@@ -80,14 +80,14 @@ public sealed class OperationalActivityDataSectionNtf : IMessage<OperationalActi
 	}
 
 	[DebuggerNonUserCode]
-	public OperationalActivityDataSectionNtf(OperationalActivityDataSectionNtf _1)
+	public OperationalActivityDataSectionNtf(OperationalActivityDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		Infos_ = _1.Infos_.Clone();
-		CompletedDisposableActivitiesConfIds_ = _1.CompletedDisposableActivitiesConfIds_.Clone();
-		IsBackFlowClosed_ = _1.IsBackFlowClosed_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		Infos_ = p1.Infos_.Clone();
+		CompletedDisposableActivitiesConfIds_ = p1.CompletedDisposableActivitiesConfIds_.Clone();
+		IsBackFlowClosed_ = p1.IsBackFlowClosed_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class OperationalActivityDataSectionNtf : IMessage<OperationalActi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as OperationalActivityDataSectionNtf);
+		return Equals(p1 as OperationalActivityDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(OperationalActivityDataSectionNtf _1)
+	public bool Equals(OperationalActivityDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!Infos_.Equals(_1.Infos_))
+		if (!Infos_.Equals(p1.Infos_))
 		{
 			return false;
 		}
-		if (!CompletedDisposableActivitiesConfIds_.Equals(_1.CompletedDisposableActivitiesConfIds_))
+		if (!CompletedDisposableActivitiesConfIds_.Equals(p1.CompletedDisposableActivitiesConfIds_))
 		{
 			return false;
 		}
-		if (IsBackFlowClosed != _1.IsBackFlowClosed)
+		if (IsBackFlowClosed != p1.IsBackFlowClosed)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class OperationalActivityDataSectionNtf : IMessage<OperationalActi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Version);
 		}
-		Infos_.WriteTo(_1, _repeated_Infos_codec);
-		CompletedDisposableActivitiesConfIds_.WriteTo(_1, _repeated_CompletedDisposableActivitiesConfIds_codec);
+		Infos_.WriteTo(p1, _repeated_Infos_codec);
+		CompletedDisposableActivitiesConfIds_.WriteTo(p1, _repeated_CompletedDisposableActivitiesConfIds_codec);
 		if (IsBackFlowClosed)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsBackFlowClosed);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsBackFlowClosed);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,47 +202,47 @@ public sealed class OperationalActivityDataSectionNtf : IMessage<OperationalActi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(OperationalActivityDataSectionNtf _1)
+	public void MergeFrom(OperationalActivityDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			Infos_.Add(_1.Infos_);
-			CompletedDisposableActivitiesConfIds_.Add(_1.CompletedDisposableActivitiesConfIds_);
-			if (_1.IsBackFlowClosed)
+			Infos_.Add(p1.Infos_);
+			CompletedDisposableActivitiesConfIds_.Add(p1.CompletedDisposableActivitiesConfIds_);
+			if (p1.IsBackFlowClosed)
 			{
-				IsBackFlowClosed = _1.IsBackFlowClosed;
+				IsBackFlowClosed = p1.IsBackFlowClosed;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 18u:
-				Infos_.AddEntriesFrom(_1, _repeated_Infos_codec);
+				Infos_.AddEntriesFrom(p1, _repeated_Infos_codec);
 				break;
 			case 24u:
 			case 26u:
-				CompletedDisposableActivitiesConfIds_.AddEntriesFrom(_1, _repeated_CompletedDisposableActivitiesConfIds_codec);
+				CompletedDisposableActivitiesConfIds_.AddEntriesFrom(p1, _repeated_CompletedDisposableActivitiesConfIds_codec);
 				break;
 			case 32u:
-				IsBackFlowClosed = _1.ReadBool();
+				IsBackFlowClosed = p1.ReadBool();
 				break;
 			}
 		}

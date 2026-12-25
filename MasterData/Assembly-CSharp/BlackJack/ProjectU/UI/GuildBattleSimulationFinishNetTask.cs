@@ -10,10 +10,10 @@ public class GuildBattleSimulationFinishNetTask : NetWorkTaskBase
 
 	private BattleRecord m_record;
 
-	public GuildBattleSimulationFinishNetTask(int _1, BattleRecord _1)
+	public GuildBattleSimulationFinishNetTask(int p1, BattleRecord p2)
 	{
-		m_attackIndex = _1;
-		m_record = _1;
+		m_attackIndex = p1;
+		m_record = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -44,9 +44,9 @@ public class GuildBattleSimulationFinishNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	private void OnNetTaskAck(int _1, int _1, bool _1)
+	private void OnNetTaskAck(int p1, int p2, bool p3)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 }

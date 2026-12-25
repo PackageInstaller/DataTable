@@ -20,14 +20,14 @@ public class LianYaoScoreUIController : UIControllerBase
 		m_mainUIState = GetComponent<CommonUIStateController>();
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void SetScore(int _1)
+	public void SetScore(int p1)
 	{
-		m_scoreText.text = _1.ToString();
+		m_scoreText.text = p1.ToString();
 	}
 }

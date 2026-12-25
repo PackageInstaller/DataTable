@@ -4,18 +4,18 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillNonNormalAttackAndBounceFlyingObjectHit : ActorSkillNonNormalAttackBase
 {
-	private readonly AttackAndBounceFlyingObjectHit _0024qO;
+	private readonly AttackAndBounceFlyingObjectHit _0024YO;
 
-	public ActorSkillNonNormalAttackAndBounceFlyingObjectHit(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillNonNormalAttackAndBounceFlyingObjectHit(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
-		_0024qO = new AttackAndBounceFlyingObjectHit(m_conf.FuncParams, m_owner);
-		_0024UdA(_0024qO);
+		_0024YO = new AttackAndBounceFlyingObjectHit(m_conf.FuncParams, m_owner);
+		_0024ZdA(_0024YO);
 	}
 
-	protected override void _0024tSC()
+	protected override void _0024tTC()
 	{
-		base._0024tSC();
-		_0024qO._0024XgA(this, m_skillPipeTargetList, _1: true);
+		base._0024tTC();
+		_0024YO._0024mGA(this, m_skillPipeTargetList, p3: true);
 	}
 }

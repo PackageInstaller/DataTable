@@ -50,72 +50,72 @@ public class FillColorWallPaintingUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_mainUIState = GetComponent<CommonUIStateController>();
-		m_switchState.SetToUIStateExtra("UpToAll", true);
+		m_switchState.SetToUIStateExtra("UpToAll", p2: true);
 	}
 
-	public void Init(int _1, MuralMode _1, Dictionary<int, List<ConfigDataDunHuangMuralRegionInfo>> _1)
+	public void Init(int p1, MuralMode p2, Dictionary<int, List<ConfigDataDunHuangMuralRegionInfo>> p3)
 	{
-		m_bigMuralId = _1;
-		m_muralMode = _1;
-		ConfigDataDunHuangMuralInfo configDataDunHuangMuralInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(_1);
-		if (_1 == MuralMode.Share)
+		m_bigMuralId = p1;
+		m_muralMode = p2;
+		ConfigDataDunHuangMuralInfo configDataDunHuangMuralInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(p1);
+		if (p2 == MuralMode.Share)
 		{
-			ShowFxEffect(_1: false);
+			ShowFxEffect(p1: false);
 		}
 		if (configDataDunHuangMuralInfo.PaintList.Count == 0)
 		{
-			Debug.LogError("muralConfig.PaintList.Count==0  bigMuralId:" + _1);
+			Debug.LogError("muralConfig.PaintList.Count==0  bigMuralId:" + p1);
 			return;
 		}
-		int num = configDataDunHuangMuralInfo.PaintList.get_Item(0);
-		ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(num);
+		int p4 = configDataDunHuangMuralInfo.PaintList.get_Item(0);
+		ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(p4);
 		Transform transform = m_colorBlock.Find(configDataDunHuangMuralPaintInfo.PrefabLabel);
 		m_upMuralAreaUI = GameObjectUtility.AddControllerToGameObject<FillColorMuralAreaUI>(transform.gameObject);
-		m_upMuralAreaUI.InitMuralAreaUI(num, _1, _1, base.transform.Find("DetailPainting/Line/LineImage1"));
+		m_upMuralAreaUI.InitMuralAreaUI(p4, p3, p2, base.transform.Find("DetailPainting/Line/LineImage1"));
 		if (configDataDunHuangMuralInfo.PaintList.Count == 2)
 		{
-			int num2 = configDataDunHuangMuralInfo.PaintList.get_Item(1);
-			ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo2 = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(num2);
+			int p5 = configDataDunHuangMuralInfo.PaintList.get_Item(1);
+			ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo2 = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(p5);
 			Transform transform2 = m_colorBlock.Find(configDataDunHuangMuralPaintInfo2.PrefabLabel);
 			m_downMuralAreaUI = GameObjectUtility.AddControllerToGameObject<FillColorMuralAreaUI>(transform2.gameObject);
-			m_downMuralAreaUI.InitMuralAreaUI(num2, _1, _1, base.transform.Find("DetailPainting/Line/LineImage2"));
+			m_downMuralAreaUI.InitMuralAreaUI(p5, p3, p2, base.transform.Find("DetailPainting/Line/LineImage2"));
 		}
 	}
 
-	public void ShowOrHideMural(bool _1, bool _1 = false, Action<bool> _1 = null)
+	public void ShowOrHideMural(bool p1, bool p2 = false, Action<bool> p3 = null)
 	{
-		m_mainUIState.SetToUIStateExtra(_1 ? "Appear" : "Disappear", _1, _1: true, _1);
+		m_mainUIState.SetToUIStateExtra(p1 ? "Appear" : "Disappear", p2, p3: true, p3);
 	}
 
 	public void ShowBigMuralWithFillColorAnim()
 	{
-		if (m_upMuralAreaUI != null && DunHuangHelper.HasFillColorHistory(m_upMuralAreaUI.m_muralAreaId, out var ))
+		if (m_upMuralAreaUI != null && DunHuangHelper.HasFillColorHistory(m_upMuralAreaUI.m_muralAreaId, out var p))
 		{
-			m_upMuralAreaUI.ShowFillColorAnim();
+			m_upMuralAreaUI.ShowFillColorAnim(p);
 		}
-		if (m_downMuralAreaUI != null && DunHuangHelper.HasFillColorHistory(m_downMuralAreaUI.m_muralAreaId, out var _2))
+		if (m_downMuralAreaUI != null && DunHuangHelper.HasFillColorHistory(m_downMuralAreaUI.m_muralAreaId, out var p2))
 		{
-			m_downMuralAreaUI.ShowFillColorAnim(_2);
+			m_downMuralAreaUI.ShowFillColorAnim(p2);
 		}
 	}
 
-	public void ShowMuraArealWithFillColorAnim(MuralAreaPos _1)
+	public void ShowMuraArealWithFillColorAnim(MuralAreaPos p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case MuralAreaPos.Up:
 		{
-			if (m_upMuralAreaUI != null && DunHuangHelper.HasFillColorHistory(m_upMuralAreaUI.m_muralAreaId, out var _3))
+			if (m_upMuralAreaUI != null && DunHuangHelper.HasFillColorHistory(m_upMuralAreaUI.m_muralAreaId, out var p3))
 			{
-				m_upMuralAreaUI.ShowFillColorAnim(_3);
+				m_upMuralAreaUI.ShowFillColorAnim(p3);
 			}
 			break;
 		}
 		case MuralAreaPos.Down:
 		{
-			if (m_downMuralAreaUI != null && DunHuangHelper.HasFillColorHistory(m_downMuralAreaUI.m_muralAreaId, out var _2))
+			if (m_downMuralAreaUI != null && DunHuangHelper.HasFillColorHistory(m_downMuralAreaUI.m_muralAreaId, out var p2))
 			{
-				m_downMuralAreaUI.ShowFillColorAnim(_2);
+				m_downMuralAreaUI.ShowFillColorAnim(p2);
 			}
 			break;
 		}
@@ -125,63 +125,63 @@ public class FillColorWallPaintingUIController : UIControllerBase
 		}
 	}
 
-	public void ShowMuralArea(MuralAreaPos _1, bool _1 = false, Action<bool> _1 = null)
+	public void ShowMuralArea(MuralAreaPos p1, bool p2 = false, Action<bool> p3 = null)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case MuralAreaPos.All:
 			if (m_muralAreaPos == MuralAreaPos.Up)
 			{
-				m_switchState.SetToUIStateExtra("UpToAll", _1, _1: true, _1);
+				m_switchState.SetToUIStateExtra("UpToAll", p2, p3: true, p3);
 			}
 			else if (m_muralAreaPos == MuralAreaPos.Down)
 			{
-				m_switchState.SetToUIStateExtra("DownToAll", _1, _1: true, _1);
+				m_switchState.SetToUIStateExtra("DownToAll", p2, p3: true, p3);
 			}
-			m_muralAreaPos = _1;
+			m_muralAreaPos = p1;
 			break;
 		case MuralAreaPos.Up:
 			if (m_muralMode == MuralMode.InPaint)
 			{
-				m_switchState.SetToUIStateExtra("UpBig", _1, _1: true, _1);
+				m_switchState.SetToUIStateExtra("UpBig", p2, p3: true, p3);
 			}
 			else if (m_muralAreaPos == MuralAreaPos.All)
 			{
-				m_switchState.SetToUIStateExtra("ShowUp", _1, _1: true, _1);
+				m_switchState.SetToUIStateExtra("ShowUp", p2, p3: true, p3);
 			}
 			else if (m_muralAreaPos == MuralAreaPos.Down)
 			{
-				m_switchState.SetToUIStateExtra("DownToUp", _1, _1: true, _1);
+				m_switchState.SetToUIStateExtra("DownToUp", p2, p3: true, p3);
 			}
-			m_muralAreaPos = _1;
+			m_muralAreaPos = p1;
 			break;
 		case MuralAreaPos.Down:
 			if (m_muralMode == MuralMode.InPaint)
 			{
-				m_switchState.SetToUIStateExtra("DownBig", _1, _1: true, _1);
+				m_switchState.SetToUIStateExtra("DownBig", p2, p3: true, p3);
 			}
 			else if (m_muralAreaPos == MuralAreaPos.Up)
 			{
-				m_switchState.SetToUIStateExtra("UpToDown", _1, _1: true, _1);
+				m_switchState.SetToUIStateExtra("UpToDown", p2, p3: true, p3);
 			}
 			else if (m_muralAreaPos == MuralAreaPos.All)
 			{
-				m_switchState.SetToUIStateExtra("ShowDown", _1, _1: true, _1);
+				m_switchState.SetToUIStateExtra("ShowDown", p2, p3: true, p3);
 			}
-			m_muralAreaPos = _1;
+			m_muralAreaPos = p1;
 			break;
 		}
 	}
 
-	public void AllRegionComplete(bool _1)
+	public void AllRegionComplete(bool p1)
 	{
 		if (m_upMuralAreaUI != null)
 		{
-			m_upMuralAreaUI.AllRegionComplete(_1);
+			m_upMuralAreaUI.AllRegionComplete(p1);
 		}
 		if (m_downMuralAreaUI != null)
 		{
-			m_downMuralAreaUI.AllRegionComplete(_1);
+			m_downMuralAreaUI.AllRegionComplete(p1);
 		}
 	}
 
@@ -209,8 +209,8 @@ public class FillColorWallPaintingUIController : UIControllerBase
 		}
 	}
 
-	private void ShowFxEffect(bool _1)
+	private void ShowFxEffect(bool p1)
 	{
-		m_fXObj.SetActiveSafely(_1);
+		m_fXObj.SetActiveSafely(p1);
 	}
 }

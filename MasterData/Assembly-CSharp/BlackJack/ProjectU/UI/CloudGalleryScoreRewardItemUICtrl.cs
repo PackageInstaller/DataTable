@@ -54,24 +54,24 @@ public class CloudGalleryScoreRewardItemUICtrl : UIControllerBase
 		m_claimButton.AddClickListener(OnClaimButtonClick);
 	}
 
-	public void UpdateView(string _1, string _1, ConfigDataCloudGalleryScoreRewardInfo _1)
+	public void UpdateView(string p1, string p2, ConfigDataCloudGalleryScoreRewardInfo p3)
 	{
-		m_configDataScoreRewardInfo = _1;
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.RewardGroupId, out var _2);
-		FillRewardItems(m_rewardItemRoot, _2);
-		m_claimButtonUIStateCtrl.SetToUIStateExtra(_1);
-		m_backgroundUIStateCtrl.SetToUIStateExtra(_1);
-		m_scoreText.text = _1.Score.ToString();
+		m_configDataScoreRewardInfo = p3;
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p3.RewardGroupId, out var p4);
+		FillRewardItems(m_rewardItemRoot, p4);
+		m_claimButtonUIStateCtrl.SetToUIStateExtra(p1);
+		m_backgroundUIStateCtrl.SetToUIStateExtra(p2);
+		m_scoreText.text = p3.Score.ToString();
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		ScrollItemUICtrl.EventOnUIItemNeedFill = _1;
+		ScrollItemUICtrl.EventOnUIItemNeedFill = p1;
 	}
 
-	public void RegisterItemGetRewardEvent(Action<int> _1)
+	public void RegisterItemGetRewardEvent(Action<int> p1)
 	{
-		ActionOnClaimButtonClick = _1;
+		ActionOnClaimButtonClick = p1;
 	}
 
 	public void OnClaimButtonClick()
@@ -82,14 +82,14 @@ public class CloudGalleryScoreRewardItemUICtrl : UIControllerBase
 		}
 	}
 
-	private void FillRewardItems(RectTransform _1, List<BagItem> _1)
+	private void FillRewardItems(RectTransform p1, List<BagItem> p2)
 	{
-		int num = _1?.Count ?? 0;
-		GameObjectUtility.SetGameObjectChildrenActiveCount(_1.gameObject, num);
+		int num = p2?.Count ?? 0;
+		GameObjectUtility.SetGameObjectChildrenActiveCount(p1.gameObject, num);
 		CommonItemIconUIController commonItemIconUIController = null;
 		for (int i = 0; i < 1; i++)
 		{
-			commonItemIconUIController = ((_1.childCount > i) ? _1.GetChild(i).GetComponent<CommonItemIconUIController>() : UIUtility.AttachCommonItemIconCtrl(_1, true, false));
+			commonItemIconUIController = ((p1.childCount > i) ? p1.GetChild(i).GetComponent<CommonItemIconUIController>() : UIUtility.AttachCommonItemIconCtrl(p1, p2: true, p3: false));
 			if (null != commonItemIconUIController)
 			{
 				if (i >= num)
@@ -98,7 +98,7 @@ public class CloudGalleryScoreRewardItemUICtrl : UIControllerBase
 					continue;
 				}
 				commonItemIconUIController.RegisterDefaultItemClick();
-				commonItemIconUIController.SetItemInfo(_1.get_Item(i));
+				commonItemIconUIController.SetItemInfo(p2.get_Item(i));
 				commonItemIconUIController.SetSmall();
 			}
 		}

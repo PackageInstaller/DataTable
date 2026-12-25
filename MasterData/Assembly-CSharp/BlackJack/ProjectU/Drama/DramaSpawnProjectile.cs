@@ -42,106 +42,106 @@ public class DramaSpawnProjectile : DramaBase, IBattleResourceProvider
 
 	private bool m_isInitialized;
 
-	public void SetData(Transform _1, int _1, int _1, DramaOnHit _1, BattleDir? _1 = null)
+	public void SetData(Transform p1, int p2, int p3, DramaOnHit p4, BattleDir? p5 = null)
 	{
-		if (m_isInitialized && (m_castPlayerTrm != _1 || m_projectileId != _1))
+		if (m_isInitialized && (m_castPlayerTrm != p1 || m_projectileId != p3))
 		{
 			Debug.LogError("DramaSpawnProjectile SetData 投掷物参数 与原有参数不一致");
 		}
 		m_centerGridForSeveralAoeSkill = Grid2D.Null;
 		m_isInitialized = true;
-		m_castPlayerTrm = GetCasterPlayerTrm(_1, _1);
-		m_projectileId = GetProjectileId(_1, _1);
-		if (!m_targetPlayerTrmToDramaOnHitDic.ContainsKey(_1))
+		m_castPlayerTrm = GetCasterPlayerTrm(p1, p5);
+		m_projectileId = GetProjectileId(p5, p3);
+		if (!m_targetPlayerTrmToDramaOnHitDic.ContainsKey(p2))
 		{
-			m_targetPlayerTrmToDramaOnHitDic.set_Item(_1, new List<DramaOnHit>());
+			m_targetPlayerTrmToDramaOnHitDic.set_Item(p2, new List<DramaOnHit>());
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
-			m_targetPlayerTrmToDramaOnHitDic.get_Item(_1).Add(_1);
+			m_targetPlayerTrmToDramaOnHitDic.get_Item(p2).Add(p4);
 		}
 	}
 
-	public override bool TryGet(string _1, ref bool _1)
+	public override bool TryGet(string p1, ref bool p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "DisableAnim":
-			_1 = m_disableAnim;
+			p2 = m_disableAnim;
 			return true;
 		case "DisableDamage":
-			_1 = m_disableDamage;
+			p2 = m_disableDamage;
 			return true;
 		case "DisableEffect":
-			_1 = m_disableEffect;
+			p2 = m_disableEffect;
 			return true;
 		case "DisableDamageZero":
-			_1 = m_disableDamageZero;
+			p2 = m_disableDamageZero;
 			return true;
 		case "DisableDamageZeroFriend":
-			_1 = m_disableDamageZeroFriend;
+			p2 = m_disableDamageZeroFriend;
 			return true;
 		default:
-			return base.TryGet(_1, ref _1);
+			return base.TryGet(p1, ref p2);
 		}
 	}
 
-	public override bool TryGet(string _1, ref int _1)
+	public override bool TryGet(string p1, ref int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "FlyObjId":
-			_1 = m_flyObjId;
+			p2 = m_flyObjId;
 			return true;
 		case "HitSocketType":
-			_1 = (int)m_hitSocketType;
+			p2 = (int)m_hitSocketType;
 			return true;
 		case "ReadyMadeOnHitType":
-			_1 = (int)m_readyMadeOnHitType;
+			p2 = (int)m_readyMadeOnHitType;
 			return true;
 		default:
-			return base.TryGet(_1, ref _1);
+			return base.TryGet(p1, ref p2);
 		}
 	}
 
-	public override void Set(string _1, bool _1)
+	public override void Set(string p1, bool p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "DisableAnim":
-			m_disableAnim = _1;
+			m_disableAnim = p2;
 			break;
 		case "DisableDamage":
-			m_disableDamage = _1;
+			m_disableDamage = p2;
 			break;
 		case "DisableEffect":
-			m_disableEffect = _1;
+			m_disableEffect = p2;
 			break;
 		case "DisableDamageZero":
-			m_disableDamageZero = _1;
+			m_disableDamageZero = p2;
 			break;
 		case "DisableDamageZeroFriend":
-			m_disableDamageZeroFriend = _1;
+			m_disableDamageZeroFriend = p2;
 			break;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
-	public override void Set(string _1, int _1)
+	public override void Set(string p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "FlyObjId":
-			m_flyObjId = _1;
+			m_flyObjId = p2;
 			break;
 		case "HitSocketType":
-			m_hitSocketType = (CharacterSocketType)_1;
+			m_hitSocketType = (CharacterSocketType)p2;
 			break;
 		case "ReadyMadeOnHitType":
-			m_readyMadeOnHitType = (DramaOnHitType)_1;
+			m_readyMadeOnHitType = (DramaOnHitType)p2;
 			break;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -163,12 +163,12 @@ public class DramaSpawnProjectile : DramaBase, IBattleResourceProvider
 				ConfigDataFlyObjetInfo configDataFlyObjetInfo = ConfigDataLoader.Instance.GetConfigDataFlyObjetInfo((m_flyObjId > 0) ? m_flyObjId : m_projectileId);
 				ProjectileBase projectileBase = ProjectileBase.SpawnProjectile(configDataFlyObjetInfo?.TrajectoryType ?? TrajectoryType.TrajectoryType_Unknow);
 				SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(item.Key);
-				Transform transform = ((sceneActor != null) ? sceneActor.transform : null);
-				if (Grid2D._0024Bfb(m_centerGridForSeveralAoeSkill, Grid2D.Null))
+				Transform p = ((sceneActor != null) ? sceneActor.transform : null);
+				if (Grid2D._0024HFb(m_centerGridForSeveralAoeSkill, Grid2D.Null))
 				{
-					transform = Singleton<BattleSceneGridManager>.Instance.GetGridItem(m_centerGridForSeveralAoeSkill).BattleGridDecal.GoTransform;
+					p = Singleton<BattleSceneGridManager>.Instance.GetGridItem(m_centerGridForSeveralAoeSkill).BattleGridDecal.GoTransform;
 				}
-				projectileBase.Init(configDataFlyObjetInfo, m_castPlayerTrm, transform, m_spawnOffset, m_hitSocketType, m_targetPlayerTrmToDramaOnHitDic.get_Item(item.Key), skipHitPerformance);
+				projectileBase.Init(configDataFlyObjetInfo, m_castPlayerTrm, p, m_spawnOffset, m_hitSocketType, m_targetPlayerTrmToDramaOnHitDic.get_Item(item.Key), skipHitPerformance);
 				bool flag = true;
 				if (item.Value.Count > 0)
 				{
@@ -185,7 +185,7 @@ public class DramaSpawnProjectile : DramaBase, IBattleResourceProvider
 		base.OnStart();
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		if (mbCheckEnd)
 		{
@@ -194,7 +194,7 @@ public class DramaSpawnProjectile : DramaBase, IBattleResourceProvider
 		bool flag = true;
 		foreach (ProjectileBase projectile in m_projectileList)
 		{
-			projectile.Tick(_1);
+			projectile.Tick(p1);
 			if (!projectile.IsEnd)
 			{
 				flag = false;
@@ -206,30 +206,30 @@ public class DramaSpawnProjectile : DramaBase, IBattleResourceProvider
 		}
 	}
 
-	private Transform GetCasterPlayerTrm(Transform _1, BattleDir? _1)
+	private Transform GetCasterPlayerTrm(Transform p1, BattleDir? p2)
 	{
-		if (_1 == null || !_1.HasValue)
+		if (p1 == null || !p2.HasValue)
 		{
-			return _1;
+			return p1;
 		}
-		SceneActorBase component = _1.GetComponent<SceneActorBase>();
-		CharacterBoneBinder characterBoneBinder = ((component != null) ? component.BoneBinder : _1.GetComponent<CharacterBoneBinder>());
+		SceneActorBase component = p1.GetComponent<SceneActorBase>();
+		CharacterBoneBinder characterBoneBinder = ((component != null) ? component.BoneBinder : p1.GetComponent<CharacterBoneBinder>());
 		if (characterBoneBinder == null)
 		{
-			return _1;
+			return p1;
 		}
-		CharacterSocketType socketTypeByBufDir = GetSocketTypeByBufDir(_1.Value);
-		Transform transform = characterBoneBinder._0024Jub(socketTypeByBufDir);
+		CharacterSocketType socketTypeByBufDir = GetSocketTypeByBufDir(p2.Value);
+		Transform transform = characterBoneBinder._0024rUb(socketTypeByBufDir);
 		if (!(transform != null))
 		{
-			return _1;
+			return p1;
 		}
 		return transform;
 	}
 
-	private CharacterSocketType GetSocketTypeByBufDir(BattleDir _1)
+	private CharacterSocketType GetSocketTypeByBufDir(BattleDir p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			BattleDir.BattleDir_Right => CharacterSocketType.CharacterSocketType_Special01, 
 			BattleDir.BattleDir_Left => CharacterSocketType.CharacterSocketType_Special02, 
@@ -239,33 +239,33 @@ public class DramaSpawnProjectile : DramaBase, IBattleResourceProvider
 		};
 	}
 
-	private int GetProjectileId(BattleDir? _1, int _1)
+	private int GetProjectileId(BattleDir? p1, int p2)
 	{
-		if (!_1.HasValue)
+		if (!p1.HasValue)
 		{
-			return _1;
+			return p2;
 		}
-		ConfigDataFlyObjetInfo configDataFlyObjetInfo = ConfigDataLoader.Instance.GetConfigDataFlyObjetInfo(_1);
+		ConfigDataFlyObjetInfo configDataFlyObjetInfo = ConfigDataLoader.Instance.GetConfigDataFlyObjetInfo(p2);
 		if (configDataFlyObjetInfo == null || configDataFlyObjetInfo.ReplaceFlyId <= 0)
 		{
-			return _1;
+			return p2;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case BattleDir.BattleDir_Up:
 		case BattleDir.BattleDir_Left:
 			return configDataFlyObjetInfo.ReplaceFlyId;
 		default:
-			return _1;
+			return p2;
 		}
 	}
 
-	public void CollectBattleResources(BattleResourceCollectContext _1, BattleResourcePlan _1)
+	public void CollectBattleResources(BattleResourceCollectContext p1, BattleResourcePlan p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			int num = ((m_flyObjId > 0) ? m_flyObjId : m_projectileId);
-			_1.AddProjectile(_1, num, BattleResourcePriority.Blocking, "DramaSpawnProjectile");
+			int p3 = ((m_flyObjId > 0) ? m_flyObjId : m_projectileId);
+			p1.AddProjectile(p2, p3, BattleResourcePriority.Blocking, "DramaSpawnProjectile");
 		}
 	}
 }

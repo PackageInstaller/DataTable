@@ -66,38 +66,38 @@ public class UserGuideStepInfo
 
 	public Vector2 OperationAreaSize => m_operationAreaSize;
 
-	public void SetOperationAreaInfo(Vector2 _1, Vector2 _1)
+	public void SetOperationAreaInfo(Vector2 p1, Vector2 p2)
 	{
-		m_operationAreaCenter = _1;
-		m_operationAreaSize = SetRectransform(_1);
+		m_operationAreaCenter = p1;
+		m_operationAreaSize = SetRectransform(p2);
 	}
 
-	public void SetOperationAreaInfo(Camera _1, RectTransform _1)
+	public void SetOperationAreaInfo(Camera p1, RectTransform p2)
 	{
-		Vector2 screenPoint = RectTransformUtility.WorldToScreenPoint(_1, _1.position);
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(_1.GetComponentInChildren<Canvas>(includeInactive: true).gameObject.transform as RectTransform, screenPoint, _1, out var localPoint);
-		m_operationAreaSize = SetRectransform(_1.rect.size);
-		m_operationAreaCenter = localPoint - new Vector2(m_operationAreaSize.x * (_1.pivot.x - 0.5f), m_operationAreaSize.y * (_1.pivot.y - 0.5f));
+		Vector2 screenPoint = RectTransformUtility.WorldToScreenPoint(p1, p2.position);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(p1.GetComponentInChildren<Canvas>(includeInactive: true).gameObject.transform as RectTransform, screenPoint, p1, out var localPoint);
+		m_operationAreaSize = SetRectransform(p2.rect.size);
+		m_operationAreaCenter = localPoint - new Vector2(m_operationAreaSize.x * (p2.pivot.x - 0.5f), m_operationAreaSize.y * (p2.pivot.y - 0.5f));
 	}
 
-	public void SetOperationAreaInfo(Camera _1, Vector2 _1, Vector2 _1)
+	public void SetOperationAreaInfo(Camera p1, Vector2 p2, Vector2 p3)
 	{
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(_1.GetComponentInChildren<Canvas>(includeInactive: true).gameObject.transform as RectTransform, _1, _1, out var localPoint);
-		m_operationAreaSize = SetRectransform(_1);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(p1.GetComponentInChildren<Canvas>(includeInactive: true).gameObject.transform as RectTransform, p2, p1, out var localPoint);
+		m_operationAreaSize = SetRectransform(p3);
 		m_operationAreaCenter = localPoint;
 	}
 
-	public void SetOperationAreaSize(Vector2 _1)
+	public void SetOperationAreaSize(Vector2 p1)
 	{
-		m_operationAreaSize = _1;
+		m_operationAreaSize = p1;
 	}
 
-	private Vector2 SetRectransform(Vector2 _1)
+	private Vector2 SetRectransform(Vector2 p1)
 	{
-		if (_1.x < 15f && _1.y < 15f)
+		if (p1.x < 15f && p1.y < 15f)
 		{
 			return new Vector2(100f, 100f);
 		}
-		return _1;
+		return p1;
 	}
 }

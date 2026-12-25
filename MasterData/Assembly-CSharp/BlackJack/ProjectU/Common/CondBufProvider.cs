@@ -4,20 +4,20 @@ namespace BlackJack.ProjectU.Common;
 
 public class CondBufProvider : IBufProvider
 {
-	private readonly int _0024OV;
+	private readonly int _0024fw;
 
-	public CondBufProvider(int _1)
+	public CondBufProvider(int p1)
 	{
-		_0024OV = _1;
+		_0024fw = p1;
 	}
 
-	public BufSrcType _0024KnC()
+	public BufSrcType _0024joC()
 	{
 		return BufSrcType.CondBuf;
 	}
 
-	public IEnumerable<int> _0024lnC()
+	public IEnumerable<int> _0024JoC()
 	{
-		yield return _0024OV;
+		yield return _0024fw;
 	}
 }

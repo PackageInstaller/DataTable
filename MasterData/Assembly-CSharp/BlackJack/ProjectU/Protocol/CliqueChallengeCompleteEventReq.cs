@@ -44,11 +44,11 @@ public sealed class CliqueChallengeCompleteEventReq : IMessage<CliqueChallengeCo
 	}
 
 	[DebuggerNonUserCode]
-	public CliqueChallengeCompleteEventReq(CliqueChallengeCompleteEventReq _1)
+	public CliqueChallengeCompleteEventReq(CliqueChallengeCompleteEventReq p1)
 		: this()
 	{
-		EventInfo_ = ((_1.EventInfo_ != null) ? _1.EventInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EventInfo_ = ((p1.EventInfo_ != null) ? p1.EventInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class CliqueChallengeCompleteEventReq : IMessage<CliqueChallengeCo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CliqueChallengeCompleteEventReq);
+		return Equals(p1 as CliqueChallengeCompleteEventReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CliqueChallengeCompleteEventReq _1)
+	public bool Equals(CliqueChallengeCompleteEventReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(EventInfo, _1.EventInfo))
+		if (!object.Equals(EventInfo, p1.EventInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class CliqueChallengeCompleteEventReq : IMessage<CliqueChallengeCo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EventInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(EventInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(EventInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class CliqueChallengeCompleteEventReq : IMessage<CliqueChallengeCo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CliqueChallengeCompleteEventReq _1)
+	public void MergeFrom(CliqueChallengeCompleteEventReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.EventInfo_ != null)
+		if (p1.EventInfo_ != null)
 		{
 			if (EventInfo_ == null)
 			{
 				EventInfo_ = new ProCliqueChallengeEventInfo();
 			}
-			EventInfo.MergeFrom(_1.EventInfo);
+			EventInfo.MergeFrom(p1.EventInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (EventInfo_ == null)
 			{
 				EventInfo_ = new ProCliqueChallengeEventInfo();
 			}
-			_1.ReadMessage(EventInfo_);
+			p1.ReadMessage(EventInfo_);
 		}
 	}
 }

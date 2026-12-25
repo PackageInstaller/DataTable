@@ -37,16 +37,16 @@ public sealed class FlopGameChooseUIController : UIControllerBase
 	[AutoBind("./Detail/CloseButton", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_closeButton;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(TearlessGateGridInfo _1)
+	public void UpdateView(TearlessGateGridInfo p1)
 	{
-		m_gridInfo = _1;
-		m_eventConf = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1.EventId);
+		m_gridInfo = p1;
+		m_eventConf = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p1.EventId);
 		ShowList();
 	}
 
@@ -62,32 +62,32 @@ public sealed class FlopGameChooseUIController : UIControllerBase
 		ConfigDataTearlessGateChooseEventInfo configDataTearlessGateChooseEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateChooseEventInfo(m_eventConf.Param1);
 		if (configDataTearlessGateChooseEventInfo != null)
 		{
-			m_titleText.text = ConfigDataUtils._0024MGb(configDataTearlessGateChooseEventInfo.NameStrKey);
-			BagUtilty.SetContentTxt(m_text, ConfigDataUtils._0024MGb(configDataTearlessGateChooseEventInfo.DescStrKey));
+			m_titleText.text = ConfigDataUtils._0024Shb(configDataTearlessGateChooseEventInfo.NameStrKey);
+			BagUtilty.SetContentTxt(m_text, ConfigDataUtils._0024Shb(configDataTearlessGateChooseEventInfo.DescStrKey));
 			UpdateSingleBtn(m_button1, configDataTearlessGateChooseEventInfo.ChooseEffectList.get_Item(0));
 			UpdateSingleBtn(m_button2, (configDataTearlessGateChooseEventInfo.ChooseEffectList.Count > 1) ? configDataTearlessGateChooseEventInfo.ChooseEffectList.get_Item(1) : 0);
 			UpdateSingleBtn(m_button3, (configDataTearlessGateChooseEventInfo.ChooseEffectList.Count > 2) ? configDataTearlessGateChooseEventInfo.ChooseEffectList.get_Item(2) : 0);
 		}
 	}
 
-	private void UpdateSingleBtn(Button _1, int _1)
+	private void UpdateSingleBtn(Button p1, int p2)
 	{
-		if (_1 == 0)
+		if (p2 == 0)
 		{
-			_1.SetActiveSafely(_1: false);
+			p1.SetActiveSafely(p2: false);
 			return;
 		}
-		_1.SetActiveSafely(_1: true);
-		ConfigDataTearlessGateChooseEventEffectInfo configDataTearlessGateChooseEventEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateChooseEventEffectInfo(_1);
-		UnderscoreLinkText underscoreLinkText = UIUtility.FindChildComponent<UnderscoreLinkText>(_1.gameObject, "Text");
+		p1.SetActiveSafely(p2: true);
+		ConfigDataTearlessGateChooseEventEffectInfo configDataTearlessGateChooseEventEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateChooseEventEffectInfo(p2);
+		UnderscoreLinkText underscoreLinkText = UIUtility.FindChildComponent<UnderscoreLinkText>(p1.gameObject, "Text");
 		underscoreLinkText.OnLinkClick.RemoveAllListeners();
 		underscoreLinkText.OnLinkClick.AddListener(OnContentEmojiLinkTextClick);
-		BagUtilty.SetContentTxt(underscoreLinkText, ConfigDataUtils._0024MGb(configDataTearlessGateChooseEventEffectInfo.DescStrKey));
+		BagUtilty.SetContentTxt(underscoreLinkText, ConfigDataUtils._0024Shb(configDataTearlessGateChooseEventEffectInfo.DescStrKey));
 	}
 
-	private void OnContentEmojiLinkTextClick(string _1, string _1)
+	private void OnContentEmojiLinkTextClick(string p1, string p2)
 	{
-		if (_1.Equals("item") && int.TryParse(_1, out var result) && ConfigDataLoader.Instance.GetConfigDataItemInfo(result) != null)
+		if (p1.Equals("item") && int.TryParse(p2, out var result) && ConfigDataLoader.Instance.GetConfigDataItemInfo(result) != null)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(result);
 			CommonItemIconUIController.ShowDefaultItemClickDesc(configDataItemInfo.ItemType, configDataItemInfo.ID, m_text.gameObject);

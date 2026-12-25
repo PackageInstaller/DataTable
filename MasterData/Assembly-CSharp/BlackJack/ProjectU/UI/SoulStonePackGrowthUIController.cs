@@ -20,10 +20,10 @@ public class SoulStonePackGrowthUIController : UIControllerBase
 
 		public Fix64 m_growCoefficient;
 
-		public PropGrowth(CommonPropertyInfo _1, Fix64 _1)
+		public PropGrowth(CommonPropertyInfo p1, Fix64 p2)
 		{
-			m_propInfo = _1;
-			m_growCoefficient = _1;
+			m_propInfo = p1;
+			m_growCoefficient = p2;
 		}
 	}
 
@@ -55,18 +55,18 @@ public class SoulStonePackGrowthUIController : UIControllerBase
 		m_bgButton.onClick.AddListener(HideSoulStonePackGrowth);
 	}
 
-	public void ShowSoulStonePackGrowth(string _1, SoulItemInfo[] _1)
+	public void ShowSoulStonePackGrowth(string p1, SoulItemInfo[] p2)
 	{
 		m_mainStateCtrl.SetToUIStateExtra("Show");
-		UpdateMergedPropGrowthList(_1);
-		m_soulStonePackName.text = _1;
+		UpdateMergedPropGrowthList(p2);
+		m_soulStonePackName.text = p1;
 		int count = m_propGrowthList.Count;
 		int count2 = m_propGrowthUICtrlList.Count;
 		if (count2 < count)
 		{
 			for (int i = 0; i < count - count2; i++)
 			{
-				PropGrowthUIController component = GameObjectInstanteUtil.Instantiate(m_propGrowthTemplate, m_soulStonePropRoot.transform, _1: false).GetComponent<PropGrowthUIController>();
+				PropGrowthUIController component = GameObjectInstanteUtil.Instantiate(m_propGrowthTemplate, m_soulStonePropRoot.transform, p3: false).GetComponent<PropGrowthUIController>();
 				component.BindFields();
 				m_propGrowthUICtrlList.Add(component);
 			}
@@ -76,12 +76,12 @@ public class SoulStonePackGrowthUIController : UIControllerBase
 			PropGrowthUIController propGrowthUIController = m_propGrowthUICtrlList.get_Item(j);
 			if (j < count)
 			{
-				propGrowthUIController.SetActiveSafely(_1: true);
+				propGrowthUIController.SetActiveSafely(p2: true);
 				propGrowthUIController.UpdatePropGrowthInfo(m_propGrowthList.get_Item(j));
 			}
 			else
 			{
-				propGrowthUIController.SetActiveSafely(_1: false);
+				propGrowthUIController.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -92,10 +92,10 @@ public class SoulStonePackGrowthUIController : UIControllerBase
 		m_propGrowthList.Clear();
 	}
 
-	private void UpdateMergedPropGrowthList(SoulItemInfo[] _1)
+	private void UpdateMergedPropGrowthList(SoulItemInfo[] p1)
 	{
 		m_propGrowthList.Clear();
-		foreach (SoulItemInfo soulItemInfo in _1)
+		foreach (SoulItemInfo soulItemInfo in p1)
 		{
 			if (soulItemInfo == null)
 			{
@@ -119,13 +119,13 @@ public class SoulStonePackGrowthUIController : UIControllerBase
 		}
 	}
 
-	private List<PropGrowth> GetPropGrowthList(SoulItemInfo _1)
+	private List<PropGrowth> GetPropGrowthList(SoulItemInfo p1)
 	{
 		List<PropGrowth> list = new List<PropGrowth>();
-		ConfigDataSoulStoneInfo config = _1.Config;
+		ConfigDataSoulStoneInfo config = p1.Config;
 		RepeatedField<CommonPropertyInfo> baseProperties = config.BaseProperties;
 		Dictionary<int, ConfigDataSoulPropertyGrowInfo> dictionary = ConfigDataSoulPropertyGrowInfo.GroupLevel2Infos.get_Item(config.BaseGrowGroupId);
-		int level = _1.Level;
+		int level = p1.Level;
 		ConfigDataSoulPropertyGrowInfo configDataSoulPropertyGrowInfo = null;
 		if (dictionary.ContainsKey(level))
 		{
@@ -145,15 +145,15 @@ public class SoulStonePackGrowthUIController : UIControllerBase
 		{
 			return list;
 		}
-		if (_1.AdvanceProperties.Count <= 0)
+		if (p1.AdvanceProperties.Count <= 0)
 		{
 			return list;
 		}
-		for (int j = 0; j < _1.AdvanceProperties.Count; j++)
+		for (int j = 0; j < p1.AdvanceProperties.Count; j++)
 		{
 			if (configDataSoulLevelInfo.UnlockCount > j)
 			{
-				CommonPropertyInfo commonPropertyInfo = _1.AdvanceProperties.get_Item(j);
+				CommonPropertyInfo commonPropertyInfo = p1.AdvanceProperties.get_Item(j);
 				list.Add(new PropGrowth(commonPropertyInfo, (Fix64)commonPropertyInfo.Value * Fix64.One));
 			}
 		}

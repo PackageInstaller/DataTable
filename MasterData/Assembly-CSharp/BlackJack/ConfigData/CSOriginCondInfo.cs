@@ -61,12 +61,12 @@ public sealed class CSOriginCondInfo : IMessage<CSOriginCondInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public CSOriginCondInfo(CSOriginCondInfo _1)
+	public CSOriginCondInfo(CSOriginCondInfo p1)
 		: this()
 	{
-		OriginId_ = _1.OriginId_;
-		Selected_ = _1.Selected_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		OriginId_ = p1.OriginId_;
+		Selected_ = p1.Selected_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class CSOriginCondInfo : IMessage<CSOriginCondInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CSOriginCondInfo);
+		return Equals(p1 as CSOriginCondInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CSOriginCondInfo _1)
+	public bool Equals(CSOriginCondInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (OriginId != _1.OriginId)
+		if (OriginId != p1.OriginId)
 		{
 			return false;
 		}
-		if (Selected != _1.Selected)
+		if (Selected != p1.Selected)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class CSOriginCondInfo : IMessage<CSOriginCondInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (OriginId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(OriginId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(OriginId);
 		}
 		if (Selected)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(Selected);
+			p1.WriteRawTag(16);
+			p1.WriteBool(Selected);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class CSOriginCondInfo : IMessage<CSOriginCondInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CSOriginCondInfo _1)
+	public void MergeFrom(CSOriginCondInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.OriginId != 0)
+			if (p1.OriginId != 0)
 			{
-				OriginId = _1.OriginId;
+				OriginId = p1.OriginId;
 			}
-			if (_1.Selected)
+			if (p1.Selected)
 			{
-				Selected = _1.Selected;
+				Selected = p1.Selected;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				OriginId = _1.ReadInt32();
+				OriginId = p1.ReadInt32();
 				break;
 			case 16u:
-				Selected = _1.ReadBool();
+				Selected = p1.ReadBool();
 				break;
 			}
 		}

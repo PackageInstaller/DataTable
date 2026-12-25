@@ -56,7 +56,7 @@ public class GuildMemberItemScrollUIController : ScrollItemBaseUIController
 	{
 		get
 		{
-			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && memeberInfo != null && memeberInfo.Summary != null && memeberInfo.Summary.UserId == projectUPlayerContext.GamePlayer._0024ojD())
+			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && memeberInfo != null && memeberInfo.Summary != null && memeberInfo.Summary.UserId == projectUPlayerContext.GamePlayer._0024qkD())
 			{
 				return "Self";
 			}
@@ -70,14 +70,14 @@ public class GuildMemberItemScrollUIController : ScrollItemBaseUIController
 
 	public GuildMemberInfo memeberInfo { get; private set; }
 
-	public void UpdateInfo(GuildMemberInfo _1)
+	public void UpdateInfo(GuildMemberInfo p1)
 	{
-		memeberInfo = _1;
+		memeberInfo = p1;
 		if (memeberInfo != null && memeberInfo.Summary != null)
 		{
 			UIUtility.SetPlayerHead(memeberInfo.Summary, m_head, m_rarity, m_headFrame);
-			TimeSpan timeSpan = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext) ? projectUPlayerContext.GetCurrServerTime() : DateTime.Now) - memeberInfo.Summary.LogoutTime;
-			m_offlineText.text = (memeberInfo.Summary.Online ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildOnline) : UIUtility.TimeSpanToString5(timeSpan));
+			TimeSpan p2 = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext) ? projectUPlayerContext.GetCurrServerTime() : DateTime.Now) - memeberInfo.Summary.LogoutTime;
+			m_offlineText.text = (memeberInfo.Summary.Online ? ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildOnline) : UIUtility.TimeSpanToString5(p2));
 			m_level.text = memeberInfo.Summary.Level.ToString();
 			m_name.text = memeberInfo.Summary.Name;
 			m_activityText.text = memeberInfo.ActivityPoint.ToString();
@@ -100,7 +100,7 @@ public class GuildMemberItemScrollUIController : ScrollItemBaseUIController
 		}
 	}
 
-	public void UpdateSelect(GuildMemberInfo _1)
+	public void UpdateSelect(GuildMemberInfo p1)
 	{
 	}
 }

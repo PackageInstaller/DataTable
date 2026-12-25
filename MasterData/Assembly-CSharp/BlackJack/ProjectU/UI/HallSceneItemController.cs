@@ -25,22 +25,22 @@ public class HallSceneItemController : HallSceneBaseItemController
 	[AutoBind("./Icon/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_numText;
 
-	public void ShowItem(SouShenGuildHallMonsterRefinerInfo _1, HallCharSlotSetting _1)
+	public void ShowItem(SouShenGuildHallMonsterRefinerInfo p1, HallCharSlotSetting p2)
 	{
-		m_slot = _1;
-		m_refinerInfo = _1;
+		m_slot = p2;
+		m_refinerInfo = p1;
 		ShowInternal();
 	}
 
 	protected override void ShowInternal()
 	{
 		m_qipao.SetToUIStateExtra("Battle");
-		m_icon.SetActiveSafely(_1: false);
+		m_icon.SetActiveSafely(p2: false);
 		if (m_refinerInfo != null)
 		{
 			m_text.text = m_refinerInfo.GuildHallMonsterRefinerConf.Name;
-			m_icon.SetActiveSafely(m_refinerInfo._0024SLb().Count > 0);
-			m_numText.text = m_refinerInfo._0024SLb().Count.ToString();
+			m_icon.SetActiveSafely(m_refinerInfo._0024Ymb().Count > 0);
+			m_numText.text = m_refinerInfo._0024Ymb().Count.ToString();
 		}
 	}
 

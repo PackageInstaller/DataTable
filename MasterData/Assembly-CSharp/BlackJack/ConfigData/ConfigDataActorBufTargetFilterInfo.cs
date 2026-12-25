@@ -23,7 +23,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 
 	public const int CastTargetFilterTypeListFieldNumber = 4;
 
-	private static readonly FieldCodec<BufTargetFilterTargetType> _repeated_CastTargetFilterTypeList_codec = FieldCodec.ForEnum(34u, (BufTargetFilterTargetType result) => (int)result, (int result) => (BufTargetFilterTargetType)result);
+	private static readonly FieldCodec<BufTargetFilterTargetType> _repeated_CastTargetFilterTypeList_codec = FieldCodec.ForEnum(34u, (BufTargetFilterTargetType p1) => (int)p1, (int p1) => (BufTargetFilterTargetType)p1);
 
 	private RepeatedField<BufTargetFilterTargetType> CastTargetFilterTypeList_ = CommonFields.DefaultBufTargetFilterTargetTypes;
 
@@ -39,31 +39,31 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 
 	public const int GenderFieldNumber = 7;
 
-	private static readonly FieldCodec<ActorGender> _repeated_Gender_codec = FieldCodec.ForEnum(58u, (ActorGender result) => (int)result, (int result) => (ActorGender)result);
+	private static readonly FieldCodec<ActorGender> _repeated_Gender_codec = FieldCodec.ForEnum(58u, (ActorGender p1) => (int)p1, (int p1) => (ActorGender)p1);
 
 	private RepeatedField<ActorGender> Gender_ = CommonFields.DefaultActorGenders;
 
 	public const int ActorSignFieldNumber = 8;
 
-	private static readonly FieldCodec<ActorSign> _repeated_ActorSign_codec = FieldCodec.ForEnum(66u, (ActorSign result) => (int)result, (int result) => (ActorSign)result);
+	private static readonly FieldCodec<ActorSign> _repeated_ActorSign_codec = FieldCodec.ForEnum(66u, (ActorSign p1) => (int)p1, (int p1) => (ActorSign)p1);
 
 	private RepeatedField<ActorSign> ActorSign_ = CommonFields.DefaultActorSigns;
 
 	public const int EthnicFieldNumber = 9;
 
-	private static readonly FieldCodec<EthnicType> _repeated_Ethnic_codec = FieldCodec.ForEnum(74u, (EthnicType result) => (int)result, (int result) => (EthnicType)result);
+	private static readonly FieldCodec<EthnicType> _repeated_Ethnic_codec = FieldCodec.ForEnum(74u, (EthnicType p1) => (int)p1, (int p1) => (EthnicType)p1);
 
 	private RepeatedField<EthnicType> Ethnic_ = CommonFields.DefaultEthnicTypes;
 
 	public const int CareerFieldNumber = 10;
 
-	private static readonly FieldCodec<CareerType> _repeated_Career_codec = FieldCodec.ForEnum(82u, (CareerType result) => (int)result, (int result) => (CareerType)result);
+	private static readonly FieldCodec<CareerType> _repeated_Career_codec = FieldCodec.ForEnum(82u, (CareerType p1) => (int)p1, (int p1) => (CareerType)p1);
 
 	private RepeatedField<CareerType> Career_ = CommonFields.DefaultCareerTypes;
 
 	public const int CliqueFieldNumber = 11;
 
-	private static readonly FieldCodec<CliqueType> _repeated_Clique_codec = FieldCodec.ForEnum(90u, (CliqueType result) => (int)result, (int result) => (CliqueType)result);
+	private static readonly FieldCodec<CliqueType> _repeated_Clique_codec = FieldCodec.ForEnum(90u, (CliqueType p1) => (int)p1, (int p1) => (CliqueType)p1);
 
 	private RepeatedField<CliqueType> Clique_ = CommonFields.DefaultCliqueTypes;
 
@@ -598,52 +598,52 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataActorBufTargetFilterInfo(ConfigDataActorBufTargetFilterInfo _1)
+	public ConfigDataActorBufTargetFilterInfo(ConfigDataActorBufTargetFilterInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CastTargetFilterType_ = _1.CastTargetFilterType_;
-		CastTargetFilterTypeList_ = _1.CastTargetFilterTypeList_.Clone();
-		CastTargetFilterTypeParamList_ = _1.CastTargetFilterTypeParamList_.Clone();
-		IsIncludeSelf_ = _1.IsIncludeSelf_;
-		Gender_ = _1.Gender_.Clone();
-		ActorSign_ = _1.ActorSign_.Clone();
-		Ethnic_ = _1.Ethnic_.Clone();
-		Career_ = _1.Career_.Clone();
-		Clique_ = _1.Clique_.Clone();
-		GroundBuf_ = _1.GroundBuf_.Clone();
-		UnGroundBuf_ = _1.UnGroundBuf_.Clone();
-		MoveType_ = _1.MoveType_;
-		Compare2Target_ = _1.Compare2Target_.Clone();
-		Compare2TargetParams_ = _1.Compare2TargetParams_.Clone();
-		CharPropCompare2Target_ = _1.CharPropCompare2Target_.Clone();
-		ContainsBufCategory_ = _1.ContainsBufCategory_.Clone();
-		UnContainsBufCategory_ = _1.UnContainsBufCategory_.Clone();
-		ContainBufID_ = _1.ContainBufID_;
-		UnContainBufID_ = _1.UnContainBufID_;
-		HpPercent_ = _1.HpPercent_.Clone();
-		SortProp_ = _1.SortProp_;
-		SortOrder_ = _1.SortOrder_;
-		ContainBufIDAndIsAttachBySelf_ = _1.ContainBufIDAndIsAttachBySelf_;
-		UnContainBufIDAndIsAttachBySelf_ = _1.UnContainBufIDAndIsAttachBySelf_;
-		IsCheckTargetBeAttackDamageFlag_ = _1.IsCheckTargetBeAttackDamageFlag_;
-		TargetBeAttackDamageFlagCond_ = _1.TargetBeAttackDamageFlagCond_;
-		TargetBeAttackDamageSkillSrc_ = _1.TargetBeAttackDamageSkillSrc_;
-		SumNumberOfSkillNotInCD_ = _1.SumNumberOfSkillNotInCD_.Clone();
-		InCurrentContextSkillAffectTargets_ = _1.InCurrentContextSkillAffectTargets_;
-		IsActionInitiator_ = _1.IsActionInitiator_;
-		TargetIsCountlessTiesEndpoint_ = _1.TargetIsCountlessTiesEndpoint_;
-		InCurrentContextSkillExtraLogicAffectTargets_ = _1.InCurrentContextSkillExtraLogicAffectTargets_;
-		InCurrentContextSkillGridSelect_ = _1.InCurrentContextSkillGridSelect_;
-		IsActionEnd_ = _1.IsActionEnd_;
-		IsBehindMeWhenDirectionSkillAttack_ = _1.IsBehindMeWhenDirectionSkillAttack_;
-		SumNumberOfSkillInCD_ = _1.SumNumberOfSkillInCD_.Clone();
-		TargetIsSrcActorOfThisBuff_ = _1.TargetIsSrcActorOfThisBuff_;
-		SetBufSrcAsFilterSrc_ = _1.SetBufSrcAsFilterSrc_;
-		IgnoreDead_ = _1.IgnoreDead_;
-		SignRestraint_ = _1.SignRestraint_;
-		ContainBufIDAndLevel_ = _1.ContainBufIDAndLevel_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CastTargetFilterType_ = p1.CastTargetFilterType_;
+		CastTargetFilterTypeList_ = p1.CastTargetFilterTypeList_.Clone();
+		CastTargetFilterTypeParamList_ = p1.CastTargetFilterTypeParamList_.Clone();
+		IsIncludeSelf_ = p1.IsIncludeSelf_;
+		Gender_ = p1.Gender_.Clone();
+		ActorSign_ = p1.ActorSign_.Clone();
+		Ethnic_ = p1.Ethnic_.Clone();
+		Career_ = p1.Career_.Clone();
+		Clique_ = p1.Clique_.Clone();
+		GroundBuf_ = p1.GroundBuf_.Clone();
+		UnGroundBuf_ = p1.UnGroundBuf_.Clone();
+		MoveType_ = p1.MoveType_;
+		Compare2Target_ = p1.Compare2Target_.Clone();
+		Compare2TargetParams_ = p1.Compare2TargetParams_.Clone();
+		CharPropCompare2Target_ = p1.CharPropCompare2Target_.Clone();
+		ContainsBufCategory_ = p1.ContainsBufCategory_.Clone();
+		UnContainsBufCategory_ = p1.UnContainsBufCategory_.Clone();
+		ContainBufID_ = p1.ContainBufID_;
+		UnContainBufID_ = p1.UnContainBufID_;
+		HpPercent_ = p1.HpPercent_.Clone();
+		SortProp_ = p1.SortProp_;
+		SortOrder_ = p1.SortOrder_;
+		ContainBufIDAndIsAttachBySelf_ = p1.ContainBufIDAndIsAttachBySelf_;
+		UnContainBufIDAndIsAttachBySelf_ = p1.UnContainBufIDAndIsAttachBySelf_;
+		IsCheckTargetBeAttackDamageFlag_ = p1.IsCheckTargetBeAttackDamageFlag_;
+		TargetBeAttackDamageFlagCond_ = p1.TargetBeAttackDamageFlagCond_;
+		TargetBeAttackDamageSkillSrc_ = p1.TargetBeAttackDamageSkillSrc_;
+		SumNumberOfSkillNotInCD_ = p1.SumNumberOfSkillNotInCD_.Clone();
+		InCurrentContextSkillAffectTargets_ = p1.InCurrentContextSkillAffectTargets_;
+		IsActionInitiator_ = p1.IsActionInitiator_;
+		TargetIsCountlessTiesEndpoint_ = p1.TargetIsCountlessTiesEndpoint_;
+		InCurrentContextSkillExtraLogicAffectTargets_ = p1.InCurrentContextSkillExtraLogicAffectTargets_;
+		InCurrentContextSkillGridSelect_ = p1.InCurrentContextSkillGridSelect_;
+		IsActionEnd_ = p1.IsActionEnd_;
+		IsBehindMeWhenDirectionSkillAttack_ = p1.IsBehindMeWhenDirectionSkillAttack_;
+		SumNumberOfSkillInCD_ = p1.SumNumberOfSkillInCD_.Clone();
+		TargetIsSrcActorOfThisBuff_ = p1.TargetIsSrcActorOfThisBuff_;
+		SetBufSrcAsFilterSrc_ = p1.SetBufSrcAsFilterSrc_;
+		IgnoreDead_ = p1.IgnoreDead_;
+		SignRestraint_ = p1.SignRestraint_;
+		ContainBufIDAndLevel_ = p1.ContainBufIDAndLevel_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -653,191 +653,191 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataActorBufTargetFilterInfo);
+		return Equals(p1 as ConfigDataActorBufTargetFilterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataActorBufTargetFilterInfo _1)
+	public bool Equals(ConfigDataActorBufTargetFilterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CastTargetFilterType != _1.CastTargetFilterType)
+		if (CastTargetFilterType != p1.CastTargetFilterType)
 		{
 			return false;
 		}
-		if (!CastTargetFilterTypeList_.Equals(_1.CastTargetFilterTypeList_))
+		if (!CastTargetFilterTypeList_.Equals(p1.CastTargetFilterTypeList_))
 		{
 			return false;
 		}
-		if (!CastTargetFilterTypeParamList_.Equals(_1.CastTargetFilterTypeParamList_))
+		if (!CastTargetFilterTypeParamList_.Equals(p1.CastTargetFilterTypeParamList_))
 		{
 			return false;
 		}
-		if (IsIncludeSelf != _1.IsIncludeSelf)
+		if (IsIncludeSelf != p1.IsIncludeSelf)
 		{
 			return false;
 		}
-		if (!Gender_.Equals(_1.Gender_))
+		if (!Gender_.Equals(p1.Gender_))
 		{
 			return false;
 		}
-		if (!ActorSign_.Equals(_1.ActorSign_))
+		if (!ActorSign_.Equals(p1.ActorSign_))
 		{
 			return false;
 		}
-		if (!Ethnic_.Equals(_1.Ethnic_))
+		if (!Ethnic_.Equals(p1.Ethnic_))
 		{
 			return false;
 		}
-		if (!Career_.Equals(_1.Career_))
+		if (!Career_.Equals(p1.Career_))
 		{
 			return false;
 		}
-		if (!Clique_.Equals(_1.Clique_))
+		if (!Clique_.Equals(p1.Clique_))
 		{
 			return false;
 		}
-		if (!GroundBuf_.Equals(_1.GroundBuf_))
+		if (!GroundBuf_.Equals(p1.GroundBuf_))
 		{
 			return false;
 		}
-		if (!UnGroundBuf_.Equals(_1.UnGroundBuf_))
+		if (!UnGroundBuf_.Equals(p1.UnGroundBuf_))
 		{
 			return false;
 		}
-		if (MoveType != _1.MoveType)
+		if (MoveType != p1.MoveType)
 		{
 			return false;
 		}
-		if (!Compare2Target_.Equals(_1.Compare2Target_))
+		if (!Compare2Target_.Equals(p1.Compare2Target_))
 		{
 			return false;
 		}
-		if (!Compare2TargetParams_.Equals(_1.Compare2TargetParams_))
+		if (!Compare2TargetParams_.Equals(p1.Compare2TargetParams_))
 		{
 			return false;
 		}
-		if (!CharPropCompare2Target_.Equals(_1.CharPropCompare2Target_))
+		if (!CharPropCompare2Target_.Equals(p1.CharPropCompare2Target_))
 		{
 			return false;
 		}
-		if (!ContainsBufCategory_.Equals(_1.ContainsBufCategory_))
+		if (!ContainsBufCategory_.Equals(p1.ContainsBufCategory_))
 		{
 			return false;
 		}
-		if (!UnContainsBufCategory_.Equals(_1.UnContainsBufCategory_))
+		if (!UnContainsBufCategory_.Equals(p1.UnContainsBufCategory_))
 		{
 			return false;
 		}
-		if (ContainBufID != _1.ContainBufID)
+		if (ContainBufID != p1.ContainBufID)
 		{
 			return false;
 		}
-		if (UnContainBufID != _1.UnContainBufID)
+		if (UnContainBufID != p1.UnContainBufID)
 		{
 			return false;
 		}
-		if (!HpPercent_.Equals(_1.HpPercent_))
+		if (!HpPercent_.Equals(p1.HpPercent_))
 		{
 			return false;
 		}
-		if (SortProp != _1.SortProp)
+		if (SortProp != p1.SortProp)
 		{
 			return false;
 		}
-		if (SortOrder != _1.SortOrder)
+		if (SortOrder != p1.SortOrder)
 		{
 			return false;
 		}
-		if (ContainBufIDAndIsAttachBySelf != _1.ContainBufIDAndIsAttachBySelf)
+		if (ContainBufIDAndIsAttachBySelf != p1.ContainBufIDAndIsAttachBySelf)
 		{
 			return false;
 		}
-		if (UnContainBufIDAndIsAttachBySelf != _1.UnContainBufIDAndIsAttachBySelf)
+		if (UnContainBufIDAndIsAttachBySelf != p1.UnContainBufIDAndIsAttachBySelf)
 		{
 			return false;
 		}
-		if (IsCheckTargetBeAttackDamageFlag != _1.IsCheckTargetBeAttackDamageFlag)
+		if (IsCheckTargetBeAttackDamageFlag != p1.IsCheckTargetBeAttackDamageFlag)
 		{
 			return false;
 		}
-		if (TargetBeAttackDamageFlagCond != _1.TargetBeAttackDamageFlagCond)
+		if (TargetBeAttackDamageFlagCond != p1.TargetBeAttackDamageFlagCond)
 		{
 			return false;
 		}
-		if (TargetBeAttackDamageSkillSrc != _1.TargetBeAttackDamageSkillSrc)
+		if (TargetBeAttackDamageSkillSrc != p1.TargetBeAttackDamageSkillSrc)
 		{
 			return false;
 		}
-		if (!SumNumberOfSkillNotInCD_.Equals(_1.SumNumberOfSkillNotInCD_))
+		if (!SumNumberOfSkillNotInCD_.Equals(p1.SumNumberOfSkillNotInCD_))
 		{
 			return false;
 		}
-		if (InCurrentContextSkillAffectTargets != _1.InCurrentContextSkillAffectTargets)
+		if (InCurrentContextSkillAffectTargets != p1.InCurrentContextSkillAffectTargets)
 		{
 			return false;
 		}
-		if (IsActionInitiator != _1.IsActionInitiator)
+		if (IsActionInitiator != p1.IsActionInitiator)
 		{
 			return false;
 		}
-		if (TargetIsCountlessTiesEndpoint != _1.TargetIsCountlessTiesEndpoint)
+		if (TargetIsCountlessTiesEndpoint != p1.TargetIsCountlessTiesEndpoint)
 		{
 			return false;
 		}
-		if (InCurrentContextSkillExtraLogicAffectTargets != _1.InCurrentContextSkillExtraLogicAffectTargets)
+		if (InCurrentContextSkillExtraLogicAffectTargets != p1.InCurrentContextSkillExtraLogicAffectTargets)
 		{
 			return false;
 		}
-		if (InCurrentContextSkillGridSelect != _1.InCurrentContextSkillGridSelect)
+		if (InCurrentContextSkillGridSelect != p1.InCurrentContextSkillGridSelect)
 		{
 			return false;
 		}
-		if (IsActionEnd != _1.IsActionEnd)
+		if (IsActionEnd != p1.IsActionEnd)
 		{
 			return false;
 		}
-		if (IsBehindMeWhenDirectionSkillAttack != _1.IsBehindMeWhenDirectionSkillAttack)
+		if (IsBehindMeWhenDirectionSkillAttack != p1.IsBehindMeWhenDirectionSkillAttack)
 		{
 			return false;
 		}
-		if (!SumNumberOfSkillInCD_.Equals(_1.SumNumberOfSkillInCD_))
+		if (!SumNumberOfSkillInCD_.Equals(p1.SumNumberOfSkillInCD_))
 		{
 			return false;
 		}
-		if (TargetIsSrcActorOfThisBuff != _1.TargetIsSrcActorOfThisBuff)
+		if (TargetIsSrcActorOfThisBuff != p1.TargetIsSrcActorOfThisBuff)
 		{
 			return false;
 		}
-		if (SetBufSrcAsFilterSrc != _1.SetBufSrcAsFilterSrc)
+		if (SetBufSrcAsFilterSrc != p1.SetBufSrcAsFilterSrc)
 		{
 			return false;
 		}
-		if (IgnoreDead != _1.IgnoreDead)
+		if (IgnoreDead != p1.IgnoreDead)
 		{
 			return false;
 		}
-		if (SignRestraint != _1.SignRestraint)
+		if (SignRestraint != p1.SignRestraint)
 		{
 			return false;
 		}
-		if (!ContainBufIDAndLevel_.Equals(_1.ContainBufIDAndLevel_))
+		if (!ContainBufIDAndLevel_.Equals(p1.ContainBufIDAndLevel_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -972,149 +972,149 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CastTargetFilterType != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CastTargetFilterType);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CastTargetFilterType);
 		}
-		CastTargetFilterTypeList_.WriteTo(_1, _repeated_CastTargetFilterTypeList_codec);
-		CastTargetFilterTypeParamList_.WriteTo(_1, _repeated_CastTargetFilterTypeParamList_codec);
+		CastTargetFilterTypeList_.WriteTo(p1, _repeated_CastTargetFilterTypeList_codec);
+		CastTargetFilterTypeParamList_.WriteTo(p1, _repeated_CastTargetFilterTypeParamList_codec);
 		if (IsIncludeSelf)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsIncludeSelf);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsIncludeSelf);
 		}
-		Gender_.WriteTo(_1, _repeated_Gender_codec);
-		ActorSign_.WriteTo(_1, _repeated_ActorSign_codec);
-		Ethnic_.WriteTo(_1, _repeated_Ethnic_codec);
-		Career_.WriteTo(_1, _repeated_Career_codec);
-		Clique_.WriteTo(_1, _repeated_Clique_codec);
-		GroundBuf_.WriteTo(_1, _repeated_GroundBuf_codec);
-		UnGroundBuf_.WriteTo(_1, _repeated_UnGroundBuf_codec);
+		Gender_.WriteTo(p1, _repeated_Gender_codec);
+		ActorSign_.WriteTo(p1, _repeated_ActorSign_codec);
+		Ethnic_.WriteTo(p1, _repeated_Ethnic_codec);
+		Career_.WriteTo(p1, _repeated_Career_codec);
+		Clique_.WriteTo(p1, _repeated_Clique_codec);
+		GroundBuf_.WriteTo(p1, _repeated_GroundBuf_codec);
+		UnGroundBuf_.WriteTo(p1, _repeated_UnGroundBuf_codec);
 		if (MoveType != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(MoveType);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(MoveType);
 		}
-		Compare2Target_.WriteTo(_1, _repeated_Compare2Target_codec);
-		Compare2TargetParams_.WriteTo(_1, _repeated_Compare2TargetParams_codec);
-		CharPropCompare2Target_.WriteTo(_1, _repeated_CharPropCompare2Target_codec);
-		ContainsBufCategory_.WriteTo(_1, _repeated_ContainsBufCategory_codec);
-		UnContainsBufCategory_.WriteTo(_1, _repeated_UnContainsBufCategory_codec);
+		Compare2Target_.WriteTo(p1, _repeated_Compare2Target_codec);
+		Compare2TargetParams_.WriteTo(p1, _repeated_Compare2TargetParams_codec);
+		CharPropCompare2Target_.WriteTo(p1, _repeated_CharPropCompare2Target_codec);
+		ContainsBufCategory_.WriteTo(p1, _repeated_ContainsBufCategory_codec);
+		UnContainsBufCategory_.WriteTo(p1, _repeated_UnContainsBufCategory_codec);
 		if (ContainBufID != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(ContainBufID);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(ContainBufID);
 		}
 		if (UnContainBufID != 0)
 		{
-			_1.WriteRawTag(168, 1);
-			_1.WriteInt32(UnContainBufID);
+			p1.WriteRawTag(168, 1);
+			p1.WriteInt32(UnContainBufID);
 		}
-		HpPercent_.WriteTo(_1, _repeated_HpPercent_codec);
+		HpPercent_.WriteTo(p1, _repeated_HpPercent_codec);
 		if (SortProp != 0)
 		{
-			_1.WriteRawTag(184, 1);
-			_1.WriteInt32(SortProp);
+			p1.WriteRawTag(184, 1);
+			p1.WriteInt32(SortProp);
 		}
 		if (SortOrder != 0)
 		{
-			_1.WriteRawTag(192, 1);
-			_1.WriteInt32(SortOrder);
+			p1.WriteRawTag(192, 1);
+			p1.WriteInt32(SortOrder);
 		}
 		if (ContainBufIDAndIsAttachBySelf != 0)
 		{
-			_1.WriteRawTag(200, 1);
-			_1.WriteInt32(ContainBufIDAndIsAttachBySelf);
+			p1.WriteRawTag(200, 1);
+			p1.WriteInt32(ContainBufIDAndIsAttachBySelf);
 		}
 		if (UnContainBufIDAndIsAttachBySelf != 0)
 		{
-			_1.WriteRawTag(208, 1);
-			_1.WriteInt32(UnContainBufIDAndIsAttachBySelf);
+			p1.WriteRawTag(208, 1);
+			p1.WriteInt32(UnContainBufIDAndIsAttachBySelf);
 		}
 		if (IsCheckTargetBeAttackDamageFlag)
 		{
-			_1.WriteRawTag(216, 1);
-			_1.WriteBool(IsCheckTargetBeAttackDamageFlag);
+			p1.WriteRawTag(216, 1);
+			p1.WriteBool(IsCheckTargetBeAttackDamageFlag);
 		}
 		if (TargetBeAttackDamageFlagCond != 0)
 		{
-			_1.WriteRawTag(224, 1);
-			_1.WriteInt32(TargetBeAttackDamageFlagCond);
+			p1.WriteRawTag(224, 1);
+			p1.WriteInt32(TargetBeAttackDamageFlagCond);
 		}
 		if (TargetBeAttackDamageSkillSrc != 0)
 		{
-			_1.WriteRawTag(232, 1);
-			_1.WriteInt32(TargetBeAttackDamageSkillSrc);
+			p1.WriteRawTag(232, 1);
+			p1.WriteInt32(TargetBeAttackDamageSkillSrc);
 		}
-		SumNumberOfSkillNotInCD_.WriteTo(_1, _repeated_SumNumberOfSkillNotInCD_codec);
+		SumNumberOfSkillNotInCD_.WriteTo(p1, _repeated_SumNumberOfSkillNotInCD_codec);
 		if (InCurrentContextSkillAffectTargets != 0)
 		{
-			_1.WriteRawTag(248, 1);
-			_1.WriteInt32(InCurrentContextSkillAffectTargets);
+			p1.WriteRawTag(248, 1);
+			p1.WriteInt32(InCurrentContextSkillAffectTargets);
 		}
 		if (IsActionInitiator != 0)
 		{
-			_1.WriteRawTag(128, 2);
-			_1.WriteInt32(IsActionInitiator);
+			p1.WriteRawTag(128, 2);
+			p1.WriteInt32(IsActionInitiator);
 		}
 		if (TargetIsCountlessTiesEndpoint != 0)
 		{
-			_1.WriteRawTag(136, 2);
-			_1.WriteInt32(TargetIsCountlessTiesEndpoint);
+			p1.WriteRawTag(136, 2);
+			p1.WriteInt32(TargetIsCountlessTiesEndpoint);
 		}
 		if (InCurrentContextSkillExtraLogicAffectTargets != 0)
 		{
-			_1.WriteRawTag(144, 2);
-			_1.WriteInt32(InCurrentContextSkillExtraLogicAffectTargets);
+			p1.WriteRawTag(144, 2);
+			p1.WriteInt32(InCurrentContextSkillExtraLogicAffectTargets);
 		}
 		if (InCurrentContextSkillGridSelect != 0)
 		{
-			_1.WriteRawTag(152, 2);
-			_1.WriteInt32(InCurrentContextSkillGridSelect);
+			p1.WriteRawTag(152, 2);
+			p1.WriteInt32(InCurrentContextSkillGridSelect);
 		}
 		if (IsActionEnd != 0)
 		{
-			_1.WriteRawTag(160, 2);
-			_1.WriteInt32(IsActionEnd);
+			p1.WriteRawTag(160, 2);
+			p1.WriteInt32(IsActionEnd);
 		}
 		if (IsBehindMeWhenDirectionSkillAttack != 0)
 		{
-			_1.WriteRawTag(168, 2);
-			_1.WriteInt32(IsBehindMeWhenDirectionSkillAttack);
+			p1.WriteRawTag(168, 2);
+			p1.WriteInt32(IsBehindMeWhenDirectionSkillAttack);
 		}
-		SumNumberOfSkillInCD_.WriteTo(_1, _repeated_SumNumberOfSkillInCD_codec);
+		SumNumberOfSkillInCD_.WriteTo(p1, _repeated_SumNumberOfSkillInCD_codec);
 		if (TargetIsSrcActorOfThisBuff != 0)
 		{
-			_1.WriteRawTag(184, 2);
-			_1.WriteInt32(TargetIsSrcActorOfThisBuff);
+			p1.WriteRawTag(184, 2);
+			p1.WriteInt32(TargetIsSrcActorOfThisBuff);
 		}
 		if (SetBufSrcAsFilterSrc != 0)
 		{
-			_1.WriteRawTag(192, 2);
-			_1.WriteInt32(SetBufSrcAsFilterSrc);
+			p1.WriteRawTag(192, 2);
+			p1.WriteInt32(SetBufSrcAsFilterSrc);
 		}
 		if (IgnoreDead)
 		{
-			_1.WriteRawTag(200, 2);
-			_1.WriteBool(IgnoreDead);
+			p1.WriteRawTag(200, 2);
+			p1.WriteBool(IgnoreDead);
 		}
 		if (SignRestraint != 0)
 		{
-			_1.WriteRawTag(208, 2);
-			_1.WriteInt32(SignRestraint);
+			p1.WriteRawTag(208, 2);
+			p1.WriteInt32(SignRestraint);
 		}
-		ContainBufIDAndLevel_.WriteTo(_1, _repeated_ContainBufIDAndLevel_codec);
+		ContainBufIDAndLevel_.WriteTo(p1, _repeated_ContainBufIDAndLevel_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -1244,24 +1244,24 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataActorBufTargetFilterInfo _1)
+	public void MergeFrom(ConfigDataActorBufTargetFilterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CastTargetFilterType != 0)
+		if (p1.CastTargetFilterType != 0)
 		{
-			CastTargetFilterType = _1.CastTargetFilterType;
+			CastTargetFilterType = p1.CastTargetFilterType;
 		}
 		if (CastTargetFilterTypeList_ == CommonFields.DefaultBufTargetFilterTargetTypes)
 		{
 			CastTargetFilterTypeList_ = CommonFields.TempBufTargetFilterTargetTypes;
-			CastTargetFilterTypeList_.Add(_1.CastTargetFilterTypeList_);
+			CastTargetFilterTypeList_.Add(p1.CastTargetFilterTypeList_);
 			if (CastTargetFilterTypeList_.Count != 0)
 			{
 				CommonFields.TempBufTargetFilterTargetTypes = new RepeatedField<BufTargetFilterTargetType>();
@@ -1273,12 +1273,12 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			CastTargetFilterTypeList_.Add(_1.CastTargetFilterTypeList_);
+			CastTargetFilterTypeList_.Add(p1.CastTargetFilterTypeList_);
 		}
 		if (CastTargetFilterTypeParamList_ == CommonFields.DefaultInts)
 		{
 			CastTargetFilterTypeParamList_ = CommonFields.TempInts;
-			CastTargetFilterTypeParamList_.Add(_1.CastTargetFilterTypeParamList_);
+			CastTargetFilterTypeParamList_.Add(p1.CastTargetFilterTypeParamList_);
 			if (CastTargetFilterTypeParamList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1290,16 +1290,16 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			CastTargetFilterTypeParamList_.Add(_1.CastTargetFilterTypeParamList_);
+			CastTargetFilterTypeParamList_.Add(p1.CastTargetFilterTypeParamList_);
 		}
-		if (_1.IsIncludeSelf)
+		if (p1.IsIncludeSelf)
 		{
-			IsIncludeSelf = _1.IsIncludeSelf;
+			IsIncludeSelf = p1.IsIncludeSelf;
 		}
 		if (Gender_ == CommonFields.DefaultActorGenders)
 		{
 			Gender_ = CommonFields.TempActorGenders;
-			Gender_.Add(_1.Gender_);
+			Gender_.Add(p1.Gender_);
 			if (Gender_.Count != 0)
 			{
 				CommonFields.TempActorGenders = new RepeatedField<ActorGender>();
@@ -1311,12 +1311,12 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			Gender_.Add(_1.Gender_);
+			Gender_.Add(p1.Gender_);
 		}
 		if (ActorSign_ == CommonFields.DefaultActorSigns)
 		{
 			ActorSign_ = CommonFields.TempActorSigns;
-			ActorSign_.Add(_1.ActorSign_);
+			ActorSign_.Add(p1.ActorSign_);
 			if (ActorSign_.Count != 0)
 			{
 				CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -1328,12 +1328,12 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			ActorSign_.Add(_1.ActorSign_);
+			ActorSign_.Add(p1.ActorSign_);
 		}
 		if (Ethnic_ == CommonFields.DefaultEthnicTypes)
 		{
 			Ethnic_ = CommonFields.TempEthnicTypes;
-			Ethnic_.Add(_1.Ethnic_);
+			Ethnic_.Add(p1.Ethnic_);
 			if (Ethnic_.Count != 0)
 			{
 				CommonFields.TempEthnicTypes = new RepeatedField<EthnicType>();
@@ -1345,12 +1345,12 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			Ethnic_.Add(_1.Ethnic_);
+			Ethnic_.Add(p1.Ethnic_);
 		}
 		if (Career_ == CommonFields.DefaultCareerTypes)
 		{
 			Career_ = CommonFields.TempCareerTypes;
-			Career_.Add(_1.Career_);
+			Career_.Add(p1.Career_);
 			if (Career_.Count != 0)
 			{
 				CommonFields.TempCareerTypes = new RepeatedField<CareerType>();
@@ -1362,12 +1362,12 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			Career_.Add(_1.Career_);
+			Career_.Add(p1.Career_);
 		}
 		if (Clique_ == CommonFields.DefaultCliqueTypes)
 		{
 			Clique_ = CommonFields.TempCliqueTypes;
-			Clique_.Add(_1.Clique_);
+			Clique_.Add(p1.Clique_);
 			if (Clique_.Count != 0)
 			{
 				CommonFields.TempCliqueTypes = new RepeatedField<CliqueType>();
@@ -1379,12 +1379,12 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			Clique_.Add(_1.Clique_);
+			Clique_.Add(p1.Clique_);
 		}
 		if (GroundBuf_ == CommonFields.DefaultInts)
 		{
 			GroundBuf_ = CommonFields.TempInts;
-			GroundBuf_.Add(_1.GroundBuf_);
+			GroundBuf_.Add(p1.GroundBuf_);
 			if (GroundBuf_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1396,12 +1396,12 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			GroundBuf_.Add(_1.GroundBuf_);
+			GroundBuf_.Add(p1.GroundBuf_);
 		}
 		if (UnGroundBuf_ == CommonFields.DefaultInts)
 		{
 			UnGroundBuf_ = CommonFields.TempInts;
-			UnGroundBuf_.Add(_1.UnGroundBuf_);
+			UnGroundBuf_.Add(p1.UnGroundBuf_);
 			if (UnGroundBuf_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1413,16 +1413,16 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			UnGroundBuf_.Add(_1.UnGroundBuf_);
+			UnGroundBuf_.Add(p1.UnGroundBuf_);
 		}
-		if (_1.MoveType != 0)
+		if (p1.MoveType != 0)
 		{
-			MoveType = _1.MoveType;
+			MoveType = p1.MoveType;
 		}
 		if (Compare2Target_ == CommonFields.DefaultInts)
 		{
 			Compare2Target_ = CommonFields.TempInts;
-			Compare2Target_.Add(_1.Compare2Target_);
+			Compare2Target_.Add(p1.Compare2Target_);
 			if (Compare2Target_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1434,12 +1434,12 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			Compare2Target_.Add(_1.Compare2Target_);
+			Compare2Target_.Add(p1.Compare2Target_);
 		}
 		if (Compare2TargetParams_ == CommonFields.DefaultInts)
 		{
 			Compare2TargetParams_ = CommonFields.TempInts;
-			Compare2TargetParams_.Add(_1.Compare2TargetParams_);
+			Compare2TargetParams_.Add(p1.Compare2TargetParams_);
 			if (Compare2TargetParams_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1451,12 +1451,12 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			Compare2TargetParams_.Add(_1.Compare2TargetParams_);
+			Compare2TargetParams_.Add(p1.Compare2TargetParams_);
 		}
 		if (CharPropCompare2Target_ == CommonFields.DefaultInts)
 		{
 			CharPropCompare2Target_ = CommonFields.TempInts;
-			CharPropCompare2Target_.Add(_1.CharPropCompare2Target_);
+			CharPropCompare2Target_.Add(p1.CharPropCompare2Target_);
 			if (CharPropCompare2Target_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1468,12 +1468,12 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			CharPropCompare2Target_.Add(_1.CharPropCompare2Target_);
+			CharPropCompare2Target_.Add(p1.CharPropCompare2Target_);
 		}
 		if (ContainsBufCategory_ == CommonFields.DefaultInts)
 		{
 			ContainsBufCategory_ = CommonFields.TempInts;
-			ContainsBufCategory_.Add(_1.ContainsBufCategory_);
+			ContainsBufCategory_.Add(p1.ContainsBufCategory_);
 			if (ContainsBufCategory_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1485,12 +1485,12 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			ContainsBufCategory_.Add(_1.ContainsBufCategory_);
+			ContainsBufCategory_.Add(p1.ContainsBufCategory_);
 		}
 		if (UnContainsBufCategory_ == CommonFields.DefaultInts)
 		{
 			UnContainsBufCategory_ = CommonFields.TempInts;
-			UnContainsBufCategory_.Add(_1.UnContainsBufCategory_);
+			UnContainsBufCategory_.Add(p1.UnContainsBufCategory_);
 			if (UnContainsBufCategory_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1502,20 +1502,20 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			UnContainsBufCategory_.Add(_1.UnContainsBufCategory_);
+			UnContainsBufCategory_.Add(p1.UnContainsBufCategory_);
 		}
-		if (_1.ContainBufID != 0)
+		if (p1.ContainBufID != 0)
 		{
-			ContainBufID = _1.ContainBufID;
+			ContainBufID = p1.ContainBufID;
 		}
-		if (_1.UnContainBufID != 0)
+		if (p1.UnContainBufID != 0)
 		{
-			UnContainBufID = _1.UnContainBufID;
+			UnContainBufID = p1.UnContainBufID;
 		}
 		if (HpPercent_ == CommonFields.DefaultInts)
 		{
 			HpPercent_ = CommonFields.TempInts;
-			HpPercent_.Add(_1.HpPercent_);
+			HpPercent_.Add(p1.HpPercent_);
 			if (HpPercent_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1527,40 +1527,40 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			HpPercent_.Add(_1.HpPercent_);
+			HpPercent_.Add(p1.HpPercent_);
 		}
-		if (_1.SortProp != 0)
+		if (p1.SortProp != 0)
 		{
-			SortProp = _1.SortProp;
+			SortProp = p1.SortProp;
 		}
-		if (_1.SortOrder != 0)
+		if (p1.SortOrder != 0)
 		{
-			SortOrder = _1.SortOrder;
+			SortOrder = p1.SortOrder;
 		}
-		if (_1.ContainBufIDAndIsAttachBySelf != 0)
+		if (p1.ContainBufIDAndIsAttachBySelf != 0)
 		{
-			ContainBufIDAndIsAttachBySelf = _1.ContainBufIDAndIsAttachBySelf;
+			ContainBufIDAndIsAttachBySelf = p1.ContainBufIDAndIsAttachBySelf;
 		}
-		if (_1.UnContainBufIDAndIsAttachBySelf != 0)
+		if (p1.UnContainBufIDAndIsAttachBySelf != 0)
 		{
-			UnContainBufIDAndIsAttachBySelf = _1.UnContainBufIDAndIsAttachBySelf;
+			UnContainBufIDAndIsAttachBySelf = p1.UnContainBufIDAndIsAttachBySelf;
 		}
-		if (_1.IsCheckTargetBeAttackDamageFlag)
+		if (p1.IsCheckTargetBeAttackDamageFlag)
 		{
-			IsCheckTargetBeAttackDamageFlag = _1.IsCheckTargetBeAttackDamageFlag;
+			IsCheckTargetBeAttackDamageFlag = p1.IsCheckTargetBeAttackDamageFlag;
 		}
-		if (_1.TargetBeAttackDamageFlagCond != 0)
+		if (p1.TargetBeAttackDamageFlagCond != 0)
 		{
-			TargetBeAttackDamageFlagCond = _1.TargetBeAttackDamageFlagCond;
+			TargetBeAttackDamageFlagCond = p1.TargetBeAttackDamageFlagCond;
 		}
-		if (_1.TargetBeAttackDamageSkillSrc != 0)
+		if (p1.TargetBeAttackDamageSkillSrc != 0)
 		{
-			TargetBeAttackDamageSkillSrc = _1.TargetBeAttackDamageSkillSrc;
+			TargetBeAttackDamageSkillSrc = p1.TargetBeAttackDamageSkillSrc;
 		}
 		if (SumNumberOfSkillNotInCD_ == CommonFields.DefaultInts)
 		{
 			SumNumberOfSkillNotInCD_ = CommonFields.TempInts;
-			SumNumberOfSkillNotInCD_.Add(_1.SumNumberOfSkillNotInCD_);
+			SumNumberOfSkillNotInCD_.Add(p1.SumNumberOfSkillNotInCD_);
 			if (SumNumberOfSkillNotInCD_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1572,40 +1572,40 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			SumNumberOfSkillNotInCD_.Add(_1.SumNumberOfSkillNotInCD_);
+			SumNumberOfSkillNotInCD_.Add(p1.SumNumberOfSkillNotInCD_);
 		}
-		if (_1.InCurrentContextSkillAffectTargets != 0)
+		if (p1.InCurrentContextSkillAffectTargets != 0)
 		{
-			InCurrentContextSkillAffectTargets = _1.InCurrentContextSkillAffectTargets;
+			InCurrentContextSkillAffectTargets = p1.InCurrentContextSkillAffectTargets;
 		}
-		if (_1.IsActionInitiator != 0)
+		if (p1.IsActionInitiator != 0)
 		{
-			IsActionInitiator = _1.IsActionInitiator;
+			IsActionInitiator = p1.IsActionInitiator;
 		}
-		if (_1.TargetIsCountlessTiesEndpoint != 0)
+		if (p1.TargetIsCountlessTiesEndpoint != 0)
 		{
-			TargetIsCountlessTiesEndpoint = _1.TargetIsCountlessTiesEndpoint;
+			TargetIsCountlessTiesEndpoint = p1.TargetIsCountlessTiesEndpoint;
 		}
-		if (_1.InCurrentContextSkillExtraLogicAffectTargets != 0)
+		if (p1.InCurrentContextSkillExtraLogicAffectTargets != 0)
 		{
-			InCurrentContextSkillExtraLogicAffectTargets = _1.InCurrentContextSkillExtraLogicAffectTargets;
+			InCurrentContextSkillExtraLogicAffectTargets = p1.InCurrentContextSkillExtraLogicAffectTargets;
 		}
-		if (_1.InCurrentContextSkillGridSelect != 0)
+		if (p1.InCurrentContextSkillGridSelect != 0)
 		{
-			InCurrentContextSkillGridSelect = _1.InCurrentContextSkillGridSelect;
+			InCurrentContextSkillGridSelect = p1.InCurrentContextSkillGridSelect;
 		}
-		if (_1.IsActionEnd != 0)
+		if (p1.IsActionEnd != 0)
 		{
-			IsActionEnd = _1.IsActionEnd;
+			IsActionEnd = p1.IsActionEnd;
 		}
-		if (_1.IsBehindMeWhenDirectionSkillAttack != 0)
+		if (p1.IsBehindMeWhenDirectionSkillAttack != 0)
 		{
-			IsBehindMeWhenDirectionSkillAttack = _1.IsBehindMeWhenDirectionSkillAttack;
+			IsBehindMeWhenDirectionSkillAttack = p1.IsBehindMeWhenDirectionSkillAttack;
 		}
 		if (SumNumberOfSkillInCD_ == CommonFields.DefaultInts)
 		{
 			SumNumberOfSkillInCD_ = CommonFields.TempInts;
-			SumNumberOfSkillInCD_.Add(_1.SumNumberOfSkillInCD_);
+			SumNumberOfSkillInCD_.Add(p1.SumNumberOfSkillInCD_);
 			if (SumNumberOfSkillInCD_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1617,28 +1617,28 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			SumNumberOfSkillInCD_.Add(_1.SumNumberOfSkillInCD_);
+			SumNumberOfSkillInCD_.Add(p1.SumNumberOfSkillInCD_);
 		}
-		if (_1.TargetIsSrcActorOfThisBuff != 0)
+		if (p1.TargetIsSrcActorOfThisBuff != 0)
 		{
-			TargetIsSrcActorOfThisBuff = _1.TargetIsSrcActorOfThisBuff;
+			TargetIsSrcActorOfThisBuff = p1.TargetIsSrcActorOfThisBuff;
 		}
-		if (_1.SetBufSrcAsFilterSrc != 0)
+		if (p1.SetBufSrcAsFilterSrc != 0)
 		{
-			SetBufSrcAsFilterSrc = _1.SetBufSrcAsFilterSrc;
+			SetBufSrcAsFilterSrc = p1.SetBufSrcAsFilterSrc;
 		}
-		if (_1.IgnoreDead)
+		if (p1.IgnoreDead)
 		{
-			IgnoreDead = _1.IgnoreDead;
+			IgnoreDead = p1.IgnoreDead;
 		}
-		if (_1.SignRestraint != 0)
+		if (p1.SignRestraint != 0)
 		{
-			SignRestraint = _1.SignRestraint;
+			SignRestraint = p1.SignRestraint;
 		}
 		if (ContainBufIDAndLevel_ == CommonFields.DefaultInts)
 		{
 			ContainBufIDAndLevel_ = CommonFields.TempInts;
-			ContainBufIDAndLevel_.Add(_1.ContainBufIDAndLevel_);
+			ContainBufIDAndLevel_.Add(p1.ContainBufIDAndLevel_);
 			if (ContainBufIDAndLevel_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1650,34 +1650,34 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 		}
 		else
 		{
-			ContainBufIDAndLevel_.Add(_1.ContainBufIDAndLevel_);
+			ContainBufIDAndLevel_.Add(p1.ContainBufIDAndLevel_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CastTargetFilterType = _1.ReadInt32();
+				CastTargetFilterType = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (CastTargetFilterTypeList_ == CommonFields.DefaultBufTargetFilterTargetTypes)
 				{
 					CastTargetFilterTypeList_ = CommonFields.TempBufTargetFilterTargetTypes;
-					CastTargetFilterTypeList_.AddEntriesFrom(_1, _repeated_CastTargetFilterTypeList_codec);
+					CastTargetFilterTypeList_.AddEntriesFrom(p1, _repeated_CastTargetFilterTypeList_codec);
 					if (CastTargetFilterTypeList_.Count != 0)
 					{
 						CommonFields.TempBufTargetFilterTargetTypes = new RepeatedField<BufTargetFilterTargetType>();
@@ -1689,7 +1689,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					CastTargetFilterTypeList_.AddEntriesFrom(_1, _repeated_CastTargetFilterTypeList_codec);
+					CastTargetFilterTypeList_.AddEntriesFrom(p1, _repeated_CastTargetFilterTypeList_codec);
 				}
 				break;
 			case 40u:
@@ -1697,7 +1697,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				if (CastTargetFilterTypeParamList_ == CommonFields.DefaultInts)
 				{
 					CastTargetFilterTypeParamList_ = CommonFields.TempInts;
-					CastTargetFilterTypeParamList_.AddEntriesFrom(_1, _repeated_CastTargetFilterTypeParamList_codec);
+					CastTargetFilterTypeParamList_.AddEntriesFrom(p1, _repeated_CastTargetFilterTypeParamList_codec);
 					if (CastTargetFilterTypeParamList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1709,18 +1709,18 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					CastTargetFilterTypeParamList_.AddEntriesFrom(_1, _repeated_CastTargetFilterTypeParamList_codec);
+					CastTargetFilterTypeParamList_.AddEntriesFrom(p1, _repeated_CastTargetFilterTypeParamList_codec);
 				}
 				break;
 			case 48u:
-				IsIncludeSelf = _1.ReadBool();
+				IsIncludeSelf = p1.ReadBool();
 				break;
 			case 56u:
 			case 58u:
 				if (Gender_ == CommonFields.DefaultActorGenders)
 				{
 					Gender_ = CommonFields.TempActorGenders;
-					Gender_.AddEntriesFrom(_1, _repeated_Gender_codec);
+					Gender_.AddEntriesFrom(p1, _repeated_Gender_codec);
 					if (Gender_.Count != 0)
 					{
 						CommonFields.TempActorGenders = new RepeatedField<ActorGender>();
@@ -1732,7 +1732,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					Gender_.AddEntriesFrom(_1, _repeated_Gender_codec);
+					Gender_.AddEntriesFrom(p1, _repeated_Gender_codec);
 				}
 				break;
 			case 64u:
@@ -1740,7 +1740,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				if (ActorSign_ == CommonFields.DefaultActorSigns)
 				{
 					ActorSign_ = CommonFields.TempActorSigns;
-					ActorSign_.AddEntriesFrom(_1, _repeated_ActorSign_codec);
+					ActorSign_.AddEntriesFrom(p1, _repeated_ActorSign_codec);
 					if (ActorSign_.Count != 0)
 					{
 						CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -1752,7 +1752,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					ActorSign_.AddEntriesFrom(_1, _repeated_ActorSign_codec);
+					ActorSign_.AddEntriesFrom(p1, _repeated_ActorSign_codec);
 				}
 				break;
 			case 72u:
@@ -1760,7 +1760,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				if (Ethnic_ == CommonFields.DefaultEthnicTypes)
 				{
 					Ethnic_ = CommonFields.TempEthnicTypes;
-					Ethnic_.AddEntriesFrom(_1, _repeated_Ethnic_codec);
+					Ethnic_.AddEntriesFrom(p1, _repeated_Ethnic_codec);
 					if (Ethnic_.Count != 0)
 					{
 						CommonFields.TempEthnicTypes = new RepeatedField<EthnicType>();
@@ -1772,7 +1772,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					Ethnic_.AddEntriesFrom(_1, _repeated_Ethnic_codec);
+					Ethnic_.AddEntriesFrom(p1, _repeated_Ethnic_codec);
 				}
 				break;
 			case 80u:
@@ -1780,7 +1780,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				if (Career_ == CommonFields.DefaultCareerTypes)
 				{
 					Career_ = CommonFields.TempCareerTypes;
-					Career_.AddEntriesFrom(_1, _repeated_Career_codec);
+					Career_.AddEntriesFrom(p1, _repeated_Career_codec);
 					if (Career_.Count != 0)
 					{
 						CommonFields.TempCareerTypes = new RepeatedField<CareerType>();
@@ -1792,7 +1792,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					Career_.AddEntriesFrom(_1, _repeated_Career_codec);
+					Career_.AddEntriesFrom(p1, _repeated_Career_codec);
 				}
 				break;
 			case 88u:
@@ -1800,7 +1800,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				if (Clique_ == CommonFields.DefaultCliqueTypes)
 				{
 					Clique_ = CommonFields.TempCliqueTypes;
-					Clique_.AddEntriesFrom(_1, _repeated_Clique_codec);
+					Clique_.AddEntriesFrom(p1, _repeated_Clique_codec);
 					if (Clique_.Count != 0)
 					{
 						CommonFields.TempCliqueTypes = new RepeatedField<CliqueType>();
@@ -1812,7 +1812,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					Clique_.AddEntriesFrom(_1, _repeated_Clique_codec);
+					Clique_.AddEntriesFrom(p1, _repeated_Clique_codec);
 				}
 				break;
 			case 96u:
@@ -1820,7 +1820,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				if (GroundBuf_ == CommonFields.DefaultInts)
 				{
 					GroundBuf_ = CommonFields.TempInts;
-					GroundBuf_.AddEntriesFrom(_1, _repeated_GroundBuf_codec);
+					GroundBuf_.AddEntriesFrom(p1, _repeated_GroundBuf_codec);
 					if (GroundBuf_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1832,7 +1832,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					GroundBuf_.AddEntriesFrom(_1, _repeated_GroundBuf_codec);
+					GroundBuf_.AddEntriesFrom(p1, _repeated_GroundBuf_codec);
 				}
 				break;
 			case 104u:
@@ -1840,7 +1840,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				if (UnGroundBuf_ == CommonFields.DefaultInts)
 				{
 					UnGroundBuf_ = CommonFields.TempInts;
-					UnGroundBuf_.AddEntriesFrom(_1, _repeated_UnGroundBuf_codec);
+					UnGroundBuf_.AddEntriesFrom(p1, _repeated_UnGroundBuf_codec);
 					if (UnGroundBuf_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1852,18 +1852,18 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					UnGroundBuf_.AddEntriesFrom(_1, _repeated_UnGroundBuf_codec);
+					UnGroundBuf_.AddEntriesFrom(p1, _repeated_UnGroundBuf_codec);
 				}
 				break;
 			case 112u:
-				MoveType = _1.ReadInt32();
+				MoveType = p1.ReadInt32();
 				break;
 			case 120u:
 			case 122u:
 				if (Compare2Target_ == CommonFields.DefaultInts)
 				{
 					Compare2Target_ = CommonFields.TempInts;
-					Compare2Target_.AddEntriesFrom(_1, _repeated_Compare2Target_codec);
+					Compare2Target_.AddEntriesFrom(p1, _repeated_Compare2Target_codec);
 					if (Compare2Target_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1875,7 +1875,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					Compare2Target_.AddEntriesFrom(_1, _repeated_Compare2Target_codec);
+					Compare2Target_.AddEntriesFrom(p1, _repeated_Compare2Target_codec);
 				}
 				break;
 			case 128u:
@@ -1883,7 +1883,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				if (Compare2TargetParams_ == CommonFields.DefaultInts)
 				{
 					Compare2TargetParams_ = CommonFields.TempInts;
-					Compare2TargetParams_.AddEntriesFrom(_1, _repeated_Compare2TargetParams_codec);
+					Compare2TargetParams_.AddEntriesFrom(p1, _repeated_Compare2TargetParams_codec);
 					if (Compare2TargetParams_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1895,7 +1895,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					Compare2TargetParams_.AddEntriesFrom(_1, _repeated_Compare2TargetParams_codec);
+					Compare2TargetParams_.AddEntriesFrom(p1, _repeated_Compare2TargetParams_codec);
 				}
 				break;
 			case 136u:
@@ -1903,7 +1903,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				if (CharPropCompare2Target_ == CommonFields.DefaultInts)
 				{
 					CharPropCompare2Target_ = CommonFields.TempInts;
-					CharPropCompare2Target_.AddEntriesFrom(_1, _repeated_CharPropCompare2Target_codec);
+					CharPropCompare2Target_.AddEntriesFrom(p1, _repeated_CharPropCompare2Target_codec);
 					if (CharPropCompare2Target_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1915,7 +1915,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					CharPropCompare2Target_.AddEntriesFrom(_1, _repeated_CharPropCompare2Target_codec);
+					CharPropCompare2Target_.AddEntriesFrom(p1, _repeated_CharPropCompare2Target_codec);
 				}
 				break;
 			case 144u:
@@ -1923,7 +1923,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				if (ContainsBufCategory_ == CommonFields.DefaultInts)
 				{
 					ContainsBufCategory_ = CommonFields.TempInts;
-					ContainsBufCategory_.AddEntriesFrom(_1, _repeated_ContainsBufCategory_codec);
+					ContainsBufCategory_.AddEntriesFrom(p1, _repeated_ContainsBufCategory_codec);
 					if (ContainsBufCategory_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1935,7 +1935,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					ContainsBufCategory_.AddEntriesFrom(_1, _repeated_ContainsBufCategory_codec);
+					ContainsBufCategory_.AddEntriesFrom(p1, _repeated_ContainsBufCategory_codec);
 				}
 				break;
 			case 152u:
@@ -1943,7 +1943,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				if (UnContainsBufCategory_ == CommonFields.DefaultInts)
 				{
 					UnContainsBufCategory_ = CommonFields.TempInts;
-					UnContainsBufCategory_.AddEntriesFrom(_1, _repeated_UnContainsBufCategory_codec);
+					UnContainsBufCategory_.AddEntriesFrom(p1, _repeated_UnContainsBufCategory_codec);
 					if (UnContainsBufCategory_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1955,21 +1955,21 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					UnContainsBufCategory_.AddEntriesFrom(_1, _repeated_UnContainsBufCategory_codec);
+					UnContainsBufCategory_.AddEntriesFrom(p1, _repeated_UnContainsBufCategory_codec);
 				}
 				break;
 			case 160u:
-				ContainBufID = _1.ReadInt32();
+				ContainBufID = p1.ReadInt32();
 				break;
 			case 168u:
-				UnContainBufID = _1.ReadInt32();
+				UnContainBufID = p1.ReadInt32();
 				break;
 			case 176u:
 			case 178u:
 				if (HpPercent_ == CommonFields.DefaultInts)
 				{
 					HpPercent_ = CommonFields.TempInts;
-					HpPercent_.AddEntriesFrom(_1, _repeated_HpPercent_codec);
+					HpPercent_.AddEntriesFrom(p1, _repeated_HpPercent_codec);
 					if (HpPercent_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1981,36 +1981,36 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					HpPercent_.AddEntriesFrom(_1, _repeated_HpPercent_codec);
+					HpPercent_.AddEntriesFrom(p1, _repeated_HpPercent_codec);
 				}
 				break;
 			case 184u:
-				SortProp = _1.ReadInt32();
+				SortProp = p1.ReadInt32();
 				break;
 			case 192u:
-				SortOrder = _1.ReadInt32();
+				SortOrder = p1.ReadInt32();
 				break;
 			case 200u:
-				ContainBufIDAndIsAttachBySelf = _1.ReadInt32();
+				ContainBufIDAndIsAttachBySelf = p1.ReadInt32();
 				break;
 			case 208u:
-				UnContainBufIDAndIsAttachBySelf = _1.ReadInt32();
+				UnContainBufIDAndIsAttachBySelf = p1.ReadInt32();
 				break;
 			case 216u:
-				IsCheckTargetBeAttackDamageFlag = _1.ReadBool();
+				IsCheckTargetBeAttackDamageFlag = p1.ReadBool();
 				break;
 			case 224u:
-				TargetBeAttackDamageFlagCond = _1.ReadInt32();
+				TargetBeAttackDamageFlagCond = p1.ReadInt32();
 				break;
 			case 232u:
-				TargetBeAttackDamageSkillSrc = _1.ReadInt32();
+				TargetBeAttackDamageSkillSrc = p1.ReadInt32();
 				break;
 			case 240u:
 			case 242u:
 				if (SumNumberOfSkillNotInCD_ == CommonFields.DefaultInts)
 				{
 					SumNumberOfSkillNotInCD_ = CommonFields.TempInts;
-					SumNumberOfSkillNotInCD_.AddEntriesFrom(_1, _repeated_SumNumberOfSkillNotInCD_codec);
+					SumNumberOfSkillNotInCD_.AddEntriesFrom(p1, _repeated_SumNumberOfSkillNotInCD_codec);
 					if (SumNumberOfSkillNotInCD_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -2022,36 +2022,36 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					SumNumberOfSkillNotInCD_.AddEntriesFrom(_1, _repeated_SumNumberOfSkillNotInCD_codec);
+					SumNumberOfSkillNotInCD_.AddEntriesFrom(p1, _repeated_SumNumberOfSkillNotInCD_codec);
 				}
 				break;
 			case 248u:
-				InCurrentContextSkillAffectTargets = _1.ReadInt32();
+				InCurrentContextSkillAffectTargets = p1.ReadInt32();
 				break;
 			case 256u:
-				IsActionInitiator = _1.ReadInt32();
+				IsActionInitiator = p1.ReadInt32();
 				break;
 			case 264u:
-				TargetIsCountlessTiesEndpoint = _1.ReadInt32();
+				TargetIsCountlessTiesEndpoint = p1.ReadInt32();
 				break;
 			case 272u:
-				InCurrentContextSkillExtraLogicAffectTargets = _1.ReadInt32();
+				InCurrentContextSkillExtraLogicAffectTargets = p1.ReadInt32();
 				break;
 			case 280u:
-				InCurrentContextSkillGridSelect = _1.ReadInt32();
+				InCurrentContextSkillGridSelect = p1.ReadInt32();
 				break;
 			case 288u:
-				IsActionEnd = _1.ReadInt32();
+				IsActionEnd = p1.ReadInt32();
 				break;
 			case 296u:
-				IsBehindMeWhenDirectionSkillAttack = _1.ReadInt32();
+				IsBehindMeWhenDirectionSkillAttack = p1.ReadInt32();
 				break;
 			case 304u:
 			case 306u:
 				if (SumNumberOfSkillInCD_ == CommonFields.DefaultInts)
 				{
 					SumNumberOfSkillInCD_ = CommonFields.TempInts;
-					SumNumberOfSkillInCD_.AddEntriesFrom(_1, _repeated_SumNumberOfSkillInCD_codec);
+					SumNumberOfSkillInCD_.AddEntriesFrom(p1, _repeated_SumNumberOfSkillInCD_codec);
 					if (SumNumberOfSkillInCD_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -2063,27 +2063,27 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					SumNumberOfSkillInCD_.AddEntriesFrom(_1, _repeated_SumNumberOfSkillInCD_codec);
+					SumNumberOfSkillInCD_.AddEntriesFrom(p1, _repeated_SumNumberOfSkillInCD_codec);
 				}
 				break;
 			case 312u:
-				TargetIsSrcActorOfThisBuff = _1.ReadInt32();
+				TargetIsSrcActorOfThisBuff = p1.ReadInt32();
 				break;
 			case 320u:
-				SetBufSrcAsFilterSrc = _1.ReadInt32();
+				SetBufSrcAsFilterSrc = p1.ReadInt32();
 				break;
 			case 328u:
-				IgnoreDead = _1.ReadBool();
+				IgnoreDead = p1.ReadBool();
 				break;
 			case 336u:
-				SignRestraint = _1.ReadInt32();
+				SignRestraint = p1.ReadInt32();
 				break;
 			case 344u:
 			case 346u:
 				if (ContainBufIDAndLevel_ == CommonFields.DefaultInts)
 				{
 					ContainBufIDAndLevel_ = CommonFields.TempInts;
-					ContainBufIDAndLevel_.AddEntriesFrom(_1, _repeated_ContainBufIDAndLevel_codec);
+					ContainBufIDAndLevel_.AddEntriesFrom(p1, _repeated_ContainBufIDAndLevel_codec);
 					if (ContainBufIDAndLevel_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -2095,7 +2095,7 @@ public sealed class ConfigDataActorBufTargetFilterInfo : IMessage<ConfigDataActo
 				}
 				else
 				{
-					ContainBufIDAndLevel_.AddEntriesFrom(_1, _repeated_ContainBufIDAndLevel_codec);
+					ContainBufIDAndLevel_.AddEntriesFrom(p1, _repeated_ContainBufIDAndLevel_codec);
 				}
 				break;
 			}

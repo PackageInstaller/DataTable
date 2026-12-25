@@ -14,9 +14,9 @@ public class MountainShopBuyNetTask : ProjectUNetWorkTansactionTask
 
 	public List<BagItem> rewardList => m_rewardList;
 
-	public MountainShopBuyNetTask(int _1)
+	public MountainShopBuyNetTask(int p1)
 	{
-		m_index = _1;
+		m_index = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -47,11 +47,11 @@ public class MountainShopBuyNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnMountainShopBuy(int _1, int _1, List<BagItem> _1)
+	private void OnMountainShopBuy(int p1, int p2, List<BagItem> p3)
 	{
-		m_result = _1;
-		m_index = _1;
-		m_rewardList = _1;
+		m_result = p1;
+		m_index = p2;
+		m_rewardList = p3;
 		OnTransactionComplete();
 	}
 }

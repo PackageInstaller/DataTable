@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class JiuruCompanionBattleResult
 {
 	[CompilerGenerated]
-	private int _0024dJA;
+	private int _0024vJA;
 
 	[CompilerGenerated]
-	private List<BagItem> _0024DJA;
+	private List<BagItem> _0024VJA;
 
 	[CompilerGenerated]
-	private List<int> _0024eJA;
+	private List<int> _0024wJA;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024dJA;
+			return _0024vJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dJA = value;
+			_0024vJA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class JiuruCompanionBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024DJA;
+			return _0024VJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DJA = value;
+			_0024VJA = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class JiuruCompanionBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024eJA;
+			return _0024wJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024eJA = value;
+			_0024wJA = value;
 		}
 	}
 }

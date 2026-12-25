@@ -118,15 +118,19 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 
 	private bool EffectScope_;
 
-	public const int NameDescStrKeyFieldNumber = 26;
+	public const int DynamicTypeFieldNumber = 26;
+
+	private FacilitieStateDynamicType DynamicType_;
+
+	public const int NameDescStrKeyFieldNumber = 27;
 
 	private string NameDescStrKey_ = "";
 
-	public const int BuffDescStrKeyFieldNumber = 27;
+	public const int BuffDescStrKeyFieldNumber = 28;
 
 	private string BuffDescStrKey_ = "";
 
-	public const int DescDynamicStrKeyFieldNumber = 28;
+	public const int DescDynamicStrKeyFieldNumber = 29;
 
 	private string DescDynamicStrKey_ = "";
 
@@ -412,6 +416,19 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 	}
 
 	[DebuggerNonUserCode]
+	public FacilitieStateDynamicType DynamicType
+	{
+		get
+		{
+			return DynamicType_;
+		}
+		set
+		{
+			DynamicType_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
 	public string NameDescStrKey
 	{
 		get
@@ -424,7 +441,7 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 		}
 	}
 
-	public string NameDesc => ConfigDataUtils._0024MGb(NameDescStrKey);
+	public string NameDesc => ConfigDataUtils._0024Shb(NameDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string BuffDescStrKey
@@ -439,7 +456,7 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(BuffDescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(BuffDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescDynamicStrKey
@@ -454,7 +471,7 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 		}
 	}
 
-	public string DescDynamic => ConfigDataUtils._0024MGb(DescDynamicStrKey);
+	public string DescDynamic => ConfigDataUtils._0024Shb(DescDynamicStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFacilitieStateInfo()
@@ -462,37 +479,38 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFacilitieStateInfo(ConfigDataFacilitieStateInfo _1)
+	public ConfigDataFacilitieStateInfo(ConfigDataFacilitieStateInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TriggerFuncTp_ = _1.TriggerFuncTp_;
-		FluenceScopeByBufRangeToForm_ = _1.FluenceScopeByBufRangeToForm_;
-		FluenceScope_ = _1.FluenceScope_;
-		ValidFluenceTarget_ = _1.ValidFluenceTarget_;
-		FluenceBufId_ = _1.FluenceBufId_;
-		TriggerUseFluenceScope_ = _1.TriggerUseFluenceScope_;
-		TriggerCamp_ = _1.TriggerCamp_;
-		CanBeSkillTarget_ = _1.CanBeSkillTarget_;
-		ValidCamp_ = _1.ValidCamp_.Clone();
-		ValidSign_ = _1.ValidSign_.Clone();
-		ValidTarget_ = _1.ValidTarget_;
-		Durability_ = _1.Durability_;
-		TriggerCount_ = _1.TriggerCount_;
-		TriggerToState_ = _1.TriggerToState_;
-		VanishToState_ = _1.VanishToState_;
-		BuffList_ = _1.BuffList_.Clone();
-		KeepBuffListWhenChangeState_ = _1.KeepBuffListWhenChangeState_.Clone();
-		GridModify_ = _1.GridModify_;
-		Animation_ = _1.Animation_;
-		AIMoveWeight_ = _1.AIMoveWeight_;
-		InVisible_ = _1.InVisible_;
-		Icon_ = _1.Icon_;
-		EffectScope_ = _1.EffectScope_;
-		NameDescStrKey_ = _1.NameDescStrKey_;
-		BuffDescStrKey_ = _1.BuffDescStrKey_;
-		DescDynamicStrKey_ = _1.DescDynamicStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TriggerFuncTp_ = p1.TriggerFuncTp_;
+		FluenceScopeByBufRangeToForm_ = p1.FluenceScopeByBufRangeToForm_;
+		FluenceScope_ = p1.FluenceScope_;
+		ValidFluenceTarget_ = p1.ValidFluenceTarget_;
+		FluenceBufId_ = p1.FluenceBufId_;
+		TriggerUseFluenceScope_ = p1.TriggerUseFluenceScope_;
+		TriggerCamp_ = p1.TriggerCamp_;
+		CanBeSkillTarget_ = p1.CanBeSkillTarget_;
+		ValidCamp_ = p1.ValidCamp_.Clone();
+		ValidSign_ = p1.ValidSign_.Clone();
+		ValidTarget_ = p1.ValidTarget_;
+		Durability_ = p1.Durability_;
+		TriggerCount_ = p1.TriggerCount_;
+		TriggerToState_ = p1.TriggerToState_;
+		VanishToState_ = p1.VanishToState_;
+		BuffList_ = p1.BuffList_.Clone();
+		KeepBuffListWhenChangeState_ = p1.KeepBuffListWhenChangeState_.Clone();
+		GridModify_ = p1.GridModify_;
+		Animation_ = p1.Animation_;
+		AIMoveWeight_ = p1.AIMoveWeight_;
+		InVisible_ = p1.InVisible_;
+		Icon_ = p1.Icon_;
+		EffectScope_ = p1.EffectScope_;
+		DynamicType_ = p1.DynamicType_;
+		NameDescStrKey_ = p1.NameDescStrKey_;
+		BuffDescStrKey_ = p1.BuffDescStrKey_;
+		DescDynamicStrKey_ = p1.DescDynamicStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -502,131 +520,135 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFacilitieStateInfo);
+		return Equals(p1 as ConfigDataFacilitieStateInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFacilitieStateInfo _1)
+	public bool Equals(ConfigDataFacilitieStateInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TriggerFuncTp != _1.TriggerFuncTp)
+		if (TriggerFuncTp != p1.TriggerFuncTp)
 		{
 			return false;
 		}
-		if (FluenceScopeByBufRangeToForm != _1.FluenceScopeByBufRangeToForm)
+		if (FluenceScopeByBufRangeToForm != p1.FluenceScopeByBufRangeToForm)
 		{
 			return false;
 		}
-		if (FluenceScope != _1.FluenceScope)
+		if (FluenceScope != p1.FluenceScope)
 		{
 			return false;
 		}
-		if (ValidFluenceTarget != _1.ValidFluenceTarget)
+		if (ValidFluenceTarget != p1.ValidFluenceTarget)
 		{
 			return false;
 		}
-		if (FluenceBufId != _1.FluenceBufId)
+		if (FluenceBufId != p1.FluenceBufId)
 		{
 			return false;
 		}
-		if (TriggerUseFluenceScope != _1.TriggerUseFluenceScope)
+		if (TriggerUseFluenceScope != p1.TriggerUseFluenceScope)
 		{
 			return false;
 		}
-		if (TriggerCamp != _1.TriggerCamp)
+		if (TriggerCamp != p1.TriggerCamp)
 		{
 			return false;
 		}
-		if (CanBeSkillTarget != _1.CanBeSkillTarget)
+		if (CanBeSkillTarget != p1.CanBeSkillTarget)
 		{
 			return false;
 		}
-		if (!ValidCamp_.Equals(_1.ValidCamp_))
+		if (!ValidCamp_.Equals(p1.ValidCamp_))
 		{
 			return false;
 		}
-		if (!ValidSign_.Equals(_1.ValidSign_))
+		if (!ValidSign_.Equals(p1.ValidSign_))
 		{
 			return false;
 		}
-		if (ValidTarget != _1.ValidTarget)
+		if (ValidTarget != p1.ValidTarget)
 		{
 			return false;
 		}
-		if (Durability != _1.Durability)
+		if (Durability != p1.Durability)
 		{
 			return false;
 		}
-		if (TriggerCount != _1.TriggerCount)
+		if (TriggerCount != p1.TriggerCount)
 		{
 			return false;
 		}
-		if (TriggerToState != _1.TriggerToState)
+		if (TriggerToState != p1.TriggerToState)
 		{
 			return false;
 		}
-		if (VanishToState != _1.VanishToState)
+		if (VanishToState != p1.VanishToState)
 		{
 			return false;
 		}
-		if (!BuffList_.Equals(_1.BuffList_))
+		if (!BuffList_.Equals(p1.BuffList_))
 		{
 			return false;
 		}
-		if (!KeepBuffListWhenChangeState_.Equals(_1.KeepBuffListWhenChangeState_))
+		if (!KeepBuffListWhenChangeState_.Equals(p1.KeepBuffListWhenChangeState_))
 		{
 			return false;
 		}
-		if (GridModify != _1.GridModify)
+		if (GridModify != p1.GridModify)
 		{
 			return false;
 		}
-		if (Animation != _1.Animation)
+		if (Animation != p1.Animation)
 		{
 			return false;
 		}
-		if (AIMoveWeight != _1.AIMoveWeight)
+		if (AIMoveWeight != p1.AIMoveWeight)
 		{
 			return false;
 		}
-		if (InVisible != _1.InVisible)
+		if (InVisible != p1.InVisible)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (EffectScope != _1.EffectScope)
+		if (EffectScope != p1.EffectScope)
 		{
 			return false;
 		}
-		if (NameDescStrKey != _1.NameDescStrKey)
+		if (DynamicType != p1.DynamicType)
 		{
 			return false;
 		}
-		if (BuffDescStrKey != _1.BuffDescStrKey)
+		if (NameDescStrKey != p1.NameDescStrKey)
 		{
 			return false;
 		}
-		if (DescDynamicStrKey != _1.DescDynamicStrKey)
+		if (BuffDescStrKey != p1.BuffDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		if (DescDynamicStrKey != p1.DescDynamicStrKey)
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -717,6 +739,10 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 		{
 			num ^= EffectScope.GetHashCode();
 		}
+		if (DynamicType != FacilitieStateDynamicType.FacilitieStateDynamicType_None)
+		{
+			num ^= DynamicType.GetHashCode();
+		}
 		if (NameDescStrKey.Length != 0)
 		{
 			num ^= NameDescStrKey.GetHashCode();
@@ -743,130 +769,135 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TriggerFuncTp != TriggerFuncType.TriggerFuncType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)TriggerFuncTp);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)TriggerFuncTp);
 		}
 		if (FluenceScopeByBufRangeToForm != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(FluenceScopeByBufRangeToForm);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(FluenceScopeByBufRangeToForm);
 		}
 		if (FluenceScope != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(FluenceScope);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(FluenceScope);
 		}
 		if (ValidFluenceTarget != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ValidFluenceTarget);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ValidFluenceTarget);
 		}
 		if (FluenceBufId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(FluenceBufId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(FluenceBufId);
 		}
 		if (TriggerUseFluenceScope)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(TriggerUseFluenceScope);
+			p1.WriteRawTag(64);
+			p1.WriteBool(TriggerUseFluenceScope);
 		}
 		if (TriggerCamp)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(TriggerCamp);
+			p1.WriteRawTag(72);
+			p1.WriteBool(TriggerCamp);
 		}
 		if (CanBeSkillTarget != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(CanBeSkillTarget);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(CanBeSkillTarget);
 		}
-		ValidCamp_.WriteTo(_1, _repeated_ValidCamp_codec);
-		ValidSign_.WriteTo(_1, _repeated_ValidSign_codec);
+		ValidCamp_.WriteTo(p1, _repeated_ValidCamp_codec);
+		ValidSign_.WriteTo(p1, _repeated_ValidSign_codec);
 		if (ValidTarget != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(ValidTarget);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(ValidTarget);
 		}
 		if (Durability != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(Durability);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(Durability);
 		}
 		if (TriggerCount != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(TriggerCount);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(TriggerCount);
 		}
 		if (TriggerToState != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(TriggerToState);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(TriggerToState);
 		}
 		if (VanishToState != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(VanishToState);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(VanishToState);
 		}
-		BuffList_.WriteTo(_1, _repeated_BuffList_codec);
-		KeepBuffListWhenChangeState_.WriteTo(_1, _repeated_KeepBuffListWhenChangeState_codec);
+		BuffList_.WriteTo(p1, _repeated_BuffList_codec);
+		KeepBuffListWhenChangeState_.WriteTo(p1, _repeated_KeepBuffListWhenChangeState_codec);
 		if (GridModify != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(GridModify);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(GridModify);
 		}
 		if (Animation.Length != 0)
 		{
-			_1.WriteRawTag(170, 1);
-			_1.WriteString(Animation);
+			p1.WriteRawTag(170, 1);
+			p1.WriteString(Animation);
 		}
 		if (AIMoveWeight != 0)
 		{
-			_1.WriteRawTag(176, 1);
-			_1.WriteInt32(AIMoveWeight);
+			p1.WriteRawTag(176, 1);
+			p1.WriteInt32(AIMoveWeight);
 		}
 		if (InVisible)
 		{
-			_1.WriteRawTag(184, 1);
-			_1.WriteBool(InVisible);
+			p1.WriteRawTag(184, 1);
+			p1.WriteBool(InVisible);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(194, 1);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(194, 1);
+			p1.WriteString(Icon);
 		}
 		if (EffectScope)
 		{
-			_1.WriteRawTag(200, 1);
-			_1.WriteBool(EffectScope);
+			p1.WriteRawTag(200, 1);
+			p1.WriteBool(EffectScope);
+		}
+		if (DynamicType != FacilitieStateDynamicType.FacilitieStateDynamicType_None)
+		{
+			p1.WriteRawTag(208, 1);
+			p1.WriteEnum((int)DynamicType);
 		}
 		if (NameDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(210, 1);
-			_1.WriteString(NameDescStrKey);
+			p1.WriteRawTag(218, 1);
+			p1.WriteString(NameDescStrKey);
 		}
 		if (BuffDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(218, 1);
-			_1.WriteString(BuffDescStrKey);
+			p1.WriteRawTag(226, 1);
+			p1.WriteString(BuffDescStrKey);
 		}
 		if (DescDynamicStrKey.Length != 0)
 		{
-			_1.WriteRawTag(226, 1);
-			_1.WriteString(DescDynamicStrKey);
+			p1.WriteRawTag(234, 1);
+			p1.WriteString(DescDynamicStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -958,6 +989,10 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 		{
 			num += 3;
 		}
+		if (DynamicType != FacilitieStateDynamicType.FacilitieStateDynamicType_None)
+		{
+			num += 2 + CodedOutputStream.ComputeEnumSize((int)DynamicType);
+		}
 		if (NameDescStrKey.Length != 0)
 		{
 			num += 2 + CodedOutputStream.ComputeStringSize(NameDescStrKey);
@@ -978,52 +1013,52 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFacilitieStateInfo _1)
+	public void MergeFrom(ConfigDataFacilitieStateInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.TriggerFuncTp != TriggerFuncType.TriggerFuncType_None)
+		if (p1.TriggerFuncTp != TriggerFuncType.TriggerFuncType_None)
 		{
-			TriggerFuncTp = _1.TriggerFuncTp;
+			TriggerFuncTp = p1.TriggerFuncTp;
 		}
-		if (_1.FluenceScopeByBufRangeToForm != 0)
+		if (p1.FluenceScopeByBufRangeToForm != 0)
 		{
-			FluenceScopeByBufRangeToForm = _1.FluenceScopeByBufRangeToForm;
+			FluenceScopeByBufRangeToForm = p1.FluenceScopeByBufRangeToForm;
 		}
-		if (_1.FluenceScope != 0)
+		if (p1.FluenceScope != 0)
 		{
-			FluenceScope = _1.FluenceScope;
+			FluenceScope = p1.FluenceScope;
 		}
-		if (_1.ValidFluenceTarget != 0)
+		if (p1.ValidFluenceTarget != 0)
 		{
-			ValidFluenceTarget = _1.ValidFluenceTarget;
+			ValidFluenceTarget = p1.ValidFluenceTarget;
 		}
-		if (_1.FluenceBufId != 0)
+		if (p1.FluenceBufId != 0)
 		{
-			FluenceBufId = _1.FluenceBufId;
+			FluenceBufId = p1.FluenceBufId;
 		}
-		if (_1.TriggerUseFluenceScope)
+		if (p1.TriggerUseFluenceScope)
 		{
-			TriggerUseFluenceScope = _1.TriggerUseFluenceScope;
+			TriggerUseFluenceScope = p1.TriggerUseFluenceScope;
 		}
-		if (_1.TriggerCamp)
+		if (p1.TriggerCamp)
 		{
-			TriggerCamp = _1.TriggerCamp;
+			TriggerCamp = p1.TriggerCamp;
 		}
-		if (_1.CanBeSkillTarget != 0)
+		if (p1.CanBeSkillTarget != 0)
 		{
-			CanBeSkillTarget = _1.CanBeSkillTarget;
+			CanBeSkillTarget = p1.CanBeSkillTarget;
 		}
 		if (ValidCamp_ == CommonFields.DefaultInts)
 		{
 			ValidCamp_ = CommonFields.TempInts;
-			ValidCamp_.Add(_1.ValidCamp_);
+			ValidCamp_.Add(p1.ValidCamp_);
 			if (ValidCamp_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1035,12 +1070,12 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 		}
 		else
 		{
-			ValidCamp_.Add(_1.ValidCamp_);
+			ValidCamp_.Add(p1.ValidCamp_);
 		}
 		if (ValidSign_ == CommonFields.DefaultInts)
 		{
 			ValidSign_ = CommonFields.TempInts;
-			ValidSign_.Add(_1.ValidSign_);
+			ValidSign_.Add(p1.ValidSign_);
 			if (ValidSign_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1052,32 +1087,32 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 		}
 		else
 		{
-			ValidSign_.Add(_1.ValidSign_);
+			ValidSign_.Add(p1.ValidSign_);
 		}
-		if (_1.ValidTarget != 0)
+		if (p1.ValidTarget != 0)
 		{
-			ValidTarget = _1.ValidTarget;
+			ValidTarget = p1.ValidTarget;
 		}
-		if (_1.Durability != 0)
+		if (p1.Durability != 0)
 		{
-			Durability = _1.Durability;
+			Durability = p1.Durability;
 		}
-		if (_1.TriggerCount != 0)
+		if (p1.TriggerCount != 0)
 		{
-			TriggerCount = _1.TriggerCount;
+			TriggerCount = p1.TriggerCount;
 		}
-		if (_1.TriggerToState != 0)
+		if (p1.TriggerToState != 0)
 		{
-			TriggerToState = _1.TriggerToState;
+			TriggerToState = p1.TriggerToState;
 		}
-		if (_1.VanishToState != 0)
+		if (p1.VanishToState != 0)
 		{
-			VanishToState = _1.VanishToState;
+			VanishToState = p1.VanishToState;
 		}
 		if (BuffList_ == CommonFields.DefaultInts)
 		{
 			BuffList_ = CommonFields.TempInts;
-			BuffList_.Add(_1.BuffList_);
+			BuffList_.Add(p1.BuffList_);
 			if (BuffList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1089,12 +1124,12 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 		}
 		else
 		{
-			BuffList_.Add(_1.BuffList_);
+			BuffList_.Add(p1.BuffList_);
 		}
 		if (KeepBuffListWhenChangeState_ == CommonFields.DefaultInts)
 		{
 			KeepBuffListWhenChangeState_ = CommonFields.TempInts;
-			KeepBuffListWhenChangeState_.Add(_1.KeepBuffListWhenChangeState_);
+			KeepBuffListWhenChangeState_.Add(p1.KeepBuffListWhenChangeState_);
 			if (KeepBuffListWhenChangeState_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1106,91 +1141,95 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 		}
 		else
 		{
-			KeepBuffListWhenChangeState_.Add(_1.KeepBuffListWhenChangeState_);
+			KeepBuffListWhenChangeState_.Add(p1.KeepBuffListWhenChangeState_);
 		}
-		if (_1.GridModify != 0)
+		if (p1.GridModify != 0)
 		{
-			GridModify = _1.GridModify;
+			GridModify = p1.GridModify;
 		}
-		if (_1.Animation.Length != 0)
+		if (p1.Animation.Length != 0)
 		{
-			Animation = _1.Animation;
+			Animation = p1.Animation;
 		}
-		if (_1.AIMoveWeight != 0)
+		if (p1.AIMoveWeight != 0)
 		{
-			AIMoveWeight = _1.AIMoveWeight;
+			AIMoveWeight = p1.AIMoveWeight;
 		}
-		if (_1.InVisible)
+		if (p1.InVisible)
 		{
-			InVisible = _1.InVisible;
+			InVisible = p1.InVisible;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.EffectScope)
+		if (p1.EffectScope)
 		{
-			EffectScope = _1.EffectScope;
+			EffectScope = p1.EffectScope;
 		}
-		if (_1.NameDescStrKey.Length != 0)
+		if (p1.DynamicType != FacilitieStateDynamicType.FacilitieStateDynamicType_None)
 		{
-			NameDescStrKey = _1.NameDescStrKey;
+			DynamicType = p1.DynamicType;
 		}
-		if (_1.BuffDescStrKey.Length != 0)
+		if (p1.NameDescStrKey.Length != 0)
 		{
-			BuffDescStrKey = _1.BuffDescStrKey;
+			NameDescStrKey = p1.NameDescStrKey;
 		}
-		if (_1.DescDynamicStrKey.Length != 0)
+		if (p1.BuffDescStrKey.Length != 0)
 		{
-			DescDynamicStrKey = _1.DescDynamicStrKey;
+			BuffDescStrKey = p1.BuffDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		if (p1.DescDynamicStrKey.Length != 0)
+		{
+			DescDynamicStrKey = p1.DescDynamicStrKey;
+		}
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				TriggerFuncTp_ = (TriggerFuncType)_1.ReadEnum();
+				TriggerFuncTp_ = (TriggerFuncType)p1.ReadEnum();
 				break;
 			case 32u:
-				FluenceScopeByBufRangeToForm = _1.ReadInt32();
+				FluenceScopeByBufRangeToForm = p1.ReadInt32();
 				break;
 			case 40u:
-				FluenceScope = _1.ReadInt32();
+				FluenceScope = p1.ReadInt32();
 				break;
 			case 48u:
-				ValidFluenceTarget = _1.ReadInt32();
+				ValidFluenceTarget = p1.ReadInt32();
 				break;
 			case 56u:
-				FluenceBufId = _1.ReadInt32();
+				FluenceBufId = p1.ReadInt32();
 				break;
 			case 64u:
-				TriggerUseFluenceScope = _1.ReadBool();
+				TriggerUseFluenceScope = p1.ReadBool();
 				break;
 			case 72u:
-				TriggerCamp = _1.ReadBool();
+				TriggerCamp = p1.ReadBool();
 				break;
 			case 80u:
-				CanBeSkillTarget = _1.ReadInt32();
+				CanBeSkillTarget = p1.ReadInt32();
 				break;
 			case 88u:
 			case 90u:
 				if (ValidCamp_ == CommonFields.DefaultInts)
 				{
 					ValidCamp_ = CommonFields.TempInts;
-					ValidCamp_.AddEntriesFrom(_1, _repeated_ValidCamp_codec);
+					ValidCamp_.AddEntriesFrom(p1, _repeated_ValidCamp_codec);
 					if (ValidCamp_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1202,7 +1241,7 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 				}
 				else
 				{
-					ValidCamp_.AddEntriesFrom(_1, _repeated_ValidCamp_codec);
+					ValidCamp_.AddEntriesFrom(p1, _repeated_ValidCamp_codec);
 				}
 				break;
 			case 96u:
@@ -1210,7 +1249,7 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 				if (ValidSign_ == CommonFields.DefaultInts)
 				{
 					ValidSign_ = CommonFields.TempInts;
-					ValidSign_.AddEntriesFrom(_1, _repeated_ValidSign_codec);
+					ValidSign_.AddEntriesFrom(p1, _repeated_ValidSign_codec);
 					if (ValidSign_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1222,30 +1261,30 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 				}
 				else
 				{
-					ValidSign_.AddEntriesFrom(_1, _repeated_ValidSign_codec);
+					ValidSign_.AddEntriesFrom(p1, _repeated_ValidSign_codec);
 				}
 				break;
 			case 104u:
-				ValidTarget = _1.ReadInt32();
+				ValidTarget = p1.ReadInt32();
 				break;
 			case 112u:
-				Durability = _1.ReadInt32();
+				Durability = p1.ReadInt32();
 				break;
 			case 120u:
-				TriggerCount = _1.ReadInt32();
+				TriggerCount = p1.ReadInt32();
 				break;
 			case 128u:
-				TriggerToState = _1.ReadInt32();
+				TriggerToState = p1.ReadInt32();
 				break;
 			case 136u:
-				VanishToState = _1.ReadInt32();
+				VanishToState = p1.ReadInt32();
 				break;
 			case 144u:
 			case 146u:
 				if (BuffList_ == CommonFields.DefaultInts)
 				{
 					BuffList_ = CommonFields.TempInts;
-					BuffList_.AddEntriesFrom(_1, _repeated_BuffList_codec);
+					BuffList_.AddEntriesFrom(p1, _repeated_BuffList_codec);
 					if (BuffList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1257,7 +1296,7 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 				}
 				else
 				{
-					BuffList_.AddEntriesFrom(_1, _repeated_BuffList_codec);
+					BuffList_.AddEntriesFrom(p1, _repeated_BuffList_codec);
 				}
 				break;
 			case 152u:
@@ -1265,7 +1304,7 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 				if (KeepBuffListWhenChangeState_ == CommonFields.DefaultInts)
 				{
 					KeepBuffListWhenChangeState_ = CommonFields.TempInts;
-					KeepBuffListWhenChangeState_.AddEntriesFrom(_1, _repeated_KeepBuffListWhenChangeState_codec);
+					KeepBuffListWhenChangeState_.AddEntriesFrom(p1, _repeated_KeepBuffListWhenChangeState_codec);
 					if (KeepBuffListWhenChangeState_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1277,35 +1316,38 @@ public sealed class ConfigDataFacilitieStateInfo : IMessage<ConfigDataFacilitieS
 				}
 				else
 				{
-					KeepBuffListWhenChangeState_.AddEntriesFrom(_1, _repeated_KeepBuffListWhenChangeState_codec);
+					KeepBuffListWhenChangeState_.AddEntriesFrom(p1, _repeated_KeepBuffListWhenChangeState_codec);
 				}
 				break;
 			case 160u:
-				GridModify = _1.ReadInt32();
+				GridModify = p1.ReadInt32();
 				break;
 			case 170u:
-				Animation = string.Intern(_1.ReadString());
+				Animation = string.Intern(p1.ReadString());
 				break;
 			case 176u:
-				AIMoveWeight = _1.ReadInt32();
+				AIMoveWeight = p1.ReadInt32();
 				break;
 			case 184u:
-				InVisible = _1.ReadBool();
+				InVisible = p1.ReadBool();
 				break;
 			case 194u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 200u:
-				EffectScope = _1.ReadBool();
+				EffectScope = p1.ReadBool();
 				break;
-			case 210u:
-				NameDescStrKey = string.Intern(_1.ReadString());
+			case 208u:
+				DynamicType_ = (FacilitieStateDynamicType)p1.ReadEnum();
 				break;
 			case 218u:
-				BuffDescStrKey = string.Intern(_1.ReadString());
+				NameDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 226u:
-				DescDynamicStrKey = string.Intern(_1.ReadString());
+				BuffDescStrKey = string.Intern(p1.ReadString());
+				break;
+			case 234u:
+				DescDynamicStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -71,13 +71,13 @@ public sealed class ProMomentOfAssistDelegateMission : IMessage<ProMomentOfAssis
 	}
 
 	[DebuggerNonUserCode]
-	public ProMomentOfAssistDelegateMission(ProMomentOfAssistDelegateMission _1)
+	public ProMomentOfAssistDelegateMission(ProMomentOfAssistDelegateMission p1)
 		: this()
 	{
-		DelegateMissionId_ = _1.DelegateMissionId_;
-		AssistMembers_ = _1.AssistMembers_.Clone();
-		IsPending_ = _1.IsPending_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		DelegateMissionId_ = p1.DelegateMissionId_;
+		AssistMembers_ = p1.AssistMembers_.Clone();
+		IsPending_ = p1.IsPending_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProMomentOfAssistDelegateMission : IMessage<ProMomentOfAssis
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProMomentOfAssistDelegateMission);
+		return Equals(p1 as ProMomentOfAssistDelegateMission);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProMomentOfAssistDelegateMission _1)
+	public bool Equals(ProMomentOfAssistDelegateMission p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (DelegateMissionId != _1.DelegateMissionId)
+		if (DelegateMissionId != p1.DelegateMissionId)
 		{
 			return false;
 		}
-		if (!AssistMembers_.Equals(_1.AssistMembers_))
+		if (!AssistMembers_.Equals(p1.AssistMembers_))
 		{
 			return false;
 		}
-		if (IsPending != _1.IsPending)
+		if (IsPending != p1.IsPending)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProMomentOfAssistDelegateMission : IMessage<ProMomentOfAssis
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (DelegateMissionId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(DelegateMissionId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(DelegateMissionId);
 		}
-		AssistMembers_.WriteTo(_1, _repeated_AssistMembers_codec);
+		AssistMembers_.WriteTo(p1, _repeated_AssistMembers_codec);
 		if (IsPending)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsPending);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsPending);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProMomentOfAssistDelegateMission : IMessage<ProMomentOfAssis
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProMomentOfAssistDelegateMission _1)
+	public void MergeFrom(ProMomentOfAssistDelegateMission p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.DelegateMissionId != 0)
+			if (p1.DelegateMissionId != 0)
 			{
-				DelegateMissionId = _1.DelegateMissionId;
+				DelegateMissionId = p1.DelegateMissionId;
 			}
-			AssistMembers_.Add(_1.AssistMembers_);
-			if (_1.IsPending)
+			AssistMembers_.Add(p1.AssistMembers_);
+			if (p1.IsPending)
 			{
-				IsPending = _1.IsPending;
+				IsPending = p1.IsPending;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				DelegateMissionId = _1.ReadInt32();
+				DelegateMissionId = p1.ReadInt32();
 				break;
 			case 18u:
-				AssistMembers_.AddEntriesFrom(_1, _repeated_AssistMembers_codec);
+				AssistMembers_.AddEntriesFrom(p1, _repeated_AssistMembers_codec);
 				break;
 			case 24u:
-				IsPending = _1.ReadBool();
+				IsPending = p1.ReadBool();
 				break;
 			}
 		}

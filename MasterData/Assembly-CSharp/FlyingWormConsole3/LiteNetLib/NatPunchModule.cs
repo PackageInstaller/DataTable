@@ -64,49 +64,49 @@ public sealed class NatPunchModule
 
 	public const int MaxTokenLength = 256;
 
-	internal NatPunchModule(NetSocket _1)
+	internal NatPunchModule(NetSocket p1)
 	{
-		_socket = _1;
+		_socket = p1;
 		_netPacketProcessor.SubscribeReusable<NatIntroduceResponsePacket>(OnNatIntroductionResponse);
 		_netPacketProcessor.SubscribeReusable<NatIntroduceRequestPacket, IPEndPoint>(OnNatIntroductionRequest);
 		_netPacketProcessor.SubscribeReusable<NatPunchPacket, IPEndPoint>(OnNatPunch);
 	}
 
-	internal void ProcessMessage(IPEndPoint _1, NetPacket _1)
+	internal void ProcessMessage(IPEndPoint p1, NetPacket p2)
 	{
 		lock (_cacheReader)
 		{
-			_cacheReader.SetSource(_1.RawData, 1, _1.Size);
-			_netPacketProcessor.ReadAllPackets(_cacheReader, _1);
+			_cacheReader.SetSource(p2.RawData, 1, p2.Size);
+			_netPacketProcessor.ReadAllPackets(_cacheReader, p1);
 		}
 	}
 
-	public void Init(INatPunchListener _1)
+	public void Init(INatPunchListener p1)
 	{
-		_natPunchListener = _1;
+		_natPunchListener = p1;
 	}
 
-	private void Send<T>(T _1, IPEndPoint _1) where T : class, new()
+	private void Send<T>(T p1, IPEndPoint p2) where T : class, new()
 	{
-		SocketError _2 = SocketError.Success;
+		SocketError p3 = SocketError.Success;
 		_cacheWriter.Reset();
 		_cacheWriter.Put((byte)16);
-		_netPacketProcessor.Write(_cacheWriter, _1);
-		_socket.SendTo(_cacheWriter.Data, 0, _cacheWriter.Length, _1, ref _2);
+		_netPacketProcessor.Write(_cacheWriter, p1);
+		_socket.SendTo(_cacheWriter.Data, 0, _cacheWriter.Length, p2, ref p3);
 	}
 
-	public void NatIntroduce(IPEndPoint _1, IPEndPoint _1, IPEndPoint _1, IPEndPoint _1, string _1)
+	public void NatIntroduce(IPEndPoint p1, IPEndPoint p2, IPEndPoint p3, IPEndPoint p4, string p5)
 	{
 		NatIntroduceResponsePacket natIntroduceResponsePacket = new NatIntroduceResponsePacket
 		{
-			Token = _1
+			Token = p5
 		};
-		natIntroduceResponsePacket.Internal = _1;
-		natIntroduceResponsePacket.External = _1;
-		Send(natIntroduceResponsePacket, _1);
-		natIntroduceResponsePacket.Internal = _1;
-		natIntroduceResponsePacket.External = _1;
-		Send(natIntroduceResponsePacket, _1);
+		natIntroduceResponsePacket.Internal = p1;
+		natIntroduceResponsePacket.External = p2;
+		Send(natIntroduceResponsePacket, p4);
+		natIntroduceResponsePacket.Internal = p3;
+		natIntroduceResponsePacket.External = p4;
+		Send(natIntroduceResponsePacket, p2);
 	}
 
 	public void PollEvents()
@@ -133,12 +133,12 @@ public sealed class NatPunchModule
 		}
 	}
 
-	public void SendNatIntroduceRequest(string _1, int _1, string _1)
+	public void SendNatIntroduceRequest(string p1, int p2, string p3)
 	{
-		SendNatIntroduceRequest(NetUtils.MakeEndPoint(_1, _1), _1);
+		SendNatIntroduceRequest(NetUtils.MakeEndPoint(p1, p2), p3);
 	}
 
-	public void SendNatIntroduceRequest(IPEndPoint _1, string _1)
+	public void SendNatIntroduceRequest(IPEndPoint p1, string p2)
 	{
 		string localIp = NetUtils.GetLocalIp(LocalAddrType.IPv4);
 		if (string.IsNullOrEmpty(localIp))
@@ -148,47 +148,47 @@ public sealed class NatPunchModule
 		Send(new NatIntroduceRequestPacket
 		{
 			Internal = NetUtils.MakeEndPoint(localIp, _socket.LocalPort),
-			Token = _1
-		}, _1);
+			Token = p2
+		}, p1);
 	}
 
-	private void OnNatIntroductionRequest(NatIntroduceRequestPacket _1, IPEndPoint _1)
+	private void OnNatIntroductionRequest(NatIntroduceRequestPacket p1, IPEndPoint p2)
 	{
 		lock (_requestEvents)
 		{
 			_requestEvents.Enqueue(new RequestEventData
 			{
-				LocalEndPoint = _1.Internal,
-				RemoteEndPoint = _1,
-				Token = _1.Token
+				LocalEndPoint = p1.Internal,
+				RemoteEndPoint = p2,
+				Token = p1.Token
 			});
 		}
 	}
 
-	private void OnNatIntroductionResponse(NatIntroduceResponsePacket _1)
+	private void OnNatIntroductionResponse(NatIntroduceResponsePacket p1)
 	{
 		NatPunchPacket natPunchPacket = new NatPunchPacket
 		{
-			Token = _1.Token
+			Token = p1.Token
 		};
-		Send(natPunchPacket, _1.Internal);
-		SocketError _2 = SocketError.Success;
+		Send(natPunchPacket, p1.Internal);
+		SocketError p2 = SocketError.Success;
 		_socket.Ttl = 2;
-		_socket.SendTo(new byte[1] { 17 }, 0, 1, _1.External, ref _2);
+		_socket.SendTo(new byte[1] { 17 }, 0, 1, p1.External, ref p2);
 		_socket.Ttl = 255;
 		natPunchPacket.IsExternal = true;
-		Send(natPunchPacket, _1.External);
+		Send(natPunchPacket, p1.External);
 	}
 
-	private void OnNatPunch(NatPunchPacket _1, IPEndPoint _1)
+	private void OnNatPunch(NatPunchPacket p1, IPEndPoint p2)
 	{
 		lock (_successEvents)
 		{
 			_successEvents.Enqueue(new SuccessEventData
 			{
-				TargetEndPoint = _1,
-				Type = (_1.IsExternal ? NatAddressType.External : NatAddressType.Internal),
-				Token = _1.Token
+				TargetEndPoint = p2,
+				Type = (p1.IsExternal ? NatAddressType.External : NatAddressType.Internal),
+				Token = p1.Token
 			});
 		}
 	}

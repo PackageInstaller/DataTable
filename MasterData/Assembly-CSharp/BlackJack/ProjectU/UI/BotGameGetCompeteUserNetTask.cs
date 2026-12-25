@@ -23,10 +23,10 @@ public class BotGameGetCompeteUserNetTask : NetWorkTaskBase<BotGameGetCompeteUse
 		m_playerContext.EventOnBotGameGetCompeteUsersAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, BotGameCompeteInfo _1)
+	private void OnNetAck(int p1, BotGameCompeteInfo p2)
 	{
-		Result = _1;
-		CompeteUserInfo = _1;
+		Result = p1;
+		CompeteUserInfo = p2;
 		OnTransactionComplete();
 	}
 }

@@ -107,7 +107,7 @@ public sealed class ConfigDataCliqueChallengeStarBonusInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCliqueChallengeStarBonusInfo()
@@ -115,15 +115,15 @@ public sealed class ConfigDataCliqueChallengeStarBonusInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCliqueChallengeStarBonusInfo(ConfigDataCliqueChallengeStarBonusInfo _1)
+	public ConfigDataCliqueChallengeStarBonusInfo(ConfigDataCliqueChallengeStarBonusInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		StarCount_ = _1.StarCount_;
-		GroupId_ = _1.GroupId_;
-		BattleAssistId_ = _1.BattleAssistId_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		StarCount_ = p1.StarCount_;
+		GroupId_ = p1.GroupId_;
+		BattleAssistId_ = p1.BattleAssistId_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,43 +133,43 @@ public sealed class ConfigDataCliqueChallengeStarBonusInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCliqueChallengeStarBonusInfo);
+		return Equals(p1 as ConfigDataCliqueChallengeStarBonusInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCliqueChallengeStarBonusInfo _1)
+	public bool Equals(ConfigDataCliqueChallengeStarBonusInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (StarCount != _1.StarCount)
+		if (StarCount != p1.StarCount)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (BattleAssistId != _1.BattleAssistId)
+		if (BattleAssistId != p1.BattleAssistId)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -210,36 +210,36 @@ public sealed class ConfigDataCliqueChallengeStarBonusInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (StarCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(StarCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(StarCount);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(GroupId);
 		}
 		if (BattleAssistId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(BattleAssistId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(BattleAssistId);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -275,59 +275,59 @@ public sealed class ConfigDataCliqueChallengeStarBonusInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCliqueChallengeStarBonusInfo _1)
+	public void MergeFrom(ConfigDataCliqueChallengeStarBonusInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.StarCount != 0)
+			if (p1.StarCount != 0)
 			{
-				StarCount = _1.StarCount;
+				StarCount = p1.StarCount;
 			}
-			if (_1.GroupId != 0)
+			if (p1.GroupId != 0)
 			{
-				GroupId = _1.GroupId;
+				GroupId = p1.GroupId;
 			}
-			if (_1.BattleAssistId != 0)
+			if (p1.BattleAssistId != 0)
 			{
-				BattleAssistId = _1.BattleAssistId;
+				BattleAssistId = p1.BattleAssistId;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				StarCount = _1.ReadInt32();
+				StarCount = p1.ReadInt32();
 				break;
 			case 32u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 40u:
-				BattleAssistId = _1.ReadInt32();
+				BattleAssistId = p1.ReadInt32();
 				break;
 			case 50u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

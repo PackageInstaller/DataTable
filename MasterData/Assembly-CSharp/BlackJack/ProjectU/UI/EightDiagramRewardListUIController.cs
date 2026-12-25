@@ -39,9 +39,9 @@ public class EightDiagramRewardListUIController : UIControllerBase
 		m_bossRewardItemCtrl = GameObjectUtility.AddControllerToGameObject<EightDiagramBossRewardListItemUIController>(m_bossRewardItem);
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -58,7 +58,7 @@ public class EightDiagramRewardListUIController : UIControllerBase
 			ConfigDataEightDiagramLevelInfo configDataEightDiagramLevelInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(level);
 			if (configDataEightDiagramLevelInfo.Boss)
 			{
-				m_bossRewardItemCtrl.UpdateView(configDataEightDiagramLevelInfo, _1: true);
+				m_bossRewardItemCtrl.UpdateView(configDataEightDiagramLevelInfo, p2: true);
 			}
 			else
 			{

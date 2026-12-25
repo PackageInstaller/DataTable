@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using BlackJack.BJFramework.Runtime.TaskNs;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Common;
@@ -24,10 +25,10 @@ public class GuideActionSignIn : GuideAction
 
 	private bool CanShowBackFlowRewardTipThisLogin()
 	{
-		List<ConfigDataBackFlowActivity>  = new List<ConfigDataBackFlowActivity>();
-		if (OperateBackFlowUtil.CheckActvityValid(_1: false) && OperateBackFlowUtil.GetValidActivity(ref ))
+		List<ConfigDataBackFlowActivity> p = new List<ConfigDataBackFlowActivity>();
+		if (OperateBackFlowUtil.CheckActvityValid(p1: false) && OperateBackFlowUtil.GetValidActivity(ref p))
 		{
-			return OperateBackFlowUtil.CanSignGetReward();
+			return OperateBackFlowUtil.CanSignGetReward(p);
 		}
 		return false;
 	}
@@ -39,15 +40,15 @@ public class GuideActionSignIn : GuideAction
 
 	protected override void OnHandle()
 	{
-		ShowWorldUI(_1: false);
-		bool signInGuideLocalState = GuideConditionCanSignIn.GetSignInGuideLocalState(out var );
-		if (GameStaticVar.gamePlayer._0024ssD())
+		ShowWorldUI(p1: false);
+		bool signInGuideLocalState = GuideConditionCanSignIn.GetSignInGuideLocalState(out var p);
+		if (GameStaticVar.gamePlayer._0024utD())
 		{
 			m_currentStep = SignInStep.Start;
 		}
-		else if (signInGuideLocalState &&  < 5 &&  >= 0)
+		else if (signInGuideLocalState && p < 5 && p >= 0)
 		{
-			m_currentStep = (SignInStep);
+			m_currentStep = (SignInStep)p;
 		}
 		else
 		{
@@ -61,7 +62,7 @@ public class GuideActionSignIn : GuideAction
 		switch (m_currentStep)
 		{
 		case SignInStep.Start:
-			if (GameStaticVar.gamePlayer._0024ssD())
+			if (GameStaticVar.gamePlayer._0024utD())
 			{
 				SignUITask.StartTask(null, OnSignEnd);
 			}
@@ -87,7 +88,7 @@ public class GuideActionSignIn : GuideAction
 			TreasureBoxAutoDecomposeUITask treasureBoxAutoDecomposeUITask = TreasureBoxAutoDecomposeUITask.TryStartUITaskFromWorldCamp();
 			if (treasureBoxAutoDecomposeUITask != null)
 			{
-				treasureBoxAutoDecomposeUITask.EventOnStop += delegate
+				treasureBoxAutoDecomposeUITask.EventOnStop += (Task task) =>
 				{
 					OnTreasureBoxEnd();
 				};
@@ -101,7 +102,7 @@ public class GuideActionSignIn : GuideAction
 		case SignInStep.AfterTreasureBox:
 			if (!OperationalNoticeUtil.HaveNotice() || OperationalNoticeUtil.HaveGotNoticeReward())
 			{
-				OnOperationalNoticeCallback(_1: true);
+				OnOperationalNoticeCallback(p1: true);
 			}
 			else
 			{
@@ -115,7 +116,7 @@ public class GuideActionSignIn : GuideAction
 			}
 			else
 			{
-				OnBackFlowEnd(_1: true);
+				OnBackFlowEnd(p1: true);
 			}
 			break;
 		case SignInStep.End:
@@ -130,11 +131,11 @@ public class GuideActionSignIn : GuideAction
 		ExecuteFromCurrentStep();
 	}
 
-	private void OnOperationalNoticeCallback(bool _1)
+	private void OnOperationalNoticeCallback(bool p1)
 	{
-		Singleton<GuideManager>.Instance.SetCanTriggerNextGuide(_1);
+		Singleton<GuideManager>.Instance.SetCanTriggerNextGuide(p1);
 		m_currentStep = SignInStep.AfterOperationalNotice;
-		if (_1)
+		if (p1)
 		{
 			ExecuteFromCurrentStep();
 		}
@@ -156,9 +157,9 @@ public class GuideActionSignIn : GuideAction
 		ExecuteFromCurrentStep();
 	}
 
-	private void OnBackFlowEnd(bool _1)
+	private void OnBackFlowEnd(bool p1)
 	{
-		Singleton<GuideManager>.Instance.SetCanTriggerNextGuide(_1);
+		Singleton<GuideManager>.Instance.SetCanTriggerNextGuide(p1);
 		m_currentStep = SignInStep.End;
 		ExecuteFromCurrentStep();
 	}
@@ -166,15 +167,15 @@ public class GuideActionSignIn : GuideAction
 	private void EndAction()
 	{
 		GuideConditionCanSignIn.SetSignInGuideLocalState((int)m_currentStep);
-		ShowWorldUI(_1: true);
+		ShowWorldUI(p1: true);
 		End();
 	}
 
-	private void ShowWorldUI(bool _1)
+	private void ShowWorldUI(bool p1)
 	{
 		if (UIManager.Instance.FindUITaskWithName(typeof(WorldMapUITask).Name) is WorldMapUITask worldMapUITask)
 		{
-			worldMapUITask.SetMapUIActive(WorldMapUITask.MapUIActiveType.GuideSign, _1);
+			worldMapUITask.SetMapUIActive(WorldMapUITask.MapUIActiveType.GuideSign, p1);
 		}
 	}
 }

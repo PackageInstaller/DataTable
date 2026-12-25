@@ -95,14 +95,14 @@ public sealed class ProTianDiJourneyMilestoneOfBotGame : IMessage<ProTianDiJourn
 	}
 
 	[DebuggerNonUserCode]
-	public ProTianDiJourneyMilestoneOfBotGame(ProTianDiJourneyMilestoneOfBotGame _1)
+	public ProTianDiJourneyMilestoneOfBotGame(ProTianDiJourneyMilestoneOfBotGame p1)
 		: this()
 	{
-		Rank_ = _1.Rank_;
-		Score_ = _1.Score_;
-		StartTime_ = _1.StartTime_;
-		EndTime_ = _1.EndTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Rank_ = p1.Rank_;
+		Score_ = p1.Score_;
+		StartTime_ = p1.StartTime_;
+		EndTime_ = p1.EndTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProTianDiJourneyMilestoneOfBotGame : IMessage<ProTianDiJourn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTianDiJourneyMilestoneOfBotGame);
+		return Equals(p1 as ProTianDiJourneyMilestoneOfBotGame);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTianDiJourneyMilestoneOfBotGame _1)
+	public bool Equals(ProTianDiJourneyMilestoneOfBotGame p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Rank != _1.Rank)
+		if (Rank != p1.Rank)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProTianDiJourneyMilestoneOfBotGame : IMessage<ProTianDiJourn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Rank != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Rank);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Rank);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Score);
 		}
 		if (StartTime != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(StartTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(StartTime);
 		}
 		if (EndTime != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(EndTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(EndTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProTianDiJourneyMilestoneOfBotGame : IMessage<ProTianDiJourn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTianDiJourneyMilestoneOfBotGame _1)
+	public void MergeFrom(ProTianDiJourneyMilestoneOfBotGame p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Rank != 0)
+			if (p1.Rank != 0)
 			{
-				Rank = _1.Rank;
+				Rank = p1.Rank;
 			}
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			if (_1.StartTime != 0L)
+			if (p1.StartTime != 0L)
 			{
-				StartTime = _1.StartTime;
+				StartTime = p1.StartTime;
 			}
-			if (_1.EndTime != 0L)
+			if (p1.EndTime != 0L)
 			{
-				EndTime = _1.EndTime;
+				EndTime = p1.EndTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Rank = _1.ReadInt32();
+				Rank = p1.ReadInt32();
 				break;
 			case 16u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 24u:
-				StartTime = _1.ReadInt64();
+				StartTime = p1.ReadInt64();
 				break;
 			case 32u:
-				EndTime = _1.ReadInt64();
+				EndTime = p1.ReadInt64();
 				break;
 			}
 		}

@@ -55,21 +55,21 @@ public abstract class BaseToastView<D> : UIControllerBase, IToastView where D : 
 		}
 	}
 
-	public virtual void SetActive(bool _1)
+	public virtual void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
-		if (_1)
+		gameObject.SetActiveSafely(p1);
+		if (p1)
 		{
 			transform.SetAsLastSibling();
 		}
 	}
 
-	public virtual void Inflate(IToastData _1)
+	public virtual void Inflate(IToastData p1)
 	{
-		m_data = (D)_1;
+		m_data = (D)p1;
 	}
 
-	public virtual void Play(Action _1)
+	public virtual void Play(Action p1)
 	{
 	}
 }

@@ -143,7 +143,7 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string Poetry1StrKey
@@ -158,7 +158,7 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 		}
 	}
 
-	public string Poetry1 => ConfigDataUtils._0024MGb(Poetry1StrKey);
+	public string Poetry1 => ConfigDataUtils._0024Shb(Poetry1StrKey);
 
 	[DebuggerNonUserCode]
 	public string Poetry2StrKey
@@ -173,7 +173,7 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 		}
 	}
 
-	public string Poetry2 => ConfigDataUtils._0024MGb(Poetry2StrKey);
+	public string Poetry2 => ConfigDataUtils._0024Shb(Poetry2StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCliqueManual()
@@ -181,20 +181,20 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCliqueManual(ConfigDataCliqueManual _1)
+	public ConfigDataCliqueManual(ConfigDataCliqueManual p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Icon_ = _1.Icon_;
-		BackGroundImg_ = _1.BackGroundImg_;
-		Portrait_ = _1.Portrait_;
-		MemberIDs_ = _1.MemberIDs_.Clone();
-		EventIDs_ = _1.EventIDs_.Clone();
-		SecretIDs_ = _1.SecretIDs_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		Poetry1StrKey_ = _1.Poetry1StrKey_;
-		Poetry2StrKey_ = _1.Poetry2StrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Icon_ = p1.Icon_;
+		BackGroundImg_ = p1.BackGroundImg_;
+		Portrait_ = p1.Portrait_;
+		MemberIDs_ = p1.MemberIDs_.Clone();
+		EventIDs_ = p1.EventIDs_.Clone();
+		SecretIDs_ = p1.SecretIDs_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		Poetry1StrKey_ = p1.Poetry1StrKey_;
+		Poetry2StrKey_ = p1.Poetry2StrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -204,63 +204,63 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCliqueManual);
+		return Equals(p1 as ConfigDataCliqueManual);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCliqueManual _1)
+	public bool Equals(ConfigDataCliqueManual p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (BackGroundImg != _1.BackGroundImg)
+		if (BackGroundImg != p1.BackGroundImg)
 		{
 			return false;
 		}
-		if (Portrait != _1.Portrait)
+		if (Portrait != p1.Portrait)
 		{
 			return false;
 		}
-		if (!MemberIDs_.Equals(_1.MemberIDs_))
+		if (!MemberIDs_.Equals(p1.MemberIDs_))
 		{
 			return false;
 		}
-		if (!EventIDs_.Equals(_1.EventIDs_))
+		if (!EventIDs_.Equals(p1.EventIDs_))
 		{
 			return false;
 		}
-		if (!SecretIDs_.Equals(_1.SecretIDs_))
+		if (!SecretIDs_.Equals(p1.SecretIDs_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (Poetry1StrKey != _1.Poetry1StrKey)
+		if (Poetry1StrKey != p1.Poetry1StrKey)
 		{
 			return false;
 		}
-		if (Poetry2StrKey != _1.Poetry2StrKey)
+		if (Poetry2StrKey != p1.Poetry2StrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -312,49 +312,49 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(26);
+			p1.WriteString(Icon);
 		}
 		if (BackGroundImg.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(BackGroundImg);
+			p1.WriteRawTag(34);
+			p1.WriteString(BackGroundImg);
 		}
 		if (Portrait.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Portrait);
+			p1.WriteRawTag(42);
+			p1.WriteString(Portrait);
 		}
-		MemberIDs_.WriteTo(_1, _repeated_MemberIDs_codec);
-		EventIDs_.WriteTo(_1, _repeated_EventIDs_codec);
-		SecretIDs_.WriteTo(_1, _repeated_SecretIDs_codec);
+		MemberIDs_.WriteTo(p1, _repeated_MemberIDs_codec);
+		EventIDs_.WriteTo(p1, _repeated_EventIDs_codec);
+		SecretIDs_.WriteTo(p1, _repeated_SecretIDs_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (Poetry1StrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(Poetry1StrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(Poetry1StrKey);
 		}
 		if (Poetry2StrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(Poetry2StrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(Poetry2StrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -401,32 +401,32 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCliqueManual _1)
+	public void MergeFrom(ConfigDataCliqueManual p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.BackGroundImg.Length != 0)
+		if (p1.BackGroundImg.Length != 0)
 		{
-			BackGroundImg = _1.BackGroundImg;
+			BackGroundImg = p1.BackGroundImg;
 		}
-		if (_1.Portrait.Length != 0)
+		if (p1.Portrait.Length != 0)
 		{
-			Portrait = _1.Portrait;
+			Portrait = p1.Portrait;
 		}
 		if (MemberIDs_ == CommonFields.DefaultInts)
 		{
 			MemberIDs_ = CommonFields.TempInts;
-			MemberIDs_.Add(_1.MemberIDs_);
+			MemberIDs_.Add(p1.MemberIDs_);
 			if (MemberIDs_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -438,12 +438,12 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 		}
 		else
 		{
-			MemberIDs_.Add(_1.MemberIDs_);
+			MemberIDs_.Add(p1.MemberIDs_);
 		}
 		if (EventIDs_ == CommonFields.DefaultInts)
 		{
 			EventIDs_ = CommonFields.TempInts;
-			EventIDs_.Add(_1.EventIDs_);
+			EventIDs_.Add(p1.EventIDs_);
 			if (EventIDs_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -455,12 +455,12 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 		}
 		else
 		{
-			EventIDs_.Add(_1.EventIDs_);
+			EventIDs_.Add(p1.EventIDs_);
 		}
 		if (SecretIDs_ == CommonFields.DefaultInts)
 		{
 			SecretIDs_ = CommonFields.TempInts;
-			SecretIDs_.Add(_1.SecretIDs_);
+			SecretIDs_.Add(p1.SecretIDs_);
 			if (SecretIDs_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -472,52 +472,52 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 		}
 		else
 		{
-			SecretIDs_.Add(_1.SecretIDs_);
+			SecretIDs_.Add(p1.SecretIDs_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.Poetry1StrKey.Length != 0)
+		if (p1.Poetry1StrKey.Length != 0)
 		{
-			Poetry1StrKey = _1.Poetry1StrKey;
+			Poetry1StrKey = p1.Poetry1StrKey;
 		}
-		if (_1.Poetry2StrKey.Length != 0)
+		if (p1.Poetry2StrKey.Length != 0)
 		{
-			Poetry2StrKey = _1.Poetry2StrKey;
+			Poetry2StrKey = p1.Poetry2StrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				BackGroundImg = string.Intern(_1.ReadString());
+				BackGroundImg = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				Portrait = string.Intern(_1.ReadString());
+				Portrait = string.Intern(p1.ReadString());
 				break;
 			case 48u:
 			case 50u:
 				if (MemberIDs_ == CommonFields.DefaultInts)
 				{
 					MemberIDs_ = CommonFields.TempInts;
-					MemberIDs_.AddEntriesFrom(_1, _repeated_MemberIDs_codec);
+					MemberIDs_.AddEntriesFrom(p1, _repeated_MemberIDs_codec);
 					if (MemberIDs_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -529,7 +529,7 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 				}
 				else
 				{
-					MemberIDs_.AddEntriesFrom(_1, _repeated_MemberIDs_codec);
+					MemberIDs_.AddEntriesFrom(p1, _repeated_MemberIDs_codec);
 				}
 				break;
 			case 56u:
@@ -537,7 +537,7 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 				if (EventIDs_ == CommonFields.DefaultInts)
 				{
 					EventIDs_ = CommonFields.TempInts;
-					EventIDs_.AddEntriesFrom(_1, _repeated_EventIDs_codec);
+					EventIDs_.AddEntriesFrom(p1, _repeated_EventIDs_codec);
 					if (EventIDs_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -549,7 +549,7 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 				}
 				else
 				{
-					EventIDs_.AddEntriesFrom(_1, _repeated_EventIDs_codec);
+					EventIDs_.AddEntriesFrom(p1, _repeated_EventIDs_codec);
 				}
 				break;
 			case 64u:
@@ -557,7 +557,7 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 				if (SecretIDs_ == CommonFields.DefaultInts)
 				{
 					SecretIDs_ = CommonFields.TempInts;
-					SecretIDs_.AddEntriesFrom(_1, _repeated_SecretIDs_codec);
+					SecretIDs_.AddEntriesFrom(p1, _repeated_SecretIDs_codec);
 					if (SecretIDs_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -569,17 +569,17 @@ public sealed class ConfigDataCliqueManual : IMessage<ConfigDataCliqueManual>, I
 				}
 				else
 				{
-					SecretIDs_.AddEntriesFrom(_1, _repeated_SecretIDs_codec);
+					SecretIDs_.AddEntriesFrom(p1, _repeated_SecretIDs_codec);
 				}
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				Poetry1StrKey = string.Intern(_1.ReadString());
+				Poetry1StrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				Poetry2StrKey = string.Intern(_1.ReadString());
+				Poetry2StrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

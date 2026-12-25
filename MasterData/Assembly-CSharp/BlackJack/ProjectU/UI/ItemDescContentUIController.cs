@@ -19,18 +19,18 @@ public class ItemDescContentUIController : UIControllerBase
 	[AutoBind("./ItemDescUIPrefab2", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_itemDescUIPrefab2;
 
-	public void ShowDescInfo(ItemType _1, int _1, GameObject _1, int _1 = 0)
+	public void ShowDescInfo(ItemType p1, int p2, GameObject p3, int p4 = 0)
 	{
-		m_mainItemDescCtrl.ShowDescInfo(_1, _1, _1, _1);
-		m_nextItemDescCtrl.SetActiveSafely(_1: false);
-		m_mainItemDescCtrl.ShowReturnBgImage(_1: false);
+		m_mainItemDescCtrl.ShowDescInfo(p1, p2, p3, p4);
+		m_nextItemDescCtrl.SetActiveSafely(p2: false);
+		m_mainItemDescCtrl.ShowReturnBgImage(p1: false);
 	}
 
-	public void ShowSpecialDescInfo(string _1, string _1, string _1, int _1, GameObject _1, int _1, string _1, string _1)
+	public void ShowSpecialDescInfo(string p1, string p2, string p3, int p4, GameObject p5, int p6, string p7, string p8)
 	{
-		m_mainItemDescCtrl.ShowSpecialDescInfo(_1, _1, _1, _1, _1, _1, _1, _1);
-		m_nextItemDescCtrl.SetActiveSafely(_1: false);
-		m_mainItemDescCtrl.ShowReturnBgImage(_1: false);
+		m_mainItemDescCtrl.ShowSpecialDescInfo(p1, p2, p3, p4, p5, p6, p7, p8);
+		m_nextItemDescCtrl.SetActiveSafely(p2: false);
+		m_mainItemDescCtrl.ShowReturnBgImage(p1: false);
 	}
 
 	public void HideDesc()
@@ -41,13 +41,13 @@ public class ItemDescContentUIController : UIControllerBase
 
 	public void HideCount()
 	{
-		m_mainItemDescCtrl.m_countGroup.SetActiveSafely(_1: false);
-		m_nextItemDescCtrl.m_countGroup.SetActiveSafely(_1: false);
+		m_mainItemDescCtrl.m_countGroup.SetActiveSafely(p2: false);
+		m_nextItemDescCtrl.m_countGroup.SetActiveSafely(p2: false);
 	}
 
-	public void ShowReturnBgImage(bool _1)
+	public void ShowReturnBgImage(bool p1)
 	{
-		m_mainItemDescCtrl.ShowReturnBgImage(_1);
+		m_mainItemDescCtrl.ShowReturnBgImage(p1);
 	}
 
 	public void AddPointDescComponent()
@@ -55,9 +55,9 @@ public class ItemDescContentUIController : UIControllerBase
 		m_mainItemDescCtrl.AddPointDescComponent();
 	}
 
-	public void SetUseBtn(bool _1, ItemDescUIController.EUseBtnState _1, Action _1)
+	public void SetUseBtn(bool p1, ItemDescUIController.EUseBtnState p2, Action p3)
 	{
-		m_mainItemDescCtrl.SetUseBtn(_1, _1, _1);
+		m_mainItemDescCtrl.SetUseBtn(p1, p2, p3);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -68,18 +68,18 @@ public class ItemDescContentUIController : UIControllerBase
 		m_nextItemDescCtrl = GameObjectUtility.AddControllerToGameObject<ItemDescUIController>(m_itemDescUIPrefab2.gameObject);
 	}
 
-	private void OnEventMainLinkCb(int _1, string _1, string _1)
+	private void OnEventMainLinkCb(int p1, string p2, string p3)
 	{
 		int result2;
-		if (_1.Equals("item"))
+		if (p2.Equals("item"))
 		{
-			if (int.TryParse(_1, out var result) && ConfigDataLoader.Instance.GetConfigDataItemInfo(result) != null)
+			if (int.TryParse(p3, out var result) && ConfigDataLoader.Instance.GetConfigDataItemInfo(result) != null)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(result);
 				m_nextItemDescCtrl.ShowNextDesc(configDataItemInfo.ItemType, configDataItemInfo.ID, m_mainItemDescCtrl.GetBgTramsform().gameObject);
 			}
 		}
-		else if (_1.Equals("JewelrySuitInfo") && int.TryParse(_1, out result2) && ConfigDataLoader.Instance.GetConfigDataJewelrySuitInfo(result2) != null)
+		else if (p2.Equals("JewelrySuitInfo") && int.TryParse(p3, out result2) && ConfigDataLoader.Instance.GetConfigDataJewelrySuitInfo(result2) != null)
 		{
 			EnchantmentTipUITask.StartUITask(result2);
 		}

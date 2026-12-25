@@ -25,25 +25,25 @@ public class BaoQingTianClueNodeTabUIController : UIControllerBase
 			{
 				return false;
 			}
-			int ;
-			return GameStaticVar.gamePlayer._0024aPD(configDataBaoQingTianCaseInfo.UnlockCond, out );
+			int p;
+			return GameStaticVar.gamePlayer._0024cQD(configDataBaoQingTianCaseInfo.UnlockCond, out p);
 		}
 	}
 
 	private event Action<int> EventOnButtonClick;
 
-	public void InitItem(int _1, Action<int> _1)
+	public void InitItem(int p1, Action<int> p2)
 	{
-		m_caseId = _1;
+		m_caseId = p1;
 		EventOnButtonClick = null;
-		EventOnButtonClick += _1;
+		EventOnButtonClick += p2;
 		m_button.onClick.RemoveAllListeners();
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra((_1 == m_caseId) ? "Selected" : "Unselected");
+		m_mainStateCtrl.SetToUIStateExtra((p1 == m_caseId) ? "Selected" : "Unselected");
 		gameObject.SetActiveSafely(IsUnlock);
 	}
 

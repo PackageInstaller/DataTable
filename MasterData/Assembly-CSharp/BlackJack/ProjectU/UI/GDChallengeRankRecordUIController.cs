@@ -37,21 +37,21 @@ public class GDChallengeRankRecordUIController : UIControllerBase
 		m_blackBGButton.AddClickListener(OnBGBtnClick);
 	}
 
-	public void ShowUI(GDTribulationBossBattleCompletedInfo _1, int _1, bool _1 = true)
+	public void ShowUI(GDTribulationBossBattleCompletedInfo p1, int p2, bool p3 = true)
 	{
-		if (_1)
+		if (p3)
 		{
 			m_mainStateCtrl.SetToUIStateExtra("Show");
 		}
-		if (_1 == null || _1.LevelRecordInfos.Count == 0)
+		if (p1 == null || p1.LevelRecordInfos.Count == 0)
 		{
 			return;
 		}
-		ConfigDataGDTribulationChallengeBattleInfo configDataGDTribulationChallengeBattleInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationChallengeBattleInfo(_1);
+		ConfigDataGDTribulationChallengeBattleInfo configDataGDTribulationChallengeBattleInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationChallengeBattleInfo(p2);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataGDTribulationChallengeBattleInfo.BattleSceneIDS.get_Item(0).BattleSceneId);
 		m_titleText.SetTextSafely(configDataBattleSceneInfo.SceneName);
 		m_teamPool.Deactive();
-		if (_1.LevelRecordInfos.TryGetValue(_1, out var value))
+		if (p1.LevelRecordInfos.TryGetValue(p2, out var value))
 		{
 			value = value.OrderBy((GDTribulationBattleRecordInfo gDTribulationBattleRecordInfo) => gDTribulationBattleRecordInfo.Difficulty).ToList();
 			for (int num = 0; num < value.Count; num++)
@@ -63,20 +63,20 @@ public class GDChallengeRankRecordUIController : UIControllerBase
 		}
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}
 
-	private void OnHeroHeadClick(int _1)
+	private void OnHeroHeadClick(int p1)
 	{
-		ActionOnHeroHeadClick?.Invoke(_1);
+		ActionOnHeroHeadClick?.Invoke(p1);
 	}
 
 	private void OnBGBtnClick()

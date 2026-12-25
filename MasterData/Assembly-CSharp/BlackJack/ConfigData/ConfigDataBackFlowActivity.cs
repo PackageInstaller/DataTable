@@ -160,7 +160,7 @@ public sealed class ConfigDataBackFlowActivity : IMessage<ConfigDataBackFlowActi
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024Shb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBackFlowActivity()
@@ -168,19 +168,19 @@ public sealed class ConfigDataBackFlowActivity : IMessage<ConfigDataBackFlowActi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBackFlowActivity(ConfigDataBackFlowActivity _1)
+	public ConfigDataBackFlowActivity(ConfigDataBackFlowActivity p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BackFlowID_ = _1.BackFlowID_;
-		Order_ = _1.Order_;
-		ActivityClientType_ = _1.ActivityClientType_;
-		ActivityType_ = _1.ActivityType_;
-		OperationalActivityParms_ = _1.OperationalActivityParms_.Clone();
-		Reward_ = _1.Reward_.Clone();
-		Image_ = _1.Image_;
-		TitleStrKey_ = _1.TitleStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BackFlowID_ = p1.BackFlowID_;
+		Order_ = p1.Order_;
+		ActivityClientType_ = p1.ActivityClientType_;
+		ActivityType_ = p1.ActivityType_;
+		OperationalActivityParms_ = p1.OperationalActivityParms_.Clone();
+		Reward_ = p1.Reward_.Clone();
+		Image_ = p1.Image_;
+		TitleStrKey_ = p1.TitleStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -190,59 +190,59 @@ public sealed class ConfigDataBackFlowActivity : IMessage<ConfigDataBackFlowActi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBackFlowActivity);
+		return Equals(p1 as ConfigDataBackFlowActivity);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBackFlowActivity _1)
+	public bool Equals(ConfigDataBackFlowActivity p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BackFlowID != _1.BackFlowID)
+		if (BackFlowID != p1.BackFlowID)
 		{
 			return false;
 		}
-		if (Order != _1.Order)
+		if (Order != p1.Order)
 		{
 			return false;
 		}
-		if (ActivityClientType != _1.ActivityClientType)
+		if (ActivityClientType != p1.ActivityClientType)
 		{
 			return false;
 		}
-		if (ActivityType != _1.ActivityType)
+		if (ActivityType != p1.ActivityType)
 		{
 			return false;
 		}
-		if (!OperationalActivityParms_.Equals(_1.OperationalActivityParms_))
+		if (!OperationalActivityParms_.Equals(p1.OperationalActivityParms_))
 		{
 			return false;
 		}
-		if (!Reward_.Equals(_1.Reward_))
+		if (!Reward_.Equals(p1.Reward_))
 		{
 			return false;
 		}
-		if (Image != _1.Image)
+		if (Image != p1.Image)
 		{
 			return false;
 		}
-		if (TitleStrKey != _1.TitleStrKey)
+		if (TitleStrKey != p1.TitleStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -293,48 +293,48 @@ public sealed class ConfigDataBackFlowActivity : IMessage<ConfigDataBackFlowActi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BackFlowID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BackFlowID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BackFlowID);
 		}
 		if (Order != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Order);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Order);
 		}
 		if (ActivityClientType != BackFlowClientType.BackFlowClientType_None)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)ActivityClientType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)ActivityClientType);
 		}
 		if (ActivityType != BackFlowType.BackFlowType_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)ActivityType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)ActivityType);
 		}
-		OperationalActivityParms_.WriteTo(_1, _repeated_OperationalActivityParms_codec);
-		Reward_.WriteTo(_1, _repeated_Reward_codec);
+		OperationalActivityParms_.WriteTo(p1, _repeated_OperationalActivityParms_codec);
+		Reward_.WriteTo(p1, _repeated_Reward_codec);
 		if (Image.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(Image);
+			p1.WriteRawTag(74);
+			p1.WriteString(Image);
 		}
 		if (TitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(TitleStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(TitleStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -380,36 +380,36 @@ public sealed class ConfigDataBackFlowActivity : IMessage<ConfigDataBackFlowActi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBackFlowActivity _1)
+	public void MergeFrom(ConfigDataBackFlowActivity p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.BackFlowID != 0)
+		if (p1.BackFlowID != 0)
 		{
-			BackFlowID = _1.BackFlowID;
+			BackFlowID = p1.BackFlowID;
 		}
-		if (_1.Order != 0)
+		if (p1.Order != 0)
 		{
-			Order = _1.Order;
+			Order = p1.Order;
 		}
-		if (_1.ActivityClientType != BackFlowClientType.BackFlowClientType_None)
+		if (p1.ActivityClientType != BackFlowClientType.BackFlowClientType_None)
 		{
-			ActivityClientType = _1.ActivityClientType;
+			ActivityClientType = p1.ActivityClientType;
 		}
-		if (_1.ActivityType != BackFlowType.BackFlowType_None)
+		if (p1.ActivityType != BackFlowType.BackFlowType_None)
 		{
-			ActivityType = _1.ActivityType;
+			ActivityType = p1.ActivityType;
 		}
 		if (OperationalActivityParms_ == CommonFields.DefaultActivityParams)
 		{
 			OperationalActivityParms_ = CommonFields.TempActivityParams;
-			OperationalActivityParms_.Add(_1.OperationalActivityParms_);
+			OperationalActivityParms_.Add(p1.OperationalActivityParms_);
 			if (OperationalActivityParms_.Count != 0)
 			{
 				CommonFields.TempActivityParams = new RepeatedField<ActivityParam>();
@@ -421,12 +421,12 @@ public sealed class ConfigDataBackFlowActivity : IMessage<ConfigDataBackFlowActi
 		}
 		else
 		{
-			OperationalActivityParms_.Add(_1.OperationalActivityParms_);
+			OperationalActivityParms_.Add(p1.OperationalActivityParms_);
 		}
 		if (Reward_ == CommonFields.DefaultInts)
 		{
 			Reward_ = CommonFields.TempInts;
-			Reward_.Add(_1.Reward_);
+			Reward_.Add(p1.Reward_);
 			if (Reward_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -438,50 +438,50 @@ public sealed class ConfigDataBackFlowActivity : IMessage<ConfigDataBackFlowActi
 		}
 		else
 		{
-			Reward_.Add(_1.Reward_);
+			Reward_.Add(p1.Reward_);
 		}
-		if (_1.Image.Length != 0)
+		if (p1.Image.Length != 0)
 		{
-			Image = _1.Image;
+			Image = p1.Image;
 		}
-		if (_1.TitleStrKey.Length != 0)
+		if (p1.TitleStrKey.Length != 0)
 		{
-			TitleStrKey = _1.TitleStrKey;
+			TitleStrKey = p1.TitleStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BackFlowID = _1.ReadInt32();
+				BackFlowID = p1.ReadInt32();
 				break;
 			case 32u:
-				Order = _1.ReadInt32();
+				Order = p1.ReadInt32();
 				break;
 			case 40u:
-				ActivityClientType_ = (BackFlowClientType)_1.ReadEnum();
+				ActivityClientType_ = (BackFlowClientType)p1.ReadEnum();
 				break;
 			case 48u:
-				ActivityType_ = (BackFlowType)_1.ReadEnum();
+				ActivityType_ = (BackFlowType)p1.ReadEnum();
 				break;
 			case 58u:
 				if (OperationalActivityParms_ == CommonFields.DefaultActivityParams)
 				{
 					OperationalActivityParms_ = CommonFields.TempActivityParams;
-					OperationalActivityParms_.AddEntriesFrom(_1, _repeated_OperationalActivityParms_codec);
+					OperationalActivityParms_.AddEntriesFrom(p1, _repeated_OperationalActivityParms_codec);
 					if (OperationalActivityParms_.Count != 0)
 					{
 						CommonFields.TempActivityParams = new RepeatedField<ActivityParam>();
@@ -493,7 +493,7 @@ public sealed class ConfigDataBackFlowActivity : IMessage<ConfigDataBackFlowActi
 				}
 				else
 				{
-					OperationalActivityParms_.AddEntriesFrom(_1, _repeated_OperationalActivityParms_codec);
+					OperationalActivityParms_.AddEntriesFrom(p1, _repeated_OperationalActivityParms_codec);
 				}
 				break;
 			case 64u:
@@ -501,7 +501,7 @@ public sealed class ConfigDataBackFlowActivity : IMessage<ConfigDataBackFlowActi
 				if (Reward_ == CommonFields.DefaultInts)
 				{
 					Reward_ = CommonFields.TempInts;
-					Reward_.AddEntriesFrom(_1, _repeated_Reward_codec);
+					Reward_.AddEntriesFrom(p1, _repeated_Reward_codec);
 					if (Reward_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -513,14 +513,14 @@ public sealed class ConfigDataBackFlowActivity : IMessage<ConfigDataBackFlowActi
 				}
 				else
 				{
-					Reward_.AddEntriesFrom(_1, _repeated_Reward_codec);
+					Reward_.AddEntriesFrom(p1, _repeated_Reward_codec);
 				}
 				break;
 			case 74u:
-				Image = string.Intern(_1.ReadString());
+				Image = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				TitleStrKey = string.Intern(_1.ReadString());
+				TitleStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

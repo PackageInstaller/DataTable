@@ -33,10 +33,10 @@ public class GuildDynamicAssistItemUIController : GuildDynamicItemBaseUIControll
 		m_stateCtrl = transform.GetComponent<CommonUIStateController>();
 	}
 
-	public override void UpdateInfo(GuildMomentInfo _1, bool _1)
+	public override void UpdateInfo(GuildMomentInfo p1, bool p2)
 	{
-		base.UpdateInfo(_1, _1);
-		if (!(_1 is MomentOfCooperateDelegateMission momentOfCooperateDelegateMission))
+		base.UpdateInfo(p1, p2);
+		if (!(p1 is MomentOfCooperateDelegateMission momentOfCooperateDelegateMission))
 		{
 			return;
 		}
@@ -45,44 +45,44 @@ public class GuildDynamicAssistItemUIController : GuildDynamicItemBaseUIControll
 		{
 			return;
 		}
-		m_missonTxt.text = ConfigDataUtils._0024MGb(configDataDelegateMissionInfo.NameStrKey);
+		m_missonTxt.text = ConfigDataUtils._0024Shb(configDataDelegateMissionInfo.NameStrKey);
 		int assistActorid = GuildUIUtil.GetAssistActorid(momentOfCooperateDelegateMission.DelegateMissionId);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(assistActorid);
-		bool flag = projectUPlayerContext.GamePlayer._0024ojD() == _1.UserId;
-		bool flag2 = momentOfCooperateDelegateMission.AssistUser == projectUPlayerContext.GamePlayer._0024ojD();
-		bool flag3 = momentOfCooperateDelegateMission._0024GIb();
-		bool flag4 = _1 | flag2 | flag | flag3;
+		bool flag = projectUPlayerContext.GamePlayer._0024qkD() == p1.UserId;
+		bool flag2 = momentOfCooperateDelegateMission.AssistUser == projectUPlayerContext.GamePlayer._0024qkD();
+		bool flag3 = momentOfCooperateDelegateMission._0024Mjb();
+		bool flag4 = p2 | flag2 | flag | flag3;
 		m_greyComponent.SetGrayState(flag4);
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
+		string p3;
 		if (flag4)
 		{
-			text = (flag2 ? "Grey" : "Invalid");
+			p3 = (flag2 ? "Grey" : "Invalid");
 		}
 		else
 		{
-			text = "Normal";
+			p3 = "Normal";
 		}
-		stateCtrl.SetToUIStateExtra(text);
-		string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDynamicDelegate_3);
+		stateCtrl.SetToUIStateExtra(p3);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildDynamicDelegate_3);
 		Text hintTxt = m_hintTxt;
-		string text3;
+		string text2;
 		if (flag4)
 		{
 			if (flag2)
 			{
-				text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDynamicDelegate_2);
+				text2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildDynamicDelegate_2);
 			}
 			else
 			{
-				text3 = (flag ? text2 : ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDynamicSpeed_4));
+				text2 = (flag ? text : ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildDynamicSpeed_4));
 			}
 		}
 		else
 		{
-			text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDynamicDelegate_1);
+			text2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildDynamicDelegate_1);
 		}
-		hintTxt.text = text3;
+		hintTxt.text = text2;
 		ButtonEx clickBtn = GetClickBtn();
 		if (clickBtn != null)
 		{
@@ -90,7 +90,7 @@ public class GuildDynamicAssistItemUIController : GuildDynamicItemBaseUIControll
 		}
 		if (configDataCharacterInfo != null)
 		{
-			m_needHeroNameTxt.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+			m_needHeroNameTxt.text = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
 			m_needHeroImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath());
 		}
 		else

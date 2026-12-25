@@ -108,47 +108,47 @@ public class YunShanMapUIController : UIControllerBase
 
 	public event Action EventOnClickShowNextTips;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public void HideAllMessageTips()
 	{
-		m_newSkillCtrl.SetActiveSafely(_1: false);
-		m_levelUpCtrl.SetActiveSafely(_1: false);
-		m_memberChangeCtrl.SetActiveSafely(_1: false);
+		m_newSkillCtrl.SetActiveSafely(p2: false);
+		m_levelUpCtrl.SetActiveSafely(p2: false);
+		m_memberChangeCtrl.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess CreateLevelUpProcess(int _1)
+	public UIProcess CreateLevelUpProcess(int p1)
 	{
-		m_levelUpCtrl.SetActiveSafely(_1: true);
-		m_levelUpCtrl.UpdateView(_1);
+		m_levelUpCtrl.SetActiveSafely(p2: true);
+		m_levelUpCtrl.UpdateView(p1);
 		return CreateTipsShowProcess(m_levelUpCtrl.m_panelStateCtrl, 1f);
 	}
 
-	public UIProcess CreateNewSkillProcess(int _1, int _1, bool _1)
+	public UIProcess CreateNewSkillProcess(int p1, int p2, bool p3)
 	{
-		m_newSkillCtrl.SetActiveSafely(_1: true);
-		m_newSkillCtrl.UpdateView(_1, _1, _1);
+		m_newSkillCtrl.SetActiveSafely(p2: true);
+		m_newSkillCtrl.UpdateView(p1, p2, p3);
 		return CreateTipsShowProcess(m_newSkillCtrl.m_panelStateCtrl, 1f);
 	}
 
-	public UIProcess CreateTeamChangeProcess(int _1, bool _1)
+	public UIProcess CreateTeamChangeProcess(int p1, bool p2)
 	{
-		m_memberChangeCtrl.SetActiveSafely(_1: true);
-		m_memberChangeCtrl.UpdateView(_1, _1);
+		m_memberChangeCtrl.SetActiveSafely(p2: true);
+		m_memberChangeCtrl.UpdateView(p1, p2);
 		return CreateTipsShowProcess(m_memberChangeCtrl.m_panelStateCtrl, 1f);
 	}
 
-	private UIProcess CreateTipsShowProcess(CommonUIStateController _1, float _1)
+	private UIProcess CreateTipsShowProcess(CommonUIStateController p1, float p2)
 	{
 		CustomUIProcess customUIProcess = new CustomUIProcess(null, UIProcess.ProcessExecMode.Serial);
-		customUIProcess.AddChild(new CommonUIStateEffectProcess(new UIPlayingEffectInfo(_1, "Show"), UIProcess.ProcessExecMode.Serial));
+		customUIProcess.AddChild(new CommonUIStateEffectProcess(new UIPlayingEffectInfo(p1, "Show"), UIProcess.ProcessExecMode.Serial));
 		customUIProcess.AddChild(new CustomUIProcess((Action<bool> action) =>
 		{
-			Singleton<TimerManager>.Instance.Start(_1, () =>
+			Singleton<TimerManager>.Instance.Start(p2, () =>
 			{
 				action(obj: true);
 			});
@@ -156,7 +156,7 @@ public class YunShanMapUIController : UIControllerBase
 		return customUIProcess;
 	}
 
-	public UIProcess CreateExpUpProcess(int _1, int _1)
+	public UIProcess CreateExpUpProcess(int p1, int p2)
 	{
 		CustomUIProcess customUIProcess = new CustomUIProcess(null, UIProcess.ProcessExecMode.Parallel);
 		customUIProcess.AddChild(new CommonUIStateEffectProcess(new UIPlayingEffectInfo(m_charListStateCtrl, "Show"), UIProcess.ProcessExecMode.Parallel));
@@ -169,7 +169,7 @@ public class YunShanMapUIController : UIControllerBase
 				{
 					StopCoroutine(m_runningExpUpCoroutine);
 				}
-				m_runningExpUpCoroutine = StartCoroutine(ExpUpProcessCoroutine(_1, _1));
+				m_runningExpUpCoroutine = StartCoroutine(ExpUpProcessCoroutine(p1, p2));
 				action(obj: true);
 			});
 		}, UIProcess.ProcessExecMode.Parallel));
@@ -198,19 +198,19 @@ public class YunShanMapUIController : UIControllerBase
 	public void InitState()
 	{
 		ResetJoystickState();
-		m_charListStateCtrl.SetToUIStateExtra("Show", true);
+		m_charListStateCtrl.SetToUIStateExtra("Show", p2: true);
 	}
 
 	public void ResetJoystickState()
 	{
 		ResetCharListAutoCloseTime();
-		m_joystickStatCtrl.SetToUIStateExtra("Inactivate", true);
+		m_joystickStatCtrl.SetToUIStateExtra("Inactivate", p2: true);
 		m_joystick.ResetPosition();
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_areaId = _1;
+		m_areaId = p1;
 		m_areaConfig = ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(m_areaId);
 		UpdateAreaProgress();
 		UpdateQuestList();
@@ -218,25 +218,25 @@ public class YunShanMapUIController : UIControllerBase
 		UpdateCharList();
 	}
 
-	public void SetLevelAndExp(int _1, int _1)
+	public void SetLevelAndExp(int p1, int p2)
 	{
-		m_levelText.text = _1.ToString();
-		ConfigDataYunShanLevelInfo configDataYunShanLevelInfo = ConfigDataLoader.Instance.GetConfigDataYunShanLevelInfo(_1);
-		if (configDataYunShanLevelInfo != null && configDataYunShanLevelInfo.Exp > 0 && _1 < configDataYunShanLevelInfo.Exp)
+		m_levelText.text = p1.ToString();
+		ConfigDataYunShanLevelInfo configDataYunShanLevelInfo = ConfigDataLoader.Instance.GetConfigDataYunShanLevelInfo(p1);
+		if (configDataYunShanLevelInfo != null && configDataYunShanLevelInfo.Exp > 0 && p2 < configDataYunShanLevelInfo.Exp)
 		{
-			m_expProgressImage.fillAmount = (float)_1 / (float)configDataYunShanLevelInfo.Exp;
+			m_expProgressImage.fillAmount = (float)p2 / (float)configDataYunShanLevelInfo.Exp;
 		}
 		else
 		{
 			m_expProgressImage.fillAmount = 1f;
 		}
-		m_currentShowLevel = _1;
-		m_currentShowExp = _1;
+		m_currentShowLevel = p1;
+		m_currentShowExp = p2;
 	}
 
-	public void Tick(bool _1)
+	public void Tick(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			return;
 		}
@@ -273,27 +273,27 @@ public class YunShanMapUIController : UIControllerBase
 
 	private void UpdateAreaProgress()
 	{
-		if (YunShanBigMapUIUtil.IsAreaAllMainEventPass(m_areaId) && YunShanUIUtility.CheckAreaProgress(m_areaId, out var , out var _2))
+		if (YunShanBigMapUIUtil.IsAreaAllMainEventPass(m_areaId) && YunShanUIUtility.CheckAreaProgress(m_areaId, out var p, out var p2))
 		{
-			m_progressRoot.SetActiveSafely(_1: true);
-			m_progressImage.fillAmount = (float) / (float)_2;
-			m_progressText.text =  + "/" + _2;
-			bool flag = GameStaticVar.gamePlayer._0024pFe(m_areaId, out var _3);
+			m_progressRoot.SetActiveSafely(p2: true);
+			m_progressImage.fillAmount = (float)p / (float)p2;
+			m_progressText.text = p + "/" + p2;
+			bool flag = GameStaticVar.gamePlayer._0024ZGe(m_areaId, out var p3);
 			CommonUIStateController rewardStateCtrl = m_rewardStateCtrl;
-			string text;
+			string p4;
 			if (flag)
 			{
-				text = "CanGet";
+				p4 = "CanGet";
 			}
 			else
 			{
-				text = ((_3 == 12896) ? "Got" : "Normal");
+				p4 = ((p3 == 12896) ? "Got" : "Normal");
 			}
-			rewardStateCtrl.SetToUIStateExtra(text);
+			rewardStateCtrl.SetToUIStateExtra(p4);
 		}
 		else
 		{
-			m_progressRoot.SetActiveSafely(_1: false);
+			m_progressRoot.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -332,17 +332,17 @@ public class YunShanMapUIController : UIControllerBase
 
 	private void UpdateCharList()
 	{
-		bool flag = YunShanUIUtility.IsGuardUnlock(EntryId, _1: false);
-		bool flag2 = YunShanUIUtility.HasFreeEscort(EntryId);
+		bool p = YunShanUIUtility.IsGuardUnlock(EntryId, p2: false);
+		bool p2 = YunShanUIUtility.HasFreeEscort(EntryId);
 		m_charItemPool.Deactive();
-		foreach (YunShanActorInfo item in GameStaticVar.gamePlayer._0024meD(EntryId))
+		foreach (YunShanActorInfo item in GameStaticVar.gamePlayer._0024ofD(EntryId))
 		{
-			YunShanMapCharItemUIController yunShanMapCharItemUIController = m_charItemPool.Allocate(out var );
-			if ()
+			YunShanMapCharItemUIController yunShanMapCharItemUIController = m_charItemPool.Allocate(out var p3);
+			if (p3)
 			{
 				yunShanMapCharItemUIController.SetButtonClickListener("m_button", OnClickCharacterItem);
 			}
-			yunShanMapCharItemUIController.UpdateView(item, flag, flag2);
+			yunShanMapCharItemUIController.UpdateView(item, p, p2);
 		}
 	}
 
@@ -354,16 +354,16 @@ public class YunShanMapUIController : UIControllerBase
 			m_runningExpUpCoroutine = null;
 		}
 		m_expProgressStateCtrl.SetToUIStateExtra("Normal");
-		YunShanClientData yunShanClientData = GameStaticVar.gamePlayer._0024reD(EntryId);
+		YunShanClientData yunShanClientData = GameStaticVar.gamePlayer._0024tfD(EntryId);
 		SetLevelAndExp(yunShanClientData.TeamLevel, yunShanClientData.TeamExp);
 	}
 
-	private IEnumerator ExpUpProcessCoroutine(int _1, int _1)
+	private IEnumerator ExpUpProcessCoroutine(int p1, int p2)
 	{
 		int currentShowLevel = m_currentShowLevel;
 		int startExp = m_currentShowExp;
 		ConfigDataYunShanLevelInfo startLevelInfo = ConfigDataLoader.Instance.GetConfigDataYunShanLevelInfo(currentShowLevel);
-		int totalChangeExp = ((m_currentShowLevel < _1) ? (startLevelInfo.Exp - startExp + _1) : (_1 - startExp));
+		int totalChangeExp = ((m_currentShowLevel < p1) ? (startLevelInfo.Exp - startExp + p2) : (p2 - startExp));
 		if (totalChangeExp > 0)
 		{
 			float duration = 1f;
@@ -376,19 +376,19 @@ public class YunShanMapUIController : UIControllerBase
 			{
 				progress = (Time.realtimeSinceStartup - startTime) / duration;
 				int num = (int)((float)totalChangeExp * progress);
-				int num2 = m_currentShowLevel;
-				int num3 = startExp + ((num > totalChangeExp) ? totalChangeExp : num);
-				if (num3 > startLevelInfo.Exp)
+				int p3 = m_currentShowLevel;
+				int num2 = startExp + ((num > totalChangeExp) ? totalChangeExp : num);
+				if (num2 > startLevelInfo.Exp)
 				{
-					num2 = _1;
-					num3 -= startLevelInfo.Exp;
+					p3 = p1;
+					num2 -= startLevelInfo.Exp;
 				}
-				SetLevelAndExp(num2, num3);
+				SetLevelAndExp(p3, num2);
 				yield return waitFrame;
 			}
 		}
-		m_expProgressStateCtrl.SetToUIStateExtra("Normal", false, false);
-		SetLevelAndExp(_1, _1);
+		m_expProgressStateCtrl.SetToUIStateExtra("Normal", p2: false, p3: false);
+		SetLevelAndExp(p1, p2);
 	}
 
 	private void ResetCharListAutoCloseTime()
@@ -398,36 +398,36 @@ public class YunShanMapUIController : UIControllerBase
 
 	private void OnClickHideCharList()
 	{
-		m_charListStateCtrl.SetToUIStateExtra("Close", false, false);
+		m_charListStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 	}
 
 	private void OnClickShowCharList()
 	{
-		m_charListStateCtrl.SetToUIStateExtra("Show", false, false);
+		m_charListStateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
 		ResetCharListAutoCloseTime();
 	}
 
-	private void OnClickCharacterItem(UIControllerBase _1)
+	private void OnClickCharacterItem(UIControllerBase p1)
 	{
-		YunShanMapCharItemUIController yunShanMapCharItemUIController = _1 as YunShanMapCharItemUIController;
+		YunShanMapCharItemUIController yunShanMapCharItemUIController = p1 as YunShanMapCharItemUIController;
 		if (yunShanMapCharItemUIController != null && EventOnClickCharacterItem != null)
 		{
 			EventOnClickCharacterItem(yunShanMapCharItemUIController.ActorInfo.CharId);
 		}
 	}
 
-	private void OnClickShowNext(UIControllerBase _1)
+	private void OnClickShowNext(UIControllerBase p1)
 	{
 		CommonUIStateController commonUIStateController = null;
-		if (_1 is YunShanMapNewSkillUIController)
+		if (p1 is YunShanMapNewSkillUIController)
 		{
 			commonUIStateController = m_newSkillCtrl.m_panelStateCtrl;
 		}
-		else if (_1 is YunShanMapLevelUpUIController)
+		else if (p1 is YunShanMapLevelUpUIController)
 		{
 			commonUIStateController = m_levelUpCtrl.m_panelStateCtrl;
 		}
-		else if (_1 is YunShanMapMemberChangeUIController)
+		else if (p1 is YunShanMapMemberChangeUIController)
 		{
 			commonUIStateController = m_memberChangeCtrl.m_panelStateCtrl;
 		}
@@ -439,7 +439,7 @@ public class YunShanMapUIController : UIControllerBase
 			}
 			return;
 		}
-		commonUIStateController.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		commonUIStateController.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (EventOnClickShowNextTips != null)
 			{
@@ -450,11 +450,11 @@ public class YunShanMapUIController : UIControllerBase
 
 	private void OnJoystickDragBegin()
 	{
-		m_joystickStatCtrl.SetToUIStateExtra("Activate", false, false);
+		m_joystickStatCtrl.SetToUIStateExtra("Activate", p2: false, p3: false);
 	}
 
 	private void OnJoystickDragEnd()
 	{
-		m_joystickStatCtrl.SetToUIStateExtra("Inactivate", false, false);
+		m_joystickStatCtrl.SetToUIStateExtra("Inactivate", p2: false, p3: false);
 	}
 }

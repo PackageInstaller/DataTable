@@ -160,7 +160,7 @@ public sealed class ConfigDataUnrealSeaDialogSectionInfo : IMessage<ConfigDataUn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaDialogSectionInfo()
@@ -168,18 +168,18 @@ public sealed class ConfigDataUnrealSeaDialogSectionInfo : IMessage<ConfigDataUn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUnrealSeaDialogSectionInfo(ConfigDataUnrealSeaDialogSectionInfo _1)
+	public ConfigDataUnrealSeaDialogSectionInfo(ConfigDataUnrealSeaDialogSectionInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		DialogId_ = _1.DialogId_;
-		PlayerExpReward_ = _1.PlayerExpReward_;
-		RewardDropId_ = _1.RewardDropId_;
-		CommonRewardDropId_ = _1.CommonRewardDropId_;
-		CutInVideoId_ = _1.CutInVideoId_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		DialogId_ = p1.DialogId_;
+		PlayerExpReward_ = p1.PlayerExpReward_;
+		RewardDropId_ = p1.RewardDropId_;
+		CommonRewardDropId_ = p1.CommonRewardDropId_;
+		CutInVideoId_ = p1.CutInVideoId_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -189,55 +189,55 @@ public sealed class ConfigDataUnrealSeaDialogSectionInfo : IMessage<ConfigDataUn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUnrealSeaDialogSectionInfo);
+		return Equals(p1 as ConfigDataUnrealSeaDialogSectionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUnrealSeaDialogSectionInfo _1)
+	public bool Equals(ConfigDataUnrealSeaDialogSectionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (DialogId != _1.DialogId)
+		if (DialogId != p1.DialogId)
 		{
 			return false;
 		}
-		if (PlayerExpReward != _1.PlayerExpReward)
+		if (PlayerExpReward != p1.PlayerExpReward)
 		{
 			return false;
 		}
-		if (RewardDropId != _1.RewardDropId)
+		if (RewardDropId != p1.RewardDropId)
 		{
 			return false;
 		}
-		if (CommonRewardDropId != _1.CommonRewardDropId)
+		if (CommonRewardDropId != p1.CommonRewardDropId)
 		{
 			return false;
 		}
-		if (CutInVideoId != _1.CutInVideoId)
+		if (CutInVideoId != p1.CutInVideoId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -290,51 +290,51 @@ public sealed class ConfigDataUnrealSeaDialogSectionInfo : IMessage<ConfigDataUn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (DialogId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DialogId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DialogId);
 		}
 		if (PlayerExpReward != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PlayerExpReward);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PlayerExpReward);
 		}
 		if (RewardDropId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(RewardDropId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(RewardDropId);
 		}
 		if (CommonRewardDropId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CommonRewardDropId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CommonRewardDropId);
 		}
 		if (CutInVideoId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CutInVideoId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CutInVideoId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -382,80 +382,80 @@ public sealed class ConfigDataUnrealSeaDialogSectionInfo : IMessage<ConfigDataUn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUnrealSeaDialogSectionInfo _1)
+	public void MergeFrom(ConfigDataUnrealSeaDialogSectionInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.VersionTag != 0)
+			if (p1.VersionTag != 0)
 			{
-				VersionTag = _1.VersionTag;
+				VersionTag = p1.VersionTag;
 			}
-			if (_1.DialogId != 0)
+			if (p1.DialogId != 0)
 			{
-				DialogId = _1.DialogId;
+				DialogId = p1.DialogId;
 			}
-			if (_1.PlayerExpReward != 0)
+			if (p1.PlayerExpReward != 0)
 			{
-				PlayerExpReward = _1.PlayerExpReward;
+				PlayerExpReward = p1.PlayerExpReward;
 			}
-			if (_1.RewardDropId != 0)
+			if (p1.RewardDropId != 0)
 			{
-				RewardDropId = _1.RewardDropId;
+				RewardDropId = p1.RewardDropId;
 			}
-			if (_1.CommonRewardDropId != 0)
+			if (p1.CommonRewardDropId != 0)
 			{
-				CommonRewardDropId = _1.CommonRewardDropId;
+				CommonRewardDropId = p1.CommonRewardDropId;
 			}
-			if (_1.CutInVideoId != 0)
+			if (p1.CutInVideoId != 0)
 			{
-				CutInVideoId = _1.CutInVideoId;
+				CutInVideoId = p1.CutInVideoId;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				DialogId = _1.ReadInt32();
+				DialogId = p1.ReadInt32();
 				break;
 			case 40u:
-				PlayerExpReward = _1.ReadInt32();
+				PlayerExpReward = p1.ReadInt32();
 				break;
 			case 48u:
-				RewardDropId = _1.ReadInt32();
+				RewardDropId = p1.ReadInt32();
 				break;
 			case 56u:
-				CommonRewardDropId = _1.ReadInt32();
+				CommonRewardDropId = p1.ReadInt32();
 				break;
 			case 64u:
-				CutInVideoId = _1.ReadInt32();
+				CutInVideoId = p1.ReadInt32();
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -146,17 +146,17 @@ public sealed class ConfigDataGuildActivityScheduleInfo : IMessage<ConfigDataGui
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGuildActivityScheduleInfo(ConfigDataGuildActivityScheduleInfo _1)
+	public ConfigDataGuildActivityScheduleInfo(ConfigDataGuildActivityScheduleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityType_ = _1.ActivityType_;
-		WeekStartDay_ = _1.WeekStartDay_;
-		StartTime_ = _1.StartTime_;
-		EndDay_ = _1.EndDay_;
-		EndTime_ = _1.EndTime_;
-		ActivityId_ = _1.ActivityId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityType_ = p1.ActivityType_;
+		WeekStartDay_ = p1.WeekStartDay_;
+		StartTime_ = p1.StartTime_;
+		EndDay_ = p1.EndDay_;
+		EndTime_ = p1.EndTime_;
+		ActivityId_ = p1.ActivityId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ConfigDataGuildActivityScheduleInfo : IMessage<ConfigDataGui
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGuildActivityScheduleInfo);
+		return Equals(p1 as ConfigDataGuildActivityScheduleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGuildActivityScheduleInfo _1)
+	public bool Equals(ConfigDataGuildActivityScheduleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityType != _1.ActivityType)
+		if (ActivityType != p1.ActivityType)
 		{
 			return false;
 		}
-		if (WeekStartDay != _1.WeekStartDay)
+		if (WeekStartDay != p1.WeekStartDay)
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (EndDay != _1.EndDay)
+		if (EndDay != p1.EndDay)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,46 +259,46 @@ public sealed class ConfigDataGuildActivityScheduleInfo : IMessage<ConfigDataGui
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityType != GuildActivityType.GuildActivityType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)ActivityType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)ActivityType);
 		}
 		if (WeekStartDay != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(WeekStartDay);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(WeekStartDay);
 		}
 		if (StartTime.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(StartTime);
+			p1.WriteRawTag(42);
+			p1.WriteString(StartTime);
 		}
 		if (EndDay != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(EndDay);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(EndDay);
 		}
 		if (EndTime.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(EndTime);
+			p1.WriteRawTag(58);
+			p1.WriteString(EndTime);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(ActivityId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,73 +342,73 @@ public sealed class ConfigDataGuildActivityScheduleInfo : IMessage<ConfigDataGui
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGuildActivityScheduleInfo _1)
+	public void MergeFrom(ConfigDataGuildActivityScheduleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ActivityType != GuildActivityType.GuildActivityType_Unknow)
+			if (p1.ActivityType != GuildActivityType.GuildActivityType_Unknow)
 			{
-				ActivityType = _1.ActivityType;
+				ActivityType = p1.ActivityType;
 			}
-			if (_1.WeekStartDay != 0)
+			if (p1.WeekStartDay != 0)
 			{
-				WeekStartDay = _1.WeekStartDay;
+				WeekStartDay = p1.WeekStartDay;
 			}
-			if (_1.StartTime.Length != 0)
+			if (p1.StartTime.Length != 0)
 			{
-				StartTime = _1.StartTime;
+				StartTime = p1.StartTime;
 			}
-			if (_1.EndDay != 0)
+			if (p1.EndDay != 0)
 			{
-				EndDay = _1.EndDay;
+				EndDay = p1.EndDay;
 			}
-			if (_1.EndTime.Length != 0)
+			if (p1.EndTime.Length != 0)
 			{
-				EndTime = _1.EndTime;
+				EndTime = p1.EndTime;
 			}
-			if (_1.ActivityId != 0)
+			if (p1.ActivityId != 0)
 			{
-				ActivityId = _1.ActivityId;
+				ActivityId = p1.ActivityId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityType_ = (GuildActivityType)_1.ReadEnum();
+				ActivityType_ = (GuildActivityType)p1.ReadEnum();
 				break;
 			case 32u:
-				WeekStartDay = _1.ReadInt32();
+				WeekStartDay = p1.ReadInt32();
 				break;
 			case 42u:
-				StartTime = string.Intern(_1.ReadString());
+				StartTime = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				EndDay = _1.ReadInt32();
+				EndDay = p1.ReadInt32();
 				break;
 			case 58u:
-				EndTime = string.Intern(_1.ReadString());
+				EndTime = string.Intern(p1.ReadString());
 				break;
 			case 64u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			}
 		}

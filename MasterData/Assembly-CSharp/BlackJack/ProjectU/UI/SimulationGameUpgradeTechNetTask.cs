@@ -8,10 +8,10 @@ public sealed class SimulationGameUpgradeTechNetTask : NetWorkTaskBase<Simulatio
 
 	public int TechId { get; private set; }
 
-	public SimulationGameUpgradeTechNetTask(int _1, int _1)
+	public SimulationGameUpgradeTechNetTask(int p1, int p2)
 	{
-		EntryId = _1;
-		TechId = _1;
+		EntryId = p1;
+		TechId = p2;
 		m_autoRetry = false;
 	}
 
@@ -27,9 +27,9 @@ public sealed class SimulationGameUpgradeTechNetTask : NetWorkTaskBase<Simulatio
 		GameStaticVar.playerContext.EventOnSimulationGameUpgradeTechAck -= OnUpgradeTech;
 	}
 
-	private void OnUpgradeTech(int _1, int _1, int _1)
+	private void OnUpgradeTech(int p1, int p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

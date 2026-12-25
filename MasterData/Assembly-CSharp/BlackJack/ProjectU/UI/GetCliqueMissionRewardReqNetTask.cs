@@ -9,9 +9,9 @@ public class GetCliqueMissionRewardReqNetTask : NetWorkTaskBase
 {
 	private int m_missionID;
 
-	public GetCliqueMissionRewardReqNetTask(int _1)
+	public GetCliqueMissionRewardReqNetTask(int p1)
 	{
-		m_missionID = _1;
+		m_missionID = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -29,7 +29,7 @@ public class GetCliqueMissionRewardReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnCliqueMissionGetRwd(int _1, int _1, List<BagItem> _1)
+	private void OnCliqueMissionGetRwd(int p1, int p2, List<BagItem> p3)
 	{
 		Stop();
 	}

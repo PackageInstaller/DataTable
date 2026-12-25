@@ -30,23 +30,23 @@ public class CTriditionalStyleEndLessLevelUIController : UIControllerBase
 		m_levelBtn.AddClickListener(OnLevelClick);
 	}
 
-	public void UpdateInfo(int _1, bool _1, int _1)
+	public void UpdateInfo(int p1, bool p2, int p3)
 	{
-		m_levelId = _1;
-		m_maxScore.SetTextSafely(_1);
-		ConfigDataCTriditionalStyleLevelInfo configDataCTriditionalStyleLevelInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleLevelInfo(_1);
+		m_levelId = p1;
+		m_maxScore.SetTextSafely(p3);
+		ConfigDataCTriditionalStyleLevelInfo configDataCTriditionalStyleLevelInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleLevelInfo(p1);
 		m_levelName.SetTextSafely(configDataCTriditionalStyleLevelInfo.LevelName);
 		CommonUIStateController levelUnlockState = m_levelUnlockState;
-		string text;
-		if (_1)
+		string p4;
+		if (p2)
 		{
-			text = ((_1 > 0) ? "Number" : "Normal");
+			p4 = ((p3 > 0) ? "Number" : "Normal");
 		}
 		else
 		{
-			text = "Grey";
+			p4 = "Grey";
 		}
-		levelUnlockState.SetToUIStateExtra(text);
+		levelUnlockState.SetToUIStateExtra(p4);
 	}
 
 	private void OnLevelClick()

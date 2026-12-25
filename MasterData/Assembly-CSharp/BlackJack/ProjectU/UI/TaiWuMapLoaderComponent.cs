@@ -11,62 +11,62 @@ public class TaiWuMapLoaderComponent : TaiWuMapComponentBase
 
 	private readonly Dictionary<int, TaiWuMapLoadedRuntime> m_loadedMapDict = new Dictionary<int, TaiWuMapLoadedRuntime>();
 
-	public void RegisterMap(int _1, RectTransform _1)
+	public void RegisterMap(int p1, RectTransform p2)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
-			TaiWuUnrealSeaUIUtility.DebugLogError("[TaiWuMap] RegisterMap skipped invalid mapId:" + _1);
+			TaiWuUnrealSeaUIUtility.DebugLogError("[TaiWuMap] RegisterMap skipped invalid mapId:" + p1);
 		}
-		else if (_1 == null)
+		else if (p2 == null)
 		{
-			TaiWuUnrealSeaUIUtility.DebugLogError("[TaiWuMap] RegisterMap missing mountRoot, mapId:" + _1);
+			TaiWuUnrealSeaUIUtility.DebugLogError("[TaiWuMap] RegisterMap missing mountRoot, mapId:" + p1);
 		}
 		else
 		{
-			m_mountRootDict.set_Item(_1, _1);
+			m_mountRootDict.set_Item(p1, p2);
 		}
 	}
 
-	public bool SwitchMap(int _1)
+	public bool SwitchMap(int p1)
 	{
-		if (!EnsureMapLoaded(_1))
+		if (!EnsureMapLoaded(p1))
 		{
-			TaiWuUnrealSeaUIUtility.DebugLogError("[TaiWuMap] SwitchMap load failed, mapId:" + _1);
+			TaiWuUnrealSeaUIUtility.DebugLogError("[TaiWuMap] SwitchMap load failed, mapId:" + p1);
 			return false;
 		}
 		foreach (KeyValuePair<int, TaiWuMapLoadedRuntime> item in m_loadedMapDict)
 		{
 			if (item.Value != null && !(item.Value.LoadedRoot == null))
 			{
-				item.Value.LoadedRoot.SetActiveSafely(item.Key == _1);
+				item.Value.LoadedRoot.SetActiveSafely(item.Key == p1);
 			}
 		}
 		return true;
 	}
 
-	public bool EnsureMapLoaded(int _1)
+	public bool EnsureMapLoaded(int p1)
 	{
-		if (m_loadedMapDict.TryGetValue(_1, out var value) && value != null && value.LoadedRoot != null)
+		if (m_loadedMapDict.TryGetValue(p1, out var value) && value != null && value.LoadedRoot != null)
 		{
 			return true;
 		}
-		if (!m_mountRootDict.TryGetValue(_1, out var value2) || value2 == null)
+		if (!m_mountRootDict.TryGetValue(p1, out var value2) || value2 == null)
 		{
 			value2 = ((Owner != null) ? Owner.MapMountRoot : null);
 			if (value2 != null)
 			{
-				m_mountRootDict.set_Item(_1, value2);
+				m_mountRootDict.set_Item(p1, value2);
 			}
 		}
 		if (value2 == null)
 		{
-			TaiWuUnrealSeaUIUtility.DebugLogError("[TaiWuMap] EnsureMapLoaded missing mountRoot, mapId:" + _1);
+			TaiWuUnrealSeaUIUtility.DebugLogError("[TaiWuMap] EnsureMapLoaded missing mountRoot, mapId:" + p1);
 			return false;
 		}
-		ConfigDataTaiWuLinkageMapClientInfo configDataTaiWuLinkageMapClientInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuLinkageMapClientInfo(_1);
+		ConfigDataTaiWuLinkageMapClientInfo configDataTaiWuLinkageMapClientInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuLinkageMapClientInfo(p1);
 		if (configDataTaiWuLinkageMapClientInfo == null)
 		{
-			TaiWuUnrealSeaUIUtility.DebugLogError("[TaiWuMap] EnsureMapLoaded missing map config, mapId:" + _1);
+			TaiWuUnrealSeaUIUtility.DebugLogError("[TaiWuMap] EnsureMapLoaded missing map config, mapId:" + p1);
 			return false;
 		}
 		string mapPrefabPath = configDataTaiWuLinkageMapClientInfo.MapPrefabPath;
@@ -85,7 +85,7 @@ public class TaiWuMapLoaderComponent : TaiWuMapComponentBase
 		gameObject.name = asset.name;
 		TaiWuMapLoadedRuntime taiWuMapLoadedRuntime = new TaiWuMapLoadedRuntime
 		{
-			MapId = _1,
+			MapId = p1,
 			MapConfig = configDataTaiWuLinkageMapClientInfo,
 			MountRoot = value2,
 			LoadedRoot = gameObject,
@@ -98,14 +98,14 @@ public class TaiWuMapLoaderComponent : TaiWuMapComponentBase
 		}
 		ResetLoadedMapRootPosition(taiWuMapLoadedRuntime);
 		ApplyLoadedMapRectSize(taiWuMapLoadedRuntime);
-		gameObject.SetActiveSafely(_1: false);
-		m_loadedMapDict.set_Item(_1, taiWuMapLoadedRuntime);
+		gameObject.SetActiveSafely(p2: false);
+		m_loadedMapDict.set_Item(p1, taiWuMapLoadedRuntime);
 		return true;
 	}
 
-	public TaiWuMapLoadedRuntime GetLoadedRuntime(int _1)
+	public TaiWuMapLoadedRuntime GetLoadedRuntime(int p1)
 	{
-		if (!m_loadedMapDict.TryGetValue(_1, out var value))
+		if (!m_loadedMapDict.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
@@ -125,22 +125,22 @@ public class TaiWuMapLoaderComponent : TaiWuMapComponentBase
 		m_loadedMapDict.Clear();
 	}
 
-	private static void ResetLoadedMapRootPosition(TaiWuMapLoadedRuntime _1)
+	private static void ResetLoadedMapRootPosition(TaiWuMapLoadedRuntime p1)
 	{
-		if (_1 != null && !(_1.LoadedRect == null))
+		if (p1 != null && !(p1.LoadedRect == null))
 		{
-			_1.LoadedRect.anchoredPosition = Vector2.zero;
-			_1.LoadedRect.localRotation = Quaternion.identity;
-			_1.LoadedRect.localScale = Vector3.one;
+			p1.LoadedRect.anchoredPosition = Vector2.zero;
+			p1.LoadedRect.localRotation = Quaternion.identity;
+			p1.LoadedRect.localScale = Vector3.one;
 		}
 	}
 
-	private static void ApplyLoadedMapRectSize(TaiWuMapLoadedRuntime _1)
+	private static void ApplyLoadedMapRectSize(TaiWuMapLoadedRuntime p1)
 	{
-		if (_1 != null && !(_1.LoadedRect == null) && !(_1.MapEditor == null) && _1.MapEditor.TryGetGeneratedMapRectSize(out var _2))
+		if (p1 != null && !(p1.LoadedRect == null) && !(p1.MapEditor == null) && p1.MapEditor.TryGetGeneratedMapRectSize(out var p2))
 		{
-			_1.LoadedRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, _2.x);
-			_1.LoadedRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, _2.y);
+			p1.LoadedRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, p2.x);
+			p1.LoadedRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, p2.y);
 		}
 	}
 }

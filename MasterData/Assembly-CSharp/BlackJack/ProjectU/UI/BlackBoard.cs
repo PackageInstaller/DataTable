@@ -53,11 +53,11 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 	{
 	}
 
-	public void GetShowBannerIds(List<int> _1)
+	public void GetShowBannerIds(List<int> p1)
 	{
 		foreach (int showBannerId in m_showBannerIds)
 		{
-			_1.Add(showBannerId);
+			p1.Add(showBannerId);
 		}
 	}
 
@@ -72,7 +72,7 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 			SyncBannerId();
 			GameStaticVar.playerContext.EventOnAddNewOperationalActivityNtf += OnAddNewOp;
 			GameStaticVar.playerContext.EventOnOperationalActivityUpdateNtf += OnUpdateOp;
-			GameStaticVar.gamePlayer._0024qOd(OnRemoveOpActivity);
+			GameStaticVar.gamePlayer._0024sPd(OnRemoveOpActivity);
 		}
 	}
 
@@ -81,7 +81,7 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 		ClearCache();
 		GameStaticVar.playerContext.EventOnAddNewOperationalActivityNtf -= OnAddNewOp;
 		GameStaticVar.playerContext.EventOnOperationalActivityUpdateNtf -= OnUpdateOp;
-		GameStaticVar.gamePlayer._0024QOd(OnRemoveOpActivity);
+		GameStaticVar.gamePlayer._0024SPd(OnRemoveOpActivity);
 	}
 
 	private void ClearCache()
@@ -115,8 +115,8 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 	private void SyncBannerId()
 	{
 		BakOldShowIds();
-		SyncBannerId(m_showBannerIds, _1: true);
-		SyncBannerId(m_allBannerIds, _1: false);
+		SyncBannerId(m_showBannerIds, p2: true);
+		SyncBannerId(m_allBannerIds, p2: false);
 		SyncRecentTimer();
 		CheckRaiseEvent();
 	}
@@ -156,15 +156,15 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 
 	private void SyncRecentTimer()
 	{
-		List<int> list = m_allBannerIds.Except(m_showBannerIds).ToList();
-		m_toShowNearest = SyncToNearestTime(list, _1: false, (ILBOperationalActivityBase iLBOperationalActivityBase) => iLBOperationalActivityBase._0024rIe());
-		m_toEndNearest = SyncToNearestTime(m_showBannerIds, _1: true, (ILBOperationalActivityBase iLBOperationalActivityBase) => iLBOperationalActivityBase._0024SIe());
+		List<int> p = m_allBannerIds.Except(m_showBannerIds).ToList();
+		m_toShowNearest = SyncToNearestTime(p, p2: false, (ILBOperationalActivityBase iLBOperationalActivityBase) => iLBOperationalActivityBase._0024gke());
+		m_toEndNearest = SyncToNearestTime(m_showBannerIds, p2: true, (ILBOperationalActivityBase iLBOperationalActivityBase) => iLBOperationalActivityBase._0024Hke());
 	}
 
-	private DateTime SyncToNearestTime(List<int> _1, bool _1, Func<ILBOperationalActivityBase, DateTime> _1)
+	private DateTime SyncToNearestTime(List<int> p1, bool p2, Func<ILBOperationalActivityBase, DateTime> p3)
 	{
 		m_tempActivityList.Clear();
-		if (!OperateActivityUIUtil.GetValidActivity(m_tempActivityList, _1))
+		if (!OperateActivityUIUtil.GetValidActivity(m_tempActivityList, p2))
 		{
 			return DateTime.MaxValue;
 		}
@@ -172,13 +172,13 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 		List<ILBOperationalActivityBase> tempActivityList = m_tempActivityList;
 		DateTime dateTime = DateTime.MaxValue;
 		DateTime dateTime2 = GameStaticVar.playerContext.GetCurrServerTime().AddMilliseconds(-15000.0);
-		for (int i = 0; i < Enumerable.Count(_1); i++)
+		for (int i = 0; i < Enumerable.Count(p1); i++)
 		{
-			int activityID = allConfigDataActivitySmallBanner.get_Item(_1.get_Item(i)).ActivityId;
-			ILBOperationalActivityBase iLBOperationalActivityBase = tempActivityList.FirstOrDefault((ILBOperationalActivityBase iLBOperationalActivityBase2) => iLBOperationalActivityBase2._0024pIe() == activityID);
+			int activityID = allConfigDataActivitySmallBanner.get_Item(p1.get_Item(i)).ActivityId;
+			ILBOperationalActivityBase iLBOperationalActivityBase = tempActivityList.FirstOrDefault((ILBOperationalActivityBase iLBOperationalActivityBase2) => iLBOperationalActivityBase2._0024eke() == activityID);
 			if (iLBOperationalActivityBase != null)
 			{
-				DateTime dateTime3 = _1(iLBOperationalActivityBase);
+				DateTime dateTime3 = p3(iLBOperationalActivityBase);
 				if (dateTime3 > dateTime2 && dateTime3 < dateTime)
 				{
 					dateTime = dateTime3;
@@ -189,23 +189,23 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 		return dateTime;
 	}
 
-	private void SyncBannerId(List<int> _1, bool _1)
+	private void SyncBannerId(List<int> p1, bool p2)
 	{
 		m_tempActivityList.Clear();
-		_1.Clear();
-		if (!OperateActivityUIUtil.GetValidActivity(m_tempActivityList, _1))
+		p1.Clear();
+		if (!OperateActivityUIUtil.GetValidActivity(m_tempActivityList, p2))
 		{
 			return;
 		}
 		foreach (ILBOperationalActivityBase tempActivity in m_tempActivityList)
 		{
-			int num = tempActivity._0024pIe();
+			int num = tempActivity._0024eke();
 			if (IsBannerActivity(num))
 			{
-				_1.Add(m_activityId2BannerId.get_Item(num));
+				p1.Add(m_activityId2BannerId.get_Item(num));
 			}
 		}
-		_1.Sort();
+		p1.Sort();
 		m_tempActivityList.Clear();
 	}
 
@@ -213,8 +213,8 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			int ;
-			return projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_OperationalActivitySmallBanner, out );
+			int p;
+			return projectUPlayerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_OperationalActivitySmallBanner, out p);
 		}
 		return false;
 	}
@@ -237,32 +237,32 @@ public class BlackBoard : MonoSingleton<BlackBoard>
 		}
 	}
 
-	private void OnAddNewOp(ILBOperationalActivityBase _1)
+	private void OnAddNewOp(ILBOperationalActivityBase p1)
 	{
-		if (IsBannerActivity(_1._0024pIe()))
+		if (IsBannerActivity(p1._0024eke()))
 		{
 			SyncBannerId();
 		}
 	}
 
-	private void OnUpdateOp(ILBOperationalActivityBase _1)
+	private void OnUpdateOp(ILBOperationalActivityBase p1)
 	{
-		if (IsBannerActivity(_1._0024pIe()))
+		if (IsBannerActivity(p1._0024eke()))
 		{
 			SyncBannerId();
 		}
 	}
 
-	private void OnRemoveOpActivity(ILBOperationalActivityBase _1)
+	private void OnRemoveOpActivity(ILBOperationalActivityBase p1)
 	{
-		if (IsBannerActivity(_1._0024pIe()))
+		if (IsBannerActivity(p1._0024eke()))
 		{
 			SyncBannerId();
 		}
 	}
 
-	private bool IsBannerActivity(int _1)
+	private bool IsBannerActivity(int p1)
 	{
-		return m_activityId2BannerId.ContainsKey(_1);
+		return m_activityId2BannerId.ContainsKey(p1);
 	}
 }

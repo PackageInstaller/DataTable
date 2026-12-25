@@ -29,18 +29,18 @@ public class EntrustTipUIController : UIControllerBase
 		m_returnBtn.onClick.AddListener(OnReturnBtnClicked);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
 		m_mainStateCtrl.SetToUIStateExtra("Show");
-		EntrustInfo entrustInfoById = Singleton<UnchartedManager>.Instance.GetEntrustInfoById(_1);
-		ConfigDataCliqueMission configDataCliqueMission = ConfigDataLoader.Instance.GetConfigDataCliqueMission(_1);
-		m_titleText.text = ConfigDataUtils._0024MGb(configDataCliqueMission.NameStrKey);
+		EntrustInfo entrustInfoById = Singleton<UnchartedManager>.Instance.GetEntrustInfoById(p1);
+		ConfigDataCliqueMission configDataCliqueMission = ConfigDataLoader.Instance.GetConfigDataCliqueMission(p1);
+		m_titleText.text = ConfigDataUtils._0024Shb(configDataCliqueMission.NameStrKey);
 		m_targetText.text = entrustInfoById.targetStrList.GetValueSafely(0);
 	}
 
 	private void OnReturnBtnClicked()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			if (actionOnCloseEnd != null)
 			{

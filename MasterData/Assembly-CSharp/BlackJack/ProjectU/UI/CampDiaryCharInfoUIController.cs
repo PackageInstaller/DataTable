@@ -62,24 +62,24 @@ public sealed class CampDiaryCharInfoUIController : UIControllerBase
 
 	public UIProcess CreateShowUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_expUICtrl, "LevelUp", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_expUICtrl, "LevelUp", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public void ShowView()
 	{
-		int num = m_playerContext.GamePlayer._0024ulD();
-		int num2 = m_playerContext.GamePlayer._0024vlD();
+		int num = m_playerContext.GamePlayer._0024wmD();
+		int num2 = m_playerContext.GamePlayer._0024xmD();
 		ConfigDataPlayerCampLevelInfo configDataPlayerCampLevelInfo = ConfigDataLoader.Instance.GetConfigDataPlayerCampLevelInfo(num);
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip);
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelTip);
 		m_levelText.text = string.Format(format, num);
-		string playerSmallHeadIconImageName = UIUtility.GetPlayerSmallHeadIconImageName(m_playerContext.GamePlayer._0024WiD());
+		string playerSmallHeadIconImageName = UIUtility.GetPlayerSmallHeadIconImageName(m_playerContext.GamePlayer._0024YjD());
 		m_heroIcon.sprite = AssetUtility.GetSprite(playerSmallHeadIconImageName);
 		float num3 = 0f;
 		if (configDataPlayerCampLevelInfo != null)
 		{
 			num3 = (float)num2 / (float)configDataPlayerCampLevelInfo.Exp;
-			m_evaluateText.text = ConfigDataUtils._0024MGb(configDataPlayerCampLevelInfo.NameStrKey);
+			m_evaluateText.text = ConfigDataUtils._0024Shb(configDataPlayerCampLevelInfo.NameStrKey);
 			m_expText.text = num2 + "/" + configDataPlayerCampLevelInfo.Exp;
 			m_showReward.Clear();
 			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataPlayerCampLevelInfo.Reward, out m_showReward);
@@ -91,15 +91,15 @@ public sealed class CampDiaryCharInfoUIController : UIControllerBase
 			m_expText.text = "";
 			ShowItems(new List<BagItem>());
 		}
-		int  = 0;
-		bool flag = m_playerContext.GamePlayer._0024SlD(out );
-		m_greyLevelUpText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampLevelUp);
-		m_levelUpText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampLevelUp);
+		int p = 0;
+		bool flag = m_playerContext.GamePlayer._0024UmD(out p);
+		m_greyLevelUpText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CampLevelUp);
+		m_levelUpText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CampLevelUp);
 		float num4 = num3 - m_progressBarImage.fillAmount;
-		if (Math.Abs(m_curPercent) < 0.0001f || Math.Abs(num4) < 1E-05f || Math.Abs(num3) < 1E-05f ||  == 5405)
+		if (Math.Abs(m_curPercent) < 0.0001f || Math.Abs(num4) < 1E-05f || Math.Abs(num3) < 1E-05f || p == 5405)
 		{
 			m_progressBarImage.fillAmount = num3;
-			if ( == 5405)
+			if (p == 5405)
 			{
 				m_progressBarImage.fillAmount = 0f;
 			}
@@ -117,10 +117,10 @@ public sealed class CampDiaryCharInfoUIController : UIControllerBase
 		}
 		m_levelUpCtrl.SetToUIStateExtra("Grey");
 		m_expUICtrl.SetToUIStateExtra("Normal");
-		if ( == 5405)
+		if (p == 5405)
 		{
-			m_greyLevelUpText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampLevelFull);
-			m_levelUpText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampLevelFull);
+			m_greyLevelUpText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CampLevelFull);
+			m_levelUpText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CampLevelFull);
 			m_expText.text = "0/-";
 		}
 	}
@@ -138,14 +138,14 @@ public sealed class CampDiaryCharInfoUIController : UIControllerBase
 		m_levelUpButton.onClick.AddListener(OnLevelUpCb);
 	}
 
-	private void ShowItems(List<BagItem> _1)
+	private void ShowItems(List<BagItem> p1)
 	{
 		m_itemPool.Deactive();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			CommonItemIconUIController commonItemIconUIController = m_itemPool.Allocate(out var _2);
-			commonItemIconUIController.SetItemInfo(_1.get_Item(i));
-			if (_2)
+			CommonItemIconUIController commonItemIconUIController = m_itemPool.Allocate(out var p2);
+			commonItemIconUIController.SetItemInfo(p1.get_Item(i));
+			if (p2)
 			{
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}

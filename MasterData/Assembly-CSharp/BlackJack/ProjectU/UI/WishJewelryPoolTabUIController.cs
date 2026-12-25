@@ -26,31 +26,31 @@ public class WishJewelryPoolTabUIController : UIControllerBase
 
 	public event Action<int> EventOnItemClick;
 
-	public void Init(int _1, int _1)
+	public void Init(int p1, int p2)
 	{
-		m_activityId = _1;
-		m_poolId = _1;
+		m_activityId = p1;
+		m_poolId = p2;
 		m_button.onClick.RemoveListener(OnButtonClick);
 		m_button.onClick.AddListener(OnButtonClick);
 		EventOnItemClick = null;
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		bool flag = WishJewelryUIUtil.IsPoolNew(m_activityId, m_poolId);
-		bool flag2 = !GameStaticVar.gamePlayer._0024Ade(m_activityId, m_poolId);
+		bool p2 = WishJewelryUIUtil.IsPoolNew(m_activityId, m_poolId);
+		bool flag = !GameStaticVar.gamePlayer._0024jee(m_activityId, m_poolId);
 		CommonUIStateController selectStateCtrl = m_selectStateCtrl;
-		string text;
-		if (flag2)
+		string p3;
+		if (flag)
 		{
-			text = "Lock";
+			p3 = "Lock";
 		}
 		else
 		{
-			text = ((_1 == m_poolId) ? "Select" : "Unselect");
+			p3 = ((p1 == m_poolId) ? "Select" : "Unselect");
 		}
-		selectStateCtrl.SetToUIStateExtra(text);
-		m_newTag.SetActiveSafely(flag);
+		selectStateCtrl.SetToUIStateExtra(p3);
+		m_newTag.SetActiveSafely(p2);
 		m_finishTag.SetActive(WishJewelryUIUtil.IsPoolClose(m_poolId));
 	}
 

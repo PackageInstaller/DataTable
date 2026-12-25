@@ -35,19 +35,19 @@ public class HomeXianLInTravelItemCtrl : UIControllerBase
 
 	public TravelHomeBuilding HomeBuilding { get; private set; }
 
-	public void ShowItem(int _1, TravelHomeBuilding _1)
+	public void ShowItem(int p1, TravelHomeBuilding p2)
 	{
-		m_chrId = _1;
-		m_actor = GameStaticVar.gamePlayer._0024qmD(m_chrId) as StaticActor;
-		HomeBuilding = _1;
+		m_chrId = p1;
+		m_actor = GameStaticVar.gamePlayer._0024snD(m_chrId) as StaticActor;
+		HomeBuilding = p2;
 		ShowInternal();
 	}
 
-	public void ShowNoState(bool _1 = false)
+	public void ShowNoState(bool p1 = false)
 	{
 		m_chrId = 0;
 		m_actor = null;
-		m_ctrl.SetToUIStateExtra(_1 ? "Add" : "Lock");
+		m_ctrl.SetToUIStateExtra(p1 ? "Add" : "Lock");
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -61,9 +61,9 @@ public class HomeXianLInTravelItemCtrl : UIControllerBase
 		if (m_actor != null)
 		{
 			m_ctrl.SetToUIStateExtra("Normal");
-			Rarity rarity = m_actor._0024EFC();
-			m_charImage.sprite = AssetUtility.GetSprite(m_actor._0024Old().GetCharacterCircleHeadIconPath(m_actor._0024NIC()));
-			UIUtility.SetCircleRarityImgByCharId(m_actor.GetCharacterId(), rarity, m_rarityImage);
+			Rarity p = m_actor._0024aGC();
+			m_charImage.sprite = AssetUtility.GetSprite(m_actor._0024Qmd().GetCharacterCircleHeadIconPath(m_actor._0024JJC()));
+			UIUtility.SetCircleRarityImgByCharId(m_actor.GetCharacterId(), p, m_rarityImage);
 			HomeTravelCharacterInfo characterInfo = HomeBuilding.GetCharacterInfo(m_chrId);
 			m_valueText.text = characterInfo.Level.ToString();
 		}

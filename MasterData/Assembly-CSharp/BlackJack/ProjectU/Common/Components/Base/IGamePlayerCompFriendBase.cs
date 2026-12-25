@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompFriendBase : IGamePlayerComp, IGamePlayerFriendBase
 {
-	void _0024MuD();
+	void _0024OvD();
 
-	void _0024zuD(int _1, int _1);
+	void _0024bVD(int p1, int p2);
 
-	void _0024ZuD(List<int> _1);
+	void _0024BVD(List<int> p1);
 }

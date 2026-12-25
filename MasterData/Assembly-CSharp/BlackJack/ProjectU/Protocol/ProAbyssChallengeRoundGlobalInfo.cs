@@ -217,23 +217,23 @@ public sealed class ProAbyssChallengeRoundGlobalInfo : IMessage<ProAbyssChalleng
 	}
 
 	[DebuggerNonUserCode]
-	public ProAbyssChallengeRoundGlobalInfo(ProAbyssChallengeRoundGlobalInfo _1)
+	public ProAbyssChallengeRoundGlobalInfo(ProAbyssChallengeRoundGlobalInfo p1)
 		: this()
 	{
-		Round_ = _1.Round_;
-		IsLoopReset_ = _1.IsLoopReset_;
-		FirstHalfConfId_ = _1.FirstHalfConfId_;
-		FirstBattlePoolId_ = _1.FirstBattlePoolId_;
-		FirstRandomEffectIds_ = _1.FirstRandomEffectIds_.Clone();
-		AchievementRandomEffects_ = _1.AchievementRandomEffects_.Clone();
-		FirstHalfRandomEffects_ = _1.FirstHalfRandomEffects_.Clone();
-		SecondHalfConfId_ = _1.SecondHalfConfId_;
-		SecondBattleSceneId_ = _1.SecondBattleSceneId_;
-		SecondPosEffects_ = _1.SecondPosEffects_.Clone();
-		StartTime_ = _1.StartTime_;
-		EndTime_ = _1.EndTime_;
-		RankTypeP1_ = _1.RankTypeP1_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Round_ = p1.Round_;
+		IsLoopReset_ = p1.IsLoopReset_;
+		FirstHalfConfId_ = p1.FirstHalfConfId_;
+		FirstBattlePoolId_ = p1.FirstBattlePoolId_;
+		FirstRandomEffectIds_ = p1.FirstRandomEffectIds_.Clone();
+		AchievementRandomEffects_ = p1.AchievementRandomEffects_.Clone();
+		FirstHalfRandomEffects_ = p1.FirstHalfRandomEffects_.Clone();
+		SecondHalfConfId_ = p1.SecondHalfConfId_;
+		SecondBattleSceneId_ = p1.SecondBattleSceneId_;
+		SecondPosEffects_ = p1.SecondPosEffects_.Clone();
+		StartTime_ = p1.StartTime_;
+		EndTime_ = p1.EndTime_;
+		RankTypeP1_ = p1.RankTypeP1_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -243,75 +243,75 @@ public sealed class ProAbyssChallengeRoundGlobalInfo : IMessage<ProAbyssChalleng
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProAbyssChallengeRoundGlobalInfo);
+		return Equals(p1 as ProAbyssChallengeRoundGlobalInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProAbyssChallengeRoundGlobalInfo _1)
+	public bool Equals(ProAbyssChallengeRoundGlobalInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Round != _1.Round)
+		if (Round != p1.Round)
 		{
 			return false;
 		}
-		if (IsLoopReset != _1.IsLoopReset)
+		if (IsLoopReset != p1.IsLoopReset)
 		{
 			return false;
 		}
-		if (FirstHalfConfId != _1.FirstHalfConfId)
+		if (FirstHalfConfId != p1.FirstHalfConfId)
 		{
 			return false;
 		}
-		if (FirstBattlePoolId != _1.FirstBattlePoolId)
+		if (FirstBattlePoolId != p1.FirstBattlePoolId)
 		{
 			return false;
 		}
-		if (!FirstRandomEffectIds_.Equals(_1.FirstRandomEffectIds_))
+		if (!FirstRandomEffectIds_.Equals(p1.FirstRandomEffectIds_))
 		{
 			return false;
 		}
-		if (!AchievementRandomEffects_.Equals(_1.AchievementRandomEffects_))
+		if (!AchievementRandomEffects_.Equals(p1.AchievementRandomEffects_))
 		{
 			return false;
 		}
-		if (!FirstHalfRandomEffects_.Equals(_1.FirstHalfRandomEffects_))
+		if (!FirstHalfRandomEffects_.Equals(p1.FirstHalfRandomEffects_))
 		{
 			return false;
 		}
-		if (SecondHalfConfId != _1.SecondHalfConfId)
+		if (SecondHalfConfId != p1.SecondHalfConfId)
 		{
 			return false;
 		}
-		if (SecondBattleSceneId != _1.SecondBattleSceneId)
+		if (SecondBattleSceneId != p1.SecondBattleSceneId)
 		{
 			return false;
 		}
-		if (!SecondPosEffects_.Equals(_1.SecondPosEffects_))
+		if (!SecondPosEffects_.Equals(p1.SecondPosEffects_))
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		if (RankTypeP1 != _1.RankTypeP1)
+		if (RankTypeP1 != p1.RankTypeP1)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -372,60 +372,60 @@ public sealed class ProAbyssChallengeRoundGlobalInfo : IMessage<ProAbyssChalleng
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Round != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Round);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Round);
 		}
 		if (IsLoopReset)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsLoopReset);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsLoopReset);
 		}
 		if (FirstHalfConfId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FirstHalfConfId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FirstHalfConfId);
 		}
 		if (FirstBattlePoolId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(FirstBattlePoolId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(FirstBattlePoolId);
 		}
-		FirstRandomEffectIds_.WriteTo(_1, _repeated_FirstRandomEffectIds_codec);
-		AchievementRandomEffects_.WriteTo(_1, _repeated_AchievementRandomEffects_codec);
-		FirstHalfRandomEffects_.WriteTo(_1, _repeated_FirstHalfRandomEffects_codec);
+		FirstRandomEffectIds_.WriteTo(p1, _repeated_FirstRandomEffectIds_codec);
+		AchievementRandomEffects_.WriteTo(p1, _repeated_AchievementRandomEffects_codec);
+		FirstHalfRandomEffects_.WriteTo(p1, _repeated_FirstHalfRandomEffects_codec);
 		if (SecondHalfConfId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SecondHalfConfId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SecondHalfConfId);
 		}
 		if (SecondBattleSceneId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SecondBattleSceneId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SecondBattleSceneId);
 		}
-		SecondPosEffects_.WriteTo(_1, _repeated_SecondPosEffects_codec);
+		SecondPosEffects_.WriteTo(p1, _repeated_SecondPosEffects_codec);
 		if (StartTime != 0L)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt64(StartTime);
+			p1.WriteRawTag(88);
+			p1.WriteInt64(StartTime);
 		}
 		if (EndTime != 0L)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt64(EndTime);
+			p1.WriteRawTag(96);
+			p1.WriteInt64(EndTime);
 		}
 		if (RankTypeP1 != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(RankTypeP1);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(RankTypeP1);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -481,104 +481,104 @@ public sealed class ProAbyssChallengeRoundGlobalInfo : IMessage<ProAbyssChalleng
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProAbyssChallengeRoundGlobalInfo _1)
+	public void MergeFrom(ProAbyssChallengeRoundGlobalInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Round != 0)
+			if (p1.Round != 0)
 			{
-				Round = _1.Round;
+				Round = p1.Round;
 			}
-			if (_1.IsLoopReset)
+			if (p1.IsLoopReset)
 			{
-				IsLoopReset = _1.IsLoopReset;
+				IsLoopReset = p1.IsLoopReset;
 			}
-			if (_1.FirstHalfConfId != 0)
+			if (p1.FirstHalfConfId != 0)
 			{
-				FirstHalfConfId = _1.FirstHalfConfId;
+				FirstHalfConfId = p1.FirstHalfConfId;
 			}
-			if (_1.FirstBattlePoolId != 0)
+			if (p1.FirstBattlePoolId != 0)
 			{
-				FirstBattlePoolId = _1.FirstBattlePoolId;
+				FirstBattlePoolId = p1.FirstBattlePoolId;
 			}
-			FirstRandomEffectIds_.Add(_1.FirstRandomEffectIds_);
-			AchievementRandomEffects_.Add(_1.AchievementRandomEffects_);
-			FirstHalfRandomEffects_.Add(_1.FirstHalfRandomEffects_);
-			if (_1.SecondHalfConfId != 0)
+			FirstRandomEffectIds_.Add(p1.FirstRandomEffectIds_);
+			AchievementRandomEffects_.Add(p1.AchievementRandomEffects_);
+			FirstHalfRandomEffects_.Add(p1.FirstHalfRandomEffects_);
+			if (p1.SecondHalfConfId != 0)
 			{
-				SecondHalfConfId = _1.SecondHalfConfId;
+				SecondHalfConfId = p1.SecondHalfConfId;
 			}
-			if (_1.SecondBattleSceneId != 0)
+			if (p1.SecondBattleSceneId != 0)
 			{
-				SecondBattleSceneId = _1.SecondBattleSceneId;
+				SecondBattleSceneId = p1.SecondBattleSceneId;
 			}
-			SecondPosEffects_.Add(_1.SecondPosEffects_);
-			if (_1.StartTime != 0L)
+			SecondPosEffects_.Add(p1.SecondPosEffects_);
+			if (p1.StartTime != 0L)
 			{
-				StartTime = _1.StartTime;
+				StartTime = p1.StartTime;
 			}
-			if (_1.EndTime != 0L)
+			if (p1.EndTime != 0L)
 			{
-				EndTime = _1.EndTime;
+				EndTime = p1.EndTime;
 			}
-			if (_1.RankTypeP1 != 0)
+			if (p1.RankTypeP1 != 0)
 			{
-				RankTypeP1 = _1.RankTypeP1;
+				RankTypeP1 = p1.RankTypeP1;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Round = _1.ReadInt32();
+				Round = p1.ReadInt32();
 				break;
 			case 16u:
-				IsLoopReset = _1.ReadBool();
+				IsLoopReset = p1.ReadBool();
 				break;
 			case 24u:
-				FirstHalfConfId = _1.ReadInt32();
+				FirstHalfConfId = p1.ReadInt32();
 				break;
 			case 32u:
-				FirstBattlePoolId = _1.ReadInt32();
+				FirstBattlePoolId = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
-				FirstRandomEffectIds_.AddEntriesFrom(_1, _repeated_FirstRandomEffectIds_codec);
+				FirstRandomEffectIds_.AddEntriesFrom(p1, _repeated_FirstRandomEffectIds_codec);
 				break;
 			case 50u:
-				AchievementRandomEffects_.AddEntriesFrom(_1, _repeated_AchievementRandomEffects_codec);
+				AchievementRandomEffects_.AddEntriesFrom(p1, _repeated_AchievementRandomEffects_codec);
 				break;
 			case 58u:
-				FirstHalfRandomEffects_.AddEntriesFrom(_1, _repeated_FirstHalfRandomEffects_codec);
+				FirstHalfRandomEffects_.AddEntriesFrom(p1, _repeated_FirstHalfRandomEffects_codec);
 				break;
 			case 64u:
-				SecondHalfConfId = _1.ReadInt32();
+				SecondHalfConfId = p1.ReadInt32();
 				break;
 			case 72u:
-				SecondBattleSceneId = _1.ReadInt32();
+				SecondBattleSceneId = p1.ReadInt32();
 				break;
 			case 82u:
-				SecondPosEffects_.AddEntriesFrom(_1, _repeated_SecondPosEffects_codec);
+				SecondPosEffects_.AddEntriesFrom(p1, _repeated_SecondPosEffects_codec);
 				break;
 			case 88u:
-				StartTime = _1.ReadInt64();
+				StartTime = p1.ReadInt64();
 				break;
 			case 96u:
-				EndTime = _1.ReadInt64();
+				EndTime = p1.ReadInt64();
 				break;
 			case 104u:
-				RankTypeP1 = _1.ReadInt32();
+				RankTypeP1 = p1.ReadInt32();
 				break;
 			}
 		}

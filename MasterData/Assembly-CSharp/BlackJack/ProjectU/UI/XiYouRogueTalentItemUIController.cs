@@ -53,10 +53,10 @@ public class XiYouRogueTalentItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_talentId = _1;
-		ConfigDataXiyouFacultyInfo configDataXiyouFacultyInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyInfo(_1);
+		m_talentId = p1;
+		ConfigDataXiyouFacultyInfo configDataXiyouFacultyInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyInfo(p1);
 		if (configDataXiyouFacultyInfo == null)
 		{
 			return;
@@ -64,42 +64,42 @@ public class XiYouRogueTalentItemUIController : UIControllerBase
 		m_image.sprite = AssetUtility.GetSprite(configDataXiyouFacultyInfo.Icon);
 		m_grayImage.sprite = AssetUtility.GetSprite(configDataXiyouFacultyInfo.IconGray);
 		ItemInfo itemInfo = ((configDataXiyouFacultyInfo.NeedItems.Count > 0) ? configDataXiyouFacultyInfo.NeedItems.get_Item(0) : null);
-		int _2 = 0;
-		GameStaticVar.gamePlayer._0024MFe(m_talentId, out _2);
-		bool flag = _2 == 14580;
-		bool flag2 = GameStaticVar.gamePlayer._0024NFe(m_talentId, out _2);
-		bool flag3 = GameStaticVar.gamePlayer._0024MFe(m_talentId, out _2);
+		int p2 = 0;
+		GameStaticVar.gamePlayer._0024xGe(m_talentId, out p2);
+		bool flag = p2 == 14580;
+		bool flag2 = GameStaticVar.gamePlayer._0024yGe(m_talentId, out p2);
+		bool flag3 = GameStaticVar.gamePlayer._0024xGe(m_talentId, out p2);
 		if (itemInfo != null && !flag)
 		{
-			m_valueRoot.SetActiveSafely(_1: true);
+			m_valueRoot.SetActiveSafely(p2: true);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);
 			m_currencyImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			long num = ((configDataItemInfo.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ajD((CurrencyType)configDataItemInfo.ID) : GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType));
+			long num = ((configDataItemInfo.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ckD((CurrencyType)configDataItemInfo.ID) : GameStaticVar.gamePlayer._0024Sud(configDataItemInfo.ID, configDataItemInfo.ItemType));
 			m_currencyText.text = $"{num}/{itemInfo.Count.ToString()}";
 		}
 		else
 		{
-			m_valueRoot.SetActiveSafely(_1: false);
+			m_valueRoot.SetActiveSafely(p2: false);
 		}
-		m_lockText.text = ((_2 == 14582) ? string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XiyouTalentTotalLevelRequireTip), configDataXiyouFacultyInfo.UnlockFacultyTotalLevel) : configDataXiyouFacultyInfo.UnlockTip);
+		m_lockText.text = ((p2 == 14582) ? string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XiyouTalentTotalLevelRequireTip), configDataXiyouFacultyInfo.UnlockFacultyTotalLevel) : configDataXiyouFacultyInfo.UnlockTip);
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
+		string p3;
 		if (flag2)
 		{
 			if (flag)
 			{
-				text = "Normal";
+				p3 = "Normal";
 			}
 			else
 			{
-				text = (flag3 ? "Obtainable" : "Gray");
+				p3 = (flag3 ? "Obtainable" : "Gray");
 			}
 		}
 		else
 		{
-			text = "Lock";
+			p3 = "Lock";
 		}
-		stateCtrl.SetToUIStateExtra(text);
+		stateCtrl.SetToUIStateExtra(p3);
 	}
 
 	private void OnButtonClick()

@@ -53,14 +53,14 @@ public class WuDaoCupChampionCandidateUIController : UIControllerBase
 
 	public event Action<int> EventOnClick;
 
-	public void Init(Action<UIControllerBase> _1)
+	public void Init(Action<UIControllerBase> p1)
 	{
 		if (m_scrollItemCtrl == null)
 		{
 			m_scrollItemCtrl = gameObject.GetOrAddComponent<ScrollItemBaseUIController>();
 		}
-		m_scrollItemCtrl.Init(this, _1: false);
-		m_scrollItemCtrl.EventOnUIItemNeedFill = _1;
+		m_scrollItemCtrl.Init(this, p2: false);
+		m_scrollItemCtrl.EventOnUIItemNeedFill = p1;
 		m_button.OnClick.RemoveListener(OnButtonClick);
 		m_button.OnClick.AddListener(OnButtonClick);
 	}
@@ -70,17 +70,17 @@ public class WuDaoCupChampionCandidateUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateItem(WuDaoCupChampionCandidateData _1)
+	public void UpdateItem(WuDaoCupChampionCandidateData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		m_charId = _1.CharId;
+		m_charId = p1.CharId;
 		WuDaoCupChampionSetUIController.UpdateActorVisual(m_charId, m_headImage, m_headBgImage, m_levelText);
 		ActorSignCareerCtrl.SetInfo(m_charId, m_jobDummy);
-		m_coverGroup.SetActiveSafely(_1.IsCurrent);
+		m_coverGroup.SetActiveSafely(p1.IsCurrent);
 		UpdateBattleAssist();
 	}
 
@@ -90,19 +90,19 @@ public class WuDaoCupChampionCandidateUIController : UIControllerBase
 		{
 			return;
 		}
-		m_battleAssist.SetActiveSafely(_1: false);
-		if (!(GameStaticVar.gamePlayer._0024qmD(m_charId) is StaticActor staticActor))
+		m_battleAssist.SetActiveSafely(p2: false);
+		if (!(GameStaticVar.gamePlayer._0024snD(m_charId) is StaticActor staticActor))
 		{
 			return;
 		}
-		List<int> list = staticActor._0024wJC();
+		List<int> list = staticActor._0024TKC();
 		if (!list.IsNullOrEmpty())
 		{
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(list.get_Item(0));
 			if (configDataBattleAssistInfo != null)
 			{
 				m_battleAssist.SetSpriteSafely(AssetUtility.GetSprite(configDataBattleAssistInfo.Icon));
-				m_battleAssist.SetActiveSafely(_1: true);
+				m_battleAssist.SetActiveSafely(p2: true);
 			}
 		}
 	}

@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompBotGameBase : IGamePlayerComp, IGamePlayerBotGameBase
 {
-	IEnumerable<IStaticActor> _0024AKD(int _1);
+	IEnumerable<IStaticActor> _0024CLD(int p1);
 
-	IStaticActor _0024bKD(int _1, int _1);
+	IStaticActor _0024dLD(int p1, int p2);
 }

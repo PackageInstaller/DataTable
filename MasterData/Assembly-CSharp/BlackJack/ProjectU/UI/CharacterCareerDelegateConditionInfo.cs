@@ -12,8 +12,8 @@ public class CharacterCareerDelegateConditionInfo : DelegateSingleParamBoolCondi
 		AddParamInfo(EDelegateConditionParamType.CharacterCareer);
 	}
 
-	public override bool Check(IStaticActor _1)
+	public override bool Check(IStaticActor p1)
 	{
-		return _1._0024eFC() == (CareerType)GetParam(0);
+		return p1._0024ZgC() == (CareerType)GetParam(0);
 	}
 }

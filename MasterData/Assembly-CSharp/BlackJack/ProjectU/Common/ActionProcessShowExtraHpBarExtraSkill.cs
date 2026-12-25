@@ -8,8 +8,8 @@ public class ActionProcessShowExtraHpBarExtraSkill : ActionProcess
 
 	public bool m_isShow;
 
-	public ActionProcessShowExtraHpBarExtraSkill(int _1)
-		: base(_1)
+	public ActionProcessShowExtraHpBarExtraSkill(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ShowExtraHpBarExtraSkill;
 	}

@@ -106,16 +106,16 @@ public sealed class HomeTravelGmTestResultNtf : IMessage<HomeTravelGmTestResultN
 	}
 
 	[DebuggerNonUserCode]
-	public HomeTravelGmTestResultNtf(HomeTravelGmTestResultNtf _1)
+	public HomeTravelGmTestResultNtf(HomeTravelGmTestResultNtf p1)
 		: this()
 	{
-		CityId_ = _1.CityId_;
-		Characters_ = _1.Characters_.Clone();
-		Times_ = _1.Times_;
-		EventInfos_ = _1.EventInfos_.Clone();
-		NeedDetailInfo_ = _1.NeedDetailInfo_;
-		TravelInfos_ = _1.TravelInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CityId_ = p1.CityId_;
+		Characters_ = p1.Characters_.Clone();
+		Times_ = p1.Times_;
+		EventInfos_ = p1.EventInfos_.Clone();
+		NeedDetailInfo_ = p1.NeedDetailInfo_;
+		TravelInfos_ = p1.TravelInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -125,47 +125,47 @@ public sealed class HomeTravelGmTestResultNtf : IMessage<HomeTravelGmTestResultN
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as HomeTravelGmTestResultNtf);
+		return Equals(p1 as HomeTravelGmTestResultNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(HomeTravelGmTestResultNtf _1)
+	public bool Equals(HomeTravelGmTestResultNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CityId != _1.CityId)
+		if (CityId != p1.CityId)
 		{
 			return false;
 		}
-		if (!Characters_.Equals(_1.Characters_))
+		if (!Characters_.Equals(p1.Characters_))
 		{
 			return false;
 		}
-		if (Times != _1.Times)
+		if (Times != p1.Times)
 		{
 			return false;
 		}
-		if (!EventInfos_.Equals(_1.EventInfos_))
+		if (!EventInfos_.Equals(p1.EventInfos_))
 		{
 			return false;
 		}
-		if (NeedDetailInfo != _1.NeedDetailInfo)
+		if (NeedDetailInfo != p1.NeedDetailInfo)
 		{
 			return false;
 		}
-		if (!TravelInfos_.Equals(_1.TravelInfos_))
+		if (!TravelInfos_.Equals(p1.TravelInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -201,29 +201,29 @@ public sealed class HomeTravelGmTestResultNtf : IMessage<HomeTravelGmTestResultN
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CityId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CityId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CityId);
 		}
-		Characters_.WriteTo(_1, _repeated_Characters_codec);
+		Characters_.WriteTo(p1, _repeated_Characters_codec);
 		if (Times != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Times);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Times);
 		}
-		EventInfos_.WriteTo(_1, _repeated_EventInfos_codec);
+		EventInfos_.WriteTo(p1, _repeated_EventInfos_codec);
 		if (NeedDetailInfo)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(NeedDetailInfo);
+			p1.WriteRawTag(40);
+			p1.WriteBool(NeedDetailInfo);
 		}
-		TravelInfos_.WriteTo(_1, _repeated_TravelInfos_codec);
+		TravelInfos_.WriteTo(p1, _repeated_TravelInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -254,58 +254,58 @@ public sealed class HomeTravelGmTestResultNtf : IMessage<HomeTravelGmTestResultN
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(HomeTravelGmTestResultNtf _1)
+	public void MergeFrom(HomeTravelGmTestResultNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CityId != 0)
+			if (p1.CityId != 0)
 			{
-				CityId = _1.CityId;
+				CityId = p1.CityId;
 			}
-			Characters_.Add(_1.Characters_);
-			if (_1.Times != 0)
+			Characters_.Add(p1.Characters_);
+			if (p1.Times != 0)
 			{
-				Times = _1.Times;
+				Times = p1.Times;
 			}
-			EventInfos_.Add(_1.EventInfos_);
-			if (_1.NeedDetailInfo)
+			EventInfos_.Add(p1.EventInfos_);
+			if (p1.NeedDetailInfo)
 			{
-				NeedDetailInfo = _1.NeedDetailInfo;
+				NeedDetailInfo = p1.NeedDetailInfo;
 			}
-			TravelInfos_.Add(_1.TravelInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			TravelInfos_.Add(p1.TravelInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CityId = _1.ReadInt32();
+				CityId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				Characters_.AddEntriesFrom(_1, _repeated_Characters_codec);
+				Characters_.AddEntriesFrom(p1, _repeated_Characters_codec);
 				break;
 			case 24u:
-				Times = _1.ReadInt32();
+				Times = p1.ReadInt32();
 				break;
 			case 34u:
-				EventInfos_.AddEntriesFrom(_1, _repeated_EventInfos_codec);
+				EventInfos_.AddEntriesFrom(p1, _repeated_EventInfos_codec);
 				break;
 			case 40u:
-				NeedDetailInfo = _1.ReadBool();
+				NeedDetailInfo = p1.ReadBool();
 				break;
 			case 50u:
-				TravelInfos_.AddEntriesFrom(_1, _repeated_TravelInfos_codec);
+				TravelInfos_.AddEntriesFrom(p1, _repeated_TravelInfos_codec);
 				break;
 			}
 		}

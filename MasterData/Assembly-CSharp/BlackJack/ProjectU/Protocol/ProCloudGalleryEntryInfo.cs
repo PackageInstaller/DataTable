@@ -114,16 +114,16 @@ public sealed class ProCloudGalleryEntryInfo : IMessage<ProCloudGalleryEntryInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProCloudGalleryEntryInfo(ProCloudGalleryEntryInfo _1)
+	public ProCloudGalleryEntryInfo(ProCloudGalleryEntryInfo p1)
 		: this()
 	{
-		EntryId_ = _1.EntryId_;
-		DifficultyId_ = _1.DifficultyId_;
-		LevelInfoList_ = _1.LevelInfoList_.Clone();
-		CompletedDifficultyIdList_ = _1.CompletedDifficultyIdList_.Clone();
-		ClaimedTopScoreRewardId_ = _1.ClaimedTopScoreRewardId_;
-		TotalScore_ = _1.TotalScore_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EntryId_ = p1.EntryId_;
+		DifficultyId_ = p1.DifficultyId_;
+		LevelInfoList_ = p1.LevelInfoList_.Clone();
+		CompletedDifficultyIdList_ = p1.CompletedDifficultyIdList_.Clone();
+		ClaimedTopScoreRewardId_ = p1.ClaimedTopScoreRewardId_;
+		TotalScore_ = p1.TotalScore_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,47 +133,47 @@ public sealed class ProCloudGalleryEntryInfo : IMessage<ProCloudGalleryEntryInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCloudGalleryEntryInfo);
+		return Equals(p1 as ProCloudGalleryEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCloudGalleryEntryInfo _1)
+	public bool Equals(ProCloudGalleryEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (DifficultyId != _1.DifficultyId)
+		if (DifficultyId != p1.DifficultyId)
 		{
 			return false;
 		}
-		if (!LevelInfoList_.Equals(_1.LevelInfoList_))
+		if (!LevelInfoList_.Equals(p1.LevelInfoList_))
 		{
 			return false;
 		}
-		if (!CompletedDifficultyIdList_.Equals(_1.CompletedDifficultyIdList_))
+		if (!CompletedDifficultyIdList_.Equals(p1.CompletedDifficultyIdList_))
 		{
 			return false;
 		}
-		if (ClaimedTopScoreRewardId != _1.ClaimedTopScoreRewardId)
+		if (ClaimedTopScoreRewardId != p1.ClaimedTopScoreRewardId)
 		{
 			return false;
 		}
-		if (TotalScore != _1.TotalScore)
+		if (TotalScore != p1.TotalScore)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,33 +212,33 @@ public sealed class ProCloudGalleryEntryInfo : IMessage<ProCloudGalleryEntryInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EntryId);
 		}
 		if (DifficultyId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(DifficultyId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(DifficultyId);
 		}
-		LevelInfoList_.WriteTo(_1, _repeated_LevelInfoList_codec);
-		CompletedDifficultyIdList_.WriteTo(_1, _repeated_CompletedDifficultyIdList_codec);
+		LevelInfoList_.WriteTo(p1, _repeated_LevelInfoList_codec);
+		CompletedDifficultyIdList_.WriteTo(p1, _repeated_CompletedDifficultyIdList_codec);
 		if (ClaimedTopScoreRewardId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ClaimedTopScoreRewardId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ClaimedTopScoreRewardId);
 		}
 		if (TotalScore != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TotalScore);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TotalScore);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,61 +272,61 @@ public sealed class ProCloudGalleryEntryInfo : IMessage<ProCloudGalleryEntryInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCloudGalleryEntryInfo _1)
+	public void MergeFrom(ProCloudGalleryEntryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EntryId != 0)
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.DifficultyId != 0)
+			if (p1.DifficultyId != 0)
 			{
-				DifficultyId = _1.DifficultyId;
+				DifficultyId = p1.DifficultyId;
 			}
-			LevelInfoList_.Add(_1.LevelInfoList_);
-			CompletedDifficultyIdList_.Add(_1.CompletedDifficultyIdList_);
-			if (_1.ClaimedTopScoreRewardId != 0)
+			LevelInfoList_.Add(p1.LevelInfoList_);
+			CompletedDifficultyIdList_.Add(p1.CompletedDifficultyIdList_);
+			if (p1.ClaimedTopScoreRewardId != 0)
 			{
-				ClaimedTopScoreRewardId = _1.ClaimedTopScoreRewardId;
+				ClaimedTopScoreRewardId = p1.ClaimedTopScoreRewardId;
 			}
-			if (_1.TotalScore != 0)
+			if (p1.TotalScore != 0)
 			{
-				TotalScore = _1.TotalScore;
+				TotalScore = p1.TotalScore;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 16u:
-				DifficultyId = _1.ReadInt32();
+				DifficultyId = p1.ReadInt32();
 				break;
 			case 26u:
-				LevelInfoList_.AddEntriesFrom(_1, _repeated_LevelInfoList_codec);
+				LevelInfoList_.AddEntriesFrom(p1, _repeated_LevelInfoList_codec);
 				break;
 			case 32u:
 			case 34u:
-				CompletedDifficultyIdList_.AddEntriesFrom(_1, _repeated_CompletedDifficultyIdList_codec);
+				CompletedDifficultyIdList_.AddEntriesFrom(p1, _repeated_CompletedDifficultyIdList_codec);
 				break;
 			case 40u:
-				ClaimedTopScoreRewardId = _1.ReadInt32();
+				ClaimedTopScoreRewardId = p1.ReadInt32();
 				break;
 			case 48u:
-				TotalScore = _1.ReadInt32();
+				TotalScore = p1.ReadInt32();
 				break;
 			}
 		}

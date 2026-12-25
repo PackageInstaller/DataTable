@@ -5,109 +5,109 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorSkill
 {
-	IEnumerable<ActorSkillBase> _0024fhC();
+	IEnumerable<ActorSkillBase> _0024biC();
 
-	IEnumerable<ActorSkillBase> _0024FhC();
+	IEnumerable<ActorSkillBase> _0024BiC();
 
-	int _0024GhC(int _1);
+	int _0024CiC(int p1);
 
-	int _0024ghC();
+	int _0024ciC();
 
-	int _0024hhC();
+	int _0024diC();
 
-	int _0024HhC();
+	int _0024DiC();
 
-	int _0024ihC();
+	int _0024eiC();
 
-	ActorSkillBase _0024thC(int _1);
+	ActorSkillBase _0024piC(int p1);
 
-	ActorSkillBase _0024ThC(int _1);
+	ActorSkillBase _0024PiC(int p1);
 
-	int _0024uhC(int _1);
+	int _0024qiC(int p1);
 
-	IEnumerable<ActorPassiveSkill> _0024THC(bool _1 = true);
+	IEnumerable<ActorPassiveSkill> _0024PIC(bool p1 = true);
 
-	IEnumerable<ActorPassiveSkill> _0024uHC();
+	IEnumerable<ActorPassiveSkill> _0024qIC();
 
-	void _0024UHC(IEnumerable<ActorSkillBase> _1, IEnumerable<ActorPassiveSkill> _1);
+	void _0024QIC(IEnumerable<ActorSkillBase> p1, IEnumerable<ActorPassiveSkill> p2);
 
-	ActorPassiveSkill _0024vHC(int _1);
+	ActorPassiveSkill _0024rIC(int p1);
 
-	ActorPassiveSkill _0024UhC(int _1);
+	ActorPassiveSkill _0024QiC(int p1);
 
-	int _0024vhC(int _1);
+	int _0024riC(int p1);
 
-	ActorSkillBase _0024VhC(int _1);
+	ActorSkillBase _0024RiC(int p1);
 
-	bool _0024whC(int _1, out int _1, List<int> _1 = null);
+	bool _0024siC(int p1, out int p2, List<int> p3 = null);
 
-	bool _0024WhC(int _1, Grid2D _1, Grid2D _1, out int _1, bool _1 = false, bool _1 = false);
+	bool _0024SiC(int p1, Grid2D p2, Grid2D p3, out int p4, bool p5 = false, bool p6 = false);
 
-	bool _0024XhC(int _1, Grid2D _1, Grid2D _1, out int _1, Action<bool> _1 = null, bool _1 = false, List<int> _1 = null);
+	bool _0024TiC(int p1, Grid2D p2, Grid2D p3, out int p4, Action<bool> p5 = null, bool p6 = false, List<int> p7 = null);
 
-	int _0024yhC(int _1);
+	int _0024uiC(int p1);
 
-	void _0024YhC(int _1, int _1, bool _1 = false, bool _1 = false);
+	void _0024UiC(int p1, int p2, bool p3 = false, bool p4 = false);
 
-	void _0024zhC(int _1, int _1, bool _1 = false);
+	void _0024viC(int p1, int p2, bool p3 = false);
 
-	bool _0024VHC();
+	bool _0024RIC();
 
-	IEnumerable<ActorSkillBase> _0024wHC();
+	IEnumerable<ActorSkillBase> _0024sIC();
 
-	ActorSkillBase _0024WHC(int _1);
+	ActorSkillBase _0024SIC(int p1);
 
-	void _0024xHC(int _1);
+	void _0024tIC(int p1);
 
-	bool _0024XHC(ISkill _1);
+	bool _0024TIC(ISkill p1);
 
-	void _0024yHC();
+	void _0024uIC();
 
-	void _0024IhC(ISkill _1, int _1 = 0);
+	void _0024EiC(ISkill p1, int p2 = 0);
 
-	int _0024jhC();
+	int _0024fiC();
 
-	void _0024ZhC(int _1);
+	void _0024ViC(int p1);
 
-	void _0024aHC(int _1);
+	void _0024wiC(int p1);
 
-	void _0024AHC(int _1);
+	void _0024WiC(int p1);
 
-	void _0024bHC(int _1);
+	void _0024xiC(int p1);
 
-	ActorSkillBase _0024BHC(int _1);
+	ActorSkillBase _0024XiC(int p1);
 
-	void _0024cHC(int _1);
+	void _0024yiC(int p1);
 
-	void _0024CHC(int _1, int _1);
+	void _0024YiC(int p1, int p2);
 
-	void _0024dHC(int _1, int _1);
+	void _0024ziC(int p1, int p2);
 
-	ActorSkillBase _0024DHC(int _1);
+	ActorSkillBase _0024ZiC(int p1);
 
-	void _0024eHC(List<int> _1, List<int> _1);
+	void _0024aIC(List<int> p1, List<int> p2);
 
-	void _0024EHC(List<int> _1, List<int> _1);
+	void _0024AIC(List<int> p1, List<int> p2);
 
-	void _0024fHC(int _1, int _1, bool _1, bool _1, bool _1 = true);
+	void _0024bIC(int p1, int p2, bool p3, bool p4, bool p5 = true);
 
-	bool _0024FHC(out ActorSkillBase _1, out int _1, out ActorPassiveSkill _1);
+	bool _0024BIC(out ActorSkillBase p1, out int p2, out ActorPassiveSkill p3);
 
-	bool _0024gHC(out ActorSkillBase _1, out int _1, out ActorPassiveSkill _1, out bool _1);
+	bool _0024cIC(out ActorSkillBase p1, out int p2, out ActorPassiveSkill p3, out bool p4);
 
-	void _0024GHC(bool _1);
+	void _0024CIC(bool p1);
 
-	void _0024hHC();
+	void _0024dIC();
 
-	void _0024HHC();
+	void _0024DIC();
 
-	bool _0024iHC();
+	bool _0024eIC();
 
-	void _0024IHC();
+	void _0024EIC();
 
-	void _0024jHC();
+	void _0024fIC();
 
-	void _0024JHC();
+	void _0024FIC();
 
-	void _0024kHC(int _1, int _1);
+	void _0024gIC(int p1, int p2);
 }

@@ -61,12 +61,12 @@ public sealed class SouShenRenameCardGroupReq : IMessage<SouShenRenameCardGroupR
 	}
 
 	[DebuggerNonUserCode]
-	public SouShenRenameCardGroupReq(SouShenRenameCardGroupReq _1)
+	public SouShenRenameCardGroupReq(SouShenRenameCardGroupReq p1)
 		: this()
 	{
-		GroupId_ = _1.GroupId_;
-		GroupName_ = _1.GroupName_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GroupId_ = p1.GroupId_;
+		GroupName_ = p1.GroupName_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class SouShenRenameCardGroupReq : IMessage<SouShenRenameCardGroupR
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SouShenRenameCardGroupReq);
+		return Equals(p1 as SouShenRenameCardGroupReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SouShenRenameCardGroupReq _1)
+	public bool Equals(SouShenRenameCardGroupReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (GroupName != _1.GroupName)
+		if (GroupName != p1.GroupName)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class SouShenRenameCardGroupReq : IMessage<SouShenRenameCardGroupR
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(GroupId);
 		}
 		if (GroupName.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(GroupName);
+			p1.WriteRawTag(18);
+			p1.WriteString(GroupName);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class SouShenRenameCardGroupReq : IMessage<SouShenRenameCardGroupR
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SouShenRenameCardGroupReq _1)
+	public void MergeFrom(SouShenRenameCardGroupReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GroupId != 0)
+			if (p1.GroupId != 0)
 			{
-				GroupId = _1.GroupId;
+				GroupId = p1.GroupId;
 			}
-			if (_1.GroupName.Length != 0)
+			if (p1.GroupName.Length != 0)
 			{
-				GroupName = _1.GroupName;
+				GroupName = p1.GroupName;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 18u:
-				GroupName = _1.ReadString();
+				GroupName = p1.ReadString();
 				break;
 			}
 		}

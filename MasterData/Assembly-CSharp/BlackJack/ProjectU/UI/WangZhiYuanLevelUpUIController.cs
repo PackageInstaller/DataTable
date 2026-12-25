@@ -39,9 +39,9 @@ public class WangZhiYuanLevelUpUIController : UIControllerBase
 		m_backBtn.AddClickListener(OnBgBackBtnClick);
 	}
 
-	public void ShowUI(LevelUpStage _1)
+	public void ShowUI(LevelUpStage p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case LevelUpStage.Stage1ToStage2:
 			m_beforeStageText.SetTextSafely(StringTableId.StringTableId_WangZhiYuanStage1.GetString());
@@ -55,13 +55,13 @@ public class WangZhiYuanLevelUpUIController : UIControllerBase
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

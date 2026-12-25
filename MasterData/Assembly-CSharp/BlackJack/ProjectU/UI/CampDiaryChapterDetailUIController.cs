@@ -77,24 +77,24 @@ public class CampDiaryChapterDetailUIController : UIControllerBase
 
 	public event Action<ConfigDataOperationInCamp> EventOnOperationCb;
 
-	public void ShowChapter(ConfigDataWayPointChapterInfo _1)
+	public void ShowChapter(ConfigDataWayPointChapterInfo p1)
 	{
 		m_panelState.SetToUIStateExtra("Chapter");
 		m_curMode = DiaryUIMode.Chapter;
-		m_chapterConf = _1;
-		string text = ConfigDataUtils._0024MGb(m_chapterConf.DetailDescStrKey);
-		text = text.Replace("{username}", m_playerContext.GamePlayer._0024tiD());
+		m_chapterConf = p1;
+		string text = ConfigDataUtils._0024Shb(m_chapterConf.DetailDescStrKey);
+		text = text.Replace("{username}", m_playerContext.GamePlayer._0024vjD());
 		m_chapterStartInfoText.text = text;
-		text = ConfigDataUtils._0024MGb(m_chapterConf.EndDescStrKey);
-		text = text.Replace("{username}", m_playerContext.GamePlayer._0024tiD());
+		text = ConfigDataUtils._0024Shb(m_chapterConf.EndDescStrKey);
+		text = text.Replace("{username}", m_playerContext.GamePlayer._0024vjD());
 		m_endInfoText.text = text;
 		ShowChapterReward();
 		ShowChapterList();
 	}
 
-	public void SetLevelItemPrefab(GameObject _1)
+	public void SetLevelItemPrefab(GameObject p1)
 	{
-		m_chapterItemPool.Setup(_1, m_chapterInfoContent);
+		m_chapterItemPool.Setup(p1, m_chapterInfoContent);
 	}
 
 	public void ResetScrollViewToTop()
@@ -126,11 +126,11 @@ public class CampDiaryChapterDetailUIController : UIControllerBase
 		int num2 = 0;
 		foreach (ConfigDataWayPointEventInfo item in events)
 		{
-			bool  = false;
+			bool p = false;
 			if (CampDiaryUtils.CanShowChapterList(item))
 			{
-				m_chapterItemPool.Allocate(out ).ShowChapterItem(item, m_chapterConf, ++num);
-				if (m_playerContext.GamePlayer._0024dWD(item.ID))
+				m_chapterItemPool.Allocate(out p).ShowChapterItem(item, m_chapterConf, ++num);
+				if (m_playerContext.GamePlayer._0024fXD(item.ID))
 				{
 					num2++;
 				}
@@ -141,9 +141,9 @@ public class CampDiaryChapterDetailUIController : UIControllerBase
 
 	private void ShowChapterReward()
 	{
-		int  = 0;
-		bool flag = m_playerContext.GamePlayer._0024GWD(m_chapterConf.ID, out );
-		if (m_playerContext.GamePlayer._0024HWD(m_chapterConf.ID))
+		int p = 0;
+		bool flag = m_playerContext.GamePlayer._0024IXD(m_chapterConf.ID, out p);
+		if (m_playerContext.GamePlayer._0024JXD(m_chapterConf.ID))
 		{
 			m_rewardGroup.SetToUIStateExtra("ChapterInfo");
 		}
@@ -162,29 +162,29 @@ public class CampDiaryChapterDetailUIController : UIControllerBase
 		}
 	}
 
-	private void CtrlOnEventOnOperationCb(ConfigDataOperationInCamp _1)
+	private void CtrlOnEventOnOperationCb(ConfigDataOperationInCamp p1)
 	{
 		if (EventOnOperationCb != null)
 		{
-			EventOnOperationCb(_1);
+			EventOnOperationCb(p1);
 		}
 	}
 
-	private void ShowItems(int _1)
+	private void ShowItems(int p1)
 	{
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out var _2);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1, out var p2);
 		for (int i = 0; i < m_itemLst.Count; i++)
 		{
 			CommonItemIconUIController commonItemIconUIController = m_itemLst.get_Item(i);
-			if (i < _2.Count)
+			if (i < p2.Count)
 			{
-				commonItemIconUIController.SetActiveSafely(_1: true);
-				commonItemIconUIController.SetItemInfo(_2.get_Item(i));
+				commonItemIconUIController.SetActiveSafely(p2: true);
+				commonItemIconUIController.SetItemInfo(p2.get_Item(i));
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}
 			else
 			{
-				commonItemIconUIController.SetActiveSafely(_1: false);
+				commonItemIconUIController.SetActiveSafely(p2: false);
 			}
 		}
 	}

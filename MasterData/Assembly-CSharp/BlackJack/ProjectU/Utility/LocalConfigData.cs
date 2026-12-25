@@ -47,12 +47,12 @@ public class LocalConfigData
 		return ColorWeaknessOn;
 	}
 
-	public void SetColorWeakness(bool _1)
+	public void SetColorWeakness(bool p1)
 	{
-		if (_1 != ColorWeaknessOn)
+		if (p1 != ColorWeaknessOn)
 		{
-			ColorWeaknessOn = _1;
-			Singleton<EventManager>.Instance._0024vNb(EventID.ColorWeakness_Change);
+			ColorWeaknessOn = p1;
+			Singleton<EventManager>.Instance._0024bOb(EventID.ColorWeakness_Change);
 		}
 	}
 }

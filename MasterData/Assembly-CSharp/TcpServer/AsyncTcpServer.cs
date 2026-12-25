@@ -30,20 +30,20 @@ public class AsyncTcpServer : IDisposable
 
 	public event EventHandler<TcpClientDisconnectedEventArgs> ClientDisconnected;
 
-	public AsyncTcpServer(int _1)
-		: this(IPAddress.Any, _1)
+	public AsyncTcpServer(int p1)
+		: this(IPAddress.Any, p1)
 	{
 	}
 
-	public AsyncTcpServer(IPEndPoint _1)
-		: this(_1.Address, _1.Port)
+	public AsyncTcpServer(IPEndPoint p1)
+		: this(p1.Address, p1.Port)
 	{
 	}
 
-	public AsyncTcpServer(IPAddress _1, int _1)
+	public AsyncTcpServer(IPAddress p1, int p2)
 	{
-		Address = _1;
-		Port = _1;
+		Address = p1;
+		Port = p2;
 		Encoding = Encoding.Default;
 		_clients = new ConcurrentDictionary<string, TcpClientState>();
 		_listener = new TcpListener(Address, Port);
@@ -55,14 +55,14 @@ public class AsyncTcpServer : IDisposable
 		return Start(10);
 	}
 
-	public AsyncTcpServer Start(int _1)
+	public AsyncTcpServer Start(int p1)
 	{
 		if (IsRunning)
 		{
 			return this;
 		}
 		IsRunning = true;
-		_listener.Start(_1);
+		_listener.Start(p1);
 		ContinueAcceptTcpClient(_listener);
 		return this;
 	}
@@ -94,11 +94,11 @@ public class AsyncTcpServer : IDisposable
 		return this;
 	}
 
-	private void ContinueAcceptTcpClient(TcpListener _1)
+	private void ContinueAcceptTcpClient(TcpListener p1)
 	{
 		try
 		{
-			_1.BeginAcceptTcpClient(HandleTcpClientAccepted, _1);
+			p1.BeginAcceptTcpClient(HandleTcpClientAccepted, p1);
 		}
 		catch (ObjectDisposedException ex)
 		{
@@ -110,24 +110,21 @@ public class AsyncTcpServer : IDisposable
 		}
 	}
 
-	private void HandleTcpClientAccepted(IAsyncResult _1)
+	private void HandleTcpClientAccepted(IAsyncResult p1)
 	{
 		if (!IsRunning)
 		{
 			return;
 		}
-		TcpListener tcpListener = (TcpListener)_1.AsyncState;
-		TcpClient tcpClient = tcpListener.EndAcceptTcpClient(_1);
+		TcpListener tcpListener = (TcpListener)p1.AsyncState;
+		TcpClient tcpClient = tcpListener.EndAcceptTcpClient(p1);
 		if (tcpClient.Connected)
 		{
-			byte[] array = new byte[tcpClient.ReceiveBufferSize];
-			SimpleProtocolFilter simpleProtocolFilter = new SimpleProtocolFilter();
-			TcpClientState internalClient = new TcpClientState(tcpClient, array, simpleProtocolFilter);
-			string text = internalClient.TcpClient.Client.RemoteEndPoint.ToString();
-			_clients.AddOrUpdate(text, internalClient, delegate
-			{
-				return internalClient;
-			});
+			byte[] p2 = new byte[tcpClient.ReceiveBufferSize];
+			SimpleProtocolFilter p3 = new SimpleProtocolFilter();
+			TcpClientState internalClient = new TcpClientState(tcpClient, p2, p3);
+			string p4 = internalClient.TcpClient.Client.RemoteEndPoint.ToString();
+			_clients.AddOrUpdate(p4, internalClient, (string text, TcpClientState tcpClientState) => internalClient);
 			RaiseClientConnected(tcpClient);
 			NetworkStream networkStream = internalClient.NetworkStream;
 			ContinueReadBuffer(internalClient, networkStream);
@@ -135,7 +132,7 @@ public class AsyncTcpServer : IDisposable
 		}
 	}
 
-	private void HandleDatagramReceived(IAsyncResult _1)
+	private void HandleDatagramReceived(IAsyncResult p1)
 	{
 		if (!IsRunning)
 		{
@@ -143,14 +140,14 @@ public class AsyncTcpServer : IDisposable
 		}
 		try
 		{
-			TcpClientState tcpClientState = (TcpClientState)_1.AsyncState;
+			TcpClientState tcpClientState = (TcpClientState)p1.AsyncState;
 			if (tcpClientState.TcpClient.Connected)
 			{
 				NetworkStream networkStream = tcpClientState.NetworkStream;
 				int num = 0;
 				try
 				{
-					num = networkStream.EndRead(_1);
+					num = networkStream.EndRead(p1);
 				}
 				catch (Exception ex)
 				{
@@ -159,8 +156,8 @@ public class AsyncTcpServer : IDisposable
 				}
 				if (num == 0)
 				{
-					string text = tcpClientState.TcpClient.Client.RemoteEndPoint.ToString();
-					_clients.TryRemove(text, out var _);
+					string p2 = tcpClientState.TcpClient.Client.RemoteEndPoint.ToString();
+					_clients.TryRemove(p2, out var _);
 					RaiseClientDisconnected(tcpClientState.TcpClient);
 				}
 				else
@@ -179,11 +176,11 @@ public class AsyncTcpServer : IDisposable
 		}
 	}
 
-	private void ContinueReadBuffer(TcpClientState _1, NetworkStream _1)
+	private void ContinueReadBuffer(TcpClientState p1, NetworkStream p2)
 	{
 		try
 		{
-			_1.BeginRead(_1.Buffer, 0, _1.Buffer.Length, HandleDatagramReceived, _1);
+			p2.BeginRead(p1.Buffer, 0, p1.Buffer.Length, HandleDatagramReceived, p1);
 		}
 		catch (ObjectDisposedException ex)
 		{
@@ -191,35 +188,35 @@ public class AsyncTcpServer : IDisposable
 		}
 	}
 
-	private void RaiseDatagramReceived(TcpClientState _1, byte[] _1)
+	private void RaiseDatagramReceived(TcpClientState p1, byte[] p2)
 	{
 		if (DatagramReceived != null)
 		{
-			DatagramReceived(this, new TcpDatagramReceivedEventArgs<byte[]>(_1, _1));
+			DatagramReceived(this, new TcpDatagramReceivedEventArgs<byte[]>(p1, p2));
 		}
 	}
 
-	private void RaisePlaintextReceived(TcpClientState _1, byte[] _1)
+	private void RaisePlaintextReceived(TcpClientState p1, byte[] p2)
 	{
 		if (PlaintextReceived != null)
 		{
-			PlaintextReceived(this, new TcpDatagramReceivedEventArgs<string>(_1, Encoding.GetString(_1, 0, _1.Length)));
+			PlaintextReceived(this, new TcpDatagramReceivedEventArgs<string>(p1, Encoding.GetString(p2, 0, p2.Length)));
 		}
 	}
 
-	private void RaiseClientConnected(TcpClient _1)
+	private void RaiseClientConnected(TcpClient p1)
 	{
 		if (ClientConnected != null)
 		{
-			ClientConnected(this, new TcpClientConnectedEventArgs(_1));
+			ClientConnected(this, new TcpClientConnectedEventArgs(p1));
 		}
 	}
 
-	private void RaiseClientDisconnected(TcpClient _1)
+	private void RaiseClientDisconnected(TcpClient p1)
 	{
 		if (ClientDisconnected != null)
 		{
-			ClientDisconnected(this, new TcpClientDisconnectedEventArgs(_1));
+			ClientDisconnected(this, new TcpClientDisconnectedEventArgs(p1));
 		}
 	}
 
@@ -231,23 +228,23 @@ public class AsyncTcpServer : IDisposable
 		}
 	}
 
-	public void Send(TcpClient _1, byte[] _1)
+	public void Send(TcpClient p1, byte[] p2)
 	{
 		GuardRunning();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("tcpClient");
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			throw new ArgumentNullException("datagram");
 		}
 		try
 		{
-			NetworkStream stream = _1.GetStream();
+			NetworkStream stream = p1.GetStream();
 			if (stream.CanWrite)
 			{
-				stream.BeginWrite(_1, 0, _1.Length, HandleDatagramWritten, _1);
+				stream.BeginWrite(p2, 0, p2.Length, HandleDatagramWritten, p1);
 			}
 		}
 		catch (ObjectDisposedException ex)
@@ -256,31 +253,31 @@ public class AsyncTcpServer : IDisposable
 		}
 	}
 
-	public void Send(TcpClient _1, string _1)
+	public void Send(TcpClient p1, string p2)
 	{
-		Send(_1, Encoding.GetBytes(_1));
+		Send(p1, Encoding.GetBytes(p2));
 	}
 
-	public void SendToAll(byte[] _1)
+	public void SendToAll(byte[] p1)
 	{
 		GuardRunning();
 		foreach (TcpClientState value in _clients.Values)
 		{
-			Send(value.TcpClient, _1);
+			Send(value.TcpClient, p1);
 		}
 	}
 
-	public void SendToAll(string _1)
+	public void SendToAll(string p1)
 	{
 		GuardRunning();
-		SendToAll(Encoding.GetBytes(_1));
+		SendToAll(Encoding.GetBytes(p1));
 	}
 
-	private void HandleDatagramWritten(IAsyncResult _1)
+	private void HandleDatagramWritten(IAsyncResult p1)
 	{
 		try
 		{
-			((TcpClient)_1.AsyncState).GetStream().EndWrite(_1);
+			((TcpClient)p1.AsyncState).GetStream().EndWrite(p1);
 		}
 		catch (ObjectDisposedException ex)
 		{
@@ -296,23 +293,23 @@ public class AsyncTcpServer : IDisposable
 		}
 	}
 
-	public void SyncSend(TcpClient _1, byte[] _1)
+	public void SyncSend(TcpClient p1, byte[] p2)
 	{
 		GuardRunning();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("tcpClient");
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			throw new ArgumentNullException("datagram");
 		}
 		try
 		{
-			NetworkStream stream = _1.GetStream();
+			NetworkStream stream = p1.GetStream();
 			if (stream.CanWrite)
 			{
-				stream.Write(_1, 0, _1.Length);
+				stream.Write(p2, 0, p2.Length);
 			}
 		}
 		catch (ObjectDisposedException ex)
@@ -321,39 +318,39 @@ public class AsyncTcpServer : IDisposable
 		}
 	}
 
-	public void SyncSend(TcpClient _1, string _1)
+	public void SyncSend(TcpClient p1, string p2)
 	{
-		SyncSend(_1, Encoding.GetBytes(_1));
+		SyncSend(p1, Encoding.GetBytes(p2));
 	}
 
-	public void SyncSendToAll(byte[] _1)
+	public void SyncSendToAll(byte[] p1)
 	{
 		GuardRunning();
 		foreach (TcpClientState value in _clients.Values)
 		{
-			SyncSend(value.TcpClient, _1);
+			SyncSend(value.TcpClient, p1);
 		}
 	}
 
-	public void SyncSendToAll(string _1)
+	public void SyncSendToAll(string p1)
 	{
 		GuardRunning();
-		SyncSendToAll(Encoding.GetBytes(_1));
+		SyncSendToAll(Encoding.GetBytes(p1));
 	}
 
 	public void Dispose()
 	{
-		Dispose(_1: true);
+		Dispose(p1: true);
 		GC.SuppressFinalize(this);
 	}
 
-	protected virtual void Dispose(bool _1)
+	protected virtual void Dispose(bool p1)
 	{
 		if (_disposed)
 		{
 			return;
 		}
-		if (_1)
+		if (p1)
 		{
 			try
 			{

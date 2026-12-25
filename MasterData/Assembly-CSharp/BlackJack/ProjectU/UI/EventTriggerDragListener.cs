@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.UI;
 
 public class EventTriggerDragListener : EventTrigger
 {
-	public delegate void VoidDelegate(GameObject _1, PointerEventData _1);
+	public delegate void VoidDelegate(GameObject p1, PointerEventData p2);
 
 	public VoidDelegate onClick;
 
@@ -23,85 +23,85 @@ public class EventTriggerDragListener : EventTrigger
 
 	public VoidDelegate onEndDrag;
 
-	public static EventTriggerDragListener Get(GameObject _1)
+	public static EventTriggerDragListener Get(GameObject p1)
 	{
-		EventTriggerDragListener eventTriggerDragListener = _1.GetComponent<EventTriggerDragListener>();
+		EventTriggerDragListener eventTriggerDragListener = p1.GetComponent<EventTriggerDragListener>();
 		if (eventTriggerDragListener == null)
 		{
-			eventTriggerDragListener = _1.AddComponent<EventTriggerDragListener>();
+			eventTriggerDragListener = p1.AddComponent<EventTriggerDragListener>();
 		}
 		return eventTriggerDragListener;
 	}
 
-	public override void OnPointerClick(PointerEventData _1)
+	public override void OnPointerClick(PointerEventData p1)
 	{
-		base.OnPointerClick(_1);
+		base.OnPointerClick(p1);
 		if (onClick != null)
 		{
-			onClick(gameObject, _1);
+			onClick(gameObject, p1);
 		}
 	}
 
-	public override void OnPointerDown(PointerEventData _1)
+	public override void OnPointerDown(PointerEventData p1)
 	{
-		base.OnPointerDown(_1);
+		base.OnPointerDown(p1);
 		if (onDown != null)
 		{
-			onDown(gameObject, _1);
+			onDown(gameObject, p1);
 		}
 	}
 
-	public override void OnPointerEnter(PointerEventData _1)
+	public override void OnPointerEnter(PointerEventData p1)
 	{
-		base.OnPointerEnter(_1);
+		base.OnPointerEnter(p1);
 		if (onEnter != null)
 		{
-			onEnter(gameObject, _1);
+			onEnter(gameObject, p1);
 		}
 	}
 
-	public override void OnPointerExit(PointerEventData _1)
+	public override void OnPointerExit(PointerEventData p1)
 	{
-		base.OnPointerExit(_1);
+		base.OnPointerExit(p1);
 		if (onExit != null)
 		{
-			onExit(gameObject, _1);
+			onExit(gameObject, p1);
 		}
 	}
 
-	public override void OnPointerUp(PointerEventData _1)
+	public override void OnPointerUp(PointerEventData p1)
 	{
-		base.OnPointerUp(_1);
+		base.OnPointerUp(p1);
 		if (onUp != null)
 		{
-			onUp(gameObject, _1);
+			onUp(gameObject, p1);
 		}
 	}
 
-	public override void OnDrag(PointerEventData _1)
+	public override void OnDrag(PointerEventData p1)
 	{
-		base.OnDrag(_1);
+		base.OnDrag(p1);
 		if (onDrag != null)
 		{
-			onDrag(gameObject, _1);
+			onDrag(gameObject, p1);
 		}
 	}
 
-	public override void OnBeginDrag(PointerEventData _1)
+	public override void OnBeginDrag(PointerEventData p1)
 	{
-		base.OnBeginDrag(_1);
+		base.OnBeginDrag(p1);
 		if (onBeginDrag != null)
 		{
-			onBeginDrag(gameObject, _1);
+			onBeginDrag(gameObject, p1);
 		}
 	}
 
-	public override void OnEndDrag(PointerEventData _1)
+	public override void OnEndDrag(PointerEventData p1)
 	{
-		base.OnEndDrag(_1);
+		base.OnEndDrag(p1);
 		if (onEndDrag != null)
 		{
-			onEndDrag(gameObject, _1);
+			onEndDrag(gameObject, p1);
 		}
 	}
 }

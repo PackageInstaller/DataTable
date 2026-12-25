@@ -22,24 +22,24 @@ public static class EightDiagramUtils
 
 	public const string m_dustSpineBg = "Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/Scene_Lydz_ABS/Scene_Lydz_You_Graphic_Prefab.prefab";
 
-	public static bool IsActivityOpen(bool _1 = false)
+	public static bool IsActivityOpen(bool p1 = false)
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EightDiagram, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EightDiagram, p1))
 		{
 			return false;
 		}
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_EightDiagram);
 		if (activityInfo == null)
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
 			return false;
 		}
-		if (!activityInfo._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (!activityInfo._0024ike(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
@@ -48,24 +48,24 @@ public static class EightDiagramUtils
 		return true;
 	}
 
-	public static void GetAllUsedAssistLst(ref List<int> _1)
+	public static void GetAllUsedAssistLst(ref List<int> p1)
 	{
-		_1.Clear();
-		IEnumerable<int> collection = GameStaticVar.gamePlayer._0024BVd(0);
-		_1.AddRange(collection);
+		p1.Clear();
+		IEnumerable<int> collection = GameStaticVar.gamePlayer._0024DWd(0);
+		p1.AddRange(collection);
 	}
 
-	public static bool IsBossOpen(ConfigDataEightDiagramEntryInfo _1)
+	public static bool IsBossOpen(ConfigDataEightDiagramEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
 		bool result = true;
-		foreach (int level in _1.LevelList)
+		foreach (int level in p1.LevelList)
 		{
 			ConfigDataEightDiagramLevelInfo configDataEightDiagramLevelInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(level);
-			EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024bVd(level);
+			EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024dWd(level);
 			if (!configDataEightDiagramLevelInfo.Boss && (eightDiagramRewardInfo == null || !eightDiagramRewardInfo.GotHardReward || !eightDiagramRewardInfo.GotNormalReward))
 			{
 				result = false;
@@ -83,7 +83,7 @@ public static class EightDiagramUtils
 		}
 		foreach (KeyValuePair<int, ConfigDataEightDiagramEntryInfo> item in ConfigDataLoader.Instance.GetAllConfigDataEightDiagramEntryInfo())
 		{
-			if (item.Value.ActivityId == activityInfo._0024pIe())
+			if (item.Value.ActivityId == activityInfo._0024eke())
 			{
 				return item.Value;
 			}
@@ -91,12 +91,12 @@ public static class EightDiagramUtils
 		return null;
 	}
 
-	public static ConfigDataBattleAssistInfo GetBattleAssistInfoForActorInEightDiagram(int _1)
+	public static ConfigDataBattleAssistInfo GetBattleAssistInfoForActorInEightDiagram(int p1)
 	{
 		foreach (int assist in GetCurEntryInfo().AssistList)
 		{
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(assist);
-			if (configDataBattleAssistInfo != null && configDataBattleAssistInfo.EyeCharacter == _1)
+			if (configDataBattleAssistInfo != null && configDataBattleAssistInfo.EyeCharacter == p1)
 			{
 				return configDataBattleAssistInfo;
 			}
@@ -104,25 +104,25 @@ public static class EightDiagramUtils
 		return null;
 	}
 
-	public static SpineActor CreateBgSpine(ActorSign _1, GameObject _1)
+	public static SpineActor CreateBgSpine(ActorSign p1, GameObject p2)
 	{
-		if (_1 != ActorSign.ActorSign_Fire && _1 != ActorSign.ActorSign_Ice && _1 != ActorSign.ActorSign_Electricity && _1 != ActorSign.ActorSign_Light && _1 != ActorSign.ActorSign_Shadow)
+		if (p1 != ActorSign.ActorSign_Fire && p1 != ActorSign.ActorSign_Ice && p1 != ActorSign.ActorSign_Electricity && p1 != ActorSign.ActorSign_Light && p1 != ActorSign.ActorSign_Shadow)
 		{
 			_ = 64;
 		}
-		return XiYouUtils.CreateSpine("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/Scene_Lydz_ABS/Scene_Lydz_Huo_Graphic_Prefab.prefab", _1);
+		return XiYouUtils.CreateSpine("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/Scene_Lydz_ABS/Scene_Lydz_Huo_Graphic_Prefab.prefab", p2);
 	}
 
-	public static bool IsLevelPass(int _1, ref int _1)
+	public static bool IsLevelPass(int p1, ref int p2)
 	{
-		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024bVd(_1);
-		EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024AVd(_1);
-		_1 = 0;
+		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024dWd(p1);
+		EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024CWd(p1);
+		p2 = 0;
 		if (eightDiagramFightRecord == null)
 		{
 			return false;
 		}
-		_1 = eightDiagramFightRecord.UsedAssistId;
+		p2 = eightDiagramFightRecord.UsedAssistId;
 		if (eightDiagramRewardInfo != null)
 		{
 			if (!eightDiagramRewardInfo.GotNormalReward)
@@ -134,32 +134,32 @@ public static class EightDiagramUtils
 		return false;
 	}
 
-	public static bool HasPassHard(ConfigDataEightDiagramEntryInfo _1)
+	public static bool HasPassHard(ConfigDataEightDiagramEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		foreach (int level in _1.LevelList)
+		foreach (int level in p1.LevelList)
 		{
 			ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(level);
-			EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024bVd(level);
+			EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024dWd(level);
 			if (eightDiagramRewardInfo != null && eightDiagramRewardInfo.GotNormalReward)
 			{
 				return true;
 			}
 		}
 		ConfigDataEightDiagramEntryInfo curEntryInfo = GetCurEntryInfo();
-		if (GameStaticVar.gamePlayer._0024uiD() >= curEntryInfo.HardLevel)
+		if (GameStaticVar.gamePlayer._0024wjD() >= curEntryInfo.HardLevel)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public static ConfigDataEightDiagramLevelInfo GetBossConf(ConfigDataEightDiagramEntryInfo _1)
+	public static ConfigDataEightDiagramLevelInfo GetBossConf(ConfigDataEightDiagramEntryInfo p1)
 	{
-		foreach (int level in _1.LevelList)
+		foreach (int level in p1.LevelList)
 		{
 			ConfigDataEightDiagramLevelInfo configDataEightDiagramLevelInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(level);
 			if (configDataEightDiagramLevelInfo.Boss)
@@ -170,17 +170,17 @@ public static class EightDiagramUtils
 		return null;
 	}
 
-	public static void GetCanUseBattleAssistIdListInBattle(List<int> _1)
+	public static void GetCanUseBattleAssistIdListInBattle(List<int> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("assistIdList==null");
 			return;
 		}
-		_1.Clear();
-		int num = GameStaticVar.gamePlayer._0024IJd(0);
+		p1.Clear();
+		int num = GameStaticVar.gamePlayer._0024KKd(0);
 		ConfigDataEightDiagramEntryInfo curEntryInfo = GetCurEntryInfo();
-		_1.AddRange(curEntryInfo.AssistList);
+		p1.AddRange(curEntryInfo.AssistList);
 		foreach (int level in curEntryInfo.LevelList)
 		{
 			if (level != num)
@@ -188,21 +188,21 @@ public static class EightDiagramUtils
 				_ = ConfigDataLoader.Instance.GetConfigDataEightDiagramLevelInfo(level).Boss;
 			}
 		}
-		foreach (int item in GameStaticVar.gamePlayer._0024BVd(num))
+		foreach (int item in GameStaticVar.gamePlayer._0024DWd(num))
 		{
-			if (_1.Contains(item))
+			if (p1.Contains(item))
 			{
-				_1.Remove(item);
+				p1.Remove(item);
 			}
 		}
 	}
 
-	public static bool IsAssistEyeInBattle(int _1)
+	public static bool IsAssistEyeInBattle(int p1)
 	{
 		foreach (int assist in GetCurEntryInfo().AssistList)
 		{
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(assist);
-			if (configDataBattleAssistInfo != null && configDataBattleAssistInfo.EyeCharacter == _1)
+			if (configDataBattleAssistInfo != null && configDataBattleAssistInfo.EyeCharacter == p1)
 			{
 				return true;
 			}
@@ -213,12 +213,12 @@ public static class EightDiagramUtils
 	public static bool HasAssistLockedInBattle()
 	{
 		ConfigDataEightDiagramEntryInfo curEntryInfo = GetCurEntryInfo();
-		int num = GameStaticVar.gamePlayer._0024IJd(0);
+		int num = GameStaticVar.gamePlayer._0024KKd(0);
 		for (int i = 0; i < 3; i++)
 		{
 			if (curEntryInfo.LevelList.get_Item(i) != num)
 			{
-				EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024AVd(curEntryInfo.LevelList.get_Item(i));
+				EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024CWd(curEntryInfo.LevelList.get_Item(i));
 				if (eightDiagramFightRecord != null && eightDiagramFightRecord.UsedAssistId != 0)
 				{
 					return true;

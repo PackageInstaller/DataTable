@@ -46,11 +46,11 @@ public sealed class CampDiaryMemoryListUIContrloller : UIControllerBase
 
 	public event Action<CampDiaryMemoryItemUIController> EventOnItemClickCb;
 
-	public void ShowView(List<ConfigDataOperationInCamp> _1, MemoryBtnType _1)
+	public void ShowView(List<ConfigDataOperationInCamp> p1, MemoryBtnType p2)
 	{
 		m_operationList.Clear();
-		m_operationList.AddRange(_1);
-		m_btnType = _1;
+		m_operationList.AddRange(p1);
+		m_btnType = p2;
 		m_panelState.SetToUIStateExtra("Show");
 		ShowTitle();
 		ShowList();
@@ -72,15 +72,15 @@ public sealed class CampDiaryMemoryListUIContrloller : UIControllerBase
 		string text = "";
 		if (m_btnType == MemoryBtnType.HeroId)
 		{
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampDiary_Tip2);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CampDiary_Tip2);
 		}
 		else if (m_btnType == MemoryBtnType.MemoryId)
 		{
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampDiary_Tip3);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CampDiary_Tip3);
 		}
 		else if (m_btnType == MemoryBtnType.PassengerId)
 		{
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampDiary_Tip4);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CampDiary_Tip4);
 		}
 		else if (m_operationList.Count > 0)
 		{
@@ -89,7 +89,7 @@ public sealed class CampDiaryMemoryListUIContrloller : UIControllerBase
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataCharacterInCamp.CharacterID);
 			if (configDataCharacterInfo != null)
 			{
-				text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampDiary_Tip5), ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey));
+				text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_CampDiary_Tip5), ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey));
 			}
 		}
 		m_titleText.text = text;
@@ -97,9 +97,9 @@ public sealed class CampDiaryMemoryListUIContrloller : UIControllerBase
 
 	public void CloseView()
 	{
-		m_panelState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		});
 	}
 
@@ -144,8 +144,8 @@ public sealed class CampDiaryMemoryListUIContrloller : UIControllerBase
 		{
 			foreach (ConfigDataOperationInCamp item in value2)
 			{
-				CampDiaryMemoryItemUIController campDiaryMemoryItemUIController = m_itemPool.Allocate(out var );
-				if ()
+				CampDiaryMemoryItemUIController campDiaryMemoryItemUIController = m_itemPool.Allocate(out var p);
+				if (p)
 				{
 					campDiaryMemoryItemUIController.EventOnClickCb += OnMemoryItemCb;
 				}
@@ -164,8 +164,8 @@ public sealed class CampDiaryMemoryListUIContrloller : UIControllerBase
 			campDiaryMemoryTitleUIController.ShowView(value4);
 			foreach (ConfigDataOperationInCamp item3 in value3)
 			{
-				CampDiaryMemoryItemUIController campDiaryMemoryItemUIController2 = m_itemPool.Allocate(out var _2, campDiaryMemoryTitleUIController.gameObject);
-				if (_2)
+				CampDiaryMemoryItemUIController campDiaryMemoryItemUIController2 = m_itemPool.Allocate(out var p2, campDiaryMemoryTitleUIController.gameObject);
+				if (p2)
 				{
 					campDiaryMemoryItemUIController2.EventOnClickCb += OnMemoryItemCb;
 				}
@@ -201,8 +201,8 @@ public sealed class CampDiaryMemoryListUIContrloller : UIControllerBase
 			campDiaryMemoryTitleUIController.ShowView(configDataCharacterInfo);
 			foreach (ConfigDataOperationInCamp item2 in item.Value)
 			{
-				CampDiaryMemoryItemUIController campDiaryMemoryItemUIController = m_itemPool.Allocate(out var , campDiaryMemoryTitleUIController.gameObject);
-				if ()
+				CampDiaryMemoryItemUIController campDiaryMemoryItemUIController = m_itemPool.Allocate(out var p, campDiaryMemoryTitleUIController.gameObject);
+				if (p)
 				{
 					campDiaryMemoryItemUIController.EventOnClickCb += OnMemoryItemCb;
 				}
@@ -211,11 +211,11 @@ public sealed class CampDiaryMemoryListUIContrloller : UIControllerBase
 		}
 	}
 
-	private void OnMemoryItemCb(CampDiaryMemoryItemUIController _1)
+	private void OnMemoryItemCb(CampDiaryMemoryItemUIController p1)
 	{
 		if (EventOnItemClickCb != null)
 		{
-			EventOnItemClickCb(_1);
+			EventOnItemClickCb(p1);
 		}
 	}
 
@@ -223,9 +223,9 @@ public sealed class CampDiaryMemoryListUIContrloller : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_itemPool.Setup(m_memoryItem, m_contentObj);
-		m_memoryItem.SetActiveSafely(_1: false);
+		m_memoryItem.SetActiveSafely(p2: false);
 		m_titlePool.Setup(m_memoryTitleItem, m_contentObj);
-		m_memoryTitleItem.SetActiveSafely(_1: false);
+		m_memoryTitleItem.SetActiveSafely(p2: false);
 		m_bg.onClick.AddListener(() =>
 		{
 			CloseView();

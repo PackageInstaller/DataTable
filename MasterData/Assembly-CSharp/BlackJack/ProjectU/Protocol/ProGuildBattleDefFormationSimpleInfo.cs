@@ -105,15 +105,15 @@ public sealed class ProGuildBattleDefFormationSimpleInfo : IMessage<ProGuildBatt
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleDefFormationSimpleInfo(ProGuildBattleDefFormationSimpleInfo _1)
+	public ProGuildBattleDefFormationSimpleInfo(ProGuildBattleDefFormationSimpleInfo p1)
 		: this()
 	{
-		Index_ = _1.Index_;
-		DeployerSummary_ = ((_1.DeployerSummary_ != null) ? _1.DeployerSummary_.Clone() : null);
-		BattlePower_ = _1.BattlePower_;
-		CharacterIds_ = _1.CharacterIds_.Clone();
-		DefendTimes_ = _1.DefendTimes_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Index_ = p1.Index_;
+		DeployerSummary_ = ((p1.DeployerSummary_ != null) ? p1.DeployerSummary_.Clone() : null);
+		BattlePower_ = p1.BattlePower_;
+		CharacterIds_ = p1.CharacterIds_.Clone();
+		DefendTimes_ = p1.DefendTimes_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ProGuildBattleDefFormationSimpleInfo : IMessage<ProGuildBatt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleDefFormationSimpleInfo);
+		return Equals(p1 as ProGuildBattleDefFormationSimpleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleDefFormationSimpleInfo _1)
+	public bool Equals(ProGuildBattleDefFormationSimpleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Index != _1.Index)
+		if (Index != p1.Index)
 		{
 			return false;
 		}
-		if (!object.Equals(DeployerSummary, _1.DeployerSummary))
+		if (!object.Equals(DeployerSummary, p1.DeployerSummary))
 		{
 			return false;
 		}
-		if (BattlePower != _1.BattlePower)
+		if (BattlePower != p1.BattlePower)
 		{
 			return false;
 		}
-		if (!CharacterIds_.Equals(_1.CharacterIds_))
+		if (!CharacterIds_.Equals(p1.CharacterIds_))
 		{
 			return false;
 		}
-		if (DefendTimes != _1.DefendTimes)
+		if (DefendTimes != p1.DefendTimes)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ProGuildBattleDefFormationSimpleInfo : IMessage<ProGuildBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Index != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Index);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Index);
 		}
 		if (DeployerSummary_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(DeployerSummary);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(DeployerSummary);
 		}
 		if (BattlePower != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattlePower);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattlePower);
 		}
-		CharacterIds_.WriteTo(_1, _repeated_CharacterIds_codec);
+		CharacterIds_.WriteTo(p1, _repeated_CharacterIds_codec);
 		if (DefendTimes != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DefendTimes);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DefendTimes);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,66 +255,66 @@ public sealed class ProGuildBattleDefFormationSimpleInfo : IMessage<ProGuildBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleDefFormationSimpleInfo _1)
+	public void MergeFrom(ProGuildBattleDefFormationSimpleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Index != 0)
+		if (p1.Index != 0)
 		{
-			Index = _1.Index;
+			Index = p1.Index;
 		}
-		if (_1.DeployerSummary_ != null)
+		if (p1.DeployerSummary_ != null)
 		{
 			if (DeployerSummary_ == null)
 			{
 				DeployerSummary_ = new ProUserSummary();
 			}
-			DeployerSummary.MergeFrom(_1.DeployerSummary);
+			DeployerSummary.MergeFrom(p1.DeployerSummary);
 		}
-		if (_1.BattlePower != 0)
+		if (p1.BattlePower != 0)
 		{
-			BattlePower = _1.BattlePower;
+			BattlePower = p1.BattlePower;
 		}
-		CharacterIds_.Add(_1.CharacterIds_);
-		if (_1.DefendTimes != 0)
+		CharacterIds_.Add(p1.CharacterIds_);
+		if (p1.DefendTimes != 0)
 		{
-			DefendTimes = _1.DefendTimes;
+			DefendTimes = p1.DefendTimes;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Index = _1.ReadInt32();
+				Index = p1.ReadInt32();
 				break;
 			case 18u:
 				if (DeployerSummary_ == null)
 				{
 					DeployerSummary_ = new ProUserSummary();
 				}
-				_1.ReadMessage(DeployerSummary_);
+				p1.ReadMessage(DeployerSummary_);
 				break;
 			case 24u:
-				BattlePower = _1.ReadInt32();
+				BattlePower = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				CharacterIds_.AddEntriesFrom(_1, _repeated_CharacterIds_codec);
+				CharacterIds_.AddEntriesFrom(p1, _repeated_CharacterIds_codec);
 				break;
 			case 40u:
-				DefendTimes = _1.ReadInt32();
+				DefendTimes = p1.ReadInt32();
 				break;
 			}
 		}

@@ -42,15 +42,15 @@ public class GuildMemoryUIController : UIControllerBase
 		m_backButton.onClick.AddListener(OnBackBtnClick);
 	}
 
-	public void ShowInfo(IGuild _1)
+	public void ShowInfo(IGuild p1)
 	{
 		m_stateCtrl.SetToUIStateExtra("Show");
-		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, true, true);
-		if (_1 == null)
+		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, p2: true);
+		if (p1 == null)
 		{
 			return;
 		}
-		IEnumerable<GuildLogInfo> collection = _1._0024bBC();
+		IEnumerable<GuildLogInfo> collection = p1._0024wcC();
 		m_tempLogs.Clear();
 		m_tempLogs.AddRange(collection);
 		m_tempLogs.Sort(SortLogByTime);
@@ -64,33 +64,33 @@ public class GuildMemoryUIController : UIControllerBase
 			_ = m_tempLogs.get_Item(0).m_time;
 		}
 		int num = -1;
-		int num2 = 0;
+		int p2 = 0;
 		for (int i = 0; i < m_tempLogs.Count; i++)
 		{
 			if (num >= 0 && (m_tempLogs.get_Item(i).m_time - m_tempLogs.get_Item(num).m_time).TotalMinutes < 30.0)
 			{
-				stringBuilder.AppendLine(m_tempLogs.get_Item(i)._0024HIb());
+				stringBuilder.AppendLine(m_tempLogs.get_Item(i)._0024Njb());
 				continue;
 			}
 			if (num >= 0)
 			{
-				AddLog(m_tempLogs.get_Item(num).m_time, stringBuilder.ToString(), num2++);
+				AddLog(m_tempLogs.get_Item(num).m_time, stringBuilder.ToString(), p2++);
 			}
 			num = i;
 			stringBuilder.Length = 0;
-			stringBuilder.AppendLine(m_tempLogs.get_Item(i)._0024HIb());
+			stringBuilder.AppendLine(m_tempLogs.get_Item(i)._0024Njb());
 		}
 		if (stringBuilder.Length > 0 && num < m_tempLogs.Count)
 		{
-			AddLog(m_tempLogs.get_Item(num).m_time, stringBuilder.ToString(), num2++);
+			AddLog(m_tempLogs.get_Item(num).m_time, stringBuilder.ToString(), p2++);
 		}
-		GameObjectUtility.SetGameObjectChildrenActiveCount(m_memoryParent, num2);
+		GameObjectUtility.SetGameObjectChildrenActiveCount(m_memoryParent, p2);
 		m_memoryScroll.verticalNormalizedPosition = 0f;
 	}
 
 	public void Close()
 	{
-		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, false, true);
+		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, p2: false);
 	}
 
 	private void OnBackBtnClick()
@@ -101,26 +101,26 @@ public class GuildMemoryUIController : UIControllerBase
 		}
 	}
 
-	private int SortLogByTime(GuildLogInfo _1, GuildLogInfo _1)
+	private int SortLogByTime(GuildLogInfo p1, GuildLogInfo p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return 0;
 		}
-		if (!(_1.m_time > _1.m_time))
+		if (!(p1.m_time > p2.m_time))
 		{
 			return -1;
 		}
 		return 1;
 	}
 
-	private void AddLog(DateTime _1, string _1, int _1)
+	private void AddLog(DateTime p1, string p2, int p3)
 	{
 		Transform transform = null;
-		_1 = _1.TrimEnd(Environment.NewLine.ToCharArray());
-		transform = ((m_memoryParent.transform.childCount <= _1) ? GameObjectInstanteUtil.Instantiate(m_memoryParent.transform.GetChild(0).gameObject, m_memoryParent.transform, _1: false).transform : m_memoryParent.transform.GetChild(_1));
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
-		transform.Find("Time/FrameImage/Text").GetComponent<Text>().text = string.Format(text + " {2:D2}:{3:D2}", _1.Month, _1.Day, _1.TimeOfDay.Hours, _1.TimeOfDay.Minutes);
-		transform.Find("DescText").GetComponent<Text>().text = _1;
+		p2 = p2.TrimEnd(Environment.NewLine.ToCharArray());
+		transform = ((m_memoryParent.transform.childCount <= p3) ? GameObjectInstanteUtil.Instantiate(m_memoryParent.transform.GetChild(0).gameObject, m_memoryParent.transform, p3: false).transform : m_memoryParent.transform.GetChild(p3));
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
+		transform.Find("Time/FrameImage/Text").GetComponent<Text>().text = string.Format(text + " {2:D2}:{3:D2}", p1.Month, p1.Day, p1.TimeOfDay.Hours, p1.TimeOfDay.Minutes);
+		transform.Find("DescText").GetComponent<Text>().text = p2;
 	}
 }

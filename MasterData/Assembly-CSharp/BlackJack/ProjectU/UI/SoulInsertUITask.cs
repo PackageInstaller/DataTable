@@ -11,7 +11,7 @@ using ProjectU.LogicComp.DataStruct;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask).Name)
+public sealed class SoulInsertUITask(string p1) : UITask(typeof(SoulInsertUITask).Name)
 {
 	public enum PipeLineStateMaskType
 	{
@@ -57,16 +57,16 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SoulInsertUITask StartTask(WeaponInfo _1, int _1, UIIntent _1, bool _1 = true, CharacterDetailDataType _1 = CharacterDetailDataType.Normal, Action<bool> _1 = null, EquipSeparatorType _1 = EquipSeparatorType.EquipSeparatorType_Unknow)
+	public static SoulInsertUITask StartTask(WeaponInfo p1, int p2, UIIntent p3, bool p4 = true, CharacterDetailDataType p5 = CharacterDetailDataType.Normal, Action<bool> p6 = null, EquipSeparatorType p7 = EquipSeparatorType.EquipSeparatorType_Unknow)
 	{
 		AudioPlayUtility.PlaySoundIndependently("UI_Character_BingRen_ZhuhunWin_Open");
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SoulInsertUITask).Name);
-		uIIntentReturnable.SetParam("WeaponInfo", _1);
-		uIIntentReturnable.SetParam("SlotIndex", _1);
-		uIIntentReturnable.SetParam("CharLst", _1);
-		uIIntentReturnable.SetParam("CharDataType", _1);
-		uIIntentReturnable.SetParam("equipType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) is SoulInsertUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, typeof(SoulInsertUITask).Name);
+		uIIntentReturnable.SetParam("WeaponInfo", p1);
+		uIIntentReturnable.SetParam("SlotIndex", p2);
+		uIIntentReturnable.SetParam("CharLst", p4);
+		uIIntentReturnable.SetParam("CharDataType", p5);
+		uIIntentReturnable.SetParam("equipType", p7);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p6) is SoulInsertUITask result))
 		{
 			Debug.LogError("start SoulInsertUITask error! ");
 			return null;
@@ -74,12 +74,12 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterEvent();
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -94,31 +94,31 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterEvent();
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	public void RegisterEvent()
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
 		PlayerContext.EventOnPlayerInfoInitEnd += PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	public void UnRegisterEvent()
 	{
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void PlayerContext_OnPlayerInfoInitEnd()
@@ -154,7 +154,7 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<string> list = new List<string>();
-		foreach (BagItem item in m_playerContext.GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_Soul))
+		foreach (BagItem item in m_playerContext.GamePlayer._0024Tud<BagItem>(ItemType.ItemType_Soul))
 		{
 			CollectSprite(list, UIUtility.GetItemIcon(item.m_itemId, item.m_type));
 		}
@@ -162,20 +162,20 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 		return list;
 	}
 
-	private void CollectWeaponSoul(List<string> _1)
+	private void CollectWeaponSoul(List<string> p1)
 	{
 		if (!(m_currIntent is UIIntentCustom uIIntentCustom))
 		{
 			return;
 		}
 		WeaponInfo classParam = uIIntentCustom.GetClassParam<WeaponInfo>("WeaponInfo");
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = CustomizedCharacterUIUtility.GetStaticActor(uIIntentCustom.GetStructParam<CharacterDetailDataType>("CharDataType"), classParam.CharacterId)._0024gMd();
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = CustomizedCharacterUIUtility.GetStaticActor(uIIntentCustom.GetStructParam<CharacterDetailDataType>("CharDataType"), classParam.CharacterId)._0024iNd();
 		foreach (KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair in array)
 		{
 			SoulItemInfo value = keyValuePair.Value;
 			if (value != null)
 			{
-				CollectSprite(_1, UIUtility.GetItemIcon(value.m_itemId, value.m_type));
+				CollectSprite(p1, UIUtility.GetItemIcon(value.m_itemId, value.m_type));
 			}
 		}
 	}
@@ -241,7 +241,7 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
 			m_mainCtrl.UpdateShowState();
-			PlayUIProcess(m_mainCtrl.CreateShowPanelState(), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateShowPanelState(), p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				Singleton<FunctionOpenManager>.Instance.RefreshUI(m_mainCtrl.gameObject.name);
 				m_mainCtrl.UpdateShowState();
@@ -250,8 +250,8 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 			CharacterDetailDataType structParam = uIIntentCustom.GetStructParam<CharacterDetailDataType>("CharDataType");
 			int structParam2 = uIIntentCustom.GetStructParam<int>("SlotIndex");
 			bool structParam3 = uIIntentCustom.GetStructParam<bool>("CharLst");
-			WeaponInfo weaponInfo = CustomizedCharacterUIUtility.GetStaticActor(structParam, classParam.CharacterId)._0024HMd();
-			m_mainCtrl.UpdateProp(weaponInfo, structParam2, structParam3, structParam);
+			WeaponInfo p = CustomizedCharacterUIUtility.GetStaticActor(structParam, classParam.CharacterId)._0024JNd();
+			m_mainCtrl.UpdateProp(p, structParam2, structParam3, structParam);
 		}
 		else
 		{
@@ -272,7 +272,7 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 		}
 	}
 
-	public void OnDissolve(UIControllerBase _1)
+	public void OnDissolve(UIControllerBase p1)
 	{
 		if (!UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SoulDecompose))
 		{
@@ -280,7 +280,7 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 		}
 	}
 
-	public void OnMerge(UIControllerBase _1)
+	public void OnMerge(UIControllerBase p1)
 	{
 		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SoulMerge) || !UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulRemakeFunc))
 		{
@@ -295,7 +295,7 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 		});
 	}
 
-	public void OnRefine(UIControllerBase _1)
+	public void OnRefine(UIControllerBase p1)
 	{
 		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SoulPropRefine) || !UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulPropRefine))
 		{
@@ -310,13 +310,13 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 		});
 	}
 
-	private void OnArrageCb(UIControllerBase _1)
+	private void OnArrageCb(UIControllerBase p1)
 	{
 		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SoulArrange) || !UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulArrage))
 		{
 			return;
 		}
-		SoulArrangeUITask.StartTask(CurrentIntent, _1: false, _1: true, (bool flag) =>
+		SoulArrangeUITask.StartTask(CurrentIntent, p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
@@ -325,7 +325,7 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 		});
 	}
 
-	public void OnStore(UIControllerBase _1)
+	public void OnStore(UIControllerBase p1)
 	{
 		StoreUITask.StartUITask(StoreId.StoreId_SoulStone, () =>
 		{
@@ -334,9 +334,9 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 		}, CurrentIntent);
 	}
 
-	private void OnWatchSoulGetApproach(ConfigDataSoulSuitInfo _1, List<SoulItemInfo> _1)
+	private void OnWatchSoulGetApproach(ConfigDataSoulSuitInfo p1, List<SoulItemInfo> p2)
 	{
-		TongHunGetApproachUITask.StartUITask(_1, CurrentIntent, _1);
+		TongHunGetApproachUITask.StartUITask(p1, CurrentIntent, p2);
 	}
 
 	private void SoulInsetUIController_OnBack()
@@ -350,50 +350,50 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 		ReturnPrevUITask();
 	}
 
-	private void SoulInsetUIController_OnChange(int _1, int _1, long _1)
+	private void SoulInsetUIController_OnChange(int p1, int p2, long p3)
 	{
-		SoulInsetUIController_WeaponInlaySoul(_1, _1, _1);
+		SoulInsetUIController_WeaponInlaySoul(p1, p2, p3);
 	}
 
-	private void SoulInsetUIController_OnInsert(int _1, int _1, long _1)
+	private void SoulInsetUIController_OnInsert(int p1, int p2, long p3)
 	{
-		SoulInsetUIController_WeaponInlaySoul(_1, _1, _1);
+		SoulInsetUIController_WeaponInlaySoul(p1, p2, p3);
 	}
 
-	private void SoulInsetUIController_OnExplain(UIControllerBase _1)
+	private void SoulInsetUIController_OnExplain(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_WeaponInlaySoul);
 	}
 
-	private void SoulInsetUIController_OnOnUninstall(int _1, int _1, long _1)
+	private void SoulInsetUIController_OnOnUninstall(int p1, int p2, long p3)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_WeaponInlaySoul))
 		{
 			return;
 		}
-		int _2 = 0;
-		if (!CustomizedCharacterUIUtility.CanWeaponTakeDownSoul(m_mainCtrl.m_charDataType, _1, _1, out _2))
+		int p4 = 0;
+		if (!CustomizedCharacterUIUtility.CanWeaponTakeDownSoul(m_mainCtrl.m_charDataType, p1, p3, out p4))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p4);
 			return;
 		}
 		switch (m_mainCtrl.m_charDataType)
 		{
 		case CharacterDetailDataType.Pvp:
-			SoulInsetUIController_OnOnUninstall_Pvp(_1, _1, _1);
+			SoulInsetUIController_OnOnUninstall_Pvp(p1, p2, p3);
 			return;
 		case CharacterDetailDataType.SBSect:
-			SoulInsetUIController_OnOnUninstall_SBSect(_1, _1, _1);
+			SoulInsetUIController_OnOnUninstall_SBSect(p1, p2, p3);
 			return;
 		case CharacterDetailDataType.EquipSeparator:
-			EquipSeparatorWrapper.SendEquipSoulMsg(_1, _1, _1, _1: false, delegate
+			EquipSeparatorWrapper.SendEquipSoulMsg(p1, p3, p2, p4: false, (bool flag) =>
 			{
 				EnablePipelineStateMask(PipeLineStateMaskType.SoulInsert);
 				StartUpdatePipeLine();
 			});
 			return;
 		}
-		WeaponTakeDownSoulNetTask weaponTakeDownSoulNetTask = new WeaponTakeDownSoulNetTask(_1, _1);
+		WeaponTakeDownSoulNetTask weaponTakeDownSoulNetTask = new WeaponTakeDownSoulNetTask(p1, p3);
 		weaponTakeDownSoulNetTask.EventOnStop += (Task task) =>
 		{
 			WeaponTakeDownSoulNetTask weaponTakeDownSoulNetTask2 = task as WeaponTakeDownSoulNetTask;
@@ -410,30 +410,30 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 		weaponTakeDownSoulNetTask.Start();
 	}
 
-	private void SoulInsetUIController_WeaponInlaySoul(int _1, int _1, long _1)
+	private void SoulInsetUIController_WeaponInlaySoul(int p1, int p2, long p3)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_WeaponInlaySoul))
 		{
 			return;
 		}
-		int _2 = 0;
-		if (!CustomizedCharacterUIUtility.CanWeaponInlaySoul(m_mainCtrl.m_charDataType, _1, _1, _1, out _2))
+		int p4 = 0;
+		if (!CustomizedCharacterUIUtility.CanWeaponInlaySoul(m_mainCtrl.m_charDataType, p1, p3, p2, out p4))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p4);
 			return;
 		}
 		switch (m_mainCtrl.m_charDataType)
 		{
 		case CharacterDetailDataType.Pvp:
-			SoulInsetUIController_WeaponInlaySoul_Pvp(_1, _1, _1);
+			SoulInsetUIController_WeaponInlaySoul_Pvp(p1, p2, p3);
 			return;
 		case CharacterDetailDataType.SBSect:
-			SoulInsetUIController_WeaponInlaySoul_SBSect(_1, _1, _1);
+			SoulInsetUIController_WeaponInlaySoul_SBSect(p1, p2, p3);
 			return;
 		case CharacterDetailDataType.EquipSeparator:
-			EquipSeparatorWrapper.SendEquipSoulMsg(_1, _1, _1, _1: true, delegate
+			EquipSeparatorWrapper.SendEquipSoulMsg(p1, p3, p2, p4: true, (bool flag) =>
 			{
-				(m_currIntent as UIIntentCustom).SetParam("SlotIndex", _1);
+				(m_currIntent as UIIntentCustom).SetParam("SlotIndex", p2);
 				EnablePipelineStateMask(PipeLineStateMaskType.SoulInsert);
 				StartUpdatePipeLine();
 			});
@@ -444,13 +444,13 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 		{
 			return;
 		}
-		WeaponInlaySoulNetTask weaponInlaySoulNetTask = new WeaponInlaySoulNetTask(_1, _1, _1);
+		WeaponInlaySoulNetTask weaponInlaySoulNetTask = new WeaponInlaySoulNetTask(p1, p2, p3);
 		weaponInlaySoulNetTask.EventOnStop += (Task task) =>
 		{
 			WeaponInlaySoulNetTask weaponInlaySoulNetTask2 = task as WeaponInlaySoulNetTask;
 			if (weaponInlaySoulNetTask2.Result == 0)
 			{
-				intent.SetParam("SlotIndex", _1);
+				intent.SetParam("SlotIndex", p2);
 				EnablePipelineStateMask(PipeLineStateMaskType.SoulInsert);
 				StartUpdatePipeLine();
 			}
@@ -462,27 +462,27 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 		weaponInlaySoulNetTask.Start();
 	}
 
-	private void SoulInsetUIController_WeaponInlaySoul_Pvp(int _1, int _1, long _1)
+	private void SoulInsetUIController_WeaponInlaySoul_Pvp(int p1, int p2, long p3)
 	{
 		UIIntentCustom intent = m_currIntent as UIIntentCustom;
 		if (intent == null)
 		{
 			return;
 		}
-		new CustomizedCharEquipSoulReqNetTask(_1, _1, _1).Send((CustomizedCharEquipSoulReqNetTask customizedCharEquipSoulReqNetTask) =>
+		new CustomizedCharEquipSoulReqNetTask(p1, p3, p2).Send((CustomizedCharEquipSoulReqNetTask customizedCharEquipSoulReqNetTask) =>
 		{
 			if (customizedCharEquipSoulReqNetTask.Result == 0)
 			{
-				intent.SetParam("SlotIndex", _1);
+				intent.SetParam("SlotIndex", p2);
 				EnablePipelineStateMask(PipeLineStateMaskType.SoulInsert);
 				StartUpdatePipeLine();
 			}
 		});
 	}
 
-	private void SoulInsetUIController_OnOnUninstall_Pvp(int _1, int _1, long _1)
+	private void SoulInsetUIController_OnOnUninstall_Pvp(int p1, int p2, long p3)
 	{
-		new CustomizedCharUnEquipSoulReqNetTask(_1, _1).Send((CustomizedCharUnEquipSoulReqNetTask customizedCharUnEquipSoulReqNetTask) =>
+		new CustomizedCharUnEquipSoulReqNetTask(p1, p3).Send((CustomizedCharUnEquipSoulReqNetTask customizedCharUnEquipSoulReqNetTask) =>
 		{
 			if (customizedCharUnEquipSoulReqNetTask.Result == 0)
 			{
@@ -492,27 +492,27 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 		});
 	}
 
-	private void SoulInsetUIController_WeaponInlaySoul_SBSect(int _1, int _1, long _1)
+	private void SoulInsetUIController_WeaponInlaySoul_SBSect(int p1, int p2, long p3)
 	{
 		UIIntentCustom intent = m_currIntent as UIIntentCustom;
 		if (intent == null)
 		{
 			return;
 		}
-		new SBSectCharEquipSoulReqNetTask(_1, _1, _1).Send((SBSectCharEquipSoulReqNetTask sBSectCharEquipSoulReqNetTask) =>
+		new SBSectCharEquipSoulReqNetTask(p1, p3, p2).Send((SBSectCharEquipSoulReqNetTask sBSectCharEquipSoulReqNetTask) =>
 		{
 			if (sBSectCharEquipSoulReqNetTask.Result == 0)
 			{
-				intent.SetParam("SlotIndex", _1);
+				intent.SetParam("SlotIndex", p2);
 				EnablePipelineStateMask(PipeLineStateMaskType.SoulInsert);
 				StartUpdatePipeLine();
 			}
 		});
 	}
 
-	private void SoulInsetUIController_OnOnUninstall_SBSect(int _1, int _1, long _1)
+	private void SoulInsetUIController_OnOnUninstall_SBSect(int p1, int p2, long p3)
 	{
-		new SBSectCharUnEquipSoulReqNetTask(_1, _1).Send((SBSectCharUnEquipSoulReqNetTask sBSectCharUnEquipSoulReqNetTask) =>
+		new SBSectCharUnEquipSoulReqNetTask(p1, p3).Send((SBSectCharUnEquipSoulReqNetTask sBSectCharUnEquipSoulReqNetTask) =>
 		{
 			if (sBSectCharUnEquipSoulReqNetTask.Result == 0)
 			{
@@ -529,14 +529,14 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Character_0");
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			EquipSeparatorType equipSeparatorType = EquipSeparatorType.EquipSeparatorType_Unknow;
-			if (uIIntentCustom.TryGetParam("equipType", out var _2))
+			if (uIIntentCustom.TryGetParam("equipType", out var p2))
 			{
-				equipSeparatorType = (EquipSeparatorType)_2;
+				equipSeparatorType = (EquipSeparatorType)p2;
 			}
 			if (equipSeparatorType != EquipSeparatorType.EquipSeparatorType_Unknow)
 			{
@@ -545,13 +545,13 @@ public sealed class SoulInsertUITask(string _1) : UITask(typeof(SoulInsertUITask
 		}
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 }

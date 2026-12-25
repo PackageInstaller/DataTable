@@ -31,13 +31,13 @@ public sealed class SoulDesIconUIController : UIControllerBase
 
 	public ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public void ShowInfo(SoulItemInfo _1)
+	public void ShowInfo(SoulItemInfo p1)
 	{
-		m_propstateCtrl.SetActiveSafely(_1: false);
-		m_soulImage.sprite = AssetUtility.GetSprite(_1.ItemConfig.ItemIcon);
-		m_levelTxt.text = _1.Level.ToString();
-		m_propstateCtrl.SetActiveSafely(_1: true);
-		switch (_1.Config.SoulType)
+		m_propstateCtrl.SetActiveSafely(p2: false);
+		m_soulImage.sprite = AssetUtility.GetSprite(p1.ItemConfig.ItemIcon);
+		m_levelTxt.text = p1.Level.ToString();
+		m_propstateCtrl.SetActiveSafely(p2: true);
+		switch (p1.Config.SoulType)
 		{
 		case SoulStoneType.SoulStoneType_Desolate:
 			m_propstateCtrl.SetToUIStateExtra("Huang");
@@ -49,8 +49,8 @@ public sealed class SoulDesIconUIController : UIControllerBase
 			m_propstateCtrl.SetToUIStateExtra("Tian");
 			break;
 		}
-		m_cicleBgImage.sprite = AssetUtility.GetSprite(SoulUIUtil.GetSoulCircleBg(_1.ItemConfig.ID));
-		m_tagBgImage.sprite = AssetUtility.GetSprite(SoulUIUtil.GetSoulTagBg(_1.ItemConfig.ID));
-		m_matImg.SetActiveSafely(_1: false);
+		m_cicleBgImage.sprite = AssetUtility.GetSprite(SoulUIUtil.GetSoulCircleBg(p1.ItemConfig.ID));
+		m_tagBgImage.sprite = AssetUtility.GetSprite(SoulUIUtil.GetSoulTagBg(p1.ItemConfig.ID));
+		m_matImg.SetActiveSafely(p2: false);
 	}
 }

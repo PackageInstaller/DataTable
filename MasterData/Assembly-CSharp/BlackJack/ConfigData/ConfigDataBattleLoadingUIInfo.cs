@@ -105,15 +105,15 @@ public sealed class ConfigDataBattleLoadingUIInfo : IMessage<ConfigDataBattleLoa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleLoadingUIInfo(ConfigDataBattleLoadingUIInfo _1)
+	public ConfigDataBattleLoadingUIInfo(ConfigDataBattleLoadingUIInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		IsShowLoadingMask_ = _1.IsShowLoadingMask_;
-		IsShowLoadingText_ = _1.IsShowLoadingText_;
-		CustomLoadingUI_ = _1.CustomLoadingUI_;
-		TitleLoadingText_ = _1.TitleLoadingText_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		IsShowLoadingMask_ = p1.IsShowLoadingMask_;
+		IsShowLoadingText_ = p1.IsShowLoadingText_;
+		CustomLoadingUI_ = p1.CustomLoadingUI_;
+		TitleLoadingText_ = p1.TitleLoadingText_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ConfigDataBattleLoadingUIInfo : IMessage<ConfigDataBattleLoa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleLoadingUIInfo);
+		return Equals(p1 as ConfigDataBattleLoadingUIInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleLoadingUIInfo _1)
+	public bool Equals(ConfigDataBattleLoadingUIInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (IsShowLoadingMask != _1.IsShowLoadingMask)
+		if (IsShowLoadingMask != p1.IsShowLoadingMask)
 		{
 			return false;
 		}
-		if (IsShowLoadingText != _1.IsShowLoadingText)
+		if (IsShowLoadingText != p1.IsShowLoadingText)
 		{
 			return false;
 		}
-		if (CustomLoadingUI != _1.CustomLoadingUI)
+		if (CustomLoadingUI != p1.CustomLoadingUI)
 		{
 			return false;
 		}
-		if (!TitleLoadingText_.Equals(_1.TitleLoadingText_))
+		if (!TitleLoadingText_.Equals(p1.TitleLoadingText_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ConfigDataBattleLoadingUIInfo : IMessage<ConfigDataBattleLoa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (IsShowLoadingMask)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsShowLoadingMask);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsShowLoadingMask);
 		}
 		if (IsShowLoadingText)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsShowLoadingText);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsShowLoadingText);
 		}
 		if (CustomLoadingUI.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(CustomLoadingUI);
+			p1.WriteRawTag(42);
+			p1.WriteString(CustomLoadingUI);
 		}
-		TitleLoadingText_.WriteTo(_1, _repeated_TitleLoadingText_codec);
+		TitleLoadingText_.WriteTo(p1, _repeated_TitleLoadingText_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,32 +255,32 @@ public sealed class ConfigDataBattleLoadingUIInfo : IMessage<ConfigDataBattleLoa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleLoadingUIInfo _1)
+	public void MergeFrom(ConfigDataBattleLoadingUIInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.IsShowLoadingMask)
+		if (p1.IsShowLoadingMask)
 		{
-			IsShowLoadingMask = _1.IsShowLoadingMask;
+			IsShowLoadingMask = p1.IsShowLoadingMask;
 		}
-		if (_1.IsShowLoadingText)
+		if (p1.IsShowLoadingText)
 		{
-			IsShowLoadingText = _1.IsShowLoadingText;
+			IsShowLoadingText = p1.IsShowLoadingText;
 		}
-		if (_1.CustomLoadingUI.Length != 0)
+		if (p1.CustomLoadingUI.Length != 0)
 		{
-			CustomLoadingUI = _1.CustomLoadingUI;
+			CustomLoadingUI = p1.CustomLoadingUI;
 		}
 		if (TitleLoadingText_ == CommonFields.DefaultInts)
 		{
 			TitleLoadingText_ = CommonFields.TempInts;
-			TitleLoadingText_.Add(_1.TitleLoadingText_);
+			TitleLoadingText_.Add(p1.TitleLoadingText_);
 			if (TitleLoadingText_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -292,40 +292,40 @@ public sealed class ConfigDataBattleLoadingUIInfo : IMessage<ConfigDataBattleLoa
 		}
 		else
 		{
-			TitleLoadingText_.Add(_1.TitleLoadingText_);
+			TitleLoadingText_.Add(p1.TitleLoadingText_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				IsShowLoadingMask = _1.ReadBool();
+				IsShowLoadingMask = p1.ReadBool();
 				break;
 			case 32u:
-				IsShowLoadingText = _1.ReadBool();
+				IsShowLoadingText = p1.ReadBool();
 				break;
 			case 42u:
-				CustomLoadingUI = string.Intern(_1.ReadString());
+				CustomLoadingUI = string.Intern(p1.ReadString());
 				break;
 			case 48u:
 			case 50u:
 				if (TitleLoadingText_ == CommonFields.DefaultInts)
 				{
 					TitleLoadingText_ = CommonFields.TempInts;
-					TitleLoadingText_.AddEntriesFrom(_1, _repeated_TitleLoadingText_codec);
+					TitleLoadingText_.AddEntriesFrom(p1, _repeated_TitleLoadingText_codec);
 					if (TitleLoadingText_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -337,7 +337,7 @@ public sealed class ConfigDataBattleLoadingUIInfo : IMessage<ConfigDataBattleLoa
 				}
 				else
 				{
-					TitleLoadingText_.AddEntriesFrom(_1, _repeated_TitleLoadingText_codec);
+					TitleLoadingText_.AddEntriesFrom(p1, _repeated_TitleLoadingText_codec);
 				}
 				break;
 			}

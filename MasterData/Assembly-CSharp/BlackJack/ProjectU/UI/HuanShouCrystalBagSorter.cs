@@ -9,286 +9,286 @@ public class HuanShouCrystalBagSorter
 
 	public bool isAscending;
 
-	public void Sort(List<SBSectHuanShouCrystalInstance> _1)
+	public void Sort(List<SBSectHuanShouCrystalInstance> p1)
 	{
-		if (_1 != null && _1.Count > 1)
+		if (p1 != null && p1.Count > 1)
 		{
 			switch (value)
 			{
 			default:
-				_1.Sort(DefaultSorter);
+				p1.Sort(DefaultSorter);
 				break;
 			case HuanShouCrystalSortType.GetSequence:
-				_1.Sort(GetSequenceSorter);
+				p1.Sort(GetSequenceSorter);
 				break;
 			case HuanShouCrystalSortType.Level:
-				_1.Sort(LevelSorter);
+				p1.Sort(LevelSorter);
 				break;
 			case HuanShouCrystalSortType.EvolveStage:
-				_1.Sort(EvolveStageSorter);
+				p1.Sort(EvolveStageSorter);
 				break;
 			case HuanShouCrystalSortType.CrystalType:
-				_1.Sort(CrystalTypeSorter);
+				p1.Sort(CrystalTypeSorter);
 				break;
 			case HuanShouCrystalSortType.EquipStatus:
-				_1.Sort(EquipStatusSorter);
+				p1.Sort(EquipStatusSorter);
 				break;
 			}
 			if (isAscending)
 			{
-				_1.Reverse();
+				p1.Reverse();
 			}
 		}
 	}
 
-	private int DefaultSorter(SBSectHuanShouCrystalInstance _1, SBSectHuanShouCrystalInstance _1)
+	private int DefaultSorter(SBSectHuanShouCrystalInstance p1, SBSectHuanShouCrystalInstance p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return -1;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 1;
 		}
 		int num = 0;
-		num = _1._0024Gme() - _1._0024Gme();
+		num = p2._0024Vne() - p1._0024Vne();
 		if (num != 0)
 		{
 			return num;
 		}
-		num = _1._0024hme() - _1._0024hme();
+		num = p2._0024wne() - p1._0024wne();
 		if (num != 0)
 		{
 			return num;
 		}
-		if (_1._0024Fme() == null)
+		if (p2._0024Une() == null)
 		{
 			return -1;
 		}
-		if (_1._0024Fme() == null)
+		if (p1._0024Une() == null)
 		{
 			return 1;
 		}
-		num = _1._0024Fme().Type - _1._0024Fme().Type;
+		num = p2._0024Une().Type - p1._0024Une().Type;
 		if (num != 0)
 		{
 			return num;
 		}
-		num = CompareEquipStatus(_1, _1);
+		num = CompareEquipStatus(p1, p2);
 		if (num != 0)
 		{
 			return num;
 		}
-		return CompareId(_1, _1);
+		return CompareId(p1, p2);
 	}
 
-	private int GetSequenceSorter(SBSectHuanShouCrystalInstance _1, SBSectHuanShouCrystalInstance _1)
+	private int GetSequenceSorter(SBSectHuanShouCrystalInstance p1, SBSectHuanShouCrystalInstance p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return -1;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 1;
 		}
 		int num = 0;
-		num = _1._0024Gme() - _1._0024Gme();
+		num = p2._0024Vne() - p1._0024Vne();
 		if (num != 0)
 		{
 			return num;
 		}
-		num = _1._0024hme() - _1._0024hme();
+		num = p2._0024wne() - p1._0024wne();
 		if (num != 0)
 		{
 			return num;
 		}
-		if (_1._0024Fme() == null)
+		if (p2._0024Une() == null)
 		{
 			return -1;
 		}
-		if (_1._0024Fme() == null)
+		if (p1._0024Une() == null)
 		{
 			return 1;
 		}
-		num = _1._0024Fme().Type - _1._0024Fme().Type;
+		num = p2._0024Une().Type - p1._0024Une().Type;
 		if (num != 0)
 		{
 			return num;
 		}
-		num = CompareEquipStatus(_1, _1);
+		num = CompareEquipStatus(p1, p2);
 		if (num != 0)
 		{
 			return num;
 		}
-		return CompareId(_1, _1);
+		return CompareId(p1, p2);
 	}
 
-	private int LevelSorter(SBSectHuanShouCrystalInstance _1, SBSectHuanShouCrystalInstance _1)
+	private int LevelSorter(SBSectHuanShouCrystalInstance p1, SBSectHuanShouCrystalInstance p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return -1;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 1;
 		}
 		int num = 0;
-		num = _1._0024Gme() - _1._0024Gme();
+		num = p2._0024Vne() - p1._0024Vne();
 		if (num != 0)
 		{
 			return num;
 		}
-		num = _1._0024hme() - _1._0024hme();
+		num = p2._0024wne() - p1._0024wne();
 		if (num != 0)
 		{
 			return num;
 		}
-		if (_1._0024Fme() == null)
+		if (p2._0024Une() == null)
 		{
 			return -1;
 		}
-		if (_1._0024Fme() == null)
+		if (p1._0024Une() == null)
 		{
 			return 1;
 		}
-		num = _1._0024Fme().Type - _1._0024Fme().Type;
+		num = p2._0024Une().Type - p1._0024Une().Type;
 		if (num != 0)
 		{
 			return num;
 		}
-		num = CompareEquipStatus(_1, _1);
+		num = CompareEquipStatus(p1, p2);
 		if (num != 0)
 		{
 			return num;
 		}
-		return CompareId(_1, _1);
+		return CompareId(p1, p2);
 	}
 
-	private int EvolveStageSorter(SBSectHuanShouCrystalInstance _1, SBSectHuanShouCrystalInstance _1)
+	private int EvolveStageSorter(SBSectHuanShouCrystalInstance p1, SBSectHuanShouCrystalInstance p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return -1;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 1;
 		}
 		int num = 0;
-		num = _1._0024hme() - _1._0024hme();
+		num = p2._0024wne() - p1._0024wne();
 		if (num != 0)
 		{
 			return num;
 		}
-		num = _1._0024Gme() - _1._0024Gme();
+		num = p2._0024Vne() - p1._0024Vne();
 		if (num != 0)
 		{
 			return num;
 		}
-		num = _1._0024Fme().Type - _1._0024Fme().Type;
+		num = p2._0024Une().Type - p1._0024Une().Type;
 		if (num != 0)
 		{
 			return num;
 		}
-		num = CompareEquipStatus(_1, _1);
+		num = CompareEquipStatus(p1, p2);
 		if (num != 0)
 		{
 			return num;
 		}
-		return CompareId(_1, _1);
+		return CompareId(p1, p2);
 	}
 
-	private int CrystalTypeSorter(SBSectHuanShouCrystalInstance _1, SBSectHuanShouCrystalInstance _1)
+	private int CrystalTypeSorter(SBSectHuanShouCrystalInstance p1, SBSectHuanShouCrystalInstance p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return -1;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 1;
 		}
-		if (_1._0024Fme() == null)
+		if (p2._0024Une() == null)
 		{
 			return -1;
 		}
-		if (_1._0024Fme() == null)
+		if (p1._0024Une() == null)
 		{
 			return 1;
 		}
 		int num = 0;
-		num = _1._0024Fme().Type - _1._0024Fme().Type;
+		num = p2._0024Une().Type - p1._0024Une().Type;
 		if (num != 0)
 		{
 			return num;
 		}
-		num = _1._0024Gme() - _1._0024Gme();
+		num = p2._0024Vne() - p1._0024Vne();
 		if (num != 0)
 		{
 			return num;
 		}
-		num = _1._0024hme() - _1._0024hme();
+		num = p2._0024wne() - p1._0024wne();
 		if (num != 0)
 		{
 			return num;
 		}
-		num = CompareEquipStatus(_1, _1);
+		num = CompareEquipStatus(p1, p2);
 		if (num != 0)
 		{
 			return num;
 		}
-		return CompareId(_1, _1);
+		return CompareId(p1, p2);
 	}
 
-	private int EquipStatusSorter(SBSectHuanShouCrystalInstance _1, SBSectHuanShouCrystalInstance _1)
+	private int EquipStatusSorter(SBSectHuanShouCrystalInstance p1, SBSectHuanShouCrystalInstance p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return -1;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 1;
 		}
 		int num = 0;
-		num = CompareEquipStatus(_1, _1);
+		num = CompareEquipStatus(p1, p2);
 		if (num != 0)
 		{
 			return num;
 		}
-		num = _1._0024Gme() - _1._0024Gme();
+		num = p2._0024Vne() - p1._0024Vne();
 		if (num != 0)
 		{
 			return num;
 		}
-		num = _1._0024hme() - _1._0024hme();
+		num = p2._0024wne() - p1._0024wne();
 		if (num != 0)
 		{
 			return num;
 		}
-		if (_1._0024Fme() == null)
+		if (p2._0024Une() == null)
 		{
 			return -1;
 		}
-		if (_1._0024Fme() == null)
+		if (p1._0024Une() == null)
 		{
 			return 1;
 		}
-		num = _1._0024Fme().Type - _1._0024Fme().Type;
+		num = p2._0024Une().Type - p1._0024Une().Type;
 		if (num != 0)
 		{
 			return num;
 		}
-		return CompareId(_1, _1);
+		return CompareId(p1, p2);
 	}
 
-	private int CompareEquipStatus(SBSectHuanShouCrystalInstance _1, SBSectHuanShouCrystalInstance _1)
+	private int CompareEquipStatus(SBSectHuanShouCrystalInstance p1, SBSectHuanShouCrystalInstance p2)
 	{
-		bool flag = HuanShouUtils.IsCrystalEquip(_1);
-		bool flag2 = HuanShouUtils.IsCrystalEquip(_1);
+		bool flag = HuanShouUtils.IsCrystalEquip(p1);
+		bool flag2 = HuanShouUtils.IsCrystalEquip(p2);
 		if (flag == flag2)
 		{
 			return 0;
@@ -300,14 +300,14 @@ public class HuanShouCrystalBagSorter
 		return 1;
 	}
 
-	private int CompareId(SBSectHuanShouCrystalInstance _1, SBSectHuanShouCrystalInstance _1)
+	private int CompareId(SBSectHuanShouCrystalInstance p1, SBSectHuanShouCrystalInstance p2)
 	{
 		int num = 0;
-		num = _1._0024Fme().ID - _1._0024Fme().ID;
+		num = p2._0024Une().ID - p1._0024Une().ID;
 		if (num != 0)
 		{
 			return num;
 		}
-		return (int)(_1._0024gme() - _1._0024gme());
+		return (int)(p2._0024vne() - p1._0024vne());
 	}
 }

@@ -36,43 +36,43 @@ public class DelegateSoulScrollQuickUseUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_itemPool.Setup(m_itemTemplate, m_itemRoot);
-		m_itemTemplate.SetActiveSafely(_1: false);
+		m_itemTemplate.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateView(List<int> _1)
+	public void UpdateView(List<int> p1)
 	{
 		bool flag = false;
 		m_itemPool.Deactive();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			DelegateSoulScrollQuickUseItemUIController delegateSoulScrollQuickUseItemUIController = m_itemPool.Allocate(out var _2, m_itemRoot);
+			DelegateSoulScrollQuickUseItemUIController delegateSoulScrollQuickUseItemUIController = m_itemPool.Allocate(out var p2, m_itemRoot);
 			if (!(delegateSoulScrollQuickUseItemUIController == null))
 			{
-				if (_2)
+				if (p2)
 				{
 					delegateSoulScrollQuickUseItemUIController.actionOnUseButtonClicked = OnItemUseButtonClicked;
 				}
-				if (DelegateSoulScrollQuickUseUtility.CanQuickOpen(_1.get_Item(i), out var _, out var _))
+				if (DelegateSoulScrollQuickUseUtility.CanQuickOpen(p1.get_Item(i), out var _, out var _))
 				{
 					flag = true;
 				}
-				delegateSoulScrollQuickUseItemUIController.UpdateView(_1.get_Item(i));
+				delegateSoulScrollQuickUseItemUIController.UpdateView(p1.get_Item(i));
 			}
 		}
 		m_oneKeyButtonGray.SetGrayState(!flag);
 	}
 
-	public UIProcess CreateShowPanelState(bool _1)
+	public UIProcess CreateShowPanelState(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	private void OnItemUseButtonClicked(int _1)
+	private void OnItemUseButtonClicked(int p1)
 	{
 		if (actionOnItemUseButtonClicked != null)
 		{
-			actionOnItemUseButtonClicked(_1);
+			actionOnItemUseButtonClicked(p1);
 		}
 	}
 }

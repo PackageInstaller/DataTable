@@ -8,9 +8,9 @@ public class SceneObjView : MonoBehaviour
 	{
 	}
 
-	public virtual void SetActive(bool _1)
+	public virtual void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
 	public virtual void ResetView()

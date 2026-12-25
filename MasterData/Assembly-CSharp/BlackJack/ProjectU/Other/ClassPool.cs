@@ -10,8 +10,8 @@ public class ClassPool<T> : ClassPool where T : class
 	{
 	}
 
-	protected ClassPool(Type _1)
-		: base(_1)
+	protected ClassPool(Type p1)
+		: base(p1)
 	{
 	}
 
@@ -22,7 +22,7 @@ public class ClassPool<T> : ClassPool where T : class
 }
 public class ClassPool
 {
-	public delegate void DelegateObject(object _1);
+	public delegate void DelegateObject(object p1);
 
 	protected static int MAX_SPARE_SIZE = 100;
 
@@ -60,9 +60,9 @@ public class ClassPool
 	{
 	}
 
-	public ClassPool(Type _1)
+	public ClassPool(Type p1)
 	{
-		m_classType = _1;
+		m_classType = p1;
 	}
 
 	public object Fetch()
@@ -95,17 +95,17 @@ public class ClassPool
 		return obj;
 	}
 
-	public void Release(object _1, bool _1)
+	public void Release(object p1, bool p2)
 	{
-		if (m_objList.Contains(_1) && !IsReleased(_1))
+		if (m_objList.Contains(p1) && !IsReleased(p1))
 		{
-			if (_1)
+			if (p2)
 			{
-				ReleaseInternal(_1);
+				ReleaseInternal(p1);
 			}
 			else
 			{
-				m_releasingList.Add(_1);
+				m_releasingList.Add(p1);
 			}
 		}
 	}
@@ -117,11 +117,11 @@ public class ClassPool
 		m_releasingList.Clear();
 	}
 
-	public bool IsReleased(object _1)
+	public bool IsReleased(object p1)
 	{
-		if (!m_spareList.Contains(_1))
+		if (!m_spareList.Contains(p1))
 		{
-			return m_releasingList.Contains(_1);
+			return m_releasingList.Contains(p1);
 		}
 		return true;
 	}
@@ -139,18 +139,18 @@ public class ClassPool
 		m_releasingList.Clear();
 	}
 
-	private void ReleaseInternal(object _1)
+	private void ReleaseInternal(object p1)
 	{
-		if (_1 is IClassPoolObj classPoolObj)
+		if (p1 is IClassPoolObj classPoolObj)
 		{
 			classPoolObj.OnRelease();
 		}
 		if (actionOnRelease != null)
 		{
-			actionOnRelease(_1);
+			actionOnRelease(p1);
 		}
-		m_objList.Remove(_1);
-		m_spareList.Add(_1);
+		m_objList.Remove(p1);
+		m_spareList.Add(p1);
 	}
 
 	private object CreateObj()

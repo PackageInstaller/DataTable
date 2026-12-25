@@ -5,9 +5,9 @@ namespace ProjectU.LogicBase.Utility;
 
 public interface IGridEnv<T> where T : IGrid
 {
-	T _0024jzc(int _1, int _1);
+	T _0024eaC(int p1, int p2);
 
-	IEnumerable<T> _0024Jzc();
+	IEnumerable<T> _0024EaC();
 
-	ListPool<T> _0024kzc();
+	ListPool<T> _0024faC();
 }

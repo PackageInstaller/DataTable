@@ -9,9 +9,9 @@ public class AppointSetPreferDailyRewardTimesNetTask : NetWorkTaskBase
 {
 	private GameFunctionType m_functionType;
 
-	public AppointSetPreferDailyRewardTimesNetTask(GameFunctionType _1)
+	public AppointSetPreferDailyRewardTimesNetTask(GameFunctionType p1)
 	{
-		m_functionType = _1;
+		m_functionType = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -39,9 +39,9 @@ public class AppointSetPreferDailyRewardTimesNetTask : NetWorkTaskBase
 		return GameStaticVar.playerContext.SendAppointSetPreferDailyRewardTimesReq(m_functionType);
 	}
 
-	protected void OnAppointSetPreferDailyRewardTimesAck(int _1, GameFunctionType _1)
+	protected void OnAppointSetPreferDailyRewardTimesAck(int p1, GameFunctionType p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -198,20 +198,20 @@ public sealed class ConfigDataMountainModelInfo : IMessage<ConfigDataMountainMod
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMountainModelInfo(ConfigDataMountainModelInfo _1)
+	public ConfigDataMountainModelInfo(ConfigDataMountainModelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TouchType_ = _1.TouchType_;
-		DistroyAfterTouch_ = _1.DistroyAfterTouch_;
-		Height_ = _1.Height_;
-		Depth_ = _1.Depth_;
-		Offset_ = _1.Offset_;
-		RotX_ = _1.RotX_;
-		RotY_ = _1.RotY_;
-		RotZ_ = _1.RotZ_;
-		ResPath_ = _1.ResPath_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TouchType_ = p1.TouchType_;
+		DistroyAfterTouch_ = p1.DistroyAfterTouch_;
+		Height_ = p1.Height_;
+		Depth_ = p1.Depth_;
+		Offset_ = p1.Offset_;
+		RotX_ = p1.RotX_;
+		RotY_ = p1.RotY_;
+		RotZ_ = p1.RotZ_;
+		ResPath_ = p1.ResPath_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -221,63 +221,63 @@ public sealed class ConfigDataMountainModelInfo : IMessage<ConfigDataMountainMod
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMountainModelInfo);
+		return Equals(p1 as ConfigDataMountainModelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMountainModelInfo _1)
+	public bool Equals(ConfigDataMountainModelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TouchType != _1.TouchType)
+		if (TouchType != p1.TouchType)
 		{
 			return false;
 		}
-		if (DistroyAfterTouch != _1.DistroyAfterTouch)
+		if (DistroyAfterTouch != p1.DistroyAfterTouch)
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Height, _1.Height))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Height, p1.Height))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Depth, _1.Depth))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Depth, p1.Depth))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Offset, _1.Offset))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Offset, p1.Offset))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(RotX, _1.RotX))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(RotX, p1.RotX))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(RotY, _1.RotY))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(RotY, p1.RotY))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(RotZ, _1.RotZ))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(RotZ, p1.RotZ))
 		{
 			return false;
 		}
-		if (ResPath != _1.ResPath)
+		if (ResPath != p1.ResPath)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -338,61 +338,61 @@ public sealed class ConfigDataMountainModelInfo : IMessage<ConfigDataMountainMod
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TouchType != MountainTouchMotionType.MountainTouchMotionType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)TouchType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)TouchType);
 		}
 		if (DistroyAfterTouch)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(DistroyAfterTouch);
+			p1.WriteRawTag(32);
+			p1.WriteBool(DistroyAfterTouch);
 		}
 		if (Height != 0f)
 		{
-			_1.WriteRawTag(45);
-			_1.WriteFloat(Height);
+			p1.WriteRawTag(45);
+			p1.WriteFloat(Height);
 		}
 		if (Depth != 0f)
 		{
-			_1.WriteRawTag(53);
-			_1.WriteFloat(Depth);
+			p1.WriteRawTag(53);
+			p1.WriteFloat(Depth);
 		}
 		if (Offset != 0f)
 		{
-			_1.WriteRawTag(61);
-			_1.WriteFloat(Offset);
+			p1.WriteRawTag(61);
+			p1.WriteFloat(Offset);
 		}
 		if (RotX != 0f)
 		{
-			_1.WriteRawTag(69);
-			_1.WriteFloat(RotX);
+			p1.WriteRawTag(69);
+			p1.WriteFloat(RotX);
 		}
 		if (RotY != 0f)
 		{
-			_1.WriteRawTag(77);
-			_1.WriteFloat(RotY);
+			p1.WriteRawTag(77);
+			p1.WriteFloat(RotY);
 		}
 		if (RotZ != 0f)
 		{
-			_1.WriteRawTag(85);
-			_1.WriteFloat(RotZ);
+			p1.WriteRawTag(85);
+			p1.WriteFloat(RotZ);
 		}
 		if (ResPath.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(ResPath);
+			p1.WriteRawTag(90);
+			p1.WriteString(ResPath);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -448,94 +448,94 @@ public sealed class ConfigDataMountainModelInfo : IMessage<ConfigDataMountainMod
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMountainModelInfo _1)
+	public void MergeFrom(ConfigDataMountainModelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.TouchType != MountainTouchMotionType.MountainTouchMotionType_None)
+			if (p1.TouchType != MountainTouchMotionType.MountainTouchMotionType_None)
 			{
-				TouchType = _1.TouchType;
+				TouchType = p1.TouchType;
 			}
-			if (_1.DistroyAfterTouch)
+			if (p1.DistroyAfterTouch)
 			{
-				DistroyAfterTouch = _1.DistroyAfterTouch;
+				DistroyAfterTouch = p1.DistroyAfterTouch;
 			}
-			if (_1.Height != 0f)
+			if (p1.Height != 0f)
 			{
-				Height = _1.Height;
+				Height = p1.Height;
 			}
-			if (_1.Depth != 0f)
+			if (p1.Depth != 0f)
 			{
-				Depth = _1.Depth;
+				Depth = p1.Depth;
 			}
-			if (_1.Offset != 0f)
+			if (p1.Offset != 0f)
 			{
-				Offset = _1.Offset;
+				Offset = p1.Offset;
 			}
-			if (_1.RotX != 0f)
+			if (p1.RotX != 0f)
 			{
-				RotX = _1.RotX;
+				RotX = p1.RotX;
 			}
-			if (_1.RotY != 0f)
+			if (p1.RotY != 0f)
 			{
-				RotY = _1.RotY;
+				RotY = p1.RotY;
 			}
-			if (_1.RotZ != 0f)
+			if (p1.RotZ != 0f)
 			{
-				RotZ = _1.RotZ;
+				RotZ = p1.RotZ;
 			}
-			if (_1.ResPath.Length != 0)
+			if (p1.ResPath.Length != 0)
 			{
-				ResPath = _1.ResPath;
+				ResPath = p1.ResPath;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				TouchType_ = (MountainTouchMotionType)_1.ReadEnum();
+				TouchType_ = (MountainTouchMotionType)p1.ReadEnum();
 				break;
 			case 32u:
-				DistroyAfterTouch = _1.ReadBool();
+				DistroyAfterTouch = p1.ReadBool();
 				break;
 			case 45u:
-				Height = _1.ReadFloat();
+				Height = p1.ReadFloat();
 				break;
 			case 53u:
-				Depth = _1.ReadFloat();
+				Depth = p1.ReadFloat();
 				break;
 			case 61u:
-				Offset = _1.ReadFloat();
+				Offset = p1.ReadFloat();
 				break;
 			case 69u:
-				RotX = _1.ReadFloat();
+				RotX = p1.ReadFloat();
 				break;
 			case 77u:
-				RotY = _1.ReadFloat();
+				RotY = p1.ReadFloat();
 				break;
 			case 85u:
-				RotZ = _1.ReadFloat();
+				RotZ = p1.ReadFloat();
 				break;
 			case 90u:
-				ResPath = string.Intern(_1.ReadString());
+				ResPath = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -71,13 +71,13 @@ public sealed class ProGuildTalentDSInfo : IMessage<ProGuildTalentDSInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildTalentDSInfo(ProGuildTalentDSInfo _1)
+	public ProGuildTalentDSInfo(ProGuildTalentDSInfo p1)
 		: this()
 	{
-		GuildTalentInfo_ = _1.GuildTalentInfo_.Clone();
-		RecommendedTalentID_ = _1.RecommendedTalentID_;
-		Version_ = _1.Version_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GuildTalentInfo_ = p1.GuildTalentInfo_.Clone();
+		RecommendedTalentID_ = p1.RecommendedTalentID_;
+		Version_ = p1.Version_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProGuildTalentDSInfo : IMessage<ProGuildTalentDSInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildTalentDSInfo);
+		return Equals(p1 as ProGuildTalentDSInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildTalentDSInfo _1)
+	public bool Equals(ProGuildTalentDSInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!GuildTalentInfo_.Equals(_1.GuildTalentInfo_))
+		if (!GuildTalentInfo_.Equals(p1.GuildTalentInfo_))
 		{
 			return false;
 		}
-		if (RecommendedTalentID != _1.RecommendedTalentID)
+		if (RecommendedTalentID != p1.RecommendedTalentID)
 		{
 			return false;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProGuildTalentDSInfo : IMessage<ProGuildTalentDSInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		GuildTalentInfo_.WriteTo(_1, _repeated_GuildTalentInfo_codec);
+		GuildTalentInfo_.WriteTo(p1, _repeated_GuildTalentInfo_codec);
 		if (RecommendedTalentID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(RecommendedTalentID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(RecommendedTalentID);
 		}
 		if (Version != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Version);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProGuildTalentDSInfo : IMessage<ProGuildTalentDSInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildTalentDSInfo _1)
+	public void MergeFrom(ProGuildTalentDSInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			GuildTalentInfo_.Add(_1.GuildTalentInfo_);
-			if (_1.RecommendedTalentID != 0)
+			GuildTalentInfo_.Add(p1.GuildTalentInfo_);
+			if (p1.RecommendedTalentID != 0)
 			{
-				RecommendedTalentID = _1.RecommendedTalentID;
+				RecommendedTalentID = p1.RecommendedTalentID;
 			}
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				GuildTalentInfo_.AddEntriesFrom(_1, _repeated_GuildTalentInfo_codec);
+				GuildTalentInfo_.AddEntriesFrom(p1, _repeated_GuildTalentInfo_codec);
 				break;
 			case 16u:
-				RecommendedTalentID = _1.ReadInt32();
+				RecommendedTalentID = p1.ReadInt32();
 				break;
 			case 24u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			}
 		}

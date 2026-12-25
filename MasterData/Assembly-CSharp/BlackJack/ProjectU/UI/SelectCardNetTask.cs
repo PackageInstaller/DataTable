@@ -14,10 +14,10 @@ public class SelectCardNetTask : NetWorkTaskBase
 
 	public event Action<int, int, bool, List<BagItem>, List<BagItem>, List<BagItem>, List<BagItem>> EventOnSelectCardAck;
 
-	public SelectCardNetTask(int _1, bool _1)
+	public SelectCardNetTask(int p1, bool p2)
 	{
-		m_cardPoolId = _1;
-		m_isSingle = _1;
+		m_cardPoolId = p1;
+		m_isSingle = p2;
 		m_autoRetry = false;
 	}
 
@@ -36,13 +36,13 @@ public class SelectCardNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnCardSelectAck(int _1, int _1, bool _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1)
+	private void OnCardSelectAck(int p1, int p2, bool p3, List<BagItem> p4, List<BagItem> p5, List<BagItem> p6, List<BagItem> p7)
 	{
 		Stop();
-		Result = _1;
+		Result = p1;
 		if (EventOnSelectCardAck != null)
 		{
-			EventOnSelectCardAck(_1, _1, _1, _1, _1, _1, _1);
+			EventOnSelectCardAck(p1, p2, p3, p4, p5, p6, p7);
 		}
 	}
 

@@ -28,9 +28,9 @@ public class SouShenCardLibraryLibraryTabUIController : UIControllerBase
 
 	public event Action<SouShenCardType> EventOnButtonClick;
 
-	public void InitTab(SouShenCardType _1)
+	public void InitTab(SouShenCardType p1)
 	{
-		m_cardType = _1;
+		m_cardType = p1;
 		EventOnButtonClick = null;
 		if (m_button != null)
 		{
@@ -39,23 +39,23 @@ public class SouShenCardLibraryLibraryTabUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateTab(SouShenCardType _1, int _1)
+	public void UpdateTab(SouShenCardType p1, int p2)
 	{
-		m_cardNumText.SetTextSafely(_1);
-		m_stateCtrl.SetToUIStateExtra((m_cardType == _1) ? "Select" : "Normal");
+		m_cardNumText.SetTextSafely(p2);
+		m_stateCtrl.SetToUIStateExtra((m_cardType == p1) ? "Select" : "Normal");
 		ENSouShenCardGroupCardType eNCardType = SouShenUIUtility.GetENCardType(m_cardType);
-		List<int> _2 = new List<int>();
-		SouShenCardGroupEditUtil.GetCardIdList(eNCardType, ref _2, ENSouShenCardGroupViewType.Have);
-		bool flag = false;
-		for (int i = 0; i < _2.Count; i++)
+		List<int> p3 = new List<int>();
+		SouShenCardGroupEditUtil.GetCardIdList(eNCardType, ref p3, ENSouShenCardGroupViewType.Have);
+		bool p4 = false;
+		for (int i = 0; i < p3.Count; i++)
 		{
-			if (SouShenCardGroupEditUtil.HaveRedPoint(eNCardType, _2.get_Item(i)))
+			if (SouShenCardGroupEditUtil.HaveRedPoint(eNCardType, p3.get_Item(i)))
 			{
-				flag = true;
+				p4 = true;
 				break;
 			}
 		}
-		m_redMask.SetActiveSafely(flag);
+		m_redMask.SetActiveSafely(p4);
 	}
 
 	private void OnButtonClick()

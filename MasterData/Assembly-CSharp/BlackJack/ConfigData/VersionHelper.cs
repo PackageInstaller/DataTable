@@ -4,9 +4,9 @@ public sealed class VersionHelper
 {
 	private static string Version;
 
-	public static void Init(string _1)
+	public static void Init(string p1)
 	{
-		Version = _1;
+		Version = p1;
 	}
 
 	public static string GetVersion()

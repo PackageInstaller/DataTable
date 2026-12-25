@@ -54,9 +54,9 @@ public class SixXuanXuTalismanListUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateList(IList<int> _1)
+	public void UpdateList(IList<int> p1)
 	{
-		m_talismanIds = _1 ?? m_emptyTalismanIds;
+		m_talismanIds = p1 ?? m_emptyTalismanIds;
 		if (!(m_scrollRect == null))
 		{
 			m_scrollRect.totalCount = m_talismanIds.Count;
@@ -64,9 +64,9 @@ public class SixXuanXuTalismanListUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(StateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(StateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
 	private void InitItemPool()
@@ -90,16 +90,16 @@ public class SixXuanXuTalismanListUIController : UIControllerBase
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!(_1 != "item") && !(_1 == null))
+		if (!(p1 != "item") && !(p2 == null))
 		{
-			SixXuanXuTalismanItemUIController sixXuanXuTalismanItemUIController = _1.GetComponent<SixXuanXuTalismanItemUIController>();
+			SixXuanXuTalismanItemUIController sixXuanXuTalismanItemUIController = p2.GetComponent<SixXuanXuTalismanItemUIController>();
 			if (sixXuanXuTalismanItemUIController == null)
 			{
-				sixXuanXuTalismanItemUIController = GameObjectUtility.AddControllerToGameObject<SixXuanXuTalismanItemUIController>(_1);
+				sixXuanXuTalismanItemUIController = GameObjectUtility.AddControllerToGameObject<SixXuanXuTalismanItemUIController>(p2);
 			}
-			sixXuanXuTalismanItemUIController.Init(sixXuanXuTalismanItemUIController, _1: false);
+			sixXuanXuTalismanItemUIController.Init(sixXuanXuTalismanItemUIController, p2: false);
 			SixXuanXuTalismanItemUIController sixXuanXuTalismanItemUIController2 = sixXuanXuTalismanItemUIController;
 			sixXuanXuTalismanItemUIController2.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Remove(sixXuanXuTalismanItemUIController2.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnItemNeedFill));
 			SixXuanXuTalismanItemUIController sixXuanXuTalismanItemUIController3 = sixXuanXuTalismanItemUIController;
@@ -108,9 +108,9 @@ public class SixXuanXuTalismanListUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		SixXuanXuTalismanItemUIController sixXuanXuTalismanItemUIController = _1 as SixXuanXuTalismanItemUIController;
+		SixXuanXuTalismanItemUIController sixXuanXuTalismanItemUIController = p1 as SixXuanXuTalismanItemUIController;
 		if (!(sixXuanXuTalismanItemUIController == null))
 		{
 			int itemIndex = sixXuanXuTalismanItemUIController.ItemIndex;

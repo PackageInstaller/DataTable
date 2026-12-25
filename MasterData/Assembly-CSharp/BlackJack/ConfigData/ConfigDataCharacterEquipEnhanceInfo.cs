@@ -131,17 +131,17 @@ public sealed class ConfigDataCharacterEquipEnhanceInfo : IMessage<ConfigDataCha
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterEquipEnhanceInfo(ConfigDataCharacterEquipEnhanceInfo _1)
+	public ConfigDataCharacterEquipEnhanceInfo(ConfigDataCharacterEquipEnhanceInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EquipId_ = _1.EquipId_;
-		Section_ = _1.Section_;
-		NeedItems_ = _1.NeedItems_.Clone();
-		MoneyCost_ = _1.MoneyCost_;
-		Properties_ = _1.Properties_.Clone();
-		CharacterLevelLimit_ = _1.CharacterLevelLimit_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EquipId_ = p1.EquipId_;
+		Section_ = p1.Section_;
+		NeedItems_ = p1.NeedItems_.Clone();
+		MoneyCost_ = p1.MoneyCost_;
+		Properties_ = p1.Properties_.Clone();
+		CharacterLevelLimit_ = p1.CharacterLevelLimit_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,51 +151,51 @@ public sealed class ConfigDataCharacterEquipEnhanceInfo : IMessage<ConfigDataCha
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterEquipEnhanceInfo);
+		return Equals(p1 as ConfigDataCharacterEquipEnhanceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterEquipEnhanceInfo _1)
+	public bool Equals(ConfigDataCharacterEquipEnhanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (EquipId != _1.EquipId)
+		if (EquipId != p1.EquipId)
 		{
 			return false;
 		}
-		if (Section != _1.Section)
+		if (Section != p1.Section)
 		{
 			return false;
 		}
-		if (!NeedItems_.Equals(_1.NeedItems_))
+		if (!NeedItems_.Equals(p1.NeedItems_))
 		{
 			return false;
 		}
-		if (MoneyCost != _1.MoneyCost)
+		if (MoneyCost != p1.MoneyCost)
 		{
 			return false;
 		}
-		if (!Properties_.Equals(_1.Properties_))
+		if (!Properties_.Equals(p1.Properties_))
 		{
 			return false;
 		}
-		if (CharacterLevelLimit != _1.CharacterLevelLimit)
+		if (CharacterLevelLimit != p1.CharacterLevelLimit)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,38 +238,38 @@ public sealed class ConfigDataCharacterEquipEnhanceInfo : IMessage<ConfigDataCha
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (EquipId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EquipId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EquipId);
 		}
 		if (Section != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Section);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Section);
 		}
-		NeedItems_.WriteTo(_1, _repeated_NeedItems_codec);
+		NeedItems_.WriteTo(p1, _repeated_NeedItems_codec);
 		if (MoneyCost != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MoneyCost);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MoneyCost);
 		}
-		Properties_.WriteTo(_1, _repeated_Properties_codec);
+		Properties_.WriteTo(p1, _repeated_Properties_codec);
 		if (CharacterLevelLimit != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CharacterLevelLimit);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CharacterLevelLimit);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,28 +307,28 @@ public sealed class ConfigDataCharacterEquipEnhanceInfo : IMessage<ConfigDataCha
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterEquipEnhanceInfo _1)
+	public void MergeFrom(ConfigDataCharacterEquipEnhanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.EquipId != 0)
+		if (p1.EquipId != 0)
 		{
-			EquipId = _1.EquipId;
+			EquipId = p1.EquipId;
 		}
-		if (_1.Section != 0)
+		if (p1.Section != 0)
 		{
-			Section = _1.Section;
+			Section = p1.Section;
 		}
 		if (NeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			NeedItems_ = CommonFields.TempItemInfos;
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 			if (NeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -340,16 +340,16 @@ public sealed class ConfigDataCharacterEquipEnhanceInfo : IMessage<ConfigDataCha
 		}
 		else
 		{
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 		}
-		if (_1.MoneyCost != 0)
+		if (p1.MoneyCost != 0)
 		{
-			MoneyCost = _1.MoneyCost;
+			MoneyCost = p1.MoneyCost;
 		}
 		if (Properties_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			Properties_ = CommonFields.TempCommonPropertyInfos;
-			Properties_.Add(_1.Properties_);
+			Properties_.Add(p1.Properties_);
 			if (Properties_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -361,40 +361,40 @@ public sealed class ConfigDataCharacterEquipEnhanceInfo : IMessage<ConfigDataCha
 		}
 		else
 		{
-			Properties_.Add(_1.Properties_);
+			Properties_.Add(p1.Properties_);
 		}
-		if (_1.CharacterLevelLimit != 0)
+		if (p1.CharacterLevelLimit != 0)
 		{
-			CharacterLevelLimit = _1.CharacterLevelLimit;
+			CharacterLevelLimit = p1.CharacterLevelLimit;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				EquipId = _1.ReadInt32();
+				EquipId = p1.ReadInt32();
 				break;
 			case 32u:
-				Section = _1.ReadInt32();
+				Section = p1.ReadInt32();
 				break;
 			case 42u:
 				if (NeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					NeedItems_ = CommonFields.TempItemInfos;
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 					if (NeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -406,17 +406,17 @@ public sealed class ConfigDataCharacterEquipEnhanceInfo : IMessage<ConfigDataCha
 				}
 				else
 				{
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 				}
 				break;
 			case 48u:
-				MoneyCost = _1.ReadInt32();
+				MoneyCost = p1.ReadInt32();
 				break;
 			case 58u:
 				if (Properties_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					Properties_ = CommonFields.TempCommonPropertyInfos;
-					Properties_.AddEntriesFrom(_1, _repeated_Properties_codec);
+					Properties_.AddEntriesFrom(p1, _repeated_Properties_codec);
 					if (Properties_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -428,11 +428,11 @@ public sealed class ConfigDataCharacterEquipEnhanceInfo : IMessage<ConfigDataCha
 				}
 				else
 				{
-					Properties_.AddEntriesFrom(_1, _repeated_Properties_codec);
+					Properties_.AddEntriesFrom(p1, _repeated_Properties_codec);
 				}
 				break;
 			case 64u:
-				CharacterLevelLimit = _1.ReadInt32();
+				CharacterLevelLimit = p1.ReadInt32();
 				break;
 			}
 		}

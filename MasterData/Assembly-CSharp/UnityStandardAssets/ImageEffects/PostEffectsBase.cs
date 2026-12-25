@@ -19,49 +19,49 @@ public class PostEffectsBase : MonoBehaviour
 
 	protected PostProcessLayer m_postProcessLayer;
 
-	protected Material CheckShaderAndCreateMaterial(Shader _1, Material _1)
+	protected Material CheckShaderAndCreateMaterial(Shader p1, Material p2)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			Debug.LogError("Missing shader in " + ToString());
 			enabled = false;
 			return null;
 		}
-		if (_1.isSupported && (bool)_1 && _1.shader == _1)
+		if (p1.isSupported && (bool)p2 && p2.shader == p1)
 		{
-			return _1;
+			return p2;
 		}
-		if (!_1.isSupported)
+		if (!p1.isSupported)
 		{
 			NotSupported();
-			Debug.LogError("The shader " + _1?.ToString() + " on effect " + ToString() + " is not supported on this platform!");
+			Debug.LogError("The shader " + p1?.ToString() + " on effect " + ToString() + " is not supported on this platform!");
 			return null;
 		}
-		_1 = new Material(_1);
-		m_createdMaterials.Add(_1);
-		_1.hideFlags = HideFlags.DontSave;
-		return _1;
+		p2 = new Material(p1);
+		m_createdMaterials.Add(p2);
+		p2.hideFlags = HideFlags.DontSave;
+		return p2;
 	}
 
-	protected Material CreateMaterial(Shader _1, Material _1)
+	protected Material CreateMaterial(Shader p1, Material p2)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			Debug.Log("Missing shader in " + ToString());
 			return null;
 		}
-		if ((bool)_1 && _1.shader == _1 && _1.isSupported)
+		if ((bool)p2 && p2.shader == p1 && p1.isSupported)
 		{
-			return _1;
+			return p2;
 		}
-		if (!_1.isSupported)
+		if (!p1.isSupported)
 		{
 			return null;
 		}
-		_1 = new Material(_1);
-		m_createdMaterials.Add(_1);
-		_1.hideFlags = HideFlags.DontSave;
-		return _1;
+		p2 = new Material(p1);
+		m_createdMaterials.Add(p2);
+		p2.hideFlags = HideFlags.DontSave;
+		return p2;
 	}
 
 	protected void OnEnable()
@@ -102,7 +102,7 @@ public class PostEffectsBase : MonoBehaviour
 
 	protected bool CheckSupport()
 	{
-		return CheckSupport(_1: false);
+		return CheckSupport(p1: false);
 	}
 
 	public virtual bool CheckResources()
@@ -116,7 +116,7 @@ public class PostEffectsBase : MonoBehaviour
 		CheckResources();
 	}
 
-	protected bool CheckSupport(bool _1)
+	protected bool CheckSupport(bool p1)
 	{
 		m_isSupported = true;
 		m_supportHdrTextures = SystemInfo.SupportsRenderTextureFormat(RenderTextureFormat.ARGBHalf);
@@ -126,25 +126,25 @@ public class PostEffectsBase : MonoBehaviour
 			NotSupported();
 			return false;
 		}
-		if (_1 && !SystemInfo.SupportsRenderTextureFormat(RenderTextureFormat.Depth))
+		if (p1 && !SystemInfo.SupportsRenderTextureFormat(RenderTextureFormat.Depth))
 		{
 			NotSupported();
 			return false;
 		}
-		if (_1)
+		if (p1)
 		{
 			GetComponent<Camera>().depthTextureMode |= DepthTextureMode.Depth;
 		}
 		return true;
 	}
 
-	protected bool CheckSupport(bool _1, bool _1)
+	protected bool CheckSupport(bool p1, bool p2)
 	{
-		if (!CheckSupport(_1))
+		if (!CheckSupport(p1))
 		{
 			return false;
 		}
-		if (_1 && !m_supportHdrTextures)
+		if (p2 && !m_supportHdrTextures)
 		{
 			NotSupported();
 			return false;
@@ -162,10 +162,10 @@ public class PostEffectsBase : MonoBehaviour
 		Debug.LogWarning("The image effect " + ToString() + " has been disabled as it's not supported on the current platform.");
 	}
 
-	public bool CheckShader(Shader _1)
+	public bool CheckShader(Shader p1)
 	{
-		Debug.Log("The shader " + _1?.ToString() + " on effect " + ToString() + " is not part of the Unity 3.2+ effects suite anymore. For best performance and quality, please ensure you are using the latest Standard Assets Image Effects (Pro only) package.");
-		if (!_1.isSupported)
+		Debug.Log("The shader " + p1?.ToString() + " on effect " + ToString() + " is not part of the Unity 3.2+ effects suite anymore. For best performance and quality, please ensure you are using the latest Standard Assets Image Effects (Pro only) package.");
+		if (!p1.isSupported)
 		{
 			NotSupported();
 			return false;
@@ -180,24 +180,24 @@ public class PostEffectsBase : MonoBehaviour
 		m_isSupported = false;
 	}
 
-	protected Object GetObject(string _1)
+	protected Object GetObject(string p1)
 	{
 		if (ResourceManager.Instance != null)
 		{
-			return ResourceManager.Instance.LoadAssetSync<Object>(_1);
+			return ResourceManager.Instance.LoadAssetSync<Object>(p1);
 		}
 		return null;
 	}
 
-	protected void DrawBorder(RenderTexture _1, Material _1)
+	protected void DrawBorder(RenderTexture p1, Material p2)
 	{
-		RenderTexture.active = _1;
+		RenderTexture.active = p1;
 		bool flag = true;
 		GL.PushMatrix();
 		GL.LoadOrtho();
-		for (int i = 0; i < _1.passCount; i++)
+		for (int i = 0; i < p2.passCount; i++)
 		{
-			_1.SetPass(i);
+			p2.SetPass(i);
 			float y;
 			float y2;
 			if (flag)
@@ -210,7 +210,7 @@ public class PostEffectsBase : MonoBehaviour
 				y = 0f;
 				y2 = 1f;
 			}
-			float x = 0f + 1f / ((float)_1.width * 1f);
+			float x = 0f + 1f / ((float)p1.width * 1f);
 			float y3 = 0f;
 			float y4 = 1f;
 			GL.Begin(7);
@@ -222,7 +222,7 @@ public class PostEffectsBase : MonoBehaviour
 			GL.Vertex3(x, y4, 0.1f);
 			GL.TexCoord2(0f, y2);
 			GL.Vertex3(0f, y4, 0.1f);
-			float x2 = 1f - 1f / ((float)_1.width * 1f);
+			float x2 = 1f - 1f / ((float)p1.width * 1f);
 			x = 1f;
 			y3 = 0f;
 			y4 = 1f;
@@ -236,7 +236,7 @@ public class PostEffectsBase : MonoBehaviour
 			GL.Vertex3(x2, y4, 0.1f);
 			x = 1f;
 			y3 = 0f;
-			y4 = 0f + 1f / ((float)_1.height * 1f);
+			y4 = 0f + 1f / ((float)p1.height * 1f);
 			GL.TexCoord2(0f, y);
 			GL.Vertex3(0f, y3, 0.1f);
 			GL.TexCoord2(1f, y);
@@ -246,7 +246,7 @@ public class PostEffectsBase : MonoBehaviour
 			GL.TexCoord2(0f, y2);
 			GL.Vertex3(0f, y4, 0.1f);
 			x = 1f;
-			y3 = 1f - 1f / ((float)_1.height * 1f);
+			y3 = 1f - 1f / ((float)p1.height * 1f);
 			y4 = 1f;
 			GL.TexCoord2(0f, y);
 			GL.Vertex3(0f, y3, 0.1f);

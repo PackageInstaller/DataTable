@@ -9,9 +9,9 @@ public class DailyMissionGetScoreRewardReqNetTask : MissionNetTask
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public DailyMissionGetScoreRewardReqNetTask(List<int> _1)
+	public DailyMissionGetScoreRewardReqNetTask(List<int> p1)
 	{
-		m_scores.AddRange(_1);
+		m_scores.AddRange(p1);
 	}
 
 	protected override bool StartNetWorking()
@@ -31,9 +31,9 @@ public class DailyMissionGetScoreRewardReqNetTask : MissionNetTask
 		m_playerContext.EventOnDailyMissionGetScoreRewardAck -= OnMissionCompletedAllConfirmAck;
 	}
 
-	private void OnMissionCompletedAllConfirmAck(int _1, List<int> _1, List<BagItem> _1)
+	private void OnMissionCompletedAllConfirmAck(int p1, List<int> p2, List<BagItem> p3)
 	{
-		Rewards = _1;
-		OnMessageAck(_1);
+		Rewards = p3;
+		OnMessageAck(p1);
 	}
 }

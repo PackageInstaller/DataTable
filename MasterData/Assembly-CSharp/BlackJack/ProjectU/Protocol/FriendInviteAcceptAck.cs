@@ -88,14 +88,14 @@ public sealed class FriendInviteAcceptAck : IMessage<FriendInviteAcceptAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public FriendInviteAcceptAck(FriendInviteAcceptAck _1)
+	public FriendInviteAcceptAck(FriendInviteAcceptAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		Req_ = ((_1.Req_ != null) ? _1.Req_.Clone() : null);
-		AcceptedUsers_ = _1.AcceptedUsers_.Clone();
-		FailedUser_ = ((_1.FailedUser_ != null) ? _1.FailedUser_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		Req_ = ((p1.Req_ != null) ? p1.Req_.Clone() : null);
+		AcceptedUsers_ = p1.AcceptedUsers_.Clone();
+		FailedUser_ = ((p1.FailedUser_ != null) ? p1.FailedUser_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class FriendInviteAcceptAck : IMessage<FriendInviteAcceptAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FriendInviteAcceptAck);
+		return Equals(p1 as FriendInviteAcceptAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FriendInviteAcceptAck _1)
+	public bool Equals(FriendInviteAcceptAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!object.Equals(Req, _1.Req))
+		if (!object.Equals(Req, p1.Req))
 		{
 			return false;
 		}
-		if (!AcceptedUsers_.Equals(_1.AcceptedUsers_))
+		if (!AcceptedUsers_.Equals(p1.AcceptedUsers_))
 		{
 			return false;
 		}
-		if (!object.Equals(FailedUser, _1.FailedUser))
+		if (!object.Equals(FailedUser, p1.FailedUser))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class FriendInviteAcceptAck : IMessage<FriendInviteAcceptAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (Req_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(Req);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(Req);
 		}
-		AcceptedUsers_.WriteTo(_1, _repeated_AcceptedUsers_codec);
+		AcceptedUsers_.WriteTo(p1, _repeated_AcceptedUsers_codec);
 		if (FailedUser_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(FailedUser);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(FailedUser);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,66 +220,66 @@ public sealed class FriendInviteAcceptAck : IMessage<FriendInviteAcceptAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FriendInviteAcceptAck _1)
+	public void MergeFrom(FriendInviteAcceptAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.Req_ != null)
+		if (p1.Req_ != null)
 		{
 			if (Req_ == null)
 			{
 				Req_ = new FriendInviteAcceptReq();
 			}
-			Req.MergeFrom(_1.Req);
+			Req.MergeFrom(p1.Req);
 		}
-		AcceptedUsers_.Add(_1.AcceptedUsers_);
-		if (_1.FailedUser_ != null)
+		AcceptedUsers_.Add(p1.AcceptedUsers_);
+		if (p1.FailedUser_ != null)
 		{
 			if (FailedUser_ == null)
 			{
 				FailedUser_ = new ProUserSummary();
 			}
-			FailedUser.MergeFrom(_1.FailedUser);
+			FailedUser.MergeFrom(p1.FailedUser);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
 				if (Req_ == null)
 				{
 					Req_ = new FriendInviteAcceptReq();
 				}
-				_1.ReadMessage(Req_);
+				p1.ReadMessage(Req_);
 				break;
 			case 26u:
-				AcceptedUsers_.AddEntriesFrom(_1, _repeated_AcceptedUsers_codec);
+				AcceptedUsers_.AddEntriesFrom(p1, _repeated_AcceptedUsers_codec);
 				break;
 			case 34u:
 				if (FailedUser_ == null)
 				{
 					FailedUser_ = new ProUserSummary();
 				}
-				_1.ReadMessage(FailedUser_);
+				p1.ReadMessage(FailedUser_);
 				break;
 			}
 		}

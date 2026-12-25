@@ -35,9 +35,9 @@ public class ULRCollectMainUIController : UIControllerBase
 	[AutoBind("./ResetButton", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_resetButton;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
 	public void UpdatePanel()
@@ -46,9 +46,9 @@ public class ULRCollectMainUIController : UIControllerBase
 		UpdateTitlePos(0f);
 	}
 
-	public void SetBelongTask(ULRCollectMainUITask _1)
+	public void SetBelongTask(ULRCollectMainUITask p1)
 	{
-		m_uiTask = _1;
+		m_uiTask = p1;
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -66,7 +66,7 @@ public class ULRCollectMainUIController : UIControllerBase
 			}
 		};
 		m_hudObjPool.CreatePools();
-		m_textGroup.SetActiveSafely(_1: false);
+		m_textGroup.SetActiveSafely(p2: false);
 	}
 
 	public void ClearTitle()
@@ -99,20 +99,20 @@ public class ULRCollectMainUIController : UIControllerBase
 			{
 				uLRCollectMainItemUICtrl = GameObjectUtility.AddControllerToGameObject<ULRCollectMainItemUICtrl>(objectFromPool);
 			}
-			bool flag = true;
+			bool p = true;
 			if (slotActor.m_slotSetting.m_type == ULRBoxPosIndex.ULRBoxPosIndex_HeadPorite)
 			{
-				flag = ULRCollectUtils.IsFrameUnlock(m_uiTask.m_boxInfo);
+				p = ULRCollectUtils.IsFrameUnlock(m_uiTask.m_boxInfo);
 			}
 			else
 			{
 				ConfigDataULRBoxCardInfo configDataULRBoxCardInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxCardInfo(slotActor.m_slotSetting.P1);
 				if (configDataULRBoxCardInfo != null)
 				{
-					flag = GameStaticVar.gamePlayer._0024aPD(configDataULRBoxCardInfo.UnlockConds, out var _);
+					p = GameStaticVar.gamePlayer._0024cQD(configDataULRBoxCardInfo.UnlockConds, out var _);
 				}
 			}
-			uLRCollectMainItemUICtrl.ShowItem(slotActor.m_slotSetting, m_uiTask.m_boxInfo, flag);
+			uLRCollectMainItemUICtrl.ShowItem(slotActor.m_slotSetting, m_uiTask.m_boxInfo, p);
 			m_titleCtrls.Add(uLRCollectMainItemUICtrl);
 		}
 	}
@@ -122,7 +122,7 @@ public class ULRCollectMainUIController : UIControllerBase
 		UpdateTitlePos(Time.deltaTime);
 	}
 
-	public void UpdateTitlePos(float _1)
+	public void UpdateTitlePos(float p1)
 	{
 		if (m_uiTask == null || m_uiTask.SceneController() == null || m_uiTask.SceneController().CampCamera == null)
 		{
@@ -133,7 +133,7 @@ public class ULRCollectMainUIController : UIControllerBase
 		{
 			if (!(titleCtrl.m_slot == null))
 			{
-				titleCtrl.UpdateItemPos(_1, campCamera, titleCtrl.m_slot.HudRoot(), 0f);
+				titleCtrl.UpdateItemPos(p1, campCamera, titleCtrl.m_slot.HudRoot(), 0f);
 			}
 		}
 	}

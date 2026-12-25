@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class BotGameAidBattleInfo
 {
 	[CompilerGenerated]
-	private string _0024qbA;
+	private string _0024iBA;
 
 	[CompilerGenerated]
-	private CharInstanceInfo _0024QbA;
+	private CharInstanceInfo _0024IBA;
 
 	[CompilerGenerated]
-	private bool _0024rbA;
+	private bool _0024jBA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024qbA;
+			return _0024iBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qbA = value;
+			_0024iBA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class BotGameAidBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QbA;
+			return _0024IBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QbA = value;
+			_0024IBA = value;
 		}
 	}
 
@@ -46,46 +46,46 @@ public class BotGameAidBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rbA;
+			return _0024jBA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rbA = value;
+			_0024jBA = value;
 		}
 	}
 
-	public static bool _0024aFb(string _1, out string _1, out int _1)
+	public static bool _0024ggb(string p1, out string p2, out int p3)
 	{
-		_1 = "";
-		_1 = 0;
-		if (string.IsNullOrEmpty(_1))
+		p2 = "";
+		p3 = 0;
+		if (string.IsNullOrEmpty(p1))
 		{
 			return false;
 		}
-		string[] array = _1.Split('_');
+		string[] array = p1.Split('_');
 		if (array.Length != 2)
 		{
 			return false;
 		}
-		_1 = array[0];
-		if (string.IsNullOrEmpty(_1))
+		p2 = array[0];
+		if (string.IsNullOrEmpty(p2))
 		{
 			return false;
 		}
-		if (!int.TryParse(array[1], out _1) || _1 <= 0)
+		if (!int.TryParse(array[1], out p3) || p3 <= 0)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public string _0024AFb()
+	public string _0024Ggb()
 	{
-		return $"{UserId}_{_0024bFb()}";
+		return $"{UserId}_{_0024hgb()}";
 	}
 
-	public int _0024bFb()
+	public int _0024hgb()
 	{
 		return CharInfo.m_charId;
 	}

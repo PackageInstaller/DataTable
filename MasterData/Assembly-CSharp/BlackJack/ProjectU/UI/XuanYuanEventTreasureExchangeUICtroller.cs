@@ -63,28 +63,28 @@ public class XuanYuanEventTreasureExchangeUICtroller : UIControllerBase
 	[AutoBind("./Detail/LeftPanel/TitleGroup/NameText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_itemName;
 
-	public void Show(int _1, int _1, int _1)
+	public void Show(int p1, int p2, int p3)
 	{
 		gameObject.SetActive(value: true);
 		m_stateCtrl.SetToUIStateExtra("Show");
 		m_rightCtrl.SetToUIStateExtra("ItemDesc");
 		m_itemCtrl.SetToUIStateExtra("Have");
-		m_hideGroup1.SetActiveSafely(_1: false);
-		m_hideGroup2.SetActiveSafely(_1: false);
-		m_treasureId = _1;
-		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(_1) : null);
+		m_hideGroup1.SetActiveSafely(p2: false);
+		m_hideGroup2.SetActiveSafely(p2: false);
+		m_treasureId = p3;
+		IClimbTowerGame climbTowerGame = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024GpD(p1) : null);
 		ConfigDataClimbTowerTreasureCardItemInfo configDataClimbTowerTreasureCardItemInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardItemInfo(m_treasureId);
 		ConfigDataClimbTowerTreasureCardInfo configDataClimbTowerTreasureCardInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardInfo(configDataClimbTowerTreasureCardItemInfo.TreasureCardId);
-		int num = configDataClimbTowerTreasureCardItemInfo.NormalPrice;
+		int p4 = configDataClimbTowerTreasureCardItemInfo.NormalPrice;
 		if (climbTowerGame != null)
 		{
-			num = ClimbTowerDifficultyHelper._0024LGb(climbTowerGame.GetDifficulty(), _1, num);
+			p4 = ClimbTowerDifficultyHelper._0024Rhb(climbTowerGame.GetDifficulty(), p2, p4);
 		}
 		Text moneyTxt = m_moneyTxt;
-		string text = (m_moneyGreyTxt.text = num.ToString());
+		string text = (m_moneyGreyTxt.text = p4.ToString());
 		moneyTxt.text = text;
-		m_itemDescTxt.text = ConfigDataUtils._0024MGb(configDataClimbTowerTreasureCardItemInfo.DescriptionStrKey);
-		m_itemName.text = ConfigDataUtils._0024MGb(configDataClimbTowerTreasureCardItemInfo.NameStrKey);
+		m_itemDescTxt.text = ConfigDataUtils._0024Shb(configDataClimbTowerTreasureCardItemInfo.DescriptionStrKey);
+		m_itemName.text = ConfigDataUtils._0024Shb(configDataClimbTowerTreasureCardItemInfo.NameStrKey);
 		m_itemCount.text = "1";
 		m_itemIcon.sprite = AssetUtility.GetSprite(configDataClimbTowerTreasureCardInfo.Icon);
 		m_haveTxt.text = ((climbTowerGame != null) ? climbTowerGame.GetGameTreasureCardCount(m_treasureId).ToString() : "0");

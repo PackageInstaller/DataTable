@@ -61,12 +61,12 @@ public sealed class GuildMemberQuitNtf : IMessage<GuildMemberQuitNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public GuildMemberQuitNtf(GuildMemberQuitNtf _1)
+	public GuildMemberQuitNtf(GuildMemberQuitNtf p1)
 		: this()
 	{
-		QuitUserId_ = _1.QuitUserId_;
-		ReasonType_ = _1.ReasonType_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		QuitUserId_ = p1.QuitUserId_;
+		ReasonType_ = p1.ReasonType_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class GuildMemberQuitNtf : IMessage<GuildMemberQuitNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildMemberQuitNtf);
+		return Equals(p1 as GuildMemberQuitNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildMemberQuitNtf _1)
+	public bool Equals(GuildMemberQuitNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (QuitUserId != _1.QuitUserId)
+		if (QuitUserId != p1.QuitUserId)
 		{
 			return false;
 		}
-		if (ReasonType != _1.ReasonType)
+		if (ReasonType != p1.ReasonType)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class GuildMemberQuitNtf : IMessage<GuildMemberQuitNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (QuitUserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(QuitUserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(QuitUserId);
 		}
 		if (ReasonType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ReasonType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ReasonType);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class GuildMemberQuitNtf : IMessage<GuildMemberQuitNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildMemberQuitNtf _1)
+	public void MergeFrom(GuildMemberQuitNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.QuitUserId.Length != 0)
+			if (p1.QuitUserId.Length != 0)
 			{
-				QuitUserId = _1.QuitUserId;
+				QuitUserId = p1.QuitUserId;
 			}
-			if (_1.ReasonType != 0)
+			if (p1.ReasonType != 0)
 			{
-				ReasonType = _1.ReasonType;
+				ReasonType = p1.ReasonType;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				QuitUserId = _1.ReadString();
+				QuitUserId = p1.ReadString();
 				break;
 			case 16u:
-				ReasonType = _1.ReadInt32();
+				ReasonType = p1.ReadInt32();
 				break;
 			}
 		}

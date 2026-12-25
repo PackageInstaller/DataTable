@@ -9,9 +9,9 @@ public class StoreSendGetRandomStoreNetTask : NetWorkTaskBase
 {
 	private StoreId m_StoreId;
 
-	public StoreSendGetRandomStoreNetTask(StoreId _1)
+	public StoreSendGetRandomStoreNetTask(StoreId p1)
 	{
-		m_StoreId = _1;
+		m_StoreId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -29,9 +29,9 @@ public class StoreSendGetRandomStoreNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnRandStoreGetAck(int _1, RandomStore _1)
+	private void OnRandStoreGetAck(int p1, RandomStore p2)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

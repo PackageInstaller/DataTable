@@ -52,42 +52,42 @@ public class SouShenCardDetailUIController : UIControllerBase
 		SouShenCardDetailPanelUIController cardDetailPanelCtrl = m_cardDetailPanelCtrl;
 		cardDetailPanelCtrl.EventOnSkillClick = (Action<int, SkillTypeEnum>)Delegate.Combine(cardDetailPanelCtrl.EventOnSkillClick, new Action<int, SkillTypeEnum>(OnSkillClick));
 		m_cardDetailPanelCtrl.EventOnContentLinkTextClick += OnContentLinkTextClick;
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodSkillDescUIPrefab.prefab"), base.gameObject.transform);
-		m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardSkillDetailUIController>(gameObject);
-		m_skillDescCtrl.SetActiveSafely(_1: false);
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodSkillDescUIPrefab.prefab"), gameObject.transform);
+		m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardSkillDetailUIController>(p);
+		m_skillDescCtrl.SetActiveSafely(p2: false);
 	}
 
-	public void ShowSkillDesc(int _1, SkillTypeEnum _1, bool _1)
+	public void ShowSkillDesc(int p1, SkillTypeEnum p2, bool p3)
 	{
-		m_skillDescCtrl.ShowSkillDesc(_1, _1, _1);
+		m_skillDescCtrl.ShowSkillDesc(p1, p2, p3);
 	}
 
-	public void ShowBufDesc(int _1)
+	public void ShowBufDesc(int p1)
 	{
-		m_skillDescCtrl.ShowSingleBufDesc(_1);
+		m_skillDescCtrl.ShowSingleBufDesc(p1);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1, bool _1 = false)
+	public UIProcess GetShowOrCloseUIProcess(bool p1, bool p2 = false)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, (!_1) ? (_1 ? "CloseLeft" : "Close") : (_1 ? "ShowLeft" : "Show"), false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, (!p1) ? (p2 ? "CloseLeft" : "Close") : (p2 ? "ShowLeft" : "Show"), p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1, int _1, StaticActor _1, SouShenCharacterCard _1, bool _1)
+	public void UpdatePanel(int p1, int p2, StaticActor p3, SouShenCharacterCard p4, bool p5)
 	{
-		m_groupId = _1;
-		m_cardId = _1;
-		m_cardDetailPanelCtrl.UpdatePanel(_1, _1, _1, _1, _1);
-		m_getPathPanelCtrl.UpdatePanel(_1);
+		m_groupId = p1;
+		m_cardId = p2;
+		m_cardDetailPanelCtrl.UpdatePanel(p1, p2, p3, p4, p5);
+		m_getPathPanelCtrl.UpdatePanel(p2);
 	}
 
-	public void AttachCardItem(int _1)
+	public void AttachCardItem(int p1)
 	{
 		SouShenCardItemUIController souShenCardItemUIController = m_cardDummy.GetComponentInChildren<SouShenCardItemUIController>(includeInactive: true);
 		if (souShenCardItemUIController == null)
 		{
 			souShenCardItemUIController = GameObjectUtility.AddControllerToGameObject<SouShenCardItemUIController>(GameObjectInstanteUtil.Instantiate(SouShenCardItemUIController.GetCardGameObject(), m_cardDummy.transform));
 		}
-		souShenCardItemUIController.UpdateItem(0, _1, true, 1, false, false);
+		souShenCardItemUIController.UpdateItem(0, p1, p3: true, 1, p5: false, p6: false);
 		souShenCardItemUIController.ShowCardSelf();
 	}
 
@@ -96,23 +96,23 @@ public class SouShenCardDetailUIController : UIControllerBase
 		SouShenCardItemUIController componentInChildren = m_cardDummy.GetComponentInChildren<SouShenCardItemUIController>();
 		if (componentInChildren != null)
 		{
-			componentInChildren.SetActiveSafely(_1: false);
+			componentInChildren.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnSkillClick(int _1, SkillTypeEnum _1)
+	private void OnSkillClick(int p1, SkillTypeEnum p2)
 	{
 		if (EventOnSkillClick != null)
 		{
-			EventOnSkillClick(_1, _1);
+			EventOnSkillClick(p1, p2);
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
 		if (EventOnContentLinkTextClick != null)
 		{
-			EventOnContentLinkTextClick(_1, _1);
+			EventOnContentLinkTextClick(p1, p2);
 		}
 	}
 }

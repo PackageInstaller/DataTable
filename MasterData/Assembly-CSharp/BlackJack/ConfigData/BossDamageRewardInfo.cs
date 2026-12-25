@@ -78,13 +78,13 @@ public sealed class BossDamageRewardInfo : IMessage<BossDamageRewardInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public BossDamageRewardInfo(BossDamageRewardInfo _1)
+	public BossDamageRewardInfo(BossDamageRewardInfo p1)
 		: this()
 	{
-		Damage_ = _1.Damage_;
-		DropId_ = _1.DropId_;
-		Rarity_ = _1.Rarity_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Damage_ = p1.Damage_;
+		DropId_ = p1.DropId_;
+		Rarity_ = p1.Rarity_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class BossDamageRewardInfo : IMessage<BossDamageRewardInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BossDamageRewardInfo);
+		return Equals(p1 as BossDamageRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BossDamageRewardInfo _1)
+	public bool Equals(BossDamageRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Damage != _1.Damage)
+		if (Damage != p1.Damage)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class BossDamageRewardInfo : IMessage<BossDamageRewardInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Damage != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Damage);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Damage);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(DropId);
 		}
 		if (Rarity != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Rarity);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Rarity);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class BossDamageRewardInfo : IMessage<BossDamageRewardInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BossDamageRewardInfo _1)
+	public void MergeFrom(BossDamageRewardInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Damage != 0)
+			if (p1.Damage != 0)
 			{
-				Damage = _1.Damage;
+				Damage = p1.Damage;
 			}
-			if (_1.DropId != 0)
+			if (p1.DropId != 0)
 			{
-				DropId = _1.DropId;
+				DropId = p1.DropId;
 			}
-			if (_1.Rarity != 0)
+			if (p1.Rarity != 0)
 			{
-				Rarity = _1.Rarity;
+				Rarity = p1.Rarity;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Damage = _1.ReadInt32();
+				Damage = p1.ReadInt32();
 				break;
 			case 16u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			case 24u:
-				Rarity = _1.ReadInt32();
+				Rarity = p1.ReadInt32();
 				break;
 			}
 		}

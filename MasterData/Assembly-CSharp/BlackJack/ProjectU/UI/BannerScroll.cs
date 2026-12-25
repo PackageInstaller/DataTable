@@ -36,29 +36,29 @@ public class BannerScroll : ScrollRect
 	{
 	}
 
-	public override void OnDrag(PointerEventData _1)
+	public override void OnDrag(PointerEventData p1)
 	{
-		base.OnDrag(_1);
+		base.OnDrag(p1);
 		UpdateAllBannerCtrlUpdate((horizontalNormalizedPosition > m_lastNormalizeValue) ? m_fDefBias : (0f - m_fDefBias));
 	}
 
-	public override void OnBeginDrag(PointerEventData _1)
+	public override void OnBeginDrag(PointerEventData p1)
 	{
-		base.OnBeginDrag(_1);
+		base.OnBeginDrag(p1);
 		if (onBeginDrag != null)
 		{
 			onBeginDrag();
 		}
 	}
 
-	public override void OnEndDrag(PointerEventData _1)
+	public override void OnEndDrag(PointerEventData p1)
 	{
-		base.OnEndDrag(_1);
+		base.OnEndDrag(p1);
 		if (onEndDrag != null)
 		{
 			onEndDrag();
 		}
-		float num = _1.delta.x / Time.deltaTime;
+		float num = p1.delta.x / Time.deltaTime;
 		Debug.Log("DragE Spd" + num);
 		if (Mathf.Abs((0f - num) * 0.005f) > m_fDefBias)
 		{
@@ -67,9 +67,9 @@ public class BannerScroll : ScrollRect
 		MoveCurBannerToCenter();
 	}
 
-	public void InitializeBanner(List<BaseBannerUICtrl> _1)
+	public void InitializeBanner(List<BaseBannerUICtrl> p1)
 	{
-		m_ctrlList = _1;
+		m_ctrlList = p1;
 		if (m_ctrlList.Count > 0)
 		{
 			m_curCtrl = m_ctrlList.get_Item(0);
@@ -78,8 +78,8 @@ public class BannerScroll : ScrollRect
 		{
 			m_curCtrl = null;
 		}
-		horizontal = _1.Count > 1;
-		gameObject.SetActiveSafely(_1: true);
+		horizontal = p1.Count > 1;
+		gameObject.SetActiveSafely(p2: true);
 		for (int i = 0; i < m_ctrlList.Count; i++)
 		{
 			m_ctrlList.get_Item(i).Init(i);
@@ -111,16 +111,16 @@ public class BannerScroll : ScrollRect
 		float lastNormalizeValue = (horizontalNormalizedPosition = 0f);
 		bannerScroll.m_lastNormalizeValue = lastNormalizeValue;
 		yield return 1;
-		UpdateAllBannerCtrl(0f, _1: true);
+		UpdateAllBannerCtrl(0f, p2: true);
 		MoveCurBannerToCenter();
 		yield return 1;
 		m_bInit = true;
 	}
 
-	public void FocusToBanner(BaseBannerUICtrl _1)
+	public void FocusToBanner(BaseBannerUICtrl p1)
 	{
-		float value = BannerPos(_1);
-		m_curCtrl = _1;
+		float value = BannerPos(p1);
+		m_curCtrl = p1;
 		DOTween.To(() => horizontalNormalizedPosition, (float num) =>
 		{
 			horizontalNormalizedPosition = num;
@@ -130,9 +130,9 @@ public class BannerScroll : ScrollRect
 		});
 	}
 
-	private float BannerPos(BaseBannerUICtrl _1)
+	private float BannerPos(BaseBannerUICtrl p1)
 	{
-		int num = Mathf.Max(0, m_ctrlList.IndexOf(_1));
+		int num = Mathf.Max(0, m_ctrlList.IndexOf(p1));
 		if (m_ctrlList.Count <= 1)
 		{
 			return 0f;
@@ -148,9 +148,9 @@ public class BannerScroll : ScrollRect
 			m_curCtrl.OnLostFocus();
 		}
 		m_curCtrl = m_nextCtrl;
-		DOTween.To(() => horizontalNormalizedPosition, (float num) =>
+		DOTween.To(() => horizontalNormalizedPosition, (float p1) =>
 		{
-			horizontalNormalizedPosition = num;
+			horizontalNormalizedPosition = p1;
 		}, Mathf.Clamp01(value), 0.4f).OnComplete(() =>
 		{
 			m_bWaitFocus = true;
@@ -180,19 +180,19 @@ public class BannerScroll : ScrollRect
 		}
 	}
 
-	private void UpdateAllBannerCtrlUpdate(float _1)
+	private void UpdateAllBannerCtrlUpdate(float p1)
 	{
-		UpdateAllBannerCtrl(_1);
+		UpdateAllBannerCtrl(p1);
 		m_lastNormalizeValue = horizontalNormalizedPosition;
 	}
 
-	public void UpdateAllBannerCtrl(float _1 = 0f, bool _1 = false)
+	public void UpdateAllBannerCtrl(float p1 = 0f, bool p2 = false)
 	{
 		if (m_ctrlList == null)
 		{
 			return;
 		}
-		_1 = Mathf.Clamp(_1, -0.5f, 0.5f);
+		p1 = Mathf.Clamp(p1, -0.5f, 0.5f);
 		BaseBannerUICtrl baseBannerUICtrl = null;
 		RectTransform obj = content.transform as RectTransform;
 		float width = (transform as RectTransform).rect.width;
@@ -200,7 +200,7 @@ public class BannerScroll : ScrollRect
 		float num2 = horizontalNormalizedPosition * num;
 		float num3 = 0f;
 		float num4 = float.MaxValue;
-		float num5 = width * (0.5f + _1) + num2;
+		float num5 = width * (0.5f + p1) + num2;
 		for (int i = 0; i < m_ctrlList.Count; i++)
 		{
 			float num6 = num3;
@@ -208,8 +208,8 @@ public class BannerScroll : ScrollRect
 			_ = m_ctrlList.get_Item(i).Width;
 			float num8 = num2 + width;
 			float num9 = num2;
-			float num10 = ((num6 + num7) * 0.5f - num9) / (num8 - num9);
-			m_ctrlList.get_Item(i).SetAnimationFactor(num10, _1);
+			float p3 = ((num6 + num7) * 0.5f - num9) / (num8 - num9);
+			m_ctrlList.get_Item(i).SetAnimationFactor(p3, p2);
 			float value = (num6 + num7) * 0.5f - num5;
 			num3 += m_ctrlList.get_Item(i).Width;
 			if (Math.Abs(value) < num4)

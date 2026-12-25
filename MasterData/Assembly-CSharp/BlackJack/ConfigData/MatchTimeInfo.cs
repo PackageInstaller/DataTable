@@ -32,7 +32,7 @@ public sealed class MatchTimeInfo : IMessage<MatchTimeInfo>, IMessage, IEquatabl
 	public static MessageParser<MatchTimeInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(146);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(149);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -95,14 +95,14 @@ public sealed class MatchTimeInfo : IMessage<MatchTimeInfo>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public MatchTimeInfo(MatchTimeInfo _1)
+	public MatchTimeInfo(MatchTimeInfo p1)
 		: this()
 	{
-		BeginWeekDay_ = _1.BeginWeekDay_;
-		BeginTime_ = _1.BeginTime_;
-		EndWeekDay_ = _1.EndWeekDay_;
-		EndTime_ = _1.EndTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BeginWeekDay_ = p1.BeginWeekDay_;
+		BeginTime_ = p1.BeginTime_;
+		EndWeekDay_ = p1.EndWeekDay_;
+		EndTime_ = p1.EndTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class MatchTimeInfo : IMessage<MatchTimeInfo>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as MatchTimeInfo);
+		return Equals(p1 as MatchTimeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(MatchTimeInfo _1)
+	public bool Equals(MatchTimeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (BeginWeekDay != _1.BeginWeekDay)
+		if (BeginWeekDay != p1.BeginWeekDay)
 		{
 			return false;
 		}
-		if (BeginTime != _1.BeginTime)
+		if (BeginTime != p1.BeginTime)
 		{
 			return false;
 		}
-		if (EndWeekDay != _1.EndWeekDay)
+		if (EndWeekDay != p1.EndWeekDay)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class MatchTimeInfo : IMessage<MatchTimeInfo>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BeginWeekDay != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(BeginWeekDay);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(BeginWeekDay);
 		}
 		if (BeginTime != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BeginTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BeginTime);
 		}
 		if (EndWeekDay != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EndWeekDay);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EndWeekDay);
 		}
 		if (EndTime != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(EndTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(EndTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class MatchTimeInfo : IMessage<MatchTimeInfo>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(MatchTimeInfo _1)
+	public void MergeFrom(MatchTimeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.BeginWeekDay != 0)
+			if (p1.BeginWeekDay != 0)
 			{
-				BeginWeekDay = _1.BeginWeekDay;
+				BeginWeekDay = p1.BeginWeekDay;
 			}
-			if (_1.BeginTime != 0)
+			if (p1.BeginTime != 0)
 			{
-				BeginTime = _1.BeginTime;
+				BeginTime = p1.BeginTime;
 			}
-			if (_1.EndWeekDay != 0)
+			if (p1.EndWeekDay != 0)
 			{
-				EndWeekDay = _1.EndWeekDay;
+				EndWeekDay = p1.EndWeekDay;
 			}
-			if (_1.EndTime != 0)
+			if (p1.EndTime != 0)
 			{
-				EndTime = _1.EndTime;
+				EndTime = p1.EndTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				BeginWeekDay = _1.ReadInt32();
+				BeginWeekDay = p1.ReadInt32();
 				break;
 			case 16u:
-				BeginTime = _1.ReadInt32();
+				BeginTime = p1.ReadInt32();
 				break;
 			case 24u:
-				EndWeekDay = _1.ReadInt32();
+				EndWeekDay = p1.ReadInt32();
 				break;
 			case 32u:
-				EndTime = _1.ReadInt32();
+				EndTime = p1.ReadInt32();
 				break;
 			}
 		}

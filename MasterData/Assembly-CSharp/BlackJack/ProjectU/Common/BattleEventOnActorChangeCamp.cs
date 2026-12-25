@@ -8,11 +8,11 @@ public class BattleEventOnActorChangeCamp : BattleEvent
 
 	public BattleCamp OldCamp => (BattleCamp)m_params[2];
 
-	public BattleEventOnActorChangeCamp(BattleActorBase _1, BattleCamp _1, BattleCamp _1)
+	public BattleEventOnActorChangeCamp(BattleActorBase p1, BattleCamp p2, BattleCamp p3)
 	{
 		m_type = BattleEventType.BattleEventType_OnActorChangeCamp;
-		m_params[0] = _1;
-		m_params[1] = (int)_1;
-		m_params[2] = (int)_1;
+		m_params[0] = p1;
+		m_params[1] = (int)p2;
+		m_params[2] = (int)p3;
 	}
 }

@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Common.Components.Base;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ImmediateChooseUITask(string _1) : UITask(typeof(ImmediateChooseUITask).Name)
+public sealed class ImmediateChooseUITask(string p1) : UITask(typeof(ImmediateChooseUITask).Name)
 {
 	private ImmediateChooseUIController m_mainCtrl;
 
@@ -36,11 +36,11 @@ public sealed class ImmediateChooseUITask(string _1) : UITask(typeof(ImmediateCh
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ImmediateChooseUITask StartTask(UIIntent _1, int _1)
+	public static ImmediateChooseUITask StartTask(UIIntent p1, int p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ImmediateChooseUITask).Name);
-		uIIntentReturnable.SetParam("CharId", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is ImmediateChooseUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(ImmediateChooseUITask).Name);
+		uIIntentReturnable.SetParam("CharId", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is ImmediateChooseUITask result))
 		{
 			Debug.LogError("start ImmediateChooseUITask error! ");
 			return null;
@@ -48,9 +48,9 @@ public sealed class ImmediateChooseUITask(string _1) : UITask(typeof(ImmediateCh
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -63,9 +63,9 @@ public sealed class ImmediateChooseUITask(string _1) : UITask(typeof(ImmediateCh
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -108,10 +108,10 @@ public sealed class ImmediateChooseUITask(string _1) : UITask(typeof(ImmediateCh
 		}
 	}
 
-	private void MainCtrlOnEventOnLookAt(StaticActor _1, BagItem _1)
+	private void MainCtrlOnEventOnLookAt(StaticActor p1, BagItem p2)
 	{
 		Pause();
-		ImmediateDetailUITask.StartTask(_1, _1, null);
+		ImmediateDetailUITask.StartTask(p1, p2, null);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -123,7 +123,7 @@ public sealed class ImmediateChooseUITask(string _1) : UITask(typeof(ImmediateCh
 		}
 	}
 
-	private void ImmediateChooseUIController_OnClose(UIControllerBase _1)
+	private void ImmediateChooseUIController_OnClose(UIControllerBase p1)
 	{
 		Pause();
 	}
@@ -135,7 +135,7 @@ public sealed class ImmediateChooseUITask(string _1) : UITask(typeof(ImmediateCh
 			int structParam = uIIntentCustom.GetStructParam<int>("CharId");
 			if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 			{
-				PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: true));
+				PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: true));
 			}
 			m_mainCtrl.UpdateView(structParam);
 		}

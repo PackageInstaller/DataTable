@@ -63,13 +63,13 @@ public sealed class ProPeakArenaPublicBoxCharacterCustomInfo : IMessage<ProPeakA
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaPublicBoxCharacterCustomInfo(ProPeakArenaPublicBoxCharacterCustomInfo _1)
+	public ProPeakArenaPublicBoxCharacterCustomInfo(ProPeakArenaPublicBoxCharacterCustomInfo p1)
 		: this()
 	{
-		CharId_ = _1.CharId_;
-		SelectedActiveSkillIds_ = _1.SelectedActiveSkillIds_.Clone();
-		SelectedPassiveSkillIds_ = _1.SelectedPassiveSkillIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharId_ = p1.CharId_;
+		SelectedActiveSkillIds_ = p1.SelectedActiveSkillIds_.Clone();
+		SelectedPassiveSkillIds_ = p1.SelectedPassiveSkillIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ProPeakArenaPublicBoxCharacterCustomInfo : IMessage<ProPeakA
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaPublicBoxCharacterCustomInfo);
+		return Equals(p1 as ProPeakArenaPublicBoxCharacterCustomInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaPublicBoxCharacterCustomInfo _1)
+	public bool Equals(ProPeakArenaPublicBoxCharacterCustomInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (!SelectedActiveSkillIds_.Equals(_1.SelectedActiveSkillIds_))
+		if (!SelectedActiveSkillIds_.Equals(p1.SelectedActiveSkillIds_))
 		{
 			return false;
 		}
-		if (!SelectedPassiveSkillIds_.Equals(_1.SelectedPassiveSkillIds_))
+		if (!SelectedPassiveSkillIds_.Equals(p1.SelectedPassiveSkillIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ProPeakArenaPublicBoxCharacterCustomInfo : IMessage<ProPeakA
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharId);
 		}
-		SelectedActiveSkillIds_.WriteTo(_1, _repeated_SelectedActiveSkillIds_codec);
-		SelectedPassiveSkillIds_.WriteTo(_1, _repeated_SelectedPassiveSkillIds_codec);
+		SelectedActiveSkillIds_.WriteTo(p1, _repeated_SelectedActiveSkillIds_codec);
+		SelectedPassiveSkillIds_.WriteTo(p1, _repeated_SelectedPassiveSkillIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,41 +167,41 @@ public sealed class ProPeakArenaPublicBoxCharacterCustomInfo : IMessage<ProPeakA
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaPublicBoxCharacterCustomInfo _1)
+	public void MergeFrom(ProPeakArenaPublicBoxCharacterCustomInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			SelectedActiveSkillIds_.Add(_1.SelectedActiveSkillIds_);
-			SelectedPassiveSkillIds_.Add(_1.SelectedPassiveSkillIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			SelectedActiveSkillIds_.Add(p1.SelectedActiveSkillIds_);
+			SelectedPassiveSkillIds_.Add(p1.SelectedPassiveSkillIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				SelectedActiveSkillIds_.AddEntriesFrom(_1, _repeated_SelectedActiveSkillIds_codec);
+				SelectedActiveSkillIds_.AddEntriesFrom(p1, _repeated_SelectedActiveSkillIds_codec);
 				break;
 			case 24u:
 			case 26u:
-				SelectedPassiveSkillIds_.AddEntriesFrom(_1, _repeated_SelectedPassiveSkillIds_codec);
+				SelectedPassiveSkillIds_.AddEntriesFrom(p1, _repeated_SelectedPassiveSkillIds_codec);
 				break;
 			}
 		}

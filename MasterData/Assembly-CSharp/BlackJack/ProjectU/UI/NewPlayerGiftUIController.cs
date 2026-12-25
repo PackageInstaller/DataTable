@@ -86,11 +86,11 @@ public class NewPlayerGiftUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_missionScrollRect.prefabPool.EventOnPoolObjectCreated += OnMissionItemCreated;
 		m_missionScrollRect.prefabPool.CreatePools();
-		m_missionItemProto.SetActiveSafely(_1: false);
-		m_missionTabRemainTime.SetActiveSafely(_1: false);
+		m_missionItemProto.SetActiveSafely(p2: false);
+		m_missionTabRemainTime.SetActiveSafely(p2: false);
 		m_giftScrollRect.prefabPool.EventOnPoolObjectCreated += OnGiftItemCreated;
 		m_giftScrollRect.prefabPool.CreatePools();
-		m_giftItemProto.SetActiveSafely(_1: false);
+		m_giftItemProto.SetActiveSafely(p2: false);
 		m_explainBtn.AddClickListener(OnExplainBtnClick);
 		m_backBtn.AddClickListener(OnBackBtnClick);
 		m_tabStates = new CommonUIStateController[2] { m_missionGiftTabState, m_newPlayerGiftTabState };
@@ -102,109 +102,109 @@ public class NewPlayerGiftUIController : UIControllerBase
 		{
 			OnTabChange(1);
 		});
-		m_activityTime.SetActiveSafely(_1: false);
+		m_activityTime.SetActiveSafely(p2: false);
 	}
 
-	private void OnMissionItemCreated(string _1, GameObject _1)
+	private void OnMissionItemCreated(string p1, GameObject p2)
 	{
-		NewPlayerMissionItemUIController newPlayerMissionItemUIController = GameObjectUtility.AddControllerToGameObject<NewPlayerMissionItemUIController>(_1);
+		NewPlayerMissionItemUIController newPlayerMissionItemUIController = GameObjectUtility.AddControllerToGameObject<NewPlayerMissionItemUIController>(p2);
 		newPlayerMissionItemUIController.Init(newPlayerMissionItemUIController);
 		newPlayerMissionItemUIController.EventOnUIItemNeedFill = OnMissionItemNeedFill;
 		newPlayerMissionItemUIController.ActionOnMissionItemClickCb = OnMissionItemClick;
 	}
 
-	private void OnMissionItemNeedFill(UIControllerBase _1)
+	private void OnMissionItemNeedFill(UIControllerBase p1)
 	{
-		NewPlayerMissionItemUIController newPlayerMissionItemUIController = _1 as NewPlayerMissionItemUIController;
+		NewPlayerMissionItemUIController newPlayerMissionItemUIController = p1 as NewPlayerMissionItemUIController;
 		if (newPlayerMissionItemUIController == null || newPlayerMissionItemUIController.ItemIndex >= m_missionParams.Count)
 		{
 			Debug.LogError("missionItemCtrl == null || missionItemCtrl.ItemIndex >= m_missionParams.Count");
 			return;
 		}
-		ActivityParam activityParam = m_missionParams.get_Item(newPlayerMissionItemUIController.ItemIndex);
-		newPlayerMissionItemUIController.FillInfo(m_activityInfo, activityParam);
+		ActivityParam p2 = m_missionParams.get_Item(newPlayerMissionItemUIController.ItemIndex);
+		newPlayerMissionItemUIController.FillInfo(m_activityInfo, p2);
 	}
 
-	private void OnGiftItemCreated(string _1, GameObject _1)
+	private void OnGiftItemCreated(string p1, GameObject p2)
 	{
-		NewPlayerGiftItemUIController newPlayerGiftItemUIController = GameObjectUtility.AddControllerToGameObject<NewPlayerGiftItemUIController>(_1);
+		NewPlayerGiftItemUIController newPlayerGiftItemUIController = GameObjectUtility.AddControllerToGameObject<NewPlayerGiftItemUIController>(p2);
 		newPlayerGiftItemUIController.Init(newPlayerGiftItemUIController);
 		newPlayerGiftItemUIController.EventOnUIItemNeedFill = OnGiftItemNeedFill;
 		newPlayerGiftItemUIController.ActionOnGiftItemClick = OnGiftItemClick;
 	}
 
-	private void OnGiftItemNeedFill(UIControllerBase _1)
+	private void OnGiftItemNeedFill(UIControllerBase p1)
 	{
-		NewPlayerGiftItemUIController newPlayerGiftItemUIController = _1 as NewPlayerGiftItemUIController;
+		NewPlayerGiftItemUIController newPlayerGiftItemUIController = p1 as NewPlayerGiftItemUIController;
 		if (newPlayerGiftItemUIController == null || newPlayerGiftItemUIController.ItemIndex >= m_giftItemsData.Count)
 		{
 			Debug.LogError("giftItemCtrl == null || giftItemCtrl.ItemIndex >= m_missionParams.Count");
 			return;
 		}
-		GiftWareItemData giftWareItemData = m_giftItemsData.get_Item(newPlayerGiftItemUIController.ItemIndex);
-		newPlayerGiftItemUIController.FillInfo(giftWareItemData);
+		GiftWareItemData p2 = m_giftItemsData.get_Item(newPlayerGiftItemUIController.ItemIndex);
+		newPlayerGiftItemUIController.FillInfo(p2);
 	}
 
-	public void ShowUI(ILBOperationalActivityBase _1, List<GiftWareItemData> _1, int _1 = 0, bool _1 = false)
+	public void ShowUI(ILBOperationalActivityBase p1, List<GiftWareItemData> p2, int p3 = 0, bool p4 = false)
 	{
-		m_activityInfo = _1;
-		m_giftItemsData = _1;
+		m_activityInfo = p1;
+		m_giftItemsData = p2;
 		m_missionParams.Clear();
-		m_missionParams.AddRange(_1._0024QIe().OperationalActivityParms);
+		m_missionParams.AddRange(p1._0024Fke().OperationalActivityParms);
 		m_missionParams.Sort(SortMissionItem);
-		DateTime dateTime = ((_1.Count > 0) ? _1.Min((GiftWareItemData giftWareItemData) => giftWareItemData.EndSaleTime) : DateTime.MinValue);
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
+		DateTime dateTime = ((p2.Count > 0) ? p2.Min((GiftWareItemData giftWareItemData) => giftWareItemData.EndSaleTime) : DateTime.MinValue);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
 		TimeSpan timeSpan = dateTime - GameStaticVar.playerContext.GetCurrServerTime();
 		if (timeSpan >= TimeSpan.Zero && CanBuyGift())
 		{
 			text = timeSpan.Days + 1 + text;
-			string text2 = string.Format(StringTableId.StringTableId_OperationalActivityRemainTime.GetString(), text);
-			m_giftTabRemainTime.SetTextSafely(text2);
-			m_giftTabRemainTime.SetActiveSafely(_1: true);
+			string p5 = string.Format(StringTableId.StringTableId_OperationalActivityRemainTime.GetString(), text);
+			m_giftTabRemainTime.SetTextSafely(p5);
+			m_giftTabRemainTime.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_giftTabRemainTime.SetActiveSafely(_1: false);
+			m_giftTabRemainTime.SetActiveSafely(p2: false);
 		}
-		OnTabChange(_1);
-		if (_1)
+		OnTabChange(p3);
+		if (p4)
 		{
 			m_mainState.SetToUIStateExtra("Show");
 		}
 	}
 
-	private void ShowMissionGiftList(bool _1 = true)
+	private void ShowMissionGiftList(bool p1 = true)
 	{
 		m_missionScrollRect.totalCount = m_missionParams.Count;
-		m_missionScrollRect.RefillCells(0, _1);
+		m_missionScrollRect.RefillCells(0, p1);
 		m_scrollViewGroupState.SetToUIStateExtra("ScrollView1");
 	}
 
-	private void ShowNewPlayerGiftList(bool _1 = true)
+	private void ShowNewPlayerGiftList(bool p1 = true)
 	{
 		m_giftScrollRect.totalCount = m_giftItemsData.Count;
-		m_giftScrollRect.RefillCells(0, _1);
+		m_giftScrollRect.RefillCells(0, p1);
 		m_scrollViewGroupState.SetToUIStateExtra("ScrollView2");
 	}
 
-	private int SortMissionItem(ActivityParam _1, ActivityParam _1)
+	private int SortMissionItem(ActivityParam p1, ActivityParam p2)
 	{
-		int num = ((OperateActivityUIUtil.GetMissionStatus(m_activityInfo, _1) == OperationalActivityMissionStatus.GetReward) ? 1 : 0);
-		int num2 = ((OperateActivityUIUtil.GetMissionStatus(m_activityInfo, _1) == OperationalActivityMissionStatus.GetReward) ? 1 : 0);
+		int num = ((OperateActivityUIUtil.GetMissionStatus(m_activityInfo, p1) == OperationalActivityMissionStatus.GetReward) ? 1 : 0);
+		int num2 = ((OperateActivityUIUtil.GetMissionStatus(m_activityInfo, p2) == OperationalActivityMissionStatus.GetReward) ? 1 : 0);
 		if (num != num2)
 		{
 			return num - num2;
 		}
-		return m_activityInfo._0024QIe().OperationalActivityParms.IndexOf(_1) - m_activityInfo._0024QIe().OperationalActivityParms.IndexOf(_1);
+		return m_activityInfo._0024Fke().OperationalActivityParms.IndexOf(p1) - m_activityInfo._0024Fke().OperationalActivityParms.IndexOf(p2);
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -213,7 +213,7 @@ public class NewPlayerGiftUIController : UIControllerBase
 	{
 		if (m_activityInfo != null)
 		{
-			ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(m_activityInfo._0024pIe());
+			ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(m_activityInfo._0024eke());
 			if (configDataOperationalActivityDescription != null)
 			{
 				FunctionDescUITask.StartTask(configDataOperationalActivityDescription);
@@ -231,52 +231,52 @@ public class NewPlayerGiftUIController : UIControllerBase
 
 	private bool CanBuyGift()
 	{
-		return m_giftItemsData.Any((GiftWareItemData giftWareItemData) => !giftWareItemData.SellOut);
+		return m_giftItemsData.Any((GiftWareItemData p1) => !p1.SellOut);
 	}
 
-	private void OnTabChange(int _1)
+	private void OnTabChange(int p1)
 	{
-		if (_1 == 1 && !CanBuyGift())
+		if (p1 == 1 && !CanBuyGift())
 		{
-			_1 = 0;
+			p1 = 0;
 		}
 		for (int i = 0; i < m_tabStates.Length; i++)
 		{
 			if (i == 1)
 			{
 				CommonUIStateController obj = m_tabStates[i];
-				string text;
-				if (_1 == i)
+				string p2;
+				if (p1 == i)
 				{
-					text = "Normal";
+					p2 = "Normal";
 				}
 				else
 				{
-					text = (CanBuyGift() ? "Gray" : "Lock");
+					p2 = (CanBuyGift() ? "Gray" : "Lock");
 				}
-				obj.SetToUIStateExtra(text);
+				obj.SetToUIStateExtra(p2);
 			}
 			else
 			{
-				m_tabStates[i].SetToUIStateExtra((_1 == i) ? "Normal" : "Gray");
+				m_tabStates[i].SetToUIStateExtra((p1 == i) ? "Normal" : "Gray");
 			}
 		}
-		RefreshList(_1);
+		RefreshList(p1);
 		RefreshRedPoint();
 	}
 
-	private void RefreshList(int _1, bool _1 = true)
+	private void RefreshList(int p1, bool p2 = true)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 0:
-			ShowMissionGiftList(_1);
+			ShowMissionGiftList(p2);
 			break;
 		case 1:
-			ShowNewPlayerGiftList(_1);
+			ShowNewPlayerGiftList(p2);
 			break;
 		}
-		CurrentSelectTabIndex = _1;
+		CurrentSelectTabIndex = p1;
 	}
 
 	private void RefreshRedPoint()
@@ -284,19 +284,19 @@ public class NewPlayerGiftUIController : UIControllerBase
 		NewPlayerGiftUITask.UpdateRedPoint();
 	}
 
-	private void OnGiftItemClick(StoreGiftWareItem _1)
+	private void OnGiftItemClick(StoreGiftWareItem p1)
 	{
 		if (ActionOnGiftItemClick != null)
 		{
-			ActionOnGiftItemClick(_1);
+			ActionOnGiftItemClick(p1);
 		}
 	}
 
-	private void OnMissionItemClick(ILBOperationalActivityBase _1, ActivityParam _1)
+	private void OnMissionItemClick(ILBOperationalActivityBase p1, ActivityParam p2)
 	{
 		if (ActionOnMissionItemClick != null)
 		{
-			ActionOnMissionItemClick(_1, _1, 0);
+			ActionOnMissionItemClick(p1, p2, 0);
 		}
 	}
 }

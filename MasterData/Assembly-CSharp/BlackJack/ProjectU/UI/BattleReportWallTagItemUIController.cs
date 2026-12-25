@@ -10,8 +10,8 @@ public class BattleReportWallTagItemUIController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_tagNameText;
 
-	public void UpdateTag(string _1)
+	public void UpdateTag(string p1)
 	{
-		m_tagNameText.text = ConfigDataUtils._0024MGb(_1);
+		m_tagNameText.text = ConfigDataUtils._0024Shb(p1);
 	}
 }

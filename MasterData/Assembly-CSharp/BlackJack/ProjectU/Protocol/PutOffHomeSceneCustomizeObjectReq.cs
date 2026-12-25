@@ -44,11 +44,11 @@ public sealed class PutOffHomeSceneCustomizeObjectReq : IMessage<PutOffHomeScene
 	}
 
 	[DebuggerNonUserCode]
-	public PutOffHomeSceneCustomizeObjectReq(PutOffHomeSceneCustomizeObjectReq _1)
+	public PutOffHomeSceneCustomizeObjectReq(PutOffHomeSceneCustomizeObjectReq p1)
 		: this()
 	{
-		PosType_ = _1.PosType_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PosType_ = p1.PosType_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class PutOffHomeSceneCustomizeObjectReq : IMessage<PutOffHomeScene
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PutOffHomeSceneCustomizeObjectReq);
+		return Equals(p1 as PutOffHomeSceneCustomizeObjectReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PutOffHomeSceneCustomizeObjectReq _1)
+	public bool Equals(PutOffHomeSceneCustomizeObjectReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PosType != _1.PosType)
+		if (PosType != p1.PosType)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class PutOffHomeSceneCustomizeObjectReq : IMessage<PutOffHomeScene
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PosType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PosType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PosType);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class PutOffHomeSceneCustomizeObjectReq : IMessage<PutOffHomeScene
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PutOffHomeSceneCustomizeObjectReq _1)
+	public void MergeFrom(PutOffHomeSceneCustomizeObjectReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PosType != 0)
+			if (p1.PosType != 0)
 			{
-				PosType = _1.PosType;
+				PosType = p1.PosType;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				PosType = _1.ReadInt32();
+				PosType = p1.ReadInt32();
 			}
 		}
 	}

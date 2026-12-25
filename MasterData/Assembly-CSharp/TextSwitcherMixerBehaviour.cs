@@ -14,9 +14,9 @@ public class TextSwitcherMixerBehaviour : PlayableBehaviour
 
 	private bool m_FirstFrameHappened;
 
-	public override void ProcessFrame(Playable _1, FrameData _1, object _1)
+	public override void ProcessFrame(Playable p1, FrameData p2, object p3)
 	{
-		m_TrackBinding = _1 as Text;
+		m_TrackBinding = p3 as Text;
 		if (m_TrackBinding == null)
 		{
 			return;
@@ -28,7 +28,7 @@ public class TextSwitcherMixerBehaviour : PlayableBehaviour
 			m_DefaultText = m_TrackBinding.text;
 			m_FirstFrameHappened = true;
 		}
-		int inputCount = _1.GetInputCount();
+		int inputCount = p1.GetInputCount();
 		Color clear = Color.clear;
 		float num = 0f;
 		float num2 = 0f;
@@ -36,8 +36,8 @@ public class TextSwitcherMixerBehaviour : PlayableBehaviour
 		int num4 = 0;
 		for (int i = 0; i < inputCount; i++)
 		{
-			float inputWeight = _1.GetInputWeight(i);
-			TextSwitcherBehaviour behaviour = ((ScriptPlayable<TextSwitcherBehaviour>)_1.GetInput(i)).GetBehaviour();
+			float inputWeight = p1.GetInputWeight(i);
+			TextSwitcherBehaviour behaviour = ((ScriptPlayable<TextSwitcherBehaviour>)p1.GetInput(i)).GetBehaviour();
 			clear += behaviour.color * inputWeight;
 			num += (float)behaviour.fontSize * inputWeight;
 			num2 += inputWeight;
@@ -59,7 +59,7 @@ public class TextSwitcherMixerBehaviour : PlayableBehaviour
 		}
 	}
 
-	public override void OnPlayableDestroy(Playable _1)
+	public override void OnPlayableDestroy(Playable p1)
 	{
 		m_FirstFrameHappened = false;
 		if (!(m_TrackBinding == null))

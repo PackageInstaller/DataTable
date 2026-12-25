@@ -91,11 +91,11 @@ public sealed class ConfigDataAccumulateSelectCardMilestoneInfo : IMessage<Confi
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
-	public void MilestoneMaxSelectCardCountSet(int _1)
+	public void MilestoneMaxSelectCardCountSet(int p1)
 	{
-		m_maxSelectCardCount = _1;
+		m_maxSelectCardCount = p1;
 	}
 
 	public int MilestoneMaxSelectCardCountGet()
@@ -104,9 +104,9 @@ public sealed class ConfigDataAccumulateSelectCardMilestoneInfo : IMessage<Confi
 		return m_maxSelectCardCount;
 	}
 
-	public void RelatedPhaseIdSet(int _1)
+	public void RelatedPhaseIdSet(int p1)
 	{
-		m_relatedPhaseId = _1;
+		m_relatedPhaseId = p1;
 	}
 
 	public int RelatedPhaseIdGet()
@@ -121,14 +121,14 @@ public sealed class ConfigDataAccumulateSelectCardMilestoneInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAccumulateSelectCardMilestoneInfo(ConfigDataAccumulateSelectCardMilestoneInfo _1)
+	public ConfigDataAccumulateSelectCardMilestoneInfo(ConfigDataAccumulateSelectCardMilestoneInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SelectCardRewards_ = _1.SelectCardRewards_.Clone();
-		MilestoneReward_ = _1.MilestoneReward_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SelectCardRewards_ = p1.SelectCardRewards_.Clone();
+		MilestoneReward_ = p1.MilestoneReward_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -138,39 +138,39 @@ public sealed class ConfigDataAccumulateSelectCardMilestoneInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAccumulateSelectCardMilestoneInfo);
+		return Equals(p1 as ConfigDataAccumulateSelectCardMilestoneInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAccumulateSelectCardMilestoneInfo _1)
+	public bool Equals(ConfigDataAccumulateSelectCardMilestoneInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!SelectCardRewards_.Equals(_1.SelectCardRewards_))
+		if (!SelectCardRewards_.Equals(p1.SelectCardRewards_))
 		{
 			return false;
 		}
-		if (MilestoneReward != _1.MilestoneReward)
+		if (MilestoneReward != p1.MilestoneReward)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -204,27 +204,27 @@ public sealed class ConfigDataAccumulateSelectCardMilestoneInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		SelectCardRewards_.WriteTo(_1, _repeated_SelectCardRewards_codec);
+		SelectCardRewards_.WriteTo(p1, _repeated_SelectCardRewards_codec);
 		if (MilestoneReward != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MilestoneReward);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MilestoneReward);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -253,20 +253,20 @@ public sealed class ConfigDataAccumulateSelectCardMilestoneInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAccumulateSelectCardMilestoneInfo _1)
+	public void MergeFrom(ConfigDataAccumulateSelectCardMilestoneInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (SelectCardRewards_ == CommonFields.DefaultAccumulateSelectCardRewards)
 		{
 			SelectCardRewards_ = CommonFields.TempAccumulateSelectCardRewards;
-			SelectCardRewards_.Add(_1.SelectCardRewards_);
+			SelectCardRewards_.Add(p1.SelectCardRewards_);
 			if (SelectCardRewards_.Count != 0)
 			{
 				CommonFields.TempAccumulateSelectCardRewards = new RepeatedField<AccumulateSelectCardReward>();
@@ -278,38 +278,38 @@ public sealed class ConfigDataAccumulateSelectCardMilestoneInfo : IMessage<Confi
 		}
 		else
 		{
-			SelectCardRewards_.Add(_1.SelectCardRewards_);
+			SelectCardRewards_.Add(p1.SelectCardRewards_);
 		}
-		if (_1.MilestoneReward != 0)
+		if (p1.MilestoneReward != 0)
 		{
-			MilestoneReward = _1.MilestoneReward;
+			MilestoneReward = p1.MilestoneReward;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (SelectCardRewards_ == CommonFields.DefaultAccumulateSelectCardRewards)
 				{
 					SelectCardRewards_ = CommonFields.TempAccumulateSelectCardRewards;
-					SelectCardRewards_.AddEntriesFrom(_1, _repeated_SelectCardRewards_codec);
+					SelectCardRewards_.AddEntriesFrom(p1, _repeated_SelectCardRewards_codec);
 					if (SelectCardRewards_.Count != 0)
 					{
 						CommonFields.TempAccumulateSelectCardRewards = new RepeatedField<AccumulateSelectCardReward>();
@@ -321,14 +321,14 @@ public sealed class ConfigDataAccumulateSelectCardMilestoneInfo : IMessage<Confi
 				}
 				else
 				{
-					SelectCardRewards_.AddEntriesFrom(_1, _repeated_SelectCardRewards_codec);
+					SelectCardRewards_.AddEntriesFrom(p1, _repeated_SelectCardRewards_codec);
 				}
 				break;
 			case 32u:
-				MilestoneReward = _1.ReadInt32();
+				MilestoneReward = p1.ReadInt32();
 				break;
 			case 42u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

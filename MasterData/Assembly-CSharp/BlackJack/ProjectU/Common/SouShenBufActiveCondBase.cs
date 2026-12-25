@@ -7,24 +7,24 @@ public abstract class SouShenBufActiveCondBase : IComparable<SouShenBufActiveCon
 {
 	protected readonly ConfigDataSouShenActiveCondInfo m_conf;
 
-	protected SouShenBufActiveCondBase(ConfigDataSouShenActiveCondInfo _1)
+	protected SouShenBufActiveCondBase(ConfigDataSouShenActiveCondInfo p1)
 	{
-		m_conf = _1;
+		m_conf = p1;
 	}
 
-	public int CompareTo(SouShenBufActiveCondBase _1)
+	public int CompareTo(SouShenBufActiveCondBase p1)
 	{
-		return _0024jJA() - _1._0024jJA();
+		return _0024zJA() - p1._0024zJA();
 	}
 
-	public abstract bool _0024uvC(SouShenBufBase _1);
+	public abstract bool _0024UwC(SouShenBufBase p1);
 
-	public SouShenActiveCondType _0024jJA()
+	public SouShenActiveCondType _0024zJA()
 	{
 		return m_conf.ActiveCondType;
 	}
 
-	public int _0024JJA()
+	public int _0024ZJA()
 	{
 		return m_conf.ID;
 	}

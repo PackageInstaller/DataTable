@@ -106,7 +106,7 @@ public sealed class FarmUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_landPool.Setup(m_landTemplate, null);
-		m_landTemplate.SetActiveSafely(_1: false);
+		m_landTemplate.SetActiveSafely(p2: false);
 		m_seedListCtrl = GameObjectUtility.AddControllerToGameObject<FarmSowSeedPopUpUIController>(m_plantTip);
 		m_seedListCtrl.EventOnConfirmPlantSeed += OnPlantSeedConfirm;
 		m_seedListCtrl.EventOnPlantAllLandWithOneSeed += OnPlantAllLandWithOneSeed;
@@ -160,57 +160,57 @@ public sealed class FarmUIController : UIControllerBase
 		});
 	}
 
-	private void OnPlantAllLandWithOneSeed(int _1)
+	private void OnPlantAllLandWithOneSeed(int p1)
 	{
 		if (EventOnPlantAllLandWithOneSeed != null)
 		{
-			EventOnPlantAllLandWithOneSeed(_1);
+			EventOnPlantAllLandWithOneSeed(p1);
 		}
 	}
 
-	private void OnPlantSeedConfirm(int _1, int _1)
+	private void OnPlantSeedConfirm(int p1, int p2)
 	{
 		if (EventOnConfirmPlantClicked != null)
 		{
-			EventOnConfirmPlantClicked(_1, _1);
+			EventOnConfirmPlantClicked(p1, p2);
 		}
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void DisplayCertainLandHarvestRemind(int _1, BagItem _1)
+	public void DisplayCertainLandHarvestRemind(int p1, BagItem p2)
 	{
-		if (_1 < (m_pageIndex + 1) * numberPerPage && _1 >= m_pageIndex * numberPerPage)
+		if (p1 < (m_pageIndex + 1) * numberPerPage && p1 >= m_pageIndex * numberPerPage)
 		{
-			int index = _1 % numberPerPage;
-			m_landPool.GetList().get_Item(index).DisplayHarvestMessage(_1);
+			int index = p1 % numberPerPage;
+			m_landPool.GetList().get_Item(index).DisplayHarvestMessage(p2);
 		}
 	}
 
-	public void UpdateView(PlantHomeBuilding _1)
+	public void UpdateView(PlantHomeBuilding p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		m_plantBuilding = _1;
+		m_plantBuilding = p1;
 		m_landPool.Deactive();
 		for (int i = m_pageIndex * numberPerPage; i < (m_pageIndex + 1) * numberPerPage; i++)
 		{
-			FarmLandUIController farmLandUIController = m_landPool.Allocate(out var _2);
+			FarmLandUIController farmLandUIController = m_landPool.Allocate(out var p2);
 			farmLandUIController.transform.SetParent(m_dummyList.get_Item(i % numberPerPage).transform);
 			farmLandUIController.transform.localScale = Vector3.one;
 			farmLandUIController.transform.localPosition = Vector3.zero;
-			farmLandUIController.UpdateBubbleStatus(_1, i);
-			if (_1.GetPlant(i) != null)
+			farmLandUIController.UpdateBubbleStatus(p1, i);
+			if (p1.GetPlant(i) != null)
 			{
-				farmLandUIController.UpdateLandContent(_1.GetPlant(i));
+				farmLandUIController.UpdateLandContent(p1.GetPlant(i));
 			}
-			if (_2)
+			if (p2)
 			{
 				farmLandUIController.EventOnAddCropButtonClicked += OnAddSeedButtonClicked;
 				farmLandUIController.EventOnGrowingBubbleClicked += OnGrowingBubbleClicked;
@@ -219,25 +219,25 @@ public sealed class FarmUIController : UIControllerBase
 				farmLandUIController.EventOnFertilizeBubbleClicked += OnFertilizeBubbleClicked;
 			}
 		}
-		m_leftArror.SetActiveSafely(_1: true);
-		m_rightArror.SetActiveSafely(_1: true);
+		m_leftArror.SetActiveSafely(p2: true);
+		m_rightArror.SetActiveSafely(p2: true);
 		if (m_pageIndex == 0)
 		{
-			m_leftArror.SetActiveSafely(_1: false);
+			m_leftArror.SetActiveSafely(p2: false);
 		}
 		else if (m_pageIndex == maxPageIndex)
 		{
-			m_rightArror.SetActiveSafely(_1: false);
+			m_rightArror.SetActiveSafely(p2: false);
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataHomeBuildingPlantLevelInfo(_1.Level).UnlockLandCount < numberPerPage)
+		if (ConfigDataLoader.Instance.GetConfigDataHomeBuildingPlantLevelInfo(p1.Level).UnlockLandCount < numberPerPage)
 		{
-			m_leftArror.SetActiveSafely(_1: false);
-			m_rightArror.SetActiveSafely(_1: false);
+			m_leftArror.SetActiveSafely(p2: false);
+			m_rightArror.SetActiveSafely(p2: false);
 		}
-		m_seedListCtrl.UpdateView(_1);
+		m_seedListCtrl.UpdateView(p1);
 	}
 
-	public void UpdateAllLands(PlantHomeBuilding _1)
+	public void UpdateAllLands(PlantHomeBuilding p1)
 	{
 		if (m_landPool.GetList().Count != 0)
 		{
@@ -246,36 +246,36 @@ public sealed class FarmUIController : UIControllerBase
 			{
 				int index = i % numberPerPage;
 				FarmLandUIController farmLandUIController = list.get_Item(index);
-				farmLandUIController.UpdateBubbleStatus(_1, i);
-				farmLandUIController.UpdateLandContent(_1.GetPlant(i));
+				farmLandUIController.UpdateBubbleStatus(p1, i);
+				farmLandUIController.UpdateLandContent(p1.GetPlant(i));
 			}
-			string text;
-			if (GameStaticVar.gamePlayer._0024DBe())
+			string p2;
+			if (GameStaticVar.gamePlayer._0024FCe())
 			{
-				text = ((!FarmUtility.FarmAnyLandSatisfyFilter(LandStateType.Ripe)) ? "Normal" : "Remind");
+				p2 = ((!FarmUtility.FarmAnyLandSatisfyFilter(LandStateType.Ripe)) ? "Normal" : "Remind");
 			}
 			else
 			{
-				text = "Gray";
+				p2 = "Gray";
 			}
-			m_harvestAllButtonState.SetToUIStateExtra(text, false, false);
-			string text2;
-			if (GameStaticVar.gamePlayer._0024eBe())
+			m_harvestAllButtonState.SetToUIStateExtra(p2, p2: false, p3: false);
+			string p3;
+			if (GameStaticVar.gamePlayer._0024gCe())
 			{
-				text2 = ((!FarmUtility.FarmAnyLandSatisfyFilter(LandStateType.Unlock)) ? "Normal" : "Remind");
+				p3 = ((!FarmUtility.FarmAnyLandSatisfyFilter(LandStateType.Unlock)) ? "Normal" : "Remind");
 			}
 			else
 			{
-				text2 = "Gray";
+				p3 = "Gray";
 			}
-			m_plantAllButtonState.SetToUIStateExtra(text2, false, false);
+			m_plantAllButtonState.SetToUIStateExtra(p3, p2: false, p3: false);
 		}
 	}
 
-	public void DisplayCertainLandYieldUp(int _1, int _1)
+	public void DisplayCertainLandYieldUp(int p1, int p2)
 	{
-		int index = _1 % numberPerPage;
-		m_landPool.GetList().get_Item(index).DisplayYieldUp(_1);
+		int index = p1 % numberPerPage;
+		m_landPool.GetList().get_Item(index).DisplayYieldUp(p2);
 	}
 
 	public void CloseSeedList()
@@ -288,9 +288,9 @@ public sealed class FarmUIController : UIControllerBase
 		m_remainTimeCtrl.Close();
 	}
 
-	private void OnAddSeedButtonClicked(int _1, GameObject _1)
+	private void OnAddSeedButtonClicked(int p1, GameObject p2)
 	{
-		if (_1 == -1 && !GameStaticVar.gamePlayer._0024eBe())
+		if (p1 == -1 && !GameStaticVar.gamePlayer._0024gCe())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeTip17);
 			return;
@@ -300,56 +300,56 @@ public sealed class FarmUIController : UIControllerBase
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeTip19);
 			return;
 		}
-		m_seedListCtrl.SetLandIndex(_1);
-		m_seedListCtrl.Show(_1, m_canvasCamera, m_canvasTransform);
+		m_seedListCtrl.SetLandIndex(p1);
+		m_seedListCtrl.Show(p2, m_canvasCamera, m_canvasTransform);
 		m_seedListCtrl.UpdateView(m_plantBuilding);
 	}
 
-	private void OnHarvestButtonClicked(int _1)
+	private void OnHarvestButtonClicked(int p1)
 	{
 		if (EventOnHarvestCropButtonClicked != null)
 		{
-			EventOnHarvestCropButtonClicked(_1);
+			EventOnHarvestCropButtonClicked(p1);
 		}
 	}
 
-	private void OnGrowingBubbleClicked(int _1, GameObject _1)
+	private void OnGrowingBubbleClicked(int p1, GameObject p2)
 	{
-		PlantInfo plant = m_plantBuilding.GetPlant(_1);
+		PlantInfo plant = m_plantBuilding.GetPlant(p1);
 		m_remainTimeCtrl.UpdateView(plant);
-		m_remainTimeCtrl.Show(_1, m_canvasCamera, m_canvasTransform);
+		m_remainTimeCtrl.Show(p2, m_canvasCamera, m_canvasTransform);
 	}
 
-	private void OnGiveUpPlantSeed(int _1)
+	private void OnGiveUpPlantSeed(int p1)
 	{
 		if (EventOnCancelPlantSeedButtonClicked != null)
 		{
-			EventOnCancelPlantSeedButtonClicked(_1);
+			EventOnCancelPlantSeedButtonClicked(p1);
 		}
 	}
 
-	private void OnFertilizeBubbleClicked(int _1, int _1)
+	private void OnFertilizeBubbleClicked(int p1, int p2)
 	{
-		PlantSeedEventInfo seedEvent = m_plantBuilding.GetSeedEvent(_1, _1);
-		DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
-		Debug.LogWarningFormat("After Clicked : seedEventId : {0}, seedEventStartTime: {1}, seedEventEndTime: {2} landIndex : {3}", _1, seedEvent.StartTime, seedEvent.EndTime, _1);
+		PlantSeedEventInfo seedEvent = m_plantBuilding.GetSeedEvent(p1, p2);
+		DateTime dateTime = GameStaticVar.gamePlayer._0024PUd();
+		Debug.LogWarningFormat("After Clicked : seedEventId : {0}, seedEventStartTime: {1}, seedEventEndTime: {2} landIndex : {3}", p2, seedEvent.StartTime, seedEvent.EndTime, p1);
 		Debug.LogWarning(dateTime);
 		if (dateTime < seedEvent.StartTime || dateTime > seedEvent.EndTime)
 		{
-			Debug.LogErrorFormat("SeedEventId: {0} has been out of date", _1);
+			Debug.LogErrorFormat("SeedEventId: {0} has been out of date", p2);
 		}
 		else if (seedEvent.IsComplete)
 		{
-			Debug.LogErrorFormat("SeedEventId: {0} has completed", _1);
+			Debug.LogErrorFormat("SeedEventId: {0} has completed", p2);
 		}
 		else if (EventOnFertilizeSeedButtonClicked != null)
 		{
-			EventOnFertilizeSeedButtonClicked(_1, _1);
+			EventOnFertilizeSeedButtonClicked(p1, p2);
 		}
 	}
 
-	private void OnLockBubbleClicked(int _1)
+	private void OnLockBubbleClicked(int p1)
 	{
-		TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTip16), s_numberLandsToLevelDict.get_Item(_1 + 1)));
+		TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeTip16), s_numberLandsToLevelDict.get_Item(p1 + 1)));
 	}
 }

@@ -2,9 +2,9 @@ namespace BlackJack.ProjectU.Common.Components.Base.WayPoint;
 
 public interface IEventOwner
 {
-	void _0024HME(IPointEvent _1);
+	void _0024zNE(IPointEvent p1);
 
-	int _0024iME();
+	int _0024ZNE();
 
-	IWayPointEnv _0024IME();
+	IWayPointEnv _0024aoE();
 }

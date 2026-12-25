@@ -36,7 +36,7 @@ public class FlopGameTreasureHandbookItemData
 			{
 				return id.ToString();
 			}
-			return ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
+			return ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey);
 		}
 	}
 
@@ -71,11 +71,11 @@ public class FlopGameTreasureHandbookItemData
 
 	public Rarity rarity => itemInfoCfg?.Rarity ?? Rarity.Rarity_None;
 
-	public void GetReward(List<BagItem> _1)
+	public void GetReward(List<BagItem> p1)
 	{
-		if (_1 != null && itemCfg != null)
+		if (p1 != null && itemCfg != null)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBaseImp(itemCfg.Reward, _1);
+			CommonLogicUtil.ConvertDropIdToBagItemBaseImp(itemCfg.Reward, p1);
 		}
 	}
 }

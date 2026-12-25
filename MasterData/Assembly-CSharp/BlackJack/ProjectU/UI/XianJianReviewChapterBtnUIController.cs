@@ -36,21 +36,21 @@ public sealed class XianJianReviewChapterBtnUIController : UIControllerBase
 
 	public event Action<XianJianReviewChapterBtnUIController> EventOnClick;
 
-	public void ShowView(ConfigDataWayPointChapterInfo _1, int _1)
+	public void ShowView(ConfigDataWayPointChapterInfo p1, int p2)
 	{
-		m_chapterConf = _1;
-		IsOpen = m_playerContext.GamePlayer._0024cLD(_1.ID);
-		IsComplete = m_playerContext.GamePlayer._0024CLD(_1.ID);
-		ChapterIndex = _1;
+		m_chapterConf = p1;
+		IsOpen = m_playerContext.GamePlayer._0024eMD(p1.ID);
+		IsComplete = m_playerContext.GamePlayer._0024EMD(p1.ID);
+		ChapterIndex = p2;
 		ShowInternal();
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
 		if (IsOpen)
 		{
-			IsSelect = _1;
-			m_panelState.SetToUIStateExtra(_1 ? "Normal" : "Dark");
+			IsSelect = p1;
+			m_panelState.SetToUIStateExtra(p1 ? "Normal" : "Dark");
 		}
 	}
 
@@ -62,7 +62,7 @@ public sealed class XianJianReviewChapterBtnUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		m_nameText.text = ConfigDataUtils._0024MGb(m_chapterConf.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(m_chapterConf.NameStrKey);
 		m_panelState.SetToUIStateExtra(IsOpen ? "Dark" : "UnKnow");
 	}
 

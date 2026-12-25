@@ -6,9 +6,9 @@ public sealed class CharacterRedPointCharSetupUpdateReqNetTask : NetWorkTaskBase
 {
 	private RedPointCharSetUpInfo m_info;
 
-	public CharacterRedPointCharSetupUpdateReqNetTask(RedPointCharSetUpInfo _1)
+	public CharacterRedPointCharSetupUpdateReqNetTask(RedPointCharSetUpInfo p1)
 	{
-		m_info = _1;
+		m_info = p1;
 		m_autoRetry = false;
 	}
 
@@ -24,9 +24,9 @@ public sealed class CharacterRedPointCharSetupUpdateReqNetTask : NetWorkTaskBase
 		GameStaticVar.playerContext.EventOnRedPointCharSetupUpdateAck -= OnRedPointCharSetupUpdateAck;
 	}
 
-	private void OnRedPointCharSetupUpdateAck(int _1)
+	private void OnRedPointCharSetupUpdateAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

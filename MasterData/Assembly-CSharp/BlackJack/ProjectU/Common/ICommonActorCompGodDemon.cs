@@ -5,9 +5,9 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorCompGodDemon : ICommonActorComp, ICommonActorGodDemon
 {
-	CharInstanceGodDemonRefInfo _0024GoC();
+	CharInstanceGodDemonRefInfo _0024fpC();
 
-	Dictionary<ActorSign, int> _0024hoC(bool _1, List<int> _1);
+	Dictionary<ActorSign, int> _0024FpC(bool p1, List<int> p2);
 
-	bool _0024HoC(bool _1, List<int> _1, out int _1);
+	bool _0024gpC(bool p1, List<int> p2, out int p3);
 }

@@ -5,10 +5,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompUnrealSea : GamePlayerCompUnrealSeaBase, IGamePlayerCompUnrealSea, IGamePlayerCompUnrealSeaBase, IGamePlayerUnrealSeaBase, IGamePlayerComp, IGamePlayerUnrealSea
 {
-	private IGamePlayerCompBattle _0024fFb;
+	private IGamePlayerCompBattle _0024Cgb;
 
-	public GamePlayerCompUnrealSea(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompUnrealSea(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -18,59 +18,59 @@ public class GamePlayerCompUnrealSea : GamePlayerCompUnrealSeaBase, IGamePlayerC
 		{
 			return false;
 		}
-		_0024fFb = _0024fQB()._0024ypD<IGamePlayerCompBattle>("Battle");
+		_0024Cgb = _0024NrB()._0024aQD<IGamePlayerCompBattle>("Battle");
 		return true;
 	}
 
-	public void _0024FDD(int _1, bool _1, BattleRecord _1)
+	public void _0024HED(int p1, bool p2, BattleRecord p3)
 	{
-		BattleResultStatInfo battleResultStatInfo = _0024fFb._0024OTd();
-		if (_1)
+		BattleResultStatInfo battleResultStatInfo = _0024Cgb._0024QUd();
+		if (p2)
 		{
-			BattleStatisticsInfo battleStatisticsInfo = battleResultStatInfo._0024MEb();
-			string key = m_compBasicBase._0024ojD();
+			BattleStatisticsInfo p4 = battleResultStatInfo._0024Sfb();
+			string key = m_compBasicBase._0024qkD();
 			if (!battleResultStatInfo.m_userId2FormationCharIds.TryGetValue(key, out var value))
 			{
-				_0024hQB("UnrealSeaBattleFinishReq, Unreal finish failed,LevelId={0}", _1);
+				_0024PrB("UnrealSeaBattleFinishReq, Unreal finish failed,LevelId={0}", p1);
 			}
-			_0024szD(_1, _1: true, value, battleResultStatInfo.m_completedAchievementIds, _1, battleStatisticsInfo);
+			_0024uae(p1, p2: true, value, battleResultStatInfo.m_completedAchievementIds, p3, p4);
 		}
 		else
 		{
-			_0024szD(_1, _1: false, null, null, _1, null);
+			_0024uae(p1, p2: false, null, null, p3, null);
 		}
 	}
 
-	public void _0024gDD(int _1, int _1)
+	public void _0024iED(int p1, int p2)
 	{
-		m_dcBase._0024JKE(_1);
+		m_dcBase._0024bmE(p2);
 	}
 
-	public void _0024GDD(int _1, int _1)
+	public void _0024IED(int p1, int p2)
 	{
-		m_dcBase._0024kKE(_1);
+		m_dcBase._0024BmE(p2);
 	}
 
-	public void _0024hDD(int _1, int _1)
+	public void _0024jED(int p1, int p2)
 	{
-		m_dcBase._0024lKE(_1);
+		m_dcBase._0024CmE(p2);
 	}
 
-	public void _0024HDD(int _1, out int _1, out int _1)
+	public void _0024JED(int p1, out int p2, out int p3)
 	{
-		_1 = 0;
-		_1 = 0;
-		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
+		p2 = 0;
+		p3 = 0;
+		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(p1);
 		if (configDataUnrealSeaSetting == null)
 		{
 			return;
 		}
 		for (int i = configDataUnrealSeaSetting.StartID; i <= configDataUnrealSeaSetting.EndID; i++)
 		{
-			_1++;
-			if (_0024OzD(i))
+			p3++;
+			if (_0024Qae(i))
 			{
-				_1++;
+				p2++;
 			}
 		}
 	}

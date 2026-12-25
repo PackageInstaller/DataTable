@@ -7,16 +7,16 @@ namespace BlackJack.ProjectU.Common;
 public class ClimbTowerSingleGameInfo
 {
 	[CompilerGenerated]
-	private int _0024cDA;
+	private int _0024uDA;
 
 	[CompilerGenerated]
-	private int _0024CDA;
+	private int _0024UDA;
 
 	[CompilerGenerated]
-	private int _0024dDA;
+	private int _0024vDA;
 
 	[CompilerGenerated]
-	private ClimbTowerEventInfo _0024DDA;
+	private ClimbTowerEventInfo _0024VDA;
 
 	public List<int> FormationCharIds = new List<int>();
 
@@ -37,24 +37,24 @@ public class ClimbTowerSingleGameInfo
 	public List<int> NoDuplicateCompletedEventIds = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024eDA;
+	private int _0024wDA;
 
 	public List<int> UsedLimitators = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024EDA;
+	private int _0024WDA;
 
 	public int TowerId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024cDA;
+			return _0024uDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cDA = value;
+			_0024uDA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class ClimbTowerSingleGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024CDA;
+			return _0024UDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CDA = value;
+			_0024UDA = value;
 		}
 	}
 
@@ -77,12 +77,12 @@ public class ClimbTowerSingleGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024dDA;
+			return _0024vDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dDA = value;
+			_0024vDA = value;
 		}
 	}
 
@@ -91,12 +91,12 @@ public class ClimbTowerSingleGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DDA;
+			return _0024VDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DDA = value;
+			_0024VDA = value;
 		}
 	}
 
@@ -105,12 +105,12 @@ public class ClimbTowerSingleGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024eDA;
+			return _0024wDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024eDA = value;
+			_0024wDA = value;
 		}
 	}
 
@@ -119,12 +119,12 @@ public class ClimbTowerSingleGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EDA;
+			return _0024WDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EDA = value;
+			_0024WDA = value;
 		}
 	}
 }

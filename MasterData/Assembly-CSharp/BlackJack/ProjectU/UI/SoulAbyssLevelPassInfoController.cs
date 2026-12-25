@@ -38,18 +38,18 @@ internal class SoulAbyssLevelPassInfoController : UIControllerBase
 		}
 	}
 
-	public void Show(AbysslChallengeLevelCompletedInfo _1, bool _1 = false)
+	public void Show(AbysslChallengeLevelCompletedInfo p1, bool p2 = false)
 	{
-		List<CharSimpleInfo> list = (_1 ? _1.OldCompletedCharSimpleInfos.get_Item(_1.RankIndex) : _1.CompletedCharSimpleInfos);
-		List<PlayerTeamBattleFormationInfo.ReInforceItem> list2 = (_1 ? _1.OldReInforceSkills.get_Item(_1.RankIndex) : _1.ReInforceSkills);
-		Show(list, list2);
+		List<CharSimpleInfo> p3 = (p2 ? p1.OldCompletedCharSimpleInfos.get_Item(p1.RankIndex) : p1.CompletedCharSimpleInfos);
+		List<PlayerTeamBattleFormationInfo.ReInforceItem> p4 = (p2 ? p1.OldReInforceSkills.get_Item(p1.RankIndex) : p1.ReInforceSkills);
+		Show(p3, p4);
 	}
 
-	public void Show(List<CharSimpleInfo> _1, List<PlayerTeamBattleFormationInfo.ReInforceItem> _1)
+	public void Show(List<CharSimpleInfo> p1, List<PlayerTeamBattleFormationInfo.ReInforceItem> p2)
 	{
 		m_state.SetToUIStateExtra("Show");
 		m_heroImgItems.ClearItem();
-		foreach (CharSimpleInfo item in _1)
+		foreach (CharSimpleInfo item in p1)
 		{
 			AbyssChallengeLevelPassIconInfo abyssChallengeLevelPassIconInfo = m_heroImgItems.CreateItem();
 			abyssChallengeLevelPassIconInfo.SetItemInfo(item.CharId);
@@ -57,9 +57,9 @@ internal class SoulAbyssLevelPassInfoController : UIControllerBase
 		}
 		if (m_reinforceInfoCtrl != null)
 		{
-			if (!_1.IsNullOrEmpty())
+			if (!p2.IsNullOrEmpty())
 			{
-				m_reinforceInfoCtrl.Show(_1);
+				m_reinforceInfoCtrl.Show(p2);
 			}
 			else
 			{
@@ -91,11 +91,11 @@ internal class SoulAbyssLevelPassInfoController : UIControllerBase
 		return false;
 	}
 
-	private void OnHeroIconClick(int _1)
+	private void OnHeroIconClick(int p1)
 	{
 		if (ActionOnPassHeroIconClick != null)
 		{
-			ActionOnPassHeroIconClick(_1);
+			ActionOnPassHeroIconClick(p1);
 		}
 	}
 }

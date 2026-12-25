@@ -163,18 +163,18 @@ public sealed class ArenaBattleInvitedNtf : IMessage<ArenaBattleInvitedNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ArenaBattleInvitedNtf(ArenaBattleInvitedNtf _1)
+	public ArenaBattleInvitedNtf(ArenaBattleInvitedNtf p1)
 		: this()
 	{
-		InviterUserId_ = _1.InviterUserId_;
-		InviterName_ = _1.InviterName_;
-		InviterLevel_ = _1.InviterLevel_;
-		OverdueTime_ = _1.OverdueTime_;
-		Result_ = _1.Result_;
-		BattleType_ = _1.BattleType_;
-		BattleMode_ = _1.BattleMode_;
-		ArenaTypeSceneId_ = _1.ArenaTypeSceneId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InviterUserId_ = p1.InviterUserId_;
+		InviterName_ = p1.InviterName_;
+		InviterLevel_ = p1.InviterLevel_;
+		OverdueTime_ = p1.OverdueTime_;
+		Result_ = p1.Result_;
+		BattleType_ = p1.BattleType_;
+		BattleMode_ = p1.BattleMode_;
+		ArenaTypeSceneId_ = p1.ArenaTypeSceneId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class ArenaBattleInvitedNtf : IMessage<ArenaBattleInvitedNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ArenaBattleInvitedNtf);
+		return Equals(p1 as ArenaBattleInvitedNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ArenaBattleInvitedNtf _1)
+	public bool Equals(ArenaBattleInvitedNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (InviterUserId != _1.InviterUserId)
+		if (InviterUserId != p1.InviterUserId)
 		{
 			return false;
 		}
-		if (InviterName != _1.InviterName)
+		if (InviterName != p1.InviterName)
 		{
 			return false;
 		}
-		if (InviterLevel != _1.InviterLevel)
+		if (InviterLevel != p1.InviterLevel)
 		{
 			return false;
 		}
-		if (OverdueTime != _1.OverdueTime)
+		if (OverdueTime != p1.OverdueTime)
 		{
 			return false;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (BattleType != _1.BattleType)
+		if (BattleType != p1.BattleType)
 		{
 			return false;
 		}
-		if (BattleMode != _1.BattleMode)
+		if (BattleMode != p1.BattleMode)
 		{
 			return false;
 		}
-		if (ArenaTypeSceneId != _1.ArenaTypeSceneId)
+		if (ArenaTypeSceneId != p1.ArenaTypeSceneId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,51 +285,51 @@ public sealed class ArenaBattleInvitedNtf : IMessage<ArenaBattleInvitedNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InviterUserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(InviterUserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(InviterUserId);
 		}
 		if (InviterName.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(InviterName);
+			p1.WriteRawTag(18);
+			p1.WriteString(InviterName);
 		}
 		if (InviterLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(InviterLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(InviterLevel);
 		}
 		if (OverdueTime != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(OverdueTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(OverdueTime);
 		}
 		if (Result != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Result);
 		}
 		if (BattleType != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BattleType);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BattleType);
 		}
 		if (BattleMode != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(BattleMode);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(BattleMode);
 		}
 		if (ArenaTypeSceneId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(ArenaTypeSceneId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(ArenaTypeSceneId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,80 +377,80 @@ public sealed class ArenaBattleInvitedNtf : IMessage<ArenaBattleInvitedNtf>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ArenaBattleInvitedNtf _1)
+	public void MergeFrom(ArenaBattleInvitedNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.InviterUserId.Length != 0)
+			if (p1.InviterUserId.Length != 0)
 			{
-				InviterUserId = _1.InviterUserId;
+				InviterUserId = p1.InviterUserId;
 			}
-			if (_1.InviterName.Length != 0)
+			if (p1.InviterName.Length != 0)
 			{
-				InviterName = _1.InviterName;
+				InviterName = p1.InviterName;
 			}
-			if (_1.InviterLevel != 0)
+			if (p1.InviterLevel != 0)
 			{
-				InviterLevel = _1.InviterLevel;
+				InviterLevel = p1.InviterLevel;
 			}
-			if (_1.OverdueTime != 0)
+			if (p1.OverdueTime != 0)
 			{
-				OverdueTime = _1.OverdueTime;
+				OverdueTime = p1.OverdueTime;
 			}
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.BattleType != 0)
+			if (p1.BattleType != 0)
 			{
-				BattleType = _1.BattleType;
+				BattleType = p1.BattleType;
 			}
-			if (_1.BattleMode != 0)
+			if (p1.BattleMode != 0)
 			{
-				BattleMode = _1.BattleMode;
+				BattleMode = p1.BattleMode;
 			}
-			if (_1.ArenaTypeSceneId != 0)
+			if (p1.ArenaTypeSceneId != 0)
 			{
-				ArenaTypeSceneId = _1.ArenaTypeSceneId;
+				ArenaTypeSceneId = p1.ArenaTypeSceneId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				InviterUserId = _1.ReadString();
+				InviterUserId = p1.ReadString();
 				break;
 			case 18u:
-				InviterName = _1.ReadString();
+				InviterName = p1.ReadString();
 				break;
 			case 24u:
-				InviterLevel = _1.ReadInt32();
+				InviterLevel = p1.ReadInt32();
 				break;
 			case 32u:
-				OverdueTime = _1.ReadInt32();
+				OverdueTime = p1.ReadInt32();
 				break;
 			case 40u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 48u:
-				BattleType = _1.ReadInt32();
+				BattleType = p1.ReadInt32();
 				break;
 			case 56u:
-				BattleMode = _1.ReadInt32();
+				BattleMode = p1.ReadInt32();
 				break;
 			case 64u:
-				ArenaTypeSceneId = _1.ReadInt32();
+				ArenaTypeSceneId = p1.ReadInt32();
 				break;
 			}
 		}

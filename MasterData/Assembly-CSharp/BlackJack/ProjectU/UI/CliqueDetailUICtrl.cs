@@ -48,48 +48,47 @@ public sealed class CliqueDetailUICtrl : UIControllerBase
 
 	public ProjectUPlayerContext PlayerContext => GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 
-	public void Show(ConfigDataCliqueManual _1)
+	public void Show(ConfigDataCliqueManual p1)
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		ClearItem();
 		mSortedList.Clear();
-		mSortedList.AddRange(_1.EventIDs);
+		mSortedList.AddRange(p1.EventIDs);
 		mSortedList.Sort((int num2, int num3) =>
 		{
-			CliqueMissionInfo cliqueMissionInfo2 = PlayerContext.GamePlayer._0024avd(num2);
-			CliqueMissionInfo cliqueMissionInfo3 = PlayerContext.GamePlayer._0024avd(num3);
-			if (cliqueMissionInfo2 != null && cliqueMissionInfo3 != null)
+			CliqueMissionInfo cliqueMissionInfo = PlayerContext.GamePlayer._0024cwd(num2);
+			CliqueMissionInfo cliqueMissionInfo2 = PlayerContext.GamePlayer._0024cwd(num3);
+			if (cliqueMissionInfo != null && cliqueMissionInfo2 != null)
 			{
-				if (cliqueMissionInfo2.State == cliqueMissionInfo3.State)
+				if (cliqueMissionInfo.State == cliqueMissionInfo2.State)
 				{
 					return num2 - num3;
 				}
-				if (cliqueMissionInfo2.State == CliqueMissionState.Completed)
+				if (cliqueMissionInfo.State == CliqueMissionState.Completed)
 				{
 					return -1;
 				}
-				if (cliqueMissionInfo3.State == CliqueMissionState.Completed)
+				if (cliqueMissionInfo2.State == CliqueMissionState.Completed)
 				{
 					return 1;
 				}
 			}
-			if (cliqueMissionInfo2 != null && cliqueMissionInfo2.State == CliqueMissionState.Completed)
+			if (cliqueMissionInfo != null && cliqueMissionInfo.State == CliqueMissionState.Completed)
 			{
 				return -1;
 			}
-			return (cliqueMissionInfo3 != null && cliqueMissionInfo3.State == CliqueMissionState.Completed) ? 1 : (num2 - num3);
+			return (cliqueMissionInfo2 != null && cliqueMissionInfo2.State == CliqueMissionState.Completed) ? 1 : (num2 - num3);
 		});
 		for (int num = 0; num < mSortedList.Count; num++)
 		{
 			CliqueEventItemUICtrl cliqueEventItemUICtrl = m_EvtItemCtrls.CreateItem();
 			cliqueEventItemUICtrl.MainCtrl = rootCtrl;
-			CliqueMissionInfo cliqueMissionInfo = PlayerContext.GamePlayer._0024avd(mSortedList.get_Item(num));
-			cliqueEventItemUICtrl.ShowEvent(mSortedList.get_Item(num), cliqueMissionInfo);
+			cliqueEventItemUICtrl.ShowEvent(p2: PlayerContext.GamePlayer._0024cwd(mSortedList.get_Item(num)), p1: mSortedList.get_Item(num));
 		}
-		m_txtPoetry1.text = ConfigDataUtils._0024MGb(_1.Poetry1StrKey);
-		m_txtPoetry2.text = ConfigDataUtils._0024MGb(_1.Poetry2StrKey);
-		m_imgPortrait.sprite = AssetUtility.GetSprite(_1.Portrait);
-		m_CliqueCfg = _1;
+		m_txtPoetry1.text = ConfigDataUtils._0024Shb(p1.Poetry1StrKey);
+		m_txtPoetry2.text = ConfigDataUtils._0024Shb(p1.Poetry2StrKey);
+		m_imgPortrait.sprite = AssetUtility.GetSprite(p1.Portrait);
+		m_CliqueCfg = p1;
 		UpdateSecretRd();
 	}
 
@@ -100,7 +99,7 @@ public sealed class CliqueDetailUICtrl : UIControllerBase
 
 	public void Hide()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -117,27 +116,27 @@ public sealed class CliqueDetailUICtrl : UIControllerBase
 
 	public void UpdateSecretRd()
 	{
-		bool flag = false;
+		bool p = false;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		foreach (int secretID in m_CliqueCfg.SecretIDs)
 		{
 			ConfigDataCliqueSecret configDataCliqueSecret = ConfigDataLoader.Instance.GetConfigDataCliqueSecret(secretID);
-			bool flag2 = false;
+			bool flag = false;
 			for (int i = 0; i < configDataCliqueSecret.EventIDs.Count; i++)
 			{
-				CliqueMissionInfo cliqueMissionInfo = projectUPlayerContext.GamePlayer._0024avd(configDataCliqueSecret.EventIDs.get_Item(i));
+				CliqueMissionInfo cliqueMissionInfo = projectUPlayerContext.GamePlayer._0024cwd(configDataCliqueSecret.EventIDs.get_Item(i));
 				if (cliqueMissionInfo == null || cliqueMissionInfo.State != CliqueMissionState.GainReward)
 				{
-					flag2 = true;
+					flag = true;
 					break;
 				}
 			}
-			if (!flag2 && CliqueSecretItemUICtrl.IsNew(secretID))
+			if (!flag && CliqueSecretItemUICtrl.IsNew(secretID))
 			{
-				flag = true;
+				p = true;
 				break;
 			}
 		}
-		m_secretrdMark.SetActiveSafely(flag);
+		m_secretrdMark.SetActiveSafely(p);
 	}
 }

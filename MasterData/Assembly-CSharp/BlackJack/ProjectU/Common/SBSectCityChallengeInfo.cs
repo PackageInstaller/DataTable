@@ -6,13 +6,13 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectCityChallengeInfo
 {
 	[CompilerGenerated]
-	private int _0024lqA;
+	private int _0024eQA;
 
 	[CompilerGenerated]
-	private SBSectCityChallengeStatus _0024LqA;
+	private SBSectCityChallengeStatus _0024EQA;
 
 	[CompilerGenerated]
-	private int _0024mqA;
+	private int _0024fQA;
 
 	public HashSet<int> GainAchievements = new HashSet<int>();
 
@@ -21,12 +21,12 @@ public class SBSectCityChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lqA;
+			return _0024eQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lqA = value;
+			_0024eQA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class SBSectCityChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LqA;
+			return _0024EQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LqA = value;
+			_0024EQA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class SBSectCityChallengeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mqA;
+			return _0024fQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mqA = value;
+			_0024fQA = value;
 		}
 	}
 }

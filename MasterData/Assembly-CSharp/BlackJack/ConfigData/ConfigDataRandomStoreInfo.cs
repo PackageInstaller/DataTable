@@ -129,16 +129,16 @@ public sealed class ConfigDataRandomStoreInfo : IMessage<ConfigDataRandomStoreIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRandomStoreInfo(ConfigDataRandomStoreInfo _1)
+	public ConfigDataRandomStoreInfo(ConfigDataRandomStoreInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ItemCount_ = _1.ItemCount_;
-		RefreshType_ = _1.RefreshType_;
-		Param_ = _1.Param_;
-		CurrencyType_ = _1.CurrencyType_;
-		Price_ = _1.Price_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ItemCount_ = p1.ItemCount_;
+		RefreshType_ = p1.RefreshType_;
+		Param_ = p1.Param_;
+		CurrencyType_ = p1.CurrencyType_;
+		Price_ = p1.Price_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ConfigDataRandomStoreInfo : IMessage<ConfigDataRandomStoreIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRandomStoreInfo);
+		return Equals(p1 as ConfigDataRandomStoreInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRandomStoreInfo _1)
+	public bool Equals(ConfigDataRandomStoreInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ItemCount != _1.ItemCount)
+		if (ItemCount != p1.ItemCount)
 		{
 			return false;
 		}
-		if (RefreshType != _1.RefreshType)
+		if (RefreshType != p1.RefreshType)
 		{
 			return false;
 		}
-		if (Param != _1.Param)
+		if (Param != p1.Param)
 		{
 			return false;
 		}
-		if (CurrencyType != _1.CurrencyType)
+		if (CurrencyType != p1.CurrencyType)
 		{
 			return false;
 		}
-		if (Price != _1.Price)
+		if (Price != p1.Price)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ConfigDataRandomStoreInfo : IMessage<ConfigDataRandomStoreIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ItemCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ItemCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ItemCount);
 		}
 		if (RefreshType != RandomStoreRefreshType.RandomStoreRefreshType_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)RefreshType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)RefreshType);
 		}
 		if (Param != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Param);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Param);
 		}
 		if (CurrencyType != CurrencyType.CurrencyType_Unknow)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)CurrencyType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)CurrencyType);
 		}
 		if (Price != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Price);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Price);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ConfigDataRandomStoreInfo : IMessage<ConfigDataRandomStoreIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRandomStoreInfo _1)
+	public void MergeFrom(ConfigDataRandomStoreInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ItemCount != 0)
+			if (p1.ItemCount != 0)
 			{
-				ItemCount = _1.ItemCount;
+				ItemCount = p1.ItemCount;
 			}
-			if (_1.RefreshType != RandomStoreRefreshType.RandomStoreRefreshType_None)
+			if (p1.RefreshType != RandomStoreRefreshType.RandomStoreRefreshType_None)
 			{
-				RefreshType = _1.RefreshType;
+				RefreshType = p1.RefreshType;
 			}
-			if (_1.Param != 0)
+			if (p1.Param != 0)
 			{
-				Param = _1.Param;
+				Param = p1.Param;
 			}
-			if (_1.CurrencyType != CurrencyType.CurrencyType_Unknow)
+			if (p1.CurrencyType != CurrencyType.CurrencyType_Unknow)
 			{
-				CurrencyType = _1.CurrencyType;
+				CurrencyType = p1.CurrencyType;
 			}
-			if (_1.Price != 0)
+			if (p1.Price != 0)
 			{
-				Price = _1.Price;
+				Price = p1.Price;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ItemCount = _1.ReadInt32();
+				ItemCount = p1.ReadInt32();
 				break;
 			case 32u:
-				RefreshType_ = (RandomStoreRefreshType)_1.ReadEnum();
+				RefreshType_ = (RandomStoreRefreshType)p1.ReadEnum();
 				break;
 			case 40u:
-				Param = _1.ReadInt32();
+				Param = p1.ReadInt32();
 				break;
 			case 48u:
-				CurrencyType_ = (CurrencyType)_1.ReadEnum();
+				CurrencyType_ = (CurrencyType)p1.ReadEnum();
 				break;
 			case 56u:
-				Price = _1.ReadInt32();
+				Price = p1.ReadInt32();
 				break;
 			}
 		}

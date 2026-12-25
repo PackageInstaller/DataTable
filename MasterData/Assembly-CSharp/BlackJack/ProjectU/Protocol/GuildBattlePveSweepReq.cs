@@ -95,14 +95,14 @@ public sealed class GuildBattlePveSweepReq : IMessage<GuildBattlePveSweepReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public GuildBattlePveSweepReq(GuildBattlePveSweepReq _1)
+	public GuildBattlePveSweepReq(GuildBattlePveSweepReq p1)
 		: this()
 	{
-		LibraryId_ = _1.LibraryId_;
-		TeamIndex_ = _1.TeamIndex_;
-		ConfigId_ = _1.ConfigId_;
-		Stage_ = _1.Stage_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LibraryId_ = p1.LibraryId_;
+		TeamIndex_ = p1.TeamIndex_;
+		ConfigId_ = p1.ConfigId_;
+		Stage_ = p1.Stage_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class GuildBattlePveSweepReq : IMessage<GuildBattlePveSweepReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildBattlePveSweepReq);
+		return Equals(p1 as GuildBattlePveSweepReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildBattlePveSweepReq _1)
+	public bool Equals(GuildBattlePveSweepReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LibraryId != _1.LibraryId)
+		if (LibraryId != p1.LibraryId)
 		{
 			return false;
 		}
-		if (TeamIndex != _1.TeamIndex)
+		if (TeamIndex != p1.TeamIndex)
 		{
 			return false;
 		}
-		if (ConfigId != _1.ConfigId)
+		if (ConfigId != p1.ConfigId)
 		{
 			return false;
 		}
-		if (Stage != _1.Stage)
+		if (Stage != p1.Stage)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class GuildBattlePveSweepReq : IMessage<GuildBattlePveSweepReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LibraryId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(LibraryId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(LibraryId);
 		}
 		if (TeamIndex != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(TeamIndex);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(TeamIndex);
 		}
 		if (ConfigId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ConfigId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ConfigId);
 		}
 		if (Stage != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Stage);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Stage);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class GuildBattlePveSweepReq : IMessage<GuildBattlePveSweepReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildBattlePveSweepReq _1)
+	public void MergeFrom(GuildBattlePveSweepReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.LibraryId != 0)
+			if (p1.LibraryId != 0)
 			{
-				LibraryId = _1.LibraryId;
+				LibraryId = p1.LibraryId;
 			}
-			if (_1.TeamIndex != 0)
+			if (p1.TeamIndex != 0)
 			{
-				TeamIndex = _1.TeamIndex;
+				TeamIndex = p1.TeamIndex;
 			}
-			if (_1.ConfigId != 0)
+			if (p1.ConfigId != 0)
 			{
-				ConfigId = _1.ConfigId;
+				ConfigId = p1.ConfigId;
 			}
-			if (_1.Stage != 0)
+			if (p1.Stage != 0)
 			{
-				Stage = _1.Stage;
+				Stage = p1.Stage;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LibraryId = _1.ReadInt32();
+				LibraryId = p1.ReadInt32();
 				break;
 			case 16u:
-				TeamIndex = _1.ReadInt32();
+				TeamIndex = p1.ReadInt32();
 				break;
 			case 24u:
-				ConfigId = _1.ReadInt32();
+				ConfigId = p1.ReadInt32();
 				break;
 			case 32u:
-				Stage = _1.ReadInt32();
+				Stage = p1.ReadInt32();
 				break;
 			}
 		}

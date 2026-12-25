@@ -37,24 +37,24 @@ public class XiYouSingleResultItemUICtrl : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_collectBtn.OnClick.AddListener(OnCollectClick);
-		m_descText.OnLinkClick.AddListener((string text, string text2) =>
+		m_descText.OnLinkClick.AddListener((string p1, string p2) =>
 		{
-			OnContentLinkTextClick(m_descText, text, text2);
+			OnContentLinkTextClick(m_descText, p1, p2);
 		});
 		m_descText.NeedPassClickEvent = true;
 	}
 
-	public void UpdateView(int _1, XiyouRewardEventInfo.RewardItem _1)
+	public void UpdateView(int p1, XiyouRewardEventInfo.RewardItem p2)
 	{
-		m_index = _1;
-		if (_1.IsSelect)
+		m_index = p1;
+		if (p2.IsSelect)
 		{
-			this.SetActiveSafely(_1: false);
+			this.SetActiveSafely(p2: false);
 			return;
 		}
-		this.SetActiveSafely(_1: true);
-		m_numText.text = _1.Count.ToString();
-		switch (_1.Type)
+		this.SetActiveSafely(p2: true);
+		m_numText.text = p2.Count.ToString();
+		switch (p2.Type)
 		{
 		case XiyouRewardType.XiyouRewardType_Gold:
 		{
@@ -70,14 +70,14 @@ public class XiYouSingleResultItemUICtrl : UIControllerBase
 		}
 		case XiyouRewardType.XiyouRewardType_Relic:
 		{
-			ConfigDataXiyouRelicsInfo configDataXiyouRelicsInfo = ConfigDataLoader.Instance.GetConfigDataXiyouRelicsInfo(_1.Id);
+			ConfigDataXiyouRelicsInfo configDataXiyouRelicsInfo = ConfigDataLoader.Instance.GetConfigDataXiyouRelicsInfo(p2.Id);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataXiyouRelicsInfo.ItemId);
 			RefreshInfo(configDataItemInfo);
 			break;
 		}
 		case XiyouRewardType.XiyouRewardType_RelicChest:
 		{
-			ConfigDataXiyouRelicChestInfo configDataXiyouRelicChestInfo = ConfigDataLoader.Instance.GetConfigDataXiyouRelicChestInfo(_1.Id);
+			ConfigDataXiyouRelicChestInfo configDataXiyouRelicChestInfo = ConfigDataLoader.Instance.GetConfigDataXiyouRelicChestInfo(p2.Id);
 			m_nameText.text = configDataXiyouRelicChestInfo.Name;
 			m_descText.text = configDataXiyouRelicChestInfo.Desc;
 			m_icon.sprite = AssetUtility.GetSprite(configDataXiyouRelicChestInfo.Icon);
@@ -85,7 +85,7 @@ public class XiYouSingleResultItemUICtrl : UIControllerBase
 		}
 		case XiyouRewardType.XiyouRewardType_CardPack:
 		{
-			ConfigDataXiyouCardPackInfo configDataXiyouCardPackInfo = ConfigDataLoader.Instance.GetConfigDataXiyouCardPackInfo(_1.Id);
+			ConfigDataXiyouCardPackInfo configDataXiyouCardPackInfo = ConfigDataLoader.Instance.GetConfigDataXiyouCardPackInfo(p2.Id);
 			m_nameText.text = configDataXiyouCardPackInfo.Name;
 			m_descText.text = configDataXiyouCardPackInfo.Desc;
 			m_icon.sprite = AssetUtility.GetSprite(configDataXiyouCardPackInfo.IconRes);
@@ -94,13 +94,13 @@ public class XiYouSingleResultItemUICtrl : UIControllerBase
 		}
 	}
 
-	private void RefreshInfo(ConfigDataItemInfo _1)
+	private void RefreshInfo(ConfigDataItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_nameText.text = _1.ItemName;
-			m_descText.text = _1.ItemDesc;
-			m_icon.sprite = AssetUtility.GetSprite(_1.ItemIcon);
+			m_nameText.text = p1.ItemName;
+			m_descText.text = p1.ItemDesc;
+			m_icon.sprite = AssetUtility.GetSprite(p1.ItemIcon);
 		}
 	}
 
@@ -112,27 +112,27 @@ public class XiYouSingleResultItemUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnContentLinkTextClick(Text _1, string _1, string _1)
+	private void OnContentLinkTextClick(Text p1, string p2, string p3)
 	{
 		if (null == m_rootLayer)
 		{
 			m_rootLayer = transform.GetComponentInParent<UISceneLayer>();
 		}
-		RectTransform component = _1.GetComponent<RectTransform>();
+		RectTransform component = p1.GetComponent<RectTransform>();
 		Vector3 vector = m_rootLayer.transform.worldToLocalMatrix.MultiplyPoint3x4(component.position);
-		Vector2 vector2 = ((vector.x < 0f) ? new Vector2(vector.x + 450f, 0f) : new Vector2(vector.x - 450f, 0f));
-		if (_1.Equals("skill"))
+		Vector2 p4 = ((vector.x < 0f) ? new Vector2(vector.x + 450f, 0f) : new Vector2(vector.x - 450f, 0f));
+		if (p2.Equals("skill"))
 		{
-			CommonSkillSimpleDescUIController.ShowSkillDesc(_1, m_rootLayer.transform, vector2);
+			CommonSkillSimpleDescUIController.ShowSkillDesc(p3, m_rootLayer.transform, p4);
 		}
-		else if (_1.Equals("buff"))
+		else if (p2.Equals("buff"))
 		{
-			CommonSkillSimpleDescUIController.ShowBuffDesc(_1, m_rootLayer.transform, vector2);
+			CommonSkillSimpleDescUIController.ShowBuffDesc(p3, m_rootLayer.transform, p4);
 		}
-		else if (_1.Equals("soushenCard"))
+		else if (p2.Equals("soushenCard"))
 		{
-			int num = int.Parse(_1);
-			SouShenCardDetailUITask.StartUITask(null, 0, num, false, false, true);
+			int p5 = int.Parse(p3);
+			SouShenCardDetailUITask.StartUITask(null, 0, p5, p4: false, p5: false, p6: true);
 		}
 	}
 }

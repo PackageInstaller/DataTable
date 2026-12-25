@@ -6,51 +6,51 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 public abstract class SelfBuildSectDataSectionBase : DataSection
 {
 	[CompilerGenerated]
-	private int _0024ttb;
+	private int _0024PTb;
 
 	[CompilerGenerated]
-	private SBSectSeasonStage _0024Ttb;
+	private SBSectSeasonStage _0024qTb;
 
 	[CompilerGenerated]
-	private int _0024utb;
+	private int _0024QTb;
 
 	[CompilerGenerated]
-	private bool _0024Utb;
+	private bool _0024rTb;
 
 	[CompilerGenerated]
-	private bool _0024vtb;
+	private bool _0024RTb;
 
 	protected Dictionary<int, SBSectCharacterInfo> m_sectCharList = new Dictionary<int, SBSectCharacterInfo>();
 
 	[CompilerGenerated]
-	private int _0024Vtb;
+	private int _0024sTb;
 
 	[CompilerGenerated]
-	private int _0024wtb;
+	private int _0024STb;
 
-	private List<int> _0024Wtb = new List<int>();
+	private List<int> _0024tTb = new List<int>();
 
-	private List<int> _0024xtb = new List<int>();
-
-	[CompilerGenerated]
-	private bool _0024Xtb;
+	private List<int> _0024TTb = new List<int>();
 
 	[CompilerGenerated]
-	private SBSectCustomizedActorInfo _0024ytb;
-
-	private Dictionary<int, int> _0024Ytb = new Dictionary<int, int>();
-
-	private Dictionary<int, int> _0024ztb = new Dictionary<int, int>();
+	private bool _0024uTb;
 
 	[CompilerGenerated]
-	private SBSectSeasonInfo _0024Ztb;
+	private SBSectCustomizedActorInfo _0024UTb;
+
+	private Dictionary<int, int> _0024vTb = new Dictionary<int, int>();
+
+	private Dictionary<int, int> _0024VTb = new Dictionary<int, int>();
+
+	[CompilerGenerated]
+	private SBSectSeasonInfo _0024wTb;
 
 	public List<SBSectOrganSurgeryInfo> m_organSurgeryInfos = new List<SBSectOrganSurgeryInfo>();
 
 	public List<SBSectOrganInfo> m_organInfos = new List<SBSectOrganInfo>();
 
 	[CompilerGenerated]
-	private int _0024aTb;
+	private int _0024WTb;
 
 	public SBSectHuanShouCommonInfo HuanShouCommonInfo = new SBSectHuanShouCommonInfo();
 
@@ -59,12 +59,12 @@ public abstract class SelfBuildSectDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024ttb;
+			return _0024PTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ttb = value;
+			_0024PTb = value;
 		}
 	}
 
@@ -73,12 +73,12 @@ public abstract class SelfBuildSectDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024Ttb;
+			return _0024qTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Ttb = value;
+			_0024qTb = value;
 		}
 	}
 
@@ -87,12 +87,12 @@ public abstract class SelfBuildSectDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024utb;
+			return _0024QTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024utb = value;
+			_0024QTb = value;
 		}
 	}
 
@@ -101,12 +101,12 @@ public abstract class SelfBuildSectDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024Utb;
+			return _0024rTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Utb = value;
+			_0024rTb = value;
 		}
 	}
 
@@ -115,12 +115,12 @@ public abstract class SelfBuildSectDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024vtb;
+			return _0024RTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vtb = value;
+			_0024RTb = value;
 		}
 	}
 
@@ -129,12 +129,12 @@ public abstract class SelfBuildSectDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024Vtb;
+			return _0024sTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Vtb = value;
+			_0024sTb = value;
 		}
 	}
 
@@ -143,30 +143,30 @@ public abstract class SelfBuildSectDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024wtb;
+			return _0024STb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wtb = value;
+			_0024STb = value;
 		}
 	}
 
-	public List<int> HomeStyleIds => _0024Wtb;
+	public List<int> HomeStyleIds => _0024tTb;
 
-	public List<int> PlaqueStyleIds => _0024xtb;
+	public List<int> PlaqueStyleIds => _0024TTb;
 
 	public bool ShiTuRelationIsReady
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Xtb;
+			return _0024uTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Xtb = value;
+			_0024uTb = value;
 		}
 	}
 
@@ -175,30 +175,30 @@ public abstract class SelfBuildSectDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024ytb;
+			return _0024UTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ytb = value;
+			_0024UTb = value;
 		}
 	}
 
-	public Dictionary<int, int> ShiFuInfos => _0024Ytb;
+	public Dictionary<int, int> ShiFuInfos => _0024vTb;
 
-	public Dictionary<int, int> TuDiInfos => _0024ztb;
+	public Dictionary<int, int> TuDiInfos => _0024VTb;
 
 	public SBSectSeasonInfo SeasonInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Ztb;
+			return _0024wTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Ztb = value;
+			_0024wTb = value;
 		}
 	}
 
@@ -207,16 +207,16 @@ public abstract class SelfBuildSectDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024aTb;
+			return _0024WTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aTb = value;
+			_0024WTb = value;
 		}
 	}
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_SelfBuildSect;
 	}
@@ -241,18 +241,18 @@ public abstract class SelfBuildSectDataSectionBase : DataSection
 		m_organInfos.Clear();
 	}
 
-	public void _0024TVc()
+	public void _0024OWc()
 	{
 		m_sectCharList.Clear();
-		_0024uGd();
+		_0024wHd();
 	}
 
-	public int _0024uVc()
+	public int _0024pWc()
 	{
 		return m_sectCharList.Count;
 	}
 
-	public IEnumerable<SBSectCharacterInfo> _0024UVc()
+	public IEnumerable<SBSectCharacterInfo> _0024PWc()
 	{
 		foreach (KeyValuePair<int, SBSectCharacterInfo> sectChar in m_sectCharList)
 		{
@@ -260,40 +260,40 @@ public abstract class SelfBuildSectDataSectionBase : DataSection
 		}
 	}
 
-	public bool _0024vVc(int _1)
+	public bool _0024qWc(int p1)
 	{
-		return m_sectCharList.ContainsKey(_1);
+		return m_sectCharList.ContainsKey(p1);
 	}
 
-	public SBSectCharacterInfo _0024VVc(int _1)
+	public SBSectCharacterInfo _0024QWc(int p1)
 	{
-		if (!m_sectCharList.TryGetValue(_1, out var value))
+		if (!m_sectCharList.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
 		return value;
 	}
 
-	public void _0024wVc(SBSectCharacterInfo _1)
+	public void _0024rWc(SBSectCharacterInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_sectCharList.set_Item(_1.CharId, _1);
+			m_sectCharList.set_Item(p1.CharId, p1);
 		}
 	}
 
-	public void _0024WVc(SBSectCharacterInfo _1)
+	public void _0024RWc(SBSectCharacterInfo p1)
 	{
-		m_sectCharList.set_Item(_1.CharId, _1);
-		_0024uGd();
+		m_sectCharList.set_Item(p1.CharId, p1);
+		_0024wHd();
 	}
 
-	public void _0024xVc(SBSectCharacterInfo _1)
+	public void _0024sWc(SBSectCharacterInfo p1)
 	{
-		if (_1 != null && _0024vVc(_1.CharId))
+		if (p1 != null && _0024qWc(p1.CharId))
 		{
-			m_sectCharList.set_Item(_1.CharId, _1);
-			_0024uGd();
+			m_sectCharList.set_Item(p1.CharId, p1);
+			_0024wHd();
 		}
 	}
 }

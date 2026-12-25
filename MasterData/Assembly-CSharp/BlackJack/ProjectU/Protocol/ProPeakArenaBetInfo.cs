@@ -88,14 +88,14 @@ public sealed class ProPeakArenaBetInfo : IMessage<ProPeakArenaBetInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaBetInfo(ProPeakArenaBetInfo _1)
+	public ProPeakArenaBetInfo(ProPeakArenaBetInfo p1)
 		: this()
 	{
-		SeasonId_ = _1.SeasonId_;
-		Bets_ = _1.Bets_.Clone();
-		TodayBetJettonNums_ = _1.TodayBetJettonNums_;
-		TodayBuyJettonNums_ = _1.TodayBuyJettonNums_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SeasonId_ = p1.SeasonId_;
+		Bets_ = p1.Bets_.Clone();
+		TodayBetJettonNums_ = p1.TodayBetJettonNums_;
+		TodayBuyJettonNums_ = p1.TodayBuyJettonNums_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProPeakArenaBetInfo : IMessage<ProPeakArenaBetInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaBetInfo);
+		return Equals(p1 as ProPeakArenaBetInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaBetInfo _1)
+	public bool Equals(ProPeakArenaBetInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		if (!Bets_.Equals(_1.Bets_))
+		if (!Bets_.Equals(p1.Bets_))
 		{
 			return false;
 		}
-		if (TodayBetJettonNums != _1.TodayBetJettonNums)
+		if (TodayBetJettonNums != p1.TodayBetJettonNums)
 		{
 			return false;
 		}
-		if (TodayBuyJettonNums != _1.TodayBuyJettonNums)
+		if (TodayBuyJettonNums != p1.TodayBuyJettonNums)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProPeakArenaBetInfo : IMessage<ProPeakArenaBetInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SeasonId);
 		}
-		Bets_.WriteTo(_1, _repeated_Bets_codec);
+		Bets_.WriteTo(p1, _repeated_Bets_codec);
 		if (TodayBetJettonNums != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(TodayBetJettonNums);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(TodayBetJettonNums);
 		}
 		if (TodayBuyJettonNums != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TodayBuyJettonNums);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TodayBuyJettonNums);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,49 +220,49 @@ public sealed class ProPeakArenaBetInfo : IMessage<ProPeakArenaBetInfo>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaBetInfo _1)
+	public void MergeFrom(ProPeakArenaBetInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SeasonId != 0)
+			if (p1.SeasonId != 0)
 			{
-				SeasonId = _1.SeasonId;
+				SeasonId = p1.SeasonId;
 			}
-			Bets_.Add(_1.Bets_);
-			if (_1.TodayBetJettonNums != 0)
+			Bets_.Add(p1.Bets_);
+			if (p1.TodayBetJettonNums != 0)
 			{
-				TodayBetJettonNums = _1.TodayBetJettonNums;
+				TodayBetJettonNums = p1.TodayBetJettonNums;
 			}
-			if (_1.TodayBuyJettonNums != 0)
+			if (p1.TodayBuyJettonNums != 0)
 			{
-				TodayBuyJettonNums = _1.TodayBuyJettonNums;
+				TodayBuyJettonNums = p1.TodayBuyJettonNums;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			case 18u:
-				Bets_.AddEntriesFrom(_1, _repeated_Bets_codec);
+				Bets_.AddEntriesFrom(p1, _repeated_Bets_codec);
 				break;
 			case 24u:
-				TodayBetJettonNums = _1.ReadInt32();
+				TodayBetJettonNums = p1.ReadInt32();
 				break;
 			case 32u:
-				TodayBuyJettonNums = _1.ReadInt32();
+				TodayBuyJettonNums = p1.ReadInt32();
 				break;
 			}
 		}

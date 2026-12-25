@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class UnLockHintUITask(string _1) : UITask(typeof(UnLockHintUITask).Name)
+public sealed class UnLockHintUITask(string p1) : UITask(typeof(UnLockHintUITask).Name)
 {
 	private UnLockHintUIController m_hintController;
 
@@ -41,24 +41,24 @@ public sealed class UnLockHintUITask(string _1) : UITask(typeof(UnLockHintUITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static UnLockHintUITask StartByWayPoint(int _1)
+	public static UnLockHintUITask StartByWayPoint(int p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(UnLockHintUITask).Name);
-		uIIntentCustom.SetParam("WayPointEventId", _1);
+		uIIntentCustom.SetParam("WayPointEventId", p1);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as UnLockHintUITask;
 	}
 
-	public static UnLockHintUITask StartByRiftChapter(int _1)
+	public static UnLockHintUITask StartByRiftChapter(int p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(UnLockHintUITask).Name);
-		uIIntentCustom.SetParam("RiftChapterId", _1);
+		uIIntentCustom.SetParam("RiftChapterId", p1);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as UnLockHintUITask;
 	}
 
-	public static UnLockHintUITask StartByRiftSection(int _1)
+	public static UnLockHintUITask StartByRiftSection(int p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(UnLockHintUITask).Name);
-		uIIntentCustom.SetParam("RiftSectionId", _1);
+		uIIntentCustom.SetParam("RiftSectionId", p1);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as UnLockHintUITask;
 	}
 
@@ -66,7 +66,7 @@ public sealed class UnLockHintUITask(string _1) : UITask(typeof(UnLockHintUITask
 	{
 		base.InitAllUIControllers();
 		m_hintController = m_uiCtrlArray[0] as UnLockHintUIController;
-		m_hintController.SetButtonClickListener("BlackBGButton", delegate
+		m_hintController.SetButtonClickListener("BlackBGButton", (UIControllerBase p1) =>
 		{
 			CloseTask();
 		});
@@ -84,7 +84,7 @@ public sealed class UnLockHintUITask(string _1) : UITask(typeof(UnLockHintUITask
 		int structParam = obj.GetStructParam<int>("WayPointEventId");
 		int structParam2 = obj.GetStructParam<int>("RiftChapterId");
 		int structParam3 = obj.GetStructParam<int>("RiftSectionId");
-		List<UnLockHintInfo> list = null;
+		List<UnLockHintInfo> p = null;
 		if (structParam > 0)
 		{
 			ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(structParam);
@@ -94,7 +94,7 @@ public sealed class UnLockHintUITask(string _1) : UITask(typeof(UnLockHintUITask
 			}
 			else
 			{
-				list = ConditionDescribe.GetUnlockList(configDataWayPointEventInfo.UnlockCondition);
+				p = ConditionDescribe.GetUnlockList(configDataWayPointEventInfo.UnlockCondition);
 			}
 		}
 		if (structParam3 > 0)
@@ -106,7 +106,7 @@ public sealed class UnLockHintUITask(string _1) : UITask(typeof(UnLockHintUITask
 			}
 			else
 			{
-				list = ConditionDescribe.GetUnlockList(configDataRiftSectionInfo.UnlockConditions);
+				p = ConditionDescribe.GetUnlockList(configDataRiftSectionInfo.UnlockConditions);
 			}
 		}
 		if (structParam2 > 0)
@@ -118,15 +118,15 @@ public sealed class UnLockHintUITask(string _1) : UITask(typeof(UnLockHintUITask
 			}
 			else
 			{
-				list = ConditionDescribe.GetUnlockList(configDataRiftChapterInfo.UnlockConditions);
+				p = ConditionDescribe.GetUnlockList(configDataRiftChapterInfo.UnlockConditions);
 			}
 		}
-		m_hintController.UpdatView(list);
+		m_hintController.UpdatView(p);
 	}
 
 	private void CloseTask()
 	{
-		PlayUIProcess(m_hintController.CreateUIProcess(), _1: true, delegate
+		PlayUIProcess(m_hintController.CreateUIProcess(), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 		});

@@ -39,26 +39,26 @@ public class BuddhaUITopController : MonoBehaviour
 		component2.onClick.AddListener(onConsumeBtnClick);
 	}
 
-	public void SetBelongUITask(UITaskBase _1)
+	public void SetBelongUITask(UITaskBase p1)
 	{
-		m_currencyCtrl.m_belongTask = _1;
+		m_currencyCtrl.m_belongTask = p1;
 	}
 
-	public void Show(ConfigDataBuddhaAffixLevelInfo _1)
+	public void Show(ConfigDataBuddhaAffixLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		m_energy.SetActiveSafely(_1.LevelType == BuddhaLevelType.BuddhaLevelType_Daily);
-		m_consume.SetActiveSafely(_1.LevelType == BuddhaLevelType.BuddhaLevelType_Challenge);
-		m_itemCnf = BuddhaUIUtil.GetBuddhaSurportItemCnf(_1.BuddhaId);
-		if (_1.LevelType == BuddhaLevelType.BuddhaLevelType_Daily)
+		m_energy.SetActiveSafely(p1.LevelType == BuddhaLevelType.BuddhaLevelType_Daily);
+		m_consume.SetActiveSafely(p1.LevelType == BuddhaLevelType.BuddhaLevelType_Challenge);
+		m_itemCnf = BuddhaUIUtil.GetBuddhaSurportItemCnf(p1.BuddhaId);
+		if (p1.LevelType == BuddhaLevelType.BuddhaLevelType_Daily)
 		{
 			m_currencyCtrl.UpdatePlayerResource();
 			return;
 		}
-		int num = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024NKD(_1.BuddhaId) : 0);
+		int num = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024PLD(p1.BuddhaId) : 0);
 		m_consumeTxt.text = num.ToString();
 		if (m_itemCnf != null && null != m_consumeImg)
 		{

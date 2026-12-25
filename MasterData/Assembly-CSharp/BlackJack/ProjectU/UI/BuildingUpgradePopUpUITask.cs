@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BuildingUpgradePopUpUITask(string _1) : UITask(_1)
+public class BuildingUpgradePopUpUITask(string p1) : UITask(p1)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -50,11 +50,11 @@ public class BuildingUpgradePopUpUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(HomeBuildingType _1)
+	public static void StartUITask(HomeBuildingType p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BuildingUpgradePopUpUITask).Name);
-		uIIntentCustom.SetParam(s_typeKey, _1);
-		if (UIManager.Instance.StartUITask(uIIntentCustom, true) == null)
+		uIIntentCustom.SetParam(s_typeKey, p1);
+		if (UIManager.Instance.StartUITask(uIIntentCustom, p2: true) == null)
 		{
 			Debug.LogError("BuildingUpdatePopUpUITask :: StartUITask has failed");
 		}
@@ -66,12 +66,12 @@ public class BuildingUpgradePopUpUITask(string _1) : UITask(_1)
 		if (Time.time > m_currTime)
 		{
 			m_currTime = Time.time + m_interval;
-			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(m_buildingType);
+			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024bce<HomeBuilding>(m_buildingType);
 			if (m_controller != null && homeBuilding.IsInLevelUp())
 			{
 				m_controller.RefreshTime(m_buildingType);
 			}
-			if (m_controller != null && homeBuilding.IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024NTd()))
+			if (m_controller != null && homeBuilding.IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024PUd()))
 			{
 				ConfigDataHomeBuildingLevelInfo configDataHomeBuildingLevelInfo = ConfigDataLoader.Instance.GetConfigDataHomeBuildingLevelInfo(homeBuilding.GetLevel());
 				m_controller.ChangeState(homeBuilding, configDataHomeBuildingLevelInfo);
@@ -79,16 +79,16 @@ public class BuildingUpgradePopUpUITask(string _1) : UITask(_1)
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		GetParamsFromIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		GetParamsFromIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1 = null)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2 = null)
 	{
-		GetParamsFromIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		GetParamsFromIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -101,29 +101,29 @@ public class BuildingUpgradePopUpUITask(string _1) : UITask(_1)
 		return new List<string> { ConstDefine.m_homeCommonUpgradeBtnUIResPath };
 	}
 
-	private void OnBackBtnClicked(UIControllerBase _1)
+	private void OnBackBtnClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_controller.CreateUIProcess("Close"), _1: true, delegate
+		PlayUIProcess(m_controller.CreateUIProcess("Close"), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
 	}
 
-	private void OnUpgradeBtnClicked(UIControllerBase _1)
+	private void OnUpgradeBtnClicked(UIControllerBase p1)
 	{
 		Pause();
 		BuildingUpgradeDescUITask.StartUITask(CurrentIntent, m_buildingType);
 	}
 
-	private void OnEmptyBgClicked(UIControllerBase _1)
+	private void OnEmptyBgClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_controller.CreateUIProcess("Close"), _1: true, delegate
+		PlayUIProcess(m_controller.CreateUIProcess("Close"), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
 	}
 
-	private void OnConfirmCompleteUpgrade(UIControllerBase _1)
+	private void OnConfirmCompleteUpgrade(UIControllerBase p1)
 	{
 		BuildingUpgradeCompleteNetTask buildingUpgradeCompleteNetTask = new BuildingUpgradeCompleteNetTask(HomeUpgradeUtility.FindBuildingCfgByType(m_buildingType).ID);
 		buildingUpgradeCompleteNetTask.EventOnStop += (Task task) =>
@@ -139,7 +139,7 @@ public class BuildingUpgradePopUpUITask(string _1) : UITask(_1)
 			else if (buildingUpgradeCompleteNetTask2.Result == 0)
 			{
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_Upgrade, m_buildingType);
+				Singleton<EventManager>.Instance._0024BOb(EventID.HomeBuilding_Upgrade, m_buildingType);
 			}
 			else
 			{
@@ -158,13 +158,13 @@ public class BuildingUpgradePopUpUITask(string _1) : UITask(_1)
 		m_controller.SetButtonClickListener("m_checkButton", OnUpgradeBtnClicked);
 		m_controller.SetButtonClickListener("m_emptyBg", OnEmptyBgClicked);
 		m_controller.SetButtonClickListener("m_updateCompeleteButton", OnConfirmCompleteUpgrade);
-		m_btnCtrl = HomeUpgradeLevelCtrl.CreateUpgradeLevelCtrl(m_controller.m_homeCommonUpgradeDummy.transform, m_currIntent, _1: true);
+		m_btnCtrl = HomeUpgradeLevelCtrl.CreateUpgradeLevelCtrl(m_controller.m_homeCommonUpgradeDummy.transform, m_currIntent, p3: true);
 	}
 
 	protected override void UpdateView()
 	{
 		ConfigDataHomeBuildingInfo configDataHomeBuildingInfo = HomeUpgradeUtility.FindBuildingCfgByType(m_buildingType);
-		ConfigDataHomeBuildingLevelInfo levelConfInfo = configDataHomeBuildingInfo.GetLevelConfInfo(GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(m_buildingType).GetLevel());
+		ConfigDataHomeBuildingLevelInfo levelConfInfo = configDataHomeBuildingInfo.GetLevelConfInfo(GameStaticVar.gamePlayer._0024bce<HomeBuilding>(m_buildingType).GetLevel());
 		m_controller.UpdateView(configDataHomeBuildingInfo, levelConfInfo, m_buildingType, m_currIntent);
 		m_btnCtrl.UpdateStatus(m_buildingType);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
@@ -173,9 +173,9 @@ public class BuildingUpgradePopUpUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void GetParamsFromIntent(UIIntentCustom _1)
+	private void GetParamsFromIntent(UIIntentCustom p1)
 	{
-		m_buildingType = _1.GetStructParam<HomeBuildingType>(s_typeKey);
+		m_buildingType = p1.GetStructParam<HomeBuildingType>(s_typeKey);
 		Debug.Log("BuildingUpgradePopUpUITask :: cur buildingType : {0}", m_buildingType);
 	}
 }

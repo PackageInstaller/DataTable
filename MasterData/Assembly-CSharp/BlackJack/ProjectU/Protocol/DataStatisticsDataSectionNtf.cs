@@ -99,17 +99,17 @@ public sealed class DataStatisticsDataSectionNtf : IMessage<DataStatisticsDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public DataStatisticsDataSectionNtf(DataStatisticsDataSectionNtf _1)
+	public DataStatisticsDataSectionNtf(DataStatisticsDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		Datas_ = _1.Datas_.Clone();
-		KeyDatas_ = _1.KeyDatas_.Clone();
-		DailyDatas_ = _1.DailyDatas_.Clone();
-		DailyKeyDatas_ = _1.DailyKeyDatas_.Clone();
-		CharDatas_ = _1.CharDatas_.Clone();
-		CharKeyDatas_ = _1.CharKeyDatas_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		Datas_ = p1.Datas_.Clone();
+		KeyDatas_ = p1.KeyDatas_.Clone();
+		DailyDatas_ = p1.DailyDatas_.Clone();
+		DailyKeyDatas_ = p1.DailyKeyDatas_.Clone();
+		CharDatas_ = p1.CharDatas_.Clone();
+		CharKeyDatas_ = p1.CharKeyDatas_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,51 +119,51 @@ public sealed class DataStatisticsDataSectionNtf : IMessage<DataStatisticsDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as DataStatisticsDataSectionNtf);
+		return Equals(p1 as DataStatisticsDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(DataStatisticsDataSectionNtf _1)
+	public bool Equals(DataStatisticsDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!Datas_.Equals(_1.Datas_))
+		if (!Datas_.Equals(p1.Datas_))
 		{
 			return false;
 		}
-		if (!KeyDatas_.Equals(_1.KeyDatas_))
+		if (!KeyDatas_.Equals(p1.KeyDatas_))
 		{
 			return false;
 		}
-		if (!DailyDatas_.Equals(_1.DailyDatas_))
+		if (!DailyDatas_.Equals(p1.DailyDatas_))
 		{
 			return false;
 		}
-		if (!DailyKeyDatas_.Equals(_1.DailyKeyDatas_))
+		if (!DailyKeyDatas_.Equals(p1.DailyKeyDatas_))
 		{
 			return false;
 		}
-		if (!CharDatas_.Equals(_1.CharDatas_))
+		if (!CharDatas_.Equals(p1.CharDatas_))
 		{
 			return false;
 		}
-		if (!CharKeyDatas_.Equals(_1.CharKeyDatas_))
+		if (!CharKeyDatas_.Equals(p1.CharKeyDatas_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -194,22 +194,22 @@ public sealed class DataStatisticsDataSectionNtf : IMessage<DataStatisticsDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		Datas_.WriteTo(_1, _repeated_Datas_codec);
-		KeyDatas_.WriteTo(_1, _repeated_KeyDatas_codec);
-		DailyDatas_.WriteTo(_1, _repeated_DailyDatas_codec);
-		DailyKeyDatas_.WriteTo(_1, _repeated_DailyKeyDatas_codec);
-		CharDatas_.WriteTo(_1, _repeated_CharDatas_codec);
-		CharKeyDatas_.WriteTo(_1, _repeated_CharKeyDatas_codec);
+		Datas_.WriteTo(p1, _repeated_Datas_codec);
+		KeyDatas_.WriteTo(p1, _repeated_KeyDatas_codec);
+		DailyDatas_.WriteTo(p1, _repeated_DailyDatas_codec);
+		DailyKeyDatas_.WriteTo(p1, _repeated_DailyKeyDatas_codec);
+		CharDatas_.WriteTo(p1, _repeated_CharDatas_codec);
+		CharKeyDatas_.WriteTo(p1, _repeated_CharKeyDatas_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -235,55 +235,55 @@ public sealed class DataStatisticsDataSectionNtf : IMessage<DataStatisticsDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(DataStatisticsDataSectionNtf _1)
+	public void MergeFrom(DataStatisticsDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			Datas_.Add(_1.Datas_);
-			KeyDatas_.Add(_1.KeyDatas_);
-			DailyDatas_.Add(_1.DailyDatas_);
-			DailyKeyDatas_.Add(_1.DailyKeyDatas_);
-			CharDatas_.Add(_1.CharDatas_);
-			CharKeyDatas_.Add(_1.CharKeyDatas_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Datas_.Add(p1.Datas_);
+			KeyDatas_.Add(p1.KeyDatas_);
+			DailyDatas_.Add(p1.DailyDatas_);
+			DailyKeyDatas_.Add(p1.DailyKeyDatas_);
+			CharDatas_.Add(p1.CharDatas_);
+			CharKeyDatas_.Add(p1.CharKeyDatas_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				Datas_.AddEntriesFrom(_1, _repeated_Datas_codec);
+				Datas_.AddEntriesFrom(p1, _repeated_Datas_codec);
 				break;
 			case 26u:
-				KeyDatas_.AddEntriesFrom(_1, _repeated_KeyDatas_codec);
+				KeyDatas_.AddEntriesFrom(p1, _repeated_KeyDatas_codec);
 				break;
 			case 34u:
-				DailyDatas_.AddEntriesFrom(_1, _repeated_DailyDatas_codec);
+				DailyDatas_.AddEntriesFrom(p1, _repeated_DailyDatas_codec);
 				break;
 			case 42u:
-				DailyKeyDatas_.AddEntriesFrom(_1, _repeated_DailyKeyDatas_codec);
+				DailyKeyDatas_.AddEntriesFrom(p1, _repeated_DailyKeyDatas_codec);
 				break;
 			case 50u:
-				CharDatas_.AddEntriesFrom(_1, _repeated_CharDatas_codec);
+				CharDatas_.AddEntriesFrom(p1, _repeated_CharDatas_codec);
 				break;
 			case 58u:
-				CharKeyDatas_.AddEntriesFrom(_1, _repeated_CharKeyDatas_codec);
+				CharKeyDatas_.AddEntriesFrom(p1, _repeated_CharKeyDatas_codec);
 				break;
 			}
 		}

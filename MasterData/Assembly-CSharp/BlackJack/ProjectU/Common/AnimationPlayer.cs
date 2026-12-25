@@ -19,19 +19,19 @@ public class AnimationPlayer
 
 	public float PlayRandomTimer;
 
-	public float _0024kNb(string _1)
+	public float _0024qob(string p1)
 	{
 		if (PlayAnimator == null)
 		{
 			return 0f;
 		}
-		PlayAnimator.CrossFade(_1, 0.2f);
+		PlayAnimator.CrossFade(p1, 0.2f);
 		PlayAnimator.Update(0f);
 		PlayOnceTimer = PlayAnimator.GetNextAnimatorStateInfo(0).length;
 		return PlayOnceTimer;
 	}
 
-	public void _0024KNb(float _1)
+	public void _0024Qob(float p1)
 	{
 		if (!Enable || PlayAnimator == null)
 		{
@@ -39,7 +39,7 @@ public class AnimationPlayer
 		}
 		if (PlayOnceTimer > 0f)
 		{
-			PlayOnceTimer -= _1;
+			PlayOnceTimer -= p1;
 			if (PlayOnceTimer <= 0f)
 			{
 				PlayAnimator.CrossFade(MaintainAnimation, 0.2f);
@@ -48,15 +48,15 @@ public class AnimationPlayer
 		}
 		else if (PlayRandomTimer > 0f && RandomAnimation.Count > 0)
 		{
-			PlayRandomTimer -= _1;
+			PlayRandomTimer -= p1;
 			if (PlayRandomTimer <= 0f)
 			{
-				_0024kNb(RandomAnimation.get_Item(Time.frameCount % RandomAnimation.Count));
+				_0024qob(RandomAnimation.get_Item(Time.frameCount % RandomAnimation.Count));
 			}
 		}
 	}
 
-	public void _0024lNb()
+	public void _0024rob()
 	{
 		if (!(PlayAnimator == null))
 		{

@@ -21,7 +21,7 @@ public static class XiYouRogueEnterUIUtil
 			{
 				return 0;
 			}
-			int num = gamePlayer._0024Lae(GameId)?.HighestPassedLevel ?? 0;
+			int num = gamePlayer._0024Nbe(GameId)?.HighestPassedLevel ?? 0;
 			Dictionary<int, ConfigDataXiyouDifficultyEffectInfo> allConfigDataXiyouDifficultyEffectInfo = ConfigDataLoader.Instance.GetAllConfigDataXiyouDifficultyEffectInfo();
 			int num2 = 0;
 			foreach (KeyValuePair<int, ConfigDataXiyouDifficultyEffectInfo> item in allConfigDataXiyouDifficultyEffectInfo)
@@ -59,9 +59,9 @@ public static class XiYouRogueEnterUIUtil
 		return Mathf.Max(GetRedPointValue(2), ConfigDataXiyouConstInfo.ConstValue.DefaultDifficultID);
 	}
 
-	public static void SetLocalGameDifficult(int _1)
+	public static void SetLocalGameDifficult(int p1)
 	{
-		SetRedPointValue(2, _1);
+		SetRedPointValue(2, p1);
 	}
 
 	public static int GetRedpointMaxDifficult()
@@ -69,69 +69,69 @@ public static class XiYouRogueEnterUIUtil
 		return GetRedPointValue(3);
 	}
 
-	public static void SetRedpointMaxDifficult(int _1)
+	public static void SetRedpointMaxDifficult(int p1)
 	{
 		if (GameStaticVar.gamePlayer != null)
 		{
-			SetRedPointValue(3, _1);
+			SetRedPointValue(3, p1);
 		}
 	}
 
-	private static int GetRedPointValue(int _1)
+	private static int GetRedPointValue(int p1)
 	{
 		if (GameStaticVar.gamePlayer == null)
 		{
 			return 0;
 		}
-		if (!GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_Xiyou, 2001, out var _2) || _2.Count < 1)
+		if (!GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_Xiyou, 2001, out var p2) || p2.Count < 1)
 		{
 			return 0;
 		}
-		if (_2.get_Item(0) != GameId)
+		if (p2.get_Item(0) != GameId)
 		{
-			GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_Xiyou, 2001);
+			GameStaticVar.gamePlayer._0024dAD(GameFunctionType.GameFunctionType_Xiyou, 2001);
 			return 0;
 		}
-		if (_2.Count <= _1)
+		if (p2.Count <= p1)
 		{
 			return 0;
 		}
-		return _2.get_Item(_1);
+		return p2.get_Item(p1);
 	}
 
-	private static void SetRedPointValue(int _1, int _1 = 0)
+	private static void SetRedPointValue(int p1, int p2 = 0)
 	{
 		if (GameStaticVar.gamePlayer == null)
 		{
 			return;
 		}
-		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_Xiyou, 2001, out var _2);
-		if (((_2 != null && _2.Count > 0) ? _2.get_Item(0) : (-1)) != GameId)
+		GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_Xiyou, 2001, out var p3);
+		if (((p3 != null && p3.Count > 0) ? p3.get_Item(0) : (-1)) != GameId)
 		{
-			GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_Xiyou, 2001);
-			_2?.Clear();
+			GameStaticVar.gamePlayer._0024dAD(GameFunctionType.GameFunctionType_Xiyou, 2001);
+			p3?.Clear();
 		}
-		if (_2 == null)
+		if (p3 == null)
 		{
-			_2 = new List<int>();
+			p3 = new List<int>();
 		}
-		for (int i = _2.Count; i <= _1; i++)
+		for (int i = p3.Count; i <= p1; i++)
 		{
 			if (i == 0)
 			{
-				_2.Add(GameId);
+				p3.Add(GameId);
 			}
 			else
 			{
-				_2.Add(0);
+				p3.Add(0);
 			}
 		}
-		bool flag = _2.get_Item(_1) != _1;
-		_2.set_Item(_1, _1);
+		bool flag = p3.get_Item(p1) != p2;
+		p3.set_Item(p1, p2);
 		if (flag)
 		{
-			GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_Xiyou, 2001);
-			GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_Xiyou, 2001, _2);
+			GameStaticVar.gamePlayer._0024dAD(GameFunctionType.GameFunctionType_Xiyou, 2001);
+			GameStaticVar.gamePlayer._0024CAD(GameFunctionType.GameFunctionType_Xiyou, 2001, p3);
 		}
 	}
 }

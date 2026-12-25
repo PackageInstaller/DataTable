@@ -4,34 +4,34 @@ namespace BlackJack.ProjectU.Common;
 
 public class ObjectGameEvent : GameEvent
 {
-	private readonly object[] _0024IEA;
+	private readonly object[] _0024AfA;
 
-	public ObjectGameEvent(GameEventIdDefine _1, int _1)
-		: base(_1)
+	public ObjectGameEvent(GameEventIdDefine p1, int p2)
+		: base(p1)
 	{
-		_0024IEA = new object[_1];
+		_0024AfA = new object[p2];
 	}
 
-	public T _0024Bhb<T>(int _1)
+	public T _0024HHb<T>(int p1)
 	{
-		if (_1 < 0 || _1 >= _0024IEA.Length)
+		if (p1 < 0 || p1 >= _0024AfA.Length)
 		{
 			throw new IndexOutOfRangeException();
 		}
-		return (T)_0024IEA[_1];
+		return (T)_0024AfA[p1];
 	}
 
-	public void _0024chb(int _1, object _1)
+	public void _0024iHb(int p1, object p2)
 	{
-		if (_1 < 0 || _1 >= _0024IEA.Length)
+		if (p1 < 0 || p1 >= _0024AfA.Length)
 		{
 			throw new IndexOutOfRangeException();
 		}
-		_0024IEA[_1] = _1;
+		_0024AfA[p1] = p2;
 	}
 
-	public int _0024Chb()
+	public int _0024IHb()
 	{
-		return _0024IEA.Length;
+		return _0024AfA.Length;
 	}
 }

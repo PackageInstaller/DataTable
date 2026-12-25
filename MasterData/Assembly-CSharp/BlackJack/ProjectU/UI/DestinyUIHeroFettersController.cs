@@ -109,14 +109,14 @@ public class DestinyUIHeroFettersController : UIControllerBase
 
 	public void Hide()
 	{
-		m_uiStateCtrl.SetActiveSafely(_1: false);
+		m_uiStateCtrl.SetActiveSafely(p2: false);
 	}
 
-	private void SwitchToGroup(ConfigDataCharacterFettersGroupInfo _1)
+	private void SwitchToGroup(ConfigDataCharacterFettersGroupInfo p1)
 	{
 		for (int i = 0; i < m_HeroGroupToggleItems.m_ItemList.Count; i++)
 		{
-			m_HeroGroupToggleItems.m_ItemList.get_Item(i).SetSelect(m_HeroGroupToggleItems.m_ItemList.get_Item(i).m_Cfg == _1);
+			m_HeroGroupToggleItems.m_ItemList.get_Item(i).SetSelect(m_HeroGroupToggleItems.m_ItemList.get_Item(i).m_Cfg == p1);
 		}
 		for (int j = 0; j < m_curShowHero.Count; j++)
 		{
@@ -124,48 +124,48 @@ public class DestinyUIHeroFettersController : UIControllerBase
 		}
 		m_curShowHero.Clear();
 		ResourceManager.Instance.UnloadUnusedAssets();
-		GameObject _2 = null;
-		for (int k = 0; k < _1.Characters.Count; k++)
+		GameObject p2 = null;
+		for (int k = 0; k < p1.Characters.Count; k++)
 		{
-			int num = _1.Characters.get_Item(k);
+			int num = p1.Characters.get_Item(k);
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
 			if (configDataCharacterInfo != null)
 			{
 				string fileNameWithoutExtension = Path.GetFileNameWithoutExtension(configDataCharacterInfo.GetCharacterShowInfo().HeroPainting);
-				Transform transform = FindHeroRoot(fileNameWithoutExtension, ref _2);
+				Transform transform = FindHeroRoot(fileNameWithoutExtension, ref p2);
 				if (!m_HeroCtrls.TryGetValue(num, out var value) && transform != null)
 				{
 					value = GameObjectUtility.AddControllerToGameObject<DestinyUIHeroImgItem>(transform.gameObject);
-					m_HeroCtrls.Add(_1.Characters.get_Item(k), value);
+					m_HeroCtrls.Add(p1.Characters.get_Item(k), value);
 				}
 				if (value != null)
 				{
 					value.ShowChr(num);
-					value.SetDark(PlayerContext.GamePlayer._0024qmD(num) == null);
+					value.SetDark(PlayerContext.GamePlayer._0024snD(num) == null);
 					m_curShowHero.Add(value);
 				}
 			}
 		}
-		if (_2 != null)
+		if (p2 != null)
 		{
-			m_HeroShowState.SetToUIStateExtra(_2.name);
+			m_HeroShowState.SetToUIStateExtra(p2.name);
 		}
-		m_PropCtrl.ShowCfg(_1);
-		m_PropCtrl.SetActiveSafely(_1: false);
-		m_grpCfg = _1;
+		m_PropCtrl.ShowCfg(p1);
+		m_PropCtrl.SetActiveSafely(p2: false);
+		m_grpCfg = p1;
 		m_txtPropLevel.text = UIUtility.GetSingleChineseNumber(m_PropCtrl.m_iActiveLevel);
 		m_txtPropStar.text = m_PropCtrl.m_iTotalStarCount.ToString();
-		m_txtPoetry.text = ConfigDataUtils._0024MGb(_1.GroupPoetryStrKey);
+		m_txtPoetry.text = ConfigDataUtils._0024Shb(p1.GroupPoetryStrKey);
 	}
 
-	private Transform FindHeroRoot(string _1, ref GameObject _1)
+	private Transform FindHeroRoot(string p1, ref GameObject p2)
 	{
 		for (int i = 0; i < m_HeroShowRoot.transform.childCount; i++)
 		{
-			Transform transform = m_HeroShowRoot.transform.GetChild(i).Find(_1);
+			Transform transform = m_HeroShowRoot.transform.GetChild(i).Find(p1);
 			if (transform != null)
 			{
-				_1 = m_HeroShowRoot.transform.GetChild(i).gameObject;
+				p2 = m_HeroShowRoot.transform.GetChild(i).gameObject;
 				return transform;
 			}
 		}
@@ -189,21 +189,21 @@ public class DestinyUIHeroFettersController : UIControllerBase
 
 	private void OnShareCaptureStart()
 	{
-		m_shareBtn.SetActiveSafely(_1: false);
-		m_starBtn.SetActiveSafely(_1: false);
-		m_groupItemRoot.SetActiveSafely(_1: false);
-		m_backGroup.SetActiveSafely(_1: false);
-		m_titleGroup.SetActiveSafely(_1: false);
-		m_txtPoetry.SetActiveSafely(_1: true);
+		m_shareBtn.SetActiveSafely(p2: false);
+		m_starBtn.SetActiveSafely(p2: false);
+		m_groupItemRoot.SetActiveSafely(p2: false);
+		m_backGroup.SetActiveSafely(p2: false);
+		m_titleGroup.SetActiveSafely(p2: false);
+		m_txtPoetry.SetActiveSafely(p2: true);
 	}
 
 	private void OnShareCaptureEnd()
 	{
-		m_groupItemRoot.SetActiveSafely(_1: true);
-		m_starBtn.SetActiveSafely(_1: true);
-		m_shareBtn.SetActiveSafely(_1: true);
-		m_backGroup.SetActiveSafely(_1: true);
-		m_titleGroup.SetActiveSafely(_1: true);
-		m_txtPoetry.SetActiveSafely(_1: false);
+		m_groupItemRoot.SetActiveSafely(p2: true);
+		m_starBtn.SetActiveSafely(p2: true);
+		m_shareBtn.SetActiveSafely(p2: true);
+		m_backGroup.SetActiveSafely(p2: true);
+		m_titleGroup.SetActiveSafely(p2: true);
+		m_txtPoetry.SetActiveSafely(p2: false);
 	}
 }

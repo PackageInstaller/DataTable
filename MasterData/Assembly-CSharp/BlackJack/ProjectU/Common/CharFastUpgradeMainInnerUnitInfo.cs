@@ -4,8 +4,8 @@ public class CharFastUpgradeMainInnerUnitInfo : CharFastUpgradeUnitBaseInfo
 {
 	public override int TargetLevel => Owner.TargetLevelConf.MainInnerLevel;
 
-	public CharFastUpgradeMainInnerUnitInfo(CharacterFastUpgradeInfo _1)
-		: base(_1)
+	public CharFastUpgradeMainInnerUnitInfo(CharacterFastUpgradeInfo p1)
+		: base(p1)
 	{
 	}
 }

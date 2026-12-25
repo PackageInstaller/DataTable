@@ -63,13 +63,13 @@ public sealed class ProTearlessGateChangeItemRarityEventResultInfo : IMessage<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateChangeItemRarityEventResultInfo(ProTearlessGateChangeItemRarityEventResultInfo _1)
+	public ProTearlessGateChangeItemRarityEventResultInfo(ProTearlessGateChangeItemRarityEventResultInfo p1)
 		: this()
 	{
-		BasicEventResultInfo_ = ((_1.BasicEventResultInfo_ != null) ? _1.BasicEventResultInfo_.Clone() : null);
-		FromItemIdList_ = _1.FromItemIdList_.Clone();
-		ToItemList_ = _1.ToItemList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BasicEventResultInfo_ = ((p1.BasicEventResultInfo_ != null) ? p1.BasicEventResultInfo_.Clone() : null);
+		FromItemIdList_ = p1.FromItemIdList_.Clone();
+		ToItemList_ = p1.ToItemList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ProTearlessGateChangeItemRarityEventResultInfo : IMessage<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateChangeItemRarityEventResultInfo);
+		return Equals(p1 as ProTearlessGateChangeItemRarityEventResultInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateChangeItemRarityEventResultInfo _1)
+	public bool Equals(ProTearlessGateChangeItemRarityEventResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(BasicEventResultInfo, _1.BasicEventResultInfo))
+		if (!object.Equals(BasicEventResultInfo, p1.BasicEventResultInfo))
 		{
 			return false;
 		}
-		if (!FromItemIdList_.Equals(_1.FromItemIdList_))
+		if (!FromItemIdList_.Equals(p1.FromItemIdList_))
 		{
 			return false;
 		}
-		if (!ToItemList_.Equals(_1.ToItemList_))
+		if (!ToItemList_.Equals(p1.ToItemList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ProTearlessGateChangeItemRarityEventResultInfo : IMessage<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BasicEventResultInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(BasicEventResultInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(BasicEventResultInfo);
 		}
-		FromItemIdList_.WriteTo(_1, _repeated_FromItemIdList_codec);
-		ToItemList_.WriteTo(_1, _repeated_ToItemList_codec);
+		FromItemIdList_.WriteTo(p1, _repeated_FromItemIdList_codec);
+		ToItemList_.WriteTo(p1, _repeated_ToItemList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,49 +167,49 @@ public sealed class ProTearlessGateChangeItemRarityEventResultInfo : IMessage<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateChangeItemRarityEventResultInfo _1)
+	public void MergeFrom(ProTearlessGateChangeItemRarityEventResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.BasicEventResultInfo_ != null)
+		if (p1.BasicEventResultInfo_ != null)
 		{
 			if (BasicEventResultInfo_ == null)
 			{
 				BasicEventResultInfo_ = new ProTearlessGateEventResultInfo();
 			}
-			BasicEventResultInfo.MergeFrom(_1.BasicEventResultInfo);
+			BasicEventResultInfo.MergeFrom(p1.BasicEventResultInfo);
 		}
-		FromItemIdList_.Add(_1.FromItemIdList_);
-		ToItemList_.Add(_1.ToItemList_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		FromItemIdList_.Add(p1.FromItemIdList_);
+		ToItemList_.Add(p1.ToItemList_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (BasicEventResultInfo_ == null)
 				{
 					BasicEventResultInfo_ = new ProTearlessGateEventResultInfo();
 				}
-				_1.ReadMessage(BasicEventResultInfo_);
+				p1.ReadMessage(BasicEventResultInfo_);
 				break;
 			case 16u:
 			case 18u:
-				FromItemIdList_.AddEntriesFrom(_1, _repeated_FromItemIdList_codec);
+				FromItemIdList_.AddEntriesFrom(p1, _repeated_FromItemIdList_codec);
 				break;
 			case 26u:
-				ToItemList_.AddEntriesFrom(_1, _repeated_ToItemList_codec);
+				ToItemList_.AddEntriesFrom(p1, _repeated_ToItemList_codec);
 				break;
 			}
 		}

@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JianghuPracticeMainUITask(string _1) : UITask(_1)
+public class JianghuPracticeMainUITask(string p1) : UITask(p1)
 {
 	private float m_tickCounter;
 
@@ -66,9 +66,9 @@ public class JianghuPracticeMainUITask(string _1) : UITask(_1)
 
 	private event Action EventOnConfirmButtonClick;
 
-	public static UITaskBase StartUITask(UIIntent _1, Action _1 = null)
+	public static UITaskBase StartUITask(UIIntent p1, Action p2 = null)
 	{
-		if (!JianghuPracticeUtil.IsFuncOpen(_1: true))
+		if (!JianghuPracticeUtil.IsFuncOpen(p1: true))
 		{
 			return null;
 		}
@@ -76,17 +76,17 @@ public class JianghuPracticeMainUITask(string _1) : UITask(_1)
 		{
 			JianghuPracticeUtil.PlayFirstEnterPv(() =>
 			{
-				StartUITaskInternal(_1, _1);
+				StartUITaskInternal(p1, p2);
 			});
 			return null;
 		}
-		return StartUITaskInternal(_1, _1);
+		return StartUITaskInternal(p1, p2);
 	}
 
-	private static UITaskBase StartUITaskInternal(UIIntent _1, Action _1 = null)
+	private static UITaskBase StartUITaskInternal(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is JianghuPracticeMainUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, TaskName);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is JianghuPracticeMainUITask result))
 		{
 			Debug.LogError("start JianghuPracticeMainUITask error! ");
 			return null;
@@ -94,19 +94,19 @@ public class JianghuPracticeMainUITask(string _1) : UITask(_1)
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_playerContext.EventOnSweepCliqueChallengeLevelAck += OnSweepAck;
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -205,7 +205,7 @@ public class JianghuPracticeMainUITask(string _1) : UITask(_1)
 				}
 			}
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(m_sMatchChallengeActivityId);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(m_sMatchChallengeActivityId);
 		if (m_sMatchChallengeActivityId == 0 || iLBOperationalActivityBase == null)
 		{
 			return;
@@ -216,8 +216,8 @@ public class JianghuPracticeMainUITask(string _1) : UITask(_1)
 			{
 				continue;
 			}
-			DateTime dateTime = iLBOperationalActivityBase._0024RIe().AddHours(value3.StartHours);
-			DateTime dateTime2 = iLBOperationalActivityBase._0024RIe().AddHours(value3.EndHours);
+			DateTime dateTime = iLBOperationalActivityBase._0024Gke().AddHours(value3.StartHours);
+			DateTime dateTime2 = iLBOperationalActivityBase._0024Gke().AddHours(value3.EndHours);
 			DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 			if (dateTime <= currServerTime && currServerTime < dateTime2)
 			{
@@ -234,11 +234,11 @@ public class JianghuPracticeMainUITask(string _1) : UITask(_1)
 	{
 		m_mainCtrl.UpdatePanel(m_storyList, m_attachFaBaoEnergyUIIndexList, m_attachSMatchUIIndexList, m_attachSMatchChallengeUIIndexList);
 		m_mainCtrl.UpdateMenPaiEnter(m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume);
-		m_mainCtrl.UpdateSMatchActivity(_1: true);
+		m_mainCtrl.UpdateSMatchActivity(p1: true);
 		m_mainCtrl.UpdateFaBaoEnergyInfo(m_faBaoEnergyActivityId);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
@@ -256,8 +256,8 @@ public class JianghuPracticeMainUITask(string _1) : UITask(_1)
 		if (m_mainCtrl != null && State == TaskState.Running && !m_currPipeLineCtx.m_isRuning && m_tickCounter <= 0f)
 		{
 			m_tickCounter = 1f;
-			m_mainCtrl.UpdateMenPaiEnter(_1: false);
-			m_mainCtrl.UpdateSMatchActivity(_1: false);
+			m_mainCtrl.UpdateMenPaiEnter(p1: false);
+			m_mainCtrl.UpdateSMatchActivity(p1: false);
 			m_mainCtrl.UpdateFaBaoEnergyInfo(m_faBaoEnergyActivityId);
 			if (JianghuPracticeUtil.GetFaBaoEnergyActivityId() != m_faBaoEnergyActivityId)
 			{
@@ -274,63 +274,63 @@ public class JianghuPracticeMainUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnQuickButtonClick(UIControllerBase _1)
+	private void OnQuickButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeMainUITask.OnQuickButtonClick");
 		QuickEnterUITask.SetBelongUITask(this);
 	}
 
-	private void OnSweepAck(int _1, bool _1, IEnumerable<BagItem> _1)
+	private void OnSweepAck(int p1, bool p2, IEnumerable<BagItem> p3)
 	{
 		m_mainCtrl.UpdateTop();
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeMainUITask.OnBackButtonClick");
 		ReturnPrevUITask();
 		Pause();
 	}
 
-	private void OnTearWithDoor(UIControllerBase _1)
+	private void OnTearWithDoor(UIControllerBase p1)
 	{
-		if (FlopGameUtils.CheckFlopOpen(_1: true))
+		if (FlopGameUtils.CheckFlopOpen(p1: true))
 		{
 			FlopGameEntryUITask.StartUITask(m_currIntent);
 			Pause();
 		}
 	}
 
-	private void OnStoryItemClick(int _1)
+	private void OnStoryItemClick(int p1)
 	{
 		Debug.Log("JianghuPracticeMainUITask.OnStoryItemClick");
-		if (!JianghuPracticeUtil.IsUIIndexUnlock(_1, _1: true))
+		if (!JianghuPracticeUtil.IsUIIndexUnlock(p1, p2: true))
 		{
 			return;
 		}
-		List<int> cliqueChallengeIdsByUIIndex = JianghuPracticeUtil.GetCliqueChallengeIdsByUIIndex(_1);
+		List<int> cliqueChallengeIdsByUIIndex = JianghuPracticeUtil.GetCliqueChallengeIdsByUIIndex(p1);
 		if (cliqueChallengeIdsByUIIndex != null && cliqueChallengeIdsByUIIndex.Count != 0)
 		{
-			PlayUIProcess(m_mainCtrl.GetEnterUIProcess(_1), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.GetEnterUIProcess(p1), p2: true, (UIProcess uIProcess, bool flag) =>
 			{
-				JianghuPracticeUtil.EnterStoryTask(_1, m_currIntent, Pause);
+				JianghuPracticeUtil.EnterStoryTask(p1, m_currIntent, Pause);
 			});
 		}
 	}
 
-	private void OnSweepButtonClick(int _1)
+	private void OnSweepButtonClick(int p1)
 	{
 		Debug.Log("JianghuPracticeMainUITask.OnSweepButtonClick");
 		m_mainCtrl.HideSweepButton();
 		List<int> list = new List<int>();
 		foreach (int story in m_storyList)
 		{
-			if (ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(story).SweepType == _1)
+			if (ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(story).SweepType == p1)
 			{
 				list.Add(story);
 			}
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case 1:
 			JianghuPracticeSweepUITask.StartUITask(m_currIntent, list);
@@ -344,7 +344,7 @@ public class JianghuPracticeMainUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnAddSweepTimeButtonClick(UIControllerBase _1)
+	private void OnAddSweepTimeButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeMainUITask.OnAddSweepTimeButtonClick");
 		JianghuAddSweepTimeUITask.StartUITask(m_currIntent, ItemFunType.ItemFunType_AddCliqueChallengeSweep, () =>
@@ -353,7 +353,7 @@ public class JianghuPracticeMainUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnAddCollectTimeButtonClick(UIControllerBase _1)
+	private void OnAddCollectTimeButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeMainUITask.OnAddCollectTimeButtonClick");
 		JianghuAddSweepTimeUITask.StartUITask(m_currIntent, ItemFunType.ItemFunType_AddCliqueChallengeCollectTimes, () =>
@@ -362,7 +362,7 @@ public class JianghuPracticeMainUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnFabaoClick(UIControllerBase _1)
+	private void OnFabaoClick(UIControllerBase p1)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_FaBao))
 		{
@@ -378,7 +378,7 @@ public class JianghuPracticeMainUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnMenpaiClick(UIControllerBase _1)
+	private void OnMenpaiClick(UIControllerBase p1)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SelfBuildSect) || SBSectHomeUIUtil.GetCurSeasonID() <= 0)
 		{
@@ -397,27 +397,27 @@ public class JianghuPracticeMainUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnSMatchButtonClick(UIControllerBase _1)
+	private void OnSMatchButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeMainUITask.OnSMatchButtonClick");
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchOPATShow);
-		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchOPATShow);
+		if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024kke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			OperateActivityUITask.StartTask(m_currIntent, iLBOperationalActivityBase);
 			Pause();
 		}
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JianghuPracticeMainUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_CliqueChallenge);
 	}
 
-	private void OnFaBaoEnergyDetailButtonClick(int _1, GameObject _1)
+	private void OnFaBaoEnergyDetailButtonClick(int p1, GameObject p2)
 	{
 		Debug.Log("JianghuPracticeMainUITask.OnFaBaoEnergyDetailButtonClick");
-		int num = 0;
+		int p3 = 0;
 		foreach (ConfigDataFaBaoAttachEnergyActivityInfo value in ConfigDataLoader.Instance.GetAllConfigDataFaBaoAttachEnergyActivityInfo().Values)
 		{
 			if (value.ActivityId != m_faBaoEnergyActivityId)
@@ -427,19 +427,19 @@ public class JianghuPracticeMainUITask(string _1) : UITask(_1)
 			foreach (int item in value.Params)
 			{
 				ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(item);
-				if (_1 == configDataCliqueChallengeCliqueInfo.UIIndex)
+				if (p1 == configDataCliqueChallengeCliqueInfo.UIIndex)
 				{
-					num = value.AttachEnergyId;
+					p3 = value.AttachEnergyId;
 					break;
 				}
 			}
 		}
-		JianghuFaBaoEnergyTipUITask.StartUITask(num, _1);
+		JianghuFaBaoEnergyTipUITask.StartUITask(p3, p2);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void HandleUIAudio()

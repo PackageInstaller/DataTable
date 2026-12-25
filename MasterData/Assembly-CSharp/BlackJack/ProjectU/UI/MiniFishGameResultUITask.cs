@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class MiniFishGameResultUITask(string _1) : UITask(typeof(MiniFishGameResultUITask).Name)
+public class MiniFishGameResultUITask(string p1) : UITask(typeof(MiniFishGameResultUITask).Name)
 {
 	private List<int> m_fishLst;
 
@@ -40,25 +40,25 @@ public class MiniFishGameResultUITask(string _1) : UITask(typeof(MiniFishGameRes
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_controllers;
 
-	public static void StartTask(int _1, int _1, List<int> _1, Action _1 = null)
+	public static void StartTask(int p1, int p2, List<int> p3, Action p4 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(MiniFishGameResultUITask).Name);
-		uIIntentCustom.SetParam("level", _1);
-		uIIntentCustom.SetParam("score", _1);
-		uIIntentCustom.SetParam("fish", _1);
-		UIManager.Instance.StartUITask(uIIntentCustom, _1: false, _1: false, _1);
+		uIIntentCustom.SetParam("level", p1);
+		uIIntentCustom.SetParam("score", p2);
+		uIIntentCustom.SetParam("fish", p3);
+		UIManager.Instance.StartUITask(uIIntentCustom, p2: false, p3: false, p4);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeline(_1);
-		return base.OnStart(_1, _1);
+		InitPipeline(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeline(_1);
-		return base.OnResume(_1, _1);
+		InitPipeline(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -78,9 +78,9 @@ public class MiniFishGameResultUITask(string _1) : UITask(typeof(MiniFishGameRes
 		m_uiCtrller.UpdateView(m_levelId, m_score, m_fishLst);
 	}
 
-	private void InitPipeline(UIIntent _1)
+	private void InitPipeline(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_fishLst = uIIntentCustom.GetClassParam<List<int>>("fish");
 			m_score = uIIntentCustom.GetStructParam<int>("score");
@@ -88,9 +88,9 @@ public class MiniFishGameResultUITask(string _1) : UITask(typeof(MiniFishGameRes
 		}
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_uiCtrller.CreateProcess("Close"), _1: true, delegate
+		PlayUIProcess(m_uiCtrller.CreateProcess("Close"), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 		});
 		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(MiniFishGameEntranceUITask).Name);
@@ -101,7 +101,7 @@ public class MiniFishGameResultUITask(string _1) : UITask(typeof(MiniFishGameRes
 		}
 		else
 		{
-			MiniFishGameEntranceUITask.StartUITask(new UIIntent(MiniFishGameEntranceUITask.PrevIntentUITask), 1, delegate
+			MiniFishGameEntranceUITask.StartUITask(new UIIntent(MiniFishGameEntranceUITask.PrevIntentUITask), 1, (bool flag) =>
 			{
 				Stop();
 			});

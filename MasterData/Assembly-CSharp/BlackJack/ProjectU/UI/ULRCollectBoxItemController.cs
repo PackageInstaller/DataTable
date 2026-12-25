@@ -60,28 +60,28 @@ public class ULRCollectBoxItemController : UIControllerBase
 		{
 			eventID = EventTriggerType.PointerClick
 		};
-		entry.callback.AddListener(delegate
+		entry.callback.AddListener((BaseEventData p1) =>
 		{
 			m_owner.SelectULRBox(m_boxID);
 		});
 		eventTrigger.triggers.Add(entry);
 	}
 
-	public void Init(ULRCollectBoxUnitySceneUIController _1, ULRBoxInfo _1, GameObject _1, float _1, Quaternion _1, Quaternion _1, Quaternion _1, Vector3 _1, Vector3 _1, Vector3 _1)
+	public void Init(ULRCollectBoxUnitySceneUIController p1, ULRBoxInfo p2, GameObject p3, float p4, Quaternion p5, Quaternion p6, Quaternion p7, Vector3 p8, Vector3 p9, Vector3 p10)
 	{
-		m_owner = _1;
-		m_interval = _1;
-		m_quaternionA = _1;
-		m_quaternionB = _1;
-		m_quaternionO = _1;
-		m_posA = _1;
-		m_posB = _1;
-		m_posO = _1;
+		m_owner = p1;
+		m_interval = p4;
+		m_quaternionA = p5;
+		m_quaternionB = p6;
+		m_quaternionO = p7;
+		m_posA = p8;
+		m_posB = p9;
+		m_posO = p10;
 		m_cart = GetComponentInParent<MyCinemachineDollyCart>();
 		m_path = m_cart.m_Path;
 		m_transform = transform;
-		m_boxSelectedFX = _1;
-		InitBox(_1);
+		m_boxSelectedFX = p3;
+		InitBox(p2);
 	}
 
 	public void Tick()
@@ -104,17 +104,17 @@ public class ULRCollectBoxItemController : UIControllerBase
 		return m_box;
 	}
 
-	public void ShowActiveFX(bool _1 = true)
+	public void ShowActiveFX(bool p1 = true)
 	{
-		m_boxSelectedFX.SetActiveSafely(_1);
+		m_boxSelectedFX.SetActiveSafely(p1);
 	}
 
-	public IEnumerator ShowBoxOpenFX(Action _1)
+	public IEnumerator ShowBoxOpenFX(Action p1)
 	{
-		m_boxOpenFXGO.SetActiveSafely(_1: true);
+		m_boxOpenFXGO.SetActiveSafely(p2: true);
 		float duration = m_boxOpenFXGO.transform.GetChild(0).GetComponent<ParticleSystem>().main.duration;
 		yield return new WaitForSeconds(duration * m_owner.m_setting.m_boxOpenIntervalProp);
-		_1?.Invoke();
+		p1?.Invoke();
 	}
 
 	public void ScaleUp()
@@ -134,19 +134,19 @@ public class ULRCollectBoxItemController : UIControllerBase
 		m_box.transform.DOScale(Vector3.one, m_owner.m_setting.m_boxScaleUpTimeInterval);
 	}
 
-	private void InitBox(ULRBoxInfo _1)
+	private void InitBox(ULRBoxInfo p1)
 	{
-		string text = "Assets/GameProject/RuntimeAssets/Scenes/DianCang01Series/Props_ABS/Prefabs/DianCang01_Box_03_Stc.prefab";
-		if (_1 != null)
+		string p2 = "Assets/GameProject/RuntimeAssets/Scenes/DianCang01Series/Props_ABS/Prefabs/DianCang01_Box_03_Stc.prefab";
+		if (p1 != null)
 		{
-			string boxAsset = _1._0024uMb().BoxAsset;
+			string boxAsset = p1._0024aNb().BoxAsset;
 			if (!string.IsNullOrEmpty(boxAsset))
 			{
-				text = boxAsset;
+				p2 = boxAsset;
 			}
-			m_boxID = _1.BoxId;
+			m_boxID = p1.BoxId;
 		}
-		m_box = UnityEngine.Object.Instantiate(AssetUtility.GetAsset<GameObject>(text), m_transform);
+		m_box = UnityEngine.Object.Instantiate(AssetUtility.GetAsset<GameObject>(p2), m_transform);
 		ULRBoxChangeMaterial component = m_box.GetComponent<ULRBoxChangeMaterial>();
 		if ((bool)component)
 		{
@@ -154,7 +154,7 @@ public class ULRCollectBoxItemController : UIControllerBase
 		}
 		m_box.transform.localRotation = Quaternion.Euler(new Vector3(0f, 90f, 0f));
 		m_boxSelectedFX = GameObjectUtility.CreateObject(m_boxSelectedFX, m_box.transform);
-		m_boxSelectedFX.SetActiveSafely(_1: false);
+		m_boxSelectedFX.SetActiveSafely(p2: false);
 		m_boxSelectedFX.transform.DOLocalRotate(new Vector3(0f, -90f, 0f), 0f);
 	}
 
@@ -185,15 +185,15 @@ public class ULRCollectBoxItemController : UIControllerBase
 		}
 	}
 
-	private float GetProp(float _1)
+	private float GetProp(float p1)
 	{
-		if (_1 <= m_interval && _1 >= 0f)
+		if (p1 <= m_interval && p1 >= 0f)
 		{
-			return (0f - _1) / m_interval + 1f;
+			return (0f - p1) / m_interval + 1f;
 		}
-		if (_1 <= 1f && _1 >= 1f - m_interval)
+		if (p1 <= 1f && p1 >= 1f - m_interval)
 		{
-			return _1 / m_interval - 1f / m_interval + 1f;
+			return p1 / m_interval - 1f / m_interval + 1f;
 		}
 		return 0f;
 	}

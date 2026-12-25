@@ -6,8 +6,8 @@ public class ActionProcessTeamActive : ActionProcess
 {
 	public BattleTeamBase m_team;
 
-	public ActionProcessTeamActive(int _1)
-		: base(_1)
+	public ActionProcessTeamActive(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_TeamActive;
 	}

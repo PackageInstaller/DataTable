@@ -35,10 +35,10 @@ internal class SouShenSaveCardGroupReqNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1, int _1)
+	private void OnAck(int p1, int p2)
 	{
-		Result = _1;
-		GroupId = _1;
+		Result = p1;
+		GroupId = p2;
 		OnTransactionComplete();
 	}
 }

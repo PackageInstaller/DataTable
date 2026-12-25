@@ -27,13 +27,13 @@ internal class GamePlotLieZhuanUIController : UIControllerBase
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void CloseUI(Action _1)
+	public void CloseUI(Action p1)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}

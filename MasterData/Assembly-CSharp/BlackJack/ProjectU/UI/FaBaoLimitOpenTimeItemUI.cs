@@ -16,11 +16,11 @@ public class FaBaoLimitOpenTimeItemUI : UIControllerBase
 	[AutoBind("./TimeText1", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_timeText;
 
-	public void RefreshUI(FaBaoModeLimitOpenInfo _1)
+	public void RefreshUI(FaBaoModeLimitOpenInfo p1)
 	{
-		m_titleText.text = _1.LimitModeConf.Name;
+		m_titleText.text = p1.LimitModeConf.Name;
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		TimeSpan timeSpan = _1.EndDate - currServerTime;
+		TimeSpan timeSpan = p1.EndDate - currServerTime;
 		string text = StringTableId.StringTableId_Time_Day.GetString();
 		string text2 = StringTableId.StringTableId_Time_Hour.GetString();
 		string text3 = StringTableId.StringTableId_Time_Minute.GetString();

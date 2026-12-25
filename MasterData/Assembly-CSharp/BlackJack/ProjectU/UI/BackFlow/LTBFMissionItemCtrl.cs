@@ -49,50 +49,50 @@ public class LTBFMissionItemCtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_gotoBtn.AddClickListener(OnMissionBtnClick);
 		m_getRewardBtn.AddClickListener(OnMissionBtnClick);
-		m_rewardIconCtrl = CommonItemIconUIController.CreateItemIcon(m_rewardDummy, null, true, true);
+		m_rewardIconCtrl = CommonItemIconUIController.CreateItemIcon(m_rewardDummy, null, p3: true, p4: true);
 	}
 
-	public void UpdateInfo(int _1)
+	public void UpdateInfo(int p1)
 	{
-		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
+		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p1);
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || configDataMissionInfo == null)
 		{
 			return;
 		}
-		m_missionId = _1;
-		bool isComplete = OperateBackFlowUtil.CanGetMissionReward(_1);
-		bool isGet = OperateBackFlowUtil.IsMissionComplete(_1);
-		int num = configDataMissionInfo._0024tjb(0);
+		m_missionId = p1;
+		bool isComplete = OperateBackFlowUtil.CanGetMissionReward(p1);
+		bool isGet = OperateBackFlowUtil.IsMissionComplete(p1);
+		int num = configDataMissionInfo._0024zJb(0);
 		bool canGoto = configDataMissionInfo.CompleteCondList.Count > 0 && !IsNotGotoMission(configDataMissionInfo.CompleteCondList.get_Item(0));
 		m_getRewardBtnState.SetToUIStateExtra("Normal");
 		CommonUIStateController btnStateCtrl = m_btnStateCtrl;
-		string text;
+		string p2;
 		if (isGet)
 		{
-			text = "Complete";
+			p2 = "Complete";
 		}
 		else
 		{
-			text = (isComplete ? "Available" : "Unavailable");
+			p2 = (isComplete ? "Available" : "Unavailable");
 		}
-		btnStateCtrl.SetToUIStateExtra(text, _1: false, _1: true, delegate
+		btnStateCtrl.SetToUIStateExtra(p2, p2: false, p3: true, (bool flag) =>
 		{
 			if (!isGet && !isComplete)
 			{
 				m_gotoBtn.SetActiveSafely(canGoto);
 				if (!canGoto)
 				{
-					m_getRewardBtn.SetActiveSafely(_1: true);
+					m_getRewardBtn.SetActiveSafely(p2: true);
 					m_getRewardBtnState.SetToUIStateExtra("Grey");
 				}
 			}
 		});
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(_1);
-		m_missionTitle.SetTextSafely(ConfigDataUtils._0024MGb(configDataMissionInfo.TitleStrKey));
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024oyD(p1);
+		m_missionTitle.SetTextSafely(ConfigDataUtils._0024Shb(configDataMissionInfo.TitleStrKey));
 		string arg;
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			arg = iLBGamePlayerProcessingMissionBase._0024THe().ToString();
+			arg = iLBGamePlayerProcessingMissionBase._0024Ije().ToString();
 		}
 		else
 		{
@@ -103,30 +103,30 @@ public class LTBFMissionItemCtrl : UIControllerBase
 		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(configDataMissionInfo.DropReward, m_rewardBagItems);
 		if (m_rewardBagItems.Count > 0)
 		{
-			m_rewardIconCtrl.SetActiveSafely(_1: true);
+			m_rewardIconCtrl.SetActiveSafely(p2: true);
 			m_rewardIconCtrl.SetItemInfo(m_rewardBagItems.get_Item(0));
 		}
 		else
 		{
-			m_rewardIconCtrl.SetActiveSafely(_1: false);
+			m_rewardIconCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	private bool IsNotGotoMission(MissionCompleteCondInfo _1)
+	private bool IsNotGotoMission(MissionCompleteCondInfo p1)
 	{
-		if (_1.CondType == MissionCompleteCondType.MissionCompleteCondType_PlayerLoginDays)
+		if (p1.CondType == MissionCompleteCondType.MissionCompleteCondType_PlayerLoginDays)
 		{
 			return true;
 		}
-		if (_1.CondType == MissionCompleteCondType.MissionCompleteCondType_ConsumeCurrency)
+		if (p1.CondType == MissionCompleteCondType.MissionCompleteCondType_ConsumeCurrency)
 		{
 			return true;
 		}
-		if (_1.CondType == MissionCompleteCondType.MissionCompleteCondType_GuildWarJoinCount)
+		if (p1.CondType == MissionCompleteCondType.MissionCompleteCondType_GuildWarJoinCount)
 		{
 			return true;
 		}
-		if (_1.CondType == MissionCompleteCondType.MissionCompleteCondType_CharacterHomeAchievementCompletedCount)
+		if (p1.CondType == MissionCompleteCondType.MissionCompleteCondType_CharacterHomeAchievementCompletedCount)
 		{
 			return true;
 		}

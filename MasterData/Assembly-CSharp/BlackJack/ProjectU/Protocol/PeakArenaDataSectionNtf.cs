@@ -209,23 +209,23 @@ public sealed class PeakArenaDataSectionNtf : IMessage<PeakArenaDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public PeakArenaDataSectionNtf(PeakArenaDataSectionNtf _1)
+	public PeakArenaDataSectionNtf(PeakArenaDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		PeakArenaPlayerData_ = ((_1.PeakArenaPlayerData_ != null) ? _1.PeakArenaPlayerData_.Clone() : null);
-		PeakArenaSeaonData_ = ((_1.PeakArenaSeaonData_ != null) ? _1.PeakArenaSeaonData_.Clone() : null);
-		PeakArenaReports_ = _1.PeakArenaReports_.Clone();
-		PeakArenaInfos_ = _1.PeakArenaInfos_.Clone();
-		SelectedPeakArenaIndex_ = _1.SelectedPeakArenaIndex_;
-		PeakArenaHisInfos_ = _1.PeakArenaHisInfos_.Clone();
-		CharTotalInfos_ = _1.CharTotalInfos_.Clone();
-		AchieveInfo_ = ((_1.AchieveInfo_ != null) ? _1.AchieveInfo_.Clone() : null);
-		PVPLobbyInfo_ = ((_1.PVPLobbyInfo_ != null) ? _1.PVPLobbyInfo_.Clone() : null);
-		PVPLobbyReports_ = _1.PVPLobbyReports_.Clone();
-		SelectedPVPLobbyIndex_ = _1.SelectedPVPLobbyIndex_;
-		NextPVPBattleReportIndex_ = _1.NextPVPBattleReportIndex_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		PeakArenaPlayerData_ = ((p1.PeakArenaPlayerData_ != null) ? p1.PeakArenaPlayerData_.Clone() : null);
+		PeakArenaSeaonData_ = ((p1.PeakArenaSeaonData_ != null) ? p1.PeakArenaSeaonData_.Clone() : null);
+		PeakArenaReports_ = p1.PeakArenaReports_.Clone();
+		PeakArenaInfos_ = p1.PeakArenaInfos_.Clone();
+		SelectedPeakArenaIndex_ = p1.SelectedPeakArenaIndex_;
+		PeakArenaHisInfos_ = p1.PeakArenaHisInfos_.Clone();
+		CharTotalInfos_ = p1.CharTotalInfos_.Clone();
+		AchieveInfo_ = ((p1.AchieveInfo_ != null) ? p1.AchieveInfo_.Clone() : null);
+		PVPLobbyInfo_ = ((p1.PVPLobbyInfo_ != null) ? p1.PVPLobbyInfo_.Clone() : null);
+		PVPLobbyReports_ = p1.PVPLobbyReports_.Clone();
+		SelectedPVPLobbyIndex_ = p1.SelectedPVPLobbyIndex_;
+		NextPVPBattleReportIndex_ = p1.NextPVPBattleReportIndex_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -235,75 +235,75 @@ public sealed class PeakArenaDataSectionNtf : IMessage<PeakArenaDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PeakArenaDataSectionNtf);
+		return Equals(p1 as PeakArenaDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PeakArenaDataSectionNtf _1)
+	public bool Equals(PeakArenaDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!object.Equals(PeakArenaPlayerData, _1.PeakArenaPlayerData))
+		if (!object.Equals(PeakArenaPlayerData, p1.PeakArenaPlayerData))
 		{
 			return false;
 		}
-		if (!object.Equals(PeakArenaSeaonData, _1.PeakArenaSeaonData))
+		if (!object.Equals(PeakArenaSeaonData, p1.PeakArenaSeaonData))
 		{
 			return false;
 		}
-		if (!PeakArenaReports_.Equals(_1.PeakArenaReports_))
+		if (!PeakArenaReports_.Equals(p1.PeakArenaReports_))
 		{
 			return false;
 		}
-		if (!PeakArenaInfos_.Equals(_1.PeakArenaInfos_))
+		if (!PeakArenaInfos_.Equals(p1.PeakArenaInfos_))
 		{
 			return false;
 		}
-		if (SelectedPeakArenaIndex != _1.SelectedPeakArenaIndex)
+		if (SelectedPeakArenaIndex != p1.SelectedPeakArenaIndex)
 		{
 			return false;
 		}
-		if (!PeakArenaHisInfos_.Equals(_1.PeakArenaHisInfos_))
+		if (!PeakArenaHisInfos_.Equals(p1.PeakArenaHisInfos_))
 		{
 			return false;
 		}
-		if (!CharTotalInfos_.Equals(_1.CharTotalInfos_))
+		if (!CharTotalInfos_.Equals(p1.CharTotalInfos_))
 		{
 			return false;
 		}
-		if (!object.Equals(AchieveInfo, _1.AchieveInfo))
+		if (!object.Equals(AchieveInfo, p1.AchieveInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(PVPLobbyInfo, _1.PVPLobbyInfo))
+		if (!object.Equals(PVPLobbyInfo, p1.PVPLobbyInfo))
 		{
 			return false;
 		}
-		if (!PVPLobbyReports_.Equals(_1.PVPLobbyReports_))
+		if (!PVPLobbyReports_.Equals(p1.PVPLobbyReports_))
 		{
 			return false;
 		}
-		if (SelectedPVPLobbyIndex != _1.SelectedPVPLobbyIndex)
+		if (SelectedPVPLobbyIndex != p1.SelectedPVPLobbyIndex)
 		{
 			return false;
 		}
-		if (NextPVPBattleReportIndex != _1.NextPVPBattleReportIndex)
+		if (NextPVPBattleReportIndex != p1.NextPVPBattleReportIndex)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -361,56 +361,56 @@ public sealed class PeakArenaDataSectionNtf : IMessage<PeakArenaDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (PeakArenaPlayerData_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(PeakArenaPlayerData);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(PeakArenaPlayerData);
 		}
 		if (PeakArenaSeaonData_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(PeakArenaSeaonData);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(PeakArenaSeaonData);
 		}
-		PeakArenaReports_.WriteTo(_1, _repeated_PeakArenaReports_codec);
-		PeakArenaInfos_.WriteTo(_1, _repeated_PeakArenaInfos_codec);
+		PeakArenaReports_.WriteTo(p1, _repeated_PeakArenaReports_codec);
+		PeakArenaInfos_.WriteTo(p1, _repeated_PeakArenaInfos_codec);
 		if (SelectedPeakArenaIndex != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SelectedPeakArenaIndex);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SelectedPeakArenaIndex);
 		}
-		PeakArenaHisInfos_.WriteTo(_1, _repeated_PeakArenaHisInfos_codec);
-		CharTotalInfos_.WriteTo(_1, _repeated_CharTotalInfos_codec);
+		PeakArenaHisInfos_.WriteTo(p1, _repeated_PeakArenaHisInfos_codec);
+		CharTotalInfos_.WriteTo(p1, _repeated_CharTotalInfos_codec);
 		if (AchieveInfo_ != null)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteMessage(AchieveInfo);
+			p1.WriteRawTag(74);
+			p1.WriteMessage(AchieveInfo);
 		}
 		if (PVPLobbyInfo_ != null)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteMessage(PVPLobbyInfo);
+			p1.WriteRawTag(82);
+			p1.WriteMessage(PVPLobbyInfo);
 		}
-		PVPLobbyReports_.WriteTo(_1, _repeated_PVPLobbyReports_codec);
+		PVPLobbyReports_.WriteTo(p1, _repeated_PVPLobbyReports_codec);
 		if (SelectedPVPLobbyIndex != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(SelectedPVPLobbyIndex);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(SelectedPVPLobbyIndex);
 		}
 		if (NextPVPBattleReportIndex != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(NextPVPBattleReportIndex);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(NextPVPBattleReportIndex);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -463,133 +463,133 @@ public sealed class PeakArenaDataSectionNtf : IMessage<PeakArenaDataSectionNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PeakArenaDataSectionNtf _1)
+	public void MergeFrom(PeakArenaDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		if (_1.PeakArenaPlayerData_ != null)
+		if (p1.PeakArenaPlayerData_ != null)
 		{
 			if (PeakArenaPlayerData_ == null)
 			{
 				PeakArenaPlayerData_ = new ProPeakArenaPlayerInfo();
 			}
-			PeakArenaPlayerData.MergeFrom(_1.PeakArenaPlayerData);
+			PeakArenaPlayerData.MergeFrom(p1.PeakArenaPlayerData);
 		}
-		if (_1.PeakArenaSeaonData_ != null)
+		if (p1.PeakArenaSeaonData_ != null)
 		{
 			if (PeakArenaSeaonData_ == null)
 			{
 				PeakArenaSeaonData_ = new ProPeakArenaSeasonInfo();
 			}
-			PeakArenaSeaonData.MergeFrom(_1.PeakArenaSeaonData);
+			PeakArenaSeaonData.MergeFrom(p1.PeakArenaSeaonData);
 		}
-		PeakArenaReports_.Add(_1.PeakArenaReports_);
-		PeakArenaInfos_.Add(_1.PeakArenaInfos_);
-		if (_1.SelectedPeakArenaIndex != 0)
+		PeakArenaReports_.Add(p1.PeakArenaReports_);
+		PeakArenaInfos_.Add(p1.PeakArenaInfos_);
+		if (p1.SelectedPeakArenaIndex != 0)
 		{
-			SelectedPeakArenaIndex = _1.SelectedPeakArenaIndex;
+			SelectedPeakArenaIndex = p1.SelectedPeakArenaIndex;
 		}
-		PeakArenaHisInfos_.Add(_1.PeakArenaHisInfos_);
-		CharTotalInfos_.Add(_1.CharTotalInfos_);
-		if (_1.AchieveInfo_ != null)
+		PeakArenaHisInfos_.Add(p1.PeakArenaHisInfos_);
+		CharTotalInfos_.Add(p1.CharTotalInfos_);
+		if (p1.AchieveInfo_ != null)
 		{
 			if (AchieveInfo_ == null)
 			{
 				AchieveInfo_ = new ProPeakArenaAchieveInfo();
 			}
-			AchieveInfo.MergeFrom(_1.AchieveInfo);
+			AchieveInfo.MergeFrom(p1.AchieveInfo);
 		}
-		if (_1.PVPLobbyInfo_ != null)
+		if (p1.PVPLobbyInfo_ != null)
 		{
 			if (PVPLobbyInfo_ == null)
 			{
 				PVPLobbyInfo_ = new ProGSPVPLobbyInfo();
 			}
-			PVPLobbyInfo.MergeFrom(_1.PVPLobbyInfo);
+			PVPLobbyInfo.MergeFrom(p1.PVPLobbyInfo);
 		}
-		PVPLobbyReports_.Add(_1.PVPLobbyReports_);
-		if (_1.SelectedPVPLobbyIndex != 0)
+		PVPLobbyReports_.Add(p1.PVPLobbyReports_);
+		if (p1.SelectedPVPLobbyIndex != 0)
 		{
-			SelectedPVPLobbyIndex = _1.SelectedPVPLobbyIndex;
+			SelectedPVPLobbyIndex = p1.SelectedPVPLobbyIndex;
 		}
-		if (_1.NextPVPBattleReportIndex != 0)
+		if (p1.NextPVPBattleReportIndex != 0)
 		{
-			NextPVPBattleReportIndex = _1.NextPVPBattleReportIndex;
+			NextPVPBattleReportIndex = p1.NextPVPBattleReportIndex;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
 				if (PeakArenaPlayerData_ == null)
 				{
 					PeakArenaPlayerData_ = new ProPeakArenaPlayerInfo();
 				}
-				_1.ReadMessage(PeakArenaPlayerData_);
+				p1.ReadMessage(PeakArenaPlayerData_);
 				break;
 			case 26u:
 				if (PeakArenaSeaonData_ == null)
 				{
 					PeakArenaSeaonData_ = new ProPeakArenaSeasonInfo();
 				}
-				_1.ReadMessage(PeakArenaSeaonData_);
+				p1.ReadMessage(PeakArenaSeaonData_);
 				break;
 			case 34u:
-				PeakArenaReports_.AddEntriesFrom(_1, _repeated_PeakArenaReports_codec);
+				PeakArenaReports_.AddEntriesFrom(p1, _repeated_PeakArenaReports_codec);
 				break;
 			case 42u:
-				PeakArenaInfos_.AddEntriesFrom(_1, _repeated_PeakArenaInfos_codec);
+				PeakArenaInfos_.AddEntriesFrom(p1, _repeated_PeakArenaInfos_codec);
 				break;
 			case 48u:
-				SelectedPeakArenaIndex = _1.ReadInt32();
+				SelectedPeakArenaIndex = p1.ReadInt32();
 				break;
 			case 58u:
-				PeakArenaHisInfos_.AddEntriesFrom(_1, _repeated_PeakArenaHisInfos_codec);
+				PeakArenaHisInfos_.AddEntriesFrom(p1, _repeated_PeakArenaHisInfos_codec);
 				break;
 			case 66u:
-				CharTotalInfos_.AddEntriesFrom(_1, _repeated_CharTotalInfos_codec);
+				CharTotalInfos_.AddEntriesFrom(p1, _repeated_CharTotalInfos_codec);
 				break;
 			case 74u:
 				if (AchieveInfo_ == null)
 				{
 					AchieveInfo_ = new ProPeakArenaAchieveInfo();
 				}
-				_1.ReadMessage(AchieveInfo_);
+				p1.ReadMessage(AchieveInfo_);
 				break;
 			case 82u:
 				if (PVPLobbyInfo_ == null)
 				{
 					PVPLobbyInfo_ = new ProGSPVPLobbyInfo();
 				}
-				_1.ReadMessage(PVPLobbyInfo_);
+				p1.ReadMessage(PVPLobbyInfo_);
 				break;
 			case 90u:
-				PVPLobbyReports_.AddEntriesFrom(_1, _repeated_PVPLobbyReports_codec);
+				PVPLobbyReports_.AddEntriesFrom(p1, _repeated_PVPLobbyReports_codec);
 				break;
 			case 96u:
-				SelectedPVPLobbyIndex = _1.ReadInt32();
+				SelectedPVPLobbyIndex = p1.ReadInt32();
 				break;
 			case 104u:
-				NextPVPBattleReportIndex = _1.ReadInt32();
+				NextPVPBattleReportIndex = p1.ReadInt32();
 				break;
 			}
 		}

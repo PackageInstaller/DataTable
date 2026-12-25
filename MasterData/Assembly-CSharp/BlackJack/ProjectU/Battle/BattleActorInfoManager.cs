@@ -13,8 +13,8 @@ public class BattleActorInfoManager
 
 	private BattleActorInfoManager()
 	{
-		Singleton<EventManager>.Instance._0024sNb<int, SkillTypeEnum, int, bool>(EventID.Formation_OnActorSkillChange, OnActorSkillChange);
-		Singleton<EventManager>.Instance._0024sNb<int, SkillTypeEnum, int, int>(EventID.CombatFlow_OnActorSwapSkill, OnActorSwapSkill);
+		Singleton<EventManager>.Instance._0024yob<int, SkillTypeEnum, int, bool>(EventID.Formation_OnActorSkillChange, OnActorSkillChange);
+		Singleton<EventManager>.Instance._0024yob<int, SkillTypeEnum, int, int>(EventID.CombatFlow_OnActorSwapSkill, OnActorSwapSkill);
 	}
 
 	public static BattleActorInfoManager CreateBattleActorInfoManager()
@@ -26,16 +26,16 @@ public class BattleActorInfoManager
 		return Instance;
 	}
 
-	public void InitBattleActorInfos(BattleBase _1, BattleCamp _1 = BattleCamp.Invalid)
+	public void InitBattleActorInfos(BattleBase p1, BattleCamp p2 = BattleCamp.Invalid)
 	{
 		m_battleActorInfoDict.Clear();
-		foreach (BattleTeamBase item in (IEnumerable<BattleTeamBase>)_1._0024JUC())
+		foreach (BattleTeamBase item in (IEnumerable<BattleTeamBase>)p1._0024kVC())
 		{
-			if (item._0024NHA() == _1)
+			if (item._0024ciA() == p2)
 			{
 				continue;
 			}
-			foreach (BattleActorBase item2 in item._0024JHA(_1: true))
+			foreach (BattleActorBase item2 in item._0024yHA(p1: true))
 			{
 				if (item2 is BattleActorChar battleActorChar && !(battleActorChar is BattleActorEnclosureBuf))
 				{
@@ -45,15 +45,15 @@ public class BattleActorInfoManager
 		}
 	}
 
-	public void InitBattleActorInfosWithBattleCamp(BattleBase _1, BattleCamp _1)
+	public void InitBattleActorInfosWithBattleCamp(BattleBase p1, BattleCamp p2)
 	{
-		foreach (BattleTeamBase item in (IEnumerable<BattleTeamBase>)_1._0024JUC())
+		foreach (BattleTeamBase item in (IEnumerable<BattleTeamBase>)p1._0024kVC())
 		{
-			if (item._0024NHA() != _1)
+			if (item._0024ciA() != p2)
 			{
 				continue;
 			}
-			foreach (BattleActorBase item2 in item._0024JHA(_1: true))
+			foreach (BattleActorBase item2 in item._0024yHA(p1: true))
 			{
 				if (item2 is BattleActorChar battleActorChar && !(battleActorChar is BattleActorEnclosureBuf))
 				{
@@ -66,68 +66,68 @@ public class BattleActorInfoManager
 	public void Clear()
 	{
 		RemoveAllBattleActorInfo();
-		Singleton<EventManager>.Instance._0024UNb<int, SkillTypeEnum, int, bool>(EventID.Formation_OnActorSkillChange, OnActorSkillChange);
-		Singleton<EventManager>.Instance._0024UNb<int, SkillTypeEnum, int, int>(EventID.CombatFlow_OnActorSwapSkill, OnActorSwapSkill);
+		Singleton<EventManager>.Instance._0024AOb<int, SkillTypeEnum, int, bool>(EventID.Formation_OnActorSkillChange, OnActorSkillChange);
+		Singleton<EventManager>.Instance._0024AOb<int, SkillTypeEnum, int, int>(EventID.CombatFlow_OnActorSwapSkill, OnActorSwapSkill);
 		Instance = null;
 	}
 
-	public void UpdateBattleActorVisibleState(List<Grid2D> _1 = null)
+	public void UpdateBattleActorVisibleState(List<Grid2D> p1 = null)
 	{
 		foreach (KeyValuePair<int, BattleActorInfo> item in m_battleActorInfoDict)
 		{
 			BattleActorInfo value = item.Value;
-			bool? flag = null;
-			if (TeamUtility.IsHostCamp(value.ActorId) && (value._0024Ytb(SceneActorType.Facility) || value._0024Ytb(SceneActorType.GroundBuff)))
+			bool? p2 = null;
+			if (TeamUtility.IsHostCamp(value.ActorId) && (value._0024gub(SceneActorType.Facility) || value._0024gub(SceneActorType.GroundBuff)))
 			{
-				flag = true;
+				p2 = true;
 			}
-			else if (_1 != null && _1.Count > 0)
+			else if (p1 != null && p1.Count > 0)
 			{
-				List<BattleGrid> list = value._0024VTb();
+				List<BattleGrid> list = value._0024dUb();
 				if (value.CharacterInfo.IsGiantism || list.Count > 0)
 				{
 					foreach (BattleGrid item2 in list)
 					{
-						if (_1.Contains(item2._0024DH()))
+						if (p1.Contains(item2._0024DH()))
 						{
-							flag = true;
+							p2 = true;
 							break;
 						}
 					}
 				}
 				else
 				{
-					flag = _1.Contains(value.RawLocation);
+					p2 = p1.Contains(value.RawLocation);
 				}
 			}
-			value._0024YTb(flag);
+			value._0024gUb(p2);
 		}
 	}
 
-	public BattleActorInfo UpdateBattleActorInfo(BattleActorChar _1, int _1 = 0)
+	public BattleActorInfo UpdateBattleActorInfo(BattleActorChar p1, int p2 = 0)
 	{
-		int key = _1._0024AFC();
+		int key = p1._0024wgC();
 		if (!m_battleActorInfoDict.TryGetValue(key, out var value))
 		{
 			value = Singleton<BattleObjectPool>.Instance.Fetch<BattleActorInfo>();
 			m_battleActorInfoDict.Add(key, value);
 		}
-		value._0024jtb(_1, _1);
+		value._0024QTb(p1, p2);
 		return value;
 	}
 
-	public void RemoveBattleActorInfo(int _1)
+	public void RemoveBattleActorInfo(int p1)
 	{
-		if (m_battleActorInfoDict.ContainsKey(_1))
+		if (m_battleActorInfoDict.ContainsKey(p1))
 		{
-			BattleActorInfo battleActorInfo = m_battleActorInfoDict.get_Item(_1);
-			battleActorInfo._0024Jtb();
-			m_battleActorInfoDict.Remove(_1);
+			BattleActorInfo battleActorInfo = m_battleActorInfoDict.get_Item(p1);
+			battleActorInfo._0024rTb();
+			m_battleActorInfoDict.Remove(p1);
 			Singleton<BattleObjectPool>.Instance.Recycle(battleActorInfo);
 		}
 		else
 		{
-			Debug.LogWarningFormat("Dont Exist this Actor ID {0}", _1);
+			Debug.LogWarningFormat("Dont Exist this Actor ID {0}", p1);
 		}
 	}
 
@@ -147,18 +147,18 @@ public class BattleActorInfoManager
 		Singleton<BattleObjectPool>.Instance.Recycle(list);
 	}
 
-	public BattleActorInfo GetActor(int _1)
+	public BattleActorInfo GetActor(int p1)
 	{
 		BattleActorInfo value = null;
-		m_battleActorInfoDict.TryGetValue(_1, out value);
+		m_battleActorInfoDict.TryGetValue(p1, out value);
 		return value;
 	}
 
-	public BattleActorInfo GetActor(ControllerId _1, int _1, CharInstanceSourceFrom _1)
+	public BattleActorInfo GetActor(ControllerId p1, int p2, CharInstanceSourceFrom p3)
 	{
 		foreach (KeyValuePair<int, BattleActorInfo> item in m_battleActorInfoDict)
 		{
-			if (item.Value.ControllerId == _1 && item.Value.BattleActor != null && item.Value.BattleActor._0024mI() != null && item.Value.BattleActor._0024mI().SourceFrom == _1 && item.Value.CharacterId == _1)
+			if (item.Value.ControllerId == p1 && item.Value.BattleActor != null && item.Value.BattleActor._0024mI() != null && item.Value.BattleActor._0024mI().SourceFrom == p3 && item.Value.CharacterId == p2)
 			{
 				return item.Value;
 			}
@@ -166,38 +166,38 @@ public class BattleActorInfoManager
 		return null;
 	}
 
-	public BattleActorInfo GetActor(Grid2D _1, bool _1)
+	public BattleActorInfo GetActor(Grid2D p1, bool p2)
 	{
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
-			BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024YwA(_1);
+			BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024SWA(p1);
 			if (battleGrid != null && battleGrid._0024kH())
 			{
 				battleGrid = battleGrid._0024KH();
-				_1 = battleGrid._0024DH();
+				p1 = battleGrid._0024DH();
 			}
 		}
 		foreach (KeyValuePair<int, BattleActorInfo> item in m_battleActorInfoDict)
 		{
 			BattleActorInfo value = item.Value;
-			if (_1)
+			if (p2)
 			{
-				if (Grid2D._0024bfb(value.Location, _1) && value._0024Ytb(SceneActorType.Character))
+				if (Grid2D._0024hFb(value.Location, p1) && value._0024gub(SceneActorType.Character))
 				{
 					return value;
 				}
 			}
-			else if (value._0024Ytb(SceneActorType.Facility))
+			else if (value._0024gub(SceneActorType.Facility))
 			{
 				foreach (BattleGrid occupyGrid in ((BattleActorFacilitie)value.BattleActor).OccupyGrids)
 				{
-					if (Grid2D._0024bfb(occupyGrid._0024DH(), _1))
+					if (Grid2D._0024hFb(occupyGrid._0024DH(), p1))
 					{
 						return value;
 					}
 				}
 			}
-			else if (Grid2D._0024bfb(value.Location, _1))
+			else if (Grid2D._0024hFb(value.Location, p1))
 			{
 				return value;
 			}
@@ -205,12 +205,12 @@ public class BattleActorInfoManager
 		return null;
 	}
 
-	public BattleActorInfo GetFaBaoActorInfo(int _1, bool _1 = false)
+	public BattleActorInfo GetFaBaoActorInfo(int p1, bool p2 = false)
 	{
 		foreach (KeyValuePair<int, BattleActorInfo> item in m_battleActorInfoDict)
 		{
 			BattleActorInfo value = item.Value;
-			if ((!_1 || ControllerUtility.HasControllerPermission(value)) && value._0024Ytb(SceneActorType.FaBaoActor) && value.BattleActor is BattleActorFaBao battleActorFaBao && battleActorFaBao._0024Hj() == _1)
+			if ((!p2 || ControllerUtility.HasControllerPermission(value)) && value._0024gub(SceneActorType.FaBaoActor) && value.BattleActor is BattleActorFaBao battleActorFaBao && battleActorFaBao._0024Hj() == p1)
 			{
 				return value;
 			}
@@ -218,11 +218,11 @@ public class BattleActorInfoManager
 		return null;
 	}
 
-	public BattleActorInfo GetRefinerActorInfo(ControllerId _1)
+	public BattleActorInfo GetRefinerActorInfo(ControllerId p1)
 	{
 		foreach (KeyValuePair<int, BattleActorInfo> item in m_battleActorInfoDict)
 		{
-			if (item.Value.ControllerId == _1 && item.Value._0024aTb())
+			if (item.Value.ControllerId == p1 && item.Value._0024Hub())
 			{
 				return item.Value;
 			}
@@ -230,42 +230,42 @@ public class BattleActorInfoManager
 		return null;
 	}
 
-	public BattleActorInfo GetActorWithRawLocation(Grid2D _1, bool _1)
+	public BattleActorInfo GetActorWithRawLocation(Grid2D p1, bool p2)
 	{
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
-			BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024YwA(_1);
+			BattleGrid battleGrid = Singleton<BattleManager>.Instance.mainBattle._0024SWA(p1);
 			if (battleGrid != null && battleGrid._0024kH())
 			{
 				battleGrid = battleGrid._0024KH();
-				_1 = battleGrid._0024DH();
+				p1 = battleGrid._0024DH();
 			}
 		}
 		foreach (KeyValuePair<int, BattleActorInfo> item in m_battleActorInfoDict)
 		{
 			BattleActorInfo value = item.Value;
-			if (_1)
+			if (p2)
 			{
-				if (Grid2D._0024bfb(value.RawLocation, _1) && value._0024Ytb(SceneActorType.Character))
+				if (Grid2D._0024hFb(value.RawLocation, p1) && value._0024gub(SceneActorType.Character))
 				{
 					return value;
 				}
 			}
-			else if (value._0024Ytb(SceneActorType.Facility))
+			else if (value._0024gub(SceneActorType.Facility))
 			{
 				foreach (BattleGrid occupyGrid in ((BattleActorFacilitie)value.BattleActor).OccupyGrids)
 				{
-					if (Grid2D._0024bfb(occupyGrid._0024DH(), _1))
+					if (Grid2D._0024hFb(occupyGrid._0024DH(), p1))
 					{
 						return value;
 					}
 				}
-				if (Grid2D._0024bfb(value.Location, _1))
+				if (Grid2D._0024hFb(value.Location, p1))
 				{
 					return value;
 				}
 			}
-			else if (Grid2D._0024bfb(value.Location, _1))
+			else if (Grid2D._0024hFb(value.Location, p1))
 			{
 				return value;
 			}
@@ -273,12 +273,12 @@ public class BattleActorInfoManager
 		return null;
 	}
 
-	public List<BattleActorInfo> GetActorsWithSceneActorType(SceneActorType _1)
+	public List<BattleActorInfo> GetActorsWithSceneActorType(SceneActorType p1)
 	{
 		List<BattleActorInfo> list = new List<BattleActorInfo>();
 		foreach (KeyValuePair<int, BattleActorInfo> item in m_battleActorInfoDict)
 		{
-			if (item.Value._0024ytb() == _1 && ControllerUtility.HasControllerPermission(item.Value))
+			if (item.Value._0024Fub() == p1 && ControllerUtility.HasControllerPermission(item.Value))
 			{
 				list.Add(item.Value);
 			}
@@ -286,12 +286,12 @@ public class BattleActorInfoManager
 		return list;
 	}
 
-	public List<BattleActorInfo> GetAllActor(bool _1 = false)
+	public List<BattleActorInfo> GetAllActor(bool p1 = false)
 	{
 		List<BattleActorInfo> list = new List<BattleActorInfo>();
 		foreach (KeyValuePair<int, BattleActorInfo> item in m_battleActorInfoDict)
 		{
-			if (!_1 || ControllerUtility.HasControllerPermission(item.Value))
+			if (!p1 || ControllerUtility.HasControllerPermission(item.Value))
 			{
 				list.Add(item.Value);
 			}
@@ -299,12 +299,12 @@ public class BattleActorInfoManager
 		return list;
 	}
 
-	public List<BattleActorInfo> GetAllActorByTeam(BattleTeamBase _1)
+	public List<BattleActorInfo> GetAllActorByTeam(BattleTeamBase p1)
 	{
 		List<BattleActorInfo> list = new List<BattleActorInfo>();
 		foreach (KeyValuePair<int, BattleActorInfo> item in m_battleActorInfoDict)
 		{
-			if (item.Value.TeamId == _1._0024GHA() && ControllerUtility.HasControllerPermission(item.Value))
+			if (item.Value.TeamId == p1._0024vHA() && ControllerUtility.HasControllerPermission(item.Value))
 			{
 				list.Add(item.Value);
 			}
@@ -312,65 +312,65 @@ public class BattleActorInfoManager
 		return list;
 	}
 
-	public void GetActorWithControllerId(ControllerId _1, ref List<BattleActorInfo> _1)
+	public void GetActorWithControllerId(ControllerId p1, ref List<BattleActorInfo> p2)
 	{
-		_1.Clear();
+		p2.Clear();
 		foreach (KeyValuePair<int, BattleActorInfo> item in m_battleActorInfoDict)
 		{
-			if (item.Value.ControllerId == _1)
+			if (item.Value.ControllerId == p1)
 			{
-				_1.Add(item.Value);
+				p2.Add(item.Value);
 			}
 		}
 	}
 
-	public void UpdateActorHp(int _1, int _1, int _1)
+	public void UpdateActorHp(int p1, int p2, int p3)
 	{
-		if (m_battleActorInfoDict.ContainsKey(_1))
+		if (m_battleActorInfoDict.ContainsKey(p1))
 		{
-			m_battleActorInfoDict.get_Item(_1).Hp = Mathf.Clamp(m_battleActorInfoDict.get_Item(_1).Hp + _1, 0, m_battleActorInfoDict.get_Item(_1).MaxHp);
-			m_battleActorInfoDict.get_Item(_1).Shield = Mathf.Clamp(m_battleActorInfoDict.get_Item(_1).Shield + _1, 0, m_battleActorInfoDict.get_Item(_1).MaxShield);
+			m_battleActorInfoDict.get_Item(p1).Hp = Mathf.Clamp(m_battleActorInfoDict.get_Item(p1).Hp + p2, 0, m_battleActorInfoDict.get_Item(p1).MaxHp);
+			m_battleActorInfoDict.get_Item(p1).Shield = Mathf.Clamp(m_battleActorInfoDict.get_Item(p1).Shield + p3, 0, m_battleActorInfoDict.get_Item(p1).MaxShield);
 		}
 	}
 
-	public void UpdateRiderShi(int _1, int _1, int _1)
+	public void UpdateRiderShi(int p1, int p2, int p3)
 	{
-		if (m_battleActorInfoDict.ContainsKey(_1))
+		if (m_battleActorInfoDict.ContainsKey(p1))
 		{
-			BattleActorInfo battleActorInfo = m_battleActorInfoDict.get_Item(_1);
-			if (_1 < 0)
+			BattleActorInfo battleActorInfo = m_battleActorInfoDict.get_Item(p1);
+			if (p3 < 0)
 			{
-				_1 = battleActorInfo.RiderShi + _1;
+				p3 = battleActorInfo.RiderShi + p2;
 			}
-			battleActorInfo.RiderShi = Mathf.Clamp(_1, 0, ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(battleActorInfo.CharacterId));
+			battleActorInfo.RiderShi = Mathf.Clamp(p3, 0, ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(battleActorInfo.CharacterId));
 		}
 	}
 
-	public void UpdateActorHp(BattleActorChar _1)
+	public void UpdateActorHp(BattleActorChar p1)
 	{
-		int key = _1._0024AFC();
+		int key = p1._0024wgC();
 		if (m_battleActorInfoDict.ContainsKey(key))
 		{
-			m_battleActorInfoDict.get_Item(key).Hp = _1.GetCurrHp();
-			m_battleActorInfoDict.get_Item(key).MaxHp = _1._0024zFC();
-			m_battleActorInfoDict.get_Item(key).Shield = _1._0024XjC();
-			m_battleActorInfoDict.get_Item(key).MaxShield = _1._0024zjC();
+			m_battleActorInfoDict.get_Item(key).Hp = p1.GetCurrHp();
+			m_battleActorInfoDict.get_Item(key).MaxHp = p1._0024UGC();
+			m_battleActorInfoDict.get_Item(key).Shield = p1._0024VkC();
+			m_battleActorInfoDict.get_Item(key).MaxShield = p1._0024xkC();
 		}
 	}
 
-	public void AttachActorBuf(int _1, int _1, int _1, int _1, int _1)
+	public void AttachActorBuf(int p1, int p2, int p3, int p4, int p5)
 	{
-		if (m_battleActorInfoDict.ContainsKey(_1))
+		if (m_battleActorInfoDict.ContainsKey(p1))
 		{
-			m_battleActorInfoDict.get_Item(_1)._0024BTb(_1, _1, _1, _1);
+			m_battleActorInfoDict.get_Item(p1)._0024jub(p2, p3, p4, p5);
 		}
 	}
 
-	public void DetachBuf(int _1, int _1, int _1)
+	public void DetachBuf(int p1, int p2, int p3)
 	{
-		if (m_battleActorInfoDict.ContainsKey(_1))
+		if (m_battleActorInfoDict.ContainsKey(p1))
 		{
-			m_battleActorInfoDict.get_Item(_1)._0024cTb(_1);
+			m_battleActorInfoDict.get_Item(p1)._0024Jub(p2);
 		}
 	}
 
@@ -378,17 +378,17 @@ public class BattleActorInfoManager
 	{
 		foreach (KeyValuePair<int, BattleActorInfo> item in m_battleActorInfoDict)
 		{
-			item.Value._0024ktb();
+			item.Value._0024RTb();
 		}
 	}
 
-	private void OnActorSkillChange(int _1, SkillTypeEnum _1, int _1, bool _1)
+	private void OnActorSkillChange(int p1, SkillTypeEnum p2, int p3, bool p4)
 	{
-		GetActor(_1)?._0024aub(_1, _1, _1, _1);
+		GetActor(p1)?._0024HUb(p1, p2, p3, p4);
 	}
 
-	private void OnActorSwapSkill(int _1, SkillTypeEnum _1, int _1, int _1)
+	private void OnActorSwapSkill(int p1, SkillTypeEnum p2, int p3, int p4)
 	{
-		GetActor(_1)?._0024Aub(_1, _1, _1, _1);
+		GetActor(p1)?._0024iUb(p1, p2, p3, p4);
 	}
 }

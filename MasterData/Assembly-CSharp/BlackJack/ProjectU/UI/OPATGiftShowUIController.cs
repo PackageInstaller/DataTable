@@ -88,105 +88,105 @@ public class OPATGiftShowUIController : UIControllerBase
 		});
 	}
 
-	public void UpdateView(ConfigDataGiftStoreItemInfo _1, ulong _1)
+	public void UpdateView(ConfigDataGiftStoreItemInfo p1, ulong p2)
 	{
-		m_activity = GameStaticVar.gamePlayer._0024vYD(_1);
-		m_storeItemcfg = _1;
-		m_discountPercentText.text = _1.Discount.ToString();
-		m_giftTitle.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		bool flag = _1.StoreItemRefreshParam == 1;
-		int num = GameStaticVar.gamePlayer._0024lzD(_1.ID)?.BoughtNum ?? 0;
-		int count = _1.Count;
+		m_activity = GameStaticVar.gamePlayer._0024xZD(p2);
+		m_storeItemcfg = p1;
+		m_discountPercentText.text = p1.Discount.ToString();
+		m_giftTitle.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		bool flag = p1.StoreItemRefreshParam == 1;
+		int num = GameStaticVar.gamePlayer._0024nae(p1.ID)?.BoughtNum ?? 0;
+		int count = p1.Count;
 		m_remainBuyTimeText.text = $"（{num}/{count}）";
-		string format = ((!flag) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_BuyLimit) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_DayBuyLimit));
+		string format = ((!flag) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_BuyLimit) : ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_DayBuyLimit));
 		m_buyLimitText.text = string.Format(format, count);
 		bool flag2 = num >= count;
 		m_state.SetToUIStateExtra(flag2 ? "SoldOUt" : "Normal");
-		ShowPrice(_1);
-		ShowInternalItems(_1.ID, _1.Reward, flag2);
-		DateTime dateTime = ((_1.ShowEndDateTime == DateTime.MaxValue) ? m_activity._0024sIe() : _1.ShowEndDateTime);
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
-		double num2 = Math.Ceiling((dateTime - GameStaticVar.gamePlayer._0024NTd()).TotalDays);
+		ShowPrice(p1);
+		ShowInternalItems(p1.ID, p1.Reward, flag2);
+		DateTime dateTime = ((p1.ShowEndDateTime == DateTime.MaxValue) ? m_activity._0024hke() : p1.ShowEndDateTime);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
+		double num2 = Math.Ceiling((dateTime - GameStaticVar.gamePlayer._0024PUd()).TotalDays);
 		m_remainDayText.text = num2 + text;
 	}
 
-	private void ShowPrice(ConfigDataGiftStoreItemInfo _1)
+	private void ShowPrice(ConfigDataGiftStoreItemInfo p1)
 	{
-		bool flag = _1.Discount != 0.0;
-		m_priceAfterDiscount.text = _1.Price.ToString("0.##");
+		bool flag = p1.Discount != 0.0;
+		m_priceAfterDiscount.text = p1.Price.ToString("0.##");
 		double num;
 		if (!flag)
 		{
-			num = _1.Price;
+			num = p1.Price;
 		}
 		else
 		{
-			double num2 = _1.Discount / 10.0;
-			num = Mathf.CeilToInt((float)(_1.Price / num2));
+			double num2 = p1.Discount / 10.0;
+			num = Mathf.CeilToInt((float)(p1.Price / num2));
 		}
 		m_priceBeforeDiscount.text = num.ToString();
-		TryShowVoucher(_1);
+		TryShowVoucher(p1);
 		m_discountRoot.SetActiveSafely(flag);
 		m_priceLineImage.SetActiveSafely(flag);
 		m_priceBeforeDiscount.SetActiveSafely(flag);
 	}
 
-	private void TryShowVoucher(ConfigDataGiftStoreItemInfo _1)
+	private void TryShowVoucher(ConfigDataGiftStoreItemInfo p1)
 	{
 		bool flag = false;
-		int num = GameDoPay.PDSDKGetGoods().FindIndex((GameDoPay.PDSDKGood pDSDKGood) => pDSDKGood.m_registerID == _1.GoodsRegisterId);
+		int num = GameDoPay.PDSDKGetGoods().FindIndex((GameDoPay.PDSDKGood pDSDKGood) => pDSDKGood.m_registerID == p1.GoodsRegisterId);
 		if (num >= 0)
 		{
 			GameDoPay.PDSDKGetGoods().get_Item(num);
 		}
-		m_currencyTypeState.SetToUIStateExtra(flag ? "Cash" : "Number", true);
+		m_currencyTypeState.SetToUIStateExtra(flag ? "Cash" : "Number", p2: true);
 	}
 
-	private void ShowInternalItems(int _1, List<ItemInfo> _1, bool _1)
+	private void ShowInternalItems(int p1, List<ItemInfo> p2, bool p3)
 	{
-		int count = _1.Count;
-		m_threeeItemRoot.SetActiveSafely(_1: false);
-		m_twoItemRoot.SetActiveSafely(_1: false);
-		m_oneItemRoot.SetActiveSafely(_1: false);
-		m_moreLabel.SetActiveSafely(_1: false);
+		int count = p2.Count;
+		m_threeeItemRoot.SetActiveSafely(p2: false);
+		m_twoItemRoot.SetActiveSafely(p2: false);
+		m_oneItemRoot.SetActiveSafely(p2: false);
+		m_moreLabel.SetActiveSafely(p2: false);
 		switch (count)
 		{
 		case 0:
-			Debug.LogError("No item configured in storeItemInfo id {0}", _1);
+			Debug.LogError("No item configured in storeItemInfo id {0}", p1);
 			break;
 		case 1:
-			m_oneItemRoot.SetActiveSafely(_1: true);
-			GenerateRewardItems(_1, m_oneItemRoot, _1);
+			m_oneItemRoot.SetActiveSafely(p2: true);
+			GenerateRewardItems(p2, m_oneItemRoot, p3);
 			break;
 		case 2:
-			m_twoItemRoot.SetActiveSafely(_1: true);
-			GenerateRewardItems(_1, m_twoItemRoot, _1);
+			m_twoItemRoot.SetActiveSafely(p2: true);
+			GenerateRewardItems(p2, m_twoItemRoot, p3);
 			break;
 		case 3:
-			m_threeeItemRoot.SetActiveSafely(_1: true);
-			GenerateRewardItems(_1, m_threeeItemRoot, _1);
+			m_threeeItemRoot.SetActiveSafely(p2: true);
+			GenerateRewardItems(p2, m_threeeItemRoot, p3);
 			break;
 		default:
-			m_threeeItemRoot.SetActiveSafely(_1: true);
-			m_moreLabel.SetActiveSafely(_1: true);
-			m_moreLabelState.SetToUIStateExtra(_1 ? "Soldout" : "Normal");
-			GenerateRewardItems(_1, m_threeeItemRoot, _1);
+			m_threeeItemRoot.SetActiveSafely(p2: true);
+			m_moreLabel.SetActiveSafely(p2: true);
+			m_moreLabelState.SetToUIStateExtra(p3 ? "Soldout" : "Normal");
+			GenerateRewardItems(p2, m_threeeItemRoot, p3);
 			break;
 		}
 	}
 
-	private void GenerateRewardItems(List<ItemInfo> _1, GameObject _1, bool _1)
+	private void GenerateRewardItems(List<ItemInfo> p1, GameObject p2, bool p3)
 	{
-		for (int i = 0; i < _1.transform.childCount; i++)
+		for (int i = 0; i < p2.transform.childCount; i++)
 		{
-			if (i < _1.Count)
+			if (i < p1.Count)
 			{
-				Transform child = _1.transform.GetChild(i);
-				ItemInfo itemInfo = _1.get_Item(i);
+				Transform child = p2.transform.GetChild(i);
+				ItemInfo p4 = p1.get_Item(i);
 				CommonItemIconUIController commonItemIconUIController = ((child.childCount != 0) ? child.GetComponentInChildren<CommonItemIconUIController>() : CommonItemIconUIController.CreateItemIcon(child, null));
-				commonItemIconUIController.SetItemInfo(itemInfo);
+				commonItemIconUIController.SetItemInfo(p4);
 				commonItemIconUIController.RegisterDefaultItemClick();
-				commonItemIconUIController.SetDark(_1);
+				commonItemIconUIController.SetDark(p3);
 			}
 		}
 	}

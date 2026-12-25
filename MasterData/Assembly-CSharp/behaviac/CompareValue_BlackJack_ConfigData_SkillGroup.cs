@@ -4,33 +4,33 @@ namespace behaviac;
 
 public class CompareValue_BlackJack_ConfigData_SkillGroup : ICompareValue<SkillGroup>
 {
-	public override bool _0024Dyc(SkillGroup _1, SkillGroup _1)
+	public override bool _0024YYc(SkillGroup p1, SkillGroup p2)
 	{
-		return _1 == _1;
+		return p1 == p2;
 	}
 
-	public override bool _0024eyc(SkillGroup _1, SkillGroup _1)
+	public override bool _0024zYc(SkillGroup p1, SkillGroup p2)
 	{
-		return _1 != _1;
+		return p1 != p2;
 	}
 
-	public override bool _0024Eyc(SkillGroup _1, SkillGroup _1)
+	public override bool _0024ZYc(SkillGroup p1, SkillGroup p2)
 	{
-		return _1 > _1;
+		return p1 > p2;
 	}
 
-	public override bool _0024fyc(SkillGroup _1, SkillGroup _1)
+	public override bool _0024azc(SkillGroup p1, SkillGroup p2)
 	{
-		return _1 >= _1;
+		return p1 >= p2;
 	}
 
-	public override bool _0024Fyc(SkillGroup _1, SkillGroup _1)
+	public override bool _0024Azc(SkillGroup p1, SkillGroup p2)
 	{
-		return _1 < _1;
+		return p1 < p2;
 	}
 
-	public override bool _0024gyc(SkillGroup _1, SkillGroup _1)
+	public override bool _0024bzc(SkillGroup p1, SkillGroup p2)
 	{
-		return _1 <= _1;
+		return p1 <= p2;
 	}
 }

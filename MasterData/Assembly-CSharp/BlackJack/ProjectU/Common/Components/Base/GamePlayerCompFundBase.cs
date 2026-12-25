@@ -6,14 +6,14 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompFundBase : GamePlayerCompBase, IGamePlayerCompFundBase, IGamePlayerComp, IGamePlayerFundBase, IGameEventPipeListener
 {
-	private IFundDataContainerBase _0024jKb;
+	private IFundDataContainerBase _0024Glb;
 
-	private IGamePlayerCompEventPipeBase _0024JKb;
+	private IGamePlayerCompEventPipeBase _0024hlb;
 
-	private IGamePlayerCompOperationalActivityBase _0024kKb;
+	private IGamePlayerCompOperationalActivityBase _0024Hlb;
 
-	protected GamePlayerCompFundBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompFundBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -22,44 +22,44 @@ public abstract class GamePlayerCompFundBase : GamePlayerCompBase, IGamePlayerCo
 		return "Fund";
 	}
 
-	public override void _0024ZVd()
+	public override void _0024Bxd()
 	{
-		base._0024ZVd();
-		if (_0024kKb == null)
+		base._0024Bxd();
+		if (_0024Hlb == null)
 		{
 			return;
 		}
-		_0024kKb.EventOnAddNewOperationActivity -= (ILBOperationalActivityBase iLBOperationalActivityBase) =>
+		_0024Hlb.EventOnAddNewOperationActivity -= (ILBOperationalActivityBase p1) =>
 		{
-			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_WeekFund)
+			if (p1._0024fke() == OperationalActivityType.OperationalActivityType_WeekFund)
 			{
-				if (!ConfigDataFundInfo.OperationalActivityId2FundId.TryGetValue(iLBOperationalActivityBase._0024pIe(), out var value))
+				if (!ConfigDataFundInfo.OperationalActivityId2FundId.TryGetValue(p1._0024eke(), out var value))
 				{
-					_0024gQB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1}", iLBOperationalActivityBase._0024pIe(), value);
+					_0024OrB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1}", p1._0024eke(), value);
 				}
 				else
 				{
-					int num = _0024jKb._0024sze();
+					int num = _0024Glb._0024hAE();
 					if (num == value)
 					{
-						_0024gQB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1} originFundId = {2}", iLBOperationalActivityBase._0024pIe(), value, num);
+						_0024OrB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1} originFundId = {2}", p1._0024eke(), value, num);
 					}
 					else
 					{
-						_0024jKb._0024Tze(value);
-						_0024JKb._0024QsD(new GameEventDefault(GameEventIdDefine.FundIdChanged, value));
-						_0024gQB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1} originFundId = {2}", iLBOperationalActivityBase._0024pIe(), value, num);
+						_0024Glb._0024IAE(value);
+						_0024hlb._0024StD(new GameEventDefault(GameEventIdDefine.FundIdChanged, value));
+						_0024OrB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1} originFundId = {2}", p1._0024eke(), value, num);
 					}
 				}
 			}
 		};
-		_0024kKb.EventOnRuntimeRemoveOperationActivity -= (ILBOperationalActivityBase iLBOperationalActivityBase) =>
+		_0024Hlb.EventOnRuntimeRemoveOperationActivity -= (ILBOperationalActivityBase p1) =>
 		{
-			if (ConfigDataFundInfo.OperationalActivityId2FundId.TryGetValue(iLBOperationalActivityBase._0024pIe(), out var value) && value == _0024jKb._0024sze())
+			if (ConfigDataFundInfo.OperationalActivityId2FundId.TryGetValue(p1._0024eke(), out var value) && value == _0024Glb._0024hAE())
 			{
-				_0024jKb._0024Tze(0);
-				_0024JKb._0024QsD(new GameEventDefault(GameEventIdDefine.FundIdChanged));
-				_0024gQB("GamePlayerCompFundBase::OnRuntimeRemoveOperationActivity activityId = {0} fundId = {1}", iLBOperationalActivityBase._0024pIe(), value);
+				_0024Glb._0024IAE(0);
+				_0024hlb._0024StD(new GameEventDefault(GameEventIdDefine.FundIdChanged));
+				_0024OrB("GamePlayerCompFundBase::OnRuntimeRemoveOperationActivity activityId = {0} fundId = {1}", p1._0024eke(), value);
 			}
 		};
 	}
@@ -70,102 +70,102 @@ public abstract class GamePlayerCompFundBase : GamePlayerCompBase, IGamePlayerCo
 		{
 			return false;
 		}
-		_0024jKb = _0024fQB()._0024Wqd();
-		_0024JKb = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		_0024kKb = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		_0024kKb.EventOnAddNewOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
+		_0024Glb = _0024NrB()._0024Yrd();
+		_0024hlb = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		_0024Hlb = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		_0024Hlb.EventOnAddNewOperationActivity += (ILBOperationalActivityBase p1) =>
 		{
-			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_WeekFund)
+			if (p1._0024fke() == OperationalActivityType.OperationalActivityType_WeekFund)
 			{
-				if (!ConfigDataFundInfo.OperationalActivityId2FundId.TryGetValue(iLBOperationalActivityBase._0024pIe(), out var value))
+				if (!ConfigDataFundInfo.OperationalActivityId2FundId.TryGetValue(p1._0024eke(), out var value))
 				{
-					_0024gQB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1}", iLBOperationalActivityBase._0024pIe(), value);
+					_0024OrB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1}", p1._0024eke(), value);
 				}
 				else
 				{
-					int num = _0024jKb._0024sze();
+					int num = _0024Glb._0024hAE();
 					if (num == value)
 					{
-						_0024gQB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1} originFundId = {2}", iLBOperationalActivityBase._0024pIe(), value, num);
+						_0024OrB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1} originFundId = {2}", p1._0024eke(), value, num);
 					}
 					else
 					{
-						_0024jKb._0024Tze(value);
-						_0024JKb._0024QsD(new GameEventDefault(GameEventIdDefine.FundIdChanged, value));
-						_0024gQB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1} originFundId = {2}", iLBOperationalActivityBase._0024pIe(), value, num);
+						_0024Glb._0024IAE(value);
+						_0024hlb._0024StD(new GameEventDefault(GameEventIdDefine.FundIdChanged, value));
+						_0024OrB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1} originFundId = {2}", p1._0024eke(), value, num);
 					}
 				}
 			}
 		};
-		_0024kKb.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
+		_0024Hlb.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase p1) =>
 		{
-			if (ConfigDataFundInfo.OperationalActivityId2FundId.TryGetValue(iLBOperationalActivityBase._0024pIe(), out var value) && value == _0024jKb._0024sze())
+			if (ConfigDataFundInfo.OperationalActivityId2FundId.TryGetValue(p1._0024eke(), out var value) && value == _0024Glb._0024hAE())
 			{
-				_0024jKb._0024Tze(0);
-				_0024JKb._0024QsD(new GameEventDefault(GameEventIdDefine.FundIdChanged));
-				_0024gQB("GamePlayerCompFundBase::OnRuntimeRemoveOperationActivity activityId = {0} fundId = {1}", iLBOperationalActivityBase._0024pIe(), value);
+				_0024Glb._0024IAE(0);
+				_0024hlb._0024StD(new GameEventDefault(GameEventIdDefine.FundIdChanged));
+				_0024OrB("GamePlayerCompFundBase::OnRuntimeRemoveOperationActivity activityId = {0} fundId = {1}", p1._0024eke(), value);
 			}
 		};
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		_0024JKb._0024PsD(this);
+		_0024hlb._0024RtD(this);
 		return true;
 	}
 
-	public bool _0024cUD(int _1, out int _1)
+	public bool _0024eVD(int p1, out int p2)
 	{
-		ConfigDataFundDailySignRewardInfo configDataFundDailySignRewardInfo = ConfigDataLoader.Instance.GetConfigDataFundDailySignRewardInfo(_1);
+		ConfigDataFundDailySignRewardInfo configDataFundDailySignRewardInfo = ConfigDataLoader.Instance.GetConfigDataFundDailySignRewardInfo(p1);
 		if (configDataFundDailySignRewardInfo == null)
 		{
-			_1 = 10600;
+			p2 = 10600;
 			return false;
 		}
-		FundInfo fundInfo = _0024jKb._0024Sze();
+		FundInfo fundInfo = _0024Glb._0024HAE();
 		if (fundInfo.Id != configDataFundDailySignRewardInfo.FundID)
 		{
-			_1 = 10601;
+			p2 = 10601;
 			return false;
 		}
 		if (!fundInfo.IsActive)
 		{
-			_1 = 10602;
+			p2 = 10602;
 			return false;
 		}
 		if (fundInfo.AlreadyGotRewardIds.Contains(configDataFundDailySignRewardInfo.ID))
 		{
-			_1 = 10603;
+			p2 = 10603;
 			return false;
 		}
 		if (fundInfo.SignDayCount < configDataFundDailySignRewardInfo.DailySignCount)
 		{
-			_1 = 10604;
+			p2 = 10604;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	protected void _0024YTB(int _1)
+	protected void _0024hUB(int p1)
 	{
-		_0024JKb._0024QsD(new GameEventDefault(GameEventIdDefine.ReceiveAllFundRewards, _1));
+		_0024hlb._0024StD(new GameEventDefault(GameEventIdDefine.ReceiveAllFundRewards, p1));
 	}
 
-	public bool _0024CUD(int _1)
+	public bool _0024EVD(int p1)
 	{
-		FundInfo fundInfo = _0024jKb._0024Sze();
-		if (fundInfo.Id != _1)
+		FundInfo fundInfo = _0024Glb._0024HAE();
+		if (fundInfo.Id != p1)
 		{
 			return false;
 		}
 		foreach (KeyValuePair<int, ConfigDataFundDailySignRewardInfo> item in from keyValuePair in ConfigDataLoader.Instance.GetAllConfigDataFundDailySignRewardInfo()
-			where keyValuePair.Value.FundID == _1
+			where keyValuePair.Value.FundID == p1
 			select keyValuePair)
 		{
 			int key = item.Key;
@@ -177,14 +177,14 @@ public abstract class GamePlayerCompFundBase : GamePlayerCompBase, IGamePlayerCo
 		return true;
 	}
 
-	public FundInfo _0024dUD()
+	public FundInfo _0024fVD()
 	{
-		return _0024jKb._0024Sze();
+		return _0024Glb._0024HAE();
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
+		return EventPipeHelper._0024KHb()._0024mHb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
@@ -196,37 +196,37 @@ public abstract class GamePlayerCompFundBase : GamePlayerCompBase, IGamePlayerCo
 		};
 	}
 
-	public void OnEvent(GameEvent _1)
+	public void OnEvent(GameEvent p1)
 	{
-		switch (_1.m_eventId)
+		switch (p1.m_eventId)
 		{
 		case GameEventIdDefine.BuyItemFromGiftStore:
-			if (_1 is GameEventDefault gameEventDefault)
+			if (p1 is GameEventDefault gameEventDefault)
 			{
-				_0024DUD(gameEventDefault.m_p1);
+				_0024FVD(gameEventDefault.m_p1);
 			}
 			break;
 		case GameEventIdDefine.PlayerLoginDay:
-			_0024zTB();
+			_0024HUB();
 			break;
 		}
 	}
 
-	private void _0024zTB()
+	private void _0024HUB()
 	{
-		FundInfo fundInfo = _0024jKb._0024Sze();
+		FundInfo fundInfo = _0024Glb._0024HAE();
 		if (fundInfo.Id > 0 && fundInfo.IsActive)
 		{
 			int signDayCount = fundInfo.SignDayCount;
-			_0024jKb._0024tze();
-			_0024gQB("GamePlayerCompFundBase::OnPlayerLoginDay IncreaseSignDayCount before = {0} after = {1}", signDayCount, fundInfo.SignDayCount);
+			_0024Glb._0024iAE();
+			_0024OrB("GamePlayerCompFundBase::OnPlayerLoginDay IncreaseSignDayCount before = {0} after = {1}", signDayCount, fundInfo.SignDayCount);
 		}
 	}
 
-	protected virtual bool _0024DUD(int _1)
+	protected virtual bool _0024FVD(int p1)
 	{
-		FundInfo fundInfo = _0024jKb._0024Sze();
-		_0024gQB("GamePlayerCompFundBase::OnBuyBattlePassGift id = {0} giftStoreItemId = {1}", fundInfo.Id, _1);
+		FundInfo fundInfo = _0024Glb._0024HAE();
+		_0024OrB("GamePlayerCompFundBase::OnBuyBattlePassGift id = {0} giftStoreItemId = {1}", fundInfo.Id, p1);
 		if (fundInfo.Id <= 0)
 		{
 			return false;
@@ -236,47 +236,47 @@ public abstract class GamePlayerCompFundBase : GamePlayerCompBase, IGamePlayerCo
 		{
 			return false;
 		}
-		if (configDataFundInfo.ActiveGiftStoreItemId != _1)
+		if (configDataFundInfo.ActiveGiftStoreItemId != p1)
 		{
 			return false;
 		}
-		_0024jKb._0024uze();
-		_0024jKb._0024tze();
-		_0024gQB("GamePlayerCompBattlePassBase::Activated FundId={0}", fundInfo.Id);
+		_0024Glb._0024jAE();
+		_0024Glb._0024iAE();
+		_0024OrB("GamePlayerCompBattlePassBase::Activated FundId={0}", fundInfo.Id);
 		return true;
 	}
 
-	private void _0024ZTB(ILBOperationalActivityBase _1)
+	private void _0024iUB(ILBOperationalActivityBase p1)
 	{
-		if (_1._0024qIe() != OperationalActivityType.OperationalActivityType_WeekFund)
+		if (p1._0024fke() != OperationalActivityType.OperationalActivityType_WeekFund)
 		{
 			return;
 		}
-		if (!ConfigDataFundInfo.OperationalActivityId2FundId.TryGetValue(_1._0024pIe(), out var value))
+		if (!ConfigDataFundInfo.OperationalActivityId2FundId.TryGetValue(p1._0024eke(), out var value))
 		{
-			_0024gQB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1}", _1._0024pIe(), value);
+			_0024OrB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1}", p1._0024eke(), value);
 			return;
 		}
-		int num = _0024jKb._0024sze();
+		int num = _0024Glb._0024hAE();
 		if (num == value)
 		{
-			_0024gQB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1} originFundId = {2}", _1._0024pIe(), value, num);
+			_0024OrB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1} originFundId = {2}", p1._0024eke(), value, num);
 		}
 		else
 		{
-			_0024jKb._0024Tze(value);
-			_0024JKb._0024QsD(new GameEventDefault(GameEventIdDefine.FundIdChanged, value));
-			_0024gQB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1} originFundId = {2}", _1._0024pIe(), value, num);
+			_0024Glb._0024IAE(value);
+			_0024hlb._0024StD(new GameEventDefault(GameEventIdDefine.FundIdChanged, value));
+			_0024OrB("GamePlayerCompFundBase::OnAddNewOperationActivity activityId = {0} activityFundId = {1} originFundId = {2}", p1._0024eke(), value, num);
 		}
 	}
 
-	private void _0024auB(ILBOperationalActivityBase _1)
+	private void _0024IUB(ILBOperationalActivityBase p1)
 	{
-		if (ConfigDataFundInfo.OperationalActivityId2FundId.TryGetValue(_1._0024pIe(), out var value) && value == _0024jKb._0024sze())
+		if (ConfigDataFundInfo.OperationalActivityId2FundId.TryGetValue(p1._0024eke(), out var value) && value == _0024Glb._0024hAE())
 		{
-			_0024jKb._0024Tze(0);
-			_0024JKb._0024QsD(new GameEventDefault(GameEventIdDefine.FundIdChanged));
-			_0024gQB("GamePlayerCompFundBase::OnRuntimeRemoveOperationActivity activityId = {0} fundId = {1}", _1._0024pIe(), value);
+			_0024Glb._0024IAE(0);
+			_0024hlb._0024StD(new GameEventDefault(GameEventIdDefine.FundIdChanged));
+			_0024OrB("GamePlayerCompFundBase::OnRuntimeRemoveOperationActivity activityId = {0} fundId = {1}", p1._0024eke(), value);
 		}
 	}
 }

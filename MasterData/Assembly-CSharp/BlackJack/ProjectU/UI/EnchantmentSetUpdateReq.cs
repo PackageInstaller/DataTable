@@ -6,9 +6,9 @@ public class EnchantmentSetUpdateReq : NetWorkTaskBase
 {
 	private JewelryPlanInfo m_planInfo;
 
-	public EnchantmentSetUpdateReq(JewelryPlanInfo _1)
+	public EnchantmentSetUpdateReq(JewelryPlanInfo p1)
 	{
-		m_planInfo = _1;
+		m_planInfo = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,10 +34,10 @@ public class EnchantmentSetUpdateReq : NetWorkTaskBase
 		base.OnGameServerDisconnected();
 	}
 
-	private void OnEnchantmentSetUpdateAck(int _1, JewelryPlanInfo _1)
+	private void OnEnchantmentSetUpdateAck(int p1, JewelryPlanInfo p2)
 	{
-		Result = _1;
-		m_planInfo = _1;
+		Result = p1;
+		m_planInfo = p2;
 		Stop();
 	}
 }

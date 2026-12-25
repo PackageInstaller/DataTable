@@ -77,13 +77,13 @@ public class TextTypeWriterUIController : MonoBehaviour
 		}
 	}
 
-	protected string GetAlphaColor(float _1)
+	protected string GetAlphaColor(float p1)
 	{
-		if (_1 > 1f)
+		if (p1 > 1f)
 		{
-			_1 = 1f;
+			p1 = 1f;
 		}
-		return ColorUtility.ToHtmlStringRGBA(new Color(mTextColor.r, mTextColor.g, mTextColor.b, _1));
+		return ColorUtility.ToHtmlStringRGBA(new Color(mTextColor.r, mTextColor.g, mTextColor.b, p1));
 	}
 
 	private void Update()

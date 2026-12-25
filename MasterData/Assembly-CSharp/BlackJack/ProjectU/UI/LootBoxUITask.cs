@@ -43,24 +43,24 @@ public class LootBoxUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void Show(List<ItemInfo> _1, Action _1)
+	public static void Show(List<ItemInfo> p1, Action p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(LootBoxUITask).Name);
-		uIIntentCustom.SetParam("ItemShowInfo", _1);
-		uIIntentCustom.SetParam("ActionOnFinished", _1);
+		uIIntentCustom.SetParam("ItemShowInfo", p1);
+		uIIntentCustom.SetParam("ActionOnFinished", p2);
 		UIManager.Instance.StartUITask(uIIntentCustom);
 	}
 
-	public static void Show(List<BagItem> _1, Action _1 = null)
+	public static void Show(List<BagItem> p1, Action p2 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(LootBoxUITask).Name);
-		uIIntentCustom.SetParam("BagItemBase", _1);
-		uIIntentCustom.SetParam("ActionOnFinished", _1);
+		uIIntentCustom.SetParam("BagItemBase", p1);
+		uIIntentCustom.SetParam("ActionOnFinished", p2);
 		UIManager.Instance.StartUITask(uIIntentCustom);
 	}
 
-	public LootBoxUITask(string _1)
-		: base(_1)
+	public LootBoxUITask(string p1)
+		: base(p1)
 	{
 	}
 
@@ -91,23 +91,23 @@ public class LootBoxUITask : UITask
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_showItems = _1.GetClassParam<List<ItemInfo>>("ItemShowInfo");
-		m_bagItemBases = _1.GetClassParam<List<BagItem>>("BagItemBase");
-		m_actionOnFinished = _1.GetClassParam<Action>("ActionOnFinished");
+		m_showItems = p1.GetClassParam<List<ItemInfo>>("ItemShowInfo");
+		m_bagItemBases = p1.GetClassParam<List<BagItem>>("BagItemBase");
+		m_actionOnFinished = p1.GetClassParam<Action>("ActionOnFinished");
 	}
 
 	private void OnReturnBtnClicked()

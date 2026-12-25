@@ -29,33 +29,33 @@ public abstract class ArtifactItemBaseUIController : UIControllerBase
 	{
 		get
 		{
-			int num = ((DivineWeaponEnhanceUnitInfo.Level <= 0) ? 1 : DivineWeaponEnhanceUnitInfo.Level);
-			return DivineWeaponEnhanceUnitInfo.GetLevelConf(num);
+			int p = ((DivineWeaponEnhanceUnitInfo.Level <= 0) ? 1 : DivineWeaponEnhanceUnitInfo.Level);
+			return DivineWeaponEnhanceUnitInfo.GetLevelConf(p);
 		}
 	}
 
-	public CharacterDivineWeaponEnhanceUnitInfo DivineWeaponEnhanceUnitInfo => StaticActor._0024Tld(UnitInfoConf.ID);
+	public CharacterDivineWeaponEnhanceUnitInfo DivineWeaponEnhanceUnitInfo => StaticActor._0024Vmd(UnitInfoConf.ID);
 
-	public bool IsLock => !StaticActor._0024Vld(DivineWeaponEnhanceUnitInfo);
+	public bool IsLock => !StaticActor._0024Xmd(DivineWeaponEnhanceUnitInfo);
 
 	protected abstract RedPointComponent RedPointComp { get; }
 
-	public void ShowItem(ConfigDataDivineWeaponEnhanceUnitInfo _1, StaticActor _1)
+	public void ShowItem(ConfigDataDivineWeaponEnhanceUnitInfo p1, StaticActor p2)
 	{
-		StaticActor = _1;
-		m_charId = _1._0024MIC();
-		UnitInfoConf = _1;
+		StaticActor = p2;
+		m_charId = p2._0024IJC();
+		UnitInfoConf = p1;
 		OnShowItem();
 	}
 
-	public virtual void ShowOpeningState(Action<ConfigDataDivineWeaponEnhanceUnitInfo> _1, ConfigDataDivineWeaponEnhanceUnitInfo _1)
+	public virtual void ShowOpeningState(Action<ConfigDataDivineWeaponEnhanceUnitInfo> p1, ConfigDataDivineWeaponEnhanceUnitInfo p2)
 	{
 		SetNor();
-		m_panelState.SetToUIStateExtra("Opening", _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra("Opening", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1(_1);
+				p1(p2);
 			}
 		});
 	}
@@ -76,9 +76,9 @@ public abstract class ArtifactItemBaseUIController : UIControllerBase
 	{
 		if (RedPointComp != null)
 		{
-			RedPointComp._0024Gpb(0, m_charId.ToString(), _1: false);
-			RedPointComp._0024Gpb(1, UnitInfoConf.ID.ToString());
-			RedPointComp._0024Fpb();
+			RedPointComp._0024oPb(0, m_charId.ToString(), p3: false);
+			RedPointComp._0024oPb(1, UnitInfoConf.ID.ToString());
+			RedPointComp._0024nPb();
 		}
 	}
 
@@ -87,11 +87,11 @@ public abstract class ArtifactItemBaseUIController : UIControllerBase
 		int level = DivineWeaponEnhanceUnitInfo.Level;
 		if (IsLock)
 		{
-			m_panelState.SetToUIStateExtra("Gray", true);
+			m_panelState.SetToUIStateExtra("Gray", p2: true);
 		}
 		else
 		{
-			m_panelState.SetToUIStateExtra((level == 0) ? "CanOpen" : "Normal", true, false);
+			m_panelState.SetToUIStateExtra((level == 0) ? "CanOpen" : "Normal", p2: true, p3: false);
 		}
 	}
 

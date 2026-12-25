@@ -105,15 +105,15 @@ public sealed class PeakArenaPlayOffFinishNtf : IMessage<PeakArenaPlayOffFinishN
 	}
 
 	[DebuggerNonUserCode]
-	public PeakArenaPlayOffFinishNtf(PeakArenaPlayOffFinishNtf _1)
+	public PeakArenaPlayOffFinishNtf(PeakArenaPlayOffFinishNtf p1)
 		: this()
 	{
-		MatchupId_ = _1.MatchupId_;
-		BattleIndex_ = _1.BattleIndex_;
-		UserWinInfos_ = _1.UserWinInfos_.Clone();
-		TotalBattleCount_ = _1.TotalBattleCount_;
-		BattleEndTime_ = _1.BattleEndTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MatchupId_ = p1.MatchupId_;
+		BattleIndex_ = p1.BattleIndex_;
+		UserWinInfos_ = p1.UserWinInfos_.Clone();
+		TotalBattleCount_ = p1.TotalBattleCount_;
+		BattleEndTime_ = p1.BattleEndTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class PeakArenaPlayOffFinishNtf : IMessage<PeakArenaPlayOffFinishN
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PeakArenaPlayOffFinishNtf);
+		return Equals(p1 as PeakArenaPlayOffFinishNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PeakArenaPlayOffFinishNtf _1)
+	public bool Equals(PeakArenaPlayOffFinishNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MatchupId != _1.MatchupId)
+		if (MatchupId != p1.MatchupId)
 		{
 			return false;
 		}
-		if (BattleIndex != _1.BattleIndex)
+		if (BattleIndex != p1.BattleIndex)
 		{
 			return false;
 		}
-		if (!UserWinInfos_.Equals(_1.UserWinInfos_))
+		if (!UserWinInfos_.Equals(p1.UserWinInfos_))
 		{
 			return false;
 		}
-		if (TotalBattleCount != _1.TotalBattleCount)
+		if (TotalBattleCount != p1.TotalBattleCount)
 		{
 			return false;
 		}
-		if (BattleEndTime != _1.BattleEndTime)
+		if (BattleEndTime != p1.BattleEndTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class PeakArenaPlayOffFinishNtf : IMessage<PeakArenaPlayOffFinishN
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MatchupId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(MatchupId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(MatchupId);
 		}
 		if (BattleIndex != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BattleIndex);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BattleIndex);
 		}
-		UserWinInfos_.WriteTo(_1, _repeated_UserWinInfos_codec);
+		UserWinInfos_.WriteTo(p1, _repeated_UserWinInfos_codec);
 		if (TotalBattleCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TotalBattleCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TotalBattleCount);
 		}
 		if (BattleEndTime != 0L)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt64(BattleEndTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt64(BattleEndTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,56 +255,56 @@ public sealed class PeakArenaPlayOffFinishNtf : IMessage<PeakArenaPlayOffFinishN
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PeakArenaPlayOffFinishNtf _1)
+	public void MergeFrom(PeakArenaPlayOffFinishNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.MatchupId != 0)
+			if (p1.MatchupId != 0)
 			{
-				MatchupId = _1.MatchupId;
+				MatchupId = p1.MatchupId;
 			}
-			if (_1.BattleIndex != 0)
+			if (p1.BattleIndex != 0)
 			{
-				BattleIndex = _1.BattleIndex;
+				BattleIndex = p1.BattleIndex;
 			}
-			UserWinInfos_.Add(_1.UserWinInfos_);
-			if (_1.TotalBattleCount != 0)
+			UserWinInfos_.Add(p1.UserWinInfos_);
+			if (p1.TotalBattleCount != 0)
 			{
-				TotalBattleCount = _1.TotalBattleCount;
+				TotalBattleCount = p1.TotalBattleCount;
 			}
-			if (_1.BattleEndTime != 0L)
+			if (p1.BattleEndTime != 0L)
 			{
-				BattleEndTime = _1.BattleEndTime;
+				BattleEndTime = p1.BattleEndTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				MatchupId = _1.ReadInt32();
+				MatchupId = p1.ReadInt32();
 				break;
 			case 16u:
-				BattleIndex = _1.ReadInt32();
+				BattleIndex = p1.ReadInt32();
 				break;
 			case 26u:
-				UserWinInfos_.AddEntriesFrom(_1, _repeated_UserWinInfos_codec);
+				UserWinInfos_.AddEntriesFrom(p1, _repeated_UserWinInfos_codec);
 				break;
 			case 32u:
-				TotalBattleCount = _1.ReadInt32();
+				TotalBattleCount = p1.ReadInt32();
 				break;
 			case 40u:
-				BattleEndTime = _1.ReadInt64();
+				BattleEndTime = p1.ReadInt64();
 				break;
 			}
 		}

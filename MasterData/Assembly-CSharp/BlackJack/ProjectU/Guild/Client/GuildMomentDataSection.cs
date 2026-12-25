@@ -6,14 +6,14 @@ namespace BlackJack.ProjectU.Guild.Client;
 
 public class GuildMomentDataSection : GuildMomentDataSectionBase, IGuildDataSection, IGuildSelfDataSectionBase
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		ProGuildMomentDSInfo proGuildMomentDSInfo = _1 as ProGuildMomentDSInfo;
+		ProGuildMomentDSInfo proGuildMomentDSInfo = p1 as ProGuildMomentDSInfo;
 		foreach (ProGuildMomentInfo momentInfo in proGuildMomentDSInfo.MomentInfos)
 		{
-			m_momentInfos.Add(PBTransformer._0024jAB(momentInfo));
+			m_momentInfos.Add(PBTransformer._0024QbB(momentInfo));
 		}
-		_0024Kcb((ushort)proGuildMomentDSInfo.Version, (ushort)proGuildMomentDSInfo.Version);
+		_0024PCb((ushort)proGuildMomentDSInfo.Version, (ushort)proGuildMomentDSInfo.Version);
 	}
 }

@@ -6,8 +6,8 @@ public class ActionProcessResetMoveSpeedRate : ActionProcess
 {
 	public int m_actorId;
 
-	public ActionProcessResetMoveSpeedRate(int _1)
-		: base(_1)
+	public ActionProcessResetMoveSpeedRate(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ResetMoveSpeedRate;
 	}

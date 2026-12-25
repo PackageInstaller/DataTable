@@ -44,9 +44,9 @@ public class BuddhaUILeftTopController : UIControllerBase
 		m_parameter = transform.GetComponent<BuddhaParameterComp>();
 	}
 
-	public void ShowLevel(BuddhaLevelType _1, int _1)
+	public void ShowLevel(BuddhaLevelType p1, int p2)
 	{
-		m_curLevelId = _1;
+		m_curLevelId = p2;
 		int count = m_parameter.selectAffixIds.Count;
 		int childCount = m_scroll.content.childCount;
 		int num = ((childCount > count) ? (childCount - count) : 0);
@@ -68,17 +68,17 @@ public class BuddhaUILeftTopController : UIControllerBase
 			{
 				rectTransform = m_objectPool.GetObjectFromPool(m_objectPool.poolInfo[0].poolName).transform as RectTransform;
 				rectTransform.transform.SetParent(m_scroll.content, worldPositionStays: false);
-				rectTransform.gameObject.SetActiveSafely(_1: true);
+				rectTransform.gameObject.SetActiveSafely(p2: true);
 			}
-			rectTransform.GetComponent<BuddhaAffixDetailItemUIController>().Show(_1, num2, _1: false);
+			rectTransform.GetComponent<BuddhaAffixDetailItemUIController>().Show(p2, num2, p3: false);
 		}
-		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
+		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(p2);
 		ConfigDataBuddhaLevelGroupInfo configDataBuddhaLevelGroupInfo = ((configDataBuddhaAffixLevelInfo != null) ? ConfigDataLoader.Instance.GetConfigDataBuddhaLevelGroupInfo(configDataBuddhaAffixLevelInfo.Group) : null);
-		m_levelName.text = ((configDataBuddhaLevelGroupInfo != null) ? ConfigDataUtils._0024MGb(configDataBuddhaLevelGroupInfo.NameStrKey) : string.Empty);
+		m_levelName.text = ((configDataBuddhaLevelGroupInfo != null) ? ConfigDataUtils._0024Shb(configDataBuddhaLevelGroupInfo.NameStrKey) : string.Empty);
 		m_scroll.verticalNormalizedPosition = 1f;
 	}
 
-	public void UpdateAffix(int _1, int _1, bool _1)
+	public void UpdateAffix(int p1, int p2, bool p3)
 	{
 		List<int> selectAffixIds = m_parameter.selectAffixIds;
 		for (int num = m_scroll.content.childCount - 1; num >= 0; num--)
@@ -89,13 +89,13 @@ public class BuddhaUILeftTopController : UIControllerBase
 				m_objectPool.ReturnObjectToPool(component.gameObject);
 			}
 		}
-		if (_1)
+		if (p3)
 		{
 			RectTransform obj = m_objectPool.GetObjectFromPool(m_objectPool.poolInfo[0].poolName).transform as RectTransform;
 			obj.transform.SetParent(m_scroll.content, worldPositionStays: false);
 			obj.gameObject.SetActive(value: true);
 			obj.transform.SetAsFirstSibling();
-			obj.GetComponent<BuddhaAffixDetailItemUIController>().Show(_1, _1);
+			obj.GetComponent<BuddhaAffixDetailItemUIController>().Show(p1, p2);
 			m_scroll.verticalNormalizedPosition = 1f;
 		}
 	}
@@ -109,12 +109,12 @@ public class BuddhaUILeftTopController : UIControllerBase
 		}
 	}
 
-	public void UpdateAffixScore(int _1)
+	public void UpdateAffixScore(int p1)
 	{
-		m_scoreTxt.text = _1.ToString();
-		bool flag = BuddhaUIUtil.isDangerous(_1, m_parameter.m_curLevelInfo.BuddhaId);
-		m_levelDanger.SetActiveSafely(flag);
-		m_imageDanger.SetActiveSafely(flag);
+		m_scoreTxt.text = p1.ToString();
+		bool p2 = BuddhaUIUtil.isDangerous(p1, m_parameter.m_curLevelInfo.BuddhaId);
+		m_levelDanger.SetActiveSafely(p2);
+		m_imageDanger.SetActiveSafely(p2);
 		m_noticeObj.SetActiveSafely(m_parameter.selectAffixIds.Count <= 0);
 	}
 }

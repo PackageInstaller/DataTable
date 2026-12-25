@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class FunctionAchUITask(string _1) : UITask(typeof(FunctionAchUITask).Name)
+public sealed class FunctionAchUITask(string p1) : UITask(typeof(FunctionAchUITask).Name)
 {
 	private FunctionAchTipUIController m_mainCtrl;
 
@@ -42,12 +42,12 @@ public sealed class FunctionAchUITask(string _1) : UITask(typeof(FunctionAchUITa
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FunctionAchUITask StartUITask(NotificationMessage _1, Action _1)
+	public static FunctionAchUITask StartUITask(NotificationMessage p1, Action p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(FunctionAchUITask).Name);
-		uIIntentCustom.SetParam("NotificationMessage", _1);
-		uIIntentCustom.SetParam("ActionOnEnd", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is FunctionAchUITask result))
+		uIIntentCustom.SetParam("NotificationMessage", p1);
+		uIIntentCustom.SetParam("ActionOnEnd", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is FunctionAchUITask result))
 		{
 			Debug.LogError("start FunctionAchUITask error! ");
 			return null;
@@ -65,19 +65,19 @@ public sealed class FunctionAchUITask(string _1) : UITask(typeof(FunctionAchUITa
 		return uITaskBase.State == TaskState.Running;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1 as UIIntentCustom);
+		InitFromIntent(p1 as UIIntentCustom);
 		GetPipeLineCtx().m_blockGlobalUIInput = false;
 		m_isInTaskPool = false;
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1 as UIIntentCustom);
+		InitFromIntent(p1 as UIIntentCustom);
 		GetPipeLineCtx().m_blockGlobalUIInput = false;
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -132,9 +132,9 @@ public sealed class FunctionAchUITask(string _1) : UITask(typeof(FunctionAchUITa
 		Singleton<FunctionAchTipManager>.Instance.RemoveIndexMessageList(0);
 	}
 
-	private void InitFromIntent(UIIntent _1)
+	private void InitFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_notificationMessage = uIIntentCustom.GetClassParam<NotificationMessage>("NotificationMessage");
 			m_actionOnEnd = uIIntentCustom.GetClassParam<Action>("ActionOnEnd");

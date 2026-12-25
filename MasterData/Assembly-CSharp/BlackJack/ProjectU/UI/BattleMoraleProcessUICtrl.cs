@@ -41,23 +41,23 @@ public class BattleMoraleProcessUICtrl : UIControllerBase
 		m_closeSelfUI.AddSelfUIFromRoot(m_content);
 		m_closeSelfUI.EventOnCloseUI += () =>
 		{
-			m_closeSelfUI.SetActiveSafely(_1: false);
+			m_closeSelfUI.SetActiveSafely(p2: false);
 		};
 	}
 
-	public static BattleMoraleProcessUICtrl Create(Transform _1)
+	public static BattleMoraleProcessUICtrl Create(Transform p1)
 	{
 		GameObject asset = AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BattleshiqizhiUIPrefab.prefab");
 		if (asset == null)
 		{
 			return null;
 		}
-		return GameObjectUtility.AddControllerToGameObject<BattleMoraleProcessUICtrl>(Object.Instantiate(asset, _1));
+		return GameObjectUtility.AddControllerToGameObject<BattleMoraleProcessUICtrl>(Object.Instantiate(asset, p1));
 	}
 
-	private BattleMoraleBarUICtrl CreateBarCtrl(string _1)
+	private BattleMoraleBarUICtrl CreateBarCtrl(string p1)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(_1), m_clickBtn.transform);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(p1), m_clickBtn.transform);
 		gameObject.transform.localPosition = Vector3.zero;
 		BattleMoraleBarUICtrl battleMoraleBarUICtrl = GameObjectUtility.AddControllerToGameObject<BattleMoraleBarUICtrl>(gameObject);
 		if (m_moraleBarUIPool == null)
@@ -71,26 +71,26 @@ public class BattleMoraleProcessUICtrl : UIControllerBase
 		return battleMoraleBarUICtrl;
 	}
 
-	public void InitInfo(ConfigDataBattleSceneMoraleInfo _1)
+	public void InitInfo(ConfigDataBattleSceneMoraleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("moraleConfigInfo is null");
 			return;
 		}
-		ConfigDataMoraleEffectInfo configDataMoraleEffectInfo = ConfigDataLoader.Instance.GetConfigDataMoraleEffectInfo(_1.EffectInfo);
+		ConfigDataMoraleEffectInfo configDataMoraleEffectInfo = ConfigDataLoader.Instance.GetConfigDataMoraleEffectInfo(p1.EffectInfo);
 		if (configDataMoraleEffectInfo == null)
 		{
 			Debug.LogError("moraleEffectInfo is null");
 			return;
 		}
-		m_curConfigId = _1.ID;
+		m_curConfigId = p1.ID;
 		string efx = configDataMoraleEffectInfo.Efx;
 		if (!string.IsNullOrEmpty(efx))
 		{
 			m_barCtrl = CreateBarCtrl(efx);
 			m_barCtrl.InitInfo(configDataMoraleEffectInfo);
-			m_barCtrl.SetActiveSafely(_1: true);
+			m_barCtrl.SetActiveSafely(p2: true);
 		}
 		m_itemCtrls.Clear();
 		foreach (int item in configDataMoraleEffectInfo.ItemInfo)
@@ -100,32 +100,32 @@ public class BattleMoraleProcessUICtrl : UIControllerBase
 			{
 				BattleMoraleItemInfoUICtrl battleMoraleItemInfoUICtrl = GameObjectUtility.AddControllerToGameObject<BattleMoraleItemInfoUICtrl>(GameObjectInstanteUtil.Instantiate(m_part, m_part.transform.parent));
 				battleMoraleItemInfoUICtrl.InitInfo(configDataMoraleEffectItemInfo);
-				battleMoraleItemInfoUICtrl.SetActiveSafely(_1: true);
+				battleMoraleItemInfoUICtrl.SetActiveSafely(p2: true);
 				m_itemCtrls.Add(battleMoraleItemInfoUICtrl);
 			}
 		}
 	}
 
-	public void ChangeInfo(int _1)
+	public void ChangeInfo(int p1)
 	{
-		if (_1 == m_curConfigId)
+		if (p1 == m_curConfigId)
 		{
 			return;
 		}
-		m_curConfigId = _1;
-		if (_1 == 0)
+		m_curConfigId = p1;
+		if (p1 == 0)
 		{
 			return;
 		}
-		ConfigDataBattleSceneMoraleInfo configDataBattleSceneMoraleInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneMoraleInfo(_1);
+		ConfigDataBattleSceneMoraleInfo configDataBattleSceneMoraleInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneMoraleInfo(p1);
 		ConfigDataMoraleEffectInfo configDataMoraleEffectInfo = ConfigDataLoader.Instance.GetConfigDataMoraleEffectInfo(configDataBattleSceneMoraleInfo.EffectInfo);
 		if (configDataMoraleEffectInfo == null)
 		{
 			Debug.LogError("moraleEffectInfo is null");
 			return;
 		}
-		m_barCtrl.SetActiveSafely(_1: false);
-		if (!m_moraleBarUIPool.TryGetValue(_1, out m_barCtrl))
+		m_barCtrl.SetActiveSafely(p2: false);
+		if (!m_moraleBarUIPool.TryGetValue(p1, out m_barCtrl))
 		{
 			string efx = configDataMoraleEffectInfo.Efx;
 			if (!string.IsNullOrEmpty(efx))
@@ -134,7 +134,7 @@ public class BattleMoraleProcessUICtrl : UIControllerBase
 				m_barCtrl.InitInfo(configDataMoraleEffectInfo);
 			}
 		}
-		m_barCtrl.SetActiveSafely(_1: true);
+		m_barCtrl.SetActiveSafely(p2: true);
 		int num = 0;
 		foreach (int item in configDataMoraleEffectInfo.ItemInfo)
 		{
@@ -152,33 +152,33 @@ public class BattleMoraleProcessUICtrl : UIControllerBase
 					battleMoraleItemInfoUICtrl = m_itemCtrls.get_Item(num);
 				}
 				battleMoraleItemInfoUICtrl.InitInfo(configDataMoraleEffectItemInfo);
-				battleMoraleItemInfoUICtrl.SetActiveSafely(_1: true);
+				battleMoraleItemInfoUICtrl.SetActiveSafely(p2: true);
 				num++;
 			}
 		}
 		for (int i = num; i < m_itemCtrls.Count; i++)
 		{
-			m_itemCtrls.get_Item(i).SetActiveSafely(_1: false);
+			m_itemCtrls.get_Item(i).SetActiveSafely(p2: false);
 		}
 	}
 
-	public void RefreshInfo(int _1, int _1, int _1)
+	public void RefreshInfo(int p1, int p2, int p3)
 	{
-		m_barCtrl.RefreshInfo(_1, _1, _1);
+		m_barCtrl.RefreshInfo(p1, p2, p3);
 		foreach (BattleMoraleItemInfoUICtrl itemCtrl in m_itemCtrls)
 		{
 			if (itemCtrl.gameObject.activeSelf)
 			{
-				itemCtrl.RefreshInfo(_1);
+				itemCtrl.RefreshInfo(p1);
 			}
 		}
 	}
 
-	public void ShowOrHide(bool _1)
+	public void ShowOrHide(bool p1)
 	{
 		if (m_curConfigId != 0)
 		{
-			m_mainStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", false, false);
+			m_mainStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2: false, p3: false);
 		}
 	}
 

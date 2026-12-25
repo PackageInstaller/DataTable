@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).Name)
+public sealed class HomeDailyUITask(string p1) : UITask(typeof(HomeDailyUITask).Name)
 {
 	private enum PipeLineStateMaskType
 	{
@@ -50,13 +50,13 @@ public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HomeDailyUITask StartTask(UIIntent _1, int _1, List<IStaticActor> _1, Action _1 = null)
+	public static HomeDailyUITask StartTask(UIIntent p1, int p2, List<IStaticActor> p3, Action p4 = null)
 	{
 		string name = typeof(HomeDailyUITask).Name;
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, name);
-		uIIntentReturnable.SetParam("CharId", _1);
-		uIIntentReturnable.SetParam("StaticActors", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is HomeDailyUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, name);
+		uIIntentReturnable.SetParam("CharId", p2);
+		uIIntentReturnable.SetParam("StaticActors", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4) is HomeDailyUITask result))
 		{
 			Debug.LogError($"start HomeDailyUITask error!");
 			return null;
@@ -64,10 +64,10 @@ public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -81,10 +81,10 @@ public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -167,8 +167,8 @@ public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			m_mainCtrl.m_detail1.SetActiveSafely(_1: true);
-			m_mainCtrl.m_detail2.SetActiveSafely(_1: true);
+			m_mainCtrl.m_detail1.SetActiveSafely(p2: true);
+			m_mainCtrl.m_detail2.SetActiveSafely(p2: true);
 			PlayUIProcess(m_mainCtrl.CreateUIProcess(HomeUtility.HasMission(m_charId)));
 		}
 		if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.AddGift))
@@ -186,9 +186,9 @@ public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).
 	{
 	}
 
-	private void StartRecover(int _1)
+	private void StartRecover(int p1)
 	{
-		RecoverItemNetTask recoverItemNetTask = new RecoverItemNetTask(_1);
+		RecoverItemNetTask recoverItemNetTask = new RecoverItemNetTask(p1);
 		recoverItemNetTask.EventOnStop += (Task task) =>
 		{
 			RecoverItemNetTask recoverItemNetTask2 = task as RecoverItemNetTask;
@@ -204,9 +204,9 @@ public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).
 		recoverItemNetTask.Start();
 	}
 
-	private void ReceiveHomeDailyMission(int _1)
+	private void ReceiveHomeDailyMission(int p1)
 	{
-		ReceiveHomeDailyMissionRewardNetTask receiveHomeDailyMissionRewardNetTask = new ReceiveHomeDailyMissionRewardNetTask(_1);
+		ReceiveHomeDailyMissionRewardNetTask receiveHomeDailyMissionRewardNetTask = new ReceiveHomeDailyMissionRewardNetTask(p1);
 		receiveHomeDailyMissionRewardNetTask.EventOnStop += (Task task) =>
 		{
 			ReceiveHomeDailyMissionRewardNetTask receiveHomeDailyMissionRewardNetTask2 = task as ReceiveHomeDailyMissionRewardNetTask;
@@ -226,11 +226,11 @@ public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).
 		receiveHomeDailyMissionRewardNetTask.Start();
 	}
 
-	private void StartSendGift(int _1, BagItem _1)
+	private void StartSendGift(int p1, BagItem p2)
 	{
-		GiveHomeCharacterGiftTask giveHomeCharacterGiftTask = new GiveHomeCharacterGiftTask(_1, _1);
-		giveHomeCharacterGiftTask.SetBlockUI(_1: false);
-		giveHomeCharacterGiftTask.SetAutoRetry(_1: false);
+		GiveHomeCharacterGiftTask giveHomeCharacterGiftTask = new GiveHomeCharacterGiftTask(p1, p2);
+		giveHomeCharacterGiftTask.SetBlockUI(p1: false);
+		giveHomeCharacterGiftTask.SetAutoRetry(p1: false);
 		giveHomeCharacterGiftTask.EventOnStop += (Task task) =>
 		{
 			GiveHomeCharacterGiftTask giveHomeCharacterGiftTask2 = task as GiveHomeCharacterGiftTask;
@@ -241,16 +241,16 @@ public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).
 			else
 			{
 				m_mainCtrl.UpdateAftExpAdd();
-				m_mainCtrl.UpdateDialog(_1.m_itemId);
+				m_mainCtrl.UpdateDialog(p2.m_itemId);
 				HomeUtility.UpdateReputationRedPoint();
 			}
 		};
 		giveHomeCharacterGiftTask.Start();
 	}
 
-	private void StartLevelReward(int _1)
+	private void StartLevelReward(int p1)
 	{
-		ReceiveHomeCharacterLevelRewardTask receiveHomeCharacterLevelRewardTask = new ReceiveHomeCharacterLevelRewardTask(_1);
+		ReceiveHomeCharacterLevelRewardTask receiveHomeCharacterLevelRewardTask = new ReceiveHomeCharacterLevelRewardTask(p1);
 		receiveHomeCharacterLevelRewardTask.EventOnStop += (Task task) =>
 		{
 			ReceiveHomeCharacterLevelRewardTask receiveHomeCharacterLevelRewardTask2 = task as ReceiveHomeCharacterLevelRewardTask;
@@ -271,9 +271,9 @@ public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).
 		receiveHomeCharacterLevelRewardTask.Start();
 	}
 
-	private void OnBack(UIControllerBase _1)
+	private void OnBack(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateCloseProcess(), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateCloseProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ClearSpine();
@@ -281,23 +281,23 @@ public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).
 		});
 	}
 
-	private void OnRightCb(UIControllerBase _1)
+	private void OnRightCb(UIControllerBase p1)
 	{
 		if (m_charIndex < m_actors.Count - 1)
 		{
-			m_charId = m_actors.get_Item(m_charIndex + 1)._0024MIC();
+			m_charId = m_actors.get_Item(m_charIndex + 1)._0024IJC();
 			m_charIndex++;
 		}
 		else
 		{
-			m_charId = m_actors.get_Item(0)._0024MIC();
+			m_charId = m_actors.get_Item(0)._0024IJC();
 			m_charIndex = 0;
 		}
 		ClearSpine();
 		StartUpdatePipeLine();
 	}
 
-	private void OnLeftCb(UIControllerBase _1)
+	private void OnLeftCb(UIControllerBase p1)
 	{
 		if (m_charIndex > 0)
 		{
@@ -307,34 +307,34 @@ public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).
 		{
 			m_charIndex = m_actors.Count - 1;
 		}
-		m_charId = m_actors.get_Item(m_charIndex)._0024MIC();
+		m_charId = m_actors.get_Item(m_charIndex)._0024IJC();
 		ClearSpine();
 		StartUpdatePipeLine();
 	}
 
-	private void OnLevelRewardCb(UIControllerBase _1)
+	private void OnLevelRewardCb(UIControllerBase p1)
 	{
 		StartLevelReward(m_charId);
 	}
 
-	private void DailyCtrlOnEventOnFinish(HomeDailyInternalUIController _1)
+	private void DailyCtrlOnEventOnFinish(HomeDailyInternalUIController p1)
 	{
 		ReceiveHomeDailyMission(m_charId);
 	}
 
-	private void DailyCtrlOnEventOnGive(HomeDailyInternalUIController _1)
+	private void DailyCtrlOnEventOnGive(HomeDailyInternalUIController p1)
 	{
-		StartRecover(_1.HomeCharInfo.CharacterId);
+		StartRecover(p1.HomeCharInfo.CharacterId);
 	}
 
-	private void DailyCtrlOnEventOnGo(HomeDailyInternalUIController _1)
+	private void DailyCtrlOnEventOnGo(HomeDailyInternalUIController p1)
 	{
 		UIIntentReturnable prevIntent = m_currIntent as UIIntentReturnable;
-		ConfigDataCharacterAchievementInfo confDailyAchievementInfo = _1.ConfDailyAchievementInfo;
+		ConfigDataCharacterAchievementInfo confDailyAchievementInfo = p1.ConfDailyAchievementInfo;
 		if (confDailyAchievementInfo.CompleteType == CharacterAchievementCompleteType.CharacterAchievementCompleteType_GiveGift)
 		{
-			HomeGiftType homeGiftType = ((confDailyAchievementInfo.P1 == 0) ? HomeGiftType.HomeGiftType_GiftMackup : ((HomeGiftType)confDailyAchievementInfo.GoToFunctionP1));
-			m_mainCtrl.UpdateView(m_charId, HomeDailyUIController.HomeDiaryUIMode.Gift, homeGiftType);
+			HomeGiftType p2 = ((confDailyAchievementInfo.P1 == 0) ? HomeGiftType.HomeGiftType_GiftMackup : ((HomeGiftType)confDailyAchievementInfo.GoToFunctionP1));
+			m_mainCtrl.UpdateView(m_charId, HomeDailyUIController.HomeDiaryUIMode.Gift, p2);
 			return;
 		}
 		WindowJumpIntent windowJumpIntent = new WindowJumpIntent
@@ -343,27 +343,27 @@ public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).
 		};
 		windowJumpIntent.PushParam(confDailyAchievementInfo.GoToFunctionP1);
 		windowJumpIntent.PushParam(confDailyAchievementInfo.GoToFunctionP2);
-		if (WindowJump.JumpTo(confDailyAchievementInfo.GoToFunction, windowJumpIntent, true))
+		if (WindowJump.JumpTo(confDailyAchievementInfo.GoToFunction, windowJumpIntent, p3: true))
 		{
 			Pause();
 			SaveIntent();
 		}
 	}
 
-	private void OnGiftCb(BagItem _1)
+	private void OnGiftCb(BagItem p1)
 	{
 		if (!(m_mainCtrl.m_giftCtrl.m_curItemCtrl == null))
 		{
-			StartSendGift(m_charId, _1);
+			StartSendGift(m_charId, p1);
 		}
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_charId = _1.GetStructParam<int>("CharId");
-			m_actors = _1.GetClassParam<List<IStaticActor>>("StaticActors");
+			m_charId = p1.GetStructParam<int>("CharId");
+			m_actors = p1.GetClassParam<List<IStaticActor>>("StaticActors");
 			CalCulateCharIndex();
 		}
 	}
@@ -373,7 +373,7 @@ public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).
 		m_charIndex = 0;
 		for (int i = 0; i < m_actors.Count; i++)
 		{
-			if (m_actors.get_Item(i)._0024MIC() == m_charId)
+			if (m_actors.get_Item(i)._0024IJC() == m_charId)
 			{
 				m_charIndex = i;
 			}
@@ -389,13 +389,13 @@ public sealed class HomeDailyUITask(string _1) : UITask(typeof(HomeDailyUITask).
 		}
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 }

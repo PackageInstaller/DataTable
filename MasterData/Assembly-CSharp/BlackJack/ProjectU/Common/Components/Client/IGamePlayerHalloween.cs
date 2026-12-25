@@ -5,9 +5,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerHalloween : IGamePlayerHalloweenBase
 {
-	void _0024Txd(bool _1, int _1, BattleRecord _1);
+	void _0024Vyd(bool p1, int p2, BattleRecord p3);
 
-	HashSet<int> _0024uxd();
+	HashSet<int> _0024wyd();
 
-	HashSet<int> _0024Uxd();
+	HashSet<int> _0024Wyd();
 }

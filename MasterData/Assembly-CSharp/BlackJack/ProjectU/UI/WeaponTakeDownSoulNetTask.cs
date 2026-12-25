@@ -9,10 +9,10 @@ public sealed class WeaponTakeDownSoulNetTask : NetWorkTaskBase
 
 	private long m_soulInstanceId;
 
-	public WeaponTakeDownSoulNetTask(int _1, long _1)
+	public WeaponTakeDownSoulNetTask(int p1, long p2)
 	{
-		m_charId = _1;
-		m_soulInstanceId = _1;
+		m_charId = p1;
+		m_soulInstanceId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,11 +33,11 @@ public sealed class WeaponTakeDownSoulNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnWeaponTakeDown(int _1, int _1, long _1)
+	private void OnWeaponTakeDown(int p1, int p2, long p3)
 	{
-		Result = _1;
-		m_charId = _1;
-		m_soulInstanceId = _1;
+		Result = p1;
+		m_charId = p2;
+		m_soulInstanceId = p3;
 		Stop();
 	}
 

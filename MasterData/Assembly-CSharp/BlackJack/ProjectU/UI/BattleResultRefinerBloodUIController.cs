@@ -28,7 +28,7 @@ public class BattleResultRefinerBloodUIController : BattleResultProcessUIControl
 	{
 		if (m_collection.battleType == BattleType.BattleType_XiyouStory || m_collection.battleType == BattleType.BattleType_XiyouStoryBoss)
 		{
-			this.SetActiveSafely(_1: true);
+			this.SetActiveSafely(p2: true);
 			base.OnBeforeStartProcess();
 		}
 	}
@@ -37,15 +37,15 @@ public class BattleResultRefinerBloodUIController : BattleResultProcessUIControl
 	{
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		m_collection = _1;
-		this.SetActiveSafely(_1: false);
-		if (_1.battleType == BattleType.BattleType_XiyouStory || _1.battleType == BattleType.BattleType_XiyouStoryBoss)
+		m_collection = p1;
+		this.SetActiveSafely(p2: false);
+		if (p1.battleType == BattleType.BattleType_XiyouStory || p1.battleType == BattleType.BattleType_XiyouStoryBoss)
 		{
-			XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
+			XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024nbe();
 			int mosterRefinerHpMax = xiyouGameInfo.MosterRefinerHpMax;
-			int beforeBattleRefinnerHp = _1.beforeBattleRefinnerHp;
+			int beforeBattleRefinnerHp = p1.beforeBattleRefinnerHp;
 			int mosterRefinerCurHp = xiyouGameInfo.MosterRefinerCurHp;
 			m_valueText0.text = $"{beforeBattleRefinnerHp.ToString()}/{mosterRefinerHpMax.ToString()}";
 			m_progressBar0.value = (float)beforeBattleRefinnerHp * 1f / (float)mosterRefinerHpMax;

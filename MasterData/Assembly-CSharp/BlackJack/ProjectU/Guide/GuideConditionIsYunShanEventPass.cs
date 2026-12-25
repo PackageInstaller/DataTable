@@ -14,6 +14,6 @@ public class GuideConditionIsYunShanEventPass : GuideCondition
 		{
 			return false;
 		}
-		return gamePlayer._0024DFD(param, param2);
+		return gamePlayer._0024FGD(param, param2);
 	}
 }

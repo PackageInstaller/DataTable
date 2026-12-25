@@ -6,9 +6,9 @@ public class ShopGoodDetail
 
 	public int itemcount;
 
-	public ShopGoodDetail(int _1, int _1)
+	public ShopGoodDetail(int p1, int p2)
 	{
-		itemid = _1;
-		itemcount = _1;
+		itemid = p1;
+		itemcount = p2;
 	}
 }

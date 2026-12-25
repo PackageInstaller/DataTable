@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BotGameTeamShowUITask(string _1) : UITask("BotGameTeamShowUITask")
+public class BotGameTeamShowUITask(string p1) : UITask("BotGameTeamShowUITask")
 {
 	private const string ParamKeyCollection = "Collection";
 
@@ -59,23 +59,23 @@ public class BotGameTeamShowUITask(string _1) : UITask("BotGameTeamShowUITask")
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BotGameTeamShowUITask StartTask(BattleResultDataCollection _1)
+	public static BotGameTeamShowUITask StartTask(BattleResultDataCollection p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("BotGameTeamShowUITask");
-		uIIntentCustom.SetParam("Collection", _1);
-		return UIManager.Instance.StartUITask(uIIntentCustom, true) as BotGameTeamShowUITask;
+		uIIntentCustom.SetParam("Collection", p1);
+		return UIManager.Instance.StartUITask(uIIntentCustom, p2: true) as BotGameTeamShowUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -125,7 +125,7 @@ public class BotGameTeamShowUITask(string _1) : UITask("BotGameTeamShowUITask")
 		UnitySceneLayer unitySceneLayer = m_layerArray[1] as UnitySceneLayer;
 		if (!(unitySceneLayer == null))
 		{
-			GameObject gameObject = unitySceneLayer.UnitySceneRootObjs.Find((GameObject gameObject2) => gameObject2.name == "CampConfig");
+			GameObject gameObject = unitySceneLayer.UnitySceneRootObjs.Find((GameObject p1) => p1.name == "CampConfig");
 			if (!(gameObject == null))
 			{
 				m_sceneCtrl = GameObjectUtility.AddControllerToGameObject<BotGameFormationSceneController>(gameObject);
@@ -140,9 +140,9 @@ public class BotGameTeamShowUITask(string _1) : UITask("BotGameTeamShowUITask")
 		{
 			bool flag = !m_hasPlayedEntrance;
 			m_hasPlayedEntrance = true;
-			m_mainCtrl.UpdateView(m_context, m_sceneCtrl, _1: false, flag, flag, () =>
+			m_mainCtrl.UpdateView(m_context, m_sceneCtrl, p3: false, flag, flag, () =>
 			{
-				PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 			});
 		}
 	}
@@ -182,23 +182,23 @@ public class BotGameTeamShowUITask(string _1) : UITask("BotGameTeamShowUITask")
 		base.ClearAllContextAndRes();
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_collection = _1.GetClassParam<BattleResultDataCollection>("Collection");
+			m_collection = p1.GetClassParam<BattleResultDataCollection>("Collection");
 			m_context = ((m_collection != null) ? m_collection.botGameBattleResultContext : null);
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		if (m_isClosing)
 		{
 			return;
 		}
 		m_isClosing = true;
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			LoadingUITask.StartLoadingUITask(LoadingType.Normal, () =>
 			{
@@ -217,7 +217,7 @@ public class BotGameTeamShowUITask(string _1) : UITask("BotGameTeamShowUITask")
 		});
 	}
 
-	private void OnDetailButtonClick(UIControllerBase _1)
+	private void OnDetailButtonClick(UIControllerBase p1)
 	{
 		BotGameDetailDataUITask.StartTask(m_context);
 	}

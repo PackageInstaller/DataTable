@@ -2,33 +2,33 @@ namespace behaviac;
 
 public class CompareValueFloat : ICompareValue<float>
 {
-	public override bool _0024Dyc(float _1, float _1)
+	public override bool _0024YYc(float p1, float p2)
 	{
-		return _1 == _1;
+		return p1 == p2;
 	}
 
-	public override bool _0024eyc(float _1, float _1)
+	public override bool _0024zYc(float p1, float p2)
 	{
-		return _1 != _1;
+		return p1 != p2;
 	}
 
-	public override bool _0024Eyc(float _1, float _1)
+	public override bool _0024ZYc(float p1, float p2)
 	{
-		return _1 > _1;
+		return p1 > p2;
 	}
 
-	public override bool _0024fyc(float _1, float _1)
+	public override bool _0024azc(float p1, float p2)
 	{
-		return _1 >= _1;
+		return p1 >= p2;
 	}
 
-	public override bool _0024Fyc(float _1, float _1)
+	public override bool _0024Azc(float p1, float p2)
 	{
-		return _1 < _1;
+		return p1 < p2;
 	}
 
-	public override bool _0024gyc(float _1, float _1)
+	public override bool _0024bzc(float p1, float p2)
 	{
-		return _1 <= _1;
+		return p1 <= p2;
 	}
 }

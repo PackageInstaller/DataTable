@@ -69,9 +69,9 @@ public sealed class ConfigDataSouShenNPCCardGroupInfo : IMessage<ConfigDataSouSh
 	[DebuggerNonUserCode]
 	public RepeatedField<int> FixedCardSequence => FixedCardSequence_;
 
-	public void RegistCharInfo(ConfigDataSouShenNPCCardGroupCharInfo _1)
+	public void RegistCharInfo(ConfigDataSouShenNPCCardGroupCharInfo p1)
 	{
-		m_charInfos.Add(_1);
+		m_charInfos.Add(p1);
 	}
 
 	public IEnumerable<ConfigDataSouShenNPCCardGroupCharInfo> GetCharInfos()
@@ -85,14 +85,14 @@ public sealed class ConfigDataSouShenNPCCardGroupInfo : IMessage<ConfigDataSouSh
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenNPCCardGroupInfo(ConfigDataSouShenNPCCardGroupInfo _1)
+	public ConfigDataSouShenNPCCardGroupInfo(ConfigDataSouShenNPCCardGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		OriginalCardsInfo_ = _1.OriginalCardsInfo_.Clone();
-		CharCardsInfo_ = _1.CharCardsInfo_.Clone();
-		FixedCardSequence_ = _1.FixedCardSequence_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		OriginalCardsInfo_ = p1.OriginalCardsInfo_.Clone();
+		CharCardsInfo_ = p1.CharCardsInfo_.Clone();
+		FixedCardSequence_ = p1.FixedCardSequence_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -102,39 +102,39 @@ public sealed class ConfigDataSouShenNPCCardGroupInfo : IMessage<ConfigDataSouSh
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenNPCCardGroupInfo);
+		return Equals(p1 as ConfigDataSouShenNPCCardGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenNPCCardGroupInfo _1)
+	public bool Equals(ConfigDataSouShenNPCCardGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!OriginalCardsInfo_.Equals(_1.OriginalCardsInfo_))
+		if (!OriginalCardsInfo_.Equals(p1.OriginalCardsInfo_))
 		{
 			return false;
 		}
-		if (!CharCardsInfo_.Equals(_1.CharCardsInfo_))
+		if (!CharCardsInfo_.Equals(p1.CharCardsInfo_))
 		{
 			return false;
 		}
-		if (!FixedCardSequence_.Equals(_1.FixedCardSequence_))
+		if (!FixedCardSequence_.Equals(p1.FixedCardSequence_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -162,19 +162,19 @@ public sealed class ConfigDataSouShenNPCCardGroupInfo : IMessage<ConfigDataSouSh
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		OriginalCardsInfo_.WriteTo(_1, _repeated_OriginalCardsInfo_codec);
-		CharCardsInfo_.WriteTo(_1, _repeated_CharCardsInfo_codec);
-		FixedCardSequence_.WriteTo(_1, _repeated_FixedCardSequence_codec);
+		OriginalCardsInfo_.WriteTo(p1, _repeated_OriginalCardsInfo_codec);
+		CharCardsInfo_.WriteTo(p1, _repeated_CharCardsInfo_codec);
+		FixedCardSequence_.WriteTo(p1, _repeated_FixedCardSequence_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -197,20 +197,20 @@ public sealed class ConfigDataSouShenNPCCardGroupInfo : IMessage<ConfigDataSouSh
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenNPCCardGroupInfo _1)
+	public void MergeFrom(ConfigDataSouShenNPCCardGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (OriginalCardsInfo_ == CommonFields.DefaultNPCOriginalCardInfos)
 		{
 			OriginalCardsInfo_ = CommonFields.TempNPCOriginalCardInfos;
-			OriginalCardsInfo_.Add(_1.OriginalCardsInfo_);
+			OriginalCardsInfo_.Add(p1.OriginalCardsInfo_);
 			if (OriginalCardsInfo_.Count != 0)
 			{
 				CommonFields.TempNPCOriginalCardInfos = new RepeatedField<NPCOriginalCardInfo>();
@@ -222,12 +222,12 @@ public sealed class ConfigDataSouShenNPCCardGroupInfo : IMessage<ConfigDataSouSh
 		}
 		else
 		{
-			OriginalCardsInfo_.Add(_1.OriginalCardsInfo_);
+			OriginalCardsInfo_.Add(p1.OriginalCardsInfo_);
 		}
 		if (CharCardsInfo_ == CommonFields.DefaultInts)
 		{
 			CharCardsInfo_ = CommonFields.TempInts;
-			CharCardsInfo_.Add(_1.CharCardsInfo_);
+			CharCardsInfo_.Add(p1.CharCardsInfo_);
 			if (CharCardsInfo_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -239,12 +239,12 @@ public sealed class ConfigDataSouShenNPCCardGroupInfo : IMessage<ConfigDataSouSh
 		}
 		else
 		{
-			CharCardsInfo_.Add(_1.CharCardsInfo_);
+			CharCardsInfo_.Add(p1.CharCardsInfo_);
 		}
 		if (FixedCardSequence_ == CommonFields.DefaultInts)
 		{
 			FixedCardSequence_ = CommonFields.TempInts;
-			FixedCardSequence_.Add(_1.FixedCardSequence_);
+			FixedCardSequence_.Add(p1.FixedCardSequence_);
 			if (FixedCardSequence_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -256,30 +256,30 @@ public sealed class ConfigDataSouShenNPCCardGroupInfo : IMessage<ConfigDataSouSh
 		}
 		else
 		{
-			FixedCardSequence_.Add(_1.FixedCardSequence_);
+			FixedCardSequence_.Add(p1.FixedCardSequence_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (OriginalCardsInfo_ == CommonFields.DefaultNPCOriginalCardInfos)
 				{
 					OriginalCardsInfo_ = CommonFields.TempNPCOriginalCardInfos;
-					OriginalCardsInfo_.AddEntriesFrom(_1, _repeated_OriginalCardsInfo_codec);
+					OriginalCardsInfo_.AddEntriesFrom(p1, _repeated_OriginalCardsInfo_codec);
 					if (OriginalCardsInfo_.Count != 0)
 					{
 						CommonFields.TempNPCOriginalCardInfos = new RepeatedField<NPCOriginalCardInfo>();
@@ -291,7 +291,7 @@ public sealed class ConfigDataSouShenNPCCardGroupInfo : IMessage<ConfigDataSouSh
 				}
 				else
 				{
-					OriginalCardsInfo_.AddEntriesFrom(_1, _repeated_OriginalCardsInfo_codec);
+					OriginalCardsInfo_.AddEntriesFrom(p1, _repeated_OriginalCardsInfo_codec);
 				}
 				break;
 			case 32u:
@@ -299,7 +299,7 @@ public sealed class ConfigDataSouShenNPCCardGroupInfo : IMessage<ConfigDataSouSh
 				if (CharCardsInfo_ == CommonFields.DefaultInts)
 				{
 					CharCardsInfo_ = CommonFields.TempInts;
-					CharCardsInfo_.AddEntriesFrom(_1, _repeated_CharCardsInfo_codec);
+					CharCardsInfo_.AddEntriesFrom(p1, _repeated_CharCardsInfo_codec);
 					if (CharCardsInfo_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -311,7 +311,7 @@ public sealed class ConfigDataSouShenNPCCardGroupInfo : IMessage<ConfigDataSouSh
 				}
 				else
 				{
-					CharCardsInfo_.AddEntriesFrom(_1, _repeated_CharCardsInfo_codec);
+					CharCardsInfo_.AddEntriesFrom(p1, _repeated_CharCardsInfo_codec);
 				}
 				break;
 			case 40u:
@@ -319,7 +319,7 @@ public sealed class ConfigDataSouShenNPCCardGroupInfo : IMessage<ConfigDataSouSh
 				if (FixedCardSequence_ == CommonFields.DefaultInts)
 				{
 					FixedCardSequence_ = CommonFields.TempInts;
-					FixedCardSequence_.AddEntriesFrom(_1, _repeated_FixedCardSequence_codec);
+					FixedCardSequence_.AddEntriesFrom(p1, _repeated_FixedCardSequence_codec);
 					if (FixedCardSequence_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -331,7 +331,7 @@ public sealed class ConfigDataSouShenNPCCardGroupInfo : IMessage<ConfigDataSouSh
 				}
 				else
 				{
-					FixedCardSequence_.AddEntriesFrom(_1, _repeated_FixedCardSequence_codec);
+					FixedCardSequence_.AddEntriesFrom(p1, _repeated_FixedCardSequence_codec);
 				}
 				break;
 			}

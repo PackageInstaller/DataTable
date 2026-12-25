@@ -36,32 +36,32 @@ public class GuildDynamicItemManagerUIController : ScrollItemBaseUIController
 
 	public static readonly string m_rightPeakArenaPlayBackPool = "RightSharePeakArena";
 
-	public void InitPool(EasyObjectPool _1)
+	public void InitPool(EasyObjectPool p1)
 	{
-		m_scrollPool = _1;
-		Init(this, _1: false);
+		m_scrollPool = p1;
+		Init(this, p2: false);
 	}
 
-	public void UpdateInfo(GuildMomentInfo _1, bool _1)
+	public void UpdateInfo(GuildMomentInfo p1, bool p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		GuildDynamicItemBaseUIController guildDynamicItemBaseUIController = ((transform.childCount > 0) ? transform.GetChild(0).GetComponent<GuildDynamicItemBaseUIController>() : null);
-		if (!(guildDynamicItemBaseUIController != null) || Moment2PoolName(guildDynamicItemBaseUIController.MomentInfo) != Moment2PoolName(_1))
+		if (!(guildDynamicItemBaseUIController != null) || Moment2PoolName(guildDynamicItemBaseUIController.MomentInfo) != Moment2PoolName(p1))
 		{
 			if (guildDynamicItemBaseUIController != null)
 			{
 				m_scrollPool.ReturnObjectToPool(transform.GetChild(0).gameObject);
 			}
-			GameObject objectFromPool = m_scrollPool.GetObjectFromPool(Moment2PoolName(_1));
+			GameObject objectFromPool = m_scrollPool.GetObjectFromPool(Moment2PoolName(p1));
 			if (null == objectFromPool)
 			{
 				return;
 			}
 			objectFromPool.transform.SetParent(transform, worldPositionStays: false);
-			Type type = Moment2ItemType(_1);
+			Type type = Moment2ItemType(p1);
 			guildDynamicItemBaseUIController = ((type != null) ? (objectFromPool.GetComponent(type) as GuildDynamicItemBaseUIController) : null);
 			if (null == guildDynamicItemBaseUIController && null != type)
 			{
@@ -74,16 +74,16 @@ public class GuildDynamicItemManagerUIController : ScrollItemBaseUIController
 		}
 		if (null != guildDynamicItemBaseUIController)
 		{
-			guildDynamicItemBaseUIController.UpdateInfo(_1, _1);
+			guildDynamicItemBaseUIController.UpdateInfo(p1, p2);
 		}
 		LayoutElement component = transform.GetComponent<LayoutElement>();
-		component.minHeight = Moment2ItemSize(_1);
+		component.minHeight = Moment2ItemSize(p1);
 		component.preferredHeight = component.minHeight;
 	}
 
-	public static string Moment2PoolName(GuildMomentInfo _1)
+	public static string Moment2PoolName(GuildMomentInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
@@ -91,8 +91,8 @@ public class GuildDynamicItemManagerUIController : ScrollItemBaseUIController
 		{
 			return string.Empty;
 		}
-		bool flag = projectUPlayerContext.GamePlayer._0024ojD() == _1.UserId;
-		switch (_1.MomentType)
+		bool flag = projectUPlayerContext.GamePlayer._0024qkD() == p1.UserId;
+		switch (p1.MomentType)
 		{
 		case GuildMomentType.ArenaBattleShared:
 		case GuildMomentType.CommonBattleReportShared:
@@ -126,13 +126,13 @@ public class GuildDynamicItemManagerUIController : ScrollItemBaseUIController
 		}
 	}
 
-	public static Type Moment2ItemType(GuildMomentInfo _1)
+	public static Type Moment2ItemType(GuildMomentInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		switch (_1.MomentType)
+		switch (p1.MomentType)
 		{
 		case GuildMomentType.ArenaBattleShared:
 		case GuildMomentType.CommonBattleReportShared:
@@ -150,13 +150,13 @@ public class GuildDynamicItemManagerUIController : ScrollItemBaseUIController
 		}
 	}
 
-	public static float Moment2ItemSize(GuildMomentInfo _1)
+	public static float Moment2ItemSize(GuildMomentInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 120f;
 		}
-		switch (_1.MomentType)
+		switch (p1.MomentType)
 		{
 		case GuildMomentType.ArenaBattleShared:
 		case GuildMomentType.CommonBattleReportShared:

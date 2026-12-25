@@ -54,12 +54,12 @@ public sealed class ProXiyouRewardEventInfo : IMessage<ProXiyouRewardEventInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ProXiyouRewardEventInfo(ProXiyouRewardEventInfo _1)
+	public ProXiyouRewardEventInfo(ProXiyouRewardEventInfo p1)
 		: this()
 	{
-		BaseInfo_ = ((_1.BaseInfo_ != null) ? _1.BaseInfo_.Clone() : null);
-		RewardItems_ = _1.RewardItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BaseInfo_ = ((p1.BaseInfo_ != null) ? p1.BaseInfo_.Clone() : null);
+		RewardItems_ = p1.RewardItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProXiyouRewardEventInfo : IMessage<ProXiyouRewardEventInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProXiyouRewardEventInfo);
+		return Equals(p1 as ProXiyouRewardEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProXiyouRewardEventInfo _1)
+	public bool Equals(ProXiyouRewardEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(BaseInfo, _1.BaseInfo))
+		if (!object.Equals(BaseInfo, p1.BaseInfo))
 		{
 			return false;
 		}
-		if (!RewardItems_.Equals(_1.RewardItems_))
+		if (!RewardItems_.Equals(p1.RewardItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProXiyouRewardEventInfo : IMessage<ProXiyouRewardEventInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BaseInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(BaseInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(BaseInfo);
 		}
-		RewardItems_.WriteTo(_1, _repeated_RewardItems_codec);
+		RewardItems_.WriteTo(p1, _repeated_RewardItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,44 +150,44 @@ public sealed class ProXiyouRewardEventInfo : IMessage<ProXiyouRewardEventInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProXiyouRewardEventInfo _1)
+	public void MergeFrom(ProXiyouRewardEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.BaseInfo_ != null)
+		if (p1.BaseInfo_ != null)
 		{
 			if (BaseInfo_ == null)
 			{
 				BaseInfo_ = new ProXiyouEventInfo();
 			}
-			BaseInfo.MergeFrom(_1.BaseInfo);
+			BaseInfo.MergeFrom(p1.BaseInfo);
 		}
-		RewardItems_.Add(_1.RewardItems_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		RewardItems_.Add(p1.RewardItems_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (BaseInfo_ == null)
 				{
 					BaseInfo_ = new ProXiyouEventInfo();
 				}
-				_1.ReadMessage(BaseInfo_);
+				p1.ReadMessage(BaseInfo_);
 				break;
 			case 18u:
-				RewardItems_.AddEntriesFrom(_1, _repeated_RewardItems_codec);
+				RewardItems_.AddEntriesFrom(p1, _repeated_RewardItems_codec);
 				break;
 			}
 		}

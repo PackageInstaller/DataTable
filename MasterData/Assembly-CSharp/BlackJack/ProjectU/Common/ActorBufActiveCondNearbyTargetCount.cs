@@ -15,20 +15,20 @@ public class ActorBufActiveCondNearbyTargetCount : ActorBufActiveCondBase
 
 	private readonly bool _0024Ah;
 
-	public ActorBufActiveCondNearbyTargetCount(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondNearbyTargetCount(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024zG = _1.CondParam1;
-		_0024YG = _1.CondParam2;
-		_0024ah = _1.CondParam3;
-		_0024ZG = _1.CondParam4;
-		_0024Ah = _1.CondParam5 > 0;
+		_0024zG = p1.CondParam1;
+		_0024YG = p1.CondParam2;
+		_0024ah = p1.CondParam3;
+		_0024ZG = p1.CondParam4;
+		_0024Ah = p1.CondParam5 > 0;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		BattleActorChar battleActorChar = _1._0024al();
-		int num = ActorBufTargetFilter._0024tT(_1._0024El(), battleActorChar, _0024zG, _0024ZG, _1, _0024Ah);
-		return PropertyCompare._0024mf(_0024YG, num, _0024ah);
+		BattleActorChar p2 = p1._0024al();
+		int p3 = ActorBufTargetFilter._0024UT(p1._0024El(), p2, _0024zG, _0024ZG, p1, _0024Ah);
+		return PropertyCompare._0024mf(_0024YG, p3, _0024ah);
 	}
 }

@@ -11,8 +11,8 @@ public class FollowSceneActor : MonoBehaviour
 		transform.position = m_followActor.transform.position;
 	}
 
-	public void SetFollowActor(Transform _1)
+	public void SetFollowActor(Transform p1)
 	{
-		m_followActor = _1;
+		m_followActor = p1;
 	}
 }

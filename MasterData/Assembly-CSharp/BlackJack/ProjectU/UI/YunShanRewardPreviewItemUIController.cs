@@ -32,14 +32,14 @@ public class YunShanRewardPreviewItemUIController : UIControllerBase
 		m_itemCtrl.RegisterDefaultItemClick();
 	}
 
-	public void UpdateItem(ItemInfo _1)
+	public void UpdateItem(ItemInfo p1)
 	{
 		if (m_itemCtrl != null)
 		{
-			m_itemCtrl.SetItemInfo(_1);
+			m_itemCtrl.SetItemInfo(p1);
 		}
-		m_name.SetActiveSafely(_1: true);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
-		m_name.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
+		m_name.SetActiveSafely(p2: true);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.ItemId);
+		m_name.text = ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey);
 	}
 }

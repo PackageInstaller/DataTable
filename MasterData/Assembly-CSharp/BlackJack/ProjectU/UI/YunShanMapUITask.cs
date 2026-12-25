@@ -12,7 +12,7 @@ using UnityEngine.SceneManagement;
 
 namespace BlackJack.ProjectU.UI;
 
-public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
+public class YunShanMapUITask(string p1) : UITask(typeof(YunShanMapUITask).Name)
 {
 	private class YunShanMapMessageBase
 	{
@@ -97,17 +97,17 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static UITaskBase StartUITask(UIIntent _1, int _1, Action _1 = null)
+	public static UITaskBase StartUITask(UIIntent p1, int p2, Action p3 = null)
 	{
-		return StartUITask(_1, _1, _1: false, _1);
+		return StartUITask(p1, p2, p3: false, p3);
 	}
 
-	public static UITaskBase StartUITask(UIIntent _1, int _1, bool _1, Action _1 = null)
+	public static UITaskBase StartUITask(UIIntent p1, int p2, bool p3, Action p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(YunShanMapUITask).Name);
-		uIIntentReturnable.SetParam("AreaId", _1);
-		uIIntentReturnable.SetParam("IsRespawn", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(YunShanMapUITask).Name);
+		uIIntentReturnable.SetParam("AreaId", p2);
+		uIIntentReturnable.SetParam("IsRespawn", p3);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4);
 	}
 
 	protected override void InitAllUIControllers()
@@ -141,7 +141,7 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 			WorldMapUtil.HideScene();
 			m_sceneCtrl.SpawnHeroActor(m_isRespawn);
 			m_mainCtrl.InitState();
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 			{
 				CheckTeamChange();
 				m_sceneCtrl.ResumeAll("Init");
@@ -154,23 +154,23 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
+		InitFromIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -221,9 +221,9 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 		Singleton<YunShanLocalDataManager>.Instance.Tick();
 	}
 
-	private void InitFromIntent(UIIntent _1)
+	private void InitFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentReturnable uIIntentReturnable)
+		if (p1 is UIIntentReturnable uIIntentReturnable)
 		{
 			m_areaId = uIIntentReturnable.GetStructParam<int>("AreaId");
 			m_isRespawn = uIIntentReturnable.GetStructParam<bool>("IsRespawn");
@@ -238,26 +238,26 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 		m_mainCtrl.ResetJoystickState();
 	}
 
-	public static void HandleBattleEvent(int _1)
+	public static void HandleBattleEvent(int p1)
 	{
-		Singleton<HappeningManager>.Instance.StartBattleHappening(BattleType.BattleType_YunShan, _1);
+		Singleton<HappeningManager>.Instance.StartBattleHappening(BattleType.BattleType_YunShan, p1);
 	}
 
-	private void OnHandleEvent(int _1)
+	private void OnHandleEvent(int p1)
 	{
-		ConfigDataYunShanEventInfo configDataYunShanEventInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEventInfo(_1);
+		ConfigDataYunShanEventInfo configDataYunShanEventInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEventInfo(p1);
 		if (configDataYunShanEventInfo != null && configDataYunShanEventInfo.Param > 0)
 		{
 			if (configDataYunShanEventInfo.TriggerType == YunShanEventTriggerType.YunShanEventTriggerType_Battle)
 			{
-				HandleBattleEvent(_1);
+				HandleBattleEvent(p1);
 			}
 			else if (configDataYunShanEventInfo.TriggerType == YunShanEventTriggerType.YunShanEventTriggerType_Dialogue)
 			{
-				DialogUITask.StartDialogUITask(configDataYunShanEventInfo.Param, DialogCallType.Normal, delegate
+				DialogUITask.StartDialogUITask(configDataYunShanEventInfo.Param, DialogCallType.Normal, (int num) =>
 				{
 					m_sceneCtrl.ResumeAll("HandleEvent");
-					OnEventFinished(_1);
+					OnEventFinished(p1);
 				});
 			}
 			else
@@ -271,25 +271,25 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 					m_sceneCtrl.ResumeAll("HandleEvent");
 					if (flag)
 					{
-						OnEventFinished(_1);
+						OnEventFinished(p1);
 					}
 				});
 			}
 		}
 		else
 		{
-			Debug.LogError("[YunShanMapUITask] OnHandleEvent eventId = " + _1 + ", eventInfo == null or Param == 0");
+			Debug.LogError("[YunShanMapUITask] OnHandleEvent eventId = " + p1 + ", eventInfo == null or Param == 0");
 			m_sceneCtrl.ResumeAll("HandleEvent");
 		}
 	}
 
-	private void OnEventFinished(int _1)
+	private void OnEventFinished(int p1)
 	{
-		if (m_areaConfig == null || YunShanUIUtility.CheckEventFinished(m_areaConfig.EntryId, _1))
+		if (m_areaConfig == null || YunShanUIUtility.CheckEventFinished(m_areaConfig.EntryId, p1))
 		{
 			return;
 		}
-		YunShanEventFinishNetTask yunShanEventFinishNetTask = new YunShanEventFinishNetTask(_1);
+		YunShanEventFinishNetTask yunShanEventFinishNetTask = new YunShanEventFinishNetTask(p1);
 		yunShanEventFinishNetTask.EventOnStop += (Task task) =>
 		{
 			YunShanEventFinishNetTask yunShanEventFinishNetTask2 = task as YunShanEventFinishNetTask;
@@ -303,37 +303,37 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 				if (yunShanEventFinishNetTask2.CompletedRewards.Count > 0)
 				{
 					m_sceneCtrl.PauseAll("GetEventReward");
-					ShowRewardUITask.StartUITask(yunShanEventFinishNetTask2.CompletedRewards, _1: false, () =>
+					ShowRewardUITask.StartUITask(yunShanEventFinishNetTask2.CompletedRewards, p2: false, () =>
 					{
 						m_sceneCtrl.ResumeAll("GetEventReward");
-						OnEventFinishedEnd(_1);
+						OnEventFinishedEnd(p1);
 					});
 				}
 				else
 				{
-					OnEventFinishedEnd(_1);
+					OnEventFinishedEnd(p1);
 				}
 			}
 		};
 		yunShanEventFinishNetTask.Start();
 	}
 
-	private void OnEventFinishedEnd(int _1)
+	private void OnEventFinishedEnd(int p1)
 	{
-		if (!CheckLastEventFinished(_1))
+		if (!CheckLastEventFinished(p1))
 		{
 			StartUpdatePipeLine();
 			m_mainCtrl.OnEventFinishedEnd();
 		}
 	}
 
-	private bool CheckLastEventFinished(int _1)
+	private bool CheckLastEventFinished(int p1)
 	{
 		if (m_areaConfig == null)
 		{
 			return false;
 		}
-		if (_1 == m_areaConfig.LastEventId)
+		if (p1 == m_areaConfig.LastEventId)
 		{
 			if (m_areaConfig.OutVideoID > 0)
 			{
@@ -363,20 +363,20 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 		WorldMapUtil.ShowScene();
 	}
 
-	private void OnClickClose(UIControllerBase _1)
+	private void OnClickClose(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			OnHandleReturn();
 		});
 	}
 
-	public void OnClickGetAreaReward(UIControllerBase _1)
+	public void OnClickGetAreaReward(UIControllerBase p1)
 	{
 		if (YunShanUIUtility.CanGetAreaReward(m_areaId))
 		{
 			m_sceneCtrl.PauseAll("GetAreaReward");
-			YunShanUIUtility.GetAreaReward(m_areaId, delegate
+			YunShanUIUtility.GetAreaReward(m_areaId, (bool flag) =>
 			{
 				m_sceneCtrl.ResumeAll("GetAreaReward");
 				StartUpdatePipeLine();
@@ -392,12 +392,12 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 		}
 	}
 
-	public void OnOpenCharacterList(int _1)
+	public void OnOpenCharacterList(int p1)
 	{
 		if (m_areaConfig != null)
 		{
 			m_sceneCtrl.PauseAll("OpenCharacterList");
-			YunShanHeroInfoUITask.StartTask(CurrentIntent, m_areaConfig.EntryId, _1, YunShanHeroInfoUITask.UITab.BasicInfo, () =>
+			YunShanHeroInfoUITask.StartTask(CurrentIntent, m_areaConfig.EntryId, p1, YunShanHeroInfoUITask.UITab.BasicInfo, () =>
 			{
 				m_sceneCtrl.ResumeAll("OpenCharacterList");
 			});
@@ -406,34 +406,34 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 
 	private void CheckTeamChange()
 	{
-		int num = ((m_areaConfig != null) ? m_areaConfig.EntryId : 0);
-		YunShanClientData yunShanClientData = GameStaticVar.gamePlayer._0024reD(num);
+		int p = ((m_areaConfig != null) ? m_areaConfig.EntryId : 0);
+		YunShanClientData yunShanClientData = GameStaticVar.gamePlayer._0024tfD(p);
 		int teamLevel = yunShanClientData.TeamLevel;
 		int teamExp = yunShanClientData.TeamExp;
 		List<int> teamMemberList = yunShanClientData.TeamMemberList;
 		bool flag = false;
-		GameStaticVar.gamePlayer._0024rFe(num, out var , out var _2);
-		if (teamLevel !=  || teamExp != _2)
+		GameStaticVar.gamePlayer._0024Bhe(p, out var p2, out var p3);
+		if (teamLevel != p2 || teamExp != p3)
 		{
 			flag = true;
 			if (teamLevel <= 0)
 			{
-				m_mainCtrl.SetLevelAndExp(, _2);
+				m_mainCtrl.SetLevelAndExp(p2, p3);
 			}
 			else
 			{
 				m_messageQueue.Enqueue(new YunShanMapExpUpMessage
 				{
-					ToLevel = ,
-					ToExp = _2
+					ToLevel = p2,
+					ToExp = p3
 				});
-				for (int i = teamLevel + 1; i <= ; i++)
+				for (int i = teamLevel + 1; i <= p2; i++)
 				{
 					m_messageQueue.Enqueue(new YunShanMapLevelUpMessage
 					{
 						Level = i
 					});
-					foreach (YunShanActorInfo item in GameStaticVar.gamePlayer._0024meD(num))
+					foreach (YunShanActorInfo item in GameStaticVar.gamePlayer._0024ofD(p))
 					{
 						if (!teamMemberList.Contains(item.CharId))
 						{
@@ -473,7 +473,7 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 		{
 			foreach (int item2 in teamMemberList)
 			{
-				if (GameStaticVar.gamePlayer._0024LeD(num, item2) == null)
+				if (GameStaticVar.gamePlayer._0024NfD(p, item2) == null)
 				{
 					m_messageQueue.Enqueue(new YunShanMapMemberChangeMessage
 					{
@@ -483,7 +483,7 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 					flag = true;
 				}
 			}
-			foreach (YunShanActorInfo item3 in GameStaticVar.gamePlayer._0024meD(num))
+			foreach (YunShanActorInfo item3 in GameStaticVar.gamePlayer._0024ofD(p))
 			{
 				int charId = item3.CharId;
 				if (!teamMemberList.Contains(charId))
@@ -499,18 +499,18 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 		}
 		if (flag)
 		{
-			yunShanClientData.TeamLevel = ;
-			yunShanClientData.TeamExp = _2;
+			yunShanClientData.TeamLevel = p2;
+			yunShanClientData.TeamExp = p3;
 			yunShanClientData.TeamMemberList.Clear();
-			foreach (YunShanActorInfo item4 in GameStaticVar.gamePlayer._0024meD(num))
+			foreach (YunShanActorInfo item4 in GameStaticVar.gamePlayer._0024ofD(p))
 			{
 				yunShanClientData.TeamMemberList.Add(item4.CharId);
 			}
-			m_playerContext.SendYunShanUploadClientDataReq(num, yunShanClientData);
+			m_playerContext.SendYunShanUploadClientDataReq(p, yunShanClientData);
 		}
 		if (m_messageQueue.Count == 0)
 		{
-			Singleton<EventManager>.Instance._0024vNb(EventID.YunShanEventEnd);
+			Singleton<EventManager>.Instance._0024bOb(EventID.YunShanEventEnd);
 		}
 	}
 
@@ -534,30 +534,30 @@ public class YunShanMapUITask(string _1) : UITask(typeof(YunShanMapUITask).Name)
 		m_messageQueueIsRunning = false;
 		m_sceneCtrl.ResumeAll("MessageQueue");
 		m_mainCtrl.HideAllMessageTips();
-		Singleton<EventManager>.Instance._0024vNb(EventID.YunShanEventEnd);
+		Singleton<EventManager>.Instance._0024bOb(EventID.YunShanEventEnd);
 	}
 
-	private void ShowMessage(YunShanMapMessageBase _1)
+	private void ShowMessage(YunShanMapMessageBase p1)
 	{
 		UIProcess uIProcess = null;
-		if (_1 is YunShanMapLevelUpMessage)
+		if (p1 is YunShanMapLevelUpMessage)
 		{
-			YunShanMapLevelUpMessage yunShanMapLevelUpMessage = _1 as YunShanMapLevelUpMessage;
+			YunShanMapLevelUpMessage yunShanMapLevelUpMessage = p1 as YunShanMapLevelUpMessage;
 			uIProcess = m_mainCtrl.CreateLevelUpProcess(yunShanMapLevelUpMessage.Level);
 		}
-		else if (_1 is YunShanMapNewSkillMessage)
+		else if (p1 is YunShanMapNewSkillMessage)
 		{
-			YunShanMapNewSkillMessage yunShanMapNewSkillMessage = _1 as YunShanMapNewSkillMessage;
+			YunShanMapNewSkillMessage yunShanMapNewSkillMessage = p1 as YunShanMapNewSkillMessage;
 			uIProcess = m_mainCtrl.CreateNewSkillProcess(yunShanMapNewSkillMessage.CharId, yunShanMapNewSkillMessage.SkillId, yunShanMapNewSkillMessage.IsPassive);
 		}
-		else if (_1 is YunShanMapMemberChangeMessage)
+		else if (p1 is YunShanMapMemberChangeMessage)
 		{
-			YunShanMapMemberChangeMessage yunShanMapMemberChangeMessage = _1 as YunShanMapMemberChangeMessage;
+			YunShanMapMemberChangeMessage yunShanMapMemberChangeMessage = p1 as YunShanMapMemberChangeMessage;
 			uIProcess = m_mainCtrl.CreateTeamChangeProcess(yunShanMapMemberChangeMessage.CharId, yunShanMapMemberChangeMessage.IsJoin);
 		}
-		else if (_1 is YunShanMapExpUpMessage)
+		else if (p1 is YunShanMapExpUpMessage)
 		{
-			YunShanMapExpUpMessage yunShanMapExpUpMessage = _1 as YunShanMapExpUpMessage;
+			YunShanMapExpUpMessage yunShanMapExpUpMessage = p1 as YunShanMapExpUpMessage;
 			uIProcess = m_mainCtrl.CreateExpUpProcess(yunShanMapExpUpMessage.ToLevel, yunShanMapExpUpMessage.ToExp);
 		}
 		if (uIProcess != null)

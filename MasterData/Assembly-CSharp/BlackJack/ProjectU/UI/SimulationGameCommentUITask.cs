@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SimulationGameCommentUITask(string _1) : UITask("SimulationGameCommentUITask")
+public sealed class SimulationGameCommentUITask(string p1) : UITask("SimulationGameCommentUITask")
 {
 	private SimulationGameCommentUIController m_mainCtrl;
 
@@ -41,10 +41,10 @@ public sealed class SimulationGameCommentUITask(string _1) : UITask("SimulationG
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SimulationGameCommentUITask StartUITask(UIIntent _1)
+	public static SimulationGameCommentUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "SimulationGameCommentUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is SimulationGameCommentUITask result))
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, "SimulationGameCommentUITask");
+		if (!(UIManager.Instance.StartUITask(p2, p2: true) is SimulationGameCommentUITask result))
 		{
 			Debug.LogError("start SimulationGameCommentUITask error! ");
 			return null;
@@ -63,14 +63,14 @@ public sealed class SimulationGameCommentUITask(string _1) : UITask("SimulationG
 
 	protected override void UpdateDataCache()
 	{
-		m_entryId = SimulationGameUtility.GetSimulationGameEntryId(_1: true);
+		m_entryId = SimulationGameUtility.GetSimulationGameEntryId(p1: true);
 		if (m_entryId == 0)
 		{
 			m_commentList.Clear();
 			return;
 		}
 		m_commentList.Clear();
-		IEnumerable<KeyValuePair<int, bool>> enumerable = GameStaticVar.gamePlayer._0024YAD(m_entryId);
+		IEnumerable<KeyValuePair<int, bool>> enumerable = GameStaticVar.gamePlayer._0024AcD(m_entryId);
 		if (enumerable == null)
 		{
 			return;
@@ -83,10 +83,10 @@ public sealed class SimulationGameCommentUITask(string _1) : UITask("SimulationG
 				m_commentList.Add(new SimulationGameCommentData(item.Key, item.Value, configDataSimulationGameCommentInfo));
 			}
 		}
-		m_commentList.Sort((SimulationGameCommentData simulationGameCommentData, SimulationGameCommentData simulationGameCommentData2) =>
+		m_commentList.Sort((SimulationGameCommentData p1, SimulationGameCommentData p2) =>
 		{
-			int num = simulationGameCommentData.IsLiked.CompareTo(simulationGameCommentData2.IsLiked);
-			return (num != 0) ? num : simulationGameCommentData.CommentId.CompareTo(simulationGameCommentData2.CommentId);
+			int num = p1.IsLiked.CompareTo(p2.IsLiked);
+			return (num != 0) ? num : p1.CommentId.CompareTo(p2.CommentId);
 		});
 	}
 
@@ -123,28 +123,28 @@ public sealed class SimulationGameCommentUITask(string _1) : UITask("SimulationG
 		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_commentList, flag);
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnLikeClick(int _1)
+	private void OnLikeClick(int p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024eee(m_entryId, _1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024Mfe(m_entryId, p1, out var p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
-		new SimulationGameLikeCommentNetTask(m_entryId, _1).Send((SimulationGameLikeCommentNetTask simulationGameLikeCommentNetTask) =>
+		new SimulationGameLikeCommentNetTask(m_entryId, p1).Send((SimulationGameLikeCommentNetTask simulationGameLikeCommentNetTask) =>
 		{
 			if (simulationGameLikeCommentNetTask != null)
 			{
@@ -152,7 +152,7 @@ public sealed class SimulationGameCommentUITask(string _1) : UITask("SimulationG
 				{
 					int count = m_commentList.Count;
 					int i;
-					for (i = 0; i < count && m_commentList.get_Item(i).CommentId != _1; i++)
+					for (i = 0; i < count && m_commentList.get_Item(i).CommentId != p1; i++)
 					{
 					}
 					SimulationGameCommentData value = m_commentList.get_Item(i);
@@ -163,7 +163,7 @@ public sealed class SimulationGameCommentUITask(string _1) : UITask("SimulationG
 						int num = simulationGameCommentData.IsLiked.CompareTo(simulationGameCommentData2.IsLiked);
 						return (num != 0) ? num : simulationGameCommentData.CommentId.CompareTo(simulationGameCommentData2.CommentId);
 					});
-					m_mainCtrl.UpdateView(m_commentList, _1: true);
+					m_mainCtrl.UpdateView(m_commentList, p2: true);
 					m_mainCtrl.LikeExpShow(value.Conf.RewardInCome);
 				}
 				else

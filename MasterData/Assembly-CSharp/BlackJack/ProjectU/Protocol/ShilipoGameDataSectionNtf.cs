@@ -129,16 +129,16 @@ public sealed class ShilipoGameDataSectionNtf : IMessage<ShilipoGameDataSectionN
 	}
 
 	[DebuggerNonUserCode]
-	public ShilipoGameDataSectionNtf(ShilipoGameDataSectionNtf _1)
+	public ShilipoGameDataSectionNtf(ShilipoGameDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		Level_ = _1.Level_;
-		Exp_ = _1.Exp_;
-		HighestKillCount_ = _1.HighestKillCount_;
-		GameCountToday_ = _1.GameCountToday_;
-		GameInfoId_ = _1.GameInfoId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		Level_ = p1.Level_;
+		Exp_ = p1.Exp_;
+		HighestKillCount_ = p1.HighestKillCount_;
+		GameCountToday_ = p1.GameCountToday_;
+		GameInfoId_ = p1.GameInfoId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ShilipoGameDataSectionNtf : IMessage<ShilipoGameDataSectionN
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ShilipoGameDataSectionNtf);
+		return Equals(p1 as ShilipoGameDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ShilipoGameDataSectionNtf _1)
+	public bool Equals(ShilipoGameDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Exp != _1.Exp)
+		if (Exp != p1.Exp)
 		{
 			return false;
 		}
-		if (HighestKillCount != _1.HighestKillCount)
+		if (HighestKillCount != p1.HighestKillCount)
 		{
 			return false;
 		}
-		if (GameCountToday != _1.GameCountToday)
+		if (GameCountToday != p1.GameCountToday)
 		{
 			return false;
 		}
-		if (GameInfoId != _1.GameInfoId)
+		if (GameInfoId != p1.GameInfoId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ShilipoGameDataSectionNtf : IMessage<ShilipoGameDataSectionN
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Level);
 		}
 		if (Exp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Exp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Exp);
 		}
 		if (HighestKillCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(HighestKillCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(HighestKillCount);
 		}
 		if (GameCountToday != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(GameCountToday);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(GameCountToday);
 		}
 		if (GameInfoId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(GameInfoId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(GameInfoId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ShilipoGameDataSectionNtf : IMessage<ShilipoGameDataSectionN
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ShilipoGameDataSectionNtf _1)
+	public void MergeFrom(ShilipoGameDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.Exp != 0)
+			if (p1.Exp != 0)
 			{
-				Exp = _1.Exp;
+				Exp = p1.Exp;
 			}
-			if (_1.HighestKillCount != 0)
+			if (p1.HighestKillCount != 0)
 			{
-				HighestKillCount = _1.HighestKillCount;
+				HighestKillCount = p1.HighestKillCount;
 			}
-			if (_1.GameCountToday != 0)
+			if (p1.GameCountToday != 0)
 			{
-				GameCountToday = _1.GameCountToday;
+				GameCountToday = p1.GameCountToday;
 			}
-			if (_1.GameInfoId != 0)
+			if (p1.GameInfoId != 0)
 			{
-				GameInfoId = _1.GameInfoId;
+				GameInfoId = p1.GameInfoId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 16u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 24u:
-				Exp = _1.ReadInt32();
+				Exp = p1.ReadInt32();
 				break;
 			case 32u:
-				HighestKillCount = _1.ReadInt32();
+				HighestKillCount = p1.ReadInt32();
 				break;
 			case 40u:
-				GameCountToday = _1.ReadInt32();
+				GameCountToday = p1.ReadInt32();
 				break;
 			case 48u:
-				GameInfoId = _1.ReadInt32();
+				GameInfoId = p1.ReadInt32();
 				break;
 			}
 		}

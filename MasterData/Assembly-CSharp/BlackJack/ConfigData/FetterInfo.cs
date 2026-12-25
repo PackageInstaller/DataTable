@@ -78,13 +78,13 @@ public sealed class FetterInfo : IMessage<FetterInfo>, IMessage, IEquatable<Fett
 	}
 
 	[DebuggerNonUserCode]
-	public FetterInfo(FetterInfo _1)
+	public FetterInfo(FetterInfo p1)
 		: this()
 	{
-		FetterGroupId_ = _1.FetterGroupId_;
-		StarIndex_ = _1.StarIndex_;
-		StargazingIndex_ = _1.StargazingIndex_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		FetterGroupId_ = p1.FetterGroupId_;
+		StarIndex_ = p1.StarIndex_;
+		StargazingIndex_ = p1.StargazingIndex_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class FetterInfo : IMessage<FetterInfo>, IMessage, IEquatable<Fett
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FetterInfo);
+		return Equals(p1 as FetterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FetterInfo _1)
+	public bool Equals(FetterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (FetterGroupId != _1.FetterGroupId)
+		if (FetterGroupId != p1.FetterGroupId)
 		{
 			return false;
 		}
-		if (StarIndex != _1.StarIndex)
+		if (StarIndex != p1.StarIndex)
 		{
 			return false;
 		}
-		if (StargazingIndex != _1.StargazingIndex)
+		if (StargazingIndex != p1.StargazingIndex)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class FetterInfo : IMessage<FetterInfo>, IMessage, IEquatable<Fett
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (FetterGroupId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(FetterGroupId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(FetterGroupId);
 		}
 		if (StarIndex != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(StarIndex);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(StarIndex);
 		}
 		if (StargazingIndex != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(StargazingIndex);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(StargazingIndex);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class FetterInfo : IMessage<FetterInfo>, IMessage, IEquatable<Fett
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FetterInfo _1)
+	public void MergeFrom(FetterInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.FetterGroupId != 0)
+			if (p1.FetterGroupId != 0)
 			{
-				FetterGroupId = _1.FetterGroupId;
+				FetterGroupId = p1.FetterGroupId;
 			}
-			if (_1.StarIndex != 0)
+			if (p1.StarIndex != 0)
 			{
-				StarIndex = _1.StarIndex;
+				StarIndex = p1.StarIndex;
 			}
-			if (_1.StargazingIndex != 0)
+			if (p1.StargazingIndex != 0)
 			{
-				StargazingIndex = _1.StargazingIndex;
+				StargazingIndex = p1.StargazingIndex;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				FetterGroupId = _1.ReadInt32();
+				FetterGroupId = p1.ReadInt32();
 				break;
 			case 16u:
-				StarIndex = _1.ReadInt32();
+				StarIndex = p1.ReadInt32();
 				break;
 			case 24u:
-				StargazingIndex = _1.ReadInt32();
+				StargazingIndex = p1.ReadInt32();
 				break;
 			}
 		}

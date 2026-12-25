@@ -12,25 +12,25 @@ namespace BlackJack.ProjectU.UI;
 
 public static class SBSectFormationUIUtility
 {
-	public static void StartImportDefendFormation(SBSectCityDefenceSimpleInfo _1, UITaskBase _1)
+	public static void StartImportDefendFormation(SBSectCityDefenceSimpleInfo p1, UITaskBase p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			StartDefendFormation(_1, _1: true, _1);
+			StartDefendFormation(p1, p2: true, p2);
 		}
 	}
 
-	public static void StartDefendFormation(SBSectCityDefenceSimpleInfo _1, UITaskBase _1)
+	public static void StartDefendFormation(SBSectCityDefenceSimpleInfo p1, UITaskBase p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			StartDefendFormation(_1, _1: false, _1);
+			StartDefendFormation(p1, p2: false, p2);
 		}
 	}
 
-	private static void StartDefendFormation(SBSectCityDefenceSimpleInfo _1, bool _1, UITaskBase _1)
+	private static void StartDefendFormation(SBSectCityDefenceSimpleInfo p1, bool p2, UITaskBase p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
@@ -39,29 +39,29 @@ public static class SBSectFormationUIUtility
 		TeamCampSceneTask.StopTask();
 		CaveRaidSceneTask.StopTask();
 		XuanYuanSwordMainSceneTask.StopTask();
-		ConfigDataSelfBuildSectCityInfo configDataSelfBuildSectCityInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectCityInfo(_1.Id);
+		ConfigDataSelfBuildSectCityInfo configDataSelfBuildSectCityInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectCityInfo(p1.Id);
 		int battleSceneId = configDataSelfBuildSectCityInfo.BattleSceneId;
-		Action action = () =>
+		Action p4 = () =>
 		{
-			_1.Stop();
+			p3.Stop();
 			BattleActorInfoManager.CreateBattleActorInfoManager();
 			Singleton<BattleSceneManager>.Instance.Start(battleSceneId, SceneType.SBSect, () =>
 			{
-				SBSectFormationUITask.StartUITask(_1, _1, null, () =>
+				SBSectFormationUITask.StartUITask(p1, p2, null, () =>
 				{
 					LoadingUITask.StopLoadingUITask();
 				});
 			});
 		};
-		LoadingUITask.StartLoadingUITask(LoadingType.Normal, action);
+		LoadingUITask.StartLoadingUITask(LoadingType.Normal, p4);
 	}
 
-	public static bool CheckIsLockedFormationCharId(int _1, int _1)
+	public static bool CheckIsLockedFormationCharId(int p1, int p2)
 	{
-		int num = GameStaticVar.gamePlayer._0024YDe(_1);
+		int num = GameStaticVar.gamePlayer._0024hfe(p2);
 		if (num > 0)
 		{
-			return num != _1;
+			return num != p1;
 		}
 		return false;
 	}

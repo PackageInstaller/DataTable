@@ -47,14 +47,14 @@ public class UnRealSea3DBLZCSceneCameraManager
 
 	private bool IsSwitchingCamera => m_cameraStatus != CameraStatus.none;
 
-	public void Init(GameObject _1)
+	public void Init(GameObject p1)
 	{
-		if (null == _1)
+		if (null == p1)
 		{
 			return;
 		}
-		Transform transform = ((null != _1) ? _1.transform.Find("SceneCameraRoot") : null);
-		Transform transform2 = ((null != _1) ? _1.transform.Find("LevelCameraRoot") : null);
+		Transform transform = ((null != p1) ? p1.transform.Find("SceneCameraRoot") : null);
+		Transform transform2 = ((null != p1) ? p1.transform.Find("LevelCameraRoot") : null);
 		if (null != transform)
 		{
 			m_orbitCamera = new OrbitCamera(transform.gameObject);
@@ -77,81 +77,81 @@ public class UnRealSea3DBLZCSceneCameraManager
 		m_currCamera = m_orbitCamera;
 	}
 
-	public void OrbitSetting(OrbitCameraMoveMode _1, float _1)
+	public void OrbitSetting(OrbitCameraMoveMode p1, float p2)
 	{
-		m_orbitCamera.OrbitSetting(_1, _1);
+		m_orbitCamera.OrbitSetting(p1, p2);
 	}
 
-	public void CameraStatusSetting(CameraStatus _1, CameraStatus? _1, Action<CameraStatus, bool> _1)
+	public void CameraStatusSetting(CameraStatus p1, CameraStatus? p2, Action<CameraStatus, bool> p3)
 	{
 		CameraStatus cameraStatus = m_cameraStatus;
-		bool flag = !_1.HasValue || _1.Value == m_cameraStatus;
+		bool flag = !p2.HasValue || p2.Value == m_cameraStatus;
 		if (flag)
 		{
-			m_cameraStatus = _1;
+			m_cameraStatus = p1;
 		}
-		_1?.Invoke(cameraStatus, flag);
+		p3?.Invoke(cameraStatus, flag);
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (m_currCamera != null && m_cameraStatus != CameraStatus.fixForFunc)
 		{
-			m_currCamera.Tick(_1);
+			m_currCamera.Tick(p1);
 		}
 		m_corutine.Tick();
 	}
 
-	public void OrbitFaceTarget(GameObject _1, Action<bool> _1 = null)
+	public void OrbitFaceTarget(GameObject p1, Action<bool> p2 = null)
 	{
 		if (m_currCamera != m_orbitCamera || IsSwitchingCamera)
 		{
-			_1?.Invoke(obj: false);
+			p2?.Invoke(obj: false);
 			return;
 		}
 		m_cameraStatus = CameraStatus.facingTarget;
 		if (null != m_focusCameraLookatGroup)
 		{
-			m_focusCameraLookatGroup.m_Targets[m_focusCameraLookatGroup.m_Targets.Length - 1].target = _1.transform;
+			m_focusCameraLookatGroup.m_Targets[m_focusCameraLookatGroup.m_Targets.Length - 1].target = p1.transform;
 		}
-		m_orbitCamera.OrbitCameraFaceTarget(_1, () =>
+		m_orbitCamera.OrbitCameraFaceTarget(p1, () =>
 		{
 			m_cameraStatus = CameraStatus.none;
-			SwitchCamera(CameraMode.focus, _1);
+			SwitchCamera(CameraMode.focus, p2);
 		});
 	}
 
-	public void OrbitToTarget(GameObject _1, Action<bool> _1 = null)
+	public void OrbitToTarget(GameObject p1, Action<bool> p2 = null)
 	{
 		if (m_currCamera != m_orbitCamera || IsSwitchingCamera)
 		{
-			_1?.Invoke(obj: false);
+			p2?.Invoke(obj: false);
 			return;
 		}
-		m_onOrbitFocusEnd = _1;
+		m_onOrbitFocusEnd = p2;
 		m_cameraStatus = CameraStatus.facingTarget;
-		m_orbitCamera.OrbitCameraFaceTarget(_1, () =>
+		m_orbitCamera.OrbitCameraFaceTarget(p1, () =>
 		{
-			OnOrbitFocusEnd(true, true);
+			OnOrbitFocusEnd(p1: true, p2: true);
 		});
 	}
 
-	public void SwitchCamera(CameraMode _1, Action<bool> _1)
+	public void SwitchCamera(CameraMode p1, Action<bool> p2)
 	{
-		m_onOrbitFocusEnd = _1;
+		m_onOrbitFocusEnd = p2;
 		if (IsSwitchingCamera)
 		{
-			OnOrbitFocusEnd(false, false);
+			OnOrbitFocusEnd(p1: false, p2: false);
 			return;
 		}
 		ManualCamera manualCamera = m_orbitCamera;
-		if (_1 == CameraMode.focus)
+		if (p1 == CameraMode.focus)
 		{
 			manualCamera = m_focusCamera;
 		}
 		if (m_currCamera == manualCamera)
 		{
-			OnOrbitFocusEnd(true, true);
+			OnOrbitFocusEnd(p1: true, p2: true);
 			return;
 		}
 		m_cameraStatus = CameraStatus.cameraBlending;
@@ -178,10 +178,10 @@ public class UnRealSea3DBLZCSceneCameraManager
 			}
 			yield return null;
 		}
-		OnOrbitFocusEnd(true, true);
+		OnOrbitFocusEnd(p1: true, p2: true);
 	}
 
-	private void EventOnTouchEnded(Vector2 _1)
+	private void EventOnTouchEnded(Vector2 p1)
 	{
 		if (IsSwitchingCamera || m_currCamera != m_focusCamera)
 		{
@@ -201,16 +201,16 @@ public class UnRealSea3DBLZCSceneCameraManager
 		}
 	}
 
-	private void OnOrbitFocusEnd(bool _1, bool _1)
+	private void OnOrbitFocusEnd(bool p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
 			m_cameraStatus = CameraStatus.none;
 		}
 		Action<bool> onOrbitFocusEnd = m_onOrbitFocusEnd;
 		m_onOrbitFocusEnd = null;
-		onOrbitFocusEnd?.Invoke(_1);
-		if (_1)
+		onOrbitFocusEnd?.Invoke(p1);
+		if (p1)
 		{
 			m_currCamera.UpdateCameraNoise();
 		}

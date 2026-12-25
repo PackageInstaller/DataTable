@@ -4,116 +4,116 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompAction4FaBao : BattleActorCompAction, IBattleActorCompAction, IBattleActorComp, ICommonActorComp, IBattleActorAction
 {
-	public BattleActorCompAction4FaBao(IBattleActorCharCompOwner _1)
-		: base(_1)
+	public BattleActorCompAction4FaBao(IBattleActorCharCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public new bool _0024KjC()
+	public new bool _0024GkC()
 	{
 		return false;
 	}
 
-	public new bool _0024mjC()
+	public new bool _0024ikC()
 	{
 		return true;
 	}
 
-	public new bool _0024MjC()
+	public new bool _0024IkC()
 	{
 		return false;
 	}
 
-	public new bool _0024zGC(bool _1 = true)
+	public new bool _0024vHC(bool p1 = true)
 	{
 		return true;
 	}
 
-	public new bool _0024njC()
+	public new bool _0024jkC()
 	{
 		return false;
 	}
 
-	public new bool _0024NjC()
+	public new bool _0024JkC()
 	{
 		return true;
 	}
 
-	public new void _0024pjC()
+	public new void _0024lkC()
 	{
 	}
 
-	public new void _0024rjC(bool _1 = true)
+	public new void _0024nkC(bool p1 = true)
 	{
 	}
 
-	public new void _0024RjC()
+	public new void _0024PkC()
 	{
 	}
 
-	public new void _0024sjC(bool _1)
+	public new void _0024qkC(bool p1)
 	{
 	}
 
-	public new bool _0024SjC()
-	{
-		return false;
-	}
-
-	public new bool _0024tjC()
+	public new bool _0024QkC()
 	{
 		return false;
 	}
 
-	public new void _0024TjC()
+	public new bool _0024rkC()
+	{
+		return false;
+	}
+
+	public new void _0024RkC()
 	{
 	}
 
-	public override void _0024yQC(int _1)
+	public override void _0024WRC(int p1)
 	{
 		if (m_owner is BattleActorFaBao battleActorFaBao)
 		{
-			battleActorFaBao._0024GFC()?._0024SuC(_1);
+			battleActorFaBao._0024cGC()?._0024tvC(p1);
 		}
 	}
 
-	public new void _0024UQC(bool _1 = false, BattleActorBase _1 = null)
+	public new void _0024tRC(bool p1 = false, BattleActorBase p2 = null)
 	{
 	}
 
-	public new void _0024vQC(bool _1 = false, BattleActorBase _1 = null)
+	public new void _0024TRC(bool p1 = false, BattleActorBase p2 = null)
 	{
 	}
 
-	public new void _0024VQC(int _1, bool _1 = false)
+	public new void _0024uRC(int p1, bool p2 = false)
 	{
 	}
 
-	public new void _0024XQC(int _1, IEnumerable<int> _1)
+	public new void _0024wRC(int p1, IEnumerable<int> p2)
 	{
 	}
 
-	public new void _0024WQC(int _1, IEnumerable<int> _1, ActorBufBase _1)
+	public new void _0024vRC(int p1, IEnumerable<int> p2, ActorBufBase p3)
 	{
 	}
 
-	public new void _0024xQC(int _1)
+	public new void _0024VRC(int p1)
 	{
 	}
 
-	public new void _0024wQC(int _1)
+	public new void _0024URC(int p1)
 	{
 	}
 
-	public new void _0024brC()
+	public new void _0024ZRC()
 	{
 	}
 
-	public override void _0024erC(string _1 = "")
+	public override void _0024CsC(string p1 = "")
 	{
 	}
 
-	public new void _0024drC()
+	public new void _0024BsC()
 	{
 	}
 }

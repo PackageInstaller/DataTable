@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class GamePlotLieZhuanUITask(string _1) : UITask(typeof(GamePlotLieZhuanUITask).Name)
+public sealed class GamePlotLieZhuanUITask(string p1) : UITask(typeof(GamePlotLieZhuanUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -32,15 +32,15 @@ public sealed class GamePlotLieZhuanUITask(string _1) : UITask(typeof(GamePlotLi
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GamePlotLieZhuanUITask StartUITask(UIIntent _1)
+	public static GamePlotLieZhuanUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "GamePlotLieZhuanUITask");
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as GamePlotLieZhuanUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, "GamePlotLieZhuanUITask");
+		return UIManager.Instance.StartUITask(p2, p2: true) as GamePlotLieZhuanUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -53,9 +53,9 @@ public sealed class GamePlotLieZhuanUITask(string _1) : UITask(typeof(GamePlotLi
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()

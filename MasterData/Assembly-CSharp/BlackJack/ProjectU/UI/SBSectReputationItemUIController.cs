@@ -48,27 +48,27 @@ public class SBSectReputationItemUIController : ScrollItemBaseUIController
 		m_pool.Setup(m_rewardPrefab.gameObject, m_rewardParent.gameObject);
 	}
 
-	public void UpdateView(ConfigDataSBSectReputationInfo _1)
+	public void UpdateView(ConfigDataSBSectReputationInfo p1)
 	{
-		Config = _1;
+		Config = p1;
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || Config == null)
 		{
 			return;
 		}
-		int num = projectUPlayerContext.GamePlayer._0024UDe();
-		bool flag = _1.Level <= num;
-		bool flag2 = SBSectHomeUIUtil.CanGetReputationLevelReward(_1);
+		int num = projectUPlayerContext.GamePlayer._0024dfe();
+		bool flag = p1.Level <= num;
+		bool flag2 = SBSectHomeUIUtil.CanGetReputationLevelReward(p1);
 		m_stateCtrl.SetToUIStateExtra(flag ? "Already" : "Normal");
 		m_selectCtrl.SetToUIStateExtra(flag2 ? "Select" : "Normal");
-		SBSectHomeUIUtil.UpdateReputationIconInfo(m_levelParent, _1);
+		SBSectHomeUIUtil.UpdateReputationIconInfo(m_levelParent, p1);
 		m_tempList.Clear();
-		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(_1.Reward, m_tempList);
+		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(p1.Reward, m_tempList);
 		m_pool.Deactive();
-		int num2 = ((flag2 | flag) ? m_tempList.Count : (m_tempList.Count + ((_1.UnlockFunction.Count > 0) ? 1 : 0)));
+		int num2 = ((flag2 | flag) ? m_tempList.Count : (m_tempList.Count + ((p1.UnlockFunction.Count > 0) ? 1 : 0)));
 		for (int i = 0; i < num2; i++)
 		{
-			SBSectReputationItemRewardUIController sBSectReputationItemRewardUIController = m_pool.Allocate(out var _2);
-			if (_2)
+			SBSectReputationItemRewardUIController sBSectReputationItemRewardUIController = m_pool.Allocate(out var p2);
+			if (p2)
 			{
 				sBSectReputationItemRewardUIController.EventOnItemClick = OnRewardItemClick;
 			}
@@ -91,7 +91,7 @@ public class SBSectReputationItemUIController : ScrollItemBaseUIController
 		}
 	}
 
-	private void OnRewardItemClick(SBSectReputationItemRewardUIController _1)
+	private void OnRewardItemClick(SBSectReputationItemRewardUIController p1)
 	{
 		if (SBSectHomeUIUtil.CanGetReputationLevelReward(Config))
 		{
@@ -100,13 +100,13 @@ public class SBSectReputationItemUIController : ScrollItemBaseUIController
 				EventOnGetReward(Config);
 			}
 		}
-		else if (_1.RewardItem != null)
+		else if (p1.RewardItem != null)
 		{
-			CommonItemIconUIController.ShowDefaultItemClickDesc(_1.RewardItem.m_type, _1.RewardItem.m_itemId, _1.gameObject);
+			CommonItemIconUIController.ShowDefaultItemClickDesc(p1.RewardItem.m_type, p1.RewardItem.m_itemId, p1.gameObject);
 		}
 		else if (EventOnUnlockTip != null)
 		{
-			EventOnUnlockTip(Config, _1.gameObject);
+			EventOnUnlockTip(Config, p1.gameObject);
 		}
 	}
 }

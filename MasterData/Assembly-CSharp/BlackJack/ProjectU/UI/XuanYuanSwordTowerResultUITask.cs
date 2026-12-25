@@ -35,10 +35,10 @@ public class XuanYuanSwordTowerResultUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static XuanYuanSwordTowerResultUITask StartTask(UIIntent _1)
+	public static XuanYuanSwordTowerResultUITask StartTask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XuanYuanSwordTowerResultUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is XuanYuanSwordTowerResultUITask result))
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(XuanYuanSwordTowerResultUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p2, p2: true) is XuanYuanSwordTowerResultUITask result))
 		{
 			Debug.LogError("start XuanYuanSwordTowerResultUITask error! ");
 			return null;
@@ -48,8 +48,8 @@ public class XuanYuanSwordTowerResultUITask : UITask
 
 	public static XuanYuanSwordTowerResultUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(XuanYuanSwordTowerResultUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is XuanYuanSwordTowerResultUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(XuanYuanSwordTowerResultUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is XuanYuanSwordTowerResultUITask result))
 		{
 			Debug.LogError("start XuanYuanSwordTowerResultUITask error! ");
 			return null;
@@ -57,25 +57,25 @@ public class XuanYuanSwordTowerResultUITask : UITask
 		return result;
 	}
 
-	public XuanYuanSwordTowerResultUITask(string _1)
-		: base(_1)
+	public XuanYuanSwordTowerResultUITask(string p1)
+		: base(p1)
 	{
 		RegisterListener();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
 		XuanYuanSwordTowerClimbData.Instance.OpenedTowerResultUITask = true;
 	}

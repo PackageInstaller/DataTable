@@ -32,14 +32,14 @@ public class BattleResultBossChallengeChinaStyleUICtrl : BattleResultProcessUICo
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
 		m_canStart = true;
-		int num = _1.statInfo._0024NEb(GameStaticVar.gamePlayer._0024ojD());
+		int num = p1.statInfo._0024Tfb(GameStaticVar.gamePlayer._0024qkD());
 		m_damageText.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(num));
-		_1.GetIntParam("levelId", out var _2);
-		ConfigDataBossChallengeLevelInfo configDataBossChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeLevelInfo(_2);
-		int num2 = (int)((float)configDataBossChallengeLevelInfo.BaseScore + (float)(num * configDataBossChallengeLevelInfo.BaseScorePara) * 1f / 10000f);
-		m_finalScoreText.SetTextSafely(num2);
+		p1.GetIntParam("levelId", out var p2);
+		ConfigDataBossChallengeLevelInfo configDataBossChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeLevelInfo(p2);
+		int p3 = (int)((float)configDataBossChallengeLevelInfo.BaseScore + (float)(num * configDataBossChallengeLevelInfo.BaseScorePara) * 1f / 10000f);
+		m_finalScoreText.SetTextSafely(p3);
 	}
 }

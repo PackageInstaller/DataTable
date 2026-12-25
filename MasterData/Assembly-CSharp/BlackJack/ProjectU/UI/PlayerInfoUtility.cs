@@ -11,17 +11,17 @@ namespace BlackJack.ProjectU.UI;
 
 public static class PlayerInfoUtility
 {
-	public static void OnChgSetFrameFlag(PeakArenaFlag _1, Action _1)
+	public static void OnChgSetFrameFlag(PeakArenaFlag p1, Action p2)
 	{
-		PeakArenaFlagSetNetTask peakArenaFlagSetNetTask = new PeakArenaFlagSetNetTask(_1);
+		PeakArenaFlagSetNetTask peakArenaFlagSetNetTask = new PeakArenaFlagSetNetTask(p1);
 		peakArenaFlagSetNetTask.EventOnStop += (Task task) =>
 		{
 			PeakArenaFlagSetNetTask peakArenaFlagSetNetTask2 = task as PeakArenaFlagSetNetTask;
 			if (peakArenaFlagSetNetTask2.Result == 0)
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			}
 			else
@@ -32,17 +32,17 @@ public static class PlayerInfoUtility
 		peakArenaFlagSetNetTask.Start();
 	}
 
-	public static void OnChgClearFrameFlag(PeakArenaFlag _1, Action _1)
+	public static void OnChgClearFrameFlag(PeakArenaFlag p1, Action p2)
 	{
-		PeakArenaFlagClearNetTask peakArenaFlagClearNetTask = new PeakArenaFlagClearNetTask(_1);
+		PeakArenaFlagClearNetTask peakArenaFlagClearNetTask = new PeakArenaFlagClearNetTask(p1);
 		peakArenaFlagClearNetTask.EventOnStop += (Task task) =>
 		{
 			PeakArenaFlagClearNetTask peakArenaFlagClearNetTask2 = task as PeakArenaFlagClearNetTask;
 			if (peakArenaFlagClearNetTask2.Result == 0)
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			}
 			else
@@ -53,97 +53,97 @@ public static class PlayerInfoUtility
 		peakArenaFlagClearNetTask.Start();
 	}
 
-	public static bool IsNameplateInfoTimeLimit(int _1, ref DateTime _1, ref DateTime _1)
+	public static bool IsNameplateInfoTimeLimit(int p1, ref DateTime p2, ref DateTime p3)
 	{
-		ConfigDataNameplateInfo configDataNameplateInfo = ConfigDataLoader.Instance.GetConfigDataNameplateInfo(_1);
+		ConfigDataNameplateInfo configDataNameplateInfo = ConfigDataLoader.Instance.GetConfigDataNameplateInfo(p1);
 		if (configDataNameplateInfo == null)
 		{
 			return false;
 		}
 		if (configDataNameplateInfo.BindingSeasonInfo != null)
 		{
-			_1 = configDataNameplateInfo.BindingSeasonInfo.StartDate;
-			_1 = configDataNameplateInfo.BindingSeasonInfo.FinishDate;
+			p2 = configDataNameplateInfo.BindingSeasonInfo.StartDate;
+			p3 = configDataNameplateInfo.BindingSeasonInfo.FinishDate;
 			return true;
 		}
 		if (!string.IsNullOrEmpty(configDataNameplateInfo.StartTime))
 		{
-			_1 = configDataNameplateInfo.StartDateTime;
-			_1 = configDataNameplateInfo.EndDateTime;
+			p2 = configDataNameplateInfo.StartDateTime;
+			p3 = configDataNameplateInfo.EndDateTime;
 			return true;
 		}
 		return false;
 	}
 
-	public static void SaveHeadPortraitRedMark(PlayerInfoHeadIconPanelType _1)
+	public static void SaveHeadPortraitRedMark(PlayerInfoHeadIconPanelType p1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer == null)
 		{
 			return;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case PlayerInfoHeadIconPanelType.HeadPortrait:
 		{
-			IEnumerable<IStaticActor> enumerable = gamePlayer._0024QmD();
+			IEnumerable<IStaticActor> enumerable = gamePlayer._0024SnD();
 			List<int> list = new List<int>();
 			foreach (IStaticActor item in enumerable)
 			{
-				list.Add(item._0024MIC());
+				list.Add(item._0024IJC());
 			}
-			gamePlayer._0024bZd(GameFunctionType.GameFunctionType_Pet, 1001);
-			gamePlayer._0024AZd(GameFunctionType.GameFunctionType_Pet, 1001, list);
+			gamePlayer._0024dAD(GameFunctionType.GameFunctionType_Pet, 1001);
+			gamePlayer._0024CAD(GameFunctionType.GameFunctionType_Pet, 1001, list);
 			break;
 		}
 		case PlayerInfoHeadIconPanelType.HeadPortraitCustom:
 		{
-			List<int> _2 = null;
-			GetUnlockCustomHeadIds(ref _2);
-			gamePlayer._0024bZd(GameFunctionType.GameFunctionType_Pet, 1002);
-			gamePlayer._0024AZd(GameFunctionType.GameFunctionType_Pet, 1002, _2);
+			List<int> p2 = null;
+			GetUnlockCustomHeadIds(ref p2);
+			gamePlayer._0024dAD(GameFunctionType.GameFunctionType_Pet, 1002);
+			gamePlayer._0024CAD(GameFunctionType.GameFunctionType_Pet, 1002, p2);
 			break;
 		}
 		}
 	}
 
-	public static bool IsHeadPortratNew(int _1)
+	public static bool IsHeadPortratNew(int p1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer == null)
 		{
 			return false;
 		}
-		if (gamePlayer._0024BZd(GameFunctionType.GameFunctionType_Pet, 1001, out var _2) && _2.Contains(_1))
+		if (gamePlayer._0024DAD(GameFunctionType.GameFunctionType_Pet, 1001, out var p2) && p2.Contains(p1))
 		{
 			return false;
 		}
-		if (gamePlayer._0024BZd(GameFunctionType.GameFunctionType_Pet, 1002, out _2) && _2.Contains(_1))
+		if (gamePlayer._0024DAD(GameFunctionType.GameFunctionType_Pet, 1002, out p2) && p2.Contains(p1))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static void GetUnlockCustomHeadIds(ref List<int> _1)
+	public static void GetUnlockCustomHeadIds(ref List<int> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = new List<int>();
+			p1 = new List<int>();
 		}
-		_1.Clear();
+		p1.Clear();
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer == null)
 		{
 			return;
 		}
-		IEnumerable<int> enumerable = gamePlayer._0024CJD();
+		IEnumerable<int> enumerable = gamePlayer._0024EKD();
 		Dictionary<int, ConfigDataCharacterBaseInfo> allConfigDataCharacterBaseInfo = ConfigDataLoader.Instance.GetAllConfigDataCharacterBaseInfo();
 		foreach (int item in enumerable)
 		{
 			if (!allConfigDataCharacterBaseInfo.ContainsKey(item))
 			{
-				_1.Add(item);
+				p1.Add(item);
 			}
 		}
 	}

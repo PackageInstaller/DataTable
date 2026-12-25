@@ -6,50 +6,50 @@ namespace BlackJack.ProjectU.Common;
 
 public static class GuildExtensions
 {
-	public static DateTime _0024JIb(this ConfigDataGuildExpeditionInfo _1, DateTime _1)
+	public static DateTime _0024Pjb(this ConfigDataGuildExpeditionInfo p1, DateTime p2)
 	{
-		DateTime initialTimeInOneDay = TimeCaculate.GetInitialTimeInOneDay(_1);
-		return Convert.ToDateTime($"{initialTimeInOneDay:yyyy-MM-dd} {_1.FightStartTime}");
+		DateTime initialTimeInOneDay = TimeCaculate.GetInitialTimeInOneDay(p2);
+		return Convert.ToDateTime($"{initialTimeInOneDay:yyyy-MM-dd} {p1.FightStartTime}");
 	}
 
-	public static DateTime _0024kIb(this ConfigDataGuildExpeditionInfo _1, DateTime _1)
+	public static DateTime _0024qjb(this ConfigDataGuildExpeditionInfo p1, DateTime p2)
 	{
-		DateTime initialTimeInOneDay = TimeCaculate.GetInitialTimeInOneDay(_1);
-		return Convert.ToDateTime($"{initialTimeInOneDay:yyyy-MM-dd} {_1.FightEndTime}");
+		DateTime initialTimeInOneDay = TimeCaculate.GetInitialTimeInOneDay(p2);
+		return Convert.ToDateTime($"{initialTimeInOneDay:yyyy-MM-dd} {p1.FightEndTime}");
 	}
 
-	public static DateTime _0024KIb(this ConfigDataGuildExpeditionInfo _1, DateTime _1)
+	public static DateTime _0024Qjb(this ConfigDataGuildExpeditionInfo p1, DateTime p2)
 	{
-		DateTime initialTimeInOneDay = TimeCaculate.GetInitialTimeInOneDay(_1);
-		return Convert.ToDateTime($"{initialTimeInOneDay:yyyy-MM-dd} {_1.RewardStartTime}");
+		DateTime initialTimeInOneDay = TimeCaculate.GetInitialTimeInOneDay(p2);
+		return Convert.ToDateTime($"{initialTimeInOneDay:yyyy-MM-dd} {p1.RewardStartTime}");
 	}
 
-	public static DateTime _0024lIb(this ConfigDataGuildActivityScheduleInfo _1, DateTime _1)
+	public static DateTime _0024rjb(this ConfigDataGuildActivityScheduleInfo p1, DateTime p2)
 	{
-		int weekStartDay = _1.WeekStartDay;
-		weekStartDay = ((_1.WeekStartDay != 0) ? (_1.WeekStartDay - 1) : 6);
+		int weekStartDay = p1.WeekStartDay;
+		weekStartDay = ((p1.WeekStartDay != 0) ? (p1.WeekStartDay - 1) : 6);
 		if (weekStartDay < 0)
 		{
 			weekStartDay = 0;
 		}
-		DateTime dateTime = _1.StartOfWeek(DayOfWeek.Monday).AddDays(weekStartDay);
-		return Convert.ToDateTime($"{dateTime:yyyy-MM-dd} {_1.StartTime}");
+		DateTime dateTime = p2.StartOfWeek(DayOfWeek.Monday).AddDays(weekStartDay);
+		return Convert.ToDateTime($"{dateTime:yyyy-MM-dd} {p1.StartTime}");
 	}
 
-	public static DateTime _0024LIb(this ConfigDataGuildActivityScheduleInfo _1, DateTime _1)
+	public static DateTime _0024Rjb(this ConfigDataGuildActivityScheduleInfo p1, DateTime p2)
 	{
-		return Convert.ToDateTime($"{_1._0024lIb(_1).AddDays(_1.EndDay):yyyy-MM-dd} {_1.EndTime}");
+		return Convert.ToDateTime($"{p1._0024rjb(p2).AddDays(p1.EndDay):yyyy-MM-dd} {p1.EndTime}");
 	}
 
-	public static DateTime _0024mIb(this ConfigDataGuildMissionScheduleInfo _1, DateTime _1)
+	public static DateTime _0024sjb(this ConfigDataGuildMissionScheduleInfo p1, DateTime p2)
 	{
-		int weekStartDay = _1.WeekStartDay;
-		weekStartDay = ((_1.WeekStartDay != 0) ? (_1.WeekStartDay - 1) : 6);
+		int weekStartDay = p1.WeekStartDay;
+		weekStartDay = ((p1.WeekStartDay != 0) ? (p1.WeekStartDay - 1) : 6);
 		if (weekStartDay < 0)
 		{
 			weekStartDay = 0;
 		}
-		DateTime dateTime = _1.StartOfWeek(DayOfWeek.Monday).AddDays(weekStartDay);
-		return Convert.ToDateTime($"{dateTime:yyyy-MM-dd} {_1.StartTime}");
+		DateTime dateTime = p2.StartOfWeek(DayOfWeek.Monday).AddDays(weekStartDay);
+		return Convert.ToDateTime($"{dateTime:yyyy-MM-dd} {p1.StartTime}");
 	}
 }

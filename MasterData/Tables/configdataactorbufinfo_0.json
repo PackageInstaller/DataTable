@@ -1062,7 +1062,7 @@
     "Visible": "BuffShowType_Normal",
     "IconBackgroundType": "IconBackgroundType_Other",
     "NameDescStrKey": "ST:235147",
-    "BuffDescStrKey": "ST:235236"
+    "BuffDescStrKey": "ST:276376"
   },
   {
     "ID": 600000105,
@@ -1079,7 +1079,7 @@
     "Visible": "BuffShowType_Normal",
     "IconBackgroundType": "IconBackgroundType_Other",
     "NameDescStrKey": "ST:237683",
-    "BuffDescStrKey": "ST:237684"
+    "BuffDescStrKey": "ST:276377"
   },
   {
     "ID": 600000106,
@@ -1096,7 +1096,7 @@
     "Visible": "BuffShowType_Normal",
     "IconBackgroundType": "IconBackgroundType_Other",
     "NameDescStrKey": "ST:260011",
-    "BuffDescStrKey": "ST:259693"
+    "BuffDescStrKey": "ST:276378"
   },
   {
     "ID": 624000010,
@@ -3581,6 +3581,22 @@
     "BuffDescStrKey": "ST:266459"
   },
   {
+    "ID": 700000160,
+    "LifeTime": -1,
+    "FuncType": "BufFuncType_Immune",
+    "FuncParams": [
+      701
+    ],
+    "ReplaceRule": "ReplaceRule_Refresh",
+    "LevelMax": 1,
+    "LevelPropertiesMulti": 10000,
+    "Categories": [
+      "BufCategory_None"
+    ],
+    "CanBePreventDisperse": true,
+    "TriggerBehaviorType": "TriggerBehaviorType_None"
+  },
+  {
     "ID": 700000200,
     "LifeTime": -1,
     "FuncType": "BufFuncType_Immune",
@@ -3605,7 +3621,11 @@
       37
     ],
     "_FightLogicFlags": [
+      "FightLogicFlag_ImmuneDamageAfterAttackCountEachTurn",
       "FightLogicFlag_IngoreFogGrid"
+    ],
+    "FightLogicFlagParams": [
+      30
     ],
     "SubType": 251,
     "Priority": 99,
@@ -3623,7 +3643,7 @@
       "BufCategory_JiangLingImmune"
     ],
     "NameDescStrKey": "ST:75009",
-    "BuffDescStrKey": "ST:270426"
+    "BuffDescStrKey": "ST:276940"
   },
   {
     "ID": 700000202,
@@ -3717,7 +3737,11 @@
       40
     ],
     "_FightLogicFlags": [
+      "FightLogicFlag_ImmuneDamageAfterAttackCountEachTurn",
       "FightLogicFlag_IngoreFogGrid"
+    ],
+    "FightLogicFlagParams": [
+      30
     ],
     "ReplaceRule": "ReplaceRule_Refresh",
     "LevelMax": 1,
@@ -3887,6 +3911,13 @@
       37,
       310
     ],
+    "_FightLogicFlags": [
+      "FightLogicFlag_ImmuneDamageAfterAttackCountEachTurn",
+      "FightLogicFlag_IngoreFogGrid"
+    ],
+    "FightLogicFlagParams": [
+      30
+    ],
     "SubType": 251,
     "Priority": 2,
     "LevelMax": 1,
@@ -3901,7 +3932,7 @@
     "IconBackgroundType": "IconBackgroundType_Other",
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Buf01_ABS/Buff_boss3.png@Buff_boss3",
     "NameDescStrKey": "ST:241377",
-    "BuffDescStrKey": "ST:270427"
+    "BuffDescStrKey": "ST:276931"
   },
   {
     "ID": 700000216,
@@ -4232,28 +4263,5 @@
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Buf_ABS/Buff_1028.png@Buff_1028",
     "NameDescStrKey": "ST:241",
     "BuffDescStrKey": "ST:64257"
-  },
-  {
-    "ID": 700000301,
-    "LifeTime": 2,
-    "FuncType": "BufFuncType_CooperateDefend",
-    "FuncParams": [
-      2,
-      8
-    ],
-    "ReplaceRule": "ReplaceRule_TimeRemain",
-    "SubType": 1212,
-    "LevelMax": 1,
-    "LevelPropertiesMulti": 10000,
-    "Categories": [
-      "BufCategory_AdvancedGuard"
-    ],
-    "CanBePreventDisperse": true,
-    "TriggerBehaviorType": "TriggerBehaviorType_None",
-    "Visible": "BuffShowType_Normal",
-    "IconBackgroundType": "IconBackgroundType_Other",
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Buf_ABS/Buff_1028.png@Buff_1028",
-    "NameDescStrKey": "ST:241",
-    "BuffDescStrKey": "ST:64258"
   }
 ]

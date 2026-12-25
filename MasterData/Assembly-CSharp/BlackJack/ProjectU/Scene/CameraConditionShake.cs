@@ -52,28 +52,28 @@ public class CameraConditionShake : MonoBehaviour
 		}
 	}
 
-	protected bool IsConditionTrue(CameraConditionData _1)
+	protected bool IsConditionTrue(CameraConditionData p1)
 	{
-		switch (_1.ConditionType)
+		switch (p1.ConditionType)
 		{
 		case ENCameraConditionType.DollyPathGreater:
 			if (null != m_dolly)
 			{
-				return m_dolly.m_PathPosition >= _1.FloatValue;
+				return m_dolly.m_PathPosition >= p1.FloatValue;
 			}
 			return false;
 		case ENCameraConditionType.WorldYLower:
-			return m_cameraTransform.position.y <= _1.FloatValue;
+			return m_cameraTransform.position.y <= p1.FloatValue;
 		default:
 			return false;
 		}
 	}
 
-	private CameraConditionShakeData GetShakeData(bool _1)
+	private CameraConditionShakeData GetShakeData(bool p1)
 	{
 		foreach (CameraConditionShakeData conditionShakeData in ConditionShakeDatas)
 		{
-			if (conditionShakeData.IsConditionMatch == _1)
+			if (conditionShakeData.IsConditionMatch == p1)
 			{
 				return conditionShakeData;
 			}
@@ -81,10 +81,10 @@ public class CameraConditionShake : MonoBehaviour
 		return null;
 	}
 
-	protected CinemachineBasicMultiChannelPerlin UpdateNoise(bool _1)
+	protected CinemachineBasicMultiChannelPerlin UpdateNoise(bool p1)
 	{
 		CinemachineBasicMultiChannelPerlin cinemachineBasicMultiChannelPerlin = m_virtualCamera.GetCinemachineComponent<CinemachineBasicMultiChannelPerlin>();
-		if ((null == cinemachineBasicMultiChannelPerlin) & _1)
+		if ((null == cinemachineBasicMultiChannelPerlin) & p1)
 		{
 			cinemachineBasicMultiChannelPerlin = m_virtualCamera.AddCinemachineComponent<CinemachineBasicMultiChannelPerlin>();
 		}

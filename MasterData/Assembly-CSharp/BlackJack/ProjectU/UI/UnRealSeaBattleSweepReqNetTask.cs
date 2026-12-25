@@ -17,10 +17,10 @@ public class UnRealSeaBattleSweepReqNetTask : NetWorkTaskBase
 
 	public List<BagItem> Reward { get; private set; }
 
-	public UnRealSeaBattleSweepReqNetTask(int _1, ConfigDataUnrealSeaLevelInfo _1)
+	public UnRealSeaBattleSweepReqNetTask(int p1, ConfigDataUnrealSeaLevelInfo p2)
 	{
-		m_activityId = _1;
-		mCfgBattlesec = _1;
+		m_activityId = p1;
+		mCfgBattlesec = p2;
 		m_autoRetry = false;
 	}
 
@@ -39,14 +39,14 @@ public class UnRealSeaBattleSweepReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnUnrealSeaBattleSweepAck(int _1, int _1, List<BagItem> _1)
+	private void OnUnrealSeaBattleSweepAck(int p1, int p2, List<BagItem> p3)
 	{
 		Stop();
-		Result = _1;
-		Reward = _1;
+		Result = p1;
+		Reward = p3;
 		if (EventOnUnrealSeaDlgRecRewardAck != null)
 		{
-			EventOnUnrealSeaDlgRecRewardAck(_1, _1, _1);
+			EventOnUnrealSeaDlgRecRewardAck(p1, p2, p3);
 		}
 	}
 

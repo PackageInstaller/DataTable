@@ -6,10 +6,10 @@ public class HeroPieceLockNetTask : NetWorkTaskBase<HeroPieceLockNetTask>
 
 	private bool m_bLock;
 
-	public HeroPieceLockNetTask(int _1, bool _1)
+	public HeroPieceLockNetTask(int p1, bool p2)
 	{
-		m_heroPieceId = _1;
-		m_bLock = _1;
+		m_heroPieceId = p1;
+		m_bLock = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,9 +29,9 @@ public class HeroPieceLockNetTask : NetWorkTaskBase<HeroPieceLockNetTask>
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -36,22 +36,22 @@ public class FlopGameUICutInUIController : UIControllerBase
 	[AutoBind("./Root/NameGroup/PropertyImage/FireImage", AutoBindAttribute.InitState.NotInit, false)]
 	private Image m_fireImage;
 
-	public void Show(ConfigDataTearlessGateFaBaoFacultyInfo _1, Action _1 = null)
+	public void Show(ConfigDataTearlessGateFaBaoFacultyInfo p1, Action p2 = null)
 	{
-		m_faBaoConf = _1;
-		m_panelState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_faBaoConf = p1;
+		m_panelState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
-		m_text.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		m_fireImage.SetActiveSafely(_1: false);
+		m_text.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		m_fireImage.SetActiveSafely(p2: false);
 		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_faBaoConf.ActorSign);
 		if (configDataActorSignInfo != null && m_faBaoConf.ActorSign != ActorSign.ActorSign_None)
 		{
-			m_fireImage.SetActiveSafely(_1: true);
+			m_fireImage.SetActiveSafely(p2: true);
 			m_fireImage.sprite = AssetUtility.GetSprite(configDataActorSignInfo.SmallRectIconPath);
 			UIUtility.SetWeakComp(m_fireImage.gameObject);
 		}

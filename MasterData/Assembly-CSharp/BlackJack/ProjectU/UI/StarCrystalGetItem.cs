@@ -37,11 +37,11 @@ public sealed class StarCrystalGetItem : UIControllerBase
 		ItemGetApproachUITask.StartUITask(m_itemCfg.ItemType, m_itemCfg.ID, null);
 	}
 
-	public void ShowItem(ConfigDataItemInfo _1)
+	public void ShowItem(ConfigDataItemInfo p1)
 	{
-		m_itemCfg = _1;
-		m_txtItemName.text = ConfigDataUtils._0024MGb(m_itemCfg.ItemNameStrKey);
-		m_txtItemDesc.text = ConfigDataUtils._0024MGb(m_itemCfg.ItemDescStrKey);
+		m_itemCfg = p1;
+		m_txtItemName.text = ConfigDataUtils._0024Shb(m_itemCfg.ItemNameStrKey);
+		m_txtItemDesc.text = ConfigDataUtils._0024Shb(m_itemCfg.ItemDescStrKey);
 		Transform transform = ((m_goItemRoot.transform.childCount > 0) ? m_goItemRoot.transform.GetChild(0) : null);
 		CommonItemIconUIController commonItemIconUIController = null;
 		if (transform != null)
@@ -57,7 +57,7 @@ public sealed class StarCrystalGetItem : UIControllerBase
 		}
 		if (commonItemIconUIController != null)
 		{
-			commonItemIconUIController.SetItemInfo(_1);
+			commonItemIconUIController.SetItemInfo(p1);
 		}
 	}
 }

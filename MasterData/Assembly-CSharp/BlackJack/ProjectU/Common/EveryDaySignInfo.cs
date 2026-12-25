@@ -14,9 +14,9 @@ public class EveryDaySignInfo
 		m_signedDays = 0;
 	}
 
-	public EveryDaySignInfo(DateTime _1, int _1)
+	public EveryDaySignInfo(DateTime p1, int p2)
 	{
-		m_signedDateTime = _1;
-		m_signedDays = _1;
+		m_signedDateTime = p1;
+		m_signedDays = p2;
 	}
 }

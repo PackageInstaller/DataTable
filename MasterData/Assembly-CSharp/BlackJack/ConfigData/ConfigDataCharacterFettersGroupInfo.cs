@@ -83,7 +83,7 @@ public sealed class ConfigDataCharacterFettersGroupInfo : IMessage<ConfigDataCha
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -98,7 +98,7 @@ public sealed class ConfigDataCharacterFettersGroupInfo : IMessage<ConfigDataCha
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string GroupPoetryStrKey
@@ -113,7 +113,7 @@ public sealed class ConfigDataCharacterFettersGroupInfo : IMessage<ConfigDataCha
 		}
 	}
 
-	public string GroupPoetry => ConfigDataUtils._0024MGb(GroupPoetryStrKey);
+	public string GroupPoetry => ConfigDataUtils._0024Shb(GroupPoetryStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterFettersGroupInfo()
@@ -121,16 +121,16 @@ public sealed class ConfigDataCharacterFettersGroupInfo : IMessage<ConfigDataCha
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterFettersGroupInfo(ConfigDataCharacterFettersGroupInfo _1)
+	public ConfigDataCharacterFettersGroupInfo(ConfigDataCharacterFettersGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Characters_ = _1.Characters_.Clone();
-		ConditionInfo_ = _1.ConditionInfo_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		GroupPoetryStrKey_ = _1.GroupPoetryStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Characters_ = p1.Characters_.Clone();
+		ConditionInfo_ = p1.ConditionInfo_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		GroupPoetryStrKey_ = p1.GroupPoetryStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -140,47 +140,47 @@ public sealed class ConfigDataCharacterFettersGroupInfo : IMessage<ConfigDataCha
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterFettersGroupInfo);
+		return Equals(p1 as ConfigDataCharacterFettersGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterFettersGroupInfo _1)
+	public bool Equals(ConfigDataCharacterFettersGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Characters_.Equals(_1.Characters_))
+		if (!Characters_.Equals(p1.Characters_))
 		{
 			return false;
 		}
-		if (!ConditionInfo_.Equals(_1.ConditionInfo_))
+		if (!ConditionInfo_.Equals(p1.ConditionInfo_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (GroupPoetryStrKey != _1.GroupPoetryStrKey)
+		if (GroupPoetryStrKey != p1.GroupPoetryStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -219,33 +219,33 @@ public sealed class ConfigDataCharacterFettersGroupInfo : IMessage<ConfigDataCha
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Characters_.WriteTo(_1, _repeated_Characters_codec);
-		ConditionInfo_.WriteTo(_1, _repeated_ConditionInfo_codec);
+		Characters_.WriteTo(p1, _repeated_Characters_codec);
+		ConditionInfo_.WriteTo(p1, _repeated_ConditionInfo_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(DescStrKey);
 		}
 		if (GroupPoetryStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(GroupPoetryStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(GroupPoetryStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -279,20 +279,20 @@ public sealed class ConfigDataCharacterFettersGroupInfo : IMessage<ConfigDataCha
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterFettersGroupInfo _1)
+	public void MergeFrom(ConfigDataCharacterFettersGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Characters_ == CommonFields.DefaultInts)
 		{
 			Characters_ = CommonFields.TempInts;
-			Characters_.Add(_1.Characters_);
+			Characters_.Add(p1.Characters_);
 			if (Characters_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -304,12 +304,12 @@ public sealed class ConfigDataCharacterFettersGroupInfo : IMessage<ConfigDataCha
 		}
 		else
 		{
-			Characters_.Add(_1.Characters_);
+			Characters_.Add(p1.Characters_);
 		}
 		if (ConditionInfo_ == CommonFields.DefaultFettersConditionInfos)
 		{
 			ConditionInfo_ = CommonFields.TempFettersConditionInfos;
-			ConditionInfo_.Add(_1.ConditionInfo_);
+			ConditionInfo_.Add(p1.ConditionInfo_);
 			if (ConditionInfo_.Count != 0)
 			{
 				CommonFields.TempFettersConditionInfos = new RepeatedField<FettersConditionInfo>();
@@ -321,43 +321,43 @@ public sealed class ConfigDataCharacterFettersGroupInfo : IMessage<ConfigDataCha
 		}
 		else
 		{
-			ConditionInfo_.Add(_1.ConditionInfo_);
+			ConditionInfo_.Add(p1.ConditionInfo_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.GroupPoetryStrKey.Length != 0)
+		if (p1.GroupPoetryStrKey.Length != 0)
 		{
-			GroupPoetryStrKey = _1.GroupPoetryStrKey;
+			GroupPoetryStrKey = p1.GroupPoetryStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (Characters_ == CommonFields.DefaultInts)
 				{
 					Characters_ = CommonFields.TempInts;
-					Characters_.AddEntriesFrom(_1, _repeated_Characters_codec);
+					Characters_.AddEntriesFrom(p1, _repeated_Characters_codec);
 					if (Characters_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -369,14 +369,14 @@ public sealed class ConfigDataCharacterFettersGroupInfo : IMessage<ConfigDataCha
 				}
 				else
 				{
-					Characters_.AddEntriesFrom(_1, _repeated_Characters_codec);
+					Characters_.AddEntriesFrom(p1, _repeated_Characters_codec);
 				}
 				break;
 			case 34u:
 				if (ConditionInfo_ == CommonFields.DefaultFettersConditionInfos)
 				{
 					ConditionInfo_ = CommonFields.TempFettersConditionInfos;
-					ConditionInfo_.AddEntriesFrom(_1, _repeated_ConditionInfo_codec);
+					ConditionInfo_.AddEntriesFrom(p1, _repeated_ConditionInfo_codec);
 					if (ConditionInfo_.Count != 0)
 					{
 						CommonFields.TempFettersConditionInfos = new RepeatedField<FettersConditionInfo>();
@@ -388,17 +388,17 @@ public sealed class ConfigDataCharacterFettersGroupInfo : IMessage<ConfigDataCha
 				}
 				else
 				{
-					ConditionInfo_.AddEntriesFrom(_1, _repeated_ConditionInfo_codec);
+					ConditionInfo_.AddEntriesFrom(p1, _repeated_ConditionInfo_codec);
 				}
 				break;
 			case 42u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				GroupPoetryStrKey = string.Intern(_1.ReadString());
+				GroupPoetryStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -81,7 +81,7 @@ public class YunShanMapHeroController : YunShanMap2DNavAgentController
 		}
 	}
 
-	public void StartMove(Vector2 _1)
+	public void StartMove(Vector2 p1)
 	{
 		if (m_isRunning)
 		{
@@ -90,15 +90,15 @@ public class YunShanMapHeroController : YunShanMap2DNavAgentController
 				m_navMeshAgent.isStopped = true;
 			}
 			m_isManualMoving = true;
-			m_moveSpeed = _1;
+			m_moveSpeed = p1;
 			UpdateActorAnim();
 		}
 	}
 
-	internal void SetPosition(Vector3 _1)
+	internal void SetPosition(Vector3 p1)
 	{
 		m_navMeshAgent.enabled = false;
-		m_navMeshAgent.transform.position = _1;
+		m_navMeshAgent.transform.position = p1;
 		m_navMeshAgent.enabled = true;
 	}
 

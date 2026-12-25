@@ -136,44 +136,44 @@ public class GDTribulationSPCharacterUIController : UIControllerBase
 				m_3cSkillItemList.Add(gDTribulationSPCharacterSkillItemUIController);
 			}
 		}
-		m_skillObj.SetActiveSafely(_1: false);
+		m_skillObj.SetActiveSafely(p2: false);
 		if (m_treasureDescText is UnderscoreLinkText)
 		{
 			((UnderscoreLinkText)m_treasureDescText).OnLinkClick.AddListener(OnContentLinkTextClick);
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1, GDTribulationSPCharInfo _1)
+	public void UpdatePanel(int p1, GDTribulationSPCharInfo p2)
 	{
-		m_spCharInfo = _1;
-		StaticActor staticActor = GameStaticVar.gamePlayer._0024jUD(_1, m_spCharInfo.CharId) as StaticActor;
+		m_spCharInfo = p2;
+		StaticActor staticActor = GameStaticVar.gamePlayer._0024lVD(p1, m_spCharInfo.CharId) as StaticActor;
 		UpdateCharacterInfo(staticActor);
-		UpdateEnergyAndSpInfo(_1, staticActor);
-		UpdateSkillInfo(_1, staticActor);
+		UpdateEnergyAndSpInfo(p1, staticActor);
+		UpdateSkillInfo(p1, staticActor);
 		UpdateTreasureInfo();
-		m_chuanGongObj.SetActiveSafely(staticActor._0024oLD() == StaticActorSourceFromType.ESKongFu);
+		m_chuanGongObj.SetActiveSafely(staticActor._0024qMD() == StaticActorSourceFromType.ESKongFu);
 	}
 
-	public void ShowEnergyUpgradeEffect(int _1, int _1)
+	public void ShowEnergyUpgradeEffect(int p1, int p2)
 	{
 		int num = 0;
 		foreach (GameObject child in m_energyRoot.GetChildren())
 		{
-			if (num >= _1 && num < _1)
+			if (num >= p1 && num < p2)
 			{
-				child.SetActiveSafely(_1: true);
+				child.SetActiveSafely(p2: true);
 				Transform transform = child.transform.Find("EffectGroup1");
 				if (transform != null)
 				{
 					ParticleSystem component = transform.GetComponent<ParticleSystem>();
 					if (component != null)
 					{
-						component.SetActiveSafely(_1: true);
+						component.SetActiveSafely(p2: true);
 						component.Play(withChildren: true);
 					}
 				}
@@ -182,24 +182,24 @@ public class GDTribulationSPCharacterUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateCharacterInfo(StaticActor _1)
+	private void UpdateCharacterInfo(StaticActor p1)
 	{
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_spCharInfo.CharId);
-		int num = configDataCharacterInfo.CharacterShowId;
-		if (_1 != null)
+		int p2 = configDataCharacterInfo.CharacterShowId;
+		if (p1 != null)
 		{
-			num = _1._0024NIC();
+			p2 = p1._0024JJC();
 		}
-		m_heroWrap.SetActor(num, EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
+		m_heroWrap.SetActor(p2, EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
 		m_heroWrap.SetNormalColor();
 		m_heroWrap.Stop(0f);
-		m_heroWrap.SetParticleActive(_1: true);
+		m_heroWrap.SetParticleActive(p1: true);
 		int characterShowId = configDataCharacterInfo.CharacterShowId;
-		characterShowId = _1?._0024NIC() ?? characterShowId;
+		characterShowId = p1?._0024JJC() ?? characterShowId;
 		m_dialogUICtrl.InitDialog(characterShowId, CharacterDialogUIController.DialogShowState.All, m_heroWrap);
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_namePanelCtrl.ShowCharacter(_1);
+			m_namePanelCtrl.ShowCharacter(p1);
 		}
 		else
 		{
@@ -207,17 +207,17 @@ public class GDTribulationSPCharacterUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateEnergyAndSpInfo(int _1, StaticActor _1)
+	private void UpdateEnergyAndSpInfo(int p1, StaticActor p2)
 	{
-		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
-		Sprite spItemSprite = GDTribulationMainUtil.GetSpItemSprite(_1);
+		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1);
+		Sprite spItemSprite = GDTribulationMainUtil.GetSpItemSprite(p1);
 		m_spImage1.sprite = spItemSprite;
 		m_spImage2.sprite = spItemSprite;
 		m_spImage3.sprite = spItemSprite;
-		m_spCountText.SetTextSafely(GDTribulationSpUtil.GetSpCount(_1));
-		m_usedSpCountText.SetTextSafely(GDTribulationSpUtil.GetSPCharacterCostPoint(_1, m_spCharInfo.CharId));
+		m_spCountText.SetTextSafely(GDTribulationSpUtil.GetSpCount(p1));
+		m_usedSpCountText.SetTextSafely(GDTribulationSpUtil.GetSPCharacterCostPoint(p1, m_spCharInfo.CharId));
 		int num = configDataGDTribulationEntryInfo?.SPCharSetupCfg.SkillPointUpConsumes.Count ?? 0;
-		int num2 = _1?._0024RhC() ?? 5;
+		int num2 = p2?._0024NiC() ?? 5;
 		int num3 = m_energyRoot.GetChildren().Count();
 		bool flag = m_spCharInfo.UpInnerCosts < num && configDataGDTribulationEntryInfo != null && num2 + m_spCharInfo.UpInnerCosts < num3;
 		m_energyBuyButton.SetActiveSafely(flag);
@@ -230,42 +230,41 @@ public class GDTribulationSPCharacterUIController : UIControllerBase
 		{
 			if (num4 < num2 + m_spCharInfo.UpInnerCosts)
 			{
-				child.SetActiveSafely(_1: true);
+				child.SetActiveSafely(p2: true);
 				Transform transform = child.transform.Find("EffectGroup1");
 				if (transform != null)
 				{
-					transform.SetActiveSafely(_1: false);
+					transform.SetActiveSafely(p2: false);
 				}
 			}
 			else
 			{
-				child.SetActiveSafely(_1: false);
+				child.SetActiveSafely(p2: false);
 			}
 			num4++;
 		}
 	}
 
-	private void UpdateSkillInfo(int _1, StaticActor _1)
+	private void UpdateSkillInfo(int p1, StaticActor p2)
 	{
-		int num = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1)?.SPCharSetupCfg.Study3CNeedSp ?? 0;
+		int p3 = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1)?.SPCharSetupCfg.Study3CNeedSp ?? 0;
 		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(m_spCharInfo.CharId);
 		foreach (GDTribulationSPCharacterSkillItemUIController item in m_3cSkillItemList)
 		{
-			item.SetActiveSafely(_1: false);
+			item.SetActiveSafely(p2: false);
 		}
-		int num2 = 0;
+		int num = 0;
 		foreach (int arcaneSkill in configDataInnerForceCharacterInfo.ArcaneSkills)
 		{
 			ConfigDataInnerForceArcaneSkillInfo configDataInnerForceArcaneSkillInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceArcaneSkillInfo(m_spCharInfo.CharId, arcaneSkill);
-			if (num2 < m_3cSkillItemList.Count)
+			if (num < m_3cSkillItemList.Count)
 			{
-				GDTribulationSPCharacterSkillItemUIController gDTribulationSPCharacterSkillItemUIController = m_3cSkillItemList.get_Item(num2);
-				gDTribulationSPCharacterSkillItemUIController.SetActiveSafely(_1: true);
+				GDTribulationSPCharacterSkillItemUIController gDTribulationSPCharacterSkillItemUIController = m_3cSkillItemList.get_Item(num);
+				gDTribulationSPCharacterSkillItemUIController.SetActiveSafely(p2: true);
 				int skill = configDataInnerForceArcaneSkillInfo.Skill2;
-				bool flag = (_1 != null && (_1._0024MhC().Contains(skill) || _1._0024QhC().Contains(skill))) || m_spCharInfo.Study3CActiveSkillIds.Contains(skill) || m_spCharInfo.Study3CPassiveSkillIds.Contains(skill);
-				gDTribulationSPCharacterSkillItemUIController.UpdateItem(_1, skill, SBSectMechanismUIUtil.GetSkillType(skill), flag, num);
+				gDTribulationSPCharacterSkillItemUIController.UpdateItem(p4: (p2 != null && (p2._0024IiC().Contains(skill) || p2._0024MiC().Contains(skill))) || m_spCharInfo.Study3CActiveSkillIds.Contains(skill) || m_spCharInfo.Study3CPassiveSkillIds.Contains(skill), p1: p1, p2: skill, p3: SBSectMechanismUIUtil.GetSkillType(skill), p5: p3);
 			}
-			num2++;
+			num++;
 		}
 	}
 
@@ -288,30 +287,30 @@ public class GDTribulationSPCharacterUIController : UIControllerBase
 		}
 	}
 
-	private void OnSkillItemClick(int _1, SkillTypeEnum _1)
+	private void OnSkillItemClick(int p1, SkillTypeEnum p2)
 	{
 		if (EventOnSkillItemClick != null)
 		{
-			EventOnSkillItemClick(_1, _1);
+			EventOnSkillItemClick(p1, p2);
 		}
 	}
 
-	private void OnSkillBuyButtonClick(int _1, SkillTypeEnum _1)
+	private void OnSkillBuyButtonClick(int p1, SkillTypeEnum p2)
 	{
 		if (EventOnSkillBuyButtonClick != null)
 		{
-			EventOnSkillBuyButtonClick(_1, _1);
+			EventOnSkillBuyButtonClick(p1, p2);
 		}
 	}
 
-	private void OnActorClick(FlatActorWrap _1)
+	private void OnActorClick(FlatActorWrap p1)
 	{
 		m_dialogUICtrl.IsRight = false;
 		m_dialogUICtrl.PlayOneRandomPerformance();
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		UIUtility.OnContentLinkTextClick(_1, _1, m_treasureDescText.gameObject);
+		UIUtility.OnContentLinkTextClick(p1, p2, m_treasureDescText.gameObject);
 	}
 }

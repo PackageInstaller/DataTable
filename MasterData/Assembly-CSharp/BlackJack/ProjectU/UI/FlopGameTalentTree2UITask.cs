@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalentTree2UITask).Name)
+public class FlopGameTalentTree2UITask(string p1) : UITask(typeof(FlopGameTalentTree2UITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -74,20 +74,20 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FlopGameTalentTree2UITask StartUITask(UIIntent _1)
+	public static FlopGameTalentTree2UITask StartUITask(UIIntent p1)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_YunShan, out _2))
+		int p2 = 0;
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_YunShan, out p2))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_YunShan);
 			return null;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_YunShan, _1: false))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_YunShan, p2: false))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FlopGameTalentTree2UITask).Name);
-		FlopGameTalentTree2UITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as FlopGameTalentTree2UITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(FlopGameTalentTree2UITask).Name);
+		FlopGameTalentTree2UITask obj = UIManager.Instance.StartUITask(p3, p2: true) as FlopGameTalentTree2UITask;
 		if (obj == null)
 		{
 			Debug.LogError("start FlopGameTalentTree2UITask failed.");
@@ -101,22 +101,22 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 		RegisterModesDefine("Main", "Main", "Level", "Mission", "Gain");
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -193,10 +193,10 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_currMode = "Main";
-			m_curLevel = GameStaticVar.gamePlayer._0024Kce();
+			m_curLevel = GameStaticVar.gamePlayer._0024Mde();
 			m_levelList.Clear();
 			m_levelList.AddRange(ConfigDataLoader.Instance.GetAllConfigDataTearlessGateFaBaoFacultyTotalLevelEffectInfo().Keys);
-			m_levelList.Sort((int num3, int num2) => num2 - num3);
+			m_levelList.Sort((int p1, int p2) => p2 - p1);
 			m_curLevelId = (m_levelList.Any() ? m_levelList.Last() : 0);
 			foreach (int level in m_levelList)
 			{
@@ -229,7 +229,7 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 				ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(missionId);
 				if (configDataMissionInfo != null)
 				{
-					if (GameStaticVar.gamePlayer._0024mxD(missionId) != null)
+					if (GameStaticVar.gamePlayer._0024oyD(missionId) != null)
 					{
 						list.Add(configDataMissionInfo);
 					}
@@ -239,8 +239,8 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 					}
 				}
 			}
-			list.Sort((ConfigDataMissionInfo configDataMissionInfo3, ConfigDataMissionInfo configDataMissionInfo2) => configDataMissionInfo2.SortId - configDataMissionInfo3.SortId);
-			list2.Sort((ConfigDataMissionInfo configDataMissionInfo3, ConfigDataMissionInfo configDataMissionInfo2) => configDataMissionInfo2.SortId - configDataMissionInfo3.SortId);
+			list.Sort((ConfigDataMissionInfo p1, ConfigDataMissionInfo p2) => p2.SortId - p1.SortId);
+			list2.Sort((ConfigDataMissionInfo p1, ConfigDataMissionInfo p2) => p2.SortId - p1.SortId);
 			foreach (ConfigDataMissionInfo item in list2)
 			{
 				m_missionList.Add(item.ID);
@@ -259,7 +259,7 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 			}
 			m_gainList.Clear();
 			m_curGainId = 0;
-			int num = GameStaticVar.gamePlayer._0024WsD(m_curFaBaoId)._0024sNC();
+			int num = GameStaticVar.gamePlayer._0024YtD(m_curFaBaoId)._0024QOC();
 			foreach (ConfigDataTearlessGateFaBaoLevelEffectInfo value in ConfigDataLoader.Instance.GetAllConfigDataTearlessGateFaBaoLevelEffectInfo().Values)
 			{
 				if (value.FaBaoId == m_curFaBaoId)
@@ -267,7 +267,7 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 					m_gainList.Add(value.ID);
 				}
 			}
-			m_gainList.Sort((int num3, int num2) => num2 - num3);
+			m_gainList.Sort((int p1, int p2) => p2 - p1);
 			foreach (int gain in m_gainList)
 			{
 				ConfigDataTearlessGateFaBaoLevelEffectInfo configDataTearlessGateFaBaoLevelEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoLevelEffectInfo(gain);
@@ -315,7 +315,7 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true, m_currMode));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true, m_currMode));
 		}
 		else if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ChangeMode))
 		{
@@ -327,7 +327,7 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("FlopGameTalentTree2UITask.OnBackButtonClick");
 		if (m_currMode != "Main")
@@ -336,81 +336,81 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 			return;
 		}
 		m_mainCtrl.CloseAllPanel();
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("FlopGameTalentTree2UITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_TearlessGateTalent2);
 	}
 
-	private void OnMissionButtonClick(UIControllerBase _1)
+	private void OnMissionButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("FlopGameTalentTree2UITask.OnMissionButtonClick");
 		SwitchMode("Mission");
 	}
 
-	private void OnGainButtonClick(UIControllerBase _1)
+	private void OnGainButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("FlopGameTalentTree2UITask.OnMissionButtonClick");
 		SwitchMode("Gain");
 	}
 
-	private void OnCenterButtonClick(UIControllerBase _1)
+	private void OnCenterButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("FlopGameTalentTree2UITask.OnMissionButtonClick");
 		SwitchMode("Level");
 	}
 
-	private void OnFaBaoButtonClick(int _1)
+	private void OnFaBaoButtonClick(int p1)
 	{
 		Debug.Log("FlopGameTalentTree2UITask.OnFaBaoButtonClick");
-		if (!m_faBaoIdList.Contains(_1))
+		if (!m_faBaoIdList.Contains(p1))
 		{
-			Debug.Log("FlopGameTalentTree2UITask.OnFaBaoButtonClick not contain faBaoId : {0}", _1);
+			Debug.Log("FlopGameTalentTree2UITask.OnFaBaoButtonClick not contain faBaoId : {0}", p1);
 		}
-		m_curFaBaoId = _1;
-		SelectFaBao(_1);
+		m_curFaBaoId = p1;
+		SelectFaBao(p1);
 		SwitchMode("Mission");
 	}
 
-	private void OnFaBaoListItemClick(int _1)
+	private void OnFaBaoListItemClick(int p1)
 	{
 		Debug.Log("FlopGameTalentTree2UITask.OnFaBaoListItemClick");
-		if (!m_currPipeLineCtx.m_isRuning && m_curFaBaoId != _1)
+		if (!m_currPipeLineCtx.m_isRuning && m_curFaBaoId != p1)
 		{
-			m_curFaBaoId = _1;
-			SelectFaBao(_1);
+			m_curFaBaoId = p1;
+			SelectFaBao(p1);
 			EnablePipelineStateMask(PipeLineStateMaskType.RefreshCurMode);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnLevelRewardClick(int _1, GameObject _1)
+	private void OnLevelRewardClick(int p1, GameObject p2)
 	{
 		Debug.Log("FlopGameTalentTree2UITask.OnLevelRewardClick");
-		int totalLevelRewardDropId = FlopGameTalentTree2Util.GetTotalLevelRewardDropId(_1);
+		int totalLevelRewardDropId = FlopGameTalentTree2Util.GetTotalLevelRewardDropId(p1);
 		if (totalLevelRewardDropId == 0)
 		{
 			return;
 		}
-		if (m_curLevel < _1)
+		if (m_curLevel < p1)
 		{
 			List<ItemInfo> list = new List<ItemInfo>();
 			UIUtility.AddItemInfoToListByDropGroup(totalLevelRewardDropId, list);
 			ItemInfo itemInfo = ((list != null && list.Count > 0) ? list.get_Item(0) : null);
 			if (itemInfo != null)
 			{
-				CommonItemIconUIController.ShowDefaultItemClickDesc(itemInfo.ItemType, itemInfo.ItemId, _1);
+				CommonItemIconUIController.ShowDefaultItemClickDesc(itemInfo.ItemType, itemInfo.ItemId, p2);
 			}
 			return;
 		}
-		ProcessRewardReceiveNetTask processRewardReceiveNetTask = new ProcessRewardReceiveNetTask(FlopGameTalentTree2Util.GetTotalLevelProgressRewardId(_1), _1);
+		ProcessRewardReceiveNetTask processRewardReceiveNetTask = new ProcessRewardReceiveNetTask(FlopGameTalentTree2Util.GetTotalLevelProgressRewardId(p1), p1);
 		processRewardReceiveNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is ProcessRewardReceiveNetTask processRewardReceiveNetTask2))
@@ -426,12 +426,12 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 		processRewardReceiveNetTask.Start();
 	}
 
-	private void OnShiLianButtonClick(UIControllerBase _1)
+	private void OnShiLianButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("FlopGameTalentTree2UITask.OnShiLianButtonClick");
-		int _2 = 0;
-		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_TearlessGateTalent2, 0, out _2);
-		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(_2);
+		int p2 = 0;
+		GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_TearlessGateTalent2, 0, out p2);
+		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(p2);
 		if (configDataFaBaoInfo == null)
 		{
 			configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo((m_faBaoIdList.Count > 0) ? m_faBaoIdList.get_Item(0) : 0);
@@ -442,7 +442,7 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 		}
 	}
 
-	private void OnFaBaoTaskButtonClick(UIControllerBase _1)
+	private void OnFaBaoTaskButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("FlopGameTalentTree2UITask.OnFaBaoTaskButtonClick");
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_FaBao))
@@ -461,28 +461,28 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 
 	private bool IsCurFaBaoUnlock()
 	{
-		return GameStaticVar.gamePlayer._0024WsD(m_curFaBaoId)?._0024SNC() ?? false;
+		return GameStaticVar.gamePlayer._0024YtD(m_curFaBaoId)?._0024rOC() ?? false;
 	}
 
-	private void SelectFaBao(int _1)
+	private void SelectFaBao(int p1)
 	{
-		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_TearlessGateTalent2, 0);
-		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_TearlessGateTalent2, 0, _1);
+		GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_TearlessGateTalent2, 0);
+		GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_TearlessGateTalent2, 0, p1);
 	}
 
-	private void SwitchMode(string _1, bool _1 = false)
+	private void SwitchMode(string p1, bool p2 = false)
 	{
-		if (!(m_currMode == _1) || _1)
+		if (!(m_currMode == p1) || p2)
 		{
 			EnablePipelineStateMask(PipeLineStateMaskType.ChangeMode);
-			m_currMode = _1;
+			m_currMode = p1;
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()
@@ -493,13 +493,13 @@ public class FlopGameTalentTree2UITask(string _1) : UITask(typeof(FlopGameTalent
 	{
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

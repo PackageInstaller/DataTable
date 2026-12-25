@@ -24,11 +24,11 @@ public class FestivalWordItemBaseUIController : UIControllerBase
 
 	public bool IsShow { get; set; }
 
-	public void ShowItem(bool _1, int _1, int _1)
+	public void ShowItem(bool p1, int p2, int p3)
 	{
-		m_isGet = _1;
-		m_wordId = _1;
-		m_count = _1;
+		m_isGet = p1;
+		m_wordId = p2;
+		m_count = p3;
 		IsShow = true;
 		ShowInternal();
 	}
@@ -36,7 +36,7 @@ public class FestivalWordItemBaseUIController : UIControllerBase
 	public virtual void Hide()
 	{
 		IsShow = false;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	protected override void OnBindFiledsCompleted()

@@ -7,54 +7,54 @@ namespace BlackJack.ProjectU.Common;
 
 public static class GMConfigDataReloadUtility
 {
-	private static bool _0024FXA;
+	private static bool _0024byA;
 
-	public static void _0024ZNb(Action _1)
+	public static void _0024FOb(Action p1)
 	{
-		if (!_0024aob(_1: false))
+		if (!_0024gOb(p1: false))
 		{
 			return;
 		}
 		MessageBox.Show("确定要重新加载全部策划配置？\n请停留在营地主界面，重载期间不要切换界面。", () =>
 		{
-			if (_0024aob(_1: true))
+			if (_0024gOb(p1: true))
 			{
-				_0024bob(_1);
+				_0024hOb(p1);
 			}
 		}, null);
 	}
 
-	private static bool _0024aob(bool _1)
+	private static bool _0024gOb(bool p1)
 	{
 		TipWindowUITask.ShowTipWindow("非Editor环境不支持该操作");
 		return false;
 	}
 
-	private static bool _0024Aob(bool _1)
+	private static bool _0024GOb(bool p1)
 	{
 		if (UIUtility.CheckUILayerIsTop("WorldMapUI"))
 		{
 			return true;
 		}
-		if (_1)
+		if (p1)
 		{
 			return UIUtility.CheckUILayerIsTop("MessageBoxUILayer");
 		}
 		return false;
 	}
 
-	private static void _0024bob(Action _1)
+	private static void _0024hOb(Action p1)
 	{
 		if (!(GameManager.Instance is ProjectUGameManager projectUGameManager))
 		{
 			TipWindowUITask.ShowTipWindow("当前GameManager不支持重新加载配置");
 			return;
 		}
-		_0024FXA = true;
+		_0024byA = true;
 		TipWindowUITask.ShowTipWindow("开始生成配置资源");
-		if (!_0024Bob())
+		if (!_0024HOb())
 		{
-			_0024FXA = false;
+			_0024byA = false;
 			TipWindowUITask.ShowTipWindow("配置资源生成失败，请查看日志");
 			return;
 		}
@@ -62,24 +62,24 @@ public static class GMConfigDataReloadUtility
 		if (!projectUGameManager.ReloadConfigDataForGM((bool flag) =>
 		{
 			callbackCalled = true;
-			_0024FXA = false;
+			_0024byA = false;
 			TipWindowUITask.ShowTipWindow(flag ? "配置重新加载成功" : "配置重新加载失败，请查看日志");
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
-		}, out var _2))
+		}, out var p2))
 		{
-			_0024FXA = false;
+			_0024byA = false;
 			TipWindowUITask.ShowTipWindow("配置重新加载启动失败，请查看日志");
 		}
 		else if (!callbackCalled)
 		{
-			TipWindowUITask.ShowTipWindow($"开始重新加载配置，共{_2}个初始化资源");
+			TipWindowUITask.ShowTipWindow($"开始重新加载配置，共{p2}个初始化资源");
 		}
 	}
 
-	private static bool _0024Bob()
+	private static bool _0024HOb()
 	{
 		Debug.LogWarning("ConfigDataBuilder.GenerateConfigDataAsset() is only available in Unity Editor.");
 		return false;

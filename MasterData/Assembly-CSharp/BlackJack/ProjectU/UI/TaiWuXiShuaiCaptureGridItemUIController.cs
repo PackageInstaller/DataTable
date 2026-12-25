@@ -102,85 +102,85 @@ public sealed class TaiWuXiShuaiCaptureGridItemUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void SetIcon(string _1)
+	public void SetIcon(string p1)
 	{
-		m_iconImage.sprite = (string.IsNullOrEmpty(_1) ? null : AssetUtility.GetSprite(_1));
+		m_iconImage.sprite = (string.IsNullOrEmpty(p1) ? null : AssetUtility.GetSprite(p1));
 	}
 
-	public void SetMapState(int _1)
+	public void SetMapState(int p1)
 	{
-		m_bgState.SetToUIStateExtra((_1 == 2) ? "MuDi" : "YangZhou");
+		m_bgState.SetToUIStateExtra((p1 == 2) ? "MuDi" : "YangZhou");
 	}
 
-	public void SetData(TaiWuXiShuaiCaptureGridInfo _1, bool _1, int _1, float _1, float _1, float _1, int _1)
+	public void SetData(TaiWuXiShuaiCaptureGridInfo p1, bool p2, int p3, float p4, float p5, float p6, int p7)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_gridIndex = _1.GridIndex;
+			m_gridIndex = p1.GridIndex;
 			m_resultMode = false;
-			m_cricketGrade = ((_1.CricketInfo == null) ? 1 : _1.CricketInfo.Grade);
-			if (_1.ColorRevealed && _1.CricketInfo != null)
+			m_cricketGrade = ((p1.CricketInfo == null) ? 1 : p1.CricketInfo.Grade);
+			if (p1.ColorRevealed && p1.CricketInfo != null)
 			{
 				SetRootState("GoodQuality1");
-				SetCricketColorState(_1.CricketInfo);
+				SetCricketColorState(p1.CricketInfo);
 			}
 			else
 			{
 				SetRootState("Calling");
 			}
-			RefreshCalling(_1, _1, _1, _1, _1, _1);
-			m_bestMarker.SetActiveSafely(_1.BestRevealed);
-			m_gmText.gameObject.SetActiveSafely(_1: false);
+			RefreshCalling(p2, p3, p4, p5, p6, p7);
+			m_bestMarker.SetActiveSafely(p1.BestRevealed);
+			m_gmText.gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void SetInputEnabled(bool _1)
+	public void SetInputEnabled(bool p1)
 	{
 		if (!m_resultMode)
 		{
-			m_button.interactable = _1;
+			m_button.interactable = p1;
 		}
 	}
 
-	public void ShowResult(TaiWuXiShuaiCricketInfo _1)
+	public void ShowResult(TaiWuXiShuaiCricketInfo p1)
 	{
 		StopCallingPerformance();
 		m_resultMode = true;
 		SetRootState("GoodQuality1");
-		m_callingRoot.SetActiveSafely(_1: false);
-		m_bestMarker.SetActiveSafely(_1: false);
-		m_button.interactable = _1 != null;
+		m_callingRoot.SetActiveSafely(p2: false);
+		m_bestMarker.SetActiveSafely(p2: false);
+		m_button.interactable = p1 != null;
 	}
 
-	private void SetCricketColorState(TaiWuXiShuaiCricketInfo _1)
+	private void SetCricketColorState(TaiWuXiShuaiCricketInfo p1)
 	{
-		int cricketColorType = (int)GetCricketColorType(_1);
+		int cricketColorType = (int)GetCricketColorType(p1);
 		if (cricketColorType > 0 && cricketColorType <= 9)
 		{
-			string text = cricketColorType.ToString();
-			m_qualityState.SetToUIStateExtra(text, false, false);
+			string p2 = cricketColorType.ToString();
+			m_qualityState.SetToUIStateExtra(p2, p2: false, p3: false);
 		}
 	}
 
-	private static TaiWuXiShuaiCricketColorType GetCricketColorType(TaiWuXiShuaiCricketInfo _1)
+	private static TaiWuXiShuaiCricketColorType GetCricketColorType(TaiWuXiShuaiCricketInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return TaiWuXiShuaiCricketColorType.TaiWuXiShuaiCricketColorType_All;
 		}
-		return _1.CricketType switch
+		return p1.CricketType switch
 		{
-			TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Normal => ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketNormalColorInfo(_1.ColorId)?.ColorType ?? TaiWuXiShuaiCricketColorType.TaiWuXiShuaiCricketColorType_All, 
-			TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_TrueColor => ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiTrueColorCricketInfo(_1.SpecialId)?.ColorType ?? TaiWuXiShuaiCricketColorType.TaiWuXiShuaiCricketColorType_All, 
-			TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Rare => ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiRareCricketInfo(_1.SpecialId)?.ColorType ?? TaiWuXiShuaiCricketColorType.TaiWuXiShuaiCricketColorType_All, 
+			TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Normal => ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketNormalColorInfo(p1.ColorId)?.ColorType ?? TaiWuXiShuaiCricketColorType.TaiWuXiShuaiCricketColorType_All, 
+			TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_TrueColor => ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiTrueColorCricketInfo(p1.SpecialId)?.ColorType ?? TaiWuXiShuaiCricketColorType.TaiWuXiShuaiCricketColorType_All, 
+			TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Rare => ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiRareCricketInfo(p1.SpecialId)?.ColorType ?? TaiWuXiShuaiCricketColorType.TaiWuXiShuaiCricketColorType_All, 
 			_ => TaiWuXiShuaiCricketColorType.TaiWuXiShuaiCricketColorType_All, 
 		};
 	}
 
-	private void RefreshCalling(bool _1, int _1, float _1, float _1, float _1, int _1)
+	private void RefreshCalling(bool p1, int p2, float p3, float p4, float p5, int p6)
 	{
-		m_callingRoot.SetActiveSafely(_1);
-		if (!_1)
+		m_callingRoot.SetActiveSafely(p1);
+		if (!p1)
 		{
 			if (HasCallingPerformance())
 			{
@@ -188,21 +188,21 @@ public sealed class TaiWuXiShuaiCaptureGridItemUIController : UIControllerBase
 			}
 			return;
 		}
-		RefreshCallingSound(_1, _1);
-		RefreshShake(_1, _1);
-		if (m_pulseIndex != _1 || m_waveSingLevel != _1)
+		RefreshCallingSound(p2, p3);
+		RefreshShake(p2, p6);
+		if (m_pulseIndex != p6 || m_waveSingLevel != p2)
 		{
-			m_pulseIndex = _1;
-			m_waveSingLevel = _1;
-			PlayCallingWave(_1, _1, _1);
+			m_pulseIndex = p6;
+			m_waveSingLevel = p2;
+			PlayCallingWave(p2, p4, p5);
 		}
 	}
 
-	private void PlayCallingWave(int _1, float _1, float _1)
+	private void PlayCallingWave(int p1, float p2, float p3)
 	{
-		bool flag = _1 >= 80;
-		float num = (0.2f + 0.8f * Mathf.Clamp01((float)_1 / 100f)) * (flag ? 1f : 0.5f);
-		float endValue = Mathf.Max(0.15f, num * _1) * 2.5f;
+		bool flag = p1 >= 80;
+		float num = (0.2f + 0.8f * Mathf.Clamp01((float)p1 / 100f)) * (flag ? 1f : 0.5f);
+		float endValue = Mathf.Max(0.15f, num * p2) * 2.5f;
 		float num2;
 		if (flag)
 		{
@@ -210,7 +210,7 @@ public sealed class TaiWuXiShuaiCaptureGridItemUIController : UIControllerBase
 		}
 		else
 		{
-			num2 = ((_1 > 0f) ? _1 : 1.2f);
+			num2 = ((p3 > 0f) ? p3 : 1.2f);
 		}
 		if (m_callingWaveSequence != null)
 		{
@@ -260,10 +260,10 @@ public sealed class TaiWuXiShuaiCaptureGridItemUIController : UIControllerBase
 		m_shakePulseIndex = -1;
 	}
 
-	private void RefreshCallingSound(int _1, float _1)
+	private void RefreshCallingSound(int p1, float p2)
 	{
-		AudioPlayUtility.SetRTPC("RTPC_EFT_TWHJ_Pitch", _1, gameObject);
-		AudioPlayUtility.SetRTPC("RTPC_EFT_TWHJ_Volume", TaiWuXiShuaiUIUtility.CalcTaiWuCricketCallingWwiseVolume(_1, m_cricketGrade), gameObject);
+		AudioPlayUtility.SetRTPC("RTPC_EFT_TWHJ_Pitch", p2, gameObject);
+		AudioPlayUtility.SetRTPC("RTPC_EFT_TWHJ_Volume", TaiWuXiShuaiUIUtility.CalcTaiWuCricketCallingWwiseVolume(p1, m_cricketGrade), gameObject);
 		if (!m_isCallingSoundPlaying)
 		{
 			AudioPlayUtility.Play3DSound("EFT_Scene_LianDong_TWHJ_QuanChang", gameObject);
@@ -271,18 +271,18 @@ public sealed class TaiWuXiShuaiCaptureGridItemUIController : UIControllerBase
 		}
 	}
 
-	private void RefreshShake(int _1, int _1)
+	private void RefreshShake(int p1, int p2)
 	{
-		if (m_iconRect == null || m_shakePulseIndex == _1)
+		if (m_iconRect == null || m_shakePulseIndex == p2)
 		{
 			return;
 		}
-		m_shakePulseIndex = _1;
-		int num = ((_1 >= 80) ? 40 : 20);
+		m_shakePulseIndex = p2;
+		int num = ((p1 >= 80) ? 40 : 20);
 		float z = (float)num + (float)(num * TaiWuXiShuaiUIUtility.GetCricketSingGradeParam(m_cricketGrade)) * 0.1f;
 		m_iconRect.DOKill();
 		m_iconRect.localRotation = Quaternion.identity;
-		m_iconRect.DOShakeRotation((_1 >= 80) ? 0.1f : 0.2f, new Vector3(0f, 0f, z)).OnComplete(() =>
+		m_iconRect.DOShakeRotation((p1 >= 80) ? 0.1f : 0.2f, new Vector3(0f, 0f, z)).OnComplete(() =>
 		{
 			if (m_iconRect != null)
 			{
@@ -291,12 +291,12 @@ public sealed class TaiWuXiShuaiCaptureGridItemUIController : UIControllerBase
 		});
 	}
 
-	private void StopCallingSound(int _1 = 120)
+	private void StopCallingSound(int p1 = 120)
 	{
 		if (m_isCallingSoundPlaying)
 		{
 			AudioPlayUtility.SetRTPC("RTPC_EFT_TWHJ_Volume", 0f, gameObject);
-			AudioPlayUtility.Stop3DSound("EFT_Scene_LianDong_TWHJ_QuanChang", gameObject, _1);
+			AudioPlayUtility.Stop3DSound("EFT_Scene_LianDong_TWHJ_QuanChang", gameObject, p1);
 			m_isCallingSoundPlaying = false;
 		}
 	}
@@ -310,12 +310,12 @@ public sealed class TaiWuXiShuaiCaptureGridItemUIController : UIControllerBase
 		return true;
 	}
 
-	private void SetRootState(string _1)
+	private void SetRootState(string p1)
 	{
-		if (!(m_rootStateName == _1))
+		if (!(m_rootStateName == p1))
 		{
-			m_rootStateName = _1;
-			m_rootState.SetToUIStateExtra(_1);
+			m_rootStateName = p1;
+			m_rootState.SetToUIStateExtra(p1);
 		}
 	}
 

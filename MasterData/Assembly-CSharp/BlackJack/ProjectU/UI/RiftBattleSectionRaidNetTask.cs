@@ -19,11 +19,11 @@ public sealed class RiftBattleSectionRaidNetTask : NetWorkTaskBase
 
 	public List<BagItem> NoviceSpeedRewards => m_noviceSpeedRewards;
 
-	public RiftBattleSectionRaidNetTask(int _1, int _1)
-		: base(10f, true, false)
+	public RiftBattleSectionRaidNetTask(int p1, int p2)
+		: base(10f, p2: true, p3: false)
 	{
-		m_sectionId = _1;
-		m_nums = _1;
+		m_sectionId = p1;
+		m_nums = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -44,13 +44,13 @@ public sealed class RiftBattleSectionRaidNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnRiftBattleSectionRaid(int _1, int _1, int _1, List<BagItem> _1, List<BagItem> _1)
+	private void OnRiftBattleSectionRaid(int p1, int p2, int p3, List<BagItem> p4, List<BagItem> p5)
 	{
-		Result = _1;
-		m_reward = _1;
-		m_noviceSpeedRewards = _1;
-		m_sectionId = _1;
-		m_nums = _1;
+		Result = p1;
+		m_reward = p4;
+		m_noviceSpeedRewards = p5;
+		m_sectionId = p2;
+		m_nums = p3;
 		Stop();
 	}
 

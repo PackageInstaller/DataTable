@@ -8,7 +8,7 @@ public interface IGamePlayerRaffleBase
 
 	Raffle GetRaffle();
 
-	IReadOnlyPinBallSlotMachine GetReadOnlyPinBallSlotMachineById(int _1);
+	IReadOnlyPinBallSlotMachine GetReadOnlyPinBallSlotMachineById(int p1);
 
-	bool CanDrawFromPinBallSlotMachine(int _1, int _1, int _1, out int _1);
+	bool CanDrawFromPinBallSlotMachine(int p1, int p2, int p3, out int p4);
 }

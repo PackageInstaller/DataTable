@@ -2,30 +2,30 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompFakeRider : BattleActorCompBase, IBattleActorCompRider, IBattleActorComp, ICommonActorComp, IBattleActorRider
 {
-	public BattleActorCompFakeRider(IBattleActorCompOwner _1)
-		: base(_1)
+	public BattleActorCompFakeRider(IBattleActorCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public bool _0024CkC()
+	public bool _0024alC()
 	{
 		return false;
 	}
 
-	public int _0024dkC()
+	public int _0024AlC()
 	{
 		return 0;
 	}
 
-	public void _0024PrC()
+	public void _0024osC()
 	{
 	}
 
-	public void _0024qrC(BattleActorChar _1)
+	public void _0024OsC(BattleActorChar p1)
 	{
 	}
 
-	public void _0024QrC()
+	public void _0024psC()
 	{
 	}
 }

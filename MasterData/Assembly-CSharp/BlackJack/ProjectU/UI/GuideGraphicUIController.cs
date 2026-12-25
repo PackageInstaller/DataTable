@@ -51,16 +51,16 @@ public class GuideGraphicUIController : UIControllerBase
 		m_closeBtn.onClick.AddListener(OnCloseBtnClicked);
 		m_preBtn.onClick.AddListener(OnPreBtnClicked);
 		m_nextBtn.onClick.AddListener(OnNextBtnClicked);
-		this.SetActiveSafely(_1: false);
+		this.SetActiveSafely(p2: false);
 		m_resGmBtn.onClick.AddListener(OnResGmButtonClick);
 	}
 
-	public void Show(List<int> _1)
+	public void Show(List<int> p1)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			ConfigDataUserGuideGraphicInfo configDataUserGuideGraphicInfo = ConfigDataLoader.Instance.GetConfigDataUserGuideGraphicInfo(_1.get_Item(i));
+			ConfigDataUserGuideGraphicInfo configDataUserGuideGraphicInfo = ConfigDataLoader.Instance.GetConfigDataUserGuideGraphicInfo(p1.get_Item(i));
 			if (configDataUserGuideGraphicInfo != null)
 			{
 				GameObject asset = AssetUtility.GetAsset<GameObject>(configDataUserGuideGraphicInfo.ResPath);
@@ -72,16 +72,16 @@ public class GuideGraphicUIController : UIControllerBase
 					gameObject.transform.localScale = Vector3.one;
 					gameObject.SetActive(value: false);
 					m_objList.Add(gameObject);
-					stringBuilder.Append(_1.get_Item(i));
+					stringBuilder.Append(p1.get_Item(i));
 					stringBuilder.Append(" ");
 				}
 			}
 		}
 		Debug.Log($"GuideGraphicUIController.Show Ids:{stringBuilder.ToString()}");
-		this.SetActiveSafely(_1: true);
+		this.SetActiveSafely(p2: true);
 		m_hasShowAll = false;
 		SetIndex(0);
-		m_mainStateCtrl.gameObject.SetActiveSafely(_1: true);
+		m_mainStateCtrl.gameObject.SetActiveSafely(p2: true);
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
@@ -93,12 +93,12 @@ public class GuideGraphicUIController : UIControllerBase
 			UnityEngine.Object.Destroy(m_objList.get_Item(i));
 		}
 		m_objList.Clear();
-		this.SetActiveSafely(_1: false);
+		this.SetActiveSafely(p2: false);
 	}
 
 	private void OnCloseBtnClicked()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, OnCloseAnimEnd);
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, OnCloseAnimEnd);
 	}
 
 	private void OnPreBtnClicked()
@@ -121,7 +121,7 @@ public class GuideGraphicUIController : UIControllerBase
 		SetIndex(num);
 	}
 
-	private void OnCloseAnimEnd(bool _1)
+	private void OnCloseAnimEnd(bool p1)
 	{
 		Hide();
 		if (actionOnEnd != null)
@@ -130,20 +130,20 @@ public class GuideGraphicUIController : UIControllerBase
 		}
 	}
 
-	private void SetIndex(int _1)
+	private void SetIndex(int p1)
 	{
-		m_preBtn.SetActiveSafely(_1 > 0);
-		m_nextBtn.SetActiveSafely(_1 < m_objList.Count - 1);
-		if (m_objList.Count == 0 || _1 == m_objList.Count - 1)
+		m_preBtn.SetActiveSafely(p1 > 0);
+		m_nextBtn.SetActiveSafely(p1 < m_objList.Count - 1);
+		if (m_objList.Count == 0 || p1 == m_objList.Count - 1)
 		{
 			m_hasShowAll = true;
 		}
 		m_closeBtn.SetActiveSafely(m_hasShowAll);
-		SetObjActive(m_index, _1: false);
-		m_index = _1;
-		SetObjActive(m_index, _1: true);
+		SetObjActive(m_index, p2: false);
+		m_index = p1;
+		SetObjActive(m_index, p2: true);
 		m_resGmBtn.SetActiveSafely(GMManager.Instance.IsOpen);
-		m_resGmTextRoot.SetActiveSafely(_1: false);
+		m_resGmTextRoot.SetActiveSafely(p2: false);
 	}
 
 	private void ResetIndex()
@@ -151,11 +151,11 @@ public class GuideGraphicUIController : UIControllerBase
 		SetIndex(-1);
 	}
 
-	private void SetObjActive(int _1, bool _1)
+	private void SetObjActive(int p1, bool p2)
 	{
-		if (_1 >= 0 && _1 < m_objList.Count)
+		if (p1 >= 0 && p1 < m_objList.Count)
 		{
-			m_objList.get_Item(_1).SetActiveSafely(_1);
+			m_objList.get_Item(p1).SetActiveSafely(p2);
 		}
 	}
 
@@ -163,7 +163,7 @@ public class GuideGraphicUIController : UIControllerBase
 	{
 		if (!GMManager.Instance.IsOpen)
 		{
-			m_resGmTextRoot.SetActiveSafely(_1: false);
+			m_resGmTextRoot.SetActiveSafely(p2: false);
 			return;
 		}
 		bool flag = !m_resGmTextRoot.activeSelf;

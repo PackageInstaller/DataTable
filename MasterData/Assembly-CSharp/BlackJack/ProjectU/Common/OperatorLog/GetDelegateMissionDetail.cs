@@ -11,16 +11,16 @@ public class GetDelegateMissionDetail
 
 	public List<DelegateMissionActorInfo> heros = new List<DelegateMissionActorInfo>();
 
-	public GetDelegateMissionDetail(int _1, int _1, IEnumerable<int> _1, IGamePlayerCompCharacterBase _1)
+	public GetDelegateMissionDetail(int p1, int p2, IEnumerable<int> p3, IGamePlayerCompCharacterBase p4)
 	{
-		queue = _1;
-		times = _1;
-		foreach (int item in _1)
+		queue = p1;
+		times = p2;
+		foreach (int item in p3)
 		{
-			IStaticActor staticActor = _1._0024qmD(item);
+			IStaticActor staticActor = p4._0024snD(item);
 			if (staticActor != null)
 			{
-				heros.Add(new DelegateMissionActorInfo(item, staticActor._0024bFC(), staticActor._0024dJC()));
+				heros.Add(new DelegateMissionActorInfo(item, staticActor._0024WgC(), staticActor._0024AKC()));
 			}
 		}
 	}

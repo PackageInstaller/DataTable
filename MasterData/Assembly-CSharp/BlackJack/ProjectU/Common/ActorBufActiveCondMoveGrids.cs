@@ -10,18 +10,18 @@ public class ActorBufActiveCondMoveGrids : ActorBufActiveCondBase
 
 	private readonly int _0024TG;
 
-	public ActorBufActiveCondMoveGrids(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondMoveGrids(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024SG = _1.CondParam1 == 1;
-		_0024tG = _1.CondParam2;
-		_0024TG = _1.CondParam3;
+		_0024SG = p1.CondParam1 == 1;
+		_0024tG = p1.CondParam2;
+		_0024TG = p1.CondParam3;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		BattleActorChar battleActorChar = _1._0024al();
-		int num = (_0024SG ? battleActorChar._0024fjC() : battleActorChar._0024CjC());
+		BattleActorChar battleActorChar = p1._0024al();
+		int num = (_0024SG ? battleActorChar._0024bkC() : battleActorChar._0024YJC());
 		return _0024tG switch
 		{
 			1 => num > _0024TG, 

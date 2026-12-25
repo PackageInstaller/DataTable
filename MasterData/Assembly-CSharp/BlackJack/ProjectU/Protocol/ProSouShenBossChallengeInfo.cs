@@ -78,13 +78,13 @@ public sealed class ProSouShenBossChallengeInfo : IMessage<ProSouShenBossChallen
 	}
 
 	[DebuggerNonUserCode]
-	public ProSouShenBossChallengeInfo(ProSouShenBossChallengeInfo _1)
+	public ProSouShenBossChallengeInfo(ProSouShenBossChallengeInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		Unlocked_ = _1.Unlocked_;
-		DamageMax_ = _1.DamageMax_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		Unlocked_ = p1.Unlocked_;
+		DamageMax_ = p1.DamageMax_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProSouShenBossChallengeInfo : IMessage<ProSouShenBossChallen
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSouShenBossChallengeInfo);
+		return Equals(p1 as ProSouShenBossChallengeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSouShenBossChallengeInfo _1)
+	public bool Equals(ProSouShenBossChallengeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (Unlocked != _1.Unlocked)
+		if (Unlocked != p1.Unlocked)
 		{
 			return false;
 		}
-		if (DamageMax != _1.DamageMax)
+		if (DamageMax != p1.DamageMax)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProSouShenBossChallengeInfo : IMessage<ProSouShenBossChallen
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (Unlocked)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(Unlocked);
+			p1.WriteRawTag(16);
+			p1.WriteBool(Unlocked);
 		}
 		if (DamageMax != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(DamageMax);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(DamageMax);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProSouShenBossChallengeInfo : IMessage<ProSouShenBossChallen
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSouShenBossChallengeInfo _1)
+	public void MergeFrom(ProSouShenBossChallengeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.Unlocked)
+			if (p1.Unlocked)
 			{
-				Unlocked = _1.Unlocked;
+				Unlocked = p1.Unlocked;
 			}
-			if (_1.DamageMax != 0)
+			if (p1.DamageMax != 0)
 			{
-				DamageMax = _1.DamageMax;
+				DamageMax = p1.DamageMax;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				Unlocked = _1.ReadBool();
+				Unlocked = p1.ReadBool();
 				break;
 			case 24u:
-				DamageMax = _1.ReadInt32();
+				DamageMax = p1.ReadInt32();
 				break;
 			}
 		}

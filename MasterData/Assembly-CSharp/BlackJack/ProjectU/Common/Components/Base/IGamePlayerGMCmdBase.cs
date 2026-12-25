@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerGMCmdBase
 {
-	bool _0024gvD(string _1, out int _1, out List<BagItem> _1);
+	bool _0024iwD(string p1, out int p2, out List<BagItem> p3);
 }

@@ -71,13 +71,13 @@ public sealed class SouShenDelCardGroupAck : IMessage<SouShenDelCardGroupAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public SouShenDelCardGroupAck(SouShenDelCardGroupAck _1)
+	public SouShenDelCardGroupAck(SouShenDelCardGroupAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		GroupId_ = _1.GroupId_;
-		SortGroupIds_ = _1.SortGroupIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		GroupId_ = p1.GroupId_;
+		SortGroupIds_ = p1.SortGroupIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class SouShenDelCardGroupAck : IMessage<SouShenDelCardGroupAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SouShenDelCardGroupAck);
+		return Equals(p1 as SouShenDelCardGroupAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SouShenDelCardGroupAck _1)
+	public bool Equals(SouShenDelCardGroupAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (!SortGroupIds_.Equals(_1.SortGroupIds_))
+		if (!SortGroupIds_.Equals(p1.SortGroupIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class SouShenDelCardGroupAck : IMessage<SouShenDelCardGroupAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(GroupId);
 		}
-		SortGroupIds_.WriteTo(_1, _repeated_SortGroupIds_codec);
+		SortGroupIds_.WriteTo(p1, _repeated_SortGroupIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,43 +185,43 @@ public sealed class SouShenDelCardGroupAck : IMessage<SouShenDelCardGroupAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SouShenDelCardGroupAck _1)
+	public void MergeFrom(SouShenDelCardGroupAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.GroupId != 0)
+			if (p1.GroupId != 0)
 			{
-				GroupId = _1.GroupId;
+				GroupId = p1.GroupId;
 			}
-			SortGroupIds_.Add(_1.SortGroupIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			SortGroupIds_.Add(p1.SortGroupIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				SortGroupIds_.AddEntriesFrom(_1, _repeated_SortGroupIds_codec);
+				SortGroupIds_.AddEntriesFrom(p1, _repeated_SortGroupIds_codec);
 				break;
 			}
 		}

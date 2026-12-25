@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SBSectBattleReportUITask(string _1) : UITask(typeof(SBSectBattleReportUITask).Name)
+public class SBSectBattleReportUITask(string p1) : UITask(typeof(SBSectBattleReportUITask).Name)
 {
 	private SBSectBattleReportUIController m_mainCtrl;
 
@@ -38,21 +38,21 @@ public class SBSectBattleReportUITask(string _1) : UITask(typeof(SBSectBattleRep
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1)
+	public static void StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectBattleReportUITask).Name);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, null);
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(SBSectBattleReportUITask).Name);
+		UIManager.Instance.StartUITaskWithPrepare(p2, null);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			if (!projectUPlayerContext.GamePlayer._0024XaD())
+			if (!projectUPlayerContext.GamePlayer._0024ZbD())
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(obj: true);
+					p2(obj: true);
 				}
 				return;
 			}
@@ -64,35 +64,35 @@ public class SBSectBattleReportUITask(string _1) : UITask(typeof(SBSectBattleRep
 				{
 					CommonUtility.ShowErrorCodeStringInfo(sBSectGetAllChallengeReportNetWork2.Result);
 				}
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(sBSectGetAllChallengeReportNetWork2.Result == 0);
+					p2(sBSectGetAllChallengeReportNetWork2.Result == 0);
 				}
 			};
 			sBSectGetAllChallengeReportNetWork.Start();
 		}
-		else if (_1 != null)
+		else if (p2 != null)
 		{
-			_1(obj: false);
+			p2(obj: false);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -135,22 +135,22 @@ public class SBSectBattleReportUITask(string _1) : UITask(typeof(SBSectBattleRep
 		m_mainCtrl.UpdatePanelInfo(flag);
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnRevengeBtnClick(ulong _1)
+	private void OnRevengeBtnClick(ulong p1)
 	{
-		SBSectAttackDefenseUtility.StartSBSectAttackRevenge(_1, CurrentIntent, (int num) =>
+		SBSectAttackDefenseUtility.StartSBSectAttackRevenge(p1, CurrentIntent, (int num) =>
 		{
 			if (num != 0)
 			{
@@ -163,14 +163,14 @@ public class SBSectBattleReportUITask(string _1) : UITask(typeof(SBSectBattleRep
 		});
 	}
 
-	private void OnShareReport(ulong _1, ulong _1, int _1)
+	private void OnShareReport(ulong p1, ulong p2, int p3)
 	{
-		if (_1 == 0 || _1 == 0)
+		if (p2 == 0 || p1 == 0)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PeakArenaSearchIdError);
 			return;
 		}
-		SBSecthareBattleRecordNetWork sBSecthareBattleRecordNetWork = new SBSecthareBattleRecordNetWork(_1, _1, _1);
+		SBSecthareBattleRecordNetWork sBSecthareBattleRecordNetWork = new SBSecthareBattleRecordNetWork(p1, p2, p3);
 		sBSecthareBattleRecordNetWork.EventOnStop += (Task task) =>
 		{
 			SBSecthareBattleRecordNetWork sBSecthareBattleRecordNetWork2 = task as SBSecthareBattleRecordNetWork;
@@ -186,31 +186,31 @@ public class SBSectBattleReportUITask(string _1) : UITask(typeof(SBSectBattleRep
 		sBSecthareBattleRecordNetWork.Start();
 	}
 
-	private void OnReplayReport(SBSectChallengeReportInfo _1, SBSectChallengeReportCityInfo _1)
+	private void OnReplayReport(SBSectChallengeReportInfo p1, SBSectChallengeReportCityInfo p2)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 != null && _1 != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
+		if (p2 != null && p1 != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			string text = projectUPlayerContext.GamePlayer._0024ojD();
-			if (_1.BattleReportId == 0)
+			string p3 = projectUPlayerContext.GamePlayer._0024qkD();
+			if (p2.BattleReportId == 0)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PeakArenaSearchIdError);
 				return;
 			}
 			PeakArenaUtils.PlayBackReport(new BattleReportSharedCommonInfo
 			{
-				InstanceId = _1.BattleReportId,
-				AttackerInfo = _1.AttackPlayer,
-				DefenderInfo = _1.DefencePlayer,
-				WinnerUserId = _1._0024Vlb(_1.BattleReportId, text),
+				InstanceId = p2.BattleReportId,
+				AttackerInfo = p1.AttackPlayer,
+				DefenderInfo = p1.DefencePlayer,
+				WinnerUserId = p1._0024Bmb(p2.BattleReportId, p3),
 				BattleType = BattleType.BattleType_SelfBuildSect
 			}, PeakArenaBattleReportPlaybackSource.None);
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()

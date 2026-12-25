@@ -24,12 +24,12 @@ public class EightDiagramItemUICtrl : UIControllerBase
 	[AutoBind("./IconImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_iconImage;
 
-	public void ShowView(ConfigDataBattleAssistInfo _1, bool _1 = false)
+	public void ShowView(ConfigDataBattleAssistInfo p1, bool p2 = false)
 	{
-		m_assistInfo = _1;
-		m_isUsed = _1;
-		m_panelState.SetToUIStateExtra(_1 ? "Used" : "Normal");
-		m_iconImage.sprite = AssetUtility.GetSprite(_1.Icon);
+		m_assistInfo = p1;
+		m_isUsed = p2;
+		m_panelState.SetToUIStateExtra(p2 ? "Used" : "Normal");
+		m_iconImage.sprite = AssetUtility.GetSprite(p1.Icon);
 	}
 
 	protected override void OnBindFiledsCompleted()

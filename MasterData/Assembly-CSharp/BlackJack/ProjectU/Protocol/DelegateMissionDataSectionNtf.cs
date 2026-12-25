@@ -177,23 +177,23 @@ public sealed class DelegateMissionDataSectionNtf : IMessage<DelegateMissionData
 	}
 
 	[DebuggerNonUserCode]
-	public DelegateMissionDataSectionNtf(DelegateMissionDataSectionNtf _1)
+	public DelegateMissionDataSectionNtf(DelegateMissionDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		Slot_ = _1.Slot_;
-		UnlockMissions_ = _1.UnlockMissions_.Clone();
-		ProcessingMissions_ = _1.ProcessingMissions_.Clone();
-		CompletedMissions_ = _1.CompletedMissions_.Clone();
-		WaitUnlockInfos_ = _1.WaitUnlockInfos_.Clone();
-		WaitCooperateInfos_ = _1.WaitCooperateInfos_.Clone();
-		DailyFregmentCharacters_ = _1.DailyFregmentCharacters_.Clone();
-		DailyAccpetTimes_ = _1.DailyAccpetTimes_.Clone();
-		DailyPushlishCooperateTimes_ = _1.DailyPushlishCooperateTimes_;
-		DailyPushblishSharedTimes_ = _1.DailyPushblishSharedTimes_;
-		PendingMissions_ = _1.PendingMissions_.Clone();
-		DelegateId2LastSetCharIds_ = _1.DelegateId2LastSetCharIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		Slot_ = p1.Slot_;
+		UnlockMissions_ = p1.UnlockMissions_.Clone();
+		ProcessingMissions_ = p1.ProcessingMissions_.Clone();
+		CompletedMissions_ = p1.CompletedMissions_.Clone();
+		WaitUnlockInfos_ = p1.WaitUnlockInfos_.Clone();
+		WaitCooperateInfos_ = p1.WaitCooperateInfos_.Clone();
+		DailyFregmentCharacters_ = p1.DailyFregmentCharacters_.Clone();
+		DailyAccpetTimes_ = p1.DailyAccpetTimes_.Clone();
+		DailyPushlishCooperateTimes_ = p1.DailyPushlishCooperateTimes_;
+		DailyPushblishSharedTimes_ = p1.DailyPushblishSharedTimes_;
+		PendingMissions_ = p1.PendingMissions_.Clone();
+		DelegateId2LastSetCharIds_ = p1.DelegateId2LastSetCharIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -203,75 +203,75 @@ public sealed class DelegateMissionDataSectionNtf : IMessage<DelegateMissionData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as DelegateMissionDataSectionNtf);
+		return Equals(p1 as DelegateMissionDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(DelegateMissionDataSectionNtf _1)
+	public bool Equals(DelegateMissionDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (Slot != _1.Slot)
+		if (Slot != p1.Slot)
 		{
 			return false;
 		}
-		if (!UnlockMissions_.Equals(_1.UnlockMissions_))
+		if (!UnlockMissions_.Equals(p1.UnlockMissions_))
 		{
 			return false;
 		}
-		if (!ProcessingMissions_.Equals(_1.ProcessingMissions_))
+		if (!ProcessingMissions_.Equals(p1.ProcessingMissions_))
 		{
 			return false;
 		}
-		if (!CompletedMissions_.Equals(_1.CompletedMissions_))
+		if (!CompletedMissions_.Equals(p1.CompletedMissions_))
 		{
 			return false;
 		}
-		if (!WaitUnlockInfos_.Equals(_1.WaitUnlockInfos_))
+		if (!WaitUnlockInfos_.Equals(p1.WaitUnlockInfos_))
 		{
 			return false;
 		}
-		if (!WaitCooperateInfos_.Equals(_1.WaitCooperateInfos_))
+		if (!WaitCooperateInfos_.Equals(p1.WaitCooperateInfos_))
 		{
 			return false;
 		}
-		if (!DailyFregmentCharacters_.Equals(_1.DailyFregmentCharacters_))
+		if (!DailyFregmentCharacters_.Equals(p1.DailyFregmentCharacters_))
 		{
 			return false;
 		}
-		if (!DailyAccpetTimes_.Equals(_1.DailyAccpetTimes_))
+		if (!DailyAccpetTimes_.Equals(p1.DailyAccpetTimes_))
 		{
 			return false;
 		}
-		if (DailyPushlishCooperateTimes != _1.DailyPushlishCooperateTimes)
+		if (DailyPushlishCooperateTimes != p1.DailyPushlishCooperateTimes)
 		{
 			return false;
 		}
-		if (DailyPushblishSharedTimes != _1.DailyPushblishSharedTimes)
+		if (DailyPushblishSharedTimes != p1.DailyPushblishSharedTimes)
 		{
 			return false;
 		}
-		if (!PendingMissions_.Equals(_1.PendingMissions_))
+		if (!PendingMissions_.Equals(p1.PendingMissions_))
 		{
 			return false;
 		}
-		if (!DelegateId2LastSetCharIds.Equals(_1.DelegateId2LastSetCharIds))
+		if (!DelegateId2LastSetCharIds.Equals(p1.DelegateId2LastSetCharIds))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -317,40 +317,40 @@ public sealed class DelegateMissionDataSectionNtf : IMessage<DelegateMissionData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (Slot != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Slot);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Slot);
 		}
-		UnlockMissions_.WriteTo(_1, _repeated_UnlockMissions_codec);
-		ProcessingMissions_.WriteTo(_1, _repeated_ProcessingMissions_codec);
-		CompletedMissions_.WriteTo(_1, _repeated_CompletedMissions_codec);
-		WaitUnlockInfos_.WriteTo(_1, _repeated_WaitUnlockInfos_codec);
-		WaitCooperateInfos_.WriteTo(_1, _repeated_WaitCooperateInfos_codec);
-		DailyFregmentCharacters_.WriteTo(_1, _repeated_DailyFregmentCharacters_codec);
-		DailyAccpetTimes_.WriteTo(_1, _repeated_DailyAccpetTimes_codec);
+		UnlockMissions_.WriteTo(p1, _repeated_UnlockMissions_codec);
+		ProcessingMissions_.WriteTo(p1, _repeated_ProcessingMissions_codec);
+		CompletedMissions_.WriteTo(p1, _repeated_CompletedMissions_codec);
+		WaitUnlockInfos_.WriteTo(p1, _repeated_WaitUnlockInfos_codec);
+		WaitCooperateInfos_.WriteTo(p1, _repeated_WaitCooperateInfos_codec);
+		DailyFregmentCharacters_.WriteTo(p1, _repeated_DailyFregmentCharacters_codec);
+		DailyAccpetTimes_.WriteTo(p1, _repeated_DailyAccpetTimes_codec);
 		if (DailyPushlishCooperateTimes != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(DailyPushlishCooperateTimes);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(DailyPushlishCooperateTimes);
 		}
 		if (DailyPushblishSharedTimes != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(DailyPushblishSharedTimes);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(DailyPushblishSharedTimes);
 		}
-		PendingMissions_.WriteTo(_1, _repeated_PendingMissions_codec);
-		DelegateId2LastSetCharIds_.WriteTo(_1, _map_DelegateId2LastSetCharIds_codec);
+		PendingMissions_.WriteTo(p1, _repeated_PendingMissions_codec);
+		DelegateId2LastSetCharIds_.WriteTo(p1, _map_DelegateId2LastSetCharIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -391,91 +391,91 @@ public sealed class DelegateMissionDataSectionNtf : IMessage<DelegateMissionData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(DelegateMissionDataSectionNtf _1)
+	public void MergeFrom(DelegateMissionDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.Slot != 0)
+			if (p1.Slot != 0)
 			{
-				Slot = _1.Slot;
+				Slot = p1.Slot;
 			}
-			UnlockMissions_.Add(_1.UnlockMissions_);
-			ProcessingMissions_.Add(_1.ProcessingMissions_);
-			CompletedMissions_.Add(_1.CompletedMissions_);
-			WaitUnlockInfos_.Add(_1.WaitUnlockInfos_);
-			WaitCooperateInfos_.Add(_1.WaitCooperateInfos_);
-			DailyFregmentCharacters_.Add(_1.DailyFregmentCharacters_);
-			DailyAccpetTimes_.Add(_1.DailyAccpetTimes_);
-			if (_1.DailyPushlishCooperateTimes != 0)
+			UnlockMissions_.Add(p1.UnlockMissions_);
+			ProcessingMissions_.Add(p1.ProcessingMissions_);
+			CompletedMissions_.Add(p1.CompletedMissions_);
+			WaitUnlockInfos_.Add(p1.WaitUnlockInfos_);
+			WaitCooperateInfos_.Add(p1.WaitCooperateInfos_);
+			DailyFregmentCharacters_.Add(p1.DailyFregmentCharacters_);
+			DailyAccpetTimes_.Add(p1.DailyAccpetTimes_);
+			if (p1.DailyPushlishCooperateTimes != 0)
 			{
-				DailyPushlishCooperateTimes = _1.DailyPushlishCooperateTimes;
+				DailyPushlishCooperateTimes = p1.DailyPushlishCooperateTimes;
 			}
-			if (_1.DailyPushblishSharedTimes != 0)
+			if (p1.DailyPushblishSharedTimes != 0)
 			{
-				DailyPushblishSharedTimes = _1.DailyPushblishSharedTimes;
+				DailyPushblishSharedTimes = p1.DailyPushblishSharedTimes;
 			}
-			PendingMissions_.Add(_1.PendingMissions_);
-			DelegateId2LastSetCharIds_.Add(_1.DelegateId2LastSetCharIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			PendingMissions_.Add(p1.PendingMissions_);
+			DelegateId2LastSetCharIds_.Add(p1.DelegateId2LastSetCharIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 16u:
-				Slot = _1.ReadInt32();
+				Slot = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				UnlockMissions_.AddEntriesFrom(_1, _repeated_UnlockMissions_codec);
+				UnlockMissions_.AddEntriesFrom(p1, _repeated_UnlockMissions_codec);
 				break;
 			case 34u:
-				ProcessingMissions_.AddEntriesFrom(_1, _repeated_ProcessingMissions_codec);
+				ProcessingMissions_.AddEntriesFrom(p1, _repeated_ProcessingMissions_codec);
 				break;
 			case 40u:
 			case 42u:
-				CompletedMissions_.AddEntriesFrom(_1, _repeated_CompletedMissions_codec);
+				CompletedMissions_.AddEntriesFrom(p1, _repeated_CompletedMissions_codec);
 				break;
 			case 50u:
-				WaitUnlockInfos_.AddEntriesFrom(_1, _repeated_WaitUnlockInfos_codec);
+				WaitUnlockInfos_.AddEntriesFrom(p1, _repeated_WaitUnlockInfos_codec);
 				break;
 			case 58u:
-				WaitCooperateInfos_.AddEntriesFrom(_1, _repeated_WaitCooperateInfos_codec);
+				WaitCooperateInfos_.AddEntriesFrom(p1, _repeated_WaitCooperateInfos_codec);
 				break;
 			case 64u:
 			case 66u:
-				DailyFregmentCharacters_.AddEntriesFrom(_1, _repeated_DailyFregmentCharacters_codec);
+				DailyFregmentCharacters_.AddEntriesFrom(p1, _repeated_DailyFregmentCharacters_codec);
 				break;
 			case 74u:
-				DailyAccpetTimes_.AddEntriesFrom(_1, _repeated_DailyAccpetTimes_codec);
+				DailyAccpetTimes_.AddEntriesFrom(p1, _repeated_DailyAccpetTimes_codec);
 				break;
 			case 80u:
-				DailyPushlishCooperateTimes = _1.ReadInt32();
+				DailyPushlishCooperateTimes = p1.ReadInt32();
 				break;
 			case 88u:
-				DailyPushblishSharedTimes = _1.ReadInt32();
+				DailyPushblishSharedTimes = p1.ReadInt32();
 				break;
 			case 98u:
-				PendingMissions_.AddEntriesFrom(_1, _repeated_PendingMissions_codec);
+				PendingMissions_.AddEntriesFrom(p1, _repeated_PendingMissions_codec);
 				break;
 			case 106u:
-				DelegateId2LastSetCharIds_.AddEntriesFrom(_1, _map_DelegateId2LastSetCharIds_codec);
+				DelegateId2LastSetCharIds_.AddEntriesFrom(p1, _map_DelegateId2LastSetCharIds_codec);
 				break;
 			}
 		}

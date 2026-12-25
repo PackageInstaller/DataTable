@@ -43,7 +43,7 @@ public class BattleSceneSkillAnnounceUIController : UIControllerBase
 		m_skillAnnounces.Clear();
 	}
 
-	public void ShowAnnounce(SceneActorBase _1, EAnnounceType _1, int _1, int _1, Action _1 = null)
+	public void ShowAnnounce(SceneActorBase p1, EAnnounceType p2, int p3, int p4, Action p5 = null)
 	{
 		SkillHeadAnnounceUIController skillHeadAnnounceUIController;
 		if (m_skillAnnounceContainer.Count > 0)
@@ -65,20 +65,20 @@ public class BattleSceneSkillAnnounceUIController : UIControllerBase
 		skillHeadAnnounceUIController.transform.SetParent(m_skillAnnounceRoot, worldPositionStays: false);
 		skillHeadAnnounceUIController.transform.localScale = Vector3.one;
 		skillHeadAnnounceUIController.transform.SetAsLastSibling();
-		float num = skillHeadAnnounceUIController.Initialize(_1, _1, _1, _1);
+		float p6 = skillHeadAnnounceUIController.Initialize(p1, p2, p3, p4);
 		m_skillAnnounces.Add(skillHeadAnnounceUIController);
-		StartCoroutine(IESkillAnnounce(skillHeadAnnounceUIController, num, _1));
+		StartCoroutine(IESkillAnnounce(skillHeadAnnounceUIController, p6, p5));
 	}
 
-	private IEnumerator IESkillAnnounce(SkillHeadAnnounceUIController _1, float _1, Action _1 = null)
+	private IEnumerator IESkillAnnounce(SkillHeadAnnounceUIController p1, float p2, Action p3 = null)
 	{
-		yield return new WaitForSeconds(_1);
-		if (_1.gameObject.activeSelf)
+		yield return new WaitForSeconds(p2);
+		if (p1.gameObject.activeSelf)
 		{
-			_1.gameObject.SetActive(value: false);
+			p1.gameObject.SetActive(value: false);
 		}
-		m_skillAnnounces.Remove(_1);
-		m_skillAnnounceContainer.Enqueue(_1);
-		_1?.Invoke();
+		m_skillAnnounces.Remove(p1);
+		m_skillAnnounceContainer.Enqueue(p1);
+		p3?.Invoke();
 	}
 }

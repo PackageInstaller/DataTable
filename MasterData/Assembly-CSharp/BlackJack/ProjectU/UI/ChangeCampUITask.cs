@@ -51,11 +51,11 @@ public class ChangeCampUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ChangeCampUITask StartTask(UIIntent _1, bool _1 = false, Action _1 = null)
+	public static ChangeCampUITask StartTask(UIIntent p1, bool p2 = false, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ChangeCampUITask).Name);
-		uIIntentReturnable.SetParam("p1", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is ChangeCampUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(ChangeCampUITask).Name);
+		uIIntentReturnable.SetParam("p1", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) is ChangeCampUITask result))
 		{
 			Debug.LogError("start ChangeCampUITask error! ");
 			return null;
@@ -63,21 +63,21 @@ public class ChangeCampUITask : UITask
 		return result;
 	}
 
-	public ChangeCampUITask(string _1)
+	public ChangeCampUITask(string p1)
 		: base(typeof(ChangeCampUITask).Name)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -130,7 +130,7 @@ public class ChangeCampUITask : UITask
 		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdatePanel(flag);
 		if (m_campMusicCtrl != null && m_mainCtrl.m_curTabType == ChangeCampUIController.eTabType.CampMusic)
@@ -139,11 +139,11 @@ public class ChangeCampUITask : UITask
 		}
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		if (m_mainCtrl.m_curTabType == ChangeCampUIController.eTabType.CampMusic)
 		{
-			OnCampMusicConfirmClick(_1);
+			OnCampMusicConfirmClick(p1);
 		}
 		else
 		{
@@ -165,17 +165,17 @@ public class ChangeCampUITask : UITask
 								CampMapTask.Instance.HideUI();
 								CampMapTask.Instance.RefreshCampId(CommonLogicUtil.GetCurCampId(), () =>
 								{
-									Singleton<UICameraManager>.Instance._0024Aqb();
+									Singleton<UICameraManager>.Instance._0024iQb();
 									CommonUITask.Instance.StartUnLoadUnUseAsset();
 									CommonUITask.Instance.HideFadeOutLoadingFadeIn();
 									CampMapTask.Instance.ShowUI();
-									Singleton<EventManager>.Instance._0024vNb(EventID.Common_Change_Camp);
+									Singleton<EventManager>.Instance._0024bOb(EventID.Common_Change_Camp);
 								});
 							});
 						}
 						else
 						{
-							Singleton<EventManager>.Instance._0024vNb(EventID.Common_Change_Camp);
+							Singleton<EventManager>.Instance._0024bOb(EventID.Common_Change_Camp);
 						}
 						TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_DiyCampSuccess);
 						if (m_autoClose)
@@ -201,19 +201,19 @@ public class ChangeCampUITask : UITask
 		}
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
 		if (m_mainCtrl.m_curTabType == ChangeCampUIController.eTabType.CampMusic && m_campMusicCtrl != null)
 		{
 			m_campMusicCtrl.ResetSelection();
 		}
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnChangeCampTabClick(UIControllerBase _1)
+	private void OnChangeCampTabClick(UIControllerBase p1)
 	{
 		if (m_mainCtrl.m_curTabType != ChangeCampUIController.eTabType.ChangeCamp)
 		{
@@ -223,7 +223,7 @@ public class ChangeCampUITask : UITask
 		}
 	}
 
-	private void OnCampMusicTabClick(UIControllerBase _1)
+	private void OnCampMusicTabClick(UIControllerBase p1)
 	{
 		if (m_mainCtrl.m_curTabType != ChangeCampUIController.eTabType.CampMusic)
 		{
@@ -232,15 +232,15 @@ public class ChangeCampUITask : UITask
 		}
 	}
 
-	private void OnCampMusicItemClick(CampMusicUIItemController _1)
+	private void OnCampMusicItemClick(CampMusicUIItemController p1)
 	{
-		if (_1.m_config != null)
+		if (p1.m_config != null)
 		{
-			CampMusicHelper.PlayCampMusic(_1.m_config.ID);
+			CampMusicHelper.PlayCampMusic(p1.m_config.ID);
 		}
 	}
 
-	private void OnCampMusicConfirmClick(UIControllerBase _1)
+	private void OnCampMusicConfirmClick(UIControllerBase p1)
 	{
 		if (m_campMusicCtrl == null)
 		{
@@ -256,7 +256,7 @@ public class ChangeCampUITask : UITask
 			TipWindowUITask.ShowTipWindow(ConfigDataLoader.Instance.GetConfigDataCampMusicInfo(selectedMusicId).UnlockError);
 			return;
 		}
-		ChangeCampNetTask changeCampNetTask = new ChangeCampNetTask(selectedMusicId, _1: true);
+		ChangeCampNetTask changeCampNetTask = new ChangeCampNetTask(selectedMusicId, p2: true);
 		changeCampNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is ChangeCampNetTask { IsNetworkError: false } changeCampNetTask2)
@@ -291,9 +291,9 @@ public class ChangeCampUITask : UITask
 		changeCampNetTask.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_autoClose = uIIntentCustom.GetStructParam<bool>("p1");
 		}

@@ -32,10 +32,10 @@ public class OPATPanelReinfroceSkillItemUICtrl : UIControllerBase
 		m_clickBtn.OnClick.AddListener(OnSkillClick);
 	}
 
-	public string UpdateInfo(int _1)
+	public string UpdateInfo(int p1)
 	{
-		m_characterId = _1;
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		m_characterId = p1;
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		List<int> reInforceIds = configDataCharacterInfo.ReInforceIds;
 		if (!reInforceIds.IsNullOrEmpty())
 		{

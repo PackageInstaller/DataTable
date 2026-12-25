@@ -23,9 +23,9 @@ public sealed class ArtifactUpgradeTipIconUIController : UIControllerBase
 
 	public ConfigDataDivineWeaponEnhanceUnitLevelInfo UnitLevelInfo { get; private set; }
 
-	public void ShowItem(ConfigDataDivineWeaponEnhanceUnitLevelInfo _1)
+	public void ShowItem(ConfigDataDivineWeaponEnhanceUnitLevelInfo p1)
 	{
-		UnitLevelInfo = _1;
+		UnitLevelInfo = p1;
 		ShowInternal();
 	}
 
@@ -33,6 +33,6 @@ public sealed class ArtifactUpgradeTipIconUIController : UIControllerBase
 	{
 		m_soulImage.sprite = AssetUtility.GetSprite(UnitLevelInfo.Icon);
 		m_valueText.text = UnitLevelInfo.Level.ToString();
-		m_text.text = ConfigDataUtils._0024MGb(UnitLevelInfo.NameStrKey);
+		m_text.text = ConfigDataUtils._0024Shb(UnitLevelInfo.NameStrKey);
 	}
 }

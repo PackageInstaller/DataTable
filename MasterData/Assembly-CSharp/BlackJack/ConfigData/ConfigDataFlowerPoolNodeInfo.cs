@@ -182,7 +182,7 @@ public sealed class ConfigDataFlowerPoolNodeInfo : IMessage<ConfigDataFlowerPool
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -197,7 +197,7 @@ public sealed class ConfigDataFlowerPoolNodeInfo : IMessage<ConfigDataFlowerPool
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string NodeUnlockCondDescStrKey
@@ -212,7 +212,7 @@ public sealed class ConfigDataFlowerPoolNodeInfo : IMessage<ConfigDataFlowerPool
 		}
 	}
 
-	public string NodeUnlockCondDesc => ConfigDataUtils._0024MGb(NodeUnlockCondDescStrKey);
+	public string NodeUnlockCondDesc => ConfigDataUtils._0024Shb(NodeUnlockCondDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFlowerPoolNodeInfo()
@@ -220,22 +220,22 @@ public sealed class ConfigDataFlowerPoolNodeInfo : IMessage<ConfigDataFlowerPool
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFlowerPoolNodeInfo(ConfigDataFlowerPoolNodeInfo _1)
+	public ConfigDataFlowerPoolNodeInfo(ConfigDataFlowerPoolNodeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FlowerPoolLevel_ = _1.FlowerPoolLevel_;
-		Icon_ = _1.Icon_;
-		NodeFunc_ = _1.NodeFunc_.Clone();
-		NodeUnlockCond_ = _1.NodeUnlockCond_.Clone();
-		Materials_ = _1.Materials_.Clone();
-		NeedTime_ = _1.NeedTime_;
-		NodeName_ = _1.NodeName_;
-		LineNames_ = _1.LineNames_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		NodeUnlockCondDescStrKey_ = _1.NodeUnlockCondDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FlowerPoolLevel_ = p1.FlowerPoolLevel_;
+		Icon_ = p1.Icon_;
+		NodeFunc_ = p1.NodeFunc_.Clone();
+		NodeUnlockCond_ = p1.NodeUnlockCond_.Clone();
+		Materials_ = p1.Materials_.Clone();
+		NeedTime_ = p1.NeedTime_;
+		NodeName_ = p1.NodeName_;
+		LineNames_ = p1.LineNames_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		NodeUnlockCondDescStrKey_ = p1.NodeUnlockCondDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -245,71 +245,71 @@ public sealed class ConfigDataFlowerPoolNodeInfo : IMessage<ConfigDataFlowerPool
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFlowerPoolNodeInfo);
+		return Equals(p1 as ConfigDataFlowerPoolNodeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFlowerPoolNodeInfo _1)
+	public bool Equals(ConfigDataFlowerPoolNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FlowerPoolLevel != _1.FlowerPoolLevel)
+		if (FlowerPoolLevel != p1.FlowerPoolLevel)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (!NodeFunc_.Equals(_1.NodeFunc_))
+		if (!NodeFunc_.Equals(p1.NodeFunc_))
 		{
 			return false;
 		}
-		if (!NodeUnlockCond_.Equals(_1.NodeUnlockCond_))
+		if (!NodeUnlockCond_.Equals(p1.NodeUnlockCond_))
 		{
 			return false;
 		}
-		if (!Materials_.Equals(_1.Materials_))
+		if (!Materials_.Equals(p1.Materials_))
 		{
 			return false;
 		}
-		if (NeedTime != _1.NeedTime)
+		if (NeedTime != p1.NeedTime)
 		{
 			return false;
 		}
-		if (NodeName != _1.NodeName)
+		if (NodeName != p1.NodeName)
 		{
 			return false;
 		}
-		if (LineNames != _1.LineNames)
+		if (LineNames != p1.LineNames)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (NodeUnlockCondDescStrKey != _1.NodeUnlockCondDescStrKey)
+		if (NodeUnlockCondDescStrKey != p1.NodeUnlockCondDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -369,59 +369,59 @@ public sealed class ConfigDataFlowerPoolNodeInfo : IMessage<ConfigDataFlowerPool
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FlowerPoolLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FlowerPoolLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FlowerPoolLevel);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(34);
+			p1.WriteString(Icon);
 		}
-		NodeFunc_.WriteTo(_1, _repeated_NodeFunc_codec);
-		NodeUnlockCond_.WriteTo(_1, _repeated_NodeUnlockCond_codec);
-		Materials_.WriteTo(_1, _repeated_Materials_codec);
+		NodeFunc_.WriteTo(p1, _repeated_NodeFunc_codec);
+		NodeUnlockCond_.WriteTo(p1, _repeated_NodeUnlockCond_codec);
+		Materials_.WriteTo(p1, _repeated_Materials_codec);
 		if (NeedTime != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(NeedTime);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(NeedTime);
 		}
 		if (NodeName.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NodeName);
+			p1.WriteRawTag(74);
+			p1.WriteString(NodeName);
 		}
 		if (LineNames.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(LineNames);
+			p1.WriteRawTag(82);
+			p1.WriteString(LineNames);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(DescStrKey);
 		}
 		if (NodeUnlockCondDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NodeUnlockCondDescStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(NodeUnlockCondDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -476,28 +476,28 @@ public sealed class ConfigDataFlowerPoolNodeInfo : IMessage<ConfigDataFlowerPool
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFlowerPoolNodeInfo _1)
+	public void MergeFrom(ConfigDataFlowerPoolNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.FlowerPoolLevel != 0)
+		if (p1.FlowerPoolLevel != 0)
 		{
-			FlowerPoolLevel = _1.FlowerPoolLevel;
+			FlowerPoolLevel = p1.FlowerPoolLevel;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
 		if (NodeFunc_ == CommonFields.DefaultNodeInfos)
 		{
 			NodeFunc_ = CommonFields.TempNodeInfos;
-			NodeFunc_.Add(_1.NodeFunc_);
+			NodeFunc_.Add(p1.NodeFunc_);
 			if (NodeFunc_.Count != 0)
 			{
 				CommonFields.TempNodeInfos = new RepeatedField<NodeInfo>();
@@ -509,12 +509,12 @@ public sealed class ConfigDataFlowerPoolNodeInfo : IMessage<ConfigDataFlowerPool
 		}
 		else
 		{
-			NodeFunc_.Add(_1.NodeFunc_);
+			NodeFunc_.Add(p1.NodeFunc_);
 		}
 		if (NodeUnlockCond_ == CommonFields.DefaultCondInfos)
 		{
 			NodeUnlockCond_ = CommonFields.TempCondInfos;
-			NodeUnlockCond_.Add(_1.NodeUnlockCond_);
+			NodeUnlockCond_.Add(p1.NodeUnlockCond_);
 			if (NodeUnlockCond_.Count != 0)
 			{
 				CommonFields.TempCondInfos = new RepeatedField<CondInfo>();
@@ -526,12 +526,12 @@ public sealed class ConfigDataFlowerPoolNodeInfo : IMessage<ConfigDataFlowerPool
 		}
 		else
 		{
-			NodeUnlockCond_.Add(_1.NodeUnlockCond_);
+			NodeUnlockCond_.Add(p1.NodeUnlockCond_);
 		}
 		if (Materials_ == CommonFields.DefaultItemInfos)
 		{
 			Materials_ = CommonFields.TempItemInfos;
-			Materials_.Add(_1.Materials_);
+			Materials_.Add(p1.Materials_);
 			if (Materials_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -543,60 +543,60 @@ public sealed class ConfigDataFlowerPoolNodeInfo : IMessage<ConfigDataFlowerPool
 		}
 		else
 		{
-			Materials_.Add(_1.Materials_);
+			Materials_.Add(p1.Materials_);
 		}
-		if (_1.NeedTime != 0)
+		if (p1.NeedTime != 0)
 		{
-			NeedTime = _1.NeedTime;
+			NeedTime = p1.NeedTime;
 		}
-		if (_1.NodeName.Length != 0)
+		if (p1.NodeName.Length != 0)
 		{
-			NodeName = _1.NodeName;
+			NodeName = p1.NodeName;
 		}
-		if (_1.LineNames.Length != 0)
+		if (p1.LineNames.Length != 0)
 		{
-			LineNames = _1.LineNames;
+			LineNames = p1.LineNames;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.NodeUnlockCondDescStrKey.Length != 0)
+		if (p1.NodeUnlockCondDescStrKey.Length != 0)
 		{
-			NodeUnlockCondDescStrKey = _1.NodeUnlockCondDescStrKey;
+			NodeUnlockCondDescStrKey = p1.NodeUnlockCondDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FlowerPoolLevel = _1.ReadInt32();
+				FlowerPoolLevel = p1.ReadInt32();
 				break;
 			case 34u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 42u:
 				if (NodeFunc_ == CommonFields.DefaultNodeInfos)
 				{
 					NodeFunc_ = CommonFields.TempNodeInfos;
-					NodeFunc_.AddEntriesFrom(_1, _repeated_NodeFunc_codec);
+					NodeFunc_.AddEntriesFrom(p1, _repeated_NodeFunc_codec);
 					if (NodeFunc_.Count != 0)
 					{
 						CommonFields.TempNodeInfos = new RepeatedField<NodeInfo>();
@@ -608,14 +608,14 @@ public sealed class ConfigDataFlowerPoolNodeInfo : IMessage<ConfigDataFlowerPool
 				}
 				else
 				{
-					NodeFunc_.AddEntriesFrom(_1, _repeated_NodeFunc_codec);
+					NodeFunc_.AddEntriesFrom(p1, _repeated_NodeFunc_codec);
 				}
 				break;
 			case 50u:
 				if (NodeUnlockCond_ == CommonFields.DefaultCondInfos)
 				{
 					NodeUnlockCond_ = CommonFields.TempCondInfos;
-					NodeUnlockCond_.AddEntriesFrom(_1, _repeated_NodeUnlockCond_codec);
+					NodeUnlockCond_.AddEntriesFrom(p1, _repeated_NodeUnlockCond_codec);
 					if (NodeUnlockCond_.Count != 0)
 					{
 						CommonFields.TempCondInfos = new RepeatedField<CondInfo>();
@@ -627,14 +627,14 @@ public sealed class ConfigDataFlowerPoolNodeInfo : IMessage<ConfigDataFlowerPool
 				}
 				else
 				{
-					NodeUnlockCond_.AddEntriesFrom(_1, _repeated_NodeUnlockCond_codec);
+					NodeUnlockCond_.AddEntriesFrom(p1, _repeated_NodeUnlockCond_codec);
 				}
 				break;
 			case 58u:
 				if (Materials_ == CommonFields.DefaultItemInfos)
 				{
 					Materials_ = CommonFields.TempItemInfos;
-					Materials_.AddEntriesFrom(_1, _repeated_Materials_codec);
+					Materials_.AddEntriesFrom(p1, _repeated_Materials_codec);
 					if (Materials_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -646,26 +646,26 @@ public sealed class ConfigDataFlowerPoolNodeInfo : IMessage<ConfigDataFlowerPool
 				}
 				else
 				{
-					Materials_.AddEntriesFrom(_1, _repeated_Materials_codec);
+					Materials_.AddEntriesFrom(p1, _repeated_Materials_codec);
 				}
 				break;
 			case 64u:
-				NeedTime = _1.ReadInt32();
+				NeedTime = p1.ReadInt32();
 				break;
 			case 74u:
-				NodeName = string.Intern(_1.ReadString());
+				NodeName = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				LineNames = string.Intern(_1.ReadString());
+				LineNames = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				NodeUnlockCondDescStrKey = string.Intern(_1.ReadString());
+				NodeUnlockCondDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -9,10 +9,10 @@ public class BusinessCardChangeBadgeNetTask : NetWorkTaskBase
 
 	public int Index { get; private set; }
 
-	public BusinessCardChangeBadgeNetTask(int _1, int _1)
+	public BusinessCardChangeBadgeNetTask(int p1, int p2)
 	{
-		BadgeId = _1;
-		Index = _1;
+		BadgeId = p2;
+		Index = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -30,9 +30,9 @@ public class BusinessCardChangeBadgeNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnBusinessCardSetDisplayCharacterAck(int _1)
+	protected void OnBusinessCardSetDisplayCharacterAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

@@ -9,11 +9,11 @@ public class UnrealSeaAnniversaryNewFinishNetTask : NetWorkTaskBase<UnrealSeaAnn
 
 	private int m_newsId;
 
-	public UnrealSeaAnniversaryNewFinishNetTask(int _1, int _1)
+	public UnrealSeaAnniversaryNewFinishNetTask(int p1, int p2)
 	{
 		m_autoRetry = false;
-		m_activityId = _1;
-		m_newsId = _1;
+		m_activityId = p1;
+		m_newsId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,9 +34,9 @@ public class UnrealSeaAnniversaryNewFinishNetTask : NetWorkTaskBase<UnrealSeaAnn
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendUnrealSeaAnniversaryNewFinishReq(m_activityId, m_newsId);
 	}
 
-	private void OnUnrealSeaAnniversaryNewFinishAck(int _1, int _1)
+	private void OnUnrealSeaAnniversaryNewFinishAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -69,23 +69,23 @@ public class BotGameChampionsPlayerInfoUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateItem(BotGameChampionRedisInfo _1, int _1 = 0)
+	public void UpdateItem(BotGameChampionRedisInfo p1, int p2 = 0)
 	{
-		m_playerInfo = _1;
+		m_playerInfo = p1;
 		ClearConsecutiveTag();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			m_uiState.SetToUIStateExtra("Empty");
-			m_formationButton.SetActiveSafely(_1: false);
+			m_formationButton.SetActiveSafely(p2: false);
 			return;
 		}
 		m_uiState.SetToUIStateExtra("Normal");
-		m_formationButton.SetActiveSafely(_1: true);
-		m_nameText.SetTextSafely(_1.Name);
-		UIUtility.SetPlayerHeadIcon(_1.HeadIcon, m_charImage, m_rarityImage, m_headFrameDummy);
-		UIUtility.SetPlayerNameplate(m_nameTagDunmmy, _1.EquipTitleId);
-		m_levelText.SetTextSafely(_1.Level);
-		m_maxDmgText.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(_1.Score));
+		m_formationButton.SetActiveSafely(p2: true);
+		m_nameText.SetTextSafely(p1.Name);
+		UIUtility.SetPlayerHeadIcon(p1.HeadIcon, m_charImage, m_rarityImage, m_headFrameDummy);
+		UIUtility.SetPlayerNameplate(m_nameTagDunmmy, p1.EquipTitleId);
+		m_levelText.SetTextSafely(p1.Level);
+		m_maxDmgText.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(p1.Score));
 		ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(m_playerInfo.EntryId);
 		if (configDataBotGameEntryInfo == null)
 		{
@@ -95,24 +95,24 @@ public class BotGameChampionsPlayerInfoUIController : UIControllerBase
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataBotGameEntryInfo.BossId);
 		m_bossName.SetTextSafely(configDataCharacterInfo.Name);
 		m_bossImage.sprite = AssetUtility.GetSprite(configDataBotGameEntryInfo.BossIconPath);
-		int num = ((configDataBotGameEntryInfo.DisplaySeasonId > 0) ? configDataBotGameEntryInfo.DisplaySeasonId : _1.EntryId);
-		m_titText.SetTextSafely(string.Format(StringTableId.StringTableId_BotGameSeason.GetString(), UIUtility.GetChineseNumbers(num)));
-		UpdateConsecutiveTag(_1);
+		int p3 = ((configDataBotGameEntryInfo.DisplaySeasonId > 0) ? configDataBotGameEntryInfo.DisplaySeasonId : p1.EntryId);
+		m_titText.SetTextSafely(string.Format(StringTableId.StringTableId_BotGameSeason.GetString(), UIUtility.GetChineseNumbers(p3)));
+		UpdateConsecutiveTag(p2);
 	}
 
-	private void UpdateConsecutiveTag(int _1)
+	private void UpdateConsecutiveTag(int p1)
 	{
 		if (m_consecutiveTag == null)
 		{
 			return;
 		}
-		m_consecutiveTag.SetActiveSafely(_1: false);
-		if (_1 >= 2)
+		m_consecutiveTag.SetActiveSafely(p2: false);
+		if (p1 >= 2)
 		{
-			GameObject asset = AssetUtility.GetAsset<GameObject>($"Assets/GameProject/RuntimeAssets/UI/UIPrefab/XiaZhuPrefab_ABS/ChampionTagPrefab/{_1}TimesChampion.prefab");
+			GameObject asset = AssetUtility.GetAsset<GameObject>($"Assets/GameProject/RuntimeAssets/UI/UIPrefab/XiaZhuPrefab_ABS/ChampionTagPrefab/{p1}TimesChampion.prefab");
 			if (!(asset == null))
 			{
-				m_consecutiveTag.SetActiveSafely(_1: true);
+				m_consecutiveTag.SetActiveSafely(p2: true);
 				GameObjectInstanteUtil.Instantiate(asset, m_consecutiveTag);
 			}
 		}
@@ -125,26 +125,26 @@ public class BotGameChampionsPlayerInfoUIController : UIControllerBase
 			for (int num = m_consecutiveTag.childCount - 1; num >= 0; num--)
 			{
 				GameObject gameObject = m_consecutiveTag.GetChild(num).gameObject;
-				gameObject.SetActiveSafely(_1: false);
+				gameObject.SetActiveSafely(p2: false);
 				UnityEngine.Object.Destroy(gameObject);
 			}
-			m_consecutiveTag.SetActiveSafely(_1: false);
+			m_consecutiveTag.SetActiveSafely(p2: false);
 		}
 	}
 
 	public virtual void Init()
 	{
-		m_scrollCtrl.Init(this, _1: false);
+		m_scrollCtrl.Init(this, p2: false);
 		m_playerButton.onClick.RemoveListener(OnPlayerCharClickCb);
 		m_playerButton.onClick.AddListener(OnPlayerCharClickCb);
 		m_formationButton.onClick.RemoveListener(OnFormationBtnClickCb);
 		m_formationButton.onClick.AddListener(OnFormationBtnClickCb);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollCtrl = m_scrollCtrl;
-		scrollCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollCtrl.EventOnUIItemNeedFill, _1);
+		scrollCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollCtrl.EventOnUIItemNeedFill, p1);
 	}
 
 	protected void OnPlayerCharClickCb()

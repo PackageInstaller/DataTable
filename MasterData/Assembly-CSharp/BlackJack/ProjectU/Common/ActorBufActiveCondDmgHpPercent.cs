@@ -9,16 +9,16 @@ public class ActorBufActiveCondDmgHpPercent : ActorBufActiveCondBase
 
 	private readonly int _0024KG;
 
-	public ActorBufActiveCondDmgHpPercent(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondDmgHpPercent(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024kG = _1.CondParam1;
-		_0024KG = _1.CondParam2;
+		_0024kG = p1.CondParam1;
+		_0024KG = p1.CondParam2;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		BattleActorChar battleActorChar = _1._0024al();
-		return PropertyCompare._0024Mf((PropertyCompare.CompareOperator)_0024kG, battleActorChar._0024KgC().HpPercent, _0024KG);
+		BattleActorChar battleActorChar = p1._0024al();
+		return PropertyCompare._0024Mf((PropertyCompare.CompareOperator)_0024kG, battleActorChar._0024GhC().HpPercent, _0024KG);
 	}
 }

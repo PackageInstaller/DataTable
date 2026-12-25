@@ -39,45 +39,45 @@ public class HuanShouPlateItemUIController : UIControllerBase
 
 	public event Action<HuanShouPlateItemUIController, int> EventOnClick;
 
-	public void ShowView(SBSectHuanShouCrystalInstance _1, int _1)
+	public void ShowView(SBSectHuanShouCrystalInstance p1, int p2)
 	{
-		m_crystalInfo = _1;
-		m_index = _1;
-		SetAddActive(_1: true);
-		if (_1 == null || _1._0024fme() == 0)
+		m_crystalInfo = p1;
+		m_index = p2;
+		SetAddActive(p1: true);
+		if (p1 == null || p1._0024une() == 0)
 		{
-			m_stateCtrl.SetToUIStateExtra("None", true);
+			m_stateCtrl.SetToUIStateExtra("None", p2: true);
 			return;
 		}
-		m_stateCtrl.SetToUIStateExtra("OnlyIcon", true);
-		m_numGroup.SetActiveSafely(_1: true);
-		m_numText.text = _1._0024Gme().ToString();
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1._0024fme());
+		m_stateCtrl.SetToUIStateExtra("OnlyIcon", p2: true);
+		m_numGroup.SetActiveSafely(p2: true);
+		m_numText.text = p1._0024Vne().ToString();
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1._0024une());
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 	}
 
-	public void ShowView(SBSectHuanShouCrystalInfo _1)
+	public void ShowView(SBSectHuanShouCrystalInfo p1)
 	{
-		if (_1 == null || _1.CrystalId == 0)
+		if (p1 == null || p1.CrystalId == 0)
 		{
-			m_stateCtrl.SetToUIStateExtra("None", true);
+			m_stateCtrl.SetToUIStateExtra("None", p2: true);
 			return;
 		}
-		m_stateCtrl.SetToUIStateExtra("OnlyIcon", true);
-		m_numGroup.SetActiveSafely(_1: true);
-		m_numText.text = ConfigDataSBSectHuanShouCrystalStrengthenInfo.GetLevelByExp(_1.TotalExp).ToString();
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.CrystalId);
+		m_stateCtrl.SetToUIStateExtra("OnlyIcon", p2: true);
+		m_numGroup.SetActiveSafely(p2: true);
+		m_numText.text = ConfigDataSBSectHuanShouCrystalStrengthenInfo.GetLevelByExp(p1.TotalExp).ToString();
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.CrystalId);
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 	}
 
-	public void SetAddActive(bool _1)
+	public void SetAddActive(bool p1)
 	{
-		m_addImage.SetActiveSafely(_1);
+		m_addImage.SetActiveSafely(p1);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectImage.SetActiveSafely(_1);
+		m_selectImage.SetActiveSafely(p1);
 	}
 
 	public void ShowChg()

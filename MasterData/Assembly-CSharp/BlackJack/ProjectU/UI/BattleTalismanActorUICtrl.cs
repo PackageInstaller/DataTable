@@ -34,9 +34,9 @@ public class BattleTalismanActorUICtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemTemplate.SetActiveSafely(_1: false);
+		m_itemTemplate.SetActiveSafely(p2: false);
 		RegisterEvents();
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		Refresh();
 	}
 
@@ -74,21 +74,21 @@ public class BattleTalismanActorUICtrl : UIControllerBase
 
 	private void RegisterEvents()
 	{
-		Singleton<EventManager>.Instance._0024RNb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, OnTeamActive);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.CombatFlow_OnActorActionEnd, OnActorActionEnd);
-		Singleton<EventManager>.Instance._0024QNb<BattleActorInfo>(EventID.BattleFocusActor, OnActorFocus);
+		Singleton<EventManager>.Instance._0024Xob<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, OnTeamActive);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.CombatFlow_OnActorActionEnd, OnActorActionEnd);
+		Singleton<EventManager>.Instance._0024Wob<BattleActorInfo>(EventID.BattleFocusActor, OnActorFocus);
 	}
 
 	private void UnregisterEvents()
 	{
-		Singleton<EventManager>.Instance._0024uNb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, OnTeamActive);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.CombatFlow_OnActorActionEnd, OnActorActionEnd);
-		Singleton<EventManager>.Instance._0024tNb<BattleActorInfo>(EventID.BattleFocusActor, OnActorFocus);
+		Singleton<EventManager>.Instance._0024aOb<BattleTeamBase, bool, Action>(EventID.BattleEvent_BattleTeamActiving, OnTeamActive);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.CombatFlow_OnActorActionEnd, OnActorActionEnd);
+		Singleton<EventManager>.Instance._0024zob<BattleActorInfo>(EventID.BattleFocusActor, OnActorFocus);
 	}
 
-	private void OnTeamActive(BattleTeamBase _1, bool _1, Action _1)
+	private void OnTeamActive(BattleTeamBase p1, bool p2, Action p3)
 	{
-		bool flag = TeamUtility.IsHostTeam(_1);
+		bool flag = TeamUtility.IsHostTeam(p1);
 		gameObject.SetActiveSafely(flag);
 		m_selectedActorId = 0;
 		if (flag)
@@ -96,18 +96,18 @@ public class BattleTalismanActorUICtrl : UIControllerBase
 			m_formationActorCount = -1;
 			Refresh();
 		}
-		_1?.Invoke();
+		p3?.Invoke();
 	}
 
-	private void OnActorActionEnd(int _1)
+	private void OnActorActionEnd(int p1)
 	{
 		Refresh();
 	}
 
-	private void OnActorFocus(BattleActorInfo _1)
+	private void OnActorFocus(BattleActorInfo p1)
 	{
-		BattleActorChar battleActorChar = _1?.BattleActor;
-		m_selectedActorId = ((battleActorChar != null && battleActorChar._0024GFC() == BattleStaticVar.hostTeam) ? battleActorChar._0024AFC() : 0);
+		BattleActorChar battleActorChar = p1?.BattleActor;
+		m_selectedActorId = ((battleActorChar != null && battleActorChar._0024cGC() == BattleStaticVar.hostTeam) ? battleActorChar._0024wgC() : 0);
 		Refresh();
 	}
 
@@ -119,22 +119,22 @@ public class BattleTalismanActorUICtrl : UIControllerBase
 		{
 			return;
 		}
-		List<LingMaiDamageRateInfo> list = mainBattle._0024nYC();
+		List<LingMaiDamageRateInfo> list = mainBattle._0024oZC();
 		BattleActorChar battleActorChar = BattleActorInfoManager.Instance.GetActor(m_selectedActorId)?.BattleActor;
 		BattleActorChar displayActor = GetDisplayActor(battleActorChar);
 		int num = -1;
-		if (battleActorChar != null && !battleActorChar._0024HFC())
+		if (battleActorChar != null && !battleActorChar._0024dGC())
 		{
 			for (int num2 = list.Count - 1; num2 >= 0; num2--)
 			{
-				if (list.get_Item(num2).m_charId == displayActor._0024MIC())
+				if (list.get_Item(num2).m_charId == displayActor._0024IJC())
 				{
 					num = num2;
 					break;
 				}
 			}
 		}
-		else if (battleActorChar != null && battleActorChar._0024MjC() && list.Count > 0 && list.get_Item(list.Count - 1).m_charId == displayActor._0024MIC())
+		else if (battleActorChar != null && battleActorChar._0024IkC() && list.Count > 0 && list.get_Item(list.Count - 1).m_charId == displayActor._0024IJC())
 		{
 			num = list.Count - 1;
 		}
@@ -145,10 +145,10 @@ public class BattleTalismanActorUICtrl : UIControllerBase
 			GetActorItem(num3).UpdateView(lingMaiDamageRateInfo.m_charId, num3 + 1, i == num, lingMaiDamageRateInfo);
 			num3++;
 		}
-		if (battleActorChar != null && battleActorChar._0024HFC() && num < 0)
+		if (battleActorChar != null && battleActorChar._0024dGC() && num < 0)
 		{
 			UpdateSelectRateInfo(battleActorChar, mainBattle);
-			GetActorItem(num3).UpdateView(displayActor._0024MIC(), num3 + 1, _1: true, m_selectRateInfo);
+			GetActorItem(num3).UpdateView(displayActor._0024IJC(), num3 + 1, p3: true, m_selectRateInfo);
 			num3++;
 		}
 		int num4 = Math.Max(num3, GetFormationActorCount(hostTeam));
@@ -158,17 +158,17 @@ public class BattleTalismanActorUICtrl : UIControllerBase
 		}
 		for (int k = num4; k < m_actorItemCtrls.Count; k++)
 		{
-			m_actorItemCtrls.get_Item(k).gameObject.SetActiveSafely(_1: false);
+			m_actorItemCtrls.get_Item(k).gameObject.SetActiveSafely(p2: false);
 		}
 		LayoutRebuilder.ForceRebuildLayoutImmediate(m_scrollRect.content);
 		Canvas.ForceUpdateCanvases();
 		ScrollToLastDataItem(num3);
 	}
 
-	private void ScrollToLastDataItem(int _1)
+	private void ScrollToLastDataItem(int p1)
 	{
 		m_scrollRect.StopMovement();
-		if (_1 <= 0 || _1 > m_actorItemCtrls.Count)
+		if (p1 <= 0 || p1 > m_actorItemCtrls.Count)
 		{
 			m_scrollRect.horizontalNormalizedPosition = 0f;
 			return;
@@ -181,21 +181,21 @@ public class BattleTalismanActorUICtrl : UIControllerBase
 			m_scrollRect.horizontalNormalizedPosition = 0f;
 			return;
 		}
-		RectTransform rectTransform = m_actorItemCtrls.get_Item(_1 - 1).transform as RectTransform;
+		RectTransform rectTransform = m_actorItemCtrls.get_Item(p1 - 1).transform as RectTransform;
 		float num2 = content.InverseTransformPoint(rectTransform.TransformPoint(new Vector3(rectTransform.rect.xMax, rectTransform.rect.center.y, 0f))).x - content.rect.xMin - viewport.rect.width;
 		m_scrollRect.horizontalNormalizedPosition = Mathf.Clamp01(num2 / num);
 	}
 
-	private int GetFormationActorCount(BattleTeamBase _1)
+	private int GetFormationActorCount(BattleTeamBase p1)
 	{
 		if (m_formationActorCount >= 0)
 		{
 			return m_formationActorCount;
 		}
 		m_formationActorCount = 0;
-		foreach (BattleActorBase item in _1._0024JHA())
+		foreach (BattleActorBase item in p1._0024yHA())
 		{
-			if (item is BattleActorChar battleActorChar && battleActorChar._0024aFC() == BattleActorType.Player && battleActorChar._0024ZfC() == BattleActorSourceType.Formation && !battleActorChar._0024MFC())
+			if (item is BattleActorChar battleActorChar && battleActorChar._0024VgC() == BattleActorType.Player && battleActorChar._0024vgC() == BattleActorSourceType.Formation && !battleActorChar._0024iGC())
 			{
 				m_formationActorCount++;
 			}
@@ -203,11 +203,11 @@ public class BattleTalismanActorUICtrl : UIControllerBase
 		return m_formationActorCount;
 	}
 
-	private BattleActorChar GetActor(BattleTeamBase _1, int _1)
+	private BattleActorChar GetActor(BattleTeamBase p1, int p2)
 	{
-		foreach (BattleActorBase item in _1._0024JHA())
+		foreach (BattleActorBase item in p1._0024yHA())
 		{
-			if (item is BattleActorChar battleActorChar && battleActorChar._0024aFC() == BattleActorType.Player && battleActorChar._0024ZfC() == BattleActorSourceType.Formation && battleActorChar._0024MIC() == _1)
+			if (item is BattleActorChar battleActorChar && battleActorChar._0024VgC() == BattleActorType.Player && battleActorChar._0024vgC() == BattleActorSourceType.Formation && battleActorChar._0024IJC() == p2)
 			{
 				return battleActorChar;
 			}
@@ -215,43 +215,43 @@ public class BattleTalismanActorUICtrl : UIControllerBase
 		return null;
 	}
 
-	private BattleTalismanActorItemUICtrl GetActorItem(int _1)
+	private BattleTalismanActorItemUICtrl GetActorItem(int p1)
 	{
-		while (m_actorItemCtrls.Count <= _1)
+		while (m_actorItemCtrls.Count <= p1)
 		{
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_itemTemplate, m_content);
-			gameObject.SetActiveSafely(_1: true);
-			m_actorItemCtrls.Add(GameObjectUtility.AddControllerToGameObject<BattleTalismanActorItemUICtrl>(gameObject));
+			GameObject p2 = GameObjectInstanteUtil.Instantiate(m_itemTemplate, m_content);
+			p2.SetActiveSafely(p2: true);
+			m_actorItemCtrls.Add(GameObjectUtility.AddControllerToGameObject<BattleTalismanActorItemUICtrl>(p2));
 			m_actorItemCtrls.get_Item(m_actorItemCtrls.Count - 1).EventOnClick += OnActorItemClick;
 		}
-		return m_actorItemCtrls.get_Item(_1);
+		return m_actorItemCtrls.get_Item(p1);
 	}
 
-	private void UpdateSelectRateInfo(BattleActorChar _1, BattleBase _1)
+	private void UpdateSelectRateInfo(BattleActorChar p1, BattleBase p2)
 	{
 		if (m_selectRateInfo == null)
 		{
 			m_selectRateInfo = new LingMaiDamageRateInfo(0, 0, 0);
 		}
-		m_selectRateInfo.m_charId = GetDisplayActor(_1)._0024MIC();
-		m_selectRateInfo.m_baseRate = _1._0024KYC(_1);
-		m_selectRateInfo.m_finalRate = _1._0024lYC(_1);
+		m_selectRateInfo.m_charId = GetDisplayActor(p1)._0024IJC();
+		m_selectRateInfo.m_baseRate = p2._0024LZC(p1);
+		m_selectRateInfo.m_finalRate = p2._0024mZC(p1);
 	}
 
-	private BattleActorChar GetDisplayActor(BattleActorChar _1)
+	private BattleActorChar GetDisplayActor(BattleActorChar p1)
 	{
-		if (_1 == null || _1.Master == null)
+		if (p1 == null || p1.Master == null)
 		{
-			return _1;
+			return p1;
 		}
-		return _1.Master;
+		return p1.Master;
 	}
 
-	private void OnActorItemClick(RectTransform _1)
+	private void OnActorItemClick(RectTransform p1)
 	{
 		if (EventOnActorClick != null)
 		{
-			EventOnActorClick(_1);
+			EventOnActorClick(p1);
 		}
 	}
 }

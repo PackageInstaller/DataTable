@@ -11,7 +11,7 @@ using ProjectU.LogicComp.DataStruct;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class WeaponManualUITask(string _1) : UITask(typeof(WeaponManualUITask).Name)
+public sealed class WeaponManualUITask(string p1) : UITask(typeof(WeaponManualUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -42,11 +42,11 @@ public sealed class WeaponManualUITask(string _1) : UITask(typeof(WeaponManualUI
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static WeaponManualUITask StartTask(WeaponInfo _1, UIIntent _1, Action _1 = null)
+	public static WeaponManualUITask StartTask(WeaponInfo p1, UIIntent p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(WeaponManualUITask).Name);
-		uIIntentReturnable.SetParam("WeaponInfo", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is WeaponManualUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(WeaponManualUITask).Name);
+		uIIntentReturnable.SetParam("WeaponInfo", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) is WeaponManualUITask result))
 		{
 			Debug.LogError("start RiftUITask error! ");
 			return null;
@@ -54,16 +54,16 @@ public sealed class WeaponManualUITask(string _1) : UITask(typeof(WeaponManualUI
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -106,7 +106,7 @@ public sealed class WeaponManualUITask(string _1) : UITask(typeof(WeaponManualUI
 			m_mainCtrl.EventOnRefine += MainCtrlOnEventOnRefine;
 			m_mainCtrl.EventOnArtifactShow += MainCtrlOnEventOnArtifactShow;
 			m_mainCtrl.EventItemApproach += OnPathCb;
-			Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+			Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
 		}
 	}
 
@@ -119,7 +119,7 @@ public sealed class WeaponManualUITask(string _1) : UITask(typeof(WeaponManualUI
 			m_mainCtrl.EventOnArtifactShow -= MainCtrlOnEventOnArtifactShow;
 			m_mainCtrl.EventItemApproach -= OnPathCb;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void OnItemChangeCb()
@@ -134,7 +134,7 @@ public sealed class WeaponManualUITask(string _1) : UITask(typeof(WeaponManualUI
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(), p2: true, (UIProcess p1, bool p2) =>
 			{
 				DetailOpen();
 			});
@@ -154,15 +154,15 @@ public sealed class WeaponManualUITask(string _1) : UITask(typeof(WeaponManualUI
 	{
 	}
 
-	private void InitDataFromIntent(UIIntent _1)
+	private void InitDataFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentReturnable uIIntentReturnable)
+		if (p1 is UIIntentReturnable uIIntentReturnable)
 		{
 			m_weaponInfo = uIIntentReturnable.GetClassParam<WeaponInfo>("WeaponInfo");
 		}
 	}
 
-	private void OnQuitCb(UIControllerBase _1)
+	private void OnQuitCb(UIControllerBase p1)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
@@ -174,62 +174,62 @@ public sealed class WeaponManualUITask(string _1) : UITask(typeof(WeaponManualUI
 		}, FadeStyle.Black, -1f, 0f);
 	}
 
-	private void MainCtrlOnEventOnArtifactShow(WeaponInfo _1)
+	private void MainCtrlOnEventOnArtifactShow(WeaponInfo p1)
 	{
-		ArtifactQuestUITask.StartUITask(m_currIntent, _1.CharacterId);
+		ArtifactQuestUITask.StartUITask(m_currIntent, p1.CharacterId);
 	}
 
-	private void MainCtrlOnEventOnRefine(WeaponInfo _1, BagItem _1)
+	private void MainCtrlOnEventOnRefine(WeaponInfo p1, BagItem p2)
 	{
-		ConfigDataWeaponGradeInfo weaponGradeInfoByItemId = CharacterUtil.GetWeaponGradeInfoByItemId(_1.m_itemId);
+		ConfigDataWeaponGradeInfo weaponGradeInfoByItemId = CharacterUtil.GetWeaponGradeInfoByItemId(p2.m_itemId);
 		DoWeaponGradeUp(weaponGradeInfoByItemId);
 	}
 
-	private void OnPathCb(ItemType _1, int _1, int _1)
+	private void OnPathCb(ItemType p1, int p2, int p3)
 	{
 		SaveIntent(m_mainCtrl.m_curOpenManualItemCtrl);
-		ItemGetApproachUITask.StartUITask(_1, _1, m_currIntent, _1);
+		ItemGetApproachUITask.StartUITask(p1, p2, m_currIntent, p3);
 	}
 
-	private void SaveIntent(WeaponManualItemUIController _1)
+	private void SaveIntent(WeaponManualItemUIController p1)
 	{
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
-			uIIntentCustom.SetParam("WeaponManualItemUIController", _1);
+			uIIntentCustom.SetParam("WeaponManualItemUIController", p1);
 		}
 	}
 
-	private void DoWeaponGradeUp(ConfigDataWeaponGradeInfo _1)
+	private void DoWeaponGradeUp(ConfigDataWeaponGradeInfo p1)
 	{
 		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SmeltCompose))
 		{
 			return;
 		}
-		int charId = _1.CharId;
-		IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(charId);
+		int charId = p1.CharId;
+		IStaticActor staticActor = m_playerContext.GamePlayer._0024snD(charId);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(charId);
 		if (configDataCharacterInfo == null)
 		{
 			Debug.LogError("In WeaponManualUITask.DoWeaponGradeUp, ConfigDataCharacterInfo is null!");
 			return;
 		}
-		string arg = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+		string arg = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
 		if (staticActor == null)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ComposeTip7), arg));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ComposeTip7), arg));
 			return;
 		}
-		WeaponInfo weaponInfo = staticActor._0024HMd();
+		WeaponInfo weaponInfo = staticActor._0024JNd();
 		int grade = weaponInfo.Grade;
-		if (_1.Grade != grade)
+		if (p1.Grade != grade)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ComposeTip8), ConfigDataUtils._0024MGb(_1.NameStrKey)));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ComposeTip8), ConfigDataUtils._0024Shb(p1.NameStrKey)));
 			return;
 		}
-		m_playerContext.GamePlayer._0024iND(charId, out var _2);
-		if (_2 != 0)
+		m_playerContext.GamePlayer._0024kOD(charId, out var p2);
+		if (p2 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
 		CharacterWeaponGradeUpNetTask characterWeaponGradeUpNetTask = new CharacterWeaponGradeUpNetTask(charId);

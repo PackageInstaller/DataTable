@@ -54,28 +54,28 @@ public class FlopGameTalentTree2GainItemUIController : RollScrollItem
 		m_button.onClick.AddListener(OnGainItemClick);
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		m_gainId = _1;
+		m_gainId = p1;
 		ConfigDataTearlessGateFaBaoLevelEffectInfo configDataTearlessGateFaBaoLevelEffectInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoLevelEffectInfo(m_gainId);
 		if (configDataTearlessGateFaBaoLevelEffectInfo != null)
 		{
 			m_image.sprite = AssetUtility.GetSprite(configDataTearlessGateFaBaoLevelEffectInfo.Icon);
 			m_image.SetNativeSize();
-			m_nameText.text = ConfigDataUtils._0024MGb(configDataTearlessGateFaBaoLevelEffectInfo.NameStrKey);
-			m_descText.text = ConfigDataUtils._0024MGb(configDataTearlessGateFaBaoLevelEffectInfo.DescStrKey);
+			m_nameText.text = ConfigDataUtils._0024Shb(configDataTearlessGateFaBaoLevelEffectInfo.NameStrKey);
+			m_descText.text = ConfigDataUtils._0024Shb(configDataTearlessGateFaBaoLevelEffectInfo.DescStrKey);
 			ConfigDataTearlessGateFaBaoFacultyInfo configDataTearlessGateFaBaoFacultyInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoFacultyInfo(configDataTearlessGateFaBaoLevelEffectInfo.FaBaoId);
 			m_costText.text = configDataTearlessGateFaBaoFacultyInfo.EnergyCost.ToString();
-			int num = GameStaticVar.gamePlayer._0024WsD(configDataTearlessGateFaBaoLevelEffectInfo.FaBaoId)._0024sNC();
+			int num = GameStaticVar.gamePlayer._0024YtD(configDataTearlessGateFaBaoLevelEffectInfo.FaBaoId)._0024QOC();
 			m_stateCtrl.SetToUIStateExtra((num >= configDataTearlessGateFaBaoLevelEffectInfo.Level) ? "Normal" : "Grey");
-			ConfigDataTearlessGateFaBaoLevelEffectInfo configDataTearlessGateFaBaoLevelEffectInfo2 = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoLevelEffectInfo(_1);
+			ConfigDataTearlessGateFaBaoLevelEffectInfo configDataTearlessGateFaBaoLevelEffectInfo2 = ConfigDataLoader.Instance.GetConfigDataTearlessGateFaBaoLevelEffectInfo(p2);
 			m_activeObj.SetActiveSafely(configDataTearlessGateFaBaoLevelEffectInfo2 != null && configDataTearlessGateFaBaoLevelEffectInfo2.Level == configDataTearlessGateFaBaoLevelEffectInfo.Level);
 			CharacterUIUtility.ShowSign(configDataTearlessGateFaBaoFacultyInfo.ActorSign, m_propertyStateCtrl);
-			m_unlockText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TearlessGateFaBaoLevelEffectLockTip), UIUtility.GetChineseNumbers(configDataTearlessGateFaBaoLevelEffectInfo.Level));
+			m_unlockText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_TearlessGateFaBaoLevelEffectLockTip), UIUtility.GetChineseNumbers(configDataTearlessGateFaBaoLevelEffectInfo.Level));
 		}
 	}
 
-	public override void SetSelectState(bool _1)
+	public override void SetSelectState(bool p1)
 	{
 	}
 

@@ -7,9 +7,9 @@ public class GuildBattleSimulationStartNetTask : NetWorkTaskBase
 {
 	private int m_attackIndex;
 
-	public GuildBattleSimulationStartNetTask(int _1)
+	public GuildBattleSimulationStartNetTask(int p1)
 	{
-		m_attackIndex = _1;
+		m_attackIndex = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,9 +40,9 @@ public class GuildBattleSimulationStartNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	private void OnNetTaskAck(int _1, int _1)
+	private void OnNetTaskAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 }

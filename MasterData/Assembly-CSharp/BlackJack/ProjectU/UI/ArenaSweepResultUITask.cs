@@ -38,11 +38,11 @@ public class ArenaSweepResultUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ArenaSweepResultUITask StartTask(BattleResultDataCollection _1)
+	public static ArenaSweepResultUITask StartTask(BattleResultDataCollection p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(ArenaSweepResultUITask).Name);
-		uIIntentCustom.SetParam("collection", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is ArenaSweepResultUITask result))
+		uIIntentCustom.SetParam("collection", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is ArenaSweepResultUITask result))
 		{
 			Debug.LogError("start ArenaSweepResultUITask error! ");
 			return null;
@@ -50,27 +50,27 @@ public class ArenaSweepResultUITask : UITask
 		return result;
 	}
 
-	public ArenaSweepResultUITask(string _1)
-		: base(_1)
+	public ArenaSweepResultUITask(string p1)
+		: base(p1)
 	{
 		RegisterListener();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_collection = _1.GetClassParam<BattleResultDataCollection>("collection");
+		m_collection = p1.GetClassParam<BattleResultDataCollection>("collection");
 	}
 
 	protected override void InitAllUIControllers()

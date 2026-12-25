@@ -44,11 +44,11 @@ public sealed class VoucherNumQueryReq : IMessage<VoucherNumQueryReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public VoucherNumQueryReq(VoucherNumQueryReq _1)
+	public VoucherNumQueryReq(VoucherNumQueryReq p1)
 		: this()
 	{
-		ZiLongVoucherId_ = _1.ZiLongVoucherId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ZiLongVoucherId_ = p1.ZiLongVoucherId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class VoucherNumQueryReq : IMessage<VoucherNumQueryReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as VoucherNumQueryReq);
+		return Equals(p1 as VoucherNumQueryReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(VoucherNumQueryReq _1)
+	public bool Equals(VoucherNumQueryReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ZiLongVoucherId != _1.ZiLongVoucherId)
+		if (ZiLongVoucherId != p1.ZiLongVoucherId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class VoucherNumQueryReq : IMessage<VoucherNumQueryReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ZiLongVoucherId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(ZiLongVoucherId);
+			p1.WriteRawTag(10);
+			p1.WriteString(ZiLongVoucherId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class VoucherNumQueryReq : IMessage<VoucherNumQueryReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(VoucherNumQueryReq _1)
+	public void MergeFrom(VoucherNumQueryReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ZiLongVoucherId.Length != 0)
+			if (p1.ZiLongVoucherId.Length != 0)
 			{
-				ZiLongVoucherId = _1.ZiLongVoucherId;
+				ZiLongVoucherId = p1.ZiLongVoucherId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				ZiLongVoucherId = _1.ReadString();
+				ZiLongVoucherId = p1.ReadString();
 			}
 		}
 	}

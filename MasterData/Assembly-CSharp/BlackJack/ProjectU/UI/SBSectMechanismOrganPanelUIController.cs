@@ -19,24 +19,24 @@ public class SBSectMechanismOrganPanelUIController : SBSectSkillPanelUIControlle
 
 	protected override UnderscoreLinkText DescText => m_descText;
 
-	public override void UpdateSkillPanel(int _1, SkillTypeEnum _1)
+	public override void UpdateSkillPanel(int p1, SkillTypeEnum p2)
 	{
-		base.UpdateSkillPanel(_1, _1);
-		UpdateLockTip(_1: true, 0);
+		base.UpdateSkillPanel(p1, p2);
+		UpdateLockTip(p1: true, 0);
 	}
 
-	public override void UpdateBuffPanel(int _1)
+	public override void UpdateBuffPanel(int p1)
 	{
-		base.UpdateBuffPanel(_1);
-		m_unlockTipRoot.SetActiveSafely(_1: false);
+		base.UpdateBuffPanel(p1);
+		m_unlockTipRoot.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateLockTip(bool _1, int _1)
+	public void UpdateLockTip(bool p1, int p2)
 	{
-		m_unlockTipRoot.SetActiveSafely(!_1);
-		if (!_1)
+		m_unlockTipRoot.SetActiveSafely(!p1);
+		if (!p1)
 		{
-			m_unlockTip.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectOrganSkillDetailLockTip), _1);
+			m_unlockTip.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectOrganSkillDetailLockTip), p2);
 		}
 	}
 }

@@ -61,12 +61,12 @@ public sealed class ChallengeRewardItem : IMessage<ChallengeRewardItem>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ChallengeRewardItem(ChallengeRewardItem _1)
+	public ChallengeRewardItem(ChallengeRewardItem p1)
 		: this()
 	{
-		AchievementNum_ = _1.AchievementNum_;
-		DropId_ = _1.DropId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		AchievementNum_ = p1.AchievementNum_;
+		DropId_ = p1.DropId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ChallengeRewardItem : IMessage<ChallengeRewardItem>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ChallengeRewardItem);
+		return Equals(p1 as ChallengeRewardItem);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ChallengeRewardItem _1)
+	public bool Equals(ChallengeRewardItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (AchievementNum != _1.AchievementNum)
+		if (AchievementNum != p1.AchievementNum)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ChallengeRewardItem : IMessage<ChallengeRewardItem>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (AchievementNum != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(AchievementNum);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(AchievementNum);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(DropId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ChallengeRewardItem : IMessage<ChallengeRewardItem>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ChallengeRewardItem _1)
+	public void MergeFrom(ChallengeRewardItem p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.AchievementNum != 0)
+			if (p1.AchievementNum != 0)
 			{
-				AchievementNum = _1.AchievementNum;
+				AchievementNum = p1.AchievementNum;
 			}
-			if (_1.DropId != 0)
+			if (p1.DropId != 0)
 			{
-				DropId = _1.DropId;
+				DropId = p1.DropId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				AchievementNum = _1.ReadInt32();
+				AchievementNum = p1.ReadInt32();
 				break;
 			case 16u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			}
 		}

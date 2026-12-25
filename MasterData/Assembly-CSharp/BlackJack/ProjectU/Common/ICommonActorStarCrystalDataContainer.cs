@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorStarCrystalDataContainer
 {
-	Dictionary<int, int> _0024VRC();
+	Dictionary<int, int> _0024uSC();
 }

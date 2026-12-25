@@ -19,14 +19,14 @@ public class BattleResultGDTribulation : BattleResultLocal
 	protected override void OnInit()
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		m_entryId = gamePlayer._0024zWd();
-		m_levelId = gamePlayer._0024ZWd();
-		m_difficulty = gamePlayer._0024axd();
+		m_entryId = gamePlayer._0024byd();
+		m_levelId = gamePlayer._0024Byd();
+		m_difficulty = gamePlayer._0024cyd();
 	}
 
-	protected override void OnBattleFinishNetTaskStop(Task _1)
+	protected override void OnBattleFinishNetTaskStop(Task p1)
 	{
-		base.OnBattleFinishNetTaskStop(_1);
+		base.OnBattleFinishNetTaskStop(p1);
 		if (ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(m_levelId).LevelType == GDTribulationLevelType.GDTribulationLevelType_BossBattle)
 		{
 			m_collection.needShowOldRegionResult = true;
@@ -52,9 +52,9 @@ public class BattleResultGDTribulation : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		GDBattleStartNetTask gDBattleStartNetTask = _1 as GDBattleStartNetTask;
+		GDBattleStartNetTask gDBattleStartNetTask = p1 as GDBattleStartNetTask;
 		HandleRestartBattleNetTask(gDBattleStartNetTask.IsNetworkError, gDBattleStartNetTask.Result);
 	}
 

@@ -43,25 +43,25 @@ public class HealInfo
 		m_showShieldHeal = -1;
 	}
 
-	public HealInfo(BattleActorChar _1, BattleActorChar _1, bool _1, int _1, int _1, int _1, int _1, HealFlag _1, bool _1)
+	public HealInfo(BattleActorChar p1, BattleActorChar p2, bool p3, int p4, int p5, int p6, int p7, HealFlag p8, bool p9)
 	{
-		m_srcActor = _1;
-		m_destActor = _1;
-		m_isHealSelf = _1;
-		m_heal = _1;
-		m_shieldHeal = _1;
-		m_showHeal = _1;
-		m_showShieldHeal = _1;
-		m_flag = _1;
-		m_isFromActiveSkill = _1;
+		m_srcActor = p1;
+		m_destActor = p2;
+		m_isHealSelf = p3;
+		m_heal = p4;
+		m_shieldHeal = p5;
+		m_showHeal = p6;
+		m_showShieldHeal = p7;
+		m_flag = p8;
+		m_isFromActiveSkill = p9;
 	}
 
-	public HealInfo _0024KyA()
+	public HealInfo _0024EYA()
 	{
 		return new HealInfo(m_srcActor, m_destActor, m_isHealSelf, m_heal, m_shieldHeal, m_showHeal, m_showShieldHeal, m_flag, m_isFromActiveSkill);
 	}
 
-	public bool _0024lyA()
+	public bool _0024fYA()
 	{
 		if (m_overHeal > 0)
 		{
@@ -75,11 +75,11 @@ public class HealInfo
 		StringBuilder stringBuilder = StrExt.GetStringBuilder();
 		if (m_srcActor != null)
 		{
-			stringBuilder.AppendFormat(" src actor:{0}", m_srcActor._0024AFC());
+			stringBuilder.AppendFormat(" src actor:{0}", m_srcActor._0024wgC());
 		}
 		if (m_destActor != null)
 		{
-			stringBuilder.AppendFormat(" dest actor:{0}", m_destActor._0024AFC());
+			stringBuilder.AppendFormat(" dest actor:{0}", m_destActor._0024wgC());
 		}
 		stringBuilder.AppendFormat(" heal:{0} overHeal:{1} Flag:{2} m_shieldHeal:{3}", m_heal, m_overHeal, m_flag, m_shieldHeal);
 		return stringBuilder.ToString();

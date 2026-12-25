@@ -8,15 +8,15 @@ public class SkillTrace
 
 	public int SkillID;
 
-	public SkillTrace(int _1)
+	public SkillTrace(int p1)
 	{
-		SkillID = _1;
+		SkillID = p1;
 	}
 
-	public FormulaTrace _0024QYA(string _1, BattleActorChar _1, BattleActorChar _1)
+	public FormulaTrace _0024LzA(string p1, BattleActorChar p2, BattleActorChar p3)
 	{
 		FormulaTrace formulaTrace = new FormulaTrace();
-		formulaTrace._0024pYA(_1, _1, _1);
+		formulaTrace._0024kzA(p1, p2, p3);
 		FormulaTraceLst.Add(formulaTrace);
 		return formulaTrace;
 	}

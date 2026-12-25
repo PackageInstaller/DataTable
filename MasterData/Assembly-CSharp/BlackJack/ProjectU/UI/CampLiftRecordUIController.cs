@@ -98,13 +98,13 @@ public sealed class CampLiftRecordUIController : UIControllerBase
 
 	public event Action<ConfigDataPictureAlbumOpenInfo> EventOnShareCb;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(bool _1 = false)
+	public void UpdateView(bool p1 = false)
 	{
 		int num = 0;
 		int num2 = 0;
@@ -117,18 +117,18 @@ public sealed class CampLiftRecordUIController : UIControllerBase
 			list.Sort(FrameListItemCompare);
 			foreach (ConfigDataPictureAlbumOpenInfo item in list)
 			{
-				bool _2 = false;
-				CampLiftRecordItemUIController campLiftRecordItemUIController = m_recordObjectPool.Allocate(out _2);
-				if (_2)
+				bool p2 = false;
+				CampLiftRecordItemUIController campLiftRecordItemUIController = m_recordObjectPool.Allocate(out p2);
+				if (p2)
 				{
 					campLiftRecordItemUIController.EventOnItemCb += CtrlOnEventOnItemCb;
 				}
 				campLiftRecordItemUIController.ShowItem(item);
-				if (_1 && num == 0)
+				if (p1 && num == 0)
 				{
 					num2++;
-					string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_DIARY_RECORD_ID), item.ID);
-					num = ((Singleton<RedPointSystem>.Instance._0024Ppb(text) != 0) ? num2 : 0);
+					string p3 = string.Format(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_DIARY_RECORD_ID), item.ID);
+					num = ((Singleton<RedPointSystem>.Instance._0024xPb(p3) != 0) ? num2 : 0);
 				}
 			}
 		}
@@ -137,15 +137,15 @@ public sealed class CampLiftRecordUIController : UIControllerBase
 			foreach (CampLiftRecordItemUIController item2 in m_recordObjectPool.GetList())
 			{
 				item2.ShowItem(item2.PictureAlbumOpenInfo);
-				if (_1 && num == 0)
+				if (p1 && num == 0)
 				{
 					num2++;
-					string text2 = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_DIARY_RECORD_ID), item2.PictureAlbumOpenInfo.ID);
-					num = ((Singleton<RedPointSystem>.Instance._0024Ppb(text2) != 0) ? num2 : 0);
+					string p4 = string.Format(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_DIARY_RECORD_ID), item2.PictureAlbumOpenInfo.ID);
+					num = ((Singleton<RedPointSystem>.Instance._0024xPb(p4) != 0) ? num2 : 0);
 				}
 			}
 		}
-		if (_1 && num != 0)
+		if (p1 && num != 0)
 		{
 			num--;
 			int num3 = num / 9;
@@ -157,21 +157,21 @@ public sealed class CampLiftRecordUIController : UIControllerBase
 			anchoredPosition.x = 0f - num5;
 			component.anchoredPosition = anchoredPosition;
 		}
-		m_recordShowPanel.SetActiveSafely(_1: false);
+		m_recordShowPanel.SetActiveSafely(p2: false);
 	}
 
-	public void ShowShareInfo(ConfigDataPictureAlbumOpenInfo _1, bool _1)
+	public void ShowShareInfo(ConfigDataPictureAlbumOpenInfo p1, bool p2)
 	{
-		m_albumOpenInfo = _1;
-		m_recordShowPanel.SetToUIStateExtra(_1 ? "Change" : "Show");
-		m_recordShowPanel.SetActiveSafely(_1: true);
-		m_bannerImage.sprite = AssetUtility.GetSprite(_1.ResourcePath);
-		SetShareBtnActive(_1: true);
+		m_albumOpenInfo = p1;
+		m_recordShowPanel.SetToUIStateExtra(p2 ? "Change" : "Show");
+		m_recordShowPanel.SetActiveSafely(p2: true);
+		m_bannerImage.sprite = AssetUtility.GetSprite(p1.ResourcePath);
+		SetShareBtnActive(p1: true);
 		m_unLockInfo.Clear();
 		foreach (KeyValuePair<int, ConfigDataPictureAlbumOpenInfo> item in ConfigDataLoader.Instance.GetAllConfigDataPictureAlbumOpenInfo())
 		{
 			ConfigDataPictureAlbumOpenInfo value = item.Value;
-			if (m_playerContext.GamePlayer._0024QAD(value.ID) != PictureAlbumState.Lock)
+			if (m_playerContext.GamePlayer._0024SBD(value.ID) != PictureAlbumState.Lock)
 			{
 				m_unLockInfo.Add(value);
 			}
@@ -180,10 +180,10 @@ public sealed class CampLiftRecordUIController : UIControllerBase
 		UpdateShareReward();
 	}
 
-	private int FrameListItemCompare(ConfigDataPictureAlbumOpenInfo _1, ConfigDataPictureAlbumOpenInfo _1)
+	private int FrameListItemCompare(ConfigDataPictureAlbumOpenInfo p1, ConfigDataPictureAlbumOpenInfo p2)
 	{
-		int num = _1.SortID - _1.SortID;
-		int result = _1.ID - _1.ID;
+		int num = p1.SortID - p2.SortID;
+		int result = p2.ID - p1.ID;
 		if (num != 0)
 		{
 			return num;
@@ -195,27 +195,27 @@ public sealed class CampLiftRecordUIController : UIControllerBase
 	{
 		if (m_unLockInfo.Count <= 0)
 		{
-			m_previousButton.SetActiveSafely(_1: false);
-			m_nextButton.SetActiveSafely(_1: false);
+			m_previousButton.SetActiveSafely(p2: false);
+			m_nextButton.SetActiveSafely(p2: false);
 			return;
 		}
-		m_previousButton.SetActiveSafely(_1: true);
+		m_previousButton.SetActiveSafely(p2: true);
 		if (m_albumOpenInfo.ID == m_unLockInfo.get_Item(0).ID)
 		{
-			m_previousButton.SetActiveSafely(_1: false);
+			m_previousButton.SetActiveSafely(p2: false);
 		}
-		m_nextButton.SetActiveSafely(_1: true);
+		m_nextButton.SetActiveSafely(p2: true);
 		if (m_albumOpenInfo.ID == m_unLockInfo.get_Item(m_unLockInfo.Count - 1).ID)
 		{
-			m_nextButton.SetActiveSafely(_1: false);
+			m_nextButton.SetActiveSafely(p2: false);
 		}
 	}
 
 	public void UpdateShareReward()
 	{
-		if (CampDiaryUtils.CanShare(m_playerContext.GamePlayer._0024QAD(m_albumOpenInfo.ID)))
+		if (CampDiaryUtils.CanShare(m_playerContext.GamePlayer._0024SBD(m_albumOpenInfo.ID)))
 		{
-			m_firstShareReward.SetActiveSafely(_1: true);
+			m_firstShareReward.SetActiveSafely(p2: true);
 			ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(m_albumOpenInfo.ShareMail);
 			if (configDataMailInfo.Attachments.Count > 0)
 			{
@@ -223,23 +223,23 @@ public sealed class CampLiftRecordUIController : UIControllerBase
 				m_rewardNum.text = itemInfo.Count.ToString();
 				UIUtility.SetItemIcon(m_rewardIconImage, itemInfo.ItemId, itemInfo.ItemType);
 			}
-			m_shareCount.SetTextSafely(GameStaticVar.gamePlayer._0024JzD(m_albumOpenInfo.ID).ToString());
+			m_shareCount.SetTextSafely(GameStaticVar.gamePlayer._0024Lae(m_albumOpenInfo.ID).ToString());
 		}
 		else
 		{
-			m_firstShareReward.SetActiveSafely(_1: false);
+			m_firstShareReward.SetActiveSafely(p2: false);
 		}
-		m_firstShareReward.SetActiveSafely(_1: false);
+		m_firstShareReward.SetActiveSafely(p2: false);
 	}
 
-	public void SetShareBtnActive(bool _1)
+	public void SetShareBtnActive(bool p1)
 	{
-		m_shareBackButton.SetActiveSafely(_1);
-		m_previousButton.SetActiveSafely(_1);
-		m_nextButton.SetActiveSafely(_1);
-		m_shareButton.SetActiveSafely(_1);
-		m_firstShareReward.SetActiveSafely(_1);
-		if (_1 && m_shareButtonState != null)
+		m_shareBackButton.SetActiveSafely(p1);
+		m_previousButton.SetActiveSafely(p1);
+		m_nextButton.SetActiveSafely(p1);
+		m_shareButton.SetActiveSafely(p1);
+		m_firstShareReward.SetActiveSafely(p1);
+		if (p1 && m_shareButtonState != null)
 		{
 			m_shareButtonState.SetToUIStateExtra("baocun");
 		}
@@ -256,7 +256,7 @@ public sealed class CampLiftRecordUIController : UIControllerBase
 		RectTransform component3 = m_viewportObj.GetComponent<RectTransform>();
 		m_pageWidth = component3.rect.width;
 		m_recordObjectPool.Setup(m_pictureItem.gameObject, m_contentObj);
-		m_pictureItem.SetActiveSafely(_1: false);
+		m_pictureItem.SetActiveSafely(p2: false);
 		m_backButton.onClick.AddListener(OnBackButtonCb);
 		m_shareBackButton.onClick.AddListener(OnShareBackBtnCb);
 		m_previousButton.onClick.AddListener(OnPreviousBtnCb);
@@ -266,14 +266,14 @@ public sealed class CampLiftRecordUIController : UIControllerBase
 
 	public void CloseShareInfo()
 	{
-		m_recordShowPanel.SetActiveSafely(_1: false);
+		m_recordShowPanel.SetActiveSafely(p2: false);
 	}
 
-	private void CtrlOnEventOnItemCb(CampLiftRecordItemUIController _1)
+	private void CtrlOnEventOnItemCb(CampLiftRecordItemUIController p1)
 	{
 		if (EventOnItemCb != null)
 		{
-			EventOnItemCb(_1.PictureAlbumOpenInfo, arg2: false);
+			EventOnItemCb(p1.PictureAlbumOpenInfo, arg2: false);
 		}
 	}
 

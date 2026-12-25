@@ -131,7 +131,7 @@ public sealed class ConfigDataGDTribulation3DSceneItemInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string Desc1StrKey
@@ -146,7 +146,7 @@ public sealed class ConfigDataGDTribulation3DSceneItemInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Desc1 => ConfigDataUtils._0024MGb(Desc1StrKey);
+	public string Desc1 => ConfigDataUtils._0024Shb(Desc1StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGDTribulation3DSceneItemInfo()
@@ -154,19 +154,19 @@ public sealed class ConfigDataGDTribulation3DSceneItemInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGDTribulation3DSceneItemInfo(ConfigDataGDTribulation3DSceneItemInfo _1)
+	public ConfigDataGDTribulation3DSceneItemInfo(ConfigDataGDTribulation3DSceneItemInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RootName_ = _1.RootName_;
-		LevelIds_ = _1.LevelIds_.Clone();
-		GroupId_ = _1.GroupId_;
-		UnlockCond_ = _1.UnlockCond_.Clone();
-		CompleteCond_ = _1.CompleteCond_.Clone();
-		NextLevelCompeletCond_ = _1.NextLevelCompeletCond_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		Desc1StrKey_ = _1.Desc1StrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RootName_ = p1.RootName_;
+		LevelIds_ = p1.LevelIds_.Clone();
+		GroupId_ = p1.GroupId_;
+		UnlockCond_ = p1.UnlockCond_.Clone();
+		CompleteCond_ = p1.CompleteCond_.Clone();
+		NextLevelCompeletCond_ = p1.NextLevelCompeletCond_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		Desc1StrKey_ = p1.Desc1StrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -176,59 +176,59 @@ public sealed class ConfigDataGDTribulation3DSceneItemInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGDTribulation3DSceneItemInfo);
+		return Equals(p1 as ConfigDataGDTribulation3DSceneItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGDTribulation3DSceneItemInfo _1)
+	public bool Equals(ConfigDataGDTribulation3DSceneItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (RootName != _1.RootName)
+		if (RootName != p1.RootName)
 		{
 			return false;
 		}
-		if (!LevelIds_.Equals(_1.LevelIds_))
+		if (!LevelIds_.Equals(p1.LevelIds_))
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (!UnlockCond_.Equals(_1.UnlockCond_))
+		if (!UnlockCond_.Equals(p1.UnlockCond_))
 		{
 			return false;
 		}
-		if (!CompleteCond_.Equals(_1.CompleteCond_))
+		if (!CompleteCond_.Equals(p1.CompleteCond_))
 		{
 			return false;
 		}
-		if (!NextLevelCompeletCond_.Equals(_1.NextLevelCompeletCond_))
+		if (!NextLevelCompeletCond_.Equals(p1.NextLevelCompeletCond_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (Desc1StrKey != _1.Desc1StrKey)
+		if (Desc1StrKey != p1.Desc1StrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -273,40 +273,40 @@ public sealed class ConfigDataGDTribulation3DSceneItemInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (RootName.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(RootName);
+			p1.WriteRawTag(26);
+			p1.WriteString(RootName);
 		}
-		LevelIds_.WriteTo(_1, _repeated_LevelIds_codec);
+		LevelIds_.WriteTo(p1, _repeated_LevelIds_codec);
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(GroupId);
 		}
-		UnlockCond_.WriteTo(_1, _repeated_UnlockCond_codec);
-		CompleteCond_.WriteTo(_1, _repeated_CompleteCond_codec);
-		NextLevelCompeletCond_.WriteTo(_1, _repeated_NextLevelCompeletCond_codec);
+		UnlockCond_.WriteTo(p1, _repeated_UnlockCond_codec);
+		CompleteCond_.WriteTo(p1, _repeated_CompleteCond_codec);
+		NextLevelCompeletCond_.WriteTo(p1, _repeated_NextLevelCompeletCond_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (Desc1StrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(Desc1StrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(Desc1StrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -346,24 +346,24 @@ public sealed class ConfigDataGDTribulation3DSceneItemInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGDTribulation3DSceneItemInfo _1)
+	public void MergeFrom(ConfigDataGDTribulation3DSceneItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.RootName.Length != 0)
+		if (p1.RootName.Length != 0)
 		{
-			RootName = _1.RootName;
+			RootName = p1.RootName;
 		}
 		if (LevelIds_ == CommonFields.DefaultInts)
 		{
 			LevelIds_ = CommonFields.TempInts;
-			LevelIds_.Add(_1.LevelIds_);
+			LevelIds_.Add(p1.LevelIds_);
 			if (LevelIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -375,16 +375,16 @@ public sealed class ConfigDataGDTribulation3DSceneItemInfo : IMessage<ConfigData
 		}
 		else
 		{
-			LevelIds_.Add(_1.LevelIds_);
+			LevelIds_.Add(p1.LevelIds_);
 		}
-		if (_1.GroupId != 0)
+		if (p1.GroupId != 0)
 		{
-			GroupId = _1.GroupId;
+			GroupId = p1.GroupId;
 		}
 		if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockCond_ = CommonFields.TempConditionInfos;
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 			if (UnlockCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -396,12 +396,12 @@ public sealed class ConfigDataGDTribulation3DSceneItemInfo : IMessage<ConfigData
 		}
 		else
 		{
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 		}
 		if (CompleteCond_ == CommonFields.DefaultConditionInfos)
 		{
 			CompleteCond_ = CommonFields.TempConditionInfos;
-			CompleteCond_.Add(_1.CompleteCond_);
+			CompleteCond_.Add(p1.CompleteCond_);
 			if (CompleteCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -413,12 +413,12 @@ public sealed class ConfigDataGDTribulation3DSceneItemInfo : IMessage<ConfigData
 		}
 		else
 		{
-			CompleteCond_.Add(_1.CompleteCond_);
+			CompleteCond_.Add(p1.CompleteCond_);
 		}
 		if (NextLevelCompeletCond_ == CommonFields.DefaultConditionInfos)
 		{
 			NextLevelCompeletCond_ = CommonFields.TempConditionInfos;
-			NextLevelCompeletCond_.Add(_1.NextLevelCompeletCond_);
+			NextLevelCompeletCond_.Add(p1.NextLevelCompeletCond_);
 			if (NextLevelCompeletCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -430,42 +430,42 @@ public sealed class ConfigDataGDTribulation3DSceneItemInfo : IMessage<ConfigData
 		}
 		else
 		{
-			NextLevelCompeletCond_.Add(_1.NextLevelCompeletCond_);
+			NextLevelCompeletCond_.Add(p1.NextLevelCompeletCond_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.Desc1StrKey.Length != 0)
+		if (p1.Desc1StrKey.Length != 0)
 		{
-			Desc1StrKey = _1.Desc1StrKey;
+			Desc1StrKey = p1.Desc1StrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				RootName = string.Intern(_1.ReadString());
+				RootName = string.Intern(p1.ReadString());
 				break;
 			case 32u:
 			case 34u:
 				if (LevelIds_ == CommonFields.DefaultInts)
 				{
 					LevelIds_ = CommonFields.TempInts;
-					LevelIds_.AddEntriesFrom(_1, _repeated_LevelIds_codec);
+					LevelIds_.AddEntriesFrom(p1, _repeated_LevelIds_codec);
 					if (LevelIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -477,17 +477,17 @@ public sealed class ConfigDataGDTribulation3DSceneItemInfo : IMessage<ConfigData
 				}
 				else
 				{
-					LevelIds_.AddEntriesFrom(_1, _repeated_LevelIds_codec);
+					LevelIds_.AddEntriesFrom(p1, _repeated_LevelIds_codec);
 				}
 				break;
 			case 40u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 50u:
 				if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockCond_ = CommonFields.TempConditionInfos;
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 					if (UnlockCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -499,14 +499,14 @@ public sealed class ConfigDataGDTribulation3DSceneItemInfo : IMessage<ConfigData
 				}
 				else
 				{
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 				}
 				break;
 			case 58u:
 				if (CompleteCond_ == CommonFields.DefaultConditionInfos)
 				{
 					CompleteCond_ = CommonFields.TempConditionInfos;
-					CompleteCond_.AddEntriesFrom(_1, _repeated_CompleteCond_codec);
+					CompleteCond_.AddEntriesFrom(p1, _repeated_CompleteCond_codec);
 					if (CompleteCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -518,14 +518,14 @@ public sealed class ConfigDataGDTribulation3DSceneItemInfo : IMessage<ConfigData
 				}
 				else
 				{
-					CompleteCond_.AddEntriesFrom(_1, _repeated_CompleteCond_codec);
+					CompleteCond_.AddEntriesFrom(p1, _repeated_CompleteCond_codec);
 				}
 				break;
 			case 66u:
 				if (NextLevelCompeletCond_ == CommonFields.DefaultConditionInfos)
 				{
 					NextLevelCompeletCond_ = CommonFields.TempConditionInfos;
-					NextLevelCompeletCond_.AddEntriesFrom(_1, _repeated_NextLevelCompeletCond_codec);
+					NextLevelCompeletCond_.AddEntriesFrom(p1, _repeated_NextLevelCompeletCond_codec);
 					if (NextLevelCompeletCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -537,14 +537,14 @@ public sealed class ConfigDataGDTribulation3DSceneItemInfo : IMessage<ConfigData
 				}
 				else
 				{
-					NextLevelCompeletCond_.AddEntriesFrom(_1, _repeated_NextLevelCompeletCond_codec);
+					NextLevelCompeletCond_.AddEntriesFrom(p1, _repeated_NextLevelCompeletCond_codec);
 				}
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				Desc1StrKey = string.Intern(_1.ReadString());
+				Desc1StrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Battle;
 
 public class ModeOfSelectSummonBeastGrid : ModeBase
 {
-	public override void Process(BattleModeHandler _1, Grid2D _1)
+	public override void Process(BattleModeHandler p1, Grid2D p2)
 	{
-		if (BattleHelper._0024VUb(_1.ActiveControllerId, _1.ActiveHuanShouId, _1))
+		if (BattleHelper._0024dVb(p1.ActiveControllerId, p1.ActiveHuanShouId, p2))
 		{
-			_1.SetUIState2SummonBeastConfirm(_1);
+			p1.SetUIState2SummonBeastConfirm(p2);
 		}
 	}
 }

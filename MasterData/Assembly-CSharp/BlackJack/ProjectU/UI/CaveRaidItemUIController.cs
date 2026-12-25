@@ -35,16 +35,16 @@ public class CaveRaidItemUIController : UIControllerBase
 
 	public BagItem itemInfo => m_info;
 
-	public void UpdateView(BagItem _1, int _1)
+	public void UpdateView(BagItem p1, int p2)
 	{
-		m_info = _1;
-		UIUtility.SetItemRarityIcon(m_quailtyImage, _1.m_itemId, _1.m_type);
-		UIUtility.SetItemIcon(m_iconImage, _1.m_itemId, _1.m_type);
-		m_countText.text = _1.ToString();
-		if (_1.ItemConfig != null && !string.IsNullOrEmpty(_1.ItemConfig.SpecialTagIcon))
+		m_info = p1;
+		UIUtility.SetItemRarityIcon(m_quailtyImage, p1.m_itemId, p1.m_type);
+		UIUtility.SetItemIcon(m_iconImage, p1.m_itemId, p1.m_type);
+		m_countText.text = p2.ToString();
+		if (p1.ItemConfig != null && !string.IsNullOrEmpty(p1.ItemConfig.SpecialTagIcon))
 		{
 			m_profTagImage.enabled = true;
-			m_profTagImage.sprite = AssetUtility.GetSprite(_1.ItemConfig.SpecialTagIcon);
+			m_profTagImage.sprite = AssetUtility.GetSprite(p1.ItemConfig.SpecialTagIcon);
 		}
 		else
 		{
@@ -53,10 +53,10 @@ public class CaveRaidItemUIController : UIControllerBase
 		m_btn.onClick.AddListener(OnClicked);
 	}
 
-	public void SetEnabled(bool _1)
+	public void SetEnabled(bool p1)
 	{
-		m_isEnabled = _1;
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Gray");
+		m_isEnabled = p1;
+		m_mainStateCtrl.SetToUIStateExtra(p1 ? "Normal" : "Gray");
 	}
 
 	public void OnClicked()

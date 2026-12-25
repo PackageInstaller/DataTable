@@ -24,17 +24,17 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 
 		internal int m_hashcode;
 
-		internal Node(TKey _1, TValue _1, int _1)
-			: this(_1, _1, _1, (Node)null)
+		internal Node(TKey p1, TValue p2, int p3)
+			: this(p1, p2, p3, (Node)null)
 		{
 		}
 
-		internal Node(TKey _1, TValue _1, int _1, Node _1)
+		internal Node(TKey p1, TValue p2, int p3, Node p4)
 		{
-			m_key = _1;
-			m_value = _1;
-			m_next = _1;
-			m_hashcode = _1;
+			m_key = p1;
+			m_value = p2;
+			m_next = p4;
+			m_hashcode = p3;
 		}
 	}
 
@@ -50,9 +50,9 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 
 		public object Current => Entry;
 
-		internal DictionaryEnumerator(ConcurrentDictionary<TKey, TValue> _1)
+		internal DictionaryEnumerator(ConcurrentDictionary<TKey, TValue> p1)
 		{
-			m_enumerator = _1.GetEnumerator();
+			m_enumerator = p1.GetEnumerator();
 		}
 
 		public bool MoveNext()
@@ -87,23 +87,23 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 
 	private const int DEFAULT_CAPACITY = 31;
 
-	public TValue this[TKey _1]
+	public TValue this[TKey p1]
 	{
 		get
 		{
-			if (!TryGetValue(_1, out var _2))
+			if (!TryGetValue(p1, out var p2))
 			{
 				throw new KeyNotFoundException();
 			}
-			return _2;
+			return p2;
 		}
 		set
 		{
-			if (_1 == null)
+			if (p1 == null)
 			{
 				throw new ArgumentNullException("key");
 			}
-			TryAddInternal(_1, value, _1: true, _1: true, out var _);
+			TryAddInternal(p1, value, p3: true, p4: true, out var _);
 		}
 	}
 
@@ -112,10 +112,10 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 		get
 		{
 			int num = 0;
-			int  = 0;
+			int p = 0;
 			try
 			{
-				AcquireAllLocks(ref );
+				AcquireAllLocks(ref p);
 				for (int i = 0; i < m_countPerLock.Length; i++)
 				{
 					num += m_countPerLock[i];
@@ -124,7 +124,7 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 			}
 			finally
 			{
-				ReleaseLocks(0, );
+				ReleaseLocks(0, p);
 			}
 		}
 	}
@@ -133,10 +133,10 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 	{
 		get
 		{
-			int  = 0;
+			int p = 0;
 			try
 			{
-				AcquireAllLocks(ref );
+				AcquireAllLocks(ref p);
 				for (int i = 0; i < m_countPerLock.Length; i++)
 				{
 					if (m_countPerLock[i] != 0)
@@ -147,7 +147,7 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 			}
 			finally
 			{
-				ReleaseLocks(0, );
+				ReleaseLocks(0, p);
 			}
 			return true;
 		}
@@ -168,26 +168,26 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 	ICollection IDictionary.Values => GetValues();
 
 	// C# has no syntax for parameterized property 'System.Collections.IDictionary.Item'.
-	object IDictionary.get_Item(object _1)
+	object IDictionary.get_Item(object p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("key");
 		}
-		if (_1 is TKey && TryGetValue((TKey)_1, out var _2))
+		if (p1 is TKey && TryGetValue((TKey)p1, out var p2))
 		{
-			return _2;
+			return p2;
 		}
 		return null;
 	}
 
-	void IDictionary.set_Item(object _1, object _1)
+	void IDictionary.set_Item(object p1, object p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("key");
 		}
-		if (!(_1 is TKey))
+		if (!(p1 is TKey))
 		{
 			throw new ArgumentException(GetResource("ConcurrentDictionary_TypeOfKeyIncorrect"));
 		}
@@ -195,7 +195,7 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 		{
 			throw new ArgumentException(GetResource("ConcurrentDictionary_TypeOfValueIncorrect"));
 		}
-		this[(TKey)_1] = (TValue)value;
+		this[(TKey)p1] = (TValue)value;
 	}
 
 	bool ICollection.IsSynchronized => false;
@@ -215,144 +215,144 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 	{
 	}
 
-	public ConcurrentDictionary(int _1, int _1)
-		: this(_1, _1, (IEqualityComparer<TKey>)EqualityComparer<TKey>.Default)
+	public ConcurrentDictionary(int p1, int p2)
+		: this(p1, p2, (IEqualityComparer<TKey>)EqualityComparer<TKey>.Default)
 	{
 	}
 
-	public ConcurrentDictionary(IEnumerable<KeyValuePair<TKey, TValue>> _1)
-		: this(_1, (IEqualityComparer<TKey>)EqualityComparer<TKey>.Default)
+	public ConcurrentDictionary(IEnumerable<KeyValuePair<TKey, TValue>> p1)
+		: this(p1, (IEqualityComparer<TKey>)EqualityComparer<TKey>.Default)
 	{
 	}
 
-	public ConcurrentDictionary(IEqualityComparer<TKey> _1)
-		: this(DefaultConcurrencyLevel, 31, _1)
+	public ConcurrentDictionary(IEqualityComparer<TKey> p1)
+		: this(DefaultConcurrencyLevel, 31, p1)
 	{
 	}
 
-	public ConcurrentDictionary(IEnumerable<KeyValuePair<TKey, TValue>> _1, IEqualityComparer<TKey> _1)
-		: this(DefaultConcurrencyLevel, _1, _1)
+	public ConcurrentDictionary(IEnumerable<KeyValuePair<TKey, TValue>> p1, IEqualityComparer<TKey> p2)
+		: this(DefaultConcurrencyLevel, p1, p2)
 	{
 	}
 
-	public ConcurrentDictionary(int _1, IEnumerable<KeyValuePair<TKey, TValue>> _1, IEqualityComparer<TKey> _1)
-		: this(_1, 31, _1)
+	public ConcurrentDictionary(int p1, IEnumerable<KeyValuePair<TKey, TValue>> p2, IEqualityComparer<TKey> p3)
+		: this(p1, 31, p3)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			throw new ArgumentNullException("collection");
 		}
-		if (_1 == null)
+		if (p3 == null)
 		{
 			throw new ArgumentNullException("comparer");
 		}
-		InitializeFromCollection(_1);
+		InitializeFromCollection(p2);
 	}
 
-	private void InitializeFromCollection(IEnumerable<KeyValuePair<TKey, TValue>> _1)
+	private void InitializeFromCollection(IEnumerable<KeyValuePair<TKey, TValue>> p1)
 	{
-		foreach (KeyValuePair<TKey, TValue> item in _1)
+		foreach (KeyValuePair<TKey, TValue> item in p1)
 		{
 			if (item.Key == null)
 			{
 				throw new ArgumentNullException("key");
 			}
-			if (!TryAddInternal(item.Key, item.Value, _1: false, _1: false, out var _))
+			if (!TryAddInternal(item.Key, item.Value, p3: false, p4: false, out var _))
 			{
 				throw new ArgumentException(GetResource("ConcurrentDictionary_SourceContainsDuplicateKeys"));
 			}
 		}
 	}
 
-	public ConcurrentDictionary(int _1, int _1, IEqualityComparer<TKey> _1)
+	public ConcurrentDictionary(int p1, int p2, IEqualityComparer<TKey> p3)
 	{
-		if (_1 < 1)
+		if (p1 < 1)
 		{
 			throw new ArgumentOutOfRangeException("concurrencyLevel", GetResource("ConcurrentDictionary_ConcurrencyLevelMustBePositive"));
 		}
-		if (_1 < 0)
+		if (p2 < 0)
 		{
 			throw new ArgumentOutOfRangeException("capacity", GetResource("ConcurrentDictionary_CapacityMustNotBeNegative"));
 		}
-		if (_1 == null)
+		if (p3 == null)
 		{
 			throw new ArgumentNullException("comparer");
 		}
-		if (_1 < _1)
+		if (p2 < p1)
 		{
-			_1 = _1;
+			p2 = p1;
 		}
-		m_locks = new object[_1];
+		m_locks = new object[p1];
 		for (int i = 0; i < m_locks.Length; i++)
 		{
 			m_locks[i] = new object();
 		}
 		m_countPerLock = new int[m_locks.Length];
-		m_buckets = new Node[_1];
-		m_comparer = _1;
+		m_buckets = new Node[p2];
+		m_comparer = p3;
 	}
 
-	public bool TryAdd(TKey _1, TValue _1)
+	public bool TryAdd(TKey p1, TValue p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("key");
 		}
-		TValue _2;
-		return TryAddInternal(_1, _1, _1: false, _1: true, out _2);
+		TValue p3;
+		return TryAddInternal(p1, p2, p3: false, p4: true, out p3);
 	}
 
-	public bool ContainsKey(TKey _1)
+	public bool ContainsKey(TKey p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("key");
 		}
-		TValue _2;
-		return TryGetValue(_1, out _2);
+		TValue p2;
+		return TryGetValue(p1, out p2);
 	}
 
-	public bool TryRemove(TKey _1, out TValue _1)
+	public bool TryRemove(TKey p1, out TValue p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("key");
 		}
-		return TryRemoveInternal(_1, out _1, _1: false, default);
+		return TryRemoveInternal(p1, out p2, p3: false, default);
 	}
 
-	private bool TryRemoveInternal(TKey _1, out TValue _1, bool _1, TValue _1)
+	private bool TryRemoveInternal(TKey p1, out TValue p2, bool p3, TValue p4)
 	{
 		while (true)
 		{
 			Node[] buckets = m_buckets;
-			GetBucketAndLockNo(m_comparer.GetHashCode(_1), out var _2, out var _3, buckets.Length);
-			lock (m_locks[_3])
+			GetBucketAndLockNo(m_comparer.GetHashCode(p1), out var p5, out var p6, buckets.Length);
+			lock (m_locks[p6])
 			{
 				if (buckets != m_buckets)
 				{
 					continue;
 				}
 				Node node = null;
-				for (Node node2 = m_buckets[_2]; node2 != null; node2 = node2.m_next)
+				for (Node node2 = m_buckets[p5]; node2 != null; node2 = node2.m_next)
 				{
-					if (m_comparer.Equals(node2.m_key, _1))
+					if (m_comparer.Equals(node2.m_key, p1))
 					{
-						if (_1 && !EqualityComparer<TValue>.Default.Equals(_1, node2.m_value))
+						if (p3 && !EqualityComparer<TValue>.Default.Equals(p4, node2.m_value))
 						{
-							_1 = default;
+							p2 = default;
 							return false;
 						}
 						if (node == null)
 						{
-							m_buckets[_2] = node2.m_next;
+							m_buckets[p5] = node2.m_next;
 						}
 						else
 						{
 							node.m_next = node2.m_next;
 						}
-						_1 = node2.m_value;
-						m_countPerLock[_3]--;
+						p2 = node2.m_value;
+						m_countPerLock[p6]--;
 						return true;
 					}
 					node = node2;
@@ -360,62 +360,62 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 				break;
 			}
 		}
-		_1 = default;
+		p2 = default;
 		return false;
 	}
 
-	public bool TryGetValue(TKey _1, out TValue _1)
+	public bool TryGetValue(TKey p1, out TValue p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("key");
 		}
 		Node[] buckets = m_buckets;
-		GetBucketAndLockNo(m_comparer.GetHashCode(_1), out var _2, out var _, buckets.Length);
-		Node node = buckets[_2];
+		GetBucketAndLockNo(m_comparer.GetHashCode(p1), out var p3, out var _, buckets.Length);
+		Node node = buckets[p3];
 		Thread.MemoryBarrier();
 		while (node != null)
 		{
-			if (m_comparer.Equals(node.m_key, _1))
+			if (m_comparer.Equals(node.m_key, p1))
 			{
-				_1 = node.m_value;
+				p2 = node.m_value;
 				return true;
 			}
 			node = node.m_next;
 		}
-		_1 = default;
+		p2 = default;
 		return false;
 	}
 
-	public bool TryUpdate(TKey _1, TValue _1, TValue _1)
+	public bool TryUpdate(TKey p1, TValue p2, TValue p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("key");
 		}
-		int hashCode = m_comparer.GetHashCode(_1);
+		int hashCode = m_comparer.GetHashCode(p1);
 		IEqualityComparer<TValue> equalityComparer = EqualityComparer<TValue>.Default;
 		while (true)
 		{
 			Node[] buckets = m_buckets;
-			GetBucketAndLockNo(hashCode, out var _2, out var _3, buckets.Length);
-			lock (m_locks[_3])
+			GetBucketAndLockNo(hashCode, out var p4, out var p5, buckets.Length);
+			lock (m_locks[p5])
 			{
 				if (buckets != m_buckets)
 				{
 					continue;
 				}
 				Node node = null;
-				for (Node node2 = buckets[_2]; node2 != null; node2 = node2.m_next)
+				for (Node node2 = buckets[p4]; node2 != null; node2 = node2.m_next)
 				{
-					if (m_comparer.Equals(node2.m_key, _1))
+					if (m_comparer.Equals(node2.m_key, p1))
 					{
-						if (equalityComparer.Equals(node2.m_value, _1))
+						if (equalityComparer.Equals(node2.m_value, p3))
 						{
-							Node node3 = new Node(node2.m_key, _1, hashCode, node2.m_next);
+							Node node3 = new Node(node2.m_key, p2, hashCode, node2.m_next);
 							if (node == null)
 							{
-								buckets[_2] = node3;
+								buckets[p4] = node3;
 							}
 							else
 							{
@@ -434,58 +434,58 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 
 	public void Clear()
 	{
-		int  = 0;
+		int p = 0;
 		try
 		{
-			AcquireAllLocks(ref );
+			AcquireAllLocks(ref p);
 			m_buckets = new Node[31];
 			Array.Clear(m_countPerLock, 0, m_countPerLock.Length);
 		}
 		finally
 		{
-			ReleaseLocks(0, );
+			ReleaseLocks(0, p);
 		}
 	}
 
-	void ICollection<KeyValuePair<TKey, TValue>>.CopyTo(KeyValuePair<TKey, TValue>[] _1, int _1)
+	void ICollection<KeyValuePair<TKey, TValue>>.CopyTo(KeyValuePair<TKey, TValue>[] p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("array");
 		}
-		if (_1 < 0)
+		if (p2 < 0)
 		{
 			throw new ArgumentOutOfRangeException("index", GetResource("ConcurrentDictionary_IndexIsNegative"));
 		}
-		int _2 = 0;
+		int p3 = 0;
 		try
 		{
-			AcquireAllLocks(ref _2);
+			AcquireAllLocks(ref p3);
 			int num = 0;
 			for (int i = 0; i < m_locks.Length; i++)
 			{
 				num += m_countPerLock[i];
 			}
-			if (_1.Length - num < _1 || num < 0)
+			if (p1.Length - num < p2 || num < 0)
 			{
 				throw new ArgumentException(GetResource("ConcurrentDictionary_ArrayNotLargeEnough"));
 			}
-			CopyToPairs(_1, _1);
+			CopyToPairs(p1, p2);
 		}
 		finally
 		{
-			ReleaseLocks(0, _2);
+			ReleaseLocks(0, p3);
 		}
 	}
 
 	public KeyValuePair<TKey, TValue>[] ToArray()
 	{
-		int  = 0;
+		int p = 0;
 		checked
 		{
 			try
 			{
-				AcquireAllLocks(ref );
+				AcquireAllLocks(ref p);
 				int num = 0;
 				for (int i = 0; i < m_locks.Length; i++)
 				{
@@ -497,46 +497,46 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 			}
 			finally
 			{
-				ReleaseLocks(0, );
+				ReleaseLocks(0, p);
 			}
 		}
 	}
 
-	private void CopyToPairs(KeyValuePair<TKey, TValue>[] _1, int _1)
+	private void CopyToPairs(KeyValuePair<TKey, TValue>[] p1, int p2)
 	{
 		Node[] buckets = m_buckets;
 		for (int i = 0; i < buckets.Length; i++)
 		{
 			for (Node node = buckets[i]; node != null; node = node.m_next)
 			{
-				_1[_1] = new KeyValuePair<TKey, TValue>(node.m_key, node.m_value);
-				_1++;
+				p1[p2] = new KeyValuePair<TKey, TValue>(node.m_key, node.m_value);
+				p2++;
 			}
 		}
 	}
 
-	private void CopyToEntries(DictionaryEntry[] _1, int _1)
+	private void CopyToEntries(DictionaryEntry[] p1, int p2)
 	{
 		Node[] buckets = m_buckets;
 		for (int i = 0; i < buckets.Length; i++)
 		{
 			for (Node node = buckets[i]; node != null; node = node.m_next)
 			{
-				_1[_1] = new DictionaryEntry(node.m_key, node.m_value);
-				_1++;
+				p1[p2] = new DictionaryEntry(node.m_key, node.m_value);
+				p2++;
 			}
 		}
 	}
 
-	private void CopyToObjects(object[] _1, int _1)
+	private void CopyToObjects(object[] p1, int p2)
 	{
 		Node[] buckets = m_buckets;
 		for (int i = 0; i < buckets.Length; i++)
 		{
 			for (Node node = buckets[i]; node != null; node = node.m_next)
 			{
-				_1[_1] = new KeyValuePair<TKey, TValue>(node.m_key, node.m_value);
-				_1++;
+				p1[p2] = new KeyValuePair<TKey, TValue>(node.m_key, node.m_value);
+				p2++;
 			}
 		}
 	}
@@ -556,22 +556,22 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 		}
 	}
 
-	private bool TryAddInternal(TKey _1, TValue _1, bool _1, bool _1, out TValue _1)
+	private bool TryAddInternal(TKey p1, TValue p2, bool p3, bool p4, out TValue p5)
 	{
-		int hashCode = m_comparer.GetHashCode(_1);
+		int hashCode = m_comparer.GetHashCode(p1);
 		Node[] buckets;
 		bool flag;
 		while (true)
 		{
 			buckets = m_buckets;
-			GetBucketAndLockNo(hashCode, out var _2, out var _3, buckets.Length);
+			GetBucketAndLockNo(hashCode, out var p6, out var p7, buckets.Length);
 			flag = false;
 			bool flag2 = false;
 			try
 			{
-				if (_1)
+				if (p4)
 				{
-					Monitor.Enter(m_locks[_3]);
+					Monitor.Enter(m_locks[p7]);
 					flag2 = true;
 				}
 				if (buckets != m_buckets)
@@ -579,37 +579,37 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 					continue;
 				}
 				Node node = null;
-				for (Node node2 = buckets[_2]; node2 != null; node2 = node2.m_next)
+				for (Node node2 = buckets[p6]; node2 != null; node2 = node2.m_next)
 				{
-					if (m_comparer.Equals(node2.m_key, _1))
+					if (m_comparer.Equals(node2.m_key, p1))
 					{
-						if (_1)
+						if (p3)
 						{
-							Node node3 = new Node(node2.m_key, _1, hashCode, node2.m_next);
+							Node node3 = new Node(node2.m_key, p2, hashCode, node2.m_next);
 							if (node == null)
 							{
-								buckets[_2] = node3;
+								buckets[p6] = node3;
 							}
 							else
 							{
 								node.m_next = node3;
 							}
-							_1 = _1;
+							p5 = p2;
 						}
 						else
 						{
-							_1 = node2.m_value;
+							p5 = node2.m_value;
 						}
 						return false;
 					}
 					node = node2;
 				}
-				buckets[_2] = new Node(_1, _1, hashCode, buckets[_2]);
+				buckets[p6] = new Node(p1, p2, hashCode, buckets[p6]);
 				checked
 				{
-					m_countPerLock[_3]++;
+					m_countPerLock[p7]++;
 				}
-				if (m_countPerLock[_3] > buckets.Length / m_locks.Length)
+				if (m_countPerLock[p7] > buckets.Length / m_locks.Length)
 				{
 					flag = true;
 				}
@@ -619,7 +619,7 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 			{
 				if (flag2)
 				{
-					Monitor.Exit(m_locks[_3]);
+					Monitor.Exit(m_locks[p7]);
 				}
 			}
 		}
@@ -627,140 +627,140 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 		{
 			GrowTable(buckets);
 		}
-		_1 = _1;
+		p5 = p2;
 		return true;
 	}
 
-	public TValue GetOrAdd(TKey _1, Func<TKey, TValue> _1)
+	public TValue GetOrAdd(TKey p1, Func<TKey, TValue> p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("key");
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			throw new ArgumentNullException("valueFactory");
 		}
-		if (TryGetValue(_1, out var _2))
+		if (TryGetValue(p1, out var p3))
 		{
-			return _2;
+			return p3;
 		}
-		TryAddInternal(_1, _1(_1), _1: false, _1: true, out _2);
-		return _2;
+		TryAddInternal(p1, p2(p1), p3: false, p4: true, out p3);
+		return p3;
 	}
 
-	public TValue GetOrAdd(TKey _1, TValue _1)
+	public TValue GetOrAdd(TKey p1, TValue p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("key");
 		}
-		TryAddInternal(_1, _1, _1: false, _1: true, out var _2);
-		return _2;
+		TryAddInternal(p1, p2, p3: false, p4: true, out var p3);
+		return p3;
 	}
 
-	public TValue AddOrUpdate(TKey _1, Func<TKey, TValue> _1, Func<TKey, TValue, TValue> _1)
+	public TValue AddOrUpdate(TKey p1, Func<TKey, TValue> p2, Func<TKey, TValue, TValue> p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("key");
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			throw new ArgumentNullException("addValueFactory");
 		}
-		if (_1 == null)
+		if (p3 == null)
 		{
 			throw new ArgumentNullException("updateValueFactory");
 		}
-		TValue _3;
+		TValue p5;
 		while (true)
 		{
-			if (TryGetValue(_1, out var _2))
+			if (TryGetValue(p1, out var p4))
 			{
-				TValue val = _1(_1, _2);
-				if (TryUpdate(_1, val, _2))
+				TValue val = p3(p1, p4);
+				if (TryUpdate(p1, val, p4))
 				{
 					return val;
 				}
 			}
 			else
 			{
-				TValue val = _1(_1);
-				if (TryAddInternal(_1, val, _1: false, _1: true, out _3))
+				TValue val = p2(p1);
+				if (TryAddInternal(p1, val, p3: false, p4: true, out p5))
 				{
 					break;
 				}
 			}
 		}
-		return _3;
+		return p5;
 	}
 
-	public TValue AddOrUpdate(TKey _1, TValue _1, Func<TKey, TValue, TValue> _1)
+	public TValue AddOrUpdate(TKey p1, TValue p2, Func<TKey, TValue, TValue> p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("key");
 		}
-		if (_1 == null)
+		if (p3 == null)
 		{
 			throw new ArgumentNullException("updateValueFactory");
 		}
-		TValue _3;
+		TValue p5;
 		while (true)
 		{
-			if (TryGetValue(_1, out var _2))
+			if (TryGetValue(p1, out var p4))
 			{
-				TValue val = _1(_1, _2);
-				if (TryUpdate(_1, val, _2))
+				TValue val = p3(p1, p4);
+				if (TryUpdate(p1, val, p4))
 				{
 					return val;
 				}
 			}
-			else if (TryAddInternal(_1, _1, _1: false, _1: true, out _3))
+			else if (TryAddInternal(p1, p2, p3: false, p4: true, out p5))
 			{
 				break;
 			}
 		}
-		return _3;
+		return p5;
 	}
 
-	void IDictionary<TKey, TValue>.Add(TKey _1, TValue _1)
+	void IDictionary<TKey, TValue>.Add(TKey p1, TValue p2)
 	{
-		if (!TryAdd(_1, _1))
+		if (!TryAdd(p1, p2))
 		{
 			throw new ArgumentException(GetResource("ConcurrentDictionary_KeyAlreadyExisted"));
 		}
 	}
 
-	bool IDictionary<TKey, TValue>.Remove(TKey _1)
+	bool IDictionary<TKey, TValue>.Remove(TKey p1)
 	{
-		TValue _2;
-		return TryRemove(_1, out _2);
+		TValue p2;
+		return TryRemove(p1, out p2);
 	}
 
-	void ICollection<KeyValuePair<TKey, TValue>>.Add(KeyValuePair<TKey, TValue> _1)
+	void ICollection<KeyValuePair<TKey, TValue>>.Add(KeyValuePair<TKey, TValue> p1)
 	{
-		((IDictionary<TKey, TValue>)this).Add(_1.Key, _1.Value);
+		((IDictionary<TKey, TValue>)this).Add(p1.Key, p1.Value);
 	}
 
-	bool ICollection<KeyValuePair<TKey, TValue>>.Contains(KeyValuePair<TKey, TValue> _1)
+	bool ICollection<KeyValuePair<TKey, TValue>>.Contains(KeyValuePair<TKey, TValue> p1)
 	{
-		if (!TryGetValue(_1.Key, out var _2))
+		if (!TryGetValue(p1.Key, out var p2))
 		{
 			return false;
 		}
-		return EqualityComparer<TValue>.Default.Equals(_2, _1.Value);
+		return EqualityComparer<TValue>.Default.Equals(p2, p1.Value);
 	}
 
-	bool ICollection<KeyValuePair<TKey, TValue>>.Remove(KeyValuePair<TKey, TValue> _1)
+	bool ICollection<KeyValuePair<TKey, TValue>>.Remove(KeyValuePair<TKey, TValue> p1)
 	{
-		if (_1.Key == null)
+		if (p1.Key == null)
 		{
 			throw new ArgumentNullException(GetResource("ConcurrentDictionary_ItemKeyIsNull"));
 		}
-		TValue _2;
-		return TryRemoveInternal(_1.Key, out _2, _1: true, _1.Value);
+		TValue p2;
+		return TryRemoveInternal(p1.Key, out p2, p3: true, p1.Value);
 	}
 
 	IEnumerator IEnumerable.GetEnumerator()
@@ -768,37 +768,37 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 		return GetEnumerator();
 	}
 
-	void IDictionary.Add(object _1, object _1)
+	void IDictionary.Add(object p1, object p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("key");
 		}
-		if (!(_1 is TKey))
+		if (!(p1 is TKey))
 		{
 			throw new ArgumentException(GetResource("ConcurrentDictionary_TypeOfKeyIncorrect"));
 		}
 		TValue value;
 		try
 		{
-			value = (TValue)_1;
+			value = (TValue)p2;
 		}
 		catch (InvalidCastException)
 		{
 			throw new ArgumentException(GetResource("ConcurrentDictionary_TypeOfValueIncorrect"));
 		}
-		((IDictionary<TKey, TValue>)this).Add((TKey)_1, value);
+		((IDictionary<TKey, TValue>)this).Add((TKey)p1, value);
 	}
 
-	bool IDictionary.Contains(object _1)
+	bool IDictionary.Contains(object p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("key");
 		}
-		if (_1 is TKey)
+		if (p1 is TKey)
 		{
-			return ContainsKey((TKey)_1);
+			return ContainsKey((TKey)p1);
 		}
 		return false;
 	}
@@ -808,80 +808,80 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 		return new DictionaryEnumerator(this);
 	}
 
-	void IDictionary.Remove(object _1)
+	void IDictionary.Remove(object p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("key");
 		}
-		if (_1 is TKey)
+		if (p1 is TKey)
 		{
-			TryRemove((TKey)_1, out var _);
+			TryRemove((TKey)p1, out var _);
 		}
 	}
 
-	void ICollection.CopyTo(Array _1, int _1)
+	void ICollection.CopyTo(Array p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("array");
 		}
-		if (_1 < 0)
+		if (p2 < 0)
 		{
 			throw new ArgumentOutOfRangeException("index", GetResource("ConcurrentDictionary_IndexIsNegative"));
 		}
-		int _2 = 0;
+		int p3 = 0;
 		try
 		{
-			AcquireAllLocks(ref _2);
+			AcquireAllLocks(ref p3);
 			int num = 0;
 			for (int i = 0; i < m_locks.Length; i++)
 			{
 				num += m_countPerLock[i];
 			}
-			if (_1.Length - num < _1 || num < 0)
+			if (p1.Length - num < p2 || num < 0)
 			{
 				throw new ArgumentException(GetResource("ConcurrentDictionary_ArrayNotLargeEnough"));
 			}
-			if (_1 is KeyValuePair<TKey, TValue>[] array)
+			if (p1 is KeyValuePair<TKey, TValue>[] p4)
 			{
-				CopyToPairs(array, _1);
+				CopyToPairs(p4, p2);
 				return;
 			}
-			if (_1 is DictionaryEntry[] array2)
+			if (p1 is DictionaryEntry[] p5)
 			{
-				CopyToEntries(array2, _1);
+				CopyToEntries(p5, p2);
 				return;
 			}
-			if (_1 is object[] array3)
+			if (p1 is object[] p6)
 			{
-				CopyToObjects(array3, _1);
+				CopyToObjects(p6, p2);
 				return;
 			}
 			throw new ArgumentException(GetResource("ConcurrentDictionary_ArrayIncorrectType"), "array");
 		}
 		finally
 		{
-			ReleaseLocks(0, _2);
+			ReleaseLocks(0, p3);
 		}
 	}
 
-	private void GrowTable(Node[] _1)
+	private void GrowTable(Node[] p1)
 	{
-		int _2 = 0;
+		int p2 = 0;
 		checked
 		{
 			try
 			{
-				AcquireLocks(0, 1, ref _2);
-				if (_1 != m_buckets)
+				AcquireLocks(0, 1, ref p2);
+				if (p1 != m_buckets)
 				{
 					return;
 				}
 				int i;
 				try
 				{
-					for (i = _1.Length * 2 + 1; unchecked(i % 3 == 0 || i % 5 == 0 || i % 7 == 0); i += 2)
+					for (i = p1.Length * 2 + 1; unchecked(i % 3 == 0 || i % 5 == 0 || i % 7 == 0); i += 2)
 					{
 					}
 				}
@@ -891,16 +891,16 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 				}
 				Node[] array = new Node[i];
 				int[] array2 = new int[m_locks.Length];
-				AcquireLocks(1, m_locks.Length, ref _2);
-				for (int j = 0; j < _1.Length; j = unchecked(j + 1))
+				AcquireLocks(1, m_locks.Length, ref p2);
+				for (int j = 0; j < p1.Length; j = unchecked(j + 1))
 				{
-					Node node = _1[j];
+					Node node = p1[j];
 					while (node != null)
 					{
 						Node next = node.m_next;
-						GetBucketAndLockNo(node.m_hashcode, out var _3, out var _4, array.Length);
-						array[_3] = new Node(node.m_key, node.m_value, node.m_hashcode, array[_3]);
-						array2[_4]++;
+						GetBucketAndLockNo(node.m_hashcode, out var p3, out var p4, array.Length);
+						array[p3] = new Node(node.m_key, node.m_value, node.m_hashcode, array[p3]);
+						array2[p4]++;
 						node = next;
 					}
 				}
@@ -909,25 +909,25 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 			}
 			finally
 			{
-				ReleaseLocks(0, _2);
+				ReleaseLocks(0, p2);
 			}
 		}
 	}
 
-	private void GetBucketAndLockNo(int _1, out int _1, out int _1, int _1)
+	private void GetBucketAndLockNo(int p1, out int p2, out int p3, int p4)
 	{
-		_1 = (_1 & 0x7FFFFFFF) % _1;
-		_1 %= m_locks.Length;
+		p2 = (p1 & 0x7FFFFFFF) % p4;
+		p3 = p2 % m_locks.Length;
 	}
 
-	private void AcquireAllLocks(ref int _1)
+	private void AcquireAllLocks(ref int p1)
 	{
-		AcquireLocks(0, m_locks.Length, ref _1);
+		AcquireLocks(0, m_locks.Length, ref p1);
 	}
 
-	private void AcquireLocks(int _1, int _1, ref int _1)
+	private void AcquireLocks(int p1, int p2, ref int p3)
 	{
-		for (int i = _1; i < _1; i++)
+		for (int i = p1; i < p2; i++)
 		{
 			bool flag = false;
 			try
@@ -939,15 +939,15 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 			{
 				if (flag)
 				{
-					_1++;
+					p3++;
 				}
 			}
 		}
 	}
 
-	private void ReleaseLocks(int _1, int _1)
+	private void ReleaseLocks(int p1, int p2)
 	{
-		for (int i = _1; i < _1; i++)
+		for (int i = p1; i < p2; i++)
 		{
 			Monitor.Exit(m_locks[i]);
 		}
@@ -955,10 +955,10 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 
 	private ReadOnlyCollection<TKey> GetKeys()
 	{
-		int  = 0;
+		int p = 0;
 		try
 		{
-			AcquireAllLocks(ref );
+			AcquireAllLocks(ref p);
 			List<TKey> list = new List<TKey>();
 			for (int i = 0; i < m_buckets.Length; i++)
 			{
@@ -971,16 +971,16 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 		}
 		finally
 		{
-			ReleaseLocks(0, );
+			ReleaseLocks(0, p);
 		}
 	}
 
 	private ReadOnlyCollection<TValue> GetValues()
 	{
-		int  = 0;
+		int p = 0;
 		try
 		{
-			AcquireAllLocks(ref );
+			AcquireAllLocks(ref p);
 			List<TValue> list = new List<TValue>();
 			for (int i = 0; i < m_buckets.Length; i++)
 			{
@@ -993,26 +993,26 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 		}
 		finally
 		{
-			ReleaseLocks(0, );
+			ReleaseLocks(0, p);
 		}
 	}
 
 	[Conditional("DEBUG")]
-	private void Assert(bool _1)
+	private void Assert(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			throw new Exception("Assertion failed.");
 		}
 	}
 
-	private string GetResource(string _1)
+	private string GetResource(string p1)
 	{
-		return _1;
+		return p1;
 	}
 
 	[OnSerializing]
-	private void OnSerializing(StreamingContext _1)
+	private void OnSerializing(StreamingContext p1)
 	{
 		m_serializationArray = ToArray();
 		m_serializationConcurrencyLevel = m_locks.Length;
@@ -1020,7 +1020,7 @@ public class ConcurrentDictionary<TKey, TValue> : IDictionary<TKey, TValue>, ICo
 	}
 
 	[OnDeserialized]
-	private void OnDeserialized(StreamingContext _1)
+	private void OnDeserialized(StreamingContext p1)
 	{
 		KeyValuePair<TKey, TValue>[] serializationArray = m_serializationArray;
 		m_buckets = new Node[m_serializationCapacity];

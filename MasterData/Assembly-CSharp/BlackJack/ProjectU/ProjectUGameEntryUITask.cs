@@ -15,7 +15,7 @@ using behaviac;
 
 namespace BlackJack.ProjectU;
 
-public class ProjectUGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
+public class ProjectUGameEntryUITask(string p1) : GameEntryUITaskBase(p1)
 {
 	private const float mcsAutodownloadSize = 5f;
 
@@ -74,12 +74,12 @@ public class ProjectUGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_projectUGameEntryLoc = new ProjectUGameEntryLoc(GameManager.Instance.CurrLocalization);
 		m_projectUGameEntryLoc.ReadGameEntryLang();
-		Singleton<ProjectUGameStateMachine>.Instance._0024gOb(ProjectUGameStateMachine.E_GAMESTATE.E_ENTRY);
-		return base.OnStart(_1, _1);
+		Singleton<ProjectUGameStateMachine>.Instance._0024Npb(ProjectUGameStateMachine.E_GAMESTATE.E_ENTRY);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void PostOnLoadAllResCompleted()
@@ -102,7 +102,7 @@ public class ProjectUGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 		{
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(), p2: true, (UIProcess p1, bool p2) =>
 		{
 			if (ResourceManager.Instance.State == ResourceManager.RMState.Inited)
 			{
@@ -121,33 +121,33 @@ public class ProjectUGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 	protected override void OnPipelineProcessingStart()
 	{
 		m_mainCtrl.SetMsg(m_projectUGameEntryLoc[ProjectUGameEntryLoc_EText.ConnectServer]);
-		m_mainCtrl.SetProcessBar(_1: true, 0f);
+		m_mainCtrl.SetProcessBar(p1: true, 0f);
 	}
 
 	protected override void OnStreamingAssetsFilesProcessingStart()
 	{
 		m_mainCtrl.SetMsg(m_projectUGameEntryLoc[ProjectUGameEntryLoc_EText.BeginToProcessFiles]);
-		m_mainCtrl.SetProcessBar(_1: true, 0.1f);
+		m_mainCtrl.SetProcessBar(p1: true, 0.1f);
 	}
 
-	protected override void OnStreamingAssetsFilesProcessingEnd(bool _1)
+	protected override void OnStreamingAssetsFilesProcessingEnd(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_mainCtrl.SetMsg("OnStreamingAssetsFilesProcessingEnd fail");
 		}
-		m_mainCtrl.SetProcessBar(_1: true, 0.15f);
+		m_mainCtrl.SetProcessBar(p1: true, 0.15f);
 		GC.Collect();
 	}
 
-	protected override bool OnUpdateAssetBundleDownloadUrl(bool _1)
+	protected override bool OnUpdateAssetBundleDownloadUrl(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_mainCtrl.SetMsg(m_projectUGameEntryLoc[ProjectUGameEntryLoc_EText.HotFixServerAcquiredFailed]);
 			m_mainCtrl.MsgBoxCtrl.Show(m_projectUGameEntryLoc[ProjectUGameEntryLoc_EText.HotFixServerAcquiredFailed_QuitGame], Application.Quit, Application.Quit, 1);
 		}
-		return _1;
+		return p1;
 	}
 
 	protected override void OnBundleDataLoadingStart()
@@ -155,20 +155,20 @@ public class ProjectUGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 		m_mainCtrl.SetMsg(m_projectUGameEntryLoc[ProjectUGameEntryLoc_EText.BeginToLoadFiles]);
 	}
 
-	protected override void OnBundleDataLoadingEnd(bool _1)
+	protected override void OnBundleDataLoadingEnd(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_mainCtrl.SetMsg("OnBundleDataLoadingEnd fail");
 			m_mainCtrl.MsgBoxCtrl.Show(m_projectUGameEntryLoc[ProjectUGameEntryLoc_EText.HotFixServerAcquiredFailed_QuitGame], Application.Quit, Application.Quit, 1);
 		}
 		GC.Collect();
-		m_mainCtrl.SetProcessBar(_1: true, 0.2f);
+		m_mainCtrl.SetProcessBar(p1: true, 0.2f);
 	}
 
-	protected override void NotifyUserDownloadAndWait(long _1)
+	protected override void NotifyUserDownloadAndWait(long p1)
 	{
-		float num = (float)_1 / 1048576f;
+		float num = (float)p1 / 1048576f;
 		if (num < 5f)
 		{
 			StartPreDownload();
@@ -195,15 +195,15 @@ public class ProjectUGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 		m_mainCtrl.SetMsg(m_projectUGameEntryLoc[ProjectUGameEntryLoc_EText.BeginUpdateFiles]);
 	}
 
-	protected override void OnAssetBundlePreUpdateingEnd(bool _1)
+	protected override void OnAssetBundlePreUpdateingEnd(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_mainCtrl.SetMsg("OnAssetBundlePreUpdateingEnd fail");
 			m_mainCtrl.MsgBoxCtrl.Show(m_projectUGameEntryLoc[ProjectUGameEntryLoc_EText.HotFixFailed_PlzRestart], Application.Quit, null, 1);
 		}
 		Singleton<SDKProxy>.Instance.Event(19);
-		m_mainCtrl.SetProcessBar(_1: true, 0.3f);
+		m_mainCtrl.SetProcessBar(p1: true, 0.3f);
 		GC.Collect();
 	}
 
@@ -213,15 +213,15 @@ public class ProjectUGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 		Singleton<SDKProxy>.Instance.Event(50);
 	}
 
-	protected override void OnAssetBundleManifestLoadingEnd(bool _1)
+	protected override void OnAssetBundleManifestLoadingEnd(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_mainCtrl.SetMsg("OnAssetBundleManifestLoadingEnd fail");
 		}
 		ResourceManager.Instance.LoadResidentAssetBundle();
 		ResourceManager.Instance.ShaderWarmup("shader_abs.b");
-		m_mainCtrl.SetProcessBar(_1: true, 0.4f);
+		m_mainCtrl.SetProcessBar(p1: true, 0.4f);
 		GC.Collect();
 	}
 
@@ -230,9 +230,9 @@ public class ProjectUGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 		m_mainCtrl.SetMsg(m_projectUGameEntryLoc[ProjectUGameEntryLoc_EText.BeginToProcessProgramFiles]);
 	}
 
-	protected override void OnLoadDynamicAssemblysEnd(bool _1)
+	protected override void OnLoadDynamicAssemblysEnd(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_mainCtrl.SetMsg("OnLoadDynamicAssemblysEnd fail");
 		}
@@ -242,9 +242,9 @@ public class ProjectUGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 	{
 	}
 
-	protected override void OnStartLuaManagerEnd(bool _1)
+	protected override void OnStartLuaManagerEnd(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_mainCtrl.SetMsg("OnStartLuaManagerEnd fail");
 		}
@@ -255,13 +255,13 @@ public class ProjectUGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 		m_mainCtrl.SetMsg(m_projectUGameEntryLoc[ProjectUGameEntryLoc_EText.BeginToLoadConfigFiles]);
 	}
 
-	protected override void OnLoadConfigDataEnd(bool _1)
+	protected override void OnLoadConfigDataEnd(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_mainCtrl.SetMsg("OnLoadConfigDataEnd fail");
 		}
-		m_mainCtrl.SetProcessBar(_1: true, 0.9f);
+		m_mainCtrl.SetProcessBar(p1: true, 0.9f);
 		Singleton<Loader>.Instance._0024mg("Assets/GameProject/RuntimeAssets/BTTree_ABS/", "bttree_abs.b");
 		Debug.Log($"behaviac totalsignature={AgentMeta.TotalSignature}");
 		Singleton<QualityManager>.CreateInstance();
@@ -273,10 +273,10 @@ public class ProjectUGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 		m_mainCtrl.SetMsg(m_projectUGameEntryLoc[ProjectUGameEntryLoc_EText.BeginToProcessAudioFiles]);
 	}
 
-	protected override void OnStartAudioManagerEnd(bool _1)
+	protected override void OnStartAudioManagerEnd(bool p1)
 	{
 		m_mainCtrl.SetMsg(m_projectUGameEntryLoc[ProjectUGameEntryLoc_EText.EndProcessAudioFiles]);
-		m_mainCtrl.SetProcessBar(_1: true, 1f);
+		m_mainCtrl.SetProcessBar(p1: true, 1f);
 		GC.Collect();
 	}
 
@@ -285,10 +285,10 @@ public class ProjectUGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 		m_mainCtrl.SetMsg(m_projectUGameEntryLoc[ProjectUGameEntryLoc_EText.BeginToProcessHotfixFiles]);
 	}
 
-	protected override void OnStartHotfixManagerEnd(bool _1)
+	protected override void OnStartHotfixManagerEnd(bool p1)
 	{
 		m_mainCtrl.SetMsg(m_projectUGameEntryLoc[ProjectUGameEntryLoc_EText.EndProcessHotfixFiles]);
-		m_mainCtrl.SetProcessBar(_1: true, 0.6f);
+		m_mainCtrl.SetProcessBar(p1: true, 0.6f);
 		GC.Collect();
 	}
 
@@ -317,7 +317,7 @@ public class ProjectUGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 
 	protected override void UpdateView4AssetBundlePreUpdateing()
 	{
-		m_mainCtrl.SetProcessBar(_1: true, ResourceManager.Instance.GetAssetBundleUpdateingPercent());
+		m_mainCtrl.SetProcessBar(p1: true, ResourceManager.Instance.GetAssetBundleUpdateingPercent());
 		float num = 1048576f;
 		float num2 = (float)ResourceManager.Instance.GetPreUpdateingDownloadedBytes() / num;
 		float num3 = (float)ResourceManager.Instance.GetTotalPreUpdateingDownloadBytes() / num;
@@ -345,30 +345,30 @@ public class ProjectUGameEntryUITask(string _1) : GameEntryUITaskBase(_1)
 		ResourceManager.Instance.UnloadAsset(textAsset);
 	}
 
-	private static void ReLoginBySession(System.Action _1)
+	private static void ReLoginBySession(System.Action p1)
 	{
-		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(LoginUITask).Name, _1: false);
+		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(LoginUITask).Name, p2: false);
 		if (uITaskBase != null && (uITaskBase.State == TaskState.Running || uITaskBase.State == TaskState.Init))
 		{
 			Debug.Log("ProjectUGameEntryUITask.ReLoginBySession already at login.");
 			return;
 		}
-		ReloginBySessionUIIntent reloginBySessionUIIntent = new ReloginBySessionUIIntent(typeof(ReloginUITask).Name, _1);
-		if (UIManager.Instance.StartUITask(reloginBySessionUIIntent) == null)
+		ReloginBySessionUIIntent p2 = new ReloginBySessionUIIntent(typeof(ReloginUITask).Name, p1);
+		if (UIManager.Instance.StartUITask(p2) == null)
 		{
 			Debug.LogError("StartUITask for ReloginUITask fail");
 		}
 	}
 
-	private static void ReturnToLoginUI(bool _1)
+	private static void ReturnToLoginUI(bool p1)
 	{
-		if (UIManager.Instance.StartUITask(new UIIntent("LoginUITask"), true, true) == null)
+		if (UIManager.Instance.StartUITask(new UIIntent("LoginUITask"), p2: true, p3: true) == null)
 		{
 			Debug.LogError("StartUITask for LoginUITask fail");
 		}
 	}
 
-	private static void ShowUIWaiting(bool _1)
+	private static void ShowUIWaiting(bool p1)
 	{
 	}
 }

@@ -7,87 +7,87 @@ namespace BlackJack.ProjectU.Common;
 
 public static class ActorBufHelper
 {
-	public static void _0024Op(this ActorBufBase _1, int _1, IEnumerable<Grid2D> _1, bool _1, bool _1)
+	public static void _0024Op(this ActorBufBase p1, int p2, IEnumerable<Grid2D> p3, bool p4, bool p5)
 	{
-		if (_1 == null || !_1.Any())
+		if (p3 == null || !p3.Any())
 		{
 			return;
 		}
-		BattleActorBase _2 = null;
-		BattleActorChar battleActorChar = _1._0024al();
-		battleActorChar._0024Cab();
-		battleActorChar._0024Oab(battleActorChar, ProcessType.ProcessType_SummonGroupStart);
+		BattleActorBase p6 = null;
+		BattleActorChar battleActorChar = p1._0024al();
+		battleActorChar._0024hAb();
+		battleActorChar._0024tAb(battleActorChar, ProcessType.ProcessType_SummonGroupStart);
 		BattleActorChar battleActorChar2 = battleActorChar;
-		if (_1 && _1._0024bl() != null)
+		if (p5 && p1._0024bl() != null)
 		{
-			battleActorChar2 = _1._0024bl();
+			battleActorChar2 = p1._0024bl();
 		}
 		BattleActorChar battleActorChar3 = null;
-		battleActorChar3 = ((!_1 || _1._0024bl() == null) ? battleActorChar : _1._0024bl());
-		foreach (Grid2D item in _1)
+		battleActorChar3 = ((!p4 || p1._0024bl() == null) ? battleActorChar : p1._0024bl());
+		foreach (Grid2D item in p3)
 		{
-			battleActorChar._0024Oab(battleActorChar, ProcessType.ProcessType_SummonOnceStart);
-			if (_1._0024El()._0024Efd(_1, (int)battleActorChar2._0024gFC(), battleActorChar2._0024FFC(), item.m_x, item.m_y, 0, out _2, out var _, battleActorChar3))
+			battleActorChar._0024tAb(battleActorChar, ProcessType.ProcessType_SummonOnceStart);
+			if (p1._0024El()._0024Ggd(p2, (int)battleActorChar2._0024BGC(), battleActorChar2._0024bGC(), item.m_x, item.m_y, 0, out p6, out var _, battleActorChar3))
 			{
-				if (_2 is BattleActorGroundBuf battleActorGroundBuf)
+				if (p6 is BattleActorGroundBuf battleActorGroundBuf)
 				{
-					battleActorGroundBuf._0024dcA(battleActorChar3._0024AFC());
+					battleActorGroundBuf._0024icA(battleActorChar3._0024wgC());
 				}
-				battleActorChar._0024mab(battleActorChar, _2, 0, 0, battleActorChar._0024lFC());
+				battleActorChar._0024QAb(battleActorChar, p6, 0, 0, battleActorChar._0024GGC());
 			}
-			battleActorChar._0024Oab(battleActorChar, ProcessType.ProcessType_SummonOnceEnd);
+			battleActorChar._0024tAb(battleActorChar, ProcessType.ProcessType_SummonOnceEnd);
 		}
-		battleActorChar._0024Oab(battleActorChar, ProcessType.ProcessType_SummonGroupEnd);
-		battleActorChar._0024Cab();
-		_1._0024El()._0024Lfd();
+		battleActorChar._0024tAb(battleActorChar, ProcessType.ProcessType_SummonGroupEnd);
+		battleActorChar._0024hAb();
+		p1._0024El()._0024Ngd();
 	}
 
-	public static void _0024pp(this ActorBufBase _1, int _1, IEnumerable<Grid2D> _1, bool _1)
+	public static void _0024pp(this ActorBufBase p1, int p2, IEnumerable<Grid2D> p3, bool p4)
 	{
-		_1._0024Op(_1, _1, _1, _1: false);
+		p1._0024Op(p2, p3, p4, p5: false);
 	}
 
-	public static void _0024Pp(this ActorBufBase _1, int _1, IEnumerable<BattleActorBase> _1, bool _1)
+	public static void _0024Pp(this ActorBufBase p1, int p2, IEnumerable<BattleActorBase> p3, bool p4)
 	{
-		IEnumerable<Grid2D> enumerable = _0024Qp(_1);
-		_1._0024pp(_1, enumerable, _1);
+		IEnumerable<Grid2D> p5 = _0024Qp(p3);
+		p1._0024pp(p2, p5, p4);
 	}
 
-	public static void _0024qp(this ActorBufBase _1, int _1, IEnumerable<BattleGrid> _1, bool _1)
+	public static void _0024qp(this ActorBufBase p1, int p2, IEnumerable<BattleGrid> p3, bool p4)
 	{
-		IEnumerable<Grid2D> enumerable = _0024rp(_1);
-		_1._0024pp(_1, enumerable, _1);
+		IEnumerable<Grid2D> p5 = _0024rp(p3);
+		p1._0024pp(p2, p5, p4);
 	}
 
-	private static IEnumerable<Grid2D> _0024Qp(IEnumerable<BattleActorBase> _1)
+	private static IEnumerable<Grid2D> _0024Qp(IEnumerable<BattleActorBase> p1)
 	{
-		foreach (BattleActorBase item in _1)
+		foreach (BattleActorBase item in p1)
 		{
-			yield return item._0024lFC();
+			yield return item._0024GGC();
 		}
 	}
 
-	private static IEnumerable<Grid2D> _0024rp(IEnumerable<BattleGrid> _1)
+	private static IEnumerable<Grid2D> _0024rp(IEnumerable<BattleGrid> p1)
 	{
-		foreach (BattleGrid item in _1)
+		foreach (BattleGrid item in p1)
 		{
 			yield return item._0024DH();
 		}
 	}
 
-	public static List<List<BattleGrid>> _0024Rp(IEnumerable<BattleGrid> _1)
+	public static List<List<BattleGrid>> _0024Rp(IEnumerable<BattleGrid> p1)
 	{
 		List<List<BattleGrid>> list = new List<List<BattleGrid>>();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return list;
 		}
 		Dictionary<int, BattleGrid> dictionary = new Dictionary<int, BattleGrid>();
-		foreach (BattleGrid item in _1)
+		foreach (BattleGrid item in p1)
 		{
 			if (item != null)
 			{
-				int key = item._0024DH()._0024yEb();
+				int key = item._0024DH()._0024eFb();
 				if (!dictionary.ContainsKey(key))
 				{
 					dictionary.Add(key, item);
@@ -111,7 +111,7 @@ public static class ActorBufHelper
 				list2.Add(battleGrid);
 				foreach (Grid2D item3 in _0024sp(battleGrid._0024DH()))
 				{
-					int num = item3._0024yEb();
+					int num = item3._0024eFb();
 					if (dictionary.TryGetValue(num, out var value) && !hashSet.Contains(num))
 					{
 						hashSet.Add(num);
@@ -124,26 +124,26 @@ public static class ActorBufHelper
 		return list;
 	}
 
-	private static IEnumerable<Grid2D> _0024sp(Grid2D _1)
+	private static IEnumerable<Grid2D> _0024sp(Grid2D p1)
 	{
-		yield return new Grid2D(_1.X - 1, _1.Y);
-		yield return new Grid2D(_1.X + 1, _1.Y);
-		yield return new Grid2D(_1.X, _1.Y - 1);
-		yield return new Grid2D(_1.X, _1.Y + 1);
+		yield return new Grid2D(p1.X - 1, p1.Y);
+		yield return new Grid2D(p1.X + 1, p1.Y);
+		yield return new Grid2D(p1.X, p1.Y - 1);
+		yield return new Grid2D(p1.X, p1.Y + 1);
 	}
 
-	public static int _0024Sp(int _1, int _1)
+	public static int _0024Sp(int p1, int p2)
 	{
-		Dictionary<int, int> actorBufRankInfo = ConfigDataLoader.Instance.GetActorBufRankInfo(_1);
+		Dictionary<int, int> actorBufRankInfo = ConfigDataLoader.Instance.GetActorBufRankInfo(p1);
 		if (actorBufRankInfo == null)
 		{
-			return _1;
+			return p1;
 		}
 		int val = actorBufRankInfo.Count - 1;
 		int num = -1;
 		foreach (KeyValuePair<int, int> item in actorBufRankInfo)
 		{
-			if (item.Value == _1)
+			if (item.Value == p1)
 			{
 				num = item.Key;
 				break;
@@ -151,45 +151,45 @@ public static class ActorBufHelper
 		}
 		if (num == -1)
 		{
-			return _1;
+			return p1;
 		}
-		int val2 = num + _1;
+		int val2 = num + p2;
 		val2 = Math.Max(0, Math.Min(val, val2));
 		return actorBufRankInfo.get_Item(val2);
 	}
 
-	public static IEnumerable<BattleGrid> _0024tp(BattleActorChar _1, Grid2D _1, IEnumerable<BattleGrid> _1, int _1)
+	public static IEnumerable<BattleGrid> _0024tp(BattleActorChar p1, Grid2D p2, IEnumerable<BattleGrid> p3, int p4)
 	{
 		BattleDir[] array = (BattleDir[])Enum.GetValues(typeof(BattleDir));
-		foreach (BattleDir battleDir in array)
+		foreach (BattleDir p5 in array)
 		{
-			foreach (BattleGrid item in _0024up(_1, _1, _1, battleDir, _1))
+			foreach (BattleGrid item in _0024up(p1, p2, p3, p5, p4))
 			{
 				yield return item;
 			}
 		}
 	}
 
-	public static IEnumerable<BattleGrid> _0024Tp(BattleActorChar _1, Grid2D _1, IEnumerable<KeyValuePair<BattleGrid, int>> _1, int _1)
+	public static IEnumerable<BattleGrid> _0024Tp(BattleActorChar p1, Grid2D p2, IEnumerable<KeyValuePair<BattleGrid, int>> p3, int p4)
 	{
-		return _0024tp(_1, _1, _1.Select((KeyValuePair<BattleGrid, int> keyValuePair) => keyValuePair.Key), _1);
+		return _0024tp(p1, p2, p3.Select((KeyValuePair<BattleGrid, int> keyValuePair) => keyValuePair.Key), p4);
 	}
 
-	private static IEnumerable<BattleGrid> _0024up(BattleActorChar _1, Grid2D _1, IEnumerable<BattleGrid> _1, BattleDir _1, int _1)
+	private static IEnumerable<BattleGrid> _0024up(BattleActorChar p1, Grid2D p2, IEnumerable<BattleGrid> p3, BattleDir p4, int p5)
 	{
 		int num = 0;
 		int num2 = 0;
-		foreach (BattleGrid item in _1)
+		foreach (BattleGrid item in p3)
 		{
-			Grid2D grid2D = item._0024DH();
-			if (Grid2D._0024Hfb(_1, grid2D) == _1)
+			Grid2D p6 = item._0024DH();
+			if (Grid2D._0024NFb(p2, p6) == p4)
 			{
-				if (_1._0024DjC(item) == int.MaxValue)
+				if (p1._0024ZJC(item) == int.MaxValue)
 				{
 					yield break;
 				}
 				num2++;
-				int num3 = Grid2D._0024afb(_1, grid2D);
+				int num3 = Grid2D._0024gFb(p2, p6);
 				if (num3 > num)
 				{
 					num = num3;
@@ -200,40 +200,40 @@ public static class ActorBufHelper
 		{
 			yield break;
 		}
-		int num4 = _1;
-		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)_1)._0024qsC();
+		int num4 = p5;
+		IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)p1)._0024OtC();
 		int num5 = 1;
 		while (num4 > 0)
 		{
-			Grid2D grid2D2 = Grid2D.Null;
+			Grid2D p7 = Grid2D.Null;
 			int num6 = num + num5;
-			switch (_1)
+			switch (p4)
 			{
 			case BattleDir.BattleDir_Up:
-				grid2D2 = new Grid2D(_1.X, _1.Y + num6);
+				p7 = new Grid2D(p2.X, p2.Y + num6);
 				break;
 			case BattleDir.BattleDir_Down:
-				grid2D2 = new Grid2D(_1.X, _1.Y - num6);
+				p7 = new Grid2D(p2.X, p2.Y - num6);
 				break;
 			case BattleDir.BattleDir_Left:
-				grid2D2 = new Grid2D(_1.X - num6, _1.Y);
+				p7 = new Grid2D(p2.X - num6, p2.Y);
 				break;
 			case BattleDir.BattleDir_Right:
-				grid2D2 = new Grid2D(_1.X + num6, _1.Y);
+				p7 = new Grid2D(p2.X + num6, p2.Y);
 				break;
 			}
-			BattleGrid battleGrid = battleActorEnv._0024tEd(grid2D2);
+			BattleGrid battleGrid = battleActorEnv._0024vFd(p7);
 			if (battleGrid == null)
 			{
 				break;
 			}
-			int num7 = _1._0024DjC(battleGrid);
+			int num7 = p1._0024ZJC(battleGrid);
 			if (num7 == int.MaxValue || num7 > num4)
 			{
 				break;
 			}
 			BattleActorChar battleActorChar = battleGrid._0024JH();
-			if (battleActorChar != null && !BattleTeamTypeRelationship._0024hyA(_1, battleActorChar) && !_1._0024JI())
+			if (battleActorChar != null && !BattleTeamTypeRelationship._0024bYA(p1, battleActorChar) && !p1._0024JI())
 			{
 				break;
 			}

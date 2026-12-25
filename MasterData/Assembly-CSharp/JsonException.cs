@@ -6,33 +6,33 @@ public class JsonException : ApplicationException
 	{
 	}
 
-	internal JsonException(ParserToken _1)
-		: base($"Invalid token '{_1}' in input string")
+	internal JsonException(ParserToken p1)
+		: base($"Invalid token '{p1}' in input string")
 	{
 	}
 
-	internal JsonException(ParserToken _1, Exception _1)
-		: base($"Invalid token '{_1}' in input string", _1)
+	internal JsonException(ParserToken p1, Exception p2)
+		: base($"Invalid token '{p1}' in input string", p2)
 	{
 	}
 
-	internal JsonException(int _1)
-		: base($"Invalid character '{(char)_1}' in input string")
+	internal JsonException(int p1)
+		: base($"Invalid character '{(char)p1}' in input string")
 	{
 	}
 
-	internal JsonException(int _1, Exception _1)
-		: base($"Invalid character '{(char)_1}' in input string", _1)
+	internal JsonException(int p1, Exception p2)
+		: base($"Invalid character '{(char)p1}' in input string", p2)
 	{
 	}
 
-	public JsonException(string _1)
-		: base(_1)
+	public JsonException(string p1)
+		: base(p1)
 	{
 	}
 
-	public JsonException(string _1, Exception _1)
-		: base(_1, _1)
+	public JsonException(string p1, Exception p2)
+		: base(p1, p2)
 	{
 	}
 }

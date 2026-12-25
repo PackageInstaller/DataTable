@@ -20,43 +20,43 @@ public class HotSpringGameDragItem : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public RectTransform m_transform;
 
-	public void RefreshUI(HotSpringGameWishType _1, TeaCup.TeaType _1 = TeaCup.TeaType.Lemon, bool _1 = false)
+	public void RefreshUI(HotSpringGameWishType p1, TeaCup.TeaType p2 = TeaCup.TeaType.Lemon, bool p3 = false)
 	{
-		m_isTeaCup = _1;
-		string text = null;
-		switch (_1)
+		m_isTeaCup = p3;
+		string p4 = null;
+		switch (p1)
 		{
 		case HotSpringGameWishType.HotSpringGameWishType_Tea:
-			switch (_1)
+			switch (p2)
 			{
 			case TeaCup.TeaType.Lemon:
-				text = (_1 ? "YellowTea" : "YellowGradient");
+				p4 = (p3 ? "YellowTea" : "YellowGradient");
 				break;
 			case TeaCup.TeaType.Green:
-				text = (_1 ? "GreenTea" : "GreenGradient");
+				p4 = (p3 ? "GreenTea" : "GreenGradient");
 				break;
 			case TeaCup.TeaType.Flower:
-				text = (_1 ? "RedTea" : "RedGradient");
+				p4 = (p3 ? "RedTea" : "RedGradient");
 				break;
 			case TeaCup.TeaType.Oolong:
-				text = (_1 ? "BlackTea" : "BlackGradient");
+				p4 = (p3 ? "BlackTea" : "BlackGradient");
 				break;
 			}
 			break;
 		case HotSpringGameWishType.HotSpringGameWishType_Towel:
-			text = "Towel";
+			p4 = "Towel";
 			break;
 		case HotSpringGameWishType.HotSpringGameWishType_ZaoDou:
-			text = "BathBean";
+			p4 = "BathBean";
 			break;
 		case HotSpringGameWishType.HotSpringGameWishType_Flower:
-			text = "Flower";
+			p4 = "Flower";
 			break;
 		}
-		m_mainUIState.SetToUIStateExtra(text, true);
+		m_mainUIState.SetToUIStateExtra(p4, p2: true);
 	}
 
-	public void SetRectPosition(Vector2 _1)
+	public void SetRectPosition(Vector2 p1)
 	{
 		if (m_parentTransform == null)
 		{
@@ -66,7 +66,7 @@ public class HotSpringGameDragItem : UIControllerBase
 		{
 			m_canvasCamera = transform.GetComponentInParent<Camera>();
 		}
-		if (RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, _1, m_canvasCamera, out var localPoint))
+		if (RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, p1, m_canvasCamera, out var localPoint))
 		{
 			m_transform.anchoredPosition = localPoint;
 		}

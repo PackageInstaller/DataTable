@@ -12,11 +12,11 @@ public abstract class UITaskOpenUIProcessBase : UIProcess
 
 	private bool m_isProcessEnded;
 
-	protected UITaskOpenUIProcessBase(Type _1, Action _1, ProcessExecMode _1)
-		: base(_1)
+	protected UITaskOpenUIProcessBase(Type p1, Action p2, ProcessExecMode p3)
+		: base(p3)
 	{
-		m_targetTaskType = _1;
-		m_startTargetTask = _1;
+		m_targetTaskType = p1;
+		m_startTargetTask = p2;
 	}
 
 	protected bool IsValid()
@@ -35,12 +35,12 @@ public abstract class UITaskOpenUIProcessBase : UIProcess
 		{
 			return null;
 		}
-		return UIManager.Instance.FindUITaskWithName(m_targetTaskType.Name, _1: false) as UITask;
+		return UIManager.Instance.FindUITaskWithName(m_targetTaskType.Name, p2: false) as UITask;
 	}
 
-	protected bool TryStartTargetTask(out UITask _1)
+	protected bool TryStartTargetTask(out UITask p1)
 	{
-		_1 = null;
+		p1 = null;
 		if (!IsValid())
 		{
 			return false;
@@ -54,45 +54,45 @@ public abstract class UITaskOpenUIProcessBase : UIProcess
 			Debug.LogError(ex.ToString());
 			return false;
 		}
-		_1 = FindTargetTask();
-		return IsTargetRunning(_1);
+		p1 = FindTargetTask();
+		return IsTargetRunning(p1);
 	}
 
-	protected static bool IsTargetRunning(UITask _1)
+	protected static bool IsTargetRunning(UITask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			return _1.State == Task.TaskState.Running;
+			return p1.State == Task.TaskState.Running;
 		}
 		return false;
 	}
 
-	protected static bool TryAppendAllResReadyCallback(UITask _1, Action _1)
+	protected static bool TryAppendAllResReadyCallback(UITask p1, Action p2)
 	{
-		if (_1 == null || _1.State == Task.TaskState.Stopped || _1 == null)
+		if (p1 == null || p1.State == Task.TaskState.Stopped || p2 == null)
 		{
 			return false;
 		}
-		_1.AppendAllResReadyRedirectCallback(_1);
+		p1.AppendAllResReadyRedirectCallback(p2);
 		return true;
 	}
 
-	protected static bool TryAppendPipeLineEndCallback(UITask _1, Action<bool> _1)
+	protected static bool TryAppendPipeLineEndCallback(UITask p1, Action<bool> p2)
 	{
-		if (_1 == null || _1.State == Task.TaskState.Stopped || _1 == null)
+		if (p1 == null || p1.State == Task.TaskState.Stopped || p2 == null)
 		{
 			return false;
 		}
-		_1.AppendPipeLineEndCallback(_1);
+		p1.AppendPipeLineEndCallback(p2);
 		return true;
 	}
 
-	protected void CompleteProcess(bool _1)
+	protected void CompleteProcess(bool p1)
 	{
 		if (!m_isProcessEnded && m_state == UIProcessState.Started)
 		{
 			m_isProcessEnded = true;
-			OnStop((!_1) ? StopOption.Cancel : StopOption.Complete);
+			OnStop((!p1) ? StopOption.Cancel : StopOption.Complete);
 		}
 	}
 }

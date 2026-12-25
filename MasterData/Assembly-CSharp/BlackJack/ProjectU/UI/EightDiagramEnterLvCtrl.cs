@@ -117,15 +117,15 @@ public class EightDiagramEnterLvCtrl : UIControllerBase
 	[AutoBind("./Detail/StageInfoGroup/RewardGroup/ScrollView01/Viewport/Content", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_normalRewardRoot;
 
-	public void ShowView(ConfigDataEightDiagramLevelInfo _1, bool _1 = false)
+	public void ShowView(ConfigDataEightDiagramLevelInfo p1, bool p2 = false)
 	{
-		m_confSection = _1;
+		m_confSection = p1;
 		if (m_confSection == null)
 		{
 			Debug.LogError("in EightDiagramEnterLvCtrl, get conf error !!!");
 			return;
 		}
-		m_isHard = _1;
+		m_isHard = p2;
 		m_panelState.SetToUIStateExtra("Show");
 		ShowInternal();
 	}
@@ -136,8 +136,8 @@ public class EightDiagramEnterLvCtrl : UIControllerBase
 
 	public void ShowInternal()
 	{
-		m_levelTypeState.SetToUIStateExtra(m_confSection.Boss ? "Boss" : "Normal", true);
-		m_difficultyState.SetToUIStateExtra(m_isHard ? "Hard" : "Normal", true);
+		m_levelTypeState.SetToUIStateExtra(m_confSection.Boss ? "Boss" : "Normal", p2: true);
+		m_difficultyState.SetToUIStateExtra(m_isHard ? "Hard" : "Normal", p2: true);
 		UpdateInfo();
 		if (m_confSection.Boss)
 		{
@@ -156,11 +156,11 @@ public class EightDiagramEnterLvCtrl : UIControllerBase
 		m_attackButton.onClick.AddListener(OnAttackCb);
 		m_normalButton.onClick.AddListener(() =>
 		{
-			ChgDifficult(_1: false);
+			ChgDifficult(p1: false);
 		});
 		m_hardButton.onClick.AddListener(() =>
 		{
-			ChgDifficult(_1: true);
+			ChgDifficult(p1: true);
 		});
 		List<Button> list = new List<Button> { m_charImage1, m_charImage2, m_charImage3 };
 		for (int num = 0; num < list.Count; num++)
@@ -178,24 +178,24 @@ public class EightDiagramEnterLvCtrl : UIControllerBase
 		m_normalRewardItemPool.Setup(m_normalRewardProto, m_normalRewardRoot);
 	}
 
-	private void ChgDifficult(bool _1)
+	private void ChgDifficult(bool p1)
 	{
-		if (m_isHard != _1)
+		if (m_isHard != p1)
 		{
-			ChangeDifficult(_1);
+			ChangeDifficult(p1);
 		}
 	}
 
 	private void UpdateInfo()
 	{
-		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024bVd(m_confSection.ID);
-		bool flag = false;
+		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024dWd(m_confSection.ID);
+		bool p = false;
 		if (eightDiagramRewardInfo != null)
 		{
-			flag = (m_isHard ? eightDiagramRewardInfo.GotHardReward : eightDiagramRewardInfo.GotNormalReward);
+			p = (m_isHard ? eightDiagramRewardInfo.GotHardReward : eightDiagramRewardInfo.GotNormalReward);
 		}
-		int num = (m_isHard ? m_confSection.HardSceneId : m_confSection.NormalSceneId);
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(num);
+		int p2 = (m_isHard ? m_confSection.HardSceneId : m_confSection.NormalSceneId);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p2);
 		if (!string.IsNullOrEmpty(configDataBattleSceneInfo.MinMap))
 		{
 			m_mapImage.sprite = AssetUtility.GetSprite(configDataBattleSceneInfo.MinMap);
@@ -204,83 +204,83 @@ public class EightDiagramEnterLvCtrl : UIControllerBase
 		{
 			m_mapImage.sprite = AssetUtility.GetSprite(m_confSection.BosImage);
 		}
-		string text = ConfigDataUtils._0024MGb(m_confSection.DescStrKey);
+		string text = ConfigDataUtils._0024Shb(m_confSection.DescStrKey);
 		if (text.Contains("\\n"))
 		{
 			text = text.Replace("\\n", "\n");
 		}
 		m_descText.text = text;
-		m_nameText.text = ConfigDataUtils._0024MGb(m_confSection.NameStrKey);
-		m_gradeImage.SetActiveSafely(flag);
-		m_conditionText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(m_confSection.NameStrKey);
+		m_gradeImage.SetActiveSafely(p);
+		m_conditionText.text = ConfigDataUtils._0024Shb(configDataBattleSceneInfo.AttackWinDescStrKey);
 		m_energyValueText.text = m_confSection.CostEnergy.ToString();
-		bool flag2 = eightDiagramRewardInfo?.GotHardReward ?? false;
-		m_energyImage.SetActiveSafely(_1: false);
+		bool flag = eightDiagramRewardInfo?.GotHardReward ?? false;
+		m_energyImage.SetActiveSafely(p2: false);
 		if (m_isHard)
 		{
-			m_energyImage.SetActiveSafely(!flag2);
-			m_energyValueText.SetActiveSafely(!flag2);
+			m_energyImage.SetActiveSafely(!flag);
+			m_energyValueText.SetActiveSafely(!flag);
 		}
-		m_difficultValueText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterLevel) + configDataBattleSceneInfo.DefaultNpcLevel;
-		EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024AVd(m_confSection.ID);
+		m_difficultValueText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterLevel) + configDataBattleSceneInfo.DefaultNpcLevel;
+		EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024CWd(m_confSection.ID);
 		m_resetButton.SetActiveSafely(eightDiagramFightRecord != null && eightDiagramFightRecord.UsedAssistId > 0);
 		m_lockText.SetActiveSafely(!m_confSection.Boss);
 		m_forceUpText.SetActiveSafely(m_confSection.Boss);
-		m_detailButton.SetActiveSafely(_1: false);
+		m_detailButton.SetActiveSafely(p2: false);
 		m_playerCurrency.SetActiveSafely(m_isHard);
 	}
 
 	private void ShowNormalDropItems()
 	{
-		CommonLogicUtil.ConvertDropIdToBagItemBase(m_confSection.NormalDropId, out var );
-		CommonLogicUtil.ConvertDropIdToBagItemBase(m_confSection.HardDropId, out var _2);
-		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024bVd(m_confSection.ID);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(m_confSection.NormalDropId, out var p);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(m_confSection.HardDropId, out var p2);
+		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024dWd(m_confSection.ID);
 		if (eightDiagramRewardInfo == null)
 		{
 			eightDiagramRewardInfo = new EightDiagramRewardInfo();
 		}
 		m_normalRewardItemPool.Deactive();
-		foreach (BagItem item in )
+		foreach (BagItem item in p)
 		{
-			m_normalRewardItemPool.Allocate().FillInfo(item, _1: true, eightDiagramRewardInfo.GotNormalReward);
+			m_normalRewardItemPool.Allocate().FillInfo(item, p2: true, eightDiagramRewardInfo.GotNormalReward);
 		}
-		foreach (BagItem item2 in _2)
+		foreach (BagItem item2 in p2)
 		{
-			m_normalRewardItemPool.Allocate().FillInfo(item2, _1: false, eightDiagramRewardInfo.GotHardReward);
+			m_normalRewardItemPool.Allocate().FillInfo(item2, p2: false, eightDiagramRewardInfo.GotHardReward);
 		}
 	}
 
 	private void ShowBossDropItems()
 	{
-		CommonLogicUtil.ConvertDropIdToBagItemBase(m_confSection.NormalDropId, out var );
-		CommonLogicUtil.ConvertDropIdToBagItemBase(m_confSection.HardDropId, out var _2);
-		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024bVd(m_confSection.ID);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(m_confSection.NormalDropId, out var p);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(m_confSection.HardDropId, out var p2);
+		EightDiagramRewardInfo eightDiagramRewardInfo = GameStaticVar.gamePlayer._0024dWd(m_confSection.ID);
 		if (eightDiagramRewardInfo == null)
 		{
 			eightDiagramRewardInfo = new EightDiagramRewardInfo();
 		}
 		m_bossRewardItemPool.Deactive();
-		foreach (BagItem item in )
+		foreach (BagItem item in p)
 		{
-			m_bossRewardItemPool.Allocate().FillInfo(item, _1: true, eightDiagramRewardInfo.GotNormalReward);
+			m_bossRewardItemPool.Allocate().FillInfo(item, p2: true, eightDiagramRewardInfo.GotNormalReward);
 		}
-		foreach (BagItem item2 in _2)
+		foreach (BagItem item2 in p2)
 		{
-			m_bossRewardItemPool.Allocate().FillInfo(item2, _1: false, eightDiagramRewardInfo.GotHardReward);
+			m_bossRewardItemPool.Allocate().FillInfo(item2, p2: false, eightDiagramRewardInfo.GotHardReward);
 		}
 	}
 
 	private void ShowHeroLst()
 	{
-		EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024AVd(m_confSection.ID);
+		EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024CWd(m_confSection.ID);
 		if (m_confSection.Boss)
 		{
-			List<int> list = GameStaticVar.gamePlayer._0024BVd(0).ToList();
+			List<int> p = GameStaticVar.gamePlayer._0024DWd(0).ToList();
 			int num = 0;
 			{
 				foreach (EightDiagramEnterHeroItemCtrl heroCtrl in m_heroCtrls)
 				{
-					int valueSafely = list.GetValueSafely(num, 0);
+					int valueSafely = p.GetValueSafely(num, 0);
 					heroCtrl.ShowItem(ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(valueSafely)?.EyeCharacter ?? 0);
 					num++;
 				}
@@ -295,14 +295,14 @@ public class EightDiagramEnterLvCtrl : UIControllerBase
 		}
 	}
 
-	public void Close(Action _1)
+	public void Close(Action p1)
 	{
-		m_panelState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			gameObject.SetActiveSafely(_1: false);
-			if (_1 != null)
+			gameObject.SetActiveSafely(p2: false);
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -315,9 +315,9 @@ public class EightDiagramEnterLvCtrl : UIControllerBase
 		}
 	}
 
-	private void ChangeDifficult(bool _1)
+	private void ChangeDifficult(bool p1)
 	{
-		m_isHard = _1;
+		m_isHard = p1;
 		ShowInternal();
 	}
 }

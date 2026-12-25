@@ -78,13 +78,13 @@ public sealed class JumpInfo : IMessage<JumpInfo>, IMessage, IEquatable<JumpInfo
 	}
 
 	[DebuggerNonUserCode]
-	public JumpInfo(JumpInfo _1)
+	public JumpInfo(JumpInfo p1)
 		: this()
 	{
-		IntegrationActivityJumpType_ = _1.IntegrationActivityJumpType_;
-		JumpId_ = _1.JumpId_;
-		Param_ = _1.Param_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		IntegrationActivityJumpType_ = p1.IntegrationActivityJumpType_;
+		JumpId_ = p1.JumpId_;
+		Param_ = p1.Param_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class JumpInfo : IMessage<JumpInfo>, IMessage, IEquatable<JumpInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as JumpInfo);
+		return Equals(p1 as JumpInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(JumpInfo _1)
+	public bool Equals(JumpInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (IntegrationActivityJumpType != _1.IntegrationActivityJumpType)
+		if (IntegrationActivityJumpType != p1.IntegrationActivityJumpType)
 		{
 			return false;
 		}
-		if (JumpId != _1.JumpId)
+		if (JumpId != p1.JumpId)
 		{
 			return false;
 		}
-		if (Param != _1.Param)
+		if (Param != p1.Param)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class JumpInfo : IMessage<JumpInfo>, IMessage, IEquatable<JumpInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (IntegrationActivityJumpType != IntegrationActivityJumpType.IntegrationActivityJumpType_None)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)IntegrationActivityJumpType);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)IntegrationActivityJumpType);
 		}
 		if (JumpId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(JumpId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(JumpId);
 		}
 		if (Param != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Param);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Param);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class JumpInfo : IMessage<JumpInfo>, IMessage, IEquatable<JumpInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(JumpInfo _1)
+	public void MergeFrom(JumpInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.IntegrationActivityJumpType != IntegrationActivityJumpType.IntegrationActivityJumpType_None)
+			if (p1.IntegrationActivityJumpType != IntegrationActivityJumpType.IntegrationActivityJumpType_None)
 			{
-				IntegrationActivityJumpType = _1.IntegrationActivityJumpType;
+				IntegrationActivityJumpType = p1.IntegrationActivityJumpType;
 			}
-			if (_1.JumpId != 0)
+			if (p1.JumpId != 0)
 			{
-				JumpId = _1.JumpId;
+				JumpId = p1.JumpId;
 			}
-			if (_1.Param != 0)
+			if (p1.Param != 0)
 			{
-				Param = _1.Param;
+				Param = p1.Param;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				IntegrationActivityJumpType_ = (IntegrationActivityJumpType)_1.ReadEnum();
+				IntegrationActivityJumpType_ = (IntegrationActivityJumpType)p1.ReadEnum();
 				break;
 			case 16u:
-				JumpId = _1.ReadInt32();
+				JumpId = p1.ReadInt32();
 				break;
 			case 24u:
-				Param = _1.ReadInt32();
+				Param = p1.ReadInt32();
 				break;
 			}
 		}

@@ -35,32 +35,32 @@ public class PeakArenaBuildTeamHeroUIController : ScrollItemBaseUIController
 
 	public PeakArenaBuildTeamUIController.HeroTab HeroTabSource => m_source;
 
-	public void Init(GameObject _1)
+	public void Init(GameObject p1)
 	{
-		Init(this, _1: false);
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(_1, m_heroItemDummy);
-		m_actorCtrl = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(gameObject);
+		Init(this, p2: false);
+		GameObject p2 = GameObjectInstanteUtil.Instantiate(p1, m_heroItemDummy);
+		m_actorCtrl = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(p2);
 		CharacterListItemUIController actorCtrl = m_actorCtrl;
 		actorCtrl.EventOnHeroItemClick = (Action<CharacterListItemUIController>)Delegate.Combine(actorCtrl.EventOnHeroItemClick, new Action<CharacterListItemUIController>(OnHeroItemClick));
 		CharacterListItemUIController actorCtrl2 = m_actorCtrl;
 		actorCtrl2.EventOnCheckBtnClick = (Action<CharacterListItemUIController>)Delegate.Combine(actorCtrl2.EventOnCheckBtnClick, new Action<CharacterListItemUIController>(OnHeroCheckBtnClick));
-		m_actorCtrl.SetCheckBtnActive(_1: true);
+		m_actorCtrl.SetCheckBtnActive(p1: true);
 	}
 
-	public void UpdateView(PeakArenaBuildTeamUIController.PoolHeroUIData _1, PeakArenaBuildTeamUIController.HeroTab _1, PeakArenaBuildTeamUIController.TeamTab _1)
+	public void UpdateView(PeakArenaBuildTeamUIController.PoolHeroUIData p1, PeakArenaBuildTeamUIController.HeroTab p2, PeakArenaBuildTeamUIController.TeamTab p3)
 	{
-		m_data = _1;
-		m_source = _1;
-		if (_1 == null || _1.sActor == null)
+		m_data = p1;
+		m_source = p2;
+		if (p1 == null || p1.sActor == null)
 		{
 			m_charId = 0;
-			m_lackTipObj.SetActiveSafely(_1: false);
+			m_lackTipObj.SetActiveSafely(p2: false);
 			return;
 		}
-		m_charId = _1.sActor._0024MIC();
-		if (_1.showInfo != null)
+		m_charId = p1.sActor._0024IJC();
+		if (p1.showInfo != null)
 		{
-			m_actorCtrl.Initialize(_1.showInfo, ItemIndex, CharacterListItemUIController.CharacterListItemType.MonterRiver);
+			m_actorCtrl.Initialize(p1.showInfo, ItemIndex, CharacterListItemUIController.CharacterListItemType.MonterRiver);
 		}
 		UpdateUIState();
 	}
@@ -68,37 +68,37 @@ public class PeakArenaBuildTeamHeroUIController : ScrollItemBaseUIController
 	public void UpdateUIState()
 	{
 		EquipSeparatorType equipSeparatorType = Singleton<EquipSeparatorDataManager>.Instance.GetEquipSeparatorType();
-		m_lackTipObj.SetActiveSafely(m_source == PeakArenaBuildTeamUIController.HeroTab.MyHero && GameStaticVar.gamePlayer._0024qVd(equipSeparatorType, m_charId, out var _, out var _, out var _));
+		m_lackTipObj.SetActiveSafely(m_source == PeakArenaBuildTeamUIController.HeroTab.MyHero && GameStaticVar.gamePlayer._0024sWd(equipSeparatorType, m_charId, out var _, out var _, out var _));
 		SetUIState((m_data != null) ? m_data.team : PeakArenaBuildTeamUIController.TeamTab.None);
 	}
 
-	private void SetUIState(PeakArenaBuildTeamUIController.TeamTab _1)
+	private void SetUIState(PeakArenaBuildTeamUIController.TeamTab p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case PeakArenaBuildTeamUIController.TeamTab.MyTeam:
 		case PeakArenaBuildTeamUIController.TeamTab.MyTeamPlus:
-			m_actorCtrl.m_stateController.SetToUIStateExtra("PrepareSelected", true, false);
+			m_actorCtrl.m_stateController.SetToUIStateExtra("PrepareSelected", p2: true, p3: false);
 			return;
 		case PeakArenaBuildTeamUIController.TeamTab.SpareTeam:
-			m_actorCtrl.m_stateController.SetToUIStateExtra("PreparePrepared", true, false);
+			m_actorCtrl.m_stateController.SetToUIStateExtra("PreparePrepared", p2: true, p3: false);
 			return;
 		case PeakArenaBuildTeamUIController.TeamTab.ReinforceTeam:
 		case PeakArenaBuildTeamUIController.TeamTab.ReinforceTeamPlus:
-			m_actorCtrl.m_stateController.SetToUIStateExtra("Yuanxi", true, false);
+			m_actorCtrl.m_stateController.SetToUIStateExtra("Yuanxi", p2: true, p3: false);
 			return;
 		}
 		if (FuncOnCheckCanThisHeroJoinCurrentTeam == null || FuncOnCheckCanThisHeroJoinCurrentTeam(m_charId))
 		{
-			m_actorCtrl.m_stateController.SetToUIStateExtra("Normal", true, false);
+			m_actorCtrl.m_stateController.SetToUIStateExtra("Normal", p2: true, p3: false);
 		}
 		else
 		{
-			m_actorCtrl.m_stateController.SetToUIStateExtra("Unavailable", true, false);
+			m_actorCtrl.m_stateController.SetToUIStateExtra("Unavailable", p2: true, p3: false);
 		}
 	}
 
-	private void OnHeroItemClick(CharacterListItemUIController _1)
+	private void OnHeroItemClick(CharacterListItemUIController p1)
 	{
 		if (EventOnHeroClick != null)
 		{
@@ -106,7 +106,7 @@ public class PeakArenaBuildTeamHeroUIController : ScrollItemBaseUIController
 		}
 	}
 
-	private void OnHeroCheckBtnClick(CharacterListItemUIController _1)
+	private void OnHeroCheckBtnClick(CharacterListItemUIController p1)
 	{
 		if (EventOnHeroCheckClick != null)
 		{

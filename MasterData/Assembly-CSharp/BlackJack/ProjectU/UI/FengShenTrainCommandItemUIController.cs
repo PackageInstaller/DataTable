@@ -44,17 +44,17 @@ public class FengShenTrainCommandItemUIController : UIControllerBase
 		SetButtonClickListener("m_button", OnButtonClick);
 	}
 
-	public void InitItem(FengShenTrainingInstructionInfo _1, int _1)
+	public void InitItem(FengShenTrainingInstructionInfo p1, int p2)
 	{
-		m_info = _1;
-		m_index = _1;
+		m_info = p1;
+		m_index = p2;
 		if (m_info == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
-		ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(_1.Id);
+		gameObject.SetActiveSafely(p2: true);
+		ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(p1.Id);
 		m_image.sprite = AssetUtility.GetSprite(configDataFengShenTrainingInstructionInfo.Icon);
 		m_titleText.SetTextSafely(configDataFengShenTrainingInstructionInfo.Name);
 		if (configDataFengShenTrainingInstructionInfo.PropertyValueList.Count > 0)
@@ -63,30 +63,30 @@ public class FengShenTrainCommandItemUIController : UIControllerBase
 			switch (configDataFengShenTrainingInstructionInfo.PropertyValueList.get_Item(0).Key)
 			{
 			case FengShenTrainingPropertyType.FengShenTrainingPropertyType_Command:
-				m_propStateCtrl.SetActiveSafely(_1: true);
+				m_propStateCtrl.SetActiveSafely(p2: true);
 				m_propStateCtrl.SetToUIStateExtra("Command");
 				break;
 			case FengShenTrainingPropertyType.FengShenTrainingPropertyType_Intellect:
-				m_propStateCtrl.SetActiveSafely(_1: true);
+				m_propStateCtrl.SetActiveSafely(p2: true);
 				m_propStateCtrl.SetToUIStateExtra("Intellect");
 				break;
 			case FengShenTrainingPropertyType.FengShenTrainingPropertyType_Force:
-				m_propStateCtrl.SetActiveSafely(_1: true);
+				m_propStateCtrl.SetActiveSafely(p2: true);
 				m_propStateCtrl.SetToUIStateExtra("Force");
 				break;
 			case FengShenTrainingPropertyType.FengShenTrainingPropertyType_Charm:
-				m_propStateCtrl.SetActiveSafely(_1: true);
+				m_propStateCtrl.SetActiveSafely(p2: true);
 				m_propStateCtrl.SetToUIStateExtra("Charm");
 				break;
 			default:
-				m_propStateCtrl.SetActiveSafely(_1: false);
+				m_propStateCtrl.SetActiveSafely(p2: false);
 				break;
 			}
 		}
 		else
 		{
 			m_propNameText.SetTextSafely(string.Empty);
-			m_propStateCtrl.SetActiveSafely(_1: false);
+			m_propStateCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -94,24 +94,24 @@ public class FengShenTrainCommandItemUIController : UIControllerBase
 	{
 		if (m_info == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 		}
 	}
 
-	public void UpdateEfficient(int _1)
+	public void UpdateEfficient(int p1)
 	{
-		m_efficientRoot.SetActiveSafely(_1 != 0);
-		if (_1 != 0)
+		m_efficientRoot.SetActiveSafely(p1 != 0);
+		if (p1 != 0)
 		{
-			m_efficientStateCtrl.SetToUIStateExtra((_1 > 0) ? "Increase" : "Decrease");
+			m_efficientStateCtrl.SetToUIStateExtra((p1 > 0) ? "Increase" : "Decrease");
 		}
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
 		if (m_info != null && EventOnButtonClick != null)
 		{

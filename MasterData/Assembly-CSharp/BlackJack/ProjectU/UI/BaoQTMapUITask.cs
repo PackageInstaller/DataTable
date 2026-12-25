@@ -11,7 +11,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BaoQTMapUITask(string _1) : UITask(typeof(BaoQTMapUITask).Name)
+public class BaoQTMapUITask(string p1) : UITask(typeof(BaoQTMapUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -40,10 +40,10 @@ public class BaoQTMapUITask(string _1) : UITask(typeof(BaoQTMapUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BaoQTMapUITask StartUITask(UIIntent _1 = null)
+	public static BaoQTMapUITask StartUITask(UIIntent p1 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(BaoQTMapUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is BaoQTMapUITask result))
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(BaoQTMapUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p2, p2: true) is BaoQTMapUITask result))
 		{
 			Debug.LogError("start BaoQTMapUITask error! ");
 			return null;
@@ -51,11 +51,11 @@ public class BaoQTMapUITask(string _1) : UITask(typeof(BaoQTMapUITask).Name)
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -68,11 +68,11 @@ public class BaoQTMapUITask(string _1) : UITask(typeof(BaoQTMapUITask).Name)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -134,17 +134,17 @@ public class BaoQTMapUITask(string _1) : UITask(typeof(BaoQTMapUITask).Name)
 		m_mainCtrl.UpdateView();
 	}
 
-	public void ShowUIState(WorldUIShowState _1, Action<UIProcess, bool> _1 = null)
+	public void ShowUIState(WorldUIShowState p1, Action<UIProcess, bool> p2 = null)
 	{
 		if (MainLayer.State != SceneLayerBase.LayerState.InStack || State != TaskState.Running)
 		{
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(), _1: true, (UIProcess arg, bool arg2) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(), p2: true, (UIProcess arg, bool arg2) =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(arg, arg2);
+				p2(arg, arg2);
 			}
 		});
 	}
@@ -153,14 +153,14 @@ public class BaoQTMapUITask(string _1) : UITask(typeof(BaoQTMapUITask).Name)
 	{
 	}
 
-	private void OnBookStoreCb(UIControllerBase _1)
+	private void OnBookStoreCb(UIControllerBase p1)
 	{
 		BaoQingTianMapTask.StopTask();
 		if (WorldMapUtil.GetCurMapInfo().Type == WorldMapType.WorldMapType_BaoQingTian)
 		{
-			int num = 17;
-			ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(num);
-			Singleton<HappeningManager>.Instance.ChangeWorldMap(configDataWorldMapInfo.ReturnWorldMapId, WorldMapPipeType.MapChange, delegate
+			int p2 = 17;
+			ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(p2);
+			Singleton<HappeningManager>.Instance.ChangeWorldMap(configDataWorldMapInfo.ReturnWorldMapId, WorldMapPipeType.MapChange, (WorldMapPipeType worldMapPipeType) =>
 			{
 				EnterCamp();
 			});
@@ -175,18 +175,18 @@ public class BaoQTMapUITask(string _1) : UITask(typeof(BaoQTMapUITask).Name)
 	{
 		CommonUITask.Instance.EnterCamp(() =>
 		{
-			UIIntent uIIntent = null;
+			UIIntent p = null;
 			if (WorldMapUITask.Instance != null)
 			{
-				uIIntent = WorldMapUITask.Instance.CurrentIntent;
+				p = WorldMapUITask.Instance.CurrentIntent;
 				WorldMapUITask.Instance.Pause();
 			}
-			BaoQTBookUITask.StartUITask(uIIntent);
+			BaoQTBookUITask.StartUITask(p);
 			return true;
 		});
 	}
 
-	private void OnChapterCb(UIControllerBase _1)
+	private void OnChapterCb(UIControllerBase p1)
 	{
 	}
 
@@ -195,7 +195,7 @@ public class BaoQTMapUITask(string _1) : UITask(typeof(BaoQTMapUITask).Name)
 		m_mainCtrl.UpdateEvents();
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
 	}
 

@@ -89,65 +89,65 @@ public class BattleMoraleBarUICtrl : UIControllerBase
 		}
 	}
 
-	public void InitInfo(ConfigDataMoraleEffectInfo _1)
+	public void InitInfo(ConfigDataMoraleEffectInfo p1)
 	{
-		m_config = _1;
+		m_config = p1;
 		if (!m_hasInit)
 		{
 			m_hasInit = true;
 			if (m_startPointTran != null)
 			{
-				InitInfoForDoubleSlide(_1);
+				InitInfoForDoubleSlide(p1);
 				return;
 			}
-			RepeatedField<int> point = _1.Point;
+			RepeatedField<int> point = p1.Point;
 			InitLine(point, m_MaxDummy, m_minDummy, m_line.transform.parent);
 		}
 	}
 
-	public void RefreshInfo(int _1, int _1, int _1)
+	public void RefreshInfo(int p1, int p2, int p3)
 	{
 		if (m_startPointTran != null)
 		{
-			RefreshInfo4DoubleSlide(_1, _1, _1);
+			RefreshInfo4DoubleSlide(p1, p2, p3);
 			return;
 		}
-		string text = $"{_1}/{_1}";
-		m_valueText.SetTextSafely(text);
-		if (_1 > 0)
+		string p4 = $"{p1}/{p2}";
+		m_valueText.SetTextSafely(p4);
+		if (p2 > 0)
 		{
-			float val = (float)_1 * 1f / (float)_1;
+			float val = (float)p1 * 1f / (float)p2;
 			val = Math.Min(val, 1f);
 			m_slider.value = val;
 		}
 		if (m_efxState != null)
 		{
-			m_efxState.SetToUIStateExtra((_1 >= _1) ? "Strong" : "Weak");
+			m_efxState.SetToUIStateExtra((p1 >= p2) ? "Strong" : "Weak");
 		}
 		if (m_effectState != null)
 		{
-			string text2;
-			if (_1 >= _1)
+			string p5;
+			if (p1 >= p2)
 			{
-				text2 = "LightStrong";
+				p5 = "LightStrong";
 			}
 			else
 			{
-				text2 = ((_1 <= 0) ? "DarkStrong" : "Blance");
+				p5 = ((p1 <= 0) ? "DarkStrong" : "Blance");
 			}
-			m_effectState.SetToUIStateExtra(text2);
+			m_effectState.SetToUIStateExtra(p5);
 		}
 	}
 
-	private void InitInfoForDoubleSlide(ConfigDataMoraleEffectInfo _1)
+	private void InitInfoForDoubleSlide(ConfigDataMoraleEffectInfo p1)
 	{
-		RepeatedField<int> point = _1.Point;
+		RepeatedField<int> point = p1.Point;
 		InitLine(point, m_leftMaxDummy, m_leftMinDummy, m_leftLineParent);
-		point = _1.RightPoint;
+		point = p1.RightPoint;
 		InitLine(point, m_rightMaxDummy, m_rightMinDummy, m_rightLineParent);
 		float num = Mathf.Abs(m_MaxDummy.anchoredPosition.x - m_minDummy.anchoredPosition.x);
 		float x = m_minDummy.anchoredPosition.x;
-		float num2 = x + num * 0.5f - (x + num * (float)_1.StartPoint / 1000f);
+		float num2 = x + num * 0.5f - (x + num * (float)p1.StartPoint / 1000f);
 		Vector2 anchoredPosition = m_startPointTran.anchoredPosition;
 		anchoredPosition.x -= num2;
 		m_startPointTran.anchoredPosition = anchoredPosition;
@@ -161,28 +161,28 @@ public class BattleMoraleBarUICtrl : UIControllerBase
 		m_leftSlider.value = 0f;
 	}
 
-	private void RefreshInfo4DoubleSlide(int _1, int _1, int _1)
+	private void RefreshInfo4DoubleSlide(int p1, int p2, int p3)
 	{
-		m_valueText.SetTextSafely(_1);
+		m_valueText.SetTextSafely(p1);
 		m_leftSlider.value = 0f;
 		m_rightSlider.value = 0f;
-		if (_1 > m_config.BasePoint)
+		if (p1 > m_config.BasePoint)
 		{
-			float val = (float)(_1 - m_config.BasePoint) * 1f / (float)(_1 - m_config.BasePoint);
+			float val = (float)(p1 - m_config.BasePoint) * 1f / (float)(p2 - m_config.BasePoint);
 			val = Math.Min(val, 1f);
 			m_rightSlider.value = val;
 		}
 		else
 		{
-			float val2 = (float)(m_config.BasePoint - _1) * 1f / (float)(m_config.BasePoint - _1);
+			float val2 = (float)(m_config.BasePoint - p1) * 1f / (float)(m_config.BasePoint - p3);
 			val2 = Math.Min(val2, 1f);
 			m_leftSlider.value = val2;
 		}
-		RefreshEffectState(_1);
-		RefreshSlideColor(_1);
+		RefreshEffectState(p1);
+		RefreshSlideColor(p1);
 	}
 
-	private void RefreshSlideColor(int _1)
+	private void RefreshSlideColor(int p1)
 	{
 		if (m_config == null || m_config.ShowInfo.IsNullOrEmpty())
 		{
@@ -190,7 +190,7 @@ public class BattleMoraleBarUICtrl : UIControllerBase
 		}
 		foreach (MoraleShowInfo item in m_config.ShowInfo)
 		{
-			if (_1 >= item.Min && _1 <= item.Max)
+			if (p1 >= item.Min && p1 <= item.Max)
 			{
 				Color color = UIUtility.HexToColor(Convert.ToUInt32(item.Color, 16));
 				m_rightFill.color = color;
@@ -200,18 +200,18 @@ public class BattleMoraleBarUICtrl : UIControllerBase
 		}
 	}
 
-	private void InitLine(List<int> _1, RectTransform _1, RectTransform _1, Transform _1)
+	private void InitLine(List<int> p1, RectTransform p2, RectTransform p3, Transform p4)
 	{
-		float num = Mathf.Abs(_1.anchoredPosition.x - _1.anchoredPosition.x);
-		float x = _1.anchoredPosition.x;
-		foreach (int item in _1)
+		float num = Mathf.Abs(p2.anchoredPosition.x - p3.anchoredPosition.x);
+		float x = p3.anchoredPosition.x;
+		foreach (int item in p1)
 		{
 			if (item != 0)
 			{
 				float num2 = (float)item * 1f / 1000f;
-				GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_line, _1);
+				GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_line, p4);
 				Vector2 anchoredPosition = ((RectTransform)m_line.transform).anchoredPosition;
-				if (_1.anchoredPosition.x < _1.anchoredPosition.x)
+				if (p2.anchoredPosition.x < p3.anchoredPosition.x)
 				{
 					anchoredPosition.x = x - num * num2;
 				}
@@ -220,12 +220,12 @@ public class BattleMoraleBarUICtrl : UIControllerBase
 					anchoredPosition.x = x + num * num2;
 				}
 				((RectTransform)gameObject.transform).anchoredPosition = anchoredPosition;
-				gameObject.SetActiveSafely(_1: true);
+				gameObject.SetActiveSafely(p2: true);
 			}
 		}
 	}
 
-	private void RefreshEffectState(int _1)
+	private void RefreshEffectState(int p1)
 	{
 		if (m_effectState == null || m_config.State.IsNullOrEmpty())
 		{
@@ -234,9 +234,9 @@ public class BattleMoraleBarUICtrl : UIControllerBase
 		bool flag = false;
 		foreach (MoraleShowInfo item in m_config.State)
 		{
-			if (_1 >= item.Min && _1 <= item.Max)
+			if (p1 >= item.Min && p1 <= item.Max)
 			{
-				m_effectState.SetToUIStateExtra(item.Color, true);
+				m_effectState.SetToUIStateExtra(item.Color, p2: true);
 				flag = true;
 				break;
 			}

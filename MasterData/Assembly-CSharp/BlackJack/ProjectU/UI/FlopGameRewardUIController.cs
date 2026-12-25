@@ -41,11 +41,11 @@ public sealed class FlopGameRewardUIController : UIControllerBase
 		m_itemInsPool.Deactive();
 		foreach (BagItem bagItem in m_bagItems)
 		{
-			bool  = false;
-			CommonItemIconUIController component = m_itemInsPool.Allocate(out ).GetComponent<CommonItemIconUIController>();
+			bool p = false;
+			CommonItemIconUIController component = m_itemInsPool.Allocate(out p).GetComponent<CommonItemIconUIController>();
 			component.SetItemInfo(bagItem);
-			component.SetActiveSafely(_1: true);
-			if ()
+			component.SetActiveSafely(p2: true);
+			if (p)
 			{
 				component.Init();
 				component.RegisterItemClickEvent(OnBagItemClick);
@@ -53,9 +53,9 @@ public sealed class FlopGameRewardUIController : UIControllerBase
 		}
 	}
 
-	private void OnBagItemClick(UIControllerBase _1)
+	private void OnBagItemClick(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (!(commonItemIconUIController == null) && commonItemIconUIController.BagItem != null && EventOnItemClick != null)
 		{
 			EventOnItemClick(commonItemIconUIController.BagItem);
@@ -70,7 +70,7 @@ public sealed class FlopGameRewardUIController : UIControllerBase
 		gameObject.SetParent(m_listScrollView.gameObject);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		m_itemInsPool.Setup(gameObject, m_itemContent);
 	}
 }

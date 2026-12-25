@@ -33,9 +33,9 @@ public class GuildQuitGuildNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGuildQuitAck(int _1)
+	private void OnGuildQuitAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

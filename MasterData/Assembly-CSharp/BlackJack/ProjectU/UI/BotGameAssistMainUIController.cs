@@ -87,7 +87,7 @@ public class BotGameAssistMainUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_nameGroupCtrl = GameObjectUtility.AddControllerToGameObject<CharacterNameGroupPanel>(m_charNameRoot);
-		m_userItemObj.SetActiveSafely(_1: false);
+		m_userItemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_userItemObj);
 		GameObjectUtility.AddControllerToGameObject<BotGameAssistUserItemUIController>(m_userItemObj);
 		m_easyObjectPool.GetPoolInfoByName("Item").prefab = m_userItemObj;
@@ -100,83 +100,83 @@ public class BotGameAssistMainUIController : UIControllerBase
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("Item" != _1))
+		if (!("Item" != p1))
 		{
-			BotGameAssistUserItemUIController component = _1.GetComponent<BotGameAssistUserItemUIController>();
+			BotGameAssistUserItemUIController component = p2.GetComponent<BotGameAssistUserItemUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnItemFill);
 			component.EventOnButtonClick += OnUserItemClick;
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void InitPanel(int _1, ILBOperationalActivityBase _1, List<BotGameAssistUserInfo> _1)
+	public void InitPanel(int p1, ILBOperationalActivityBase p2, List<BotGameAssistUserInfo> p3)
 	{
-		m_entryId = _1;
-		m_userList = _1;
-		m_activityTimeText.SetTextSafely(OperateActivityUIUtil.GetTimeStrWithoutPrefix(_1._0024RIe(), _1._0024sIe()));
-		m_seasonText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaSeasonNumber), UIUtility.GetChineseNumbers(m_entryId)));
-		string selfUseId = GameStaticVar.gamePlayer._0024ojD();
-		int num = m_userList.FindIndex((BotGameAssistUserInfo botGameAssistUserInfo) => botGameAssistUserInfo._0024yfb() == selfUseId);
+		m_entryId = p1;
+		m_userList = p3;
+		m_activityTimeText.SetTextSafely(OperateActivityUIUtil.GetTimeStrWithoutPrefix(p2._0024Gke(), p2._0024hke()));
+		m_seasonText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaSeasonNumber), UIUtility.GetChineseNumbers(m_entryId)));
+		string selfUseId = GameStaticVar.gamePlayer._0024qkD();
+		int num = m_userList.FindIndex((BotGameAssistUserInfo botGameAssistUserInfo) => botGameAssistUserInfo._0024egb() == selfUseId);
 		m_bubbleButton.SetActiveSafely(num >= 0);
 	}
 
-	public void UpdatePanel(BotGameAssistUserInfo _1, CharSimplestInfo _1, int _1, bool _1)
+	public void UpdatePanel(BotGameAssistUserInfo p1, CharSimplestInfo p2, int p3, bool p4)
 	{
-		m_selectUserInfo = _1;
+		m_selectUserInfo = p1;
 		m_scrollRect.totalCount = ((m_userList != null) ? m_userList.Count : 0);
-		m_scrollRect.RefillCells((!_1) ? m_scrollRect.StartItemIndex : 0, _1);
-		UpdateChangeButton(_1);
-		UpdateCharInfo(_1);
+		m_scrollRect.RefillCells((!p4) ? m_scrollRect.StartItemIndex : 0, p4);
+		UpdateChangeButton(p3);
+		UpdateCharInfo(p2);
 	}
 
-	private void UpdateChangeButton(int _1)
+	private void UpdateChangeButton(int p1)
 	{
-		m_preButton.SetActiveSafely(_1 > 0);
-		m_nextButton.SetActiveSafely(m_selectUserInfo != null && _1 < m_selectUserInfo.DisplayInfo.FormationPosInfos.Count - 1);
+		m_preButton.SetActiveSafely(p1 > 0);
+		m_nextButton.SetActiveSafely(m_selectUserInfo != null && p1 < m_selectUserInfo.DisplayInfo.FormationPosInfos.Count - 1);
 	}
 
-	private void UpdateCharInfo(CharSimplestInfo _1)
+	private void UpdateCharInfo(CharSimplestInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_nameGroupCtrl.ShowCharacter(_1);
-			m_charPowerText.SetTextSafely(_1.BattlePower);
+			m_nameGroupCtrl.ShowCharacter(p1);
+			m_charPowerText.SetTextSafely(p1.BattlePower);
 			m_nameText.SetTextSafely(m_selectUserInfo.UserInfoRT.Name);
 			UIUtility.SetPlayerNameplate(m_nameTagDummy, m_selectUserInfo.UserInfoRT.EquipTitleId);
 		}
 	}
 
-	private void OnItemFill(UIControllerBase _1)
+	private void OnItemFill(UIControllerBase p1)
 	{
-		BotGameAssistUserItemUIController botGameAssistUserItemUIController = _1 as BotGameAssistUserItemUIController;
+		BotGameAssistUserItemUIController botGameAssistUserItemUIController = p1 as BotGameAssistUserItemUIController;
 		if (!(botGameAssistUserItemUIController == null))
 		{
 			BotGameAssistUserInfo valueSafely = m_userList.GetValueSafely(botGameAssistUserItemUIController.GetItemIndex());
 			if (valueSafely != null)
 			{
-				botGameAssistUserItemUIController.UpdateItem(valueSafely, m_selectUserInfo != null && m_selectUserInfo._0024yfb() == valueSafely._0024yfb());
+				botGameAssistUserItemUIController.UpdateItem(valueSafely, m_selectUserInfo != null && m_selectUserInfo._0024egb() == valueSafely._0024egb());
 			}
 		}
 	}
 
-	private void OnUserItemClick(string _1)
+	private void OnUserItemClick(string p1)
 	{
 		if (EventOnUserItemClick != null)
 		{
-			EventOnUserItemClick(_1);
+			EventOnUserItemClick(p1);
 		}
 	}
 
-	private void OnCharacterTriggerDrag(GameObject _1, PointerEventData _1)
+	private void OnCharacterTriggerDrag(GameObject p1, PointerEventData p2)
 	{
-		Vector3 vector = new Vector3(_1.delta.x, _1.delta.y);
+		Vector3 vector = new Vector3(p2.delta.x, p2.delta.y);
 		RectTransform component = gameObject.transform.GetComponent<RectTransform>();
 		Vector2 vector2 = UIUtility.ScreenToLocalPosition(Vector2.zero, component, GetComponentInParent<Camera>());
 		vector = UIUtility.ScreenToLocalPosition(vector, component, GetComponentInParent<Camera>()) - vector2;

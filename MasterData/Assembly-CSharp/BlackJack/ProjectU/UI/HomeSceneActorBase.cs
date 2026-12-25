@@ -10,10 +10,10 @@ public abstract class HomeSceneActorBase : HomeActorBase
 
 	public HomeCustomizeSlotSetting HomeCustomizeSlotSetting { get; protected set; }
 
-	protected virtual void Init(long _1, HomeCustomizeSlotSetting _1)
+	protected virtual void Init(long p1, HomeCustomizeSlotSetting p2)
 	{
-		Id = _1;
-		HomeCustomizeSlotSetting = _1;
+		Id = p1;
+		HomeCustomizeSlotSetting = p2;
 		HomeCustomizeSlotSetting.mIsInUse = true;
 	}
 

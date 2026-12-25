@@ -44,13 +44,13 @@ public class CaveRaidShopUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CaveRaidShopUITask StartTask(MountainEventInfo _1, Action _1, Action _1)
+	public static CaveRaidShopUITask StartTask(MountainEventInfo p1, Action p2, Action p3)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CaveRaidShopUITask).Name);
-		uIIntentCustom.SetParam("info", _1);
-		uIIntentCustom.SetParam("actionOnSuccess", _1);
-		uIIntentCustom.SetParam("actionOnFail", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is CaveRaidShopUITask result))
+		uIIntentCustom.SetParam("info", p1);
+		uIIntentCustom.SetParam("actionOnSuccess", p2);
+		uIIntentCustom.SetParam("actionOnFail", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is CaveRaidShopUITask result))
 		{
 			Debug.LogError("start CaveRaidShopUITask error! ");
 			return null;
@@ -58,28 +58,28 @@ public class CaveRaidShopUITask : UITask
 		return result;
 	}
 
-	public CaveRaidShopUITask(string _1)
-		: base(_1)
+	public CaveRaidShopUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_info = _1.GetClassParam<MountainEventInfo>("info");
-		m_actionOnSuccess = _1.GetClassParam<Action>("actionOnSuccess");
-		m_actionOnFail = _1.GetClassParam<Action>("actionOnFail");
+		m_info = p1.GetClassParam<MountainEventInfo>("info");
+		m_actionOnSuccess = p1.GetClassParam<Action>("actionOnSuccess");
+		m_actionOnFail = p1.GetClassParam<Action>("actionOnFail");
 	}
 
 	protected override void InitAllUIControllers()
@@ -117,7 +117,7 @@ public class CaveRaidShopUITask : UITask
 		{
 			m_mainCtrl.PlayShow();
 		}
-		MountainCurrentNodeState mountainCurrentNodeState = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Kyd();
+		MountainCurrentNodeState mountainCurrentNodeState = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Mzd();
 		m_mainCtrl.UpdateView(m_info, mountainCurrentNodeState.ShopBoughtIndexes);
 	}
 
@@ -148,17 +148,17 @@ public class CaveRaidShopUITask : UITask
 		});
 	}
 
-	private void OnItemClicked(ItemInfoWithWeight _1, int _1)
+	private void OnItemClicked(ItemInfoWithWeight p1, int p2)
 	{
-		if (!GameStaticVar.gamePlayer._0024Kyd().ShopBoughtIndexes.Contains(_1))
+		if (!GameStaticVar.gamePlayer._0024Mzd().ShopBoughtIndexes.Contains(p2))
 		{
-			CaveRaidBuyUITask.StartTask(_1, _1, OnBuySuccess);
+			CaveRaidBuyUITask.StartTask(p1, p2, OnBuySuccess);
 		}
 	}
 
 	private void OnBuySuccess()
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.CaveRaid_RefreshItemList);
+		Singleton<EventManager>.Instance._0024bOb(EventID.CaveRaid_RefreshItemList);
 		StartUpdatePipeLine();
 	}
 }

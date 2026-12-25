@@ -2,15 +2,15 @@ namespace BlackJack.ProjectU.Common.Components.Base.WayPoint;
 
 public interface IChapterDataContainer
 {
-	bool _0024yAE(int _1);
+	bool _0024ncE(int p1);
 
-	void _0024YAE(int _1);
+	void _0024NcE(int p1);
 
-	bool _0024uKE(int _1);
+	bool _0024LmE(int p1);
 
-	void _0024zAE(int _1);
+	void _0024ocE(int p1);
 
-	bool _0024UKE(int _1);
+	bool _0024mmE(int p1);
 
-	void _0024abE(int _1);
+	void _0024pcE(int p1);
 }

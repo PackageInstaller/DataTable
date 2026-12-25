@@ -16,7 +16,7 @@ public class UnrealSeaDataSectionBase : DataSection
 
 	public HashSet<int> m_completedActionIds = new HashSet<int>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_UnrealSea;
 	}

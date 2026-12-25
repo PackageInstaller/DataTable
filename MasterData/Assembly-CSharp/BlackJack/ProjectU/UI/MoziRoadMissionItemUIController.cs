@@ -85,21 +85,21 @@ public class MoziRoadMissionItemUIController : UIControllerBase
 		InitItemCtrl(m_itemDummy3);
 	}
 
-	public void UpdateView(ILBGamePlayerProcessingMissionBase _1)
+	public void UpdateView(ILBGamePlayerProcessingMissionBase p1)
 	{
-		m_mission = _1;
-		m_missionConfigId = _1._0024SHe();
-		m_missionInfo = _1._0024RHe();
+		m_mission = p1;
+		m_missionConfigId = p1._0024Hje();
+		m_missionInfo = p1._0024Gje();
 		RefreshInfo();
 		RefreshDropItem();
 		RefreshProgressBar();
 	}
 
-	public void UpdateView(ConfigDataMissionInfo _1)
+	public void UpdateView(ConfigDataMissionInfo p1)
 	{
 		m_mission = null;
-		m_missionInfo = _1;
-		m_missionConfigId = _1.ID;
+		m_missionInfo = p1;
+		m_missionConfigId = p1.ID;
 		RefreshInfo();
 		RefreshDropItem();
 		RefreshProgressBar();
@@ -109,10 +109,10 @@ public class MoziRoadMissionItemUIController : UIControllerBase
 	{
 		if (m_missionInfo != null)
 		{
-			m_titleText.text = ConfigDataUtils._0024MGb(m_missionInfo.TitleStrKey);
+			m_titleText.text = ConfigDataUtils._0024Shb(m_missionInfo.TitleStrKey);
 			float num = 0f;
 			Font font = m_descText.font;
-			string text = ConfigDataUtils._0024MGb(m_missionInfo.DescStrKey);
+			string text = ConfigDataUtils._0024Shb(m_missionInfo.DescStrKey);
 			UnityEngine.CharacterInfo info = default;
 			font.RequestCharactersInTexture(text, m_descText.fontSize, m_descText.fontStyle);
 			string text2 = text;
@@ -130,64 +130,64 @@ public class MoziRoadMissionItemUIController : UIControllerBase
 
 	private void RefreshDropItem()
 	{
-		UIUtility.RefreshItemCtrlListByDropGroup(m_itemCtrlList, GameStaticVar.gamePlayer._0024SXD(m_missionConfigId), true);
+		UIUtility.RefreshItemCtrlListByDropGroup(m_itemCtrlList, GameStaticVar.gamePlayer._0024UYD(m_missionConfigId), p3: true);
 	}
 
 	private void RefreshProgressBar()
 	{
-		int num = ((m_missionInfo == null) ? 1 : m_missionInfo._0024tjb(0));
-		int num2 = ((m_mission != null) ? m_mission._0024THe() : num);
-		bool flag = m_mission != null && m_mission._0024tHe();
+		int num = ((m_missionInfo == null) ? 1 : m_missionInfo._0024zJb(0));
+		int num2 = ((m_mission != null) ? m_mission._0024Ije() : num);
+		bool flag = m_mission != null && m_mission._0024ije();
 		bool flag2 = m_mission == null;
 		m_progressValueText.text = string.Format(s_profressValueFormat, Mathf.Min(num2, num), num);
 		if (flag2)
 		{
 			m_progressBar.fillAmount = 1f;
-			m_getBtnState.SetActiveSafely(_1: false);
-			m_getImageState.SetActiveSafely(_1: true);
+			m_getBtnState.SetActiveSafely(p2: false);
+			m_getImageState.SetActiveSafely(p2: true);
 			m_getImageState.SetToUIStateExtra(UnityEngine.Random.Range(1, 4).ToString());
-			m_gotoBtn.SetActiveSafely(_1: false);
+			m_gotoBtn.SetActiveSafely(p2: false);
 			return;
 		}
 		float value = ((num > 0) ? ((float)num2 / (float)num) : 1f);
 		m_progressBar.fillAmount = Mathf.Clamp01(value);
-		m_getImageState.SetActiveSafely(_1: false);
+		m_getImageState.SetActiveSafely(p2: false);
 		if (flag)
 		{
-			m_getBtnState.SetActiveSafely(_1: true);
+			m_getBtnState.SetActiveSafely(p2: true);
 			m_getBtnState.SetToUIStateExtra("Normal");
 			m_getBtn.interactable = true;
-			m_gotoBtn.SetActiveSafely(_1: false);
+			m_gotoBtn.SetActiveSafely(p2: false);
 		}
 		else if (m_missionInfo == null || m_missionInfo.GoToFunction == GameFunctionType.GameFunctionType_None)
 		{
-			m_getBtnState.SetActiveSafely(_1: true);
+			m_getBtnState.SetActiveSafely(p2: true);
 			m_getBtnState.SetToUIStateExtra("Grey");
 			m_getBtn.interactable = false;
-			m_gotoBtn.SetActiveSafely(_1: false);
+			m_gotoBtn.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_getBtnState.SetActiveSafely(_1: false);
-			m_gotoBtn.SetActiveSafely(_1: true);
+			m_getBtnState.SetActiveSafely(p2: false);
+			m_gotoBtn.SetActiveSafely(p2: true);
 		}
 	}
 
-	private void InitItemCtrl(GameObject _1)
+	private void InitItemCtrl(GameObject p1)
 	{
-		m_itemCtrlList.Add(UIUtility.AttachCommonItemIconCtrl(_1.transform, true, false));
+		m_itemCtrlList.Add(UIUtility.AttachCommonItemIconCtrl(p1.transform, p2: true, p3: false));
 	}
 
-	private void ScrollCellIndex(int _1)
+	private void ScrollCellIndex(int p1)
 	{
-		m_itemIndex = _1;
+		m_itemIndex = p1;
 		if (EventOnUIItemUpdate != null)
 		{
-			EventOnUIItemUpdate(this, _1);
+			EventOnUIItemUpdate(this, p1);
 		}
 	}
 
-	private void OnGetBtnClick(UIControllerBase _1)
+	private void OnGetBtnClick(UIControllerBase p1)
 	{
 		if (UIControllerBase.CheckAndUpdateCurrFrameButtonClickStateInfo() && EventOnGetBtnClick != null)
 		{
@@ -195,7 +195,7 @@ public class MoziRoadMissionItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnGotoBtnClick(UIControllerBase _1)
+	private void OnGotoBtnClick(UIControllerBase p1)
 	{
 		if (UIControllerBase.CheckAndUpdateCurrFrameButtonClickStateInfo() && EventOnGoBtnClick != null)
 		{

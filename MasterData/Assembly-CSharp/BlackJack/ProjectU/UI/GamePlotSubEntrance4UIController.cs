@@ -16,9 +16,9 @@ internal class GamePlotSubEntrance4UIController : GamePlotSubEntranceUIControlle
 	[AutoBind("./TimeText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_bottomeTag;
 
-	public override void FillEntryInfo(int _1)
+	public override void FillEntryInfo(int p1)
 	{
-		base.FillEntryInfo(_1);
+		base.FillEntryInfo(p1);
 		ConfigDataStorySumCatalogInfo configDataStorySumCatalogInfo = ConfigDataLoader.Instance.GetConfigDataStorySumCatalogInfo(CatalogInfoId);
 		if (configDataStorySumCatalogInfo.ChildIds.Count > 0)
 		{

@@ -107,20 +107,20 @@ public class WwiseAudioHelper : MonoBehaviour, IAudioHelper
 		}
 	}
 
-	public void PlaySoundEvent(string _1, AudioType _1 = AudioType.Sound, int _1 = 0, uint _1 = 0u, Action _1 = null)
+	public void PlaySoundEvent(string p1, AudioType p2 = AudioType.Sound, int p3 = 0, uint p4 = 0u, Action p5 = null)
 	{
 		if (!m_disablePlaySoundGlobally && IsWwiseAudioManagerValid())
 		{
-			switch (_1)
+			switch (p2)
 			{
 			case AudioType.Sound:
-				WwiseAudioManager.PlaySound(_1, Application.isPlaying ? gameObject : null, _1, _1, _1);
+				WwiseAudioManager.PlaySound(p1, Application.isPlaying ? gameObject : null, p3, p4, p5);
 				break;
 			case AudioType.BGMusic:
-				WwiseAudioManager.PlayBackGroundMusic(_1);
+				WwiseAudioManager.PlayBackGroundMusic(p1);
 				break;
 			case AudioType.NpcSpeech:
-				WwiseAudioManager.PlayVoice(_1, Application.isPlaying ? gameObject : null, _1, _1);
+				WwiseAudioManager.PlayVoice(p1, Application.isPlaying ? gameObject : null, p5, p3);
 				break;
 			case AudioType.PlayerVoice:
 				break;
@@ -136,19 +136,19 @@ public class WwiseAudioHelper : MonoBehaviour, IAudioHelper
 		}
 	}
 
-	public void Stop(string _1, AudioType _1 = AudioType.Sound, int _1 = -1)
+	public void Stop(string p1, AudioType p2 = AudioType.Sound, int p3 = -1)
 	{
 		if (IsWwiseAudioManagerValid())
 		{
-			if (string.IsNullOrEmpty(_1))
+			if (string.IsNullOrEmpty(p1))
 			{
-				StopAll(_1);
+				StopAll(p3);
 			}
-			switch (_1)
+			switch (p2)
 			{
 			case AudioType.Sound:
 			case AudioType.NpcSpeech:
-				WwiseAudioManager.StopSound(_1, Application.isPlaying ? gameObject : null, _1);
+				WwiseAudioManager.StopSound(p1, Application.isPlaying ? gameObject : null, p3);
 				break;
 			case AudioType.BGMusic:
 				WwiseAudioManager.StopAudio(AudioType.BGMusic);
@@ -159,28 +159,28 @@ public class WwiseAudioHelper : MonoBehaviour, IAudioHelper
 		}
 	}
 
-	public void SetVolume(float _1)
+	public void SetVolume(float p1)
 	{
 		if (IsWwiseAudioManagerValid())
 		{
-			WwiseAudioManager.SetGameObjectVolume(gameObject, _1);
+			WwiseAudioManager.SetGameObjectVolume(gameObject, p1);
 		}
 	}
 
-	public bool SetSwitch(string _1, string _1)
+	public bool SetSwitch(string p1, string p2)
 	{
 		if (!IsWwiseAudioManagerValid())
 		{
 			return false;
 		}
-		return WwiseAudioManager.SetSwitch(_1, _1, gameObject);
+		return WwiseAudioManager.SetSwitch(p1, p2, gameObject);
 	}
 
-	public void SetRTPC(string _1, float _1)
+	public void SetRTPC(string p1, float p2)
 	{
 		if (IsWwiseAudioManagerValid())
 		{
-			WwiseAudioManager.SetSoundParameter(_1, _1, gameObject);
+			WwiseAudioManager.SetSoundParameter(p1, p2, gameObject);
 		}
 	}
 
@@ -198,17 +198,17 @@ public class WwiseAudioHelper : MonoBehaviour, IAudioHelper
 		PlaySoundEvent(SoundName, m_audioType, m_audioSeekTime);
 	}
 
-	private void StopAll(int _1 = -1)
+	private void StopAll(int p1 = -1)
 	{
 		if (IsWwiseAudioManagerValid())
 		{
 			if (Application.isPlaying)
 			{
-				WwiseAudioManager.StopSound("", gameObject, (_1 == -1) ? m_stopTransitionTime : _1);
+				WwiseAudioManager.StopSound("", gameObject, (p1 == -1) ? m_stopTransitionTime : p1);
 			}
 			else if (!string.IsNullOrEmpty(SoundName))
 			{
-				WwiseAudioManager.StopSound(SoundName, null, (_1 == -1) ? m_stopTransitionTime : _1);
+				WwiseAudioManager.StopSound(SoundName, null, (p1 == -1) ? m_stopTransitionTime : p1);
 			}
 		}
 	}

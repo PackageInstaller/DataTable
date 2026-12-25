@@ -19,10 +19,10 @@ public class GDTribulationMapChallengePathPointType2UIController : GDTribulation
 
 	protected override bool IsBigPoint => true;
 
-	public override void Init(int _1, JianghuStoryMapPathPointParam _1, GameObject _1, Vector3 _1)
+	public override void Init(int p1, JianghuStoryMapPathPointParam p2, GameObject p3, Vector3 p4)
 	{
-		base.Init(_1, _1, _1, _1);
-		Transform transform = _1.transform.Find("BossImage");
+		base.Init(p1, p2, p3, p4);
+		Transform transform = p3.transform.Find("BossImage");
 		if (transform != null)
 		{
 			Button orAddComponent = transform.gameObject.GetOrAddComponent<Button>();
@@ -31,9 +31,9 @@ public class GDTribulationMapChallengePathPointType2UIController : GDTribulation
 				orAddComponent.onClick.RemoveListener(OnButtonClick);
 				orAddComponent.onClick.AddListener(OnButtonClick);
 			}
-			transform.transform.Find("RedMark").SetActiveSafely(_1: false);
+			transform.transform.Find("RedMark").SetActiveSafely(p2: false);
 		}
-		Transform transform2 = _1.transform.Find("BossFinish");
+		Transform transform2 = p3.transform.Find("BossFinish");
 		if (transform2 != null)
 		{
 			Button orAddComponent2 = transform2.gameObject.GetOrAddComponent<Button>();

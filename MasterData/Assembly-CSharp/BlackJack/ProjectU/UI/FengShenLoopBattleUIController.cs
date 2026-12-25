@@ -78,14 +78,14 @@ public class FengShenLoopBattleUIController : UIControllerBase
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillDescResPath));
 		m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<CommonSkillDescUIControllder>(gameObject);
 		gameObject.transform.SetParent(m_skillDescDummy.transform, worldPositionStays: false);
-		m_skillDescCtrl.SetNeedExcuteEvent(_1: false);
-		m_skillDescCtrl.SetActiveSafely(_1: false);
+		m_skillDescCtrl.SetNeedExcuteEvent(p1: false);
+		m_skillDescCtrl.SetActiveSafely(p2: false);
 		m_monsterSpine.Init(null);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
 	public void UpdatePanel()
@@ -95,47 +95,47 @@ public class FengShenLoopBattleUIController : UIControllerBase
 		m_battleButton.interactable = flag;
 		if (!flag)
 		{
-			m_battleTimerTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTip5), FengShenGameUtil.GetBattleDayTimer());
+			m_battleTimerTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_FengShenTip5), FengShenGameUtil.GetBattleDayTimer());
 		}
 		int battleSceneId = FengShenGameUtil.GetBattleSceneId();
 		ConfigDataFengShenBattleSceneInfo configDataFengShenBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataFengShenBattleSceneInfo(battleSceneId);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(battleSceneId);
-		int num = configDataFengShenBattleSceneInfo?.Monster ?? 0;
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
-		m_bossNameText.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+		int p = configDataFengShenBattleSceneInfo?.Monster ?? 0;
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p);
+		m_bossNameText.text = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
 		m_actorSignImg.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertyPath(configDataCharacterInfo.ActorSign));
 		m_jobImg.sprite = AssetUtility.GetSprite(CommonUtility.GetCareerPath(configDataCharacterInfo.Career));
 		m_levelText.text = string.Format(StringTableId.StringTableId_LevelFormat.GetString(), configDataFengShenBattleSceneInfo.MonsterLevel);
-		m_descText.text = ConfigDataUtils._0024MGb(configDataFengShenBattleSceneInfo.DescStrKey);
-		m_sceneNameText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.SceneNameStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataFengShenBattleSceneInfo.DescStrKey);
+		m_sceneNameText.text = ConfigDataUtils._0024Shb(configDataBattleSceneInfo.SceneNameStrKey);
 		UpdateSkillInfo(configDataCharacterInfo);
 		UpdateSpine(configDataCharacterInfo);
 		UpdateSelectFabaoInfo();
 	}
 
-	private void UpdateSpine(ConfigDataCharacterInfo _1)
+	private void UpdateSpine(ConfigDataCharacterInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_monsterSpine.SetActor(_1.CharacterShowId, EFlatActorRootType.FengShen, EFlatActorResourceType.CharacterShow);
+			m_monsterSpine.SetActor(p1.CharacterShowId, EFlatActorRootType.FengShen, EFlatActorResourceType.CharacterShow);
 			m_monsterSpine.SetNormalColor();
 			m_monsterSpine.Stop(0f);
-			m_monsterSpine.SetParticleActive(_1: true);
+			m_monsterSpine.SetParticleActive(p1: true);
 		}
 	}
 
-	private void UpdateSkillInfo(ConfigDataCharacterInfo _1)
+	private void UpdateSkillInfo(ConfigDataCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		int num = ((_1.StarSkillIdList.Count > 0) ? _1.StarSkillIdList.get_Item(0) : 0);
+		int num = ((p1.StarSkillIdList.Count > 0) ? p1.StarSkillIdList.get_Item(0) : 0);
 		UpdateSkillIcon(m_button1, num, SBSectMechanismUIUtil.GetSkillType(num));
 		Button[] array = new Button[3] { m_button2, m_button3, m_button4 };
 		int num2 = 3;
 		int num3 = 0;
-		foreach (int initSkillId in _1.InitSkillIdList)
+		foreach (int initSkillId in p1.InitSkillIdList)
 		{
 			if (num3 >= num2)
 			{
@@ -144,7 +144,7 @@ public class FengShenLoopBattleUIController : UIControllerBase
 			UpdateSkillIcon(array[num3], initSkillId, SBSectMechanismUIUtil.GetSkillType(initSkillId));
 			num3++;
 		}
-		foreach (int initPassiveSkillId in _1.InitPassiveSkillIdList)
+		foreach (int initPassiveSkillId in p1.InitPassiveSkillIdList)
 		{
 			if (num3 >= num2)
 			{
@@ -162,62 +162,62 @@ public class FengShenLoopBattleUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateSkillIcon(Button _1, int _1, SkillTypeEnum _1)
+	private void UpdateSkillIcon(Button p1, int p2, SkillTypeEnum p3)
 	{
-		string text = ((_1 > 0) ? SBSectMechanismUIUtil.GetSkillIconPath(_1) : string.Empty);
-		CommonUIStateController component = _1.GetComponent<CommonUIStateController>();
+		string p4 = ((p2 > 0) ? SBSectMechanismUIUtil.GetSkillIconPath(p2) : string.Empty);
+		CommonUIStateController component = p1.GetComponent<CommonUIStateController>();
 		if (null != component)
 		{
-			string text2;
-			if (_1 != 0)
+			string p5;
+			if (p2 != 0)
 			{
-				text2 = ((_1 == SkillTypeEnum.PassiveSkill) ? "Passive" : "Skill");
+				p5 = ((p3 == SkillTypeEnum.PassiveSkill) ? "Passive" : "Skill");
 			}
 			else
 			{
-				text2 = "Empty";
+				p5 = "Empty";
 			}
-			component.SetToUIStateExtra(text2);
+			component.SetToUIStateExtra(p5);
 		}
-		_1.onClick.RemoveAllListeners();
-		_1.onClick.AddListener(() =>
+		p1.onClick.RemoveAllListeners();
+		p1.onClick.AddListener(() =>
 		{
-			OnSkillItemClick(_1, _1);
+			OnSkillItemClick(p2, p3);
 		});
-		_1.transform.Find("Icon").GetComponent<Image>().sprite = AssetUtility.GetSprite(text);
+		p1.transform.Find("Icon").GetComponent<Image>().sprite = AssetUtility.GetSprite(p4);
 	}
 
-	private void OnSkillItemClick(int _1, SkillTypeEnum _1)
+	private void OnSkillItemClick(int p1, SkillTypeEnum p2)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			m_skillDescCtrl.ShowSkillDesc(_1, _1);
+			m_skillDescCtrl.ShowSkillDesc(p1, p2);
 		}
 	}
 
 	private void UpdateSelectFabaoInfo()
 	{
-		bool fabaoSkillIconPath = GetFabaoSkillIconPath(0, out var );
+		bool fabaoSkillIconPath = GetFabaoSkillIconPath(0, out var p);
 		CommonUIStateController component = m_fabao1Button.GetComponent<CommonUIStateController>();
 		component.SetToUIStateExtra(fabaoSkillIconPath ? "Normal" : "Add");
-		component.transform.Find("IconImage").GetComponent<Image>().sprite = AssetUtility.GetSprite();
-		bool fabaoSkillIconPath2 = GetFabaoSkillIconPath(1, out var _2);
+		component.transform.Find("IconImage").GetComponent<Image>().sprite = AssetUtility.GetSprite(p);
+		bool fabaoSkillIconPath2 = GetFabaoSkillIconPath(1, out var p2);
 		CommonUIStateController component2 = m_fabao2Button.GetComponent<CommonUIStateController>();
 		component2.SetToUIStateExtra(fabaoSkillIconPath2 ? "Normal" : "Add");
-		component2.transform.Find("IconImage").GetComponent<Image>().sprite = AssetUtility.GetSprite(_2);
+		component2.transform.Find("IconImage").GetComponent<Image>().sprite = AssetUtility.GetSprite(p2);
 	}
 
-	private bool GetFabaoSkillIconPath(int _1, out string _1)
+	private bool GetFabaoSkillIconPath(int p1, out string p2)
 	{
-		_1 = string.Empty;
+		p2 = string.Empty;
 		FengShenRoundInfo roundInfo = FengShenGameUtil.GetRoundInfo();
 		if (roundInfo == null)
 		{
 			return false;
 		}
-		int num = ((roundInfo.SelectedFaBao.Count > _1) ? roundInfo.SelectedFaBao.get_Item(_1) : 0);
+		int num = ((roundInfo.SelectedFaBao.Count > p1) ? roundInfo.SelectedFaBao.get_Item(p1) : 0);
 		int num2 = ((num > 0) ? ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(num) : null)?.GetLevelInfo(1).SkillId ?? 0;
-		_1 = SBSectMechanismUIUtil.GetSkillIconPath(num2);
+		p2 = SBSectMechanismUIUtil.GetSkillIconPath(num2);
 		return num2 > 0;
 	}
 }

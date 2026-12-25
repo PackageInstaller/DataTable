@@ -40,21 +40,21 @@ public class CharacterQuickChooseUIController : UIControllerBase
 			{
 				return 0;
 			}
-			return m_chooseInfo.m_info._0024MIC();
+			return m_chooseInfo.m_info._0024IJC();
 		}
 	}
 
 	public event Action<CharacterShowInfo> EventOnCharClick;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(CharacterQuickChooseUITask.CharQuickType _1, int _1)
+	public void UpdatePanel(CharacterQuickChooseUITask.CharQuickType p1, int p2)
 	{
-		m_quickType = _1;
-		m_charId = _1;
+		m_quickType = p1;
+		m_charId = p2;
 		ShowCharList();
 	}
 
@@ -72,25 +72,25 @@ public class CharacterQuickChooseUIController : UIControllerBase
 		m_easyPool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		CharacterListItemUIController characterListItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(_1);
+		CharacterListItemUIController characterListItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(p2);
 		characterListItemUIController.Init();
 		characterListItemUIController.RegisterItemClickEvent(OnCharClick);
 		characterListItemUIController.RegisterItemNeedFillEvent(OnItemNeedFill);
 		m_charPool.Add(characterListItemUIController);
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		CharacterListItemUIController characterListItemUIController = _1 as CharacterListItemUIController;
+		CharacterListItemUIController characterListItemUIController = p1 as CharacterListItemUIController;
 		if (!(characterListItemUIController == null))
 		{
 			int itemIndex = characterListItemUIController.ScrollItemCtrl.ItemIndex;
 			if (itemIndex < m_charList.Count)
 			{
-				CharacterShowInfo characterShowInfo = m_charList.get_Item(itemIndex);
-				characterListItemUIController.Initialize(characterShowInfo, itemIndex, CharacterListItemUIController.CharacterListItemType.CharacterChg);
+				CharacterShowInfo p2 = m_charList.get_Item(itemIndex);
+				characterListItemUIController.Initialize(p2, itemIndex, CharacterListItemUIController.CharacterListItemType.CharacterChg);
 			}
 		}
 	}
@@ -105,7 +105,7 @@ public class CharacterQuickChooseUIController : UIControllerBase
 	private void InitHeroData()
 	{
 		m_charList.Clear();
-		foreach (IStaticActor item2 in GameStaticVar.gamePlayer._0024QmD())
+		foreach (IStaticActor item2 in GameStaticVar.gamePlayer._0024SnD())
 		{
 			if (CheckCanAdd(item2 as StaticActor))
 			{
@@ -116,37 +116,37 @@ public class CharacterQuickChooseUIController : UIControllerBase
 		CharacterUtil.HeroSort(m_charList, CharacterSortType.StarLv);
 	}
 
-	private bool CheckCanAdd(StaticActor _1)
+	private bool CheckCanAdd(StaticActor p1)
 	{
-		if (_1._0024MIC() == m_charId)
+		if (p1._0024IJC() == m_charId)
 		{
 			return false;
 		}
 		if (m_quickType == CharacterQuickChooseUITask.CharQuickType.Artifact)
 		{
-			bool flag = _1._0024Rld();
-			bool flag2 = _1._0024uld() != null;
-			bool flag3 = ArtifactUtils.IsDivineQuestComplete(_1) && _1._0024HMd().Grade >= 4;
+			bool flag = p1._0024Tmd();
+			bool flag2 = p1._0024wmd() != null;
+			bool flag3 = ArtifactUtils.IsDivineQuestComplete(p1) && p1._0024JNd().Grade >= 4;
 			return flag & flag2 & flag3;
 		}
 		if (m_quickType == CharacterQuickChooseUITask.CharQuickType.Destiny)
 		{
-			return CharacterUtil.CheckCharacterDestinyOpen(_1);
+			return CharacterUtil.CheckCharacterDestinyOpen(p1);
 		}
 		_ = m_quickType;
 		_ = 1;
 		return true;
 	}
 
-	private void OnCharClick(UIControllerBase _1)
+	private void OnCharClick(UIControllerBase p1)
 	{
-		CharacterListItemUIController characterListItemUIController = _1 as CharacterListItemUIController;
+		CharacterListItemUIController characterListItemUIController = p1 as CharacterListItemUIController;
 		if (!(characterListItemUIController == null))
 		{
 			m_chooseInfo = characterListItemUIController.ShowInfo;
 			m_charPool.ForEach((CharacterListItemUIController characterListItemUIController2) =>
 			{
-				characterListItemUIController2.SetSelectIndex(characterListItemUIController2.ShowInfo.m_info._0024MIC() == CurSelCharId);
+				characterListItemUIController2.SetSelectIndex(characterListItemUIController2.ShowInfo.m_info._0024IJC() == CurSelCharId);
 			});
 		}
 	}

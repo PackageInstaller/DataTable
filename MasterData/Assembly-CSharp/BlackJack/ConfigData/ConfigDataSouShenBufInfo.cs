@@ -229,7 +229,7 @@ public sealed class ConfigDataSouShenBufInfo : IMessage<ConfigDataSouShenBufInfo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenBufInfo()
@@ -237,24 +237,24 @@ public sealed class ConfigDataSouShenBufInfo : IMessage<ConfigDataSouShenBufInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenBufInfo(ConfigDataSouShenBufInfo _1)
+	public ConfigDataSouShenBufInfo(ConfigDataSouShenBufInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BufType_ = _1.BufType_;
-		P1_ = _1.P1_;
-		P2_ = _1.P2_;
-		P3_ = _1.P3_;
-		P4_ = _1.P4_;
-		P5_ = _1.P5_.Clone();
-		P6_ = _1.P6_;
-		TriggerConds_ = _1.TriggerConds_.Clone();
-		TriggerCount_ = _1.TriggerCount_;
-		DetachConds_ = _1.DetachConds_.Clone();
-		ActiveConds_ = _1.ActiveConds_.Clone();
-		IsUnique_ = _1.IsUnique_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BufType_ = p1.BufType_;
+		P1_ = p1.P1_;
+		P2_ = p1.P2_;
+		P3_ = p1.P3_;
+		P4_ = p1.P4_;
+		P5_ = p1.P5_.Clone();
+		P6_ = p1.P6_;
+		TriggerConds_ = p1.TriggerConds_.Clone();
+		TriggerCount_ = p1.TriggerCount_;
+		DetachConds_ = p1.DetachConds_.Clone();
+		ActiveConds_ = p1.ActiveConds_.Clone();
+		IsUnique_ = p1.IsUnique_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -264,79 +264,79 @@ public sealed class ConfigDataSouShenBufInfo : IMessage<ConfigDataSouShenBufInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenBufInfo);
+		return Equals(p1 as ConfigDataSouShenBufInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenBufInfo _1)
+	public bool Equals(ConfigDataSouShenBufInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BufType != _1.BufType)
+		if (BufType != p1.BufType)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (P2 != _1.P2)
+		if (P2 != p1.P2)
 		{
 			return false;
 		}
-		if (P3 != _1.P3)
+		if (P3 != p1.P3)
 		{
 			return false;
 		}
-		if (P4 != _1.P4)
+		if (P4 != p1.P4)
 		{
 			return false;
 		}
-		if (!P5_.Equals(_1.P5_))
+		if (!P5_.Equals(p1.P5_))
 		{
 			return false;
 		}
-		if (P6 != _1.P6)
+		if (P6 != p1.P6)
 		{
 			return false;
 		}
-		if (!TriggerConds_.Equals(_1.TriggerConds_))
+		if (!TriggerConds_.Equals(p1.TriggerConds_))
 		{
 			return false;
 		}
-		if (TriggerCount != _1.TriggerCount)
+		if (TriggerCount != p1.TriggerCount)
 		{
 			return false;
 		}
-		if (!DetachConds_.Equals(_1.DetachConds_))
+		if (!DetachConds_.Equals(p1.DetachConds_))
 		{
 			return false;
 		}
-		if (!ActiveConds_.Equals(_1.ActiveConds_))
+		if (!ActiveConds_.Equals(p1.ActiveConds_))
 		{
 			return false;
 		}
-		if (IsUnique != _1.IsUnique)
+		if (IsUnique != p1.IsUnique)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -401,65 +401,65 @@ public sealed class ConfigDataSouShenBufInfo : IMessage<ConfigDataSouShenBufInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BufType != SouShenBufType.SouShenBufType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)BufType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)BufType);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(P1);
 		}
 		if (P2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(P2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(P2);
 		}
 		if (P3 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(P3);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(P3);
 		}
 		if (P4 != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(P4);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(P4);
 		}
-		P5_.WriteTo(_1, _repeated_P5_codec);
+		P5_.WriteTo(p1, _repeated_P5_codec);
 		if (P6 != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(P6);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(P6);
 		}
-		TriggerConds_.WriteTo(_1, _repeated_TriggerConds_codec);
+		TriggerConds_.WriteTo(p1, _repeated_TriggerConds_codec);
 		if (TriggerCount != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(TriggerCount);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(TriggerCount);
 		}
-		DetachConds_.WriteTo(_1, _repeated_DetachConds_codec);
-		ActiveConds_.WriteTo(_1, _repeated_ActiveConds_codec);
+		DetachConds_.WriteTo(p1, _repeated_DetachConds_codec);
+		ActiveConds_.WriteTo(p1, _repeated_ActiveConds_codec);
 		if (IsUnique != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(IsUnique);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(IsUnique);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -519,40 +519,40 @@ public sealed class ConfigDataSouShenBufInfo : IMessage<ConfigDataSouShenBufInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenBufInfo _1)
+	public void MergeFrom(ConfigDataSouShenBufInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.BufType != SouShenBufType.SouShenBufType_None)
+		if (p1.BufType != SouShenBufType.SouShenBufType_None)
 		{
-			BufType = _1.BufType;
+			BufType = p1.BufType;
 		}
-		if (_1.P1 != 0)
+		if (p1.P1 != 0)
 		{
-			P1 = _1.P1;
+			P1 = p1.P1;
 		}
-		if (_1.P2 != 0)
+		if (p1.P2 != 0)
 		{
-			P2 = _1.P2;
+			P2 = p1.P2;
 		}
-		if (_1.P3 != 0)
+		if (p1.P3 != 0)
 		{
-			P3 = _1.P3;
+			P3 = p1.P3;
 		}
-		if (_1.P4 != 0)
+		if (p1.P4 != 0)
 		{
-			P4 = _1.P4;
+			P4 = p1.P4;
 		}
 		if (P5_ == CommonFields.DefaultInts)
 		{
 			P5_ = CommonFields.TempInts;
-			P5_.Add(_1.P5_);
+			P5_.Add(p1.P5_);
 			if (P5_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -564,16 +564,16 @@ public sealed class ConfigDataSouShenBufInfo : IMessage<ConfigDataSouShenBufInfo
 		}
 		else
 		{
-			P5_.Add(_1.P5_);
+			P5_.Add(p1.P5_);
 		}
-		if (_1.P6 != 0)
+		if (p1.P6 != 0)
 		{
-			P6 = _1.P6;
+			P6 = p1.P6;
 		}
 		if (TriggerConds_ == CommonFields.DefaultInts)
 		{
 			TriggerConds_ = CommonFields.TempInts;
-			TriggerConds_.Add(_1.TriggerConds_);
+			TriggerConds_.Add(p1.TriggerConds_);
 			if (TriggerConds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -585,16 +585,16 @@ public sealed class ConfigDataSouShenBufInfo : IMessage<ConfigDataSouShenBufInfo
 		}
 		else
 		{
-			TriggerConds_.Add(_1.TriggerConds_);
+			TriggerConds_.Add(p1.TriggerConds_);
 		}
-		if (_1.TriggerCount != 0)
+		if (p1.TriggerCount != 0)
 		{
-			TriggerCount = _1.TriggerCount;
+			TriggerCount = p1.TriggerCount;
 		}
 		if (DetachConds_ == CommonFields.DefaultInts)
 		{
 			DetachConds_ = CommonFields.TempInts;
-			DetachConds_.Add(_1.DetachConds_);
+			DetachConds_.Add(p1.DetachConds_);
 			if (DetachConds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -606,12 +606,12 @@ public sealed class ConfigDataSouShenBufInfo : IMessage<ConfigDataSouShenBufInfo
 		}
 		else
 		{
-			DetachConds_.Add(_1.DetachConds_);
+			DetachConds_.Add(p1.DetachConds_);
 		}
 		if (ActiveConds_ == CommonFields.DefaultInts)
 		{
 			ActiveConds_ = CommonFields.TempInts;
-			ActiveConds_.Add(_1.ActiveConds_);
+			ActiveConds_.Add(p1.ActiveConds_);
 			if (ActiveConds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -623,54 +623,54 @@ public sealed class ConfigDataSouShenBufInfo : IMessage<ConfigDataSouShenBufInfo
 		}
 		else
 		{
-			ActiveConds_.Add(_1.ActiveConds_);
+			ActiveConds_.Add(p1.ActiveConds_);
 		}
-		if (_1.IsUnique != 0)
+		if (p1.IsUnique != 0)
 		{
-			IsUnique = _1.IsUnique;
+			IsUnique = p1.IsUnique;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BufType_ = (SouShenBufType)_1.ReadEnum();
+				BufType_ = (SouShenBufType)p1.ReadEnum();
 				break;
 			case 32u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 40u:
-				P2 = _1.ReadInt32();
+				P2 = p1.ReadInt32();
 				break;
 			case 48u:
-				P3 = _1.ReadInt32();
+				P3 = p1.ReadInt32();
 				break;
 			case 56u:
-				P4 = _1.ReadInt32();
+				P4 = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
 				if (P5_ == CommonFields.DefaultInts)
 				{
 					P5_ = CommonFields.TempInts;
-					P5_.AddEntriesFrom(_1, _repeated_P5_codec);
+					P5_.AddEntriesFrom(p1, _repeated_P5_codec);
 					if (P5_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -682,18 +682,18 @@ public sealed class ConfigDataSouShenBufInfo : IMessage<ConfigDataSouShenBufInfo
 				}
 				else
 				{
-					P5_.AddEntriesFrom(_1, _repeated_P5_codec);
+					P5_.AddEntriesFrom(p1, _repeated_P5_codec);
 				}
 				break;
 			case 72u:
-				P6 = _1.ReadInt32();
+				P6 = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
 				if (TriggerConds_ == CommonFields.DefaultInts)
 				{
 					TriggerConds_ = CommonFields.TempInts;
-					TriggerConds_.AddEntriesFrom(_1, _repeated_TriggerConds_codec);
+					TriggerConds_.AddEntriesFrom(p1, _repeated_TriggerConds_codec);
 					if (TriggerConds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -705,18 +705,18 @@ public sealed class ConfigDataSouShenBufInfo : IMessage<ConfigDataSouShenBufInfo
 				}
 				else
 				{
-					TriggerConds_.AddEntriesFrom(_1, _repeated_TriggerConds_codec);
+					TriggerConds_.AddEntriesFrom(p1, _repeated_TriggerConds_codec);
 				}
 				break;
 			case 88u:
-				TriggerCount = _1.ReadInt32();
+				TriggerCount = p1.ReadInt32();
 				break;
 			case 96u:
 			case 98u:
 				if (DetachConds_ == CommonFields.DefaultInts)
 				{
 					DetachConds_ = CommonFields.TempInts;
-					DetachConds_.AddEntriesFrom(_1, _repeated_DetachConds_codec);
+					DetachConds_.AddEntriesFrom(p1, _repeated_DetachConds_codec);
 					if (DetachConds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -728,7 +728,7 @@ public sealed class ConfigDataSouShenBufInfo : IMessage<ConfigDataSouShenBufInfo
 				}
 				else
 				{
-					DetachConds_.AddEntriesFrom(_1, _repeated_DetachConds_codec);
+					DetachConds_.AddEntriesFrom(p1, _repeated_DetachConds_codec);
 				}
 				break;
 			case 104u:
@@ -736,7 +736,7 @@ public sealed class ConfigDataSouShenBufInfo : IMessage<ConfigDataSouShenBufInfo
 				if (ActiveConds_ == CommonFields.DefaultInts)
 				{
 					ActiveConds_ = CommonFields.TempInts;
-					ActiveConds_.AddEntriesFrom(_1, _repeated_ActiveConds_codec);
+					ActiveConds_.AddEntriesFrom(p1, _repeated_ActiveConds_codec);
 					if (ActiveConds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -748,14 +748,14 @@ public sealed class ConfigDataSouShenBufInfo : IMessage<ConfigDataSouShenBufInfo
 				}
 				else
 				{
-					ActiveConds_.AddEntriesFrom(_1, _repeated_ActiveConds_codec);
+					ActiveConds_.AddEntriesFrom(p1, _repeated_ActiveConds_codec);
 				}
 				break;
 			case 112u:
-				IsUnique = _1.ReadInt32();
+				IsUnique = p1.ReadInt32();
 				break;
 			case 122u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

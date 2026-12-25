@@ -7,9 +7,9 @@ public class OperationalSurveyCommitNetTask : NetWorkTaskBase
 {
 	private int m_surveyIndex;
 
-	public OperationalSurveyCommitNetTask(int _1)
+	public OperationalSurveyCommitNetTask(int p1)
 	{
-		m_surveyIndex = _1;
+		m_surveyIndex = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,9 +40,9 @@ public class OperationalSurveyCommitNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnSurveyCommitAck(int _1, int _1)
+	private void OnSurveyCommitAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

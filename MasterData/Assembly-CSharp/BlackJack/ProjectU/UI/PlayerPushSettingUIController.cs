@@ -35,24 +35,24 @@ public class PlayerPushSettingUIController : UIControllerBase
 
 	public UIProcess CreateUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(bool _1, bool _1)
+	public void UpdateView(bool p1, bool p2)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			m_detailCtrl.SetToUIStateExtra("Push");
 		}
-		else if (_1 && !_1)
+		else if (p1 && !p2)
 		{
 			m_detailCtrl.SetToUIStateExtra("Pushed");
 		}
-		else if (_1)
+		else if (p2)
 		{
 			m_detailCtrl.SetToUIStateExtra("GotGroup");
 		}
-		m_pushReward.SetActiveSafely(!_1);
+		m_pushReward.SetActiveSafely(!p2);
 	}
 }

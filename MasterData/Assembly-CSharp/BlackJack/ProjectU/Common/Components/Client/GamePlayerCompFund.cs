@@ -5,10 +5,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompFund : GamePlayerCompFundBase, IGamePlayerCompFund, IGamePlayerCompFundBase, IGamePlayerComp, IGamePlayerFundBase, IGamePlayerFund
 {
-	private IFundDataContainer _0024cDb;
+	private IFundDataContainer _0024ZDb;
 
-	public GamePlayerCompFund(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompFund(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -18,17 +18,17 @@ public sealed class GamePlayerCompFund : GamePlayerCompFundBase, IGamePlayerComp
 		{
 			return false;
 		}
-		_0024cDb = _0024fQB()._0024Wqd() as IFundDataContainer;
+		_0024ZDb = _0024NrB()._0024Yrd() as IFundDataContainer;
 		return true;
 	}
 
-	public void _0024PWd(int _1)
+	public void _0024RXd(int p1)
 	{
-		_0024cDb._0024Uze(_1);
-		int fundID = ConfigDataLoader.Instance.GetConfigDataFundDailySignRewardInfo(_1).FundID;
-		if (_0024CUD(fundID))
+		_0024ZDb._0024JAE(p1);
+		int fundID = ConfigDataLoader.Instance.GetConfigDataFundDailySignRewardInfo(p1).FundID;
+		if (_0024EVD(fundID))
 		{
-			_0024YTB(fundID);
+			_0024hUB(fundID);
 		}
 	}
 }

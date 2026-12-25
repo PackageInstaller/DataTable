@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ILBSpringFestivalLionDanceOperationalActivityBase : ILBOperationalActivityBase
 {
-	int _0024Jje();
+	int _0024Yke();
 
-	int _0024kje(int _1);
+	int _0024zke(int p1);
 
-	int _0024Kje();
+	int _0024Zke();
 
-	IEnumerable<int> _0024lje();
+	IEnumerable<int> _0024aKe();
 
-	int _0024Lje();
+	int _0024AKe();
 
-	IEnumerable<int> _0024mje();
+	IEnumerable<int> _0024bKe();
 
-	DateTime _0024Mje(int _1);
+	DateTime _0024BKe(int p1);
 
-	IEnumerable<int> _0024nje();
+	IEnumerable<int> _0024cKe();
 }

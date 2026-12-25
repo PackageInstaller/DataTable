@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XuanYuanEventChoiceTreasureUITask(string _1) : UITask(_1)
+public class XuanYuanEventChoiceTreasureUITask(string p1) : UITask(p1)
 {
 	private XuanYuanEventChoiceTreasureUIController m_mainCtrl;
 
@@ -39,13 +39,13 @@ public class XuanYuanEventChoiceTreasureUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrls;
 
-	public static void StartTask(int _1, int _1, List<int> _1)
+	public static void StartTask(int p1, int p2, List<int> p3)
 	{
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, "XuanYuanEventChoiceTreasureUITask");
-		uIIntentReturnable.SetParam("towerid", _1);
-		uIIntentReturnable.SetParam("eventid", _1);
-		uIIntentReturnable.SetParam("treasureid", _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, true);
+		uIIntentReturnable.SetParam("towerid", p1);
+		uIIntentReturnable.SetParam("eventid", p2);
+		uIIntentReturnable.SetParam("treasureid", p3);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true);
 	}
 
 	protected override void InitAllUIControllers()
@@ -71,7 +71,7 @@ public class XuanYuanEventChoiceTreasureUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdateTreasure(structParam, classParam);
 	}
 
-	private void OnTeamDetailBtnClick(UIControllerBase _1)
+	private void OnTeamDetailBtnClick(UIControllerBase p1)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
@@ -83,18 +83,18 @@ public class XuanYuanEventChoiceTreasureUITask(string _1) : UITask(_1)
 		}, FadeStyle.Black, -1f, 0f);
 	}
 
-	private void OnRefreshBtnClick(UIControllerBase _1)
+	private void OnRefreshBtnClick(UIControllerBase p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
 			UIIntentReturnable obj = m_currIntent as UIIntentReturnable;
 			int structParam = obj.GetStructParam<int>("towerid");
 			int structParam2 = obj.GetStructParam<int>("eventid");
-			int _2 = 0;
-			projectUPlayerContext.GamePlayer._0024loD(structParam, structParam2, out _2);
-			if (_2 != 0)
+			int p2 = 0;
+			projectUPlayerContext.GamePlayer._0024npD(structParam, structParam2, out p2);
+			if (p2 != 0)
 			{
-				CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
+				CommonUtility.ShowErroCodesStringInfoAndSpecial(p2);
 				return;
 			}
 			ClimbTowerRefreshTreasureCardDropReqNetTask climbTowerRefreshTreasureCardDropReqNetTask = new ClimbTowerRefreshTreasureCardDropReqNetTask(structParam, structParam2);
@@ -103,9 +103,9 @@ public class XuanYuanEventChoiceTreasureUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnTreasureRefreshEventAck(Task _1)
+	private void OnTreasureRefreshEventAck(Task p1)
 	{
-		ClimbTowerRefreshTreasureCardDropReqNetTask climbTowerRefreshTreasureCardDropReqNetTask = _1 as ClimbTowerRefreshTreasureCardDropReqNetTask;
+		ClimbTowerRefreshTreasureCardDropReqNetTask climbTowerRefreshTreasureCardDropReqNetTask = p1 as ClimbTowerRefreshTreasureCardDropReqNetTask;
 		if (climbTowerRefreshTreasureCardDropReqNetTask.Result != 0)
 		{
 			CommonUtility.ShowErroCodesStringInfoAndSpecial(climbTowerRefreshTreasureCardDropReqNetTask.Result);
@@ -114,7 +114,7 @@ public class XuanYuanEventChoiceTreasureUITask(string _1) : UITask(_1)
 		{
 			UIIntentReturnable uIIntentReturnable = m_currIntent as UIIntentReturnable;
 			int structParam = uIIntentReturnable.GetStructParam<int>("towerid");
-			ClimbTowerEventInfo climbTowerEventInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024EoD(structParam) : null)?.GetCurrEventInfo();
+			ClimbTowerEventInfo climbTowerEventInfo = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024GpD(structParam) : null)?.GetCurrEventInfo();
 			if (climbTowerEventInfo == null)
 			{
 				return;
@@ -125,12 +125,12 @@ public class XuanYuanEventChoiceTreasureUITask(string _1) : UITask(_1)
 		StartUpdatePipeLine();
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		OnEventSelectTreasure(0);
 	}
 
-	private void OnEventSelectTreasure(int _1)
+	private void OnEventSelectTreasure(int p1)
 	{
 		CloseTask();
 		UIIntentReturnable obj = m_currIntent as UIIntentReturnable;
@@ -138,25 +138,25 @@ public class XuanYuanEventChoiceTreasureUITask(string _1) : UITask(_1)
 		int structParam2 = obj.GetStructParam<int>("eventid");
 		ClimbCompletedWayPointEventReqOnTreasureCardDropEventNetTask climbCompletedWayPointEventReqOnTreasureCardDropEventNetTask = new ClimbCompletedWayPointEventReqOnTreasureCardDropEventNetTask(structParam, structParam2, new ClimbTowerTreasureCardDropEventParam
 		{
-			TreasureCardId = _1
+			TreasureCardId = p1
 		});
 		climbCompletedWayPointEventReqOnTreasureCardDropEventNetTask.EventOnStop += OnTreasureCardDropEventAck;
 		climbCompletedWayPointEventReqOnTreasureCardDropEventNetTask.Start();
 	}
 
-	private void OnTreasureCardDropEventAck(Task _1)
+	private void OnTreasureCardDropEventAck(Task p1)
 	{
-		ClimbCompletedWayPointEventReqOnTreasureCardDropEventNetTask climbCompletedWayPointEventReqOnTreasureCardDropEventNetTask = _1 as ClimbCompletedWayPointEventReqOnTreasureCardDropEventNetTask;
+		ClimbCompletedWayPointEventReqOnTreasureCardDropEventNetTask climbCompletedWayPointEventReqOnTreasureCardDropEventNetTask = p1 as ClimbCompletedWayPointEventReqOnTreasureCardDropEventNetTask;
 		XuanYuanSwordTowerEvents.WayPointEventReqAckImp(climbCompletedWayPointEventReqOnTreasureCardDropEventNetTask.Result, climbCompletedWayPointEventReqOnTreasureCardDropEventNetTask.m_towerId, climbCompletedWayPointEventReqOnTreasureCardDropEventNetTask.m_eventId, climbCompletedWayPointEventReqOnTreasureCardDropEventNetTask.m_eventResult);
 	}
 
 	private void CloseTask()
 	{
 		m_tmpProcess = m_mainCtrl.CreateUIProcess();
-		PlayUIProcess(m_tmpProcess, _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_tmpProcess, p2: true, (UIProcess p1, bool p2) =>
 		{
 			m_tmpProcess = null;
-			if (flag)
+			if (p2)
 			{
 				Pause();
 			}

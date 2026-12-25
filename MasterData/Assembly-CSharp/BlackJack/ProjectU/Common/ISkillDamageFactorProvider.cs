@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ISkillDamageFactorProvider
 {
-	int _0024blC(SkillDamageFactorType _1);
+	int _0024YLC(SkillDamageFactorType p1);
 }

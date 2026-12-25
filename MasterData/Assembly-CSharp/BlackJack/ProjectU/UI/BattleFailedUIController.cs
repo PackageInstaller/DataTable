@@ -69,11 +69,11 @@ public class BattleFailedUIController : BattleResultProcessUIController
 		m_fxStateCtrl.SetToUIStateExtra("Show");
 		if (m_collection.battleType == BattleType.BattleType_ArenaAttack || m_collection.battleType == BattleType.BattleType_GuildBattlePveHero || m_collection.battleType == BattleType.BattleType_GuildBattlePveMonster || m_collection.battleType == BattleType.BattleType_GuildBattleAttack || m_collection.battleType == BattleType.BattleType_SelfBuildSect_DefenceTest)
 		{
-			m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+			m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag3) =>
 			{
 				PlayClose(End);
 			});
-			m_btnGroup.SetActiveSafely(_1: false);
+			m_btnGroup.SetActiveSafely(p2: false);
 		}
 		else
 		{
@@ -83,15 +83,15 @@ public class BattleFailedUIController : BattleResultProcessUIController
 		bool flag = m_collection.battleType == BattleType.BattleType_SouShenNormal || m_collection.battleType == BattleType.BattleType_SouShenBoss || m_collection.battleType == BattleType.BattleType_SouShenMonsterRefiner || m_collection.battleType == BattleType.BattleType_SouShenPVPFast || m_collection.battleType == BattleType.BattleType_XiyouBoss || m_collection.battleType == BattleType.BattleType_XiyouStory || m_collection.battleType == BattleType.BattleType_XiyouStoryBoss;
 		m_againBtn.SetActiveSafely(m_collection.needShowRetry);
 		m_returnBtn.SetActiveSafely(!m_isHideReturn);
-		bool flag2 = GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterEvaluate, out var _) && m_collection.actorInfoList.Count > 0;
+		bool flag2 = GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_CharacterEvaluate, out var _) && m_collection.actorInfoList.Count > 0;
 		m_tipBtn.SetActiveSafely(flag2 && !flag);
 		m_tipsGroupOld.SetActiveSafely(!flag2 && !flag);
 		m_historyBtn.SetActiveSafely(IsShowHistoryBtn(m_collection));
 	}
 
-	public void Show(BattleResultDataCollection _1)
+	public void Show(BattleResultDataCollection p1)
 	{
-		m_collection = _1;
+		m_collection = p1;
 	}
 
 	private void OnReturnBgBtnClicked()
@@ -127,9 +127,9 @@ public class BattleFailedUIController : BattleResultProcessUIController
 	private void OnTipBtnClicked()
 	{
 		List<int> charIdList = new List<int>();
-		m_collection.actorInfoList.ForEach((BattleResultDataCollection.ActorResultInfo actorResultInfo) =>
+		m_collection.actorInfoList.ForEach((BattleResultDataCollection.ActorResultInfo p1) =>
 		{
-			charIdList.Add(actorResultInfo.id);
+			charIdList.Add(p1.id);
 		});
 		CharacterEvaluateUITask.StartTask(null, charIdList, actionOnCharCultivationClick);
 	}
@@ -138,20 +138,20 @@ public class BattleFailedUIController : BattleResultProcessUIController
 	{
 		if (!IsShowHistoryBtn(m_collection))
 		{
-			m_historyBtn.SetActiveSafely(_1: false);
+			m_historyBtn.SetActiveSafely(p2: false);
 			return;
 		}
 		List<int> charIdList = new List<int>();
-		m_collection.actorInfoList.ForEach((BattleResultDataCollection.ActorResultInfo actorResultInfo) =>
+		m_collection.actorInfoList.ForEach((BattleResultDataCollection.ActorResultInfo p1) =>
 		{
-			charIdList.Add(actorResultInfo.id);
+			charIdList.Add(p1.id);
 		});
 		BattleHistoryUITask.ReqAndStartTask(null, m_collection.battleType, m_collection.battleConfigId, charIdList);
 	}
 
-	private bool IsShowHistoryBtn(BattleResultDataCollection _1)
+	private bool IsShowHistoryBtn(BattleResultDataCollection p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
@@ -161,7 +161,7 @@ public class BattleFailedUIController : BattleResultProcessUIController
 		}
 		foreach (KeyValuePair<int, ConfigDataBattleRecordSaveRuleInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBattleRecordSaveRuleInfo())
 		{
-			if (item.Value.BattleType == _1.battleType)
+			if (item.Value.BattleType == p1.battleType)
 			{
 				return item.Value.MaxSaveCount > 0;
 			}
@@ -174,13 +174,13 @@ public class BattleFailedUIController : BattleResultProcessUIController
 		m_canClick = true;
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

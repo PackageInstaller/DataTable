@@ -88,14 +88,14 @@ public sealed class ProCliqueChallengeEntryInfo : IMessage<ProCliqueChallengeEnt
 	}
 
 	[DebuggerNonUserCode]
-	public ProCliqueChallengeEntryInfo(ProCliqueChallengeEntryInfo _1)
+	public ProCliqueChallengeEntryInfo(ProCliqueChallengeEntryInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		BestResult_ = ((_1.BestResult_ != null) ? _1.BestResult_.Clone() : null);
-		LevelInfos_ = _1.LevelInfos_.Clone();
-		EnergyBestResult_ = ((_1.EnergyBestResult_ != null) ? _1.EnergyBestResult_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		BestResult_ = ((p1.BestResult_ != null) ? p1.BestResult_.Clone() : null);
+		LevelInfos_ = p1.LevelInfos_.Clone();
+		EnergyBestResult_ = ((p1.EnergyBestResult_ != null) ? p1.EnergyBestResult_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProCliqueChallengeEntryInfo : IMessage<ProCliqueChallengeEnt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCliqueChallengeEntryInfo);
+		return Equals(p1 as ProCliqueChallengeEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCliqueChallengeEntryInfo _1)
+	public bool Equals(ProCliqueChallengeEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (!object.Equals(BestResult, _1.BestResult))
+		if (!object.Equals(BestResult, p1.BestResult))
 		{
 			return false;
 		}
-		if (!LevelInfos_.Equals(_1.LevelInfos_))
+		if (!LevelInfos_.Equals(p1.LevelInfos_))
 		{
 			return false;
 		}
-		if (!object.Equals(EnergyBestResult, _1.EnergyBestResult))
+		if (!object.Equals(EnergyBestResult, p1.EnergyBestResult))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProCliqueChallengeEntryInfo : IMessage<ProCliqueChallengeEnt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (BestResult_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(BestResult);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(BestResult);
 		}
-		LevelInfos_.WriteTo(_1, _repeated_LevelInfos_codec);
+		LevelInfos_.WriteTo(p1, _repeated_LevelInfos_codec);
 		if (EnergyBestResult_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(EnergyBestResult);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(EnergyBestResult);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,66 +220,66 @@ public sealed class ProCliqueChallengeEntryInfo : IMessage<ProCliqueChallengeEnt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCliqueChallengeEntryInfo _1)
+	public void MergeFrom(ProCliqueChallengeEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Id != 0)
+		if (p1.Id != 0)
 		{
-			Id = _1.Id;
+			Id = p1.Id;
 		}
-		if (_1.BestResult_ != null)
+		if (p1.BestResult_ != null)
 		{
 			if (BestResult_ == null)
 			{
 				BestResult_ = new ProCliqueChallengeScoreInfoFacade();
 			}
-			BestResult.MergeFrom(_1.BestResult);
+			BestResult.MergeFrom(p1.BestResult);
 		}
-		LevelInfos_.Add(_1.LevelInfos_);
-		if (_1.EnergyBestResult_ != null)
+		LevelInfos_.Add(p1.LevelInfos_);
+		if (p1.EnergyBestResult_ != null)
 		{
 			if (EnergyBestResult_ == null)
 			{
 				EnergyBestResult_ = new ProCliqueChallengeScoreInfoFacade();
 			}
-			EnergyBestResult.MergeFrom(_1.EnergyBestResult);
+			EnergyBestResult.MergeFrom(p1.EnergyBestResult);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 18u:
 				if (BestResult_ == null)
 				{
 					BestResult_ = new ProCliqueChallengeScoreInfoFacade();
 				}
-				_1.ReadMessage(BestResult_);
+				p1.ReadMessage(BestResult_);
 				break;
 			case 26u:
-				LevelInfos_.AddEntriesFrom(_1, _repeated_LevelInfos_codec);
+				LevelInfos_.AddEntriesFrom(p1, _repeated_LevelInfos_codec);
 				break;
 			case 34u:
 				if (EnergyBestResult_ == null)
 				{
 					EnergyBestResult_ = new ProCliqueChallengeScoreInfoFacade();
 				}
-				_1.ReadMessage(EnergyBestResult_);
+				p1.ReadMessage(EnergyBestResult_);
 				break;
 			}
 		}

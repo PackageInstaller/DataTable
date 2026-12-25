@@ -41,9 +41,9 @@ public sealed class StarCrystalResultItemInfoUIController : UIControllerBase
 	[AutoBind("./ItemInfoGroup/InfoGroup/LevelValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_levelValueText;
 
-	public void ShowInfo(int _1)
+	public void ShowInfo(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			m_uiStateCtrl.SetToUIStateExtra("Empty");
 			m_CrystalCfg = null;
@@ -51,13 +51,13 @@ public sealed class StarCrystalResultItemInfoUIController : UIControllerBase
 		}
 		m_uiStateCtrl.SetToUIStateExtra("Normal");
 		m_PropItems.ClearItem();
-		m_CrystalCfg = ConfigDataLoader.Instance.GetConfigDataStarCrystalInfo(_1);
+		m_CrystalCfg = ConfigDataLoader.Instance.GetConfigDataStarCrystalInfo(p1);
 		if (m_CrystalCfg != null)
 		{
 			m_iconImage.SetSpriteSafely(AssetUtility.GetSprite(m_CrystalCfg.Icon));
 			m_iconImageBk.SetSpriteSafely(AssetUtility.GetSprite(m_CrystalCfg.RarityBg));
 			m_levelValueText.SetTextSafely(m_CrystalCfg.Level.ToString());
-			m_iconNameText.SetTextSafely(ConfigDataUtils._0024MGb(m_CrystalCfg.NameStrKey));
+			m_iconNameText.SetTextSafely(ConfigDataUtils._0024Shb(m_CrystalCfg.NameStrKey));
 			UIUtility.SetRareImg(m_qualityImage, m_CrystalCfg.Rarity);
 			for (int i = 0; i < m_CrystalCfg.PropertiesList.Count; i++)
 			{

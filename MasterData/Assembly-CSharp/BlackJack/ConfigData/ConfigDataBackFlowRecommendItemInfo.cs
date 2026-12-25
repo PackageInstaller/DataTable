@@ -46,7 +46,7 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 
 	public const int RecommonTagFieldNumber = 8;
 
-	private static readonly FieldCodec<BackFlowRecommendTag> _repeated_RecommonTag_codec = FieldCodec.ForEnum(66u, (BackFlowRecommendTag result) => (int)result, (int result) => (BackFlowRecommendTag)result);
+	private static readonly FieldCodec<BackFlowRecommendTag> _repeated_RecommonTag_codec = FieldCodec.ForEnum(66u, (BackFlowRecommendTag p1) => (int)p1, (int p1) => (BackFlowRecommendTag)p1);
 
 	private RepeatedField<BackFlowRecommendTag> RecommonTag_ = CommonFields.DefaultBackFlowRecommendTags;
 
@@ -135,7 +135,7 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024Shb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string SubTitleStrKey
@@ -150,7 +150,7 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 		}
 	}
 
-	public string SubTitle => ConfigDataUtils._0024MGb(SubTitleStrKey);
+	public string SubTitle => ConfigDataUtils._0024Shb(SubTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -165,7 +165,7 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024Shb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBackFlowRecommendItemInfo()
@@ -173,20 +173,20 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBackFlowRecommendItemInfo(ConfigDataBackFlowRecommendItemInfo _1)
+	public ConfigDataBackFlowRecommendItemInfo(ConfigDataBackFlowRecommendItemInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Type_ = _1.Type_;
-		Priority_ = _1.Priority_;
-		Conditions_ = _1.Conditions_.Clone();
-		CharConditions_ = _1.CharConditions_.Clone();
-		DropItems_ = _1.DropItems_.Clone();
-		RecommonTag_ = _1.RecommonTag_.Clone();
-		TitleStrKey_ = _1.TitleStrKey_;
-		SubTitleStrKey_ = _1.SubTitleStrKey_;
-		DescriptionStrKey_ = _1.DescriptionStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Type_ = p1.Type_;
+		Priority_ = p1.Priority_;
+		Conditions_ = p1.Conditions_.Clone();
+		CharConditions_ = p1.CharConditions_.Clone();
+		DropItems_ = p1.DropItems_.Clone();
+		RecommonTag_ = p1.RecommonTag_.Clone();
+		TitleStrKey_ = p1.TitleStrKey_;
+		SubTitleStrKey_ = p1.SubTitleStrKey_;
+		DescriptionStrKey_ = p1.DescriptionStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -196,63 +196,63 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBackFlowRecommendItemInfo);
+		return Equals(p1 as ConfigDataBackFlowRecommendItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBackFlowRecommendItemInfo _1)
+	public bool Equals(ConfigDataBackFlowRecommendItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (Priority != _1.Priority)
+		if (Priority != p1.Priority)
 		{
 			return false;
 		}
-		if (!Conditions_.Equals(_1.Conditions_))
+		if (!Conditions_.Equals(p1.Conditions_))
 		{
 			return false;
 		}
-		if (!CharConditions_.Equals(_1.CharConditions_))
+		if (!CharConditions_.Equals(p1.CharConditions_))
 		{
 			return false;
 		}
-		if (!DropItems_.Equals(_1.DropItems_))
+		if (!DropItems_.Equals(p1.DropItems_))
 		{
 			return false;
 		}
-		if (!RecommonTag_.Equals(_1.RecommonTag_))
+		if (!RecommonTag_.Equals(p1.RecommonTag_))
 		{
 			return false;
 		}
-		if (TitleStrKey != _1.TitleStrKey)
+		if (TitleStrKey != p1.TitleStrKey)
 		{
 			return false;
 		}
-		if (SubTitleStrKey != _1.SubTitleStrKey)
+		if (SubTitleStrKey != p1.SubTitleStrKey)
 		{
 			return false;
 		}
-		if (DescriptionStrKey != _1.DescriptionStrKey)
+		if (DescriptionStrKey != p1.DescriptionStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -301,45 +301,45 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Type != BackFlowRecommendType.BackFlowRecommendType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Type);
 		}
 		if (Priority != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Priority);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Priority);
 		}
-		Conditions_.WriteTo(_1, _repeated_Conditions_codec);
-		CharConditions_.WriteTo(_1, _repeated_CharConditions_codec);
-		DropItems_.WriteTo(_1, _repeated_DropItems_codec);
-		RecommonTag_.WriteTo(_1, _repeated_RecommonTag_codec);
+		Conditions_.WriteTo(p1, _repeated_Conditions_codec);
+		CharConditions_.WriteTo(p1, _repeated_CharConditions_codec);
+		DropItems_.WriteTo(p1, _repeated_DropItems_codec);
+		RecommonTag_.WriteTo(p1, _repeated_RecommonTag_codec);
 		if (TitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(TitleStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(TitleStrKey);
 		}
 		if (SubTitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(SubTitleStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(SubTitleStrKey);
 		}
 		if (DescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(DescriptionStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(DescriptionStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -383,28 +383,28 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBackFlowRecommendItemInfo _1)
+	public void MergeFrom(ConfigDataBackFlowRecommendItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Type != BackFlowRecommendType.BackFlowRecommendType_None)
+		if (p1.Type != BackFlowRecommendType.BackFlowRecommendType_None)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
-		if (_1.Priority != 0)
+		if (p1.Priority != 0)
 		{
-			Priority = _1.Priority;
+			Priority = p1.Priority;
 		}
 		if (Conditions_ == CommonFields.DefaultConditionInfos)
 		{
 			Conditions_ = CommonFields.TempConditionInfos;
-			Conditions_.Add(_1.Conditions_);
+			Conditions_.Add(p1.Conditions_);
 			if (Conditions_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -416,12 +416,12 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 		}
 		else
 		{
-			Conditions_.Add(_1.Conditions_);
+			Conditions_.Add(p1.Conditions_);
 		}
 		if (CharConditions_ == CommonFields.DefaultCharConditionInfos)
 		{
 			CharConditions_ = CommonFields.TempCharConditionInfos;
-			CharConditions_.Add(_1.CharConditions_);
+			CharConditions_.Add(p1.CharConditions_);
 			if (CharConditions_.Count != 0)
 			{
 				CommonFields.TempCharConditionInfos = new RepeatedField<CharConditionInfo>();
@@ -433,12 +433,12 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 		}
 		else
 		{
-			CharConditions_.Add(_1.CharConditions_);
+			CharConditions_.Add(p1.CharConditions_);
 		}
 		if (DropItems_ == CommonFields.DefaultInts)
 		{
 			DropItems_ = CommonFields.TempInts;
-			DropItems_.Add(_1.DropItems_);
+			DropItems_.Add(p1.DropItems_);
 			if (DropItems_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -450,12 +450,12 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 		}
 		else
 		{
-			DropItems_.Add(_1.DropItems_);
+			DropItems_.Add(p1.DropItems_);
 		}
 		if (RecommonTag_ == CommonFields.DefaultBackFlowRecommendTags)
 		{
 			RecommonTag_ = CommonFields.TempBackFlowRecommendTags;
-			RecommonTag_.Add(_1.RecommonTag_);
+			RecommonTag_.Add(p1.RecommonTag_);
 			if (RecommonTag_.Count != 0)
 			{
 				CommonFields.TempBackFlowRecommendTags = new RepeatedField<BackFlowRecommendTag>();
@@ -467,48 +467,48 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 		}
 		else
 		{
-			RecommonTag_.Add(_1.RecommonTag_);
+			RecommonTag_.Add(p1.RecommonTag_);
 		}
-		if (_1.TitleStrKey.Length != 0)
+		if (p1.TitleStrKey.Length != 0)
 		{
-			TitleStrKey = _1.TitleStrKey;
+			TitleStrKey = p1.TitleStrKey;
 		}
-		if (_1.SubTitleStrKey.Length != 0)
+		if (p1.SubTitleStrKey.Length != 0)
 		{
-			SubTitleStrKey = _1.SubTitleStrKey;
+			SubTitleStrKey = p1.SubTitleStrKey;
 		}
-		if (_1.DescriptionStrKey.Length != 0)
+		if (p1.DescriptionStrKey.Length != 0)
 		{
-			DescriptionStrKey = _1.DescriptionStrKey;
+			DescriptionStrKey = p1.DescriptionStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Type_ = (BackFlowRecommendType)_1.ReadEnum();
+				Type_ = (BackFlowRecommendType)p1.ReadEnum();
 				break;
 			case 32u:
-				Priority = _1.ReadInt32();
+				Priority = p1.ReadInt32();
 				break;
 			case 42u:
 				if (Conditions_ == CommonFields.DefaultConditionInfos)
 				{
 					Conditions_ = CommonFields.TempConditionInfos;
-					Conditions_.AddEntriesFrom(_1, _repeated_Conditions_codec);
+					Conditions_.AddEntriesFrom(p1, _repeated_Conditions_codec);
 					if (Conditions_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -520,14 +520,14 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 				}
 				else
 				{
-					Conditions_.AddEntriesFrom(_1, _repeated_Conditions_codec);
+					Conditions_.AddEntriesFrom(p1, _repeated_Conditions_codec);
 				}
 				break;
 			case 50u:
 				if (CharConditions_ == CommonFields.DefaultCharConditionInfos)
 				{
 					CharConditions_ = CommonFields.TempCharConditionInfos;
-					CharConditions_.AddEntriesFrom(_1, _repeated_CharConditions_codec);
+					CharConditions_.AddEntriesFrom(p1, _repeated_CharConditions_codec);
 					if (CharConditions_.Count != 0)
 					{
 						CommonFields.TempCharConditionInfos = new RepeatedField<CharConditionInfo>();
@@ -539,7 +539,7 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 				}
 				else
 				{
-					CharConditions_.AddEntriesFrom(_1, _repeated_CharConditions_codec);
+					CharConditions_.AddEntriesFrom(p1, _repeated_CharConditions_codec);
 				}
 				break;
 			case 56u:
@@ -547,7 +547,7 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 				if (DropItems_ == CommonFields.DefaultInts)
 				{
 					DropItems_ = CommonFields.TempInts;
-					DropItems_.AddEntriesFrom(_1, _repeated_DropItems_codec);
+					DropItems_.AddEntriesFrom(p1, _repeated_DropItems_codec);
 					if (DropItems_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -559,7 +559,7 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 				}
 				else
 				{
-					DropItems_.AddEntriesFrom(_1, _repeated_DropItems_codec);
+					DropItems_.AddEntriesFrom(p1, _repeated_DropItems_codec);
 				}
 				break;
 			case 64u:
@@ -567,7 +567,7 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 				if (RecommonTag_ == CommonFields.DefaultBackFlowRecommendTags)
 				{
 					RecommonTag_ = CommonFields.TempBackFlowRecommendTags;
-					RecommonTag_.AddEntriesFrom(_1, _repeated_RecommonTag_codec);
+					RecommonTag_.AddEntriesFrom(p1, _repeated_RecommonTag_codec);
 					if (RecommonTag_.Count != 0)
 					{
 						CommonFields.TempBackFlowRecommendTags = new RepeatedField<BackFlowRecommendTag>();
@@ -579,17 +579,17 @@ public sealed class ConfigDataBackFlowRecommendItemInfo : IMessage<ConfigDataBac
 				}
 				else
 				{
-					RecommonTag_.AddEntriesFrom(_1, _repeated_RecommonTag_codec);
+					RecommonTag_.AddEntriesFrom(p1, _repeated_RecommonTag_codec);
 				}
 				break;
 			case 74u:
-				TitleStrKey = string.Intern(_1.ReadString());
+				TitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				SubTitleStrKey = string.Intern(_1.ReadString());
+				SubTitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				DescriptionStrKey = string.Intern(_1.ReadString());
+				DescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

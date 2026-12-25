@@ -27,14 +27,14 @@ public class LogicEventDefault : LogicEvent
 	{
 	}
 
-	public LogicEventDefault(LogicEventCategory _1, LogicEventIDDefine _1, int _1 = 0, int _1 = 0, int _1 = 0, int _1 = 0, int _1 = 0, int _1 = 0)
-		: base(_1, _1)
+	public LogicEventDefault(LogicEventCategory p1, LogicEventIDDefine p2, int p3 = 0, int p4 = 0, int p5 = 0, int p6 = 0, int p7 = 0, int p8 = 0)
+		: base(p1, p2)
 	{
-		m_p1 = _1;
-		m_p2 = _1;
-		m_p3 = _1;
-		m_p4 = _1;
-		m_p5 = _1;
-		m_p6 = _1;
+		m_p1 = p3;
+		m_p2 = p4;
+		m_p3 = p5;
+		m_p4 = p6;
+		m_p5 = p7;
+		m_p6 = p8;
 	}
 }

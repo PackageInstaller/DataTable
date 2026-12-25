@@ -8,8 +8,8 @@ public class ActionProcessDelay : ActionProcess
 
 	public bool m_ignoreTimeScale;
 
-	public ActionProcessDelay(int _1)
-		: base(_1)
+	public ActionProcessDelay(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_Delay;
 	}

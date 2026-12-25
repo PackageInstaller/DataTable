@@ -7,29 +7,29 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class FaBaoFormationSetupActor
 {
-	private List<PropertiesId> _0024sdb = new List<PropertiesId>();
+	private List<PropertiesId> _0024PDb = new List<PropertiesId>();
 
-	private Dictionary<IFaBaoActor, ConfigDataFaBaoCarryInfo> _0024Sdb = new Dictionary<IFaBaoActor, ConfigDataFaBaoCarryInfo>();
+	private Dictionary<IFaBaoActor, ConfigDataFaBaoCarryInfo> _0024qDb = new Dictionary<IFaBaoActor, ConfigDataFaBaoCarryInfo>();
 
-	private Dictionary<int, IFaBaoActor> _0024tdb = new Dictionary<int, IFaBaoActor>();
+	private Dictionary<int, IFaBaoActor> _0024QDb = new Dictionary<int, IFaBaoActor>();
 
-	private ConfigDataFaBaoCarry _0024Tdb;
+	private ConfigDataFaBaoCarry _0024rDb;
 
-	private ConfigDataFaBaoAttachEnergyInfo _0024udb;
+	private ConfigDataFaBaoAttachEnergyInfo _0024RDb;
 
 	public FaBaoFormationSetupActor()
 	{
-		_0024ViB();
+		_0024ejB();
 	}
 
-	public bool _0024qiB(PropertiesId _1, out Fix64 _1)
+	public bool _0024YIB(PropertiesId p1, out Fix64 p2)
 	{
-		_1 = Fix64.Zero;
-		if (!_0024sdb.Contains(_1))
+		p2 = Fix64.Zero;
+		if (!_0024PDb.Contains(p1))
 		{
 			return false;
 		}
-		foreach (KeyValuePair<IFaBaoActor, ConfigDataFaBaoCarryInfo> item in _0024Sdb)
+		foreach (KeyValuePair<IFaBaoActor, ConfigDataFaBaoCarryInfo> item in _0024qDb)
 		{
 			ConfigDataFaBaoCarryInfo value = item.Value;
 			IFaBaoActor key = item.Key;
@@ -37,188 +37,188 @@ public class FaBaoFormationSetupActor
 			if (value != null)
 			{
 				fix = new Fix64(value.SlotRatio);
-				if (_0024udb != null && _0024udb.HaveRatioOfSlot())
+				if (_0024RDb != null && _0024RDb.HaveRatioOfSlot())
 				{
-					fix += new Fix64(_0024udb.GetRatioOfSlotId(value.SlotId));
+					fix += new Fix64(_0024RDb.GetRatioOfSlotId(value.SlotId));
 				}
-				if (key._0024UNC() > 0)
+				if (key._0024tOC() > 0)
 				{
-					fix += new Fix64(key._0024UNC());
+					fix += new Fix64(key._0024tOC());
 				}
 			}
-			Fix64 fix2 = key._0024qFC(_1);
-			if ((uint)(_1 - 441) > 1u)
+			Fix64 fix2 = key._0024LGC(p1);
+			if ((uint)(p1 - 441) > 1u)
 			{
 				fix2 *= fix / Formula.Fix64_10000;
 			}
-			_1 += fix2;
+			p2 += fix2;
 		}
 		return true;
 	}
 
-	public bool _0024QiB(int _1, PropertiesId _1, bool _1, out Fix64 _1)
+	public bool _0024zIB(int p1, PropertiesId p2, bool p3, out Fix64 p4)
 	{
-		_1 = Fix64.Zero;
-		if (!_0024sdb.Contains(_1))
+		p4 = Fix64.Zero;
+		if (!_0024PDb.Contains(p2))
 		{
 			return false;
 		}
-		if (!_0024tdb.TryGetValue(_1, out var value))
+		if (!_0024QDb.TryGetValue(p1, out var value))
 		{
 			return false;
 		}
-		_1 = value._0024qFC(_1);
-		if (!_1)
+		p4 = value._0024LGC(p2);
+		if (!p3)
 		{
-			ConfigDataFaBaoCarryInfo configDataFaBaoCarryInfo = _0024Sdb.get_Item(value);
+			ConfigDataFaBaoCarryInfo configDataFaBaoCarryInfo = _0024qDb.get_Item(value);
 			Fix64 fix = new Fix64(configDataFaBaoCarryInfo.SlotRatio);
-			if (_0024udb != null && _0024udb.HaveRatioOfSlot())
+			if (_0024RDb != null && _0024RDb.HaveRatioOfSlot())
 			{
-				fix += new Fix64(_0024udb.GetRatioOfSlotId(configDataFaBaoCarryInfo.SlotId));
+				fix += new Fix64(_0024RDb.GetRatioOfSlotId(configDataFaBaoCarryInfo.SlotId));
 			}
-			if ((uint)(_1 - 441) > 1u)
+			if ((uint)(p2 - 441) > 1u)
 			{
-				_1 *= fix / Formula.Fix64_10000;
+				p4 *= fix / Formula.Fix64_10000;
 			}
 		}
 		return true;
 	}
 
-	public bool _0024riB(int _1, PropertiesId _1, out Fix64 _1)
+	public bool _0024ZIB(int p1, PropertiesId p2, out Fix64 p3)
 	{
-		_1 = Fix64.Zero;
-		if (!_0024sdb.Contains(_1))
+		p3 = Fix64.Zero;
+		if (!_0024PDb.Contains(p2))
 		{
 			return false;
 		}
-		if (!_0024tdb.TryGetValue(_1, out var value))
+		if (!_0024QDb.TryGetValue(p1, out var value))
 		{
 			return false;
 		}
-		_1 = value._0024qFC(_1);
-		ConfigDataFaBaoCarryInfo configDataFaBaoCarryInfo = _0024Sdb.get_Item(value);
+		p3 = value._0024LGC(p2);
+		ConfigDataFaBaoCarryInfo configDataFaBaoCarryInfo = _0024qDb.get_Item(value);
 		Fix64 fix = new Fix64(configDataFaBaoCarryInfo.SlotRatio);
-		if (_0024udb != null && _0024udb.HaveRatioOfSlot())
+		if (_0024RDb != null && _0024RDb.HaveRatioOfSlot())
 		{
-			fix += new Fix64(_0024udb.GetRatioOfSlotId(configDataFaBaoCarryInfo.SlotId));
+			fix += new Fix64(_0024RDb.GetRatioOfSlotId(configDataFaBaoCarryInfo.SlotId));
 		}
-		if (value._0024UNC() > 0)
+		if (value._0024tOC() > 0)
 		{
-			fix += new Fix64(value._0024UNC());
+			fix += new Fix64(value._0024tOC());
 		}
-		if ((uint)(_1 - 441) > 1u)
+		if ((uint)(p2 - 441) > 1u)
 		{
-			_1 *= fix / Formula.Fix64_10000;
+			p3 *= fix / Formula.Fix64_10000;
 		}
 		return true;
 	}
 
-	public Fix64 _0024RiB(int _1, PropertiesId _1)
+	public Fix64 _0024ajB(int p1, PropertiesId p2)
 	{
-		if (!_0024tdb.TryGetValue(_1, out var value))
+		if (!_0024QDb.TryGetValue(p1, out var value))
 		{
 			return Fix64.Zero;
 		}
-		ConfigDataFaBaoCarryInfo configDataFaBaoCarryInfo = _0024Sdb.get_Item(value);
+		ConfigDataFaBaoCarryInfo configDataFaBaoCarryInfo = _0024qDb.get_Item(value);
 		Fix64 zero = Fix64.Zero;
-		if (_0024udb != null && _0024udb.HaveRatioOfSlot())
+		if (_0024RDb != null && _0024RDb.HaveRatioOfSlot())
 		{
-			zero += new Fix64(_0024udb.GetRatioOfSlotId(configDataFaBaoCarryInfo.SlotId));
+			zero += new Fix64(_0024RDb.GetRatioOfSlotId(configDataFaBaoCarryInfo.SlotId));
 		}
-		if ((uint)(_1 - 441) > 1u)
+		if ((uint)(p2 - 441) > 1u)
 		{
 			zero /= Formula.Fix64_10000;
 		}
 		return zero;
 	}
 
-	public Fix64 _0024siB()
+	public Fix64 _0024AjB()
 	{
-		Fix64  = Fix64.Zero;
-		_0024qiB(PropertiesId.PropertiesId_FaBaoEnergyInit_F, out );
-		if (_0024udb != null && _0024udb.RuleInfo != null)
+		Fix64 p = Fix64.Zero;
+		_0024YIB(PropertiesId.PropertiesId_FaBaoEnergyInit_F, out p);
+		if (_0024RDb != null && _0024RDb.RuleInfo != null)
 		{
-			return new Fix64(_0024udb.RuleInfo.FaBaoEnergyPoolInit) + ;
+			return new Fix64(_0024RDb.RuleInfo.FaBaoEnergyPoolInit) + p;
 		}
-		return new Fix64(ConfigDataLoader.Instance.GetConfigDataFaBaoEnergyPoolInitBase()) + ;
+		return new Fix64(ConfigDataLoader.Instance.GetConfigDataFaBaoEnergyPoolInitBase()) + p;
 	}
 
-	public Fix64 _0024SiB()
+	public Fix64 _0024bjB()
 	{
 		Fix64 fix = new Fix64(0);
-		return (_0024udb == null || _0024udb.RuleInfo == null) ? new Fix64(ConfigDataLoader.Instance.GetConfigDataFaBaoEnergyPoolMax()) : new Fix64(_0024udb.RuleInfo.FaBaoEnergyPoolMax);
+		return (_0024RDb == null || _0024RDb.RuleInfo == null) ? new Fix64(ConfigDataLoader.Instance.GetConfigDataFaBaoEnergyPoolMax()) : new Fix64(_0024RDb.RuleInfo.FaBaoEnergyPoolMax);
 	}
 
-	public int _0024tiB(int _1, bool _1 = true)
+	public int _0024BjB(int p1, bool p2 = true)
 	{
-		if (_0024Tdb == null)
+		if (_0024rDb == null)
 		{
 			return 0;
 		}
-		ConfigDataFaBaoCarryInfo slotInfoOfCarry = _0024Tdb.GetSlotInfoOfCarry(_1);
+		ConfigDataFaBaoCarryInfo slotInfoOfCarry = _0024rDb.GetSlotInfoOfCarry(p1);
 		if (slotInfoOfCarry == null)
 		{
 			return 0;
 		}
 		int num = slotInfoOfCarry.SlotRatio;
-		if (_1 && _0024udb != null && _0024udb.HaveRatioOfSlot())
+		if (p2 && _0024RDb != null && _0024RDb.HaveRatioOfSlot())
 		{
-			num += _0024udb.GetRatioOfSlotId(slotInfoOfCarry.SlotId);
+			num += _0024RDb.GetRatioOfSlotId(slotInfoOfCarry.SlotId);
 		}
 		return num;
 	}
 
-	public void _0024TiB(int _1)
+	public void _0024cjB(int p1)
 	{
-		_0024udb = null;
-		if (_1 > 0)
+		_0024RDb = null;
+		if (p1 > 0)
 		{
-			_0024udb = ConfigDataLoader.Instance.GetConfigDataFaBaoAttachEnergyInfo(_1);
+			_0024RDb = ConfigDataLoader.Instance.GetConfigDataFaBaoAttachEnergyInfo(p1);
 		}
 	}
 
-	public void _0024uiB(ConfigDataFaBaoCarry _1)
+	public void _0024CjB(ConfigDataFaBaoCarry p1)
 	{
-		_0024Tdb = _1;
+		_0024rDb = p1;
 	}
 
-	public void _0024UiB()
+	public void _0024djB()
 	{
-		_0024Sdb.Clear();
-		_0024tdb.Clear();
+		_0024qDb.Clear();
+		_0024QDb.Clear();
 	}
 
-	public void _0024viB(int _1, IFaBaoActor _1)
+	public void _0024DjB(int p1, IFaBaoActor p2)
 	{
-		if (_0024Tdb == null)
+		if (_0024rDb == null)
 		{
 			return;
 		}
-		ConfigDataFaBaoCarryInfo slotInfoOfCarry = _0024Tdb.GetSlotInfoOfCarry(_1);
+		ConfigDataFaBaoCarryInfo slotInfoOfCarry = _0024rDb.GetSlotInfoOfCarry(p1);
 		if (slotInfoOfCarry != null)
 		{
-			if (_0024tdb.TryGetValue(_1, out var value))
+			if (_0024QDb.TryGetValue(p1, out var value))
 			{
-				_0024Sdb.Remove(value);
-				_0024tdb.Remove(_1);
+				_0024qDb.Remove(value);
+				_0024QDb.Remove(p1);
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_0024Sdb.Add(_1, slotInfoOfCarry);
-				_0024tdb.Add(_1, _1);
+				_0024qDb.Add(p2, slotInfoOfCarry);
+				_0024QDb.Add(p1, p2);
 			}
 		}
 	}
 
-	private void _0024ViB()
+	private void _0024ejB()
 	{
-		_0024sdb.Add(PropertiesId.PropertiesId_HpMax_F);
-		_0024sdb.Add(PropertiesId.PropertiesId_Attack_F);
-		_0024sdb.Add(PropertiesId.PropertiesId_PhysicDefend_F);
-		_0024sdb.Add(PropertiesId.PropertiesId_Spirit_F);
-		_0024sdb.Add(PropertiesId.PropertiesId_MagicDefend_F);
-		_0024sdb.Add(PropertiesId.PropertiesId_CriticalRate_F);
-		_0024sdb.Add(PropertiesId.PropertiesId_FaBaoEnergyRestore_F);
-		_0024sdb.Add(PropertiesId.PropertiesId_FaBaoEnergyInit_F);
+		_0024PDb.Add(PropertiesId.PropertiesId_HpMax_F);
+		_0024PDb.Add(PropertiesId.PropertiesId_Attack_F);
+		_0024PDb.Add(PropertiesId.PropertiesId_PhysicDefend_F);
+		_0024PDb.Add(PropertiesId.PropertiesId_Spirit_F);
+		_0024PDb.Add(PropertiesId.PropertiesId_MagicDefend_F);
+		_0024PDb.Add(PropertiesId.PropertiesId_CriticalRate_F);
+		_0024PDb.Add(PropertiesId.PropertiesId_FaBaoEnergyRestore_F);
+		_0024PDb.Add(PropertiesId.PropertiesId_FaBaoEnergyInit_F);
 	}
 }

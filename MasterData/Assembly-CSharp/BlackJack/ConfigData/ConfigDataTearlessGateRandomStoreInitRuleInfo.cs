@@ -109,7 +109,7 @@ public sealed class ConfigDataTearlessGateRandomStoreInitRuleInfo : IMessage<Con
 		}
 	}
 
-	public string TITLE => ConfigDataUtils._0024MGb(NameStrKey);
+	public string TITLE => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateRandomStoreInitRuleInfo()
@@ -117,16 +117,16 @@ public sealed class ConfigDataTearlessGateRandomStoreInitRuleInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateRandomStoreInitRuleInfo(ConfigDataTearlessGateRandomStoreInitRuleInfo _1)
+	public ConfigDataTearlessGateRandomStoreInitRuleInfo(ConfigDataTearlessGateRandomStoreInitRuleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Groups_ = _1.Groups_.Clone();
-		FacultyExtendGroup_ = _1.FacultyExtendGroup_;
-		CanRefreshShop_ = _1.CanRefreshShop_;
-		RefreshPrices_ = _1.RefreshPrices_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Groups_ = p1.Groups_.Clone();
+		FacultyExtendGroup_ = p1.FacultyExtendGroup_;
+		CanRefreshShop_ = p1.CanRefreshShop_;
+		RefreshPrices_ = p1.RefreshPrices_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -136,47 +136,47 @@ public sealed class ConfigDataTearlessGateRandomStoreInitRuleInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateRandomStoreInitRuleInfo);
+		return Equals(p1 as ConfigDataTearlessGateRandomStoreInitRuleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateRandomStoreInitRuleInfo _1)
+	public bool Equals(ConfigDataTearlessGateRandomStoreInitRuleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Groups_.Equals(_1.Groups_))
+		if (!Groups_.Equals(p1.Groups_))
 		{
 			return false;
 		}
-		if (FacultyExtendGroup != _1.FacultyExtendGroup)
+		if (FacultyExtendGroup != p1.FacultyExtendGroup)
 		{
 			return false;
 		}
-		if (CanRefreshShop != _1.CanRefreshShop)
+		if (CanRefreshShop != p1.CanRefreshShop)
 		{
 			return false;
 		}
-		if (!RefreshPrices_.Equals(_1.RefreshPrices_))
+		if (!RefreshPrices_.Equals(p1.RefreshPrices_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -215,33 +215,33 @@ public sealed class ConfigDataTearlessGateRandomStoreInitRuleInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Groups_.WriteTo(_1, _repeated_Groups_codec);
+		Groups_.WriteTo(p1, _repeated_Groups_codec);
 		if (FacultyExtendGroup != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(FacultyExtendGroup);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(FacultyExtendGroup);
 		}
 		if (CanRefreshShop)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(CanRefreshShop);
+			p1.WriteRawTag(40);
+			p1.WriteBool(CanRefreshShop);
 		}
-		RefreshPrices_.WriteTo(_1, _repeated_RefreshPrices_codec);
+		RefreshPrices_.WriteTo(p1, _repeated_RefreshPrices_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -275,20 +275,20 @@ public sealed class ConfigDataTearlessGateRandomStoreInitRuleInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateRandomStoreInitRuleInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateRandomStoreInitRuleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Groups_ == CommonFields.DefaultInts)
 		{
 			Groups_ = CommonFields.TempInts;
-			Groups_.Add(_1.Groups_);
+			Groups_.Add(p1.Groups_);
 			if (Groups_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -300,20 +300,20 @@ public sealed class ConfigDataTearlessGateRandomStoreInitRuleInfo : IMessage<Con
 		}
 		else
 		{
-			Groups_.Add(_1.Groups_);
+			Groups_.Add(p1.Groups_);
 		}
-		if (_1.FacultyExtendGroup != 0)
+		if (p1.FacultyExtendGroup != 0)
 		{
-			FacultyExtendGroup = _1.FacultyExtendGroup;
+			FacultyExtendGroup = p1.FacultyExtendGroup;
 		}
-		if (_1.CanRefreshShop)
+		if (p1.CanRefreshShop)
 		{
-			CanRefreshShop = _1.CanRefreshShop;
+			CanRefreshShop = p1.CanRefreshShop;
 		}
 		if (RefreshPrices_ == CommonFields.DefaultInts)
 		{
 			RefreshPrices_ = CommonFields.TempInts;
-			RefreshPrices_.Add(_1.RefreshPrices_);
+			RefreshPrices_.Add(p1.RefreshPrices_);
 			if (RefreshPrices_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -325,35 +325,35 @@ public sealed class ConfigDataTearlessGateRandomStoreInitRuleInfo : IMessage<Con
 		}
 		else
 		{
-			RefreshPrices_.Add(_1.RefreshPrices_);
+			RefreshPrices_.Add(p1.RefreshPrices_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (Groups_ == CommonFields.DefaultInts)
 				{
 					Groups_ = CommonFields.TempInts;
-					Groups_.AddEntriesFrom(_1, _repeated_Groups_codec);
+					Groups_.AddEntriesFrom(p1, _repeated_Groups_codec);
 					if (Groups_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -365,21 +365,21 @@ public sealed class ConfigDataTearlessGateRandomStoreInitRuleInfo : IMessage<Con
 				}
 				else
 				{
-					Groups_.AddEntriesFrom(_1, _repeated_Groups_codec);
+					Groups_.AddEntriesFrom(p1, _repeated_Groups_codec);
 				}
 				break;
 			case 32u:
-				FacultyExtendGroup = _1.ReadInt32();
+				FacultyExtendGroup = p1.ReadInt32();
 				break;
 			case 40u:
-				CanRefreshShop = _1.ReadBool();
+				CanRefreshShop = p1.ReadBool();
 				break;
 			case 48u:
 			case 50u:
 				if (RefreshPrices_ == CommonFields.DefaultInts)
 				{
 					RefreshPrices_ = CommonFields.TempInts;
-					RefreshPrices_.AddEntriesFrom(_1, _repeated_RefreshPrices_codec);
+					RefreshPrices_.AddEntriesFrom(p1, _repeated_RefreshPrices_codec);
 					if (RefreshPrices_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -391,11 +391,11 @@ public sealed class ConfigDataTearlessGateRandomStoreInitRuleInfo : IMessage<Con
 				}
 				else
 				{
-					RefreshPrices_.AddEntriesFrom(_1, _repeated_RefreshPrices_codec);
+					RefreshPrices_.AddEntriesFrom(p1, _repeated_RefreshPrices_codec);
 				}
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

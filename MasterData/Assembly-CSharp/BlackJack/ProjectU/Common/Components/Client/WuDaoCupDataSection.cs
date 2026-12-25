@@ -6,39 +6,39 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class WuDaoCupDataSection : WuDaoCupDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		WuDaoCupDataSectionNtf wuDaoCupDataSectionNtf = _1 as WuDaoCupDataSectionNtf;
-		_0024Kcb((ushort)wuDaoCupDataSectionNtf.Version, (ushort)wuDaoCupDataSectionNtf.Version);
+		WuDaoCupDataSectionNtf wuDaoCupDataSectionNtf = p1 as WuDaoCupDataSectionNtf;
+		_0024PCb((ushort)wuDaoCupDataSectionNtf.Version, (ushort)wuDaoCupDataSectionNtf.Version);
 		foreach (ProWuDaoCupEntryInfo entry in wuDaoCupDataSectionNtf.Entries)
 		{
-			WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024vkB(entry);
+			WuDaoCupEntryInfo wuDaoCupEntryInfo = _0024DlB(entry);
 			m_entryInfos.set_Item(wuDaoCupEntryInfo.EntryId, wuDaoCupEntryInfo);
 		}
 	}
 
-	private WuDaoCupEntryInfo _0024vkB(ProWuDaoCupEntryInfo _1)
+	private WuDaoCupEntryInfo _0024DlB(ProWuDaoCupEntryInfo p1)
 	{
 		WuDaoCupEntryInfo wuDaoCupEntryInfo = new WuDaoCupEntryInfo();
-		wuDaoCupEntryInfo.EntryId = _1.EntryId;
-		wuDaoCupEntryInfo.CurrentDifficulty = _1.CurrentDifficulty;
-		wuDaoCupEntryInfo.ProsperityLevel = _1.ProsperityLevel;
-		foreach (int finishedLevel in _1.FinishedLevels)
+		wuDaoCupEntryInfo.EntryId = p1.EntryId;
+		wuDaoCupEntryInfo.CurrentDifficulty = p1.CurrentDifficulty;
+		wuDaoCupEntryInfo.ProsperityLevel = p1.ProsperityLevel;
+		foreach (int finishedLevel in p1.FinishedLevels)
 		{
 			wuDaoCupEntryInfo.FinishedLevels.Add(finishedLevel);
 		}
-		foreach (ProWuDaoCupSectPassRecord item2 in _1.PassedSectMax)
+		foreach (ProWuDaoCupSectPassRecord item2 in p1.PassedSectMax)
 		{
-			WuDaoCupSectPassRecord wuDaoCupSectPassRecord = PBTransformer._0024NGB(item2);
+			WuDaoCupSectPassRecord wuDaoCupSectPassRecord = PBTransformer._0024vhB(item2);
 			wuDaoCupEntryInfo.PassedSectMax.set_Item(wuDaoCupSectPassRecord.SectId, wuDaoCupSectPassRecord);
 		}
-		foreach (ProWuDaoCupRewardSlot rewardedSlot in _1.RewardedSlots)
+		foreach (ProWuDaoCupRewardSlot rewardedSlot in p1.RewardedSlots)
 		{
-			RewardSlotKey item = PBTransformer._0024OGB(rewardedSlot);
+			RewardSlotKey item = PBTransformer._0024whB(rewardedSlot);
 			wuDaoCupEntryInfo.RewardedSlots.Add(item);
 		}
-		foreach (ProWuDaoCupChampion champion in _1.Champions)
+		foreach (ProWuDaoCupChampion champion in p1.Champions)
 		{
 			wuDaoCupEntryInfo.ChampionBySect.set_Item(champion.SectId, champion.CharId);
 		}

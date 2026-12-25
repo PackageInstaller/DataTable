@@ -6,33 +6,33 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerFaBao : IGamePlayerFaBaoBase, IGamePlayerFaBaoConditionBase
 {
-	void _0024awd(int _1);
+	void _0024cxd(int p1);
 
-	void _0024Awd(int _1, int _1);
+	void _0024Cxd(int p1, int p2);
 
-	void _0024bwd(int _1);
+	void _0024dxd(int p1);
 
-	void _0024Bwd(int _1, int _1);
+	void _0024Dxd(int p1, int p2);
 
-	void _0024cwd(int _1, int _1);
+	void _0024exd(int p1, int p2);
 
-	void _0024Cwd(int _1, int _1, int _1);
+	void _0024Exd(int p1, int p2, int p3);
 
-	void _0024dwd(int _1, int _1, int _1);
+	void _0024fxd(int p1, int p2, int p3);
 
-	void _0024Dwd(int _1, int _1, List<BagItem> _1, out Dictionary<int, int> _1, out int _1);
+	void _0024Fxd(int p1, int p2, List<BagItem> p3, out Dictionary<int, int> p4, out int p5);
 
-	void _0024Ewd(int _1, int _1);
+	void _0024Gxd(int p1, int p2);
 
-	FaBaoFormationSetupActor _0024ewd(int _1);
+	FaBaoFormationSetupActor _0024gxd(int p1);
 
-	bool _0024fwd(BattleType _1, List<int> _1, out List<ConfigDataFaBaoAttachEnergyActivityInfo> _1, out int _1);
+	bool _0024hxd(BattleType p1, List<int> p2, out List<ConfigDataFaBaoAttachEnergyActivityInfo> p3, out int p4);
 
-	void _0024Fwd(Dictionary<int, int> _1);
+	void _0024Hxd(Dictionary<int, int> p1);
 
-	int _0024gwd();
+	int _0024ixd();
 
-	IFaBaoActor _0024hwd(int _1, int _1);
+	IFaBaoActor _0024jxd(int p1, int p2);
 
-	IFaBaoActor _0024Hwd(int _1, int _1, Dictionary<int, int> _1);
+	IFaBaoActor _0024Jxd(int p1, int p2, Dictionary<int, int> p3);
 }

@@ -78,13 +78,13 @@ public sealed class ProFixedStoreItemInfo : IMessage<ProFixedStoreItemInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ProFixedStoreItemInfo(ProFixedStoreItemInfo _1)
+	public ProFixedStoreItemInfo(ProFixedStoreItemInfo p1)
 		: this()
 	{
-		StoreItemId_ = _1.StoreItemId_;
-		SellNum_ = _1.SellNum_;
-		NextRefreshTime_ = _1.NextRefreshTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		StoreItemId_ = p1.StoreItemId_;
+		SellNum_ = p1.SellNum_;
+		NextRefreshTime_ = p1.NextRefreshTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProFixedStoreItemInfo : IMessage<ProFixedStoreItemInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProFixedStoreItemInfo);
+		return Equals(p1 as ProFixedStoreItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProFixedStoreItemInfo _1)
+	public bool Equals(ProFixedStoreItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (StoreItemId != _1.StoreItemId)
+		if (StoreItemId != p1.StoreItemId)
 		{
 			return false;
 		}
-		if (SellNum != _1.SellNum)
+		if (SellNum != p1.SellNum)
 		{
 			return false;
 		}
-		if (NextRefreshTime != _1.NextRefreshTime)
+		if (NextRefreshTime != p1.NextRefreshTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProFixedStoreItemInfo : IMessage<ProFixedStoreItemInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (StoreItemId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(StoreItemId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(StoreItemId);
 		}
 		if (SellNum != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SellNum);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SellNum);
 		}
 		if (NextRefreshTime != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(NextRefreshTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(NextRefreshTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProFixedStoreItemInfo : IMessage<ProFixedStoreItemInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProFixedStoreItemInfo _1)
+	public void MergeFrom(ProFixedStoreItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.StoreItemId != 0)
+			if (p1.StoreItemId != 0)
 			{
-				StoreItemId = _1.StoreItemId;
+				StoreItemId = p1.StoreItemId;
 			}
-			if (_1.SellNum != 0)
+			if (p1.SellNum != 0)
 			{
-				SellNum = _1.SellNum;
+				SellNum = p1.SellNum;
 			}
-			if (_1.NextRefreshTime != 0L)
+			if (p1.NextRefreshTime != 0L)
 			{
-				NextRefreshTime = _1.NextRefreshTime;
+				NextRefreshTime = p1.NextRefreshTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				StoreItemId = _1.ReadInt32();
+				StoreItemId = p1.ReadInt32();
 				break;
 			case 16u:
-				SellNum = _1.ReadInt32();
+				SellNum = p1.ReadInt32();
 				break;
 			case 24u:
-				NextRefreshTime = _1.ReadInt64();
+				NextRefreshTime = p1.ReadInt64();
 				break;
 			}
 		}

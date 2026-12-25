@@ -139,7 +139,7 @@ public sealed class ConfigDataSouShenQuestInfo : IMessage<ConfigDataSouShenQuest
 		}
 	}
 
-	public string Words => ConfigDataUtils._0024MGb(WordsStrKey);
+	public string Words => ConfigDataUtils._0024Shb(WordsStrKey);
 
 	[DebuggerNonUserCode]
 	public string FixedTimeWordsStrKey
@@ -154,7 +154,7 @@ public sealed class ConfigDataSouShenQuestInfo : IMessage<ConfigDataSouShenQuest
 		}
 	}
 
-	public string FixedTimeWords => ConfigDataUtils._0024MGb(FixedTimeWordsStrKey);
+	public string FixedTimeWords => ConfigDataUtils._0024Shb(FixedTimeWordsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenQuestInfo()
@@ -162,19 +162,19 @@ public sealed class ConfigDataSouShenQuestInfo : IMessage<ConfigDataSouShenQuest
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenQuestInfo(ConfigDataSouShenQuestInfo _1)
+	public ConfigDataSouShenQuestInfo(ConfigDataSouShenQuestInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Area_ = _1.Area_.Clone();
-		ShowConditionList_ = _1.ShowConditionList_.Clone();
-		Param1_ = _1.Param1_;
-		DisapperEventList_ = _1.DisapperEventList_.Clone();
-		IsMaster_ = _1.IsMaster_;
-		IsCountdown_ = _1.IsCountdown_;
-		WordsStrKey_ = _1.WordsStrKey_;
-		FixedTimeWordsStrKey_ = _1.FixedTimeWordsStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Area_ = p1.Area_.Clone();
+		ShowConditionList_ = p1.ShowConditionList_.Clone();
+		Param1_ = p1.Param1_;
+		DisapperEventList_ = p1.DisapperEventList_.Clone();
+		IsMaster_ = p1.IsMaster_;
+		IsCountdown_ = p1.IsCountdown_;
+		WordsStrKey_ = p1.WordsStrKey_;
+		FixedTimeWordsStrKey_ = p1.FixedTimeWordsStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,59 +184,59 @@ public sealed class ConfigDataSouShenQuestInfo : IMessage<ConfigDataSouShenQuest
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenQuestInfo);
+		return Equals(p1 as ConfigDataSouShenQuestInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenQuestInfo _1)
+	public bool Equals(ConfigDataSouShenQuestInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Area_.Equals(_1.Area_))
+		if (!Area_.Equals(p1.Area_))
 		{
 			return false;
 		}
-		if (!ShowConditionList_.Equals(_1.ShowConditionList_))
+		if (!ShowConditionList_.Equals(p1.ShowConditionList_))
 		{
 			return false;
 		}
-		if (Param1 != _1.Param1)
+		if (Param1 != p1.Param1)
 		{
 			return false;
 		}
-		if (!DisapperEventList_.Equals(_1.DisapperEventList_))
+		if (!DisapperEventList_.Equals(p1.DisapperEventList_))
 		{
 			return false;
 		}
-		if (IsMaster != _1.IsMaster)
+		if (IsMaster != p1.IsMaster)
 		{
 			return false;
 		}
-		if (IsCountdown != _1.IsCountdown)
+		if (IsCountdown != p1.IsCountdown)
 		{
 			return false;
 		}
-		if (WordsStrKey != _1.WordsStrKey)
+		if (WordsStrKey != p1.WordsStrKey)
 		{
 			return false;
 		}
-		if (FixedTimeWordsStrKey != _1.FixedTimeWordsStrKey)
+		if (FixedTimeWordsStrKey != p1.FixedTimeWordsStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -284,44 +284,44 @@ public sealed class ConfigDataSouShenQuestInfo : IMessage<ConfigDataSouShenQuest
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Area_.WriteTo(_1, _repeated_Area_codec);
-		ShowConditionList_.WriteTo(_1, _repeated_ShowConditionList_codec);
+		Area_.WriteTo(p1, _repeated_Area_codec);
+		ShowConditionList_.WriteTo(p1, _repeated_ShowConditionList_codec);
 		if (Param1 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Param1);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Param1);
 		}
-		DisapperEventList_.WriteTo(_1, _repeated_DisapperEventList_codec);
+		DisapperEventList_.WriteTo(p1, _repeated_DisapperEventList_codec);
 		if (IsMaster)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsMaster);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsMaster);
 		}
 		if (IsCountdown)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(IsCountdown);
+			p1.WriteRawTag(64);
+			p1.WriteBool(IsCountdown);
 		}
 		if (WordsStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(WordsStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(WordsStrKey);
 		}
 		if (FixedTimeWordsStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(FixedTimeWordsStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(FixedTimeWordsStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -364,20 +364,20 @@ public sealed class ConfigDataSouShenQuestInfo : IMessage<ConfigDataSouShenQuest
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenQuestInfo _1)
+	public void MergeFrom(ConfigDataSouShenQuestInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Area_ == CommonFields.DefaultInts)
 		{
 			Area_ = CommonFields.TempInts;
-			Area_.Add(_1.Area_);
+			Area_.Add(p1.Area_);
 			if (Area_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -389,12 +389,12 @@ public sealed class ConfigDataSouShenQuestInfo : IMessage<ConfigDataSouShenQuest
 		}
 		else
 		{
-			Area_.Add(_1.Area_);
+			Area_.Add(p1.Area_);
 		}
 		if (ShowConditionList_ == CommonFields.DefaultSouShenExploreEventUnlockConditions)
 		{
 			ShowConditionList_ = CommonFields.TempSouShenExploreEventUnlockConditions;
-			ShowConditionList_.Add(_1.ShowConditionList_);
+			ShowConditionList_.Add(p1.ShowConditionList_);
 			if (ShowConditionList_.Count != 0)
 			{
 				CommonFields.TempSouShenExploreEventUnlockConditions = new RepeatedField<SouShenExploreEventUnlockCondition>();
@@ -406,16 +406,16 @@ public sealed class ConfigDataSouShenQuestInfo : IMessage<ConfigDataSouShenQuest
 		}
 		else
 		{
-			ShowConditionList_.Add(_1.ShowConditionList_);
+			ShowConditionList_.Add(p1.ShowConditionList_);
 		}
-		if (_1.Param1 != 0)
+		if (p1.Param1 != 0)
 		{
-			Param1 = _1.Param1;
+			Param1 = p1.Param1;
 		}
 		if (DisapperEventList_ == CommonFields.DefaultInts)
 		{
 			DisapperEventList_ = CommonFields.TempInts;
-			DisapperEventList_.Add(_1.DisapperEventList_);
+			DisapperEventList_.Add(p1.DisapperEventList_);
 			if (DisapperEventList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -427,47 +427,47 @@ public sealed class ConfigDataSouShenQuestInfo : IMessage<ConfigDataSouShenQuest
 		}
 		else
 		{
-			DisapperEventList_.Add(_1.DisapperEventList_);
+			DisapperEventList_.Add(p1.DisapperEventList_);
 		}
-		if (_1.IsMaster)
+		if (p1.IsMaster)
 		{
-			IsMaster = _1.IsMaster;
+			IsMaster = p1.IsMaster;
 		}
-		if (_1.IsCountdown)
+		if (p1.IsCountdown)
 		{
-			IsCountdown = _1.IsCountdown;
+			IsCountdown = p1.IsCountdown;
 		}
-		if (_1.WordsStrKey.Length != 0)
+		if (p1.WordsStrKey.Length != 0)
 		{
-			WordsStrKey = _1.WordsStrKey;
+			WordsStrKey = p1.WordsStrKey;
 		}
-		if (_1.FixedTimeWordsStrKey.Length != 0)
+		if (p1.FixedTimeWordsStrKey.Length != 0)
 		{
-			FixedTimeWordsStrKey = _1.FixedTimeWordsStrKey;
+			FixedTimeWordsStrKey = p1.FixedTimeWordsStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (Area_ == CommonFields.DefaultInts)
 				{
 					Area_ = CommonFields.TempInts;
-					Area_.AddEntriesFrom(_1, _repeated_Area_codec);
+					Area_.AddEntriesFrom(p1, _repeated_Area_codec);
 					if (Area_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -479,14 +479,14 @@ public sealed class ConfigDataSouShenQuestInfo : IMessage<ConfigDataSouShenQuest
 				}
 				else
 				{
-					Area_.AddEntriesFrom(_1, _repeated_Area_codec);
+					Area_.AddEntriesFrom(p1, _repeated_Area_codec);
 				}
 				break;
 			case 34u:
 				if (ShowConditionList_ == CommonFields.DefaultSouShenExploreEventUnlockConditions)
 				{
 					ShowConditionList_ = CommonFields.TempSouShenExploreEventUnlockConditions;
-					ShowConditionList_.AddEntriesFrom(_1, _repeated_ShowConditionList_codec);
+					ShowConditionList_.AddEntriesFrom(p1, _repeated_ShowConditionList_codec);
 					if (ShowConditionList_.Count != 0)
 					{
 						CommonFields.TempSouShenExploreEventUnlockConditions = new RepeatedField<SouShenExploreEventUnlockCondition>();
@@ -498,18 +498,18 @@ public sealed class ConfigDataSouShenQuestInfo : IMessage<ConfigDataSouShenQuest
 				}
 				else
 				{
-					ShowConditionList_.AddEntriesFrom(_1, _repeated_ShowConditionList_codec);
+					ShowConditionList_.AddEntriesFrom(p1, _repeated_ShowConditionList_codec);
 				}
 				break;
 			case 40u:
-				Param1 = _1.ReadInt32();
+				Param1 = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (DisapperEventList_ == CommonFields.DefaultInts)
 				{
 					DisapperEventList_ = CommonFields.TempInts;
-					DisapperEventList_.AddEntriesFrom(_1, _repeated_DisapperEventList_codec);
+					DisapperEventList_.AddEntriesFrom(p1, _repeated_DisapperEventList_codec);
 					if (DisapperEventList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -521,20 +521,20 @@ public sealed class ConfigDataSouShenQuestInfo : IMessage<ConfigDataSouShenQuest
 				}
 				else
 				{
-					DisapperEventList_.AddEntriesFrom(_1, _repeated_DisapperEventList_codec);
+					DisapperEventList_.AddEntriesFrom(p1, _repeated_DisapperEventList_codec);
 				}
 				break;
 			case 56u:
-				IsMaster = _1.ReadBool();
+				IsMaster = p1.ReadBool();
 				break;
 			case 64u:
-				IsCountdown = _1.ReadBool();
+				IsCountdown = p1.ReadBool();
 				break;
 			case 74u:
-				WordsStrKey = string.Intern(_1.ReadString());
+				WordsStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				FixedTimeWordsStrKey = string.Intern(_1.ReadString());
+				FixedTimeWordsStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

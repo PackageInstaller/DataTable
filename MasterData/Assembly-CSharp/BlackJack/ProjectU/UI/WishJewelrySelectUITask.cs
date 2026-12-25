@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class WishJewelrySelectUITask(string _1) : UITask(typeof(WishJewelrySelectUITask).Name)
+public class WishJewelrySelectUITask(string p1) : UITask(typeof(WishJewelrySelectUITask).Name)
 {
 	private static string ParamKey_PoolId = "PoolId";
 
@@ -50,12 +50,12 @@ public class WishJewelrySelectUITask(string _1) : UITask(typeof(WishJewelrySelec
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static WishJewelrySelectUITask StartUITask(UIIntent _1, int _1, int _1)
+	public static WishJewelrySelectUITask StartUITask(UIIntent p1, int p2, int p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(WishJewelrySelectUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_PoolId, _1);
-		uIIntentReturnable.SetParam(ParamKey_ActivityId, _1);
-		WishJewelrySelectUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as WishJewelrySelectUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(WishJewelrySelectUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_PoolId, p2);
+		uIIntentReturnable.SetParam(ParamKey_ActivityId, p3);
+		WishJewelrySelectUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as WishJewelrySelectUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start WishJewelrySelectUITask failed.");
@@ -63,22 +63,22 @@ public class WishJewelrySelectUITask(string _1) : UITask(typeof(WishJewelrySelec
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -141,21 +141,21 @@ public class WishJewelrySelectUITask(string _1) : UITask(typeof(WishJewelrySelec
 		m_mainCtrl.UpdatePanel(m_selectRewardId, m_poolId);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("WishJewelrySelectUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("WishJewelrySelectUITask.OnConfirmButtonClick");
 		WishJewelrySetTrackItemNetTask wishJewelrySetTrackItemNetTask = new WishJewelrySetTrackItemNetTask(m_activityId, m_poolId, m_selectRewardId);
@@ -176,19 +176,19 @@ public class WishJewelrySelectUITask(string _1) : UITask(typeof(WishJewelrySelec
 		wishJewelrySetTrackItemNetTask.Start();
 	}
 
-	private void OnRewardItemClick(GameObject _1, int _1)
+	private void OnRewardItemClick(GameObject p1, int p2)
 	{
 		Debug.Log("WishJewelrySelectUITask.OnRewardItemClick");
-		if (m_selectRewardId != _1)
+		if (m_selectRewardId != p2)
 		{
-			m_selectRewardId = _1;
+			m_selectRewardId = p2;
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_poolId = uIIntentCustom.GetStructParam<int>(ParamKey_PoolId);
 			m_activityId = uIIntentCustom.GetStructParam<int>(ParamKey_ActivityId);

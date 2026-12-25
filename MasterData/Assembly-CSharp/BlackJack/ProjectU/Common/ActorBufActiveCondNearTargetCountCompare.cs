@@ -15,21 +15,21 @@ public class ActorBufActiveCondNearTargetCountCompare : ActorBufActiveCondBase
 
 	private readonly int _0024yG;
 
-	public ActorBufActiveCondNearTargetCountCompare(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondNearTargetCountCompare(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024WG = _1.CondParam1;
-		_0024wG = _1.CondParam2;
-		_0024yG = _1.CondParam3;
-		_0024xG = _1.CondParam4;
-		_0024XG = _1.CondParam5;
+		_0024WG = p1.CondParam1;
+		_0024wG = p1.CondParam2;
+		_0024yG = p1.CondParam3;
+		_0024xG = p1.CondParam4;
+		_0024XG = p1.CondParam5;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		BattleActorChar battleActorChar = _1._0024al();
-		int num = ActorBufTargetFilter._0024tT(_1._0024El(), battleActorChar, _0024WG, _0024xG, _1);
-		int num2 = ActorBufTargetFilter._0024tT(_1._0024El(), battleActorChar, _0024WG, _0024XG, _1);
-		return PropertyCompare._0024mf(_0024wG, num, num2 + _0024yG);
+		BattleActorChar p2 = p1._0024al();
+		int p3 = ActorBufTargetFilter._0024UT(p1._0024El(), p2, _0024WG, _0024xG, p1);
+		int num = ActorBufTargetFilter._0024UT(p1._0024El(), p2, _0024WG, _0024XG, p1);
+		return PropertyCompare._0024mf(_0024wG, p3, num + _0024yG);
 	}
 }

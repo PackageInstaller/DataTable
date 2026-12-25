@@ -47,22 +47,22 @@ public class CaveRaidEventSelectUIController : UIControllerBase
 		InitBtn(m_button3Obj);
 	}
 
-	public void UpdateView(CaveRaidEventNodeInfo _1)
+	public void UpdateView(CaveRaidEventNodeInfo p1)
 	{
 		m_canClick = true;
 		for (int i = 0; i < m_btnList.Count; i++)
 		{
-			if (i < _1.info.EventInfos.Count)
+			if (i < p1.info.EventInfos.Count)
 			{
-				m_btnList.get_Item(i).SetActiveSafely(_1: true);
-				m_btnList.get_Item(i).UpdateView(i, _1.info.EventInfos.get_Item(i));
+				m_btnList.get_Item(i).SetActiveSafely(p2: true);
+				m_btnList.get_Item(i).UpdateView(i, p1.info.EventInfos.get_Item(i));
 			}
 			else
 			{
-				m_btnList.get_Item(i).SetActiveSafely(_1: false);
+				m_btnList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
-		this.SetActiveSafely(_1: true);
+		this.SetActiveSafely(p2: true);
 		PlayShow();
 	}
 
@@ -73,31 +73,31 @@ public class CaveRaidEventSelectUIController : UIControllerBase
 		m_rootStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
 		m_canClick = false;
 		m_boxStateCtrl.SetToUIStateExtra("Close");
-		m_rootStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_rootStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void InitBtn(GameObject _1)
+	private void InitBtn(GameObject p1)
 	{
-		CaveRaidEventSelectButtonUIController caveRaidEventSelectButtonUIController = GameObjectUtility.AddControllerToGameObject<CaveRaidEventSelectButtonUIController>(_1);
+		CaveRaidEventSelectButtonUIController caveRaidEventSelectButtonUIController = GameObjectUtility.AddControllerToGameObject<CaveRaidEventSelectButtonUIController>(p1);
 		caveRaidEventSelectButtonUIController.actionOnClicked = OnEventSelectBtnClicked;
 		m_btnList.Add(caveRaidEventSelectButtonUIController);
 	}
 
-	private void OnEventSelectBtnClicked(int _1)
+	private void OnEventSelectBtnClicked(int p1)
 	{
 		if (m_canClick && actionOnEventSelectBtnClicked != null)
 		{
-			actionOnEventSelectBtnClicked(_1);
+			actionOnEventSelectBtnClicked(p1);
 		}
 	}
 }

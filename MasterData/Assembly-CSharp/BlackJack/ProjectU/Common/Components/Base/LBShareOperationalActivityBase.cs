@@ -2,16 +2,16 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class LBShareOperationalActivityBase : LBOperationalActivityBase, ILBShareOperationalActivityBase, ILBOperationalActivityBase
 {
-	private readonly ShareOperationalActivityInfo _0024eNb;
+	private readonly ShareOperationalActivityInfo _0024Bob;
 
-	public LBShareOperationalActivityBase(ShareOperationalActivityInfo _1, ILBOperationalActivityEnv _1)
-		: base(_1, _1)
+	public LBShareOperationalActivityBase(ShareOperationalActivityInfo p1, ILBOperationalActivityEnv p2)
+		: base(p1, p2)
 	{
-		_0024eNb = _1;
+		_0024Bob = p1;
 	}
 
-	public bool _0024ZIe()
+	public bool _0024Oke()
 	{
-		return _0024eNb.IsAlreadyShared;
+		return _0024Bob.IsAlreadyShared;
 	}
 }

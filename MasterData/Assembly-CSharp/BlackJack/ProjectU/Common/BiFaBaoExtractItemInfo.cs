@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class BiFaBaoExtractItemInfo
 {
 	[CompilerGenerated]
-	private int _0024EfA;
+	private int _0024WfA;
 
 	[CompilerGenerated]
-	private int _0024ffA;
+	private int _0024xfA;
 
 	[CompilerGenerated]
-	private int _0024FfA;
+	private int _0024XfA;
 
 	[CompilerGenerated]
-	private int _0024gfA;
+	private int _0024yfA;
 
 	public int ItemTypeId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024EfA;
+			return _0024WfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EfA = value;
+			_0024WfA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class BiFaBaoExtractItemInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ffA;
+			return _0024xfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ffA = value;
+			_0024xfA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class BiFaBaoExtractItemInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FfA;
+			return _0024XfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FfA = value;
+			_0024XfA = value;
 		}
 	}
 
@@ -63,12 +63,12 @@ public class BiFaBaoExtractItemInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gfA;
+			return _0024yfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gfA = value;
+			_0024yfA = value;
 		}
 	}
 }

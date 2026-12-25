@@ -19,11 +19,11 @@ public class TravelPathMoveableData
 	[Header("移动方向（True正向，False反向）")]
 	public bool IsForward = true;
 
-	public TravelPathMoveableData(UILineRenderer _1, float _1, float _1, bool _1)
+	public TravelPathMoveableData(UILineRenderer p1, float p2, float p3, bool p4)
 	{
-		Path = _1;
-		Duration = Mathf.Max(0f, _1);
-		DurationStartAt = Mathf.Clamp(_1, 0f, _1);
-		IsForward = _1;
+		Path = p1;
+		Duration = Mathf.Max(0f, p2);
+		DurationStartAt = Mathf.Clamp(p3, 0f, p2);
+		IsForward = p4;
 	}
 }

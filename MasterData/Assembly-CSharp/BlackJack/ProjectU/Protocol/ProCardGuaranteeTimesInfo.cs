@@ -95,14 +95,14 @@ public sealed class ProCardGuaranteeTimesInfo : IMessage<ProCardGuaranteeTimesIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProCardGuaranteeTimesInfo(ProCardGuaranteeTimesInfo _1)
+	public ProCardGuaranteeTimesInfo(ProCardGuaranteeTimesInfo p1)
 		: this()
 	{
-		GuaranteeTimesId_ = _1.GuaranteeTimesId_;
-		GuaranteedTimes_ = _1.GuaranteedTimes_;
-		CurSelectedTimes_ = _1.CurSelectedTimes_;
-		LoopTimes_ = _1.LoopTimes_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GuaranteeTimesId_ = p1.GuaranteeTimesId_;
+		GuaranteedTimes_ = p1.GuaranteedTimes_;
+		CurSelectedTimes_ = p1.CurSelectedTimes_;
+		LoopTimes_ = p1.LoopTimes_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProCardGuaranteeTimesInfo : IMessage<ProCardGuaranteeTimesIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCardGuaranteeTimesInfo);
+		return Equals(p1 as ProCardGuaranteeTimesInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCardGuaranteeTimesInfo _1)
+	public bool Equals(ProCardGuaranteeTimesInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GuaranteeTimesId != _1.GuaranteeTimesId)
+		if (GuaranteeTimesId != p1.GuaranteeTimesId)
 		{
 			return false;
 		}
-		if (GuaranteedTimes != _1.GuaranteedTimes)
+		if (GuaranteedTimes != p1.GuaranteedTimes)
 		{
 			return false;
 		}
-		if (CurSelectedTimes != _1.CurSelectedTimes)
+		if (CurSelectedTimes != p1.CurSelectedTimes)
 		{
 			return false;
 		}
-		if (LoopTimes != _1.LoopTimes)
+		if (LoopTimes != p1.LoopTimes)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProCardGuaranteeTimesInfo : IMessage<ProCardGuaranteeTimesIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GuaranteeTimesId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(GuaranteeTimesId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(GuaranteeTimesId);
 		}
 		if (GuaranteedTimes != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(GuaranteedTimes);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(GuaranteedTimes);
 		}
 		if (CurSelectedTimes != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CurSelectedTimes);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CurSelectedTimes);
 		}
 		if (LoopTimes != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(LoopTimes);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(LoopTimes);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProCardGuaranteeTimesInfo : IMessage<ProCardGuaranteeTimesIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCardGuaranteeTimesInfo _1)
+	public void MergeFrom(ProCardGuaranteeTimesInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GuaranteeTimesId != 0)
+			if (p1.GuaranteeTimesId != 0)
 			{
-				GuaranteeTimesId = _1.GuaranteeTimesId;
+				GuaranteeTimesId = p1.GuaranteeTimesId;
 			}
-			if (_1.GuaranteedTimes != 0)
+			if (p1.GuaranteedTimes != 0)
 			{
-				GuaranteedTimes = _1.GuaranteedTimes;
+				GuaranteedTimes = p1.GuaranteedTimes;
 			}
-			if (_1.CurSelectedTimes != 0)
+			if (p1.CurSelectedTimes != 0)
 			{
-				CurSelectedTimes = _1.CurSelectedTimes;
+				CurSelectedTimes = p1.CurSelectedTimes;
 			}
-			if (_1.LoopTimes != 0)
+			if (p1.LoopTimes != 0)
 			{
-				LoopTimes = _1.LoopTimes;
+				LoopTimes = p1.LoopTimes;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GuaranteeTimesId = _1.ReadInt32();
+				GuaranteeTimesId = p1.ReadInt32();
 				break;
 			case 16u:
-				GuaranteedTimes = _1.ReadInt32();
+				GuaranteedTimes = p1.ReadInt32();
 				break;
 			case 24u:
-				CurSelectedTimes = _1.ReadInt32();
+				CurSelectedTimes = p1.ReadInt32();
 				break;
 			case 32u:
-				LoopTimes = _1.ReadInt32();
+				LoopTimes = p1.ReadInt32();
 				break;
 			}
 		}

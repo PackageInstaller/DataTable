@@ -7,15 +7,15 @@ namespace BlackJack.ProjectU.UI;
 
 public class TianDiZhanJiChallengeRewardUITask : ScoreRewardUITask
 {
-	public TianDiZhanJiChallengeRewardUITask(string _1)
-		: base(_1)
+	public TianDiZhanJiChallengeRewardUITask(string p1)
+		: base(p1)
 	{
 	}
 
 	public static ScoreRewardUITask StartUITask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(TianDiZhanJiChallengeRewardUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is TianDiZhanJiChallengeRewardUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(TianDiZhanJiChallengeRewardUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is TianDiZhanJiChallengeRewardUITask result))
 		{
 			Debug.LogError("start TianDiZhanJiChallengeRewardUIController error! ");
 			return null;
@@ -29,12 +29,12 @@ public class TianDiZhanJiChallengeRewardUITask : ScoreRewardUITask
 		if (entryConf != null)
 		{
 			m_maxScore = TianDiZhanJiUtils.GetChallengeHistoryMaxScore();
-			m_infos = from keyValuePair in ConfigDataLoader.Instance.GetAllConfigDataTianDiZhanJiScoreRewardInfo()
-				where keyValuePair.Value.EntryId == entryConf.ID
+			m_infos = from p1 in ConfigDataLoader.Instance.GetAllConfigDataTianDiZhanJiScoreRewardInfo()
+				where p1.Value.EntryId == entryConf.ID
 				select new ScoreRewardItemData
 				{
-					m_dropGroupId = keyValuePair.Value.Reward,
-					m_score = keyValuePair.Value.Score
+					m_dropGroupId = p1.Value.Reward,
+					m_score = p1.Value.Score
 				};
 		}
 	}

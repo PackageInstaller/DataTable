@@ -21,25 +21,25 @@ public class SoulPropItemMod : UIControllerBase
 	[AutoBind("./AddValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_txtValueMod;
 
-	public void ShowProp(PropertiesId _1, int _1, int _1)
+	public void ShowProp(PropertiesId p1, int p2, int p3)
 	{
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
-		m_title.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
-		UIUtility.SetCharacterPropImg(m_imgProp, _1);
-		if (_1 <= 0)
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1);
+		m_title.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
+		UIUtility.SetCharacterPropImg(m_imgProp, p1);
+		if (p2 <= 0)
 		{
 			m_itemState.SetToUIStateExtra("New");
-			m_txtValueMod.text = "+" + CharacterUtil.GetPropertyValueById((int)_1, _1);
+			m_txtValueMod.text = "+" + CharacterUtil.GetPropertyValueById((int)p1, p3);
 		}
-		else if (_1 > _1)
+		else if (p3 > p2)
 		{
 			m_itemState.SetToUIStateExtra("Add");
-			m_txtValueMod.text = "+" + CharacterUtil.GetPropertyValueById((int)_1, _1 - _1);
+			m_txtValueMod.text = "+" + CharacterUtil.GetPropertyValueById((int)p1, p3 - p2);
 		}
 		else
 		{
 			m_itemState.SetToUIStateExtra("Reduce");
-			m_txtValueMod.text = CharacterUtil.GetPropertyValueById((int)_1, _1 - _1);
+			m_txtValueMod.text = CharacterUtil.GetPropertyValueById((int)p1, p3 - p2);
 		}
 	}
 }

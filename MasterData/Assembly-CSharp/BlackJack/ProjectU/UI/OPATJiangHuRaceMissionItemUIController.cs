@@ -49,33 +49,33 @@ public class OPATJiangHuRaceMissionItemUIController : UIControllerBase
 		EventOnGetButtonClick = null;
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_missionId = _1;
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(_1);
+		m_missionId = p1;
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024oyD(p1);
 		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(m_missionId);
 		if (configDataMissionInfo == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
 		m_dropId = configDataMissionInfo.DropReward;
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		bool flag = iLBGamePlayerProcessingMissionBase == null;
-		bool flag2 = iLBGamePlayerProcessingMissionBase?._0024tHe() ?? false;
+		bool flag2 = iLBGamePlayerProcessingMissionBase?._0024ije() ?? false;
 		if (m_stateCtrl != null)
 		{
 			CommonUIStateController stateCtrl = m_stateCtrl;
-			string text;
+			string p2;
 			if (flag)
 			{
-				text = "Grey";
+				p2 = "Grey";
 			}
 			else
 			{
-				text = (flag2 ? "Glow" : "Normal");
+				p2 = (flag2 ? "Glow" : "Normal");
 			}
-			stateCtrl.SetToUIStateExtra(text);
+			stateCtrl.SetToUIStateExtra(p2);
 		}
 		List<ItemInfo> list = new List<ItemInfo>();
 		UIUtility.AddItemInfoToListByDropGroup(configDataMissionInfo.DropReward, list);
@@ -91,8 +91,8 @@ public class OPATJiangHuRaceMissionItemUIController : UIControllerBase
 
 	private void OnButtonClick()
 	{
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(m_missionId);
-		if (iLBGamePlayerProcessingMissionBase == null || !iLBGamePlayerProcessingMissionBase._0024tHe())
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024oyD(m_missionId);
+		if (iLBGamePlayerProcessingMissionBase == null || !iLBGamePlayerProcessingMissionBase._0024ije())
 		{
 			List<ItemInfo> list = new List<ItemInfo>();
 			UIUtility.AddItemInfoToListByDropGroup(m_dropId, list);

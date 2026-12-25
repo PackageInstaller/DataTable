@@ -97,22 +97,22 @@ public class MiniFishGameUIController : UIControllerBase
 	[AutoBind("./DetailPanel/IndicatorToRightDown", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_indicatorToRightDown;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void ShowView(ConfigDataFishInfo _1)
+	public void ShowView(ConfigDataFishInfo p1)
 	{
-		m_fishInfo = _1;
-		m_blockActor.Init(_1);
-		m_fishActor.Init(_1);
-		m_progressBar.Init(_1);
-		m_flash.SetActiveSafely(_1: false);
-		m_remindGroup.SetActiveSafely(_1: false);
-		SetSpineState(false, true);
-		m_fishIcon.SetActiveSafely(_1: false);
-		m_readyGroup.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_fishInfo = p1;
+		m_blockActor.Init(p1);
+		m_fishActor.Init(p1);
+		m_progressBar.Init(p1);
+		m_flash.SetActiveSafely(p2: false);
+		m_remindGroup.SetActiveSafely(p2: false);
+		SetSpineState(p1: false, p2: true);
+		m_fishIcon.SetActiveSafely(p2: false);
+		m_readyGroup.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
 			StartFish();
 		});
@@ -134,7 +134,7 @@ public class MiniFishGameUIController : UIControllerBase
 		m_progressBar.Stop();
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (Singleton<FishGameContext>.Instance.GetCurrentState() == E_FishGameState.Fishing)
 		{
@@ -145,28 +145,28 @@ public class MiniFishGameUIController : UIControllerBase
 				m_progressBar.SetIsAdd(flag);
 				SetSpineState(flag);
 				m_blockActor.SetState(flag);
-				m_blockActor.Tick(_1);
-				m_fishActor.Tick(_1);
-				m_progressBar.Tick(_1);
+				m_blockActor.Tick(p1);
+				m_fishActor.Tick(p1);
+				m_progressBar.Tick(p1);
 			}
 		}
 	}
 
-	private void SetSpineState(bool _1, bool _1 = false)
+	private void SetSpineState(bool p1, bool p2 = false)
 	{
-		if (_1)
+		if (p1)
 		{
-			if ((m_eSpineState != E_Spine_State.Touch) | _1)
+			if ((m_eSpineState != E_Spine_State.Touch) | p2)
 			{
-				m_spineFishActor.Play("diaoyu_2", 0f, true);
+				m_spineFishActor.Play("diaoyu_2", 0f, p3: true);
 			}
 			m_eSpineState = E_Spine_State.Touch;
 		}
 		else
 		{
-			if ((m_eSpineState != E_Spine_State.Idle) | _1)
+			if ((m_eSpineState != E_Spine_State.Idle) | p2)
 			{
-				m_spineFishActor.Play("diaoyu_1", 0f, true);
+				m_spineFishActor.Play("diaoyu_1", 0f, p3: true);
 			}
 			m_eSpineState = E_Spine_State.Idle;
 		}
@@ -183,12 +183,12 @@ public class MiniFishGameUIController : UIControllerBase
 		}
 	}
 
-	public void ShowSuccess(Action _1)
+	public void ShowSuccess(Action p1)
 	{
 		m_remindGroup.SetToUIStateExtra("Success");
 		m_numText.text = m_fishInfo.Score.ToString();
 		m_nameText.text = m_fishInfo.Name;
-		m_fishIcon.SetActiveSafely(_1: true);
+		m_fishIcon.SetActiveSafely(p2: true);
 		m_flash.SetToUIStateExtra("Show");
 		if (m_fishInfo != null && !string.IsNullOrEmpty(m_fishInfo.Icon))
 		{
@@ -200,34 +200,34 @@ public class MiniFishGameUIController : UIControllerBase
 		Singleton<TimerManager>.Instance.Start(1.5f, () =>
 		{
 			LockUITask.HideLockUI();
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
-			_1 = null;
+			p1 = null;
 		});
-		m_spineFishActor.Play("diaoyu_3", 0f, _1: false, () =>
+		m_spineFishActor.Play("diaoyu_3", 0f, p3: false, () =>
 		{
 		});
 		m_state.SetToUIStateExtra("Hooked");
 	}
 
-	public void ShowFail(Action _1)
+	public void ShowFail(Action p1)
 	{
-		m_remindGroup.SetToUIStateExtra("Fail", _1: false, _1: true, delegate
+		m_remindGroup.SetToUIStateExtra("Fail", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
-			_1 = null;
+			p1 = null;
 		});
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_btn.SetCanTriggerLongPress(_1: true);
+		m_btn.SetCanTriggerLongPress(p1: true);
 		m_btn.onLongPressing.AddListener(OnLongPressStart);
 		m_btn.onLongPressEnd.AddListener(OnLongPressEnd);
 		EventTriggerDragListener eventTriggerDragListener = m_btn.gameObject.AddComponent<EventTriggerDragListener>();
@@ -241,39 +241,39 @@ public class MiniFishGameUIController : UIControllerBase
 		GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/diaoyu_ABS/Chunjie_shuibo_bg_Graphic_Prefab.prefab"), m_shuiboDummy.transform);
 		SpineActor component = gameObject.GetComponent<SpineActor>();
 		component.Init();
-		component.Play("shuibo", 0f, true);
+		component.Play("shuibo", 0f, p3: true);
 		gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/Spine/LittleGameSpine/diaoyu_ABS/Chunjie_diaoyu_Graphic_Prefab.prefab"), m_diaoYuDummy.transform);
 		m_spineFishActor = gameObject.GetComponent<SpineActor>();
 		m_spineFishActor.Init();
-		m_readyGroup.SetActiveSafely(_1: false);
+		m_readyGroup.SetActiveSafely(p2: false);
 	}
 
-	private void OnPointDown(GameObject _1, PointerEventData _1)
+	private void OnPointDown(GameObject p1, PointerEventData p2)
 	{
 		OnClick();
 	}
 
 	private void OnClick()
 	{
-		m_indicatorToRightDown.SetToUIStateExtra("Close", false, false);
-		m_blockActor.SetLongPress(_1: false);
+		m_indicatorToRightDown.SetToUIStateExtra("Close", p2: false, p3: false);
+		m_blockActor.SetLongPress(p1: false);
 		m_blockActor.AddPower();
 	}
 
 	private void OnLongPressStart()
 	{
-		m_indicatorToRightDown.SetToUIStateExtra("Close", false, false);
+		m_indicatorToRightDown.SetToUIStateExtra("Close", p2: false, p3: false);
 		m_blockActor.AddPower();
-		m_blockActor.SetLongPress(_1: true);
+		m_blockActor.SetLongPress(p1: true);
 	}
 
 	private void OnLongPressEnd()
 	{
-		m_blockActor.SetLongPress(_1: false);
+		m_blockActor.SetLongPress(p1: false);
 	}
 
-	public void PlayAnimation(string _1, bool _1, Action _1 = null)
+	public void PlayAnimation(string p1, bool p2, Action p3 = null)
 	{
-		m_spineFishActor.Play(_1, 0f, _1, _1);
+		m_spineFishActor.Play(p1, 0f, p2, p3);
 	}
 }

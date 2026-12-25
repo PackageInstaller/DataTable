@@ -6,259 +6,259 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IPlayerBasicInfoDataContainerBase
 {
-	string _0024Lrd();
+	string _0024Nsd();
 
-	string _0024mrd();
+	string _0024osd();
 
-	int _0024Mrd();
+	int _0024Osd();
 
-	void _0024nrd(string _1);
+	void _0024psd(string p1);
 
-	void _0024Nrd(DateTime _1);
+	void _0024Psd(DateTime p1);
 
-	bool _0024ord(DateTime _1);
+	bool _0024qsd(DateTime p1);
 
-	void _0024Ord(bool _1);
+	void _0024Qsd(bool p1);
 
-	bool _0024prd();
+	bool _0024rsd();
 
-	DateTime _0024Prd();
+	DateTime _0024Rsd();
 
-	void _0024qrd(DateTime _1);
+	void _0024ssd(DateTime p1);
 
-	DateTime _0024Qrd();
+	DateTime _0024Ssd();
 
-	void _0024rrd(DateTime _1);
-
-	int _0024Rrd();
-
-	int _0024srd();
-
-	void _0024Srd(int _1);
-
-	void _0024trd(int _1);
-
-	IEnumerable<int> _0024Trd();
-
-	bool _0024urd(int _1);
-
-	void _0024Urd(int _1);
-
-	void _0024vrd(int _1);
-
-	IEnumerable<int> _0024Vrd();
-
-	bool _0024wrd(int _1);
-
-	void _0024Wrd(int _1);
-
-	long _0024xrd();
-
-	int _0024Xrd();
-
-	void _0024yrd(int _1);
-
-	void _0024CRd(int _1);
-
-	void _0024Yrd(int _1);
-
-	int _0024zrd();
-
-	void _0024Zrd(int _1);
-
-	int _0024aRd();
-
-	long _0024ARd();
-
-	int _0024bRd();
-
-	void _0024BRd(int _1);
-
-	int _0024cRd();
-
-	int _0024dRd();
-
-	void _0024DRd(int _1);
-
-	void _0024eRd(PeakArenaFlag _1);
-
-	void _0024ERd(PeakArenaFlag _1);
-
-	bool _0024fRd(PeakArenaFlag _1);
-
-	IEnumerable<int> _0024FRd();
-
-	IEnumerable<int> _0024gRd();
-
-	void _0024GRd(int _1);
-
-	int _0024hRd();
-
-	void _0024HRd(int _1);
-
-	bool _0024iRd(int _1);
-
-	IEnumerable<int> _0024IRd();
-
-	void _0024jRd(List<int> _1);
-
-	bool _0024JRd(GameFunctionType _1);
-
-	IEnumerable<int> _0024kRd();
-
-	void _0024KRd(IEnumerable<GameFunctionType> _1);
-
-	void _0024lRd(IEnumerable<GameFunctionType> _1);
-
-	void _0024LRd(List<int> _1);
-
-	void _0024mRd();
-
-	void _0024MRd(int _1);
-
-	void _0024nRd();
-
-	int _0024NRd();
-
-	void _0024oRd(int _1);
-
-	void _0024ORd(int _1);
-
-	int _0024pRd();
-
-	void _0024PRd(int _1);
-
-	void _0024RRd(CurrencyType _1, long _1, GameFunctionType _1, bool _1, bool _1);
-
-	long _0024tRd(CurrencyType _1);
-
-	Dictionary<CurrencyType, long> _0024TRd();
-
-	void _0024uRd(CurrencyType _1, long _1);
-
-	void _0024fsd(int _1);
-
-	long _0024Fsd();
-
-	string _0024URd();
-
-	DateTime _0024vRd();
-
-	void _0024VRd(DateTime _1);
-
-	DateTime _0024wRd();
-
-	void _0024WRd(DateTime _1);
-
-	DateTime _0024xRd();
-
-	int _0024qRd();
-
-	void _0024QRd(int _1);
-
-	void _0024rRd();
-
-	DateTime _0024XRd();
-
-	bool _0024yRd();
-
-	void _0024YRd(DateTime _1, bool _1);
-
-	DateTime _0024zRd();
-
-	void _0024ZRd(DateTime _1);
-
-	bool _0024asd();
-
-	void _0024Asd();
-
-	int _0024bsd();
-
-	void _0024Bsd(int _1);
-
-	void _0024csd(int _1);
-
-	int _0024Csd();
-
-	void _0024dsd(DateTime _1);
-
-	DateTime _0024Dsd();
-
-	void _0024esd(DateTime _1);
-
-	DateTime _0024Esd();
-
-	void _0024sRd();
-
-	void _0024SRd(CurrencyType _1);
-
-	long _0024gsd(CurrencyType _1);
-
-	void _0024Gsd();
-
-	void _0024hsd(CurrencyType _1);
-
-	long _0024Hsd(CurrencyType _1);
-
-	void _0024isd(bool _1);
-
-	bool _0024Isd();
-
-	DateTime _0024jsd();
-
-	void _0024Jsd(DateTime _1);
-
-	bool _0024ksd(CharacterShowSwitchType _1);
-
-	NoviceSpeedBuffInfo _0024msd();
-
-	bool _0024Msd(NoviceSpeedBuffInfo _1);
-
-	bool _0024nsd();
-
-	void _0024Nsd(int _1);
-
-	bool _0024osd(int _1);
-
-	void _0024Osd(int _1);
-
-	IList<int> _0024psd();
-
-	void _0024Psd(int _1);
-
-	HashSet<int> _0024qsd();
-
-	IDictionary<int, DateTime> _0024Qsd();
-
-	void _0024rsd(int _1, DateTime _1);
-
-	void _0024Rsd(int _1, DateTime _1, int _1);
-
-	void _0024ssd(Rarity _1, int _1);
-
-	IDictionary<Rarity, int> _0024Ssd();
-
-	IList<KeyValuePair<int, DateTime>> _0024tsd();
+	void _0024tsd(DateTime p1);
 
 	int _0024Tsd();
 
-	void _0024usd(int _1);
+	int _0024usd();
 
-	PlayerLostRewardRetrievalInfo _0024Usd();
+	void _0024Usd(int p1);
 
-	void _0024vsd(DateTime _1, int _1);
+	void _0024vsd(int p1);
 
-	void _0024Vsd(bool _1);
+	IEnumerable<int> _0024Vsd();
 
-	void _0024wsd(CharacterShowSwitchType _1, bool _1);
+	bool _0024wsd(int p1);
 
-	int _0024Wsd();
+	void _0024Wsd(int p1);
 
-	void _0024xsd(int _1);
+	void _0024xsd(int p1);
 
-	bool _0024Ksd();
+	IEnumerable<int> _0024Xsd();
 
-	void _0024Lsd(HashSet<int> _1);
+	bool _0024ysd(int p1);
 
-	PlayerBasicRedPointInfo _0024lsd();
+	void _0024Ysd(int p1);
+
+	long _0024zsd();
+
+	int _0024Zsd();
+
+	void _0024aSd(int p1);
+
+	void _0024ESd(int p1);
+
+	void _0024ASd(int p1);
+
+	int _0024bSd();
+
+	void _0024BSd(int p1);
+
+	int _0024cSd();
+
+	long _0024CSd();
+
+	int _0024dSd();
+
+	void _0024DSd(int p1);
+
+	int _0024eSd();
+
+	int _0024fSd();
+
+	void _0024FSd(int p1);
+
+	void _0024gSd(PeakArenaFlag p1);
+
+	void _0024GSd(PeakArenaFlag p1);
+
+	bool _0024hSd(PeakArenaFlag p1);
+
+	IEnumerable<int> _0024HSd();
+
+	IEnumerable<int> _0024iSd();
+
+	void _0024ISd(int p1);
+
+	int _0024jSd();
+
+	void _0024JSd(int p1);
+
+	bool _0024kSd(int p1);
+
+	IEnumerable<int> _0024KSd();
+
+	void _0024lSd(List<int> p1);
+
+	bool _0024LSd(GameFunctionType p1);
+
+	IEnumerable<int> _0024mSd();
+
+	void _0024MSd(IEnumerable<GameFunctionType> p1);
+
+	void _0024nSd(IEnumerable<GameFunctionType> p1);
+
+	void _0024NSd(List<int> p1);
+
+	void _0024oSd();
+
+	void _0024OSd(int p1);
+
+	void _0024pSd();
+
+	int _0024PSd();
+
+	void _0024qSd(int p1);
+
+	void _0024QSd(int p1);
+
+	int _0024rSd();
+
+	void _0024RSd(int p1);
+
+	void _0024TSd(CurrencyType p1, long p2, GameFunctionType p3, bool p4, bool p5);
+
+	long _0024vSd(CurrencyType p1);
+
+	Dictionary<CurrencyType, long> _0024VSd();
+
+	void _0024wSd(CurrencyType p1, long p2);
+
+	void _0024htd(int p1);
+
+	long _0024Htd();
+
+	string _0024WSd();
+
+	DateTime _0024xSd();
+
+	void _0024XSd(DateTime p1);
+
+	DateTime _0024ySd();
+
+	void _0024YSd(DateTime p1);
+
+	DateTime _0024zSd();
+
+	int _0024sSd();
+
+	void _0024SSd(int p1);
+
+	void _0024tSd();
+
+	DateTime _0024ZSd();
+
+	bool _0024atd();
+
+	void _0024Atd(DateTime p1, bool p2);
+
+	DateTime _0024btd();
+
+	void _0024Btd(DateTime p1);
+
+	bool _0024ctd();
+
+	void _0024Ctd();
+
+	int _0024dtd();
+
+	void _0024Dtd(int p1);
+
+	void _0024etd(int p1);
+
+	int _0024Etd();
+
+	void _0024ftd(DateTime p1);
+
+	DateTime _0024Ftd();
+
+	void _0024gtd(DateTime p1);
+
+	DateTime _0024Gtd();
+
+	void _0024uSd();
+
+	void _0024USd(CurrencyType p1);
+
+	long _0024itd(CurrencyType p1);
+
+	void _0024Itd();
+
+	void _0024jtd(CurrencyType p1);
+
+	long _0024Jtd(CurrencyType p1);
+
+	void _0024ktd(bool p1);
+
+	bool _0024Ktd();
+
+	DateTime _0024ltd();
+
+	void _0024Ltd(DateTime p1);
+
+	bool _0024mtd(CharacterShowSwitchType p1);
+
+	NoviceSpeedBuffInfo _0024otd();
+
+	bool _0024Otd(NoviceSpeedBuffInfo p1);
+
+	bool _0024ptd();
+
+	void _0024Ptd(int p1);
+
+	bool _0024qtd(int p1);
+
+	void _0024Qtd(int p1);
+
+	IList<int> _0024rtd();
+
+	void _0024Rtd(int p1);
+
+	HashSet<int> _0024std();
+
+	IDictionary<int, DateTime> _0024Std();
+
+	void _0024ttd(int p1, DateTime p2);
+
+	void _0024Ttd(int p1, DateTime p2, int p3);
+
+	void _0024utd(Rarity p1, int p2);
+
+	IDictionary<Rarity, int> _0024Utd();
+
+	IList<KeyValuePair<int, DateTime>> _0024vtd();
+
+	int _0024Vtd();
+
+	void _0024wtd(int p1);
+
+	PlayerLostRewardRetrievalInfo _0024Wtd();
+
+	void _0024xtd(DateTime p1, int p2);
+
+	void _0024Xtd(bool p1);
+
+	void _0024ytd(CharacterShowSwitchType p1, bool p2);
+
+	int _0024Ytd();
+
+	void _0024ztd(int p1);
+
+	bool _0024Mtd();
+
+	void _0024Ntd(HashSet<int> p1);
+
+	PlayerBasicRedPointInfo _0024ntd();
 }

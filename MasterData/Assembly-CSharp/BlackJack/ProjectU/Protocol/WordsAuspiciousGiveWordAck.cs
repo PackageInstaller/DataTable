@@ -105,15 +105,15 @@ public sealed class WordsAuspiciousGiveWordAck : IMessage<WordsAuspiciousGiveWor
 	}
 
 	[DebuggerNonUserCode]
-	public WordsAuspiciousGiveWordAck(WordsAuspiciousGiveWordAck _1)
+	public WordsAuspiciousGiveWordAck(WordsAuspiciousGiveWordAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		FriendUserId_ = _1.FriendUserId_;
-		GiveWordId_ = _1.GiveWordId_;
-		GainWordId_ = _1.GainWordId_;
-		BagItemList_ = _1.BagItemList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		FriendUserId_ = p1.FriendUserId_;
+		GiveWordId_ = p1.GiveWordId_;
+		GainWordId_ = p1.GainWordId_;
+		BagItemList_ = p1.BagItemList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class WordsAuspiciousGiveWordAck : IMessage<WordsAuspiciousGiveWor
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as WordsAuspiciousGiveWordAck);
+		return Equals(p1 as WordsAuspiciousGiveWordAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(WordsAuspiciousGiveWordAck _1)
+	public bool Equals(WordsAuspiciousGiveWordAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (FriendUserId != _1.FriendUserId)
+		if (FriendUserId != p1.FriendUserId)
 		{
 			return false;
 		}
-		if (GiveWordId != _1.GiveWordId)
+		if (GiveWordId != p1.GiveWordId)
 		{
 			return false;
 		}
-		if (GainWordId != _1.GainWordId)
+		if (GainWordId != p1.GainWordId)
 		{
 			return false;
 		}
-		if (!BagItemList_.Equals(_1.BagItemList_))
+		if (!BagItemList_.Equals(p1.BagItemList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class WordsAuspiciousGiveWordAck : IMessage<WordsAuspiciousGiveWor
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (FriendUserId.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(FriendUserId);
+			p1.WriteRawTag(18);
+			p1.WriteString(FriendUserId);
 		}
 		if (GiveWordId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GiveWordId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GiveWordId);
 		}
 		if (GainWordId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(GainWordId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(GainWordId);
 		}
-		BagItemList_.WriteTo(_1, _repeated_BagItemList_codec);
+		BagItemList_.WriteTo(p1, _repeated_BagItemList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,56 +255,56 @@ public sealed class WordsAuspiciousGiveWordAck : IMessage<WordsAuspiciousGiveWor
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(WordsAuspiciousGiveWordAck _1)
+	public void MergeFrom(WordsAuspiciousGiveWordAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.FriendUserId.Length != 0)
+			if (p1.FriendUserId.Length != 0)
 			{
-				FriendUserId = _1.FriendUserId;
+				FriendUserId = p1.FriendUserId;
 			}
-			if (_1.GiveWordId != 0)
+			if (p1.GiveWordId != 0)
 			{
-				GiveWordId = _1.GiveWordId;
+				GiveWordId = p1.GiveWordId;
 			}
-			if (_1.GainWordId != 0)
+			if (p1.GainWordId != 0)
 			{
-				GainWordId = _1.GainWordId;
+				GainWordId = p1.GainWordId;
 			}
-			BagItemList_.Add(_1.BagItemList_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			BagItemList_.Add(p1.BagItemList_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
-				FriendUserId = _1.ReadString();
+				FriendUserId = p1.ReadString();
 				break;
 			case 24u:
-				GiveWordId = _1.ReadInt32();
+				GiveWordId = p1.ReadInt32();
 				break;
 			case 32u:
-				GainWordId = _1.ReadInt32();
+				GainWordId = p1.ReadInt32();
 				break;
 			case 42u:
-				BagItemList_.AddEntriesFrom(_1, _repeated_BagItemList_codec);
+				BagItemList_.AddEntriesFrom(p1, _repeated_BagItemList_codec);
 				break;
 			}
 		}

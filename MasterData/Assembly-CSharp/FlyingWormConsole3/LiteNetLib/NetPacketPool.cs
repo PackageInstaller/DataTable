@@ -11,34 +11,34 @@ internal sealed class NetPacketPool
 
 	private readonly object _lock = new object();
 
-	public NetPacket GetWithData(PacketProperty _1, byte[] _1, int _1, int _1)
+	public NetPacket GetWithData(PacketProperty p1, byte[] p2, int p3, int p4)
 	{
-		int headerSize = NetPacket.GetHeaderSize(_1);
-		NetPacket packet = GetPacket(_1 + headerSize);
-		packet.Property = _1;
-		Buffer.BlockCopy(_1, _1, packet.RawData, headerSize, _1);
+		int headerSize = NetPacket.GetHeaderSize(p1);
+		NetPacket packet = GetPacket(p4 + headerSize);
+		packet.Property = p1;
+		Buffer.BlockCopy(p2, p3, packet.RawData, headerSize, p4);
 		return packet;
 	}
 
-	public NetPacket GetWithProperty(PacketProperty _1, int _1)
+	public NetPacket GetWithProperty(PacketProperty p1, int p2)
 	{
-		NetPacket packet = GetPacket(_1 + NetPacket.GetHeaderSize(_1));
-		packet.Property = _1;
+		NetPacket packet = GetPacket(p2 + NetPacket.GetHeaderSize(p1));
+		packet.Property = p1;
 		return packet;
 	}
 
-	public NetPacket GetWithProperty(PacketProperty _1)
+	public NetPacket GetWithProperty(PacketProperty p1)
 	{
-		NetPacket packet = GetPacket(NetPacket.GetHeaderSize(_1));
-		packet.Property = _1;
+		NetPacket packet = GetPacket(NetPacket.GetHeaderSize(p1));
+		packet.Property = p1;
 		return packet;
 	}
 
-	public NetPacket GetPacket(int _1)
+	public NetPacket GetPacket(int p1)
 	{
-		if (_1 > NetConstants.MaxPacketSize)
+		if (p1 > NetConstants.MaxPacketSize)
 		{
-			return new NetPacket(_1);
+			return new NetPacket(p1);
 		}
 		NetPacket head;
 		lock (_lock)
@@ -46,31 +46,31 @@ internal sealed class NetPacketPool
 			head = _head;
 			if (head == null)
 			{
-				return new NetPacket(_1);
+				return new NetPacket(p1);
 			}
 			_head = _head.Next;
 		}
 		Interlocked.Decrement(ref _count);
-		head.Size = _1;
-		if (head.RawData.Length < _1)
+		head.Size = p1;
+		if (head.RawData.Length < p1)
 		{
-			head.RawData = new byte[_1];
+			head.RawData = new byte[p1];
 		}
 		return head;
 	}
 
-	public void Recycle(NetPacket _1)
+	public void Recycle(NetPacket p1)
 	{
-		if (_1.RawData.Length > NetConstants.MaxPacketSize || _count >= 1000)
+		if (p1.RawData.Length > NetConstants.MaxPacketSize || _count >= 1000)
 		{
 			return;
 		}
 		Interlocked.Increment(ref _count);
-		_1.RawData[0] = 0;
+		p1.RawData[0] = 0;
 		lock (_lock)
 		{
-			_1.Next = _head;
-			_head = _1;
+			p1.Next = _head;
+			_head = p1;
 		}
 	}
 }

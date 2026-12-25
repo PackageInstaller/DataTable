@@ -17,9 +17,9 @@ public class WishBannerSelectPanelUICtrl : UIControllerBase
 
 	private WishBannerSelectUICtrl m_selectUICtrl;
 
-	public void CreatePanel(int _1)
+	public void CreatePanel(int p1)
 	{
-		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1);
+		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(p1);
 		if (configDataCardPoolInfo == null || !configDataCardPoolInfo.IsCustom)
 		{
 			return;
@@ -31,7 +31,7 @@ public class WishBannerSelectPanelUICtrl : UIControllerBase
 		{
 			foreach (GameObject child in base.gameObject.GetChildren())
 			{
-				child.SetActiveSafely(_1: false);
+				child.SetActiveSafely(p2: false);
 				if (child.name == text2)
 				{
 					m_selectUICtrl = GameObjectUtility.AddControllerToGameObject<WishBannerSelectUICtrl>(child);
@@ -45,27 +45,27 @@ public class WishBannerSelectPanelUICtrl : UIControllerBase
 			gameObject.name = gameObject.name.Replace("(Clone)", string.Empty);
 			m_selectUICtrl = GameObjectUtility.AddControllerToGameObject<WishBannerSelectUICtrl>(gameObject);
 		}
-		m_selectUICtrl.SetActiveSafely(_1: false);
+		m_selectUICtrl.SetActiveSafely(p2: false);
 		m_selectUICtrl.OnConfirmAction = null;
 		m_selectUICtrl.OnConfirmAction = OnConfirmButtonClick;
 	}
 
-	public void Show(bool _1)
+	public void Show(bool p1)
 	{
-		BelongTask.ShowWishSel(_1);
+		BelongTask.ShowWishSel(p1);
 	}
 
-	public void Show(ConfigDataCardPoolInfo _1, List<int> _1)
+	public void Show(ConfigDataCardPoolInfo p1, List<int> p2)
 	{
-		Show(_1: true);
-		m_selectUICtrl.Show(_1, _1);
+		Show(p1: true);
+		m_selectUICtrl.Show(p1, p2);
 	}
 
-	private void OnConfirmButtonClick(List<int> _1)
+	private void OnConfirmButtonClick(List<int> p1)
 	{
 		if (OnConfirmAction != null)
 		{
-			OnConfirmAction(_1);
+			OnConfirmAction(p1);
 		}
 	}
 }

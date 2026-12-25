@@ -52,56 +52,56 @@ public class MLActivityLevelDesUICtrl : UIControllerBase
 
 	public ProjectUPlayerContext PlayerContext => GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 
-	public void Show(ConfigDataUnrealSeaInfo _1, ConfigDataUnrealSeaSetting _1)
+	public void Show(ConfigDataUnrealSeaInfo p1, ConfigDataUnrealSeaSetting p2)
 	{
 		m_uiState.SetToUIStateExtra("Show");
 		m_itemPool.Deactive();
-		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(_1.ActivityID);
-		bool flag = false;
+		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(p2.ActivityID);
+		bool p3 = false;
 		if (activityInfo != null)
 		{
 			DateTime currServerTime = PlayerContext.GetCurrServerTime();
-			if (!activityInfo._0024VIe(currServerTime) || activityInfo._0024uIe(currServerTime))
+			if (!activityInfo._0024Kke(currServerTime) || activityInfo._0024jke(currServerTime))
 			{
-				flag = true;
+				p3 = true;
 			}
 		}
-		m_txtTitle.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		m_storyItemCtrl.SetActiveSafely(_1: false);
-		m_battleItemCtrl.SetActiveSafely(_1: false);
-		m_battleRepeatItemCtrl.SetActiveSafely(_1: false);
-		bool flag2 = false;
+		m_txtTitle.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		m_storyItemCtrl.SetActiveSafely(p2: false);
+		m_battleItemCtrl.SetActiveSafely(p2: false);
+		m_battleRepeatItemCtrl.SetActiveSafely(p2: false);
+		bool flag = false;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.BattleSectionId);
+		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(p1.BattleSectionId);
 		if (configDataUnrealSeaBattleSectionInfo != null)
 		{
 			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
 			if (configDataUnrealSeaLevelInfo != null)
 			{
-				flag2 = projectUPlayerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID);
-				m_storyItemCtrl.ShowItem(_1.ActivityID, configDataUnrealSeaBattleSectionInfo, configDataUnrealSeaLevelInfo, m_itemPool, flag);
+				flag = projectUPlayerContext.GamePlayer._0024qae(configDataUnrealSeaLevelInfo.ID);
+				m_storyItemCtrl.ShowItem(p2.ActivityID, configDataUnrealSeaBattleSectionInfo, configDataUnrealSeaLevelInfo, m_itemPool, p3);
 				ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo2 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaLevelInfo.Next);
 				if (configDataUnrealSeaLevelInfo2 != null)
 				{
 					if (configDataUnrealSeaLevelInfo2.LoopStage)
 					{
-						m_battleRepeatItemCtrl.ShowItem(configDataUnrealSeaLevelInfo2, _1.ActivityID, flag2, m_itemPool, flag);
+						m_battleRepeatItemCtrl.ShowItem(configDataUnrealSeaLevelInfo2, p2.ActivityID, flag, m_itemPool, p3);
 					}
 					else
 					{
-						m_battleItemCtrl.ShowItem(configDataUnrealSeaLevelInfo2, _1.ActivityID, flag2, m_itemPool, flag);
+						m_battleItemCtrl.ShowItem(configDataUnrealSeaLevelInfo2, p2.ActivityID, flag, m_itemPool, p3);
 						ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo3 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaLevelInfo2.Next);
 						if (configDataUnrealSeaLevelInfo3 != null && configDataUnrealSeaLevelInfo3.LoopStage)
 						{
-							m_battleRepeatItemCtrl.ShowItem(configDataUnrealSeaLevelInfo3, _1.ActivityID, PlayerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo2.ID), m_itemPool, flag);
+							m_battleRepeatItemCtrl.ShowItem(configDataUnrealSeaLevelInfo3, p2.ActivityID, PlayerContext.GamePlayer._0024qae(configDataUnrealSeaLevelInfo2.ID), m_itemPool, p3);
 						}
 					}
 				}
 			}
 		}
-		m_uiTxtState.SetToUIStateExtra(flag2 ? "Normal" : "None");
-		m_txtDesc.text = ConfigDataUtils._0024MGb(_1.ScenarioStrKey);
-		m_Cfg = _1;
+		m_uiTxtState.SetToUIStateExtra(flag ? "Normal" : "None");
+		m_txtDesc.text = ConfigDataUtils._0024Shb(p1.ScenarioStrKey);
+		m_Cfg = p1;
 	}
 
 	public void Hide()

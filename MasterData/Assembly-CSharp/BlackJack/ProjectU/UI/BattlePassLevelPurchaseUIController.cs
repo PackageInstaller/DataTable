@@ -68,84 +68,84 @@ public class BattlePassLevelPurchaseUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_slider.onValueChanged.AddListener(OnSliderValueChanged);
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_rewardContent);
-		PrefabControllerCreater.CreateAllControllers(gameObject);
-		m_itemPool.Setup(gameObject, m_rewardContent.gameObject);
-		gameObject.SetActiveSafely(_1: false);
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_rewardContent);
+		PrefabControllerCreater.CreateAllControllers(p);
+		m_itemPool.Setup(p, m_rewardContent.gameObject);
+		p.SetActiveSafely(p2: false);
 		SetButtonClickListener("m_buyButton", OnConfirmButtonClick);
 		SetButtonClickListener("m_plusButton", OnPlusButtonClick);
 		SetButtonClickListener("m_minusButton", OnMinusButtonClick);
 		m_currencyBar = GameObjectUtility.AddControllerToGameObject<StoreCurrencySlot>(m_currencyRoot);
 	}
 
-	public UIProcess GetShowOrHideUIProcess(bool _1, bool _1 = false)
+	public UIProcess GetShowOrHideUIProcess(bool p1, bool p2 = false)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtl, _1 ? "Show" : "Close", _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtl, p1 ? "Show" : "Close", p2));
 	}
 
-	public void UpdatePanel(int _1, int _1, List<ConfigDataBattlePassLevelInfo> _1, bool _1 = false)
+	public void UpdatePanel(int p1, int p2, List<ConfigDataBattlePassLevelInfo> p3, bool p4 = false)
 	{
-		m_battlePassLevelInfo = _1;
-		m_curLevel = _1;
+		m_battlePassLevelInfo = p3;
+		m_curLevel = p1;
 		m_curPurchaseLevel = m_curLevel + 1;
-		if (_1)
+		if (p4)
 		{
-			UpdateSlider(_1, m_curPurchaseLevel, _1);
+			UpdateSlider(p1, m_curPurchaseLevel, p2);
 		}
-		UpdateItemContent(_1, m_curPurchaseLevel);
+		UpdateItemContent(p1, m_curPurchaseLevel);
 		if (m_currencyBar != null)
 		{
 			m_currencyBar.ShowCurrency(CurrencyType.CurrencyType_Crystal);
 		}
 	}
 
-	private void UpdateSlider(int _1, int _1, int _1)
+	private void UpdateSlider(int p1, int p2, int p3)
 	{
-		m_slider.maxValue = _1;
-		m_slider.minValue = _1 + 1;
-		m_slider.value = _1;
-		if (_1 == _1)
+		m_slider.maxValue = p3;
+		m_slider.minValue = p1 + 1;
+		m_slider.value = p2;
+		if (p2 == p3)
 		{
-			m_slider.maxValue = (float)_1 + 0.5f;
+			m_slider.maxValue = (float)p3 + 0.5f;
 			m_slider.value = m_slider.maxValue;
 		}
 	}
 
-	private void UpdateItemContent(int _1, int _1)
+	private void UpdateItemContent(int p1, int p2)
 	{
-		GetRewardList((int)m_sliderValue, out var _2, out var _3);
+		GetRewardList((int)m_sliderValue, out var p3, out var p4);
 		m_itemPool.Deactive();
-		foreach (BagItem item in _2)
+		foreach (BagItem item in p3)
 		{
-			CommonItemIconUIController commonItemIconUIController = m_itemPool.Allocate(out var _4);
-			if (_4)
+			CommonItemIconUIController commonItemIconUIController = m_itemPool.Allocate(out var p5);
+			if (p5)
 			{
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}
 			commonItemIconUIController.SetItemInfo(item);
 		}
-		int num = Math.Max(0, _1 - _1);
-		int num2 = Math.Max(_1 + 1, _1);
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattlePassPurchaseLevelTip);
+		int num = Math.Max(0, p2 - p1);
+		int num2 = Math.Max(p1 + 1, p2);
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_BattlePassPurchaseLevelTip);
 		m_levelPreviewText.text = string.Format(format, num, num2);
-		m_currencyCountButton.text = _3.ToString();
+		m_currencyCountButton.text = p4.ToString();
 	}
 
-	private void GetRewardList(int _1, out List<BagItem> _1, out int _1)
+	private void GetRewardList(int p1, out List<BagItem> p2, out int p3)
 	{
 		int curBattlePassId = BattlePassUtil.GetCurBattlePassId();
-		_1 = new List<BagItem>();
+		p2 = new List<BagItem>();
 		List<ItemInfo> list = new List<ItemInfo>();
-		_1 = 0;
+		p3 = 0;
 		foreach (ConfigDataBattlePassLevelInfo item in m_battlePassLevelInfo)
 		{
-			if (item.Level > m_curLevel && item.Level <= _1)
+			if (item.Level > m_curLevel && item.Level <= p1)
 			{
-				list.AddRange(BattlePassUtil.GetLevelRewardItemList(curBattlePassId, item, _1: true));
+				list.AddRange(BattlePassUtil.GetLevelRewardItemList(curBattlePassId, item, p3: true));
 			}
-			if (item.Level >= m_curLevel && item.Level < _1)
+			if (item.Level >= m_curLevel && item.Level < p1)
 			{
-				_1 += item.Price;
+				p3 += item.Price;
 			}
 		}
 		Dictionary<int, BagItem> dictionary = new Dictionary<int, BagItem>();
@@ -158,24 +158,24 @@ public class BattlePassLevelPurchaseUIController : UIControllerBase
 				continue;
 			}
 			dictionary.Add(bagItem.m_itemId, bagItem);
-			_1.Add(bagItem);
+			p2.Add(bagItem);
 		}
-		_1.Sort(BattlePassUtil.RewardComparer);
+		p2.Sort(BattlePassUtil.RewardComparer);
 	}
 
-	private void OnSliderValueChanged(float _1)
+	private void OnSliderValueChanged(float p1)
 	{
-		if ((int)m_sliderValue == (int)_1)
+		if ((int)m_sliderValue == (int)p1)
 		{
-			m_sliderValue = _1;
+			m_sliderValue = p1;
 			return;
 		}
-		m_sliderValue = _1;
+		m_sliderValue = p1;
 		m_curPurchaseLevel = (int)m_sliderValue;
 		UpdateItemContent(m_curLevel, (int)m_sliderValue);
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		if (EventOnConfirmButtonClick != null)
 		{
@@ -183,7 +183,7 @@ public class BattlePassLevelPurchaseUIController : UIControllerBase
 		}
 	}
 
-	private void OnPlusButtonClick(UIControllerBase _1)
+	private void OnPlusButtonClick(UIControllerBase p1)
 	{
 		if (!(m_sliderValue >= m_slider.maxValue))
 		{
@@ -194,7 +194,7 @@ public class BattlePassLevelPurchaseUIController : UIControllerBase
 		}
 	}
 
-	private void OnMinusButtonClick(UIControllerBase _1)
+	private void OnMinusButtonClick(UIControllerBase p1)
 	{
 		if (!(m_sliderValue <= m_slider.minValue))
 		{

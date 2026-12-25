@@ -49,10 +49,10 @@ public class MissionDailyScoreItemUIController : UIControllerBase
 		if (m_items.Count == 0)
 		{
 			GameObject asset = AssetUtility.GetAsset<GameObject>(ConstDefine.m_rewardItemWithTagResPath);
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, m_itemDummy1);
-			m_items.Add(GameObjectUtility.AddControllerToGameObject<RewardItemWithTagUIController>(gameObject));
-			gameObject = GameObjectInstanteUtil.Instantiate(asset, m_itemDummy2);
-			m_items.Add(GameObjectUtility.AddControllerToGameObject<RewardItemWithTagUIController>(gameObject));
+			GameObject p = GameObjectInstanteUtil.Instantiate(asset, m_itemDummy1);
+			m_items.Add(GameObjectUtility.AddControllerToGameObject<RewardItemWithTagUIController>(p));
+			p = GameObjectInstanteUtil.Instantiate(asset, m_itemDummy2);
+			m_items.Add(GameObjectUtility.AddControllerToGameObject<RewardItemWithTagUIController>(p));
 			m_items.ForEach((RewardItemWithTagUIController rewardItemWithTagUIController) =>
 			{
 				rewardItemWithTagUIController.Init();
@@ -73,27 +73,27 @@ public class MissionDailyScoreItemUIController : UIControllerBase
 		m_clickBtn.OnClick.AddListener(OnGetRewardBtnClick);
 	}
 
-	public void UpdateView(int _1, int _1, int _1, int _1 = -1)
+	public void UpdateView(int p1, int p2, int p3, int p4 = -1)
 	{
-		m_startScore = _1;
-		m_targetScore = _1;
+		m_startScore = p1;
+		m_targetScore = p2;
 		m_scoreText.text = m_targetScore.ToString();
-		FillDropItemInfo(_1, _1);
+		FillDropItemInfo(p3, p4);
 	}
 
-	public void UpdateLightState(bool _1 = true, float _1 = 1f)
+	public void UpdateLightState(bool p1 = true, float p2 = 1f)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		int num = projectUPlayerContext.GamePlayer._0024gyd();
-		bool flag = projectUPlayerContext.GamePlayer._0024Gyd(m_targetScore);
+		int num = projectUPlayerContext.GamePlayer._0024izd();
+		bool flag = projectUPlayerContext.GamePlayer._0024Izd(m_targetScore);
 		bool flag2 = num >= m_targetScore;
 		string text = "Normal";
-		if (_1)
+		if (p1)
 		{
-			_1 = ((flag | flag2) ? 1f : ((m_startScore > num) ? 0f : ((float)(num - m_startScore) * 1f / (float)(m_targetScore - m_startScore))));
+			p2 = ((flag | flag2) ? 1f : ((m_startScore > num) ? 0f : ((float)(num - m_startScore) * 1f / (float)(m_targetScore - m_startScore))));
 			if (flag)
 			{
 				text = "Gotten";
@@ -103,7 +103,7 @@ public class MissionDailyScoreItemUIController : UIControllerBase
 				text = ((!flag2) ? "Normal" : "Canget");
 			}
 		}
-		else if (_1 < 0.999f)
+		else if (p2 < 0.999f)
 		{
 			text = "Normal";
 		}
@@ -115,7 +115,7 @@ public class MissionDailyScoreItemUIController : UIControllerBase
 		{
 			text = (flag2 ? "Canget" : "Normal");
 		}
-		m_light.fillAmount = _1;
+		m_light.fillAmount = p2;
 		m_stateCtrl.SetToUIStateExtra(text);
 		m_redMark.SetActiveSafely(text == "Canget");
 		for (int i = 0; i < m_items.Count; i++)
@@ -135,32 +135,32 @@ public class MissionDailyScoreItemUIController : UIControllerBase
 		}
 	}
 
-	protected virtual void FillDropItemInfo(int _1, int _1 = -1)
+	protected virtual void FillDropItemInfo(int p1, int p2 = -1)
 	{
 		int i = 0;
-		List<BagItem> _2;
-		if (_1 > 0)
+		List<BagItem> p3;
+		if (p2 > 0)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out _2);
-			foreach (BagItem item in _2)
+			CommonLogicUtil.ConvertDropIdToBagItemBase(p2, out p3);
+			foreach (BagItem item in p3)
 			{
 				if (m_items.Count > i)
 				{
-					m_items.get_Item(i).SetActiveSafely(_1: true);
+					m_items.get_Item(i).SetActiveSafely(p2: true);
 					m_items.get_Item(i).SetItemInfo(item);
 					m_items.get_Item(i).SetRewardState(RewardItemWithTagUIController.ERewardState.None);
 					i++;
 				}
 			}
 		}
-		else if (_1 > 0)
+		else if (p1 > 0)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out _2);
-			foreach (BagItem item2 in _2)
+			CommonLogicUtil.ConvertDropIdToBagItemBase(p1, out p3);
+			foreach (BagItem item2 in p3)
 			{
 				if (m_items.Count > i)
 				{
-					m_items.get_Item(i).SetActiveSafely(_1: true);
+					m_items.get_Item(i).SetActiveSafely(p2: true);
 					m_items.get_Item(i).SetItemInfo(item2);
 					m_items.get_Item(i).SetRewardState(RewardItemWithTagUIController.ERewardState.None);
 					i++;
@@ -169,7 +169,7 @@ public class MissionDailyScoreItemUIController : UIControllerBase
 		}
 		for (; i < m_items.Count; i++)
 		{
-			m_items.get_Item(i).SetActiveSafely(_1: false);
+			m_items.get_Item(i).SetActiveSafely(p2: false);
 			m_items.get_Item(i).SetRewardState(RewardItemWithTagUIController.ERewardState.None);
 		}
 	}

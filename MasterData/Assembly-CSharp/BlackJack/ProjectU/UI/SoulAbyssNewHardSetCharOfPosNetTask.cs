@@ -8,11 +8,11 @@ public class SoulAbyssNewHardSetCharOfPosNetTask : NetWorkTaskBase
 
 	private int m_charId;
 
-	public SoulAbyssNewHardSetCharOfPosNetTask(int _1, int _1, int _1)
+	public SoulAbyssNewHardSetCharOfPosNetTask(int p1, int p2, int p3)
 	{
-		m_round = _1;
-		m_posId = _1;
-		m_charId = _1;
+		m_round = p1;
+		m_posId = p2;
+		m_charId = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class SoulAbyssNewHardSetCharOfPosNetTask : NetWorkTaskBase
 		m_playerContext.EventOnAbysslChallengeNewHardSetCharOfPosAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			TipWindowUITask.ShowTipWindow(Result, TipWindowUITask.TipType.Normal);

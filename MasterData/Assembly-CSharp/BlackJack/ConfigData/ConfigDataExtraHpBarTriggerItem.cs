@@ -117,7 +117,7 @@ public sealed class ConfigDataExtraHpBarTriggerItem : IMessage<ConfigDataExtraHp
 		}
 	}
 
-	public string DisplayInfo => ConfigDataUtils._0024MGb(DisplayInfoStrKey);
+	public string DisplayInfo => ConfigDataUtils._0024Shb(DisplayInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataExtraHpBarTriggerItem()
@@ -125,16 +125,16 @@ public sealed class ConfigDataExtraHpBarTriggerItem : IMessage<ConfigDataExtraHp
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataExtraHpBarTriggerItem(ConfigDataExtraHpBarTriggerItem _1)
+	public ConfigDataExtraHpBarTriggerItem(ConfigDataExtraHpBarTriggerItem p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		HpPercent_ = _1.HpPercent_;
-		TriggerSceneActionGroupId_ = _1.TriggerSceneActionGroupId_.Clone();
-		Icon_ = _1.Icon_;
-		LoopEffect_ = _1.LoopEffect_;
-		DisplayInfoStrKey_ = _1.DisplayInfoStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		HpPercent_ = p1.HpPercent_;
+		TriggerSceneActionGroupId_ = p1.TriggerSceneActionGroupId_.Clone();
+		Icon_ = p1.Icon_;
+		LoopEffect_ = p1.LoopEffect_;
+		DisplayInfoStrKey_ = p1.DisplayInfoStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -144,47 +144,47 @@ public sealed class ConfigDataExtraHpBarTriggerItem : IMessage<ConfigDataExtraHp
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataExtraHpBarTriggerItem);
+		return Equals(p1 as ConfigDataExtraHpBarTriggerItem);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataExtraHpBarTriggerItem _1)
+	public bool Equals(ConfigDataExtraHpBarTriggerItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (HpPercent != _1.HpPercent)
+		if (HpPercent != p1.HpPercent)
 		{
 			return false;
 		}
-		if (!TriggerSceneActionGroupId_.Equals(_1.TriggerSceneActionGroupId_))
+		if (!TriggerSceneActionGroupId_.Equals(p1.TriggerSceneActionGroupId_))
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (LoopEffect != _1.LoopEffect)
+		if (LoopEffect != p1.LoopEffect)
 		{
 			return false;
 		}
-		if (DisplayInfoStrKey != _1.DisplayInfoStrKey)
+		if (DisplayInfoStrKey != p1.DisplayInfoStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -226,37 +226,37 @@ public sealed class ConfigDataExtraHpBarTriggerItem : IMessage<ConfigDataExtraHp
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (HpPercent != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(HpPercent);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(HpPercent);
 		}
-		TriggerSceneActionGroupId_.WriteTo(_1, _repeated_TriggerSceneActionGroupId_codec);
+		TriggerSceneActionGroupId_.WriteTo(p1, _repeated_TriggerSceneActionGroupId_codec);
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(42);
+			p1.WriteString(Icon);
 		}
 		if (LoopEffect.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(LoopEffect);
+			p1.WriteRawTag(50);
+			p1.WriteString(LoopEffect);
 		}
 		if (DisplayInfoStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(DisplayInfoStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(DisplayInfoStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -293,24 +293,24 @@ public sealed class ConfigDataExtraHpBarTriggerItem : IMessage<ConfigDataExtraHp
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataExtraHpBarTriggerItem _1)
+	public void MergeFrom(ConfigDataExtraHpBarTriggerItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.HpPercent != 0)
+		if (p1.HpPercent != 0)
 		{
-			HpPercent = _1.HpPercent;
+			HpPercent = p1.HpPercent;
 		}
 		if (TriggerSceneActionGroupId_ == CommonFields.DefaultInts)
 		{
 			TriggerSceneActionGroupId_ = CommonFields.TempInts;
-			TriggerSceneActionGroupId_.Add(_1.TriggerSceneActionGroupId_);
+			TriggerSceneActionGroupId_.Add(p1.TriggerSceneActionGroupId_);
 			if (TriggerSceneActionGroupId_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -322,46 +322,46 @@ public sealed class ConfigDataExtraHpBarTriggerItem : IMessage<ConfigDataExtraHp
 		}
 		else
 		{
-			TriggerSceneActionGroupId_.Add(_1.TriggerSceneActionGroupId_);
+			TriggerSceneActionGroupId_.Add(p1.TriggerSceneActionGroupId_);
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.LoopEffect.Length != 0)
+		if (p1.LoopEffect.Length != 0)
 		{
-			LoopEffect = _1.LoopEffect;
+			LoopEffect = p1.LoopEffect;
 		}
-		if (_1.DisplayInfoStrKey.Length != 0)
+		if (p1.DisplayInfoStrKey.Length != 0)
 		{
-			DisplayInfoStrKey = _1.DisplayInfoStrKey;
+			DisplayInfoStrKey = p1.DisplayInfoStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				HpPercent = _1.ReadInt32();
+				HpPercent = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (TriggerSceneActionGroupId_ == CommonFields.DefaultInts)
 				{
 					TriggerSceneActionGroupId_ = CommonFields.TempInts;
-					TriggerSceneActionGroupId_.AddEntriesFrom(_1, _repeated_TriggerSceneActionGroupId_codec);
+					TriggerSceneActionGroupId_.AddEntriesFrom(p1, _repeated_TriggerSceneActionGroupId_codec);
 					if (TriggerSceneActionGroupId_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -373,17 +373,17 @@ public sealed class ConfigDataExtraHpBarTriggerItem : IMessage<ConfigDataExtraHp
 				}
 				else
 				{
-					TriggerSceneActionGroupId_.AddEntriesFrom(_1, _repeated_TriggerSceneActionGroupId_codec);
+					TriggerSceneActionGroupId_.AddEntriesFrom(p1, _repeated_TriggerSceneActionGroupId_codec);
 				}
 				break;
 			case 42u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				LoopEffect = string.Intern(_1.ReadString());
+				LoopEffect = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				DisplayInfoStrKey = string.Intern(_1.ReadString());
+				DisplayInfoStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -32,13 +32,13 @@ public class BotGameMissionIconItemUIController : UIControllerBase
 		m_missionItemBtn.AddClickListener(OnMissionItemBtnClick);
 	}
 
-	public void FillInfo(int _1, BotGameMissionIconState _1 = BotGameMissionIconState.Normal)
+	public void FillInfo(int p1, BotGameMissionIconState p2 = BotGameMissionIconState.Normal)
 	{
-		m_missionId = _1;
-		ConfigDataBotGameMissionInfo configDataBotGameMissionInfo = ConfigDataLoader.Instance.GetConfigDataBotGameMissionInfo(_1);
+		m_missionId = p1;
+		ConfigDataBotGameMissionInfo configDataBotGameMissionInfo = ConfigDataLoader.Instance.GetConfigDataBotGameMissionInfo(p1);
 		if (configDataBotGameMissionInfo != null)
 		{
-			m_iconState.SetToUIStateExtra(_1.ToString());
+			m_iconState.SetToUIStateExtra(p2.ToString());
 			m_missionName.SetTextSafely(configDataBotGameMissionInfo.MissionTitle);
 			if (!string.IsNullOrEmpty(configDataBotGameMissionInfo.Icon))
 			{

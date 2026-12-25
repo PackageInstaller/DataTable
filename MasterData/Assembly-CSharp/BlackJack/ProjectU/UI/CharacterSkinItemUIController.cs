@@ -54,41 +54,41 @@ public class CharacterSkinItemUIController : ScrollItemBaseUIController
 
 	public event Action<CharacterSkinItemUIController> EventOnWatchClick;
 
-	public void ShowItem(CharacterSkinUIController.CharacterSkinItemInfo _1, bool _1, bool _1, bool _1 = false, bool _1 = true, bool _1 = false, ConfigDataCharacterSkinInfo _1 = null)
+	public void ShowItem(CharacterSkinUIController.CharacterSkinItemInfo p1, bool p2, bool p3, bool p4 = false, bool p5 = true, bool p6 = false, ConfigDataCharacterSkinInfo p7 = null)
 	{
-		SkinItemInfo = _1;
-		m_skinConf = _1 ?? _1.m_skinConf;
-		IsPutOn = _1;
-		IsGet = _1;
-		ShowHave = _1;
-		SetItemInternal(m_skinConf, _1, _1, _1);
+		SkinItemInfo = p1;
+		m_skinConf = p7 ?? p1.m_skinConf;
+		IsPutOn = p3;
+		IsGet = p2;
+		ShowHave = p4;
+		SetItemInternal(m_skinConf, p2, p5, p6);
 		UpdateItemState();
 	}
 
-	public void ShowGiftItem(ConfigDataCharacterSkinInfo _1, bool _1, bool _1)
+	public void ShowGiftItem(ConfigDataCharacterSkinInfo p1, bool p2, bool p3)
 	{
-		m_skinConf = _1;
-		IsPutOn = _1;
-		IsGet = _1;
-		SetItemInternal(_1, _1);
-		UpdateGiftState(_1, _1);
+		m_skinConf = p1;
+		IsPutOn = p3;
+		IsGet = p2;
+		SetItemInternal(p1, p2);
+		UpdateGiftState(p2, p3);
 	}
 
-	public void SetForbidden(bool _1)
+	public void SetForbidden(bool p1)
 	{
-		m_headCtrl.SetForbidden(_1);
+		m_headCtrl.SetForbidden(p1);
 	}
 
-	public void UpdatePutOn(bool _1)
+	public void UpdatePutOn(bool p1)
 	{
-		IsPutOn = _1;
+		IsPutOn = p1;
 		UpdateItemState();
 	}
 
-	private void SetItemInternal(ConfigDataCharacterSkinInfo _1, bool _1, bool _1 = true, bool _1 = false)
+	private void SetItemInternal(ConfigDataCharacterSkinInfo p1, bool p2, bool p3 = true, bool p4 = false)
 	{
 		GameObjectUtility.DestroyChildren(m_skinItemDummy.gameObject);
-		string headResPath = _1.HeadResPath;
+		string headResPath = p1.HeadResPath;
 		if (string.IsNullOrEmpty(headResPath))
 		{
 			return;
@@ -96,17 +96,17 @@ public class CharacterSkinItemUIController : ScrollItemBaseUIController
 		GameObject asset = AssetUtility.GetAsset<GameObject>(headResPath);
 		if (!(asset == null))
 		{
-			GameObject gameObject = GameObjectUtility.CloneGameObject(asset, m_skinItemDummy.transform);
-			m_headCtrl = GameObjectUtility.AddControllerToGameObject<CharacterSkinItemHeadUIController>(gameObject);
+			GameObject p5 = GameObjectUtility.CloneGameObject(asset, m_skinItemDummy.transform);
+			m_headCtrl = GameObjectUtility.AddControllerToGameObject<CharacterSkinItemHeadUIController>(p5);
 			if ((bool)m_headCtrl)
 			{
-				m_headCtrl.ShowItem(_1, _1, _1 & _1);
+				m_headCtrl.ShowItem(p1, p3, p2 & p4);
 			}
-			m_watchButton.SetActiveSafely(_1: false);
-			m_nameImage.SetActiveSafely(!string.IsNullOrEmpty(_1.PeakLabelImage));
-			if (!string.IsNullOrEmpty(_1.PeakLabelImage))
+			m_watchButton.SetActiveSafely(p2: false);
+			m_nameImage.SetActiveSafely(!string.IsNullOrEmpty(p1.PeakLabelImage));
+			if (!string.IsNullOrEmpty(p1.PeakLabelImage))
 			{
-				m_nameImage.sprite = AssetUtility.GetAsset<Sprite>(_1.PeakLabelImage);
+				m_nameImage.sprite = AssetUtility.GetAsset<Sprite>(p1.PeakLabelImage);
 			}
 		}
 	}
@@ -129,12 +129,12 @@ public class CharacterSkinItemUIController : ScrollItemBaseUIController
 		m_stateCtrl.SetToUIStateExtra(text);
 	}
 
-	private void UpdateGiftState(bool _1, bool _1)
+	private void UpdateGiftState(bool p1, bool p2)
 	{
 		string text = "Normal";
-		text = ((!(IsPutOn | _1)) ? "Normal" : "Got");
+		text = ((!(IsPutOn | p1)) ? "Normal" : "Got");
 		m_stateCtrl.SetToUIStateExtra(text);
-		m_watchButton.SetActiveSafely(_1: true);
+		m_watchButton.SetActiveSafely(p2: true);
 	}
 
 	public void SetAllSelectFalse()
@@ -146,21 +146,21 @@ public class CharacterSkinItemUIController : ScrollItemBaseUIController
 		}
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		IsSelect = _1;
+		IsSelect = p1;
 		if ((bool)m_headCtrl)
 		{
-			m_headCtrl.SetSelect(_1);
+			m_headCtrl.SetSelect(p1);
 		}
 	}
 
-	public void SetSelect2(bool _1)
+	public void SetSelect2(bool p1)
 	{
-		IsSelect = _1;
+		IsSelect = p1;
 		if ((bool)m_headCtrl)
 		{
-			m_headCtrl.SetSelect2(_1);
+			m_headCtrl.SetSelect2(p1);
 		}
 	}
 

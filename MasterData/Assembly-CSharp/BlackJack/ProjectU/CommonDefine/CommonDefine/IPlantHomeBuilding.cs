@@ -5,33 +5,33 @@ namespace BlackJack.ProjectU.CommonDefine.CommonDefine;
 
 public interface IPlantHomeBuilding : IHomeBuilding
 {
-	void InitPlantsData(List<PlantInfo> _1);
+	void InitPlantsData(List<PlantInfo> p1);
 
 	List<int> GetUnlockSeedIds();
 
-	bool IsLandUnlock(int _1);
+	bool IsLandUnlock(int p1);
 
-	LandStateType GetLandState(int _1, DateTime _1);
+	LandStateType GetLandState(int p1, DateTime p2);
 
 	IEnumerable<PlantInfo> GetPlants();
 
-	PlantInfo GetPlant(int _1);
+	PlantInfo GetPlant(int p1);
 
-	void AddPlantInfo(PlantInfo _1);
+	void AddPlantInfo(PlantInfo p1);
 
-	void RemovePlant(int _1);
+	void RemovePlant(int p1);
 
 	List<PlantSeedEventInfo> GetSeedEventInfos();
 
-	PlantSeedEventInfo GetCurrTimeSeedEvent(int _1, DateTime _1);
+	PlantSeedEventInfo GetCurrTimeSeedEvent(int p1, DateTime p2);
 
-	void AddSeedEvent(IEnumerable<PlantSeedEventInfo> _1);
+	void AddSeedEvent(IEnumerable<PlantSeedEventInfo> p1);
 
-	PlantSeedEventInfo GetSeedEvent(int _1, int _1);
+	PlantSeedEventInfo GetSeedEvent(int p1, int p2);
 
-	void SetSeedEventComplete(int _1, int _1);
+	void SetSeedEventComplete(int p1, int p2);
 
-	void RemoveSeedEvent(int _1);
+	void RemoveSeedEvent(int p1);
 
 	int GetUnlockLandCount();
 }

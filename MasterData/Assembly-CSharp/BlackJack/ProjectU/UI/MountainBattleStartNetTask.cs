@@ -13,9 +13,9 @@ public class MountainBattleStartNetTask : ProjectUNetWorkTansactionTask
 
 	public BattleBeginInfo info => m_info;
 
-	public MountainBattleStartNetTask(int _1)
+	public MountainBattleStartNetTask(int p1)
 	{
-		m_useItemId = _1;
+		m_useItemId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -46,11 +46,11 @@ public class MountainBattleStartNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnMountainBattleStart(int _1, int _1, BattleBeginInfo _1)
+	private void OnMountainBattleStart(int p1, int p2, BattleBeginInfo p3)
 	{
-		m_result = _1;
-		m_useItemId = _1;
-		m_info = _1;
+		m_result = p1;
+		m_useItemId = p2;
+		m_info = p3;
 		OnTransactionComplete();
 	}
 }

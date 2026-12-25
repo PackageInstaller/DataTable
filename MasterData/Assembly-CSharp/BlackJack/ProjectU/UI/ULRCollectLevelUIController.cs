@@ -57,40 +57,40 @@ public class ULRCollectLevelUIController : UIControllerBase
 		m_currencyCtrl = GameObjectUtility.AddControllerToGameObject<CommonCurrencyItemsUIController>(m_currencyRoot);
 		GameObjectUtility.AddControllerToGameObject<ULRCollectCatalogueUICtrl>(m_catalogueObj);
 		m_cataloguePool.Setup(m_catalogueObj, m_catalogueListRoot.gameObject);
-		m_catalogueObj.SetActiveSafely(_1: false);
+		m_catalogueObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void InitPanel(int _1, int _1, int _1, ILBOperationalActivityBase _1)
+	public void InitPanel(int p1, int p2, int p3, ILBOperationalActivityBase p4)
 	{
 		m_currencyCtrl.Init(0, null);
-		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
+		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(p2);
 		m_cataloguePool.Deactive();
 		m_catalogueList.Clear();
 		for (int i = configDataUnrealSeaSetting.StartID; i <= configDataUnrealSeaSetting.EndID; i++)
 		{
 			if (ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(i) != null)
 			{
-				bool _2 = false;
-				ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl = m_cataloguePool.Allocate(out _2);
-				if (_2)
+				bool p5 = false;
+				ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl = m_cataloguePool.Allocate(out p5);
+				if (p5)
 				{
-					uLRCollectCatalogueUICtrl.Init(_1: true);
+					uLRCollectCatalogueUICtrl.Init(p1: true);
 					uLRCollectCatalogueUICtrl.EventOnCatalogueClick += OnCatalogueItemClick;
 					uLRCollectCatalogueUICtrl.EventOnLevelItemClick += OnLevelItemClick;
 				}
-				uLRCollectCatalogueUICtrl.UpdateItem(_1._0024pIe(), _1, i);
+				uLRCollectCatalogueUICtrl.UpdateItem(p4._0024eke(), p1, i);
 				m_catalogueList.Add(uLRCollectCatalogueUICtrl);
 			}
 		}
-		ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl2 = m_catalogueList.Find((ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl3) => uLRCollectCatalogueUICtrl3.CatalogueId == _1);
+		ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl2 = m_catalogueList.Find((ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl3) => uLRCollectCatalogueUICtrl3.CatalogueId == p3);
 		if (uLRCollectCatalogueUICtrl2 != null)
 		{
-			uLRCollectCatalogueUICtrl2.ShowOrHideLevelList(true, true);
+			uLRCollectCatalogueUICtrl2.ShowOrHideLevelList(p1: true, p2: true);
 			float x = GetTargetPosX(uLRCollectCatalogueUICtrl2.CatalogueId) * -1f;
 			Vector2 anchoredPosition = m_catalogueListRoot.anchoredPosition;
 			anchoredPosition.x = x;
@@ -102,9 +102,9 @@ public class ULRCollectLevelUIController : UIControllerBase
 			anchoredPosition2.x = 0f;
 			m_catalogueListRoot.anchoredPosition = anchoredPosition2;
 		}
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
-		m_activityTimeText.SetTextSafely($"{_1._0024RIe().ToString(text)}-{_1._0024sIe().ToString(text)}");
-		m_rewardTimeText.SetTextSafely($"{_1._0024rIe().ToString(text)}-{_1._0024SIe().ToString(text)}");
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
+		m_activityTimeText.SetTextSafely($"{p4._0024Gke().ToString(text)}-{p4._0024hke().ToString(text)}");
+		m_rewardTimeText.SetTextSafely($"{p4._0024gke().ToString(text)}-{p4._0024Hke().ToString(text)}");
 	}
 
 	public void HideCatalogueList()
@@ -123,35 +123,35 @@ public class ULRCollectLevelUIController : UIControllerBase
 		}
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
 		foreach (ULRCollectCatalogueUICtrl catalogue in m_catalogueList)
 		{
 			catalogue.RefreshItem();
-			if (_1 == catalogue.CatalogueId)
+			if (p1 == catalogue.CatalogueId)
 			{
 				catalogue.UpdateLevelList();
-				catalogue.ShowOrHideLevelList(true, false);
+				catalogue.ShowOrHideLevelList(p1: true, p2: false);
 			}
 			else
 			{
-				catalogue.ShowOrHideLevelList(false, false);
+				catalogue.ShowOrHideLevelList(p1: false, p2: false);
 			}
 		}
 		m_currencyCtrl.Refresh();
 	}
 
-	public void UpdateRedPoint(bool _1)
+	public void UpdateRedPoint(bool p1)
 	{
 		foreach (ULRCollectCatalogueUICtrl catalogue in m_catalogueList)
 		{
-			catalogue.UpdateRedPoint(_1);
+			catalogue.UpdateRedPoint(p1);
 		}
 	}
 
-	public UIProcess GetCatalogueItemShowOrCloseUIProcess(int _1)
+	public UIProcess GetCatalogueItemShowOrCloseUIProcess(int p1)
 	{
-		ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl = m_catalogueList.Find((ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl2) => uLRCollectCatalogueUICtrl2.CatalogueId == _1);
+		ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl = m_catalogueList.Find((ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl2) => uLRCollectCatalogueUICtrl2.CatalogueId == p1);
 		if (uLRCollectCatalogueUICtrl == null)
 		{
 			return null;
@@ -160,26 +160,26 @@ public class ULRCollectLevelUIController : UIControllerBase
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(uLRCollectCatalogueUICtrl.m_stateCtrl, flag ? "Show" : "Close"));
 	}
 
-	public ULRCollectCatalogueUICtrl GetSelectCatalogueItem(int _1)
+	public ULRCollectCatalogueUICtrl GetSelectCatalogueItem(int p1)
 	{
-		return m_catalogueList.Find((ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl) => uLRCollectCatalogueUICtrl.CatalogueId == _1);
+		return m_catalogueList.Find((ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl) => uLRCollectCatalogueUICtrl.CatalogueId == p1);
 	}
 
-	public void SetCatalogueItemToCenter(int _1, Action _1)
+	public void SetCatalogueItemToCenter(int p1, Action p2)
 	{
-		StartCoroutine(DoSetCatalogueItemToCenter(_1, _1));
+		StartCoroutine(DoSetCatalogueItemToCenter(p1, p2));
 	}
 
-	private IEnumerator DoSetCatalogueItemToCenter(int _1, Action _1)
+	private IEnumerator DoSetCatalogueItemToCenter(int p1, Action p2)
 	{
-		if (m_catalogueList.Find((ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl) => uLRCollectCatalogueUICtrl.CatalogueId == _1) == null)
+		if (m_catalogueList.Find((ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl) => uLRCollectCatalogueUICtrl.CatalogueId == p1) == null)
 		{
 			yield break;
 		}
-		float targetPosx = GetTargetPosX(_1) * -1f;
+		float targetPosx = GetTargetPosX(p1) * -1f;
 		if (Mathf.Approximately(m_catalogueListRoot.anchoredPosition.x, targetPosx))
 		{
-			_1?.Invoke();
+			p2?.Invoke();
 			yield break;
 		}
 		float startPosX = m_catalogueListRoot.anchoredPosition.x;
@@ -198,12 +198,12 @@ public class ULRCollectLevelUIController : UIControllerBase
 		Vector2 anchoredPosition2 = m_catalogueListRoot.anchoredPosition;
 		anchoredPosition2.x = targetPosx;
 		m_catalogueListRoot.anchoredPosition = anchoredPosition2;
-		_1?.Invoke();
+		p2?.Invoke();
 	}
 
-	private float GetTargetPosX(int _1)
+	private float GetTargetPosX(int p1)
 	{
-		ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl = m_catalogueList.Find((ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl2) => uLRCollectCatalogueUICtrl2.CatalogueId == _1);
+		ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl = m_catalogueList.Find((ULRCollectCatalogueUICtrl uLRCollectCatalogueUICtrl2) => uLRCollectCatalogueUICtrl2.CatalogueId == p1);
 		if (uLRCollectCatalogueUICtrl == null)
 		{
 			return 0f;
@@ -218,19 +218,19 @@ public class ULRCollectLevelUIController : UIControllerBase
 		return num2;
 	}
 
-	private void OnCatalogueItemClick(int _1)
+	private void OnCatalogueItemClick(int p1)
 	{
 		if (EventOnCatalogueClick != null)
 		{
-			EventOnCatalogueClick(_1);
+			EventOnCatalogueClick(p1);
 		}
 	}
 
-	private void OnLevelItemClick(bool _1, int _1, int _1, int _1)
+	private void OnLevelItemClick(bool p1, int p2, int p3, int p4)
 	{
 		if (EventOnLevelItemClick != null)
 		{
-			EventOnLevelItemClick(_1, _1, _1, _1);
+			EventOnLevelItemClick(p1, p2, p3, p4);
 		}
 	}
 }

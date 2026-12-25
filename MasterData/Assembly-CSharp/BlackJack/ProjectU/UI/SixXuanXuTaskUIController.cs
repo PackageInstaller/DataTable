@@ -67,9 +67,9 @@ public class SixXuanXuTaskUIController : UIControllerBase
 
 	public event Action<int> EventOnGetRewardButtonClick;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -93,51 +93,51 @@ public class SixXuanXuTaskUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateTabView(ConfigDataSixXuanXuEntryInfo _1)
+	public void UpdateTabView(ConfigDataSixXuanXuEntryInfo p1)
 	{
-		m_toggleGroupRoot.SetActiveSafely(_1: false);
-		m_toggleGrayGroupRoot.SetActiveSafely(_1: false);
-		m_limitedRedPoint.SetActiveSafely(_1: false);
-		m_permanentRedPoint.SetActiveSafely(_1: false);
-		m_limitTimeRoot.SetActiveSafely(_1: false);
-		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(_1.ActivityId);
+		m_toggleGroupRoot.SetActiveSafely(p2: false);
+		m_toggleGrayGroupRoot.SetActiveSafely(p2: false);
+		m_limitedRedPoint.SetActiveSafely(p2: false);
+		m_permanentRedPoint.SetActiveSafely(p2: false);
+		m_limitTimeRoot.SetActiveSafely(p2: false);
+		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(p1.ActivityId);
 		if (activityInfo != null)
 		{
-			m_limitTimeRoot.SetActiveSafely(_1: true);
-			TimeSpan timeSpan = activityInfo._0024SIe() - GameStaticVar.playerContext.GetCurrServerTime();
-			string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OperationalActivityRemainTime), UIUtility.TimeSpanToString3(timeSpan, "0"));
-			m_limitTimeText.SetTextSafely(text);
+			m_limitTimeRoot.SetActiveSafely(p2: true);
+			TimeSpan p2 = activityInfo._0024Hke() - GameStaticVar.playerContext.GetCurrServerTime();
+			string p3 = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OperationalActivityRemainTime), UIUtility.TimeSpanToString3(p2, "0"));
+			m_limitTimeText.SetTextSafely(p3);
 		}
 	}
 
-	public void UpdateMissionList(List<ILBGamePlayerProcessingMissionBase> _1, List<ConfigDataMissionInfo> _1, bool _1)
+	public void UpdateMissionList(List<ILBGamePlayerProcessingMissionBase> p1, List<ConfigDataMissionInfo> p2, bool p3)
 	{
-		m_processingMissionList = _1 ?? m_emptyProcessingMissionList;
-		m_completedMissionList = _1 ?? m_emptyCompletedMissionList;
+		m_processingMissionList = p1 ?? m_emptyProcessingMissionList;
+		m_completedMissionList = p2 ?? m_emptyCompletedMissionList;
 		int totalCount = m_processingMissionList.Count + m_completedMissionList.Count;
 		m_scrollRect.totalCount = totalCount;
-		m_scrollRect.RefillCells((!_1) ? m_scrollRect.StartItemIndex : 0, _1);
+		m_scrollRect.RefillCells((!p3) ? m_scrollRect.StartItemIndex : 0, p3);
 	}
 
 	private void InitMissionItemPool()
 	{
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
-		m_easyObjectPool.poolInfo[0].prefab.SetActiveSafely(_1: false);
+		m_easyObjectPool.poolInfo[0].prefab.SetActiveSafely(p2: false);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(_1);
-		CommonActivityAchievementItemUIController commonActivityAchievementItemUIController = GameObjectUtility.AddControllerToGameObject<CommonActivityAchievementItemUIController>(_1);
-		commonActivityAchievementItemUIController.Init(_1: false);
+		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(p2);
+		CommonActivityAchievementItemUIController commonActivityAchievementItemUIController = GameObjectUtility.AddControllerToGameObject<CommonActivityAchievementItemUIController>(p2);
+		commonActivityAchievementItemUIController.Init(p1: false);
 		commonActivityAchievementItemUIController.RegisterItemGetRewardEvent(OnGetRewardButtonClick);
 		commonActivityAchievementItemUIController.RegisterItemNeedFillEvent(OnMissionItemFill);
 	}
 
-	private void OnMissionItemFill(UIControllerBase _1)
+	private void OnMissionItemFill(UIControllerBase p1)
 	{
-		CommonActivityAchievementItemUIController commonActivityAchievementItemUIController = _1 as CommonActivityAchievementItemUIController;
+		CommonActivityAchievementItemUIController commonActivityAchievementItemUIController = p1 as CommonActivityAchievementItemUIController;
 		if (commonActivityAchievementItemUIController == null)
 		{
 			return;
@@ -156,33 +156,33 @@ public class SixXuanXuTaskUIController : UIControllerBase
 		}
 	}
 
-	private void SetToggleOn(ToggleEx _1, bool _1)
+	private void SetToggleOn(ToggleEx p1, bool p2)
 	{
-		_1.SetIsOn(_1);
-		_1.isOn = _1;
+		p1.SetIsOn(p2);
+		p1.isOn = p2;
 	}
 
-	private void OnLimitedToggleValueChanged(bool _1)
+	private void OnLimitedToggleValueChanged(bool p1)
 	{
-		if (!m_isUpdatingToggle && _1 && EventOnTabChanged != null)
+		if (!m_isUpdatingToggle && p1 && EventOnTabChanged != null)
 		{
 			EventOnTabChanged(SixXuanXuTaskTabType.Limited);
 		}
 	}
 
-	private void OnPermanentToggleValueChanged(bool _1)
+	private void OnPermanentToggleValueChanged(bool p1)
 	{
-		if (!m_isUpdatingToggle && _1 && EventOnTabChanged != null)
+		if (!m_isUpdatingToggle && p1 && EventOnTabChanged != null)
 		{
 			EventOnTabChanged(SixXuanXuTaskTabType.Permanent);
 		}
 	}
 
-	private void OnGetRewardButtonClick(int _1)
+	private void OnGetRewardButtonClick(int p1)
 	{
 		if (EventOnGetRewardButtonClick != null)
 		{
-			EventOnGetRewardButtonClick(_1);
+			EventOnGetRewardButtonClick(p1);
 		}
 	}
 }

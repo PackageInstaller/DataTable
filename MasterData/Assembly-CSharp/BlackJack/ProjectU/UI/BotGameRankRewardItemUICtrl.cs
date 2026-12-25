@@ -37,7 +37,7 @@ public class BotGameRankRewardItemUICtrl : UIControllerBase
 		for (int i = 0; i < 5; i++)
 		{
 			CommonItemIconUIController commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_itemDummyGroup));
-			commonItemIconUIController.SetActiveSafely(_1: false);
+			commonItemIconUIController.SetActiveSafely(p2: false);
 			m_items.Add(commonItemIconUIController);
 		}
 	}
@@ -47,22 +47,22 @@ public class BotGameRankRewardItemUICtrl : UIControllerBase
 		if (m_scrollItemCtrl == null)
 		{
 			m_scrollItemCtrl = gameObject.GetOrAddComponent<ScrollItemBaseUIController>();
-			m_scrollItemCtrl.Init(this, _1: false);
+			m_scrollItemCtrl.Init(this, p2: false);
 		}
 	}
 
-	public void UpdateView(int _1, ConfigDataBotGameRankRewardInfo _1)
+	public void UpdateView(int p1, ConfigDataBotGameRankRewardInfo p2)
 	{
-		m_switchState.SetToUIStateExtra((_1 % 2 == 0) ? "White" : "Normal");
-		m_numState.SetToUIStateExtra(_1 switch
+		m_switchState.SetToUIStateExtra((p1 % 2 == 0) ? "White" : "Normal");
+		m_numState.SetToUIStateExtra(p1 switch
 		{
 			2 => "Third", 
 			1 => "Second", 
 			0 => "First", 
 			_ => "Other", 
 		});
-		m_rankValue.SetTextSafely(_1.Desc);
-		ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(_1.RewardMailTemplateId);
+		m_rankValue.SetTextSafely(p2.Desc);
+		ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(p2.RewardMailTemplateId);
 		if (configDataMailInfo != null && configDataMailInfo.Attachments != null && configDataMailInfo.Attachments.Count > 0)
 		{
 			int num = 0;
@@ -70,17 +70,17 @@ public class BotGameRankRewardItemUICtrl : UIControllerBase
 			{
 				m_items.get_Item(num).SetItemInfo(configDataMailInfo.Attachments.get_Item(num));
 				m_items.get_Item(num).RegisterDefaultItemClick();
-				m_items.get_Item(num).SetActiveSafely(_1: true);
+				m_items.get_Item(num).SetActiveSafely(p2: true);
 			}
 			while (num < m_items.Count)
 			{
-				m_items.get_Item(num++).SetActiveSafely(_1: false);
+				m_items.get_Item(num++).SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemNeedFill = _1;
+		m_scrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 }

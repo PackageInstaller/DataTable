@@ -43,11 +43,11 @@ public class CharacterPrefabPoolManager : MonoSingleton<CharacterPrefabPoolManag
 		CleanAllPool();
 	}
 
-	public Transform Spawn(string _1, Transform _1, Transform _1, CharResType _1)
+	public Transform Spawn(string p1, Transform p2, Transform p3, CharResType p4)
 	{
 		int count = m_characterPoolDictionary.Count;
-		Transform transform = GetOrAddCharacterPoolItem(_1, _1, _1).Spawn(_1);
-		transform.localScale = _1.localScale;
+		Transform transform = GetOrAddCharacterPoolItem(p1, p2, p4).Spawn(p3);
+		transform.localScale = p2.localScale;
 		if (count != m_characterPoolDictionary.Count)
 		{
 			TryDeleteCharacterPool();
@@ -55,18 +55,18 @@ public class CharacterPrefabPoolManager : MonoSingleton<CharacterPrefabPoolManag
 		return transform;
 	}
 
-	public void DeSpawn(Transform _1)
+	public void DeSpawn(Transform p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			PrefabPoolItem characterPoolItem = GetCharacterPoolItem(_1);
+			PrefabPoolItem characterPoolItem = GetCharacterPoolItem(p1);
 			if (characterPoolItem != null)
 			{
-				characterPoolItem.Despawn(_1);
+				characterPoolItem.Despawn(p1);
 			}
 			else
 			{
-				UnityEngine.Object.Destroy(_1.gameObject);
+				UnityEngine.Object.Destroy(p1.gameObject);
 			}
 		}
 	}
@@ -86,12 +86,12 @@ public class CharacterPrefabPoolManager : MonoSingleton<CharacterPrefabPoolManag
 		m_poolBundleCountDic.Clear();
 	}
 
-	public void CleanUnusedPool(CharResType _1 = CharResType.Max, bool _1 = false)
+	public void CleanUnusedPool(CharResType p1 = CharResType.Max, bool p2 = false)
 	{
-		if (TryCleanUnusedPool(_1, null))
+		if (TryCleanUnusedPool(p1, null))
 		{
 			ResourceManager.Instance.CleanUnusedAssetsCache();
-			if (_1)
+			if (p2)
 			{
 				ResourceManager.Instance.UnloadUnusedAssets();
 			}
@@ -102,13 +102,13 @@ public class CharacterPrefabPoolManager : MonoSingleton<CharacterPrefabPoolManag
 		}
 	}
 
-	public bool ReleasePoolByName(string _1, bool _1 = false)
+	public bool ReleasePoolByName(string p1, bool p2 = false)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return false;
 		}
-		if (!m_characterPoolDictionary.TryGetValue(_1, out var value) || value == null)
+		if (!m_characterPoolDictionary.TryGetValue(p1, out var value) || value == null)
 		{
 			return false;
 		}
@@ -118,13 +118,13 @@ public class CharacterPrefabPoolManager : MonoSingleton<CharacterPrefabPoolManag
 		bool flag = GetBundleRefCount(bundleName) <= 0;
 		value.Release();
 		UnityEngine.Object.Destroy(value.gameObject);
-		m_characterPoolDictionary.Remove(_1);
-		m_characterPoolNameQueue.Remove(_1);
-		if (!_1)
+		m_characterPoolDictionary.Remove(p1);
+		m_characterPoolNameQueue.Remove(p1);
+		if (!p2)
 		{
 			if (flag && !string.IsNullOrEmpty(resPath))
 			{
-				ResourceManager.Instance.UnloadBundleByAsset(resPath, _1: true);
+				ResourceManager.Instance.UnloadBundleByAsset(resPath, p2: true);
 			}
 			ResourceManager.Instance.CleanUnusedAssetsCache();
 			ResourceManager.Instance.UnloadUnusedAssets();
@@ -132,36 +132,36 @@ public class CharacterPrefabPoolManager : MonoSingleton<CharacterPrefabPoolManag
 		return true;
 	}
 
-	private PrefabPoolItem GetCharacterPoolItem(Transform _1)
+	private PrefabPoolItem GetCharacterPoolItem(Transform p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		m_characterPoolDictionary.TryGetValue(_1.name, out var value);
+		m_characterPoolDictionary.TryGetValue(p1.name, out var value);
 		return value;
 	}
 
-	private PrefabPoolItem GetOrAddCharacterPoolItem(string _1, Transform _1, CharResType _1)
+	private PrefabPoolItem GetOrAddCharacterPoolItem(string p1, Transform p2, CharResType p3)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return null;
 		}
-		string text = _1.name;
+		string text = p2.name;
 		if (!m_characterPoolDictionary.TryGetValue(text, out var value))
 		{
 			GameObject gameObject = new GameObject(text);
-			gameObject.SetParent(GetPoolParent(_1));
+			gameObject.SetParent(GetPoolParent(p3));
 			m_characterPoolNameQueue.Add(text);
 			value = gameObject.AddComponent<PrefabPoolItem>();
-			value.Init(_1, gameObject.transform, _1, _1);
+			value.Init(p1, gameObject.transform, p2, p3);
 			m_characterPoolDictionary.set_Item(text, value);
 		}
 		else
 		{
 			DecreaseBundleRefCount(value.m_bundleName);
-			value.UpdatePool(_1, _1);
+			value.UpdatePool(p1, p2);
 		}
 		IncreaseBundleRefCount(value.m_bundleName);
 		if (m_characterPoolNameQueue.Count > 1)
@@ -172,50 +172,50 @@ public class CharacterPrefabPoolManager : MonoSingleton<CharacterPrefabPoolManag
 		return value;
 	}
 
-	private void IncreaseBundleRefCount(string _1)
+	private void IncreaseBundleRefCount(string p1)
 	{
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p1))
 		{
 			int value = 0;
-			if (m_poolBundleCountDic.TryGetValue(_1, out value))
+			if (m_poolBundleCountDic.TryGetValue(p1, out value))
 			{
-				m_poolBundleCountDic.set_Item(_1, value + 1);
+				m_poolBundleCountDic.set_Item(p1, value + 1);
 			}
 			else
 			{
-				m_poolBundleCountDic.set_Item(_1, 1);
+				m_poolBundleCountDic.set_Item(p1, 1);
 			}
 		}
 	}
 
-	private void DecreaseBundleRefCount(string _1)
+	private void DecreaseBundleRefCount(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return;
 		}
 		int value = 0;
-		if (m_poolBundleCountDic.TryGetValue(_1, out value))
+		if (m_poolBundleCountDic.TryGetValue(p1, out value))
 		{
 			if (value > 1)
 			{
-				m_poolBundleCountDic.set_Item(_1, value - 1);
+				m_poolBundleCountDic.set_Item(p1, value - 1);
 			}
 			else
 			{
-				m_poolBundleCountDic.Remove(_1);
+				m_poolBundleCountDic.Remove(p1);
 			}
 		}
 	}
 
-	private int GetBundleRefCount(string _1)
+	private int GetBundleRefCount(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return 0;
 		}
 		int value = 0;
-		if (m_poolBundleCountDic.TryGetValue(_1, out value))
+		if (m_poolBundleCountDic.TryGetValue(p1, out value))
 		{
 			return value;
 		}
@@ -243,29 +243,29 @@ public class CharacterPrefabPoolManager : MonoSingleton<CharacterPrefabPoolManag
 		}
 		foreach (string item in list)
 		{
-			ResourceManager.Instance.UnloadBundleByAsset(item, _1: true);
+			ResourceManager.Instance.UnloadBundleByAsset(item, p2: true);
 		}
 		list.Clear();
 		ResourceManager.Instance.CleanUnusedAssetsCache();
 		ResourceManager.Instance.UnloadUnusedResourceAll();
 	}
 
-	private bool StartDeleteCharacterPool(CharResType _1, int _1, List<string> _1)
+	private bool StartDeleteCharacterPool(CharResType p1, int p2, List<string> p3)
 	{
 		bool result = false;
 		int num = 0;
 		int num2 = m_characterPoolDictionary.Count;
-		int num3 = GetPoolCount(_1);
-		while (num < num2 && num3 > _1)
+		int num3 = GetPoolCount(p1);
+		while (num < num2 && num3 > p2)
 		{
 			string key = m_characterPoolNameQueue.get_Item(num);
 			PrefabPoolItem prefabPoolItem = m_characterPoolDictionary.get_Item(key);
-			if (prefabPoolItem != null && prefabPoolItem.CharResType == _1 && prefabPoolItem.IsUnusedPoolItem())
+			if (prefabPoolItem != null && prefabPoolItem.CharResType == p1 && prefabPoolItem.IsUnusedPoolItem())
 			{
 				DecreaseBundleRefCount(prefabPoolItem.m_bundleName);
-				if (_1 != null && GetBundleRefCount(prefabPoolItem.m_bundleName) <= 0)
+				if (p3 != null && GetBundleRefCount(prefabPoolItem.m_bundleName) <= 0)
 				{
-					_1.Add(prefabPoolItem.m_resPath);
+					p3.Add(prefabPoolItem.m_resPath);
 				}
 				prefabPoolItem.Release();
 				UnityEngine.Object.Destroy(prefabPoolItem.gameObject);
@@ -283,30 +283,30 @@ public class CharacterPrefabPoolManager : MonoSingleton<CharacterPrefabPoolManag
 		return result;
 	}
 
-	private GameObject GetPoolParent(CharResType _1)
+	private GameObject GetPoolParent(CharResType p1)
 	{
 		GameObject gameObject;
-		if (_1 == CharResType.Max || _1 == CharResType.None)
+		if (p1 == CharResType.Max || p1 == CharResType.None)
 		{
 			gameObject = base.gameObject;
 		}
 		else
 		{
-			gameObject = m_characterPoolParent[(uint)_1];
+			gameObject = m_characterPoolParent[(uint)p1];
 			if (gameObject == null)
 			{
-				gameObject = new GameObject(Enum.GetName(_1.GetType(), _1));
+				gameObject = new GameObject(Enum.GetName(p1.GetType(), p1));
 				gameObject.SetParent(base.gameObject);
-				m_characterPoolParent[(uint)_1] = gameObject;
+				m_characterPoolParent[(uint)p1] = gameObject;
 			}
 		}
 		return gameObject;
 	}
 
-	private int GetPoolCount(CharResType _1)
+	private int GetPoolCount(CharResType p1)
 	{
 		int num = 0;
-		if (_1 == CharResType.Max)
+		if (p1 == CharResType.Max)
 		{
 			for (int i = 0; i < 4; i++)
 			{
@@ -317,7 +317,7 @@ public class CharacterPrefabPoolManager : MonoSingleton<CharacterPrefabPoolManag
 		{
 			foreach (KeyValuePair<string, PrefabPoolItem> item in m_characterPoolDictionary)
 			{
-				if (item.Value.CharResType == _1)
+				if (item.Value.CharResType == p1)
 				{
 					num++;
 				}
@@ -326,21 +326,21 @@ public class CharacterPrefabPoolManager : MonoSingleton<CharacterPrefabPoolManag
 		return num;
 	}
 
-	private bool TryCleanUnusedPool(CharResType _1, List<string> _1)
+	private bool TryCleanUnusedPool(CharResType p1, List<string> p2)
 	{
 		bool flag = false;
-		if (_1 == CharResType.Max)
+		if (p1 == CharResType.Max)
 		{
 			for (int i = 1; i < 4; i++)
 			{
-				flag |= TryCleanUnusedPool((CharResType)i, _1);
+				flag |= TryCleanUnusedPool((CharResType)i, p2);
 			}
 			return flag;
 		}
 		List<string> tempPoolList = m_tempPoolList;
 		foreach (string item in m_characterPoolNameQueue)
 		{
-			if (m_characterPoolDictionary.TryGetValue(item, out var value) && value.CharResType == _1 && value.IsUnusedPoolItem())
+			if (m_characterPoolDictionary.TryGetValue(item, out var value) && value.CharResType == p1 && value.IsUnusedPoolItem())
 			{
 				tempPoolList.Add(item);
 			}
@@ -350,9 +350,9 @@ public class CharacterPrefabPoolManager : MonoSingleton<CharacterPrefabPoolManag
 			if (m_characterPoolDictionary.TryGetValue(item2, out var value2))
 			{
 				DecreaseBundleRefCount(value2.m_bundleName);
-				if (_1 != null && GetBundleRefCount(value2.m_bundleName) == 0)
+				if (p2 != null && GetBundleRefCount(value2.m_bundleName) == 0)
 				{
-					_1.Add(value2.m_resPath);
+					p2.Add(value2.m_resPath);
 				}
 				value2.Release();
 				UnityEngine.Object.Destroy(value2.gameObject);
@@ -367,7 +367,7 @@ public class CharacterPrefabPoolManager : MonoSingleton<CharacterPrefabPoolManag
 
 	private void EventOnQualityChange()
 	{
-		bool flag = DeviceInfoRatingHelper._0024mNb();
+		bool flag = DeviceInfoRatingHelper._0024sob();
 		m_normalCharacterMaxSize = 15;
 		m_normalCharacterMinSize = 10;
 		m_characterSpineMaxSize = 15;

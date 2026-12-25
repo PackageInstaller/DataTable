@@ -8,11 +8,11 @@ public class BattleAssistConditionItemUIController : BattleAssistConditionBaseIt
 	[AutoBind("./SelectState", AutoBindAttribute.InitState.NotInit, false)]
 	protected CommonUIStateController m_activeUIState;
 
-	public void SetConditionActiveState(bool _1, bool _1)
+	public void SetConditionActiveState(bool p1, bool p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			if (_1 || m_activeUIState.GetCurrentUIState().StateName == "Deactive")
+			if (p2 || m_activeUIState.GetCurrentUIState().StateName == "Deactive")
 			{
 				m_activeUIState.SetToUIStateExtra("ActiveWithEffect");
 			}
@@ -23,7 +23,7 @@ public class BattleAssistConditionItemUIController : BattleAssistConditionBaseIt
 		}
 		else
 		{
-			m_activeUIState.SetToUIStateExtra("Deactive", true, false);
+			m_activeUIState.SetToUIStateExtra("Deactive", p2: true, p3: false);
 		}
 	}
 }

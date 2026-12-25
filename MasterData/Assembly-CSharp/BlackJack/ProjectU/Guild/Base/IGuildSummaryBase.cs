@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface IGuildSummaryBase
 {
-	GuildSummaryInfo _0024EcC();
+	GuildSummaryInfo _0024ZCC();
 }

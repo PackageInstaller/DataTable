@@ -5,13 +5,13 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ILBEnchantmentScrollSelectOperationalActivityBase : ILBOperationalActivityBase
 {
-	int _0024FIe();
+	int _0024UJe();
 
-	int _0024gIe();
+	int _0024vJe();
 
-	IEnumerable<int> _0024GIe();
+	IEnumerable<int> _0024VJe();
 
-	bool _0024hIe(int _1);
+	bool _0024wJe(int p1);
 
-	ConfigDataEnchantmentScrollSelectInfo _0024HIe();
+	ConfigDataEnchantmentScrollSelectInfo _0024WJe();
 }

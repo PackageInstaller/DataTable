@@ -95,14 +95,14 @@ public sealed class ProTearlessGateDestinationEventResultInfo : IMessage<ProTear
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateDestinationEventResultInfo(ProTearlessGateDestinationEventResultInfo _1)
+	public ProTearlessGateDestinationEventResultInfo(ProTearlessGateDestinationEventResultInfo p1)
 		: this()
 	{
-		BasicEventResultInfo_ = ((_1.BasicEventResultInfo_ != null) ? _1.BasicEventResultInfo_.Clone() : null);
-		NextLevelGroupConfId_ = _1.NextLevelGroupConfId_;
-		NextLevelInfo_ = ((_1.NextLevelInfo_ != null) ? _1.NextLevelInfo_.Clone() : null);
-		ResidentShopInfo_ = ((_1.ResidentShopInfo_ != null) ? _1.ResidentShopInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BasicEventResultInfo_ = ((p1.BasicEventResultInfo_ != null) ? p1.BasicEventResultInfo_.Clone() : null);
+		NextLevelGroupConfId_ = p1.NextLevelGroupConfId_;
+		NextLevelInfo_ = ((p1.NextLevelInfo_ != null) ? p1.NextLevelInfo_.Clone() : null);
+		ResidentShopInfo_ = ((p1.ResidentShopInfo_ != null) ? p1.ResidentShopInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProTearlessGateDestinationEventResultInfo : IMessage<ProTear
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateDestinationEventResultInfo);
+		return Equals(p1 as ProTearlessGateDestinationEventResultInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateDestinationEventResultInfo _1)
+	public bool Equals(ProTearlessGateDestinationEventResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(BasicEventResultInfo, _1.BasicEventResultInfo))
+		if (!object.Equals(BasicEventResultInfo, p1.BasicEventResultInfo))
 		{
 			return false;
 		}
-		if (NextLevelGroupConfId != _1.NextLevelGroupConfId)
+		if (NextLevelGroupConfId != p1.NextLevelGroupConfId)
 		{
 			return false;
 		}
-		if (!object.Equals(NextLevelInfo, _1.NextLevelInfo))
+		if (!object.Equals(NextLevelInfo, p1.NextLevelInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(ResidentShopInfo, _1.ResidentShopInfo))
+		if (!object.Equals(ResidentShopInfo, p1.ResidentShopInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProTearlessGateDestinationEventResultInfo : IMessage<ProTear
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BasicEventResultInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(BasicEventResultInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(BasicEventResultInfo);
 		}
 		if (NextLevelGroupConfId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(NextLevelGroupConfId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(NextLevelGroupConfId);
 		}
 		if (NextLevelInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(NextLevelInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(NextLevelInfo);
 		}
 		if (ResidentShopInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(ResidentShopInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(ResidentShopInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,77 +237,77 @@ public sealed class ProTearlessGateDestinationEventResultInfo : IMessage<ProTear
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateDestinationEventResultInfo _1)
+	public void MergeFrom(ProTearlessGateDestinationEventResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.BasicEventResultInfo_ != null)
+		if (p1.BasicEventResultInfo_ != null)
 		{
 			if (BasicEventResultInfo_ == null)
 			{
 				BasicEventResultInfo_ = new ProTearlessGateEventResultInfo();
 			}
-			BasicEventResultInfo.MergeFrom(_1.BasicEventResultInfo);
+			BasicEventResultInfo.MergeFrom(p1.BasicEventResultInfo);
 		}
-		if (_1.NextLevelGroupConfId != 0)
+		if (p1.NextLevelGroupConfId != 0)
 		{
-			NextLevelGroupConfId = _1.NextLevelGroupConfId;
+			NextLevelGroupConfId = p1.NextLevelGroupConfId;
 		}
-		if (_1.NextLevelInfo_ != null)
+		if (p1.NextLevelInfo_ != null)
 		{
 			if (NextLevelInfo_ == null)
 			{
 				NextLevelInfo_ = new ProTearlessGateLevelInfo();
 			}
-			NextLevelInfo.MergeFrom(_1.NextLevelInfo);
+			NextLevelInfo.MergeFrom(p1.NextLevelInfo);
 		}
-		if (_1.ResidentShopInfo_ != null)
+		if (p1.ResidentShopInfo_ != null)
 		{
 			if (ResidentShopInfo_ == null)
 			{
 				ResidentShopInfo_ = new ProTearlessGateResidentShopInfo();
 			}
-			ResidentShopInfo.MergeFrom(_1.ResidentShopInfo);
+			ResidentShopInfo.MergeFrom(p1.ResidentShopInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (BasicEventResultInfo_ == null)
 				{
 					BasicEventResultInfo_ = new ProTearlessGateEventResultInfo();
 				}
-				_1.ReadMessage(BasicEventResultInfo_);
+				p1.ReadMessage(BasicEventResultInfo_);
 				break;
 			case 16u:
-				NextLevelGroupConfId = _1.ReadInt32();
+				NextLevelGroupConfId = p1.ReadInt32();
 				break;
 			case 26u:
 				if (NextLevelInfo_ == null)
 				{
 					NextLevelInfo_ = new ProTearlessGateLevelInfo();
 				}
-				_1.ReadMessage(NextLevelInfo_);
+				p1.ReadMessage(NextLevelInfo_);
 				break;
 			case 34u:
 				if (ResidentShopInfo_ == null)
 				{
 					ResidentShopInfo_ = new ProTearlessGateResidentShopInfo();
 				}
-				_1.ReadMessage(ResidentShopInfo_);
+				p1.ReadMessage(ResidentShopInfo_);
 				break;
 			}
 		}

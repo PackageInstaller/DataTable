@@ -33,7 +33,7 @@ public class TurnDirProcessClip : ProcessClip
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(targetActorId);
 		if (sceneActor != null && sceneActor.BattleActorInfo != null)
 		{
-			if (sceneActor.BattleActorInfo._0024Ytb(SceneActorType.FaBaoActor))
+			if (sceneActor.BattleActorInfo._0024gub(SceneActorType.FaBaoActor))
 			{
 				End();
 				return;
@@ -43,15 +43,15 @@ public class TurnDirProcessClip : ProcessClip
 		SceneActorBase sceneActor2 = BattleSceneActorManager.Instance.GetSceneActor(actorId);
 		if (sceneActor2 != null)
 		{
-			if (Grid2D._0024bfb(sceneActor2.BattleActorInfo.RawLocation, rawLocation))
+			if (Grid2D._0024hFb(sceneActor2.BattleActorInfo.RawLocation, rawLocation))
 			{
 				sceneActor2.SaveActorCurrentDir();
-				sceneActor2.UpdateActorPhysicalDir(sceneActor2.BattleActorInfo.Dir, 0, _1: false, _1: false, End);
+				sceneActor2.UpdateActorPhysicalDir(sceneActor2.BattleActorInfo.Dir, 0, p3: false, p4: false, End);
 			}
 			else
 			{
-				Vector3 vector = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(rawLocation) - sceneActor2.transform.position;
-				sceneActor2.UpdateActorPhysicalDir(vector, (!isInstant) ? duration : 0, _1: true, isNeedTurnDirAnimation, End, isImmediate);
+				Vector3 p = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(rawLocation) - sceneActor2.transform.position;
+				sceneActor2.UpdateActorPhysicalDir(p, (!isInstant) ? duration : 0, p3: true, isNeedTurnDirAnimation, End, isImmediate);
 			}
 		}
 		else

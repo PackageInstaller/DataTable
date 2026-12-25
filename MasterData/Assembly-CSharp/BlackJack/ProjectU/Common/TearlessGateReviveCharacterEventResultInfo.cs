@@ -3,7 +3,7 @@ using BlackJack.UtilityTools;
 
 namespace BlackJack.ProjectU.Common;
 
-public class TearlessGateReviveCharacterEventResultInfo(Grid2D _1, int _1) : TearlessGateEventResultInfo(TearlessGateResultType.ReviveCharacter, _1, _1)
+public class TearlessGateReviveCharacterEventResultInfo(Grid2D p1, int p2) : TearlessGateEventResultInfo(TearlessGateResultType.ReviveCharacter, p1, p2)
 {
 	public List<int> ReviveCharIdList = new List<int>();
 

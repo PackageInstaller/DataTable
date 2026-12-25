@@ -6,8 +6,8 @@ public class ActionProcessBufTriggerAnnounce : ActionProcess
 {
 	public int m_triggerBufId;
 
-	public ActionProcessBufTriggerAnnounce(int _1)
-		: base(_1)
+	public ActionProcessBufTriggerAnnounce(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_BufTriggerAnnounce;
 	}

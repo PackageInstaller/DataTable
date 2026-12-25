@@ -40,28 +40,28 @@ public sealed class WorldMapTimeUIController : UIControllerBase
 
 	public event Action<ConfigDataWorldGroupInfo> EventOnChange;
 
-	public UIProcess CreateUIProcess(WorldMapTimeUIType _1, bool _1 = true)
+	public UIProcess CreateUIProcess(WorldMapTimeUIType p1, bool p2 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo((_1 == WorldMapTimeUIType.Transfer) ? m_detail1 : m_detail2, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo((p1 == WorldMapTimeUIType.Transfer) ? m_detail1 : m_detail2, p2 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(WorldMapTimeUIType _1)
+	public void UpdateView(WorldMapTimeUIType p1)
 	{
-		m_uiType = _1;
+		m_uiType = p1;
 		int groupId = WorldMapUtil.GetCurMapInfo().GroupId;
 		ConfigDataWorldGroupInfo configDataWorldGroupInfo = ConfigDataLoader.Instance.GetConfigDataWorldGroupInfo(groupId);
-		if (_1 == WorldMapTimeUIType.Transfer)
+		if (p1 == WorldMapTimeUIType.Transfer)
 		{
 			ConfigDataWorldGroupInfo configDataWorldGroupInfo2 = ConfigDataLoader.Instance.GetConfigDataWorldGroupInfo(3);
 			m_itemCtrl.ShowView(configDataWorldGroupInfo2, groupId == 3);
 			ConfigDataWorldGroupInfo configDataWorldGroupInfo3 = ConfigDataLoader.Instance.GetConfigDataWorldGroupInfo(2);
 			m_itemCtrl2.ShowView(configDataWorldGroupInfo3, groupId == 2);
-			m_detail2.SetActiveSafely(_1: false);
+			m_detail2.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_detail1.SetActiveSafely(_1: false);
+			m_detail1.SetActiveSafely(p2: false);
 			if (configDataWorldGroupInfo != null)
 			{
 				m_eventNameText.text = configDataWorldGroupInfo.Desc;
@@ -78,11 +78,11 @@ public sealed class WorldMapTimeUIController : UIControllerBase
 		m_itemCtrl2.EventOnEnter = ItemCtrlOnEventOnEnter;
 	}
 
-	private void ItemCtrlOnEventOnEnter(WorldMapTimeItemUIController _1)
+	private void ItemCtrlOnEventOnEnter(WorldMapTimeItemUIController p1)
 	{
 		if (EventOnChange != null)
 		{
-			EventOnChange(_1.ConfGroupInfo);
+			EventOnChange(p1.ConfGroupInfo);
 		}
 	}
 }

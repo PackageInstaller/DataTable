@@ -6,38 +6,38 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillCooperateAttackAttachBuf : ActorSkillCooperateAttackBase
 {
-	public ActorSkillCooperateAttackAttachBuf(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillCooperateAttackAttachBuf(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024eTC(BattleGrid p1, bool p2 = false, List<int> p3 = null)
 	{
 		bool flag = false;
-		if (_1 != null && _1.Count > 0)
+		if (p3 != null && p3.Count > 0)
 		{
-			flag = _1.get_Item(0) > 0;
+			flag = p3.get_Item(0) > 0;
 		}
-		bool flag2 = !flag;
-		_0024uEA(_1, _1, _1, flag2);
-		_0024TEA();
+		bool p4 = !flag;
+		_0024zEA(p1, p2, p3, p4);
+		_0024YEA();
 	}
 
-	protected void _0024TEA()
+	protected void _0024YEA()
 	{
 		RepeatedField<int> funcParams = m_conf.FuncParams;
 		if (funcParams.Count <= 5 || funcParams.Count % 2 != 1)
 		{
 			return;
 		}
-		BattleActorChar battleActorChar = (BattleActorChar)m_env._0024gQC()._0024iDd();
+		BattleActorChar battleActorChar = (BattleActorChar)m_env._0024ERC()._0024kEd();
 		for (int i = 5; i < funcParams.Count; i += 2)
 		{
-			int num = funcParams.get_Item(i);
-			int num2 = funcParams.get_Item(i + 1);
-			if (ActorBufTargetFilter._0024vT(m_charOwner, battleActorChar, num, null))
+			int p = funcParams.get_Item(i);
+			int p2 = funcParams.get_Item(i + 1);
+			if (ActorBufTargetFilter._0024vx(m_charOwner, battleActorChar, p, null))
 			{
-				battleActorChar._0024EGC(num2, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
+				battleActorChar._0024AHC(p2, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
 			}
 		}
 	}

@@ -18,17 +18,17 @@ public class CharacterEquipEnhantSortUIToggle
 
 	public CommonUIStateController muiState;
 
-	public void Create(GameObject _1)
+	public void Create(GameObject p1)
 	{
-		mBtn = _1.GetComponent<ButtonEx>();
-		muiState = _1.GetComponent<CommonUIStateController>();
+		mBtn = p1.GetComponent<ButtonEx>();
+		muiState = p1.GetComponent<CommonUIStateController>();
 		if (mBtn != null)
 		{
 			mBtn.onClick.AddListener(OnClick);
 		}
 	}
 
-	public void SetState(bool _1, bool _1)
+	public void SetState(bool p1, bool p2)
 	{
 		if (muiState == null)
 		{
@@ -36,10 +36,10 @@ public class CharacterEquipEnhantSortUIToggle
 		}
 		mbSel = false;
 		mbEnable = false;
-		if (_1)
+		if (p1)
 		{
 			mbEnable = true;
-			if (_1)
+			if (p2)
 			{
 				muiState.SetToUIStateExtra("Selected");
 				mbSel = true;

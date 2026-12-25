@@ -176,22 +176,22 @@ public sealed class ProSouShenGuildHallInfo : IMessage<ProSouShenGuildHallInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ProSouShenGuildHallInfo(ProSouShenGuildHallInfo _1)
+	public ProSouShenGuildHallInfo(ProSouShenGuildHallInfo p1)
 		: this()
 	{
-		DLCTime_ = _1.DLCTime_;
-		MonsterCardIds_ = _1.MonsterCardIds_.Clone();
-		SpellCardIds_ = _1.SpellCardIds_.Clone();
-		CardGroups_ = _1.CardGroups_.Clone();
-		OnlinedMonsterRefiners_ = _1.OnlinedMonsterRefiners_.Clone();
-		CanOnlinedMonsterRefiners_ = _1.CanOnlinedMonsterRefiners_.Clone();
-		GuildHallMonsterRefinerLastFresh_ = _1.GuildHallMonsterRefinerLastFresh_;
-		BossChallenges_ = _1.BossChallenges_.Clone();
-		MissionNPCs_ = _1.MissionNPCs_.Clone();
-		ResourceInited_ = _1.ResourceInited_;
-		BattleSelectCardGroupId_ = _1.BattleSelectCardGroupId_;
-		PVPInfo_ = ((_1.PVPInfo_ != null) ? _1.PVPInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		DLCTime_ = p1.DLCTime_;
+		MonsterCardIds_ = p1.MonsterCardIds_.Clone();
+		SpellCardIds_ = p1.SpellCardIds_.Clone();
+		CardGroups_ = p1.CardGroups_.Clone();
+		OnlinedMonsterRefiners_ = p1.OnlinedMonsterRefiners_.Clone();
+		CanOnlinedMonsterRefiners_ = p1.CanOnlinedMonsterRefiners_.Clone();
+		GuildHallMonsterRefinerLastFresh_ = p1.GuildHallMonsterRefinerLastFresh_;
+		BossChallenges_ = p1.BossChallenges_.Clone();
+		MissionNPCs_ = p1.MissionNPCs_.Clone();
+		ResourceInited_ = p1.ResourceInited_;
+		BattleSelectCardGroupId_ = p1.BattleSelectCardGroupId_;
+		PVPInfo_ = ((p1.PVPInfo_ != null) ? p1.PVPInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -201,71 +201,71 @@ public sealed class ProSouShenGuildHallInfo : IMessage<ProSouShenGuildHallInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSouShenGuildHallInfo);
+		return Equals(p1 as ProSouShenGuildHallInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSouShenGuildHallInfo _1)
+	public bool Equals(ProSouShenGuildHallInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (DLCTime != _1.DLCTime)
+		if (DLCTime != p1.DLCTime)
 		{
 			return false;
 		}
-		if (!MonsterCardIds_.Equals(_1.MonsterCardIds_))
+		if (!MonsterCardIds_.Equals(p1.MonsterCardIds_))
 		{
 			return false;
 		}
-		if (!SpellCardIds_.Equals(_1.SpellCardIds_))
+		if (!SpellCardIds_.Equals(p1.SpellCardIds_))
 		{
 			return false;
 		}
-		if (!CardGroups_.Equals(_1.CardGroups_))
+		if (!CardGroups_.Equals(p1.CardGroups_))
 		{
 			return false;
 		}
-		if (!OnlinedMonsterRefiners_.Equals(_1.OnlinedMonsterRefiners_))
+		if (!OnlinedMonsterRefiners_.Equals(p1.OnlinedMonsterRefiners_))
 		{
 			return false;
 		}
-		if (!CanOnlinedMonsterRefiners_.Equals(_1.CanOnlinedMonsterRefiners_))
+		if (!CanOnlinedMonsterRefiners_.Equals(p1.CanOnlinedMonsterRefiners_))
 		{
 			return false;
 		}
-		if (GuildHallMonsterRefinerLastFresh != _1.GuildHallMonsterRefinerLastFresh)
+		if (GuildHallMonsterRefinerLastFresh != p1.GuildHallMonsterRefinerLastFresh)
 		{
 			return false;
 		}
-		if (!BossChallenges_.Equals(_1.BossChallenges_))
+		if (!BossChallenges_.Equals(p1.BossChallenges_))
 		{
 			return false;
 		}
-		if (!MissionNPCs_.Equals(_1.MissionNPCs_))
+		if (!MissionNPCs_.Equals(p1.MissionNPCs_))
 		{
 			return false;
 		}
-		if (ResourceInited != _1.ResourceInited)
+		if (ResourceInited != p1.ResourceInited)
 		{
 			return false;
 		}
-		if (BattleSelectCardGroupId != _1.BattleSelectCardGroupId)
+		if (BattleSelectCardGroupId != p1.BattleSelectCardGroupId)
 		{
 			return false;
 		}
-		if (!object.Equals(PVPInfo, _1.PVPInfo))
+		if (!object.Equals(PVPInfo, p1.PVPInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -313,43 +313,43 @@ public sealed class ProSouShenGuildHallInfo : IMessage<ProSouShenGuildHallInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (DLCTime != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(DLCTime);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(DLCTime);
 		}
-		MonsterCardIds_.WriteTo(_1, _repeated_MonsterCardIds_codec);
-		SpellCardIds_.WriteTo(_1, _repeated_SpellCardIds_codec);
-		CardGroups_.WriteTo(_1, _repeated_CardGroups_codec);
-		OnlinedMonsterRefiners_.WriteTo(_1, _repeated_OnlinedMonsterRefiners_codec);
-		CanOnlinedMonsterRefiners_.WriteTo(_1, _repeated_CanOnlinedMonsterRefiners_codec);
+		MonsterCardIds_.WriteTo(p1, _repeated_MonsterCardIds_codec);
+		SpellCardIds_.WriteTo(p1, _repeated_SpellCardIds_codec);
+		CardGroups_.WriteTo(p1, _repeated_CardGroups_codec);
+		OnlinedMonsterRefiners_.WriteTo(p1, _repeated_OnlinedMonsterRefiners_codec);
+		CanOnlinedMonsterRefiners_.WriteTo(p1, _repeated_CanOnlinedMonsterRefiners_codec);
 		if (GuildHallMonsterRefinerLastFresh != 0L)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt64(GuildHallMonsterRefinerLastFresh);
+			p1.WriteRawTag(56);
+			p1.WriteInt64(GuildHallMonsterRefinerLastFresh);
 		}
-		BossChallenges_.WriteTo(_1, _repeated_BossChallenges_codec);
-		MissionNPCs_.WriteTo(_1, _repeated_MissionNPCs_codec);
+		BossChallenges_.WriteTo(p1, _repeated_BossChallenges_codec);
+		MissionNPCs_.WriteTo(p1, _repeated_MissionNPCs_codec);
 		if (ResourceInited)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteBool(ResourceInited);
+			p1.WriteRawTag(80);
+			p1.WriteBool(ResourceInited);
 		}
 		if (BattleSelectCardGroupId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(BattleSelectCardGroupId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(BattleSelectCardGroupId);
 		}
 		if (PVPInfo_ != null)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteMessage(PVPInfo);
+			p1.WriteRawTag(98);
+			p1.WriteMessage(PVPInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -392,96 +392,96 @@ public sealed class ProSouShenGuildHallInfo : IMessage<ProSouShenGuildHallInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSouShenGuildHallInfo _1)
+	public void MergeFrom(ProSouShenGuildHallInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.DLCTime != 0)
+		if (p1.DLCTime != 0)
 		{
-			DLCTime = _1.DLCTime;
+			DLCTime = p1.DLCTime;
 		}
-		MonsterCardIds_.Add(_1.MonsterCardIds_);
-		SpellCardIds_.Add(_1.SpellCardIds_);
-		CardGroups_.Add(_1.CardGroups_);
-		OnlinedMonsterRefiners_.Add(_1.OnlinedMonsterRefiners_);
-		CanOnlinedMonsterRefiners_.Add(_1.CanOnlinedMonsterRefiners_);
-		if (_1.GuildHallMonsterRefinerLastFresh != 0L)
+		MonsterCardIds_.Add(p1.MonsterCardIds_);
+		SpellCardIds_.Add(p1.SpellCardIds_);
+		CardGroups_.Add(p1.CardGroups_);
+		OnlinedMonsterRefiners_.Add(p1.OnlinedMonsterRefiners_);
+		CanOnlinedMonsterRefiners_.Add(p1.CanOnlinedMonsterRefiners_);
+		if (p1.GuildHallMonsterRefinerLastFresh != 0L)
 		{
-			GuildHallMonsterRefinerLastFresh = _1.GuildHallMonsterRefinerLastFresh;
+			GuildHallMonsterRefinerLastFresh = p1.GuildHallMonsterRefinerLastFresh;
 		}
-		BossChallenges_.Add(_1.BossChallenges_);
-		MissionNPCs_.Add(_1.MissionNPCs_);
-		if (_1.ResourceInited)
+		BossChallenges_.Add(p1.BossChallenges_);
+		MissionNPCs_.Add(p1.MissionNPCs_);
+		if (p1.ResourceInited)
 		{
-			ResourceInited = _1.ResourceInited;
+			ResourceInited = p1.ResourceInited;
 		}
-		if (_1.BattleSelectCardGroupId != 0)
+		if (p1.BattleSelectCardGroupId != 0)
 		{
-			BattleSelectCardGroupId = _1.BattleSelectCardGroupId;
+			BattleSelectCardGroupId = p1.BattleSelectCardGroupId;
 		}
-		if (_1.PVPInfo_ != null)
+		if (p1.PVPInfo_ != null)
 		{
 			if (PVPInfo_ == null)
 			{
 				PVPInfo_ = new ProSouShenPVPInfo();
 			}
-			PVPInfo.MergeFrom(_1.PVPInfo);
+			PVPInfo.MergeFrom(p1.PVPInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				DLCTime = _1.ReadInt32();
+				DLCTime = p1.ReadInt32();
 				break;
 			case 18u:
-				MonsterCardIds_.AddEntriesFrom(_1, _repeated_MonsterCardIds_codec);
+				MonsterCardIds_.AddEntriesFrom(p1, _repeated_MonsterCardIds_codec);
 				break;
 			case 26u:
-				SpellCardIds_.AddEntriesFrom(_1, _repeated_SpellCardIds_codec);
+				SpellCardIds_.AddEntriesFrom(p1, _repeated_SpellCardIds_codec);
 				break;
 			case 34u:
-				CardGroups_.AddEntriesFrom(_1, _repeated_CardGroups_codec);
+				CardGroups_.AddEntriesFrom(p1, _repeated_CardGroups_codec);
 				break;
 			case 42u:
-				OnlinedMonsterRefiners_.AddEntriesFrom(_1, _repeated_OnlinedMonsterRefiners_codec);
+				OnlinedMonsterRefiners_.AddEntriesFrom(p1, _repeated_OnlinedMonsterRefiners_codec);
 				break;
 			case 50u:
-				CanOnlinedMonsterRefiners_.AddEntriesFrom(_1, _repeated_CanOnlinedMonsterRefiners_codec);
+				CanOnlinedMonsterRefiners_.AddEntriesFrom(p1, _repeated_CanOnlinedMonsterRefiners_codec);
 				break;
 			case 56u:
-				GuildHallMonsterRefinerLastFresh = _1.ReadInt64();
+				GuildHallMonsterRefinerLastFresh = p1.ReadInt64();
 				break;
 			case 66u:
-				BossChallenges_.AddEntriesFrom(_1, _repeated_BossChallenges_codec);
+				BossChallenges_.AddEntriesFrom(p1, _repeated_BossChallenges_codec);
 				break;
 			case 74u:
-				MissionNPCs_.AddEntriesFrom(_1, _repeated_MissionNPCs_codec);
+				MissionNPCs_.AddEntriesFrom(p1, _repeated_MissionNPCs_codec);
 				break;
 			case 80u:
-				ResourceInited = _1.ReadBool();
+				ResourceInited = p1.ReadBool();
 				break;
 			case 88u:
-				BattleSelectCardGroupId = _1.ReadInt32();
+				BattleSelectCardGroupId = p1.ReadInt32();
 				break;
 			case 98u:
 				if (PVPInfo_ == null)
 				{
 					PVPInfo_ = new ProSouShenPVPInfo();
 				}
-				_1.ReadMessage(PVPInfo_);
+				p1.ReadMessage(PVPInfo_);
 				break;
 			}
 		}

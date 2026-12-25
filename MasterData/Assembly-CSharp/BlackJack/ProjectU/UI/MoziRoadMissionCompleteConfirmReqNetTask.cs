@@ -12,9 +12,9 @@ public class MoziRoadMissionCompleteConfirmReqNetTask : MoziRoadNetTaskBase<Mozi
 
 	public ILBGamePlayerProcessingMissionBase MissionInfo { get; private set; }
 
-	public MoziRoadMissionCompleteConfirmReqNetTask(int _1)
+	public MoziRoadMissionCompleteConfirmReqNetTask(int p1)
 	{
-		m_missionId = _1;
+		m_missionId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -34,11 +34,11 @@ public class MoziRoadMissionCompleteConfirmReqNetTask : MoziRoadNetTaskBase<Mozi
 		m_playerContext.EventOnMissionCompletedConfirmAck -= OnMissionCompletedConfirmAck;
 	}
 
-	private void OnMissionCompletedConfirmAck(int _1, ILBGamePlayerProcessingMissionBase _1, List<BagItem> _1, List<BagItem> _1, int _1)
+	private void OnMissionCompletedConfirmAck(int p1, ILBGamePlayerProcessingMissionBase p2, List<BagItem> p3, List<BagItem> p4, int p5)
 	{
-		Result = _1;
-		MissionInfo = _1;
-		Rewards = _1;
+		Result = p1;
+		MissionInfo = p2;
+		Rewards = p3;
 		OnTransactionComplete();
 	}
 }

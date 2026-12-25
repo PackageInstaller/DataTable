@@ -77,20 +77,20 @@ public class PeakArenaReportTeamUICtrl : UIControllerBase
 		}
 	}
 
-	public void ShowOrHide(bool _1)
+	public void ShowOrHide(bool p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close");
+		m_mainStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close");
 	}
 
-	public void UpdateView(PeakArenaBattleReport _1)
+	public void UpdateView(PeakArenaBattleReport p1)
 	{
-		DateTime dateTime = new DateTime(_1.ReportInfo.CreateTime);
-		string arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), dateTime.Month, dateTime.Day);
+		DateTime dateTime = new DateTime(p1.ReportInfo.CreateTime);
+		string arg = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), dateTime.Month, dateTime.Day);
 		m_timeText.SetTextSafely($"{arg} {dateTime.Hour:D2}:{dateTime.Minute:D2}");
-		PeakArenaPlayerSimpleInfo peakArenaPlayerSimpleInfo = _1.ReportInfo.AttackerInfo;
-		PeakArenaPlayerSimpleInfo peakArenaPlayerSimpleInfo2 = _1.ReportInfo.DefenderInfo;
-		string winUserId = _1.ReportInfo.WinUserId;
-		if (peakArenaPlayerSimpleInfo2.UserId == GameStaticVar.gamePlayer._0024ojD())
+		PeakArenaPlayerSimpleInfo peakArenaPlayerSimpleInfo = p1.ReportInfo.AttackerInfo;
+		PeakArenaPlayerSimpleInfo peakArenaPlayerSimpleInfo2 = p1.ReportInfo.DefenderInfo;
+		string winUserId = p1.ReportInfo.WinUserId;
+		if (peakArenaPlayerSimpleInfo2.UserId == GameStaticVar.gamePlayer._0024qkD())
 		{
 			PeakArenaPlayerSimpleInfo peakArenaPlayerSimpleInfo3 = peakArenaPlayerSimpleInfo;
 			peakArenaPlayerSimpleInfo = peakArenaPlayerSimpleInfo2;
@@ -107,7 +107,7 @@ public class PeakArenaReportTeamUICtrl : UIControllerBase
 		m_nameText2.SetTextSafely(peakArenaPlayerSimpleInfo2.Name);
 		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = null;
 		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2 = null;
-		foreach (PlayerTeamBattleFormationInfo playerFormation in _1.BattleRecord.m_playerFormationList)
+		foreach (PlayerTeamBattleFormationInfo playerFormation in p1.BattleRecord.m_playerFormationList)
 		{
 			if (playerFormation.m_playerInfo.UserId == peakArenaPlayerSimpleInfo.UserId)
 			{
@@ -122,8 +122,8 @@ public class PeakArenaReportTeamUICtrl : UIControllerBase
 		{
 			if (playerTeamBattleFormationInfo != null)
 			{
-				int num = ((playerTeamBattleFormationInfo.m_members.Count > i) ? playerTeamBattleFormationInfo.m_members.get_Item(i).m_charIntanceInfo.GetCharacterId() : 0);
-				m_leftHeroItemCtrl[i].UpdateView(num);
+				int p2 = ((playerTeamBattleFormationInfo.m_members.Count > i) ? playerTeamBattleFormationInfo.m_members.get_Item(i).m_charIntanceInfo.GetCharacterId() : 0);
+				m_leftHeroItemCtrl[i].UpdateView(p2);
 			}
 			else
 			{
@@ -131,8 +131,8 @@ public class PeakArenaReportTeamUICtrl : UIControllerBase
 			}
 			if (playerTeamBattleFormationInfo2 != null)
 			{
-				int num2 = ((playerTeamBattleFormationInfo2.m_members.Count > i) ? playerTeamBattleFormationInfo2.m_members.get_Item(i).m_charIntanceInfo.GetCharacterId() : 0);
-				m_rightHeroItemCtrl[i].UpdateView(num2);
+				int p3 = ((playerTeamBattleFormationInfo2.m_members.Count > i) ? playerTeamBattleFormationInfo2.m_members.get_Item(i).m_charIntanceInfo.GetCharacterId() : 0);
+				m_rightHeroItemCtrl[i].UpdateView(p3);
 			}
 			else
 			{
@@ -141,8 +141,8 @@ public class PeakArenaReportTeamUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		ShowOrHide(_1: false);
+		ShowOrHide(p1: false);
 	}
 }

@@ -37,22 +37,22 @@ public class XJChallengeRewardItemUIController : UIControllerBase
 
 	public event Action<XJChallengeRewardItemUIController> EventOnGetReward;
 
-	public void ShowItem(ConfigDataBossChallengeRewardInfo _1, int _1)
+	public void ShowItem(ConfigDataBossChallengeRewardInfo p1, int p2)
 	{
-		ConfReward = _1;
-		m_maxScore = _1;
+		ConfReward = p1;
+		m_maxScore = p2;
 		ShowItemInternal();
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_getStateCtrl.SetActiveSafely(_1: false);
-		CommonItemIconUIController item = CommonItemIconUIController.CreateItemIcon(m_itemDummy1.transform, null, true, true);
+		m_getStateCtrl.SetActiveSafely(p2: false);
+		CommonItemIconUIController item = CommonItemIconUIController.CreateItemIcon(m_itemDummy1.transform, null, p3: true, p4: true);
 		m_itemICtrl.Add(item);
-		item = CommonItemIconUIController.CreateItemIcon(m_itemDummy2.transform, null, true, true);
+		item = CommonItemIconUIController.CreateItemIcon(m_itemDummy2.transform, null, p3: true, p4: true);
 		m_itemICtrl.Add(item);
-		item = CommonItemIconUIController.CreateItemIcon(m_itemDummy3.transform, null, true, true);
+		item = CommonItemIconUIController.CreateItemIcon(m_itemDummy3.transform, null, p3: true, p4: true);
 		m_itemICtrl.Add(item);
 	}
 
@@ -60,7 +60,7 @@ public class XJChallengeRewardItemUIController : UIControllerBase
 	{
 		m_scoreValueText.text = ConfReward.Score.ToString();
 		CommonLogicUtil.ConvertDropIdToBagItemBase(ConfReward.Reward, out var _);
-		UIUtility.RefreshItemCtrlListByDropGroup(m_itemICtrl, ConfReward.Reward, true);
+		UIUtility.RefreshItemCtrlListByDropGroup(m_itemICtrl, ConfReward.Reward, p3: true);
 		m_getStateCtrl.SetToUIStateExtra((m_maxScore >= ConfReward.Score) ? "Got" : "Grey");
 	}
 

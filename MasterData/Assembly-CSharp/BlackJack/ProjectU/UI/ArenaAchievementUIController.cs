@@ -48,7 +48,7 @@ public class ArenaAchievementUIController : UIControllerBase
 		SetButtonClickListener("m_closeButton", OnCloseButtonClick);
 		m_pool.EventOnPoolObjectCreated += OnItemPoolObjectCreated;
 		m_pool.CreatePools();
-		m_showState.SetActiveSafely(_1: false);
+		m_showState.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -59,16 +59,16 @@ public class ArenaAchievementUIController : UIControllerBase
 		m_completedMissionInfos.Clear();
 	}
 
-	public void UpdateView(List<ILBGamePlayerProcessingMissionBase> _1, List<int> _1, MissionType _1 = MissionType.MissionType_None)
+	public void UpdateView(List<ILBGamePlayerProcessingMissionBase> p1, List<int> p2, MissionType p3 = MissionType.MissionType_None)
 	{
 		m_completedMissions.Clear();
 		m_processingMissions.Clear();
 		m_completedMissionInfos.Clear();
-		foreach (ILBGamePlayerProcessingMissionBase item in _1)
+		foreach (ILBGamePlayerProcessingMissionBase item in p1)
 		{
-			if (item._0024tHe() || !item._0024RHe().IsClientHide)
+			if (item._0024ije() || !item._0024Gje().IsClientHide)
 			{
-				if (item._0024tHe())
+				if (item._0024ije())
 				{
 					m_completedMissions.Add(item);
 				}
@@ -78,30 +78,30 @@ public class ArenaAchievementUIController : UIControllerBase
 				}
 			}
 		}
-		foreach (int item2 in _1)
+		foreach (int item2 in p2)
 		{
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(item2);
-			if (configDataMissionInfo != null && (_1 == MissionType.MissionType_None || configDataMissionInfo.MissionType == _1))
+			if (configDataMissionInfo != null && (p3 == MissionType.MissionType_None || configDataMissionInfo.MissionType == p3))
 			{
 				m_completedMissionInfos.Add(configDataMissionInfo);
 			}
 		}
 		m_scrollView.totalCount = m_completedMissions.Count + m_processingMissions.Count + m_completedMissionInfos.Count;
 		m_scrollView.RefillCells();
-		m_showState.SetToUIStateExtra("Show", false, false);
+		m_showState.SetToUIStateExtra("Show", p2: false, p3: false);
 	}
 
-	private void OnItemPoolObjectCreated(string _1, GameObject _1)
+	private void OnItemPoolObjectCreated(string p1, GameObject p2)
 	{
-		ArenaAchievementItemUIController arenaAchievementItemUIController = GameObjectUtility.AddControllerToGameObject<ArenaAchievementItemUIController>(_1);
+		ArenaAchievementItemUIController arenaAchievementItemUIController = GameObjectUtility.AddControllerToGameObject<ArenaAchievementItemUIController>(p2);
 		arenaAchievementItemUIController.Init();
 		arenaAchievementItemUIController.RegisterItemNeedFillEvent(OnRankItemNeedFill);
 		arenaAchievementItemUIController.RegisterItemClickEvent(EventOnGetReward);
 	}
 
-	private void OnRankItemNeedFill(UIControllerBase _1)
+	private void OnRankItemNeedFill(UIControllerBase p1)
 	{
-		ArenaAchievementItemUIController arenaAchievementItemUIController = _1 as ArenaAchievementItemUIController;
+		ArenaAchievementItemUIController arenaAchievementItemUIController = p1 as ArenaAchievementItemUIController;
 		if (arenaAchievementItemUIController == null)
 		{
 			return;
@@ -109,14 +109,14 @@ public class ArenaAchievementUIController : UIControllerBase
 		int itemIndex = arenaAchievementItemUIController.ScrollItemCtrl.ItemIndex;
 		if (itemIndex < m_completedMissions.Count)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_completedMissions.get_Item(itemIndex);
-			arenaAchievementItemUIController.UpdateView(iLBGamePlayerProcessingMissionBase);
+			ILBGamePlayerProcessingMissionBase p2 = m_completedMissions.get_Item(itemIndex);
+			arenaAchievementItemUIController.UpdateView(p2);
 			return;
 		}
 		if (itemIndex < m_completedMissions.Count + m_processingMissions.Count)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2 = m_processingMissions.get_Item(itemIndex - m_completedMissions.Count);
-			arenaAchievementItemUIController.UpdateView(iLBGamePlayerProcessingMissionBase2);
+			ILBGamePlayerProcessingMissionBase p3 = m_processingMissions.get_Item(itemIndex - m_completedMissions.Count);
+			arenaAchievementItemUIController.UpdateView(p3);
 			return;
 		}
 		if (itemIndex < m_completedMissions.Count + m_processingMissions.Count + m_completedMissionInfos.Count)
@@ -128,19 +128,19 @@ public class ArenaAchievementUIController : UIControllerBase
 		throw new IndexOutOfRangeException("任务列表下标溢出！");
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
-		m_showState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_showState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			m_showState.SetActiveSafely(_1: false);
+			m_showState.SetActiveSafely(p2: false);
 		});
 	}
 
-	private void EventOnGetReward(int _1)
+	private void EventOnGetReward(int p1)
 	{
 		if (EventOnGetMissionReward != null)
 		{
-			EventOnGetMissionReward(_1);
+			EventOnGetMissionReward(p1);
 		}
 	}
 }

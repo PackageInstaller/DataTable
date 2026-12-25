@@ -22,31 +22,31 @@ public class SBSectPlaqueStylePlaqueItemUIController : ScrollItemBaseUIControlle
 
 	public int m_plaqueId { get; private set; }
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_plaqueId = _1;
+		m_plaqueId = p1;
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			bool flag = _1 == projectUPlayerContext.GamePlayer._0024iDe();
-			bool flag2 = projectUPlayerContext.GamePlayer._0024IDe().Contains(_1);
+			bool flag = p1 == projectUPlayerContext.GamePlayer._0024QEe();
+			bool flag2 = projectUPlayerContext.GamePlayer._0024rEe().Contains(p1);
 			CommonUIStateController stateCtrl = m_stateCtrl;
-			string text;
+			string p2;
 			if (flag2)
 			{
-				text = (flag ? "Choosen" : "Normal");
+				p2 = (flag ? "Choosen" : "Normal");
 			}
 			else
 			{
-				text = "Lock";
+				p2 = "Lock";
 			}
-			stateCtrl.SetToUIStateExtra(text);
-			SBSectHomeUIUtil.AttachPlaquePrefab(m_dummy, _1);
+			stateCtrl.SetToUIStateExtra(p2);
+			SBSectHomeUIUtil.AttachPlaquePrefab(m_dummy, p1);
 		}
 	}
 
-	public void UpdateSelect(int _1)
+	public void UpdateSelect(int p1)
 	{
-		m_selectCtrl.SetToUIStateExtra((m_plaqueId != _1) ? "Normal" : "Select ");
+		m_selectCtrl.SetToUIStateExtra((m_plaqueId != p1) ? "Normal" : "Select ");
 		RedPointComponent component = gameObject.GetComponent<RedPointComponent>();
 		if (component != null)
 		{
@@ -59,7 +59,7 @@ public class SBSectPlaqueStylePlaqueItemUIController : ScrollItemBaseUIControlle
 				component.mDynamicParams.Clear();
 			}
 			component.mDynamicParams.Add(m_plaqueId.ToString());
-			component._0024Fpb();
+			component._0024nPb();
 		}
 	}
 }

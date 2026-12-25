@@ -3632,5 +3632,169 @@
         "Count": 90
       }
     ]
+  },
+  {
+    "ID": 10163,
+    "CardPoolId": 1670,
+    "ExchangeTimes": 99,
+    "OtherConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400000007,
+        "Count": 1
+      }
+    ],
+    "OtherGiveItems": [
+      {
+        "ItemType": "ItemType_Currency",
+        "ItemId": 8,
+        "Count": 400
+      }
+    ]
+  },
+  {
+    "ID": 10164,
+    "CardPoolId": 1670,
+    "ExchangeItemIds": [
+      401110200,
+      401114800,
+      401101600
+    ],
+    "ItemNum": 60,
+    "ExchangeTimes": 1,
+    "OtherConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400000007,
+        "Count": 1
+      }
+    ]
+  },
+  {
+    "ID": 10165,
+    "CardPoolId": 1670,
+    "ExchangeItemIds": [
+      401110200,
+      401114800,
+      401101600
+    ],
+    "ItemNum": 60,
+    "IsStarFull": true,
+    "ExchangeTimes": 1,
+    "OtherConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400000010,
+        "Count": 90
+      }
+    ]
+  },
+  {
+    "ID": 10166,
+    "CardPoolId": 1671,
+    "ExchangeTimes": 99,
+    "OtherConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400000007,
+        "Count": 1
+      }
+    ],
+    "OtherGiveItems": [
+      {
+        "ItemType": "ItemType_Currency",
+        "ItemId": 8,
+        "Count": 400
+      }
+    ]
+  },
+  {
+    "ID": 10167,
+    "CardPoolId": 1671,
+    "ExchangeItemIds": [
+      401106600,
+      401108900
+    ],
+    "ItemNum": 60,
+    "ExchangeTimes": 1,
+    "OtherConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400000007,
+        "Count": 1
+      }
+    ]
+  },
+  {
+    "ID": 10168,
+    "CardPoolId": 1671,
+    "ExchangeItemIds": [
+      401106600,
+      401108900
+    ],
+    "ItemNum": 60,
+    "IsStarFull": true,
+    "ExchangeTimes": 1,
+    "OtherConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400000010,
+        "Count": 90
+      }
+    ]
+  },
+  {
+    "ID": 10169,
+    "CardPoolId": 1675,
+    "ExchangeTimes": 99,
+    "OtherConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400000007,
+        "Count": 1
+      }
+    ],
+    "OtherGiveItems": [
+      {
+        "ItemType": "ItemType_Currency",
+        "ItemId": 8,
+        "Count": 400
+      }
+    ]
+  },
+  {
+    "ID": 10170,
+    "CardPoolId": 1675,
+    "ExchangeItemIds": [
+      401108600,
+      401115400
+    ],
+    "ItemNum": 60,
+    "ExchangeTimes": 1,
+    "OtherConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400000007,
+        "Count": 1
+      }
+    ]
+  },
+  {
+    "ID": 10171,
+    "CardPoolId": 1675,
+    "ExchangeItemIds": [
+      401108600,
+      401115400
+    ],
+    "ItemNum": 60,
+    "IsStarFull": true,
+    "ExchangeTimes": 1,
+    "OtherConsumeItems": [
+      {
+        "ItemType": "ItemType_Item",
+        "ItemId": 400000010,
+        "Count": 90
+      }
+    ]
   }
 ]

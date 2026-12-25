@@ -10,25 +10,25 @@ namespace BlackJack.ProjectU.Common;
 public class ActorSkillNonNormalWithDistanceDampedDamage : ActorSkillNonNormalAttackBase
 {
 	[CompilerGenerated]
-	private int _0024RO;
+	private int _0024ap;
 
 	[CompilerGenerated]
-	private int _0024sO;
+	private int _0024Ap;
 
 	[CompilerGenerated]
-	private int _0024SO;
+	private int _0024bp;
 
 	public int P1
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024RO;
+			return _0024ap;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024RO = value;
+			_0024ap = value;
 		}
 	}
 
@@ -37,12 +37,12 @@ public class ActorSkillNonNormalWithDistanceDampedDamage : ActorSkillNonNormalAt
 		[CompilerGenerated]
 		get
 		{
-			return _0024sO;
+			return _0024Ap;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024sO = value;
+			_0024Ap = value;
 		}
 	}
 
@@ -51,31 +51,31 @@ public class ActorSkillNonNormalWithDistanceDampedDamage : ActorSkillNonNormalAt
 		[CompilerGenerated]
 		get
 		{
-			return _0024SO;
+			return _0024bp;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024SO = value;
+			_0024bp = value;
 		}
 	}
 
-	public ActorSkillNonNormalWithDistanceDampedDamage(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillNonNormalWithDistanceDampedDamage(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 		P1 = m_conf.FuncParams.get_Item(0);
 		P2 = ((m_conf.FuncParams.Count > 1) ? m_conf.FuncParams.get_Item(1) : 0);
 		P3 = ((m_conf.FuncParams.Count > 2) ? m_conf.FuncParams.get_Item(2) : 0);
 	}
 
-	public override void _0024CTC(BattleActorBase _1, bool _1, bool _1, bool _1, bool _1, out DamageInfo _1, out HealInfo _1)
+	public override void _0024CUC(BattleActorBase p1, bool p2, bool p3, bool p4, bool p5, out DamageInfo p6, out HealInfo p7)
 	{
-		base._0024CTC(_1, _1, _1, _1, _1, out _1, out _1);
-		if (!_0024pCA())
+		base._0024CUC(p1, p2, p3, p4, p5, out p6, out p7);
+		if (!_0024uCA())
 		{
 			return;
 		}
-		int num = _1._0024SFC()._0024Cf(m_owner._0024SFC()) - 1;
+		int num = p1._0024oGC()._0024Cf(m_owner._0024oGC()) - 1;
 		if (num >= P3 && P3 > 0)
 		{
 			num = P3;
@@ -85,22 +85,22 @@ public class ActorSkillNonNormalWithDistanceDampedDamage : ActorSkillNonNormalAt
 			int num2 = num * P1;
 			if (num2 >= 10000)
 			{
-				_1.m_damage = 1;
+				p6.m_damage = 1;
 				return;
 			}
-			_1.m_damage = (int)(long)(new Fix64(_1.m_damage) * ((Formula.Fix64_10000 - new Fix64(num2)) / Formula.Fix64_10000));
-			_1.m_damage = ((_1.m_damage < 1) ? 1 : _1.m_damage);
+			p6.m_damage = (int)(long)(new Fix64(p6.m_damage) * ((Formula.Fix64_10000 - new Fix64(num2)) / Formula.Fix64_10000));
+			p6.m_damage = ((p6.m_damage < 1) ? 1 : p6.m_damage);
 		}
 	}
 
-	public override void _0024NtC(List<BattleGridInfo4Attack> _1, BattleGrid _1, BattleGrid _1)
+	public override void _0024NuC(List<BattleGridInfo4Attack> p1, BattleGrid p2, BattleGrid p3)
 	{
 		if (P2 == 0 || P2 != 1)
 		{
 			return;
 		}
 		List<BattleGridInfo4Attack> list = new List<BattleGridInfo4Attack>();
-		foreach (BattleGridInfo4Attack item in _1)
+		foreach (BattleGridInfo4Attack item in p1)
 		{
 			list.Add(item);
 			if (item.m_attackable)
@@ -108,7 +108,7 @@ public class ActorSkillNonNormalWithDistanceDampedDamage : ActorSkillNonNormalAt
 				break;
 			}
 		}
-		_1.Clear();
-		_1.AddRange(list);
+		p1.Clear();
+		p1.AddRange(list);
 	}
 }

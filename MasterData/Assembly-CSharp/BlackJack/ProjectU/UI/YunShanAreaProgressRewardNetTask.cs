@@ -10,9 +10,9 @@ public class YunShanAreaProgressRewardNetTask : NetWorkTaskBase
 
 	public List<BagItem> RewardList { get; set; }
 
-	public YunShanAreaProgressRewardNetTask(int _1)
+	public YunShanAreaProgressRewardNetTask(int p1)
 	{
-		m_areaId = _1;
+		m_areaId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,13 +32,13 @@ public class YunShanAreaProgressRewardNetTask : NetWorkTaskBase
 		m_playerContext.EventOnYunShanAreaProgressRewardGetAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1, List<BagItem> _1)
+	private void OnAck(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 != null)
+		if (p3 != null)
 		{
-			RewardList = _1;
+			RewardList = p3;
 		}
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

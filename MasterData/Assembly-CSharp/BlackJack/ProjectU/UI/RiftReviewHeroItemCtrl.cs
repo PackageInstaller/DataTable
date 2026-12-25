@@ -31,18 +31,18 @@ public class RiftReviewHeroItemCtrl : UIControllerBase
 		m_clickBtn.onClick.AddListener(OnClick);
 	}
 
-	public void ShowInfo(int _1)
+	public void ShowInfo(int p1)
 	{
-		m_charId = _1;
-		if (_1 == 0)
+		m_charId = p1;
+		if (p1 == 0)
 		{
-			m_mainStateCtrl.SetToUIStateExtra("Empty", true);
+			m_mainStateCtrl.SetToUIStateExtra("Empty", p2: true);
 			return;
 		}
 		m_mainStateCtrl.SetToUIStateExtra("Normal");
-		UIUtility.SetHeadIcon(m_charImage, _1);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
-		UIUtility.SetCircleRarityImgByCharId(_1, configDataCharacterInfo.Rarity, m_rarityImage);
+		UIUtility.SetHeadIcon(m_charImage, p1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
+		UIUtility.SetCircleRarityImgByCharId(p1, configDataCharacterInfo.Rarity, m_rarityImage);
 	}
 
 	private void OnClick()

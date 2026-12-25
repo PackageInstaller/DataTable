@@ -71,11 +71,11 @@ public class YunShanRepeatChallengeItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_levelId = _1;
-		bool flag = GameStaticVar.gamePlayer._0024uFe(m_levelId, out var _2);
-		if (!flag && (_2 == 12909 || _2 == 12910 || _2 == 2005))
+		m_levelId = p1;
+		bool flag = GameStaticVar.gamePlayer._0024Ehe(m_levelId, out var p2);
+		if (!flag && (p2 == 12909 || p2 == 12910 || p2 == 2005))
 		{
 			flag = true;
 		}
@@ -85,19 +85,19 @@ public class YunShanRepeatChallengeItemUIController : UIControllerBase
 		UIUtility.AddItemInfoToListByDropGroup(flag ? configDataYunShanRepeatInfo.DropId : configDataYunShanRepeatInfo.FirstDropId, list);
 		foreach (CommonItemIconUIController reward in m_rewardList)
 		{
-			reward.SetActiveSafely(_1: false);
+			reward.SetActiveSafely(p2: false);
 		}
 		foreach (ItemInfo item in list)
 		{
 			int num = list.IndexOf(item);
 			if (num < m_rewardList.Count)
 			{
-				m_rewardList.get_Item(num).SetActiveSafely(_1: true);
+				m_rewardList.get_Item(num).SetActiveSafely(p2: true);
 				m_rewardList.get_Item(num).SetItemInfo(item);
 			}
 		}
-		m_nameText.text = ConfigDataUtils._0024MGb(configDataYunShanRepeatInfo.NameStrKey);
-		m_levelText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip1), configDataYunShanRepeatInfo.Level);
+		m_nameText.text = ConfigDataUtils._0024Shb(configDataYunShanRepeatInfo.NameStrKey);
+		m_levelText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelTip1), configDataYunShanRepeatInfo.Level);
 		m_energyText.text = (flag ? configDataYunShanRepeatInfo.UseEnergy.ToString() : configDataYunShanRepeatInfo.FirstUseEnergy.ToString());
 		m_titleStateCtrl.SetToUIStateExtra("Repeat");
 	}

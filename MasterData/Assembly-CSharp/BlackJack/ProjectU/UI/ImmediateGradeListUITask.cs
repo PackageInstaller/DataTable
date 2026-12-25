@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Common.Components.Base;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ImmediateGradeListUITask(string _1) : UITask(typeof(ImmediateGradeListUITask).Name)
+public sealed class ImmediateGradeListUITask(string p1) : UITask(typeof(ImmediateGradeListUITask).Name)
 {
 	private ImmediateGradeListUIController m_mainCtrl;
 
@@ -42,11 +42,11 @@ public sealed class ImmediateGradeListUITask(string _1) : UITask(typeof(Immediat
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ImmediateGradeListUITask StartTask(BagItem _1)
+	public static ImmediateGradeListUITask StartTask(BagItem p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(ImmediateGradeListUITask).Name);
-		uIIntentCustom.SetParam("BagItem", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is ImmediateGradeListUITask result))
+		uIIntentCustom.SetParam("BagItem", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is ImmediateGradeListUITask result))
 		{
 			Debug.LogError("start ImmediateGradeListUITask error! ");
 			return null;
@@ -54,10 +54,10 @@ public sealed class ImmediateGradeListUITask(string _1) : UITask(typeof(Immediat
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -70,10 +70,10 @@ public sealed class ImmediateGradeListUITask(string _1) : UITask(typeof(Immediat
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -84,9 +84,9 @@ public sealed class ImmediateGradeListUITask(string _1) : UITask(typeof(Immediat
 	protected override void UpdateDataCache()
 	{
 		m_actors.Clear();
-		foreach (IStaticActor item in m_playerContext.GamePlayer._0024QmD().ToList())
+		foreach (IStaticActor item in m_playerContext.GamePlayer._0024SnD().ToList())
 		{
-			if (m_playerContext.GamePlayer._0024aMD(item._0024MIC(), m_item.m_itemId, out var ) ||  == 3024)
+			if (m_playerContext.GamePlayer._0024cND(item._0024IJC(), m_item.m_itemId, out var p) || p == 3024)
 			{
 				m_actors.Add(item as StaticActor);
 			}
@@ -128,7 +128,7 @@ public sealed class ImmediateGradeListUITask(string _1) : UITask(typeof(Immediat
 			m_mainCtrl.SetButtonClickListener("m_closeButton", ImmediateGradeListUIController_OnBack);
 			m_mainCtrl.SetButtonClickListener("m_useButton", OnUpgradeCb);
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -137,7 +137,7 @@ public sealed class ImmediateGradeListUITask(string _1) : UITask(typeof(Immediat
 		{
 			m_mainCtrl = null;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
 		base.ClearAllContextAndRes();
 	}
 
@@ -145,7 +145,7 @@ public sealed class ImmediateGradeListUITask(string _1) : UITask(typeof(Immediat
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIState(), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateUIState(), p2: true, (UIProcess p1, bool p2) =>
 			{
 			});
 		}
@@ -156,16 +156,16 @@ public sealed class ImmediateGradeListUITask(string _1) : UITask(typeof(Immediat
 	{
 	}
 
-	private void ImmediateGradeListUIController_OnBack(UIControllerBase _1)
+	private void ImmediateGradeListUIController_OnBack(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIState(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			m_mainCtrl.CleanCache();
 			Pause();
 		});
 	}
 
-	private void OnUpgradeCb(UIControllerBase _1)
+	private void OnUpgradeCb(UIControllerBase p1)
 	{
 		if (!(m_mainCtrl.m_curCtrl == null))
 		{
@@ -173,9 +173,9 @@ public sealed class ImmediateGradeListUITask(string _1) : UITask(typeof(Immediat
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_item = uIIntentCustom.GetClassParam<BagItem>("BagItem");
 		}

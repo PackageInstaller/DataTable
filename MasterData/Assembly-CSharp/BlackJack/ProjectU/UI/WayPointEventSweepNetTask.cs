@@ -15,10 +15,10 @@ public class WayPointEventSweepNetTask : NetWorkTaskBase
 
 	public int WorldMapId => m_wayPointEventId;
 
-	public WayPointEventSweepNetTask(int _1, int _1)
+	public WayPointEventSweepNetTask(int p1, int p2)
 	{
-		m_wayPointId = _1;
-		m_wayPointEventId = _1;
+		m_wayPointId = p1;
+		m_wayPointEventId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -39,10 +39,10 @@ public class WayPointEventSweepNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendWayPointEventSweepReq(m_wayPointId, m_wayPointEventId);
 	}
 
-	private void OnEventOnChangeWorld(int _1, List<BagItem> _1)
+	private void OnEventOnChangeWorld(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		m_rewardItems = _1;
+		Result = p1;
+		m_rewardItems = p2;
 		Stop();
 	}
 }

@@ -42,19 +42,19 @@ public class JiuRuTowerSubLevelViewUIController : UIControllerBase
 		}
 	}
 
-	public void Init(Action<int> _1)
+	public void Init(Action<int> p1)
 	{
 		EventOnDescButtonClick = null;
-		EventOnDescButtonClick += _1;
+		EventOnDescButtonClick += p1;
 		m_button.OnClick.AddListener(OnDescButtonClick);
 	}
 
-	public void UpdateItem(bool _1, int _1, bool _1 = true, bool _1 = false, int _1 = 0, bool _1 = false)
+	public void UpdateItem(bool p1, int p2, bool p3 = true, bool p4 = false, int p5 = 0, bool p6 = false)
 	{
-		SubLevelId = _1;
-		ConfigDataJiuruSubLevelInfo configDataJiuruSubLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruSubLevelInfo(_1);
+		SubLevelId = p2;
+		ConfigDataJiuruSubLevelInfo configDataJiuruSubLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruSubLevelInfo(p2);
 		List<int> list = null;
-		list = ((!_1) ? new List<int>() : JiuRuTowerUtil.GetLockedCharacterIdListBySubLevelId(_1));
+		list = ((!p6) ? new List<int>() : JiuRuTowerUtil.GetLockedCharacterIdListBySubLevelId(p2));
 		string empty = string.Empty;
 		switch (configDataJiuruSubLevelInfo.Type)
 		{
@@ -77,7 +77,7 @@ public class JiuRuTowerSubLevelViewUIController : UIControllerBase
 			empty = "None";
 			break;
 		default:
-			Debug.LogError($"JiuRuTowerSubLevelViewUIController.UpdateItem subLevelConfig.Type Error ID : {_1}");
+			Debug.LogError($"JiuRuTowerSubLevelViewUIController.UpdateItem subLevelConfig.Type Error ID : {p2}");
 			empty = "Ice";
 			break;
 		}
@@ -89,7 +89,7 @@ public class JiuRuTowerSubLevelViewUIController : UIControllerBase
 		}
 		for (int i = 0; i < m_heroIconList.Count; i++)
 		{
-			m_heroIconList.get_Item(i).SetActiveSafely(_1: true);
+			m_heroIconList.get_Item(i).SetActiveSafely(p2: true);
 			CommonUIStateController component = m_heroIconList.get_Item(i).gameObject.GetComponent<CommonUIStateController>();
 			if (!(component == null))
 			{
@@ -109,17 +109,17 @@ public class JiuRuTowerSubLevelViewUIController : UIControllerBase
 				JiuRuTowerHeroIconUIController component3 = gameObject.GetComponent<JiuRuTowerHeroIconUIController>();
 				if (component3 != null)
 				{
-					component3.SetActiveSafely(_1: true);
+					component3.SetActiveSafely(p2: true);
 					component3.UpdateHeroIcon(list.get_Item(j));
 				}
 			}
 			else
 			{
-				gameObject.SetActiveSafely(_1: false);
+				gameObject.SetActiveSafely(p2: false);
 			}
 		}
-		bool flag = _1 && SubLevelId == _1;
-		m_stateCtrl.SetToUIStateExtra((!_1 | flag) ? "Normal" : "Break", _1);
+		bool flag = p4 && SubLevelId == p5;
+		m_stateCtrl.SetToUIStateExtra((!p1 | flag) ? "Normal" : "Break", p3);
 	}
 
 	private void OnDescButtonClick()

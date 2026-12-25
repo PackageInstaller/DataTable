@@ -61,23 +61,23 @@ public class TravelDispatchFoodSelectUIController : UIControllerBase
 		CardPool.Setup(m_prefabFoodCard, m_foodLayout.gameObject);
 		FakeCardPool = new GameObjectPool<TravelDispatchFoodTinyFakeCard>();
 		FakeCardPool.Setup(m_prefabFakeCard.gameObject, m_btnFakeArea.gameObject);
-		SetButtonClickListener("m_btnBg", delegate
+		SetButtonClickListener("m_btnBg", (UIControllerBase p1) =>
 		{
 			Hide();
 		});
-		SetButtonClickListener("m_btnClose", delegate
+		SetButtonClickListener("m_btnClose", (UIControllerBase p1) =>
 		{
 			Hide();
 		});
 	}
 
-	public void Show(float _1)
+	public void Show(float p1)
 	{
 		if (!IsShow)
 		{
-			transform.SetPositionY(_1);
+			transform.SetPositionY(p1);
 			m_panelStateCtrl.SetToUIStateExtra("Show");
-			m_btnBg.SetActiveSafely(_1: true);
+			m_btnBg.SetActiveSafely(p2: true);
 			IsShow = true;
 			List<ConfigDataHomeTravelFoodFixInfo> foodCfgsToShow = TravelUIUtility.GetFoodCfgsToShow();
 			RefreshCards(foodCfgsToShow);
@@ -88,28 +88,28 @@ public class TravelDispatchFoodSelectUIController : UIControllerBase
 	public void Hide()
 	{
 		m_panelStateCtrl.SetToUIStateExtra("Close");
-		m_btnBg.SetActiveSafely(_1: false);
+		m_btnBg.SetActiveSafely(p2: false);
 		IsShow = false;
 	}
 
-	private void RefreshCards(List<ConfigDataHomeTravelFoodFixInfo> _1)
+	private void RefreshCards(List<ConfigDataHomeTravelFoodFixInfo> p1)
 	{
 		TravelDispatchUITask travelDispatchUITask = UIManager.Instance.FindUITaskWithName(typeof(TravelDispatchUITask).Name) as TravelDispatchUITask;
-		m_txtEmpty.SetActiveSafely(_1.Count == 0);
+		m_txtEmpty.SetActiveSafely(p1.Count == 0);
 		CardPool.Deactive();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			ConfigDataHomeTravelFoodFixInfo configDataHomeTravelFoodFixInfo = _1.get_Item(i);
+			ConfigDataHomeTravelFoodFixInfo configDataHomeTravelFoodFixInfo = p1.get_Item(i);
 			int foodId = configDataHomeTravelFoodFixInfo.ID;
 			ConfigDataItemInfo foodItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(foodId);
-			int bagAmount = m_playerContext.GamePlayer._0024Qtd(foodId, ItemType.ItemType_HomeFood);
-			int num = Enumerable.Count(travelDispatchUITask.m_allFoods, (int num3) => num3 == foodId);
-			int num2 = Mathf.Max(0, bagAmount - num);
+			int bagAmount = m_playerContext.GamePlayer._0024Sud(foodId, ItemType.ItemType_HomeFood);
+			int num = Enumerable.Count(travelDispatchUITask.m_allFoods, (int num2) => num2 == foodId);
+			int p2 = Mathf.Max(0, bagAmount - num);
 			TravelDispatchFoodCard travelDispatchFoodCard = CardPool.Allocate();
-			travelDispatchFoodCard.SetFoodInfo(foodItemInfo, configDataHomeTravelFoodFixInfo, num2, bagAmount);
+			travelDispatchFoodCard.SetFoodInfo(foodItemInfo, configDataHomeTravelFoodFixInfo, p2, bagAmount);
 			travelDispatchFoodCard.SetCardClickListener((UIControllerBase uIControllerBase) =>
 			{
-				TravelUITask.Log($"clicked {foodId} {ConfigDataUtils._0024MGb(foodItemInfo.ItemNameStrKey)} {bagAmount}");
+				TravelUITask.Log($"clicked {foodId} {ConfigDataUtils._0024Shb(foodItemInfo.ItemNameStrKey)} {bagAmount}");
 				if (EventOnFoodCardClicked != null)
 				{
 					EventOnFoodCardClicked(uIControllerBase as TravelDispatchFoodCard);
@@ -131,10 +131,10 @@ public class TravelDispatchFoodSelectUIController : UIControllerBase
 			}
 			if (travelDispatchUITask == null || travelDispatchUITask.m_detailUICtrl == null)
 			{
-				m_btnFakeArea.gameObject.SetActiveSafely(_1: false);
+				m_btnFakeArea.gameObject.SetActiveSafely(p2: false);
 				return;
 			}
-			m_btnFakeArea.gameObject.SetActiveSafely(_1: true);
+			m_btnFakeArea.gameObject.SetActiveSafely(p2: true);
 			m_btnFakeArea.transform.position = travelDispatchUITask.m_detailUICtrl.m_foodLayout.transform.position;
 			(m_btnFakeArea.transform as RectTransform).sizeDelta = (travelDispatchUITask.m_detailUICtrl.m_foodLayout.transform as RectTransform).sizeDelta;
 			(m_prefabFakeCard.transform as RectTransform).sizeDelta = (travelDispatchUITask.m_detailUICtrl.m_foodPrefab.transform as RectTransform).sizeDelta;
@@ -144,11 +144,11 @@ public class TravelDispatchFoodSelectUIController : UIControllerBase
 				TravelDispatchFoodTinyFakeCard travelDispatchFoodTinyFakeCard = FakeCardPool.Allocate();
 				travelDispatchFoodTinyFakeCard.transform.position = travelDispatchFoodTinyCard.transform.position;
 				travelDispatchFoodTinyFakeCard.m_slot = travelDispatchFoodTinyCard.m_slot;
-				travelDispatchFoodTinyFakeCard.SetCardClickListener((UIControllerBase uIControllerBase) =>
+				travelDispatchFoodTinyFakeCard.SetCardClickListener((UIControllerBase p1) =>
 				{
 					if (EventOnFoodTinyFakeCardClicked != null)
 					{
-						EventOnFoodTinyFakeCardClicked(uIControllerBase as TravelDispatchFoodTinyFakeCard);
+						EventOnFoodTinyFakeCardClicked(p1 as TravelDispatchFoodTinyFakeCard);
 					}
 				});
 			}
@@ -159,8 +159,8 @@ public class TravelDispatchFoodSelectUIController : UIControllerBase
 		}
 	}
 
-	public TravelDispatchFoodCard FindCardById(int _1)
+	public TravelDispatchFoodCard FindCardById(int p1)
 	{
-		return CardPool.GetList().Find((TravelDispatchFoodCard travelDispatchFoodCard) => travelDispatchFoodCard.gameObject.activeSelf && travelDispatchFoodCard.m_foodId == _1);
+		return CardPool.GetList().Find((TravelDispatchFoodCard travelDispatchFoodCard) => travelDispatchFoodCard.gameObject.activeSelf && travelDispatchFoodCard.m_foodId == p1);
 	}
 }

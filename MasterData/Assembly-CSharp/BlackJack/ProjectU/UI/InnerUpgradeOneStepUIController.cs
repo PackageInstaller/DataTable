@@ -102,11 +102,11 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_matPool.Setup(m_materialProto, m_materialRoot);
 		m_countSliderCtrl = GameObjectUtility.AddControllerToGameObject<UpgradeCountSliderCtrl>(m_sliderRoot);
-		m_countSliderCtrl.ActionOnUpgradeCountChange = (int num) =>
+		m_countSliderCtrl.ActionOnUpgradeCountChange = (int p1) =>
 		{
-			FillForcePoint(num);
-			FillProperties(num);
-			FillMaterials(num);
+			FillForcePoint(p1);
+			FillProperties(p1);
+			FillMaterials(p1);
 		};
 		m_propertyCtrlList.Clear();
 		m_propertyCtrlList.Add(GameObjectUtility.AddControllerToGameObject<InnerForcePropertyItemUIController>(m_property1));
@@ -118,11 +118,11 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 		m_batchExchangeBtn.AddClickListener(OnBatchExchangeBtnClick);
 	}
 
-	public void ShowUI(int _1)
+	public void ShowUI(int p1)
 	{
-		m_actor = InnerFakeStaticActorHelper.GetStaticActor(_1);
-		int num = m_actor._0024Dmd();
-		m_countSliderCtrl.UpdateSliderInfo(m_countSliderCtrl.UpgradeCount, num);
+		m_actor = InnerFakeStaticActorHelper.GetStaticActor(p1);
+		int p2 = m_actor._0024Fnd();
+		m_countSliderCtrl.UpdateSliderInfo(m_countSliderCtrl.UpgradeCount, p2);
 		FillForcePoint(m_countSliderCtrl.UpgradeCount);
 		FillProperties(m_countSliderCtrl.UpgradeCount);
 		FillMaterials(m_countSliderCtrl.UpgradeCount);
@@ -134,34 +134,34 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 		FillMaterials(m_countSliderCtrl.UpgradeCount);
 	}
 
-	private void FillForcePoint(int _1)
+	private void FillForcePoint(int p1)
 	{
-		CharacterInnerForceInfo characterInnerForceInfo = m_actor._0024Amd();
+		CharacterInnerForceInfo characterInnerForceInfo = m_actor._0024Cnd();
 		GameObjectUtility.SetGameObjectChildrenActiveCount(m_forcePointParentFrom.gameObject, characterInnerForceInfo.Point);
-		int num = characterInnerForceInfo.Point + _1 * 2;
+		int num = characterInnerForceInfo.Point + p1 * 2;
 		GameObjectUtility.SetGameObjectChildrenActiveCount(m_forcePointParentTo.gameObject, (num <= 2) ? 2 : Math.Min(num, 6));
 	}
 
-	private void FillProperties(int _1)
+	private void FillProperties(int p1)
 	{
 		m_maxedPropertiesIds.Clear();
-		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(m_actor._0024MIC());
+		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(m_actor._0024IJC());
 		ConfigDataInnerForceRefinedTemplateInfo configDataInnerForceRefinedTemplateInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceRefinedTemplateInfo(configDataInnerForceCharacterInfo.RefinedTemplateId);
-		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_OneClickInnerForceRefinedPropertyIncreaseRatio;
-		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
-		CharacterInnerForceInfo characterInnerForceInfo = m_actor._0024Amd();
+		ConfigableConstId p2 = ConfigableConstId.ConfigableConstId_OneClickInnerForceRefinedPropertyIncreaseRatio;
+		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(p2);
+		CharacterInnerForceInfo characterInnerForceInfo = m_actor._0024Cnd();
 		for (int i = 0; i < m_propertyCtrlList.Count; i++)
 		{
 			if (i >= configDataInnerForceRefinedTemplateInfo.TotalProperties.Count)
 			{
-				m_propertyCtrlList.get_Item(i).UpdateView(PropertiesId.PropertiesId_Level, 0, 0, 0, _1: false);
+				m_propertyCtrlList.get_Item(i).UpdateView(PropertiesId.PropertiesId_Level, 0, 0, 0, p5: false);
 				continue;
 			}
 			CommonPropertyInfo commonPropertyInfo = configDataInnerForceRefinedTemplateInfo.TotalProperties.get_Item(i);
-			int val = (int)Math.Ceiling((double)commonPropertyInfo.Value * 1.0 * (double)_1 * (double)configDataConfigableConstInt / 10000.0);
+			int val = (int)Math.Ceiling((double)commonPropertyInfo.Value * 1.0 * (double)p1 * (double)configDataConfigableConstInt / 10000.0);
 			characterInnerForceInfo.TotalProperties.TryGetValue(commonPropertyInfo.Id, out var value);
 			int num = Math.Min(val, commonPropertyInfo.Value - value);
-			m_propertyCtrlList.get_Item(i).UpdateView(commonPropertyInfo.Id, value, num, commonPropertyInfo.Value, _1: true);
+			m_propertyCtrlList.get_Item(i).UpdateView(commonPropertyInfo.Id, value, num, commonPropertyInfo.Value, p5: true);
 			if (num <= 0)
 			{
 				m_maxedPropertiesIds.Add(commonPropertyInfo.Id);
@@ -169,18 +169,18 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 		}
 	}
 
-	private void FillMaterials(int _1)
+	private void FillMaterials(int p1)
 	{
 		int num = 0;
 		int num2 = 0;
 		m_matPool.Deactive();
 		m_batchExchangeMaterials.Clear();
-		foreach (ItemInfo item in (from itemInfo in m_actor._0024Emd(_1)
+		foreach (ItemInfo item in (from itemInfo in m_actor._0024Gnd(p1)
 			orderby ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId).RewardSortIndex descending
 			select itemInfo).ToList())
 		{
 			CharacterInnerMatUIController characterInnerMatUIController = m_matPool.Allocate();
-			characterInnerMatUIController.ShowView(m_actor._0024MIC(), item);
+			characterInnerMatUIController.ShowView(m_actor._0024IJC(), item);
 			characterInnerMatUIController.OnEventProp = (CharacterInnerMatUIController characterInnerMatUIController2) =>
 			{
 				if (ActionOnMaterialClick != null)
@@ -188,35 +188,35 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 					ActionOnMaterialClick(characterInnerMatUIController2.ItemInfo);
 				}
 			};
-			int num3 = GameStaticVar.gamePlayer._0024rtd(item.ItemType, item.ItemId);
+			int num3 = GameStaticVar.gamePlayer._0024tud(item.ItemType, item.ItemId);
 			if (num3 < item.Count)
 			{
-				ItemInfo neededCommonExchangeMaterialCount = GetNeededCommonExchangeMaterialCount(item, out var _2);
+				ItemInfo neededCommonExchangeMaterialCount = GetNeededCommonExchangeMaterialCount(item, out var p2);
 				if (neededCommonExchangeMaterialCount != null)
 				{
 					num += neededCommonExchangeMaterialCount.Count;
 					num2 = neededCommonExchangeMaterialCount.ItemId;
-					m_batchExchangeMaterials.Add(new BlackJack.UtilityTools.Tuple<ItemInfo, int, int>(neededCommonExchangeMaterialCount, _2, item.Count - num3));
+					m_batchExchangeMaterials.Add(new BlackJack.UtilityTools.Tuple<ItemInfo, int, int>(neededCommonExchangeMaterialCount, p2, item.Count - num3));
 				}
 			}
 		}
 		m_commonExchangeMaterialItem.SetActiveSafely(num > 0);
 		m_commonExchangeBtn.SetActiveSafely(num > 0);
-		int num4 = GameStaticVar.gamePlayer._0024Qtd(num2, ItemType.ItemType_Material);
+		int num4 = GameStaticVar.gamePlayer._0024Sud(num2, ItemType.ItemType_Material);
 		UIUtility.SetItemIcon(m_commonExchangeMaterialIcon, num2);
-		string text = ((num4 >= num) ? $"<color=#23ED7DFF>{num}</color>/{num4}" : $"<color=#F31B19FF>{num}</color>/{num4}");
-		m_commonExchangeMaterialCount.SetTextSafely(text);
-		bool flag = GameStaticVar.gamePlayer._0024HnD(m_actor._0024MIC(), _1, out var _);
+		string p3 = ((num4 >= num) ? $"<color=#23ED7DFF>{num}</color>/{num4}" : $"<color=#F31B19FF>{num}</color>/{num4}");
+		m_commonExchangeMaterialCount.SetTextSafely(p3);
+		bool flag = GameStaticVar.gamePlayer._0024JoD(m_actor._0024IJC(), p1, out var _);
 		if (m_upgradeBtnState != null)
 		{
 			m_upgradeBtnState.SetToUIStateExtra(flag ? "Normal" : "Gray");
 		}
 	}
 
-	private ItemInfo GetNeededCommonExchangeMaterialCount(ItemInfo _1, out int _1)
+	private ItemInfo GetNeededCommonExchangeMaterialCount(ItemInfo p1, out int p2)
 	{
-		_1 = 0;
-		List<GetPathData> itemPathDataList = UIUtility.GetItemPathDataList(_1.ItemId, _1.ItemType);
+		p2 = 0;
+		List<GetPathData> itemPathDataList = UIUtility.GetItemPathDataList(p1.ItemId, p1.ItemType);
 		if (itemPathDataList == null)
 		{
 			return null;
@@ -227,14 +227,14 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 			{
 				continue;
 			}
-			int num = _1.Count - GameStaticVar.gamePlayer._0024rtd(_1.ItemType, _1.ItemId);
+			int num = p1.Count - GameStaticVar.gamePlayer._0024tud(p1.ItemType, p1.ItemId);
 			if (num > 0)
 			{
 				ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataExchangeStoreItemInfo(item.ID);
 				if (configDataExchangeStoreItemInfo != null && configDataExchangeStoreItemInfo.NeedItems.Count != 0)
 				{
 					ItemInfo itemInfo = configDataExchangeStoreItemInfo.NeedItems.get_Item(0).Copy();
-					_1 = item.ID;
+					p2 = item.ID;
 					itemInfo.Count = num * configDataExchangeStoreItemInfo.NeedItems.get_Item(0).Count;
 					return itemInfo;
 				}
@@ -243,13 +243,13 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 		return null;
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -266,7 +266,7 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 	{
 		if (ActionOnUpgradeClick != null)
 		{
-			ActionOnUpgradeClick(m_actor._0024MIC(), m_countSliderCtrl.UpgradeCount);
+			ActionOnUpgradeClick(m_actor._0024IJC(), m_countSliderCtrl.UpgradeCount);
 		}
 	}
 
@@ -276,13 +276,13 @@ public class InnerUpgradeOneStepUIController : UIControllerBase
 		{
 			return;
 		}
-		if (m_batchExchangeMaterials.Sum((BlackJack.UtilityTools.Tuple<ItemInfo, int, int> tuple) => tuple.Item1.Count) > GameStaticVar.gamePlayer._0024Qtd(m_batchExchangeMaterials.get_Item(0).Item1.ItemId, m_batchExchangeMaterials.get_Item(0).Item1.ItemType))
+		if (m_batchExchangeMaterials.Sum((BlackJack.UtilityTools.Tuple<ItemInfo, int, int> p1) => p1.Item1.Count) > GameStaticVar.gamePlayer._0024Sud(m_batchExchangeMaterials.get_Item(0).Item1.ItemId, m_batchExchangeMaterials.get_Item(0).Item1.ItemType))
 		{
 			TipWindowUITask.ShowTipWindow(5603, TipWindowUITask.TipType.Normal);
 		}
 		else if (ActionOnBatchExchangeMaterial != null)
 		{
-			ActionOnBatchExchangeMaterial(m_batchExchangeMaterials.Select((BlackJack.UtilityTools.Tuple<ItemInfo, int, int> tuple) => new UTuple<int, int>(tuple.Item2, tuple.Item3)).ToList());
+			ActionOnBatchExchangeMaterial(m_batchExchangeMaterials.Select((BlackJack.UtilityTools.Tuple<ItemInfo, int, int> p1) => new UTuple<int, int>(p1.Item2, p1.Item3)).ToList());
 		}
 	}
 }

@@ -15,7 +15,7 @@ public abstract class ActivityCampDataSectionBase : DataSection
 
 	public List<int> m_rewardReceivedCollection = new List<int>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_ActivityCamp;
 	}
@@ -30,7 +30,7 @@ public abstract class ActivityCampDataSectionBase : DataSection
 		m_rewardReceivedCollection.Clear();
 	}
 
-	protected void _0024xuc()
+	protected void _0024svc()
 	{
 		foreach (KeyValuePair<int, ActivityOperationInCampInfo> operationInCampInfo in m_operationInCampInfos)
 		{
@@ -42,7 +42,7 @@ public abstract class ActivityCampDataSectionBase : DataSection
 			ConfigDataActivityOperationInCamp configDataActivityOperationInCamp = ConfigDataLoader.Instance.GetConfigDataActivityOperationInCamp(operationInCampInfo.Key);
 			if (configDataActivityOperationInCamp == null)
 			{
-				DebugUtility._0024rdb("ActivityCampDataSectionBase::InitCharInCamp2ShowTypes ActivityOperationInCamp not found, id={0}", operationInCampInfo.Key);
+				DebugUtility._0024WDb("ActivityCampDataSectionBase::InitCharInCamp2ShowTypes ActivityOperationInCamp not found, id={0}", operationInCampInfo.Key);
 			}
 			else
 			{

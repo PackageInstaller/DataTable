@@ -36,23 +36,23 @@ public struct Matrix4X4
 
 	public double m33;
 
-	public double this[int _1, int _1]
+	public double this[int p1, int p2]
 	{
 		get
 		{
-			return this[_1 + _1 * 4];
+			return this[p1 + p2 * 4];
 		}
 		set
 		{
-			this[_1 + _1 * 4] = value;
+			this[p1 + p2 * 4] = value;
 		}
 	}
 
-	public double this[int _1]
+	public double this[int p1]
 	{
 		get
 		{
-			return _1 switch
+			return p1 switch
 			{
 				0 => m00, 
 				1 => m10, 
@@ -75,7 +75,7 @@ public struct Matrix4X4
 		}
 		set
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case 0:
 				m00 = value;
@@ -187,51 +187,51 @@ public struct Matrix4X4
 		m33 = 1.0
 	};
 
-	public static Matrix4X4 operator *(Matrix4X4 _1, Matrix4X4 _1)
+	public static Matrix4X4 operator *(Matrix4X4 p1, Matrix4X4 p2)
 	{
 		return new Matrix4X4
 		{
-			m00 = _1.m00 * _1.m00 + _1.m01 * _1.m10 + _1.m02 * _1.m20 + _1.m03 * _1.m30,
-			m01 = _1.m00 * _1.m01 + _1.m01 * _1.m11 + _1.m02 * _1.m21 + _1.m03 * _1.m31,
-			m02 = _1.m00 * _1.m02 + _1.m01 * _1.m12 + _1.m02 * _1.m22 + _1.m03 * _1.m32,
-			m03 = _1.m00 * _1.m03 + _1.m01 * _1.m13 + _1.m02 * _1.m23 + _1.m03 * _1.m33,
-			m10 = _1.m10 * _1.m00 + _1.m11 * _1.m10 + _1.m12 * _1.m20 + _1.m13 * _1.m30,
-			m11 = _1.m10 * _1.m01 + _1.m11 * _1.m11 + _1.m12 * _1.m21 + _1.m13 * _1.m31,
-			m12 = _1.m10 * _1.m02 + _1.m11 * _1.m12 + _1.m12 * _1.m22 + _1.m13 * _1.m32,
-			m13 = _1.m10 * _1.m03 + _1.m11 * _1.m13 + _1.m12 * _1.m23 + _1.m13 * _1.m33,
-			m20 = _1.m20 * _1.m00 + _1.m21 * _1.m10 + _1.m22 * _1.m20 + _1.m23 * _1.m30,
-			m21 = _1.m20 * _1.m01 + _1.m21 * _1.m11 + _1.m22 * _1.m21 + _1.m23 * _1.m31,
-			m22 = _1.m20 * _1.m02 + _1.m21 * _1.m12 + _1.m22 * _1.m22 + _1.m23 * _1.m32,
-			m23 = _1.m20 * _1.m03 + _1.m21 * _1.m13 + _1.m22 * _1.m23 + _1.m23 * _1.m33,
-			m30 = _1.m30 * _1.m00 + _1.m31 * _1.m10 + _1.m32 * _1.m20 + _1.m33 * _1.m30,
-			m31 = _1.m30 * _1.m01 + _1.m31 * _1.m11 + _1.m32 * _1.m21 + _1.m33 * _1.m31,
-			m32 = _1.m30 * _1.m02 + _1.m31 * _1.m12 + _1.m32 * _1.m22 + _1.m33 * _1.m32,
-			m33 = _1.m30 * _1.m03 + _1.m31 * _1.m13 + _1.m32 * _1.m23 + _1.m33 * _1.m33
+			m00 = p1.m00 * p2.m00 + p1.m01 * p2.m10 + p1.m02 * p2.m20 + p1.m03 * p2.m30,
+			m01 = p1.m00 * p2.m01 + p1.m01 * p2.m11 + p1.m02 * p2.m21 + p1.m03 * p2.m31,
+			m02 = p1.m00 * p2.m02 + p1.m01 * p2.m12 + p1.m02 * p2.m22 + p1.m03 * p2.m32,
+			m03 = p1.m00 * p2.m03 + p1.m01 * p2.m13 + p1.m02 * p2.m23 + p1.m03 * p2.m33,
+			m10 = p1.m10 * p2.m00 + p1.m11 * p2.m10 + p1.m12 * p2.m20 + p1.m13 * p2.m30,
+			m11 = p1.m10 * p2.m01 + p1.m11 * p2.m11 + p1.m12 * p2.m21 + p1.m13 * p2.m31,
+			m12 = p1.m10 * p2.m02 + p1.m11 * p2.m12 + p1.m12 * p2.m22 + p1.m13 * p2.m32,
+			m13 = p1.m10 * p2.m03 + p1.m11 * p2.m13 + p1.m12 * p2.m23 + p1.m13 * p2.m33,
+			m20 = p1.m20 * p2.m00 + p1.m21 * p2.m10 + p1.m22 * p2.m20 + p1.m23 * p2.m30,
+			m21 = p1.m20 * p2.m01 + p1.m21 * p2.m11 + p1.m22 * p2.m21 + p1.m23 * p2.m31,
+			m22 = p1.m20 * p2.m02 + p1.m21 * p2.m12 + p1.m22 * p2.m22 + p1.m23 * p2.m32,
+			m23 = p1.m20 * p2.m03 + p1.m21 * p2.m13 + p1.m22 * p2.m23 + p1.m23 * p2.m33,
+			m30 = p1.m30 * p2.m00 + p1.m31 * p2.m10 + p1.m32 * p2.m20 + p1.m33 * p2.m30,
+			m31 = p1.m30 * p2.m01 + p1.m31 * p2.m11 + p1.m32 * p2.m21 + p1.m33 * p2.m31,
+			m32 = p1.m30 * p2.m02 + p1.m31 * p2.m12 + p1.m32 * p2.m22 + p1.m33 * p2.m32,
+			m33 = p1.m30 * p2.m03 + p1.m31 * p2.m13 + p1.m32 * p2.m23 + p1.m33 * p2.m33
 		};
 	}
 
-	public static Vector4D operator *(Matrix4X4 _1, Vector4D _1)
+	public static Vector4D operator *(Matrix4X4 p1, Vector4D p2)
 	{
 		Vector4D result = default;
-		result.x = _1.m00 * _1.x + _1.m01 * _1.y + _1.m02 * _1.z + _1.m03 * _1.w;
-		result.y = _1.m10 * _1.x + _1.m11 * _1.y + _1.m12 * _1.z + _1.m13 * _1.w;
-		result.z = _1.m20 * _1.x + _1.m21 * _1.y + _1.m22 * _1.z + _1.m23 * _1.w;
-		result.w = _1.m30 * _1.x + _1.m31 * _1.y + _1.m32 * _1.z + _1.m33 * _1.w;
+		result.x = p1.m00 * p2.x + p1.m01 * p2.y + p1.m02 * p2.z + p1.m03 * p2.w;
+		result.y = p1.m10 * p2.x + p1.m11 * p2.y + p1.m12 * p2.z + p1.m13 * p2.w;
+		result.z = p1.m20 * p2.x + p1.m21 * p2.y + p1.m22 * p2.z + p1.m23 * p2.w;
+		result.w = p1.m30 * p2.x + p1.m31 * p2.y + p1.m32 * p2.z + p1.m33 * p2.w;
 		return result;
 	}
 
-	public static bool operator ==(Matrix4X4 _1, Matrix4X4 _1)
+	public static bool operator ==(Matrix4X4 p1, Matrix4X4 p2)
 	{
-		if (_1.GetColumn(0) == _1.GetColumn(0) && _1.GetColumn(1) == _1.GetColumn(1) && _1.GetColumn(2) == _1.GetColumn(2))
+		if (p1.GetColumn(0) == p2.GetColumn(0) && p1.GetColumn(1) == p2.GetColumn(1) && p1.GetColumn(2) == p2.GetColumn(2))
 		{
-			return _1.GetColumn(3) == _1.GetColumn(3);
+			return p1.GetColumn(3) == p2.GetColumn(3);
 		}
 		return false;
 	}
 
-	public static bool operator !=(Matrix4X4 _1, Matrix4X4 _1)
+	public static bool operator !=(Matrix4X4 p1, Matrix4X4 p2)
 	{
-		return !(_1 == _1);
+		return !(p1 == p2);
 	}
 
 	public override int GetHashCode()
@@ -239,9 +239,9 @@ public struct Matrix4X4
 		return GetColumn(0).GetHashCode() ^ (GetColumn(1).GetHashCode() << 2) ^ (GetColumn(2).GetHashCode() >> 2) ^ (GetColumn(3).GetHashCode() >> 1);
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is Matrix4X4 matrix4X))
+		if (!(p1 is Matrix4X4 matrix4X))
 		{
 			return false;
 		}
@@ -252,122 +252,122 @@ public struct Matrix4X4
 		return false;
 	}
 
-	public static Matrix4X4 Inverse(Matrix4X4 _1)
+	public static Matrix4X4 Inverse(Matrix4X4 p1)
 	{
-		return INTERNAL_CALL_Inverse(ref _1);
+		return INTERNAL_CALL_Inverse(ref p1);
 	}
 
-	private static Matrix4X4 INTERNAL_CALL_Inverse(ref Matrix4X4 _1)
+	private static Matrix4X4 INTERNAL_CALL_Inverse(ref Matrix4X4 p1)
 	{
-		Matrix4X4 _2 = default;
-		Matrix4X4ex.Inverse(ref _1, out _2);
-		return _2;
+		Matrix4X4 p2 = default;
+		Matrix4X4ex.Inverse(ref p1, out p2);
+		return p2;
 	}
 
-	public static Matrix4X4 Transpose(Matrix4X4 _1)
+	public static Matrix4X4 Transpose(Matrix4X4 p1)
 	{
-		return INTERNAL_CALL_Transpose(ref _1);
+		return INTERNAL_CALL_Transpose(ref p1);
 	}
 
-	private static Matrix4X4 INTERNAL_CALL_Transpose(ref Matrix4X4 _1)
+	private static Matrix4X4 INTERNAL_CALL_Transpose(ref Matrix4X4 p1)
 	{
 		return new Matrix4X4
 		{
-			m00 = _1.m00,
-			m01 = _1.m10,
-			m02 = _1.m20,
-			m03 = _1.m30,
-			m10 = _1.m01,
-			m11 = _1.m11,
-			m12 = _1.m21,
-			m13 = _1.m31,
-			m20 = _1.m02,
-			m21 = _1.m12,
-			m22 = _1.m22,
-			m23 = _1.m32,
-			m30 = _1.m03,
-			m31 = _1.m13,
-			m32 = _1.m23,
-			m33 = _1.m33
+			m00 = p1.m00,
+			m01 = p1.m10,
+			m02 = p1.m20,
+			m03 = p1.m30,
+			m10 = p1.m01,
+			m11 = p1.m11,
+			m12 = p1.m21,
+			m13 = p1.m31,
+			m20 = p1.m02,
+			m21 = p1.m12,
+			m22 = p1.m22,
+			m23 = p1.m32,
+			m30 = p1.m03,
+			m31 = p1.m13,
+			m32 = p1.m23,
+			m33 = p1.m33
 		};
 	}
 
-	public Vector4D GetColumn(int _1)
+	public Vector4D GetColumn(int p1)
 	{
-		return new Vector4D(this[0, _1], this[1, _1], this[2, _1], this[3, _1]);
+		return new Vector4D(this[0, p1], this[1, p1], this[2, p1], this[3, p1]);
 	}
 
-	public Vector4D GetRow(int _1)
+	public Vector4D GetRow(int p1)
 	{
-		return new Vector4D(this[_1, 0], this[_1, 1], this[_1, 2], this[_1, 3]);
+		return new Vector4D(this[p1, 0], this[p1, 1], this[p1, 2], this[p1, 3]);
 	}
 
-	public void SetColumn(int _1, Vector4D _1)
+	public void SetColumn(int p1, Vector4D p2)
 	{
-		this[0, _1] = _1.x;
-		this[1, _1] = _1.y;
-		this[2, _1] = _1.z;
-		this[3, _1] = _1.w;
+		this[0, p1] = p2.x;
+		this[1, p1] = p2.y;
+		this[2, p1] = p2.z;
+		this[3, p1] = p2.w;
 	}
 
-	public void SetRow(int _1, Vector4D _1)
+	public void SetRow(int p1, Vector4D p2)
 	{
-		this[_1, 0] = _1.x;
-		this[_1, 1] = _1.y;
-		this[_1, 2] = _1.z;
-		this[_1, 3] = _1.w;
+		this[p1, 0] = p2.x;
+		this[p1, 1] = p2.y;
+		this[p1, 2] = p2.z;
+		this[p1, 3] = p2.w;
 	}
 
-	public Vector3D MultiplyPoint(Vector3D _1)
+	public Vector3D MultiplyPoint(Vector3D p1)
 	{
 		Vector3D result = new Vector3D
 		{
-			x = m00 * _1.x + m01 * _1.y + m02 * _1.z + m03,
-			y = m10 * _1.x + m11 * _1.y + m12 * _1.z + m13,
-			z = m20 * _1.x + m21 * _1.y + m22 * _1.z + m23
+			x = m00 * p1.x + m01 * p1.y + m02 * p1.z + m03,
+			y = m10 * p1.x + m11 * p1.y + m12 * p1.z + m13,
+			z = m20 * p1.x + m21 * p1.y + m22 * p1.z + m23
 		};
-		double num = 1.0 / (m30 * _1.x + m31 * _1.y + m32 * _1.z + m33);
+		double num = 1.0 / (m30 * p1.x + m31 * p1.y + m32 * p1.z + m33);
 		result.x *= num;
 		result.y *= num;
 		result.z *= num;
 		return result;
 	}
 
-	public Vector3D MultiplyPoint3x4(Vector3D _1)
+	public Vector3D MultiplyPoint3x4(Vector3D p1)
 	{
 		return new Vector3D
 		{
-			x = m00 * _1.x + m01 * _1.y + m02 * _1.z + m03,
-			y = m10 * _1.x + m11 * _1.y + m12 * _1.z + m13,
-			z = m20 * _1.x + m21 * _1.y + m22 * _1.z + m23
+			x = m00 * p1.x + m01 * p1.y + m02 * p1.z + m03,
+			y = m10 * p1.x + m11 * p1.y + m12 * p1.z + m13,
+			z = m20 * p1.x + m21 * p1.y + m22 * p1.z + m23
 		};
 	}
 
-	public Vector3D MultiplyVector(Vector3D _1)
+	public Vector3D MultiplyVector(Vector3D p1)
 	{
 		return new Vector3D
 		{
-			x = m00 * _1.x + m01 * _1.y + m02 * _1.z,
-			y = m10 * _1.x + m11 * _1.y + m12 * _1.z,
-			z = m20 * _1.x + m21 * _1.y + m22 * _1.z
+			x = m00 * p1.x + m01 * p1.y + m02 * p1.z,
+			y = m10 * p1.x + m11 * p1.y + m12 * p1.z,
+			z = m20 * p1.x + m21 * p1.y + m22 * p1.z
 		};
 	}
 
-	public static Matrix4X4 Scale(Vector3D _1)
+	public static Matrix4X4 Scale(Vector3D p1)
 	{
 		return new Matrix4X4
 		{
-			m00 = _1.x,
+			m00 = p1.x,
 			m01 = 0.0,
 			m02 = 0.0,
 			m03 = 0.0,
 			m10 = 0.0,
-			m11 = _1.y,
+			m11 = p1.y,
 			m12 = 0.0,
 			m13 = 0.0,
 			m20 = 0.0,
 			m21 = 0.0,
-			m22 = _1.z,
+			m22 = p1.z,
 			m23 = 0.0,
 			m30 = 0.0,
 			m31 = 0.0,
@@ -382,56 +382,56 @@ public struct Matrix4X4
 		return ToString(text);
 	}
 
-	public string ToString(string _1)
+	public string ToString(string p1)
 	{
 		object[] array = new object[16];
 		int num = 0;
-		string text = m00.ToString(_1);
+		string text = m00.ToString(p1);
 		array[num] = text;
 		int num2 = 1;
-		string text2 = m01.ToString(_1);
+		string text2 = m01.ToString(p1);
 		array[num2] = text2;
 		int num3 = 2;
-		string text3 = m02.ToString(_1);
+		string text3 = m02.ToString(p1);
 		array[num3] = text3;
 		int num4 = 3;
-		string text4 = m03.ToString(_1);
+		string text4 = m03.ToString(p1);
 		array[num4] = text4;
 		int num5 = 4;
-		string text5 = m10.ToString(_1);
+		string text5 = m10.ToString(p1);
 		array[num5] = text5;
 		int num6 = 5;
-		string text6 = m11.ToString(_1);
+		string text6 = m11.ToString(p1);
 		array[num6] = text6;
 		int num7 = 6;
-		string text7 = m12.ToString(_1);
+		string text7 = m12.ToString(p1);
 		array[num7] = text7;
 		int num8 = 7;
-		string text8 = m13.ToString(_1);
+		string text8 = m13.ToString(p1);
 		array[num8] = text8;
 		int num9 = 8;
-		string text9 = m20.ToString(_1);
+		string text9 = m20.ToString(p1);
 		array[num9] = text9;
 		int num10 = 9;
-		string text10 = m21.ToString(_1);
+		string text10 = m21.ToString(p1);
 		array[num10] = text10;
 		int num11 = 10;
-		string text11 = m22.ToString(_1);
+		string text11 = m22.ToString(p1);
 		array[num11] = text11;
 		int num12 = 11;
-		string text12 = m23.ToString(_1);
+		string text12 = m23.ToString(p1);
 		array[num12] = text12;
 		int num13 = 12;
-		string text13 = m30.ToString(_1);
+		string text13 = m30.ToString(p1);
 		array[num13] = text13;
 		int num14 = 13;
-		string text14 = m31.ToString(_1);
+		string text14 = m31.ToString(p1);
 		array[num14] = text14;
 		int num15 = 14;
-		string text15 = m32.ToString(_1);
+		string text15 = m32.ToString(p1);
 		array[num15] = text15;
 		int num16 = 15;
-		string text16 = m33.ToString(_1);
+		string text16 = m33.ToString(p1);
 		array[num16] = text16;
 		return string.Format("{0}\t{1}\t{2}\t{3}\n{4}\t{5}\t{6}\t{7}\n{8}\t{9}\t{10}\t{11}\n{12}\t{13}\t{14}\t{15}\n", array);
 	}

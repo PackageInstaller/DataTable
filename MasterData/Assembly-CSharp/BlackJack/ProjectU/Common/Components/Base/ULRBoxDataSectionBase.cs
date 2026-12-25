@@ -8,7 +8,7 @@ public abstract class ULRBoxDataSectionBase : DataSection
 
 	public Dictionary<int, ULRBoxInfo> Boxes => m_allBox;
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_ULRBox;
 	}

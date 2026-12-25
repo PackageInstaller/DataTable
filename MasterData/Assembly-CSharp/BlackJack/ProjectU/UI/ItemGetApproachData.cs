@@ -28,18 +28,18 @@ public class ItemGetApproachData
 
 	public ItemType NeedItemType => itemType;
 
-	public ItemGetApproachData(int _1, ItemType _1, int _1)
+	public ItemGetApproachData(int p1, ItemType p2, int p3)
 	{
-		itemId = _1;
-		itemType = _1;
-		needCount = _1;
+		itemId = p1;
+		itemType = p2;
+		needCount = p3;
 	}
 
 	public int bagCount()
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			return projectUPlayerContext.GamePlayer._0024Qtd(itemId, itemType);
+			return projectUPlayerContext.GamePlayer._0024Sud(itemId, itemType);
 		}
 		return 0;
 	}

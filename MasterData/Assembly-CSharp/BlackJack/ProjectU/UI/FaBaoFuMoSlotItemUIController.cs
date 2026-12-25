@@ -41,13 +41,13 @@ public class FaBaoFuMoSlotItemUIController : UIControllerBase
 		m_data = null;
 	}
 
-	public void Refresh(FaBaoFuMoSlotUIData _1)
+	public void Refresh(FaBaoFuMoSlotUIData p1)
 	{
-		m_data = _1;
-		if (_1 != null)
+		m_data = p1;
+		if (p1 != null)
 		{
-			SetState(_1.state);
-			SetHero(_1.charId);
+			SetState(p1.state);
+			SetHero(p1.charId);
 		}
 		else
 		{
@@ -55,29 +55,29 @@ public class FaBaoFuMoSlotItemUIController : UIControllerBase
 		}
 	}
 
-	private void SetState(FaBaoFuMoSlotState _1)
+	private void SetState(FaBaoFuMoSlotState p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		default:
-			m_rootStateCtrl.SetToUIStateExtra("Lock", true, false);
+			m_rootStateCtrl.SetToUIStateExtra("Lock", p2: true, p3: false);
 			break;
 		case FaBaoFuMoSlotState.UnlockAndEmpty:
-			m_rootStateCtrl.SetToUIStateExtra("Add", true, false);
+			m_rootStateCtrl.SetToUIStateExtra("Add", p2: true, p3: false);
 			break;
 		case FaBaoFuMoSlotState.Used:
-			m_rootStateCtrl.SetToUIStateExtra("Normal", true, false);
+			m_rootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
 			break;
 		}
 	}
 
-	private void SetHero(int _1)
+	private void SetHero(int p1)
 	{
-		StaticActor staticActor = ((_1 > 0) ? (GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor) : null);
+		StaticActor staticActor = ((p1 > 0) ? (GameStaticVar.gamePlayer._0024snD(p1) as StaticActor) : null);
 		if (staticActor != null)
 		{
-			m_qualityImg.sprite = AssetUtility.GetSprite(UIUtility.GetItemFrame(staticActor._0024EFC()));
-			m_heroImg.sprite = ((staticActor._0024Old() != null) ? AssetUtility.GetSprite(staticActor._0024Old().GetCharacterCircleHeadIconPath(staticActor._0024NIC())) : null);
+			m_qualityImg.sprite = AssetUtility.GetSprite(UIUtility.GetItemFrame(staticActor._0024aGC()));
+			m_heroImg.sprite = ((staticActor._0024Qmd() != null) ? AssetUtility.GetSprite(staticActor._0024Qmd().GetCharacterCircleHeadIconPath(staticActor._0024JJC())) : null);
 		}
 		else
 		{
@@ -86,7 +86,7 @@ public class FaBaoFuMoSlotItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnSlotClick(UIControllerBase _1)
+	private void OnSlotClick(UIControllerBase p1)
 	{
 		if (EventOnClick != null)
 		{

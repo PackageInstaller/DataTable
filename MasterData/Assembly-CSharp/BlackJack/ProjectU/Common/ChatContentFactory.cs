@@ -4,10 +4,10 @@ namespace BlackJack.ProjectU.Common;
 
 public static class ChatContentFactory
 {
-	public static ChatInfo _0024FGb(ChatContentType _1, ChatSrcType _1, UserSummary _1, DateTime _1)
+	public static ChatInfo _0024Lhb(ChatContentType p1, ChatSrcType p2, UserSummary p3, DateTime p4)
 	{
 		ChatInfo chatInfo = null;
-		switch (_1)
+		switch (p1)
 		{
 		case ChatContentType.Text:
 			chatInfo = new ChatContentText();
@@ -30,12 +30,12 @@ public static class ChatContentFactory
 		}
 		if (chatInfo != null)
 		{
-			chatInfo.m_contentType = _1;
-			chatInfo.m_srcType = _1;
-			chatInfo.m_sendTime = _1;
-			if (_1 != null)
+			chatInfo.m_contentType = p1;
+			chatInfo.m_srcType = p2;
+			chatInfo.m_sendTime = p4;
+			if (p3 != null)
 			{
-				chatInfo.m_playerInfo = _1._0024Rib();
+				chatInfo.m_playerInfo = p3._0024XIb();
 			}
 		}
 		return chatInfo;

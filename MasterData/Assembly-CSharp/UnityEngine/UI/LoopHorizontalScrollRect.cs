@@ -6,19 +6,19 @@ namespace UnityEngine.UI;
 [AddComponentMenu("ScrollRect/LoopHorizontalScrollRect")]
 public class LoopHorizontalScrollRect : LoopScrollRect
 {
-	protected override float GetSize(RectTransform _1)
+	protected override float GetSize(RectTransform p1)
 	{
-		return LayoutUtility.GetPreferredWidth(_1) + contentSpacing;
+		return LayoutUtility.GetPreferredWidth(p1) + contentSpacing;
 	}
 
-	protected override float GetDimension(Vector2 _1)
+	protected override float GetDimension(Vector2 p1)
 	{
-		return _1.x;
+		return p1.x;
 	}
 
-	protected override Vector2 GetVector(float _1)
+	protected override Vector2 GetVector(float p1)
 	{
-		return new Vector2(0f - _1, 0f);
+		return new Vector2(0f - p1, 0f);
 	}
 
 	protected override void Awake()
@@ -35,10 +35,10 @@ public class LoopHorizontalScrollRect : LoopScrollRect
 		}
 	}
 
-	protected override bool UpdateItems(Bounds _1, Bounds _1)
+	protected override bool UpdateItems(Bounds p1, Bounds p2)
 	{
 		bool result = false;
-		if (_1.max.x > _1.max.x - threshold / Math.Abs(threshold))
+		if (p1.max.x > p2.max.x - threshold / Math.Abs(threshold))
 		{
 			float num = NewItemAtEnd();
 			if (num > 0f)
@@ -50,11 +50,11 @@ public class LoopHorizontalScrollRect : LoopScrollRect
 				result = true;
 			}
 		}
-		else if (_1.max.x < _1.max.x - threshold && DeleteItemAtEnd() > 0f)
+		else if (p1.max.x < p2.max.x - threshold && DeleteItemAtEnd() > 0f)
 		{
 			result = true;
 		}
-		if (_1.min.x < _1.min.x + threshold / Math.Abs(threshold))
+		if (p1.min.x < p2.min.x + threshold / Math.Abs(threshold))
 		{
 			float num2 = NewItemAtStart();
 			if (num2 > 0f)
@@ -66,7 +66,7 @@ public class LoopHorizontalScrollRect : LoopScrollRect
 				result = true;
 			}
 		}
-		else if (_1.min.x > _1.min.x + threshold && DeleteItemAtStart() > 0f)
+		else if (p1.min.x > p2.min.x + threshold && DeleteItemAtStart() > 0f)
 		{
 			result = true;
 		}
@@ -121,9 +121,9 @@ public class LoopHorizontalScrollRect : LoopScrollRect
 		Canvas.ForceUpdateCanvases();
 	}
 
-	public override void OnDrag(PointerEventData _1)
+	public override void OnDrag(PointerEventData p1)
 	{
-		if (_1.button != PointerEventData.InputButton.Left || !IsActive() || !RectTransformUtility.ScreenPointToLocalPointInRectangle(viewRect, _1.position, _1.pressEventCamera, out var localPoint))
+		if (p1.button != PointerEventData.InputButton.Left || !IsActive() || !RectTransformUtility.ScreenPointToLocalPointInRectangle(viewRect, p1.position, p1.pressEventCamera, out var localPoint))
 		{
 			return;
 		}

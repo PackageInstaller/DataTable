@@ -248,13 +248,13 @@ public sealed class ConfigDataSelfBuildSectOrganLevelInfo : IMessage<ConfigDataS
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
-	public static ConfigDataSelfBuildSectOrganLevelInfo GetOrganLevelInfoByIdLevel(int _1, int _1)
+	public static ConfigDataSelfBuildSectOrganLevelInfo GetOrganLevelInfoByIdLevel(int p1, int p2)
 	{
 		foreach (KeyValuePair<int, ConfigDataSelfBuildSectOrganLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectOrganLevelInfo())
 		{
-			if (item.Value.OrganId == _1 && item.Value.OrganLevel == _1)
+			if (item.Value.OrganId == p1 && item.Value.OrganLevel == p2)
 			{
 				return item.Value;
 			}
@@ -268,21 +268,21 @@ public sealed class ConfigDataSelfBuildSectOrganLevelInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSelfBuildSectOrganLevelInfo(ConfigDataSelfBuildSectOrganLevelInfo _1)
+	public ConfigDataSelfBuildSectOrganLevelInfo(ConfigDataSelfBuildSectOrganLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		OrganId_ = _1.OrganId_;
-		OrganLevel_ = _1.OrganLevel_;
-		CharacterId_ = _1.CharacterId_;
-		FacilitieId_ = _1.FacilitieId_;
-		UpgradationConditions_ = _1.UpgradationConditions_.Clone();
-		UpgradationCost_ = _1.UpgradationCost_.Clone();
-		KillReputation_ = _1.KillReputation_;
-		Power_ = _1.Power_;
-		Icon_ = _1.Icon_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		OrganId_ = p1.OrganId_;
+		OrganLevel_ = p1.OrganLevel_;
+		CharacterId_ = p1.CharacterId_;
+		FacilitieId_ = p1.FacilitieId_;
+		UpgradationConditions_ = p1.UpgradationConditions_.Clone();
+		UpgradationCost_ = p1.UpgradationCost_.Clone();
+		KillReputation_ = p1.KillReputation_;
+		Power_ = p1.Power_;
+		Icon_ = p1.Icon_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -292,67 +292,67 @@ public sealed class ConfigDataSelfBuildSectOrganLevelInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSelfBuildSectOrganLevelInfo);
+		return Equals(p1 as ConfigDataSelfBuildSectOrganLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSelfBuildSectOrganLevelInfo _1)
+	public bool Equals(ConfigDataSelfBuildSectOrganLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (OrganId != _1.OrganId)
+		if (OrganId != p1.OrganId)
 		{
 			return false;
 		}
-		if (OrganLevel != _1.OrganLevel)
+		if (OrganLevel != p1.OrganLevel)
 		{
 			return false;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (FacilitieId != _1.FacilitieId)
+		if (FacilitieId != p1.FacilitieId)
 		{
 			return false;
 		}
-		if (!UpgradationConditions_.Equals(_1.UpgradationConditions_))
+		if (!UpgradationConditions_.Equals(p1.UpgradationConditions_))
 		{
 			return false;
 		}
-		if (!UpgradationCost_.Equals(_1.UpgradationCost_))
+		if (!UpgradationCost_.Equals(p1.UpgradationCost_))
 		{
 			return false;
 		}
-		if (KillReputation != _1.KillReputation)
+		if (KillReputation != p1.KillReputation)
 		{
 			return false;
 		}
-		if (Power != _1.Power)
+		if (Power != p1.Power)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -411,58 +411,58 @@ public sealed class ConfigDataSelfBuildSectOrganLevelInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (OrganId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(OrganId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(OrganId);
 		}
 		if (OrganLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(OrganLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(OrganLevel);
 		}
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CharacterId);
 		}
 		if (FacilitieId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(FacilitieId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(FacilitieId);
 		}
-		UpgradationConditions_.WriteTo(_1, _repeated_UpgradationConditions_codec);
-		UpgradationCost_.WriteTo(_1, _repeated_UpgradationCost_codec);
+		UpgradationConditions_.WriteTo(p1, _repeated_UpgradationConditions_codec);
+		UpgradationCost_.WriteTo(p1, _repeated_UpgradationCost_codec);
 		if (KillReputation != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(KillReputation);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(KillReputation);
 		}
 		if (Power != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Power);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Power);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(90);
+			p1.WriteString(Icon);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -516,36 +516,36 @@ public sealed class ConfigDataSelfBuildSectOrganLevelInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSelfBuildSectOrganLevelInfo _1)
+	public void MergeFrom(ConfigDataSelfBuildSectOrganLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.OrganId != 0)
+		if (p1.OrganId != 0)
 		{
-			OrganId = _1.OrganId;
+			OrganId = p1.OrganId;
 		}
-		if (_1.OrganLevel != 0)
+		if (p1.OrganLevel != 0)
 		{
-			OrganLevel = _1.OrganLevel;
+			OrganLevel = p1.OrganLevel;
 		}
-		if (_1.CharacterId != 0)
+		if (p1.CharacterId != 0)
 		{
-			CharacterId = _1.CharacterId;
+			CharacterId = p1.CharacterId;
 		}
-		if (_1.FacilitieId != 0)
+		if (p1.FacilitieId != 0)
 		{
-			FacilitieId = _1.FacilitieId;
+			FacilitieId = p1.FacilitieId;
 		}
 		if (UpgradationConditions_ == CommonFields.DefaultConditionInfos)
 		{
 			UpgradationConditions_ = CommonFields.TempConditionInfos;
-			UpgradationConditions_.Add(_1.UpgradationConditions_);
+			UpgradationConditions_.Add(p1.UpgradationConditions_);
 			if (UpgradationConditions_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -557,12 +557,12 @@ public sealed class ConfigDataSelfBuildSectOrganLevelInfo : IMessage<ConfigDataS
 		}
 		else
 		{
-			UpgradationConditions_.Add(_1.UpgradationConditions_);
+			UpgradationConditions_.Add(p1.UpgradationConditions_);
 		}
 		if (UpgradationCost_ == CommonFields.DefaultItemInfos)
 		{
 			UpgradationCost_ = CommonFields.TempItemInfos;
-			UpgradationCost_.Add(_1.UpgradationCost_);
+			UpgradationCost_.Add(p1.UpgradationCost_);
 			if (UpgradationCost_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -574,58 +574,58 @@ public sealed class ConfigDataSelfBuildSectOrganLevelInfo : IMessage<ConfigDataS
 		}
 		else
 		{
-			UpgradationCost_.Add(_1.UpgradationCost_);
+			UpgradationCost_.Add(p1.UpgradationCost_);
 		}
-		if (_1.KillReputation != 0)
+		if (p1.KillReputation != 0)
 		{
-			KillReputation = _1.KillReputation;
+			KillReputation = p1.KillReputation;
 		}
-		if (_1.Power != 0)
+		if (p1.Power != 0)
 		{
-			Power = _1.Power;
+			Power = p1.Power;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				OrganId = _1.ReadInt32();
+				OrganId = p1.ReadInt32();
 				break;
 			case 32u:
-				OrganLevel = _1.ReadInt32();
+				OrganLevel = p1.ReadInt32();
 				break;
 			case 40u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 48u:
-				FacilitieId = _1.ReadInt32();
+				FacilitieId = p1.ReadInt32();
 				break;
 			case 58u:
 				if (UpgradationConditions_ == CommonFields.DefaultConditionInfos)
 				{
 					UpgradationConditions_ = CommonFields.TempConditionInfos;
-					UpgradationConditions_.AddEntriesFrom(_1, _repeated_UpgradationConditions_codec);
+					UpgradationConditions_.AddEntriesFrom(p1, _repeated_UpgradationConditions_codec);
 					if (UpgradationConditions_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -637,14 +637,14 @@ public sealed class ConfigDataSelfBuildSectOrganLevelInfo : IMessage<ConfigDataS
 				}
 				else
 				{
-					UpgradationConditions_.AddEntriesFrom(_1, _repeated_UpgradationConditions_codec);
+					UpgradationConditions_.AddEntriesFrom(p1, _repeated_UpgradationConditions_codec);
 				}
 				break;
 			case 66u:
 				if (UpgradationCost_ == CommonFields.DefaultItemInfos)
 				{
 					UpgradationCost_ = CommonFields.TempItemInfos;
-					UpgradationCost_.AddEntriesFrom(_1, _repeated_UpgradationCost_codec);
+					UpgradationCost_.AddEntriesFrom(p1, _repeated_UpgradationCost_codec);
 					if (UpgradationCost_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -656,20 +656,20 @@ public sealed class ConfigDataSelfBuildSectOrganLevelInfo : IMessage<ConfigDataS
 				}
 				else
 				{
-					UpgradationCost_.AddEntriesFrom(_1, _repeated_UpgradationCost_codec);
+					UpgradationCost_.AddEntriesFrom(p1, _repeated_UpgradationCost_codec);
 				}
 				break;
 			case 72u:
-				KillReputation = _1.ReadInt32();
+				KillReputation = p1.ReadInt32();
 				break;
 			case 80u:
-				Power = _1.ReadInt32();
+				Power = p1.ReadInt32();
 				break;
 			case 90u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

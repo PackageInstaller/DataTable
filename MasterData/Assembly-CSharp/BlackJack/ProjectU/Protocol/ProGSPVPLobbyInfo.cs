@@ -63,13 +63,13 @@ public sealed class ProGSPVPLobbyInfo : IMessage<ProGSPVPLobbyInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProGSPVPLobbyInfo(ProGSPVPLobbyInfo _1)
+	public ProGSPVPLobbyInfo(ProGSPVPLobbyInfo p1)
 		: this()
 	{
-		CurRoomInfo_ = ((_1.CurRoomInfo_ != null) ? _1.CurRoomInfo_.Clone() : null);
-		TeamBoxInfos_ = _1.TeamBoxInfos_.Clone();
-		TeamBoxReInforceInfos_ = _1.TeamBoxReInforceInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CurRoomInfo_ = ((p1.CurRoomInfo_ != null) ? p1.CurRoomInfo_.Clone() : null);
+		TeamBoxInfos_ = p1.TeamBoxInfos_.Clone();
+		TeamBoxReInforceInfos_ = p1.TeamBoxReInforceInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ProGSPVPLobbyInfo : IMessage<ProGSPVPLobbyInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGSPVPLobbyInfo);
+		return Equals(p1 as ProGSPVPLobbyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGSPVPLobbyInfo _1)
+	public bool Equals(ProGSPVPLobbyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(CurRoomInfo, _1.CurRoomInfo))
+		if (!object.Equals(CurRoomInfo, p1.CurRoomInfo))
 		{
 			return false;
 		}
-		if (!TeamBoxInfos.Equals(_1.TeamBoxInfos))
+		if (!TeamBoxInfos.Equals(p1.TeamBoxInfos))
 		{
 			return false;
 		}
-		if (!TeamBoxReInforceInfos.Equals(_1.TeamBoxReInforceInfos))
+		if (!TeamBoxReInforceInfos.Equals(p1.TeamBoxReInforceInfos))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ProGSPVPLobbyInfo : IMessage<ProGSPVPLobbyInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CurRoomInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(CurRoomInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(CurRoomInfo);
 		}
-		TeamBoxInfos_.WriteTo(_1, _map_TeamBoxInfos_codec);
-		TeamBoxReInforceInfos_.WriteTo(_1, _map_TeamBoxReInforceInfos_codec);
+		TeamBoxInfos_.WriteTo(p1, _map_TeamBoxInfos_codec);
+		TeamBoxReInforceInfos_.WriteTo(p1, _map_TeamBoxReInforceInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,48 +167,48 @@ public sealed class ProGSPVPLobbyInfo : IMessage<ProGSPVPLobbyInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGSPVPLobbyInfo _1)
+	public void MergeFrom(ProGSPVPLobbyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.CurRoomInfo_ != null)
+		if (p1.CurRoomInfo_ != null)
 		{
 			if (CurRoomInfo_ == null)
 			{
 				CurRoomInfo_ = new ProPVPLobbyRoomBaseInfo();
 			}
-			CurRoomInfo.MergeFrom(_1.CurRoomInfo);
+			CurRoomInfo.MergeFrom(p1.CurRoomInfo);
 		}
-		TeamBoxInfos_.Add(_1.TeamBoxInfos_);
-		TeamBoxReInforceInfos_.Add(_1.TeamBoxReInforceInfos_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		TeamBoxInfos_.Add(p1.TeamBoxInfos_);
+		TeamBoxReInforceInfos_.Add(p1.TeamBoxReInforceInfos_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (CurRoomInfo_ == null)
 				{
 					CurRoomInfo_ = new ProPVPLobbyRoomBaseInfo();
 				}
-				_1.ReadMessage(CurRoomInfo_);
+				p1.ReadMessage(CurRoomInfo_);
 				break;
 			case 18u:
-				TeamBoxInfos_.AddEntriesFrom(_1, _map_TeamBoxInfos_codec);
+				TeamBoxInfos_.AddEntriesFrom(p1, _map_TeamBoxInfos_codec);
 				break;
 			case 26u:
-				TeamBoxReInforceInfos_.AddEntriesFrom(_1, _map_TeamBoxReInforceInfos_codec);
+				TeamBoxReInforceInfos_.AddEntriesFrom(p1, _map_TeamBoxReInforceInfos_codec);
 				break;
 			}
 		}

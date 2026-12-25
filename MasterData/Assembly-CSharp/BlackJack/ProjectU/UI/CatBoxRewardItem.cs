@@ -26,19 +26,19 @@ public class CatBoxRewardItem
 
 	public bool IsSecondPrize => (2 & m_prizeLevel) > 0;
 
-	public CatBoxRewardItem(int _1)
+	public CatBoxRewardItem(int p1)
 	{
-		m_prizeInfoId = _1;
+		m_prizeInfoId = p1;
 		m_alreadyGetAmount = 0;
-		ConfigDataPrizeInfo configDataPrizeInfo = ConfigDataLoader.Instance.GetConfigDataPrizeInfo(_1);
+		ConfigDataPrizeInfo configDataPrizeInfo = ConfigDataLoader.Instance.GetConfigDataPrizeInfo(p1);
 		ItemInfo itemInfo = configDataPrizeInfo.PrizeItem.get_Item(0);
 		m_prizeLevel = Convert.ToByte(configDataPrizeInfo.IsGrandPrize) + (Convert.ToByte(configDataPrizeInfo.IsScendPrize) << 1);
 		m_bagItem = new BagItem(itemInfo.ItemType, itemInfo.ItemId, itemInfo.Count);
 		m_totalAmount = configDataPrizeInfo.PrizeItemCout;
 	}
 
-	public void UpdateAlreadyGetAmount(int _1)
+	public void UpdateAlreadyGetAmount(int p1)
 	{
-		m_alreadyGetAmount = _1;
+		m_alreadyGetAmount = p1;
 	}
 }

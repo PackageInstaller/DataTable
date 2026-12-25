@@ -81,17 +81,17 @@ public class SpiritLightTrainItemUIController : UnchartedDailyTrainItemUIControl
 		InstantiateItemCtrl(m_itemSlotObj4);
 	}
 
-	public override void UpdateView(UnchartedDailyGroupItemInfo _1)
+	public override void UpdateView(UnchartedDailyGroupItemInfo p1)
 	{
-		base.UpdateView(_1);
-		ActorSign sign = (_1.groupInfo as SpiritLightGroupInfo).config.Sign;
+		base.UpdateView(p1);
+		ActorSign sign = (p1.groupInfo as SpiritLightGroupInfo).config.Sign;
 		SetPropertyImage(m_propertyImage, sign);
-		m_unlockText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SeaArrestLevelUnlock), _1.openedLevel);
+		m_unlockText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SeaArrestLevelUnlock), p1.openedLevel);
 	}
 
 	protected override string GetLockStateName()
 	{
-		if (GameStaticVar.gamePlayer._0024uiD() < m_info.openedLevel)
+		if (GameStaticVar.gamePlayer._0024wjD() < m_info.openedLevel)
 		{
 			return "LevelLock";
 		}

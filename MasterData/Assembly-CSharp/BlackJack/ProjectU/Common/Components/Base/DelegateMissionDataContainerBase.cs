@@ -8,400 +8,400 @@ public class DelegateMissionDataContainerBase : IDelegateMissionDataContainerBas
 {
 	protected DelegateMissionDataSectionBase m_dsBase;
 
-	public virtual void _0024Qxe(DelegateMissionDataSectionBase _1)
+	public virtual void _0024FYe(DelegateMissionDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public bool _0024yWe(int _1)
+	public bool _0024nye(int p1)
 	{
-		return m_dsBase.m_unlockDelegateMissions.Contains(_1);
+		return m_dsBase.m_unlockDelegateMissions.Contains(p1);
 	}
 
-	public void _0024uWe(PendingDelegateMissionInfo _1)
+	public void _0024jye(PendingDelegateMissionInfo p1)
 	{
-		m_dsBase.m_pendingDelegateMissions.Add(_1);
-		m_dsBase._0024uGd();
+		m_dsBase.m_pendingDelegateMissions.Add(p1);
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024UWe(int _1)
+	public void _0024Jye(int p1)
 	{
-		ProcessingDelegateMissionInfo processingDelegateMissionInfo = _0024TWe(_1);
+		ProcessingDelegateMissionInfo processingDelegateMissionInfo = _0024Iye(p1);
 		if (processingDelegateMissionInfo != null)
 		{
 			processingDelegateMissionInfo.m_isPendingTransformed = true;
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024vWe(ProcessingDelegateMissionInfo _1)
+	public void _0024kye(ProcessingDelegateMissionInfo p1)
 	{
-		m_dsBase.m_processingDelegateMissions.Add(_1);
-		m_dsBase._0024uGd();
+		m_dsBase.m_processingDelegateMissions.Add(p1);
+		m_dsBase._0024wHd();
 	}
 
-	public bool _0024WWe(int _1, int _1)
+	public bool _0024Lye(int p1, int p2)
 	{
-		PendingDelegateMissionInfo pendingDelegateMissionInfo = _0024SWe(_1);
+		PendingDelegateMissionInfo pendingDelegateMissionInfo = _0024Hye(p1);
 		if (pendingDelegateMissionInfo == null)
 		{
 			return false;
 		}
-		pendingDelegateMissionInfo.ReduceTimeSecond += _1;
-		m_dsBase._0024uGd();
+		pendingDelegateMissionInfo.ReduceTimeSecond += p2;
+		m_dsBase._0024wHd();
 		return true;
 	}
 
-	public bool _0024xWe(int _1, DateTime _1)
+	public bool _0024mye(int p1, DateTime p2)
 	{
-		ProcessingDelegateMissionInfo processingDelegateMissionInfo = _0024TWe(_1);
+		ProcessingDelegateMissionInfo processingDelegateMissionInfo = _0024Iye(p1);
 		if (processingDelegateMissionInfo == null)
 		{
 			return false;
 		}
-		processingDelegateMissionInfo.m_endTime = _1;
-		m_dsBase._0024uGd();
+		processingDelegateMissionInfo.m_endTime = p2;
+		m_dsBase._0024wHd();
 		return true;
 	}
 
-	public void _0024XWe(int _1)
+	public void _0024Mye(int p1)
 	{
-		ProcessingDelegateMissionInfo processingDelegateMissionInfo = _0024TWe(_1);
+		ProcessingDelegateMissionInfo processingDelegateMissionInfo = _0024Iye(p1);
 		if (processingDelegateMissionInfo != null)
 		{
 			processingDelegateMissionInfo.m_isCompleted = true;
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024YWe(int _1)
+	public void _0024Nye(int p1)
 	{
-		m_dsBase.m_unlockDelegateMissions.Add(_1);
-		m_dsBase._0024uGd();
+		m_dsBase.m_unlockDelegateMissions.Add(p1);
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024zWe(int _1)
+	public void _0024oye(int p1)
 	{
-		if (m_dsBase.m_unlockDelegateMissions.Remove(_1))
+		if (m_dsBase.m_unlockDelegateMissions.Remove(p1))
 		{
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public bool _0024ZWe(int _1)
+	public bool _0024Oye(int p1)
 	{
-		return m_dsBase.m_completedMissions.Contains(_1);
+		return m_dsBase.m_completedMissions.Contains(p1);
 	}
 
-	public void _0024axe(int _1)
+	public void _0024pye(int p1)
 	{
-		m_dsBase.m_completedMissions.Add(_1);
-		m_dsBase._0024uGd();
+		m_dsBase.m_completedMissions.Add(p1);
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024Axe(int _1)
+	public void _0024Pye(int p1)
 	{
-		m_dsBase.m_slot = _1;
-		m_dsBase._0024uGd();
+		m_dsBase.m_slot = p1;
+		m_dsBase._0024wHd();
 	}
 
-	public int _0024bxe()
+	public int _0024qye()
 	{
 		return m_dsBase.m_slot;
 	}
 
-	public IEnumerable<int> _0024Bxe()
+	public IEnumerable<int> _0024Qye()
 	{
 		return m_dsBase.m_unlockDelegateMissions;
 	}
 
-	public IEnumerable<PendingDelegateMissionInfo> _0024cxe()
+	public IEnumerable<PendingDelegateMissionInfo> _0024rye()
 	{
 		return m_dsBase.m_pendingDelegateMissions;
 	}
 
-	public IEnumerable<ProcessingDelegateMissionInfo> _0024Cxe()
+	public IEnumerable<ProcessingDelegateMissionInfo> _0024Rye()
 	{
 		return m_dsBase.m_processingDelegateMissions;
 	}
 
-	public WaitUnlockDelegateMissionInfo _0024dxe(int _1)
+	public WaitUnlockDelegateMissionInfo _0024sye(int p1)
 	{
-		return m_dsBase.m_waitUnlockDelegateMissionInfos.Find((WaitUnlockDelegateMissionInfo waitUnlockDelegateMissionInfo) => waitUnlockDelegateMissionInfo.Id == _1);
+		return m_dsBase.m_waitUnlockDelegateMissionInfos.Find((WaitUnlockDelegateMissionInfo waitUnlockDelegateMissionInfo) => waitUnlockDelegateMissionInfo.Id == p1);
 	}
 
-	public void _0024Dxe(WaitUnlockDelegateMissionInfo _1, int _1, int _1)
+	public void _0024Sye(WaitUnlockDelegateMissionInfo p1, int p2, int p3)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.UnlockCondProgress.set_Item(_1, _1);
-			m_dsBase._0024uGd();
+			p1.UnlockCondProgress.set_Item(p2, p3);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public IEnumerable<WaitUnlockDelegateMissionInfo> _0024exe()
+	public IEnumerable<WaitUnlockDelegateMissionInfo> _0024tye()
 	{
 		return m_dsBase.m_waitUnlockDelegateMissionInfos;
 	}
 
-	public bool _0024Exe(int _1, int _1)
+	public bool _0024Tye(int p1, int p2)
 	{
-		WaitUnlockDelegateMissionInfo waitUnlockDelegateMissionInfo = _0024dxe(_1);
+		WaitUnlockDelegateMissionInfo waitUnlockDelegateMissionInfo = _0024sye(p1);
 		if (waitUnlockDelegateMissionInfo != null)
 		{
 			return false;
 		}
 		waitUnlockDelegateMissionInfo = new WaitUnlockDelegateMissionInfo();
-		waitUnlockDelegateMissionInfo.Id = _1;
-		for (int i = 0; i < _1; i++)
+		waitUnlockDelegateMissionInfo.Id = p1;
+		for (int i = 0; i < p2; i++)
 		{
 			waitUnlockDelegateMissionInfo.UnlockCondProgress.Add(0);
 		}
 		m_dsBase.m_waitUnlockDelegateMissionInfos.Add(waitUnlockDelegateMissionInfo);
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 		return true;
 	}
 
-	public bool _0024fxe(int _1)
+	public bool _0024uye(int p1)
 	{
-		WaitUnlockDelegateMissionInfo waitUnlockDelegateMissionInfo = _0024dxe(_1);
+		WaitUnlockDelegateMissionInfo waitUnlockDelegateMissionInfo = _0024sye(p1);
 		if (waitUnlockDelegateMissionInfo != null)
 		{
 			m_dsBase.m_waitUnlockDelegateMissionInfos.Remove(waitUnlockDelegateMissionInfo);
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 			return true;
 		}
 		return false;
 	}
 
-	public void _0024Fxe(WaitUnlockDelegateMissionInfo _1)
+	public void _0024Uye(WaitUnlockDelegateMissionInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			for (int i = 0; i < _1.UnlockCondProgress.Count; i++)
+			for (int i = 0; i < p1.UnlockCondProgress.Count; i++)
 			{
-				_1.UnlockCondProgress.set_Item(i, 0);
+				p1.UnlockCondProgress.set_Item(i, 0);
 			}
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public List<WaitCooperateDelegateMissionInfo> _0024gxe()
+	public List<WaitCooperateDelegateMissionInfo> _0024vye()
 	{
 		return m_dsBase.m_waitCooperateMissions;
 	}
 
-	public WaitCooperateDelegateMissionInfo _0024Gxe(int _1)
+	public WaitCooperateDelegateMissionInfo _0024Vye(int p1)
 	{
-		return m_dsBase.m_waitCooperateMissions.Find((WaitCooperateDelegateMissionInfo waitCooperateDelegateMissionInfo) => waitCooperateDelegateMissionInfo.m_id == _1);
+		return m_dsBase.m_waitCooperateMissions.Find((WaitCooperateDelegateMissionInfo waitCooperateDelegateMissionInfo) => waitCooperateDelegateMissionInfo.m_id == p1);
 	}
 
-	public bool _0024hxe(WaitCooperateDelegateMissionInfo _1)
+	public bool _0024wye(WaitCooperateDelegateMissionInfo p1)
 	{
-		if (_0024Gxe(_1.m_id) != null)
+		if (_0024Vye(p1.m_id) != null)
 		{
 			return false;
 		}
-		m_dsBase.m_waitCooperateMissions.Add(_1);
-		m_dsBase._0024uGd();
+		m_dsBase.m_waitCooperateMissions.Add(p1);
+		m_dsBase._0024wHd();
 		return true;
 	}
 
-	public void _0024Hxe(int _1)
+	public void _0024Wye(int p1)
 	{
-		WaitCooperateDelegateMissionInfo waitCooperateDelegateMissionInfo = _0024Gxe(_1);
+		WaitCooperateDelegateMissionInfo waitCooperateDelegateMissionInfo = _0024Vye(p1);
 		if (waitCooperateDelegateMissionInfo != null)
 		{
 			m_dsBase.m_waitCooperateMissions.Remove(waitCooperateDelegateMissionInfo);
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024ixe()
+	public void _0024xye()
 	{
-		if (_0024gxe().Count > 0)
+		if (_0024vye().Count > 0)
 		{
 			m_dsBase.m_waitCooperateMissions.Clear();
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024Ixe(int _1, string _1)
+	public void _0024Xye(int p1, string p2)
 	{
-		ProcessingDelegateMissionInfo processingDelegateMissionInfo = _0024TWe(_1);
+		ProcessingDelegateMissionInfo processingDelegateMissionInfo = _0024Iye(p1);
 		if (processingDelegateMissionInfo != null)
 		{
-			processingDelegateMissionInfo.m_guildSharedInfo.SharedAssistUsers.Add(_1);
-			m_dsBase._0024uGd();
+			processingDelegateMissionInfo.m_guildSharedInfo.SharedAssistUsers.Add(p2);
+			m_dsBase._0024wHd();
 			return;
 		}
-		PendingDelegateMissionInfo pendingDelegateMissionInfo = _0024SWe(_1);
+		PendingDelegateMissionInfo pendingDelegateMissionInfo = _0024Hye(p1);
 		if (pendingDelegateMissionInfo != null)
 		{
-			pendingDelegateMissionInfo.GuildSharedInfo.SharedAssistUsers.Add(_1);
-			m_dsBase._0024uGd();
+			pendingDelegateMissionInfo.GuildSharedInfo.SharedAssistUsers.Add(p2);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024jxe(int _1, DateTime _1, ulong _1)
+	public void _0024yye(int p1, DateTime p2, ulong p3)
 	{
-		ProcessingDelegateMissionInfo processingDelegateMissionInfo = _0024TWe(_1);
+		ProcessingDelegateMissionInfo processingDelegateMissionInfo = _0024Iye(p1);
 		if (processingDelegateMissionInfo != null)
 		{
 			if (processingDelegateMissionInfo.m_guildSharedInfo == null)
 			{
 				processingDelegateMissionInfo.m_guildSharedInfo = new DelegateMissionGuildSharedInfo();
 			}
-			processingDelegateMissionInfo.m_guildSharedInfo.NextAskSharedTime = _1;
-			processingDelegateMissionInfo.m_guildSharedInfo.Seq = _1;
-			m_dsBase._0024uGd();
+			processingDelegateMissionInfo.m_guildSharedInfo.NextAskSharedTime = p2;
+			processingDelegateMissionInfo.m_guildSharedInfo.Seq = p3;
+			m_dsBase._0024wHd();
 			return;
 		}
-		PendingDelegateMissionInfo pendingDelegateMissionInfo = _0024SWe(_1);
+		PendingDelegateMissionInfo pendingDelegateMissionInfo = _0024Hye(p1);
 		if (pendingDelegateMissionInfo != null)
 		{
 			if (pendingDelegateMissionInfo.GuildSharedInfo == null)
 			{
 				pendingDelegateMissionInfo.GuildSharedInfo = new DelegateMissionGuildSharedInfo();
 			}
-			pendingDelegateMissionInfo.GuildSharedInfo.NextAskSharedTime = _1;
-			pendingDelegateMissionInfo.GuildSharedInfo.Seq = _1;
-			m_dsBase._0024uGd();
+			pendingDelegateMissionInfo.GuildSharedInfo.NextAskSharedTime = p2;
+			pendingDelegateMissionInfo.GuildSharedInfo.Seq = p3;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024Jxe(int _1, DateTime _1, ulong _1)
+	public void _0024Yye(int p1, DateTime p2, ulong p3)
 	{
-		WaitCooperateDelegateMissionInfo waitCooperateDelegateMissionInfo = _0024Gxe(_1);
+		WaitCooperateDelegateMissionInfo waitCooperateDelegateMissionInfo = _0024Vye(p1);
 		if (waitCooperateDelegateMissionInfo != null)
 		{
-			waitCooperateDelegateMissionInfo.m_nextAskCooperateTime = _1;
-			waitCooperateDelegateMissionInfo.m_guildSeq = _1;
-			m_dsBase._0024uGd();
+			waitCooperateDelegateMissionInfo.m_nextAskCooperateTime = p2;
+			waitCooperateDelegateMissionInfo.m_guildSeq = p3;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024kxe(int _1)
+	public void _0024zye(int p1)
 	{
-		if (!m_dsBase.m_dailyFregmentCharacters.Contains(_1))
+		if (!m_dsBase.m_dailyFregmentCharacters.Contains(p1))
 		{
-			m_dsBase.m_dailyFregmentCharacters.Add(_1);
-			m_dsBase._0024uGd();
+			m_dsBase.m_dailyFregmentCharacters.Add(p1);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024Kxe(int _1)
+	public void _0024Zye(int p1)
 	{
-		if (m_dsBase.m_dailyFregmentCharacters.Contains(_1))
+		if (m_dsBase.m_dailyFregmentCharacters.Contains(p1))
 		{
-			m_dsBase.m_dailyFregmentCharacters.Remove(_1);
-			m_dsBase._0024uGd();
+			m_dsBase.m_dailyFregmentCharacters.Remove(p1);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public List<int> _0024lxe()
+	public List<int> _0024aYe()
 	{
 		return m_dsBase.m_dailyFregmentCharacters;
 	}
 
-	public void _0024Lxe()
+	public void _0024AYe()
 	{
 		if (m_dsBase.m_dailyFregmentCharacters.Count > 0)
 		{
 			m_dsBase.m_dailyFregmentCharacters.Clear();
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024mxe(int _1, int _1)
+	public void _0024bYe(int p1, int p2)
 	{
-		int num = ((!m_dsBase.m_dailyAccpetTimes.TryGetValue(_1, out num)) ? _1 : (num + _1));
+		int num = ((!m_dsBase.m_dailyAccpetTimes.TryGetValue(p1, out num)) ? p2 : (num + p2));
 		if (num < 0)
 		{
 			num = 0;
 		}
-		m_dsBase.m_dailyAccpetTimes.set_Item(_1, num);
-		m_dsBase._0024uGd();
+		m_dsBase.m_dailyAccpetTimes.set_Item(p1, num);
+		m_dsBase._0024wHd();
 	}
 
-	public int _0024Mxe(int _1)
+	public int _0024BYe(int p1)
 	{
 		int value = 0;
-		m_dsBase.m_dailyAccpetTimes.TryGetValue(_1, out value);
+		m_dsBase.m_dailyAccpetTimes.TryGetValue(p1, out value);
 		return value;
 	}
 
-	public void _0024nxe()
+	public void _0024cYe()
 	{
 		if (m_dsBase.m_dailyAccpetTimes.Count > 0)
 		{
 			m_dsBase.m_dailyAccpetTimes.Clear();
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024Nxe(int _1)
+	public void _0024CYe(int p1)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			m_dsBase.m_dailyPushlishCooperateTimes += _1;
+			m_dsBase.m_dailyPushlishCooperateTimes += p1;
 			if (m_dsBase.m_dailyPushlishCooperateTimes < 0)
 			{
 				m_dsBase.m_dailyPushlishCooperateTimes = 0;
 			}
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public int _0024oxe()
+	public int _0024dYe()
 	{
 		return m_dsBase.m_dailyPushlishCooperateTimes;
 	}
 
-	public void _0024Oxe(int _1)
+	public void _0024DYe(int p1)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			m_dsBase.m_dailyPushblishSharedTimes += _1;
+			m_dsBase.m_dailyPushblishSharedTimes += p1;
 			if (m_dsBase.m_dailyPushblishSharedTimes < 0)
 			{
 				m_dsBase.m_dailyPushblishSharedTimes = 0;
 			}
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public int _0024pxe()
+	public int _0024eYe()
 	{
 		return m_dsBase.m_dailyPushblishSharedTimes;
 	}
 
-	public void _0024Pxe(int _1, List<int> _1)
+	public void _0024EYe(int p1, List<int> p2)
 	{
-		m_dsBase.m_delegateId2LastSetCharIds.set_Item(_1, _1);
-		m_dsBase._0024uGd();
+		m_dsBase.m_delegateId2LastSetCharIds.set_Item(p1, p2);
+		m_dsBase._0024wHd();
 	}
 
-	public List<int> _0024qxe(int _1)
+	public List<int> _0024fYe(int p1)
 	{
-		if (!m_dsBase.m_delegateId2LastSetCharIds.TryGetValue(_1, out var value))
+		if (!m_dsBase.m_delegateId2LastSetCharIds.TryGetValue(p1, out var value))
 		{
 			return EnumerableEmptyRefs.EmptyListInts;
 		}
 		return value;
 	}
 
-	public PendingDelegateMissionInfo _0024SWe(int _1)
+	public PendingDelegateMissionInfo _0024Hye(int p1)
 	{
-		return m_dsBase.m_pendingDelegateMissions.Find((PendingDelegateMissionInfo pendingDelegateMissionInfo) => pendingDelegateMissionInfo.Id == _1);
+		return m_dsBase.m_pendingDelegateMissions.Find((PendingDelegateMissionInfo pendingDelegateMissionInfo) => pendingDelegateMissionInfo.Id == p1);
 	}
 
-	public ProcessingDelegateMissionInfo _0024tWe(HashSet<int> _1, DateTime _1)
+	public ProcessingDelegateMissionInfo _0024iye(HashSet<int> p1, DateTime p2)
 	{
 		ProcessingDelegateMissionInfo processingDelegateMissionInfo = null;
-		foreach (ProcessingDelegateMissionInfo item in _0024Cxe())
+		foreach (ProcessingDelegateMissionInfo item in _0024Rye())
 		{
-			if ((item.m_isCompleted || !(item.m_endTime < _1)) && !_1.Contains(item.m_id))
+			if ((item.m_isCompleted || !(item.m_endTime < p2)) && !p1.Contains(item.m_id))
 			{
 				if (processingDelegateMissionInfo == null)
 				{
@@ -416,45 +416,45 @@ public class DelegateMissionDataContainerBase : IDelegateMissionDataContainerBas
 		return processingDelegateMissionInfo;
 	}
 
-	public ProcessingDelegateMissionInfo _0024TWe(int _1)
+	public ProcessingDelegateMissionInfo _0024Iye(int p1)
 	{
-		return m_dsBase.m_processingDelegateMissions.Find((ProcessingDelegateMissionInfo processingDelegateMissionInfo) => processingDelegateMissionInfo.m_id == _1);
+		return m_dsBase.m_processingDelegateMissions.Find((ProcessingDelegateMissionInfo processingDelegateMissionInfo) => processingDelegateMissionInfo.m_id == p1);
 	}
 
-	public void _0024wWe(int _1)
+	public void _0024lye(int p1)
 	{
-		ProcessingDelegateMissionInfo processingDelegateMissionInfo = _0024TWe(_1);
+		ProcessingDelegateMissionInfo processingDelegateMissionInfo = _0024Iye(p1);
 		if (processingDelegateMissionInfo != null)
 		{
 			m_dsBase.m_processingDelegateMissions.Remove(processingDelegateMissionInfo);
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024VWe(int _1)
+	public void _0024Kye(int p1)
 	{
-		PendingDelegateMissionInfo pendingDelegateMissionInfo = _0024SWe(_1);
+		PendingDelegateMissionInfo pendingDelegateMissionInfo = _0024Hye(p1);
 		if (pendingDelegateMissionInfo != null)
 		{
 			m_dsBase.m_pendingDelegateMissions.Remove(pendingDelegateMissionInfo);
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024rWe(int _1)
+	public void _0024gye(int p1)
 	{
-		PendingDelegateMissionInfo value = m_dsBase.m_pendingDelegateMissions.get_Item(_1 - 1);
-		m_dsBase.m_pendingDelegateMissions.set_Item(_1 - 1, m_dsBase.m_pendingDelegateMissions.get_Item(_1));
-		m_dsBase.m_pendingDelegateMissions.set_Item(_1, value);
-		m_dsBase._0024uGd();
+		PendingDelegateMissionInfo value = m_dsBase.m_pendingDelegateMissions.get_Item(p1 - 1);
+		m_dsBase.m_pendingDelegateMissions.set_Item(p1 - 1, m_dsBase.m_pendingDelegateMissions.get_Item(p1));
+		m_dsBase.m_pendingDelegateMissions.set_Item(p1, value);
+		m_dsBase._0024wHd();
 	}
 
-	public PendingDelegateMissionInfo _0024RWe()
+	public PendingDelegateMissionInfo _0024Gye()
 	{
 		return m_dsBase.m_pendingDelegateMissions.FirstOrDefault();
 	}
 
-	public int _0024sWe()
+	public int _0024hye()
 	{
 		return m_dsBase.m_pendingDelegateMissions.Count;
 	}

@@ -22,9 +22,9 @@ public class TreasureBoxGainedProcessClip : ActionProcessClip
 		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(m_battleTreasureBoxInfo.DropId);
 		if (configDataDropGroupInfo != null)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataDropGroupInfo.ID, out var );
-			ShowRewardUITask.StartUITask(, _1: false, OnUIClosed);
-			Singleton<EventManager>.Instance._0024vNb(EventID.BattleTreasureBoxGained);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataDropGroupInfo.ID, out var p);
+			ShowRewardUITask.StartUITask(p, p2: false, OnUIClosed);
+			Singleton<EventManager>.Instance._0024bOb(EventID.BattleTreasureBoxGained);
 		}
 		else
 		{

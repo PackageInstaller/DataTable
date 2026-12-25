@@ -57,14 +57,14 @@ public sealed class NetStatistics
 		Interlocked.Increment(ref _packetsReceived);
 	}
 
-	public void AddBytesSent(long _1)
+	public void AddBytesSent(long p1)
 	{
-		Interlocked.Add(ref _bytesSent, _1);
+		Interlocked.Add(ref _bytesSent, p1);
 	}
 
-	public void AddBytesReceived(long _1)
+	public void AddBytesReceived(long p1)
 	{
-		Interlocked.Add(ref _bytesReceived, _1);
+		Interlocked.Add(ref _bytesReceived, p1);
 	}
 
 	public void IncrementPacketLoss()
@@ -72,9 +72,9 @@ public sealed class NetStatistics
 		Interlocked.Increment(ref _packetLoss);
 	}
 
-	public void AddPacketLoss(long _1)
+	public void AddPacketLoss(long p1)
 	{
-		Interlocked.Add(ref _packetLoss, _1);
+		Interlocked.Add(ref _packetLoss, p1);
 	}
 
 	public override string ToString()

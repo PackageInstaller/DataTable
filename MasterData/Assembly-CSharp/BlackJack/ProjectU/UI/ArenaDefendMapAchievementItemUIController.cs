@@ -66,56 +66,56 @@ public class ArenaDefendMapAchievementItemUIController : UIControllerBase
 
 	public void Hide()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateView(int _1, int _1, int _1, bool _1)
+	public void UpdateView(int p1, int p2, int p3, bool p4)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		m_bgUIState.SetToUIStateExtra((_1 % 2 == 0) ? "One" : "Two");
-		m_defendAchievementInfo = ConfigDataLoader.Instance.GetConfigDataArenaDefendAchievementInfo(_1);
+		gameObject.SetActiveSafely(p2: true);
+		m_bgUIState.SetToUIStateExtra((p1 % 2 == 0) ? "One" : "Two");
+		m_defendAchievementInfo = ConfigDataLoader.Instance.GetConfigDataArenaDefendAchievementInfo(p2);
 		m_title.text = m_defendAchievementInfo.Title;
 		m_descText.text = m_defendAchievementInfo.Description;
 		int defendSuccessTimes = m_defendAchievementInfo.DefendSuccessTimes;
-		m_textNum.text = $"{((_1 > defendSuccessTimes) ? defendSuccessTimes : _1)}/{defendSuccessTimes}";
-		m_expProgressBar.fillAmount = ((_1 > defendSuccessTimes) ? 1f : ((float)_1 * 1f / (float)defendSuccessTimes));
-		if (_1)
+		m_textNum.text = $"{((p3 > defendSuccessTimes) ? defendSuccessTimes : p3)}/{defendSuccessTimes}";
+		m_expProgressBar.fillAmount = ((p3 > defendSuccessTimes) ? 1f : ((float)p3 * 1f / (float)defendSuccessTimes));
+		if (p4)
 		{
-			m_getRewardButton.SetActiveSafely(_1: false);
-			m_completed.SetActiveSafely(_1: true);
+			m_getRewardButton.SetActiveSafely(p2: false);
+			m_completed.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_getRewardButton.interactable = _1 >= defendSuccessTimes;
-			m_getRewardButton.SetActiveSafely(_1: true);
-			m_completed.SetActiveSafely(_1: false);
-			m_getRewardUIState.SetToUIStateExtra((_1 >= defendSuccessTimes) ? "Normal" : "Grey");
+			m_getRewardButton.interactable = p3 >= defendSuccessTimes;
+			m_getRewardButton.SetActiveSafely(p2: true);
+			m_completed.SetActiveSafely(p2: false);
+			m_getRewardUIState.SetToUIStateExtra((p3 >= defendSuccessTimes) ? "Normal" : "Grey");
 		}
-		CommonLogicUtil.ConvertDropIdToBagItemBase(m_defendAchievementInfo.Reward, out var _2);
-		if (_2 == null)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(m_defendAchievementInfo.Reward, out var p5);
+		if (p5 == null)
 		{
 			return;
 		}
 		int i;
-		for (i = 0; i < _2.Count; i++)
+		for (i = 0; i < p5.Count; i++)
 		{
 			if (i >= m_items.Count)
 			{
 				CommonItemIconUIController commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_itemConent));
 				commonItemIconUIController.RegisterDefaultItemClick();
-				commonItemIconUIController.SetActiveSafely(_1: false);
+				commonItemIconUIController.SetActiveSafely(p2: false);
 				m_items.Add(commonItemIconUIController);
 			}
-			m_items.get_Item(i).SetItemInfo(_2.get_Item(i), _2.get_Item(i).m_count != 0);
-			m_items.get_Item(i).SetActiveSafely(_1: true);
+			m_items.get_Item(i).SetItemInfo(p5.get_Item(i), p5.get_Item(i).m_count != 0);
+			m_items.get_Item(i).SetActiveSafely(p2: true);
 		}
 		while (i < m_items.Count)
 		{
-			m_items.get_Item(i++).SetActiveSafely(_1: false);
+			m_items.get_Item(i++).SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnGetRewardsButtonClick(UIControllerBase _1)
+	private void OnGetRewardsButtonClick(UIControllerBase p1)
 	{
 		if (EventOnGetDefendAchievementRewardClickCallBack != null)
 		{

@@ -44,11 +44,11 @@ public sealed class PVPLobbyRoomCreateReq : IMessage<PVPLobbyRoomCreateReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public PVPLobbyRoomCreateReq(PVPLobbyRoomCreateReq _1)
+	public PVPLobbyRoomCreateReq(PVPLobbyRoomCreateReq p1)
 		: this()
 	{
-		InitInfo_ = ((_1.InitInfo_ != null) ? _1.InitInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InitInfo_ = ((p1.InitInfo_ != null) ? p1.InitInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class PVPLobbyRoomCreateReq : IMessage<PVPLobbyRoomCreateReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PVPLobbyRoomCreateReq);
+		return Equals(p1 as PVPLobbyRoomCreateReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PVPLobbyRoomCreateReq _1)
+	public bool Equals(PVPLobbyRoomCreateReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(InitInfo, _1.InitInfo))
+		if (!object.Equals(InitInfo, p1.InitInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class PVPLobbyRoomCreateReq : IMessage<PVPLobbyRoomCreateReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InitInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(InitInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(InitInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class PVPLobbyRoomCreateReq : IMessage<PVPLobbyRoomCreateReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PVPLobbyRoomCreateReq _1)
+	public void MergeFrom(PVPLobbyRoomCreateReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.InitInfo_ != null)
+		if (p1.InitInfo_ != null)
 		{
 			if (InitInfo_ == null)
 			{
 				InitInfo_ = new ProPVPLobbyRoomInitInfo();
 			}
-			InitInfo.MergeFrom(_1.InitInfo);
+			InitInfo.MergeFrom(p1.InitInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 34)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (InitInfo_ == null)
 			{
 				InitInfo_ = new ProPVPLobbyRoomInitInfo();
 			}
-			_1.ReadMessage(InitInfo_);
+			p1.ReadMessage(InitInfo_);
 		}
 	}
 }

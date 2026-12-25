@@ -176,9 +176,9 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		}
 	}
 
-	public static string GetSavePath(string _1 = null)
+	public static string GetSavePath(string p1 = null)
 	{
-		string text = (string.IsNullOrEmpty(_1) ? string.Empty : _1.Trim());
+		string text = (string.IsNullOrEmpty(p1) ? string.Empty : p1.Trim());
 		char[] invalidFileNameChars = Path.GetInvalidFileNameChars();
 		foreach (char oldChar in invalidFileNameChars)
 		{
@@ -193,33 +193,33 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		return GetSavePath((mapBlockRoot != null) ? mapBlockRoot.name : gameObject.name);
 	}
 
-	public void Configure(RectTransform _1, List<Sprite> _1, int _1, int _1, float _1, float _1)
+	public void Configure(RectTransform p1, List<Sprite> p2, int p3, int p4, float p5, float p6)
 	{
-		mapBlockRoot = ((_1 != null) ? _1 : (transform as RectTransform));
-		availableSprites = ((_1 != null) ? _1.Where((Sprite sprite) => sprite != null).Distinct().ToList() : new List<Sprite>());
-		rows = Mathf.Max(1, _1);
-		columns = Mathf.Max(1, _1);
-		stepX = Mathf.Max(0.001f, _1);
-		stepY = Mathf.Max(0.001f, _1);
+		mapBlockRoot = ((p1 != null) ? p1 : (transform as RectTransform));
+		availableSprites = ((p2 != null) ? p2.Where((Sprite sprite) => sprite != null).Distinct().ToList() : new List<Sprite>());
+		rows = Mathf.Max(1, p3);
+		columns = Mathf.Max(1, p4);
+		stepX = Mathf.Max(0.001f, p5);
+		stepY = Mathf.Max(0.001f, p6);
 		if (Application.isPlaying)
 		{
 			InitializeRuntimeState();
 		}
 	}
 
-	public bool TryGetGeneratedRoot(out RectTransform _1)
+	public bool TryGetGeneratedRoot(out RectTransform p1)
 	{
 		FindGeneratedRoot();
-		_1 = generatedRoot;
-		return _1 != null;
+		p1 = generatedRoot;
+		return p1 != null;
 	}
 
-	public bool TryGetGeneratedMapRectSize(out Vector2 _1)
+	public bool TryGetGeneratedMapRectSize(out Vector2 p1)
 	{
-		_1 = m_generatedMapRectSize;
-		if (_1.x > 0f)
+		p1 = m_generatedMapRectSize;
+		if (p1.x > 0f)
 		{
-			return _1.y > 0f;
+			return p1.y > 0f;
 		}
 		return false;
 	}
@@ -252,9 +252,9 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		return true;
 	}
 
-	public void SetTargetPrefabAssetPath(string _1)
+	public void SetTargetPrefabAssetPath(string p1)
 	{
-		targetPrefabAssetPath = _1 ?? string.Empty;
+		targetPrefabAssetPath = p1 ?? string.Empty;
 	}
 
 	private void Awake()
@@ -312,36 +312,36 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		int num2 = -1;
 		for (int i = 0; i < generatedRoot.childCount; i++)
 		{
-			if (TryGetTileCoordinates(generatedRoot.GetChild(i).name, out var , out var _2))
+			if (TryGetTileCoordinates(generatedRoot.GetChild(i).name, out var p, out var p2))
 			{
-				num = Mathf.Max(num, );
-				num2 = Mathf.Max(num2, _2);
+				num = Mathf.Max(num, p);
+				num2 = Mathf.Max(num2, p2);
 			}
 		}
 		rows = Mathf.Max(rows, num + 1);
 		columns = Mathf.Max(columns, num2 + 1);
-		EnsureLayoutSize(_1: true);
+		EnsureLayoutSize(p1: true);
 		for (int j = 0; j < generatedRoot.childCount; j++)
 		{
 			Transform child = generatedRoot.GetChild(j);
-			if (TryGetTileCoordinates(child.name, out var _3, out var _4) && _3 >= 0 && _3 < rows && _4 >= 0 && _4 < columns)
+			if (TryGetTileCoordinates(child.name, out var p3, out var p4) && p3 >= 0 && p3 < rows && p4 >= 0 && p4 < columns)
 			{
 				Image component = child.GetComponent<Image>();
 				if (component != null)
 				{
-					layoutSprites.set_Item(GetIndex(_3, _4), component.sprite);
+					layoutSprites.set_Item(GetIndex(p3, p4), component.sprite);
 				}
 			}
 		}
 		RefreshGeneratedMapRectSize();
 	}
 
-	private void EnsureLayoutSize(bool _1 = false)
+	private void EnsureLayoutSize(bool p1 = false)
 	{
 		rows = Mathf.Max(1, rows);
 		columns = Mathf.Max(1, columns);
 		int num = rows * columns;
-		if (_1)
+		if (p1)
 		{
 			layoutSprites.Clear();
 		}
@@ -355,16 +355,16 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		}
 	}
 
-	private void ResizeGrid(int _1, int _1)
+	private void ResizeGrid(int p1, int p2)
 	{
-		_1 = Mathf.Max(1, _1);
-		_1 = Mathf.Max(1, _1);
+		p1 = Mathf.Max(1, p1);
+		p2 = Mathf.Max(1, p2);
 		EnsureLayoutSize();
 		int a = rows;
 		int num = columns;
 		List<Sprite> list = new List<Sprite>(layoutSprites);
-		rows = _1;
-		columns = _1;
+		rows = p1;
+		columns = p2;
 		layoutSprites.Clear();
 		EnsureLayoutSize();
 		int num2 = Mathf.Min(a, rows);
@@ -381,11 +381,11 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		statusText = $"网格已调整为 {rows} × {columns}";
 	}
 
-	private void ChangeBrush(int _1)
+	private void ChangeBrush(int p1)
 	{
 		if (availableSprites.Count != 0)
 		{
-			brushIndex = (brushIndex + _1) % availableSprites.Count;
+			brushIndex = (brushIndex + p1) % availableSprites.Count;
 			if (brushIndex < 0)
 			{
 				brushIndex += availableSprites.Count;
@@ -393,14 +393,14 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		}
 	}
 
-	private void SetSelectedCell(Sprite _1)
+	private void SetSelectedCell(Sprite p1)
 	{
 		EnsureLayoutSize();
 		if (selectedIndex >= 0 && selectedIndex < layoutSprites.Count)
 		{
-			layoutSprites.set_Item(selectedIndex, _1);
+			layoutSprites.set_Item(selectedIndex, p1);
 			RebuildGeneratedTiles();
-			statusText = ((_1 != null) ? ("已替换为 " + _1.name) : "已清空选中格子");
+			statusText = ((p1 != null) ? ("已替换为 " + p1.name) : "已清空选中格子");
 		}
 	}
 
@@ -438,22 +438,22 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		}
 	}
 
-	private void AdjustRootPosition(float _1, float _1)
+	private void AdjustRootPosition(float p1, float p2)
 	{
 		FindGeneratedRoot();
 		if (!(generatedRoot == null))
 		{
-			generatedRoot.anchoredPosition += new Vector2(_1, _1);
+			generatedRoot.anchoredPosition += new Vector2(p1, p2);
 		}
 	}
 
-	private void AdjustRootAlpha(float _1)
+	private void AdjustRootAlpha(float p1)
 	{
 		FindGeneratedRoot();
 		if (!(generatedRoot == null))
 		{
 			CanvasGroup orCreateCanvasGroup = GetOrCreateCanvasGroup();
-			orCreateCanvasGroup.alpha = Mathf.Clamp01(orCreateCanvasGroup.alpha + _1);
+			orCreateCanvasGroup.alpha = Mathf.Clamp01(orCreateCanvasGroup.alpha + p1);
 		}
 	}
 
@@ -467,13 +467,13 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		return canvasGroup;
 	}
 
-	private void AdjustRootScale(float _1)
+	private void AdjustRootScale(float p1)
 	{
 		FindGeneratedRoot();
 		if (!(generatedRoot == null))
 		{
-			float x = Mathf.Max(0.001f, generatedRoot.localScale.x + _1);
-			float y = Mathf.Max(0.001f, generatedRoot.localScale.y + _1);
+			float x = Mathf.Max(0.001f, generatedRoot.localScale.x + p1);
+			float y = Mathf.Max(0.001f, generatedRoot.localScale.y + p1);
 			generatedRoot.localScale = new Vector3(x, y, generatedRoot.localScale.z);
 		}
 	}
@@ -515,10 +515,10 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		}
 		else
 		{
-			Transform transform2 = FindFirstExistingTile(out var , out var _2);
+			Transform transform2 = FindFirstExistingTile(out var p, out var p2);
 			if (transform2 != null)
 			{
-				Vector2 vector2 = CalculateCellPosition(, _2);
+				Vector2 vector2 = CalculateCellPosition(p, p2);
 				Vector2 vector3 = runtimeCell.position - vector2;
 				vector = transform2.position + generatedRoot.TransformVector(new Vector3(vector3.x, vector3.y, 0f));
 				flag = true;
@@ -592,12 +592,12 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		return list;
 	}
 
-	private Vector2 CalculateCellPosition(int _1, int _1)
+	private Vector2 CalculateCellPosition(int p1, int p2)
 	{
-		return new Vector2((float)(_1 - _1) * stepX, (float)(-(_1 + _1)) * stepY);
+		return new Vector2((float)(p2 - p1) * stepX, (float)(-(p2 + p1)) * stepY);
 	}
 
-	private RuntimeBounds CalculateBounds(List<RuntimeCell> _1)
+	private RuntimeBounds CalculateBounds(List<RuntimeCell> p1)
 	{
 		RuntimeBounds result = new RuntimeBounds
 		{
@@ -606,7 +606,7 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 			maxX = float.NegativeInfinity,
 			maxY = float.NegativeInfinity
 		};
-		foreach (RuntimeCell item in _1)
+		foreach (RuntimeCell item in p1)
 		{
 			Vector2 vector = item.size * 0.5f;
 			result.minX = Mathf.Min(result.minX, item.position.x - vector.x);
@@ -647,13 +647,13 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		}
 	}
 
-	private Transform FindTile(int _1, int _1)
+	private Transform FindTile(int p1, int p2)
 	{
 		if (generatedRoot == null)
 		{
 			return null;
 		}
-		string value = $"Tile_R{_1:D2}_C{_1:D2}_";
+		string value = $"Tile_R{p1:D2}_C{p2:D2}_";
 		for (int i = 0; i < generatedRoot.childCount; i++)
 		{
 			Transform child = generatedRoot.GetChild(i);
@@ -665,10 +665,10 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		return null;
 	}
 
-	private Transform FindFirstExistingTile(out int _1, out int _1)
+	private Transform FindFirstExistingTile(out int p1, out int p2)
 	{
-		_1 = -1;
-		_1 = -1;
+		p1 = -1;
+		p2 = -1;
 		Transform transform = null;
 		int num = int.MaxValue;
 		if (generatedRoot == null)
@@ -678,14 +678,14 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		for (int i = 0; i < generatedRoot.childCount; i++)
 		{
 			Transform child = generatedRoot.GetChild(i);
-			if (TryGetTileCoordinates(child.name, out var _2, out var _3))
+			if (TryGetTileCoordinates(child.name, out var p3, out var p4))
 			{
-				int num2 = _2 + _3;
-				if (transform == null || num2 < num || (num2 == num && _3 < _1))
+				int num2 = p3 + p4;
+				if (transform == null || num2 < num || (num2 == num && p4 < p2))
 				{
 					transform = child;
-					_1 = _2;
-					_1 = _3;
+					p1 = p3;
+					p2 = p4;
 					num = num2;
 				}
 			}
@@ -719,12 +719,12 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		for (int i = 0; i < generatedRoot.childCount; i++)
 		{
 			Transform child = generatedRoot.GetChild(i);
-			if (TryGetTileCoordinates(child.name, out var , out var _2) &&  >= 0 &&  < rows && _2 >= 0 && _2 < columns)
+			if (TryGetTileCoordinates(child.name, out var p, out var p2) && p >= 0 && p < rows && p2 >= 0 && p2 < columns)
 			{
 				TaiWuMapTileLayerOffset component = child.GetComponent<TaiWuMapTileLayerOffset>();
 				if (component != null && component.SiblingOffset != 0)
 				{
-					dictionary.set_Item(GetIndex(, _2), component.SiblingOffset);
+					dictionary.set_Item(GetIndex(p, p2), component.SiblingOffset);
 				}
 			}
 		}
@@ -816,14 +816,14 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		statusText = $"Saved: {layoutData.cells.Count} Tiles, {layoutData.largeTiles.Count} large tiles";
 	}
 
-	private int ApplyLargeTileData(List<LargeTileData> _1, bool _1)
+	private int ApplyLargeTileData(List<LargeTileData> p1, bool p2)
 	{
 		EnsureGeneratedRoot();
 		if (generatedRoot == null)
 		{
-			return _1?.Count ?? 0;
+			return p1?.Count ?? 0;
 		}
-		if (_1)
+		if (p2)
 		{
 			for (int num = generatedRoot.childCount - 1; num >= 0; num--)
 			{
@@ -835,9 +835,9 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 			}
 		}
 		int num2 = 0;
-		if (_1 != null)
+		if (p1 != null)
 		{
-			foreach (LargeTileData item in _1)
+			foreach (LargeTileData item in p1)
 			{
 				if (item == null || string.IsNullOrEmpty(item.spriteName))
 				{
@@ -874,13 +874,13 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		return num2;
 	}
 
-	private Sprite FindSpriteByName(string _1)
+	private Sprite FindSpriteByName(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return null;
 		}
-		Sprite sprite = availableSprites.FirstOrDefault((Sprite sprite2) => sprite2 != null && string.Equals(sprite2.name, _1, StringComparison.OrdinalIgnoreCase));
+		Sprite sprite = availableSprites.FirstOrDefault((Sprite sprite2) => sprite2 != null && string.Equals(sprite2.name, p1, StringComparison.OrdinalIgnoreCase));
 		if (sprite != null)
 		{
 			return sprite;
@@ -888,7 +888,7 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		return null;
 	}
 
-	private void ApplyRegularTileLayerData(List<LayoutCellData> _1)
+	private void ApplyRegularTileLayerData(List<LayoutCellData> p1)
 	{
 		FindGeneratedRoot();
 		if (generatedRoot == null)
@@ -907,9 +907,9 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 				}
 			}
 		}
-		if (_1 != null)
+		if (p1 != null)
 		{
-			foreach (LayoutCellData item in _1)
+			foreach (LayoutCellData item in p1)
 			{
 				Transform transform = FindTile(item.row, item.column);
 				if (!(transform == null) && item.siblingOffset != 0)
@@ -926,22 +926,22 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		TaiWuMapLargeTileUtility.SortChildren(generatedRoot);
 	}
 
-	public int ApplyLayoutData(LayoutData _1)
+	public int ApplyLayoutData(LayoutData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			statusText = "布局数据为空";
 			return -1;
 		}
-		rows = Mathf.Max(1, _1.rows);
-		columns = Mathf.Max(1, _1.columns);
-		if (_1.stepX > 0f)
+		rows = Mathf.Max(1, p1.rows);
+		columns = Mathf.Max(1, p1.columns);
+		if (p1.stepX > 0f)
 		{
-			stepX = _1.stepX;
+			stepX = p1.stepX;
 		}
-		if (_1.stepY > 0f)
+		if (p1.stepY > 0f)
 		{
-			stepY = _1.stepY;
+			stepY = p1.stepY;
 		}
 		layoutSprites.Clear();
 		EnsureLayoutSize();
@@ -949,9 +949,9 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 			where sprite != null
 			group sprite by sprite.name).ToDictionary((IGrouping<string, Sprite> grouping) => grouping.Key, (IGrouping<string, Sprite> source) => source.First());
 		int num = 0;
-		if (_1.cells != null)
+		if (p1.cells != null)
 		{
-			foreach (LayoutCellData cell in _1.cells)
+			foreach (LayoutCellData cell in p1.cells)
 			{
 				if (cell.row >= 0 && cell.row < rows && cell.column >= 0 && cell.column < columns)
 				{
@@ -967,35 +967,35 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 			}
 		}
 		RebuildGeneratedTiles();
-		ApplyRegularTileLayerData(_1.cells);
+		ApplyRegularTileLayerData(p1.cells);
 		FindGeneratedRoot();
 		if (generatedRoot != null)
 		{
-			generatedRoot.anchoredPosition = _1.rootPosition;
-			generatedRoot.localScale = new Vector3((_1.rootScale.x > 0f) ? _1.rootScale.x : 1f, (_1.rootScale.y > 0f) ? _1.rootScale.y : 1f, generatedRoot.localScale.z);
-			GetOrCreateCanvasGroup().alpha = Mathf.Clamp01(_1.rootAlpha);
+			generatedRoot.anchoredPosition = p1.rootPosition;
+			generatedRoot.localScale = new Vector3((p1.rootScale.x > 0f) ? p1.rootScale.x : 1f, (p1.rootScale.y > 0f) ? p1.rootScale.y : 1f, generatedRoot.localScale.z);
+			GetOrCreateCanvasGroup().alpha = Mathf.Clamp01(p1.rootAlpha);
 		}
 		int num2 = 0;
-		if (_1.version >= 2)
+		if (p1.version >= 2)
 		{
-			num += ApplyLargeTileData(_1.largeTiles, _1: true);
-			num2 = ((_1.largeTiles != null) ? _1.largeTiles.Count : 0);
+			num += ApplyLargeTileData(p1.largeTiles, p2: true);
+			num2 = ((p1.largeTiles != null) ? p1.largeTiles.Count : 0);
 		}
 		else if (generatedRoot != null)
 		{
 			TaiWuMapLargeTileUtility.RefreshAndSort(generatedRoot, rows, columns, stepX, stepY);
 		}
 		RefreshGeneratedMapRectSize();
-		int num3 = ((_1.cells != null) ? _1.cells.Count : 0);
+		int num3 = ((p1.cells != null) ? p1.cells.Count : 0);
 		statusText = $"Applied: {num3} Tiles, {num2} large tiles; missing sprites: {num}";
 		statusText = $"已应用：{num3} 个 Tile；缺失图片 {num} 个";
 		statusText = $"Applied: {num3} Tiles, {num2} large tiles; missing sprites: {num}";
 		return num;
 	}
 
-	public int ReplaceSpritesOnly(LayoutData _1)
+	public int ReplaceSpritesOnly(LayoutData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			statusText = "仅换图数据为空";
 			return -1;
@@ -1004,11 +1004,11 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		if (generatedRoot == null)
 		{
 			statusText = "没有找到 GeneratedTiles";
-			if (_1.cells == null)
+			if (p1.cells == null)
 			{
 				return 0;
 			}
-			return _1.cells.Count;
+			return p1.cells.Count;
 		}
 		RefreshLayoutFromHierarchy();
 		Dictionary<string, Sprite> dictionary = (from sprite in availableSprites
@@ -1017,9 +1017,9 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 		int num = 0;
 		int num2 = 0;
 		int num3 = 0;
-		if (_1.cells != null)
+		if (p1.cells != null)
 		{
-			foreach (LayoutCellData cell in _1.cells)
+			foreach (LayoutCellData cell in p1.cells)
 			{
 				if (!dictionary.TryGetValue(cell.spriteName, out var value))
 				{
@@ -1061,10 +1061,10 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 			statusText = "没有找到已保存的 JSON";
 			return;
 		}
-		LayoutData layoutData;
+		LayoutData p;
 		try
 		{
-			layoutData = JsonUtility.FromJson<LayoutData>(File.ReadAllText(currentSavePath));
+			p = JsonUtility.FromJson<LayoutData>(File.ReadAllText(currentSavePath));
 		}
 		catch (Exception exception)
 		{
@@ -1072,38 +1072,38 @@ public class TaiWuMapRuntimeEditor : MonoBehaviour
 			UnityEngine.Debug.LogException(exception);
 			return;
 		}
-		ApplyLayoutData(layoutData);
+		ApplyLayoutData(p);
 	}
 
-	private bool TryGetTileCoordinates(string _1, out int _1, out int _1)
+	private bool TryGetTileCoordinates(string p1, out int p2, out int p3)
 	{
-		_1 = -1;
-		_1 = -1;
-		if (string.IsNullOrEmpty(_1) || !_1.StartsWith("Tile_R", StringComparison.Ordinal))
+		p2 = -1;
+		p3 = -1;
+		if (string.IsNullOrEmpty(p1) || !p1.StartsWith("Tile_R", StringComparison.Ordinal))
 		{
 			return false;
 		}
-		int num = _1.IndexOf("_C", "Tile_R".Length, StringComparison.Ordinal);
+		int num = p1.IndexOf("_C", "Tile_R".Length, StringComparison.Ordinal);
 		if (num < 0)
 		{
 			return false;
 		}
-		int num2 = _1.IndexOf('_', num + 2);
+		int num2 = p1.IndexOf('_', num + 2);
 		if (num2 < 0)
 		{
-			num2 = _1.Length;
+			num2 = p1.Length;
 		}
-		string s = _1.Substring("Tile_R".Length, num - "Tile_R".Length);
-		string s2 = _1.Substring(num + 2, num2 - num - 2);
-		if (int.TryParse(s, out _1))
+		string s = p1.Substring("Tile_R".Length, num - "Tile_R".Length);
+		string s2 = p1.Substring(num + 2, num2 - num - 2);
+		if (int.TryParse(s, out p2))
 		{
-			return int.TryParse(s2, out _1);
+			return int.TryParse(s2, out p3);
 		}
 		return false;
 	}
 
-	private int GetIndex(int _1, int _1)
+	private int GetIndex(int p1, int p2)
 	{
-		return _1 * columns + _1;
+		return p1 * columns + p2;
 	}
 }

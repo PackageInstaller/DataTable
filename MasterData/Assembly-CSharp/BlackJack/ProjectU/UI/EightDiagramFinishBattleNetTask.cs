@@ -15,11 +15,11 @@ public class EightDiagramFinishBattleNetTask : NetWorkTaskBase
 
 	public BattleRecord m_record;
 
-	public EightDiagramFinishBattleNetTask(int _1, bool _1, BattleRecord _1)
+	public EightDiagramFinishBattleNetTask(int p1, bool p2, BattleRecord p3)
 	{
-		m_levelId = _1;
-		m_isHard = _1;
-		m_record = _1;
+		m_levelId = p1;
+		m_isHard = p2;
+		m_record = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -43,10 +43,10 @@ public class EightDiagramFinishBattleNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendEightDiagramBattleFinishReq(m_levelId, m_isHard, m_record);
 	}
 
-	protected void OnEightDiagramBattleFinishAck(int _1, List<BagItem> _1)
+	protected void OnEightDiagramBattleFinishAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		m_rewards = _1;
+		Result = p1;
+		m_rewards = p2;
 		OnTransactionComplete();
 	}
 }

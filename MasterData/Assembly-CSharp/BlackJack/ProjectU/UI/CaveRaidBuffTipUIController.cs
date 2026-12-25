@@ -36,17 +36,17 @@ public class CaveRaidBuffTipUIController : UIControllerBase
 		m_initRect = m_rootRect.rect;
 	}
 
-	public void UpdateView(int _1, RectTransform _1)
+	public void UpdateView(int p1, RectTransform p2)
 	{
-		this.SetActiveSafely(_1: true);
-		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1);
+		this.SetActiveSafely(p2: true);
+		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p1);
 		if (configDataActorBufInfo != null)
 		{
-			m_nameText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
-			m_descText.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDescStrKey);
+			m_nameText.text = ConfigDataUtils._0024Shb(configDataActorBufInfo.NameDescStrKey);
+			m_descText.text = ConfigDataUtils._0024Shb(configDataActorBufInfo.BuffDescStrKey);
 		}
 		PlayShow();
-		RefreshPos(_1);
+		RefreshPos(p2);
 	}
 
 	public void PlayShow()
@@ -56,9 +56,9 @@ public class CaveRaidBuffTipUIController : UIControllerBase
 
 	public void PlayClose()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			this.SetActiveSafely(_1: false);
+			this.SetActiveSafely(p2: false);
 		});
 	}
 
@@ -67,10 +67,10 @@ public class CaveRaidBuffTipUIController : UIControllerBase
 		PlayClose();
 	}
 
-	private void RefreshPos(RectTransform _1)
+	private void RefreshPos(RectTransform p1)
 	{
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
-		Vector3 worldPoint = _1.parent.TransformPoint(_1.localPosition + new Vector3((0f - _1.rect.width) / 2f, _1.rect.height / 2f, 0f));
+		Vector3 worldPoint = p1.parent.TransformPoint(p1.localPosition + new Vector3((0f - p1.rect.width) / 2f, p1.rect.height / 2f, 0f));
 		Vector2 screenPoint = RectTransformUtility.WorldToScreenPoint(uiSceneGroup1Camera, worldPoint);
 		RectTransformUtility.ScreenPointToLocalPointInRectangle(m_rootRect.parent as RectTransform, screenPoint, uiSceneGroup1Camera, out var localPoint);
 		Vector3 localPosition = default;

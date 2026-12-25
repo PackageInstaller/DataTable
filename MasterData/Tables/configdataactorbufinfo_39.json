@@ -1,5 +1,55 @@
 [
   {
+    "ID": 741094325,
+    "LifeTime": 1,
+    "FuncType": "BufFuncType_AttachBufAfterCastSkill",
+    "FuncParams": [
+      1,
+      5,
+      1,
+      741336022,
+      1
+    ],
+    "ActiveCondIds": [
+      109415,
+      1101
+    ],
+    "ReplaceRule": "ReplaceRule_Refresh",
+    "LevelMax": 1,
+    "LevelPropertiesMulti": 10000,
+    "Categories": [
+      "BufCategory_None"
+    ],
+    "CanBePreventDisperse": true,
+    "DetachPeriod": "BufDetachPeriod_AfterCastSkill",
+    "TriggerBehaviorType": "TriggerBehaviorType_None"
+  },
+  {
+    "ID": 741094326,
+    "LifeTime": 1,
+    "FuncType": "BufFuncType_AttachBufAfterCastSkill",
+    "FuncParams": [
+      1,
+      5,
+      1,
+      741336022,
+      2
+    ],
+    "ActiveCondIds": [
+      109416,
+      1101
+    ],
+    "ReplaceRule": "ReplaceRule_Refresh",
+    "LevelMax": 1,
+    "LevelPropertiesMulti": 10000,
+    "Categories": [
+      "BufCategory_None"
+    ],
+    "CanBePreventDisperse": true,
+    "DetachPeriod": "BufDetachPeriod_AfterCastSkill",
+    "TriggerBehaviorType": "TriggerBehaviorType_None"
+  },
+  {
     "ID": 741094327,
     "LifeTime": 1,
     "FuncType": "BufFuncType_AttachBufAfterCastSkill",
@@ -699,7 +749,7 @@
     "IconBackgroundType": "IconBackgroundType_Other",
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BattleAsssit_099.png@BattleAsssit_099",
     "NameDescStrKey": "ST:271522",
-    "BuffDescStrKey": "ST:272696"
+    "BuffDescStrKey": "ST:272761"
   },
   {
     "ID": 741095071,
@@ -869,7 +919,7 @@
     "IconBackgroundType": "IconBackgroundType_Other",
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/Gift_220.png@Gift_220",
     "NameDescStrKey": "ST:271533",
-    "BuffDescStrKey": "ST:273822"
+    "BuffDescStrKey": "ST:273802"
   },
   {
     "ID": 741095085,
@@ -1331,7 +1381,7 @@
     "IconBackgroundType": "IconBackgroundType_Other",
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/Gift_220.png@Gift_220",
     "NameDescStrKey": "ST:271535",
-    "BuffDescStrKey": "ST:273655"
+    "BuffDescStrKey": "ST:273613"
   },
   {
     "ID": 741095141,
@@ -1966,7 +2016,7 @@
     "IconBackgroundType": "IconBackgroundType_Other",
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/EXSkill_2023.png@EXSkill_2023",
     "NameDescStrKey": "ST:272182",
-    "BuffDescStrKey": "ST:273656"
+    "BuffDescStrKey": "ST:273614"
   },
   {
     "ID": 741095189,
@@ -2450,6 +2500,7 @@
     "FuncParams": [
       -2
     ],
+    "ActiveBattleStageType": "BattleStageType_AfterActionExec",
     "ReplaceRule": "ReplaceRule_Refresh",
     "LevelMax": 1,
     "LevelPropertiesMulti": 10000,
@@ -2457,7 +2508,7 @@
       "BufCategory_None"
     ],
     "CanBePreventDisperse": true,
-    "DetachPeriod": "BufDetachPeriod_AfterCastSkill",
+    "DetachPeriod": "BufDetachPeriod_AfterActionExec",
     "TriggerTimes": 1,
     "TriggerBehaviorId": 600000011,
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/Gift_220.png@Gift_220",
@@ -2500,7 +2551,7 @@
     "IconBackgroundType": "IconBackgroundType_Other",
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/EXSkill_2023.png@EXSkill_2023",
     "NameDescStrKey": "ST:271528",
-    "BuffDescStrKey": "ST:273879"
+    "BuffDescStrKey": "ST:274907"
   },
   {
     "ID": 741095307,
@@ -4675,49 +4726,5 @@
     "TriggerBehaviorId": 600000011,
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_057.png@Gift_057",
     "NameDescStrKey": "ST:88051"
-  },
-  {
-    "ID": 741101925,
-    "LifeTime": -1,
-    "FuncType": "BufFuncType_AttachBufAfterCastSkill",
-    "FuncParams": [
-      0,
-      1,
-      1,
-      741101932,
-      1
-    ],
-    "ActiveCondIds": [
-      200,
-      1009
-    ],
-    "ReplaceRule": "ReplaceRule_Refresh",
-    "LevelMax": 1,
-    "LevelPropertiesMulti": 10000,
-    "Categories": [
-      "BufCategory_None"
-    ],
-    "CanBePreventDisperse": true,
-    "TriggerBehaviorId": 600000011,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Gift_057.png@Gift_057",
-    "NameDescStrKey": "ST:88051"
-  },
-  {
-    "ID": 741101930,
-    "FuncType": "BufFuncType_RemoveCD4ActiveSkillImm",
-    "FuncParams": [
-      3,
-      16,
-      0
-    ],
-    "ReplaceRule": "ReplaceRule_Refresh",
-    "LevelMax": 1,
-    "LevelPropertiesMulti": 10000,
-    "Categories": [
-      "BufCategory_None"
-    ],
-    "CanBePreventDisperse": true,
-    "TrigerCD": 4,
-    "TriggerBehaviorType": "TriggerBehaviorType_None"
   }
 ]

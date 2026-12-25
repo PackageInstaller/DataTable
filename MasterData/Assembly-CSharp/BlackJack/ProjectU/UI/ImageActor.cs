@@ -8,13 +8,13 @@ public class ImageActor : FlatActor
 	[SerializeField]
 	private Image m_image;
 
-	public override void SetColor(Color _1)
+	public override void SetColor(Color p1)
 	{
-		m_image.color = _1;
+		m_image.color = p1;
 	}
 
-	public override void SetRes(Object _1)
+	public override void SetRes(Object p1)
 	{
-		m_image.sprite = _1 as Sprite;
+		m_image.sprite = p1 as Sprite;
 	}
 }

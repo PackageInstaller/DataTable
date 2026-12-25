@@ -4,25 +4,25 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorAchievementDataContainer
 {
-	void _0024kMd(int _1);
+	void _0024mNd(int p1);
 
-	void _0024KMd(int _1);
+	void _0024MNd(int p1);
 
-	IEnumerable<CharacterAchievementInfo> _0024lMd();
+	IEnumerable<CharacterAchievementInfo> _0024nNd();
 
-	void _0024LMd(int _1);
+	void _0024NNd(int p1);
 
-	void _0024mMd(CharacterAchievementInfo _1);
+	void _0024oNd(CharacterAchievementInfo p1);
 
-	CharacterAchievementInfo _0024MMd(int _1);
+	CharacterAchievementInfo _0024ONd(int p1);
 
-	void _0024nMd(int _1, int _1);
+	void _0024pNd(int p1, int p2);
 
-	bool _0024NMd(int _1);
+	bool _0024PNd(int p1);
 
-	void _0024oMd(int _1, int _1);
+	void _0024qNd(int p1, int p2);
 
-	int _0024OMd();
+	int _0024QNd();
 
-	void _0024pMd(int _1);
+	void _0024rNd(int p1);
 }

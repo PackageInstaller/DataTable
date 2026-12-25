@@ -17,27 +17,27 @@ public class EquipSeparatorChuanGongHeroUI : UIControllerBase
 	[AutoBind("./IconImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_iconImage;
 
-	public void RefreshUI(ConfigDataCharacterInfo _1)
+	public void RefreshUI(ConfigDataCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_mainUIState.SetToUIStateExtra("Empty", true);
+			m_mainUIState.SetToUIStateExtra("Empty", p2: true);
 			return;
 		}
-		m_mainUIState.SetToUIStateExtra("Normal", true);
-		switch (_1.Rarity)
+		m_mainUIState.SetToUIStateExtra("Normal", p2: true);
+		switch (p1.Rarity)
 		{
 		case Rarity.Rarity_R:
-			m_qualityImage.SetToUIStateExtra("R", true);
+			m_qualityImage.SetToUIStateExtra("R", p2: true);
 			break;
 		case Rarity.Rarity_SR:
-			m_qualityImage.SetToUIStateExtra("SR", true);
+			m_qualityImage.SetToUIStateExtra("SR", p2: true);
 			break;
 		case Rarity.Rarity_SSR:
-			m_qualityImage.SetToUIStateExtra(CharacterUtil.IsURLCollectionChr(_1.ID) ? "LLR" : "SSR", true);
+			m_qualityImage.SetToUIStateExtra(CharacterUtil.IsURLCollectionChr(p1.ID) ? "LLR" : "SSR", p2: true);
 			break;
 		}
-		string characterCircleHeadIconPath = _1.GetCharacterCircleHeadIconPath();
+		string characterCircleHeadIconPath = p1.GetCharacterCircleHeadIconPath();
 		m_iconImage.sprite = AssetUtility.GetSprite(characterCircleHeadIconPath);
 	}
 }

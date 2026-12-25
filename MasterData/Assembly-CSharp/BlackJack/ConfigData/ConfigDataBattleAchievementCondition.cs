@@ -98,16 +98,16 @@ public sealed class ConfigDataBattleAchievementCondition : IMessage<ConfigDataBa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleAchievementCondition(ConfigDataBattleAchievementCondition _1)
+	public ConfigDataBattleAchievementCondition(ConfigDataBattleAchievementCondition p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ConditionType_ = _1.ConditionType_;
-		ConditionParam1_ = _1.ConditionParam1_.Clone();
-		ConditionParam2_ = _1.ConditionParam2_.Clone();
-		ConditionParam3_ = _1.ConditionParam3_.Clone();
-		ConditionParam4_ = _1.ConditionParam4_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ConditionType_ = p1.ConditionType_;
+		ConditionParam1_ = p1.ConditionParam1_.Clone();
+		ConditionParam2_ = p1.ConditionParam2_.Clone();
+		ConditionParam3_ = p1.ConditionParam3_.Clone();
+		ConditionParam4_ = p1.ConditionParam4_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -117,47 +117,47 @@ public sealed class ConfigDataBattleAchievementCondition : IMessage<ConfigDataBa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleAchievementCondition);
+		return Equals(p1 as ConfigDataBattleAchievementCondition);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleAchievementCondition _1)
+	public bool Equals(ConfigDataBattleAchievementCondition p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ConditionType != _1.ConditionType)
+		if (ConditionType != p1.ConditionType)
 		{
 			return false;
 		}
-		if (!ConditionParam1_.Equals(_1.ConditionParam1_))
+		if (!ConditionParam1_.Equals(p1.ConditionParam1_))
 		{
 			return false;
 		}
-		if (!ConditionParam2_.Equals(_1.ConditionParam2_))
+		if (!ConditionParam2_.Equals(p1.ConditionParam2_))
 		{
 			return false;
 		}
-		if (!ConditionParam3_.Equals(_1.ConditionParam3_))
+		if (!ConditionParam3_.Equals(p1.ConditionParam3_))
 		{
 			return false;
 		}
-		if (!ConditionParam4_.Equals(_1.ConditionParam4_))
+		if (!ConditionParam4_.Equals(p1.ConditionParam4_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -190,25 +190,25 @@ public sealed class ConfigDataBattleAchievementCondition : IMessage<ConfigDataBa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)ConditionType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)ConditionType);
 		}
-		ConditionParam1_.WriteTo(_1, _repeated_ConditionParam1_codec);
-		ConditionParam2_.WriteTo(_1, _repeated_ConditionParam2_codec);
-		ConditionParam3_.WriteTo(_1, _repeated_ConditionParam3_codec);
-		ConditionParam4_.WriteTo(_1, _repeated_ConditionParam4_codec);
+		ConditionParam1_.WriteTo(p1, _repeated_ConditionParam1_codec);
+		ConditionParam2_.WriteTo(p1, _repeated_ConditionParam2_codec);
+		ConditionParam3_.WriteTo(p1, _repeated_ConditionParam3_codec);
+		ConditionParam4_.WriteTo(p1, _repeated_ConditionParam4_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -236,24 +236,24 @@ public sealed class ConfigDataBattleAchievementCondition : IMessage<ConfigDataBa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleAchievementCondition _1)
+	public void MergeFrom(ConfigDataBattleAchievementCondition p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_None)
+		if (p1.ConditionType != BattleAchievementConditionType.BattleAchievementConditionType_None)
 		{
-			ConditionType = _1.ConditionType;
+			ConditionType = p1.ConditionType;
 		}
 		if (ConditionParam1_ == CommonFields.DefaultInts)
 		{
 			ConditionParam1_ = CommonFields.TempInts;
-			ConditionParam1_.Add(_1.ConditionParam1_);
+			ConditionParam1_.Add(p1.ConditionParam1_);
 			if (ConditionParam1_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -265,12 +265,12 @@ public sealed class ConfigDataBattleAchievementCondition : IMessage<ConfigDataBa
 		}
 		else
 		{
-			ConditionParam1_.Add(_1.ConditionParam1_);
+			ConditionParam1_.Add(p1.ConditionParam1_);
 		}
 		if (ConditionParam2_ == CommonFields.DefaultInts)
 		{
 			ConditionParam2_ = CommonFields.TempInts;
-			ConditionParam2_.Add(_1.ConditionParam2_);
+			ConditionParam2_.Add(p1.ConditionParam2_);
 			if (ConditionParam2_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -282,12 +282,12 @@ public sealed class ConfigDataBattleAchievementCondition : IMessage<ConfigDataBa
 		}
 		else
 		{
-			ConditionParam2_.Add(_1.ConditionParam2_);
+			ConditionParam2_.Add(p1.ConditionParam2_);
 		}
 		if (ConditionParam3_ == CommonFields.DefaultGridPositions)
 		{
 			ConditionParam3_ = CommonFields.TempGridPositions;
-			ConditionParam3_.Add(_1.ConditionParam3_);
+			ConditionParam3_.Add(p1.ConditionParam3_);
 			if (ConditionParam3_.Count != 0)
 			{
 				CommonFields.TempGridPositions = new RepeatedField<GridPosition>();
@@ -299,12 +299,12 @@ public sealed class ConfigDataBattleAchievementCondition : IMessage<ConfigDataBa
 		}
 		else
 		{
-			ConditionParam3_.Add(_1.ConditionParam3_);
+			ConditionParam3_.Add(p1.ConditionParam3_);
 		}
 		if (ConditionParam4_ == CommonFields.DefaultInts)
 		{
 			ConditionParam4_ = CommonFields.TempInts;
-			ConditionParam4_.Add(_1.ConditionParam4_);
+			ConditionParam4_.Add(p1.ConditionParam4_);
 			if (ConditionParam4_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -316,34 +316,34 @@ public sealed class ConfigDataBattleAchievementCondition : IMessage<ConfigDataBa
 		}
 		else
 		{
-			ConditionParam4_.Add(_1.ConditionParam4_);
+			ConditionParam4_.Add(p1.ConditionParam4_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ConditionType_ = (BattleAchievementConditionType)_1.ReadEnum();
+				ConditionType_ = (BattleAchievementConditionType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (ConditionParam1_ == CommonFields.DefaultInts)
 				{
 					ConditionParam1_ = CommonFields.TempInts;
-					ConditionParam1_.AddEntriesFrom(_1, _repeated_ConditionParam1_codec);
+					ConditionParam1_.AddEntriesFrom(p1, _repeated_ConditionParam1_codec);
 					if (ConditionParam1_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -355,7 +355,7 @@ public sealed class ConfigDataBattleAchievementCondition : IMessage<ConfigDataBa
 				}
 				else
 				{
-					ConditionParam1_.AddEntriesFrom(_1, _repeated_ConditionParam1_codec);
+					ConditionParam1_.AddEntriesFrom(p1, _repeated_ConditionParam1_codec);
 				}
 				break;
 			case 40u:
@@ -363,7 +363,7 @@ public sealed class ConfigDataBattleAchievementCondition : IMessage<ConfigDataBa
 				if (ConditionParam2_ == CommonFields.DefaultInts)
 				{
 					ConditionParam2_ = CommonFields.TempInts;
-					ConditionParam2_.AddEntriesFrom(_1, _repeated_ConditionParam2_codec);
+					ConditionParam2_.AddEntriesFrom(p1, _repeated_ConditionParam2_codec);
 					if (ConditionParam2_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -375,14 +375,14 @@ public sealed class ConfigDataBattleAchievementCondition : IMessage<ConfigDataBa
 				}
 				else
 				{
-					ConditionParam2_.AddEntriesFrom(_1, _repeated_ConditionParam2_codec);
+					ConditionParam2_.AddEntriesFrom(p1, _repeated_ConditionParam2_codec);
 				}
 				break;
 			case 50u:
 				if (ConditionParam3_ == CommonFields.DefaultGridPositions)
 				{
 					ConditionParam3_ = CommonFields.TempGridPositions;
-					ConditionParam3_.AddEntriesFrom(_1, _repeated_ConditionParam3_codec);
+					ConditionParam3_.AddEntriesFrom(p1, _repeated_ConditionParam3_codec);
 					if (ConditionParam3_.Count != 0)
 					{
 						CommonFields.TempGridPositions = new RepeatedField<GridPosition>();
@@ -394,7 +394,7 @@ public sealed class ConfigDataBattleAchievementCondition : IMessage<ConfigDataBa
 				}
 				else
 				{
-					ConditionParam3_.AddEntriesFrom(_1, _repeated_ConditionParam3_codec);
+					ConditionParam3_.AddEntriesFrom(p1, _repeated_ConditionParam3_codec);
 				}
 				break;
 			case 56u:
@@ -402,7 +402,7 @@ public sealed class ConfigDataBattleAchievementCondition : IMessage<ConfigDataBa
 				if (ConditionParam4_ == CommonFields.DefaultInts)
 				{
 					ConditionParam4_ = CommonFields.TempInts;
-					ConditionParam4_.AddEntriesFrom(_1, _repeated_ConditionParam4_codec);
+					ConditionParam4_.AddEntriesFrom(p1, _repeated_ConditionParam4_codec);
 					if (ConditionParam4_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -414,7 +414,7 @@ public sealed class ConfigDataBattleAchievementCondition : IMessage<ConfigDataBa
 				}
 				else
 				{
-					ConditionParam4_.AddEntriesFrom(_1, _repeated_ConditionParam4_codec);
+					ConditionParam4_.AddEntriesFrom(p1, _repeated_ConditionParam4_codec);
 				}
 				break;
 			}

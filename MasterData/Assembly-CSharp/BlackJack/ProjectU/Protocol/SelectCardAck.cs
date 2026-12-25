@@ -175,21 +175,21 @@ public sealed class SelectCardAck : IMessage<SelectCardAck>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public SelectCardAck(SelectCardAck _1)
+	public SelectCardAck(SelectCardAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		CardPoolId_ = _1.CardPoolId_;
-		IsSingle_ = _1.IsSingle_;
-		ChangedItems_ = _1.ChangedItems_.Clone();
-		NewCharacters_ = _1.NewCharacters_.Clone();
-		GuaranteedTimesInfo_ = ((_1.GuaranteedTimesInfo_ != null) ? _1.GuaranteedTimesInfo_.Clone() : null);
-		ExtraDrop_ = _1.ExtraDrop_.Clone();
-		SelectDateTime_ = _1.SelectDateTime_;
-		CostResult_ = ((_1.CostResult_ != null) ? _1.CostResult_.Clone() : null);
-		TeXuanFengLiItems_ = _1.TeXuanFengLiItems_.Clone();
-		LiYuZhaoHuanItems_ = _1.LiYuZhaoHuanItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		CardPoolId_ = p1.CardPoolId_;
+		IsSingle_ = p1.IsSingle_;
+		ChangedItems_ = p1.ChangedItems_.Clone();
+		NewCharacters_ = p1.NewCharacters_.Clone();
+		GuaranteedTimesInfo_ = ((p1.GuaranteedTimesInfo_ != null) ? p1.GuaranteedTimesInfo_.Clone() : null);
+		ExtraDrop_ = p1.ExtraDrop_.Clone();
+		SelectDateTime_ = p1.SelectDateTime_;
+		CostResult_ = ((p1.CostResult_ != null) ? p1.CostResult_.Clone() : null);
+		TeXuanFengLiItems_ = p1.TeXuanFengLiItems_.Clone();
+		LiYuZhaoHuanItems_ = p1.LiYuZhaoHuanItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -199,67 +199,67 @@ public sealed class SelectCardAck : IMessage<SelectCardAck>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SelectCardAck);
+		return Equals(p1 as SelectCardAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SelectCardAck _1)
+	public bool Equals(SelectCardAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (CardPoolId != _1.CardPoolId)
+		if (CardPoolId != p1.CardPoolId)
 		{
 			return false;
 		}
-		if (IsSingle != _1.IsSingle)
+		if (IsSingle != p1.IsSingle)
 		{
 			return false;
 		}
-		if (!ChangedItems_.Equals(_1.ChangedItems_))
+		if (!ChangedItems_.Equals(p1.ChangedItems_))
 		{
 			return false;
 		}
-		if (!NewCharacters_.Equals(_1.NewCharacters_))
+		if (!NewCharacters_.Equals(p1.NewCharacters_))
 		{
 			return false;
 		}
-		if (!object.Equals(GuaranteedTimesInfo, _1.GuaranteedTimesInfo))
+		if (!object.Equals(GuaranteedTimesInfo, p1.GuaranteedTimesInfo))
 		{
 			return false;
 		}
-		if (!ExtraDrop_.Equals(_1.ExtraDrop_))
+		if (!ExtraDrop_.Equals(p1.ExtraDrop_))
 		{
 			return false;
 		}
-		if (SelectDateTime != _1.SelectDateTime)
+		if (SelectDateTime != p1.SelectDateTime)
 		{
 			return false;
 		}
-		if (!object.Equals(CostResult, _1.CostResult))
+		if (!object.Equals(CostResult, p1.CostResult))
 		{
 			return false;
 		}
-		if (!TeXuanFengLiItems_.Equals(_1.TeXuanFengLiItems_))
+		if (!TeXuanFengLiItems_.Equals(p1.TeXuanFengLiItems_))
 		{
 			return false;
 		}
-		if (!LiYuZhaoHuanItems_.Equals(_1.LiYuZhaoHuanItems_))
+		if (!LiYuZhaoHuanItems_.Equals(p1.LiYuZhaoHuanItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -309,46 +309,46 @@ public sealed class SelectCardAck : IMessage<SelectCardAck>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (CardPoolId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CardPoolId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CardPoolId);
 		}
 		if (IsSingle)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsSingle);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsSingle);
 		}
-		ChangedItems_.WriteTo(_1, _repeated_ChangedItems_codec);
-		NewCharacters_.WriteTo(_1, _repeated_NewCharacters_codec);
+		ChangedItems_.WriteTo(p1, _repeated_ChangedItems_codec);
+		NewCharacters_.WriteTo(p1, _repeated_NewCharacters_codec);
 		if (GuaranteedTimesInfo_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(GuaranteedTimesInfo);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(GuaranteedTimesInfo);
 		}
-		ExtraDrop_.WriteTo(_1, _repeated_ExtraDrop_codec);
+		ExtraDrop_.WriteTo(p1, _repeated_ExtraDrop_codec);
 		if (SelectDateTime != 0L)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt64(SelectDateTime);
+			p1.WriteRawTag(64);
+			p1.WriteInt64(SelectDateTime);
 		}
 		if (CostResult_ != null)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteMessage(CostResult);
+			p1.WriteRawTag(82);
+			p1.WriteMessage(CostResult);
 		}
-		TeXuanFengLiItems_.WriteTo(_1, _repeated_TeXuanFengLiItems_codec);
-		LiYuZhaoHuanItems_.WriteTo(_1, _repeated_LiYuZhaoHuanItems_codec);
+		TeXuanFengLiItems_.WriteTo(p1, _repeated_TeXuanFengLiItems_codec);
+		LiYuZhaoHuanItems_.WriteTo(p1, _repeated_LiYuZhaoHuanItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -393,104 +393,104 @@ public sealed class SelectCardAck : IMessage<SelectCardAck>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SelectCardAck _1)
+	public void MergeFrom(SelectCardAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.CardPoolId != 0)
+		if (p1.CardPoolId != 0)
 		{
-			CardPoolId = _1.CardPoolId;
+			CardPoolId = p1.CardPoolId;
 		}
-		if (_1.IsSingle)
+		if (p1.IsSingle)
 		{
-			IsSingle = _1.IsSingle;
+			IsSingle = p1.IsSingle;
 		}
-		ChangedItems_.Add(_1.ChangedItems_);
-		NewCharacters_.Add(_1.NewCharacters_);
-		if (_1.GuaranteedTimesInfo_ != null)
+		ChangedItems_.Add(p1.ChangedItems_);
+		NewCharacters_.Add(p1.NewCharacters_);
+		if (p1.GuaranteedTimesInfo_ != null)
 		{
 			if (GuaranteedTimesInfo_ == null)
 			{
 				GuaranteedTimesInfo_ = new ProCardGuaranteeTimesInfo();
 			}
-			GuaranteedTimesInfo.MergeFrom(_1.GuaranteedTimesInfo);
+			GuaranteedTimesInfo.MergeFrom(p1.GuaranteedTimesInfo);
 		}
-		ExtraDrop_.Add(_1.ExtraDrop_);
-		if (_1.SelectDateTime != 0L)
+		ExtraDrop_.Add(p1.ExtraDrop_);
+		if (p1.SelectDateTime != 0L)
 		{
-			SelectDateTime = _1.SelectDateTime;
+			SelectDateTime = p1.SelectDateTime;
 		}
-		if (_1.CostResult_ != null)
+		if (p1.CostResult_ != null)
 		{
 			if (CostResult_ == null)
 			{
 				CostResult_ = new ProSelectCardCostTypeResultInfo();
 			}
-			CostResult.MergeFrom(_1.CostResult);
+			CostResult.MergeFrom(p1.CostResult);
 		}
-		TeXuanFengLiItems_.Add(_1.TeXuanFengLiItems_);
-		LiYuZhaoHuanItems_.Add(_1.LiYuZhaoHuanItems_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		TeXuanFengLiItems_.Add(p1.TeXuanFengLiItems_);
+		LiYuZhaoHuanItems_.Add(p1.LiYuZhaoHuanItems_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				CardPoolId = _1.ReadInt32();
+				CardPoolId = p1.ReadInt32();
 				break;
 			case 24u:
-				IsSingle = _1.ReadBool();
+				IsSingle = p1.ReadBool();
 				break;
 			case 34u:
-				ChangedItems_.AddEntriesFrom(_1, _repeated_ChangedItems_codec);
+				ChangedItems_.AddEntriesFrom(p1, _repeated_ChangedItems_codec);
 				break;
 			case 40u:
 			case 42u:
-				NewCharacters_.AddEntriesFrom(_1, _repeated_NewCharacters_codec);
+				NewCharacters_.AddEntriesFrom(p1, _repeated_NewCharacters_codec);
 				break;
 			case 50u:
 				if (GuaranteedTimesInfo_ == null)
 				{
 					GuaranteedTimesInfo_ = new ProCardGuaranteeTimesInfo();
 				}
-				_1.ReadMessage(GuaranteedTimesInfo_);
+				p1.ReadMessage(GuaranteedTimesInfo_);
 				break;
 			case 58u:
-				ExtraDrop_.AddEntriesFrom(_1, _repeated_ExtraDrop_codec);
+				ExtraDrop_.AddEntriesFrom(p1, _repeated_ExtraDrop_codec);
 				break;
 			case 64u:
-				SelectDateTime = _1.ReadInt64();
+				SelectDateTime = p1.ReadInt64();
 				break;
 			case 82u:
 				if (CostResult_ == null)
 				{
 					CostResult_ = new ProSelectCardCostTypeResultInfo();
 				}
-				_1.ReadMessage(CostResult_);
+				p1.ReadMessage(CostResult_);
 				break;
 			case 90u:
-				TeXuanFengLiItems_.AddEntriesFrom(_1, _repeated_TeXuanFengLiItems_codec);
+				TeXuanFengLiItems_.AddEntriesFrom(p1, _repeated_TeXuanFengLiItems_codec);
 				break;
 			case 98u:
-				LiYuZhaoHuanItems_.AddEntriesFrom(_1, _repeated_LiYuZhaoHuanItems_codec);
+				LiYuZhaoHuanItems_.AddEntriesFrom(p1, _repeated_LiYuZhaoHuanItems_codec);
 				break;
 			}
 		}

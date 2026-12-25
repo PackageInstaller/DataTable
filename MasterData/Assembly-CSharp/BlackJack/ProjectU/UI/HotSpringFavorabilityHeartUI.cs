@@ -19,17 +19,17 @@ public class HotSpringFavorabilityHeartUI : UIControllerBase
 	[AutoBind("./Root/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_numText;
 
-	public void RefreshUI(int _1, int _1)
+	public void RefreshUI(int p1, int p2)
 	{
-		m_charId = _1;
-		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = GameStaticVar.gamePlayer._0024tce();
+		m_charId = p2;
+		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = GameStaticVar.gamePlayer._0024vde();
 		if (configDataHotSpringGameInfo == null)
 		{
 			Debug.LogError("没有找到当前活动对应的游戏配置数据");
 			return;
 		}
 		int maxFeeling = configDataHotSpringGameInfo.MaxFeeling;
-		m_numText.text = _1.ToString();
-		m_progressImage.fillAmount = 1f * (float)_1 / (float)maxFeeling;
+		m_numText.text = p1.ToString();
+		m_progressImage.fillAmount = 1f * (float)p1 / (float)maxFeeling;
 	}
 }

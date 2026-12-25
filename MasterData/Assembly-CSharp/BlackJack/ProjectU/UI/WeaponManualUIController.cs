@@ -81,37 +81,37 @@ public sealed class WeaponManualUIController : UIControllerBase
 
 	public event Action<WeaponInfo> EventOnArtifactShow;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		if (_1)
+		if (p1)
 		{
 			AudioPlayUtility.PlaySoundIndependently("UI_Characteri_Weapons_Book_Show");
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ShowView(WeaponInfo _1)
+	public void ShowView(WeaponInfo p1)
 	{
-		m_weaponInfo = _1;
+		m_weaponInfo = p1;
 		_ = m_weaponInfo.Grade;
 		List<ConfigDataWeaponGradeInfo> gradeInfos = m_weaponInfo.Config.GradeInfos;
-		int num = 0;
+		int p2 = 0;
 		for (int i = 0; i < m_itemListCtrl.Count; i++)
 		{
 			if (i < gradeInfos.Count)
 			{
-				m_itemListCtrl.get_Item(i).ShowView(gradeInfos.get_Item(i), i, _1, num);
-				num = m_weaponInfo.Config.GradeInfos.get_Item(i).NeedRecipeId;
+				m_itemListCtrl.get_Item(i).ShowView(gradeInfos.get_Item(i), i, p1, p2);
+				p2 = m_weaponInfo.Config.GradeInfos.get_Item(i).NeedRecipeId;
 			}
 			else
 			{
-				m_itemListCtrl.get_Item(i).SetActiveSafely(_1: false);
+				m_itemListCtrl.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 		for (int j = 0; j < m_itemDetailListCtrl.Count; j++)
 		{
-			m_itemDetailListCtrl.get_Item(j).SetActiveSafely(_1: false);
+			m_itemDetailListCtrl.get_Item(j).SetActiveSafely(p2: false);
 		}
 	}
 
@@ -122,42 +122,42 @@ public sealed class WeaponManualUIController : UIControllerBase
 			if (m_itemDetailListCtrl.get_Item(i).gameObject.activeSelf)
 			{
 				List<ConfigDataWeaponGradeInfo> gradeInfos = m_weaponInfo.Config.GradeInfos;
-				int num = ((i >= 1) ? m_weaponInfo.Config.GradeInfos.get_Item(i - 1).NeedRecipeId : 0);
-				m_itemDetailListCtrl.get_Item(i).ShowView(gradeInfos.get_Item(i), i, m_weaponInfo, num);
+				int p = ((i >= 1) ? m_weaponInfo.Config.GradeInfos.get_Item(i - 1).NeedRecipeId : 0);
+				m_itemDetailListCtrl.get_Item(i).ShowView(gradeInfos.get_Item(i), i, m_weaponInfo, p);
 			}
 		}
 	}
 
-	public void RefreshPanel(int _1)
+	public void RefreshPanel(int p1)
 	{
 		List<ConfigDataWeaponGradeInfo> gradeInfos = m_weaponInfo.Config.GradeInfos;
-		int num = 0;
+		int p2 = 0;
 		for (int i = 0; i < m_itemListCtrl.Count; i++)
 		{
 			if (i < gradeInfos.Count)
 			{
-				m_itemListCtrl.get_Item(i).ShowView(gradeInfos.get_Item(i), i, m_weaponInfo, num);
-				num = m_weaponInfo.Config.GradeInfos.get_Item(i).NeedRecipeId;
+				m_itemListCtrl.get_Item(i).ShowView(gradeInfos.get_Item(i), i, m_weaponInfo, p2);
+				p2 = m_weaponInfo.Config.GradeInfos.get_Item(i).NeedRecipeId;
 			}
 			else
 			{
-				m_itemListCtrl.get_Item(i).SetActiveSafely(_1: false);
+				m_itemListCtrl.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
-		num = 0;
+		p2 = 0;
 		for (int j = 0; j < m_itemDetailListCtrl.Count; j++)
 		{
 			if (m_itemDetailListCtrl.get_Item(j).gameObject.activeSelf)
 			{
-				m_itemDetailListCtrl.get_Item(j).ShowView(gradeInfos.get_Item(j), j, m_weaponInfo, num);
-				num = m_weaponInfo.Config.GradeInfos.get_Item(j).NeedRecipeId;
+				m_itemDetailListCtrl.get_Item(j).ShowView(gradeInfos.get_Item(j), j, m_weaponInfo, p2);
+				p2 = m_weaponInfo.Config.GradeInfos.get_Item(j).NeedRecipeId;
 			}
 		}
 	}
 
-	public void ShowWeaponSuccess(int _1)
+	public void ShowWeaponSuccess(int p1)
 	{
-		StaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor;
+		StaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1) as StaticActor;
 		if (staticActor != null)
 		{
 			m_lianhuaSuccessCtrl.ShowWeaponSuccess(staticActor, () =>
@@ -194,37 +194,37 @@ public sealed class WeaponManualUIController : UIControllerBase
 		m_lianhuaWeaponSuccessCtrl = GameObjectUtility.AddControllerToGameObject<ComposeLianHuaWeaponSuccessUIController>(m_composeWeaponSuccessStateCtrl.gameObject);
 	}
 
-	private void ItemEventOnDetal(ConfigDataWeaponGradeInfo _1, int _1, int _1)
+	private void ItemEventOnDetal(ConfigDataWeaponGradeInfo p1, int p2, int p3)
 	{
-		WeaponManualItemUIController weaponManualItemUIController = m_itemListCtrl.get_Item(_1);
+		WeaponManualItemUIController weaponManualItemUIController = m_itemListCtrl.get_Item(p2);
 		if (weaponManualItemUIController.IsOpen)
 		{
 			weaponManualItemUIController.ShowDirection(!weaponManualItemUIController.IsOpen);
-			m_itemDetailListCtrl.get_Item(_1).SetActiveSafely(_1: false);
+			m_itemDetailListCtrl.get_Item(p2).SetActiveSafely(p2: false);
 			m_curOpenManualItemCtrl = null;
 			return;
 		}
 		for (int i = 0; i < m_itemListCtrl.Count; i++)
 		{
 			WeaponManualItemUIController weaponManualItemUIController2 = m_itemListCtrl.get_Item(i);
-			if (i != _1)
+			if (i != p2)
 			{
-				weaponManualItemUIController2.ShowDirection(_1: false);
-				m_itemDetailListCtrl.get_Item(i).SetActiveSafely(_1: false);
+				weaponManualItemUIController2.ShowDirection(p1: false);
+				m_itemDetailListCtrl.get_Item(i).SetActiveSafely(p2: false);
 				continue;
 			}
-			weaponManualItemUIController2.ShowDirection(_1: true);
+			weaponManualItemUIController2.ShowDirection(p1: true);
 			m_curOpenManualItemCtrl = weaponManualItemUIController2;
-			m_itemDetailListCtrl.get_Item(i).ShowView(_1, _1, m_weaponInfo, _1);
+			m_itemDetailListCtrl.get_Item(i).ShowView(p1, p2, m_weaponInfo, p3);
 			LayoutRebuilder.ForceRebuildLayoutImmediate(m_panelScrollRect.content);
-			SetIndexOffSet(_1);
+			SetIndexOffSet(p2);
 		}
 	}
 
-	public void SetIndexOffSet(int _1)
+	public void SetIndexOffSet(int p1)
 	{
 		Vector2 endValue = Vector2.one;
-		switch (_1)
+		switch (p1)
 		{
 		case 0:
 			endValue = new Vector2(0f, 1f);
@@ -245,38 +245,38 @@ public sealed class WeaponManualUIController : UIControllerBase
 	{
 		foreach (WeaponManualItemDetailsCtrl item in m_itemDetailListCtrl)
 		{
-			item.SetActiveSafely(_1: false);
+			item.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnEventOnRefine(WeaponInfo _1, BagItem _1)
+	private void OnEventOnRefine(WeaponInfo p1, BagItem p2)
 	{
 		if (EventOnRefine != null)
 		{
-			EventOnRefine(_1, _1);
+			EventOnRefine(p1, p2);
 		}
 	}
 
-	private void OnManualItemDetailsClose(WeaponManualItemDetailsCtrl _1)
+	private void OnManualItemDetailsClose(WeaponManualItemDetailsCtrl p1)
 	{
-		_1.SetActiveSafely(_1: false);
-		int showGrade = _1.ShowGrade;
-		m_itemListCtrl.get_Item(showGrade).ShowDirection(_1: false);
+		p1.SetActiveSafely(p2: false);
+		int showGrade = p1.ShowGrade;
+		m_itemListCtrl.get_Item(showGrade).ShowDirection(p1: false);
 	}
 
-	private void OnItemApproach(ItemType _1, int _1, int _1)
+	private void OnItemApproach(ItemType p1, int p2, int p3)
 	{
 		if (EventItemApproach != null)
 		{
-			EventItemApproach(_1, _1, _1);
+			EventItemApproach(p1, p2, p3);
 		}
 	}
 
-	private void OnEventOnArtifactShow(WeaponInfo _1)
+	private void OnEventOnArtifactShow(WeaponInfo p1)
 	{
 		if (EventOnArtifactShow != null)
 		{
-			EventOnArtifactShow(_1);
+			EventOnArtifactShow(p1);
 		}
 	}
 }

@@ -8,12 +8,12 @@ public class ShieldLifeTimeUpdateProcessClip : ActionProcessClip
 	{
 		if (m_actionProcess is ActionProcessShieldLifeTimeUpdate actionProcessShieldLifeTimeUpdate)
 		{
-			int num = actionProcessShieldLifeTimeUpdate.m_owner._0024AFC();
+			int num = actionProcessShieldLifeTimeUpdate.m_owner._0024wgC();
 			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(num);
 			if (actor != null)
 			{
-				actor._0024mtb(actionProcessShieldLifeTimeUpdate.m_curShieldHp);
-				Singleton<EventManager>.Instance._0024VNb(EventID.UpdateSceneActorBloodValue, num);
+				actor._0024TTb(actionProcessShieldLifeTimeUpdate.m_curShieldHp);
+				Singleton<EventManager>.Instance._0024BOb(EventID.UpdateSceneActorBloodValue, num);
 			}
 		}
 		End();

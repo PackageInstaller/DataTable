@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ShenMoBookEntryUITask(string _1) : UITask("ShenMoBookEntryUITask")
+public sealed class ShenMoBookEntryUITask(string p1) : UITask("ShenMoBookEntryUITask")
 {
 	private ShenMoBookEntryUIController m_shenMoBookEntryUICtrl;
 
@@ -37,13 +37,13 @@ public sealed class ShenMoBookEntryUITask(string _1) : UITask("ShenMoBookEntryUI
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ShenMoBookEntryUITask StartUITask(UIIntent _1)
+	public static ShenMoBookEntryUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "ShenMoBookEntryUITask");
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as ShenMoBookEntryUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, "ShenMoBookEntryUITask");
+		return UIManager.Instance.StartUITask(p2, p2: true) as ShenMoBookEntryUITask;
 	}
 
-	public static bool IsOpen(bool _1)
+	public static bool IsOpen(bool p1)
 	{
 		return true;
 	}
@@ -54,11 +54,11 @@ public sealed class ShenMoBookEntryUITask(string _1) : UITask("ShenMoBookEntryUI
 		int num2 = 0;
 		foreach (ConfigDataTianDiCollectGodDemonStoryInfo item in ConfigDataLoader.Instance.GetAllConfigDataTianDiCollectGodDemonStoryInfo().Values.ToList())
 		{
-			int  = 0;
-			int _2 = 0;
-			GameStaticVar.gamePlayer._0024HDD(item.ID, out _2, out );
-			num += ;
-			num2 += _2;
+			int p = 0;
+			int p2 = 0;
+			GameStaticVar.gamePlayer._0024JED(item.ID, out p2, out p);
+			num += p;
+			num2 += p2;
 		}
 		if (num == 0)
 		{
@@ -67,9 +67,9 @@ public sealed class ShenMoBookEntryUITask(string _1) : UITask("ShenMoBookEntryUI
 		return (float)num2 / (float)num;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -82,9 +82,9 @@ public sealed class ShenMoBookEntryUITask(string _1) : UITask("ShenMoBookEntryUI
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -146,14 +146,14 @@ public sealed class ShenMoBookEntryUITask(string _1) : UITask("ShenMoBookEntryUI
 		});
 	}
 
-	private void OnItemClick(int _1)
+	private void OnItemClick(int p1)
 	{
 		Debug.Log("ShenMoBookEntryUITask.OnItemClick");
-		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
+		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(p1);
 		if (configDataUnrealSeaSetting != null)
 		{
 			UnRealSeaUtil.JumpUnrealSeaWithPermanentActivity(configDataUnrealSeaSetting.ActivityID, m_currIntent);
-			GameStaticVar.gamePlayer._0024Xzd(GameFunctionType.GameFunctionType_TianDiCollect, _1);
+			GameStaticVar.gamePlayer._0024ZaD(GameFunctionType.GameFunctionType_TianDiCollect, p1);
 			Stop();
 		}
 	}

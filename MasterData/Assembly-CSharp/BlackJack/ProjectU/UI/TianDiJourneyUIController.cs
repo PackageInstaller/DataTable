@@ -127,19 +127,19 @@ public class TianDiJourneyUIController : UIControllerBase
 		m_monthGap = TianDiJourneyTrophyUITask.GetTrophyConfigInfo().MonthGap;
 	}
 
-	public UIProcess CreateEffect(string _1)
+	public UIProcess CreateEffect(string p1)
 	{
-		return new CommonUIStateEffectProcess(new UIPlayingEffectInfo(m_stateCtrl, _1), UIProcess.ProcessExecMode.Parallel);
+		return new CommonUIStateEffectProcess(new UIPlayingEffectInfo(m_stateCtrl, p1), UIProcess.ProcessExecMode.Parallel);
 	}
 
-	public void UpdateView(bool _1)
+	public void UpdateView(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			InitData();
 		}
 		UpdateLstData();
-		UpdateViewImp(_1);
+		UpdateViewImp(p1);
 	}
 
 	private void InitData()
@@ -147,21 +147,21 @@ public class TianDiJourneyUIController : UIControllerBase
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
 			DateTime currServerTime = projectUPlayerContext.GetCurrServerTime();
-			m_firstYear = projectUPlayerContext.GamePlayer._0024cID().Year;
+			m_firstYear = projectUPlayerContext.GamePlayer._0024eJD().Year;
 			m_typeMask = uint.MaxValue;
 			m_selectMonth = EndOfMonthGap(currServerTime.Month);
 			m_selectYear = currServerTime.Year;
 			if (m_yearBox.gameObject.activeInHierarchy)
 			{
-				m_yearBox.SetToUIStateExtra("Close", true, false);
+				m_yearBox.SetToUIStateExtra("Close", p2: true, p3: false);
 			}
 			if (m_monthBox.gameObject.activeInHierarchy)
 			{
-				m_monthBox.SetToUIStateExtra("Close", true, false);
+				m_monthBox.SetToUIStateExtra("Close", p2: true, p3: false);
 			}
 			if (m_typeBox.gameObject.activeInHierarchy)
 			{
-				m_typeBox.SetToUIStateExtra("Close", true, false);
+				m_typeBox.SetToUIStateExtra("Close", p2: true, p3: false);
 			}
 		}
 	}
@@ -172,7 +172,7 @@ public class TianDiJourneyUIController : UIControllerBase
 		{
 			return;
 		}
-		DateTime dateTime = projectUPlayerContext.GamePlayer._0024cID();
+		DateTime dateTime = projectUPlayerContext.GamePlayer._0024eJD();
 		DateTime currServerTime = projectUPlayerContext.GetCurrServerTime();
 		DateTime dateTime2 = new DateTime(m_selectYear, StartOfMonthGap(m_selectMonth), 1);
 		DateTime dateTime3 = new DateTime(m_selectYear, m_selectMonth, DateTime.DaysInMonth(m_selectYear, m_selectMonth), 23, 59, 59);
@@ -184,7 +184,7 @@ public class TianDiJourneyUIController : UIControllerBase
 		{
 			dateTime2 = dateTime;
 		}
-		List<TianDiJourneyMilestoneItem> list = projectUPlayerContext.GamePlayer._0024YBe(dateTime2, dateTime3);
+		List<TianDiJourneyMilestoneItem> list = projectUPlayerContext.GamePlayer._0024Ade(dateTime2, dateTime3);
 		m_showLst.Clear();
 		for (int i = 0; i < list.Count; i++)
 		{
@@ -205,7 +205,7 @@ public class TianDiJourneyUIController : UIControllerBase
 		Debug.Log("TianDiJourney UpdateLstData begin=" + dateTime2.ToString() + " end=" + dateTime3.ToString() + " filter=" + m_typeMask + " count=" + m_showLst.Count);
 	}
 
-	private void UpdateViewImp(bool _1)
+	private void UpdateViewImp(bool p1)
 	{
 		int num = StartOfMonthGap(m_selectMonth);
 		m_yearBtn.transform.Find("Text").GetComponent<Text>().text = string.Format(StringTableId.StringTableId_XFormat_X_Year.GetString(), m_selectYear);
@@ -226,31 +226,31 @@ public class TianDiJourneyUIController : UIControllerBase
 		m_scrollLine.content.anchoredPosition = new Vector2(0f, m_scrollLine.content.anchoredPosition.y);
 		int right = m_scroll.content.GetComponent<HorizontalLayoutGroup>().padding.right;
 		int num4 = Mathf.FloorToInt((m_scroll.viewport.rect.width - (float)right) / m_itemWidth);
-		int num5 = Mathf.Max(count - num4, 0);
-		m_scroll.RefillCells(num5);
+		int p2 = Mathf.Max(count - num4, 0);
+		m_scroll.RefillCells(p2);
 		for (int j = 0; j <= num4 + 5; j++)
 		{
 			m_scroll.horizontalNormalizedPosition = 1f;
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (string.Compare(_1, "Item") == 0)
+		if (string.Compare(p1, "Item") == 0)
 		{
-			TianDiJourneyUIItem tianDiJourneyUIItem = GameObjectUtility.AddControllerToGameObject<TianDiJourneyUIItem>(_1);
+			TianDiJourneyUIItem tianDiJourneyUIItem = GameObjectUtility.AddControllerToGameObject<TianDiJourneyUIItem>(p2);
 			tianDiJourneyUIItem.Init(m_pool);
 			tianDiJourneyUIItem.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(tianDiJourneyUIItem.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnItemFill));
 		}
 	}
 
-	private void OnItemFill(UIControllerBase _1)
+	private void OnItemFill(UIControllerBase p1)
 	{
-		TianDiJourneyUIItem tianDiJourneyUIItem = _1 as TianDiJourneyUIItem;
+		TianDiJourneyUIItem tianDiJourneyUIItem = p1 as TianDiJourneyUIItem;
 		tianDiJourneyUIItem.UpdateView(m_showLst.get_Item(tianDiJourneyUIItem.ItemIndex));
 	}
 
-	private void OnScrollValueChange(Vector2 _1)
+	private void OnScrollValueChange(Vector2 p1)
 	{
 		float num = (float)m_scroll.StartItemIndex * m_itemWidth - m_scroll.content.anchoredPosition.x;
 		m_scrollLine.content.anchoredPosition = new Vector2(0f - num, m_scrollLine.content.anchoredPosition.y);
@@ -276,25 +276,25 @@ public class TianDiJourneyUIController : UIControllerBase
 		UpdateSelectBoxVisible(0);
 	}
 
-	private void UpdateSelectBoxVisible(int _1)
+	private void UpdateSelectBoxVisible(int p1)
 	{
-		bool flag = _1 == 1 && !m_yearBox.gameObject.activeInHierarchy;
-		bool flag2 = _1 == 2 && !m_monthBox.gameObject.activeInHierarchy;
-		bool flag3 = _1 == 3 && !m_typeBox.gameObject.activeInHierarchy;
+		bool flag = p1 == 1 && !m_yearBox.gameObject.activeInHierarchy;
+		bool flag2 = p1 == 2 && !m_monthBox.gameObject.activeInHierarchy;
+		bool flag3 = p1 == 3 && !m_typeBox.gameObject.activeInHierarchy;
 		bool num = !flag && m_yearBox.gameObject.activeInHierarchy;
 		bool flag4 = !flag2 && m_monthBox.gameObject.activeInHierarchy;
 		bool flag5 = !flag3 && m_typeBox.gameObject.activeInHierarchy;
 		if (num)
 		{
-			m_yearBox.SetToUIStateExtra("Close", true);
+			m_yearBox.SetToUIStateExtra("Close", p2: true);
 		}
 		if (flag4)
 		{
-			m_monthBox.SetToUIStateExtra("Close", true);
+			m_monthBox.SetToUIStateExtra("Close", p2: true);
 		}
 		if (flag5)
 		{
-			m_typeBox.SetToUIStateExtra("Close", true);
+			m_typeBox.SetToUIStateExtra("Close", p2: true);
 		}
 		if (flag)
 		{
@@ -313,7 +313,7 @@ public class TianDiJourneyUIController : UIControllerBase
 			return;
 		}
 		DateTime currServerTime = projectUPlayerContext.GetCurrServerTime();
-		DateTime dateTime = projectUPlayerContext.GamePlayer._0024cID();
+		DateTime dateTime = projectUPlayerContext.GamePlayer._0024eJD();
 		if (flag)
 		{
 			GameObjectUtility.SetGameObjectChildrenActiveCount(m_yearItemParent, 0);
@@ -325,7 +325,7 @@ public class TianDiJourneyUIController : UIControllerBase
 					GameObjectInstanteUtil.Instantiate(m_yearItemParent.transform.GetChild(0)).SetParent(m_yearItemParent.transform, worldPositionStays: false);
 				}
 				TianDiJourneySelectBoxItem orAddComponent = m_yearItemParent.transform.GetChild(i).gameObject.GetOrAddComponent<TianDiJourneySelectBoxItem>();
-				orAddComponent.gameObject.SetActiveSafely(_1: true);
+				orAddComponent.gameObject.SetActiveSafely(p2: true);
 				orAddComponent.UpdateYear(m_firstYear + i - 1, m_selectYear, OnYearItemBtnClick);
 			}
 		}
@@ -346,7 +346,7 @@ public class TianDiJourneyUIController : UIControllerBase
 						GameObjectInstanteUtil.Instantiate(m_monthItemParent.transform.GetChild(0)).SetParent(m_monthItemParent.transform, worldPositionStays: false);
 					}
 					TianDiJourneySelectBoxItem orAddComponent2 = m_monthItemParent.transform.GetChild(num4).gameObject.GetOrAddComponent<TianDiJourneySelectBoxItem>();
-					orAddComponent2.gameObject.SetActiveSafely(_1: true);
+					orAddComponent2.gameObject.SetActiveSafely(p2: true);
 					orAddComponent2.UpdateMonth(num5, num6, m_selectMonth, OnMonthItemBtnClick);
 				}
 			}
@@ -361,20 +361,20 @@ public class TianDiJourneyUIController : UIControllerBase
 		}
 	}
 
-	private void OnYearItemBtnClick(int _1)
+	private void OnYearItemBtnClick(int p1)
 	{
 		UpdateSelectBoxVisible(0);
-		if (m_selectYear == _1)
+		if (m_selectYear == p1)
 		{
 			return;
 		}
 		m_isDirty = true;
-		m_selectYear = _1;
+		m_selectYear = p1;
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		DateTime dateTime = projectUPlayerContext.GamePlayer._0024cID();
+		DateTime dateTime = projectUPlayerContext.GamePlayer._0024eJD();
 		if (m_selectYear > dateTime.Year)
 		{
 			m_selectMonth = EndOfMonthGap(1);
@@ -392,44 +392,44 @@ public class TianDiJourneyUIController : UIControllerBase
 			}
 		}
 		UpdateLstData();
-		UpdateViewImp(_1: true);
+		UpdateViewImp(p1: true);
 	}
 
-	private void OnMonthItemBtnClick(int _1)
+	private void OnMonthItemBtnClick(int p1)
 	{
 		UpdateSelectBoxVisible(0);
-		if (m_selectMonth != _1)
+		if (m_selectMonth != p1)
 		{
 			m_isDirty = true;
-			m_selectMonth = _1;
+			m_selectMonth = p1;
 			UpdateLstData();
-			UpdateViewImp(_1: true);
+			UpdateViewImp(p1: true);
 		}
 	}
 
-	private void OnTypeItemBtnClick(int _1)
+	private void OnTypeItemBtnClick(int p1)
 	{
-		if ((m_typeMask & (uint)(1 << _1)) != 0)
+		if ((m_typeMask & (uint)(1 << p1)) != 0)
 		{
-			m_typeMask &= (uint)(~(1 << _1));
+			m_typeMask &= (uint)(~(1 << p1));
 		}
 		else
 		{
-			m_typeMask |= (uint)(1 << _1);
+			m_typeMask |= (uint)(1 << p1);
 		}
 		m_isDirty = true;
 		UpdateLstData();
-		UpdateViewImp(_1: true);
+		UpdateViewImp(p1: true);
 	}
 
-	private int StartOfMonthGap(int _1)
+	private int StartOfMonthGap(int p1)
 	{
-		int num = EndOfMonthGap(_1);
+		int num = EndOfMonthGap(p1);
 		return EndOfMonthGap(num - m_monthGap) + 1;
 	}
 
-	private int EndOfMonthGap(int _1)
+	private int EndOfMonthGap(int p1)
 	{
-		return Mathf.Min(Mathf.CeilToInt((float)_1 / ((float)m_monthGap * 1f)) * m_monthGap, 12);
+		return Mathf.Min(Mathf.CeilToInt((float)p1 / ((float)m_monthGap * 1f)) * m_monthGap, 12);
 	}
 }

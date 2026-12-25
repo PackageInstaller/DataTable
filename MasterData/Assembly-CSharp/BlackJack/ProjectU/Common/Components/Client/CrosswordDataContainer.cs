@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class CrosswordDataContainer : CrosswordDataContainerBase, ICrosswordDataContainer, ICrosswordDataContainerBase
 {
-	private CrosswordDataSection _0024tFb;
+	private CrosswordDataSection _0024Qgb;
 
-	public override void _0024DED(CrosswordDataSectionBase _1)
+	public override void _0024FFD(CrosswordDataSectionBase p1)
 	{
-		base._0024DED(_1);
-		_0024tFb = _1 as CrosswordDataSection;
+		base._0024FFD(p1);
+		_0024Qgb = p1 as CrosswordDataSection;
 	}
 }

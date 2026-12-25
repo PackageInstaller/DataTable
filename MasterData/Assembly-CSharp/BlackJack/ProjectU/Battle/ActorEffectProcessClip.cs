@@ -24,10 +24,10 @@ public class ActorEffectProcessClip : ActionProcessClip
 		}
 		if (actionProcessActorEffect.m_battleGrid != null)
 		{
-			Grid2D grid2D = actionProcessActorEffect.m_battleGrid._0024DH();
-			Vector3 physicsPosition = SceneUtility.GetPhysicsPosition(Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(grid2D));
+			Grid2D p = actionProcessActorEffect.m_battleGrid._0024DH();
+			Vector3 physicsPosition = SceneUtility.GetPhysicsPosition(Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(p));
 			Transform transform = Singleton<BattleSceneManager>.Instance.SceneEffectRoot.transform;
-			long num = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
+			long p2 = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
 			{
 				EfxId = actionProcessActorEffect.m_effectId,
 				Offset = physicsPosition,
@@ -36,9 +36,9 @@ public class ActorEffectProcessClip : ActionProcessClip
 				EffectInstanceId = actionProcessActorEffect.m_effectInstance,
 				OnlyLoop = isInstant
 			});
-			Transform effect = Singleton<BattleSceneEffectManager>.Instance.GetEffect(num);
+			Transform effect = Singleton<BattleSceneEffectManager>.Instance.GetEffect(p2);
 			Grid2D dir = actionProcessActorEffect.m_dir;
-			if (Grid2D._0024bfb(dir, Grid2D.Null) || effect == null)
+			if (Grid2D._0024hFb(dir, Grid2D.Null) || effect == null)
 			{
 				End();
 				return;
@@ -47,7 +47,7 @@ public class ActorEffectProcessClip : ActionProcessClip
 		}
 		else
 		{
-			int actorId = m_actionProcess.m_owner._0024AFC();
+			int actorId = m_actionProcess.m_owner._0024wgC();
 			Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
 			{
 				EfxId = actionProcessActorEffect.m_effectId,

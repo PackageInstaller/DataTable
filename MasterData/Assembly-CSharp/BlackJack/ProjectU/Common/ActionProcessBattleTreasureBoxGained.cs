@@ -8,8 +8,8 @@ public class ActionProcessBattleTreasureBoxGained : ActionProcess
 
 	public BattleActorChar m_actor;
 
-	public ActionProcessBattleTreasureBoxGained(int _1)
-		: base(_1)
+	public ActionProcessBattleTreasureBoxGained(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_BattleTreasureBoxGained;
 	}

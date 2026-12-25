@@ -287,7 +287,7 @@ public sealed class ConfigDataArrestWarrantLevelInfo : IMessage<ConfigDataArrest
 		}
 	}
 
-	public string Strategy => ConfigDataUtils._0024MGb(StrategyStrKey);
+	public string Strategy => ConfigDataUtils._0024Shb(StrategyStrKey);
 
 	[DebuggerNonUserCode]
 	public string OfficerNameStrKey
@@ -302,7 +302,7 @@ public sealed class ConfigDataArrestWarrantLevelInfo : IMessage<ConfigDataArrest
 		}
 	}
 
-	public string OfficerName => ConfigDataUtils._0024MGb(OfficerNameStrKey);
+	public string OfficerName => ConfigDataUtils._0024Shb(OfficerNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TargetNameStrKey
@@ -317,7 +317,7 @@ public sealed class ConfigDataArrestWarrantLevelInfo : IMessage<ConfigDataArrest
 		}
 	}
 
-	public string TargetName => ConfigDataUtils._0024MGb(TargetNameStrKey);
+	public string TargetName => ConfigDataUtils._0024Shb(TargetNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TitleNameStrKey
@@ -332,7 +332,7 @@ public sealed class ConfigDataArrestWarrantLevelInfo : IMessage<ConfigDataArrest
 		}
 	}
 
-	public string TitleName => ConfigDataUtils._0024MGb(TitleNameStrKey);
+	public string TitleName => ConfigDataUtils._0024Shb(TitleNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataArrestWarrantLevelInfo()
@@ -340,28 +340,28 @@ public sealed class ConfigDataArrestWarrantLevelInfo : IMessage<ConfigDataArrest
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataArrestWarrantLevelInfo(ConfigDataArrestWarrantLevelInfo _1)
+	public ConfigDataArrestWarrantLevelInfo(ConfigDataArrestWarrantLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		OpenPlayerLevel_ = _1.OpenPlayerLevel_;
-		EnergySuccess_ = _1.EnergySuccess_;
-		EnergyFail_ = _1.EnergyFail_;
-		TicketCost_ = _1.TicketCost_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		MonsterLevel_ = _1.MonsterLevel_;
-		PlayerExp_ = _1.PlayerExp_;
-		CharExp_ = _1.CharExp_;
-		Bandits_ID_ = _1.Bandits_ID_.Clone();
-		FullMoney_ = _1.FullMoney_;
-		Icon_ = _1.Icon_;
-		NoviceSpeedReward_ = _1.NoviceSpeedReward_;
-		StrategyStrKey_ = _1.StrategyStrKey_;
-		OfficerNameStrKey_ = _1.OfficerNameStrKey_;
-		TargetNameStrKey_ = _1.TargetNameStrKey_;
-		TitleNameStrKey_ = _1.TitleNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		OpenPlayerLevel_ = p1.OpenPlayerLevel_;
+		EnergySuccess_ = p1.EnergySuccess_;
+		EnergyFail_ = p1.EnergyFail_;
+		TicketCost_ = p1.TicketCost_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		MonsterLevel_ = p1.MonsterLevel_;
+		PlayerExp_ = p1.PlayerExp_;
+		CharExp_ = p1.CharExp_;
+		Bandits_ID_ = p1.Bandits_ID_.Clone();
+		FullMoney_ = p1.FullMoney_;
+		Icon_ = p1.Icon_;
+		NoviceSpeedReward_ = p1.NoviceSpeedReward_;
+		StrategyStrKey_ = p1.StrategyStrKey_;
+		OfficerNameStrKey_ = p1.OfficerNameStrKey_;
+		TargetNameStrKey_ = p1.TargetNameStrKey_;
+		TitleNameStrKey_ = p1.TitleNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -371,95 +371,95 @@ public sealed class ConfigDataArrestWarrantLevelInfo : IMessage<ConfigDataArrest
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataArrestWarrantLevelInfo);
+		return Equals(p1 as ConfigDataArrestWarrantLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataArrestWarrantLevelInfo _1)
+	public bool Equals(ConfigDataArrestWarrantLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (OpenPlayerLevel != _1.OpenPlayerLevel)
+		if (OpenPlayerLevel != p1.OpenPlayerLevel)
 		{
 			return false;
 		}
-		if (EnergySuccess != _1.EnergySuccess)
+		if (EnergySuccess != p1.EnergySuccess)
 		{
 			return false;
 		}
-		if (EnergyFail != _1.EnergyFail)
+		if (EnergyFail != p1.EnergyFail)
 		{
 			return false;
 		}
-		if (TicketCost != _1.TicketCost)
+		if (TicketCost != p1.TicketCost)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (MonsterLevel != _1.MonsterLevel)
+		if (MonsterLevel != p1.MonsterLevel)
 		{
 			return false;
 		}
-		if (PlayerExp != _1.PlayerExp)
+		if (PlayerExp != p1.PlayerExp)
 		{
 			return false;
 		}
-		if (CharExp != _1.CharExp)
+		if (CharExp != p1.CharExp)
 		{
 			return false;
 		}
-		if (!Bandits_ID_.Equals(_1.Bandits_ID_))
+		if (!Bandits_ID_.Equals(p1.Bandits_ID_))
 		{
 			return false;
 		}
-		if (FullMoney != _1.FullMoney)
+		if (FullMoney != p1.FullMoney)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (NoviceSpeedReward != _1.NoviceSpeedReward)
+		if (NoviceSpeedReward != p1.NoviceSpeedReward)
 		{
 			return false;
 		}
-		if (StrategyStrKey != _1.StrategyStrKey)
+		if (StrategyStrKey != p1.StrategyStrKey)
 		{
 			return false;
 		}
-		if (OfficerNameStrKey != _1.OfficerNameStrKey)
+		if (OfficerNameStrKey != p1.OfficerNameStrKey)
 		{
 			return false;
 		}
-		if (TargetNameStrKey != _1.TargetNameStrKey)
+		if (TargetNameStrKey != p1.TargetNameStrKey)
 		{
 			return false;
 		}
-		if (TitleNameStrKey != _1.TitleNameStrKey)
+		if (TitleNameStrKey != p1.TitleNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -549,97 +549,97 @@ public sealed class ConfigDataArrestWarrantLevelInfo : IMessage<ConfigDataArrest
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (OpenPlayerLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(OpenPlayerLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(OpenPlayerLevel);
 		}
 		if (EnergySuccess != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(EnergySuccess);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(EnergySuccess);
 		}
 		if (EnergyFail != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(EnergyFail);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(EnergyFail);
 		}
 		if (TicketCost != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(TicketCost);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(TicketCost);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (MonsterLevel != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(MonsterLevel);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(MonsterLevel);
 		}
 		if (PlayerExp != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(PlayerExp);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(PlayerExp);
 		}
 		if (CharExp != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(CharExp);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(CharExp);
 		}
-		Bandits_ID_.WriteTo(_1, _repeated_Bandits_ID_codec);
+		Bandits_ID_.WriteTo(p1, _repeated_Bandits_ID_codec);
 		if (FullMoney != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(FullMoney);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(FullMoney);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(114);
+			p1.WriteString(Icon);
 		}
 		if (NoviceSpeedReward != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(NoviceSpeedReward);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(NoviceSpeedReward);
 		}
 		if (StrategyStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(StrategyStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(StrategyStrKey);
 		}
 		if (OfficerNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(OfficerNameStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(OfficerNameStrKey);
 		}
 		if (TargetNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(TargetNameStrKey);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(TargetNameStrKey);
 		}
 		if (TitleNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(154, 1);
-			_1.WriteString(TitleNameStrKey);
+			p1.WriteRawTag(154, 1);
+			p1.WriteString(TitleNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -724,56 +724,56 @@ public sealed class ConfigDataArrestWarrantLevelInfo : IMessage<ConfigDataArrest
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataArrestWarrantLevelInfo _1)
+	public void MergeFrom(ConfigDataArrestWarrantLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Name.Length != 0)
+		if (p1.Name.Length != 0)
 		{
-			Name = _1.Name;
+			Name = p1.Name;
 		}
-		if (_1.OpenPlayerLevel != 0)
+		if (p1.OpenPlayerLevel != 0)
 		{
-			OpenPlayerLevel = _1.OpenPlayerLevel;
+			OpenPlayerLevel = p1.OpenPlayerLevel;
 		}
-		if (_1.EnergySuccess != 0)
+		if (p1.EnergySuccess != 0)
 		{
-			EnergySuccess = _1.EnergySuccess;
+			EnergySuccess = p1.EnergySuccess;
 		}
-		if (_1.EnergyFail != 0)
+		if (p1.EnergyFail != 0)
 		{
-			EnergyFail = _1.EnergyFail;
+			EnergyFail = p1.EnergyFail;
 		}
-		if (_1.TicketCost != 0)
+		if (p1.TicketCost != 0)
 		{
-			TicketCost = _1.TicketCost;
+			TicketCost = p1.TicketCost;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.MonsterLevel != 0)
+		if (p1.MonsterLevel != 0)
 		{
-			MonsterLevel = _1.MonsterLevel;
+			MonsterLevel = p1.MonsterLevel;
 		}
-		if (_1.PlayerExp != 0)
+		if (p1.PlayerExp != 0)
 		{
-			PlayerExp = _1.PlayerExp;
+			PlayerExp = p1.PlayerExp;
 		}
-		if (_1.CharExp != 0)
+		if (p1.CharExp != 0)
 		{
-			CharExp = _1.CharExp;
+			CharExp = p1.CharExp;
 		}
 		if (Bandits_ID_ == CommonFields.DefaultInts)
 		{
 			Bandits_ID_ = CommonFields.TempInts;
-			Bandits_ID_.Add(_1.Bandits_ID_);
+			Bandits_ID_.Add(p1.Bandits_ID_);
 			if (Bandits_ID_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -785,86 +785,86 @@ public sealed class ConfigDataArrestWarrantLevelInfo : IMessage<ConfigDataArrest
 		}
 		else
 		{
-			Bandits_ID_.Add(_1.Bandits_ID_);
+			Bandits_ID_.Add(p1.Bandits_ID_);
 		}
-		if (_1.FullMoney != 0)
+		if (p1.FullMoney != 0)
 		{
-			FullMoney = _1.FullMoney;
+			FullMoney = p1.FullMoney;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.NoviceSpeedReward != 0)
+		if (p1.NoviceSpeedReward != 0)
 		{
-			NoviceSpeedReward = _1.NoviceSpeedReward;
+			NoviceSpeedReward = p1.NoviceSpeedReward;
 		}
-		if (_1.StrategyStrKey.Length != 0)
+		if (p1.StrategyStrKey.Length != 0)
 		{
-			StrategyStrKey = _1.StrategyStrKey;
+			StrategyStrKey = p1.StrategyStrKey;
 		}
-		if (_1.OfficerNameStrKey.Length != 0)
+		if (p1.OfficerNameStrKey.Length != 0)
 		{
-			OfficerNameStrKey = _1.OfficerNameStrKey;
+			OfficerNameStrKey = p1.OfficerNameStrKey;
 		}
-		if (_1.TargetNameStrKey.Length != 0)
+		if (p1.TargetNameStrKey.Length != 0)
 		{
-			TargetNameStrKey = _1.TargetNameStrKey;
+			TargetNameStrKey = p1.TargetNameStrKey;
 		}
-		if (_1.TitleNameStrKey.Length != 0)
+		if (p1.TitleNameStrKey.Length != 0)
 		{
-			TitleNameStrKey = _1.TitleNameStrKey;
+			TitleNameStrKey = p1.TitleNameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				OpenPlayerLevel = _1.ReadInt32();
+				OpenPlayerLevel = p1.ReadInt32();
 				break;
 			case 40u:
-				EnergySuccess = _1.ReadInt32();
+				EnergySuccess = p1.ReadInt32();
 				break;
 			case 48u:
-				EnergyFail = _1.ReadInt32();
+				EnergyFail = p1.ReadInt32();
 				break;
 			case 56u:
-				TicketCost = _1.ReadInt32();
+				TicketCost = p1.ReadInt32();
 				break;
 			case 64u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 72u:
-				MonsterLevel = _1.ReadInt32();
+				MonsterLevel = p1.ReadInt32();
 				break;
 			case 80u:
-				PlayerExp = _1.ReadInt32();
+				PlayerExp = p1.ReadInt32();
 				break;
 			case 88u:
-				CharExp = _1.ReadInt32();
+				CharExp = p1.ReadInt32();
 				break;
 			case 96u:
 			case 98u:
 				if (Bandits_ID_ == CommonFields.DefaultInts)
 				{
 					Bandits_ID_ = CommonFields.TempInts;
-					Bandits_ID_.AddEntriesFrom(_1, _repeated_Bandits_ID_codec);
+					Bandits_ID_.AddEntriesFrom(p1, _repeated_Bandits_ID_codec);
 					if (Bandits_ID_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -876,29 +876,29 @@ public sealed class ConfigDataArrestWarrantLevelInfo : IMessage<ConfigDataArrest
 				}
 				else
 				{
-					Bandits_ID_.AddEntriesFrom(_1, _repeated_Bandits_ID_codec);
+					Bandits_ID_.AddEntriesFrom(p1, _repeated_Bandits_ID_codec);
 				}
 				break;
 			case 104u:
-				FullMoney = _1.ReadInt32();
+				FullMoney = p1.ReadInt32();
 				break;
 			case 114u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 120u:
-				NoviceSpeedReward = _1.ReadInt32();
+				NoviceSpeedReward = p1.ReadInt32();
 				break;
 			case 130u:
-				StrategyStrKey = string.Intern(_1.ReadString());
+				StrategyStrKey = string.Intern(p1.ReadString());
 				break;
 			case 138u:
-				OfficerNameStrKey = string.Intern(_1.ReadString());
+				OfficerNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 146u:
-				TargetNameStrKey = string.Intern(_1.ReadString());
+				TargetNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 154u:
-				TitleNameStrKey = string.Intern(_1.ReadString());
+				TitleNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -146,16 +146,16 @@ public sealed class ConfigDataJiuRuProAffixInfo : IMessage<ConfigDataJiuRuProAff
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataJiuRuProAffixInfo(ConfigDataJiuRuProAffixInfo _1)
+	public ConfigDataJiuRuProAffixInfo(ConfigDataJiuRuProAffixInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		AffixTarget_ = _1.AffixTarget_;
-		AffixType_ = _1.AffixType_;
-		AffixIds_ = _1.AffixIds_.Clone();
-		Icon_ = _1.Icon_;
-		StateName_ = _1.StateName_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		AffixTarget_ = p1.AffixTarget_;
+		AffixType_ = p1.AffixType_;
+		AffixIds_ = p1.AffixIds_.Clone();
+		Icon_ = p1.Icon_;
+		StateName_ = p1.StateName_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -165,47 +165,47 @@ public sealed class ConfigDataJiuRuProAffixInfo : IMessage<ConfigDataJiuRuProAff
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataJiuRuProAffixInfo);
+		return Equals(p1 as ConfigDataJiuRuProAffixInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataJiuRuProAffixInfo _1)
+	public bool Equals(ConfigDataJiuRuProAffixInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (AffixTarget != _1.AffixTarget)
+		if (AffixTarget != p1.AffixTarget)
 		{
 			return false;
 		}
-		if (AffixType != _1.AffixType)
+		if (AffixType != p1.AffixType)
 		{
 			return false;
 		}
-		if (!AffixIds_.Equals(_1.AffixIds_))
+		if (!AffixIds_.Equals(p1.AffixIds_))
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (StateName != _1.StateName)
+		if (StateName != p1.StateName)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -247,37 +247,37 @@ public sealed class ConfigDataJiuRuProAffixInfo : IMessage<ConfigDataJiuRuProAff
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (AffixTarget != JiuRuProAffixTarget.JiuRuProAffixTarget_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)AffixTarget);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)AffixTarget);
 		}
 		if (AffixType != JiuRuProAffixType.JiuRuProAffixType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)AffixType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)AffixType);
 		}
-		AffixIds_.WriteTo(_1, _repeated_AffixIds_codec);
+		AffixIds_.WriteTo(p1, _repeated_AffixIds_codec);
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(50);
+			p1.WriteString(Icon);
 		}
 		if (StateName.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(StateName);
+			p1.WriteRawTag(58);
+			p1.WriteString(StateName);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -314,28 +314,28 @@ public sealed class ConfigDataJiuRuProAffixInfo : IMessage<ConfigDataJiuRuProAff
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataJiuRuProAffixInfo _1)
+	public void MergeFrom(ConfigDataJiuRuProAffixInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.AffixTarget != JiuRuProAffixTarget.JiuRuProAffixTarget_Unknow)
+		if (p1.AffixTarget != JiuRuProAffixTarget.JiuRuProAffixTarget_Unknow)
 		{
-			AffixTarget = _1.AffixTarget;
+			AffixTarget = p1.AffixTarget;
 		}
-		if (_1.AffixType != JiuRuProAffixType.JiuRuProAffixType_Unknow)
+		if (p1.AffixType != JiuRuProAffixType.JiuRuProAffixType_Unknow)
 		{
-			AffixType = _1.AffixType;
+			AffixType = p1.AffixType;
 		}
 		if (AffixIds_ == CommonFields.DefaultInts)
 		{
 			AffixIds_ = CommonFields.TempInts;
-			AffixIds_.Add(_1.AffixIds_);
+			AffixIds_.Add(p1.AffixIds_);
 			if (AffixIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -347,45 +347,45 @@ public sealed class ConfigDataJiuRuProAffixInfo : IMessage<ConfigDataJiuRuProAff
 		}
 		else
 		{
-			AffixIds_.Add(_1.AffixIds_);
+			AffixIds_.Add(p1.AffixIds_);
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.StateName.Length != 0)
+		if (p1.StateName.Length != 0)
 		{
-			StateName = _1.StateName;
+			StateName = p1.StateName;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				AffixTarget_ = (JiuRuProAffixTarget)_1.ReadEnum();
+				AffixTarget_ = (JiuRuProAffixTarget)p1.ReadEnum();
 				break;
 			case 32u:
-				AffixType_ = (JiuRuProAffixType)_1.ReadEnum();
+				AffixType_ = (JiuRuProAffixType)p1.ReadEnum();
 				break;
 			case 40u:
 			case 42u:
 				if (AffixIds_ == CommonFields.DefaultInts)
 				{
 					AffixIds_ = CommonFields.TempInts;
-					AffixIds_.AddEntriesFrom(_1, _repeated_AffixIds_codec);
+					AffixIds_.AddEntriesFrom(p1, _repeated_AffixIds_codec);
 					if (AffixIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -397,14 +397,14 @@ public sealed class ConfigDataJiuRuProAffixInfo : IMessage<ConfigDataJiuRuProAff
 				}
 				else
 				{
-					AffixIds_.AddEntriesFrom(_1, _repeated_AffixIds_codec);
+					AffixIds_.AddEntriesFrom(p1, _repeated_AffixIds_codec);
 				}
 				break;
 			case 50u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				StateName = string.Intern(_1.ReadString());
+				StateName = string.Intern(p1.ReadString());
 				break;
 			}
 		}

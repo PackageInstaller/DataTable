@@ -35,12 +35,12 @@ public class HomeCurrencyUIController : UIControllerBase
 
 	public void ShowCurrency()
 	{
-		IEnumerable<KeyValuePair<int, ConfigDataItemInfo>> enumerable = from keyValuePair in ConfigDataLoader.Instance.GetAllConfigDataItemInfo()
-			where keyValuePair.Value.ItemType == ItemType.ItemType_HomeMaterial
-			select keyValuePair;
-		m_ctrlLst.ForEach((HomeCurrencyItemUIController homeCurrencyItemUIController2) =>
+		IEnumerable<KeyValuePair<int, ConfigDataItemInfo>> enumerable = from p1 in ConfigDataLoader.Instance.GetAllConfigDataItemInfo()
+			where p1.Value.ItemType == ItemType.ItemType_HomeMaterial
+			select p1;
+		m_ctrlLst.ForEach((HomeCurrencyItemUIController p1) =>
 		{
-			homeCurrencyItemUIController2.SetActiveSafely(_1: false);
+			p1.SetActiveSafely(p2: false);
 		});
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataItemInfo> item in enumerable)
@@ -52,14 +52,14 @@ public class HomeCurrencyUIController : UIControllerBase
 			HomeCurrencyItemUIController homeCurrencyItemUIController = m_ctrlLst.get_Item(num);
 			int key = item.Key;
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(key);
-			if (GameStaticVar.gamePlayer._0024rtd(configDataItemInfo.ItemType, key) > 0)
+			if (GameStaticVar.gamePlayer._0024tud(configDataItemInfo.ItemType, key) > 0)
 			{
 				homeCurrencyItemUIController.ShowItem(key);
-				homeCurrencyItemUIController.SetActiveSafely(_1: true);
+				homeCurrencyItemUIController.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				homeCurrencyItemUIController.SetActiveSafely(_1: false);
+				homeCurrencyItemUIController.SetActiveSafely(p2: false);
 			}
 			num++;
 		}
@@ -77,9 +77,9 @@ public class HomeCurrencyUIController : UIControllerBase
 		}
 	}
 
-	private void ItemOnPathCb(HomeCurrencyItemUIController _1)
+	private void ItemOnPathCb(HomeCurrencyItemUIController p1)
 	{
-		UIIntentReturnable uIIntentReturnable = m_belongTask.CurrentIntent as UIIntentReturnable;
-		ItemGetApproachUITask.StartUITask(_1.ConfItem.ItemType, _1.ConfItem.ID, uIIntentReturnable, 0);
+		UIIntentReturnable p2 = m_belongTask.CurrentIntent as UIIntentReturnable;
+		ItemGetApproachUITask.StartUITask(p1.ConfItem.ItemType, p1.ConfItem.ID, p2, 0);
 	}
 }

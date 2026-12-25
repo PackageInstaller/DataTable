@@ -56,22 +56,22 @@ public class FlopGameItemEffectTipUIController : UIControllerBase
 
 	public event Action<BagItem> EventOnBuffClick;
 
-	public void ShowView(BagItem _1)
+	public void ShowView(BagItem p1)
 	{
-		m_item = _1;
+		m_item = p1;
 		ConfGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(m_item.m_itemId);
-		FlopGameUtils.GetItemBuff(_1.m_itemId, m_bufConfLst);
+		FlopGameUtils.GetItemBuff(p1.m_itemId, m_bufConfLst);
 		UITipType = TipType.Item;
 		m_faBaoConf = null;
 		ShowInternal();
 	}
 
-	public void ShowView(ConfigDataTearlessGateFaBaoFacultyInfo _1)
+	public void ShowView(ConfigDataTearlessGateFaBaoFacultyInfo p1)
 	{
 		m_panelState.SetToUIStateExtra("Show");
 		UITipType = TipType.FaBao;
-		m_faBaoConf = _1;
-		int num = GameStaticVar.gamePlayer._0024kce(_1.ID);
+		m_faBaoConf = p1;
+		int num = GameStaticVar.gamePlayer._0024mde(p1.ID);
 		m_item = new BagItem(ItemType.ItemType_TearlessGateSecret, num);
 		ConfGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(m_item.m_itemId);
 		FlopGameUtils.GetItemBuff(num, m_bufConfLst);
@@ -80,20 +80,20 @@ public class FlopGameItemEffectTipUIController : UIControllerBase
 
 	public void HideView()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
 		m_poolIns.Setup(m_buff.gameObject, m_buffGroup.gameObject);
-		m_buff.SetActiveSafely(_1: false);
+		m_buff.SetActiveSafely(p2: false);
 		m_buffGroup.onClick.AddListener(OnBufClick);
 	}
 
 	private void ShowInternal()
 	{
-		m_itemNameText.text = ConfigDataUtils._0024MGb(m_item.ItemConfig.ItemNameStrKey);
+		m_itemNameText.text = ConfigDataUtils._0024Shb(m_item.ItemConfig.ItemNameStrKey);
 		m_skillImage.sprite = AssetUtility.GetSprite(m_item.ItemConfig.ItemIcon);
 		m_descText.text = FlopGameUtils.GetArtifactDesc(m_item.m_itemId);
 		if (UITipType == TipType.FaBao)
@@ -106,39 +106,39 @@ public class FlopGameItemEffectTipUIController : UIControllerBase
 		m_poolIns.Deactive();
 		foreach (ConfigDataTearlessGateBufInfo item in m_bufConfLst)
 		{
-			bool  = false;
-			GameObject gameObject = m_poolIns.Allocate(out );
-			UpdateBufIcon(gameObject, item);
+			bool p = false;
+			GameObject p2 = m_poolIns.Allocate(out p);
+			UpdateBufIcon(p2, item);
 		}
 	}
 
-	private void UpdateBufIcon(GameObject _1, ConfigDataTearlessGateBufInfo _1)
+	private void UpdateBufIcon(GameObject p1, ConfigDataTearlessGateBufInfo p2)
 	{
-		Image image = UIUtility.FindChildComponent<Image>(_1, "ImageIcon");
-		Image image2 = UIUtility.FindChildComponent<Image>(_1, "ImageBG");
+		Image image = UIUtility.FindChildComponent<Image>(p1, "ImageIcon");
+		Image image2 = UIUtility.FindChildComponent<Image>(p1, "ImageBG");
 		if (image == null || image2 == null)
 		{
 			Debug.LogError("in UpdateBufItem, desText error !!!");
 			return;
 		}
-		image.sprite = AssetUtility.GetSprite(_1.Icon);
-		if (!string.IsNullOrEmpty(_1.IconBg))
+		image.sprite = AssetUtility.GetSprite(p2.Icon);
+		if (!string.IsNullOrEmpty(p2.IconBg))
 		{
-			image2.sprite = AssetUtility.GetSprite(_1.IconBg);
+			image2.sprite = AssetUtility.GetSprite(p2.IconBg);
 		}
 	}
 
-	private void UpdateBufIcon(GameObject _1, ConfigDataActorBufInfo _1)
+	private void UpdateBufIcon(GameObject p1, ConfigDataActorBufInfo p2)
 	{
-		Image image = UIUtility.FindChildComponent<Image>(_1, "ImageIcon");
-		Image image2 = UIUtility.FindChildComponent<Image>(_1, "ImageBG");
+		Image image = UIUtility.FindChildComponent<Image>(p1, "ImageIcon");
+		Image image2 = UIUtility.FindChildComponent<Image>(p1, "ImageBG");
 		if (image == null || image2 == null)
 		{
 			Debug.LogError("in UpdateBufItem, desText error !!!");
 		}
 		else
 		{
-			image.sprite = AssetUtility.GetSprite(_1.Icon);
+			image.sprite = AssetUtility.GetSprite(p2.Icon);
 		}
 	}
 

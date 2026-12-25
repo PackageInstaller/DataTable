@@ -36,26 +36,26 @@ public class RewardToastLayout : UIControllerBase
 	[Header("每项出现的间隔时间(秒)")]
 	public float Delay = 0.7f;
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[RewardToastLayout] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[RewardToastLayout] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[RewardToastLayout] {_1}");
+			Debug.Log($"[RewardToastLayout] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[RewardToastLayout] {_1}");
+		Debug.LogWarning($"[RewardToastLayout] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[RewardToastLayout] {_1}");
+		Debug.LogError($"[RewardToastLayout] {p1}");
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -75,10 +75,10 @@ public class RewardToastLayout : UIControllerBase
 		m_layout.gameObject.GetOrAddComponent<ContentSizeFitter>().verticalFit = ContentSizeFitter.FitMode.PreferredSize;
 		m_poolOfRewardView = new GameObjectPool<RewardToastView>();
 		m_poolOfRewardView.Setup(m_prefabOfRewardView, m_layout.gameObject);
-		m_prefabOfRewardView.SetActiveSafely(_1: false);
+		m_prefabOfRewardView.SetActiveSafely(p2: false);
 		m_poolOfFatigueView = new GameObjectPool<FatigueToastView>();
 		m_poolOfFatigueView.Setup(m_prefabOfFatigueView, m_layout.gameObject);
-		m_prefabOfFatigueView.SetActiveSafely(_1: false);
+		m_prefabOfFatigueView.SetActiveSafely(p2: false);
 	}
 
 	private void OnDisable()
@@ -92,16 +92,16 @@ public class RewardToastLayout : UIControllerBase
 	{
 	}
 
-	public void SetWorldPosition(Vector3 _1)
+	public void SetWorldPosition(Vector3 p1)
 	{
-		_1.z = 0f;
-		transform.position = _1;
+		p1.z = 0f;
+		transform.position = p1;
 		transform.SetLocalPositionZ(0f);
 	}
 
-	public void SetAnchoredPosition(Vector2 _1)
+	public void SetAnchoredPosition(Vector2 p1)
 	{
-		(transform as RectTransform).anchoredPosition = _1;
+		(transform as RectTransform).anchoredPosition = p1;
 	}
 
 	public void HideAllToastViews()
@@ -116,7 +116,7 @@ public class RewardToastLayout : UIControllerBase
 		}
 	}
 
-	public void ShowToastViews(List<IToastData> _1)
+	public void ShowToastViews(List<IToastData> p1)
 	{
 		try
 		{
@@ -125,16 +125,16 @@ public class RewardToastLayout : UIControllerBase
 				LogWarning(Id + ": Not activeInHierarchy");
 				return;
 			}
-			if (_1.IsNullOrEmpty())
+			if (p1.IsNullOrEmpty())
 			{
 				LogWarning(Id + ": No data to enqueue");
 				return;
 			}
-			_1.ForEach((IToastData item) =>
+			p1.ForEach((IToastData item) =>
 			{
 				m_dataQueue.Enqueue(item);
 			});
-			Log(string.Format("{0}: dataQueue + {1} = {2}, cort {3}", Id, _1.Count, m_dataQueue.Count, (m_doShowToastViews == null) ? "create" : "exist"));
+			Log(string.Format("{0}: dataQueue + {1} = {2}, cort {3}", Id, p1.Count, m_dataQueue.Count, (m_doShowToastViews == null) ? "create" : "exist"));
 			if (m_doShowToastViews == null)
 			{
 				HideAllToastViews();
@@ -153,16 +153,16 @@ public class RewardToastLayout : UIControllerBase
 		int index = 0;
 		while (m_dataQueue.Count > 0)
 		{
-			IToastData toastData = m_dataQueue.Dequeue();
-			IToastView toastView = CreateToastView(toastData);
+			IToastData p = m_dataQueue.Dequeue();
+			IToastView toastView = CreateToastView(p);
 			if (toastView == null)
 			{
 				LogError(Id + ": Create toastView failed!");
 				continue;
 			}
 			toastView.GameObjectName = $"{toastView.GetType().Name}_{index++}";
-			toastView.SetActive(_1: true);
-			toastView.Inflate(toastData);
+			toastView.SetActive(p1: true);
+			toastView.Inflate(p);
 			if (m_dataQueue.Count > 0)
 			{
 				toastView.Play(null);
@@ -192,13 +192,13 @@ public class RewardToastLayout : UIControllerBase
 		m_doShowToastViews = null;
 	}
 
-	private IToastView CreateToastView(IToastData _1)
+	private IToastView CreateToastView(IToastData p1)
 	{
-		if (_1 is RewardToastData && m_poolOfRewardView != null)
+		if (p1 is RewardToastData && m_poolOfRewardView != null)
 		{
 			return m_poolOfRewardView.Allocate();
 		}
-		if (_1 is FatigueToastData && m_poolOfFatigueView != null)
+		if (p1 is FatigueToastData && m_poolOfFatigueView != null)
 		{
 			return m_poolOfFatigueView.Allocate();
 		}
@@ -214,15 +214,15 @@ public class RewardToastLayout : UIControllerBase
 		int num = 0;
 		if (m_poolOfRewardView != null)
 		{
-			num += Enumerable.Count(m_poolOfRewardView.GetList(), (RewardToastView rewardToastView) => rewardToastView.IsActiveSelf);
+			num += Enumerable.Count(m_poolOfRewardView.GetList(), (RewardToastView p1) => p1.IsActiveSelf);
 		}
 		if (m_poolOfFatigueView != null)
 		{
-			num += Enumerable.Count(m_poolOfFatigueView.GetList(), (FatigueToastView fatigueToastView) => fatigueToastView.IsActiveSelf);
+			num += Enumerable.Count(m_poolOfFatigueView.GetList(), (FatigueToastView p1) => p1.IsActiveSelf);
 		}
 		if (num == 0)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return true;
 		}
 		return false;
@@ -235,15 +235,15 @@ public class RewardToastLayout : UIControllerBase
 		return $"_AUTO_{autoId}";
 	}
 
-	public void SetId(string _1)
+	public void SetId(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			Id = GenAutoId();
 		}
 		else
 		{
-			Id = _1;
+			Id = p1;
 		}
 	}
 }

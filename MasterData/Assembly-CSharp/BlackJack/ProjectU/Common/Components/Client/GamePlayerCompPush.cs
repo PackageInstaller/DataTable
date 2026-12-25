@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompPush : GamePlayerCompPushBase, IGamePlayerCompPush, IGamePlayerCompPushBase, IGamePlayerComp, IGamePlayerPushBase, IGamePlayerPush
 {
-	private IPushDataContainer _0024Jeb;
+	private IPushDataContainer _0024hEb;
 
-	public GamePlayerCompPush(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompPush(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -19,22 +19,22 @@ public class GamePlayerCompPush : GamePlayerCompPushBase, IGamePlayerCompPush, I
 		{
 			return false;
 		}
-		_0024Jeb = _0024fQB()._0024cqd() as IPushDataContainer;
+		_0024hEb = _0024NrB()._0024erd() as IPushDataContainer;
 		return true;
 	}
 
-	public IEnumerable<SystemPushType> _0024Gzd()
+	public IEnumerable<SystemPushType> _0024IaD()
 	{
-		return _0024Jeb._0024hEE();
+		return _0024hEb._0024XFE();
 	}
 
-	public bool _0024hzd()
+	public bool _0024jaD()
 	{
-		return _0024Jeb._0024IEE();
+		return _0024hEb._0024zFE();
 	}
 
-	public void _0024Hzd()
+	public void _0024JaD()
 	{
-		_0024Jeb._0024jEE();
+		_0024hEb._0024ZFE();
 	}
 }

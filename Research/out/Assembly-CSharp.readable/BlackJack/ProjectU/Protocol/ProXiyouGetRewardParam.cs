@@ -1,0 +1,206 @@
+using System;
+using System.Diagnostics;
+using Google.Protobuf;
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ProjectU.Protocol;
+
+[Serializable]
+public sealed class ProXiyouGetRewardParam : IMessage<ProXiyouGetRewardParam>, IMessage, IEquatable<ProXiyouGetRewardParam>, IDeepCloneable<ProXiyouGetRewardParam>
+{
+	private static readonly MessageParser<ProXiyouGetRewardParam> _parser = new MessageParser<ProXiyouGetRewardParam>(() => new ProXiyouGetRewardParam());
+
+	private UnknownFieldSet _unknownFields;
+
+	public const int IndexFieldNumber = 1;
+
+	private int Index_;
+
+	public const int SubIndexFieldNumber = 2;
+
+	private int SubIndex_;
+
+	[DebuggerNonUserCode]
+	public static MessageParser<ProXiyouGetRewardParam> Parser => _parser;
+
+	[DebuggerNonUserCode]
+	public static MessageDescriptor Descriptor => XiyouReflection.Descriptor.MessageTypes.get_Item(15);
+
+	[DebuggerNonUserCode]
+	MessageDescriptor IMessage.Descriptor => Descriptor;
+
+	[DebuggerNonUserCode]
+	public int Index
+	{
+		get
+		{
+			return Index_;
+		}
+		set
+		{
+			Index_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public int SubIndex
+	{
+		get
+		{
+			return SubIndex_;
+		}
+		set
+		{
+			SubIndex_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public ProXiyouGetRewardParam()
+	{
+	}
+
+	[DebuggerNonUserCode]
+	public ProXiyouGetRewardParam(ProXiyouGetRewardParam p1)
+		: this()
+	{
+		Index_ = p1.Index_;
+		SubIndex_ = p1.SubIndex_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public ProXiyouGetRewardParam Clone()
+	{
+		return new ProXiyouGetRewardParam(this);
+	}
+
+	[DebuggerNonUserCode]
+	public override bool Equals(object p1)
+	{
+		return Equals(p1 as ProXiyouGetRewardParam);
+	}
+
+	[DebuggerNonUserCode]
+	public bool Equals(ProXiyouGetRewardParam p1)
+	{
+		if (p1 == null)
+		{
+			return false;
+		}
+		if (p1 == this)
+		{
+			return true;
+		}
+		if (Index != p1.Index)
+		{
+			return false;
+		}
+		if (SubIndex != p1.SubIndex)
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, p1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public override int GetHashCode()
+	{
+		int num = 1;
+		if (Index != 0)
+		{
+			num ^= Index.GetHashCode();
+		}
+		if (SubIndex != 0)
+		{
+			num ^= SubIndex.GetHashCode();
+		}
+		if (_unknownFields != null)
+		{
+			num ^= _unknownFields.GetHashCode();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public override string ToString()
+	{
+		return JsonFormatter.ToDiagnosticString(this);
+	}
+
+	[DebuggerNonUserCode]
+	public void WriteTo(CodedOutputStream p1)
+	{
+		if (Index != 0)
+		{
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Index);
+		}
+		if (SubIndex != 0)
+		{
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SubIndex);
+		}
+		if (_unknownFields != null)
+		{
+			_unknownFields.WriteTo(p1);
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public int CalculateSize()
+	{
+		int num = 0;
+		if (Index != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeInt32Size(Index);
+		}
+		if (SubIndex != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeInt32Size(SubIndex);
+		}
+		if (_unknownFields != null)
+		{
+			num += _unknownFields.CalculateSize();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(ProXiyouGetRewardParam p1)
+	{
+		if (p1 != null)
+		{
+			if (p1.Index != 0)
+			{
+				Index = p1.Index;
+			}
+			if (p1.SubIndex != 0)
+			{
+				SubIndex = p1.SubIndex;
+			}
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(CodedInputStream p1)
+	{
+		uint num;
+		while ((num = p1.ReadTag()) != 0)
+		{
+			switch (num)
+			{
+			default:
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
+				break;
+			case 8u:
+				Index = p1.ReadInt32();
+				break;
+			case 16u:
+				SubIndex = p1.ReadInt32();
+				break;
+			}
+		}
+	}
+}

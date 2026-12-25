@@ -35,19 +35,19 @@ public sealed class SimulationGamePerformanceTuneUIController : UIControllerBase
 	[AutoBind("./Root/Detail/Prefab/Item", AutoBindAttribute.InitState.Inactive, false)]
 	public GameObject m_tuneItemPrefab;
 
-	public UIProcess CreateShowPanelState(bool _1)
+	public UIProcess CreateShowPanelState(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateTuneList(List<SimulationGameTuneTitleInfo> _1, bool _1)
+	public void UpdateTuneList(List<SimulationGameTuneTitleInfo> p1, bool p2)
 	{
-		m_tuneList = _1;
+		m_tuneList = p1;
 		SimulationGameInfo simulationGameInfo = SimulationGameUtility.GetSimulationGameInfo();
-		int num = GameStaticVar.gamePlayer._0024Jee(simulationGameInfo, out var _);
+		int num = GameStaticVar.gamePlayer._0024sfe(simulationGameInfo, out var _);
 		m_income.SetTextSafely(string.Format(StringTableId.StringTableId_SimulationGamePerDay.GetString(), "+" + num));
-		RefreshScrollView(_1);
+		RefreshScrollView(p2);
 	}
 
 	private int FindFirstIncompleteTuneIndex()
@@ -75,25 +75,25 @@ public sealed class SimulationGamePerformanceTuneUIController : UIControllerBase
 	{
 		if (!(m_scrollRect == null) && !(m_easyObjectPool == null))
 		{
-			m_tuneItemPrefab.SetActiveSafely(_1: false);
+			m_tuneItemPrefab.SetActiveSafely(p2: false);
 			m_easyObjectPool.poolInfo[0].prefab = m_tuneItemPrefab;
 			m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 			m_easyObjectPool.CreatePools();
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		SimulationGamePerformanceTuneItemUIController simulationGamePerformanceTuneItemUIController = GameObjectUtility.AddControllerToGameObject<SimulationGamePerformanceTuneItemUIController>(_1);
+		SimulationGamePerformanceTuneItemUIController simulationGamePerformanceTuneItemUIController = GameObjectUtility.AddControllerToGameObject<SimulationGamePerformanceTuneItemUIController>(p2);
 		simulationGamePerformanceTuneItemUIController.Init(simulationGamePerformanceTuneItemUIController);
 		simulationGamePerformanceTuneItemUIController.RegisterItemNeedFillEvent(OnTuneItemNeedFill);
 		simulationGamePerformanceTuneItemUIController.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(simulationGamePerformanceTuneItemUIController.EventOnUIItemClick, new Action<UIControllerBase>(OnTuneItemClick));
 		simulationGamePerformanceTuneItemUIController.EventOnActorSlotClick = (Action<SimulationGameTuneTitleInfo, int>)Delegate.Combine(simulationGamePerformanceTuneItemUIController.EventOnActorSlotClick, new Action<SimulationGameTuneTitleInfo, int>(OnActorSlotClick));
 	}
 
-	private void OnTuneItemNeedFill(UIControllerBase _1)
+	private void OnTuneItemNeedFill(UIControllerBase p1)
 	{
-		SimulationGamePerformanceTuneItemUIController simulationGamePerformanceTuneItemUIController = _1 as SimulationGamePerformanceTuneItemUIController;
+		SimulationGamePerformanceTuneItemUIController simulationGamePerformanceTuneItemUIController = p1 as SimulationGamePerformanceTuneItemUIController;
 		if (simulationGamePerformanceTuneItemUIController == null)
 		{
 			return;
@@ -109,26 +109,26 @@ public sealed class SimulationGamePerformanceTuneUIController : UIControllerBase
 		}
 	}
 
-	private void OnTuneItemClick(UIControllerBase _1)
+	private void OnTuneItemClick(UIControllerBase p1)
 	{
-		SimulationGamePerformanceTuneItemUIController simulationGamePerformanceTuneItemUIController = _1 as SimulationGamePerformanceTuneItemUIController;
+		SimulationGamePerformanceTuneItemUIController simulationGamePerformanceTuneItemUIController = p1 as SimulationGamePerformanceTuneItemUIController;
 		EventOnTuneClick?.Invoke(simulationGamePerformanceTuneItemUIController.TuneInfo);
 	}
 
-	private void OnActorSlotClick(SimulationGameTuneTitleInfo _1, int _1)
+	private void OnActorSlotClick(SimulationGameTuneTitleInfo p1, int p2)
 	{
-		EventOnTuneClick?.Invoke(_1);
+		EventOnTuneClick?.Invoke(p1);
 	}
 
-	private void RefreshScrollView(bool _1 = false)
+	private void RefreshScrollView(bool p1 = false)
 	{
 		if (!(m_scrollRect == null))
 		{
-			int num = (_1 ? FindFirstIncompleteTuneIndex() : 0);
-			int num2 = (_1 ? num : m_scrollRect.StartItemIndex);
+			int num = (p1 ? FindFirstIncompleteTuneIndex() : 0);
+			int p2 = (p1 ? num : m_scrollRect.StartItemIndex);
 			m_scrollRect.totalCount = m_tuneList.Count;
-			m_scrollRect.RefillCells(num2, _1);
-			if (_1)
+			m_scrollRect.RefillCells(p2, p1);
+			if (p1)
 			{
 				m_scrollRect.FillScrollImmediately();
 			}

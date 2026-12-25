@@ -32,52 +32,52 @@ public class StoreCurrencySlot : UIControllerBase, IPointerClickHandler, IEventS
 		m_btnAdd.onClick.AddListener(OnClickAdd);
 	}
 
-	public void ShowCurrency(CurrencyType _1)
+	public void ShowCurrency(CurrencyType p1)
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		m_txtValue.text = playerContext.GamePlayer._0024ajD(_1).ToString();
-		ConfigDataCurrencyInfo configDataCurrencyInfo = ConfigDataCurrencyInfo.Type2Data.get_Item(_1);
+		m_txtValue.text = playerContext.GamePlayer._0024ckD(p1).ToString();
+		ConfigDataCurrencyInfo configDataCurrencyInfo = ConfigDataCurrencyInfo.Type2Data.get_Item(p1);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataCurrencyInfo.ID);
 		if (configDataItemInfo != null)
 		{
 			m_imgIcon.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		}
-		m_curCurrencytp = _1;
+		m_curCurrencytp = p1;
 		if (m_curCurrencytp == CurrencyType.CurrencyType_Gold || m_curCurrencytp == CurrencyType.CurrencyType_Crystal)
 		{
-			m_btnAdd.SetActiveSafely(_1: true);
+			m_btnAdd.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_btnAdd.SetActiveSafely(_1: false);
+			m_btnAdd.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void ShowItem(int _1)
+	public void ShowItem(int p1)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo != null)
 		{
 			if (configDataItemInfo.ItemType == ItemType.ItemType_Currency)
 			{
-				ShowCurrency((CurrencyType)_1);
+				ShowCurrency((CurrencyType)p1);
 				return;
 			}
-			int num = GameStaticVar.gamePlayer._0024Qtd(_1, configDataItemInfo.ItemType);
+			int num = GameStaticVar.gamePlayer._0024Sud(p1, configDataItemInfo.ItemType);
 			m_txtValue.text = num.ToString();
 			m_imgIcon.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			m_btnAdd.SetActiveSafely(_1: false);
+			m_btnAdd.SetActiveSafely(p2: false);
 			m_curCurrencytp = CurrencyType.CurrencyType_Unknow;
-			m_itemId = _1;
+			m_itemId = p1;
 		}
 	}
 
-	public void OnChange(CurrencyType _1, long _1)
+	public void OnChange(CurrencyType p1, long p2)
 	{
-		if (_1 == m_curCurrencytp)
+		if (p1 == m_curCurrencytp)
 		{
 			ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-			m_txtValue.text = playerContext.GamePlayer._0024ajD(m_curCurrencytp).ToString();
+			m_txtValue.text = playerContext.GamePlayer._0024ckD(m_curCurrencytp).ToString();
 		}
 	}
 
@@ -93,11 +93,11 @@ public class StoreCurrencySlot : UIControllerBase, IPointerClickHandler, IEventS
 		}
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
-		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(StoreUITask).Name, _1: false);
+		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(StoreUITask).Name, p2: false);
 		UIIntent uIIntent = ((uITaskBase != null && uITaskBase.State == Task.TaskState.Running) ? uITaskBase.CurrentIntent : null);
-		uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(CommonActivityStoreUITask).Name, _1: false);
+		uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(CommonActivityStoreUITask).Name, p2: false);
 		uIIntent = ((uITaskBase != null && uITaskBase.State == Task.TaskState.Running) ? uITaskBase.CurrentIntent : uIIntent);
 		if (m_curCurrencytp != CurrencyType.CurrencyType_Unknow)
 		{

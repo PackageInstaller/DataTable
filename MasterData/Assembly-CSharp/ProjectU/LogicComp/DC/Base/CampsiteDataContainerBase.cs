@@ -9,9 +9,9 @@ public class CampsiteDataContainerBase : ICampsiteDataContainerBase
 {
 	protected CampsiteDataSectionBase m_dsBase;
 
-	public void Init(CampsiteDataSectionBase _1)
+	public void Init(CampsiteDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
 	public int GetPlayerLevel()
@@ -19,12 +19,12 @@ public class CampsiteDataContainerBase : ICampsiteDataContainerBase
 		return m_dsBase.m_playerLevel;
 	}
 
-	public void SetPlayerLevel(int _1)
+	public void SetPlayerLevel(int p1)
 	{
-		if (_1 != m_dsBase.m_playerLevel)
+		if (p1 != m_dsBase.m_playerLevel)
 		{
-			m_dsBase.m_playerLevel = _1;
-			m_dsBase._0024uGd();
+			m_dsBase.m_playerLevel = p1;
+			m_dsBase._0024wHd();
 		}
 	}
 
@@ -33,10 +33,10 @@ public class CampsiteDataContainerBase : ICampsiteDataContainerBase
 		return m_dsBase.m_lastPlayerLevelRank;
 	}
 
-	public void SetLastPlayerLevelRank(int _1)
+	public void SetLastPlayerLevelRank(int p1)
 	{
-		m_dsBase.m_lastPlayerLevelRank = _1;
-		m_dsBase._0024uGd();
+		m_dsBase.m_lastPlayerLevelRank = p1;
+		m_dsBase._0024wHd();
 	}
 
 	public int GetPlayerExp()
@@ -44,44 +44,44 @@ public class CampsiteDataContainerBase : ICampsiteDataContainerBase
 		return m_dsBase.m_playerExp;
 	}
 
-	public void SetPlayerExp(int _1)
+	public void SetPlayerExp(int p1)
 	{
-		if (m_dsBase.m_playerExp != _1)
+		if (m_dsBase.m_playerExp != p1)
 		{
-			m_dsBase.m_playerExp = _1;
-			m_dsBase._0024uGd();
+			m_dsBase.m_playerExp = p1;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void CompleteCampsiteOperation(int _1, int _1, sbyte _1)
+	public void CompleteCampsiteOperation(int p1, int p2, sbyte p3)
 	{
 		bool flag = false;
-		m_dsBase._0024DUc(_1, _1);
-		ConfigDataOperationInCamp configDataOperationInCamp = ConfigDataLoader.Instance.GetConfigDataOperationInCamp(_1);
-		if (!m_dsBase.m_charInCampId2ShowGroupIds.ContainsKey(_1))
+		m_dsBase._0024Yvc(p2, p3);
+		ConfigDataOperationInCamp configDataOperationInCamp = ConfigDataLoader.Instance.GetConfigDataOperationInCamp(p2);
+		if (!m_dsBase.m_charInCampId2ShowGroupIds.ContainsKey(p1))
 		{
-			m_dsBase.m_charInCampId2ShowGroupIds.set_Item(_1, new List<byte>());
+			m_dsBase.m_charInCampId2ShowGroupIds.set_Item(p1, new List<byte>());
 		}
 		if (configDataOperationInCamp.ShowTypeGroupInfo != null)
 		{
 			byte item = (byte)configDataOperationInCamp.ShowTypeGroupInfo.ID;
-			if (!m_dsBase.m_charInCampId2ShowGroupIds.get_Item(_1).Contains(item))
+			if (!m_dsBase.m_charInCampId2ShowGroupIds.get_Item(p1).Contains(item))
 			{
-				m_dsBase.m_charInCampId2ShowGroupIds.get_Item(_1).Add(item);
+				m_dsBase.m_charInCampId2ShowGroupIds.get_Item(p1).Add(item);
 				flag = true;
 			}
 		}
 		if (flag)
 		{
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public IEnumerable<byte> GetShowTypeGroupIds(int _1)
+	public IEnumerable<byte> GetShowTypeGroupIds(int p1)
 	{
-		if (m_dsBase.m_charInCampId2ShowGroupIds.ContainsKey(_1))
+		if (m_dsBase.m_charInCampId2ShowGroupIds.ContainsKey(p1))
 		{
-			return m_dsBase.m_charInCampId2ShowGroupIds.get_Item(_1);
+			return m_dsBase.m_charInCampId2ShowGroupIds.get_Item(p1);
 		}
 		return EnumerableEmptyRefs.EmptyBytes;
 	}
@@ -91,19 +91,19 @@ public class CampsiteDataContainerBase : ICampsiteDataContainerBase
 		return m_dsBase.m_rewardReceivedCampGroup;
 	}
 
-	public void AddRewardReceivedCampGroup(int _1)
+	public void AddRewardReceivedCampGroup(int p1)
 	{
-		if (!m_dsBase.m_rewardReceivedCampGroup.Contains(_1))
+		if (!m_dsBase.m_rewardReceivedCampGroup.Contains(p1))
 		{
-			m_dsBase.m_rewardReceivedCampGroup.Add(_1);
-			m_dsBase._0024uGd();
+			m_dsBase.m_rewardReceivedCampGroup.Add(p1);
+			m_dsBase._0024wHd();
 		}
 	}
 
 	public void ClearRewardReceivedCampGroup()
 	{
 		m_dsBase.m_rewardReceivedCampGroup.Clear();
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
 	public int GetSelectedCampId()
@@ -111,65 +111,65 @@ public class CampsiteDataContainerBase : ICampsiteDataContainerBase
 		return m_dsBase.m_selectedCampId;
 	}
 
-	public void SetSelectedCampId(int _1)
+	public void SetSelectedCampId(int p1)
 	{
-		if (m_dsBase.m_selectedCampId != _1)
+		if (m_dsBase.m_selectedCampId != p1)
 		{
-			m_dsBase.m_selectedCampId = _1;
-			m_dsBase._0024uGd();
+			m_dsBase.m_selectedCampId = p1;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void PlayStage(int _1)
+	public void PlayStage(int p1)
 	{
-		if (!m_dsBase.m_stageId2PlayedTimes.ContainsKey(_1))
+		if (!m_dsBase.m_stageId2PlayedTimes.ContainsKey(p1))
 		{
-			m_dsBase.m_stageId2PlayedTimes.set_Item(_1, 1);
+			m_dsBase.m_stageId2PlayedTimes.set_Item(p1, 1);
 		}
 		else
 		{
 			Dictionary<int, int> stageId2PlayedTimes = m_dsBase.m_stageId2PlayedTimes;
-			int value = stageId2PlayedTimes.get_Item(_1) + 1;
-			stageId2PlayedTimes.set_Item(_1, value);
+			int value = stageId2PlayedTimes.get_Item(p1) + 1;
+			stageId2PlayedTimes.set_Item(p1, value);
 		}
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public int GetStagePlayedTimes(int _1)
+	public int GetStagePlayedTimes(int p1)
 	{
-		if (m_dsBase.m_stageId2PlayedTimes.ContainsKey(_1))
+		if (m_dsBase.m_stageId2PlayedTimes.ContainsKey(p1))
 		{
-			return m_dsBase.m_stageId2PlayedTimes.get_Item(_1);
+			return m_dsBase.m_stageId2PlayedTimes.get_Item(p1);
 		}
 		return 0;
 	}
 
-	public bool IsOperateInCampCompleted(int _1)
+	public bool IsOperateInCampCompleted(int p1)
 	{
-		return m_dsBase.m_operateInCamp.IsBitSet(_1);
+		return m_dsBase.m_operateInCamp.IsBitSet(p1);
 	}
 
-	public void RemoveCompletedOperation(int _1, int _1)
+	public void RemoveCompletedOperation(int p1, int p2)
 	{
-		if (m_dsBase.m_charInCampId2ShowGroupIds.ContainsKey(_1))
+		if (m_dsBase.m_charInCampId2ShowGroupIds.ContainsKey(p1))
 		{
-			m_dsBase.m_charInCampId2ShowGroupIds.Remove(_1);
+			m_dsBase.m_charInCampId2ShowGroupIds.Remove(p1);
 		}
-		m_dsBase._0024eUc(_1);
-		m_dsBase._0024uGd();
+		m_dsBase._0024zvc(p2);
+		m_dsBase._0024wHd();
 	}
 
 	public void ClearCampsiteDialogIds()
 	{
 		m_dsBase.m_operateInCampId2Index.Clear();
 		m_dsBase.m_operateInCamp.Clear();
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public void AddUnlockCampId(int _1)
+	public void AddUnlockCampId(int p1)
 	{
-		m_dsBase.m_unlockCampIds.Add(_1);
-		m_dsBase._0024uGd();
+		m_dsBase.m_unlockCampIds.Add(p1);
+		m_dsBase._0024wHd();
 	}
 
 	public List<int> GetUnlockCampIds()
@@ -182,9 +182,9 @@ public class CampsiteDataContainerBase : ICampsiteDataContainerBase
 		return m_dsBase.m_currentMusicId;
 	}
 
-	public void SetCurrentMusicId(int _1)
+	public void SetCurrentMusicId(int p1)
 	{
-		m_dsBase.m_currentMusicId = _1;
-		m_dsBase._0024uGd();
+		m_dsBase.m_currentMusicId = p1;
+		m_dsBase._0024wHd();
 	}
 }

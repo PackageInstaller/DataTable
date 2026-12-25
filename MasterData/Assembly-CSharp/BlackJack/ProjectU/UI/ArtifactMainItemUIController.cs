@@ -27,15 +27,15 @@ public class ArtifactMainItemUIController : ArtifactItemBaseUIController
 	protected override void OnShowItem()
 	{
 		base.OnShowItem();
-		int num = ((GetEnhanceUnitInfoLevel() <= 0) ? 1 : GetEnhanceUnitInfoLevel());
-		ConfigDataDivineWeaponEnhanceUnitLevelInfo levelConf = DivineWeaponEnhanceUnitInfo.GetLevelConf(num);
+		int p = ((GetEnhanceUnitInfoLevel() <= 0) ? 1 : GetEnhanceUnitInfoLevel());
+		ConfigDataDivineWeaponEnhanceUnitLevelInfo levelConf = DivineWeaponEnhanceUnitInfo.GetLevelConf(p);
 		m_soulImage.sprite = AssetUtility.GetSprite(levelConf.Icon);
 		m_soulImageGray.sprite = AssetUtility.GetSprite(levelConf.Icon);
 	}
 
 	public override int GetEnhanceUnitInfoLevel()
 	{
-		return StaticActor._0024coC();
+		return StaticActor._0024ApC();
 	}
 
 	protected override void SetNor()

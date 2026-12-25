@@ -79,63 +79,63 @@ public class BattleRecord
 		}
 	}
 
-	public BattleRecord(BattleRecord _1)
+	public BattleRecord(BattleRecord p1)
 		: this()
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_battleType = _1.m_battleType;
-			m_sign = _1.m_sign;
-			m_version = _1.m_version;
-			m_randomSeed = _1.m_randomSeed;
-			m_battleSceneId = _1.m_battleSceneId;
-			m_winTeam = _1.m_winTeam;
-			m_isAllAlive = _1.m_isAllAlive;
-			m_isGiveUp = _1.m_isGiveUp;
-			m_battleCampOfGiveUp = _1.m_battleCampOfGiveUp;
-			m_battleState = _1.m_battleState;
-			m_fightCmdList.AddRange(_1.m_fightCmdList);
-			m_playerFormationList.AddRange(_1.m_playerFormationList);
-			m_star = _1.m_star;
-			m_achievements.AddRange(_1.m_achievements);
-			m_treasureBoxIds.AddRange(_1.m_treasureBoxIds);
-			m_attackerKillEnemyList.AddRange(_1.m_attackerKillEnemyList);
+			m_battleType = p1.m_battleType;
+			m_sign = p1.m_sign;
+			m_version = p1.m_version;
+			m_randomSeed = p1.m_randomSeed;
+			m_battleSceneId = p1.m_battleSceneId;
+			m_winTeam = p1.m_winTeam;
+			m_isAllAlive = p1.m_isAllAlive;
+			m_isGiveUp = p1.m_isGiveUp;
+			m_battleCampOfGiveUp = p1.m_battleCampOfGiveUp;
+			m_battleState = p1.m_battleState;
+			m_fightCmdList.AddRange(p1.m_fightCmdList);
+			m_playerFormationList.AddRange(p1.m_playerFormationList);
+			m_star = p1.m_star;
+			m_achievements.AddRange(p1.m_achievements);
+			m_treasureBoxIds.AddRange(p1.m_treasureBoxIds);
+			m_attackerKillEnemyList.AddRange(p1.m_attackerKillEnemyList);
 			m_controlTypes.Clear();
-			m_controlTypes.AddRange(_1.m_controlTypes);
-			m_attackCampBattleAssist.AddRange(_1.m_attackCampBattleAssist);
-			m_defendCampBattleAssist.AddRange(_1.m_defendCampBattleAssist);
-			m_attackCampParticularBufInfos.AddRange(_1.m_attackCampParticularBufInfos);
-			m_defendCampParticularBufInfos.AddRange(_1.m_defendCampParticularBufInfos);
-			m_playerEnvironmentInfos.AddRange(_1.m_playerEnvironmentInfos);
-			m_eventTriggerIds.AddRange(_1.m_eventTriggerIds);
-			m_ctxParams.AddRange(_1.m_ctxParams);
-			m_extraInfo = _1.m_extraInfo;
-			m_actorId2HpRemainPercent = new Dictionary<int, int>(_1.m_actorId2HpRemainPercent);
-			m_charId2HpRemainPercent = new Dictionary<int, int>(_1.m_charId2HpRemainPercent);
-			m_actorId2HpRemainValue = new Dictionary<int, int>(_1.m_actorId2HpRemainValue);
-			m_charId2HpRemainValue = new Dictionary<int, int>(_1.m_charId2HpRemainValue);
-			m_playerControlNPCByGM = _1.m_playerControlNPCByGM;
+			m_controlTypes.AddRange(p1.m_controlTypes);
+			m_attackCampBattleAssist.AddRange(p1.m_attackCampBattleAssist);
+			m_defendCampBattleAssist.AddRange(p1.m_defendCampBattleAssist);
+			m_attackCampParticularBufInfos.AddRange(p1.m_attackCampParticularBufInfos);
+			m_defendCampParticularBufInfos.AddRange(p1.m_defendCampParticularBufInfos);
+			m_playerEnvironmentInfos.AddRange(p1.m_playerEnvironmentInfos);
+			m_eventTriggerIds.AddRange(p1.m_eventTriggerIds);
+			m_ctxParams.AddRange(p1.m_ctxParams);
+			m_extraInfo = p1.m_extraInfo;
+			m_actorId2HpRemainPercent = new Dictionary<int, int>(p1.m_actorId2HpRemainPercent);
+			m_charId2HpRemainPercent = new Dictionary<int, int>(p1.m_charId2HpRemainPercent);
+			m_actorId2HpRemainValue = new Dictionary<int, int>(p1.m_actorId2HpRemainValue);
+			m_charId2HpRemainValue = new Dictionary<int, int>(p1.m_charId2HpRemainValue);
+			m_playerControlNPCByGM = p1.m_playerControlNPCByGM;
 		}
 	}
 
-	public string _0024xeb()
+	public string _0024dfb()
 	{
-		return _0024yeb(null);
+		return _0024efb(null);
 	}
 
-	public string _0024Xeb(int _1)
+	public string _0024Dfb(int p1)
 	{
-		return _0024yeb(_1);
+		return _0024efb(p1);
 	}
 
-	private string _0024yeb(int? _1)
+	private string _0024efb(int? p1)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
 		stringBuilder.AppendLine("\nBattleInitInfo Begin-----------------------------------------");
 		stringBuilder.Append("randomSeed:").Append(m_randomSeed).AppendLine();
-		if (_1.HasValue)
+		if (p1.HasValue)
 		{
-			stringBuilder.Append("randomSeedLastResult:").Append(_1.Value).AppendLine();
+			stringBuilder.Append("randomSeedLastResult:").Append(p1.Value).AppendLine();
 		}
 		stringBuilder.Append("battleSceneId:").Append(m_battleSceneId).AppendLine();
 		stringBuilder.Append("achievements:").AppendLine(m_achievements.ToString('|'));
@@ -154,64 +154,64 @@ public class BattleRecord
 		stringBuilder.Append("m_actorId2HpRemainValue.Values:").AppendLine(m_actorId2HpRemainValue.Values.ToList().ToString('|'));
 		stringBuilder.Append("m_charId2HpRemainValue.Keys:").AppendLine(m_charId2HpRemainValue.Keys.ToList().ToString('|'));
 		stringBuilder.Append("m_charId2HpRemainValue.Values:").AppendLine(m_charId2HpRemainValue.Values.ToList().ToString('|'));
-		stringBuilder.Append("m_fightCmdList count:").Append(_0024aEb()).AppendLine();
+		stringBuilder.Append("m_fightCmdList count:").Append(_0024gfb()).AppendLine();
 		stringBuilder.AppendLine("BattleInitInfo End-----------------------------------------");
 		return stringBuilder.ToString();
 	}
 
-	public virtual BattleRecord _0024ehd()
+	public virtual BattleRecord _0024gid()
 	{
 		return new BattleRecord(this);
 	}
 
-	public void _0024Yeb(FightCmd _1)
+	public void _0024Efb(FightCmd p1)
 	{
-		m_fightCmdList.Add(_1);
+		m_fightCmdList.Add(p1);
 	}
 
-	public IEnumerable<FightCmd> _0024zeb()
+	public IEnumerable<FightCmd> _0024ffb()
 	{
 		return m_fightCmdList;
 	}
 
-	public FightCmd _0024Zeb(int _1)
+	public FightCmd _0024Ffb(int p1)
 	{
-		return m_fightCmdList.get_Item(_1);
+		return m_fightCmdList.get_Item(p1);
 	}
 
-	public int _0024aEb()
+	public int _0024gfb()
 	{
 		return m_fightCmdList.Count;
 	}
 
-	public bool _0024AEb(BattleTeamType _1)
+	public bool _0024Gfb(BattleTeamType p1)
 	{
 		if (m_winTeam.HasValue)
 		{
-			return m_winTeam.Value == _1;
+			return m_winTeam.Value == p1;
 		}
 		return false;
 	}
 
-	public bool _0024bEb(string _1)
+	public bool _0024hfb(string p1)
 	{
-		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2) => playerTeamBattleFormationInfo2.m_playerCtxKey == _1);
+		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2) => playerTeamBattleFormationInfo2.m_playerCtxKey == p1);
 		if (playerTeamBattleFormationInfo == null)
 		{
 			return false;
 		}
-		BattleTeamType battleTeamType = ControllerIdHelper._0024ceb(playerTeamBattleFormationInfo.m_controllerId);
-		return _0024AEb(battleTeamType);
+		BattleTeamType p2 = ControllerIdHelper._0024HEb(playerTeamBattleFormationInfo.m_controllerId);
+		return _0024Gfb(p2);
 	}
 
-	public bool _0024BEb()
+	public bool _0024Hfb()
 	{
-		return _0024AEb(BattleTeamType.TeamC);
+		return _0024Gfb(BattleTeamType.TeamC);
 	}
 
-	public bool _0024cEb(string _1)
+	public bool _0024ifb(string p1)
 	{
-		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2) => playerTeamBattleFormationInfo2.m_playerCtxKey == _1);
+		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2) => playerTeamBattleFormationInfo2.m_playerCtxKey == p1);
 		if (playerTeamBattleFormationInfo == null)
 		{
 			return false;
@@ -219,44 +219,44 @@ public class BattleRecord
 		return playerTeamBattleFormationInfo.m_battleCamp == BattleCamp.Attack;
 	}
 
-	public bool _0024CEb(List<PlayerTeamBattleFormationInfo.Item> _1, BattleCamp _1)
+	public bool _0024Ifb(List<PlayerTeamBattleFormationInfo.Item> p1, BattleCamp p2)
 	{
-		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2) => playerTeamBattleFormationInfo2.m_battleCamp == _1);
+		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = m_playerFormationList.Find((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2) => playerTeamBattleFormationInfo2.m_battleCamp == p2);
 		if (playerTeamBattleFormationInfo == null)
 		{
 			return false;
 		}
 		List<PlayerTeamBattleFormationInfo.Item> members = playerTeamBattleFormationInfo.m_members;
-		if (_1 == null || members == null)
+		if (p1 == null || members == null)
 		{
 			return false;
 		}
-		if (_1 == members)
+		if (p1 == members)
 		{
 			return true;
 		}
-		if (_1.Count != members.Count)
+		if (p1.Count != members.Count)
 		{
 			return false;
 		}
-		foreach (PlayerTeamBattleFormationInfo.Item aItem in _1)
+		foreach (PlayerTeamBattleFormationInfo.Item aItem in p1)
 		{
-			int num = members.FindIndex((PlayerTeamBattleFormationInfo.Item item2) =>
+			int num = members.FindIndex((PlayerTeamBattleFormationInfo.Item item) =>
 			{
-				Grid2D? location = item2.m_location;
+				Grid2D? location = item.m_location;
 				Grid2D? location2 = aItem.m_location;
 				if (location.HasValue != location2.HasValue)
 				{
 					return false;
 				}
-				return !location.HasValue || Grid2D._0024bfb(location.GetValueOrDefault(), location2.GetValueOrDefault());
+				return !location.HasValue || Grid2D._0024hFb(location.GetValueOrDefault(), location2.GetValueOrDefault());
 			});
 			if (num == -1)
 			{
 				return false;
 			}
-			PlayerTeamBattleFormationInfo.Item item = members.get_Item(num);
-			if (!aItem._0024Neb(item))
+			PlayerTeamBattleFormationInfo.Item p3 = members.get_Item(num);
+			if (!aItem._0024TEb(p3))
 			{
 				return false;
 			}
@@ -264,10 +264,10 @@ public class BattleRecord
 		return true;
 	}
 
-	public Dictionary<string, object> _0024dEb()
+	public Dictionary<string, object> _0024jfb()
 	{
 		Dictionary<string, object> dictionary = null;
-		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = m_playerFormationList.FirstOrDefault((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2) => playerTeamBattleFormationInfo2.m_controllerId == ControllerId.ControllerId_AttackPlayer0);
+		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = m_playerFormationList.FirstOrDefault((PlayerTeamBattleFormationInfo p1) => p1.m_controllerId == ControllerId.ControllerId_AttackPlayer0);
 		if (playerTeamBattleFormationInfo != null && playerTeamBattleFormationInfo.m_fabaoItems.Any())
 		{
 			dictionary = new Dictionary<string, object>();
@@ -292,9 +292,9 @@ public class BattleRecord
 		return dictionary;
 	}
 
-	public string _0024DEb()
+	public string _0024Jfb()
 	{
-		Dictionary<string, object> dictionary = _0024dEb();
+		Dictionary<string, object> dictionary = _0024jfb();
 		if (dictionary == null)
 		{
 			return null;

@@ -35,29 +35,29 @@ public class BattleCardHistoryRefinerSkillItem : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_clickArea.OnClick.AddListener(() =>
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.SouShenBattleCardHistoryRefinerSkillItemClick, m_cardRecord);
+			Singleton<EventManager>.Instance._0024BOb(EventID.SouShenBattleCardHistoryRefinerSkillItemClick, m_cardRecord);
 		});
 	}
 
-	public void RefreshUI(CardRecord _1)
+	public void RefreshUI(CardRecord p1)
 	{
-		m_cardRecord = _1;
-		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024eUC(_1.ControllerId);
-		m_nameText.text = battleActorSouShenMonsterRefiner._0024yhA().SpellEffectName;
-		m_skillDesText.text = battleActorSouShenMonsterRefiner._0024yhA().SpellEffectDesc;
-		m_skillImage.sprite = AssetUtility.GetSprite(battleActorSouShenMonsterRefiner._0024yhA().SepllIcon);
-		m_friendOrEnemy.SetToUIStateExtra((_1.ControllerId == Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId) ? "Friend" : "Enemy", true);
+		m_cardRecord = p1;
+		BattleActorSouShenMonsterRefiner battleActorSouShenMonsterRefiner = BattleStaticVar.mainBattle._0024EVC(p1.ControllerId);
+		m_nameText.text = battleActorSouShenMonsterRefiner._0024MHA().SpellEffectName;
+		m_skillDesText.text = battleActorSouShenMonsterRefiner._0024MHA().SpellEffectDesc;
+		m_skillImage.sprite = AssetUtility.GetSprite(battleActorSouShenMonsterRefiner._0024MHA().SepllIcon);
+		m_friendOrEnemy.SetToUIStateExtra((p1.ControllerId == Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId) ? "Friend" : "Enemy", p2: true);
 		m_skillDesScrollRect.ScrollToTop();
 	}
 
-	public void SetLinkTextEvent(Action<string, string> _1)
+	public void SetLinkTextEvent(Action<string, string> p1)
 	{
 		m_skillDesText.OnLinkClick.RemoveAllListeners();
 		m_skillDesText.OnLinkClick.AddListener((string arg, string arg2) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1(arg, arg2);
+				p1(arg, arg2);
 			}
 		});
 	}

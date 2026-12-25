@@ -61,37 +61,37 @@ public class SBSectMechanismOrganItemUIController : UIControllerBase
 		EventOnclick = null;
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollItemCtrl = m_scrollItemCtrl;
-		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, _1);
+		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, p1);
 	}
 
 	public void Init()
 	{
-		m_scrollItemCtrl.Init(this, _1: false);
+		m_scrollItemCtrl.Init(this, p2: false);
 		m_button.onClick.RemoveListener(OnButtonClick);
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		m_organId = _1;
-		ConfigDataSelfBuildSectOrganInfo configDataSelfBuildSectOrganInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(_1);
-		bool flag = SBSectMechanismUIUtil.IsOrganUnlock(_1);
-		int organLevel = SBSectMechanismUIUtil.GetOrganLevel(_1);
-		ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo = SelfBuildSectHelper._0024xlb(_1, (organLevel == 0) ? 1 : organLevel);
+		m_organId = p1;
+		ConfigDataSelfBuildSectOrganInfo configDataSelfBuildSectOrganInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(p1);
+		bool flag = SBSectMechanismUIUtil.IsOrganUnlock(p1);
+		int organLevel = SBSectMechanismUIUtil.GetOrganLevel(p1);
+		ConfigDataSelfBuildSectOrganLevelInfo configDataSelfBuildSectOrganLevelInfo = SelfBuildSectHelper._0024dmb(p1, (organLevel == 0) ? 1 : organLevel);
 		if (configDataSelfBuildSectOrganLevelInfo == null)
 		{
 			return;
 		}
 		m_image.sprite = AssetUtility.GetSprite(configDataSelfBuildSectOrganLevelInfo.Icon);
-		m_nameText.text = ConfigDataUtils._0024MGb(configDataSelfBuildSectOrganLevelInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(configDataSelfBuildSectOrganLevelInfo.NameStrKey);
 		m_levelText.text = organLevel.ToString();
-		m_countText.text = GameStaticVar.gamePlayer._0024ide(_1).ToString();
+		m_countText.text = GameStaticVar.gamePlayer._0024Qee(p1).ToString();
 		SBSectMechanismUIUtil.SetOrganTypeState(m_typeStateCtrl, configDataSelfBuildSectOrganInfo.Type);
 		m_mainStateCtrl.SetToUIStateExtra(flag ? "Normal" : "Lock");
-		m_selectObj.SetActiveSafely(_1 == _1);
+		m_selectObj.SetActiveSafely(p1 == p2);
 		RedPointComponent component = gameObject.GetComponent<RedPointComponent>();
 		if (component != null)
 		{
@@ -103,8 +103,8 @@ public class SBSectMechanismOrganItemUIController : UIControllerBase
 			{
 				component.mDynamicParams.Clear();
 			}
-			component.mDynamicParams.Add(_1.ToString());
-			component._0024Fpb();
+			component.mDynamicParams.Add(p1.ToString());
+			component._0024nPb();
 		}
 	}
 

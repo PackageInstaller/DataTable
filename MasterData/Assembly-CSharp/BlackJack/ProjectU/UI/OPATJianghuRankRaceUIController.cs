@@ -74,21 +74,21 @@ public class OPATJianghuRankRaceUIController : OPATPanelBaseUIController
 		m_challengePanelCtrl.EventOnRefreshRedPoint += OnRefreshRedPoint;
 	}
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		m_activityInfo = _1;
-		if (_1 == null)
+		base.UpdateInfo(p1);
+		m_activityInfo = p1;
+		if (p1 == null)
 		{
 			return;
 		}
-		m_sMatchActivityInfo = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CliqueChallengeSparringMatch);
-		m_sMatchChallengeActivityInfo = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchChallenge);
+		m_sMatchActivityInfo = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_CliqueChallengeSparringMatch);
+		m_sMatchChallengeActivityInfo = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchChallenge);
 		if (m_sMatchActivityInfo != null)
 		{
 			foreach (ConfigDataCliqueChallengeSMatchInfo value in ConfigDataLoader.Instance.GetAllConfigDataCliqueChallengeSMatchInfo().Values)
 			{
-				if (m_sMatchActivityInfo._0024pIe() == value.ActivityId)
+				if (m_sMatchActivityInfo._0024eke() == value.ActivityId)
 				{
 					m_racePanelCtrl.Init(value, m_sMatchActivityInfo);
 					break;
@@ -98,34 +98,34 @@ public class OPATJianghuRankRaceUIController : OPATPanelBaseUIController
 		UpdatePanel(!m_challengeButtonStateCtrl.CheckCurrentUIState("Select"));
 	}
 
-	public void UpdatePanel(bool _1 = true)
+	public void UpdatePanel(bool p1 = true)
 	{
 		if (m_sMatchActivityInfo != null || m_sMatchChallengeActivityInfo != null)
 		{
-			if (_1 && m_sMatchActivityInfo == null)
+			if (p1 && m_sMatchActivityInfo == null)
 			{
-				_1 = false;
+				p1 = false;
 			}
-			if (!_1 && m_sMatchChallengeActivityInfo == null)
+			if (!p1 && m_sMatchChallengeActivityInfo == null)
 			{
-				_1 = true;
+				p1 = true;
 			}
-			m_raceButtonStateCtrl.SetToUIStateExtra(_1 ? "Select" : "UnSelect");
+			m_raceButtonStateCtrl.SetToUIStateExtra(p1 ? "Select" : "UnSelect");
 			m_raceButtonStateCtrl.SetActiveSafely(m_sMatchActivityInfo != null);
-			m_challengeButtonStateCtrl.SetToUIStateExtra((!_1) ? "Select" : "UnSelect");
+			m_challengeButtonStateCtrl.SetToUIStateExtra((!p1) ? "Select" : "UnSelect");
 			m_challengeButtonStateCtrl.SetActiveSafely(m_sMatchChallengeActivityInfo != null);
 			if (m_raceButtonStateCtrl.CheckCurrentUIState("Select"))
 			{
 				ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo((int)m_racePanelCtrl.MatchInfo.RacingCliqueType);
 				m_racePanelCtrl.UpdatePanel();
-				m_bottomTipText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OPATJianghuDaXiaRankTip), configDataCliqueChallengeCliqueInfo.Name));
+				m_bottomTipText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OPATJianghuDaXiaRankTip), configDataCliqueChallengeCliqueInfo.Name));
 				m_panelStateCtrl.SetToUIStateExtra("Content01");
 				m_toggleStateCtrl.SetToUIStateExtra("Yellow");
 			}
 			else
 			{
 				m_challengePanelCtrl.UpdatePanel(m_sMatchChallengeActivityInfo);
-				m_bottomTipText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OPATJianghuChallangePanelTip)));
+				m_bottomTipText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OPATJianghuChallangePanelTip)));
 				m_panelStateCtrl.SetToUIStateExtra("Content02");
 				m_toggleStateCtrl.SetToUIStateExtra("Blue");
 			}
@@ -145,7 +145,7 @@ public class OPATJianghuRankRaceUIController : OPATPanelBaseUIController
 	{
 		if (!m_challengeButtonStateCtrl.CheckCurrentUIState("Select"))
 		{
-			UpdatePanel(_1: false);
+			UpdatePanel(p1: false);
 		}
 	}
 
@@ -153,7 +153,7 @@ public class OPATJianghuRankRaceUIController : OPATPanelBaseUIController
 	{
 		if (m_activityInfo != null)
 		{
-			ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(m_activityInfo._0024pIe());
+			ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(m_activityInfo._0024eke());
 			if (configDataOperationalActivityDescription != null)
 			{
 				FunctionDescUITask.StartTask(configDataOperationalActivityDescription);
@@ -163,7 +163,7 @@ public class OPATJianghuRankRaceUIController : OPATPanelBaseUIController
 
 	private void OnGotoButtonClick()
 	{
-		if (JianghuPracticeUtil.IsFuncOpen(_1: true))
+		if (JianghuPracticeUtil.IsFuncOpen(p1: true))
 		{
 			OperateActivityUITask operateActivityUITask = UIManager.Instance.FindUITaskWithName(typeof(OperateActivityUITask).Name) as OperateActivityUITask;
 			if (operateActivityUITask != null && operateActivityUITask.CurrentIntent is UIIntentReturnable && ((UIIntentReturnable)operateActivityUITask.CurrentIntent).PrevTaskIntent.TargetTaskName == typeof(JianghuPracticeMainUITask).Name)
@@ -178,25 +178,25 @@ public class OPATJianghuRankRaceUIController : OPATPanelBaseUIController
 
 	private void OnRefreshRedPoint()
 	{
-		m_racePanelRedPoint.SetActiveSafely(_1: false);
-		m_challengePanelRedPoint.SetActiveSafely(_1: false);
+		m_racePanelRedPoint.SetActiveSafely(p2: false);
+		m_challengePanelRedPoint.SetActiveSafely(p2: false);
 		JianghuPracticeUtil.UpdateSMatchRedPoint(() =>
 		{
-			m_racePanelRedPoint.SetActiveSafely(_1: true);
+			m_racePanelRedPoint.SetActiveSafely(p2: true);
 		});
 		JianghuPracticeUtil.UpdateSMatchChallengeRedPoint(() =>
 		{
-			m_challengePanelRedPoint.SetActiveSafely(_1: true);
+			m_challengePanelRedPoint.SetActiveSafely(p2: true);
 		});
-		OperateActivityUITask.UpdateTask(m_activityInfo._0024PIe());
+		OperateActivityUITask.UpdateTask(m_activityInfo._0024Eke());
 	}
 
-	private void OnPlayerStrongCharClickCb(UserSummary _1)
+	private void OnPlayerStrongCharClickCb(UserSummary p1)
 	{
-		if (!(_1.UserId == GameStaticVar.gamePlayer._0024ojD()))
+		if (!(p1.UserId == GameStaticVar.gamePlayer._0024qkD()))
 		{
 			UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(OperateActivityUITask).Name);
-			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(_1, Vector3.zero, PostionType.Left, (uITaskBase != null) ? uITaskBase.CurrentIntent : WorldMapUITask.Instance.CurrentIntent);
+			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(p1, Vector3.zero, PostionType.Left, (uITaskBase != null) ? uITaskBase.CurrentIntent : WorldMapUITask.Instance.CurrentIntent);
 			if (playerSimpleInfoUITask != null)
 			{
 				playerSimpleInfoUITask.EventOnClose += PlayerSimpleInfoUITask_OnClose;
@@ -205,18 +205,18 @@ public class OPATJianghuRankRaceUIController : OPATPanelBaseUIController
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask _1)
+	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
-			_1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
+			p1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
+			p1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask _1, UserSummary _1)
+	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask p1, UserSummary p2)
 	{
 		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(OperateActivityUITask).Name);
-		PlayerCardUITask.GetBussinessCardAndStartUITask((uITaskBase != null) ? uITaskBase.CurrentIntent : WorldMapUITask.Instance.CurrentIntent, _1.UserId);
+		PlayerCardUITask.GetBussinessCardAndStartUITask((uITaskBase != null) ? uITaskBase.CurrentIntent : WorldMapUITask.Instance.CurrentIntent, p2.UserId);
 	}
 }

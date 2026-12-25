@@ -61,12 +61,12 @@ public sealed class ProTaiWuXiShuaiMasterNodeState : IMessage<ProTaiWuXiShuaiMas
 	}
 
 	[DebuggerNonUserCode]
-	public ProTaiWuXiShuaiMasterNodeState(ProTaiWuXiShuaiMasterNodeState _1)
+	public ProTaiWuXiShuaiMasterNodeState(ProTaiWuXiShuaiMasterNodeState p1)
 		: this()
 	{
-		MasterNodeId_ = _1.MasterNodeId_;
-		Passed_ = _1.Passed_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MasterNodeId_ = p1.MasterNodeId_;
+		Passed_ = p1.Passed_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProTaiWuXiShuaiMasterNodeState : IMessage<ProTaiWuXiShuaiMas
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTaiWuXiShuaiMasterNodeState);
+		return Equals(p1 as ProTaiWuXiShuaiMasterNodeState);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTaiWuXiShuaiMasterNodeState _1)
+	public bool Equals(ProTaiWuXiShuaiMasterNodeState p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MasterNodeId != _1.MasterNodeId)
+		if (MasterNodeId != p1.MasterNodeId)
 		{
 			return false;
 		}
-		if (Passed != _1.Passed)
+		if (Passed != p1.Passed)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProTaiWuXiShuaiMasterNodeState : IMessage<ProTaiWuXiShuaiMas
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MasterNodeId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(MasterNodeId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(MasterNodeId);
 		}
 		if (Passed)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(Passed);
+			p1.WriteRawTag(16);
+			p1.WriteBool(Passed);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProTaiWuXiShuaiMasterNodeState : IMessage<ProTaiWuXiShuaiMas
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTaiWuXiShuaiMasterNodeState _1)
+	public void MergeFrom(ProTaiWuXiShuaiMasterNodeState p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.MasterNodeId != 0)
+			if (p1.MasterNodeId != 0)
 			{
-				MasterNodeId = _1.MasterNodeId;
+				MasterNodeId = p1.MasterNodeId;
 			}
-			if (_1.Passed)
+			if (p1.Passed)
 			{
-				Passed = _1.Passed;
+				Passed = p1.Passed;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				MasterNodeId = _1.ReadInt32();
+				MasterNodeId = p1.ReadInt32();
 				break;
 			case 16u:
-				Passed = _1.ReadBool();
+				Passed = p1.ReadBool();
 				break;
 			}
 		}

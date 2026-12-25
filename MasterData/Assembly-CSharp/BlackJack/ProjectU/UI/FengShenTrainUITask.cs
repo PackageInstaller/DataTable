@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask).Name)
+public class FengShenTrainUITask(string p1) : UITask(typeof(FengShenTrainUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -72,10 +72,10 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FengShenTrainUITask StartUITask(UIIntent _1)
+	public static FengShenTrainUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FengShenTrainUITask).Name);
-		FengShenTrainUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as FengShenTrainUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(FengShenTrainUITask).Name);
+		FengShenTrainUITask obj = UIManager.Instance.StartUITask(p2, p2: true) as FengShenTrainUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start FengShenTrainUITask failed.");
@@ -83,22 +83,22 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -165,9 +165,9 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_roundInfo = GameStaticVar.gamePlayer._0024jwd();
+			m_roundInfo = GameStaticVar.gamePlayer._0024lxd();
 			m_trainInfo = FengShenEventUtil.GetTrainingInfo();
-			m_scheduleTrainInfo = m_trainInfo._0024eHb();
+			m_scheduleTrainInfo = m_trainInfo._0024kib();
 			m_trainCommandInfoList.Clear();
 			m_rewardCommandInfoList.Clear();
 			foreach (FengShenTrainingInstructionInfo instructionInfo in m_trainInfo.InstructionInfos)
@@ -246,7 +246,7 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 		{
 			for (int num = 0; num < m_scheduleTrainInfo.ExecInstructionInfos.Count; num++)
 			{
-				FengShenTrainingEffectMultipleResultInfo fengShenTrainingEffectMultipleResultInfo = GameStaticVar.gamePlayer._0024Qwd(m_scheduleTrainInfo, m_scheduleTrainInfo.ExecInstructionInfos.get_Item(num));
+				FengShenTrainingEffectMultipleResultInfo fengShenTrainingEffectMultipleResultInfo = GameStaticVar.gamePlayer._0024Sxd(m_scheduleTrainInfo, m_scheduleTrainInfo.ExecInstructionInfos.get_Item(num));
 				foreach (FengShenTrainingPropertyInfo propertyValue in ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(m_scheduleTrainInfo.ExecInstructionInfos.get_Item(num).Id).PropertyValueList)
 				{
 					int num2 = ((fengShenTrainingEffectMultipleResultInfo != null && fengShenTrainingEffectMultipleResultInfo.FixedPropertyValue.ContainsKey(propertyValue.Key)) ? fengShenTrainingEffectMultipleResultInfo.FixedPropertyValue.get_Item(propertyValue.Key) : 0);
@@ -290,7 +290,7 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 			FengShenTrainingEffectMultipleResultInfo fengShenTrainingEffectMultipleResultInfo2 = null;
 			foreach (FengShenTrainingExecInstructionInfo execInstructionInfo in m_scheduleTrainInfo.ExecInstructionInfos)
 			{
-				fengShenTrainingEffectMultipleResultInfo2 = GameStaticVar.gamePlayer._0024Qwd(m_scheduleTrainInfo, execInstructionInfo);
+				fengShenTrainingEffectMultipleResultInfo2 = GameStaticVar.gamePlayer._0024Sxd(m_scheduleTrainInfo, execInstructionInfo);
 			}
 			foreach (FengShenTrainingPropertyInfo propertyValue2 in ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(trainCommandInfo.Id).PropertyValueList)
 			{
@@ -304,10 +304,10 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_mainCtrl.m_titleGroup.SetActiveSafely(_1: true);
-			m_assistantListCtrl.ShowOrClosePanel(false, true);
+			m_mainCtrl.m_titleGroup.SetActiveSafely(p2: true);
+			m_assistantListCtrl.ShowOrClosePanel(p1: false, p2: true);
 			m_mainCtrl.InitPanel(m_roundInfo, m_trainInfo, m_targetSkillId, m_trainCommandInfoList, m_rewardCommandInfoList);
-			m_mainCtrl.SetCommandListState(_1: true, _1: true, m_rewardCommandInfoList.Count);
+			m_mainCtrl.SetCommandListState(p1: true, p2: true, m_rewardCommandInfoList.Count);
 		}
 		m_mainCtrl.UpdatePanel(m_changedProperties, m_scheduleInfoList);
 		if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.Changeschedule))
@@ -318,9 +318,9 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 		{
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 		{
-			if (flag && m_scheduleTrainInfo.UsedTrainingSkillId == 0)
+			if (p2 && m_scheduleTrainInfo.UsedTrainingSkillId == 0)
 			{
 				OnAssistantButtonClick(null);
 			}
@@ -333,16 +333,16 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 		m_mainCtrl.UpdateTrainCommandEfficientInfo(m_trainCommandEfficientList);
 	}
 
-	protected virtual void OnDescButtonClick(UIControllerBase _1)
+	protected virtual void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("FengShenTrainUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_FengShenTrain);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("FengShenTrainUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -352,7 +352,7 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 		});
 	}
 
-	private void OnLearningSkillIconClick(UIControllerBase _1)
+	private void OnLearningSkillIconClick(UIControllerBase p1)
 	{
 		Debug.Log("FengShenTrainUITask.OnLearningSkillIconClick");
 		if (FengShenGameUtil.CanOpen())
@@ -367,7 +367,7 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 		}
 	}
 
-	private void OnAssistantButtonClick(UIControllerBase _1)
+	private void OnAssistantButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("FengShenTrainUITask.OnAssistantButtonClick");
 		if (!FengShenGameUtil.CanOpen())
@@ -376,7 +376,7 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 		}
 		if (FengShenEventUtil.IsTrainAssistLock())
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_FengShenTrainAssistLockTip);
 			}
@@ -384,14 +384,14 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 		else
 		{
 			m_assistantListCtrl.UpdatePanel(m_roundInfo, m_trainInfo);
-			m_assistantListCtrl.ShowOrClosePanel(true, false);
+			m_assistantListCtrl.ShowOrClosePanel(p1: true, p2: false);
 		}
 	}
 
-	private void OnTrainCommandItemClick(int _1)
+	private void OnTrainCommandItemClick(int p1)
 	{
 		Debug.Log("FengShenTrainUITask.OnTrainCommandItemClick");
-		if (!FengShenGameUtil.CanOpen() || m_trainCommandInfoList.Count <= _1)
+		if (!FengShenGameUtil.CanOpen() || m_trainCommandInfoList.Count <= p1)
 		{
 			return;
 		}
@@ -406,20 +406,20 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 		}
 		if (num >= 0)
 		{
-			m_scheduleInfoList.set_Item(num, m_trainCommandInfoList.get_Item(_1));
+			m_scheduleInfoList.set_Item(num, m_trainCommandInfoList.get_Item(p1));
 			EnablePipelineStateMask(PipeLineStateMaskType.Changeschedule);
 			StartUpdatePipeLine();
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTrainScheduleFillTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_FengShenTrainScheduleFillTip));
 		}
 	}
 
-	private void OnRewardCommandItemClick(int _1)
+	private void OnRewardCommandItemClick(int p1)
 	{
 		Debug.Log("FengShenTrainUITask.OnRewardCommandItemClick");
-		if (!FengShenGameUtil.CanOpen() || m_rewardCommandInfoList.Count <= _1)
+		if (!FengShenGameUtil.CanOpen() || m_rewardCommandInfoList.Count <= p1)
 		{
 			return;
 		}
@@ -434,7 +434,7 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 		}
 		if (num >= 0)
 		{
-			m_scheduleInfoList.set_Item(num, m_rewardCommandInfoList.get_Item(_1));
+			m_scheduleInfoList.set_Item(num, m_rewardCommandInfoList.get_Item(p1));
 			EnablePipelineStateMask(PipeLineStateMaskType.Changeschedule);
 			StartUpdatePipeLine();
 		}
@@ -444,39 +444,39 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 		}
 	}
 
-	private void OnTrainCommandToggleClick(UIControllerBase _1)
+	private void OnTrainCommandToggleClick(UIControllerBase p1)
 	{
 		Debug.Log("FengShenTrainUITask.OnTrainCommandItemClick");
 		if (FengShenGameUtil.CanOpen() && !m_mainCtrl.IsTrainCommandState())
 		{
-			m_mainCtrl.SetCommandListState(_1: true, _1: false, m_rewardCommandInfoList.Count);
+			m_mainCtrl.SetCommandListState(p1: true, p2: false, m_rewardCommandInfoList.Count);
 			StartUpdateView();
 		}
 	}
 
-	private void OnRewardCommandToggleClick(UIControllerBase _1)
+	private void OnRewardCommandToggleClick(UIControllerBase p1)
 	{
 		Debug.Log("FengShenTrainUITask.OnTrainCommandItemClick");
 		if (FengShenGameUtil.CanOpen() && m_mainCtrl.IsTrainCommandState())
 		{
-			m_mainCtrl.SetCommandListState(_1: false, _1: false, m_rewardCommandInfoList.Count);
+			m_mainCtrl.SetCommandListState(p1: false, p2: false, m_rewardCommandInfoList.Count);
 			StartUpdateView();
 		}
 	}
 
-	private void OnScheduleItemClick(int _1)
+	private void OnScheduleItemClick(int p1)
 	{
 		Debug.Log("FengShenTrainUITask.OnScheduleItemClick");
-		if (FengShenGameUtil.CanOpen() && _1 < m_scheduleInfoList.Count)
+		if (FengShenGameUtil.CanOpen() && p1 < m_scheduleInfoList.Count)
 		{
-			m_scheduleInfoList.RemoveAt(_1);
+			m_scheduleInfoList.RemoveAt(p1);
 			m_scheduleInfoList.Add(null);
 			EnablePipelineStateMask(PipeLineStateMaskType.Changeschedule);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnTrainButtonClick(UIControllerBase _1)
+	private void OnTrainButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("FengShenTrainUITask.OnTrainButtonClick");
 		if (!FengShenGameUtil.CanOpen())
@@ -508,8 +508,8 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 			{
 				if (fengShenTrainNetTask.Result == 0)
 				{
-					m_mainCtrl.m_titleGroup.SetActiveSafely(_1: false);
-					FengShenTrainRecordUITask.StartUITask(((UIIntentReturnable)m_currIntent).PrevTaskIntent, _1: false, null);
+					m_mainCtrl.m_titleGroup.SetActiveSafely(p2: false);
+					FengShenTrainRecordUITask.StartUITask(((UIIntentReturnable)m_currIntent).PrevTaskIntent, p2: false, null);
 					OnBackButtonClick(null);
 				}
 			});
@@ -526,7 +526,7 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 		}
 	}
 
-	private void OnTargetSkillRemoveClick(UIControllerBase _1)
+	private void OnTargetSkillRemoveClick(UIControllerBase p1)
 	{
 		if (FengShenGameUtil.CanOpen())
 		{
@@ -538,22 +538,22 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 		}
 	}
 
-	private void OnAssistantSelectButtonClick(int _1)
+	private void OnAssistantSelectButtonClick(int p1)
 	{
 		if (FengShenGameUtil.CanOpen())
 		{
 			Debug.Log("FengShenTrainUITask.OnAssistantSelectButtonClick");
-			m_trainInfo.UsedTrainingSkillId = _1;
-			m_scheduleTrainInfo.UsedTrainingSkillId = _1;
-			m_assistantListCtrl.ShowOrClosePanel(false, false);
+			m_trainInfo.UsedTrainingSkillId = p1;
+			m_scheduleTrainInfo.UsedTrainingSkillId = p1;
+			m_assistantListCtrl.ShowOrClosePanel(p1: false, p2: false);
 			EnablePipelineStateMask(PipeLineStateMaskType.Changeschedule);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()
@@ -564,13 +564,13 @@ public class FengShenTrainUITask(string _1) : UITask(typeof(FengShenTrainUITask)
 	{
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

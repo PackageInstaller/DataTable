@@ -163,18 +163,18 @@ public sealed class ProSouShenCardStat : IMessage<ProSouShenCardStat>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ProSouShenCardStat(ProSouShenCardStat _1)
+	public ProSouShenCardStat(ProSouShenCardStat p1)
 		: this()
 	{
-		ControllerId_ = _1.ControllerId_;
-		CardInstanceId_ = _1.CardInstanceId_;
-		PlayedTurn_ = _1.PlayedTurn_;
-		CardId_ = _1.CardId_;
-		CardType_ = _1.CardType_;
-		CharId_ = _1.CharId_;
-		KilledTurn_ = _1.KilledTurn_;
-		ManaCost_ = _1.ManaCost_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ControllerId_ = p1.ControllerId_;
+		CardInstanceId_ = p1.CardInstanceId_;
+		PlayedTurn_ = p1.PlayedTurn_;
+		CardId_ = p1.CardId_;
+		CardType_ = p1.CardType_;
+		CharId_ = p1.CharId_;
+		KilledTurn_ = p1.KilledTurn_;
+		ManaCost_ = p1.ManaCost_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class ProSouShenCardStat : IMessage<ProSouShenCardStat>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSouShenCardStat);
+		return Equals(p1 as ProSouShenCardStat);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSouShenCardStat _1)
+	public bool Equals(ProSouShenCardStat p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ControllerId != _1.ControllerId)
+		if (ControllerId != p1.ControllerId)
 		{
 			return false;
 		}
-		if (CardInstanceId != _1.CardInstanceId)
+		if (CardInstanceId != p1.CardInstanceId)
 		{
 			return false;
 		}
-		if (PlayedTurn != _1.PlayedTurn)
+		if (PlayedTurn != p1.PlayedTurn)
 		{
 			return false;
 		}
-		if (CardId != _1.CardId)
+		if (CardId != p1.CardId)
 		{
 			return false;
 		}
-		if (CardType != _1.CardType)
+		if (CardType != p1.CardType)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (KilledTurn != _1.KilledTurn)
+		if (KilledTurn != p1.KilledTurn)
 		{
 			return false;
 		}
-		if (ManaCost != _1.ManaCost)
+		if (ManaCost != p1.ManaCost)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,51 +285,51 @@ public sealed class ProSouShenCardStat : IMessage<ProSouShenCardStat>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ControllerId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ControllerId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ControllerId);
 		}
 		if (CardInstanceId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CardInstanceId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CardInstanceId);
 		}
 		if (PlayedTurn != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PlayedTurn);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PlayedTurn);
 		}
 		if (CardId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CardId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CardId);
 		}
 		if (CardType != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CardType);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CardType);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(CharId);
 		}
 		if (KilledTurn != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(KilledTurn);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(KilledTurn);
 		}
 		if (ManaCost != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(ManaCost);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(ManaCost);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,80 +377,80 @@ public sealed class ProSouShenCardStat : IMessage<ProSouShenCardStat>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSouShenCardStat _1)
+	public void MergeFrom(ProSouShenCardStat p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ControllerId != 0)
+			if (p1.ControllerId != 0)
 			{
-				ControllerId = _1.ControllerId;
+				ControllerId = p1.ControllerId;
 			}
-			if (_1.CardInstanceId != 0)
+			if (p1.CardInstanceId != 0)
 			{
-				CardInstanceId = _1.CardInstanceId;
+				CardInstanceId = p1.CardInstanceId;
 			}
-			if (_1.PlayedTurn != 0)
+			if (p1.PlayedTurn != 0)
 			{
-				PlayedTurn = _1.PlayedTurn;
+				PlayedTurn = p1.PlayedTurn;
 			}
-			if (_1.CardId != 0)
+			if (p1.CardId != 0)
 			{
-				CardId = _1.CardId;
+				CardId = p1.CardId;
 			}
-			if (_1.CardType != 0)
+			if (p1.CardType != 0)
 			{
-				CardType = _1.CardType;
+				CardType = p1.CardType;
 			}
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.KilledTurn != 0)
+			if (p1.KilledTurn != 0)
 			{
-				KilledTurn = _1.KilledTurn;
+				KilledTurn = p1.KilledTurn;
 			}
-			if (_1.ManaCost != 0)
+			if (p1.ManaCost != 0)
 			{
-				ManaCost = _1.ManaCost;
+				ManaCost = p1.ManaCost;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ControllerId = _1.ReadInt32();
+				ControllerId = p1.ReadInt32();
 				break;
 			case 16u:
-				CardInstanceId = _1.ReadInt32();
+				CardInstanceId = p1.ReadInt32();
 				break;
 			case 24u:
-				PlayedTurn = _1.ReadInt32();
+				PlayedTurn = p1.ReadInt32();
 				break;
 			case 32u:
-				CardId = _1.ReadInt32();
+				CardId = p1.ReadInt32();
 				break;
 			case 40u:
-				CardType = _1.ReadInt32();
+				CardType = p1.ReadInt32();
 				break;
 			case 48u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 56u:
-				KilledTurn = _1.ReadInt32();
+				KilledTurn = p1.ReadInt32();
 				break;
 			case 64u:
-				ManaCost = _1.ReadInt32();
+				ManaCost = p1.ReadInt32();
 				break;
 			}
 		}

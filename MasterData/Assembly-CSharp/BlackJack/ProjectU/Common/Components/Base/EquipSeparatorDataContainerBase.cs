@@ -5,40 +5,40 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class EquipSeparatorDataContainerBase : IEquipSeparatorDataContainerBase
 {
-	private EquipSeparatorDataSectionBase _0024Asb;
+	private EquipSeparatorDataSectionBase _0024xsb;
 
-	public virtual void _0024GED(EquipSeparatorDataSectionBase _1)
+	public virtual void _0024IFD(EquipSeparatorDataSectionBase p1)
 	{
-		_0024Asb = _1;
+		_0024xsb = p1;
 	}
 
-	public IEnumerable<EquipSeparatorEntityInfo> _0024KXe()
+	public IEnumerable<EquipSeparatorEntityInfo> _0024ZYe()
 	{
-		return _0024Asb._0024xUc();
+		return _0024xsb._0024sVc();
 	}
 
-	public EquipSeparatorEntityInfo _0024lXe(EquipSeparatorType _1)
+	public EquipSeparatorEntityInfo _0024aze(EquipSeparatorType p1)
 	{
-		return _0024Asb._0024WUc(_1);
+		return _0024xsb._0024RVc(p1);
 	}
 
-	public bool _0024LXe(EquipSeparatorEntityInfo _1)
+	public bool _0024Aze(EquipSeparatorEntityInfo p1)
 	{
-		if (_0024Asb._0024WUc(_1.ESType) != null)
+		if (_0024xsb._0024RVc(p1.ESType) != null)
 		{
 			return false;
 		}
-		_0024Asb._0024VUc(_1);
+		_0024xsb._0024QVc(p1);
 		return true;
 	}
 
-	public void _0024mXe(EquipSeparatorType _1)
+	public void _0024bze(EquipSeparatorType p1)
 	{
-		_0024Asb._0024wUc(_1);
+		_0024xsb._0024rVc(p1);
 	}
 
-	public void _0024MXe(EquipSeparatorEntityInfo _1)
+	public void _0024Bze(EquipSeparatorEntityInfo p1)
 	{
-		_0024Asb._0024XUc(_1);
+		_0024xsb._0024SVc(p1);
 	}
 }

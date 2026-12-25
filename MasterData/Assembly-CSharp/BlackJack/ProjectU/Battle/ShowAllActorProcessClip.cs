@@ -8,10 +8,10 @@ public class ShowAllActorProcessClip : ProcessClip
 {
 	public List<int> exceptSet;
 
-	public static ShowAllActorProcessClip Create(List<int> _1)
+	public static ShowAllActorProcessClip Create(List<int> p1)
 	{
 		ShowAllActorProcessClip showAllActorProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<ShowAllActorProcessClip>();
-		showAllActorProcessClip.exceptSet = _1;
+		showAllActorProcessClip.exceptSet = p1;
 		return showAllActorProcessClip;
 	}
 

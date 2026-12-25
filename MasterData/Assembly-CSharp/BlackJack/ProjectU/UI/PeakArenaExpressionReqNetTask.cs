@@ -9,10 +9,10 @@ public class PeakArenaExpressionReqNetTask : NetWorkTaskBase
 
 	private int m_expressionId;
 
-	public PeakArenaExpressionReqNetTask(string _1, int _1)
+	public PeakArenaExpressionReqNetTask(string p1, int p2)
 	{
-		m_targetUserId = _1;
-		m_expressionId = _1;
+		m_targetUserId = p1;
+		m_expressionId = p2;
 		m_playerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 	}
 
@@ -34,9 +34,9 @@ public class PeakArenaExpressionReqNetTask : NetWorkTaskBase
 		m_playerContext.EventOnPeakArenaExpressionAck -= OnMessageAck;
 	}
 
-	protected void OnMessageAck(string _1, int _1)
+	protected void OnMessageAck(string p1, int p2)
 	{
-		Result = _1;
+		Result = p2;
 		OnTransactionComplete();
 	}
 }

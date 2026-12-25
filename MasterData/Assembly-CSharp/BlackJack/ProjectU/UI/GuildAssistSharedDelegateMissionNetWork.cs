@@ -9,9 +9,9 @@ public class GuildAssistSharedDelegateMissionNetWork : NetWorkTaskBase
 
 	public int AddReputation { get; private set; }
 
-	public GuildAssistSharedDelegateMissionNetWork(ulong _1)
+	public GuildAssistSharedDelegateMissionNetWork(ulong p1)
 	{
-		m_seq = _1;
+		m_seq = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -42,10 +42,10 @@ public class GuildAssistSharedDelegateMissionNetWork : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGuildAssistSharedDelegateMissionAck(int _1, int _1)
+	private void OnGuildAssistSharedDelegateMissionAck(int p1, int p2)
 	{
-		Result = _1;
-		AddReputation = _1;
+		Result = p1;
+		AddReputation = p2;
 		OnTransactionComplete();
 	}
 }

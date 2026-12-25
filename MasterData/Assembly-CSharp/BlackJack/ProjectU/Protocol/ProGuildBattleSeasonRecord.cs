@@ -71,13 +71,13 @@ public sealed class ProGuildBattleSeasonRecord : IMessage<ProGuildBattleSeasonRe
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleSeasonRecord(ProGuildBattleSeasonRecord _1)
+	public ProGuildBattleSeasonRecord(ProGuildBattleSeasonRecord p1)
 		: this()
 	{
-		SeasonId_ = _1.SeasonId_;
-		SeasonStartDate_ = _1.SeasonStartDate_;
-		GuildInfos_ = _1.GuildInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SeasonId_ = p1.SeasonId_;
+		SeasonStartDate_ = p1.SeasonStartDate_;
+		GuildInfos_ = p1.GuildInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProGuildBattleSeasonRecord : IMessage<ProGuildBattleSeasonRe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleSeasonRecord);
+		return Equals(p1 as ProGuildBattleSeasonRecord);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleSeasonRecord _1)
+	public bool Equals(ProGuildBattleSeasonRecord p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		if (SeasonStartDate != _1.SeasonStartDate)
+		if (SeasonStartDate != p1.SeasonStartDate)
 		{
 			return false;
 		}
-		if (!GuildInfos_.Equals(_1.GuildInfos_))
+		if (!GuildInfos_.Equals(p1.GuildInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProGuildBattleSeasonRecord : IMessage<ProGuildBattleSeasonRe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SeasonId);
 		}
 		if (SeasonStartDate != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(SeasonStartDate);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(SeasonStartDate);
 		}
-		GuildInfos_.WriteTo(_1, _repeated_GuildInfos_codec);
+		GuildInfos_.WriteTo(p1, _repeated_GuildInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProGuildBattleSeasonRecord : IMessage<ProGuildBattleSeasonRe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleSeasonRecord _1)
+	public void MergeFrom(ProGuildBattleSeasonRecord p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SeasonId != 0)
+			if (p1.SeasonId != 0)
 			{
-				SeasonId = _1.SeasonId;
+				SeasonId = p1.SeasonId;
 			}
-			if (_1.SeasonStartDate != 0L)
+			if (p1.SeasonStartDate != 0L)
 			{
-				SeasonStartDate = _1.SeasonStartDate;
+				SeasonStartDate = p1.SeasonStartDate;
 			}
-			GuildInfos_.Add(_1.GuildInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			GuildInfos_.Add(p1.GuildInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			case 16u:
-				SeasonStartDate = _1.ReadInt64();
+				SeasonStartDate = p1.ReadInt64();
 				break;
 			case 26u:
-				GuildInfos_.AddEntriesFrom(_1, _repeated_GuildInfos_codec);
+				GuildInfos_.AddEntriesFrom(p1, _repeated_GuildInfos_codec);
 				break;
 			}
 		}

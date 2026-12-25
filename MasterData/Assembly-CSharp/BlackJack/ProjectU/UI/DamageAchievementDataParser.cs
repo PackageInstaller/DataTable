@@ -55,12 +55,12 @@ public static class DamageAchievementDataParser
 
 		public IList<IDamageAchievementItemData> ItemDataList => m_itemDataList;
 
-		public SixXuanXuDamageAchievementData(int _1)
+		public SixXuanXuDamageAchievementData(int p1)
 		{
-			m_entryInfo = SixXuanXuUtil.GetEntryInfo(_1);
+			m_entryInfo = SixXuanXuUtil.GetEntryInfo(p1);
 			m_rewardConfigs = new List<ConfigDataSixXuanXuDamageRewardInfo>();
 			m_itemDataList = new List<IDamageAchievementItemData>();
-			ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(_1);
+			ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(p1);
 			Dictionary<int, ConfigDataSixXuanXuDamageRewardInfo> allConfigDataSixXuanXuDamageRewardInfo = ConfigDataLoader.Instance.GetAllConfigDataSixXuanXuDamageRewardInfo();
 			if (configDataSixXuanXuEntryInfo != null && configDataSixXuanXuEntryInfo.DamageRewardGroupId > 0 && allConfigDataSixXuanXuDamageRewardInfo != null)
 			{
@@ -78,7 +78,7 @@ public static class DamageAchievementDataParser
 				int num2 = configDataSixXuanXuDamageRewardInfo2.NeedDamage.CompareTo(configDataSixXuanXuDamageRewardInfo3.NeedDamage);
 				return (num2 == 0) ? configDataSixXuanXuDamageRewardInfo2.StageIndex.CompareTo(configDataSixXuanXuDamageRewardInfo3.StageIndex) : num2;
 			});
-			int bossLevelDamage = SixXuanXuUtil.GetBossLevelDamage(_1);
+			int bossLevelDamage = SixXuanXuUtil.GetBossLevelDamage(p1);
 			TopDamageText = RelicBattleMainUtil.GetNumWithUnit(bossLevelDamage);
 			m_topRewardIndex = -1;
 			for (int num = 0; num < m_rewardConfigs.Count; num++)
@@ -141,25 +141,25 @@ public static class DamageAchievementDataParser
 
 		public ConfigDataSixXuanXuDamageRewardInfo RewardConfig { get; private set; }
 
-		public SixXuanXuDamageAchievementItemData(SixXuanXuEntryInfo _1, ConfigDataSixXuanXuDamageRewardInfo _1)
+		public SixXuanXuDamageAchievementItemData(SixXuanXuEntryInfo p1, ConfigDataSixXuanXuDamageRewardInfo p2)
 		{
-			m_entryInfo = _1;
-			RewardConfig = _1;
+			m_entryInfo = p1;
+			RewardConfig = p2;
 			m_damageText = "0";
 			if (RewardConfig != null && RewardConfig.Reward > 0)
 			{
 				m_damageText = RelicBattleMainUtil.GetNumWithUnit(RewardConfig.NeedDamage);
-				CommonLogicUtil.ConvertDropIdToBagItemBase(RewardConfig.Reward, out var _2);
-				if (_2 != null && _2.Count > 0)
+				CommonLogicUtil.ConvertDropIdToBagItemBase(RewardConfig.Reward, out var p3);
+				if (p3 != null && p3.Count > 0)
 				{
-					m_rewardItem = _2.get_Item(0);
+					m_rewardItem = p3.get_Item(0);
 				}
 			}
 		}
 	}
 
-	public static IDamageAchievementData BuildSixXuanXuData(int _1)
+	public static IDamageAchievementData BuildSixXuanXuData(int p1)
 	{
-		return new SixXuanXuDamageAchievementData(_1);
+		return new SixXuanXuDamageAchievementData(p1);
 	}
 }

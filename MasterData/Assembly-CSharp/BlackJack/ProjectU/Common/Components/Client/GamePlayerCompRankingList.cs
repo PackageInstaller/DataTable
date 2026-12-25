@@ -4,7 +4,7 @@ using BlackJack.ProjectU.Common.Components.Base;
 
 namespace BlackJack.ProjectU.Common.Components.Client;
 
-public class GamePlayerCompRankingList(IGamePlayerCompOwner _1) : GamePlayerCompRankingListBase(_1), IGamePlayerCompRankingList, IGamePlayerCompRankingListBase, IGamePlayerComp, IGamePlayerRankingListBase, IGamePlayerRankingList
+public class GamePlayerCompRankingList(IGamePlayerCompOwner p1) : GamePlayerCompRankingListBase(p1), IGamePlayerCompRankingList, IGamePlayerCompRankingListBase, IGamePlayerComp, IGamePlayerRankingListBase, IGamePlayerRankingList
 {
 	private class CachedRankingListInfo
 	{
@@ -13,11 +13,11 @@ public class GamePlayerCompRankingList(IGamePlayerCompOwner _1) : GamePlayerComp
 		public RankingListInfo m_rankingListInfo;
 	}
 
-	private IGamePlayerCompBasicCtx _0024meb;
+	private IGamePlayerCompBasicCtx _0024JEb;
 
-	private readonly Dictionary<string, CachedRankingListInfo> _0024Meb = new Dictionary<string, CachedRankingListInfo>();
+	private readonly Dictionary<string, CachedRankingListInfo> _0024kEb = new Dictionary<string, CachedRankingListInfo>();
 
-	private const float _0024neb = 300f;
+	private const float _0024KEb = 300f;
 
 	public override bool Init()
 	{
@@ -25,42 +25,42 @@ public class GamePlayerCompRankingList(IGamePlayerCompOwner _1) : GamePlayerComp
 		{
 			return false;
 		}
-		_0024meb = m_compBasicCtxBase as IGamePlayerCompBasicCtx;
+		_0024JEb = m_compBasicCtxBase as IGamePlayerCompBasicCtx;
 		return true;
 	}
 
-	public bool _0024Kzd(string _1)
+	public bool _0024MaD(string p1)
 	{
-		if (_0024Meb.ContainsKey(_1))
+		if (_0024kEb.ContainsKey(p1))
 		{
-			_0024Meb.Remove(_1);
+			_0024kEb.Remove(p1);
 			return true;
 		}
 		return false;
 	}
 
-	public void _0024lzd(RankingListInfo _1)
+	public void _0024naD(RankingListInfo p1)
 	{
-		string key = RankingListHelper._0024Ykb(_1.RankingListType, _1.P1);
-		DateTime dateTime = _0024meb._0024NTd();
+		string key = RankingListHelper._0024Elb(p1.RankingListType, p1.P1);
+		DateTime dateTime = _0024JEb._0024PUd();
 		CachedRankingListInfo value = new CachedRankingListInfo
 		{
 			m_expiredTime = dateTime.AddSeconds(300.0),
-			m_rankingListInfo = _1
+			m_rankingListInfo = p1
 		};
-		_0024Meb.set_Item(key, value);
+		_0024kEb.set_Item(key, value);
 	}
 
-	public RankingListInfo _0024Lzd(string _1)
+	public RankingListInfo _0024NaD(string p1)
 	{
-		DateTime dateTime = _0024meb._0024NTd();
-		if (!_0024Meb.TryGetValue(_1, out var value))
+		DateTime dateTime = _0024JEb._0024PUd();
+		if (!_0024kEb.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
 		if (value.m_expiredTime <= dateTime)
 		{
-			_0024Meb.Remove(_1);
+			_0024kEb.Remove(p1);
 			return null;
 		}
 		return value.m_rankingListInfo;

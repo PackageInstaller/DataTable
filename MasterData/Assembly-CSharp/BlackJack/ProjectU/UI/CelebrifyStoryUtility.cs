@@ -24,29 +24,29 @@ public static class CelebrifyStoryUtility
 	public static event Action<int> EventOnShowEventWeight;
 
 	[ConsoleMethod("CelebrityEventWeight", "CelebrityEventWeight", new string[] { })]
-	public static void GMCelebrityEventWeight(int _1)
+	public static void GMCelebrityEventWeight(int p1)
 	{
 		if (EventOnShowEventWeight != null)
 		{
-			EventOnShowEventWeight(_1);
+			EventOnShowEventWeight(p1);
 		}
 	}
 
-	public static bool IsCelebrifyStoryOpen(bool _1 = false)
+	public static bool IsCelebrifyStoryOpen(bool p1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_CelebrityStory, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_CelebrityStory, out var _))
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_CelebrityStory);
 			}
 			result = false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_CelebrityStory);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_CelebrityStory);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024kke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			}
@@ -59,26 +59,26 @@ public static class CelebrifyStoryUtility
 	{
 		if (!IsCelebrifyStoryOpen())
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_CelebrifyStory, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_CelebrifyStory, 0);
 			return;
 		}
-		if (GameStaticVar.gamePlayer._0024KLD() == 0)
+		if (GameStaticVar.gamePlayer._0024MMD() == 0)
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_CelebrifyStory, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_CelebrifyStory, 0);
 			return;
 		}
 		int num = 0;
-		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_CelebrityStory))
+		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024nyD(MissionType.MissionType_CelebrityStory))
 		{
-			if (item._0024tHe())
+			if (item._0024ije())
 			{
 				num++;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_CelebrifyStory_Mission, num);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_CelebrifyStory_Mission, num);
 	}
 
-	public static Dictionary<int, int> SplitPoint(int _1)
+	public static Dictionary<int, int> SplitPoint(int p1)
 	{
 		Random random = new Random();
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
@@ -86,8 +86,8 @@ public static class CelebrifyStoryUtility
 		{
 			dictionary.set_Item((int)propId, 0);
 		}
-		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(_1);
-		int num = configDataCelebrifyStoryEntryInfo.InitOrginPoints + GameStaticVar.gamePlayer._0024kLD(_1);
+		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(p1);
+		int num = configDataCelebrifyStoryEntryInfo.InitOrginPoints + GameStaticVar.gamePlayer._0024mMD(p1);
 		int num2 = 5;
 		while (num2-- > 0)
 		{
@@ -154,20 +154,20 @@ public static class CelebrifyStoryUtility
 		return dictionary;
 	}
 
-	public static string GetRandomByWeight(List<EventParam> _1, Random _1)
+	public static string GetRandomByWeight(List<EventParam> p1, Random p2)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return null;
 		}
 		int num = 0;
-		foreach (EventParam item in _1)
+		foreach (EventParam item in p1)
 		{
 			num += item.ParamWeight;
 		}
-		int num2 = _1.Next(0, num);
+		int num2 = p2.Next(0, num);
 		int num3 = 0;
-		foreach (EventParam item2 in _1)
+		foreach (EventParam item2 in p1)
 		{
 			num3 += item2.ParamWeight;
 			if (num2 < num3)
@@ -175,17 +175,17 @@ public static class CelebrifyStoryUtility
 				return item2.ParamDesc;
 			}
 		}
-		return _1.get_Item(_1.Count - 1).ParamDesc;
+		return p1.get_Item(p1.Count - 1).ParamDesc;
 	}
 
-	public static string GetEventDesc(CelebrityStoryEventInfo _1)
+	public static string GetEventDesc(CelebrityStoryEventInfo p1)
 	{
-		if (_1 == null || _1.EventId == 0)
+		if (p1 == null || p1.EventId == 0)
 		{
 			return "";
 		}
-		ConfigDataCelebrifyStoryEventInfo configDataCelebrifyStoryEventInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEventInfo(_1.EventId);
-		Random random = new Random(_1.RandomSeed);
+		ConfigDataCelebrifyStoryEventInfo configDataCelebrifyStoryEventInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEventInfo(p1.EventId);
+		Random p2 = new Random(p1.RandomSeed);
 		string text = configDataCelebrifyStoryEventInfo.EventDesc;
 		if (configDataCelebrifyStoryEventInfo.Params != null && configDataCelebrifyStoryEventInfo.Params.Count > 0)
 		{
@@ -193,22 +193,22 @@ public static class CelebrifyStoryUtility
 			for (int i = 0; i < configDataCelebrifyStoryEventInfo.Params.Count; i++)
 			{
 				ConfigDataCelebrifyStoryEventParams configDataCelebrifyStoryEventParams = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEventParams(configDataCelebrifyStoryEventInfo.Params.get_Item(i));
-				list.Add(GetRandomByWeight(configDataCelebrifyStoryEventParams.Params, random));
+				list.Add(GetRandomByWeight(configDataCelebrifyStoryEventParams.Params, p2));
 			}
 			text = string.Format(text, list.Cast<object>().ToArray());
 		}
 		return text;
 	}
 
-	public static string GetEventEffectDesc(CelebrityStoryEventInfo _1, Dictionary<int, int> _1, Dictionary<int, int> _1)
+	public static string GetEventEffectDesc(CelebrityStoryEventInfo p1, Dictionary<int, int> p2, Dictionary<int, int> p3)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
 		Dictionary<int, string> dictionary = new Dictionary<int, string>();
-		foreach (KeyValuePair<int, int> item in _1)
+		foreach (KeyValuePair<int, int> item in p3)
 		{
-			if (item.Key < 6 && item.Value != _1.get_Item(item.Key))
+			if (item.Key < 6 && item.Value != p2.get_Item(item.Key))
 			{
-				int num = item.Value - _1.get_Item(item.Key);
+				int num = item.Value - p2.get_Item(item.Key);
 				string propNameByType = GetPropNameByType((CelebrifyStoryOriginPropType)item.Key);
 				if (num > 0)
 				{
@@ -220,7 +220,7 @@ public static class CelebrifyStoryUtility
 				}
 			}
 		}
-		foreach (int doneEffectId in _1.DoneEffectIds)
+		foreach (int doneEffectId in p1.DoneEffectIds)
 		{
 			ConfigDataCelebrifyStoryEffectInfo configDataCelebrifyStoryEffectInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEffectInfo(doneEffectId);
 			if (configDataCelebrifyStoryEffectInfo == null || configDataCelebrifyStoryEffectInfo.Desc.Length == 0)
@@ -247,7 +247,7 @@ public static class CelebrifyStoryUtility
 		return null;
 	}
 
-	public static Dictionary<int, Rarity> GetDecorationRarity(Dictionary<int, int> _1)
+	public static Dictionary<int, Rarity> GetDecorationRarity(Dictionary<int, int> p1)
 	{
 		Dictionary<int, Rarity> dictionary = new Dictionary<int, Rarity>();
 		foreach (KeyValuePair<int, ConfigDataCelebrifyStoryDecorationInfo> item in ConfigDataLoader.Instance.GetAllConfigDataCelebrifyStoryDecorationInfo())
@@ -256,11 +256,11 @@ public static class CelebrifyStoryUtility
 			int value = 0;
 			for (int i = 0; i < item.Value.RequiredPoints.Count; i++)
 			{
-				if (!_1.ContainsKey(decorationType))
+				if (!p1.ContainsKey(decorationType))
 				{
 					break;
 				}
-				if (_1.get_Item(decorationType) < item.Value.RequiredPoints.get_Item(i))
+				if (p1.get_Item(decorationType) < item.Value.RequiredPoints.get_Item(i))
 				{
 					break;
 				}
@@ -271,13 +271,13 @@ public static class CelebrifyStoryUtility
 		return dictionary;
 	}
 
-	public static string ColorizeChangeString(string _1)
+	public static string ColorizeChangeString(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
-			return _1;
+			return p1;
 		}
-		string[] array = _1.Split('，');
+		string[] array = p1.Split('，');
 		StringBuilder stringBuilder = new StringBuilder();
 		for (int i = 0; i < array.Length; i++)
 		{
@@ -302,9 +302,9 @@ public static class CelebrifyStoryUtility
 		return stringBuilder.ToString();
 	}
 
-	public static string GetRankTitleStateByType(CelebrifyStoryOriginPropType _1)
+	public static string GetRankTitleStateByType(CelebrifyStoryOriginPropType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_WuLi => "WuLi", 
 			CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_XianLu => "XianTu", 
@@ -315,9 +315,9 @@ public static class CelebrifyStoryUtility
 		};
 	}
 
-	public static string GetPropNameByType(CelebrifyStoryOriginPropType _1)
+	public static string GetPropNameByType(CelebrifyStoryOriginPropType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_TiZi => StringTableId.StringTableId_CelebrifyStoryPropNameTiZhi.GetString(), 
 			CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_GengGu => StringTableId.StringTableId_CelebrifyStoryPropNameGenGu.GetString(), 
@@ -328,13 +328,13 @@ public static class CelebrifyStoryUtility
 		};
 	}
 
-	public static bool IsGoodEnd(CelebrityStoryEventInfo _1)
+	public static bool IsGoodEnd(CelebrityStoryEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return true;
 		}
-		foreach (int doneEffectId in _1.DoneEffectIds)
+		foreach (int doneEffectId in p1.DoneEffectIds)
 		{
 			ConfigDataCelebrifyStoryEffectInfo configDataCelebrifyStoryEffectInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEffectInfo(doneEffectId);
 			if (configDataCelebrifyStoryEffectInfo != null && configDataCelebrifyStoryEffectInfo.EffectInfos != null && configDataCelebrifyStoryEffectInfo.EffectInfos.Count > 0 && configDataCelebrifyStoryEffectInfo.EffectInfos.get_Item(0).Etype == CelebrifyStoryEffectType.CelebrifyStoryEffectType_DiredAfterYear)

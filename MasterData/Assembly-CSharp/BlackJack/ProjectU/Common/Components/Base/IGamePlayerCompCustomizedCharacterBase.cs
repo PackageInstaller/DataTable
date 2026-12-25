@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompCustomizedCharacterBase : IGamePlayerComp, IGamePlayerCustomizedCharacterBase, IGamePlayerCustomizedCharacterBattleBase
 {
-	IEnumerable<IStaticActor> _0024JPD();
+	IEnumerable<IStaticActor> _0024LQD();
 
-	void _0024kPD();
+	void _0024mQD();
 }

@@ -12,13 +12,13 @@ public class GuideTriggerBattleActorSelected : GuideTrigger
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.BattleActorSelect, OnActorSelected);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.BattleActorSelect, OnActorSelected);
 	}
 
 	protected override void UnregisterListener()
 	{
 		base.UnregisterListener();
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.BattleActorSelect, OnActorSelected);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.BattleActorSelect, OnActorSelected);
 	}
 
 	protected override void OnSetTrigger()
@@ -29,9 +29,9 @@ public class GuideTriggerBattleActorSelected : GuideTrigger
 		}
 	}
 
-	private void OnActorSelected(int _1)
+	private void OnActorSelected(int p1)
 	{
-		m_actorId = _1;
+		m_actorId = p1;
 		TryTriggerWaitOneTick();
 	}
 

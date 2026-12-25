@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JianghuAddSweepTimeUITask(string _1) : UITask(typeof(JianghuAddSweepTimeUITask).Name)
+public class JianghuAddSweepTimeUITask(string p1) : UITask(typeof(JianghuAddSweepTimeUITask).Name)
 {
 	private const string ParamKey_EventOnChallengeCountAdd = "EventOnChallengeCountAdd";
 
@@ -50,12 +50,12 @@ public class JianghuAddSweepTimeUITask(string _1) : UITask(typeof(JianghuAddSwee
 
 	private event Action EventOnChallengeCountAdd;
 
-	public static JianghuAddSweepTimeUITask StartUITask(UIIntent _1, ItemFunType _1, Action _1)
+	public static JianghuAddSweepTimeUITask StartUITask(UIIntent p1, ItemFunType p2, Action p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(JianghuAddSweepTimeUITask).Name);
-		uIIntentReturnable.SetParam("EventOnChallengeCountAdd", _1);
-		uIIntentReturnable.SetParam("ItemFuncType", _1);
-		JianghuAddSweepTimeUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as JianghuAddSweepTimeUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(JianghuAddSweepTimeUITask).Name);
+		uIIntentReturnable.SetParam("EventOnChallengeCountAdd", p3);
+		uIIntentReturnable.SetParam("ItemFuncType", p2);
+		JianghuAddSweepTimeUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as JianghuAddSweepTimeUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start JianghuAddSweepTimeUITask failed.");
@@ -63,22 +63,22 @@ public class JianghuAddSweepTimeUITask(string _1) : UITask(typeof(JianghuAddSwee
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -117,7 +117,7 @@ public class JianghuAddSweepTimeUITask(string _1) : UITask(typeof(JianghuAddSwee
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			List<BagItem> list = new List<BagItem>();
-			list.AddRange(GameStaticVar.gamePlayer._0024ptd<BagItem>(m_itemFunType));
+			list.AddRange(GameStaticVar.gamePlayer._0024rud<BagItem>(m_itemFunType));
 			if (list.Count > 0)
 			{
 				m_itemInfo = list.get_Item(0).ItemConfig;
@@ -134,7 +134,7 @@ public class JianghuAddSweepTimeUITask(string _1) : UITask(typeof(JianghuAddSwee
 				}
 			}
 		}
-		m_itemCount = ((m_itemInfo != null) ? GameStaticVar.gamePlayer._0024Qtd(m_itemInfo.ID, m_itemInfo.ItemType) : 0);
+		m_itemCount = ((m_itemInfo != null) ? GameStaticVar.gamePlayer._0024Sud(m_itemInfo.ID, m_itemInfo.ItemType) : 0);
 	}
 
 	protected override void UpdateView()
@@ -143,14 +143,14 @@ public class JianghuAddSweepTimeUITask(string _1) : UITask(typeof(JianghuAddSwee
 		m_mainCtrl.UpdatePanel(m_itemInfo, m_itemCount);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuTowerAddChallengeTimeUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -159,11 +159,11 @@ public class JianghuAddSweepTimeUITask(string _1) : UITask(typeof(JianghuAddSwee
 		});
 	}
 
-	private void OnUseItemButtonClick(UIControllerBase _1)
+	private void OnUseItemButtonClick(UIControllerBase p1)
 	{
 		if (m_itemCount == 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(GetItemNotEnoughTipStrTableId(m_itemFunType)));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(GetItemNotEnoughTipStrTableId(m_itemFunType)));
 			return;
 		}
 		ItemUseNetTask itemUseNetTask = new ItemUseNetTask(m_itemInfo.ID, m_itemInfo.ItemType, 1);
@@ -187,9 +187,9 @@ public class JianghuAddSweepTimeUITask(string _1) : UITask(typeof(JianghuAddSwee
 		itemUseNetTask.Start();
 	}
 
-	private StringTableId GetItemNotEnoughTipStrTableId(ItemFunType _1)
+	private StringTableId GetItemNotEnoughTipStrTableId(ItemFunType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			ItemFunType.ItemFunType_AddCliqueChallengeSweep => StringTableId.StringTableId_JianghuSweepAddItemNotEnoughTip, 
 			ItemFunType.ItemFunType_AddCliqueChallengeCollectTimes => StringTableId.StringTableId_JianghuCollectAddItemNotEnoughTip, 
@@ -197,9 +197,9 @@ public class JianghuAddSweepTimeUITask(string _1) : UITask(typeof(JianghuAddSwee
 		};
 	}
 
-	private StringTableId GetAddTimeSuccessStrTableId(ItemFunType _1)
+	private StringTableId GetAddTimeSuccessStrTableId(ItemFunType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			ItemFunType.ItemFunType_AddCliqueChallengeSweep => StringTableId.StringTableId_JianghuSweepAddTimeTip, 
 			ItemFunType.ItemFunType_AddCliqueChallengeCollectTimes => StringTableId.StringTableId_JianghuCollectAddTimeTip, 
@@ -207,9 +207,9 @@ public class JianghuAddSweepTimeUITask(string _1) : UITask(typeof(JianghuAddSwee
 		};
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			EventOnChallengeCountAdd = null;
 			EventOnChallengeCountAdd += uIIntentCustom.GetClassParam<Action>("EventOnChallengeCountAdd");

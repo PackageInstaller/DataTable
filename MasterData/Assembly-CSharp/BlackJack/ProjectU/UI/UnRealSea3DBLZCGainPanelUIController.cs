@@ -26,45 +26,45 @@ public class UnRealSea3DBLZCGainPanelUIController : UIControllerBase
 		m_closeBtn.onClick.AddListener(OnCloseBtnClick);
 	}
 
-	public void ShowGainPanel(int _1, bool _1)
+	public void ShowGainPanel(int p1, bool p2)
 	{
-		string text = "";
-		string text2 = "";
+		string p3 = "";
+		string p4 = "";
 		bool flag = true;
-		if (_1)
+		if (p2)
 		{
-			ConfigDataUnrealSeaAnniversaryVoiceInfo configDataUnrealSeaAnniversaryVoiceInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaAnniversaryVoiceInfo(_1);
+			ConfigDataUnrealSeaAnniversaryVoiceInfo configDataUnrealSeaAnniversaryVoiceInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaAnniversaryVoiceInfo(p1);
 			flag = configDataUnrealSeaAnniversaryVoiceInfo != null;
 			ConfigDataCharacterPerformanceInfo configDataCharacterPerformanceInfo = ((configDataUnrealSeaAnniversaryVoiceInfo == null) ? null : ConfigDataLoader.Instance.GetConfigDataCharacterPerformanceInfo(configDataUnrealSeaAnniversaryVoiceInfo.PerformanceId));
-			text2 = "Assets/GameProject/RuntimeAssets/UI/UIImage/Bailangzhuchao_ABS/Bailangzhuchao_07.png@Bailangzhuchao_07";
-			text = ((configDataCharacterPerformanceInfo != null) ? configDataCharacterPerformanceInfo.Name : "");
-			text = string.Format(StringTableId.StringTableId_BLZCGain1.GetString(), text);
+			p4 = "Assets/GameProject/RuntimeAssets/UI/UIImage/Bailangzhuchao_ABS/Bailangzhuchao_07.png@Bailangzhuchao_07";
+			p3 = ((configDataCharacterPerformanceInfo != null) ? configDataCharacterPerformanceInfo.Name : "");
+			p3 = string.Format(StringTableId.StringTableId_BLZCGain1.GetString(), p3);
 		}
 		else
 		{
-			ConfigDataUnrealSeaAnniversaryNewsInfo configDataUnrealSeaAnniversaryNewsInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaAnniversaryNewsInfo(_1);
+			ConfigDataUnrealSeaAnniversaryNewsInfo configDataUnrealSeaAnniversaryNewsInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaAnniversaryNewsInfo(p1);
 			flag = configDataUnrealSeaAnniversaryNewsInfo != null;
 			if (configDataUnrealSeaAnniversaryNewsInfo != null)
 			{
-				text = string.Format(StringTableId.StringTableId_BLZCGain2.GetString(), configDataUnrealSeaAnniversaryNewsInfo.Name);
-				text2 = configDataUnrealSeaAnniversaryNewsInfo.ICON;
+				p3 = string.Format(StringTableId.StringTableId_BLZCGain2.GetString(), configDataUnrealSeaAnniversaryNewsInfo.Name);
+				p4 = configDataUnrealSeaAnniversaryNewsInfo.ICON;
 			}
 		}
 		if (flag)
 		{
-			m_tip.SetTextSafely(text);
-			m_icon.SetSpriteSafely(text2);
+			m_tip.SetTextSafely(p3);
+			m_icon.SetSpriteSafely(p4);
 			m_mainStateController.SetToUIStateExtra("Show");
 		}
 	}
 
 	private void OnCloseBtnClick()
 	{
-		m_mainStateController.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainStateController.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
-				gameObject.SetActiveSafely(_1: false);
+				gameObject.SetActiveSafely(p2: false);
 			}
 		});
 	}

@@ -8,8 +8,8 @@ public class SlideObj : UIControllerBase
 	[AutoBind(".", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_stateCtrl;
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Grey");
+		m_stateCtrl.SetToUIStateExtra(p1 ? "Normal" : "Grey");
 	}
 }

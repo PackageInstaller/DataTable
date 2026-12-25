@@ -57,39 +57,39 @@ public class XiYouRogueTalentUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(Dictionary<int, List<int>> _1)
+	public void UpdatePanel(Dictionary<int, List<int>> p1)
 	{
-		m_talentDic = _1;
+		m_talentDic = p1;
 		int num = 0;
-		foreach (int key in _1.Keys)
+		foreach (int key in p1.Keys)
 		{
 			if (num < m_groupItemList.Count)
 			{
-				m_groupItemList.get_Item(num).UpdateItem(key, _1.get_Item(key));
+				m_groupItemList.get_Item(num).UpdateItem(key, p1.get_Item(key));
 			}
 			num++;
 		}
 	}
 
-	public void RefreshPanel(List<int> _1)
+	public void RefreshPanel(List<int> p1)
 	{
-		m_currencyCtrl.ShowItem((_1.Count > 0) ? _1.get_Item(0) : 0);
+		m_currencyCtrl.ShowItem((p1.Count > 0) ? p1.get_Item(0) : 0);
 		foreach (XiYouRogueTalentGroupItemUIController groupItem in m_groupItemList)
 		{
 			groupItem.RefreshItem();
 		}
 	}
 
-	private void OnTalentItemClick(int _1)
+	private void OnTalentItemClick(int p1)
 	{
 		if (EventOnTalentItemClick != null)
 		{
-			EventOnTalentItemClick(_1);
+			EventOnTalentItemClick(p1);
 		}
 	}
 }

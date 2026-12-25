@@ -55,15 +55,15 @@ public sealed class TongHunGetApproachUIController : UIControllerBase
 	[AutoBind("./Detail/Group/Item3/Button", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_button3;
 
-	public UIProcess CreateShowPanelState(bool _1)
+	public UIProcess CreateShowPanelState(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataSoulSuitInfo _1, List<SoulItemInfo> _1)
+	public void UpdateView(ConfigDataSoulSuitInfo p1, List<SoulItemInfo> p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
@@ -77,18 +77,18 @@ public sealed class TongHunGetApproachUIController : UIControllerBase
 		Text[] array3 = new Text[3] { m_valueText1, m_valueText2, m_valueText3 };
 		for (int i = 0; i < 3; i++)
 		{
-			int soulStoneItemId = GetSoulStoneItemId(_1.Group, array[i]);
+			int soulStoneItemId = GetSoulStoneItemId(p1.Group, array[i]);
 			m_itemIds[i] = soulStoneItemId;
 			if (m_itemIconCtrls[i] == null)
 			{
-				m_itemIconCtrls[i] = UIUtility.AttachCommonItemIconCtrl(array2[i].transform, false, false);
+				m_itemIconCtrls[i] = UIUtility.AttachCommonItemIconCtrl(array2[i].transform, p2: false, p3: false);
 			}
-			m_itemIconCtrls[i].SetItemInfo(ItemType.ItemType_Soul, soulStoneItemId, "", _1: false);
-			m_itemIconCtrls[i].SetSoulLevelGroup(_1: false);
-			int soulCount = GetSoulCount(_1, array[i], _1);
+			m_itemIconCtrls[i].SetItemInfo(ItemType.ItemType_Soul, soulStoneItemId, "", p4: false);
+			m_itemIconCtrls[i].SetSoulLevelGroup(p1: false);
+			int soulCount = GetSoulCount(p1, array[i], p2);
 			array3[i].text = soulCount.ToString();
 		}
-		m_titleTxt.SetTextSafely(_1.Name);
+		m_titleTxt.SetTextSafely(p1.Name);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -117,7 +117,7 @@ public sealed class TongHunGetApproachUIController : UIControllerBase
 		});
 	}
 
-	private int GetSoulStoneItemId(int _1, SoulStoneType _1)
+	private int GetSoulStoneItemId(int p1, SoulStoneType p2)
 	{
 		Dictionary<int, ConfigDataSoulStoneInfo> allConfigDataSoulStoneInfo = ConfigDataLoader.Instance.GetAllConfigDataSoulStoneInfo();
 		if (allConfigDataSoulStoneInfo == null)
@@ -127,7 +127,7 @@ public sealed class TongHunGetApproachUIController : UIControllerBase
 		foreach (KeyValuePair<int, ConfigDataSoulStoneInfo> item in allConfigDataSoulStoneInfo)
 		{
 			ConfigDataSoulStoneInfo value = item.Value;
-			if (value != null && value.SuitGroupId == _1 && value.SoulType == _1)
+			if (value != null && value.SuitGroupId == p1 && value.SoulType == p2)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(value.ID);
 				if (configDataItemInfo != null && configDataItemInfo.Rarity == Rarity.Rarity_SSR)
@@ -139,12 +139,12 @@ public sealed class TongHunGetApproachUIController : UIControllerBase
 		return 0;
 	}
 
-	private int GetSoulCount(ConfigDataSoulSuitInfo _1, SoulStoneType _1, List<SoulItemInfo> _1)
+	private int GetSoulCount(ConfigDataSoulSuitInfo p1, SoulStoneType p2, List<SoulItemInfo> p3)
 	{
-		if (_1 == null)
+		if (p3 == null)
 		{
 			return 0;
 		}
-		return Enumerable.Count(_1, (SoulItemInfo soulItemInfo) => SoulItemListFilterController.IsMatchSoulName(soulItemInfo, _1) && soulItemInfo.Config.SoulType == _1);
+		return Enumerable.Count(p3, (SoulItemInfo soulItemInfo) => SoulItemListFilterController.IsMatchSoulName(soulItemInfo, p1) && soulItemInfo.Config.SoulType == p2);
 	}
 }

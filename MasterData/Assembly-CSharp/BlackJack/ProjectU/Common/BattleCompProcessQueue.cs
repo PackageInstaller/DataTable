@@ -6,7 +6,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public class BattleCompProcessQueue(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCompProcessQueue, IBattleCompBase, IProcessQueue
+public class BattleCompProcessQueue(IBattleCompOwner p1) : BattleCompBase(p1), IBattleCompProcessQueue, IBattleCompBase, IProcessQueue
 {
 	[CompilerGenerated]
 	private Action<List<ActionProcess>> _0024OF;
@@ -45,16 +45,16 @@ public class BattleCompProcessQueue(IBattleCompOwner _1) : BattleCompBase(_1), I
 		}
 	}
 
-	public void _0024wDC(List<ActionProcess> _1)
+	public void _0024rEC(List<ActionProcess> p1)
 	{
-		m_playingProcessList.AddRange(_1);
+		m_playingProcessList.AddRange(p1);
 		if (_0024OF != null)
 		{
-			_0024OF(_1);
+			_0024OF(p1);
 		}
 	}
 
-	public void _0024WDC()
+	public void _0024REC()
 	{
 		if (m_pendingProcessList.Count <= 0 || _0024OF == null)
 		{
@@ -68,7 +68,7 @@ public class BattleCompProcessQueue(IBattleCompOwner _1) : BattleCompBase(_1), I
 		m_pendingProcessList.Clear();
 	}
 
-	public void _0024xDC()
+	public void _0024sEC()
 	{
 		if (m_playingProcessList.Count > 0 && _0024OF != null)
 		{
@@ -76,26 +76,26 @@ public class BattleCompProcessQueue(IBattleCompOwner _1) : BattleCompBase(_1), I
 		}
 	}
 
-	public void _0024YDC(ActionProcess _1)
+	public void _0024uEC(ActionProcess p1)
 	{
-		m_pendingProcessList.Add(_1);
-		if (_1._0024kgd())
+		m_pendingProcessList.Add(p1);
+		if (p1._0024mhd())
 		{
 			BattleBase battleBase = (BattleBase)m_owner;
 			if (battleBase != null)
 			{
-				string text = $"ActionProcess:{_1.ToString()}";
-				battleBase._0024XXA(text);
+				string p2 = $"ActionProcess:{p1.ToString()}";
+				battleBase._0024RyA(p2);
 			}
 		}
 	}
 
-	public IReadOnlyList<ActionProcess> _0024LhB()
+	public IReadOnlyList<ActionProcess> _0024tEC()
 	{
 		return m_playingProcessList;
 	}
 
-	public bool _0024XDC()
+	public bool _0024SEC()
 	{
 		while (m_playingProcessList.Count > 0 && m_playingProcessList.get_Item(0).Type == ProcessType.ProcessType_BlockBar)
 		{
@@ -104,8 +104,8 @@ public class BattleCompProcessQueue(IBattleCompOwner _1) : BattleCompBase(_1), I
 		return m_playingProcessList.Count != 0;
 	}
 
-	public void _0024yDC(ActionProcess _1)
+	public void _0024TEC(ActionProcess p1)
 	{
-		m_playingProcessList.Remove(_1);
+		m_playingProcessList.Remove(p1);
 	}
 }

@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class ULRCollectBoxDisplayUITask(string _1) : UITask("ULRCollectBoxDisplayUITask")
+public class ULRCollectBoxDisplayUITask(string p1) : UITask("ULRCollectBoxDisplayUITask")
 {
 	public const string TaskName = "ULRCollectBoxDisplayUITask";
 
@@ -62,12 +62,12 @@ public class ULRCollectBoxDisplayUITask(string _1) : UITask("ULRCollectBoxDispla
 		}
 	};
 
-	public static ULRCollectBoxDisplayUITask StartUITask(UIIntent _1 = null, int _1 = 0, Action<int> _1 = null, Action _1 = null)
+	public static ULRCollectBoxDisplayUITask StartUITask(UIIntent p1 = null, int p2 = 0, Action<int> p3 = null, Action p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "ULRCollectBoxDisplayUITask");
-		uIIntentReturnable.SetParam("BoxID", _1);
-		uIIntentReturnable.SetParam("EventOnSelectBox", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is ULRCollectBoxDisplayUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "ULRCollectBoxDisplayUITask");
+		uIIntentReturnable.SetParam("BoxID", p2);
+		uIIntentReturnable.SetParam("EventOnSelectBox", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4) is ULRCollectBoxDisplayUITask result))
 		{
 			Debug.LogError("start ULRCollectBoxDisplayUITask failure");
 			return null;
@@ -75,10 +75,10 @@ public class ULRCollectBoxDisplayUITask(string _1) : UITask("ULRCollectBoxDispla
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -87,11 +87,11 @@ public class ULRCollectBoxDisplayUITask(string _1) : UITask("ULRCollectBoxDispla
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -117,7 +117,7 @@ public class ULRCollectBoxDisplayUITask(string _1) : UITask("ULRCollectBoxDispla
 	protected override void UpdateDataCache()
 	{
 		m_unlockBoxList.Clear();
-		IEnumerable<ULRBoxInfo> enumerable = m_playerContext.GamePlayer._0024DDD();
+		IEnumerable<ULRBoxInfo> enumerable = m_playerContext.GamePlayer._0024FED();
 		if (enumerable.Count() != 0)
 		{
 			m_unlockBoxList.AddRange(enumerable);
@@ -144,7 +144,7 @@ public class ULRCollectBoxDisplayUITask(string _1) : UITask("ULRCollectBoxDispla
 		m_resList.Clear();
 		foreach (ULRBoxInfo unlockBox in m_unlockBoxList)
 		{
-			m_resList.Add(unlockBox._0024uMb().BoxAsset);
+			m_resList.Add(unlockBox._0024aNb().BoxAsset);
 		}
 		return m_resList;
 	}
@@ -153,7 +153,7 @@ public class ULRCollectBoxDisplayUITask(string _1) : UITask("ULRCollectBoxDispla
 	{
 		if (m_unitySceneLayer != null)
 		{
-			ShowScene(_1: true, m_unitySceneLayer);
+			ShowScene(p1: true, m_unitySceneLayer);
 		}
 		base.InitLayerStateOnLoadAllResCompleted();
 	}
@@ -215,27 +215,27 @@ public class ULRCollectBoxDisplayUITask(string _1) : UITask("ULRCollectBoxDispla
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_boxID = uIIntentCustom.GetStructParam<int>("BoxID");
 			m_onSelectBox = uIIntentCustom.GetClassParam<Action<int>>("EventOnSelectBox");
 		}
 	}
 
-	private void InitUnitySceneLayerInfo(UnitySceneLayer _1)
+	private void InitUnitySceneLayerInfo(UnitySceneLayer p1)
 	{
-		GameObject gameObject = _1.UnitySceneRootObjs.get_Item(0).gameObject;
+		GameObject gameObject = p1.UnitySceneRootObjs.get_Item(0).gameObject;
 		LayerLayoutDesc component = gameObject.GetComponent<LayerLayoutDesc>();
-		_1.gameObject.AddComponent<LayerLayoutDesc>().Priority = component.Priority;
+		p1.gameObject.AddComponent<LayerLayoutDesc>().Priority = component.Priority;
 		m_unitySceneUICtrl = GameObjectUtility.AddControllerToGameObject<ULRCollectBoxUnitySceneUIController>(gameObject);
 		m_unitySceneUICtrl.Initialize(m_boxID, m_unlockBoxList);
 	}
 
-	private void OnCloseBtnClicked(UIControllerBase _1)
+	private void OnCloseBtnClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false));
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false));
 		if (m_currIntent is UIIntentReturnable { PrevTaskIntent: not null } uIIntentReturnable)
 		{
 			UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(uIIntentReturnable.PrevTaskIntent.TargetTaskName);
@@ -249,35 +249,35 @@ public class ULRCollectBoxDisplayUITask(string _1) : UITask("ULRCollectBoxDispla
 		}
 	}
 
-	private void OnSelectULRBox(int _1)
+	private void OnSelectULRBox(int p1)
 	{
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Action<int> onSelectBox = m_onSelectBox;
 			if (onSelectBox == null)
 			{
-				OpenULRCollectMainUITask(_1);
+				OpenULRCollectMainUITask(p1);
 			}
 			else
 			{
-				onSelectBox(_1);
+				onSelectBox(p1);
 				m_onSelectBox = null;
 				Stop();
 			}
 		});
 	}
 
-	private void OpenULRCollectMainUITask(int _1)
+	private void OpenULRCollectMainUITask(int p1)
 	{
-		ULRBoxInfo chooseBox = m_unlockBoxList.Find((ULRBoxInfo uLRBoxInfo) => uLRBoxInfo.BoxId == _1);
+		ULRBoxInfo chooseBox = m_unlockBoxList.Find((ULRBoxInfo uLRBoxInfo) => uLRBoxInfo.BoxId == p1);
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			UIIntent uIIntent = m_currIntent;
+			UIIntent p2 = m_currIntent;
 			if (m_currIntent is UIIntentReturnable uIIntentReturnable)
 			{
-				uIIntent = uIIntentReturnable.PrevTaskIntent;
+				p2 = uIIntentReturnable.PrevTaskIntent;
 			}
-			ULRCollectMainUITask.StartUITask(chooseBox, uIIntent, () =>
+			ULRCollectMainUITask.StartUITask(chooseBox, p2, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(ULRCollectMainUITask));
 			});

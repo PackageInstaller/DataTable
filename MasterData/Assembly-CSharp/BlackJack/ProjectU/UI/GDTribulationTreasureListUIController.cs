@@ -88,7 +88,7 @@ public class GDTribulationTreasureListUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		SetButtonClickListener("m_operateBtn", OnTreasureUseBtnClick);
-		m_desc.SetContentAutoData(new LinkClickAutoShowData(false));
+		m_desc.SetContentAutoData(new LinkClickAutoShowData(p1: false));
 	}
 
 	public UIProcess GetShowUIProcess()
@@ -101,17 +101,17 @@ public class GDTribulationTreasureListUIController : UIControllerBase
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close"));
 	}
 
-	public void UpdatePanel(int _1, int _1, bool _1)
+	public void UpdatePanel(int p1, int p2, bool p3)
 	{
-		m_entryId = _1;
-		if (_1)
+		m_entryId = p1;
+		if (p3)
 		{
-			m_selectCharId = _1;
+			m_selectCharId = p2;
 			m_selectTreasureId = 0;
 			m_treasureIds.Clear();
 			m_keys.Clear();
 			int activityPassDay = GDTribulationSpUtil.GetActivityPassDay();
-			ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
+			ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1);
 			List<int> list = ((configDataGDTribulationEntryInfo != null) ? configDataGDTribulationEntryInfo.TreasureIds : new List<int>());
 			for (int i = 0; i < list.Count; i++)
 			{
@@ -144,7 +144,7 @@ public class GDTribulationTreasureListUIController : UIControllerBase
 
 	private void UpdateTopSpCostInfo()
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(m_entryId);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024zXd(m_entryId);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(gDTribulationEntryInfo.Config.SPItemID);
 		if (configDataItemInfo != null && gDTribulationEntryInfo != null)
 		{
@@ -180,7 +180,7 @@ public class GDTribulationTreasureListUIController : UIControllerBase
 
 	private void UpdateLeftPanel()
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(m_entryId);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024zXd(m_entryId);
 		ConfigDataGDTribulationTreasureInfo configDataGDTribulationTreasureInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationTreasureInfo(m_selectTreasureId);
 		if (configDataGDTribulationTreasureInfo == null || gDTribulationEntryInfo == null)
 		{
@@ -193,7 +193,7 @@ public class GDTribulationTreasureListUIController : UIControllerBase
 		m_desc.SetContentText(configDataGDTribulationTreasureInfo.TreasureDesc);
 		bool flag = GDTribulationSpUtil.IsTreasureUnlock(m_selectTreasureId);
 		bool flag2 = GDTribulationSpUtil.IsTreasureCareerRight(m_selectTreasureId, m_selectCharId);
-		int num = gDTribulationEntryInfo._0024Wib(m_selectTreasureId);
+		int num = gDTribulationEntryInfo._0024Cjb(m_selectTreasureId);
 		bool flag3 = !flag || !flag2;
 		m_operateBtn.interactable = !flag3;
 		if (flag3)
@@ -225,10 +225,10 @@ public class GDTribulationTreasureListUIController : UIControllerBase
 		}
 	}
 
-	private void OnTreasureItemClick(int _1, int _1)
+	private void OnTreasureItemClick(int p1, int p2)
 	{
-		m_selectTreasureId = _1;
-		GDTribulationSpUtil.SetTreasureRedMap(m_entryId, _1);
+		m_selectTreasureId = p2;
+		GDTribulationSpUtil.SetTreasureRedMap(m_entryId, p2);
 		for (int i = 0; i < m_scroll.content.childCount; i++)
 		{
 			GDTribulationTreasureGroupUIController component = m_scroll.content.GetChild(i).GetComponent<GDTribulationTreasureGroupUIController>();
@@ -239,17 +239,17 @@ public class GDTribulationTreasureListUIController : UIControllerBase
 		}
 		UpdateLeftPanel();
 		UpdateTopSpCostInfo();
-		if (!GDTribulationSpUtil.IsTreasureUnlock(_1) && EventOnTreasureUse != null)
+		if (!GDTribulationSpUtil.IsTreasureUnlock(p2) && EventOnTreasureUse != null)
 		{
-			EventOnTreasureUse(_1);
+			EventOnTreasureUse(p2);
 		}
-		else if (!GDTribulationSpUtil.IsTreasureCareerRight(_1, m_selectCharId))
+		else if (!GDTribulationSpUtil.IsTreasureCareerRight(p2, m_selectCharId))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(15269);
 		}
 	}
 
-	private void OnTreasureUseBtnClick(UIControllerBase _1)
+	private void OnTreasureUseBtnClick(UIControllerBase p1)
 	{
 		if (EventOnTreasureUse != null)
 		{

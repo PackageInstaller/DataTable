@@ -125,19 +125,19 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWeekRechargeSignInfo(ConfigDataWeekRechargeSignInfo _1)
+	public ConfigDataWeekRechargeSignInfo(ConfigDataWeekRechargeSignInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		IsDefaultActive_ = _1.IsDefaultActive_;
-		Rewards1_ = _1.Rewards1_.Clone();
-		Rewards2_ = _1.Rewards2_.Clone();
-		Rewards3_ = _1.Rewards3_.Clone();
-		Rewards4_ = _1.Rewards4_.Clone();
-		Rewards5_ = _1.Rewards5_.Clone();
-		Rewards6_ = _1.Rewards6_.Clone();
-		Rewards7_ = _1.Rewards7_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		IsDefaultActive_ = p1.IsDefaultActive_;
+		Rewards1_ = p1.Rewards1_.Clone();
+		Rewards2_ = p1.Rewards2_.Clone();
+		Rewards3_ = p1.Rewards3_.Clone();
+		Rewards4_ = p1.Rewards4_.Clone();
+		Rewards5_ = p1.Rewards5_.Clone();
+		Rewards6_ = p1.Rewards6_.Clone();
+		Rewards7_ = p1.Rewards7_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -147,59 +147,59 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWeekRechargeSignInfo);
+		return Equals(p1 as ConfigDataWeekRechargeSignInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWeekRechargeSignInfo _1)
+	public bool Equals(ConfigDataWeekRechargeSignInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (IsDefaultActive != _1.IsDefaultActive)
+		if (IsDefaultActive != p1.IsDefaultActive)
 		{
 			return false;
 		}
-		if (!Rewards1_.Equals(_1.Rewards1_))
+		if (!Rewards1_.Equals(p1.Rewards1_))
 		{
 			return false;
 		}
-		if (!Rewards2_.Equals(_1.Rewards2_))
+		if (!Rewards2_.Equals(p1.Rewards2_))
 		{
 			return false;
 		}
-		if (!Rewards3_.Equals(_1.Rewards3_))
+		if (!Rewards3_.Equals(p1.Rewards3_))
 		{
 			return false;
 		}
-		if (!Rewards4_.Equals(_1.Rewards4_))
+		if (!Rewards4_.Equals(p1.Rewards4_))
 		{
 			return false;
 		}
-		if (!Rewards5_.Equals(_1.Rewards5_))
+		if (!Rewards5_.Equals(p1.Rewards5_))
 		{
 			return false;
 		}
-		if (!Rewards6_.Equals(_1.Rewards6_))
+		if (!Rewards6_.Equals(p1.Rewards6_))
 		{
 			return false;
 		}
-		if (!Rewards7_.Equals(_1.Rewards7_))
+		if (!Rewards7_.Equals(p1.Rewards7_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -235,28 +235,28 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (IsDefaultActive)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsDefaultActive);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsDefaultActive);
 		}
-		Rewards1_.WriteTo(_1, _repeated_Rewards1_codec);
-		Rewards2_.WriteTo(_1, _repeated_Rewards2_codec);
-		Rewards3_.WriteTo(_1, _repeated_Rewards3_codec);
-		Rewards4_.WriteTo(_1, _repeated_Rewards4_codec);
-		Rewards5_.WriteTo(_1, _repeated_Rewards5_codec);
-		Rewards6_.WriteTo(_1, _repeated_Rewards6_codec);
-		Rewards7_.WriteTo(_1, _repeated_Rewards7_codec);
+		Rewards1_.WriteTo(p1, _repeated_Rewards1_codec);
+		Rewards2_.WriteTo(p1, _repeated_Rewards2_codec);
+		Rewards3_.WriteTo(p1, _repeated_Rewards3_codec);
+		Rewards4_.WriteTo(p1, _repeated_Rewards4_codec);
+		Rewards5_.WriteTo(p1, _repeated_Rewards5_codec);
+		Rewards6_.WriteTo(p1, _repeated_Rewards6_codec);
+		Rewards7_.WriteTo(p1, _repeated_Rewards7_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -287,24 +287,24 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWeekRechargeSignInfo _1)
+	public void MergeFrom(ConfigDataWeekRechargeSignInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.IsDefaultActive)
+		if (p1.IsDefaultActive)
 		{
-			IsDefaultActive = _1.IsDefaultActive;
+			IsDefaultActive = p1.IsDefaultActive;
 		}
 		if (Rewards1_ == CommonFields.DefaultItemInfos)
 		{
 			Rewards1_ = CommonFields.TempItemInfos;
-			Rewards1_.Add(_1.Rewards1_);
+			Rewards1_.Add(p1.Rewards1_);
 			if (Rewards1_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -316,12 +316,12 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 		}
 		else
 		{
-			Rewards1_.Add(_1.Rewards1_);
+			Rewards1_.Add(p1.Rewards1_);
 		}
 		if (Rewards2_ == CommonFields.DefaultItemInfos)
 		{
 			Rewards2_ = CommonFields.TempItemInfos;
-			Rewards2_.Add(_1.Rewards2_);
+			Rewards2_.Add(p1.Rewards2_);
 			if (Rewards2_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -333,12 +333,12 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 		}
 		else
 		{
-			Rewards2_.Add(_1.Rewards2_);
+			Rewards2_.Add(p1.Rewards2_);
 		}
 		if (Rewards3_ == CommonFields.DefaultItemInfos)
 		{
 			Rewards3_ = CommonFields.TempItemInfos;
-			Rewards3_.Add(_1.Rewards3_);
+			Rewards3_.Add(p1.Rewards3_);
 			if (Rewards3_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -350,12 +350,12 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 		}
 		else
 		{
-			Rewards3_.Add(_1.Rewards3_);
+			Rewards3_.Add(p1.Rewards3_);
 		}
 		if (Rewards4_ == CommonFields.DefaultItemInfos)
 		{
 			Rewards4_ = CommonFields.TempItemInfos;
-			Rewards4_.Add(_1.Rewards4_);
+			Rewards4_.Add(p1.Rewards4_);
 			if (Rewards4_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -367,12 +367,12 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 		}
 		else
 		{
-			Rewards4_.Add(_1.Rewards4_);
+			Rewards4_.Add(p1.Rewards4_);
 		}
 		if (Rewards5_ == CommonFields.DefaultItemInfos)
 		{
 			Rewards5_ = CommonFields.TempItemInfos;
-			Rewards5_.Add(_1.Rewards5_);
+			Rewards5_.Add(p1.Rewards5_);
 			if (Rewards5_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -384,12 +384,12 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 		}
 		else
 		{
-			Rewards5_.Add(_1.Rewards5_);
+			Rewards5_.Add(p1.Rewards5_);
 		}
 		if (Rewards6_ == CommonFields.DefaultItemInfos)
 		{
 			Rewards6_ = CommonFields.TempItemInfos;
-			Rewards6_.Add(_1.Rewards6_);
+			Rewards6_.Add(p1.Rewards6_);
 			if (Rewards6_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -401,12 +401,12 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 		}
 		else
 		{
-			Rewards6_.Add(_1.Rewards6_);
+			Rewards6_.Add(p1.Rewards6_);
 		}
 		if (Rewards7_ == CommonFields.DefaultItemInfos)
 		{
 			Rewards7_ = CommonFields.TempItemInfos;
-			Rewards7_.Add(_1.Rewards7_);
+			Rewards7_.Add(p1.Rewards7_);
 			if (Rewards7_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -418,33 +418,33 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 		}
 		else
 		{
-			Rewards7_.Add(_1.Rewards7_);
+			Rewards7_.Add(p1.Rewards7_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				IsDefaultActive = _1.ReadBool();
+				IsDefaultActive = p1.ReadBool();
 				break;
 			case 34u:
 				if (Rewards1_ == CommonFields.DefaultItemInfos)
 				{
 					Rewards1_ = CommonFields.TempItemInfos;
-					Rewards1_.AddEntriesFrom(_1, _repeated_Rewards1_codec);
+					Rewards1_.AddEntriesFrom(p1, _repeated_Rewards1_codec);
 					if (Rewards1_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -456,14 +456,14 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 				}
 				else
 				{
-					Rewards1_.AddEntriesFrom(_1, _repeated_Rewards1_codec);
+					Rewards1_.AddEntriesFrom(p1, _repeated_Rewards1_codec);
 				}
 				break;
 			case 42u:
 				if (Rewards2_ == CommonFields.DefaultItemInfos)
 				{
 					Rewards2_ = CommonFields.TempItemInfos;
-					Rewards2_.AddEntriesFrom(_1, _repeated_Rewards2_codec);
+					Rewards2_.AddEntriesFrom(p1, _repeated_Rewards2_codec);
 					if (Rewards2_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -475,14 +475,14 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 				}
 				else
 				{
-					Rewards2_.AddEntriesFrom(_1, _repeated_Rewards2_codec);
+					Rewards2_.AddEntriesFrom(p1, _repeated_Rewards2_codec);
 				}
 				break;
 			case 50u:
 				if (Rewards3_ == CommonFields.DefaultItemInfos)
 				{
 					Rewards3_ = CommonFields.TempItemInfos;
-					Rewards3_.AddEntriesFrom(_1, _repeated_Rewards3_codec);
+					Rewards3_.AddEntriesFrom(p1, _repeated_Rewards3_codec);
 					if (Rewards3_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -494,14 +494,14 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 				}
 				else
 				{
-					Rewards3_.AddEntriesFrom(_1, _repeated_Rewards3_codec);
+					Rewards3_.AddEntriesFrom(p1, _repeated_Rewards3_codec);
 				}
 				break;
 			case 58u:
 				if (Rewards4_ == CommonFields.DefaultItemInfos)
 				{
 					Rewards4_ = CommonFields.TempItemInfos;
-					Rewards4_.AddEntriesFrom(_1, _repeated_Rewards4_codec);
+					Rewards4_.AddEntriesFrom(p1, _repeated_Rewards4_codec);
 					if (Rewards4_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -513,14 +513,14 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 				}
 				else
 				{
-					Rewards4_.AddEntriesFrom(_1, _repeated_Rewards4_codec);
+					Rewards4_.AddEntriesFrom(p1, _repeated_Rewards4_codec);
 				}
 				break;
 			case 66u:
 				if (Rewards5_ == CommonFields.DefaultItemInfos)
 				{
 					Rewards5_ = CommonFields.TempItemInfos;
-					Rewards5_.AddEntriesFrom(_1, _repeated_Rewards5_codec);
+					Rewards5_.AddEntriesFrom(p1, _repeated_Rewards5_codec);
 					if (Rewards5_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -532,14 +532,14 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 				}
 				else
 				{
-					Rewards5_.AddEntriesFrom(_1, _repeated_Rewards5_codec);
+					Rewards5_.AddEntriesFrom(p1, _repeated_Rewards5_codec);
 				}
 				break;
 			case 74u:
 				if (Rewards6_ == CommonFields.DefaultItemInfos)
 				{
 					Rewards6_ = CommonFields.TempItemInfos;
-					Rewards6_.AddEntriesFrom(_1, _repeated_Rewards6_codec);
+					Rewards6_.AddEntriesFrom(p1, _repeated_Rewards6_codec);
 					if (Rewards6_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -551,14 +551,14 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 				}
 				else
 				{
-					Rewards6_.AddEntriesFrom(_1, _repeated_Rewards6_codec);
+					Rewards6_.AddEntriesFrom(p1, _repeated_Rewards6_codec);
 				}
 				break;
 			case 82u:
 				if (Rewards7_ == CommonFields.DefaultItemInfos)
 				{
 					Rewards7_ = CommonFields.TempItemInfos;
-					Rewards7_.AddEntriesFrom(_1, _repeated_Rewards7_codec);
+					Rewards7_.AddEntriesFrom(p1, _repeated_Rewards7_codec);
 					if (Rewards7_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -570,7 +570,7 @@ public sealed class ConfigDataWeekRechargeSignInfo : IMessage<ConfigDataWeekRech
 				}
 				else
 				{
-					Rewards7_.AddEntriesFrom(_1, _repeated_Rewards7_codec);
+					Rewards7_.AddEntriesFrom(p1, _repeated_Rewards7_codec);
 				}
 				break;
 			}

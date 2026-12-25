@@ -78,13 +78,13 @@ public sealed class ArenaPlayerInfoGetAck : IMessage<ArenaPlayerInfoGetAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ArenaPlayerInfoGetAck(ArenaPlayerInfoGetAck _1)
+	public ArenaPlayerInfoGetAck(ArenaPlayerInfoGetAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		ArenaPlayerInfo_ = ((_1.ArenaPlayerInfo_ != null) ? _1.ArenaPlayerInfo_.Clone() : null);
-		ServerCreateTime_ = _1.ServerCreateTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		ArenaPlayerInfo_ = ((p1.ArenaPlayerInfo_ != null) ? p1.ArenaPlayerInfo_.Clone() : null);
+		ServerCreateTime_ = p1.ServerCreateTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ArenaPlayerInfoGetAck : IMessage<ArenaPlayerInfoGetAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ArenaPlayerInfoGetAck);
+		return Equals(p1 as ArenaPlayerInfoGetAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ArenaPlayerInfoGetAck _1)
+	public bool Equals(ArenaPlayerInfoGetAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!object.Equals(ArenaPlayerInfo, _1.ArenaPlayerInfo))
+		if (!object.Equals(ArenaPlayerInfo, p1.ArenaPlayerInfo))
 		{
 			return false;
 		}
-		if (ServerCreateTime != _1.ServerCreateTime)
+		if (ServerCreateTime != p1.ServerCreateTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ArenaPlayerInfoGetAck : IMessage<ArenaPlayerInfoGetAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (ArenaPlayerInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(ArenaPlayerInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(ArenaPlayerInfo);
 		}
 		if (ServerCreateTime != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(ServerCreateTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(ServerCreateTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class ArenaPlayerInfoGetAck : IMessage<ArenaPlayerInfoGetAck>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ArenaPlayerInfoGetAck _1)
+	public void MergeFrom(ArenaPlayerInfoGetAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.ArenaPlayerInfo_ != null)
+		if (p1.ArenaPlayerInfo_ != null)
 		{
 			if (ArenaPlayerInfo_ == null)
 			{
 				ArenaPlayerInfo_ = new ProArenaPlayerInfo();
 			}
-			ArenaPlayerInfo.MergeFrom(_1.ArenaPlayerInfo);
+			ArenaPlayerInfo.MergeFrom(p1.ArenaPlayerInfo);
 		}
-		if (_1.ServerCreateTime != 0L)
+		if (p1.ServerCreateTime != 0L)
 		{
-			ServerCreateTime = _1.ServerCreateTime;
+			ServerCreateTime = p1.ServerCreateTime;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
 				if (ArenaPlayerInfo_ == null)
 				{
 					ArenaPlayerInfo_ = new ProArenaPlayerInfo();
 				}
-				_1.ReadMessage(ArenaPlayerInfo_);
+				p1.ReadMessage(ArenaPlayerInfo_);
 				break;
 			case 24u:
-				ServerCreateTime = _1.ReadInt64();
+				ServerCreateTime = p1.ReadInt64();
 				break;
 			}
 		}

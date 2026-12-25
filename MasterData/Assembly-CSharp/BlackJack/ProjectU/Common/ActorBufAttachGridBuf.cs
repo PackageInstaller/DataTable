@@ -4,16 +4,16 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufAttachGridBuf : ActorBufBase, IActorBufWithDir
 {
-	private BattleDir? _0024fH;
+	private BattleDir? _0024FH;
 
-	public ActorBufAttachGridBuf(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAttachGridBuf(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override void _0024IkC(BattleActorChar _1)
+	public override void _0024glC(BattleActorChar p1)
 	{
-		base._0024IkC(_1);
+		base._0024glC(p1);
 		if (!_0024AK())
 		{
 			_0024Zk();
@@ -27,14 +27,14 @@ public class ActorBufAttachGridBuf : ActorBufBase, IActorBufWithDir
 		{
 			return;
 		}
-		IBattleActorEnv battleActorEnv = owner._0024qsC();
+		IBattleActorEnv battleActorEnv = owner._0024OtC();
 		if (battleActorEnv != null)
 		{
-			FightCtx fightCtx = m_owner._0024kgC();
+			FightCtx fightCtx = m_owner._0024ghC();
 			if (fightCtx != null)
 			{
-				int num = _0024aK();
-				battleActorEnv._0024Nfd(num, fightCtx.ActionInitiatorActiveSkill._0024aEA(), m_srcActorChar, m_srcSkill, _0024fH, _0024bK());
+				int p = _0024aK();
+				battleActorEnv._0024Pgd(p, fightCtx.ActionInitiatorActiveSkill._0024EEA(), m_srcActorChar, m_srcSkill, _0024FH, _0024bK());
 			}
 		}
 	}
@@ -62,27 +62,27 @@ public class ActorBufAttachGridBuf : ActorBufBase, IActorBufWithDir
 		return false;
 	}
 
-	public void _0024xkC(BattleDir _1)
+	public void _0024UlC(BattleDir p1)
 	{
 		if (!_0024AK())
 		{
-			DebugUtility._0024rdb("SetBufDir not with dir, id:{0}", _0024wK());
+			DebugUtility._0024WDb("SetBufDir not with dir, id:{0}", _0024wK());
 		}
 		else
 		{
-			_0024fH = _1;
+			_0024FH = p1;
 			_0024Zk();
 		}
 	}
 
-	private BattleDir? _0024XkC()
+	private BattleDir? _0024vlC()
 	{
-		return _0024fH;
+		return _0024FH;
 	}
 
-	BattleDir? IActorBufWithDir._0024IlC()
+	BattleDir? IActorBufWithDir._0024gmC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $XkC
-		return this._0024XkC();
+		//ILSpy generated this explicit interface implementation from .override directive in $vlC
+		return this._0024vlC();
 	}
 }

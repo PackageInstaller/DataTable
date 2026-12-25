@@ -22,15 +22,15 @@ public class AudioPlayBehaviour : PlayableBehaviour
 
 	public string m_soundName;
 
-	public override void OnBehaviourPlay(Playable _1, FrameData _1)
+	public override void OnBehaviourPlay(Playable p1, FrameData p2)
 	{
-		base.OnBehaviourPlay(_1, _1);
+		base.OnBehaviourPlay(p1, p2);
 		eventIsPlaying = false;
 	}
 
-	public override void ProcessFrame(Playable _1, FrameData _1, object _1)
+	public override void ProcessFrame(Playable p1, FrameData p2, object p3)
 	{
-		base.ProcessFrame(_1, _1, _1);
+		base.ProcessFrame(p1, p2, p3);
 		if (!eventIsPlaying)
 		{
 			switch (m_audioType)

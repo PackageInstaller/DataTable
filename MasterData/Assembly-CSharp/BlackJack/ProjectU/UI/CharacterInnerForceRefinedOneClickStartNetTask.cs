@@ -8,10 +8,10 @@ public sealed class CharacterInnerForceRefinedOneClickStartNetTask : NetWorkTask
 
 	public int Count { get; private set; }
 
-	public CharacterInnerForceRefinedOneClickStartNetTask(int _1, int _1)
+	public CharacterInnerForceRefinedOneClickStartNetTask(int p1, int p2)
 	{
-		CharId = _1;
-		Count = _1;
+		CharId = p1;
+		Count = p2;
 		m_autoRetry = false;
 	}
 
@@ -27,9 +27,9 @@ public sealed class CharacterInnerForceRefinedOneClickStartNetTask : NetWorkTask
 		GameStaticVar.playerContext.EventOnInnerForceRefinedOneClickAck -= OnInnerForceRefinedStart;
 	}
 
-	private void OnInnerForceRefinedStart(int _1)
+	private void OnInnerForceRefinedStart(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

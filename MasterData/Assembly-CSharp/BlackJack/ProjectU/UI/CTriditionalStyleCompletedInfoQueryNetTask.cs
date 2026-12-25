@@ -10,10 +10,10 @@ public class CTriditionalStyleCompletedInfoQueryNetTask : NetWorkTaskBase<CTridi
 
 	public CTriditionalStyleCompletedInfo CompletedInfo { get; private set; }
 
-	public CTriditionalStyleCompletedInfoQueryNetTask(string _1, int _1)
+	public CTriditionalStyleCompletedInfoQueryNetTask(string p1, int p2)
 	{
-		m_userId = _1;
-		m_entryId = _1;
+		m_userId = p1;
+		m_entryId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -44,10 +44,10 @@ public class CTriditionalStyleCompletedInfoQueryNetTask : NetWorkTaskBase<CTridi
 		return result;
 	}
 
-	private void OnCTriditionalStyleQueryTopDamageCompletedInfoAck(int _1, CTriditionalStyleCompletedInfo _1)
+	private void OnCTriditionalStyleQueryTopDamageCompletedInfoAck(int p1, CTriditionalStyleCompletedInfo p2)
 	{
-		m_result = _1;
-		CompletedInfo = _1;
+		m_result = p1;
+		CompletedInfo = p2;
 		OnTransactionComplete();
 	}
 }

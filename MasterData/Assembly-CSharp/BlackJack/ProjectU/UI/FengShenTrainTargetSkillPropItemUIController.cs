@@ -30,21 +30,21 @@ public class FengShenTrainTargetSkillPropItemUIController : UIControllerBase
 
 	public FengShenTrainingPropertyType PropertyType => m_propertyType;
 
-	public void InitItem(FengShenTrainingPropertyType _1, bool _1, int _1)
+	public void InitItem(FengShenTrainingPropertyType p1, bool p2, int p3)
 	{
-		m_propertyType = _1;
-		m_isEmpty = _1;
-		m_needPropertyValue = _1;
+		m_propertyType = p1;
+		m_isEmpty = p2;
+		m_needPropertyValue = p3;
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
 		if (m_isEmpty)
 		{
 			m_stateController.SetToUIStateExtra("Empty");
 			return;
 		}
-		m_stateController.SetToUIStateExtra((m_needPropertyValue > _1) ? "Inactivate" : "Activate");
+		m_stateController.SetToUIStateExtra((m_needPropertyValue > p1) ? "Inactivate" : "Activate");
 		switch (m_propertyType)
 		{
 		case FengShenTrainingPropertyType.FengShenTrainingPropertyType_Command:
@@ -64,7 +64,7 @@ public class FengShenTrainTargetSkillPropItemUIController : UIControllerBase
 			break;
 		}
 		m_propNameText.SetTextSafely(FengShenEventUtil.GetPropStringByPropType(m_propertyType));
-		m_propText.SetTextSafely(_1);
+		m_propText.SetTextSafely(p1);
 		m_needPropertyValueText.SetTextSafely(m_needPropertyValue);
 	}
 }

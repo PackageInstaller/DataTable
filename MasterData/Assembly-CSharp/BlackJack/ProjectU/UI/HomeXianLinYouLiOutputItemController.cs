@@ -46,17 +46,17 @@ public class HomeXianLinYouLiOutputItemController : UIControllerBase
 	[AutoBind("./OutPutSpeed/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_outputText;
 
-	public void UpdateInfo(OutputInfo _1)
+	public void UpdateInfo(OutputInfo p1)
 	{
-		m_cityNameText.text = _1.m_cityName;
-		m_cityImage.sprite = _1.m_cityIcon;
-		m_cityLevelText.text = _1.m_cityLevelStr;
-		m_productIcon.sprite = _1.m_productIcon;
-		m_outputText.text = "+" + _1.m_outputEfficiency + "/" + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
+		m_cityNameText.text = p1.m_cityName;
+		m_cityImage.sprite = p1.m_cityIcon;
+		m_cityLevelText.text = p1.m_cityLevelStr;
+		m_productIcon.sprite = p1.m_productIcon;
+		m_outputText.text = "+" + p1.m_outputEfficiency + "/" + ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Hour);
 	}
 
-	public void SetUIState(string _1)
+	public void SetUIState(string p1)
 	{
-		m_arrowUIStateCtrl.SetToUIStateExtra(_1, true);
+		m_arrowUIStateCtrl.SetToUIStateExtra(p1, p2: true);
 	}
 }

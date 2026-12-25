@@ -3,7 +3,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class GrowingFastUITask(string _1) : UITask(_1)
+public sealed class GrowingFastUITask(string p1) : UITask(p1)
 {
 	private GrowingFastUIController m_mainCtrl;
 
@@ -34,8 +34,8 @@ public sealed class GrowingFastUITask(string _1) : UITask(_1)
 
 	public static void StartUITask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(GrowingFastUITask).Name);
-		UIManager.Instance.StartUITask(uIIntentCustom, true);
+		UIIntentCustom p = new UIIntentCustom(typeof(GrowingFastUITask).Name);
+		UIManager.Instance.StartUITask(p, p2: true);
 	}
 
 	protected override void InitAllUIControllers()
@@ -56,7 +56,7 @@ public sealed class GrowingFastUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdateInfoAndShow();
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
 		m_mainCtrl.CloseGrowingFastUI(Stop);
 	}

@@ -25,9 +25,9 @@ public class SouShenPvpStartCancelMatchNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSouShenPvPCancelMatchingAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

@@ -19,9 +19,9 @@ public class ControllerIdHelper
 		ControllerId.ControllerId_DefendPlayer2
 	};
 
-	public static BattleTeamType _0024ceb(ControllerId _1)
+	public static BattleTeamType _0024HEb(ControllerId p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case ControllerId.ControllerId_AttackPlayer0:
 		case ControllerId.ControllerId_AttackPlayer1:
@@ -36,9 +36,9 @@ public class ControllerIdHelper
 		}
 	}
 
-	public static IEnumerable<ControllerId> _0024Ceb(BattleCamp _1)
+	public static IEnumerable<ControllerId> _0024iEb(BattleCamp p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			BattleCamp.Attack => AllAttackCampPlayerControllerIds, 
 			BattleCamp.Defend => AllDefendCampPlayerControllerIds, 
@@ -46,9 +46,9 @@ public class ControllerIdHelper
 		};
 	}
 
-	public static BattleCamp _0024deb(ControllerId _1)
+	public static BattleCamp _0024IEb(ControllerId p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case ControllerId.ControllerId_AttackPlayer0:
 		case ControllerId.ControllerId_AttackPlayer1:

@@ -29,19 +29,19 @@ public class FlowerPoolGroupItemController : UIControllerBase
 
 	public event Action<FlowerPoolGroupItemController> EventOnClick;
 
-	public void ShowView(ConfigDataFlowerPooGroupInfo _1, bool _1)
+	public void ShowView(ConfigDataFlowerPooGroupInfo p1, bool p2)
 	{
-		GroupConf = _1;
-		IsSelect = _1;
-		m_isUnLock = GameStaticVar.gamePlayer._0024aPD(_1.ConditionInfos, out var _);
-		m_text.text = _1.GroupName;
-		m_textGray.text = _1.GroupName;
+		GroupConf = p1;
+		IsSelect = p2;
+		m_isUnLock = GameStaticVar.gamePlayer._0024cQD(p1.ConditionInfos, out var _);
+		m_text.text = p1.GroupName;
+		m_textGray.text = p1.GroupName;
 		UpdateStatus();
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		IsSelect = _1;
+		IsSelect = p1;
 		UpdateStatus();
 	}
 

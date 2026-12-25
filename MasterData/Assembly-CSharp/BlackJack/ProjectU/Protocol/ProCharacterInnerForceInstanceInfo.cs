@@ -72,14 +72,14 @@ public sealed class ProCharacterInnerForceInstanceInfo : IMessage<ProCharacterIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProCharacterInnerForceInstanceInfo(ProCharacterInnerForceInstanceInfo _1)
+	public ProCharacterInnerForceInstanceInfo(ProCharacterInnerForceInstanceInfo p1)
 		: this()
 	{
-		TotalProperties_ = _1.TotalProperties_.Clone();
-		ActiveArcaneSkillIds_ = _1.ActiveArcaneSkillIds_.Clone();
-		PassiveArcaneSkillIds_ = _1.PassiveArcaneSkillIds_.Clone();
-		Point_ = _1.Point_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TotalProperties_ = p1.TotalProperties_.Clone();
+		ActiveArcaneSkillIds_ = p1.ActiveArcaneSkillIds_.Clone();
+		PassiveArcaneSkillIds_ = p1.PassiveArcaneSkillIds_.Clone();
+		Point_ = p1.Point_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -89,39 +89,39 @@ public sealed class ProCharacterInnerForceInstanceInfo : IMessage<ProCharacterIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCharacterInnerForceInstanceInfo);
+		return Equals(p1 as ProCharacterInnerForceInstanceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCharacterInnerForceInstanceInfo _1)
+	public bool Equals(ProCharacterInnerForceInstanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!TotalProperties_.Equals(_1.TotalProperties_))
+		if (!TotalProperties_.Equals(p1.TotalProperties_))
 		{
 			return false;
 		}
-		if (!ActiveArcaneSkillIds_.Equals(_1.ActiveArcaneSkillIds_))
+		if (!ActiveArcaneSkillIds_.Equals(p1.ActiveArcaneSkillIds_))
 		{
 			return false;
 		}
-		if (!PassiveArcaneSkillIds_.Equals(_1.PassiveArcaneSkillIds_))
+		if (!PassiveArcaneSkillIds_.Equals(p1.PassiveArcaneSkillIds_))
 		{
 			return false;
 		}
-		if (Point != _1.Point)
+		if (Point != p1.Point)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -149,19 +149,19 @@ public sealed class ProCharacterInnerForceInstanceInfo : IMessage<ProCharacterIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		TotalProperties_.WriteTo(_1, _repeated_TotalProperties_codec);
-		ActiveArcaneSkillIds_.WriteTo(_1, _repeated_ActiveArcaneSkillIds_codec);
-		PassiveArcaneSkillIds_.WriteTo(_1, _repeated_PassiveArcaneSkillIds_codec);
+		TotalProperties_.WriteTo(p1, _repeated_TotalProperties_codec);
+		ActiveArcaneSkillIds_.WriteTo(p1, _repeated_ActiveArcaneSkillIds_codec);
+		PassiveArcaneSkillIds_.WriteTo(p1, _repeated_PassiveArcaneSkillIds_codec);
 		if (Point != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Point);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Point);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -184,45 +184,45 @@ public sealed class ProCharacterInnerForceInstanceInfo : IMessage<ProCharacterIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCharacterInnerForceInstanceInfo _1)
+	public void MergeFrom(ProCharacterInnerForceInstanceInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			TotalProperties_.Add(_1.TotalProperties_);
-			ActiveArcaneSkillIds_.Add(_1.ActiveArcaneSkillIds_);
-			PassiveArcaneSkillIds_.Add(_1.PassiveArcaneSkillIds_);
-			if (_1.Point != 0)
+			TotalProperties_.Add(p1.TotalProperties_);
+			ActiveArcaneSkillIds_.Add(p1.ActiveArcaneSkillIds_);
+			PassiveArcaneSkillIds_.Add(p1.PassiveArcaneSkillIds_);
+			if (p1.Point != 0)
 			{
-				Point = _1.Point;
+				Point = p1.Point;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				TotalProperties_.AddEntriesFrom(_1, _repeated_TotalProperties_codec);
+				TotalProperties_.AddEntriesFrom(p1, _repeated_TotalProperties_codec);
 				break;
 			case 16u:
 			case 18u:
-				ActiveArcaneSkillIds_.AddEntriesFrom(_1, _repeated_ActiveArcaneSkillIds_codec);
+				ActiveArcaneSkillIds_.AddEntriesFrom(p1, _repeated_ActiveArcaneSkillIds_codec);
 				break;
 			case 24u:
 			case 26u:
-				PassiveArcaneSkillIds_.AddEntriesFrom(_1, _repeated_PassiveArcaneSkillIds_codec);
+				PassiveArcaneSkillIds_.AddEntriesFrom(p1, _repeated_PassiveArcaneSkillIds_codec);
 				break;
 			case 32u:
-				Point = _1.ReadInt32();
+				Point = p1.ReadInt32();
 				break;
 			}
 		}

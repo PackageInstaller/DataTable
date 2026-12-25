@@ -5735,7 +5735,7 @@
     "Image": "Assets/GameProject/RuntimeAssets/UI/UIImage/UnchartedImage01/XunTianJi_ABS/NoTag/shijianji_map_01.png@shijianji_map_01",
     "ImageBefore": "Assets/GameProject/RuntimeAssets/UI/UIImage/UnchartedImage01/XunTianJi_ABS/NoTag/shijianji_map_01a.png@shijianji_map_01a",
     "NameStrKey": "ST:5113",
-    "ScenarioStrKey": "ST:272671"
+    "ScenarioStrKey": "ST:272600"
   },
   {
     "ID": 7602,
@@ -5746,7 +5746,7 @@
     "Image": "Assets/GameProject/RuntimeAssets/UI/UIImage/UnchartedImage01/XunTianJi_ABS/NoTag/shijianji_map_02.png@shijianji_map_02",
     "ImageBefore": "Assets/GameProject/RuntimeAssets/UI/UIImage/UnchartedImage01/XunTianJi_ABS/NoTag/shijianji_map_02a.png@shijianji_map_02a",
     "NameStrKey": "ST:5465",
-    "ScenarioStrKey": "ST:272672"
+    "ScenarioStrKey": "ST:272601"
   },
   {
     "ID": 7603,
@@ -5757,7 +5757,7 @@
     "Image": "Assets/GameProject/RuntimeAssets/UI/UIImage/UnchartedImage01/XunTianJi_ABS/NoTag/shijianji_map_03.png@shijianji_map_03",
     "ImageBefore": "Assets/GameProject/RuntimeAssets/UI/UIImage/UnchartedImage01/XunTianJi_ABS/NoTag/shijianji_map_03a.png@shijianji_map_03a",
     "NameStrKey": "ST:5466",
-    "ScenarioStrKey": "ST:272673"
+    "ScenarioStrKey": "ST:272602"
   },
   {
     "ID": 7604,
@@ -5768,7 +5768,7 @@
     "Image": "Assets/GameProject/RuntimeAssets/UI/UIImage/UnchartedImage01/XunTianJi_ABS/NoTag/shijianji_map_04.png@shijianji_map_04",
     "ImageBefore": "Assets/GameProject/RuntimeAssets/UI/UIImage/UnchartedImage01/XunTianJi_ABS/NoTag/shijianji_map_04a.png@shijianji_map_04a",
     "NameStrKey": "ST:5467",
-    "ScenarioStrKey": "ST:272674"
+    "ScenarioStrKey": "ST:272603"
   },
   {
     "ID": 7605,
@@ -5779,7 +5779,7 @@
     "Image": "Assets/GameProject/RuntimeAssets/UI/UIImage/UnchartedImage01/XunTianJi_ABS/NoTag/shijianji_map_05.png@shijianji_map_05",
     "ImageBefore": "Assets/GameProject/RuntimeAssets/UI/UIImage/UnchartedImage01/XunTianJi_ABS/NoTag/shijianji_map_05a.png@shijianji_map_05a",
     "NameStrKey": "ST:5570",
-    "ScenarioStrKey": "ST:272675"
+    "ScenarioStrKey": "ST:272604"
   },
   {
     "ID": 7606,
@@ -5790,7 +5790,7 @@
     "Image": "Assets/GameProject/RuntimeAssets/UI/UIImage/UnchartedImage01/XunTianJi_ABS/NoTag/shijianji_map_06.png@shijianji_map_06",
     "ImageBefore": "Assets/GameProject/RuntimeAssets/UI/UIImage/UnchartedImage01/XunTianJi_ABS/NoTag/shijianji_map_06a.png@shijianji_map_06a",
     "NameStrKey": "ST:5571",
-    "ScenarioStrKey": "ST:272676"
+    "ScenarioStrKey": "ST:272605"
   },
   {
     "ID": 7607,
@@ -5801,7 +5801,7 @@
     "Image": "Assets/GameProject/RuntimeAssets/UI/UIImage/UnchartedImage01/XunTianJi_ABS/NoTag/shijianji_map_07.png@shijianji_map_07",
     "ImageBefore": "Assets/GameProject/RuntimeAssets/UI/UIImage/UnchartedImage01/XunTianJi_ABS/NoTag/shijianji_map_07a.png@shijianji_map_07a",
     "NameStrKey": "ST:5572",
-    "ScenarioStrKey": "ST:272677"
+    "ScenarioStrKey": "ST:272606"
   },
   {
     "ID": 7701,
@@ -5887,5 +5887,179 @@
     "ImageBefore": "Assets/GameProject/RuntimeAssets/UI/UIImage/UnchartedImage01/MonsterAndGod_ABS/Map_08a.png@Map_08a",
     "NameStrKey": "ST:5573",
     "ScenarioStrKey": "ST:168573"
+  },
+  {
+    "ID": 7801,
+    "DialogSectionId": 78001,
+    "NameStrKey": "ST:92401",
+    "ScenarioStrKey": "ST:276385"
+  },
+  {
+    "ID": 7802,
+    "BattleSectionId": 78002,
+    "PreSection": [
+      7801
+    ],
+    "NameStrKey": "ST:5113",
+    "ScenarioStrKey": "ST:263032"
+  },
+  {
+    "ID": 7803,
+    "BattleSectionId": 78003,
+    "PreSection": [
+      7802
+    ],
+    "NameStrKey": "ST:5465",
+    "ScenarioStrKey": "ST:276385"
+  },
+  {
+    "ID": 7804,
+    "BattleSectionId": 78004,
+    "PreSection": [
+      7803
+    ],
+    "NameStrKey": "ST:5466",
+    "ScenarioStrKey": "ST:276385"
+  },
+  {
+    "ID": 7805,
+    "BattleSectionId": 78005,
+    "PreSection": [
+      7804
+    ],
+    "NameStrKey": "ST:5467",
+    "ScenarioStrKey": "ST:276385"
+  },
+  {
+    "ID": 7806,
+    "BattleSectionId": 78006,
+    "PreSection": [
+      7805
+    ],
+    "NameStrKey": "ST:5570",
+    "ScenarioStrKey": "ST:276385"
+  },
+  {
+    "ID": 7807,
+    "BattleSectionId": 78007,
+    "PreSection": [
+      7806
+    ],
+    "NameStrKey": "ST:5571",
+    "ScenarioStrKey": "ST:276385"
+  },
+  {
+    "ID": 7808,
+    "BattleSectionId": 78008,
+    "PreSection": [
+      7807
+    ],
+    "NameStrKey": "ST:5572",
+    "ScenarioStrKey": "ST:276385"
+  },
+  {
+    "ID": 7809,
+    "BattleSectionId": 78009,
+    "PreSection": [
+      7808
+    ],
+    "NameStrKey": "ST:5573",
+    "ScenarioStrKey": "ST:276385"
+  },
+  {
+    "ID": 7810,
+    "BattleSectionId": 78010,
+    "PreSection": [
+      7809
+    ],
+    "NameStrKey": "ST:5574",
+    "ScenarioStrKey": "ST:263031"
+  },
+  {
+    "ID": 7811,
+    "BattleSectionId": 78011,
+    "PreSection": [
+      7810
+    ],
+    "NameStrKey": "ST:5575",
+    "ScenarioStrKey": "ST:263030"
+  },
+  {
+    "ID": 7812,
+    "BattleSectionId": 78012,
+    "PreSection": [
+      7811
+    ],
+    "NameStrKey": "ST:92478",
+    "ScenarioStrKey": "ST:276385"
+  },
+  {
+    "ID": 7901,
+    "BattleSectionId": 7901,
+    "NameStrKey": "ST:5113"
+  },
+  {
+    "ID": 7902,
+    "BattleSectionId": 7902,
+    "PreSection": [
+      7901
+    ],
+    "NameStrKey": "ST:5465"
+  },
+  {
+    "ID": 7903,
+    "BattleSectionId": 7903,
+    "PreSection": [
+      7902
+    ],
+    "NameStrKey": "ST:5466"
+  },
+  {
+    "ID": 7904,
+    "BattleSectionId": 7904,
+    "PreSection": [
+      7903
+    ],
+    "NameStrKey": "ST:5467"
+  },
+  {
+    "ID": 7905,
+    "BattleSectionId": 7905,
+    "PreSection": [
+      7904
+    ],
+    "NameStrKey": "ST:5570"
+  },
+  {
+    "ID": 7906,
+    "BattleSectionId": 7906,
+    "PreSection": [
+      7905
+    ],
+    "NameStrKey": "ST:5571"
+  },
+  {
+    "ID": 7907,
+    "BattleSectionId": 7907,
+    "PreSection": [
+      7906
+    ],
+    "NameStrKey": "ST:5572"
+  },
+  {
+    "ID": 7908,
+    "BattleSectionId": 7908,
+    "PreSection": [
+      7907
+    ],
+    "NameStrKey": "ST:5573"
+  },
+  {
+    "ID": 7909,
+    "BattleSectionId": 7909,
+    "PreSection": [
+      7908
+    ],
+    "NameStrKey": "ST:5574"
   }
 ]

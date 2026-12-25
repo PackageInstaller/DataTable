@@ -19,9 +19,9 @@ public class CelebrifyStoryNewOriginItem : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		ConfigDataCelebrifyStoryOriginInfo configDataCelebrifyStoryOriginInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryOriginInfo(_1);
+		ConfigDataCelebrifyStoryOriginInfo configDataCelebrifyStoryOriginInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryOriginInfo(p1);
 		m_rarityState.SetToUIStateExtra(UIUtility.GetRarityStateName(configDataCelebrifyStoryOriginInfo.Rarity));
 		originDecs.SetTextSafely(string.Format(StringTableId.StringTableId_CelebrifyStoryUnLockNewOrigin.GetString(), configDataCelebrifyStoryOriginInfo.OriginName));
 	}

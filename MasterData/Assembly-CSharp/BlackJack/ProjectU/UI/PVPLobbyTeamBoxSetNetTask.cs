@@ -10,12 +10,12 @@ public class PVPLobbyTeamBoxSetNetTask : NetWorkTaskBase<PVPLobbyTeamBoxSetNetTa
 
 	private List<int> m_reinforceIds;
 
-	public PVPLobbyTeamBoxSetNetTask(int _1, List<int> _1, List<int> _1)
+	public PVPLobbyTeamBoxSetNetTask(int p1, List<int> p2, List<int> p3)
 	{
 		m_autoRetry = false;
-		m_teamId = _1;
-		m_charIds = _1;
-		m_reinforceIds = _1;
+		m_teamId = p1;
+		m_charIds = p2;
+		m_reinforceIds = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -35,9 +35,9 @@ public class PVPLobbyTeamBoxSetNetTask : NetWorkTaskBase<PVPLobbyTeamBoxSetNetTa
 		m_playerContext.EventOnPVPLobbyTeamBoxSetAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

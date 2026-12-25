@@ -7,32 +7,32 @@ public static class ConfigDataExtensions
 {
 	private static Dictionary<int, ConfigDataCharacterShowInfo> m_skinId2CharacterShowInfo;
 
-	public static int GetAngerSkillIdByAngerSlotIdAndPoint(this IConfigDataLoader _1, int _1, int _1)
+	public static int GetAngerSkillIdByAngerSlotIdAndPoint(this IConfigDataLoader p1, int p2, int p3)
 	{
-		return _1.GetConfigDataSkillAngerSlotInfo(_1).AngerSkillIds.get_Item(_1);
+		return p1.GetConfigDataSkillAngerSlotInfo(p2).AngerSkillIds.get_Item(p3);
 	}
 
-	public static bool CheckSkillIsRange(this IConfigDataLoader _1, int _1)
+	public static bool CheckSkillIsRange(this IConfigDataLoader p1, int p2)
 	{
-		ConfigDataSkillInfo configDataSkillInfo = _1.GetConfigDataSkillInfo(_1);
+		ConfigDataSkillInfo configDataSkillInfo = p1.GetConfigDataSkillInfo(p2);
 		return ConfigDataLoader.Instance.GetConfigDataSkillGroupSet(configDataSkillInfo.SkillGroupSet).SkillGroupList.ContainsForSkillGroup(SkillGroup.SkillGroup_Range);
 	}
 
-	public static bool CheckSkillIsMelee(this IConfigDataLoader _1, int _1)
+	public static bool CheckSkillIsMelee(this IConfigDataLoader p1, int p2)
 	{
-		ConfigDataSkillInfo configDataSkillInfo = _1.GetConfigDataSkillInfo(_1);
+		ConfigDataSkillInfo configDataSkillInfo = p1.GetConfigDataSkillInfo(p2);
 		return ConfigDataLoader.Instance.GetConfigDataSkillGroupSet(configDataSkillInfo.SkillGroupSet).SkillGroupList.ContainsForSkillGroup(SkillGroup.SkillGroup_Melee);
 	}
 
-	public static bool ContainsForSkillGroup(this List<SkillGroup> _1, SkillGroup _1)
+	public static bool ContainsForSkillGroup(this List<SkillGroup> p1, SkillGroup p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		foreach (SkillGroup item in _1)
+		foreach (SkillGroup item in p1)
 		{
-			if (item == _1)
+			if (item == p2)
 			{
 				return true;
 			}
@@ -40,31 +40,31 @@ public static class ConfigDataExtensions
 		return false;
 	}
 
-	public static ConfigDataInnerPowerUnitInfo GetInnerInfo(this IConfigDataLoader _1, int _1, InnerPowerBranch _1, int _1)
+	public static ConfigDataInnerPowerUnitInfo GetInnerInfo(this IConfigDataLoader p1, int p2, InnerPowerBranch p3, int p4)
 	{
-		ConfigDataInnerPowerInfo configDataInnerPowerInfo = _1.GetConfigDataInnerPowerInfo(_1);
-		if (configDataInnerPowerInfo == null || configDataInnerPowerInfo.Branch2Units == null || !configDataInnerPowerInfo.Branch2Units.ContainsKey(_1))
+		ConfigDataInnerPowerInfo configDataInnerPowerInfo = p1.GetConfigDataInnerPowerInfo(p2);
+		if (configDataInnerPowerInfo == null || configDataInnerPowerInfo.Branch2Units == null || !configDataInnerPowerInfo.Branch2Units.ContainsKey(p3))
 		{
 			return null;
 		}
-		List<ConfigDataInnerPowerUnitInfo> list = configDataInnerPowerInfo.Branch2Units.get_Item(_1);
-		if (_1 < 1 || list.Count < _1)
+		List<ConfigDataInnerPowerUnitInfo> list = configDataInnerPowerInfo.Branch2Units.get_Item(p3);
+		if (p4 < 1 || list.Count < p4)
 		{
 			return null;
 		}
-		return list.get_Item(_1 - 1);
+		return list.get_Item(p4 - 1);
 	}
 
-	public static ConfigDataInnerPowerUnitInfo GetInnerInfoByCharLev(this IConfigDataLoader _1, int _1, InnerPowerBranch _1, int _1)
+	public static ConfigDataInnerPowerUnitInfo GetInnerInfoByCharLev(this IConfigDataLoader p1, int p2, InnerPowerBranch p3, int p4)
 	{
-		ConfigDataInnerPowerInfo configDataInnerPowerInfo = _1.GetConfigDataInnerPowerInfo(_1);
-		if (configDataInnerPowerInfo == null || configDataInnerPowerInfo.Branch2Units == null || !configDataInnerPowerInfo.Branch2Units.ContainsKey(_1))
+		ConfigDataInnerPowerInfo configDataInnerPowerInfo = p1.GetConfigDataInnerPowerInfo(p2);
+		if (configDataInnerPowerInfo == null || configDataInnerPowerInfo.Branch2Units == null || !configDataInnerPowerInfo.Branch2Units.ContainsKey(p3))
 		{
 			return null;
 		}
-		foreach (ConfigDataInnerPowerUnitInfo item in configDataInnerPowerInfo.Branch2Units.get_Item(_1))
+		foreach (ConfigDataInnerPowerUnitInfo item in configDataInnerPowerInfo.Branch2Units.get_Item(p3))
 		{
-			if (item.NeedCharLevel == _1)
+			if (item.NeedCharLevel == p4)
 			{
 				return item;
 			}
@@ -72,11 +72,11 @@ public static class ConfigDataExtensions
 		return null;
 	}
 
-	public static ConfigDataSoulRarityInfo GetRarityInfo(this IConfigDataLoader _1, Rarity _1)
+	public static ConfigDataSoulRarityInfo GetRarityInfo(this IConfigDataLoader p1, Rarity p2)
 	{
-		foreach (KeyValuePair<int, ConfigDataSoulRarityInfo> item in _1.GetAllConfigDataSoulRarityInfo())
+		foreach (KeyValuePair<int, ConfigDataSoulRarityInfo> item in p1.GetAllConfigDataSoulRarityInfo())
 		{
-			if (item.Value.Rarity == _1)
+			if (item.Value.Rarity == p2)
 			{
 				return item.Value;
 			}
@@ -84,12 +84,12 @@ public static class ConfigDataExtensions
 		return null;
 	}
 
-	public static int GetSoulReachableLevel(this IConfigDataLoader _1, int _1)
+	public static int GetSoulReachableLevel(this IConfigDataLoader p1, int p2)
 	{
 		int num = 0;
-		foreach (KeyValuePair<int, ConfigDataSoulLevelInfo> item in _1.GetAllConfigDataSoulLevelInfo())
+		foreach (KeyValuePair<int, ConfigDataSoulLevelInfo> item in p1.GetAllConfigDataSoulLevelInfo())
 		{
-			if (item.Value.NeedPlayerLevel <= _1 && item.Key > num)
+			if (item.Value.NeedPlayerLevel <= p2 && item.Key > num)
 			{
 				num = item.Key;
 			}
@@ -97,11 +97,11 @@ public static class ConfigDataExtensions
 		return num;
 	}
 
-	public static ConfigDataSoulTypeInfo GetSoulTypeInfo(this IConfigDataLoader _1, SoulStoneType _1)
+	public static ConfigDataSoulTypeInfo GetSoulTypeInfo(this IConfigDataLoader p1, SoulStoneType p2)
 	{
-		foreach (KeyValuePair<int, ConfigDataSoulTypeInfo> item in _1.GetAllConfigDataSoulTypeInfo())
+		foreach (KeyValuePair<int, ConfigDataSoulTypeInfo> item in p1.GetAllConfigDataSoulTypeInfo())
 		{
-			if (_1 == item.Value.Type)
+			if (p2 == item.Value.Type)
 			{
 				return item.Value;
 			}
@@ -109,20 +109,20 @@ public static class ConfigDataExtensions
 		return null;
 	}
 
-	public static ConfigDataCharacterShowInfo GetCharacterShowInfoByHeadSkinId(this IConfigDataLoader _1, int _1)
+	public static ConfigDataCharacterShowInfo GetCharacterShowInfoByHeadSkinId(this IConfigDataLoader p1, int p2)
 	{
 		if (m_skinId2CharacterShowInfo == null)
 		{
-			Dictionary<int, ConfigDataCharacterShowInfo> allConfigDataCharacterShowInfo = _1.GetAllConfigDataCharacterShowInfo();
+			Dictionary<int, ConfigDataCharacterShowInfo> allConfigDataCharacterShowInfo = p1.GetAllConfigDataCharacterShowInfo();
 			m_skinId2CharacterShowInfo = new Dictionary<int, ConfigDataCharacterShowInfo>(Enumerable.Count(allConfigDataCharacterShowInfo));
 			foreach (KeyValuePair<int, ConfigDataCharacterShowInfo> item in allConfigDataCharacterShowInfo)
 			{
 				m_skinId2CharacterShowInfo.set_Item(item.Value.SkinId, item.Value);
 			}
 		}
-		if (m_skinId2CharacterShowInfo.ContainsKey(_1))
+		if (m_skinId2CharacterShowInfo.ContainsKey(p2))
 		{
-			return m_skinId2CharacterShowInfo.get_Item(_1);
+			return m_skinId2CharacterShowInfo.get_Item(p2);
 		}
 		return null;
 	}
@@ -132,32 +132,32 @@ public static class ConfigDataExtensions
 		m_skinId2CharacterShowInfo = null;
 	}
 
-	public static ItemInfo Copy(this ItemInfo _1)
+	public static ItemInfo Copy(this ItemInfo p1)
 	{
 		return new ItemInfo
 		{
-			ItemType = _1.ItemType,
-			ItemId = _1.ItemId,
-			Count = _1.Count
+			ItemType = p1.ItemType,
+			ItemId = p1.ItemId,
+			Count = p1.Count
 		};
 	}
 
-	public static string ToString(this ItemInfo _1, char _1 = ',')
+	public static string ToString(this ItemInfo p1, char p2 = ',')
 	{
-		return "Type:" + _1.ItemType.ToString() + _1 + "ID:" + _1.ItemId + _1 + "Count:" + _1.Count;
+		return "Type:" + p1.ItemType.ToString() + p2 + "ID:" + p1.ItemId + p2 + "Count:" + p1.Count;
 	}
 
-	public static void InitBufCategorySetMatchCache(this ConfigDataActorBufInfo _1, IEnumerable<KeyValuePair<int, ConfigDataBufCategorySetInfo>> _1)
+	public static void InitBufCategorySetMatchCache(this ConfigDataActorBufInfo p1, IEnumerable<KeyValuePair<int, ConfigDataBufCategorySetInfo>> p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
-			_1.BufCategorySetMatchCache = null;
+			p1.BufCategorySetMatchCache = null;
 			return;
 		}
 		Dictionary<int, bool> dictionary = null;
-		foreach (KeyValuePair<int, ConfigDataBufCategorySetInfo> item in _1)
+		foreach (KeyValuePair<int, ConfigDataBufCategorySetInfo> item in p2)
 		{
-			if (IsMatchBufCategorySet(_1, item.Value))
+			if (IsMatchBufCategorySet(p1, item.Value))
 			{
 				if (dictionary == null)
 				{
@@ -166,28 +166,28 @@ public static class ConfigDataExtensions
 				dictionary.Add(item.Key, value: true);
 			}
 		}
-		_1.BufCategorySetMatchCache = dictionary;
+		p1.BufCategorySetMatchCache = dictionary;
 	}
 
-	public static bool ContainsBufCategorySet(this ConfigDataActorBufInfo _1, int _1, ConfigDataBufCategorySetInfo _1)
+	public static bool ContainsBufCategorySet(this ConfigDataActorBufInfo p1, int p2, ConfigDataBufCategorySetInfo p3)
 	{
-		if (_1 == null)
+		if (p3 == null)
 		{
 			return false;
 		}
 		bool value = default;
-		return (_1.BufCategorySetMatchCache?.TryGetValue(_1, out value) ?? false) & value;
+		return (p1.BufCategorySetMatchCache?.TryGetValue(p2, out value) ?? false) & value;
 	}
 
-	private static bool IsMatchBufCategorySet(ConfigDataActorBufInfo _1, ConfigDataBufCategorySetInfo _1)
+	private static bool IsMatchBufCategorySet(ConfigDataActorBufInfo p1, ConfigDataBufCategorySetInfo p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return false;
 		}
-		foreach (BufCategory category in _1.Categories)
+		foreach (BufCategory category in p1.Categories)
 		{
-			if (_1.Categories.ContainsForBufCategory(category))
+			if (p2.Categories.ContainsForBufCategory(category))
 			{
 				return true;
 			}
@@ -195,15 +195,15 @@ public static class ConfigDataExtensions
 		return false;
 	}
 
-	public static bool IsSubsetOfCategory(this ConfigDataActorBufInfo _1, IEnumerable<BufCategory> _1)
+	public static bool IsSubsetOfCategory(this ConfigDataActorBufInfo p1, IEnumerable<BufCategory> p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return false;
 		}
-		foreach (BufCategory item in _1)
+		foreach (BufCategory item in p2)
 		{
-			if (_1.Categories.ContainsForBufCategory(item))
+			if (p1.Categories.ContainsForBufCategory(item))
 			{
 				return true;
 			}
@@ -211,19 +211,19 @@ public static class ConfigDataExtensions
 		return false;
 	}
 
-	public static bool ContainsForBufCategory(this List<BufCategory> _1, BufCategory _1)
+	public static bool ContainsForBufCategory(this List<BufCategory> p1, BufCategory p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == BufCategory.BufCategory_All)
+		if (p2 == BufCategory.BufCategory_All)
 		{
 			return true;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			if (_1.get_Item(i) == _1)
+			if (p1.get_Item(i) == p2)
 			{
 				return true;
 			}
@@ -231,15 +231,15 @@ public static class ConfigDataExtensions
 		return false;
 	}
 
-	public static bool ContainsForBufFuncType(this List<BufFuncType> _1, BufFuncType _1)
+	public static bool ContainsForBufFuncType(this List<BufFuncType> p1, BufFuncType p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		foreach (BufFuncType item in _1)
+		foreach (BufFuncType item in p1)
 		{
-			if (item == _1)
+			if (item == p2)
 			{
 				return true;
 			}
@@ -247,15 +247,15 @@ public static class ConfigDataExtensions
 		return false;
 	}
 
-	public static bool ContainsForProcessType(this List<ProcessType> _1, ProcessType _1)
+	public static bool ContainsForProcessType(this List<ProcessType> p1, ProcessType p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		foreach (ProcessType item in _1)
+		foreach (ProcessType item in p1)
 		{
-			if (item == _1)
+			if (item == p2)
 			{
 				return true;
 			}
@@ -263,15 +263,15 @@ public static class ConfigDataExtensions
 		return false;
 	}
 
-	public static bool ContainsForCareerType(this List<CareerType> _1, CareerType _1)
+	public static bool ContainsForCareerType(this List<CareerType> p1, CareerType p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		foreach (CareerType item in _1)
+		foreach (CareerType item in p1)
 		{
-			if (item == _1)
+			if (item == p2)
 			{
 				return true;
 			}
@@ -279,15 +279,15 @@ public static class ConfigDataExtensions
 		return false;
 	}
 
-	public static bool ContainsForSkillTargetGridSelectCondType(this List<SkillTargetGridSelectCondType> _1, SkillTargetGridSelectCondType _1)
+	public static bool ContainsForSkillTargetGridSelectCondType(this List<SkillTargetGridSelectCondType> p1, SkillTargetGridSelectCondType p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		foreach (SkillTargetGridSelectCondType item in _1)
+		foreach (SkillTargetGridSelectCondType item in p1)
 		{
-			if (item == _1)
+			if (item == p2)
 			{
 				return true;
 			}
@@ -295,15 +295,15 @@ public static class ConfigDataExtensions
 		return false;
 	}
 
-	public static bool ContainsForSkillFuncType(this List<SkillFuncType> _1, SkillFuncType _1)
+	public static bool ContainsForSkillFuncType(this List<SkillFuncType> p1, SkillFuncType p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		foreach (SkillFuncType item in _1)
+		foreach (SkillFuncType item in p1)
 		{
-			if (item == _1)
+			if (item == p2)
 			{
 				return true;
 			}
@@ -311,15 +311,15 @@ public static class ConfigDataExtensions
 		return false;
 	}
 
-	public static bool ContainsForFightLogicFlag(this List<FightLogicFlag> _1, FightLogicFlag _1)
+	public static bool ContainsForFightLogicFlag(this List<FightLogicFlag> p1, FightLogicFlag p2)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return false;
 		}
-		foreach (FightLogicFlag item in _1)
+		foreach (FightLogicFlag item in p1)
 		{
-			if (item == _1)
+			if (item == p2)
 			{
 				return true;
 			}
@@ -327,11 +327,11 @@ public static class ConfigDataExtensions
 		return false;
 	}
 
-	public static ConfigDataHomeTravelCityLevelInfo GetHomeTravelCityLevelConf(this IConfigDataLoader _1, int _1, int _1)
+	public static ConfigDataHomeTravelCityLevelInfo GetHomeTravelCityLevelConf(this IConfigDataLoader p1, int p2, int p3)
 	{
-		foreach (KeyValuePair<int, ConfigDataHomeTravelCityLevelInfo> item in _1.GetAllConfigDataHomeTravelCityLevelInfo())
+		foreach (KeyValuePair<int, ConfigDataHomeTravelCityLevelInfo> item in p1.GetAllConfigDataHomeTravelCityLevelInfo())
 		{
-			if (item.Value.CityId == _1 && item.Value.Level == _1)
+			if (item.Value.CityId == p2 && item.Value.Level == p3)
 			{
 				return item.Value;
 			}
@@ -339,41 +339,41 @@ public static class ConfigDataExtensions
 		return null;
 	}
 
-	public static void GetCharacterSkinExcludeGroupSkinIds(this IConfigDataLoader _1, ref List<int> _1)
+	public static void GetCharacterSkinExcludeGroupSkinIds(this IConfigDataLoader p1, ref List<int> p2)
 	{
-		foreach (KeyValuePair<int, ConfigDataCharacterGroupSkinInfo> item in _1.GetAllConfigDataCharacterGroupSkinInfo())
+		foreach (KeyValuePair<int, ConfigDataCharacterGroupSkinInfo> item in p1.GetAllConfigDataCharacterGroupSkinInfo())
 		{
-			if (_1.Intersect(item.Value.SKinIds).Count() == item.Value.SKinIds.Count)
+			if (p2.Intersect(item.Value.SKinIds).Count() == item.Value.SKinIds.Count)
 			{
-				_1.Remove(item.Value.SKinIds.First());
+				p2.Remove(item.Value.SKinIds.First());
 			}
 		}
 	}
 
-	public static int GetMainSkinIdInGroup(this IConfigDataLoader _1, int _1)
+	public static int GetMainSkinIdInGroup(this IConfigDataLoader p1, int p2)
 	{
-		foreach (KeyValuePair<int, ConfigDataCharacterGroupSkinInfo> item in _1.GetAllConfigDataCharacterGroupSkinInfo())
+		foreach (KeyValuePair<int, ConfigDataCharacterGroupSkinInfo> item in p1.GetAllConfigDataCharacterGroupSkinInfo())
 		{
-			if (item.Value.SKinIds.Contains(_1))
+			if (item.Value.SKinIds.Contains(p2))
 			{
 				return item.Value.SKinIds.get_Item(0);
 			}
 		}
-		return _1;
+		return p2;
 	}
 
-	public static IList<int> GetStarsToTargetCliqueLevelsWithoutEventLevel(this IConfigDataLoader _1, CliqueChallengeCliqueType _1, CliqueChallengeLevelType _1, int _1)
+	public static IList<int> GetStarsToTargetCliqueLevelsWithoutEventLevel(this IConfigDataLoader p1, CliqueChallengeCliqueType p2, CliqueChallengeLevelType p3, int p4)
 	{
-		CliqueChallengeLevelType trueChallengeMode = _1;
-		if (_1 == CliqueChallengeLevelType.CliqueChallengeLevelType_NormalEvent)
+		CliqueChallengeLevelType trueChallengeMode = p3;
+		if (p3 == CliqueChallengeLevelType.CliqueChallengeLevelType_NormalEvent)
 		{
 			trueChallengeMode = CliqueChallengeLevelType.CliqueChallengeLevelType_NormalBattle;
 		}
-		int targetCliqueLevel = _1.GetConfigDataCliqueChallengeLevelInfo(_1).Level;
+		int targetCliqueLevel = p1.GetConfigDataCliqueChallengeLevelInfo(p4).Level;
 		return ConfigDataLoader.Instance.GetAllConfigDataCliqueChallengeLevelInfo().Where((KeyValuePair<int, ConfigDataCliqueChallengeLevelInfo> keyValuePair2) =>
 		{
 			KeyValuePair<int, ConfigDataCliqueChallengeLevelInfo> keyValuePair = keyValuePair2;
-			if (keyValuePair.Value.CliqueType == _1)
+			if (keyValuePair.Value.CliqueType == p2)
 			{
 				keyValuePair = keyValuePair2;
 				return keyValuePair.Value.LevelType == trueChallengeMode;
@@ -392,16 +392,16 @@ public static class ConfigDataExtensions
 			.ToList();
 	}
 
-	public static int GetCharacterStarMaxLevelByStepId(this IConfigDataLoader _1, int _1)
+	public static int GetCharacterStarMaxLevelByStepId(this IConfigDataLoader p1, int p2)
 	{
-		if (_1.GetConfigDataCharacterStargazingStepInfo(_1) == null)
+		if (p1.GetConfigDataCharacterStargazingStepInfo(p2) == null)
 		{
 			return 0;
 		}
-		return _1.GetAllConfigDataCharacterStargazingLevelInfo().Where((KeyValuePair<int, ConfigDataCharacterStargazingLevelInfo> keyValuePair2) =>
+		return p1.GetAllConfigDataCharacterStargazingLevelInfo().Where((KeyValuePair<int, ConfigDataCharacterStargazingLevelInfo> keyValuePair2) =>
 		{
 			KeyValuePair<int, ConfigDataCharacterStargazingLevelInfo> keyValuePair = keyValuePair2;
-			return keyValuePair.Value.StepId == _1;
+			return keyValuePair.Value.StepId == p2;
 		}).Select((KeyValuePair<int, ConfigDataCharacterStargazingLevelInfo> keyValuePair2) =>
 		{
 			KeyValuePair<int, ConfigDataCharacterStargazingLevelInfo> keyValuePair = keyValuePair2;
@@ -410,17 +410,17 @@ public static class ConfigDataExtensions
 			.Max();
 	}
 
-	public static bool HasDamageFlag(this ConfigDataTearlessGateDamageInfo _1, TearlessGateDamageFlag _1)
+	public static bool HasDamageFlag(this ConfigDataTearlessGateDamageInfo p1, TearlessGateDamageFlag p2)
 	{
-		return ((uint)_1.DamageFlag & (uint)_1) != 0;
+		return ((uint)p1.DamageFlag & (uint)p2) != 0;
 	}
 
-	public static ConfigDataRiftReviewDifficultyInfo GetConfigDataRiftReviewDifficultyInfoByDifficulty(this IConfigDataLoader _1, RiftChapterDifficult _1)
+	public static ConfigDataRiftReviewDifficultyInfo GetConfigDataRiftReviewDifficultyInfoByDifficulty(this IConfigDataLoader p1, RiftChapterDifficult p2)
 	{
-		foreach (KeyValuePair<int, ConfigDataRiftReviewDifficultyInfo> item in _1.GetAllConfigDataRiftReviewDifficultyInfo())
+		foreach (KeyValuePair<int, ConfigDataRiftReviewDifficultyInfo> item in p1.GetAllConfigDataRiftReviewDifficultyInfo())
 		{
 			ConfigDataRiftReviewDifficultyInfo value = item.Value;
-			if (value.Difficulty == _1)
+			if (value.Difficulty == p2)
 			{
 				return value;
 			}
@@ -428,12 +428,12 @@ public static class ConfigDataExtensions
 		return null;
 	}
 
-	public static ConfigDataRiftReviewLevelInfo GetConfigDataRiftReviewLevelInfoByBattleSceneId(this IConfigDataLoader _1, int _1)
+	public static ConfigDataRiftReviewLevelInfo GetConfigDataRiftReviewLevelInfoByBattleSceneId(this IConfigDataLoader p1, int p2)
 	{
-		foreach (KeyValuePair<int, ConfigDataRiftReviewLevelInfo> item in _1.GetAllConfigDataRiftReviewLevelInfo())
+		foreach (KeyValuePair<int, ConfigDataRiftReviewLevelInfo> item in p1.GetAllConfigDataRiftReviewLevelInfo())
 		{
 			ConfigDataRiftReviewLevelInfo value = item.Value;
-			if (value.BattleSceneId == _1)
+			if (value.BattleSceneId == p2)
 			{
 				return value;
 			}
@@ -441,12 +441,12 @@ public static class ConfigDataExtensions
 		return null;
 	}
 
-	public static ConfigDataCTriditionalStyleExtCharsInfo GetCTriditionalStyleExtCharsInfoByGroupAndChar(this IConfigDataLoader _1, int _1, int _1)
+	public static ConfigDataCTriditionalStyleExtCharsInfo GetCTriditionalStyleExtCharsInfoByGroupAndChar(this IConfigDataLoader p1, int p2, int p3)
 	{
-		foreach (KeyValuePair<int, ConfigDataCTriditionalStyleExtCharsInfo> item in _1.GetAllConfigDataCTriditionalStyleExtCharsInfo())
+		foreach (KeyValuePair<int, ConfigDataCTriditionalStyleExtCharsInfo> item in p1.GetAllConfigDataCTriditionalStyleExtCharsInfo())
 		{
 			ConfigDataCTriditionalStyleExtCharsInfo value = item.Value;
-			if (value.GroupId == _1 && value.CharId == _1)
+			if (value.GroupId == p2 && value.CharId == p3)
 			{
 				return value;
 			}

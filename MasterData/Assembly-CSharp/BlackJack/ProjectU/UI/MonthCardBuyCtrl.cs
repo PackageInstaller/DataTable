@@ -65,30 +65,30 @@ public class MonthCardBuyCtrl : UIControllerBase
 		m_btnContinue.onClick.AddListener(OnMonthCardBuy);
 	}
 
-	public void Show(PrivilegeWareItemData _1, MonthCard _1)
+	public void Show(PrivilegeWareItemData p1, MonthCard p2)
 	{
-		ConfigDataMonthCardInfo configDataMonthCardInfo = ConfigDataLoader.Instance.GetConfigDataMonthCardInfo(_1.ItemCfg.GiftParams1);
+		ConfigDataMonthCardInfo configDataMonthCardInfo = ConfigDataLoader.Instance.GetConfigDataMonthCardInfo(p1.ItemCfg.GiftParams1);
 		if (configDataMonthCardInfo == null)
 		{
 			return;
 		}
 		int num = 0;
-		CurrencyType currencyType = CurrencyType.CurrencyType_Crystal;
-		if (_1.ItemCfg.Reward.Count > 0 && _1.ItemCfg.Reward.get_Item(0).ItemType == ItemType.ItemType_Currency)
+		CurrencyType p3 = CurrencyType.CurrencyType_Crystal;
+		if (p1.ItemCfg.Reward.Count > 0 && p1.ItemCfg.Reward.get_Item(0).ItemType == ItemType.ItemType_Currency)
 		{
-			currencyType = (CurrencyType)_1.ItemCfg.Reward.get_Item(0).ItemId;
-			num = _1.ItemCfg.Reward.get_Item(0).Count;
+			p3 = (CurrencyType)p1.ItemCfg.Reward.get_Item(0).ItemId;
+			num = p1.ItemCfg.Reward.get_Item(0).Count;
 		}
-		m_txtItemDes.text = ConfigDataUtils._0024MGb(configDataMonthCardInfo.DescStrKey);
+		m_txtItemDes.text = ConfigDataUtils._0024Shb(configDataMonthCardInfo.DescStrKey);
 		if (num > 0)
 		{
-			m_goGetDiamondGroup.SetActiveSafely(_1: true);
-			if (_1.ItemCfg.Reward.Count > 0)
+			m_goGetDiamondGroup.SetActiveSafely(p2: true);
+			if (p1.ItemCfg.Reward.Count > 0)
 			{
-				ItemInfo itemInfo = _1.ItemCfg.Reward.get_Item(0);
+				ItemInfo itemInfo = p1.ItemCfg.Reward.get_Item(0);
 				m_txtExtraGet.text = itemInfo.Count.ToString();
 			}
-			string text = BagItemHelper._0024kLB(ItemType.ItemType_Currency, (int)currencyType);
+			string text = BagItemHelper._0024SmB(ItemType.ItemType_Currency, (int)p3);
 			if (!string.IsNullOrEmpty(text))
 			{
 				m_imgExtraGet.sprite = AssetUtility.GetSprite(text);
@@ -96,65 +96,65 @@ public class MonthCardBuyCtrl : UIControllerBase
 		}
 		else
 		{
-			m_goGetDiamondGroup.SetActiveSafely(_1: false);
+			m_goGetDiamondGroup.SetActiveSafely(p2: false);
 		}
-		string text2 = "NTD";
-		double price = _1.ItemCfg.Price;
-		bool flag = _1.ItemCfg.Discount > 0.0;
-		bool flag2 = configDataMonthCardInfo.NeedItems != null && configDataMonthCardInfo.NeedItems.Count > 0;
-		if (flag2)
+		string p4 = "NTD";
+		double price = p1.ItemCfg.Price;
+		bool p5 = p1.ItemCfg.Discount > 0.0;
+		bool flag = configDataMonthCardInfo.NeedItems != null && configDataMonthCardInfo.NeedItems.Count > 0;
+		if (flag)
 		{
 			m_buyState.ShowBuyPrice((CurrencyType)configDataMonthCardInfo.NeedItems.get_Item(0).ItemId, configDataMonthCardInfo.NeedItems.get_Item(0).Count);
-			m_discountText.text = _1.ItemCfg.Discount.ToString("0.#");
-			m_discountText2.text = _1.ItemCfg.Discount.ToString("0.#");
+			m_discountText.text = p1.ItemCfg.Discount.ToString("0.#");
+			m_discountText2.text = p1.ItemCfg.Discount.ToString("0.#");
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataMonthCardInfo.NeedItems.get_Item(0).ItemId);
 			m_subscribePriceImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 			m_subscribePriceText.text = configDataMonthCardInfo.NeedItems.get_Item(0).Count.ToString();
 		}
 		else
 		{
-			m_buyState.ShowBuyPrice(CurrencyType.CurrencyType_Unknow, price, text2);
-			m_buyState.CheckShowVoucher(_1.ItemCfg);
+			m_buyState.ShowBuyPrice(CurrencyType.CurrencyType_Unknow, price, p4);
+			m_buyState.CheckShowVoucher(p1.ItemCfg);
 		}
-		m_subscribePriceRoot.SetActiveSafely(_1: false);
-		m_discountRoot.SetActiveSafely(_1: false);
-		m_discountRoot2.SetActiveSafely(_1: false);
+		m_subscribePriceRoot.SetActiveSafely(p2: false);
+		m_discountRoot.SetActiveSafely(p2: false);
+		m_discountRoot2.SetActiveSafely(p2: false);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 != null)
+		if (p2 != null)
 		{
-			if (_1.ExpiredTime >= projectUPlayerContext.GetCurrServerTime())
+			if (p2.ExpiredTime >= projectUPlayerContext.GetCurrServerTime())
 			{
-				if (projectUPlayerContext.GamePlayer._0024mzD(_1.ItemCfg.ID) >= _1.ItemCfg.Count)
+				if (projectUPlayerContext.GamePlayer._0024oae(p1.ItemCfg.ID) >= p1.ItemCfg.Count)
 				{
-					m_btnBuy.SetActiveSafely(_1: false);
-					m_btnContinue.SetActiveSafely(_1: false);
+					m_btnBuy.SetActiveSafely(p2: false);
+					m_btnContinue.SetActiveSafely(p2: false);
 					return;
 				}
-				m_btnBuy.SetActiveSafely(_1: false);
-				m_btnContinue.SetActiveSafely(_1: true);
-				if (flag2)
+				m_btnBuy.SetActiveSafely(p2: false);
+				m_btnContinue.SetActiveSafely(p2: true);
+				if (flag)
 				{
-					m_subscribePriceRoot.SetActiveSafely(_1: true);
-					m_discountRoot.SetActiveSafely(flag);
+					m_subscribePriceRoot.SetActiveSafely(p2: true);
+					m_discountRoot.SetActiveSafely(p5);
 				}
 			}
 			else
 			{
-				m_btnBuy.SetActiveSafely(_1: true);
-				m_btnContinue.SetActiveSafely(_1: false);
-				if (flag2)
+				m_btnBuy.SetActiveSafely(p2: true);
+				m_btnContinue.SetActiveSafely(p2: false);
+				if (flag)
 				{
-					m_discountRoot2.SetActiveSafely(flag);
+					m_discountRoot2.SetActiveSafely(p5);
 				}
 			}
 		}
 		else
 		{
-			m_btnBuy.SetActiveSafely(_1: true);
-			m_btnContinue.SetActiveSafely(_1: false);
-			if (flag2)
+			m_btnBuy.SetActiveSafely(p2: true);
+			m_btnContinue.SetActiveSafely(p2: false);
+			if (flag)
 			{
-				m_discountRoot2.SetActiveSafely(flag);
+				m_discountRoot2.SetActiveSafely(p5);
 			}
 		}
 	}

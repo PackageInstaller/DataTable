@@ -72,14 +72,14 @@ public sealed class ConfigDataTaiWuUnrealSeaClientInfo : IMessage<ConfigDataTaiW
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTaiWuUnrealSeaClientInfo(ConfigDataTaiWuUnrealSeaClientInfo _1)
+	public ConfigDataTaiWuUnrealSeaClientInfo(ConfigDataTaiWuUnrealSeaClientInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MapIds_ = _1.MapIds_.Clone();
-		MapNodePaths_ = _1.MapNodePaths_.Clone();
-		NodeIds_ = _1.NodeIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MapIds_ = p1.MapIds_.Clone();
+		MapNodePaths_ = p1.MapNodePaths_.Clone();
+		NodeIds_ = p1.NodeIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -89,39 +89,39 @@ public sealed class ConfigDataTaiWuUnrealSeaClientInfo : IMessage<ConfigDataTaiW
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTaiWuUnrealSeaClientInfo);
+		return Equals(p1 as ConfigDataTaiWuUnrealSeaClientInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTaiWuUnrealSeaClientInfo _1)
+	public bool Equals(ConfigDataTaiWuUnrealSeaClientInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!MapIds_.Equals(_1.MapIds_))
+		if (!MapIds_.Equals(p1.MapIds_))
 		{
 			return false;
 		}
-		if (!MapNodePaths_.Equals(_1.MapNodePaths_))
+		if (!MapNodePaths_.Equals(p1.MapNodePaths_))
 		{
 			return false;
 		}
-		if (!NodeIds_.Equals(_1.NodeIds_))
+		if (!NodeIds_.Equals(p1.NodeIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -149,19 +149,19 @@ public sealed class ConfigDataTaiWuUnrealSeaClientInfo : IMessage<ConfigDataTaiW
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		MapIds_.WriteTo(_1, _repeated_MapIds_codec);
-		MapNodePaths_.WriteTo(_1, _repeated_MapNodePaths_codec);
-		NodeIds_.WriteTo(_1, _repeated_NodeIds_codec);
+		MapIds_.WriteTo(p1, _repeated_MapIds_codec);
+		MapNodePaths_.WriteTo(p1, _repeated_MapNodePaths_codec);
+		NodeIds_.WriteTo(p1, _repeated_NodeIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -184,20 +184,20 @@ public sealed class ConfigDataTaiWuUnrealSeaClientInfo : IMessage<ConfigDataTaiW
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTaiWuUnrealSeaClientInfo _1)
+	public void MergeFrom(ConfigDataTaiWuUnrealSeaClientInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (MapIds_ == CommonFields.DefaultInts)
 		{
 			MapIds_ = CommonFields.TempInts;
-			MapIds_.Add(_1.MapIds_);
+			MapIds_.Add(p1.MapIds_);
 			if (MapIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -209,12 +209,12 @@ public sealed class ConfigDataTaiWuUnrealSeaClientInfo : IMessage<ConfigDataTaiW
 		}
 		else
 		{
-			MapIds_.Add(_1.MapIds_);
+			MapIds_.Add(p1.MapIds_);
 		}
 		if (MapNodePaths_ == CommonFields.DefaultStrings)
 		{
 			MapNodePaths_ = CommonFields.TempStrings;
-			MapNodePaths_.Add(_1.MapNodePaths_);
+			MapNodePaths_.Add(p1.MapNodePaths_);
 			if (MapNodePaths_.Count != 0)
 			{
 				CommonFields.TempStrings = new RepeatedField<string>();
@@ -226,12 +226,12 @@ public sealed class ConfigDataTaiWuUnrealSeaClientInfo : IMessage<ConfigDataTaiW
 		}
 		else
 		{
-			MapNodePaths_.Add(_1.MapNodePaths_);
+			MapNodePaths_.Add(p1.MapNodePaths_);
 		}
 		if (NodeIds_ == CommonFields.DefaultInts)
 		{
 			NodeIds_ = CommonFields.TempInts;
-			NodeIds_.Add(_1.NodeIds_);
+			NodeIds_.Add(p1.NodeIds_);
 			if (NodeIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -243,31 +243,31 @@ public sealed class ConfigDataTaiWuUnrealSeaClientInfo : IMessage<ConfigDataTaiW
 		}
 		else
 		{
-			NodeIds_.Add(_1.NodeIds_);
+			NodeIds_.Add(p1.NodeIds_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (MapIds_ == CommonFields.DefaultInts)
 				{
 					MapIds_ = CommonFields.TempInts;
-					MapIds_.AddEntriesFrom(_1, _repeated_MapIds_codec);
+					MapIds_.AddEntriesFrom(p1, _repeated_MapIds_codec);
 					if (MapIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -279,14 +279,14 @@ public sealed class ConfigDataTaiWuUnrealSeaClientInfo : IMessage<ConfigDataTaiW
 				}
 				else
 				{
-					MapIds_.AddEntriesFrom(_1, _repeated_MapIds_codec);
+					MapIds_.AddEntriesFrom(p1, _repeated_MapIds_codec);
 				}
 				break;
 			case 34u:
 				if (MapNodePaths_ == CommonFields.DefaultStrings)
 				{
 					MapNodePaths_ = CommonFields.TempStrings;
-					MapNodePaths_.AddEntriesFrom(_1, _repeated_MapNodePaths_codec);
+					MapNodePaths_.AddEntriesFrom(p1, _repeated_MapNodePaths_codec);
 					if (MapNodePaths_.Count != 0)
 					{
 						CommonFields.TempStrings = new RepeatedField<string>();
@@ -298,7 +298,7 @@ public sealed class ConfigDataTaiWuUnrealSeaClientInfo : IMessage<ConfigDataTaiW
 				}
 				else
 				{
-					MapNodePaths_.AddEntriesFrom(_1, _repeated_MapNodePaths_codec);
+					MapNodePaths_.AddEntriesFrom(p1, _repeated_MapNodePaths_codec);
 				}
 				break;
 			case 40u:
@@ -306,7 +306,7 @@ public sealed class ConfigDataTaiWuUnrealSeaClientInfo : IMessage<ConfigDataTaiW
 				if (NodeIds_ == CommonFields.DefaultInts)
 				{
 					NodeIds_ = CommonFields.TempInts;
-					NodeIds_.AddEntriesFrom(_1, _repeated_NodeIds_codec);
+					NodeIds_.AddEntriesFrom(p1, _repeated_NodeIds_codec);
 					if (NodeIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -318,7 +318,7 @@ public sealed class ConfigDataTaiWuUnrealSeaClientInfo : IMessage<ConfigDataTaiW
 				}
 				else
 				{
-					NodeIds_.AddEntriesFrom(_1, _repeated_NodeIds_codec);
+					NodeIds_.AddEntriesFrom(p1, _repeated_NodeIds_codec);
 				}
 				break;
 			}

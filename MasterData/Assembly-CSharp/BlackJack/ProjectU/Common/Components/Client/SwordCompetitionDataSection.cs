@@ -6,13 +6,13 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class SwordCompetitionDataSection : SwordCompetitionDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		SwordCompetitionDataSectionNtf swordCompetitionDataSectionNtf = _1 as SwordCompetitionDataSectionNtf;
+		SwordCompetitionDataSectionNtf swordCompetitionDataSectionNtf = p1 as SwordCompetitionDataSectionNtf;
 		foreach (ProSwordCompetitionChapterInfo chapterInfo in swordCompetitionDataSectionNtf.ChapterInfos)
 		{
-			ChapterInfos.Add(PBTransformer._0024kfB(chapterInfo));
+			ChapterInfos.Add(PBTransformer._0024RFB(chapterInfo));
 		}
 		SelectedChapter = swordCompetitionDataSectionNtf.SelectedChapter;
 	}

@@ -31,5 +31,7 @@ public enum BufTargetFilterTargetType
 	[OriginalName("BufTargetFilterTargetType_IsBehindTarget")]
 	BufTargetFilterTargetType_IsBehindTarget,
 	[OriginalName("BufTargetFilterTargetType_IsInSkillRange")]
-	BufTargetFilterTargetType_IsInSkillRange
+	BufTargetFilterTargetType_IsInSkillRange,
+	[OriginalName("BufTargetFilterTargetType_HasDivineWeaponSkill")]
+	BufTargetFilterTargetType_HasDivineWeaponSkill
 }

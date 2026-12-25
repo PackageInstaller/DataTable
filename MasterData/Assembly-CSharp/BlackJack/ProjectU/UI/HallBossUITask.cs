@@ -10,7 +10,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HallBossUITask(string _1) : UITask(typeof(HallBossUITask).Name)
+public class HallBossUITask(string p1) : UITask(typeof(HallBossUITask).Name)
 {
 	protected HallBossUIController m_mainCtrl;
 
@@ -43,49 +43,49 @@ public class HallBossUITask(string _1) : UITask(typeof(HallBossUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool IsHallBossOpen(bool _1 = false)
+	public static bool IsHallBossOpen(bool p1 = false)
 	{
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SouShenGuildHallBoss, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_SouShenGuildHallBoss, out var _))
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SouShenGuildHallBoss);
 			}
 			return false;
 		}
-		foreach (SouShenBossChallengeInfo item in GameStaticVar.gamePlayer._0024ABD())
+		foreach (SouShenBossChallengeInfo item in GameStaticVar.gamePlayer._0024CCD())
 		{
 			if (item.Unlocked)
 			{
 				return true;
 			}
 		}
-		if (_1)
+		if (p1)
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SouShenGuildHallBoss);
 		}
 		return false;
 	}
 
-	public static void StartUITask(UIIntent _1)
+	public static void StartUITask(UIIntent p1)
 	{
-		if (IsHallBossOpen(_1: true))
+		if (IsHallBossOpen(p1: true))
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HallBossUITask).Name);
-			UIManager.Instance.StartUITask(uIIntentReturnable);
+			UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(HallBossUITask).Name);
+			UIManager.Instance.StartUITask(p2);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -138,7 +138,7 @@ public class HallBossUITask(string _1) : UITask(typeof(HallBossUITask).Name)
 			return;
 		}
 		m_bossChallengeInfoList.Clear();
-		foreach (SouShenBossChallengeInfo item in GameStaticVar.gamePlayer._0024ABD())
+		foreach (SouShenBossChallengeInfo item in GameStaticVar.gamePlayer._0024CCD())
 		{
 			if (item.CanDisplay)
 			{
@@ -157,21 +157,21 @@ public class HallBossUITask(string _1) : UITask(typeof(HallBossUITask).Name)
 		m_mainCtrl.UpdatePanel(m_bossChallengeInfoList, m_bossChallengeId);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("HallBossUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnChallengeButtonClick(UIControllerBase _1)
+	private void OnChallengeButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("HallBossUITask.OnChallengeButtonClick");
 		SouShenBossChallengeStartBattleNetTask souShenBossChallengeStartBattleNetTask = new SouShenBossChallengeStartBattleNetTask(m_bossChallengeId);
@@ -192,30 +192,30 @@ public class HallBossUITask(string _1) : UITask(typeof(HallBossUITask).Name)
 		souShenBossChallengeStartBattleNetTask.Start();
 	}
 
-	private void OnBossTabItemClick(int _1)
+	private void OnBossTabItemClick(int p1)
 	{
 		Debug.Log("HallBossUITask.OnBossTabItemClick");
-		if (_1 != m_bossChallengeId)
+		if (p1 != m_bossChallengeId)
 		{
-			SouShenBossChallengeInfo souShenBossChallengeInfo = m_bossChallengeInfoList.Find((SouShenBossChallengeInfo souShenBossChallengeInfo2) => souShenBossChallengeInfo2.Id == _1);
+			SouShenBossChallengeInfo souShenBossChallengeInfo = m_bossChallengeInfoList.Find((SouShenBossChallengeInfo souShenBossChallengeInfo2) => souShenBossChallengeInfo2.Id == p1);
 			if (souShenBossChallengeInfo != null && souShenBossChallengeInfo.Unlocked)
 			{
-				m_bossChallengeId = _1;
+				m_bossChallengeId = p1;
 				StartUpdatePipeLine();
 			}
 		}
 	}
 
-	private void OnSkillItemClick(CharacterSkillItemUIController _1)
+	private void OnSkillItemClick(CharacterSkillItemUIController p1)
 	{
 		Debug.Log("HallBossUITask.OnSkillItemClick");
-		if (_1.SkillId > 0)
+		if (p1.SkillId > 0)
 		{
-			CommonSkillDescUITask.StartUITask(_1.SkillId, _1.SkillType);
+			CommonSkillDescUITask.StartUITask(p1.SkillId, p1.SkillType);
 		}
 	}
 
-	private void OnTalentItemClick(UIControllerBase _1)
+	private void OnTalentItemClick(UIControllerBase p1)
 	{
 		Debug.Log("HallBossUITask.OnTalentItemClick");
 		ConfigDataSouShenBossChallengeInfo configDataSouShenBossChallengeInfo = ConfigDataLoader.Instance.GetConfigDataSouShenBossChallengeInfo(m_bossChallengeId);
@@ -226,7 +226,7 @@ public class HallBossUITask(string _1) : UITask(typeof(HallBossUITask).Name)
 		}
 	}
 
-	private void OnAchievementButtonClick(UIControllerBase _1)
+	private void OnAchievementButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("HallBossUITask.OnAchievementButtonClick");
 		ConfigDataSouShenBossChallengeInfo configDataSouShenBossChallengeInfo = ConfigDataLoader.Instance.GetConfigDataSouShenBossChallengeInfo(m_bossChallengeId);
@@ -237,8 +237,8 @@ public class HallBossUITask(string _1) : UITask(typeof(HallBossUITask).Name)
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 }

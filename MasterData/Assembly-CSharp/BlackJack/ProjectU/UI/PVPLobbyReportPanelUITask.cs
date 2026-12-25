@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class PVPLobbyReportPanelUITask(string _1) : UITask(typeof(PVPLobbyReportPanelUITask).Name)
+public class PVPLobbyReportPanelUITask(string p1) : UITask(typeof(PVPLobbyReportPanelUITask).Name)
 {
 	private PVPLobbyReportPanelUICtrl m_mainCtrl;
 
@@ -39,8 +39,8 @@ public class PVPLobbyReportPanelUITask(string _1) : UITask(typeof(PVPLobbyReport
 
 	public static PVPLobbyReportPanelUITask StartUITask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(PVPLobbyReportPanelUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom) is PVPLobbyReportPanelUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(PVPLobbyReportPanelUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p) is PVPLobbyReportPanelUITask result))
 		{
 			Debug.LogError("start PVPLobbyReportPanelUITask error! ");
 			return null;
@@ -50,21 +50,21 @@ public class PVPLobbyReportPanelUITask(string _1) : UITask(typeof(PVPLobbyReport
 
 	public static void StopUITask()
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(PVPLobbyReportPanelUITask).Name, _1: false) is PVPLobbyReportPanelUITask pVPLobbyReportPanelUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(PVPLobbyReportPanelUITask).Name, p2: false) is PVPLobbyReportPanelUITask pVPLobbyReportPanelUITask)
 		{
 			pVPLobbyReportPanelUITask.Stop();
 		}
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -77,10 +77,10 @@ public class PVPLobbyReportPanelUITask(string _1) : UITask(typeof(PVPLobbyReport
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnTick()
@@ -130,11 +130,11 @@ public class PVPLobbyReportPanelUITask(string _1) : UITask(typeof(PVPLobbyReport
 			Debug.LogError("PVPLobbyReportPanelUITask UpdateView m_mainCtrl = null");
 			return;
 		}
-		m_reportList = GameStaticVar.gamePlayer._0024uCe();
+		m_reportList = GameStaticVar.gamePlayer._0024Cee();
 		bool flag = m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine;
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true, m_reportList.Count == 0));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true, m_reportList.Count == 0));
 		}
 		m_mainCtrl.UpdateView(m_reportList, flag);
 	}
@@ -143,9 +143,9 @@ public class PVPLobbyReportPanelUITask(string _1) : UITask(typeof(PVPLobbyReport
 	{
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(false, false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});

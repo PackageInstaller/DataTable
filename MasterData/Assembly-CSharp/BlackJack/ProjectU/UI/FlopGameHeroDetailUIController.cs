@@ -93,9 +93,9 @@ public class FlopGameHeroDetailUIController : UIControllerBase
 	[AutoBind("./Enchantment/TitleGroup", AutoBindAttribute.InitState.NotInit, false)]
 	private GameObject m_titleGroup;
 
-	public void ShowView(StaticActor _1)
+	public void ShowView(StaticActor p1)
 	{
-		m_charInfo = _1;
+		m_charInfo = p1;
 		if (m_charInfo == null)
 		{
 			Debug.LogError("In FlopGameHeroDetailUIController,get conf error !!!");
@@ -159,10 +159,10 @@ public class FlopGameHeroDetailUIController : UIControllerBase
 
 	private void UpdateProp()
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_charInfo._0024MIC());
-		m_charInfo._0024EFC();
-		m_charInfo._0024BFC();
-		m_heroNameText.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_charInfo._0024IJC());
+		m_charInfo._0024aGC();
+		m_charInfo._0024xgC();
+		m_heroNameText.text = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
 		PropertiesId[] array = new PropertiesId[6]
 		{
 			PropertiesId.PropertiesId_HpMax_F,
@@ -193,7 +193,7 @@ public class FlopGameHeroDetailUIController : UIControllerBase
 
 	private void UpdateSkillInfo()
 	{
-		int num = m_charInfo._0024YoC();
+		int num = m_charInfo._0024xpC();
 		if (num != 0)
 		{
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(num);
@@ -202,7 +202,7 @@ public class FlopGameHeroDetailUIController : UIControllerBase
 		int num2 = 0;
 		int num3 = 3;
 		m_skillPool.Deactive();
-		foreach (int item in m_charInfo._0024khC())
+		foreach (int item in m_charInfo._0024giC())
 		{
 			if (num2 >= num3)
 			{
@@ -211,7 +211,7 @@ public class FlopGameHeroDetailUIController : UIControllerBase
 			CreateOrGetSkillItemCtrl(num2).ShowSkillItemInfo(item, SkillTypeEnum.PositiveSkill);
 			num2++;
 		}
-		foreach (int item2 in m_charInfo._0024NhC())
+		foreach (int item2 in m_charInfo._0024JiC())
 		{
 			if (num2 >= num3)
 			{
@@ -225,22 +225,22 @@ public class FlopGameHeroDetailUIController : UIControllerBase
 
 	private void UpdateSkillCost()
 	{
-		int num = m_charInfo._0024RhC();
-		int num2 = CalcTotalCostFromSkillList();
-		UIUtility.SetGameObjectChildrenActive(m_costGroup.gameObject, num2);
-		UIUtility.SetGameObjectChildrenActive(m_costBGGroup.gameObject, num);
+		int p = m_charInfo._0024NiC();
+		int p2 = CalcTotalCostFromSkillList();
+		UIUtility.SetGameObjectChildrenActive(m_costGroup.gameObject, p2);
+		UIUtility.SetGameObjectChildrenActive(m_costBGGroup.gameObject, p);
 	}
 
 	private int CalcTotalCostFromSkillList()
 	{
 		int num = 0;
 		StaticActor charInfo = m_charInfo;
-		foreach (int item in charInfo._0024khC())
+		foreach (int item in charInfo._0024giC())
 		{
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(item);
 			num += configDataSkillInfo.SkillPointsCost;
 		}
-		foreach (int item2 in charInfo._0024NhC())
+		foreach (int item2 in charInfo._0024JiC())
 		{
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(item2);
 			num += configDataPassiveSkillInfo.SkillPointsCost;
@@ -248,11 +248,11 @@ public class FlopGameHeroDetailUIController : UIControllerBase
 		return num;
 	}
 
-	private CharacterSkillItemUIController CreateOrGetSkillItemCtrl(int _1)
+	private CharacterSkillItemUIController CreateOrGetSkillItemCtrl(int p1)
 	{
-		bool _2 = false;
-		CharacterSkillItemUIController characterSkillItemUIController = m_skillPool.Allocate(out _2, m_skillGroup.gameObject);
-		if (_2)
+		bool p2 = false;
+		CharacterSkillItemUIController characterSkillItemUIController = m_skillPool.Allocate(out p2, m_skillGroup.gameObject);
+		if (p2)
 		{
 			characterSkillItemUIController.EventOnSkillItemClick += OnSkillItemClick;
 		}
@@ -261,15 +261,15 @@ public class FlopGameHeroDetailUIController : UIControllerBase
 
 	private void UpdateWeaponInfo()
 	{
-		m_weaponLvText.text = m_charInfo._0024QiC().ToString();
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = m_charInfo._0024siC();
+		m_weaponLvText.text = m_charInfo._0024MjC().ToString();
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = m_charInfo._0024ojC();
 		m_weaponImage.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Image);
 		UpdateSoulInfo();
 	}
 
 	private void UpdateEnchantingImg()
 	{
-		IEnumerable<CharacterEquipInfo> enumerable = m_charInfo._0024eLd();
+		IEnumerable<CharacterEquipInfo> enumerable = m_charInfo._0024gMd();
 		int num = 0;
 		int num2 = 0;
 		foreach (CharacterEquipInfo item in enumerable)
@@ -299,36 +299,36 @@ public class FlopGameHeroDetailUIController : UIControllerBase
 		}
 	}
 
-	private FlopHeroDetailsWeaponSlotUIController InitWeaponSlotCtrl(GameObject _1)
+	private FlopHeroDetailsWeaponSlotUIController InitWeaponSlotCtrl(GameObject p1)
 	{
-		FlopHeroDetailsWeaponSlotUIController flopHeroDetailsWeaponSlotUIController = GameObjectUtility.AddControllerToGameObject<FlopHeroDetailsWeaponSlotUIController>(_1);
+		FlopHeroDetailsWeaponSlotUIController flopHeroDetailsWeaponSlotUIController = GameObjectUtility.AddControllerToGameObject<FlopHeroDetailsWeaponSlotUIController>(p1);
 		flopHeroDetailsWeaponSlotUIController.EventOnSoulStoneClick = OnEventWeaponSlotClick;
 		return flopHeroDetailsWeaponSlotUIController;
 	}
 
-	private void OnSkillItemClick(CharacterSkillItemUIController _1, IStaticActor _1)
+	private void OnSkillItemClick(CharacterSkillItemUIController p1, IStaticActor p2)
 	{
-		if (_1.SkillId > 0)
+		if (p1.SkillId > 0)
 		{
-			CommonSkillDescUITask.StartUITask(_1.SkillId, _1.SkillType);
+			CommonSkillDescUITask.StartUITask(p1.SkillId, p1.SkillType);
 		}
 	}
 
-	private void OnEventWeaponSlotClick(FlopHeroDetailsWeaponSlotUIController _1)
+	private void OnEventWeaponSlotClick(FlopHeroDetailsWeaponSlotUIController p1)
 	{
-		if (_1.soulItemInfo != null)
+		if (p1.soulItemInfo != null)
 		{
-			SoulItemInfo obj = _1.soulItemInfo._0024dhd() as SoulItemInfo;
+			SoulItemInfo obj = p1.soulItemInfo._0024fid() as SoulItemInfo;
 			obj.InstanceId = 0L;
-			SoulStoneDesTask.StartTask(obj, _1.gameObject, SoulStoneDesTask.ItemForgeMode.SoulTipRwdMode);
+			SoulStoneDesTask.StartTask(obj, p1.gameObject, SoulStoneDesTask.ItemForgeMode.SoulTipRwdMode);
 		}
 	}
 
-	private void EquiptEchantingCb(CharacterEquipInfo _1)
+	private void EquiptEchantingCb(CharacterEquipInfo p1)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1.ScrollId) != null)
+		if (ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(p1.ScrollId) != null)
 		{
-			EnchantmentTipUITask.StartUITask(_1, EnchantmentTipMode.TipMode, m_titleGroup, null, null, m_charInfo);
+			EnchantmentTipUITask.StartUITask(p1, EnchantmentTipMode.TipMode, m_titleGroup, null, null, m_charInfo);
 		}
 	}
 }

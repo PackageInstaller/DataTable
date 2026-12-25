@@ -6,13 +6,13 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompExploreLevel : BattleCompBase, IBattleCompExploreLevel, IBattleExploreLevel, IBattleCompBase, IBattleEventProcessor
 {
-	private int _0024Ex;
+	private int _0024vx;
 
-	private int _0024fx;
+	private int _0024Vx;
 
-	private int _0024Fx;
+	private int _0024wx;
 
-	private int _0024gx;
+	private int _0024Wx;
 
 	protected BattleCompSelectBuf m_compSceneSelectBuf;
 
@@ -24,113 +24,113 @@ public class BattleCompExploreLevel : BattleCompBase, IBattleCompExploreLevel, I
 
 	protected Fix64 m_expCharCountCoef;
 
-	public BattleCompExploreLevel(IBattleCompOwner _1, ConfigDataCTriditionalStyleEntryInfo _1)
-		: base(_1)
+	public BattleCompExploreLevel(IBattleCompOwner p1, ConfigDataCTriditionalStyleEntryInfo p2)
+		: base(p1)
 	{
-		m_entryConfig = _1;
+		m_entryConfig = p2;
 	}
 
-	public int _0024eEd()
+	public int _0024gFd()
 	{
-		return _0024Ex;
+		return _0024vx;
 	}
 
-	public int _0024EEd()
+	public int _0024GFd()
 	{
-		return _0024fx;
+		return _0024Vx;
 	}
 
-	public int _0024fEd()
+	public int _0024hFd()
 	{
-		return _0024Fx;
+		return _0024wx;
 	}
 
-	public int _0024FEd()
+	public int _0024HFd()
 	{
-		return _0024gx;
+		return _0024Wx;
 	}
 
-	public void _0024gEd(bool _1)
+	public void _0024iFd(bool p1)
 	{
-		_0024gx++;
-		m_owner._0024qCd()._0024IAb(_0024gx, _1);
-		DebugUtility._0024qdb("StartCTriditionalStyleNextWave, wave:{0} isBoss:{1}", _0024gx, _1);
+		_0024Wx++;
+		m_owner._0024sDd()._0024Nbb(_0024Wx, p1);
+		DebugUtility._0024VDb("StartCTriditionalStyleNextWave, wave:{0} isBoss:{1}", _0024Wx, p1);
 	}
 
-	public void _0024KUC(BattleEvent _1)
+	public void _0024lVC(BattleEvent p1)
 	{
-		switch (_1._0024GYA())
+		switch (p1._0024bzA())
 		{
 		case BattleEventType.BattleEventType_OnActorDie:
 		{
-			BattleEventOnActorDie battleEventOnActorDie = _1 as BattleEventOnActorDie;
-			_0024Acb(battleEventOnActorDie);
+			BattleEventOnActorDie p2 = p1 as BattleEventOnActorDie;
+			_0024FCb(p2);
 			break;
 		}
 		case BattleEventType.BattleEventType_OnBattleStart:
-			_0024bcb();
+			_0024gCb();
 			break;
 		}
 	}
 
-	public void _0024oGd(int _1, int _1, BattleActorBase _1, BattleActorBase _1)
+	public void _0024qHd(int p1, int p2, BattleActorBase p3, BattleActorBase p4)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			_0024fx += _1;
-			if (_1 != null)
+			_0024Vx += p1;
+			if (p3 != null)
 			{
-				ConfigDataCTriditionalStyleExploerLevelUpInfo configDataCTriditionalStyleExploerLevelUpInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleExploerLevelUpInfo(_0024Ex + 1);
-				bool flag = _0024fx >= configDataCTriditionalStyleExploerLevelUpInfo.Exp;
-				bool flag2 = true;
-				if (_1 != null)
+				ConfigDataCTriditionalStyleExploerLevelUpInfo configDataCTriditionalStyleExploerLevelUpInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleExploerLevelUpInfo(_0024vx + 1);
+				bool p5 = _0024Vx >= configDataCTriditionalStyleExploerLevelUpInfo.Exp;
+				bool p6 = true;
+				if (p4 != null)
 				{
-					flag2 = !_1._0024HFC() || _1._0024MFC();
+					p6 = !p4._0024dGC() || p4._0024iGC();
 				}
-				m_owner._0024qCd()._0024iAb(_1, _1, flag, _1._0024lFC(), flag2);
-				m_compProcessQueue._0024WDC();
+				m_owner._0024sDd()._0024nbb(p1, p2, p5, p3._0024GGC(), p6);
+				m_compProcessQueue._0024REC();
 			}
-			_0024Ccb();
+			_0024HCb();
 		}
 		else
 		{
-			_0024fx += _1;
-			if (_0024fx < 0)
+			_0024Vx += p1;
+			if (_0024Vx < 0)
 			{
-				_0024fx = 0;
+				_0024Vx = 0;
 			}
 		}
 	}
 
-	private void _0024Acb(BattleEventOnActorDie _1)
+	private void _0024FCb(BattleEventOnActorDie p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		BattleActorChar deadActor = _1.DeadActor;
+		BattleActorChar deadActor = p1.DeadActor;
 		if (deadActor == null)
 		{
 			return;
 		}
-		ConfigDataCTriditionalStyleCharacterExpInfo configDataCTriditionalStyleCharacterExpInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleCharacterExpInfo(deadActor._0024MIC());
+		ConfigDataCTriditionalStyleCharacterExpInfo configDataCTriditionalStyleCharacterExpInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleCharacterExpInfo(deadActor._0024IJC());
 		if (configDataCTriditionalStyleCharacterExpInfo == null)
 		{
-			DebugUtility._0024Qdb("Char:{0} dead, no config in CTriditionalStyleCharacterExpInfo", deadActor._0024MIC());
+			DebugUtility._0024wDb("Char:{0} dead, no config in CTriditionalStyleCharacterExpInfo", deadActor._0024IJC());
 			return;
 		}
 		if (configDataCTriditionalStyleCharacterExpInfo.KillBufGroupList.Count > 0)
 		{
-			m_compSceneSelectBuf._0024pGd(_0024Ex, _1: false, configDataCTriditionalStyleCharacterExpInfo.KillBufGroupList);
+			m_compSceneSelectBuf._0024rHd(_0024vx, p2: false, configDataCTriditionalStyleCharacterExpInfo.KillBufGroupList);
 		}
-		int num = _0024Bcb(configDataCTriditionalStyleCharacterExpInfo.KillScore);
-		_0024Fx += num;
-		_0024oGd(_0024ccb(configDataCTriditionalStyleCharacterExpInfo.KillExp), num, deadActor, _1.AttackActor);
+		int num = _0024GCb(configDataCTriditionalStyleCharacterExpInfo.KillScore);
+		_0024wx += num;
+		_0024qHd(_0024hCb(configDataCTriditionalStyleCharacterExpInfo.KillExp), num, deadActor, p1.AttackActor);
 	}
 
-	private void _0024bcb()
+	private void _0024gCb()
 	{
-		int num = m_owner._0024RCd()._0024uxC(ControllerId.ControllerId_AttackPlayer0) - 1;
+		int num = m_owner._0024TDd()._0024UyC(ControllerId.ControllerId_AttackPlayer0) - 1;
 		if (num >= 0 && num < m_entryConfig.ExpCharCountCoef.Count)
 		{
 			m_expCharCountCoef = new Fix64(m_entryConfig.ExpCharCountCoef.get_Item(num));
@@ -141,65 +141,65 @@ public class BattleCompExploreLevel : BattleCompBase, IBattleCompExploreLevel, I
 		}
 	}
 
-	private int _0024Bcb(int _1)
+	private int _0024GCb(int p1)
 	{
-		ConfigDataCTriditionalStyleExploerLevelUpInfo configDataCTriditionalStyleExploerLevelUpInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleExploerLevelUpInfo(_0024Ex + 1);
+		ConfigDataCTriditionalStyleExploerLevelUpInfo configDataCTriditionalStyleExploerLevelUpInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleExploerLevelUpInfo(_0024vx + 1);
 		if (configDataCTriditionalStyleExploerLevelUpInfo != null && configDataCTriditionalStyleExploerLevelUpInfo.ExtraKillScorePercent > 0)
 		{
-			Fix64 fix = new Fix64(_1) * new Fix64(configDataCTriditionalStyleExploerLevelUpInfo.ExtraKillScorePercent) / Formula.Fix64_100;
-			_1 += (int)(long)fix;
+			Fix64 fix = new Fix64(p1) * new Fix64(configDataCTriditionalStyleExploerLevelUpInfo.ExtraKillScorePercent) / Formula.Fix64_100;
+			p1 += (int)(long)fix;
 		}
-		ConfigDataCTriditionalStyleWaveInfo configDataCTriditionalStyleWaveInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleWaveInfo(_0024gx);
+		ConfigDataCTriditionalStyleWaveInfo configDataCTriditionalStyleWaveInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleWaveInfo(_0024Wx);
 		if (configDataCTriditionalStyleWaveInfo != null && configDataCTriditionalStyleWaveInfo.ExtraKillScorePercent > 0)
 		{
-			Fix64 fix2 = new Fix64(_1) * new Fix64(configDataCTriditionalStyleWaveInfo.ExtraKillScorePercent) / Formula.Fix64_100;
-			_1 += (int)(long)fix2;
+			Fix64 fix2 = new Fix64(p1) * new Fix64(configDataCTriditionalStyleWaveInfo.ExtraKillScorePercent) / Formula.Fix64_100;
+			p1 += (int)(long)fix2;
 		}
-		return _1;
+		return p1;
 	}
 
-	private int _0024ccb(int _1)
+	private int _0024hCb(int p1)
 	{
-		ConfigDataCTriditionalStyleWaveInfo configDataCTriditionalStyleWaveInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleWaveInfo(_0024gx);
+		ConfigDataCTriditionalStyleWaveInfo configDataCTriditionalStyleWaveInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleWaveInfo(_0024Wx);
 		if (configDataCTriditionalStyleWaveInfo != null && configDataCTriditionalStyleWaveInfo.ExtraExpPercent > 0)
 		{
-			Fix64 fix = new Fix64(_1) * new Fix64(configDataCTriditionalStyleWaveInfo.ExtraExpPercent) / Formula.Fix64_100;
-			_1 += (int)(long)fix;
+			Fix64 fix = new Fix64(p1) * new Fix64(configDataCTriditionalStyleWaveInfo.ExtraExpPercent) / Formula.Fix64_100;
+			p1 += (int)(long)fix;
 		}
 		if (m_expCharCountCoef != Formula.Fix64_100)
 		{
-			_1 = (int)(long)(new Fix64(_1) * m_expCharCountCoef / Formula.Fix64_100);
+			p1 = (int)(long)(new Fix64(p1) * m_expCharCountCoef / Formula.Fix64_100);
 		}
-		return _1;
+		return p1;
 	}
 
-	private bool _0024Ccb()
+	private bool _0024HCb()
 	{
 		bool result = false;
 		while (true)
 		{
-			ConfigDataCTriditionalStyleExploerLevelUpInfo configDataCTriditionalStyleExploerLevelUpInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleExploerLevelUpInfo(_0024Ex + 1);
-			if (_0024fx < configDataCTriditionalStyleExploerLevelUpInfo.Exp)
+			ConfigDataCTriditionalStyleExploerLevelUpInfo configDataCTriditionalStyleExploerLevelUpInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleExploerLevelUpInfo(_0024vx + 1);
+			if (_0024Vx < configDataCTriditionalStyleExploerLevelUpInfo.Exp)
 			{
 				break;
 			}
-			_0024fx -= configDataCTriditionalStyleExploerLevelUpInfo.Exp;
-			_0024Ex++;
-			m_compSceneSelectBuf._0024pGd(_0024Ex, true);
+			_0024Vx -= configDataCTriditionalStyleExploerLevelUpInfo.Exp;
+			_0024vx++;
+			m_compSceneSelectBuf._0024rHd(_0024vx, p2: true);
 			result = true;
 		}
 		return result;
 	}
 
-	public override bool _0024iUC()
+	public override bool _0024IVC()
 	{
-		if (!base._0024iUC())
+		if (!base._0024IVC())
 		{
 			return false;
 		}
-		m_compReferee = m_owner._0024UCd();
-		m_compProcessQueue = m_owner._0024qCd();
-		m_compSceneSelectBuf = m_owner._0024Fdd() as BattleCompSelectBuf;
+		m_compReferee = m_owner._0024WDd();
+		m_compProcessQueue = m_owner._0024sDd();
+		m_compSceneSelectBuf = m_owner._0024Hed() as BattleCompSelectBuf;
 		if (m_compSceneSelectBuf == null)
 		{
 			return false;

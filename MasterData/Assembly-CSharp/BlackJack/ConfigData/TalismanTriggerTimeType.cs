@@ -21,5 +21,7 @@ public enum TalismanTriggerTimeType
 	[OriginalName("TalismanTriggerTimeType_BeforeAddDamageRate")]
 	TalismanTriggerTimeType_BeforeAddDamageRate,
 	[OriginalName("TalismanTriggerTimeType_CastSkillCount")]
-	TalismanTriggerTimeType_CastSkillCount
+	TalismanTriggerTimeType_CastSkillCount,
+	[OriginalName("TalismanTriggerTimeType_SingleActionEnd")]
+	TalismanTriggerTimeType_SingleActionEnd
 }

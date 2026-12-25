@@ -106,16 +106,16 @@ public sealed class ProCelebrityStoryEntryInfo : IMessage<ProCelebrityStoryEntry
 	}
 
 	[DebuggerNonUserCode]
-	public ProCelebrityStoryEntryInfo(ProCelebrityStoryEntryInfo _1)
+	public ProCelebrityStoryEntryInfo(ProCelebrityStoryEntryInfo p1)
 		: this()
 	{
-		UnlockOriginIds_ = _1.UnlockOriginIds_.Clone();
-		EndingTimes_ = _1.EndingTimes_.Clone();
-		GameTimes_ = _1.GameTimes_;
-		HisHighScore_ = _1.HisHighScore_.Clone();
-		EntryId_ = _1.EntryId_;
-		CurGameInfo_ = ((_1.CurGameInfo_ != null) ? _1.CurGameInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UnlockOriginIds_ = p1.UnlockOriginIds_.Clone();
+		EndingTimes_ = p1.EndingTimes_.Clone();
+		GameTimes_ = p1.GameTimes_;
+		HisHighScore_ = p1.HisHighScore_.Clone();
+		EntryId_ = p1.EntryId_;
+		CurGameInfo_ = ((p1.CurGameInfo_ != null) ? p1.CurGameInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -125,47 +125,47 @@ public sealed class ProCelebrityStoryEntryInfo : IMessage<ProCelebrityStoryEntry
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCelebrityStoryEntryInfo);
+		return Equals(p1 as ProCelebrityStoryEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCelebrityStoryEntryInfo _1)
+	public bool Equals(ProCelebrityStoryEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!UnlockOriginIds_.Equals(_1.UnlockOriginIds_))
+		if (!UnlockOriginIds_.Equals(p1.UnlockOriginIds_))
 		{
 			return false;
 		}
-		if (!EndingTimes.Equals(_1.EndingTimes))
+		if (!EndingTimes.Equals(p1.EndingTimes))
 		{
 			return false;
 		}
-		if (GameTimes != _1.GameTimes)
+		if (GameTimes != p1.GameTimes)
 		{
 			return false;
 		}
-		if (!HisHighScore.Equals(_1.HisHighScore))
+		if (!HisHighScore.Equals(p1.HisHighScore))
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (!object.Equals(CurGameInfo, _1.CurGameInfo))
+		if (!object.Equals(CurGameInfo, p1.CurGameInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -201,29 +201,29 @@ public sealed class ProCelebrityStoryEntryInfo : IMessage<ProCelebrityStoryEntry
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		UnlockOriginIds_.WriteTo(_1, _repeated_UnlockOriginIds_codec);
-		EndingTimes_.WriteTo(_1, _map_EndingTimes_codec);
+		UnlockOriginIds_.WriteTo(p1, _repeated_UnlockOriginIds_codec);
+		EndingTimes_.WriteTo(p1, _map_EndingTimes_codec);
 		if (GameTimes != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GameTimes);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GameTimes);
 		}
-		HisHighScore_.WriteTo(_1, _map_HisHighScore_codec);
+		HisHighScore_.WriteTo(p1, _map_HisHighScore_codec);
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(EntryId);
 		}
 		if (CurGameInfo_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(CurGameInfo);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(CurGameInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -254,67 +254,67 @@ public sealed class ProCelebrityStoryEntryInfo : IMessage<ProCelebrityStoryEntry
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCelebrityStoryEntryInfo _1)
+	public void MergeFrom(ProCelebrityStoryEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		UnlockOriginIds_.Add(_1.UnlockOriginIds_);
-		EndingTimes_.Add(_1.EndingTimes_);
-		if (_1.GameTimes != 0)
+		UnlockOriginIds_.Add(p1.UnlockOriginIds_);
+		EndingTimes_.Add(p1.EndingTimes_);
+		if (p1.GameTimes != 0)
 		{
-			GameTimes = _1.GameTimes;
+			GameTimes = p1.GameTimes;
 		}
-		HisHighScore_.Add(_1.HisHighScore_);
-		if (_1.EntryId != 0)
+		HisHighScore_.Add(p1.HisHighScore_);
+		if (p1.EntryId != 0)
 		{
-			EntryId = _1.EntryId;
+			EntryId = p1.EntryId;
 		}
-		if (_1.CurGameInfo_ != null)
+		if (p1.CurGameInfo_ != null)
 		{
 			if (CurGameInfo_ == null)
 			{
 				CurGameInfo_ = new ProCelebrityStoryGameInfo();
 			}
-			CurGameInfo.MergeFrom(_1.CurGameInfo);
+			CurGameInfo.MergeFrom(p1.CurGameInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
 			case 10u:
-				UnlockOriginIds_.AddEntriesFrom(_1, _repeated_UnlockOriginIds_codec);
+				UnlockOriginIds_.AddEntriesFrom(p1, _repeated_UnlockOriginIds_codec);
 				break;
 			case 18u:
-				EndingTimes_.AddEntriesFrom(_1, _map_EndingTimes_codec);
+				EndingTimes_.AddEntriesFrom(p1, _map_EndingTimes_codec);
 				break;
 			case 24u:
-				GameTimes = _1.ReadInt32();
+				GameTimes = p1.ReadInt32();
 				break;
 			case 34u:
-				HisHighScore_.AddEntriesFrom(_1, _map_HisHighScore_codec);
+				HisHighScore_.AddEntriesFrom(p1, _map_HisHighScore_codec);
 				break;
 			case 40u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 50u:
 				if (CurGameInfo_ == null)
 				{
 					CurGameInfo_ = new ProCelebrityStoryGameInfo();
 				}
-				_1.ReadMessage(CurGameInfo_);
+				p1.ReadMessage(CurGameInfo_);
 				break;
 			}
 		}

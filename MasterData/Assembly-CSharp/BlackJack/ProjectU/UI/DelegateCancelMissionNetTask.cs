@@ -8,9 +8,9 @@ public class DelegateCancelMissionNetTask : ProjectUNetWorkTansactionTask
 
 	protected override bool needHandleErrorCode => false;
 
-	public DelegateCancelMissionNetTask(int _1)
+	public DelegateCancelMissionNetTask(int p1)
 	{
-		m_missionId = _1;
+		m_missionId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -41,9 +41,9 @@ public class DelegateCancelMissionNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnCancelDelegateMissionAck(int _1)
+	private void OnCancelDelegateMissionAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

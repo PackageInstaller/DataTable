@@ -30,12 +30,12 @@ public class ActivityCampCharacterUITask : UITaskBase
 
 	public static ActivityCampCharacterUITask Start()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(ActivityCampCharacterUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentCustom) as ActivityCampCharacterUITask;
+		UIIntentCustom p = new UIIntentCustom(typeof(ActivityCampCharacterUITask).Name);
+		return UIManager.Instance.StartUITask(p) as ActivityCampCharacterUITask;
 	}
 
-	public ActivityCampCharacterUITask(string _1)
-		: base(_1)
+	public ActivityCampCharacterUITask(string p1)
+		: base(p1)
 	{
 	}
 
@@ -50,21 +50,21 @@ public class ActivityCampCharacterUITask : UITaskBase
 		m_chrHudPopMsgList.Clear();
 	}
 
-	public void ShowCharacterHud(ActivityCampCharacter _1)
+	public void ShowCharacterHud(ActivityCampCharacter p1)
 	{
-		if (!(_1.ChrObj == null))
+		if (!(p1.ChrObj == null))
 		{
 			ActivityCampCharacterHud activityCampCharacterHud = GameObjectUtility.AddControllerToGameObject<ActivityCampCharacterHud>(m_hudObjPool.GetObjectFromPool("HudPool"));
-			activityCampCharacterHud.ShowChr(_1);
+			activityCampCharacterHud.ShowChr(p1);
 			activityCampCharacterHud.transform.SetParent(MainLayer.transform);
 			m_chrHudList.Add(activityCampCharacterHud);
 			if (activityCampCharacterHud.HasShowPopMsg)
 			{
 				m_chrHudPopMsgList.Add(activityCampCharacterHud);
 			}
-			if (!_1.GetShowCharObj.gameObject.activeSelf)
+			if (!p1.GetShowCharObj.gameObject.activeSelf)
 			{
-				activityCampCharacterHud.SetActiveSafely(_1: false);
+				activityCampCharacterHud.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -81,21 +81,21 @@ public class ActivityCampCharacterUITask : UITaskBase
 		}
 	}
 
-	public bool ShowOrHideLayer(bool _1, SceneLayerBase _1 = null)
+	public bool ShowOrHideLayer(bool p1, SceneLayerBase p2 = null)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
-			_1 = MainLayer;
+			p2 = MainLayer;
 		}
-		if (!_1)
+		if (!p1)
 		{
-			if (_1 != null && _1.State == SceneLayerBase.LayerState.InStack)
+			if (p2 != null && p2.State == SceneLayerBase.LayerState.InStack)
 			{
 				SceneManager.Instance.PopLayer(MainLayer);
 				return true;
 			}
 		}
-		else if (_1 != null && _1.State != SceneLayerBase.LayerState.InStack)
+		else if (p2 != null && p2.State != SceneLayerBase.LayerState.InStack)
 		{
 			SceneManager.Instance.PushLayer(MainLayer);
 			return true;
@@ -103,16 +103,16 @@ public class ActivityCampCharacterUITask : UITaskBase
 		return false;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -175,11 +175,11 @@ public class ActivityCampCharacterUITask : UITaskBase
 		base.ClearAllContextAndRes();
 	}
 
-	public void ShowInteractPopMsg(ActivityCampCharacter _1)
+	public void ShowInteractPopMsg(ActivityCampCharacter p1)
 	{
 		foreach (ActivityCampCharacterHud chrHudPopMsg in m_chrHudPopMsgList)
 		{
-			if (chrHudPopMsg.Owner == _1)
+			if (chrHudPopMsg.Owner == p1)
 			{
 				chrHudPopMsg.ShowInteractPopMsg();
 			}
@@ -226,7 +226,7 @@ public class ActivityCampCharacterUITask : UITaskBase
 		}
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
 	}
 
@@ -238,9 +238,9 @@ public class ActivityCampCharacterUITask : UITaskBase
 	{
 		m_layerArray = new SceneLayerBase[1];
 		m_currPipeLineCtx.m_layerLoadedInPipe = true;
-		SceneManager.Instance.CreateLayer(typeof(UISceneLayer), "ActivityCampHudRoot", null, (SceneLayerBase sceneLayerBase) =>
+		SceneManager.Instance.CreateLayer(typeof(UISceneLayer), "ActivityCampHudRoot", null, (SceneLayerBase p1) =>
 		{
-			m_layerArray[0] = sceneLayerBase;
+			m_layerArray[0] = p1;
 			OnLoadStaticResCompleted();
 		});
 	}

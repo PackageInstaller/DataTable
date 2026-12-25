@@ -47,39 +47,39 @@ public class BotGameBetRankUIController : UIControllerBase
 		m_spendWealthRankCtrl.EventOnPlayerStrongCharClick += OnUIItemStrongCharBtnClick;
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
-		BotGameSeasonRedisInfo botGameSeasonRedisInfo = GameStaticVar.gamePlayer._0024VkD();
+		BotGameSeasonRedisInfo botGameSeasonRedisInfo = GameStaticVar.gamePlayer._0024XlD();
 		m_jackportText.SetTextSafely(botGameSeasonRedisInfo?.TotalBotPoints ?? 0);
 	}
 
-	public void UpdateBringWealthRank(RankingListInfo _1, Dictionary<string, int> _1)
+	public void UpdateBringWealthRank(RankingListInfo p1, Dictionary<string, int> p2)
 	{
-		m_tabStateCtrl.SetToUIStateExtra("1", false, false);
-		m_bringWealthTabButton.SetIsOn(_1: true);
-		m_spendWealthTabButton.SetIsOn(_1: false);
-		m_bringWealthRankCtrl.UpdatePanel(_1, _1);
+		m_tabStateCtrl.SetToUIStateExtra("1", p2: false, p3: false);
+		m_bringWealthTabButton.SetIsOn(p1: true);
+		m_spendWealthTabButton.SetIsOn(p1: false);
+		m_bringWealthRankCtrl.UpdatePanel(p1, p2);
 	}
 
-	public void UpdateSpendWealthRank(RankingListInfo _1)
+	public void UpdateSpendWealthRank(RankingListInfo p1)
 	{
-		m_tabStateCtrl.SetToUIStateExtra("2", false, false);
-		m_bringWealthTabButton.SetIsOn(_1: false);
-		m_spendWealthTabButton.SetIsOn(_1: true);
-		BotGameSeasonStage botGameSeasonStage = GameStaticVar.gamePlayer._0024UkD()._0024tfb(GameStaticVar.gamePlayer._0024NTd());
-		m_spendWealthRankCtrl.UpdatePanel(_1, botGameSeasonStage >= BotGameSeasonStage.RewardStage);
+		m_tabStateCtrl.SetToUIStateExtra("2", p2: false, p3: false);
+		m_bringWealthTabButton.SetIsOn(p1: false);
+		m_spendWealthTabButton.SetIsOn(p1: true);
+		BotGameSeasonStage botGameSeasonStage = GameStaticVar.gamePlayer._0024WlD()._0024zFb(GameStaticVar.gamePlayer._0024PUd());
+		m_spendWealthRankCtrl.UpdatePanel(p1, botGameSeasonStage >= BotGameSeasonStage.RewardStage);
 	}
 
-	protected void OnUIItemStrongCharBtnClick(UserSummary _1)
+	protected void OnUIItemStrongCharBtnClick(UserSummary p1)
 	{
 		if (EventOnPlayerStrongCharClick != null)
 		{
-			EventOnPlayerStrongCharClick(_1);
+			EventOnPlayerStrongCharClick(p1);
 		}
 	}
 }

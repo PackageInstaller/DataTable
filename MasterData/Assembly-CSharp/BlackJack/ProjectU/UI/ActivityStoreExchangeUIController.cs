@@ -84,20 +84,20 @@ public sealed class ActivityStoreExchangeUIController : UIControllerBase
 
 	public event Action<ActivityItemExchangeItemUIController> EventOnExchange;
 
-	public UIProcess CreateShowPanelState(bool _1 = true)
+	public UIProcess CreateShowPanelState(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ExchangeStore _1)
+	public void UpdateView(ExchangeStore p1)
 	{
-		m_curStoreInfo = _1;
+		m_curStoreInfo = p1;
 		int activityID = m_curStoreInfo.Conf.ActivityID;
 		ConfActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(activityID);
-		if (!string.IsNullOrEmpty(_1.Conf.ShowStoreName))
+		if (!string.IsNullOrEmpty(p1.Conf.ShowStoreName))
 		{
-			m_storeTitle.SetTextSafely(_1.Conf.ShowStoreName);
+			m_storeTitle.SetTextSafely(p1.Conf.ShowStoreName);
 		}
 		UpdateSweepBtn();
 		UpdateList();
@@ -113,50 +113,50 @@ public sealed class ActivityStoreExchangeUIController : UIControllerBase
 		if (ConfActivityInfo != null && ConfActivityInfo.ActivityType == OperationalActivityType.OperationalActivityType_BotGame && ConfActivityInfo.OperationalActivityParms.Count > 0)
 		{
 			int p = ConfActivityInfo.OperationalActivityParms.get_Item(0).P1;
-			if (DateTime.TryParse(ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(p).StartExchangeTime, out var result) && GameStaticVar.gamePlayer._0024NTd() < result)
+			if (DateTime.TryParse(ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(p).StartExchangeTime, out var result) && GameStaticVar.gamePlayer._0024PUd() < result)
 			{
 				m_preCanBuyCheck = false;
 			}
 		}
 		m_exchangeStoreItems.Clear();
-		m_exchangeStoreItems.AddRange(m_curStoreInfo._0024vhb().ToList());
+		m_exchangeStoreItems.AddRange(m_curStoreInfo._0024bib().ToList());
 		m_exchangeStoreItems.Sort(ListItemCompare);
 		foreach (ExchangeStoreItem exchangeStoreItem in m_exchangeStoreItems)
 		{
-			bool  = false;
-			ActivityItemExchangeItemUIController activityItemExchangeItemUIController = m_itemPool.Allocate(out );
-			if ()
+			bool p2 = false;
+			ActivityItemExchangeItemUIController activityItemExchangeItemUIController = m_itemPool.Allocate(out p2);
+			if (p2)
 			{
 				activityItemExchangeItemUIController.EventOnExchange += OnItemClick;
 			}
-			activityItemExchangeItemUIController.ShowItem(exchangeStoreItem, (StoreId)m_curStoreInfo._0024Uhb(), BotGameCanBuyCheck);
+			activityItemExchangeItemUIController.ShowItem(exchangeStoreItem, (StoreId)m_curStoreInfo._0024Aib(), BotGameCanBuyCheck);
 		}
 	}
 
-	private bool BotGameCanBuyCheck(ExchangeStoreItem _1, int _1, out string _1)
+	private bool BotGameCanBuyCheck(ExchangeStoreItem p1, int p2, out string p3)
 	{
-		_1 = string.Empty;
+		p3 = string.Empty;
 		if (!m_preCanBuyCheck)
 		{
-			_1 = StringTableId.StringTableId_BotGameStoreNotOpenTip.GetString();
+			p3 = StringTableId.StringTableId_BotGameStoreNotOpenTip.GetString();
 			return false;
 		}
 		return true;
 	}
 
-	private int ListItemCompare(ExchangeStoreItem _1, ExchangeStoreItem _1)
+	private int ListItemCompare(ExchangeStoreItem p1, ExchangeStoreItem p2)
 	{
-		int _2 = 0;
-		int num = ((GameStaticVar.gamePlayer._0024uiD() >= _1._0024Hhb().PlayerBuyMinLevel) ? 1 : 0);
-		int num2 = ((GameStaticVar.gamePlayer._0024uiD() >= _1._0024Hhb().PlayerBuyMinLevel) ? 1 : 0) - num;
-		int num3 = _1._0024ohb() - _1._0024ohb();
-		int num4 = _1._0024hhb();
-		int num5 = _1._0024hhb();
-		int num6 = (_1._0024Lhb() ? 1 : 0);
-		int num7 = (_1._0024Lhb() ? 1 : 0);
+		int p3 = 0;
+		int num = ((GameStaticVar.gamePlayer._0024wjD() >= p1._0024NHb().PlayerBuyMinLevel) ? 1 : 0);
+		int num2 = ((GameStaticVar.gamePlayer._0024wjD() >= p2._0024NHb().PlayerBuyMinLevel) ? 1 : 0) - num;
+		int num3 = p1._0024uHb() - p2._0024uHb();
+		int num4 = p1._0024nHb();
+		int num5 = p2._0024nHb();
+		int num6 = (p1._0024RHb() ? 1 : 0);
+		int num7 = (p2._0024RHb() ? 1 : 0);
 		int num8 = num6 - num7;
-		int num9 = ((m_preCanBuyCheck && GameStaticVar.gamePlayer._0024SsD(m_curStoreInfo._0024Uhb(), _1._0024hhb(), 1, out _1, out _2)) ? 1 : 0);
-		int num10 = ((m_preCanBuyCheck && GameStaticVar.gamePlayer._0024SsD(m_curStoreInfo._0024Uhb(), _1._0024hhb(), 1, out _1, out _2)) ? 1 : 0) - num9;
+		int num9 = ((m_preCanBuyCheck && GameStaticVar.gamePlayer._0024UtD(m_curStoreInfo._0024Aib(), p1._0024nHb(), 1, out p1, out p3)) ? 1 : 0);
+		int num10 = ((m_preCanBuyCheck && GameStaticVar.gamePlayer._0024UtD(m_curStoreInfo._0024Aib(), p2._0024nHb(), 1, out p2, out p3)) ? 1 : 0) - num9;
 		int result = num4 - num5;
 		if (num8 != 0)
 		{
@@ -179,12 +179,12 @@ public sealed class ActivityStoreExchangeUIController : UIControllerBase
 
 	private void ShowCurrencyItem()
 	{
-		List<int>  = new List<int>();
-		GetCurrencyItem(ref );
-		m_currencyCtrl.RefreshItems();
+		List<int> p = new List<int>();
+		GetCurrencyItem(ref p);
+		m_currencyCtrl.RefreshItems(p);
 	}
 
-	private void GetCurrencyItem(ref List<int> _1)
+	private void GetCurrencyItem(ref List<int> p1)
 	{
 		if (m_curStoreInfo.Conf == null)
 		{
@@ -192,7 +192,7 @@ public sealed class ActivityStoreExchangeUIController : UIControllerBase
 		}
 		foreach (ExchangeItemInfo item in m_curStoreInfo.Conf.ItemCurrencyShow)
 		{
-			_1.Add(item.ItemId);
+			p1.Add(item.ItemId);
 		}
 	}
 
@@ -210,30 +210,30 @@ public sealed class ActivityStoreExchangeUIController : UIControllerBase
 		{
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(ConfActivityInfo.ID);
 			m_timeGroup.SetActiveSafely(!OperateActivityUIUtil.IsPastActivity(ConfActivityInfo.ID));
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
-			m_txtActivityTime.text = activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024sIe().ToString(text);
-			DateTime dateTime = activityInfo._0024RIe();
-			if (activityInfo._0024QIe().OperationalActivityParms.Count > 0)
+			string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+			m_txtActivityTime.text = activityInfo._0024Gke().ToString(text) + "-" + activityInfo._0024hke().ToString(text);
+			DateTime dateTime = activityInfo._0024Gke();
+			if (activityInfo._0024Fke().OperationalActivityParms.Count > 0)
 			{
-				int p = activityInfo._0024QIe().OperationalActivityParms.get_Item(0).P1;
+				int p = activityInfo._0024Fke().OperationalActivityParms.get_Item(0).P1;
 				if (DateTime.TryParse(ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(p).StartExchangeTime, out var result))
 				{
 					dateTime = result;
 				}
 			}
-			m_txtActivityStoreTime.text = dateTime.ToString(text) + "-" + activityInfo._0024SIe().ToString(text);
+			m_txtActivityStoreTime.text = dateTime.ToString(text) + "-" + activityInfo._0024Hke().ToString(text);
 		}
 		else if (ConfActivityInfo != null && OperateActivityUIUtil.GetActivityInfo(ConfActivityInfo.ID) != null)
 		{
 			ILBOperationalActivityBase activityInfo2 = OperateActivityUIUtil.GetActivityInfo(ConfActivityInfo.ID);
 			m_timeGroup.SetActiveSafely(!OperateActivityUIUtil.IsPastActivity(ConfActivityInfo.ID));
-			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
-			m_txtActivityTime.text = activityInfo2._0024RIe().ToString(text2) + "-" + activityInfo2._0024sIe().ToString(text2);
-			m_txtActivityStoreTime.text = activityInfo2._0024RIe().ToString(text2) + "-" + activityInfo2._0024SIe().ToString(text2);
+			string text2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+			m_txtActivityTime.text = activityInfo2._0024Gke().ToString(text2) + "-" + activityInfo2._0024hke().ToString(text2);
+			m_txtActivityStoreTime.text = activityInfo2._0024Gke().ToString(text2) + "-" + activityInfo2._0024Hke().ToString(text2);
 		}
 		else
 		{
-			m_timeGroup.SetActiveSafely(_1: false);
+			m_timeGroup.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -246,8 +246,8 @@ public sealed class ActivityStoreExchangeUIController : UIControllerBase
 			m_energy.SetActiveSafely(flag);
 			if (flag)
 			{
-				CurrencyItemUIController currencyItemUIController = GameObjectUtility.AddControllerToGameObject<CurrencyItemUIController>(m_energy.gameObject);
-				m_currencyCtrl.ResetEnergy(currencyItemUIController);
+				CurrencyItemUIController p = GameObjectUtility.AddControllerToGameObject<CurrencyItemUIController>(m_energy.gameObject);
+				m_currencyCtrl.ResetEnergy(p);
 			}
 		}
 	}
@@ -256,36 +256,36 @@ public sealed class ActivityStoreExchangeUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_itemPool.Setup(m_item1.gameObject, m_content);
-		m_item1.SetActiveSafely(_1: false);
+		m_item1.SetActiveSafely(p2: false);
 		m_currencyCtrl = GameObjectUtility.AddControllerToGameObject<CommonCurrencyItemsUIController>(m_currencyGroup.gameObject);
 		m_currencyCtrl.Init(4, null);
 		m_heroWrap.Init(m_staticHeroWrap);
 	}
 
-	public void CreateeGeer(Animator _1, ScrollRect _1)
+	public void CreateeGeer(Animator p1, ScrollRect p2)
 	{
-		m_grigtweenAnimator = _1;
-		m_contentscrollrc = _1;
+		m_grigtweenAnimator = p1;
+		m_contentscrollrc = p2;
 		if (m_contentscrollrc != null)
 		{
 			m_contentscrollrc.onValueChanged.AddListener(OnScroll);
 		}
-		EnableWheel(false);
+		EnableWheel(p1: false);
 	}
 
-	public void OnScroll(Vector2 _1)
+	public void OnScroll(Vector2 p1)
 	{
-		EnableWheel(_1: true, m_contentscrollrc.velocity.y);
+		EnableWheel(p1: true, m_contentscrollrc.velocity.y);
 		m_fgrigTimeScroll = 0.2f;
 	}
 
-	public void EnableWheel(bool _1, float _1 = 0f)
+	public void EnableWheel(bool p1, float p2 = 0f)
 	{
 		if (m_grigtweenAnimator == null)
 		{
 			return;
 		}
-		if (!_1)
+		if (!p1)
 		{
 			m_grigtweenAnimator.StopPlayback();
 			m_grigtweenAnimator.enabled = false;
@@ -296,7 +296,7 @@ public sealed class ActivityStoreExchangeUIController : UIControllerBase
 		}
 		m_grigtweenAnimator.enabled = true;
 		m_grigtweenAnimator.StartPlayback();
-		float num = Mathf.Clamp(_1 / 800f, -3f, 3f);
+		float num = Mathf.Clamp(p2 / 800f, -3f, 3f);
 		m_grigtweenAnimator.speed = num;
 		if ((double)Mathf.Abs(num) < 0.1)
 		{
@@ -325,16 +325,16 @@ public sealed class ActivityStoreExchangeUIController : UIControllerBase
 			m_fgrigTimeScroll -= Time.deltaTime;
 			if (m_fgrigTimeScroll < 0f)
 			{
-				EnableWheel(false);
+				EnableWheel(p1: false);
 			}
 		}
 	}
 
-	private void OnItemClick(ActivityItemExchangeItemUIController _1)
+	private void OnItemClick(ActivityItemExchangeItemUIController p1)
 	{
 		if (EventOnExchange != null)
 		{
-			EventOnExchange(_1);
+			EventOnExchange(p1);
 		}
 	}
 }

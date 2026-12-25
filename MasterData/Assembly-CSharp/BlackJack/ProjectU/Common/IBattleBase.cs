@@ -4,27 +4,27 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleBase : IBattleBasicCtx, IBattleFormationSetupBase, IBattleFightBase, IBattleActorContainer, IBattleController, IBattleAssist, IBattleTeamVote, IBattleBanPick, IBattleStat, IBattleSouShenCardGroup, IBattlePlayerEnv, IBattleFaBao, IBattleStore, IBattleMoralPoint, IBattleExploreLevel, IBattleSelectBuf
 {
-	bool _0024ACd(BattleInitInfo _1);
+	bool _0024CDd(BattleInitInfo p1);
 
-	void _0024eCd();
+	void _0024gDd();
 
-	void _0024FCd(uint _1);
+	void _0024HDd(uint p1);
 
-	BattleResultStatInfo _0024gCd();
+	BattleResultStatInfo _0024iDd();
 
-	BattleTrace _0024GCd();
+	BattleTrace _0024IDd();
 
-	void _0024hCd();
+	void _0024jDd();
 
-	string _0024HCd();
+	string _0024JDd();
 
-	bool _0024iCd();
+	bool _0024kDd();
 
-	bool _0024ICd();
+	bool _0024KDd();
 
-	Dictionary<int, int> _0024ued();
+	Dictionary<int, int> _0024wfd();
 
-	Dictionary<int, int> _0024Ued();
+	Dictionary<int, int> _0024Wfd();
 
-	int _0024Ved();
+	int _0024Xfd();
 }

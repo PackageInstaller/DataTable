@@ -7,12 +7,12 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class TearlessGateDataSection : TearlessGateDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		TearlessGateDataSectionNtf tearlessGateDataSectionNtf = _1 as TearlessGateDataSectionNtf;
-		_0024Kcb((ushort)tearlessGateDataSectionNtf.Version, (ushort)tearlessGateDataSectionNtf.Version);
-		GameInfo = PBTransformer._0024BFB(tearlessGateDataSectionNtf.GameInfo);
+		TearlessGateDataSectionNtf tearlessGateDataSectionNtf = p1 as TearlessGateDataSectionNtf;
+		_0024PCb((ushort)tearlessGateDataSectionNtf.Version, (ushort)tearlessGateDataSectionNtf.Version);
+		GameInfo = PBTransformer._0024jgB(tearlessGateDataSectionNtf.GameInfo);
 		WeeklyCompleteTimes = tearlessGateDataSectionNtf.WeeklyCompleteTimes;
 		WeeklyRewardIdxSet = new HashSet<int>(tearlessGateDataSectionNtf.WeeklyRewardIdxSet);
 		foreach (KeyValuePair<int, int> item in tearlessGateDataSectionNtf.FacultyLevelDict)
@@ -24,7 +24,7 @@ public sealed class TearlessGateDataSection : TearlessGateDataSectionBase, IClie
 		m_handbookReceivedSerieses.AddRange(tearlessGateDataSectionNtf.HandbookReceivedSerieses);
 		foreach (KeyValuePair<int, ProInt32List> handbookReceivedChapter in tearlessGateDataSectionNtf.HandbookReceivedChapters)
 		{
-			m_handbookReceivedChapters.Add(handbookReceivedChapter.Key, PBTransformer._0024rYb(handbookReceivedChapter.Value));
+			m_handbookReceivedChapters.Add(handbookReceivedChapter.Key, PBTransformer._0024Yzb(handbookReceivedChapter.Value));
 		}
 	}
 

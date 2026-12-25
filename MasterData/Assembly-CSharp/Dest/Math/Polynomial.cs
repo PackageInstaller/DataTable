@@ -21,21 +21,21 @@ public class Polynomial
 		}
 	}
 
-	public double this[int _1]
+	public double this[int p1]
 	{
 		get
 		{
-			return _coeffs[_1];
+			return _coeffs[p1];
 		}
 		set
 		{
-			_coeffs[_1] = value;
+			_coeffs[p1] = value;
 		}
 	}
 
-	public Polynomial(int _1)
+	public Polynomial(int p1)
 	{
-		Degree = _1;
+		Degree = p1;
 	}
 
 	public Polynomial DeepCopy()
@@ -78,11 +78,11 @@ public class Polynomial
 		return polynomial;
 	}
 
-	public void Compress(double _1 = 1E-05)
+	public void Compress(double p1 = 1E-05)
 	{
 		int num = _degree;
 		int num2 = num;
-		while (num2 >= 0 && System.Math.Abs(_coeffs[num2]) <= _1)
+		while (num2 >= 0 && System.Math.Abs(_coeffs[num2]) <= p1)
 		{
 			num--;
 			num2--;
@@ -99,12 +99,12 @@ public class Polynomial
 		}
 	}
 
-	public double Eval(double _1)
+	public double Eval(double p1)
 	{
 		double num = _coeffs[_degree];
 		for (int num2 = _degree - 1; num2 >= 0; num2--)
 		{
-			num *= _1;
+			num *= p1;
 			num += _coeffs[num2];
 		}
 		return num;

@@ -202,7 +202,7 @@ public sealed class ConfigDataAbysslChallengeHalfPartInfo : IMessage<ConfigDataA
 		}
 	}
 
-	public string FirstHalfBufDesc => ConfigDataUtils._0024MGb(FirstHalfBufDescStrKey);
+	public string FirstHalfBufDesc => ConfigDataUtils._0024Shb(FirstHalfBufDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataAbysslChallengeHalfPartInfo()
@@ -210,21 +210,21 @@ public sealed class ConfigDataAbysslChallengeHalfPartInfo : IMessage<ConfigDataA
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAbysslChallengeHalfPartInfo(ConfigDataAbysslChallengeHalfPartInfo _1)
+	public ConfigDataAbysslChallengeHalfPartInfo(ConfigDataAbysslChallengeHalfPartInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		IsFirstHalf_ = _1.IsFirstHalf_;
-		FirstHalfBattleGroupId_ = _1.FirstHalfBattleGroupId_;
-		FirstHalfRandomEffectGroupId_ = _1.FirstHalfRandomEffectGroupId_;
-		FirstHalfPassDropId_ = _1.FirstHalfPassDropId_;
-		SecondHalfBattleIds_ = _1.SecondHalfBattleIds_.Clone();
-		SecondHalfFormationMax_ = _1.SecondHalfFormationMax_;
-		SecondHalfSignNum_ = _1.SecondHalfSignNum_;
-		SecondHalfCarrerNum_ = _1.SecondHalfCarrerNum_;
-		SecondHalfPosEffectId_ = _1.SecondHalfPosEffectId_;
-		FirstHalfBufDescStrKey_ = _1.FirstHalfBufDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		IsFirstHalf_ = p1.IsFirstHalf_;
+		FirstHalfBattleGroupId_ = p1.FirstHalfBattleGroupId_;
+		FirstHalfRandomEffectGroupId_ = p1.FirstHalfRandomEffectGroupId_;
+		FirstHalfPassDropId_ = p1.FirstHalfPassDropId_;
+		SecondHalfBattleIds_ = p1.SecondHalfBattleIds_.Clone();
+		SecondHalfFormationMax_ = p1.SecondHalfFormationMax_;
+		SecondHalfSignNum_ = p1.SecondHalfSignNum_;
+		SecondHalfCarrerNum_ = p1.SecondHalfCarrerNum_;
+		SecondHalfPosEffectId_ = p1.SecondHalfPosEffectId_;
+		FirstHalfBufDescStrKey_ = p1.FirstHalfBufDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -234,67 +234,67 @@ public sealed class ConfigDataAbysslChallengeHalfPartInfo : IMessage<ConfigDataA
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAbysslChallengeHalfPartInfo);
+		return Equals(p1 as ConfigDataAbysslChallengeHalfPartInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAbysslChallengeHalfPartInfo _1)
+	public bool Equals(ConfigDataAbysslChallengeHalfPartInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (IsFirstHalf != _1.IsFirstHalf)
+		if (IsFirstHalf != p1.IsFirstHalf)
 		{
 			return false;
 		}
-		if (FirstHalfBattleGroupId != _1.FirstHalfBattleGroupId)
+		if (FirstHalfBattleGroupId != p1.FirstHalfBattleGroupId)
 		{
 			return false;
 		}
-		if (FirstHalfRandomEffectGroupId != _1.FirstHalfRandomEffectGroupId)
+		if (FirstHalfRandomEffectGroupId != p1.FirstHalfRandomEffectGroupId)
 		{
 			return false;
 		}
-		if (FirstHalfPassDropId != _1.FirstHalfPassDropId)
+		if (FirstHalfPassDropId != p1.FirstHalfPassDropId)
 		{
 			return false;
 		}
-		if (!SecondHalfBattleIds_.Equals(_1.SecondHalfBattleIds_))
+		if (!SecondHalfBattleIds_.Equals(p1.SecondHalfBattleIds_))
 		{
 			return false;
 		}
-		if (SecondHalfFormationMax != _1.SecondHalfFormationMax)
+		if (SecondHalfFormationMax != p1.SecondHalfFormationMax)
 		{
 			return false;
 		}
-		if (SecondHalfSignNum != _1.SecondHalfSignNum)
+		if (SecondHalfSignNum != p1.SecondHalfSignNum)
 		{
 			return false;
 		}
-		if (SecondHalfCarrerNum != _1.SecondHalfCarrerNum)
+		if (SecondHalfCarrerNum != p1.SecondHalfCarrerNum)
 		{
 			return false;
 		}
-		if (SecondHalfPosEffectId != _1.SecondHalfPosEffectId)
+		if (SecondHalfPosEffectId != p1.SecondHalfPosEffectId)
 		{
 			return false;
 		}
-		if (FirstHalfBufDescStrKey != _1.FirstHalfBufDescStrKey)
+		if (FirstHalfBufDescStrKey != p1.FirstHalfBufDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -356,62 +356,62 @@ public sealed class ConfigDataAbysslChallengeHalfPartInfo : IMessage<ConfigDataA
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (IsFirstHalf)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsFirstHalf);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsFirstHalf);
 		}
 		if (FirstHalfBattleGroupId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(FirstHalfBattleGroupId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(FirstHalfBattleGroupId);
 		}
 		if (FirstHalfRandomEffectGroupId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(FirstHalfRandomEffectGroupId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(FirstHalfRandomEffectGroupId);
 		}
 		if (FirstHalfPassDropId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(FirstHalfPassDropId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(FirstHalfPassDropId);
 		}
-		SecondHalfBattleIds_.WriteTo(_1, _repeated_SecondHalfBattleIds_codec);
+		SecondHalfBattleIds_.WriteTo(p1, _repeated_SecondHalfBattleIds_codec);
 		if (SecondHalfFormationMax != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SecondHalfFormationMax);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SecondHalfFormationMax);
 		}
 		if (SecondHalfSignNum != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SecondHalfSignNum);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SecondHalfSignNum);
 		}
 		if (SecondHalfCarrerNum != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(SecondHalfCarrerNum);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(SecondHalfCarrerNum);
 		}
 		if (SecondHalfPosEffectId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(SecondHalfPosEffectId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(SecondHalfPosEffectId);
 		}
 		if (FirstHalfBufDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(FirstHalfBufDescStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(FirstHalfBufDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -468,36 +468,36 @@ public sealed class ConfigDataAbysslChallengeHalfPartInfo : IMessage<ConfigDataA
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAbysslChallengeHalfPartInfo _1)
+	public void MergeFrom(ConfigDataAbysslChallengeHalfPartInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.IsFirstHalf)
+		if (p1.IsFirstHalf)
 		{
-			IsFirstHalf = _1.IsFirstHalf;
+			IsFirstHalf = p1.IsFirstHalf;
 		}
-		if (_1.FirstHalfBattleGroupId != 0)
+		if (p1.FirstHalfBattleGroupId != 0)
 		{
-			FirstHalfBattleGroupId = _1.FirstHalfBattleGroupId;
+			FirstHalfBattleGroupId = p1.FirstHalfBattleGroupId;
 		}
-		if (_1.FirstHalfRandomEffectGroupId != 0)
+		if (p1.FirstHalfRandomEffectGroupId != 0)
 		{
-			FirstHalfRandomEffectGroupId = _1.FirstHalfRandomEffectGroupId;
+			FirstHalfRandomEffectGroupId = p1.FirstHalfRandomEffectGroupId;
 		}
-		if (_1.FirstHalfPassDropId != 0)
+		if (p1.FirstHalfPassDropId != 0)
 		{
-			FirstHalfPassDropId = _1.FirstHalfPassDropId;
+			FirstHalfPassDropId = p1.FirstHalfPassDropId;
 		}
 		if (SecondHalfBattleIds_ == CommonFields.DefaultInts)
 		{
 			SecondHalfBattleIds_ = CommonFields.TempInts;
-			SecondHalfBattleIds_.Add(_1.SecondHalfBattleIds_);
+			SecondHalfBattleIds_.Add(p1.SecondHalfBattleIds_);
 			if (SecondHalfBattleIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -509,63 +509,63 @@ public sealed class ConfigDataAbysslChallengeHalfPartInfo : IMessage<ConfigDataA
 		}
 		else
 		{
-			SecondHalfBattleIds_.Add(_1.SecondHalfBattleIds_);
+			SecondHalfBattleIds_.Add(p1.SecondHalfBattleIds_);
 		}
-		if (_1.SecondHalfFormationMax != 0)
+		if (p1.SecondHalfFormationMax != 0)
 		{
-			SecondHalfFormationMax = _1.SecondHalfFormationMax;
+			SecondHalfFormationMax = p1.SecondHalfFormationMax;
 		}
-		if (_1.SecondHalfSignNum != 0)
+		if (p1.SecondHalfSignNum != 0)
 		{
-			SecondHalfSignNum = _1.SecondHalfSignNum;
+			SecondHalfSignNum = p1.SecondHalfSignNum;
 		}
-		if (_1.SecondHalfCarrerNum != 0)
+		if (p1.SecondHalfCarrerNum != 0)
 		{
-			SecondHalfCarrerNum = _1.SecondHalfCarrerNum;
+			SecondHalfCarrerNum = p1.SecondHalfCarrerNum;
 		}
-		if (_1.SecondHalfPosEffectId != 0)
+		if (p1.SecondHalfPosEffectId != 0)
 		{
-			SecondHalfPosEffectId = _1.SecondHalfPosEffectId;
+			SecondHalfPosEffectId = p1.SecondHalfPosEffectId;
 		}
-		if (_1.FirstHalfBufDescStrKey.Length != 0)
+		if (p1.FirstHalfBufDescStrKey.Length != 0)
 		{
-			FirstHalfBufDescStrKey = _1.FirstHalfBufDescStrKey;
+			FirstHalfBufDescStrKey = p1.FirstHalfBufDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				IsFirstHalf = _1.ReadBool();
+				IsFirstHalf = p1.ReadBool();
 				break;
 			case 32u:
-				FirstHalfBattleGroupId = _1.ReadInt32();
+				FirstHalfBattleGroupId = p1.ReadInt32();
 				break;
 			case 40u:
-				FirstHalfRandomEffectGroupId = _1.ReadInt32();
+				FirstHalfRandomEffectGroupId = p1.ReadInt32();
 				break;
 			case 48u:
-				FirstHalfPassDropId = _1.ReadInt32();
+				FirstHalfPassDropId = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (SecondHalfBattleIds_ == CommonFields.DefaultInts)
 				{
 					SecondHalfBattleIds_ = CommonFields.TempInts;
-					SecondHalfBattleIds_.AddEntriesFrom(_1, _repeated_SecondHalfBattleIds_codec);
+					SecondHalfBattleIds_.AddEntriesFrom(p1, _repeated_SecondHalfBattleIds_codec);
 					if (SecondHalfBattleIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -577,23 +577,23 @@ public sealed class ConfigDataAbysslChallengeHalfPartInfo : IMessage<ConfigDataA
 				}
 				else
 				{
-					SecondHalfBattleIds_.AddEntriesFrom(_1, _repeated_SecondHalfBattleIds_codec);
+					SecondHalfBattleIds_.AddEntriesFrom(p1, _repeated_SecondHalfBattleIds_codec);
 				}
 				break;
 			case 64u:
-				SecondHalfFormationMax = _1.ReadInt32();
+				SecondHalfFormationMax = p1.ReadInt32();
 				break;
 			case 72u:
-				SecondHalfSignNum = _1.ReadInt32();
+				SecondHalfSignNum = p1.ReadInt32();
 				break;
 			case 80u:
-				SecondHalfCarrerNum = _1.ReadInt32();
+				SecondHalfCarrerNum = p1.ReadInt32();
 				break;
 			case 88u:
-				SecondHalfPosEffectId = _1.ReadInt32();
+				SecondHalfPosEffectId = p1.ReadInt32();
 				break;
 			case 98u:
-				FirstHalfBufDescStrKey = string.Intern(_1.ReadString());
+				FirstHalfBufDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

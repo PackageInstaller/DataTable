@@ -31,22 +31,22 @@ public class FengshenTrainUpgradeResultUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(int _1, int _1)
+	public void UpdatePanel(int p1, int p2)
 	{
-		ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(_1);
-		string text = ConfigDataUtils._0024MGb(configDataFengShenTrainingInstructionInfo.NameStrKey);
+		ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(p1);
+		string text = ConfigDataUtils._0024Shb(configDataFengShenTrainingInstructionInfo.NameStrKey);
 		m_prevTitleTxt.text = text;
-		string text2 = ConfigDataUtils._0024MGb(configDataFengShenTrainingInstructionInfo.DescStrKey);
+		string text2 = ConfigDataUtils._0024Shb(configDataFengShenTrainingInstructionInfo.DescStrKey);
 		m_prevDescTxt.text = text2;
-		ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo2 = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(_1);
-		string text3 = ConfigDataUtils._0024MGb(configDataFengShenTrainingInstructionInfo2.NameStrKey);
+		ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo2 = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(p2);
+		string text3 = ConfigDataUtils._0024Shb(configDataFengShenTrainingInstructionInfo2.NameStrKey);
 		m_titleTxt.text = text3;
-		string text4 = ConfigDataUtils._0024MGb(configDataFengShenTrainingInstructionInfo2.DescStrKey);
+		string text4 = ConfigDataUtils._0024Shb(configDataFengShenTrainingInstructionInfo2.DescStrKey);
 		m_descTxt.text = text4;
 	}
 }

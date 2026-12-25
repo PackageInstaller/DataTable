@@ -20,7 +20,7 @@ public abstract class FlopGameAction
 
 	public bool IsHandling => m_isStart;
 
-	public void Start(Action _1)
+	public void Start(Action p1)
 	{
 		if (m_isStart)
 		{
@@ -28,7 +28,7 @@ public abstract class FlopGameAction
 			return;
 		}
 		m_isStart = true;
-		m_actionOnEnd = _1;
+		m_actionOnEnd = p1;
 		OnStart();
 	}
 
@@ -47,15 +47,15 @@ public abstract class FlopGameAction
 		}
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (m_isStart)
 		{
-			OnTick(_1);
+			OnTick(p1);
 		}
 		if (m_timer.isActive)
 		{
-			m_timer.Tick(_1);
+			m_timer.Tick(p1);
 		}
 	}
 
@@ -67,39 +67,39 @@ public abstract class FlopGameAction
 	{
 	}
 
-	protected void StartTimer(float _1, Action _1)
+	protected void StartTimer(float p1, Action p2)
 	{
-		m_timer.Start(_1, _1);
+		m_timer.Start(p1, p2);
 	}
 
-	public void SetParams(Dictionary<string, object> _1)
+	public void SetParams(Dictionary<string, object> p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_param.SetParams(_1);
+			m_param.SetParams(p1);
 		}
 	}
 
-	public void SetParam(string _1, object _1)
+	public void SetParam(string p1, object p2)
 	{
-		m_param.SetParam(_1, _1);
+		m_param.SetParam(p1, p2);
 	}
 
-	public T GetClassParam<T>(string _1) where T : class
+	public T GetClassParam<T>(string p1) where T : class
 	{
-		return m_param.GetClassParam<T>(_1);
+		return m_param.GetClassParam<T>(p1);
 	}
 
-	public T GetStructParam<T>(string _1) where T : struct
+	public T GetStructParam<T>(string p1) where T : struct
 	{
-		return m_param.GetStructParam<T>(_1);
+		return m_param.GetStructParam<T>(p1);
 	}
 
 	public virtual void OnRelease()
 	{
 	}
 
-	protected virtual void OnTick(float _1)
+	protected virtual void OnTick(float p1)
 	{
 	}
 

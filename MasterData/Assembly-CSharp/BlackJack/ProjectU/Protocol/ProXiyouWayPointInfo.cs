@@ -112,15 +112,15 @@ public sealed class ProXiyouWayPointInfo : IMessage<ProXiyouWayPointInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProXiyouWayPointInfo(ProXiyouWayPointInfo _1)
+	public ProXiyouWayPointInfo(ProXiyouWayPointInfo p1)
 		: this()
 	{
-		ConfId_ = _1.ConfId_;
-		Index_ = _1.Index_;
-		Type_ = _1.Type_;
-		IsLevelPostEventComplete_ = _1.IsLevelPostEventComplete_;
-		CommonEventInfo_ = ((_1.CommonEventInfo_ != null) ? _1.CommonEventInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ConfId_ = p1.ConfId_;
+		Index_ = p1.Index_;
+		Type_ = p1.Type_;
+		IsLevelPostEventComplete_ = p1.IsLevelPostEventComplete_;
+		CommonEventInfo_ = ((p1.CommonEventInfo_ != null) ? p1.CommonEventInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProXiyouWayPointInfo : IMessage<ProXiyouWayPointInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProXiyouWayPointInfo);
+		return Equals(p1 as ProXiyouWayPointInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProXiyouWayPointInfo _1)
+	public bool Equals(ProXiyouWayPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ConfId != _1.ConfId)
+		if (ConfId != p1.ConfId)
 		{
 			return false;
 		}
-		if (Index != _1.Index)
+		if (Index != p1.Index)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (IsLevelPostEventComplete != _1.IsLevelPostEventComplete)
+		if (IsLevelPostEventComplete != p1.IsLevelPostEventComplete)
 		{
 			return false;
 		}
-		if (!object.Equals(CommonEventInfo, _1.CommonEventInfo))
+		if (!object.Equals(CommonEventInfo, p1.CommonEventInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProXiyouWayPointInfo : IMessage<ProXiyouWayPointInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ConfId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ConfId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ConfId);
 		}
 		if (Index != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Index);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Index);
 		}
 		if (Type != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Type);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Type);
 		}
 		if (IsLevelPostEventComplete)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsLevelPostEventComplete);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsLevelPostEventComplete);
 		}
 		if (CommonEventInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(CommonEventInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(CommonEventInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,68 +272,68 @@ public sealed class ProXiyouWayPointInfo : IMessage<ProXiyouWayPointInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProXiyouWayPointInfo _1)
+	public void MergeFrom(ProXiyouWayPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ConfId != 0)
+		if (p1.ConfId != 0)
 		{
-			ConfId = _1.ConfId;
+			ConfId = p1.ConfId;
 		}
-		if (_1.Index != 0)
+		if (p1.Index != 0)
 		{
-			Index = _1.Index;
+			Index = p1.Index;
 		}
-		if (_1.Type != 0)
+		if (p1.Type != 0)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
-		if (_1.IsLevelPostEventComplete)
+		if (p1.IsLevelPostEventComplete)
 		{
-			IsLevelPostEventComplete = _1.IsLevelPostEventComplete;
+			IsLevelPostEventComplete = p1.IsLevelPostEventComplete;
 		}
-		if (_1.CommonEventInfo_ != null)
+		if (p1.CommonEventInfo_ != null)
 		{
 			if (CommonEventInfo_ == null)
 			{
 				CommonEventInfo_ = new ProXiyouCommonEventInfo();
 			}
-			CommonEventInfo.MergeFrom(_1.CommonEventInfo);
+			CommonEventInfo.MergeFrom(p1.CommonEventInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ConfId = _1.ReadInt32();
+				ConfId = p1.ReadInt32();
 				break;
 			case 16u:
-				Index = _1.ReadInt32();
+				Index = p1.ReadInt32();
 				break;
 			case 24u:
-				Type = _1.ReadInt32();
+				Type = p1.ReadInt32();
 				break;
 			case 32u:
-				IsLevelPostEventComplete = _1.ReadBool();
+				IsLevelPostEventComplete = p1.ReadBool();
 				break;
 			case 42u:
 				if (CommonEventInfo_ == null)
 				{
 					CommonEventInfo_ = new ProXiyouCommonEventInfo();
 				}
-				_1.ReadMessage(CommonEventInfo_);
+				p1.ReadMessage(CommonEventInfo_);
 				break;
 			}
 		}

@@ -131,17 +131,17 @@ public sealed class ProMotseTheoryUnit : IMessage<ProMotseTheoryUnit>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ProMotseTheoryUnit(ProMotseTheoryUnit _1)
+	public ProMotseTheoryUnit(ProMotseTheoryUnit p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		Complete2ScenarioId_ = _1.Complete2ScenarioId_;
-		GotHighestScore_ = _1.GotHighestScore_;
-		ReceivedRewardIds_ = _1.ReceivedRewardIds_.Clone();
-		DailyChallengeTimes_ = _1.DailyChallengeTimes_;
-		ReceivedMissionScoreRewardIds_ = _1.ReceivedMissionScoreRewardIds_.Clone();
-		MissionScores_ = _1.MissionScores_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		Complete2ScenarioId_ = p1.Complete2ScenarioId_;
+		GotHighestScore_ = p1.GotHighestScore_;
+		ReceivedRewardIds_ = p1.ReceivedRewardIds_.Clone();
+		DailyChallengeTimes_ = p1.DailyChallengeTimes_;
+		ReceivedMissionScoreRewardIds_ = p1.ReceivedMissionScoreRewardIds_.Clone();
+		MissionScores_ = p1.MissionScores_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,51 +151,51 @@ public sealed class ProMotseTheoryUnit : IMessage<ProMotseTheoryUnit>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProMotseTheoryUnit);
+		return Equals(p1 as ProMotseTheoryUnit);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProMotseTheoryUnit _1)
+	public bool Equals(ProMotseTheoryUnit p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (Complete2ScenarioId != _1.Complete2ScenarioId)
+		if (Complete2ScenarioId != p1.Complete2ScenarioId)
 		{
 			return false;
 		}
-		if (GotHighestScore != _1.GotHighestScore)
+		if (GotHighestScore != p1.GotHighestScore)
 		{
 			return false;
 		}
-		if (!ReceivedRewardIds_.Equals(_1.ReceivedRewardIds_))
+		if (!ReceivedRewardIds_.Equals(p1.ReceivedRewardIds_))
 		{
 			return false;
 		}
-		if (DailyChallengeTimes != _1.DailyChallengeTimes)
+		if (DailyChallengeTimes != p1.DailyChallengeTimes)
 		{
 			return false;
 		}
-		if (!ReceivedMissionScoreRewardIds_.Equals(_1.ReceivedMissionScoreRewardIds_))
+		if (!ReceivedMissionScoreRewardIds_.Equals(p1.ReceivedMissionScoreRewardIds_))
 		{
 			return false;
 		}
-		if (MissionScores != _1.MissionScores)
+		if (MissionScores != p1.MissionScores)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,38 +238,38 @@ public sealed class ProMotseTheoryUnit : IMessage<ProMotseTheoryUnit>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (Complete2ScenarioId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Complete2ScenarioId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Complete2ScenarioId);
 		}
 		if (GotHighestScore != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GotHighestScore);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GotHighestScore);
 		}
-		ReceivedRewardIds_.WriteTo(_1, _repeated_ReceivedRewardIds_codec);
+		ReceivedRewardIds_.WriteTo(p1, _repeated_ReceivedRewardIds_codec);
 		if (DailyChallengeTimes != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DailyChallengeTimes);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DailyChallengeTimes);
 		}
-		ReceivedMissionScoreRewardIds_.WriteTo(_1, _repeated_ReceivedMissionScoreRewardIds_codec);
+		ReceivedMissionScoreRewardIds_.WriteTo(p1, _repeated_ReceivedMissionScoreRewardIds_codec);
 		if (MissionScores != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(MissionScores);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(MissionScores);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,69 +307,69 @@ public sealed class ProMotseTheoryUnit : IMessage<ProMotseTheoryUnit>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProMotseTheoryUnit _1)
+	public void MergeFrom(ProMotseTheoryUnit p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.Complete2ScenarioId != 0)
+			if (p1.Complete2ScenarioId != 0)
 			{
-				Complete2ScenarioId = _1.Complete2ScenarioId;
+				Complete2ScenarioId = p1.Complete2ScenarioId;
 			}
-			if (_1.GotHighestScore != 0)
+			if (p1.GotHighestScore != 0)
 			{
-				GotHighestScore = _1.GotHighestScore;
+				GotHighestScore = p1.GotHighestScore;
 			}
-			ReceivedRewardIds_.Add(_1.ReceivedRewardIds_);
-			if (_1.DailyChallengeTimes != 0)
+			ReceivedRewardIds_.Add(p1.ReceivedRewardIds_);
+			if (p1.DailyChallengeTimes != 0)
 			{
-				DailyChallengeTimes = _1.DailyChallengeTimes;
+				DailyChallengeTimes = p1.DailyChallengeTimes;
 			}
-			ReceivedMissionScoreRewardIds_.Add(_1.ReceivedMissionScoreRewardIds_);
-			if (_1.MissionScores != 0)
+			ReceivedMissionScoreRewardIds_.Add(p1.ReceivedMissionScoreRewardIds_);
+			if (p1.MissionScores != 0)
 			{
-				MissionScores = _1.MissionScores;
+				MissionScores = p1.MissionScores;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				Complete2ScenarioId = _1.ReadInt32();
+				Complete2ScenarioId = p1.ReadInt32();
 				break;
 			case 24u:
-				GotHighestScore = _1.ReadInt32();
+				GotHighestScore = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				ReceivedRewardIds_.AddEntriesFrom(_1, _repeated_ReceivedRewardIds_codec);
+				ReceivedRewardIds_.AddEntriesFrom(p1, _repeated_ReceivedRewardIds_codec);
 				break;
 			case 40u:
-				DailyChallengeTimes = _1.ReadInt32();
+				DailyChallengeTimes = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
-				ReceivedMissionScoreRewardIds_.AddEntriesFrom(_1, _repeated_ReceivedMissionScoreRewardIds_codec);
+				ReceivedMissionScoreRewardIds_.AddEntriesFrom(p1, _repeated_ReceivedMissionScoreRewardIds_codec);
 				break;
 			case 56u:
-				MissionScores = _1.ReadInt32();
+				MissionScores = p1.ReadInt32();
 				break;
 			}
 		}

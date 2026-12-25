@@ -11,12 +11,12 @@ public class GuildStoreItemUIController : ScrollItemBaseUIController
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateItemInfo(FixedStoreItem _1)
+	public void UpdateItemInfo(FixedStoreItem p1)
 	{
 		m_itemCtrl = transform.gameObject.GetComponent<StoreWareUICtrl_Gold>();
 		if (null != m_itemCtrl)
 		{
-			m_itemCtrl.ShowData(_1);
+			m_itemCtrl.ShowData(p1);
 		}
 	}
 }

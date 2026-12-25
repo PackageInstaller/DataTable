@@ -18,14 +18,14 @@ public abstract class YunShanMapSceneControllerBase : UIControllerBase
 
 	public bool IsRunning => m_isRunning;
 
-	public void PauseAll(string _1)
+	public void PauseAll(string p1)
 	{
-		if (m_pauseKeySet.Contains(_1))
+		if (m_pauseKeySet.Contains(p1))
 		{
 			return;
 		}
-		m_pauseKeySet.Add(_1);
-		Debug.Log("YunShanMapSceneControllerBase.PauseAll " + _1);
+		m_pauseKeySet.Add(p1);
+		Debug.Log("YunShanMapSceneControllerBase.PauseAll " + p1);
 		if (!m_isRunning)
 		{
 			return;
@@ -41,13 +41,13 @@ public abstract class YunShanMapSceneControllerBase : UIControllerBase
 		OnPause();
 	}
 
-	public void ResumeAll(string _1, bool _1 = false)
+	public void ResumeAll(string p1, bool p2 = false)
 	{
-		if (m_pauseKeySet.Contains(_1))
+		if (m_pauseKeySet.Contains(p1))
 		{
-			m_pauseKeySet.Remove(_1);
+			m_pauseKeySet.Remove(p1);
 		}
-		Debug.Log("YunShanMapSceneControllerBase.ResumeAll " + _1);
+		Debug.Log("YunShanMapSceneControllerBase.ResumeAll " + p1);
 		if (m_isRunning || m_pauseKeySet.Count > 0)
 		{
 			return;

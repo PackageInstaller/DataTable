@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class PVPLobbyRoomSettingsUITask(string _1) : UITask(typeof(PVPLobbyRoomSettingsUITask).Name)
+public class PVPLobbyRoomSettingsUITask(string p1) : UITask(typeof(PVPLobbyRoomSettingsUITask).Name)
 {
 	private const string m_roomLobbyKey = "RoomLobbyKey";
 
@@ -55,11 +55,11 @@ public class PVPLobbyRoomSettingsUITask(string _1) : UITask(typeof(PVPLobbyRoomS
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PVPLobbyRoomSettingsUITask StartUITask(UIIntent _1 = null, PVPLobbyettingsType _1 = PVPLobbyettingsType.Normal)
+	public static PVPLobbyRoomSettingsUITask StartUITask(UIIntent p1 = null, PVPLobbyettingsType p2 = PVPLobbyettingsType.Normal)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(PVPLobbyRoomSettingsUITask).Name);
-		uIIntentCustom.SetParam("RoomLobbyKey", _1);
-		uIIntentCustom.SetParam("SettingTypeKey", _1);
+		uIIntentCustom.SetParam("RoomLobbyKey", p1);
+		uIIntentCustom.SetParam("SettingTypeKey", p2);
 		if (!(UIManager.Instance.StartUITask(uIIntentCustom) is PVPLobbyRoomSettingsUITask result))
 		{
 			Debug.LogError("start PVPLobbyRoomSettingsUITask error! ");
@@ -70,15 +70,15 @@ public class PVPLobbyRoomSettingsUITask(string _1) : UITask(typeof(PVPLobbyRoomS
 
 	public static void StopUITask()
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(PVPLobbyRoomSettingsUITask).Name, _1: false) is PVPLobbyRoomSettingsUITask pVPLobbyRoomSettingsUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(PVPLobbyRoomSettingsUITask).Name, p2: false) is PVPLobbyRoomSettingsUITask pVPLobbyRoomSettingsUITask)
 		{
 			pVPLobbyRoomSettingsUITask.Stop();
 		}
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_roomLobbyUIIntent = uIIntentCustom.GetClassParam<UIIntent>("RoomLobbyKey");
 			m_settingsType = uIIntentCustom.GetStructParam<PVPLobbyettingsType>("SettingTypeKey");
@@ -94,16 +94,16 @@ public class PVPLobbyRoomSettingsUITask(string _1) : UITask(typeof(PVPLobbyRoomS
 			{
 				m_roomInfo = PVPLobbyRoomUtil.GetRoomInfo();
 				m_roomId = m_roomInfo.RoomId;
-				m_roomInitInfo = m_roomInfo.InitInfo._0024Ikb();
+				m_roomInitInfo = m_roomInfo.InitInfo._0024OKb();
 			}
 		}
 		m_isChange = false;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -129,10 +129,10 @@ public class PVPLobbyRoomSettingsUITask(string _1) : UITask(typeof(PVPLobbyRoomS
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnTick()
@@ -193,7 +193,7 @@ public class PVPLobbyRoomSettingsUITask(string _1) : UITask(typeof(PVPLobbyRoomS
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
 			m_mainCtrl.ClearInputFile(m_roomInitInfo.RoomName, m_roomInitInfo.RoomPwd);
-			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_roomInitInfo, m_settingsType);
 	}
@@ -204,21 +204,21 @@ public class PVPLobbyRoomSettingsUITask(string _1) : UITask(typeof(PVPLobbyRoomS
 
 	private void OnQuitBtnClick()
 	{
-		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 		});
 	}
 
-	private void OnPanleTypeBtnClick(PVPLobbyettingsType _1)
+	private void OnPanleTypeBtnClick(PVPLobbyettingsType p1)
 	{
-		m_settingsType = _1;
+		m_settingsType = p1;
 		UpdateView();
 	}
 
 	private void OnCreateOrModifyRoom()
 	{
-		if (Singleton<SensitiveWordManager>.Default._0024ldb("", m_mainCtrl.RoomName))
+		if (Singleton<SensitiveWordManager>.Default._0024QDb("", m_mainCtrl.RoomName))
 		{
 			CommonUtility.ShowErrorCodeStringInfo(-7);
 			return;
@@ -259,11 +259,11 @@ public class PVPLobbyRoomSettingsUITask(string _1) : UITask(typeof(PVPLobbyRoomS
 		}
 		if (m_roomInfo == null)
 		{
-			new PVPLobbyRoomCreateReqNetTask(m_roomInitInfo).Send((PVPLobbyRoomCreateReqNetTask pVPLobbyRoomCreateReqNetTask) =>
+			new PVPLobbyRoomCreateReqNetTask(m_roomInitInfo).Send((PVPLobbyRoomCreateReqNetTask p1) =>
 			{
-				if (pVPLobbyRoomCreateReqNetTask.Result == 0)
+				if (p1.Result == 0)
 				{
-					if (UIManager.Instance.FindUITaskWithName(m_roomLobbyUIIntent.TargetTaskName, _1: false) is PVPLobbyMainUITask pVPLobbyMainUITask)
+					if (UIManager.Instance.FindUITaskWithName(m_roomLobbyUIIntent.TargetTaskName, p2: false) is PVPLobbyMainUITask pVPLobbyMainUITask)
 					{
 						pVPLobbyMainUITask.Pause();
 					}
@@ -272,19 +272,19 @@ public class PVPLobbyRoomSettingsUITask(string _1) : UITask(typeof(PVPLobbyRoomS
 				}
 				else
 				{
-					CommonUtility.ShowErrorCodeStringInfo(pVPLobbyRoomCreateReqNetTask.Result);
+					CommonUtility.ShowErrorCodeStringInfo(p1.Result);
 				}
 			});
 			return;
 		}
-		Debug.Log("PVPLobby ModifyRoomSetting RoomId:" + m_roomInfo.RoomId + "  UserId:" + GameStaticVar.gamePlayer._0024ojD() + "  HostId:" + m_roomInfo.HostUserId);
+		Debug.Log("PVPLobby ModifyRoomSetting RoomId:" + m_roomInfo.RoomId + "  UserId:" + GameStaticVar.gamePlayer._0024qkD() + "  HostId:" + m_roomInfo.HostUserId);
 		if (!m_isChange)
 		{
 			Pause();
 			return;
 		}
 		PVPLobbyRoomPlayerBaseInfo guestPlayerInfo = PVPLobbyRoomUtil.GetGuestPlayerInfo();
-		if (guestPlayerInfo != null && m_roomInfo._0024Nkb(guestPlayerInfo._0024pkb()))
+		if (guestPlayerInfo != null && m_roomInfo._0024TKb(guestPlayerInfo._0024vKb()))
 		{
 			MessageBox.Show(StringTableId.StringTableId_PVPLobbySettingModifyTip, SendRoomModifyReq, null);
 		}
@@ -296,45 +296,45 @@ public class PVPLobbyRoomSettingsUITask(string _1) : UITask(typeof(PVPLobbyRoomS
 
 	private void SendRoomModifyReq()
 	{
-		new PVPLobbyRoomModifyReqNetTask(m_roomId, m_roomInitInfo).Send((PVPLobbyRoomModifyReqNetTask pVPLobbyRoomModifyReqNetTask) =>
+		new PVPLobbyRoomModifyReqNetTask(m_roomId, m_roomInitInfo).Send((PVPLobbyRoomModifyReqNetTask p1) =>
 		{
-			if (pVPLobbyRoomModifyReqNetTask.Result == 0)
+			if (p1.Result == 0)
 			{
 				Pause();
 			}
 			else
 			{
-				CommonUtility.ShowErrorCodeStringInfo(pVPLobbyRoomModifyReqNetTask.Result);
+				CommonUtility.ShowErrorCodeStringInfo(p1.Result);
 			}
 		});
 	}
 
-	private void OnMapSelectBtnClick(int _1)
+	private void OnMapSelectBtnClick(int p1)
 	{
-		if (m_settingsType == PVPLobbyettingsType.Map && m_roomInitInfo.BattleSceneId != _1)
+		if (m_settingsType == PVPLobbyettingsType.Map && m_roomInitInfo.BattleSceneId != p1)
 		{
-			m_roomInitInfo.BattleSceneId = _1;
+			m_roomInitInfo.BattleSceneId = p1;
 			SetChange();
 			UpdateView();
 		}
 	}
 
-	private void OnRankSliderChange(int _1)
+	private void OnRankSliderChange(int p1)
 	{
-		if (m_roomInitInfo.DanAtLeast != _1)
+		if (m_roomInitInfo.DanAtLeast != p1)
 		{
-			m_roomInitInfo.DanAtLeast = _1;
+			m_roomInitInfo.DanAtLeast = p1;
 			SetChange();
 			UpdateView();
 		}
 	}
 
-	private void OnSetBattleMode(PVPLobbyBattleModeType _1)
+	private void OnSetBattleMode(PVPLobbyBattleModeType p1)
 	{
-		if (m_roomInitInfo.GameInitParams.get_Item(GameInitParamType.PVPLobby_BattleMode) != (int)_1)
+		if (m_roomInitInfo.GameInitParams.get_Item(GameInitParamType.PVPLobby_BattleMode) != (int)p1)
 		{
-			m_roomInitInfo.GameInitParams.set_Item(GameInitParamType.PVPLobby_BattleMode, (int)_1);
-			if (_1 == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus)
+			m_roomInitInfo.GameInitParams.set_Item(GameInitParamType.PVPLobby_BattleMode, (int)p1);
+			if (p1 == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus)
 			{
 				m_roomInitInfo.GameInitParams.set_Item(GameInitParamType.PVPLobby_FormationCharNum, 5);
 			}
@@ -343,23 +343,23 @@ public class PVPLobbyRoomSettingsUITask(string _1) : UITask(typeof(PVPLobbyRoomS
 		}
 	}
 
-	private void OnSetBanPick(bool _1)
+	private void OnSetBanPick(bool p1)
 	{
-		if (IsBanPick == _1)
+		if (IsBanPick == p1)
 		{
 			return;
 		}
-		if (!_1 && m_roomInitInfo.GameInitParams.get_Item(GameInitParamType.PVPLobby_BattleMode) == 3)
+		if (!p1 && m_roomInitInfo.GameInitParams.get_Item(GameInitParamType.PVPLobby_BattleMode) == 3)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PVPLobbyModeSetting);
 			return;
 		}
-		if (_1 && m_roomInitInfo.GameInitParams.get_Item(GameInitParamType.PVPLobby_FormationCharNum) > 5)
+		if (p1 && m_roomInitInfo.GameInitParams.get_Item(GameInitParamType.PVPLobby_FormationCharNum) > 5)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PVPLobbyBPSetting);
 			return;
 		}
-		if (_1)
+		if (p1)
 		{
 			m_roomInitInfo.GameInitParams.set_Item(GameInitParamType.PVPLobby_BattleMode, 2);
 		}
@@ -371,9 +371,9 @@ public class PVPLobbyRoomSettingsUITask(string _1) : UITask(typeof(PVPLobbyRoomS
 		UpdateView();
 	}
 
-	private void OnSetFormationCharNum(int _1)
+	private void OnSetFormationCharNum(int p1)
 	{
-		if (m_roomInitInfo.GameInitParams.get_Item(GameInitParamType.PVPLobby_FormationCharNum) == _1)
+		if (m_roomInitInfo.GameInitParams.get_Item(GameInitParamType.PVPLobby_FormationCharNum) == p1)
 		{
 			return;
 		}
@@ -382,35 +382,35 @@ public class PVPLobbyRoomSettingsUITask(string _1) : UITask(typeof(PVPLobbyRoomS
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PVPLobbyModeSetting);
 			return;
 		}
-		if (_1 > 5)
+		if (p1 > 5)
 		{
 			m_roomInitInfo.GameInitParams.set_Item(GameInitParamType.PVPLobby_BattleMode, 1);
 		}
-		m_roomInitInfo.GameInitParams.set_Item(GameInitParamType.PVPLobby_FormationCharNum, _1);
+		m_roomInitInfo.GameInitParams.set_Item(GameInitParamType.PVPLobby_FormationCharNum, p1);
 		SetChange();
 		UpdateView();
 	}
 
-	private void OnSetOtherSetting(GameInitParamType _1, int _1)
+	private void OnSetOtherSetting(GameInitParamType p1, int p2)
 	{
-		if (m_roomInitInfo.GameInitParams.get_Item(_1) != _1)
+		if (m_roomInitInfo.GameInitParams.get_Item(p1) != p2)
 		{
-			m_roomInitInfo.GameInitParams.set_Item(_1, _1);
+			m_roomInitInfo.GameInitParams.set_Item(p1, p2);
 			SetChange();
 			UpdateView();
 		}
 	}
 
-	private void OnSetDanAtLeast(int _1)
+	private void OnSetDanAtLeast(int p1)
 	{
-		if (m_roomInitInfo.DanAtLeast != _1)
+		if (m_roomInitInfo.DanAtLeast != p1)
 		{
-			if (ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(_1) == null)
+			if (ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(p1) == null)
 			{
-				Debug.LogError("OnSetDanAtLeast PeakArenaDanInfo Is Null ID:" + _1);
+				Debug.LogError("OnSetDanAtLeast PeakArenaDanInfo Is Null ID:" + p1);
 				return;
 			}
-			m_roomInitInfo.DanAtLeast = _1;
+			m_roomInitInfo.DanAtLeast = p1;
 			SetChange();
 			UpdateView();
 		}

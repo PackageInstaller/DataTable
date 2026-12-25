@@ -211,25 +211,25 @@ public sealed class ProClimbTowerSingleGameInfo : IMessage<ProClimbTowerSingleGa
 	}
 
 	[DebuggerNonUserCode]
-	public ProClimbTowerSingleGameInfo(ProClimbTowerSingleGameInfo _1)
+	public ProClimbTowerSingleGameInfo(ProClimbTowerSingleGameInfo p1)
 		: this()
 	{
-		TowerId_ = _1.TowerId_;
-		CurrWayPointId_ = _1.CurrWayPointId_;
-		CurrEventInfo_ = ((_1.CurrEventInfo_ != null) ? _1.CurrEventInfo_.Clone() : null);
-		NextFloorWayPointInitInfos_ = _1.NextFloorWayPointInitInfos_.Clone();
-		TreasureCardInfos_ = _1.TreasureCardInfos_.Clone();
-		CompletedEventIds_ = _1.CompletedEventIds_.Clone();
-		WayPointRoute_ = _1.WayPointRoute_.Clone();
-		Currencies_ = _1.Currencies_.Clone();
-		FormationCharIds_ = _1.FormationCharIds_.Clone();
-		DeadCharIds_ = _1.DeadCharIds_.Clone();
-		Difficulty_ = _1.Difficulty_;
-		BattleCount_ = _1.BattleCount_;
-		UsedLimitators_ = _1.UsedLimitators_.Clone();
-		TreasureCardDropRefreshCount_ = _1.TreasureCardDropRefreshCount_;
-		DisplayItems_ = _1.DisplayItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TowerId_ = p1.TowerId_;
+		CurrWayPointId_ = p1.CurrWayPointId_;
+		CurrEventInfo_ = ((p1.CurrEventInfo_ != null) ? p1.CurrEventInfo_.Clone() : null);
+		NextFloorWayPointInitInfos_ = p1.NextFloorWayPointInitInfos_.Clone();
+		TreasureCardInfos_ = p1.TreasureCardInfos_.Clone();
+		CompletedEventIds_ = p1.CompletedEventIds_.Clone();
+		WayPointRoute_ = p1.WayPointRoute_.Clone();
+		Currencies_ = p1.Currencies_.Clone();
+		FormationCharIds_ = p1.FormationCharIds_.Clone();
+		DeadCharIds_ = p1.DeadCharIds_.Clone();
+		Difficulty_ = p1.Difficulty_;
+		BattleCount_ = p1.BattleCount_;
+		UsedLimitators_ = p1.UsedLimitators_.Clone();
+		TreasureCardDropRefreshCount_ = p1.TreasureCardDropRefreshCount_;
+		DisplayItems_ = p1.DisplayItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -239,83 +239,83 @@ public sealed class ProClimbTowerSingleGameInfo : IMessage<ProClimbTowerSingleGa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProClimbTowerSingleGameInfo);
+		return Equals(p1 as ProClimbTowerSingleGameInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProClimbTowerSingleGameInfo _1)
+	public bool Equals(ProClimbTowerSingleGameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TowerId != _1.TowerId)
+		if (TowerId != p1.TowerId)
 		{
 			return false;
 		}
-		if (CurrWayPointId != _1.CurrWayPointId)
+		if (CurrWayPointId != p1.CurrWayPointId)
 		{
 			return false;
 		}
-		if (!object.Equals(CurrEventInfo, _1.CurrEventInfo))
+		if (!object.Equals(CurrEventInfo, p1.CurrEventInfo))
 		{
 			return false;
 		}
-		if (!NextFloorWayPointInitInfos_.Equals(_1.NextFloorWayPointInitInfos_))
+		if (!NextFloorWayPointInitInfos_.Equals(p1.NextFloorWayPointInitInfos_))
 		{
 			return false;
 		}
-		if (!TreasureCardInfos_.Equals(_1.TreasureCardInfos_))
+		if (!TreasureCardInfos_.Equals(p1.TreasureCardInfos_))
 		{
 			return false;
 		}
-		if (!CompletedEventIds_.Equals(_1.CompletedEventIds_))
+		if (!CompletedEventIds_.Equals(p1.CompletedEventIds_))
 		{
 			return false;
 		}
-		if (!WayPointRoute_.Equals(_1.WayPointRoute_))
+		if (!WayPointRoute_.Equals(p1.WayPointRoute_))
 		{
 			return false;
 		}
-		if (!Currencies.Equals(_1.Currencies))
+		if (!Currencies.Equals(p1.Currencies))
 		{
 			return false;
 		}
-		if (!FormationCharIds_.Equals(_1.FormationCharIds_))
+		if (!FormationCharIds_.Equals(p1.FormationCharIds_))
 		{
 			return false;
 		}
-		if (!DeadCharIds_.Equals(_1.DeadCharIds_))
+		if (!DeadCharIds_.Equals(p1.DeadCharIds_))
 		{
 			return false;
 		}
-		if (Difficulty != _1.Difficulty)
+		if (Difficulty != p1.Difficulty)
 		{
 			return false;
 		}
-		if (BattleCount != _1.BattleCount)
+		if (BattleCount != p1.BattleCount)
 		{
 			return false;
 		}
-		if (!UsedLimitators_.Equals(_1.UsedLimitators_))
+		if (!UsedLimitators_.Equals(p1.UsedLimitators_))
 		{
 			return false;
 		}
-		if (TreasureCardDropRefreshCount != _1.TreasureCardDropRefreshCount)
+		if (TreasureCardDropRefreshCount != p1.TreasureCardDropRefreshCount)
 		{
 			return false;
 		}
-		if (!DisplayItems.Equals(_1.DisplayItems))
+		if (!DisplayItems.Equals(p1.DisplayItems))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -369,50 +369,50 @@ public sealed class ProClimbTowerSingleGameInfo : IMessage<ProClimbTowerSingleGa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TowerId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TowerId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TowerId);
 		}
 		if (CurrWayPointId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CurrWayPointId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CurrWayPointId);
 		}
 		if (CurrEventInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(CurrEventInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(CurrEventInfo);
 		}
-		NextFloorWayPointInitInfos_.WriteTo(_1, _repeated_NextFloorWayPointInitInfos_codec);
-		TreasureCardInfos_.WriteTo(_1, _repeated_TreasureCardInfos_codec);
-		CompletedEventIds_.WriteTo(_1, _repeated_CompletedEventIds_codec);
-		Currencies_.WriteTo(_1, _map_Currencies_codec);
-		WayPointRoute_.WriteTo(_1, _repeated_WayPointRoute_codec);
-		FormationCharIds_.WriteTo(_1, _repeated_FormationCharIds_codec);
-		DeadCharIds_.WriteTo(_1, _repeated_DeadCharIds_codec);
+		NextFloorWayPointInitInfos_.WriteTo(p1, _repeated_NextFloorWayPointInitInfos_codec);
+		TreasureCardInfos_.WriteTo(p1, _repeated_TreasureCardInfos_codec);
+		CompletedEventIds_.WriteTo(p1, _repeated_CompletedEventIds_codec);
+		Currencies_.WriteTo(p1, _map_Currencies_codec);
+		WayPointRoute_.WriteTo(p1, _repeated_WayPointRoute_codec);
+		FormationCharIds_.WriteTo(p1, _repeated_FormationCharIds_codec);
+		DeadCharIds_.WriteTo(p1, _repeated_DeadCharIds_codec);
 		if (Difficulty != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(Difficulty);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(Difficulty);
 		}
 		if (BattleCount != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(BattleCount);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(BattleCount);
 		}
-		UsedLimitators_.WriteTo(_1, _repeated_UsedLimitators_codec);
+		UsedLimitators_.WriteTo(p1, _repeated_UsedLimitators_codec);
 		if (TreasureCardDropRefreshCount != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(TreasureCardDropRefreshCount);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(TreasureCardDropRefreshCount);
 		}
-		DisplayItems_.WriteTo(_1, _map_DisplayItems_codec);
+		DisplayItems_.WriteTo(p1, _map_DisplayItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -461,116 +461,116 @@ public sealed class ProClimbTowerSingleGameInfo : IMessage<ProClimbTowerSingleGa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProClimbTowerSingleGameInfo _1)
+	public void MergeFrom(ProClimbTowerSingleGameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.TowerId != 0)
+		if (p1.TowerId != 0)
 		{
-			TowerId = _1.TowerId;
+			TowerId = p1.TowerId;
 		}
-		if (_1.CurrWayPointId != 0)
+		if (p1.CurrWayPointId != 0)
 		{
-			CurrWayPointId = _1.CurrWayPointId;
+			CurrWayPointId = p1.CurrWayPointId;
 		}
-		if (_1.CurrEventInfo_ != null)
+		if (p1.CurrEventInfo_ != null)
 		{
 			if (CurrEventInfo_ == null)
 			{
 				CurrEventInfo_ = new ProClimbTowerEventInfo();
 			}
-			CurrEventInfo.MergeFrom(_1.CurrEventInfo);
+			CurrEventInfo.MergeFrom(p1.CurrEventInfo);
 		}
-		NextFloorWayPointInitInfos_.Add(_1.NextFloorWayPointInitInfos_);
-		TreasureCardInfos_.Add(_1.TreasureCardInfos_);
-		CompletedEventIds_.Add(_1.CompletedEventIds_);
-		WayPointRoute_.Add(_1.WayPointRoute_);
-		Currencies_.Add(_1.Currencies_);
-		FormationCharIds_.Add(_1.FormationCharIds_);
-		DeadCharIds_.Add(_1.DeadCharIds_);
-		if (_1.Difficulty != 0)
+		NextFloorWayPointInitInfos_.Add(p1.NextFloorWayPointInitInfos_);
+		TreasureCardInfos_.Add(p1.TreasureCardInfos_);
+		CompletedEventIds_.Add(p1.CompletedEventIds_);
+		WayPointRoute_.Add(p1.WayPointRoute_);
+		Currencies_.Add(p1.Currencies_);
+		FormationCharIds_.Add(p1.FormationCharIds_);
+		DeadCharIds_.Add(p1.DeadCharIds_);
+		if (p1.Difficulty != 0)
 		{
-			Difficulty = _1.Difficulty;
+			Difficulty = p1.Difficulty;
 		}
-		if (_1.BattleCount != 0)
+		if (p1.BattleCount != 0)
 		{
-			BattleCount = _1.BattleCount;
+			BattleCount = p1.BattleCount;
 		}
-		UsedLimitators_.Add(_1.UsedLimitators_);
-		if (_1.TreasureCardDropRefreshCount != 0)
+		UsedLimitators_.Add(p1.UsedLimitators_);
+		if (p1.TreasureCardDropRefreshCount != 0)
 		{
-			TreasureCardDropRefreshCount = _1.TreasureCardDropRefreshCount;
+			TreasureCardDropRefreshCount = p1.TreasureCardDropRefreshCount;
 		}
-		DisplayItems_.Add(_1.DisplayItems_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		DisplayItems_.Add(p1.DisplayItems_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TowerId = _1.ReadInt32();
+				TowerId = p1.ReadInt32();
 				break;
 			case 16u:
-				CurrWayPointId = _1.ReadInt32();
+				CurrWayPointId = p1.ReadInt32();
 				break;
 			case 26u:
 				if (CurrEventInfo_ == null)
 				{
 					CurrEventInfo_ = new ProClimbTowerEventInfo();
 				}
-				_1.ReadMessage(CurrEventInfo_);
+				p1.ReadMessage(CurrEventInfo_);
 				break;
 			case 34u:
-				NextFloorWayPointInitInfos_.AddEntriesFrom(_1, _repeated_NextFloorWayPointInitInfos_codec);
+				NextFloorWayPointInitInfos_.AddEntriesFrom(p1, _repeated_NextFloorWayPointInitInfos_codec);
 				break;
 			case 42u:
-				TreasureCardInfos_.AddEntriesFrom(_1, _repeated_TreasureCardInfos_codec);
+				TreasureCardInfos_.AddEntriesFrom(p1, _repeated_TreasureCardInfos_codec);
 				break;
 			case 48u:
 			case 50u:
-				CompletedEventIds_.AddEntriesFrom(_1, _repeated_CompletedEventIds_codec);
+				CompletedEventIds_.AddEntriesFrom(p1, _repeated_CompletedEventIds_codec);
 				break;
 			case 58u:
-				Currencies_.AddEntriesFrom(_1, _map_Currencies_codec);
+				Currencies_.AddEntriesFrom(p1, _map_Currencies_codec);
 				break;
 			case 64u:
 			case 66u:
-				WayPointRoute_.AddEntriesFrom(_1, _repeated_WayPointRoute_codec);
+				WayPointRoute_.AddEntriesFrom(p1, _repeated_WayPointRoute_codec);
 				break;
 			case 72u:
 			case 74u:
-				FormationCharIds_.AddEntriesFrom(_1, _repeated_FormationCharIds_codec);
+				FormationCharIds_.AddEntriesFrom(p1, _repeated_FormationCharIds_codec);
 				break;
 			case 80u:
 			case 82u:
-				DeadCharIds_.AddEntriesFrom(_1, _repeated_DeadCharIds_codec);
+				DeadCharIds_.AddEntriesFrom(p1, _repeated_DeadCharIds_codec);
 				break;
 			case 88u:
-				Difficulty = _1.ReadInt32();
+				Difficulty = p1.ReadInt32();
 				break;
 			case 96u:
-				BattleCount = _1.ReadInt32();
+				BattleCount = p1.ReadInt32();
 				break;
 			case 104u:
 			case 106u:
-				UsedLimitators_.AddEntriesFrom(_1, _repeated_UsedLimitators_codec);
+				UsedLimitators_.AddEntriesFrom(p1, _repeated_UsedLimitators_codec);
 				break;
 			case 112u:
-				TreasureCardDropRefreshCount = _1.ReadInt32();
+				TreasureCardDropRefreshCount = p1.ReadInt32();
 				break;
 			case 122u:
-				DisplayItems_.AddEntriesFrom(_1, _map_DisplayItems_codec);
+				DisplayItems_.AddEntriesFrom(p1, _map_DisplayItems_codec);
 				break;
 			}
 		}

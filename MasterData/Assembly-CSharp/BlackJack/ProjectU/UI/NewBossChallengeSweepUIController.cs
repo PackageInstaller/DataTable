@@ -40,17 +40,17 @@ public class NewBossChallengeSweepUIController : UIControllerBase
 
 	public event Action<BossChallengeExLevelInfo> EventOnSweepCb;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(BossChallengeExEntryInfo _1)
+	public void UpdateView(BossChallengeExEntryInfo p1)
 	{
 		List<BossChallengeExLevelInfo> list = new List<BossChallengeExLevelInfo>();
 		m_itemPool.Deactive();
-		foreach (KeyValuePair<int, BossChallengeExLevelInfo> levelInfo in _1.LevelInfos)
+		foreach (KeyValuePair<int, BossChallengeExLevelInfo> levelInfo in p1.LevelInfos)
 		{
 			BossChallengeExLevelInfo value = levelInfo.Value;
 			if (value.ConfExLevelInfo.LoopStage)
@@ -68,10 +68,10 @@ public class NewBossChallengeSweepUIController : UIControllerBase
 		}
 		foreach (BossChallengeExLevelInfo item2 in list)
 		{
-			bool _2 = false;
-			NewBossChallengeSweepItemUIController newBossChallengeSweepItemUIController = m_itemPool.Allocate(out _2);
+			bool p2 = false;
+			NewBossChallengeSweepItemUIController newBossChallengeSweepItemUIController = m_itemPool.Allocate(out p2);
 			newBossChallengeSweepItemUIController.ShowItem(item2, num);
-			if (_2)
+			if (p2)
 			{
 				newBossChallengeSweepItemUIController.EventOnItem += OnItemCb;
 				newBossChallengeSweepItemUIController.EventOnSweepCb += OnEventSweepCb;
@@ -84,7 +84,7 @@ public class NewBossChallengeSweepUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_bGBlackImage.onClick.AddListener(OnBackCb);
 		m_itemPool.Setup(m_item1, m_content);
-		m_item1.SetActiveSafely(_1: false);
+		m_item1.SetActiveSafely(p2: false);
 	}
 
 	private void OnBackCb()
@@ -95,19 +95,19 @@ public class NewBossChallengeSweepUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemCb(BossChallengeExLevelInfo _1)
+	private void OnItemCb(BossChallengeExLevelInfo p1)
 	{
 		if (EventOnEnter != null)
 		{
-			EventOnEnter(_1);
+			EventOnEnter(p1);
 		}
 	}
 
-	private void OnEventSweepCb(BossChallengeExLevelInfo _1)
+	private void OnEventSweepCb(BossChallengeExLevelInfo p1)
 	{
 		if (EventOnSweepCb != null)
 		{
-			EventOnSweepCb(_1);
+			EventOnSweepCb(p1);
 		}
 	}
 }

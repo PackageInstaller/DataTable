@@ -5,7 +5,7 @@ using BlackJack.UtilityTools;
 
 namespace BlackJack.ProjectU.Common.Components.Base;
 
-public abstract class GamePlayerCompSoulPlanBase(IGamePlayerCompOwner _1) : GamePlayerCompBase(_1), IGamePlayerCompSoulPlanBase, IGamePlayerSoulPlanBase, IGamePlayerComp, IGameEventPipeListener
+public abstract class GamePlayerCompSoulPlanBase(IGamePlayerCompOwner p1) : GamePlayerCompBase(p1), IGamePlayerCompSoulPlanBase, IGamePlayerSoulPlanBase, IGamePlayerComp, IGameEventPipeListener
 {
 	protected HashSet<long> m_soulInstanceIdContainsInSoulPlan = new HashSet<long>();
 
@@ -15,7 +15,7 @@ public abstract class GamePlayerCompSoulPlanBase(IGamePlayerCompOwner _1) : Game
 
 	protected IGamePlayerCompBagBase m_compBag;
 
-	private IGamePlayerCompEventPipeBase _0024Rpb;
+	private IGamePlayerCompEventPipeBase _0024pPb;
 
 	protected IGamePlayerCompBasicCtxBase m_compBasic;
 
@@ -30,41 +30,41 @@ public abstract class GamePlayerCompSoulPlanBase(IGamePlayerCompOwner _1) : Game
 		{
 			return false;
 		}
-		m_dcBase = _0024fQB()._0024Sqd();
-		m_compCharacter = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
-		m_compBag = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
-		m_compBasic = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		_0024Rpb = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		_0024Rpb._0024PsD(this);
+		m_dcBase = _0024NrB()._0024Urd();
+		m_compCharacter = _0024NrB()._0024aQD<IGamePlayerCompCharacterBase>("Character");
+		m_compBag = _0024NrB()._0024aQD<IGamePlayerCompBagBase>("Bag");
+		m_compBasic = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		_0024pPb = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		_0024pPb._0024RtD(this);
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
 		List<SoulPlanInfo> list = new List<SoulPlanInfo>();
-		foreach (SoulPlanInfo item in m_dcBase._0024JiE())
+		foreach (SoulPlanInfo item in m_dcBase._0024aJE())
 		{
-			if (!_0024cjc(item))
+			if (!_0024qJc(item))
 			{
 				list.Add(item);
 			}
 		}
 		foreach (SoulPlanInfo item2 in list)
 		{
-			_0024gQB($"GamePlayerCompSoulPlanBase::PostInit remove soul plan. planInsId={item2.m_instanceId} planName={item2.m_name}");
-			m_dcBase._0024LiE(item2);
+			_0024OrB($"GamePlayerCompSoulPlanBase::PostInit remove soul plan. planInsId={item2.m_instanceId} planName={item2.m_name}");
+			m_dcBase._0024cJE(item2);
 		}
-		_0024gjc();
+		_0024uJc();
 		return true;
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
+		return EventPipeHelper._0024KHb()._0024mHb(GetSupportEventIds());
 	}
 
 	public List<GameEventIdDefine> GetSupportEventIds()
@@ -72,30 +72,30 @@ public abstract class GamePlayerCompSoulPlanBase(IGamePlayerCompOwner _1) : Game
 		return new List<GameEventIdDefine> { GameEventIdDefine.ItemRemove };
 	}
 
-	public void OnEvent(GameEvent _1)
+	public void OnEvent(GameEvent p1)
 	{
-		if (_1.m_eventId == GameEventIdDefine.ItemRemove && _1 is ObjectGameEvent objectGameEvent)
+		if (p1.m_eventId == GameEventIdDefine.ItemRemove && p1 is ObjectGameEvent objectGameEvent)
 		{
-			_0024Bjc(objectGameEvent._0024Bhb<long>(2));
+			_0024PJc(objectGameEvent._0024HHb<long>(2));
 		}
 	}
 
-	public List<SoulPlanInfo> _0024rae()
+	public List<SoulPlanInfo> _0024tbe()
 	{
-		return m_dcBase._0024JiE();
+		return m_dcBase._0024aJE();
 	}
 
-	public SoulPlanInfo _0024Rae(int _1)
+	public SoulPlanInfo _0024Tbe(int p1)
 	{
-		CharacterInfo characterInfo = m_compCharacter._0024omD(_1);
+		CharacterInfo characterInfo = m_compCharacter._0024qnD(p1);
 		if (characterInfo == null)
 		{
 			return null;
 		}
 		long[] soulStoneInstanceIds = characterInfo.Weapon.SoulStoneInstanceIds;
-		foreach (SoulPlanInfo item in m_dcBase._0024JiE())
+		foreach (SoulPlanInfo item in m_dcBase._0024aJE())
 		{
-			if (item.m_soulInstanceIds.Equal(soulStoneInstanceIds, _1: true))
+			if (item.m_soulInstanceIds.Equal(soulStoneInstanceIds, p3: true))
 			{
 				return item;
 			}
@@ -103,17 +103,17 @@ public abstract class GamePlayerCompSoulPlanBase(IGamePlayerCompOwner _1) : Game
 		return null;
 	}
 
-	public SoulPlanInfo _0024sae(int _1)
+	public SoulPlanInfo _0024ube(int p1)
 	{
-		return m_dcBase._0024kiE(_1);
+		return m_dcBase._0024AJE(p1);
 	}
 
-	public List<SoulPlanInfo> _0024Sae(long _1)
+	public List<SoulPlanInfo> _0024Ube(long p1)
 	{
 		List<SoulPlanInfo> list = new List<SoulPlanInfo>();
-		foreach (SoulPlanInfo item in m_dcBase._0024JiE())
+		foreach (SoulPlanInfo item in m_dcBase._0024aJE())
 		{
-			if (item.m_soulInstanceIds.Contains(_1))
+			if (item.m_soulInstanceIds.Contains(p1))
 			{
 				list.Add(item);
 			}
@@ -121,19 +121,19 @@ public abstract class GamePlayerCompSoulPlanBase(IGamePlayerCompOwner _1) : Game
 		return list;
 	}
 
-	public SoulPlanInfo _0024tae(long[] _1, List<int> _1 = null)
+	public SoulPlanInfo _0024vbe(long[] p1, List<int> p2 = null)
 	{
-		if (m_dcBase._0024KiE() == 0)
+		if (m_dcBase._0024bJE() == 0)
 		{
 			return null;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		foreach (SoulPlanInfo item in m_dcBase._0024JiE())
+		foreach (SoulPlanInfo item in m_dcBase._0024aJE())
 		{
-			if ((_1 == null || !_1.Contains(item.m_instanceId)) && _1.Equal(item.m_soulInstanceIds, _1: false))
+			if ((p2 == null || !p2.Contains(item.m_instanceId)) && p1.Equal(item.m_soulInstanceIds, p3: false))
 			{
 				return item;
 			}
@@ -141,61 +141,61 @@ public abstract class GamePlayerCompSoulPlanBase(IGamePlayerCompOwner _1) : Game
 		return null;
 	}
 
-	public int _0024Tae()
+	public int _0024Vbe()
 	{
-		return m_dcBase._0024KiE();
+		return m_dcBase._0024bJE();
 	}
 
-	public bool _0024uae(SoulPlanInfo _1, out int _1)
+	public bool _0024wbe(SoulPlanInfo p1, out int p2)
 	{
-		SoulPlanInfo soulPlanInfo = m_dcBase._0024kiE(_1.m_instanceId);
+		SoulPlanInfo soulPlanInfo = m_dcBase._0024AJE(p1.m_instanceId);
 		if (soulPlanInfo != null)
 		{
-			if (soulPlanInfo.m_name == _1.m_name && soulPlanInfo.m_soulInstanceIds.Equal(_1.m_soulInstanceIds, _1: true))
+			if (soulPlanInfo.m_name == p1.m_name && soulPlanInfo.m_soulInstanceIds.Equal(p1.m_soulInstanceIds, p3: true))
 			{
-				_1 = 9004;
+				p2 = 9004;
 				return false;
 			}
 		}
 		else
 		{
 			int value = ConfigDataLoader.Instance.GetConfigDataConfigableConst(317).Value;
-			if (m_dcBase._0024KiE() >= value)
+			if (m_dcBase._0024bJE() >= value)
 			{
-				_1 = 9002;
+				p2 = 9002;
 				return false;
 			}
 		}
-		if (string.IsNullOrEmpty(_1.m_name))
+		if (string.IsNullOrEmpty(p1.m_name))
 		{
-			_1 = 9007;
+			p2 = 9007;
 			return false;
 		}
-		string text = _1.m_name.Trim();
+		string text = p1.m_name.Trim();
 		int value2 = ConfigDataLoader.Instance.GetConfigDataConfigableConst(321).Value;
 		if (text.Length > value2)
 		{
-			_1 = 9009;
+			p2 = 9009;
 			return false;
 		}
-		if (Singleton<SensitiveWordManager>.Default._0024ldb(m_compBasic._0024nTd(), text))
+		if (Singleton<SensitiveWordManager>.Default._0024QDb(m_compBasic._0024pUd(), text))
 		{
-			_1 = 9008;
+			p2 = 9008;
 			return false;
 		}
-		if (!_0024cjc(_1))
+		if (!_0024qJc(p1))
 		{
-			_1 = 9010;
+			p2 = 9010;
 			return false;
 		}
 		List<SoulStoneType> list = new List<SoulStoneType>();
-		long[] soulInstanceIds = _1.m_soulInstanceIds;
+		long[] soulInstanceIds = p1.m_soulInstanceIds;
 		foreach (long num in soulInstanceIds)
 		{
-			SoulItemInfo soulItemInfo = m_compBag._0024JhD<SoulItemInfo>(num);
+			SoulItemInfo soulItemInfo = m_compBag._0024LiD<SoulItemInfo>(num);
 			if (num != 0L && soulItemInfo == null)
 			{
-				_1 = 3708;
+				p2 = 3708;
 				return false;
 			}
 			if (num != 0L)
@@ -205,207 +205,207 @@ public abstract class GamePlayerCompSoulPlanBase(IGamePlayerCompOwner _1) : Game
 		}
 		if (list.Count != list.Distinct().Count())
 		{
-			_1 = 9005;
+			p2 = 9005;
 			return false;
 		}
-		if (_0024tae(_1.m_soulInstanceIds, new List<int> { _1.m_instanceId }) != null)
+		if (_0024vbe(p1.m_soulInstanceIds, new List<int> { p1.m_instanceId }) != null)
 		{
-			_1 = 9006;
+			p2 = 9006;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024Uae(int _1, out int _1)
+	public bool _0024Wbe(int p1, out int p2)
 	{
-		if (m_dcBase._0024kiE(_1) == null)
+		if (m_dcBase._0024AJE(p1) == null)
 		{
-			_1 = 9001;
+			p2 = 9001;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024vae(int _1, int _1, out int _1)
+	public bool _0024xbe(int p1, int p2, out int p3)
 	{
-		SoulPlanInfo soulPlanInfo = m_dcBase._0024kiE(_1);
+		SoulPlanInfo soulPlanInfo = m_dcBase._0024AJE(p1);
 		if (soulPlanInfo == null)
 		{
-			_1 = 9001;
+			p3 = 9001;
 			return false;
 		}
 		for (int i = 0; i < soulPlanInfo.m_soulInstanceIds.Length; i++)
 		{
-			if (soulPlanInfo.m_soulInstanceIds[i] != 0L && !m_compCharacter._0024JND(_1, soulPlanInfo.m_soulInstanceIds[i], i, out _1, out var _, out var _))
+			if (soulPlanInfo.m_soulInstanceIds[i] != 0L && !m_compCharacter._0024LOD(p2, soulPlanInfo.m_soulInstanceIds[i], i, out p3, out var _, out var _))
 			{
 				return false;
 			}
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024Vae(int _1, bool _1, out int _1)
+	public bool _0024Xbe(int p1, bool p2, out int p3)
 	{
-		SoulPlanInfo soulPlanInfo = m_dcBase._0024kiE(_1);
+		SoulPlanInfo soulPlanInfo = m_dcBase._0024AJE(p1);
 		if (soulPlanInfo == null)
 		{
-			_1 = 9001;
+			p3 = 9001;
 			return false;
 		}
-		if (_1 == soulPlanInfo.m_isTop)
+		if (p2 == soulPlanInfo.m_isTop)
 		{
-			_1 = 9003;
+			p3 = 9003;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024wae(SoulFilterPlanInfo _1, out int _1)
+	public bool _0024ybe(SoulFilterPlanInfo p1, out int p2)
 	{
-		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_SoulFilterPlanMaxCount;
-		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
-		if (m_dcBase._0024niE() >= configDataConfigableConstInt)
+		ConfigableConstId p3 = ConfigableConstId.ConfigableConstId_SoulFilterPlanMaxCount;
+		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(p3);
+		if (m_dcBase._0024DJE() >= configDataConfigableConstInt)
 		{
-			_1 = 9016;
+			p2 = 9016;
 			return false;
 		}
-		if (!_0024djc(_1, out _1))
+		if (!_0024rJc(p1, out p2))
 		{
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024Wae(int _1, SoulFilterPlanInfo _1, out int _1)
+	public bool _0024Ybe(int p1, SoulFilterPlanInfo p2, out int p3)
 	{
-		if (m_dcBase._0024NiE(_1) == null)
+		if (m_dcBase._0024eJE(p1) == null)
 		{
-			_1 = 9014;
+			p3 = 9014;
 			return false;
 		}
-		if (!_0024djc(_1, out _1))
+		if (!_0024rJc(p2, out p3))
 		{
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024xae(int _1, string _1, out int _1)
+	public bool _0024zbe(int p1, string p2, out int p3)
 	{
-		if (!_0024Cjc(_1, out _1))
+		if (!_0024QJc(p2, out p3))
 		{
 			return false;
 		}
-		SoulFilterPlanInfo soulFilterPlanInfo = m_dcBase._0024NiE(_1);
+		SoulFilterPlanInfo soulFilterPlanInfo = m_dcBase._0024eJE(p1);
 		if (soulFilterPlanInfo == null)
 		{
-			_1 = 9014;
+			p3 = 9014;
 			return false;
 		}
-		if (soulFilterPlanInfo.Name == _1)
+		if (soulFilterPlanInfo.Name == p2)
 		{
-			_1 = 9015;
+			p3 = 9015;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024Xae(int _1, out int _1)
+	public bool _0024Zbe(int p1, out int p2)
 	{
-		if (m_dcBase._0024NiE(_1) == null)
+		if (m_dcBase._0024eJE(p1) == null)
 		{
-			_1 = 9014;
+			p2 = 9014;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public bool _0024yae(List<SoulFilterPlanInfo> _1, out int _1)
+	public bool _0024aBe(List<SoulFilterPlanInfo> p1, out int p2)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
-			_1 = 9025;
+			p2 = 9025;
 			return false;
 		}
-		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_SoulFilterPlanMaxCount;
-		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
-		if (m_dcBase._0024niE() + _1.Count > configDataConfigableConstInt)
+		ConfigableConstId p3 = ConfigableConstId.ConfigableConstId_SoulFilterPlanMaxCount;
+		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(p3);
+		if (m_dcBase._0024DJE() + p1.Count > configDataConfigableConstInt)
 		{
-			_1 = 9026;
+			p2 = 9026;
 			return false;
 		}
-		foreach (SoulFilterPlanInfo item in _1)
+		foreach (SoulFilterPlanInfo item in p1)
 		{
-			if (!_0024djc(item, out _1))
+			if (!_0024rJc(item, out p2))
 			{
 				return false;
 			}
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	protected void _0024bjc(SoulPlanInfo _1)
+	protected void _0024pJc(SoulPlanInfo p1)
 	{
-		m_dcBase._0024liE(_1.m_instanceId);
-		if (_1.m_isTop)
+		m_dcBase._0024BJE(p1.m_instanceId);
+		if (p1.m_isTop)
 		{
-			m_dcBase._0024miE(_1, 0);
+			m_dcBase._0024CJE(p1, 0);
 		}
 		else
 		{
 			int num = 0;
-			using (List<SoulPlanInfo>.Enumerator enumerator = m_dcBase._0024JiE().GetEnumerator())
+			using (List<SoulPlanInfo>.Enumerator enumerator = m_dcBase._0024aJE().GetEnumerator())
 			{
 				while (enumerator.MoveNext() && enumerator.Current.m_isTop)
 				{
 					num++;
 				}
 			}
-			m_dcBase._0024miE(_1, num);
+			m_dcBase._0024CJE(p1, num);
 		}
-		_0024gjc();
+		_0024uJc();
 	}
 
-	protected void _0024Bjc(long _1)
+	protected void _0024PJc(long p1)
 	{
-		foreach (SoulPlanInfo item in _0024Sae(_1))
+		foreach (SoulPlanInfo item in _0024Ube(p1))
 		{
-			SoulPlanInfo soulPlanInfo = item._0024Imb();
+			SoulPlanInfo soulPlanInfo = item._0024OMb();
 			for (int i = 0; i < item.m_soulInstanceIds.Length; i++)
 			{
-				if (item.m_soulInstanceIds[i] == _1)
+				if (item.m_soulInstanceIds[i] == p1)
 				{
 					soulPlanInfo.m_soulInstanceIds[i] = 0L;
 					break;
 				}
 			}
-			if (_0024cjc(soulPlanInfo))
+			if (_0024qJc(soulPlanInfo))
 			{
-				m_dcBase._0024MiE(soulPlanInfo);
+				m_dcBase._0024dJE(soulPlanInfo);
 				continue;
 			}
-			_0024gQB($"GamePlayerCompSoulPlanBase::OnRemoveItem remove soul plan. itemInsId={_1} planInsId={soulPlanInfo.m_instanceId} planName={soulPlanInfo.m_name}");
-			m_dcBase._0024liE(soulPlanInfo.m_instanceId);
+			_0024OrB($"GamePlayerCompSoulPlanBase::OnRemoveItem remove soul plan. itemInsId={p1} planInsId={soulPlanInfo.m_instanceId} planName={soulPlanInfo.m_name}");
+			m_dcBase._0024BJE(soulPlanInfo.m_instanceId);
 		}
-		m_soulInstanceIdContainsInSoulPlan.Remove(_1);
+		m_soulInstanceIdContainsInSoulPlan.Remove(p1);
 	}
 
-	protected bool _0024cjc(SoulPlanInfo _1)
+	protected bool _0024qJc(SoulPlanInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		long[] soulInstanceIds = _1.m_soulInstanceIds;
+		long[] soulInstanceIds = p1.m_soulInstanceIds;
 		for (int i = 0; i < soulInstanceIds.Length; i++)
 		{
 			if (soulInstanceIds[i] != 0L)
@@ -416,88 +416,88 @@ public abstract class GamePlayerCompSoulPlanBase(IGamePlayerCompOwner _1) : Game
 		return false;
 	}
 
-	private bool _0024Cjc(string _1, out int _1)
+	private bool _0024QJc(string p1, out int p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
-			_1 = 9011;
+			p2 = 9011;
 			return false;
 		}
-		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_SoulFilterPlanNameLength;
-		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
-		if (_1.Length > configDataConfigableConstInt)
+		ConfigableConstId p3 = ConfigableConstId.ConfigableConstId_SoulFilterPlanNameLength;
+		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(p3);
+		if (p1.Length > configDataConfigableConstInt)
 		{
-			_1 = 9012;
+			p2 = 9012;
 			return false;
 		}
-		if (Singleton<SensitiveWordManager>.Instance._0024ldb(m_compBasic._0024nTd(), _1))
+		if (Singleton<SensitiveWordManager>.Instance._0024QDb(m_compBasic._0024pUd(), p1))
 		{
-			_1 = 9013;
+			p2 = 9013;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	private bool _0024djc(SoulFilterPlanInfo _1, out int _1)
+	private bool _0024rJc(SoulFilterPlanInfo p1, out int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = -33;
+			p2 = -33;
 			return false;
 		}
-		if (!_0024Cjc(_1.Name, out _1))
+		if (!_0024QJc(p1.Name, out p2))
 		{
 			return false;
 		}
 		int maxNameId = ConfigDataSoulStoneInfo.MaxSoulNameId;
-		if (!_1.NameIds.TrueForAll((int num) => 0 < num && num <= maxNameId))
+		if (!p1.NameIds.TrueForAll((int num) => 0 < num && num <= maxNameId))
 		{
-			_1 = 9017;
+			p2 = 9017;
 			return false;
 		}
-		if (_1.FilterInfos.Count > 32)
+		if (p1.FilterInfos.Count > 32)
 		{
-			_1 = 9018;
+			p2 = 9018;
 			return false;
 		}
-		if (_1.NameIds.Count == 0 && _1.FilterInfos.Count == 0)
+		if (p1.NameIds.Count == 0 && p1.FilterInfos.Count == 0)
 		{
-			_1 = 9019;
+			p2 = 9019;
 			return false;
 		}
 		return true;
 	}
 
-	protected void _0024Djc(SoulFilterPlanInfo _1)
+	protected void _0024RJc(SoulFilterPlanInfo p1)
 	{
-		m_dcBase._0024oiE(_1);
+		m_dcBase._0024EJE(p1);
 	}
 
-	protected void _0024ejc(int _1, SoulFilterPlanInfo _1)
+	protected void _0024sJc(int p1, SoulFilterPlanInfo p2)
 	{
-		m_dcBase._0024piE(_1, _1);
+		m_dcBase._0024FJE(p1, p2);
 	}
 
-	protected void _0024Ejc(int _1, string _1)
+	protected void _0024SJc(int p1, string p2)
 	{
-		m_dcBase._0024PiE(_1, _1);
+		m_dcBase._0024gJE(p1, p2);
 	}
 
-	protected void _0024fjc(int _1)
+	protected void _0024tJc(int p1)
 	{
-		m_dcBase._0024qiE(_1);
+		m_dcBase._0024GJE(p1);
 	}
 
-	protected void _0024Fjc(List<SoulFilterPlanInfo> _1)
+	protected void _0024TJc(List<SoulFilterPlanInfo> p1)
 	{
-		m_dcBase._0024OiE(_1);
+		m_dcBase._0024fJE(p1);
 	}
 
-	protected void _0024gjc()
+	protected void _0024uJc()
 	{
 		m_soulInstanceIdContainsInSoulPlan.Clear();
-		foreach (SoulPlanInfo item2 in m_dcBase._0024JiE())
+		foreach (SoulPlanInfo item2 in m_dcBase._0024aJE())
 		{
 			long[] soulInstanceIds = item2.m_soulInstanceIds;
 			foreach (long item in soulInstanceIds)
@@ -507,8 +507,8 @@ public abstract class GamePlayerCompSoulPlanBase(IGamePlayerCompOwner _1) : Game
 		}
 	}
 
-	public bool _0024lNe(long _1)
+	public bool _0024ape(long p1)
 	{
-		return m_soulInstanceIdContainsInSoulPlan.Contains(_1);
+		return m_soulInstanceIdContainsInSoulPlan.Contains(p1);
 	}
 }

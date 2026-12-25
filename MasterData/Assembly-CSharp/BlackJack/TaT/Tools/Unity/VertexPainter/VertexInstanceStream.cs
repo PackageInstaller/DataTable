@@ -171,21 +171,21 @@ public class VertexInstanceStream : MonoBehaviour
 		}
 	}
 
-	private void EnforceOriginalMeshHasColors(Mesh _1)
+	private void EnforceOriginalMeshHasColors(Mesh p1)
 	{
 		if (!enforcedColorChannels)
 		{
 			enforcedColorChannels = true;
 			MeshFilter component = GetComponent<MeshFilter>();
 			Color[] array = component.sharedMesh.colors;
-			if (_1 != null && _1.colors.Length != 0 && (array == null || array.Length == 0))
+			if (p1 != null && p1.colors.Length != 0 && (array == null || array.Length == 0))
 			{
-				component.sharedMesh.colors = _1.colors;
+				component.sharedMesh.colors = p1.colors;
 			}
 		}
 	}
 
-	public Mesh Apply(bool _1 = true)
+	public Mesh Apply(bool p1 = true)
 	{
 		MeshRenderer component = GetComponent<MeshRenderer>();
 		MeshFilter component2 = GetComponent<MeshFilter>();
@@ -270,9 +270,9 @@ public class VertexInstanceStream : MonoBehaviour
 			EnforceOriginalMeshHasColors(mesh);
 			if (!Application.isPlaying || Application.isEditor)
 			{
-				_1 = false;
+				p1 = false;
 			}
-			mesh.UploadMeshData(_1);
+			mesh.UploadMeshData(p1);
 			component.additionalVertexStreams = mesh;
 			return mesh;
 		}

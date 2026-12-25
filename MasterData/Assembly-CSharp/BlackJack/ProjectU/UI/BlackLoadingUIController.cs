@@ -4,10 +4,10 @@ namespace BlackJack.ProjectU.UI;
 
 public class BlackLoadingUIController : NormalLoadingUIController
 {
-	public override void ShowLoadingUI(Action<bool> _1, object _1 = null, object _1 = null)
+	public override void ShowLoadingUI(Action<bool> p1, object p2 = null, object p3 = null)
 	{
-		m_root.SetActiveSafely(_1: true);
-		m_showUIState.SetToUIStateExtra("Dark", true);
-		m_mainUIState.SetToUIStateExtra("Show", _1: false, _1: false, _1);
+		m_root.SetActiveSafely(p2: true);
+		m_showUIState.SetToUIStateExtra("Dark", p2: true);
+		m_mainUIState.SetToUIStateExtra("Show", p2: false, p3: false, p1);
 	}
 }

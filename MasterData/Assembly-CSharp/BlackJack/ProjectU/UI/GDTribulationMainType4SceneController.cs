@@ -30,36 +30,36 @@ public class GDTribulationMainType4SceneController : UIControllerBase
 
 	public int CurrentCharId => m_currCharId;
 
-	public void ShowLeader(int _1)
+	public void ShowLeader(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			ClearLeader();
 			return;
 		}
-		int leaderCharId = GetLeaderCharId(_1);
+		int leaderCharId = GetLeaderCharId(p1);
 		if (leaderCharId <= 0)
 		{
 			ClearLeader();
 		}
-		else if (!(m_leaderActor != null) || m_currLeaderId != _1 || m_currCharId != leaderCharId)
+		else if (!(m_leaderActor != null) || m_currLeaderId != p1 || m_currCharId != leaderCharId)
 		{
-			ChangeLeader(_1, leaderCharId);
+			ChangeLeader(p1, leaderCharId);
 			NotifyLeaderHudRootReady();
 		}
 	}
 
-	public void Init(Action<Camera, Transform> _1, ThreeDSceneLayer _1)
+	public void Init(Action<Camera, Transform> p1, ThreeDSceneLayer p2)
 	{
-		m_onLeaderHudRootReady = _1;
-		m_sceneLayer = _1;
+		m_onLeaderHudRootReady = p1;
+		m_sceneLayer = p2;
 	}
 
-	public void RotateLeader(float _1)
+	public void RotateLeader(float p1)
 	{
 		if (m_leaderActor != null)
 		{
-			m_leaderActor.transform.Rotate(Vector3.up, _1, Space.World);
+			m_leaderActor.transform.Rotate(Vector3.up, p1, Space.World);
 		}
 	}
 
@@ -71,31 +71,31 @@ public class GDTribulationMainType4SceneController : UIControllerBase
 		base.Clear();
 	}
 
-	private void ChangeLeader(int _1, int _1)
+	private void ChangeLeader(int p1, int p2)
 	{
-		m_currLeaderId = _1;
-		m_currCharId = _1;
+		m_currLeaderId = p1;
+		m_currCharId = p2;
 		ClearLeaderActor();
-		m_leaderActor = AddActor(_1, (m_leaderRoot != null) ? m_leaderRoot.transform : transform);
+		m_leaderActor = AddActor(p2, (m_leaderRoot != null) ? m_leaderRoot.transform : transform);
 	}
 
-	private NormalSceneActor AddActor(int _1, Transform _1)
+	private NormalSceneActor AddActor(int p1, Transform p2)
 	{
-		int num = 0;
-		int num2 = 0;
-		IStaticActor staticActor = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024qmD(_1) : null);
+		int p3 = 0;
+		int p4 = 0;
+		IStaticActor staticActor = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024snD(p1) : null);
 		if (staticActor != null)
 		{
-			num = staticActor._0024RiC();
-			num2 = staticActor._0024NIC();
+			p3 = staticActor._0024NjC();
+			p4 = staticActor._0024JJC();
 		}
-		NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(_1, num, num2, _1);
+		NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(p1, p3, p4, p2);
 		normalSceneActor.gameObject.SetLayer(LayerMask.NameToLayer("3DUI"));
 		normalSceneActor.transform.localPosition = Vector3.zero;
 		normalSceneActor.transform.localRotation = Quaternion.Euler(Vector3.zero);
 		normalSceneActor.transform.localScale = Vector3.one;
-		normalSceneActor.SetStandByEnable(_1: true);
-		UIUtility.SetColliderEnable(normalSceneActor.gameObject, _1: false);
+		normalSceneActor.SetStandByEnable(p1: true);
+		UIUtility.SetColliderEnable(normalSceneActor.gameObject, p2: false);
 		return normalSceneActor;
 	}
 
@@ -117,18 +117,18 @@ public class GDTribulationMainType4SceneController : UIControllerBase
 		}
 	}
 
-	private int GetLeaderCharId(int _1)
+	private int GetLeaderCharId(int p1)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1) != null)
+		if (ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1) != null)
 		{
-			return _1;
+			return p1;
 		}
-		ConfigDataGDTribulationLeaderInfo configDataGDTribulationLeaderInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLeaderInfo(_1);
+		ConfigDataGDTribulationLeaderInfo configDataGDTribulationLeaderInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLeaderInfo(p1);
 		if (configDataGDTribulationLeaderInfo != null && configDataGDTribulationLeaderInfo.CharId > 0)
 		{
 			return configDataGDTribulationLeaderInfo.CharId;
 		}
-		return _1;
+		return p1;
 	}
 
 	private void NotifyLeaderHudRootReady()
@@ -147,12 +147,12 @@ public class GDTribulationMainType4SceneController : UIControllerBase
 		}
 	}
 
-	private Transform FindLeaderHudRoot(NormalSceneActor _1)
+	private Transform FindLeaderHudRoot(NormalSceneActor p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		return _1.transform.Find("HudRoot");
+		return p1.transform.Find("HudRoot");
 	}
 }

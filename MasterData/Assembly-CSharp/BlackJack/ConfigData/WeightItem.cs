@@ -24,7 +24,7 @@ public sealed class WeightItem : IMessage<WeightItem>, IMessage, IEquatable<Weig
 	public static MessageParser<WeightItem> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(232);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(237);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class WeightItem : IMessage<WeightItem>, IMessage, IEquatable<Weig
 	}
 
 	[DebuggerNonUserCode]
-	public WeightItem(WeightItem _1)
+	public WeightItem(WeightItem p1)
 		: this()
 	{
-		OrderId_ = _1.OrderId_;
-		Weight_ = _1.Weight_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		OrderId_ = p1.OrderId_;
+		Weight_ = p1.Weight_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class WeightItem : IMessage<WeightItem>, IMessage, IEquatable<Weig
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as WeightItem);
+		return Equals(p1 as WeightItem);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(WeightItem _1)
+	public bool Equals(WeightItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (OrderId != _1.OrderId)
+		if (OrderId != p1.OrderId)
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class WeightItem : IMessage<WeightItem>, IMessage, IEquatable<Weig
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (OrderId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(OrderId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(OrderId);
 		}
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Weight);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class WeightItem : IMessage<WeightItem>, IMessage, IEquatable<Weig
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(WeightItem _1)
+	public void MergeFrom(WeightItem p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.OrderId != 0)
+			if (p1.OrderId != 0)
 			{
-				OrderId = _1.OrderId;
+				OrderId = p1.OrderId;
 			}
-			if (_1.Weight != 0)
+			if (p1.Weight != 0)
 			{
-				Weight = _1.Weight;
+				Weight = p1.Weight;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				OrderId = _1.ReadInt32();
+				OrderId = p1.ReadInt32();
 				break;
 			case 16u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			}
 		}

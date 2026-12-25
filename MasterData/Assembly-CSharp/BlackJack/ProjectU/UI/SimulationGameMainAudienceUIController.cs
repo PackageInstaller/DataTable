@@ -59,20 +59,37 @@ public sealed class SimulationGameMainAudienceUIController : UIControllerBase
 
 	public event Action<SimulationGameUtil.EmotionSpawnInfo> EventOnEmotionEnd;
 
-	public bool InitPerformanceData(SimulationGameOperateInfo _1, int _1)
+	public bool InitPerformanceData(SimulationGameOperateInfo p1, int p2)
 	{
-		m_operateInfo = _1;
-		if (_1 == null)
+		m_operateInfo = p1;
+		if (p1 == null)
 		{
 			Debug.LogError("[AudienceUIController] InitPerformanceData: operateInfo is null");
 			return false;
 		}
+		if (!InitPerformanceData(SimulationGameUtility.GetCurFrameInfo(), p2))
+		{
+			return false;
+		}
+		m_giftTipInfoList.Clear();
+		foreach (KeyValuePair<int, int> item in p1.GiftHeadsRT)
+		{
+			SimulationGameUtil.EmotionSpawnInfo emotionSpawnInfo = new SimulationGameUtil.EmotionSpawnInfo();
+			emotionSpawnInfo.Type = SimulationGameUtil.EmotionType.Good;
+			emotionSpawnInfo.Income = item.Value;
+			emotionSpawnInfo.GiftHeadId = item.Key;
+			m_giftTipInfoList.Add(emotionSpawnInfo);
+		}
+		return true;
+	}
+
+	public bool InitPerformanceData(ConfigDataSimulationGameFameInfo p1, int p2)
+	{
 		if (m_performanceData != null)
 		{
 			m_performanceData.Clear();
 		}
-		ConfigDataSimulationGameFameInfo curFrameInfo = SimulationGameUtility.GetCurFrameInfo();
-		m_performanceData = SimulationGameUtil.GeneratePerformanceData(curFrameInfo, _1);
+		m_performanceData = SimulationGameUtil.GeneratePerformanceData(p1, p2);
 		if (m_performanceData == null)
 		{
 			Debug.LogError("[AudienceUIController] InitPerformanceData: GeneratePerformanceData failed");
@@ -88,14 +105,6 @@ public sealed class SimulationGameMainAudienceUIController : UIControllerBase
 		m_currentEmotionIndex = 0;
 		m_elapsedTime = 0f;
 		m_giftTipInfoList.Clear();
-		foreach (KeyValuePair<int, int> item in _1.GiftHeadsRT)
-		{
-			SimulationGameUtil.EmotionSpawnInfo emotionSpawnInfo = new SimulationGameUtil.EmotionSpawnInfo();
-			emotionSpawnInfo.Type = SimulationGameUtil.EmotionType.Good;
-			emotionSpawnInfo.Income = item.Value;
-			emotionSpawnInfo.GiftHeadId = item.Key;
-			m_giftTipInfoList.Add(emotionSpawnInfo);
-		}
 		return true;
 	}
 
@@ -143,11 +152,11 @@ public sealed class SimulationGameMainAudienceUIController : UIControllerBase
 		m_slotToCtrlMap.Clear();
 	}
 
-	public void OnUpdate(float _1)
+	public void OnUpdate(float p1)
 	{
 		if (m_isPerforming && m_performanceData != null)
 		{
-			m_elapsedTime += _1;
+			m_elapsedTime += p1;
 			UpdateAudienceSpawn();
 			UpdateEmotionSpawn();
 			CheckPerformanceEnd();
@@ -203,7 +212,7 @@ public sealed class SimulationGameMainAudienceUIController : UIControllerBase
 		m_giftTipInfoList.Clear();
 	}
 
-	private void SpawnAudience(SimulationGameUtil.AudienceSpawnInfo _1)
+	private void SpawnAudience(SimulationGameUtil.AudienceSpawnInfo p1)
 	{
 		if (m_totalSlotCount <= 0)
 		{
@@ -243,15 +252,15 @@ public sealed class SimulationGameMainAudienceUIController : UIControllerBase
 			return;
 		}
 		Transform child = m_audienceContainer.transform.GetChild(num);
-		SimulationGameMainAudienceItemUIController simulationGameMainAudienceItemUIController = m_audiencePool.Allocate(out var _2, child.gameObject);
+		SimulationGameMainAudienceItemUIController simulationGameMainAudienceItemUIController = m_audiencePool.Allocate(out var p2, child.gameObject);
 		if (simulationGameMainAudienceItemUIController != null)
 		{
 			simulationGameMainAudienceItemUIController.SetSlotIndex(num);
 			simulationGameMainAudienceItemUIController.SetShape();
-			_1.SlotIndex = num;
-			m_audienceIndexToCtrlMap.set_Item(_1.Index, simulationGameMainAudienceItemUIController);
+			p1.SlotIndex = num;
+			m_audienceIndexToCtrlMap.set_Item(p1.Index, simulationGameMainAudienceItemUIController);
 			m_slotToCtrlMap.set_Item(num, simulationGameMainAudienceItemUIController);
-			if (_2)
+			if (p2)
 			{
 				simulationGameMainAudienceItemUIController.EventOnEmotionEnd += OnAudienceEmotionEnd;
 			}
@@ -287,14 +296,14 @@ public sealed class SimulationGameMainAudienceUIController : UIControllerBase
 		return -1;
 	}
 
-	private void SpawnEmotion(SimulationGameUtil.EmotionSpawnInfo _1)
+	private void SpawnEmotion(SimulationGameUtil.EmotionSpawnInfo p1)
 	{
-		if (_1.AudienceIndex < 0 || _1.AudienceIndex >= m_performanceData.AudienceList.Count)
+		if (p1.AudienceIndex < 0 || p1.AudienceIndex >= m_performanceData.AudienceList.Count)
 		{
-			Debug.LogWarning($"[AudienceUIController] SpawnEmotion: invalid AudienceIndex {_1.AudienceIndex}");
+			Debug.LogWarning($"[AudienceUIController] SpawnEmotion: invalid AudienceIndex {p1.AudienceIndex}");
 			return;
 		}
-		SimulationGameUtil.AudienceSpawnInfo audienceSpawnInfo = m_performanceData.AudienceList.get_Item(_1.AudienceIndex);
+		SimulationGameUtil.AudienceSpawnInfo audienceSpawnInfo = m_performanceData.AudienceList.get_Item(p1.AudienceIndex);
 		if (!m_audienceIndexToCtrlMap.TryGetValue(audienceSpawnInfo.Index, out var value) || value == null)
 		{
 			Debug.LogWarning($"[AudienceUIController] SpawnEmotion: audience controller not found for index {audienceSpawnInfo.Index}");
@@ -306,14 +315,14 @@ public sealed class SimulationGameMainAudienceUIController : UIControllerBase
 			value.EndEmotion();
 		}
 		audienceSpawnInfo.IsShowingEmotion = true;
-		value.ShowEmotion(_1.Type, _1.Income, _1.Index);
+		value.ShowEmotion(p1.Type, p1.Income, p1.Index);
 	}
 
-	private void OnAudienceEmotionEnd(int _1, int _1)
+	private void OnAudienceEmotionEnd(int p1, int p2)
 	{
-		if (m_performanceData != null && _1 >= 0 && _1 < m_performanceData.EmotionList.Count)
+		if (m_performanceData != null && p1 >= 0 && p1 < m_performanceData.EmotionList.Count)
 		{
-			SimulationGameUtil.EmotionSpawnInfo emotionSpawnInfo = m_performanceData.EmotionList.get_Item(_1);
+			SimulationGameUtil.EmotionSpawnInfo emotionSpawnInfo = m_performanceData.EmotionList.get_Item(p1);
 			if (emotionSpawnInfo.AudienceIndex >= 0 && emotionSpawnInfo.AudienceIndex < m_performanceData.AudienceList.Count)
 			{
 				m_performanceData.AudienceList.get_Item(emotionSpawnInfo.AudienceIndex).IsShowingEmotion = false;

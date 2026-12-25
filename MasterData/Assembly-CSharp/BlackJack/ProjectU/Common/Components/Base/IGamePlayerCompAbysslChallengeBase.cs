@@ -4,13 +4,13 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompAbysslChallengeBase : IGamePlayerComp, IGamePlayerAbysslChallengeBase
 {
-	void _0024TFD(int _1, bool _1 = false);
+	void _0024VGD(int p1, bool p2 = false);
 
-	bool _0024uFD(int _1, int _1, out int _1);
+	bool _0024wGD(int p1, int p2, out int p3);
 
-	void _0024UFD();
+	void _0024WGD();
 
-	bool _0024vFD(List<int> _1, out int _1);
+	bool _0024xGD(List<int> p1, out int p2);
 
-	bool _0024VFD(int _1, out int _1);
+	bool _0024XGD(int p1, out int p2);
 }

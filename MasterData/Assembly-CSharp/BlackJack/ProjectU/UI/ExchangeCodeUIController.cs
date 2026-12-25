@@ -32,9 +32,9 @@ public sealed class ExchangeCodeUIController : UIControllerBase
 
 	public event Action<string> EventOnConfirm;
 
-	public UIProcess CreateShowPanelState(bool _1 = true)
+	public UIProcess CreateShowPanelState(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Open" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Open" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -83,15 +83,15 @@ public sealed class ExchangeCodeUIController : UIControllerBase
 		}
 	}
 
-	private void OnUserFieldTextChange(string _1)
+	private void OnUserFieldTextChange(string p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = m_inputField.text;
+			p1 = m_inputField.text;
 		}
-		if (_1 != "")
+		if (p1 != "")
 		{
-			m_inputField.text = _1.Replace(" ", "");
+			m_inputField.text = p1.Replace(" ", "");
 		}
 	}
 }

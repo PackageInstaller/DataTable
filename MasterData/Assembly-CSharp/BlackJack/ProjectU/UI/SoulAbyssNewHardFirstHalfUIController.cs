@@ -62,60 +62,60 @@ public class SoulAbyssNewHardFirstHalfUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<SoulAbyssNewHardFirstHalfRandomEffectItemUIController>(m_buffSignObj.gameObject);
 		m_buffEffectSignPool.Setup(m_buffSignObj, m_buffSignRoot);
-		m_buffSignObj.SetActiveSafely(_1: false);
+		m_buffSignObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<SoulAbyssNewHardLastHalfHeroItemUIController>(m_passFormationItemObj);
 		m_firstPassFormationPool.Setup(m_passFormationItemObj, m_passFormationRoot);
-		m_passFormationItemObj.SetActiveSafely(_1: false);
+		m_passFormationItemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(m_firstPassRewardItemObj.transform.GetChild(0).gameObject);
 		m_firstPassRewardPool.Setup(m_firstPassRewardItemObj, m_firstPassRewardRoot);
-		m_firstPassRewardItemObj.SetActiveSafely(_1: false);
+		m_firstPassRewardItemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<SoulAbyssNewHardFirstHalfAchievementItemUIController>(m_achievementItemObj);
 		m_achievementItemPool.Setup(m_achievementItemObj, m_achievementRoot);
-		m_achievementItemObj.SetActiveSafely(_1: false);
+		m_achievementItemObj.SetActiveSafely(p2: false);
 		SetButtonClickListener("m_formationDescButton", OnFormationDescButtonClick);
 	}
 
-	public void UpdatePanel(AbyssChallengeRoundInfo _1)
+	public void UpdatePanel(AbyssChallengeRoundInfo p1)
 	{
-		RefreshAchievementsList(_1);
-		RefreshBuffInfo(_1);
-		if (!_1.FirstHalfPass)
+		RefreshAchievementsList(p1);
+		RefreshBuffInfo(p1);
+		if (!p1.FirstHalfPass)
 		{
-			RefreshFirstPassReward(_1);
+			RefreshFirstPassReward(p1);
 		}
 		else
 		{
-			RefreshPassFormation(_1);
+			RefreshPassFormation(p1);
 		}
 	}
 
-	private void RefreshAchievementsList(AbyssChallengeRoundInfo _1)
+	private void RefreshAchievementsList(AbyssChallengeRoundInfo p1)
 	{
-		ConfigDataAbysslChallengeBattlePoolInfo configDataAbysslChallengeBattlePoolInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattlePoolInfo(_1.FirstBattlePoolId);
+		ConfigDataAbysslChallengeBattlePoolInfo configDataAbysslChallengeBattlePoolInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattlePoolInfo(p1.FirstBattlePoolId);
 		m_achievementItemPool.Deactive();
 		for (int i = 0; i < configDataAbysslChallengeBattlePoolInfo.BattleAchIds.Count; i++)
 		{
-			bool _2 = false;
-			SoulAbyssNewHardFirstHalfAchievementItemUIController soulAbyssNewHardFirstHalfAchievementItemUIController = m_achievementItemPool.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			SoulAbyssNewHardFirstHalfAchievementItemUIController soulAbyssNewHardFirstHalfAchievementItemUIController = m_achievementItemPool.Allocate(out p2);
+			if (p2)
 			{
 				soulAbyssNewHardFirstHalfAchievementItemUIController.Init(OnBuffItemClick);
 			}
-			soulAbyssNewHardFirstHalfAchievementItemUIController.UpdateItem(_1, configDataAbysslChallengeBattlePoolInfo.BattleAchIds.get_Item(i), configDataAbysslChallengeBattlePoolInfo.NewHardAchIds.get_Item(i));
+			soulAbyssNewHardFirstHalfAchievementItemUIController.UpdateItem(p1, configDataAbysslChallengeBattlePoolInfo.BattleAchIds.get_Item(i), configDataAbysslChallengeBattlePoolInfo.NewHardAchIds.get_Item(i));
 		}
 	}
 
-	private void RefreshFirstPassReward(AbyssChallengeRoundInfo _1)
+	private void RefreshFirstPassReward(AbyssChallengeRoundInfo p1)
 	{
 		m_buttonPanelStateCtrl.SetToUIStateExtra("FirstPass");
 		m_firstPassRewardPool.Deactive();
 		List<ItemInfo> list = new List<ItemInfo>();
-		UIUtility.AddItemInfoToListByDropGroup(_1._0024ADb().FirstHalfPassDropId, list);
+		UIUtility.AddItemInfoToListByDropGroup(p1._0024geb().FirstHalfPassDropId, list);
 		foreach (ItemInfo item in list)
 		{
-			bool _2 = false;
-			CommonItemIconUIController componentInChildren = m_firstPassRewardPool.Allocate(out _2).GetComponentInChildren<CommonItemIconUIController>();
-			if (_2)
+			bool p2 = false;
+			CommonItemIconUIController componentInChildren = m_firstPassRewardPool.Allocate(out p2).GetComponentInChildren<CommonItemIconUIController>();
+			if (p2)
 			{
 				componentInChildren.RegisterDefaultItemClick();
 			}
@@ -123,15 +123,15 @@ public class SoulAbyssNewHardFirstHalfUIController : UIControllerBase
 		}
 	}
 
-	private void RefreshPassFormation(AbyssChallengeRoundInfo _1)
+	private void RefreshPassFormation(AbyssChallengeRoundInfo p1)
 	{
 		m_buttonPanelStateCtrl.SetToUIStateExtra("Completed");
 		m_firstPassFormationPool.Deactive();
-		foreach (CharSimpleInfo firstHalfCharSimpleInfo in _1.FirstHalfCharSimpleInfos)
+		foreach (CharSimpleInfo firstHalfCharSimpleInfo in p1.FirstHalfCharSimpleInfos)
 		{
-			bool _2 = false;
-			SoulAbyssNewHardLastHalfHeroItemUIController soulAbyssNewHardLastHalfHeroItemUIController = m_firstPassFormationPool.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			SoulAbyssNewHardLastHalfHeroItemUIController soulAbyssNewHardLastHalfHeroItemUIController = m_firstPassFormationPool.Allocate(out p2);
+			if (p2)
 			{
 				soulAbyssNewHardLastHalfHeroItemUIController.Init();
 			}
@@ -139,17 +139,17 @@ public class SoulAbyssNewHardFirstHalfUIController : UIControllerBase
 		}
 	}
 
-	private void RefreshBuffInfo(AbyssChallengeRoundInfo _1)
+	private void RefreshBuffInfo(AbyssChallengeRoundInfo p1)
 	{
-		ConfigDataAbysslChallengeHalfPartInfo configDataAbysslChallengeHalfPartInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeHalfPartInfo(_1.FirstHalfConfId);
+		ConfigDataAbysslChallengeHalfPartInfo configDataAbysslChallengeHalfPartInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeHalfPartInfo(p1.FirstHalfConfId);
 		m_buffDescText.SetTextSafely(configDataAbysslChallengeHalfPartInfo.FirstHalfBufDesc);
 		m_buffEffectSignPool.Deactive();
-		foreach (int firstRandomEffectId in _1.FirstRandomEffectIds)
+		foreach (int firstRandomEffectId in p1.FirstRandomEffectIds)
 		{
 			ConfigDataAbysslChallengeRandomEffectInfo configDataAbysslChallengeRandomEffectInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeRandomEffectInfo(firstRandomEffectId);
-			bool _2 = false;
-			SoulAbyssNewHardFirstHalfRandomEffectItemUIController soulAbyssNewHardFirstHalfRandomEffectItemUIController = m_buffEffectSignPool.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			SoulAbyssNewHardFirstHalfRandomEffectItemUIController soulAbyssNewHardFirstHalfRandomEffectItemUIController = m_buffEffectSignPool.Allocate(out p2);
+			if (p2)
 			{
 				soulAbyssNewHardFirstHalfRandomEffectItemUIController.Init(OnBuffItemClick);
 			}
@@ -157,15 +157,15 @@ public class SoulAbyssNewHardFirstHalfUIController : UIControllerBase
 		}
 	}
 
-	private void OnBuffItemClick(int _1, GameObject _1)
+	private void OnBuffItemClick(int p1, GameObject p2)
 	{
 		if (EventOnBuffItemClick != null)
 		{
-			EventOnBuffItemClick(_1, _1);
+			EventOnBuffItemClick(p1, p2);
 		}
 	}
 
-	private void OnFormationDescButtonClick(UIControllerBase _1)
+	private void OnFormationDescButtonClick(UIControllerBase p1)
 	{
 		if (EventOnFormationDescButtonClick != null)
 		{

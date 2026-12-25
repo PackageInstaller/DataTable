@@ -43,7 +43,7 @@ public class FengshenTrainAttributesUIController : UIControllerBase
 		}
 	}
 
-	public void UpdatePanel(Dictionary<FengShenTrainingPropertyType, int> _1)
+	public void UpdatePanel(Dictionary<FengShenTrainingPropertyType, int> p1)
 	{
 		foreach (CommonUIStateController item in m_propStateCtrl)
 		{
@@ -58,7 +58,7 @@ public class FengshenTrainAttributesUIController : UIControllerBase
 			{
 				m_propNameText.get_Item(i).SetTextSafely(FengShenEventUtil.GetPropStringByPropType((FengShenTrainingPropertyType)(i + 1)));
 				int value = 0;
-				_1.TryGetValue((FengShenTrainingPropertyType)(i + 1), out value);
+				p1.TryGetValue((FengShenTrainingPropertyType)(i + 1), out value);
 				m_propValueText.get_Item(i).SetTextSafely(value);
 			}
 		}

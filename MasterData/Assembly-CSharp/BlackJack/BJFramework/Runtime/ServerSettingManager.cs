@@ -49,10 +49,10 @@ public class ServerSettingManager : Singleton<ServerSettingManager>
 		yield return UpdateServerSetting();
 	}
 
-	public IEnumerator UpdateAssetBundleDownLoadUrl(Action _1)
+	public IEnumerator UpdateAssetBundleDownLoadUrl(Action p1)
 	{
 		yield return UpdateServerSetting();
-		_1?.Invoke();
+		p1?.Invoke();
 	}
 
 	private IEnumerator LoadGameServerConfig()
@@ -86,36 +86,36 @@ public class ServerSettingManager : Singleton<ServerSettingManager>
 		SetGameServerConfigExtraData(dictionary);
 	}
 
-	protected virtual Dictionary<string, string> ParseGameServerConfig(string _1)
+	protected virtual Dictionary<string, string> ParseGameServerConfig(string p1)
 	{
-		return DefaultParseFileStringContent(_1);
+		return DefaultParseFileStringContent(p1);
 	}
 
-	protected virtual void SetGameServerConfigExtraData(Dictionary<string, string> _1)
+	protected virtual void SetGameServerConfigExtraData(Dictionary<string, string> p1)
 	{
-		if (_1.ContainsKey(GMMenuKey))
+		if (p1.ContainsKey(GMMenuKey))
 		{
-			SetServerSettingInfoValue(GMMenuKey, _1);
+			SetServerSettingInfoValue(GMMenuKey, p1);
 		}
-		if (_1.ContainsKey(Version))
+		if (p1.ContainsKey(Version))
 		{
-			SetServerSettingInfoValue(Version, _1);
+			SetServerSettingInfoValue(Version, p1);
 		}
-		if (_1.ContainsKey(LoadPersistentFirst))
+		if (p1.ContainsKey(LoadPersistentFirst))
 		{
-			SetServerSettingInfoValue(LoadPersistentFirst, _1);
+			SetServerSettingInfoValue(LoadPersistentFirst, p1);
 		}
 	}
 
-	protected virtual void SetServerSettingInfoExtra45(Dictionary<string, string> _1)
+	protected virtual void SetServerSettingInfoExtra45(Dictionary<string, string> p1)
 	{
-		if (_1.ContainsKey(HotfixInitAll))
+		if (p1.ContainsKey(HotfixInitAll))
 		{
-			SetServerSettingInfoValue(HotfixInitAll, _1);
+			SetServerSettingInfoValue(HotfixInitAll, p1);
 		}
-		if (_1.ContainsKey(KeepInitBundlePaths))
+		if (p1.ContainsKey(KeepInitBundlePaths))
 		{
-			SetServerSettingInfoValue(KeepInitBundlePaths, _1);
+			SetServerSettingInfoValue(KeepInitBundlePaths, p1);
 		}
 	}
 
@@ -159,17 +159,17 @@ public class ServerSettingManager : Singleton<ServerSettingManager>
 		string[] array2 = array;
 		foreach (string url in array2)
 		{
-			yield return HttpUtil.DownloadFileFromHttp(url, (bool flag, WWW wWW) =>
+			yield return HttpUtil.DownloadFileFromHttp(url, (bool p1, WWW p2) =>
 			{
-				if (flag)
+				if (p1)
 				{
-					m_serverSettingContent = wWW.text;
+					m_serverSettingContent = p2.text;
 				}
 				else
 				{
 					Debug.LogError("Can't Download SeverSettings: " + url);
 				}
-				bRet = flag;
+				bRet = p1;
 			});
 			if (bRet)
 			{
@@ -179,12 +179,12 @@ public class ServerSettingManager : Singleton<ServerSettingManager>
 		}
 	}
 
-	protected virtual Dictionary<string, string> ParseServerSetting(string _1)
+	protected virtual Dictionary<string, string> ParseServerSetting(string p1)
 	{
-		return DefaultParseFileStringContent(_1);
+		return DefaultParseFileStringContent(p1);
 	}
 
-	protected virtual void SetServerSettingExtraData(Dictionary<string, string> _1)
+	protected virtual void SetServerSettingExtraData(Dictionary<string, string> p1)
 	{
 	}
 
@@ -220,9 +220,9 @@ public class ServerSettingManager : Singleton<ServerSettingManager>
 			{
 				continue;
 			}
-			yield return HttpUtil.DownloadFileFromHttp(url, (bool flag, WWW wWW) =>
+			yield return HttpUtil.DownloadFileFromHttp(url, (bool p1, WWW p2) =>
 			{
-				isConnectSuccess = flag;
+				isConnectSuccess = p1;
 				Debug.Log($"ServerSettingManager::UpdateVaildAssetBundleDownLoadUrl:  download from {url} {isConnectSuccess}");
 			});
 			if (isConnectSuccess)
@@ -247,46 +247,46 @@ public class ServerSettingManager : Singleton<ServerSettingManager>
 		}
 	}
 
-	protected virtual List<string> ParseAssetBundleDownLoadList(string _1)
+	protected virtual List<string> ParseAssetBundleDownLoadList(string p1)
 	{
-		return DefaultSplitStringContent(_1);
+		return DefaultSplitStringContent(p1);
 	}
 
-	protected void SetServerSettingInfoValue(string _1, Dictionary<string, string> _1)
+	protected void SetServerSettingInfoValue(string p1, Dictionary<string, string> p2)
 	{
-		if (!_1.TryGetValue(_1, out var value))
+		if (!p2.TryGetValue(p1, out var value))
 		{
-			Debug.LogError($"ServerSettingManager::SetServerSettingInfoValue error key:{_1} not in contextDict");
+			Debug.LogError($"ServerSettingManager::SetServerSettingInfoValue error key:{p1} not in contextDict");
 			return;
 		}
-		m_serverSettingInfoDict.set_Item(_1, value);
-		Debug.Log($"ServerSettingManager::SetServerSettingInfoValue  key:{_1}, value:{value}");
+		m_serverSettingInfoDict.set_Item(p1, value);
+		Debug.Log($"ServerSettingManager::SetServerSettingInfoValue  key:{p1}, value:{value}");
 	}
 
-	public string GetServerSettingInfoValue(string _1)
+	public string GetServerSettingInfoValue(string p1)
 	{
 		string value = string.Empty;
-		if (!m_serverSettingInfoDict.TryGetValue(_1, out value))
+		if (!m_serverSettingInfoDict.TryGetValue(p1, out value))
 		{
-			Debug.Log($"ServerSettingManager::GetServerSettingInfoValue error key:{_1} not exist");
+			Debug.Log($"ServerSettingManager::GetServerSettingInfoValue error key:{p1} not exist");
 			return string.Empty;
 		}
 		return value;
 	}
 
-	public bool CheckServerSettingInfo(string _1)
+	public bool CheckServerSettingInfo(string p1)
 	{
-		if (string.IsNullOrEmpty(GetServerSettingInfoValue(_1)))
+		if (string.IsNullOrEmpty(GetServerSettingInfoValue(p1)))
 		{
-			Debug.LogError($"ServerSettingManager::CheckServerSettingInfo error key {_1} has no value");
+			Debug.LogError($"ServerSettingManager::CheckServerSettingInfo error key {p1} has no value");
 			return false;
 		}
 		return true;
 	}
 
-	protected Dictionary<string, string> DefaultParseFileStringContent(string _1)
+	protected Dictionary<string, string> DefaultParseFileStringContent(string p1)
 	{
-		List<string> list = new List<string>(_1.Split(new string[2] { "\n", "\r\n" }, StringSplitOptions.RemoveEmptyEntries));
+		List<string> list = new List<string>(p1.Split(new string[2] { "\n", "\r\n" }, StringSplitOptions.RemoveEmptyEntries));
 		int num = 0;
 		while (num < list.Count)
 		{
@@ -317,10 +317,10 @@ public class ServerSettingManager : Singleton<ServerSettingManager>
 		return dictionary;
 	}
 
-	protected List<string> DefaultSplitStringContent(string _1)
+	protected List<string> DefaultSplitStringContent(string p1)
 	{
 		List<string> list = new List<string>();
-		string[] array = _1.Trim().Split(',');
+		string[] array = p1.Trim().Split(',');
 		if (array != null)
 		{
 			string[] array2 = array;

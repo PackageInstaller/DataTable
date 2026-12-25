@@ -5,17 +5,17 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ISouShenProviderForBattle
 {
-	IEnumerable<BattleType> _0024Wkd();
+	IEnumerable<BattleType> _0024Yld();
 
-	bool _0024xkd(BattleType _1);
+	bool _0024zld(BattleType p1);
 
-	void _0024Xkd(BattleType _1, PlayerTeamBattleFormationInfo _1);
+	void _0024Zld(BattleType p1, PlayerTeamBattleFormationInfo p2);
 
-	bool _0024ykd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1);
+	bool _0024aLd(BattleType p1, PlayerTeamBattleFormationInfo p2, out int p3);
 
-	bool _0024Ykd(BattleType _1);
+	bool _0024ALd(BattleType p1);
 
-	void _0024zkd(BattleType _1, PlayerTeamBattleFormationInfo _1);
+	void _0024bLd(BattleType p1, PlayerTeamBattleFormationInfo p2);
 
-	bool _0024Zkd(BattleType _1, PlayerTeamBattleFormationInfo _1, out int _1);
+	bool _0024BLd(BattleType p1, PlayerTeamBattleFormationInfo p2, out int p3);
 }

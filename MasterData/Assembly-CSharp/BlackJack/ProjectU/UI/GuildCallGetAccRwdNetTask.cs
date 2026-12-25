@@ -9,9 +9,9 @@ public class GuildCallGetAccRwdNetTask : NetWorkTaskBase
 {
 	private int m_rwdStage;
 
-	public GuildCallGetAccRwdNetTask(int _1)
+	public GuildCallGetAccRwdNetTask(int p1)
 	{
-		m_rwdStage = _1;
+		m_rwdStage = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -29,7 +29,7 @@ public class GuildCallGetAccRwdNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnAck(int _1, int _1, List<BagItem> _1)
+	protected void OnAck(int p1, int p2, List<BagItem> p3)
 	{
 		OnTransactionComplete();
 	}

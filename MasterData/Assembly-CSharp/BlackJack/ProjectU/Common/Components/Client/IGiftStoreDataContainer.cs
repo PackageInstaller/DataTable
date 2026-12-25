@@ -5,9 +5,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGiftStoreDataContainer : IGiftStoreDataContainerBase
 {
-	IEnumerable<string> _0024lED();
+	IEnumerable<string> _0024nFD();
 
-	void _0024LED(string _1);
+	void _0024NFD(string p1);
 
-	void _0024mED(string _1);
+	void _0024oFD(string p1);
 }

@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SBSectPVPMatchUITask(string _1) : UITask(typeof(SBSectPVPMatchUITask).Name)
+public sealed class SBSectPVPMatchUITask(string p1) : UITask(typeof(SBSectPVPMatchUITask).Name)
 {
 	private ulong m_matchInstanceId;
 
@@ -44,29 +44,29 @@ public sealed class SBSectPVPMatchUITask(string _1) : UITask(typeof(SBSectPVPMat
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SBSectPVPMatchUITask StartUITask(ulong _1, long _1, SBSectMatchUserSummary _1, UIIntent _1 = null, Action _1 = null)
+	public static SBSectPVPMatchUITask StartUITask(ulong p1, long p2, SBSectMatchUserSummary p3, UIIntent p4 = null, Action p5 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectPVPMatchUITask).Name);
-		uIIntentReturnable.SetParam("matchInstanceId", _1);
-		uIIntentReturnable.SetParam("matchEndTime", _1);
-		uIIntentReturnable.SetParam("matchedUserInfo", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: false, _1: false, _1) as SBSectPVPMatchUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p4, typeof(SBSectPVPMatchUITask).Name);
+		uIIntentReturnable.SetParam("matchInstanceId", p1);
+		uIIntentReturnable.SetParam("matchEndTime", p2);
+		uIIntentReturnable.SetParam("matchedUserInfo", p3);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: false, p3: false, p5) as SBSectPVPMatchUITask;
 	}
 
-	private void ExtractParam(UIIntent _1)
+	private void ExtractParam(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom)
+		if (p1 is UIIntentCustom)
 		{
-			m_matchInstanceId = ((UIIntentCustom)_1).GetStructParam<ulong>("matchInstanceId");
-			m_matchEndTime = ((UIIntentCustom)_1).GetStructParam<long>("matchEndTime");
-			m_matchedUserInfo = ((UIIntentCustom)_1).GetClassParam<SBSectMatchUserSummary>("matchedUserInfo");
+			m_matchInstanceId = ((UIIntentCustom)p1).GetStructParam<ulong>("matchInstanceId");
+			m_matchEndTime = ((UIIntentCustom)p1).GetStructParam<long>("matchEndTime");
+			m_matchedUserInfo = ((UIIntentCustom)p1).GetClassParam<SBSectMatchUserSummary>("matchedUserInfo");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnStart(_1, _1);
+		ExtractParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -79,10 +79,10 @@ public sealed class SBSectPVPMatchUITask(string _1) : UITask(typeof(SBSectPVPMat
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnResume(_1, _1);
+		ExtractParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -145,29 +145,29 @@ public sealed class SBSectPVPMatchUITask(string _1) : UITask(typeof(SBSectPVPMat
 		}
 	}
 
-	private void OnConfirm(bool _1)
+	private void OnConfirm(bool p1)
 	{
-		int num = GameStaticVar.gamePlayer._0024gaD();
-		if (num > 0 && !_1)
+		int num = GameStaticVar.gamePlayer._0024ibD();
+		if (num > 0 && !p1)
 		{
 			MessageBox.Show(string.Format(StringTableId.StringTableId_SBSectPVPMatchGiveUp.GetString(), UIUtility.TimeSpanToStringMS(new TimeSpan(0, 0, num))), () =>
 			{
-				StartPVPMatchConfirm(_1: false);
+				StartPVPMatchConfirm(p1: false);
 			}, null);
 		}
 		else
 		{
-			StartPVPMatchConfirm(_1);
+			StartPVPMatchConfirm(p1);
 		}
 	}
 
-	private void StartPVPMatchConfirm(bool _1)
+	private void StartPVPMatchConfirm(bool p1)
 	{
-		SBSectPVPMatchConfirmNetTask sBSectPVPMatchConfirmNetTask = new SBSectPVPMatchConfirmNetTask(m_matchInstanceId, _1);
+		SBSectPVPMatchConfirmNetTask sBSectPVPMatchConfirmNetTask = new SBSectPVPMatchConfirmNetTask(m_matchInstanceId, p1);
 		sBSectPVPMatchConfirmNetTask.EventOnStop += (Task task) =>
 		{
 			SBSectPVPMatchConfirmNetTask sBSectPVPMatchConfirmNetTask2 = task as SBSectPVPMatchConfirmNetTask;
-			if (!_1 || sBSectPVPMatchConfirmNetTask2 == null || sBSectPVPMatchConfirmNetTask2.Result != 0)
+			if (!p1 || sBSectPVPMatchConfirmNetTask2 == null || sBSectPVPMatchConfirmNetTask2.Result != 0)
 			{
 				if (sBSectPVPMatchConfirmNetTask2 == null || sBSectPVPMatchConfirmNetTask2.Result != 0)
 				{
@@ -181,13 +181,13 @@ public sealed class SBSectPVPMatchUITask(string _1) : UITask(typeof(SBSectPVPMat
 			}
 			else
 			{
-				UIIntent uIIntent = null;
+				UIIntent p2 = null;
 				if (CurrentIntent is UIIntentReturnable)
 				{
-					uIIntent = ((UIIntentReturnable)CurrentIntent).PrevTaskIntent;
+					p2 = ((UIIntentReturnable)CurrentIntent).PrevTaskIntent;
 				}
-				SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
-				SBSectPrepareDefenseAttackUITask.StartUITask(_1: false, sBSectChallengeInfo, uIIntent, Stop);
+				SBSectChallengeInfo p3 = GameStaticVar.gamePlayer._0024ife();
+				SBSectPrepareDefenseAttackUITask.StartUITask(p1: false, p3, p2, Stop);
 			}
 		};
 		sBSectPVPMatchConfirmNetTask.Start();

@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using BlackJack.BJFramework.Runtime;
 using BlackJack.BJFramework.Runtime.Prefab;
+using BlackJack.BJFramework.Runtime.TaskNs;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Common;
@@ -86,71 +87,71 @@ public sealed class ItemDescUIController : UIControllerBase
 
 	private Action m_actionOnUseBtnClicked;
 
-	public void ShowDescInfo(ItemType _1, int _1, GameObject _1, int _1 = 0)
+	public void ShowDescInfo(ItemType p1, int p2, GameObject p3, int p4 = 0)
 	{
-		ShowInternalInfo(_1, _1, _1, _1);
-		UpdatePanelPos(_1, _1);
+		ShowInternalInfo(p1, p2, p3, p4);
+		UpdatePanelPos(p3, p4);
 	}
 
-	public void ShowNextDesc(ItemType _1, int _1, GameObject _1)
+	public void ShowNextDesc(ItemType p1, int p2, GameObject p3)
 	{
-		ShowInternalInfo(_1, _1, _1);
-		UpdateNextPos(_1);
+		ShowInternalInfo(p1, p2, p3);
+		UpdateNextPos(p3);
 	}
 
-	public void ShowSpecialDescInfo(string _1, string _1, string _1, int _1, GameObject _1, int _1, string _1, string _1)
+	public void ShowSpecialDescInfo(string p1, string p2, string p3, int p4, GameObject p5, int p6, string p7, string p8)
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		if (m_specialItemGo != null)
 		{
 			UnityEngine.Object.Destroy(m_specialItemGo);
 		}
 		m_panelState.SetToUIStateExtra("Show");
 		m_contentState.SetToUIStateExtra("Normal");
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p1))
 		{
-			m_itemCtrl.SetActiveSafely(_1: true);
-			m_itemCtrl.SetItemInfo(_1, Rarity.Rarity_SSR, _1, _1: false);
+			m_itemCtrl.SetActiveSafely(p2: true);
+			m_itemCtrl.SetItemInfo(p1, Rarity.Rarity_SSR, p4, p4: false);
 		}
-		else if (!string.IsNullOrEmpty(_1))
+		else if (!string.IsNullOrEmpty(p7))
 		{
-			m_itemCtrl.SetActiveSafely(_1: false);
-			GameObject asset = AssetUtility.GetAsset<GameObject>(_1);
+			m_itemCtrl.SetActiveSafely(p2: false);
+			GameObject asset = AssetUtility.GetAsset<GameObject>(p7);
 			if (asset != null)
 			{
 				m_specialItemGo = GameObjectInstanteUtil.Instantiate(asset, m_itemDummy.transform);
 			}
 		}
-		else if (!string.IsNullOrEmpty(_1))
+		else if (!string.IsNullOrEmpty(p8))
 		{
-			m_itemCtrl.SetActiveSafely(_1: false);
-			GameObject asset2 = AssetUtility.GetAsset<GameObject>(_1);
+			m_itemCtrl.SetActiveSafely(p2: false);
+			GameObject asset2 = AssetUtility.GetAsset<GameObject>(p8);
 			if (asset2 != null)
 			{
 				m_specialItemGo = GameObjectInstanteUtil.Instantiate(asset2, m_nameplateDummy.transform);
 			}
 		}
-		m_nameText.text = _1;
+		m_nameText.text = p2;
 		if (m_descText != null)
 		{
 			if ((object)m_descText != null)
 			{
-				m_descText.SetContentText(_1);
+				m_descText.SetContentText(p3);
 			}
 			else
 			{
-				m_descText.text = UnderscoreLinkText.ReplaceLink(_1);
+				m_descText.text = UnderscoreLinkText.ReplaceLink(p3);
 			}
 		}
-		m_countGroup.SetActive(_1 >= 0);
-		m_countText.text = _1.ToString();
-		m_buttonGroup.SetActiveSafely(_1: false);
-		UpdatePanelPos(_1, _1);
+		m_countGroup.SetActive(p4 >= 0);
+		m_countText.text = p4.ToString();
+		m_buttonGroup.SetActiveSafely(p2: false);
+		UpdatePanelPos(p5, p6);
 	}
 
 	public void HideDesc()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		if (m_specialItemGo != null)
 		{
 			UnityEngine.Object.Destroy(m_specialItemGo);
@@ -158,12 +159,12 @@ public sealed class ItemDescUIController : UIControllerBase
 		m_actionOnUseBtnClicked = null;
 	}
 
-	public void SetUseBtn(bool _1, EUseBtnState _1, Action _1)
+	public void SetUseBtn(bool p1, EUseBtnState p2, Action p3)
 	{
-		m_buttonGroup.SetActiveSafely(_1: true);
-		m_useBtn.SetActiveSafely(_1);
-		SetBtnGroupState(_1);
-		m_actionOnUseBtnClicked = _1;
+		m_buttonGroup.SetActiveSafely(p2: true);
+		m_useBtn.SetActiveSafely(p1);
+		SetBtnGroupState(p2);
+		m_actionOnUseBtnClicked = p3;
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -176,7 +177,7 @@ public sealed class ItemDescUIController : UIControllerBase
 		m_bGButton.onClick.AddListener(ClosePanel);
 		m_bGButton.PressedAudioName = "UI_General_EmptyClick_0";
 		m_useBtn.onClick.AddListener(OnUseBtnClicked);
-		m_descText.SetContentAutoData(new LinkClickAutoShowData(false));
+		m_descText.SetContentAutoData(new LinkClickAutoShowData(p1: false));
 		m_descText.OnLinkClick.AddListener(OnContentLinkTextClick);
 	}
 
@@ -185,46 +186,46 @@ public sealed class ItemDescUIController : UIControllerBase
 		if (!(null == gameObject) && !(gameObject.GetComponent<PointDescComponent>() != null))
 		{
 			m_descComponent = GameObjectUtility.AddControllerToGameObject<PointDescComponent>(gameObject);
-			m_descComponent.SetGameObject(m_bGImage.gameObject, _1: true, null, m_bGImage.gameObject);
+			m_descComponent.SetGameObject(m_bGImage.gameObject, p2: true, null, m_bGImage.gameObject);
 			m_descComponent.EventOnClose += () =>
 			{
 				ClosePanel();
 			};
-			m_descComponent.ShowReturnBgImage(_1: false);
+			m_descComponent.ShowReturnBgImage(p1: false);
 		}
 	}
 
-	public void ShowReturnBgImage(bool _1)
+	public void ShowReturnBgImage(bool p1)
 	{
 		if (m_descComponent != null)
 		{
-			m_descComponent.ShowReturnBgImage(_1);
-			m_descComponent.enabled = _1;
+			m_descComponent.ShowReturnBgImage(p1);
+			m_descComponent.enabled = p1;
 		}
 	}
 
-	private void ShowInternalInfo(ItemType _1, int _1, GameObject _1, int _1 = 0)
+	private void ShowInternalInfo(ItemType p1, int p2, GameObject p3, int p4 = 0)
 	{
-		m_showItemType = _1;
-		m_showItemId = _1;
-		gameObject.SetActiveSafely(_1: true);
+		m_showItemType = p1;
+		m_showItemId = p2;
+		gameObject.SetActiveSafely(p2: true);
 		m_panelState.SetToUIStateExtra("Show");
-		bool flag = SoulUIUtil.IsFixSoul(_1);
+		bool flag = SoulUIUtil.IsFixSoul(p2);
 		m_contentState.SetToUIStateExtra(flag ? "Soul" : "Normal");
 		if (flag)
 		{
-			SoulUIUtil.GetSoulAllPossiblePropIds(_1, ref m_tmpPropIds);
+			SoulUIUtil.GetSoulAllPossiblePropIds(p2, ref m_tmpPropIds);
 			for (int i = 0; i < m_tmpPropIds.Count && i < m_soulPropGroup.childCount; i++)
 			{
 				CharacterUIUtility.SetPropItem((PropertiesId)m_tmpPropIds.get_Item(i), 0, m_soulPropGroup.GetChild(i).gameObject);
 			}
 		}
-		m_itemCtrl.SetItemInfo(_1, _1, "", _1: false);
-		m_itemCtrl.ShowDetailBtn(_1: true);
-		m_nameText.text = UIUtility.GetItemName(_1, _1);
+		m_itemCtrl.SetItemInfo(p1, p2, "", p4: false);
+		m_itemCtrl.ShowDetailBtn(p1: true);
+		m_nameText.text = UIUtility.GetItemName(p2, p1);
 		if (m_descText != null)
 		{
-			string itemDesc = UIUtility.GetItemDesc(_1, _1);
+			string itemDesc = UIUtility.GetItemDesc(p2, p1);
 			if ((object)m_descText != null)
 			{
 				m_descText.SetContentText(itemDesc);
@@ -234,27 +235,27 @@ public sealed class ItemDescUIController : UIControllerBase
 				m_descText.text = UnderscoreLinkText.ReplaceLink(itemDesc);
 			}
 		}
-		bool num = (_1 != ItemType.ItemType_Character && _1 != ItemType.ItemType_Currency && _1 != ItemType.ItemType_CharacterSkin && _1 != ItemType.ItemType_SpecialItem && _1 != ItemType.ItemType_FabaoLinbao && _1 != ItemType.ItemType_SouShenOriginalCard && _1 != ItemType.ItemType_ShowItem) & !flag;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		bool num = (p1 != ItemType.ItemType_Character && p1 != ItemType.ItemType_Currency && p1 != ItemType.ItemType_CharacterSkin && p1 != ItemType.ItemType_SpecialItem && p1 != ItemType.ItemType_FabaoLinbao && p1 != ItemType.ItemType_SouShenOriginalCard && p1 != ItemType.ItemType_ShowItem) & !flag;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if (num && !configDataItemInfo.DirectUse)
 		{
 			m_countGroup.SetActive(value: true);
-			m_countText.text = projectUPlayerContext.GamePlayer._0024Qtd(_1, _1).ToString();
+			m_countText.text = projectUPlayerContext.GamePlayer._0024Sud(p2, p1).ToString();
 		}
 		else
 		{
 			m_countGroup.SetActive(value: false);
 		}
-		m_buttonGroup.SetActiveSafely(_1: false);
-		bool flag2 = SpecificMaterialUtility.IsTimeLimitItem(_1, out var _2);
-		m_timeLimitText.SetTextSafely(_2);
-		m_timeLimitText.SetActiveSafely(flag2);
+		m_buttonGroup.SetActiveSafely(p2: false);
+		bool p5 = SpecificMaterialUtility.IsTimeLimitItem(p2, out var p6);
+		m_timeLimitText.SetTextSafely(p6);
+		m_timeLimitText.SetActiveSafely(p5);
 	}
 
-	private void SetBtnGroupState(EUseBtnState _1)
+	private void SetBtnGroupState(EUseBtnState p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case EUseBtnState.Use:
 			m_buttonGroupStateCtrl.SetToUIStateExtra("Use");
@@ -272,11 +273,11 @@ public sealed class ItemDescUIController : UIControllerBase
 			Action actionOnUseBtnClicked = m_actionOnUseBtnClicked;
 			m_actionOnUseBtnClicked = null;
 			actionOnUseBtnClicked();
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
 		ItemUseNetTask task = new ItemUseNetTask(m_showItemId, m_showItemType, 1);
-		task.EventOnStop += delegate
+		task.EventOnStop += (Task p1) =>
 		{
 			if (task.Result != 0)
 			{
@@ -284,8 +285,8 @@ public sealed class ItemDescUIController : UIControllerBase
 			}
 			else
 			{
-				Singleton<EventManager>.Instance._0024wNb(EventID.Bag_ItemUseSuccess, m_showItemId, m_showItemType);
-				gameObject.SetActiveSafely(_1: false);
+				Singleton<EventManager>.Instance._0024cOb(EventID.Bag_ItemUseSuccess, m_showItemId, m_showItemType);
+				gameObject.SetActiveSafely(p2: false);
 			}
 		};
 		task.Start();
@@ -295,9 +296,9 @@ public sealed class ItemDescUIController : UIControllerBase
 	{
 	}
 
-	private void UpdatePanelPos(GameObject _1, int _1)
+	private void UpdatePanelPos(GameObject p1, int p2)
 	{
-		Vector3 position = _1.transform.position;
+		Vector3 position = p1.transform.position;
 		gameObject.transform.position = position;
 		RectTransform rectTransform = gameObject.transform as RectTransform;
 		LayoutRebuilder.ForceRebuildLayoutImmediate(gameObject.transform as RectTransform);
@@ -305,9 +306,9 @@ public sealed class ItemDescUIController : UIControllerBase
 		{
 			return;
 		}
-		if (_1 == 0)
+		if (p2 == 0)
 		{
-			float num = _1.GetComponent<RectTransform>().rect.height * 0.5f;
+			float num = p1.GetComponent<RectTransform>().rect.height * 0.5f;
 			float x = 0f;
 			float num2 = 0f;
 			RectTransform rectTransform2 = gameObject.transform.parent.transform as RectTransform;
@@ -347,7 +348,7 @@ public sealed class ItemDescUIController : UIControllerBase
 		}
 		else
 		{
-			float num6 = _1.GetComponent<RectTransform>().rect.height * 0.5f;
+			float num6 = p1.GetComponent<RectTransform>().rect.height * 0.5f;
 			float num7 = 290f + num6;
 			if (position.x > 0.5f)
 			{
@@ -366,13 +367,13 @@ public sealed class ItemDescUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateNextPos(GameObject _1)
+	public void UpdateNextPos(GameObject p1)
 	{
-		Vector3 position = _1.transform.position;
+		Vector3 position = p1.transform.position;
 		gameObject.transform.position = position;
 		RectTransform rectTransform = gameObject.transform as RectTransform;
 		LayoutRebuilder.ForceRebuildLayoutImmediate(gameObject.transform as RectTransform);
-		float num = _1.GetComponent<RectTransform>().rect.height * 0.5f;
+		float num = p1.GetComponent<RectTransform>().rect.height * 0.5f;
 		float num2 = 180f + num;
 		if (position.x > 0.5f)
 		{
@@ -397,9 +398,9 @@ public sealed class ItemDescUIController : UIControllerBase
 
 	private void ClosePanel()
 	{
-		m_panelState.SetToUIStateExtra("Close", _1: false, _1: false, delegate
+		m_panelState.SetToUIStateExtra("Close", p2: false, p3: false, (bool p1) =>
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			if (m_specialItemGo != null)
 			{
 				UnityEngine.Object.Destroy(m_specialItemGo);
@@ -407,11 +408,11 @@ public sealed class ItemDescUIController : UIControllerBase
 		});
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
 		if (EventOnLinkCb != null)
 		{
-			EventOnLinkCb(m_showItemId, _1, _1);
+			EventOnLinkCb(m_showItemId, p1, p2);
 		}
 	}
 }

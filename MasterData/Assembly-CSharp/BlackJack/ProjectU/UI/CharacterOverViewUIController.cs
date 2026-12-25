@@ -88,15 +88,15 @@ public class CharacterOverViewUIController : UIControllerBase
 
 	public event Action EventOnUIHideButtonClick;
 
-	public UIProcess CreateShowPanelState(bool _1)
+	public UIProcess CreateShowPanelState(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "ListToPreview" : "DetailToPreview", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "ListToPreview" : "DetailToPreview", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public UIProcess CreateClosePanelState(bool _1)
+	public UIProcess CreateClosePanelState(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "PreviewToList" : "PreviewToDetail", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "PreviewToList" : "PreviewToDetail", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -126,17 +126,17 @@ public class CharacterOverViewUIController : UIControllerBase
 		m_heroWrap.actionOnClick = OnActorClick;
 		m_dialogUICtrl = GameObjectUtility.AddControllerToGameObject<CharacterDialogUIController>(m_dialogObj);
 		gameObject.SetActive(value: true);
-		m_vertical_yup = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CharacterOverViewVerticalUpYUp);
-		m_vertical_ydown = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CharacterOverViewVerticalUpYDown);
-		m_vertical_xright = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CharacterOverViewVerticalUpXRight);
-		m_vertical_xleft = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CharacterOverViewVerticalUpXLeft);
-		m_horizon_yup = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CharacterOverViewHorizonYup);
-		m_horizon_yDown = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CharacterOverViewHorizonYDown);
-		m_horizon_xright = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CharacterOverViewHorizonXRight);
-		m_horizon_xleft = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_CharacterOverViewHorizonXLeft);
+		m_vertical_yup = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_CharacterOverViewVerticalUpYUp);
+		m_vertical_ydown = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_CharacterOverViewVerticalUpYDown);
+		m_vertical_xright = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_CharacterOverViewVerticalUpXRight);
+		m_vertical_xleft = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_CharacterOverViewVerticalUpXLeft);
+		m_horizon_yup = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_CharacterOverViewHorizonYup);
+		m_horizon_yDown = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_CharacterOverViewHorizonYDown);
+		m_horizon_xright = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_CharacterOverViewHorizonXRight);
+		m_horizon_xleft = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_CharacterOverViewHorizonXLeft);
 	}
 
-	private void OnActorClick(FlatActorWrap _1)
+	private void OnActorClick(FlatActorWrap p1)
 	{
 		if (!m_beginBgDrag)
 		{
@@ -149,19 +149,19 @@ public class CharacterOverViewUIController : UIControllerBase
 		m_isShowBtnAndWorldPanel = true;
 	}
 
-	public void UpdateViewInHeroOverView(CharacterShowInfo _1)
+	public void UpdateViewInHeroOverView(CharacterShowInfo p1)
 	{
-		m_heroWrap.SetActor(_1.m_info._0024NIC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
+		m_heroWrap.SetActor(p1.m_info._0024JJC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
 		m_heroWrap.SetNormalColor();
 		m_heroWrap.Stop(0f);
-		m_dialogUICtrl.InitDialog(_1.m_info._0024NIC(), CharacterDialogUIController.DialogShowState.OverView, m_heroWrap);
+		m_dialogUICtrl.InitDialog(p1.m_info._0024JJC(), CharacterDialogUIController.DialogShowState.OverView, m_heroWrap);
 	}
 
-	public void SetUIParams(Vector2 _1, Vector2 _1, float _1)
+	public void SetUIParams(Vector2 p1, Vector2 p2, float p3)
 	{
 		RectTransform component = m_bgImage.GetComponent<RectTransform>();
-		component.sizeDelta = _1;
-		component.localScale = _1;
+		component.sizeDelta = p1;
+		component.localScale = p2;
 		gameObject.transform.localPosition = new Vector3(0f, 0f);
 		m_hideButton.transform.localPosition = m_hideButtonPos;
 		m_hideSwitchButton.transform.localPosition = m_hdeSwitchButtonPos;
@@ -169,7 +169,7 @@ public class CharacterOverViewUIController : UIControllerBase
 		SwitchCharMode();
 	}
 
-	private void OnBgTriggerBeginDrag(GameObject _1, PointerEventData _1)
+	private void OnBgTriggerBeginDrag(GameObject p1, PointerEventData p2)
 	{
 		if (Input.touchCount <= 1)
 		{
@@ -227,7 +227,7 @@ public class CharacterOverViewUIController : UIControllerBase
 		}
 	}
 
-	private void OnBgTriggerDrag(GameObject _1, PointerEventData _1)
+	private void OnBgTriggerDrag(GameObject p1, PointerEventData p2)
 	{
 		if (Input.touchCount > 1)
 		{
@@ -236,27 +236,27 @@ public class CharacterOverViewUIController : UIControllerBase
 		else if (Input.touchCount == 1 && m_touchNum > 1)
 		{
 			m_touchNum = Input.touchCount;
-			OnBgTriggerBeginDrag(_1, _1);
+			OnBgTriggerBeginDrag(p1, p2);
 		}
 		else
 		{
-			Vector3 vector = new Vector3(_1.delta.x, _1.delta.y);
-			HeroCharUIController_OnDragHeroChar(vector);
+			Vector3 p3 = new Vector3(p2.delta.x, p2.delta.y);
+			HeroCharUIController_OnDragHeroChar(p3);
 		}
 	}
 
-	private void OnBgTriggerEndDrag(GameObject _1, PointerEventData _1)
+	private void OnBgTriggerEndDrag(GameObject p1, PointerEventData p2)
 	{
 		m_beginBgDrag = false;
 	}
 
-	private void HeroCharUIController_OnDragHeroChar(Vector3 _1)
+	private void HeroCharUIController_OnDragHeroChar(Vector3 p1)
 	{
 		RectTransform component = gameObject.transform.GetComponent<RectTransform>();
 		Vector2 vector = UIUtility.ScreenToLocalPosition(Vector2.zero, component, GetComponentInParent<Camera>());
-		_1 = UIUtility.ScreenToLocalPosition(_1, component, GetComponentInParent<Camera>()) - vector;
+		p1 = UIUtility.ScreenToLocalPosition(p1, component, GetComponentInParent<Camera>()) - vector;
 		Vector3 zero = Vector3.zero;
-		zero = gameObject.transform.localPosition + _1;
+		zero = gameObject.transform.localPosition + p1;
 		int num = 0;
 		int num2 = 0;
 		int num3 = 0;
@@ -287,9 +287,9 @@ public class CharacterOverViewUIController : UIControllerBase
 				return;
 			}
 		}
-		gameObject.transform.localPosition += _1;
-		m_hideButton.transform.localPosition -= _1;
-		m_hideSwitchButton.transform.localPosition -= _1;
+		gameObject.transform.localPosition += p1;
+		m_hideButton.transform.localPosition -= p1;
+		m_hideSwitchButton.transform.localPosition -= p1;
 	}
 
 	public void SwitchCharMode()
@@ -331,11 +331,11 @@ public class CharacterOverViewUIController : UIControllerBase
 		SetUIHideButtonAndWordPanel(m_isShowBtnAndWorldPanel);
 	}
 
-	private void SetUIHideButtonAndWordPanel(bool _1)
+	private void SetUIHideButtonAndWordPanel(bool p1)
 	{
-		m_hideButton.SetActiveSafely(_1);
-		m_hideSwitchButton.SetActiveSafely(_1);
-		if (!_1)
+		m_hideButton.SetActiveSafely(p1);
+		m_hideSwitchButton.SetActiveSafely(p1);
+		if (!p1)
 		{
 			m_dialogUICtrl.StopPerformace();
 		}

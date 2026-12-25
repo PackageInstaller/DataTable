@@ -61,18 +61,18 @@ public class XiYouRogueEnterRelicsSelectUIController : UIControllerBase
 		m_relicPool.EventOnPoolObjectCreated += OnRelicPoolObjectCreate;
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanelInfo(bool _1)
+	public void UpdatePanelInfo(bool p1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(XiYouRogueEnterUIUtil.GameId);
 		if (gamePlayer != null && configDataXiyouGameInfo != null)
 		{
-			gamePlayer._0024Lae(XiYouRogueEnterUIUtil.GameId);
+			gamePlayer._0024Nbe(XiYouRogueEnterUIUtil.GameId);
 			m_allRefinerIds.Clear();
 			m_allRefinerIds.AddRange(configDataXiyouGameInfo.AllMonsterRefinerIdList);
 			m_allRelicIds.Clear();
@@ -91,7 +91,7 @@ public class XiYouRogueEnterRelicsSelectUIController : UIControllerBase
 		}
 	}
 
-	public static bool IsRelicUnlock(int _1)
+	public static bool IsRelicUnlock(int p1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(XiYouRogueEnterUIUtil.GameId);
@@ -99,10 +99,10 @@ public class XiYouRogueEnterRelicsSelectUIController : UIControllerBase
 		{
 			return false;
 		}
-		return gamePlayer._0024nae(XiYouRogueEnterUIUtil.GameId).Contains(_1);
+		return gamePlayer._0024pbe(XiYouRogueEnterUIUtil.GameId).Contains(p1);
 	}
 
-	public static bool IsRefinerUnlock(int _1)
+	public static bool IsRefinerUnlock(int p1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(XiYouRogueEnterUIUtil.GameId);
@@ -110,34 +110,34 @@ public class XiYouRogueEnterRelicsSelectUIController : UIControllerBase
 		{
 			return false;
 		}
-		return gamePlayer._0024Mae(XiYouRogueEnterUIUtil.GameId).Contains(_1);
+		return gamePlayer._0024Obe(XiYouRogueEnterUIUtil.GameId).Contains(p1);
 	}
 
-	private void UpdateScroll(LoopHorizontalScrollRect _1, int _1, int _1)
+	private void UpdateScroll(LoopHorizontalScrollRect p1, int p2, int p3)
 	{
-		_1.enabled = true;
-		float horizontalNormalizedPosition = _1.horizontalNormalizedPosition;
-		_1.totalCount = _1;
-		_1.RefillCells(_1);
-		_1.horizontalNormalizedPosition = ((_1 == 0) ? 0f : horizontalNormalizedPosition);
+		p1.enabled = true;
+		float horizontalNormalizedPosition = p1.horizontalNormalizedPosition;
+		p1.totalCount = p3;
+		p1.RefillCells(p2);
+		p1.horizontalNormalizedPosition = ((p2 == 0) ? 0f : horizontalNormalizedPosition);
 		for (int i = 0; i < 5; i++)
 		{
-			_1.horizontalNormalizedPosition = _1.horizontalNormalizedPosition;
+			p1.horizontalNormalizedPosition = p1.horizontalNormalizedPosition;
 		}
-		LayoutRebuilder.ForceRebuildLayoutImmediate(_1.content);
-		float x = _1.GetComponent<RectTransform>().rect.size.x;
-		float x2 = _1.content.rect.size.x;
+		LayoutRebuilder.ForceRebuildLayoutImmediate(p1.content);
+		float x = p1.GetComponent<RectTransform>().rect.size.x;
+		float x2 = p1.content.rect.size.x;
 		if (x2 < x)
 		{
-			_1.enabled = false;
-			_1.content.anchoredPosition = new Vector2((x - x2) / 2f, _1.content.anchoredPosition.y);
+			p1.enabled = false;
+			p1.content.anchoredPosition = new Vector2((x - x2) / 2f, p1.content.anchoredPosition.y);
 		}
 	}
 
-	private int RefinerSortFun(int _1, int _1)
+	private int RefinerSortFun(int p1, int p2)
 	{
-		bool flag = IsRefinerUnlock(_1);
-		bool flag2 = IsRefinerUnlock(_1);
+		bool flag = IsRefinerUnlock(p1);
+		bool flag2 = IsRefinerUnlock(p2);
 		if (flag != flag2)
 		{
 			if (!flag)
@@ -146,13 +146,13 @@ public class XiYouRogueEnterRelicsSelectUIController : UIControllerBase
 			}
 			return -1;
 		}
-		return _1 - _1;
+		return p1 - p2;
 	}
 
-	private int RelicSortFun(int _1, int _1)
+	private int RelicSortFun(int p1, int p2)
 	{
-		bool flag = IsRelicUnlock(_1);
-		bool flag2 = IsRelicUnlock(_1);
+		bool flag = IsRelicUnlock(p1);
+		bool flag2 = IsRelicUnlock(p2);
 		if (flag != flag2)
 		{
 			if (!flag)
@@ -161,20 +161,20 @@ public class XiYouRogueEnterRelicsSelectUIController : UIControllerBase
 			}
 			return -1;
 		}
-		return _1 - _1;
+		return p1 - p2;
 	}
 
-	private void OnRefinerPoolObjectCreate(string _1, GameObject _1)
+	private void OnRefinerPoolObjectCreate(string p1, GameObject p2)
 	{
-		XiYouRogueEnterRefinerItemUIController xiYouRogueEnterRefinerItemUIController = GameObjectUtility.AddControllerToGameObject<XiYouRogueEnterRefinerItemUIController>(_1);
+		XiYouRogueEnterRefinerItemUIController xiYouRogueEnterRefinerItemUIController = GameObjectUtility.AddControllerToGameObject<XiYouRogueEnterRefinerItemUIController>(p2);
 		xiYouRogueEnterRefinerItemUIController.Init(xiYouRogueEnterRefinerItemUIController);
 		xiYouRogueEnterRefinerItemUIController.EventOnUIItemClick = OnRefinerItemClick;
 		xiYouRogueEnterRefinerItemUIController.EventOnUIItemNeedFill = OnRefinerItemFill;
 	}
 
-	private void OnRefinerItemClick(UIControllerBase _1)
+	private void OnRefinerItemClick(UIControllerBase p1)
 	{
-		XiYouRogueEnterRefinerItemUIController xiYouRogueEnterRefinerItemUIController = _1 as XiYouRogueEnterRefinerItemUIController;
+		XiYouRogueEnterRefinerItemUIController xiYouRogueEnterRefinerItemUIController = p1 as XiYouRogueEnterRefinerItemUIController;
 		if (!IsRefinerUnlock(xiYouRogueEnterRefinerItemUIController.RefinerId))
 		{
 			return;
@@ -198,24 +198,24 @@ public class XiYouRogueEnterRelicsSelectUIController : UIControllerBase
 		UpdateStartBtnState();
 	}
 
-	private void OnRefinerItemFill(UIControllerBase _1)
+	private void OnRefinerItemFill(UIControllerBase p1)
 	{
-		XiYouRogueEnterRefinerItemUIController xiYouRogueEnterRefinerItemUIController = _1 as XiYouRogueEnterRefinerItemUIController;
+		XiYouRogueEnterRefinerItemUIController xiYouRogueEnterRefinerItemUIController = p1 as XiYouRogueEnterRefinerItemUIController;
 		xiYouRogueEnterRefinerItemUIController.UpdateView(m_allRefinerIds.get_Item(xiYouRogueEnterRefinerItemUIController.ItemIndex));
 		xiYouRogueEnterRefinerItemUIController.UpdateSelect(SelectRefinerId);
 	}
 
-	private void OnRelicPoolObjectCreate(string _1, GameObject _1)
+	private void OnRelicPoolObjectCreate(string p1, GameObject p2)
 	{
-		XiYouRogueEnterRelicItemUIController xiYouRogueEnterRelicItemUIController = GameObjectUtility.AddControllerToGameObject<XiYouRogueEnterRelicItemUIController>(_1);
+		XiYouRogueEnterRelicItemUIController xiYouRogueEnterRelicItemUIController = GameObjectUtility.AddControllerToGameObject<XiYouRogueEnterRelicItemUIController>(p2);
 		xiYouRogueEnterRelicItemUIController.Init(xiYouRogueEnterRelicItemUIController);
 		xiYouRogueEnterRelicItemUIController.EventOnUIItemClick = OnRelicItemClick;
 		xiYouRogueEnterRelicItemUIController.EventOnUIItemNeedFill = OnRelicItemFill;
 	}
 
-	private void OnRelicItemClick(UIControllerBase _1)
+	private void OnRelicItemClick(UIControllerBase p1)
 	{
-		XiYouRogueEnterRelicItemUIController xiYouRogueEnterRelicItemUIController = _1 as XiYouRogueEnterRelicItemUIController;
+		XiYouRogueEnterRelicItemUIController xiYouRogueEnterRelicItemUIController = p1 as XiYouRogueEnterRelicItemUIController;
 		if (!IsRelicUnlock(xiYouRogueEnterRelicItemUIController.RelicId))
 		{
 			return;
@@ -239,9 +239,9 @@ public class XiYouRogueEnterRelicsSelectUIController : UIControllerBase
 		UpdateStartBtnState();
 	}
 
-	private void OnRelicItemFill(UIControllerBase _1)
+	private void OnRelicItemFill(UIControllerBase p1)
 	{
-		XiYouRogueEnterRelicItemUIController xiYouRogueEnterRelicItemUIController = _1 as XiYouRogueEnterRelicItemUIController;
+		XiYouRogueEnterRelicItemUIController xiYouRogueEnterRelicItemUIController = p1 as XiYouRogueEnterRelicItemUIController;
 		xiYouRogueEnterRelicItemUIController.UpdateView(m_allRelicIds.get_Item(xiYouRogueEnterRelicItemUIController.ItemIndex));
 		xiYouRogueEnterRelicItemUIController.UpdateSelect(SelectRelicId);
 	}

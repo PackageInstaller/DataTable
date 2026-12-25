@@ -24,32 +24,32 @@ public class DelegateDispatchDetailActorUIController : UIControllerBase
 	[AutoBind("./Frame", AutoBindAttribute.InitState.NotInit, false)]
 	private Image m_frame;
 
-	public void UpdateView(int _1, bool _1, bool _1)
+	public void UpdateView(int p1, bool p2, bool p3)
 	{
-		if (_1 & _1)
+		if (p3 & p2)
 		{
 			m_icon.sprite = AssetUtility.GetSprite("Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/ShanHeZhi_XieLi_HeadIcon.png@ShanHeZhi_XieLi_HeadIcon");
 			m_icon.enabled = true;
 			m_frame.enabled = false;
-			SetState(false, true);
+			SetState(p1: false, p2: true);
 		}
 		else
 		{
-			UIUtility.SetSmallHeadIcon(m_icon, m_frame, _1);
-			SetState(_1, _1);
+			UIUtility.SetSmallHeadIcon(m_icon, m_frame, p1);
+			SetState(p2, p3);
 		}
 	}
 
-	private void SetState(bool _1, bool _1)
+	private void SetState(bool p1, bool p2)
 	{
 		string empty = string.Empty;
-		empty = ((!_1) ? GetStateName(_1 ? EState.CooperateNormal : EState.Normal) : GetStateName((!_1) ? EState.Empty : EState.CooperateEmpty));
+		empty = ((!p1) ? GetStateName(p2 ? EState.CooperateNormal : EState.Normal) : GetStateName((!p2) ? EState.Empty : EState.CooperateEmpty));
 		m_mainStateCtrl.SetToUIStateExtra(empty);
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.Normal => "Normal", 
 			EState.Empty => "Empty", 

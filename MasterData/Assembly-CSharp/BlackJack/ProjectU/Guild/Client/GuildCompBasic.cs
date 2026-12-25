@@ -5,14 +5,14 @@ namespace BlackJack.ProjectU.Guild.Client;
 
 public class GuildCompBasic : GuildCompBasicBase, IGuildCompBasic, IGuildCompBasicBase, IGuildCompBase, IGuildBasicBase, IGuildBasic
 {
-	public GuildCompBasic(IGuildCompOwner _1, IGuildBasicDataContainer _1, IGuildContextEnv _1)
-		: base(_1, _1, _1)
+	public GuildCompBasic(IGuildCompOwner p1, IGuildBasicDataContainer p2, IGuildContextEnv p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	public override void OnGuildNameModify(string _1)
+	public override void OnGuildNameModify(string p1)
 	{
-		m_dcBase._0024WcC(_1);
-		_0024JbC(DateTime.MinValue);
+		m_dcBase._0024RdC(p1);
+		_0024EcC(DateTime.MinValue);
 	}
 }

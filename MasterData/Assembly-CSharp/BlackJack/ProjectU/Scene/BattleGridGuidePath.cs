@@ -11,17 +11,17 @@ public class BattleGridGuidePath : BattleGridPrefab
 
 	public override Vector3 Offset => new Vector3(0f, 0.004f, 0f);
 
-	public BattleGridGuidePath(GameObject _1)
-		: base(_1)
+	public BattleGridGuidePath(GameObject p1)
+		: base(p1)
 	{
-		_1.transform.rotation = Quaternion.identity;
-		_1.transform.localScale = Vector3.one;
+		p1.transform.rotation = Quaternion.identity;
+		p1.transform.localScale = Vector3.one;
 	}
 
-	public void InitRendererComponent(Mesh _1)
+	public void InitRendererComponent(Mesh p1)
 	{
 		m_decalMeshFilter = m_gameObject.GetOrAddComponent<MeshFilter>();
-		m_decalMeshFilter.sharedMesh = _1;
+		m_decalMeshFilter.sharedMesh = p1;
 		m_decalMeshRenderer = m_gameObject.GetOrAddComponent<MeshRenderer>();
 		m_decalMeshRenderer.lightProbeUsage = LightProbeUsage.Off;
 		m_decalMeshRenderer.reflectionProbeUsage = ReflectionProbeUsage.Off;
@@ -29,20 +29,20 @@ public class BattleGridGuidePath : BattleGridPrefab
 		m_decalMeshRenderer.shadowCastingMode = ShadowCastingMode.Off;
 	}
 
-	public void UpdateGridMaterial(Color _1, ref Material _1)
+	public void UpdateGridMaterial(Color p1, ref Material p2)
 	{
-		m_decalMeshRenderer.material = _1;
-		UpdateVertexColor(_1);
+		m_decalMeshRenderer.material = p2;
+		UpdateVertexColor(p1);
 	}
 
-	public GuideGridType CalculateGridTypeAndRotation(BattleGrid _1, BattleGrid _1, BattleGrid _1)
+	public GuideGridType CalculateGridTypeAndRotation(BattleGrid p1, BattleGrid p2, BattleGrid p3)
 	{
 		GuideGridType result;
-		if (_1 == null)
+		if (p1 == null)
 		{
 			result = GuideGridType.Begin;
-			int num = _1._0024DH().m_x - _1._0024DH().m_x;
-			int num2 = _1._0024DH().m_y - _1._0024DH().m_y;
+			int num = p3._0024DH().m_x - p2._0024DH().m_x;
+			int num2 = p3._0024DH().m_y - p2._0024DH().m_y;
 			if (num != 0 && num2 != 0)
 			{
 				throw new Exception("error data!");
@@ -68,11 +68,11 @@ public class BattleGridGuidePath : BattleGridPrefab
 				break;
 			}
 		}
-		else if (_1 == null)
+		else if (p3 == null)
 		{
 			result = GuideGridType.End;
-			int num3 = _1._0024DH().m_x - _1._0024DH().m_x;
-			int num4 = _1._0024DH().m_y - _1._0024DH().m_y;
+			int num3 = p2._0024DH().m_x - p1._0024DH().m_x;
+			int num4 = p2._0024DH().m_y - p1._0024DH().m_y;
 			if (num3 != 0 && num4 != 0)
 			{
 				throw new Exception("error data!");
@@ -100,14 +100,14 @@ public class BattleGridGuidePath : BattleGridPrefab
 		}
 		else
 		{
-			int num5 = _1._0024DH().m_x - _1._0024DH().m_x;
-			int num6 = _1._0024DH().m_y - _1._0024DH().m_y;
+			int num5 = p2._0024DH().m_x - p1._0024DH().m_x;
+			int num6 = p2._0024DH().m_y - p1._0024DH().m_y;
 			if (num5 != 0 && num6 != 0)
 			{
 				throw new Exception("error data!");
 			}
-			int num7 = _1._0024DH().m_x - _1._0024DH().m_x;
-			int num8 = _1._0024DH().m_y - _1._0024DH().m_y;
+			int num7 = p3._0024DH().m_x - p2._0024DH().m_x;
+			int num8 = p3._0024DH().m_y - p2._0024DH().m_y;
 			if (num7 != 0 && num8 != 0)
 			{
 				throw new Exception("error data!");
@@ -167,9 +167,9 @@ public class BattleGridGuidePath : BattleGridPrefab
 		UnityEngine.Object.Destroy(m_gameObject);
 	}
 
-	protected override void UpdateVertexColor(Color _1)
+	protected override void UpdateVertexColor(Color p1)
 	{
-		_1.b = m_rotate;
-		base.UpdateVertexColor(_1);
+		p1.b = m_rotate;
+		base.UpdateVertexColor(p1);
 	}
 }

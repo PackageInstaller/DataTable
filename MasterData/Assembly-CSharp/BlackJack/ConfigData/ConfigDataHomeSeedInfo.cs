@@ -245,7 +245,7 @@ public sealed class ConfigDataHomeSeedInfo : IMessage<ConfigDataHomeSeedInfo>, I
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHomeSeedInfo()
@@ -253,24 +253,24 @@ public sealed class ConfigDataHomeSeedInfo : IMessage<ConfigDataHomeSeedInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHomeSeedInfo(ConfigDataHomeSeedInfo _1)
+	public ConfigDataHomeSeedInfo(ConfigDataHomeSeedInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CompleteTime_ = _1.CompleteTime_;
-		Produce_ = _1.Produce_.Clone();
-		Produce2_ = _1.Produce2_;
-		SoilIcon_ = _1.SoilIcon_;
-		SeedingIcon_ = _1.SeedingIcon_;
-		RipeIcon_ = _1.RipeIcon_;
-		SeedIcon_ = _1.SeedIcon_;
-		SeedType_ = _1.SeedType_;
-		Percentage_ = _1.Percentage_;
-		SeedItemID_ = _1.SeedItemID_;
-		SeedEvents_ = _1.SeedEvents_.Clone();
-		IsMutexWithAuto_ = _1.IsMutexWithAuto_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CompleteTime_ = p1.CompleteTime_;
+		Produce_ = p1.Produce_.Clone();
+		Produce2_ = p1.Produce2_;
+		SoilIcon_ = p1.SoilIcon_;
+		SeedingIcon_ = p1.SeedingIcon_;
+		RipeIcon_ = p1.RipeIcon_;
+		SeedIcon_ = p1.SeedIcon_;
+		SeedType_ = p1.SeedType_;
+		Percentage_ = p1.Percentage_;
+		SeedItemID_ = p1.SeedItemID_;
+		SeedEvents_ = p1.SeedEvents_.Clone();
+		IsMutexWithAuto_ = p1.IsMutexWithAuto_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -280,79 +280,79 @@ public sealed class ConfigDataHomeSeedInfo : IMessage<ConfigDataHomeSeedInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHomeSeedInfo);
+		return Equals(p1 as ConfigDataHomeSeedInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHomeSeedInfo _1)
+	public bool Equals(ConfigDataHomeSeedInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CompleteTime != _1.CompleteTime)
+		if (CompleteTime != p1.CompleteTime)
 		{
 			return false;
 		}
-		if (!Produce_.Equals(_1.Produce_))
+		if (!Produce_.Equals(p1.Produce_))
 		{
 			return false;
 		}
-		if (Produce2 != _1.Produce2)
+		if (Produce2 != p1.Produce2)
 		{
 			return false;
 		}
-		if (SoilIcon != _1.SoilIcon)
+		if (SoilIcon != p1.SoilIcon)
 		{
 			return false;
 		}
-		if (SeedingIcon != _1.SeedingIcon)
+		if (SeedingIcon != p1.SeedingIcon)
 		{
 			return false;
 		}
-		if (RipeIcon != _1.RipeIcon)
+		if (RipeIcon != p1.RipeIcon)
 		{
 			return false;
 		}
-		if (SeedIcon != _1.SeedIcon)
+		if (SeedIcon != p1.SeedIcon)
 		{
 			return false;
 		}
-		if (SeedType != _1.SeedType)
+		if (SeedType != p1.SeedType)
 		{
 			return false;
 		}
-		if (Percentage != _1.Percentage)
+		if (Percentage != p1.Percentage)
 		{
 			return false;
 		}
-		if (SeedItemID != _1.SeedItemID)
+		if (SeedItemID != p1.SeedItemID)
 		{
 			return false;
 		}
-		if (!SeedEvents_.Equals(_1.SeedEvents_))
+		if (!SeedEvents_.Equals(p1.SeedEvents_))
 		{
 			return false;
 		}
-		if (IsMutexWithAuto != _1.IsMutexWithAuto)
+		if (IsMutexWithAuto != p1.IsMutexWithAuto)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -423,73 +423,73 @@ public sealed class ConfigDataHomeSeedInfo : IMessage<ConfigDataHomeSeedInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CompleteTime != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CompleteTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CompleteTime);
 		}
-		Produce_.WriteTo(_1, _repeated_Produce_codec);
+		Produce_.WriteTo(p1, _repeated_Produce_codec);
 		if (Produce2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Produce2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Produce2);
 		}
 		if (SoilIcon.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(SoilIcon);
+			p1.WriteRawTag(50);
+			p1.WriteString(SoilIcon);
 		}
 		if (SeedingIcon.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(SeedingIcon);
+			p1.WriteRawTag(58);
+			p1.WriteString(SeedingIcon);
 		}
 		if (RipeIcon.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(RipeIcon);
+			p1.WriteRawTag(66);
+			p1.WriteString(RipeIcon);
 		}
 		if (SeedIcon.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(SeedIcon);
+			p1.WriteRawTag(74);
+			p1.WriteString(SeedIcon);
 		}
 		if (SeedType != SeedType.SeedType_None)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteEnum((int)SeedType);
+			p1.WriteRawTag(80);
+			p1.WriteEnum((int)SeedType);
 		}
 		if (Percentage != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(Percentage);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(Percentage);
 		}
 		if (SeedItemID != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(SeedItemID);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(SeedItemID);
 		}
-		SeedEvents_.WriteTo(_1, _repeated_SeedEvents_codec);
+		SeedEvents_.WriteTo(p1, _repeated_SeedEvents_codec);
 		if (IsMutexWithAuto)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteBool(IsMutexWithAuto);
+			p1.WriteRawTag(112);
+			p1.WriteBool(IsMutexWithAuto);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -555,24 +555,24 @@ public sealed class ConfigDataHomeSeedInfo : IMessage<ConfigDataHomeSeedInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHomeSeedInfo _1)
+	public void MergeFrom(ConfigDataHomeSeedInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CompleteTime != 0)
+		if (p1.CompleteTime != 0)
 		{
-			CompleteTime = _1.CompleteTime;
+			CompleteTime = p1.CompleteTime;
 		}
 		if (Produce_ == CommonFields.DefaultItemInfos)
 		{
 			Produce_ = CommonFields.TempItemInfos;
-			Produce_.Add(_1.Produce_);
+			Produce_.Add(p1.Produce_);
 			if (Produce_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -584,44 +584,44 @@ public sealed class ConfigDataHomeSeedInfo : IMessage<ConfigDataHomeSeedInfo>, I
 		}
 		else
 		{
-			Produce_.Add(_1.Produce_);
+			Produce_.Add(p1.Produce_);
 		}
-		if (_1.Produce2 != 0)
+		if (p1.Produce2 != 0)
 		{
-			Produce2 = _1.Produce2;
+			Produce2 = p1.Produce2;
 		}
-		if (_1.SoilIcon.Length != 0)
+		if (p1.SoilIcon.Length != 0)
 		{
-			SoilIcon = _1.SoilIcon;
+			SoilIcon = p1.SoilIcon;
 		}
-		if (_1.SeedingIcon.Length != 0)
+		if (p1.SeedingIcon.Length != 0)
 		{
-			SeedingIcon = _1.SeedingIcon;
+			SeedingIcon = p1.SeedingIcon;
 		}
-		if (_1.RipeIcon.Length != 0)
+		if (p1.RipeIcon.Length != 0)
 		{
-			RipeIcon = _1.RipeIcon;
+			RipeIcon = p1.RipeIcon;
 		}
-		if (_1.SeedIcon.Length != 0)
+		if (p1.SeedIcon.Length != 0)
 		{
-			SeedIcon = _1.SeedIcon;
+			SeedIcon = p1.SeedIcon;
 		}
-		if (_1.SeedType != SeedType.SeedType_None)
+		if (p1.SeedType != SeedType.SeedType_None)
 		{
-			SeedType = _1.SeedType;
+			SeedType = p1.SeedType;
 		}
-		if (_1.Percentage != 0)
+		if (p1.Percentage != 0)
 		{
-			Percentage = _1.Percentage;
+			Percentage = p1.Percentage;
 		}
-		if (_1.SeedItemID != 0)
+		if (p1.SeedItemID != 0)
 		{
-			SeedItemID = _1.SeedItemID;
+			SeedItemID = p1.SeedItemID;
 		}
 		if (SeedEvents_ == CommonFields.DefaultInts)
 		{
 			SeedEvents_ = CommonFields.TempInts;
-			SeedEvents_.Add(_1.SeedEvents_);
+			SeedEvents_.Add(p1.SeedEvents_);
 			if (SeedEvents_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -633,41 +633,41 @@ public sealed class ConfigDataHomeSeedInfo : IMessage<ConfigDataHomeSeedInfo>, I
 		}
 		else
 		{
-			SeedEvents_.Add(_1.SeedEvents_);
+			SeedEvents_.Add(p1.SeedEvents_);
 		}
-		if (_1.IsMutexWithAuto)
+		if (p1.IsMutexWithAuto)
 		{
-			IsMutexWithAuto = _1.IsMutexWithAuto;
+			IsMutexWithAuto = p1.IsMutexWithAuto;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CompleteTime = _1.ReadInt32();
+				CompleteTime = p1.ReadInt32();
 				break;
 			case 34u:
 				if (Produce_ == CommonFields.DefaultItemInfos)
 				{
 					Produce_ = CommonFields.TempItemInfos;
-					Produce_.AddEntriesFrom(_1, _repeated_Produce_codec);
+					Produce_.AddEntriesFrom(p1, _repeated_Produce_codec);
 					if (Produce_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -679,39 +679,39 @@ public sealed class ConfigDataHomeSeedInfo : IMessage<ConfigDataHomeSeedInfo>, I
 				}
 				else
 				{
-					Produce_.AddEntriesFrom(_1, _repeated_Produce_codec);
+					Produce_.AddEntriesFrom(p1, _repeated_Produce_codec);
 				}
 				break;
 			case 40u:
-				Produce2 = _1.ReadInt32();
+				Produce2 = p1.ReadInt32();
 				break;
 			case 50u:
-				SoilIcon = string.Intern(_1.ReadString());
+				SoilIcon = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				SeedingIcon = string.Intern(_1.ReadString());
+				SeedingIcon = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				RipeIcon = string.Intern(_1.ReadString());
+				RipeIcon = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				SeedIcon = string.Intern(_1.ReadString());
+				SeedIcon = string.Intern(p1.ReadString());
 				break;
 			case 80u:
-				SeedType_ = (SeedType)_1.ReadEnum();
+				SeedType_ = (SeedType)p1.ReadEnum();
 				break;
 			case 88u:
-				Percentage = _1.ReadInt32();
+				Percentage = p1.ReadInt32();
 				break;
 			case 96u:
-				SeedItemID = _1.ReadInt32();
+				SeedItemID = p1.ReadInt32();
 				break;
 			case 104u:
 			case 106u:
 				if (SeedEvents_ == CommonFields.DefaultInts)
 				{
 					SeedEvents_ = CommonFields.TempInts;
-					SeedEvents_.AddEntriesFrom(_1, _repeated_SeedEvents_codec);
+					SeedEvents_.AddEntriesFrom(p1, _repeated_SeedEvents_codec);
 					if (SeedEvents_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -723,14 +723,14 @@ public sealed class ConfigDataHomeSeedInfo : IMessage<ConfigDataHomeSeedInfo>, I
 				}
 				else
 				{
-					SeedEvents_.AddEntriesFrom(_1, _repeated_SeedEvents_codec);
+					SeedEvents_.AddEntriesFrom(p1, _repeated_SeedEvents_codec);
 				}
 				break;
 			case 112u:
-				IsMutexWithAuto = _1.ReadBool();
+				IsMutexWithAuto = p1.ReadBool();
 				break;
 			case 122u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

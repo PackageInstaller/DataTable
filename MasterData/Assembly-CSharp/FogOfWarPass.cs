@@ -470,30 +470,30 @@ public class FogOfWarPass : MonoBehaviour
 		}
 	}
 
-	private void FillMaskTextureData(int _1, int _1, int _1, int _1, float _1, int _1, int _1, Vector2Int _1)
+	private void FillMaskTextureData(int p1, int p2, int p3, int p4, float p5, int p6, int p7, Vector2Int p8)
 	{
 		int num = 0;
 		Color color = new Color(1f, m_offsetBaseValue, 1f, 1f);
-		int num2 = _1 + _1 * _1;
-		int num3 = _1 + _1 * _1;
-		for (int i = 0; i < _1; i++)
+		int num2 = p2 + p3 * p6;
+		int num3 = p2 + p4 * p6;
+		for (int i = 0; i < p6; i++)
 		{
-			for (int j = 0; j < _1; j++)
+			for (int j = 0; j < p6; j++)
 			{
-				num = (num3 + j) * _1 + (num2 + i);
+				num = (num3 + j) * p1 + (num2 + i);
 				color = m_maskContent[num];
-				color.b = _1;
+				color.b = p5;
 				m_maskContent[num] = color;
 			}
 		}
-		for (int k = 0; k < _1; k++)
+		for (int k = 0; k < p6; k++)
 		{
-			for (int l = 0; l < _1; l++)
+			for (int l = 0; l < p6; l++)
 			{
-				num = (num3 + _1.y + l) * _1 + (num2 + _1.x + k);
+				num = (num3 + p8.y + l) * p1 + (num2 + p8.x + k);
 				color = m_maskContent[num];
-				color.r = _1;
-				color.g = Mathf.Lerp(m_offsetReplaceValue, m_offsetBaseValue, _1);
+				color.r = p5;
+				color.g = Mathf.Lerp(m_offsetReplaceValue, m_offsetBaseValue, p5);
 				m_maskContent[num] = color;
 			}
 		}
@@ -501,13 +501,13 @@ public class FogOfWarPass : MonoBehaviour
 		{
 			return;
 		}
-		for (int m = 0; m < _1 + 2 * _1; m++)
+		for (int m = 0; m < p6 + 2 * p7; m++)
 		{
-			for (int n = 0; n < _1 + 2 * _1; n++)
+			for (int n = 0; n < p6 + 2 * p7; n++)
 			{
-				num = (num3 + n - _1) * _1 + (num2 + m - _1);
+				num = (num3 + n - p7) * p1 + (num2 + m - p7);
 				color = m_maskContent[num];
-				color.a = _1;
+				color.a = p5;
 				m_maskContent[num] = color;
 			}
 		}
@@ -532,32 +532,32 @@ public class FogOfWarPass : MonoBehaviour
 		m_maskCommandBuffer.Blit(m_maskTexMiddle, m_maskTex, m_maskMaterial, 2);
 	}
 
-	private void FillCheckboardData(int _1, int _1, int _1, float _1, int _1)
+	private void FillCheckboardData(int p1, int p2, int p3, float p4, int p5)
 	{
-		_1++;
-		_1++;
+		p2++;
+		p3++;
 		if (m_enableVertexOffset)
 		{
-			_1 += _1;
-			_1 += _1;
+			p2 += p5;
+			p3 += p5;
 		}
 		int num = 0;
 		Color color = new Color(1f, 1f, 1f, 1f);
-		num = _1 * _1 + _1;
+		num = p3 * p1 + p2;
 		color = m_maskContent[num];
-		color.r = _1;
+		color.r = p4;
 		m_maskContent[num] = color;
 		if (!m_enableVertexOffset)
 		{
 			return;
 		}
-		for (int i = 0; i < 2 * _1; i++)
+		for (int i = 0; i < 2 * p5; i++)
 		{
-			for (int j = 0; j < 2 * _1; j++)
+			for (int j = 0; j < 2 * p5; j++)
 			{
-				num = (_1 + j - _1) * _1 + (_1 + i - _1);
+				num = (p3 + j - p5) * p1 + (p2 + i - p5);
 				color = m_maskContent[num];
-				color.g = _1;
+				color.g = p4;
 				m_maskContent[num] = color;
 			}
 		}
@@ -626,25 +626,25 @@ public class FogOfWarPass : MonoBehaviour
 		}
 	}
 
-	public void FillBufferElements(List<Vector3> _1)
+	public void FillBufferElements(List<Vector3> p1)
 	{
 		m_cellElements.Clear();
-		if (_1.Count != 0)
+		if (p1.Count != 0)
 		{
-			m_cellElements.AddRange(_1);
+			m_cellElements.AddRange(p1);
 		}
 	}
 
-	public void SetCheckboardInfo(float _1, float _1, float _1)
+	public void SetCheckboardInfo(float p1, float p2, float p3)
 	{
-		m_convertSpaceParam = new Vector3(_1, _1, _1);
+		m_convertSpaceParam = new Vector3(p1, p2, p3);
 	}
 
-	public void SetCheckboardSize(int _1, int _1)
+	public void SetCheckboardSize(int p1, int p2)
 	{
 		if (m_autoAdjustCheckBorad)
 		{
-			m_checkboardSize = new Vector2Int(_1, _1);
+			m_checkboardSize = new Vector2Int(p1, p2);
 		}
 		m_matrices = new Matrix4x4[m_checkboardSize.x * m_checkboardSize.y];
 	}
@@ -669,8 +669,8 @@ public class FogOfWarPass : MonoBehaviour
 		}
 	}
 
-	public void SetMainCamera(Camera _1)
+	public void SetMainCamera(Camera p1)
 	{
-		m_camera = _1;
+		m_camera = p1;
 	}
 }

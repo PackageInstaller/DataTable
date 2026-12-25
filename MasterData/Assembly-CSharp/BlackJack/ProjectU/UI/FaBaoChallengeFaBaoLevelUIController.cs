@@ -14,42 +14,42 @@ public class FaBaoChallengeFaBaoLevelUIController
 
 	public Transform m_contentTrans { get; private set; }
 
-	public void Init(Transform _1, Transform _1)
+	public void Init(Transform p1, Transform p2)
 	{
-		m_titleTrans = _1;
-		m_contentTrans = _1;
+		m_titleTrans = p1;
+		m_contentTrans = p2;
 	}
 
-	public void UpdateItem(int _1, ConfigDataFaBaoLevelInfo _1)
+	public void UpdateItem(int p1, ConfigDataFaBaoLevelInfo p2)
 	{
-		m_levelInfo = _1;
-		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(_1.FaBaoId);
-		ConfigDataFaBaoChallengeFabaoLevelInfo configDataFaBaoChallengeFabaoLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeFabaoLevelInfo(configDataFaBaoInfo.GetLevelInfo(_1.Level).ID);
-		if (_1 != null && GameStaticVar.gamePlayer != null)
+		m_levelInfo = p2;
+		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(p2.FaBaoId);
+		ConfigDataFaBaoChallengeFabaoLevelInfo configDataFaBaoChallengeFabaoLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeFabaoLevelInfo(configDataFaBaoInfo.GetLevelInfo(p2.Level).ID);
+		if (p2 != null && GameStaticVar.gamePlayer != null)
 		{
-			int num = GameStaticVar.gamePlayer._0024tSD(_1)?.FaBaoLevel ?? 1;
+			int num = GameStaticVar.gamePlayer._0024vTD(p1)?.FaBaoLevel ?? 1;
 			CommonUIStateController component = m_titleTrans.GetComponent<CommonUIStateController>();
-			string text;
-			if (num == _1.Level)
+			string p3;
+			if (num == p2.Level)
 			{
-				text = "Select";
+				p3 = "Select";
 			}
 			else
 			{
-				text = ((num < _1.Level) ? "Lock" : "Normal");
+				p3 = ((num < p2.Level) ? "Lock" : "Normal");
 			}
-			component.SetToUIStateExtra(text);
+			component.SetToUIStateExtra(p3);
 			Text component2 = m_contentTrans.Find("ViewPort/Content/DescGroup/DescText").GetComponent<Text>();
 			Text component3 = m_contentTrans.Find("ViewPort/Content/DescGroup/DescText2").GetComponent<Text>();
 			Text component4 = m_titleTrans.Find("DescText_lock").GetComponent<Text>();
-			component2.text = ConfigDataUtils._0024MGb(configDataFaBaoChallengeFabaoLevelInfo.EffectDescStrKey);
-			component3.text = ConfigDataUtils._0024MGb(configDataFaBaoChallengeFabaoLevelInfo.RecoveDescStrKey);
-			component4.text = ConfigDataUtils._0024MGb(configDataFaBaoChallengeFabaoLevelInfo.UnlockDescStrKey);
+			component2.text = ConfigDataUtils._0024Shb(configDataFaBaoChallengeFabaoLevelInfo.EffectDescStrKey);
+			component3.text = ConfigDataUtils._0024Shb(configDataFaBaoChallengeFabaoLevelInfo.RecoveDescStrKey);
+			component4.text = ConfigDataUtils._0024Shb(configDataFaBaoChallengeFabaoLevelInfo.UnlockDescStrKey);
 		}
 	}
 
-	public void UpdateSelect(int _1)
+	public void UpdateSelect(int p1)
 	{
-		m_contentTrans.SetActiveSafely(m_levelInfo != null && m_levelInfo.Level == _1);
+		m_contentTrans.SetActiveSafely(m_levelInfo != null && m_levelInfo.Level == p1);
 	}
 }

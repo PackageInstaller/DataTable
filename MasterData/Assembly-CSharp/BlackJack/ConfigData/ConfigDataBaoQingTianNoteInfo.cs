@@ -122,16 +122,16 @@ public sealed class ConfigDataBaoQingTianNoteInfo : IMessage<ConfigDataBaoQingTi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBaoQingTianNoteInfo(ConfigDataBaoQingTianNoteInfo _1)
+	public ConfigDataBaoQingTianNoteInfo(ConfigDataBaoQingTianNoteInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CaseId_ = _1.CaseId_;
-		UnlockCond_ = _1.UnlockCond_.Clone();
-		ProcessCount_ = _1.ProcessCount_;
-		UnlockDialogueId_ = _1.UnlockDialogueId_;
-		LockDialogueId_ = _1.LockDialogueId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CaseId_ = p1.CaseId_;
+		UnlockCond_ = p1.UnlockCond_.Clone();
+		ProcessCount_ = p1.ProcessCount_;
+		UnlockDialogueId_ = p1.UnlockDialogueId_;
+		LockDialogueId_ = p1.LockDialogueId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ConfigDataBaoQingTianNoteInfo : IMessage<ConfigDataBaoQingTi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBaoQingTianNoteInfo);
+		return Equals(p1 as ConfigDataBaoQingTianNoteInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBaoQingTianNoteInfo _1)
+	public bool Equals(ConfigDataBaoQingTianNoteInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CaseId != _1.CaseId)
+		if (CaseId != p1.CaseId)
 		{
 			return false;
 		}
-		if (!UnlockCond_.Equals(_1.UnlockCond_))
+		if (!UnlockCond_.Equals(p1.UnlockCond_))
 		{
 			return false;
 		}
-		if (ProcessCount != _1.ProcessCount)
+		if (ProcessCount != p1.ProcessCount)
 		{
 			return false;
 		}
-		if (UnlockDialogueId != _1.UnlockDialogueId)
+		if (UnlockDialogueId != p1.UnlockDialogueId)
 		{
 			return false;
 		}
-		if (LockDialogueId != _1.LockDialogueId)
+		if (LockDialogueId != p1.LockDialogueId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ConfigDataBaoQingTianNoteInfo : IMessage<ConfigDataBaoQingTi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CaseId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CaseId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CaseId);
 		}
-		UnlockCond_.WriteTo(_1, _repeated_UnlockCond_codec);
+		UnlockCond_.WriteTo(p1, _repeated_UnlockCond_codec);
 		if (ProcessCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ProcessCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ProcessCount);
 		}
 		if (UnlockDialogueId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(UnlockDialogueId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(UnlockDialogueId);
 		}
 		if (LockDialogueId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(LockDialogueId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(LockDialogueId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,24 +290,24 @@ public sealed class ConfigDataBaoQingTianNoteInfo : IMessage<ConfigDataBaoQingTi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBaoQingTianNoteInfo _1)
+	public void MergeFrom(ConfigDataBaoQingTianNoteInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CaseId != 0)
+		if (p1.CaseId != 0)
 		{
-			CaseId = _1.CaseId;
+			CaseId = p1.CaseId;
 		}
 		if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockCond_ = CommonFields.TempConditionInfos;
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 			if (UnlockCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -319,45 +319,45 @@ public sealed class ConfigDataBaoQingTianNoteInfo : IMessage<ConfigDataBaoQingTi
 		}
 		else
 		{
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 		}
-		if (_1.ProcessCount != 0)
+		if (p1.ProcessCount != 0)
 		{
-			ProcessCount = _1.ProcessCount;
+			ProcessCount = p1.ProcessCount;
 		}
-		if (_1.UnlockDialogueId != 0)
+		if (p1.UnlockDialogueId != 0)
 		{
-			UnlockDialogueId = _1.UnlockDialogueId;
+			UnlockDialogueId = p1.UnlockDialogueId;
 		}
-		if (_1.LockDialogueId != 0)
+		if (p1.LockDialogueId != 0)
 		{
-			LockDialogueId = _1.LockDialogueId;
+			LockDialogueId = p1.LockDialogueId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CaseId = _1.ReadInt32();
+				CaseId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockCond_ = CommonFields.TempConditionInfos;
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 					if (UnlockCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -369,17 +369,17 @@ public sealed class ConfigDataBaoQingTianNoteInfo : IMessage<ConfigDataBaoQingTi
 				}
 				else
 				{
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 				}
 				break;
 			case 40u:
-				ProcessCount = _1.ReadInt32();
+				ProcessCount = p1.ReadInt32();
 				break;
 			case 48u:
-				UnlockDialogueId = _1.ReadInt32();
+				UnlockDialogueId = p1.ReadInt32();
 				break;
 			case 56u:
-				LockDialogueId = _1.ReadInt32();
+				LockDialogueId = p1.ReadInt32();
 				break;
 			}
 		}

@@ -11,10 +11,10 @@ public class TcpDatagramReceivedEventArgs<T> : EventArgs
 
 	public T Datagram { get; private set; }
 
-	public TcpDatagramReceivedEventArgs(TcpClientState _1, T _1)
+	public TcpDatagramReceivedEventArgs(TcpClientState p1, T p2)
 	{
-		Client = _1;
-		TcpClient = _1.TcpClient;
-		Datagram = _1;
+		Client = p1;
+		TcpClient = p1.TcpClient;
+		Datagram = p2;
 	}
 }

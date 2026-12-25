@@ -10,8 +10,8 @@ public class HuanShouCrystalBagUITask : UITask
 		Smelt
 	}
 
-	public HuanShouCrystalBagUITask(string _1)
-		: base(_1)
+	public HuanShouCrystalBagUITask(string p1)
+		: base(p1)
 	{
 	}
 }

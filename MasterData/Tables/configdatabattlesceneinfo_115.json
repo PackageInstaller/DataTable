@@ -1,5 +1,826 @@
 [
   {
+    "ID": 27102200,
+    "VersionTag": 71,
+    "Strategy": 27102200,
+    "TurnMax": 15,
+    "AttackWinCondGroupIds": [
+      27102201
+    ],
+    "DefendWinCondGroupIds": [
+      3
+    ],
+    "AttackBatteAssistId": 71114,
+    "AttackTeamFormationMin": 1,
+    "AttackTeamFormationMax": 5,
+    "DefendTeamFormationMin": 1,
+    "DefendTeamFormationMax": 99,
+    "AttackTeamFormationGrids": [
+      {
+        "X": 3,
+        "Y": 1,
+        "DirX": 3,
+        "DirY": 3
+      },
+      {
+        "X": 4,
+        "Y": 1,
+        "DirX": 4,
+        "DirY": 4
+      },
+      {
+        "X": 5,
+        "Y": 1,
+        "DirX": 5,
+        "DirY": 4
+      },
+      {
+        "X": 3,
+        "Y": 2,
+        "DirX": 3,
+        "DirY": 5
+      },
+      {
+        "X": 4,
+        "Y": 2,
+        "DirX": 4,
+        "DirY": 6
+      },
+      {
+        "X": 5,
+        "Y": 2,
+        "DirX": 5,
+        "DirY": 7
+      }
+    ],
+    "CharActorSetups": [
+      {
+        "ActorId": 451,
+        "X": 3,
+        "Y": 10,
+        "DirX": 3,
+        "DirY": 7,
+        "TeamType": 4,
+        "TeamId": 45,
+        "CharacterId": 152132554,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 452,
+        "X": 6,
+        "Y": 12,
+        "DirX": 5,
+        "DirY": 7,
+        "TeamType": 4,
+        "TeamId": 45,
+        "CharacterId": 152132551,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 453,
+        "X": 2,
+        "Y": 12,
+        "DirX": 2,
+        "DirY": 8,
+        "TeamType": 4,
+        "TeamId": 45,
+        "CharacterId": 152132552,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 454,
+        "X": 5,
+        "Y": 10,
+        "DirX": 5,
+        "DirY": 7,
+        "TeamType": 4,
+        "TeamId": 45,
+        "CharacterId": 152132553,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      }
+    ],
+    "BattleMapId": 1235,
+    "DefaultNpcLevel": 50,
+    "BattleMapResPath": "LandScape01Series/Maps/1235_ABS/",
+    "BattleEventTriggerInfos": [
+      27102201,
+      27102202,
+      27102203,
+      27102204,
+      27102205
+    ],
+    "BattleAchievementIds": [
+      27102201,
+      27102202,
+      27102203
+    ],
+    "SceneActionGroupId": 27102200,
+    "IsCanSkipSceneAction": true,
+    "SkipMessageID": 101,
+    "CameraVisions": [
+      0,
+      2
+    ],
+    "CameraDefaultPosition": [
+      4,
+      2
+    ],
+    "AttackTeamBGM": "BGM_Combat_Yang_1",
+    "DefendTeamBGM": "BGM_Combat_Yin_1",
+    "FormationBGM": "BGM_Combat_Preparation_1",
+    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap_ABS/MiniMap_1204.PNG@MiniMap_1204",
+    "CustomLoadingUI": [
+      6
+    ],
+    "SceneNameStrKey": "ST:221494",
+    "AttackWinDescStrKey": "ST:267307",
+    "DefendLoseDescStrKey": "ST:3567"
+  },
+  {
+    "ID": 27102210,
+    "VersionTag": 71,
+    "Strategy": 27102200,
+    "TurnMax": 15,
+    "AttackWinCondGroupIds": [
+      27102201
+    ],
+    "DefendWinCondGroupIds": [
+      3
+    ],
+    "AttackBatteAssistId": 71114,
+    "AttackTeamFormationMin": 1,
+    "AttackTeamFormationMax": 5,
+    "DefendTeamFormationMin": 1,
+    "DefendTeamFormationMax": 99,
+    "AttackTeamFormationGrids": [
+      {
+        "X": 3,
+        "Y": 1,
+        "DirX": 3,
+        "DirY": 3
+      },
+      {
+        "X": 4,
+        "Y": 1,
+        "DirX": 4,
+        "DirY": 4
+      },
+      {
+        "X": 5,
+        "Y": 1,
+        "DirX": 5,
+        "DirY": 4
+      },
+      {
+        "X": 3,
+        "Y": 2,
+        "DirX": 3,
+        "DirY": 5
+      },
+      {
+        "X": 4,
+        "Y": 2,
+        "DirX": 4,
+        "DirY": 6
+      },
+      {
+        "X": 5,
+        "Y": 2,
+        "DirX": 5,
+        "DirY": 7
+      }
+    ],
+    "CharActorSetups": [
+      {
+        "ActorId": 451,
+        "X": 3,
+        "Y": 10,
+        "DirX": 3,
+        "DirY": 7,
+        "TeamType": 4,
+        "TeamId": 45,
+        "CharacterId": 152132554,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 452,
+        "X": 6,
+        "Y": 12,
+        "DirX": 5,
+        "DirY": 7,
+        "TeamType": 4,
+        "TeamId": 45,
+        "CharacterId": 152132551,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 453,
+        "X": 2,
+        "Y": 12,
+        "DirX": 2,
+        "DirY": 8,
+        "TeamType": 4,
+        "TeamId": 45,
+        "CharacterId": 152132552,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 454,
+        "X": 5,
+        "Y": 10,
+        "DirX": 5,
+        "DirY": 7,
+        "TeamType": 4,
+        "TeamId": 45,
+        "CharacterId": 152132553,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      }
+    ],
+    "BattleMapId": 1235,
+    "DefaultNpcLevel": 60,
+    "BattleMapResPath": "LandScape01Series/Maps/1235_ABS/",
+    "BattleEventTriggerInfos": [
+      27102201,
+      27102202,
+      27102203,
+      27102204,
+      27102205
+    ],
+    "BattleAchievementIds": [
+      27102211,
+      27102212,
+      27102213
+    ],
+    "SceneActionGroupId": 27102200,
+    "IsCanSkipSceneAction": true,
+    "SkipMessageID": 101,
+    "CameraVisions": [
+      0,
+      2
+    ],
+    "CameraDefaultPosition": [
+      4,
+      2
+    ],
+    "AttackTeamBGM": "BGM_Combat_Yang_4",
+    "DefendTeamBGM": "BGM_Combat_Yin_4",
+    "FormationBGM": "BGM_Combat_Preparation_4",
+    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap_ABS/MiniMap_1204.PNG@MiniMap_1204",
+    "CustomLoadingUI": [
+      6
+    ],
+    "SceneNameStrKey": "ST:221494",
+    "AttackWinDescStrKey": "ST:267307",
+    "DefendLoseDescStrKey": "ST:3567"
+  },
+  {
+    "ID": 27102220,
+    "VersionTag": 71,
+    "Strategy": 27102200,
+    "TurnMax": 15,
+    "AttackWinCondGroupIds": [
+      27102201
+    ],
+    "DefendWinCondGroupIds": [
+      3
+    ],
+    "AttackBatteAssistId": 71114,
+    "AttackTeamFormationMin": 1,
+    "AttackTeamFormationMax": 5,
+    "DefendTeamFormationMin": 1,
+    "DefendTeamFormationMax": 99,
+    "AttackTeamFormationGrids": [
+      {
+        "X": 3,
+        "Y": 1,
+        "DirX": 3,
+        "DirY": 3
+      },
+      {
+        "X": 4,
+        "Y": 1,
+        "DirX": 4,
+        "DirY": 4
+      },
+      {
+        "X": 5,
+        "Y": 1,
+        "DirX": 5,
+        "DirY": 4
+      },
+      {
+        "X": 3,
+        "Y": 2,
+        "DirX": 3,
+        "DirY": 5
+      },
+      {
+        "X": 4,
+        "Y": 2,
+        "DirX": 4,
+        "DirY": 6
+      },
+      {
+        "X": 5,
+        "Y": 2,
+        "DirX": 5,
+        "DirY": 7
+      }
+    ],
+    "CharActorSetups": [
+      {
+        "ActorId": 451,
+        "X": 3,
+        "Y": 10,
+        "DirX": 3,
+        "DirY": 7,
+        "TeamType": 4,
+        "TeamId": 45,
+        "CharacterId": 152132554,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 452,
+        "X": 6,
+        "Y": 12,
+        "DirX": 5,
+        "DirY": 7,
+        "TeamType": 4,
+        "TeamId": 45,
+        "CharacterId": 152132551,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 453,
+        "X": 2,
+        "Y": 12,
+        "DirX": 2,
+        "DirY": 8,
+        "TeamType": 4,
+        "TeamId": 45,
+        "CharacterId": 152132552,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 454,
+        "X": 5,
+        "Y": 10,
+        "DirX": 5,
+        "DirY": 7,
+        "TeamType": 4,
+        "TeamId": 45,
+        "CharacterId": 152132553,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      }
+    ],
+    "BattleMapId": 1235,
+    "DefaultNpcLevel": 70,
+    "BattleMapResPath": "LandScape01Series/Maps/1235_ABS/",
+    "BattleEventTriggerInfos": [
+      27102201,
+      27102202,
+      27102203,
+      27102204,
+      27102205
+    ],
+    "BattleAchievementIds": [
+      27102221,
+      27102222,
+      27102223
+    ],
+    "SceneActionGroupId": 27102200,
+    "IsCanSkipSceneAction": true,
+    "SkipMessageID": 101,
+    "CameraVisions": [
+      0,
+      2
+    ],
+    "CameraDefaultPosition": [
+      4,
+      2
+    ],
+    "AttackTeamBGM": "BGM_Combat_Yang_3",
+    "DefendTeamBGM": "BGM_Combat_Yin_3",
+    "FormationBGM": "BGM_Combat_Preparation_3",
+    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap_ABS/MiniMap_1204.PNG@MiniMap_1204",
+    "CustomLoadingUI": [
+      6
+    ],
+    "SceneNameStrKey": "ST:221494",
+    "AttackWinDescStrKey": "ST:267307",
+    "DefendLoseDescStrKey": "ST:3567"
+  },
+  {
+    "ID": 27102300,
+    "VersionTag": 71,
+    "Strategy": 1,
+    "TurnMax": 1,
+    "AttackWinCondGroupIds": [
+      4
+    ],
+    "DefendWinCondGroupIds": [
+      3
+    ],
+    "AttackStaticActorPoolId": 144,
+    "AttackTeamFormationMin": 1,
+    "AttackTeamFormationMax": 5,
+    "DefendTeamFormationMin": 1,
+    "DefendTeamFormationMax": 99,
+    "AttackTeamFormationGrids": [
+      {
+        "X": 7,
+        "Y": 10,
+        "DirX": 7,
+        "DirY": 9
+      },
+      {
+        "X": 7,
+        "Y": 12,
+        "DirX": 7,
+        "DirY": 13
+      },
+      {
+        "X": 6,
+        "Y": 11,
+        "DirX": 5,
+        "DirY": 11
+      },
+      {
+        "X": 8,
+        "Y": 11,
+        "DirX": 3,
+        "DirY": 11
+      },
+      {
+        "X": 7,
+        "Y": 11,
+        "DirX": 3,
+        "DirY": 11
+      }
+    ],
+    "CharActorSetups": [
+      {
+        "ActorId": 411,
+        "X": 3,
+        "Y": 11,
+        "DirX": 6,
+        "DirY": 11,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 153010456,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 412,
+        "X": 7,
+        "Y": 7,
+        "DirX": 7,
+        "DirY": 10,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 153010456,
+        "HpPercent": 5000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 413,
+        "X": 7,
+        "Y": 15,
+        "DirX": 7,
+        "DirY": 11,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 153010456,
+        "HpPercent": 7000,
+        "SetupFlags": 7
+      }
+    ],
+    "BattleMapId": 1200,
+    "DefaultNpcLevel": 68,
+    "BattleMapResPath": "LandScape01Series/Maps/1200_ABS/",
+    "IsCanSkipSceneAction": true,
+    "SkipMessageID": 101,
+    "CameraVisions": [
+      0,
+      2
+    ],
+    "AttackTeamBGM": "BGM_Combat_Yang_2",
+    "DefendTeamBGM": "BGM_Combat_Yin_2",
+    "FormationBGM": "BGM_Combat_Preparation_2",
+    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap_ABS/MiniMap_1200.png@MiniMap_1200",
+    "CustomLoadingUI": [
+      6
+    ],
+    "SceneNameStrKey": "ST:265915",
+    "AttackWinDescStrKey": "ST:268897",
+    "DefendLoseDescStrKey": "ST:3567"
+  },
+  {
+    "ID": 27102400,
+    "VersionTag": 71,
+    "Strategy": 1,
+    "TurnMax": 1,
+    "AttackWinCondGroupIds": [
+      4
+    ],
+    "DefendWinCondGroupIds": [
+      3
+    ],
+    "AttackStaticActorPoolId": 144,
+    "AttackTeamFormationMin": 1,
+    "AttackTeamFormationMax": 5,
+    "DefendTeamFormationMin": 1,
+    "DefendTeamFormationMax": 99,
+    "AttackTeamFormationGrids": [
+      {
+        "X": 9,
+        "Y": 11,
+        "DirX": 5,
+        "DirY": 11
+      },
+      {
+        "X": 10,
+        "Y": 13,
+        "DirX": 12,
+        "DirY": 15
+      },
+      {
+        "X": 10,
+        "Y": 11,
+        "DirX": 12,
+        "DirY": 9
+      },
+      {
+        "X": 9,
+        "Y": 13,
+        "DirX": 6,
+        "DirY": 14
+      },
+      {
+        "X": 10,
+        "Y": 12,
+        "DirX": 14,
+        "DirY": 12
+      }
+    ],
+    "CharActorSetups": [
+      {
+        "ActorId": 411,
+        "X": 5,
+        "Y": 11,
+        "DirX": 9,
+        "DirY": 11,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 153010456,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 412,
+        "X": 6,
+        "Y": 14,
+        "DirX": 9,
+        "DirY": 13,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 153010456,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 413,
+        "X": 12,
+        "Y": 15,
+        "DirX": 10,
+        "DirY": 13,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 153010456,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 414,
+        "X": 14,
+        "Y": 12,
+        "DirX": 10,
+        "DirY": 11,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 153010456,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 415,
+        "X": 12,
+        "Y": 9,
+        "DirX": 10,
+        "DirY": 11,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 153010456,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      }
+    ],
+    "BattleMapId": 1220,
+    "DefaultNpcLevel": 68,
+    "BattleMapResPath": "LandScape01Series/Maps/1220_ABS/",
+    "IsCanSkipSceneAction": true,
+    "SkipMessageID": 101,
+    "CameraVisions": [
+      0,
+      2
+    ],
+    "AttackTeamBGM": "BGM_Combat_Yang_4",
+    "DefendTeamBGM": "BGM_Combat_Yin_4",
+    "FormationBGM": "BGM_Combat_Preparation_4",
+    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap05_ABS/MiniMap_1220.png@MiniMap_1220",
+    "CustomLoadingUI": [
+      6
+    ],
+    "SceneNameStrKey": "ST:265914",
+    "AttackWinDescStrKey": "ST:268897",
+    "DefendLoseDescStrKey": "ST:3567"
+  },
+  {
+    "ID": 27102500,
+    "VersionTag": 71,
+    "Strategy": 1,
+    "TurnMax": 3,
+    "AttackWinCondGroupIds": [
+      4
+    ],
+    "DefendWinCondGroupIds": [
+      3
+    ],
+    "AttackStaticActorPoolId": 144,
+    "AttackTeamFormationMin": 1,
+    "AttackTeamFormationMax": 5,
+    "DefendTeamFormationMin": 1,
+    "DefendTeamFormationMax": 99,
+    "AttackTeamFormationGrids": [
+      {
+        "X": 7,
+        "Y": 4,
+        "DirX": 10,
+        "DirY": 7
+      },
+      {
+        "X": 8,
+        "Y": 3,
+        "DirX": 11,
+        "DirY": 6
+      },
+      {
+        "X": 9,
+        "Y": 3,
+        "DirX": 12,
+        "DirY": 6
+      },
+      {
+        "X": 9,
+        "Y": 2,
+        "DirX": 12,
+        "DirY": 5
+      },
+      {
+        "X": 8,
+        "Y": 4,
+        "DirX": 11,
+        "DirY": 7
+      }
+    ],
+    "CharActorSetups": [
+      {
+        "ActorId": 421,
+        "X": 8,
+        "Y": 7,
+        "DirX": 7,
+        "DirY": 4,
+        "TeamType": 4,
+        "TeamId": 42,
+        "CharacterId": 153010456,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 411,
+        "X": 10,
+        "Y": 7,
+        "DirX": 8,
+        "DirY": 4,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 153010458,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 412,
+        "X": 12,
+        "Y": 5,
+        "DirX": 9,
+        "DirY": 3,
+        "TeamType": 4,
+        "TeamId": 41,
+        "CharacterId": 153010458,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 422,
+        "X": 9,
+        "Y": 6,
+        "DirX": 8,
+        "DirY": 4,
+        "TeamType": 4,
+        "TeamId": 42,
+        "CharacterId": 153010456,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 423,
+        "X": 10,
+        "Y": 5,
+        "DirX": 8,
+        "DirY": 3,
+        "TeamType": 4,
+        "TeamId": 42,
+        "CharacterId": 153010456,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 424,
+        "X": 11,
+        "Y": 4,
+        "DirX": 9,
+        "DirY": 3,
+        "TeamType": 4,
+        "TeamId": 42,
+        "CharacterId": 153010456,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      },
+      {
+        "ActorId": 425,
+        "X": 12,
+        "Y": 3,
+        "DirX": 9,
+        "DirY": 2,
+        "TeamType": 4,
+        "TeamId": 42,
+        "CharacterId": 153010456,
+        "HpPercent": 10000,
+        "SetupFlags": 7
+      }
+    ],
+    "BattleMapId": 1201,
+    "DefaultNpcLevel": 68,
+    "BattleMapResPath": "LandScape01Series/Maps/1201_ABS/",
+    "BattleEventTriggerInfos": [
+      27102503
+    ],
+    "BattleAchievementIds": [
+      27102501,
+      27102502,
+      27102503
+    ],
+    "IsCanSkipSceneAction": true,
+    "SkipMessageID": 101,
+    "CameraVisions": [
+      0,
+      2
+    ],
+    "AttackTeamBGM": "BGM_Combat_Yang_3",
+    "DefendTeamBGM": "BGM_Combat_Yin_3",
+    "FormationBGM": "BGM_Combat_Preparation_3",
+    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap01_ABS/MiniMap_1201.png@MiniMap_1201",
+    "CustomLoadingUI": [
+      6
+    ],
+    "SceneNameStrKey": "ST:265913",
+    "AttackWinDescStrKey": "ST:268898",
+    "DefendLoseDescStrKey": "ST:3567"
+  },
+  {
     "ID": 27102600,
     "VersionTag": 71,
     "Strategy": 1,
@@ -17134,652 +17955,5 @@
     "SceneNameStrKey": "ST:268452",
     "AttackWinDescStrKey": "ST:3566",
     "DefendLoseDescStrKey": "ST:3567"
-  },
-  {
-    "ID": 27202201,
-    "VersionTag": 72,
-    "Strategy": 1,
-    "CharActorSetups": [
-      {
-        "ActorId": 111,
-        "X": 15,
-        "Y": 13,
-        "DirX": 15,
-        "DirY": 11,
-        "TeamType": 1,
-        "TeamId": 1,
-        "CharacterId": 124051625,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 411,
-        "X": 17,
-        "Y": 15,
-        "DirX": 15,
-        "DirY": 13,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 124051644,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 511,
-        "X": 15,
-        "Y": 11,
-        "DirX": 15,
-        "DirY": 13,
-        "TeamType": 5,
-        "TeamId": 51,
-        "CharacterId": 124051643,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 512,
-        "X": 12,
-        "Y": 12,
-        "DirX": 15,
-        "DirY": 13,
-        "TeamType": 5,
-        "TeamId": 51,
-        "CharacterId": 124051645,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 513,
-        "X": 13,
-        "Y": 12,
-        "DirX": 15,
-        "DirY": 13,
-        "TeamType": 5,
-        "TeamId": 51,
-        "CharacterId": 124051646,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 514,
-        "X": 18,
-        "Y": 13,
-        "DirX": 15,
-        "DirY": 13,
-        "TeamType": 5,
-        "TeamId": 51,
-        "CharacterId": 124051647,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 515,
-        "X": 12,
-        "Y": 15,
-        "DirX": 15,
-        "DirY": 13,
-        "TeamType": 5,
-        "TeamId": 51,
-        "CharacterId": 124051648,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      }
-    ],
-    "BattleMapId": 2612,
-    "DefaultNpcLevel": 140,
-    "BattleMapResPath": "World01Series/Maps/2612_ABS/",
-    "SceneActionGroupId": 27202201,
-    "IsCanSkipSceneAction": true,
-    "SkipMessageID": 101,
-    "CameraVisions": [
-      0,
-      2
-    ],
-    "CameraDefaultPosition": [
-      10,
-      15
-    ],
-    "AttackTeamBGM": "BGM_Combat_Yang_1",
-    "DefendTeamBGM": "BGM_Combat_Yin_1",
-    "FormationBGM": "BGM_Combat_Preparation_2",
-    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap08_ABS/MiniMap_2612.PNG@MiniMap_2612",
-    "CustomLoadingUI": [
-      6
-    ],
-    "SceneNameStrKey": "ST:268452"
-  },
-  {
-    "ID": 27202202,
-    "VersionTag": 72,
-    "Strategy": 1,
-    "CharActorSetups": [
-      {
-        "ActorId": 111,
-        "X": 14,
-        "Y": 12,
-        "DirX": 16,
-        "DirY": 12,
-        "TeamType": 1,
-        "TeamId": 1,
-        "CharacterId": 124051625,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 411,
-        "X": 16,
-        "Y": 12,
-        "DirX": 14,
-        "DirY": 12,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 124051644,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      }
-    ],
-    "BattleMapId": 2612,
-    "DefaultNpcLevel": 140,
-    "BattleMapResPath": "World01Series/Maps/2612_ABS/",
-    "SceneActionGroupId": 27202202,
-    "IsCanSkipSceneAction": true,
-    "SkipMessageID": 101,
-    "CameraVisions": [
-      0,
-      2
-    ],
-    "CameraDefaultPosition": [
-      15,
-      15
-    ],
-    "AttackTeamBGM": "BGM_Combat_Yang_1",
-    "DefendTeamBGM": "BGM_Combat_Yin_1",
-    "FormationBGM": "BGM_Combat_Preparation_2",
-    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap08_ABS/MiniMap_2612.PNG@MiniMap_2612",
-    "CustomLoadingUI": [
-      6
-    ],
-    "SceneNameStrKey": "ST:268452"
-  },
-  {
-    "ID": 27202300,
-    "VersionTag": 72,
-    "Strategy": 27202200,
-    "TurnMax": 15,
-    "AttackWinCondGroupIds": [
-      4
-    ],
-    "DefendWinCondGroupIds": [
-      3
-    ],
-    "AttackStaticActorPoolId": 140,
-    "AttackTeamFormationMin": 1,
-    "AttackTeamFormationMax": 5,
-    "DefendTeamFormationMin": 1,
-    "DefendTeamFormationMax": 99,
-    "AttackTeamFormationGrids": [
-      {
-        "X": 10,
-        "Y": 10,
-        "DirX": 15,
-        "DirY": 13
-      },
-      {
-        "X": 11,
-        "Y": 9,
-        "DirX": 15,
-        "DirY": 13
-      },
-      {
-        "X": 12,
-        "Y": 10,
-        "DirX": 15,
-        "DirY": 13
-      },
-      {
-        "X": 11,
-        "Y": 11,
-        "DirX": 15,
-        "DirY": 13
-      },
-      {
-        "X": 11,
-        "Y": 10,
-        "DirX": 15,
-        "DirY": 13
-      }
-    ],
-    "CharActorSetups": [
-      {
-        "ActorId": 401,
-        "X": 15,
-        "Y": 13,
-        "DirX": 10,
-        "DirY": 9,
-        "TeamType": 4,
-        "TeamId": 40,
-        "CharacterId": 124051649,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 412,
-        "X": 18,
-        "Y": 8,
-        "DirX": 15,
-        "DirY": 13,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 124051650,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 413,
-        "X": 13,
-        "Y": 16,
-        "DirX": 15,
-        "DirY": 13,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 124051651,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 414,
-        "X": 10,
-        "Y": 15,
-        "DirX": 15,
-        "DirY": 13,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 124051652,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      }
-    ],
-    "BattleMapId": 2612,
-    "DefaultNpcLevel": 150,
-    "BattleMapResPath": "World01Series/Maps/2612_ABS/",
-    "BattleEventTriggerInfos": [
-      27202203,
-      27202204,
-      27202205
-    ],
-    "PreBattleSceneId": 27202201,
-    "PostBattleSceneId": 27202202,
-    "IsCanSkipSceneAction": true,
-    "SkipMessageID": 101,
-    "CameraVisions": [
-      0,
-      2
-    ],
-    "CameraDefaultPosition": [
-      12,
-      11
-    ],
-    "AttackTeamBGM": "BGM_Combat_Yang_1",
-    "DefendTeamBGM": "BGM_Combat_Yin_1",
-    "FormationBGM": "BGM_Combat_Preparation_1",
-    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap08_ABS/MiniMap_2612.PNG@MiniMap_2612",
-    "CustomLoadingUI": [
-      6
-    ],
-    "SceneNameStrKey": "ST:268452",
-    "AttackWinDescStrKey": "ST:3566",
-    "DefendLoseDescStrKey": "ST:3567"
-  },
-  {
-    "ID": 27202400,
-    "VersionTag": 72,
-    "Strategy": 27202400,
-    "TurnMax": 15,
-    "AttackWinCondGroupIds": [
-      4
-    ],
-    "DefendWinCondGroupIds": [
-      3
-    ],
-    "AttackStaticActorPoolId": 140,
-    "AttackTeamFormationMin": 1,
-    "AttackTeamFormationMax": 5,
-    "DefendTeamFormationMin": 1,
-    "DefendTeamFormationMax": 99,
-    "AttackTeamFormationGrids": [
-      {
-        "X": 8,
-        "Y": 4,
-        "DirX": 8,
-        "DirY": 8
-      },
-      {
-        "X": 4,
-        "Y": 8,
-        "DirX": 8,
-        "DirY": 8
-      },
-      {
-        "X": 8,
-        "Y": 12,
-        "DirX": 8,
-        "DirY": 8
-      },
-      {
-        "X": 12,
-        "Y": 8,
-        "DirX": 8,
-        "DirY": 8
-      },
-      {
-        "X": 7,
-        "Y": 4,
-        "DirX": 8,
-        "DirY": 8
-      },
-      {
-        "X": 9,
-        "Y": 4,
-        "DirX": 8,
-        "DirY": 8
-      },
-      {
-        "X": 4,
-        "Y": 7,
-        "DirX": 8,
-        "DirY": 8
-      },
-      {
-        "X": 4,
-        "Y": 9,
-        "DirX": 8,
-        "DirY": 8
-      },
-      {
-        "X": 7,
-        "Y": 12,
-        "DirX": 8,
-        "DirY": 8
-      },
-      {
-        "X": 9,
-        "Y": 12,
-        "DirX": 8,
-        "DirY": 8
-      },
-      {
-        "X": 12,
-        "Y": 9,
-        "DirX": 8,
-        "DirY": 8
-      },
-      {
-        "X": 12,
-        "Y": 7,
-        "DirX": 8,
-        "DirY": 8
-      }
-    ],
-    "CharActorSetups": [
-      {
-        "ActorId": 411,
-        "X": 8,
-        "Y": 8,
-        "DirX": 8,
-        "DirY": 4,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 152073085,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      }
-    ],
-    "FaciliteActorSetups": [
-      {
-        "ActorId": 911,
-        "X": 8,
-        "Y": 3,
-        "DirX": 8,
-        "DirY": 8,
-        "TeamId": 91,
-        "FaciliteId": 1802,
-        "Level": -1,
-        "HpPercent": 10000
-      },
-      {
-        "ActorId": 912,
-        "X": 3,
-        "Y": 8,
-        "DirX": 8,
-        "DirY": 8,
-        "TeamId": 91,
-        "FaciliteId": 1802,
-        "Level": -1,
-        "HpPercent": 10000
-      },
-      {
-        "ActorId": 913,
-        "X": 8,
-        "Y": 13,
-        "DirX": 8,
-        "DirY": 8,
-        "TeamId": 91,
-        "FaciliteId": 1802,
-        "Level": -1,
-        "HpPercent": 10000
-      },
-      {
-        "ActorId": 914,
-        "X": 13,
-        "Y": 8,
-        "DirX": 8,
-        "DirY": 8,
-        "TeamId": 91,
-        "FaciliteId": 1802,
-        "Level": -1,
-        "HpPercent": 10000
-      }
-    ],
-    "BattleMapId": 1703,
-    "DefaultNpcLevel": 140,
-    "BattleMapResPath": "World01Series/Maps/1703_ABS/",
-    "PreBattleSceneId": 27202401,
-    "PostBattleSceneId": 27202402,
-    "IsCanSkipSceneAction": true,
-    "SkipMessageID": 101,
-    "CameraVisions": [
-      0,
-      2
-    ],
-    "CameraDefaultPosition": [
-      8,
-      8
-    ],
-    "AttackTeamBGM": "BGM_Combat_Yang_1",
-    "DefendTeamBGM": "BGM_Combat_Yin_1",
-    "FormationBGM": "BGM_Combat_Preparation_1",
-    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap_ABS/MiniMap_1703.PNG@MiniMap_1703",
-    "CustomLoadingUI": [
-      6
-    ],
-    "SceneNameStrKey": "ST:268453",
-    "AttackWinDescStrKey": "ST:3566",
-    "DefendLoseDescStrKey": "ST:3567"
-  },
-  {
-    "ID": 27202401,
-    "VersionTag": 72,
-    "Strategy": 27202400,
-    "CharActorSetups": [
-      {
-        "ActorId": 111,
-        "X": 8,
-        "Y": 1,
-        "DirX": 8,
-        "DirY": 12,
-        "TeamType": 1,
-        "TeamId": 1,
-        "CharacterId": 152073080,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 112,
-        "X": 7,
-        "Y": 1,
-        "DirX": 7,
-        "DirY": 16,
-        "TeamType": 1,
-        "TeamId": 1,
-        "CharacterId": 152073081,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 113,
-        "X": 9,
-        "Y": 1,
-        "DirX": 9,
-        "DirY": 16,
-        "TeamType": 1,
-        "TeamId": 1,
-        "CharacterId": 152073082,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 114,
-        "X": 8,
-        "DirX": 8,
-        "DirY": 16,
-        "TeamType": 1,
-        "TeamId": 1,
-        "CharacterId": 152073083,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 411,
-        "X": 8,
-        "Y": 8,
-        "DirX": 8,
-        "DirY": 4,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 152073084,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      }
-    ],
-    "BattleMapId": 1703,
-    "DefaultNpcLevel": 140,
-    "BattleMapResPath": "World01Series/Maps/1703_ABS/",
-    "SceneActionGroupId": 27202401,
-    "IsCanSkipSceneAction": true,
-    "SkipMessageID": 101,
-    "CameraVisions": [
-      0,
-      2
-    ],
-    "CameraDefaultPosition": [
-      8,
-      8
-    ],
-    "AttackTeamBGM": "BGM_Combat_Yang_1",
-    "DefendTeamBGM": "BGM_Combat_Yin_1",
-    "FormationBGM": "BGM_Combat_Preparation_2",
-    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap_ABS/MiniMap_1703.PNG@MiniMap_1703",
-    "CustomLoadingUI": [
-      6
-    ],
-    "SceneNameStrKey": "ST:268453"
-  },
-  {
-    "ID": 27202402,
-    "VersionTag": 72,
-    "Strategy": 27202400,
-    "CharActorSetups": [
-      {
-        "ActorId": 111,
-        "X": 8,
-        "Y": 6,
-        "DirX": 8,
-        "DirY": 10,
-        "TeamType": 1,
-        "TeamId": 1,
-        "CharacterId": 152073080,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 112,
-        "X": 7,
-        "Y": 5,
-        "DirX": 8,
-        "DirY": 8,
-        "TeamType": 1,
-        "TeamId": 1,
-        "CharacterId": 152073081,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 113,
-        "X": 9,
-        "Y": 5,
-        "DirX": 8,
-        "DirY": 8,
-        "TeamType": 1,
-        "TeamId": 1,
-        "CharacterId": 152073082,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 114,
-        "X": 8,
-        "Y": 4,
-        "DirX": 8,
-        "DirY": 12,
-        "TeamType": 1,
-        "TeamId": 1,
-        "CharacterId": 152073083,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      },
-      {
-        "ActorId": 411,
-        "X": 8,
-        "Y": 7,
-        "DirX": 8,
-        "TeamType": 4,
-        "TeamId": 41,
-        "CharacterId": 152073084,
-        "HpPercent": 10000,
-        "SetupFlags": 7
-      }
-    ],
-    "BattleMapId": 1703,
-    "DefaultNpcLevel": 140,
-    "BattleMapResPath": "World01Series/Maps/1703_ABS/",
-    "SceneActionGroupId": 27202402,
-    "IsCanSkipSceneAction": true,
-    "SkipMessageID": 101,
-    "CameraVisions": [
-      0,
-      2
-    ],
-    "CameraDefaultPosition": [
-      8,
-      16
-    ],
-    "AttackTeamBGM": "BGM_Combat_Yang_1",
-    "DefendTeamBGM": "BGM_Combat_Yin_1",
-    "FormationBGM": "BGM_Combat_Preparation_2",
-    "MinMap": "Assets/GameProject/RuntimeAssets/UI/UIImage/MiniMap_ABS/MiniMap_1703.PNG@MiniMap_1703",
-    "CustomLoadingUI": [
-      6
-    ],
-    "SceneNameStrKey": "ST:268453"
   }
 ]

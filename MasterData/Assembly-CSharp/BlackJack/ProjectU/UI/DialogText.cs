@@ -12,11 +12,11 @@ public class DialogText : Text
 
 	private readonly UIVertex[] m_tempVerts = new UIVertex[4];
 
-	public void SetDisplayCharacterCount(int _1)
+	public void SetDisplayCharacterCount(int p1)
 	{
-		if (_1 != m_diaplayCharacterCount)
+		if (p1 != m_diaplayCharacterCount)
 		{
-			m_diaplayCharacterCount = _1;
+			m_diaplayCharacterCount = p1;
 			SetVerticesDirty();
 			SetLayoutDirty();
 		}
@@ -27,16 +27,16 @@ public class DialogText : Text
 		return m_diaplayCharacterCount;
 	}
 
-	public int GetDisplayCharacterCountMax(string _1)
+	public int GetDisplayCharacterCountMax(string p1)
 	{
 		Vector2 size = rectTransform.rect.size;
 		TextGenerationSettings generationSettings = GetGenerationSettings(size);
 		generationSettings.verticalOverflow = VerticalWrapMode.Overflow;
-		cachedTextGenerator.Populate(_1, generationSettings);
+		cachedTextGenerator.Populate(p1, generationSettings);
 		return cachedTextGenerator.characterCount - 1;
 	}
 
-	protected override void OnPopulateMesh(VertexHelper _1)
+	protected override void OnPopulateMesh(VertexHelper p1)
 	{
 		if (font == null)
 		{
@@ -89,7 +89,7 @@ public class DialogText : Text
 		float num3 = 1f / pixelsPerUnit;
 		int num4 = list.Count - 4;
 		int num5 = 0;
-		_1.Clear();
+		p1.Clear();
 		if (vector != Vector2.zero)
 		{
 			for (int k = 0; k < num4; k++)
@@ -111,7 +111,7 @@ public class DialogText : Text
 						break;
 					}
 				}
-				_1.AddUIVertexQuad(m_tempVerts);
+				p1.AddUIVertexQuad(m_tempVerts);
 			}
 		}
 		else
@@ -133,7 +133,7 @@ public class DialogText : Text
 					}
 					num5++;
 				}
-				_1.AddUIVertexQuad(m_tempVerts);
+				p1.AddUIVertexQuad(m_tempVerts);
 			}
 		}
 		m_DisableFontTextureRebuiltCallback = false;

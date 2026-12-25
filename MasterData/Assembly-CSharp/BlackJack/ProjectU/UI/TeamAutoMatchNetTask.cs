@@ -11,10 +11,10 @@ public class TeamAutoMatchNetTask : ProjectUNetWorkTansactionTask
 
 	protected override bool needHandleErrorCode => false;
 
-	public TeamAutoMatchNetTask(GameFunctionType _1, int _1)
+	public TeamAutoMatchNetTask(GameFunctionType p1, int p2)
 	{
-		m_functionType = _1;
-		m_sectionId = _1;
+		m_functionType = p1;
+		m_sectionId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -45,9 +45,9 @@ public class TeamAutoMatchNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnTeamAutoMatchAck(int _1)
+	private void OnTeamAutoMatchAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

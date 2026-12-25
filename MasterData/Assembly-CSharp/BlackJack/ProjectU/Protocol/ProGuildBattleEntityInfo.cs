@@ -61,12 +61,12 @@ public sealed class ProGuildBattleEntityInfo : IMessage<ProGuildBattleEntityInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleEntityInfo(ProGuildBattleEntityInfo _1)
+	public ProGuildBattleEntityInfo(ProGuildBattleEntityInfo p1)
 		: this()
 	{
-		StaticInfo_ = ((_1.StaticInfo_ != null) ? _1.StaticInfo_.Clone() : null);
-		DynamicInfo_ = ((_1.DynamicInfo_ != null) ? _1.DynamicInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		StaticInfo_ = ((p1.StaticInfo_ != null) ? p1.StaticInfo_.Clone() : null);
+		DynamicInfo_ = ((p1.DynamicInfo_ != null) ? p1.DynamicInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProGuildBattleEntityInfo : IMessage<ProGuildBattleEntityInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleEntityInfo);
+		return Equals(p1 as ProGuildBattleEntityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleEntityInfo _1)
+	public bool Equals(ProGuildBattleEntityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(StaticInfo, _1.StaticInfo))
+		if (!object.Equals(StaticInfo, p1.StaticInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(DynamicInfo, _1.DynamicInfo))
+		if (!object.Equals(DynamicInfo, p1.DynamicInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProGuildBattleEntityInfo : IMessage<ProGuildBattleEntityInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (StaticInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(StaticInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(StaticInfo);
 		}
 		if (DynamicInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(DynamicInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(DynamicInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,55 +167,55 @@ public sealed class ProGuildBattleEntityInfo : IMessage<ProGuildBattleEntityInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleEntityInfo _1)
+	public void MergeFrom(ProGuildBattleEntityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.StaticInfo_ != null)
+		if (p1.StaticInfo_ != null)
 		{
 			if (StaticInfo_ == null)
 			{
 				StaticInfo_ = new ProGuildBattleEntityStaticInfo();
 			}
-			StaticInfo.MergeFrom(_1.StaticInfo);
+			StaticInfo.MergeFrom(p1.StaticInfo);
 		}
-		if (_1.DynamicInfo_ != null)
+		if (p1.DynamicInfo_ != null)
 		{
 			if (DynamicInfo_ == null)
 			{
 				DynamicInfo_ = new ProGuildBattleEntityDynamicInfo();
 			}
-			DynamicInfo.MergeFrom(_1.DynamicInfo);
+			DynamicInfo.MergeFrom(p1.DynamicInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (StaticInfo_ == null)
 				{
 					StaticInfo_ = new ProGuildBattleEntityStaticInfo();
 				}
-				_1.ReadMessage(StaticInfo_);
+				p1.ReadMessage(StaticInfo_);
 				break;
 			case 18u:
 				if (DynamicInfo_ == null)
 				{
 					DynamicInfo_ = new ProGuildBattleEntityDynamicInfo();
 				}
-				_1.ReadMessage(DynamicInfo_);
+				p1.ReadMessage(DynamicInfo_);
 				break;
 			}
 		}

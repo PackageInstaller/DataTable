@@ -8,16 +8,16 @@ namespace BlackJack.ProjectU.Common;
 public class StorySummaryItemOfClientInfo
 {
 	[CompilerGenerated]
-	private readonly Dictionary<int, StorySummarySpecialItemInfo> _0024qSA;
+	private readonly Dictionary<int, StorySummarySpecialItemInfo> _0024jtA;
 
 	[CompilerGenerated]
-	private int _0024QSA;
+	private int _0024JtA;
 
 	[CompilerGenerated]
-	private int _0024rSA;
+	private int _0024ktA;
 
 	[CompilerGenerated]
-	private readonly ConfigDataStorySumItemInfo _0024RSA;
+	private readonly ConfigDataStorySumItemInfo _0024KtA;
 
 	public int ItemId => Conf.ID;
 
@@ -26,7 +26,7 @@ public class StorySummaryItemOfClientInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qSA;
+			return _0024jtA;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class StorySummaryItemOfClientInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QSA;
+			return _0024JtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QSA = value;
+			_0024JtA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class StorySummaryItemOfClientInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rSA;
+			return _0024ktA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rSA = value;
+			_0024ktA = value;
 		}
 	}
 
@@ -63,14 +63,14 @@ public class StorySummaryItemOfClientInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RSA;
+			return _0024KtA;
 		}
 	}
 
-	public StorySummaryItemOfClientInfo(int _1)
+	public StorySummaryItemOfClientInfo(int p1)
 	{
-		_0024qSA = new Dictionary<int, StorySummarySpecialItemInfo>();
-		_0024RSA = ConfigDataLoader.Instance.GetConfigDataStorySumItemInfo(_1);
+		_0024jtA = new Dictionary<int, StorySummarySpecialItemInfo>();
+		_0024KtA = ConfigDataLoader.Instance.GetConfigDataStorySumItemInfo(p1);
 	}
 
 	public override string ToString()

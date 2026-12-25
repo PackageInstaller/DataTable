@@ -8,7 +8,7 @@ using UnityEngine.SceneManagement;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XuanYuanSwordMainSceneTask(string _1) : MapSceneTaskBase(_1)
+public class XuanYuanSwordMainSceneTask(string p1) : MapSceneTaskBase(p1)
 {
 	private LayerDesc[] m_layerDes = new LayerDesc[1]
 	{
@@ -43,13 +43,13 @@ public class XuanYuanSwordMainSceneTask(string _1) : MapSceneTaskBase(_1)
 		TaskManager.Instance.StopTaskWithTaskName(TaskName);
 	}
 
-	public void InitScene(int _1, Dictionary<int, bool> _1)
+	public void InitScene(int p1, Dictionary<int, bool> p2)
 	{
-		m_gbCtrl.InitChainList(_1);
-		m_gbCtrl.InitObjState(_1);
+		m_gbCtrl.InitChainList(p1);
+		m_gbCtrl.InitObjState(p2);
 	}
 
-	protected override void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		UnitySceneLayer unitySceneLayer = m_layerArray[0] as UnitySceneLayer;
 		if (!(unitySceneLayer == null))
@@ -59,7 +59,7 @@ public class XuanYuanSwordMainSceneTask(string _1) : MapSceneTaskBase(_1)
 			if (!(m_rootObj == null))
 			{
 				m_gbCtrl = GameObjectUtility.AddControllerToGameObject<XuanYuanSwordMainBgUIController>(m_rootObj);
-				base.OnLoadStaticResCompleted(_1);
+				base.OnLoadStaticResCompleted(p1);
 				m_isLoadComplete = true;
 			}
 		}
@@ -74,9 +74,9 @@ public class XuanYuanSwordMainSceneTask(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	public void PlayChainBreak(List<int> _1, Action _1)
+	public void PlayChainBreak(List<int> p1, Action p2)
 	{
-		m_gbCtrl.PlayChainBreakEffect(_1, _1);
+		m_gbCtrl.PlayChainBreakEffect(p1, p2);
 	}
 
 	public void PlayWangZuoTurnBack()
@@ -84,12 +84,12 @@ public class XuanYuanSwordMainSceneTask(string _1) : MapSceneTaskBase(_1)
 		m_gbCtrl.WangZuoTurnToBack();
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			UnityEngine.SceneManagement.SceneManager.SetActiveScene(m_scene);
 		}
-		m_rootObj.SetActiveSafely(_1);
+		m_rootObj.SetActiveSafely(p1);
 	}
 }

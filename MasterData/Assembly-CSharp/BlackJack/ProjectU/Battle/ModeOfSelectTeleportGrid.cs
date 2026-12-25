@@ -4,25 +4,25 @@ namespace BlackJack.ProjectU.Battle;
 
 public class ModeOfSelectTeleportGrid : ModeBase
 {
-	public override void Process(BattleModeHandler _1, Grid2D _1)
+	public override void Process(BattleModeHandler p1, Grid2D p2)
 	{
-		if (!(_1.CastSkillInfo is ActorSkillTeleport actorSkillTeleport))
+		if (!(p1.CastSkillInfo is ActorSkillTeleport actorSkillTeleport))
 		{
 			return;
 		}
 		bool flag = false;
-		foreach (BattleGridInfo4Select item in actorSkillTeleport._0024OgA(_1.SkillTarget))
+		foreach (BattleGridInfo4Select item in actorSkillTeleport._0024dGA(p1.SkillTarget))
 		{
-			if (item.m_selectable && Grid2D._0024bfb(item.m_battleGrid._0024DH(), _1))
+			if (item.m_selectable && Grid2D._0024hFb(item.m_battleGrid._0024DH(), p2))
 			{
 				flag = true;
-				_1.SetUIState2TeleportConfirm(_1);
+				p1.SetUIState2TeleportConfirm(p2);
 				break;
 			}
 		}
-		if (!flag && (_1.ActionActor.IsNeedExtraAction || _1.ActionActor.IsNeedExtraMove))
+		if (!flag && (p1.ActionActor.IsNeedExtraAction || p1.ActionActor.IsNeedExtraMove))
 		{
-			_1.SetUIState2Default();
+			p1.SetUIState2Default();
 		}
 	}
 }

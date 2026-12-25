@@ -17,11 +17,11 @@ public class JianghuRankResultInfoNetTask : NetWorkTaskBase
 
 	public CliqueChallengeScoreInfoFacade ResultInfo { get; set; }
 
-	public JianghuRankResultInfoNetTask(string _1, int _1, bool _1)
+	public JianghuRankResultInfoNetTask(string p1, int p2, bool p3)
 	{
-		m_userId = _1;
-		m_storyId = _1;
-		m_energy = _1;
+		m_userId = p1;
+		m_storyId = p2;
+		m_energy = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -41,10 +41,10 @@ public class JianghuRankResultInfoNetTask : NetWorkTaskBase
 		m_playerContext.EventOnCliqueChallengeRankResultInfoAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, string _1, int _1, CliqueChallengeScoreInfoFacade _1)
+	private void OnNetAck(int p1, string p2, int p3, CliqueChallengeScoreInfoFacade p4)
 	{
-		Result = _1;
-		ResultInfo = _1;
+		Result = p1;
+		ResultInfo = p4;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

@@ -5,10 +5,10 @@ namespace BlackJack.ProjectU.Common;
 
 public static class DropHelper
 {
-	public static List<ItemInfo> _0024vGb(int _1)
+	public static List<ItemInfo> _0024bHb(int p1)
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
-		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(_1);
+		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(p1);
 		if (configDataDropGroupInfo == null)
 		{
 			return list;

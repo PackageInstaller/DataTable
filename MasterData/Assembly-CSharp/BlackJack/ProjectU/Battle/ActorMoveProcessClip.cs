@@ -41,7 +41,7 @@ public class ActorMoveProcessClip : ProcessClip
 			End();
 			return;
 		}
-		battleSceneActor.SetAnimatorParam("Move", _1: true);
+		battleSceneActor.SetAnimatorParam("Move", p2: true);
 		battleSceneActor.SetClipOverrideName("Move", EIdleOverridePriority.Move, isWalk ? "Walk" : "Move");
 		battleSceneActor.PlayAnimation("Move");
 		m_iter = new MoveToDestCatmuller(battleSceneActor, waypointList, isWalk ? 1f : 0.17887498f, End);
@@ -51,12 +51,12 @@ public class ActorMoveProcessClip : ProcessClip
 			{
 				m_iter.Tick(0.1f);
 			}
-			battleSceneActor.SetAnimatorParam("Move", _1: false);
+			battleSceneActor.SetAnimatorParam("Move", p2: false);
 		}
 	}
 
-	protected override void OnUpdate(float _1)
+	protected override void OnUpdate(float p1)
 	{
-		m_iter.Tick(_1);
+		m_iter.Tick(p1);
 	}
 }

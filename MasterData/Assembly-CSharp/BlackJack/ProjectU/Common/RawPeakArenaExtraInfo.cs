@@ -6,19 +6,19 @@ namespace BlackJack.ProjectU.Common;
 public class RawPeakArenaExtraInfo
 {
 	[CompilerGenerated]
-	private int _0024PhA;
+	private int _0024HHA;
 
 	[CompilerGenerated]
-	private int _0024qhA;
+	private int _0024iHA;
 
 	[CompilerGenerated]
-	private int _0024QhA;
+	private int _0024IHA;
 
 	[CompilerGenerated]
-	private int _0024rhA;
+	private int _0024jHA;
 
 	[CompilerGenerated]
-	private long _0024RhA;
+	private long _0024JHA;
 
 	public List<CharInstanceInfo> SelfPlayerBox = new List<CharInstanceInfo>();
 
@@ -35,7 +35,7 @@ public class RawPeakArenaExtraInfo
 	public List<int> InitPrepareCharIds = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024shA;
+	private int _0024kHA;
 
 	public List<int> AchieveTagIds = new List<int>();
 
@@ -44,12 +44,12 @@ public class RawPeakArenaExtraInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PhA;
+			return _0024HHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PhA = value;
+			_0024HHA = value;
 		}
 	}
 
@@ -58,12 +58,12 @@ public class RawPeakArenaExtraInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qhA;
+			return _0024iHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qhA = value;
+			_0024iHA = value;
 		}
 	}
 
@@ -72,12 +72,12 @@ public class RawPeakArenaExtraInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QhA;
+			return _0024IHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QhA = value;
+			_0024IHA = value;
 		}
 	}
 
@@ -86,12 +86,12 @@ public class RawPeakArenaExtraInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rhA;
+			return _0024jHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rhA = value;
+			_0024jHA = value;
 		}
 	}
 
@@ -100,12 +100,12 @@ public class RawPeakArenaExtraInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RhA;
+			return _0024JHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RhA = value;
+			_0024JHA = value;
 		}
 	}
 
@@ -114,12 +114,12 @@ public class RawPeakArenaExtraInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024shA;
+			return _0024kHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024shA = value;
+			_0024kHA = value;
 		}
 	}
 }

@@ -61,12 +61,12 @@ public class RewardItemWithTagUIController : UIControllerBase
 		}
 	}
 
-	public void SetItemInfo(BagItem _1, bool _1 = true)
+	public void SetItemInfo(BagItem p1, bool p2 = true)
 	{
 		Init();
-		ItemCtrl.SetItemInfo(_1, _1);
-		m_qualityGroup.SetActiveSafely(_1: false);
-		IRewardItem rewardItem = _1 as IRewardItem;
+		ItemCtrl.SetItemInfo(p1, p2);
+		m_qualityGroup.SetActiveSafely(p2: false);
+		IRewardItem rewardItem = p1 as IRewardItem;
 		ERewardState eRewardState = ERewardState.None;
 		if (rewardItem != null)
 		{
@@ -75,25 +75,25 @@ public class RewardItemWithTagUIController : UIControllerBase
 		}
 		else
 		{
-			m_rewardStateCtrl.SetActiveSafely(_1: false);
+			m_rewardStateCtrl.SetActiveSafely(p2: false);
 		}
-		SetSoulQuality(_1);
+		SetSoulQuality(p1);
 		ShowExtraState(eRewardState);
 	}
 
-	public void SetSoulQuality(BagItem _1)
+	public void SetSoulQuality(BagItem p1)
 	{
-		if (_1.m_type == ItemType.ItemType_Soul && _1.ItemConfig != null)
+		if (p1.m_type == ItemType.ItemType_Soul && p1.ItemConfig != null)
 		{
-			SetQuality(_1.ItemConfig.Rarity);
-			ItemCtrl.SetSoulLevelGroup(_1: false);
+			SetQuality(p1.ItemConfig.Rarity);
+			ItemCtrl.SetSoulLevelGroup(p1: false);
 		}
 	}
 
-	public void SetQuality(Rarity _1)
+	public void SetQuality(Rarity p1)
 	{
 		string text = "R";
-		m_qualityGroup.SetToUIStateExtra(_1 switch
+		m_qualityGroup.SetToUIStateExtra(p1 switch
 		{
 			Rarity.Rarity_SSR => "SSR", 
 			Rarity.Rarity_SR => "SR", 
@@ -102,82 +102,82 @@ public class RewardItemWithTagUIController : UIControllerBase
 		});
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+		ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
-	public void SetRewardState(ERewardState _1)
+	public void SetRewardState(ERewardState p1)
 	{
-		m_rewardStateCtrl.SetActiveSafely(_1: true);
-		m_rewardStateCtrl.SetToUIStateExtra(GetRewardStateName(_1));
+		m_rewardStateCtrl.SetActiveSafely(p2: true);
+		m_rewardStateCtrl.SetToUIStateExtra(GetRewardStateName(p1));
 	}
 
-	private void ShowExtraState(ERewardState _1)
+	private void ShowExtraState(ERewardState p1)
 	{
-		if ((_1 & ERewardState.LiXuZhaoYuan) == ERewardState.LiXuZhaoYuan)
+		if ((p1 & ERewardState.LiXuZhaoYuan) == ERewardState.LiXuZhaoYuan)
 		{
-			m_liYuLabelGroup.SetActiveSafely(_1: true);
-			m_liYuText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LiYuZhaoHuan));
+			m_liYuLabelGroup.SetActiveSafely(p2: true);
+			m_liYuText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_LiYuZhaoHuan));
 		}
-		else if ((_1 & ERewardState.TeXuanFengLi) == ERewardState.TeXuanFengLi)
+		else if ((p1 & ERewardState.TeXuanFengLi) == ERewardState.TeXuanFengLi)
 		{
-			m_liYuLabelGroup.SetActiveSafely(_1: true);
-			m_liYuText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TeXuanFengLi));
+			m_liYuLabelGroup.SetActiveSafely(p2: true);
+			m_liYuText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_TeXuanFengLi));
 		}
 		else
 		{
-			m_liYuLabelGroup.SetActiveSafely(_1: false);
+			m_liYuLabelGroup.SetActiveSafely(p2: false);
 		}
 	}
 
-	private string GetRewardStateName(ERewardState _1)
+	private string GetRewardStateName(ERewardState p1)
 	{
-		if ((_1 & ERewardState.None) == ERewardState.None)
+		if ((p1 & ERewardState.None) == ERewardState.None)
 		{
 			return "Normal";
 		}
-		if ((_1 & ERewardState.Achieve) == ERewardState.Achieve)
+		if ((p1 & ERewardState.Achieve) == ERewardState.Achieve)
 		{
 			return "Achievement";
 		}
-		if ((_1 & ERewardState.Team) == ERewardState.Team)
+		if ((p1 & ERewardState.Team) == ERewardState.Team)
 		{
 			return "Team";
 		}
-		if ((_1 & ERewardState.Daily) == ERewardState.Daily)
+		if ((p1 & ERewardState.Daily) == ERewardState.Daily)
 		{
 			return "Daily";
 		}
-		if ((_1 & ERewardState.Treasure) == ERewardState.Treasure)
+		if ((p1 & ERewardState.Treasure) == ERewardState.Treasure)
 		{
 			return "TreasureChest";
 		}
-		if ((_1 & ERewardState.Plus) == ERewardState.Plus)
+		if ((p1 & ERewardState.Plus) == ERewardState.Plus)
 		{
 			return "RareImage";
 		}
-		if ((_1 & ERewardState.BuddhaHigh) == ERewardState.BuddhaHigh)
+		if ((p1 & ERewardState.BuddhaHigh) == ERewardState.BuddhaHigh)
 		{
 			return "BuddhaHigh";
 		}
-		if ((_1 & ERewardState.ExtraReward) == ERewardState.ExtraReward)
+		if ((p1 & ERewardState.ExtraReward) == ERewardState.ExtraReward)
 		{
 			return "ExtraReward";
 		}
-		if ((_1 & ERewardState.Newbee) == ERewardState.Newbee)
+		if ((p1 & ERewardState.Newbee) == ERewardState.Newbee)
 		{
 			return "ExtraReward";
 		}
-		if ((_1 & ERewardState.Unexpected) == ERewardState.Unexpected)
+		if ((p1 & ERewardState.Unexpected) == ERewardState.Unexpected)
 		{
 			return "WindFallImage";
 		}
-		if ((_1 & ERewardState.Travel) == ERewardState.Travel)
+		if ((p1 & ERewardState.Travel) == ERewardState.Travel)
 		{
 			return "TravelledImage";
 		}
-		if ((_1 & ERewardState.Bless) == ERewardState.Bless)
+		if ((p1 & ERewardState.Bless) == ERewardState.Bless)
 		{
 			return "Bless";
 		}

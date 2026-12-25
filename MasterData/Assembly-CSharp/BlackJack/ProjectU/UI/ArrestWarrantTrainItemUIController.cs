@@ -71,15 +71,15 @@ public class ArrestWarrantTrainItemUIController : UnchartedDailyTrainItemUIContr
 		m_sweepBtn.onClick.AddListener(OnSweepBtnClicked);
 	}
 
-	public override void UpdateView(UnchartedDailyGroupItemInfo _1)
+	public override void UpdateView(UnchartedDailyGroupItemInfo p1)
 	{
-		base.UpdateView(_1);
-		ConfigDataArrestWarrantLevelInfo config = (_1 as ArrestWarrantInfo).config;
+		base.UpdateView(p1);
+		ConfigDataArrestWarrantLevelInfo config = (p1 as ArrestWarrantInfo).config;
 		m_titleText.text = config.TitleName;
 		m_officerNameText.text = config.OfficerName;
 		m_nameText.text = config.TargetName;
 		m_descText.text = config.Strategy;
-		m_unlockText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SeaArrestLevelUnlock), _1.openedLevel);
+		m_unlockText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SeaArrestLevelUnlock), p1.openedLevel);
 		m_ticketCountText.text = config.TicketCost.ToString();
 		m_iconImage.sprite = AssetUtility.GetAsset<Sprite>(config.Icon);
 	}

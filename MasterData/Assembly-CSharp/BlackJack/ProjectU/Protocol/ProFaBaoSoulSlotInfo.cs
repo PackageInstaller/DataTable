@@ -112,15 +112,15 @@ public sealed class ProFaBaoSoulSlotInfo : IMessage<ProFaBaoSoulSlotInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProFaBaoSoulSlotInfo(ProFaBaoSoulSlotInfo _1)
+	public ProFaBaoSoulSlotInfo(ProFaBaoSoulSlotInfo p1)
 		: this()
 	{
-		SlotId_ = _1.SlotId_;
-		Unlock_ = _1.Unlock_;
-		LinbaoId_ = _1.LinbaoId_;
-		LinbaoHandBookId_ = _1.LinbaoHandBookId_;
-		PointLevel_ = _1.PointLevel_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SlotId_ = p1.SlotId_;
+		Unlock_ = p1.Unlock_;
+		LinbaoId_ = p1.LinbaoId_;
+		LinbaoHandBookId_ = p1.LinbaoHandBookId_;
+		PointLevel_ = p1.PointLevel_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProFaBaoSoulSlotInfo : IMessage<ProFaBaoSoulSlotInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProFaBaoSoulSlotInfo);
+		return Equals(p1 as ProFaBaoSoulSlotInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProFaBaoSoulSlotInfo _1)
+	public bool Equals(ProFaBaoSoulSlotInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SlotId != _1.SlotId)
+		if (SlotId != p1.SlotId)
 		{
 			return false;
 		}
-		if (Unlock != _1.Unlock)
+		if (Unlock != p1.Unlock)
 		{
 			return false;
 		}
-		if (LinbaoId != _1.LinbaoId)
+		if (LinbaoId != p1.LinbaoId)
 		{
 			return false;
 		}
-		if (LinbaoHandBookId != _1.LinbaoHandBookId)
+		if (LinbaoHandBookId != p1.LinbaoHandBookId)
 		{
 			return false;
 		}
-		if (PointLevel != _1.PointLevel)
+		if (PointLevel != p1.PointLevel)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProFaBaoSoulSlotInfo : IMessage<ProFaBaoSoulSlotInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SlotId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SlotId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SlotId);
 		}
 		if (Unlock)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(Unlock);
+			p1.WriteRawTag(16);
+			p1.WriteBool(Unlock);
 		}
 		if (LinbaoId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LinbaoId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LinbaoId);
 		}
 		if (LinbaoHandBookId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(LinbaoHandBookId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(LinbaoHandBookId);
 		}
 		if (PointLevel != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PointLevel);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PointLevel);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ProFaBaoSoulSlotInfo : IMessage<ProFaBaoSoulSlotInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProFaBaoSoulSlotInfo _1)
+	public void MergeFrom(ProFaBaoSoulSlotInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SlotId != 0)
+			if (p1.SlotId != 0)
 			{
-				SlotId = _1.SlotId;
+				SlotId = p1.SlotId;
 			}
-			if (_1.Unlock)
+			if (p1.Unlock)
 			{
-				Unlock = _1.Unlock;
+				Unlock = p1.Unlock;
 			}
-			if (_1.LinbaoId != 0)
+			if (p1.LinbaoId != 0)
 			{
-				LinbaoId = _1.LinbaoId;
+				LinbaoId = p1.LinbaoId;
 			}
-			if (_1.LinbaoHandBookId != 0)
+			if (p1.LinbaoHandBookId != 0)
 			{
-				LinbaoHandBookId = _1.LinbaoHandBookId;
+				LinbaoHandBookId = p1.LinbaoHandBookId;
 			}
-			if (_1.PointLevel != 0)
+			if (p1.PointLevel != 0)
 			{
-				PointLevel = _1.PointLevel;
+				PointLevel = p1.PointLevel;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SlotId = _1.ReadInt32();
+				SlotId = p1.ReadInt32();
 				break;
 			case 16u:
-				Unlock = _1.ReadBool();
+				Unlock = p1.ReadBool();
 				break;
 			case 24u:
-				LinbaoId = _1.ReadInt32();
+				LinbaoId = p1.ReadInt32();
 				break;
 			case 32u:
-				LinbaoHandBookId = _1.ReadInt32();
+				LinbaoHandBookId = p1.ReadInt32();
 				break;
 			case 40u:
-				PointLevel = _1.ReadInt32();
+				PointLevel = p1.ReadInt32();
 				break;
 			}
 		}

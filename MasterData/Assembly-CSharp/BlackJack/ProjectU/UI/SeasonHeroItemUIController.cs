@@ -31,25 +31,25 @@ public class SeasonHeroItemUIController : UIControllerBase
 		m_heroRedPoint = m_heroItemCtrl.GetComponent<RedPointComponent>();
 	}
 
-	public void FillInfo(CharacterShowInfo _1, int _1, int _1)
+	public void FillInfo(CharacterShowInfo p1, int p2, int p3)
 	{
-		m_battleTimes.SetTextSafely(_1.ToString());
-		float num = ((_1 > 0) ? (1f * (float)_1 / (float)_1) : 0f);
+		m_battleTimes.SetTextSafely(p2.ToString());
+		float num = ((p2 > 0) ? (1f * (float)p3 / (float)p2) : 0f);
 		m_winRate.SetTextSafely(num.ToString("P1"));
-		m_heroItemCtrl.Initialize(_1, -1, CharacterListItemUIController.CharacterListItemType.PVPSeasonData);
-		m_heroItemCtrl.SetCheckBtnActive(_1: true);
+		m_heroItemCtrl.Initialize(p1, -1, CharacterListItemUIController.CharacterListItemType.PVPSeasonData);
+		m_heroItemCtrl.SetCheckBtnActive(p1: true);
 		m_heroItemCtrl.EventOnHeroItemClick = OnHeroItemClick;
 		m_heroItemCtrl.EventOnCheckBtnClick = OnHeroItemClick;
 		if (m_heroRedPoint != null)
 		{
-			m_heroRedPoint._0024gpb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA_SEASONDATA_HERO_ITEM);
-			m_heroRedPoint._0024hpb(0, _1.m_confInfo.ID, _1: false);
-			m_heroRedPoint._0024Fpb();
+			m_heroRedPoint._0024NPb(RedPointSystem.E_UIList.E_MAIN_PEAKARENA_SEASONDATA_HERO_ITEM);
+			m_heroRedPoint._0024OPb(0, p1.m_confInfo.ID, p3: false);
+			m_heroRedPoint._0024nPb();
 		}
 	}
 
-	private void OnHeroItemClick(CharacterListItemUIController _1)
+	private void OnHeroItemClick(CharacterListItemUIController p1)
 	{
-		ActionOnHeroItemClick?.Invoke(_1.ShowInfo.m_confInfo.ID);
+		ActionOnHeroItemClick?.Invoke(p1.ShowInfo.m_confInfo.ID);
 	}
 }

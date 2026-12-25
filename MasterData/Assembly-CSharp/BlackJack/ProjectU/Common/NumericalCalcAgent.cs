@@ -6,72 +6,72 @@ namespace BlackJack.ProjectU.Common;
 
 public class NumericalCalcAgent
 {
-	private NumericalId _0024aR;
+	private NumericalId _0024kR;
 
-	private Fix64 _0024AR;
+	private Fix64 _0024KR;
 
-	private LinkedList<INumericalCalcUnit> _0024bR;
+	private LinkedList<INumericalCalcUnit> _0024lR;
 
-	public NumericalCalcAgent(NumericalId _1)
+	public NumericalCalcAgent(NumericalId p1)
 	{
-		_0024aR = _1;
+		_0024kR = p1;
 	}
 
-	public void _0024FmA(Fix64 _1)
+	public void _0024VmA(Fix64 p1)
 	{
-		_0024AR = _1;
-		if (_0024bR != null)
+		_0024KR = p1;
+		if (_0024lR != null)
 		{
-			_0024bR.Clear();
+			_0024lR.Clear();
 		}
 	}
 
-	public Fix64 _0024gmA()
+	public Fix64 _0024wmA()
 	{
-		if (_0024bR == null || _0024bR.Count == 0)
+		if (_0024lR == null || _0024lR.Count == 0)
 		{
-			return _0024AR;
+			return _0024KR;
 		}
-		Fix64  = _0024AR;
-		for (LinkedListNode<INumericalCalcUnit> linkedListNode = _0024bR.First; linkedListNode != null; linkedListNode = linkedListNode.Next)
+		Fix64 p = _0024KR;
+		for (LinkedListNode<INumericalCalcUnit> linkedListNode = _0024lR.First; linkedListNode != null; linkedListNode = linkedListNode.Next)
 		{
 			INumericalCalcUnit value = linkedListNode.Value;
-			if (value._0024XvC() && value._0024zvC() != NumericalCalcUnitLifetime.Success)
+			if (value._0024ywC() && value._0024ZwC() != NumericalCalcUnitLifetime.Success)
 			{
-				NumericalCalcTool._0024imA(, value._0024yvC(), value._0024YvC(), out );
+				NumericalCalcTool._0024ymA(p, value._0024YwC(), value._0024zwC(), out p);
 			}
-			if (value._0024zvC() == NumericalCalcUnitLifetime.Once && linkedListNode.Previous == null)
+			if (value._0024ZwC() == NumericalCalcUnitLifetime.Once && linkedListNode.Previous == null)
 			{
-				_0024AR = ;
-				value._0024ZvC(NumericalCalcUnitLifetime.Success);
+				_0024KR = p;
+				value._0024aWC(NumericalCalcUnitLifetime.Success);
 			}
-			if (value._0024zvC() == NumericalCalcUnitLifetime.Success)
+			if (value._0024ZwC() == NumericalCalcUnitLifetime.Success)
 			{
-				_0024bR.Remove(linkedListNode);
+				_0024lR.Remove(linkedListNode);
 			}
 		}
-		return ;
+		return p;
 	}
 
-	public void _0024GmA(NumericalALG _1, Fix64 _1)
+	public void _0024WmA(NumericalALG p1, Fix64 p2)
 	{
-		if (_0024bR != null && _0024bR.Count > 0)
+		if (_0024lR != null && _0024lR.Count > 0)
 		{
-			NumericalCalcUnit numericalCalcUnit = new NumericalCalcUnit(_0024aR, _1, _1);
-			_0024hmA(numericalCalcUnit);
+			NumericalCalcUnit p3 = new NumericalCalcUnit(_0024kR, p1, p2);
+			_0024xmA(p3);
 		}
 		else
 		{
-			NumericalCalcTool._0024imA(_0024AR, _1, _1, out _0024AR);
+			NumericalCalcTool._0024ymA(_0024KR, p1, p2, out _0024KR);
 		}
 	}
 
-	private void _0024hmA(INumericalCalcUnit _1)
+	private void _0024xmA(INumericalCalcUnit p1)
 	{
-		if (_0024bR == null)
+		if (_0024lR == null)
 		{
-			_0024bR = new LinkedList<INumericalCalcUnit>();
+			_0024lR = new LinkedList<INumericalCalcUnit>();
 		}
-		_0024bR.AddLast(_1);
+		_0024lR.AddLast(p1);
 	}
 }

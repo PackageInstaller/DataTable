@@ -123,9 +123,9 @@ public class UIParticleSystem : MaskableGraphic
 		}
 	}
 
-	protected override void OnPopulateMesh(VertexHelper _1)
+	protected override void OnPopulateMesh(VertexHelper p1)
 	{
-		_1.Clear();
+		p1.Clear();
 		if (!gameObject.activeInHierarchy)
 		{
 			return;
@@ -206,7 +206,7 @@ public class UIParticleSystem : MaskableGraphic
 				_quad[2].position = vector + m_corner1 + m_corner2;
 				_quad[3].position = vector + m_corner1 - m_corner2;
 			}
-			_1.AddUIVertexQuad(_quad);
+			p1.AddUIVertexQuad(_quad);
 		}
 	}
 

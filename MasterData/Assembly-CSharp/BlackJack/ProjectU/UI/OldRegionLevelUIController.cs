@@ -35,7 +35,7 @@ public sealed class OldRegionLevelUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_clickButton.AddClickListener(OnSelect);
-		m_goLocked.SetActiveSafely(_1: false);
+		m_goLocked.SetActiveSafely(p2: false);
 	}
 
 	public void InitDefault()
@@ -46,13 +46,13 @@ public sealed class OldRegionLevelUIController : UIControllerBase
 		SetGrayState();
 	}
 
-	public void Show(ConfigDataOldRegionCopyInfo _1)
+	public void Show(ConfigDataOldRegionCopyInfo p1)
 	{
-		mCfg = _1;
+		mCfg = p1;
 		m_uiState.SetToUIStateExtra("Normal");
-		IGamePlayerCompConditionBase gamePlayerCompConditionBase = ((GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer as IGamePlayerCompOwner)._0024ypD<IGamePlayerCompConditionBase>("Condition");
-		mbLocked = !gamePlayerCompConditionBase._0024aPD(_1.OpenCondition, out var _);
-		m_txtName.text = ConfigDataUtils._0024MGb(_1.NameDescStrKey);
+		IGamePlayerCompConditionBase gamePlayerCompConditionBase = ((GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer as IGamePlayerCompOwner)._0024aQD<IGamePlayerCompConditionBase>("Condition");
+		mbLocked = !gamePlayerCompConditionBase._0024cQD(p1.OpenCondition, out var _);
+		m_txtName.text = ConfigDataUtils._0024Shb(p1.NameDescStrKey);
 	}
 
 	public void OnSelect()
@@ -63,9 +63,9 @@ public sealed class OldRegionLevelUIController : UIControllerBase
 		}
 	}
 
-	public void SetSelected(bool _1)
+	public void SetSelected(bool p1)
 	{
-		m_uiState.SetToUIStateExtra(_1 ? "Selected" : "Normal");
+		m_uiState.SetToUIStateExtra(p1 ? "Selected" : "Normal");
 	}
 
 	public void SetGrayState()

@@ -9,10 +9,10 @@ public sealed class SectHuanShouPrefabChangeNameNetTask : NetWorkTaskBase
 
 	private string m_strName;
 
-	public SectHuanShouPrefabChangeNameNetTask(int _1, string _1)
+	public SectHuanShouPrefabChangeNameNetTask(int p1, string p2)
 	{
-		m_prefabIdx = _1;
-		m_strName = _1;
+		m_prefabIdx = p1;
+		m_strName = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -39,9 +39,9 @@ public sealed class SectHuanShouPrefabChangeNameNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendSBSectHuanShouPrefabChangeNameReq(m_prefabIdx, m_strName);
 	}
 
-	private void OnHomeBuildingUpgradeCompleteAck(int _1, int _1, string _1)
+	private void OnHomeBuildingUpgradeCompleteAck(int p1, int p2, string p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

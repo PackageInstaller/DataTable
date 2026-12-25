@@ -10,7 +10,7 @@ public class Singleton<T> where T : Singleton<T>, new()
 	{
 		get
 		{
-			CreateInstance(_1: true);
+			CreateInstance(p1: true);
 			return m_instance;
 		}
 	}
@@ -19,10 +19,10 @@ public class Singleton<T> where T : Singleton<T>, new()
 
 	public static void CreateInstance()
 	{
-		CreateInstance(_1: false);
+		CreateInstance(p1: false);
 	}
 
-	private static void CreateInstance(bool _1)
+	private static void CreateInstance(bool p1)
 	{
 		if (m_instance == null)
 		{

@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class AdventureEventUITask(string _1) : UITask(typeof(AdventureEventUITask).Name)
+public sealed class AdventureEventUITask(string p1) : UITask(typeof(AdventureEventUITask).Name)
 {
 	public static WayPointInfo m_wayPointInfo;
 
@@ -41,12 +41,12 @@ public sealed class AdventureEventUITask(string _1) : UITask(typeof(AdventureEve
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static AdventureEventUITask StartUITask(WayPointInfo _1, ConfigDataWayPointEventInfo _1)
+	public static AdventureEventUITask StartUITask(WayPointInfo p1, ConfigDataWayPointEventInfo p2)
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(AdventureEventUITask).Name);
-		m_wayPointInfo = _1;
-		m_eventInfo = _1;
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is AdventureEventUITask result))
+		UIIntentCustom p3 = new UIIntentCustom(typeof(AdventureEventUITask).Name);
+		m_wayPointInfo = p1;
+		m_eventInfo = p2;
+		if (!(UIManager.Instance.StartUITask(p3, p2: true) is AdventureEventUITask result))
 		{
 			Debug.LogError("start AdventureEventUITask error! ");
 			return null;
@@ -54,10 +54,10 @@ public sealed class AdventureEventUITask(string _1) : UITask(typeof(AdventureEve
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -70,16 +70,16 @@ public sealed class AdventureEventUITask(string _1) : UITask(typeof(AdventureEve
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()

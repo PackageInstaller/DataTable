@@ -5,13 +5,13 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufActiveCondActiveSkillCastDistanceCenter : ActorBufActiveCondActiveSkillCastDistance
 {
-	public ActorBufActiveCondActiveSkillCastDistanceCenter(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondActiveSkillCastDistanceCenter(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
 	}
 
-	public override int _0024fkC(BattleGrid _1, BattleGrid _1)
+	public override int _0024ClC(BattleGrid p1, BattleGrid p2)
 	{
-		return _1._0024DH()._0024cf(_1._0024DH());
+		return p2._0024DH()._0024cf(p1._0024DH());
 	}
 }

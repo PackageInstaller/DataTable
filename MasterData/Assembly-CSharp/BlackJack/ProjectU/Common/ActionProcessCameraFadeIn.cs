@@ -8,8 +8,8 @@ public class ActionProcessCameraFadeIn : ActionProcess
 
 	public bool m_isOnTop;
 
-	public ActionProcessCameraFadeIn(int _1)
-		: base(_1)
+	public ActionProcessCameraFadeIn(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_CameraFadeIn;
 	}

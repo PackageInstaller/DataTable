@@ -19,14 +19,14 @@ public class TimerManager : Singleton<TimerManager>
 		base.Init();
 	}
 
-	private void OnAddTimer(int _1)
+	private void OnAddTimer(int p1)
 	{
-		m_activeIdList.Add(_1);
+		m_activeIdList.Add(p1);
 	}
 
-	private void OnRemoveTimer(int _1)
+	private void OnRemoveTimer(int p1)
 	{
-		m_activeIdList.Remove(_1);
+		m_activeIdList.Remove(p1);
 	}
 
 	private int GetValidId()
@@ -43,60 +43,60 @@ public class TimerManager : Singleton<TimerManager>
 		return m_idCursor;
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
-		m_timerMap.Tick(_1);
+		m_timerMap.Tick(p1);
 	}
 
-	public Timer GetTimer(int _1)
+	public Timer GetTimer(int p1)
 	{
-		return m_timerMap.GetTimer(_1);
+		return m_timerMap.GetTimer(p1);
 	}
 
-	public int Start(float _1, Action _1 = null)
+	public int Start(float p1, Action p2 = null)
 	{
 		int validId = GetValidId();
-		m_timerMap.Start(validId, _1, _1);
+		m_timerMap.Start(validId, p1, p2);
 		return validId;
 	}
 
-	public void Stop(int _1)
+	public void Stop(int p1)
 	{
-		m_timerMap.Stop(_1);
+		m_timerMap.Stop(p1);
 	}
 
-	public void Pause(int _1)
+	public void Pause(int p1)
 	{
-		m_timerMap.Pause(_1);
+		m_timerMap.Pause(p1);
 	}
 
-	public void Resume(int _1)
+	public void Resume(int p1)
 	{
-		m_timerMap.Resume(_1);
+		m_timerMap.Resume(p1);
 	}
 
-	public void Finish(int _1)
+	public void Finish(int p1)
 	{
-		m_timerMap.Finish(_1);
+		m_timerMap.Finish(p1);
 	}
 
-	public bool IsActive(int _1)
+	public bool IsActive(int p1)
 	{
-		return m_timerMap.IsActive(_1);
+		return m_timerMap.IsActive(p1);
 	}
 
-	public float CurTime(int _1)
+	public float CurTime(int p1)
 	{
-		return m_timerMap.CurTime(_1);
+		return m_timerMap.CurTime(p1);
 	}
 
-	public float TarTime(int _1)
+	public float TarTime(int p1)
 	{
-		return m_timerMap.TarTime(_1);
+		return m_timerMap.TarTime(p1);
 	}
 
-	public float LeftTime(int _1)
+	public float LeftTime(int p1)
 	{
-		return m_timerMap.LeftTime(_1);
+		return m_timerMap.LeftTime(p1);
 	}
 }

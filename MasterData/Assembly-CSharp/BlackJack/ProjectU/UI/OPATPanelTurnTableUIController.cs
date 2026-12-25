@@ -19,36 +19,36 @@ public class OPATPanelTurnTableUIController : OPATPanelBaseUIController
 
 	public Text m_timeText;
 
-	public override void OpenInfo(ILBOperationalActivityBase _1)
+	public override void OpenInfo(ILBOperationalActivityBase p1)
 	{
 		ulong activityInstanceId = ActivityInstanceId;
-		base.OpenInfo(_1);
-		m_timeText.text = OperateActivityUIUtil.GetTimeStr(_1);
-		if (activityInstanceId == ActivityInstanceId || _1 == null)
+		base.OpenInfo(p1);
+		m_timeText.text = OperateActivityUIUtil.GetTimeStr(p1);
+		if (activityInstanceId == ActivityInstanceId || p1 == null)
 		{
 			return;
 		}
-		int num = ((_1 is LBTurntableOperationalActivityBase lBTurntableOperationalActivityBase) ? lBTurntableOperationalActivityBase._0024bje() : 0);
-		ConfigDataFateTurntablePool configDataFateTurntablePool = ConfigDataLoader.Instance.GetConfigDataFateTurntablePool(num);
+		int p2 = ((p1 is LBTurntableOperationalActivityBase lBTurntableOperationalActivityBase) ? lBTurntableOperationalActivityBase._0024qke() : 0);
+		ConfigDataFateTurntablePool configDataFateTurntablePool = ConfigDataLoader.Instance.GetConfigDataFateTurntablePool(p2);
 		if (configDataFateTurntablePool == null)
 		{
 			return;
 		}
 		RepeatedField<int> poolConf = configDataFateTurntablePool.PoolConf;
-		int num2 = 0;
-		for (int num3 = poolConf.Count - 1; num3 >= 0; num3--)
+		int p3 = 0;
+		for (int num = poolConf.Count - 1; num >= 0; num--)
 		{
-			ConfigDataFateTurntableRewardInfo configDataFateTurntableRewardInfo = ConfigDataLoader.Instance.GetConfigDataFateTurntableRewardInfo(poolConf.get_Item(num3));
+			ConfigDataFateTurntableRewardInfo configDataFateTurntableRewardInfo = ConfigDataLoader.Instance.GetConfigDataFateTurntableRewardInfo(poolConf.get_Item(num));
 			if (configDataFateTurntableRewardInfo != null)
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(configDataFateTurntableRewardInfo.Reward, out var _2);
-				foreach (BagItem item in _2)
+				CommonLogicUtil.ConvertDropIdToBagItemBase(configDataFateTurntableRewardInfo.Reward, out var p4);
+				foreach (BagItem item in p4)
 				{
-					GetItemByIndex(num2++).ShowItemInfo(item, configDataFateTurntableRewardInfo.Title);
+					GetItemByIndex(p3++).ShowItemInfo(item, configDataFateTurntableRewardInfo.Title);
 				}
 			}
 		}
-		GameObjectUtility.SetGameObjectChildrenActiveCount(m_itemParent.gameObject, num2);
+		GameObjectUtility.SetGameObjectChildrenActiveCount(m_itemParent.gameObject, p3);
 	}
 
 	protected override void OnInit()
@@ -70,11 +70,11 @@ public class OPATPanelTurnTableUIController : OPATPanelBaseUIController
 		}
 	}
 
-	private OPATTurnTableItemUIController GetItemByIndex(int _1)
+	private OPATTurnTableItemUIController GetItemByIndex(int p1)
 	{
-		if (m_itemParent.childCount > _1)
+		if (m_itemParent.childCount > p1)
 		{
-			return m_itemParent.GetChild(_1).GetComponent<OPATTurnTableItemUIController>();
+			return m_itemParent.GetChild(p1).GetComponent<OPATTurnTableItemUIController>();
 		}
 		return GameObjectInstanteUtil.Instantiate(m_itemPrefab, m_itemParent).GetComponent<OPATTurnTableItemUIController>();
 	}

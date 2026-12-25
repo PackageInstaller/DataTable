@@ -61,25 +61,25 @@ public class BotGameMainEntry4ReviewStageUIController : UIControllerBase
 		m_explainBtn.AddClickListener(OnExplainBtnClick);
 	}
 
-	public void ShowUI(int _1)
+	public void ShowUI(int p1)
 	{
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}
 
 	public void UpdateTime()
 	{
-		DateTime seasonEndTime = GameStaticVar.gamePlayer._0024UkD().SeasonEndTime;
+		DateTime seasonEndTime = GameStaticVar.gamePlayer._0024WlD().SeasonEndTime;
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		if (seasonEndTime > currServerTime)
 		{
@@ -87,7 +87,7 @@ public class BotGameMainEntry4ReviewStageUIController : UIControllerBase
 		}
 		else
 		{
-			m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageEndTip));
+			m_timeText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleStageEndTip));
 		}
 	}
 

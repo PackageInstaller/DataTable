@@ -111,21 +111,21 @@ public class MoziRoadLevelInfoUIController : UIControllerBase
 		InitItemCtrl(m_itemDummy4);
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void Refresh(MoziRoadStoryLevelItemData _1)
+	public void Refresh(MoziRoadStoryLevelItemData p1)
 	{
-		m_moziBattleInfo = _1;
+		m_moziBattleInfo = p1;
 		RefreshInfo();
 		RefreshDropItem();
 		RefreshDevice();
 	}
 
-	private void OnAttackBtnClick(UIControllerBase _1)
+	private void OnAttackBtnClick(UIControllerBase p1)
 	{
 		if (EventOnAttackBtnClick != null)
 		{
@@ -133,7 +133,7 @@ public class MoziRoadLevelInfoUIController : UIControllerBase
 		}
 	}
 
-	private void OnDeviceBtnClick(UIControllerBase _1)
+	private void OnDeviceBtnClick(UIControllerBase p1)
 	{
 		MoziBossUnitUnlockInfo unitInfo = GetUnitInfo();
 		if (unitInfo != null)
@@ -142,9 +142,9 @@ public class MoziRoadLevelInfoUIController : UIControllerBase
 		}
 	}
 
-	private void InitItemCtrl(GameObject _1)
+	private void InitItemCtrl(GameObject p1)
 	{
-		m_itemCtrlList.Add(UIUtility.AttachCommonItemIconCtrl(_1.transform, true, false));
+		m_itemCtrlList.Add(UIUtility.AttachCommonItemIconCtrl(p1.transform, p2: true, p3: false));
 	}
 
 	private void RefreshInfo()
@@ -153,30 +153,30 @@ public class MoziRoadLevelInfoUIController : UIControllerBase
 		{
 			ConfigDataMoziBattleSectionInfo levelConfig = m_moziBattleInfo.levelConfig;
 			ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(levelConfig.BattleSceneId);
-			m_descText.text = ConfigDataUtils._0024MGb(levelConfig.SectionDescStrKey);
+			m_descText.text = ConfigDataUtils._0024Shb(levelConfig.SectionDescStrKey);
 			m_passImage.gameObject.SetActive(m_moziBattleInfo.isCompleted);
 			m_perfectImage.gameObject.SetActive(value: false);
 			if (configDataBattleSceneInfo != null)
 			{
-				m_levelNameText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.SceneNameStrKey);
+				m_levelNameText.text = ConfigDataUtils._0024Shb(configDataBattleSceneInfo.SceneNameStrKey);
 				m_mapImage.sprite = AssetUtility.GetSprite(configDataBattleSceneInfo.MinMap);
-				m_conditionText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+				m_conditionText.text = ConfigDataUtils._0024Shb(configDataBattleSceneInfo.AttackWinDescStrKey);
 			}
 			else
 			{
-				m_levelNameText.text = ConfigDataUtils._0024MGb(levelConfig.NameStrKey);
+				m_levelNameText.text = ConfigDataUtils._0024Shb(levelConfig.NameStrKey);
 				m_mapImage.sprite = null;
 				m_conditionText.text = string.Empty;
 			}
 			if (m_moziBattleInfo.isCompleted)
 			{
 				m_energyGroup.SetActive(value: false);
-				m_energyValueText.SetActiveSafely(_1: false);
+				m_energyValueText.SetActiveSafely(p2: false);
 			}
 			else
 			{
 				m_energyGroup.SetActive(value: true);
-				m_energyValueText.SetActiveSafely(_1: true);
+				m_energyValueText.SetActiveSafely(p2: true);
 				m_energyValueText.text = levelConfig.FirstEnergySuccess.ToString();
 			}
 		}
@@ -192,12 +192,12 @@ public class MoziRoadLevelInfoUIController : UIControllerBase
 		{
 			for (int i = 0; i < m_itemCtrlList.Count; i++)
 			{
-				m_itemCtrlList.get_Item(i).SetActiveSafely(_1: false);
+				m_itemCtrlList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 		else
 		{
-			UIUtility.RefreshItemCtrlListByDropGroup(m_itemCtrlList, m_moziBattleInfo.levelConfig.FirstRewardDropId, true);
+			UIUtility.RefreshItemCtrlListByDropGroup(m_itemCtrlList, m_moziBattleInfo.levelConfig.FirstRewardDropId, p3: true);
 		}
 	}
 
@@ -230,27 +230,27 @@ public class MoziRoadLevelInfoUIController : UIControllerBase
 		}
 		if (string.IsNullOrEmpty(text))
 		{
-			m_deviceImage.SetActiveSafely(_1: false);
-			m_deviceGotObj.SetActiveSafely(_1: false);
-			SetDeviceBgActive(_1: false);
+			m_deviceImage.SetActiveSafely(p2: false);
+			m_deviceGotObj.SetActiveSafely(p2: false);
+			SetDeviceBgActive(p1: false);
 		}
 		else
 		{
-			m_deviceImage.SetActiveSafely(_1: true);
+			m_deviceImage.SetActiveSafely(p2: true);
 			m_deviceImage.sprite = AssetUtility.GetSprite(text);
 			m_deviceGotObj.SetActiveSafely(m_moziBattleInfo.isCompleted);
-			SetDeviceBgActive(_1: true);
+			SetDeviceBgActive(p1: true);
 		}
 	}
 
-	private void SetDeviceBgActive(bool _1)
+	private void SetDeviceBgActive(bool p1)
 	{
-		m_deviceBg1.SetActiveSafely(_1);
-		m_deviceBg2.SetActiveSafely(_1);
-		m_deviceBg3.SetActiveSafely(_1);
-		m_deviceBg4.SetActiveSafely(_1);
-		m_deviceBg5.SetActiveSafely(_1);
-		m_deviceBg6.SetActiveSafely(_1);
+		m_deviceBg1.SetActiveSafely(p1);
+		m_deviceBg2.SetActiveSafely(p1);
+		m_deviceBg3.SetActiveSafely(p1);
+		m_deviceBg4.SetActiveSafely(p1);
+		m_deviceBg5.SetActiveSafely(p1);
+		m_deviceBg6.SetActiveSafely(p1);
 	}
 
 	private MoziBossUnitUnlockInfo GetUnitInfo()

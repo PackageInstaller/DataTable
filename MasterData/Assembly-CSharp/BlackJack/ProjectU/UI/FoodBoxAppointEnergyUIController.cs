@@ -81,11 +81,11 @@ public class FoodBoxAppointEnergyUIController : UIControllerBase
 		m_countSlider.value = m_initCount;
 	}
 
-	public void UpdateView(bool _1 = false)
+	public void UpdateView(bool p1 = false)
 	{
-		int num = GameStaticVar.gamePlayer._0024ziD();
+		int num = GameStaticVar.gamePlayer._0024bJD();
 		m_foodBoxValue.SetTextSafely(num);
-		int num2 = GameStaticVar.gamePlayer._0024Btd();
+		int num2 = GameStaticVar.gamePlayer._0024Dud();
 		m_energyValue.SetTextSafely(num2);
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_AppointEnergyBoxMax);
 		m_countSlider.minValue = 1f;
@@ -96,19 +96,19 @@ public class FoodBoxAppointEnergyUIController : UIControllerBase
 		m_exchangeValue.SetTextSafely((int)m_countSlider.value);
 		string arg = UIUtility.TimeSpanToString(new TimeSpan(0, 0, ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_EnergyBoxRegainTimeInterval)));
 		m_energyRefreshTip.SetTextSafely(string.Format(StringTableId.StringTableId_FoodBoxEnergyRefreshTip2.GetString().Replace("\\n", "\n"), arg));
-		int num3 = (int)Math.Ceiling(5f * (float)num / (float)GameStaticVar.gamePlayer._0024AID());
-		m_foodCountState.SetToUIStateExtra(num3.ToString(), true);
+		int num3 = (int)Math.Ceiling(5f * (float)num / (float)GameStaticVar.gamePlayer._0024CJD());
+		m_foodCountState.SetToUIStateExtra(num3.ToString(), p2: true);
 		UpdateBtnState();
-		m_mainState.SetToUIStateExtra("Show", !_1);
+		m_mainState.SetToUIStateExtra("Show", !p1);
 	}
 
-	public void Close(Action _1 = null)
+	public void Close(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -119,18 +119,18 @@ public class FoodBoxAppointEnergyUIController : UIControllerBase
 		ActionOnConfirm?.Invoke(obj);
 	}
 
-	private void OnSliderValueChange(float _1)
+	private void OnSliderValueChange(float p1)
 	{
-		m_exchangeValue.SetTextSafely((int)_1);
+		m_exchangeValue.SetTextSafely((int)p1);
 		UpdateBtnState();
 	}
 
 	private void UpdateBtnState()
 	{
 		m_maxBtnState.SetToUIStateExtra((m_countSlider.value < m_countSlider.maxValue) ? "Normal" : "Grey");
-		int num = GameStaticVar.gamePlayer._0024ziD();
+		int num = GameStaticVar.gamePlayer._0024bJD();
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_AppointEnergyBoxMax);
-		bool flag = m_countSlider.value >= 1f && m_countSlider.value <= (float)num && m_countSlider.value <= (float)(configDataConfigableConstInt - GameStaticVar.gamePlayer._0024Btd());
+		bool flag = m_countSlider.value >= 1f && m_countSlider.value <= (float)num && m_countSlider.value <= (float)(configDataConfigableConstInt - GameStaticVar.gamePlayer._0024Dud());
 		m_confirmBtnState.SetToUIStateExtra(flag ? "Normal" : "Grey");
 	}
 

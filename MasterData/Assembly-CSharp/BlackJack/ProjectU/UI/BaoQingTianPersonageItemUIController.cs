@@ -28,28 +28,28 @@ public class BaoQingTianPersonageItemUIController : UIControllerBase
 
 	public int ConfigId => m_configId;
 
-	public void Init(Action<UIControllerBase> _1, Action<UIControllerBase> _1)
+	public void Init(Action<UIControllerBase> p1, Action<UIControllerBase> p2)
 	{
 		m_scrollItemCtrl.Init(this);
 		m_scrollItemCtrl.EventOnUIItemNeedFill = null;
 		m_scrollItemCtrl.EventOnUIItemClick = null;
 		ScrollItemBaseUIController scrollItemCtrl = m_scrollItemCtrl;
-		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, _1);
+		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, p1);
 		ScrollItemBaseUIController scrollItemCtrl2 = m_scrollItemCtrl;
-		scrollItemCtrl2.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl2.EventOnUIItemClick, _1);
+		scrollItemCtrl2.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl2.EventOnUIItemClick, p2);
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		m_configId = _1;
+		m_configId = p1;
 		ConfigDataBaoQingTianCharacterInfo configDataBaoQingTianCharacterInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCharacterInfo(m_configId);
 		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataBaoQingTianCharacterInfo.CharacterID);
 		m_Image.sprite = AssetUtility.GetSprite(configDataCharacterShowInfo.CircleHead);
-		m_selectedObj.SetActiveSafely(_1 == _1);
+		m_selectedObj.SetActiveSafely(p1 == p2);
 	}
 
-	public void UpdateRedMask(bool _1)
+	public void UpdateRedMask(bool p1)
 	{
-		m_redMask.SetActiveSafely(_1);
+		m_redMask.SetActiveSafely(p1);
 	}
 }

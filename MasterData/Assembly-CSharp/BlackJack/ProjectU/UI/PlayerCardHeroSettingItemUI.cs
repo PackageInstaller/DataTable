@@ -38,21 +38,21 @@ public class PlayerCardHeroSettingItemUI : UIControllerBase
 		});
 	}
 
-	public void SetShowSwitchType(CharacterShowSwitchType _1)
+	public void SetShowSwitchType(CharacterShowSwitchType p1)
 	{
-		m_characterShowSwitchType = _1;
+		m_characterShowSwitchType = p1;
 	}
 
-	public void SetIsShow(bool _1)
+	public void SetIsShow(bool p1)
 	{
-		m_openToggle.GetComponent<CommonUIStateController>().SetToUIStateExtra(_1 ? "Select" : "Unselect");
-		m_closeToggle.GetComponent<CommonUIStateController>().SetToUIStateExtra((!_1) ? "Select" : "Unselect");
-		m_isShow = _1;
+		m_openToggle.GetComponent<CommonUIStateController>().SetToUIStateExtra(p1 ? "Select" : "Unselect");
+		m_closeToggle.GetComponent<CommonUIStateController>().SetToUIStateExtra((!p1) ? "Select" : "Unselect");
+		m_isShow = p1;
 	}
 
 	public void RefreshShowUIBySwitchSetting()
 	{
-		bool isShow = GameStaticVar.gamePlayer._0024yjD(m_characterShowSwitchType);
+		bool isShow = GameStaticVar.gamePlayer._0024aKD(m_characterShowSwitchType);
 		SetIsShow(isShow);
 	}
 }

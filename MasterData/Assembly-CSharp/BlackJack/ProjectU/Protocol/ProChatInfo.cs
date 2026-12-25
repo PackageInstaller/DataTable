@@ -112,15 +112,15 @@ public sealed class ProChatInfo : IMessage<ProChatInfo>, IMessage, IEquatable<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public ProChatInfo(ProChatInfo _1)
+	public ProChatInfo(ProChatInfo p1)
 		: this()
 	{
-		ChatSrcType_ = _1.ChatSrcType_;
-		ChatContentType_ = _1.ChatContentType_;
-		ProPlayerInfo_ = ((_1.ProPlayerInfo_ != null) ? _1.ProPlayerInfo_.Clone() : null);
-		SendTime_ = _1.SendTime_;
-		Content_ = ((_1.Content_ != null) ? _1.Content_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ChatSrcType_ = p1.ChatSrcType_;
+		ChatContentType_ = p1.ChatContentType_;
+		ProPlayerInfo_ = ((p1.ProPlayerInfo_ != null) ? p1.ProPlayerInfo_.Clone() : null);
+		SendTime_ = p1.SendTime_;
+		Content_ = ((p1.Content_ != null) ? p1.Content_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProChatInfo : IMessage<ProChatInfo>, IMessage, IEquatable<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProChatInfo);
+		return Equals(p1 as ProChatInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProChatInfo _1)
+	public bool Equals(ProChatInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ChatSrcType != _1.ChatSrcType)
+		if (ChatSrcType != p1.ChatSrcType)
 		{
 			return false;
 		}
-		if (ChatContentType != _1.ChatContentType)
+		if (ChatContentType != p1.ChatContentType)
 		{
 			return false;
 		}
-		if (!object.Equals(ProPlayerInfo, _1.ProPlayerInfo))
+		if (!object.Equals(ProPlayerInfo, p1.ProPlayerInfo))
 		{
 			return false;
 		}
-		if (SendTime != _1.SendTime)
+		if (SendTime != p1.SendTime)
 		{
 			return false;
 		}
-		if (!object.Equals(Content, _1.Content))
+		if (!object.Equals(Content, p1.Content))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProChatInfo : IMessage<ProChatInfo>, IMessage, IEquatable<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ChatSrcType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ChatSrcType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ChatSrcType);
 		}
 		if (ChatContentType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ChatContentType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ChatContentType);
 		}
 		if (ProPlayerInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(ProPlayerInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(ProPlayerInfo);
 		}
 		if (SendTime != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(SendTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(SendTime);
 		}
 		if (Content_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(Content);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(Content);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,76 +272,76 @@ public sealed class ProChatInfo : IMessage<ProChatInfo>, IMessage, IEquatable<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProChatInfo _1)
+	public void MergeFrom(ProChatInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ChatSrcType != 0)
+		if (p1.ChatSrcType != 0)
 		{
-			ChatSrcType = _1.ChatSrcType;
+			ChatSrcType = p1.ChatSrcType;
 		}
-		if (_1.ChatContentType != 0)
+		if (p1.ChatContentType != 0)
 		{
-			ChatContentType = _1.ChatContentType;
+			ChatContentType = p1.ChatContentType;
 		}
-		if (_1.ProPlayerInfo_ != null)
+		if (p1.ProPlayerInfo_ != null)
 		{
 			if (ProPlayerInfo_ == null)
 			{
 				ProPlayerInfo_ = new ProUserSummary();
 			}
-			ProPlayerInfo.MergeFrom(_1.ProPlayerInfo);
+			ProPlayerInfo.MergeFrom(p1.ProPlayerInfo);
 		}
-		if (_1.SendTime != 0L)
+		if (p1.SendTime != 0L)
 		{
-			SendTime = _1.SendTime;
+			SendTime = p1.SendTime;
 		}
-		if (_1.Content_ != null)
+		if (p1.Content_ != null)
 		{
 			if (Content_ == null)
 			{
 				Content_ = new ProChatCententInfo();
 			}
-			Content.MergeFrom(_1.Content);
+			Content.MergeFrom(p1.Content);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ChatSrcType = _1.ReadInt32();
+				ChatSrcType = p1.ReadInt32();
 				break;
 			case 16u:
-				ChatContentType = _1.ReadInt32();
+				ChatContentType = p1.ReadInt32();
 				break;
 			case 26u:
 				if (ProPlayerInfo_ == null)
 				{
 					ProPlayerInfo_ = new ProUserSummary();
 				}
-				_1.ReadMessage(ProPlayerInfo_);
+				p1.ReadMessage(ProPlayerInfo_);
 				break;
 			case 32u:
-				SendTime = _1.ReadInt64();
+				SendTime = p1.ReadInt64();
 				break;
 			case 42u:
 				if (Content_ == null)
 				{
 					Content_ = new ProChatCententInfo();
 				}
-				_1.ReadMessage(Content_);
+				p1.ReadMessage(Content_);
 				break;
 			}
 		}

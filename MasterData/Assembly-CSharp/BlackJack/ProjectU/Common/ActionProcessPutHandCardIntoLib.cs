@@ -9,8 +9,8 @@ public class ActionProcessPutHandCardIntoLib : ActionProcess
 
 	public List<int> m_cardInsIds = new List<int>();
 
-	public ActionProcessPutHandCardIntoLib(int _1)
-		: base(_1)
+	public ActionProcessPutHandCardIntoLib(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_PutHandCardIntoLib;
 	}

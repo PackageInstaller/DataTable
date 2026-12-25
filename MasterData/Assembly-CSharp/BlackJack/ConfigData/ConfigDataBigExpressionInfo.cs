@@ -95,14 +95,14 @@ public sealed class ConfigDataBigExpressionInfo : IMessage<ConfigDataBigExpressi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBigExpressionInfo(ConfigDataBigExpressionInfo _1)
+	public ConfigDataBigExpressionInfo(ConfigDataBigExpressionInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Group_ = _1.Group_;
-		ExpressionPurposeType_ = _1.ExpressionPurposeType_;
-		IconPath_ = _1.IconPath_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Group_ = p1.Group_;
+		ExpressionPurposeType_ = p1.ExpressionPurposeType_;
+		IconPath_ = p1.IconPath_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataBigExpressionInfo : IMessage<ConfigDataBigExpressi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBigExpressionInfo);
+		return Equals(p1 as ConfigDataBigExpressionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBigExpressionInfo _1)
+	public bool Equals(ConfigDataBigExpressionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Group != _1.Group)
+		if (Group != p1.Group)
 		{
 			return false;
 		}
-		if (ExpressionPurposeType != _1.ExpressionPurposeType)
+		if (ExpressionPurposeType != p1.ExpressionPurposeType)
 		{
 			return false;
 		}
-		if (IconPath != _1.IconPath)
+		if (IconPath != p1.IconPath)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataBigExpressionInfo : IMessage<ConfigDataBigExpressi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Group != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Group);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Group);
 		}
 		if (ExpressionPurposeType != ExpressionPurposeType.ExpressionPurposeType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)ExpressionPurposeType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)ExpressionPurposeType);
 		}
 		if (IconPath.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(IconPath);
+			p1.WriteRawTag(42);
+			p1.WriteString(IconPath);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataBigExpressionInfo : IMessage<ConfigDataBigExpressi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBigExpressionInfo _1)
+	public void MergeFrom(ConfigDataBigExpressionInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Group != 0)
+			if (p1.Group != 0)
 			{
-				Group = _1.Group;
+				Group = p1.Group;
 			}
-			if (_1.ExpressionPurposeType != ExpressionPurposeType.ExpressionPurposeType_Unknow)
+			if (p1.ExpressionPurposeType != ExpressionPurposeType.ExpressionPurposeType_Unknow)
 			{
-				ExpressionPurposeType = _1.ExpressionPurposeType;
+				ExpressionPurposeType = p1.ExpressionPurposeType;
 			}
-			if (_1.IconPath.Length != 0)
+			if (p1.IconPath.Length != 0)
 			{
-				IconPath = _1.IconPath;
+				IconPath = p1.IconPath;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Group = _1.ReadInt32();
+				Group = p1.ReadInt32();
 				break;
 			case 32u:
-				ExpressionPurposeType_ = (ExpressionPurposeType)_1.ReadEnum();
+				ExpressionPurposeType_ = (ExpressionPurposeType)p1.ReadEnum();
 				break;
 			case 42u:
-				IconPath = string.Intern(_1.ReadString());
+				IconPath = string.Intern(p1.ReadString());
 				break;
 			}
 		}

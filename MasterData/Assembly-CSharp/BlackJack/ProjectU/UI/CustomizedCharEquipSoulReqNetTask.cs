@@ -8,11 +8,11 @@ public class CustomizedCharEquipSoulReqNetTask : PeakArenaNetTaskBase<Customized
 
 	public int slotIndex { get; private set; }
 
-	public CustomizedCharEquipSoulReqNetTask(int _1, long _1, int _1)
+	public CustomizedCharEquipSoulReqNetTask(int p1, long p2, int p3)
 	{
-		charId = _1;
-		soulInstanceId = _1;
-		slotIndex = _1;
+		charId = p1;
+		soulInstanceId = p2;
+		slotIndex = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,11 +32,11 @@ public class CustomizedCharEquipSoulReqNetTask : PeakArenaNetTaskBase<Customized
 		m_playerContext.EventOnCustomizedCharEquipSoulAck -= OnReqCustomizedCharEquipSoulAck;
 	}
 
-	private void OnReqCustomizedCharEquipSoulAck(int _1, int _1, long _1, int _1)
+	private void OnReqCustomizedCharEquipSoulAck(int p1, int p2, long p3, int p4)
 	{
-		if (_1 == charId && _1 == soulInstanceId && _1 == slotIndex)
+		if (p2 == charId && p3 == soulInstanceId && p4 == slotIndex)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

@@ -14,19 +14,19 @@ public class BattleResultWayPoint : BattleResultLocal
 
 	protected override bool IsLevelCompleted()
 	{
-		return GameStaticVar.gamePlayer._0024dWD(m_eventId);
+		return GameStaticVar.gamePlayer._0024fXD(m_eventId);
 	}
 
 	protected override void OnInit()
 	{
-		m_wayPointId = GameStaticVar.gamePlayer._0024IJd(0);
-		m_eventId = GameStaticVar.gamePlayer._0024IJd(1);
+		m_wayPointId = GameStaticVar.gamePlayer._0024KKd(0);
+		m_eventId = GameStaticVar.gamePlayer._0024KKd(1);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
 	{
-		bool flag = Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.UseWorldRiftTicket;
-		return new WayPointEventBattleFinishedNetTask(m_wayPointId, m_eventId, m_record, flag);
+		bool p = Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.UseWorldRiftTicket;
+		return new WayPointEventBattleFinishedNetTask(m_wayPointId, m_eventId, m_record, p);
 	}
 
 	protected override void CollectBattleEndStepParam()
@@ -44,9 +44,9 @@ public class BattleResultWayPoint : BattleResultLocal
 		return true;
 	}
 
-	protected virtual void OnNetTaskEnd(Task _1)
+	protected virtual void OnNetTaskEnd(Task p1)
 	{
-		WayPointEventStartNetTask wayPointEventStartNetTask = _1 as WayPointEventStartNetTask;
+		WayPointEventStartNetTask wayPointEventStartNetTask = p1 as WayPointEventStartNetTask;
 		HandleRestartBattleNetTask(wayPointEventStartNetTask.IsNetworkError, wayPointEventStartNetTask.Result);
 	}
 }

@@ -38,9 +38,9 @@ public class XiYouRelicChooseUIController : UIControllerBase
 
 	public List<int> ChooseIndexList => m_chooseIndexList;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -48,7 +48,7 @@ public class XiYouRelicChooseUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_relicItemTemplate = XiYouRelicSimpleItemUIController.CreateUIController(m_relicItemContainer).gameObject;
-		m_relicItemTemplate.SetActiveSafely(_1: false);
+		m_relicItemTemplate.SetActiveSafely(p2: false);
 		m_relicItemPool.Setup(m_relicItemTemplate, m_relicItemTemplate.transform.parent.gameObject);
 	}
 
@@ -57,43 +57,43 @@ public class XiYouRelicChooseUIController : UIControllerBase
 		m_chooseIndexList.Clear();
 	}
 
-	public void UpdateView(List<int> _1, int _1, bool _1)
+	public void UpdateView(List<int> p1, int p2, bool p3)
 	{
-		m_chooseCount = _1;
+		m_chooseCount = p2;
 		m_relicItemPool.Deactive();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			XiYouRelicSimpleItemUIController xiYouRelicSimpleItemUIController = m_relicItemPool.Allocate(out var _2);
-			if (_2)
+			XiYouRelicSimpleItemUIController xiYouRelicSimpleItemUIController = m_relicItemPool.Allocate(out var p4);
+			if (p4)
 			{
 				xiYouRelicSimpleItemUIController.Init();
 				xiYouRelicSimpleItemUIController.EventOnClickItem += OnClickRelicItem;
 			}
 			xiYouRelicSimpleItemUIController.Index = i;
-			xiYouRelicSimpleItemUIController.UpdateView(_1.get_Item(i));
-			xiYouRelicSimpleItemUIController.SetSelected(m_chooseIndexList.Contains(i), _1: true);
+			xiYouRelicSimpleItemUIController.UpdateView(p1.get_Item(i));
+			xiYouRelicSimpleItemUIController.SetSelected(m_chooseIndexList.Contains(i), p2: true);
 		}
-		m_skipButton.SetActiveSafely(_1);
+		m_skipButton.SetActiveSafely(p3);
 		UpdateChooseCount();
 	}
 
-	public void UpdateView(List<XiyouRelicInfo> _1, int _1, bool _1)
+	public void UpdateView(List<XiyouRelicInfo> p1, int p2, bool p3)
 	{
-		m_chooseCount = _1;
+		m_chooseCount = p2;
 		m_relicItemPool.Deactive();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			XiYouRelicSimpleItemUIController xiYouRelicSimpleItemUIController = m_relicItemPool.Allocate(out var _2);
-			if (_2)
+			XiYouRelicSimpleItemUIController xiYouRelicSimpleItemUIController = m_relicItemPool.Allocate(out var p4);
+			if (p4)
 			{
 				xiYouRelicSimpleItemUIController.Init();
 				xiYouRelicSimpleItemUIController.EventOnClickItem += OnClickRelicItem;
 			}
 			xiYouRelicSimpleItemUIController.Index = i;
-			xiYouRelicSimpleItemUIController.UpdateView(_1.get_Item(i));
-			xiYouRelicSimpleItemUIController.SetSelected(m_chooseIndexList.Contains(i), _1: true);
+			xiYouRelicSimpleItemUIController.UpdateView(p1.get_Item(i));
+			xiYouRelicSimpleItemUIController.SetSelected(m_chooseIndexList.Contains(i), p2: true);
 		}
-		m_skipButton.SetActiveSafely(_1);
+		m_skipButton.SetActiveSafely(p3);
 		UpdateChooseCount();
 	}
 
@@ -102,9 +102,9 @@ public class XiYouRelicChooseUIController : UIControllerBase
 		m_chooseCountText.text = m_chooseIndexList.Count + "/" + m_chooseCount;
 	}
 
-	private void OnClickRelicItem(UIControllerBase _1)
+	private void OnClickRelicItem(UIControllerBase p1)
 	{
-		XiYouRelicSimpleItemUIController xiYouRelicSimpleItemUIController = _1 as XiYouRelicSimpleItemUIController;
+		XiYouRelicSimpleItemUIController xiYouRelicSimpleItemUIController = p1 as XiYouRelicSimpleItemUIController;
 		if (xiYouRelicSimpleItemUIController == null)
 		{
 			return;
@@ -112,7 +112,7 @@ public class XiYouRelicChooseUIController : UIControllerBase
 		if (m_chooseIndexList.Contains(xiYouRelicSimpleItemUIController.Index))
 		{
 			m_chooseIndexList.Remove(xiYouRelicSimpleItemUIController.Index);
-			xiYouRelicSimpleItemUIController.SetSelected(false, false);
+			xiYouRelicSimpleItemUIController.SetSelected(p1: false, p2: false);
 		}
 		else if (m_chooseCount > 0)
 		{
@@ -124,12 +124,12 @@ public class XiYouRelicChooseUIController : UIControllerBase
 				{
 					if (item.isActiveAndEnabled && item.Index == num)
 					{
-						item.SetSelected(false, false);
+						item.SetSelected(p1: false, p2: false);
 					}
 				}
 			}
 			m_chooseIndexList.Add(xiYouRelicSimpleItemUIController.Index);
-			xiYouRelicSimpleItemUIController.SetSelected(true, false);
+			xiYouRelicSimpleItemUIController.SetSelected(p1: true, p2: false);
 		}
 		UpdateChooseCount();
 	}

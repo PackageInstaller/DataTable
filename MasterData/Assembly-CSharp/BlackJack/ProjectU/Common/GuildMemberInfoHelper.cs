@@ -2,54 +2,54 @@ namespace BlackJack.ProjectU.Common;
 
 public static class GuildMemberInfoHelper
 {
-	public static int _0024Ajb(this GuildMemberInfo _1, GuildMemberInfo _1)
+	public static int _0024GJb(this GuildMemberInfo p1, GuildMemberInfo p2)
 	{
-		if (_1 == null && _1 == null)
+		if (p1 == null && p2 == null)
 		{
-			DebugUtility._0024rdb("GuildMemberInfoHelper::IsMoreActivity all null memberInfo");
+			DebugUtility._0024WDb("GuildMemberInfoHelper::IsMoreActivity all null memberInfo");
 			return 0;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
-			DebugUtility._0024rdb("GuildMemberInfoHelper::IsMoreActivity lhs null memberInfo");
+			DebugUtility._0024WDb("GuildMemberInfoHelper::IsMoreActivity lhs null memberInfo");
 			return -1;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
-			DebugUtility._0024rdb("GuildMemberInfoHelper::IsMoreActivity rhs null memberInfo");
+			DebugUtility._0024WDb("GuildMemberInfoHelper::IsMoreActivity rhs null memberInfo");
 			return 1;
 		}
-		if (_1.ActivityPoint > _1.ActivityPoint)
+		if (p1.ActivityPoint > p2.ActivityPoint)
 		{
 			return 1;
 		}
-		if (_1.ActivityPoint < _1.ActivityPoint)
+		if (p1.ActivityPoint < p2.ActivityPoint)
 		{
 			return -1;
 		}
-		if (_1.Summary == null && _1.Summary == null)
+		if (p1.Summary == null && p2.Summary == null)
 		{
-			DebugUtility._0024rdb("GuildMemberInfoHelper::IsMoreActivity all null summary info");
+			DebugUtility._0024WDb("GuildMemberInfoHelper::IsMoreActivity all null summary info");
 			return 0;
 		}
-		if (_1.Summary == null)
+		if (p1.Summary == null)
 		{
-			DebugUtility._0024rdb("GuildMemberInfoHelper::IsMoreActivity lhs null summary info");
+			DebugUtility._0024WDb("GuildMemberInfoHelper::IsMoreActivity lhs null summary info");
 			return -1;
 		}
-		if (_1.Summary == null)
+		if (p2.Summary == null)
 		{
-			DebugUtility._0024rdb("GuildMemberInfoHelper::IsMoreActivity rhs null summary info");
+			DebugUtility._0024WDb("GuildMemberInfoHelper::IsMoreActivity rhs null summary info");
 			return 1;
 		}
-		if (_1.Summary.AllCharBattlePower > _1.Summary.AllCharBattlePower)
+		if (p1.Summary.AllCharBattlePower > p2.Summary.AllCharBattlePower)
 		{
 			return 1;
 		}
-		if (_1.Summary.AllCharBattlePower < _1.Summary.AllCharBattlePower)
+		if (p1.Summary.AllCharBattlePower < p2.Summary.AllCharBattlePower)
 		{
 			return -1;
 		}
-		return string.CompareOrdinal(_1.UserId, _1.UserId);
+		return string.CompareOrdinal(p1.UserId, p2.UserId);
 	}
 }

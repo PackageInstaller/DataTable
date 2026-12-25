@@ -16,9 +16,9 @@ public class BotGameBattleResultNameGroupUICtrl : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_nameRoot;
 
-	public static BotGameBattleResultNameGroupUICtrl CreatePrefab(Transform _1)
+	public static BotGameBattleResultNameGroupUICtrl CreatePrefab(Transform p1)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/XiaZhuPrefab_ABS/XiaZhuNameGroupPrefab.prefab"), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/XiaZhuPrefab_ABS/XiaZhuNameGroupPrefab.prefab"), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		return GameObjectUtility.AddControllerToGameObject<BotGameBattleResultNameGroupUICtrl>(gameObject);
@@ -34,43 +34,43 @@ public class BotGameBattleResultNameGroupUICtrl : UIControllerBase
 		}
 	}
 
-	public void UpdateView(BotGameBattleResultContext _1)
+	public void UpdateView(BotGameBattleResultContext p1)
 	{
-		List<CharSimplestInfo> sceneFormationInfos = _1.GetSceneFormationInfos();
+		List<CharSimplestInfo> sceneFormationInfos = p1.GetSceneFormationInfos();
 		for (int i = 0; i < m_itemCtrls.Count; i++)
 		{
 			CharSimplestInfo charSimplestInfo = ((i < sceneFormationInfos.Count) ? sceneFormationInfos.get_Item(i) : null);
-			BotGameBattleResultRow sceneRow = _1.GetSceneRow(i);
-			string text = null;
+			BotGameBattleResultRow sceneRow = p1.GetSceneRow(i);
+			string p2 = null;
 			if (sceneRow != null)
 			{
 				if (sceneRow.DamageRank == 0)
 				{
-					text = StringTableId.StringTableId_PeakArenaStatistic_AttackDamageMax.GetString();
+					p2 = StringTableId.StringTableId_PeakArenaStatistic_AttackDamageMax.GetString();
 				}
 				else if (sceneRow.DamageRank == 1)
 				{
-					text = StringTableId.StringTableId_BotGameStatistic_DamageSec.GetString();
+					p2 = StringTableId.StringTableId_BotGameStatistic_DamageSec.GetString();
 				}
 				else if (sceneRow.DamageRank == 2)
 				{
-					text = StringTableId.StringTableId_BotGameStatistic_DamageThird.GetString();
+					p2 = StringTableId.StringTableId_BotGameStatistic_DamageThird.GetString();
 				}
 			}
 			else if (charSimplestInfo != null)
 			{
-				text = StringTableId.StringTableId_BotGameStatistic_UnFormat.GetString();
+				p2 = StringTableId.StringTableId_BotGameStatistic_UnFormat.GetString();
 			}
-			m_itemCtrls.get_Item(i).UpdateView(charSimplestInfo, text);
-			m_itemCtrls.get_Item(i).SetVisible(_1: false);
+			m_itemCtrls.get_Item(i).UpdateView(charSimplestInfo, p2);
+			m_itemCtrls.get_Item(i).SetVisible(p1: false);
 		}
 	}
 
-	public void ShowItem(int _1)
+	public void ShowItem(int p1)
 	{
-		if (_1 >= 0 && _1 < m_itemCtrls.Count)
+		if (p1 >= 0 && p1 < m_itemCtrls.Count)
 		{
-			m_itemCtrls.get_Item(_1).SetVisible(_1: true);
+			m_itemCtrls.get_Item(p1).SetVisible(p1: true);
 		}
 	}
 
@@ -78,7 +78,7 @@ public class BotGameBattleResultNameGroupUICtrl : UIControllerBase
 	{
 		foreach (BotGameBattleResultNameItemUICtrl itemCtrl in m_itemCtrls)
 		{
-			itemCtrl.SetVisible(_1: true);
+			itemCtrl.SetVisible(p1: true);
 		}
 	}
 
@@ -86,7 +86,7 @@ public class BotGameBattleResultNameGroupUICtrl : UIControllerBase
 	{
 		foreach (BotGameBattleResultNameItemUICtrl itemCtrl in m_itemCtrls)
 		{
-			itemCtrl.SetVisible(_1: false);
+			itemCtrl.SetVisible(p1: false);
 		}
 	}
 }

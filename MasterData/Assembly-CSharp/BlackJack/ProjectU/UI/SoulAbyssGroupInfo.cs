@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.UI;
 
 public class SoulAbyssGroupInfo : UnchartedGroupInfo
 {
-	public IAbysslChallengeLevel AbyssChangeLevel => GameStaticVar.gamePlayer._0024RFD<IAbysslChallengeLevel>(LevelConfig.ID);
+	public IAbysslChallengeLevel AbyssChangeLevel => GameStaticVar.gamePlayer._0024TGD<IAbysslChallengeLevel>(LevelConfig.ID);
 
 	public ConfigDataAbysslChallengeLevelInfo LevelConfig { get; private set; }
 
@@ -27,17 +27,17 @@ public class SoulAbyssGroupInfo : UnchartedGroupInfo
 			{
 				return -1;
 			}
-			return AbyssChangeLevel._0024YLE();
+			return AbyssChangeLevel._0024qnE();
 		}
 	}
 
-	public override void UpdateState(List<int> _1)
+	public override void UpdateState(List<int> p1)
 	{
-		isOpened = AbyssChangeLevel != null && AbyssChangeLevel._0024JmE();
+		isOpened = AbyssChangeLevel != null && AbyssChangeLevel._0024bNE();
 	}
 
-	public void Init(ConfigDataAbysslChallengeLevelInfo _1)
+	public void Init(ConfigDataAbysslChallengeLevelInfo p1)
 	{
-		LevelConfig = _1;
+		LevelConfig = p1;
 	}
 }

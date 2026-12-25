@@ -23,28 +23,28 @@ public class WorldMapCloudController : PrefabControllerBase
 	{
 		get
 		{
-			int num = m_playerContext.GamePlayer._0024kDD();
-			return ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(num);
+			int p = m_playerContext.GamePlayer._0024mED();
+			return ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(p);
 		}
 	}
 
 	protected ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public static WorldMapCloudController CreateCloud(WorldMapCloudDes _1)
+	public static WorldMapCloudController CreateCloud(WorldMapCloudDes p1)
 	{
-		WorldMapCloudController component = _1.GetComponent<WorldMapCloudController>();
+		WorldMapCloudController component = p1.GetComponent<WorldMapCloudController>();
 		if (component != null)
 		{
 			return component;
 		}
-		component = GameObjectUtility.AddControllerToGameObject<WorldMapCloudController>(_1.gameObject);
-		component.Initialize(_1);
+		component = GameObjectUtility.AddControllerToGameObject<WorldMapCloudController>(p1.gameObject);
+		component.Initialize(p1);
 		return component;
 	}
 
-	public void Initialize(WorldMapCloudDes _1)
+	public void Initialize(WorldMapCloudDes p1)
 	{
-		m_chapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(_1.ChapterId);
+		m_chapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(p1.ChapterId);
 		m_animator = gameObject.GetComponent<Animator>();
 		UpdateCloudState();
 	}
@@ -56,20 +56,20 @@ public class WorldMapCloudController : PrefabControllerBase
 			Debug.LogError("in UpdateCloudState, m_chapterInfo is null !");
 			return;
 		}
-		m_isIOpen = m_playerContext.GamePlayer._0024cLD(ChapterId);
+		m_isIOpen = m_playerContext.GamePlayer._0024eMD(ChapterId);
 		if (!m_isIOpen)
 		{
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void SetCloundActive(bool _1)
+	public void SetCloundActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
 	public virtual void ShowAni()

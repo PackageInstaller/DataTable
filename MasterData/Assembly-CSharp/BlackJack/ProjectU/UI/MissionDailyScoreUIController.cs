@@ -50,7 +50,7 @@ public class MissionDailyScoreUIController : UIControllerBase
 		m_itemNumOfPage = Mathf.FloorToInt(m_scroll.viewport.rect.size.y / m_scoreItemPrefab.GetComponent<LayoutElement>().preferredHeight);
 	}
 
-	public void UpdateView(bool _1)
+	public void UpdateView(bool p1)
 	{
 		m_pool.Deactive();
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
@@ -65,25 +65,25 @@ public class MissionDailyScoreUIController : UIControllerBase
 		m_itemCtrls.Clear();
 		int num = 0;
 		int num2 = 0;
-		bool _2 = false;
+		bool p2 = false;
 		bool flag = false;
 		for (int i = 0; i < dailyMissionScoreCnf.ScoreList.Count; i++)
 		{
-			int num3 = ((i > 0) ? dailyMissionScoreCnf.ScoreList.get_Item(i - 1) : 0);
-			int num4 = dailyMissionScoreCnf.ScoreList.get_Item(i);
-			MissionDailyScoreItemUIController missionDailyScoreItemUIController = m_pool.Allocate(out _2);
-			if (_2)
+			int p3 = ((i > 0) ? dailyMissionScoreCnf.ScoreList.get_Item(i - 1) : 0);
+			int num3 = dailyMissionScoreCnf.ScoreList.get_Item(i);
+			MissionDailyScoreItemUIController missionDailyScoreItemUIController = m_pool.Allocate(out p2);
+			if (p2)
 			{
 				missionDailyScoreItemUIController.EventOnGetMissionReward += OnGetDailyMissionReward;
 			}
-			int num5 = ((dailyMissionScoreCnf.DropList.Count > i) ? dailyMissionScoreCnf.DropList.get_Item(i) : (-1));
-			int num6 = -1;
-			if (GameStaticVar.gamePlayer._0024jjD())
+			int p4 = ((dailyMissionScoreCnf.DropList.Count > i) ? dailyMissionScoreCnf.DropList.get_Item(i) : (-1));
+			int p5 = -1;
+			if (GameStaticVar.gamePlayer._0024lkD())
 			{
-				num6 = ((dailyMissionScoreCnf.NoviceSpeedDropList.Count > i) ? dailyMissionScoreCnf.NoviceSpeedDropList.get_Item(i) : (-1));
+				p5 = ((dailyMissionScoreCnf.NoviceSpeedDropList.Count > i) ? dailyMissionScoreCnf.NoviceSpeedDropList.get_Item(i) : (-1));
 			}
-			bool flag2 = MissionUIController.CangetDailyMissionScore(num4);
-			bool flag3 = projectUPlayerContext.GamePlayer._0024Gyd(num4);
+			bool flag2 = MissionUIController.CangetDailyMissionScore(num3);
+			bool flag3 = projectUPlayerContext.GamePlayer._0024Izd(num3);
 			flag |= flag2;
 			if (flag2 && i > num)
 			{
@@ -94,10 +94,10 @@ public class MissionDailyScoreUIController : UIControllerBase
 				num2 = i;
 			}
 			m_itemCtrls.Add(missionDailyScoreItemUIController);
-			missionDailyScoreItemUIController.UpdateView(num3, num4, num5, num6);
+			missionDailyScoreItemUIController.UpdateView(p3, num3, p4, p5);
 		}
-		m_curLightScore = projectUPlayerContext.GamePlayer._0024gyd();
-		if (_1)
+		m_curLightScore = projectUPlayerContext.GamePlayer._0024izd();
+		if (p1)
 		{
 			m_lastLightScore = m_curLightScore;
 		}
@@ -113,22 +113,22 @@ public class MissionDailyScoreUIController : UIControllerBase
 		{
 			m_itemCtrls.get_Item(j).UpdateLightState();
 		}
-		if (_1)
+		if (p1)
 		{
 			LayoutRebuilder.ForceRebuildLayoutImmediate(m_scroll.content);
-			int num7 = ((num > 0) ? num : num2);
+			int num4 = ((num > 0) ? num : num2);
 			int count = dailyMissionScoreCnf.ScoreList.Count;
-			if (num7 < m_itemNumOfPage)
+			if (num4 < m_itemNumOfPage)
 			{
 				m_scroll.verticalNormalizedPosition = 1f;
 				return;
 			}
-			if (num7 + m_itemNumOfPage > count)
+			if (num4 + m_itemNumOfPage > count)
 			{
 				m_scroll.verticalNormalizedPosition = 0f;
 				return;
 			}
-			float value = 1f - (float)(num7 - m_itemNumOfPage + m_itemNumOfPage / 2) * 1f / (float)(count - m_itemNumOfPage);
+			float value = 1f - (float)(num4 - m_itemNumOfPage + m_itemNumOfPage / 2) * 1f / (float)(count - m_itemNumOfPage);
 			value = Mathf.Clamp01(value);
 			m_scroll.verticalNormalizedPosition = value;
 		}
@@ -172,11 +172,11 @@ public class MissionDailyScoreUIController : UIControllerBase
 		m_scroll.verticalNormalizedPosition = ((Mathf.Abs(verticalNormalizedPosition - value2) > 0.2f) ? value2 : verticalNormalizedPosition);
 	}
 
-	private void OnGetDailyMissionReward(int _1)
+	private void OnGetDailyMissionReward(int p1)
 	{
 		if (EventOnGetDailyScoreMissionReward != null)
 		{
-			EventOnGetDailyScoreMissionReward(_1);
+			EventOnGetDailyScoreMissionReward(p1);
 		}
 	}
 }

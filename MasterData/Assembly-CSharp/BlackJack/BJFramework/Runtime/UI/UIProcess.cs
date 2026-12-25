@@ -5,7 +5,7 @@ namespace BlackJack.BJFramework.Runtime.UI;
 
 public abstract class UIProcess
 {
-	public delegate void OnEnd(UIProcess _1, bool _1);
+	public delegate void OnEnd(UIProcess p1, bool p2);
 
 	public delegate void DebugOnEndFunc();
 
@@ -52,27 +52,27 @@ public abstract class UIProcess
 		}
 	}
 
-	protected UIProcess(ProcessExecMode _1)
+	protected UIProcess(ProcessExecMode p1)
 	{
-		m_processExecMode = _1;
+		m_processExecMode = p1;
 	}
 
-	public void AddChild(UIProcess _1)
+	public void AddChild(UIProcess p1)
 	{
-		if (_1 != null && m_state == UIProcessState.Init)
+		if (p1 != null && m_state == UIProcessState.Init)
 		{
 			if (m_childList == null)
 			{
 				m_childList = new List<UIProcess>();
 			}
-			_1.m_onEnd = Delegate.Combine(_1.m_onEnd, new OnEnd(OnChildProcessEnd)) as OnEnd;
-			m_childList.Add(_1);
+			p1.m_onEnd = Delegate.Combine(p1.m_onEnd, new OnEnd(OnChildProcessEnd)) as OnEnd;
+			m_childList.Add(p1);
 		}
 	}
 
-	public void AddChild(params UIProcess[] _1)
+	public void AddChild(params UIProcess[] p1)
 	{
-		if (m_state != UIProcessState.Init || _1 == null || _1.Length == 0)
+		if (m_state != UIProcessState.Init || p1 == null || p1.Length == 0)
 		{
 			return;
 		}
@@ -80,7 +80,7 @@ public abstract class UIProcess
 		{
 			m_childList = new List<UIProcess>();
 		}
-		foreach (UIProcess uIProcess in _1)
+		foreach (UIProcess uIProcess in p1)
 		{
 			if (uIProcess != null)
 			{
@@ -89,30 +89,30 @@ public abstract class UIProcess
 		}
 	}
 
-	public void Start(OnEnd _1 = null)
+	public void Start(OnEnd p1 = null)
 	{
 		if (m_state == UIProcessState.Init)
 		{
 			m_state = UIProcessState.Started;
-			m_onEnd = _1;
+			m_onEnd = p1;
 			OnStart();
 		}
 	}
 
-	public void Stop(StopOption _1 = StopOption.Complete, bool _1 = false)
+	public void Stop(StopOption p1 = StopOption.Complete, bool p2 = false)
 	{
 		if (m_state != UIProcessState.Started)
 		{
 			return;
 		}
-		if (_1 && m_childList != null)
+		if (p2 && m_childList != null)
 		{
 			foreach (UIProcess child in m_childList)
 			{
-				child.Stop(_1);
+				child.Stop(p1);
 			}
 		}
-		OnStop(_1);
+		OnStop(p1);
 	}
 
 	public override string ToString()
@@ -132,9 +132,9 @@ public abstract class UIProcess
 		}
 	}
 
-	protected virtual void OnStop(StopOption _1)
+	protected virtual void OnStop(StopOption p1)
 	{
-		if (_1 == StopOption.Complete)
+		if (p1 == StopOption.Complete)
 		{
 			OnComplete();
 		}
@@ -167,7 +167,7 @@ public abstract class UIProcess
 		else
 		{
 			m_state = UIProcessState.Completed;
-			OnProcessEnd(_1: true);
+			OnProcessEnd(p1: true);
 		}
 	}
 
@@ -191,7 +191,7 @@ public abstract class UIProcess
 			return;
 		}
 		m_state = UIProcessState.Completed;
-		OnProcessEnd(_1: true);
+		OnProcessEnd(p1: true);
 	}
 
 	protected virtual void OnCancel()
@@ -199,44 +199,44 @@ public abstract class UIProcess
 		if (m_state != UIProcessState.Canceled)
 		{
 			m_state = UIProcessState.Canceled;
-			OnProcessEnd(_1: false);
+			OnProcessEnd(p1: false);
 		}
 	}
 
-	protected void OnChildProcessEnd(UIProcess _1, bool _1)
+	protected void OnChildProcessEnd(UIProcess p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			OnChildCompleted(_1);
+			OnChildCompleted(p1);
 		}
 		else
 		{
-			OnChildCancel(_1);
+			OnChildCancel(p1);
 		}
 	}
 
-	protected virtual void OnChildCompleted(UIProcess _1)
+	protected virtual void OnChildCompleted(UIProcess p1)
 	{
 		switch (m_processExecMode)
 		{
 		case ProcessExecMode.Serial:
-			OnChildCompletedForSerialModeImpl(_1);
+			OnChildCompletedForSerialModeImpl(p1);
 			break;
 		case ProcessExecMode.Parallel:
-			OnChildCompletedForParallelModeImpl(_1);
+			OnChildCompletedForParallelModeImpl(p1);
 			break;
 		}
 	}
 
-	protected void OnChildCompletedForSerialModeImpl(UIProcess _1)
+	protected void OnChildCompletedForSerialModeImpl(UIProcess p1)
 	{
-		if (m_childList != null && m_childList.Contains(_1) && m_state == UIProcessState.WaitChildCompleted)
+		if (m_childList != null && m_childList.Contains(p1) && m_state == UIProcessState.WaitChildCompleted)
 		{
-			int num = m_childList.IndexOf(_1);
+			int num = m_childList.IndexOf(p1);
 			if (num == m_childList.Count - 1)
 			{
 				m_state = UIProcessState.Completed;
-				OnProcessEnd(_1: true);
+				OnProcessEnd(p1: true);
 			}
 			else
 			{
@@ -245,9 +245,9 @@ public abstract class UIProcess
 		}
 	}
 
-	protected void OnChildCompletedForParallelModeImpl(UIProcess _1)
+	protected void OnChildCompletedForParallelModeImpl(UIProcess p1)
 	{
-		if (m_childList == null || !m_childList.Contains(_1) || m_state != UIProcessState.WaitChildCompleted)
+		if (m_childList == null || !m_childList.Contains(p1) || m_state != UIProcessState.WaitChildCompleted)
 		{
 			return;
 		}
@@ -263,17 +263,17 @@ public abstract class UIProcess
 		if (!flag)
 		{
 			m_state = UIProcessState.Completed;
-			OnProcessEnd(_1: true);
+			OnProcessEnd(p1: true);
 		}
 	}
 
-	protected virtual void OnChildCancel(UIProcess _1)
+	protected virtual void OnChildCancel(UIProcess p1)
 	{
 		m_state = UIProcessState.Canceled;
-		OnProcessEnd(_1: false);
+		OnProcessEnd(p1: false);
 	}
 
-	protected void OnProcessEnd(bool _1)
+	protected void OnProcessEnd(bool p1)
 	{
 		if (DebugOnEnd != null)
 		{
@@ -282,7 +282,7 @@ public abstract class UIProcess
 		}
 		if (m_onEnd != null)
 		{
-			m_onEnd(this, _1);
+			m_onEnd(this, p1);
 			m_onEnd = null;
 		}
 	}

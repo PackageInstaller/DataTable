@@ -41,52 +41,52 @@ public class DramaPlayUnityTimeline : DramaBase, IBattleResourceProvider
 		}
 	}
 
-	public override bool TryGet(string _1, ref bool _1)
+	public override bool TryGet(string p1, ref bool p2)
 	{
-		if (_1 != null && _1 == "isInstant")
+		if (p1 != null && p1 == "isInstant")
 		{
-			_1 = mIsInstant;
+			p2 = mIsInstant;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override bool TryGet(string _1, ref int _1)
+	public override bool TryGet(string p1, ref int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "TimelineId":
-			_1 = miTimelineId;
+			p2 = miTimelineId;
 			return true;
 		case "attachType":
-			_1 = (int)m_attachType;
+			p2 = (int)m_attachType;
 			return true;
 		default:
-			return base.TryGet(_1, ref _1);
+			return base.TryGet(p1, ref p2);
 		}
 	}
 
-	public override void Set(string _1, bool _1)
+	public override void Set(string p1, bool p2)
 	{
-		if (_1 != null && _1 == "isInstant")
+		if (p1 != null && p1 == "isInstant")
 		{
-			mIsInstant = _1;
+			mIsInstant = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
-	public override void Set(string _1, int _1)
+	public override void Set(string p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "TimelineId":
-			miTimelineId = _1;
+			miTimelineId = p2;
 			break;
 		case "attachType":
-			m_attachType = (DramaAttachType)_1;
+			m_attachType = (DramaAttachType)p2;
 			break;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -118,9 +118,9 @@ public class DramaPlayUnityTimeline : DramaBase, IBattleResourceProvider
 			}
 			else if (m_attachType == DramaAttachType.Dragon)
 			{
-				Vector3 vector = mActor.transform.TransformPoint(m_positionOffset);
-				Vector3 vector2 = mActor.transform.eulerAngles + m_rotationOffset;
-				if (!MonoSingleton<TimelineManager>.Instance.PlayTimeline(miTimelineId, vector, vector2, DirectorWrapMode.None))
+				Vector3 p = mActor.transform.TransformPoint(m_positionOffset);
+				Vector3 p2 = mActor.transform.eulerAngles + m_rotationOffset;
+				if (!MonoSingleton<TimelineManager>.Instance.PlayTimeline(miTimelineId, p, p2, DirectorWrapMode.None))
 				{
 					Debug.LogError("Can't Create Timeline: " + miTimelineId);
 					mbCheckEnd = true;
@@ -161,7 +161,7 @@ public class DramaPlayUnityTimeline : DramaBase, IBattleResourceProvider
 		base.OnStart();
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		if (mbCheckEnd)
 		{
@@ -188,15 +188,15 @@ public class DramaPlayUnityTimeline : DramaBase, IBattleResourceProvider
 		}
 	}
 
-	private void OnLoadTimelineEnd(PlayableDirector _1)
+	private void OnLoadTimelineEnd(PlayableDirector p1)
 	{
 		m_isInLoading = false;
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("OnLoadTimelineEnd Can't Find playableDirector: " + miTimelineId);
 			return;
 		}
-		m_collection = _1.GetComponent<TimelineCollection>();
+		m_collection = p1.GetComponent<TimelineCollection>();
 		if (m_collection != null)
 		{
 			SceneActorBase origin = ((mActor != null) ? mActor.GetComponent<SceneActorBase>() : null);
@@ -218,8 +218,8 @@ public class DramaPlayUnityTimeline : DramaBase, IBattleResourceProvider
 		}
 	}
 
-	public void CollectBattleResources(BattleResourceCollectContext _1, BattleResourcePlan _1)
+	public void CollectBattleResources(BattleResourceCollectContext p1, BattleResourcePlan p2)
 	{
-		_1?.AddTimeline(_1, miTimelineId, "DramaPlayUnityTimeline");
+		p1?.AddTimeline(p2, miTimelineId, "DramaPlayUnityTimeline");
 	}
 }

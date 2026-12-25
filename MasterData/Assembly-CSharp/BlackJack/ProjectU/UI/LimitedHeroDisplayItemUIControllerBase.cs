@@ -32,15 +32,15 @@ public class LimitedHeroDisplayItemUIControllerBase : UIControllerBase
 		}
 	}
 
-	public void UpdateView(ConfigDataCharacterInfo _1, bool _1)
+	public void UpdateView(ConfigDataCharacterInfo p1, bool p2)
 	{
-		UIUtility.SetSmallHeadIconWithoutSkin(m_charImage, m_rarityImage, _1.ID);
-		UIUtility.SetCircleRarityImgByCharId(_1.ID, _1.Rarity, m_rarityImage);
-		m_mainUIStateController.SetToUIStateExtra((!_1) ? "Dark" : "Normal", true);
+		UIUtility.SetSmallHeadIconWithoutSkin(m_charImage, m_rarityImage, p1.ID);
+		UIUtility.SetCircleRarityImgByCharId(p1.ID, p1.Rarity, m_rarityImage);
+		m_mainUIStateController.SetToUIStateExtra((!p2) ? "Dark" : "Normal", p2: true);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+		ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 }

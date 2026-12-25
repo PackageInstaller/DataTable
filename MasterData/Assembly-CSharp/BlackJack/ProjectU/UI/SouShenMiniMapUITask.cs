@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SouShenMiniMapUITask(string _1) : UITask(typeof(SouShenMiniMapUITask).Name)
+public class SouShenMiniMapUITask(string p1) : UITask(typeof(SouShenMiniMapUITask).Name)
 {
 	private SouShenMiniMapUIController m_mainCtrl;
 
@@ -45,11 +45,11 @@ public class SouShenMiniMapUITask(string _1) : UITask(typeof(SouShenMiniMapUITas
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, int _1, Vector2 _1)
+	public static void StartUITask(UIIntent p1, int p2, Vector2 p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SouShenMiniMapUITask).Name);
-		uIIntentReturnable.SetParam("ParamKeyAreaId", _1);
-		uIIntentReturnable.SetParam("ParamKeyPosition", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SouShenMiniMapUITask).Name);
+		uIIntentReturnable.SetParam("ParamKeyAreaId", p2);
+		uIIntentReturnable.SetParam("ParamKeyPosition", p3);
 		UIManager.Instance.StartUITask(uIIntentReturnable);
 	}
 
@@ -65,26 +65,26 @@ public class SouShenMiniMapUITask(string _1) : UITask(typeof(SouShenMiniMapUITas
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_position);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnStart(_1, _1);
+		InitFromIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnResume(_1, _1);
+		InitFromIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	private void InitFromIntent(UIIntent _1)
+	private void InitFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_areaId = uIIntentCustom.GetStructParam<int>("ParamKeyAreaId");
 			m_position = uIIntentCustom.GetStructParam<Vector2>("ParamKeyPosition");
@@ -93,9 +93,9 @@ public class SouShenMiniMapUITask(string _1) : UITask(typeof(SouShenMiniMapUITas
 		}
 	}
 
-	private void OnClickClose(UIControllerBase _1)
+	private void OnClickClose(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();

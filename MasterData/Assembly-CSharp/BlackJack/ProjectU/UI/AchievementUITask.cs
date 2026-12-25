@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using BlackJack.BJFramework.Runtime;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
@@ -34,6 +35,8 @@ public class AchievementUITask : UITask
 
 	private ConfigDataBattleSceneInfo m_sceneInfo;
 
+	private List<ConfigDataBattleAchievementInfo> m_achievementInfos;
+
 	private bool m_bShowNum;
 
 	private BattleType m_battleType;
@@ -42,18 +45,27 @@ public class AchievementUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void Show(ConfigDataBattleSceneInfo _1, bool _1 = true, BattleType _1 = BattleType.BattleType_None)
+	public static void ShowAchievements(List<ConfigDataBattleAchievementInfo> p1, bool p2 = true)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(AchievementUITask).Name);
-		uIIntentCustom.SetParam("SceneInfo", _1);
-		uIIntentCustom.SetParam("bShowNum", _1);
-		uIIntentCustom.SetParam("BattleType", _1);
+		uIIntentCustom.SetParam("AchievementInfos", p1);
+		uIIntentCustom.SetParam("bShowNum", p2);
+		uIIntentCustom.SetParam("BattleType", BattleType.BattleType_None);
+		UIManager.Instance.StartUITask(uIIntentCustom);
+	}
+
+	public static void Show(ConfigDataBattleSceneInfo p1, bool p2 = true, BattleType p3 = BattleType.BattleType_None)
+	{
+		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(AchievementUITask).Name);
+		uIIntentCustom.SetParam("SceneInfo", p1);
+		uIIntentCustom.SetParam("bShowNum", p2);
+		uIIntentCustom.SetParam("BattleType", p3);
 		UIManager.Instance.StartUITask(uIIntentCustom);
 	}
 
 	public static void StopUITask()
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(AchievementUITask).Name, _1: false) is AchievementUITask achievementUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(AchievementUITask).Name, p2: false) is AchievementUITask achievementUITask)
 		{
 			if (!achievementUITask.m_isOpeningUI)
 			{
@@ -66,8 +78,8 @@ public class AchievementUITask : UITask
 		}
 	}
 
-	public AchievementUITask(string _1)
-		: base(_1)
+	public AchievementUITask(string p1)
+		: base(p1)
 	{
 	}
 
@@ -92,16 +104,16 @@ public class AchievementUITask : UITask
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
@@ -110,21 +122,29 @@ public class AchievementUITask : UITask
 		UIUtility.SetLayerProperty(MainLayer, 100);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_sceneInfo = _1.GetClassParam<ConfigDataBattleSceneInfo>("SceneInfo");
-		m_bShowNum = _1.GetStructParam<bool>("bShowNum");
-		m_battleType = _1.GetStructParam<BattleType>("BattleType");
+		m_achievementInfos = p1.GetClassParam<List<ConfigDataBattleAchievementInfo>>("AchievementInfos");
+		m_sceneInfo = p1.GetClassParam<ConfigDataBattleSceneInfo>("SceneInfo");
+		m_bShowNum = p1.GetStructParam<bool>("bShowNum");
+		m_battleType = p1.GetStructParam<BattleType>("BattleType");
 	}
 
-	private void OnCloseEnd(IBattleResultProcess _1)
+	private void OnCloseEnd(IBattleResultProcess p1)
 	{
 		Pause();
 	}
 
 	protected override void UpdateView()
 	{
-		m_ctrl.UpdateView(m_sceneInfo, null, m_bShowNum, _1: true, m_battleType);
+		if (m_achievementInfos != null)
+		{
+			m_ctrl.UpdateAchievements(m_achievementInfos, m_bShowNum);
+		}
+		else
+		{
+			m_ctrl.UpdateView(m_sceneInfo, null, m_bShowNum, p4: true, m_battleType);
+		}
 		m_ctrl.StartProcess();
 	}
 }

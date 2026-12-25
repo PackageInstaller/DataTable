@@ -15,12 +15,12 @@ internal class SoulFilterPlanUpdateReqNetWork : NetWorkTaskBase
 
 	private string m_name;
 
-	public SoulFilterPlanUpdateReqNetWork(int _1, List<int> _1, Dictionary<uint, byte> _1, string _1)
+	public SoulFilterPlanUpdateReqNetWork(int p1, List<int> p2, Dictionary<uint, byte> p3, string p4)
 	{
-		m_index = _1;
-		m_nameIds = _1;
-		m_filterInfos = _1;
-		m_name = _1;
+		m_index = p1;
+		m_nameIds = p2;
+		m_filterInfos = p3;
+		m_name = p4;
 	}
 
 	protected override bool StartNetWorking()
@@ -56,9 +56,9 @@ internal class SoulFilterPlanUpdateReqNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1, int _1)
+	private void OnAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

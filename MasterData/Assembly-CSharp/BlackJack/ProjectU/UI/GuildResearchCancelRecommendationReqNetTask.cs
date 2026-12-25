@@ -25,9 +25,9 @@ internal class GuildResearchCancelRecommendationReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnGuildCancelResearchRecommendationAck(int _1)
+	private void OnGuildCancelResearchRecommendationAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

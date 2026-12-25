@@ -7,52 +7,52 @@ namespace BlackJack.ProjectU.Common;
 public class Property
 {
 	[CompilerGenerated]
-	private int _0024BcA;
+	private int _0024TcA;
 
 	[CompilerGenerated]
-	private int _0024ccA;
+	private int _0024ucA;
 
 	[CompilerGenerated]
-	private int _0024CcA;
+	private int _0024UcA;
 
 	[CompilerGenerated]
-	private int _0024dcA;
+	private int _0024vcA;
 
 	[CompilerGenerated]
-	private int _0024DcA;
+	private int _0024VcA;
 
 	[CompilerGenerated]
-	private int _0024ecA;
+	private int _0024wcA;
 
 	[CompilerGenerated]
-	private int _0024EcA;
+	private int _0024WcA;
 
 	[CompilerGenerated]
-	private int _0024fcA;
+	private int _0024xcA;
 
 	[CompilerGenerated]
-	private int _0024FcA;
+	private int _0024XcA;
 
 	[CompilerGenerated]
-	private int _0024gcA;
+	private int _0024ycA;
 
 	[CompilerGenerated]
-	private int _0024GcA;
+	private int _0024YcA;
 
 	[CompilerGenerated]
-	private int _0024hcA;
+	private int _0024zcA;
 
 	public int HpMaxBase
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024BcA;
+			return _0024TcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BcA = value;
+			_0024TcA = value;
 		}
 	}
 
@@ -61,12 +61,12 @@ public class Property
 		[CompilerGenerated]
 		get
 		{
-			return _0024ccA;
+			return _0024ucA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ccA = value;
+			_0024ucA = value;
 		}
 	}
 
@@ -75,12 +75,12 @@ public class Property
 		[CompilerGenerated]
 		get
 		{
-			return _0024CcA;
+			return _0024UcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CcA = value;
+			_0024UcA = value;
 		}
 	}
 
@@ -89,12 +89,12 @@ public class Property
 		[CompilerGenerated]
 		get
 		{
-			return _0024dcA;
+			return _0024vcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dcA = value;
+			_0024vcA = value;
 		}
 	}
 
@@ -103,12 +103,12 @@ public class Property
 		[CompilerGenerated]
 		get
 		{
-			return _0024DcA;
+			return _0024VcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DcA = value;
+			_0024VcA = value;
 		}
 	}
 
@@ -117,12 +117,12 @@ public class Property
 		[CompilerGenerated]
 		get
 		{
-			return _0024ecA;
+			return _0024wcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ecA = value;
+			_0024wcA = value;
 		}
 	}
 
@@ -131,12 +131,12 @@ public class Property
 		[CompilerGenerated]
 		get
 		{
-			return _0024EcA;
+			return _0024WcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EcA = value;
+			_0024WcA = value;
 		}
 	}
 
@@ -145,12 +145,12 @@ public class Property
 		[CompilerGenerated]
 		get
 		{
-			return _0024fcA;
+			return _0024xcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fcA = value;
+			_0024xcA = value;
 		}
 	}
 
@@ -159,12 +159,12 @@ public class Property
 		[CompilerGenerated]
 		get
 		{
-			return _0024FcA;
+			return _0024XcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FcA = value;
+			_0024XcA = value;
 		}
 	}
 
@@ -173,12 +173,12 @@ public class Property
 		[CompilerGenerated]
 		get
 		{
-			return _0024gcA;
+			return _0024ycA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gcA = value;
+			_0024ycA = value;
 		}
 	}
 
@@ -187,12 +187,12 @@ public class Property
 		[CompilerGenerated]
 		get
 		{
-			return _0024GcA;
+			return _0024YcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GcA = value;
+			_0024YcA = value;
 		}
 	}
 
@@ -201,12 +201,12 @@ public class Property
 		[CompilerGenerated]
 		get
 		{
-			return _0024hcA;
+			return _0024zcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hcA = value;
+			_0024zcA = value;
 		}
 	}
 }

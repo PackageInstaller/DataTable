@@ -22,13 +22,13 @@ public class ItemUseNetTask : NetWorkTaskBase
 
 	public List<BagItem> Items => m_items;
 
-	public ItemUseNetTask(int _1, ItemType _1, int _1, int _1 = 0, List<int> _1 = null)
+	public ItemUseNetTask(int p1, ItemType p2, int p3, int p4 = 0, List<int> p5 = null)
 	{
-		m_itemId = _1;
-		m_itemType = _1;
-		m_instanceId = _1;
-		m_count = _1;
-		m_funParams = _1;
+		m_itemId = p1;
+		m_itemType = p2;
+		m_instanceId = p4;
+		m_count = p3;
+		m_funParams = p5;
 		m_autoRetry = false;
 	}
 
@@ -47,10 +47,10 @@ public class ItemUseNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnItemUserAck(int _1, List<BagItem> _1)
+	protected void OnItemUserAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		m_items = _1;
+		Result = p1;
+		m_items = p2;
 		OnTransactionComplete();
 	}
 

@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IActorBufEffectTargetsCollector
 {
-	void _0024RkC();
+	void _0024plC();
 
-	void _0024UlC();
+	void _0024smC();
 
-	List<BattleActorBase> _0024vlC();
+	List<BattleActorBase> _0024SmC();
 
-	List<Grid2D> _0024ZkC();
+	List<Grid2D> _0024xlC();
 }

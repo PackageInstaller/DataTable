@@ -85,29 +85,29 @@ public class DSUpgradeUICtrl : UIControllerBase
 		SetButtonClickListener("m_watchstarBtn", OnStarOpen);
 	}
 
-	public void ShowState(string _1)
+	public void ShowState(string p1)
 	{
 	}
 
-	public void SetUnLockValue(int _1)
+	public void SetUnLockValue(int p1)
 	{
 	}
 
-	public void SetCanUnLock(string _1)
+	public void SetCanUnLock(string p1)
 	{
 	}
 
-	public bool UpdateUpgradeInfo(int _1, int _1)
+	public bool UpdateUpgradeInfo(int p1, int p2)
 	{
-		IStaticActor staticActor = PlayerContext.GamePlayer._0024qmD(_1);
+		IStaticActor staticActor = PlayerContext.GamePlayer._0024snD(p1);
 		if (staticActor == null)
 		{
 			return false;
 		}
-		m_chrID = _1;
-		m_stepID = _1;
-		int num = staticActor._0024LKd();
-		long num2 = PlayerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Gold);
+		m_chrID = p1;
+		m_stepID = p2;
+		int num = staticActor._0024NLd();
+		long p3 = PlayerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_Gold);
 		for (int i = 0; i < m_ItemCostCtrl.Length; i++)
 		{
 			if (m_ItemCostCtrl[i] != null)
@@ -120,43 +120,43 @@ public class DSUpgradeUICtrl : UIControllerBase
 		m_SoulCostCtrl.taskIntent = mBelongCtrl.mBelongTask.CurrentIntent;
 		m_GoldCostCtrl.Reset();
 		m_GoldCostCtrl.taskIntent = mBelongCtrl.mBelongTask.CurrentIntent;
-		int _2 = 0;
+		int p4 = 0;
 		bool flag = false;
-		ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(_1);
+		ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(p2);
 		if (configDataCharacterStargazingStepInfo == null)
 		{
 			return false;
 		}
-		if ((configDataCharacterStargazingStepInfo.StepType != StargazingStepType.StargazingStepType_BigStar) ? staticActor._0024RKd(_1, out _2) : staticActor._0024YKd(_1, out _2))
+		if ((configDataCharacterStargazingStepInfo.StepType != StargazingStepType.StargazingStepType_BigStar) ? staticActor._0024TLd(p2, out p4) : staticActor._0024Amd(p2, out p4))
 		{
-			m_itemGroup.SetActiveSafely(_1: true);
-			m_starBtn.SetActiveSafely(_1: true);
+			m_itemGroup.SetActiveSafely(p2: true);
+			m_starBtn.SetActiveSafely(p2: true);
 			m_starupuistate.SetToUIStateExtra("StarButton");
-			int num3 = ((configDataCharacterStargazingStepInfo.StepType == StargazingStepType.StargazingStepType_BigStar) ? staticActor._0024fNC(_1).Level : staticActor._0024uKd(_1));
-			ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo = staticActor._0024TKd(_1, num3 + 1);
+			int num2 = ((configDataCharacterStargazingStepInfo.StepType == StargazingStepType.StargazingStepType_BigStar) ? staticActor._0024DOC(p2).Level : staticActor._0024wLd(p2));
+			ConfigDataCharacterStargazingLevelInfo configDataCharacterStargazingLevelInfo = staticActor._0024VLd(p2, num2 + 1);
 			if (configDataCharacterStargazingLevelInfo != null)
 			{
 				int footprint = configDataCharacterStargazingLevelInfo.Footprint;
-				int num4 = configDataCharacterStargazingLevelInfo.Materials.Count;
+				int num3 = configDataCharacterStargazingLevelInfo.Materials.Count;
 				if (footprint > 0)
 				{
-					num4++;
+					num3++;
 				}
-				int num5 = 0;
+				int num4 = 0;
 				for (int j = 0; j < configDataCharacterStargazingLevelInfo.Materials.Count; j++)
 				{
 					if (configDataCharacterStargazingLevelInfo.Materials.get_Item(j).ItemType == ItemType.ItemType_Currency)
 					{
-						num5 = configDataCharacterStargazingLevelInfo.Materials.get_Item(j).Count;
+						num4 = configDataCharacterStargazingLevelInfo.Materials.get_Item(j).Count;
 						break;
 					}
 				}
-				if (num4 <= 2)
+				if (num3 <= 2)
 				{
-					if (num5 > 0)
+					if (num4 > 0)
 					{
-						m_itemCostState.SetToUIStateExtra("State1", true);
-						m_GoldCostCtrl.SetItem(1, ItemType.ItemType_Currency, GoldSprite, num5, num2);
+						m_itemCostState.SetToUIStateExtra("State1", p2: true);
+						m_GoldCostCtrl.SetItem(1, ItemType.ItemType_Currency, GoldSprite, num4, p3);
 						if (footprint > 0)
 						{
 							m_SoulCostCtrl.SetItem(0, ItemType.ItemType_Unknow, SoulSprite, footprint, num);
@@ -167,7 +167,7 @@ public class DSUpgradeUICtrl : UIControllerBase
 							{
 								if (configDataCharacterStargazingLevelInfo.Materials.get_Item(k).ItemType != ItemType.ItemType_Currency)
 								{
-									m_SoulCostCtrl.SetMatItem(configDataCharacterStargazingLevelInfo.Materials.get_Item(k).ItemId, configDataCharacterStargazingLevelInfo.Materials.get_Item(k).Count, PlayerContext.GamePlayer._0024Qtd(configDataCharacterStargazingLevelInfo.Materials.get_Item(k).ItemId, ItemType.ItemType_Material));
+									m_SoulCostCtrl.SetMatItem(configDataCharacterStargazingLevelInfo.Materials.get_Item(k).ItemId, configDataCharacterStargazingLevelInfo.Materials.get_Item(k).Count, PlayerContext.GamePlayer._0024Sud(configDataCharacterStargazingLevelInfo.Materials.get_Item(k).ItemId, ItemType.ItemType_Material));
 									break;
 								}
 							}
@@ -175,67 +175,67 @@ public class DSUpgradeUICtrl : UIControllerBase
 					}
 					else if (footprint > 0)
 					{
-						m_itemCostState.SetToUIStateExtra("State1", true);
+						m_itemCostState.SetToUIStateExtra("State1", p2: true);
 						m_SoulCostCtrl.SetItem(0, ItemType.ItemType_Unknow, SoulSprite, footprint, num);
 						for (int l = 0; l < configDataCharacterStargazingLevelInfo.Materials.Count; l++)
 						{
-							m_GoldCostCtrl.SetMatItem(configDataCharacterStargazingLevelInfo.Materials.get_Item(l).ItemId, configDataCharacterStargazingLevelInfo.Materials.get_Item(l).Count, PlayerContext.GamePlayer._0024Qtd(configDataCharacterStargazingLevelInfo.Materials.get_Item(l).ItemId, ItemType.ItemType_Material));
+							m_GoldCostCtrl.SetMatItem(configDataCharacterStargazingLevelInfo.Materials.get_Item(l).ItemId, configDataCharacterStargazingLevelInfo.Materials.get_Item(l).Count, PlayerContext.GamePlayer._0024Sud(configDataCharacterStargazingLevelInfo.Materials.get_Item(l).ItemId, ItemType.ItemType_Material));
 						}
 					}
 					else
 					{
-						m_itemCostState.SetToUIStateExtra("State2", true);
+						m_itemCostState.SetToUIStateExtra("State2", p2: true);
 						for (int m = 0; m < m_ItemCostCtrl.Length; m++)
 						{
 							if (m >= configDataCharacterStargazingLevelInfo.Materials.Count)
 							{
-								m_ItemCostCtrl[m].SetActiveSafely(_1: false);
+								m_ItemCostCtrl[m].SetActiveSafely(p2: false);
 							}
 							else
 							{
-								m_ItemCostCtrl[m].SetMatItem(configDataCharacterStargazingLevelInfo.Materials.get_Item(m).ItemId, configDataCharacterStargazingLevelInfo.Materials.get_Item(m).Count, PlayerContext.GamePlayer._0024Qtd(configDataCharacterStargazingLevelInfo.Materials.get_Item(m).ItemId, ItemType.ItemType_Material));
+								m_ItemCostCtrl[m].SetMatItem(configDataCharacterStargazingLevelInfo.Materials.get_Item(m).ItemId, configDataCharacterStargazingLevelInfo.Materials.get_Item(m).Count, PlayerContext.GamePlayer._0024Sud(configDataCharacterStargazingLevelInfo.Materials.get_Item(m).ItemId, ItemType.ItemType_Material));
 							}
 						}
 					}
 				}
 				else
 				{
-					if (num4 <= 3)
+					if (num3 <= 3)
 					{
-						m_itemCostState.SetToUIStateExtra("State3", true);
+						m_itemCostState.SetToUIStateExtra("State3", p2: true);
 					}
 					else
 					{
-						m_itemCostState.SetToUIStateExtra("State4", true);
+						m_itemCostState.SetToUIStateExtra("State4", p2: true);
 					}
-					int num6 = 0;
+					int num5 = 0;
 					if (footprint > 0)
 					{
-						m_ItemCostCtrl[num6].SetItem(0, ItemType.ItemType_Unknow, SoulSprite, footprint, num);
-						num6 = 1;
+						m_ItemCostCtrl[num5].SetItem(0, ItemType.ItemType_Unknow, SoulSprite, footprint, num);
+						num5 = 1;
 					}
 					for (int n = 0; n < configDataCharacterStargazingLevelInfo.Materials.Count; n++)
 					{
-						if (num6 >= m_ItemCostCtrl.Length)
+						if (num5 >= m_ItemCostCtrl.Length)
 						{
 							break;
 						}
-						m_ItemCostCtrl[num6++].SetMatItem(configDataCharacterStargazingLevelInfo.Materials.get_Item(n).ItemId, configDataCharacterStargazingLevelInfo.Materials.get_Item(n).Count, PlayerContext.GamePlayer._0024Qtd(configDataCharacterStargazingLevelInfo.Materials.get_Item(n).ItemId, ItemType.ItemType_Material));
+						m_ItemCostCtrl[num5++].SetMatItem(configDataCharacterStargazingLevelInfo.Materials.get_Item(n).ItemId, configDataCharacterStargazingLevelInfo.Materials.get_Item(n).Count, PlayerContext.GamePlayer._0024Sud(configDataCharacterStargazingLevelInfo.Materials.get_Item(n).ItemId, ItemType.ItemType_Material));
 					}
 				}
 			}
 			else
 			{
-				m_itemGroup.SetActiveSafely(_1: false);
+				m_itemGroup.SetActiveSafely(p2: false);
 			}
 		}
 		else
 		{
-			m_itemGroup.SetActiveSafely(_1: false);
-			m_starBtn.SetActiveSafely(_1: false);
-			m_watchstarBtn.SetActiveSafely(_1: false);
-			ConfigDataCharacterStargazingInfo configDataCharacterStargazingInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(staticActor._0024MIC());
-			if (configDataCharacterStargazingInfo.StepKey.Count > 6 && _1 == configDataCharacterStargazingInfo.StepKey.get_Item(6))
+			m_itemGroup.SetActiveSafely(p2: false);
+			m_starBtn.SetActiveSafely(p2: false);
+			m_watchstarBtn.SetActiveSafely(p2: false);
+			ConfigDataCharacterStargazingInfo configDataCharacterStargazingInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingInfo(staticActor._0024IJC());
+			if (configDataCharacterStargazingInfo.StepKey.Count > 6 && p2 == configDataCharacterStargazingInfo.StepKey.get_Item(6))
 			{
 				m_starupuistate.SetToUIStateExtra("WatchStarButton");
 			}
@@ -248,7 +248,7 @@ public class DSUpgradeUICtrl : UIControllerBase
 		UpdateUpgradeInfo(m_chrID, m_stepID);
 	}
 
-	private void OnStarUp(UIControllerBase _1)
+	private void OnStarUp(UIControllerBase p1)
 	{
 		if (m_GoldCostCtrl.CheckShowItemLack() || m_SoulCostCtrl.CheckShowItemLack())
 		{
@@ -267,7 +267,7 @@ public class DSUpgradeUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnStarOpen(UIControllerBase _1)
+	private void OnStarOpen(UIControllerBase p1)
 	{
 		if (OnStarOpenProcess != null)
 		{

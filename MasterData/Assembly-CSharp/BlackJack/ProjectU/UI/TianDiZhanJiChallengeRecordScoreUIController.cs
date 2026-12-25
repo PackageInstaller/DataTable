@@ -30,12 +30,12 @@ public class TianDiZhanJiChallengeRecordScoreUIController : UIControllerBase
 		m_heroScoreItemPool.Setup(m_heroScoreItem, m_heroScoreItemRoot);
 	}
 
-	public void RefreshView(TianDiZhanJiChallengeLevelInfo _1)
+	public void RefreshView(TianDiZhanJiChallengeLevelInfo p1)
 	{
-		m_killScoreText.text = _1.DetailScoreInfo.KillMonsterScore.ToString();
-		m_itemScoreText.text = _1.DetailScoreInfo.PickUpItemScore.ToString();
+		m_killScoreText.text = p1.DetailScoreInfo.KillMonsterScore.ToString();
+		m_itemScoreText.text = p1.DetailScoreInfo.PickUpItemScore.ToString();
 		m_heroScoreItemPool.Deactive();
-		foreach (TianDiZhanJiChallengeLevelCharacterScoreInfo characterScoreInfo in _1.DetailScoreInfo.CharacterScoreInfos)
+		foreach (TianDiZhanJiChallengeLevelCharacterScoreInfo characterScoreInfo in p1.DetailScoreInfo.CharacterScoreInfos)
 		{
 			m_heroScoreItemPool.Allocate().RefreshView(characterScoreInfo.Turn, characterScoreInfo.Score);
 		}

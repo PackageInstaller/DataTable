@@ -97,15 +97,15 @@ public sealed class OldWorldClassicDataSectionNtf : IMessage<OldWorldClassicData
 	}
 
 	[DebuggerNonUserCode]
-	public OldWorldClassicDataSectionNtf(OldWorldClassicDataSectionNtf _1)
+	public OldWorldClassicDataSectionNtf(OldWorldClassicDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		WeeklyTreasureBoxGet_ = _1.WeeklyTreasureBoxGet_.Clone();
-		WeeklyCurrencyGet_ = _1.WeeklyCurrencyGet_;
-		OpenFunctionTypeOnWeeklyRefresh_ = _1.OpenFunctionTypeOnWeeklyRefresh_.Clone();
-		LastCurrencyRefreshTime_ = _1.LastCurrencyRefreshTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		WeeklyTreasureBoxGet_ = p1.WeeklyTreasureBoxGet_.Clone();
+		WeeklyCurrencyGet_ = p1.WeeklyCurrencyGet_;
+		OpenFunctionTypeOnWeeklyRefresh_ = p1.OpenFunctionTypeOnWeeklyRefresh_.Clone();
+		LastCurrencyRefreshTime_ = p1.LastCurrencyRefreshTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class OldWorldClassicDataSectionNtf : IMessage<OldWorldClassicData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as OldWorldClassicDataSectionNtf);
+		return Equals(p1 as OldWorldClassicDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(OldWorldClassicDataSectionNtf _1)
+	public bool Equals(OldWorldClassicDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!WeeklyTreasureBoxGet_.Equals(_1.WeeklyTreasureBoxGet_))
+		if (!WeeklyTreasureBoxGet_.Equals(p1.WeeklyTreasureBoxGet_))
 		{
 			return false;
 		}
-		if (WeeklyCurrencyGet != _1.WeeklyCurrencyGet)
+		if (WeeklyCurrencyGet != p1.WeeklyCurrencyGet)
 		{
 			return false;
 		}
-		if (!OpenFunctionTypeOnWeeklyRefresh_.Equals(_1.OpenFunctionTypeOnWeeklyRefresh_))
+		if (!OpenFunctionTypeOnWeeklyRefresh_.Equals(p1.OpenFunctionTypeOnWeeklyRefresh_))
 		{
 			return false;
 		}
-		if (LastCurrencyRefreshTime != _1.LastCurrencyRefreshTime)
+		if (LastCurrencyRefreshTime != p1.LastCurrencyRefreshTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class OldWorldClassicDataSectionNtf : IMessage<OldWorldClassicData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		WeeklyTreasureBoxGet_.WriteTo(_1, _repeated_WeeklyTreasureBoxGet_codec);
+		WeeklyTreasureBoxGet_.WriteTo(p1, _repeated_WeeklyTreasureBoxGet_codec);
 		if (WeeklyCurrencyGet)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(WeeklyCurrencyGet);
+			p1.WriteRawTag(24);
+			p1.WriteBool(WeeklyCurrencyGet);
 		}
-		OpenFunctionTypeOnWeeklyRefresh_.WriteTo(_1, _repeated_OpenFunctionTypeOnWeeklyRefresh_codec);
+		OpenFunctionTypeOnWeeklyRefresh_.WriteTo(p1, _repeated_OpenFunctionTypeOnWeeklyRefresh_codec);
 		if (LastCurrencyRefreshTime != 0L)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt64(LastCurrencyRefreshTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt64(LastCurrencyRefreshTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,54 +237,54 @@ public sealed class OldWorldClassicDataSectionNtf : IMessage<OldWorldClassicData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(OldWorldClassicDataSectionNtf _1)
+	public void MergeFrom(OldWorldClassicDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			WeeklyTreasureBoxGet_.Add(_1.WeeklyTreasureBoxGet_);
-			if (_1.WeeklyCurrencyGet)
+			WeeklyTreasureBoxGet_.Add(p1.WeeklyTreasureBoxGet_);
+			if (p1.WeeklyCurrencyGet)
 			{
-				WeeklyCurrencyGet = _1.WeeklyCurrencyGet;
+				WeeklyCurrencyGet = p1.WeeklyCurrencyGet;
 			}
-			OpenFunctionTypeOnWeeklyRefresh_.Add(_1.OpenFunctionTypeOnWeeklyRefresh_);
-			if (_1.LastCurrencyRefreshTime != 0L)
+			OpenFunctionTypeOnWeeklyRefresh_.Add(p1.OpenFunctionTypeOnWeeklyRefresh_);
+			if (p1.LastCurrencyRefreshTime != 0L)
 			{
-				LastCurrencyRefreshTime = _1.LastCurrencyRefreshTime;
+				LastCurrencyRefreshTime = p1.LastCurrencyRefreshTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 16u:
 			case 18u:
-				WeeklyTreasureBoxGet_.AddEntriesFrom(_1, _repeated_WeeklyTreasureBoxGet_codec);
+				WeeklyTreasureBoxGet_.AddEntriesFrom(p1, _repeated_WeeklyTreasureBoxGet_codec);
 				break;
 			case 24u:
-				WeeklyCurrencyGet = _1.ReadBool();
+				WeeklyCurrencyGet = p1.ReadBool();
 				break;
 			case 34u:
-				OpenFunctionTypeOnWeeklyRefresh_.AddEntriesFrom(_1, _repeated_OpenFunctionTypeOnWeeklyRefresh_codec);
+				OpenFunctionTypeOnWeeklyRefresh_.AddEntriesFrom(p1, _repeated_OpenFunctionTypeOnWeeklyRefresh_codec);
 				break;
 			case 40u:
-				LastCurrencyRefreshTime = _1.ReadInt64();
+				LastCurrencyRefreshTime = p1.ReadInt64();
 				break;
 			}
 		}

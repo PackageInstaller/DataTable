@@ -13,10 +13,10 @@ public class GuildSearchReqNetTask : NetWorkTaskBase
 
 	public List<GuildSummaryInfo> searchResultList { get; private set; }
 
-	public GuildSearchReqNetTask(string _1, GuildSearchMode _1)
+	public GuildSearchReqNetTask(string p1, GuildSearchMode p2)
 	{
-		m_searchTxt = _1;
-		m_mode = _1;
+		m_searchTxt = p1;
+		m_mode = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -47,10 +47,10 @@ public class GuildSearchReqNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGuildSearchResult(int _1, List<GuildSummaryInfo> _1)
+	private void OnGuildSearchResult(int p1, List<GuildSummaryInfo> p2)
 	{
-		Result = _1;
-		searchResultList = _1;
+		Result = p1;
+		searchResultList = p2;
 		OnTransactionComplete();
 	}
 }

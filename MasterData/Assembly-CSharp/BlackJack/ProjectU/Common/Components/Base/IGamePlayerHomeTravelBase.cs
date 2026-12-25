@@ -7,39 +7,39 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerHomeTravelBase
 {
-	bool _0024gBe(int _1, List<int> _1, List<int> _1, out int _1);
+	bool _0024iCe(int p1, List<int> p2, List<int> p3, out int p4);
 
-	bool _0024GBe(int _1, out int _1);
+	bool _0024ICe(int p1, out int p2);
 
-	bool _0024hBe(int _1, out int _1);
+	bool _0024jCe(int p1, out int p2);
 
-	void _0024HBe(HomeTravelInfo _1, bool _1);
+	void _0024JCe(HomeTravelInfo p1, bool p2);
 
-	bool _0024iBe(int _1, out int _1);
+	bool _0024kCe(int p1, out int p2);
 
-	void _0024IBe(int _1);
+	void _0024KCe(int p1);
 
-	bool _0024jBe(int _1, out int _1);
+	bool _0024lCe(int p1, out int p2);
 
-	void _0024JBe(int _1);
+	void _0024LCe(int p1);
 
-	int _0024kBe(List<int> _1, List<int> _1);
+	int _0024mCe(List<int> p1, List<int> p2);
 
-	List<ItemInfo> _0024KBe(int _1, int _1, List<int> _1);
+	List<ItemInfo> _0024MCe(int p1, int p2, List<int> p3);
 
-	int _0024lBe();
+	int _0024nCe();
 
-	List<ItemInfo> _0024LBe(bool _1, HomeTravelInfo _1, DateTime _1);
+	List<ItemInfo> _0024NCe(bool p1, HomeTravelInfo p2, DateTime p3);
 
-	double _0024mBe(int _1, List<int> _1, List<int> _1);
+	double _0024oCe(int p1, List<int> p2, List<int> p3);
 
-	int _0024MBe(int _1);
+	int _0024OCe(int p1);
 
-	bool _0024nBe();
+	bool _0024pCe();
 
-	bool _0024NBe(List<int> _1, out int _1, out int _1, out int _1);
+	bool _0024PCe(List<int> p1, out int p2, out int p3, out int p4);
 
-	int _0024oBe(List<int> _1);
+	int _0024qCe(List<int> p1);
 
-	IEnumerable<HomeTravelCharacterInfo> _0024OBe();
+	IEnumerable<HomeTravelCharacterInfo> _0024QCe();
 }

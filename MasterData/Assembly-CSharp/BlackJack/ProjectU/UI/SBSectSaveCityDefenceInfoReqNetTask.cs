@@ -6,9 +6,9 @@ public class SBSectSaveCityDefenceInfoReqNetTask : PeakArenaNetTaskBase<SBSectSa
 {
 	public SBSectCityDefenceSimpleInfo DefenceSimpleInfo { get; private set; }
 
-	public SBSectSaveCityDefenceInfoReqNetTask(SBSectCityDefenceSimpleInfo _1)
+	public SBSectSaveCityDefenceInfoReqNetTask(SBSectCityDefenceSimpleInfo p1)
 	{
-		DefenceSimpleInfo = _1;
+		DefenceSimpleInfo = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -28,9 +28,9 @@ public class SBSectSaveCityDefenceInfoReqNetTask : PeakArenaNetTaskBase<SBSectSa
 		m_playerContext.EventOnSBSectSaveCityDefenceInfoAck -= OnReqSBSectSaveCityDefenceInfoAck;
 	}
 
-	private void OnReqSBSectSaveCityDefenceInfoAck(int _1)
+	private void OnReqSBSectSaveCityDefenceInfoAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

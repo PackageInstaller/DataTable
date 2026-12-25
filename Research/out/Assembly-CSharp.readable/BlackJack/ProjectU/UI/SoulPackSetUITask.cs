@@ -1,0 +1,270 @@
+using System;
+using System.Collections.Generic;
+using BlackJack.BJFramework.Runtime;
+using BlackJack.BJFramework.Runtime.TaskNs;
+using BlackJack.BJFramework.Runtime.UI;
+using BlackJack.ConfigData;
+using BlackJack.ProjectU.Common;
+using BlackJack.ProjectU.PlayerContext;
+using BlackJack.ProjectU.Utility;
+using ProjectU.LogicComp.DataStruct;
+
+namespace BlackJack.ProjectU.UI;
+
+public sealed class SoulPackSetUITask(string p1) : UITask(typeof(SoulPackSetUITask).Name)
+{
+	private WeaponInfo m_equipInfo;
+
+	private CharacterDetailDataType m_charDataType;
+
+	private EquipSeparatorType m_equipType;
+
+	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
+	{
+		new LayerDesc
+		{
+			m_layerName = "SoulPackSetUILayer",
+			m_layerResPath = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroPrefab_ABS/InsetPlanUIPrefab.prefab",
+			m_isUILayer = true
+		}
+	};
+
+	private readonly UIControllerDesc[] m_uiCtrlDescArray = new UIControllerDesc[1]
+	{
+		new UIControllerDesc
+		{
+			m_attachLayerName = "SoulPackSetUILayer",
+			m_attachPath = "./",
+			m_ctrlTypeDNName = new TypeDNName("BlackJack.ProjectU.UI.SoulPackSetUIController"),
+			m_ctrlName = "SoulPackSetUIController"
+		}
+	};
+
+	public SoulPackSetUIController m_mainCtrl;
+
+	public const string ParamKeyWeaponInfo = "WeaponInfo";
+
+	private ProjectUPlayerContext PlayerContext => GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
+
+	protected override LayerDesc[] LayerDescArray => m_layerDescArray;
+
+	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
+
+	public static SoulPackSetUITask StartTask(WeaponInfo p1, UIIntent p2, CharacterDetailDataType p3 = CharacterDetailDataType.Normal, EquipSeparatorType p4 = EquipSeparatorType.EquipSeparatorType_Unknow, Action<bool> p5 = null)
+	{
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(SoulPackSetUITask).Name);
+		uIIntentReturnable.SetParam("WeaponInfo", p1);
+		uIIntentReturnable.SetParam("charType", p3);
+		uIIntentReturnable.SetParam("equipType", p4);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p5) is SoulPackSetUITask result))
+		{
+			Debug.LogError("start SoulInsertUITask error! ");
+			return null;
+		}
+		return result;
+	}
+
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
+	{
+		RegisterEvent();
+		AnalyseIntent(p1);
+		return base.OnStart(p1, p2);
+	}
+
+	protected override void OnStop()
+	{
+		UnRegisterEvent();
+		base.OnStop();
+	}
+
+	protected override void OnPause()
+	{
+		UnRegisterEvent();
+		base.OnPause();
+	}
+
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
+	{
+		RegisterEvent();
+		AnalyseIntent(p1);
+		return base.OnResume(p1, p2);
+	}
+
+	public void RegisterEvent()
+	{
+		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
+		PlayerContext.EventOnPlayerInfoInitEnd += PlayerContext_OnPlayerInfoInitEnd;
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
+	}
+
+	public void UnRegisterEvent()
+	{
+		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
+	}
+
+	private void PlayerContext_OnPlayerInfoInitEnd()
+	{
+		if (State == TaskState.Running)
+		{
+			UpdateView();
+		}
+	}
+
+	private void OnItemChangeCb()
+	{
+		if (State == TaskState.Running && m_mainCtrl != null)
+		{
+			m_mainCtrl.RefreshFilterContent();
+		}
+	}
+
+	protected override bool IsNeedUpdateDataCache()
+	{
+		return false;
+	}
+
+	protected override void UpdateDataCache()
+	{
+	}
+
+	protected override bool IsNeedLoadDynamicRes()
+	{
+		return false;
+	}
+
+	protected override List<string> CollectAllDynamicResForLoad()
+	{
+		List<string> list = new List<string>();
+		foreach (BagItem item in m_playerContext.GamePlayer._0024Tud<BagItem>(ItemType.ItemType_Soul))
+		{
+			CollectSprite(list, UIUtility.GetItemIcon(item.m_itemId, item.m_type));
+		}
+		CollectWeaponSoul(list);
+		return list;
+	}
+
+	private void CollectWeaponSoul(List<string> p1)
+	{
+		if (!(m_currIntent is UIIntentCustom uIIntentCustom))
+		{
+			return;
+		}
+		WeaponInfo classParam = uIIntentCustom.GetClassParam<WeaponInfo>("WeaponInfo");
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo>[] array = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, classParam.CharacterId)._0024iNd();
+		foreach (KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair in array)
+		{
+			SoulItemInfo value = keyValuePair.Value;
+			if (value != null)
+			{
+				CollectSprite(p1, UIUtility.GetItemIcon(value.m_itemId, value.m_type));
+			}
+		}
+	}
+
+	protected override void InitLayerStateOnLoadAllResCompleted()
+	{
+		base.InitLayerStateOnLoadAllResCompleted();
+	}
+
+	protected override void InitAllUIControllers()
+	{
+		base.InitAllUIControllers();
+		AutomationInitUIControllers();
+	}
+
+	protected override void ClearAllContextAndRes()
+	{
+		if (m_mainCtrl != null)
+		{
+			m_mainCtrl.EventOnBackCb -= OnBack;
+			SoulPackSetUIController mainCtrl = m_mainCtrl;
+			mainCtrl.EventOnWatchSoulGetApproach = (Action<ConfigDataSoulSuitInfo, List<SoulItemInfo>>)Delegate.Remove(mainCtrl.EventOnWatchSoulGetApproach, new Action<ConfigDataSoulSuitInfo, List<SoulItemInfo>>(OnWatchSoulGetApproach));
+			Singleton<FunctionOpenManager>.Instance.DelTaskFromOpenManager(m_mainCtrl.gameObject);
+		}
+		base.ClearAllContextAndRes();
+	}
+
+	private void AutomationInitUIControllers()
+	{
+		if (m_uiCtrlArray.Length != 0)
+		{
+			m_mainCtrl = m_uiCtrlArray[0] as SoulPackSetUIController;
+			if (m_mainCtrl != null)
+			{
+				m_mainCtrl.EventOnBackCb += OnBack;
+				SoulPackSetUIController mainCtrl = m_mainCtrl;
+				mainCtrl.EventOnWatchSoulGetApproach = (Action<ConfigDataSoulSuitInfo, List<SoulItemInfo>>)Delegate.Combine(mainCtrl.EventOnWatchSoulGetApproach, new Action<ConfigDataSoulSuitInfo, List<SoulItemInfo>>(OnWatchSoulGetApproach));
+				m_mainCtrl.SetButtonClickListener("m_ExplainButton", SoulInsetUIController_OnExplain);
+				m_mainCtrl.BelongTask = this;
+				Singleton<FunctionOpenManager>.Instance.AddTaskToOpenManager(m_mainCtrl.gameObject);
+			}
+		}
+	}
+
+	protected override void UpdateView()
+	{
+		if (m_currIntent is UIIntentCustom uIIntentCustom)
+		{
+			SoulIntensifyUITask.UpdateSoulLvLimit();
+			if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
+			{
+				PlayUIProcess(m_mainCtrl.CreateShowPanelState());
+				WeaponInfo classParam = uIIntentCustom.GetClassParam<WeaponInfo>("WeaponInfo");
+				WeaponInfo p = CustomizedCharacterUIUtility.GetStaticActor(m_charDataType, classParam.CharacterId)._0024JNd();
+				m_mainCtrl.UpdateProp(p, m_charDataType, m_equipType);
+			}
+			if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
+			{
+				m_mainCtrl.UpdateView();
+			}
+			else
+			{
+				m_mainCtrl.UpdateCurrentView();
+			}
+		}
+	}
+
+	private void OnBack()
+	{
+		m_mainCtrl.CleanCache();
+		Pause();
+		ReturnPrevUITask();
+	}
+
+	private void SoulInsetUIController_OnExplain(UIControllerBase p1)
+	{
+		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SoulSetChange);
+	}
+
+	private void OnWatchSoulGetApproach(ConfigDataSoulSuitInfo p1, List<SoulItemInfo> p2)
+	{
+		TongHunGetApproachUITask.StartUITask(p1, CurrentIntent, p2);
+	}
+
+	private void SoulPackSet_Del(int p1, int p2, long p3)
+	{
+	}
+
+	private void SoulPackSet_Create(int p1, int p2, long p3)
+	{
+	}
+
+	private void AnalyseIntent(UIIntent p1)
+	{
+		if (p1 is UIIntentCustom uIIntentCustom)
+		{
+			m_equipType = EquipSeparatorType.EquipSeparatorType_Unknow;
+			if (uIIntentCustom.TryGetParam("equipType", out var p2))
+			{
+				m_equipType = (EquipSeparatorType)p2;
+			}
+			if (m_equipType != EquipSeparatorType.EquipSeparatorType_Unknow)
+			{
+				EquipSeparatorWrapper.EnterEquipSeparator(Name, m_equipType);
+			}
+			m_charDataType = uIIntentCustom.GetStructParam<CharacterDetailDataType>("charType");
+			m_equipInfo = uIIntentCustom.GetClassParam<WeaponInfo>("WeaponInfo");
+		}
+	}
+}

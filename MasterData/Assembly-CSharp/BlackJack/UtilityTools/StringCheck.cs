@@ -2,12 +2,12 @@ namespace BlackJack.UtilityTools;
 
 public class StringCheck
 {
-	public static bool IsStringLegal(string _1)
+	public static bool IsStringLegal(string p1)
 	{
-		for (int i = 0; i < _1.Length; i++)
+		for (int i = 0; i < p1.Length; i++)
 		{
-			char c = _1.get_Chars(i);
-			if (!IsDigitChar(c) && !IsEnglishChar(c) && !IsChineseChar(c) && !IsJapaneseChar(c))
+			char p2 = p1.get_Chars(i);
+			if (!IsDigitChar(p2) && !IsEnglishChar(p2) && !IsChineseChar(p2) && !IsJapaneseChar(p2))
 			{
 				return false;
 			}
@@ -15,44 +15,44 @@ public class StringCheck
 		return true;
 	}
 
-	public static bool IsDigitChar(char _1)
+	public static bool IsDigitChar(char p1)
 	{
-		if (_1 >= '0')
+		if (p1 >= '0')
 		{
-			return _1 <= '9';
+			return p1 <= '9';
 		}
 		return false;
 	}
 
-	public static bool IsEnglishChar(char _1)
+	public static bool IsEnglishChar(char p1)
 	{
-		if (_1 < 'A' || _1 > 'Z')
+		if (p1 < 'A' || p1 > 'Z')
 		{
-			if (_1 >= 'a')
+			if (p1 >= 'a')
 			{
-				return _1 <= 'z';
+				return p1 <= 'z';
 			}
 			return false;
 		}
 		return true;
 	}
 
-	public static bool IsChineseChar(char _1)
+	public static bool IsChineseChar(char p1)
 	{
-		if (_1 >= '一')
+		if (p1 >= '一')
 		{
-			return _1 <= '龥';
+			return p1 <= '龥';
 		}
 		return false;
 	}
 
-	public static bool IsJapaneseChar(char _1)
+	public static bool IsJapaneseChar(char p1)
 	{
-		if (_1 < '\u3040' || _1 > 'ゟ')
+		if (p1 < '\u3040' || p1 > 'ゟ')
 		{
-			if (_1 >= '゠')
+			if (p1 >= '゠')
 			{
-				return _1 <= 'ヿ';
+				return p1 <= 'ヿ';
 			}
 			return false;
 		}

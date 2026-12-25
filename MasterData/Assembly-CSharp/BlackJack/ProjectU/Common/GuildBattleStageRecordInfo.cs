@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class GuildBattleStageRecordInfo
 {
 	[CompilerGenerated]
-	private GuildBattleStage _0024SIA;
+	private GuildBattleStage _0024KjA;
 
 	public List<GuildBattleStageRecordGuildInfo> GuildInfos = new List<GuildBattleStageRecordGuildInfo>();
 
@@ -15,12 +15,12 @@ public class GuildBattleStageRecordInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SIA;
+			return _0024KjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SIA = value;
+			_0024KjA = value;
 		}
 	}
 }

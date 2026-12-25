@@ -5,24 +5,24 @@ namespace BlackJack.ProjectU.Common;
 public class BackFlowRecommendItemInfo
 {
 	[CompilerGenerated]
-	private int _0024tlA;
+	private int _0024mLA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024tlA;
+			return _0024mLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tlA = value;
+			_0024mLA = value;
 		}
 	}
 
-	public BackFlowRecommendItemInfo(int _1)
+	public BackFlowRecommendItemInfo(int p1)
 	{
-		Id = _1;
+		Id = p1;
 	}
 }

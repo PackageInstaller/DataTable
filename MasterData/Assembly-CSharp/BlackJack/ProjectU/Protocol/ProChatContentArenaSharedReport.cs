@@ -78,13 +78,13 @@ public sealed class ProChatContentArenaSharedReport : IMessage<ProChatContentAre
 	}
 
 	[DebuggerNonUserCode]
-	public ProChatContentArenaSharedReport(ProChatContentArenaSharedReport _1)
+	public ProChatContentArenaSharedReport(ProChatContentArenaSharedReport p1)
 		: this()
 	{
-		ReportInstanceId_ = _1.ReportInstanceId_;
-		TargetName_ = _1.TargetName_;
-		RecordType_ = _1.RecordType_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ReportInstanceId_ = p1.ReportInstanceId_;
+		TargetName_ = p1.TargetName_;
+		RecordType_ = p1.RecordType_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProChatContentArenaSharedReport : IMessage<ProChatContentAre
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProChatContentArenaSharedReport);
+		return Equals(p1 as ProChatContentArenaSharedReport);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProChatContentArenaSharedReport _1)
+	public bool Equals(ProChatContentArenaSharedReport p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ReportInstanceId != _1.ReportInstanceId)
+		if (ReportInstanceId != p1.ReportInstanceId)
 		{
 			return false;
 		}
-		if (TargetName != _1.TargetName)
+		if (TargetName != p1.TargetName)
 		{
 			return false;
 		}
-		if (RecordType != _1.RecordType)
+		if (RecordType != p1.RecordType)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProChatContentArenaSharedReport : IMessage<ProChatContentAre
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ReportInstanceId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(ReportInstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(ReportInstanceId);
 		}
 		if (TargetName.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(TargetName);
+			p1.WriteRawTag(18);
+			p1.WriteString(TargetName);
 		}
 		if (RecordType != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RecordType);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RecordType);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProChatContentArenaSharedReport : IMessage<ProChatContentAre
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProChatContentArenaSharedReport _1)
+	public void MergeFrom(ProChatContentArenaSharedReport p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ReportInstanceId != 0L)
+			if (p1.ReportInstanceId != 0L)
 			{
-				ReportInstanceId = _1.ReportInstanceId;
+				ReportInstanceId = p1.ReportInstanceId;
 			}
-			if (_1.TargetName.Length != 0)
+			if (p1.TargetName.Length != 0)
 			{
-				TargetName = _1.TargetName;
+				TargetName = p1.TargetName;
 			}
-			if (_1.RecordType != 0)
+			if (p1.RecordType != 0)
 			{
-				RecordType = _1.RecordType;
+				RecordType = p1.RecordType;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ReportInstanceId = _1.ReadUInt64();
+				ReportInstanceId = p1.ReadUInt64();
 				break;
 			case 18u:
-				TargetName = _1.ReadString();
+				TargetName = p1.ReadString();
 				break;
 			case 24u:
-				RecordType = _1.ReadInt32();
+				RecordType = p1.ReadInt32();
 				break;
 			}
 		}

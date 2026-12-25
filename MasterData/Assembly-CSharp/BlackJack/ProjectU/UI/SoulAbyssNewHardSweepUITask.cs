@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SoulAbyssNewHardSweepUITask(string _1) : UITask(typeof(SoulAbyssNewHardSweepUITask).Name)
+public class SoulAbyssNewHardSweepUITask(string p1) : UITask(typeof(SoulAbyssNewHardSweepUITask).Name)
 {
 	private int m_newHardSweepGroupId;
 
@@ -38,28 +38,28 @@ public class SoulAbyssNewHardSweepUITask(string _1) : UITask(typeof(SoulAbyssNew
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SoulAbyssNewHardSweepUITask StartUITask(int _1)
+	public static SoulAbyssNewHardSweepUITask StartUITask(int p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(SoulAbyssNewHardSweepUITask).Name);
-		uIIntentCustom.SetParam("newHardSweepGroupId", _1);
+		uIIntentCustom.SetParam("newHardSweepGroupId", p1);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as SoulAbyssNewHardSweepUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -97,26 +97,26 @@ public class SoulAbyssNewHardSweepUITask(string _1) : UITask(typeof(SoulAbyssNew
 
 	protected override void UpdateView()
 	{
-		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
-		m_mainCtrl.ShowUI(m_newHardSweepGroupId, flag);
+		bool p = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
+		m_mainCtrl.ShowUI(m_newHardSweepGroupId, p);
 	}
 
 	private void OnGotoSweepBtnClick()
 	{
-		int roundId = GameStaticVar.gamePlayer._0024egD();
-		if (!GameStaticVar.gamePlayer._0024GgD(roundId, out var ))
+		int roundId = GameStaticVar.gamePlayer._0024ghD();
+		if (!GameStaticVar.gamePlayer._0024IhD(roundId, out var p))
 		{
-			if ( == 2005)
+			if (p == 2005)
 			{
 				BuyEnergyUITask.StartUITask();
 			}
-			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		BattleResultDataCollection collection = new BattleResultDataCollection();
 		collection.Init();
 		collection.CollectFromGamePlayer();
-		int prevBagSoulCount = GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count();
+		int prevBagSoulCount = GameStaticVar.gamePlayer._0024niD<SoulItemInfo>().Count();
 		AbyssChallengeNewHardSweepNetTask netTask = new AbyssChallengeNewHardSweepNetTask(roundId);
 		netTask.Send((AbyssChallengeNewHardSweepNetTask abyssChallengeNewHardSweepNetTask) =>
 		{
@@ -125,9 +125,9 @@ public class SoulAbyssNewHardSweepUITask(string _1) : UITask(typeof(SoulAbyssNew
 				collection.CollectFromTaskAfterReceive(netTask);
 				SweepResultUITask.StartSweepTask(SweepResultUITask.ESweepType.SoulAbyssNewHard, roundId, collection, null, (bool flag) =>
 				{
-					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
-					m_mainCtrl.ShowUI(m_newHardSweepGroupId, _1: false);
-					if (flag && GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count() > prevBagSoulCount)
+					Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
+					m_mainCtrl.ShowUI(m_newHardSweepGroupId, p2: false);
+					if (flag && GameStaticVar.gamePlayer._0024niD<SoulItemInfo>().Count() > prevBagSoulCount)
 					{
 						BagUtilty.TryShowBagSoulFullWarning(CurrentIntent);
 					}
@@ -140,21 +140,21 @@ public class SoulAbyssNewHardSweepUITask(string _1) : UITask(typeof(SoulAbyssNew
 		});
 	}
 
-	private void OnSweepAccumulateRewardClick(int _1)
+	private void OnSweepAccumulateRewardClick(int p1)
 	{
-		int num = GameStaticVar.gamePlayer._0024egD();
-		if (!GameStaticVar.gamePlayer._0024igD(num, _1, out var _2))
+		int p2 = GameStaticVar.gamePlayer._0024ghD();
+		if (!GameStaticVar.gamePlayer._0024khD(p2, p1, out var p3))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p3, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		new AbyssChallengeNewHardSweepAccumulateRewardNetTask(num, _1).Send((AbyssChallengeNewHardSweepAccumulateRewardNetTask abyssChallengeNewHardSweepAccumulateRewardNetTask) =>
+		new AbyssChallengeNewHardSweepAccumulateRewardNetTask(p2, p1).Send((AbyssChallengeNewHardSweepAccumulateRewardNetTask abyssChallengeNewHardSweepAccumulateRewardNetTask) =>
 		{
 			if (abyssChallengeNewHardSweepAccumulateRewardNetTask.Result == 0)
 			{
-				ShowRewardUITask.StartUITask(abyssChallengeNewHardSweepAccumulateRewardNetTask.Rewards, _1: false, () =>
+				ShowRewardUITask.StartUITask(abyssChallengeNewHardSweepAccumulateRewardNetTask.Rewards, p2: false, () =>
 				{
-					m_mainCtrl.ShowUI(m_newHardSweepGroupId, _1: false);
+					m_mainCtrl.ShowUI(m_newHardSweepGroupId, p2: false);
 				});
 			}
 			else
@@ -169,9 +169,9 @@ public class SoulAbyssNewHardSweepUITask(string _1) : UITask(typeof(SoulAbyssNew
 		m_mainCtrl.CloseUI(Pause);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_newHardSweepGroupId = uIIntentCustom.GetStructParam<int>("newHardSweepGroupId");
 		}

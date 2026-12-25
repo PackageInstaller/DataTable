@@ -19,7 +19,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
+public class GuildUITask(string p1) : UITask(typeof(GuildUITask).Name)
 {
 	private static readonly string m_keyMemeberInfo = "MemberInfo";
 
@@ -133,8 +133,8 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		{
 			if (null == m_guildApplyCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionApplyPanel.prefab"), MainLayer.transform);
-				m_guildApplyCtrl = GameObjectUtility.AddControllerToGameObject<GuildApplyListUIController>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionApplyPanel.prefab"), MainLayer.transform);
+				m_guildApplyCtrl = GameObjectUtility.AddControllerToGameObject<GuildApplyListUIController>(p);
 				m_guildApplyCtrl.EventOnCloseBtnClick += OnClosApplyTask;
 				m_guildApplyCtrl.EventOnChangeAutoClick += OnChangeAutoJoinCb;
 				m_guildApplyCtrl.EventOnApproveClick += OnApproveCb;
@@ -153,7 +153,7 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 			if (null == m_guildDynamicCtrl)
 			{
 				m_guildDynamicCtrl = m_guildInfoCtrl.m_dynamicPanel.gameObject.AddComponent<GuildDynamicUIController>();
-				m_guildDynamicCtrl.Initlize(typeof(GuildDynamicUIController).Name, _1: true);
+				m_guildDynamicCtrl.Initlize(typeof(GuildDynamicUIController).Name, p2: true);
 				m_guildDynamicCtrl.EventOnItemMomentClick += OnDynamicItemClick;
 				m_guildDynamicCtrl.EventOnItemHeadClick += OnGuildMemeberClick;
 			}
@@ -167,8 +167,8 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		{
 			if (null == m_guildExpeditBGCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionExpeditBGPrefab.prefab"), MainLayer.transform);
-				m_guildExpeditBGCtrl = GameObjectUtility.AddControllerToGameObject<GuildExpeditBGUIController>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionExpeditBGPrefab.prefab"), MainLayer.transform);
+				m_guildExpeditBGCtrl = GameObjectUtility.AddControllerToGameObject<GuildExpeditBGUIController>(p);
 				m_guildExpeditBGCtrl.EventOnCloseBtnClick += OnClosExpeditBGTask;
 				m_guildExpeditBGCtrl.EventOnItemBtnClick += OnExpeditItemClick;
 				m_guildExpeditBGCtrl.EventOnExplainBtnClick += OnExplainExpedit;
@@ -183,14 +183,14 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		{
 			if (null == m_guildExpeditCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionExpeditionPrefabNEW.prefab"), MainLayer.transform);
-				m_guildExpeditCtrl = GameObjectUtility.AddControllerToGameObject<GuildExpeditUIControllerNew>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionExpeditionPrefabNEW.prefab"), MainLayer.transform);
+				m_guildExpeditCtrl = GameObjectUtility.AddControllerToGameObject<GuildExpeditUIControllerNew>(p);
 				m_guildExpeditCtrl.EventOnCloseBtnClick += OnCloseExpeditTask;
 				m_guildExpeditCtrl.EventOnGetBossRewardClick += OnGetReward;
 				m_guildExpeditCtrl.EventOnTeamBtnClick += OnExpeditTeamBtnClick;
 				m_guildExpeditCtrl.EventOnExplainBtnClick += OnExplainExpedit;
 				m_guildExpeditCtrl.EventOnItemClick += OnGuildMemeberClick;
-				if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024mxd() != null)
+				if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024oyd() != null)
 				{
 					projectUPlayerContext.EventOnGuildMemberExpeditionNtf += OnGuildMemberExpeditionNtf;
 				}
@@ -205,8 +205,8 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		{
 			if (null == m_guildExpeditSelectCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionEnterArenaPrefab.prefab"), MainLayer.transform);
-				m_guildExpeditSelectCtrl = GameObjectUtility.AddControllerToGameObject<GuildExpeditSelectActorUIController>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionEnterArenaPrefab.prefab"), MainLayer.transform);
+				m_guildExpeditSelectCtrl = GameObjectUtility.AddControllerToGameObject<GuildExpeditSelectActorUIController>(p);
 				m_guildExpeditSelectCtrl.EventOnCloseBtnClick += OnCloseExpeditSelectActorTask;
 				m_guildExpeditSelectCtrl.EventOnStartExpedit += OnGuildStartExpedit;
 			}
@@ -220,8 +220,8 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		{
 			if (null == m_recruitCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionMessageBoxUIPrefab.prefab"), MainLayer.transform);
-				m_recruitCtrl = GameObjectUtility.AddControllerToGameObject<GuildRecruitUIController>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionMessageBoxUIPrefab.prefab"), MainLayer.transform);
+				m_recruitCtrl = GameObjectUtility.AddControllerToGameObject<GuildRecruitUIController>(p);
 			}
 			return m_recruitCtrl;
 		}
@@ -265,8 +265,8 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		{
 			if (null == m_inviteCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionInviteInfoPanel.prefab"), m_guildListCtrl.transform);
-				m_inviteCtrl = GameObjectUtility.AddControllerToGameObject<GuildInviteUIController>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionInviteInfoPanel.prefab"), m_guildListCtrl.transform);
+				m_inviteCtrl = GameObjectUtility.AddControllerToGameObject<GuildInviteUIController>(p);
 				m_inviteCtrl.EventOnAgree += OnAgree;
 				m_inviteCtrl.EventOnRefuse += OnRefuse;
 				m_inviteCtrl.EventOnClose += OnCloseBtnClick;
@@ -281,8 +281,8 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		{
 			if (null == m_guildMeDescCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(m_meDescPrefabPath), MainLayer.transform);
-				m_guildMeDescCtrl = GameObjectUtility.AddControllerToGameObject<GuildMeDescUIController>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(m_meDescPrefabPath), MainLayer.transform);
+				m_guildMeDescCtrl = GameObjectUtility.AddControllerToGameObject<GuildMeDescUIController>(p);
 				m_guildMeDescCtrl.EventOnLeave += OnQuitBtnClick;
 				m_guildMeDescCtrl.EventOnClose += OnClosMeDetailPage;
 			}
@@ -296,8 +296,8 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		{
 			if (null == m_guildMemoryCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(m_memoryPrefabPath), MainLayer.transform);
-				m_guildMemoryCtrl = GameObjectUtility.AddControllerToGameObject<GuildMemoryUIController>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(m_memoryPrefabPath), MainLayer.transform);
+				m_guildMemoryCtrl = GameObjectUtility.AddControllerToGameObject<GuildMemoryUIController>(p);
 				m_guildMemoryCtrl.EventOnCloseBtnClick += OnCloseMemoryTask;
 			}
 			return m_guildMemoryCtrl;
@@ -310,8 +310,8 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		{
 			if (null == m_guildMissionCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionTiandiMissionUIPrefab.prefab"), MainLayer.transform);
-				m_guildMissionCtrl = GameObjectUtility.AddControllerToGameObject<GuildMisssionUIController>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionTiandiMissionUIPrefab.prefab"), MainLayer.transform);
+				m_guildMissionCtrl = GameObjectUtility.AddControllerToGameObject<GuildMisssionUIController>(p);
 				m_guildMissionCtrl.EventOnCloseBtnClick += OnCloseGuildTask;
 				m_guildMissionCtrl.EventOnGetRewardBtnClick += MissionCompletedConfirmReq;
 				m_guildMissionCtrl.SetBelongUITask(this);
@@ -326,8 +326,8 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		{
 			if (null == m_manifestoCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionManifestoPrefab.prefab"), m_guildListCtrl.transform);
-				m_manifestoCtrl = GameObjectUtility.AddControllerToGameObject<GuildManifestoUIController>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionManifestoPrefab.prefab"), m_guildListCtrl.transform);
+				m_manifestoCtrl = GameObjectUtility.AddControllerToGameObject<GuildManifestoUIController>(p);
 			}
 			return m_manifestoCtrl;
 		}
@@ -339,8 +339,8 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		{
 			if (null == m_guildStoreCtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionTiandiStoreUIPrefab.prefab"), MainLayer.transform);
-				m_guildStoreCtrl = GameObjectUtility.AddControllerToGameObject<GuildStoreUIController>(gameObject);
+				GameObject p = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnionPrefab_ABS/UnionTiandiStoreUIPrefab.prefab"), MainLayer.transform);
+				m_guildStoreCtrl = GameObjectUtility.AddControllerToGameObject<GuildStoreUIController>(p);
 				m_guildStoreCtrl.EventOnCloseBtnClick += OnCloseStoreTask;
 				m_guildStoreCtrl.EventOnItemClick += OnItemClick;
 			}
@@ -348,17 +348,17 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		}
 	}
 
-	public static bool CanOpenGuildPage(GuildPipelineMask _1 = GuildPipelineMask.UpdateLayer, bool _1 = true)
+	public static bool CanOpenGuildPage(GuildPipelineMask p1 = GuildPipelineMask.UpdateLayer, bool p2 = true)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_Guild, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_Guild, p2))
 		{
 			return false;
 		}
-		int _2 = 0;
-		if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Guild, out _2))
+		int p3 = 0;
+		if (!projectUPlayerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_Guild, out p3))
 		{
-			if (_1)
+			if (p2)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Guild);
 			}
@@ -367,57 +367,57 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		return true;
 	}
 
-	public static GuildUITask StartTask(GuildPipelineMask _1 = GuildPipelineMask.UpdateLayer, UIIntent _1 = null, Action _1 = null, string _1 = "")
+	public static GuildUITask StartTask(GuildPipelineMask p1 = GuildPipelineMask.UpdateLayer, UIIntent p2 = null, Action p3 = null, string p4 = "")
 	{
 		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_Guild))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GuildUITask).Name);
-		uIIntentReturnable.SetParam(m_keyCurShowType, _1);
-		if (_1 == GuildPipelineMask.ShowListSearch)
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(GuildUITask).Name);
+		uIIntentReturnable.SetParam(m_keyCurShowType, p1);
+		if (p1 == GuildPipelineMask.ShowListSearch)
 		{
-			uIIntentReturnable.SetParam(m_keySearchKey, _1);
-			UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, null, _1: true, null, _1);
+			uIIntentReturnable.SetParam(m_keySearchKey, p4);
+			UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, null, p3: true, null, p3);
 			return null;
 		}
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as GuildUITask;
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) as GuildUITask;
 	}
 
-	public static void RefreshGuildTask(GuildPipelineMask _1 = GuildPipelineMask.UpdateLayer)
+	public static void RefreshGuildTask(GuildPipelineMask p1 = GuildPipelineMask.UpdateLayer)
 	{
 		if (UIManager.Instance.FindUITaskWithName(typeof(GuildUITask).Name) is GuildUITask { State: TaskState.Running } guildUITask)
 		{
-			guildUITask.WaitAckAndUpdatePipelineMask(_1);
+			guildUITask.WaitAckAndUpdatePipelineMask(p1);
 			guildUITask.OnNewIntent(guildUITask.CurrentIntent, null);
 		}
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		UIIntentCustom obj = _1 as UIIntentCustom;
+		UIIntentCustom obj = p1 as UIIntentCustom;
 		GuildPipelineMask structParam = obj.GetStructParam<GuildPipelineMask>(m_keyCurShowType);
 		string classParam = obj.GetClassParam<string>(m_keySearchKey);
 		if (structParam == GuildPipelineMask.ShowListSearch)
 		{
-			UpdateSearchListWithCallback(classParam, GuildSearchMode.Id, delegate
+			UpdateSearchListWithCallback(classParam, GuildSearchMode.Id, (string text, bool flag) =>
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(obj: true);
+					p2(obj: true);
 				}
 			});
 		}
-		else if (_1 != null)
+		else if (p2 != null)
 		{
-			_1(obj: true);
+			p2(obj: true);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_currPipeLineCtx = GetPipeLineCtx();
-		InitPipeLine(_1);
+		InitPipeLine(p1);
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		if (CampMapTask.IsActive)
@@ -428,12 +428,12 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLine(_1);
+		InitPipeLine(p1);
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		if (CampMapTask.IsActive)
@@ -444,10 +444,10 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		m_currPipeLineCtx.SetUpdateMask(4);
 		m_currPipeLineCtx.AddUpdateMask((int)m_curShowType);
@@ -461,7 +461,7 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -480,10 +480,10 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 			return;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		bool flag = projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024qyD();
+		bool flag = projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024szD();
 		if (projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			projectUPlayerContext.GamePlayer._0024mxd();
+			projectUPlayerContext.GamePlayer._0024oyd();
 		}
 		_ = m_currIntent;
 		if (m_currPipeLineCtx.IsNeedUpdate(0))
@@ -504,14 +504,14 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 			{
 				SceneManager.Instance.PushLayer(m_layerArray[1]);
 			}
-			string text = "GuildUITask";
-			if (flag && !Singleton<UICameraManager>.Instance._0024aqb(text))
+			string p = "GuildUITask";
+			if (flag && !Singleton<UICameraManager>.Instance._0024HQb(p))
 			{
-				Singleton<UICameraManager>.Instance._0024zPb(text);
+				Singleton<UICameraManager>.Instance._0024GQb(p);
 			}
-			else if (!flag && Singleton<UICameraManager>.Instance._0024aqb(text))
+			else if (!flag && Singleton<UICameraManager>.Instance._0024HQb(p))
 			{
-				Singleton<UICameraManager>.Instance._0024ZPb(text);
+				Singleton<UICameraManager>.Instance._0024hQb(p);
 			}
 		}
 		if (UpdateOtherMasks())
@@ -565,9 +565,9 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 				ShowGuildDetailInfo();
 				break;
 			case GuildPipelineMask.ShowGuildDynamic:
-				GuildNetworkUtil.UpdateGuildInfo(GuildDataSectionId.MomentDS, (bool flag3) =>
+				GuildNetworkUtil.UpdateGuildInfo(GuildDataSectionId.MomentDS, (bool p1) =>
 				{
-					if (flag3)
+					if (p1)
 					{
 						ShowGuildDynamic(GuildPipelineMask.ShowGuildDynamic);
 					}
@@ -575,9 +575,9 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 				m_guildInfoCtrl.ShowGuildDynamic();
 				break;
 			case GuildPipelineMask.ShowGuildMissionTask:
-				GuildNetworkUtil.UpdateGuildInfo(GuildDataSectionId.MissionDS, (bool flag3) =>
+				GuildNetworkUtil.UpdateGuildInfo(GuildDataSectionId.MissionDS, (bool p1) =>
 				{
-					if (flag3)
+					if (p1)
 					{
 						ShowGuildTask(GuildPipelineMask.ShowGuildMissionTask);
 					}
@@ -593,7 +593,7 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 				ShowGuildApplyList();
 				break;
 			case GuildPipelineMask.ShowGuildMemory:
-				GuildNetworkUtil.UpdateGuildInfo(null, delegate
+				GuildNetworkUtil.UpdateGuildInfo(null, (bool p1) =>
 				{
 					ShowGuildMemory();
 				});
@@ -636,9 +636,9 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		base.OnStop();
 	}
 
-	private void InitPipeLine(UIIntent _1)
+	private void InitPipeLine(UIIntent p1)
 	{
-		GuildPipelineMask guildPipelineMask = ((_1 is UIIntentCustom uIIntentCustom) ? uIIntentCustom.GetStructParam<GuildPipelineMask>(m_keyCurShowType) : GuildPipelineMask.UpdateLayer);
+		GuildPipelineMask p2 = ((p1 is UIIntentCustom uIIntentCustom) ? uIIntentCustom.GetStructParam<GuildPipelineMask>(m_keyCurShowType) : GuildPipelineMask.UpdateLayer);
 		m_curSortType = GuildUIUtil.MemberListSortType.Normal;
 		m_curShowType = (m_lastShowType = GuildPipelineMask.UpdateLayer);
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
@@ -648,20 +648,20 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 			projectUPlayerContext.EventOnGuildJointNtf += OnGuildJoinNtf;
 		}
 		ClearMomentList();
-		WaitAckAndUpdatePipelineMask(guildPipelineMask);
+		WaitAckAndUpdatePipelineMask(p2);
 	}
 
-	public void WaitAckAndUpdatePipelineMask(GuildPipelineMask _1)
+	public void WaitAckAndUpdatePipelineMask(GuildPipelineMask p1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024qyD())
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024szD())
 		{
-			GuildNetworkUtil.UpdateGuildInfo(null, delegate
+			GuildNetworkUtil.UpdateGuildInfo(null, (bool flag) =>
 			{
 				UpdatePipeLineMask(GuildPipelineMask.ShowGuildInfo);
-				UpdatePipeLineMask(_1);
+				UpdatePipeLineMask(p1);
 				StartUpdatePipeLine();
 			});
-			if (_1 != GuildPipelineMask.ShowGuildInfo && _1 != GuildPipelineMask.UpdateLayer)
+			if (p1 != GuildPipelineMask.ShowGuildInfo && p1 != GuildPipelineMask.UpdateLayer)
 			{
 				return;
 			}
@@ -670,7 +670,7 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 				if (flag)
 				{
 					UpdatePipeLineMask(GuildPipelineMask.ShowGuildInfo);
-					UpdatePipeLineMask(_1);
+					UpdatePipeLineMask(p1);
 					StartUpdatePipeLine();
 				}
 			});
@@ -678,14 +678,14 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		else
 		{
 			ClearMomentList();
-			UpdatePipeLineMask(_1);
+			UpdatePipeLineMask(p1);
 		}
 	}
 
-	private void UpdatePipeLineMask(GuildPipelineMask _1)
+	private void UpdatePipeLineMask(GuildPipelineMask p1)
 	{
-		bool flag = CanUpdateMask(_1);
-		bool num = (_1 != GuildPipelineMask.UpdateLayer && _1 != GuildPipelineMask.UpdateLayer) & flag;
+		bool flag = CanUpdateMask(p1);
+		bool num = (p1 != GuildPipelineMask.UpdateLayer && p1 != GuildPipelineMask.UpdateLayer) & flag;
 		m_currPipeLineCtx.AddUpdateMask(0);
 		if (!num)
 		{
@@ -694,31 +694,31 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		}
 		else
 		{
-			m_currPipeLineCtx.AddUpdateMask((int)_1);
+			m_currPipeLineCtx.AddUpdateMask((int)p1);
 		}
 		m_bGetGuildList = true;
 	}
 
-	public bool CanUpdateMask(GuildPipelineMask _1)
+	public bool CanUpdateMask(GuildPipelineMask p1)
 	{
-		bool flag = GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024qyD();
-		if ((uint)(_1 - 1) <= 2u)
+		bool flag = GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024szD();
+		if ((uint)(p1 - 1) <= 2u)
 		{
 			return !flag;
 		}
 		return flag;
 	}
 
-	private void OnGuildInfoToggleChange(GuildPipelineMask _1)
+	private void OnGuildInfoToggleChange(GuildPipelineMask p1)
 	{
-		m_currPipeLineCtx.SetUpdateMask((int)_1);
+		m_currPipeLineCtx.SetUpdateMask((int)p1);
 		StartUpdatePipeLine();
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("Guild OnCloseBtnClick 1 ");
-		bool flag = GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024qyD();
+		bool flag = GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024szD();
 		if (!CanUpdateMask(m_curShowType))
 		{
 			OnCloseBtnClickImp();
@@ -726,7 +726,7 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		else if (flag)
 		{
 			m_isPlayingCloseUIProcess = true;
-			PlayUIProcess(m_guildInfoCtrl.CreateUIProcess(), _1: true, delegate
+			PlayUIProcess(m_guildInfoCtrl.CreateUIProcess(), p2: true, (UIProcess uIProcess, bool flag2) =>
 			{
 				OnCloseBtnClickImp();
 			});
@@ -734,7 +734,7 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		else
 		{
 			m_isPlayingCloseUIProcess = true;
-			PlayUIProcess(m_guildListCtrl.CreateUIProcess(), _1: true, delegate
+			PlayUIProcess(m_guildListCtrl.CreateUIProcess(), p2: true, (UIProcess uIProcess, bool flag2) =>
 			{
 				OnCloseBtnClickImp();
 			});
@@ -747,12 +747,12 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		ReturnPrevUITask();
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Guild);
 	}
 
-	private void OnChangeGuildNameClick(UIControllerBase _1)
+	private void OnChangeGuildNameClick(UIControllerBase p1)
 	{
 		GuildChangeNameTask.StartTask(m_currIntent);
 	}
@@ -781,17 +781,17 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 	private void ShowGuildApplyList()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024mxd() : null);
+		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024oyd() : null);
 		if (guild == null)
 		{
 			return;
 		}
-		IEnumerable<string> enumerable = guild._0024CBC();
+		IEnumerable<string> enumerable = guild._0024XcC();
 		if (enumerable != null && enumerable.Count() > 0)
 		{
-			GuildNetworkUtil.GetUserSummaryList(enumerable, (bool flag, List<UserSummary> list) =>
+			GuildNetworkUtil.GetUserSummaryList(enumerable, (bool p1, List<UserSummary> p2) =>
 			{
-				guildApplyCtrl.Show(guild, list);
+				guildApplyCtrl.Show(guild, p2);
 			});
 		}
 		else
@@ -800,13 +800,13 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		}
 	}
 
-	private void OnApproveCb(UserSummary _1)
+	private void OnApproveCb(UserSummary p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		GuildApproveReqNetTask guildApproveReqNetTask = new GuildApproveReqNetTask(_1.UserId);
+		GuildApproveReqNetTask guildApproveReqNetTask = new GuildApproveReqNetTask(p1.UserId);
 		guildApproveReqNetTask.EventOnStop += (Task task) =>
 		{
 			GuildApproveReqNetTask guildApproveReqNetTask2 = task as GuildApproveReqNetTask;
@@ -819,13 +819,13 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		guildApproveReqNetTask.Start();
 	}
 
-	private void OnRefuseCb(UserSummary _1)
+	private void OnRefuseCb(UserSummary p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		GuildRefuseReqNetTask guildRefuseReqNetTask = new GuildRefuseReqNetTask(_1.UserId);
+		GuildRefuseReqNetTask guildRefuseReqNetTask = new GuildRefuseReqNetTask(p1.UserId);
 		guildRefuseReqNetTask.EventOnStop += (Task task) =>
 		{
 			GuildRefuseReqNetTask guildRefuseReqNetTask2 = task as GuildRefuseReqNetTask;
@@ -841,9 +841,9 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 	private void OnApproveAllCb()
 	{
 		GuildApproveAllReqNetTask guildApproveAllReqNetTask = new GuildApproveAllReqNetTask();
-		guildApproveAllReqNetTask.EventOnStop += (Task task) =>
+		guildApproveAllReqNetTask.EventOnStop += (Task p1) =>
 		{
-			GuildApproveAllReqNetTask guildApproveAllReqNetTask2 = task as GuildApproveAllReqNetTask;
+			GuildApproveAllReqNetTask guildApproveAllReqNetTask2 = p1 as GuildApproveAllReqNetTask;
 			if (guildApproveAllReqNetTask2.Result != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(guildApproveAllReqNetTask2.Result);
@@ -856,9 +856,9 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 	private void OnRefuseAllCb()
 	{
 		GuildRefuseAllReqNetTask guildRefuseAllReqNetTask = new GuildRefuseAllReqNetTask();
-		guildRefuseAllReqNetTask.EventOnStop += (Task task) =>
+		guildRefuseAllReqNetTask.EventOnStop += (Task p1) =>
 		{
-			GuildRefuseAllReqNetTask guildRefuseAllReqNetTask2 = task as GuildRefuseAllReqNetTask;
+			GuildRefuseAllReqNetTask guildRefuseAllReqNetTask2 = p1 as GuildRefuseAllReqNetTask;
 			if (guildRefuseAllReqNetTask2.Result != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(guildRefuseAllReqNetTask2.Result);
@@ -870,18 +870,18 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 
 	private void OnGuildDynamicClick()
 	{
-		ShowDynamicImp(_1: true);
+		ShowDynamicImp(p1: true);
 	}
 
-	private void ShowGuildDynamic(GuildPipelineMask _1)
+	private void ShowGuildDynamic(GuildPipelineMask p1)
 	{
-		if (m_curShowType != _1 || !(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
+		if (m_curShowType != p1 || !(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024oyd() == null)
 		{
 			return;
 		}
 		GuildUIRedPoint.UpdateDynamic();
 		bool setStateInPipelineContext = GetSetStateInPipelineContext();
-		IEnumerable<GuildMomentInfo> enumerable = projectUPlayerContext.GamePlayer._0024mxd()._0024zBC();
+		IEnumerable<GuildMomentInfo> enumerable = projectUPlayerContext.GamePlayer._0024oyd()._0024uCC();
 		RemoveNoGuildMemberDynamic();
 		foreach (GuildMomentInfo item in enumerable)
 		{
@@ -902,32 +902,32 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		guildDynamicCtrl.ShowDynamic(m_guildMomentList, enumerable, setStateInPipelineContext);
 	}
 
-	private int SortGuildFunction(GuildMomentInfo _1, GuildMomentInfo _1)
+	private int SortGuildFunction(GuildMomentInfo p1, GuildMomentInfo p2)
 	{
-		if (_1 == _1 || _1.SendTime == _1.SendTime)
+		if (p1 == p2 || p1.SendTime == p2.SendTime)
 		{
 			return 0;
 		}
-		if (!(_1.SendTime < _1.SendTime))
+		if (!(p1.SendTime < p2.SendTime))
 		{
 			return 1;
 		}
 		return -1;
 	}
 
-	private int GetClientIndex(GuildMomentInfo _1)
+	private int GetClientIndex(GuildMomentInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return -1;
 		}
-		if (m_guildMomentList.Contains(_1))
+		if (m_guildMomentList.Contains(p1))
 		{
-			return m_guildMomentList.IndexOf(_1);
+			return m_guildMomentList.IndexOf(p1);
 		}
 		for (int i = 0; i < m_guildMomentList.Count; i++)
 		{
-			if (m_guildMomentList.get_Item(i).Seq == _1.Seq)
+			if (m_guildMomentList.get_Item(i).Seq == p1.Seq)
 			{
 				return i;
 			}
@@ -954,47 +954,47 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		}
 	}
 
-	private void OnDynamicItemClick(GuildMomentInfo _1)
+	private void OnDynamicItemClick(GuildMomentInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		switch (_1.MomentType)
+		switch (p1.MomentType)
 		{
 		case GuildMomentType.ArenaBattleShared:
-			if (ArenaHelper._0024iDb())
+			if (ArenaHelper._0024Neb())
 			{
-				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildArenaBattleShared), () =>
+				MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildArenaBattleShared), () =>
 				{
-					SendBattleMsg(_1);
+					SendBattleMsg(p1);
 				}, null);
 			}
 			break;
 		case GuildMomentType.CommonBattleReportShared:
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildArenaBattleShared), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildArenaBattleShared), () =>
 			{
-				SendCommonBattleMsg(_1);
+				SendCommonBattleMsg(p1);
 			}, null);
 			break;
 		case GuildMomentType.AssistDelegateMission:
-			SendSpeedMsg(_1);
+			SendSpeedMsg(p1);
 			break;
 		case GuildMomentType.CooperateDelegateMission:
-			SendAssistMsg(_1);
+			SendAssistMsg(p1);
 			break;
 		case GuildMomentType.PeakArenaBattleShared:
-			PlaybackPeakArenaBattle(_1);
+			PlaybackPeakArenaBattle(p1);
 			break;
 		case GuildMomentType.SystemLog:
 			break;
 		}
 	}
 
-	private void SendBattleMsg(GuildMomentInfo _1)
+	private void SendBattleMsg(GuildMomentInfo p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (!(_1 is MomentOfSharedArenaBattle momentOfSharedArenaBattle) || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
+		if (!(p1 is MomentOfSharedArenaBattle momentOfSharedArenaBattle) || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
 		{
 			return;
 		}
@@ -1004,53 +1004,53 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 			if (!(task is ArenaBattleReportPlayBackDataReqNetTask arenaBattleReportPlayBackDataReqNetTask2))
 			{
 				Debug.LogError("ArenaBattleReportPlayBackDataReqNetTask == null");
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildNetworkTypeError));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildNetworkTypeError));
 			}
 			else if (arenaBattleReportPlayBackDataReqNetTask2.IsNetworkError)
 			{
 				Debug.LogError("ArenaBattleReportPlayBackDataReqNetTask.IsNetworkError");
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(arenaBattleReportPlayBackDataReqNetTask2.Result));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(arenaBattleReportPlayBackDataReqNetTask2.Result));
 			}
 			else if (arenaBattleReportPlayBackDataReqNetTask2.Result == 0)
 			{
-				ArenaHelper._0024EDb(arenaBattleReportPlayBackDataReqNetTask2.Report, _1: false);
+				ArenaHelper._0024keb(arenaBattleReportPlayBackDataReqNetTask2.Report, p2: false);
 			}
 		};
 		arenaBattleReportPlayBackDataReqNetTask.Start();
 	}
 
-	private void SendCommonBattleMsg(GuildMomentInfo _1)
+	private void SendCommonBattleMsg(GuildMomentInfo p1)
 	{
-		if (_1 is MomentOfSharedBattleReportCommon momentOfSharedBattleReportCommon && (momentOfSharedBattleReportCommon.ReportInfo.BattleType == BattleType.BattleType_SelfBuildSect || momentOfSharedBattleReportCommon.ReportInfo.BattleType == BattleType.BattleType_SouShenPVPFast))
+		if (p1 is MomentOfSharedBattleReportCommon momentOfSharedBattleReportCommon && (momentOfSharedBattleReportCommon.ReportInfo.BattleType == BattleType.BattleType_SelfBuildSect || momentOfSharedBattleReportCommon.ReportInfo.BattleType == BattleType.BattleType_SouShenPVPFast))
 		{
 			PeakArenaUtils.PlayBackReport(momentOfSharedBattleReportCommon.ReportInfo, PeakArenaBattleReportPlaybackSource.Guild);
 		}
 	}
 
-	private void SendAssistMsg(GuildMomentInfo _1)
+	private void SendAssistMsg(GuildMomentInfo p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (!(_1 is MomentOfCooperateDelegateMission momentOfCooperateDelegateMission) || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
+		if (!(p1 is MomentOfCooperateDelegateMission momentOfCooperateDelegateMission) || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
 		{
 			return;
 		}
-		if (momentOfCooperateDelegateMission.UserId == projectUPlayerContext.GamePlayer._0024ojD())
+		if (momentOfCooperateDelegateMission.UserId == projectUPlayerContext.GamePlayer._0024qkD())
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(6145));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(6145));
 			return;
 		}
-		int _2 = 0;
-		if (!GuildUIUtil.TryGetAssistActorId(momentOfCooperateDelegateMission.DelegateMissionId, out var _3, out _2))
+		int p2 = 0;
+		if (!GuildUIUtil.TryGetAssistActorId(momentOfCooperateDelegateMission.DelegateMissionId, out var p3, out p2))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(_2));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(p2));
 			return;
 		}
-		GuildAssistCooperateDelegateMissionNetWork guildAssistCooperateDelegateMissionNetWork = new GuildAssistCooperateDelegateMissionNetWork(momentOfCooperateDelegateMission.Seq, momentOfCooperateDelegateMission.DelegateMissionId, _3);
+		GuildAssistCooperateDelegateMissionNetWork guildAssistCooperateDelegateMissionNetWork = new GuildAssistCooperateDelegateMissionNetWork(momentOfCooperateDelegateMission.Seq, momentOfCooperateDelegateMission.DelegateMissionId, p3);
 		guildAssistCooperateDelegateMissionNetWork.EventOnStop += (Task task) =>
 		{
 			if (!(task is GuildAssistCooperateDelegateMissionNetWork guildAssistCooperateDelegateMissionNetWork2))
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildNetworkTypeError));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildNetworkTypeError));
 			}
 			else
 			{
@@ -1063,38 +1063,38 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 				}
 				else
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(guildAssistCooperateDelegateMissionNetWork2.Result));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(guildAssistCooperateDelegateMissionNetWork2.Result));
 				}
-				ShowDynamicImp(_1: false);
+				ShowDynamicImp(p1: false);
 			}
 		};
 		guildAssistCooperateDelegateMissionNetWork.Start();
 	}
 
-	private void SendSpeedMsg(GuildMomentInfo _1)
+	private void SendSpeedMsg(GuildMomentInfo p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (!(_1 is MomentOfAssistDelegateMission momentOfAssistDelegateMission) || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
+		if (!(p1 is MomentOfAssistDelegateMission momentOfAssistDelegateMission) || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
 		{
 			return;
 		}
-		if (momentOfAssistDelegateMission.UserId == projectUPlayerContext.GamePlayer._0024ojD())
+		if (momentOfAssistDelegateMission.UserId == projectUPlayerContext.GamePlayer._0024qkD())
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(6138));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(6138));
 			return;
 		}
-		GuildAssistSharedDelegateMissionNetWork guildAssistSharedDelegateMissionNetWork = new GuildAssistSharedDelegateMissionNetWork(_1.Seq);
+		GuildAssistSharedDelegateMissionNetWork guildAssistSharedDelegateMissionNetWork = new GuildAssistSharedDelegateMissionNetWork(p1.Seq);
 		guildAssistSharedDelegateMissionNetWork.EventOnStop += (Task task) =>
 		{
 			if (!(task is GuildAssistSharedDelegateMissionNetWork guildAssistSharedDelegateMissionNetWork2))
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildNetworkTypeError));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildNetworkTypeError));
 			}
 			else
 			{
 				if (guildAssistSharedDelegateMissionNetWork2.Result != 0)
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(guildAssistSharedDelegateMissionNetWork2.Result));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(guildAssistSharedDelegateMissionNetWork2.Result));
 				}
 				else
 				{
@@ -1102,44 +1102,44 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 					if (addReputation > 0)
 					{
 						CommonUITask.Instance.ShowReputationGet(addReputation);
-						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDelegateSpeedSuccess), addReputation));
+						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildDelegateSpeedSuccess), addReputation));
 					}
 					else
 					{
 						ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(34);
-						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CannotGetCurrecy), (configDataItemInfo != null) ? ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey) : ""));
+						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_CannotGetCurrecy), (configDataItemInfo != null) ? ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey) : ""));
 					}
 				}
-				ShowDynamicImp(_1: false);
+				ShowDynamicImp(p1: false);
 			}
 		};
 		guildAssistSharedDelegateMissionNetWork.Start();
 	}
 
-	public static void SendOneAssistMsg(Action _1)
+	public static void SendOneAssistMsg(Action p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		int _2 = 0;
+		int p2 = 0;
 		List<UTuple<ulong, int, int>> list = new List<UTuple<ulong, int, int>>();
 		List<ulong> shareMissions = new List<ulong>();
-		foreach (GuildMomentInfo item in projectUPlayerContext.GamePlayer._0024mxd()._0024zBC())
+		foreach (GuildMomentInfo item in projectUPlayerContext.GamePlayer._0024oyd()._0024uCC())
 		{
 			if (item == null)
 			{
 				continue;
 			}
-			if (item.MomentType == GuildMomentType.CooperateDelegateMission && item.UserId != projectUPlayerContext.GamePlayer._0024ojD())
+			if (item.MomentType == GuildMomentType.CooperateDelegateMission && item.UserId != projectUPlayerContext.GamePlayer._0024qkD())
 			{
 				MomentOfCooperateDelegateMission momentOfCooperateDelegateMission = item as MomentOfCooperateDelegateMission;
-				if (GuildUIUtil.TryGetAssistActorId(momentOfCooperateDelegateMission.DelegateMissionId, out var _3, out _2))
+				if (GuildUIUtil.TryGetAssistActorId(momentOfCooperateDelegateMission.DelegateMissionId, out var p3, out p2))
 				{
-					list.Add(new UTuple<ulong, int, int>(momentOfCooperateDelegateMission.Seq, momentOfCooperateDelegateMission.DelegateMissionId, _3));
+					list.Add(new UTuple<ulong, int, int>(momentOfCooperateDelegateMission.Seq, momentOfCooperateDelegateMission.DelegateMissionId, p3));
 				}
 			}
-			if (item.MomentType == GuildMomentType.AssistDelegateMission && item.UserId != projectUPlayerContext.GamePlayer._0024ojD())
+			if (item.MomentType == GuildMomentType.AssistDelegateMission && item.UserId != projectUPlayerContext.GamePlayer._0024qkD())
 			{
 				shareMissions.Add(item.Seq);
 			}
@@ -1155,59 +1155,59 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 			GuildAssistOneClickNetWork guildAssistOneClickNetWork2 = task as GuildAssistOneClickNetWork;
 			if (guildAssistOneClickNetWork2.Result != 0)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(guildAssistOneClickNetWork2.Result));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(guildAssistOneClickNetWork2.Result));
 			}
 			else
 			{
 				if (guildAssistOneClickNetWork2.m_rewards != null && guildAssistOneClickNetWork2.m_rewards.Count > 0)
 				{
-					ShowRewardUITask.StartUITask(BagItemHelper._0024MLB(guildAssistOneClickNetWork2.m_rewards));
+					ShowRewardUITask.StartUITask(BagItemHelper._0024vmB(guildAssistOneClickNetWork2.m_rewards));
 				}
 				if (guildAssistOneClickNetWork2.m_addReputation > 0)
 				{
 					CommonUITask.Instance.ShowReputationGet(guildAssistOneClickNetWork2.m_addReputation);
-					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDelegateSpeedSuccess), guildAssistOneClickNetWork2.m_addReputation));
+					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildDelegateSpeedSuccess), guildAssistOneClickNetWork2.m_addReputation));
 				}
 				else if (shareMissions.Count > 0 && GuildUIRedPoint.IsReputationGotMax())
 				{
 					ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(34);
-					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CannotGetCurrecy), (configDataItemInfo != null) ? ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey) : ""));
+					TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_CannotGetCurrecy), (configDataItemInfo != null) ? ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey) : ""));
 				}
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1();
+					p1();
 				}
 			}
-			GuildNetworkUtil.UpdateGuildInfo(GuildDataSectionId.MomentDS, delegate
+			GuildNetworkUtil.UpdateGuildInfo(GuildDataSectionId.MomentDS, (bool flag) =>
 			{
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1();
+					p1();
 				}
 			});
 		};
 		guildAssistOneClickNetWork.Start();
 	}
 
-	private void PlaybackPeakArenaBattle(GuildMomentInfo _1)
+	private void PlaybackPeakArenaBattle(GuildMomentInfo p1)
 	{
-		if (_1 is MomentOfSharedPeakArenaBattle momentOfSharedPeakArenaBattle)
+		if (p1 is MomentOfSharedPeakArenaBattle momentOfSharedPeakArenaBattle)
 		{
 			PeakArenaUtils.PlayBackReport(momentOfSharedPeakArenaBattle.ReportInfo.InstanceId, PeakArenaBattleReportPlaybackSource.Guild);
 		}
 	}
 
-	private void ShowDynamicImp(bool _1)
+	private void ShowDynamicImp(bool p1)
 	{
-		SetSetStatePipelineContext(_1);
+		SetSetStatePipelineContext(p1);
 		OnGuildInfoToggleChange(GuildPipelineMask.ShowGuildDynamic);
 	}
 
 	private void OnExpeditBtnClick()
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null || projectUPlayerContext.GamePlayer._0024mxd()._0024rAC() == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024oyd() == null || projectUPlayerContext.GamePlayer._0024oyd()._0024mBC() == null)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditWillStartHint));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditWillStartHint));
 			GuildUIRedPoint.UpdateExpedit();
 		}
 		else
@@ -1217,20 +1217,20 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		}
 	}
 
-	private void ShowGuildExpedit(GuildPipelineMask _1)
+	private void ShowGuildExpedit(GuildPipelineMask p1)
 	{
 		UIIntentCustom uIIntentCustom = m_currIntent as UIIntentCustom;
-		IGuild guild = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null);
-		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = guild?._0024rAC();
+		IGuild guild = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024oyd() : null);
+		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = guild?._0024mBC();
 		if (iLBGuildExpeditionActivityBase == null)
 		{
 			Debug.Log("Guild Expedition Activity is null return to Guild Detail Info");
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditWillStartHint));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditWillStartHint));
 			ShowGuildDetailInfo();
 			return;
 		}
-		Debug.Log("Guild Show Expedit type = " + _1);
-		switch (_1)
+		Debug.Log("Guild Show Expedit type = " + p1);
+		switch (p1)
 		{
 		case GuildPipelineMask.ShowGuildExpeditBG:
 			guildExpeditBGCtrl.UpdateExpeditionInfo(guild);
@@ -1238,15 +1238,15 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 			break;
 		case GuildPipelineMask.ShowGuildExpedit:
 		{
-			ConfigDataGuildExpeditionBossInfo configDataGuildExpeditionBossInfo = uIIntentCustom?.GetClassParam<ConfigDataGuildExpeditionBossInfo>(m_keyExpeditBossInfo);
-			guildExpeditCtrl.UpdateBossInfo(configDataGuildExpeditionBossInfo);
+			ConfigDataGuildExpeditionBossInfo p2 = uIIntentCustom?.GetClassParam<ConfigDataGuildExpeditionBossInfo>(m_keyExpeditBossInfo);
+			guildExpeditCtrl.UpdateBossInfo(p2);
 			CloseHaveGuildUI();
 			break;
 		}
 		case GuildPipelineMask.ShowGuildExpeditSelectActor:
 		{
-			ConfigDataGuildExpeditionBossInfo configDataGuildExpeditionBossInfo = uIIntentCustom?.GetClassParam<ConfigDataGuildExpeditionBossInfo>(m_keyExpeditBossInfo);
-			guildSelectActorCtrl.UpdateInfo(configDataGuildExpeditionBossInfo);
+			ConfigDataGuildExpeditionBossInfo p2 = uIIntentCustom?.GetClassParam<ConfigDataGuildExpeditionBossInfo>(m_keyExpeditBossInfo);
+			guildSelectActorCtrl.UpdateInfo(p2);
 			break;
 		}
 		}
@@ -1271,36 +1271,36 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		StartUpdatePipeLine();
 	}
 
-	private void OnGetReward(int _1)
+	private void OnGetReward(int p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		IGuild guild = projectUPlayerContext.GamePlayer._0024mxd();
-		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = guild?._0024rAC();
-		ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase?._0024AAC(_1);
-		int _2 = 0;
+		IGuild guild = projectUPlayerContext.GamePlayer._0024oyd();
+		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = guild?._0024mBC();
+		ILBExpeditionBossBase iLBExpeditionBossBase = iLBGuildExpeditionActivityBase?._0024VbC(p1);
+		int p2 = 0;
 		if (iLBExpeditionBossBase == null || iLBGuildExpeditionActivityBase == null || guild == null)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditBossIsNull));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditBossIsNull));
 			return;
 		}
-		if (!guild._0024OAC(projectUPlayerContext.GamePlayer._0024ojD(), iLBGuildExpeditionActivityBase._0024KAC(), _1, out _2))
+		if (!guild._0024JBC(projectUPlayerContext.GamePlayer._0024qkD(), iLBGuildExpeditionActivityBase._0024FBC(), p1, out p2))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(_2));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(p2));
 			return;
 		}
-		GuildExpedtionGetRewardNetWork guildExpedtionGetRewardNetWork = new GuildExpedtionGetRewardNetWork(iLBGuildExpeditionActivityBase._0024KAC(), _1);
+		GuildExpedtionGetRewardNetWork guildExpedtionGetRewardNetWork = new GuildExpedtionGetRewardNetWork(iLBGuildExpeditionActivityBase._0024FBC(), p1);
 		guildExpedtionGetRewardNetWork.EventOnStop += (Task task) =>
 		{
 			if (!(task is GuildExpedtionGetRewardNetWork guildExpedtionGetRewardNetWork2))
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildNetworkTypeError));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildNetworkTypeError));
 			}
 			else if (guildExpedtionGetRewardNetWork2.Result != 0)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(guildExpedtionGetRewardNetWork2.Result));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(guildExpedtionGetRewardNetWork2.Result));
 			}
 			else
 			{
@@ -1310,12 +1310,12 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		guildExpedtionGetRewardNetWork.Start();
 	}
 
-	private void OnExpeditItemClick(ConfigDataGuildExpeditionBossInfo _1)
+	private void OnExpeditItemClick(ConfigDataGuildExpeditionBossInfo p1)
 	{
-		GuildExpeditBossState guildExpeditBossState = ((_1 != null) ? GuildUIUtilExpedit.GetExpeditBossState(_1.ID) : GuildExpeditBossState.unlock);
+		GuildExpeditBossState guildExpeditBossState = ((p1 != null) ? GuildUIUtilExpedit.GetExpeditBossState(p1.ID) : GuildExpeditBossState.unlock);
 		bool num = guildExpeditBossState == GuildExpeditBossState.fighting || guildExpeditBossState == GuildExpeditBossState.rewarding || guildExpeditBossState == GuildExpeditBossState.lastRewarding || guildExpeditBossState == GuildExpeditBossState.waitFight;
-		string text = ((guildExpeditBossState == GuildExpeditBossState.unlock) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditLockHint) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditFightedHint));
-		text = ((guildExpeditBossState == GuildExpeditBossState.nextFight) ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditCantFight) : text);
+		string text = ((guildExpeditBossState == GuildExpeditBossState.unlock) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditLockHint) : ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditFightedHint));
+		text = ((guildExpeditBossState == GuildExpeditBossState.nextFight) ? ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditCantFight) : text);
 		if (!num)
 		{
 			TipWindowUITask.ShowTipWindow(text);
@@ -1323,19 +1323,19 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		}
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
-			uIIntentCustom.SetParam(m_keyExpeditBossInfo, _1);
+			uIIntentCustom.SetParam(m_keyExpeditBossInfo, p1);
 		}
 		m_currPipeLineCtx.SetUpdateMask(13);
 		StartUpdatePipeLine();
 		m_guildExpeditBGCtrl.Close();
 	}
 
-	private void OnExpeditTeamBtnClick(ConfigDataGuildExpeditionBossInfo _1)
+	private void OnExpeditTeamBtnClick(ConfigDataGuildExpeditionBossInfo p1)
 	{
 		guildExpeditCtrl.Close();
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
-			uIIntentCustom.SetParam(m_keyExpeditBossInfo, _1);
+			uIIntentCustom.SetParam(m_keyExpeditBossInfo, p1);
 		}
 		m_currPipeLineCtx.SetUpdateMask(14);
 		StartUpdatePipeLine();
@@ -1348,42 +1348,42 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		OnExpeditItemClick(m_guildExpeditSelectCtrl.BossInfo);
 	}
 
-	private void OnGuildStartExpedit(ConfigDataGuildExpeditionBossInfo _1, List<int> _1)
+	private void OnGuildStartExpedit(ConfigDataGuildExpeditionBossInfo p1, List<int> p2)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || _1 == null || projectUPlayerContext.GamePlayer._0024mxd() == null || projectUPlayerContext.GamePlayer._0024mxd()._0024rAC() == null)
+		if (p1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || p2 == null || projectUPlayerContext.GamePlayer._0024oyd() == null || projectUPlayerContext.GamePlayer._0024oyd()._0024mBC() == null)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildNetworkTypeError));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildNetworkTypeError));
 			return;
 		}
-		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC();
-		int _2 = 0;
-		if (!projectUPlayerContext.GamePlayer._0024vyD(_1.ID, _1, out _2))
+		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = projectUPlayerContext.GamePlayer._0024oyd()._0024mBC();
+		int p3 = 0;
+		if (!projectUPlayerContext.GamePlayer._0024xzD(p1.ID, p2, out p3))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(_2));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(p3));
 			return;
 		}
-		GuildStartExpeditNetWork guildStartExpeditNetWork = new GuildStartExpeditNetWork(iLBGuildExpeditionActivityBase._0024KAC(), _1.ID, _1);
+		GuildStartExpeditNetWork guildStartExpeditNetWork = new GuildStartExpeditNetWork(iLBGuildExpeditionActivityBase._0024FBC(), p1.ID, p2);
 		guildStartExpeditNetWork.EventOnStop += StartExpeditResult;
 		guildStartExpeditNetWork.Start();
 		AudioPlayUtility.PlaySoundIndependently("UI_BangHui_To_fight_Click");
 	}
 
-	private void StartExpeditResult(Task _1)
+	private void StartExpeditResult(Task p1)
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null || projectUPlayerContext.GamePlayer._0024mxd()._0024rAC() == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024oyd() == null || projectUPlayerContext.GamePlayer._0024oyd()._0024mBC() == null)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildNetworkTypeError));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildNetworkTypeError));
 			return;
 		}
-		if (!(_1 is GuildStartExpeditNetWork guildStartExpeditNetWork))
+		if (!(p1 is GuildStartExpeditNetWork guildStartExpeditNetWork))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildNetworkTypeError));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildNetworkTypeError));
 			return;
 		}
 		if (guildStartExpeditNetWork.Result != 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(guildStartExpeditNetWork.Result));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(guildStartExpeditNetWork.Result));
 			return;
 		}
 		guildSelectActorCtrl.Close();
@@ -1396,7 +1396,7 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		StartUpdatePipeLine();
 	}
 
-	private void OnGuildMemberExpeditionNtf(string _1)
+	private void OnGuildMemberExpeditionNtf(string p1)
 	{
 		if (m_curShowType == GuildPipelineMask.ShowGuildExpedit)
 		{
@@ -1414,7 +1414,7 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		m_guildInfoCtrl.SetButtonClickListener("m_unionBattleBtn", OnUnionBattleBtnClick);
 		m_guildInfoCtrl.SetButtonClickListener("m_researchBtn", OnResearchBattleBtnClick);
 		m_guildInfoCtrl.SetButtonClickListener("m_speedUpBtn", OnSpeedUpBtnClick);
-		m_guildInfoCtrl.SetButtonClickListener("m_mainButton", delegate
+		m_guildInfoCtrl.SetButtonClickListener("m_mainButton", (UIControllerBase p1) =>
 		{
 			QuickEnterUITask.SetBelongUITask(this);
 		});
@@ -1441,14 +1441,14 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		m_guildInfoCtrl.PlayShowState(m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine);
-		m_guildInfoCtrl.ShowGuildInfo((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024mxd() : null, GuildUIUtil.GetSortGuildMemberList(m_curSortType), m_lastShowType != m_curShowType);
+		m_guildInfoCtrl.ShowGuildInfo((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024oyd() : null, GuildUIUtil.GetSortGuildMemberList(m_curSortType), m_lastShowType != m_curShowType);
 		GuildUIRedPoint.UpdateRedPoint();
 		CheckAndShowBattleStageRemind();
 	}
 
-	private void OnChangeAnnounceBtnClick(string _1)
+	private void OnChangeAnnounceBtnClick(string p1)
 	{
-		GuildChangeAnnounceNetTask guildChangeAnnounceNetTask = new GuildChangeAnnounceNetTask(_1);
+		GuildChangeAnnounceNetTask guildChangeAnnounceNetTask = new GuildChangeAnnounceNetTask(p1);
 		guildChangeAnnounceNetTask.EventOnStop += (Task task) =>
 		{
 			GuildChangeAnnounceNetTask guildChangeAnnounceNetTask2 = task as GuildChangeAnnounceNetTask;
@@ -1457,7 +1457,7 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 				m_currPipeLineCtx.SetUpdateMask(new int[1]);
 				m_currPipeLineCtx.AddUpdateMask(4);
 				StartUpdatePipeLine();
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildChangeAnnouceHint));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildChangeAnnouceHint));
 			}
 			else
 			{
@@ -1467,15 +1467,15 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		guildChangeAnnounceNetTask.Start();
 	}
 
-	private void OnChangeAutoJoinCb(bool _1)
+	private void OnChangeAutoJoinCb(bool p1)
 	{
-		GuildSettingModifyNetTask guildSettingModifyNetTask = new GuildSettingModifyNetTask(_1);
+		GuildSettingModifyNetTask guildSettingModifyNetTask = new GuildSettingModifyNetTask(p1);
 		guildSettingModifyNetTask.EventOnStop += (Task task) =>
 		{
 			GuildSettingModifyNetTask guildSettingModifyNetTask2 = task as GuildSettingModifyNetTask;
 			if (guildSettingModifyNetTask2.Result == 0)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildChangeAutoJoinHint));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildChangeAutoJoinHint));
 			}
 			else
 			{
@@ -1485,58 +1485,58 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		guildSettingModifyNetTask.Start();
 	}
 
-	private void OnGuildMemeberClick(GuildMemberInfo _1)
+	private void OnGuildMemeberClick(GuildMemberInfo p1)
 	{
-		string text = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024ojD() : "");
-		if (_1 == null || _1.Summary == null || _1.Summary.UserId == text)
+		string text = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024qkD() : "");
+		if (p1 == null || p1.Summary == null || p1.Summary.UserId == text)
 		{
 			m_currPipeLineCtx.SetUpdateMask(8);
 			StartUpdatePipeLine();
 		}
 		else
 		{
-			GuildPlayerSimpleInfoUITask.ShowPlayerInfoPanel(_1.Summary, Vector3.zero, PostionType.Left, m_currIntent);
+			GuildPlayerSimpleInfoUITask.ShowPlayerInfoPanel(p1.Summary, Vector3.zero, PostionType.Left, m_currIntent);
 		}
 	}
 
 	private void OnGuildKickOutNtf()
 	{
-		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBeKickoutHint));
+		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBeKickoutHint));
 		WaitAckAndUpdatePipelineMask(GuildPipelineMask.UpdateLayer);
 		StartUpdatePipeLine();
 	}
 
 	private void OnGuildDisbandNtf()
 	{
-		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDisbandNtf));
+		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildDisbandNtf));
 		WaitAckAndUpdatePipelineMask(GuildPipelineMask.UpdateLayer);
 		StartUpdatePipeLine();
 	}
 
 	private void OnRecruitBtnClick()
 	{
-		IGuild guild = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null);
+		IGuild guild = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024oyd() : null);
 		if (guild != null)
 		{
-			int num = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildRecruitMaxNum) - guild._0024IbC();
-			recruitCtrl.Show(num, OnRecruitOkBtnClick);
+			int p = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildRecruitMaxNum) - guild._0024DcC();
+			recruitCtrl.Show(p, OnRecruitOkBtnClick);
 		}
 	}
 
-	private void OnUnionBattleBtnClick(UIControllerBase _1)
+	private void OnUnionBattleBtnClick(UIControllerBase p1)
 	{
 		GuildBattleMainUITask.StartTaskAndClosePrev(m_currIntent);
 	}
 
-	private void OnSpeedUpBtnClick(UIControllerBase _1)
+	private void OnSpeedUpBtnClick(UIControllerBase p1)
 	{
 		SendOneAssistMsg(() =>
 		{
-			ShowDynamicImp(_1: false);
+			ShowDynamicImp(p1: false);
 		});
 	}
 
-	private void OnResearchBattleBtnClick(UIControllerBase _1)
+	private void OnResearchBattleBtnClick(UIControllerBase p1)
 	{
 		if (GuildBattleMainUIUtil.IsGuildResearchValid())
 		{
@@ -1548,15 +1548,15 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 	private void OnRecruitOkBtnClick()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024mxd() : null);
+		IGuild guild = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024oyd() : null);
 		if (guild == null)
 		{
 			return;
 		}
-		int  = 0;
-		if (!guild._0024HbC(projectUPlayerContext.GamePlayer._0024ojD(), out ))
+		int p = 0;
+		if (!guild._0024CcC(projectUPlayerContext.GamePlayer._0024qkD(), out p))
 		{
-			CommonUtility.ShowErrorCodeStringInfo();
+			CommonUtility.ShowErrorCodeStringInfo(p);
 			return;
 		}
 		GuildRecruitNetWork guildRecruitNetWork = new GuildRecruitNetWork();
@@ -1575,7 +1575,7 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		guildRecruitNetWork.Start();
 	}
 
-	private void OnBattleGradeTipBtnClick(UIControllerBase _1)
+	private void OnBattleGradeTipBtnClick(UIControllerBase p1)
 	{
 		battleGradeTipCtrl.Show();
 	}
@@ -1597,7 +1597,7 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		}
 	}
 
-	private void OnBattleStageRemindGoToBtnClick(UIControllerBase _1)
+	private void OnBattleStageRemindGoToBtnClick(UIControllerBase p1)
 	{
 		CloseShowBattleStageRemind(() =>
 		{
@@ -1605,23 +1605,23 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		});
 	}
 
-	private void OnBattleStageRemindCloseBtnClick(UIControllerBase _1)
+	private void OnBattleStageRemindCloseBtnClick(UIControllerBase p1)
 	{
 		CloseShowBattleStageRemind();
 	}
 
-	private void CloseShowBattleStageRemind(Action _1 = null)
+	private void CloseShowBattleStageRemind(Action p1 = null)
 	{
-		UIProcess uIProcess = battleStageRemindCtrl.CreateUIProcess();
-		PlayUIProcess(uIProcess, _1: true, (UIProcess uIProcess2, bool flag) =>
+		UIProcess p2 = battleStageRemindCtrl.CreateUIProcess();
+		PlayUIProcess(p2, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
 				UnityEngine.Object.Destroy(battleStageRemindCtrl.gameObject);
 				m_battleStageRemindCtrl = null;
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1();
+					p1();
 				}
 			}
 		});
@@ -1635,12 +1635,12 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		}
 		if ((projectUPlayerContext.GetCurrServerTime() - m_lastCheckTime).TotalSeconds < 3.0)
 		{
-			inviteCtrl.Show(m_inviteList, _1: true);
+			inviteCtrl.Show(m_inviteList, p2: true);
 			return;
 		}
 		m_lastCheckTime = projectUPlayerContext.GetCurrServerTime();
-		GuildGetGuildSimpleInfoNetWork guildGetGuildSimpleInfoNetWork = new GuildGetGuildSimpleInfoNetWork(from guildInviteInfo in projectUPlayerContext.GamePlayer._0024zyD()
-			select guildInviteInfo.GuildId);
+		GuildGetGuildSimpleInfoNetWork guildGetGuildSimpleInfoNetWork = new GuildGetGuildSimpleInfoNetWork(from p1 in projectUPlayerContext.GamePlayer._0024bZD()
+			select p1.GuildId);
 		guildGetGuildSimpleInfoNetWork.EventOnStop += OnGetGuildSimpleInfoAck;
 		guildGetGuildSimpleInfoNetWork.Start();
 	}
@@ -1653,56 +1653,56 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		StartUpdatePipeLine();
 	}
 
-	private void OnRefuse(GuildSimpleInfo _1)
+	private void OnRefuse(GuildSimpleInfo p1)
 	{
-		if (m_inviteList != null && _1 != null)
+		if (m_inviteList != null && p1 != null)
 		{
-			new GuildSendInviteDeclineNetWork(_1.GuildId).Start();
-			m_inviteList.Remove(_1);
-			inviteCtrl.Show(m_inviteList, _1: false);
+			new GuildSendInviteDeclineNetWork(p1.GuildId).Start();
+			m_inviteList.Remove(p1);
+			inviteCtrl.Show(m_inviteList, p2: false);
 		}
 	}
 
-	private void OnAgree(GuildSimpleInfo _1)
+	private void OnAgree(GuildSimpleInfo p1)
 	{
-		if (m_inviteList != null && _1 != null)
+		if (m_inviteList != null && p1 != null)
 		{
-			GuildSendInviteAcceptNetWork guildSendInviteAcceptNetWork = new GuildSendInviteAcceptNetWork(_1.GuildId);
+			GuildSendInviteAcceptNetWork guildSendInviteAcceptNetWork = new GuildSendInviteAcceptNetWork(p1.GuildId);
 			guildSendInviteAcceptNetWork.EventOnStop += OnAgreeAck;
 			guildSendInviteAcceptNetWork.Start();
-			m_inviteList.Remove(_1);
+			m_inviteList.Remove(p1);
 		}
 	}
 
-	private void OnAgreeAck(Task _1)
+	private void OnAgreeAck(Task p1)
 	{
-		if (_1 is GuildSendInviteAcceptNetWork guildSendInviteAcceptNetWork)
+		if (p1 is GuildSendInviteAcceptNetWork guildSendInviteAcceptNetWork)
 		{
 			if (guildSendInviteAcceptNetWork.Result != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(guildSendInviteAcceptNetWork.Result);
 			}
-			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && !projectUPlayerContext.GamePlayer._0024qyD())
+			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && !projectUPlayerContext.GamePlayer._0024szD())
 			{
-				inviteCtrl.Show(m_inviteList, _1: false);
+				inviteCtrl.Show(m_inviteList, p2: false);
 			}
 			else
 			{
-				inviteCtrl.Close(_1: true);
+				inviteCtrl.Close(p1: true);
 			}
 		}
 	}
 
-	private void OnGetGuildSimpleInfoAck(Task _1)
+	private void OnGetGuildSimpleInfoAck(Task p1)
 	{
-		if (_1 is GuildGetGuildSimpleInfoNetWork guildGetGuildSimpleInfoNetWork)
+		if (p1 is GuildGetGuildSimpleInfoNetWork guildGetGuildSimpleInfoNetWork)
 		{
 			if (guildGetGuildSimpleInfoNetWork.Result != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(guildGetGuildSimpleInfoNetWork.Result);
 			}
 			m_inviteList = guildGetGuildSimpleInfoNetWork.m_guildInfos;
-			inviteCtrl.Show(m_inviteList, _1: true);
+			inviteCtrl.Show(m_inviteList, p2: true);
 		}
 	}
 
@@ -1718,20 +1718,20 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		GuildMemberInfo myGuildMemberInfo = GuildUIUtil.GetMyGuildMemberInfo();
 		if (myGuildMemberInfo == null || myGuildMemberInfo.Title == GuildTitle.Chairman)
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildDisband), DisbandGuildImp, null);
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildDisband), DisbandGuildImp, null);
 		}
 		else
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildQuitForSure) + ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildQuitCDHint), QuitGuildImp, null);
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildQuitForSure) + ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildQuitCDHint), QuitGuildImp, null);
 		}
 	}
 
 	private void QuitGuildImp()
 	{
 		GuildQuitGuildNetTask guildQuitGuildNetTask = new GuildQuitGuildNetTask();
-		guildQuitGuildNetTask.EventOnStop += (Task task) =>
+		guildQuitGuildNetTask.EventOnStop += (Task p1) =>
 		{
-			GuildQuitGuildNetTask guildQuitGuildNetTask2 = task as GuildQuitGuildNetTask;
+			GuildQuitGuildNetTask guildQuitGuildNetTask2 = p1 as GuildQuitGuildNetTask;
 			if (guildQuitGuildNetTask2.Result == 0)
 			{
 				GuildMeDescCtrl.CloseView();
@@ -1749,9 +1749,9 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 	private void DisbandGuildImp()
 	{
 		GuildDisbandGuildNetTask guildDisbandGuildNetTask = new GuildDisbandGuildNetTask();
-		guildDisbandGuildNetTask.EventOnStop += (Task task) =>
+		guildDisbandGuildNetTask.EventOnStop += (Task p1) =>
 		{
-			GuildDisbandGuildNetTask guildDisbandGuildNetTask2 = task as GuildDisbandGuildNetTask;
+			GuildDisbandGuildNetTask guildDisbandGuildNetTask2 = p1 as GuildDisbandGuildNetTask;
 			if (guildDisbandGuildNetTask2.Result == 0)
 			{
 				GuildMeDescCtrl.CloseView();
@@ -1776,8 +1776,8 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 	{
 		if (m_curShowType == GuildPipelineMask.ShowGuildMemory)
 		{
-			IGuild guild = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null);
-			guildMemoryCtrl.ShowInfo(guild);
+			IGuild p = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024oyd() : null);
+			guildMemoryCtrl.ShowInfo(p);
 		}
 	}
 
@@ -1791,16 +1791,16 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 	private void OnMissionBtnClick()
 	{
 		Debug.Log("Guild GuildMissionBtnClick");
-		SetSetStatePipelineContext(_1: true);
+		SetSetStatePipelineContext(p1: true);
 		OnGuildInfoToggleChange(GuildPipelineMask.ShowGuildMissionTask);
 	}
 
-	private void ShowGuildTask(GuildPipelineMask _1)
+	private void ShowGuildTask(GuildPipelineMask p1)
 	{
-		if (m_curShowType == _1 && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024mxd() != null)
+		if (m_curShowType == p1 && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && projectUPlayerContext.GamePlayer._0024oyd() != null)
 		{
 			bool setStateInPipelineContext = GetSetStateInPipelineContext();
-			guildMissionCtrl.ShowTaskInfo(projectUPlayerContext.GamePlayer._0024mxd()._0024PBC(), setStateInPipelineContext, delegate
+			guildMissionCtrl.ShowTaskInfo(projectUPlayerContext.GamePlayer._0024oyd()._0024KCC(), setStateInPipelineContext, (bool flag) =>
 			{
 				CloseHaveGuildUI();
 			});
@@ -1814,16 +1814,16 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		StartUpdatePipeLine();
 	}
 
-	private void MissionCompletedConfirmReq(int _1)
+	private void MissionCompletedConfirmReq(int p1)
 	{
-		GetGuildMissionGetRewardNetWork getGuildMissionGetRewardNetWork = new GetGuildMissionGetRewardNetWork(_1);
+		GetGuildMissionGetRewardNetWork getGuildMissionGetRewardNetWork = new GetGuildMissionGetRewardNetWork(p1);
 		getGuildMissionGetRewardNetWork.EventOnStop += OnMissionCompletedConfirmAck;
 		getGuildMissionGetRewardNetWork.Start();
 	}
 
-	private void OnMissionCompletedConfirmAck(Task _1)
+	private void OnMissionCompletedConfirmAck(Task p1)
 	{
-		if (!(_1 is GetGuildMissionGetRewardNetWork getGuildMissionGetRewardNetWork))
+		if (!(p1 is GetGuildMissionGetRewardNetWork getGuildMissionGetRewardNetWork))
 		{
 			Debug.LogError("GetGuildMissionGetRewardNetWork == null");
 		}
@@ -1833,7 +1833,7 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		}
 		else if (getGuildMissionGetRewardNetWork.Result == 0)
 		{
-			SetSetStatePipelineContext(_1: false);
+			SetSetStatePipelineContext(p1: false);
 			OnGuildInfoToggleChange(GuildPipelineMask.ShowGuildMissionTask);
 			if (getGuildMissionGetRewardNetWork.RewardBagItems != null && getGuildMissionGetRewardNetWork.RewardBagItems.Count > 0)
 			{
@@ -1846,18 +1846,18 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		}
 	}
 
-	private void SetSetStatePipelineContext(bool _1)
+	private void SetSetStatePipelineContext(bool p1)
 	{
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
-			uIIntentCustom.SetParam(m_keySetUIState, _1);
+			uIIntentCustom.SetParam(m_keySetUIState, p1);
 		}
 	}
 
-	private bool GetSetStateInPipelineContext(bool _1 = true)
+	private bool GetSetStateInPipelineContext(bool p1 = true)
 	{
 		UIIntentCustom uIIntentCustom = m_currIntent as UIIntentCustom;
-		bool result = _1;
+		bool result = p1;
 		if (uIIntentCustom != null && uIIntentCustom.TryGetParam(m_keySetUIState, out var _))
 		{
 			result = uIIntentCustom.GetStructParam<bool>(m_keySetUIState);
@@ -1882,9 +1882,9 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 	private void UpdateRecommondList()
 	{
 		GuildRandomListReqNetTask guildRandomListReqNetTask = new GuildRandomListReqNetTask(m_recommendPage++);
-		guildRandomListReqNetTask.EventOnStop += (Task task) =>
+		guildRandomListReqNetTask.EventOnStop += (Task p1) =>
 		{
-			GuildRandomListReqNetTask guildRandomListReqNetTask2 = task as GuildRandomListReqNetTask;
+			GuildRandomListReqNetTask guildRandomListReqNetTask2 = p1 as GuildRandomListReqNetTask;
 			if (guildRandomListReqNetTask2.Result == 0)
 			{
 				m_bGetGuildList = false;
@@ -1909,60 +1909,60 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		}
 	}
 
-	private void UpdateSearchList(string _1)
+	private void UpdateSearchList(string p1)
 	{
-		UpdateSearchListWithCallback(_1, GuildSearchMode.Name, delegate
+		UpdateSearchListWithCallback(p1, GuildSearchMode.Name, (string text, bool flag) =>
 		{
 			OnGuildInfoToggleChange(GuildPipelineMask.ShowListSearch);
 		});
 	}
 
-	private void UpdateSearchListWithCallback(string _1, GuildSearchMode _1, Action<string, bool> _1)
+	private void UpdateSearchListWithCallback(string p1, GuildSearchMode p2, Action<string, bool> p3)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			m_guildSearchList = null;
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1(_1, arg2: false);
+				p3(p1, arg2: false);
 			}
 			return;
 		}
-		GuildSearchReqNetTask guildSearchReqNetTask = new GuildSearchReqNetTask(_1, _1);
+		GuildSearchReqNetTask guildSearchReqNetTask = new GuildSearchReqNetTask(p1, p2);
 		guildSearchReqNetTask.EventOnStop += (Task task) =>
 		{
 			GuildSearchReqNetTask guildSearchReqNetTask2 = task as GuildSearchReqNetTask;
 			if (guildSearchReqNetTask2.Result == 0)
 			{
 				m_guildSearchList = guildSearchReqNetTask2.searchResultList;
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1(_1, arg2: true);
+					p3(p1, arg2: true);
 				}
 			}
 			else
 			{
 				m_guildSearchList = null;
 				CommonUtility.ShowErrorCodeStringInfo(guildSearchReqNetTask2.Result);
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1(_1, arg2: false);
+					p3(p1, arg2: false);
 				}
 			}
 		};
 		guildSearchReqNetTask.Start();
 	}
 
-	private void ShowSearchList(List<GuildSummaryInfo> _1)
+	private void ShowSearchList(List<GuildSummaryInfo> p1)
 	{
 		if (m_curShowType == GuildPipelineMask.ShowListSearch || m_curShowType == GuildPipelineMask.ShowListRecommond)
 		{
 			m_guildListCtrl.PlayShowState(m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine);
-			if (_1 == null || _1.Count < 1)
+			if (p1 == null || p1.Count < 1)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildSearchNoGuild));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildSearchNoGuild));
 			}
-			m_guildListCtrl.ShowRecommondList(_1);
+			m_guildListCtrl.ShowRecommondList(p1);
 		}
 	}
 
@@ -1974,31 +1974,31 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		}
 	}
 
-	private void OnCreateGuild(string _1, string _1, bool _1)
+	private void OnCreateGuild(string p1, string p2, bool p3)
 	{
-		if (string.IsNullOrEmpty(string.IsNullOrEmpty(_1) ? _1 : _1.Trim()))
+		if (string.IsNullOrEmpty(string.IsNullOrEmpty(p1) ? p1 : p1.Trim()))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildSearchGuildNameNull));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildSearchGuildNameNull));
 			return;
 		}
-		int _2 = 0;
+		int p4 = 0;
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024SyD(out _2))
+		if (!projectUPlayerContext.GamePlayer._0024UzD(out p4))
 		{
-			if (_2 == 6170)
+			if (p4 == 6170)
 			{
 				GotoStore();
 			}
 			else
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_2);
+				CommonUtility.ShowErrorCodeStringInfo(p4);
 			}
 			return;
 		}
-		GuildCreateReqNetTask guildCreateReqNetTask = new GuildCreateReqNetTask(_1, _1, _1);
+		GuildCreateReqNetTask guildCreateReqNetTask = new GuildCreateReqNetTask(p1, p2, p3);
 		guildCreateReqNetTask.EventOnStop += (Task task) =>
 		{
 			GuildCreateReqNetTask guildCreateReqNetTask2 = task as GuildCreateReqNetTask;
@@ -2020,7 +2020,7 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ItemOnCreateGuild);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataConfigableConstInt);
-		MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuyAsk), (configDataItemInfo != null) ? ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey) : "？？？"), () =>
+		MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_BuyAsk), (configDataItemInfo != null) ? ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey) : "？？？"), () =>
 		{
 			int configDataConfigableConstInt2 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ItemOnCreateGuildStoreId);
 			int configDataConfigableConstInt3 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ItemOnCreateGuildStoreGoodId);
@@ -2028,40 +2028,40 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		}, null);
 	}
 
-	private void OnApplyGuild(GuildSummaryInfo _1)
+	private void OnApplyGuild(GuildSummaryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.IsMemberFlowFrequently)
+		if (p1.IsMemberFlowFrequently)
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildJoinHint), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildJoinHint), () =>
 			{
-				OnApplyGuildImp(_1);
+				OnApplyGuildImp(p1);
 			}, null);
 		}
 		else
 		{
-			OnApplyGuildImp(_1);
+			OnApplyGuildImp(p1);
 		}
 	}
 
-	private void OnGuildManifesto(GuildSummaryInfo _1)
+	private void OnGuildManifesto(GuildSummaryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			manifestoCtrl.ShowStateCtrl(_1.Announcement);
+			manifestoCtrl.ShowStateCtrl(p1.Announcement);
 		}
 	}
 
-	private void OnApplyGuildImp(GuildSummaryInfo _1)
+	private void OnApplyGuildImp(GuildSummaryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		GuildApplyGuildNetTask guildApplyGuildNetTask = new GuildApplyGuildNetTask(_1);
+		GuildApplyGuildNetTask guildApplyGuildNetTask = new GuildApplyGuildNetTask(p1);
 		guildApplyGuildNetTask.EventOnStop += (Task task) =>
 		{
 			GuildApplyGuildNetTask guildApplyGuildNetTask2 = task as GuildApplyGuildNetTask;
@@ -2096,7 +2096,7 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 	private void OnRankBtnClick()
 	{
 		Debug.Log("Guild RankBtnClick");
-		GuildBattleRankUITask.StartUITask(m_currIntent, null, delegate
+		GuildBattleRankUITask.StartUITask(m_currIntent, null, (bool p1) =>
 		{
 			Pause();
 		});
@@ -2109,14 +2109,14 @@ public class GuildUITask(string _1) : UITask(typeof(GuildUITask).Name)
 		StartUpdatePipeLine();
 	}
 
-	private void OnItemClick(FixedStoreItem _1)
+	private void OnItemClick(FixedStoreItem p1)
 	{
-		StoreUIBuyTask.StartBuyTask(10, _1, OnBuyItemAck);
+		StoreUIBuyTask.StartBuyTask(10, p1, OnBuyItemAck);
 	}
 
-	private void OnBuyItemAck(bool _1)
+	private void OnBuyItemAck(bool p1)
 	{
-		SetSetStatePipelineContext(_1: false);
+		SetSetStatePipelineContext(p1: false);
 		m_currPipeLineCtx.SetUpdateMask(7);
 		StartUpdatePipeLine();
 	}

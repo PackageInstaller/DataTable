@@ -269,45 +269,45 @@ public class YunShanBigMapUIController : UIControllerBase
 				m_areaItemList.Add(yunShanMapItemUIController);
 			}
 		}
-		m_storyAreaItemList.Sort((YunShanMapItemUIController yunShanMapItemUIController2, YunShanMapItemUIController yunShanMapItemUIController3) => yunShanMapItemUIController2.AreaId - yunShanMapItemUIController3.AreaId);
+		m_storyAreaItemList.Sort((YunShanMapItemUIController p1, YunShanMapItemUIController p2) => p1.AreaId - p2.AreaId);
 		m_storyAreaItemListSortByPos = new List<YunShanMapItemUIController>(m_storyAreaItemList);
-		m_storyAreaItemListSortByPos.Sort((YunShanMapItemUIController yunShanMapItemUIController2, YunShanMapItemUIController yunShanMapItemUIController3) => (!(yunShanMapItemUIController2.RectTransform.anchoredPosition.x < yunShanMapItemUIController3.RectTransform.anchoredPosition.x)) ? 1 : (-1));
+		m_storyAreaItemListSortByPos.Sort((YunShanMapItemUIController p1, YunShanMapItemUIController p2) => (!(p1.RectTransform.anchoredPosition.x < p2.RectTransform.anchoredPosition.x)) ? 1 : (-1));
 		m_currencyCtrl = GameObjectUtility.AddControllerToGameObject<CommonCurrencyItemsUIController>(m_playerCurrencyRoot);
 		m_currencyCtrl.Init(0, null);
 		GameObject asset = AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab_ABS/GuideRemindUIPrefab.prefab");
 		m_guideObj = GameObjectInstanteUtil.Instantiate(asset, m_goButton.transform);
-		SetGuideObj(_1: false);
+		SetGuideObj(p1: false);
 		m_playerCtrl = GameObjectUtility.AddControllerToGameObject<YunShanBigMapCharacterUIController>(m_playerRoot);
 		m_tempPlayerCtrl = GameObjectUtility.AddControllerToGameObject<YunShanBigMapCharacterUIController>(m_tempPlayerRoot);
-		m_tempPlayerCtrl.SetActiveSafely(_1: false);
+		m_tempPlayerCtrl.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1, bool _1 = false)
+	public UIProcess GetShowOrCloseUIProcess(bool p1, bool p2 = false)
 	{
-		CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
-		if (!_1 || !_1)
+		CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
+		if (!p1 || !p2)
 		{
 			return commonUIStateEffectProcess;
 		}
-		m_mainStateCtrl.SetToUIStateExtra("Close", true);
-		m_buttonGroupStateCtrl.SetToUIStateExtra("Disappear", true);
-		CommonUIStateEffectProcess commonUIStateEffectProcess2 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_titleStateCtrl, "Show", false, true));
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: true);
+		m_buttonGroupStateCtrl.SetToUIStateExtra("Disappear", p2: true);
+		CommonUIStateEffectProcess commonUIStateEffectProcess2 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_titleStateCtrl, "Show", p3: false, p4: true));
 		commonUIStateEffectProcess2.AddChild(commonUIStateEffectProcess);
 		return commonUIStateEffectProcess2;
 	}
 
-	public void SetGuideObj(bool _1)
+	public void SetGuideObj(bool p1)
 	{
-		if (_1 && (m_isAllMainEventClear || m_curCmd != null))
+		if (p1 && (m_isAllMainEventClear || m_curCmd != null))
 		{
-			_1 = false;
+			p1 = false;
 		}
 		m_guideTimer = (float)ConfigDataLoader.Instance.GetConfigDataConfigableConst(268).Value / 1000f;
 		if (!(m_guideObj != null))
 		{
 			return;
 		}
-		if ((!m_guideObj.activeSelf & _1) && m_guideObj != null)
+		if ((!m_guideObj.activeSelf & p1) && m_guideObj != null)
 		{
 			TweenMain[] componentsInChildren = m_guideObj.GetComponentsInChildren<TweenMain>();
 			for (int i = 0; i < componentsInChildren.Length; i++)
@@ -315,15 +315,15 @@ public class YunShanBigMapUIController : UIControllerBase
 				componentsInChildren[i].Play();
 			}
 		}
-		m_guideObj.SetActiveSafely(_1);
+		m_guideObj.SetActiveSafely(p1);
 	}
 
-	public void InitPanel(int _1, int _1, bool _1)
+	public void InitPanel(int p1, int p2, bool p3)
 	{
-		m_isAllMainEventClear = _1;
-		m_mapLastShowAreaId = _1;
-		m_standAreaId = _1;
-		YunShanMapItemUIController yunShanMapItemUIController = m_storyAreaItemList.Find((YunShanMapItemUIController yunShanMapItemUIController2) => yunShanMapItemUIController2.AreaId == _1);
+		m_isAllMainEventClear = p3;
+		m_mapLastShowAreaId = p2;
+		m_standAreaId = p1;
+		YunShanMapItemUIController yunShanMapItemUIController = m_storyAreaItemList.Find((YunShanMapItemUIController yunShanMapItemUIController2) => yunShanMapItemUIController2.AreaId == p1);
 		if (yunShanMapItemUIController == null)
 		{
 			return;
@@ -336,7 +336,7 @@ public class YunShanBigMapUIController : UIControllerBase
 			YunShanMapStoryItemUIController yunShanMapStoryItemUIController = storyAreaItem as YunShanMapStoryItemUIController;
 			if (yunShanMapStoryItemUIController != null)
 			{
-				if (!GameStaticVar.gamePlayer._0024OFe(storyAreaItem.AreaId))
+				if (!GameStaticVar.gamePlayer._0024zGe(storyAreaItem.AreaId))
 				{
 					break;
 				}
@@ -354,25 +354,25 @@ public class YunShanBigMapUIController : UIControllerBase
 		m_leftestAreaX = Mathf.Clamp(m_leftestAreaX, 0f - MapContentRect.rect.width, 0.01f);
 		m_rightestAreaX = Mathf.Clamp(m_rightestAreaX, 0f - MapContentRect.rect.width, 0.01f);
 		m_buttonGroupStateCtrl.SetToUIStateExtra("Show");
-		SetGuideObj(_1: false);
+		SetGuideObj(p1: false);
 	}
 
-	public void UpdatePanel(int _1, int _1)
+	public void UpdatePanel(int p1, int p2)
 	{
-		m_mapLastShowAreaId = _1;
-		m_standAreaId = _1;
+		m_mapLastShowAreaId = p2;
+		m_standAreaId = p1;
 		m_currencyCtrl.Refresh();
-		m_bossChallengeButtonStateCtrl.SetToUIStateExtra(XianJianChallengeUtils.CheckXianJianChallenge(_1: false) ? "Normal" : "lock");
-		UpdateAreaSelectedState(_1);
-		YunShanMapItemUIController item = m_storyAreaItemList.Find((YunShanMapItemUIController yunShanMapItemUIController) => yunShanMapItemUIController.AreaId == _1);
+		m_bossChallengeButtonStateCtrl.SetToUIStateExtra(XianJianChallengeUtils.CheckXianJianChallenge(p1: false) ? "Normal" : "lock");
+		UpdateAreaSelectedState(p1);
+		YunShanMapItemUIController item = m_storyAreaItemList.Find((YunShanMapItemUIController yunShanMapItemUIController) => yunShanMapItemUIController.AreaId == p1);
 		m_playerCtrl.UpdateStandState(m_storyAreaItemList.IndexOf(item) + 1);
-		m_tempPlayerCtrl.SetActiveSafely(_1: false);
+		m_tempPlayerCtrl.SetActiveSafely(p2: false);
 		RefreshLianYaoBtnUI();
 	}
 
-	public void MoveToMapPoint(GameObject _1)
+	public void MoveToMapPoint(GameObject p1)
 	{
-		MoveMap(GetCurScreenCenterAnchoredPos(), _1.GetComponent<RectTransform>().anchoredPosition);
+		MoveMap(GetCurScreenCenterAnchoredPos(), p1.GetComponent<RectTransform>().anchoredPosition);
 	}
 
 	public void MoveFirstAreaPoint()
@@ -395,10 +395,10 @@ public class YunShanBigMapUIController : UIControllerBase
 		}
 	}
 
-	public void MoveStandPoint(int _1, Action _1 = null, Action _1 = null)
+	public void MoveStandPoint(int p1, Action p2 = null, Action p3 = null)
 	{
 		YunShanMapItemUIController yunShanMapItemUIController = m_storyAreaItemList.Find((YunShanMapItemUIController yunShanMapItemUIController3) => yunShanMapItemUIController3.AreaId == m_standAreaId);
-		YunShanMapItemUIController yunShanMapItemUIController2 = m_storyAreaItemList.Find((YunShanMapItemUIController yunShanMapItemUIController3) => yunShanMapItemUIController3.AreaId == _1);
+		YunShanMapItemUIController yunShanMapItemUIController2 = m_storyAreaItemList.Find((YunShanMapItemUIController yunShanMapItemUIController3) => yunShanMapItemUIController3.AreaId == p1);
 		if (yunShanMapItemUIController == null || yunShanMapItemUIController2 == null)
 		{
 			return;
@@ -412,13 +412,13 @@ public class YunShanBigMapUIController : UIControllerBase
 			};
 			delayExecItem.EventOnExce = (Action)Delegate.Combine(delayExecItem.EventOnExce, (Action)(() =>
 			{
-				m_playerCtrl.ShowOrHidePlayer(_1: false);
+				m_playerCtrl.ShowOrHidePlayer(p1: false);
 			}));
 			m_delayActionList.Add(delayExecItem);
-			m_tempPlayerCtrl.SetActiveSafely(_1: true);
-			YunShanMapItemUIController item = m_storyAreaItemList.Find((YunShanMapItemUIController yunShanMapItemUIController3) => yunShanMapItemUIController3.AreaId == _1);
+			m_tempPlayerCtrl.SetActiveSafely(p2: true);
+			YunShanMapItemUIController item = m_storyAreaItemList.Find((YunShanMapItemUIController yunShanMapItemUIController3) => yunShanMapItemUIController3.AreaId == p1);
 			m_tempPlayerCtrl.UpdateStandState(m_storyAreaItemList.IndexOf(item) + 1);
-			m_tempPlayerCtrl.ShowOrHidePlayer(_1: false);
+			m_tempPlayerCtrl.ShowOrHidePlayer(p1: false);
 			m_tempPlayerCtrl.PlayTeleportEffect();
 			DelayExecItem delayExecItem2 = new DelayExecItem
 			{
@@ -426,8 +426,8 @@ public class YunShanBigMapUIController : UIControllerBase
 			};
 			delayExecItem2.EventOnExce = (Action)Delegate.Combine(delayExecItem2.EventOnExce, (Action)(() =>
 			{
-				m_tempPlayerCtrl.ShowOrHidePlayer(_1: true);
-				UpdateAreaSelectedState(_1);
+				m_tempPlayerCtrl.ShowOrHidePlayer(p1: true);
+				UpdateAreaSelectedState(p1);
 			}));
 			m_delayActionList.Add(delayExecItem2);
 			DelayExecItem delayExecItem3 = new DelayExecItem
@@ -438,21 +438,21 @@ public class YunShanBigMapUIController : UIControllerBase
 			{
 				m_playerCtrl.StopTeleportEffect();
 				m_tempPlayerCtrl.StopTeleportEffect();
-				m_tempPlayerCtrl.SetActiveSafely(_1: false);
-				if (_1 != null)
+				m_tempPlayerCtrl.SetActiveSafely(p2: false);
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			}));
 			m_delayActionList.Add(delayExecItem3);
 		}, null, -1f, 0.3f);
-		MoveMap(yunShanMapItemUIController.RectTransform.anchoredPosition, yunShanMapItemUIController2.RectTransform.anchoredPosition, _1);
+		MoveMap(yunShanMapItemUIController.RectTransform.anchoredPosition, yunShanMapItemUIController2.RectTransform.anchoredPosition, p3);
 	}
 
-	public void MoveScreenToPointsCenter(int _1, int _1, Action _1)
+	public void MoveScreenToPointsCenter(int p1, int p2, Action p3)
 	{
-		YunShanMapItemUIController yunShanMapItemUIController = m_storyAreaItemList.Find((YunShanMapItemUIController yunShanMapItemUIController3) => yunShanMapItemUIController3.AreaId == _1);
-		YunShanMapItemUIController yunShanMapItemUIController2 = m_storyAreaItemList.Find((YunShanMapItemUIController yunShanMapItemUIController3) => yunShanMapItemUIController3.AreaId == _1);
+		YunShanMapItemUIController yunShanMapItemUIController = m_storyAreaItemList.Find((YunShanMapItemUIController yunShanMapItemUIController3) => yunShanMapItemUIController3.AreaId == p1);
+		YunShanMapItemUIController yunShanMapItemUIController2 = m_storyAreaItemList.Find((YunShanMapItemUIController yunShanMapItemUIController3) => yunShanMapItemUIController3.AreaId == p2);
 		if (!(yunShanMapItemUIController == null) && !(yunShanMapItemUIController2 == null))
 		{
 			RectTransform component = yunShanMapItemUIController.gameObject.GetComponent<RectTransform>();
@@ -460,18 +460,18 @@ public class YunShanBigMapUIController : UIControllerBase
 			if (!(component == null) && !(component2 == null))
 			{
 				Vector2 vector = (component.anchoredPosition + component2.anchoredPosition) / 2f;
-				MoveMap(GetCurScreenCenterAnchoredPos(), vector, _1);
+				MoveMap(GetCurScreenCenterAnchoredPos(), vector, p3);
 			}
 		}
 	}
 
-	public void PlayAreaUnlock(int _1, List<int> _1, Action _1 = null)
+	public void PlayAreaUnlock(int p1, List<int> p2, Action p3 = null)
 	{
-		m_tempPlayerCtrl.SetActiveSafely(_1: false);
+		m_tempPlayerCtrl.SetActiveSafely(p2: false);
 		m_buttonGroupStateCtrl.SetToUIStateExtra("Disappear");
-		int num = _1.IndexOf(_1);
-		int preAreaId = (_1.IsIndexValid(num - 1) ? _1.get_Item(num - 1) : _1);
-		YunShanMapItemUIController curProcessAreaItem = m_storyAreaItemList.Find((YunShanMapItemUIController yunShanMapItemUIController2) => yunShanMapItemUIController2.AreaId == _1);
+		int num = p2.IndexOf(p1);
+		int preAreaId = (p2.IsIndexValid(num - 1) ? p2.get_Item(num - 1) : p1);
+		YunShanMapItemUIController curProcessAreaItem = m_storyAreaItemList.Find((YunShanMapItemUIController yunShanMapItemUIController2) => yunShanMapItemUIController2.AreaId == p1);
 		YunShanMapItemUIController yunShanMapItemUIController = m_storyAreaItemList.Find((YunShanMapItemUIController yunShanMapItemUIController2) => yunShanMapItemUIController2.AreaId == preAreaId);
 		if (curProcessAreaItem == null || yunShanMapItemUIController == null)
 		{
@@ -489,16 +489,16 @@ public class YunShanBigMapUIController : UIControllerBase
 		{
 			m_moveLineStateCtrl.SetToUIStateExtra($"Line{moveStateName}");
 			string playerMotionState = GetPlayerMotionState(curProcessAreaItem.gameObject, GetContentLeftToPointLength(preAreaRect.anchoredPosition), GetContentLeftToPointLength(curAreaRect.anchoredPosition));
-			m_playerCtrl.PlayMoveAni(playerMotionState, moveStateName, delegate
+			m_playerCtrl.PlayMoveAni(playerMotionState, moveStateName, (bool flag) =>
 			{
 				MoveMap(targetPos, curAreaRect.anchoredPosition, null, () =>
 				{
-					UpdateAreaSelectedState(_1);
-					m_buttonGroupStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+					UpdateAreaSelectedState(p1);
+					m_buttonGroupStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag2) =>
 					{
-						if (_1 != null)
+						if (p3 != null)
 						{
-							_1();
+							p3();
 						}
 					});
 				});
@@ -525,44 +525,44 @@ public class YunShanBigMapUIController : UIControllerBase
 		}
 	}
 
-	private void MoveMap(Vector3 _1, Vector3 _1, Action _1 = null, Action _1 = null, float _1 = -1f, float _1 = 0f)
+	private void MoveMap(Vector3 p1, Vector3 p2, Action p3 = null, Action p4 = null, float p5 = -1f, float p6 = 0f)
 	{
-		float value = SwitchPosToContentX(_1);
-		float value2 = SwitchPosToContentX(_1);
+		float value = SwitchPosToContentX(p1);
+		float value2 = SwitchPosToContentX(p2);
 		MoveCmdItem moveCmdItem = new MoveCmdItem();
-		moveCmdItem.EventOnMoveEnd += _1;
-		moveCmdItem.EventOnCmdEnd += _1;
+		moveCmdItem.EventOnMoveEnd += p3;
+		moveCmdItem.EventOnCmdEnd += p4;
 		moveCmdItem.m_startX = Mathf.Clamp(value, MapContentEndPos, MapContentStartPos);
 		moveCmdItem.m_endX = Mathf.Clamp(value2, MapContentEndPos, MapContentStartPos);
 		if (Math.Abs(moveCmdItem.m_startX - moveCmdItem.m_endX) < 0.0001f)
 		{
-			_1 = 0.0001f;
+			p5 = 0.0001f;
 		}
-		else if (_1 < 0f)
+		else if (p5 < 0f)
 		{
-			_1 = Mathf.Max(0.25f, Mathf.Abs(moveCmdItem.m_startX - moveCmdItem.m_endX) / MapContentRect.rect.width * MoveTotalTime);
+			p5 = Mathf.Max(0.25f, Mathf.Abs(moveCmdItem.m_startX - moveCmdItem.m_endX) / MapContentRect.rect.width * MoveTotalTime);
 		}
-		moveCmdItem.m_moveTime = _1;
-		moveCmdItem.m_totalTime = _1 + _1;
+		moveCmdItem.m_moveTime = p5;
+		moveCmdItem.m_totalTime = p6 + p5;
 		m_moveCmdItems.Enqueue(moveCmdItem);
 	}
 
-	private void UpdateAreaSelectedState(int _1)
+	private void UpdateAreaSelectedState(int p1)
 	{
 		foreach (YunShanMapItemUIController areaItem in m_areaItemList)
 		{
-			areaItem.UpdateItem(_1);
+			areaItem.UpdateItem(p1);
 		}
 	}
 
-	private float SwitchPosToContentX(Vector3 _1)
+	private float SwitchPosToContentX(Vector3 p1)
 	{
-		return MapViewportWidth / 2f - (_1.x + MapContentRect.rect.width / 2f);
+		return MapViewportWidth / 2f - (p1.x + MapContentRect.rect.width / 2f);
 	}
 
-	private float GetContentLeftToPointLength(Vector3 _1)
+	private float GetContentLeftToPointLength(Vector3 p1)
 	{
-		return -1f * (MapContentRect.rect.width / 2f + _1.x);
+		return -1f * (MapContentRect.rect.width / 2f + p1.x);
 	}
 
 	private Vector2 GetCurScreenCenterAnchoredPos()
@@ -572,9 +572,9 @@ public class YunShanBigMapUIController : UIControllerBase
 		return zero;
 	}
 
-	private string GetPlayerMotionState(GameObject _1, float _1, float _1)
+	private string GetPlayerMotionState(GameObject p1, float p2, float p3)
 	{
-		YunShanBigMapAreaPointParam component = _1.GetComponent<YunShanBigMapAreaPointParam>();
+		YunShanBigMapAreaPointParam component = p1.GetComponent<YunShanBigMapAreaPointParam>();
 		if (component != null)
 		{
 			return component.UnlockMoveType switch
@@ -649,7 +649,7 @@ public class YunShanBigMapUIController : UIControllerBase
 		m_guideTimer -= Time.deltaTime;
 		if (m_guideTimer < 0.001f)
 		{
-			SetGuideObj(_1: true);
+			SetGuideObj(p1: true);
 		}
 	}
 
@@ -674,51 +674,51 @@ public class YunShanBigMapUIController : UIControllerBase
 			float contentLeftToPointLength = GetContentLeftToPointLength(yunShanMapStoryItemUIController.RectTransform.anchoredPosition);
 			if (contentLeftToPointLength > MapContentRect.anchoredPosition.x)
 			{
-				m_leftButtonStateCtrl.SetActiveSafely(_1: true);
-				m_leftButtonStateCtrl.SetToUIStateExtra("Highlight", false, false);
-				m_rightButtonStateCtrl.SetActiveSafely(_1: false);
+				m_leftButtonStateCtrl.SetActiveSafely(p2: true);
+				m_leftButtonStateCtrl.SetToUIStateExtra("Highlight", p2: false, p3: false);
+				m_rightButtonStateCtrl.SetActiveSafely(p2: false);
 				return;
 			}
 			if (contentLeftToPointLength < MapContentRect.anchoredPosition.x - MapViewportWidth)
 			{
-				m_rightButtonStateCtrl.SetActiveSafely(_1: true);
-				m_rightButtonStateCtrl.SetToUIStateExtra("Highlight", false, false);
-				m_leftButtonStateCtrl.SetActiveSafely(_1: false);
+				m_rightButtonStateCtrl.SetActiveSafely(p2: true);
+				m_rightButtonStateCtrl.SetToUIStateExtra("Highlight", p2: false, p3: false);
+				m_leftButtonStateCtrl.SetActiveSafely(p2: false);
 				return;
 			}
 		}
 		if (MapContentRect.anchoredPosition.x > m_rightestAreaX + MapViewportWidth)
 		{
-			m_rightButtonStateCtrl.SetActiveSafely(_1: true);
-			m_rightButtonStateCtrl.SetToUIStateExtra("Normal", false, false);
-			m_leftButtonStateCtrl.SetActiveSafely(_1: false);
+			m_rightButtonStateCtrl.SetActiveSafely(p2: true);
+			m_rightButtonStateCtrl.SetToUIStateExtra("Normal", p2: false, p3: false);
+			m_leftButtonStateCtrl.SetActiveSafely(p2: false);
 		}
 		else if (MapContentRect.anchoredPosition.x < m_leftestAreaX)
 		{
-			m_leftButtonStateCtrl.SetActiveSafely(_1: true);
-			m_leftButtonStateCtrl.SetToUIStateExtra("Normal", false, false);
-			m_rightButtonStateCtrl.SetActiveSafely(_1: false);
+			m_leftButtonStateCtrl.SetActiveSafely(p2: true);
+			m_leftButtonStateCtrl.SetToUIStateExtra("Normal", p2: false, p3: false);
+			m_rightButtonStateCtrl.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_rightButtonStateCtrl.SetActiveSafely(_1: false);
-			m_leftButtonStateCtrl.SetActiveSafely(_1: false);
+			m_rightButtonStateCtrl.SetActiveSafely(p2: false);
+			m_leftButtonStateCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnAreaItemClick(YunShanMapItemUIController _1)
+	private void OnAreaItemClick(YunShanMapItemUIController p1)
 	{
 		if (EventOnAreaItemClick != null)
 		{
-			EventOnAreaItemClick(_1);
+			EventOnAreaItemClick(p1);
 		}
 	}
 
-	private void OnRewardButtonClick(int _1)
+	private void OnRewardButtonClick(int p1)
 	{
 		if (EventOnRewardButtonClick != null)
 		{
-			EventOnRewardButtonClick(_1);
+			EventOnRewardButtonClick(p1);
 		}
 	}
 }

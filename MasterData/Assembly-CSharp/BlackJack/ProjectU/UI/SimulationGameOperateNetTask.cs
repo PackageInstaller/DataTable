@@ -8,9 +8,9 @@ public sealed class SimulationGameOperateNetTask : NetWorkTaskBase<SimulationGam
 
 	public SimulationGameOperateInfo OperateInfo { get; private set; }
 
-	public SimulationGameOperateNetTask(int _1)
+	public SimulationGameOperateNetTask(int p1)
 	{
-		EntryId = _1;
+		EntryId = p1;
 		m_autoRetry = false;
 	}
 
@@ -26,11 +26,11 @@ public sealed class SimulationGameOperateNetTask : NetWorkTaskBase<SimulationGam
 		GameStaticVar.playerContext.EventOnSimulationGameOperateAck -= OnOperate;
 	}
 
-	private void OnOperate(int _1, int _1, SimulationGameOperateInfo _1)
+	private void OnOperate(int p1, int p2, SimulationGameOperateInfo p3)
 	{
-		Result = _1;
-		EntryId = _1;
-		OperateInfo = _1;
+		Result = p1;
+		EntryId = p2;
+		OperateInfo = p3;
 		Stop();
 	}
 

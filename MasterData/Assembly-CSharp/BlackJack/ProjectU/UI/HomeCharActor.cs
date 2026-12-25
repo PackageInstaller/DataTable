@@ -23,20 +23,20 @@ public class HomeCharActor : HomeSceneActorBase, IPointerClickHandler, IEventSys
 
 	public int CharId => (int)Id;
 
-	public static HomeCharActor Create(int _1, HomeCustomizeSlotSetting _1, int _1 = 0)
+	public static HomeCharActor Create(int p1, HomeCustomizeSlotSetting p2, int p3 = 0)
 	{
-		_1 = ((_1 == 0) ? GameStaticVar.playerContext.GetSkinId(_1) : _1);
-		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(_1, _1, _1.transform, _1: false);
+		p3 = ((p3 == 0) ? GameStaticVar.playerContext.GetSkinId(p1) : p3);
+		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(p1, p3, p2.transform, p4: false);
 		transform.name = transform.name.Replace("(Clone)", "");
 		HomeCharActor homeCharActor = GameObjectUtility.AddControllerToGameObject<HomeCharActor>(transform.gameObject);
-		homeCharActor.m_skinId = _1;
-		homeCharActor.Init(_1, _1);
+		homeCharActor.m_skinId = p3;
+		homeCharActor.Init(p1, p2);
 		return homeCharActor;
 	}
 
-	protected override void Init(long _1, HomeCustomizeSlotSetting _1)
+	protected override void Init(long p1, HomeCustomizeSlotSetting p2)
 	{
-		base.Init(_1, _1);
+		base.Init(p1, p2);
 		m_animator = GetComponent<Animator>();
 		m_chrObj = gameObject.GetOrAddComponent<NormalSceneActor>();
 		m_chrObj.Initialize(CharId, GameStaticVar.playerContext.GetWeaponGrade(CharId), m_skinId);
@@ -55,12 +55,12 @@ public class HomeCharActor : HomeSceneActorBase, IPointerClickHandler, IEventSys
 		if (actionList.Count > 0 && m_animator != null)
 		{
 			int index = new System.Random().Next(actionList.Count);
-			string text = actionList.get_Item(index);
-			PlayAnimation(text);
+			string p = actionList.get_Item(index);
+			PlayAnimation(p);
 		}
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		PointClick();
 	}
@@ -72,7 +72,7 @@ public class HomeCharActor : HomeSceneActorBase, IPointerClickHandler, IEventSys
 			m_curPlayActionTime = PlayAnimation(GetRandomAnimation());
 			Debug.Log("OnPointerClick , t is " + m_curPlayActionTime);
 			m_isPlayInteractAnimation = true;
-			Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_CharClick, CharId);
+			Singleton<EventManager>.Instance._0024BOb(EventID.HomeBuilding_CharClick, CharId);
 		}
 	}
 
@@ -102,7 +102,7 @@ public class HomeCharActor : HomeSceneActorBase, IPointerClickHandler, IEventSys
 	protected override void OnUnIt()
 	{
 		HomeCustomizeSlotSetting.mIsInUse = false;
-		HomeCustomizeSlotSetting.EnableCollider(_1: true);
+		HomeCustomizeSlotSetting.EnableCollider(p1: true);
 		m_chrObj.UnInitialize();
 		SceneActorUtility.DespawnTransform(m_chrObj.transform);
 		m_chrObj = null;

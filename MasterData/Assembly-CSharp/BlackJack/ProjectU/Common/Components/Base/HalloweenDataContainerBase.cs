@@ -6,30 +6,30 @@ public class HalloweenDataContainerBase : IHalloweenDataContainerBase
 {
 	protected HalloweenDataSectionBase m_dsBase;
 
-	public void _0024XaE(HalloweenDataSectionBase _1)
+	public void _0024MBE(HalloweenDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public HashSet<int> _0024yaE()
+	public HashSet<int> _0024nBE()
 	{
 		return m_dsBase.CompletedLevelIds;
 	}
 
-	public void _0024YaE(int _1)
+	public void _0024NBE(int p1)
 	{
-		m_dsBase.CompletedLevelIds.Add(_1);
-		m_dsBase._0024uGd();
+		m_dsBase.CompletedLevelIds.Add(p1);
+		m_dsBase._0024wHd();
 	}
 
-	public HashSet<int> _0024zaE()
+	public HashSet<int> _0024oBE()
 	{
 		return m_dsBase.RewardReceivedGroupIds;
 	}
 
-	public void _0024ZaE(int _1)
+	public void _0024OBE(int p1)
 	{
-		m_dsBase.RewardReceivedGroupIds.Add(_1);
-		m_dsBase._0024uGd();
+		m_dsBase.RewardReceivedGroupIds.Add(p1);
+		m_dsBase._0024wHd();
 	}
 }

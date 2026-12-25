@@ -22,16 +22,12 @@ public class ReinforceDragUICtrl : UIControllerBase
 		ReinforceItem = new PlayerTeamBattleFormationInfo.ReInforceItem();
 	}
 
-	public void UpdateInfo(PlayerTeamBattleFormationInfo.ReInforceItem _1)
+	public void UpdateInfo(PlayerTeamBattleFormationInfo.ReInforceItem p1)
 	{
-		ReinforceItem.m_charId = _1.m_charId;
-		ReinforceItem.m_skinId = _1.m_skinId;
-		ReinforceItem.m_skillId = _1.m_skillId;
-		ReinforceItem.m_star = _1.m_star;
-		Image headIcon = m_headIcon;
-		Image headBgIcon = m_headBgIcon;
-		int charId = _1.m_charId;
-		int skinId = _1.m_skinId;
-		UIUtility.SetSmallHeadIcon(headIcon, headBgIcon, charId, _1: true, _1.m_star, skinId);
+		ReinforceItem.m_charId = p1.m_charId;
+		ReinforceItem.m_skinId = p1.m_skinId;
+		ReinforceItem.m_skillId = p1.m_skillId;
+		ReinforceItem.m_star = p1.m_star;
+		UIUtility.SetSmallHeadIcon(m_headIcon, m_headBgIcon, p1.m_charId, p4: true, p6: p1.m_skinId, p5: p1.m_star);
 	}
 }

@@ -7,19 +7,19 @@ namespace BlackJack.ProjectU.Common;
 public class MountainSeasonStatisticsInfo
 {
 	[CompilerGenerated]
-	private int _0024lKA;
+	private int _0024elA;
 
 	[CompilerGenerated]
-	private int _0024LKA;
+	private int _0024ElA;
 
 	[CompilerGenerated]
-	private int _0024mKA;
+	private int _0024flA;
 
 	[CompilerGenerated]
-	private int _0024MKA;
+	private int _0024FlA;
 
 	[CompilerGenerated]
-	private int _0024nKA;
+	private int _0024glA;
 
 	public List<BagItem> GotRewards = new List<BagItem>();
 
@@ -32,12 +32,12 @@ public class MountainSeasonStatisticsInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lKA;
+			return _0024elA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lKA = value;
+			_0024elA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class MountainSeasonStatisticsInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LKA;
+			return _0024ElA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LKA = value;
+			_0024ElA = value;
 		}
 	}
 
@@ -60,12 +60,12 @@ public class MountainSeasonStatisticsInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mKA;
+			return _0024flA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mKA = value;
+			_0024flA = value;
 		}
 	}
 
@@ -74,12 +74,12 @@ public class MountainSeasonStatisticsInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MKA;
+			return _0024FlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MKA = value;
+			_0024FlA = value;
 		}
 	}
 
@@ -88,12 +88,12 @@ public class MountainSeasonStatisticsInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nKA;
+			return _0024glA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nKA = value;
+			_0024glA = value;
 		}
 	}
 }

@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleController
 {
-	bool _0024QDC(ControllerId _1);
+	bool _0024LEC(ControllerId p1);
 
-	void _0024rDC(ControllerId _1, bool _1);
+	void _0024mEC(ControllerId p1, bool p2);
 }

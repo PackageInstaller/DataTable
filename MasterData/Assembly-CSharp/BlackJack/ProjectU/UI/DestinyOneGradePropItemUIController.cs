@@ -27,32 +27,32 @@ public class DestinyOneGradePropItemUIController : UIControllerBase
 	[AutoBind("./Item2/TextNum", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_nextItemTextNum;
 
-	public void ShowProperty(ConfigDataPropertiesInfo _1, int _1, int _1, string _1, string _1)
+	public void ShowProperty(ConfigDataPropertiesInfo p1, int p2, int p3, string p4, string p5)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		string text = ((_1 != null) ? _1 : ConfigDataUtils._0024MGb(_1.NameStrKey));
+		gameObject.SetActiveSafely(p2: true);
+		string text = ((p5 != null) ? p5 : ConfigDataUtils._0024Shb(p1.NameStrKey));
 		string text2;
-		if (_1 != null)
+		if (p4 != null)
 		{
-			text2 = _1;
+			text2 = p4;
 		}
 		else
 		{
-			text2 = ((_1 > 0) ? ConfigDataUtils._0024MGb(_1.NameStrKey) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotUnlocked));
+			text2 = ((p2 > 0) ? ConfigDataUtils._0024Shb(p1.NameStrKey) : ConfigDataUtils._0024thb(StringTableId.StringTableId_NotUnlocked));
 		}
 		m_curItemText.text = text2;
 		m_nextItemText.text = text;
-		m_curItemTextNum.SetActiveSafely(_1: false);
-		m_nextItemTextNum.SetActiveSafely(_1: false);
-		if (_1 != null)
+		m_curItemTextNum.SetActiveSafely(p2: false);
+		m_nextItemTextNum.SetActiveSafely(p2: false);
+		if (p1 != null)
 		{
-			m_curItemTextNum.text = "+" + CharacterUtil.GetPropertyValueById(_1.ID, _1);
-			m_nextItemTextNum.text = "+" + CharacterUtil.GetPropertyValueById(_1.ID, _1);
-			if (_1 > 0)
+			m_curItemTextNum.text = "+" + CharacterUtil.GetPropertyValueById(p1.ID, p2);
+			m_nextItemTextNum.text = "+" + CharacterUtil.GetPropertyValueById(p1.ID, p3);
+			if (p2 > 0)
 			{
-				m_curItemTextNum.SetActiveSafely(_1: true);
+				m_curItemTextNum.SetActiveSafely(p2: true);
 			}
-			m_nextItemTextNum.SetActiveSafely(_1: true);
+			m_nextItemTextNum.SetActiveSafely(p2: true);
 		}
 	}
 }

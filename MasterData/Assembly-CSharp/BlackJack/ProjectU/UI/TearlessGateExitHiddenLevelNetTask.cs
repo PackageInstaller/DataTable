@@ -8,9 +8,9 @@ public sealed class TearlessGateExitHiddenLevelNetTask : NetWorkTaskBase
 {
 	public Grid2D m_pos;
 
-	public TearlessGateExitHiddenLevelNetTask(Grid2D _1)
+	public TearlessGateExitHiddenLevelNetTask(Grid2D p1)
 	{
-		m_pos = _1;
+		m_pos = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -37,10 +37,10 @@ public sealed class TearlessGateExitHiddenLevelNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendTearlessGateExitHiddenLevelReq(m_pos);
 	}
 
-	private void OnTearlessGateEnterHiddenLevelAck(int _1, Grid2D _1)
+	private void OnTearlessGateEnterHiddenLevelAck(int p1, Grid2D p2)
 	{
-		Result = _1;
-		m_pos = _1;
+		Result = p1;
+		m_pos = p2;
 		OnTransactionComplete();
 	}
 }

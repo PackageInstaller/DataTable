@@ -40,11 +40,11 @@ public class XuanYuanSwordTower3DController : UIControllerBase
 		}
 	}
 
-	public void SetPosition(Vector3 _1)
+	public void SetPosition(Vector3 p1)
 	{
 		if (!(null == m_3dHero))
 		{
-			m_3dHero.transform.position = _1;
+			m_3dHero.transform.position = p1;
 		}
 	}
 

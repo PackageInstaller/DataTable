@@ -24,9 +24,9 @@ public class ProtectEndProcessClip : ActionProcessClip
 		protecter.SetHorizontalMotionRootRatio(0f);
 		protecter.SetVerticalMotionRootRatio(0f);
 		protecter.PlayDummyAnimation(ConstDefine.m_guardClipName);
-		DOTween.To(() => protecter.transform.position, (Vector3 position) =>
+		DOTween.To(() => protecter.transform.position, (Vector3 p1) =>
 		{
-			protecter.transform.position = position;
+			protecter.transform.position = p1;
 		}, posFollowGrid2D, BattlePipelineTimeSetting.Instance.m_protectOutTime).OnUpdate(() =>
 		{
 			protecter.AdjustActorPhysicsHeight();

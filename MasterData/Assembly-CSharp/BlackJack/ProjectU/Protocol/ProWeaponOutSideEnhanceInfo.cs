@@ -63,13 +63,13 @@ public sealed class ProWeaponOutSideEnhanceInfo : IMessage<ProWeaponOutSideEnhan
 	}
 
 	[DebuggerNonUserCode]
-	public ProWeaponOutSideEnhanceInfo(ProWeaponOutSideEnhanceInfo _1)
+	public ProWeaponOutSideEnhanceInfo(ProWeaponOutSideEnhanceInfo p1)
 		: this()
 	{
-		Source_ = _1.Source_;
-		SourceExtInfo_ = _1.SourceExtInfo_.Clone();
-		BufIds_ = _1.BufIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Source_ = p1.Source_;
+		SourceExtInfo_ = p1.SourceExtInfo_.Clone();
+		BufIds_ = p1.BufIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ProWeaponOutSideEnhanceInfo : IMessage<ProWeaponOutSideEnhan
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProWeaponOutSideEnhanceInfo);
+		return Equals(p1 as ProWeaponOutSideEnhanceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProWeaponOutSideEnhanceInfo _1)
+	public bool Equals(ProWeaponOutSideEnhanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Source != _1.Source)
+		if (Source != p1.Source)
 		{
 			return false;
 		}
-		if (!SourceExtInfo_.Equals(_1.SourceExtInfo_))
+		if (!SourceExtInfo_.Equals(p1.SourceExtInfo_))
 		{
 			return false;
 		}
-		if (!BufIds_.Equals(_1.BufIds_))
+		if (!BufIds_.Equals(p1.BufIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ProWeaponOutSideEnhanceInfo : IMessage<ProWeaponOutSideEnhan
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Source != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Source);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Source);
 		}
-		SourceExtInfo_.WriteTo(_1, _repeated_SourceExtInfo_codec);
-		BufIds_.WriteTo(_1, _repeated_BufIds_codec);
+		SourceExtInfo_.WriteTo(p1, _repeated_SourceExtInfo_codec);
+		BufIds_.WriteTo(p1, _repeated_BufIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,40 +167,40 @@ public sealed class ProWeaponOutSideEnhanceInfo : IMessage<ProWeaponOutSideEnhan
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProWeaponOutSideEnhanceInfo _1)
+	public void MergeFrom(ProWeaponOutSideEnhanceInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Source != 0)
+			if (p1.Source != 0)
 			{
-				Source = _1.Source;
+				Source = p1.Source;
 			}
-			SourceExtInfo_.Add(_1.SourceExtInfo_);
-			BufIds_.Add(_1.BufIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			SourceExtInfo_.Add(p1.SourceExtInfo_);
+			BufIds_.Add(p1.BufIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Source = _1.ReadInt32();
+				Source = p1.ReadInt32();
 				break;
 			case 18u:
-				SourceExtInfo_.AddEntriesFrom(_1, _repeated_SourceExtInfo_codec);
+				SourceExtInfo_.AddEntriesFrom(p1, _repeated_SourceExtInfo_codec);
 				break;
 			case 24u:
 			case 26u:
-				BufIds_.AddEntriesFrom(_1, _repeated_BufIds_codec);
+				BufIds_.AddEntriesFrom(p1, _repeated_BufIds_codec);
 				break;
 			}
 		}

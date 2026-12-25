@@ -22,12 +22,12 @@ public sealed class BattleLogManager
 	{
 	}
 
-	public void Init(string _1)
+	public void Init(string p1)
 	{
-		m_savePath = _1;
+		m_savePath = p1;
 	}
 
-	public void NewLog(string _1, int _1, int _1)
+	public void NewLog(string p1, int p2, int p3)
 	{
 		if (_logStreamWriter != null)
 		{
@@ -35,7 +35,7 @@ public sealed class BattleLogManager
 			_logStreamWriter.Dispose();
 		}
 		DateTime now = DateTime.Now;
-		m_blBinSamePart = string.Format("{0}_{1}({2})_{3}", _1, _1, _1, now.ToString("yyyyMMdd_HHmmss"));
+		m_blBinSamePart = string.Format("{0}_{1}({2})_{3}", p1, p2, p3, now.ToString("yyyyMMdd_HHmmss"));
 		m_saveFullPath = m_savePath + m_blBinSamePart + ".bl";
 		_logStreamWriter = new StreamWriter(GetSaveFullPath());
 	}
@@ -69,12 +69,12 @@ public sealed class BattleLogManager
 		}
 	}
 
-	public void WriteLog(string _1)
+	public void WriteLog(string p1)
 	{
-		m_logOptQueue.Enqueue(_1);
+		m_logOptQueue.Enqueue(p1);
 	}
 
-	public bool TryGetNearestLogPath(out string _1, out string _1)
+	public bool TryGetNearestLogPath(out string p1, out string p2)
 	{
 		DirectoryInfo directoryInfo = new DirectoryInfo(m_savePath);
 		FileSystemInfo fileSystemInfo = null;
@@ -93,12 +93,12 @@ public sealed class BattleLogManager
 		}
 		if (fileSystemInfo != null)
 		{
-			_1 = fileSystemInfo.Name;
-			_1 = fileSystemInfo.FullName;
+			p1 = fileSystemInfo.Name;
+			p2 = fileSystemInfo.FullName;
 			return true;
 		}
-		_1 = string.Empty;
-		_1 = string.Empty;
+		p1 = string.Empty;
+		p2 = string.Empty;
 		return false;
 	}
 
@@ -114,7 +114,7 @@ public sealed class BattleLogManager
 				list.Add(fileSystemInfo);
 			}
 		}
-		list.Sort((FileSystemInfo fileSystemInfo3, FileSystemInfo fileSystemInfo4) => (!(fileSystemInfo3.LastWriteTime > fileSystemInfo4.LastWriteTime)) ? 1 : (-1));
+		list.Sort((FileSystemInfo p1, FileSystemInfo p2) => (!(p1.LastWriteTime > p2.LastWriteTime)) ? 1 : (-1));
 		int num = 100;
 		int num2 = 10;
 		DateTime dateTime = DateTime.Now.AddDays(-num2);

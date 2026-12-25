@@ -36,29 +36,29 @@ public class ConfigDataLoadInfo
 
 	public int LoadedAssetNum => m_loadedAssetNum;
 
-	public void Init(string _1, FieldInfo _1, FieldInfo _1)
+	public void Init(string p1, FieldInfo p2, FieldInfo p3)
 	{
-		m_configName = _1;
-		m_deserializerFieldInfo = _1;
-		m_dataFieldInfo = _1;
+		m_configName = p1;
+		m_deserializerFieldInfo = p2;
+		m_dataFieldInfo = p3;
 		if (m_deserializerFieldInfo == null || m_dataFieldInfo == null)
 		{
 			Debug.Log($"[GmConfigData] {m_configName} config is error");
 		}
 	}
 
-	public void UpdateData(List<ClientConfigDataLoaderBase.LazyLoadConfigAssetInfo> _1)
+	public void UpdateData(List<ClientConfigDataLoaderBase.LazyLoadConfigAssetInfo> p1)
 	{
 		object value = m_deserializerFieldInfo.GetValue(ConfigDataLoader.Instance);
 		m_allLoadedConfigNum = GetDictionaryCount(value);
 		object value2 = m_dataFieldInfo.GetValue(ConfigDataLoader.Instance);
 		m_usedConfigNum = GetDictionaryCount(value2);
 		m_allLoadedConfigNum = Math.Max(m_allLoadedConfigNum, m_usedConfigNum);
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_allAssetNum = _1.Count;
+			m_allAssetNum = p1.Count;
 			m_loadedAssetNum = 0;
-			foreach (ClientConfigDataLoaderBase.LazyLoadConfigAssetInfo item in _1)
+			foreach (ClientConfigDataLoaderBase.LazyLoadConfigAssetInfo item in p1)
 			{
 				if (item.m_state == ClientConfigDataLoaderBase.LazyLoadConfigAsssetState.Loaded)
 				{
@@ -77,34 +77,34 @@ public class ConfigDataLoadInfo
 		}
 	}
 
-	private int GetDictionaryCount(object _1)
+	private int GetDictionaryCount(object p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 0;
 		}
-		PropertyInfo property = _1.GetType().GetProperty("Count");
+		PropertyInfo property = p1.GetType().GetProperty("Count");
 		if (property == null)
 		{
 			Debug.Log("[GmConfigData] dictionary PropertyInfo Count is not exist");
 			return 0;
 		}
-		return (int)property.GetValue(_1, null);
+		return (int)property.GetValue(p1, null);
 	}
 
-	private int GetUsedCntInDeserializerDict(object _1)
+	private int GetUsedCntInDeserializerDict(object p1)
 	{
-		if (_1 == null || m_allLoadedConfigNum == 0)
+		if (p1 == null || m_allLoadedConfigNum == 0)
 		{
 			return 0;
 		}
-		FieldInfo field = _1.GetType().GetField("entries", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
+		FieldInfo field = p1.GetType().GetField("entries", BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
 		if (field == null)
 		{
 			Debug.LogError("[GmConfigData] valueSlots FieldInfo is not exist");
 			return 0;
 		}
-		object value = field.GetValue(_1);
+		object value = field.GetValue(p1);
 		MethodInfo method = value.GetType().GetMethod("Get", BindingFlags.Instance | BindingFlags.Public);
 		if (method == null)
 		{
@@ -114,24 +114,24 @@ public class ConfigDataLoadInfo
 		int num = 0;
 		for (int i = 0; i < m_allLoadedConfigNum; i++)
 		{
-			object obj = method.Invoke(value, new object[1] { i });
-			num += ((GetValueFromDeserializeObj(obj) != null) ? 1 : 0);
+			object p2 = method.Invoke(value, new object[1] { i });
+			num += ((GetValueFromDeserializeObj(p2) != null) ? 1 : 0);
 		}
 		return num;
 	}
 
-	private object GetValueFromDeserializeObj(object _1)
+	private object GetValueFromDeserializeObj(object p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		FieldInfo field = _1.GetType().GetField("value", BindingFlags.Instance | BindingFlags.Public);
+		FieldInfo field = p1.GetType().GetField("value", BindingFlags.Instance | BindingFlags.Public);
 		if (field == null)
 		{
 			return null;
 		}
-		object value = field.GetValue(_1);
+		object value = field.GetValue(p1);
 		if (value == null)
 		{
 			return null;
@@ -145,13 +145,13 @@ public class ConfigDataLoadInfo
 		return field2.GetValue(value);
 	}
 
-	public void FromSaveData(ConfigDataLoadSaveData _1)
+	public void FromSaveData(ConfigDataLoadSaveData p1)
 	{
-		m_configName = _1.ConfigName;
-		m_allConfigNum = _1.AllConfigNum;
-		m_allLoadedConfigNum = _1.AllLoadedConfigNum;
-		m_usedConfigNum = _1.UsedConfigNum;
-		m_allAssetNum = _1.AllAssetNum;
-		m_loadedAssetNum = _1.LoadedAssetNum;
+		m_configName = p1.ConfigName;
+		m_allConfigNum = p1.AllConfigNum;
+		m_allLoadedConfigNum = p1.AllLoadedConfigNum;
+		m_usedConfigNum = p1.UsedConfigNum;
+		m_allAssetNum = p1.AllAssetNum;
+		m_loadedAssetNum = p1.LoadedAssetNum;
 	}
 }

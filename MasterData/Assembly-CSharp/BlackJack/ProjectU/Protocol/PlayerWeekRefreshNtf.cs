@@ -44,11 +44,11 @@ public sealed class PlayerWeekRefreshNtf : IMessage<PlayerWeekRefreshNtf>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public PlayerWeekRefreshNtf(PlayerWeekRefreshNtf _1)
+	public PlayerWeekRefreshNtf(PlayerWeekRefreshNtf p1)
 		: this()
 	{
-		ServerTime_ = _1.ServerTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ServerTime_ = p1.ServerTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class PlayerWeekRefreshNtf : IMessage<PlayerWeekRefreshNtf>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PlayerWeekRefreshNtf);
+		return Equals(p1 as PlayerWeekRefreshNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PlayerWeekRefreshNtf _1)
+	public bool Equals(PlayerWeekRefreshNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ServerTime != _1.ServerTime)
+		if (ServerTime != p1.ServerTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class PlayerWeekRefreshNtf : IMessage<PlayerWeekRefreshNtf>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ServerTime != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt64(ServerTime);
+			p1.WriteRawTag(8);
+			p1.WriteInt64(ServerTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class PlayerWeekRefreshNtf : IMessage<PlayerWeekRefreshNtf>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PlayerWeekRefreshNtf _1)
+	public void MergeFrom(PlayerWeekRefreshNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ServerTime != 0L)
+			if (p1.ServerTime != 0L)
 			{
-				ServerTime = _1.ServerTime;
+				ServerTime = p1.ServerTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				ServerTime = _1.ReadInt64();
+				ServerTime = p1.ReadInt64();
 			}
 		}
 	}

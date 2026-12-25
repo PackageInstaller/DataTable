@@ -78,13 +78,13 @@ public sealed class ProJiuruCompanionEnterInfo : IMessage<ProJiuruCompanionEnter
 	}
 
 	[DebuggerNonUserCode]
-	public ProJiuruCompanionEnterInfo(ProJiuruCompanionEnterInfo _1)
+	public ProJiuruCompanionEnterInfo(ProJiuruCompanionEnterInfo p1)
 		: this()
 	{
-		EnterType_ = _1.EnterType_;
-		Grade_ = _1.Grade_;
-		DifficultyLevel_ = _1.DifficultyLevel_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EnterType_ = p1.EnterType_;
+		Grade_ = p1.Grade_;
+		DifficultyLevel_ = p1.DifficultyLevel_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProJiuruCompanionEnterInfo : IMessage<ProJiuruCompanionEnter
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProJiuruCompanionEnterInfo);
+		return Equals(p1 as ProJiuruCompanionEnterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProJiuruCompanionEnterInfo _1)
+	public bool Equals(ProJiuruCompanionEnterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EnterType != _1.EnterType)
+		if (EnterType != p1.EnterType)
 		{
 			return false;
 		}
-		if (Grade != _1.Grade)
+		if (Grade != p1.Grade)
 		{
 			return false;
 		}
-		if (DifficultyLevel != _1.DifficultyLevel)
+		if (DifficultyLevel != p1.DifficultyLevel)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProJiuruCompanionEnterInfo : IMessage<ProJiuruCompanionEnter
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EnterType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EnterType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EnterType);
 		}
 		if (Grade != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Grade);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Grade);
 		}
 		if (DifficultyLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(DifficultyLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(DifficultyLevel);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProJiuruCompanionEnterInfo : IMessage<ProJiuruCompanionEnter
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProJiuruCompanionEnterInfo _1)
+	public void MergeFrom(ProJiuruCompanionEnterInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EnterType != 0)
+			if (p1.EnterType != 0)
 			{
-				EnterType = _1.EnterType;
+				EnterType = p1.EnterType;
 			}
-			if (_1.Grade != 0)
+			if (p1.Grade != 0)
 			{
-				Grade = _1.Grade;
+				Grade = p1.Grade;
 			}
-			if (_1.DifficultyLevel != 0)
+			if (p1.DifficultyLevel != 0)
 			{
-				DifficultyLevel = _1.DifficultyLevel;
+				DifficultyLevel = p1.DifficultyLevel;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EnterType = _1.ReadInt32();
+				EnterType = p1.ReadInt32();
 				break;
 			case 16u:
-				Grade = _1.ReadInt32();
+				Grade = p1.ReadInt32();
 				break;
 			case 24u:
-				DifficultyLevel = _1.ReadInt32();
+				DifficultyLevel = p1.ReadInt32();
 				break;
 			}
 		}

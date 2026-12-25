@@ -15,15 +15,15 @@ public class WorldMapStepActionDialogAfter : WorldMapStepActionBase
 
 	protected override void OnStart()
 	{
-		DialogUITask.StartDialogUITask(GetClassParam<ConfigDataDialogueInfo>("DialogInfo").ID, DialogCallType.Normal, DialogEnd, true);
+		DialogUITask.StartDialogUITask(GetClassParam<ConfigDataDialogueInfo>("DialogInfo").ID, DialogCallType.Normal, DialogEnd, p4: true);
 		if (CanShowMaze())
 		{
-			WorldMapUITask.Instance.ShowOrHideMazeUI(_1: false);
+			WorldMapUITask.Instance.ShowOrHideMazeUI(p1: false);
 		}
-		Singleton<EventManager>.Instance._0024vNb(EventID.WorldMapStepDialogAfterStart);
+		Singleton<EventManager>.Instance._0024bOb(EventID.WorldMapStepDialogAfterStart);
 	}
 
-	protected void DialogEnd(int _1)
+	protected void DialogEnd(int p1)
 	{
 		if (HappeningManager.IsOncePerformanceEnable())
 		{
@@ -33,14 +33,14 @@ public class WorldMapStepActionDialogAfter : WorldMapStepActionBase
 		{
 			if (CanShowMaze())
 			{
-				WorldMapUITask.Instance.ShowOrHideMazeUI(_1: true);
+				WorldMapUITask.Instance.ShowOrHideMazeUI(p1: true);
 			}
 			if (WorldMapTask.IsActive && m_happeningManager.Happening.ActionBase.Count == 0 && WorldMapUITask.Instance != null && WorldMapUITask.Instance.State == Task.TaskState.Running)
 			{
 				CommonUtility.FireWorldMapEnterEnd();
 			}
 			m_happeningManager.NextHappeningStep();
-			Singleton<EventManager>.Instance._0024vNb(EventID.WorldMapStepDialogAfterEnd);
+			Singleton<EventManager>.Instance._0024bOb(EventID.WorldMapStepDialogAfterEnd);
 			End();
 		}
 	}

@@ -22,7 +22,7 @@ public class FlopGameTreasureHandbookSeriesData
 			{
 				return id.ToString();
 			}
-			return ConfigDataUtils._0024MGb(seriesCfg.NameStrKey);
+			return ConfigDataUtils._0024Shb(seriesCfg.NameStrKey);
 		}
 	}
 
@@ -34,7 +34,7 @@ public class FlopGameTreasureHandbookSeriesData
 			{
 				return string.Empty;
 			}
-			return ConfigDataUtils._0024MGb(seriesCfg.BackgroundStoryStrKey);
+			return ConfigDataUtils._0024Shb(seriesCfg.BackgroundStoryStrKey);
 		}
 	}
 

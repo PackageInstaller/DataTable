@@ -7,33 +7,33 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface ILBExpeditionBossBase
 {
-	int _0024SaC();
+	int _0024NbC();
 
-	int _0024taC();
+	int _0024obC();
 
-	bool _0024TaC();
+	bool _0024ObC();
 
-	int _0024uaC();
+	int _0024pbC();
 
-	int _0024UaC();
+	int _0024PbC();
 
-	DateTime _0024vaC();
+	DateTime _0024qbC();
 
-	DateTime _0024VaC();
+	DateTime _0024QbC();
 
-	DateTime _0024waC();
+	DateTime _0024rbC();
 
-	bool _0024WaC(DateTime _1);
+	bool _0024RbC(DateTime p1);
 
-	bool _0024xaC(string _1);
+	bool _0024sbC(string p1);
 
-	bool _0024XaC(string _1);
+	bool _0024SbC(string p1);
 
-	List<GuildExpeditionFightInfo> _0024yaC();
+	List<GuildExpeditionFightInfo> _0024tbC();
 
-	ConfigDataGuildExpeditionBossInfo _0024YaC();
+	ConfigDataGuildExpeditionBossInfo _0024TbC();
 
-	void _0024zaC(int _1, GuildExpeditionFightInfo _1 = null);
+	void _0024ubC(int p1, GuildExpeditionFightInfo p2 = null);
 
-	void _0024ZaC();
+	void _0024UbC();
 }

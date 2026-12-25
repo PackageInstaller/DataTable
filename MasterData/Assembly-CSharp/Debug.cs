@@ -15,129 +15,129 @@ public static class Debug
 	public static Thread m_mainThread;
 
 	[Conditional("UNITY_EDITOR")]
-	public static void DisableLogInEditor(bool _1)
+	public static void DisableLogInEditor(bool p1)
 	{
-		DisableLog(_1);
+		DisableLog(p1);
 	}
 
-	public static void DisableLog(bool _1)
+	public static void DisableLog(bool p1)
 	{
-		m_disableLog = _1;
+		m_disableLog = p1;
 	}
 
 	[Conditional("UNITY_EDITOR")]
-	public static void LogHotReload(string _1)
+	public static void LogHotReload(string p1)
 	{
-		Log("HotReload " + _1);
+		Log("HotReload " + p1);
 	}
 
-	public static void Log(string _1)
+	public static void Log(string p1)
 	{
-		if (!m_disableLog && !string.IsNullOrEmpty(_1) && m_mainThread != null && LogManager.Instance != null)
+		if (!m_disableLog && !string.IsNullOrEmpty(p1) && m_mainThread != null && LogManager.Instance != null)
 		{
-			LogManager.Instance.WriteFileLog(_1);
+			LogManager.Instance.WriteFileLog(p1);
 		}
 	}
 
-	public static void Log(params object[] _1)
+	public static void Log(params object[] p1)
 	{
 		if (!m_disableLog)
 		{
 			if (!s_enableOptimizeLogParams)
 			{
-				Log(ParamListToString(_1));
+				Log(ParamListToString(p1));
 			}
 			else if (LogManager.Instance != null)
 			{
-				LogManager.Instance.WriteFileLog(";\t", _1);
+				LogManager.Instance.WriteFileLog(";\t", p1);
 			}
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		if (!m_disableLog && !string.IsNullOrEmpty(_1) && m_mainThread != null && LogManager.Instance != null)
+		if (!m_disableLog && !string.IsNullOrEmpty(p1) && m_mainThread != null && LogManager.Instance != null)
 		{
-			LogManager.Instance.WriteFileLogWarning(_1);
+			LogManager.Instance.WriteFileLogWarning(p1);
 		}
 	}
 
-	public static void LogWarning(params object[] _1)
+	public static void LogWarning(params object[] p1)
 	{
-		LogWarning(ParamListToString(_1));
+		LogWarning(ParamListToString(p1));
 	}
 
-	public static void LogWarningFormat(string _1, params object[] _1)
+	public static void LogWarningFormat(string p1, params object[] p2)
 	{
-		LogWarning(string.Format(_1, _1));
+		LogWarning(string.Format(p1, p2));
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		if (m_disableLog || string.IsNullOrEmpty(_1))
+		if (m_disableLog || string.IsNullOrEmpty(p1))
 		{
 			return;
 		}
 		if (m_mainThread == null || LogManager.Instance == null)
 		{
-			UnityEngine.Debug.LogError(_1);
+			UnityEngine.Debug.LogError(p1);
 		}
 		else if (s_enableEngineLogErrorReceive)
 		{
 			if (LogManager.Instance.NeedEngineLog && Thread.CurrentThread == m_mainThread)
 			{
-				UnityEngine.Debug.LogError(_1);
+				UnityEngine.Debug.LogError(p1);
 			}
 			else
 			{
-				LogManager.Instance.WriteFileLogError(_1);
+				LogManager.Instance.WriteFileLogError(p1);
 			}
 		}
 		else
 		{
-			LogManager.Instance.WriteFileLogError(_1);
+			LogManager.Instance.WriteFileLogError(p1);
 		}
 	}
 
-	public static void LogError(params object[] _1)
+	public static void LogError(params object[] p1)
 	{
-		LogError(ParamListToString(_1));
+		LogError(ParamListToString(p1));
 	}
 
-	public static void LogErrorFormat(string _1, params object[] _1)
+	public static void LogErrorFormat(string p1, params object[] p2)
 	{
-		LogError(string.Format(_1, _1));
+		LogError(string.Format(p1, p2));
 	}
 
-	public static void Assert(bool _1, string _1)
+	public static void Assert(bool p1, string p2)
 	{
-		if (!_1 && (m_mainThread == null || Thread.CurrentThread == m_mainThread))
+		if (!p1 && (m_mainThread == null || Thread.CurrentThread == m_mainThread))
 		{
-			LogError(_1);
+			LogError(p2);
 		}
 	}
 
-	public static void Assert(bool _1, params object[] _1)
+	public static void Assert(bool p1, params object[] p2)
 	{
-		if (!_1 && (m_mainThread == null || Thread.CurrentThread == m_mainThread))
+		if (!p1 && (m_mainThread == null || Thread.CurrentThread == m_mainThread))
 		{
-			LogError(_1);
+			LogError(p2);
 		}
 	}
 
-	public static void WriteLine(string _1)
+	public static void WriteLine(string p1)
 	{
-		Log(_1);
+		Log(p1);
 	}
 
-	public static void WriteLine(params object[] _1)
+	public static void WriteLine(params object[] p1)
 	{
-		Log(_1);
+		Log(p1);
 	}
 
-	public static void SystemLogException(params object[] _1)
+	public static void SystemLogException(params object[] p1)
 	{
-		LogError(_1);
+		LogError(p1);
 	}
 
 	public static void Break()
@@ -148,26 +148,26 @@ public static class Debug
 		}
 	}
 
-	private static string ParamListToString(object[] _1)
+	private static string ParamListToString(object[] p1)
 	{
-		if (_1 == null || _1.Length == 0)
+		if (p1 == null || p1.Length == 0)
 		{
 			return "";
 		}
-		if (_1.Length == 1)
+		if (p1.Length == 1)
 		{
-			return _1[0].ToString();
+			return p1[0].ToString();
 		}
 		StringBuilder stringBuilder = new StringBuilder();
-		for (int i = 0; i < _1.Length; i++)
+		for (int i = 0; i < p1.Length; i++)
 		{
 			if (i != 0)
 			{
 				stringBuilder.Append(";\t");
 			}
-			if (_1[i] != null)
+			if (p1[i] != null)
 			{
-				stringBuilder.Append(_1[i]);
+				stringBuilder.Append(p1[i]);
 			}
 			else
 			{
@@ -177,67 +177,67 @@ public static class Debug
 		return stringBuilder.ToString();
 	}
 
-	public static void DrawLine(Vector3 _1, Vector3 _1, Color _1, float _1, bool _1)
+	public static void DrawLine(Vector3 p1, Vector3 p2, Color p3, float p4, bool p5)
 	{
 		if (m_mainThread == null || Thread.CurrentThread == m_mainThread)
 		{
-			UnityEngine.Debug.DrawLine(_1, _1, _1, _1, _1);
+			UnityEngine.Debug.DrawLine(p1, p2, p3, p4, p5);
 		}
 	}
 
-	public static void DrawLine(Vector3 _1, Vector3 _1, Color _1, float _1)
+	public static void DrawLine(Vector3 p1, Vector3 p2, Color p3, float p4)
 	{
 		if (m_mainThread == null || Thread.CurrentThread == m_mainThread)
 		{
-			UnityEngine.Debug.DrawLine(_1, _1, _1, _1);
+			UnityEngine.Debug.DrawLine(p1, p2, p3, p4);
 		}
 	}
 
-	public static void DrawLine(Vector3 _1, Vector3 _1, Color _1)
+	public static void DrawLine(Vector3 p1, Vector3 p2, Color p3)
 	{
 		if (m_mainThread == null || Thread.CurrentThread == m_mainThread)
 		{
-			UnityEngine.Debug.DrawLine(_1, _1, _1);
+			UnityEngine.Debug.DrawLine(p1, p2, p3);
 		}
 	}
 
-	public static void DrawLine(Vector3 _1, Vector3 _1)
+	public static void DrawLine(Vector3 p1, Vector3 p2)
 	{
 		if (m_mainThread == null || Thread.CurrentThread == m_mainThread)
 		{
-			UnityEngine.Debug.DrawLine(_1, _1);
+			UnityEngine.Debug.DrawLine(p1, p2);
 		}
 	}
 
-	public static void DrawRay(Vector3 _1, Vector3 _1, Color _1, float _1, bool _1)
+	public static void DrawRay(Vector3 p1, Vector3 p2, Color p3, float p4, bool p5)
 	{
 		if (m_mainThread == null || Thread.CurrentThread == m_mainThread)
 		{
-			UnityEngine.Debug.DrawRay(_1, _1, _1, _1, _1);
+			UnityEngine.Debug.DrawRay(p1, p2, p3, p4, p5);
 		}
 	}
 
-	public static void DrawRay(Vector3 _1, Vector3 _1, Color _1)
+	public static void DrawRay(Vector3 p1, Vector3 p2, Color p3)
 	{
 		if (m_mainThread == null || Thread.CurrentThread == m_mainThread)
 		{
-			UnityEngine.Debug.DrawRay(_1, _1, _1);
+			UnityEngine.Debug.DrawRay(p1, p2, p3);
 		}
 	}
 
-	public static void DrawRay(Vector3 _1, Vector3 _1)
+	public static void DrawRay(Vector3 p1, Vector3 p2)
 	{
 		if (m_mainThread == null || Thread.CurrentThread == m_mainThread)
 		{
-			UnityEngine.Debug.DrawRay(_1, _1);
+			UnityEngine.Debug.DrawRay(p1, p2);
 		}
 	}
 
-	public static void DrawRay(Vector3 _1, Vector3 _1, Color _1, float _1)
+	public static void DrawRay(Vector3 p1, Vector3 p2, Color p3, float p4)
 	{
 		if (m_mainThread == null || Thread.CurrentThread == m_mainThread)
 		{
-			UnityEngine.Debug.DrawRay(_1, _1, _1);
+			UnityEngine.Debug.DrawRay(p1, p2, p3);
 		}
 	}
 }

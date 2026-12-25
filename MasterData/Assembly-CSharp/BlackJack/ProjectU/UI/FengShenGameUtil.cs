@@ -13,25 +13,25 @@ public static class FengShenGameUtil
 {
 	public const int DefaultFaBaoLevel = 1;
 
-	public static bool CanOpen(bool _1 = true)
+	public static bool CanOpen(bool p1 = true)
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_FengShen, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_FengShen, p1))
 		{
 			return false;
 		}
-		ConfigDataFengShenEntryInfo entryInfo = GetEntryInfo(_1);
+		ConfigDataFengShenEntryInfo entryInfo = GetEntryInfo(p1);
 		return entryInfo != null;
 	}
 
-	public static ConfigDataFengShenEntryInfo GetEntryInfo(bool _1 = false)
+	public static ConfigDataFengShenEntryInfo GetEntryInfo(bool p1 = false)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer == null)
 		{
 			return null;
 		}
-		ConfigDataFengShenEntryInfo configDataFengShenEntryInfo = gamePlayer._0024ItD();
-		if (configDataFengShenEntryInfo == null && _1)
+		ConfigDataFengShenEntryInfo configDataFengShenEntryInfo = gamePlayer._0024KuD();
+		if (configDataFengShenEntryInfo == null && p1)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 		}
@@ -40,7 +40,7 @@ public static class FengShenGameUtil
 
 	public static FengShenRoundInfo GetRoundInfo()
 	{
-		return GameStaticVar.gamePlayer?._0024jwd();
+		return GameStaticVar.gamePlayer?._0024lxd();
 	}
 
 	public static int GetServerTotalDay()
@@ -71,7 +71,7 @@ public static class FengShenGameUtil
 		return ((num > 0) ? ConfigDataLoader.Instance.GetConfigDataFengShenScheduleInfo(num) : null)?.IsBattleSchedule ?? false;
 	}
 
-	public static int GetBattleDayTimer(int _1 = 0)
+	public static int GetBattleDayTimer(int p1 = 0)
 	{
 		int count = ConfigDataLoader.Instance.GetAllConfigDataFengShenScheduleInfo().Count;
 		FengShenRoundInfo roundInfo = GetRoundInfo();
@@ -79,13 +79,13 @@ public static class FengShenGameUtil
 		{
 			return 0;
 		}
-		return count - Mathf.Max(roundInfo.Schedule % count, 0) - _1;
+		return count - Mathf.Max(roundInfo.Schedule % count, 0) - p1;
 	}
 
-	public static int GetClientLoop(int _1 = 0)
+	public static int GetClientLoop(int p1 = 0)
 	{
 		int count = ConfigDataLoader.Instance.GetAllConfigDataFengShenScheduleInfo().Count;
-		int num = Mathf.Max(GetServerTotalDay(), 0) + _1;
+		int num = Mathf.Max(GetServerTotalDay(), 0) + p1;
 		return num / count + ((num % count > 0) ? 1 : 0);
 	}
 
@@ -104,14 +104,14 @@ public static class FengShenGameUtil
 		return relationInfo.LoopBattleScenes.get_Item(roundInfo.Loop);
 	}
 
-	public static int GetChiefCompleteRound(int _1)
+	public static int GetChiefCompleteRound(int p1)
 	{
-		return GameStaticVar.gamePlayer?._0024kwd(_1) ?? 0;
+		return GameStaticVar.gamePlayer?._0024mxd(p1) ?? 0;
 	}
 
 	public static bool HaveRedMark()
 	{
-		if (!CanOpen(_1: false))
+		if (!CanOpen(p1: false))
 		{
 			return false;
 		}
@@ -140,7 +140,7 @@ public static class FengShenGameUtil
 
 	public static bool HaveMissionRedMark()
 	{
-		if (!CanOpen(_1: false))
+		if (!CanOpen(p1: false))
 		{
 			return false;
 		}
@@ -149,7 +149,7 @@ public static class FengShenGameUtil
 
 	public static bool HaveMapEventRedMark()
 	{
-		if (!CanOpen(_1: false))
+		if (!CanOpen(p1: false))
 		{
 			return false;
 		}
@@ -164,16 +164,16 @@ public static class FengShenGameUtil
 		return false;
 	}
 
-	public static int GetFirstUnFinishEventId(int _1 = int.MinValue)
+	public static int GetFirstUnFinishEventId(int p1 = int.MinValue)
 	{
-		if (!CanOpen(_1: false))
+		if (!CanOpen(p1: false))
 		{
 			return 0;
 		}
 		FengShenRoundInfo roundInfo = GetRoundInfo();
 		for (int i = 0; i < roundInfo.MapEvents.Count; i++)
 		{
-			if (!roundInfo.MapEvents.get_Item(i).IsFinished && (roundInfo.MapEvents.get_Item(i).Location == _1 || _1 == int.MinValue))
+			if (!roundInfo.MapEvents.get_Item(i).IsFinished && (roundInfo.MapEvents.get_Item(i).Location == p1 || p1 == int.MinValue))
 			{
 				return roundInfo.MapEvents.get_Item(i).Id;
 			}
@@ -183,7 +183,7 @@ public static class FengShenGameUtil
 
 	public static bool HaveMustHandleMapEvent()
 	{
-		if (!CanOpen(_1: false))
+		if (!CanOpen(p1: false))
 		{
 			return false;
 		}
@@ -200,7 +200,7 @@ public static class FengShenGameUtil
 
 	public static bool HaveLianBingRedMark()
 	{
-		if (!CanOpen(_1: false))
+		if (!CanOpen(p1: false))
 		{
 			return false;
 		}
@@ -213,7 +213,7 @@ public static class FengShenGameUtil
 
 	public static bool HaveJunXieRedMark()
 	{
-		if (!CanOpen(_1: false))
+		if (!CanOpen(p1: false))
 		{
 			return false;
 		}
@@ -227,7 +227,7 @@ public static class FengShenGameUtil
 		for (int i = 0; i < configDataFengShenRoundInfo.InitTrainingInstructions.Count; i++)
 		{
 			int num = ((roundInfo.TrainingInfo.InstructionInfos.Count > i) ? roundInfo.TrainingInfo.InstructionInfos.get_Item(i).Id : 0);
-			if (num != 0 && gamePlayer._0024FTD(num, out var _))
+			if (num != 0 && gamePlayer._0024HUD(num, out var _))
 			{
 				return true;
 			}
@@ -237,7 +237,7 @@ public static class FengShenGameUtil
 
 	public static bool HavePracticeRedMark()
 	{
-		if (!CanOpen(_1: false))
+		if (!CanOpen(p1: false))
 		{
 			return false;
 		}
@@ -247,11 +247,11 @@ public static class FengShenGameUtil
 			return false;
 		}
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		int ;
+		int p;
 		for (int i = 0; i < practiceTree.Line1Nodes.Count; i++)
 		{
 			int nodeId = practiceTree.Line1Nodes.get_Item(i).NodeId;
-			if (gamePlayer._0024LtD(nodeId, out ))
+			if (gamePlayer._0024NuD(nodeId, out p))
 			{
 				return true;
 			}
@@ -259,7 +259,7 @@ public static class FengShenGameUtil
 		for (int j = 0; j < practiceTree.Line2Nodes.Count; j++)
 		{
 			int nodeId2 = practiceTree.Line2Nodes.get_Item(j).NodeId;
-			if (gamePlayer._0024LtD(nodeId2, out ))
+			if (gamePlayer._0024NuD(nodeId2, out p))
 			{
 				return true;
 			}
@@ -267,7 +267,7 @@ public static class FengShenGameUtil
 		for (int k = 0; k < practiceTree.Line3Nodes.Count; k++)
 		{
 			int nodeId3 = practiceTree.Line3Nodes.get_Item(k).NodeId;
-			if (gamePlayer._0024LtD(nodeId3, out ))
+			if (gamePlayer._0024NuD(nodeId3, out p))
 			{
 				return true;
 			}
@@ -275,7 +275,7 @@ public static class FengShenGameUtil
 		for (int l = 0; l < practiceTree.Line4Nodes.Count; l++)
 		{
 			int nodeId4 = practiceTree.Line4Nodes.get_Item(l).NodeId;
-			if (gamePlayer._0024LtD(nodeId4, out ))
+			if (gamePlayer._0024NuD(nodeId4, out p))
 			{
 				return true;
 			}
@@ -283,7 +283,7 @@ public static class FengShenGameUtil
 		for (int m = 0; m < practiceTree.Line12Nodes.Count; m++)
 		{
 			int nodeId5 = practiceTree.Line12Nodes.get_Item(m).NodeId;
-			if (gamePlayer._0024LtD(nodeId5, out ))
+			if (gamePlayer._0024NuD(nodeId5, out p))
 			{
 				return true;
 			}
@@ -291,7 +291,7 @@ public static class FengShenGameUtil
 		for (int n = 0; n < practiceTree.Line34Nodes.Count; n++)
 		{
 			int nodeId6 = practiceTree.Line34Nodes.get_Item(n).NodeId;
-			if (gamePlayer._0024LtD(nodeId6, out ))
+			if (gamePlayer._0024NuD(nodeId6, out p))
 			{
 				return true;
 			}
@@ -299,7 +299,7 @@ public static class FengShenGameUtil
 		for (int num = 0; num < practiceTree.Line1234Nodes.Count; num++)
 		{
 			int nodeId7 = practiceTree.Line1234Nodes.get_Item(num).NodeId;
-			if (gamePlayer._0024LtD(nodeId7, out ))
+			if (gamePlayer._0024NuD(nodeId7, out p))
 			{
 				return true;
 			}
@@ -309,7 +309,7 @@ public static class FengShenGameUtil
 
 	public static ConfigDataFengShenPracticeTree GetPracticeTree()
 	{
-		if (!CanOpen(_1: false))
+		if (!CanOpen(p1: false))
 		{
 			return null;
 		}
@@ -326,17 +326,17 @@ public static class FengShenGameUtil
 
 	public static void ClearLocalData()
 	{
-		CheckLocalData(_1: true);
+		CheckLocalData(p1: true);
 	}
 
-	public static void UpdateLocalTargetPracticeNodeId(int _1)
+	public static void UpdateLocalTargetPracticeNodeId(int p1)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		if (gamePlayer != null)
 		{
 			CheckLocalData();
-			gamePlayer._0024zzd(GameFunctionType.GameFunctionType_FengShen, 2003);
-			gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_FengShen, 2003, _1);
+			gamePlayer._0024bAD(GameFunctionType.GameFunctionType_FengShen, 2003);
+			gamePlayer._0024AAD(GameFunctionType.GameFunctionType_FengShen, 2003, p1);
 		}
 	}
 
@@ -348,11 +348,11 @@ public static class FengShenGameUtil
 			return 0;
 		}
 		CheckLocalData();
-		if (!gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_FengShen, 2003, out var ))
+		if (!gamePlayer._0024BAD(GameFunctionType.GameFunctionType_FengShen, 2003, out var p))
 		{
 			return 0;
 		}
-		return ;
+		return p;
 	}
 
 	public static ConfigDataFengShenAssistListInfo GetAssistListConfig()
@@ -369,11 +369,11 @@ public static class FengShenGameUtil
 			Debug.LogError("FengShenSelectAssist error: loop:" + roundInfo.Loop);
 			return null;
 		}
-		int num = configDataFengShenRoundChiefRelationInfo.LoopAssistList.get_Item(roundInfo.Loop);
-		ConfigDataFengShenAssistListInfo configDataFengShenAssistListInfo = ConfigDataLoader.Instance.GetConfigDataFengShenAssistListInfo(num);
+		int p = configDataFengShenRoundChiefRelationInfo.LoopAssistList.get_Item(roundInfo.Loop);
+		ConfigDataFengShenAssistListInfo configDataFengShenAssistListInfo = ConfigDataLoader.Instance.GetConfigDataFengShenAssistListInfo(p);
 		if (configDataFengShenAssistListInfo == null)
 		{
-			Debug.Log("FengShenSelectAssist : null AssistListInfo:" + num);
+			Debug.Log("FengShenSelectAssist : null AssistListInfo:" + p);
 			return null;
 		}
 		return configDataFengShenAssistListInfo;
@@ -395,7 +395,7 @@ public static class FengShenGameUtil
 		return configDataFengShenRoundInfo.ID;
 	}
 
-	public static IStaticActor GetPreviewStaticActor(int _1)
+	public static IStaticActor GetPreviewStaticActor(int p1)
 	{
 		int endRoundId = GetEndRoundId();
 		if (ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(endRoundId) == null)
@@ -403,32 +403,32 @@ public static class FengShenGameUtil
 			return null;
 		}
 		int maxLevel = ConfigDataFengShenLevelInfo.GetMaxLevel();
-		return GameStaticVar.gamePlayer._0024Jwd(_1, endRoundId, maxLevel);
+		return GameStaticVar.gamePlayer._0024Lxd(p1, endRoundId, maxLevel);
 	}
 
-	public static bool IsSkillUnlock(int _1, int _1)
+	public static bool IsSkillUnlock(int p1, int p2)
 	{
 		FengShenRoundInfo roundInfo = GetRoundInfo();
 		if (roundInfo == null)
 		{
 			return true;
 		}
-		int skillUnlockLevel = GetSkillUnlockLevel(_1, _1);
+		int skillUnlockLevel = GetSkillUnlockLevel(p1, p2);
 		return roundInfo.TeamLevel >= skillUnlockLevel;
 	}
 
-	public static int GetSkillUnlockLevel(int _1, int _1)
+	public static int GetSkillUnlockLevel(int p1, int p2)
 	{
 		FengShenRoundInfo roundInfo = GetRoundInfo();
 		if (roundInfo == null)
 		{
 			return 0;
 		}
-		List<ConfigDataFengShenSkillInfo> skillInfoList = ConfigDataFengShenSkillInfo.GetSkillInfoList(roundInfo.Round, _1);
+		List<ConfigDataFengShenSkillInfo> skillInfoList = ConfigDataFengShenSkillInfo.GetSkillInfoList(roundInfo.Round, p2);
 		for (int num = (skillInfoList?.Count ?? 0) - 1; num >= 0; num--)
 		{
 			ConfigDataFengShenSkillInfo configDataFengShenSkillInfo = skillInfoList.get_Item(num);
-			if (configDataFengShenSkillInfo.PassiveSkills.Contains(_1) || configDataFengShenSkillInfo.Skills.Contains(_1))
+			if (configDataFengShenSkillInfo.PassiveSkills.Contains(p1) || configDataFengShenSkillInfo.Skills.Contains(p1))
 			{
 				return configDataFengShenSkillInfo.Level;
 			}
@@ -436,37 +436,37 @@ public static class FengShenGameUtil
 		return 0;
 	}
 
-	public static void GetAllSkillIds(bool _1, int _1, ref List<int> _1)
+	public static void GetAllSkillIds(bool p1, int p2, ref List<int> p3)
 	{
 		FengShenRoundInfo roundInfo = GetRoundInfo();
 		if (roundInfo == null)
 		{
 			return;
 		}
-		if (_1 == null)
+		if (p3 == null)
 		{
-			_1 = new List<int>();
+			p3 = new List<int>();
 		}
-		_1.Clear();
-		List<ConfigDataFengShenSkillInfo> skillInfoList = ConfigDataFengShenSkillInfo.GetSkillInfoList(roundInfo.Round, _1);
+		p3.Clear();
+		List<ConfigDataFengShenSkillInfo> skillInfoList = ConfigDataFengShenSkillInfo.GetSkillInfoList(roundInfo.Round, p2);
 		for (int num = (skillInfoList?.Count ?? 0) - 1; num >= 0; num--)
 		{
 			ConfigDataFengShenSkillInfo configDataFengShenSkillInfo = skillInfoList.get_Item(num);
-			RepeatedField<int> repeatedField = (_1 ? configDataFengShenSkillInfo.Skills : configDataFengShenSkillInfo.PassiveSkills);
+			RepeatedField<int> repeatedField = (p1 ? configDataFengShenSkillInfo.Skills : configDataFengShenSkillInfo.PassiveSkills);
 			int num2 = repeatedField?.Count ?? 0;
 			for (int i = 0; i < num2; i++)
 			{
-				if (!_1.Contains(repeatedField.get_Item(i)))
+				if (!p3.Contains(repeatedField.get_Item(i)))
 				{
-					_1.Add(repeatedField.get_Item(i));
+					p3.Add(repeatedField.get_Item(i));
 				}
 			}
 		}
 	}
 
-	public static int GetChiefNextRoundId(int _1)
+	public static int GetChiefNextRoundId(int p1)
 	{
-		int chiefCompleteRound = GetChiefCompleteRound(_1);
+		int chiefCompleteRound = GetChiefCompleteRound(p1);
 		ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(chiefCompleteRound);
 		if (configDataFengShenRoundInfo == null)
 		{
@@ -480,53 +480,53 @@ public static class FengShenGameUtil
 		return chiefCompleteRound;
 	}
 
-	public static bool CanPracticeTargetNode(int _1)
+	public static bool CanPracticeTargetNode(int p1)
 	{
-		int _2;
-		return GameStaticVar.gamePlayer._0024LtD(_1, out _2);
+		int p2;
+		return GameStaticVar.gamePlayer._0024NuD(p1, out p2);
 	}
 
-	public static bool IsLearnedPracticeNode(int _1)
+	public static bool IsLearnedPracticeNode(int p1)
 	{
-		return GetRoundInfo()?.LearnedPracticeNodes.Contains(_1) ?? false;
+		return GetRoundInfo()?.LearnedPracticeNodes.Contains(p1) ?? false;
 	}
 
-	public static int GetPropertyValueByType(FengShenTrainingPropertyType _1)
+	public static int GetPropertyValueByType(FengShenTrainingPropertyType p1)
 	{
 		FengShenRoundInfo roundInfo = GetRoundInfo();
 		if (roundInfo == null)
 		{
 			return 0;
 		}
-		roundInfo.TrainingInfo.Properties.TryGetValue(_1, out var value);
+		roundInfo.TrainingInfo.Properties.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public static ConfigDataSkillInfo GetSkillInfoByFaBaoId(int _1)
+	public static ConfigDataSkillInfo GetSkillInfoByFaBaoId(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(_1)?.GetLevelInfo(1).SkillInfo;
+		return ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(p1)?.GetLevelInfo(1).SkillInfo;
 	}
 
-	private static void CheckLocalData(bool _1 = false)
+	private static void CheckLocalData(bool p1 = false)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
 		FengShenRoundInfo roundInfo = GetRoundInfo();
-		ILBOperationalActivityBase iLBOperationalActivityBase = gamePlayer?._0024UYD(OperationalActivityType.OperationalActivityType_FengShen, ActivtyOpenLimitFlag.InOperation);
+		ILBOperationalActivityBase iLBOperationalActivityBase = gamePlayer?._0024WZD(OperationalActivityType.OperationalActivityType_FengShen, ActivtyOpenLimitFlag.InOperation);
 		if (iLBOperationalActivityBase != null)
 		{
-			int num = iLBOperationalActivityBase._0024pIe();
+			int num = iLBOperationalActivityBase._0024eke();
 			int num2 = roundInfo?.Round ?? 0;
 			int num3 = roundInfo?.ChiefId ?? 0;
-			gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_FengShen, 2000, out var _2);
-			gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_FengShen, 2002, out var _3);
-			gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_FengShen, 2001, out var _4);
-			if ((num != _2 || num3 != _4 || num2 != _3) | _1)
+			gamePlayer._0024BAD(GameFunctionType.GameFunctionType_FengShen, 2000, out var p2);
+			gamePlayer._0024BAD(GameFunctionType.GameFunctionType_FengShen, 2002, out var p3);
+			gamePlayer._0024BAD(GameFunctionType.GameFunctionType_FengShen, 2001, out var p4);
+			if ((num != p2 || num3 != p4 || num2 != p3) | p1)
 			{
-				gamePlayer._0024yzd(GameFunctionType.GameFunctionType_FengShen);
-				gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_FengShen, 2000, num);
-				gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_FengShen, 2002, num2);
-				gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_FengShen, 2001, num3);
-				gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_FengShen, 2003, 0);
+				gamePlayer._0024aAD(GameFunctionType.GameFunctionType_FengShen);
+				gamePlayer._0024AAD(GameFunctionType.GameFunctionType_FengShen, 2000, num);
+				gamePlayer._0024AAD(GameFunctionType.GameFunctionType_FengShen, 2002, num2);
+				gamePlayer._0024AAD(GameFunctionType.GameFunctionType_FengShen, 2001, num3);
+				gamePlayer._0024AAD(GameFunctionType.GameFunctionType_FengShen, 2003, 0);
 			}
 		}
 	}

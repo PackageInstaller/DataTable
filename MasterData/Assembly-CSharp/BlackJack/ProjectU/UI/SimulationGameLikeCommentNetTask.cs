@@ -8,10 +8,10 @@ public sealed class SimulationGameLikeCommentNetTask : NetWorkTaskBase<Simulatio
 
 	public int CommentId { get; private set; }
 
-	public SimulationGameLikeCommentNetTask(int _1, int _1)
+	public SimulationGameLikeCommentNetTask(int p1, int p2)
 	{
-		EntryId = _1;
-		CommentId = _1;
+		EntryId = p1;
+		CommentId = p2;
 		m_autoRetry = false;
 	}
 
@@ -27,9 +27,9 @@ public sealed class SimulationGameLikeCommentNetTask : NetWorkTaskBase<Simulatio
 		GameStaticVar.playerContext.EventOnSimulationGameLikeCommentAck -= OnLikeComment;
 	}
 
-	private void OnLikeComment(int _1, int _1, int _1)
+	private void OnLikeComment(int p1, int p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

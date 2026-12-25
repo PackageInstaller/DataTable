@@ -11,18 +11,18 @@ public class ItemLockNetTask : NetWorkTaskBase
 
 	private bool m_isLock;
 
-	public ItemLockNetTask(long _1, bool _1)
+	public ItemLockNetTask(long p1, bool p2)
 	{
 		m_instanceId.Clear();
-		m_instanceId.Add(_1);
-		m_isLock = _1;
+		m_instanceId.Add(p1);
+		m_isLock = p2;
 	}
 
-	public ItemLockNetTask(List<long> _1, bool _1)
+	public ItemLockNetTask(List<long> p1, bool p2)
 	{
 		m_instanceId.Clear();
-		m_instanceId.AddRange(_1);
-		m_isLock = _1;
+		m_instanceId.AddRange(p1);
+		m_isLock = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,10 +40,10 @@ public class ItemLockNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnItemUserAck(int _1, IEnumerable<long> _1)
+	protected void OnItemUserAck(int p1, IEnumerable<long> p2)
 	{
-		Result = _1;
-		m_instanceId = _1.ToList();
+		Result = p1;
+		m_instanceId = p2.ToList();
 		OnTransactionComplete();
 	}
 

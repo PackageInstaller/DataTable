@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerTeam : IGamePlayerTeamBase
 {
-	ISectionTeam _0024jCD();
+	ISectionTeam _0024lDD();
 
-	void _0024JCD(SectionTeam _1);
+	void _0024LDD(SectionTeam p1);
 }

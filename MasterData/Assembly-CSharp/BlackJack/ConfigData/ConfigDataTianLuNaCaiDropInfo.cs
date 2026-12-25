@@ -146,17 +146,17 @@ public sealed class ConfigDataTianLuNaCaiDropInfo : IMessage<ConfigDataTianLuNaC
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTianLuNaCaiDropInfo(ConfigDataTianLuNaCaiDropInfo _1)
+	public ConfigDataTianLuNaCaiDropInfo(ConfigDataTianLuNaCaiDropInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Hp_ = _1.Hp_;
-		Speed_ = _1.Speed_;
-		CollectedEffect_ = _1.CollectedEffect_;
-		CollectedValue_ = _1.CollectedValue_;
-		Score_ = _1.Score_;
-		SoundEffect_ = _1.SoundEffect_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Hp_ = p1.Hp_;
+		Speed_ = p1.Speed_;
+		CollectedEffect_ = p1.CollectedEffect_;
+		CollectedValue_ = p1.CollectedValue_;
+		Score_ = p1.Score_;
+		SoundEffect_ = p1.SoundEffect_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ConfigDataTianLuNaCaiDropInfo : IMessage<ConfigDataTianLuNaC
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTianLuNaCaiDropInfo);
+		return Equals(p1 as ConfigDataTianLuNaCaiDropInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTianLuNaCaiDropInfo _1)
+	public bool Equals(ConfigDataTianLuNaCaiDropInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Hp != _1.Hp)
+		if (Hp != p1.Hp)
 		{
 			return false;
 		}
-		if (Speed != _1.Speed)
+		if (Speed != p1.Speed)
 		{
 			return false;
 		}
-		if (CollectedEffect != _1.CollectedEffect)
+		if (CollectedEffect != p1.CollectedEffect)
 		{
 			return false;
 		}
-		if (CollectedValue != _1.CollectedValue)
+		if (CollectedValue != p1.CollectedValue)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (SoundEffect != _1.SoundEffect)
+		if (SoundEffect != p1.SoundEffect)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,46 +259,46 @@ public sealed class ConfigDataTianLuNaCaiDropInfo : IMessage<ConfigDataTianLuNaC
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Hp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Hp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Hp);
 		}
 		if (Speed != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Speed);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Speed);
 		}
 		if (CollectedEffect != CollectedEffectType.CollectedEffectType_Unknow)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)CollectedEffect);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)CollectedEffect);
 		}
 		if (CollectedValue != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(CollectedValue);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(CollectedValue);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Score);
 		}
 		if (SoundEffect.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(SoundEffect);
+			p1.WriteRawTag(66);
+			p1.WriteString(SoundEffect);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,73 +342,73 @@ public sealed class ConfigDataTianLuNaCaiDropInfo : IMessage<ConfigDataTianLuNaC
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTianLuNaCaiDropInfo _1)
+	public void MergeFrom(ConfigDataTianLuNaCaiDropInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Hp != 0)
+			if (p1.Hp != 0)
 			{
-				Hp = _1.Hp;
+				Hp = p1.Hp;
 			}
-			if (_1.Speed != 0)
+			if (p1.Speed != 0)
 			{
-				Speed = _1.Speed;
+				Speed = p1.Speed;
 			}
-			if (_1.CollectedEffect != CollectedEffectType.CollectedEffectType_Unknow)
+			if (p1.CollectedEffect != CollectedEffectType.CollectedEffectType_Unknow)
 			{
-				CollectedEffect = _1.CollectedEffect;
+				CollectedEffect = p1.CollectedEffect;
 			}
-			if (_1.CollectedValue != 0)
+			if (p1.CollectedValue != 0)
 			{
-				CollectedValue = _1.CollectedValue;
+				CollectedValue = p1.CollectedValue;
 			}
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			if (_1.SoundEffect.Length != 0)
+			if (p1.SoundEffect.Length != 0)
 			{
-				SoundEffect = _1.SoundEffect;
+				SoundEffect = p1.SoundEffect;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Hp = _1.ReadInt32();
+				Hp = p1.ReadInt32();
 				break;
 			case 32u:
-				Speed = _1.ReadInt32();
+				Speed = p1.ReadInt32();
 				break;
 			case 40u:
-				CollectedEffect_ = (CollectedEffectType)_1.ReadEnum();
+				CollectedEffect_ = (CollectedEffectType)p1.ReadEnum();
 				break;
 			case 48u:
-				CollectedValue = _1.ReadInt32();
+				CollectedValue = p1.ReadInt32();
 				break;
 			case 56u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 66u:
-				SoundEffect = string.Intern(_1.ReadString());
+				SoundEffect = string.Intern(p1.ReadString());
 				break;
 			}
 		}

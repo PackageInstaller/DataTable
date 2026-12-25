@@ -104,30 +104,30 @@ public class CharacterInnerUpgradeUITipsController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void ShowResult(ENInnerPipeLineMaskType _1, object _1, int _1, Action _1 = null)
+	public void ShowResult(ENInnerPipeLineMaskType p1, object p2, int p3, Action p4 = null)
 	{
 		resultCtrl.StateCtrl.SetToUIStateExtra("Show");
-		resultCtrl.UpdateView(_1, _1, _1, _1);
+		resultCtrl.UpdateView(p1, p2, p3, p4);
 	}
 
-	public void ShowOneKeyResult(int _1, ConfigDataInnerPowerUnitInfo _1, ConfigDataInnerPowerUnitInfo _1, Action _1 = null)
+	public void ShowOneKeyResult(int p1, ConfigDataInnerPowerUnitInfo p2, ConfigDataInnerPowerUnitInfo p3, Action p4 = null)
 	{
 		oneKeyResultCtrl.StateCtrl.SetToUIStateExtra("Show");
-		oneKeyResultCtrl.UpdateView(_1, _1, _1, _1);
+		oneKeyResultCtrl.UpdateView(p1, p2, p3, p4);
 	}
 
-	public void ShowSuccessPanel(int _1, ConfigDataInnerPowerUnitInfo _1, ConfigDataInnerPowerUnitInfo _1, Action<ConfigDataInnerPowerUnitInfo> _1 = null)
+	public void ShowSuccessPanel(int p1, ConfigDataInnerPowerUnitInfo p2, ConfigDataInnerPowerUnitInfo p3, Action<ConfigDataInnerPowerUnitInfo> p4 = null)
 	{
-		successCtrl.UpdateView(_1, _1, _1, _1);
+		successCtrl.UpdateView(p1, p2, p3, p4);
 	}
 
-	public void ShowAwakenSkillSuccessPanel(int _1, int _1, int _1, SkillTypeEnum _1)
+	public void ShowAwakenSkillSuccessPanel(int p1, int p2, int p3, SkillTypeEnum p4)
 	{
-		awakenSkillSuccessCtrl.UpdateView(_1, _1, _1, _1);
+		awakenSkillSuccessCtrl.UpdateView(p1, p2, p3, p4);
 	}
 
-	public void ShowReinforceSkillSuccPanel(int _1, int _1)
+	public void ShowReinforceSkillSuccPanel(int p1, int p2)
 	{
-		reinforceSkillSuccCtrl.UpdateView(_1, _1);
+		reinforceSkillSuccCtrl.UpdateView(p1, p2);
 	}
 }

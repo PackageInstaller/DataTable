@@ -4,76 +4,76 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class RandomStoresDataSectionBase : DataSection
 {
-	private readonly List<RandomStore> _0024Stb = new List<RandomStore>();
+	private readonly List<RandomStore> _0024pTb = new List<RandomStore>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_FixedStore;
 	}
 
 	public override void ClearInitedData()
 	{
-		_0024Stb.Clear();
+		_0024pTb.Clear();
 	}
 
-	public IEnumerable<RandomStore> _0024HVc()
+	public IEnumerable<RandomStore> _0024CWc()
 	{
-		return _0024Stb;
+		return _0024pTb;
 	}
 
-	public void _0024iVc(RandomStore _1)
+	public void _0024dWc(RandomStore p1)
 	{
-		if (!_0024Stb.Contains(_1))
+		if (!_0024pTb.Contains(p1))
 		{
-			_0024Stb.Add(_1);
+			_0024pTb.Add(p1);
 		}
 	}
 
-	public void _0024IVc(RandomStore _1)
+	public void _0024DWc(RandomStore p1)
 	{
-		if (!_0024Stb.Contains(_1))
+		if (!_0024pTb.Contains(p1))
 		{
-			_0024Stb.Add(_1);
-			_0024uGd();
+			_0024pTb.Add(p1);
+			_0024wHd();
 		}
 	}
 
-	public void _0024jVc(RandomStore _1, IEnumerable<RandomStoreItem> _1)
+	public void _0024eWc(RandomStore p1, IEnumerable<RandomStoreItem> p2)
 	{
-		_1.Items.AddRange(_1);
-		_0024uGd();
+		p1.Items.AddRange(p2);
+		_0024wHd();
 	}
 
-	public void _0024JVc(RandomStore _1)
+	public void _0024EWc(RandomStore p1)
 	{
-		_1.Items.Clear();
-		_0024uGd();
+		p1.Items.Clear();
+		_0024wHd();
 	}
 
-	public RandomStore _0024kVc(int _1)
+	public RandomStore _0024fWc(int p1)
 	{
-		return _0024Stb.Find((RandomStore randomStore) => randomStore.Id == _1);
+		return _0024pTb.Find((RandomStore randomStore) => randomStore.Id == p1);
 	}
 
-	public void _0024KVc(int _1)
+	public void _0024FWc(int p1)
 	{
-		_0024Stb.RemoveAll((RandomStore randomStore) => randomStore.Id == _1);
-		_0024uGd();
+		_0024pTb.RemoveAll((RandomStore randomStore) => randomStore.Id == p1);
+		_0024wHd();
 	}
 
-	public void _0024lVc(RandomStoreItem _1)
+	public void _0024gWc(RandomStoreItem p1)
 	{
-		_1.Bought = true;
-		_0024uGd();
+		p1.Bought = true;
+		_0024wHd();
 	}
 
-	public void _0024LVc()
+	public void _0024GWc()
 	{
-		_0024uGd();
+		_0024wHd();
 	}
 
-	private void _0024mVc()
+	private void _0024hWc()
 	{
-		_0024uGd();
+		_0024wHd();
 	}
 }

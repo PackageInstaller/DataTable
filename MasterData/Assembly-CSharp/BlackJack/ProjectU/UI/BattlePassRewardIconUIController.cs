@@ -35,7 +35,7 @@ public class BattlePassRewardIconUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		SetButtonClickListener("m_button", OnButtonClick);
 		SetButtonClickListener("m_tipsButton", OnButtonClick);
-		m_tipsButton.SetActiveSafely(_1: false);
+		m_tipsButton.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -48,35 +48,35 @@ public class BattlePassRewardIconUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateIcon(string _1, string _1, bool _1 = false)
+	public void UpdateIcon(string p1, string p2, bool p3 = false)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Lock" : "Normal");
-		m_nameText.text = ConfigDataUtils._0024MGb(_1);
+		m_stateCtrl.SetToUIStateExtra(p3 ? "Lock" : "Normal");
+		m_nameText.text = ConfigDataUtils._0024Shb(p1);
 		if (m_spine != null)
 		{
 			UnityEngine.Object.Destroy(m_spine);
 			m_spine = null;
 		}
-		GameObject asset = AssetUtility.GetAsset<GameObject>(_1);
+		GameObject asset = AssetUtility.GetAsset<GameObject>(p2);
 		if (!(asset == null))
 		{
 			m_spine = UnityEngine.Object.Instantiate(asset, m_spineContent);
 			m_spine.transform.localPosition = Vector3.zero;
 			m_spine.transform.localScale = Vector3.one;
-			m_spine.GetComponent<SkeletonGraphic>().color = (_1 ? Color.grey : Color.white);
-			m_tipsButton.SetActiveSafely(_1: false);
+			m_spine.GetComponent<SkeletonGraphic>().color = (p3 ? Color.grey : Color.white);
+			m_tipsButton.SetActiveSafely(p2: false);
 			if (BattlePassUtil.CanShowBugLevelTip())
 			{
-				m_tipsButton.SetActiveSafely(_1: true);
+				m_tipsButton.SetActiveSafely(p2: true);
 			}
 		}
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
 		if (EventOnButtonClick != null)
 		{
-			EventOnButtonClick(_1);
+			EventOnButtonClick(p1);
 		}
 	}
 }

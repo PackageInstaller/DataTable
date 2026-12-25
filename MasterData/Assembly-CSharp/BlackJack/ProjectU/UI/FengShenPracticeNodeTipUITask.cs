@@ -8,7 +8,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FengShenPracticeNodeTipUITask(string _1) : UITask(typeof(FengShenPracticeNodeTipUITask).Name)
+public class FengShenPracticeNodeTipUITask(string p1) : UITask(typeof(FengShenPracticeNodeTipUITask).Name)
 {
 	private static string ParamKey_NodeId = "NodeId";
 
@@ -55,13 +55,13 @@ public class FengShenPracticeNodeTipUITask(string _1) : UITask(typeof(FengShenPr
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FengShenPracticeNodeTipUITask StartUITask(int _1, GameObject _1 = null)
+	public static FengShenPracticeNodeTipUITask StartUITask(int p1, GameObject p2 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(FengShenPracticeNodeTipUITask).Name);
 		uIIntentCustom.SetParam(ParamKey_ModeName, "Skill");
-		uIIntentCustom.SetParam(ParamKey_PosObj, _1);
-		uIIntentCustom.SetParam(ParamKey_NodeId, _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is FengShenPracticeNodeTipUITask result))
+		uIIntentCustom.SetParam(ParamKey_PosObj, p2);
+		uIIntentCustom.SetParam(ParamKey_NodeId, p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is FengShenPracticeNodeTipUITask result))
 		{
 			Debug.LogError("start FengShenPracticeNodeTipUITask error! ");
 			return null;
@@ -69,13 +69,13 @@ public class FengShenPracticeNodeTipUITask(string _1) : UITask(typeof(FengShenPr
 		return result;
 	}
 
-	public static FengShenPracticeNodeTipUITask StartUITaskForSingleBuff(int _1, GameObject _1 = null)
+	public static FengShenPracticeNodeTipUITask StartUITaskForSingleBuff(int p1, GameObject p2 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(FengShenPracticeNodeTipUITask).Name);
 		uIIntentCustom.SetParam(ParamKey_ModeName, "SingleBuff");
-		uIIntentCustom.SetParam(ParamKey_BuffId, _1);
-		uIIntentCustom.SetParam(ParamKey_PosObj, _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is FengShenPracticeNodeTipUITask result))
+		uIIntentCustom.SetParam(ParamKey_BuffId, p1);
+		uIIntentCustom.SetParam(ParamKey_PosObj, p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is FengShenPracticeNodeTipUITask result))
 		{
 			Debug.LogError("start FengShenPracticeNodeTipUITask error! ");
 			return null;
@@ -83,10 +83,10 @@ public class FengShenPracticeNodeTipUITask(string _1) : UITask(typeof(FengShenPr
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -99,10 +99,10 @@ public class FengShenPracticeNodeTipUITask(string _1) : UITask(typeof(FengShenPr
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -166,9 +166,9 @@ public class FengShenPracticeNodeTipUITask(string _1) : UITask(typeof(FengShenPr
 	{
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_currMode = uIIntentCustom.GetClassParam<string>(ParamKey_ModeName);
 			m_nodeId = uIIntentCustom.GetStructParam<int>(ParamKey_NodeId);

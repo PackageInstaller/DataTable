@@ -9,10 +9,10 @@ public class UnequipPassiveSkillNetTask : NetWorkTaskBase
 
 	private int m_skillId;
 
-	public UnequipPassiveSkillNetTask(int _1, int _1)
+	public UnequipPassiveSkillNetTask(int p1, int p2)
 	{
-		m_charId = _1;
-		m_skillId = _1;
+		m_charId = p1;
+		m_skillId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,11 +33,11 @@ public class UnequipPassiveSkillNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnUnequipPassiveSkill(int _1, int _1, int _1)
+	private void OnUnequipPassiveSkill(int p1, int p2, int p3)
 	{
-		Result = _1;
-		m_charId = _1;
-		m_skillId = _1;
+		Result = p1;
+		m_charId = p2;
+		m_skillId = p3;
 		Stop();
 	}
 

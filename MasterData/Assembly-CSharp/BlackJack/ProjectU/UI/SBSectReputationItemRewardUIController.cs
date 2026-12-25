@@ -28,9 +28,9 @@ public class SBSectReputationItemRewardUIController : UIControllerBase
 		m_btn.OnClick.AddListener(OnClick);
 	}
 
-	public void UpdateView(BagItem _1)
+	public void UpdateView(BagItem p1)
 	{
-		RewardItem = _1;
+		RewardItem = p1;
 		m_stateCtrl.SetToUIStateExtra("Common");
 		if (m_itemParent.childCount < 1)
 		{
@@ -38,7 +38,7 @@ public class SBSectReputationItemRewardUIController : UIControllerBase
 			commonItemIconUIController.Init();
 			commonItemIconUIController.RegisterItemClickEvent(OnRewardItemClick);
 		}
-		m_itemParent.GetChild(0).GetComponent<CommonItemIconUIController>().SetItemInfo(_1);
+		m_itemParent.GetChild(0).GetComponent<CommonItemIconUIController>().SetItemInfo(p1);
 	}
 
 	public void UpdateView()
@@ -55,7 +55,7 @@ public class SBSectReputationItemRewardUIController : UIControllerBase
 		}
 	}
 
-	private void OnRewardItemClick(UIControllerBase _1)
+	private void OnRewardItemClick(UIControllerBase p1)
 	{
 		if (EventOnItemClick != null)
 		{

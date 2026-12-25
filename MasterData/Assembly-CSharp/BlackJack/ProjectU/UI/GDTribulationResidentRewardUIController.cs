@@ -35,28 +35,28 @@ public class GDTribulationResidentRewardUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<GDTribulationResidentRewardItemUIController>(m_rewardItemObj);
 		m_itemPool.Setup(m_rewardItemObj, m_rewardItemRoot);
-		m_rewardItemObj.SetActiveSafely(_1: false);
+		m_rewardItemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
-		int _2 = 0;
-		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
-		List<int> residentRewardList = GDTribulationMainUtil.GetResidentRewardList(_1, out _2);
+		int p2 = 0;
+		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1);
+		List<int> residentRewardList = GDTribulationMainUtil.GetResidentRewardList(p1, out p2);
 		m_itemPool.Deactive();
 		foreach (int item in residentRewardList)
 		{
-			GDTribulationResidentRewardItemUIController gDTribulationResidentRewardItemUIController = m_itemPool.Allocate(out var _3);
-			if (_3)
+			GDTribulationResidentRewardItemUIController gDTribulationResidentRewardItemUIController = m_itemPool.Allocate(out var p3);
+			if (p3)
 			{
 				gDTribulationResidentRewardItemUIController.Init();
 			}
-			gDTribulationResidentRewardItemUIController.UpdateItem(_1, item);
+			gDTribulationResidentRewardItemUIController.UpdateItem(p1, item);
 		}
 		ConfigDataCharacterKillEffectInfo configDataCharacterKillEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterKillEffectInfo(configDataGDTribulationEntryInfo.KillEffectId);
 		m_killFxName.SetTextSafely(configDataCharacterKillEffectInfo.Name);

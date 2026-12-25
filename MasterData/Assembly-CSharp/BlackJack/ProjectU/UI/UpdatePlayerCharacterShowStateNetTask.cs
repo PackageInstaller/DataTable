@@ -9,10 +9,10 @@ public class UpdatePlayerCharacterShowStateNetTask : NetWorkTaskBase
 {
 	public List<KeyValuePair<CharacterShowSwitchType, bool>> m_showStates { get; private set; }
 
-	public UpdatePlayerCharacterShowStateNetTask(Dictionary<CharacterShowSwitchType, bool> _1)
+	public UpdatePlayerCharacterShowStateNetTask(Dictionary<CharacterShowSwitchType, bool> p1)
 	{
 		m_showStates = new List<KeyValuePair<CharacterShowSwitchType, bool>>();
-		foreach (KeyValuePair<CharacterShowSwitchType, bool> item in _1)
+		foreach (KeyValuePair<CharacterShowSwitchType, bool> item in p1)
 		{
 			m_showStates.Add(item);
 		}
@@ -33,9 +33,9 @@ public class UpdatePlayerCharacterShowStateNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnPlayerCharacterShowStateSet(int _1)
+	protected void OnPlayerCharacterShowStateSet(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

@@ -4,9 +4,9 @@ public class ArenaFlushOpponentsReqNetTask : ArenaNetTask
 {
 	private readonly bool m_isFree;
 
-	public ArenaFlushOpponentsReqNetTask(bool _1)
+	public ArenaFlushOpponentsReqNetTask(bool p1)
 	{
-		m_isFree = _1;
+		m_isFree = p1;
 		m_autoRetry = false;
 	}
 

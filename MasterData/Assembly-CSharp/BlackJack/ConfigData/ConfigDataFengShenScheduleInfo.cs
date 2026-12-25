@@ -114,14 +114,14 @@ public sealed class ConfigDataFengShenScheduleInfo : IMessage<ConfigDataFengShen
 		}
 	}
 
-	public static void SetLoopStartId(int _1)
+	public static void SetLoopStartId(int p1)
 	{
-		m_nLoopStartId = _1;
+		m_nLoopStartId = p1;
 	}
 
-	public static void SetLoopEndId(int _1)
+	public static void SetLoopEndId(int p1)
 	{
-		m_nLoopEndId = _1;
+		m_nLoopEndId = p1;
 	}
 
 	public static int GetLoopStartId()
@@ -149,15 +149,15 @@ public sealed class ConfigDataFengShenScheduleInfo : IMessage<ConfigDataFengShen
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFengShenScheduleInfo(ConfigDataFengShenScheduleInfo _1)
+	public ConfigDataFengShenScheduleInfo(ConfigDataFengShenScheduleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NextScheduleId_ = _1.NextScheduleId_;
-		IsLoopStart_ = _1.IsLoopStart_;
-		IsLoopEnd_ = _1.IsLoopEnd_;
-		IsBattleSchedule_ = _1.IsBattleSchedule_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NextScheduleId_ = p1.NextScheduleId_;
+		IsLoopStart_ = p1.IsLoopStart_;
+		IsLoopEnd_ = p1.IsLoopEnd_;
+		IsBattleSchedule_ = p1.IsBattleSchedule_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -167,43 +167,43 @@ public sealed class ConfigDataFengShenScheduleInfo : IMessage<ConfigDataFengShen
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFengShenScheduleInfo);
+		return Equals(p1 as ConfigDataFengShenScheduleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFengShenScheduleInfo _1)
+	public bool Equals(ConfigDataFengShenScheduleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (NextScheduleId != _1.NextScheduleId)
+		if (NextScheduleId != p1.NextScheduleId)
 		{
 			return false;
 		}
-		if (IsLoopStart != _1.IsLoopStart)
+		if (IsLoopStart != p1.IsLoopStart)
 		{
 			return false;
 		}
-		if (IsLoopEnd != _1.IsLoopEnd)
+		if (IsLoopEnd != p1.IsLoopEnd)
 		{
 			return false;
 		}
-		if (IsBattleSchedule != _1.IsBattleSchedule)
+		if (IsBattleSchedule != p1.IsBattleSchedule)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -244,36 +244,36 @@ public sealed class ConfigDataFengShenScheduleInfo : IMessage<ConfigDataFengShen
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (NextScheduleId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(NextScheduleId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(NextScheduleId);
 		}
 		if (IsLoopStart)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsLoopStart);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsLoopStart);
 		}
 		if (IsLoopEnd)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsLoopEnd);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsLoopEnd);
 		}
 		if (IsBattleSchedule)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsBattleSchedule);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsBattleSchedule);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -309,59 +309,59 @@ public sealed class ConfigDataFengShenScheduleInfo : IMessage<ConfigDataFengShen
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFengShenScheduleInfo _1)
+	public void MergeFrom(ConfigDataFengShenScheduleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.NextScheduleId != 0)
+			if (p1.NextScheduleId != 0)
 			{
-				NextScheduleId = _1.NextScheduleId;
+				NextScheduleId = p1.NextScheduleId;
 			}
-			if (_1.IsLoopStart)
+			if (p1.IsLoopStart)
 			{
-				IsLoopStart = _1.IsLoopStart;
+				IsLoopStart = p1.IsLoopStart;
 			}
-			if (_1.IsLoopEnd)
+			if (p1.IsLoopEnd)
 			{
-				IsLoopEnd = _1.IsLoopEnd;
+				IsLoopEnd = p1.IsLoopEnd;
 			}
-			if (_1.IsBattleSchedule)
+			if (p1.IsBattleSchedule)
 			{
-				IsBattleSchedule = _1.IsBattleSchedule;
+				IsBattleSchedule = p1.IsBattleSchedule;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				NextScheduleId = _1.ReadInt32();
+				NextScheduleId = p1.ReadInt32();
 				break;
 			case 32u:
-				IsLoopStart = _1.ReadBool();
+				IsLoopStart = p1.ReadBool();
 				break;
 			case 40u:
-				IsLoopEnd = _1.ReadBool();
+				IsLoopEnd = p1.ReadBool();
 				break;
 			case 48u:
-				IsBattleSchedule = _1.ReadBool();
+				IsBattleSchedule = p1.ReadBool();
 				break;
 			}
 		}

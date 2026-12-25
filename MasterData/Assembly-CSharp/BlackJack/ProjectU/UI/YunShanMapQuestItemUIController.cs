@@ -13,9 +13,9 @@ public class YunShanMapQuestItemUIController : UIControllerBase
 	[AutoBind("./TextGroup/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_titleText;
 
-	public void UpdateView(ConfigDataYunShanQuestInfo _1, int _1)
+	public void UpdateView(ConfigDataYunShanQuestInfo p1, int p2)
 	{
-		m_titleText.text = ((_1.DisapperEventList.Count > 1) ? $"{_1.Words}({_1}/{_1.DisapperEventList.Count})" : _1.Words);
-		m_typeStateCtrl.SetToUIStateExtra(_1.IsMaster ? "Main" : "Side", false, false);
+		m_titleText.text = ((p1.DisapperEventList.Count > 1) ? $"{p1.Words}({p2}/{p1.DisapperEventList.Count})" : p1.Words);
+		m_typeStateCtrl.SetToUIStateExtra(p1.IsMaster ? "Main" : "Side", p2: false, p3: false);
 	}
 }

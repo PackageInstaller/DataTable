@@ -78,13 +78,13 @@ public sealed class SouShenBattleStartReq : IMessage<SouShenBattleStartReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public SouShenBattleStartReq(SouShenBattleStartReq _1)
+	public SouShenBattleStartReq(SouShenBattleStartReq p1)
 		: this()
 	{
-		FromGuildHall_ = _1.FromGuildHall_;
-		Param1_ = _1.Param1_;
-		Param2_ = _1.Param2_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		FromGuildHall_ = p1.FromGuildHall_;
+		Param1_ = p1.Param1_;
+		Param2_ = p1.Param2_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class SouShenBattleStartReq : IMessage<SouShenBattleStartReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SouShenBattleStartReq);
+		return Equals(p1 as SouShenBattleStartReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SouShenBattleStartReq _1)
+	public bool Equals(SouShenBattleStartReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (FromGuildHall != _1.FromGuildHall)
+		if (FromGuildHall != p1.FromGuildHall)
 		{
 			return false;
 		}
-		if (Param1 != _1.Param1)
+		if (Param1 != p1.Param1)
 		{
 			return false;
 		}
-		if (Param2 != _1.Param2)
+		if (Param2 != p1.Param2)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class SouShenBattleStartReq : IMessage<SouShenBattleStartReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (FromGuildHall)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteBool(FromGuildHall);
+			p1.WriteRawTag(80);
+			p1.WriteBool(FromGuildHall);
 		}
 		if (Param1 != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(Param1);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(Param1);
 		}
 		if (Param2 != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(Param2);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(Param2);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class SouShenBattleStartReq : IMessage<SouShenBattleStartReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SouShenBattleStartReq _1)
+	public void MergeFrom(SouShenBattleStartReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.FromGuildHall)
+			if (p1.FromGuildHall)
 			{
-				FromGuildHall = _1.FromGuildHall;
+				FromGuildHall = p1.FromGuildHall;
 			}
-			if (_1.Param1 != 0)
+			if (p1.Param1 != 0)
 			{
-				Param1 = _1.Param1;
+				Param1 = p1.Param1;
 			}
-			if (_1.Param2 != 0)
+			if (p1.Param2 != 0)
 			{
-				Param2 = _1.Param2;
+				Param2 = p1.Param2;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 80u:
-				FromGuildHall = _1.ReadBool();
+				FromGuildHall = p1.ReadBool();
 				break;
 			case 88u:
-				Param1 = _1.ReadInt32();
+				Param1 = p1.ReadInt32();
 				break;
 			case 96u:
-				Param2 = _1.ReadInt32();
+				Param2 = p1.ReadInt32();
 				break;
 			}
 		}

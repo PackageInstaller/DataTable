@@ -95,14 +95,14 @@ public sealed class BattleSceneGridBuffSetupInfo : IMessage<BattleSceneGridBuffS
 	}
 
 	[DebuggerNonUserCode]
-	public BattleSceneGridBuffSetupInfo(BattleSceneGridBuffSetupInfo _1)
+	public BattleSceneGridBuffSetupInfo(BattleSceneGridBuffSetupInfo p1)
 		: this()
 	{
-		ActorId_ = _1.ActorId_;
-		X_ = _1.X_;
-		Y_ = _1.Y_;
-		GridBuffId_ = _1.GridBuffId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ActorId_ = p1.ActorId_;
+		X_ = p1.X_;
+		Y_ = p1.Y_;
+		GridBuffId_ = p1.GridBuffId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class BattleSceneGridBuffSetupInfo : IMessage<BattleSceneGridBuffS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BattleSceneGridBuffSetupInfo);
+		return Equals(p1 as BattleSceneGridBuffSetupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BattleSceneGridBuffSetupInfo _1)
+	public bool Equals(BattleSceneGridBuffSetupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ActorId != _1.ActorId)
+		if (ActorId != p1.ActorId)
 		{
 			return false;
 		}
-		if (X != _1.X)
+		if (X != p1.X)
 		{
 			return false;
 		}
-		if (Y != _1.Y)
+		if (Y != p1.Y)
 		{
 			return false;
 		}
-		if (GridBuffId != _1.GridBuffId)
+		if (GridBuffId != p1.GridBuffId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class BattleSceneGridBuffSetupInfo : IMessage<BattleSceneGridBuffS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ActorId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ActorId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ActorId);
 		}
 		if (X != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(X);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(X);
 		}
 		if (Y != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Y);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Y);
 		}
 		if (GridBuffId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(GridBuffId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(GridBuffId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class BattleSceneGridBuffSetupInfo : IMessage<BattleSceneGridBuffS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BattleSceneGridBuffSetupInfo _1)
+	public void MergeFrom(BattleSceneGridBuffSetupInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ActorId != 0)
+			if (p1.ActorId != 0)
 			{
-				ActorId = _1.ActorId;
+				ActorId = p1.ActorId;
 			}
-			if (_1.X != 0)
+			if (p1.X != 0)
 			{
-				X = _1.X;
+				X = p1.X;
 			}
-			if (_1.Y != 0)
+			if (p1.Y != 0)
 			{
-				Y = _1.Y;
+				Y = p1.Y;
 			}
-			if (_1.GridBuffId != 0)
+			if (p1.GridBuffId != 0)
 			{
-				GridBuffId = _1.GridBuffId;
+				GridBuffId = p1.GridBuffId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ActorId = _1.ReadInt32();
+				ActorId = p1.ReadInt32();
 				break;
 			case 16u:
-				X = _1.ReadInt32();
+				X = p1.ReadInt32();
 				break;
 			case 24u:
-				Y = _1.ReadInt32();
+				Y = p1.ReadInt32();
 				break;
 			case 32u:
-				GridBuffId = _1.ReadInt32();
+				GridBuffId = p1.ReadInt32();
 				break;
 			}
 		}

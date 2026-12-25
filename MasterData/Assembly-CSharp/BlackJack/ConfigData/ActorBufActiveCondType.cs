@@ -234,6 +234,10 @@ public enum ActorBufActiveCondType
 	ActorBufActiveCondType_AttackTargetStandOnSPLandSet = 113,
 	[OriginalName("ActorBufActiveCondType_SelfCareer")]
 	ActorBufActiveCondType_SelfCareer = 114,
+	[OriginalName("ActorBufActiveCondType_SixXuanXuSingleActionCompare")]
+	ActorBufActiveCondType_SixXuanXuSingleActionCompare = 115,
+	[OriginalName("ActorBufActiveCondType_SelfHasDivineWeaponSkill")]
+	ActorBufActiveCondType_SelfHasDivineWeaponSkill = 116,
 	[OriginalName("ActorBufActiveCondType_InDangerZone")]
 	ActorBufActiveCondType_InDangerZone = 252,
 	[OriginalName("ActorBufActiveCondType_HpPercentProbability")]

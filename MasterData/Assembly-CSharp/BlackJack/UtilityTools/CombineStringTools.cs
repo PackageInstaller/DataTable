@@ -5,21 +5,21 @@ namespace BlackJack.UtilityTools;
 
 public class CombineStringTools
 {
-	public static string ReplaceHasParamContent(string _1, string _1)
+	public static string ReplaceHasParamContent(string p1, string p2)
 	{
-		string[] array = _1.Split('|');
-		return ReplaceHasParamContent(_1, array);
+		string[] p3 = p2.Split('|');
+		return ReplaceHasParamContent(p1, p3);
 	}
 
-	public static string ReplaceHasParamContent(string _1, IEnumerable<string> _1)
+	public static string ReplaceHasParamContent(string p1, IEnumerable<string> p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
-			return _1;
+			return p1;
 		}
-		string text = _1;
+		string text = p1;
 		int num = 0;
-		foreach (string item in _1)
+		foreach (string item in p2)
 		{
 			text = text.Replace($"[{num}]", item);
 			num++;
@@ -27,13 +27,13 @@ public class CombineStringTools
 		return text;
 	}
 
-	public static string BuildParam(params object[] _1)
+	public static string BuildParam(params object[] p1)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		int num = _1.Length;
+		int num = p1.Length;
 		for (int i = 0; i < num; i++)
 		{
-			stringBuilder.Append(_1[i]);
+			stringBuilder.Append(p1[i]);
 			if (i != num - 1)
 			{
 				stringBuilder.Append("|");

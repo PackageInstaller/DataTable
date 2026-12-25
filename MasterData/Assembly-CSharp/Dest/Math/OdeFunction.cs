@@ -1,3 +1,3 @@
 namespace Dest.Math;
 
-public delegate void OdeFunction(double _1, double[] _1, double[] _1);
+public delegate void OdeFunction(double p1, double[] p2, double[] p3);

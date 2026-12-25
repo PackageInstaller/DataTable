@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class FaBaoChallengeDifficultyInfo
 {
 	[CompilerGenerated]
-	private int _0024JfA;
+	private int _0024BFA;
 
 	[CompilerGenerated]
-	private int _0024kfA;
+	private int _0024cFA;
 
 	[CompilerGenerated]
-	private int _0024KfA;
+	private int _0024CFA;
 
 	public int LevelDifficulty
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024JfA;
+			return _0024BFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JfA = value;
+			_0024BFA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class FaBaoChallengeDifficultyInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kfA;
+			return _0024cFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kfA = value;
+			_0024cFA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class FaBaoChallengeDifficultyInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KfA;
+			return _0024CFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KfA = value;
+			_0024CFA = value;
 		}
 	}
 }

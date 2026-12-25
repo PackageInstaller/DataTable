@@ -9,8 +9,8 @@ public class CampShrineHud : UIControllerBase
 	[AutoBind("./Progress_Bg/Progress", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_progress;
 
-	public void SetPg(float _1)
+	public void SetPg(float p1)
 	{
-		m_progress.fillAmount = _1;
+		m_progress.fillAmount = p1;
 	}
 }

@@ -43,9 +43,9 @@ public class GuildBuildTeamHeroItemUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		SetButtonClickListener("m_heroItemButtonEx", OnHeroItemButtonClick);
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_characterItemResPath), m_heroItemGameObject.transform);
-		charItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(gameObject);
-		charItemUIController.EventOnHeroItemClick = delegate
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_characterItemResPath), m_heroItemGameObject.transform);
+		charItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(p);
+		charItemUIController.EventOnHeroItemClick = (CharacterListItemUIController characterListItemUIController2) =>
 		{
 			if (EventOnHeroItemClick != null)
 			{
@@ -53,23 +53,23 @@ public class GuildBuildTeamHeroItemUIController : UIControllerBase
 			}
 		};
 		CharacterListItemUIController characterListItemUIController = charItemUIController;
-		characterListItemUIController.EventOnCheckBtnClick = (Action<CharacterListItemUIController>)Delegate.Combine(characterListItemUIController.EventOnCheckBtnClick, (Action<CharacterListItemUIController>)delegate
+		characterListItemUIController.EventOnCheckBtnClick = (Action<CharacterListItemUIController>)Delegate.Combine(characterListItemUIController.EventOnCheckBtnClick, (Action<CharacterListItemUIController>)((CharacterListItemUIController characterListItemUIController2) =>
 		{
 			if (EventOnHeroCheckClick != null)
 			{
 				EventOnHeroCheckClick(this);
 			}
-		});
-		charItemUIController.SetCheckBtnActive(_1: true);
+		}));
+		charItemUIController.SetCheckBtnActive(p1: true);
 	}
 
-	public void UpdateView(GuildBuildTeamUITask.GuildBuildTeamHeroUIData _1)
+	public void UpdateView(GuildBuildTeamUITask.GuildBuildTeamHeroUIData p1)
 	{
-		m_data = _1;
+		m_data = p1;
 		m_currType = GuildBuildTeamHeroItemType.Normal;
 		UpdateState();
-		CharacterShowInfo characterShowInfo = new CharacterShowInfo(_1.sActor, _1: true);
-		charItemUIController.Initialize(characterShowInfo, 0, CharacterListItemUIController.CharacterListItemType.MonterRiver);
+		CharacterShowInfo p2 = new CharacterShowInfo(p1.sActor, p2: true);
+		charItemUIController.Initialize(p2, 0, CharacterListItemUIController.CharacterListItemType.MonterRiver);
 	}
 
 	public void UpdateAdd()
@@ -100,7 +100,7 @@ public class GuildBuildTeamHeroItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnHeroItemButtonClick(UIControllerBase _1)
+	private void OnHeroItemButtonClick(UIControllerBase p1)
 	{
 		switch (m_currType)
 		{

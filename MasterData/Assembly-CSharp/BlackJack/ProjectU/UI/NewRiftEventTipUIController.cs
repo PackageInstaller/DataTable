@@ -16,33 +16,33 @@ public class NewRiftEventTipUIController : NewEventTipUIController
 		transform.Find("ShowEndButton").GetComponent<Button>().onClick.AddListener(OnCloseBtnClick);
 	}
 
-	public void ShowRiftNewEvent(List<string> _1, Action _1 = null)
+	public void ShowRiftNewEvent(List<string> p1, Action p2 = null)
 	{
-		if (_1 != null && _1.Count >= 1)
+		if (p1 != null && p1.Count >= 1)
 		{
-			m_newRiftEvents.AddRange(_1);
-			ShowRiftNewEventImp(_1);
+			m_newRiftEvents.AddRange(p1);
+			ShowRiftNewEventImp(p2);
 		}
 	}
 
-	protected void ShowRiftNewEventImp(Action _1 = null)
+	protected void ShowRiftNewEventImp(Action p1 = null)
 	{
-		m_onEnd = _1;
+		m_onEnd = p1;
 		if (m_newRiftEvents.Count < 1)
 		{
-			m_panelStateCtrl.SetActiveSafely(_1: false);
-			if (_1 != null)
+			m_panelStateCtrl.SetActiveSafely(p2: false);
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 			return;
 		}
 		string text = m_newRiftEvents.get_Item(m_newRiftEvents.Count - 1);
 		m_newRiftEvents.RemoveAt(m_newRiftEvents.Count - 1);
 		m_titleText.text = text;
-		m_panelStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_panelStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			ShowRiftNewEventImp(_1);
+			ShowRiftNewEventImp(p1);
 		});
 	}
 
@@ -50,7 +50,7 @@ public class NewRiftEventTipUIController : NewEventTipUIController
 	{
 		if (m_panelStateCtrl.CheckCurrentUIStatePlaying())
 		{
-			m_panelStateCtrl.StopStateChanging(true, true);
+			m_panelStateCtrl.StopStateChanging(p1: true);
 		}
 		else
 		{

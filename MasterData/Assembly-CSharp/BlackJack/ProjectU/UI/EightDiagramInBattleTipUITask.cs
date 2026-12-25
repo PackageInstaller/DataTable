@@ -5,7 +5,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class EightDiagramInBattleTipUITask(string _1) : UITask(typeof(EightDiagramInBattleTipUITask).Name)
+public class EightDiagramInBattleTipUITask(string p1) : UITask(typeof(EightDiagramInBattleTipUITask).Name)
 {
 	private Action m_onShowEnd;
 
@@ -36,23 +36,23 @@ public class EightDiagramInBattleTipUITask(string _1) : UITask(typeof(EightDiagr
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(Action _1)
+	public static void StartUITask(Action p1)
 	{
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, typeof(EightDiagramInBattleTipUITask).Name);
-		uIIntentReturnable.SetParam("onShowEnd", _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, true);
+		uIIntentReturnable.SetParam("onShowEnd", p1);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -78,20 +78,20 @@ public class EightDiagramInBattleTipUITask(string _1) : UITask(typeof(EightDiagr
 	protected override void UpdateView()
 	{
 		m_mainCtrl.RefreshUI();
-		PlayUIProcess(m_mainCtrl.ShowMainUI(_1: true));
+		PlayUIProcess(m_mainCtrl.ShowMainUI(p1: true));
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_onShowEnd = uIIntentCustom.GetClassParam<Action>("onShowEnd");
 		}
 	}
 
-	private void OnBgBtnClick(UIControllerBase _1)
+	private void OnBgBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.ShowMainUI(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.ShowMainUI(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});

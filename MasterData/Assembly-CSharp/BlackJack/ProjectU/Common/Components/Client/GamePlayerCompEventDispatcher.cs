@@ -5,12 +5,12 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompEventDispatcher : GamePlayerCompEventDispatcherBase, IGamePlayerCompEventDispatcher, IGamePlayerEventDispatcher, IGamePlayerEventDispatcherBase, IGamePlayerCompEventDispatcherBase, IGamePlayerComp
 {
-	private GamePlayerCompCampsite _0024Pdb;
+	private GamePlayerCompCampsite _0024nDb;
 
-	private GamePlayerCompMessageNotification _0024qdb;
+	private GamePlayerCompMessageNotification _0024NDb;
 
-	public GamePlayerCompEventDispatcher(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompEventDispatcher(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -20,23 +20,23 @@ public class GamePlayerCompEventDispatcher : GamePlayerCompEventDispatcherBase, 
 		{
 			return false;
 		}
-		_0024Pdb = _0024fQB()._0024ypD<GamePlayerCompCampsite>("Campsite");
-		_0024qdb = _0024fQB()._0024ypD<GamePlayerCompMessageNotification>("MessageNotification");
+		_0024nDb = _0024NrB()._0024aQD<GamePlayerCompCampsite>("Campsite");
+		_0024NDb = _0024NrB()._0024aQD<GamePlayerCompMessageNotification>("MessageNotification");
 		return true;
 	}
 
-	public void _0024vVd(Action<int> _1)
+	public void _0024xWd(Action<int> p1)
 	{
-		_0024Pdb.EventOnOperationInCampUnlock += _1;
+		_0024nDb.EventOnOperationInCampUnlock += p1;
 	}
 
-	public void _0024VVd(Action<int> _1)
+	public void _0024XWd(Action<int> p1)
 	{
-		_0024Pdb.EventOnOperationInCampUnlock -= _1;
+		_0024nDb.EventOnOperationInCampUnlock -= p1;
 	}
 
-	public void _0024wVd(Action<NotificationMessage> _1)
+	public void _0024yWd(Action<NotificationMessage> p1)
 	{
-		_0024qdb.EventOnMessageNotify += _1;
+		_0024NDb.EventOnMessageNotify += p1;
 	}
 }

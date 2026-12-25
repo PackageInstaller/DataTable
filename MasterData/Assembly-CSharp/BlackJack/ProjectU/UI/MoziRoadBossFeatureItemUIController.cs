@@ -23,10 +23,10 @@ public class MoziRoadBossFeatureItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1, string _1)
+	public void UpdateItem(int p1, string p2)
 	{
-		m_index = _1;
-		m_featureName.SetTextSafely(_1);
+		m_index = p1;
+		m_featureName.SetTextSafely(p2);
 	}
 
 	private void OnButtonClick()

@@ -14,19 +14,19 @@ public class CampDiaryMemoryTitleUIController : UIControllerBase
 	[AutoBind("./LineItem", AutoBindAttribute.InitState.NotInit, false)]
 	private CommonUIStateController m_lineItem;
 
-	public void ShowView(ConfigDataWayPointChapterInfo _1)
+	public void ShowView(ConfigDataWayPointChapterInfo p1)
 	{
-		m_text.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		m_text.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
 	}
 
-	public void ShowView(ConfigDataCharacterInfo _1)
+	public void ShowView(ConfigDataCharacterInfo p1)
 	{
-		m_text.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		m_text.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_lineItem.SetActiveSafely(_1: false);
+		m_lineItem.SetActiveSafely(p2: false);
 	}
 }

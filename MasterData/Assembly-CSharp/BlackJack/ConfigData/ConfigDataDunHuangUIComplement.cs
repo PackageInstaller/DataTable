@@ -128,7 +128,7 @@ public sealed class ConfigDataDunHuangUIComplement : IMessage<ConfigDataDunHuang
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ChapterNameStrKey
@@ -143,7 +143,7 @@ public sealed class ConfigDataDunHuangUIComplement : IMessage<ConfigDataDunHuang
 		}
 	}
 
-	public string ChapterName => ConfigDataUtils._0024MGb(ChapterNameStrKey);
+	public string ChapterName => ConfigDataUtils._0024Shb(ChapterNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDunHuangUIComplement()
@@ -151,17 +151,17 @@ public sealed class ConfigDataDunHuangUIComplement : IMessage<ConfigDataDunHuang
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDunHuangUIComplement(ConfigDataDunHuangUIComplement _1)
+	public ConfigDataDunHuangUIComplement(ConfigDataDunHuangUIComplement p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		IsFullImage_ = _1.IsFullImage_;
-		FullImageID_ = _1.FullImageID_;
-		ImageID_ = _1.ImageID_;
-		ChpaterIndex_ = _1.ChpaterIndex_;
-		NameStrKey_ = _1.NameStrKey_;
-		ChapterNameStrKey_ = _1.ChapterNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		IsFullImage_ = p1.IsFullImage_;
+		FullImageID_ = p1.FullImageID_;
+		ImageID_ = p1.ImageID_;
+		ChpaterIndex_ = p1.ChpaterIndex_;
+		NameStrKey_ = p1.NameStrKey_;
+		ChapterNameStrKey_ = p1.ChapterNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,51 +171,51 @@ public sealed class ConfigDataDunHuangUIComplement : IMessage<ConfigDataDunHuang
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDunHuangUIComplement);
+		return Equals(p1 as ConfigDataDunHuangUIComplement);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDunHuangUIComplement _1)
+	public bool Equals(ConfigDataDunHuangUIComplement p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (IsFullImage != _1.IsFullImage)
+		if (IsFullImage != p1.IsFullImage)
 		{
 			return false;
 		}
-		if (FullImageID != _1.FullImageID)
+		if (FullImageID != p1.FullImageID)
 		{
 			return false;
 		}
-		if (ImageID != _1.ImageID)
+		if (ImageID != p1.ImageID)
 		{
 			return false;
 		}
-		if (ChpaterIndex != _1.ChpaterIndex)
+		if (ChpaterIndex != p1.ChpaterIndex)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (ChapterNameStrKey != _1.ChapterNameStrKey)
+		if (ChapterNameStrKey != p1.ChapterNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -264,46 +264,46 @@ public sealed class ConfigDataDunHuangUIComplement : IMessage<ConfigDataDunHuang
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (IsFullImage)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsFullImage);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsFullImage);
 		}
 		if (FullImageID != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(FullImageID);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(FullImageID);
 		}
 		if (ImageID != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ImageID);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ImageID);
 		}
 		if (ChpaterIndex != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ChpaterIndex);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ChpaterIndex);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (ChapterNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(ChapterNameStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(ChapterNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -347,73 +347,73 @@ public sealed class ConfigDataDunHuangUIComplement : IMessage<ConfigDataDunHuang
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDunHuangUIComplement _1)
+	public void MergeFrom(ConfigDataDunHuangUIComplement p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.IsFullImage)
+			if (p1.IsFullImage)
 			{
-				IsFullImage = _1.IsFullImage;
+				IsFullImage = p1.IsFullImage;
 			}
-			if (_1.FullImageID != 0)
+			if (p1.FullImageID != 0)
 			{
-				FullImageID = _1.FullImageID;
+				FullImageID = p1.FullImageID;
 			}
-			if (_1.ImageID != 0)
+			if (p1.ImageID != 0)
 			{
-				ImageID = _1.ImageID;
+				ImageID = p1.ImageID;
 			}
-			if (_1.ChpaterIndex != 0)
+			if (p1.ChpaterIndex != 0)
 			{
-				ChpaterIndex = _1.ChpaterIndex;
+				ChpaterIndex = p1.ChpaterIndex;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.ChapterNameStrKey.Length != 0)
+			if (p1.ChapterNameStrKey.Length != 0)
 			{
-				ChapterNameStrKey = _1.ChapterNameStrKey;
+				ChapterNameStrKey = p1.ChapterNameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				IsFullImage = _1.ReadBool();
+				IsFullImage = p1.ReadBool();
 				break;
 			case 32u:
-				FullImageID = _1.ReadInt32();
+				FullImageID = p1.ReadInt32();
 				break;
 			case 40u:
-				ImageID = _1.ReadInt32();
+				ImageID = p1.ReadInt32();
 				break;
 			case 48u:
-				ChpaterIndex = _1.ReadInt32();
+				ChpaterIndex = p1.ReadInt32();
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				ChapterNameStrKey = string.Intern(_1.ReadString());
+				ChapterNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

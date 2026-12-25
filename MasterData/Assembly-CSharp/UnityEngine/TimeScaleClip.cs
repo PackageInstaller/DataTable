@@ -11,10 +11,10 @@ public class TimeScaleClip : PlayableAsset, ITimelineClipAsset
 
 	public ClipCaps clipCaps => ClipCaps.None;
 
-	public override Playable CreatePlayable(PlayableGraph _1, GameObject _1)
+	public override Playable CreatePlayable(PlayableGraph p1, GameObject p2)
 	{
 		TimeScaleBehaviour timeScaleBehaviour = new TimeScaleBehaviour();
 		timeScaleBehaviour.mCurve = mCurve;
-		return ScriptPlayable<TimeScaleBehaviour>.Create(_1, timeScaleBehaviour);
+		return ScriptPlayable<TimeScaleBehaviour>.Create(p1, timeScaleBehaviour);
 	}
 }

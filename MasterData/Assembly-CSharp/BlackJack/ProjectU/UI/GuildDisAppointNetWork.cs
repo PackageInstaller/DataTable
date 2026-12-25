@@ -7,9 +7,9 @@ public class GuildDisAppointNetWork : NetWorkTaskBase
 {
 	private string m_targetUserid;
 
-	public GuildDisAppointNetWork(string _1)
+	public GuildDisAppointNetWork(string p1)
 	{
-		m_targetUserid = _1;
+		m_targetUserid = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,9 +40,9 @@ public class GuildDisAppointNetWork : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGuildDismiss(int _1, string _1)
+	private void OnGuildDismiss(int p1, string p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -12,11 +12,11 @@ public class DivineWeaponAchievementBattleFinish : NetWorkTaskBase
 
 	private BattleRecord m_battleRecord;
 
-	public DivineWeaponAchievementBattleFinish(int _1, int _1, BattleRecord _1)
+	public DivineWeaponAchievementBattleFinish(int p1, int p2, BattleRecord p3)
 	{
-		m_charId = _1;
-		m_achievementId = _1;
-		m_battleRecord = _1;
+		m_charId = p1;
+		m_achievementId = p2;
+		m_battleRecord = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,11 +34,11 @@ public class DivineWeaponAchievementBattleFinish : NetWorkTaskBase
 		}
 	}
 
-	protected void OnDivineWeaponEnhance(int _1, int _1, int _1, bool _1)
+	protected void OnDivineWeaponEnhance(int p1, int p2, int p3, bool p4)
 	{
-		Result = _1;
-		m_charId = _1;
-		m_achievementId = _1;
+		Result = p1;
+		m_charId = p2;
+		m_achievementId = p3;
 		OnTransactionComplete();
 	}
 

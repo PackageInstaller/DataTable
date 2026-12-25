@@ -38,21 +38,21 @@ public class GDTribulationRankUIBossTipController : UIControllerBase
 		m_reinforceBtn.onClick.AddListener(OnReinforceClick);
 	}
 
-	public void UpdatePanel(int _1, int _1, GDTribulationBattleRecordInfo _1)
+	public void UpdatePanel(int p1, int p2, GDTribulationBattleRecordInfo p3)
 	{
-		ConfigDataGDTribulationBossBattleInfo configDataGDTribulationBossBattleInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationBossBattleInfo(_1);
-		if (configDataGDTribulationBossBattleInfo == null || _1 == null)
+		ConfigDataGDTribulationBossBattleInfo configDataGDTribulationBossBattleInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationBossBattleInfo(p2);
+		if (configDataGDTribulationBossBattleInfo == null || p3 == null)
 		{
 			return;
 		}
 		m_bossImage.sprite = AssetUtility.GetSprite(configDataGDTribulationBossBattleInfo.BossIconResPath);
-		int num = 0;
-		foreach (CharSimpleInfo charInfo in _1.CharInfos)
+		int p4 = 0;
+		foreach (CharSimpleInfo charInfo in p3.CharInfos)
 		{
-			m_charPool.Refresh(num++, out var _).UpdatePanel(charInfo, _1.SPCharIds.ContainsKey(charInfo.CharId));
+			m_charPool.Refresh(p4++, out var _).UpdatePanel(charInfo, p3.SPCharIds.ContainsKey(charInfo.CharId));
 		}
-		m_charPool.DeactiveFrom(num);
-		m_recordInfo = _1;
+		m_charPool.DeactiveFrom(p4);
+		m_recordInfo = p3;
 		m_reinforceInfoCtrl?.Hide();
 		m_reinforceBtn.SetActiveSafely(!m_recordInfo.ReInforceSkills.IsNullOrEmpty());
 	}

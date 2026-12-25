@@ -13,9 +13,9 @@ public class WuDaoCupAffixDescItemUIController : UIControllerBase
 	[AutoBind("./DetailText", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_descText;
 
-	public void UpdateItem(ConfigDataWuDaoCupAffixInfo _1)
+	public void UpdateItem(ConfigDataWuDaoCupAffixInfo p1)
 	{
-		m_titleText.SetTextSafely((_1 != null) ? _1.Name : string.Empty);
-		m_descText.SetTextSafely((_1 != null) ? _1.Desc : string.Empty);
+		m_titleText.SetTextSafely((p1 != null) ? p1.Name : string.Empty);
+		m_descText.SetTextSafely((p1 != null) ? p1.Desc : string.Empty);
 	}
 }

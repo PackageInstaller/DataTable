@@ -33,33 +33,33 @@ public class XuanYuanSwordBGChainController : PrefabControllerBase
 		m_particleSystem = list2.get_Item(0).GetComponent<ParticleSystem>();
 	}
 
-	public void PlayDisappearEffect(WangZuoParam _1, Action<int> _1)
+	public void PlayDisappearEffect(WangZuoParam p1, Action<int> p2)
 	{
-		m_wangZuoParam = _1;
-		EventOnChainBreakEnd = _1;
+		m_wangZuoParam = p1;
+		EventOnChainBreakEnd = p2;
 		StartCoroutine(OnPlayDisappearEffect());
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 		if (m_chainObj != null)
 		{
-			m_chainObj.SetActiveSafely(_1);
+			m_chainObj.SetActiveSafely(p1);
 		}
 		if (m_particleSystem != null)
 		{
-			m_particleSystem.SetActiveSafely(_1: false);
+			m_particleSystem.SetActiveSafely(p2: false);
 		}
 	}
 
 	private IEnumerator OnPlayDisappearEffect()
 	{
 		m_particleSystem.Stop();
-		m_particleSystem.SetActiveSafely(_1: true);
+		m_particleSystem.SetActiveSafely(p2: true);
 		m_particleSystem.Play();
 		yield return new WaitForSeconds(m_wangZuoParam.chainDisappearTime);
-		m_chainObj.SetActiveSafely(_1: false);
+		m_chainObj.SetActiveSafely(p2: false);
 		float num = m_wangZuoParam.chainBreakTime - m_wangZuoParam.chainDisappearTime;
 		yield return new WaitForSeconds((num > 0f) ? num : 0f);
 		OnPlayDisappearEffectEnd();
@@ -67,7 +67,7 @@ public class XuanYuanSwordBGChainController : PrefabControllerBase
 
 	private void OnPlayDisappearEffectEnd()
 	{
-		SetActive(_1: false);
+		SetActive(p1: false);
 		if (EventOnChainBreakEnd != null)
 		{
 			EventOnChainBreakEnd(EndingId);

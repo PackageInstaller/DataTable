@@ -50,24 +50,24 @@ public class GuildRecommendListUIController : MonoBehaviour
 		scrollView = transform.GetComponent<LoopVerticalScrollRect>();
 		m_objectPool = transform.GetComponent<EasyObjectPool>();
 		GameObjectUtility.AddControllerToGameObject<GuildListItemController>(m_objectPool.poolInfo[0].prefab);
-		m_objectPool.poolInfo[0].prefab.gameObject.SetActiveSafely(_1: false);
+		m_objectPool.poolInfo[0].prefab.gameObject.SetActiveSafely(p2: false);
 		m_objectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_objectPool.CreatePools();
 	}
 
-	public void ShowList(List<GuildSummaryInfo> _1)
+	public void ShowList(List<GuildSummaryInfo> p1)
 	{
-		guildList = _1;
+		guildList = p1;
 		selectInfo = null;
 		scrollView.totalCount = ((guildList != null) ? guildList.Count : 0);
 		scrollView.RefillCells();
-		int num = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024zyD().Count() : 0);
+		int num = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024bZD().Count() : 0);
 		m_inviteButton.transform.parent.SetActiveSafely(num > 0);
 	}
 
-	public void SelectGuild(GuildSummaryInfo _1)
+	public void SelectGuild(GuildSummaryInfo p1)
 	{
-		selectInfo = _1;
+		selectInfo = p1;
 		m_applyButton.interactable = ((selectInfo == null || !selectInfo.HaveSendJoinReq) ? true : false);
 		if (null == scrollView || null == scrollView.content)
 		{
@@ -79,30 +79,30 @@ public class GuildRecommendListUIController : MonoBehaviour
 			GuildListItemController component = content.GetChild(i).GetComponent<GuildListItemController>();
 			if (component != null)
 			{
-				component.UpdateSelect(_1);
+				component.UpdateSelect(p1);
 			}
 		}
 	}
 
-	protected void OnPoolObjectCreated(string _1, GameObject _1)
+	protected void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		GuildListItemController component = _1.GetComponent<GuildListItemController>();
+		GuildListItemController component = p2.GetComponent<GuildListItemController>();
 		component.Init(component);
 		component.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnUIItemNeedFill));
 		component.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemClick, new Action<UIControllerBase>(OnUIItemClick));
 	}
 
-	protected void OnUIItemNeedFill(UIControllerBase _1)
+	protected void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		GuildListItemController guildListItemController = _1 as GuildListItemController;
-		GuildSummaryInfo guildSummaryInfo = ((guildList != null && guildList.Count > guildListItemController.ItemIndex) ? guildList.get_Item(guildListItemController.ItemIndex) : null);
-		guildListItemController.ShowInfo(guildSummaryInfo);
+		GuildListItemController guildListItemController = p1 as GuildListItemController;
+		GuildSummaryInfo p2 = ((guildList != null && guildList.Count > guildListItemController.ItemIndex) ? guildList.get_Item(guildListItemController.ItemIndex) : null);
+		guildListItemController.ShowInfo(p2);
 		guildListItemController.UpdateSelect(selectInfo);
 	}
 
-	protected void OnUIItemClick(UIControllerBase _1)
+	protected void OnUIItemClick(UIControllerBase p1)
 	{
-		GuildListItemController guildListItemController = _1 as GuildListItemController;
+		GuildListItemController guildListItemController = p1 as GuildListItemController;
 		AudioPlayUtility.PlaySoundIndependently("UI_BangHui_ButtonClick");
 		SelectGuild(guildListItemController.guildSummaryInfo);
 	}
@@ -140,7 +140,7 @@ public class GuildRecommendListUIController : MonoBehaviour
 		}
 	}
 
-	private void OnSearchInputValueChange(string _1)
+	private void OnSearchInputValueChange(string p1)
 	{
 		if (string.IsNullOrEmpty(m_searchInput.text))
 		{
@@ -148,11 +148,11 @@ public class GuildRecommendListUIController : MonoBehaviour
 		}
 	}
 
-	private void OnSubmitSearchText(string _1)
+	private void OnSubmitSearchText(string p1)
 	{
 		string text = m_searchInput.text;
 		text = (string.IsNullOrEmpty(text) ? text : CommonUtility.FilterEmoji(text));
-		m_searchInput.text = (string.IsNullOrEmpty(text) ? text : Singleton<SensitiveWordManager>.Default._0024Ldb("", text));
+		m_searchInput.text = (string.IsNullOrEmpty(text) ? text : Singleton<SensitiveWordManager>.Default._0024rDb("", text));
 	}
 
 	private void OnManifestoClick()

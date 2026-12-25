@@ -61,12 +61,12 @@ public sealed class DailyItemGrantInfo : IMessage<DailyItemGrantInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public DailyItemGrantInfo(DailyItemGrantInfo _1)
+	public DailyItemGrantInfo(DailyItemGrantInfo p1)
 		: this()
 	{
-		TimePoint_ = _1.TimePoint_;
-		YaoChen_ = _1.YaoChen_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TimePoint_ = p1.TimePoint_;
+		YaoChen_ = p1.YaoChen_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class DailyItemGrantInfo : IMessage<DailyItemGrantInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as DailyItemGrantInfo);
+		return Equals(p1 as DailyItemGrantInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(DailyItemGrantInfo _1)
+	public bool Equals(DailyItemGrantInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TimePoint != _1.TimePoint)
+		if (TimePoint != p1.TimePoint)
 		{
 			return false;
 		}
-		if (YaoChen != _1.YaoChen)
+		if (YaoChen != p1.YaoChen)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class DailyItemGrantInfo : IMessage<DailyItemGrantInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TimePoint != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TimePoint);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TimePoint);
 		}
 		if (YaoChen != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(YaoChen);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(YaoChen);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class DailyItemGrantInfo : IMessage<DailyItemGrantInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(DailyItemGrantInfo _1)
+	public void MergeFrom(DailyItemGrantInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TimePoint != 0)
+			if (p1.TimePoint != 0)
 			{
-				TimePoint = _1.TimePoint;
+				TimePoint = p1.TimePoint;
 			}
-			if (_1.YaoChen != 0)
+			if (p1.YaoChen != 0)
 			{
-				YaoChen = _1.YaoChen;
+				YaoChen = p1.YaoChen;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TimePoint = _1.ReadInt32();
+				TimePoint = p1.ReadInt32();
 				break;
 			case 16u:
-				YaoChen = _1.ReadInt32();
+				YaoChen = p1.ReadInt32();
 				break;
 			}
 		}

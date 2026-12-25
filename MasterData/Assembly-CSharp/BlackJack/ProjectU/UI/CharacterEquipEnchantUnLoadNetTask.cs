@@ -10,10 +10,10 @@ public sealed class CharacterEquipEnchantUnLoadNetTask : NetWorkTaskBase
 
 	private CharacterEquipType m_equiptp;
 
-	public CharacterEquipEnchantUnLoadNetTask(int _1, CharacterEquipType _1)
+	public CharacterEquipEnchantUnLoadNetTask(int p1, CharacterEquipType p2)
 	{
-		m_charId = _1;
-		m_equiptp = _1;
+		m_charId = p1;
+		m_equiptp = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,10 +34,10 @@ public sealed class CharacterEquipEnchantUnLoadNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnCharacterEquipEnhanceUnLoadAck(int _1, int _1, CharacterEquipType _1)
+	private void OnCharacterEquipEnhanceUnLoadAck(int p1, int p2, CharacterEquipType p3)
 	{
-		Result = _1;
-		m_charId = _1;
+		Result = p1;
+		m_charId = p2;
 		Stop();
 	}
 

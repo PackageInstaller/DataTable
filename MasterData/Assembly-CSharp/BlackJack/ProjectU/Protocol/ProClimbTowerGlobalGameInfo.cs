@@ -105,15 +105,15 @@ public sealed class ProClimbTowerGlobalGameInfo : IMessage<ProClimbTowerGlobalGa
 	}
 
 	[DebuggerNonUserCode]
-	public ProClimbTowerGlobalGameInfo(ProClimbTowerGlobalGameInfo _1)
+	public ProClimbTowerGlobalGameInfo(ProClimbTowerGlobalGameInfo p1)
 		: this()
 	{
-		TowerId_ = _1.TowerId_;
-		EventCompletedCountRecord_ = _1.EventCompletedCountRecord_.Clone();
-		DailyChallengeCount_ = _1.DailyChallengeCount_;
-		UnlockedDifficulty_ = _1.UnlockedDifficulty_;
-		FinishCount_ = _1.FinishCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TowerId_ = p1.TowerId_;
+		EventCompletedCountRecord_ = p1.EventCompletedCountRecord_.Clone();
+		DailyChallengeCount_ = p1.DailyChallengeCount_;
+		UnlockedDifficulty_ = p1.UnlockedDifficulty_;
+		FinishCount_ = p1.FinishCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ProClimbTowerGlobalGameInfo : IMessage<ProClimbTowerGlobalGa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProClimbTowerGlobalGameInfo);
+		return Equals(p1 as ProClimbTowerGlobalGameInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProClimbTowerGlobalGameInfo _1)
+	public bool Equals(ProClimbTowerGlobalGameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TowerId != _1.TowerId)
+		if (TowerId != p1.TowerId)
 		{
 			return false;
 		}
-		if (!EventCompletedCountRecord.Equals(_1.EventCompletedCountRecord))
+		if (!EventCompletedCountRecord.Equals(p1.EventCompletedCountRecord))
 		{
 			return false;
 		}
-		if (DailyChallengeCount != _1.DailyChallengeCount)
+		if (DailyChallengeCount != p1.DailyChallengeCount)
 		{
 			return false;
 		}
-		if (UnlockedDifficulty != _1.UnlockedDifficulty)
+		if (UnlockedDifficulty != p1.UnlockedDifficulty)
 		{
 			return false;
 		}
-		if (FinishCount != _1.FinishCount)
+		if (FinishCount != p1.FinishCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ProClimbTowerGlobalGameInfo : IMessage<ProClimbTowerGlobalGa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TowerId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TowerId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TowerId);
 		}
-		EventCompletedCountRecord_.WriteTo(_1, _map_EventCompletedCountRecord_codec);
+		EventCompletedCountRecord_.WriteTo(p1, _map_EventCompletedCountRecord_codec);
 		if (DailyChallengeCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(DailyChallengeCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(DailyChallengeCount);
 		}
 		if (UnlockedDifficulty != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(UnlockedDifficulty);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(UnlockedDifficulty);
 		}
 		if (FinishCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(FinishCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(FinishCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,56 +255,56 @@ public sealed class ProClimbTowerGlobalGameInfo : IMessage<ProClimbTowerGlobalGa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProClimbTowerGlobalGameInfo _1)
+	public void MergeFrom(ProClimbTowerGlobalGameInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TowerId != 0)
+			if (p1.TowerId != 0)
 			{
-				TowerId = _1.TowerId;
+				TowerId = p1.TowerId;
 			}
-			EventCompletedCountRecord_.Add(_1.EventCompletedCountRecord_);
-			if (_1.DailyChallengeCount != 0)
+			EventCompletedCountRecord_.Add(p1.EventCompletedCountRecord_);
+			if (p1.DailyChallengeCount != 0)
 			{
-				DailyChallengeCount = _1.DailyChallengeCount;
+				DailyChallengeCount = p1.DailyChallengeCount;
 			}
-			if (_1.UnlockedDifficulty != 0)
+			if (p1.UnlockedDifficulty != 0)
 			{
-				UnlockedDifficulty = _1.UnlockedDifficulty;
+				UnlockedDifficulty = p1.UnlockedDifficulty;
 			}
-			if (_1.FinishCount != 0)
+			if (p1.FinishCount != 0)
 			{
-				FinishCount = _1.FinishCount;
+				FinishCount = p1.FinishCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TowerId = _1.ReadInt32();
+				TowerId = p1.ReadInt32();
 				break;
 			case 18u:
-				EventCompletedCountRecord_.AddEntriesFrom(_1, _map_EventCompletedCountRecord_codec);
+				EventCompletedCountRecord_.AddEntriesFrom(p1, _map_EventCompletedCountRecord_codec);
 				break;
 			case 24u:
-				DailyChallengeCount = _1.ReadInt32();
+				DailyChallengeCount = p1.ReadInt32();
 				break;
 			case 32u:
-				UnlockedDifficulty = _1.ReadInt32();
+				UnlockedDifficulty = p1.ReadInt32();
 				break;
 			case 40u:
-				FinishCount = _1.ReadInt32();
+				FinishCount = p1.ReadInt32();
 				break;
 			}
 		}

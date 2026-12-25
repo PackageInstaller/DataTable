@@ -350,7 +350,7 @@ public sealed class ConfigDataUnrealSeaSetting : IMessage<ConfigDataUnrealSeaSet
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	public bool IsAnniversarySupport()
 	{
@@ -363,29 +363,29 @@ public sealed class ConfigDataUnrealSeaSetting : IMessage<ConfigDataUnrealSeaSet
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUnrealSeaSetting(ConfigDataUnrealSeaSetting _1)
+	public ConfigDataUnrealSeaSetting(ConfigDataUnrealSeaSetting p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Video_ = _1.Video_;
-		VideoEnd_ = _1.VideoEnd_;
-		StartTimeline_ = _1.StartTimeline_;
-		ActivityType_ = _1.ActivityType_;
-		Scene_ = _1.Scene_;
-		BGM_ = _1.BGM_;
-		ActivityID_ = _1.ActivityID_;
-		Quit_ = _1.Quit_;
-		StartID_ = _1.StartID_;
-		EndID_ = _1.EndID_;
-		RewardStartID_ = _1.RewardStartID_;
-		RewardEndID_ = _1.RewardEndID_;
-		StoreID_ = _1.StoreID_;
-		UI_ = _1.UI_;
-		SweepItem_ = _1.SweepItem_;
-		PrefabResPath_ = _1.PrefabResPath_;
-		BossChallengeID_ = _1.BossChallengeID_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Video_ = p1.Video_;
+		VideoEnd_ = p1.VideoEnd_;
+		StartTimeline_ = p1.StartTimeline_;
+		ActivityType_ = p1.ActivityType_;
+		Scene_ = p1.Scene_;
+		BGM_ = p1.BGM_;
+		ActivityID_ = p1.ActivityID_;
+		Quit_ = p1.Quit_;
+		StartID_ = p1.StartID_;
+		EndID_ = p1.EndID_;
+		RewardStartID_ = p1.RewardStartID_;
+		RewardEndID_ = p1.RewardEndID_;
+		StoreID_ = p1.StoreID_;
+		UI_ = p1.UI_;
+		SweepItem_ = p1.SweepItem_;
+		PrefabResPath_ = p1.PrefabResPath_;
+		BossChallengeID_ = p1.BossChallengeID_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -395,99 +395,99 @@ public sealed class ConfigDataUnrealSeaSetting : IMessage<ConfigDataUnrealSeaSet
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUnrealSeaSetting);
+		return Equals(p1 as ConfigDataUnrealSeaSetting);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUnrealSeaSetting _1)
+	public bool Equals(ConfigDataUnrealSeaSetting p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Video != _1.Video)
+		if (Video != p1.Video)
 		{
 			return false;
 		}
-		if (VideoEnd != _1.VideoEnd)
+		if (VideoEnd != p1.VideoEnd)
 		{
 			return false;
 		}
-		if (StartTimeline != _1.StartTimeline)
+		if (StartTimeline != p1.StartTimeline)
 		{
 			return false;
 		}
-		if (ActivityType != _1.ActivityType)
+		if (ActivityType != p1.ActivityType)
 		{
 			return false;
 		}
-		if (Scene != _1.Scene)
+		if (Scene != p1.Scene)
 		{
 			return false;
 		}
-		if (BGM != _1.BGM)
+		if (BGM != p1.BGM)
 		{
 			return false;
 		}
-		if (ActivityID != _1.ActivityID)
+		if (ActivityID != p1.ActivityID)
 		{
 			return false;
 		}
-		if (Quit != _1.Quit)
+		if (Quit != p1.Quit)
 		{
 			return false;
 		}
-		if (StartID != _1.StartID)
+		if (StartID != p1.StartID)
 		{
 			return false;
 		}
-		if (EndID != _1.EndID)
+		if (EndID != p1.EndID)
 		{
 			return false;
 		}
-		if (RewardStartID != _1.RewardStartID)
+		if (RewardStartID != p1.RewardStartID)
 		{
 			return false;
 		}
-		if (RewardEndID != _1.RewardEndID)
+		if (RewardEndID != p1.RewardEndID)
 		{
 			return false;
 		}
-		if (StoreID != _1.StoreID)
+		if (StoreID != p1.StoreID)
 		{
 			return false;
 		}
-		if (UI != _1.UI)
+		if (UI != p1.UI)
 		{
 			return false;
 		}
-		if (SweepItem != _1.SweepItem)
+		if (SweepItem != p1.SweepItem)
 		{
 			return false;
 		}
-		if (PrefabResPath != _1.PrefabResPath)
+		if (PrefabResPath != p1.PrefabResPath)
 		{
 			return false;
 		}
-		if (BossChallengeID != _1.BossChallengeID)
+		if (BossChallengeID != p1.BossChallengeID)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -584,106 +584,106 @@ public sealed class ConfigDataUnrealSeaSetting : IMessage<ConfigDataUnrealSeaSet
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Video != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Video);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Video);
 		}
 		if (VideoEnd != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(VideoEnd);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(VideoEnd);
 		}
 		if (StartTimeline.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(StartTimeline);
+			p1.WriteRawTag(42);
+			p1.WriteString(StartTimeline);
 		}
 		if (ActivityType != OperationalActivityType.OperationalActivityType_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)ActivityType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)ActivityType);
 		}
 		if (Scene.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(Scene);
+			p1.WriteRawTag(58);
+			p1.WriteString(Scene);
 		}
 		if (BGM.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(BGM);
+			p1.WriteRawTag(66);
+			p1.WriteString(BGM);
 		}
 		if (ActivityID != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(ActivityID);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(ActivityID);
 		}
 		if (Quit != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Quit);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Quit);
 		}
 		if (StartID != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(StartID);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(StartID);
 		}
 		if (EndID != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(EndID);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(EndID);
 		}
 		if (RewardStartID != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(RewardStartID);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(RewardStartID);
 		}
 		if (RewardEndID != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(RewardEndID);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(RewardEndID);
 		}
 		if (StoreID != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(StoreID);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(StoreID);
 		}
 		if (UI != UnrealSeaUI.UnrealSeaUI_Default)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteEnum((int)UI);
+			p1.WriteRawTag(128, 1);
+			p1.WriteEnum((int)UI);
 		}
 		if (SweepItem != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(SweepItem);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(SweepItem);
 		}
 		if (PrefabResPath.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(PrefabResPath);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(PrefabResPath);
 		}
 		if (BossChallengeID != 0)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt32(BossChallengeID);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt32(BossChallengeID);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(162, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(162, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -775,157 +775,157 @@ public sealed class ConfigDataUnrealSeaSetting : IMessage<ConfigDataUnrealSeaSet
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUnrealSeaSetting _1)
+	public void MergeFrom(ConfigDataUnrealSeaSetting p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Video != 0)
+			if (p1.Video != 0)
 			{
-				Video = _1.Video;
+				Video = p1.Video;
 			}
-			if (_1.VideoEnd != 0)
+			if (p1.VideoEnd != 0)
 			{
-				VideoEnd = _1.VideoEnd;
+				VideoEnd = p1.VideoEnd;
 			}
-			if (_1.StartTimeline.Length != 0)
+			if (p1.StartTimeline.Length != 0)
 			{
-				StartTimeline = _1.StartTimeline;
+				StartTimeline = p1.StartTimeline;
 			}
-			if (_1.ActivityType != OperationalActivityType.OperationalActivityType_None)
+			if (p1.ActivityType != OperationalActivityType.OperationalActivityType_None)
 			{
-				ActivityType = _1.ActivityType;
+				ActivityType = p1.ActivityType;
 			}
-			if (_1.Scene.Length != 0)
+			if (p1.Scene.Length != 0)
 			{
-				Scene = _1.Scene;
+				Scene = p1.Scene;
 			}
-			if (_1.BGM.Length != 0)
+			if (p1.BGM.Length != 0)
 			{
-				BGM = _1.BGM;
+				BGM = p1.BGM;
 			}
-			if (_1.ActivityID != 0)
+			if (p1.ActivityID != 0)
 			{
-				ActivityID = _1.ActivityID;
+				ActivityID = p1.ActivityID;
 			}
-			if (_1.Quit != 0)
+			if (p1.Quit != 0)
 			{
-				Quit = _1.Quit;
+				Quit = p1.Quit;
 			}
-			if (_1.StartID != 0)
+			if (p1.StartID != 0)
 			{
-				StartID = _1.StartID;
+				StartID = p1.StartID;
 			}
-			if (_1.EndID != 0)
+			if (p1.EndID != 0)
 			{
-				EndID = _1.EndID;
+				EndID = p1.EndID;
 			}
-			if (_1.RewardStartID != 0)
+			if (p1.RewardStartID != 0)
 			{
-				RewardStartID = _1.RewardStartID;
+				RewardStartID = p1.RewardStartID;
 			}
-			if (_1.RewardEndID != 0)
+			if (p1.RewardEndID != 0)
 			{
-				RewardEndID = _1.RewardEndID;
+				RewardEndID = p1.RewardEndID;
 			}
-			if (_1.StoreID != 0)
+			if (p1.StoreID != 0)
 			{
-				StoreID = _1.StoreID;
+				StoreID = p1.StoreID;
 			}
-			if (_1.UI != UnrealSeaUI.UnrealSeaUI_Default)
+			if (p1.UI != UnrealSeaUI.UnrealSeaUI_Default)
 			{
-				UI = _1.UI;
+				UI = p1.UI;
 			}
-			if (_1.SweepItem != 0)
+			if (p1.SweepItem != 0)
 			{
-				SweepItem = _1.SweepItem;
+				SweepItem = p1.SweepItem;
 			}
-			if (_1.PrefabResPath.Length != 0)
+			if (p1.PrefabResPath.Length != 0)
 			{
-				PrefabResPath = _1.PrefabResPath;
+				PrefabResPath = p1.PrefabResPath;
 			}
-			if (_1.BossChallengeID != 0)
+			if (p1.BossChallengeID != 0)
 			{
-				BossChallengeID = _1.BossChallengeID;
+				BossChallengeID = p1.BossChallengeID;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Video = _1.ReadInt32();
+				Video = p1.ReadInt32();
 				break;
 			case 32u:
-				VideoEnd = _1.ReadInt32();
+				VideoEnd = p1.ReadInt32();
 				break;
 			case 42u:
-				StartTimeline = string.Intern(_1.ReadString());
+				StartTimeline = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				ActivityType_ = (OperationalActivityType)_1.ReadEnum();
+				ActivityType_ = (OperationalActivityType)p1.ReadEnum();
 				break;
 			case 58u:
-				Scene = string.Intern(_1.ReadString());
+				Scene = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				BGM = string.Intern(_1.ReadString());
+				BGM = string.Intern(p1.ReadString());
 				break;
 			case 72u:
-				ActivityID = _1.ReadInt32();
+				ActivityID = p1.ReadInt32();
 				break;
 			case 80u:
-				Quit = _1.ReadInt32();
+				Quit = p1.ReadInt32();
 				break;
 			case 88u:
-				StartID = _1.ReadInt32();
+				StartID = p1.ReadInt32();
 				break;
 			case 96u:
-				EndID = _1.ReadInt32();
+				EndID = p1.ReadInt32();
 				break;
 			case 104u:
-				RewardStartID = _1.ReadInt32();
+				RewardStartID = p1.ReadInt32();
 				break;
 			case 112u:
-				RewardEndID = _1.ReadInt32();
+				RewardEndID = p1.ReadInt32();
 				break;
 			case 120u:
-				StoreID = _1.ReadInt32();
+				StoreID = p1.ReadInt32();
 				break;
 			case 128u:
-				UI_ = (UnrealSeaUI)_1.ReadEnum();
+				UI_ = (UnrealSeaUI)p1.ReadEnum();
 				break;
 			case 136u:
-				SweepItem = _1.ReadInt32();
+				SweepItem = p1.ReadInt32();
 				break;
 			case 146u:
-				PrefabResPath = string.Intern(_1.ReadString());
+				PrefabResPath = string.Intern(p1.ReadString());
 				break;
 			case 152u:
-				BossChallengeID = _1.ReadInt32();
+				BossChallengeID = p1.ReadInt32();
 				break;
 			case 162u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

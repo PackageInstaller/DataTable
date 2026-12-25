@@ -30,23 +30,23 @@ public sealed class PreviewRewardUIController : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_panelState;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(List<BagItem> _1, bool _1 = false)
+	public void UpdateView(List<BagItem> p1, bool p2 = false)
 	{
 		m_itemPool.Deactive();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("in PreviewRewardUIController, UpdateView error!");
 			return;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			m_itemPool.Allocate(out var _).ShowView(_1.get_Item(i), _1.get_Item(i).m_count > 0, _1);
+			m_itemPool.Allocate(out var _).ShowView(p1.get_Item(i), p1.get_Item(i).m_count > 0, p2);
 		}
 	}
 
@@ -54,6 +54,6 @@ public sealed class PreviewRewardUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_itemPool.Setup(m_listItemObj, m_contentObj);
-		m_listItemObj.SetActiveSafely(_1: false);
+		m_listItemObj.SetActiveSafely(p2: false);
 	}
 }

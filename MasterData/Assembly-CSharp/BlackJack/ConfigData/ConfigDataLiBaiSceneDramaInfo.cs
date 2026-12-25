@@ -129,16 +129,16 @@ public sealed class ConfigDataLiBaiSceneDramaInfo : IMessage<ConfigDataLiBaiScen
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataLiBaiSceneDramaInfo(ConfigDataLiBaiSceneDramaInfo _1)
+	public ConfigDataLiBaiSceneDramaInfo(ConfigDataLiBaiSceneDramaInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnrealSceneID_ = _1.UnrealSceneID_;
-		Time_ = _1.Time_;
-		HideAINPC_ = _1.HideAINPC_;
-		HideLevelNPC_ = _1.HideLevelNPC_;
-		HideLevelUI_ = _1.HideLevelUI_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnrealSceneID_ = p1.UnrealSceneID_;
+		Time_ = p1.Time_;
+		HideAINPC_ = p1.HideAINPC_;
+		HideLevelNPC_ = p1.HideLevelNPC_;
+		HideLevelUI_ = p1.HideLevelUI_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ConfigDataLiBaiSceneDramaInfo : IMessage<ConfigDataLiBaiScen
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataLiBaiSceneDramaInfo);
+		return Equals(p1 as ConfigDataLiBaiSceneDramaInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataLiBaiSceneDramaInfo _1)
+	public bool Equals(ConfigDataLiBaiSceneDramaInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UnrealSceneID != _1.UnrealSceneID)
+		if (UnrealSceneID != p1.UnrealSceneID)
 		{
 			return false;
 		}
-		if (Time != _1.Time)
+		if (Time != p1.Time)
 		{
 			return false;
 		}
-		if (HideAINPC != _1.HideAINPC)
+		if (HideAINPC != p1.HideAINPC)
 		{
 			return false;
 		}
-		if (HideLevelNPC != _1.HideLevelNPC)
+		if (HideLevelNPC != p1.HideLevelNPC)
 		{
 			return false;
 		}
-		if (HideLevelUI != _1.HideLevelUI)
+		if (HideLevelUI != p1.HideLevelUI)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ConfigDataLiBaiSceneDramaInfo : IMessage<ConfigDataLiBaiScen
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UnrealSceneID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(UnrealSceneID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(UnrealSceneID);
 		}
 		if (Time != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Time);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Time);
 		}
 		if (HideAINPC != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(HideAINPC);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(HideAINPC);
 		}
 		if (HideLevelNPC != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(HideLevelNPC);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(HideLevelNPC);
 		}
 		if (HideLevelUI != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(HideLevelUI);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(HideLevelUI);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ConfigDataLiBaiSceneDramaInfo : IMessage<ConfigDataLiBaiScen
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataLiBaiSceneDramaInfo _1)
+	public void MergeFrom(ConfigDataLiBaiSceneDramaInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.UnrealSceneID != 0)
+			if (p1.UnrealSceneID != 0)
 			{
-				UnrealSceneID = _1.UnrealSceneID;
+				UnrealSceneID = p1.UnrealSceneID;
 			}
-			if (_1.Time != 0)
+			if (p1.Time != 0)
 			{
-				Time = _1.Time;
+				Time = p1.Time;
 			}
-			if (_1.HideAINPC != 0)
+			if (p1.HideAINPC != 0)
 			{
-				HideAINPC = _1.HideAINPC;
+				HideAINPC = p1.HideAINPC;
 			}
-			if (_1.HideLevelNPC != 0)
+			if (p1.HideLevelNPC != 0)
 			{
-				HideLevelNPC = _1.HideLevelNPC;
+				HideLevelNPC = p1.HideLevelNPC;
 			}
-			if (_1.HideLevelUI != 0)
+			if (p1.HideLevelUI != 0)
 			{
-				HideLevelUI = _1.HideLevelUI;
+				HideLevelUI = p1.HideLevelUI;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				UnrealSceneID = _1.ReadInt32();
+				UnrealSceneID = p1.ReadInt32();
 				break;
 			case 32u:
-				Time = _1.ReadInt32();
+				Time = p1.ReadInt32();
 				break;
 			case 40u:
-				HideAINPC = _1.ReadInt32();
+				HideAINPC = p1.ReadInt32();
 				break;
 			case 48u:
-				HideLevelNPC = _1.ReadInt32();
+				HideLevelNPC = p1.ReadInt32();
 				break;
 			case 56u:
-				HideLevelUI = _1.ReadInt32();
+				HideLevelUI = p1.ReadInt32();
 				break;
 			}
 		}

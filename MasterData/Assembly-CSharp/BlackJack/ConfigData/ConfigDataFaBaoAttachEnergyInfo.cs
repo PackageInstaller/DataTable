@@ -85,21 +85,21 @@ public sealed class ConfigDataFaBaoAttachEnergyInfo : IMessage<ConfigDataFaBaoAt
 		}
 	}
 
-	public string EffectDesc => ConfigDataUtils._0024MGb(EffectDescStrKey);
+	public string EffectDesc => ConfigDataUtils._0024Shb(EffectDescStrKey);
 
 	public bool HaveRatioOfSlot()
 	{
 		return CarrySlotProps.Count > 0;
 	}
 
-	public int GetRatioOfSlotId(int _1)
+	public int GetRatioOfSlotId(int p1)
 	{
-		_1--;
-		if (_1 < 0 || _1 >= CarrySlotProps.Count)
+		p1--;
+		if (p1 < 0 || p1 >= CarrySlotProps.Count)
 		{
 			return 0;
 		}
-		return CarrySlotProps.get_Item(_1).Ratio;
+		return CarrySlotProps.get_Item(p1).Ratio;
 	}
 
 	[DebuggerNonUserCode]
@@ -108,14 +108,14 @@ public sealed class ConfigDataFaBaoAttachEnergyInfo : IMessage<ConfigDataFaBaoAt
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFaBaoAttachEnergyInfo(ConfigDataFaBaoAttachEnergyInfo _1)
+	public ConfigDataFaBaoAttachEnergyInfo(ConfigDataFaBaoAttachEnergyInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CarrySlotProps_ = _1.CarrySlotProps_.Clone();
-		RuleId_ = _1.RuleId_;
-		EffectDescStrKey_ = _1.EffectDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CarrySlotProps_ = p1.CarrySlotProps_.Clone();
+		RuleId_ = p1.RuleId_;
+		EffectDescStrKey_ = p1.EffectDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -125,39 +125,39 @@ public sealed class ConfigDataFaBaoAttachEnergyInfo : IMessage<ConfigDataFaBaoAt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFaBaoAttachEnergyInfo);
+		return Equals(p1 as ConfigDataFaBaoAttachEnergyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFaBaoAttachEnergyInfo _1)
+	public bool Equals(ConfigDataFaBaoAttachEnergyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!CarrySlotProps_.Equals(_1.CarrySlotProps_))
+		if (!CarrySlotProps_.Equals(p1.CarrySlotProps_))
 		{
 			return false;
 		}
-		if (RuleId != _1.RuleId)
+		if (RuleId != p1.RuleId)
 		{
 			return false;
 		}
-		if (EffectDescStrKey != _1.EffectDescStrKey)
+		if (EffectDescStrKey != p1.EffectDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -191,27 +191,27 @@ public sealed class ConfigDataFaBaoAttachEnergyInfo : IMessage<ConfigDataFaBaoAt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		CarrySlotProps_.WriteTo(_1, _repeated_CarrySlotProps_codec);
+		CarrySlotProps_.WriteTo(p1, _repeated_CarrySlotProps_codec);
 		if (RuleId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RuleId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RuleId);
 		}
 		if (EffectDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(EffectDescStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(EffectDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -240,20 +240,20 @@ public sealed class ConfigDataFaBaoAttachEnergyInfo : IMessage<ConfigDataFaBaoAt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFaBaoAttachEnergyInfo _1)
+	public void MergeFrom(ConfigDataFaBaoAttachEnergyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (CarrySlotProps_ == CommonFields.DefaultCarrySlotPropInfos)
 		{
 			CarrySlotProps_ = CommonFields.TempCarrySlotPropInfos;
-			CarrySlotProps_.Add(_1.CarrySlotProps_);
+			CarrySlotProps_.Add(p1.CarrySlotProps_);
 			if (CarrySlotProps_.Count != 0)
 			{
 				CommonFields.TempCarrySlotPropInfos = new RepeatedField<CarrySlotPropInfo>();
@@ -265,38 +265,38 @@ public sealed class ConfigDataFaBaoAttachEnergyInfo : IMessage<ConfigDataFaBaoAt
 		}
 		else
 		{
-			CarrySlotProps_.Add(_1.CarrySlotProps_);
+			CarrySlotProps_.Add(p1.CarrySlotProps_);
 		}
-		if (_1.RuleId != 0)
+		if (p1.RuleId != 0)
 		{
-			RuleId = _1.RuleId;
+			RuleId = p1.RuleId;
 		}
-		if (_1.EffectDescStrKey.Length != 0)
+		if (p1.EffectDescStrKey.Length != 0)
 		{
-			EffectDescStrKey = _1.EffectDescStrKey;
+			EffectDescStrKey = p1.EffectDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (CarrySlotProps_ == CommonFields.DefaultCarrySlotPropInfos)
 				{
 					CarrySlotProps_ = CommonFields.TempCarrySlotPropInfos;
-					CarrySlotProps_.AddEntriesFrom(_1, _repeated_CarrySlotProps_codec);
+					CarrySlotProps_.AddEntriesFrom(p1, _repeated_CarrySlotProps_codec);
 					if (CarrySlotProps_.Count != 0)
 					{
 						CommonFields.TempCarrySlotPropInfos = new RepeatedField<CarrySlotPropInfo>();
@@ -308,14 +308,14 @@ public sealed class ConfigDataFaBaoAttachEnergyInfo : IMessage<ConfigDataFaBaoAt
 				}
 				else
 				{
-					CarrySlotProps_.AddEntriesFrom(_1, _repeated_CarrySlotProps_codec);
+					CarrySlotProps_.AddEntriesFrom(p1, _repeated_CarrySlotProps_codec);
 				}
 				break;
 			case 32u:
-				RuleId = _1.ReadInt32();
+				RuleId = p1.ReadInt32();
 				break;
 			case 42u:
-				EffectDescStrKey = string.Intern(_1.ReadString());
+				EffectDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

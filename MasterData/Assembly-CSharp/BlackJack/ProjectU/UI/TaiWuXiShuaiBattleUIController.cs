@@ -31,25 +31,25 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 
 		public int BiteInjury;
 
-		public FighterState(TaiWuXiShuaiBattleCricketSnapshot _1)
+		public FighterState(TaiWuXiShuaiBattleCricketSnapshot p1)
 		{
-			Snapshot = _1;
-			Hp = _1.InitialHp;
-			Sp = _1.InitialSp;
-			Durability = _1.InitialDurability;
-			VigorInjury = _1.Injury.Vigor;
-			StrengthInjury = _1.Injury.Strength;
-			BiteInjury = _1.Injury.Bite;
+			Snapshot = p1;
+			Hp = p1.InitialHp;
+			Sp = p1.InitialSp;
+			Durability = p1.InitialDurability;
+			VigorInjury = p1.Injury.Vigor;
+			StrengthInjury = p1.Injury.Strength;
+			BiteInjury = p1.Injury.Bite;
 		}
 
-		public int GetProperty(TaiWuXiShuaiBattlePropertyType _1)
+		public int GetProperty(TaiWuXiShuaiBattlePropertyType p1)
 		{
-			long num = GetCoreProperty(_1) - GetInjuryProperty(_1);
+			long num = GetCoreProperty(p1) - GetInjuryProperty(p1);
 			int num2 = 0;
 			int num3 = 0;
 			foreach (TaiWuXiShuaiBattlePropertyModify propertyModify in PropertyModifies)
 			{
-				if (propertyModify.PropertyType == _1)
+				if (propertyModify.PropertyType == p1)
 				{
 					if (propertyModify.ModifyType == TaiWuXiShuaiBattlePropertyModifyType.Add)
 					{
@@ -78,9 +78,9 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 			return 0;
 		}
 
-		private int GetCoreProperty(TaiWuXiShuaiBattlePropertyType _1)
+		private int GetCoreProperty(TaiWuXiShuaiBattlePropertyType p1)
 		{
-			return _1 switch
+			return p1 switch
 			{
 				TaiWuXiShuaiBattlePropertyType.Vigor => Snapshot.Core.Vigor, 
 				TaiWuXiShuaiBattlePropertyType.Strength => Snapshot.Core.Strength, 
@@ -89,9 +89,9 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 			};
 		}
 
-		private int GetInjuryProperty(TaiWuXiShuaiBattlePropertyType _1)
+		private int GetInjuryProperty(TaiWuXiShuaiBattlePropertyType p1)
 		{
-			return _1 switch
+			return p1 switch
 			{
 				TaiWuXiShuaiBattlePropertyType.Vigor => VigorInjury, 
 				TaiWuXiShuaiBattlePropertyType.Strength => StrengthInjury, 
@@ -285,8 +285,8 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		m_battleTopCtrl = GameObjectUtility.AddControllerToGameObject<TaiWuXiShuaiBattleTopUICtrl>(m_battleTopGroup);
 		m_selfRoleGroupCtrl = GameObjectUtility.AddControllerToGameObject<TaiWuXiShuaiUICtrlBattleRoleGroupUICtrl>(m_selfRoleGroup);
 		m_enemyRoleGroupCtrl = GameObjectUtility.AddControllerToGameObject<TaiWuXiShuaiUICtrlBattleRoleGroupUICtrl>(m_enemyRoleGroup);
-		m_selfRoleGroupCtrl?.Initialize(_1: true, OnSlotButtonClick);
-		m_enemyRoleGroupCtrl?.Initialize(_1: false, null);
+		m_selfRoleGroupCtrl?.Initialize(p1: true, OnSlotButtonClick);
+		m_enemyRoleGroupCtrl?.Initialize(p1: false, null);
 		m_selfSlots = m_selfRoleGroupCtrl?.Roles;
 		m_enemySlots = m_enemyRoleGroupCtrl?.Roles;
 		m_backButton.onClick.AddListener(OnBackButtonClick);
@@ -343,7 +343,7 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		m_enemyRoleGroupCtrl?.DeSpawnSpine();
 	}
 
-	public void ShowPrepare(ConfigDataTaiWuXiShuaiMasterNodeInfo _1, List<TaiWuXiShuaiCricketInfo> _1, List<TaiWuXiShuaiCricketInfo> _1)
+	public void ShowPrepare(ConfigDataTaiWuXiShuaiMasterNodeInfo p1, List<TaiWuXiShuaiCricketInfo> p2, List<TaiWuXiShuaiCricketInfo> p3)
 	{
 		StopPresentation();
 		RestoreActiveFighters();
@@ -351,47 +351,47 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		m_states.Clear();
 		m_slotByRuntimeId.Clear();
 		m_currentMatch = null;
-		RefreshEnemyMaster(_1);
+		RefreshEnemyMaster(p1);
 		m_battleTopCtrl?.ShowPrepare();
 		HideBattleNotice();
-		int num = (m_prepareEnemyDisplayIndex = _1.DisplayCricketIndex);
+		int p4 = (m_prepareEnemyDisplayIndex = p1.DisplayCricketIndex);
 		m_prepareEnemyCrickets.Clear();
-		if (_1 != null)
+		if (p3 != null)
 		{
-			m_prepareEnemyCrickets.AddRange(_1);
+			m_prepareEnemyCrickets.AddRange(p3);
 		}
-		m_enemyRoleGroupCtrl?.ShowPrepare(_1, num);
-		RefreshPrepareLineup(_1);
+		m_enemyRoleGroupCtrl?.ShowPrepare(p3, p4);
+		RefreshPrepareLineup(p2);
 	}
 
-	public void RefreshPrepareLineup(List<TaiWuXiShuaiCricketInfo> _1)
+	public void RefreshPrepareLineup(List<TaiWuXiShuaiCricketInfo> p1)
 	{
 		m_prepareSelfCrickets.Clear();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_prepareSelfCrickets.AddRange(_1);
+			m_prepareSelfCrickets.AddRange(p1);
 		}
-		m_selfRoleGroupCtrl?.ShowPrepare(_1, -1);
+		m_selfRoleGroupCtrl?.ShowPrepare(p1, -1);
 		StartPrepareCalling();
 	}
 
-	private void RefreshEnemyMaster(ConfigDataTaiWuXiShuaiMasterNodeInfo _1)
+	private void RefreshEnemyMaster(ConfigDataTaiWuXiShuaiMasterNodeInfo p1)
 	{
-		m_enemyMasterNameText.text = _1.MasterName;
-		if (_1.CharSpine <= 0)
+		m_enemyMasterNameText.text = p1.MasterName;
+		if (p1.CharSpine <= 0)
 		{
 			m_enemyActorWrap?.ClearCachedRes();
 		}
 		else
 		{
-			m_enemyActorWrap?.SetActor(_1.CharSpine, EFlatActorRootType.DialogLarge, EFlatActorResourceType.Character, EFlatActorType.Spine);
+			m_enemyActorWrap?.SetActor(p1.CharSpine, EFlatActorRootType.DialogLarge, EFlatActorResourceType.Character, EFlatActorType.Spine);
 		}
 	}
 
-	public void SetPrepareLineupInteractable(bool _1)
+	public void SetPrepareLineupInteractable(bool p1)
 	{
-		m_selfRoleGroupCtrl?.SetInteractable(_1);
-		if (_1)
+		m_selfRoleGroupCtrl?.SetInteractable(p1);
+		if (p1)
 		{
 			StartPrepareCalling();
 		}
@@ -401,20 +401,20 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		}
 	}
 
-	public void ShowReplay(TaiWuXiShuaiBattleReplayResult _1, ConfigDataTaiWuXiShuaiMasterNodeInfo _1)
+	public void ShowReplay(TaiWuXiShuaiBattleReplayResult p1, ConfigDataTaiWuXiShuaiMasterNodeInfo p2)
 	{
 		StopPresentation();
 		RestoreActiveFighters();
-		m_replay = _1;
-		m_random = new System.Random(_1?.RandomSeed ?? 0);
+		m_replay = p1;
+		m_random = new System.Random(p1?.RandomSeed ?? 0);
 		m_states.Clear();
 		m_slotByRuntimeId.Clear();
 		m_currentMatch = null;
-		RefreshEnemyMaster(_1);
+		RefreshEnemyMaster(p2);
 		m_battleTopCtrl?.ShowReplay();
 		HideBattleNotice();
-		m_selfRoleGroupCtrl?.ShowReplay(_1?.SelfCrickets, _1: false);
-		m_enemyRoleGroupCtrl?.ShowReplay(_1?.EnemyCrickets, _1: false);
+		m_selfRoleGroupCtrl?.ShowReplay(p1?.SelfCrickets, p2: false);
+		m_enemyRoleGroupCtrl?.ShowReplay(p1?.EnemyCrickets, p2: false);
 		RegisterReplaySlots(m_selfSlots);
 		RegisterReplaySlots(m_enemySlots);
 		m_fighterRoot.localRotation = Quaternion.identity;
@@ -422,33 +422,33 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		RefreshCombatInfo();
 	}
 
-	public float PlayLog(TaiWuXiShuaiBattleLogInfo _1)
+	public float PlayLog(TaiWuXiShuaiBattleLogInfo p1)
 	{
 		KillCurrentSequence();
-		m_noticePanelState.SetToUIStateExtra("Close", false, false);
+		m_noticePanelState.SetToUIStateExtra("Close", p2: false, p3: false);
 		HideBattleNoticeDetail();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 0.1f;
 		}
-		return _1.LogType switch
+		return p1.LogType switch
 		{
-			TaiWuXiShuaiBattleLogType.CombatStart => PlayCombatStart(_1), 
-			TaiWuXiShuaiBattleLogType.CheckWithoutFight => PlayWithoutFight(_1), 
-			TaiWuXiShuaiBattleLogType.RoundStart => PlayRoundStart(_1), 
-			TaiWuXiShuaiBattleLogType.Interlude => PlayInterlude(_1), 
-			TaiWuXiShuaiBattleLogType.Damage => PlayDamage(_1), 
-			TaiWuXiShuaiBattleLogType.Skill => PlaySkill(_1), 
-			TaiWuXiShuaiBattleLogType.SkillPropertyModify => PlayPropertyModify(_1), 
-			TaiWuXiShuaiBattleLogType.RoundEnd => PlayRoundEnd(_1), 
-			TaiWuXiShuaiBattleLogType.CombatEnd => PlayCombatEnd(_1), 
+			TaiWuXiShuaiBattleLogType.CombatStart => PlayCombatStart(p1), 
+			TaiWuXiShuaiBattleLogType.CheckWithoutFight => PlayWithoutFight(p1), 
+			TaiWuXiShuaiBattleLogType.RoundStart => PlayRoundStart(p1), 
+			TaiWuXiShuaiBattleLogType.Interlude => PlayInterlude(p1), 
+			TaiWuXiShuaiBattleLogType.Damage => PlayDamage(p1), 
+			TaiWuXiShuaiBattleLogType.Skill => PlaySkill(p1), 
+			TaiWuXiShuaiBattleLogType.SkillPropertyModify => PlayPropertyModify(p1), 
+			TaiWuXiShuaiBattleLogType.RoundEnd => PlayRoundEnd(p1), 
+			TaiWuXiShuaiBattleLogType.CombatEnd => PlayCombatEnd(p1), 
 			_ => 0.2f, 
 		};
 	}
 
-	public void SetSpeed(int _1)
+	public void SetSpeed(int p1)
 	{
-		m_speed = Mathf.Clamp(_1, 1, 3);
+		m_speed = Mathf.Clamp(p1, 1, 3);
 		if (m_sequence != null && m_sequence.active)
 		{
 			m_sequence.timeScale = m_speed;
@@ -465,13 +465,13 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		HideBattleNotice();
 	}
 
-	private void RegisterReplaySlots(TaiWuXiShuaiUICtrlBattleRoleUICtrl[] _1)
+	private void RegisterReplaySlots(TaiWuXiShuaiUICtrlBattleRoleUICtrl[] p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (TaiWuXiShuaiUICtrlBattleRoleUICtrl taiWuXiShuaiUICtrlBattleRoleUICtrl in _1)
+		foreach (TaiWuXiShuaiUICtrlBattleRoleUICtrl taiWuXiShuaiUICtrlBattleRoleUICtrl in p1)
 		{
 			TaiWuXiShuaiBattleCricketSnapshot snapshot = taiWuXiShuaiUICtrlBattleRoleUICtrl.Snapshot;
 			if (snapshot != null)
@@ -482,9 +482,9 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		}
 	}
 
-	private float PlayCombatStart(TaiWuXiShuaiBattleLogInfo _1)
+	private float PlayCombatStart(TaiWuXiShuaiBattleLogInfo p1)
 	{
-		if (!PrepareMatch(_1.MatchIndex))
+		if (!PrepareMatch(p1.MatchIndex))
 		{
 			return 0.2f;
 		}
@@ -519,11 +519,11 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		{
 			return;
 		}
-		TaiWuXiShuaiUICtrlBattleRoleUICtrl taiWuXiShuaiUICtrlBattleRoleUICtrl = null;
+		TaiWuXiShuaiUICtrlBattleRoleUICtrl p = null;
 		TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = null;
 		if (m_prepareEnemyDisplayIndex >= 0 && m_prepareEnemyDisplayIndex < m_enemySlots.Length && m_prepareEnemyDisplayIndex < m_prepareEnemyCrickets.Count)
 		{
-			taiWuXiShuaiUICtrlBattleRoleUICtrl = m_enemySlots[m_prepareEnemyDisplayIndex];
+			p = m_enemySlots[m_prepareEnemyDisplayIndex];
 			taiWuXiShuaiCricketInfo = m_prepareEnemyCrickets.get_Item(m_prepareEnemyDisplayIndex);
 		}
 		Sequence sequence = null;
@@ -539,14 +539,14 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 				AppendPrepareCalling(sequence, m_selfSlots[i], taiWuXiShuaiCricketInfo2);
 				if (taiWuXiShuaiCricketInfo != null)
 				{
-					AppendPrepareCalling(sequence, taiWuXiShuaiUICtrlBattleRoleUICtrl, taiWuXiShuaiCricketInfo);
+					AppendPrepareCalling(sequence, p, taiWuXiShuaiCricketInfo);
 				}
 			}
 		}
 		if (sequence == null && taiWuXiShuaiCricketInfo != null)
 		{
 			sequence = DOTween.Sequence();
-			AppendPrepareCalling(sequence, taiWuXiShuaiUICtrlBattleRoleUICtrl, taiWuXiShuaiCricketInfo);
+			AppendPrepareCalling(sequence, p, taiWuXiShuaiCricketInfo);
 		}
 		if (sequence != null)
 		{
@@ -555,56 +555,56 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		}
 	}
 
-	private void AppendPrepareCalling(Sequence _1, TaiWuXiShuaiUICtrlBattleRoleUICtrl _1, TaiWuXiShuaiCricketInfo _1)
+	private void AppendPrepareCalling(Sequence p1, TaiWuXiShuaiUICtrlBattleRoleUICtrl p2, TaiWuXiShuaiCricketInfo p3)
 	{
-		if (_1 == null || _1 == null || _1 == null)
+		if (p1 == null || p2 == null || p3 == null)
 		{
 			return;
 		}
-		float callingEffectScale = GetCallingEffectScale(_1);
-		_1.AppendCallback(() =>
+		float callingEffectScale = GetCallingEffectScale(p3);
+		p1.AppendCallback(() =>
 		{
-			if (!(_1.Spine == null))
+			if (!(p2.Spine == null))
 			{
-				m_prepareCallingSlot = _1;
-				_1.Spine.PlayAnimation("idle2");
-				PositionCallingEffect(m_circleEffectRect, _1);
+				m_prepareCallingSlot = p2;
+				p2.Spine.PlayAnimation("idle2");
+				PositionCallingEffect(m_circleEffectRect, p2);
 				m_circleEffectRect.localScale = Vector3.zero;
 				SetCircleEffectAlpha(1f);
-				m_circleEffectRect.SetActiveSafely(_1: true);
-				PlayCallingSound(_1, _1.Grade);
+				m_circleEffectRect.SetActiveSafely(p2: true);
+				PlayCallingSound(p2, p3.Grade);
 			}
 		});
-		_1.Append(m_circleEffectRect.DOScale(Vector3.one * callingEffectScale, 1.2f).SetEase(Ease.OutQuad));
-		_1.Join(m_circleEffectImage.DOFade(0f, 0.6f).SetDelay(0.6f));
-		_1.AppendCallback(() =>
+		p1.Append(m_circleEffectRect.DOScale(Vector3.one * callingEffectScale, 1.2f).SetEase(Ease.OutQuad));
+		p1.Join(m_circleEffectImage.DOFade(0f, 0.6f).SetDelay(0.6f));
+		p1.AppendCallback(() =>
 		{
 			StopCallingSound();
 			HideCircleEffect();
-			_1.Spine?.PlayIdle();
-			if (m_prepareCallingSlot == _1)
+			p2.Spine?.PlayIdle();
+			if (m_prepareCallingSlot == p2)
 			{
 				m_prepareCallingSlot = null;
 			}
 		});
-		_1.AppendInterval(0.15f);
+		p1.AppendInterval(0.15f);
 	}
 
-	private void PlayCallingSound(TaiWuXiShuaiUICtrlBattleRoleUICtrl _1, int _1)
+	private void PlayCallingSound(TaiWuXiShuaiUICtrlBattleRoleUICtrl p1, int p2)
 	{
 		TaiWuXiShuaiUIUtility.RefreshUI3DAudioListener();
-		m_callingSoundEmitter = GetCallingSoundEmitter(_1);
-		AudioPlayUtility.SetRTPC("RTPC_EFT_TWHJ_Volume", TaiWuXiShuaiUIUtility.CalcCricketCallingWwiseVolume(100, _1), m_callingSoundEmitter);
+		m_callingSoundEmitter = GetCallingSoundEmitter(p1);
+		AudioPlayUtility.SetRTPC("RTPC_EFT_TWHJ_Volume", TaiWuXiShuaiUIUtility.CalcCricketCallingWwiseVolume(100, p2), m_callingSoundEmitter);
 		AudioPlayUtility.Play3DSound("EFT_Scene_LianDong_TWHJ_QuanChang", m_callingSoundEmitter);
 	}
 
-	private GameObject GetCallingSoundEmitter(TaiWuXiShuaiUICtrlBattleRoleUICtrl _1)
+	private GameObject GetCallingSoundEmitter(TaiWuXiShuaiUICtrlBattleRoleUICtrl p1)
 	{
-		if (!(_1?.Spine != null))
+		if (!(p1?.Spine != null))
 		{
 			return gameObject;
 		}
-		return _1.Spine.gameObject;
+		return p1.Spine.gameObject;
 	}
 
 	private void StopCallingSound()
@@ -631,20 +631,20 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		HideCircleEffect();
 	}
 
-	private float PlayWithoutFight(TaiWuXiShuaiBattleLogInfo _1)
+	private float PlayWithoutFight(TaiWuXiShuaiBattleLogInfo p1)
 	{
-		if (_1.WithoutFightType == TaiWuXiShuaiBattleWithoutFightType.None)
+		if (p1.WithoutFightType == TaiWuXiShuaiBattleWithoutFightType.None)
 		{
 			return 0.35f;
 		}
-		TaiWuXiShuaiUICtrlBattleRoleUICtrl taiWuXiShuaiUICtrlBattleRoleUICtrl = (_1.IsSelfWin ? m_activeSelf : m_activeEnemy);
-		TaiWuXiShuaiUICtrlBattleRoleUICtrl taiWuXiShuaiUICtrlBattleRoleUICtrl2 = (_1.IsSelfWin ? m_activeEnemy : m_activeSelf);
-		taiWuXiShuaiUICtrlBattleRoleUICtrl?.Spine.PlayAnimation("idle2", _1: true);
+		TaiWuXiShuaiUICtrlBattleRoleUICtrl taiWuXiShuaiUICtrlBattleRoleUICtrl = (p1.IsSelfWin ? m_activeSelf : m_activeEnemy);
+		TaiWuXiShuaiUICtrlBattleRoleUICtrl taiWuXiShuaiUICtrlBattleRoleUICtrl2 = (p1.IsSelfWin ? m_activeEnemy : m_activeSelf);
+		taiWuXiShuaiUICtrlBattleRoleUICtrl?.Spine.PlayAnimation("idle2", p2: true);
 		taiWuXiShuaiUICtrlBattleRoleUICtrl2?.Spine.PlayAnimation("die");
 		return 0.9f;
 	}
 
-	private float PlayRoundStart(TaiWuXiShuaiBattleLogInfo _1)
+	private float PlayRoundStart(TaiWuXiShuaiBattleLogInfo p1)
 	{
 		if (m_activeSelf == null || m_activeEnemy == null)
 		{
@@ -663,9 +663,9 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		return StartSequence(sequence, 0.4f);
 	}
 
-	private float PlayInterlude(TaiWuXiShuaiBattleLogInfo _1)
+	private float PlayInterlude(TaiWuXiShuaiBattleLogInfo p1)
 	{
-		TaiWuXiShuaiUICtrlBattleRoleUICtrl taiWuXiShuaiUICtrlBattleRoleUICtrl = (_1.SelfFirst ? m_activeSelf : m_activeEnemy);
+		TaiWuXiShuaiUICtrlBattleRoleUICtrl taiWuXiShuaiUICtrlBattleRoleUICtrl = (p1.SelfFirst ? m_activeSelf : m_activeEnemy);
 		if (taiWuXiShuaiUICtrlBattleRoleUICtrl == null)
 		{
 			return 0.3f;
@@ -680,22 +680,22 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		return StartSequence(sequence, 0.4f);
 	}
 
-	private float PlayDamage(TaiWuXiShuaiBattleLogInfo _1)
+	private float PlayDamage(TaiWuXiShuaiBattleLogInfo p1)
 	{
-		TaiWuXiShuaiUICtrlBattleRoleUICtrl attacker = GetSlot(_1.AttackerRuntimeId);
-		TaiWuXiShuaiUICtrlBattleRoleUICtrl defender = GetSlot(_1.DefenderRuntimeId);
+		TaiWuXiShuaiUICtrlBattleRoleUICtrl attacker = GetSlot(p1.AttackerRuntimeId);
+		TaiWuXiShuaiUICtrlBattleRoleUICtrl defender = GetSlot(p1.DefenderRuntimeId);
 		if (attacker == null || defender == null)
 		{
-			ApplyDamage(_1);
+			ApplyDamage(p1);
 			RefreshCombatInfo();
 			return 0.2f;
 		}
-		bool critical = HasAttackStatus(_1, TaiWuXiShuaiBattleAttackStatus.Critical);
-		bool parry = HasAttackStatus(_1, TaiWuXiShuaiBattleAttackStatus.Parry);
-		bool flag = HasAttackStatus(_1, TaiWuXiShuaiBattleAttackStatus.Counter);
-		bool flag2 = _1.DamageType == TaiWuXiShuaiBattleDamageType.Strength || _1.DamageType == TaiWuXiShuaiBattleDamageType.Bite;
-		bool num = flag2 && HasFollowingCounterDamage(_1);
-		bool hasDamage = _1.Damage.Hp > 0 || _1.Damage.Sp > 0 || _1.Damage.Durability > 0;
+		bool critical = HasAttackStatus(p1, TaiWuXiShuaiBattleAttackStatus.Critical);
+		bool parry = HasAttackStatus(p1, TaiWuXiShuaiBattleAttackStatus.Parry);
+		bool flag = HasAttackStatus(p1, TaiWuXiShuaiBattleAttackStatus.Counter);
+		bool flag2 = p1.DamageType == TaiWuXiShuaiBattleDamageType.Strength || p1.DamageType == TaiWuXiShuaiBattleDamageType.Bite;
+		bool num = flag2 && HasFollowingCounterDamage(p1);
+		bool hasDamage = p1.Damage.Hp > 0 || p1.Damage.Sp > 0 || p1.Damage.Durability > 0;
 		Vector2 endValue = (attacker.IsSelf ? SelfBasePosition : EnemyBasePosition);
 		Vector2 endValue2 = (defender.IsSelf ? SelfBasePosition : EnemyBasePosition);
 		Vector2 anchoredPosition = defender.SpineRect.anchoredPosition;
@@ -709,7 +709,7 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		}
 		else
 		{
-			text = ((_1.DamageType == TaiWuXiShuaiBattleDamageType.Vigor) ? "attack2" : "attack");
+			text = ((p1.DamageType == TaiWuXiShuaiBattleDamageType.Vigor) ? "attack2" : "attack");
 		}
 		reference = text;
 		float num2 = GetCallingEffectScale(defender) * 0.55f;
@@ -721,12 +721,12 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 			{
 				defender.Spine.PlayAnimation("def");
 			}
-			if (_1.DamageType != TaiWuXiShuaiBattleDamageType.Skill)
+			if (p1.DamageType != TaiWuXiShuaiBattleDamageType.Skill)
 			{
 				AudioPlayUtility.PlaySoundIndependently("UI_TWHJ_DQQ_MingZhong");
 			}
 		});
-		if (_1.DamageType == TaiWuXiShuaiBattleDamageType.Vigor || _1.DamageType == TaiWuXiShuaiBattleDamageType.Skill)
+		if (p1.DamageType == TaiWuXiShuaiBattleDamageType.Vigor || p1.DamageType == TaiWuXiShuaiBattleDamageType.Skill)
 		{
 			sequence.Append(attacker.SpineRect.DOScale(attacker.BattleScale * 1.16f, 0.14f).SetLoops(2, LoopType.Yoyo));
 		}
@@ -736,10 +736,10 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		}
 		sequence.AppendCallback(() =>
 		{
-			ApplyDamage(_1);
-			bool flag3 = IsDefeated(_1.DefenderRuntimeId);
+			ApplyDamage(p1);
+			bool flag3 = IsDefeated(p1.DefenderRuntimeId);
 			defender.Spine.PlayAnimation(flag3 ? "die" : (critical ? "criticalhit" : "hit"));
-			ShowDamage(_1, critical);
+			ShowDamage(p1, critical);
 			if (hasDamage)
 			{
 				BeginCallingEffect(defender);
@@ -769,11 +769,11 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		{
 			sequence.AppendCallback(() =>
 			{
-				if (!IsDefeated(_1.AttackerRuntimeId))
+				if (!IsDefeated(p1.AttackerRuntimeId))
 				{
 					attacker.Spine.PlayIdle();
 				}
-				if (!IsDefeated(_1.DefenderRuntimeId))
+				if (!IsDefeated(p1.DefenderRuntimeId))
 				{
 					defender.Spine.PlayIdle();
 				}
@@ -786,11 +786,11 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		sequence.Join(defender.SpineRect.DOScale(defender.BattleScale, 0.2f));
 		sequence.AppendCallback(() =>
 		{
-			if (!IsDefeated(_1.AttackerRuntimeId))
+			if (!IsDefeated(p1.AttackerRuntimeId))
 			{
 				attacker.Spine.PlayIdle();
 			}
-			if (!IsDefeated(_1.DefenderRuntimeId))
+			if (!IsDefeated(p1.DefenderRuntimeId))
 			{
 				defender.Spine.PlayIdle();
 			}
@@ -798,14 +798,14 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		return StartSequence(sequence, 0.7f);
 	}
 
-	private float PlaySkill(TaiWuXiShuaiBattleLogInfo _1)
+	private float PlaySkill(TaiWuXiShuaiBattleLogInfo p1)
 	{
-		TaiWuXiShuaiUICtrlBattleRoleUICtrl owner = GetSlot(_1.AttackerRuntimeId);
+		TaiWuXiShuaiUICtrlBattleRoleUICtrl owner = GetSlot(p1.AttackerRuntimeId);
 		if (owner == null)
 		{
 			return 0.4f;
 		}
-		ConfigDataTaiWuXiShuaiBattleSkillInfo configDataTaiWuXiShuaiBattleSkillInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiBattleSkillInfo((int)_1.SkillType);
+		ConfigDataTaiWuXiShuaiBattleSkillInfo configDataTaiWuXiShuaiBattleSkillInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiBattleSkillInfo((int)p1.SkillType);
 		float callingEffectScale = GetCallingEffectScale(owner);
 		owner.Spine.PlayAnimation("idle2");
 		m_skillText.text = ((configDataTaiWuXiShuaiBattleSkillInfo == null) ? StringTableId.StringTableId_TaiWuXiShuaiMsg11.GetString() : configDataTaiWuXiShuaiBattleSkillInfo.SkillName);
@@ -825,32 +825,32 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		return StartSequence(sequence, 1.2f);
 	}
 
-	private float PlayPropertyModify(TaiWuXiShuaiBattleLogInfo _1)
+	private float PlayPropertyModify(TaiWuXiShuaiBattleLogInfo p1)
 	{
-		TaiWuXiShuaiUICtrlBattleRoleUICtrl target = GetSlot(_1.DefenderRuntimeId);
-		string text = ((_1.PropertyModifyValue > 0) ? "+" : string.Empty);
-		string text2 = ((_1.PropertyModifyType == TaiWuXiShuaiBattlePropertyModifyType.Add) ? string.Empty : "%");
-		string text3 = $"{GetPropertyName(_1.PropertyType)} {text}{_1.PropertyModifyValue}{text2}";
+		TaiWuXiShuaiUICtrlBattleRoleUICtrl target = GetSlot(p1.DefenderRuntimeId);
+		string text = ((p1.PropertyModifyValue > 0) ? "+" : string.Empty);
+		string text2 = ((p1.PropertyModifyType == TaiWuXiShuaiBattlePropertyModifyType.Add) ? string.Empty : "%");
+		string text3 = $"{GetPropertyName(p1.PropertyType)} {text}{p1.PropertyModifyValue}{text2}";
 		if (target != null)
 		{
-			if (m_states.TryGetValue(_1.DefenderRuntimeId, out var value))
+			if (m_states.TryGetValue(p1.DefenderRuntimeId, out var value))
 			{
 				value.PropertyModifies.Add(new TaiWuXiShuaiBattlePropertyModify
 				{
-					LifeCycle = _1.PropertyModifyLifeCycle,
-					PropertyType = _1.PropertyType,
-					ModifyType = _1.PropertyModifyType,
-					ModifyValue = _1.PropertyModifyValue
+					LifeCycle = p1.PropertyModifyLifeCycle,
+					PropertyType = p1.PropertyType,
+					ModifyType = p1.PropertyModifyType,
+					ModifyValue = p1.PropertyModifyValue
 				});
 			}
 			RefreshCombatInfo();
-			if (_1.PropertyType != TaiWuXiShuaiBattlePropertyType.Hp && _1.PropertyType != TaiWuXiShuaiBattlePropertyType.Sp && _1.PropertyType != TaiWuXiShuaiBattlePropertyType.Vigor && _1.PropertyType != TaiWuXiShuaiBattlePropertyType.Strength && _1.PropertyType != TaiWuXiShuaiBattlePropertyType.Bite)
+			if (p1.PropertyType != TaiWuXiShuaiBattlePropertyType.Hp && p1.PropertyType != TaiWuXiShuaiBattlePropertyType.Sp && p1.PropertyType != TaiWuXiShuaiBattlePropertyType.Vigor && p1.PropertyType != TaiWuXiShuaiBattlePropertyType.Strength && p1.PropertyType != TaiWuXiShuaiBattlePropertyType.Bite)
 			{
 				return 0f;
 			}
 			target.Spine.PlayAnimation("idle2");
 			PositionBattleNotice(m_propertyPanel, target);
-			m_propertyPanel.SetActiveSafely(_1: true);
+			m_propertyPanel.SetActiveSafely(p2: true);
 			m_property1State.SetToUIStateExtra("Show");
 			m_property1Text.text = text3;
 			BeginCallingEffect(target);
@@ -869,7 +869,7 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		return 0.45f;
 	}
 
-	private float PlayRoundEnd(TaiWuXiShuaiBattleLogInfo _1)
+	private float PlayRoundEnd(TaiWuXiShuaiBattleLogInfo p1)
 	{
 		ClearRoundPropertyModifies(m_activeSelf);
 		ClearRoundPropertyModifies(m_activeEnemy);
@@ -898,15 +898,15 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		return StartSequence(sequence, 0.3f);
 	}
 
-	private float PlayCombatEnd(TaiWuXiShuaiBattleLogInfo _1)
+	private float PlayCombatEnd(TaiWuXiShuaiBattleLogInfo p1)
 	{
-		ApplyFinalMatchState(_1.MatchIndex);
-		TaiWuXiShuaiUICtrlBattleRoleUICtrl taiWuXiShuaiUICtrlBattleRoleUICtrl = (_1.IsSelfWin ? m_activeSelf : m_activeEnemy);
-		TaiWuXiShuaiUICtrlBattleRoleUICtrl taiWuXiShuaiUICtrlBattleRoleUICtrl2 = (_1.IsSelfWin ? m_activeEnemy : m_activeSelf);
-		m_battleTopCtrl?.AddScore(_1.IsSelfWin);
-		SetStatus(_1.IsSelfWin ? StringTableId.StringTableId_TaiWuXiShuaiMsg14.GetString() : StringTableId.StringTableId_TaiWuXiShuaiMsg15.GetString());
+		ApplyFinalMatchState(p1.MatchIndex);
+		TaiWuXiShuaiUICtrlBattleRoleUICtrl taiWuXiShuaiUICtrlBattleRoleUICtrl = (p1.IsSelfWin ? m_activeSelf : m_activeEnemy);
+		TaiWuXiShuaiUICtrlBattleRoleUICtrl taiWuXiShuaiUICtrlBattleRoleUICtrl2 = (p1.IsSelfWin ? m_activeEnemy : m_activeSelf);
+		m_battleTopCtrl?.AddScore(p1.IsSelfWin);
+		SetStatus(p1.IsSelfWin ? StringTableId.StringTableId_TaiWuXiShuaiMsg14.GetString() : StringTableId.StringTableId_TaiWuXiShuaiMsg15.GetString());
 		RefreshCombatInfo();
-		taiWuXiShuaiUICtrlBattleRoleUICtrl?.Spine.PlayAnimation("idle2", _1: true);
+		taiWuXiShuaiUICtrlBattleRoleUICtrl?.Spine.PlayAnimation("idle2", p2: true);
 		taiWuXiShuaiUICtrlBattleRoleUICtrl2?.Spine.PlayAnimation("die");
 		Sequence sequence = DOTween.Sequence();
 		sequence.AppendInterval(1.2f);
@@ -917,16 +917,16 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		}, 0f, 0.35f));
 		sequence.AppendCallback(() =>
 		{
-			CompleteMatch(_1.IsSelfWin);
+			CompleteMatch(p1.IsSelfWin);
 		});
 		return StartSequence(sequence, 1.55f);
 	}
 
-	private bool PrepareMatch(int _1)
+	private bool PrepareMatch(int p1)
 	{
 		RestoreActiveFighters();
-		RefreshCompletedMatchResults(_1);
-		m_currentMatch = m_replay?.MatchResults?.Find((TaiWuXiShuaiBattleReplayMatchResult taiWuXiShuaiBattleReplayMatchResult) => taiWuXiShuaiBattleReplayMatchResult.MatchIndex == _1);
+		RefreshCompletedMatchResults(p1);
+		m_currentMatch = m_replay?.MatchResults?.Find((TaiWuXiShuaiBattleReplayMatchResult taiWuXiShuaiBattleReplayMatchResult) => taiWuXiShuaiBattleReplayMatchResult.MatchIndex == p1);
 		if (m_currentMatch == null)
 		{
 			return false;
@@ -945,7 +945,7 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		return true;
 	}
 
-	private void RefreshCompletedMatchResults(int _1)
+	private void RefreshCompletedMatchResults(int p1)
 	{
 		if (m_replay?.MatchResults == null)
 		{
@@ -953,7 +953,7 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		}
 		foreach (TaiWuXiShuaiBattleReplayMatchResult matchResult in m_replay.MatchResults)
 		{
-			if (matchResult != null && matchResult.MatchIndex < _1)
+			if (matchResult != null && matchResult.MatchIndex < p1)
 			{
 				SetSlotResult(GetSlot(matchResult.SelfRuntimeId), matchResult.IsSelfWin);
 				SetSlotResult(GetSlot(matchResult.EnemyRuntimeId), !matchResult.IsSelfWin);
@@ -961,9 +961,9 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		}
 	}
 
-	private void MoveSlotToBattle(TaiWuXiShuaiUICtrlBattleRoleUICtrl _1, Vector2 _1, float _1)
+	private void MoveSlotToBattle(TaiWuXiShuaiUICtrlBattleRoleUICtrl p1, Vector2 p2, float p3)
 	{
-		_1.MoveToBattle(m_fighterRoot, _1, _1);
+		p1.MoveToBattle(m_fighterRoot, p2, p3);
 	}
 
 	private void RestoreActiveFighters()
@@ -974,43 +974,43 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		m_activeEnemy = null;
 	}
 
-	private static void RestoreSlot(TaiWuXiShuaiUICtrlBattleRoleUICtrl _1)
+	private static void RestoreSlot(TaiWuXiShuaiUICtrlBattleRoleUICtrl p1)
 	{
-		_1?.Restore();
+		p1?.Restore();
 	}
 
-	private void CompleteMatch(bool _1)
+	private void CompleteMatch(bool p1)
 	{
 		TaiWuXiShuaiUICtrlBattleRoleUICtrl activeSelf = m_activeSelf;
 		TaiWuXiShuaiUICtrlBattleRoleUICtrl activeEnemy = m_activeEnemy;
 		RestoreActiveFighters();
-		SetSlotResult(activeSelf, _1);
-		SetSlotResult(activeEnemy, !_1);
+		SetSlotResult(activeSelf, p1);
+		SetSlotResult(activeEnemy, !p1);
 		m_currentMatch = null;
 		RefreshCombatInfo();
 	}
 
-	private static void SetSlotResult(TaiWuXiShuaiUICtrlBattleRoleUICtrl _1, bool _1)
+	private static void SetSlotResult(TaiWuXiShuaiUICtrlBattleRoleUICtrl p1, bool p2)
 	{
-		_1?.SetResult(_1);
+		p1?.SetResult(p2);
 	}
 
-	private void ApplyDamage(TaiWuXiShuaiBattleLogInfo _1)
+	private void ApplyDamage(TaiWuXiShuaiBattleLogInfo p1)
 	{
-		if (m_states.TryGetValue(_1.DefenderRuntimeId, out var value))
+		if (m_states.TryGetValue(p1.DefenderRuntimeId, out var value))
 		{
-			value.Hp = Math.Max(0, value.Hp - _1.Damage.Hp);
-			value.Sp = Math.Max(0, value.Sp - _1.Damage.Sp);
-			value.Durability = Math.Max(0, value.Durability - _1.Damage.Durability);
-			value.VigorInjury += _1.Damage.Injury.Vigor;
-			value.StrengthInjury += _1.Damage.Injury.Strength;
-			value.BiteInjury += _1.Damage.Injury.Bite;
+			value.Hp = Math.Max(0, value.Hp - p1.Damage.Hp);
+			value.Sp = Math.Max(0, value.Sp - p1.Damage.Sp);
+			value.Durability = Math.Max(0, value.Durability - p1.Damage.Durability);
+			value.VigorInjury += p1.Damage.Injury.Vigor;
+			value.StrengthInjury += p1.Damage.Injury.Strength;
+			value.BiteInjury += p1.Damage.Injury.Bite;
 		}
 	}
 
-	private void ApplyFinalMatchState(int _1)
+	private void ApplyFinalMatchState(int p1)
 	{
-		TaiWuXiShuaiBattleReplayMatchResult taiWuXiShuaiBattleReplayMatchResult = m_replay?.MatchResults?.Find((TaiWuXiShuaiBattleReplayMatchResult taiWuXiShuaiBattleReplayMatchResult2) => taiWuXiShuaiBattleReplayMatchResult2.MatchIndex == _1);
+		TaiWuXiShuaiBattleReplayMatchResult taiWuXiShuaiBattleReplayMatchResult = m_replay?.MatchResults?.Find((TaiWuXiShuaiBattleReplayMatchResult taiWuXiShuaiBattleReplayMatchResult2) => taiWuXiShuaiBattleReplayMatchResult2.MatchIndex == p1);
 		if (taiWuXiShuaiBattleReplayMatchResult != null)
 		{
 			ApplyFinalState(taiWuXiShuaiBattleReplayMatchResult.SelfRuntimeId, taiWuXiShuaiBattleReplayMatchResult.SelfFinalState);
@@ -1018,44 +1018,44 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		}
 	}
 
-	private void ApplyFinalState(long _1, TaiWuXiShuaiBattleCricketState _1)
+	private void ApplyFinalState(long p1, TaiWuXiShuaiBattleCricketState p2)
 	{
-		if (_1 != null && m_states.TryGetValue(_1, out var value))
+		if (p2 != null && m_states.TryGetValue(p1, out var value))
 		{
-			value.Hp = _1.Hp;
-			value.Sp = _1.Sp;
-			value.Durability = _1.Durability;
-			value.VigorInjury = _1.Injury.Vigor;
-			value.StrengthInjury = _1.Injury.Strength;
-			value.BiteInjury = _1.Injury.Bite;
+			value.Hp = p2.Hp;
+			value.Sp = p2.Sp;
+			value.Durability = p2.Durability;
+			value.VigorInjury = p2.Injury.Vigor;
+			value.StrengthInjury = p2.Injury.Strength;
+			value.BiteInjury = p2.Injury.Bite;
 		}
 	}
 
 	private void RefreshCombatInfo()
 	{
-		RefreshFighterInfo(m_activeSelf, _1: true);
-		RefreshFighterInfo(m_activeEnemy, _1: false);
+		RefreshFighterInfo(m_activeSelf, p2: true);
+		RefreshFighterInfo(m_activeEnemy, p2: false);
 	}
 
-	private void RefreshFighterInfo(TaiWuXiShuaiUICtrlBattleRoleUICtrl _1, bool _1)
+	private void RefreshFighterInfo(TaiWuXiShuaiUICtrlBattleRoleUICtrl p1, bool p2)
 	{
-		if (_1 == null || !m_states.TryGetValue(_1.Snapshot.RuntimeId, out var value))
+		if (p1 == null || !m_states.TryGetValue(p1.Snapshot.RuntimeId, out var value))
 		{
-			m_battleTopCtrl?.RefreshProcess(_1, 0, 0, 0, 0, 0, 0, 0);
+			m_battleTopCtrl?.RefreshProcess(p2, 0, 0, 0, 0, 0, 0, 0);
 		}
 		else
 		{
-			m_battleTopCtrl?.RefreshProcess(_1, value.Hp, value.Snapshot.MaxHp, value.Sp, value.Snapshot.MaxSp, value.GetProperty(TaiWuXiShuaiBattlePropertyType.Vigor), value.GetProperty(TaiWuXiShuaiBattlePropertyType.Strength), value.GetProperty(TaiWuXiShuaiBattlePropertyType.Bite));
+			m_battleTopCtrl?.RefreshProcess(p2, value.Hp, value.Snapshot.MaxHp, value.Sp, value.Snapshot.MaxSp, value.GetProperty(TaiWuXiShuaiBattlePropertyType.Vigor), value.GetProperty(TaiWuXiShuaiBattlePropertyType.Strength), value.GetProperty(TaiWuXiShuaiBattlePropertyType.Bite));
 		}
 	}
 
-	private void ShowDamage(TaiWuXiShuaiBattleLogInfo _1, bool _1)
+	private void ShowDamage(TaiWuXiShuaiBattleLogInfo p1, bool p2)
 	{
-		bool flag = _1 && _1.Damage.Hp > 0;
-		bool flag2 = _1.Damage.Hp > 0 && !flag;
-		bool flag3 = _1.Damage.Sp > 0;
-		PositionBattleNotice(m_propertyPanel, GetSlot(_1.DefenderRuntimeId));
-		m_valuePanel.SetActiveSafely(_1: false);
+		bool flag = p2 && p1.Damage.Hp > 0;
+		bool flag2 = p1.Damage.Hp > 0 && !flag;
+		bool flag3 = p1.Damage.Sp > 0;
+		PositionBattleNotice(m_propertyPanel, GetSlot(p1.DefenderRuntimeId));
+		m_valuePanel.SetActiveSafely(p2: false);
 		m_propertyPanel.SetActiveSafely(flag2 | flag3 | flag);
 		if (flag2)
 		{
@@ -1063,7 +1063,7 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		}
 		else
 		{
-			m_property1State.SetActiveSafely(_1: false);
+			m_property1State.SetActiveSafely(p2: false);
 		}
 		if (flag3)
 		{
@@ -1071,7 +1071,7 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		}
 		else
 		{
-			m_property2State.SetActiveSafely(_1: false);
+			m_property2State.SetActiveSafely(p2: false);
 		}
 		if (flag)
 		{
@@ -1079,48 +1079,48 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		}
 		else
 		{
-			m_criticalHitState.SetActiveSafely(_1: false);
+			m_criticalHitState.SetActiveSafely(p2: false);
 		}
 		if (flag2)
 		{
-			m_property1Text.text = $"{StringTableId.StringTableId_TaiWuXiShuaiMsg16.GetString()}-{_1.Damage.Hp}";
+			m_property1Text.text = $"{StringTableId.StringTableId_TaiWuXiShuaiMsg16.GetString()}-{p1.Damage.Hp}";
 		}
 		if (flag3)
 		{
-			m_property2Text.text = $"{StringTableId.StringTableId_TaiWuXiShuaiMsg23.GetString()}-{_1.Damage.Sp}";
+			m_property2Text.text = $"{StringTableId.StringTableId_TaiWuXiShuaiMsg23.GetString()}-{p1.Damage.Sp}";
 		}
 		if (flag)
 		{
-			m_criticalHitValueText.text = $"-{_1.Damage.Hp}";
+			m_criticalHitValueText.text = $"-{p1.Damage.Hp}";
 		}
 	}
 
-	private void ClearRoundPropertyModifies(TaiWuXiShuaiUICtrlBattleRoleUICtrl _1)
+	private void ClearRoundPropertyModifies(TaiWuXiShuaiUICtrlBattleRoleUICtrl p1)
 	{
-		if (!(_1 == null) && _1.Snapshot != null && m_states.TryGetValue(_1.Snapshot.RuntimeId, out var value))
+		if (!(p1 == null) && p1.Snapshot != null && m_states.TryGetValue(p1.Snapshot.RuntimeId, out var value))
 		{
 			value.PropertyModifies.RemoveAll((TaiWuXiShuaiBattlePropertyModify taiWuXiShuaiBattlePropertyModify) => taiWuXiShuaiBattlePropertyModify.LifeCycle == TaiWuXiShuaiBattlePropertyModifyLifeCycle.Round);
 		}
 	}
 
-	private float StartSequence(Sequence _1, float _1)
+	private float StartSequence(Sequence p1, float p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			return _1;
+			return p2;
 		}
-		_1.SetId(this).SetUpdate(isIndependentUpdate: true);
-		_1.timeScale = m_speed;
-		m_sequence = _1;
-		float b = _1.Duration(includeLoops: false);
-		_1.OnComplete(() =>
+		p1.SetId(this).SetUpdate(isIndependentUpdate: true);
+		p1.timeScale = m_speed;
+		m_sequence = p1;
+		float b = p1.Duration(includeLoops: false);
+		p1.OnComplete(() =>
 		{
-			if (m_sequence == _1)
+			if (m_sequence == p1)
 			{
 				m_sequence = null;
 			}
 		});
-		return Mathf.Max(_1, b);
+		return Mathf.Max(p2, b);
 	}
 
 	private void KillCurrentSequence()
@@ -1132,62 +1132,62 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		m_sequence = null;
 	}
 
-	private TaiWuXiShuaiUICtrlBattleRoleUICtrl GetSlot(long _1)
+	private TaiWuXiShuaiUICtrlBattleRoleUICtrl GetSlot(long p1)
 	{
-		m_slotByRuntimeId.TryGetValue(_1, out var value);
+		m_slotByRuntimeId.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	private static void PositionBattleNotice(Transform _1, TaiWuXiShuaiUICtrlBattleRoleUICtrl _1)
+	private static void PositionBattleNotice(Transform p1, TaiWuXiShuaiUICtrlBattleRoleUICtrl p2)
 	{
-		RectTransform rectTransform = _1 as RectTransform;
-		if (!(rectTransform == null) && !(_1?.SpineRect == null) && !(rectTransform.parent == null))
+		RectTransform rectTransform = p1 as RectTransform;
+		if (!(rectTransform == null) && !(p2?.SpineRect == null) && !(rectTransform.parent == null))
 		{
-			Bounds bounds = RectTransformUtility.CalculateRelativeRectTransformBounds(rectTransform.parent, _1.SpineRect);
+			Bounds bounds = RectTransformUtility.CalculateRelativeRectTransformBounds(rectTransform.parent, p2.SpineRect);
 			float num = rectTransform.rect.height * rectTransform.pivot.y + -10f;
 			rectTransform.anchoredPosition = new Vector2(bounds.center.x, bounds.max.y + num);
 		}
 	}
 
-	private static void PositionCallingEffect(Transform _1, TaiWuXiShuaiUICtrlBattleRoleUICtrl _1)
+	private static void PositionCallingEffect(Transform p1, TaiWuXiShuaiUICtrlBattleRoleUICtrl p2)
 	{
-		RectTransform rectTransform = _1 as RectTransform;
-		if (!(rectTransform == null) && !(_1?.SpineRect == null) && !(rectTransform.parent == null))
+		RectTransform rectTransform = p1 as RectTransform;
+		if (!(rectTransform == null) && !(p2?.SpineRect == null) && !(rectTransform.parent == null))
 		{
-			rectTransform.anchoredPosition = RectTransformUtility.CalculateRelativeRectTransformBounds(rectTransform.parent, _1.SpineRect).center;
+			rectTransform.anchoredPosition = RectTransformUtility.CalculateRelativeRectTransformBounds(rectTransform.parent, p2.SpineRect).center;
 		}
 	}
 
-	private void BeginCallingEffect(TaiWuXiShuaiUICtrlBattleRoleUICtrl _1)
+	private void BeginCallingEffect(TaiWuXiShuaiUICtrlBattleRoleUICtrl p1)
 	{
-		if (_1?.Snapshot != null && !(m_circleEffectRect == null) && !(m_circleEffectImage == null))
+		if (p1?.Snapshot != null && !(m_circleEffectRect == null) && !(m_circleEffectImage == null))
 		{
-			PositionCallingEffect(m_circleEffectRect, _1);
+			PositionCallingEffect(m_circleEffectRect, p1);
 			m_circleEffectRect.localScale = Vector3.zero;
 			SetCircleEffectAlpha(1f);
-			m_circleEffectRect.SetActiveSafely(_1: true);
-			PlayCallingSound(_1, _1.Snapshot.Grade);
+			m_circleEffectRect.SetActiveSafely(p2: true);
+			PlayCallingSound(p1, p1.Snapshot.Grade);
 		}
 	}
 
-	private static float GetCallingEffectScale(TaiWuXiShuaiUICtrlBattleRoleUICtrl _1)
+	private static float GetCallingEffectScale(TaiWuXiShuaiUICtrlBattleRoleUICtrl p1)
 	{
-		return GetCallingEffectScale(TaiWuXiShuaiViewDataUtility.BuildDisplayCricketInfo(_1?.Snapshot));
+		return GetCallingEffectScale(TaiWuXiShuaiViewDataUtility.BuildDisplayCricketInfo(p1?.Snapshot));
 	}
 
-	private static float GetCallingEffectScale(TaiWuXiShuaiCricketInfo _1)
+	private static float GetCallingEffectScale(TaiWuXiShuaiCricketInfo p1)
 	{
 		int num = 50;
-		if (TaiWuXiShuaiUIUtility.TryGetSingParams(_1, out var _, out var _3))
+		if (TaiWuXiShuaiUIUtility.TryGetSingParams(p1, out var _, out var p3))
 		{
-			num = _3;
+			num = p3;
 		}
 		return (0.3f + 0.7f * (float)num / 100f) * 2f;
 	}
 
-	private bool IsDefeated(long _1)
+	private bool IsDefeated(long p1)
 	{
-		if (m_states.TryGetValue(_1, out var value))
+		if (m_states.TryGetValue(p1, out var value))
 		{
 			if (value.Hp > 0 && value.Sp > 0)
 			{
@@ -1198,19 +1198,19 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		return false;
 	}
 
-	private static bool HasAttackStatus(TaiWuXiShuaiBattleLogInfo _1, TaiWuXiShuaiBattleAttackStatus _1)
+	private static bool HasAttackStatus(TaiWuXiShuaiBattleLogInfo p1, TaiWuXiShuaiBattleAttackStatus p2)
 	{
-		return (_1.AttackStatus & _1) != 0;
+		return (p1.AttackStatus & p2) != 0;
 	}
 
-	private bool HasFollowingCounterDamage(TaiWuXiShuaiBattleLogInfo _1)
+	private bool HasFollowingCounterDamage(TaiWuXiShuaiBattleLogInfo p1)
 	{
 		List<TaiWuXiShuaiBattleLogInfo> list = m_replay?.Logs;
 		if (list == null)
 		{
 			return false;
 		}
-		int num = list.IndexOf(_1);
+		int num = list.IndexOf(p1);
 		if (num < 0)
 		{
 			return false;
@@ -1228,9 +1228,9 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 			}
 			if (taiWuXiShuaiBattleLogInfo.LogType == TaiWuXiShuaiBattleLogType.Damage && taiWuXiShuaiBattleLogInfo.DamageType != TaiWuXiShuaiBattleDamageType.Skill && taiWuXiShuaiBattleLogInfo.DamageType != TaiWuXiShuaiBattleDamageType.Vigor)
 			{
-				if (HasAttackStatus(taiWuXiShuaiBattleLogInfo, TaiWuXiShuaiBattleAttackStatus.Counter) && taiWuXiShuaiBattleLogInfo.AttackerRuntimeId == _1.DefenderRuntimeId)
+				if (HasAttackStatus(taiWuXiShuaiBattleLogInfo, TaiWuXiShuaiBattleAttackStatus.Counter) && taiWuXiShuaiBattleLogInfo.AttackerRuntimeId == p1.DefenderRuntimeId)
 				{
-					return taiWuXiShuaiBattleLogInfo.DefenderRuntimeId == _1.AttackerRuntimeId;
+					return taiWuXiShuaiBattleLogInfo.DefenderRuntimeId == p1.AttackerRuntimeId;
 				}
 				return false;
 			}
@@ -1238,9 +1238,9 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		return false;
 	}
 
-	private static string GetPropertyName(TaiWuXiShuaiBattlePropertyType _1)
+	private static string GetPropertyName(TaiWuXiShuaiBattlePropertyType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			TaiWuXiShuaiBattlePropertyType.Hp => StringTableId.StringTableId_TaiWuXiShuaiMsg21.GetString(), 
 			TaiWuXiShuaiBattlePropertyType.Sp => StringTableId.StringTableId_TaiWuXiShuaiMsg23.GetString(), 
@@ -1254,27 +1254,27 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		};
 	}
 
-	private void SetAllSpineSpeed(float _1)
+	private void SetAllSpineSpeed(float p1)
 	{
-		SetSpineSpeed(m_selfSlots, _1);
-		SetSpineSpeed(m_enemySlots, _1);
+		SetSpineSpeed(m_selfSlots, p1);
+		SetSpineSpeed(m_enemySlots, p1);
 	}
 
-	private static void SetSpineSpeed(TaiWuXiShuaiUICtrlBattleRoleUICtrl[] _1, float _1)
+	private static void SetSpineSpeed(TaiWuXiShuaiUICtrlBattleRoleUICtrl[] p1, float p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			for (int i = 0; i < _1.Length; i++)
+			for (int i = 0; i < p1.Length; i++)
 			{
-				_1[i].SetAnimationSpeed(_1);
+				p1[i].SetAnimationSpeed(p2);
 			}
 		}
 	}
 
-	private void SetStatus(string _1)
+	private void SetStatus(string p1)
 	{
 		m_noticePanelState.SetToUIStateExtra("Show");
-		m_noticeText.text = _1;
+		m_noticeText.text = p1;
 	}
 
 	private void RefreshStatusText()
@@ -1297,9 +1297,9 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 		ActionOnSpeedChanged?.Invoke(Mathf.Max(1, m_speed - 1));
 	}
 
-	private void OnSlotButtonClick(int _1)
+	private void OnSlotButtonClick(int p1)
 	{
-		ActionOnSlotClick?.Invoke(_1);
+		ActionOnSlotClick?.Invoke(p1);
 	}
 
 	private void OnBattleButtonClick()
@@ -1314,30 +1314,30 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 
 	private void HideBattleNotice()
 	{
-		m_noticePanelState.SetToUIStateExtra("Close", false, false);
+		m_noticePanelState.SetToUIStateExtra("Close", p2: false, p3: false);
 		HideCircleEffect();
 		HideBattleNoticeDetail();
 	}
 
 	private void HideBattleNoticeDetail()
 	{
-		m_propertyPanel.SetActiveSafely(_1: false);
-		m_valuePanel.SetActiveSafely(_1: false);
-		m_skillState.SetActiveSafely(_1: false);
-		m_property1State.SetActiveSafely(_1: false);
-		m_property2State.SetActiveSafely(_1: false);
-		m_criticalHitState.SetActiveSafely(_1: false);
-		m_value1State.SetActiveSafely(_1: false);
-		m_value2State.SetActiveSafely(_1: false);
+		m_propertyPanel.SetActiveSafely(p2: false);
+		m_valuePanel.SetActiveSafely(p2: false);
+		m_skillState.SetActiveSafely(p2: false);
+		m_property1State.SetActiveSafely(p2: false);
+		m_property2State.SetActiveSafely(p2: false);
+		m_criticalHitState.SetActiveSafely(p2: false);
+		m_value1State.SetActiveSafely(p2: false);
+		m_value2State.SetActiveSafely(p2: false);
 		HideCircleEffect();
 	}
 
-	private void SetCircleEffectAlpha(float _1)
+	private void SetCircleEffectAlpha(float p1)
 	{
 		if (!(m_circleEffectImage == null))
 		{
 			Color color = m_circleEffectImage.color;
-			color.a = _1;
+			color.a = p1;
 			m_circleEffectImage.color = color;
 		}
 	}
@@ -1346,7 +1346,7 @@ public sealed class TaiWuXiShuaiBattleUIController : UIControllerBase
 	{
 		if (!(m_circleEffectRect == null))
 		{
-			m_circleEffectRect.SetActiveSafely(_1: false);
+			m_circleEffectRect.SetActiveSafely(p2: false);
 			m_circleEffectRect.localScale = Vector3.one;
 			SetCircleEffectAlpha(1f);
 		}

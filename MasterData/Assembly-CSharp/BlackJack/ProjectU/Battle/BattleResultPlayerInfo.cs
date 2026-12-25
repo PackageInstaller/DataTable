@@ -18,15 +18,15 @@ public class BattleResultPlayerInfo
 
 	public int winCount;
 
-	public void Set(PlayerTeamBattleFormationInfo _1, BattleRecord _1, int _1)
+	public void Set(PlayerTeamBattleFormationInfo p1, BattleRecord p2, int p3)
 	{
-		FormationPlayerInfo playerInfo = _1.m_playerInfo;
+		FormationPlayerInfo playerInfo = p1.m_playerInfo;
 		userId = playerInfo.UserId;
 		headIcon = playerInfo.HeadIcon;
 		battleShowIcon = playerInfo.BattleShowIcon;
 		level = playerInfo.Level;
 		name = playerInfo.Name;
-		isWin = _1._0024bEb(userId);
-		winCount = _1;
+		isWin = p2._0024hfb(userId);
+		winCount = p3;
 	}
 }

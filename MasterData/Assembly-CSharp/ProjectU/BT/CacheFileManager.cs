@@ -8,29 +8,29 @@ public class CacheFileManager : FileManager
 {
 	private Dictionary<string, byte[]> _0024kf = new Dictionary<string, byte[]>();
 
-	public override byte[] _0024Jyc(string _1, string _1)
+	public override byte[] _0024Ezc(string p1, string p2)
 	{
-		if (_1 == ".bson")
+		if (p2 == ".bson")
 		{
-			_1 += ".bytes";
+			p2 += ".bytes";
 		}
-		_1 += _1;
-		if (!_0024kf.TryGetValue(_1, out var value))
+		p1 += p2;
+		if (!_0024kf.TryGetValue(p1, out var value))
 		{
-			DebugUtility._0024rdb("CacheFileManager::FileOpen Failed filePath:{0}", _1);
+			DebugUtility._0024WDb("CacheFileManager::FileOpen Failed filePath:{0}", p1);
 		}
 		return value;
 	}
 
-	public override bool _0024lyc(string _1, string _1)
+	public override bool _0024gzc(string p1, string p2)
 	{
-		return _0024kf.ContainsKey(_1);
+		return _0024kf.ContainsKey(p1);
 	}
 
-	public void _0024lg(string _1, byte[] _1)
+	public void _0024lg(string p1, byte[] p2)
 	{
-		_1 = _1.Replace('\\', '/');
-		_0024kf.Add(_1, _1);
+		p1 = p1.Replace('\\', '/');
+		_0024kf.Add(p1, p2);
 	}
 
 	public void _0024Lg()

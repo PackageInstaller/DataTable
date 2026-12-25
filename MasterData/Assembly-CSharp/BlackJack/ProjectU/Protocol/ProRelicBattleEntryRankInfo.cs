@@ -95,14 +95,14 @@ public sealed class ProRelicBattleEntryRankInfo : IMessage<ProRelicBattleEntryRa
 	}
 
 	[DebuggerNonUserCode]
-	public ProRelicBattleEntryRankInfo(ProRelicBattleEntryRankInfo _1)
+	public ProRelicBattleEntryRankInfo(ProRelicBattleEntryRankInfo p1)
 		: this()
 	{
-		EntryId_ = _1.EntryId_;
-		HisTotalDamageRank_ = _1.HisTotalDamageRank_;
-		HisDamageRank_ = _1.HisDamageRank_;
-		HisSkillRank_ = _1.HisSkillRank_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EntryId_ = p1.EntryId_;
+		HisTotalDamageRank_ = p1.HisTotalDamageRank_;
+		HisDamageRank_ = p1.HisDamageRank_;
+		HisSkillRank_ = p1.HisSkillRank_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProRelicBattleEntryRankInfo : IMessage<ProRelicBattleEntryRa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRelicBattleEntryRankInfo);
+		return Equals(p1 as ProRelicBattleEntryRankInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRelicBattleEntryRankInfo _1)
+	public bool Equals(ProRelicBattleEntryRankInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (HisTotalDamageRank != _1.HisTotalDamageRank)
+		if (HisTotalDamageRank != p1.HisTotalDamageRank)
 		{
 			return false;
 		}
-		if (HisDamageRank != _1.HisDamageRank)
+		if (HisDamageRank != p1.HisDamageRank)
 		{
 			return false;
 		}
-		if (HisSkillRank != _1.HisSkillRank)
+		if (HisSkillRank != p1.HisSkillRank)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProRelicBattleEntryRankInfo : IMessage<ProRelicBattleEntryRa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EntryId);
 		}
 		if (HisTotalDamageRank != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(HisTotalDamageRank);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(HisTotalDamageRank);
 		}
 		if (HisDamageRank != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(HisDamageRank);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(HisDamageRank);
 		}
 		if (HisSkillRank != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(HisSkillRank);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(HisSkillRank);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProRelicBattleEntryRankInfo : IMessage<ProRelicBattleEntryRa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRelicBattleEntryRankInfo _1)
+	public void MergeFrom(ProRelicBattleEntryRankInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EntryId != 0)
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.HisTotalDamageRank != 0)
+			if (p1.HisTotalDamageRank != 0)
 			{
-				HisTotalDamageRank = _1.HisTotalDamageRank;
+				HisTotalDamageRank = p1.HisTotalDamageRank;
 			}
-			if (_1.HisDamageRank != 0)
+			if (p1.HisDamageRank != 0)
 			{
-				HisDamageRank = _1.HisDamageRank;
+				HisDamageRank = p1.HisDamageRank;
 			}
-			if (_1.HisSkillRank != 0)
+			if (p1.HisSkillRank != 0)
 			{
-				HisSkillRank = _1.HisSkillRank;
+				HisSkillRank = p1.HisSkillRank;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 16u:
-				HisTotalDamageRank = _1.ReadInt32();
+				HisTotalDamageRank = p1.ReadInt32();
 				break;
 			case 24u:
-				HisDamageRank = _1.ReadInt32();
+				HisDamageRank = p1.ReadInt32();
 				break;
 			case 32u:
-				HisSkillRank = _1.ReadInt32();
+				HisSkillRank = p1.ReadInt32();
 				break;
 			}
 		}

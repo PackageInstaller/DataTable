@@ -22,20 +22,20 @@ public class FatigueDamageUIController : UIControllerBase
 		m_fatigueDamageCardUI = FatigueDamageCardUI.Create(m_caardDummy.transform);
 	}
 
-	public void RefreshUI(int _1)
+	public void RefreshUI(int p1)
 	{
-		m_fatigueDamageCardUI.RefreshUI(_1);
+		m_fatigueDamageCardUI.RefreshUI(p1);
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUiState, "Show", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUiState, "Show", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_mainUiState, "Close", false, true);
-		UIPlayingEffectInfo uIPlayingEffectInfo3 = new UIPlayingEffectInfo(m_fatigueDamageCardUI.m_mainUIState, "Disappear", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_mainUiState, "Close", p3: false, p4: true);
+		UIPlayingEffectInfo uIPlayingEffectInfo3 = new UIPlayingEffectInfo(m_fatigueDamageCardUI.m_mainUIState, "Disappear", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo2, uIPlayingEffectInfo3);
 	}
 }

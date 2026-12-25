@@ -19,12 +19,12 @@ public class WaitDramaTimelineProcessClip : ProcessClip
 		actionOnDramaEnd = null;
 	}
 
-	public static WaitDramaTimelineProcessClip Create(DramaTimeline _1, bool _1 = true, Action _1 = null)
+	public static WaitDramaTimelineProcessClip Create(DramaTimeline p1, bool p2 = true, Action p3 = null)
 	{
 		WaitDramaTimelineProcessClip waitDramaTimelineProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<WaitDramaTimelineProcessClip>();
-		waitDramaTimelineProcessClip.dramaTimeline = _1;
-		waitDramaTimelineProcessClip.needWaitEnd = _1;
-		waitDramaTimelineProcessClip.actionOnDramaEnd = _1;
+		waitDramaTimelineProcessClip.dramaTimeline = p1;
+		waitDramaTimelineProcessClip.needWaitEnd = p2;
+		waitDramaTimelineProcessClip.actionOnDramaEnd = p3;
 		return waitDramaTimelineProcessClip;
 	}
 
@@ -46,9 +46,9 @@ public class WaitDramaTimelineProcessClip : ProcessClip
 
 	private void OnDramaEnd()
 	{
-		dramaTimeline.Through((DramaBase dramaBase) =>
+		dramaTimeline.Through((DramaBase p1) =>
 		{
-			if (dramaBase is DramaOnHit dramaOnHit)
+			if (p1 is DramaOnHit dramaOnHit)
 			{
 				dramaOnHit.InvokeStartEvent();
 			}

@@ -9,7 +9,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GDTribulationBossChallengeLevelUITask(string _1) : UITask(typeof(GDTribulationBossChallengeLevelUITask).Name)
+public class GDTribulationBossChallengeLevelUITask(string p1) : UITask(typeof(GDTribulationBossChallengeLevelUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -59,14 +59,14 @@ public class GDTribulationBossChallengeLevelUITask(string _1) : UITask(typeof(GD
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GDTribulationBossChallengeLevelUITask StartUITask(UIIntent _1, int _1, int _1, List<int> _1, bool _1 = true)
+	public static GDTribulationBossChallengeLevelUITask StartUITask(UIIntent p1, int p2, int p3, List<int> p4, bool p5 = true)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GDTribulationBossChallengeLevelUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
-		uIIntentReturnable.SetParam(ParamKey_LevelId, _1);
-		uIIntentReturnable.SetParam(ParamKey_LevelIdList, _1);
-		uIIntentReturnable.SetParam(ParamKey_ShowLevelChangeButton, _1);
-		GDTribulationBossChallengeLevelUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as GDTribulationBossChallengeLevelUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(GDTribulationBossChallengeLevelUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_EntryId, p2);
+		uIIntentReturnable.SetParam(ParamKey_LevelId, p3);
+		uIIntentReturnable.SetParam(ParamKey_LevelIdList, p4);
+		uIIntentReturnable.SetParam(ParamKey_ShowLevelChangeButton, p5);
+		GDTribulationBossChallengeLevelUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as GDTribulationBossChallengeLevelUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start GDTribulationBossChallengeLevelUITask failed.");
@@ -74,22 +74,22 @@ public class GDTribulationBossChallengeLevelUITask(string _1) : UITask(typeof(GD
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -151,28 +151,28 @@ public class GDTribulationBossChallengeLevelUITask(string _1) : UITask(typeof(GD
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
-			PlayUIProcess(m_mainCtrl.GetItemsShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
+			PlayUIProcess(m_mainCtrl.GetItemsShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GDTribulationBossChallengeLevelUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnAchievementButtonClick(UIControllerBase _1)
+	private void OnAchievementButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GDTribulationBossChallengeLevelUITask.OnAchievementButtonClick");
 		ConfigDataGDTribulationBossBattleInfo configDataGDTribulationBossBattleInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationBossBattleInfo(m_levelId);
 		AchievementUITask.Show(ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataGDTribulationBossBattleInfo.HardBattleID));
 	}
 
-	private void OnPreButtonClick(UIControllerBase _1)
+	private void OnPreButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GDTribulationBossChallengeLevelUITask.OnPreButtonClick");
 		if (m_showLevelChangeButton)
@@ -185,7 +185,7 @@ public class GDTribulationBossChallengeLevelUITask(string _1) : UITask(typeof(GD
 		}
 	}
 
-	private void OnNextButtonClick(UIControllerBase _1)
+	private void OnNextButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GDTribulationBossChallengeLevelUITask.OnNextButtonClick");
 		if (m_showLevelChangeButton)
@@ -198,13 +198,13 @@ public class GDTribulationBossChallengeLevelUITask(string _1) : UITask(typeof(GD
 		}
 	}
 
-	private void OnRecordItemResetButtonClick(int _1, int _1)
+	private void OnRecordItemResetButtonClick(int p1, int p2)
 	{
 		Debug.Log("GDTribulationBossChallengeLevelUITask.OnRecordItemResetButtonClick");
-		Action action = () =>
+		Action p3 = () =>
 		{
-			GDBattleRecordResetNetTask gDBattleRecordResetNetTask = new GDBattleRecordResetNetTask(m_entryId, _1, _1);
-			Action<GDBattleRecordResetNetTask> action2 = (GDBattleRecordResetNetTask gDBattleRecordResetNetTask2) =>
+			GDBattleRecordResetNetTask gDBattleRecordResetNetTask = new GDBattleRecordResetNetTask(m_entryId, p1, p2);
+			Action<GDBattleRecordResetNetTask> p4 = (GDBattleRecordResetNetTask gDBattleRecordResetNetTask2) =>
 			{
 				if (gDBattleRecordResetNetTask2 != null && gDBattleRecordResetNetTask2.Result == 0)
 				{
@@ -212,17 +212,17 @@ public class GDTribulationBossChallengeLevelUITask(string _1) : UITask(typeof(GD
 					StartUpdatePipeLine();
 				}
 			};
-			gDBattleRecordResetNetTask.Send(action2);
+			gDBattleRecordResetNetTask.Send(p4);
 		};
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GDTBattleRecordResetTip), action, null);
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GDTBattleRecordResetTip), p3, null);
 	}
 
-	private void OnNormalBattleButtonClick(int _1)
+	private void OnNormalBattleButtonClick(int p1)
 	{
 		Debug.Log("GDTribulationBossChallengeLevelUITask.OnNormalBattleButtonClick");
-		ConfigDataGDTribulationBossBattleInfo levelConfig = ConfigDataLoader.Instance.GetConfigDataGDTribulationBossBattleInfo(_1);
-		GDBattleStartNetTask gDBattleStartNetTask = new GDBattleStartNetTask(m_entryId, _1);
-		Action<GDBattleStartNetTask> action = (GDBattleStartNetTask gDBattleStartNetTask2) =>
+		ConfigDataGDTribulationBossBattleInfo levelConfig = ConfigDataLoader.Instance.GetConfigDataGDTribulationBossBattleInfo(p1);
+		GDBattleStartNetTask gDBattleStartNetTask = new GDBattleStartNetTask(m_entryId, p1);
+		Action<GDBattleStartNetTask> p2 = (GDBattleStartNetTask gDBattleStartNetTask2) =>
 		{
 			if (gDBattleStartNetTask2 != null && gDBattleStartNetTask2.Result == 0)
 			{
@@ -231,15 +231,15 @@ public class GDTribulationBossChallengeLevelUITask(string _1) : UITask(typeof(GD
 				BattleStaticVar.PreIntent = GDTribulationMainUtil.GetBossBattleReturnIntent(m_entryId);
 			}
 		};
-		gDBattleStartNetTask.Send(action);
+		gDBattleStartNetTask.Send(p2);
 	}
 
-	private void OnChallengeBattleButtonClick(int _1)
+	private void OnChallengeBattleButtonClick(int p1)
 	{
 		Debug.Log("GDTribulationBossChallengeLevelUITask.OnChallengeBattleButtonClick");
-		ConfigDataGDTribulationBossBattleInfo levelConfig = ConfigDataLoader.Instance.GetConfigDataGDTribulationBossBattleInfo(_1);
-		GDBattleStartNetTask gDBattleStartNetTask = new GDBattleStartNetTask(m_entryId, _1, 2);
-		Action<GDBattleStartNetTask> action = (GDBattleStartNetTask gDBattleStartNetTask2) =>
+		ConfigDataGDTribulationBossBattleInfo levelConfig = ConfigDataLoader.Instance.GetConfigDataGDTribulationBossBattleInfo(p1);
+		GDBattleStartNetTask gDBattleStartNetTask = new GDBattleStartNetTask(m_entryId, p1, 2);
+		Action<GDBattleStartNetTask> p2 = (GDBattleStartNetTask gDBattleStartNetTask2) =>
 		{
 			if (gDBattleStartNetTask2 != null && gDBattleStartNetTask2.Result == 0)
 			{
@@ -248,12 +248,12 @@ public class GDTribulationBossChallengeLevelUITask(string _1) : UITask(typeof(GD
 				BattleStaticVar.PreIntent = GDTribulationMainUtil.GetBossBattleReturnIntent(m_entryId);
 			}
 		};
-		gDBattleStartNetTask.Send(action);
+		gDBattleStartNetTask.Send(p2);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 			m_levelId = uIIntentCustom.GetStructParam<int>(ParamKey_LevelId);
@@ -270,13 +270,13 @@ public class GDTribulationBossChallengeLevelUITask(string _1) : UITask(typeof(GD
 	{
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

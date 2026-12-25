@@ -67,46 +67,38 @@ public class FillColorMainUIController : UIControllerBase
 		DunHuangHelper.UpdateDunHuangPaintMuralRedPoint();
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public UIProcess SelectAreaUI(int _1, bool _1 = false)
+	public UIProcess SelectAreaUI(int p1, bool p2 = false)
 	{
-		m_selectedAreaId = DunHuangHelper.GetPaintInfoByAreaIndex(DunHuangHelper.GetDunHuangActivityId(), _1).ID;
+		m_selectedAreaId = DunHuangHelper.GetPaintInfoByAreaIndex(DunHuangHelper.GetDunHuangActivityId(), p1).ID;
 		UIPlayingEffectInfo[] array = new UIPlayingEffectInfo[m_fillColorAreaBtns.Length];
 		for (int i = 0; i < m_fillColorAreaBtns.Length; i++)
 		{
 			int num = i + 1;
 			ConfigDataDunHuangMuralPaintInfo paintInfoByAreaIndex = DunHuangHelper.GetPaintInfoByAreaIndex(DunHuangHelper.GetDunHuangActivityId(), num);
 			string text = null;
-			if (_1 != num)
-			{
-				text = (GameStaticVar.gamePlayer._0024lQD(paintInfoByAreaIndex.ID, _1: false, out var _) ? "Normal" : "Grey");
-			}
-			else
-			{
-				text = "Selected";
-			}
-			array[i] = new UIPlayingEffectInfo(m_fillColorAreaBtns[i].GetComponent<CommonUIStateController>(), text, _1);
+			array[i] = new UIPlayingEffectInfo(p2: (p1 != num) ? (GameStaticVar.gamePlayer._0024nRD(paintInfoByAreaIndex.ID, p2: false, out var _) ? "Normal" : "Grey") : "Selected", p1: m_fillColorAreaBtns[i].GetComponent<CommonUIStateController>(), p3: p2);
 		}
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, array);
 	}
 
-	public void RefreshColorUI(int _1)
+	public void RefreshColorUI(int p1)
 	{
-		Debug.Log($"RefreshColorUI areaId:{_1}");
+		Debug.Log($"RefreshColorUI areaId:{p1}");
 		foreach (FillColorMainColorBtnUI colorBtnUI in m_colorBtnUIList)
 		{
-			colorBtnUI.SetActiveSafely(_1: false);
+			colorBtnUI.SetActiveSafely(p2: false);
 		}
-		ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(_1);
+		ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(p1);
 		for (int i = 0; i < configDataDunHuangMuralPaintInfo.NeedColorInfos.Count; i++)
 		{
 			m_colorBtnUIList.get_Item(i).RefreshUI(configDataDunHuangMuralPaintInfo.NeedColorInfos.get_Item(i));
-			m_colorBtnUIList.get_Item(i).SetActiveSafely(_1: true);
+			m_colorBtnUIList.get_Item(i).SetActiveSafely(p2: true);
 		}
 	}
 
@@ -117,7 +109,7 @@ public class FillColorMainUIController : UIControllerBase
 
 	private void InitColorUI()
 	{
-		m_colorBtnTemplate.SetActiveSafely(_1: false);
+		m_colorBtnTemplate.SetActiveSafely(p2: false);
 		int num = DunHuangHelper.MaxColorCountInFillColorGame();
 		for (int i = 0; i < num; i++)
 		{

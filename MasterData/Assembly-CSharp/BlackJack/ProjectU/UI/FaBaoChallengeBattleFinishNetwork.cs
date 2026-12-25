@@ -12,12 +12,12 @@ public class FaBaoChallengeBattleFinishNetwork : NetWorkTaskBase
 
 	public int m_levelNumber { get; private set; }
 
-	public FaBaoChallengeBattleFinishNetwork(int _1, int _1, BattleRecord _1)
-		: base(10f, true, false)
+	public FaBaoChallengeBattleFinishNetwork(int p1, int p2, BattleRecord p3)
+		: base(10f, p2: true, p3: false)
 	{
-		m_levelDifficulty = _1;
-		m_levelNumber = _1;
-		m_record = _1;
+		m_levelDifficulty = p1;
+		m_levelNumber = p2;
+		m_record = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -47,9 +47,9 @@ public class FaBaoChallengeBattleFinishNetwork : NetWorkTaskBase
 		}
 	}
 
-	private void OnEventFabaoChallengeBattleFinish(int _1, int _1, int _1, bool _1)
+	private void OnEventFabaoChallengeBattleFinish(int p1, int p2, int p3, bool p4)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

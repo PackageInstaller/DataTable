@@ -32,11 +32,11 @@ public class GuildExpeditMonsterTipUIController : MonoBehaviour
 		m_battleNum = transform.Find("Detail/Item3/TextNum").GetComponent<Text>();
 	}
 
-	public void UpdateInfo(IGuild _1)
+	public void UpdateInfo(IGuild p1)
 	{
-		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = _1?._0024rAC();
-		ConfigDataGuildBossGroupInfo configDataGuildBossGroupInfo = ((iLBGuildExpeditionActivityBase == null) ? null : ConfigDataLoader.Instance.GetConfigDataGuildBossGroupInfo(iLBGuildExpeditionActivityBase._0024BAC()));
-		ConfigDataGuildExpeditionInfo configDataGuildExpeditionInfo = iLBGuildExpeditionActivityBase?._0024DAC();
+		ILBGuildExpeditionActivityBase iLBGuildExpeditionActivityBase = p1?._0024mBC();
+		ConfigDataGuildBossGroupInfo configDataGuildBossGroupInfo = ((iLBGuildExpeditionActivityBase == null) ? null : ConfigDataLoader.Instance.GetConfigDataGuildBossGroupInfo(iLBGuildExpeditionActivityBase._0024WbC()));
+		ConfigDataGuildExpeditionInfo configDataGuildExpeditionInfo = iLBGuildExpeditionActivityBase?._0024YbC();
 		if (configDataGuildBossGroupInfo == null || configDataGuildExpeditionInfo == null)
 		{
 			gameObject.SetActive(value: false);
@@ -57,7 +57,7 @@ public class GuildExpeditMonsterTipUIController : MonoBehaviour
 		gameObject.SetActive(num > 0);
 		if (num > 0)
 		{
-			List<GuildExpeditionFightInfo> list = ((_1?._0024rAC())?._0024bAC())?._0024yaC();
+			List<GuildExpeditionFightInfo> list = ((p1?._0024mBC())?._0024wbC())?._0024tbC();
 			m_battleNum.text = ((list != null) ? list.Count.ToString() : "0");
 			ConfigDataGuildExpeditionBossInfo configDataGuildExpeditionBossInfo = ConfigDataLoader.Instance.GetConfigDataGuildExpeditionBossInfo(num);
 			m_battleStateCtrl.SetToUIStateExtra(num2 switch
@@ -72,9 +72,9 @@ public class GuildExpeditMonsterTipUIController : MonoBehaviour
 		}
 	}
 
-	public int GetState(int _1)
+	public int GetState(int p1)
 	{
-		return GuildUIUtilExpedit.GetExpeditBossState(_1) switch
+		return GuildUIUtilExpedit.GetExpeditBossState(p1) switch
 		{
 			GuildExpeditBossState.waitFight => 0, 
 			GuildExpeditBossState.fighting => 1, 

@@ -169,7 +169,7 @@ public sealed class ConfigDataRiftBookInfo : IMessage<ConfigDataRiftBookInfo>, I
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRiftBookInfo()
@@ -177,20 +177,20 @@ public sealed class ConfigDataRiftBookInfo : IMessage<ConfigDataRiftBookInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRiftBookInfo(ConfigDataRiftBookInfo _1)
+	public ConfigDataRiftBookInfo(ConfigDataRiftBookInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Chapters_ = _1.Chapters_.Clone();
-		HardChapters_ = _1.HardChapters_.Clone();
-		RealChapters_ = _1.RealChapters_.Clone();
-		LogoImage_ = _1.LogoImage_;
-		LogoDarkImage_ = _1.LogoDarkImage_;
-		CutInVideoID_ = _1.CutInVideoID_;
-		MaskImage_ = _1.MaskImage_;
-		JourneyIconPath_ = _1.JourneyIconPath_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Chapters_ = p1.Chapters_.Clone();
+		HardChapters_ = p1.HardChapters_.Clone();
+		RealChapters_ = p1.RealChapters_.Clone();
+		LogoImage_ = p1.LogoImage_;
+		LogoDarkImage_ = p1.LogoDarkImage_;
+		CutInVideoID_ = p1.CutInVideoID_;
+		MaskImage_ = p1.MaskImage_;
+		JourneyIconPath_ = p1.JourneyIconPath_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -200,63 +200,63 @@ public sealed class ConfigDataRiftBookInfo : IMessage<ConfigDataRiftBookInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRiftBookInfo);
+		return Equals(p1 as ConfigDataRiftBookInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRiftBookInfo _1)
+	public bool Equals(ConfigDataRiftBookInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Chapters_.Equals(_1.Chapters_))
+		if (!Chapters_.Equals(p1.Chapters_))
 		{
 			return false;
 		}
-		if (!HardChapters_.Equals(_1.HardChapters_))
+		if (!HardChapters_.Equals(p1.HardChapters_))
 		{
 			return false;
 		}
-		if (!RealChapters_.Equals(_1.RealChapters_))
+		if (!RealChapters_.Equals(p1.RealChapters_))
 		{
 			return false;
 		}
-		if (LogoImage != _1.LogoImage)
+		if (LogoImage != p1.LogoImage)
 		{
 			return false;
 		}
-		if (LogoDarkImage != _1.LogoDarkImage)
+		if (LogoDarkImage != p1.LogoDarkImage)
 		{
 			return false;
 		}
-		if (CutInVideoID != _1.CutInVideoID)
+		if (CutInVideoID != p1.CutInVideoID)
 		{
 			return false;
 		}
-		if (MaskImage != _1.MaskImage)
+		if (MaskImage != p1.MaskImage)
 		{
 			return false;
 		}
-		if (JourneyIconPath != _1.JourneyIconPath)
+		if (JourneyIconPath != p1.JourneyIconPath)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -308,49 +308,49 @@ public sealed class ConfigDataRiftBookInfo : IMessage<ConfigDataRiftBookInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Chapters_.WriteTo(_1, _repeated_Chapters_codec);
-		HardChapters_.WriteTo(_1, _repeated_HardChapters_codec);
-		RealChapters_.WriteTo(_1, _repeated_RealChapters_codec);
+		Chapters_.WriteTo(p1, _repeated_Chapters_codec);
+		HardChapters_.WriteTo(p1, _repeated_HardChapters_codec);
+		RealChapters_.WriteTo(p1, _repeated_RealChapters_codec);
 		if (LogoImage.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(LogoImage);
+			p1.WriteRawTag(50);
+			p1.WriteString(LogoImage);
 		}
 		if (LogoDarkImage.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(LogoDarkImage);
+			p1.WriteRawTag(58);
+			p1.WriteString(LogoDarkImage);
 		}
 		if (CutInVideoID != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CutInVideoID);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CutInVideoID);
 		}
 		if (MaskImage.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(MaskImage);
+			p1.WriteRawTag(74);
+			p1.WriteString(MaskImage);
 		}
 		if (JourneyIconPath.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(JourneyIconPath);
+			p1.WriteRawTag(82);
+			p1.WriteString(JourneyIconPath);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -397,20 +397,20 @@ public sealed class ConfigDataRiftBookInfo : IMessage<ConfigDataRiftBookInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRiftBookInfo _1)
+	public void MergeFrom(ConfigDataRiftBookInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Chapters_ == CommonFields.DefaultInts)
 		{
 			Chapters_ = CommonFields.TempInts;
-			Chapters_.Add(_1.Chapters_);
+			Chapters_.Add(p1.Chapters_);
 			if (Chapters_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -422,12 +422,12 @@ public sealed class ConfigDataRiftBookInfo : IMessage<ConfigDataRiftBookInfo>, I
 		}
 		else
 		{
-			Chapters_.Add(_1.Chapters_);
+			Chapters_.Add(p1.Chapters_);
 		}
 		if (HardChapters_ == CommonFields.DefaultInts)
 		{
 			HardChapters_ = CommonFields.TempInts;
-			HardChapters_.Add(_1.HardChapters_);
+			HardChapters_.Add(p1.HardChapters_);
 			if (HardChapters_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -439,12 +439,12 @@ public sealed class ConfigDataRiftBookInfo : IMessage<ConfigDataRiftBookInfo>, I
 		}
 		else
 		{
-			HardChapters_.Add(_1.HardChapters_);
+			HardChapters_.Add(p1.HardChapters_);
 		}
 		if (RealChapters_ == CommonFields.DefaultInts)
 		{
 			RealChapters_ = CommonFields.TempInts;
-			RealChapters_.Add(_1.RealChapters_);
+			RealChapters_.Add(p1.RealChapters_);
 			if (RealChapters_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -456,55 +456,55 @@ public sealed class ConfigDataRiftBookInfo : IMessage<ConfigDataRiftBookInfo>, I
 		}
 		else
 		{
-			RealChapters_.Add(_1.RealChapters_);
+			RealChapters_.Add(p1.RealChapters_);
 		}
-		if (_1.LogoImage.Length != 0)
+		if (p1.LogoImage.Length != 0)
 		{
-			LogoImage = _1.LogoImage;
+			LogoImage = p1.LogoImage;
 		}
-		if (_1.LogoDarkImage.Length != 0)
+		if (p1.LogoDarkImage.Length != 0)
 		{
-			LogoDarkImage = _1.LogoDarkImage;
+			LogoDarkImage = p1.LogoDarkImage;
 		}
-		if (_1.CutInVideoID != 0)
+		if (p1.CutInVideoID != 0)
 		{
-			CutInVideoID = _1.CutInVideoID;
+			CutInVideoID = p1.CutInVideoID;
 		}
-		if (_1.MaskImage.Length != 0)
+		if (p1.MaskImage.Length != 0)
 		{
-			MaskImage = _1.MaskImage;
+			MaskImage = p1.MaskImage;
 		}
-		if (_1.JourneyIconPath.Length != 0)
+		if (p1.JourneyIconPath.Length != 0)
 		{
-			JourneyIconPath = _1.JourneyIconPath;
+			JourneyIconPath = p1.JourneyIconPath;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (Chapters_ == CommonFields.DefaultInts)
 				{
 					Chapters_ = CommonFields.TempInts;
-					Chapters_.AddEntriesFrom(_1, _repeated_Chapters_codec);
+					Chapters_.AddEntriesFrom(p1, _repeated_Chapters_codec);
 					if (Chapters_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -516,7 +516,7 @@ public sealed class ConfigDataRiftBookInfo : IMessage<ConfigDataRiftBookInfo>, I
 				}
 				else
 				{
-					Chapters_.AddEntriesFrom(_1, _repeated_Chapters_codec);
+					Chapters_.AddEntriesFrom(p1, _repeated_Chapters_codec);
 				}
 				break;
 			case 32u:
@@ -524,7 +524,7 @@ public sealed class ConfigDataRiftBookInfo : IMessage<ConfigDataRiftBookInfo>, I
 				if (HardChapters_ == CommonFields.DefaultInts)
 				{
 					HardChapters_ = CommonFields.TempInts;
-					HardChapters_.AddEntriesFrom(_1, _repeated_HardChapters_codec);
+					HardChapters_.AddEntriesFrom(p1, _repeated_HardChapters_codec);
 					if (HardChapters_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -536,7 +536,7 @@ public sealed class ConfigDataRiftBookInfo : IMessage<ConfigDataRiftBookInfo>, I
 				}
 				else
 				{
-					HardChapters_.AddEntriesFrom(_1, _repeated_HardChapters_codec);
+					HardChapters_.AddEntriesFrom(p1, _repeated_HardChapters_codec);
 				}
 				break;
 			case 40u:
@@ -544,7 +544,7 @@ public sealed class ConfigDataRiftBookInfo : IMessage<ConfigDataRiftBookInfo>, I
 				if (RealChapters_ == CommonFields.DefaultInts)
 				{
 					RealChapters_ = CommonFields.TempInts;
-					RealChapters_.AddEntriesFrom(_1, _repeated_RealChapters_codec);
+					RealChapters_.AddEntriesFrom(p1, _repeated_RealChapters_codec);
 					if (RealChapters_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -556,26 +556,26 @@ public sealed class ConfigDataRiftBookInfo : IMessage<ConfigDataRiftBookInfo>, I
 				}
 				else
 				{
-					RealChapters_.AddEntriesFrom(_1, _repeated_RealChapters_codec);
+					RealChapters_.AddEntriesFrom(p1, _repeated_RealChapters_codec);
 				}
 				break;
 			case 50u:
-				LogoImage = string.Intern(_1.ReadString());
+				LogoImage = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				LogoDarkImage = string.Intern(_1.ReadString());
+				LogoDarkImage = string.Intern(p1.ReadString());
 				break;
 			case 64u:
-				CutInVideoID = _1.ReadInt32();
+				CutInVideoID = p1.ReadInt32();
 				break;
 			case 74u:
-				MaskImage = string.Intern(_1.ReadString());
+				MaskImage = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				JourneyIconPath = string.Intern(_1.ReadString());
+				JourneyIconPath = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

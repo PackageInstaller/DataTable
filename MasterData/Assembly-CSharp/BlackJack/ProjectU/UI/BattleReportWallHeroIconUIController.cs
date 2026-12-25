@@ -17,15 +17,15 @@ public class BattleReportWallHeroIconUIController : UIControllerBase
 	[AutoBind("./HeroImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_heroIconImage;
 
-	public void UpdateHeroIcon(int _1)
+	public void UpdateHeroIcon(int p1)
 	{
 		m_rect.localPosition = Vector3.zero;
-		gameObject.SetActiveSafely(_1: true);
-		UIUtility.SetSmallHeadIconWithoutSkin(m_heroIconImage, m_bgIcon, _1);
+		gameObject.SetActiveSafely(p2: true);
+		UIUtility.SetSmallHeadIconWithoutSkin(m_heroIconImage, m_bgIcon, p1);
 	}
 
 	public void UpdateEmptyIcon()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 }

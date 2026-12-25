@@ -10,12 +10,12 @@ public class YunShanEquipGuardReqNetTask : YunShanNetTaskBase<YunShanEquipGuardR
 
 	public int instanceId { get; private set; }
 
-	public YunShanEquipGuardReqNetTask(int _1, int _1, ushort _1, int _1)
+	public YunShanEquipGuardReqNetTask(int p1, int p2, ushort p3, int p4)
 	{
-		entryId = _1;
-		charId = _1;
-		pos = _1;
-		instanceId = _1;
+		entryId = p1;
+		charId = p2;
+		pos = p3;
+		instanceId = p4;
 	}
 
 	protected override bool StartNetWorking()
@@ -35,9 +35,9 @@ public class YunShanEquipGuardReqNetTask : YunShanNetTaskBase<YunShanEquipGuardR
 		m_playerContext.EventOnYunShanEquipGuardAck -= OnReqYunShanEquipGuardAck;
 	}
 
-	private void OnReqYunShanEquipGuardAck(int _1, int _1, int _1, ushort _1, int _1)
+	private void OnReqYunShanEquipGuardAck(int p1, int p2, int p3, ushort p4, int p5)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

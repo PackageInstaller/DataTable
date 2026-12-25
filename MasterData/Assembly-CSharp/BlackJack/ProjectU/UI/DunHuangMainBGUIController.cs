@@ -15,11 +15,11 @@ public class DunHuangMainBGUIController : UIControllerBase
 		m_uiStateController = GetComponent<CommonUIStateController>();
 	}
 
-	public void ShowAnim(bool _1)
+	public void ShowAnim(bool p1)
 	{
-		Debug.Log($"ShowAnim isCompleteAll:{_1}");
+		Debug.Log($"ShowAnim isCompleteAll:{p1}");
 		m_spineActor.Init();
-		m_spineActor.Play((!_1) ? "idle1" : "idle2", 0f, true);
-		m_uiStateController.SetToUIStateExtra(_1 ? "Effect" : "None");
+		m_spineActor.Play((!p1) ? "idle1" : "idle2", 0f, p3: true);
+		m_uiStateController.SetToUIStateExtra(p1 ? "Effect" : "None");
 	}
 }

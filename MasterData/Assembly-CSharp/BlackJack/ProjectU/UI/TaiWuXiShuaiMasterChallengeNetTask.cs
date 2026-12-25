@@ -17,12 +17,12 @@ public sealed class TaiWuXiShuaiMasterChallengeNetTask : NetWorkTaskBase<TaiWuXi
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public TaiWuXiShuaiMasterChallengeNetTask(int _1, int _1, int _1, TaiWuXiShuaiBattleCalcResult _1)
+	public TaiWuXiShuaiMasterChallengeNetTask(int p1, int p2, int p3, TaiWuXiShuaiBattleCalcResult p4)
 	{
-		m_entryId = _1;
-		m_mapId = _1;
-		m_masterNodeId = _1;
-		m_battleCalcResult = _1;
+		m_entryId = p1;
+		m_mapId = p2;
+		m_masterNodeId = p3;
+		m_battleCalcResult = p4;
 	}
 
 	protected override bool StartNetWorking()
@@ -42,13 +42,13 @@ public sealed class TaiWuXiShuaiMasterChallengeNetTask : NetWorkTaskBase<TaiWuXi
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnAck(int _1, int _1, int _1, int _1, bool _1, List<BagItem> _1)
+	private void OnAck(int p1, int p2, int p3, int p4, bool p5, List<BagItem> p6)
 	{
-		if (_1 == m_entryId && _1 == m_mapId && _1 == m_masterNodeId)
+		if (p2 == m_entryId && p3 == m_mapId && p4 == m_masterNodeId)
 		{
-			Result = _1;
-			IsFirstPass = _1;
-			Rewards = _1;
+			Result = p1;
+			IsFirstPass = p5;
+			Rewards = p6;
 			OnTransactionComplete();
 		}
 	}

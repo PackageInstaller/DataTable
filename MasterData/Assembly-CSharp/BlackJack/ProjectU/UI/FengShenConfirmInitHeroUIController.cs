@@ -55,16 +55,16 @@ public class FengShenConfirmInitHeroUIController : UIControllerBase
 		m_dialogUICtrl = GameObjectUtility.AddControllerToGameObject<CharacterDialogUIController>(m_dialog);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1, bool _1)
+	public void UpdatePanel(int p1, bool p2)
 	{
-		CharacterId = _1;
+		CharacterId = p1;
 		m_dialogUICtrl.StopPerformace();
-		m_panelStateCtrl.SetToUIStateExtra(_1 ? "NeZha" : "YangJian");
+		m_panelStateCtrl.SetToUIStateExtra(p2 ? "NeZha" : "YangJian");
 		UpdateRedMark();
 	}
 
@@ -79,14 +79,14 @@ public class FengShenConfirmInitHeroUIController : UIControllerBase
 		m_taskRedMark.SetActiveSafely(FengShenGameUtil.HaveMissionRedMark());
 	}
 
-	private void UpdateDialog(int _1)
+	private void UpdateDialog(int p1)
 	{
 		m_dialogUICtrl.StopPerformace();
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		m_dialogUICtrl.InitDialog(configDataCharacterInfo.CharacterShowId, CharacterDialogUIController.DialogShowState.OverView, m_heroWrap1);
 	}
 
-	private void OnActorClick(FlatActorWrap _1)
+	private void OnActorClick(FlatActorWrap p1)
 	{
 		m_dialogUICtrl.PlayOneRandomPerformance();
 	}

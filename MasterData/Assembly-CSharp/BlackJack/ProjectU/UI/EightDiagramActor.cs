@@ -24,50 +24,50 @@ public class EightDiagramActor : HomeActorBase, IPointerClickHandler, IEventSyst
 
 	public ConfigDataEightDiagramLevelInfo ConfLevelInfo { get; protected set; }
 
-	protected void Init(ConfigDataEightDiagramLevelInfo _1, GameObject _1, NormalSceneActor _1)
+	protected void Init(ConfigDataEightDiagramLevelInfo p1, GameObject p2, NormalSceneActor p3)
 	{
-		ConfLevelInfo = _1;
-		m_parent = _1;
-		m_chrObj = _1;
+		ConfLevelInfo = p1;
+		m_parent = p2;
+		m_chrObj = p3;
 		m_animator = gameObject.GetComponent<Animator>();
 		gameObject.SetLayer(LayerMask.NameToLayer("3DUI"));
 		gameObject.transform.localPosition = Vector3.zero;
 	}
 
-	public static EightDiagramActor Create(ConfigDataEightDiagramLevelInfo _1, GameObject _1)
+	public static EightDiagramActor Create(ConfigDataEightDiagramLevelInfo p1, GameObject p2)
 	{
 		int num = 0;
-		int _2 = 0;
-		bool flag = EightDiagramUtils.IsLevelPass(_1.ID, ref _2);
-		if (_2 > 0)
+		int p3 = 0;
+		bool flag = EightDiagramUtils.IsLevelPass(p1.ID, ref p3);
+		if (p3 > 0)
 		{
-			num = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_2).EyeCharacter;
+			num = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p3).EyeCharacter;
 		}
 		Transform transform = null;
 		NormalSceneActor normalSceneActor = null;
-		if ((_2 > 0 && num > 0) & flag)
+		if ((p3 > 0 && num > 0) & flag)
 		{
-			normalSceneActor = SceneActorUtility.CreateNormalSceneActor(num, 0, 0, _1.transform);
+			normalSceneActor = SceneActorUtility.CreateNormalSceneActor(num, 0, 0, p2.transform);
 			transform = normalSceneActor.transform;
 			transform.name = transform.name.Replace("(Clone)", "");
 			transform.transform.localRotation = Quaternion.Euler(new Vector3(0f, 0f, 0f));
 		}
 		else
 		{
-			string text = _1.OriginPrefab;
+			string p4 = p1.OriginPrefab;
 			if (flag)
 			{
-				text = _1.CompletePrefabNoAssist;
+				p4 = p1.CompletePrefabNoAssist;
 			}
-			GameObject resource = Singleton<LoaderManager>.Instance.GetResource<GameObject>(text);
+			GameObject resource = Singleton<LoaderManager>.Instance.GetResource<GameObject>(p4);
 			if (resource != null)
 			{
-				transform = GameObjectUtility.CreateObject(resource, _1.transform).transform;
+				transform = GameObjectUtility.CreateObject(resource, p2.transform).transform;
 			}
 			else
 			{
 				transform = GameObject.CreatePrimitive(PrimitiveType.Capsule).transform;
-				transform.gameObject.SetParent(_1);
+				transform.gameObject.SetParent(p2);
 			}
 			transform.transform.localRotation = Quaternion.Euler(Vector3.zero);
 		}
@@ -75,7 +75,7 @@ public class EightDiagramActor : HomeActorBase, IPointerClickHandler, IEventSyst
 		transform.transform.localPosition = Vector3.zero;
 		transform.transform.localScale = Vector3.one;
 		EightDiagramActor eightDiagramActor = GameObjectUtility.AddControllerToGameObject<EightDiagramActor>(transform.gameObject);
-		eightDiagramActor.Init(_1, _1, normalSceneActor);
+		eightDiagramActor.Init(p1, p2, normalSceneActor);
 		return eightDiagramActor;
 	}
 
@@ -83,7 +83,7 @@ public class EightDiagramActor : HomeActorBase, IPointerClickHandler, IEventSyst
 	{
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		PointClick();
 	}
@@ -102,7 +102,7 @@ public class EightDiagramActor : HomeActorBase, IPointerClickHandler, IEventSyst
 	public virtual void PointClick()
 	{
 		m_isPlayInteractAnimation = true;
-		Singleton<EventManager>.Instance._0024vNb(EventID.EightDiagram_Actor_Click);
+		Singleton<EventManager>.Instance._0024bOb(EventID.EightDiagram_Actor_Click);
 	}
 
 	protected override void OnTick()

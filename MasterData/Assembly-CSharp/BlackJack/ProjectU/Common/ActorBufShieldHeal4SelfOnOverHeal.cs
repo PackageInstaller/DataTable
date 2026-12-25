@@ -6,79 +6,79 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufShieldHeal4SelfOnOverHeal : ActorBufShieldHeal4Targets, IActorBufTriggerOnOverHeal
 {
-	private int _0024Ej;
+	private int _0024fj;
 
-	public ActorBufShieldHeal4SelfOnOverHeal(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufShieldHeal4SelfOnOverHeal(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelf(m_owner);
 	}
 
-	protected override int _0024omC()
+	protected override int _0024LnC()
 	{
-		return (int)(long)(new Fix64(_0024Ej) * (new Fix64(_0024XR()) / Formula.Fix64_10000));
+		return (int)(long)(new Fix64(_0024fj) * (new Fix64(_0024YR()) / Formula.Fix64_10000));
 	}
 
-	protected override int _0024OmC()
-	{
-		return 0;
-	}
-
-	protected override int _0024pmC()
+	protected override int _0024mnC()
 	{
 		return 0;
 	}
 
-	protected override int _0024PmC()
+	protected override int _0024MnC()
 	{
 		return 0;
 	}
 
-	protected override int _0024qmC()
+	protected override int _0024nnC()
 	{
 		return 0;
 	}
 
-	protected override int _0024QmC()
+	protected override int _0024NnC()
 	{
 		return 0;
 	}
 
-	protected override int _0024rmC()
+	protected override int _0024onC()
 	{
 		return 0;
 	}
 
-	protected override int _0024RmC()
+	protected override int _0024OnC()
 	{
 		return 0;
 	}
 
-	protected int _0024XR()
+	protected override int _0024pnC()
+	{
+		return 0;
+	}
+
+	protected int _0024YR()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	public void _0024smC(int _1)
+	public void _0024PnC(int p1)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			_0024Ej = _1;
-			_0024tkC();
-			int num = _0024yR();
+			_0024fj = p1;
+			_0024QlC();
+			int num = _0024zR();
 			if (num >= 0)
 			{
-				int num2 = _0024YR();
-				ActorBufTriggerHelper._0024GU(m_owner, num, num2);
+				int p2 = _0024ZR();
+				ActorBufTriggerHelper._0024iU(m_owner, num, p2);
 			}
 		}
 	}
 
-	protected int _0024yR()
+	protected int _0024zR()
 	{
 		if (m_confInfo.FuncParams.Count > 1)
 		{
@@ -87,7 +87,7 @@ public class ActorBufShieldHeal4SelfOnOverHeal : ActorBufShieldHeal4Targets, IAc
 		return -1;
 	}
 
-	protected int _0024YR()
+	protected int _0024ZR()
 	{
 		if (m_confInfo.FuncParams.Count > 2)
 		{

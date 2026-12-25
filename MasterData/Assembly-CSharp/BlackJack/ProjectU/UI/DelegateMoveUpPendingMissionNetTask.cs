@@ -6,9 +6,9 @@ public class DelegateMoveUpPendingMissionNetTask : ProjectUNetWorkTansactionTask
 {
 	private int m_index;
 
-	public DelegateMoveUpPendingMissionNetTask(int _1)
+	public DelegateMoveUpPendingMissionNetTask(int p1)
 	{
-		m_index = _1;
+		m_index = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -39,9 +39,9 @@ public class DelegateMoveUpPendingMissionNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnUpPendingDelegateMissionIndexAck(int _1)
+	private void OnUpPendingDelegateMissionIndexAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

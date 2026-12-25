@@ -1,0 +1,712 @@
+[
+  {
+    "ID": 10010004,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_SupplyDepotSmall",
+    "Y": 4,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27505500,
+      27505510,
+      27505520
+    ],
+    "EffectIds": [
+      102
+    ],
+    "NameStrKey": "ST:276591",
+    "DescStrKey": "ST:276194"
+  },
+  {
+    "ID": 10010005,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "Y": 5,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Neutral",
+    "BattleSceneIds": [
+      27503400,
+      27503410,
+      27503420
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010007,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_SupplyDepot",
+    "Y": 7,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27505430,
+      27505440,
+      27505450
+    ],
+    "EffectIds": [
+      101
+    ],
+    "NameStrKey": "ST:273186",
+    "DescStrKey": "ST:276194"
+  },
+  {
+    "ID": 10010101,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 1,
+    "Y": 1,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Neutral",
+    "BattleSceneIds": [
+      27502600,
+      27502610,
+      27502620
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010102,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 1,
+    "Y": 2,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27502700,
+      27502710,
+      27502720
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010103,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Stronghold",
+    "X": 1,
+    "Y": 3,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27505700,
+      27505710,
+      27505720
+    ],
+    "EffectIds": [
+      1102,
+      1001,
+      1111,
+      1109
+    ],
+    "NameStrKey": "ST:275018",
+    "DescStrKey": "ST:276290"
+  },
+  {
+    "ID": 10010104,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 1,
+    "Y": 4,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Neutral",
+    "BattleSceneIds": [
+      27503200,
+      27503210,
+      27503220
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010105,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Outpost",
+    "X": 1,
+    "Y": 5,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27503300,
+      27503310,
+      27503320
+    ],
+    "EffectIds": [
+      1100,
+      1114
+    ],
+    "NameStrKey": "ST:276305",
+    "DescStrKey": "ST:276306"
+  },
+  {
+    "ID": 10010201,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 2,
+    "Y": 1,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Neutral",
+    "BattleSceneIds": [
+      27502500,
+      27502510,
+      27502520
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010205,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 2,
+    "Y": 5,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27503500,
+      27503510,
+      27503520
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010207,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 2,
+    "Y": 7,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27504700,
+      27504710,
+      27504720
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010300,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 3,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Player",
+    "BattleSceneIds": [
+      27503400,
+      27503410,
+      27503420
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010301,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 3,
+    "Y": 1,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Player",
+    "BattleSceneIds": [
+      27502600,
+      27502610,
+      27502620
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010302,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 3,
+    "Y": 2,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Neutral",
+    "BattleSceneIds": [
+      27502800,
+      27502810,
+      27502820
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010303,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 3,
+    "Y": 3,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Neutral",
+    "BattleSceneIds": [
+      27503100,
+      27503110,
+      27503120
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010307,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 3,
+    "Y": 7,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27504500,
+      27504510,
+      27504520
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010308,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 3,
+    "Y": 8,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27504600,
+      27504610,
+      27504620
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010400,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_HomeBase",
+    "X": 4,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Player",
+    "BattleSceneIds": [
+      27504700,
+      27504710,
+      27504720
+    ],
+    "NameStrKey": "ST:275020",
+    "DescStrKey": "ST:275027"
+  },
+  {
+    "ID": 10010401,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 4,
+    "Y": 1,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Player",
+    "BattleSceneIds": [
+      27502600,
+      27502610,
+      27502620
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276196"
+  },
+  {
+    "ID": 10010402,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Outpost",
+    "X": 4,
+    "Y": 2,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27502900,
+      27502910,
+      27502920
+    ],
+    "EffectIds": [
+      1100,
+      1115
+    ],
+    "NameStrKey": "ST:276305",
+    "DescStrKey": "ST:276306"
+  },
+  {
+    "ID": 10010403,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 4,
+    "Y": 3,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27503000,
+      27503010,
+      27503020
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010404,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Stronghold",
+    "X": 4,
+    "Y": 4,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27505900,
+      27505910,
+      27505920
+    ],
+    "EffectIds": [
+      1104,
+      1118
+    ],
+    "NameStrKey": "ST:275022",
+    "DescStrKey": "ST:276197"
+  },
+  {
+    "ID": 10010405,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 4,
+    "Y": 5,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27504200,
+      27504210,
+      27504220
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010406,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Outpost",
+    "X": 4,
+    "Y": 6,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27504300,
+      27504310,
+      27504320
+    ],
+    "EffectIds": [
+      1100,
+      1116
+    ],
+    "NameStrKey": "ST:276305",
+    "DescStrKey": "ST:276306"
+  },
+  {
+    "ID": 10010407,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 4,
+    "Y": 7,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27504400,
+      27504410,
+      27504420
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010408,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_EnemyBase",
+    "X": 4,
+    "Y": 8,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27506000,
+      27506010,
+      27506020
+    ],
+    "EffectIds": [
+      1105,
+      1108,
+      1113
+    ],
+    "NameStrKey": "ST:275023",
+    "DescStrKey": "ST:276291"
+  },
+  {
+    "ID": 10010500,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 5,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Player",
+    "BattleSceneIds": [
+      27503300,
+      27503310,
+      27503320
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010501,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 5,
+    "Y": 1,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Neutral",
+    "BattleSceneIds": [
+      27502200,
+      27502210,
+      27502220
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010502,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 5,
+    "Y": 2,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27503700,
+      27503710,
+      27503720
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010503,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_SupplyDepotSmall",
+    "X": 5,
+    "Y": 3,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27503800,
+      27503810,
+      27503820
+    ],
+    "EffectIds": [
+      102
+    ],
+    "NameStrKey": "ST:276591",
+    "DescStrKey": "ST:276194"
+  },
+  {
+    "ID": 10010504,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 5,
+    "Y": 4,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27503900,
+      27503910,
+      27503920
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010505,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_SupplyDepotSmall",
+    "X": 5,
+    "Y": 5,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27504800,
+      27504810,
+      27504820
+    ],
+    "EffectIds": [
+      102
+    ],
+    "NameStrKey": "ST:276591",
+    "DescStrKey": "ST:276194"
+  },
+  {
+    "ID": 10010506,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 5,
+    "Y": 6,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Neutral",
+    "BattleSceneIds": [
+      27504900,
+      27504910,
+      27504920
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010507,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_SupplyDepotSmall",
+    "X": 5,
+    "Y": 7,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27505000,
+      27505010,
+      27505020
+    ],
+    "EffectIds": [
+      102
+    ],
+    "NameStrKey": "ST:276591",
+    "DescStrKey": "ST:276194"
+  },
+  {
+    "ID": 10010508,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 5,
+    "Y": 8,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27505100,
+      27505110,
+      27505120
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010601,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 6,
+    "Y": 1,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27502300,
+      27502310,
+      27502320
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010608,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Outpost",
+    "X": 6,
+    "Y": 8,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27505200,
+      27505210,
+      27505220
+    ],
+    "EffectIds": [
+      1100,
+      1117
+    ],
+    "NameStrKey": "ST:276305",
+    "DescStrKey": "ST:276306"
+  },
+  {
+    "ID": 10010700,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_SupplyDepot",
+    "X": 7,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27505400,
+      27505410,
+      27505420
+    ],
+    "EffectIds": [
+      101
+    ],
+    "NameStrKey": "ST:273186",
+    "DescStrKey": "ST:276194"
+  },
+  {
+    "ID": 10010701,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 7,
+    "Y": 1,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27502400,
+      27502410,
+      27502420
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010703,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Stronghold",
+    "X": 7,
+    "Y": 3,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27505800,
+      27505810,
+      27505820
+    ],
+    "EffectIds": [
+      1103,
+      1002,
+      1110
+    ],
+    "NameStrKey": "ST:275024",
+    "DescStrKey": "ST:276199"
+  },
+  {
+    "ID": 10010704,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 7,
+    "Y": 4,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27504000,
+      27504010,
+      27504020
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010705,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 7,
+    "Y": 5,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Neutral",
+    "BattleSceneIds": [
+      27504100,
+      27504110,
+      27504120
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  },
+  {
+    "ID": 10010706,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Workshop",
+    "X": 7,
+    "Y": 6,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27505600,
+      27505610,
+      27505620
+    ],
+    "EffectIds": [
+      1112
+    ],
+    "NameStrKey": "ST:275025",
+    "DescStrKey": "ST:276292"
+  },
+  {
+    "ID": 10010708,
+    "MapId": 1001,
+    "Kind": "MajorBattleFieldGridKind_Normal",
+    "X": 7,
+    "Y": 8,
+    "InitialOwner": "MajorBattleFieldInitialOwner_Enemy",
+    "BattleSceneIds": [
+      27505300,
+      27505310,
+      27505320
+    ],
+    "NameStrKey": "ST:276107",
+    "DescStrKey": "ST:276108"
+  }
+]

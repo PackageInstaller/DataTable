@@ -11,18 +11,18 @@ public class GuideTriggerUITaskPreStarted : GuideTrigger
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPreStart, OnUITaskPreStart);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnPreStart, OnUITaskPreStart);
 	}
 
 	protected override void UnregisterListener()
 	{
 		base.UnregisterListener();
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPreStart, OnUITaskPreStart);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPreStart, OnUITaskPreStart);
 	}
 
-	private void OnUITaskPreStart(string _1)
+	private void OnUITaskPreStart(string p1)
 	{
-		m_taskName = _1;
+		m_taskName = p1;
 		TryTrigger();
 	}
 

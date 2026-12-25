@@ -110,30 +110,30 @@ public class MoveNPC : MonoBehaviour
 		RandomNPCInfo(m_NPC1.transform, dictionary);
 		RandomNPCInfo(m_NPC2.transform, dictionary);
 		RandomNPCInfo(m_NPC3.transform, dictionary);
-		Dictionary<int, Vector2> dictionary2 = ConvertNpcInfosToCheckerboardInfos(dictionary);
-		UpdateCheckerboardInfo(dictionary2);
+		Dictionary<int, Vector2> p = ConvertNpcInfosToCheckerboardInfos(dictionary);
+		UpdateCheckerboardInfo(p);
 	}
 
-	private Dictionary<int, Vector2> ConvertNpcInfosToCheckerboardInfos(Dictionary<int, Vector3> _1)
+	private Dictionary<int, Vector2> ConvertNpcInfosToCheckerboardInfos(Dictionary<int, Vector3> p1)
 	{
 		Dictionary<int, Vector2> dictionary = new Dictionary<int, Vector2>();
 		int num = 0;
 		int num2 = 0;
-		int _2 = 0;
-		int _3 = 0;
+		int p2 = 0;
+		int p3 = 0;
 		int num3 = 0;
 		int num4 = 0;
-		foreach (KeyValuePair<int, Vector3> item in _1)
+		foreach (KeyValuePair<int, Vector3> item in p1)
 		{
-			GetCheckBoradCoord(item.Key, ref _2, ref _3);
+			GetCheckBoradCoord(item.Key, ref p2, ref p3);
 			num3 = Mathf.Max(Mathf.RoundToInt(item.Value.x * 0.5f) - 1, 0);
 			num4 = Mathf.FloorToInt(item.Value.x * 0.5f);
 			for (int i = -num3; i <= num4; i++)
 			{
 				for (int j = -num3; j <= num4; j++)
 				{
-					num = _2 + i;
-					num2 = _3 + j;
+					num = p2 + i;
+					num2 = p3 + j;
 					if (!dictionary.ContainsKey(GetIndex(num, num2)))
 					{
 						dictionary.Add(GetIndex(num, num2), new Vector2(item.Value.y, item.Value.z));
@@ -144,12 +144,12 @@ public class MoveNPC : MonoBehaviour
 		return dictionary;
 	}
 
-	private void UpdateCheckerboardInfo(Dictionary<int, Vector2> _1)
+	private void UpdateCheckerboardInfo(Dictionary<int, Vector2> p1)
 	{
 		List<int> list = new List<int>();
 		foreach (int key in m_addCheckerboardInfos.Keys)
 		{
-			if (!_1.ContainsKey(key))
+			if (!p1.ContainsKey(key))
 			{
 				list.Add(key);
 			}
@@ -159,7 +159,7 @@ public class MoveNPC : MonoBehaviour
 			m_removeCheckerboardInfos.Add(item, m_addCheckerboardInfos.get_Item(item));
 			m_addCheckerboardInfos.Remove(item);
 		}
-		foreach (KeyValuePair<int, Vector2> item2 in _1)
+		foreach (KeyValuePair<int, Vector2> item2 in p1)
 		{
 			if (!m_addCheckerboardInfos.ContainsKey(item2.Key))
 			{
@@ -178,8 +178,8 @@ public class MoveNPC : MonoBehaviour
 
 	private void TransitionCheckerboardInfo()
 	{
-		int  = 0;
-		int _2 = 0;
+		int p = 0;
+		int p2 = 0;
 		float num = 0f;
 		List<Vector3> list = new List<Vector3>();
 		foreach (int item in m_addCheckerboardInfos.Keys.ToList())
@@ -187,9 +187,9 @@ public class MoveNPC : MonoBehaviour
 			float num2 = Mathf.Min(m_addCheckerboardInfos.get_Item(item).x + 1f, m_addCheckerboardInfos.get_Item(item).y);
 			Vector2 value = new Vector2(num2, m_addCheckerboardInfos.get_Item(item).y);
 			m_addCheckerboardInfos.set_Item(item, value);
-			GetCheckBoradCoord(item, ref , ref _2);
+			GetCheckBoradCoord(item, ref p, ref p2);
 			num = num2 / m_addCheckerboardInfos.get_Item(item).y;
-			list.Add(new Vector3(, _2, num));
+			list.Add(new Vector3(p, p2, num));
 		}
 		List<int> list2 = m_removeCheckerboardInfos.Keys.ToList();
 		List<int> list3 = new List<int>();
@@ -203,9 +203,9 @@ public class MoveNPC : MonoBehaviour
 				list3.Add(item2);
 				continue;
 			}
-			GetCheckBoradCoord(item2, ref , ref _2);
+			GetCheckBoradCoord(item2, ref p, ref p2);
 			num = num3 / m_removeCheckerboardInfos.get_Item(item2).y;
-			list.Add(new Vector3(, _2, num));
+			list.Add(new Vector3(p, p2, num));
 		}
 		foreach (int item3 in list3)
 		{
@@ -214,33 +214,33 @@ public class MoveNPC : MonoBehaviour
 		m_fogOfWarPass.FillBufferElements(list);
 	}
 
-	private int GetIndex(int _1, int _1)
+	private int GetIndex(int p1, int p2)
 	{
-		return _1 * m_checkerboardPerLine + _1;
+		return p2 * m_checkerboardPerLine + p1;
 	}
 
-	private void GetCheckBoradCoord(int _1, ref int _1, ref int _1)
+	private void GetCheckBoradCoord(int p1, ref int p2, ref int p3)
 	{
-		_1 /= m_checkerboardPerLine;
-		_1 -= _1 * m_checkerboardPerLine;
+		p3 = p1 / m_checkerboardPerLine;
+		p2 = p1 - p3 * m_checkerboardPerLine;
 	}
 
-	private void RandomNPCInfo(Transform _1, Dictionary<int, Vector3> _1)
+	private void RandomNPCInfo(Transform p1, Dictionary<int, Vector3> p2)
 	{
-		int num = Random.Range(15, 25);
-		int num2 = Random.Range(15, 25);
+		int p3 = Random.Range(15, 25);
+		int p4 = Random.Range(15, 25);
 		Random.Range(2, m_regionSizeMax);
-		Vector2 nPCWorldPos = GetNPCWorldPos(num, num2);
-		_1.position = new Vector3(nPCWorldPos.x, _1.position.y, nPCWorldPos.y);
-		int index = GetIndex(num, num2);
-		if (!_1.ContainsKey(index))
+		Vector2 nPCWorldPos = GetNPCWorldPos(p3, p4);
+		p1.position = new Vector3(nPCWorldPos.x, p1.position.y, nPCWorldPos.y);
+		int index = GetIndex(p3, p4);
+		if (!p2.ContainsKey(index))
 		{
-			_1.Add(index, new Vector3(m_regionSizeMax, 0f, m_transitionFrameMax));
+			p2.Add(index, new Vector3(m_regionSizeMax, 0f, m_transitionFrameMax));
 		}
 	}
 
-	private Vector2 GetNPCWorldPos(int _1, int _1)
+	private Vector2 GetNPCWorldPos(int p1, int p2)
 	{
-		return new Vector2((float)_1 * m_intervalCoord.x + m_floorStartPos.x, (float)_1 * m_intervalCoord.y + m_floorStartPos.y);
+		return new Vector2((float)p1 * m_intervalCoord.x + m_floorStartPos.x, (float)p2 * m_intervalCoord.y + m_floorStartPos.y);
 	}
 }

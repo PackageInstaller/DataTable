@@ -23,17 +23,17 @@ public sealed class PreviewRewardItemUIController : UIControllerBase
 	[AutoBind("./ExpiredState", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_expiredState;
 
-	public void ShowView(BagItem _1, bool _1 = true, bool _1 = false)
+	public void ShowView(BagItem p1, bool p2 = true, bool p3 = false)
 	{
 		if (m_itemCtrl == null)
 		{
 			m_itemCtrl = CommonItemIconUIController.CreateItemIcon(m_itemDummyObj.transform, null);
 			m_itemCtrl.RegisterDefaultItemClick();
 		}
-		m_itemCtrl.SetItemInfo(_1, _1);
-		m_itemNameText.text = UIUtility.GetItemName(_1.m_itemId, _1.m_type);
+		m_itemCtrl.SetItemInfo(p1, p2);
+		m_itemNameText.text = UIUtility.GetItemName(p1.m_itemId, p1.m_type);
 		m_itemStateCtrl.SetToUIStateExtra("Normal");
-		m_expiredState.SetToUIStateExtra(_1 ? "Expired" : "Normal");
+		m_expiredState.SetToUIStateExtra(p3 ? "Expired" : "Normal");
 	}
 
 	protected override void OnBindFiledsCompleted()

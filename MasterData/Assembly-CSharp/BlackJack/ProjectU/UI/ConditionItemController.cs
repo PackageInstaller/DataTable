@@ -12,13 +12,13 @@ public class ConditionItemController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_text;
 
-	public void UpdateText(string _1)
+	public void UpdateText(string p1)
 	{
-		m_text.text = _1;
+		m_text.text = p1;
 	}
 
-	public void SwitchState(bool _1)
+	public void SwitchState(bool p1)
 	{
-		m_state.SetToUIStateExtra(_1 ? "Unlock" : "Lock");
+		m_state.SetToUIStateExtra(p1 ? "Unlock" : "Lock");
 	}
 }

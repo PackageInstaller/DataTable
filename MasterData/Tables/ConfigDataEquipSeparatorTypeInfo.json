@@ -784,6 +784,16 @@
     "NameStrKey": "ST:253307"
   },
   {
+    "ID": 94,
+    "SaveType": 1,
+    "ActivityType": "OperationalActivityType_MajorBattleField",
+    "ActivityIds": [
+      267530
+    ],
+    "GameFunction": "GameFunctionType_MajorBattleField",
+    "NameStrKey": "ST:272432"
+  },
+  {
     "ID": 95,
     "SaveType": 1,
     "ActivityType": "OperationalActivityType_WuDaoCup",
@@ -799,6 +809,35 @@
     "ActivityIds": [
       267424
     ],
-    "NameStrKey": "ST:273408"
+    "NameStrKey": "ST:273165"
+  },
+  {
+    "ID": 97,
+    "NameStrKey": "ST:274217"
+  },
+  {
+    "ID": 98,
+    "CharKongFu": 48,
+    "CustomizedFunType": "GameFunctionType_GDTribulation",
+    "CustomizedParam": 5,
+    "NameStrKey": "ST:274509"
+  },
+  {
+    "ID": 99,
+    "SaveType": 1,
+    "ActivityType": "OperationalActivityType_JiuruCompanion",
+    "ActivityIds": [
+      267536
+    ],
+    "NameStrKey": "ST:218139"
+  },
+  {
+    "ID": 10075,
+    "SaveType": 1,
+    "ActivityType": "OperationalActivityType_BotGame",
+    "ActivityIds": [
+      267518
+    ],
+    "NameStrKey": "ST:274492"
   }
 ]

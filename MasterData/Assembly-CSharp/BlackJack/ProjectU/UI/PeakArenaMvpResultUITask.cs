@@ -51,29 +51,29 @@ public class PeakArenaMvpResultUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PeakArenaMvpResultUITask StartTask(BattleResultDataCollection _1, Action _1 = null)
+	public static PeakArenaMvpResultUITask StartTask(BattleResultDataCollection p1, Action p2 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("PeakArenaMvpResultUITask");
-		uIIntentCustom.SetParam("Collection", _1);
-		uIIntentCustom.SetParam("actionOnEnd", _1);
-		return UIManager.Instance.StartUITask(uIIntentCustom, true) as PeakArenaMvpResultUITask;
+		uIIntentCustom.SetParam("Collection", p1);
+		uIIntentCustom.SetParam("actionOnEnd", p2);
+		return UIManager.Instance.StartUITask(uIIntentCustom, p2: true) as PeakArenaMvpResultUITask;
 	}
 
-	public PeakArenaMvpResultUITask(string _1)
+	public PeakArenaMvpResultUITask(string p1)
 		: base("PeakArenaMvpResultUITask")
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -94,19 +94,19 @@ public class PeakArenaMvpResultUITask : UITask
 		{
 			if (!m_isCameraTrackStarted)
 			{
-				m_mainCtrl.SetActiveSafely(_1: false);
+				m_mainCtrl.SetActiveSafely(p2: false);
 				m_isCameraTrackStarted = true;
 				m_sceneCtrl?.StartCameraTrack(() =>
 				{
-					m_mainCtrl.SetActiveSafely(_1: true);
+					m_mainCtrl.SetActiveSafely(p2: true);
 					m_isCameraTrackDone = true;
-					PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true), _1: true, OnUIProcessEnd);
+					PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true), p2: true, OnUIProcessEnd);
 				});
 			}
 		}
 		else if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true), _1: true, OnUIProcessEnd);
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true), p2: true, OnUIProcessEnd);
 		}
 		if (m_sceneCtrl != null)
 		{
@@ -143,17 +143,17 @@ public class PeakArenaMvpResultUITask : UITask
 		base.OnStop();
 	}
 
-	private void OnUIProcessEnd(UIProcess _1, bool _1)
+	private void OnUIProcessEnd(UIProcess p1, bool p2)
 	{
 		m_mainCtrl.StartCountdown();
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_collection = _1.GetClassParam<BattleResultDataCollection>("Collection");
-			m_actionOnEnd = _1.GetClassParam<Action>("actionOnEnd");
+			m_collection = p1.GetClassParam<BattleResultDataCollection>("Collection");
+			m_actionOnEnd = p1.GetClassParam<Action>("actionOnEnd");
 		}
 	}
 
@@ -172,7 +172,7 @@ public class PeakArenaMvpResultUITask : UITask
 
 	private void OnMvpShowEnd()
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			LoadingUITask.StartLoadingUITask(LoadingType.Black, () =>
 			{

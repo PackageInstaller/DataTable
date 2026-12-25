@@ -19,7 +19,7 @@ public sealed class ConfigDataGuildBattleActorFetterInfo : IMessage<ConfigDataGu
 
 	public const int FetterAttrListFieldNumber = 3;
 
-	private static readonly FieldCodec<GuildBattleFetterAttrType> _repeated_FetterAttrList_codec = FieldCodec.ForEnum(26u, (GuildBattleFetterAttrType result) => (int)result, (int result) => (GuildBattleFetterAttrType)result);
+	private static readonly FieldCodec<GuildBattleFetterAttrType> _repeated_FetterAttrList_codec = FieldCodec.ForEnum(26u, (GuildBattleFetterAttrType p1) => (int)p1, (int p1) => (GuildBattleFetterAttrType)p1);
 
 	private RepeatedField<GuildBattleFetterAttrType> FetterAttrList_ = CommonFields.DefaultGuildBattleFetterAttrTypes;
 
@@ -71,13 +71,13 @@ public sealed class ConfigDataGuildBattleActorFetterInfo : IMessage<ConfigDataGu
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGuildBattleActorFetterInfo(ConfigDataGuildBattleActorFetterInfo _1)
+	public ConfigDataGuildBattleActorFetterInfo(ConfigDataGuildBattleActorFetterInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FetterAttrList_ = _1.FetterAttrList_.Clone();
-		IsShow_ = _1.IsShow_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FetterAttrList_ = p1.FetterAttrList_.Clone();
+		IsShow_ = p1.IsShow_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ConfigDataGuildBattleActorFetterInfo : IMessage<ConfigDataGu
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGuildBattleActorFetterInfo);
+		return Equals(p1 as ConfigDataGuildBattleActorFetterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGuildBattleActorFetterInfo _1)
+	public bool Equals(ConfigDataGuildBattleActorFetterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!FetterAttrList_.Equals(_1.FetterAttrList_))
+		if (!FetterAttrList_.Equals(p1.FetterAttrList_))
 		{
 			return false;
 		}
-		if (IsShow != _1.IsShow)
+		if (IsShow != p1.IsShow)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ConfigDataGuildBattleActorFetterInfo : IMessage<ConfigDataGu
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		FetterAttrList_.WriteTo(_1, _repeated_FetterAttrList_codec);
+		FetterAttrList_.WriteTo(p1, _repeated_FetterAttrList_codec);
 		if (IsShow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsShow);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsShow);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,20 +185,20 @@ public sealed class ConfigDataGuildBattleActorFetterInfo : IMessage<ConfigDataGu
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGuildBattleActorFetterInfo _1)
+	public void MergeFrom(ConfigDataGuildBattleActorFetterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (FetterAttrList_ == CommonFields.DefaultGuildBattleFetterAttrTypes)
 		{
 			FetterAttrList_ = CommonFields.TempGuildBattleFetterAttrTypes;
-			FetterAttrList_.Add(_1.FetterAttrList_);
+			FetterAttrList_.Add(p1.FetterAttrList_);
 			if (FetterAttrList_.Count != 0)
 			{
 				CommonFields.TempGuildBattleFetterAttrTypes = new RepeatedField<GuildBattleFetterAttrType>();
@@ -210,35 +210,35 @@ public sealed class ConfigDataGuildBattleActorFetterInfo : IMessage<ConfigDataGu
 		}
 		else
 		{
-			FetterAttrList_.Add(_1.FetterAttrList_);
+			FetterAttrList_.Add(p1.FetterAttrList_);
 		}
-		if (_1.IsShow)
+		if (p1.IsShow)
 		{
-			IsShow = _1.IsShow;
+			IsShow = p1.IsShow;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (FetterAttrList_ == CommonFields.DefaultGuildBattleFetterAttrTypes)
 				{
 					FetterAttrList_ = CommonFields.TempGuildBattleFetterAttrTypes;
-					FetterAttrList_.AddEntriesFrom(_1, _repeated_FetterAttrList_codec);
+					FetterAttrList_.AddEntriesFrom(p1, _repeated_FetterAttrList_codec);
 					if (FetterAttrList_.Count != 0)
 					{
 						CommonFields.TempGuildBattleFetterAttrTypes = new RepeatedField<GuildBattleFetterAttrType>();
@@ -250,11 +250,11 @@ public sealed class ConfigDataGuildBattleActorFetterInfo : IMessage<ConfigDataGu
 				}
 				else
 				{
-					FetterAttrList_.AddEntriesFrom(_1, _repeated_FetterAttrList_codec);
+					FetterAttrList_.AddEntriesFrom(p1, _repeated_FetterAttrList_codec);
 				}
 				break;
 			case 32u:
-				IsShow = _1.ReadBool();
+				IsShow = p1.ReadBool();
 				break;
 			}
 		}

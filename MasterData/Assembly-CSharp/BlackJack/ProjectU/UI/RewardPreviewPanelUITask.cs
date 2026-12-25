@@ -8,7 +8,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class RewardPreviewPanelUITask(string _1) : UITask(_1)
+public class RewardPreviewPanelUITask(string p1) : UITask(p1)
 {
 	private RewardPreviewPanelUIController m_mainCtrl;
 
@@ -51,28 +51,28 @@ public class RewardPreviewPanelUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(List<ItemInfo> _1, List<ItemInfo> _1, GameObject _1)
+	public static void StartUITask(List<ItemInfo> p1, List<ItemInfo> p2, GameObject p3)
 	{
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, TaskName);
-		uIIntentReturnable.SetParam("ItemInfoList", _1);
-		uIIntentReturnable.SetParam("RandomItemInfoList", _1);
-		uIIntentReturnable.SetParam("PositionObj", _1);
+		uIIntentReturnable.SetParam("ItemInfoList", p1);
+		uIIntentReturnable.SetParam("RandomItemInfoList", p2);
+		uIIntentReturnable.SetParam("PositionObj", p3);
 		if (!(UIManager.Instance.StartUITask(uIIntentReturnable) is RewardPreviewPanelUITask))
 		{
 			Debug.LogError("RewardPreviewPanelUITask.StartUITask start fail");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -140,22 +140,22 @@ public class RewardPreviewPanelUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdatePanel(m_itemInfoList, m_randomItemInfoList, m_positionObj);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	protected void OnBackButtonClick(UIControllerBase _1)
+	protected void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("RewardPreviewPanelUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	protected virtual void InitPipeLineCtx(UIIntent _1)
+	protected virtual void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_positionObj = uIIntentCustom.GetClassParam<GameObject>("PositionObj");
 			m_itemInfoList = uIIntentCustom.GetClassParam<List<ItemInfo>>("ItemInfoList");

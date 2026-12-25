@@ -19,11 +19,11 @@ public class ActivityCampMemoryItemUIController : UIControllerBase
 
 	public ConfigDataActivityOperationInCamp OperationInCamp { get; private set; }
 
-	public void ShowView(ConfigDataActivityOperationInCamp _1)
+	public void ShowView(ConfigDataActivityOperationInCamp p1)
 	{
-		OperationInCamp = _1;
-		int _2 = 0;
-		bool flag = GameStaticVar.gamePlayer._0024aPD(_1.AppearCondition, out _2);
+		OperationInCamp = p1;
+		int p2 = 0;
+		bool flag = GameStaticVar.gamePlayer._0024cQD(p1.AppearCondition, out p2);
 		m_panelState.SetToUIStateExtra(flag ? "Normal" : "Lock");
 	}
 

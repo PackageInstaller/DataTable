@@ -29,9 +29,9 @@ internal class TipWindowUIController : UIControllerBase
 		return m_loopParent.childCount < m_sameTimeLoopNum;
 	}
 
-	public void UpdateTipWindowInfo(string _1, TipWindowUITask.TipType _1)
+	public void UpdateTipWindowInfo(string p1, TipWindowUITask.TipType p2)
 	{
-		if (_1 == TipWindowUITask.TipType.Loop)
+		if (p2 == TipWindowUITask.TipType.Loop)
 		{
 			if (m_loopQueue.Count < 1)
 			{
@@ -40,7 +40,7 @@ internal class TipWindowUIController : UIControllerBase
 			}
 			TipItemUIController tipItemUIController = m_loopQueue.Dequeue();
 			tipItemUIController.transform.SetParent(m_loopParent);
-			tipItemUIController.UpdateView(_1, () =>
+			tipItemUIController.UpdateView(p1, () =>
 			{
 				m_loopItemStateEndNum++;
 				TryRecycleLoopTipItems();
@@ -48,7 +48,7 @@ internal class TipWindowUIController : UIControllerBase
 		}
 		else
 		{
-			m_normalTipItemUIController.UpdateView(_1);
+			m_normalTipItemUIController.UpdateView(p1);
 		}
 	}
 
@@ -60,18 +60,18 @@ internal class TipWindowUIController : UIControllerBase
 			while (m_loopParent.childCount > 0)
 			{
 				TipItemUIController component = m_loopParent.GetChild(0).GetComponent<TipItemUIController>();
-				component.SetActiveSafely(_1: false);
+				component.SetActiveSafely(p2: false);
 				component.transform.SetParent(m_loopParent.parent);
 				m_loopQueue.Enqueue(component);
 			}
 		}
 	}
 
-	private TipItemUIController CreateTipItem(Transform _1)
+	private TipItemUIController CreateTipItem(Transform p1)
 	{
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("TipWindowTextItem"));
 		gameObject.SetActive(value: false);
-		gameObject.transform.SetParent(_1, worldPositionStays: false);
+		gameObject.transform.SetParent(p1, worldPositionStays: false);
 		return GameObjectUtility.AddControllerToGameObject<TipItemUIController>(gameObject);
 	}
 }

@@ -9,7 +9,7 @@ using Sirenix.Utilities;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class RecCombineUITask(string _1) : UITask(typeof(RecCombineUITask).Name)
+public sealed class RecCombineUITask(string p1) : UITask(typeof(RecCombineUITask).Name)
 {
 	private const string CardPoolId = "CardPoolId";
 
@@ -44,11 +44,11 @@ public sealed class RecCombineUITask(string _1) : UITask(typeof(RecCombineUITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static RecCombineUITask StartRecCombineUITask(int _1, UIIntent _1 = null, Action _1 = null)
+	public static RecCombineUITask StartRecCombineUITask(int p1, UIIntent p2 = null, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(RecCombineUITask).Name);
-		uIIntentReturnable.SetParam("CardPoolId", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is RecCombineUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(RecCombineUITask).Name);
+		uIIntentReturnable.SetParam("CardPoolId", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) is RecCombineUITask result))
 		{
 			Debug.LogError("start RecCombineUITask error! ");
 			return null;
@@ -56,14 +56,14 @@ public sealed class RecCombineUITask(string _1) : UITask(typeof(RecCombineUITask
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentReturnable uIIntentReturnable && uIIntentReturnable.TryGetParam("CardPoolId", out var _2))
+		if (p1 is UIIntentReturnable uIIntentReturnable && uIIntentReturnable.TryGetParam("CardPoolId", out var p3))
 		{
-			m_cardPoolId = (int)_2;
+			m_cardPoolId = (int)p3;
 			Debug.Log("RecCombineUITask GetParam: " + m_cardPoolId);
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -76,14 +76,14 @@ public sealed class RecCombineUITask(string _1) : UITask(typeof(RecCombineUITask
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentReturnable uIIntentReturnable && uIIntentReturnable.TryGetParam("CardPoolId", out var _2))
+		if (p1 is UIIntentReturnable uIIntentReturnable && uIIntentReturnable.TryGetParam("CardPoolId", out var p3))
 		{
-			m_cardPoolId = (int)_2;
+			m_cardPoolId = (int)p3;
 			Debug.Log("RecCombineUITask GetParam: " + m_cardPoolId);
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -141,18 +141,18 @@ public sealed class RecCombineUITask(string _1) : UITask(typeof(RecCombineUITask
 		m_mainCtrl.Close(Pause);
 	}
 
-	private void OnInfoClick(int _1)
+	private void OnInfoClick(int p1)
 	{
-		CharacterAssistInfoUITask.StartTask(null, _1);
+		CharacterAssistInfoUITask.StartTask(null, p1);
 	}
 
-	public static IEnumerable<int> GetOrderedRecCombIds(int _1)
+	public static IEnumerable<int> GetOrderedRecCombIds(int p1)
 	{
 		HashSet<int> cardPoolCharIds = new HashSet<int>();
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(_1);
-		if (cardPoolInfo._0024pKb())
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024cyD(p1);
+		if (cardPoolInfo._0024vlb())
 		{
-			foreach (int item in cardPoolInfo._0024PKb())
+			foreach (int item in cardPoolInfo._0024Vlb())
 			{
 				ConfigDataCardItemsInfo configDataCardItemsInfo = ConfigDataLoader.Instance.GetConfigDataCardItemsInfo(item);
 				if (configDataCardItemsInfo != null && configDataCardItemsInfo.CardItems.Count != 0)

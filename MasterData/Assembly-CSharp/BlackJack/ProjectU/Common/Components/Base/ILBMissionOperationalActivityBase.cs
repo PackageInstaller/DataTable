@@ -4,19 +4,19 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ILBMissionOperationalActivityBase : ILBOperationalActivityBase
 {
-	bool _0024KIe(int _1);
+	bool _0024ZJe(int p1);
 
-	bool _0024lIe(int _1, params int[] _1);
+	bool _0024ake(int p1, params int[] p2);
 
-	bool _0024LIe(int _1);
+	bool _0024Ake(int p1);
 
-	bool _0024mIe(int _1);
+	bool _0024bke(int p1);
 
-	bool _0024MIe(int _1);
+	bool _0024Bke(int p1);
 
-	bool _0024nIe();
+	bool _0024cke();
 
-	List<EmbedMissionInfoForClient> _0024NIe();
+	List<EmbedMissionInfoForClient> _0024Cke();
 
-	void _0024oIe();
+	void _0024dke();
 }

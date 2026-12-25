@@ -39,7 +39,7 @@ public class BotGameBetRuleUIController : UIControllerBase
 	public void ShowUI()
 	{
 		m_mainState.SetToUIStateExtra("Show");
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
 		m_itemPool.Deactive();
 		foreach (ConfigDataBotGameBotDistributeInfo value in ConfigDataLoader.Instance.GetAllConfigDataBotGameBotDistributeInfo().Values)
 		{
@@ -50,13 +50,13 @@ public class BotGameBetRuleUIController : UIControllerBase
 		}
 	}
 
-	public void CloseUI(Action _1)
+	public void CloseUI(Action p1)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}

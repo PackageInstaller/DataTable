@@ -101,44 +101,44 @@ public class FengShenPracticeNodeTipUIController : UIControllerBase
 
 	public event Action EventOnLearnSkill;
 
-	public void ShowSkillDesc(int _1, GameObject _1)
+	public void ShowSkillDesc(int p1, GameObject p2)
 	{
-		m_posObj = _1;
-		m_nodeId = _1;
+		m_posObj = p2;
+		m_nodeId = p1;
 		m_mainSkillDescCtrl.ShowSkillDesc(m_nodeId);
-		m_mainSkillDescCtrl.SetActiveSafely(_1: true);
-		m_rightSkillDescCtrl.SetActiveSafely(_1: false);
-		m_bufDescCtrl.SetActiveSafely(_1: false);
-		ShowOrHidePanel(_1: true);
-		gameObject.SetActiveSafely(_1: true);
-		ShowEquiptOrRemobeBtn(false, false);
+		m_mainSkillDescCtrl.SetActiveSafely(p2: true);
+		m_rightSkillDescCtrl.SetActiveSafely(p2: false);
+		m_bufDescCtrl.SetActiveSafely(p2: false);
+		ShowOrHidePanel(p1: true);
+		gameObject.SetActiveSafely(p2: true);
+		ShowEquiptOrRemobeBtn(p1: false, p2: false);
 		InitLearnGroup();
 		m_quitBtn.enabled = false;
-		UpdateDetailPos(_1);
+		UpdateDetailPos(p2);
 	}
 
-	public void ShowSingleBufDesc(int _1, GameObject _1)
+	public void ShowSingleBufDesc(int p1, GameObject p2)
 	{
-		m_posObj = _1;
-		ShowOrHidePanel(_1: true);
-		m_mainSkillDescCtrl.SetActiveSafely(_1: false);
-		m_rightSkillDescCtrl.SetActiveSafely(_1: false);
-		m_bufDescCtrl.ShowView(_1);
-		UpdateDetailPos(_1);
+		m_posObj = p2;
+		ShowOrHidePanel(p1: true);
+		m_mainSkillDescCtrl.SetActiveSafely(p2: false);
+		m_rightSkillDescCtrl.SetActiveSafely(p2: false);
+		m_bufDescCtrl.ShowView(p1);
+		UpdateDetailPos(p2);
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
 		PointDescComponent pointDescComponent = GameObjectUtility.AddControllerToGameObject<PointDescComponent>(gameObject);
-		pointDescComponent.SetGameObject(gameObject, _1: true, null, m_detail);
+		pointDescComponent.SetGameObject(gameObject, p2: true, null, m_detail);
 		pointDescComponent.EventOnClose += () =>
 		{
 			if (EventOnClose != null)
 			{
 				EventOnClose();
 			}
-			ShowOrHidePanel(_1: false);
+			ShowOrHidePanel(p1: false);
 		};
 		m_equiptBtn.onClick.AddListener(OnEquiptBtnCb);
 		m_removeBtn.onClick.AddListener(OnRemoveBtnCb);
@@ -148,55 +148,55 @@ public class FengShenPracticeNodeTipUIController : UIControllerBase
 		m_mainSkillDescCtrl.EventOnBufLinkCb = OnEventBufLinkCb;
 		m_rightSkillDescCtrl = GameObjectUtility.AddControllerToGameObject<SkillDescInternalUIControllder>(m_skillDescPanelRight);
 		m_bufDescCtrl = GameObjectUtility.AddControllerToGameObject<BufDescInternalUIController>(m_buffDescPanel);
-		m_bufDescCtrl.SetActiveSafely(_1: false);
-		m_carry2Button.SetActiveSafely(_1: false);
+		m_bufDescCtrl.SetActiveSafely(p2: false);
+		m_carry2Button.SetActiveSafely(p2: false);
 		m_bindPos = m_detail.transform.position;
 	}
 
-	public void SetNeedExcuteEvent(bool _1)
+	public void SetNeedExcuteEvent(bool p1)
 	{
-		gameObject.GetComponent<PointDescComponent>().IsNeedExcuteEvent = _1;
+		gameObject.GetComponent<PointDescComponent>().IsNeedExcuteEvent = p1;
 	}
 
-	public void ShowEquiptBtnGroup(bool _1)
+	public void ShowEquiptBtnGroup(bool p1)
 	{
-		ShowEquiptOrRemobeBtn(!_1, _1);
+		ShowEquiptOrRemobeBtn(!p1, p1);
 	}
 
-	private void ShowEquiptOrRemobeBtn(bool _1, bool _1)
+	private void ShowEquiptOrRemobeBtn(bool p1, bool p2)
 	{
-		m_equiptBtn.SetActiveSafely(_1);
-		m_removeBtn.SetActiveSafely(_1);
+		m_equiptBtn.SetActiveSafely(p1);
+		m_removeBtn.SetActiveSafely(p2);
 	}
 
 	private void InitLearnGroup()
 	{
-		m_learnGroup.SetActiveSafely(_1: false);
-		m_learned.SetActiveSafely(_1: false);
-		m_learnCondition.SetActiveSafely(_1: false);
+		m_learnGroup.SetActiveSafely(p2: false);
+		m_learned.SetActiveSafely(p2: false);
+		m_learnCondition.SetActiveSafely(p2: false);
 	}
 
-	private void OnEventMainLinkCb(string _1)
+	private void OnEventMainLinkCb(string p1)
 	{
-		if (int.TryParse(_1, out var result))
+		if (int.TryParse(p1, out var result))
 		{
 			m_rightSkillDescCtrl.ShowSkillDesc(result, SkillTypeEnum.PositiveSkill);
-			m_bufDescCtrl.SetActiveSafely(_1: false);
+			m_bufDescCtrl.SetActiveSafely(p2: false);
 			UpdateDetailPos(m_posObj);
 		}
 	}
 
-	private void OnEventBufLinkCb(string _1)
+	private void OnEventBufLinkCb(string p1)
 	{
-		if (int.TryParse(_1, out var result))
+		if (int.TryParse(p1, out var result))
 		{
-			m_rightSkillDescCtrl.SetActiveSafely(_1: false);
+			m_rightSkillDescCtrl.SetActiveSafely(p2: false);
 			m_bufDescCtrl.ShowView(result);
 			UpdateDetailPos(m_posObj);
 		}
 	}
 
-	public void UpdateDetailPos(GameObject _1)
+	public void UpdateDetailPos(GameObject p1)
 	{
 		if (m_rightSkillDescCtrl.gameObject.activeSelf)
 		{
@@ -219,7 +219,7 @@ public class FengShenPracticeNodeTipUIController : UIControllerBase
 		}
 		Vector2 pivot = new Vector2(0.5f, -0.1f);
 		m_rootRect.pivot = pivot;
-		Vector3 position = _1.transform.position;
+		Vector3 position = p1.transform.position;
 		m_rootRect.position = position;
 		_ = gameObject.transform;
 		LayoutRebuilder.ForceRebuildLayoutImmediate(m_rootRect);
@@ -242,13 +242,13 @@ public class FengShenPracticeNodeTipUIController : UIControllerBase
 		}
 	}
 
-	private void AdjustPosWhenActive(GameObject _1)
+	private void AdjustPosWhenActive(GameObject p1)
 	{
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
 		RectTransform rectTransform = CommonUITask.Instance.m_mainCtrl.transform as RectTransform;
 		Vector2 vector = UIUtility.WorldToLocalPosition(m_detail.transform.position, uiSceneGroup1Camera, rectTransform, uiSceneGroup1Camera);
 		_ = m_detail.transform;
-		RectTransform rectTransform2 = _1.transform as RectTransform;
+		RectTransform rectTransform2 = p1.transform as RectTransform;
 		if (!(rectTransform2 == null) && (double)(Math.Abs(vector.x) + rectTransform2.rect.width) > (double)rectTransform.rect.width * 0.5)
 		{
 			int num = (int)((double)rectTransform.rect.width * 0.5 - (double)rectTransform2.rect.width) + 60;
@@ -256,9 +256,9 @@ public class FengShenPracticeNodeTipUIController : UIControllerBase
 		}
 	}
 
-	private void ShowOrHidePanel(bool _1)
+	private void ShowOrHidePanel(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
 	private void OnEquiptBtnCb()

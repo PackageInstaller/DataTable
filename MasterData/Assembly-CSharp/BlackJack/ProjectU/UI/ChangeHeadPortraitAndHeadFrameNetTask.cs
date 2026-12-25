@@ -9,10 +9,10 @@ public class ChangeHeadPortraitAndHeadFrameNetTask : NetWorkTaskBase
 
 	private int m_headFrameId;
 
-	public ChangeHeadPortraitAndHeadFrameNetTask(int _1, int _1)
+	public ChangeHeadPortraitAndHeadFrameNetTask(int p1, int p2)
 	{
-		m_headPortraitId = _1;
-		m_headFrameId = _1;
+		m_headPortraitId = p1;
+		m_headFrameId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,9 +36,9 @@ public class ChangeHeadPortraitAndHeadFrameNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendHeadIconSetReq(m_headPortraitId, m_headFrameId);
 	}
 
-	protected void OnHeadPortraitAndHeadFrameSetAck(int _1)
+	protected void OnHeadPortraitAndHeadFrameSetAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

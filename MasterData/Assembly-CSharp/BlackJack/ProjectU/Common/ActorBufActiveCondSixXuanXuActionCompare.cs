@@ -9,20 +9,20 @@ public class ActorBufActiveCondSixXuanXuActionCompare : ActorBufActiveCondBase
 
 	private readonly int _0024Fh;
 
-	public ActorBufActiveCondSixXuanXuActionCompare(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondSixXuanXuActionCompare(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024fh = _1.CondParam1;
-		_0024Fh = _1.CondParam2;
+		_0024fh = p1.CondParam1;
+		_0024Fh = p1.CondParam2;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		int num = _1._0024El()._0024MYC();
+		int num = p1._0024El()._0024NZC();
 		if (num <= 0)
 		{
 			return false;

@@ -12,7 +12,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BaoQTBookUITask(string _1) : UITask(_1)
+public class BaoQTBookUITask(string p1) : UITask(p1)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -51,11 +51,11 @@ public class BaoQTBookUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BaoQTBookUITask StartUITask(UIIntent _1 = null)
+	public static BaoQTBookUITask StartUITask(UIIntent p1 = null)
 	{
 		BaoQTUtilty.IsNewActivity();
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is BaoQTBookUITask result))
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, TaskName);
+		if (!(UIManager.Instance.StartUITask(p2, p2: true) is BaoQTBookUITask result))
 		{
 			Debug.LogError("start BaoQTBookUITask error! ");
 			return null;
@@ -63,11 +63,11 @@ public class BaoQTBookUITask(string _1) : UITask(_1)
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -80,17 +80,17 @@ public class BaoQTBookUITask(string _1) : UITask(_1)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -106,15 +106,15 @@ public class BaoQTBookUITask(string _1) : UITask(_1)
 	private void UpdateCaseOpenDialogueDataCache()
 	{
 		m_curBookDialogueId = 0;
-		int num = m_playerContext.GamePlayer._0024niD();
+		int num = m_playerContext.GamePlayer._0024pjD();
 		if (!(m_playerContext.GamePlayer is GamePlayerBase gamePlayerBase))
 		{
 			return;
 		}
-		List<int> list = gamePlayerBase._0024yqd()._0024mTe();
+		List<int> list = gamePlayerBase._0024aRd()._0024bve();
 		foreach (ConfigDataBaoQingTianBookDialogueInfo value in ConfigDataLoader.Instance.GetAllConfigDataBaoQingTianBookDialogueInfo().Values)
 		{
-			if (value.ActivityId == num && m_playerContext.GamePlayer._0024aPD(value.UnlockCond, out var _) && !list.Contains(value.ID))
+			if (value.ActivityId == num && m_playerContext.GamePlayer._0024cQD(value.UnlockCond, out var _) && !list.Contains(value.ID))
 			{
 				EnablePipelineStateMask(PipeLineStateMaskType.PlayBookDialogue);
 				m_curBookDialogueId = value.ID;
@@ -173,7 +173,7 @@ public class BaoQTBookUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdateView();
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(), p2: true, (UIProcess p1, bool p2) =>
 			{
 				PlayCaseOpenDialogue();
 			});
@@ -185,7 +185,7 @@ public class BaoQTBookUITask(string _1) : UITask(_1)
 		BaoQTUtilty.AddBaoQTDailyNew();
 	}
 
-	private void MainCtrlOnEventOnClose(UIControllerBase _1)
+	private void MainCtrlOnEventOnClose(UIControllerBase p1)
 	{
 		Debug.Log("BaoQTBookUITask.MainCtrlOnEventOnClose");
 		Pause();
@@ -193,22 +193,22 @@ public class BaoQTBookUITask(string _1) : UITask(_1)
 		CommonUtility.FireWorldMapEnterEnd(m_currIntent);
 		if (WorldMapUtil.GetCurMapInfo().Type == WorldMapType.WorldMapType_BaoQingTian)
 		{
-			int num = 17;
-			ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(num);
+			int p2 = 17;
+			ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(p2);
 			Singleton<HappeningManager>.Instance.ChangeWorldMap(configDataWorldMapInfo.ReturnWorldMapId);
 		}
 	}
 
-	private void OnShopCb(UIControllerBase _1)
+	private void OnShopCb(UIControllerBase p1)
 	{
 		Debug.Log("BaoQTBookUITask.OnShopCb");
-		List<ILBOperationalActivityBase> list = m_playerContext.GamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_BaoQingTian).ToList();
+		List<ILBOperationalActivityBase> list = m_playerContext.GamePlayer._0024VZD(OperationalActivityType.OperationalActivityType_BaoQingTian).ToList();
 		if (list.Count == 0)
 		{
 			Debug.LogError("in OnShopCb,, OperationalActivityType_BaoQingTian isnull ");
 			return;
 		}
-		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(list.get_Item(0)._0024pIe());
+		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(list.get_Item(0)._0024eke());
 		if (!recycleStoreInstanceId.HasValue)
 		{
 			Debug.LogError("ActivityStoreExchangeUITask storeId is null !");
@@ -218,10 +218,10 @@ public class BaoQTBookUITask(string _1) : UITask(_1)
 		ActivityStoreExchangeUITask.StartTask(recycleStoreInstanceId.Value, m_currIntent);
 	}
 
-	private void OnBossChallengeCb(UIControllerBase _1)
+	private void OnBossChallengeCb(UIControllerBase p1)
 	{
 		Debug.Log("BaoQTBookUITask.OnBossChallengeCb");
-		if (!XianJianChallengeUtils.CheckXianJianChallenge(_1: true))
+		if (!XianJianChallengeUtils.CheckXianJianChallenge(p1: true))
 		{
 			AudioPlayUtility.PlayUISound("UI_General_ButtonClick_6");
 			return;
@@ -230,24 +230,24 @@ public class BaoQTBookUITask(string _1) : UITask(_1)
 		XianJianChallengeUITask.StartUITask(m_currIntent);
 	}
 
-	private void OnOutSideCb(UIControllerBase _1)
+	private void OnOutSideCb(UIControllerBase p1)
 	{
 		CommonUITask.Instance.EnterBaoQTMap();
 		Stop();
 	}
 
-	private void OnCardCb(UIControllerBase _1)
+	private void OnCardCb(UIControllerBase p1)
 	{
 		OperateActivityUIUtil.JumpToSelectCard(OperationalActivityType.OperationalActivityType_BaoQingTian, m_currIntent, Pause);
 	}
 
-	private void OnNoteCb(UIControllerBase _1)
+	private void OnNoteCb(UIControllerBase p1)
 	{
 		Debug.Log("BaoQTBookUITask.OnNoteCb");
 		BaoQingTianClueNoteUITask.StartUITask(m_currIntent);
 	}
 
-	private void OnRecordCb(UIControllerBase _1)
+	private void OnRecordCb(UIControllerBase p1)
 	{
 		Debug.Log("BaoQTBookUITask.OnRecordCb");
 		BaoQingTianNoteUITask.StartUITask(m_currIntent);
@@ -268,9 +268,9 @@ public class BaoQTBookUITask(string _1) : UITask(_1)
 		Action action = () =>
 		{
 			BaoQTBookDialogueCompNetTask baoQTBookDialogueCompNetTask = new BaoQTBookDialogueCompNetTask(m_curBookDialogueId);
-			baoQTBookDialogueCompNetTask.EventOnStop += (Task task) =>
+			baoQTBookDialogueCompNetTask.EventOnStop += (Task p1) =>
 			{
-				if (task is BaoQTBookDialogueCompNetTask baoQTBookDialogueCompNetTask2)
+				if (p1 is BaoQTBookDialogueCompNetTask baoQTBookDialogueCompNetTask2)
 				{
 					if (baoQTBookDialogueCompNetTask2.IsNetworkError)
 					{
@@ -296,7 +296,7 @@ public class BaoQTBookUITask(string _1) : UITask(_1)
 			{
 				if (bookDialogueInfo.DialogueId != 0)
 				{
-					DialogUITask.StartDialogUITask(bookDialogueInfo.DialogueId, DialogCallType.Normal, delegate
+					DialogUITask.StartDialogUITask(bookDialogueInfo.DialogueId, DialogCallType.Normal, (int p1) =>
 					{
 						action();
 					});
@@ -309,25 +309,25 @@ public class BaoQTBookUITask(string _1) : UITask(_1)
 		}
 		else if (bookDialogueInfo.DialogueId != 0)
 		{
-			DialogUITask.StartDialogUITask(bookDialogueInfo.DialogueId, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(bookDialogueInfo.DialogueId, DialogCallType.Normal, (int p1) =>
 			{
 				action();
 			});
 		}
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 
 	private void HandleUIAudio()

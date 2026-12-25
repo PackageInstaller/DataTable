@@ -74,9 +74,9 @@ public class HuanShouPropUIController : UIControllerBase
 	[AutoBind("./ScrollView/Viewport/Content/CrystalVocabularyGroup/VertGroup/NoneText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_noneText;
 
-	public void UpdateRightInfo(SBSectHuanShouCrystalPlanInfo _1)
+	public void UpdateRightInfo(SBSectHuanShouCrystalPlanInfo p1)
 	{
-		m_huanShouPlate = _1;
+		m_huanShouPlate = p1;
 		m_crystalInstances.Clear();
 		if (m_huanShouPlate == null)
 		{
@@ -85,7 +85,7 @@ public class HuanShouPropUIController : UIControllerBase
 		}
 		foreach (long slotCrystalId in m_huanShouPlate.SlotCrystalIdList)
 		{
-			SBSectHuanShouCrystalInstance item = GameStaticVar.gamePlayer._0024Pde(slotCrystalId);
+			SBSectHuanShouCrystalInstance item = GameStaticVar.gamePlayer._0024yee(slotCrystalId);
 			m_crystalInstances.Add(item);
 		}
 		ShowBasicSign();
@@ -103,8 +103,8 @@ public class HuanShouPropUIController : UIControllerBase
 		int childCount = m_propGroup.transform.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
-			GameObject gameObject = m_propGroup.transform.GetChild(i).gameObject;
-			CreateSingCtrl(gameObject);
+			GameObject p = m_propGroup.transform.GetChild(i).gameObject;
+			CreateSingCtrl(p);
 		}
 		CreatePropCtrl(m_qiXueGroup);
 		CreatePropCtrl(m_wuFangGroup);
@@ -113,18 +113,18 @@ public class HuanShouPropUIController : UIControllerBase
 		CreatePropCtrl(m_faGongGroup);
 		CreatePropCtrl(m_huiXinGroup);
 		m_termPool.Setup(m_verb1, m_verbGroup);
-		m_verb1.SetActiveSafely(_1: false);
+		m_verb1.SetActiveSafely(p2: false);
 	}
 
-	private void CreateSingCtrl(GameObject _1)
+	private void CreateSingCtrl(GameObject p1)
 	{
-		HuanShouPropSignItemUIController item = GameObjectUtility.AddControllerToGameObject<HuanShouPropSignItemUIController>(_1);
+		HuanShouPropSignItemUIController item = GameObjectUtility.AddControllerToGameObject<HuanShouPropSignItemUIController>(p1);
 		m_addProp.Add(item);
 	}
 
-	private void CreatePropCtrl(GameObject _1)
+	private void CreatePropCtrl(GameObject p1)
 	{
-		HuanShouJieJinPropItemCtrl item = GameObjectUtility.AddControllerToGameObject<HuanShouJieJinPropItemCtrl>(_1);
+		HuanShouJieJinPropItemCtrl item = GameObjectUtility.AddControllerToGameObject<HuanShouJieJinPropItemCtrl>(p1);
 		m_basicProp.Add(item);
 	}
 
@@ -164,26 +164,26 @@ public class HuanShouPropUIController : UIControllerBase
 		};
 		for (int i = 0; i < array.Length; i++)
 		{
-			PropertiesId propertiesId = array[i];
-			m_basicProp.get_Item(i).ShowProp(propertiesId, GetAllBaseById(propertiesId));
+			PropertiesId p = array[i];
+			m_basicProp.get_Item(i).ShowProp(p, GetAllBaseById(p));
 		}
 	}
 
 	private void ShowTerms()
 	{
 		m_termPool.Deactive();
-		m_noneText.SetActiveSafely(_1: false);
-		List<KeyValuePair<int, int>> list = GameStaticVar.gamePlayer._0024vde(m_huanShouPlate.PlanIdx);
+		m_noneText.SetActiveSafely(p2: false);
+		List<KeyValuePair<int, int>> list = GameStaticVar.gamePlayer._0024DEe(m_huanShouPlate.PlanIdx);
 		HuanShouUtils.GetCombineTerms(list, ref m_outTermLst);
 		foreach (Turple<int, int, int> item in m_outTermLst)
 		{
-			bool  = false;
-			m_termPool.Allocate(out ).ShowItem(item.Elem2, item.Elem3, m_huanShouPlate);
+			bool p = false;
+			m_termPool.Allocate(out p).ShowItem(item.Elem2, item.Elem3, m_huanShouPlate);
 		}
 		m_noneText.SetActiveSafely(list.Count == 0);
 	}
 
-	public Fix64 GetAllBaseById(PropertiesId _1)
+	public Fix64 GetAllBaseById(PropertiesId p1)
 	{
 		Fix64 zero = Fix64.Zero;
 		long num = ((m_huanShouPlate.SlotCrystalIdList.Count > 0) ? m_huanShouPlate.SlotCrystalIdList.get_Item(0) : 0);
@@ -191,10 +191,10 @@ public class HuanShouPropUIController : UIControllerBase
 		{
 			if (crystalInstance != null)
 			{
-				Fix64 propVal = GetPropVal(_1, crystalInstance);
-				if (num == crystalInstance._0024gme())
+				Fix64 propVal = GetPropVal(p1, crystalInstance);
+				if (num == crystalInstance._0024vne())
 				{
-					propVal *= new Fix64(1) + (Fix64)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalMainBonus) / new Fix64(10000);
+					propVal *= new Fix64(1) + (Fix64)ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalMainBonus) / new Fix64(10000);
 				}
 				zero += propVal;
 			}
@@ -202,28 +202,28 @@ public class HuanShouPropUIController : UIControllerBase
 		return zero;
 	}
 
-	public Fix64 GetPropVal(PropertiesId _1, SBSectHuanShouCrystalInstance _1)
+	public Fix64 GetPropVal(PropertiesId p1, SBSectHuanShouCrystalInstance p2)
 	{
 		Fix64 result = Fix64.Zero;
-		switch (_1)
+		switch (p1)
 		{
 		case PropertiesId.PropertiesId_HpMax_F:
-			result = _1._0024Lme();
+			result = p2._0024ANe();
 			break;
 		case PropertiesId.PropertiesId_PhysicDefend_F:
-			result = _1._0024Mme();
+			result = p2._0024BNe();
 			break;
 		case PropertiesId.PropertiesId_Attack_F:
-			result = _1._0024mme();
+			result = p2._0024bNe();
 			break;
 		case PropertiesId.PropertiesId_MagicDefend_F:
-			result = _1._0024Nme();
+			result = p2._0024CNe();
 			break;
 		case PropertiesId.PropertiesId_Spirit_F:
-			result = _1._0024nme();
+			result = p2._0024cNe();
 			break;
 		case PropertiesId.PropertiesId_CriticalRate_F:
-			result = _1._0024ome();
+			result = p2._0024dNe();
 			break;
 		}
 		return result;

@@ -12,8 +12,8 @@ public class ActionProcessPlayVideo : ActionProcess
 
 	public bool m_canSkip;
 
-	public ActionProcessPlayVideo(int _1)
-		: base(_1)
+	public ActionProcessPlayVideo(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_PlayVideo;
 	}

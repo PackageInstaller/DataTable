@@ -8,9 +8,9 @@ internal class SoulFilterPlanAddReqNetWork : NetWorkTaskBase
 {
 	private SoulFilterPlanInfo m_planInfo;
 
-	public SoulFilterPlanAddReqNetWork(SoulFilterPlanInfo _1)
+	public SoulFilterPlanAddReqNetWork(SoulFilterPlanInfo p1)
 	{
-		m_planInfo = _1;
+		m_planInfo = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -41,9 +41,9 @@ internal class SoulFilterPlanAddReqNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1, SoulFilterPlanInfo _1)
+	private void OnAck(int p1, SoulFilterPlanInfo p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

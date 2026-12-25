@@ -61,12 +61,12 @@ public sealed class HomeTravelCharacterTagFixInfo : IMessage<HomeTravelCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public HomeTravelCharacterTagFixInfo(HomeTravelCharacterTagFixInfo _1)
+	public HomeTravelCharacterTagFixInfo(HomeTravelCharacterTagFixInfo p1)
 		: this()
 	{
-		Tag_ = _1.Tag_;
-		FixValue_ = _1.FixValue_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Tag_ = p1.Tag_;
+		FixValue_ = p1.FixValue_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class HomeTravelCharacterTagFixInfo : IMessage<HomeTravelCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as HomeTravelCharacterTagFixInfo);
+		return Equals(p1 as HomeTravelCharacterTagFixInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(HomeTravelCharacterTagFixInfo _1)
+	public bool Equals(HomeTravelCharacterTagFixInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Tag != _1.Tag)
+		if (Tag != p1.Tag)
 		{
 			return false;
 		}
-		if (FixValue != _1.FixValue)
+		if (FixValue != p1.FixValue)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class HomeTravelCharacterTagFixInfo : IMessage<HomeTravelCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Tag != HomeTravelCharacterTagType.HomeTravelCharacterTagType_None)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)Tag);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)Tag);
 		}
 		if (FixValue != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(FixValue);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(FixValue);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class HomeTravelCharacterTagFixInfo : IMessage<HomeTravelCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(HomeTravelCharacterTagFixInfo _1)
+	public void MergeFrom(HomeTravelCharacterTagFixInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Tag != HomeTravelCharacterTagType.HomeTravelCharacterTagType_None)
+			if (p1.Tag != HomeTravelCharacterTagType.HomeTravelCharacterTagType_None)
 			{
-				Tag = _1.Tag;
+				Tag = p1.Tag;
 			}
-			if (_1.FixValue != 0)
+			if (p1.FixValue != 0)
 			{
-				FixValue = _1.FixValue;
+				FixValue = p1.FixValue;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Tag_ = (HomeTravelCharacterTagType)_1.ReadEnum();
+				Tag_ = (HomeTravelCharacterTagType)p1.ReadEnum();
 				break;
 			case 16u:
-				FixValue = _1.ReadInt32();
+				FixValue = p1.ReadInt32();
 				break;
 			}
 		}

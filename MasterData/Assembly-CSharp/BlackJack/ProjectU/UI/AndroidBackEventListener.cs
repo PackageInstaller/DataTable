@@ -37,7 +37,7 @@ public class AndroidBackEventListener : MonoBehaviour
 		{
 			return;
 		}
-		if (IsClickable(gameObject, out var ))
+		if (IsClickable(gameObject, out var p))
 		{
 			if (Click(gameObject))
 			{
@@ -46,19 +46,19 @@ public class AndroidBackEventListener : MonoBehaviour
 		}
 		else
 		{
-			Debug.Log($"[AndroidBackEventListener] IsClickable = false, GameObject:{gameObject.name} Reason:{}");
+			Debug.Log($"[AndroidBackEventListener] IsClickable = false, GameObject:{gameObject.name} Reason:{p}");
 		}
 	}
 
-	private bool Click(GameObject _1)
+	private bool Click(GameObject p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		Debug.Log("[AndroidBackEventListener] Click GameObject:" + _1.name);
+		Debug.Log("[AndroidBackEventListener] Click GameObject:" + p1.name);
 		List<Component> list = new List<Component>();
-		_1.GetComponents(typeof(MonoBehaviour), list);
+		p1.GetComponents(typeof(MonoBehaviour), list);
 		bool result = false;
 		foreach (Component item in list)
 		{
@@ -81,48 +81,48 @@ public class AndroidBackEventListener : MonoBehaviour
 		return result;
 	}
 
-	private bool IsClickable(GameObject _1, out string _1)
+	private bool IsClickable(GameObject p1, out string p2)
 	{
-		_1 = string.Empty;
+		p2 = string.Empty;
 		if (m_hasFinishAndroidBackEvent)
 		{
-			_1 = "Already respond escape key!!";
+			p2 = "Already respond escape key!!";
 			return false;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = "CurrObj is null!!";
+			p2 = "CurrObj is null!!";
 			return false;
 		}
 		if (!UIManager.Instance.IsGlobalUIInputEnable())
 		{
-			_1 = "UI locked!!";
+			p2 = "UI locked!!";
 			return false;
 		}
 		if (LockUITask.IsLockUI())
 		{
-			_1 = "UI locked by LockUITask";
+			p2 = "UI locked by LockUITask";
 			return false;
 		}
 		PointerEventData pointerEventData = new PointerEventData(EventSystem.current);
-		Vector2 _2 = Vector2.zero;
-		if (m_suitableClickPosition != _2)
+		Vector2 p3 = Vector2.zero;
+		if (m_suitableClickPosition != p3)
 		{
-			if (!WorldPosToScreenPos(_1.transform as RectTransform, m_suitableClickPosition, ref _2))
+			if (!WorldPosToScreenPos(p1.transform as RectTransform, m_suitableClickPosition, ref p3))
 			{
 				return false;
 			}
 		}
-		else if (!GetCenterScreenPosition(_1.transform as RectTransform, ref _2))
+		else if (!GetCenterScreenPosition(p1.transform as RectTransform, ref p3))
 		{
 			return false;
 		}
-		if (!IsInsideScreen(_2))
+		if (!IsInsideScreen(p3))
 		{
-			_1 = "Position is outside screen!!";
+			p2 = "Position is outside screen!!";
 			return false;
 		}
-		pointerEventData.position = _2;
+		pointerEventData.position = p3;
 		List<RaycastResult> list = new List<RaycastResult>();
 		EventSystem.current.RaycastAll(pointerEventData, list);
 		if (list.Count != 0)
@@ -137,7 +137,7 @@ public class AndroidBackEventListener : MonoBehaviour
 					break;
 				}
 			}
-			if (gameObject2 != null && (gameObject2 == _1 || IsChildTransform(_1.transform, gameObject2.transform)))
+			if (gameObject2 != null && (gameObject2 == p1 || IsChildTransform(p1.transform, gameObject2.transform)))
 			{
 				return true;
 			}
@@ -147,27 +147,27 @@ public class AndroidBackEventListener : MonoBehaviour
 				stringBuilder.Append(item.gameObject.name);
 				stringBuilder.Append(" ");
 			}
-			_1 = stringBuilder.ToString();
+			p2 = stringBuilder.ToString();
 		}
 		else
 		{
-			_1 = "CurrObj not receive raycast!! raycastList is empty";
+			p2 = "CurrObj not receive raycast!! raycastList is empty";
 		}
 		return false;
 	}
 
-	private bool WorldPosToScreenPos(RectTransform _1, Vector3 _1, ref Vector2 _1)
+	private bool WorldPosToScreenPos(RectTransform p1, Vector3 p2, ref Vector2 p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		Canvas componentInParent = _1.gameObject.GetComponentInParent<Canvas>();
+		Canvas componentInParent = p1.gameObject.GetComponentInParent<Canvas>();
 		if (componentInParent == null)
 		{
 			return false;
 		}
-		_1 = _1.TransformPoint(_1);
+		p2 = p1.TransformPoint(p2);
 		if (componentInParent.renderMode == RenderMode.ScreenSpaceCamera)
 		{
 			Camera worldCamera = componentInParent.worldCamera;
@@ -175,26 +175,26 @@ public class AndroidBackEventListener : MonoBehaviour
 			{
 				return false;
 			}
-			_1 = worldCamera.WorldToScreenPoint(_1);
+			p3 = worldCamera.WorldToScreenPoint(p2);
 			return true;
 		}
-		_1 = _1;
+		p3 = p2;
 		return true;
 	}
 
-	private bool GetCenterScreenPosition(RectTransform _1, ref Vector2 _1)
+	private bool GetCenterScreenPosition(RectTransform p1, ref Vector2 p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		Canvas componentInParent = _1.gameObject.GetComponentInParent<Canvas>();
+		Canvas componentInParent = p1.gameObject.GetComponentInParent<Canvas>();
 		if (componentInParent == null)
 		{
 			return false;
 		}
 		Vector3[] array = new Vector3[4];
-		_1.GetWorldCorners(array);
+		p1.GetWorldCorners(array);
 		if (componentInParent.renderMode == RenderMode.ScreenSpaceCamera)
 		{
 			Camera worldCamera = componentInParent.worldCamera;
@@ -204,23 +204,23 @@ public class AndroidBackEventListener : MonoBehaviour
 			}
 			Vector2 vector = worldCamera.WorldToScreenPoint(array[0]);
 			Vector2 vector2 = worldCamera.WorldToScreenPoint(array[2]);
-			_1 = (vector + vector2) * 0.5f;
+			p2 = (vector + vector2) * 0.5f;
 			return true;
 		}
 		Vector2 vector3 = array[0];
 		Vector2 vector4 = array[2];
-		_1 = (vector3 + vector4) * 0.5f;
+		p2 = (vector3 + vector4) * 0.5f;
 		return true;
 	}
 
-	private bool ScreePosToAnchoredPos(RectTransform _1, Vector2 _1, out Vector2 _1)
+	private bool ScreePosToAnchoredPos(RectTransform p1, Vector2 p2, out Vector2 p3)
 	{
-		_1 = _1;
-		if (_1 == null)
+		p3 = p2;
+		if (p1 == null)
 		{
 			return false;
 		}
-		Canvas componentInParent = _1.gameObject.GetComponentInParent<Canvas>();
+		Canvas componentInParent = p1.gameObject.GetComponentInParent<Canvas>();
 		if (componentInParent == null)
 		{
 			return false;
@@ -232,33 +232,33 @@ public class AndroidBackEventListener : MonoBehaviour
 			{
 				return false;
 			}
-			return RectTransformUtility.ScreenPointToLocalPointInRectangle(_1.parent as RectTransform, _1, worldCamera, out _1);
+			return RectTransformUtility.ScreenPointToLocalPointInRectangle(p1.parent as RectTransform, p2, worldCamera, out p3);
 		}
 		return true;
 	}
 
-	private bool IsInsideScreen(Vector2 _1)
+	private bool IsInsideScreen(Vector2 p1)
 	{
-		if (_1.x >= 0f && _1.x <= (float)Screen.width && _1.y >= 0f)
+		if (p1.x >= 0f && p1.x <= (float)Screen.width && p1.y >= 0f)
 		{
-			return _1.y <= (float)Screen.height;
+			return p1.y <= (float)Screen.height;
 		}
 		return false;
 	}
 
-	private bool IsChildTransform(Transform _1, Transform _1)
+	private bool IsChildTransform(Transform p1, Transform p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return false;
 		}
-		if (_1 == _1)
+		if (p1 == p2)
 		{
 			return true;
 		}
-		for (int i = 0; i < _1.childCount; i++)
+		for (int i = 0; i < p1.childCount; i++)
 		{
-			if (IsChildTransform(_1.GetChild(i), _1))
+			if (IsChildTransform(p1.GetChild(i), p2))
 			{
 				return true;
 			}

@@ -88,14 +88,14 @@ public sealed class SBSectHuanShouCrystalStrengthenAck : IMessage<SBSectHuanShou
 	}
 
 	[DebuggerNonUserCode]
-	public SBSectHuanShouCrystalStrengthenAck(SBSectHuanShouCrystalStrengthenAck _1)
+	public SBSectHuanShouCrystalStrengthenAck(SBSectHuanShouCrystalStrengthenAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		CrystalInstId_ = _1.CrystalInstId_;
-		NewExp_ = _1.NewExp_;
-		UseItems_ = _1.UseItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		CrystalInstId_ = p1.CrystalInstId_;
+		NewExp_ = p1.NewExp_;
+		UseItems_ = p1.UseItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class SBSectHuanShouCrystalStrengthenAck : IMessage<SBSectHuanShou
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SBSectHuanShouCrystalStrengthenAck);
+		return Equals(p1 as SBSectHuanShouCrystalStrengthenAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SBSectHuanShouCrystalStrengthenAck _1)
+	public bool Equals(SBSectHuanShouCrystalStrengthenAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (CrystalInstId != _1.CrystalInstId)
+		if (CrystalInstId != p1.CrystalInstId)
 		{
 			return false;
 		}
-		if (NewExp != _1.NewExp)
+		if (NewExp != p1.NewExp)
 		{
 			return false;
 		}
-		if (!UseItems_.Equals(_1.UseItems_))
+		if (!UseItems_.Equals(p1.UseItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class SBSectHuanShouCrystalStrengthenAck : IMessage<SBSectHuanShou
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (CrystalInstId != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(CrystalInstId);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(CrystalInstId);
 		}
 		if (NewExp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(NewExp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(NewExp);
 		}
-		UseItems_.WriteTo(_1, _repeated_UseItems_codec);
+		UseItems_.WriteTo(p1, _repeated_UseItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,49 +220,49 @@ public sealed class SBSectHuanShouCrystalStrengthenAck : IMessage<SBSectHuanShou
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SBSectHuanShouCrystalStrengthenAck _1)
+	public void MergeFrom(SBSectHuanShouCrystalStrengthenAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.CrystalInstId != 0L)
+			if (p1.CrystalInstId != 0L)
 			{
-				CrystalInstId = _1.CrystalInstId;
+				CrystalInstId = p1.CrystalInstId;
 			}
-			if (_1.NewExp != 0)
+			if (p1.NewExp != 0)
 			{
-				NewExp = _1.NewExp;
+				NewExp = p1.NewExp;
 			}
-			UseItems_.Add(_1.UseItems_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			UseItems_.Add(p1.UseItems_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				CrystalInstId = _1.ReadInt64();
+				CrystalInstId = p1.ReadInt64();
 				break;
 			case 24u:
-				NewExp = _1.ReadInt32();
+				NewExp = p1.ReadInt32();
 				break;
 			case 34u:
-				UseItems_.AddEntriesFrom(_1, _repeated_UseItems_codec);
+				UseItems_.AddEntriesFrom(p1, _repeated_UseItems_codec);
 				break;
 			}
 		}

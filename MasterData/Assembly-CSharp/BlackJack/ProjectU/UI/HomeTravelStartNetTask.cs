@@ -16,35 +16,35 @@ public class HomeTravelStartNetTask : NetWorkTaskBase
 
 	public int[] FoodRawIds { get; private set; }
 
-	public HomeTravelStartNetTask(int _1, List<int> _1, List<int> _1)
+	public HomeTravelStartNetTask(int p1, List<int> p2, List<int> p3)
 	{
-		CityId = _1;
-		CharacterIds = _1;
-		FoodIds = _1;
+		CityId = p1;
+		CharacterIds = p2;
+		FoodIds = p3;
 		SetRawData(null, null);
 	}
 
-	public HomeTravelStartNetTask(int _1, List<int> _1, List<int> _1, List<int> _1, List<int> _1)
+	public HomeTravelStartNetTask(int p1, List<int> p2, List<int> p3, List<int> p4, List<int> p5)
 	{
-		CityId = _1;
-		CharacterIds = _1;
-		FoodIds = _1;
-		SetRawData(_1, _1);
+		CityId = p1;
+		CharacterIds = p2;
+		FoodIds = p3;
+		SetRawData(p4, p5);
 	}
 
-	public void SetRawData(List<int> _1, List<int> _1)
+	public void SetRawData(List<int> p1, List<int> p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			CharacterRawIds = _1.ToArray();
+			CharacterRawIds = p1.ToArray();
 		}
 		else
 		{
 			CharacterRawIds = new int[0];
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
-			FoodRawIds = _1.ToArray();
+			FoodRawIds = p2.ToArray();
 		}
 		else
 		{
@@ -67,9 +67,9 @@ public class HomeTravelStartNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnAck(int _1)
+	protected void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

@@ -196,7 +196,7 @@ public sealed class ConfigDataSouShenExploreAreaInfo : IMessage<ConfigDataSouShe
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TimeTipStrKey
@@ -211,7 +211,7 @@ public sealed class ConfigDataSouShenExploreAreaInfo : IMessage<ConfigDataSouShe
 		}
 	}
 
-	public string TimeTip => ConfigDataUtils._0024MGb(TimeTipStrKey);
+	public string TimeTip => ConfigDataUtils._0024Shb(TimeTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenExploreAreaInfo()
@@ -219,21 +219,21 @@ public sealed class ConfigDataSouShenExploreAreaInfo : IMessage<ConfigDataSouShe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenExploreAreaInfo(ConfigDataSouShenExploreAreaInfo _1)
+	public ConfigDataSouShenExploreAreaInfo(ConfigDataSouShenExploreAreaInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockEventId_ = _1.UnlockEventId_;
-		ScenePath_ = _1.ScenePath_;
-		MiniMapPath_ = _1.MiniMapPath_;
-		CutInVideoID_ = _1.CutInVideoID_;
-		FirstEventId_ = _1.FirstEventId_;
-		PlayerPrefabPath_ = _1.PlayerPrefabPath_;
-		HideLuanKongBtn_ = _1.HideLuanKongBtn_;
-		HideTimeChange_ = _1.HideTimeChange_;
-		NameStrKey_ = _1.NameStrKey_;
-		TimeTipStrKey_ = _1.TimeTipStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockEventId_ = p1.UnlockEventId_;
+		ScenePath_ = p1.ScenePath_;
+		MiniMapPath_ = p1.MiniMapPath_;
+		CutInVideoID_ = p1.CutInVideoID_;
+		FirstEventId_ = p1.FirstEventId_;
+		PlayerPrefabPath_ = p1.PlayerPrefabPath_;
+		HideLuanKongBtn_ = p1.HideLuanKongBtn_;
+		HideTimeChange_ = p1.HideTimeChange_;
+		NameStrKey_ = p1.NameStrKey_;
+		TimeTipStrKey_ = p1.TimeTipStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -243,67 +243,67 @@ public sealed class ConfigDataSouShenExploreAreaInfo : IMessage<ConfigDataSouShe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenExploreAreaInfo);
+		return Equals(p1 as ConfigDataSouShenExploreAreaInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenExploreAreaInfo _1)
+	public bool Equals(ConfigDataSouShenExploreAreaInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UnlockEventId != _1.UnlockEventId)
+		if (UnlockEventId != p1.UnlockEventId)
 		{
 			return false;
 		}
-		if (ScenePath != _1.ScenePath)
+		if (ScenePath != p1.ScenePath)
 		{
 			return false;
 		}
-		if (MiniMapPath != _1.MiniMapPath)
+		if (MiniMapPath != p1.MiniMapPath)
 		{
 			return false;
 		}
-		if (CutInVideoID != _1.CutInVideoID)
+		if (CutInVideoID != p1.CutInVideoID)
 		{
 			return false;
 		}
-		if (FirstEventId != _1.FirstEventId)
+		if (FirstEventId != p1.FirstEventId)
 		{
 			return false;
 		}
-		if (PlayerPrefabPath != _1.PlayerPrefabPath)
+		if (PlayerPrefabPath != p1.PlayerPrefabPath)
 		{
 			return false;
 		}
-		if (HideLuanKongBtn != _1.HideLuanKongBtn)
+		if (HideLuanKongBtn != p1.HideLuanKongBtn)
 		{
 			return false;
 		}
-		if (HideTimeChange != _1.HideTimeChange)
+		if (HideTimeChange != p1.HideTimeChange)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (TimeTipStrKey != _1.TimeTipStrKey)
+		if (TimeTipStrKey != p1.TimeTipStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -368,66 +368,66 @@ public sealed class ConfigDataSouShenExploreAreaInfo : IMessage<ConfigDataSouShe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UnlockEventId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(UnlockEventId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(UnlockEventId);
 		}
 		if (ScenePath.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(ScenePath);
+			p1.WriteRawTag(34);
+			p1.WriteString(ScenePath);
 		}
 		if (MiniMapPath.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(MiniMapPath);
+			p1.WriteRawTag(42);
+			p1.WriteString(MiniMapPath);
 		}
 		if (CutInVideoID != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(CutInVideoID);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(CutInVideoID);
 		}
 		if (FirstEventId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(FirstEventId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(FirstEventId);
 		}
 		if (PlayerPrefabPath.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(PlayerPrefabPath);
+			p1.WriteRawTag(66);
+			p1.WriteString(PlayerPrefabPath);
 		}
 		if (HideLuanKongBtn)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(HideLuanKongBtn);
+			p1.WriteRawTag(72);
+			p1.WriteBool(HideLuanKongBtn);
 		}
 		if (HideTimeChange)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteBool(HideTimeChange);
+			p1.WriteRawTag(80);
+			p1.WriteBool(HideTimeChange);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(NameStrKey);
 		}
 		if (TimeTipStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(TimeTipStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(TimeTipStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -487,101 +487,101 @@ public sealed class ConfigDataSouShenExploreAreaInfo : IMessage<ConfigDataSouShe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenExploreAreaInfo _1)
+	public void MergeFrom(ConfigDataSouShenExploreAreaInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.UnlockEventId != 0)
+			if (p1.UnlockEventId != 0)
 			{
-				UnlockEventId = _1.UnlockEventId;
+				UnlockEventId = p1.UnlockEventId;
 			}
-			if (_1.ScenePath.Length != 0)
+			if (p1.ScenePath.Length != 0)
 			{
-				ScenePath = _1.ScenePath;
+				ScenePath = p1.ScenePath;
 			}
-			if (_1.MiniMapPath.Length != 0)
+			if (p1.MiniMapPath.Length != 0)
 			{
-				MiniMapPath = _1.MiniMapPath;
+				MiniMapPath = p1.MiniMapPath;
 			}
-			if (_1.CutInVideoID != 0)
+			if (p1.CutInVideoID != 0)
 			{
-				CutInVideoID = _1.CutInVideoID;
+				CutInVideoID = p1.CutInVideoID;
 			}
-			if (_1.FirstEventId != 0)
+			if (p1.FirstEventId != 0)
 			{
-				FirstEventId = _1.FirstEventId;
+				FirstEventId = p1.FirstEventId;
 			}
-			if (_1.PlayerPrefabPath.Length != 0)
+			if (p1.PlayerPrefabPath.Length != 0)
 			{
-				PlayerPrefabPath = _1.PlayerPrefabPath;
+				PlayerPrefabPath = p1.PlayerPrefabPath;
 			}
-			if (_1.HideLuanKongBtn)
+			if (p1.HideLuanKongBtn)
 			{
-				HideLuanKongBtn = _1.HideLuanKongBtn;
+				HideLuanKongBtn = p1.HideLuanKongBtn;
 			}
-			if (_1.HideTimeChange)
+			if (p1.HideTimeChange)
 			{
-				HideTimeChange = _1.HideTimeChange;
+				HideTimeChange = p1.HideTimeChange;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.TimeTipStrKey.Length != 0)
+			if (p1.TimeTipStrKey.Length != 0)
 			{
-				TimeTipStrKey = _1.TimeTipStrKey;
+				TimeTipStrKey = p1.TimeTipStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				UnlockEventId = _1.ReadInt32();
+				UnlockEventId = p1.ReadInt32();
 				break;
 			case 34u:
-				ScenePath = string.Intern(_1.ReadString());
+				ScenePath = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				MiniMapPath = string.Intern(_1.ReadString());
+				MiniMapPath = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				CutInVideoID = _1.ReadInt32();
+				CutInVideoID = p1.ReadInt32();
 				break;
 			case 56u:
-				FirstEventId = _1.ReadInt32();
+				FirstEventId = p1.ReadInt32();
 				break;
 			case 66u:
-				PlayerPrefabPath = string.Intern(_1.ReadString());
+				PlayerPrefabPath = string.Intern(p1.ReadString());
 				break;
 			case 72u:
-				HideLuanKongBtn = _1.ReadBool();
+				HideLuanKongBtn = p1.ReadBool();
 				break;
 			case 80u:
-				HideTimeChange = _1.ReadBool();
+				HideTimeChange = p1.ReadBool();
 				break;
 			case 90u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				TimeTipStrKey = string.Intern(_1.ReadString());
+				TimeTipStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

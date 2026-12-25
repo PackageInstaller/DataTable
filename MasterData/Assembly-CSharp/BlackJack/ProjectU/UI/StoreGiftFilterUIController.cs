@@ -50,15 +50,15 @@ public class StoreGiftFilterUIController : UIControllerBase
 		m_zhankaiBtn.AddClickListener(OnZhanKaiBtnClick);
 	}
 
-	public void UpdateFilter(bool _1, bool _1 = false, int _1 = 0)
+	public void UpdateFilter(bool p1, bool p2 = false, int p3 = 0)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_selectFilterId = (_1 ? _1 : m_selectFilterId);
-			m_filterBtnGroup.SetActiveSafely(_1: true);
-			if (_1)
+			m_selectFilterId = (p2 ? p3 : m_selectFilterId);
+			m_filterBtnGroup.SetActiveSafely(p2: true);
+			if (p2)
 			{
-				m_zhankaiBtn.SetActiveSafely(_1 == 0);
+				m_zhankaiBtn.SetActiveSafely(p3 == 0);
 			}
 			m_filterBar.SetActiveSafely(!m_zhankaiBtn.gameObject.activeSelf);
 			if (m_filterBar.activeSelf)
@@ -68,8 +68,8 @@ public class StoreGiftFilterUIController : UIControllerBase
 		}
 		else
 		{
-			m_filterBar.SetActiveSafely(_1: false);
-			m_filterBtnGroup.SetActiveSafely(_1: false);
+			m_filterBar.SetActiveSafely(p2: false);
+			m_filterBtnGroup.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -84,19 +84,19 @@ public class StoreGiftFilterUIController : UIControllerBase
 
 	private void OnHeBindBtnClick()
 	{
-		m_zhankaiBtn.SetActiveSafely(_1: true);
+		m_zhankaiBtn.SetActiveSafely(p2: true);
 		m_filterBar.SetActiveSafely(!m_zhankaiBtn.gameObject.activeSelf);
 		OnFilterAllBtnClick();
 	}
 
 	private void OnZhanKaiBtnClick()
 	{
-		m_zhankaiBtn.SetActiveSafely(_1: false);
+		m_zhankaiBtn.SetActiveSafely(p2: false);
 		m_filterBar.SetActiveSafely(!m_zhankaiBtn.gameObject.activeSelf);
 		UpdateFilterList(0);
 	}
 
-	private void UpdateFilterList(int _1)
+	private void UpdateFilterList(int p1)
 	{
 		m_filterBtnCtrls.Deactive();
 		List<ConfigDataGiftItemFilter> list = ConfigDataLoader.Instance.GetAllConfigDataGiftItemFilter().Values.ToList();
@@ -108,7 +108,7 @@ public class StoreGiftFilterUIController : UIControllerBase
 		{
 			ConfigDataGiftItemFilter filter = list.get_Item(i);
 			GiftStoreFilterBtn giftStoreFilterBtn = m_filterBtnCtrls.Allocate();
-			giftStoreFilterBtn.FillInfo(filter, filter.ID == _1);
+			giftStoreFilterBtn.FillInfo(filter, filter.ID == p1);
 			giftStoreFilterBtn.ActionOnFilterBtnClick = () =>
 			{
 				UpdateFilterList(filter.ID);
@@ -119,7 +119,7 @@ public class StoreGiftFilterUIController : UIControllerBase
 				}
 			};
 		}
-		m_filterAllSelectState.SetActiveSafely(_1 <= 0);
-		m_selectFilterId = _1;
+		m_filterAllSelectState.SetActiveSafely(p1 <= 0);
+		m_selectFilterId = p1;
 	}
 }

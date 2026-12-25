@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class ArenaBattleReport : BattleRecord
 {
 	[CompilerGenerated]
-	private ArenaBattleReportInfo _0024QY;
+	private ArenaBattleReportInfo _0024hz;
 
 	public ArenaBattleReportInfo ReportInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024QY;
+			return _0024hz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QY = value;
+			_0024hz = value;
 		}
 	}
 
@@ -27,15 +27,15 @@ public class ArenaBattleReport : BattleRecord
 		ReportInfo.IsFought = true;
 	}
 
-	public ArenaBattleReport(BattleRecord _1, ArenaBattleReportInfo _1)
-		: base(_1)
+	public ArenaBattleReport(BattleRecord p1, ArenaBattleReportInfo p2)
+		: base(p1)
 	{
-		ReportInfo = _1;
+		ReportInfo = p2;
 	}
 
-	public ArenaBattleReport(ArenaBattleReport _1)
-		: base(_1)
+	public ArenaBattleReport(ArenaBattleReport p1)
+		: base(p1)
 	{
-		ReportInfo = new ArenaBattleReportInfo(_1.ReportInfo);
+		ReportInfo = new ArenaBattleReportInfo(p1.ReportInfo);
 	}
 }

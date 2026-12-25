@@ -17,21 +17,21 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 
 		public PeakArenaStage currentStage { get; private set; }
 
-		public ProcessStateMachine(PeakArenaRealTimeProcess _1)
+		public ProcessStateMachine(PeakArenaRealTimeProcess p1)
 		{
 			prevStage = (currentStage = PeakArenaStage.None);
-			m_processContext = _1;
+			m_processContext = p1;
 		}
 
-		public void ChangeStageTo(PeakArenaStage _1)
+		public void ChangeStageTo(PeakArenaStage p1)
 		{
-			Debug.Log("[processCtrl]切换阶段至：" + _1);
+			Debug.Log("[processCtrl]切换阶段至：" + p1);
 			m_processContext.isActionDone = false;
 			prevStage = currentStage;
-			currentStage = _1;
+			currentStage = p1;
 			if (m_processContext.onStageChangeTo != null)
 			{
-				m_processContext.onStageChangeTo(_1);
+				m_processContext.onStageChangeTo(p1);
 			}
 		}
 	}
@@ -76,23 +76,23 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 
 	private void InitConfigParam()
 	{
-		Time_DecideFirstHand = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaPlayOffChoseFirst);
-		Time_AdjustHero = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaPlayOffChangeBox);
-		Time_BanPick = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaBanPickInputTimeOut);
-		Time_Spare = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaBanPickPublicInputTimeOut);
-		Time_AudienceDelayEnter = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaObserveWaitTime);
-		Time_BattleFormation = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayerControllerFormationTimeOut);
+		Time_DecideFirstHand = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PeakArenaPlayOffChoseFirst);
+		Time_AdjustHero = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PeakArenaPlayOffChangeBox);
+		Time_BanPick = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PeakArenaBanPickInputTimeOut);
+		Time_Spare = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PeakArenaBanPickPublicInputTimeOut);
+		Time_AudienceDelayEnter = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PeakArenaObserveWaitTime);
+		Time_BattleFormation = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PlayerControllerFormationTimeOut);
 	}
 
 	private void InitBanPickSteps()
 	{
-		int num = 0;
+		int p = 0;
 		BattleBase battleBase = (Singleton<BattleManager>.HasInstance ? Singleton<BattleManager>.Instance.mainBattle : null);
 		if (BattleStaticVar.battleType == BattleType.BattleType_PeakArenaLobby && battleBase != null)
 		{
-			num = battleBase._0024nDC(GameInitParamType.PVPLobby_BanpicGroupId);
+			p = battleBase._0024iEC(GameInitParamType.PVPLobby_BanpicGroupId);
 		}
-		List<ConfigDataPeakArenaBanpickSequence> list = new List<ConfigDataPeakArenaBanpickSequence>(ConfigDataPeakArenaBanpickSequence.GetSequences(BattleStaticVar.battleType, num));
+		List<ConfigDataPeakArenaBanpickSequence> list = new List<ConfigDataPeakArenaBanpickSequence>(ConfigDataPeakArenaBanpickSequence.GetSequences(BattleStaticVar.battleType, p));
 		m_banPickSteps = new PeakArenaBanPickData[list.Count];
 		for (int i = 0; i < list.Count; i++)
 		{
@@ -100,42 +100,42 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 			m_banPickSteps[i].isPickOperation = list.get_Item(i).BanpickType == BanpickType.BanpickType_Pick;
 			m_banPickSteps[i].operateNum = list.get_Item(i).BanpickCount;
 		}
+		int num = 0;
 		int num2 = 0;
 		int num3 = 0;
 		int num4 = 0;
-		int num5 = 0;
 		for (int j = 0; j < m_banPickSteps.Length; j++)
 		{
 			if (m_banPickSteps[j].isFirstHand)
 			{
 				if (m_banPickSteps[j].isPickOperation)
 				{
-					num2 += m_banPickSteps[j].operateNum;
+					num += m_banPickSteps[j].operateNum;
 				}
 				else
 				{
-					num3 += m_banPickSteps[j].operateNum;
+					num2 += m_banPickSteps[j].operateNum;
 				}
 			}
 			else if (m_banPickSteps[j].isPickOperation)
 			{
-				num4 += m_banPickSteps[j].operateNum;
+				num3 += m_banPickSteps[j].operateNum;
 			}
 			else
 			{
-				num5 += m_banPickSteps[j].operateNum;
+				num4 += m_banPickSteps[j].operateNum;
 			}
 		}
 		Debug.Log($"[processCtrl]禁选共计：{m_banPickSteps.Length}步");
-		Debug.Log($"[processCtrl]蓝方选 = {num2}, 禁 = {num3}");
-		Debug.Log($"[processCtrl]红方选 = {num4}, 禁 = {num5}");
-		if (num2 != 5)
+		Debug.Log($"[processCtrl]蓝方选 = {num}, 禁 = {num2}");
+		Debug.Log($"[processCtrl]红方选 = {num3}, 禁 = {num4}");
+		if (num != 5)
 		{
-			Debug.LogErrorFormat("[processCtrl]蓝方选英雄数不对，num = {0}", num2);
+			Debug.LogErrorFormat("[processCtrl]蓝方选英雄数不对，num = {0}", num);
 		}
-		if (num4 != 5)
+		if (num3 != 5)
 		{
-			Debug.LogErrorFormat("[processCtrl]红方选英雄数不对，num = {0}", num4);
+			Debug.LogErrorFormat("[processCtrl]红方选英雄数不对，num = {0}", num3);
 		}
 		if (!m_banPickSteps[m_banPickSteps.Length - 1].isPickOperation)
 		{
@@ -149,20 +149,20 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		m_redPlayer.Clear();
 	}
 
-	public void Update(float _1)
+	public void Update(float p1)
 	{
-		TickTimer(_1, _1: true);
+		TickTimer(p1, p2: true);
 	}
 
-	private void TickTimer(float _1, bool _1)
+	private void TickTimer(float p1, bool p2)
 	{
 		if (!isTimerOn)
 		{
 			return;
 		}
-		if (timer > _1)
+		if (timer > p1)
 		{
-			timer -= _1;
+			timer -= p1;
 			if (currentStage == PeakArenaStage.BluePlayerBanHero || currentStage == PeakArenaStage.BluePlayerChooseHero)
 			{
 				spareTimer = m_bluePlayer.spareTime;
@@ -178,7 +178,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		}
 		else
 		{
-			float num = _1 - timer;
+			float num = p1 - timer;
 			timer = 0f;
 			if (currentStage == PeakArenaStage.BluePlayerBanHero || currentStage == PeakArenaStage.BluePlayerChooseHero)
 			{
@@ -191,7 +191,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 				{
 					m_bluePlayer.spareTime = 0f;
 					spareTimer = m_bluePlayer.spareTime;
-					TimeOut(_1);
+					TimeOut(p2);
 				}
 			}
 			else if (currentStage == PeakArenaStage.RedPlayerBanHero || currentStage == PeakArenaStage.RedPlayerChooseHero)
@@ -205,13 +205,13 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 				{
 					m_redPlayer.spareTime = 0f;
 					spareTimer = m_redPlayer.spareTime;
-					TimeOut(_1);
+					TimeOut(p2);
 				}
 			}
 			else
 			{
 				spareTimer = 0f;
-				TimeOut(_1);
+				TimeOut(p2);
 			}
 		}
 		if (onTimerTick != null)
@@ -220,24 +220,24 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		}
 	}
 
-	private void TimeOut(bool _1)
+	private void TimeOut(bool p1)
 	{
 		isTimerOn = false;
-		if (_1 && onTimeOut != null)
+		if (p1 && onTimeOut != null)
 		{
 			onTimeOut(currentStage);
 		}
 	}
 
-	public void InitPlayers(string _1, int _1, string _1, int _1)
+	public void InitPlayers(string p1, int p2, string p3, int p4)
 	{
 		firstHandPlayer = PeakArenaPlayerType.Blue;
 		m_bluePlayer.Clear();
-		m_bluePlayer.playerId = _1;
+		m_bluePlayer.playerId = p1;
 		m_bluePlayer.playerType = PeakArenaPlayerType.Blue;
-		for (int i = 0; i < Mathf.Max(_1, PeakArenaDefine.TeamHeroNum); i++)
+		for (int i = 0; i < Mathf.Max(p2, PeakArenaDefine.TeamHeroNum); i++)
 		{
-			PeakArenaHeroData peakArenaHeroData = new PeakArenaHeroData(i + 1, i >= PeakArenaDefine.TeamHeroNum, _1: false);
+			PeakArenaHeroData peakArenaHeroData = new PeakArenaHeroData(i + 1, i >= PeakArenaDefine.TeamHeroNum, p3: false);
 			m_bluePlayer.allHeroDic.set_Item(peakArenaHeroData.heroHashKey, peakArenaHeroData);
 			if (i < PeakArenaDefine.TeamHeroNum)
 			{
@@ -245,22 +245,22 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 			}
 		}
 		m_redPlayer.Clear();
-		m_redPlayer.playerId = _1;
+		m_redPlayer.playerId = p3;
 		m_redPlayer.playerType = PeakArenaPlayerType.Red;
-		for (int j = 0; j < Mathf.Max(_1, PeakArenaDefine.TeamHeroNum); j++)
+		for (int j = 0; j < Mathf.Max(p4, PeakArenaDefine.TeamHeroNum); j++)
 		{
-			PeakArenaHeroData peakArenaHeroData2 = new PeakArenaHeroData(j + 1, j < PeakArenaDefine.TeamHeroNum, _1: false);
+			PeakArenaHeroData peakArenaHeroData2 = new PeakArenaHeroData(j + 1, j < PeakArenaDefine.TeamHeroNum, p3: false);
 			m_redPlayer.allHeroDic.set_Item(peakArenaHeroData2.heroHashKey, peakArenaHeroData2);
 			if (j < PeakArenaDefine.TeamHeroNum)
 			{
 				m_redPlayer.presentHeros.Add(peakArenaHeroData2);
 			}
 		}
-		if (_1 == Singleton<PeakArenaManager>.Instance.userId)
+		if (p1 == Singleton<PeakArenaManager>.Instance.userId)
 		{
 			myRole = PeakArenaRoleType.Blue;
 		}
-		else if (_1 == Singleton<PeakArenaManager>.Instance.userId)
+		else if (p3 == Singleton<PeakArenaManager>.Instance.userId)
 		{
 			myRole = PeakArenaRoleType.Red;
 		}
@@ -268,17 +268,17 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		{
 			myRole = PeakArenaRoleType.Audience;
 		}
-		Debug.Log("[processCtrl]blue=" + _1 + ", red=" + _1);
+		Debug.Log("[processCtrl]blue=" + p1 + ", red=" + p3);
 	}
 
 	public void InitPlayersFromGameContext()
 	{
-		IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024QTd();
-		BattleBase battleBase = clientGameSession?._0024cId();
+		IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024SUd();
+		BattleBase battleBase = clientGameSession?._0024eJd();
 		Battle4PeakArena battle4PeakArena = battleBase as Battle4PeakArena;
-		FormationPlayerInfo formationPlayerInfo = battleBase?._0024UxC(ControllerId.ControllerId_AttackPlayer0);
-		FormationPlayerInfo formationPlayerInfo2 = battleBase?._0024UxC(ControllerId.ControllerId_DefendPlayer0);
-		GameSessionControllerInfo gameSessionControllerInfo = clientGameSession?._0024Ajd(formationPlayerInfo?.UserId)._0024cjd();
+		FormationPlayerInfo formationPlayerInfo = battleBase?._0024vyC(ControllerId.ControllerId_AttackPlayer0);
+		FormationPlayerInfo formationPlayerInfo2 = battleBase?._0024vyC(ControllerId.ControllerId_DefendPlayer0);
+		GameSessionControllerInfo gameSessionControllerInfo = clientGameSession?._0024Ckd(formationPlayerInfo?.UserId)._0024ekd();
 		if (formationPlayerInfo != null)
 		{
 			if (gameSessionControllerInfo?.ExtraInfo is RawPeakArenaExtraInfo rawPeakArenaExtraInfo)
@@ -290,7 +290,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 				formationPlayerInfo.AchieveTagIds = rawPeakArenaLobbyExtraInfo.AchieveTagIds;
 			}
 		}
-		GameSessionControllerInfo gameSessionControllerInfo2 = clientGameSession?._0024Ajd(formationPlayerInfo2?.UserId)._0024cjd();
+		GameSessionControllerInfo gameSessionControllerInfo2 = clientGameSession?._0024Ckd(formationPlayerInfo2?.UserId)._0024ekd();
 		if (formationPlayerInfo2 != null)
 		{
 			if (gameSessionControllerInfo2?.ExtraInfo is RawPeakArenaExtraInfo rawPeakArenaExtraInfo2)
@@ -302,7 +302,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 				formationPlayerInfo2.AchieveTagIds = rawPeakArenaLobbyExtraInfo2.AchieveTagIds;
 			}
 		}
-		string text = ((battleBase != null) ? battleBase._0024VXA() : string.Empty);
+		string text = ((battleBase != null) ? battleBase._0024PyA() : string.Empty);
 		Debug.Log("[processCtrl]FirstHandInBattle=" + text);
 		if (battle4PeakArena == null)
 		{
@@ -314,13 +314,13 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		m_bluePlayer.Clear();
 		m_bluePlayer.playerId = ((formationPlayerInfo != null) ? formationPlayerInfo.UserId : "blue");
 		m_bluePlayer.playerType = PeakArenaPlayerType.Blue;
-		m_bluePlayer.winNum = ((battle4PeakArena != null) ? GameStaticVar.gamePlayer._0024nYd(battle4PeakArena._0024AzA(), m_bluePlayer.playerId) : 0);
+		m_bluePlayer.winNum = ((battle4PeakArena != null) ? GameStaticVar.gamePlayer._0024pZd(battle4PeakArena._0024fZA(), m_bluePlayer.playerId) : 0);
 		m_bluePlayer.playerInfo = formationPlayerInfo;
 		GetPlayerInitialTeam(m_bluePlayer.playerId, list, list2, list3);
 		for (int i = 0; i < list.Count; i++)
 		{
 			CharInstanceInfo charInstanceInfo = list.get_Item(i);
-			PeakArenaHeroData peakArenaHeroData = new PeakArenaHeroData(charInstanceInfo.m_charId, false, false);
+			PeakArenaHeroData peakArenaHeroData = new PeakArenaHeroData(charInstanceInfo.m_charId, p2: false, p3: false);
 			peakArenaHeroData.charInfo = charInstanceInfo;
 			m_bluePlayer.allHeroDic.set_Item(peakArenaHeroData.heroHashKey, peakArenaHeroData);
 			m_bluePlayer.presentHeros.Add(peakArenaHeroData);
@@ -328,7 +328,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		for (int j = 0; j < list2.Count; j++)
 		{
 			CharInstanceInfo charInstanceInfo2 = list2.get_Item(j);
-			PeakArenaHeroData peakArenaHeroData2 = new PeakArenaHeroData(charInstanceInfo2.m_charId, false, true);
+			PeakArenaHeroData peakArenaHeroData2 = new PeakArenaHeroData(charInstanceInfo2.m_charId, p2: false, p3: true);
 			peakArenaHeroData2.charInfo = charInstanceInfo2;
 			m_bluePlayer.allHeroDic.set_Item(peakArenaHeroData2.heroHashKey, peakArenaHeroData2);
 			m_bluePlayer.presentHeros.Add(peakArenaHeroData2);
@@ -336,20 +336,20 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		for (int k = 0; k < list3.Count; k++)
 		{
 			CharInstanceInfo charInstanceInfo3 = list3.get_Item(k);
-			PeakArenaHeroData peakArenaHeroData3 = new PeakArenaHeroData(charInstanceInfo3.m_charId, true, false);
+			PeakArenaHeroData peakArenaHeroData3 = new PeakArenaHeroData(charInstanceInfo3.m_charId, p2: true, p3: false);
 			peakArenaHeroData3.charInfo = charInstanceInfo3;
 			m_bluePlayer.allHeroDic.set_Item(peakArenaHeroData3.heroHashKey, peakArenaHeroData3);
 		}
 		m_redPlayer.Clear();
 		m_redPlayer.playerId = ((formationPlayerInfo2 != null) ? formationPlayerInfo2.UserId : "red");
 		m_redPlayer.playerType = PeakArenaPlayerType.Red;
-		m_redPlayer.winNum = ((battle4PeakArena != null) ? GameStaticVar.gamePlayer._0024nYd(battle4PeakArena._0024AzA(), m_redPlayer.playerId) : 0);
+		m_redPlayer.winNum = ((battle4PeakArena != null) ? GameStaticVar.gamePlayer._0024pZd(battle4PeakArena._0024fZA(), m_redPlayer.playerId) : 0);
 		m_redPlayer.playerInfo = formationPlayerInfo2;
 		GetPlayerInitialTeam(m_redPlayer.playerId, list, list2, list3);
 		for (int l = 0; l < list.Count; l++)
 		{
 			CharInstanceInfo charInstanceInfo4 = list.get_Item(l);
-			PeakArenaHeroData peakArenaHeroData4 = new PeakArenaHeroData(charInstanceInfo4.m_charId, false, false);
+			PeakArenaHeroData peakArenaHeroData4 = new PeakArenaHeroData(charInstanceInfo4.m_charId, p2: false, p3: false);
 			peakArenaHeroData4.charInfo = charInstanceInfo4;
 			m_redPlayer.allHeroDic.set_Item(peakArenaHeroData4.heroHashKey, peakArenaHeroData4);
 			m_redPlayer.presentHeros.Add(peakArenaHeroData4);
@@ -357,7 +357,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		for (int m = 0; m < list2.Count; m++)
 		{
 			CharInstanceInfo charInstanceInfo5 = list2.get_Item(m);
-			PeakArenaHeroData peakArenaHeroData5 = new PeakArenaHeroData(charInstanceInfo5.m_charId, false, true);
+			PeakArenaHeroData peakArenaHeroData5 = new PeakArenaHeroData(charInstanceInfo5.m_charId, p2: false, p3: true);
 			peakArenaHeroData5.charInfo = charInstanceInfo5;
 			m_redPlayer.allHeroDic.set_Item(peakArenaHeroData5.heroHashKey, peakArenaHeroData5);
 			m_redPlayer.presentHeros.Add(peakArenaHeroData5);
@@ -365,7 +365,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		for (int n = 0; n < list3.Count; n++)
 		{
 			CharInstanceInfo charInstanceInfo6 = list3.get_Item(n);
-			PeakArenaHeroData peakArenaHeroData6 = new PeakArenaHeroData(charInstanceInfo6.m_charId, true, false);
+			PeakArenaHeroData peakArenaHeroData6 = new PeakArenaHeroData(charInstanceInfo6.m_charId, p2: true, p3: false);
 			peakArenaHeroData6.charInfo = charInstanceInfo6;
 			m_redPlayer.allHeroDic.set_Item(peakArenaHeroData6.heroHashKey, peakArenaHeroData6);
 		}
@@ -385,7 +385,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		}
 		if (winRule == PeakArenaWinRule.ThreeRound && currentRound > 1 && battleBase != null)
 		{
-			string text2 = battleBase._0024gxC();
+			string text2 = battleBase._0024GyC();
 			if (m_bluePlayer.playerId == text2)
 			{
 				whoDecideFirstHand = PeakArenaPlayerType.Blue;
@@ -407,41 +407,41 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		Debug.Log($"[processCtrl]winRule={winRule},round={currentRound},whoDecideFirstHand={whoDecideFirstHand},myRole={myRole}");
 	}
 
-	private void GetPlayerInitialTeam(string _1, List<CharInstanceInfo> _1, List<CharInstanceInfo> _1, List<CharInstanceInfo> _1)
+	private void GetPlayerInitialTeam(string p1, List<CharInstanceInfo> p2, List<CharInstanceInfo> p3, List<CharInstanceInfo> p4)
 	{
-		if (_1 == null || _1 == null || _1 == null)
+		if (p2 == null || p3 == null || p4 == null)
 		{
 			return;
 		}
-		_1.Clear();
-		_1.Clear();
-		_1.Clear();
-		GameStaticVar.gamePlayer._0024hYd(_1, _1, _1, _1);
+		p2.Clear();
+		p3.Clear();
+		p4.Clear();
+		GameStaticVar.gamePlayer._0024jZd(p1, p2, p3, p4);
 		List<int> list = new List<int>();
 		List<int> list2 = new List<int>();
 		List<int> list3 = new List<int>();
-		GameStaticVar.gamePlayer._0024HYd(_1, list, list2, list3);
-		if (_1.Count + _1.Count + _1.Count != list.Count + list2.Count + list3.Count)
+		GameStaticVar.gamePlayer._0024JZd(p1, list, list2, list3);
+		if (p2.Count + p3.Count + p4.Count != list.Count + list2.Count + list3.Count)
 		{
-			Debug.LogErrorFormat("[processCtrl]当前队伍人数与其初始队伍人数不一致，userid={0},当前队伍自己英雄={1},佣兵={2},备用={3};初始队伍自己英雄={4},佣兵={5},备用={6}", _1, _1.Count, _1.Count, _1.Count, list.Count, list2.Count, list3.Count);
+			Debug.LogErrorFormat("[processCtrl]当前队伍人数与其初始队伍人数不一致，userid={0},当前队伍自己英雄={1},佣兵={2},备用={3};初始队伍自己英雄={4},佣兵={5},备用={6}", p1, p2.Count, p3.Count, p4.Count, list.Count, list2.Count, list3.Count);
 		}
-		int count = _1.Count;
-		int count2 = _1.Count;
-		int count3 = _1.Count;
+		int count = p2.Count;
+		int count2 = p3.Count;
+		int count3 = p4.Count;
 		List<CharInstanceInfo> list4 = new List<CharInstanceInfo>();
-		list4.AddRange(_1);
-		list4.AddRange(_1);
-		list4.AddRange(_1);
-		_1.Clear();
-		_1.Clear();
-		_1.Clear();
+		list4.AddRange(p2);
+		list4.AddRange(p3);
+		list4.AddRange(p4);
+		p2.Clear();
+		p3.Clear();
+		p4.Clear();
 		for (int i = 0; i < list.Count; i++)
 		{
 			for (int j = 0; j < list4.Count; j++)
 			{
 				if (list4.get_Item(j).m_charId == list.get_Item(i))
 				{
-					_1.Add(list4.get_Item(j));
+					p2.Add(list4.get_Item(j));
 					break;
 				}
 			}
@@ -452,7 +452,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 			{
 				if (list4.get_Item(l).m_charId == list2.get_Item(k))
 				{
-					_1.Add(list4.get_Item(l));
+					p3.Add(list4.get_Item(l));
 					break;
 				}
 			}
@@ -463,18 +463,18 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 			{
 				if (list4.get_Item(n).m_charId == list3.get_Item(m))
 				{
-					_1.Add(list4.get_Item(n));
+					p4.Add(list4.get_Item(n));
 					break;
 				}
 			}
 		}
-		if (count + count2 != _1.Count + _1.Count || count3 != _1.Count)
+		if (count + count2 != p2.Count + p3.Count || count3 != p4.Count)
 		{
-			Debug.LogErrorFormat("[processCtrl]求解后获取的初始队伍与当前队伍人数不符，userid={0},当前队伍自己英雄={1},佣兵={2},备用={3};初始队伍自己英雄={4},佣兵={5},备用={6};取用当前队伍.", _1, count, count2, count3, _1.Count, _1.Count, _1.Count);
-			_1.Clear();
-			_1.Clear();
-			_1.Clear();
-			GameStaticVar.gamePlayer._0024hYd(_1, _1, _1, _1);
+			Debug.LogErrorFormat("[processCtrl]求解后获取的初始队伍与当前队伍人数不符，userid={0},当前队伍自己英雄={1},佣兵={2},备用={3};初始队伍自己英雄={4},佣兵={5},备用={6};取用当前队伍.", p1, count, count2, count3, p2.Count, p3.Count, p4.Count);
+			p2.Clear();
+			p3.Clear();
+			p4.Clear();
+			GameStaticVar.gamePlayer._0024jZd(p1, p2, p3, p4);
 		}
 	}
 
@@ -490,26 +490,26 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		m_redPlayer.Clear();
 	}
 
-	public void SetFirstHand(PeakArenaPlayerType _1)
+	public void SetFirstHand(PeakArenaPlayerType p1)
 	{
-		Debug.Log($"[processCtrl]设置先手方:{_1}");
-		firstHandPlayer = _1;
+		Debug.Log($"[processCtrl]设置先手方:{p1}");
+		firstHandPlayer = p1;
 	}
 
-	public void SetAdjustHeros(List<long> _1, List<long> _1)
+	public void SetAdjustHeros(List<long> p1, List<long> p2)
 	{
-		Debug.Log($"[processCtrl]写入调整队伍,newBlueHeroCount={_1?.Count ?? 0},newRedHeroCount={_1?.Count ?? 0}");
+		Debug.Log($"[processCtrl]写入调整队伍,newBlueHeroCount={p1?.Count ?? 0},newRedHeroCount={p2?.Count ?? 0}");
 		m_bluePlayer.changeInHeros.Clear();
 		m_bluePlayer.changeOutHeros.Clear();
 		m_redPlayer.changeInHeros.Clear();
 		m_redPlayer.changeOutHeros.Clear();
-		if (_1 != null && _1.Count == PeakArenaDefine.TeamHeroNum)
+		if (p1 != null && p1.Count == PeakArenaDefine.TeamHeroNum)
 		{
 			m_bluePlayer.isChangeHerosDone = true;
 			bool flag = true;
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p1.Count; i++)
 			{
-				if (!m_bluePlayer.allHeroDic.ContainsKey(_1.get_Item(i)) || _1.IndexOf(_1.get_Item(i), i + 1) >= 0)
+				if (!m_bluePlayer.allHeroDic.ContainsKey(p1.get_Item(i)) || p1.IndexOf(p1.get_Item(i), i + 1) >= 0)
 				{
 					Debug.LogError("[processCtrl]蓝方队伍调整失败，因为换上了不存在的英雄，或新队伍中存在重复的英雄");
 					flag = false;
@@ -518,7 +518,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 			}
 			if (flag)
 			{
-				m_bluePlayer.changeInHeros.AddRange(_1);
+				m_bluePlayer.changeInHeros.AddRange(p1);
 				m_bluePlayer.presentHeros.ForEach((PeakArenaHeroData peakArenaHeroData) =>
 				{
 					m_bluePlayer.changeOutHeros.Add(peakArenaHeroData.heroHashKey);
@@ -535,9 +535,9 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 				if (m_bluePlayer.changeInHeros.Count == m_bluePlayer.changeOutHeros.Count)
 				{
 					m_bluePlayer.presentHeros.Clear();
-					for (int num3 = 0; num3 < _1.Count; num3++)
+					for (int num3 = 0; num3 < p1.Count; num3++)
 					{
-						m_bluePlayer.presentHeros.Add(m_bluePlayer.allHeroDic.get_Item(_1.get_Item(num3)));
+						m_bluePlayer.presentHeros.Add(m_bluePlayer.allHeroDic.get_Item(p1.get_Item(num3)));
 					}
 					Debug.Log("[processCtrl]蓝方调整成功");
 					Debug.Log("[processCtrl]换上");
@@ -563,13 +563,13 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		{
 			Debug.Log("[processCtrl]蓝方不作调整");
 		}
-		if (_1 != null && _1.Count == PeakArenaDefine.TeamHeroNum)
+		if (p2 != null && p2.Count == PeakArenaDefine.TeamHeroNum)
 		{
 			m_redPlayer.isChangeHerosDone = true;
 			bool flag2 = true;
-			for (int num6 = 0; num6 < _1.Count; num6++)
+			for (int num6 = 0; num6 < p2.Count; num6++)
 			{
-				if (!m_redPlayer.allHeroDic.ContainsKey(_1.get_Item(num6)) || _1.IndexOf(_1.get_Item(num6), num6 + 1) >= 0)
+				if (!m_redPlayer.allHeroDic.ContainsKey(p2.get_Item(num6)) || p2.IndexOf(p2.get_Item(num6), num6 + 1) >= 0)
 				{
 					Debug.LogError("[processCtrl]红方队伍调整失败，因为换上了不存在的英雄，或新队伍中存在重复的英雄");
 					flag2 = false;
@@ -580,7 +580,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 			{
 				return;
 			}
-			m_redPlayer.changeInHeros.AddRange(_1);
+			m_redPlayer.changeInHeros.AddRange(p2);
 			m_redPlayer.presentHeros.ForEach((PeakArenaHeroData peakArenaHeroData) =>
 			{
 				m_redPlayer.changeOutHeros.Add(peakArenaHeroData.heroHashKey);
@@ -597,9 +597,9 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 			if (m_redPlayer.changeInHeros.Count == m_redPlayer.changeOutHeros.Count)
 			{
 				m_redPlayer.presentHeros.Clear();
-				for (int num9 = 0; num9 < _1.Count; num9++)
+				for (int num9 = 0; num9 < p2.Count; num9++)
 				{
-					m_redPlayer.presentHeros.Add(m_redPlayer.allHeroDic.get_Item(_1.get_Item(num9)));
+					m_redPlayer.presentHeros.Add(m_redPlayer.allHeroDic.get_Item(p2.get_Item(num9)));
 				}
 				Debug.Log("[processCtrl]红方调整成功");
 				Debug.Log("[processCtrl]换上");
@@ -626,10 +626,10 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		}
 	}
 
-	public void SetAdjustHeros(PeakArenaPlayerType _1, List<int> _1)
+	public void SetAdjustHeros(PeakArenaPlayerType p1, List<int> p2)
 	{
-		Debug.Log($"[processCtrl]写入调整队伍,行动方={_1},newHeroCount={_1?.Count ?? 0}");
-		if (_1 == PeakArenaPlayerType.Blue)
+		Debug.Log($"[processCtrl]写入调整队伍,行动方={p1},newHeroCount={p2?.Count ?? 0}");
+		if (p1 == PeakArenaPlayerType.Blue)
 		{
 			if (m_bluePlayer.isChangeHerosDone)
 			{
@@ -639,22 +639,22 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 			{
 				m_bluePlayer.changeInHeros.Clear();
 				m_bluePlayer.changeOutHeros.Clear();
-				if (_1 != null && _1.Count == PeakArenaDefine.TeamHeroNum)
+				if (p2 != null && p2.Count == PeakArenaDefine.TeamHeroNum)
 				{
 					bool flag = true;
 					List<long> list = new List<long>(PeakArenaDefine.TeamHeroNum);
-					for (int i = 0; i < _1.Count; i++)
+					for (int i = 0; i < p2.Count; i++)
 					{
-						if (_1.IndexOf(_1.get_Item(i), i + 1) >= 0)
+						if (p2.IndexOf(p2.get_Item(i), i + 1) >= 0)
 						{
-							Debug.LogErrorFormat("[processCtrl]蓝方队伍调整失败，因为新队伍中存在重复的英雄:{0}", _1.get_Item(i));
+							Debug.LogErrorFormat("[processCtrl]蓝方队伍调整失败，因为新队伍中存在重复的英雄:{0}", p2.get_Item(i));
 							flag = false;
 							break;
 						}
 						bool flag2 = false;
 						foreach (PeakArenaHeroData value in m_bluePlayer.allHeroDic.Values)
 						{
-							if (value.heroId == _1.get_Item(i))
+							if (value.heroId == p2.get_Item(i))
 							{
 								flag2 = true;
 								list.Add(value.heroHashKey);
@@ -663,7 +663,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 						}
 						if (!flag2)
 						{
-							Debug.LogErrorFormat("[processCtrl]蓝方队伍调整失败，因为换上了不存在的英雄:{0}", _1.get_Item(i));
+							Debug.LogErrorFormat("[processCtrl]蓝方队伍调整失败，因为换上了不存在的英雄:{0}", p2.get_Item(i));
 							flag = false;
 							break;
 						}
@@ -722,7 +722,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 				}
 			}
 		}
-		if (_1 == PeakArenaPlayerType.Red)
+		if (p1 == PeakArenaPlayerType.Red)
 		{
 			if (m_redPlayer.isChangeHerosDone)
 			{
@@ -732,22 +732,22 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 			{
 				m_redPlayer.changeInHeros.Clear();
 				m_redPlayer.changeOutHeros.Clear();
-				if (_1 != null && _1.Count == PeakArenaDefine.TeamHeroNum)
+				if (p2 != null && p2.Count == PeakArenaDefine.TeamHeroNum)
 				{
 					bool flag3 = true;
 					List<long> list2 = new List<long>(PeakArenaDefine.TeamHeroNum);
-					for (int num6 = 0; num6 < _1.Count; num6++)
+					for (int num6 = 0; num6 < p2.Count; num6++)
 					{
-						if (_1.IndexOf(_1.get_Item(num6), num6 + 1) >= 0)
+						if (p2.IndexOf(p2.get_Item(num6), num6 + 1) >= 0)
 						{
-							Debug.LogErrorFormat("[processCtrl]红方队伍调整失败，因为新队伍中存在重复的英雄:{0}", _1.get_Item(num6));
+							Debug.LogErrorFormat("[processCtrl]红方队伍调整失败，因为新队伍中存在重复的英雄:{0}", p2.get_Item(num6));
 							flag3 = false;
 							break;
 						}
 						bool flag4 = false;
 						foreach (PeakArenaHeroData value2 in m_redPlayer.allHeroDic.Values)
 						{
-							if (value2.heroId == _1.get_Item(num6))
+							if (value2.heroId == p2.get_Item(num6))
 							{
 								flag4 = true;
 								list2.Add(value2.heroHashKey);
@@ -756,7 +756,7 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 						}
 						if (!flag4)
 						{
-							Debug.LogErrorFormat("[processCtrl]红方队伍调整失败，因为换上了不存在的英雄:{0}", _1.get_Item(num6));
+							Debug.LogErrorFormat("[processCtrl]红方队伍调整失败，因为换上了不存在的英雄:{0}", p2.get_Item(num6));
 							flag3 = false;
 							break;
 						}
@@ -818,61 +818,61 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		Debug.Log($"[processCtrl]写入调整队伍结束，blueDone={m_bluePlayer.isChangeHerosDone},redDone={m_redPlayer.isChangeHerosDone}");
 	}
 
-	public void AddBanHeros(string _1, List<int> _1)
+	public void AddBanHeros(string p1, List<int> p2)
 	{
-		if (_1 != null && _1.Count >= 1)
+		if (p2 != null && p2.Count >= 1)
 		{
-			((m_bluePlayer.playerId == _1) ? m_bluePlayer : m_redPlayer).banOpponent.AddRange(_1);
-			Debug.Log($"[processCtrl]AddBanHeros,actionPlayerId={_1},heroCount={_1.Count}");
+			((m_bluePlayer.playerId == p1) ? m_bluePlayer : m_redPlayer).banOpponent.AddRange(p2);
+			Debug.Log($"[processCtrl]AddBanHeros,actionPlayerId={p1},heroCount={p2.Count}");
 		}
 	}
 
-	public void AddPickHeros(string _1, List<int> _1)
+	public void AddPickHeros(string p1, List<int> p2)
 	{
-		if (_1 == null || _1.Count < 1)
+		if (p2 == null || p2.Count < 1)
 		{
-			Debug.LogError("[processCtrl]Pick Hero Error. empty list. target=" + _1);
+			Debug.LogError("[processCtrl]Pick Hero Error. empty list. target=" + p1);
 			return;
 		}
-		Debug.Log($"[processCtrl]AddPickHeros,actionPlayerId={_1},heroCount={_1.Count}");
-		PeakArenaPlayerData peakArenaPlayerData = ((m_bluePlayer.playerId == _1) ? m_bluePlayer : m_redPlayer);
-		for (int i = 0; i < _1.Count; i++)
+		Debug.Log($"[processCtrl]AddPickHeros,actionPlayerId={p1},heroCount={p2.Count}");
+		PeakArenaPlayerData peakArenaPlayerData = ((m_bluePlayer.playerId == p1) ? m_bluePlayer : m_redPlayer);
+		for (int i = 0; i < p2.Count; i++)
 		{
-			if (!peakArenaPlayerData.chooseHeros.Contains(_1.get_Item(i)))
+			if (!peakArenaPlayerData.chooseHeros.Contains(p2.get_Item(i)))
 			{
-				peakArenaPlayerData.chooseHeros.Add(_1.get_Item(i));
+				peakArenaPlayerData.chooseHeros.Add(p2.get_Item(i));
 			}
 		}
 	}
 
-	public void ActionDone(PeakArenaStage _1)
+	public void ActionDone(PeakArenaStage p1)
 	{
-		if (_1 == currentStage)
+		if (p1 == currentStage)
 		{
 			isActionDone = true;
 			if (onLocalActionDone != null)
 			{
-				onLocalActionDone(_1);
+				onLocalActionDone(p1);
 			}
 		}
-		Debug.Log($"[processCtrl]行动完成：{_1}, currentStage={currentStage}, isDone={isActionDone}");
+		Debug.Log($"[processCtrl]行动完成：{p1}, currentStage={currentStage}, isDone={isActionDone}");
 	}
 
-	public void RecoverTimerFromGameContext(long _1)
+	public void RecoverTimerFromGameContext(long p1)
 	{
 		Debug.Log($"[processCtrl]开始矫正计时器 Stage:{currentStage}");
-		IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024QTd();
+		IClientGameSession clientGameSession = GameStaticVar.gamePlayer._0024SUd();
 		if (clientGameSession == null)
 		{
 			return;
 		}
-		BattleBase battleBase = clientGameSession._0024cId();
+		BattleBase battleBase = clientGameSession._0024eJd();
 		if (battleBase != null)
 		{
-			m_bluePlayer.spareTime = (float)battleBase._0024QXA(ControllerId.ControllerId_AttackPlayer0) / 1000f;
-			m_redPlayer.spareTime = (float)battleBase._0024QXA(ControllerId.ControllerId_DefendPlayer0) / 1000f;
+			m_bluePlayer.spareTime = (float)battleBase._0024KyA(ControllerId.ControllerId_AttackPlayer0) / 1000f;
+			m_redPlayer.spareTime = (float)battleBase._0024KyA(ControllerId.ControllerId_DefendPlayer0) / 1000f;
 			Debug.Log($"[processCtrl]服务器同步备用时间剩余，蓝方={m_bluePlayer.spareTime}s,红方={m_redPlayer.spareTime}s");
-			DateTime dateTime = new DateTime(_1);
+			DateTime dateTime = new DateTime(p1);
 			float num = (float)(GameStaticVar.playerContext.GetCurrServerTime() - dateTime).TotalSeconds;
 			Debug.Log($"[processCtrl]PrevActionTime={dateTime}, ElapsedTime={num}");
 			switch (currentStage)
@@ -880,12 +880,12 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 			case PeakArenaStage.DecideFirstHand:
 				timer = Time_DecideFirstHand + Time_BeginAdd;
 				isTimerOn = true;
-				TickTimer(num, _1: false);
+				TickTimer(num, p2: false);
 				break;
 			case PeakArenaStage.AdjustHero:
 				timer = Time_AdjustHero;
 				isTimerOn = true;
-				TickTimer(num, _1: false);
+				TickTimer(num, p2: false);
 				break;
 			case PeakArenaStage.BluePlayerBanHero:
 			case PeakArenaStage.BluePlayerChooseHero:
@@ -893,12 +893,12 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 			case PeakArenaStage.RedPlayerChooseHero:
 				timer = ((m_currentBanPickStep == 0 && currentRound <= 1) ? (Time_BanPick + Time_BeginAdd) : Time_BanPick);
 				isTimerOn = true;
-				TickTimer(num, _1: false);
+				TickTimer(num, p2: false);
 				break;
 			case PeakArenaStage.BattleReady:
 				timer = ((myRole == PeakArenaRoleType.Audience) ? Time_BattleFormation : Time_BattleReady);
 				isTimerOn = true;
-				TickTimer(num, _1: false);
+				TickTimer(num, p2: false);
 				break;
 			case PeakArenaStage.Matching:
 			case PeakArenaStage.BattleRound:
@@ -917,23 +917,23 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		ClearPlayers();
 		if (Singleton<PeakArenaManager>.Instance.isComparePlus)
 		{
-			Time_BanPick = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayOffBanPickInputTimeOut);
-			Time_Spare = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayOffBanPickPublicInputTimeOut);
+			Time_BanPick = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PlayOffBanPickInputTimeOut);
+			Time_Spare = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PlayOffBanPickPublicInputTimeOut);
 		}
 		else if (Singleton<PeakArenaManager>.Instance.isComparePlayOff)
 		{
-			Time_BanPick = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayOffBanPickInputTimeOut);
-			Time_Spare = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayOffBanPickPublicInputTimeOut);
+			Time_BanPick = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PlayOffBanPickInputTimeOut);
+			Time_Spare = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PlayOffBanPickPublicInputTimeOut);
 		}
 		else if (Singleton<PeakArenaManager>.Instance.isComparePractice)
 		{
-			Time_BanPick = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaBattleInviteBanPickInputTimeOut);
-			Time_Spare = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaBattleInviteBanPickPublicInputTimeOut);
+			Time_BanPick = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ArenaBattleInviteBanPickInputTimeOut);
+			Time_Spare = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ArenaBattleInviteBanPickPublicInputTimeOut);
 		}
 		else
 		{
-			Time_BanPick = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaBanPickInputTimeOut);
-			Time_Spare = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PeakArenaBanPickPublicInputTimeOut);
+			Time_BanPick = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PeakArenaBanPickInputTimeOut);
+			Time_Spare = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PeakArenaBanPickPublicInputTimeOut);
 		}
 		m_stateMachine.ChangeStageTo(PeakArenaStage.None);
 	}
@@ -944,18 +944,18 @@ public class PeakArenaRealTimeProcess : PeakArenaProcessBase
 		m_stateMachine.ChangeStageTo(PeakArenaStage.Matching);
 	}
 
-	public void BeginWithDecideFirstHand(string _1, int _1, string _1, int _1)
+	public void BeginWithDecideFirstHand(string p1, int p2, string p3, int p4)
 	{
 		ResetToBegin();
-		InitPlayers(_1, _1, _1, _1);
+		InitPlayers(p1, p2, p3, p4);
 		ResetPlayers();
 		DecideFirstHand();
 	}
 
-	public void BeginWithBanPick(string _1, int _1, string _1, int _1)
+	public void BeginWithBanPick(string p1, int p2, string p3, int p4)
 	{
 		ResetToBegin();
-		InitPlayers(_1, _1, _1, _1);
+		InitPlayers(p1, p2, p3, p4);
 		ResetPlayers();
 		BeginBanPick();
 	}

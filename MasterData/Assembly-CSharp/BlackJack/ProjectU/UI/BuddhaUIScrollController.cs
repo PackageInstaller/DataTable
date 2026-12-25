@@ -22,11 +22,11 @@ public class BuddhaUIScrollController : MonoBehaviour
 
 	private float m_scrollHeight;
 
-	public void Init(ScrollRect _1, LoopScrollRect _1, BuddhaParameterComp _1)
+	public void Init(ScrollRect p1, LoopScrollRect p2, BuddhaParameterComp p3)
 	{
-		m_bgScroll = _1;
-		m_scroll = _1;
-		m_parameter = _1;
+		m_bgScroll = p1;
+		m_scroll = p2;
+		m_parameter = p3;
 		m_scroll.onValueChanged.AddListener(OnScrollValueChanged);
 		m_objectPool = m_scroll.gameObject.GetComponent<EasyObjectPool>();
 		m_objectPool.CreatePools();
@@ -34,9 +34,9 @@ public class BuddhaUIScrollController : MonoBehaviour
 		m_objectPool.GetPoolInfoByName(BuddhaUIScoreItem.m_sDecider).prefab.AddComponent<BuddhaUIScoreItem>();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		BuddhaUIScoreItem component = _1.GetComponent<BuddhaUIScoreItem>();
+		BuddhaUIScoreItem component = p2.GetComponent<BuddhaUIScoreItem>();
 		if (!(null == component))
 		{
 			component.InitPool(m_objectPool);
@@ -44,18 +44,18 @@ public class BuddhaUIScrollController : MonoBehaviour
 		}
 	}
 
-	private void OnUIItemNeedFill(UIControllerBase _1)
+	private void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		ScrollItemBaseUIController scrollItemBaseUIController = _1 as ScrollItemBaseUIController;
+		ScrollItemBaseUIController scrollItemBaseUIController = p1 as ScrollItemBaseUIController;
 		if (!(scrollItemBaseUIController == null))
 		{
 			BuddhaUIScoreItem component = scrollItemBaseUIController.GetComponent<BuddhaUIScoreItem>();
 			component.InitInfo(0, m_parameter);
-			component.UpdateState(_1: true, m_parameter);
+			component.UpdateState(p1: true, m_parameter);
 		}
 	}
 
-	public void CreateScoreItems(int _1)
+	public void CreateScoreItems(int p1)
 	{
 		m_speed = 0f;
 		m_scroll.StopMovement();
@@ -70,63 +70,63 @@ public class BuddhaUIScrollController : MonoBehaviour
 		m_scroll.RefillCells();
 		if (levelMaxScore < 5 || totalScore2TotalItemNum < 5)
 		{
-			Debug.Log($"buddha totalscore={levelMaxScore}, totalTowerHeight={m_totalTowerHeight}, realItemNum={totalScore2TotalItemNum}, levelId={_1}, paramLevelId={m_parameter.m_curLevelInfo.ID}");
+			Debug.Log($"buddha totalscore={levelMaxScore}, totalTowerHeight={m_totalTowerHeight}, realItemNum={totalScore2TotalItemNum}, levelId={p1}, paramLevelId={m_parameter.m_curLevelInfo.ID}");
 		}
 	}
 
-	public void Scroll2Score(int _1, bool _1)
+	public void Scroll2Score(int p1, bool p2)
 	{
 		m_scroll.StopMovement();
 		m_bgScroll.StopMovement();
 		m_speed = 0f;
-		if (_1)
+		if (p2)
 		{
 			int totalCount = m_scroll.totalCount;
 			m_scroll.ClearCells();
 			m_scroll.content.anchoredPosition = new Vector2(m_scroll.content.anchoredPosition.x, 0f);
 			m_scroll.totalCount = totalCount;
-			m_scroll.RefillCells((_1 > 3) ? (_1 - 3) : 0);
+			m_scroll.RefillCells((p1 > 3) ? (p1 - 3) : 0);
 			for (int i = 0; i < 6; i++)
 			{
 				_ = m_scroll.verticalNormalizedPosition;
 			}
-			if (totalCount < 5 || totalCount < _1)
+			if (totalCount < 5 || totalCount < p1)
 			{
-				Debug.Log($"buddha totalcount={totalCount}, toScore={_1}, levelId={m_parameter.m_curLevelInfo.ID}");
+				Debug.Log($"buddha totalcount={totalCount}, toScore={p1}, levelId={m_parameter.m_curLevelInfo.ID}");
 			}
 			return;
 		}
-		int num = m_parameter.m_levelMaxScore - m_scroll.EndItemIndex;
-		float num2 = 0f;
-		float num3 = ((m_totalTowerHeight > m_scroll.viewport.rect.size.y) ? (m_scroll.viewport.rect.size.y - m_totalTowerHeight) : 0f);
-		float num4 = BuddhaUIUtil.Score2TowerHeight(m_objectPool, num, m_parameter.m_curLevelInfo) - m_scroll.content.anchoredPosition.y;
-		num4 = 0f - num4;
-		float num5 = BuddhaUIUtil.Score2TowerHeight(m_objectPool, _1, m_parameter.m_curLevelInfo);
-		float num6 = BuddhaUIUtil.Score2Height(m_objectPool, _1, m_parameter.m_curLevelInfo);
-		float num7 = 0f - (num5 - num6 / 2f - m_scroll.viewport.rect.size.y / 2f);
-		if (num7 > num2)
+		int p3 = m_parameter.m_levelMaxScore - m_scroll.EndItemIndex;
+		float num = 0f;
+		float num2 = ((m_totalTowerHeight > m_scroll.viewport.rect.size.y) ? (m_scroll.viewport.rect.size.y - m_totalTowerHeight) : 0f);
+		float num3 = BuddhaUIUtil.Score2TowerHeight(m_objectPool, p3, m_parameter.m_curLevelInfo) - m_scroll.content.anchoredPosition.y;
+		num3 = 0f - num3;
+		float num4 = BuddhaUIUtil.Score2TowerHeight(m_objectPool, p1, m_parameter.m_curLevelInfo);
+		float num5 = BuddhaUIUtil.Score2Height(m_objectPool, p1, m_parameter.m_curLevelInfo);
+		float num6 = 0f - (num4 - num5 / 2f - m_scroll.viewport.rect.size.y / 2f);
+		if (num6 > num)
 		{
-			num7 = num2;
+			num6 = num;
 		}
 		else
 		{
-			num7 = ((num7 < num3) ? num3 : num7);
+			num6 = ((num6 < num2) ? num2 : num6);
 		}
-		float num8 = num7 - num4;
-		if (Mathf.Abs(num8) < 10f)
+		float num7 = num6 - num3;
+		if (Mathf.Abs(num7) < 10f)
 		{
 			OnScrollingStop();
 			return;
 		}
-		m_scrollHeight = num8;
+		m_scrollHeight = num7;
 		float scrollMinSpeed = m_parameter.m_scrollMinSpeed;
-		m_speed = ((num8 < 0f) ? (0f - scrollMinSpeed) : scrollMinSpeed);
+		m_speed = ((num7 < 0f) ? (0f - scrollMinSpeed) : scrollMinSpeed);
 	}
 
-	private void OnScrollValueChanged(Vector2 _1)
+	private void OnScrollValueChanged(Vector2 p1)
 	{
-		int num = m_parameter.m_levelMaxScore - m_scroll.EndItemIndex;
-		float y = (BuddhaUIUtil.Score2TowerHeight(m_objectPool, num, m_parameter.m_curLevelInfo) - m_scroll.content.anchoredPosition.y) / (m_totalTowerHeight - m_scroll.viewport.rect.size.y);
+		int p2 = m_parameter.m_levelMaxScore - m_scroll.EndItemIndex;
+		float y = (BuddhaUIUtil.Score2TowerHeight(m_objectPool, p2, m_parameter.m_curLevelInfo) - m_scroll.content.anchoredPosition.y) / (m_totalTowerHeight - m_scroll.viewport.rect.size.y);
 		m_bgScroll.normalizedPosition = new Vector2(m_bgScroll.normalizedPosition.x, y);
 	}
 

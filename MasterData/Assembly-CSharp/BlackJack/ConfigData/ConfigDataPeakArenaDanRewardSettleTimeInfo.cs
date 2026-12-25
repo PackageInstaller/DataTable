@@ -95,14 +95,14 @@ public sealed class ConfigDataPeakArenaDanRewardSettleTimeInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPeakArenaDanRewardSettleTimeInfo(ConfigDataPeakArenaDanRewardSettleTimeInfo _1)
+	public ConfigDataPeakArenaDanRewardSettleTimeInfo(ConfigDataPeakArenaDanRewardSettleTimeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Desc_ = _1.Desc_;
-		SettleStartTime_ = _1.SettleStartTime_;
-		SettleEndTime_ = _1.SettleEndTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Desc_ = p1.Desc_;
+		SettleStartTime_ = p1.SettleStartTime_;
+		SettleEndTime_ = p1.SettleEndTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataPeakArenaDanRewardSettleTimeInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPeakArenaDanRewardSettleTimeInfo);
+		return Equals(p1 as ConfigDataPeakArenaDanRewardSettleTimeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPeakArenaDanRewardSettleTimeInfo _1)
+	public bool Equals(ConfigDataPeakArenaDanRewardSettleTimeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Desc != _1.Desc)
+		if (Desc != p1.Desc)
 		{
 			return false;
 		}
-		if (SettleStartTime != _1.SettleStartTime)
+		if (SettleStartTime != p1.SettleStartTime)
 		{
 			return false;
 		}
-		if (SettleEndTime != _1.SettleEndTime)
+		if (SettleEndTime != p1.SettleEndTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataPeakArenaDanRewardSettleTimeInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Desc.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Desc);
+			p1.WriteRawTag(26);
+			p1.WriteString(Desc);
 		}
 		if (SettleStartTime != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SettleStartTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SettleStartTime);
 		}
 		if (SettleEndTime != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SettleEndTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SettleEndTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataPeakArenaDanRewardSettleTimeInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPeakArenaDanRewardSettleTimeInfo _1)
+	public void MergeFrom(ConfigDataPeakArenaDanRewardSettleTimeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Desc.Length != 0)
+			if (p1.Desc.Length != 0)
 			{
-				Desc = _1.Desc;
+				Desc = p1.Desc;
 			}
-			if (_1.SettleStartTime != 0)
+			if (p1.SettleStartTime != 0)
 			{
-				SettleStartTime = _1.SettleStartTime;
+				SettleStartTime = p1.SettleStartTime;
 			}
-			if (_1.SettleEndTime != 0)
+			if (p1.SettleEndTime != 0)
 			{
-				SettleEndTime = _1.SettleEndTime;
+				SettleEndTime = p1.SettleEndTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Desc = string.Intern(_1.ReadString());
+				Desc = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				SettleStartTime = _1.ReadInt32();
+				SettleStartTime = p1.ReadInt32();
 				break;
 			case 40u:
-				SettleEndTime = _1.ReadInt32();
+				SettleEndTime = p1.ReadInt32();
 				break;
 			}
 		}

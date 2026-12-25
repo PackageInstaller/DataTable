@@ -50,13 +50,13 @@ public class FillColorBGUIController : UIControllerBase
 		m_wallPaintingUIControllers.Add(GameObjectUtility.AddControllerToGameObject<FillColorWallPaintingUIController>(m_wallPainting01));
 		m_wallPaintingUIControllers.Add(GameObjectUtility.AddControllerToGameObject<FillColorWallPaintingUIController>(m_wallPainting02));
 		m_wallPaintingUIControllers.Add(GameObjectUtility.AddControllerToGameObject<FillColorWallPaintingUIController>(m_wallPainting03));
-		m_wallPaintingUIControllers.get_Item(1).SetActiveSafely(_1: false);
-		m_wallPaintingUIControllers.get_Item(2).SetActiveSafely(_1: false);
+		m_wallPaintingUIControllers.get_Item(1).SetActiveSafely(p2: false);
+		m_wallPaintingUIControllers.get_Item(2).SetActiveSafely(p2: false);
 	}
 
-	public void Init(FillColorWallPaintingUIController.MuralMode _1)
+	public void Init(FillColorWallPaintingUIController.MuralMode p1)
 	{
-		m_muralMode = _1;
+		m_muralMode = p1;
 		if (m_hasInit)
 		{
 			return;
@@ -64,9 +64,9 @@ public class FillColorBGUIController : UIControllerBase
 		Dictionary<int, List<ConfigDataDunHuangMuralRegionInfo>> muralRegionInfoDic = DunHuangHelper.GetMuralRegionInfoDic();
 		for (int i = 0; i < m_wallPaintingUIControllers.Count; i++)
 		{
-			int num = DunHuangHelper.GetMuralInfoIdsByActivity(DunHuangHelper.GetDunHuangActivityId()).get_Item(i);
-			m_wallPaintingUIControllers.get_Item(i).Init(num, _1, muralRegionInfoDic);
-			m_wallPaintingUIControllers.get_Item(i).AllRegionComplete(_1: true);
+			int p2 = DunHuangHelper.GetMuralInfoIdsByActivity(DunHuangHelper.GetDunHuangActivityId()).get_Item(i);
+			m_wallPaintingUIControllers.get_Item(i).Init(p2, p1, muralRegionInfoDic);
+			m_wallPaintingUIControllers.get_Item(i).AllRegionComplete(p1: true);
 			FillColorMuralAreaUI upMuralAreaUI = m_wallPaintingUIControllers.get_Item(i).m_upMuralAreaUI;
 			FillColorMuralAreaUI downMuralAreaUI = m_wallPaintingUIControllers.get_Item(i).m_downMuralAreaUI;
 			if (upMuralAreaUI != null)
@@ -81,17 +81,17 @@ public class FillColorBGUIController : UIControllerBase
 		m_hasInit = true;
 	}
 
-	public void ShowMuralArea(int _1, bool _1 = false)
+	public void ShowMuralArea(int p1, bool p2 = false)
 	{
-		Debug.Log($"ShowMuralArea  muralAreaId:{_1} immediate: {_1}");
-		ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(_1);
-		ChangeToMuralArea(_1, configDataDunHuangMuralPaintInfo.BelongBigMuralId(), _1);
+		Debug.Log($"ShowMuralArea  muralAreaId:{p1} immediate: {p2}");
+		ConfigDataDunHuangMuralPaintInfo configDataDunHuangMuralPaintInfo = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(p1);
+		ChangeToMuralArea(p1, configDataDunHuangMuralPaintInfo.BelongBigMuralId(), p2);
 	}
 
-	public void ShowBigMural(int _1, bool _1 = false)
+	public void ShowBigMural(int p1, bool p2 = false)
 	{
-		Debug.Log($"ShowBigMural  muralId:{_1} immediate: {_1}");
-		ChangeToBigMural(_1, _1);
+		Debug.Log($"ShowBigMural  muralId:{p1} immediate: {p2}");
+		ChangeToBigMural(p1, p2);
 	}
 
 	public void StopAllFillColorAnim()
@@ -117,34 +117,34 @@ public class FillColorBGUIController : UIControllerBase
 		m_wallPaintingUIControllers.get_Item(num - 1).ShowBigMuralWithFillColorAnim();
 	}
 
-	private void ChangeToBigMural(int _1, bool _1)
+	private void ChangeToBigMural(int p1, bool p2)
 	{
-		Debug.Log($"ChangeToBigMural  bigMuralId:{_1} immediate: {_1}");
-		int bigMuralIndex = DunHuangHelper.GetMuralInfoIdsByActivity(DunHuangHelper.GetDunHuangActivityId()).IndexOf(_1) + 1;
+		Debug.Log($"ChangeToBigMural  bigMuralId:{p1} immediate: {p2}");
+		int bigMuralIndex = DunHuangHelper.GetMuralInfoIdsByActivity(DunHuangHelper.GetDunHuangActivityId()).IndexOf(p1) + 1;
 		int num = ((m_currentMuralId == -1) ? 1 : (DunHuangHelper.GetMuralInfoIdsByActivity(DunHuangHelper.GetDunHuangActivityId()).IndexOf(m_currentMuralId) + 1));
 		Debug.Log($"bigMuralIndex:{bigMuralIndex} currentMuralIndex:{num} m_currentMuralId:{m_currentMuralId}");
 		if (m_muralMode != FillColorWallPaintingUIController.MuralMode.ChapterPreview)
 		{
-			if (m_currentMuralId != _1)
+			if (m_currentMuralId != p1)
 			{
 				m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).RefreshAreaColor();
-				m_wallPaintingUIControllers.get_Item(num - 1).ShowOrHideMural(_1: false, _1);
-				m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowOrHideMural(_1: true, _1);
-				m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowMuralArea(FillColorWallPaintingUIController.MuralAreaPos.All, _1);
+				m_wallPaintingUIControllers.get_Item(num - 1).ShowOrHideMural(p1: false, p2);
+				m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowOrHideMural(p1: true, p2);
+				m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowMuralArea(FillColorWallPaintingUIController.MuralAreaPos.All, p2);
 			}
 			else
 			{
 				m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).RefreshAreaColor();
-				m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowMuralArea(FillColorWallPaintingUIController.MuralAreaPos.All, _1);
+				m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowMuralArea(FillColorWallPaintingUIController.MuralAreaPos.All, p2);
 			}
 		}
-		else if (m_currentMuralId != _1)
+		else if (m_currentMuralId != p1)
 		{
 			StopAllFillColorAnim();
 			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ReSetAllAreaToNoColor();
-			m_wallPaintingUIControllers.get_Item(num - 1).ShowOrHideMural(_1: false, _1);
-			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowOrHideMural(_1: true, _1);
-			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowMuralArea(FillColorWallPaintingUIController.MuralAreaPos.All, _1, delegate
+			m_wallPaintingUIControllers.get_Item(num - 1).ShowOrHideMural(p1: false, p2);
+			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowOrHideMural(p1: true, p2);
+			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowMuralArea(FillColorWallPaintingUIController.MuralAreaPos.All, p2, (bool flag) =>
 			{
 				m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowBigMuralWithFillColorAnim();
 			});
@@ -152,38 +152,38 @@ public class FillColorBGUIController : UIControllerBase
 		else
 		{
 			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ReSetAllAreaToNoColor();
-			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowMuralArea(FillColorWallPaintingUIController.MuralAreaPos.All, _1, delegate
+			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowMuralArea(FillColorWallPaintingUIController.MuralAreaPos.All, p2, (bool flag) =>
 			{
 				m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowBigMuralWithFillColorAnim();
 			});
 		}
-		m_currentMuralId = _1;
+		m_currentMuralId = p1;
 		m_currentMuralAreaId = 0;
 		m_isShowBigMural = true;
 	}
 
-	private void ChangeToMuralArea(int _1, int _1, bool _1)
+	private void ChangeToMuralArea(int p1, int p2, bool p3)
 	{
-		int bigMuralIndex = DunHuangHelper.GetMuralInfoIdsByActivity(DunHuangHelper.GetDunHuangActivityId()).IndexOf(_1) + 1;
+		int bigMuralIndex = DunHuangHelper.GetMuralInfoIdsByActivity(DunHuangHelper.GetDunHuangActivityId()).IndexOf(p2) + 1;
 		int num = ((m_currentMuralId == -1) ? 1 : (DunHuangHelper.GetMuralInfoIdsByActivity(DunHuangHelper.GetDunHuangActivityId()).IndexOf(m_currentMuralId) + 1));
-		ConfigDataDunHuangMuralPaintInfo muralAreaConfig = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(_1);
+		ConfigDataDunHuangMuralPaintInfo muralAreaConfig = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(p1);
 		if (m_muralMode != FillColorWallPaintingUIController.MuralMode.ChapterPreview)
 		{
-			if (m_currentMuralId != _1)
+			if (m_currentMuralId != p2)
 			{
-				m_wallPaintingUIControllers.get_Item(num - 1).ShowOrHideMural(_1: false, _1);
-				m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowOrHideMural(_1: true, _1);
+				m_wallPaintingUIControllers.get_Item(num - 1).ShowOrHideMural(p1: false, p3);
+				m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowOrHideMural(p1: true, p3);
 			}
 			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).RefreshAreaColor();
-			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowMuralArea(muralAreaConfig.GetMuralState(), _1 || m_currentMuralId != _1);
+			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowMuralArea(muralAreaConfig.GetMuralState(), p3 || m_currentMuralId != p2);
 		}
-		else if (m_currentMuralId != _1)
+		else if (m_currentMuralId != p2)
 		{
 			StopAllFillColorAnim();
 			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ReSetAllAreaToNoColor();
-			m_wallPaintingUIControllers.get_Item(num - 1).ShowOrHideMural(_1: false, _1);
-			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowMuralArea(muralAreaConfig.GetMuralState(), true);
-			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowOrHideMural(_1: true, _1, delegate
+			m_wallPaintingUIControllers.get_Item(num - 1).ShowOrHideMural(p1: false, p3);
+			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowMuralArea(muralAreaConfig.GetMuralState(), p2: true);
+			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowOrHideMural(p1: true, p3, (bool flag) =>
 			{
 				if (m_muralMode == FillColorWallPaintingUIController.MuralMode.ChapterPreview)
 				{
@@ -191,17 +191,17 @@ public class FillColorBGUIController : UIControllerBase
 				}
 			});
 		}
-		else if (m_currentMuralAreaId != _1)
+		else if (m_currentMuralAreaId != p1)
 		{
 			StopAllFillColorAnim();
 			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ReSetAllAreaToNoColor();
-			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowMuralArea(muralAreaConfig.GetMuralState(), _1: false, delegate
+			m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowMuralArea(muralAreaConfig.GetMuralState(), p2: false, (bool flag) =>
 			{
 				m_wallPaintingUIControllers.get_Item(bigMuralIndex - 1).ShowMuraArealWithFillColorAnim(muralAreaConfig.GetMuralState());
 			});
 		}
-		m_currentMuralId = _1;
-		m_currentMuralAreaId = _1;
+		m_currentMuralId = p2;
+		m_currentMuralAreaId = p1;
 		m_isShowBigMural = false;
 	}
 

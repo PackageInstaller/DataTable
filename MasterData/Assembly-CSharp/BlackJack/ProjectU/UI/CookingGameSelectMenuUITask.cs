@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CookingGameSelectMenuUITask(string _1) : UITask(_1)
+public class CookingGameSelectMenuUITask(string p1) : UITask(p1)
 {
 	private CookingMiniGameSelectMenuUIController m_controller;
 
@@ -40,10 +40,10 @@ public class CookingGameSelectMenuUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrlDescArray;
 
-	public static void StartUITask(UIIntent _1)
+	public static void StartUITask(UIIntent p1)
 	{
-		UIIntent uIIntent = new UIIntentReturnable(_1, typeof(CookingGameSelectMenuUITask).Name);
-		if (UIManager.Instance.StartUITask(uIIntent, true) == null)
+		UIIntent p2 = new UIIntentReturnable(p1, typeof(CookingGameSelectMenuUITask).Name);
+		if (UIManager.Instance.StartUITask(p2, p2: true) == null)
 		{
 			Debug.Log("CookingGameSelectMenuUITask failed");
 		}
@@ -65,7 +65,7 @@ public class CookingGameSelectMenuUITask(string _1) : UITask(_1)
 		m_controller.SetButtonClickListener("m_storageButton", OnStorageButtonClicked);
 		m_controller.EventOnAutoCookStart += OnAutoCookStart;
 		m_controller.EventOnItemIconClicked += OnMaterialItemIconClicked;
-		Singleton<EventManager>.Instance._0024qNb(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
+		Singleton<EventManager>.Instance._0024wob(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
 	}
 
 	private void OnAchievementStatusChanged()
@@ -73,12 +73,12 @@ public class CookingGameSelectMenuUITask(string _1) : UITask(_1)
 		m_controller.UpdateAchievementRedPoint();
 	}
 
-	private void OnAchievementButtonClicked(UIControllerBase _1)
+	private void OnAchievementButtonClicked(UIControllerBase p1)
 	{
 		CookingGameAchievementUITask.StartUITask(m_currIntent);
 	}
 
-	private void OnStorageButtonClicked(UIControllerBase _1)
+	private void OnStorageButtonClicked(UIControllerBase p1)
 	{
 		HomeBagUITask.StartUITask(m_currIntent);
 	}
@@ -87,7 +87,7 @@ public class CookingGameSelectMenuUITask(string _1) : UITask(_1)
 	{
 		base.ClearAllContextAndRes();
 		m_controller.EventOnAutoCookStart -= OnAutoCookStart;
-		Singleton<EventManager>.Instance._0024SNb(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
+		Singleton<EventManager>.Instance._0024Yob(EventID.HomeCooking_UpdateAchievementRedPoint, OnAchievementStatusChanged);
 	}
 
 	protected override void UpdateView()
@@ -96,23 +96,23 @@ public class CookingGameSelectMenuUITask(string _1) : UITask(_1)
 		{
 			PlayUIProcess(m_controller.CreateMainUIProcess("Show"));
 		}
-		CookingHomeBuilding cookingHomeBuilding = (m_cookingInterface = GameStaticVar.gamePlayer._0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook));
-		List<ConfigDataFoodInfo> list = MiniGameUtility.ConvertFoodIdToCfgList(MiniGameUtility.SortIdList(cookingHomeBuilding.GetAllUnlockFoodIds()));
+		CookingHomeBuilding cookingHomeBuilding = (m_cookingInterface = GameStaticVar.gamePlayer._0024bce<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook));
+		List<ConfigDataFoodInfo> p = MiniGameUtility.ConvertFoodIdToCfgList(MiniGameUtility.SortIdList(cookingHomeBuilding.GetAllUnlockFoodIds()));
 		MiniGameUtility.UpdateCookingMenuRedPoint();
-		m_controller.UpdateView(list, cookingHomeBuilding);
-		ConditionInfo conditionInfo = new ConditionInfo
+		m_controller.UpdateView(p, cookingHomeBuilding);
+		ConditionInfo p2 = new ConditionInfo
 		{
 			CondType = ConditionType.ConditionType_BuildingLevel,
 			P1 = 4,
 			P2 = 1
 		};
-		bool flag = GameStaticVar.gamePlayer._0024ZpD(conditionInfo, out var _);
-		m_controller.UpdateStorageButton(flag);
+		bool p3 = GameStaticVar.gamePlayer._0024BQD(p2, out var _);
+		m_controller.UpdateStorageButton(p3);
 	}
 
-	private void OnAutoCookingButtonClicked(UIControllerBase _1)
+	private void OnAutoCookingButtonClicked(UIControllerBase p1)
 	{
-		CookingMiniGameSelectMenuUIController cookingMiniGameSelectMenuUIController = _1 as CookingMiniGameSelectMenuUIController;
+		CookingMiniGameSelectMenuUIController cookingMiniGameSelectMenuUIController = p1 as CookingMiniGameSelectMenuUIController;
 		if (!cookingMiniGameSelectMenuUIController.IsAnyFoodCookable())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_StringTable_HomeCookingNoFoodRecipeUnlocked);
@@ -123,30 +123,30 @@ public class CookingGameSelectMenuUITask(string _1) : UITask(_1)
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_StringTable_HomeCookingFoodAutoCookLocked);
 			return;
 		}
-		if (!HomeUpgradeUtility.IsNeedMaterialSufficient(cookingMiniGameSelectMenuUIController.GetCurSelectedFoodCfg().Materials, out var _2))
+		if (!HomeUpgradeUtility.IsNeedMaterialSufficient(cookingMiniGameSelectMenuUIController.GetCurSelectedFoodCfg().Materials, out var p2))
 		{
-			ItemGetApproachUITask.StartUITask(_2.ItemType, _2.ItemId, m_currIntent, _2.Count);
+			ItemGetApproachUITask.StartUITask(p2.ItemType, p2.ItemId, m_currIntent, p2.Count);
 			return;
 		}
 		PlayUIProcess(m_controller.CreateAutoCookUIProcess("Show"));
 		m_controller.UpdateAutoCookPanel();
 	}
 
-	private void OnStartCookingButtonClicked(UIControllerBase _1)
+	private void OnStartCookingButtonClicked(UIControllerBase p1)
 	{
-		CookingMiniGameSelectMenuUIController cookingCtrl = _1 as CookingMiniGameSelectMenuUIController;
+		CookingMiniGameSelectMenuUIController cookingCtrl = p1 as CookingMiniGameSelectMenuUIController;
 		if (!cookingCtrl.IsAnyFoodCookable())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_StringTable_HomeCookingNoFoodRecipeUnlocked);
 			return;
 		}
-		if (!HomeUpgradeUtility.IsNeedMaterialSufficient(cookingCtrl.GetCurSelectedFoodCfg().Materials, out var _2))
+		if (!HomeUpgradeUtility.IsNeedMaterialSufficient(cookingCtrl.GetCurSelectedFoodCfg().Materials, out var p2))
 		{
-			ItemGetApproachUITask.StartUITask(_2.ItemType, _2.ItemId, m_currIntent, _2.Count);
+			ItemGetApproachUITask.StartUITask(p2.ItemType, p2.ItemId, m_currIntent, p2.Count);
 			return;
 		}
 		ConfigDataFoodInfo curSelectedFoodCfg = cookingCtrl.GetCurSelectedFoodCfg();
-		bool flag = IsCookingProductOverflowItemLimit(curSelectedFoodCfg.ID, 1, _1: false);
+		bool flag = IsCookingProductOverflowItemLimit(curSelectedFoodCfg.ID, 1, p3: false);
 		bool flag2 = m_cookingInterface.CanCookDeliciousFood();
 		if (flag && !flag2)
 		{
@@ -178,52 +178,52 @@ public class CookingGameSelectMenuUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnCloseButtonClicked(UIControllerBase _1)
+	private void OnCloseButtonClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_controller.CreateMainUIProcess("Close"), _1: true, delegate
+		PlayUIProcess(m_controller.CreateMainUIProcess("Close"), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnAutoCookStart(int _1, int _1)
+	private void OnAutoCookStart(int p1, int p2)
 	{
-		if (!HomeUpgradeUtility.IsNeedMaterialSufficient(ConfigDataLoader.Instance.GetConfigDataFoodInfo(_1).Materials, out var _2))
+		if (!HomeUpgradeUtility.IsNeedMaterialSufficient(ConfigDataLoader.Instance.GetConfigDataFoodInfo(p1).Materials, out var p3))
 		{
-			ItemGetApproachUITask.StartUITask(_2.ItemType, _2.ItemId, m_currIntent, _2.Count);
+			ItemGetApproachUITask.StartUITask(p3.ItemType, p3.ItemId, m_currIntent, p3.Count);
 		}
-		else if (IsCookingProductOverflowItemLimit(_1, _1, _1: true))
+		else if (IsCookingProductOverflowItemLimit(p1, p2, p3: true))
 		{
 			MessageBox.Show(StringTableId.StringTableId_SoildDishCountMaxWarning, () =>
 			{
-				ConstructAutoCookNetTask(_1, _1).Start();
+				ConstructAutoCookNetTask(p1, p2).Start();
 			}, null);
 		}
 		else
 		{
-			ConstructAutoCookNetTask(_1, _1).Start();
+			ConstructAutoCookNetTask(p1, p2).Start();
 		}
 	}
 
-	private void OnMaterialItemIconClicked(UIControllerBase _1)
+	private void OnMaterialItemIconClicked(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		CookingIngredientDetailUITask.StartUITask(m_currIntent, commonItemIconUIController.ConfItem.ID);
 	}
 
-	private AutoCompleteCookingNetTask ConstructAutoCookNetTask(int _1, int _1)
+	private AutoCompleteCookingNetTask ConstructAutoCookNetTask(int p1, int p2)
 	{
-		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(_1);
+		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(p1);
 		ConfigDataItemInfo energyCfg = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataFoodInfo.SolidFoodId);
-		int energyValueBeforeAutoCook = GameStaticVar.gamePlayer._0024rtd(energyCfg.ItemType, energyCfg.ID);
-		AutoCompleteCookingNetTask autoCompleteCookingNetTask = new AutoCompleteCookingNetTask(_1, _1);
+		int energyValueBeforeAutoCook = GameStaticVar.gamePlayer._0024tud(energyCfg.ItemType, energyCfg.ID);
+		AutoCompleteCookingNetTask autoCompleteCookingNetTask = new AutoCompleteCookingNetTask(p1, p2);
 		autoCompleteCookingNetTask.EventOnStop += (Task task) =>
 		{
 			AutoCompleteCookingNetTask autoCompleteCookingNetTask2 = task as AutoCompleteCookingNetTask;
 			if (autoCompleteCookingNetTask2.Result == 0)
 			{
-				int num = GameStaticVar.gamePlayer._0024rtd(energyCfg.ItemType, energyCfg.ID);
+				int num = GameStaticVar.gamePlayer._0024tud(energyCfg.ItemType, energyCfg.ID);
 				BagItem item = new BagItem(energyCfg.ItemType, energyCfg.ID, num - energyValueBeforeAutoCook);
 				autoCompleteCookingNetTask2.m_items.Add(item);
 				ShowRewardUITask.StartUITask(autoCompleteCookingNetTask2.m_items);
@@ -237,26 +237,26 @@ public class CookingGameSelectMenuUITask(string _1) : UITask(_1)
 		return autoCompleteCookingNetTask;
 	}
 
-	private void EnterGame(CookingMiniGameSelectMenuUIController _1)
+	private void EnterGame(CookingMiniGameSelectMenuUIController p1)
 	{
-		PlayUIProcess(m_controller.CreateMainUIProcess("Close"), _1: true, delegate
+		PlayUIProcess(m_controller.CreateMainUIProcess("Close"), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
-		CookingMiniGameUITask.StartUITask(m_currIntent, _1.GetCurSelectedFoodId());
+		CookingMiniGameUITask.StartUITask(m_currIntent, p1.GetCurSelectedFoodId());
 	}
 
-	private bool IsCookingProductOverflowItemLimit(int _1, int _1, bool _1)
+	private bool IsCookingProductOverflowItemLimit(int p1, int p2, bool p3)
 	{
-		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(_1);
-		if (_1)
+		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(p1);
+		if (p3)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataFoodInfo.SolidFoodId);
-			int autoCookEnergyCount = MiniGameUtility.GetAutoCookEnergyCount(_1, _1);
-			return GameStaticVar.gamePlayer._0024FHD(configDataItemInfo.ItemType, configDataItemInfo.ID, autoCookEnergyCount);
+			int autoCookEnergyCount = MiniGameUtility.GetAutoCookEnergyCount(p1, p2);
+			return GameStaticVar.gamePlayer._0024HID(configDataItemInfo.ItemType, configDataItemInfo.ID, autoCookEnergyCount);
 		}
 		ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataFoodInfo.SolidFoodId);
-		int num = GameStaticVar.gamePlayer._0024GHD(configDataItemInfo2.ItemType, configDataItemInfo2.ID);
-		return GameStaticVar.gamePlayer._0024rtd(configDataItemInfo2.ItemType, configDataItemInfo2.ID) >= num;
+		int num = GameStaticVar.gamePlayer._0024IID(configDataItemInfo2.ItemType, configDataItemInfo2.ID);
+		return GameStaticVar.gamePlayer._0024tud(configDataItemInfo2.ItemType, configDataItemInfo2.ID) >= num;
 	}
 }

@@ -90,10 +90,10 @@ public class BackgroupPrint : MonoBehaviour
 		}
 	}
 
-	private void OnMeshPopulateEnd(List<TextExpand.LinkInfo> _1)
+	private void OnMeshPopulateEnd(List<TextExpand.LinkInfo> p1)
 	{
 		m_isMeshDataChanged = true;
-		m_linkInfoList = _1;
+		m_linkInfoList = p1;
 	}
 
 	private GameObject CreateBgImageItem()
@@ -104,11 +104,11 @@ public class BackgroupPrint : MonoBehaviour
 		return gameObject;
 	}
 
-	private void OnMeshChanged(List<Rect> _1)
+	private void OnMeshChanged(List<Rect> p1)
 	{
-		if (m_bgImageList.Count < _1.Count)
+		if (m_bgImageList.Count < p1.Count)
 		{
-			int num = _1.Count - m_bgImageList.Count;
+			int num = p1.Count - m_bgImageList.Count;
 			for (int i = 0; i < num; i++)
 			{
 				GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_bgImageItem);
@@ -118,14 +118,14 @@ public class BackgroupPrint : MonoBehaviour
 		}
 		for (int j = 0; j < m_bgImageList.Count; j++)
 		{
-			if (j < _1.Count)
+			if (j < p1.Count)
 			{
 				GameObject gameObject2 = m_bgImageList.get_Item(j);
-				gameObject2.GetComponent<RectTransform>().sizeDelta = _1.get_Item(j).size;
-				Vector3 position = m_attachText.transform.TransformPoint(_1.get_Item(j).center);
+				gameObject2.GetComponent<RectTransform>().sizeDelta = p1.get_Item(j).size;
+				Vector3 position = m_attachText.transform.TransformPoint(p1.get_Item(j).center);
 				gameObject2.transform.position = position;
 				gameObject2.transform.localScale = m_attachText.transform.localScale;
-				gameObject2.GetComponent<Image>().color = m_boxToColorDict.get_Item(_1.get_Item(j));
+				gameObject2.GetComponent<Image>().color = m_boxToColorDict.get_Item(p1.get_Item(j));
 				gameObject2.transform.SetAsFirstSibling();
 				gameObject2.gameObject.SetActive(value: true);
 			}

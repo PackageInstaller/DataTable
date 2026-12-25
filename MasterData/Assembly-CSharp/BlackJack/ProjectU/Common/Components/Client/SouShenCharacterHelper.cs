@@ -6,23 +6,23 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class SouShenCharacterHelper
 {
-	public static IStaticActor _0024YjB(int _1, int _1, int _1 = 0, List<int> _1 = null, List<int> _1 = null)
+	public static IStaticActor _0024hkB(int p1, int p2, int p3 = 0, List<int> p4 = null, List<int> p5 = null)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1) == null)
 		{
 			return null;
 		}
-		CharInstanceInfo charInstanceInfo = TopLevelCharacterHelper._0024WIA(_1, _1, _1, _1);
+		CharInstanceInfo charInstanceInfo = TopLevelCharacterHelper._0024MjA(p1, p2, p4, p5);
 		if (charInstanceInfo == null)
 		{
 			return null;
 		}
-		CharacterInfo characterInfo = CharacterInfo._0024ngb(charInstanceInfo);
-		ConfigDataCharacterTopLvFixInfo configDataCharacterTopLvFixInfo = ConfigDataLoader.Instance.GetConfigDataCharacterTopLvFixInfo(_1);
+		CharacterInfo characterInfo = CharacterInfo._0024tGb(charInstanceInfo);
+		ConfigDataCharacterTopLvFixInfo configDataCharacterTopLvFixInfo = ConfigDataLoader.Instance.GetConfigDataCharacterTopLvFixInfo(p1);
 		if (configDataCharacterTopLvFixInfo != null)
 		{
 			characterInfo.TopLevelFixPropGroupIdRT = configDataCharacterTopLvFixInfo.FixPropertyGroupId;
-			characterInfo.SouShenCostPropsFixRT = _1 / 100;
+			characterInfo.SouShenCostPropsFixRT = p3 / 100;
 		}
 		ConfigDataDivineWeaponInfo divineWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(charInstanceInfo.m_charId).Weapon.DivineWeaponInfo;
 		if (divineWeaponInfo != null)
@@ -36,6 +36,6 @@ public class SouShenCharacterHelper
 				characterInfo.m_listStarInfo.AchievementInfos.Add(characterAchievementInfo);
 			}
 		}
-		return StaticActor.Builder._0024qoB(new SoulItemInfo[0], new Dictionary<CharacterEquipType, InstanceBagItem>(), characterInfo, null, StaticActorSourceFromType.SouShenCharacterCard);
+		return StaticActor.Builder._0024YOB(new SoulItemInfo[0], new Dictionary<CharacterEquipType, InstanceBagItem>(), characterInfo, null, StaticActorSourceFromType.SouShenCharacterCard);
 	}
 }

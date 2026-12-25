@@ -9,43 +9,43 @@ public abstract class ActorBufDamageBySelfByStoreValueBuffPercent : ActorBufTrig
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	protected ActorBufDamageBySelfByStoreValueBuffPercent(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufDamageBySelfByStoreValueBuffPercent(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024gn(), _0024Gn(), _0024hn());
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 		int num = _0024Fn();
-		List<BattleActorBase> list = _0024JkC();
+		List<BattleActorBase> list = _0024hlC();
 		if (list.Count != 0 && num != 0)
 		{
 			if (_0024jn())
 			{
 				num /= list.Count;
 			}
-			if (_0024Jn() && m_owner._0024mgC(_0024Hn()) is IActorBufStoreValue actorBufStoreValue)
+			if (_0024Jn() && m_owner._0024ihC(_0024Hn()) is IActorBufStoreValue actorBufStoreValue)
 			{
-				actorBufStoreValue._0024NmC()._0024zs();
+				actorBufStoreValue._0024lnC()._0024aS();
 			}
-			ActorBufTriggerHelper._0024cU(m_owner, list, m_srcSkill, num);
+			ActorBufTriggerHelper._0024DU(m_owner, list, m_srcSkill, num);
 		}
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		if (_0024JkC().Count > 0)
+		if (_0024hlC().Count > 0)
 		{
 			return _0024Fn() > 0;
 		}
@@ -54,41 +54,41 @@ public abstract class ActorBufDamageBySelfByStoreValueBuffPercent : ActorBufTrig
 
 	private int _0024Fn()
 	{
-		if (!(m_owner._0024mgC(_0024Hn()) is IActorBufStoreValue actorBufStoreValue))
+		if (!(m_owner._0024ihC(_0024Hn()) is IActorBufStoreValue actorBufStoreValue))
 		{
 			return 0;
 		}
-		ActorBufStoreValue actorBufStoreValue2 = actorBufStoreValue._0024NmC();
-		int num = 0;
+		ActorBufStoreValue actorBufStoreValue2 = actorBufStoreValue._0024lnC();
+		int p = 0;
 		switch (_0024In())
 		{
 		case 1:
-			num = actorBufStoreValue2.m_storeValue1;
+			p = actorBufStoreValue2.m_storeValue1;
 			break;
 		case 2:
-			num = actorBufStoreValue2.m_storeValue2;
+			p = actorBufStoreValue2.m_storeValue2;
 			break;
 		case 3:
-			num = actorBufStoreValue2.m_storeValue3;
+			p = actorBufStoreValue2.m_storeValue3;
 			break;
 		case 4:
-			num = actorBufStoreValue2.m_storeValue4;
+			p = actorBufStoreValue2.m_storeValue4;
 			break;
 		case 5:
-			num = (int)actorBufStoreValue2.m_storeValue5;
+			p = (int)actorBufStoreValue2.m_storeValue5;
 			break;
 		}
-		return (int)(long)(new Fix64(num) * (new Fix64(_0024in()) / Formula.Fix64_10000));
+		return (int)(long)(new Fix64(p) * (new Fix64(_0024in()) / Formula.Fix64_10000));
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected override List<Grid2D> _0024kkC()
+	protected override List<Grid2D> _0024HlC()
 	{
-		return m_bufEffectTargetsCollector._0024ZkC();
+		return m_bufEffectTargetsCollector._0024xlC();
 	}
 
 	private int _0024gn()

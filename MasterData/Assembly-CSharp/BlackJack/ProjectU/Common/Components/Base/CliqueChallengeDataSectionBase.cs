@@ -14,7 +14,7 @@ public abstract class CliqueChallengeDataSectionBase : DataSection
 
 	public Dictionary<int, CliqueChallengeSMatchChallengeInfo> m_challengeSMatchInfos = new Dictionary<int, CliqueChallengeSMatchChallengeInfo>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_CliqueChallenge;
 	}
@@ -29,24 +29,24 @@ public abstract class CliqueChallengeDataSectionBase : DataSection
 		CollectLimitOpenInfos.Clear();
 	}
 
-	public void _0024iUc(CliqueChallenge _1)
+	public void _0024dVc(CliqueChallenge p1)
 	{
-		m_info = _1;
+		m_info = p1;
 		m_info.RegEventOnUpdate(() =>
 		{
-			_0024uGd();
+			_0024wHd();
 		});
-		m_info.RegEventOnLeaderboardUpdate(delegate
+		m_info.RegEventOnLeaderboardUpdate((CliqueChallengeCliqueType cliqueChallengeCliqueType) =>
 		{
 		});
 	}
 
-	private void _0024IUc()
+	private void _0024DVc()
 	{
-		_0024uGd();
+		_0024wHd();
 	}
 
-	protected virtual void _0024smE(CliqueChallengeCliqueType _1)
+	protected virtual void _0024JNE(CliqueChallengeCliqueType p1)
 	{
 	}
 }

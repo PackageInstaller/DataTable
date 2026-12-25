@@ -61,11 +61,11 @@ public class XianJianChallengeItemUIController : UIControllerBase
 
 	public event Action<XianJianChallengeItemUIController> EventOnReset;
 
-	public void ShowItem(int _1, BossChallengeNodeInfo _1)
+	public void ShowItem(int p1, BossChallengeNodeInfo p2)
 	{
-		m_entryId = _1;
-		ChallengeNodeInfo = _1;
-		m_challengeInfoConf = ConfigDataLoader.Instance.GetConfigDataBossChallengeInfo(_1.NodeId);
+		m_entryId = p1;
+		ChallengeNodeInfo = p2;
+		m_challengeInfoConf = ConfigDataLoader.Instance.GetConfigDataBossChallengeInfo(p2.NodeId);
 		if (m_challengeInfoConf == null || ChallengeNodeInfo == null)
 		{
 			Debug.LogError("in XianJianChallengeItemUIController,error !");
@@ -83,7 +83,7 @@ public class XianJianChallengeItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_remakeButton.onClick.AddListener(OnRemarkCb);
 		m_levelSelectButton.onClick.AddListener(OnLevelSelectCb);
-		m_heroItem.SetActiveSafely(_1: false);
+		m_heroItem.SetActiveSafely(p2: false);
 		m_charPool.Setup(m_heroItem, m_heroGroup);
 	}
 
@@ -92,7 +92,7 @@ public class XianJianChallengeItemUIController : UIControllerBase
 		m_bgShowImage.sprite = AssetUtility.GetSprite(m_challengeInfoConf.BgImageStr);
 		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_challengeInfoConf.ActorSignId);
 		m_natureImg.sprite = AssetUtility.GetSprite(configDataActorSignInfo.NormalSignIconPath);
-		m_nameText.text = ConfigDataUtils._0024MGb(m_challengeInfoConf.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(m_challengeInfoConf.NameStrKey);
 		m_scroreText.text = ChallengeNodeInfo.NodeScore.ToString();
 		m_bGImage.sprite = AssetUtility.GetSprite(m_challengeInfoConf.BgSignImageStr);
 		m_text.SetTextSafely(m_challengeInfoConf.Info);
@@ -105,9 +105,9 @@ public class XianJianChallengeItemUIController : UIControllerBase
 		m_charPool.Deactive();
 		foreach (int usedCharId in ChallengeNodeInfo.UsedCharIds)
 		{
-			bool  = false;
-			GameObject gameObject = m_charPool.Allocate(out );
-			XianJianChallengeUtils.ShowInternalChar(usedCharId, gameObject);
+			bool p = false;
+			GameObject p2 = m_charPool.Allocate(out p);
+			XianJianChallengeUtils.ShowInternalChar(usedCharId, p2);
 		}
 	}
 

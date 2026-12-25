@@ -80,14 +80,14 @@ public sealed class BuddhaDataSectionNtf : IMessage<BuddhaDataSectionNtf>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public BuddhaDataSectionNtf(BuddhaDataSectionNtf _1)
+	public BuddhaDataSectionNtf(BuddhaDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		UnitInfos_ = _1.UnitInfos_.Clone();
-		HighestInfos_ = _1.HighestInfos_.Clone();
-		IsHighestInfosInit_ = _1.IsHighestInfosInit_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		UnitInfos_ = p1.UnitInfos_.Clone();
+		HighestInfos_ = p1.HighestInfos_.Clone();
+		IsHighestInfosInit_ = p1.IsHighestInfosInit_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class BuddhaDataSectionNtf : IMessage<BuddhaDataSectionNtf>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BuddhaDataSectionNtf);
+		return Equals(p1 as BuddhaDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BuddhaDataSectionNtf _1)
+	public bool Equals(BuddhaDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!UnitInfos_.Equals(_1.UnitInfos_))
+		if (!UnitInfos_.Equals(p1.UnitInfos_))
 		{
 			return false;
 		}
-		if (!HighestInfos_.Equals(_1.HighestInfos_))
+		if (!HighestInfos_.Equals(p1.HighestInfos_))
 		{
 			return false;
 		}
-		if (IsHighestInfosInit != _1.IsHighestInfosInit)
+		if (IsHighestInfosInit != p1.IsHighestInfosInit)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class BuddhaDataSectionNtf : IMessage<BuddhaDataSectionNtf>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		UnitInfos_.WriteTo(_1, _repeated_UnitInfos_codec);
-		HighestInfos_.WriteTo(_1, _repeated_HighestInfos_codec);
+		UnitInfos_.WriteTo(p1, _repeated_UnitInfos_codec);
+		HighestInfos_.WriteTo(p1, _repeated_HighestInfos_codec);
 		if (IsHighestInfosInit)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsHighestInfosInit);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsHighestInfosInit);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,46 +202,46 @@ public sealed class BuddhaDataSectionNtf : IMessage<BuddhaDataSectionNtf>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BuddhaDataSectionNtf _1)
+	public void MergeFrom(BuddhaDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			UnitInfos_.Add(_1.UnitInfos_);
-			HighestInfos_.Add(_1.HighestInfos_);
-			if (_1.IsHighestInfosInit)
+			UnitInfos_.Add(p1.UnitInfos_);
+			HighestInfos_.Add(p1.HighestInfos_);
+			if (p1.IsHighestInfosInit)
 			{
-				IsHighestInfosInit = _1.IsHighestInfosInit;
+				IsHighestInfosInit = p1.IsHighestInfosInit;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				UnitInfos_.AddEntriesFrom(_1, _repeated_UnitInfos_codec);
+				UnitInfos_.AddEntriesFrom(p1, _repeated_UnitInfos_codec);
 				break;
 			case 26u:
-				HighestInfos_.AddEntriesFrom(_1, _repeated_HighestInfos_codec);
+				HighestInfos_.AddEntriesFrom(p1, _repeated_HighestInfos_codec);
 				break;
 			case 32u:
-				IsHighestInfosInit = _1.ReadBool();
+				IsHighestInfosInit = p1.ReadBool();
 				break;
 			}
 		}

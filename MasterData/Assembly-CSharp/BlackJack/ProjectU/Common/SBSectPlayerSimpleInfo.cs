@@ -5,19 +5,19 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectPlayerSimpleInfo : PlayerSimpleInfo
 {
 	[CompilerGenerated]
-	private int _0024IQA;
+	private int _0024BrA;
 
 	public int PlaqueStyleId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024IQA;
+			return _0024BrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IQA = value;
+			_0024BrA = value;
 		}
 	}
 }

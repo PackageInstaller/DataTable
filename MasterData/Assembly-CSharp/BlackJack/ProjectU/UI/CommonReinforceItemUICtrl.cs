@@ -22,9 +22,9 @@ public class CommonReinforceItemUICtrl : UIControllerBase
 		m_clickBtn.onClick.AddListener(OnClick);
 	}
 
-	public void InitInfo(PlayerTeamBattleFormationInfo.ReInforceItem _1)
+	public void InitInfo(PlayerTeamBattleFormationInfo.ReInforceItem p1)
 	{
-		m_reinforceItem = _1;
+		m_reinforceItem = p1;
 		if (m_reinforceItem != null)
 		{
 			m_icon.sprite = AssetUtility.GetSprite(UIUtility.GetPlayerSmallHeadIconImageName(m_reinforceItem.m_charId, m_reinforceItem.m_skinId));

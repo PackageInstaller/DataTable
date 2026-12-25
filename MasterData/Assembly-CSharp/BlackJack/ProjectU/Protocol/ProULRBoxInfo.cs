@@ -78,13 +78,13 @@ public sealed class ProULRBoxInfo : IMessage<ProULRBoxInfo>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public ProULRBoxInfo(ProULRBoxInfo _1)
+	public ProULRBoxInfo(ProULRBoxInfo p1)
 		: this()
 	{
-		BoxId_ = _1.BoxId_;
-		UnlockDate_ = _1.UnlockDate_;
-		ULRVersion_ = _1.ULRVersion_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BoxId_ = p1.BoxId_;
+		UnlockDate_ = p1.UnlockDate_;
+		ULRVersion_ = p1.ULRVersion_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProULRBoxInfo : IMessage<ProULRBoxInfo>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProULRBoxInfo);
+		return Equals(p1 as ProULRBoxInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProULRBoxInfo _1)
+	public bool Equals(ProULRBoxInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (BoxId != _1.BoxId)
+		if (BoxId != p1.BoxId)
 		{
 			return false;
 		}
-		if (UnlockDate != _1.UnlockDate)
+		if (UnlockDate != p1.UnlockDate)
 		{
 			return false;
 		}
-		if (ULRVersion != _1.ULRVersion)
+		if (ULRVersion != p1.ULRVersion)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProULRBoxInfo : IMessage<ProULRBoxInfo>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BoxId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(BoxId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(BoxId);
 		}
 		if (UnlockDate != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(UnlockDate);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(UnlockDate);
 		}
 		if (ULRVersion)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(ULRVersion);
+			p1.WriteRawTag(24);
+			p1.WriteBool(ULRVersion);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProULRBoxInfo : IMessage<ProULRBoxInfo>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProULRBoxInfo _1)
+	public void MergeFrom(ProULRBoxInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.BoxId != 0)
+			if (p1.BoxId != 0)
 			{
-				BoxId = _1.BoxId;
+				BoxId = p1.BoxId;
 			}
-			if (_1.UnlockDate != 0L)
+			if (p1.UnlockDate != 0L)
 			{
-				UnlockDate = _1.UnlockDate;
+				UnlockDate = p1.UnlockDate;
 			}
-			if (_1.ULRVersion)
+			if (p1.ULRVersion)
 			{
-				ULRVersion = _1.ULRVersion;
+				ULRVersion = p1.ULRVersion;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				BoxId = _1.ReadInt32();
+				BoxId = p1.ReadInt32();
 				break;
 			case 16u:
-				UnlockDate = _1.ReadInt64();
+				UnlockDate = p1.ReadInt64();
 				break;
 			case 24u:
-				ULRVersion = _1.ReadBool();
+				ULRVersion = p1.ReadBool();
 				break;
 			}
 		}

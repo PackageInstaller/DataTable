@@ -78,13 +78,13 @@ public sealed class ProChatContentVoiceFile : IMessage<ProChatContentVoiceFile>,
 	}
 
 	[DebuggerNonUserCode]
-	public ProChatContentVoiceFile(ProChatContentVoiceFile _1)
+	public ProChatContentVoiceFile(ProChatContentVoiceFile p1)
 		: this()
 	{
-		Text_ = _1.Text_;
-		FileUrl_ = _1.FileUrl_;
-		Duration_ = _1.Duration_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Text_ = p1.Text_;
+		FileUrl_ = p1.FileUrl_;
+		Duration_ = p1.Duration_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProChatContentVoiceFile : IMessage<ProChatContentVoiceFile>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProChatContentVoiceFile);
+		return Equals(p1 as ProChatContentVoiceFile);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProChatContentVoiceFile _1)
+	public bool Equals(ProChatContentVoiceFile p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Text != _1.Text)
+		if (Text != p1.Text)
 		{
 			return false;
 		}
-		if (FileUrl != _1.FileUrl)
+		if (FileUrl != p1.FileUrl)
 		{
 			return false;
 		}
-		if (Duration != _1.Duration)
+		if (Duration != p1.Duration)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProChatContentVoiceFile : IMessage<ProChatContentVoiceFile>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Text.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(Text);
+			p1.WriteRawTag(10);
+			p1.WriteString(Text);
 		}
 		if (FileUrl.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(FileUrl);
+			p1.WriteRawTag(18);
+			p1.WriteString(FileUrl);
 		}
 		if (Duration != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Duration);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Duration);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProChatContentVoiceFile : IMessage<ProChatContentVoiceFile>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProChatContentVoiceFile _1)
+	public void MergeFrom(ProChatContentVoiceFile p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Text.Length != 0)
+			if (p1.Text.Length != 0)
 			{
-				Text = _1.Text;
+				Text = p1.Text;
 			}
-			if (_1.FileUrl.Length != 0)
+			if (p1.FileUrl.Length != 0)
 			{
-				FileUrl = _1.FileUrl;
+				FileUrl = p1.FileUrl;
 			}
-			if (_1.Duration != 0)
+			if (p1.Duration != 0)
 			{
-				Duration = _1.Duration;
+				Duration = p1.Duration;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				Text = _1.ReadString();
+				Text = p1.ReadString();
 				break;
 			case 18u:
-				FileUrl = _1.ReadString();
+				FileUrl = p1.ReadString();
 				break;
 			case 24u:
-				Duration = _1.ReadInt32();
+				Duration = p1.ReadInt32();
 				break;
 			}
 		}

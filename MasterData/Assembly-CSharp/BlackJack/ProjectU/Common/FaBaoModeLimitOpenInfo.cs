@@ -7,19 +7,19 @@ namespace BlackJack.ProjectU.Common;
 public class FaBaoModeLimitOpenInfo
 {
 	[CompilerGenerated]
-	private int _0024ZEA;
+	private int _0024RfA;
 
 	[CompilerGenerated]
-	private DateTime _0024afA;
+	private DateTime _0024sfA;
 
 	[CompilerGenerated]
-	private DateTime _0024AfA;
+	private DateTime _0024SfA;
 
 	[CompilerGenerated]
-	private ConfigDataFaBaoLimitModeInfo _0024bfA;
+	private ConfigDataFaBaoLimitModeInfo _0024tfA;
 
 	[CompilerGenerated]
-	private int _0024BfA;
+	private int _0024TfA;
 
 	public FaBaoActivityModeType ModeType => LimitModeConf.ActivityMode;
 
@@ -28,12 +28,12 @@ public class FaBaoModeLimitOpenInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZEA;
+			return _0024RfA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024ZEA = value;
+			_0024RfA = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public class FaBaoModeLimitOpenInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024afA;
+			return _0024sfA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024afA = value;
+			_0024sfA = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public class FaBaoModeLimitOpenInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AfA;
+			return _0024SfA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024AfA = value;
+			_0024SfA = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class FaBaoModeLimitOpenInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bfA;
+			return _0024tfA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024bfA = value;
+			_0024tfA = value;
 		}
 	}
 
@@ -84,29 +84,29 @@ public class FaBaoModeLimitOpenInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BfA;
+			return _0024TfA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024BfA = value;
+			_0024TfA = value;
 		}
 	}
 
-	public FaBaoModeLimitOpenInfo(int _1, DateTime _1, DateTime _1, int _1)
+	public FaBaoModeLimitOpenInfo(int p1, DateTime p2, DateTime p3, int p4)
 	{
-		LimitModeId = _1;
-		StartDate = _1;
-		EndDate = _1;
-		SourceFrom = _1;
+		LimitModeId = p1;
+		StartDate = p2;
+		EndDate = p3;
+		SourceFrom = p4;
 		LimitModeConf = ConfigDataLoader.Instance.GetConfigDataFaBaoLimitModeInfo(LimitModeId);
 	}
 
-	public bool _0024cHb(DateTime _1)
+	public bool _0024iib(DateTime p1)
 	{
-		if (_1 >= StartDate)
+		if (p1 >= StartDate)
 		{
-			return _1 <= EndDate;
+			return p1 <= EndDate;
 		}
 		return false;
 	}

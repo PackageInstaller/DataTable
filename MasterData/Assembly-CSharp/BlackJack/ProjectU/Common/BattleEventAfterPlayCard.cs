@@ -10,12 +10,12 @@ public class BattleEventAfterPlayCard : BattleEvent
 
 	public int Cost => (int)m_params[3];
 
-	public BattleEventAfterPlayCard(ControllerId _1, BattleSouShenCard _1, int _1, int _1)
+	public BattleEventAfterPlayCard(ControllerId p1, BattleSouShenCard p2, int p3, int p4)
 	{
 		m_type = BattleEventType.BattleEventType_SouShen_AfterPlayCard;
-		m_params[0] = _1;
-		m_params[1] = _1;
-		m_params[2] = _1;
-		m_params[3] = _1;
+		m_params[0] = p1;
+		m_params[1] = p2;
+		m_params[2] = p3;
+		m_params[3] = p4;
 	}
 }

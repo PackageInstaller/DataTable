@@ -6,9 +6,9 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class ExchangeStoreDataSectionBase : DataSection
 {
-	private readonly List<ExchangeStore> _0024mtb = new List<ExchangeStore>();
+	private readonly List<ExchangeStore> _0024ITb = new List<ExchangeStore>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_ExchangeStore;
 	}
@@ -16,75 +16,75 @@ public abstract class ExchangeStoreDataSectionBase : DataSection
 	public override void ClearInitedData()
 	{
 		base.ClearInitedData();
-		_0024mtb.Clear();
+		_0024ITb.Clear();
 	}
 
-	protected IEnumerable<ExchangeStore> _0024ZUc()
+	protected IEnumerable<ExchangeStore> _0024UVc()
 	{
-		return _0024mtb;
+		return _0024ITb;
 	}
 
-	protected void _0024avc(ExchangeStore _1)
+	protected void _0024vVc(ExchangeStore p1)
 	{
-		if (!_0024mtb.Contains(_1))
+		if (!_0024ITb.Contains(p1))
 		{
-			_0024mtb.Add(_1);
+			_0024ITb.Add(p1);
 		}
 	}
 
-	public IEnumerable<ExchangeStore> _0024Avc()
+	public IEnumerable<ExchangeStore> _0024VVc()
 	{
-		return _0024mtb;
+		return _0024ITb;
 	}
 
-	public ExchangeStore _0024bvc(int _1)
+	public ExchangeStore _0024wVc(int p1)
 	{
-		return _0024mtb.Find((ExchangeStore exchangeStore) => exchangeStore._0024Uhb() == _1);
+		return _0024ITb.Find((ExchangeStore exchangeStore) => exchangeStore._0024Aib() == p1);
 	}
 
-	public void _0024Bvc(int _1)
+	public void _0024WVc(int p1)
 	{
-		_0024mtb.Remove((ExchangeStore exchangeStore) => exchangeStore._0024Uhb() == _1);
-		_0024uGd();
+		_0024ITb.Remove((ExchangeStore exchangeStore) => exchangeStore._0024Aib() == p1);
+		_0024wHd();
 	}
 
-	public void _0024cvc(int _1)
+	public void _0024xVc(int p1)
 	{
-		if (_0024bvc(_1) == null)
+		if (_0024wVc(p1) == null)
 		{
-			ExchangeStore exchangeStore = _0024dvc(_1);
-			_0024avc(exchangeStore);
-			_0024uGd();
+			ExchangeStore p2 = _0024yVc(p1);
+			_0024vVc(p2);
+			_0024wHd();
 		}
 	}
 
-	public void _0024Cvc(int _1, int _1, int _1)
+	public void _0024XVc(int p1, int p2, int p3)
 	{
-		ExchangeStore exchangeStore = _0024bvc(_1);
+		ExchangeStore exchangeStore = _0024wVc(p1);
 		if (exchangeStore != null)
 		{
-			ExchangeStoreItem exchangeStoreItem = exchangeStore._0024Vhb(_1);
+			ExchangeStoreItem exchangeStoreItem = exchangeStore._0024Bib(p2);
 			if (exchangeStoreItem != null)
 			{
-				exchangeStoreItem._0024Mhb(_1);
-				_0024uGd();
+				exchangeStoreItem._0024SHb(p3);
+				_0024wHd();
 			}
 		}
 	}
 
-	protected static ExchangeStore _0024dvc(int _1)
+	protected static ExchangeStore _0024yVc(int p1)
 	{
-		ExchangeStore exchangeStore = new ExchangeStore(_1);
-		foreach (ConfigDataExchangeStoreItemInfo configDataStoreItemInfo in ConfigDataExchangeStoreHelper.GetConfigDataStoreItemInfos(_1))
+		ExchangeStore exchangeStore = new ExchangeStore(p1);
+		foreach (ConfigDataExchangeStoreItemInfo configDataStoreItemInfo in ConfigDataExchangeStoreHelper.GetConfigDataStoreItemInfos(p1))
 		{
-			ExchangeStoreItem exchangeStoreItem = _0024Dvc(configDataStoreItemInfo.ID);
-			exchangeStore._0024uhb(exchangeStoreItem);
+			ExchangeStoreItem p2 = _0024YVc(configDataStoreItemInfo.ID);
+			exchangeStore._0024aib(p2);
 		}
 		return exchangeStore;
 	}
 
-	private static ExchangeStoreItem _0024Dvc(int _1)
+	private static ExchangeStoreItem _0024YVc(int p1)
 	{
-		return new ExchangeStoreItem(_1, 0);
+		return new ExchangeStoreItem(p1, 0);
 	}
 }

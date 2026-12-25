@@ -50,65 +50,65 @@ public class XYSCharacterSelectUIController : UIControllerBase
 
 	public UIProcess CreateShowUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateCloseUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateScrollView(List<XYSHeroInfo> _1, string _1, List<XYSHeroInfo> _1 = null)
+	public void UpdateScrollView(List<XYSHeroInfo> p1, string p2, List<XYSHeroInfo> p3 = null)
 	{
 		foreach (XYSHeroItemUIController heroItemUIController in m_heroItemUIControllers)
 		{
-			heroItemUIController.SetSelect(_1: false);
-			heroItemUIController.SetActiveSafely(_1: false);
+			heroItemUIController.SetSelect(p1: false);
+			heroItemUIController.SetActiveSafely(p2: false);
 		}
-		for (int i = 0; i < _1.Count && i < m_heroItemUIControllers.Count; i++)
+		for (int i = 0; i < p1.Count && i < m_heroItemUIControllers.Count; i++)
 		{
-			m_heroItemUIControllers.get_Item(i).SetActiveSafely(_1: true);
-			m_heroItemUIControllers.get_Item(i).m_watchButton.SetActiveSafely(_1: true);
-			m_heroItemUIControllers.get_Item(i).InitByHeroInfo(_1.get_Item(i));
+			m_heroItemUIControllers.get_Item(i).SetActiveSafely(p2: true);
+			m_heroItemUIControllers.get_Item(i).m_watchButton.SetActiveSafely(p2: true);
+			m_heroItemUIControllers.get_Item(i).InitByHeroInfo(p1.get_Item(i));
 			m_heroItemUIControllers.get_Item(i).EventOnHeroItemClick += EventOnHeroItemClick;
 			m_heroItemUIControllers.get_Item(i).EventOnHeroItemDetailBtnClick += EventOnHeroItemDetailBtnClick;
-			if (_1 == null)
+			if (p3 == null)
 			{
 				continue;
 			}
-			foreach (XYSHeroInfo item in _1)
+			foreach (XYSHeroInfo item in p3)
 			{
 				if (item.CharId == m_heroItemUIControllers.get_Item(i).m_heroItemInfo.CharId)
 				{
-					m_heroItemUIControllers.get_Item(i).SetSelect(_1: true);
+					m_heroItemUIControllers.get_Item(i).SetSelect(p1: true);
 					break;
 				}
 			}
 		}
-		m_sortBtnText.text = _1;
+		m_sortBtnText.text = p2;
 	}
 
-	public void SetTeamSelectNum(int _1, int _1)
+	public void SetTeamSelectNum(int p1, int p2)
 	{
-		if (_1 != _1)
+		if (p1 != p2)
 		{
-			m_valueText.text = $"<color=#FF0000>{_1.ToString()}</color>/3";
+			m_valueText.text = $"<color=#FF0000>{p1.ToString()}</color>/3";
 		}
 		else
 		{
-			m_valueText.text = $"{_1.ToString()}/3";
+			m_valueText.text = $"{p1.ToString()}/3";
 		}
 	}
 
 	private void InitUIItem()
 	{
 		GameObject gameObject = UnityEngine.Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/LinkagePrefab/XuanYuanSword_ABS/XuanYuanSwordHeroItemUIPrefab.prefab"), m_content.transform);
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		XYSHeroItemUIController xYSHeroItemUIController = GameObjectUtility.AddControllerToGameObject<XYSHeroItemUIController>(gameObject);
 		m_heroItemUIControllers.Add(xYSHeroItemUIController);
-		xYSHeroItemUIController.SetActiveSafely(_1: false);
+		xYSHeroItemUIController.SetActiveSafely(p2: false);
 		int actorPool = ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(XuanYuanSwordTowerClimbData.Instance.TowerId).ActorPool;
 		int count = ConfigDataLoader.Instance.GetConfigDataStaticActorPoolInfo(actorPool).FilterParams.Count;
 		for (int i = 0; i < count - 1; i++)

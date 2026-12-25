@@ -23,7 +23,7 @@ public class TimelineCollection : MonoBehaviour
 			parent = null;
 		}
 
-		public void ForceLOD(int _1)
+		public void ForceLOD(int p1)
 		{
 		}
 	}
@@ -44,44 +44,61 @@ public class TimelineCollection : MonoBehaviour
 
 	private ActorInfo m_targetActorInfo;
 
-	public void SetOrigin(SceneActorBase _1)
+	public void SetOrigin(SceneActorBase p1)
 	{
-		m_originActorInfo = CreateActorInfo(_1, m_origin);
+		m_originActorInfo = CreateActorInfo(p1, m_origin);
 	}
 
-	public void SetTarget(SceneActorBase _1)
+	public void SetTarget(SceneActorBase p1)
 	{
-		m_targetActorInfo = CreateActorInfo(_1, m_target);
+		m_targetActorInfo = CreateActorInfo(p1, m_target);
 	}
 
-	public void ForceLOD(int _1)
+	public void ForceLOD(int p1)
 	{
 		if (m_originActorInfo.isUsing)
 		{
-			m_originActorInfo.ForceLOD(_1);
+			m_originActorInfo.ForceLOD(p1);
 		}
 		if (m_targetActorInfo.isUsing)
 		{
-			m_targetActorInfo.ForceLOD(_1);
+			m_targetActorInfo.ForceLOD(p1);
 		}
 	}
 
-	private ActorInfo CreateActorInfo(SceneActorBase _1, GameObject _1)
+	private ActorInfo CreateActorInfo(SceneActorBase p1, GameObject p2)
 	{
 		ActorInfo result = default;
-		if (_1 != null && _1 != null)
+		if (p1 != null && p2 != null)
 		{
 			result.isUsing = true;
-			result.actor = _1;
-			result.pos = _1.transform.position;
-			result.eular = _1.transform.eulerAngles;
-			result.parent = _1.transform.parent;
-			_1.transform.SetParent(_1.transform);
-			_1.transform.localPosition = Vector3.zero;
-			_1.transform.localEulerAngles = Vector3.zero;
-			_1.ShowOrHideActorEffect(_1: false);
+			result.actor = p1;
+			result.pos = p1.transform.position;
+			result.eular = p1.transform.eulerAngles;
+			result.parent = p1.transform.parent;
+			p1.transform.SetParent(p2.transform);
+			p1.transform.localPosition = Vector3.zero;
+			p1.transform.localEulerAngles = Vector3.zero;
+			p1.ShowOrHideActorEffect(p1: false);
 		}
 		return result;
+	}
+
+	internal bool ContainsActor(int p1)
+	{
+		if (p1 != 0)
+		{
+			if (!(m_originActorInfo.actor != null) || m_originActorInfo.actor.ActorId != p1)
+			{
+				if (m_targetActorInfo.actor != null)
+				{
+					return m_targetActorInfo.actor.ActorId == p1;
+				}
+				return false;
+			}
+			return true;
+		}
+		return false;
 	}
 
 	public void ResetAllActor()
@@ -100,17 +117,18 @@ public class TimelineCollection : MonoBehaviour
 			ResetActor(m_originActorInfo);
 			ResetActor(m_targetActorInfo);
 		}
+		m_originActorInfo.Clear();
+		m_targetActorInfo.Clear();
 	}
 
-	private void ResetActor(ActorInfo _1)
+	private void ResetActor(ActorInfo p1)
 	{
-		if (_1.isUsing)
+		if (p1.isUsing)
 		{
-			_1.actor.transform.position = _1.pos;
-			_1.actor.transform.eulerAngles = _1.eular;
-			_1.actor.transform.SetParent(_1.parent);
-			_1.actor.ShowOrHideActorEffect(_1: true);
-			_1.Clear();
+			p1.actor.transform.position = p1.pos;
+			p1.actor.transform.eulerAngles = p1.eular;
+			p1.actor.transform.SetParent(p1.parent);
+			p1.actor.ShowOrHideActorEffect(p1: true);
 		}
 	}
 }

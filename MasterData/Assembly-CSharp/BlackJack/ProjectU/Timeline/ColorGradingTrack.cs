@@ -10,10 +10,10 @@ namespace BlackJack.ProjectU.Timeline;
 [TrackBindingType(typeof(PostProcessVolume))]
 public class ColorGradingTrack : TrackAsset
 {
-	public override Playable CreateTrackMixer(PlayableGraph _1, GameObject _1, int _1)
+	public override Playable CreateTrackMixer(PlayableGraph p1, GameObject p2, int p3)
 	{
 		Debug.Log("[ColorGradingTrack] CreateTrackMixer");
-		PostProcessVolume postProcessVolume = _1.GetComponent<PlayableDirector>().GetGenericBinding(this) as PostProcessVolume;
+		PostProcessVolume postProcessVolume = p2.GetComponent<PlayableDirector>().GetGenericBinding(this) as PostProcessVolume;
 		foreach (TimelineClip clip in GetClips())
 		{
 			ColorGradingClip colorGradingClip = clip.asset as ColorGradingClip;
@@ -22,6 +22,6 @@ public class ColorGradingTrack : TrackAsset
 				colorGradingClip.volume = postProcessVolume;
 			}
 		}
-		return Playable.Create(_1, _1);
+		return Playable.Create(p1, p3);
 	}
 }

@@ -38,12 +38,12 @@ public static class SouShenUIUtility
 
 	public static event Action EventOnProcessBlock;
 
-	public static void AddEventProcessBlock(string _1)
+	public static void AddEventProcessBlock(string p1)
 	{
-		if (!EventProcessBlockSet.Contains(_1))
+		if (!EventProcessBlockSet.Contains(p1))
 		{
-			EventProcessBlockSet.Add(_1);
-			Debug.Log("SouShenUIUtility.AddEventProcessBlock: " + _1);
+			EventProcessBlockSet.Add(p1);
+			Debug.Log("SouShenUIUtility.AddEventProcessBlock: " + p1);
 			if (EventProcessBlockSet.Count == 1 && EventOnProcessBlock != null)
 			{
 				Debug.Log("SouShenUIUtility EventOnProcessBlock.Invoke");
@@ -52,12 +52,12 @@ public static class SouShenUIUtility
 		}
 	}
 
-	public static void RemoveEventProcessBlock(string _1)
+	public static void RemoveEventProcessBlock(string p1)
 	{
-		if (EventProcessBlockSet.Contains(_1))
+		if (EventProcessBlockSet.Contains(p1))
 		{
-			EventProcessBlockSet.Remove(_1);
-			Debug.Log("SouShenUIUtility.RemoveEventProcessBlock: " + _1);
+			EventProcessBlockSet.Remove(p1);
+			Debug.Log("SouShenUIUtility.RemoveEventProcessBlock: " + p1);
 			if (EventProcessBlockSet.Count == 0 && EventOnProcessBlockClear != null)
 			{
 				Debug.Log("SouShenUIUtility EventOnProcessBlockClear.Invoke");
@@ -76,17 +76,17 @@ public static class SouShenUIUtility
 		EventProcessBlockSet.Clear();
 	}
 
-	public static bool IsSouShenActivityOpen(bool _1 = false)
+	public static bool IsSouShenActivityOpen(bool p1 = false)
 	{
 		bool result = true;
-		if (!IsSouShenOpen(_1))
+		if (!IsSouShenOpen(p1))
 		{
 			result = false;
 		}
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_ManHuang);
-		if (activityInfo == null || activityInfo._0024uIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (activityInfo == null || activityInfo._0024jke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			}
@@ -95,18 +95,18 @@ public static class SouShenUIUtility
 		return result;
 	}
 
-	public static bool IsSouShenOpen(bool _1 = false)
+	public static bool IsSouShenOpen(bool p1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_SouShen, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_SouShen, out var _))
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_SouShen);
 			}
 			result = false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SouShen, _1: false))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SouShen, p2: false))
 		{
 			result = false;
 		}
@@ -120,7 +120,7 @@ public static class SouShenUIUtility
 		TravelMissionUITask.UpdateRedPoint();
 	}
 
-	public static void EnterLastSouMap(UIIntent _1, Action _1)
+	public static void EnterLastSouMap(UIIntent p1, Action p2)
 	{
 		int areaId = LastEnterOrDefaultAreaId;
 		ConfigDataSouShenExploreAreaInfo configDataSouShenExploreAreaInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreAreaInfo(areaId);
@@ -130,18 +130,18 @@ public static class SouShenUIUtility
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			SouShenMapUITask.StartUITask(_1, areaId, () =>
+			SouShenMapUITask.StartUITask(p1, areaId, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(SouShenMapUITask));
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			});
 		});
 	}
 
-	public static void EnterSouShenMap(UIIntent _1, Action _1)
+	public static void EnterSouShenMap(UIIntent p1, Action p2)
 	{
 		int areaId = LastEnterOrDefaultAreaId;
 		ConfigDataSouShenExploreAreaInfo areaConfig = ConfigDataLoader.Instance.GetConfigDataSouShenExploreAreaInfo(areaId);
@@ -149,18 +149,18 @@ public static class SouShenUIUtility
 		{
 			if (!Singleton<SouShenLocalDataManager>.Instance.InHall)
 			{
-				SouShenMapUITask.StartUITask(_1, areaId, () =>
+				SouShenMapUITask.StartUITask(p1, areaId, () =>
 				{
 					UIUtility.UITaskLoadAllResCompleted(typeof(SouShenMapUITask));
-					if (_1 != null)
+					if (p2 != null)
 					{
-						_1();
+						p2();
 					}
 				});
 			}
 			else
 			{
-				HallUITask.StartMapTask(_1, _1);
+				HallUITask.StartMapTask(p1, p2);
 			}
 		};
 		Action firstEnterAction = () =>
@@ -195,11 +195,11 @@ public static class SouShenUIUtility
 		});
 	}
 
-	public static bool HasAreaAnyEventPass(int _1)
+	public static bool HasAreaAnyEventPass(int p1)
 	{
 		foreach (ConfigDataSouShenExploreEventInfo item in ConfigDataLoader.Instance.GetAllConfigDataSouShenExploreEventInfoEx())
 		{
-			if (item.Area == _1 && CheckEventFinished(item.ID))
+			if (item.Area == p1 && CheckEventFinished(item.ID))
 			{
 				return true;
 			}
@@ -207,46 +207,46 @@ public static class SouShenUIUtility
 		return false;
 	}
 
-	public static bool HasAreaFirstEventPass(int _1)
+	public static bool HasAreaFirstEventPass(int p1)
 	{
-		return CheckEventFinished(ConfigDataLoader.Instance.GetConfigDataSouShenExploreAreaInfo(_1).FirstEventId);
+		return CheckEventFinished(ConfigDataLoader.Instance.GetConfigDataSouShenExploreAreaInfo(p1).FirstEventId);
 	}
 
-	public static float Distance(Vector3 _1, Vector3 _1)
+	public static float Distance(Vector3 p1, Vector3 p2)
 	{
-		_1.y = 0f;
-		_1.y = 0f;
-		return Vector3.Distance(_1, _1);
+		p1.y = 0f;
+		p2.y = 0f;
+		return Vector3.Distance(p1, p2);
 	}
 
-	public static bool CheckEventFinished(int _1)
+	public static bool CheckEventFinished(int p1)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			return GameStaticVar.gamePlayer._0024MEe(_1);
+			return GameStaticVar.gamePlayer._0024vFe(p1);
 		}
 		return true;
 	}
 
-	public static void StartSouShenBattle(int _1, Action _1 = null)
+	public static void StartSouShenBattle(int p1, Action p2 = null)
 	{
-		BattleCardGameHelper.StartSouShenBattleHappening(GameStaticVar.gamePlayer._0024iJd(), _1, null, _1);
+		BattleCardGameHelper.StartSouShenBattleHappening(GameStaticVar.gamePlayer._0024kKd(), p1, null, p2);
 	}
 
-	public static void StartEventBattle(ConfigDataSouShenExploreEventInfo _1, Action _1 = null)
+	public static void StartEventBattle(ConfigDataSouShenExploreEventInfo p1, Action p2 = null)
 	{
-		new SouShenEventStartBattleNetTask(_1.ID).Send((SouShenEventStartBattleNetTask souShenEventStartBattleNetTask) =>
+		new SouShenEventStartBattleNetTask(p1.ID).Send((SouShenEventStartBattleNetTask souShenEventStartBattleNetTask) =>
 		{
 			if (souShenEventStartBattleNetTask.Result == 0)
 			{
-				ConfigDataDialogueInfo configDataDialogueInfo = ((_1.DialogBeforeId > 0) ? ConfigDataLoader.Instance.GetConfigDataDialogueInfo(_1.DialogBeforeId) : null);
-				int num = ((CurrentIsNight() && _1.Param2 > 0) ? _1.Param2 : _1.Param1);
-				BattleCardGameHelper.StartSouShenBattleHappening(GameStaticVar.gamePlayer._0024iJd(), num, configDataDialogueInfo, () =>
+				ConfigDataDialogueInfo p3 = ((p1.DialogBeforeId > 0) ? ConfigDataLoader.Instance.GetConfigDataDialogueInfo(p1.DialogBeforeId) : null);
+				int p4 = ((CurrentIsNight() && p1.Param2 > 0) ? p1.Param2 : p1.Param1);
+				BattleCardGameHelper.StartSouShenBattleHappening(GameStaticVar.gamePlayer._0024kKd(), p4, p3, () =>
 				{
 					CancelBattle();
 					if (CommonUITask.Instance != null)
 					{
-						_1();
+						p2();
 					}
 				});
 			}
@@ -255,7 +255,7 @@ public static class SouShenUIUtility
 				CancelBattle();
 				if (CommonUITask.Instance != null)
 				{
-					_1();
+					p2();
 				}
 			}
 		});
@@ -268,14 +268,14 @@ public static class SouShenUIUtility
 
 	public static bool CurrentIsNight()
 	{
-		return GameStaticVar.gamePlayer._0024Uee()?.DayPeriod.IsNight() ?? false;
+		return GameStaticVar.gamePlayer._0024dFe()?.DayPeriod.IsNight() ?? false;
 	}
 
-	public static bool IsNight(this SouShenDayPeriod _1)
+	public static bool IsNight(this SouShenDayPeriod p1)
 	{
-		if (_1 != SouShenDayPeriod.SouShenDayPeriod_Evening)
+		if (p1 != SouShenDayPeriod.SouShenDayPeriod_Evening)
 		{
-			return _1 == SouShenDayPeriod.SouShenDayPeriod_MidNight;
+			return p1 == SouShenDayPeriod.SouShenDayPeriod_MidNight;
 		}
 		return true;
 	}
@@ -283,17 +283,17 @@ public static class SouShenUIUtility
 	public static Dictionary<int, int> GetOverflowCardDic()
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		foreach (SouShenMonsterCard item in GameStaticVar.gamePlayer._0024rbD())
+		foreach (SouShenMonsterCard item in GameStaticVar.gamePlayer._0024tcD())
 		{
-			int num = item._0024qcD() - ConfigDataSouShenConstInfo.ConstValue.OriginalCardNumMax;
+			int num = item._0024sdD() - ConfigDataSouShenConstInfo.ConstValue.OriginalCardNumMax;
 			if (num > 0)
 			{
 				dictionary.set_Item(item.ID, num);
 			}
 		}
-		foreach (SouShenSpellCard item2 in GameStaticVar.gamePlayer._0024sbD())
+		foreach (SouShenSpellCard item2 in GameStaticVar.gamePlayer._0024ucD())
 		{
-			int num2 = item2._0024qcD() - ConfigDataSouShenConstInfo.ConstValue.OriginalCardNumMax;
+			int num2 = item2._0024sdD() - ConfigDataSouShenConstInfo.ConstValue.OriginalCardNumMax;
 			if (num2 > 0)
 			{
 				dictionary.set_Item(item2.ID, num2);
@@ -302,14 +302,14 @@ public static class SouShenUIUtility
 		return dictionary;
 	}
 
-	public static GameObject InstantiateByPath(string _1, Transform _1)
+	public static GameObject InstantiateByPath(string p1, Transform p2)
 	{
-		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(_1);
+		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(p1);
 		if (gameObject == null)
 		{
 			return null;
 		}
-		GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(gameObject, _1);
+		GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(gameObject, p2);
 		gameObject2.transform.localPosition = Vector3.zero;
 		gameObject2.transform.localRotation = Quaternion.identity;
 		gameObject2.transform.localScale = Vector3.one;
@@ -317,14 +317,14 @@ public static class SouShenUIUtility
 		return gameObject2;
 	}
 
-	public static GameObject InstantiateFromPool(string _1, Transform _1)
+	public static GameObject InstantiateFromPool(string p1, Transform p2)
 	{
-		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(_1);
+		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(p1);
 		if (gameObject == null)
 		{
 			return null;
 		}
-		Transform transform = MonoSingleton<CharacterPrefabPoolManager>.Instance.Spawn(_1, gameObject.transform, _1, CharResType.SouShenCharacter);
+		Transform transform = MonoSingleton<CharacterPrefabPoolManager>.Instance.Spawn(p1, gameObject.transform, p2, CharResType.SouShenCharacter);
 		if (transform == null)
 		{
 			return null;
@@ -336,32 +336,32 @@ public static class SouShenUIUtility
 		return transform.gameObject;
 	}
 
-	public static void DestroyToPool(GameObject _1)
+	public static void DestroyToPool(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			MonoSingleton<CharacterPrefabPoolManager>.Instance.DeSpawn(_1.transform);
+			MonoSingleton<CharacterPrefabPoolManager>.Instance.DeSpawn(p1.transform);
 		}
 	}
 
-	public static bool ResetEventRandomValue(int _1)
+	public static bool ResetEventRandomValue(int p1)
 	{
-		if (Singleton<SouShenLocalDataManager>.Instance.GetRandomValueByEventId(_1, out var _2, out var _3))
+		if (Singleton<SouShenLocalDataManager>.Instance.GetRandomValueByEventId(p1, out var p2, out var p3))
 		{
-			Singleton<SouShenLocalDataManager>.Instance.SaveRandomValueByEventId(_1, _2, _3 + UnityEngine.Random.Range(1, _2));
+			Singleton<SouShenLocalDataManager>.Instance.SaveRandomValueByEventId(p1, p2, p3 + UnityEngine.Random.Range(1, p2));
 			Singleton<SouShenLocalDataManager>.Instance.FlushSave();
 			return true;
 		}
 		return false;
 	}
 
-	public static void ShowSkillDescByInfoTool(int _1, Text _1, Text _1, Text _1, Text _1, GameObject _1, GameObject _1, GameObject _1, GameObject _1)
+	public static void ShowSkillDescByInfoTool(int p1, Text p2, Text p3, Text p4, Text p5, GameObject p6, GameObject p7, GameObject p8, GameObject p9)
 	{
-		_1.SetActiveSafely(_1: false);
-		_1.SetActiveSafely(_1: false);
-		_1.SetActiveSafely(_1: false);
-		_1.SetActiveSafely(_1: false);
-		ConfigDataSouShenSpellCardInfo configDataSouShenSpellCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenSpellCardInfo(_1);
+		p6.SetActiveSafely(p2: false);
+		p7.SetActiveSafely(p2: false);
+		p8.SetActiveSafely(p2: false);
+		p9.SetActiveSafely(p2: false);
+		ConfigDataSouShenSpellCardInfo configDataSouShenSpellCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenSpellCardInfo(p1);
 		if (configDataSouShenSpellCardInfo == null)
 		{
 			return;
@@ -377,61 +377,61 @@ public static class SouShenUIUtility
 		}
 		if (num != 0)
 		{
-			SkillTypeEnum skillTypeEnum = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(num) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
-			SkillUIInfo skillUIInfo = new SkillUIInfo(num, skillTypeEnum);
-			if (_1 != null)
+			SkillTypeEnum p10 = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(num) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
+			SkillUIInfo skillUIInfo = new SkillUIInfo(num, p10);
+			if (p2 != null)
 			{
-				_1.SetActiveSafely(_1: true);
-				_1.text = skillUIInfo.m_cdValue;
+				p6.SetActiveSafely(p2: true);
+				p2.text = skillUIInfo.m_cdValue;
 			}
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1.SetActiveSafely(_1: true);
-				_1.text = skillUIInfo.m_typeValue;
+				p7.SetActiveSafely(p2: true);
+				p3.text = skillUIInfo.m_typeValue;
 			}
-			if (_1 != null)
+			if (p4 != null)
 			{
-				_1.SetActiveSafely(_1: true);
-				_1.text = skillUIInfo.m_rangeValue;
+				p8.SetActiveSafely(p2: true);
+				p4.text = skillUIInfo.m_rangeValue;
 			}
-			if (_1 != null)
+			if (p5 != null)
 			{
-				_1.SetActiveSafely(_1: true);
-				_1.text = skillUIInfo.m_selectRangleValue;
+				p9.SetActiveSafely(p2: true);
+				p5.text = skillUIInfo.m_selectRangleValue;
 			}
 		}
 		else
 		{
 			ConfigDataSouShenTagDesc configDataSouShenTagDesc = ConfigDataLoader.Instance.GetConfigDataSouShenTagDesc((int)configDataSouShenSpellCardInfo.InitTag);
-			_1.SetActiveSafely(_1: true);
-			if (_1 != null)
+			p7.SetActiveSafely(p2: true);
+			if (p3 != null)
 			{
-				_1.text = ((configDataSouShenTagDesc != null) ? configDataSouShenTagDesc.Desc : "-");
+				p3.text = ((configDataSouShenTagDesc != null) ? configDataSouShenTagDesc.Desc : "-");
 			}
-			_1.SetActiveSafely(_1: true);
-			if (_1 != null)
+			p8.SetActiveSafely(p2: true);
+			if (p4 != null)
 			{
-				_1.text = (string.IsNullOrEmpty(configDataSouShenSpellCardInfo.RangeDesc) ? "-" : configDataSouShenSpellCardInfo.RangeDesc);
+				p4.text = (string.IsNullOrEmpty(configDataSouShenSpellCardInfo.RangeDesc) ? "-" : configDataSouShenSpellCardInfo.RangeDesc);
 			}
 		}
 	}
 
-	public static void ShowRefinerSkillDescByInfoTool(ControllerId _1, Text _1, Text _1, Text _1, Text _1, GameObject _1, GameObject _1, GameObject _1, GameObject _1)
+	public static void ShowRefinerSkillDescByInfoTool(ControllerId p1, Text p2, Text p3, Text p4, Text p5, GameObject p6, GameObject p7, GameObject p8, GameObject p9)
 	{
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = BattleStaticVar.mainBattle._0024eUC(_1)._0024yhA();
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = BattleStaticVar.mainBattle._0024EVC(p1)._0024MHA();
 		if (configDataSouShenMonsterRefinerInfo != null)
 		{
-			ShowRefinerSkillDescByInfoTool(configDataSouShenMonsterRefinerInfo.ID, _1, _1, _1, _1, _1, _1, _1, _1);
+			ShowRefinerSkillDescByInfoTool(configDataSouShenMonsterRefinerInfo.ID, p2, p3, p4, p5, p6, p7, p8, p9);
 		}
 	}
 
-	public static void ShowRefinerSkillDescByInfoTool(int _1, Text _1, Text _1, Text _1, Text _1, GameObject _1, GameObject _1, GameObject _1, GameObject _1)
+	public static void ShowRefinerSkillDescByInfoTool(int p1, Text p2, Text p3, Text p4, Text p5, GameObject p6, GameObject p7, GameObject p8, GameObject p9)
 	{
-		_1.SetActiveSafely(_1: false);
-		_1.SetActiveSafely(_1: false);
-		_1.SetActiveSafely(_1: false);
-		_1.SetActiveSafely(_1: false);
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1);
+		p6.SetActiveSafely(p2: false);
+		p7.SetActiveSafely(p2: false);
+		p8.SetActiveSafely(p2: false);
+		p9.SetActiveSafely(p2: false);
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(p1);
 		if (configDataSouShenMonsterRefinerInfo == null)
 		{
 			return;
@@ -447,41 +447,41 @@ public static class SouShenUIUtility
 		}
 		if (num != 0)
 		{
-			SkillTypeEnum skillTypeEnum = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(num) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
-			SkillUIInfo skillUIInfo = new SkillUIInfo(num, skillTypeEnum);
-			if (_1 != null)
+			SkillTypeEnum p10 = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(num) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
+			SkillUIInfo skillUIInfo = new SkillUIInfo(num, p10);
+			if (p2 != null)
 			{
-				_1.SetActiveSafely(_1: true);
+				p6.SetActiveSafely(p2: true);
 				int spellCoolDown = configDataSouShenMonsterRefinerInfo.SpellCoolDown;
-				_1.text = ((spellCoolDown != 0) ? $"{spellCoolDown.ToString()}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}" : "-");
+				p2.text = ((spellCoolDown != 0) ? $"{spellCoolDown.ToString()}{ConfigDataUtils._0024thb(StringTableId.StringTableId_TurnTip)}" : "-");
 			}
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1.SetActiveSafely(_1: true);
-				_1.text = skillUIInfo.m_typeValue;
+				p7.SetActiveSafely(p2: true);
+				p3.text = skillUIInfo.m_typeValue;
 			}
-			if (_1 != null)
+			if (p4 != null)
 			{
-				_1.SetActiveSafely(_1: true);
-				_1.text = skillUIInfo.m_rangeValue;
+				p8.SetActiveSafely(p2: true);
+				p4.text = skillUIInfo.m_rangeValue;
 			}
-			if (_1 != null)
+			if (p5 != null)
 			{
-				_1.SetActiveSafely(_1: true);
-				_1.text = skillUIInfo.m_selectRangleValue;
+				p9.SetActiveSafely(p2: true);
+				p5.text = skillUIInfo.m_selectRangleValue;
 			}
 		}
 		else if (configDataSouShenMonsterRefinerInfo.SpellEffects.Count != 0)
 		{
-			_1.SetActiveSafely(_1: true);
+			p6.SetActiveSafely(p2: true);
 			int spellCoolDown2 = configDataSouShenMonsterRefinerInfo.SpellCoolDown;
-			_1.text = ((spellCoolDown2 != 0) ? $"{spellCoolDown2.ToString()}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}" : "-");
+			p2.text = ((spellCoolDown2 != 0) ? $"{spellCoolDown2.ToString()}{ConfigDataUtils._0024thb(StringTableId.StringTableId_TurnTip)}" : "-");
 		}
 	}
 
-	public static bool IsCastSkillSpellCard(int _1)
+	public static bool IsCastSkillSpellCard(int p1)
 	{
-		ConfigDataSouShenSpellCardInfo configDataSouShenSpellCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenSpellCardInfo(_1);
+		ConfigDataSouShenSpellCardInfo configDataSouShenSpellCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenSpellCardInfo(p1);
 		if (configDataSouShenSpellCardInfo == null)
 		{
 			return false;
@@ -496,9 +496,9 @@ public static class SouShenUIUtility
 		return false;
 	}
 
-	public static bool IsRefinerHasSpellEffect(int _1)
+	public static bool IsRefinerHasSpellEffect(int p1)
 	{
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1);
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(p1);
 		if (configDataSouShenMonsterRefinerInfo == null)
 		{
 			return false;
@@ -510,34 +510,34 @@ public static class SouShenUIUtility
 		return true;
 	}
 
-	public static StaticActor GetCharacterCardStaticActor(int _1, int _1)
+	public static StaticActor GetCharacterCardStaticActor(int p1, int p2)
 	{
-		if (GameStaticVar.gamePlayer._0024LbD(_1, _1) is StaticActor result)
+		if (GameStaticVar.gamePlayer._0024NcD(p2, p1) is StaticActor result)
 		{
 			return result;
 		}
-		ConfigDataSouShenCharacterCardInfo configDataSouShenCharacterCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCharacterCardInfo(_1);
+		ConfigDataSouShenCharacterCardInfo configDataSouShenCharacterCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCharacterCardInfo(p1);
 		if (configDataSouShenCharacterCardInfo == null)
 		{
 			return null;
 		}
-		int num = 0;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(configDataSouShenCharacterCardInfo.CharacterId);
+		int p3 = 0;
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(configDataSouShenCharacterCardInfo.CharacterId);
 		if (staticActor != null)
 		{
-			num = staticActor._0024NIC();
+			p3 = staticActor._0024JJC();
 		}
-		return SouShenCharacterHelper._0024YjB(configDataSouShenCharacterCardInfo.CharacterId, num, SouShenCardGroupEditUtil.GetCardCost(_1, ENSouShenCardGroupCardType.Character) * 100) as StaticActor;
+		return SouShenCharacterHelper._0024hkB(configDataSouShenCharacterCardInfo.CharacterId, p3, SouShenCardGroupEditUtil.GetCardCost(p1, ENSouShenCardGroupCardType.Character) * 100) as StaticActor;
 	}
 
-	public static bool IsCrossWeek(DateTime _1, DateTime _1)
+	public static bool IsCrossWeek(DateTime p1, DateTime p2)
 	{
-		return UnnaturalTimeCalculator._0024WMb(_1, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardDay, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardHour) != UnnaturalTimeCalculator._0024WMb(_1, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardDay, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardHour);
+		return UnnaturalTimeCalculator._0024CNb(p1, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardDay, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardHour) != UnnaturalTimeCalculator._0024CNb(p2, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardDay, ConfigDataSouShenPVPConstInfo.ConstValue.WeekRewardHour);
 	}
 
-	public static ENSouShenCardGroupCardType GetENCardType(SouShenCardType _1)
+	public static ENSouShenCardGroupCardType GetENCardType(SouShenCardType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			SouShenCardType.SouShenCardType_Spell => ENSouShenCardGroupCardType.Spell, 
 			SouShenCardType.SouShenCardType_Monster => ENSouShenCardGroupCardType.Monster, 

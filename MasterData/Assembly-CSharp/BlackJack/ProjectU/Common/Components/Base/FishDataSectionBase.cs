@@ -8,7 +8,7 @@ public abstract class FishDataSectionBase : DataSection
 
 	public Dictionary<int, int> m_fishId2CatchCount = new Dictionary<int, int>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_Fish;
 	}

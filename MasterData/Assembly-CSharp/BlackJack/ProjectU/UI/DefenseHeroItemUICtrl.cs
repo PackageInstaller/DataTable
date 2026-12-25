@@ -43,41 +43,41 @@ public class DefenseHeroItemUICtrl : UIControllerBase
 		}
 	}
 
-	public void SetInfo(bool _1, int _1, int _1, int _1, string _1 = null)
+	public void SetInfo(bool p1, int p2, int p3, int p4, string p5 = null)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2);
 		if (configDataCharacterInfo == null)
 		{
-			Debug.LogError("characterInfo is null:" + _1);
+			Debug.LogError("characterInfo is null:" + p2);
 			return;
 		}
-		if (_1)
+		if (p1)
 		{
-			if (GameStaticVar.gamePlayer._0024yde(_1) is StaticActor staticActor)
+			if (GameStaticVar.gamePlayer._0024GEe(p2) is StaticActor staticActor)
 			{
-				m_levelText.SetTextSafely(staticActor._0024bFC());
+				m_levelText.SetTextSafely(staticActor._0024WgC());
 				if (m_starGroupUICtrl != null)
 				{
-					m_starGroupUICtrl.UpdateStar(staticActor._0024BFC());
+					m_starGroupUICtrl.UpdateStar(staticActor._0024xgC());
 				}
 			}
 		}
 		else
 		{
-			m_levelText.SetTextSafely(_1);
+			m_levelText.SetTextSafely(p3);
 			if (m_starGroupUICtrl != null)
 			{
-				m_starGroupUICtrl.UpdateStar(_1);
+				m_starGroupUICtrl.UpdateStar(p4);
 			}
 		}
-		UIUtility.SetSmallHeadIcon(m_headImg, m_qualityImg, _1);
+		UIUtility.SetSmallHeadIcon(m_headImg, m_qualityImg, p2);
 		string propertyPath = CommonUtility.GetPropertyPath(configDataCharacterInfo.ActorSign, configDataCharacterInfo.ID);
 		m_propertyImg.SetSpriteSafely(AssetUtility.GetSprite(propertyPath));
 		string careerPath = CommonUtility.GetCareerPath(configDataCharacterInfo.Career);
 		m_jobImg.SetSpriteSafely(AssetUtility.GetSprite(careerPath));
 		if (m_itemState != null)
 		{
-			m_itemState.SetToUIStateExtra((!string.IsNullOrEmpty(_1)) ? _1 : "Normal");
+			m_itemState.SetToUIStateExtra((!string.IsNullOrEmpty(p5)) ? p5 : "Normal");
 		}
 	}
 }

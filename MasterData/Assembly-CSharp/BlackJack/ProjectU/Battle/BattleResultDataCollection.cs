@@ -273,7 +273,7 @@ public class BattleResultDataCollection
 	{
 		get
 		{
-			ConfigDataWayPointEventInfo configDataWayPointEventInfo = BattleHelper._0024HUb(battleType, battleConfigId);
+			ConfigDataWayPointEventInfo configDataWayPointEventInfo = BattleHelper._0024pvb(battleType, battleConfigId);
 			if (configDataWayPointEventInfo != null && configDataWayPointEventInfo.EventType == WayPointEventType.WayPointEventType_Fortuitous)
 			{
 				return gainTreasureCount;
@@ -310,29 +310,29 @@ public class BattleResultDataCollection
 	public void CollectFromGamePlayer()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		prePlayerExp = projectUPlayerContext.GamePlayer._0024viD();
-		prePlayerLevel = projectUPlayerContext.GamePlayer._0024uiD();
-		preMoneyCount = projectUPlayerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Gold);
-		preArenaLevel = projectUPlayerContext.GamePlayer._0024ktd();
-		preArenaExp = projectUPlayerContext.GamePlayer._0024jtd();
-		preVictoryPoint = projectUPlayerContext.GamePlayer._0024itd();
-		abyssLevelId = projectUPlayerContext.GamePlayer._0024jJd()[0];
+		prePlayerExp = projectUPlayerContext.GamePlayer._0024xjD();
+		prePlayerLevel = projectUPlayerContext.GamePlayer._0024wjD();
+		preMoneyCount = projectUPlayerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_Gold);
+		preArenaLevel = projectUPlayerContext.GamePlayer._0024mud();
+		preArenaExp = projectUPlayerContext.GamePlayer._0024lud();
+		preVictoryPoint = projectUPlayerContext.GamePlayer._0024kud();
+		abyssLevelId = projectUPlayerContext.GamePlayer._0024lKd()[0];
 		SoulAbyssGroupInfo soulAbyssGroupInfo = Singleton<UnchartedManager>.Instance.GetGroupList(GameFunctionType.GameFunctionType_AbysslChallenge).Cast<SoulAbyssGroupInfo>().ToList()
-			.Find((SoulAbyssGroupInfo soulAbyssGroupInfo2) => soulAbyssGroupInfo2.LevelConfig.ID == abyssLevelId && soulAbyssGroupInfo2.isOpened);
+			.Find((SoulAbyssGroupInfo p1) => p1.LevelConfig.ID == abyssLevelId && p1.isOpened);
 		if (soulAbyssGroupInfo != null)
 		{
-			preTotalBossDamage = soulAbyssGroupInfo.AbyssChangeLevel._0024bmE();
+			preTotalBossDamage = soulAbyssGroupInfo.AbyssChangeLevel._0024SnE();
 		}
-		if (battleType == BattleType.BattleType_AbysslChallengeNewHard && projectUPlayerContext.GamePlayer._0024CgD() != null)
+		if (battleType == BattleType.BattleType_AbysslChallengeNewHard && projectUPlayerContext.GamePlayer._0024EhD() != null)
 		{
-			preTotalBossDamage = projectUPlayerContext.GamePlayer._0024CgD().SecondTopDamage;
+			preTotalBossDamage = projectUPlayerContext.GamePlayer._0024EhD().SecondTopDamage;
 		}
-		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024pCD();
+		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024rDD();
 		if (tearlessGateGameInfo != null)
 		{
 			preTearlessEnergy = tearlessGateGameInfo.FatigueValue;
 		}
-		PeakArenaPlayerInfo peakArenaPlayerInfo = projectUPlayerContext.GamePlayer._0024AFD();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = projectUPlayerContext.GamePlayer._0024CGD();
 		if (peakArenaPlayerInfo != null)
 		{
 			peakArenaResultFeatureData.prePeakArenaGrade = peakArenaPlayerInfo.Grade;
@@ -345,37 +345,37 @@ public class BattleResultDataCollection
 		{
 			Debug.LogError("[Result]GetPeakArenaPlayerInfo is Null");
 		}
-		ArenaPlayerInfo arenaPlayerInfo = projectUPlayerContext.GamePlayer._0024jGD();
+		ArenaPlayerInfo arenaPlayerInfo = projectUPlayerContext.GamePlayer._0024lHD();
 		if (arenaPlayerInfo != null)
 		{
 			preReputationValue = arenaPlayerInfo.Points;
 			preWinPointValue = arenaPlayerInfo.VictoryPoints;
-			isAuto = projectUPlayerContext.GamePlayer._0024qGD()?.IsAutoBattle ?? false;
+			isAuto = projectUPlayerContext.GamePlayer._0024sHD()?.IsAutoBattle ?? false;
 		}
 	}
 
-	public void CollectFromRecord(BattleRecord _1)
+	public void CollectFromRecord(BattleRecord p1)
 	{
-		record = _1;
-		if (_1 == null)
+		record = p1;
+		if (p1 == null)
 		{
 			return;
 		}
 		needAppraise = false;
-		battleConfigId = _1.m_battleSceneId;
-		statInfo = Singleton<BattleManager>.Instance.mainBattle._0024gCd();
-		isGiveUp = _1.m_isGiveUp;
-		isWin = TeamUtility.IsFriendTeamType(_1.m_winTeam.GetValueOrDefault());
-		isDraw = _1.m_isAllAlive;
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.m_battleSceneId);
+		battleConfigId = p1.m_battleSceneId;
+		statInfo = Singleton<BattleManager>.Instance.mainBattle._0024iDd();
+		isGiveUp = p1.m_isGiveUp;
+		isWin = TeamUtility.IsFriendTeamType(p1.m_winTeam.GetValueOrDefault());
+		isDraw = p1.m_isAllAlive;
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.m_battleSceneId);
 		if (configDataBattleSceneInfo != null)
 		{
-			starStrList.Add(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleWinText));
-			starStrList.Add(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StarTurnMax), configDataBattleSceneInfo.StarTurnMax));
-			starStrList.Add(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StarDeadMax), configDataBattleSceneInfo.StarDeadMax));
+			starStrList.Add(ConfigDataUtils._0024thb(StringTableId.StringTableId_BattleWinText));
+			starStrList.Add(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_StarTurnMax), configDataBattleSceneInfo.StarTurnMax));
+			starStrList.Add(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_StarDeadMax), configDataBattleSceneInfo.StarDeadMax));
 			needAppraise = configDataBattleSceneInfo.StarDeadMax > 0 || configDataBattleSceneInfo.StarTurnMax > 0;
 		}
-		ProjectUGameStateMachine.E_GAMESTATE e_GAMESTATE = Singleton<ProjectUGameStateMachine>.Instance._0024hOb();
+		ProjectUGameStateMachine.E_GAMESTATE e_GAMESTATE = Singleton<ProjectUGameStateMachine>.Instance._0024Opb();
 		returnTarget = ((e_GAMESTATE == ProjectUGameStateMachine.E_GAMESTATE.E_CAMP) ? EReturnTarget.Camp : EReturnTarget.WorldMap);
 		if (battleType == BattleType.BattleType_Halloween || battleType == BattleType.BattleType_DivineWeapon || battleType == BattleType.BattleType_YiJianLu || battleType == BattleType.BattleType_SouShenNormal || battleType == BattleType.BattleType_SouShenMonsterRefiner || battleType == BattleType.BattleType_SouShenBoss || battleType == BattleType.BattleType_SouShenPVPFast || battleType == BattleType.BattleType_FengShen)
 		{
@@ -393,15 +393,15 @@ public class BattleResultDataCollection
 		{
 			returnTarget = EReturnTarget.Camp;
 		}
-		else if (battleType == BattleType.BattleType_Crossword && GameStaticVar.gamePlayer._0024jJd()[1] != 0)
+		else if (battleType == BattleType.BattleType_Crossword && GameStaticVar.gamePlayer._0024lKd()[1] != 0)
 		{
 			returnTarget = EReturnTarget.SpringFestival;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_ActivityIntegrationEntry).LastOrDefault();
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VZD(OperationalActivityType.OperationalActivityType_ActivityIntegrationEntry).LastOrDefault();
 		if (iLBOperationalActivityBase != null)
 		{
-			int p = iLBOperationalActivityBase._0024QIe().OperationalActivityParms.get_Item(0).P2;
-			ConfigDataIntegrationActivityJump configDataIntegrationActivityJump = ConfigDataLoader.Instance.GetConfigDataIntegrationActivityJump(p);
+			int p2 = iLBOperationalActivityBase._0024Fke().OperationalActivityParms.get_Item(0).P2;
+			ConfigDataIntegrationActivityJump configDataIntegrationActivityJump = ConfigDataLoader.Instance.GetConfigDataIntegrationActivityJump(p2);
 			if (configDataIntegrationActivityJump != null && configDataIntegrationActivityJump.BattleTypeList.Contains(battleType))
 			{
 				returnTarget = EReturnTarget.WorldMap;
@@ -409,10 +409,10 @@ public class BattleResultDataCollection
 		}
 	}
 
-	private EReturnTarget GetUnrealSeaReturnTarget(EReturnTarget _1)
+	private EReturnTarget GetUnrealSeaReturnTarget(EReturnTarget p1)
 	{
-		EReturnTarget eReturnTarget = _1;
-		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = BattleHelper._0024iUb(battleType, battleConfigId);
+		EReturnTarget eReturnTarget = p1;
+		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = BattleHelper._0024Pvb(battleType, battleConfigId);
 		if (configDataUnrealSeaLevelInfo != null && configDataUnrealSeaLevelInfo.UI == UnrealSeaUI.UnrealSeaUI_SpringLevel)
 		{
 			eReturnTarget = EReturnTarget.SpringFestival;
@@ -427,7 +427,7 @@ public class BattleResultDataCollection
 	private EReturnTarget GetWayPointReturnTarget()
 	{
 		EReturnTarget eReturnTarget = EReturnTarget.WorldMap;
-		ConfigDataWayPointEventInfo configDataWayPointEventInfo = BattleHelper._0024HUb(battleType, battleConfigId);
+		ConfigDataWayPointEventInfo configDataWayPointEventInfo = BattleHelper._0024pvb(battleType, battleConfigId);
 		if (configDataWayPointEventInfo != null)
 		{
 			ConfigDataWorldMapInfo worldMapInfoByEvent = WorldMapUtil.GetWorldMapInfoByEvent(configDataWayPointEventInfo);
@@ -476,7 +476,7 @@ public class BattleResultDataCollection
 		{
 			return;
 		}
-		int num = Singleton<BattleManager>.Instance.mainBattle._0024JzC();
+		int num = Singleton<BattleManager>.Instance.mainBattle._0024Kad();
 		bool useWorldRiftTicket = Singleton<BattleManager>.Instance.UseWorldRiftTicket;
 		bool flag = ((num & 1) > 0) | useWorldRiftTicket;
 		bool flag2 = ((num & 2) > 0) | useWorldRiftTicket;
@@ -502,7 +502,7 @@ public class BattleResultDataCollection
 		{
 			return;
 		}
-		string key = projectUPlayerContext.GamePlayer._0024ojD();
+		string key = projectUPlayerContext.GamePlayer._0024qkD();
 		List<int> value = null;
 		if (!statInfo.m_userId2FormationCharIds.TryGetValue(key, out value))
 		{
@@ -510,282 +510,283 @@ public class BattleResultDataCollection
 		}
 		foreach (int item2 in value)
 		{
-			IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024qmD(item2);
+			IStaticActor staticActor = projectUPlayerContext.GamePlayer._0024snD(item2);
 			if (staticActor != null)
 			{
 				ActorResultInfo item = new ActorResultInfo
 				{
-					id = staticActor._0024MIC(),
-					preExp = staticActor._0024Dld(),
-					preLevel = staticActor._0024bFC()
+					id = staticActor._0024IJC(),
+					preExp = staticActor._0024Fmd(),
+					preLevel = staticActor._0024WgC()
 				};
 				actorInfoList.Add(item);
 			}
 		}
 	}
 
-	public void CollectFromTaskAfterReceive(Task _1)
+	public void CollectFromTaskAfterReceive(Task p1)
 	{
-		if (!(_1 is SweepSecretsDailyCopyNetTask sweepSecretsDailyCopyNetTask))
+		if (!(p1 is SweepSecretsDailyCopyNetTask p2))
 		{
-			if (!(_1 is RiftBattleSectionRaidNetTask riftBattleSectionRaidNetTask))
+			if (!(p1 is RiftBattleSectionRaidNetTask p3))
 			{
-				if (!(_1 is ArenaBattleCancelNetTask arenaBattleCancelNetTask))
+				if (!(p1 is ArenaBattleCancelNetTask p4))
 				{
-					if (!(_1 is WayPointEventSweepNetTask wayPointEventSweepNetTask))
+					if (!(p1 is WayPointEventSweepNetTask p5))
 					{
-						if (!(_1 is JiuRuTowerSweepNetTask jiuRuTowerSweepNetTask))
+						if (!(p1 is JiuRuTowerSweepNetTask p6))
 						{
-							if (!(_1 is NewBossChallengeSweepNetTask newBossChallengeSweepNetTask))
+							if (!(p1 is NewBossChallengeSweepNetTask p7))
 							{
-								if (!(_1 is ArenaBattleSweepReqNetTask arenaBattleSweepReqNetTask))
+								if (!(p1 is ArenaBattleSweepReqNetTask p8))
 								{
-									if (!(_1 is TianDiZhanJiChallengeBattleFinishNetTask tianDiZhanJiChallengeBattleFinishNetTask))
+									if (!(p1 is TianDiZhanJiChallengeBattleFinishNetTask p9))
 									{
-										if (!(_1 is UnRealSeaBattleSweepReqNetTask unRealSeaBattleSweepReqNetTask))
+										if (!(p1 is UnRealSeaBattleSweepReqNetTask p10))
 										{
-											if (!(_1 is StoreSweepNetTask storeSweepNetTask))
+											if (!(p1 is StoreSweepNetTask p11))
 											{
-												if (!(_1 is AbyssChallengeNewHardSweepNetTask abyssChallengeNewHardSweepNetTask))
+												if (!(p1 is AbyssChallengeNewHardSweepNetTask p12))
 												{
-													if (!(_1 is SoulAbyssSweepNetTask soulAbyssSweepNetTask))
+													if (!(p1 is SoulAbyssSweepNetTask p13))
 													{
-														if (!(_1 is SweepSpiritLightNetTask sweepSpiritLightNetTask))
+														if (!(p1 is SweepSpiritLightNetTask p14))
 														{
-															if (_1 is JianghuSweepNetTask jianghuSweepNetTask)
+															if (p1 is JianghuSweepNetTask p15)
 															{
-																CollectFromTaskAfterReceive(jianghuSweepNetTask);
+																CollectFromTaskAfterReceive(p15);
 															}
 															else
 															{
-																ProcessBattleType(_1);
+																ProcessBattleType(p1);
 															}
 														}
 														else
 														{
-															CollectFromTaskAfterReceive(sweepSpiritLightNetTask);
+															CollectFromTaskAfterReceive(p14);
 														}
 													}
 													else
 													{
-														CollectFromTaskAfterReceive(soulAbyssSweepNetTask);
+														CollectFromTaskAfterReceive(p13);
 													}
 												}
 												else
 												{
-													CollectFromTaskAfterReceive(abyssChallengeNewHardSweepNetTask);
+													CollectFromTaskAfterReceive(p12);
 												}
 											}
 											else
 											{
-												CollectFromTaskAfterReceive(storeSweepNetTask);
+												CollectFromTaskAfterReceive(p11);
 											}
 										}
 										else
 										{
-											CollectFromTaskAfterReceive(unRealSeaBattleSweepReqNetTask);
+											CollectFromTaskAfterReceive(p10);
 										}
 									}
 									else
 									{
-										CollectFromTaskAfterReceive(tianDiZhanJiChallengeBattleFinishNetTask);
+										CollectFromTaskAfterReceive(p9);
 									}
 								}
 								else
 								{
-									CollectFromTaskAfterReceive(arenaBattleSweepReqNetTask);
+									CollectFromTaskAfterReceive(p8);
 								}
 							}
 							else
 							{
-								CollectFromTaskAfterReceive(newBossChallengeSweepNetTask);
+								CollectFromTaskAfterReceive(p7);
 							}
 						}
 						else
 						{
-							CollectFromTaskAfterReceive(jiuRuTowerSweepNetTask);
+							CollectFromTaskAfterReceive(p6);
 						}
 					}
 					else
 					{
-						CollectFromTaskAfterReceive(wayPointEventSweepNetTask);
+						CollectFromTaskAfterReceive(p5);
 					}
 				}
 				else
 				{
-					CollectFromTaskAfterReceive(arenaBattleCancelNetTask);
+					CollectFromTaskAfterReceive(p4);
 				}
 			}
 			else
 			{
-				CollectFromTaskAfterReceive(riftBattleSectionRaidNetTask);
+				CollectFromTaskAfterReceive(p3);
 			}
 		}
 		else
 		{
-			CollectFromTaskAfterReceive(sweepSecretsDailyCopyNetTask);
+			CollectFromTaskAfterReceive(p2);
 		}
 	}
 
-	private void ProcessBattleType(Task _1)
+	private void ProcessBattleType(Task p1)
 	{
 		switch (battleType)
 		{
 		case BattleType.BattleType_WayPointEvent:
 		case BattleType.BattleType_WayPointRandomEvent:
-			CollectFromTaskAfterReceive(_1 as WayPointEventBattleFinishedNetTask);
+			CollectFromTaskAfterReceive(p1 as WayPointEventBattleFinishedNetTask);
 			break;
 		case BattleType.BattleType_Rift:
-			CollectFromTaskAfterReceive(_1 as RiftBattleSectionFinishedNetTask);
+			CollectFromTaskAfterReceive(p1 as RiftBattleSectionFinishedNetTask);
 			break;
 		case BattleType.BattleType_RiftReview:
-			CollectFromTaskAfterReceive(_1 as RiftReviewBattleSectionFinishedNetTask);
+			CollectFromTaskAfterReceive(p1 as RiftReviewBattleSectionFinishedNetTask);
 			break;
 		case BattleType.BattleType_EightDiagram:
-			CollectFromTaskAfterReceive(_1 as EightDiagramFinishBattleNetTask);
+			CollectFromTaskAfterReceive(p1 as EightDiagramFinishBattleNetTask);
 			break;
 		case BattleType.BattleType_ArenaAttack:
-			CollectFromTaskAfterReceive(_1 as ArenaBattleFinishedNetTask);
+			CollectFromTaskAfterReceive(p1 as ArenaBattleFinishedNetTask);
 			break;
 		case BattleType.BattleType_SecretsCreateLife:
 		case BattleType.BattleType_SecretsSpiritLight:
 		case BattleType.BattleType_SecretsArrestWarrant:
 		case BattleType.BattleType_ExpInstance:
-			CollectFromTaskAfterReceive(_1 as FinishSecretsDailyCopyNetTask);
+			CollectFromTaskAfterReceive(p1 as FinishSecretsDailyCopyNetTask);
 			break;
 		case BattleType.BattleType_Halloween:
-			CollectFromTaskAfterReceive(_1 as DreamSealBattleNetTask);
+			CollectFromTaskAfterReceive(p1 as DreamSealBattleNetTask);
 			break;
 		case BattleType.BattleType_Mountain:
-			CollectFromTaskAfterReceive(_1 as MountainBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as MountainBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_UnrealSea:
-			CollectFromTaskAfterReceive(_1 as UnRealSeaBattleNetTask);
+			CollectFromTaskAfterReceive(p1 as UnRealSeaBattleNetTask);
 			break;
 		case BattleType.BattleType_MoziScenario:
-			CollectFromTaskAfterReceive(_1 as MoziRoadStoryBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as MoziRoadStoryBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_MoziBoss:
-			CollectFromTaskAfterReceive(_1 as MoziRoadBossBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as MoziRoadBossBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_OldRegion:
-			CollectFromTaskAfterReceive(_1 as OldRegionBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as OldRegionBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_BuddhaDaily:
 		case BattleType.BattleType_BuddhaChallenge:
-			CollectFromTaskAfterReceive(_1 as BuddhaBattleFinishNetworkNetTask);
+			CollectFromTaskAfterReceive(p1 as BuddhaBattleFinishNetworkNetTask);
 			break;
 		case BattleType.BattleType_BossChallenge:
-			CollectFromTaskAfterReceive(_1 as BlackJack.ProjectU.UI.BossChallengeBattleFinishReq);
+			CollectFromTaskAfterReceive(p1 as BlackJack.ProjectU.UI.BossChallengeBattleFinishReq);
 			break;
 		case BattleType.BattleType_BossChallengeEx:
-			CollectFromTaskAfterReceive(_1 as NewBossChallengeBattleFinishReq);
+			CollectFromTaskAfterReceive(p1 as NewBossChallengeBattleFinishReq);
 			break;
 		case BattleType.BattleType_ClimbTower:
-			CollectFromTaskAfterReceive(_1 as ClimbCompletedEventReqOnBattleEventNetTask);
+			CollectFromTaskAfterReceive(p1 as ClimbCompletedEventReqOnBattleEventNetTask);
 			break;
 		case BattleType.BattleType_JiuruTower:
-			CollectFromTaskAfterReceive(_1 as JiuRuTowerBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as JiuRuTowerBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_DivineWeapon:
-			CollectFromTaskAfterReceive(_1 as DivineWeaponAchievementBattleFinish);
+			CollectFromTaskAfterReceive(p1 as DivineWeaponAchievementBattleFinish);
 			break;
 		case BattleType.BattleType_GuildBattleAttack:
-			CollectFromTaskAfterReceive(_1 as GuildBattleAttackFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as GuildBattleAttackFinishNetTask);
 			break;
 		case BattleType.BattleType_GuildBattlePveMonster:
 		case BattleType.BattleType_GuildBattlePveHero:
-			CollectFromTaskAfterReceive(_1 as GuildBattlePveFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as GuildBattlePveFinishNetTask);
 			break;
 		case BattleType.BattleType_BaoQingTian:
-			CollectFromTaskAfterReceive(_1 as BaoQingTianCourtBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as BaoQingTianCourtBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_CliqueChallengeNormal:
 		case BattleType.BattleType_CliqueChallengeChallenge:
-			CollectFromTaskAfterReceive(_1 as JianghuBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as JianghuBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_AbysslChallenge:
-			CollectFromTaskAfterReceive(_1 as AbyssChallengeFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as AbyssChallengeFinishNetTask);
 			break;
 		case BattleType.BattleType_AbysslChallengeNewHard:
-			CollectFromTaskAfterReceive(_1 as SoulAbyssNewHardBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as SoulAbyssNewHardBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_YiJianLu:
-			CollectFromTaskAfterReceive_YiJianLu(_1 as YiJianLuLevelFinishNetTask);
+			CollectFromTaskAfterReceive_YiJianLu(p1 as YiJianLuLevelFinishNetTask);
 			break;
 		case BattleType.BattleType_TearlessGate:
-			CollectFromTaskAfterReceive_TearlessGate(_1 as TearlessGateBattleFinishNetTask);
+			CollectFromTaskAfterReceive_TearlessGate(p1 as TearlessGateBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_YunShanRepeat:
-			CollectFromTaskAfterReceive(_1 as YunShanRepeatChallengeBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as YunShanRepeatChallengeBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_YunShan:
-			CollectFromTaskAfterReceive_yunshan(_1 as YunShanEventBattleFinishNetTask);
+			CollectFromTaskAfterReceive_yunshan(p1 as YunShanEventBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_SelfBuildSect:
-			CollectFromTaskAfterReceive(_1 as SBSectAttackCityFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as SBSectAttackCityFinishNetTask);
 			break;
 		case BattleType.BattleType_PreviewLevel:
-			CollectFromTaskAfterReceive(_1 as PreviewLevelBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as PreviewLevelBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_FaBaoChallenge:
-			CollectFromTaskAfterReceive(_1 as FaBaoChallengeBattleFinishNetwork);
+			CollectFromTaskAfterReceive(p1 as FaBaoChallengeBattleFinishNetwork);
 			break;
 		case BattleType.BattleType_SouShenMonsterRefiner:
 		case BattleType.BattleType_SouShenNormal:
 		case BattleType.BattleType_SouShenBoss:
-			CollectFromTaskAfterReceive(_1 as SouShenBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as SouShenBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_XiyouBoss:
-			CollectFromTaskAfterReceive(_1 as XiYouBossChallengeFinishBattleNetTask);
+			CollectFromTaskAfterReceive(p1 as XiYouBossChallengeFinishBattleNetTask);
 			break;
 		case BattleType.BattleType_XiyouStory:
 		case BattleType.BattleType_XiyouStoryBoss:
-			CollectFromTaskAfterReceive(_1 as XiYouRogueFinishBattleNetTask);
+			CollectFromTaskAfterReceive(p1 as XiYouRogueFinishBattleNetTask);
 			break;
 		case BattleType.BattleType_JiuruCompanion:
-			CollectFromTaskAfterReceive(_1 as JiuRuCompanionBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as JiuRuCompanionBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_AbyssReappear:
-			CollectFromTaskAfterReceive(_1 as WangZhiYuanBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as WangZhiYuanBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_CloudGallery:
-			CollectFromTaskAfterReceive(_1 as CloudGalleryBattleFinishReqNetTask);
+			CollectFromTaskAfterReceive(p1 as CloudGalleryBattleFinishReqNetTask);
 			break;
 		case BattleType.BattleType_Crossword:
-			CollectFromTaskAfterReceive(_1 as CrosswordBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as CrosswordBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_GDTribulation:
-			CollectFromTaskAfterReceive(_1 as GDBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as GDBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_RelicBattle:
-			CollectFromTaskAfterReceive(_1 as RelicBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as RelicBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_WuDaoCup:
-			CollectFromTaskAfterReceive(_1 as WuDaoCupBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as WuDaoCupBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_CTriditionalStyle:
-			CollectFromTaskAfterReceive(_1 as CTriditionalStyleBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as CTriditionalStyleBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_SixXuanXu:
-			CollectFromTaskAfterReceive(_1 as SixXuanXuBattleFinishNetTask);
+			CollectFromTaskAfterReceive(p1 as SixXuanXuBattleFinishNetTask);
 			break;
 		case BattleType.BattleType_BotGame:
 		case BattleType.BattleType_BotGameOldWorld:
-			if (_1 is BotGameBattleFinishNetTask botGameBattleFinishNetTask)
+			if (p1 is BotGameBattleFinishNetTask p2)
 			{
-				CollectFromTaskAfterReceive(botGameBattleFinishNetTask);
+				CollectFromTaskAfterReceive(p2);
 			}
 			else
 			{
-				CollectFromTaskAfterReceive(_1 as NetWorkTaskBase);
+				CollectFromTaskAfterReceive(p1 as NetWorkTaskBase);
 			}
 			break;
 		case BattleType.BattleType_FengShen:
 		case BattleType.BattleType_JiuRuPro:
 		case BattleType.BattleType_BotGameReward:
 		case BattleType.BattleType_BotGameRewardOldWorld:
-			CollectFromTaskAfterReceive(_1 as NetWorkTaskBase);
+		case BattleType.BattleType_MajorBattleField:
+			CollectFromTaskAfterReceive(p1 as NetWorkTaskBase);
 			break;
 		case BattleType.BattleType_Level:
 		case BattleType.BattleType_PVP:
@@ -809,137 +810,137 @@ public class BattleResultDataCollection
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(UnRealSeaBattleNetTask _1)
+	private void CollectFromTaskAfterReceive(UnRealSeaBattleNetTask p1)
 	{
-		result = _1.result;
-		UpdateRewardList(_1.Rewards, normalRewardList);
-		UpdateRewardList(_1.AchievementRewards, achieveRewardList);
-		UpdateAchievementIdList(_1.Achievements);
+		result = p1.result;
+		UpdateRewardList(p1.Rewards, normalRewardList);
+		UpdateRewardList(p1.AchievementRewards, achieveRewardList);
+		UpdateAchievementIdList(p1.Achievements);
 	}
 
-	private void CollectFromTaskAfterReceive(DreamSealBattleNetTask _1)
+	private void CollectFromTaskAfterReceive(DreamSealBattleNetTask p1)
 	{
-		result = _1.result;
-		UpdateRewardList(_1.Rewards, normalRewardList);
+		result = p1.result;
+		UpdateRewardList(p1.Rewards, normalRewardList);
 	}
 
-	private void CollectFromTaskAfterReceive(WayPointEventBattleFinishedNetTask _1)
+	private void CollectFromTaskAfterReceive(WayPointEventBattleFinishedNetTask p1)
 	{
-		result = _1.result;
-		UpdateRewardList(_1.Rewards, normalRewardList);
-		UpdateRewardList(_1.TreasureRewards, treasureRewardList);
-		UpdateRewardList(_1.AchievementRewards, achieveRewardList);
-		UpdateAchievementIdList(_1.Achievements);
-		gainTreasureCount = _1.TreasureBoxIds.Count;
-		friendAidRewardInfo = _1.FriendAidRewardInfo;
+		result = p1.result;
+		UpdateRewardList(p1.Rewards, normalRewardList);
+		UpdateRewardList(p1.TreasureRewards, treasureRewardList);
+		UpdateRewardList(p1.AchievementRewards, achieveRewardList);
+		UpdateAchievementIdList(p1.Achievements);
+		gainTreasureCount = p1.TreasureBoxIds.Count;
+		friendAidRewardInfo = p1.FriendAidRewardInfo;
 	}
 
-	private void CollectFromTaskAfterReceive(RiftBattleSectionFinishedNetTask _1)
+	private void CollectFromTaskAfterReceive(RiftBattleSectionFinishedNetTask p1)
 	{
-		result = _1.Result;
-		friendAidRewardInfo = _1.m_friendAidRewardInfo;
-		UpdateRewardList(_1.Rewards, normalRewardList);
-		UpdateRewardList(_1.m_treasureRewards, treasureRewardList);
-		UpdateRewardList(_1.m_achievementRewards, achieveRewardList);
-		UpdateRewardList(_1.m_noviceSpeedRewards, newbeeRewardList);
-		UpdateAchievementIdList(_1.Achievements);
+		result = p1.Result;
+		friendAidRewardInfo = p1.m_friendAidRewardInfo;
+		UpdateRewardList(p1.Rewards, normalRewardList);
+		UpdateRewardList(p1.m_treasureRewards, treasureRewardList);
+		UpdateRewardList(p1.m_achievementRewards, achieveRewardList);
+		UpdateRewardList(p1.m_noviceSpeedRewards, newbeeRewardList);
+		UpdateAchievementIdList(p1.Achievements);
 	}
 
-	private void CollectFromTaskAfterReceive(FaBaoChallengeBattleFinishNetwork _1)
+	private void CollectFromTaskAfterReceive(FaBaoChallengeBattleFinishNetwork p1)
 	{
-		result = _1.Result;
+		result = p1.Result;
 		UpdateAchievementIdListFormLocalRecord();
 	}
 
-	private void CollectFromTaskAfterReceive(NetWorkTaskBase _1)
+	private void CollectFromTaskAfterReceive(NetWorkTaskBase p1)
 	{
-		result = _1.Result;
+		result = p1.Result;
 		UpdateAchievementIdListFormLocalRecord();
 	}
 
-	private void CollectFromTaskAfterReceive(BotGameBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(BotGameBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
+			result = p1.Result;
 			if (result == 0 && botGameBattleResultContext != null)
 			{
-				botGameBattleResultContext.SetBattleDisplayInfo(_1.BattleDisplayInfo);
+				botGameBattleResultContext.SetBattleDisplayInfo(p1.BattleDisplayInfo);
 			}
 			UpdateAchievementIdListFormLocalRecord();
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(RiftReviewBattleSectionFinishedNetTask _1)
+	private void CollectFromTaskAfterReceive(RiftReviewBattleSectionFinishedNetTask p1)
 	{
-		result = _1.Result;
-		UpdateRewardList(_1.Rewards, normalRewardList);
-		UpdateRewardList(_1.m_treasureRewards, treasureRewardList);
-		UpdateRewardList(_1.m_achievementRewards, achieveRewardList);
-		UpdateAchievementIdList(_1.Achievements);
+		result = p1.Result;
+		UpdateRewardList(p1.Rewards, normalRewardList);
+		UpdateRewardList(p1.m_treasureRewards, treasureRewardList);
+		UpdateRewardList(p1.m_achievementRewards, achieveRewardList);
+		UpdateAchievementIdList(p1.Achievements);
 	}
 
-	private void CollectFromTaskAfterReceive(WayPointEventSweepNetTask _1)
+	private void CollectFromTaskAfterReceive(WayPointEventSweepNetTask p1)
 	{
-		result = _1.Result;
-		UpdateRewardList(_1.m_rewardItems, normalRewardList);
+		result = p1.Result;
+		UpdateRewardList(p1.m_rewardItems, normalRewardList);
 	}
 
-	private void CollectFromTaskAfterReceive(JiuRuTowerSweepNetTask _1)
+	private void CollectFromTaskAfterReceive(JiuRuTowerSweepNetTask p1)
 	{
-		result = _1.Result;
-		UpdateRewardList(_1.RewardList, normalRewardList);
+		result = p1.Result;
+		UpdateRewardList(p1.RewardList, normalRewardList);
 	}
 
-	private void CollectFromTaskAfterReceive(NewBossChallengeSweepNetTask _1)
+	private void CollectFromTaskAfterReceive(NewBossChallengeSweepNetTask p1)
 	{
-		result = _1.Result;
-		UpdateRewardList(_1.m_reward, normalRewardList);
+		result = p1.Result;
+		UpdateRewardList(p1.m_reward, normalRewardList);
 	}
 
-	private void CollectFromTaskAfterReceive(ArenaBattleFinishedNetTask _1)
+	private void CollectFromTaskAfterReceive(ArenaBattleFinishedNetTask p1)
 	{
-		result = _1.result;
+		result = p1.result;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		winPointValue = projectUPlayerContext.GamePlayer._0024jGD().VictoryPoints;
-		reputationValue = preReputationValue + _1.ArenaPointValueChanged;
+		winPointValue = projectUPlayerContext.GamePlayer._0024lHD().VictoryPoints;
+		reputationValue = preReputationValue + p1.ArenaPointValueChanged;
 		needShowArenaSweep = isWin;
-		UpdateRewardList(_1.Rewards, normalRewardList);
+		UpdateRewardList(p1.Rewards, normalRewardList);
 		UpdateAchievementIdList(null);
 	}
 
-	private void CollectFromTaskAfterReceive(ArenaBattleSweepReqNetTask _1)
+	private void CollectFromTaskAfterReceive(ArenaBattleSweepReqNetTask p1)
 	{
-		result = _1.Result;
+		result = p1.Result;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		reputationValue = projectUPlayerContext.GamePlayer._0024jGD().Points;
-		winPointValue = projectUPlayerContext.GamePlayer._0024jGD().VictoryPoints;
+		reputationValue = projectUPlayerContext.GamePlayer._0024lHD().Points;
+		winPointValue = projectUPlayerContext.GamePlayer._0024lHD().VictoryPoints;
 		needShowArenaSweep = true;
-		UpdateRewardList(_1.rewards, normalRewardList);
+		UpdateRewardList(p1.rewards, normalRewardList);
 		UpdateAchievementIdList(null);
 	}
 
-	private void CollectFromTaskAfterReceive(TianDiZhanJiChallengeBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(TianDiZhanJiChallengeBattleFinishNetTask p1)
 	{
-		result = _1.Result;
-		tianDiZhanJiLevelInfo = _1.LevelInfo;
-		UpdateRewardList(_1.LevelRewards, normalRewardList);
-		UpdateRewardList(_1.ScoreRewards, buddhaHighRewardList);
-		UpdateRewardList(_1.AchievementRewards, achieveRewardList);
-		UpdateRewardList(_1.TreasureRewards, treasureRewardList);
+		result = p1.Result;
+		tianDiZhanJiLevelInfo = p1.LevelInfo;
+		UpdateRewardList(p1.LevelRewards, normalRewardList);
+		UpdateRewardList(p1.ScoreRewards, buddhaHighRewardList);
+		UpdateRewardList(p1.AchievementRewards, achieveRewardList);
+		UpdateRewardList(p1.TreasureRewards, treasureRewardList);
 		UpdateAchievementIdList(null);
 	}
 
-	private void CollectFromTaskAfterReceive(ArenaBattleCancelNetTask _1)
+	private void CollectFromTaskAfterReceive(ArenaBattleCancelNetTask p1)
 	{
-		result = _1.result;
+		result = p1.result;
 	}
 
-	private void CollectFromTaskAfterReceive(FinishSecretsDailyCopyNetTask _1)
+	private void CollectFromTaskAfterReceive(FinishSecretsDailyCopyNetTask p1)
 	{
-		result = _1.result;
-		friendAidRewardInfo = _1.friendAidRewardInfo;
-		secretInfo = _1.info;
+		result = p1.result;
+		friendAidRewardInfo = p1.friendAidRewardInfo;
+		secretInfo = p1.info;
 		if (secretInfo == null)
 		{
 			return;
@@ -976,371 +977,371 @@ public class BattleResultDataCollection
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(MountainBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(MountainBattleFinishNetTask p1)
 	{
-		result = _1.Result;
-		UpdateRewardList(_1.rewardList, normalRewardList);
+		result = p1.Result;
+		UpdateRewardList(p1.rewardList, normalRewardList);
 	}
 
-	private void CollectFromTaskAfterReceive(SweepSecretsDailyCopyNetTask _1)
+	private void CollectFromTaskAfterReceive(SweepSecretsDailyCopyNetTask p1)
 	{
-		result = _1.Result;
-		UpdateRewardList(_1.info.CompletedRewards, normalRewardList);
-		UpdateRewardList(_1.info.DailyRewards, dailyRewardList);
-		UpdateRewardList(_1.info.NoviceSpeedRewards, newbeeRewardList);
+		result = p1.Result;
+		UpdateRewardList(p1.info.CompletedRewards, normalRewardList);
+		UpdateRewardList(p1.info.DailyRewards, dailyRewardList);
+		UpdateRewardList(p1.info.NoviceSpeedRewards, newbeeRewardList);
 	}
 
-	private void CollectFromTaskAfterReceive(RiftBattleSectionRaidNetTask _1)
+	private void CollectFromTaskAfterReceive(RiftBattleSectionRaidNetTask p1)
 	{
-		result = _1.Result;
-		UpdateRewardList(_1.Reward, normalRewardList);
-		UpdateRewardList(_1.NoviceSpeedRewards, newbeeRewardList);
+		result = p1.Result;
+		UpdateRewardList(p1.Reward, normalRewardList);
+		UpdateRewardList(p1.NoviceSpeedRewards, newbeeRewardList);
 	}
 
-	private void CollectFromTaskAfterReceive(MoziRoadStoryBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(MoziRoadStoryBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.Rewards, normalRewardList);
-			UpdateRewardList(_1.TreasureBoxRewards, treasureRewardList);
-			UpdateRewardList(_1.AchievementRewards, achieveRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.Rewards, normalRewardList);
+			UpdateRewardList(p1.TreasureBoxRewards, treasureRewardList);
+			UpdateRewardList(p1.AchievementRewards, achieveRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(MoziRoadBossBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(MoziRoadBossBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			finalScore = _1.FinalScore;
-			UpdateRewardList(_1.CommonRewards, normalRewardList);
-			UpdateRewardList(_1.TreasureBoxRewards, treasureRewardList);
-			UpdateRewardList(_1.AchievementRewards, achieveRewardList);
+			result = p1.Result;
+			finalScore = p1.FinalScore;
+			UpdateRewardList(p1.CommonRewards, normalRewardList);
+			UpdateRewardList(p1.TreasureBoxRewards, treasureRewardList);
+			UpdateRewardList(p1.AchievementRewards, achieveRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(OldRegionBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(OldRegionBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			finalScore = _1.LevelScore;
-			UpdateRewardList(_1.RewardItems, normalRewardList);
-			UpdateRewardList(_1.ExtraRewardItems, normalRewardList);
-			UpdateRewardList(_1.AchievementRewardItems, achieveRewardList);
-			UpdateRewardList(_1.TreasureBoxRewardItems, treasureRewardList);
+			result = p1.Result;
+			finalScore = p1.LevelScore;
+			UpdateRewardList(p1.RewardItems, normalRewardList);
+			UpdateRewardList(p1.ExtraRewardItems, normalRewardList);
+			UpdateRewardList(p1.AchievementRewardItems, achieveRewardList);
+			UpdateRewardList(p1.TreasureBoxRewardItems, treasureRewardList);
 			UpdateAchievementIdListFormLocalRecord();
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(BuddhaBattleFinishNetworkNetTask _1)
+	private void CollectFromTaskAfterReceive(BuddhaBattleFinishNetworkNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			preBuddhaLevel = _1.oldHighestScore;
-			curBuddhaLevel = Mathf.Max(_1.newHighestScore, _1.oldHighestScore);
-			UpdateRewardList(_1.battleResult.DropRewards, normalRewardList);
-			UpdateRewardList(_1.battleResult.HighestDifficultyRewards, buddhaHighRewardList);
-			UpdateRewardList(_1.battleResult.AchievementRewards, achieveRewardList);
-			UpdateRewardList(_1.battleResult.TreasureRewards, treasureRewardList);
+			result = p1.Result;
+			preBuddhaLevel = p1.oldHighestScore;
+			curBuddhaLevel = Mathf.Max(p1.newHighestScore, p1.oldHighestScore);
+			UpdateRewardList(p1.battleResult.DropRewards, normalRewardList);
+			UpdateRewardList(p1.battleResult.HighestDifficultyRewards, buddhaHighRewardList);
+			UpdateRewardList(p1.battleResult.AchievementRewards, achieveRewardList);
+			UpdateRewardList(p1.battleResult.TreasureRewards, treasureRewardList);
 			UpdateAchievementIdListFormLocalRecord();
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(ClimbCompletedEventReqOnBattleEventNetTask _1)
+	private void CollectFromTaskAfterReceive(ClimbCompletedEventReqOnBattleEventNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			if (_1.m_eventResult != null && _1.m_eventResult.BattleEventResult != null)
+			result = p1.Result;
+			if (p1.m_eventResult != null && p1.m_eventResult.BattleEventResult != null)
 			{
-				UpdateRewardList(_1.m_eventResult.BattleEventResult.CompletedRewards, normalRewardList);
+				UpdateRewardList(p1.m_eventResult.BattleEventResult.CompletedRewards, normalRewardList);
 			}
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(JiuRuTowerBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(JiuRuTowerBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			curJiuRuTowerSubLevelId = _1.SubLevelId;
-			UpdateRewardList(_1.completedRewards, normalRewardList);
+			result = p1.Result;
+			curJiuRuTowerSubLevelId = p1.SubLevelId;
+			UpdateRewardList(p1.completedRewards, normalRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(JiuRuCompanionBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(JiuRuCompanionBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.completedRewards, normalRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.completedRewards, normalRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(CrosswordBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(CrosswordBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.AchievementRewardRewards, achieveRewardList);
-			UpdateAchievementIdList(_1.AchievementIds);
+			result = p1.Result;
+			UpdateRewardList(p1.AchievementRewardRewards, achieveRewardList);
+			UpdateAchievementIdList(p1.AchievementIds);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(GDBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(GDBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.CompletedRewards, normalRewardList);
-			UpdateRewardList(_1.AchievementRewardRewards, achieveRewardList);
-			UpdateAchievementIdList(_1.AchievementIds);
+			result = p1.Result;
+			UpdateRewardList(p1.CompletedRewards, normalRewardList);
+			UpdateRewardList(p1.AchievementRewardRewards, achieveRewardList);
+			UpdateAchievementIdList(p1.AchievementIds);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(RelicBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(RelicBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.CompletedRewards, normalRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.CompletedRewards, normalRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(WuDaoCupBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(WuDaoCupBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.Rewards, normalRewardList);
-			UpdateRewardList(_1.AchievementRewards, achieveRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.Rewards, normalRewardList);
+			UpdateRewardList(p1.AchievementRewards, achieveRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(CTriditionalStyleBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(CTriditionalStyleBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.Rewards, normalRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.Rewards, normalRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(SixXuanXuBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(SixXuanXuBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			SetIntParam("sixXuanXuRankScore", _1.RankScore);
-			SetIntParam("sixXuanXuIsRecordUpdated", _1.IsRecordUpdated ? 1 : 0);
-			SetIntParam("sixXuanXuIsFirstComplete", _1.IsFirstComplete ? 1 : 0);
-			UpdateSixXuanXuRewardList(_1);
+			result = p1.Result;
+			SetIntParam("sixXuanXuRankScore", p1.RankScore);
+			SetIntParam("sixXuanXuIsRecordUpdated", p1.IsRecordUpdated ? 1 : 0);
+			SetIntParam("sixXuanXuIsFirstComplete", p1.IsFirstComplete ? 1 : 0);
+			UpdateSixXuanXuRewardList(p1);
 			UpdateAchievementIdListFormLocalRecord();
 		}
 	}
 
-	private void UpdateSixXuanXuRewardList(SixXuanXuBattleFinishNetTask _1)
+	private void UpdateSixXuanXuRewardList(SixXuanXuBattleFinishNetTask p1)
 	{
-		if (IsSixXuanXuBigLevel(_1))
+		if (IsSixXuanXuBigLevel(p1))
 		{
-			UpdateRewardList(_1.Rewards, achieveRewardList);
+			UpdateRewardList(p1.Rewards, achieveRewardList);
 		}
 		else
 		{
-			UpdateRewardList(_1.Rewards, normalRewardList);
+			UpdateRewardList(p1.Rewards, normalRewardList);
 		}
 	}
 
-	private bool IsSixXuanXuBigLevel(SixXuanXuBattleFinishNetTask _1)
+	private bool IsSixXuanXuBigLevel(SixXuanXuBattleFinishNetTask p1)
 	{
-		if (_1 == null || _1.FinishResult == null)
+		if (p1 == null || p1.FinishResult == null)
 		{
 			return false;
 		}
-		return SixXuanXuUtil.IsBigLevel(ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(_1.FinishResult.LevelId));
+		return SixXuanXuUtil.IsBigLevel(ConfigDataLoader.Instance.GetConfigDataSixXuanXuLevelInfo(p1.FinishResult.LevelId));
 	}
 
-	private void CollectFromTaskAfterReceive(DivineWeaponAchievementBattleFinish _1)
+	private void CollectFromTaskAfterReceive(DivineWeaponAchievementBattleFinish p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
+			result = p1.Result;
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(GuildBattleAttackFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(GuildBattleAttackFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.CompleteRewardList, normalRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.CompleteRewardList, normalRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(GuildBattlePveFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(GuildBattlePveFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.CompletedRewardList, normalRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.CompletedRewardList, normalRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(BlackJack.ProjectU.UI.BossChallengeBattleFinishReq _1)
+	private void CollectFromTaskAfterReceive(BlackJack.ProjectU.UI.BossChallengeBattleFinishReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			finalScore = _1.LevelScore;
-			UpdateRewardList(_1.RewardItems, normalRewardList);
-			UpdateRewardList(_1.ScoreRewardItems, buddhaHighRewardList);
-			UpdateRewardList(_1.AchievementRewardItems, achieveRewardList);
-			UpdateRewardList(_1.TreasureBoxRewardItems, treasureRewardList);
+			result = p1.Result;
+			finalScore = p1.LevelScore;
+			UpdateRewardList(p1.RewardItems, normalRewardList);
+			UpdateRewardList(p1.ScoreRewardItems, buddhaHighRewardList);
+			UpdateRewardList(p1.AchievementRewardItems, achieveRewardList);
+			UpdateRewardList(p1.TreasureBoxRewardItems, treasureRewardList);
 			UpdateAchievementIdListFormLocalRecord();
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(NewBossChallengeBattleFinishReq _1)
+	private void CollectFromTaskAfterReceive(NewBossChallengeBattleFinishReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.RewardItems, normalRewardList);
-			UpdateRewardList(_1.AchievementRewardItems, achieveRewardList);
-			UpdateRewardList(_1.TreasureBoxRewardItems, treasureRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.RewardItems, normalRewardList);
+			UpdateRewardList(p1.AchievementRewardItems, achieveRewardList);
+			UpdateRewardList(p1.TreasureBoxRewardItems, treasureRewardList);
 			UpdateAchievementIdListFormLocalRecord();
 		}
 	}
 
-	public void CollectFromGameSessionAfterReceive(GameSessionEndRewardInfo _1)
+	public void CollectFromGameSessionAfterReceive(GameSessionEndRewardInfo p1)
 	{
 		isWinBefore = true;
 		result = 0;
-		UpdateRewardList(_1.CompletedReward, normalRewardList);
-		UpdateRewardList(_1.DailyReward, dailyRewardList);
-		UpdateRewardList(_1.TeamPlusReward, teamRewardList);
-		UpdateRewardList(_1.NoviceSpeedRewards, newbeeRewardList);
+		UpdateRewardList(p1.CompletedReward, normalRewardList);
+		UpdateRewardList(p1.DailyReward, dailyRewardList);
+		UpdateRewardList(p1.TeamPlusReward, teamRewardList);
+		UpdateRewardList(p1.NoviceSpeedRewards, newbeeRewardList);
 	}
 
-	public void CollectFromTaskAfterReceive(BaoQingTianCourtBattleFinishNetTask _1)
+	public void CollectFromTaskAfterReceive(BaoQingTianCourtBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.RewardList, normalRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.RewardList, normalRewardList);
 		}
 	}
 
-	public void CollectFromTaskAfterReceive(JianghuBattleFinishNetTask _1)
+	public void CollectFromTaskAfterReceive(JianghuBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.CompletedRewards, normalRewardList);
-			UpdateRewardList(_1.AchievementRewardRewards, achieveRewardList);
-			UpdateAchievementIdList(_1.AchievementIds);
+			result = p1.Result;
+			UpdateRewardList(p1.CompletedRewards, normalRewardList);
+			UpdateRewardList(p1.AchievementRewardRewards, achieveRewardList);
+			UpdateAchievementIdList(p1.AchievementIds);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(AbyssChallengeFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(AbyssChallengeFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
+			result = p1.Result;
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(SoulAbyssNewHardBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(SoulAbyssNewHardBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.CompletedRewards, normalRewardList);
-			UpdateAchievementIdList(_1.AchievementIds);
+			result = p1.Result;
+			UpdateRewardList(p1.CompletedRewards, normalRewardList);
+			UpdateAchievementIdList(p1.AchievementIds);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(YunShanRepeatChallengeBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(YunShanRepeatChallengeBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.CompletedRewards, normalRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.CompletedRewards, normalRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive_yunshan(YunShanEventBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive_yunshan(YunShanEventBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.CompletedRewards, normalRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.CompletedRewards, normalRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(SBSectAttackCityFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(SBSectAttackCityFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_sbSectAttackCityBattleResult = _1.m_battleResult;
-			m_SBSectAttackCityReputationInfos = _1.ReputationInfos;
-			result = _1.Result;
+			m_sbSectAttackCityBattleResult = p1.m_battleResult;
+			m_SBSectAttackCityReputationInfos = p1.ReputationInfos;
+			result = p1.Result;
 		}
 	}
 
-	private void CollectFromTaskAfterReceive_YiJianLu(YiJianLuLevelFinishNetTask _1)
+	private void CollectFromTaskAfterReceive_YiJianLu(YiJianLuLevelFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.Rewards, normalRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.Rewards, normalRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive_TearlessGate(TearlessGateBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive_TearlessGate(TearlessGateBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			if (_1.finishResult != null)
+			result = p1.Result;
+			if (p1.finishResult != null)
 			{
-				UpdateRewardList(_1.finishResult.RewardItems, normalRewardList);
-				tearlessEnergyCost = _1.finishResult.CostFatigueValue;
+				UpdateRewardList(p1.finishResult.RewardItems, normalRewardList);
+				tearlessEnergyCost = p1.finishResult.CostFatigueValue;
 			}
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(UnRealSeaBattleSweepReqNetTask _1)
+	private void CollectFromTaskAfterReceive(UnRealSeaBattleSweepReqNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.Reward, normalRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.Reward, normalRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(PreviewLevelBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(PreviewLevelBattleFinishNetTask p1)
 	{
-		result = _1.Result;
-		if (_1.FinishInfo != null)
+		result = p1.Result;
+		if (p1.FinishInfo != null)
 		{
-			UpdateRewardList(_1.FinishInfo.CompletedRewards, normalRewardList);
-			UpdateRewardList(_1.FinishInfo.AchievementRewards, achieveRewardList);
-			UpdateAchievementIdList(_1.FinishInfo.GainAchievements);
+			UpdateRewardList(p1.FinishInfo.CompletedRewards, normalRewardList);
+			UpdateRewardList(p1.FinishInfo.AchievementRewards, achieveRewardList);
+			UpdateAchievementIdList(p1.FinishInfo.GainAchievements);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(SouShenBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(SouShenBattleFinishNetTask p1)
 	{
-		result = _1.Result;
+		result = p1.Result;
 		List<BagItem> list = null;
-		if (_1.ResultInfo != null && _1.ResultInfo.Rewards.Count > 0)
+		if (p1.ResultInfo != null && p1.ResultInfo.Rewards.Count > 0)
 		{
-			list = new List<BagItem>(_1.ResultInfo.Rewards.Count);
-			foreach (BagItem reward in _1.ResultInfo.Rewards)
+			list = new List<BagItem>(p1.ResultInfo.Rewards.Count);
+			foreach (BagItem reward in p1.ResultInfo.Rewards)
 			{
 				if (reward.m_type != ItemType.ItemType_SouShenOriginalCard)
 				{
@@ -1351,96 +1352,96 @@ public class BattleResultDataCollection
 		UpdateAchievementIdListFormLocalRecord();
 	}
 
-	private void CollectFromTaskAfterReceive(XiYouBossChallengeFinishBattleNetTask _1)
+	private void CollectFromTaskAfterReceive(XiYouBossChallengeFinishBattleNetTask p1)
 	{
-		result = _1.Result;
-		if (_1.BattleResultInfo != null)
+		result = p1.Result;
+		if (p1.BattleResultInfo != null)
 		{
-			UpdateRewardList(_1.BattleResultInfo.Rewards, normalRewardList);
+			UpdateRewardList(p1.BattleResultInfo.Rewards, normalRewardList);
 		}
 		UpdateAchievementIdListFormLocalRecord();
 	}
 
-	private void CollectFromTaskAfterReceive(XiYouRogueFinishBattleNetTask _1)
+	private void CollectFromTaskAfterReceive(XiYouRogueFinishBattleNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			beforeBattleRefinnerHp = _1.m_beforeBattleHp;
+			result = p1.Result;
+			beforeBattleRefinnerHp = p1.m_beforeBattleHp;
 			UpdateAchievementIdListFormLocalRecord();
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(EightDiagramFinishBattleNetTask _1)
+	private void CollectFromTaskAfterReceive(EightDiagramFinishBattleNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.m_rewards, normalRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.m_rewards, normalRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(CloudGalleryBattleFinishReqNetTask _1)
+	private void CollectFromTaskAfterReceive(CloudGalleryBattleFinishReqNetTask p1)
 	{
 		Debug.Log("CollectFromTaskAfterReceive CloudGalleryBattleFinishReqNetTask");
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			m_cloudGalleryBattleFinishAck = _1.m_ack;
+			result = p1.Result;
+			m_cloudGalleryBattleFinishAck = p1.m_ack;
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(StoreSweepNetTask _1)
+	private void CollectFromTaskAfterReceive(StoreSweepNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.Rewards, normalRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.Rewards, normalRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(AbyssChallengeNewHardSweepNetTask _1)
+	private void CollectFromTaskAfterReceive(AbyssChallengeNewHardSweepNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.Rewards, normalRewardList);
-			UpdateRewardList(_1.MCRewards, blessRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.Rewards, normalRewardList);
+			UpdateRewardList(p1.MCRewards, blessRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(SoulAbyssSweepNetTask _1)
+	private void CollectFromTaskAfterReceive(SoulAbyssSweepNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.SweepRewards, normalRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.SweepRewards, normalRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(SweepSpiritLightNetTask _1)
+	private void CollectFromTaskAfterReceive(SweepSpiritLightNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.Rewards, normalRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.Rewards, normalRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(JianghuSweepNetTask _1)
+	private void CollectFromTaskAfterReceive(JianghuSweepNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
-			UpdateRewardList(_1.RewardList, normalRewardList);
+			result = p1.Result;
+			UpdateRewardList(p1.RewardList, normalRewardList);
 		}
 	}
 
-	private void CollectFromTaskAfterReceive(WangZhiYuanBattleFinishNetTask _1)
+	private void CollectFromTaskAfterReceive(WangZhiYuanBattleFinishNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			result = _1.Result;
+			result = p1.Result;
 		}
 	}
 
@@ -1450,7 +1451,7 @@ public class BattleResultDataCollection
 		{
 			m_type = ItemType.ItemType_Currency,
 			m_itemId = 1,
-			m_count = (int)(GameStaticVar.gamePlayer._0024ajD(CurrencyType.CurrencyType_Gold) - preMoneyCount)
+			m_count = (int)(GameStaticVar.gamePlayer._0024ckD(CurrencyType.CurrencyType_Gold) - preMoneyCount)
 		};
 	}
 
@@ -1464,24 +1465,24 @@ public class BattleResultDataCollection
 		}
 	}
 
-	private void UpdateRewardList(IList<BagItem> _1, List<BagItem> _1)
+	private void UpdateRewardList(IList<BagItem> p1, List<BagItem> p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			BagItem bagItem = _1.get_Item(i);
+			BagItem bagItem = p1.get_Item(i);
 			if (bagItem.m_type == ItemType.ItemType_Character)
 			{
-				BagItemHelper._0024nLB(_1, bagItem);
+				BagItemHelper._0024VmB(p2, bagItem);
 			}
 			else if (bagItem.ItemConfig.DirectUse)
 			{
 				if (ConfigDataLoader.Instance.GetConfigDataItemInfo(bagItem.m_itemId).FunType != ItemFunType.ItemFunType_TreasureBox)
 				{
-					BagItemHelper._0024nLB(_1, bagItem);
+					BagItemHelper._0024VmB(p2, bagItem);
 				}
 			}
 			else if (bagItem.m_type == ItemType.ItemType_Currency)
@@ -1489,19 +1490,19 @@ public class BattleResultDataCollection
 				if (bagItem.m_itemId == 1)
 				{
 					preMoneyCount += bagItem.m_count;
-					BagItemHelper._0024nLB(_1, bagItem);
+					BagItemHelper._0024VmB(p2, bagItem);
 				}
 				else
 				{
-					BagItemHelper._0024nLB(_1, bagItem);
+					BagItemHelper._0024VmB(p2, bagItem);
 				}
 			}
 			else
 			{
-				BagItemHelper._0024nLB(_1, bagItem);
+				BagItemHelper._0024VmB(p2, bagItem);
 			}
 		}
-		_1.Sort(UIUtility.OnBagItemSort);
+		p2.Sort(UIUtility.OnBagItemSort);
 	}
 
 	private void UpdateAchievementIdListFormLocalRecord()
@@ -1517,19 +1518,19 @@ public class BattleResultDataCollection
 		UpdateAchievementIdList(list);
 	}
 
-	private void UpdateAchievementIdList(IList<int> _1)
+	private void UpdateAchievementIdList(IList<int> p1)
 	{
 		achivementIdList.Clear();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(_1.get_Item(i));
+			ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(p1.get_Item(i));
 			if (configDataBattleAchievementInfo != null && !configDataBattleAchievementInfo.IsHide)
 			{
-				achivementIdList.Add(_1.get_Item(i));
+				achivementIdList.Add(p1.get_Item(i));
 			}
 		}
 	}
@@ -1553,30 +1554,30 @@ public class BattleResultDataCollection
 		}
 	}
 
-	public void SetIntParam(string _1, int _1)
+	public void SetIntParam(string p1, int p2)
 	{
 		if (m_intParamDicts == null)
 		{
 			m_intParamDicts = new Dictionary<string, int>();
 		}
-		m_intParamDicts.set_Item(_1, _1);
+		m_intParamDicts.set_Item(p1, p2);
 	}
 
-	public bool GetIntParam(string _1, out int _1)
+	public bool GetIntParam(string p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 		if (m_intParamDicts == null)
 		{
 			return false;
 		}
-		return m_intParamDicts.TryGetValue(_1, out _1);
+		return m_intParamDicts.TryGetValue(p1, out p2);
 	}
 
-	private bool IsGaindedTreasure(int _1)
+	private bool IsGaindedTreasure(int p1)
 	{
-		foreach (int item in (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024QJd())
+		foreach (int item in (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024SKd())
 		{
-			if (_1 == item)
+			if (p1 == item)
 			{
 				return true;
 			}

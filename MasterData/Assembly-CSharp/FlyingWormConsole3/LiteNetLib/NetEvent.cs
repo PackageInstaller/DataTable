@@ -40,8 +40,8 @@ internal sealed class NetEvent
 
 	public readonly NetPacketReader DataReader;
 
-	public NetEvent(NetManager _1)
+	public NetEvent(NetManager p1)
 	{
-		DataReader = new NetPacketReader(_1, this);
+		DataReader = new NetPacketReader(p1, this);
 	}
 }

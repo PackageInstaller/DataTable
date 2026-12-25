@@ -4,55 +4,55 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class EightDiagramDataContainerBase : IEightDiagramDataContainerBase
 {
-	private EightDiagramDataSectionBase _0024XRb;
+	private EightDiagramDataSectionBase _0024usb;
 
-	public virtual void _0024gED(EightDiagramDataSectionBase _1)
+	public virtual void _0024iFD(EightDiagramDataSectionBase p1)
 	{
-		_0024XRb = _1;
+		_0024usb = p1;
 	}
 
-	public void _0024eXe()
+	public void _0024tYe()
 	{
-		_0024XRb._0024UUc();
+		_0024usb._0024PVc();
 	}
 
-	public void _0024EXe(int _1, int _1, bool _1)
+	public void _0024TYe(int p1, int p2, bool p3)
 	{
-		if (!_0024XRb.m_fightRecords.TryGetValue(_1, out var value))
+		if (!_0024usb.m_fightRecords.TryGetValue(p1, out var value))
 		{
 			value = new EightDiagramFightRecord
 			{
-				LevelId = _1
+				LevelId = p1
 			};
-			_0024XRb.m_fightRecords.Add(_1, value);
+			_0024usb.m_fightRecords.Add(p1, value);
 		}
-		value.UsedAssistId = _1;
-		if (!_0024XRb.m_rewardInfos.TryGetValue(_1, out var value2))
+		value.UsedAssistId = p2;
+		if (!_0024usb.m_rewardInfos.TryGetValue(p1, out var value2))
 		{
 			value2 = new EightDiagramRewardInfo
 			{
-				LevelId = _1
+				LevelId = p1
 			};
-			_0024XRb.m_rewardInfos.Add(_1, value2);
+			_0024usb.m_rewardInfos.Add(p1, value2);
 		}
 		value2.GotNormalReward = true;
-		if (_1)
+		if (p3)
 		{
 			value2.GotHardReward = true;
 		}
-		_0024XRb._0024uGd();
+		_0024usb._0024wHd();
 	}
 
-	public bool _0024fXe(int _1)
+	public bool _0024uYe(int p1)
 	{
-		return _0024XRb.m_fightRecords.ContainsKey(_1);
+		return _0024usb.m_fightRecords.ContainsKey(p1);
 	}
 
-	public bool _0024FXe(int _1, int _1)
+	public bool _0024UYe(int p1, int p2)
 	{
-		foreach (EightDiagramFightRecord value in _0024XRb.m_fightRecords.Values)
+		foreach (EightDiagramFightRecord value in _0024usb.m_fightRecords.Values)
 		{
-			if (value.LevelId != _1 && value.UsedAssistId == _1)
+			if (value.LevelId != p2 && value.UsedAssistId == p1)
 			{
 				return true;
 			}
@@ -60,32 +60,32 @@ public class EightDiagramDataContainerBase : IEightDiagramDataContainerBase
 		return false;
 	}
 
-	public IEnumerable<int> _0024gXe(int _1)
+	public IEnumerable<int> _0024vYe(int p1)
 	{
-		foreach (EightDiagramFightRecord value in _0024XRb.m_fightRecords.Values)
+		foreach (EightDiagramFightRecord value in _0024usb.m_fightRecords.Values)
 		{
-			if (value.LevelId != _1)
+			if (value.LevelId != p1)
 			{
 				yield return value.UsedAssistId;
 			}
 		}
 	}
 
-	public void _0024GXe(int _1)
+	public void _0024VYe(int p1)
 	{
-		if (_0024XRb.m_fightRecords.Remove(_1))
+		if (_0024usb.m_fightRecords.Remove(p1))
 		{
-			_0024XRb._0024uGd();
+			_0024usb._0024wHd();
 		}
 	}
 
-	public bool _0024hXe(int _1, bool _1)
+	public bool _0024wYe(int p1, bool p2)
 	{
-		if (!_0024XRb.m_rewardInfos.TryGetValue(_1, out var value))
+		if (!_0024usb.m_rewardInfos.TryGetValue(p1, out var value))
 		{
 			return false;
 		}
-		if (!_1)
+		if (!p2)
 		{
 			return value.GotNormalReward;
 		}

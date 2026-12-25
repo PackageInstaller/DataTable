@@ -14,8 +14,8 @@ public class BattleWinConditionState
 
 	public bool m_isMatch;
 
-	public BattleWinConditionState(ConfigDataBattleWinConditionInfo _1)
+	public BattleWinConditionState(ConfigDataBattleWinConditionInfo p1)
 	{
-		m_confInfo = _1;
+		m_confInfo = p1;
 	}
 }

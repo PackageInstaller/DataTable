@@ -5,15 +5,15 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillDisperseBuf : ActorSkillNonNormalAttackBase
 {
-	public ActorSkillDisperseBuf(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillDisperseBuf(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024eTC(BattleGrid p1, bool p2 = false, List<int> p3 = null)
 	{
-		_0024TtC();
-		int num = m_conf.FuncParams.get_Item(0);
+		_0024TuC();
+		int p4 = m_conf.FuncParams.get_Item(0);
 		BufCategory[] array = new BufCategory[m_conf.FuncParams.Count - 1];
 		for (int i = 1; i < m_conf.FuncParams.Count; i++)
 		{
@@ -21,7 +21,7 @@ public class ActorSkillDisperseBuf : ActorSkillNonNormalAttackBase
 		}
 		foreach (BattleActorBase skillPipeTarget in m_skillPipeTargetList)
 		{
-			skillPipeTarget._0024hGC(array, num, _1: true, null, _1: false);
+			skillPipeTarget._0024dHC(array, p4, p3: true);
 		}
 	}
 }

@@ -13,11 +13,11 @@ public class GetChasmNodeRewardReqNetwork : NetWorkTaskBase
 
 	public List<BagItem> RewardItems { get; private set; }
 
-	public GetChasmNodeRewardReqNetwork(int _1, int _1)
-		: base(10f, true, false)
+	public GetChasmNodeRewardReqNetwork(int p1, int p2)
+		: base(10f, p2: true, p3: false)
 	{
-		m_chasmId = _1;
-		m_nodeId = _1;
+		m_chasmId = p1;
+		m_nodeId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -48,10 +48,10 @@ public class GetChasmNodeRewardReqNetwork : NetWorkTaskBase
 		return flag | projectUPlayerContext.SendGetChasmNodeRewardReq(m_chasmId, m_nodeId);
 	}
 
-	private void OnGetChasmNodeRewardAck(int _1, List<BagItem> _1)
+	private void OnGetChasmNodeRewardAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		RewardItems = _1;
+		Result = p1;
+		RewardItems = p2;
 		OnTransactionComplete();
 	}
 }

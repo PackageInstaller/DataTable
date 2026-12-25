@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class DunHuangMainUITask(string _1) : UITask(typeof(DunHuangMainUITask).Name)
+public class DunHuangMainUITask(string p1) : UITask(typeof(DunHuangMainUITask).Name)
 {
 	public DunHuangMainUIController m_mainCtrl;
 
@@ -54,10 +54,10 @@ public class DunHuangMainUITask(string _1) : UITask(typeof(DunHuangMainUITask).N
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static DunHuangMainUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static DunHuangMainUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(DunHuangMainUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is DunHuangMainUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(DunHuangMainUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is DunHuangMainUITask result))
 		{
 			Debug.LogError("start DunHuangMainUITask error! ");
 			return null;
@@ -65,16 +65,16 @@ public class DunHuangMainUITask(string _1) : UITask(typeof(DunHuangMainUITask).N
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_JiuSeLu");
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_JiuSeLu");
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -126,16 +126,16 @@ public class DunHuangMainUITask(string _1) : UITask(typeof(DunHuangMainUITask).N
 		{
 			return;
 		}
-		m_mainBguiController.SetActiveSafely(_1: false);
+		m_mainBguiController.SetActiveSafely(p2: false);
 		if (IsFirstEnter())
 		{
-			ConfigDataUnrealSeaSetting  = null;
-			DunHuangHelper.GetConfList(ref );
-			if ( == null)
+			ConfigDataUnrealSeaSetting p = null;
+			DunHuangHelper.GetConfList(ref p);
+			if (p == null)
 			{
 				return;
 			}
-			ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(.Video);
+			ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(p.Video);
 			if (configDataCutInVideo != null)
 			{
 				CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, () =>
@@ -156,40 +156,40 @@ public class DunHuangMainUITask(string _1) : UITask(typeof(DunHuangMainUITask).N
 
 	private void ShowProcess()
 	{
-		PlayUIProcess(m_mainCtrl.ShowMainUI(_1: true));
-		m_mainBguiController.SetActiveSafely(_1: true);
+		PlayUIProcess(m_mainCtrl.ShowMainUI(p1: true));
+		m_mainBguiController.SetActiveSafely(p2: true);
 		m_mainBguiController.ShowAnim(DunHuangHelper.IsAllDunHuangStagesComplete());
 	}
 
 	public bool IsFirstEnter()
 	{
 		ILBOperationalActivityBase activityInfo = DunHuangHelper.GetActivityInfo();
-		if (activityInfo != null && !m_playerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_DunHuang, activityInfo._0024pIe()))
+		if (activityInfo != null && !m_playerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_DunHuang, activityInfo._0024eke()))
 		{
-			m_playerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_DunHuang, activityInfo._0024pIe());
+			m_playerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_DunHuang, activityInfo._0024eke());
 			return true;
 		}
 		return false;
 	}
 
-	private void OnReturnBtnClick(UIControllerBase _1)
+	private void OnReturnBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnReturnBtnClick");
-		m_mainBguiController.SetActiveSafely(_1: false);
-		PlayUIProcess(m_mainCtrl.ShowMainUI(_1: false), _1: true, delegate
+		m_mainBguiController.SetActiveSafely(p2: false);
+		PlayUIProcess(m_mainCtrl.ShowMainUI(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnQiChengBtnClick(UIControllerBase _1)
+	private void OnQiChengBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnQiChengBtnClick");
 		if (DunHuangHelper.GetActivityInfo() != null)
 		{
-			m_mainBguiController.SetActiveSafely(_1: false);
-			DunHuangChapterUITask.StartUITask(m_currIntent, DunHuangHelper.GetFirstUnlockedLevel(), delegate
+			m_mainBguiController.SetActiveSafely(p2: false);
+			DunHuangChapterUITask.StartUITask(m_currIntent, DunHuangHelper.GetFirstUnlockedLevel(), (bool flag) =>
 			{
 				DunHuangHelper.SetChapterListRedPoint();
 				Pause();
@@ -201,10 +201,10 @@ public class DunHuangMainUITask(string _1) : UITask(typeof(DunHuangMainUITask).N
 		}
 	}
 
-	private void OnRepairBtnClick(UIControllerBase _1)
+	private void OnRepairBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnRepairBtnClick");
-		m_mainBguiController.SetActiveSafely(_1: false);
+		m_mainBguiController.SetActiveSafely(p2: false);
 		FillColorMainUITask.StartUITask(CurrentIntent, (bool flag) =>
 		{
 			if (flag)
@@ -214,23 +214,23 @@ public class DunHuangMainUITask(string _1) : UITask(typeof(DunHuangMainUITask).N
 		});
 	}
 
-	private void OnSummonBtnClick(UIControllerBase _1)
+	private void OnSummonBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnSummonBtnClick");
 		OperateActivityUIUtil.JumpToSelectCard(OperationalActivityType.OperationalActivityType_DunHuang, m_currIntent, Stop);
 	}
 
-	private void OnCatStoreBtnClick(UIControllerBase _1)
+	private void OnCatStoreBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnCatStoreBtnClick");
-		int num = DunHuangHelper.GetActivityInfo()?._0024pIe() ?? 0;
-		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(num);
+		int p2 = DunHuangHelper.GetActivityInfo()?._0024eke() ?? 0;
+		int? storeId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(p2);
 		if (!storeId.HasValue)
 		{
-			Debug.LogError("DunHuangMainUITask storeId is null ! ActivityId=" + num);
+			Debug.LogError("DunHuangMainUITask storeId is null ! ActivityId=" + p2);
 			return;
 		}
-		m_mainBguiController.SetActiveSafely(_1: false);
+		m_mainBguiController.SetActiveSafely(p2: false);
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			ActivityStoreExchangeUITask.StartTask(storeId.Value, m_currIntent, () =>
@@ -241,12 +241,12 @@ public class DunHuangMainUITask(string _1) : UITask(typeof(DunHuangMainUITask).N
 		});
 	}
 
-	private void OnChallengeBtnClick(UIControllerBase _1)
+	private void OnChallengeBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnChallengeBtnClick");
-		if (XianJianChallengeUtils.CheckXianJianChallenge(_1: true))
+		if (XianJianChallengeUtils.CheckXianJianChallenge(p1: true))
 		{
-			m_mainBguiController.SetActiveSafely(_1: false);
+			m_mainBguiController.SetActiveSafely(p2: false);
 			if (XianJianChallengeUITask.StartUITask(m_currIntent) != null)
 			{
 				Pause();

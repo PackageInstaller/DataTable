@@ -8,7 +8,7 @@ public class EnclosureBufLevelUpProcessClip : ActionProcessClip
 	{
 		if (m_actionProcess is ActionProcessEnclosureBufLevelUp actionProcessEnclosureBufLevelUp && !isInstant)
 		{
-			Singleton<EventManager>.Instance._0024WNb(EventID.BattleEvent_EnclosureSkillChange, actionProcessEnclosureBufLevelUp.m_curEnclosureBuf, (int)actionProcessEnclosureBufLevelUp.m_level, (int)actionProcessEnclosureBufLevelUp.m_lifeTime);
+			Singleton<EventManager>.Instance._0024COb(EventID.BattleEvent_EnclosureSkillChange, actionProcessEnclosureBufLevelUp.m_curEnclosureBuf, (int)actionProcessEnclosureBufLevelUp.m_level, (int)actionProcessEnclosureBufLevelUp.m_lifeTime);
 		}
 		End();
 	}

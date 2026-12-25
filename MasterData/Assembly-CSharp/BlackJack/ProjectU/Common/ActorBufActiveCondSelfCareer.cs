@@ -6,18 +6,18 @@ public class ActorBufActiveCondSelfCareer : ActorBufActiveCondBase
 {
 	private readonly CareerType _0024Dh;
 
-	public ActorBufActiveCondSelfCareer(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondSelfCareer(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024Dh = (CareerType)_1.CondParam1;
+		_0024Dh = (CareerType)p1.CondParam1;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		BattleActorChar battleActorChar = _1._0024al();
+		BattleActorChar battleActorChar = p1._0024al();
 		if (battleActorChar != null)
 		{
-			return battleActorChar._0024eFC() == _0024Dh;
+			return battleActorChar._0024ZgC() == _0024Dh;
 		}
 		return false;
 	}

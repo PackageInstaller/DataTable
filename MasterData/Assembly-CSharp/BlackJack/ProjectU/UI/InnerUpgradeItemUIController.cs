@@ -62,13 +62,13 @@ public class InnerUpgradeItemUIController : MonoBehaviour, IInnerUpgradeItemUICo
 		}
 	}
 
-	public void UpdateView(int _1, ConfigDataInnerPowerUnitInfo _1, InnerPowerBranch _1)
+	public void UpdateView(int p1, ConfigDataInnerPowerUnitInfo p2, InnerPowerBranch p3)
 	{
-		m_charId = _1;
-		InnerInfo = _1;
-		m_selectBranch = _1;
-		InnerUnitType = CharacterInnerUIUtil.GetInnerTypeWrap(_1, InnerInfo);
-		InnerSkillInfo = CharacterInnerUIUtil.GetInnerSkill(_1, InnerInfo);
+		m_charId = p1;
+		InnerInfo = p2;
+		m_selectBranch = p3;
+		InnerUnitType = CharacterInnerUIUtil.GetInnerTypeWrap(p1, InnerInfo);
+		InnerSkillInfo = CharacterInnerUIUtil.GetInnerSkill(p1, InnerInfo);
 		UpdateGroupActive();
 		UpdateIcon();
 		UpdateState();
@@ -80,30 +80,30 @@ public class InnerUpgradeItemUIController : MonoBehaviour, IInnerUpgradeItemUICo
 		m_stateSelectCtrl.SetToUIStateExtra("Normal");
 	}
 
-	public void OpenUnitInfo(int _1 = 0)
+	public void OpenUnitInfo(int p1 = 0)
 	{
 		m_stateSelectCtrl.SetToUIStateExtra("Selected");
 	}
 
-	public void GetActiveEffects(List<UIPlayingEffectInfo> _1, bool _1 = true)
+	public void GetActiveEffects(List<UIPlayingEffectInfo> p1, bool p2 = true)
 	{
-		if (_1 != null && ((IsLockUIState() & _1) || !_1))
+		if (p1 != null && ((IsLockUIState() & p2) || !p2))
 		{
-			_1.Add(new UIPlayingEffectInfo(m_stateCtrl, "Active", false, true));
+			p1.Add(new UIPlayingEffectInfo(m_stateCtrl, "Active", p3: false, p4: true));
 			CommonUIStateController commonUIStateController = null;
 			commonUIStateController = ((m_activeEffectGroup.childCount >= 1) ? m_activeEffectGroup.GetChild(0).gameObject.GetComponent<CommonUIStateController>() : GameObjectUtility.CreateObject(m_innerItemActiveEffect, m_activeEffectGroup).gameObject.GetComponent<CommonUIStateController>());
 			if (null != commonUIStateController)
 			{
-				_1.Add(new UIPlayingEffectInfo(commonUIStateController, "Active", false, true));
+				p1.Add(new UIPlayingEffectInfo(commonUIStateController, "Active", p3: false, p4: true));
 			}
 		}
 	}
 
-	public void GetOpenEffects(List<UIPlayingEffectInfo> _1, bool _1 = true)
+	public void GetOpenEffects(List<UIPlayingEffectInfo> p1, bool p2 = true)
 	{
-		if (_1 != null && ((IsLockUIState() & _1) || !_1))
+		if (p1 != null && ((IsLockUIState() & p2) || !p2))
 		{
-			_1.Add(new UIPlayingEffectInfo(m_stateCtrl, "Open", false, true));
+			p1.Add(new UIPlayingEffectInfo(m_stateCtrl, "Open", p3: false, p4: true));
 		}
 	}
 
@@ -143,7 +143,7 @@ public class InnerUpgradeItemUIController : MonoBehaviour, IInnerUpgradeItemUICo
 		{
 		case InnerPowerUnitTypeWrap.SSKILL:
 		{
-			empty = ((InnerSkillInfo != null) ? SkillUIInfo._0024atb(InnerSkillInfo.Id, InnerSkillInfo.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill) : string.Empty);
+			empty = ((InnerSkillInfo != null) ? SkillUIInfo._0024HTb(InnerSkillInfo.Id, InnerSkillInfo.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill) : string.Empty);
 			IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(m_charId);
 			m_iconImage.sprite = AssetUtility.GetSprite(CommonUtility.GetEffectSkinSkillIcon(staticActor, empty));
 			num = 1f;
@@ -183,11 +183,11 @@ public class InnerUpgradeItemUIController : MonoBehaviour, IInnerUpgradeItemUICo
 		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(m_charId);
 		if (InnerUnitType != InnerPowerUnitTypeWrap.Error)
 		{
-			int  = 0;
+			int p = 0;
 			bool flag = false;
 			InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(m_charId, InnerInfo);
 			bool flag2 = CharacterInnerUIUtil.GetCurInnerLevel(m_charId, innerPowerBranch) >= CharacterInnerUIUtil.GetInnerLevel(m_charId, InnerInfo);
-			flag = staticActor != null && staticActor._0024WLd(innerPowerBranch, out ) && CharacterInnerUIUtil.IsNextInnerUnit(m_charId, innerPowerBranch, InnerInfo);
+			flag = staticActor != null && staticActor._0024YMd(innerPowerBranch, out p) && CharacterInnerUIUtil.IsNextInnerUnit(m_charId, innerPowerBranch, InnerInfo);
 			if (flag2)
 			{
 				m_stateCtrl.SetToUIStateExtra("Open");

@@ -16,7 +16,7 @@ public class AbstractNode
 		return null;
 	}
 
-	public virtual object getAttr(string _1)
+	public virtual object getAttr(string p1)
 	{
 		Dictionary<string, object> dictionary = new Dictionary<string, object>
 		{
@@ -48,14 +48,14 @@ public class AbstractNode
 				}
 			}
 		};
-		if (!dictionary.ContainsKey(_1))
+		if (!dictionary.ContainsKey(p1))
 		{
 			return null;
 		}
-		return dictionary.get_Item(_1);
+		return dictionary.get_Item(p1);
 	}
 
-	public virtual void setAttr(string _1, object _1)
+	public virtual void setAttr(string p1, object p2)
 	{
 	}
 

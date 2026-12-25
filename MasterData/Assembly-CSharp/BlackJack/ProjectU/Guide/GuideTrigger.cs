@@ -48,38 +48,38 @@ public abstract class GuideTrigger : ClassPoolObj
 	{
 	}
 
-	public void SetTrigger(int _1, ConfigDataUserGuideStep _1, Action<int> _1)
+	public void SetTrigger(int p1, ConfigDataUserGuideStep p2, Action<int> p3)
 	{
-		m_id = _1;
-		m_type = _1.TriggerType;
-		m_prmList = _1.TriggerParamList;
-		AppendConditionInfoList(_1.TriggerConditionList);
-		m_actionOnTriggered = _1;
+		m_id = p1;
+		m_type = p2.TriggerType;
+		m_prmList = p2.TriggerParamList;
+		AppendConditionInfoList(p2.TriggerConditionList);
+		m_actionOnTriggered = p3;
 		OnSetTrigger();
 	}
 
-	public void SetTrigger(int _1, UserGuideTriggerType _1, List<string> _1, List<UserGuideTriggerConditionInfo> _1, Action<int> _1)
+	public void SetTrigger(int p1, UserGuideTriggerType p2, List<string> p3, List<UserGuideTriggerConditionInfo> p4, Action<int> p5)
 	{
-		m_id = _1;
-		m_type = _1;
-		m_prmList = _1;
-		AppendConditionInfoList(_1);
-		m_actionOnTriggered = _1;
+		m_id = p1;
+		m_type = p2;
+		m_prmList = p3;
+		AppendConditionInfoList(p4);
+		m_actionOnTriggered = p5;
 		OnSetTrigger();
 	}
 
-	public void AppendConditionInfoList(List<UserGuideTriggerConditionInfo> _1)
+	public void AppendConditionInfoList(List<UserGuideTriggerConditionInfo> p1)
 	{
-		m_conditionInfoList.AddRange(_1);
+		m_conditionInfoList.AddRange(p1);
 	}
 
-	public bool TryTrigger(List<string> _1)
+	public bool TryTrigger(List<string> p1)
 	{
 		if (this.IsReleased())
 		{
 			return false;
 		}
-		if (CheckSameParamList(_1) && CheckCondition())
+		if (CheckSameParamList(p1) && CheckCondition())
 		{
 			Trigger();
 			return true;
@@ -87,13 +87,13 @@ public abstract class GuideTrigger : ClassPoolObj
 		return false;
 	}
 
-	public bool TryTriggerContain(string _1)
+	public bool TryTriggerContain(string p1)
 	{
 		if (this.IsReleased())
 		{
 			return false;
 		}
-		if (ContainsParam(_1) && CheckCondition())
+		if (ContainsParam(p1) && CheckCondition())
 		{
 			Trigger();
 			return true;
@@ -146,19 +146,19 @@ public abstract class GuideTrigger : ClassPoolObj
 		}
 	}
 
-	private bool CheckSameParamList(List<string> _1)
+	private bool CheckSameParamList(List<string> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return m_prmList.Count == 0;
 		}
-		if (m_prmList.Count != _1.Count)
+		if (m_prmList.Count != p1.Count)
 		{
 			return false;
 		}
 		for (int i = 0; i < m_prmList.Count; i++)
 		{
-			if (m_prmList.get_Item(i) != _1.get_Item(i))
+			if (m_prmList.get_Item(i) != p1.get_Item(i))
 			{
 				return false;
 			}
@@ -166,11 +166,11 @@ public abstract class GuideTrigger : ClassPoolObj
 		return true;
 	}
 
-	protected bool ContainsParam(string _1, int _1 = 0)
+	protected bool ContainsParam(string p1, int p2 = 0)
 	{
-		for (int i = _1; i < m_prmList.Count; i++)
+		for (int i = p2; i < m_prmList.Count; i++)
 		{
-			if (_1 == m_prmList.get_Item(i))
+			if (p1 == m_prmList.get_Item(i))
 			{
 				return true;
 			}
@@ -178,16 +178,16 @@ public abstract class GuideTrigger : ClassPoolObj
 		return false;
 	}
 
-	protected T GetParam<T>(int _1)
+	protected T GetParam<T>(int p1)
 	{
-		if (m_prmList != null && _1 >= 0 && _1 < m_prmList.Count && BasicTypeMethodUtility.TryParse<T>(m_prmList.get_Item(_1), out var _2))
+		if (m_prmList != null && p1 >= 0 && p1 < m_prmList.Count && BasicTypeMethodUtility.TryParse<T>(m_prmList.get_Item(p1), out var p2))
 		{
-			return _2;
+			return p2;
 		}
 		return default;
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (m_triggerWaitOneTick)
 		{

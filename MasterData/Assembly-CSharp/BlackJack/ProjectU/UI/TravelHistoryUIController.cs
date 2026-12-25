@@ -144,19 +144,19 @@ public class TravelHistoryUIController : UIControllerBase
 		m_rewardTagCtrlList2.Clear();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void RefreshPageNum(int _1, int _1)
+	public void RefreshPageNum(int p1, int p2)
 	{
-		if (_1 > 0)
+		if (p2 > 0)
 		{
-			m_txtPageNum.text = _1 + "/" + _1;
-			m_btnLeft.interactable = _1 > 1;
-			m_btnRight.interactable = _1 < _1;
+			m_txtPageNum.text = p1 + "/" + p2;
+			m_btnLeft.interactable = p1 > 1;
+			m_btnRight.interactable = p1 < p2;
 		}
 		else
 		{
@@ -166,26 +166,26 @@ public class TravelHistoryUIController : UIControllerBase
 		}
 	}
 
-	public void SetTimestampText(DateTime _1)
+	public void SetTimestampText(DateTime p1)
 	{
-		string timestampText = $"{_1.Year:D4}.{_1.Month:D2}.{_1.Day:D2} {_1.Hour:D2}:{_1.Minute:D2}";
+		string timestampText = $"{p1.Year:D4}.{p1.Month:D2}.{p1.Day:D2} {p1.Hour:D2}:{p1.Minute:D2}";
 		SetTimestampText(timestampText);
 	}
 
-	public void SetTimestampText(string _1)
+	public void SetTimestampText(string p1)
 	{
-		m_txtTimestamp.text = _1;
+		m_txtTimestamp.text = p1;
 	}
 
-	public void SetTravelTimeText(double _1)
+	public void SetTravelTimeText(double p1)
 	{
-		m_txtTravelTime.SetTextSafely(TravelUIUtility.GetFormatTravelTime(_1));
+		m_txtTravelTime.SetTextSafely(TravelUIUtility.GetFormatTravelTime(p1));
 	}
 
 	public TravelLogCard CreateLogCard()
 	{
 		TravelLogCard travelLogCard = GameObjectUtility.AddControllerToGameObject<TravelLogCard>(GameObjectInstanteUtil.Instantiate(m_prefabCard, m_layout.transform));
-		travelLogCard.Initlize("TravelLogCard", _1: true);
+		travelLogCard.Initlize("TravelLogCard", p2: true);
 		m_cards.Add(travelLogCard);
 		return travelLogCard;
 	}
@@ -194,20 +194,20 @@ public class TravelHistoryUIController : UIControllerBase
 	{
 		foreach (TravelLogCard card in m_cards)
 		{
-			card.SetActive(_1: false);
+			card.SetActive(p1: false);
 		}
 	}
 
-	public void ShowHeroItems(List<int> _1)
+	public void ShowHeroItems(List<int> p1)
 	{
 		HideAllHeroItems();
-		int num = _1?.Count ?? 0;
+		int num = p1?.Count ?? 0;
 		for (int i = 0; i < num && i < m_heroItems.Count; i++)
 		{
 			TravelHeroItem travelHeroItem = m_heroItems.get_Item(i);
-			int num2 = _1.get_Item(i);
-			travelHeroItem.SetActive(_1: true);
-			UIUtility.SetSmallHeadIcon(travelHeroItem.m_imgIcon, travelHeroItem.m_imgQualityBg, num2);
+			int p2 = p1.get_Item(i);
+			travelHeroItem.SetActive(p1: true);
+			UIUtility.SetSmallHeadIcon(travelHeroItem.m_imgIcon, travelHeroItem.m_imgQualityBg, p2);
 		}
 	}
 
@@ -215,7 +215,7 @@ public class TravelHistoryUIController : UIControllerBase
 	{
 		foreach (TravelHeroItem heroItem in m_heroItems)
 		{
-			heroItem.SetActive(_1: false);
+			heroItem.SetActive(p1: false);
 		}
 	}
 
@@ -223,15 +223,15 @@ public class TravelHistoryUIController : UIControllerBase
 	{
 		foreach (TravelLogAchievementItem achievementCard in m_achievementCards)
 		{
-			achievementCard.SetActive(_1: false);
+			achievementCard.SetActive(p1: false);
 		}
 	}
 
-	public void SetupRewardsDummyPoints(int _1, int _1)
+	public void SetupRewardsDummyPoints(int p1, int p2)
 	{
 		Transform transform = null;
 		GameObject gameObject = null;
-		switch (_1)
+		switch (p2)
 		{
 		case 1:
 			transform = m_rewardLayout1;
@@ -249,22 +249,22 @@ public class TravelHistoryUIController : UIControllerBase
 			Debug.LogError("Not find dummy!");
 		}
 		int num = transform.childCount - 1;
-		if (num < _1)
+		if (num < p1)
 		{
-			for (int i = 0; i < _1 - num; i++)
+			for (int i = 0; i < p1 - num; i++)
 			{
-				UnityEngine.Object.Instantiate(gameObject, transform).SetActiveSafely(_1: true);
+				UnityEngine.Object.Instantiate(gameObject, transform).SetActiveSafely(p2: true);
 			}
 		}
 	}
 
-	public void AdjustRewardTagPos(RewardItemWithTagUIController _1, RewardItemWithTagUIController.ERewardState _1)
+	public void AdjustRewardTagPos(RewardItemWithTagUIController p1, RewardItemWithTagUIController.ERewardState p2)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case RewardItemWithTagUIController.ERewardState.Travel:
 		{
-			Transform transform2 = _1.m_rewardStateCtrl.transform.Find("TravelledImage");
+			Transform transform2 = p1.m_rewardStateCtrl.transform.Find("TravelledImage");
 			if ((bool)transform2)
 			{
 				(transform2.transform as RectTransform).anchoredPosition = new Vector2(130f, 110f);
@@ -273,7 +273,7 @@ public class TravelHistoryUIController : UIControllerBase
 		}
 		case RewardItemWithTagUIController.ERewardState.Unexpected:
 		{
-			Transform transform = _1.m_rewardStateCtrl.transform.Find("WindFallImage");
+			Transform transform = p1.m_rewardStateCtrl.transform.Find("WindFallImage");
 			if ((bool)transform)
 			{
 				(transform.transform as RectTransform).anchoredPosition = new Vector2(130f, 110f);

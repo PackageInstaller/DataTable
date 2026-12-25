@@ -79,13 +79,13 @@ public sealed class ConfigParams : IMessage<ConfigParams>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigParams(ConfigParams _1)
+	public ConfigParams(ConfigParams p1)
 		: this()
 	{
-		Scale_ = _1.Scale_;
-		Disturb_ = _1.Disturb_;
-		LifeTime_ = _1.LifeTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Scale_ = p1.Scale_;
+		Disturb_ = p1.Disturb_;
+		LifeTime_ = p1.LifeTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -95,35 +95,35 @@ public sealed class ConfigParams : IMessage<ConfigParams>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigParams);
+		return Equals(p1 as ConfigParams);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigParams _1)
+	public bool Equals(ConfigParams p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Scale, _1.Scale))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Scale, p1.Scale))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Disturb, _1.Disturb))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(Disturb, p1.Disturb))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(LifeTime, _1.LifeTime))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(LifeTime, p1.LifeTime))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -156,26 +156,26 @@ public sealed class ConfigParams : IMessage<ConfigParams>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Scale != 0f)
 		{
-			_1.WriteRawTag(13);
-			_1.WriteFloat(Scale);
+			p1.WriteRawTag(13);
+			p1.WriteFloat(Scale);
 		}
 		if (Disturb != 0f)
 		{
-			_1.WriteRawTag(21);
-			_1.WriteFloat(Disturb);
+			p1.WriteRawTag(21);
+			p1.WriteFloat(Disturb);
 		}
 		if (LifeTime != 0f)
 		{
-			_1.WriteRawTag(29);
-			_1.WriteFloat(LifeTime);
+			p1.WriteRawTag(29);
+			p1.WriteFloat(LifeTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -203,45 +203,45 @@ public sealed class ConfigParams : IMessage<ConfigParams>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigParams _1)
+	public void MergeFrom(ConfigParams p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Scale != 0f)
+			if (p1.Scale != 0f)
 			{
-				Scale = _1.Scale;
+				Scale = p1.Scale;
 			}
-			if (_1.Disturb != 0f)
+			if (p1.Disturb != 0f)
 			{
-				Disturb = _1.Disturb;
+				Disturb = p1.Disturb;
 			}
-			if (_1.LifeTime != 0f)
+			if (p1.LifeTime != 0f)
 			{
-				LifeTime = _1.LifeTime;
+				LifeTime = p1.LifeTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 13u:
-				Scale = _1.ReadFloat();
+				Scale = p1.ReadFloat();
 				break;
 			case 21u:
-				Disturb = _1.ReadFloat();
+				Disturb = p1.ReadFloat();
 				break;
 			case 29u:
-				LifeTime = _1.ReadFloat();
+				LifeTime = p1.ReadFloat();
 				break;
 			}
 		}

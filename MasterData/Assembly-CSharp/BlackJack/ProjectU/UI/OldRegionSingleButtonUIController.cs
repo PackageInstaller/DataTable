@@ -34,18 +34,18 @@ public class OldRegionSingleButtonUIController : UIControllerBase
 
 	public event Action<OldRegionSingleButtonUIController> EventClickAction;
 
-	public void ShowView(ConfigDataOldRegionLevelInfo _1)
+	public void ShowView(ConfigDataOldRegionLevelInfo p1)
 	{
-		ConfRegionLevelInfo = _1;
-		m_bigBossImage.sprite = AssetUtility.GetSprite(_1.Icon);
-		int _2 = 0;
-		OldRegionUtils.GetBattleAchCount(_1.BattleSceneId, out var _3, out _2);
-		IsPass = GameStaticVar.gamePlayer._0024Nae(_1.ID);
-		CanIn = OldRegionUtils.CanSinlgeLevelIn(_1);
+		ConfRegionLevelInfo = p1;
+		m_bigBossImage.sprite = AssetUtility.GetSprite(p1.Icon);
+		int p2 = 0;
+		OldRegionUtils.GetBattleAchCount(p1.BattleSceneId, out var p3, out p2);
+		IsPass = GameStaticVar.gamePlayer._0024Pbe(p1.ID);
+		CanIn = OldRegionUtils.CanSinlgeLevelIn(p1);
 		if (CanIn)
 		{
 			m_panelState.SetToUIStateExtra("Normal");
-			m_stamp.SetActiveSafely(_3 == _2 && IsPass);
+			m_stamp.SetActiveSafely(p3 == p2 && IsPass);
 		}
 		else
 		{

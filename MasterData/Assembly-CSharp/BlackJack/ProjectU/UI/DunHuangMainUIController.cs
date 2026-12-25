@@ -49,12 +49,12 @@ public class DunHuangMainUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_mainUIState = GetComponent<CommonUIStateController>();
 		m_qichengUIState.Init();
-		m_qichengUIState.Play("qicheng", 0f, true);
+		m_qichengUIState.Play("qicheng", 0f, p3: true);
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -67,25 +67,25 @@ public class DunHuangMainUIController : UIControllerBase
 	public void UpdateRedPoint()
 	{
 		DunHuangHelper.UpdateRedPoint();
-		m_challengeButtonUIState.SetToUIStateExtra(XianJianChallengeUtils.CheckXianJianChallenge(_1: false) ? "Normal" : "Lock");
-		int num = ((DunHuangHelper.GetActivityInfo() != null) ? DunHuangHelper.GetActivityInfo()._0024pIe() : 0);
-		m_storeRedMark.SetActiveSafely(StrangeMazeUtil.HasExchangeNewGood(num));
+		m_challengeButtonUIState.SetToUIStateExtra(XianJianChallengeUtils.CheckXianJianChallenge(p1: false) ? "Normal" : "Lock");
+		int p = ((DunHuangHelper.GetActivityInfo() != null) ? DunHuangHelper.GetActivityInfo()._0024eke() : 0);
+		m_storeRedMark.SetActiveSafely(StrangeMazeUtil.HasExchangeNewGood(p));
 		foreach (RedPointComponent item in gameObject.GetComponentsInChildren<RedPointComponent>(includeInactive: true).ToList())
 		{
-			item._0024Fpb();
+			item._0024nPb();
 		}
 		SelectCardUITask.UpdateRedPoint();
 	}
 
 	private void UpdateSummonBtn()
 	{
-		m_summonButton.SetActiveSafely(_1: false);
+		m_summonButton.SetActiveSafely(p2: false);
 		ILBOperationalActivityBase activityInfo = DunHuangHelper.GetActivityInfo();
 		if (activityInfo == null)
 		{
 			return;
 		}
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(activityInfo._0024pIe());
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(activityInfo._0024eke());
 		if (configDataOperationalActivityInfo == null || configDataOperationalActivityInfo.OperationalActivityParms.Count == 0)
 		{
 			return;
@@ -97,19 +97,19 @@ public class DunHuangMainUIController : UIControllerBase
 			Debug.LogError("cardPoolConf == null: " + p);
 			return;
 		}
-		int  = 0;
-		if (configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024dxD(p, out ))
+		int p2 = 0;
+		if (configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024fyD(p, out p2))
 		{
-			m_summonButton.SetActiveSafely(_1: true);
+			m_summonButton.SetActiveSafely(p2: true);
 		}
-		else if (GameStaticVar.gamePlayer._0024zWD(p) <= GameStaticVar.playerContext.GetCurrServerTime())
+		else if (GameStaticVar.gamePlayer._0024byD(p) <= GameStaticVar.playerContext.GetCurrServerTime())
 		{
-			m_summonButton.SetActiveSafely(_1: false);
+			m_summonButton.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_summonButton.SetActiveSafely(_1: true);
+			m_summonButton.SetActiveSafely(p2: true);
 		}
-		m_summonButtonText.SetTextSafely(( == 3625) ? StringTableId.StringTableId_CardPoolEnter.GetString() : StringTableId.StringTableId_CardPoolUnlock.GetString());
+		m_summonButtonText.SetTextSafely((p2 == 3625) ? StringTableId.StringTableId_CardPoolEnter.GetString() : StringTableId.StringTableId_CardPoolUnlock.GetString());
 	}
 }

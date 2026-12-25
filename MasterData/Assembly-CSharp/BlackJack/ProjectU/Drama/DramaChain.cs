@@ -9,9 +9,9 @@ public class DramaChain : DramaBase
 
 	private readonly List<DramaBase> m_dramaList = new List<DramaBase>();
 
-	public void AddDramas(List<DramaBase> _1)
+	public void AddDramas(List<DramaBase> p1)
 	{
-		m_dramaList.AddRange(_1);
+		m_dramaList.AddRange(p1);
 	}
 
 	protected override void OnStart()
@@ -24,12 +24,12 @@ public class DramaChain : DramaBase
 		base.OnStart();
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		DramaBase dramaBase = m_dramaList.get_Item(m_currentDramaIndex);
 		if (dramaBase != null)
 		{
-			dramaBase.Tick(_1);
+			dramaBase.Tick(p1);
 			if (dramaBase.IsDramaEnd())
 			{
 				m_currentDramaIndex++;
@@ -58,20 +58,20 @@ public class DramaChain : DramaBase
 		}
 	}
 
-	public DramaBase FindDramaBase(string _1)
+	public DramaBase FindDramaBase(string p1)
 	{
 		DramaBase dramaBase = null;
 		foreach (DramaBase drama in m_dramaList)
 		{
 			if (drama is DramaParallel)
 			{
-				dramaBase = ((DramaParallel)drama).FindDramaBase(_1);
+				dramaBase = ((DramaParallel)drama).FindDramaBase(p1);
 			}
 			else if (drama is DramaChain)
 			{
-				dramaBase = ((DramaChain)drama).FindDramaBase(_1);
+				dramaBase = ((DramaChain)drama).FindDramaBase(p1);
 			}
-			else if (drama.Tag != null && drama.Tag.Equals(_1))
+			else if (drama.Tag != null && drama.Tag.Equals(p1))
 			{
 				dramaBase = drama;
 			}
@@ -150,7 +150,7 @@ public class DramaChain : DramaBase
 		return list;
 	}
 
-	public void Through(Action<DramaBase> _1)
+	public void Through(Action<DramaBase> p1)
 	{
 		foreach (DramaBase drama in m_dramaList)
 		{
@@ -158,15 +158,15 @@ public class DramaChain : DramaBase
 			DramaChain dramaChain = drama as DramaChain;
 			if (dramaParallel != null)
 			{
-				dramaParallel.Through(_1);
+				dramaParallel.Through(p1);
 			}
 			else if (drama is DramaChain)
 			{
-				dramaChain.Through(_1);
+				dramaChain.Through(p1);
 			}
 			else
 			{
-				_1(drama);
+				p1(drama);
 			}
 		}
 	}

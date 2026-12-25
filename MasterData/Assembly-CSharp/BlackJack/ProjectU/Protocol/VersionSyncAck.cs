@@ -44,11 +44,11 @@ public sealed class VersionSyncAck : IMessage<VersionSyncAck>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public VersionSyncAck(VersionSyncAck _1)
+	public VersionSyncAck(VersionSyncAck p1)
 		: this()
 	{
-		ServerVersion_ = _1.ServerVersion_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ServerVersion_ = p1.ServerVersion_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class VersionSyncAck : IMessage<VersionSyncAck>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as VersionSyncAck);
+		return Equals(p1 as VersionSyncAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(VersionSyncAck _1)
+	public bool Equals(VersionSyncAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ServerVersion != _1.ServerVersion)
+		if (ServerVersion != p1.ServerVersion)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class VersionSyncAck : IMessage<VersionSyncAck>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ServerVersion.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(ServerVersion);
+			p1.WriteRawTag(10);
+			p1.WriteString(ServerVersion);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class VersionSyncAck : IMessage<VersionSyncAck>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(VersionSyncAck _1)
+	public void MergeFrom(VersionSyncAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ServerVersion.Length != 0)
+			if (p1.ServerVersion.Length != 0)
 			{
-				ServerVersion = _1.ServerVersion;
+				ServerVersion = p1.ServerVersion;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				ServerVersion = _1.ReadString();
+				ServerVersion = p1.ReadString();
 			}
 		}
 	}

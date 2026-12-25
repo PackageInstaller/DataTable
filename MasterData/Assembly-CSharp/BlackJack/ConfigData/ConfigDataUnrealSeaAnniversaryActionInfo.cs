@@ -63,12 +63,12 @@ public sealed class ConfigDataUnrealSeaAnniversaryActionInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUnrealSeaAnniversaryActionInfo(ConfigDataUnrealSeaAnniversaryActionInfo _1)
+	public ConfigDataUnrealSeaAnniversaryActionInfo(ConfigDataUnrealSeaAnniversaryActionInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockLevelId_ = _1.UnlockLevelId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockLevelId_ = p1.UnlockLevelId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -78,31 +78,31 @@ public sealed class ConfigDataUnrealSeaAnniversaryActionInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUnrealSeaAnniversaryActionInfo);
+		return Equals(p1 as ConfigDataUnrealSeaAnniversaryActionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUnrealSeaAnniversaryActionInfo _1)
+	public bool Equals(ConfigDataUnrealSeaAnniversaryActionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UnlockLevelId != _1.UnlockLevelId)
+		if (UnlockLevelId != p1.UnlockLevelId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -131,21 +131,21 @@ public sealed class ConfigDataUnrealSeaAnniversaryActionInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UnlockLevelId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(UnlockLevelId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(UnlockLevelId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -169,38 +169,38 @@ public sealed class ConfigDataUnrealSeaAnniversaryActionInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUnrealSeaAnniversaryActionInfo _1)
+	public void MergeFrom(ConfigDataUnrealSeaAnniversaryActionInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.UnlockLevelId != 0)
+			if (p1.UnlockLevelId != 0)
 			{
-				UnlockLevelId = _1.UnlockLevelId;
+				UnlockLevelId = p1.UnlockLevelId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				UnlockLevelId = _1.ReadInt32();
+				UnlockLevelId = p1.ReadInt32();
 				break;
 			}
 		}

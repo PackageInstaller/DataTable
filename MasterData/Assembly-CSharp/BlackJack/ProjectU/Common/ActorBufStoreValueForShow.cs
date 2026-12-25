@@ -4,20 +4,20 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufStoreValueForShow : ActorBufBase, IActorBufStoreValueForShow
 {
-	public ActorBufStoreValueForShow(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufStoreValueForShow(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override void _0024CKC(BattleActorChar _1)
+	public override void _0024aLC(BattleActorChar p1)
 	{
-		if (m_owner._0024mgC(_0024bMC()) is IActorBufStoreValue actorBufStoreValue)
+		if (m_owner._0024ihC(_0024YnC()) is IActorBufStoreValue actorBufStoreValue)
 		{
-			m_owner._0024rab(m_owner, this, actorBufStoreValue._0024NmC());
+			m_owner._0024VAb(m_owner, this, actorBufStoreValue._0024lnC());
 		}
 	}
 
-	public int _0024bMC()
+	public int _0024YnC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}

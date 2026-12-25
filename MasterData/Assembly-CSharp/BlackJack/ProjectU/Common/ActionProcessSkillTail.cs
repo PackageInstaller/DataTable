@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActionProcessSkillTail : ActionProcess
 {
-	public ActionProcessSkillTail(int _1)
-		: base(_1)
+	public ActionProcessSkillTail(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_SkillTail;
 	}

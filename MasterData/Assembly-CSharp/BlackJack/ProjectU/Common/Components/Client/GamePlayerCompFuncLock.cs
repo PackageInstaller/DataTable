@@ -4,45 +4,45 @@ using BlackJack.ProjectU.Common.Components.Base;
 
 namespace BlackJack.ProjectU.Common.Components.Client;
 
-public class GamePlayerCompFuncLock(IGamePlayerCompOwner _1) : GamePlayerCompFuncLockBase(_1), IGamePlayerCompFuncLock, IGamePlayerCompFuncLockBase, IGamePlayerComp, IGamePlayerFuncLockBase, IGamePlayerFuncLock
+public class GamePlayerCompFuncLock(IGamePlayerCompOwner p1) : GamePlayerCompFuncLockBase(p1), IGamePlayerCompFuncLock, IGamePlayerCompFuncLockBase, IGamePlayerComp, IGamePlayerFuncLockBase, IGamePlayerFuncLock
 {
-	private readonly Dictionary<LockedGameFunction, List<LockGameFuncParam>> _0024BDb = new Dictionary<LockedGameFunction, List<LockGameFuncParam>>();
+	private readonly Dictionary<LockedGameFunction, List<LockGameFuncParam>> _0024zDb = new Dictionary<LockedGameFunction, List<LockGameFuncParam>>();
 
-	public void _0024oWd(LockedGameFunction _1, List<LockGameFuncParam> _1)
+	public void _0024qXd(LockedGameFunction p1, List<LockGameFuncParam> p2)
 	{
-		if (!_0024BDb.TryGetValue(_1, out var value))
+		if (!_0024zDb.TryGetValue(p1, out var value))
 		{
 			value = new List<LockGameFuncParam>();
-			value.AddRange(_1);
-			_0024BDb.Add(_1, value);
+			value.AddRange(p2);
+			_0024zDb.Add(p1, value);
 		}
 		else
 		{
 			value.Clear();
-			value.AddRange(_1);
+			value.AddRange(p2);
 		}
 	}
 
-	public IEnumerable<LockGameFuncParam> _0024OWd(LockedGameFunction _1)
+	public IEnumerable<LockGameFuncParam> _0024QXd(LockedGameFunction p1)
 	{
-		_0024BDb.TryGetValue(_1, out var value);
+		_0024zDb.TryGetValue(p1, out var value);
 		return value;
 	}
 
-	public override bool _0024pWd(LockedGameFunction _1, int _1, string _1 = null)
+	public override bool _0024rXd(LockedGameFunction p1, int p2, string p3 = null)
 	{
-		if (!_0024BDb.TryGetValue(_1, out var value))
+		if (!_0024zDb.TryGetValue(p1, out var value))
 		{
 			return false;
 		}
-		LockGameFuncParam lockGameFuncParam = value.Find((LockGameFuncParam lockGameFuncParam2) => lockGameFuncParam2.P1 == _1);
+		LockGameFuncParam lockGameFuncParam = value.Find((LockGameFuncParam lockGameFuncParam2) => lockGameFuncParam2.P1 == p2);
 		if (lockGameFuncParam == null)
 		{
 			return false;
 		}
-		if (_1 != null)
+		if (p3 != null)
 		{
-			return lockGameFuncParam.P2.Contains(_1);
+			return lockGameFuncParam.P2.Contains(p3);
 		}
 		return true;
 	}

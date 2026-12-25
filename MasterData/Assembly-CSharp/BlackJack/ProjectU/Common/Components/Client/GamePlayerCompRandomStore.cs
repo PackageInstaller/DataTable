@@ -6,14 +6,14 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompRandomStore : GamePlayerCompRandomStoreBase, IGamePlayerCompRandomStore, IGamePlayerComp, IGamePlayerRandomStore, IGamePlayerRandomStoreBase
 {
-	private IRandomStoresDataContainer _0024Keb;
+	private IRandomStoresDataContainer _0024iEb;
 
-	private IGamePlayerCompBasicCtx _0024leb;
+	private IGamePlayerCompBasicCtx _0024IEb;
 
-	private IGamePlayerCompBag _0024Leb;
+	private IGamePlayerCompBag _0024jEb;
 
-	public GamePlayerCompRandomStore(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompRandomStore(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -23,52 +23,52 @@ public class GamePlayerCompRandomStore : GamePlayerCompRandomStoreBase, IGamePla
 		{
 			return false;
 		}
-		_0024Keb = m_dcBase as IRandomStoresDataContainer;
-		_0024leb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtx>("BasicCtx");
-		_0024Leb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
+		_0024iEb = m_dcBase as IRandomStoresDataContainer;
+		_0024IEb = _0024NrB()._0024aQD<IGamePlayerCompBasicCtx>("BasicCtx");
+		_0024jEb = _0024NrB()._0024aQD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public override bool _0024kzd(int _1, out RandomStore _1, out int _1)
+	public override bool _0024maD(int p1, out RandomStore p2, out int p3)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataRandomStoreInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataRandomStoreInfo(p1) == null)
 		{
-			_1 = null;
-			_1 = 5000;
+			p2 = null;
+			p3 = 5000;
 			return false;
 		}
-		_1 = m_dcBase.GetRandomStore(_1);
-		_1 = 0;
+		p2 = m_dcBase.GetRandomStore(p1);
+		p3 = 0;
 		return true;
 	}
 
-	public void _0024Izd(RandomStore _1)
+	public void _0024KaD(RandomStore p1)
 	{
-		_0024Keb.OnRandomStoreGet(_1);
+		_0024iEb.OnRandomStoreGet(p1);
 	}
 
-	public void _0024jzd(RandomStore _1)
+	public void _0024laD(RandomStore p1)
 	{
-		_0024Keb.OnRandomStoreRefresh(_1);
-		_0024Leb._0024MhD(ItemType.ItemType_Currency, (int)_1._0024Skb(), _1._0024tkb(), GameFunctionType.GameFunctionType_RefreshStoreByCrystal);
+		_0024iEb.OnRandomStoreRefresh(p1);
+		_0024jEb._0024OiD(ItemType.ItemType_Currency, (int)p1._0024YKb(), p1._0024zKb(), GameFunctionType.GameFunctionType_RefreshStoreByCrystal);
 	}
 
-	public void _0024Jzd(int _1, int _1, int _1)
+	public void _0024LaD(int p1, int p2, int p3)
 	{
-		_0024Keb.OnBuyItemFromRandomStore(_1, _1);
-		RandomStore randomStore = _0024Keb.GetRandomStore(_1);
+		_0024iEb.OnBuyItemFromRandomStore(p1, p2);
+		RandomStore randomStore = _0024iEb.GetRandomStore(p1);
 		if (randomStore == null)
 		{
-			_0024HQB("randomStore not exists storeId={0}", _1);
+			_0024qrB("randomStore not exists storeId={0}", p1);
 		}
-		else if (randomStore._0024Tkb(_1) == null)
+		else if (randomStore._0024ZKb(p2) == null)
 		{
-			_0024HQB("randomStore not exists storeId={0} index={1}", _1, _1);
+			_0024qrB("randomStore not exists storeId={0} index={1}", p1, p2);
 		}
 		else
 		{
-			ConfigDataRandomStoreItemInfo configDataRandomStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataRandomStoreItemInfo(_1);
-			_0024Leb._0024MhD(ItemType.ItemType_Currency, (int)configDataRandomStoreItemInfo.CurrencyType, configDataRandomStoreItemInfo.Price, GameFunctionType.GameFunctionType_RandomStore);
+			ConfigDataRandomStoreItemInfo configDataRandomStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataRandomStoreItemInfo(p3);
+			_0024jEb._0024OiD(ItemType.ItemType_Currency, (int)configDataRandomStoreItemInfo.CurrencyType, configDataRandomStoreItemInfo.Price, GameFunctionType.GameFunctionType_RandomStore);
 		}
 	}
 }

@@ -26,11 +26,11 @@ public class SoulAbyssReinforceItemCtrl : UIControllerBase
 		m_clickBtn.onClick.AddListener(OnClick);
 	}
 
-	public void UpdateInfo(PlayerTeamBattleFormationInfo.ReInforceItem _1)
+	public void UpdateInfo(PlayerTeamBattleFormationInfo.ReInforceItem p1)
 	{
-		m_reinforceItem = _1;
+		m_reinforceItem = p1;
 		m_charImage.sprite = AssetUtility.GetSprite(UIUtility.GetPlayerSmallHeadIconImageName(m_reinforceItem.m_charId, m_reinforceItem.m_skinId));
-		UIUtility.SetCircleRarityImg((int)UIUtility.GetItemRarity(_1.m_charId, ItemType.ItemType_Character), m_rarityImage);
+		UIUtility.SetCircleRarityImg((int)UIUtility.GetItemRarity(p1.m_charId, ItemType.ItemType_Character), m_rarityImage);
 	}
 
 	private void OnClick()

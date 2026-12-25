@@ -251,7 +251,7 @@ public sealed class ConfigDataMoziContent : IMessage<ConfigDataMoziContent>, IMe
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string MoziBattleSectionUnlockDescStrKey
@@ -266,7 +266,7 @@ public sealed class ConfigDataMoziContent : IMessage<ConfigDataMoziContent>, IMe
 		}
 	}
 
-	public string MoziBattleSectionUnlockDesc => ConfigDataUtils._0024MGb(MoziBattleSectionUnlockDescStrKey);
+	public string MoziBattleSectionUnlockDesc => ConfigDataUtils._0024Shb(MoziBattleSectionUnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string MoziBossUnlockDescStrKey
@@ -281,7 +281,7 @@ public sealed class ConfigDataMoziContent : IMessage<ConfigDataMoziContent>, IMe
 		}
 	}
 
-	public string MoziBossUnlockDesc => ConfigDataUtils._0024MGb(MoziBossUnlockDescStrKey);
+	public string MoziBossUnlockDesc => ConfigDataUtils._0024Shb(MoziBossUnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string CoreTitleStrKey
@@ -296,7 +296,7 @@ public sealed class ConfigDataMoziContent : IMessage<ConfigDataMoziContent>, IMe
 		}
 	}
 
-	public string CoreTitle => ConfigDataUtils._0024MGb(CoreTitleStrKey);
+	public string CoreTitle => ConfigDataUtils._0024Shb(CoreTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string SkillTitleStrKey
@@ -311,7 +311,7 @@ public sealed class ConfigDataMoziContent : IMessage<ConfigDataMoziContent>, IMe
 		}
 	}
 
-	public string SkillTitle => ConfigDataUtils._0024MGb(SkillTitleStrKey);
+	public string SkillTitle => ConfigDataUtils._0024Shb(SkillTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string MissionRewardTipStrKey
@@ -326,7 +326,7 @@ public sealed class ConfigDataMoziContent : IMessage<ConfigDataMoziContent>, IMe
 		}
 	}
 
-	public string MissionRewardTip => ConfigDataUtils._0024MGb(MissionRewardTipStrKey);
+	public string MissionRewardTip => ConfigDataUtils._0024Shb(MissionRewardTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMoziContent()
@@ -334,27 +334,27 @@ public sealed class ConfigDataMoziContent : IMessage<ConfigDataMoziContent>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMoziContent(ConfigDataMoziContent _1)
+	public ConfigDataMoziContent(ConfigDataMoziContent p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Type_ = _1.Type_;
-		ActivityId_ = _1.ActivityId_;
-		LevelStartId_ = _1.LevelStartId_;
-		DailyTimes_ = _1.DailyTimes_;
-		BossUnlock_ = _1.BossUnlock_;
-		DialogBeforeActivity_ = _1.DialogBeforeActivity_;
-		DialogBeforeActivity2_ = _1.DialogBeforeActivity2_;
-		Video_ = _1.Video_;
-		Spine_ = _1.Spine_;
-		BGM_ = _1.BGM_;
-		NameStrKey_ = _1.NameStrKey_;
-		MoziBattleSectionUnlockDescStrKey_ = _1.MoziBattleSectionUnlockDescStrKey_;
-		MoziBossUnlockDescStrKey_ = _1.MoziBossUnlockDescStrKey_;
-		CoreTitleStrKey_ = _1.CoreTitleStrKey_;
-		SkillTitleStrKey_ = _1.SkillTitleStrKey_;
-		MissionRewardTipStrKey_ = _1.MissionRewardTipStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Type_ = p1.Type_;
+		ActivityId_ = p1.ActivityId_;
+		LevelStartId_ = p1.LevelStartId_;
+		DailyTimes_ = p1.DailyTimes_;
+		BossUnlock_ = p1.BossUnlock_;
+		DialogBeforeActivity_ = p1.DialogBeforeActivity_;
+		DialogBeforeActivity2_ = p1.DialogBeforeActivity2_;
+		Video_ = p1.Video_;
+		Spine_ = p1.Spine_;
+		BGM_ = p1.BGM_;
+		NameStrKey_ = p1.NameStrKey_;
+		MoziBattleSectionUnlockDescStrKey_ = p1.MoziBattleSectionUnlockDescStrKey_;
+		MoziBossUnlockDescStrKey_ = p1.MoziBossUnlockDescStrKey_;
+		CoreTitleStrKey_ = p1.CoreTitleStrKey_;
+		SkillTitleStrKey_ = p1.SkillTitleStrKey_;
+		MissionRewardTipStrKey_ = p1.MissionRewardTipStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -364,91 +364,91 @@ public sealed class ConfigDataMoziContent : IMessage<ConfigDataMoziContent>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMoziContent);
+		return Equals(p1 as ConfigDataMoziContent);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMoziContent _1)
+	public bool Equals(ConfigDataMoziContent p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (LevelStartId != _1.LevelStartId)
+		if (LevelStartId != p1.LevelStartId)
 		{
 			return false;
 		}
-		if (DailyTimes != _1.DailyTimes)
+		if (DailyTimes != p1.DailyTimes)
 		{
 			return false;
 		}
-		if (BossUnlock != _1.BossUnlock)
+		if (BossUnlock != p1.BossUnlock)
 		{
 			return false;
 		}
-		if (DialogBeforeActivity != _1.DialogBeforeActivity)
+		if (DialogBeforeActivity != p1.DialogBeforeActivity)
 		{
 			return false;
 		}
-		if (DialogBeforeActivity2 != _1.DialogBeforeActivity2)
+		if (DialogBeforeActivity2 != p1.DialogBeforeActivity2)
 		{
 			return false;
 		}
-		if (Video != _1.Video)
+		if (Video != p1.Video)
 		{
 			return false;
 		}
-		if (Spine != _1.Spine)
+		if (Spine != p1.Spine)
 		{
 			return false;
 		}
-		if (BGM != _1.BGM)
+		if (BGM != p1.BGM)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (MoziBattleSectionUnlockDescStrKey != _1.MoziBattleSectionUnlockDescStrKey)
+		if (MoziBattleSectionUnlockDescStrKey != p1.MoziBattleSectionUnlockDescStrKey)
 		{
 			return false;
 		}
-		if (MoziBossUnlockDescStrKey != _1.MoziBossUnlockDescStrKey)
+		if (MoziBossUnlockDescStrKey != p1.MoziBossUnlockDescStrKey)
 		{
 			return false;
 		}
-		if (CoreTitleStrKey != _1.CoreTitleStrKey)
+		if (CoreTitleStrKey != p1.CoreTitleStrKey)
 		{
 			return false;
 		}
-		if (SkillTitleStrKey != _1.SkillTitleStrKey)
+		if (SkillTitleStrKey != p1.SkillTitleStrKey)
 		{
 			return false;
 		}
-		if (MissionRewardTipStrKey != _1.MissionRewardTipStrKey)
+		if (MissionRewardTipStrKey != p1.MissionRewardTipStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -537,96 +537,96 @@ public sealed class ConfigDataMoziContent : IMessage<ConfigDataMoziContent>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Type != MoziType.MoziType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Type);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ActivityId);
 		}
 		if (LevelStartId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(LevelStartId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(LevelStartId);
 		}
 		if (DailyTimes != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DailyTimes);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DailyTimes);
 		}
 		if (BossUnlock != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(BossUnlock);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(BossUnlock);
 		}
 		if (DialogBeforeActivity != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(DialogBeforeActivity);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(DialogBeforeActivity);
 		}
 		if (DialogBeforeActivity2 != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(DialogBeforeActivity2);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(DialogBeforeActivity2);
 		}
 		if (Video != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Video);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Video);
 		}
 		if (Spine != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(Spine);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(Spine);
 		}
 		if (BGM.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(BGM);
+			p1.WriteRawTag(98);
+			p1.WriteString(BGM);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(NameStrKey);
 		}
 		if (MoziBattleSectionUnlockDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(MoziBattleSectionUnlockDescStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(MoziBattleSectionUnlockDescStrKey);
 		}
 		if (MoziBossUnlockDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(MoziBossUnlockDescStrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(MoziBossUnlockDescStrKey);
 		}
 		if (CoreTitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(CoreTitleStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(CoreTitleStrKey);
 		}
 		if (SkillTitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(SkillTitleStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(SkillTitleStrKey);
 		}
 		if (MissionRewardTipStrKey.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(MissionRewardTipStrKey);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(MissionRewardTipStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -710,143 +710,143 @@ public sealed class ConfigDataMoziContent : IMessage<ConfigDataMoziContent>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMoziContent _1)
+	public void MergeFrom(ConfigDataMoziContent p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Type != MoziType.MoziType_Unknow)
+			if (p1.Type != MoziType.MoziType_Unknow)
 			{
-				Type = _1.Type;
+				Type = p1.Type;
 			}
-			if (_1.ActivityId != 0)
+			if (p1.ActivityId != 0)
 			{
-				ActivityId = _1.ActivityId;
+				ActivityId = p1.ActivityId;
 			}
-			if (_1.LevelStartId != 0)
+			if (p1.LevelStartId != 0)
 			{
-				LevelStartId = _1.LevelStartId;
+				LevelStartId = p1.LevelStartId;
 			}
-			if (_1.DailyTimes != 0)
+			if (p1.DailyTimes != 0)
 			{
-				DailyTimes = _1.DailyTimes;
+				DailyTimes = p1.DailyTimes;
 			}
-			if (_1.BossUnlock != 0)
+			if (p1.BossUnlock != 0)
 			{
-				BossUnlock = _1.BossUnlock;
+				BossUnlock = p1.BossUnlock;
 			}
-			if (_1.DialogBeforeActivity != 0)
+			if (p1.DialogBeforeActivity != 0)
 			{
-				DialogBeforeActivity = _1.DialogBeforeActivity;
+				DialogBeforeActivity = p1.DialogBeforeActivity;
 			}
-			if (_1.DialogBeforeActivity2 != 0)
+			if (p1.DialogBeforeActivity2 != 0)
 			{
-				DialogBeforeActivity2 = _1.DialogBeforeActivity2;
+				DialogBeforeActivity2 = p1.DialogBeforeActivity2;
 			}
-			if (_1.Video != 0)
+			if (p1.Video != 0)
 			{
-				Video = _1.Video;
+				Video = p1.Video;
 			}
-			if (_1.Spine != 0)
+			if (p1.Spine != 0)
 			{
-				Spine = _1.Spine;
+				Spine = p1.Spine;
 			}
-			if (_1.BGM.Length != 0)
+			if (p1.BGM.Length != 0)
 			{
-				BGM = _1.BGM;
+				BGM = p1.BGM;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.MoziBattleSectionUnlockDescStrKey.Length != 0)
+			if (p1.MoziBattleSectionUnlockDescStrKey.Length != 0)
 			{
-				MoziBattleSectionUnlockDescStrKey = _1.MoziBattleSectionUnlockDescStrKey;
+				MoziBattleSectionUnlockDescStrKey = p1.MoziBattleSectionUnlockDescStrKey;
 			}
-			if (_1.MoziBossUnlockDescStrKey.Length != 0)
+			if (p1.MoziBossUnlockDescStrKey.Length != 0)
 			{
-				MoziBossUnlockDescStrKey = _1.MoziBossUnlockDescStrKey;
+				MoziBossUnlockDescStrKey = p1.MoziBossUnlockDescStrKey;
 			}
-			if (_1.CoreTitleStrKey.Length != 0)
+			if (p1.CoreTitleStrKey.Length != 0)
 			{
-				CoreTitleStrKey = _1.CoreTitleStrKey;
+				CoreTitleStrKey = p1.CoreTitleStrKey;
 			}
-			if (_1.SkillTitleStrKey.Length != 0)
+			if (p1.SkillTitleStrKey.Length != 0)
 			{
-				SkillTitleStrKey = _1.SkillTitleStrKey;
+				SkillTitleStrKey = p1.SkillTitleStrKey;
 			}
-			if (_1.MissionRewardTipStrKey.Length != 0)
+			if (p1.MissionRewardTipStrKey.Length != 0)
 			{
-				MissionRewardTipStrKey = _1.MissionRewardTipStrKey;
+				MissionRewardTipStrKey = p1.MissionRewardTipStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Type_ = (MoziType)_1.ReadEnum();
+				Type_ = (MoziType)p1.ReadEnum();
 				break;
 			case 32u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 40u:
-				LevelStartId = _1.ReadInt32();
+				LevelStartId = p1.ReadInt32();
 				break;
 			case 48u:
-				DailyTimes = _1.ReadInt32();
+				DailyTimes = p1.ReadInt32();
 				break;
 			case 56u:
-				BossUnlock = _1.ReadInt32();
+				BossUnlock = p1.ReadInt32();
 				break;
 			case 64u:
-				DialogBeforeActivity = _1.ReadInt32();
+				DialogBeforeActivity = p1.ReadInt32();
 				break;
 			case 72u:
-				DialogBeforeActivity2 = _1.ReadInt32();
+				DialogBeforeActivity2 = p1.ReadInt32();
 				break;
 			case 80u:
-				Video = _1.ReadInt32();
+				Video = p1.ReadInt32();
 				break;
 			case 88u:
-				Spine = _1.ReadInt32();
+				Spine = p1.ReadInt32();
 				break;
 			case 98u:
-				BGM = string.Intern(_1.ReadString());
+				BGM = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				MoziBattleSectionUnlockDescStrKey = string.Intern(_1.ReadString());
+				MoziBattleSectionUnlockDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				MoziBossUnlockDescStrKey = string.Intern(_1.ReadString());
+				MoziBossUnlockDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				CoreTitleStrKey = string.Intern(_1.ReadString());
+				CoreTitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 138u:
-				SkillTitleStrKey = string.Intern(_1.ReadString());
+				SkillTitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 146u:
-				MissionRewardTipStrKey = string.Intern(_1.ReadString());
+				MissionRewardTipStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

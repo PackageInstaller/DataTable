@@ -79,15 +79,15 @@ public class PeakArenaMvpResultUICtrl : UIControllerBase
 	[AutoBind("./MVPState", AutoBindAttribute.InitState.NotInit, false)]
 	private CommonUIStateController m_mvpState;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		m_collection = _1;
+		m_collection = p1;
 		RefreshMvpInfo();
 	}
 
@@ -111,7 +111,7 @@ public class PeakArenaMvpResultUICtrl : UIControllerBase
 		string characterNameImgPath = configDataCharacterInfo.GetCharacterNameImgPath();
 		if (!string.IsNullOrEmpty(characterNameImgPath))
 		{
-			m_nameTextParent.SetActiveSafely(_1: true);
+			m_nameTextParent.SetActiveSafely(p2: true);
 			GameObject asset = AssetUtility.GetAsset<GameObject>(characterNameImgPath);
 			if ((bool)asset)
 			{
@@ -122,7 +122,7 @@ public class PeakArenaMvpResultUICtrl : UIControllerBase
 		{
 			m_starGroup.GetChild(i).SetActiveSafely(i < peakArenaMvpInfo.Star);
 		}
-		UIUtility.SetSmallHeadIcon(m_heroIcon, m_heroIconBg, mvpCharId, _1: false, peakArenaMvpInfo.Star, peakArenaMvpInfo.MvpSkinId);
+		UIUtility.SetSmallHeadIcon(m_heroIcon, m_heroIconBg, mvpCharId, p4: false, peakArenaMvpInfo.Star, peakArenaMvpInfo.MvpSkinId);
 		ActorSignCareerCtrl.SetInfo(mvpCharId, m_jobDummy);
 		m_damageText.SetTextSafely($"{peakArenaMvpInfo.DamageRatio}%");
 		m_hurtText.SetTextSafely($"{peakArenaMvpInfo.DefendRatio}%");
@@ -135,20 +135,19 @@ public class PeakArenaMvpResultUICtrl : UIControllerBase
 			foreach (int killedCharId in peakArenaMvpInfo.KilledCharIds)
 			{
 				GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_killPrefab, m_killPrefab.transform.parent);
-				gameObject.SetActiveSafely(_1: true);
-				Image component = gameObject.transform.Find("BG").GetComponent<Image>();
-				UIUtility.SetSmallHeadIconWithoutSkin(gameObject.transform.Find("Icon").GetComponent<Image>(), component, killedCharId);
+				gameObject.SetActiveSafely(p2: true);
+				UIUtility.SetSmallHeadIconWithoutSkin(p2: gameObject.transform.Find("BG").GetComponent<Image>(), p1: gameObject.transform.Find("Icon").GetComponent<Image>(), p3: killedCharId);
 			}
 		}
 		RefreshPlayerInfo(peakArenaMvpInfo);
 	}
 
-	private void RefreshPlayerInfo(PeakArenaMvpInfo _1)
+	private void RefreshPlayerInfo(PeakArenaMvpInfo p1)
 	{
-		UIUtility.SetPlayerHeadIcon(_1.HeadIcon, m_charImage, m_rarityImage, m_headFrameDummy);
-		UIUtility.SetPlayerNameplate(m_nameplateDummy, _1.Nameplate);
-		m_teamNameText.SetTextSafely(_1.UserName);
-		m_levelText.SetTextSafely(_1.Level);
+		UIUtility.SetPlayerHeadIcon(p1.HeadIcon, m_charImage, m_rarityImage, m_headFrameDummy);
+		UIUtility.SetPlayerNameplate(m_nameplateDummy, p1.Nameplate);
+		m_teamNameText.SetTextSafely(p1.UserName);
+		m_levelText.SetTextSafely(p1.Level);
 	}
 
 	public void StartCountdown()

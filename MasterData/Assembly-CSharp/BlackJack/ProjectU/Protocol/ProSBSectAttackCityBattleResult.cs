@@ -122,16 +122,16 @@ public sealed class ProSBSectAttackCityBattleResult : IMessage<ProSBSectAttackCi
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectAttackCityBattleResult(ProSBSectAttackCityBattleResult _1)
+	public ProSBSectAttackCityBattleResult(ProSBSectAttackCityBattleResult p1)
 		: this()
 	{
-		IsWin_ = _1.IsWin_;
-		IsTimeout_ = _1.IsTimeout_;
-		AddMorale_ = _1.AddMorale_;
-		AddReputation_ = _1.AddReputation_;
-		GetReputation_ = _1.GetReputation_;
-		Rewards_ = _1.Rewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		IsWin_ = p1.IsWin_;
+		IsTimeout_ = p1.IsTimeout_;
+		AddMorale_ = p1.AddMorale_;
+		AddReputation_ = p1.AddReputation_;
+		GetReputation_ = p1.GetReputation_;
+		Rewards_ = p1.Rewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ProSBSectAttackCityBattleResult : IMessage<ProSBSectAttackCi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectAttackCityBattleResult);
+		return Equals(p1 as ProSBSectAttackCityBattleResult);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectAttackCityBattleResult _1)
+	public bool Equals(ProSBSectAttackCityBattleResult p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		if (IsTimeout != _1.IsTimeout)
+		if (IsTimeout != p1.IsTimeout)
 		{
 			return false;
 		}
-		if (AddMorale != _1.AddMorale)
+		if (AddMorale != p1.AddMorale)
 		{
 			return false;
 		}
-		if (AddReputation != _1.AddReputation)
+		if (AddReputation != p1.AddReputation)
 		{
 			return false;
 		}
-		if (GetReputation != _1.GetReputation)
+		if (GetReputation != p1.GetReputation)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ProSBSectAttackCityBattleResult : IMessage<ProSBSectAttackCi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (IsWin)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(8);
+			p1.WriteBool(IsWin);
 		}
 		if (IsTimeout)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsTimeout);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsTimeout);
 		}
 		if (AddMorale != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(AddMorale);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(AddMorale);
 		}
 		if (AddReputation != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(AddReputation);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(AddReputation);
 		}
 		if (GetReputation != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(GetReputation);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(GetReputation);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,63 +290,63 @@ public sealed class ProSBSectAttackCityBattleResult : IMessage<ProSBSectAttackCi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectAttackCityBattleResult _1)
+	public void MergeFrom(ProSBSectAttackCityBattleResult p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.IsWin)
+			if (p1.IsWin)
 			{
-				IsWin = _1.IsWin;
+				IsWin = p1.IsWin;
 			}
-			if (_1.IsTimeout)
+			if (p1.IsTimeout)
 			{
-				IsTimeout = _1.IsTimeout;
+				IsTimeout = p1.IsTimeout;
 			}
-			if (_1.AddMorale != 0)
+			if (p1.AddMorale != 0)
 			{
-				AddMorale = _1.AddMorale;
+				AddMorale = p1.AddMorale;
 			}
-			if (_1.AddReputation != 0)
+			if (p1.AddReputation != 0)
 			{
-				AddReputation = _1.AddReputation;
+				AddReputation = p1.AddReputation;
 			}
-			if (_1.GetReputation != 0)
+			if (p1.GetReputation != 0)
 			{
-				GetReputation = _1.GetReputation;
+				GetReputation = p1.GetReputation;
 			}
-			Rewards_.Add(_1.Rewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Rewards_.Add(p1.Rewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			case 16u:
-				IsTimeout = _1.ReadBool();
+				IsTimeout = p1.ReadBool();
 				break;
 			case 24u:
-				AddMorale = _1.ReadInt32();
+				AddMorale = p1.ReadInt32();
 				break;
 			case 32u:
-				AddReputation = _1.ReadInt32();
+				AddReputation = p1.ReadInt32();
 				break;
 			case 40u:
-				GetReputation = _1.ReadInt32();
+				GetReputation = p1.ReadInt32();
 				break;
 			case 50u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			}
 		}

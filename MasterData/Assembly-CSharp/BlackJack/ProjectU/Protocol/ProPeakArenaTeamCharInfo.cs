@@ -95,14 +95,14 @@ public sealed class ProPeakArenaTeamCharInfo : IMessage<ProPeakArenaTeamCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaTeamCharInfo(ProPeakArenaTeamCharInfo _1)
+	public ProPeakArenaTeamCharInfo(ProPeakArenaTeamCharInfo p1)
 		: this()
 	{
-		CharId_ = _1.CharId_;
-		SkinId_ = _1.SkinId_;
-		KillNum_ = _1.KillNum_;
-		SpecialTag_ = _1.SpecialTag_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharId_ = p1.CharId_;
+		SkinId_ = p1.SkinId_;
+		KillNum_ = p1.KillNum_;
+		SpecialTag_ = p1.SpecialTag_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProPeakArenaTeamCharInfo : IMessage<ProPeakArenaTeamCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaTeamCharInfo);
+		return Equals(p1 as ProPeakArenaTeamCharInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaTeamCharInfo _1)
+	public bool Equals(ProPeakArenaTeamCharInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (SkinId != _1.SkinId)
+		if (SkinId != p1.SkinId)
 		{
 			return false;
 		}
-		if (KillNum != _1.KillNum)
+		if (KillNum != p1.KillNum)
 		{
 			return false;
 		}
-		if (SpecialTag != _1.SpecialTag)
+		if (SpecialTag != p1.SpecialTag)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProPeakArenaTeamCharInfo : IMessage<ProPeakArenaTeamCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharId);
 		}
 		if (SkinId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SkinId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SkinId);
 		}
 		if (KillNum != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(KillNum);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(KillNum);
 		}
 		if (SpecialTag != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SpecialTag);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SpecialTag);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProPeakArenaTeamCharInfo : IMessage<ProPeakArenaTeamCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaTeamCharInfo _1)
+	public void MergeFrom(ProPeakArenaTeamCharInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.SkinId != 0)
+			if (p1.SkinId != 0)
 			{
-				SkinId = _1.SkinId;
+				SkinId = p1.SkinId;
 			}
-			if (_1.KillNum != 0)
+			if (p1.KillNum != 0)
 			{
-				KillNum = _1.KillNum;
+				KillNum = p1.KillNum;
 			}
-			if (_1.SpecialTag != 0)
+			if (p1.SpecialTag != 0)
 			{
-				SpecialTag = _1.SpecialTag;
+				SpecialTag = p1.SpecialTag;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 16u:
-				SkinId = _1.ReadInt32();
+				SkinId = p1.ReadInt32();
 				break;
 			case 24u:
-				KillNum = _1.ReadInt32();
+				KillNum = p1.ReadInt32();
 				break;
 			case 32u:
-				SpecialTag = _1.ReadInt32();
+				SpecialTag = p1.ReadInt32();
 				break;
 			}
 		}

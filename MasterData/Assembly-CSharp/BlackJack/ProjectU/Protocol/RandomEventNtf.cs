@@ -44,11 +44,11 @@ public sealed class RandomEventNtf : IMessage<RandomEventNtf>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public RandomEventNtf(RandomEventNtf _1)
+	public RandomEventNtf(RandomEventNtf p1)
 		: this()
 	{
-		RandomEvent_ = ((_1.RandomEvent_ != null) ? _1.RandomEvent_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		RandomEvent_ = ((p1.RandomEvent_ != null) ? p1.RandomEvent_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class RandomEventNtf : IMessage<RandomEventNtf>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as RandomEventNtf);
+		return Equals(p1 as RandomEventNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(RandomEventNtf _1)
+	public bool Equals(RandomEventNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(RandomEvent, _1.RandomEvent))
+		if (!object.Equals(RandomEvent, p1.RandomEvent))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class RandomEventNtf : IMessage<RandomEventNtf>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (RandomEvent_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(RandomEvent);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(RandomEvent);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class RandomEventNtf : IMessage<RandomEventNtf>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(RandomEventNtf _1)
+	public void MergeFrom(RandomEventNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.RandomEvent_ != null)
+		if (p1.RandomEvent_ != null)
 		{
 			if (RandomEvent_ == null)
 			{
 				RandomEvent_ = new ProRandomEvent();
 			}
-			RandomEvent.MergeFrom(_1.RandomEvent);
+			RandomEvent.MergeFrom(p1.RandomEvent);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (RandomEvent_ == null)
 			{
 				RandomEvent_ = new ProRandomEvent();
 			}
-			_1.ReadMessage(RandomEvent_);
+			p1.ReadMessage(RandomEvent_);
 		}
 	}
 }

@@ -122,16 +122,16 @@ public sealed class AppointCompleteNtf : IMessage<AppointCompleteNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public AppointCompleteNtf(AppointCompleteNtf _1)
+	public AppointCompleteNtf(AppointCompleteNtf p1)
 		: this()
 	{
-		AppointId_ = _1.AppointId_;
-		UseDailyRewardFunctionType_ = _1.UseDailyRewardFunctionType_;
-		Rewards_ = _1.Rewards_.Clone();
-		NextStartTime_ = _1.NextStartTime_;
-		AutoUseEnergyFishCount_ = _1.AutoUseEnergyFishCount_;
-		AutoUseBoxEnergyCount_ = _1.AutoUseBoxEnergyCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		AppointId_ = p1.AppointId_;
+		UseDailyRewardFunctionType_ = p1.UseDailyRewardFunctionType_;
+		Rewards_ = p1.Rewards_.Clone();
+		NextStartTime_ = p1.NextStartTime_;
+		AutoUseEnergyFishCount_ = p1.AutoUseEnergyFishCount_;
+		AutoUseBoxEnergyCount_ = p1.AutoUseBoxEnergyCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class AppointCompleteNtf : IMessage<AppointCompleteNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as AppointCompleteNtf);
+		return Equals(p1 as AppointCompleteNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(AppointCompleteNtf _1)
+	public bool Equals(AppointCompleteNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (AppointId != _1.AppointId)
+		if (AppointId != p1.AppointId)
 		{
 			return false;
 		}
-		if (UseDailyRewardFunctionType != _1.UseDailyRewardFunctionType)
+		if (UseDailyRewardFunctionType != p1.UseDailyRewardFunctionType)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		if (NextStartTime != _1.NextStartTime)
+		if (NextStartTime != p1.NextStartTime)
 		{
 			return false;
 		}
-		if (AutoUseEnergyFishCount != _1.AutoUseEnergyFishCount)
+		if (AutoUseEnergyFishCount != p1.AutoUseEnergyFishCount)
 		{
 			return false;
 		}
-		if (AutoUseBoxEnergyCount != _1.AutoUseBoxEnergyCount)
+		if (AutoUseBoxEnergyCount != p1.AutoUseBoxEnergyCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class AppointCompleteNtf : IMessage<AppointCompleteNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (AppointId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(AppointId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(AppointId);
 		}
 		if (UseDailyRewardFunctionType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(UseDailyRewardFunctionType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(UseDailyRewardFunctionType);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
 		if (NextStartTime != 0L)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt64(NextStartTime);
+			p1.WriteRawTag(80);
+			p1.WriteInt64(NextStartTime);
 		}
 		if (AutoUseEnergyFishCount != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(AutoUseEnergyFishCount);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(AutoUseEnergyFishCount);
 		}
 		if (AutoUseBoxEnergyCount != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(AutoUseBoxEnergyCount);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(AutoUseBoxEnergyCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,63 +290,63 @@ public sealed class AppointCompleteNtf : IMessage<AppointCompleteNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(AppointCompleteNtf _1)
+	public void MergeFrom(AppointCompleteNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.AppointId != 0)
+			if (p1.AppointId != 0)
 			{
-				AppointId = _1.AppointId;
+				AppointId = p1.AppointId;
 			}
-			if (_1.UseDailyRewardFunctionType != 0)
+			if (p1.UseDailyRewardFunctionType != 0)
 			{
-				UseDailyRewardFunctionType = _1.UseDailyRewardFunctionType;
+				UseDailyRewardFunctionType = p1.UseDailyRewardFunctionType;
 			}
-			Rewards_.Add(_1.Rewards_);
-			if (_1.NextStartTime != 0L)
+			Rewards_.Add(p1.Rewards_);
+			if (p1.NextStartTime != 0L)
 			{
-				NextStartTime = _1.NextStartTime;
+				NextStartTime = p1.NextStartTime;
 			}
-			if (_1.AutoUseEnergyFishCount != 0)
+			if (p1.AutoUseEnergyFishCount != 0)
 			{
-				AutoUseEnergyFishCount = _1.AutoUseEnergyFishCount;
+				AutoUseEnergyFishCount = p1.AutoUseEnergyFishCount;
 			}
-			if (_1.AutoUseBoxEnergyCount != 0)
+			if (p1.AutoUseBoxEnergyCount != 0)
 			{
-				AutoUseBoxEnergyCount = _1.AutoUseBoxEnergyCount;
+				AutoUseBoxEnergyCount = p1.AutoUseBoxEnergyCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				AppointId = _1.ReadInt32();
+				AppointId = p1.ReadInt32();
 				break;
 			case 16u:
-				UseDailyRewardFunctionType = _1.ReadInt32();
+				UseDailyRewardFunctionType = p1.ReadInt32();
 				break;
 			case 26u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			case 80u:
-				NextStartTime = _1.ReadInt64();
+				NextStartTime = p1.ReadInt64();
 				break;
 			case 88u:
-				AutoUseEnergyFishCount = _1.ReadInt32();
+				AutoUseEnergyFishCount = p1.ReadInt32();
 				break;
 			case 96u:
-				AutoUseBoxEnergyCount = _1.ReadInt32();
+				AutoUseBoxEnergyCount = p1.ReadInt32();
 				break;
 			}
 		}

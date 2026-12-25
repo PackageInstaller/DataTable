@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class UnrealSeaDataSection : UnrealSeaDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		UnrealSeaDataSectionNtf unrealSeaDataSectionNtf = _1 as UnrealSeaDataSectionNtf;
+		UnrealSeaDataSectionNtf unrealSeaDataSectionNtf = p1 as UnrealSeaDataSectionNtf;
 		unrealSeaDataSectionNtf.CompletedDialogSectionIds.ForEach((int item) =>
 		{
 			m_completedDialogSectionIds.Add(item);

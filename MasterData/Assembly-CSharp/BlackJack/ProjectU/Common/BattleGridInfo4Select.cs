@@ -8,21 +8,21 @@ public struct BattleGridInfo4Select : IEquatable<BattleGridInfo4Select>, IBattle
 
 	public bool m_selectable;
 
-	public bool Equals(BattleGridInfo4Select _1)
+	public bool Equals(BattleGridInfo4Select p1)
 	{
-		if (m_battleGrid != _1.m_battleGrid)
+		if (m_battleGrid != p1.m_battleGrid)
 		{
 			return false;
 		}
-		return m_selectable == _1.m_selectable;
+		return m_selectable == p1.m_selectable;
 	}
 
-	public void _0024qEd(BattleGrid _1)
+	public void _0024sFd(BattleGrid p1)
 	{
-		m_battleGrid = _1;
+		m_battleGrid = p1;
 	}
 
-	public BattleGrid _0024QEd()
+	public BattleGrid _0024SFd()
 	{
 		return m_battleGrid;
 	}

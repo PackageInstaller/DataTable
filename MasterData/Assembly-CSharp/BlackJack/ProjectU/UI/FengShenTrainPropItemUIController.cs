@@ -30,59 +30,59 @@ public class FengShenTrainPropItemUIController : UIControllerBase
 
 	public FengShenTrainingPropertyType PropertyType => m_propertyType;
 
-	public void Init(FengShenTrainingPropertyType _1, int _1)
+	public void Init(FengShenTrainingPropertyType p1, int p2)
 	{
-		m_propertyType = _1;
-		m_initialValue = _1;
-		m_value = _1;
+		m_propertyType = p1;
+		m_initialValue = p2;
+		m_value = p2;
 		m_valueText.SetTextSafely(m_value);
-		m_stateCtrl.SetActiveSafely(_1: false);
-		m_titleText.SetTextSafely(FengShenEventUtil.GetPropStringByPropType(_1));
+		m_stateCtrl.SetActiveSafely(p2: false);
+		m_titleText.SetTextSafely(FengShenEventUtil.GetPropStringByPropType(p1));
 	}
 
-	public void UpdateItem(int _1, bool _1 = false)
+	public void UpdateItem(int p1, bool p2 = false)
 	{
-		if (!_1)
+		if (!p2)
 		{
 			StopAllCoroutines();
 			int initialValue = m_initialValue;
 			m_valueText.SetTextSafely(initialValue);
-			if (initialValue == _1)
+			if (initialValue == p1)
 			{
-				m_stateCtrl.SetActiveSafely(_1: false);
+				m_stateCtrl.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				m_stateCtrl.SetToUIStateExtra((_1 > m_initialValue) ? "Increase" : "Decrease", _1: false, m_value != _1);
-				m_stateCtrl.SetActiveSafely(_1: true);
-				int num = _1 - initialValue;
+				m_stateCtrl.SetToUIStateExtra((p1 > m_initialValue) ? "Increase" : "Decrease", p2: false, m_value != p1);
+				m_stateCtrl.SetActiveSafely(p2: true);
+				int num = p1 - initialValue;
 				m_changeValueText.SetTextSafely((num >= 0) ? $"+{num}" : num.ToString());
 			}
-			m_value = _1;
+			m_value = p1;
 		}
 		else
 		{
 			int initialValue2 = m_initialValue;
 			m_valueText.SetTextSafely(initialValue2);
-			PlayIncreaseEffect(_1, null);
+			PlayIncreaseEffect(p1, null);
 		}
 	}
 
-	public void PlayIncreaseEffect(int _1, Action _1)
+	public void PlayIncreaseEffect(int p1, Action p2)
 	{
 		StopAllCoroutines();
-		if (m_value == _1)
+		if (m_value == p1)
 		{
-			UpdateItem(_1);
-			_1?.Invoke();
+			UpdateItem(p1);
+			p2?.Invoke();
 		}
 		else
 		{
-			StartCoroutine(DoPlayIncreaseEffect(m_value, _1, _1));
+			StartCoroutine(DoPlayIncreaseEffect(m_value, p1, p2));
 		}
 	}
 
-	private IEnumerator DoPlayIncreaseEffect(int _1, int _1, Action _1)
+	private IEnumerator DoPlayIncreaseEffect(int p1, int p2, Action p3)
 	{
 		float totalTime = 0.8f;
 		float time = 0f;
@@ -90,14 +90,14 @@ public class FengShenTrainPropItemUIController : UIControllerBase
 		{
 			time += Time.deltaTime;
 			float num = Mathf.Clamp01(time / totalTime);
-			int num2 = (int)Mathf.Lerp(_1 - m_initialValue, _1 - m_initialValue, num);
+			int num2 = (int)Mathf.Lerp(p1 - m_initialValue, p2 - m_initialValue, num);
 			m_changeValueText.SetTextSafely((num2 >= 0) ? $"+{num2}" : num2.ToString());
 			m_stateCtrl.SetToUIStateExtra((num2 >= 0) ? "Increase" : "Decrease");
 			m_stateCtrl.SetActiveSafely(num2 != 0);
 			m_value = num2 + m_initialValue;
 			yield return null;
 		}
-		UpdateItem(_1);
-		_1?.Invoke();
+		UpdateItem(p2);
+		p3?.Invoke();
 	}
 }

@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SimulationGameAssignActorUITask(string _1) : UITask(typeof(SimulationGameAssignActorUITask).Name)
+public sealed class SimulationGameAssignActorUITask(string p1) : UITask(typeof(SimulationGameAssignActorUITask).Name)
 {
 	private SimulationGameAssignActorUIController m_mainCtrl;
 
@@ -44,11 +44,11 @@ public sealed class SimulationGameAssignActorUITask(string _1) : UITask(typeof(S
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SimulationGameAssignActorUITask StartUITask(UIIntent _1, SimulationGameTuneTitleInfo _1)
+	public static SimulationGameAssignActorUITask StartUITask(UIIntent p1, SimulationGameTuneTitleInfo p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "SimulationGameAssignActorUITask");
-		uIIntentReturnable.SetParam("info", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is SimulationGameAssignActorUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "SimulationGameAssignActorUITask");
+		uIIntentReturnable.SetParam("info", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is SimulationGameAssignActorUITask result))
 		{
 			Debug.LogError("start SimulationGameAssignActorUITask error! ");
 			return null;
@@ -56,9 +56,9 @@ public sealed class SimulationGameAssignActorUITask(string _1) : UITask(typeof(S
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -72,9 +72,9 @@ public sealed class SimulationGameAssignActorUITask(string _1) : UITask(typeof(S
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -127,7 +127,7 @@ public sealed class SimulationGameAssignActorUITask(string _1) : UITask(typeof(S
 		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: true));
 			LoadTuneList();
 		}
 		m_mainCtrl.UpdateTuneList(m_tuneList, m_currentTuneInfo, m_recuritActors, flag);
@@ -145,56 +145,56 @@ public sealed class SimulationGameAssignActorUITask(string _1) : UITask(typeof(S
 		}
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnTuneChanged(SimulationGameTuneTitleInfo _1)
+	private void OnTuneChanged(SimulationGameTuneTitleInfo p1)
 	{
-		m_currentTuneInfo = _1;
+		m_currentTuneInfo = p1;
 	}
 
-	private void OnActorSlotClick(SimulationGameTuneTitleInfo _1, int _1)
+	private void OnActorSlotClick(SimulationGameTuneTitleInfo p1, int p2)
 	{
-		if (SimulationGameUtility.CanEnterSimulationGame(_1: true))
+		if (SimulationGameUtility.CanEnterSimulationGame(p1: true))
 		{
-			if (_1 != m_currentTuneInfo)
+			if (p1 != m_currentTuneInfo)
 			{
 				Debug.LogError("[SimulationGameAssignActorUITask] OnActorSlotClick: different tuneInfo");
 			}
-			if (_1 > 0 && m_currentTuneInfo != null)
+			if (p2 > 0 && m_currentTuneInfo != null)
 			{
-				SendRemoveActorReq(m_currentTuneInfo.TuneTitleId, _1);
+				SendRemoveActorReq(m_currentTuneInfo.TuneTitleId, p2);
 			}
 		}
 	}
 
-	private void OnTuneItemClick(SimulationGameTuneTitleInfo _1)
+	private void OnTuneItemClick(SimulationGameTuneTitleInfo p1)
 	{
-		Debug.Log($"Tune item clicked: {_1?.TuneTitleId}");
+		Debug.Log($"Tune item clicked: {p1?.TuneTitleId}");
 	}
 
-	private void OnActorClickFromList(int _1)
+	private void OnActorClickFromList(int p1)
 	{
-		if (SimulationGameUtility.CanEnterSimulationGame(_1: true) && _1 > 0 && m_currentTuneInfo != null)
+		if (SimulationGameUtility.CanEnterSimulationGame(p1: true) && p1 > 0 && m_currentTuneInfo != null)
 		{
-			SimulationGameTuneTitleInfo simulationGameTuneTitleInfo = SimulationGameUtility.FindActorTune(_1);
+			SimulationGameTuneTitleInfo simulationGameTuneTitleInfo = SimulationGameUtility.FindActorTune(p1);
 			if (simulationGameTuneTitleInfo != null && simulationGameTuneTitleInfo.TuneTitleId != m_currentTuneInfo.TuneTitleId)
 			{
-				ShowConfirmDialog(_1, simulationGameTuneTitleInfo);
+				ShowConfirmDialog(p1, simulationGameTuneTitleInfo);
 			}
 			else if (simulationGameTuneTitleInfo != null && simulationGameTuneTitleInfo.TuneTitleId == m_currentTuneInfo.TuneTitleId)
 			{
-				SendRemoveActorReq(m_currentTuneInfo.TuneTitleId, _1);
+				SendRemoveActorReq(m_currentTuneInfo.TuneTitleId, p1);
 			}
 			else
 			{
-				SendAssignActorReq(_1, m_currentTuneInfo.TuneTitleId);
+				SendAssignActorReq(p1, m_currentTuneInfo.TuneTitleId);
 			}
 		}
 	}
@@ -243,28 +243,28 @@ public sealed class SimulationGameAssignActorUITask(string _1) : UITask(typeof(S
 		}
 	}
 
-	private void ShowConfirmDialog(int _1, SimulationGameTuneTitleInfo _1)
+	private void ShowConfirmDialog(int p1, SimulationGameTuneTitleInfo p2)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataSimulationGameActorInfo(_1) != null)
+		if (ConfigDataLoader.Instance.GetConfigDataSimulationGameActorInfo(p1) != null)
 		{
-			MessageBox.Show(string.Format(StringTableId.StringTableId_SimulationGameOccupy.GetString(), _1.Conf.Name), () =>
+			MessageBox.Show(string.Format(StringTableId.StringTableId_SimulationGameOccupy.GetString(), p2.Conf.Name), () =>
 			{
-				SendAssignActorReq(_1, m_currentTuneInfo.TuneTitleId);
+				SendAssignActorReq(p1, m_currentTuneInfo.TuneTitleId);
 			}, null);
 		}
 	}
 
-	private void SendAssignActorReq(int _1, int _1)
+	private void SendAssignActorReq(int p1, int p2)
 	{
 		int simulationGameEntryId = SimulationGameUtility.GetSimulationGameEntryId();
-		int _2 = 0;
-		List<int> list = new List<int> { _1 };
-		if (!GameStaticVar.gamePlayer._0024Cee(simulationGameEntryId, _1, list, _1: true, out _2))
+		int p3 = 0;
+		List<int> p4 = new List<int> { p1 };
+		if (!GameStaticVar.gamePlayer._0024lfe(simulationGameEntryId, p2, p4, p4: true, out p3))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p3);
 			return;
 		}
-		new SimulationGameAssignActorNetTask(simulationGameEntryId, _1, list, _1: true).Send((SimulationGameAssignActorNetTask simulationGameAssignActorNetTask) =>
+		new SimulationGameAssignActorNetTask(simulationGameEntryId, p2, p4, p4: true).Send((SimulationGameAssignActorNetTask simulationGameAssignActorNetTask) =>
 		{
 			if (simulationGameAssignActorNetTask.Result == 0)
 			{
@@ -274,17 +274,17 @@ public sealed class SimulationGameAssignActorUITask(string _1) : UITask(typeof(S
 		});
 	}
 
-	private void SendRemoveActorReq(int _1, int _1)
+	private void SendRemoveActorReq(int p1, int p2)
 	{
 		int simulationGameEntryId = SimulationGameUtility.GetSimulationGameEntryId();
-		int _2 = 0;
-		List<int> list = new List<int> { _1 };
-		if (!GameStaticVar.gamePlayer._0024Cee(simulationGameEntryId, _1, list, _1: false, out _2))
+		int p3 = 0;
+		List<int> p4 = new List<int> { p2 };
+		if (!GameStaticVar.gamePlayer._0024lfe(simulationGameEntryId, p1, p4, p4: false, out p3))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p3);
 			return;
 		}
-		new SimulationGameAssignActorNetTask(simulationGameEntryId, _1, list, _1: false).Send(delegate
+		new SimulationGameAssignActorNetTask(simulationGameEntryId, p1, p4, p4: false).Send((SimulationGameAssignActorNetTask simulationGameAssignActorNetTask) =>
 		{
 			StartUpdatePipeLine();
 		});

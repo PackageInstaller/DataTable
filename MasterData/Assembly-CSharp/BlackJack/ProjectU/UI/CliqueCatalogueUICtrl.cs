@@ -64,18 +64,18 @@ public sealed class CliqueCatalogueUICtrl : UIControllerBase
 		if (m_itemPool != null)
 		{
 			m_itemPool.CreatePools();
-			m_CliqueItemObj.SetActiveSafely(_1: false);
+			m_CliqueItemObj.SetActiveSafely(p2: false);
 			m_CliqueItemObj.SetParent(m_itemPool.gameObject);
 		}
 		mDetailCtrl = GameObjectUtility.AddControllerToGameObject<CliqueDetailUICtrl>(m_CliqueDetailObj);
-		mDetailCtrl.SetActiveSafely(_1: false);
+		mDetailCtrl.SetActiveSafely(p2: false);
 	}
 
 	public void ClearItem()
 	{
 		if (mDetailCtrl != null)
 		{
-			mDetailCtrl.SetActiveSafely(_1: false);
+			mDetailCtrl.SetActiveSafely(p2: false);
 		}
 		for (int i = 0; i < mCliqueItems.Count; i++)
 		{
@@ -84,12 +84,12 @@ public sealed class CliqueCatalogueUICtrl : UIControllerBase
 		mCliqueItems.Clear();
 	}
 
-	public void Show(int _1 = 0)
+	public void Show(int p1 = 0)
 	{
 		ClearItem();
 		if (mDetailCtrl != null)
 		{
-			mDetailCtrl.SetActiveSafely(_1: false);
+			mDetailCtrl.SetActiveSafely(p2: false);
 		}
 		m_CliqueDetailCfg = null;
 		foreach (KeyValuePair<int, ConfigDataCliqueManual> item in ConfigDataLoader.Instance.GetAllConfigDataCliqueManual())
@@ -103,8 +103,8 @@ public sealed class CliqueCatalogueUICtrl : UIControllerBase
 			mCliqueItems.Add(cliqueItemUICtrl);
 			objectFromPool.transform.SetParent(m_CliqueContent.transform);
 			cliqueItemUICtrl.onSelect = OnSelectClique;
-			bool flag = item.Key != _1;
-			bool flag2 = PlayerContext.GamePlayer._0024jpD(item.Key);
+			bool flag = item.Key != p1;
+			bool flag2 = PlayerContext.GamePlayer._0024lqD(item.Key);
 			cliqueItemUICtrl.Show(item.Value, !flag2);
 			cliqueItemUICtrl.SetCollapse(flag);
 			if (!flag)
@@ -116,19 +116,19 @@ public sealed class CliqueCatalogueUICtrl : UIControllerBase
 		}
 	}
 
-	public void OnSelectClique(ConfigDataCliqueManual _1)
+	public void OnSelectClique(ConfigDataCliqueManual p1)
 	{
-		if (!PlayerContext.GamePlayer._0024jpD(_1.ID))
+		if (!PlayerContext.GamePlayer._0024lqD(p1.ID))
 		{
 			return;
 		}
-		if (m_CliqueDetailCfg == _1)
+		if (m_CliqueDetailCfg == p1)
 		{
 			m_CliqueDetailCfg = null;
 		}
 		else
 		{
-			m_CliqueDetailCfg = _1;
+			m_CliqueDetailCfg = p1;
 		}
 		if (m_CliqueDetailCfg == null)
 		{
@@ -142,14 +142,14 @@ public sealed class CliqueCatalogueUICtrl : UIControllerBase
 			{
 				mDetailCtrl.Show(m_CliqueDetailCfg);
 				mDetailCtrl.gameObject.transform.SetSiblingIndex(i + 1);
-				mCliqueItems.get_Item(i).SetCollapse(_1: false);
+				mCliqueItems.get_Item(i).SetCollapse(p1: false);
 				num = num2;
 				num2 += mDetailCtrl.GetComponent<LayoutElement>().preferredWidth;
 				num2 += (mCliqueItems.get_Item(i).transform as RectTransform).rect.width;
 			}
 			else
 			{
-				mCliqueItems.get_Item(i).SetCollapse(_1: true);
+				mCliqueItems.get_Item(i).SetCollapse(p1: true);
 				num2 += (mCliqueItems.get_Item(i).transform as RectTransform).rect.width;
 			}
 		}
@@ -162,9 +162,9 @@ public sealed class CliqueCatalogueUICtrl : UIControllerBase
 		});
 	}
 
-	public void SetRootControl(CampSectManualUIController _1)
+	public void SetRootControl(CampSectManualUIController p1)
 	{
-		mRootCtrl = _1;
+		mRootCtrl = p1;
 		mDetailCtrl.rootCtrl = mRootCtrl;
 	}
 

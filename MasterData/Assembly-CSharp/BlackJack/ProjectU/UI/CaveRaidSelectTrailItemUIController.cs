@@ -51,16 +51,16 @@ public class CaveRaidSelectTrailItemUIController : UIControllerBase
 		m_sweepLockBtn.OnClick.AddListener(OnSweepLockClicked);
 	}
 
-	public void UpdateView(CaveRaidInfo _1)
+	public void UpdateView(CaveRaidInfo p1)
 	{
-		m_info = _1;
+		m_info = p1;
 		m_levelText.text = m_info.level.ToString();
 	}
 
-	public void RefreshCtrlState(bool _1, bool _1)
+	public void RefreshCtrlState(bool p1, bool p2)
 	{
-		m_isLocked = _1;
-		m_isSelected = _1;
+		m_isLocked = p1;
+		m_isSelected = p2;
 		if (m_isLocked)
 		{
 			SetState(EState.Locked);
@@ -75,35 +75,35 @@ public class CaveRaidSelectTrailItemUIController : UIControllerBase
 		}
 	}
 
-	public void Lock(bool _1)
+	public void Lock(bool p1)
 	{
-		m_isLocked = _1;
+		m_isLocked = p1;
 		RefreshCtrlState(m_isLocked, m_isSelected);
 	}
 
-	public void Select(bool _1)
+	public void Select(bool p1)
 	{
-		m_isSelected = _1;
+		m_isSelected = p1;
 		RefreshCtrlState(m_isLocked, m_isSelected);
 	}
 
-	public void RefreshRunningState(MountainSeasonState _1, bool _1)
+	public void RefreshRunningState(MountainSeasonState p1, bool p2)
 	{
-		m_tipStateCtrl.SetActiveSafely(_1);
-		m_sweepStateCtrl.SetActiveSafely(_1);
-		if (_1)
+		m_tipStateCtrl.SetActiveSafely(p2);
+		m_sweepStateCtrl.SetActiveSafely(p2);
+		if (p2)
 		{
-			if (_1 == MountainSeasonState.NotStart)
+			if (p1 == MountainSeasonState.NotStart)
 			{
-				m_tipStateCtrl.SetActiveSafely(_1: false);
+				m_tipStateCtrl.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				m_tipStateCtrl.SetActiveSafely(_1: true);
-				m_tipStateCtrl.SetToUIStateExtra((_1 == MountainSeasonState.Working) ? "Explore" : "Complete");
+				m_tipStateCtrl.SetActiveSafely(p2: true);
+				m_tipStateCtrl.SetToUIStateExtra((p1 == MountainSeasonState.Working) ? "Explore" : "Complete");
 			}
 			bool flag = CaveRaidSweepTipUITask.CanSweepLevel(m_info.level);
-			bool flag2 = flag && _1 != MountainSeasonState.NotStart;
+			bool flag2 = flag && p1 != MountainSeasonState.NotStart;
 			m_sweepStateCtrl.SetActiveSafely(!flag2);
 			if (!flag2)
 			{
@@ -125,14 +125,14 @@ public class CaveRaidSelectTrailItemUIController : UIControllerBase
 		TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SanTuChuanUnlock);
 	}
 
-	private void SetState(EState _1)
+	private void SetState(EState p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(GetStateName(_1));
+		m_mainStateCtrl.SetToUIStateExtra(GetStateName(p1));
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.Normal => "Unselect", 
 			EState.Locked => "Lock", 

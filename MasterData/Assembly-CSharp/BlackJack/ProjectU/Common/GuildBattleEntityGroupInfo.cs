@@ -11,28 +11,28 @@ public class GuildBattleEntityGroupInfo : GuildBattleEntityInfoBase
 		public GuildSimpleInfo GuildInfo = new GuildSimpleInfo();
 
 		[CompilerGenerated]
-		private bool _0024niA;
+		private bool _0024fIA;
 
 		[CompilerGenerated]
-		private int _0024NiA;
+		private int _0024FIA;
 
 		[CompilerGenerated]
-		private int _0024oiA;
+		private int _0024gIA;
 
 		[CompilerGenerated]
-		private int _0024OiA;
+		private int _0024GIA;
 
 		[CompilerGenerated]
-		private DateTime _0024piA;
+		private DateTime _0024hIA;
 
 		[CompilerGenerated]
-		private DateTime _0024PiA;
+		private DateTime _0024HIA;
 
 		[CompilerGenerated]
-		private int _0024qiA;
+		private int _0024iIA;
 
 		[CompilerGenerated]
-		private int _0024QiA;
+		private int _0024IIA;
 
 		public GuildBattleAttackIndexInfo AttackIndexInfo;
 
@@ -43,12 +43,12 @@ public class GuildBattleEntityGroupInfo : GuildBattleEntityInfoBase
 			[CompilerGenerated]
 			get
 			{
-				return _0024niA;
+				return _0024fIA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024niA = value;
+				_0024fIA = value;
 			}
 		}
 
@@ -69,12 +69,12 @@ public class GuildBattleEntityGroupInfo : GuildBattleEntityInfoBase
 			[CompilerGenerated]
 			get
 			{
-				return _0024NiA;
+				return _0024FIA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024NiA = value;
+				_0024FIA = value;
 			}
 		}
 
@@ -83,12 +83,12 @@ public class GuildBattleEntityGroupInfo : GuildBattleEntityInfoBase
 			[CompilerGenerated]
 			get
 			{
-				return _0024oiA;
+				return _0024gIA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024oiA = value;
+				_0024gIA = value;
 			}
 		}
 
@@ -97,12 +97,12 @@ public class GuildBattleEntityGroupInfo : GuildBattleEntityInfoBase
 			[CompilerGenerated]
 			get
 			{
-				return _0024OiA;
+				return _0024GIA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024OiA = value;
+				_0024GIA = value;
 			}
 		}
 
@@ -111,12 +111,12 @@ public class GuildBattleEntityGroupInfo : GuildBattleEntityInfoBase
 			[CompilerGenerated]
 			get
 			{
-				return _0024piA;
+				return _0024hIA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024piA = value;
+				_0024hIA = value;
 			}
 		}
 
@@ -125,12 +125,12 @@ public class GuildBattleEntityGroupInfo : GuildBattleEntityInfoBase
 			[CompilerGenerated]
 			get
 			{
-				return _0024PiA;
+				return _0024HIA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024PiA = value;
+				_0024HIA = value;
 			}
 		}
 
@@ -139,12 +139,12 @@ public class GuildBattleEntityGroupInfo : GuildBattleEntityInfoBase
 			[CompilerGenerated]
 			get
 			{
-				return _0024qiA;
+				return _0024iIA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024qiA = value;
+				_0024iIA = value;
 			}
 		}
 
@@ -153,18 +153,18 @@ public class GuildBattleEntityGroupInfo : GuildBattleEntityInfoBase
 			[CompilerGenerated]
 			get
 			{
-				return _0024QiA;
+				return _0024IIA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024QiA = value;
+				_0024IIA = value;
 			}
 		}
 	}
 
 	[CompilerGenerated]
-	private int _0024MiA;
+	private int _0024EIA;
 
 	public List<EntitySummary> ClientEntityList = new List<EntitySummary>();
 
@@ -173,12 +173,12 @@ public class GuildBattleEntityGroupInfo : GuildBattleEntityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024MiA;
+			return _0024EIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MiA = value;
+			_0024EIA = value;
 		}
 	}
 

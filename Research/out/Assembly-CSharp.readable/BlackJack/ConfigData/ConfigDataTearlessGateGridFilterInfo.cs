@@ -1,0 +1,332 @@
+using System;
+using System.Diagnostics;
+using Google.Protobuf;
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+[Serializable]
+public sealed class ConfigDataTearlessGateGridFilterInfo : IMessage<ConfigDataTearlessGateGridFilterInfo>, IMessage, IEquatable<ConfigDataTearlessGateGridFilterInfo>, IDeepCloneable<ConfigDataTearlessGateGridFilterInfo>
+{
+	private static readonly MessageParser<ConfigDataTearlessGateGridFilterInfo> _parser = new MessageParser<ConfigDataTearlessGateGridFilterInfo>(() => new ConfigDataTearlessGateGridFilterInfo());
+
+	private UnknownFieldSet _unknownFields;
+
+	public const int IDFieldNumber = 2;
+
+	private int ID_;
+
+	public const int FilterTypeFieldNumber = 3;
+
+	private TearlessGateGridFilterType FilterType_;
+
+	public const int P1FieldNumber = 4;
+
+	private int P1_;
+
+	public const int P2FieldNumber = 5;
+
+	private int P2_;
+
+	public const int P3FieldNumber = 6;
+
+	private int P3_;
+
+	[DebuggerNonUserCode]
+	public static MessageParser<ConfigDataTearlessGateGridFilterInfo> Parser => _parser;
+
+	[DebuggerNonUserCode]
+	public static MessageDescriptor Descriptor => ConfigDataTearlessGateGridFilterInfoReflection.Descriptor.MessageTypes.get_Item(0);
+
+	[DebuggerNonUserCode]
+	MessageDescriptor IMessage.Descriptor => Descriptor;
+
+	[DebuggerNonUserCode]
+	public int ID
+	{
+		get
+		{
+			return ID_;
+		}
+		set
+		{
+			ID_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public TearlessGateGridFilterType FilterType
+	{
+		get
+		{
+			return FilterType_;
+		}
+		set
+		{
+			FilterType_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public int P1
+	{
+		get
+		{
+			return P1_;
+		}
+		set
+		{
+			P1_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public int P2
+	{
+		get
+		{
+			return P2_;
+		}
+		set
+		{
+			P2_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public int P3
+	{
+		get
+		{
+			return P3_;
+		}
+		set
+		{
+			P3_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public ConfigDataTearlessGateGridFilterInfo()
+	{
+	}
+
+	[DebuggerNonUserCode]
+	public ConfigDataTearlessGateGridFilterInfo(ConfigDataTearlessGateGridFilterInfo p1)
+		: this()
+	{
+		ID_ = p1.ID_;
+		FilterType_ = p1.FilterType_;
+		P1_ = p1.P1_;
+		P2_ = p1.P2_;
+		P3_ = p1.P3_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public ConfigDataTearlessGateGridFilterInfo Clone()
+	{
+		return new ConfigDataTearlessGateGridFilterInfo(this);
+	}
+
+	[DebuggerNonUserCode]
+	public override bool Equals(object p1)
+	{
+		return Equals(p1 as ConfigDataTearlessGateGridFilterInfo);
+	}
+
+	[DebuggerNonUserCode]
+	public bool Equals(ConfigDataTearlessGateGridFilterInfo p1)
+	{
+		if (p1 == null)
+		{
+			return false;
+		}
+		if (p1 == this)
+		{
+			return true;
+		}
+		if (ID != p1.ID)
+		{
+			return false;
+		}
+		if (FilterType != p1.FilterType)
+		{
+			return false;
+		}
+		if (P1 != p1.P1)
+		{
+			return false;
+		}
+		if (P2 != p1.P2)
+		{
+			return false;
+		}
+		if (P3 != p1.P3)
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, p1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public override int GetHashCode()
+	{
+		int num = 1;
+		if (ID != 0)
+		{
+			num ^= ID.GetHashCode();
+		}
+		if (FilterType != TearlessGateGridFilterType.TearlessGateGridFilterType_None)
+		{
+			num ^= FilterType.GetHashCode();
+		}
+		if (P1 != 0)
+		{
+			num ^= P1.GetHashCode();
+		}
+		if (P2 != 0)
+		{
+			num ^= P2.GetHashCode();
+		}
+		if (P3 != 0)
+		{
+			num ^= P3.GetHashCode();
+		}
+		if (_unknownFields != null)
+		{
+			num ^= _unknownFields.GetHashCode();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public override string ToString()
+	{
+		return JsonFormatter.ToDiagnosticString(this);
+	}
+
+	[DebuggerNonUserCode]
+	public void WriteTo(CodedOutputStream p1)
+	{
+		if (ID != 0)
+		{
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
+		}
+		if (FilterType != TearlessGateGridFilterType.TearlessGateGridFilterType_None)
+		{
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)FilterType);
+		}
+		if (P1 != 0)
+		{
+			p1.WriteRawTag(32);
+			p1.WriteInt32(P1);
+		}
+		if (P2 != 0)
+		{
+			p1.WriteRawTag(40);
+			p1.WriteInt32(P2);
+		}
+		if (P3 != 0)
+		{
+			p1.WriteRawTag(48);
+			p1.WriteInt32(P3);
+		}
+		if (_unknownFields != null)
+		{
+			_unknownFields.WriteTo(p1);
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public int CalculateSize()
+	{
+		int num = 0;
+		if (ID != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeInt32Size(ID);
+		}
+		if (FilterType != TearlessGateGridFilterType.TearlessGateGridFilterType_None)
+		{
+			num += 1 + CodedOutputStream.ComputeEnumSize((int)FilterType);
+		}
+		if (P1 != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeInt32Size(P1);
+		}
+		if (P2 != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeInt32Size(P2);
+		}
+		if (P3 != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeInt32Size(P3);
+		}
+		if (_unknownFields != null)
+		{
+			num += _unknownFields.CalculateSize();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(ConfigDataTearlessGateGridFilterInfo p1)
+	{
+		if (p1 != null)
+		{
+			if (p1.ID != 0)
+			{
+				ID = p1.ID;
+			}
+			if (p1.FilterType != TearlessGateGridFilterType.TearlessGateGridFilterType_None)
+			{
+				FilterType = p1.FilterType;
+			}
+			if (p1.P1 != 0)
+			{
+				P1 = p1.P1;
+			}
+			if (p1.P2 != 0)
+			{
+				P2 = p1.P2;
+			}
+			if (p1.P3 != 0)
+			{
+				P3 = p1.P3;
+			}
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(CodedInputStream p1)
+	{
+		uint num;
+		while ((num = p1.ReadTag()) != 0)
+		{
+			switch (num)
+			{
+			default:
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
+				break;
+			case 16u:
+				ID = p1.ReadInt32();
+				break;
+			case 24u:
+				FilterType_ = (TearlessGateGridFilterType)p1.ReadEnum();
+				break;
+			case 32u:
+				P1 = p1.ReadInt32();
+				break;
+			case 40u:
+				P2 = p1.ReadInt32();
+				break;
+			case 48u:
+				P3 = p1.ReadInt32();
+				break;
+			}
+		}
+	}
+}

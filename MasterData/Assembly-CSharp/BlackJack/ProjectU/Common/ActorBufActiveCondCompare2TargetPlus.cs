@@ -16,43 +16,43 @@ public class ActorBufActiveCondCompare2TargetPlus : ActorBufActiveCondWithAction
 
 	private readonly int _0024CG;
 
-	public ActorBufActiveCondCompare2TargetPlus(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondCompare2TargetPlus(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024AG = _1.CondParam1;
-		_0024bG = _1.CondParam4;
-		_0024BG = _1.CondParam3;
-		_0024cG = _1.CondParam2;
-		_0024CG = _1.CondParam5;
+		_0024AG = p1.CondParam1;
+		_0024bG = p1.CondParam4;
+		_0024BG = p1.CondParam3;
+		_0024cG = p1.CondParam2;
+		_0024CG = p1.CondParam5;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (!base._0024EkC(_1))
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}
-		ActorSkillBase actorSkillBase = _1._0024el();
+		ActorSkillBase actorSkillBase = p1._0024el();
 		if (actorSkillBase == null)
 		{
 			return false;
 		}
-		bool flag = _1._0024al() == actorSkillBase._0024ysC();
-		if (actorSkillBase._0024XeA().Count == 0)
+		bool flag = p1._0024al() == actorSkillBase._0024WtC();
+		if (actorSkillBase._0024cEA().Count == 0)
 		{
 			return false;
 		}
-		BattleActorBase battleActorBase = (flag ? actorSkillBase._0024XeA().First() : actorSkillBase._0024ysC());
-		return _0024Xj(_0024AG, _0024cG, _0024bG, _0024CG, _1._0024al(), battleActorBase, _0024BG);
+		BattleActorBase p2 = (flag ? actorSkillBase._0024cEA().First() : actorSkillBase._0024WtC());
+		return _0024Xj(_0024AG, _0024cG, _0024bG, _0024CG, p1._0024al(), p2, _0024BG);
 	}
 
-	private bool _0024Xj(int _1, int _1, int _1, int _1, BattleActorBase _1, BattleActorBase _1, int _1)
+	private bool _0024Xj(int p1, int p2, int p3, int p4, BattleActorBase p5, BattleActorBase p6, int p7)
 	{
 		int num = 0;
-		int num2 = PropertyCompare._0024Kf(_1, _1);
-		num = PropertyCompare._0024Kf(_1, _1);
-		int num3 = (int)((long)num2 * (long)_1 / 10000);
-		int num4 = (int)((long)num * (long)_1 / 10000);
-		return PropertyCompare._0024mf(_1, num3, num4);
+		int num2 = PropertyCompare._0024Kf(p1, p5);
+		num = PropertyCompare._0024Kf(p3, p6);
+		int p8 = (int)((long)num2 * (long)p2 / 10000);
+		int p9 = (int)((long)num * (long)p4 / 10000);
+		return PropertyCompare._0024mf(p7, p8, p9);
 	}
 }

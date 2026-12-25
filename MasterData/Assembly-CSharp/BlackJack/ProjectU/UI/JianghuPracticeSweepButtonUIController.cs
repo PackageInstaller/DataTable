@@ -22,10 +22,10 @@ public class JianghuPracticeSweepButtonUIController : UIControllerBase
 
 	public event Action<int> EventOnSweepButtonClick;
 
-	public void Init(int _1, GameObject _1)
+	public void Init(int p1, GameObject p2)
 	{
-		m_sweepType = _1;
-		m_sweepTimeRoot = _1;
+		m_sweepType = p1;
+		m_sweepTimeRoot = p2;
 		m_button.OnClick.RemoveListener(OnButtonClick);
 		m_button.OnClick.AddListener(OnButtonClick);
 		EventOnSweepButtonClick = null;
@@ -35,13 +35,13 @@ public class JianghuPracticeSweepButtonUIController : UIControllerBase
 	{
 		bool flag = JianghuPracticeUtil.IsSweepTypeShow(m_sweepType);
 		m_stateCtrl.SetToUIStateExtra(flag ? "Show" : "Close");
-		m_sweepTimeRoot.SetActiveSafely(_1: false);
+		m_sweepTimeRoot.SetActiveSafely(p2: false);
 		m_collectLimitObj.SetActiveSafely(JianghuPracticeUtil.IsCollectLimitOpen(m_sweepType));
 	}
 
 	public void HideButton()
 	{
-		m_stateCtrl.SetToUIStateExtra("Close", false, false);
+		m_stateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 	}
 
 	private void OnButtonClick()

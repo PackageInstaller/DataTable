@@ -54,38 +54,38 @@ public class FlopGameTreasureHandbookItemUIController : UIControllerBase
 		m_itemData = null;
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_select.SetActiveSafely(_1);
+		m_select.SetActiveSafely(p1);
 	}
 
-	public void SetSelect(int _1)
+	public void SetSelect(int p1)
 	{
-		m_select.SetActiveSafely(m_itemData != null && _1 == m_itemData.id);
+		m_select.SetActiveSafely(m_itemData != null && p1 == m_itemData.id);
 	}
 
-	public void Refresh(FlopGameTreasureHandbookItemData _1)
+	public void Refresh(FlopGameTreasureHandbookItemData p1)
 	{
-		m_itemData = _1;
-		FlopGameRewardState flopGameRewardState = _1?.rewardState ?? FlopGameRewardState.CanNotGet;
+		m_itemData = p1;
+		FlopGameRewardState flopGameRewardState = p1?.rewardState ?? FlopGameRewardState.CanNotGet;
 		m_redPointObj.SetActiveSafely(flopGameRewardState == FlopGameRewardState.CanGet);
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_itemImg.sprite = AssetUtility.GetSprite(_1.iconRes);
-			m_qualityImg.sprite = AssetUtility.GetSprite(UIUtility.GetItemFrame(_1.rarity));
-			m_rootStateCtrl.SetToUIStateExtra(_1.isOwned ? "Normal" : "Unknown", true, false);
-			m_functionGroup.SetActiveSafely(_1.isOwned);
-			if (_1.isOwned)
+			m_itemImg.sprite = AssetUtility.GetSprite(p1.iconRes);
+			m_qualityImg.sprite = AssetUtility.GetSprite(UIUtility.GetItemFrame(p1.rarity));
+			m_rootStateCtrl.SetToUIStateExtra(p1.isOwned ? "Normal" : "Unknown", p2: true, p3: false);
+			m_functionGroup.SetActiveSafely(p1.isOwned);
+			if (p1.isOwned)
 			{
-				m_functionImg.sprite = AssetUtility.GetSprite(_1.funcIcon);
+				m_functionImg.sprite = AssetUtility.GetSprite(p1.funcIcon);
 			}
 		}
 		else
 		{
 			m_itemImg.sprite = null;
 			m_qualityImg.sprite = null;
-			m_rootStateCtrl.SetToUIStateExtra("Unknown", true, false);
-			m_functionGroup.SetActiveSafely(_1: false);
+			m_rootStateCtrl.SetToUIStateExtra("Unknown", p2: true, p3: false);
+			m_functionGroup.SetActiveSafely(p2: false);
 		}
 	}
 

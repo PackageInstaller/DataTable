@@ -21,10 +21,10 @@ public class ShowRewardListUIItemController : UIControllerBase
 	[AutoBind("./ReceivedState", AutoBindAttribute.InitState.NotInit, false)]
 	private CommonUIStateController m_receivedState;
 
-	public void UpdateView(ShowRewardListInfo _1)
+	public void UpdateView(ShowRewardListInfo p1)
 	{
-		m_rewardTitleText.text = _1.m_title;
-		List<BagItem> showItems = _1.m_showItems;
+		m_rewardTitleText.text = p1.m_title;
+		List<BagItem> showItems = p1.m_showItems;
 		m_itemPool.Deactive();
 		for (int i = 0; i < showItems.Count; i++)
 		{
@@ -32,7 +32,7 @@ public class ShowRewardListUIItemController : UIControllerBase
 			commonItemIconUIController.SetItemInfo(showItems.get_Item(i));
 			commonItemIconUIController.RegisterDefaultItemClick();
 		}
-		m_receivedState.SetToUIStateExtra(_1.m_isReceive ? "Received" : "Normal");
+		m_receivedState.SetToUIStateExtra(p1.m_isReceive ? "Received" : "Normal");
 	}
 
 	protected override void OnBindFiledsCompleted()

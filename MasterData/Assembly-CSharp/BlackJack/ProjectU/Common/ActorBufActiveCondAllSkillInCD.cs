@@ -4,20 +4,20 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufActiveCondAllSkillInCD : ActorBufActiveCondBase
 {
-	public ActorBufActiveCondAllSkillInCD(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondAllSkillInCD(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (_1._0024al() == null || _1._0024al()._0024fhC() == null)
+		if (p1._0024al() == null || p1._0024al()._0024biC() == null)
 		{
 			return false;
 		}
-		int num = _1._0024al()._0024ghC();
-		int num2 = _1._0024al()._0024GhC(0);
-		if (_1._0024al()._0024jhC() != 0)
+		int num = p1._0024al()._0024ciC();
+		int num2 = p1._0024al()._0024CiC(0);
+		if (p1._0024al()._0024fiC() != 0)
 		{
 			if (num2 == 1)
 			{

@@ -115,17 +115,17 @@ public class OldRegionUIController : UIControllerBase
 
 	public UIProcess CreateUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1, bool _1, OldRegionCopyType _1)
+	public void UpdateView(int p1, bool p2, OldRegionCopyType p3)
 	{
 		ConfigDataOldRegionCopyInfo curLvCfg = m_curLvCfg;
 		m_curLvCfg = null;
 		rwddecalItemLst.ClearItem();
 		rwdItemList.ClearItem();
-		ConfigDataOldRegionInfo configDataOldRegionInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionInfo(_1);
+		ConfigDataOldRegionInfo configDataOldRegionInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionInfo(p1);
 		if (configDataOldRegionInfo != null)
 		{
 			m_singleLvCtrl.InitDefault();
@@ -133,8 +133,8 @@ public class OldRegionUIController : UIControllerBase
 			m_futuLvCtrl.InitDefault();
 			for (int i = 0; i < configDataOldRegionInfo.CopyList.Count; i++)
 			{
-				int num = configDataOldRegionInfo.CopyList.get_Item(i);
-				ConfigDataOldRegionCopyInfo configDataOldRegionCopyInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionCopyInfo(num);
+				int p4 = configDataOldRegionInfo.CopyList.get_Item(i);
+				ConfigDataOldRegionCopyInfo configDataOldRegionCopyInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionCopyInfo(p4);
 				if (configDataOldRegionCopyInfo != null)
 				{
 					if (configDataOldRegionCopyInfo.CopyType == OldRegionCopyType.OldRegionCopyType_Single)
@@ -151,148 +151,148 @@ public class OldRegionUIController : UIControllerBase
 					}
 				}
 			}
-			SlectLevelInternal(curLvCfg, _1, _1);
+			SlectLevelInternal(curLvCfg, p2, p3);
 		}
 		else
 		{
-			m_goSingleLevelObj.SetActiveSafely(_1: false);
-			m_goTeamLevelObj.SetActiveSafely(_1: false);
-			m_goLvDetail.SetActiveSafely(_1: false);
+			m_goSingleLevelObj.SetActiveSafely(p2: false);
+			m_goTeamLevelObj.SetActiveSafely(p2: false);
+			m_goLvDetail.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void SlectLevelInternal(ConfigDataOldRegionCopyInfo _1, bool _1, OldRegionCopyType _1)
+	private void SlectLevelInternal(ConfigDataOldRegionCopyInfo p1, bool p2, OldRegionCopyType p3)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (!m_singleLvCtrl.mbLocked && _1.Equals(m_singleLvCtrl.mCfg))
+			if (!m_singleLvCtrl.mbLocked && p1.Equals(m_singleLvCtrl.mCfg))
 			{
-				OnSelectLevel(m_singleLvCtrl, _1);
+				OnSelectLevel(m_singleLvCtrl, p2);
 			}
-			else if (!m_teamLvCtrl.mbLocked && _1.Equals(m_teamLvCtrl.mCfg))
+			else if (!m_teamLvCtrl.mbLocked && p1.Equals(m_teamLvCtrl.mCfg))
 			{
-				OnSelectLevel(m_teamLvCtrl, _1);
+				OnSelectLevel(m_teamLvCtrl, p2);
 			}
-			else if (m_futuLvCtrl.mCfg != null && _1.Equals(m_futuLvCtrl.mCfg))
+			else if (m_futuLvCtrl.mCfg != null && p1.Equals(m_futuLvCtrl.mCfg))
 			{
-				OnSelectLevel(m_futuLvCtrl, _1);
+				OnSelectLevel(m_futuLvCtrl, p2);
 			}
 		}
-		else if (_1 == OldRegionCopyType.OldRegionCopyType_None)
+		else if (p3 == OldRegionCopyType.OldRegionCopyType_None)
 		{
 			if (!m_singleLvCtrl.mbLocked)
 			{
-				OnSelectLevel(m_singleLvCtrl, _1);
+				OnSelectLevel(m_singleLvCtrl, p2);
 			}
 			else if (!m_teamLvCtrl.mbLocked)
 			{
-				OnSelectLevel(m_teamLvCtrl, _1);
+				OnSelectLevel(m_teamLvCtrl, p2);
 			}
 			else if (m_futuLvCtrl.mCfg != null)
 			{
-				OnSelectLevel(m_futuLvCtrl, _1);
+				OnSelectLevel(m_futuLvCtrl, p2);
 			}
 		}
-		else if (!m_singleLvCtrl.mbLocked && _1 == OldRegionCopyType.OldRegionCopyType_Single)
+		else if (!m_singleLvCtrl.mbLocked && p3 == OldRegionCopyType.OldRegionCopyType_Single)
 		{
-			OnSelectLevel(m_singleLvCtrl, _1);
+			OnSelectLevel(m_singleLvCtrl, p2);
 		}
-		else if (!m_teamLvCtrl.mbLocked && _1 == OldRegionCopyType.OldRegionCopyType_Team)
+		else if (!m_teamLvCtrl.mbLocked && p3 == OldRegionCopyType.OldRegionCopyType_Team)
 		{
-			OnSelectLevel(m_teamLvCtrl, _1);
+			OnSelectLevel(m_teamLvCtrl, p2);
 		}
-		else if (m_futuLvCtrl.mCfg != null && _1 == OldRegionCopyType.OldRegionCopyType_Buddha)
+		else if (m_futuLvCtrl.mCfg != null && p3 == OldRegionCopyType.OldRegionCopyType_Buddha)
 		{
-			OnSelectLevel(m_futuLvCtrl, _1);
+			OnSelectLevel(m_futuLvCtrl, p2);
 		}
 	}
 
-	public void OnSelectLevel(OldRegionLevelUIController _1, bool _1)
+	public void OnSelectLevel(OldRegionLevelUIController p1, bool p2)
 	{
-		if (_1.mCfg != null && (_1 || m_curLvCfg == null || !m_curLvCfg.Equals(_1.mCfg)))
+		if (p1.mCfg != null && (p2 || m_curLvCfg == null || !m_curLvCfg.Equals(p1.mCfg)))
 		{
 			if (m_singleLvCtrl.mCfg != null)
 			{
-				m_singleLvCtrl.SetSelected(m_singleLvCtrl == _1);
+				m_singleLvCtrl.SetSelected(m_singleLvCtrl == p1);
 			}
 			if (m_teamLvCtrl.mCfg != null)
 			{
-				m_teamLvCtrl.SetSelected(m_teamLvCtrl == _1);
+				m_teamLvCtrl.SetSelected(m_teamLvCtrl == p1);
 			}
 			if (m_futuLvCtrl.mCfg != null)
 			{
-				m_futuLvCtrl.SetSelected(m_futuLvCtrl == _1);
+				m_futuLvCtrl.SetSelected(m_futuLvCtrl == p1);
 			}
-			m_curLvCfg = _1.mCfg;
-			UpdateLevelDetail(_1, _1);
+			m_curLvCfg = p1.mCfg;
+			UpdateLevelDetail(p1, p2);
 		}
 	}
 
-	public void UpdateLevelDetail(OldRegionLevelUIController _1, bool _1)
+	public void UpdateLevelDetail(OldRegionLevelUIController p1, bool p2)
 	{
-		if (_1.mCfg == null)
+		if (p1.mCfg == null)
 		{
-			m_uiState.SetToUIStateExtra("Lock", !_1);
+			m_uiState.SetToUIStateExtra("Lock", !p2);
 			m_txtLockDes.text = "";
 			m_uiStateLocked.SetToUIStateExtra("Locked");
 			m_enterButton.interactable = false;
 			return;
 		}
-		if (_1.mbLocked)
+		if (p1.mbLocked)
 		{
-			m_uiState.SetToUIStateExtra("Lock", !_1);
-			if (!_1)
+			m_uiState.SetToUIStateExtra("Lock", !p2);
+			if (!p2)
 			{
-				m_goLvDetail.SetActiveSafely(_1: false);
+				m_goLvDetail.SetActiveSafely(p2: false);
 				m_uiStateLocked.SetToUIStateExtra("Locked");
 			}
-			m_txtLockDes.text = ConfigDataUtils._0024MGb(_1.mCfg.LockDesStrKey);
+			m_txtLockDes.text = ConfigDataUtils._0024Shb(p1.mCfg.LockDesStrKey);
 			m_enterButton.interactable = false;
 			return;
 		}
-		m_uiState.SetToUIStateExtra("Show", !_1);
-		if (!_1)
+		m_uiState.SetToUIStateExtra("Show", !p2);
+		if (!p2)
 		{
-			m_goLockedObj.SetActiveSafely(_1: false);
+			m_goLockedObj.SetActiveSafely(p2: false);
 			m_goLvDetailState.SetToUIStateExtra("Show");
 		}
 		m_enterButton.interactable = true;
 		m_txtLevel1.text = "";
-		m_txtLevel2.text = ConfigDataUtils._0024MGb(_1.mCfg.NameDescStrKey);
-		m_txtLevel3.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OldRegionTip2), _1.mCfg.Level);
+		m_txtLevel2.text = ConfigDataUtils._0024Shb(p1.mCfg.NameDescStrKey);
+		m_txtLevel3.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OldRegionTip2), p1.mCfg.Level);
 		m_scrollRc.verticalNormalizedPosition = 1f;
-		m_txtDes.text = ConfigDataUtils._0024MGb(_1.mCfg.DescDescStrKey);
-		m_txtTime.text = _1.mCfg.OpenTimeDesc;
-		m_goSingleTag.SetActiveSafely(_1: false);
-		m_imgSingleTag.SetActiveSafely(_1: false);
-		m_goDoubleTag.SetActiveSafely(_1: false);
-		m_imgDoubleTag.SetActiveSafely(_1: false);
-		m_imgFutuTag.SetActiveSafely(_1: false);
-		if (_1.mCfg.CopyType == OldRegionCopyType.OldRegionCopyType_Single)
+		m_txtDes.text = ConfigDataUtils._0024Shb(p1.mCfg.DescDescStrKey);
+		m_txtTime.text = p1.mCfg.OpenTimeDesc;
+		m_goSingleTag.SetActiveSafely(p2: false);
+		m_imgSingleTag.SetActiveSafely(p2: false);
+		m_goDoubleTag.SetActiveSafely(p2: false);
+		m_imgDoubleTag.SetActiveSafely(p2: false);
+		m_imgFutuTag.SetActiveSafely(p2: false);
+		if (p1.mCfg.CopyType == OldRegionCopyType.OldRegionCopyType_Single)
 		{
-			m_goSingleTag.SetActiveSafely(_1: true);
-			m_imgSingleTag.SetActiveSafely(_1: true);
+			m_goSingleTag.SetActiveSafely(p2: true);
+			m_imgSingleTag.SetActiveSafely(p2: true);
 		}
-		else if (_1.mCfg.CopyType == OldRegionCopyType.OldRegionCopyType_Buddha)
+		else if (p1.mCfg.CopyType == OldRegionCopyType.OldRegionCopyType_Buddha)
 		{
-			m_goSingleTag.SetActiveSafely(_1: true);
-			m_imgFutuTag.SetActiveSafely(_1: true);
+			m_goSingleTag.SetActiveSafely(p2: true);
+			m_imgFutuTag.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_goDoubleTag.SetActiveSafely(_1: true);
-			m_imgDoubleTag.SetActiveSafely(_1: true);
+			m_goDoubleTag.SetActiveSafely(p2: true);
+			m_imgDoubleTag.SetActiveSafely(p2: true);
 		}
 		rwddecalItemLst.ClearItem();
 		rwdItemList.ClearItem();
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.mCfg.PreviewDropId, out var _2);
-		for (int i = 0; i < _2.Count; i++)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1.mCfg.PreviewDropId, out var p3);
+		for (int i = 0; i < p3.Count; i++)
 		{
-			if (i < _2.Count - 1)
+			if (i < p3.Count - 1)
 			{
 				rwddecalItemLst.CreateItem();
 			}
-			rwdItemList.CreateItem().ShowItem(_2.get_Item(i));
+			rwdItemList.CreateItem().ShowItem(p3.get_Item(i));
 		}
 	}
 
@@ -300,15 +300,15 @@ public class OldRegionUIController : UIControllerBase
 	{
 		if (m_curLvCfg == m_singleLvCtrl.mCfg)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiEnterState, "Gaodi", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiEnterState, "Gaodi", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 		}
 		if (m_curLvCfg == m_teamLvCtrl.mCfg)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_uiEnterState, "Tianqian", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_uiEnterState, "Tianqian", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo2);
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo3 = new UIPlayingEffectInfo(m_uiEnterState, "TuFuCheng", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo3 = new UIPlayingEffectInfo(m_uiEnterState, "TuFuCheng", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo3);
 	}
 
@@ -320,19 +320,19 @@ public class OldRegionUIController : UIControllerBase
 		m_singleLvCtrl = GameObjectUtility.AddControllerToGameObject<OldRegionLevelUIController>(m_goSingleLevelObj);
 		m_teamLvCtrl = GameObjectUtility.AddControllerToGameObject<OldRegionLevelUIController>(m_goTeamLevelObj);
 		m_futuLvCtrl = GameObjectUtility.AddControllerToGameObject<OldRegionLevelUIController>(m_goFutuObj.gameObject);
-		m_singleLvCtrl.onSelect = (OldRegionLevelUIController oldRegionLevelUIController) =>
+		m_singleLvCtrl.onSelect = (OldRegionLevelUIController p1) =>
 		{
-			OnSelectLevel(oldRegionLevelUIController, _1: false);
+			OnSelectLevel(p1, p2: false);
 		};
-		m_teamLvCtrl.onSelect = (OldRegionLevelUIController oldRegionLevelUIController) =>
+		m_teamLvCtrl.onSelect = (OldRegionLevelUIController p1) =>
 		{
-			OnSelectLevel(oldRegionLevelUIController, _1: false);
+			OnSelectLevel(p1, p2: false);
 		};
-		m_futuLvCtrl.onSelect = (OldRegionLevelUIController oldRegionLevelUIController) =>
+		m_futuLvCtrl.onSelect = (OldRegionLevelUIController p1) =>
 		{
-			OnSelectLevel(oldRegionLevelUIController, _1: false);
+			OnSelectLevel(p1, p2: false);
 		};
 		m_shopButton.enabled = true;
-		m_shopMian.SetActiveSafely(_1: false);
+		m_shopMian.SetActiveSafely(p2: false);
 	}
 }

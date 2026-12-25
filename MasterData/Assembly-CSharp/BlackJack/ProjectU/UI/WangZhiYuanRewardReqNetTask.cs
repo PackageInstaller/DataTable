@@ -11,10 +11,10 @@ public class WangZhiYuanRewardReqNetTask : NetWorkTaskBase<WangZhiYuanRewardReqN
 
 	public List<BagItem> RewardItems { get; private set; }
 
-	public WangZhiYuanRewardReqNetTask(int _1, int _1)
+	public WangZhiYuanRewardReqNetTask(int p1, int p2)
 	{
-		LevelId = _1;
-		RewardIndex = _1;
+		LevelId = p1;
+		RewardIndex = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -34,10 +34,10 @@ public class WangZhiYuanRewardReqNetTask : NetWorkTaskBase<WangZhiYuanRewardReqN
 		m_playerContext.EventOnAbyssReappearReceiveDamageRewardAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1, List<BagItem> _1)
+	private void OnAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		RewardItems = _1;
+		Result = p1;
+		RewardItems = p3;
 		OnTransactionComplete();
 	}
 }

@@ -10,9 +10,9 @@ public class HomeTravelCancelNetTask : NetWorkTaskBase
 
 	public HomeTravelHistoryInfo RespHistoryInfo { get; private set; }
 
-	public HomeTravelCancelNetTask(int _1)
+	public HomeTravelCancelNetTask(int p1)
 	{
-		m_cityId = _1;
+		m_cityId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -30,10 +30,10 @@ public class HomeTravelCancelNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnAck(int _1, HomeTravelHistoryInfo _1)
+	protected void OnAck(int p1, HomeTravelHistoryInfo p2)
 	{
-		Result = _1;
-		RespHistoryInfo = _1;
+		Result = p1;
+		RespHistoryInfo = p2;
 		OnTransactionComplete();
 	}
 

@@ -37,7 +37,7 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 
 	public const int TagsFieldNumber = 7;
 
-	private static readonly FieldCodec<SouShenTag> _repeated_Tags_codec = FieldCodec.ForEnum(58u, (SouShenTag result) => (int)result, (int result) => (SouShenTag)result);
+	private static readonly FieldCodec<SouShenTag> _repeated_Tags_codec = FieldCodec.ForEnum(58u, (SouShenTag p1) => (int)p1, (int p1) => (SouShenTag)p1);
 
 	private RepeatedField<SouShenTag> Tags_ = CommonFields.DefaultSouShenTags;
 
@@ -101,12 +101,12 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 			{
 				return Icon;
 			}
-			int  = 0;
-			if (!BattleCardGameHelper.IsNormalSkillSpellCard(ID, out ))
+			int p = 0;
+			if (!BattleCardGameHelper.IsNormalSkillSpellCard(ID, out p))
 			{
 				return Icon;
 			}
-			return ConfigDataLoader.Instance.GetConfigDataSkillInfo().Icon;
+			return ConfigDataLoader.Instance.GetConfigDataSkillInfo(p).Icon;
 		}
 	}
 
@@ -297,7 +297,7 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -312,7 +312,7 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024Shb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public string CardPoolNameStrKey
@@ -327,11 +327,11 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 		}
 	}
 
-	public string CardPoolName => ConfigDataUtils._0024MGb(CardPoolNameStrKey);
+	public string CardPoolName => ConfigDataUtils._0024Shb(CardPoolNameStrKey);
 
-	public static bool IsOriginalCard(SouShenCardType _1)
+	public static bool IsOriginalCard(SouShenCardType p1)
 	{
-		if (_1 == SouShenCardType.SouShenCardType_Monster || _1 == SouShenCardType.SouShenCardType_Spell)
+		if (p1 == SouShenCardType.SouShenCardType_Monster || p1 == SouShenCardType.SouShenCardType_Spell)
 		{
 			return true;
 		}
@@ -349,28 +349,28 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenCardInfo(ConfigDataSouShenCardInfo _1)
+	public ConfigDataSouShenCardInfo(ConfigDataSouShenCardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CardType_ = _1.CardType_;
-		DetailType_ = _1.DetailType_;
-		Rarity_ = _1.Rarity_;
-		InitCost_ = _1.InitCost_;
-		Tags_ = _1.Tags_.Clone();
-		Icon_ = _1.Icon_;
-		GetPathList_ = _1.GetPathList_.Clone();
-		IsNPCOnly_ = _1.IsNPCOnly_;
-		IsDisabled_ = _1.IsDisabled_;
-		IsSupportSouShen_ = _1.IsSupportSouShen_;
-		IsSupportXiyou_ = _1.IsSupportXiyou_;
-		CanComposed_ = _1.CanComposed_;
-		ComposeNeedItemNum_ = _1.ComposeNeedItemNum_.Clone();
-		DecomposeGetItemNum_ = _1.DecomposeGetItemNum_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescriptionStrKey_ = _1.DescriptionStrKey_;
-		CardPoolNameStrKey_ = _1.CardPoolNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CardType_ = p1.CardType_;
+		DetailType_ = p1.DetailType_;
+		Rarity_ = p1.Rarity_;
+		InitCost_ = p1.InitCost_;
+		Tags_ = p1.Tags_.Clone();
+		Icon_ = p1.Icon_;
+		GetPathList_ = p1.GetPathList_.Clone();
+		IsNPCOnly_ = p1.IsNPCOnly_;
+		IsDisabled_ = p1.IsDisabled_;
+		IsSupportSouShen_ = p1.IsSupportSouShen_;
+		IsSupportXiyou_ = p1.IsSupportXiyou_;
+		CanComposed_ = p1.CanComposed_;
+		ComposeNeedItemNum_ = p1.ComposeNeedItemNum_.Clone();
+		DecomposeGetItemNum_ = p1.DecomposeGetItemNum_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescriptionStrKey_ = p1.DescriptionStrKey_;
+		CardPoolNameStrKey_ = p1.CardPoolNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -380,95 +380,95 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenCardInfo);
+		return Equals(p1 as ConfigDataSouShenCardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenCardInfo _1)
+	public bool Equals(ConfigDataSouShenCardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CardType != _1.CardType)
+		if (CardType != p1.CardType)
 		{
 			return false;
 		}
-		if (DetailType != _1.DetailType)
+		if (DetailType != p1.DetailType)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (InitCost != _1.InitCost)
+		if (InitCost != p1.InitCost)
 		{
 			return false;
 		}
-		if (!Tags_.Equals(_1.Tags_))
+		if (!Tags_.Equals(p1.Tags_))
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (!GetPathList_.Equals(_1.GetPathList_))
+		if (!GetPathList_.Equals(p1.GetPathList_))
 		{
 			return false;
 		}
-		if (IsNPCOnly != _1.IsNPCOnly)
+		if (IsNPCOnly != p1.IsNPCOnly)
 		{
 			return false;
 		}
-		if (IsDisabled != _1.IsDisabled)
+		if (IsDisabled != p1.IsDisabled)
 		{
 			return false;
 		}
-		if (IsSupportSouShen != _1.IsSupportSouShen)
+		if (IsSupportSouShen != p1.IsSupportSouShen)
 		{
 			return false;
 		}
-		if (IsSupportXiyou != _1.IsSupportXiyou)
+		if (IsSupportXiyou != p1.IsSupportXiyou)
 		{
 			return false;
 		}
-		if (CanComposed != _1.CanComposed)
+		if (CanComposed != p1.CanComposed)
 		{
 			return false;
 		}
-		if (!ComposeNeedItemNum_.Equals(_1.ComposeNeedItemNum_))
+		if (!ComposeNeedItemNum_.Equals(p1.ComposeNeedItemNum_))
 		{
 			return false;
 		}
-		if (DecomposeGetItemNum != _1.DecomposeGetItemNum)
+		if (DecomposeGetItemNum != p1.DecomposeGetItemNum)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescriptionStrKey != _1.DescriptionStrKey)
+		if (DescriptionStrKey != p1.DescriptionStrKey)
 		{
 			return false;
 		}
-		if (CardPoolNameStrKey != _1.CardPoolNameStrKey)
+		if (CardPoolNameStrKey != p1.CardPoolNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -552,89 +552,89 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CardType != SouShenCardType.SouShenCardType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)CardType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)CardType);
 		}
 		if (DetailType != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DetailType);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DetailType);
 		}
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)Rarity);
 		}
 		if (InitCost != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(InitCost);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(InitCost);
 		}
-		Tags_.WriteTo(_1, _repeated_Tags_codec);
+		Tags_.WriteTo(p1, _repeated_Tags_codec);
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(66);
+			p1.WriteString(Icon);
 		}
-		GetPathList_.WriteTo(_1, _repeated_GetPathList_codec);
+		GetPathList_.WriteTo(p1, _repeated_GetPathList_codec);
 		if (IsNPCOnly)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteBool(IsNPCOnly);
+			p1.WriteRawTag(80);
+			p1.WriteBool(IsNPCOnly);
 		}
 		if (IsDisabled)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteBool(IsDisabled);
+			p1.WriteRawTag(88);
+			p1.WriteBool(IsDisabled);
 		}
 		if (IsSupportSouShen)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteBool(IsSupportSouShen);
+			p1.WriteRawTag(96);
+			p1.WriteBool(IsSupportSouShen);
 		}
 		if (IsSupportXiyou)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteBool(IsSupportXiyou);
+			p1.WriteRawTag(104);
+			p1.WriteBool(IsSupportXiyou);
 		}
 		if (CanComposed)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteBool(CanComposed);
+			p1.WriteRawTag(112);
+			p1.WriteBool(CanComposed);
 		}
-		ComposeNeedItemNum_.WriteTo(_1, _repeated_ComposeNeedItemNum_codec);
+		ComposeNeedItemNum_.WriteTo(p1, _repeated_ComposeNeedItemNum_codec);
 		if (DecomposeGetItemNum != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(DecomposeGetItemNum);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(DecomposeGetItemNum);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(DescriptionStrKey);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(DescriptionStrKey);
 		}
 		if (CardPoolNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(154, 1);
-			_1.WriteString(CardPoolNameStrKey);
+			p1.WriteRawTag(154, 1);
+			p1.WriteString(CardPoolNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -713,36 +713,36 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenCardInfo _1)
+	public void MergeFrom(ConfigDataSouShenCardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CardType != SouShenCardType.SouShenCardType_None)
+		if (p1.CardType != SouShenCardType.SouShenCardType_None)
 		{
-			CardType = _1.CardType;
+			CardType = p1.CardType;
 		}
-		if (_1.DetailType != 0)
+		if (p1.DetailType != 0)
 		{
-			DetailType = _1.DetailType;
+			DetailType = p1.DetailType;
 		}
-		if (_1.Rarity != Rarity.Rarity_None)
+		if (p1.Rarity != Rarity.Rarity_None)
 		{
-			Rarity = _1.Rarity;
+			Rarity = p1.Rarity;
 		}
-		if (_1.InitCost != 0)
+		if (p1.InitCost != 0)
 		{
-			InitCost = _1.InitCost;
+			InitCost = p1.InitCost;
 		}
 		if (Tags_ == CommonFields.DefaultSouShenTags)
 		{
 			Tags_ = CommonFields.TempSouShenTags;
-			Tags_.Add(_1.Tags_);
+			Tags_.Add(p1.Tags_);
 			if (Tags_.Count != 0)
 			{
 				CommonFields.TempSouShenTags = new RepeatedField<SouShenTag>();
@@ -754,16 +754,16 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 		}
 		else
 		{
-			Tags_.Add(_1.Tags_);
+			Tags_.Add(p1.Tags_);
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
 		if (GetPathList_ == CommonFields.DefaultGetPathDatas)
 		{
 			GetPathList_ = CommonFields.TempGetPathDatas;
-			GetPathList_.Add(_1.GetPathList_);
+			GetPathList_.Add(p1.GetPathList_);
 			if (GetPathList_.Count != 0)
 			{
 				CommonFields.TempGetPathDatas = new RepeatedField<GetPathData>();
@@ -775,32 +775,32 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 		}
 		else
 		{
-			GetPathList_.Add(_1.GetPathList_);
+			GetPathList_.Add(p1.GetPathList_);
 		}
-		if (_1.IsNPCOnly)
+		if (p1.IsNPCOnly)
 		{
-			IsNPCOnly = _1.IsNPCOnly;
+			IsNPCOnly = p1.IsNPCOnly;
 		}
-		if (_1.IsDisabled)
+		if (p1.IsDisabled)
 		{
-			IsDisabled = _1.IsDisabled;
+			IsDisabled = p1.IsDisabled;
 		}
-		if (_1.IsSupportSouShen)
+		if (p1.IsSupportSouShen)
 		{
-			IsSupportSouShen = _1.IsSupportSouShen;
+			IsSupportSouShen = p1.IsSupportSouShen;
 		}
-		if (_1.IsSupportXiyou)
+		if (p1.IsSupportXiyou)
 		{
-			IsSupportXiyou = _1.IsSupportXiyou;
+			IsSupportXiyou = p1.IsSupportXiyou;
 		}
-		if (_1.CanComposed)
+		if (p1.CanComposed)
 		{
-			CanComposed = _1.CanComposed;
+			CanComposed = p1.CanComposed;
 		}
 		if (ComposeNeedItemNum_ == CommonFields.DefaultComposeItemInfos)
 		{
 			ComposeNeedItemNum_ = CommonFields.TempComposeItemInfos;
-			ComposeNeedItemNum_.Add(_1.ComposeNeedItemNum_);
+			ComposeNeedItemNum_.Add(p1.ComposeNeedItemNum_);
 			if (ComposeNeedItemNum_.Count != 0)
 			{
 				CommonFields.TempComposeItemInfos = new RepeatedField<ComposeItemInfo>();
@@ -812,59 +812,59 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 		}
 		else
 		{
-			ComposeNeedItemNum_.Add(_1.ComposeNeedItemNum_);
+			ComposeNeedItemNum_.Add(p1.ComposeNeedItemNum_);
 		}
-		if (_1.DecomposeGetItemNum != 0)
+		if (p1.DecomposeGetItemNum != 0)
 		{
-			DecomposeGetItemNum = _1.DecomposeGetItemNum;
+			DecomposeGetItemNum = p1.DecomposeGetItemNum;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescriptionStrKey.Length != 0)
+		if (p1.DescriptionStrKey.Length != 0)
 		{
-			DescriptionStrKey = _1.DescriptionStrKey;
+			DescriptionStrKey = p1.DescriptionStrKey;
 		}
-		if (_1.CardPoolNameStrKey.Length != 0)
+		if (p1.CardPoolNameStrKey.Length != 0)
 		{
-			CardPoolNameStrKey = _1.CardPoolNameStrKey;
+			CardPoolNameStrKey = p1.CardPoolNameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CardType_ = (SouShenCardType)_1.ReadEnum();
+				CardType_ = (SouShenCardType)p1.ReadEnum();
 				break;
 			case 32u:
-				DetailType = _1.ReadInt32();
+				DetailType = p1.ReadInt32();
 				break;
 			case 40u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 48u:
-				InitCost = _1.ReadInt32();
+				InitCost = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (Tags_ == CommonFields.DefaultSouShenTags)
 				{
 					Tags_ = CommonFields.TempSouShenTags;
-					Tags_.AddEntriesFrom(_1, _repeated_Tags_codec);
+					Tags_.AddEntriesFrom(p1, _repeated_Tags_codec);
 					if (Tags_.Count != 0)
 					{
 						CommonFields.TempSouShenTags = new RepeatedField<SouShenTag>();
@@ -876,17 +876,17 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 				}
 				else
 				{
-					Tags_.AddEntriesFrom(_1, _repeated_Tags_codec);
+					Tags_.AddEntriesFrom(p1, _repeated_Tags_codec);
 				}
 				break;
 			case 66u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 74u:
 				if (GetPathList_ == CommonFields.DefaultGetPathDatas)
 				{
 					GetPathList_ = CommonFields.TempGetPathDatas;
-					GetPathList_.AddEntriesFrom(_1, _repeated_GetPathList_codec);
+					GetPathList_.AddEntriesFrom(p1, _repeated_GetPathList_codec);
 					if (GetPathList_.Count != 0)
 					{
 						CommonFields.TempGetPathDatas = new RepeatedField<GetPathData>();
@@ -898,29 +898,29 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 				}
 				else
 				{
-					GetPathList_.AddEntriesFrom(_1, _repeated_GetPathList_codec);
+					GetPathList_.AddEntriesFrom(p1, _repeated_GetPathList_codec);
 				}
 				break;
 			case 80u:
-				IsNPCOnly = _1.ReadBool();
+				IsNPCOnly = p1.ReadBool();
 				break;
 			case 88u:
-				IsDisabled = _1.ReadBool();
+				IsDisabled = p1.ReadBool();
 				break;
 			case 96u:
-				IsSupportSouShen = _1.ReadBool();
+				IsSupportSouShen = p1.ReadBool();
 				break;
 			case 104u:
-				IsSupportXiyou = _1.ReadBool();
+				IsSupportXiyou = p1.ReadBool();
 				break;
 			case 112u:
-				CanComposed = _1.ReadBool();
+				CanComposed = p1.ReadBool();
 				break;
 			case 122u:
 				if (ComposeNeedItemNum_ == CommonFields.DefaultComposeItemInfos)
 				{
 					ComposeNeedItemNum_ = CommonFields.TempComposeItemInfos;
-					ComposeNeedItemNum_.AddEntriesFrom(_1, _repeated_ComposeNeedItemNum_codec);
+					ComposeNeedItemNum_.AddEntriesFrom(p1, _repeated_ComposeNeedItemNum_codec);
 					if (ComposeNeedItemNum_.Count != 0)
 					{
 						CommonFields.TempComposeItemInfos = new RepeatedField<ComposeItemInfo>();
@@ -932,20 +932,20 @@ public sealed class ConfigDataSouShenCardInfo : IMessage<ConfigDataSouShenCardIn
 				}
 				else
 				{
-					ComposeNeedItemNum_.AddEntriesFrom(_1, _repeated_ComposeNeedItemNum_codec);
+					ComposeNeedItemNum_.AddEntriesFrom(p1, _repeated_ComposeNeedItemNum_codec);
 				}
 				break;
 			case 128u:
-				DecomposeGetItemNum = _1.ReadInt32();
+				DecomposeGetItemNum = p1.ReadInt32();
 				break;
 			case 138u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 146u:
-				DescriptionStrKey = string.Intern(_1.ReadString());
+				DescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			case 154u:
-				CardPoolNameStrKey = string.Intern(_1.ReadString());
+				CardPoolNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

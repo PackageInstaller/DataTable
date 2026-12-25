@@ -24,20 +24,20 @@ public class FaBaoSoulChangeGridUICtrl : UIControllerBase
 	[AutoBind("./TitleGroup/Text", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_nameText;
 
-	public void ShowItem(FaBaoLinbaoHandBookInfo _1)
+	public void ShowItem(FaBaoLinbaoHandBookInfo p1)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.LinbaoId);
-		ConfigDataFaBaoLinbaoInfo configDataFaBaoLinbaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoInfo(_1.LinbaoId);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.LinbaoId);
+		ConfigDataFaBaoLinbaoInfo configDataFaBaoLinbaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoInfo(p1.LinbaoId);
 		UIUtility.SetRareImg(m_font, configDataItemInfo.Rarity);
-		m_font.SetActiveSafely(_1: false);
-		m_text.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey);
-		m_nameText.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
-		m_itemCtrl.ShowItem(_1, configDataFaBaoLinbaoInfo);
+		m_font.SetActiveSafely(p2: false);
+		m_text.text = ConfigDataUtils._0024Shb(configDataItemInfo.ItemDescStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey);
+		m_itemCtrl.ShowItem(p1, configDataFaBaoLinbaoInfo);
 	}
 
 	public void ShowNoneState()
 	{
-		m_font.SetActiveSafely(_1: false);
+		m_font.SetActiveSafely(p2: false);
 		m_text.text = "";
 		m_nameText.text = "";
 		m_itemCtrl.ShowAddState();

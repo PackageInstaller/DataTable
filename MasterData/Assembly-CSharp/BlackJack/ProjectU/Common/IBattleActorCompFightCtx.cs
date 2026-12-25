@@ -4,11 +4,13 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorCompFightCtx : IBattleActorComp, ICommonActorComp, IBattleActorFightCtx
 {
-	int _0024cpC();
+	bool IsHpMaxRefreshPaused { get; set; }
 
-	void _0024CpC(int _1);
+	int _0024AqC();
 
-	void _0024dpC(Fix64 _1);
+	void _0024bqC(int p1);
 
-	void _0024DpC();
+	void _0024BqC(Fix64 p1);
+
+	void _0024cqC();
 }

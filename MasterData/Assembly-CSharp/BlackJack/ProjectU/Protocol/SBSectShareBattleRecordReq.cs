@@ -78,13 +78,13 @@ public sealed class SBSectShareBattleRecordReq : IMessage<SBSectShareBattleRecor
 	}
 
 	[DebuggerNonUserCode]
-	public SBSectShareBattleRecordReq(SBSectShareBattleRecordReq _1)
+	public SBSectShareBattleRecordReq(SBSectShareBattleRecordReq p1)
 		: this()
 	{
-		ChallengeReportInsId_ = _1.ChallengeReportInsId_;
-		BattleReportInsId_ = _1.BattleReportInsId_;
-		Destination_ = _1.Destination_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ChallengeReportInsId_ = p1.ChallengeReportInsId_;
+		BattleReportInsId_ = p1.BattleReportInsId_;
+		Destination_ = p1.Destination_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class SBSectShareBattleRecordReq : IMessage<SBSectShareBattleRecor
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SBSectShareBattleRecordReq);
+		return Equals(p1 as SBSectShareBattleRecordReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SBSectShareBattleRecordReq _1)
+	public bool Equals(SBSectShareBattleRecordReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ChallengeReportInsId != _1.ChallengeReportInsId)
+		if (ChallengeReportInsId != p1.ChallengeReportInsId)
 		{
 			return false;
 		}
-		if (BattleReportInsId != _1.BattleReportInsId)
+		if (BattleReportInsId != p1.BattleReportInsId)
 		{
 			return false;
 		}
-		if (Destination != _1.Destination)
+		if (Destination != p1.Destination)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class SBSectShareBattleRecordReq : IMessage<SBSectShareBattleRecor
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ChallengeReportInsId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(ChallengeReportInsId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(ChallengeReportInsId);
 		}
 		if (BattleReportInsId != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteUInt64(BattleReportInsId);
+			p1.WriteRawTag(16);
+			p1.WriteUInt64(BattleReportInsId);
 		}
 		if (Destination != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Destination);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Destination);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class SBSectShareBattleRecordReq : IMessage<SBSectShareBattleRecor
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SBSectShareBattleRecordReq _1)
+	public void MergeFrom(SBSectShareBattleRecordReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ChallengeReportInsId != 0L)
+			if (p1.ChallengeReportInsId != 0L)
 			{
-				ChallengeReportInsId = _1.ChallengeReportInsId;
+				ChallengeReportInsId = p1.ChallengeReportInsId;
 			}
-			if (_1.BattleReportInsId != 0L)
+			if (p1.BattleReportInsId != 0L)
 			{
-				BattleReportInsId = _1.BattleReportInsId;
+				BattleReportInsId = p1.BattleReportInsId;
 			}
-			if (_1.Destination != 0)
+			if (p1.Destination != 0)
 			{
-				Destination = _1.Destination;
+				Destination = p1.Destination;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ChallengeReportInsId = _1.ReadUInt64();
+				ChallengeReportInsId = p1.ReadUInt64();
 				break;
 			case 16u:
-				BattleReportInsId = _1.ReadUInt64();
+				BattleReportInsId = p1.ReadUInt64();
 				break;
 			case 24u:
-				Destination = _1.ReadInt32();
+				Destination = p1.ReadInt32();
 				break;
 			}
 		}

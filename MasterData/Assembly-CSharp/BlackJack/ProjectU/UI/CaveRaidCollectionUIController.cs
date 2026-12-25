@@ -36,11 +36,11 @@ public class CaveRaidCollectionUIController : UIControllerBase
 	public void UpdateView()
 	{
 		m_mainStateCtrl.SetToUIStateExtra("Show");
-		MountainSeasonStatisticsInfo mountainSeasonStatisticsInfo = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Lyd();
+		MountainSeasonStatisticsInfo mountainSeasonStatisticsInfo = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Nzd();
 		m_pool.ReleaseAll();
 		List<BagItem> list = new List<BagItem>();
 		UIUtility.AddBagItemList(mountainSeasonStatisticsInfo.GotRewards, list);
-		list.Sort((BagItem bagItem2, BagItem bagItem3) => bagItem2.m_itemId.CompareTo(bagItem3.m_itemId));
+		list.Sort((BagItem p1, BagItem p2) => p1.m_itemId.CompareTo(p2.m_itemId));
 		for (int num = 0; num < list.Count; num++)
 		{
 			BagItem bagItem = list.get_Item(num);
@@ -53,7 +53,7 @@ public class CaveRaidCollectionUIController : UIControllerBase
 
 	private void OnCloseBtnClicked()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			if (actionOnCloseEnd != null)
 			{
@@ -62,10 +62,10 @@ public class CaveRaidCollectionUIController : UIControllerBase
 		});
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(_1.obj);
+		CommonItemIconUIController commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(p1.obj);
 		commonItemIconUIController.RegisterDefaultItemClick();
-		_1.AddComponent(commonItemIconUIController);
+		p1.AddComponent(commonItemIconUIController);
 	}
 }

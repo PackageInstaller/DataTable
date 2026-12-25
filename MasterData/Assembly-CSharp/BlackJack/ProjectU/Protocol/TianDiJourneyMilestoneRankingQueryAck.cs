@@ -37,11 +37,11 @@ public sealed class TianDiJourneyMilestoneRankingQueryAck : IMessage<TianDiJourn
 	}
 
 	[DebuggerNonUserCode]
-	public TianDiJourneyMilestoneRankingQueryAck(TianDiJourneyMilestoneRankingQueryAck _1)
+	public TianDiJourneyMilestoneRankingQueryAck(TianDiJourneyMilestoneRankingQueryAck p1)
 		: this()
 	{
-		QueryRetList_ = _1.QueryRetList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		QueryRetList_ = p1.QueryRetList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class TianDiJourneyMilestoneRankingQueryAck : IMessage<TianDiJourn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TianDiJourneyMilestoneRankingQueryAck);
+		return Equals(p1 as TianDiJourneyMilestoneRankingQueryAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TianDiJourneyMilestoneRankingQueryAck _1)
+	public bool Equals(TianDiJourneyMilestoneRankingQueryAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!QueryRetList_.Equals(_1.QueryRetList_))
+		if (!QueryRetList_.Equals(p1.QueryRetList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class TianDiJourneyMilestoneRankingQueryAck : IMessage<TianDiJourn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		QueryRetList_.WriteTo(_1, _repeated_QueryRetList_codec);
+		QueryRetList_.WriteTo(p1, _repeated_QueryRetList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class TianDiJourneyMilestoneRankingQueryAck : IMessage<TianDiJourn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TianDiJourneyMilestoneRankingQueryAck _1)
+	public void MergeFrom(TianDiJourneyMilestoneRankingQueryAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			QueryRetList_.Add(_1.QueryRetList_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			QueryRetList_.Add(p1.QueryRetList_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				QueryRetList_.AddEntriesFrom(_1, _repeated_QueryRetList_codec);
+				QueryRetList_.AddEntriesFrom(p1, _repeated_QueryRetList_codec);
 			}
 		}
 	}

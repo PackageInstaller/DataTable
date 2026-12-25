@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SBSectPVPResultUITask(string _1) : UITask(typeof(SBSectPVPResultUITask).Name)
+public sealed class SBSectPVPResultUITask(string p1) : UITask(typeof(SBSectPVPResultUITask).Name)
 {
 	private AttackResultData m_resultData;
 
@@ -41,27 +41,27 @@ public sealed class SBSectPVPResultUITask(string _1) : UITask(typeof(SBSectPVPRe
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SBSectPVPResultUITask StartUITask(AttackResultData _1, Action _1 = null, Action _1 = null)
+	public static SBSectPVPResultUITask StartUITask(AttackResultData p1, Action p2 = null, Action p3 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(SBSectPVPResultUITask).Name);
-		uIIntentCustom.SetParam("attackResultData", _1);
-		uIIntentCustom.SetParam("onConfirm", _1);
-		return UIManager.Instance.StartUITask(uIIntentCustom, _1: true, _1: false, _1) as SBSectPVPResultUITask;
+		uIIntentCustom.SetParam("attackResultData", p1);
+		uIIntentCustom.SetParam("onConfirm", p2);
+		return UIManager.Instance.StartUITask(uIIntentCustom, p2: true, p3: false, p3) as SBSectPVPResultUITask;
 	}
 
-	private void ExtractParam(UIIntent _1)
+	private void ExtractParam(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom)
+		if (p1 is UIIntentCustom)
 		{
-			m_resultData = ((UIIntentCustom)_1).GetClassParam<AttackResultData>("attackResultData");
-			m_confirmAction = ((UIIntentCustom)_1).GetClassParam<Action>("onConfirm");
+			m_resultData = ((UIIntentCustom)p1).GetClassParam<AttackResultData>("attackResultData");
+			m_confirmAction = ((UIIntentCustom)p1).GetClassParam<Action>("onConfirm");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnStart(_1, _1);
+		ExtractParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -74,10 +74,10 @@ public sealed class SBSectPVPResultUITask(string _1) : UITask(typeof(SBSectPVPRe
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnResume(_1, _1);
+		ExtractParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -87,7 +87,7 @@ public sealed class SBSectPVPResultUITask(string _1) : UITask(typeof(SBSectPVPRe
 
 	protected override void UpdateDataCache()
 	{
-		m_currChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
+		m_currChallengeInfo = GameStaticVar.gamePlayer._0024ife();
 	}
 
 	protected override bool IsNeedLoadDynamicRes()

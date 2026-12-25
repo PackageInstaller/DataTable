@@ -78,13 +78,13 @@ public sealed class ProGuildBattleEntityBasicInfo : IMessage<ProGuildBattleEntit
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleEntityBasicInfo(ProGuildBattleEntityBasicInfo _1)
+	public ProGuildBattleEntityBasicInfo(ProGuildBattleEntityBasicInfo p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		GuildInfo_ = ((_1.GuildInfo_ != null) ? _1.GuildInfo_.Clone() : null);
-		GradeScore_ = _1.GradeScore_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		GuildInfo_ = ((p1.GuildInfo_ != null) ? p1.GuildInfo_.Clone() : null);
+		GradeScore_ = p1.GradeScore_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProGuildBattleEntityBasicInfo : IMessage<ProGuildBattleEntit
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleEntityBasicInfo);
+		return Equals(p1 as ProGuildBattleEntityBasicInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleEntityBasicInfo _1)
+	public bool Equals(ProGuildBattleEntityBasicInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!object.Equals(GuildInfo, _1.GuildInfo))
+		if (!object.Equals(GuildInfo, p1.GuildInfo))
 		{
 			return false;
 		}
-		if (GradeScore != _1.GradeScore)
+		if (GradeScore != p1.GradeScore)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProGuildBattleEntityBasicInfo : IMessage<ProGuildBattleEntit
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Version);
 		}
 		if (GuildInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(GuildInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(GuildInfo);
 		}
 		if (GradeScore != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GradeScore);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GradeScore);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class ProGuildBattleEntityBasicInfo : IMessage<ProGuildBattleEntit
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleEntityBasicInfo _1)
+	public void MergeFrom(ProGuildBattleEntityBasicInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		if (_1.GuildInfo_ != null)
+		if (p1.GuildInfo_ != null)
 		{
 			if (GuildInfo_ == null)
 			{
 				GuildInfo_ = new ProGuildSimpleInfo();
 			}
-			GuildInfo.MergeFrom(_1.GuildInfo);
+			GuildInfo.MergeFrom(p1.GuildInfo);
 		}
-		if (_1.GradeScore != 0)
+		if (p1.GradeScore != 0)
 		{
-			GradeScore = _1.GradeScore;
+			GradeScore = p1.GradeScore;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 18u:
 				if (GuildInfo_ == null)
 				{
 					GuildInfo_ = new ProGuildSimpleInfo();
 				}
-				_1.ReadMessage(GuildInfo_);
+				p1.ReadMessage(GuildInfo_);
 				break;
 			case 24u:
-				GradeScore = _1.ReadInt32();
+				GradeScore = p1.ReadInt32();
 				break;
 			}
 		}

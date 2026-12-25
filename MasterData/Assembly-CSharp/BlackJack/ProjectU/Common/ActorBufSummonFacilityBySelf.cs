@@ -5,50 +5,50 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufSummonFacilityBySelf : ActorBufSummonFacility
 {
-	public ActorBufSummonFacilityBySelf(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufSummonFacilityBySelf(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		if (_0024Zt() == 2)
+		if (_0024bT() == 2)
 		{
-			_0024ut();
+			_0024Vt();
 		}
-		m_owner._0024Cab();
-		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupStart);
-		_0024cT();
-		m_owner._0024Oab(m_owner, ProcessType.ProcessType_SummonGroupEnd);
-		m_owner._0024Cab();
-		((IBattleActorCompOwner)m_owner)._0024qsC()._0024ked();
+		m_owner._0024hAb();
+		m_owner._0024tAb(m_owner, ProcessType.ProcessType_SummonGroupStart);
+		_0024DT();
+		m_owner._0024tAb(m_owner, ProcessType.ProcessType_SummonGroupEnd);
+		m_owner._0024hAb();
+		((IBattleActorCompOwner)m_owner)._0024OtC()._0024mfd();
 	}
 
-	private int _0024cT()
+	private int _0024DT()
 	{
 		int num = 0;
-		int num2 = _0024lMC();
-		if (_0024qMC() != 0)
+		int num2 = _0024JNC();
+		if (_0024ONC() != 0)
 		{
-			int num3 = _0024dT(_0024qMC());
+			int num3 = _0024ET(_0024ONC());
 			num += num3;
 			num2 -= num3;
 		}
 		if (num2 > 0)
 		{
-			int num4 = _0024CT(num2);
+			int num4 = _0024eT(num2);
 			num += num4;
 		}
 		return num;
 	}
 
-	private int _0024CT(int _1)
+	private int _0024eT(int p1)
 	{
-		List<BattleGrid> list = _0024PMC();
+		List<BattleGrid> p2 = _0024oNC();
 		int num = 0;
-		for (int i = 1; i <= _1; i++)
+		for (int i = 1; i <= p1; i++)
 		{
-			if (!_0024kMC(list))
+			if (!_0024iNC(p2))
 			{
 				break;
 			}
@@ -57,13 +57,13 @@ public class ActorBufSummonFacilityBySelf : ActorBufSummonFacility
 		return num;
 	}
 
-	private int _0024dT(int _1)
+	private int _0024ET(int p1)
 	{
-		List<BattleGrid> list = _0024DT();
+		List<BattleGrid> p2 = _0024fT();
 		int num = 0;
-		for (int i = 1; i <= _1; i++)
+		for (int i = 1; i <= p1; i++)
 		{
-			if (!_0024kMC(list))
+			if (!_0024iNC(p2))
 			{
 				break;
 			}
@@ -72,15 +72,15 @@ public class ActorBufSummonFacilityBySelf : ActorBufSummonFacility
 		return num;
 	}
 
-	protected virtual List<BattleGrid> _0024PMC()
+	protected virtual List<BattleGrid> _0024oNC()
 	{
-		return SkillFormHelper._0024ay(_0024El(), m_owner._0024SFC(), m_owner._0024LFC(), _0024ET()) as List<BattleGrid>;
+		return SkillFormHelper._0024Cy(_0024El(), m_owner._0024oGC(), m_owner._0024hGC(), _0024gT()) as List<BattleGrid>;
 	}
 
-	private List<BattleGrid> _0024DT()
+	private List<BattleGrid> _0024fT()
 	{
-		List<BattleGrid> list = SkillFormHelper._0024ay(_0024El(), m_owner._0024SFC(), m_owner._0024LFC(), _0024ET()) as List<BattleGrid>;
-		List<BattleGrid> list2 = _0024eT();
+		List<BattleGrid> list = SkillFormHelper._0024Cy(_0024El(), m_owner._0024oGC(), m_owner._0024hGC(), _0024gT()) as List<BattleGrid>;
+		List<BattleGrid> list2 = _0024FT();
 		List<BattleGrid> list3 = new List<BattleGrid>();
 		if (list != null)
 		{
@@ -95,13 +95,13 @@ public class ActorBufSummonFacilityBySelf : ActorBufSummonFacility
 		return list3;
 	}
 
-	private List<BattleGrid> _0024eT()
+	private List<BattleGrid> _0024FT()
 	{
 		List<BattleGrid> list = new List<BattleGrid>();
 		List<BattleGrid> list2 = new List<BattleGrid>();
-		foreach (BattleActorChar item in _0024El()._0024qUC())
+		foreach (BattleActorChar item in _0024El()._0024QVC())
 		{
-			if (!BattleTeamTypeRelationship._0024hyA(m_owner, item) && SkillFormHelper._0024ay(_0024El(), item._0024SFC(), null, 2) is List<BattleGrid> { Count: >0 } list3)
+			if (!BattleTeamTypeRelationship._0024bYA(m_owner, item) && SkillFormHelper._0024Cy(_0024El(), item._0024oGC(), null, 2) is List<BattleGrid> { Count: >0 } list3)
 			{
 				list2.AddRange(list3);
 			}
@@ -116,12 +116,12 @@ public class ActorBufSummonFacilityBySelf : ActorBufSummonFacility
 		return list;
 	}
 
-	protected int _0024ET()
+	protected int _0024gT()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	protected virtual int _0024qMC()
+	protected virtual int _0024ONC()
 	{
 		return m_confInfo.FuncParams.get_Item(5);
 	}

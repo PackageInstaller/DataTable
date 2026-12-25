@@ -92,22 +92,22 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 
 	public event Action EventOnSave;
 
-	public void ShowView(CharacterEquipInfo _1, List<CommonPropertyInfo> _1, int _1)
+	public void ShowView(CharacterEquipInfo p1, List<CommonPropertyInfo> p2, int p3)
 	{
 		if (!m_isShow)
 		{
 			m_panelState.SetToUIStateExtra("Show");
 		}
 		m_isShow = true;
-		if (_1 == null && _1 == null)
+		if (p1 == null && p2 == null)
 		{
 			Debug.LogError("in EquipEnchanteResultUIController, info is null !");
 			return;
 		}
-		m_equipInfo = _1;
-		m_itemScrollId = _1;
+		m_equipInfo = p1;
+		m_itemScrollId = p3;
 		m_properties.Clear();
-		m_properties.AddRange(_1);
+		m_properties.AddRange(p2);
 		ShowCurInfo();
 		ShowNextInfo();
 		ShowCostGroup();
@@ -124,7 +124,7 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 
 	private void ShowCurInfo()
 	{
-		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<InstanceBagItem>(m_equipInfo.ScrollInstanceId);
+		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LiD<InstanceBagItem>(m_equipInfo.ScrollInstanceId);
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = null;
 		if (instanceBagItem != null)
 		{
@@ -136,7 +136,7 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 	{
 		ShowNextBasicInfo();
 		m_isPlayAnimation = false;
-		SetAganBtnVisible(_1: true);
+		SetAganBtnVisible(p1: true);
 		StopAllCoroutines();
 		List<CommonPropertyInfo> properties = m_properties;
 		CommonUIStateController[] array = new CommonUIStateController[3] { m_newProperty1UIState, m_newProperty2UIState, m_newProperty3UIState };
@@ -151,7 +151,7 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 			if (i < properties.Count)
 			{
 				ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)properties.get_Item(i).Id);
-				component2.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
+				component2.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
 				component3.text = CharacterUtil.GetPropertyValueById((int)properties.get_Item(i).Id, properties.get_Item(i).Value);
 				float fillAmount = CalcPropertyPercent(properties.get_Item(i).Id, properties.get_Item(i).Value);
 				component4.fillAmount = fillAmount;
@@ -159,7 +159,7 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 			else
 			{
 				component.SetToUIStateExtra("Grey");
-				component2.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_None);
+				component2.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_None);
 				component3.text = "";
 				component4.fillAmount = 0f;
 			}
@@ -176,10 +176,10 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 		StartCoroutine(Co_PlayNewPropertyEffect(properties));
 		ShowNextBasicInfo();
 		m_isPlayAnimation = true;
-		SetAganBtnVisible(_1: false);
+		SetAganBtnVisible(p1: false);
 	}
 
-	private IEnumerator Co_PlayNewPropertyEffect(List<CommonPropertyInfo> _1)
+	private IEnumerator Co_PlayNewPropertyEffect(List<CommonPropertyInfo> p1)
 	{
 		m_newProperty1UIState.SetToUIStateExtra("Grey");
 		m_newProperty2UIState.SetToUIStateExtra("Grey");
@@ -192,9 +192,9 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 		Text stateNameTxt1 = m_newProperty1UIState.transform.Find("NameText").GetComponent<Text>();
 		Text stateNameTxt2 = m_newProperty2UIState.transform.Find("NameText").GetComponent<Text>();
 		Text stateNameTxt3 = m_newProperty3UIState.transform.Find("NameText").GetComponent<Text>();
-		stateNameTxt1.SetActiveSafely(_1: true);
-		stateNameTxt2.SetActiveSafely(_1: true);
-		stateNameTxt3.SetActiveSafely(_1: true);
+		stateNameTxt1.SetActiveSafely(p2: true);
+		stateNameTxt2.SetActiveSafely(p2: true);
+		stateNameTxt3.SetActiveSafely(p2: true);
 		List<PropertiesId> list = new List<PropertiesId>
 		{
 			PropertiesId.PropertiesId_HpBaseMax,
@@ -208,7 +208,7 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 		for (int j = 0; j < list.Count; j++)
 		{
 			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)list.get_Item(j));
-			propNameStringList.Add(ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey));
+			propNameStringList.Add(ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey));
 		}
 		float deltaTime = 0f;
 		int count = 0;
@@ -221,46 +221,46 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 			deltaTime += Time.deltaTime;
 			yield return null;
 		}
-		ShowNextSingleProp(m_newProperty1UIState, _1, 0);
-		ShowNextSingleProp(m_newProperty2UIState, _1, 1);
-		ShowNextSingleProp(m_newProperty3UIState, _1, 2);
+		ShowNextSingleProp(m_newProperty1UIState, p1, 0);
+		ShowNextSingleProp(m_newProperty2UIState, p1, 1);
+		ShowNextSingleProp(m_newProperty3UIState, p1, 2);
 	}
 
-	private void ShowNextSingleProp(CommonUIStateController _1, List<CommonPropertyInfo> _1, int _1)
+	private void ShowNextSingleProp(CommonUIStateController p1, List<CommonPropertyInfo> p2, int p3)
 	{
-		Text component = _1.transform.Find("NameText").GetComponent<Text>();
-		Text component2 = _1.transform.Find("ValueText").GetComponent<Text>();
-		Image component3 = _1.transform.Find("ProgressBar").GetComponent<Image>();
-		if (_1.Count > _1)
+		Text component = p1.transform.Find("NameText").GetComponent<Text>();
+		Text component2 = p1.transform.Find("ValueText").GetComponent<Text>();
+		Image component3 = p1.transform.Find("ProgressBar").GetComponent<Image>();
+		if (p2.Count > p3)
 		{
-			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1.get_Item(_1).Id);
-			component.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
-			component2.text = CharacterUtil.GetPropertyValueById((int)_1.get_Item(_1).Id, _1.get_Item(_1).Value);
-			_1.SetToUIStateExtra("Normal");
-			StartCoroutine(Co_DynamicSetPropertyValue(component2, component3, _1.get_Item(_1)));
+			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p2.get_Item(p3).Id);
+			component.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
+			component2.text = CharacterUtil.GetPropertyValueById((int)p2.get_Item(p3).Id, p2.get_Item(p3).Value);
+			p1.SetToUIStateExtra("Normal");
+			StartCoroutine(Co_DynamicSetPropertyValue(component2, component3, p2.get_Item(p3)));
 		}
 		else
 		{
-			_1.SetToUIStateExtra("Grey");
-			component.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_None);
+			p1.SetToUIStateExtra("Grey");
+			component.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_None);
 			component2.text = "";
 			component3.fillAmount = 0f;
 		}
 	}
 
-	private IEnumerator Co_DynamicSetPropertyValue(Text _1, Image _1, CommonPropertyInfo _1)
+	private IEnumerator Co_DynamicSetPropertyValue(Text p1, Image p2, CommonPropertyInfo p3)
 	{
-		float percent = CalcPropertyPercent(_1.Id, _1.Value);
+		float percent = CalcPropertyPercent(p3.Id, p3.Value);
 		float perFrameAddPercent = 1f / (2f / Time.deltaTime);
 		float curPercent = 0f;
 		while (curPercent <= percent)
 		{
-			_1.fillAmount = curPercent;
+			p2.fillAmount = curPercent;
 			curPercent += perFrameAddPercent;
 			yield return new WaitForSeconds(Time.deltaTime);
 		}
-		_1.fillAmount = percent;
-		SetAganBtnVisible(_1: true);
+		p2.fillAmount = percent;
+		SetAganBtnVisible(p1: true);
 		yield return null;
 	}
 
@@ -275,29 +275,29 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 			m_itemIcon = gameObject.GetComponent<CommonItemIconUIController>();
 			m_itemIcon.Init();
 		}
-		m_itemIcon.SetItemInfo(ItemType.ItemType_EnchantmentScroll, m_itemScrollId, "", _1: false);
-		m_valueText.text = m_playerContext.GamePlayer._0024Qtd(m_itemScrollId, ItemType.ItemType_EnchantmentScroll).ToString();
+		m_itemIcon.SetItemInfo(ItemType.ItemType_EnchantmentScroll, m_itemScrollId, "", p4: false);
+		m_valueText.text = m_playerContext.GamePlayer._0024Sud(m_itemScrollId, ItemType.ItemType_EnchantmentScroll).ToString();
 		string text = UIUtility.AddColorTag(configDataEnchantmentScrollInfo.MoneyCost.ToString(), Color.white);
-		if (!GameStaticVar.gamePlayer._0024PjD(CurrencyType.CurrencyType_Gold, configDataEnchantmentScrollInfo.MoneyCost))
+		if (!GameStaticVar.gamePlayer._0024RkD(CurrencyType.CurrencyType_Gold, configDataEnchantmentScrollInfo.MoneyCost))
 		{
 			text = UIUtility.AddColorTag(configDataEnchantmentScrollInfo.MoneyCost.ToString(), UIUtility.ColorYellow);
 		}
 		m_goldValueText.text = text;
 	}
 
-	private void SetAganBtnVisible(bool _1)
+	private void SetAganBtnVisible(bool p1)
 	{
-		m_againButton.SetActiveSafely(_1);
-		m_saveButton.SetActiveSafely(_1);
-		m_continueButton.SetActiveSafely(!_1);
+		m_againButton.SetActiveSafely(p1);
+		m_saveButton.SetActiveSafely(p1);
+		m_continueButton.SetActiveSafely(!p1);
 	}
 
-	private float CalcPropertyPercent(PropertiesId _1, int _1)
+	private float CalcPropertyPercent(PropertiesId p1, int p2)
 	{
 		return 0f;
 	}
 
-	private void OnQuitBtnCb(UIControllerBase _1)
+	private void OnQuitBtnCb(UIControllerBase p1)
 	{
 		if (m_isPlayAnimation)
 		{
@@ -305,13 +305,13 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 		}
 		else
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_QQuitWillLoseStonePrintResultConfirm), ClosePanel, null);
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_QQuitWillLoseStonePrintResultConfirm), ClosePanel, null);
 		}
 	}
 
 	private void ClosePanel()
 	{
-		m_panelState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			if (EventOnClose != null)
 			{
@@ -322,7 +322,7 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 		});
 	}
 
-	private void OnContinueBtnCb(UIControllerBase _1)
+	private void OnContinueBtnCb(UIControllerBase p1)
 	{
 		if (m_isPlayAnimation)
 		{
@@ -330,7 +330,7 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 		}
 	}
 
-	private void OnAgainBtnCb(UIControllerBase _1)
+	private void OnAgainBtnCb(UIControllerBase p1)
 	{
 		if (EventOnAgain != null)
 		{
@@ -338,7 +338,7 @@ public sealed class EquipEnchanteResultUIController : UIControllerBase
 		}
 	}
 
-	private void OnSaveBtnCb(UIControllerBase _1)
+	private void OnSaveBtnCb(UIControllerBase p1)
 	{
 	}
 }

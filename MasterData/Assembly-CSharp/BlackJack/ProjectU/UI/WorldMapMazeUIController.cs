@@ -72,26 +72,26 @@ public class WorldMapMazeUIController : UIControllerBase
 
 	public event Action EventOnPlayerInfo;
 
-	public UIProcess CreateShowUIProcess(int _1)
+	public UIProcess CreateShowUIProcess(int p1)
 	{
-		ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(_1);
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, (configDataWorldMapInfo != null && configDataWorldMapInfo.Type == WorldMapType.WorldMapType_Maze) ? "Show1" : "Show2", false, true);
+		ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(p1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, (configDataWorldMapInfo != null && configDataWorldMapInfo.Type == WorldMapType.WorldMapType_Maze) ? "Show1" : "Show2", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_mazeMapId = _1;
-		CurMapConf = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(_1);
+		m_mazeMapId = p1;
+		CurMapConf = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(p1);
 		m_mapText.text = CurMapConf.Name;
 		UpdateTopInfo();
 		m_currencyCtrl.UpdatePlayerResource();
 	}
 
-	public void ShowOrHidePanel(bool _1)
+	public void ShowOrHidePanel(bool p1)
 	{
 		string text = ((CurMapConf != null && CurMapConf.Type == WorldMapType.WorldMapType_Maze) ? "Show1" : "Show2");
-		m_panelState.SetToUIStateExtra(_1 ? text : "Hide");
+		m_panelState.SetToUIStateExtra(p1 ? text : "Hide");
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -100,7 +100,7 @@ public class WorldMapMazeUIController : UIControllerBase
 		m_skipButton.onClick.AddListener(OnSkipBtnCb);
 		m_currencyCtrl = GameObjectUtility.AddControllerToGameObject<PlayerCurrencyUIController>(m_playerCurrencyPanel);
 		m_currencyCtrl.InitDefaultCurrencyInfo();
-		m_mirrorObj.SetActiveSafely(_1: false);
+		m_mirrorObj.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -109,51 +109,51 @@ public class WorldMapMazeUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void SetBelongUITask(UITaskBase _1)
+	public void SetBelongUITask(UITaskBase p1)
 	{
-		m_currencyCtrl.m_belongTask = _1;
+		m_currencyCtrl.m_belongTask = p1;
 	}
 
 	private void UpdateTopInfo()
 	{
-		m_bossGroup.SetActiveSafely(_1: false);
-		m_itemGroup.SetActiveSafely(_1: false);
+		m_bossGroup.SetActiveSafely(p2: false);
+		m_itemGroup.SetActiveSafely(p2: false);
 		if (CurMapConf.Type == WorldMapType.WorldMapType_Maze)
 		{
-			m_bossGroup.SetActiveSafely(_1: true);
+			m_bossGroup.SetActiveSafely(p2: true);
 			UpdateMonsterAndBoxNum();
 		}
 		else
 		{
-			m_itemGroup.SetActiveSafely(_1: true);
+			m_itemGroup.SetActiveSafely(p2: true);
 			UpdateItemGroup();
 		}
 	}
 
 	private void UpdateMonsterAndBoxNum()
 	{
-		int  = 0;
-		int _2 = 0;
-		int _3 = 0;
-		int _4 = 0;
-		WorldMapUtil.GetMapGroupEventAndMonsterCount(m_mazeMapId, ref , ref _2, ref _3, ref _4);
-		string text = _2 + "/" + ;
-		string text2 = _4 + "/" + _3;
+		int p = 0;
+		int p2 = 0;
+		int p3 = 0;
+		int p4 = 0;
+		WorldMapUtil.GetMapGroupEventAndMonsterCount(m_mazeMapId, ref p, ref p2, ref p3, ref p4);
+		string text = p2 + "/" + p;
+		string text2 = p4 + "/" + p3;
 		Color color = new Color(0.4666f, 0.949f, 0.675f);
-		m_monsterText.text = UIUtility.AddColorTag(text.ToString(), ( == _2) ? color : Color.white);
-		m_treasureText.text = UIUtility.AddColorTag(text2.ToString(), (_3 == _4) ? color : Color.white);
+		m_monsterText.text = UIUtility.AddColorTag(text.ToString(), (p == p2) ? color : Color.white);
+		m_treasureText.text = UIUtility.AddColorTag(text2.ToString(), (p3 == p4) ? color : Color.white);
 	}
 
 	private void UpdateItemGroup()
 	{
-		int  = 0;
-		int _2 = 0;
-		int _3 = 0;
-		int _4 = 0;
+		int p = 0;
+		int p2 = 0;
+		int p3 = 0;
+		int p4 = 0;
 		Color color = new Color(0.4666f, 0.949f, 0.675f);
-		WorldMapUtil.GetMapGroupEventAndMonsterCount(m_mazeMapId, ref , ref _2, ref _3, ref _4);
-		string text = _4 + "/" + _3;
-		m_treasureGroupText.text = UIUtility.AddColorTag(text.ToString(), (_3 == _4) ? color : Color.white);
+		WorldMapUtil.GetMapGroupEventAndMonsterCount(m_mazeMapId, ref p, ref p2, ref p3, ref p4);
+		string text = p4 + "/" + p3;
+		m_treasureGroupText.text = UIUtility.AddColorTag(text.ToString(), (p3 == p4) ? color : Color.white);
 		ConfigDataMazeInfo configDataMazeInfo = null;
 		foreach (ConfigDataMazeInfo value in ConfigDataLoader.Instance.GetAllConfigDataMazeInfo().Values)
 		{
@@ -167,9 +167,9 @@ public class WorldMapMazeUIController : UIControllerBase
 		{
 			int num = (int)BagUtilty.GetItemNum(configDataMazeInfo.MirrortemId);
 			RepeatedField<int> rollEventList = configDataMazeInfo.RollEventList;
-			int count = rollEventList.FindAll((int num2) => m_playerContext.GamePlayer._0024dWD(num2)).Count;
+			int count = rollEventList.FindAll((int p5) => m_playerContext.GamePlayer._0024fXD(p5)).Count;
 			RepeatedField<int> stoneEventList = configDataMazeInfo.StoneEventList;
-			int count2 = stoneEventList.FindAll((int num2) => m_playerContext.GamePlayer._0024dWD(num2)).Count;
+			int count2 = stoneEventList.FindAll((int p5) => m_playerContext.GamePlayer._0024fXD(p5)).Count;
 			m_mirrorObj.SetActiveSafely(num != 0);
 			m_mirrorText.text = num.ToString();
 			text = count + "/" + rollEventList.Count;
@@ -183,7 +183,7 @@ public class WorldMapMazeUIController : UIControllerBase
 	{
 		if (!WorldMapUtil.IsMapGroupBattleAndBoxEventComplete(m_mazeMapId))
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MazeTip2), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_MazeTip2), () =>
 			{
 				if (EventOnSkip != null)
 				{

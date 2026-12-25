@@ -61,12 +61,12 @@ public sealed class ProRawBattleCommandGiveUp : IMessage<ProRawBattleCommandGive
 	}
 
 	[DebuggerNonUserCode]
-	public ProRawBattleCommandGiveUp(ProRawBattleCommandGiveUp _1)
+	public ProRawBattleCommandGiveUp(ProRawBattleCommandGiveUp p1)
 		: this()
 	{
-		ControllerId_ = _1.ControllerId_;
-		GiveUpType_ = _1.GiveUpType_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ControllerId_ = p1.ControllerId_;
+		GiveUpType_ = p1.GiveUpType_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProRawBattleCommandGiveUp : IMessage<ProRawBattleCommandGive
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRawBattleCommandGiveUp);
+		return Equals(p1 as ProRawBattleCommandGiveUp);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRawBattleCommandGiveUp _1)
+	public bool Equals(ProRawBattleCommandGiveUp p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ControllerId != _1.ControllerId)
+		if (ControllerId != p1.ControllerId)
 		{
 			return false;
 		}
-		if (GiveUpType != _1.GiveUpType)
+		if (GiveUpType != p1.GiveUpType)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProRawBattleCommandGiveUp : IMessage<ProRawBattleCommandGive
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ControllerId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ControllerId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ControllerId);
 		}
 		if (GiveUpType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(GiveUpType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(GiveUpType);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProRawBattleCommandGiveUp : IMessage<ProRawBattleCommandGive
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRawBattleCommandGiveUp _1)
+	public void MergeFrom(ProRawBattleCommandGiveUp p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ControllerId != 0)
+			if (p1.ControllerId != 0)
 			{
-				ControllerId = _1.ControllerId;
+				ControllerId = p1.ControllerId;
 			}
-			if (_1.GiveUpType != 0)
+			if (p1.GiveUpType != 0)
 			{
-				GiveUpType = _1.GiveUpType;
+				GiveUpType = p1.GiveUpType;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ControllerId = _1.ReadInt32();
+				ControllerId = p1.ReadInt32();
 				break;
 			case 16u:
-				GiveUpType = _1.ReadInt32();
+				GiveUpType = p1.ReadInt32();
 				break;
 			}
 		}

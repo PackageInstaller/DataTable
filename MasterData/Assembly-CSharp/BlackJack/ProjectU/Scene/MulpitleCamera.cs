@@ -6,7 +6,7 @@ public abstract class MulpitleCamera : ICamera
 	{
 	}
 
-	public virtual void Tick(float _1)
+	public virtual void Tick(float p1)
 	{
 	}
 

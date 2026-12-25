@@ -13,8 +13,8 @@ public class ActionProcessSceneObjSetPosition : ActionProcess
 
 	public int m_z;
 
-	public ActionProcessSceneObjSetPosition(int _1)
-		: base(_1)
+	public ActionProcessSceneObjSetPosition(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_SceneObjSetPosition;
 	}

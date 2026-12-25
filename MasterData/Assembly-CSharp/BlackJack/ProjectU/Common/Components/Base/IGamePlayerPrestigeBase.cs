@@ -5,11 +5,11 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerPrestigeBase
 {
-	int _0024ixD(DistrictType _1);
+	int _0024kyD(DistrictType p1);
 
-	PrestigeLevel _0024IxD(DistrictType _1);
+	PrestigeLevel _0024KyD(DistrictType p1);
 
-	bool _0024jxD(DistrictType _1);
+	bool _0024lyD(DistrictType p1);
 
-	IEnumerable<DistrictPrestigeInfo> _0024JxD();
+	IEnumerable<DistrictPrestigeInfo> _0024LyD();
 }

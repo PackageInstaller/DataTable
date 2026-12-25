@@ -122,16 +122,16 @@ public sealed class HomeTravelCancelAck : IMessage<HomeTravelCancelAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public HomeTravelCancelAck(HomeTravelCancelAck _1)
+	public HomeTravelCancelAck(HomeTravelCancelAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		CityId_ = _1.CityId_;
-		Reward_ = _1.Reward_.Clone();
-		CityExp_ = _1.CityExp_;
-		CharacterExp_ = _1.CharacterExp_;
-		TravelHistory_ = ((_1.TravelHistory_ != null) ? _1.TravelHistory_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		CityId_ = p1.CityId_;
+		Reward_ = p1.Reward_.Clone();
+		CityExp_ = p1.CityExp_;
+		CharacterExp_ = p1.CharacterExp_;
+		TravelHistory_ = ((p1.TravelHistory_ != null) ? p1.TravelHistory_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class HomeTravelCancelAck : IMessage<HomeTravelCancelAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as HomeTravelCancelAck);
+		return Equals(p1 as HomeTravelCancelAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(HomeTravelCancelAck _1)
+	public bool Equals(HomeTravelCancelAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (CityId != _1.CityId)
+		if (CityId != p1.CityId)
 		{
 			return false;
 		}
-		if (!Reward_.Equals(_1.Reward_))
+		if (!Reward_.Equals(p1.Reward_))
 		{
 			return false;
 		}
-		if (CityExp != _1.CityExp)
+		if (CityExp != p1.CityExp)
 		{
 			return false;
 		}
-		if (CharacterExp != _1.CharacterExp)
+		if (CharacterExp != p1.CharacterExp)
 		{
 			return false;
 		}
-		if (!object.Equals(TravelHistory, _1.TravelHistory))
+		if (!object.Equals(TravelHistory, p1.TravelHistory))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class HomeTravelCancelAck : IMessage<HomeTravelCancelAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (CityId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CityId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CityId);
 		}
-		Reward_.WriteTo(_1, _repeated_Reward_codec);
+		Reward_.WriteTo(p1, _repeated_Reward_codec);
 		if (CityExp != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CityExp);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CityExp);
 		}
 		if (CharacterExp != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CharacterExp);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CharacterExp);
 		}
 		if (TravelHistory_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(TravelHistory);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(TravelHistory);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,72 +290,72 @@ public sealed class HomeTravelCancelAck : IMessage<HomeTravelCancelAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(HomeTravelCancelAck _1)
+	public void MergeFrom(HomeTravelCancelAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.CityId != 0)
+		if (p1.CityId != 0)
 		{
-			CityId = _1.CityId;
+			CityId = p1.CityId;
 		}
-		Reward_.Add(_1.Reward_);
-		if (_1.CityExp != 0)
+		Reward_.Add(p1.Reward_);
+		if (p1.CityExp != 0)
 		{
-			CityExp = _1.CityExp;
+			CityExp = p1.CityExp;
 		}
-		if (_1.CharacterExp != 0)
+		if (p1.CharacterExp != 0)
 		{
-			CharacterExp = _1.CharacterExp;
+			CharacterExp = p1.CharacterExp;
 		}
-		if (_1.TravelHistory_ != null)
+		if (p1.TravelHistory_ != null)
 		{
 			if (TravelHistory_ == null)
 			{
 				TravelHistory_ = new ProHomeTravelHistoryInfo();
 			}
-			TravelHistory.MergeFrom(_1.TravelHistory);
+			TravelHistory.MergeFrom(p1.TravelHistory);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				CityId = _1.ReadInt32();
+				CityId = p1.ReadInt32();
 				break;
 			case 26u:
-				Reward_.AddEntriesFrom(_1, _repeated_Reward_codec);
+				Reward_.AddEntriesFrom(p1, _repeated_Reward_codec);
 				break;
 			case 32u:
-				CityExp = _1.ReadInt32();
+				CityExp = p1.ReadInt32();
 				break;
 			case 40u:
-				CharacterExp = _1.ReadInt32();
+				CharacterExp = p1.ReadInt32();
 				break;
 			case 50u:
 				if (TravelHistory_ == null)
 				{
 					TravelHistory_ = new ProHomeTravelHistoryInfo();
 				}
-				_1.ReadMessage(TravelHistory_);
+				p1.ReadMessage(TravelHistory_);
 				break;
 			}
 		}

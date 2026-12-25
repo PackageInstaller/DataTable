@@ -88,14 +88,14 @@ public sealed class ProPassLevelRecordSummaryInfo : IMessage<ProPassLevelRecordS
 	}
 
 	[DebuggerNonUserCode]
-	public ProPassLevelRecordSummaryInfo(ProPassLevelRecordSummaryInfo _1)
+	public ProPassLevelRecordSummaryInfo(ProPassLevelRecordSummaryInfo p1)
 		: this()
 	{
-		TurnCount_ = _1.TurnCount_;
-		BattlePower_ = _1.BattlePower_;
-		CharInfoList_ = _1.CharInfoList_.Clone();
-		InstanceId_ = _1.InstanceId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TurnCount_ = p1.TurnCount_;
+		BattlePower_ = p1.BattlePower_;
+		CharInfoList_ = p1.CharInfoList_.Clone();
+		InstanceId_ = p1.InstanceId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProPassLevelRecordSummaryInfo : IMessage<ProPassLevelRecordS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPassLevelRecordSummaryInfo);
+		return Equals(p1 as ProPassLevelRecordSummaryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPassLevelRecordSummaryInfo _1)
+	public bool Equals(ProPassLevelRecordSummaryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TurnCount != _1.TurnCount)
+		if (TurnCount != p1.TurnCount)
 		{
 			return false;
 		}
-		if (BattlePower != _1.BattlePower)
+		if (BattlePower != p1.BattlePower)
 		{
 			return false;
 		}
-		if (!CharInfoList_.Equals(_1.CharInfoList_))
+		if (!CharInfoList_.Equals(p1.CharInfoList_))
 		{
 			return false;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProPassLevelRecordSummaryInfo : IMessage<ProPassLevelRecordS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TurnCount != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TurnCount);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TurnCount);
 		}
 		if (BattlePower != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BattlePower);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BattlePower);
 		}
-		CharInfoList_.WriteTo(_1, _repeated_CharInfoList_codec);
+		CharInfoList_.WriteTo(p1, _repeated_CharInfoList_codec);
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteUInt64(InstanceId);
+			p1.WriteRawTag(32);
+			p1.WriteUInt64(InstanceId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,49 +220,49 @@ public sealed class ProPassLevelRecordSummaryInfo : IMessage<ProPassLevelRecordS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPassLevelRecordSummaryInfo _1)
+	public void MergeFrom(ProPassLevelRecordSummaryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TurnCount != 0)
+			if (p1.TurnCount != 0)
 			{
-				TurnCount = _1.TurnCount;
+				TurnCount = p1.TurnCount;
 			}
-			if (_1.BattlePower != 0)
+			if (p1.BattlePower != 0)
 			{
-				BattlePower = _1.BattlePower;
+				BattlePower = p1.BattlePower;
 			}
-			CharInfoList_.Add(_1.CharInfoList_);
-			if (_1.InstanceId != 0L)
+			CharInfoList_.Add(p1.CharInfoList_);
+			if (p1.InstanceId != 0L)
 			{
-				InstanceId = _1.InstanceId;
+				InstanceId = p1.InstanceId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TurnCount = _1.ReadInt32();
+				TurnCount = p1.ReadInt32();
 				break;
 			case 16u:
-				BattlePower = _1.ReadInt32();
+				BattlePower = p1.ReadInt32();
 				break;
 			case 26u:
-				CharInfoList_.AddEntriesFrom(_1, _repeated_CharInfoList_codec);
+				CharInfoList_.AddEntriesFrom(p1, _repeated_CharInfoList_codec);
 				break;
 			case 32u:
-				InstanceId = _1.ReadUInt64();
+				InstanceId = p1.ReadUInt64();
 				break;
 			}
 		}

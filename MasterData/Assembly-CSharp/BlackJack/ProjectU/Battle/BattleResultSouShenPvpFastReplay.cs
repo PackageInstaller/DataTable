@@ -4,9 +4,9 @@ public class BattleResultSouShenPvpFastReplay : BattleResultBase
 {
 	private BattleReplayContext m_replayContext;
 
-	public BattleResultSouShenPvpFastReplay(BattleReplayContext _1)
+	public BattleResultSouShenPvpFastReplay(BattleReplayContext p1)
 	{
-		m_replayContext = _1;
+		m_replayContext = p1;
 	}
 
 	protected override void OnStartResult()

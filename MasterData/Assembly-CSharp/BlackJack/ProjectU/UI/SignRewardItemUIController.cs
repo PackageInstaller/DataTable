@@ -70,48 +70,48 @@ public class SignRewardItemUIController : UIControllerBase, IPointerClickHandler
 		m_itemCtrl = CommonItemIconUIController.CreateItemIcon(m_signItemGoodsDummy.transform, null);
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 	}
 
-	public void SetRewardInfo(ItemInfo _1, int _1)
+	public void SetRewardInfo(ItemInfo p1, int p2)
 	{
-		m_itemType = _1.ItemType;
-		m_itemId = _1.ItemId;
-		m_itemCount = _1.Count;
+		m_itemType = p1.ItemType;
+		m_itemId = p1.ItemId;
+		m_itemCount = p1.Count;
 		m_itemInfo = null;
-		if (_1.ItemType == ItemType.ItemType_Item)
+		if (p1.ItemType == ItemType.ItemType_Item)
 		{
 			m_itemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_itemId);
 		}
-		m_itemCtrl.SetItemInfo(_1, _1: false);
+		m_itemCtrl.SetItemInfo(p1, p2: false);
 		m_itemCtrl.RegisterDefaultItemClick();
-		m_effCommonUIStateController.SetActiveSafely(_1: false);
+		m_effCommonUIStateController.SetActiveSafely(p2: false);
 		m_valueText.text = m_itemCount.ToString();
-		if (_1 <= m_playerContext.GamePlayer._0024RsD())
+		if (p2 <= m_playerContext.GamePlayer._0024TtD())
 		{
 			m_signState = SignState.Signed;
-			m_signItemUIStateCtrl.SetToUIStateExtra("Got", true);
+			m_signItemUIStateCtrl.SetToUIStateExtra("Got", p2: true);
 			m_getStateCtrl.SetToUIStateExtra(m_getCount.ToString());
 			m_getCount = ((m_getCount == 3) ? 1 : m_getCount++);
 		}
-		else if (_1 == m_playerContext.GamePlayer._0024RsD() + 1 && m_playerContext.GamePlayer._0024ssD())
+		else if (p2 == m_playerContext.GamePlayer._0024TtD() + 1 && m_playerContext.GamePlayer._0024utD())
 		{
 			m_signState = SignState.NeedSign;
-			m_signItemUIStateCtrl.SetToUIStateExtra("Normal", true);
+			m_signItemUIStateCtrl.SetToUIStateExtra("Normal", p2: true);
 		}
 		else
 		{
 			m_signState = SignState.NotSign;
-			m_signItemUIStateCtrl.SetToUIStateExtra("Normal", true);
+			m_signItemUIStateCtrl.SetToUIStateExtra("Normal", p2: true);
 		}
-		m_dayText.text = SignUtils.GetNumStr(_1);
+		m_dayText.text = SignUtils.GetNumStr(p2);
 	}
 
-	public void SetNoInfo(int _1)
+	public void SetNoInfo(int p1)
 	{
-		m_signItemUIStateCtrl.SetToUIStateExtra("Grey", true);
-		m_dayText.text = SignUtils.GetNumStr(_1);
+		m_signItemUIStateCtrl.SetToUIStateExtra("Grey", p2: true);
+		m_dayText.text = SignUtils.GetNumStr(p1);
 	}
 
 	public void TodayAutoSign()
@@ -129,18 +129,18 @@ public class SignRewardItemUIController : UIControllerBase, IPointerClickHandler
 		}
 	}
 
-	public void PlaySignAnimation(Action _1)
+	public void PlaySignAnimation(Action p1)
 	{
-		StartCoroutine(Co_ChangeStateToSigning(_1));
+		StartCoroutine(Co_ChangeStateToSigning(p1));
 	}
 
-	private IEnumerator Co_ChangeStateToSigning(Action _1)
+	private IEnumerator Co_ChangeStateToSigning(Action p1)
 	{
 		yield return new WaitForSeconds(0.3f);
-		m_effCommonUIStateController.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_effCommonUIStateController.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			m_effCommonUIStateController.SetActiveSafely(_1: false);
-			_1();
+			m_effCommonUIStateController.SetActiveSafely(p2: false);
+			p1();
 		});
 	}
 

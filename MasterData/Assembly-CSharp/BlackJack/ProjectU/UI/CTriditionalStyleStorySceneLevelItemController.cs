@@ -24,9 +24,9 @@ public class CTriditionalStyleStorySceneLevelItemController : MonoBehaviour
 
 	public Collider Collider => m_collider;
 
-	public void Init(int _1)
+	public void Init(int p1)
 	{
-		m_mapPointId = _1;
+		m_mapPointId = p1;
 		m_collider = transform.Find("Cube").GetComponent<BoxCollider>();
 		m_hudRoot = transform.Find("HudRoot").gameObject;
 		m_characterRoot = transform.Find("CharacterRoot").gameObject;

@@ -13,9 +13,9 @@ internal class SoulFilterPlanGetExportInfoNetWork : NetWorkTaskBase
 
 	public List<SoulFilterPlanInfo> SharePlans { get; private set; }
 
-	public SoulFilterPlanGetExportInfoNetWork(string _1)
+	public SoulFilterPlanGetExportInfoNetWork(string p1)
 	{
-		m_key = _1;
+		m_key = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -46,11 +46,11 @@ internal class SoulFilterPlanGetExportInfoNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1, PlayerSimpleInfo _1, List<SoulFilterPlanInfo> _1)
+	private void OnAck(int p1, PlayerSimpleInfo p2, List<SoulFilterPlanInfo> p3)
 	{
-		Result = _1;
-		PlayerInfo = _1;
-		SharePlans = _1;
+		Result = p1;
+		PlayerInfo = p2;
+		SharePlans = p3;
 		OnTransactionComplete();
 	}
 }

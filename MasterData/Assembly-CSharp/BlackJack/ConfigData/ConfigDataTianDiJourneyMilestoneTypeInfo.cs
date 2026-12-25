@@ -117,7 +117,7 @@ public sealed class ConfigDataTianDiJourneyMilestoneTypeInfo : IMessage<ConfigDa
 		}
 	}
 
-	public string ShowText => ConfigDataUtils._0024MGb(ShowTextStrKey);
+	public string ShowText => ConfigDataUtils._0024Shb(ShowTextStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTianDiJourneyMilestoneTypeInfo()
@@ -125,16 +125,16 @@ public sealed class ConfigDataTianDiJourneyMilestoneTypeInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTianDiJourneyMilestoneTypeInfo(ConfigDataTianDiJourneyMilestoneTypeInfo _1)
+	public ConfigDataTianDiJourneyMilestoneTypeInfo(ConfigDataTianDiJourneyMilestoneTypeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		IntParams_ = _1.IntParams_.Clone();
-		UIHide_ = _1.UIHide_;
-		UILocation_ = _1.UILocation_;
-		FilterType_ = _1.FilterType_;
-		ShowTextStrKey_ = _1.ShowTextStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		IntParams_ = p1.IntParams_.Clone();
+		UIHide_ = p1.UIHide_;
+		UILocation_ = p1.UILocation_;
+		FilterType_ = p1.FilterType_;
+		ShowTextStrKey_ = p1.ShowTextStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -144,47 +144,47 @@ public sealed class ConfigDataTianDiJourneyMilestoneTypeInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTianDiJourneyMilestoneTypeInfo);
+		return Equals(p1 as ConfigDataTianDiJourneyMilestoneTypeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTianDiJourneyMilestoneTypeInfo _1)
+	public bool Equals(ConfigDataTianDiJourneyMilestoneTypeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!IntParams_.Equals(_1.IntParams_))
+		if (!IntParams_.Equals(p1.IntParams_))
 		{
 			return false;
 		}
-		if (UIHide != _1.UIHide)
+		if (UIHide != p1.UIHide)
 		{
 			return false;
 		}
-		if (UILocation != _1.UILocation)
+		if (UILocation != p1.UILocation)
 		{
 			return false;
 		}
-		if (FilterType != _1.FilterType)
+		if (FilterType != p1.FilterType)
 		{
 			return false;
 		}
-		if (ShowTextStrKey != _1.ShowTextStrKey)
+		if (ShowTextStrKey != p1.ShowTextStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -226,37 +226,37 @@ public sealed class ConfigDataTianDiJourneyMilestoneTypeInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		IntParams_.WriteTo(_1, _repeated_IntParams_codec);
+		IntParams_.WriteTo(p1, _repeated_IntParams_codec);
 		if (UIHide != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(UIHide);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(UIHide);
 		}
 		if (UILocation != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(UILocation);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(UILocation);
 		}
 		if (FilterType != BadgeType.BadgeType_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)FilterType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)FilterType);
 		}
 		if (ShowTextStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(ShowTextStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(ShowTextStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -293,20 +293,20 @@ public sealed class ConfigDataTianDiJourneyMilestoneTypeInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTianDiJourneyMilestoneTypeInfo _1)
+	public void MergeFrom(ConfigDataTianDiJourneyMilestoneTypeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (IntParams_ == CommonFields.DefaultInts)
 		{
 			IntParams_ = CommonFields.TempInts;
-			IntParams_.Add(_1.IntParams_);
+			IntParams_.Add(p1.IntParams_);
 			if (IntParams_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -318,47 +318,47 @@ public sealed class ConfigDataTianDiJourneyMilestoneTypeInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			IntParams_.Add(_1.IntParams_);
+			IntParams_.Add(p1.IntParams_);
 		}
-		if (_1.UIHide != 0)
+		if (p1.UIHide != 0)
 		{
-			UIHide = _1.UIHide;
+			UIHide = p1.UIHide;
 		}
-		if (_1.UILocation != 0)
+		if (p1.UILocation != 0)
 		{
-			UILocation = _1.UILocation;
+			UILocation = p1.UILocation;
 		}
-		if (_1.FilterType != BadgeType.BadgeType_None)
+		if (p1.FilterType != BadgeType.BadgeType_None)
 		{
-			FilterType = _1.FilterType;
+			FilterType = p1.FilterType;
 		}
-		if (_1.ShowTextStrKey.Length != 0)
+		if (p1.ShowTextStrKey.Length != 0)
 		{
-			ShowTextStrKey = _1.ShowTextStrKey;
+			ShowTextStrKey = p1.ShowTextStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (IntParams_ == CommonFields.DefaultInts)
 				{
 					IntParams_ = CommonFields.TempInts;
-					IntParams_.AddEntriesFrom(_1, _repeated_IntParams_codec);
+					IntParams_.AddEntriesFrom(p1, _repeated_IntParams_codec);
 					if (IntParams_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -370,20 +370,20 @@ public sealed class ConfigDataTianDiJourneyMilestoneTypeInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					IntParams_.AddEntriesFrom(_1, _repeated_IntParams_codec);
+					IntParams_.AddEntriesFrom(p1, _repeated_IntParams_codec);
 				}
 				break;
 			case 32u:
-				UIHide = _1.ReadInt32();
+				UIHide = p1.ReadInt32();
 				break;
 			case 40u:
-				UILocation = _1.ReadInt32();
+				UILocation = p1.ReadInt32();
 				break;
 			case 48u:
-				FilterType_ = (BadgeType)_1.ReadEnum();
+				FilterType_ = (BadgeType)p1.ReadEnum();
 				break;
 			case 58u:
-				ShowTextStrKey = string.Intern(_1.ReadString());
+				ShowTextStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

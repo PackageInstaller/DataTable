@@ -28,22 +28,22 @@ public class YunShanRewardPreviewUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		YunShanRewardPreviewItemUIController yunShanRewardPreviewItemUIController = GameObjectUtility.AddControllerToGameObject<YunShanRewardPreviewItemUIController>(m_itemObj);
 		m_pool.Setup(yunShanRewardPreviewItemUIController.gameObject, m_itemRoot);
-		m_itemObj.SetActiveSafely(_1: false);
+		m_itemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(List<ItemInfo> _1)
+	public void UpdatePanel(List<ItemInfo> p1)
 	{
 		m_pool.Deactive();
-		foreach (ItemInfo item in _1)
+		foreach (ItemInfo item in p1)
 		{
-			bool _2 = false;
-			YunShanRewardPreviewItemUIController yunShanRewardPreviewItemUIController = m_pool.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			YunShanRewardPreviewItemUIController yunShanRewardPreviewItemUIController = m_pool.Allocate(out p2);
+			if (p2)
 			{
 				yunShanRewardPreviewItemUIController.Init();
 			}

@@ -19,7 +19,7 @@ public class ForwardProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		Grid2D grid2D = Grid2D._0024Efb(location, actor.BattleActorInfo.RawLocation);
+		Grid2D grid2D = Grid2D._0024KFb(location, actor.BattleActorInfo.RawLocation);
 		actor.BattleActorInfo.RawLocation = location;
 		Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(location);
 		if (isInstant)
@@ -32,10 +32,10 @@ public class ForwardProcessClip : ActionProcessClip
 		actor.SetHorizontalMotionRootRatio(0f);
 		actor.SetVerticalMotionRootRatio(0f);
 		actor.PlayDummyAnimation(ConstDefine.m_returnForwardClipName);
-		actor.ShowOrHideActor(true, false);
-		DOTween.To(() => actor.transform.position, (Vector3 position) =>
+		actor.ShowOrHideActor(p1: true);
+		DOTween.To(() => actor.transform.position, (Vector3 p1) =>
 		{
-			actor.transform.position = position;
+			actor.transform.position = p1;
 		}, posFollowGrid2D, BattlePipelineTimeSetting.Instance.m_protectedForwardTime).OnUpdate(() =>
 		{
 			actor.AdjustActorPhysicsHeight();

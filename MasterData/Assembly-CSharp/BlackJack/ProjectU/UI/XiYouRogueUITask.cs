@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
+public class XiYouRogueUITask(string p1) : UITask(typeof(XiYouRogueUITask).Name)
 {
 	private static string ParamKey_FirstEnter = "FirstEnter";
 
@@ -68,11 +68,11 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static XiYouRogueUITask StartUITask(UIIntent _1, bool _1 = false, Action _1 = null, Action<bool> _1 = null)
+	public static XiYouRogueUITask StartUITask(UIIntent p1, bool p2 = false, Action p3 = null, Action<bool> p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouRogueUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_FirstEnter, _1);
-		XiYouRogueUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1, _1) as XiYouRogueUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(XiYouRogueUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_FirstEnter, p2);
+		XiYouRogueUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3, p4) as XiYouRogueUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start XiYouRogueUITask failed.");
@@ -80,25 +80,25 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -173,7 +173,7 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_canTriggerEvent = true;
-			m_gameInfo = GameStaticVar.gamePlayer._0024lae();
+			m_gameInfo = GameStaticVar.gamePlayer._0024nbe();
 			m_playVoiceLevelList.Clear();
 			System.Random random = new System.Random(m_gameInfo.RandomSeed);
 			int num = -1;
@@ -244,7 +244,7 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 				m_mapManagerCtrl.SetMapPos(m_gameInfo.Level);
 			}
 			m_canTriggerEvent = false;
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 			{
 				m_canTriggerEvent = true;
 				PlayMapPreviewAni();
@@ -310,15 +310,15 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 		};
 	}
 
-	private int GetLinkInfo(int _1, int _1)
+	private int GetLinkInfo(int p1, int p2)
 	{
-		return (_1 << 16) + _1;
+		return (p1 << 16) + p2;
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XiYouRogueUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			WorldMapUtil.ShowScene();
 			ReturnPrevUITask();
@@ -326,14 +326,14 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 		});
 	}
 
-	private void OnGameEnd(UIControllerBase _1)
+	private void OnGameEnd(UIControllerBase p1)
 	{
 		Debug.Log("XiYouRogueUITask.OnGameEnd");
-		if (GameStaticVar.gamePlayer._0024lae() != null)
+		if (GameStaticVar.gamePlayer._0024nbe() != null)
 		{
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			XiYouRogueEnterUITask.StartUITask((m_currIntent as UIIntentReturnable).PrevTaskIntent, null, () =>
 			{
@@ -343,23 +343,23 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 		});
 	}
 
-	private void OnCardStoreButtonClick(UIControllerBase _1)
+	private void OnCardStoreButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XiYouRogueUITask.OnCardStoreButtonClick");
 		XiYouCardShopUITask.StartUITask(m_currIntent);
 	}
 
-	private void OnCurrencyButtonClick(UIControllerBase _1)
+	private void OnCurrencyButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XiYouRogueUITask.OnCurrencyButtonClick");
 	}
 
-	private void OnDifficultyButtonClick(UIControllerBase _1)
+	private void OnDifficultyButtonClick(UIControllerBase p1)
 	{
 		XiYouRogueDifficultUITask.StartUITask(m_currIntent);
 	}
 
-	private void OnGiveUpButtonClick(UIControllerBase _1)
+	private void OnGiveUpButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("XiYouRogueUITask.OnGiveUpButtonClick");
 		MessageBox.Show(StringTableId.StringTableId_XiYouRogueGiveUpTip, () =>
@@ -375,7 +375,7 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 					}
 					else if (xiYouRogueFinishGameNetTask2.Result == 0)
 					{
-						XiYouRoundResultUITask.StartTask(_1: false, () =>
+						XiYouRoundResultUITask.StartTask(p1: false, () =>
 						{
 							OnGameEnd(null);
 						}, xiYouRogueFinishGameNetTask2.GameInfo);
@@ -386,10 +386,10 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 		}, null);
 	}
 
-	private void OnWayPointItemClick(int _1, int _1, GameObject _1)
+	private void OnWayPointItemClick(int p1, int p2, GameObject p3)
 	{
 		Debug.Log("XiYouRogueUITask.OnWayPointItemClick");
-		XiYouRogueWayPointItemUIController component = _1.GetComponent<XiYouRogueWayPointItemUIController>();
+		XiYouRogueWayPointItemUIController component = p3.GetComponent<XiYouRogueWayPointItemUIController>();
 		if (component == null)
 		{
 			return;
@@ -406,10 +406,10 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 			{
 				if (MessageBox.NeedConfirm(ENMessageBoxConfirmMask.XiYouSkipEvent))
 				{
-					MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XiYouRogueSkipEventTip), CompleteCurEvent, null, (bool flag) =>
+					MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_XiYouRogueSkipEventTip), CompleteCurEvent, null, (bool flag) =>
 					{
 						MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.XiYouSkipEvent, !flag);
-					}, ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint));
+					}, ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerNotHint));
 				}
 				else
 				{
@@ -421,11 +421,11 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_XiYouRogueCompeleteEventTip);
 			}
 		}
-		if (m_canReachWayPointIdList.Contains(level * 100 + _1) && m_gameInfo.Level == level)
+		if (m_canReachWayPointIdList.Contains(level * 100 + p1) && m_gameInfo.Level == level)
 		{
 			if (m_gameInfo.CurWayPoint == null)
 			{
-				XiYouRogueWayPointTipUITask.StartUITask(m_currIntent, _1, _1, _1, OnWayPointGo);
+				XiYouRogueWayPointTipUITask.StartUITask(m_currIntent, p1, p2, p3, OnWayPointGo);
 			}
 			else
 			{
@@ -437,9 +437,9 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 	private void CompleteCurEvent()
 	{
 		XiYouWayPointEventCompleteNetTask xiYouWayPointEventCompleteNetTask = new XiYouWayPointEventCompleteNetTask();
-		xiYouWayPointEventCompleteNetTask.EventOnStop += (Task task) =>
+		xiYouWayPointEventCompleteNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is XiYouWayPointEventCompleteNetTask xiYouWayPointEventCompleteNetTask2)
+			if (p1 is XiYouWayPointEventCompleteNetTask xiYouWayPointEventCompleteNetTask2)
 			{
 				if (xiYouWayPointEventCompleteNetTask2.IsNetworkError)
 				{
@@ -447,7 +447,7 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 				}
 				else if (xiYouWayPointEventCompleteNetTask2.Result == 0)
 				{
-					Singleton<EventManager>.Instance._0024vNb(EventID.XiYouWayPointFinish);
+					Singleton<EventManager>.Instance._0024bOb(EventID.XiYouWayPointFinish);
 				}
 			}
 		};
@@ -478,7 +478,7 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 		}
 		else if (m_gameInfo.Level > m_gameInfo.MapInfo.WayPointGroupConfIdList.Count - 1)
 		{
-			XiYouRoundResultUITask.StartTask(_1: true, () =>
+			XiYouRoundResultUITask.StartTask(p1: true, () =>
 			{
 				OnGameEnd(null);
 			}, m_gameInfo);
@@ -489,9 +489,9 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 		}
 	}
 
-	private void OnWayPointGo(int _1, int _1)
+	private void OnWayPointGo(int p1, int p2)
 	{
-		XiYouRogueSelectWayPointNetTask xiYouRogueSelectWayPointNetTask = new XiYouRogueSelectWayPointNetTask(_1);
+		XiYouRogueSelectWayPointNetTask xiYouRogueSelectWayPointNetTask = new XiYouRogueSelectWayPointNetTask(p1);
 		xiYouRogueSelectWayPointNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is XiYouRogueSelectWayPointNetTask xiYouRogueSelectWayPointNetTask2)
@@ -503,10 +503,10 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 				else if (xiYouRogueSelectWayPointNetTask2.Result == 0)
 				{
 					m_canTriggerEvent = false;
-					EnableUIInput(false, false);
+					EnableUIInput(p1: false, p2: false);
 					m_mapManagerCtrl.PlayFirstEnterMapPreviewAni(-1, m_gameInfo.Level, () =>
 					{
-						EnableUIInput(true, true);
+						EnableUIInput(p1: true, p2: true);
 						m_canTriggerEvent = true;
 						StartUpdatePipeLine();
 						TryTriggerEvent();
@@ -522,7 +522,7 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 		StartUpdatePipeLine();
 	}
 
-	private void OnGetRewardAck(int _1, List<XiyouGetRewardReqParam> _1)
+	private void OnGetRewardAck(int p1, List<XiyouGetRewardReqParam> p2)
 	{
 		StartUpdatePipeLine();
 	}
@@ -532,20 +532,20 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 		if (m_isFirstEnter)
 		{
 			m_canTriggerEvent = false;
-			EnableUIInput(false, false);
+			EnableUIInput(p1: false, p2: false);
 			XiYouRogueUIUtil.PlayEventVoice(4);
 			m_mapManagerCtrl.PlayFirstEnterMapPreviewAni(m_gameInfo.MapInfo.WayPointGroupConfIdList.Count - 1, 0, () =>
 			{
-				EnableUIInput(true, true);
+				EnableUIInput(p1: true, p2: true);
 				m_canTriggerEvent = true;
 				m_isFirstEnter = false;
 			});
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_isFirstEnter = uIIntentCustom.GetStructParam<bool>(ParamKey_FirstEnter);
 		}
@@ -553,15 +553,15 @@ public class XiYouRogueUITask(string _1) : UITask(typeof(XiYouRogueUITask).Name)
 
 	private void RegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024qNb(EventID.XiYouWayPointFinish, OnWayPointEventFinish);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnBagItemChange);
+		Singleton<EventManager>.Instance._0024wob(EventID.XiYouWayPointFinish, OnWayPointEventFinish);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnBagItemChange);
 		GameStaticVar.playerContext.EventOnXiyouWayPointGetRewardAck += OnGetRewardAck;
 	}
 
 	private void UnRegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.XiYouWayPointFinish, OnWayPointEventFinish);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnBagItemChange);
+		Singleton<EventManager>.Instance._0024Yob(EventID.XiYouWayPointFinish, OnWayPointEventFinish);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnBagItemChange);
 		GameStaticVar.playerContext.EventOnXiyouWayPointGetRewardAck -= OnGetRewardAck;
 	}
 

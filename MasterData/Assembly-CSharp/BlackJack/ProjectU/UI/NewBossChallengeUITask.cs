@@ -14,7 +14,7 @@ using UnityEngine.SceneManagement;
 
 namespace BlackJack.ProjectU.UI;
 
-public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeUITask).Name)
+public class NewBossChallengeUITask(string p1) : UITask(typeof(NewBossChallengeUITask).Name)
 {
 	private int m_entryId;
 
@@ -65,45 +65,45 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static NewBossChallengeUITask StartTask(UIIntent _1, Action _1 = null, int _1 = 0)
+	public static NewBossChallengeUITask StartTask(UIIntent p1, Action p2 = null, int p3 = 0)
 	{
-		int num = GameStaticVar.gamePlayer._0024wTd();
+		int num = GameStaticVar.gamePlayer._0024yUd();
 		if (num == 0)
 		{
 			Debug.LogError("in NewBossChallengeUITask, get error !");
 			return null;
 		}
 		Debug.LogWarning("in NewBossChallengeUITask,entryId is " + num);
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(NewBossChallengeUITask).Name);
-		uIIntentReturnable.SetParam("LevelId", _1);
-		if (UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is NewBossChallengeUITask result)
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(NewBossChallengeUITask).Name);
+		uIIntentReturnable.SetParam("LevelId", p3);
+		if (UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p2) is NewBossChallengeUITask result)
 		{
 			return result;
 		}
 		return null;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		WorldMapUtil.HideScene();
 		HandleUIAudioChange();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
 	{
-		ActiveLayer(_1: false);
+		ActiveLayer(p1: false);
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		ActiveLayer(_1: true);
+		InitPipeLineCtx(p1);
+		ActiveLayer(p1: true);
 		WorldMapUtil.HideScene();
 		HandleUIAudioChange();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -118,14 +118,14 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_MoZhiDao");
 	}
 
-	private void ActiveLayer(bool _1)
+	private void ActiveLayer(bool p1)
 	{
 		foreach (GameObject unitySceneRootObj in m_unitySceneLayer.UnitySceneRootObjs)
 		{
-			unitySceneRootObj.SetActiveSafely(_1);
+			unitySceneRootObj.SetActiveSafely(p1);
 		}
 		UnitySceneLayer unitySceneLayer = m_layerArray[1] as UnitySceneLayer;
-		if (_1 && unitySceneLayer != null)
+		if (p1 && unitySceneLayer != null)
 		{
 			UnityEngine.SceneManagement.SceneManager.SetActiveScene(unitySceneLayer.Scene);
 		}
@@ -176,7 +176,7 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 			m_sceneCtrl = GameObjectUtility.AddControllerToGameObject<NewBossChallengeSceneController>(m_unitySceneLayer.gameObject);
 			m_sceneCtrl.Init(m_unitySceneLayer);
 		}
-		ActiveLayer(_1: true);
+		ActiveLayer(p1: true);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -200,8 +200,8 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 
 	protected override void UpdateDataCache()
 	{
-		m_entryId = GameStaticVar.gamePlayer._0024wTd();
-		m_exEntryInfo = GameStaticVar.gamePlayer._0024gkD(m_entryId);
+		m_entryId = GameStaticVar.gamePlayer._0024yUd();
+		m_exEntryInfo = GameStaticVar.gamePlayer._0024ilD(m_entryId);
 		m_mfg = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(m_entryId);
 	}
 
@@ -224,7 +224,7 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 		{
 			EquipSeparatorWrapper.SendEnterEquipSeparator(m_mfg.EquipSeparatorType);
 		}
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		goto IL_0050;
 		IL_0050:
 		m_mainCtrl.UpdateView(m_exEntryInfo, m_levelId, m_uiType);
@@ -239,7 +239,7 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 		}
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
@@ -250,7 +250,7 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 		});
 	}
 
-	private void OnFightCb(UIControllerBase _1)
+	private void OnFightCb(UIControllerBase p1)
 	{
 		if (m_mainCtrl.m_curBossItemCtrl == null)
 		{
@@ -261,12 +261,12 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 		StartEnterBattleNetTask(bossChallengeExConf);
 	}
 
-	private void OnRewardCb(UIControllerBase _1)
+	private void OnRewardCb(UIControllerBase p1)
 	{
 		NewBossChallengeRewardUITask.StartTask(m_currIntent);
 	}
 
-	private void OnRuleCb(UIControllerBase _1)
+	private void OnRuleCb(UIControllerBase p1)
 	{
 		NewBossChallengeRankUITask.StartUITask(m_currIntent, (bool flag) =>
 		{
@@ -278,25 +278,25 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 		});
 	}
 
-	private void ResetIntent(int _1)
+	private void ResetIntent(int p1)
 	{
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
-			uIIntentCustom.SetParam("LevelId", _1);
+			uIIntentCustom.SetParam("LevelId", p1);
 		}
 	}
 
-	private void OnQuickCb(UIControllerBase _1)
+	private void OnQuickCb(UIControllerBase p1)
 	{
-		QuickEnterUITask.SetBelongUITask(this, _1: true, () =>
+		QuickEnterUITask.SetBelongUITask(this, p2: true, () =>
 		{
 			WorldMapUtil.ShowScene();
 		});
 	}
 
-	private void MainCtrlOnEventOnSelect(NewBossChallengeItemUIController _1)
+	private void MainCtrlOnEventOnSelect(NewBossChallengeItemUIController p1)
 	{
-		m_levelId = ((_1 != null && _1.BossChallengeLevelInfo != null) ? _1.BossChallengeLevelInfo.Id : 0);
+		m_levelId = ((p1 != null && p1.BossChallengeLevelInfo != null) ? p1.BossChallengeLevelInfo.Id : 0);
 		ResetIntent(m_levelId);
 		if ((bool)m_mainCtrl.m_curBossItemCtrl && m_mainCtrl.m_curBossItemCtrl.BossChallengeExConf != null)
 		{
@@ -304,15 +304,15 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 		}
 	}
 
-	private void MainCtrlOnEventOnReset(NewBossChallengeItemUIController _1)
+	private void MainCtrlOnEventOnReset(NewBossChallengeItemUIController p1)
 	{
 		MessageBox.Show(StringTableId.StringTableId_NewBossChallengeTip1, () =>
 		{
-			StartResetNetTask(_1.BossChallengeExConf);
+			StartResetNetTask(p1.BossChallengeExConf);
 		}, null);
 	}
 
-	private void OnNormalCb(UIControllerBase _1)
+	private void OnNormalCb(UIControllerBase p1)
 	{
 		if (m_mainCtrl.UIType != NewBossChallengeUIController.ChallengeUIType.Normal)
 		{
@@ -320,7 +320,7 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 		}
 	}
 
-	private void OnChallengeCb(UIControllerBase _1)
+	private void OnChallengeCb(UIControllerBase p1)
 	{
 		if (m_mainCtrl.UIType != NewBossChallengeUIController.ChallengeUIType.Challenge)
 		{
@@ -335,7 +335,7 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 		}
 	}
 
-	private void OnStoreCb(UIControllerBase _1)
+	private void OnStoreCb(UIControllerBase p1)
 	{
 		if (m_mfg.StoreID == 0)
 		{
@@ -352,12 +352,12 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 		});
 	}
 
-	private void OnSweepCb(UIControllerBase _1)
+	private void OnSweepCb(UIControllerBase p1)
 	{
 		NewBossChallengeSweepUITask.StartSweepUITask(m_exEntryInfo, m_currIntent);
 	}
 
-	private void OnEquipCb(UIControllerBase _1)
+	private void OnEquipCb(UIControllerBase p1)
 	{
 		if (m_mfg.EquipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
@@ -372,38 +372,38 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 		});
 	}
 
-	private void OnTeamEditCb(UIControllerBase _1)
+	private void OnTeamEditCb(UIControllerBase p1)
 	{
-		if (NewBossChallengeUtils.IsNewBossChallengeOpen(_1: true))
+		if (NewBossChallengeUtils.IsNewBossChallengeOpen(p1: true))
 		{
 			NewBossChallengeTeamEditUITask.StartTask(m_currIntent, m_levelId);
 		}
 	}
 
-	private void ChangePanel(NewBossChallengeUIController.ChallengeUIType _1)
+	private void ChangePanel(NewBossChallengeUIController.ChallengeUIType p1)
 	{
-		m_uiType = _1;
+		m_uiType = p1;
 		m_mainCtrl.m_curBossItemCtrl = null;
 		StartUpdatePipeLine();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_levelId = uIIntentCustom.GetStructParam<int>("LevelId");
 		}
 	}
 
-	private void StartEnterBattleNetTask(ConfigDataBossChallengeExLevelInfo _1)
+	private void StartEnterBattleNetTask(ConfigDataBossChallengeExLevelInfo p1)
 	{
-		int _2 = 0;
-		if (!m_playerContext.GamePlayer._0024dkD(_1.ID, out _2))
+		int p2 = 0;
+		if (!m_playerContext.GamePlayer._0024flD(p1.ID, out p2))
 		{
-			WorldMapUtil.HanleEnterLevelError(_2);
+			WorldMapUtil.HanleEnterLevelError(p2);
 			return;
 		}
-		NewBossChallengeStartNetTask newBossChallengeStartNetTask = new NewBossChallengeStartNetTask(_1.ID);
+		NewBossChallengeStartNetTask newBossChallengeStartNetTask = new NewBossChallengeStartNetTask(p1.ID);
 		newBossChallengeStartNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is NewBossChallengeStartNetTask newBossChallengeStartNetTask2)
@@ -414,16 +414,16 @@ public class NewBossChallengeUITask(string _1) : UITask(typeof(NewBossChallengeU
 				}
 				else
 				{
-					Singleton<BattleManager>.Instance.StartBattle(_1.BattleSceneID, false, true);
+					Singleton<BattleManager>.Instance.StartBattle(p1.BattleSceneID, p2: false, p3: true);
 				}
 			}
 		};
 		newBossChallengeStartNetTask.Start();
 	}
 
-	private void StartResetNetTask(ConfigDataBossChallengeExLevelInfo _1)
+	private void StartResetNetTask(ConfigDataBossChallengeExLevelInfo p1)
 	{
-		NewBossChallengeResetNetTask newBossChallengeResetNetTask = new NewBossChallengeResetNetTask(_1.ID);
+		NewBossChallengeResetNetTask newBossChallengeResetNetTask = new NewBossChallengeResetNetTask(p1.ID);
 		newBossChallengeResetNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is NewBossChallengeResetNetTask newBossChallengeResetNetTask2)

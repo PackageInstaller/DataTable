@@ -71,13 +71,13 @@ public sealed class ProGuildExpeditionFightInfo : IMessage<ProGuildExpeditionFig
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildExpeditionFightInfo(ProGuildExpeditionFightInfo _1)
+	public ProGuildExpeditionFightInfo(ProGuildExpeditionFightInfo p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		Characters_ = _1.Characters_.Clone();
-		Fight_ = _1.Fight_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		Characters_ = p1.Characters_.Clone();
+		Fight_ = p1.Fight_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProGuildExpeditionFightInfo : IMessage<ProGuildExpeditionFig
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildExpeditionFightInfo);
+		return Equals(p1 as ProGuildExpeditionFightInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildExpeditionFightInfo _1)
+	public bool Equals(ProGuildExpeditionFightInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (!Characters_.Equals(_1.Characters_))
+		if (!Characters_.Equals(p1.Characters_))
 		{
 			return false;
 		}
-		if (Fight != _1.Fight)
+		if (Fight != p1.Fight)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProGuildExpeditionFightInfo : IMessage<ProGuildExpeditionFig
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
-		Characters_.WriteTo(_1, _repeated_Characters_codec);
+		Characters_.WriteTo(p1, _repeated_Characters_codec);
 		if (Fight != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Fight);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Fight);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,43 +185,43 @@ public sealed class ProGuildExpeditionFightInfo : IMessage<ProGuildExpeditionFig
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildExpeditionFightInfo _1)
+	public void MergeFrom(ProGuildExpeditionFightInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			Characters_.Add(_1.Characters_);
-			if (_1.Fight != 0)
+			Characters_.Add(p1.Characters_);
+			if (p1.Fight != 0)
 			{
-				Fight = _1.Fight;
+				Fight = p1.Fight;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 16u:
 			case 18u:
-				Characters_.AddEntriesFrom(_1, _repeated_Characters_codec);
+				Characters_.AddEntriesFrom(p1, _repeated_Characters_codec);
 				break;
 			case 24u:
-				Fight = _1.ReadInt32();
+				Fight = p1.ReadInt32();
 				break;
 			}
 		}

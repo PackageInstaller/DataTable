@@ -21,17 +21,17 @@ public class EightDiagramEnterHeroItemCtrl : UIControllerBase
 	[AutoBind("./HeadFrameDummy", AutoBindAttribute.InitState.NotInit, false)]
 	private GameObject m_headFrameDummy;
 
-	public void ShowItem(int _1)
+	public void ShowItem(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			m_ctrl.SetToUIStateExtra("Empty", true);
+			m_ctrl.SetToUIStateExtra("Empty", p2: true);
 			return;
 		}
-		m_ctrl.SetToUIStateExtra("Normal", true);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		m_ctrl.SetToUIStateExtra("Normal", p2: true);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		m_charImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath());
-		UIUtility.SetCircleRarityImgByCharId(_1, configDataCharacterInfo.Rarity, m_rarityImage);
+		UIUtility.SetCircleRarityImgByCharId(p1, configDataCharacterInfo.Rarity, m_rarityImage);
 	}
 
 	protected override void OnBindFiledsCompleted()

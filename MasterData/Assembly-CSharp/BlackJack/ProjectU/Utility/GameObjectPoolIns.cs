@@ -11,15 +11,15 @@ public sealed class GameObjectPoolIns
 
 	private GameObject m_parent;
 
-	public void Setup(GameObject _1, GameObject _1)
+	public void Setup(GameObject p1, GameObject p2)
 	{
-		m_prefab = _1;
-		m_parent = _1;
+		m_prefab = p1;
+		m_parent = p2;
 	}
 
-	public GameObject Allocate(out bool _1, GameObject _1)
+	public GameObject Allocate(out bool p1, GameObject p2)
 	{
-		_1 = false;
+		p1 = false;
 		if (m_prefab == null)
 		{
 			return null;
@@ -28,10 +28,10 @@ public sealed class GameObjectPoolIns
 		{
 			if (!item.activeSelf)
 			{
-				item.SetActiveSafely(_1: true);
-				if (_1 != null)
+				item.SetActiveSafely(p2: true);
+				if (p2 != null)
 				{
-					item.transform.SetParent(_1.transform, worldPositionStays: false);
+					item.transform.SetParent(p2.transform, worldPositionStays: false);
 				}
 				return item;
 			}
@@ -39,63 +39,63 @@ public sealed class GameObjectPoolIns
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_prefab);
 		if (gameObject != null)
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				gameObject.transform.SetParent(_1.transform, worldPositionStays: false);
+				gameObject.transform.SetParent(p2.transform, worldPositionStays: false);
 			}
-			gameObject.gameObject.SetActiveSafely(_1: true);
+			gameObject.gameObject.SetActiveSafely(p2: true);
 			m_list.Add(gameObject);
-			_1 = true;
+			p1 = true;
 			return gameObject;
 		}
 		return null;
 	}
 
-	public GameObject Allocate(out bool _1)
+	public GameObject Allocate(out bool p1)
 	{
-		return Allocate(out _1, m_parent);
+		return Allocate(out p1, m_parent);
 	}
 
-	public GameObject Refresh(int _1, out bool _1, GameObject _1 = null)
+	public GameObject Refresh(int p1, out bool p2, GameObject p3 = null)
 	{
-		_1 = false;
+		p2 = false;
 		if (m_prefab == null)
 		{
 			return null;
 		}
-		if (_1 < m_list.Count)
+		if (p1 < m_list.Count)
 		{
-			GameObject gameObject = m_list.get_Item(_1);
+			GameObject gameObject = m_list.get_Item(p1);
 			if (!gameObject.activeSelf)
 			{
-				gameObject.SetActiveSafely(_1: true);
+				gameObject.SetActiveSafely(p2: true);
 			}
 			return gameObject;
 		}
 		GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(m_prefab);
 		if (gameObject2 != null)
 		{
-			GameObject gameObject3 = ((null != _1) ? _1 : m_parent);
+			GameObject gameObject3 = ((null != p3) ? p3 : m_parent);
 			if (gameObject3 != null)
 			{
 				gameObject2.transform.SetParent(gameObject3.transform, worldPositionStays: false);
 			}
-			gameObject2.gameObject.SetActiveSafely(_1: true);
+			gameObject2.gameObject.SetActiveSafely(p2: true);
 			m_list.Add(gameObject2);
-			_1 = true;
+			p2 = true;
 			return gameObject2;
 		}
 		return null;
 	}
 
-	public void DeactiveFrom(int _1)
+	public void DeactiveFrom(int p1)
 	{
-		for (int i = _1; i < m_list.Count; i++)
+		for (int i = p1; i < m_list.Count; i++)
 		{
 			GameObject gameObject = m_list.get_Item(i);
 			if (gameObject.activeSelf)
 			{
-				gameObject.SetActiveSafely(_1: false);
+				gameObject.SetActiveSafely(p2: false);
 				if (m_parent != null)
 				{
 					gameObject.transform.SetParent(m_parent.transform, worldPositionStays: false);
@@ -104,17 +104,17 @@ public sealed class GameObjectPoolIns
 		}
 	}
 
-	public void Return(GameObject _1)
+	public void Return(GameObject p1)
 	{
-		_1.SetActiveSafely(_1: false);
-		_1.transform.SetParent(m_parent.transform, worldPositionStays: false);
+		p1.SetActiveSafely(p2: false);
+		p1.transform.SetParent(m_parent.transform, worldPositionStays: false);
 	}
 
 	public void Deactive()
 	{
 		foreach (GameObject item in m_list)
 		{
-			item.SetActiveSafely(_1: false);
+			item.SetActiveSafely(p2: false);
 		}
 	}
 

@@ -47,20 +47,20 @@ public class CommonAchievementItemUIController : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_uiStateController;
 
-	public void UpdateView(ILBGamePlayerProcessingMissionBase _1)
+	public void UpdateView(ILBGamePlayerProcessingMissionBase p1)
 	{
-		ConfigDataMissionInfo configDataMissionInfo = _1._0024RHe();
+		ConfigDataMissionInfo configDataMissionInfo = p1._0024Gje();
 		if (m_achievementTitleText.text == null)
 		{
 			Debug.LogError("m_achievementTitleText.text is null!");
 			return;
 		}
-		m_achievementTitleText.text = ConfigDataUtils._0024MGb(configDataMissionInfo.TitleStrKey);
-		m_achievementDes.text = ConfigDataUtils._0024MGb(configDataMissionInfo.DescStrKey);
-		m_achievementId = _1._0024SHe();
+		m_achievementTitleText.text = ConfigDataUtils._0024Shb(configDataMissionInfo.TitleStrKey);
+		m_achievementDes.text = ConfigDataUtils._0024Shb(configDataMissionInfo.DescStrKey);
+		m_achievementId = p1._0024Hje();
 		FillRewardItem(configDataMissionInfo.DropReward);
-		ShowProgress(_1._0024THe(), _1._0024uHe());
-		if (_1._0024tHe())
+		ShowProgress(p1._0024Ije(), p1._0024jje());
+		if (p1._0024ije())
 		{
 			CreateNormalUIProcess().Start();
 		}
@@ -70,32 +70,32 @@ public class CommonAchievementItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(ConfigDataMissionInfo _1)
+	public void UpdateView(ConfigDataMissionInfo p1)
 	{
-		m_achievementTitleText.text = ConfigDataUtils._0024MGb(_1.TitleStrKey);
-		m_achievementDes.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
-		m_achievementId = _1.ID;
-		FillRewardItem(_1.DropReward);
-		int num = _1._0024tjb(0);
+		m_achievementTitleText.text = ConfigDataUtils._0024Shb(p1.TitleStrKey);
+		m_achievementDes.text = ConfigDataUtils._0024Shb(p1.DescStrKey);
+		m_achievementId = p1.ID;
+		FillRewardItem(p1.DropReward);
+		int num = p1._0024zJb(0);
 		ShowProgress(num, num);
 		CreateDoneUIProcess().Start();
 	}
 
 	public UIProcess CreateNormalUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Normal", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Normal", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateUnavailableUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Unavailable", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Unavailable", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateDoneUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Done", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiStateController, "Done", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -103,10 +103,10 @@ public class CommonAchievementItemUIController : UIControllerBase
 	{
 		Debug.Log("初始化 itemController!");
 		m_itemUIControllers = new List<CommonItemIconUIController>();
-		CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(m_itemDummy1.transform, true, false);
-		CommonItemIconUIController item2 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy2.transform, true, false);
-		CommonItemIconUIController item3 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy3.transform, true, false);
-		CommonItemIconUIController item4 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy4.transform, true, false);
+		CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(m_itemDummy1.transform, p2: true, p3: false);
+		CommonItemIconUIController item2 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy2.transform, p2: true, p3: false);
+		CommonItemIconUIController item3 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy3.transform, p2: true, p3: false);
+		CommonItemIconUIController item4 = UIUtility.AttachCommonItemIconCtrl(m_itemDummy4.transform, p2: true, p3: false);
 		m_itemUIControllers.Add(item);
 		m_itemUIControllers.Add(item2);
 		m_itemUIControllers.Add(item3);
@@ -119,12 +119,12 @@ public class CommonAchievementItemUIController : UIControllerBase
 		m_goToButton.onClick.RemoveAllListeners();
 	}
 
-	public void AddReceiveButtonListener(UnityAction _1)
+	public void AddReceiveButtonListener(UnityAction p1)
 	{
-		m_goToButton.onClick.AddListener(_1);
+		m_goToButton.onClick.AddListener(p1);
 	}
 
-	private void FillRewardItem(int _1)
+	private void FillRewardItem(int p1)
 	{
 		if (m_itemUIControllers == null)
 		{
@@ -133,25 +133,25 @@ public class CommonAchievementItemUIController : UIControllerBase
 		}
 		foreach (CommonItemIconUIController itemUIController in m_itemUIControllers)
 		{
-			itemUIController.SetActiveSafely(_1: false);
+			itemUIController.SetActiveSafely(p2: false);
 		}
-		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(_1);
+		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(p1);
 		if (configDataDropGroupInfo != null)
 		{
 			_ = configDataDropGroupInfo.ShowItems;
-			CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out var _2);
-			for (int i = 0; i < _2.Count && i < 4; i++)
+			CommonLogicUtil.ConvertDropIdToBagItemBase(p1, out var p2);
+			for (int i = 0; i < p2.Count && i < 4; i++)
 			{
-				m_itemUIControllers.get_Item(i).SetActiveSafely(_1: true);
-				m_itemUIControllers.get_Item(i).SetItemInfo(_2.get_Item(i));
+				m_itemUIControllers.get_Item(i).SetActiveSafely(p2: true);
+				m_itemUIControllers.get_Item(i).SetItemInfo(p2.get_Item(i));
 				m_itemUIControllers.get_Item(i).RegisterDefaultItemClick();
 			}
 		}
 	}
 
-	private void ShowProgress(int _1, int _1)
+	private void ShowProgress(int p1, int p2)
 	{
-		m_progressBar.fillAmount = (float)_1 / (float)_1;
-		m_valueText.text = $"<size=40><color=#F19149FF>{_1.ToString()}</color></size>/{_1.ToString()}";
+		m_progressBar.fillAmount = (float)p1 / (float)p2;
+		m_valueText.text = $"<size=40><color=#F19149FF>{p1.ToString()}</color></size>/{p2.ToString()}";
 	}
 }

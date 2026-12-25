@@ -1,5 +1,31 @@
 [
   {
+    "ID": 8363,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 753086630
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:66756",
+    "AssistDescStrKey": "ST:128354"
+  },
+  {
+    "ID": 8364,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 753086640
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:66757",
+    "AssistDescStrKey": "ST:128355"
+  },
+  {
     "ID": 8365,
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
     "AssistType": "BattleAssistType_MountainAssist",
@@ -621,7 +647,7 @@
     ],
     "EffectCareer": "CareerType_All",
     "SceneNameStrKey": "ST:99334",
-    "AssistDescStrKey": "ST:128299"
+    "AssistDescStrKey": "ST:274830"
   },
   {
     "ID": 11011,
@@ -1121,31 +1147,5 @@
     "EffectCareer": "CareerType_All",
     "SceneNameStrKey": "ST:94132",
     "AssistDescStrKey": "ST:128377"
-  },
-  {
-    "ID": 11120,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
-    "AssistType": "BattleAssistType_MountainAssist",
-    "AssistEffect": [
-      {
-        "BuffId": 755011200
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:94132",
-    "AssistDescStrKey": "ST:128378"
-  },
-  {
-    "ID": 11121,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
-    "AssistType": "BattleAssistType_MountainAssist",
-    "AssistEffect": [
-      {
-        "BuffId": 755011210
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:94132",
-    "AssistDescStrKey": "ST:128379"
   }
 ]

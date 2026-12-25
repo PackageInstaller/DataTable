@@ -105,15 +105,15 @@ public sealed class SBSectHuanShouCrystalEvolveAck : IMessage<SBSectHuanShouCrys
 	}
 
 	[DebuggerNonUserCode]
-	public SBSectHuanShouCrystalEvolveAck(SBSectHuanShouCrystalEvolveAck _1)
+	public SBSectHuanShouCrystalEvolveAck(SBSectHuanShouCrystalEvolveAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		CrystalInstId_ = _1.CrystalInstId_;
-		NewEvolveTimes_ = _1.NewEvolveTimes_;
-		RemoveTermTypes_ = _1.RemoveTermTypes_.Clone();
-		NewTerm_ = ((_1.NewTerm_ != null) ? _1.NewTerm_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		CrystalInstId_ = p1.CrystalInstId_;
+		NewEvolveTimes_ = p1.NewEvolveTimes_;
+		RemoveTermTypes_ = p1.RemoveTermTypes_.Clone();
+		NewTerm_ = ((p1.NewTerm_ != null) ? p1.NewTerm_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class SBSectHuanShouCrystalEvolveAck : IMessage<SBSectHuanShouCrys
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SBSectHuanShouCrystalEvolveAck);
+		return Equals(p1 as SBSectHuanShouCrystalEvolveAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SBSectHuanShouCrystalEvolveAck _1)
+	public bool Equals(SBSectHuanShouCrystalEvolveAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (CrystalInstId != _1.CrystalInstId)
+		if (CrystalInstId != p1.CrystalInstId)
 		{
 			return false;
 		}
-		if (NewEvolveTimes != _1.NewEvolveTimes)
+		if (NewEvolveTimes != p1.NewEvolveTimes)
 		{
 			return false;
 		}
-		if (!RemoveTermTypes_.Equals(_1.RemoveTermTypes_))
+		if (!RemoveTermTypes_.Equals(p1.RemoveTermTypes_))
 		{
 			return false;
 		}
-		if (!object.Equals(NewTerm, _1.NewTerm))
+		if (!object.Equals(NewTerm, p1.NewTerm))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class SBSectHuanShouCrystalEvolveAck : IMessage<SBSectHuanShouCrys
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (CrystalInstId != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(CrystalInstId);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(CrystalInstId);
 		}
 		if (NewEvolveTimes != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(NewEvolveTimes);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(NewEvolveTimes);
 		}
-		RemoveTermTypes_.WriteTo(_1, _repeated_RemoveTermTypes_codec);
+		RemoveTermTypes_.WriteTo(p1, _repeated_RemoveTermTypes_codec);
 		if (NewTerm_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(NewTerm);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(NewTerm);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,66 +255,66 @@ public sealed class SBSectHuanShouCrystalEvolveAck : IMessage<SBSectHuanShouCrys
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SBSectHuanShouCrystalEvolveAck _1)
+	public void MergeFrom(SBSectHuanShouCrystalEvolveAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.CrystalInstId != 0L)
+		if (p1.CrystalInstId != 0L)
 		{
-			CrystalInstId = _1.CrystalInstId;
+			CrystalInstId = p1.CrystalInstId;
 		}
-		if (_1.NewEvolveTimes != 0)
+		if (p1.NewEvolveTimes != 0)
 		{
-			NewEvolveTimes = _1.NewEvolveTimes;
+			NewEvolveTimes = p1.NewEvolveTimes;
 		}
-		RemoveTermTypes_.Add(_1.RemoveTermTypes_);
-		if (_1.NewTerm_ != null)
+		RemoveTermTypes_.Add(p1.RemoveTermTypes_);
+		if (p1.NewTerm_ != null)
 		{
 			if (NewTerm_ == null)
 			{
 				NewTerm_ = new ProSBSectHuanShouCrystalTermInfo();
 			}
-			NewTerm.MergeFrom(_1.NewTerm);
+			NewTerm.MergeFrom(p1.NewTerm);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				CrystalInstId = _1.ReadInt64();
+				CrystalInstId = p1.ReadInt64();
 				break;
 			case 24u:
-				NewEvolveTimes = _1.ReadInt32();
+				NewEvolveTimes = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				RemoveTermTypes_.AddEntriesFrom(_1, _repeated_RemoveTermTypes_codec);
+				RemoveTermTypes_.AddEntriesFrom(p1, _repeated_RemoveTermTypes_codec);
 				break;
 			case 42u:
 				if (NewTerm_ == null)
 				{
 					NewTerm_ = new ProSBSectHuanShouCrystalTermInfo();
 				}
-				_1.ReadMessage(NewTerm_);
+				p1.ReadMessage(NewTerm_);
 				break;
 			}
 		}

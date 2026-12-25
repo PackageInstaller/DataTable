@@ -58,9 +58,9 @@ public class GuildBattleReportBattleItemController : ScrollItemBaseUIController
 			}
 			if (m_reportInfo.BattleType == GuildBattleReportBattleType.GuildAttack)
 			{
-				return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleReplayGuildName), m_reportInfo.DefenderGuildName);
+				return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleReplayGuildName), m_reportInfo.DefenderGuildName);
 			}
-			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleReplayPVEName);
+			return ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleReplayPVEName);
 		}
 	}
 
@@ -81,7 +81,7 @@ public class GuildBattleReportBattleItemController : ScrollItemBaseUIController
 			{
 				return string.Empty;
 			}
-			return ConfigDataUtils._0024MGb(configDataBattleSceneInfo.SceneNameStrKey);
+			return ConfigDataUtils._0024Shb(configDataBattleSceneInfo.SceneNameStrKey);
 		}
 	}
 
@@ -109,22 +109,22 @@ public class GuildBattleReportBattleItemController : ScrollItemBaseUIController
 		m_typeTxt = transform.Find("GameVategoryGroup/CategoryText").GetComponent<Text>();
 	}
 
-	public void UpdateView(GuildBattleReportInfo _1, Action<GuildBattleReportInfo> _1, Action<string> _1)
+	public void UpdateView(GuildBattleReportInfo p1, Action<GuildBattleReportInfo> p2, Action<string> p3)
 	{
-		m_eventOnPlayerItemClick = _1;
-		m_eventOnReplayBtnClick = _1;
-		m_reportInfo = _1;
-		string text = ((ItemIndex % 2 == 0) ? "WithWhiteBG" : "WithNoWhiteBG");
-		m_stateCtrl.SetToUIStateExtra(text, true, false);
-		m_replayCtrl.SetToUIStateExtra(IsValidReport ? "Normal" : "Grey", true, false);
+		m_eventOnPlayerItemClick = p3;
+		m_eventOnReplayBtnClick = p2;
+		m_reportInfo = p1;
+		string p4 = ((ItemIndex % 2 == 0) ? "WithWhiteBG" : "WithNoWhiteBG");
+		m_stateCtrl.SetToUIStateExtra(p4, p2: true, p3: false);
+		m_replayCtrl.SetToUIStateExtra(IsValidReport ? "Normal" : "Grey", p2: true, p3: false);
 		if (m_reportInfo != null)
 		{
-			UIUtility.SetPlayerHeadIcon(_1.AttackerInfo.HeadIcon, m_head, m_rarity, m_headFrame);
-			m_leveTxt.text = _1.AttackerInfo.Level.ToString();
+			UIUtility.SetPlayerHeadIcon(p1.AttackerInfo.HeadIcon, m_head, m_rarity, m_headFrame);
+			m_leveTxt.text = p1.AttackerInfo.Level.ToString();
 			m_playerNameTxt.text = PlayerName;
-			m_attackNameTxt.text = _1.AttackerInfo.Name;
+			m_attackNameTxt.text = p1.AttackerInfo.Name;
 			m_typeTxt.text = TypeName;
-			m_plusTxt.text = "+" + _1.AttackerInfo.Score;
+			m_plusTxt.text = "+" + p1.AttackerInfo.Score;
 		}
 	}
 

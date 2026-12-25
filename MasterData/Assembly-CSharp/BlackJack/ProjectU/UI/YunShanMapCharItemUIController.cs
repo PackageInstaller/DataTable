@@ -36,17 +36,17 @@ public class YunShanMapCharItemUIController : UIControllerBase
 
 	public YunShanActorInfo ActorInfo { get; private set; }
 
-	public void UpdateView(YunShanActorInfo _1, bool _1, bool _1)
+	public void UpdateView(YunShanActorInfo p1, bool p2, bool p3)
 	{
-		ActorInfo = _1;
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CharId);
+		ActorInfo = p1;
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.CharId);
 		m_nameText.text = configDataCharacterInfo.Name;
-		UIUtility.SetSmallHeadIconWithoutSkin(m_iconImage, null, _1.CharId);
-		m_guardMarkRoot1.SetActiveSafely(_1);
-		m_guardMarkRoot2.SetActiveSafely(_1);
-		m_guardMark1.SetActiveSafely(_1._0024wnb(0) > 0);
-		m_guardMark2.SetActiveSafely(_1._0024wnb(1) > 0);
-		bool flag = _1._0024wnb(0) <= 0 || _1._0024wnb(1) <= 0;
-		m_redPointObj.SetActiveSafely(_1 & _1 & flag);
+		UIUtility.SetSmallHeadIconWithoutSkin(m_iconImage, null, p1.CharId);
+		m_guardMarkRoot1.SetActiveSafely(p2);
+		m_guardMarkRoot2.SetActiveSafely(p2);
+		m_guardMark1.SetActiveSafely(p1._0024cob(0) > 0);
+		m_guardMark2.SetActiveSafely(p1._0024cob(1) > 0);
+		bool flag = p1._0024cob(0) <= 0 || p1._0024cob(1) <= 0;
+		m_redPointObj.SetActiveSafely(p2 & p3 & flag);
 	}
 }

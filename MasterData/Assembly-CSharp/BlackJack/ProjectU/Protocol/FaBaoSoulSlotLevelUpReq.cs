@@ -61,12 +61,12 @@ public sealed class FaBaoSoulSlotLevelUpReq : IMessage<FaBaoSoulSlotLevelUpReq>,
 	}
 
 	[DebuggerNonUserCode]
-	public FaBaoSoulSlotLevelUpReq(FaBaoSoulSlotLevelUpReq _1)
+	public FaBaoSoulSlotLevelUpReq(FaBaoSoulSlotLevelUpReq p1)
 		: this()
 	{
-		FaBaoId_ = _1.FaBaoId_;
-		SlotId_ = _1.SlotId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		FaBaoId_ = p1.FaBaoId_;
+		SlotId_ = p1.SlotId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class FaBaoSoulSlotLevelUpReq : IMessage<FaBaoSoulSlotLevelUpReq>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FaBaoSoulSlotLevelUpReq);
+		return Equals(p1 as FaBaoSoulSlotLevelUpReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FaBaoSoulSlotLevelUpReq _1)
+	public bool Equals(FaBaoSoulSlotLevelUpReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (FaBaoId != _1.FaBaoId)
+		if (FaBaoId != p1.FaBaoId)
 		{
 			return false;
 		}
-		if (SlotId != _1.SlotId)
+		if (SlotId != p1.SlotId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class FaBaoSoulSlotLevelUpReq : IMessage<FaBaoSoulSlotLevelUpReq>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (FaBaoId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(FaBaoId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(FaBaoId);
 		}
 		if (SlotId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SlotId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SlotId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class FaBaoSoulSlotLevelUpReq : IMessage<FaBaoSoulSlotLevelUpReq>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FaBaoSoulSlotLevelUpReq _1)
+	public void MergeFrom(FaBaoSoulSlotLevelUpReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.FaBaoId != 0)
+			if (p1.FaBaoId != 0)
 			{
-				FaBaoId = _1.FaBaoId;
+				FaBaoId = p1.FaBaoId;
 			}
-			if (_1.SlotId != 0)
+			if (p1.SlotId != 0)
 			{
-				SlotId = _1.SlotId;
+				SlotId = p1.SlotId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				FaBaoId = _1.ReadInt32();
+				FaBaoId = p1.ReadInt32();
 				break;
 			case 16u:
-				SlotId = _1.ReadInt32();
+				SlotId = p1.ReadInt32();
 				break;
 			}
 		}

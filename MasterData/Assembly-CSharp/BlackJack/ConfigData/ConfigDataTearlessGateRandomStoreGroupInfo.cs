@@ -88,14 +88,14 @@ public sealed class ConfigDataTearlessGateRandomStoreGroupInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateRandomStoreGroupInfo(ConfigDataTearlessGateRandomStoreGroupInfo _1)
+	public ConfigDataTearlessGateRandomStoreGroupInfo(ConfigDataTearlessGateRandomStoreGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MinNum_ = _1.MinNum_;
-		MaxNum_ = _1.MaxNum_;
-		StoreItems_ = _1.StoreItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MinNum_ = p1.MinNum_;
+		MaxNum_ = p1.MaxNum_;
+		StoreItems_ = p1.StoreItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataTearlessGateRandomStoreGroupInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateRandomStoreGroupInfo);
+		return Equals(p1 as ConfigDataTearlessGateRandomStoreGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateRandomStoreGroupInfo _1)
+	public bool Equals(ConfigDataTearlessGateRandomStoreGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MinNum != _1.MinNum)
+		if (MinNum != p1.MinNum)
 		{
 			return false;
 		}
-		if (MaxNum != _1.MaxNum)
+		if (MaxNum != p1.MaxNum)
 		{
 			return false;
 		}
-		if (!StoreItems_.Equals(_1.StoreItems_))
+		if (!StoreItems_.Equals(p1.StoreItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataTearlessGateRandomStoreGroupInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MinNum != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MinNum);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MinNum);
 		}
 		if (MaxNum != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MaxNum);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MaxNum);
 		}
-		StoreItems_.WriteTo(_1, _repeated_StoreItems_codec);
+		StoreItems_.WriteTo(p1, _repeated_StoreItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,28 +220,28 @@ public sealed class ConfigDataTearlessGateRandomStoreGroupInfo : IMessage<Config
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateRandomStoreGroupInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateRandomStoreGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.MinNum != 0)
+		if (p1.MinNum != 0)
 		{
-			MinNum = _1.MinNum;
+			MinNum = p1.MinNum;
 		}
-		if (_1.MaxNum != 0)
+		if (p1.MaxNum != 0)
 		{
-			MaxNum = _1.MaxNum;
+			MaxNum = p1.MaxNum;
 		}
 		if (StoreItems_ == CommonFields.DefaultRuleInfos)
 		{
 			StoreItems_ = CommonFields.TempRuleInfos;
-			StoreItems_.Add(_1.StoreItems_);
+			StoreItems_.Add(p1.StoreItems_);
 			if (StoreItems_.Count != 0)
 			{
 				CommonFields.TempRuleInfos = new RepeatedField<RuleInfo>();
@@ -253,36 +253,36 @@ public sealed class ConfigDataTearlessGateRandomStoreGroupInfo : IMessage<Config
 		}
 		else
 		{
-			StoreItems_.Add(_1.StoreItems_);
+			StoreItems_.Add(p1.StoreItems_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				MinNum = _1.ReadInt32();
+				MinNum = p1.ReadInt32();
 				break;
 			case 32u:
-				MaxNum = _1.ReadInt32();
+				MaxNum = p1.ReadInt32();
 				break;
 			case 42u:
 				if (StoreItems_ == CommonFields.DefaultRuleInfos)
 				{
 					StoreItems_ = CommonFields.TempRuleInfos;
-					StoreItems_.AddEntriesFrom(_1, _repeated_StoreItems_codec);
+					StoreItems_.AddEntriesFrom(p1, _repeated_StoreItems_codec);
 					if (StoreItems_.Count != 0)
 					{
 						CommonFields.TempRuleInfos = new RepeatedField<RuleInfo>();
@@ -294,7 +294,7 @@ public sealed class ConfigDataTearlessGateRandomStoreGroupInfo : IMessage<Config
 				}
 				else
 				{
-					StoreItems_.AddEntriesFrom(_1, _repeated_StoreItems_codec);
+					StoreItems_.AddEntriesFrom(p1, _repeated_StoreItems_codec);
 				}
 				break;
 			}

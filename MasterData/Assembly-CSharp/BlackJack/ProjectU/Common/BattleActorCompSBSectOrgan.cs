@@ -4,41 +4,41 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompSBSectOrgan : BattleActorCompBase, IBattleActorCompSBSectOrgan, IBattleActorComp, ICommonActorComp, IBattleActorSBSectOrgan
 {
-	private bool _0024Rk;
-
-	private int _0024sk;
+	private bool _0024sk;
 
 	private int _0024Sk;
 
-	public BattleActorCompSBSectOrgan(IBattleActorCompOwner _1)
-		: base(_1)
+	private int _0024tk;
+
+	public BattleActorCompSBSectOrgan(IBattleActorCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public void _0024zJC(int _1, int _1)
+	public void _0024WKC(int p1, int p2)
 	{
-		_0024Rk = true;
-		_0024sk = _1;
-		_0024Sk = _1;
+		_0024sk = true;
+		_0024Sk = p1;
+		_0024tk = p2;
 	}
 
-	public bool _0024ZJC()
-	{
-		return _0024Rk;
-	}
-
-	public int _0024akC()
+	public bool _0024xKC()
 	{
 		return _0024sk;
 	}
 
-	public int _0024AkC()
+	public int _0024XKC()
 	{
 		return _0024Sk;
 	}
 
-	public SBSectOrganType _0024bkC()
+	public int _0024yKC()
 	{
-		return ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(_0024akC())?.Type ?? SBSectOrganType.SBSectOrganType_None;
+		return _0024tk;
+	}
+
+	public SBSectOrganType _0024YKC()
+	{
+		return ConfigDataLoader.Instance.GetConfigDataSelfBuildSectOrganInfo(_0024XKC())?.Type ?? SBSectOrganType.SBSectOrganType_None;
 	}
 }

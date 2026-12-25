@@ -115,9 +115,9 @@ public class PeakArenaSeasonDataMainUIController : UIControllerBase
 			ToggleEx toggleEx = m_toggles.get_Item(num);
 			m_toggleGroup.RegisterToggle(toggleEx);
 			int toggleIdx = num;
-			toggleEx.onValueChanged.AddListener((bool flag) =>
+			toggleEx.onValueChanged.AddListener((bool p1) =>
 			{
-				OnToggleValueChanged(toggleIdx, flag);
+				OnToggleValueChanged(toggleIdx, p1);
 			});
 		}
 		m_toggleGroup.allowSwitchOff = false;
@@ -127,39 +127,39 @@ public class PeakArenaSeasonDataMainUIController : UIControllerBase
 		m_historyCtrl = m_historyGo.AddPrefabController<PeakArenaSeasonDataHistoryUIController>();
 	}
 
-	public void ShowUI(int _1, int _1 = 0)
+	public void ShowUI(int p1, int p2 = 0)
 	{
 		m_mainState.SetToUIStateExtra("Show");
 		m_shareBtn.SetActiveSafely(!m_toggles.get_Item(1).isOn);
 		m_achieveBtn.SetActiveSafely(m_toggles.get_Item(1).isOn);
-		m_currentShowingSeasonId = GameStaticVar.gamePlayer._0024OZD();
-		PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo = GameStaticVar.gamePlayer._0024hXD(m_currentShowingSeasonId);
-		UserSummary userSummary = GameStaticVar.gamePlayer._0024gyD();
-		UIUtility.SetPlayerHead(userSummary, m_playerHeader, null, m_headerFrameDummy.transform, _1: false);
+		m_currentShowingSeasonId = GameStaticVar.gamePlayer._0024QAe();
+		PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo = GameStaticVar.gamePlayer._0024jYD(m_currentShowingSeasonId);
+		UserSummary userSummary = GameStaticVar.gamePlayer._0024izD();
+		UIUtility.SetPlayerHead(userSummary, m_playerHeader, null, m_headerFrameDummy.transform, p5: false);
 		m_playerLevel.SetTextSafely(userSummary.Level);
 		UIUtility.SetPlayerNameplate(m_mingPaiDummy.transform, userSummary.EquipTitleId);
 		m_playerName.SetTextSafely(userSummary.Name);
-		PeakArenaUtils.AttachGradeIcon(GameStaticVar.gamePlayer._0024AFD().Grade, m_gradeIconDummy.transform, _1: true);
+		PeakArenaUtils.AttachGradeIcon(GameStaticVar.gamePlayer._0024CGD().Grade, m_gradeIconDummy.transform, p3: true);
 		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(peakArenaPlayerSeasonInfo?.Grade ?? 0);
 		m_grade.SetTextSafely(configDataPeakArenaDanInfo?.Name ?? "— —");
 		m_score.SetTextSafely(peakArenaPlayerSeasonInfo?.Score.ToString() ?? StringTableId.StringTableId_None.GetString());
 		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(m_currentShowingSeasonId);
-		string text = string.Format(StringTableId.StringTableId_PeakArenaSeasonNumber.GetString(), UIUtility.GetChineseNumbers(configDataPeakArenaSeasonInfo.PlayOffSeasonNum));
-		m_seasonName.SetTextSafely(text);
-		UpdateRank(_1);
+		string p3 = string.Format(StringTableId.StringTableId_PeakArenaSeasonNumber.GetString(), UIUtility.GetChineseNumbers(configDataPeakArenaSeasonInfo.PlayOffSeasonNum));
+		m_seasonName.SetTextSafely(p3);
+		UpdateRank(p1);
 		m_toggleGroup.SetAllTogglesOff();
-		if (_1 >= 0 && _1 < m_toggles.Count)
+		if (p2 >= 0 && p2 < m_toggles.Count)
 		{
-			m_toggles.get_Item(_1).isOn = true;
+			m_toggles.get_Item(p2).isOn = true;
 		}
-		bool flag = GameStaticVar.gamePlayer._0024GXD().Any((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.SeasonId != m_currentShowingSeasonId);
-		m_toggles.get_Item(m_toggles.Count - 1).SetActiveSafely(flag);
-		m_heroToggleRedComp._0024Fpb();
+		bool p4 = GameStaticVar.gamePlayer._0024IYD().Any((PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo2) => peakArenaPlayerSeasonInfo2.SeasonId != m_currentShowingSeasonId);
+		m_toggles.get_Item(m_toggles.Count - 1).SetActiveSafely(p4);
+		m_heroToggleRedComp._0024nPb();
 	}
 
-	public void UpdateRank(int _1)
+	public void UpdateRank(int p1)
 	{
-		m_rankState.SetToUIStateExtra(_1 switch
+		m_rankState.SetToUIStateExtra(p1 switch
 		{
 			2 => "three", 
 			1 => "two", 
@@ -167,50 +167,50 @@ public class PeakArenaSeasonDataMainUIController : UIControllerBase
 			-1 => "selfnothing", 
 			_ => "Num", 
 		});
-		m_rankNumber.SetTextSafely(_1 + 1);
+		m_rankNumber.SetTextSafely(p1 + 1);
 	}
 
-	public void CloseUI(Action _1)
+	public void CloseUI(Action p1)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}
 
 	public void OnShareCaptureStart()
 	{
-		m_shareBtn.SetActiveSafely(_1: false);
-		m_toggleGroup.SetActiveSafely(_1: false);
+		m_shareBtn.SetActiveSafely(p2: false);
+		m_toggleGroup.SetActiveSafely(p2: false);
 	}
 
 	public void OnShareCaptureEnd()
 	{
-		m_shareBtn.SetActiveSafely(_1: true);
-		m_toggleGroup.SetActiveSafely(_1: true);
+		m_shareBtn.SetActiveSafely(p2: true);
+		m_toggleGroup.SetActiveSafely(p2: true);
 	}
 
-	private void OnToggleValueChanged(int _1, bool _1)
+	private void OnToggleValueChanged(int p1, bool p2)
 	{
-		if (!_1)
+		if (!p2)
 		{
 			if (!m_toggleGroup.AnyTogglesOn())
 			{
-				m_toggles.get_Item(_1).isOn = true;
+				m_toggles.get_Item(p1).isOn = true;
 			}
 			return;
 		}
 		for (int i = 0; i < m_toggles.Count; i++)
 		{
-			if (i != _1 && m_toggles.get_Item(i).isOn)
+			if (i != p1 && m_toggles.get_Item(i).isOn)
 			{
 				m_toggles.get_Item(i).isOn = false;
 			}
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case 0:
 			m_overviewCtrl.ShowUI(m_currentShowingSeasonId);

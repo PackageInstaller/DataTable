@@ -37,15 +37,15 @@ public class FengShenEventUIController : UIControllerBase
 	{
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1, List<int> _1)
+	public void UpdatePanel(int p1, List<int> p2)
 	{
 		m_eventItemPool.Deactive();
-		bool _2 = false;
-		m_eventItemPool.Allocate(out _2).UpdateEffectGroupItem(_1);
+		bool p3 = false;
+		m_eventItemPool.Allocate(out p3).UpdateEffectGroupItem(p1);
 	}
 }

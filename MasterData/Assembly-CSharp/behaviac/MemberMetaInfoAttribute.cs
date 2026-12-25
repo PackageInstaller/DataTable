@@ -13,45 +13,45 @@ public class MemberMetaInfoAttribute : TypeMetaInfoAttribute
 
 	public float Range => _0024fb;
 
-	public MemberMetaInfoAttribute(string _1, string _1, bool _1)
-		: this(_1, _1)
+	public MemberMetaInfoAttribute(string p1, string p2, bool p3)
+		: this(p1, p2)
 	{
-		_0024Eb = _1;
+		_0024Eb = p3;
 	}
 
-	public MemberMetaInfoAttribute(string _1, string _1)
-		: this(_1, _1, 1f)
+	public MemberMetaInfoAttribute(string p1, string p2)
+		: this(p1, p2, 1f)
 	{
 	}
 
-	public MemberMetaInfoAttribute(string _1, string _1, float _1)
-		: base(_1, _1)
+	public MemberMetaInfoAttribute(string p1, string p2, float p3)
+		: base(p1, p2)
 	{
-		_0024fb = _1;
+		_0024fb = p3;
 	}
 
 	public MemberMetaInfoAttribute()
 	{
 	}
 
-	public MemberMetaInfoAttribute(bool _1)
+	public MemberMetaInfoAttribute(bool p1)
 		: this()
 	{
-		_0024Eb = _1;
+		_0024Eb = p1;
 	}
 
-	private static string _0024Rb(object _1)
+	private static string _0024Rb(object p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
-		Type type = _1.GetType();
+		Type type = p1.GetType();
 		if (!type.IsEnum)
 		{
 			return string.Empty;
 		}
-		string name = Enum.GetName(type, _1);
+		string name = Enum.GetName(type, p1);
 		if (string.IsNullOrEmpty(name))
 		{
 			return string.Empty;
@@ -59,14 +59,14 @@ public class MemberMetaInfoAttribute : TypeMetaInfoAttribute
 		return name;
 	}
 
-	public static string _0024sb(object _1)
+	public static string _0024sb(object p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
-		string result = _0024Rb(_1);
-		Attribute[] array = (Attribute[])_1.GetType().GetField(_1.ToString()).GetCustomAttributes(typeof(MemberMetaInfoAttribute), inherit: false);
+		string result = _0024Rb(p1);
+		Attribute[] array = (Attribute[])p1.GetType().GetField(p1.ToString()).GetCustomAttributes(typeof(MemberMetaInfoAttribute), inherit: false);
 		if (array.Length != 0)
 		{
 			result = ((MemberMetaInfoAttribute)array[0]).DisplayName;
@@ -74,14 +74,14 @@ public class MemberMetaInfoAttribute : TypeMetaInfoAttribute
 		return result;
 	}
 
-	public static string _0024Sb(object _1)
+	public static string _0024Sb(object p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
-		string result = _0024Rb(_1);
-		Attribute[] array = (Attribute[])_1.GetType().GetField(_1.ToString()).GetCustomAttributes(typeof(MemberMetaInfoAttribute), inherit: false);
+		string result = _0024Rb(p1);
+		Attribute[] array = (Attribute[])p1.GetType().GetField(p1.ToString()).GetCustomAttributes(typeof(MemberMetaInfoAttribute), inherit: false);
 		if (array.Length != 0)
 		{
 			result = ((MemberMetaInfoAttribute)array[0]).Description;

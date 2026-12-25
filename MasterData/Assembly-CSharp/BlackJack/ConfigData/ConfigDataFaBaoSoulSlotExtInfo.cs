@@ -52,7 +52,7 @@ public sealed class ConfigDataFaBaoSoulSlotExtInfo : IMessage<ConfigDataFaBaoSou
 
 	public const int LinbaoTypeFieldNumber = 9;
 
-	private static readonly FieldCodec<FaBaoLinbaoType> _repeated_LinbaoType_codec = FieldCodec.ForEnum(74u, (FaBaoLinbaoType result) => (int)result, (int result) => (FaBaoLinbaoType)result);
+	private static readonly FieldCodec<FaBaoLinbaoType> _repeated_LinbaoType_codec = FieldCodec.ForEnum(74u, (FaBaoLinbaoType p1) => (int)p1, (int p1) => (FaBaoLinbaoType)p1);
 
 	private RepeatedField<FaBaoLinbaoType> LinbaoType_ = CommonFields.DefaultFaBaoLinbaoTypes;
 
@@ -150,7 +150,7 @@ public sealed class ConfigDataFaBaoSoulSlotExtInfo : IMessage<ConfigDataFaBaoSou
 		}
 	}
 
-	public string SlotDesc => ConfigDataUtils._0024MGb(SlotDescStrKey);
+	public string SlotDesc => ConfigDataUtils._0024Shb(SlotDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string PreCondInfoStrKey
@@ -165,7 +165,7 @@ public sealed class ConfigDataFaBaoSoulSlotExtInfo : IMessage<ConfigDataFaBaoSou
 		}
 	}
 
-	public string PreCondInfoTipStr => ConfigDataUtils._0024MGb(PreCondInfoStrKey);
+	public string PreCondInfoTipStr => ConfigDataUtils._0024Shb(PreCondInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFaBaoSoulSlotExtInfo()
@@ -173,20 +173,20 @@ public sealed class ConfigDataFaBaoSoulSlotExtInfo : IMessage<ConfigDataFaBaoSou
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFaBaoSoulSlotExtInfo(ConfigDataFaBaoSoulSlotExtInfo _1)
+	public ConfigDataFaBaoSoulSlotExtInfo(ConfigDataFaBaoSoulSlotExtInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SlotType_ = _1.SlotType_;
-		PreCondInfoList_ = _1.PreCondInfoList_.Clone();
-		UnlockSkillPoint_ = _1.UnlockSkillPoint_;
-		UnlockNeedItems_ = _1.UnlockNeedItems_.Clone();
-		PointPropertiesList_ = _1.PointPropertiesList_.Clone();
-		PointAssistId_ = _1.PointAssistId_;
-		LinbaoType_ = _1.LinbaoType_.Clone();
-		SlotDescStrKey_ = _1.SlotDescStrKey_;
-		PreCondInfoStrKey_ = _1.PreCondInfoStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SlotType_ = p1.SlotType_;
+		PreCondInfoList_ = p1.PreCondInfoList_.Clone();
+		UnlockSkillPoint_ = p1.UnlockSkillPoint_;
+		UnlockNeedItems_ = p1.UnlockNeedItems_.Clone();
+		PointPropertiesList_ = p1.PointPropertiesList_.Clone();
+		PointAssistId_ = p1.PointAssistId_;
+		LinbaoType_ = p1.LinbaoType_.Clone();
+		SlotDescStrKey_ = p1.SlotDescStrKey_;
+		PreCondInfoStrKey_ = p1.PreCondInfoStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -196,63 +196,63 @@ public sealed class ConfigDataFaBaoSoulSlotExtInfo : IMessage<ConfigDataFaBaoSou
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFaBaoSoulSlotExtInfo);
+		return Equals(p1 as ConfigDataFaBaoSoulSlotExtInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFaBaoSoulSlotExtInfo _1)
+	public bool Equals(ConfigDataFaBaoSoulSlotExtInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SlotType != _1.SlotType)
+		if (SlotType != p1.SlotType)
 		{
 			return false;
 		}
-		if (!PreCondInfoList_.Equals(_1.PreCondInfoList_))
+		if (!PreCondInfoList_.Equals(p1.PreCondInfoList_))
 		{
 			return false;
 		}
-		if (UnlockSkillPoint != _1.UnlockSkillPoint)
+		if (UnlockSkillPoint != p1.UnlockSkillPoint)
 		{
 			return false;
 		}
-		if (!UnlockNeedItems_.Equals(_1.UnlockNeedItems_))
+		if (!UnlockNeedItems_.Equals(p1.UnlockNeedItems_))
 		{
 			return false;
 		}
-		if (!PointPropertiesList_.Equals(_1.PointPropertiesList_))
+		if (!PointPropertiesList_.Equals(p1.PointPropertiesList_))
 		{
 			return false;
 		}
-		if (PointAssistId != _1.PointAssistId)
+		if (PointAssistId != p1.PointAssistId)
 		{
 			return false;
 		}
-		if (!LinbaoType_.Equals(_1.LinbaoType_))
+		if (!LinbaoType_.Equals(p1.LinbaoType_))
 		{
 			return false;
 		}
-		if (SlotDescStrKey != _1.SlotDescStrKey)
+		if (SlotDescStrKey != p1.SlotDescStrKey)
 		{
 			return false;
 		}
-		if (PreCondInfoStrKey != _1.PreCondInfoStrKey)
+		if (PreCondInfoStrKey != p1.PreCondInfoStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -301,45 +301,45 @@ public sealed class ConfigDataFaBaoSoulSlotExtInfo : IMessage<ConfigDataFaBaoSou
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SlotType != FaBaoSoulType.FaBaoSoulType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)SlotType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)SlotType);
 		}
-		PreCondInfoList_.WriteTo(_1, _repeated_PreCondInfoList_codec);
+		PreCondInfoList_.WriteTo(p1, _repeated_PreCondInfoList_codec);
 		if (UnlockSkillPoint != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(UnlockSkillPoint);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(UnlockSkillPoint);
 		}
-		UnlockNeedItems_.WriteTo(_1, _repeated_UnlockNeedItems_codec);
-		PointPropertiesList_.WriteTo(_1, _repeated_PointPropertiesList_codec);
+		UnlockNeedItems_.WriteTo(p1, _repeated_UnlockNeedItems_codec);
+		PointPropertiesList_.WriteTo(p1, _repeated_PointPropertiesList_codec);
 		if (PointAssistId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(PointAssistId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(PointAssistId);
 		}
-		LinbaoType_.WriteTo(_1, _repeated_LinbaoType_codec);
+		LinbaoType_.WriteTo(p1, _repeated_LinbaoType_codec);
 		if (SlotDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(SlotDescStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(SlotDescStrKey);
 		}
 		if (PreCondInfoStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(PreCondInfoStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(PreCondInfoStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -383,24 +383,24 @@ public sealed class ConfigDataFaBaoSoulSlotExtInfo : IMessage<ConfigDataFaBaoSou
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFaBaoSoulSlotExtInfo _1)
+	public void MergeFrom(ConfigDataFaBaoSoulSlotExtInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SlotType != FaBaoSoulType.FaBaoSoulType_Unknow)
+		if (p1.SlotType != FaBaoSoulType.FaBaoSoulType_Unknow)
 		{
-			SlotType = _1.SlotType;
+			SlotType = p1.SlotType;
 		}
 		if (PreCondInfoList_ == CommonFields.DefaultFaBaoCondInfos)
 		{
 			PreCondInfoList_ = CommonFields.TempFaBaoCondInfos;
-			PreCondInfoList_.Add(_1.PreCondInfoList_);
+			PreCondInfoList_.Add(p1.PreCondInfoList_);
 			if (PreCondInfoList_.Count != 0)
 			{
 				CommonFields.TempFaBaoCondInfos = new RepeatedField<FaBaoCondInfo>();
@@ -412,16 +412,16 @@ public sealed class ConfigDataFaBaoSoulSlotExtInfo : IMessage<ConfigDataFaBaoSou
 		}
 		else
 		{
-			PreCondInfoList_.Add(_1.PreCondInfoList_);
+			PreCondInfoList_.Add(p1.PreCondInfoList_);
 		}
-		if (_1.UnlockSkillPoint != 0)
+		if (p1.UnlockSkillPoint != 0)
 		{
-			UnlockSkillPoint = _1.UnlockSkillPoint;
+			UnlockSkillPoint = p1.UnlockSkillPoint;
 		}
 		if (UnlockNeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			UnlockNeedItems_ = CommonFields.TempItemInfos;
-			UnlockNeedItems_.Add(_1.UnlockNeedItems_);
+			UnlockNeedItems_.Add(p1.UnlockNeedItems_);
 			if (UnlockNeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -433,12 +433,12 @@ public sealed class ConfigDataFaBaoSoulSlotExtInfo : IMessage<ConfigDataFaBaoSou
 		}
 		else
 		{
-			UnlockNeedItems_.Add(_1.UnlockNeedItems_);
+			UnlockNeedItems_.Add(p1.UnlockNeedItems_);
 		}
 		if (PointPropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			PointPropertiesList_ = CommonFields.TempCommonPropertyInfos;
-			PointPropertiesList_.Add(_1.PointPropertiesList_);
+			PointPropertiesList_.Add(p1.PointPropertiesList_);
 			if (PointPropertiesList_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -450,16 +450,16 @@ public sealed class ConfigDataFaBaoSoulSlotExtInfo : IMessage<ConfigDataFaBaoSou
 		}
 		else
 		{
-			PointPropertiesList_.Add(_1.PointPropertiesList_);
+			PointPropertiesList_.Add(p1.PointPropertiesList_);
 		}
-		if (_1.PointAssistId != 0)
+		if (p1.PointAssistId != 0)
 		{
-			PointAssistId = _1.PointAssistId;
+			PointAssistId = p1.PointAssistId;
 		}
 		if (LinbaoType_ == CommonFields.DefaultFaBaoLinbaoTypes)
 		{
 			LinbaoType_ = CommonFields.TempFaBaoLinbaoTypes;
-			LinbaoType_.Add(_1.LinbaoType_);
+			LinbaoType_.Add(p1.LinbaoType_);
 			if (LinbaoType_.Count != 0)
 			{
 				CommonFields.TempFaBaoLinbaoTypes = new RepeatedField<FaBaoLinbaoType>();
@@ -471,41 +471,41 @@ public sealed class ConfigDataFaBaoSoulSlotExtInfo : IMessage<ConfigDataFaBaoSou
 		}
 		else
 		{
-			LinbaoType_.Add(_1.LinbaoType_);
+			LinbaoType_.Add(p1.LinbaoType_);
 		}
-		if (_1.SlotDescStrKey.Length != 0)
+		if (p1.SlotDescStrKey.Length != 0)
 		{
-			SlotDescStrKey = _1.SlotDescStrKey;
+			SlotDescStrKey = p1.SlotDescStrKey;
 		}
-		if (_1.PreCondInfoStrKey.Length != 0)
+		if (p1.PreCondInfoStrKey.Length != 0)
 		{
-			PreCondInfoStrKey = _1.PreCondInfoStrKey;
+			PreCondInfoStrKey = p1.PreCondInfoStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SlotType_ = (FaBaoSoulType)_1.ReadEnum();
+				SlotType_ = (FaBaoSoulType)p1.ReadEnum();
 				break;
 			case 34u:
 				if (PreCondInfoList_ == CommonFields.DefaultFaBaoCondInfos)
 				{
 					PreCondInfoList_ = CommonFields.TempFaBaoCondInfos;
-					PreCondInfoList_.AddEntriesFrom(_1, _repeated_PreCondInfoList_codec);
+					PreCondInfoList_.AddEntriesFrom(p1, _repeated_PreCondInfoList_codec);
 					if (PreCondInfoList_.Count != 0)
 					{
 						CommonFields.TempFaBaoCondInfos = new RepeatedField<FaBaoCondInfo>();
@@ -517,17 +517,17 @@ public sealed class ConfigDataFaBaoSoulSlotExtInfo : IMessage<ConfigDataFaBaoSou
 				}
 				else
 				{
-					PreCondInfoList_.AddEntriesFrom(_1, _repeated_PreCondInfoList_codec);
+					PreCondInfoList_.AddEntriesFrom(p1, _repeated_PreCondInfoList_codec);
 				}
 				break;
 			case 40u:
-				UnlockSkillPoint = _1.ReadInt32();
+				UnlockSkillPoint = p1.ReadInt32();
 				break;
 			case 50u:
 				if (UnlockNeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					UnlockNeedItems_ = CommonFields.TempItemInfos;
-					UnlockNeedItems_.AddEntriesFrom(_1, _repeated_UnlockNeedItems_codec);
+					UnlockNeedItems_.AddEntriesFrom(p1, _repeated_UnlockNeedItems_codec);
 					if (UnlockNeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -539,14 +539,14 @@ public sealed class ConfigDataFaBaoSoulSlotExtInfo : IMessage<ConfigDataFaBaoSou
 				}
 				else
 				{
-					UnlockNeedItems_.AddEntriesFrom(_1, _repeated_UnlockNeedItems_codec);
+					UnlockNeedItems_.AddEntriesFrom(p1, _repeated_UnlockNeedItems_codec);
 				}
 				break;
 			case 58u:
 				if (PointPropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					PointPropertiesList_ = CommonFields.TempCommonPropertyInfos;
-					PointPropertiesList_.AddEntriesFrom(_1, _repeated_PointPropertiesList_codec);
+					PointPropertiesList_.AddEntriesFrom(p1, _repeated_PointPropertiesList_codec);
 					if (PointPropertiesList_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -558,18 +558,18 @@ public sealed class ConfigDataFaBaoSoulSlotExtInfo : IMessage<ConfigDataFaBaoSou
 				}
 				else
 				{
-					PointPropertiesList_.AddEntriesFrom(_1, _repeated_PointPropertiesList_codec);
+					PointPropertiesList_.AddEntriesFrom(p1, _repeated_PointPropertiesList_codec);
 				}
 				break;
 			case 64u:
-				PointAssistId = _1.ReadInt32();
+				PointAssistId = p1.ReadInt32();
 				break;
 			case 72u:
 			case 74u:
 				if (LinbaoType_ == CommonFields.DefaultFaBaoLinbaoTypes)
 				{
 					LinbaoType_ = CommonFields.TempFaBaoLinbaoTypes;
-					LinbaoType_.AddEntriesFrom(_1, _repeated_LinbaoType_codec);
+					LinbaoType_.AddEntriesFrom(p1, _repeated_LinbaoType_codec);
 					if (LinbaoType_.Count != 0)
 					{
 						CommonFields.TempFaBaoLinbaoTypes = new RepeatedField<FaBaoLinbaoType>();
@@ -581,14 +581,14 @@ public sealed class ConfigDataFaBaoSoulSlotExtInfo : IMessage<ConfigDataFaBaoSou
 				}
 				else
 				{
-					LinbaoType_.AddEntriesFrom(_1, _repeated_LinbaoType_codec);
+					LinbaoType_.AddEntriesFrom(p1, _repeated_LinbaoType_codec);
 				}
 				break;
 			case 82u:
-				SlotDescStrKey = string.Intern(_1.ReadString());
+				SlotDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				PreCondInfoStrKey = string.Intern(_1.ReadString());
+				PreCondInfoStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

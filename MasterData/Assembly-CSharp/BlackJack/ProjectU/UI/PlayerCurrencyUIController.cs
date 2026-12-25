@@ -52,9 +52,9 @@ public sealed class PlayerCurrencyUIController : UIControllerBase
 		AddCurrecyClickComponents();
 	}
 
-	public void InitCurrencyInfo(params ShowCurrencyType[] _1)
+	public void InitCurrencyInfo(params ShowCurrencyType[] p1)
 	{
-		foreach (ShowCurrencyType showCurrencyType in _1)
+		foreach (ShowCurrencyType showCurrencyType in p1)
 		{
 			if (!m_currencyDic.ContainsKey(showCurrencyType))
 			{
@@ -83,17 +83,17 @@ public sealed class PlayerCurrencyUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateCurrencyIconByShowType(ShowCurrencyType _1, CurrencyShowInfo _1)
+	private void UpdateCurrencyIconByShowType(ShowCurrencyType p1, CurrencyShowInfo p2)
 	{
-		if (_1 != null && !(_1.m_iconImage == null) && _1 == ShowCurrencyType.LotterySpecialItem && LotterySpecialItemId > 0)
+		if (p2 != null && !(p2.m_iconImage == null) && p1 == ShowCurrencyType.LotterySpecialItem && LotterySpecialItemId > 0)
 		{
-			UIUtility.SetItemIcon(_1.m_iconImage, LotterySpecialItemId, ItemType.ItemType_Item);
+			UIUtility.SetItemIcon(p2.m_iconImage, LotterySpecialItemId, ItemType.ItemType_Item);
 		}
 	}
 
-	private void OpenGetPathUITask(int _1)
+	private void OpenGetPathUITask(int p1)
 	{
-		ItemGetApproachUITask.StartFromCurrency(ConfigDataLoader.Instance.GetConfigDataItemInfo(_1).ItemType, _1, (m_belongTask != null) ? m_belongTask.CurrentIntent : null);
+		ItemGetApproachUITask.StartFromCurrency(ConfigDataLoader.Instance.GetConfigDataItemInfo(p1).ItemType, p1, (m_belongTask != null) ? m_belongTask.CurrentIntent : null);
 	}
 
 	private void AddCurrecyClickComponents()
@@ -153,16 +153,16 @@ public sealed class PlayerCurrencyUIController : UIControllerBase
 		}
 	}
 
-	private CurrencyShowInfo CreateCurrencyByType(ShowCurrencyType _1)
+	private CurrencyShowInfo CreateCurrencyByType(ShowCurrencyType p1)
 	{
 		CurrencyShowInfo currencyShowInfo = new CurrencyShowInfo();
-		switch (_1)
+		switch (p1)
 		{
 		case ShowCurrencyType.Gold:
-			currencyShowInfo.m_valueText = UIUtility.FindChildComponent<Text>(gameObject, "Gold/Text", _1: false);
-			currencyShowInfo.m_addButton = UIUtility.FindChildComponent<Button>(gameObject, "Gold/AddButton", _1: false);
-			currencyShowInfo.m_iconImage = UIUtility.FindChildComponent<Image>(gameObject, "Gold/CoinIcon", _1: false);
-			currencyShowInfo.m_valueText.text = m_playerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Gold).ToString();
+			currencyShowInfo.m_valueText = UIUtility.FindChildComponent<Text>(gameObject, "Gold/Text", p3: false);
+			currencyShowInfo.m_addButton = UIUtility.FindChildComponent<Button>(gameObject, "Gold/AddButton", p3: false);
+			currencyShowInfo.m_iconImage = UIUtility.FindChildComponent<Image>(gameObject, "Gold/CoinIcon", p3: false);
+			currencyShowInfo.m_valueText.text = m_playerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_Gold).ToString();
 			if (currencyShowInfo.m_addButton != null)
 			{
 				currencyShowInfo.m_addButton.onClick.AddListener(OnAddGoldButtonClick);
@@ -177,18 +177,18 @@ public sealed class PlayerCurrencyUIController : UIControllerBase
 			break;
 		case ShowCurrencyType.Energy:
 		{
-			currencyShowInfo.m_valueText = UIUtility.FindChildComponent<Text>(gameObject, "Energy/Text", _1: false);
-			currencyShowInfo.m_addButton = UIUtility.FindChildComponent<Button>(gameObject, "Energy/AddButton", _1: false);
-			currencyShowInfo.m_iconImage = UIUtility.FindChildComponent<Image>(gameObject, "Energy/CoinIcon", _1: false);
-			ButtonEx buttonEx = UIUtility.FindChildComponent<ButtonEx>(gameObject, "Energy/ClickAreaButton", _1: false);
+			currencyShowInfo.m_valueText = UIUtility.FindChildComponent<Text>(gameObject, "Energy/Text", p3: false);
+			currencyShowInfo.m_addButton = UIUtility.FindChildComponent<Button>(gameObject, "Energy/AddButton", p3: false);
+			currencyShowInfo.m_iconImage = UIUtility.FindChildComponent<Image>(gameObject, "Energy/CoinIcon", p3: false);
+			ButtonEx buttonEx = UIUtility.FindChildComponent<ButtonEx>(gameObject, "Energy/ClickAreaButton", p3: false);
 			if (null != buttonEx)
 			{
 				buttonEx.OnClick.AddListener(OnEnergyTipButtonClick);
 			}
 			if ((bool)currencyShowInfo.m_valueText)
 			{
-				int num = m_playerContext.GamePlayer._0024YiD();
-				int num2 = m_playerContext.GamePlayer._0024aID();
+				int num = m_playerContext.GamePlayer._0024AJD();
+				int num2 = m_playerContext.GamePlayer._0024cJD();
 				currencyShowInfo.m_valueText.text = num + "/" + num2;
 			}
 			if (currencyShowInfo.m_addButton != null)
@@ -198,12 +198,12 @@ public sealed class PlayerCurrencyUIController : UIControllerBase
 			break;
 		}
 		case ShowCurrencyType.Lottery:
-			currencyShowInfo.m_valueText = UIUtility.FindChildComponent<Text>(gameObject, "Ticket/Text", _1: false);
-			currencyShowInfo.m_addButton = UIUtility.FindChildComponent<Button>(gameObject, "Ticket/AddButton", _1: false);
-			currencyShowInfo.m_iconImage = UIUtility.FindChildComponent<Image>(gameObject, "Ticket/CoinIcon", _1: false);
+			currencyShowInfo.m_valueText = UIUtility.FindChildComponent<Text>(gameObject, "Ticket/Text", p3: false);
+			currencyShowInfo.m_addButton = UIUtility.FindChildComponent<Button>(gameObject, "Ticket/AddButton", p3: false);
+			currencyShowInfo.m_iconImage = UIUtility.FindChildComponent<Image>(gameObject, "Ticket/CoinIcon", p3: false);
 			if ((bool)currencyShowInfo.m_valueText)
 			{
-				currencyShowInfo.m_valueText.text = m_playerContext.GamePlayer._0024Qtd(400000001, ItemType.ItemType_Item).ToString();
+				currencyShowInfo.m_valueText.text = m_playerContext.GamePlayer._0024Sud(400000001, ItemType.ItemType_Item).ToString();
 			}
 			if (currencyShowInfo.m_addButton != null)
 			{
@@ -211,12 +211,12 @@ public sealed class PlayerCurrencyUIController : UIControllerBase
 			}
 			break;
 		case ShowCurrencyType.LotterySpecialItem:
-			currencyShowInfo.m_valueText = UIUtility.FindChildComponent<Text>(gameObject, "SpecialTicket/Text", _1: false);
-			currencyShowInfo.m_addButton = UIUtility.FindChildComponent<Button>(gameObject, "SpecialTicket/AddButton", _1: false);
-			currencyShowInfo.m_iconImage = UIUtility.FindChildComponent<Image>(gameObject, "SpecialTicket/CoinIcon", _1: false);
+			currencyShowInfo.m_valueText = UIUtility.FindChildComponent<Text>(gameObject, "SpecialTicket/Text", p3: false);
+			currencyShowInfo.m_addButton = UIUtility.FindChildComponent<Button>(gameObject, "SpecialTicket/AddButton", p3: false);
+			currencyShowInfo.m_iconImage = UIUtility.FindChildComponent<Image>(gameObject, "SpecialTicket/CoinIcon", p3: false);
 			if ((bool)currencyShowInfo.m_valueText)
 			{
-				currencyShowInfo.m_valueText.text = m_playerContext.GamePlayer._0024Qtd(LotterySpecialItemId, ItemType.ItemType_Item).ToString();
+				currencyShowInfo.m_valueText.text = m_playerContext.GamePlayer._0024Sud(LotterySpecialItemId, ItemType.ItemType_Item).ToString();
 			}
 			if (currencyShowInfo.m_addButton != null)
 			{
@@ -243,38 +243,38 @@ public sealed class PlayerCurrencyUIController : UIControllerBase
 			InitCurrencyInfo(currencyShowInfo, ShowCurrencyType.Essence, CurrencyType.CurrencyType_Essence, "Essence");
 			break;
 		case ShowCurrencyType.SkinTicket:
-			InitCurrencyInfo(currencyShowInfo, _1, CurrencyType.CurrencyType_SkinTicket, "SkinTicket");
+			InitCurrencyInfo(currencyShowInfo, p1, CurrencyType.CurrencyType_SkinTicket, "SkinTicket");
 			break;
 		case ShowCurrencyType.PVPSkinTicket:
-			InitCurrencyInfo(currencyShowInfo, _1, CurrencyType.CurrencyType_PVPSkinTicket, "PVPSkinTicket");
+			InitCurrencyInfo(currencyShowInfo, p1, CurrencyType.CurrencyType_PVPSkinTicket, "PVPSkinTicket");
 			break;
 		case ShowCurrencyType.QiNianSkinTicket:
-			InitCurrencyInfo(currencyShowInfo, _1, CurrencyType.CurrencyType_QiNianSkinTicket, "QiNianSkinTicket");
+			InitCurrencyInfo(currencyShowInfo, p1, CurrencyType.CurrencyType_QiNianSkinTicket, "QiNianSkinTicket");
 			break;
 		case ShowCurrencyType.Home:
-			InitCurrencyInfo(currencyShowInfo, _1, CurrencyType.CurrencyType_HomeCoin, "Home", _1: true);
+			InitCurrencyInfo(currencyShowInfo, p1, CurrencyType.CurrencyType_HomeCoin, "Home", p5: true);
 			break;
 		case ShowCurrencyType.Travel:
-			InitCurrencyInfo(currencyShowInfo, _1, CurrencyType.CurrencyType_JourneyCoin, "Travel");
+			InitCurrencyInfo(currencyShowInfo, p1, CurrencyType.CurrencyType_JourneyCoin, "Travel");
 			break;
 		case ShowCurrencyType.CatDice:
-			currencyShowInfo.m_valueText = UIUtility.FindChildComponent<Text>(gameObject, "CatDice/Text", _1: false);
-			currencyShowInfo.m_addButton = UIUtility.FindChildComponent<Button>(gameObject, "CatDice/AddButton", _1: false);
-			currencyShowInfo.m_iconImage = UIUtility.FindChildComponent<Image>(gameObject, "CatDice/CoinIcon", _1: false);
+			currencyShowInfo.m_valueText = UIUtility.FindChildComponent<Text>(gameObject, "CatDice/Text", p3: false);
+			currencyShowInfo.m_addButton = UIUtility.FindChildComponent<Button>(gameObject, "CatDice/AddButton", p3: false);
+			currencyShowInfo.m_iconImage = UIUtility.FindChildComponent<Image>(gameObject, "CatDice/CoinIcon", p3: false);
 			if ((bool)currencyShowInfo.m_valueText)
 			{
 				currencyShowInfo.m_valueText.text = GetCurrencyVaueByShowType(ShowCurrencyType.CatDice);
 			}
 			if ((bool)currencyShowInfo.m_iconImage)
 			{
-				currencyShowInfo.m_iconImage.sprite = AssetUtility.GetSprite(BagItemHelper._0024kLB(ItemType.ItemType_Item, RotaryTableUtils.ExchangeTicketId));
+				currencyShowInfo.m_iconImage.sprite = AssetUtility.GetSprite(BagItemHelper._0024SmB(ItemType.ItemType_Item, RotaryTableUtils.ExchangeTicketId));
 			}
 			break;
 		case ShowCurrencyType.RankProtect:
-			currencyShowInfo.m_valueText = UIUtility.FindChildComponent<Text>(gameObject, "Protect/Text", _1: false);
+			currencyShowInfo.m_valueText = UIUtility.FindChildComponent<Text>(gameObject, "Protect/Text", p3: false);
 			if ((bool)currencyShowInfo.m_valueText)
 			{
-				currencyShowInfo.m_valueText.text = GameStaticVar.gamePlayer._0024yxD().ToString();
+				currencyShowInfo.m_valueText.text = GameStaticVar.gamePlayer._0024aYD().ToString();
 			}
 			break;
 		case ShowCurrencyType.OldWorldCoin2:
@@ -284,24 +284,24 @@ public sealed class PlayerCurrencyUIController : UIControllerBase
 		return currencyShowInfo;
 	}
 
-	private void InitCurrencyInfo(CurrencyShowInfo _1, ShowCurrencyType _1, CurrencyType _1, string _1, bool _1 = false)
+	private void InitCurrencyInfo(CurrencyShowInfo p1, ShowCurrencyType p2, CurrencyType p3, string p4, bool p5 = false)
 	{
-		_1.m_valueText = UIUtility.FindChildComponent<Text>(gameObject, _1 + "/Text", _1: false);
-		_1.m_addButton = UIUtility.FindChildComponent<Button>(gameObject, _1 + "/AddButton", _1: false);
-		_1.m_iconImage = UIUtility.FindChildComponent<Image>(gameObject, _1 + "/CoinIcon", _1: false);
-		if ((bool)_1.m_valueText)
+		p1.m_valueText = UIUtility.FindChildComponent<Text>(gameObject, p4 + "/Text", p3: false);
+		p1.m_addButton = UIUtility.FindChildComponent<Button>(gameObject, p4 + "/AddButton", p3: false);
+		p1.m_iconImage = UIUtility.FindChildComponent<Image>(gameObject, p4 + "/CoinIcon", p3: false);
+		if ((bool)p1.m_valueText)
 		{
-			_1.m_valueText.text = m_playerContext.GamePlayer._0024ajD(_1).ToString();
+			p1.m_valueText.text = m_playerContext.GamePlayer._0024ckD(p3).ToString();
 		}
-		if ((bool)_1.m_iconImage)
+		if ((bool)p1.m_iconImage)
 		{
-			UIUtility.SetItemIcon(_1.m_iconImage, (int)_1, ItemType.ItemType_Currency);
+			UIUtility.SetItemIcon(p1.m_iconImage, (int)p3, ItemType.ItemType_Currency);
 		}
-		if ((_1.m_addButton != null) & _1)
+		if ((p1.m_addButton != null) & p5)
 		{
-			_1.m_addButton.onClick.AddListener(() =>
+			p1.m_addButton.onClick.AddListener(() =>
 			{
-				OpenGetPathUITask((int)_1);
+				OpenGetPathUITask((int)p3);
 			});
 		}
 	}
@@ -310,8 +310,8 @@ public sealed class PlayerCurrencyUIController : UIControllerBase
 	{
 		if (m_playerContext != null)
 		{
-			m_playerContext.GamePlayer._0024jod(PlayerContext_OnCurrencyChange);
-			m_playerContext.GamePlayer._0024lod(PlayerContext_OnEnergyChange);
+			m_playerContext.GamePlayer._0024lpd(PlayerContext_OnCurrencyChange);
+			m_playerContext.GamePlayer._0024npd(PlayerContext_OnEnergyChange);
 			m_playerContext.EventOnPlayerInfoInitEnd += UpdatePlayerResource;
 		}
 	}
@@ -332,84 +332,84 @@ public sealed class PlayerCurrencyUIController : UIControllerBase
 	{
 		if (m_playerContext != null)
 		{
-			m_playerContext.GamePlayer._0024Jod(PlayerContext_OnCurrencyChange);
-			m_playerContext.GamePlayer._0024Lod(PlayerContext_OnEnergyChange);
+			m_playerContext.GamePlayer._0024Lpd(PlayerContext_OnCurrencyChange);
+			m_playerContext.GamePlayer._0024Npd(PlayerContext_OnEnergyChange);
 			m_playerContext.EventOnPlayerInfoInitEnd -= UpdatePlayerResource;
 		}
 	}
 
-	private void PlayerContext_OnCurrencyChange(CurrencyType _1, long _1)
+	private void PlayerContext_OnCurrencyChange(CurrencyType p1, long p2)
 	{
 		UpdatePlayerResource();
 	}
 
-	private void PlayerContext_OnEnergyChange(int _1, int _1)
+	private void PlayerContext_OnEnergyChange(int p1, int p2)
 	{
 		UpdatePlayerResource();
 	}
 
-	private string GetCurrencyVaueByShowType(ShowCurrencyType _1)
+	private string GetCurrencyVaueByShowType(ShowCurrencyType p1)
 	{
 		string result = string.Empty;
-		switch (_1)
+		switch (p1)
 		{
 		case ShowCurrencyType.Gold:
-			result = m_playerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Gold).ToString();
+			result = m_playerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_Gold).ToString();
 			break;
 		case ShowCurrencyType.Crystal:
-			result = m_playerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Crystal).ToString();
+			result = m_playerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_Crystal).ToString();
 			break;
 		case ShowCurrencyType.Energy:
 		{
-			int num = m_playerContext.GamePlayer._0024YiD();
-			int num2 = m_playerContext.GamePlayer._0024aID();
+			int num = m_playerContext.GamePlayer._0024AJD();
+			int num2 = m_playerContext.GamePlayer._0024cJD();
 			result = num + "/" + num2;
 			break;
 		}
 		case ShowCurrencyType.Lottery:
-			result = m_playerContext.GamePlayer._0024Qtd(400000001, ItemType.ItemType_Item).ToString();
+			result = m_playerContext.GamePlayer._0024Sud(400000001, ItemType.ItemType_Item).ToString();
 			break;
 		case ShowCurrencyType.LotterySpecialItem:
-			result = m_playerContext.GamePlayer._0024Qtd(LotterySpecialItemId, ItemType.ItemType_Item).ToString();
+			result = m_playerContext.GamePlayer._0024Sud(LotterySpecialItemId, ItemType.ItemType_Item).ToString();
 			break;
 		case ShowCurrencyType.HeavenDust:
-			result = m_playerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_HeavenDust).ToString();
+			result = m_playerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_HeavenDust).ToString();
 			break;
 		case ShowCurrencyType.Honor:
-			result = m_playerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Honor).ToString();
+			result = m_playerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_Honor).ToString();
 			break;
 		case ShowCurrencyType.Reputation:
-			result = m_playerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Reputation).ToString();
+			result = m_playerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_Reputation).ToString();
 			break;
 		case ShowCurrencyType.StrangeMazeCoin:
-			result = m_playerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_StrangeMazeCoin).ToString();
+			result = m_playerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_StrangeMazeCoin).ToString();
 			break;
 		case ShowCurrencyType.Essence:
-			result = m_playerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Essence).ToString();
+			result = m_playerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_Essence).ToString();
 			break;
 		case ShowCurrencyType.SkinTicket:
-			result = m_playerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_SkinTicket).ToString();
+			result = m_playerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_SkinTicket).ToString();
 			break;
 		case ShowCurrencyType.PVPSkinTicket:
-			result = m_playerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_PVPSkinTicket).ToString();
+			result = m_playerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_PVPSkinTicket).ToString();
 			break;
 		case ShowCurrencyType.QiNianSkinTicket:
-			result = m_playerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_QiNianSkinTicket).ToString();
+			result = m_playerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_QiNianSkinTicket).ToString();
 			break;
 		case ShowCurrencyType.CatDice:
-			result = m_playerContext.GamePlayer._0024Qtd(RotaryTableUtils.ExchangeTicketId, ItemType.ItemType_Item).ToString();
+			result = m_playerContext.GamePlayer._0024Sud(RotaryTableUtils.ExchangeTicketId, ItemType.ItemType_Item).ToString();
 			break;
 		case ShowCurrencyType.Home:
-			result = m_playerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_HomeCoin).ToString();
+			result = m_playerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_HomeCoin).ToString();
 			break;
 		case ShowCurrencyType.Travel:
-			result = m_playerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_JourneyCoin).ToString();
+			result = m_playerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_JourneyCoin).ToString();
 			break;
 		case ShowCurrencyType.RankProtect:
-			result = GameStaticVar.gamePlayer._0024yxD().ToString();
+			result = GameStaticVar.gamePlayer._0024aYD().ToString();
 			break;
 		case ShowCurrencyType.OldWorldCoin2:
-			result = m_playerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_OldWorldCoin2).ToString();
+			result = m_playerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_OldWorldCoin2).ToString();
 			break;
 		}
 		return result;

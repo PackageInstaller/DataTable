@@ -54,12 +54,12 @@ public sealed class WordsAuspiciousInfoUpdateNtf : IMessage<WordsAuspiciousInfoU
 	}
 
 	[DebuggerNonUserCode]
-	public WordsAuspiciousInfoUpdateNtf(WordsAuspiciousInfoUpdateNtf _1)
+	public WordsAuspiciousInfoUpdateNtf(WordsAuspiciousInfoUpdateNtf p1)
 		: this()
 	{
-		AskWordId_ = _1.AskWordId_;
-		ReceiveWordInfoList_ = _1.ReceiveWordInfoList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		AskWordId_ = p1.AskWordId_;
+		ReceiveWordInfoList_ = p1.ReceiveWordInfoList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class WordsAuspiciousInfoUpdateNtf : IMessage<WordsAuspiciousInfoU
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as WordsAuspiciousInfoUpdateNtf);
+		return Equals(p1 as WordsAuspiciousInfoUpdateNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(WordsAuspiciousInfoUpdateNtf _1)
+	public bool Equals(WordsAuspiciousInfoUpdateNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (AskWordId != _1.AskWordId)
+		if (AskWordId != p1.AskWordId)
 		{
 			return false;
 		}
-		if (!ReceiveWordInfoList_.Equals(_1.ReceiveWordInfoList_))
+		if (!ReceiveWordInfoList_.Equals(p1.ReceiveWordInfoList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class WordsAuspiciousInfoUpdateNtf : IMessage<WordsAuspiciousInfoU
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (AskWordId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(AskWordId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(AskWordId);
 		}
-		ReceiveWordInfoList_.WriteTo(_1, _repeated_ReceiveWordInfoList_codec);
+		ReceiveWordInfoList_.WriteTo(p1, _repeated_ReceiveWordInfoList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class WordsAuspiciousInfoUpdateNtf : IMessage<WordsAuspiciousInfoU
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(WordsAuspiciousInfoUpdateNtf _1)
+	public void MergeFrom(WordsAuspiciousInfoUpdateNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.AskWordId != 0)
+			if (p1.AskWordId != 0)
 			{
-				AskWordId = _1.AskWordId;
+				AskWordId = p1.AskWordId;
 			}
-			ReceiveWordInfoList_.Add(_1.ReceiveWordInfoList_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ReceiveWordInfoList_.Add(p1.ReceiveWordInfoList_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				AskWordId = _1.ReadInt32();
+				AskWordId = p1.ReadInt32();
 				break;
 			case 18u:
-				ReceiveWordInfoList_.AddEntriesFrom(_1, _repeated_ReceiveWordInfoList_codec);
+				ReceiveWordInfoList_.AddEntriesFrom(p1, _repeated_ReceiveWordInfoList_codec);
 				break;
 			}
 		}

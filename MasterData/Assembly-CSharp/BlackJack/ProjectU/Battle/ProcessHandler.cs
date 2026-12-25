@@ -83,16 +83,16 @@ public class ProcessHandler
 
 	public int leftProcessCount => m_clipList.Count;
 
-	public ProcessHandler(BattleBase _1)
+	public ProcessHandler(BattleBase p1)
 	{
-		m_battleInstance = _1;
+		m_battleInstance = p1;
 		OnAdapterEndAction = OnAdapterEnd;
 		OnClipEndAction = OnClipEnd;
 	}
 
-	public void AddEndClip(ProcessClip _1)
+	public void AddEndClip(ProcessClip p1)
 	{
-		m_endClipList.Add(_1);
+		m_endClipList.Add(p1);
 		if (m_curAdapter == null && m_adapterList.Count <= 0)
 		{
 			for (int i = 0; i < m_endClipList.Count; i++)
@@ -103,9 +103,9 @@ public class ProcessHandler
 		}
 	}
 
-	public static void HandleProcessImmediately(ActionProcess _1)
+	public static void HandleProcessImmediately(ActionProcess p1)
 	{
-		ProcessClip processClip = ActionProcessFactory.CreateProcessClip(_1);
+		ProcessClip processClip = ActionProcessFactory.CreateProcessClip(p1);
 		if (processClip != null)
 		{
 			processClip.Init();
@@ -117,31 +117,31 @@ public class ProcessHandler
 		}
 	}
 
-	public void HandleProcess(ActionProcess _1)
+	public void HandleProcess(ActionProcess p1)
 	{
-		if (_1.Type == ProcessType.ProcessType_Replace && m_topAdapter != null && m_topAdapter.HasParentOf(ProcessType.ProcessType_SkillPipelineBegin) && _1 is ActionProcessReplace { m_playImmediatelyInSkillPipeline: false } actionProcessReplace)
+		if (p1.Type == ProcessType.ProcessType_Replace && m_topAdapter != null && m_topAdapter.HasParentOf(ProcessType.ProcessType_SkillPipelineBegin) && p1 is ActionProcessReplace { m_playImmediatelyInSkillPipeline: false } actionProcessReplace)
 		{
 			BattleActorChar battleActorChar = (BattleActorChar)actionProcessReplace.m_replaceactor;
-			if (!battleActorChar._0024ojC() && !battleActorChar._0024MFC())
+			if (!battleActorChar._0024kkC() && !battleActorChar._0024iGC())
 			{
-				m_replaceProcessList.Add(_1);
+				m_replaceProcessList.Add(p1);
 				return;
 			}
 		}
-		ActionProcess _2;
-		if (_1.Type == ProcessType.ProcessType_BlockBar)
+		ActionProcess p2;
+		if (p1.Type == ProcessType.ProcessType_BlockBar)
 		{
 			HandleEnd();
 		}
-		else if (CheckSpecialProcess(_1, out _2))
+		else if (CheckSpecialProcess(p1, out p2))
 		{
 			HandleEnd();
-			m_cachedProcessList.Add(_2);
+			m_cachedProcessList.Add(p2);
 			HandleEnd();
 		}
 		else
 		{
-			m_cachedProcessList.Add(_1);
+			m_cachedProcessList.Add(p1);
 		}
 	}
 
@@ -154,11 +154,11 @@ public class ProcessHandler
 		}
 	}
 
-	public bool BlockContains(List<ActionProcess> _1, ProcessType _1)
+	public bool BlockContains(List<ActionProcess> p1, ProcessType p2)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			if (_1.get_Item(i).Type == _1)
+			if (p1.get_Item(i).Type == p2)
 			{
 				return true;
 			}
@@ -166,11 +166,11 @@ public class ProcessHandler
 		return false;
 	}
 
-	public bool BlockContains<T>(List<ActionProcess> _1)
+	public bool BlockContains<T>(List<ActionProcess> p1)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			if (_1.get_Item(i) is T)
+			if (p1.get_Item(i) is T)
 			{
 				return true;
 			}
@@ -178,22 +178,22 @@ public class ProcessHandler
 		return false;
 	}
 
-	public T GetBlockAction<T>(List<ActionProcess> _1) where T : ActionProcess
+	public T GetBlockAction<T>(List<ActionProcess> p1) where T : ActionProcess
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			if (_1.get_Item(i) is T)
+			if (p1.get_Item(i) is T)
 			{
-				return _1.get_Item(i) as T;
+				return p1.get_Item(i) as T;
 			}
 		}
 		return null;
 	}
 
-	private void HandleAdapter(ProcessAdapter _1)
+	private void HandleAdapter(ProcessAdapter p1)
 	{
-		BlockProcessAdapter blockProcessAdapter = _1 as BlockProcessAdapter;
-		if (_1 is WrapProcessAdapter wrapProcessAdapter)
+		BlockProcessAdapter blockProcessAdapter = p1 as BlockProcessAdapter;
+		if (p1 is WrapProcessAdapter wrapProcessAdapter)
 		{
 			if (m_topAdapter != null)
 			{
@@ -256,7 +256,7 @@ public class ProcessHandler
 					blockProcessAdapter.Release();
 					return;
 				}
-				CastSkillProcessAdapter castSkillProcessAdapter = _1 as CastSkillProcessAdapter;
+				CastSkillProcessAdapter castSkillProcessAdapter = p1 as CastSkillProcessAdapter;
 				BlockProcessAdapter blockProcessAdapter2 = m_topAdapter.GetLastAdapter() as BlockProcessAdapter;
 				CastSkillProcessAdapter lastAdapter = m_topAdapter.GetLastAdapter<CastSkillProcessAdapter>();
 				bool flag = true;
@@ -305,25 +305,25 @@ public class ProcessHandler
 				}
 				else
 				{
-					m_topAdapter.AddChild(_1);
+					m_topAdapter.AddChild(p1);
 				}
 			}
 			else
 			{
-				Start(_1);
+				Start(p1);
 			}
 		}
 	}
 
-	private void AddSummonProcess(WrapProcessAdapter _1)
+	private void AddSummonProcess(WrapProcessAdapter p1)
 	{
-		AddSummonWrapProcess(_1, ProcessType.ProcessType_SummonGroupStart);
-		AddSummonWrapProcess(_1, ProcessType.ProcessType_SummonOnceStart);
+		AddSummonWrapProcess(p1, ProcessType.ProcessType_SummonGroupStart);
+		AddSummonWrapProcess(p1, ProcessType.ProcessType_SummonOnceStart);
 	}
 
-	private void AddSummonWrapProcess(WrapProcessAdapter _1, ProcessType _1)
+	private void AddSummonWrapProcess(WrapProcessAdapter p1, ProcessType p2)
 	{
-		_1.FindChildsWrapAdapter(_1, _1: false, m_tempWrapAdapterList);
+		p1.FindChildsWrapAdapter(p2, p2: false, m_tempWrapAdapterList);
 		foreach (WrapProcessAdapter tempWrapAdapter in m_tempWrapAdapterList)
 		{
 			CastSkillProcessAdapter castSkillProcessAdapter = m_topAdapter.FindChildAdapterBeforeAdapter<CastSkillProcessAdapter>(tempWrapAdapter);
@@ -331,7 +331,7 @@ public class ProcessHandler
 			{
 				continue;
 			}
-			tempWrapAdapter.TransferActionProcessByProcessType(ProcessType.ProcessType_Summon, m_tempActionProcessList, _1: true);
+			tempWrapAdapter.TransferActionProcessByProcessType(ProcessType.ProcessType_Summon, m_tempActionProcessList, p3: true);
 			foreach (ActionProcess tempActionProcess in m_tempActionProcessList)
 			{
 				castSkillProcessAdapter.AddProcess(tempActionProcess);
@@ -348,20 +348,20 @@ public class ProcessHandler
 			BlockProcessAdapter blockProcessAdapter = m_topAdapter.parent.FindChildBlockAdapter(ProcessType.ProcessType_CastSkill);
 			if (blockProcessAdapter != null)
 			{
-				m_topAdapter.TransferActionProcessByProcessType(ProcessType.ProcessType_OnHit, m_tempActionProcessList, _1: true);
-				m_topAdapter.TransferActionProcessByProcessType(ProcessType.ProcessType_Heal, m_tempActionProcessList, _1: true);
+				m_topAdapter.TransferActionProcessByProcessType(ProcessType.ProcessType_OnHit, m_tempActionProcessList, p3: true);
+				m_topAdapter.TransferActionProcessByProcessType(ProcessType.ProcessType_Heal, m_tempActionProcessList, p3: true);
 				blockProcessAdapter.AddProcess(m_tempActionProcessList);
 				m_tempActionProcessList.Clear();
 			}
 		}
 	}
 
-	public void Start(ProcessAdapter _1)
+	public void Start(ProcessAdapter p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.actionOnFinished = OnAdapterEndAction;
-			m_adapterList.Add(_1);
+			p1.actionOnFinished = OnAdapterEndAction;
+			m_adapterList.Add(p1);
 			if (m_curAdapter == null && !m_isPaused)
 			{
 				ProcessNextAdapter();
@@ -369,9 +369,9 @@ public class ProcessHandler
 		}
 	}
 
-	private void OnAdapterEnd(ProcessAdapter _1)
+	private void OnAdapterEnd(ProcessAdapter p1)
 	{
-		if (m_curAdapter != _1)
+		if (m_curAdapter != p1)
 		{
 			UnityEngine.Debug.LogWarning("Cannot End ProcessAdapter which is not Current Process ProcessAdapter. Please Remove it or Skip it:");
 		}
@@ -381,19 +381,19 @@ public class ProcessHandler
 		}
 	}
 
-	private bool CheckSpecialProcess(ActionProcess _1, out ActionProcess _1)
+	private bool CheckSpecialProcess(ActionProcess p1, out ActionProcess p2)
 	{
-		_1 = _1;
-		if (m_specialTypeList.ContainsForProcessType(_1.Type))
+		p2 = p1;
+		if (m_specialTypeList.ContainsForProcessType(p1.Type))
 		{
 			return true;
 		}
-		if (_1.Type == ProcessType.ProcessType_BufTriggerAnnounce)
+		if (p1.Type == ProcessType.ProcessType_BufTriggerAnnounce)
 		{
-			ActionProcessBufTriggerAnnounce actionProcessBufTriggerAnnounce = _1 as ActionProcessBufTriggerAnnounce;
+			ActionProcessBufTriggerAnnounce actionProcessBufTriggerAnnounce = p1 as ActionProcessBufTriggerAnnounce;
 			if (ConfigDataLoader.Instance.NeedBufTriggerCastBehaviour(actionProcessBufTriggerAnnounce.m_triggerBufId))
 			{
-				_1 = new ActionProcessTriggerBuffCastSkill(actionProcessBufTriggerAnnounce);
+				p2 = new ActionProcessTriggerBuffCastSkill(actionProcessBufTriggerAnnounce);
 				return true;
 			}
 		}
@@ -424,35 +424,35 @@ public class ProcessHandler
 		}
 	}
 
-	public ProcessAdapter CreateAdapter(List<ActionProcess> _1)
+	public ProcessAdapter CreateAdapter(List<ActionProcess> p1)
 	{
 		ProcessAdapter processAdapter = null;
-		if (_1.Count > 0)
+		if (p1.Count > 0)
 		{
-			bool flag = _1.Count == 1;
+			bool flag = p1.Count == 1;
 			if (flag)
 			{
-				ActionProcess actionProcess = _1.get_Item(0);
-				processAdapter = CreateAdapter(actionProcess);
+				ActionProcess p2 = p1.get_Item(0);
+				processAdapter = CreateAdapter(p2);
 			}
 			if (processAdapter == null)
 			{
 				BlockProcessAdapter blockProcessAdapter = null;
-				if (BlockContains(_1, ProcessType.ProcessType_Move))
+				if (BlockContains(p1, ProcessType.ProcessType_Move))
 				{
 					blockProcessAdapter = Singleton<ClassPoolManager>.Instance.Fetch<MoveProcessAdapter>();
 				}
-				else if (BlockContains(_1, ProcessType.ProcessType_CastSkill))
+				else if (BlockContains(p1, ProcessType.ProcessType_CastSkill))
 				{
-					blockProcessAdapter = ((GetBlockAction<ActionProcessTriggerBuffCastSkill>(_1) == null) ? Singleton<ClassPoolManager>.Instance.Fetch<CastSkillProcessAdapter>() : Singleton<ClassPoolManager>.Instance.Fetch<TriggerBuffCastSkillProcessAdapter>());
+					blockProcessAdapter = ((GetBlockAction<ActionProcessTriggerBuffCastSkill>(p1) == null) ? Singleton<ClassPoolManager>.Instance.Fetch<CastSkillProcessAdapter>() : Singleton<ClassPoolManager>.Instance.Fetch<TriggerBuffCastSkillProcessAdapter>());
 				}
-				else if (!BlockContains(_1, ProcessType.ProcessType_CooperateAttack))
+				else if (!BlockContains(p1, ProcessType.ProcessType_CooperateAttack))
 				{
-					if (BlockContains<ActionProcessAttackBase>(_1))
+					if (BlockContains<ActionProcessAttackBase>(p1))
 					{
 						blockProcessAdapter = Singleton<ClassPoolManager>.Instance.Fetch<NormalAttackProcessAdapter>();
 					}
-					else if (BlockContains(_1, ProcessType.ProcessType_ProcessInMainBattleScene))
+					else if (BlockContains(p1, ProcessType.ProcessType_ProcessInMainBattleScene))
 					{
 						blockProcessAdapter = Singleton<ClassPoolManager>.Instance.Fetch<ProcessInMainBattleSceneAdapter>();
 					}
@@ -463,7 +463,7 @@ public class ProcessHandler
 				}
 				else
 				{
-					ActionProcessAttackBase blockAction = GetBlockAction<ActionProcessAttackBase>(_1);
+					ActionProcessAttackBase blockAction = GetBlockAction<ActionProcessAttackBase>(p1);
 					ConfigDataCooperateAttackPerformance configDataCooperateAttackPerformance = ConfigDataLoader.Instance.GetConfigDataCooperateAttackPerformance(blockAction.m_skillId);
 					if (configDataCooperateAttackPerformance.CooperateType == CooperateType.CooperateType_ChangeSign)
 					{
@@ -482,7 +482,7 @@ public class ProcessHandler
 						blockProcessAdapter = Singleton<ClassPoolManager>.Instance.Fetch<CooperateAttackProcessAdapter>();
 					}
 				}
-				blockProcessAdapter?.Init(_1);
+				blockProcessAdapter?.Init(p1);
 				processAdapter = blockProcessAdapter;
 			}
 		}
@@ -493,10 +493,10 @@ public class ProcessHandler
 		return processAdapter;
 	}
 
-	public ProcessAdapter CreateAdapter(ActionProcess _1)
+	public ProcessAdapter CreateAdapter(ActionProcess p1)
 	{
 		WrapProcessAdapter wrapProcessAdapter = null;
-		switch (_1.Type)
+		switch (p1.Type)
 		{
 		case ProcessType.ProcessType_SkillPipelineBegin:
 			wrapProcessAdapter = Singleton<ClassPoolManager>.Instance.Fetch<SkillPipelineProcessAdapter>();
@@ -529,40 +529,40 @@ public class ProcessHandler
 			wrapProcessAdapter = Singleton<ClassPoolManager>.Instance.Fetch<ProcessParallelAdapter>();
 			break;
 		}
-		wrapProcessAdapter?.Init(_1);
+		wrapProcessAdapter?.Init(p1);
 		return wrapProcessAdapter;
 	}
 
-	public void Start(ProcessClip _1)
+	public void Start(ProcessClip p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		if (m_isLocked)
 		{
-			_1.Release();
+			p1.Release();
 			return;
 		}
-		m_clipList.Add(_1);
+		m_clipList.Add(p1);
 		if (!isStart)
 		{
 			ProcessNext();
 		}
 	}
 
-	public void Insert(ProcessClip _1)
+	public void Insert(ProcessClip p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		if (m_isLocked)
 		{
-			_1.Release();
+			p1.Release();
 			return;
 		}
-		m_clipList.Insert(0, _1);
+		m_clipList.Insert(0, p1);
 		if (!isStart)
 		{
 			ProcessNext();
@@ -586,10 +586,10 @@ public class ProcessHandler
 		}
 	}
 
-	private void OnClipEnd(ProcessClip _1)
+	private void OnClipEnd(ProcessClip p1)
 	{
-		_1.UnInit();
-		if (m_curClip != _1)
+		p1.UnInit();
+		if (m_curClip != p1)
 		{
 			UnityEngine.Debug.LogWarning("Cannot End ProcessClip which is not Current Process Clip. Please Remove it or Skip it:");
 		}
@@ -674,7 +674,7 @@ public class ProcessHandler
 		}
 	}
 
-	public void Update(float _1)
+	public void Update(float p1)
 	{
 		if (m_curClip != null)
 		{
@@ -682,7 +682,7 @@ public class ProcessHandler
 			{
 				m_curClip.End();
 			}
-			m_curClip.Update(_1);
+			m_curClip.Update(p1);
 		}
 	}
 
@@ -728,37 +728,37 @@ public class ProcessHandler
 		}
 	}
 
-	private void LogProcessClip(ProcessClip _1)
+	private void LogProcessClip(ProcessClip p1)
 	{
-		if (_1 is SequenceProcessClip)
+		if (p1 is SequenceProcessClip)
 		{
-			LogSequenceClip(_1 as SequenceProcessClip);
+			LogSequenceClip(p1 as SequenceProcessClip);
 			return;
 		}
-		if (_1 is ParallelProcessClip)
+		if (p1 is ParallelProcessClip)
 		{
-			LogParallelClip(_1 as ParallelProcessClip);
+			LogParallelClip(p1 as ParallelProcessClip);
 			return;
 		}
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XFormat_X_Is_Executing);
-		string name = _1.GetType().Name;
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_XFormat_X_Is_Executing);
+		string name = p1.GetType().Name;
 		TipWindowUITask.ShowTipWindow(string.Format(format, name));
 		Debug.LogError($"无法结束的process:{name}");
 	}
 
-	private void LogSequenceClip(SequenceProcessClip _1)
+	private void LogSequenceClip(SequenceProcessClip p1)
 	{
-		if (_1.curProcess != null)
+		if (p1.curProcess != null)
 		{
-			LogProcessClip(_1.curProcess);
+			LogProcessClip(p1.curProcess);
 		}
 	}
 
-	private void LogParallelClip(ParallelProcessClip _1)
+	private void LogParallelClip(ParallelProcessClip p1)
 	{
-		for (int i = 0; i < _1.subProcessList.Count; i++)
+		for (int i = 0; i < p1.subProcessList.Count; i++)
 		{
-			LogProcessClip(_1.subProcessList.get_Item(i));
+			LogProcessClip(p1.subProcessList.get_Item(i));
 		}
 	}
 }

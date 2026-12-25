@@ -1,5 +1,29 @@
 [
   {
+    "ID": 611038012,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "Combat_CastSkill01_3C",
+    "CastEffect": [
+      103800030,
+      103800031,
+      103800032,
+      103800033
+    ],
+    "OnHitEffect": [
+      26800004,
+      26800004,
+      26800004
+    ],
+    "BloodDamageShow": [
+      30,
+      30,
+      40
+    ],
+    "SkillSound": 611038012,
+    "SkillAnnounce3CTimelineId": 10380010
+  },
+  {
     "ID": 611038020,
     "ShowFlash": true,
     "ReturnToIdle": true,
@@ -3860,18 +3884,6 @@
     "Animation": "CastSkill02",
     "FlyObjetId": [
       1054020
-    ],
-    "SkillSound": 611054040
-  },
-  {
-    "ID": 611054041,
-    "ReturnToIdle": true,
-    "Path": "Assets/GameProject/RuntimeAssets/Characters/Common_ABS/SkillBounceDrama.prefab",
-    "FlyObjetId": [
-      1054020
-    ],
-    "BloodDamageShow": [
-      100
     ],
     "SkillSound": 611054040
   }

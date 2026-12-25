@@ -9,7 +9,7 @@ using BlackJack.ProjectU.CommonDefine.CommonDefine;
 
 namespace BlackJack.ProjectU.Common.Components.Base;
 
-public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCompBase(_1), IGamePlayerCompMountainBase, IGamePlayerComp, IGamePlayerMountainBase, ICustomizedProviderForBattle
+public class GamePlayerCompMountainBase(IGamePlayerCompOwner p1) : GamePlayerCompBase(p1), IGamePlayerCompMountainBase, IGamePlayerComp, IGamePlayerMountainBase, ICustomizedProviderForBattle
 {
 	protected IGamePlayerCompBasicCtxBase m_compBasicBase;
 
@@ -19,14 +19,14 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 
 	protected IGamePlayerCompBattleBase m_compBattleBase;
 
-	private IGamePlayerCompHomeBase _0024Ynb;
+	private IGamePlayerCompHomeBase _0024wNb;
 
 	protected IMountainDataContainerBase m_dcBase;
 
 	protected DateTime m_mountainSystemNextRefreshTime = DateTime.MaxValue;
 
 	[CompilerGenerated]
-	private Action<DateTime> _0024znb;
+	private Action<DateTime> _0024WNb;
 
 	protected IOperateLog m_operateLog;
 
@@ -41,26 +41,26 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 		[CompilerGenerated]
 		add
 		{
-			Action<DateTime> action = _0024znb;
+			Action<DateTime> action = _0024WNb;
 			Action<DateTime> action2;
 			do
 			{
 				action2 = action;
 				Action<DateTime> value2 = (Action<DateTime>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024znb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024WNb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<DateTime> action = _0024znb;
+			Action<DateTime> action = _0024WNb;
 			Action<DateTime> action2;
 			do
 			{
 				action2 = action;
 				Action<DateTime> value2 = (Action<DateTime>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024znb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024WNb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -77,27 +77,27 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 		{
 			return false;
 		}
-		m_dcBase = _0024fQB()._0024kqd();
-		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
-		m_compBasicBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
-		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
-		_0024Ynb = _0024fQB()._0024ypD<IGamePlayerCompHomeBase>("Home");
-		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
-		m_compOldWorldClassic = _0024fQB()._0024ypD<IGamePlayerCompOldWorldClassicBase>("OldWorldClassic");
+		m_dcBase = _0024NrB()._0024mrd();
+		m_compBagBase = _0024NrB()._0024aQD<IGamePlayerCompBagBase>("Bag");
+		m_compBasicBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compCharacterBase = _0024NrB()._0024aQD<IGamePlayerCompCharacterBase>("Character");
+		m_compBattleBase = _0024NrB()._0024aQD<IGamePlayerCompBattleBase>("Battle");
+		_0024wNb = _0024NrB()._0024aQD<IGamePlayerCompHomeBase>("Home");
+		m_operateLog = _0024NrB()._0024bQD().GetOperateLog();
+		m_compOldWorldClassic = _0024NrB()._0024aQD<IGamePlayerCompOldWorldClassicBase>("OldWorldClassic");
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		m_compBattleBase._0024Ikd(this);
-		m_compOldWorldClassic.EventOnWeeklyTreasureBoxGet += (GameFunctionType gameFunctionType) =>
+		m_compBattleBase._0024Kld(this);
+		m_compOldWorldClassic.EventOnWeeklyTreasureBoxGet += (GameFunctionType p1) =>
 		{
-			if (gameFunctionType == GameFunctionType.GameFunctionType_Mountain)
+			if (p1 == GameFunctionType.GameFunctionType_Mountain)
 			{
 				int num = 0;
 				int num2 = 0;
@@ -107,7 +107,7 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 					if (value != null)
 					{
 						int level = value.Level;
-						if (level <= m_compBasicBase._0024uiD() && level > num)
+						if (level <= m_compBasicBase._0024wjD() && level > num)
 						{
 							num = level;
 							num2 = value.ID;
@@ -116,37 +116,37 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 				}
 				if (num2 != 0)
 				{
-					m_dcBase._0024ZcE(num2);
-					m_dcBase._0024HCE();
-					m_dcBase._0024cCE();
-					_0024Lie(int.MaxValue);
+					m_dcBase._0024qDE(num2);
+					m_dcBase._0024yDE();
+					m_dcBase._0024SDE();
+					_0024AJe(int.MaxValue);
 				}
 			}
 		};
-		if (m_compOldWorldClassic._0024jCe() && m_dcBase._0024zcE() != 0 && !_0024ZCc())
+		if (m_compOldWorldClassic._0024RDe() && m_dcBase._0024PDE() != 0 && !_0024NDc())
 		{
-			m_compOldWorldClassic._0024bIe(GameFunctionType.GameFunctionType_Mountain);
+			m_compOldWorldClassic._0024qJe(GameFunctionType.GameFunctionType_Mountain);
 		}
 		return true;
 	}
 
-	public override void _0024DUd(uint _1)
+	public override void _0024FVd(uint p1)
 	{
-		base._0024DUd(_1);
-		if (m_compBasicBase._0024NTd() >= m_mountainSystemNextRefreshTime)
+		base._0024FVd(p1);
+		if (m_compBasicBase._0024PUd() >= m_mountainSystemNextRefreshTime)
 		{
-			_0024lie();
-			m_mountainSystemNextRefreshTime = _0024bdc(m_compBasicBase._0024NTd());
-			if (_0024znb != null)
+			_0024aJe();
+			m_mountainSystemNextRefreshTime = _0024pDc(m_compBasicBase._0024PUd());
+			if (_0024WNb != null)
 			{
-				_0024znb(m_mountainSystemNextRefreshTime);
+				_0024WNb(m_mountainSystemNextRefreshTime);
 			}
 		}
 	}
 
-	private void _0024xCc(GameFunctionType _1)
+	private void _0024lDc(GameFunctionType p1)
 	{
-		if (_1 != GameFunctionType.GameFunctionType_Mountain)
+		if (p1 != GameFunctionType.GameFunctionType_Mountain)
 		{
 			return;
 		}
@@ -158,7 +158,7 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 			if (value != null)
 			{
 				int level = value.Level;
-				if (level <= m_compBasicBase._0024uiD() && level > num)
+				if (level <= m_compBasicBase._0024wjD() && level > num)
 				{
 					num = level;
 					num2 = value.ID;
@@ -167,55 +167,55 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 		}
 		if (num2 != 0)
 		{
-			m_dcBase._0024ZcE(num2);
-			m_dcBase._0024HCE();
-			m_dcBase._0024cCE();
-			_0024Lie(int.MaxValue);
+			m_dcBase._0024qDE(num2);
+			m_dcBase._0024yDE();
+			m_dcBase._0024SDE();
+			_0024AJe(int.MaxValue);
 		}
 	}
 
-	protected bool _0024XCc(int _1, out int _1)
+	protected bool _0024LDc(int p1, out int p2)
 	{
-		int num = m_dcBase._0024zcE();
-		if (!_0024ZCc() && num > 0)
+		int num = m_dcBase._0024PDE();
+		if (!_0024NDc() && num > 0)
 		{
-			_1 = 6402;
+			p2 = 6402;
 			return false;
 		}
-		ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(_1);
+		ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(p1);
 		if (configDataMountainInfo == null)
 		{
-			_1 = 6401;
+			p2 = 6401;
 			return false;
 		}
-		if (m_compBasicBase._0024uiD() < configDataMountainInfo.Level)
+		if (m_compBasicBase._0024wjD() < configDataMountainInfo.Level)
 		{
-			_1 = 2006;
+			p2 = 2006;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public void _0024eYD(int _1)
+	public void _0024gZD(int p1)
 	{
-		m_dcBase._0024dCE(_1);
+		m_dcBase._0024TDE(p1);
 	}
 
-	public void _0024yCc(int _1, DateTime _1, List<MountainNodeInfo> _1)
+	public void _0024mDc(int p1, DateTime p2, List<MountainNodeInfo> p3)
 	{
-		m_dcBase._0024ZcE(_1);
-		m_dcBase._0024ACE(_1);
-		m_dcBase._0024sCE(_1);
-		m_mountainSystemNextRefreshTime = _1;
-		m_compOldWorldClassic._0024bIe(GameFunctionType.GameFunctionType_Mountain);
+		m_dcBase._0024qDE(p1);
+		m_dcBase._0024rDE(p2);
+		m_dcBase._0024IeE(p3);
+		m_mountainSystemNextRefreshTime = p2;
+		m_compOldWorldClassic._0024qJe(GameFunctionType.GameFunctionType_Mountain);
 	}
 
-	public void _0024EYD(int _1, List<BagItem> _1)
+	public void _0024GZD(int p1, List<BagItem> p2)
 	{
-		MountainEventInfo mountainEventInfo = (m_dcBase._0024iCE() as MountainEventNodeInfo).EventInfos.get_Item(m_dcBase._0024CCE());
+		MountainEventInfo mountainEventInfo = (m_dcBase._0024YDE() as MountainEventNodeInfo).EventInfos.get_Item(m_dcBase._0024tDE());
 		ConfigDataMountainShopEventInfo configDataMountainShopEventInfo = ConfigDataLoader.Instance.GetConfigDataMountainShopEventInfo(mountainEventInfo.EventId);
-		ItemInfoWithWeight buyItem = configDataMountainShopEventInfo.Items.get_Item(_1);
+		ItemInfoWithWeight buyItem = configDataMountainShopEventInfo.Items.get_Item(p1);
 		ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(buyItem.Id);
 		List<ItemInfo> prices = new List<ItemInfo>();
 		configDataMountainItemInfo.Price.ForEach((ItemInfo itemInfo) =>
@@ -228,139 +228,139 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 			};
 			prices.Add(item);
 		});
-		m_compBagBase._0024PhD(prices, GameFunctionType.GameFunctionType_MountainShop);
-		m_dcBase._0024hCE(_1);
-		m_dcBase._0024LCE(_1);
-		m_dcBase._0024rCE(_1);
-		m_dcBase._0024SCE(m_dcBase._0024tCE() + 1);
+		m_compBagBase._0024RiD(prices, GameFunctionType.GameFunctionType_MountainShop);
+		m_dcBase._0024XDE(p1);
+		m_dcBase._0024ceE(p2);
+		m_dcBase._0024HeE(p2);
+		m_dcBase._0024jeE(m_dcBase._0024JeE() + 1);
 	}
 
-	public void _0024fYD(int _1)
+	public void _0024hZD(int p1)
 	{
-		MountainEventInfo mountainEventInfo = (m_dcBase._0024iCE() as MountainEventNodeInfo).EventInfos.get_Item(m_dcBase._0024CCE());
-		m_dcBase._0024MCE(_1, mountainEventInfo.PrayBuffId);
-		_0024iYD();
+		MountainEventInfo mountainEventInfo = (m_dcBase._0024YDE() as MountainEventNodeInfo).EventInfos.get_Item(m_dcBase._0024tDE());
+		m_dcBase._0024deE(p1, mountainEventInfo.PrayBuffId);
+		_0024kZD();
 	}
 
-	public void _0024FYD(List<BagItem> _1)
+	public void _0024HZD(List<BagItem> p1)
 	{
-		m_dcBase._0024LCE(_1);
-		m_dcBase._0024rCE(_1);
-		_0024iYD();
+		m_dcBase._0024ceE(p1);
+		m_dcBase._0024HeE(p1);
+		_0024kZD();
 	}
 
-	public void _0024gYD(int _1)
+	public void _0024iZD(int p1)
 	{
-		m_dcBase._0024eCE(_1);
+		m_dcBase._0024UDE(p1);
 	}
 
-	public void _0024GYD(List<BagItem> _1)
+	public void _0024IZD(List<BagItem> p1)
 	{
-		m_dcBase._0024LCE(_1);
-		m_dcBase._0024rCE(_1);
-		_0024iYD();
+		m_dcBase._0024ceE(p1);
+		m_dcBase._0024HeE(p1);
+		_0024kZD();
 	}
 
-	public void _0024hYD(MountainBattleBeforeChoice _1, bool _1, List<BagItem> _1)
+	public void _0024jZD(MountainBattleBeforeChoice p1, bool p2, List<BagItem> p3)
 	{
-		m_dcBase._0024fCE(_1);
-		m_dcBase._0024dCE((int)_1);
-		switch (_1)
+		m_dcBase._0024VDE(p2);
+		m_dcBase._0024TDE((int)p1);
+		switch (p1)
 		{
 		case MountainBattleBeforeChoice.Extort:
-			if (_1)
+			if (p2)
 			{
 				break;
 			}
 			goto case MountainBattleBeforeChoice.Free;
 		case MountainBattleBeforeChoice.Free:
 		{
-			MountainBattleNodeInfo mountainBattleNodeInfo = m_dcBase._0024iCE() as MountainBattleNodeInfo;
+			MountainBattleNodeInfo mountainBattleNodeInfo = m_dcBase._0024YDE() as MountainBattleNodeInfo;
 			ConfigDataMountainBattleInfo configDataMountainBattleInfo = ConfigDataLoader.Instance.GetConfigDataMountainBattleInfo(mountainBattleNodeInfo.BattleId);
-			m_compBasicBase._0024BjD(-configDataMountainBattleInfo.EnergySuccess, GameFunctionType.GameFunctionType_MountainBattle, _1: true, mountainBattleNodeInfo.BattleId.ToString());
-			m_compBasicBase._0024bjD(configDataMountainBattleInfo.PlayerExpReward, GameFunctionType.GameFunctionType_MountainBattle, mountainBattleNodeInfo.BattleId.ToString());
-			m_dcBase._0024LCE(_1);
-			m_dcBase._0024rCE(_1);
-			_0024iYD();
+			m_compBasicBase._0024DkD(-configDataMountainBattleInfo.EnergySuccess, GameFunctionType.GameFunctionType_MountainBattle, p3: true, mountainBattleNodeInfo.BattleId.ToString());
+			m_compBasicBase._0024dkD(configDataMountainBattleInfo.PlayerExpReward, GameFunctionType.GameFunctionType_MountainBattle, mountainBattleNodeInfo.BattleId.ToString());
+			m_dcBase._0024ceE(p3);
+			m_dcBase._0024HeE(p3);
+			_0024kZD();
 			break;
 		}
 		}
 	}
 
-	public void _0024HYD(int _1)
+	public void _0024JZD(int p1)
 	{
-		m_dcBase._0024gCE(_1);
-		m_compBattleBase._0024JJd(BattleType.BattleType_Mountain);
+		m_dcBase._0024WDE(p1);
+		m_compBattleBase._0024LKd(BattleType.BattleType_Mountain);
 	}
 
-	protected void _0024YCc(bool _1, List<int> _1, List<int> _1, IEnumerable<int> _1, List<BagItem> _1, int _1)
+	protected void _0024MDc(bool p1, List<int> p2, List<int> p3, IEnumerable<int> p4, List<BagItem> p5, int p6)
 	{
-		MountainBattleNodeInfo mountainBattleNodeInfo = m_dcBase._0024iCE() as MountainBattleNodeInfo;
+		MountainBattleNodeInfo mountainBattleNodeInfo = m_dcBase._0024YDE() as MountainBattleNodeInfo;
 		ConfigDataMountainBattleInfo configDataMountainBattleInfo = ConfigDataLoader.Instance.GetConfigDataMountainBattleInfo(mountainBattleNodeInfo.BattleId);
-		if (_1)
+		if (p1)
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				foreach (int item in _1)
+				foreach (int item in p2)
 				{
-					m_compCharacterBase._0024qmD(item)?._0024dld(configDataMountainBattleInfo.CharExpReward, GameFunctionType.GameFunctionType_MountainBattle);
+					m_compCharacterBase._0024snD(item)?._0024fmd(configDataMountainBattleInfo.CharExpReward, GameFunctionType.GameFunctionType_MountainBattle);
 				}
 			}
-			m_compBasicBase._0024bjD(configDataMountainBattleInfo.PlayerExpReward, GameFunctionType.GameFunctionType_MountainBattle, mountainBattleNodeInfo.BattleId.ToString());
-			m_compBasicBase._0024BjD(-configDataMountainBattleInfo.EnergySuccess, GameFunctionType.GameFunctionType_MountainBattle, _1: true, mountainBattleNodeInfo.BattleId.ToString());
-			m_dcBase._0024OCE(1);
-			m_dcBase._0024LCE(_1);
-			m_dcBase._0024rCE(_1);
-			if (_1 != null)
+			m_compBasicBase._0024dkD(configDataMountainBattleInfo.PlayerExpReward, GameFunctionType.GameFunctionType_MountainBattle, mountainBattleNodeInfo.BattleId.ToString());
+			m_compBasicBase._0024DkD(-configDataMountainBattleInfo.EnergySuccess, GameFunctionType.GameFunctionType_MountainBattle, p3: true, mountainBattleNodeInfo.BattleId.ToString());
+			m_dcBase._0024feE(1);
+			m_dcBase._0024ceE(p5);
+			m_dcBase._0024HeE(p5);
+			if (p3 != null)
 			{
-				m_dcBase._0024PCE(_1.Count);
+				m_dcBase._0024geE(p3.Count);
 			}
-			int num = m_dcBase._0024FCE();
-			m_compBagBase._0024MhD(ItemType.ItemType_MountainArtifact, num, 1, GameFunctionType.GameFunctionType_MountainBattle);
-			if (_1 != null)
+			int p7 = m_dcBase._0024wDE();
+			m_compBagBase._0024OiD(ItemType.ItemType_MountainArtifact, p7, 1, GameFunctionType.GameFunctionType_MountainBattle);
+			if (p4 != null)
 			{
-				foreach (int item2 in _1)
+				foreach (int item2 in p4)
 				{
-					m_dcBase._0024JCE(item2);
+					m_dcBase._0024aeE(item2);
 				}
-				m_dcBase._0024NCE(_1.Count());
+				m_dcBase._0024eeE(p4.Count());
 			}
-			_0024iYD();
-			_0024cdc(_1);
+			_0024kZD();
+			_0024qDc(p6);
 		}
 		else
 		{
-			m_dcBase._0024gCE(-1);
-			m_compBasicBase._0024BjD(-configDataMountainBattleInfo.EnergyFail, GameFunctionType.GameFunctionType_MountainBattle, _1: true, mountainBattleNodeInfo.BattleId.ToString());
+			m_dcBase._0024WDE(-1);
+			m_compBasicBase._0024DkD(-configDataMountainBattleInfo.EnergyFail, GameFunctionType.GameFunctionType_MountainBattle, p3: true, mountainBattleNodeInfo.BattleId.ToString());
 		}
-		m_compBattleBase._0024pJd();
+		m_compBattleBase._0024rKd();
 	}
 
-	public void _0024iYD()
+	public void _0024kZD()
 	{
-		m_dcBase._0024HCE();
-		int num = m_dcBase._0024uCE(m_dcBase._0024zcE());
-		int num2 = m_dcBase._0024bCE();
+		m_dcBase._0024yDE();
+		int num = m_dcBase._0024KeE(m_dcBase._0024PDE());
+		int num2 = m_dcBase._0024RDE();
 		if (num2 > num)
 		{
-			m_dcBase._0024UCE(m_dcBase._0024zcE(), num2);
+			m_dcBase._0024leE(m_dcBase._0024PDE(), num2);
 		}
-		m_dcBase._0024BCE(num2 + 1);
-		if (m_dcBase._0024iCE() == null)
+		m_dcBase._0024sDE(num2 + 1);
+		if (m_dcBase._0024YDE() == null)
 		{
-			int num3 = m_dcBase._0024zcE();
-			_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new GameEventDefault(GameEventIdDefine.CompleteMountainChapter, num3));
+			int p = m_dcBase._0024PDE();
+			_0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe")._0024StD(new GameEventDefault(GameEventIdDefine.CompleteMountainChapter, p));
 		}
 	}
 
-	protected virtual IEnumerable<BagItem> _0024jie()
+	protected virtual IEnumerable<BagItem> _0024yje()
 	{
-		ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(m_dcBase._0024zcE());
+		ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(m_dcBase._0024PDE());
 		ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(configDataMountainInfo.Exchange);
 		int num = int.MaxValue;
 		foreach (ItemInfo item in configDataMountainItemInfo.Price)
 		{
-			BagItem bagItem = m_compBagBase._0024jhD<BagItem>(item.ItemType, item.ItemId);
+			BagItem bagItem = m_compBagBase._0024liD<BagItem>(item.ItemType, item.ItemId);
 			if (bagItem == null)
 			{
 				num = 0;
@@ -372,7 +372,7 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 		{
 			foreach (ItemInfo item2 in configDataMountainItemInfo.Price)
 			{
-				m_compBagBase._0024MhD(item2.ItemType, item2.ItemId, item2.Count * num, GameFunctionType.GameFunctionType_Mountain);
+				m_compBagBase._0024OiD(item2.ItemType, item2.ItemId, item2.Count * num, GameFunctionType.GameFunctionType_Mountain);
 				ItemInfo itemInfo = item2.Copy();
 				itemInfo.Count = item2.Count * num;
 				m_beforeExchangeItems.Add(itemInfo);
@@ -381,14 +381,14 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 		return EnumerableEmptyRefs.EmptyBagItems;
 	}
 
-	protected ItemInfo _0024zCc(int _1)
+	protected ItemInfo _0024nDc(int p1)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo == null)
 		{
 			return null;
 		}
-		ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(_1);
+		ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(p1);
 		if (configDataMountainItemInfo == null)
 		{
 			return null;
@@ -396,7 +396,7 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 		int num = int.MaxValue;
 		foreach (ItemInfo item in configDataMountainItemInfo.Price)
 		{
-			BagItem bagItem = m_compBagBase._0024jhD<BagItem>(item.ItemType, item.ItemId);
+			BagItem bagItem = m_compBagBase._0024liD<BagItem>(item.ItemType, item.ItemId);
 			if (bagItem == null)
 			{
 				num = 0;
@@ -416,20 +416,20 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 		return null;
 	}
 
-	public bool _0024IYD()
+	public bool _0024KZD()
 	{
-		int num = m_dcBase._0024uCE(m_dcBase._0024zcE());
-		if (m_dcBase._0024bCE() > num)
+		int num = m_dcBase._0024KeE(m_dcBase._0024PDE());
+		if (m_dcBase._0024RDE() > num)
 		{
 			return false;
 		}
-		MountainNodeInfo mountainNodeInfo = m_dcBase._0024iCE();
+		MountainNodeInfo mountainNodeInfo = m_dcBase._0024YDE();
 		if (!(mountainNodeInfo is MountainBattleNodeInfo mountainBattleNodeInfo))
 		{
 			return false;
 		}
 		ConfigDataMountainBattleInfo configDataMountainBattleInfo = ConfigDataLoader.Instance.GetConfigDataMountainBattleInfo(mountainBattleNodeInfo.BattleId);
-		if (configDataMountainBattleInfo.Type == MountainBattleNodeType.MountainBattleNodeType_Boss && !_0024KYD())
+		if (configDataMountainBattleInfo.Type == MountainBattleNodeType.MountainBattleNodeType_Boss && !_0024MZD())
 		{
 			return false;
 		}
@@ -441,65 +441,65 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 		}
 		if (intPair == null)
 		{
-			_0024HQB("十里山河战场找不到战力区间 nodeId:" + mountainBattleNodeInfo.NodeId);
+			_0024qrB("十里山河战场找不到战力区间 nodeId:" + mountainBattleNodeInfo.NodeId);
 			return false;
 		}
 		int num2 = (int)((float)configDataMountainBattleNodeInfo.Level / (float)intPair.Key * (float)intPair.Value * (float)configDataMountainBattleInfo.TriggerRatio / 100f);
-		return m_compCharacterBase._0024GMD() >= num2;
+		return m_compCharacterBase._0024IND() >= num2;
 	}
 
-	public bool _0024Jie(out int _1, int _1 = 0)
+	public bool _0024Yje(out int p1, int p2 = 0)
 	{
-		List<int> list = m_dcBase._0024jCE();
+		List<int> list = m_dcBase._0024ZDE();
 		if (list.Count == 0)
 		{
-			_1 = 6409;
+			p1 = 6409;
 			return false;
 		}
-		if (_1 > 0 && !list.Contains(_1))
+		if (p2 > 0 && !list.Contains(p2))
 		{
-			_1 = 6409;
+			p1 = 6409;
 			return false;
 		}
-		_1 = 0;
+		p1 = 0;
 		return true;
 	}
 
-	public void _0024kie(int _1 = 0)
+	public void _0024zje(int p1 = 0)
 	{
-		List<int> list = m_dcBase._0024jCE();
-		if (_1 > 0)
+		List<int> list = m_dcBase._0024ZDE();
+		if (p1 > 0)
 		{
-			m_dcBase._0024kCE(_1);
+			m_dcBase._0024AeE(p1);
 			return;
 		}
+		int p2 = 0;
 		int num = 0;
-		int num2 = 0;
 		foreach (int item in list)
 		{
-			int num3 = m_compCharacterBase._0024qmD(item)._0024dJC();
-			if (num3 > num2)
+			int num2 = m_compCharacterBase._0024snD(item)._0024AKC();
+			if (num2 > num)
 			{
-				num = item;
-				num2 = num3;
+				p2 = item;
+				num = num2;
 			}
 		}
-		m_dcBase._0024kCE(num);
+		m_dcBase._0024AeE(p2);
 	}
 
-	public bool _0024ZCc()
+	public bool _0024NDc()
 	{
-		DateTime dateTime = m_dcBase._0024aCE();
-		return m_compBasicBase._0024NTd() >= dateTime;
+		DateTime dateTime = m_dcBase._0024QDE();
+		return m_compBasicBase._0024PUd() >= dateTime;
 	}
 
-	public bool _0024Kie()
+	public bool _0024Zje()
 	{
-		if (m_dcBase._0024zcE() == 0)
+		if (m_dcBase._0024PDE() == 0)
 		{
 			return false;
 		}
-		ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(m_dcBase._0024zcE());
+		ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(m_dcBase._0024PDE());
 		if (configDataMountainInfo == null)
 		{
 			return false;
@@ -509,55 +509,55 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 		{
 			num += chapter.Nodes.Count;
 		}
-		if (m_dcBase._0024bCE() < num)
+		if (m_dcBase._0024RDE() < num)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024lie()
+	public void _0024aJe()
 	{
-		m_dcBase._0024TCE();
-		m_compBagBase._0024qhD(ItemType.ItemType_MountainArtifact, GameFunctionType.GameFunctionType_Mountain);
+		m_dcBase._0024keE();
+		m_compBagBase._0024siD(ItemType.ItemType_MountainArtifact, GameFunctionType.GameFunctionType_Mountain);
 		m_beforeExchangeItems.Clear();
 		m_afterExchangeItems.Clear();
 	}
 
-	public void _0024Lie(int _1)
+	public void _0024AJe(int p1)
 	{
-		m_dcBase._0024HCE();
-		m_dcBase._0024BCE(_1);
-		int num = m_dcBase._0024zcE();
-		if (_1 > m_dcBase._0024uCE(num))
+		m_dcBase._0024yDE();
+		m_dcBase._0024sDE(p1);
+		int p2 = m_dcBase._0024PDE();
+		if (p1 > m_dcBase._0024KeE(p2))
 		{
-			m_dcBase._0024UCE(num, _1);
+			m_dcBase._0024leE(p2, p1);
 		}
 	}
 
-	public DateTime _0024jYD()
+	public DateTime _0024lZD()
 	{
 		return m_mountainSystemNextRefreshTime;
 	}
 
-	public void _0024CFD(DateTime _1)
+	public void _0024EGD(DateTime p1)
 	{
-		m_mountainSystemNextRefreshTime = _1;
+		m_mountainSystemNextRefreshTime = p1;
 	}
 
-	private void _0024adc(ref List<int> _1, ref List<int> _1)
+	private void _0024oDc(ref List<int> p1, ref List<int> p2)
 	{
-		if (!(m_dcBase._0024iCE() is MountainBattleNodeInfo mountainBattleNodeInfo))
+		if (!(m_dcBase._0024YDE() is MountainBattleNodeInfo mountainBattleNodeInfo))
 		{
 			return;
 		}
 		List<int> list = new List<int>();
 		ConfigDataMountainBattleInfo configDataMountainBattleInfo = ConfigDataLoader.Instance.GetConfigDataMountainBattleInfo(mountainBattleNodeInfo.BattleId);
-		if (m_dcBase._0024ECE() && configDataMountainBattleInfo.AngryAssistId > 0)
+		if (m_dcBase._0024vDE() && configDataMountainBattleInfo.AngryAssistId > 0)
 		{
 			list.Add(configDataMountainBattleInfo.AngryAssistId);
 		}
-		foreach (BagItem item in m_compBagBase._0024khD<BagItem>(ItemType.ItemType_MountainArtifact))
+		foreach (BagItem item in m_compBagBase._0024miD<BagItem>(ItemType.ItemType_MountainArtifact))
 		{
 			ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(item.m_itemId);
 			if (configDataMountainItemInfo.Type == MountainItemType.MountainItemType_EnhanceBattle && configDataMountainItemInfo.FuncParam1 > 0 && (configDataMountainItemInfo.FuncParam2 || !list.Contains(configDataMountainItemInfo.FuncParam1)))
@@ -565,36 +565,36 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 				list.Add(configDataMountainItemInfo.FuncParam1);
 			}
 		}
-		list.AddRange(_0024JYD());
+		list.AddRange(_0024LZD());
 		foreach (int item2 in list)
 		{
 			ConfigDataMountainAssistCampInfo configDataMountainAssistCampInfo = ConfigDataLoader.Instance.GetConfigDataMountainAssistCampInfo(item2);
 			if (configDataMountainAssistCampInfo != null)
 			{
-				if (_1 != null && configDataMountainAssistCampInfo.ToAttacker)
+				if (p1 != null && configDataMountainAssistCampInfo.ToAttacker)
 				{
-					_1.Add(configDataMountainAssistCampInfo.AssistId);
+					p1.Add(configDataMountainAssistCampInfo.AssistId);
 				}
-				if (_1 != null && configDataMountainAssistCampInfo.ToDefender)
+				if (p2 != null && configDataMountainAssistCampInfo.ToDefender)
 				{
-					_1.Add(configDataMountainAssistCampInfo.AssistId);
+					p2.Add(configDataMountainAssistCampInfo.AssistId);
 				}
 			}
 		}
 	}
 
-	public IEnumerable<int> _0024JYD()
+	public IEnumerable<int> _0024LZD()
 	{
-		MountainNodeInfo mountainNodeInfo = m_dcBase._0024iCE();
+		MountainNodeInfo mountainNodeInfo = m_dcBase._0024YDE();
 		MountainBattleNodeInfo battleNode = mountainNodeInfo as MountainBattleNodeInfo;
 		if (battleNode == null)
 		{
 			return EnumerableEmptyRefs.EmptyInts;
 		}
 		List<int> list = new List<int>();
-		int num = m_dcBase._0024FCE();
+		int p = m_dcBase._0024wDE();
 		int replaceAssistId = battleNode.BattleAssistId;
-		ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(num);
+		ConfigDataMountainItemInfo configDataMountainItemInfo = ConfigDataLoader.Instance.GetConfigDataMountainItemInfo(p);
 		if (battleNode.BattleAssistId > 0)
 		{
 			list.Add(battleNode.BattleAssistId);
@@ -624,10 +624,10 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 		return list;
 	}
 
-	private List<ParticularBufInfo> _0024Adc()
+	private List<ParticularBufInfo> _0024ODc()
 	{
 		List<ParticularBufInfo> list = new List<ParticularBufInfo>();
-		foreach (KeyValuePair<int, int> item2 in m_dcBase._0024mCE())
+		foreach (KeyValuePair<int, int> item2 in m_dcBase._0024CeE())
 		{
 			ParticularBufInfo item = new ParticularBufInfo
 			{
@@ -640,67 +640,67 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 		return list;
 	}
 
-	public List<int> _0024kYD()
+	public List<int> _0024mZD()
 	{
-		return m_dcBase._0024jCE();
+		return m_dcBase._0024ZDE();
 	}
 
-	public bool _0024KYD()
+	public bool _0024MZD()
 	{
-		int num = m_dcBase._0024vCE(m_dcBase._0024iCE().NodeId);
+		int num = m_dcBase._0024LeE(m_dcBase._0024YDE().NodeId);
 		if (num == 0)
 		{
 			return false;
 		}
-		return _0024fQB()._0024XpD(RectificationFunctionType.AddMountainBossFree) >= num;
+		return _0024NrB()._0024ZqD(RectificationFunctionType.AddMountainBossFree) >= num;
 	}
 
-	public bool _0024lYD(out int _1, out int _1, out List<int> _1)
+	public bool _0024nZD(out int p1, out int p2, out List<int> p3)
 	{
-		_1 = 0;
-		_1 = null;
-		int num = m_dcBase._0024zcE();
+		p2 = 0;
+		p3 = null;
+		int num = m_dcBase._0024PDE();
 		if (num == 0)
 		{
-			_1 = 6414;
+			p1 = 6414;
 			return false;
 		}
-		if (m_dcBase._0024iCE() == null)
+		if (m_dcBase._0024YDE() == null)
 		{
-			_1 = 6411;
+			p1 = 6411;
 			return false;
 		}
 		ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(num);
 		if (configDataMountainInfo == null)
 		{
-			_1 = 6401;
+			p1 = 6401;
 			return false;
 		}
-		if (configDataMountainInfo.Level > m_dcBase._0024VCE())
+		if (configDataMountainInfo.Level > m_dcBase._0024meE())
 		{
-			_1 = 6415;
+			p1 = 6415;
 			return false;
 		}
-		IHomeBuilding homeBuilding = _0024Ynb._0024zAe<IHomeBuilding>(HomeBuildingType.HomeBuildingType_Mountain);
+		IHomeBuilding homeBuilding = _0024wNb._0024bce<IHomeBuilding>(HomeBuildingType.HomeBuildingType_Mountain);
 		if (homeBuilding == null)
 		{
-			_1 = 6415;
+			p1 = 6415;
 			return false;
 		}
-		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_MountainSweepNeedHomeBuildingLevel;
-		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
+		ConfigableConstId p4 = ConfigableConstId.ConfigableConstId_MountainSweepNeedHomeBuildingLevel;
+		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(p4);
 		if (homeBuilding.GetLevel() < configDataConfigableConstInt)
 		{
-			_1 = 6415;
+			p1 = 6415;
 			return false;
 		}
-		if (m_compBagBase._0024QhD(BagType.BagType_EnchantmentScroll))
+		if (m_compBagBase._0024SiD(BagType.BagType_EnchantmentScroll))
 		{
-			_1 = 3018;
+			p1 = 3018;
 			return false;
 		}
-		int i = m_dcBase._0024bCE();
-		for (List<MountainNodeInfo> list = m_dcBase._0024ICE(); i < list.Count; i++)
+		int i = m_dcBase._0024RDE();
+		for (List<MountainNodeInfo> list = m_dcBase._0024zDE(); i < list.Count; i++)
 		{
 			MountainNodeInfo mountainNodeInfo = list.get_Item(i);
 			if (mountainNodeInfo == null)
@@ -717,16 +717,16 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 				ConfigDataMountainBattleNodeInfo configDataMountainBattleNodeInfo = ConfigDataLoader.Instance.GetConfigDataMountainBattleNodeInfo(mountainBattleNodeInfo.NodeId);
 				if (configDataMountainBattleNodeInfo == null)
 				{
-					_1 = -111;
+					p1 = -111;
 					return false;
 				}
 				ConfigDataMountainBattleInfo configDataMountainBattleInfo = ConfigDataLoader.Instance.GetConfigDataMountainBattleInfo(mountainBattleNodeInfo.BattleId);
 				if (configDataMountainBattleInfo == null)
 				{
-					_1 = -111;
+					p1 = -111;
 					return false;
 				}
-				_1 += configDataMountainBattleInfo.EnergySuccess;
+				p2 += configDataMountainBattleInfo.EnergySuccess;
 				num2 = configDataMountainBattleNodeInfo.Reward;
 			}
 			else
@@ -734,256 +734,256 @@ public class GamePlayerCompMountainBase(IGamePlayerCompOwner _1) : GamePlayerCom
 				ConfigDataMountainEventNodeInfo configDataMountainEventNodeInfo = ConfigDataLoader.Instance.GetConfigDataMountainEventNodeInfo(mountainNodeInfo.NodeId);
 				if (configDataMountainEventNodeInfo == null)
 				{
-					_1 = -111;
+					p1 = -111;
 					return false;
 				}
 				num2 = configDataMountainEventNodeInfo.SweepDropId;
 			}
-			if (_1 == null)
+			if (p3 == null)
 			{
-				_1 = new List<int>();
+				p3 = new List<int>();
 			}
 			if (num2 > 0)
 			{
-				_1.Add(num2);
+				p3.Add(num2);
 			}
 		}
-		if (!m_compBasicBase._0024ZiD(_1))
+		if (!m_compBasicBase._0024BJD(p2))
 		{
-			_1 = 2005;
+			p1 = 2005;
 			return false;
 		}
-		_1 = 0;
+		p1 = 0;
 		return true;
 	}
 
-	public static DateTime _0024bdc(DateTime _1)
+	public static DateTime _0024pDc(DateTime p1)
 	{
-		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_MountainRefreshSeasonHour;
-		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
-		DateTime dateTime = _1;
-		if (_1.DayOfWeek == DayOfWeek.Sunday)
+		ConfigableConstId p2 = ConfigableConstId.ConfigableConstId_MountainRefreshSeasonHour;
+		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(p2);
+		DateTime dateTime = p1;
+		if (p1.DayOfWeek == DayOfWeek.Sunday)
 		{
-			dateTime = _1.AddDays(1.0);
+			dateTime = p1.AddDays(1.0);
 			return new DateTime(dateTime.Year, dateTime.Month, dateTime.Day, configDataConfigableConstInt, 0, 0);
 		}
-		if (_1.DayOfWeek == DayOfWeek.Monday && _1.Hour < configDataConfigableConstInt)
+		if (p1.DayOfWeek == DayOfWeek.Monday && p1.Hour < configDataConfigableConstInt)
 		{
-			return new DateTime(_1.Year, _1.Month, _1.Day, configDataConfigableConstInt, 0, 0);
+			return new DateTime(p1.Year, p1.Month, p1.Day, configDataConfigableConstInt, 0, 0);
 		}
-		int num = (int)(7 - (_1.DayOfWeek - 1));
-		dateTime = _1.AddDays(num);
+		int num = (int)(7 - (p1.DayOfWeek - 1));
+		dateTime = p1.AddDays(num);
 		return new DateTime(dateTime.Year, dateTime.Month, dateTime.Day, configDataConfigableConstInt, 0, 0);
 	}
 
-	protected void _0024Bdc(int _1, List<BagItem> _1)
+	protected void _0024PDc(int p1, List<BagItem> p2)
 	{
-		m_dcBase._0024HCE();
-		m_dcBase._0024cCE();
-		m_dcBase._0024LCE(_1);
-		int num = m_dcBase._0024zcE();
-		m_compBasicBase._0024BjD(-_1, GameFunctionType.GameFunctionType_Mountain, _1: false, num.ToString());
-		_0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe")._0024QsD(new GameEventDefault(GameEventIdDefine.CompleteMountainChapter, num));
+		m_dcBase._0024yDE();
+		m_dcBase._0024SDE();
+		m_dcBase._0024ceE(p2);
+		int p3 = m_dcBase._0024PDE();
+		m_compBasicBase._0024DkD(-p1, GameFunctionType.GameFunctionType_Mountain, p3: false, p3.ToString());
+		_0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe")._0024StD(new GameEventDefault(GameEventIdDefine.CompleteMountainChapter, p3));
 	}
 
-	private void _0024cdc(int _1)
+	private void _0024qDc(int p1)
 	{
-		if (m_dcBase._0024iCE() != null)
+		if (m_dcBase._0024YDE() != null)
 		{
-			_0024gQB("CheckMountainCanSweep failed, not all node finished, node index:{0}", m_dcBase._0024bCE());
+			_0024OrB("CheckMountainCanSweep failed, not all node finished, node index:{0}", m_dcBase._0024RDE());
 			return;
 		}
-		int num = m_dcBase._0024zcE();
+		int num = m_dcBase._0024PDE();
 		ConfigDataMountainInfo configDataMountainInfo = ConfigDataLoader.Instance.GetConfigDataMountainInfo(num);
 		if (configDataMountainInfo == null)
 		{
-			_0024gQB("CheckMountainCanSweep failed, cannot find mountain info, mountain id:{0}", num);
+			_0024OrB("CheckMountainCanSweep failed, cannot find mountain info, mountain id:{0}", num);
 			return;
 		}
-		if (configDataMountainInfo.Level <= m_dcBase._0024VCE())
+		if (configDataMountainInfo.Level <= m_dcBase._0024meE())
 		{
-			_0024gQB("CheckMountainCanSweep failed, mountain level:{0} <= sweep level:{1}", configDataMountainInfo.Level, m_dcBase._0024VCE());
+			_0024OrB("CheckMountainCanSweep failed, mountain level:{0} <= sweep level:{1}", configDataMountainInfo.Level, m_dcBase._0024meE());
 			return;
 		}
-		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_MountainSweepNeedBattleTurnCount;
-		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
-		if (_1 > configDataConfigableConstInt)
+		ConfigableConstId p2 = ConfigableConstId.ConfigableConstId_MountainSweepNeedBattleTurnCount;
+		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(p2);
+		if (p1 > configDataConfigableConstInt)
 		{
-			_0024gQB("CheckMountainCanSweep failed, battle turn count:{0} > need:{1}", _1, configDataConfigableConstInt);
+			_0024OrB("CheckMountainCanSweep failed, battle turn count:{0} > need:{1}", p1, configDataConfigableConstInt);
 		}
 		else
 		{
-			m_dcBase._0024wCE(configDataMountainInfo.Level);
+			m_dcBase._0024MeE(configDataMountainInfo.Level);
 		}
 	}
 
-	private IEnumerable<BattleType> _0024mie()
+	private IEnumerable<BattleType> _0024bJe()
 	{
 		return new List<BattleType> { BattleType.BattleType_Mountain };
 	}
 
-	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Pkd()
+	IEnumerable<BattleType> ICustomizedProviderForBattle._0024Rld()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $mie
-		return this._0024mie();
+		//ILSpy generated this explicit interface implementation from .override directive in $bJe
+		return this._0024bJe();
 	}
 
-	private bool _0024Mie(BattleType _1, out int _1)
+	private bool _0024BJe(BattleType p1, out int p2)
 	{
-		if (_1 == BattleType.BattleType_Mountain)
+		if (p1 == BattleType.BattleType_Mountain)
 		{
-			_1 = 0;
+			p2 = 0;
 			return true;
 		}
-		_1 = 4181;
+		p2 = 4181;
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024qkd(BattleType _1, out int _1)
+	bool ICustomizedProviderForBattle._0024sld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Mie
-		return this._0024Mie(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $BJe
+		return this._0024BJe(p1, out p2);
 	}
 
-	private IEnumerable<int> _0024nie(BattleType _1)
+	private IEnumerable<int> _0024cJe(BattleType p1)
 	{
-		return _0024kYD();
+		return _0024mZD();
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024Qkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024Sld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $nie
-		return this._0024nie(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $cJe
+		return this._0024cJe(p1);
 	}
 
-	private BattleBase _0024Nie(BattleType _1, IPropertiesCalculaterPool _1)
+	private BattleBase _0024CJe(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		return new Battle4SinglePlayer(_1);
+		return new Battle4SinglePlayer(p2);
 	}
 
-	BattleBase ICustomizedProviderForBattle._0024rkd(BattleType _1, IPropertiesCalculaterPool _1)
+	BattleBase ICustomizedProviderForBattle._0024tld(BattleType p1, IPropertiesCalculaterPool p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Nie
-		return this._0024Nie(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $CJe
+		return this._0024CJe(p1, p2);
 	}
 
-	private void _0024oie(BattleType _1)
+	private void _0024dJe(BattleType p1)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Rkd(BattleType _1)
+	void ICustomizedProviderForBattle._0024Tld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $oie
-		this._0024oie(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $dJe
+		this._0024dJe(p1);
 	}
 
-	private void _0024Oie(BattleType _1, out int _1)
+	private void _0024DJe(BattleType p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 	}
 
-	void ICustomizedProviderForBattle._0024skd(BattleType _1, out int _1)
+	void ICustomizedProviderForBattle._0024uld(BattleType p1, out int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Oie
-		this._0024Oie(_1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $DJe
+		this._0024DJe(p1, out p2);
 	}
 
-	private BattleCamp _0024pie(BattleType _1)
+	private BattleCamp _0024eJe(BattleType p1)
 	{
 		return BattleCamp.Attack;
 	}
 
-	BattleCamp ICustomizedProviderForBattle._0024Skd(BattleType _1)
+	BattleCamp ICustomizedProviderForBattle._0024Uld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $pie
-		return this._0024pie(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $eJe
+		return this._0024eJe(p1);
 	}
 
-	private bool _0024Pie(BattleType _1)
+	private bool _0024EJe(BattleType p1)
 	{
 		return false;
 	}
 
-	bool ICustomizedProviderForBattle._0024tkd(BattleType _1)
+	bool ICustomizedProviderForBattle._0024vld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Pie
-		return this._0024Pie(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $EJe
+		return this._0024EJe(p1);
 	}
 
-	private bool _0024qie(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	private bool _0024fJe(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	bool ICustomizedProviderForBattle._0024Tkd(BattleType _1, List<PlayerTeamBattleFormationInfo.Item> _1, out int _1)
+	bool ICustomizedProviderForBattle._0024Vld(BattleType p1, List<PlayerTeamBattleFormationInfo.Item> p2, out int p3)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $qie
-		return this._0024qie(_1, _1, out _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $fJe
+		return this._0024fJe(p1, p2, out p3);
 	}
 
-	public bool _0024wjd(BattleType _1)
+	public bool _0024ykd(BattleType p1)
 	{
 		return false;
 	}
 
-	public bool _0024Wjd(BattleType _1, int _1, out int _1)
+	public bool _0024Ykd(BattleType p1, int p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	private void _0024Qie(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	private void _0024FJe(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024ukd(BattleType _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1, ref Dictionary<int, int> _1)
+	void ICustomizedProviderForBattle._0024wld(BattleType p1, ref Dictionary<int, int> p2, ref Dictionary<int, int> p3, ref Dictionary<int, int> p4, ref Dictionary<int, int> p5)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Qie
-		this._0024Qie(_1, ref _1, ref _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $FJe
+		this._0024FJe(p1, ref p2, ref p3, ref p4, ref p5);
 	}
 
-	private void _0024rie(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	private void _0024gJe(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
 	}
 
-	void ICustomizedProviderForBattle._0024Ukd(BattleType _1, ref PlayerEnvironmentInfo _1, ref int _1, params int[] _1)
+	void ICustomizedProviderForBattle._0024Wld(BattleType p1, ref PlayerEnvironmentInfo p2, ref int p3, params int[] p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $rie
-		this._0024rie(_1, ref _1, ref _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $gJe
+		this._0024gJe(p1, ref p2, ref p3, p4);
 	}
 
-	private void _0024Rie(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	private void _0024GJe(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
-		if (_1 != null)
+		if (p3 != null)
 		{
-			_1.AddRange(_0024Adc());
+			p3.AddRange(_0024ODc());
 		}
 	}
 
-	void ICustomizedProviderForBattle._0024vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<ParticularBufInfo> _1, ref List<ParticularBufInfo> _1)
+	void ICustomizedProviderForBattle._0024xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<ParticularBufInfo> p3, ref List<ParticularBufInfo> p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Rie
-		this._0024Rie(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $GJe
+		this._0024GJe(p1, p2, ref p3, ref p4);
 	}
 
-	private void _0024sie(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	private void _0024hJe(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
 	{
-		_0024adc(ref _1, ref _1);
+		_0024oDc(ref p3, ref p4);
 	}
 
-	void ICustomizedProviderForBattle._0024Vkd(BattleType _1, List<PlayerTeamBattleFormationInfo> _1, ref List<int> _1, ref List<int> _1)
+	void ICustomizedProviderForBattle._0024Xld(BattleType p1, List<PlayerTeamBattleFormationInfo> p2, ref List<int> p3, ref List<int> p4)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $sie
-		this._0024sie(_1, _1, ref _1, ref _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $hJe
+		this._0024hJe(p1, p2, ref p3, ref p4);
 	}
 
-	private IEnumerable<int> _0024Sie(BattleType _1)
+	private IEnumerable<int> _0024HJe(BattleType p1)
 	{
 		return EnumerableEmptyRefs.EmptyInts;
 	}
 
-	IEnumerable<int> ICustomizedProviderForBattle._0024wkd(BattleType _1)
+	IEnumerable<int> ICustomizedProviderForBattle._0024yld(BattleType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $Sie
-		return this._0024Sie(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $HJe
+		return this._0024HJe(p1);
 	}
 }

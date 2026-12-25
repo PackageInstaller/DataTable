@@ -42,39 +42,39 @@ public class VoucherMessageBoxUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_useVoucherBtn.AddClickListener(() =>
 		{
-			OnChooseVoucherBtnClick(_1: true);
+			OnChooseVoucherBtnClick(p1: true);
 		});
 		m_notUseBtn.AddClickListener(() =>
 		{
-			OnChooseVoucherBtnClick(_1: false);
+			OnChooseVoucherBtnClick(p1: false);
 		});
 		m_confirmBtn.AddClickListener(OnConfirmBtnClick);
 		m_cancelBtn.AddClickListener(OnCancelBtnClick);
 	}
 
-	public void ShowUI(int _1, bool _1 = true)
+	public void ShowUI(int p1, bool p2 = true)
 	{
-		m_showPrice.SetTextSafely(_1);
-		OnChooseVoucherBtnClick(_1);
+		m_showPrice.SetTextSafely(p1);
+		OnChooseVoucherBtnClick(p2);
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void Close(Action _1 = null)
+	public void Close(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void OnChooseVoucherBtnClick(bool _1)
+	private void OnChooseVoucherBtnClick(bool p1)
 	{
-		m_use = _1;
-		m_useVoucherState.SetToUIStateExtra(_1 ? "Agree" : "None");
-		m_notUseState.SetToUIStateExtra(_1 ? "None" : "Agree");
+		m_use = p1;
+		m_useVoucherState.SetToUIStateExtra(p1 ? "Agree" : "None");
+		m_notUseState.SetToUIStateExtra(p1 ? "None" : "Agree");
 	}
 
 	private void OnConfirmBtnClick()

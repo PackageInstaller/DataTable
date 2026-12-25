@@ -6,23 +6,23 @@ public class DramaDelayTime : DramaBase
 
 	private float mfTick;
 
-	public override bool TryGet(string _1, ref float _1)
+	public override bool TryGet(string p1, ref float p2)
 	{
-		if (_1 != null && _1 == "duration")
+		if (p1 != null && p1 == "duration")
 		{
-			_1 = mfDuration;
+			p2 = mfDuration;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override void Set(string _1, float _1)
+	public override void Set(string p1, float p2)
 	{
-		if (_1 != null && _1 == "duration")
+		if (p1 != null && p1 == "duration")
 		{
-			mfDuration = _1;
+			mfDuration = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -35,9 +35,9 @@ public class DramaDelayTime : DramaBase
 		base.OnStart();
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
-		mfTick += _1;
+		mfTick += p1;
 		if (mfTick > mfDuration)
 		{
 			mbCheckEnd = true;

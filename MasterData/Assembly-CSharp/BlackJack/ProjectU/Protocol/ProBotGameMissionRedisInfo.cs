@@ -88,14 +88,14 @@ public sealed class ProBotGameMissionRedisInfo : IMessage<ProBotGameMissionRedis
 	}
 
 	[DebuggerNonUserCode]
-	public ProBotGameMissionRedisInfo(ProBotGameMissionRedisInfo _1)
+	public ProBotGameMissionRedisInfo(ProBotGameMissionRedisInfo p1)
 		: this()
 	{
-		UserIds_ = _1.UserIds_.Clone();
-		Id_ = _1.Id_;
-		IsComplete_ = _1.IsComplete_;
-		TotalUsers_ = _1.TotalUsers_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserIds_ = p1.UserIds_.Clone();
+		Id_ = p1.Id_;
+		IsComplete_ = p1.IsComplete_;
+		TotalUsers_ = p1.TotalUsers_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProBotGameMissionRedisInfo : IMessage<ProBotGameMissionRedis
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBotGameMissionRedisInfo);
+		return Equals(p1 as ProBotGameMissionRedisInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBotGameMissionRedisInfo _1)
+	public bool Equals(ProBotGameMissionRedisInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!UserIds_.Equals(_1.UserIds_))
+		if (!UserIds_.Equals(p1.UserIds_))
 		{
 			return false;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (IsComplete != _1.IsComplete)
+		if (IsComplete != p1.IsComplete)
 		{
 			return false;
 		}
-		if (TotalUsers != _1.TotalUsers)
+		if (TotalUsers != p1.TotalUsers)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProBotGameMissionRedisInfo : IMessage<ProBotGameMissionRedis
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		UserIds_.WriteTo(_1, _repeated_UserIds_codec);
+		UserIds_.WriteTo(p1, _repeated_UserIds_codec);
 		if (Id != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Id);
 		}
 		if (IsComplete)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsComplete);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsComplete);
 		}
 		if (TotalUsers != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TotalUsers);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TotalUsers);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,49 +220,49 @@ public sealed class ProBotGameMissionRedisInfo : IMessage<ProBotGameMissionRedis
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBotGameMissionRedisInfo _1)
+	public void MergeFrom(ProBotGameMissionRedisInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			UserIds_.Add(_1.UserIds_);
-			if (_1.Id != 0)
+			UserIds_.Add(p1.UserIds_);
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.IsComplete)
+			if (p1.IsComplete)
 			{
-				IsComplete = _1.IsComplete;
+				IsComplete = p1.IsComplete;
 			}
-			if (_1.TotalUsers != 0)
+			if (p1.TotalUsers != 0)
 			{
-				TotalUsers = _1.TotalUsers;
+				TotalUsers = p1.TotalUsers;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserIds_.AddEntriesFrom(_1, _repeated_UserIds_codec);
+				UserIds_.AddEntriesFrom(p1, _repeated_UserIds_codec);
 				break;
 			case 16u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 24u:
-				IsComplete = _1.ReadBool();
+				IsComplete = p1.ReadBool();
 				break;
 			case 32u:
-				TotalUsers = _1.ReadInt32();
+				TotalUsers = p1.ReadInt32();
 				break;
 			}
 		}

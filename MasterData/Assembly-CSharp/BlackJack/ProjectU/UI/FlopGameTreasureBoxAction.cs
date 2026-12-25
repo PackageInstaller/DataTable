@@ -26,7 +26,7 @@ public class FlopGameTreasureBoxAction : FlopGameAction
 				FlopGameGridItemUIController flopGameGridItemUIController = flopGameUITask.GetCurGridCtrl().GetItemCtrlByGrid(classParam.Pos) as FlopGameGridItemUIController;
 				if (flopGameGridItemUIController != null)
 				{
-					Singleton<EventManager>.Instance._0024WNb(EventID.FlopGame_ShowRewardTips, classParam.Pos._0024yEb().ToString(), flopGameGridItemUIController.transform.position, list);
+					Singleton<EventManager>.Instance._0024COb(EventID.FlopGame_ShowRewardTips, classParam.Pos._0024eFb().ToString(), flopGameGridItemUIController.transform.position, list);
 					if (structParam)
 					{
 						flopGameGridItemUIController.ShowEventDisAppear(null);
@@ -41,11 +41,11 @@ public class FlopGameTreasureBoxAction : FlopGameAction
 			else
 			{
 				End();
-				Singleton<EventManager>.Instance._0024WNb(EventID.FlopGame_ShowRewardTips, "Zero", Vector3.zero, list);
+				Singleton<EventManager>.Instance._0024COb(EventID.FlopGame_ShowRewardTips, "Zero", Vector3.zero, list);
 			}
 			if (FlopGameUtils.HasGateFishCoin(list))
 			{
-				flopGameUITask.MainCtrl.UpdateCurrencyCtrl(_1: true);
+				flopGameUITask.MainCtrl.UpdateCurrencyCtrl(p1: true);
 			}
 		}
 		else

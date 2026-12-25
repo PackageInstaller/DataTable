@@ -24,21 +24,21 @@ public class InBattleAffixItemUIController : UIControllerBase
 	[AutoBind("./Image", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_icon;
 
-	public void Show(int _1, int _1, bool _1, bool _1 = true)
+	public void Show(int p1, int p2, bool p3, bool p4 = true)
 	{
-		m_valueText.text = BuddhaHelper._0024snB(_1, _1).ToString();
-		string text = (_1 ? "Help" : "Hard");
-		if (!m_stateCtrl.CheckCurrentUIState(text))
+		m_valueText.text = BuddhaHelper._0024AoB(p1, p2).ToString();
+		string p5 = (p3 ? "Help" : "Hard");
+		if (!m_stateCtrl.CheckCurrentUIState(p5))
 		{
-			m_stateCtrl.SetToUIStateExtra(text, false, false);
+			m_stateCtrl.SetToUIStateExtra(p5, p2: false, p3: false);
 		}
-		if (m_affixId != _1)
+		if (m_affixId != p2)
 		{
-			ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(_1);
+			ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(p2);
 			if (configDataBuddhaAffixInfo != null)
 			{
-				m_affixId = _1;
-				m_descText.text = ConfigDataUtils._0024MGb(configDataBuddhaAffixInfo.BuddhaAffixInfoStrKey);
+				m_affixId = p2;
+				m_descText.text = ConfigDataUtils._0024Shb(configDataBuddhaAffixInfo.BuddhaAffixInfoStrKey);
 				m_icon.sprite = AssetUtility.GetSprite(configDataBuddhaAffixInfo.Icon);
 			}
 		}

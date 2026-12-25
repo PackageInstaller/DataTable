@@ -131,17 +131,17 @@ public sealed class JiuruTowerDataSectionNtf : IMessage<JiuruTowerDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public JiuruTowerDataSectionNtf(JiuruTowerDataSectionNtf _1)
+	public JiuruTowerDataSectionNtf(JiuruTowerDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		MainChallengeTimes_ = _1.MainChallengeTimes_;
-		PropertyChallengeTimes_ = _1.PropertyChallengeTimes_;
-		TowerLevels_ = _1.TowerLevels_.Clone();
-		Formations_ = _1.Formations_.Clone();
-		MainLeftChallengeTimes_ = _1.MainLeftChallengeTimes_;
-		PropertyLeftChallengeTimes_ = _1.PropertyLeftChallengeTimes_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		MainChallengeTimes_ = p1.MainChallengeTimes_;
+		PropertyChallengeTimes_ = p1.PropertyChallengeTimes_;
+		TowerLevels_ = p1.TowerLevels_.Clone();
+		Formations_ = p1.Formations_.Clone();
+		MainLeftChallengeTimes_ = p1.MainLeftChallengeTimes_;
+		PropertyLeftChallengeTimes_ = p1.PropertyLeftChallengeTimes_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,51 +151,51 @@ public sealed class JiuruTowerDataSectionNtf : IMessage<JiuruTowerDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as JiuruTowerDataSectionNtf);
+		return Equals(p1 as JiuruTowerDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(JiuruTowerDataSectionNtf _1)
+	public bool Equals(JiuruTowerDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (MainChallengeTimes != _1.MainChallengeTimes)
+		if (MainChallengeTimes != p1.MainChallengeTimes)
 		{
 			return false;
 		}
-		if (PropertyChallengeTimes != _1.PropertyChallengeTimes)
+		if (PropertyChallengeTimes != p1.PropertyChallengeTimes)
 		{
 			return false;
 		}
-		if (!TowerLevels.Equals(_1.TowerLevels))
+		if (!TowerLevels.Equals(p1.TowerLevels))
 		{
 			return false;
 		}
-		if (!Formations.Equals(_1.Formations))
+		if (!Formations.Equals(p1.Formations))
 		{
 			return false;
 		}
-		if (MainLeftChallengeTimes != _1.MainLeftChallengeTimes)
+		if (MainLeftChallengeTimes != p1.MainLeftChallengeTimes)
 		{
 			return false;
 		}
-		if (PropertyLeftChallengeTimes != _1.PropertyLeftChallengeTimes)
+		if (PropertyLeftChallengeTimes != p1.PropertyLeftChallengeTimes)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,38 +238,38 @@ public sealed class JiuruTowerDataSectionNtf : IMessage<JiuruTowerDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (MainChallengeTimes != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(MainChallengeTimes);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(MainChallengeTimes);
 		}
 		if (PropertyChallengeTimes != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PropertyChallengeTimes);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PropertyChallengeTimes);
 		}
-		TowerLevels_.WriteTo(_1, _map_TowerLevels_codec);
-		Formations_.WriteTo(_1, _map_Formations_codec);
+		TowerLevels_.WriteTo(p1, _map_TowerLevels_codec);
+		Formations_.WriteTo(p1, _map_Formations_codec);
 		if (MainLeftChallengeTimes != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MainLeftChallengeTimes);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MainLeftChallengeTimes);
 		}
 		if (PropertyLeftChallengeTimes != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(PropertyLeftChallengeTimes);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(PropertyLeftChallengeTimes);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,67 +307,67 @@ public sealed class JiuruTowerDataSectionNtf : IMessage<JiuruTowerDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(JiuruTowerDataSectionNtf _1)
+	public void MergeFrom(JiuruTowerDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.MainChallengeTimes != 0)
+			if (p1.MainChallengeTimes != 0)
 			{
-				MainChallengeTimes = _1.MainChallengeTimes;
+				MainChallengeTimes = p1.MainChallengeTimes;
 			}
-			if (_1.PropertyChallengeTimes != 0)
+			if (p1.PropertyChallengeTimes != 0)
 			{
-				PropertyChallengeTimes = _1.PropertyChallengeTimes;
+				PropertyChallengeTimes = p1.PropertyChallengeTimes;
 			}
-			TowerLevels_.Add(_1.TowerLevels_);
-			Formations_.Add(_1.Formations_);
-			if (_1.MainLeftChallengeTimes != 0)
+			TowerLevels_.Add(p1.TowerLevels_);
+			Formations_.Add(p1.Formations_);
+			if (p1.MainLeftChallengeTimes != 0)
 			{
-				MainLeftChallengeTimes = _1.MainLeftChallengeTimes;
+				MainLeftChallengeTimes = p1.MainLeftChallengeTimes;
 			}
-			if (_1.PropertyLeftChallengeTimes != 0)
+			if (p1.PropertyLeftChallengeTimes != 0)
 			{
-				PropertyLeftChallengeTimes = _1.PropertyLeftChallengeTimes;
+				PropertyLeftChallengeTimes = p1.PropertyLeftChallengeTimes;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 16u:
-				MainChallengeTimes = _1.ReadInt32();
+				MainChallengeTimes = p1.ReadInt32();
 				break;
 			case 24u:
-				PropertyChallengeTimes = _1.ReadInt32();
+				PropertyChallengeTimes = p1.ReadInt32();
 				break;
 			case 34u:
-				TowerLevels_.AddEntriesFrom(_1, _map_TowerLevels_codec);
+				TowerLevels_.AddEntriesFrom(p1, _map_TowerLevels_codec);
 				break;
 			case 42u:
-				Formations_.AddEntriesFrom(_1, _map_Formations_codec);
+				Formations_.AddEntriesFrom(p1, _map_Formations_codec);
 				break;
 			case 48u:
-				MainLeftChallengeTimes = _1.ReadInt32();
+				MainLeftChallengeTimes = p1.ReadInt32();
 				break;
 			case 56u:
-				PropertyLeftChallengeTimes = _1.ReadInt32();
+				PropertyLeftChallengeTimes = p1.ReadInt32();
 				break;
 			}
 		}

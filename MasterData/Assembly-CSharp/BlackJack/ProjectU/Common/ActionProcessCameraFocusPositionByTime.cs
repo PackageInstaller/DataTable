@@ -10,8 +10,8 @@ public class ActionProcessCameraFocusPositionByTime : ActionProcess
 
 	public bool m_immediatelyEnd;
 
-	public ActionProcessCameraFocusPositionByTime(int _1)
-		: base(_1)
+	public ActionProcessCameraFocusPositionByTime(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_CameraFocusPositionByTime;
 	}

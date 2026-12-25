@@ -88,14 +88,14 @@ public sealed class ProAbysslChallengeOpenLevelInfo : IMessage<ProAbysslChalleng
 	}
 
 	[DebuggerNonUserCode]
-	public ProAbysslChallengeOpenLevelInfo(ProAbysslChallengeOpenLevelInfo _1)
+	public ProAbysslChallengeOpenLevelInfo(ProAbysslChallengeOpenLevelInfo p1)
 		: this()
 	{
-		LevelId_ = _1.LevelId_;
-		AffixIds_ = _1.AffixIds_.Clone();
-		StartTime_ = _1.StartTime_;
-		EndTime_ = _1.EndTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LevelId_ = p1.LevelId_;
+		AffixIds_ = p1.AffixIds_.Clone();
+		StartTime_ = p1.StartTime_;
+		EndTime_ = p1.EndTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProAbysslChallengeOpenLevelInfo : IMessage<ProAbysslChalleng
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProAbysslChallengeOpenLevelInfo);
+		return Equals(p1 as ProAbysslChallengeOpenLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProAbysslChallengeOpenLevelInfo _1)
+	public bool Equals(ProAbysslChallengeOpenLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (!AffixIds_.Equals(_1.AffixIds_))
+		if (!AffixIds_.Equals(p1.AffixIds_))
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProAbysslChallengeOpenLevelInfo : IMessage<ProAbysslChalleng
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(LevelId);
 		}
-		AffixIds_.WriteTo(_1, _repeated_AffixIds_codec);
+		AffixIds_.WriteTo(p1, _repeated_AffixIds_codec);
 		if (StartTime != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(StartTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(StartTime);
 		}
 		if (EndTime != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(EndTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(EndTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,50 +220,50 @@ public sealed class ProAbysslChallengeOpenLevelInfo : IMessage<ProAbysslChalleng
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProAbysslChallengeOpenLevelInfo _1)
+	public void MergeFrom(ProAbysslChallengeOpenLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.LevelId != 0)
+			if (p1.LevelId != 0)
 			{
-				LevelId = _1.LevelId;
+				LevelId = p1.LevelId;
 			}
-			AffixIds_.Add(_1.AffixIds_);
-			if (_1.StartTime != 0L)
+			AffixIds_.Add(p1.AffixIds_);
+			if (p1.StartTime != 0L)
 			{
-				StartTime = _1.StartTime;
+				StartTime = p1.StartTime;
 			}
-			if (_1.EndTime != 0L)
+			if (p1.EndTime != 0L)
 			{
-				EndTime = _1.EndTime;
+				EndTime = p1.EndTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				AffixIds_.AddEntriesFrom(_1, _repeated_AffixIds_codec);
+				AffixIds_.AddEntriesFrom(p1, _repeated_AffixIds_codec);
 				break;
 			case 24u:
-				StartTime = _1.ReadInt64();
+				StartTime = p1.ReadInt64();
 				break;
 			case 32u:
-				EndTime = _1.ReadInt64();
+				EndTime = p1.ReadInt64();
 				break;
 			}
 		}

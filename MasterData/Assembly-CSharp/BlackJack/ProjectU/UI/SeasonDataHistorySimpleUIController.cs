@@ -20,15 +20,15 @@ public class SeasonDataHistorySimpleUIController : UIControllerBase
 	[AutoBind("./Text3", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_battleTimes;
 
-	public void FillInfo(int _1, int _1, int _1)
+	public void FillInfo(int p1, int p2, int p3)
 	{
-		Debug.Log("SeasonDataHistorySimpleUIController FillInfo " + _1);
-		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(_1);
-		string text = string.Format(StringTableId.StringTableId_PeakArenaSeasonNumber.GetString(), UIUtility.GetChineseNumbers(configDataPeakArenaSeasonInfo.PlayOffSeasonNum));
-		m_seasonTitle.SetTextSafely(text);
-		float num = ((_1 > 0) ? (1f * (float)_1 / (float)_1) : 0f);
+		Debug.Log("SeasonDataHistorySimpleUIController FillInfo " + p1);
+		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(p1);
+		string p4 = string.Format(StringTableId.StringTableId_PeakArenaSeasonNumber.GetString(), UIUtility.GetChineseNumbers(configDataPeakArenaSeasonInfo.PlayOffSeasonNum));
+		m_seasonTitle.SetTextSafely(p4);
+		float num = ((p2 > 0) ? (1f * (float)p3 / (float)p2) : 0f);
 		m_winRate.SetTextSafely(num.ToString("P1"));
-		m_battleTimes.SetTextSafely(_1);
-		m_itemState.SetToUIStateExtra((_1 % 2 != 0) ? "NoBg" : "HaveBg");
+		m_battleTimes.SetTextSafely(p2);
+		m_itemState.SetToUIStateExtra((p1 % 2 != 0) ? "NoBg" : "HaveBg");
 	}
 }

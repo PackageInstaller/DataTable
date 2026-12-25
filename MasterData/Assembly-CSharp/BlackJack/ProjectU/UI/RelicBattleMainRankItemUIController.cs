@@ -70,11 +70,11 @@ public class RelicBattleMainRankItemUIController : UIControllerBase
 		m_heroButton.onClick.AddListener(OnPlayerStrongCharClickCb);
 	}
 
-	public void InitItem(RankingListType _1, int _1)
+	public void InitItem(RankingListType p1, int p2)
 	{
-		m_rankType = _1;
-		m_param = _1;
-		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)_1);
+		m_rankType = p1;
+		m_param = p2;
+		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)p1);
 		if (configDataRankingListInfo != null)
 		{
 			m_titleText.SetTextSafely(configDataRankingListInfo.Name);
@@ -82,10 +82,10 @@ public class RelicBattleMainRankItemUIController : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra("Empty");
 	}
 
-	public void UpdateItem(RelicBattleCompletedInfo _1)
+	public void UpdateItem(RelicBattleCompletedInfo p1)
 	{
-		string text = RankingListHelper._0024Ykb(m_rankType, m_param);
-		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+		string p2 = RankingListHelper._0024Elb(m_rankType, m_param);
+		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p2);
 		if (rankingListInfo == null || rankingListInfo.PlayerList == null || rankingListInfo.PlayerList.Count == 0)
 		{
 			m_playerInfo = null;
@@ -94,21 +94,21 @@ public class RelicBattleMainRankItemUIController : UIControllerBase
 		}
 		m_playerInfo = rankingListInfo.PlayerList.get_Item(0);
 		m_stateCtrl.SetToUIStateExtra("Normal");
-		UIUtility.SetPlayerHead(m_playerInfo.UserSummary, m_charImage, m_rarityImage, m_frameImage, _1: false);
+		UIUtility.SetPlayerHead(m_playerInfo.UserSummary, m_charImage, m_rarityImage, m_frameImage, p5: false);
 		m_levelText.text = m_playerInfo.UserSummary.Level.ToString();
 		m_nameText.text = m_playerInfo.UserSummary.Name;
 		UIUtility.SetPlayerNameplate(m_nameTagDummy, m_playerInfo.UserSummary.EquipTitleId);
 		m_scoreText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(m_playerInfo.Score));
 		if (m_rankType == RankingListType.RankingListType_RelicBattleCharDamage)
 		{
-			if (_1 == null || _1.UserId != m_playerInfo.UserSummary.UserId || _1.RecordInfos == null || _1.RecordInfos.Count == 0)
+			if (p1 == null || p1.UserId != m_playerInfo.UserSummary.UserId || p1.RecordInfos == null || p1.RecordInfos.Count == 0)
 			{
 				m_stateCtrl.SetToUIStateExtra("Empty");
 				return;
 			}
-			int relicCharId = _1.RecordInfos.get_Item(0).RelicCharId;
+			int relicCharId = p1.RecordInfos.get_Item(0).RelicCharId;
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(relicCharId);
-			m_recordText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RelicBattleRankNameTip), configDataCharacterInfo?.Name));
+			m_recordText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_RelicBattleRankNameTip), configDataCharacterInfo?.Name));
 		}
 		else
 		{
@@ -116,15 +116,15 @@ public class RelicBattleMainRankItemUIController : UIControllerBase
 			{
 				return;
 			}
-			if (_1 == null || _1.RecordInfos == null || _1.RecordInfos.Count == 0)
+			if (p1 == null || p1.RecordInfos == null || p1.RecordInfos.Count == 0)
 			{
 				m_stateCtrl.SetToUIStateExtra("Empty");
 				return;
 			}
-			int skillId = _1.RecordInfos.get_Item(0).SkillId;
+			int skillId = p1.RecordInfos.get_Item(0).SkillId;
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(skillId);
 			Text recordText = m_recordText;
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_RelicBattleRankNameTip);
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_RelicBattleRankNameTip);
 			object arg;
 			if (configDataSkillInfo == null)
 			{
@@ -132,7 +132,7 @@ public class RelicBattleMainRankItemUIController : UIControllerBase
 			}
 			else
 			{
-				arg = (configDataSkillInfo.IsCommonSkill ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_RelicBattleCommonSkillName) : configDataSkillInfo.Name);
+				arg = (configDataSkillInfo.IsCommonSkill ? ConfigDataUtils._0024thb(StringTableId.StringTableId_RelicBattleCommonSkillName) : configDataSkillInfo.Name);
 			}
 			recordText.SetTextSafely(string.Format(format, arg));
 		}

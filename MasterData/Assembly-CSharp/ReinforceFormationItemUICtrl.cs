@@ -84,20 +84,20 @@ public class ReinforceFormationItemUICtrl : UIControllerBase, IPointerDownHandle
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateInfo(PlayerTeamBattleFormationInfo.ReInforceItem _1)
+	public void UpdateInfo(PlayerTeamBattleFormationInfo.ReInforceItem p1)
 	{
-		m_reinforceItem = _1;
+		m_reinforceItem = p1;
 		m_selectCtrl.SetToUIStateExtra("Normal");
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_item.SetActiveSafely(_1: false);
-			m_emptyGo.SetActiveSafely(_1: true);
+			m_item.SetActiveSafely(p2: false);
+			m_emptyGo.SetActiveSafely(p2: true);
 			return;
 		}
-		m_item.SetActiveSafely(_1: true);
-		m_emptyGo.SetActiveSafely(_1: false);
-		int num = ReinforceHelper._0024mvb(_1.m_charId, _1.m_skillId);
-		num = ((_1.m_star > num) ? _1.m_star : num);
+		m_item.SetActiveSafely(p2: true);
+		m_emptyGo.SetActiveSafely(p2: false);
+		int num = ReinforceHelper._0024TVb(p1.m_charId, p1.m_skillId);
+		num = ((p1.m_star > num) ? p1.m_star : num);
 		m_star5.SetActiveSafely(num > 4);
 		m_star6.SetActiveSafely(num > 5);
 		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(m_reinforceItem.m_skillId);
@@ -105,22 +105,22 @@ public class ReinforceFormationItemUICtrl : UIControllerBase, IPointerDownHandle
 		m_charIcon.sprite = AssetUtility.GetSprite(UIUtility.GetPlayerHeadIconImageName(m_reinforceItem.m_charId, m_reinforceItem.m_skinId));
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_reinforceItem.m_charId);
 		m_nameTxt.SetTextSafely(configDataCharacterInfo.Name);
-		m_actorSign.sprite = AssetUtility.GetSprite(ReinforceHelper._0024Nvb(configDataCharacterInfo.ActorSign, 2));
-		m_skillBg.sprite = AssetUtility.GetSprite(ReinforceHelper._0024Nvb(configDataCharacterInfo.ActorSign, 1));
+		m_actorSign.sprite = AssetUtility.GetSprite(ReinforceHelper._0024vVb(configDataCharacterInfo.ActorSign, 2));
+		m_skillBg.sprite = AssetUtility.GetSprite(ReinforceHelper._0024vVb(configDataCharacterInfo.ActorSign, 1));
 		ActorSignCareerCtrl.SetInfo(m_reinforceItem.m_charId, property);
 	}
 
-	public void UpdateSelectInfo(int _1)
+	public void UpdateSelectInfo(int p1)
 	{
-		string text = "Normal";
-		if (m_reinforceItem != null && m_reinforceItem.m_charId == _1)
+		string p2 = "Normal";
+		if (m_reinforceItem != null && m_reinforceItem.m_charId == p1)
 		{
-			text = "Select";
+			p2 = "Select";
 		}
-		m_selectCtrl.SetToUIStateExtra(text, false, false);
+		m_selectCtrl.SetToUIStateExtra(p2, p2: false, p3: false);
 	}
 
-	public void SetRectPosition(Vector2 _1)
+	public void SetRectPosition(Vector2 p1)
 	{
 		if (m_isDisableUpdate)
 		{
@@ -132,7 +132,7 @@ public class ReinforceFormationItemUICtrl : UIControllerBase, IPointerDownHandle
 			{
 				m_canvasCamera = m_transform.GetComponentInParent<Camera>();
 			}
-			if (RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, _1, m_canvasCamera, out var localPoint))
+			if (RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, p1, m_canvasCamera, out var localPoint))
 			{
 				m_transform.anchoredPosition = localPoint;
 			}
@@ -171,9 +171,9 @@ public class ReinforceFormationItemUICtrl : UIControllerBase, IPointerDownHandle
 		}
 	}
 
-	protected void OnApplicationFocus(bool _1)
+	protected void OnApplicationFocus(bool p1)
 	{
-		if (!_1 && !m_isDisableUpdate)
+		if (!p1 && !m_isDisableUpdate)
 		{
 			m_isPointDown = false;
 			if (EventSystem.current != null)
@@ -194,26 +194,26 @@ public class ReinforceFormationItemUICtrl : UIControllerBase, IPointerDownHandle
 		return Input.mousePosition;
 	}
 
-	public void InitDragEvent(Action<PlayerTeamBattleFormationInfo.ReInforceItem> _1, Action<Vector2> _1, Action<Vector2> _1, Action<PlayerTeamBattleFormationInfo.ReInforceItem> _1)
+	public void InitDragEvent(Action<PlayerTeamBattleFormationInfo.ReInforceItem> p1, Action<Vector2> p2, Action<Vector2> p3, Action<PlayerTeamBattleFormationInfo.ReInforceItem> p4)
 	{
-		EventOnDragBegin += _1;
-		EventOnDraging += _1;
-		EventOnDragEnd += _1;
-		EventOnClick += _1;
+		EventOnDragBegin += p1;
+		EventOnDraging += p2;
+		EventOnDragEnd += p3;
+		EventOnClick += p4;
 	}
 
-	public bool IsDragInRect(Vector2 _1, int _1, out PlayerTeamBattleFormationInfo.ReInforceItem _1)
+	public bool IsDragInRect(Vector2 p1, int p2, out PlayerTeamBattleFormationInfo.ReInforceItem p3)
 	{
-		_1 = null;
-		if (m_reinforceItem != null && _1 != m_reinforceItem.m_charId)
+		p3 = null;
+		if (m_reinforceItem != null && p2 != m_reinforceItem.m_charId)
 		{
-			_1 = m_reinforceItem;
+			p3 = m_reinforceItem;
 		}
 		Camera componentInParent = GetComponentInParent<Camera>();
-		return RectTransformUtility.RectangleContainsScreenPoint(m_transform, _1, componentInParent);
+		return RectTransformUtility.RectangleContainsScreenPoint(m_transform, p1, componentInParent);
 	}
 
-	private void OnDragBegin(Vector3 _1)
+	private void OnDragBegin(Vector3 p1)
 	{
 		if (!m_isLocked && EventOnDragBegin != null)
 		{
@@ -221,42 +221,42 @@ public class ReinforceFormationItemUICtrl : UIControllerBase, IPointerDownHandle
 		}
 	}
 
-	private void OnDrag(Vector3 _1)
+	private void OnDrag(Vector3 p1)
 	{
 		if (!m_isLocked)
 		{
-			m_tempScreenPosition = _1;
+			m_tempScreenPosition = p1;
 			if (EventOnDraging != null)
 			{
-				EventOnDraging(_1);
+				EventOnDraging(p1);
 			}
 		}
 	}
 
-	private void OnDragEnd(Vector3 _1)
+	private void OnDragEnd(Vector3 p1)
 	{
 		if (!m_isLocked && EventOnDragEnd != null)
 		{
-			EventOnDragEnd(_1);
+			EventOnDragEnd(p1);
 		}
 	}
 
-	public void OnPointerDown(PointerEventData _1)
+	public void OnPointerDown(PointerEventData p1)
 	{
 		if (m_pointerId == int.MaxValue)
 		{
-			m_pointerId = _1.pointerId;
+			m_pointerId = p1.pointerId;
 			m_isPointDown = true;
 			m_isCheckDragState = true;
 			m_isDrag4Formation = false;
-			m_pointDownPos = _1.position;
+			m_pointDownPos = p1.position;
 			EventSystem.current.pixelDragThreshold = 10000;
 		}
 	}
 
-	public void OnPointerUp(PointerEventData _1)
+	public void OnPointerUp(PointerEventData p1)
 	{
-		if (m_pointerId == _1.pointerId)
+		if (m_pointerId == p1.pointerId)
 		{
 			m_isPointDown = false;
 			if (EventSystem.current != null)
@@ -265,14 +265,14 @@ public class ReinforceFormationItemUICtrl : UIControllerBase, IPointerDownHandle
 			}
 			if (m_isDrag4Formation)
 			{
-				OnDragEnd(_1.position);
+				OnDragEnd(p1.position);
 			}
 			m_isDrag4Formation = false;
 			m_pointerId = int.MaxValue;
 		}
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		if (!m_isDrag4Formation && EventOnClick != null)
 		{

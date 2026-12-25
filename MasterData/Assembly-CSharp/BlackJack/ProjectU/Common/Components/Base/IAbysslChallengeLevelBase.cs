@@ -6,55 +6,55 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IAbysslChallengeLevelBase
 {
-	AbysslChallengeType _0024yLE();
+	AbysslChallengeType _0024PnE();
 
-	int _0024YLE();
+	int _0024qnE();
 
-	bool _0024zLE();
+	bool _0024QnE();
 
-	int _0024ZLE();
+	int _0024rnE();
 
-	int _0024amE();
+	int _0024RnE();
 
-	bool _0024AmE();
+	bool _0024snE();
 
-	int _0024bmE();
+	int _0024SnE();
 
-	int _0024BmE();
+	int _0024tnE();
 
-	int _0024cmE();
+	int _0024TnE();
 
-	AbysslChallengeLevelCompletedInfo _0024CmE();
+	AbysslChallengeLevelCompletedInfo _0024unE();
 
-	IEnumerable<CharSimpleInfo> _0024dmE();
+	IEnumerable<CharSimpleInfo> _0024UnE();
 
-	IEnumerable<PlayerTeamBattleFormationInfo.ReInforceItem> _0024DmE();
+	IEnumerable<PlayerTeamBattleFormationInfo.ReInforceItem> _0024vnE();
 
-	IEnumerable<CharSimpleInfo> _0024emE(int _1);
+	IEnumerable<CharSimpleInfo> _0024VnE(int p1);
 
-	IEnumerable<PlayerTeamBattleFormationInfo.ReInforceItem> _0024EmE(int _1);
+	IEnumerable<PlayerTeamBattleFormationInfo.ReInforceItem> _0024wnE(int p1);
 
-	int _0024fmE();
+	int _0024WnE();
 
-	int _0024FmE();
+	int _0024xnE();
 
-	ConfigDataAbysslChallengeDamageInfo _0024gmE();
+	ConfigDataAbysslChallengeDamageInfo _0024XnE();
 
-	int _0024GmE(int _1);
+	int _0024ynE(int p1);
 
-	IEnumerable<ConfigDataAbysslChallengeDamageInfo> _0024hmE();
+	IEnumerable<ConfigDataAbysslChallengeDamageInfo> _0024YnE();
 
-	ConfigDataAbysslChallengeLevelInfo _0024HmE();
+	ConfigDataAbysslChallengeLevelInfo _0024znE();
 
-	ConfigDataAbysslChallengeInfo _0024imE();
+	ConfigDataAbysslChallengeInfo _0024ZnE();
 
-	IEnumerable<int> _0024ImE();
+	IEnumerable<int> _0024aNE();
 
-	bool _0024jmE(out int _1);
+	bool _0024ANE(out int p1);
 
-	bool _0024JmE();
+	bool _0024bNE();
 
-	DateTime _0024kmE();
+	DateTime _0024BNE();
 
-	DateTime _0024KmE();
+	DateTime _0024cNE();
 }

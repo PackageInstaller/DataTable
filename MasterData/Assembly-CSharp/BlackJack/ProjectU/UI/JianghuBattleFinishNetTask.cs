@@ -28,10 +28,10 @@ public class JianghuBattleFinishNetTask : NetWorkTaskBase
 
 	public List<int> AchievementIds => m_achievementIds;
 
-	public JianghuBattleFinishNetTask(int _1, BattleRecord _1)
+	public JianghuBattleFinishNetTask(int p1, BattleRecord p2)
 	{
-		m_levelId = _1;
-		m_record = _1;
+		m_levelId = p1;
+		m_record = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -51,17 +51,17 @@ public class JianghuBattleFinishNetTask : NetWorkTaskBase
 		m_playerContext.EventOnCliqueChallengeBattleFinishAck -= OnBattleFinishAck;
 	}
 
-	private void OnBattleFinishAck(int _1, CliqueChallengeBattleFinishInterfaceInfo _1)
+	private void OnBattleFinishAck(int p1, CliqueChallengeBattleFinishInterfaceInfo p2)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
 			m_completedRewards.Clear();
-			m_achievementIds.AddRange(_1.GainAchievements);
+			m_achievementIds.AddRange(p2.GainAchievements);
 			m_achievementRewardRewards.Clear();
 			foreach (int achievementId in m_achievementIds)
 			{
@@ -81,7 +81,7 @@ public class JianghuBattleFinishNetTask : NetWorkTaskBase
 					}
 				}
 			}
-			foreach (BagItem reward in _1.CompletedRewards)
+			foreach (BagItem reward in p2.CompletedRewards)
 			{
 				BagItem bagItem2 = m_achievementRewardRewards.Find((BagItem bagItem3) => bagItem3.m_itemId == reward.m_itemId);
 				if (bagItem2 == null)

@@ -8,9 +8,9 @@ public class RecycleCharacterFragmentsNetTask : NetWorkTaskBase
 
 	private long m_currencyAmount;
 
-	public RecycleCharacterFragmentsNetTask(List<int> _1)
+	public RecycleCharacterFragmentsNetTask(List<int> p1)
 	{
-		m_fragments = _1;
+		m_fragments = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -31,10 +31,10 @@ public class RecycleCharacterFragmentsNetTask : NetWorkTaskBase
 		return m_playerContext.SendRecycleCharacterFragmentsReq(m_fragments);
 	}
 
-	private void OnRecycleCharacterFragmentsAck(int _1, long _1)
+	private void OnRecycleCharacterFragmentsAck(int p1, long p2)
 	{
-		Result = _1;
-		m_currencyAmount = _1;
+		Result = p1;
+		m_currencyAmount = p2;
 		OnTransactionComplete();
 	}
 }

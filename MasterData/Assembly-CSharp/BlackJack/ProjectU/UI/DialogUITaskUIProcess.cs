@@ -19,15 +19,15 @@ public class DialogUITaskUIProcess : UIProcess
 
 	private readonly List<int> m_ignoreOptionIndexList;
 
-	public DialogUITaskUIProcess(UITaskBase _1, int _1, DialogCallType _1, Action<int> _1, bool _1, List<int> _1, ProcessExecMode _1)
-		: base(_1)
+	public DialogUITaskUIProcess(UITaskBase p1, int p2, DialogCallType p3, Action<int> p4, bool p5, List<int> p6, ProcessExecMode p7)
+		: base(p7)
 	{
-		m_owner = _1;
-		m_dialogId = _1;
-		m_callType = _1;
-		m_onDialogEnd = _1;
-		m_fireEndEventOnPanelPreClose = _1;
-		m_ignoreOptionIndexList = _1;
+		m_owner = p1;
+		m_dialogId = p2;
+		m_callType = p3;
+		m_onDialogEnd = p4;
+		m_fireEndEventOnPanelPreClose = p5;
+		m_ignoreOptionIndexList = p6;
 	}
 
 	protected override void OnStart()
@@ -51,11 +51,11 @@ public class DialogUITaskUIProcess : UIProcess
 		base.OnStart();
 	}
 
-	private void OnDialogEnd(int _1, DialogEndReason _1)
+	private void OnDialogEnd(int p1, DialogEndReason p2)
 	{
 		if (m_state == UIProcessState.Started)
 		{
-			if (_1 == DialogEndReason.Interrupted)
+			if (p2 == DialogEndReason.Interrupted)
 			{
 				OnStop(StopOption.Cancel);
 				return;
@@ -65,7 +65,7 @@ public class DialogUITaskUIProcess : UIProcess
 				OnStop(StopOption.Cancel);
 				return;
 			}
-			m_onDialogEnd?.Invoke(_1);
+			m_onDialogEnd?.Invoke(p1);
 			OnStop(StopOption.Complete);
 		}
 	}

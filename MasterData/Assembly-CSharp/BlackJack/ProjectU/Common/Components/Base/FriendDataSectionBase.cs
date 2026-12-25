@@ -26,7 +26,7 @@ public class FriendDataSectionBase : DataSection
 
 	public List<FriendAidUseRecord> m_friendAidDailyUseRecordList = new List<FriendAidUseRecord>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_Friend;
 	}

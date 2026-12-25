@@ -12,8 +12,8 @@ public class ActionProcessMove : ActionProcess
 
 	public int m_moveType;
 
-	public ActionProcessMove(int _1)
-		: base(_1)
+	public ActionProcessMove(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_Move;
 	}

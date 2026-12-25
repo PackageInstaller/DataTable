@@ -8,16 +8,16 @@ public class FadeProcessClip : ActionProcessClip
 {
 	protected override void OnStartClip()
 	{
-		int num = m_actionProcess.m_owner._0024AFC();
-		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num);
+		int p = m_actionProcess.m_owner._0024wgC();
+		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p);
 		if (sceneActor != null)
 		{
 			if (m_actionProcess.Type == ProcessType.ProcessType_FadeIn)
 			{
 				if (m_actionProcess is ActionProcessFadeIn actionProcessFadeIn)
 				{
-					SceneActorMaterialHandle.TransparentType transparentType = SceneActorMaterialHandle.TransparentType.GraduallyShow;
-					sceneActor.SceneActorMaterialHandle.Transparent = new SceneActorMaterialHandle.TransparentStruct(transparentType, (float)actionProcessFadeIn.m_fadeDuration / 1000f);
+					SceneActorMaterialHandle.TransparentType p2 = SceneActorMaterialHandle.TransparentType.GraduallyShow;
+					sceneActor.SceneActorMaterialHandle.Transparent = new SceneActorMaterialHandle.TransparentStruct(p2, (float)actionProcessFadeIn.m_fadeDuration / 1000f);
 					DelayEnd((float)actionProcessFadeIn.m_eventDuration / 1000f);
 				}
 				else
@@ -28,8 +28,8 @@ public class FadeProcessClip : ActionProcessClip
 			}
 			else if (m_actionProcess is ActionProcessFadeOut actionProcessFadeOut)
 			{
-				SceneActorMaterialHandle.TransparentType transparentType2 = SceneActorMaterialHandle.TransparentType.GraduallyHide;
-				sceneActor.SceneActorMaterialHandle.Transparent = new SceneActorMaterialHandle.TransparentStruct(transparentType2, (float)actionProcessFadeOut.m_fadeDuration / 1000f);
+				SceneActorMaterialHandle.TransparentType p3 = SceneActorMaterialHandle.TransparentType.GraduallyHide;
+				sceneActor.SceneActorMaterialHandle.Transparent = new SceneActorMaterialHandle.TransparentStruct(p3, (float)actionProcessFadeOut.m_fadeDuration / 1000f);
 				DelayEnd((float)actionProcessFadeOut.m_eventDuration / 1000f);
 			}
 			else
@@ -40,7 +40,7 @@ public class FadeProcessClip : ActionProcessClip
 		}
 		else
 		{
-			Debug.LogError("[Error] FadeProcessClip: Can't Find Actor: " + num);
+			Debug.LogError("[Error] FadeProcessClip: Can't Find Actor: " + p);
 			End();
 		}
 	}

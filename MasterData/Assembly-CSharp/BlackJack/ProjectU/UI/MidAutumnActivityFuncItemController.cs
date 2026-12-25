@@ -29,21 +29,21 @@ public class MidAutumnActivityFuncItemController : ActivitySceneIFuncBaseItemCon
 		int num = 0;
 		if (m_redCmp != null)
 		{
-			num = Singleton<RedPointSystem>.Instance._0024Ppb(m_redCmp.msTreeNodeName);
+			num = Singleton<RedPointSystem>.Instance._0024xPb(m_redCmp.msTreeNodeName);
 		}
 		if ((bool)m_panelState)
 		{
 			CommonUIStateController panelState = m_panelState;
-			string text;
+			string p;
 			if (num > 0)
 			{
-				text = "Light2";
+				p = "Light2";
 			}
 			else
 			{
-				text = (flag ? "Light" : "Gray");
+				p = (flag ? "Light" : "Gray");
 			}
-			panelState.SetToUIStateExtra(text);
+			panelState.SetToUIStateExtra(p);
 		}
 	}
 }

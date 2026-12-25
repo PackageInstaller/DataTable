@@ -15,11 +15,11 @@ public class RelicBattleFinishNetTask : NetWorkTaskBase<RelicBattleFinishNetTask
 
 	public List<BagItem> CompletedRewards => m_completedRewards;
 
-	public RelicBattleFinishNetTask(int _1, int _1, BattleRecord _1)
+	public RelicBattleFinishNetTask(int p1, int p2, BattleRecord p3)
 	{
-		m_entryId = _1;
-		m_levelId = _1;
-		m_battleRecord = _1;
+		m_entryId = p1;
+		m_levelId = p2;
+		m_battleRecord = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -39,13 +39,13 @@ public class RelicBattleFinishNetTask : NetWorkTaskBase<RelicBattleFinishNetTask
 		m_playerContext.EventOnRelicBattleFinishBattleAck -= OnAck;
 	}
 
-	private void OnAck(int _1, List<int> _1, List<BagItem> _1)
+	private void OnAck(int p1, List<int> p2, List<BagItem> p3)
 	{
-		Result = _1;
+		Result = p1;
 		m_completedRewards.Clear();
-		if (_1 != null)
+		if (p3 != null)
 		{
-			m_completedRewards.AddRange(_1);
+			m_completedRewards.AddRange(p3);
 		}
 		OnTransactionComplete();
 	}

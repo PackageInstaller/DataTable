@@ -38,19 +38,19 @@ public class EightDiagramLimitedDiagramItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(int _1, bool _1)
+	public void UpdateView(int p1, bool p2)
 	{
-		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
+		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p1);
 		if (configDataBattleAssistInfo != null)
 		{
-			m_assistNameText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.SceneNameStrKey);
-			m_assistHeroNameText.text = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataBattleAssistInfo.EyeCharacter).NameStrKey);
+			m_assistNameText.text = ConfigDataUtils._0024Shb(configDataBattleAssistInfo.SceneNameStrKey);
+			m_assistHeroNameText.text = ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataBattleAssistInfo.EyeCharacter).NameStrKey);
 			string icon = configDataBattleAssistInfo.Icon;
 			if (!string.IsNullOrEmpty(icon))
 			{
 				m_assistIconImage.sprite = AssetUtility.GetSprite(icon);
 			}
-			if (_1)
+			if (p2)
 			{
 				m_mainUIStateController.SetToUIStateExtra("Lock");
 			}
@@ -62,18 +62,18 @@ public class EightDiagramLimitedDiagramItemUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateAssistItem(ConfigDataBattleAssistInfo _1)
+	private void UpdateAssistItem(ConfigDataBattleAssistInfo p1)
 	{
 		BattleAssistConditionBaseItemUIController battleAssistConditionBaseItemUIController = m_itemCtrlList.get_Item(0);
-		battleAssistConditionBaseItemUIController.UpdateInfo(_1.EyeCharacter);
+		battleAssistConditionBaseItemUIController.UpdateInfo(p1.EyeCharacter);
 		Button btn = battleAssistConditionBaseItemUIController.gameObject.GetOrAddComponent<Button>();
 		btn.onClick.RemoveAllListeners();
 		btn.onClick.AddListener(() =>
 		{
-			CharacterAssistTipUITask.StartTask(btn.gameObject, _1.EyeCharacter, null);
+			CharacterAssistTipUITask.StartTask(btn.gameObject, p1.EyeCharacter, null);
 		});
 		BattleAssistConditionBaseItemUIController battleAssistConditionBaseItemUIController2 = m_itemCtrlList.get_Item(1);
-		ConfigDataBattleAssistActiveCondGroupInfo configDataBattleAssistActiveCondGroupInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondGroupInfo(_1.AssistActiveCondGroup);
+		ConfigDataBattleAssistActiveCondGroupInfo configDataBattleAssistActiveCondGroupInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondGroupInfo(p1.AssistActiveCondGroup);
 		ConfigDataBattleAssistActiveCondInfo condInfo1 = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondInfo(configDataBattleAssistActiveCondGroupInfo.ActiveCondList.get_Item(0));
 		battleAssistConditionBaseItemUIController2.UpdateInfo(condInfo1);
 		btn = battleAssistConditionBaseItemUIController2.gameObject.GetOrAddComponent<Button>();

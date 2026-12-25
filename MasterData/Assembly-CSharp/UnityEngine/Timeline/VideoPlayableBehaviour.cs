@@ -62,37 +62,37 @@ public class VideoPlayableBehaviour : PlayableBehaviour
 		preparing = true;
 	}
 
-	private void LoopPointReached(VideoPlayer _1)
+	private void LoopPointReached(VideoPlayer p1)
 	{
 		playedOnce = !loop;
 	}
 
-	public override void PrepareFrame(Playable _1, FrameData _1)
+	public override void PrepareFrame(Playable p1, FrameData p2)
 	{
 		if (!(videoPlayer == null) && !(videoClip == null))
 		{
 			videoPlayer.timeReference = (Application.isPlaying ? VideoTimeReference.ExternalTime : VideoTimeReference.Freerun);
 			if (videoPlayer.isPlaying && Application.isPlaying)
 			{
-				videoPlayer.externalReferenceTime = _1.GetTime();
+				videoPlayer.externalReferenceTime = p1.GetTime();
 			}
 			else if (!Application.isPlaying)
 			{
-				SyncVideoToPlayable(_1);
+				SyncVideoToPlayable(p1);
 			}
 		}
 	}
 
-	public override void OnBehaviourPlay(Playable _1, FrameData _1)
+	public override void OnBehaviourPlay(Playable p1, FrameData p2)
 	{
 		if (!(videoPlayer == null) && !playedOnce)
 		{
 			PlayVideo();
-			SyncVideoToPlayable(_1);
+			SyncVideoToPlayable(p1);
 		}
 	}
 
-	public override void OnBehaviourPause(Playable _1, FrameData _1)
+	public override void OnBehaviourPause(Playable p1, FrameData p2)
 	{
 		if (!(videoPlayer == null))
 		{
@@ -107,13 +107,13 @@ public class VideoPlayableBehaviour : PlayableBehaviour
 		}
 	}
 
-	public override void ProcessFrame(Playable _1, FrameData _1, object _1)
+	public override void ProcessFrame(Playable p1, FrameData p2, object p3)
 	{
 		if (videoPlayer == null || videoPlayer.clip == null)
 		{
 			return;
 		}
-		videoPlayer.targetCameraAlpha = _1.weight;
+		videoPlayer.targetCameraAlpha = p2.weight;
 		if (!Application.isPlaying)
 		{
 			return;
@@ -122,25 +122,25 @@ public class VideoPlayableBehaviour : PlayableBehaviour
 		{
 			if (videoPlayer.audioOutputMode == VideoAudioOutputMode.Direct)
 			{
-				videoPlayer.SetDirectAudioVolume(num, _1.weight);
+				videoPlayer.SetDirectAudioVolume(num, p2.weight);
 			}
 			else if (videoPlayer.audioOutputMode == VideoAudioOutputMode.AudioSource)
 			{
 				AudioSource targetAudioSource = videoPlayer.GetTargetAudioSource(num);
 				if (targetAudioSource != null)
 				{
-					targetAudioSource.volume = _1.weight;
+					targetAudioSource.volume = p2.weight;
 				}
 			}
 		}
 	}
 
-	public override void OnGraphStart(Playable _1)
+	public override void OnGraphStart(Playable p1)
 	{
 		playedOnce = false;
 	}
 
-	public override void OnGraphStop(Playable _1)
+	public override void OnGraphStop(Playable p1)
 	{
 		if (!Application.isPlaying)
 		{
@@ -148,7 +148,7 @@ public class VideoPlayableBehaviour : PlayableBehaviour
 		}
 	}
 
-	public override void OnPlayableDestroy(Playable _1)
+	public override void OnPlayableDestroy(Playable p1)
 	{
 		StopVideo();
 	}
@@ -185,11 +185,11 @@ public class VideoPlayableBehaviour : PlayableBehaviour
 		}
 	}
 
-	private void SyncVideoToPlayable(Playable _1)
+	private void SyncVideoToPlayable(Playable p1)
 	{
 		if (!(videoPlayer == null) && !(videoPlayer.clip == null))
 		{
-			videoPlayer.time = (clipInTime + _1.GetTime() * (double)videoPlayer.playbackSpeed) % videoPlayer.clip.length;
+			videoPlayer.time = (clipInTime + p1.GetTime() * (double)videoPlayer.playbackSpeed) % videoPlayer.clip.length;
 		}
 	}
 }

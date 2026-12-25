@@ -6,55 +6,55 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufHealBySelfByStoreValueBuffPercent : ActorBufHealBySelf
 {
-	public ActorBufHealBySelfByStoreValueBuffPercent(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufHealBySelfByStoreValueBuffPercent(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		if (_0024ELC() > 0)
+		if (_0024cMC() > 0)
 		{
-			return _0024JkC().Count > 0;
+			return _0024hlC().Count > 0;
 		}
 		return false;
 	}
 
-	protected override int _0024ELC()
+	protected override int _0024cMC()
 	{
-		if (!(m_owner._0024mgC(_0024jp()) is IActorBufStoreValue actorBufStoreValue))
+		if (!(m_owner._0024ihC(_0024jp()) is IActorBufStoreValue actorBufStoreValue))
 		{
 			return 0;
 		}
-		ActorBufStoreValue actorBufStoreValue2 = actorBufStoreValue._0024NmC();
-		int num = 0;
+		ActorBufStoreValue actorBufStoreValue2 = actorBufStoreValue._0024lnC();
+		int p = 0;
 		switch (_0024kp())
 		{
 		case 1:
-			num = actorBufStoreValue2.m_storeValue1;
+			p = actorBufStoreValue2.m_storeValue1;
 			break;
 		case 2:
-			num = actorBufStoreValue2.m_storeValue2;
+			p = actorBufStoreValue2.m_storeValue2;
 			break;
 		case 3:
-			num = actorBufStoreValue2.m_storeValue3;
+			p = actorBufStoreValue2.m_storeValue3;
 			break;
 		case 4:
-			num = actorBufStoreValue2.m_storeValue4;
+			p = actorBufStoreValue2.m_storeValue4;
 			break;
 		case 5:
-			num = (int)actorBufStoreValue2.m_storeValue5;
+			p = (int)actorBufStoreValue2.m_storeValue5;
 			break;
 		}
-		return (int)(long)(new Fix64(num) * (new Fix64(_0024Jp()) / Formula.Fix64_10000));
+		return (int)(long)(new Fix64(p) * (new Fix64(_0024Jp()) / Formula.Fix64_10000));
 	}
 
-	protected override int _0024iLC()
+	protected override int _0024FMC()
 	{
 		return 0;
 	}
 
-	protected override bool _0024jLC()
+	protected override bool _0024GMC()
 	{
 		return true;
 	}

@@ -23,7 +23,7 @@ public class FlopGameCostAction : FlopGameCommonAction
 			return;
 		}
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataTearlessGateEventInfo.Param1);
-		List<BagItem> list = new List<BagItem>();
+		List<BagItem> p = new List<BagItem>();
 		new BagItem(configDataItemInfo.ItemType, configDataTearlessGateEventInfo.Param1, -configDataTearlessGateEventInfo.Param2);
 		if (classParam != null && GameTask.GetCurGridCtrl().GetItemCtrlByGrid(classParam.Pos) != null)
 		{
@@ -31,7 +31,7 @@ public class FlopGameCostAction : FlopGameCommonAction
 			FlopGameGridItemUIController flopGameGridItemUIController = GameTask.GetCurGridCtrl().GetItemCtrlByGrid(classParam.Pos) as FlopGameGridItemUIController;
 			if (flopGameGridItemUIController != null)
 			{
-				Singleton<EventManager>.Instance._0024WNb(EventID.FlopGame_ShowRewardTips, classParam.Pos._0024yEb().ToString(), flopGameGridItemUIController.transform.position, list);
+				Singleton<EventManager>.Instance._0024COb(EventID.FlopGame_ShowRewardTips, classParam.Pos._0024eFb().ToString(), flopGameGridItemUIController.transform.position, p);
 				End();
 			}
 			else
@@ -42,7 +42,7 @@ public class FlopGameCostAction : FlopGameCommonAction
 		else
 		{
 			End();
-			Singleton<EventManager>.Instance._0024WNb(EventID.FlopGame_ShowRewardTips, "Zero", Vector3.zero, list);
+			Singleton<EventManager>.Instance._0024COb(EventID.FlopGame_ShowRewardTips, "Zero", Vector3.zero, p);
 		}
 	}
 }

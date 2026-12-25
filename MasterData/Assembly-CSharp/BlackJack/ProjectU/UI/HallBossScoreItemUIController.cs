@@ -60,23 +60,23 @@ public class HallBossScoreItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItem(Rarity _1, int _1, int _1, int _1)
+	public void UpdateItem(Rarity p1, int p2, int p3, int p4)
 	{
-		m_achieveObj.SetActiveSafely(_1 <= _1);
-		UIUtility.SetRareImg(m_rarityImage, _1);
-		m_scoreText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulAbyssDamageUnit), _1 / 10000);
+		m_achieveObj.SetActiveSafely(p2 <= p3);
+		UIUtility.SetRareImg(m_rarityImage, p1);
+		m_scoreText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulAbyssDamageUnit), p2 / 10000);
 		List<ItemInfo> list = new List<ItemInfo>();
-		UIUtility.AddItemInfoToListByDropGroup(_1, list);
+		UIUtility.AddItemInfoToListByDropGroup(p4, list);
 		for (int i = 0; i < m_rewardItemList.Count; i++)
 		{
 			if (i < list.Count)
 			{
-				m_rewardItemList.get_Item(i).SetActiveSafely(_1: true);
+				m_rewardItemList.get_Item(i).SetActiveSafely(p2: true);
 				m_rewardItemList.get_Item(i).SetItemInfo(list.get_Item(i));
 			}
 			else
 			{
-				m_rewardItemList.get_Item(i).SetActiveSafely(_1: false);
+				m_rewardItemList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 	}

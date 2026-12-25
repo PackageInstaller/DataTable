@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompCelebrityStoryBase : IGamePlayerComp, IGamePlayerCelebrityStoryBase
 {
-	void _0024LLD(int _1, int _1, int _1);
+	void _0024NMD(int p1, int p2, int p3);
 
-	void _0024mLD(int _1);
+	void _0024oMD(int p1);
 }

@@ -180,19 +180,19 @@ public sealed class ProGuildBattleEntitySummary : IMessage<ProGuildBattleEntityS
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleEntitySummary(ProGuildBattleEntitySummary _1)
+	public ProGuildBattleEntitySummary(ProGuildBattleEntitySummary p1)
 		: this()
 	{
-		GuildInfo_ = ((_1.GuildInfo_ != null) ? _1.GuildInfo_.Clone() : null);
-		IsRobot_ = _1.IsRobot_;
-		GradeScore_ = _1.GradeScore_;
-		Score_ = _1.Score_;
-		Distance_ = _1.Distance_;
-		LastScoreUpdateTime_ = _1.LastScoreUpdateTime_;
-		ReachDestinationTime_ = _1.ReachDestinationTime_;
-		DefFormationIndexBreakCount_ = _1.DefFormationIndexBreakCount_;
-		SeasonTotalScore_ = _1.SeasonTotalScore_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GuildInfo_ = ((p1.GuildInfo_ != null) ? p1.GuildInfo_.Clone() : null);
+		IsRobot_ = p1.IsRobot_;
+		GradeScore_ = p1.GradeScore_;
+		Score_ = p1.Score_;
+		Distance_ = p1.Distance_;
+		LastScoreUpdateTime_ = p1.LastScoreUpdateTime_;
+		ReachDestinationTime_ = p1.ReachDestinationTime_;
+		DefFormationIndexBreakCount_ = p1.DefFormationIndexBreakCount_;
+		SeasonTotalScore_ = p1.SeasonTotalScore_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,59 +202,59 @@ public sealed class ProGuildBattleEntitySummary : IMessage<ProGuildBattleEntityS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleEntitySummary);
+		return Equals(p1 as ProGuildBattleEntitySummary);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleEntitySummary _1)
+	public bool Equals(ProGuildBattleEntitySummary p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(GuildInfo, _1.GuildInfo))
+		if (!object.Equals(GuildInfo, p1.GuildInfo))
 		{
 			return false;
 		}
-		if (IsRobot != _1.IsRobot)
+		if (IsRobot != p1.IsRobot)
 		{
 			return false;
 		}
-		if (GradeScore != _1.GradeScore)
+		if (GradeScore != p1.GradeScore)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (Distance != _1.Distance)
+		if (Distance != p1.Distance)
 		{
 			return false;
 		}
-		if (LastScoreUpdateTime != _1.LastScoreUpdateTime)
+		if (LastScoreUpdateTime != p1.LastScoreUpdateTime)
 		{
 			return false;
 		}
-		if (ReachDestinationTime != _1.ReachDestinationTime)
+		if (ReachDestinationTime != p1.ReachDestinationTime)
 		{
 			return false;
 		}
-		if (DefFormationIndexBreakCount != _1.DefFormationIndexBreakCount)
+		if (DefFormationIndexBreakCount != p1.DefFormationIndexBreakCount)
 		{
 			return false;
 		}
-		if (SeasonTotalScore != _1.SeasonTotalScore)
+		if (SeasonTotalScore != p1.SeasonTotalScore)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -311,56 +311,56 @@ public sealed class ProGuildBattleEntitySummary : IMessage<ProGuildBattleEntityS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GuildInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(GuildInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(GuildInfo);
 		}
 		if (IsRobot)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsRobot);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsRobot);
 		}
 		if (GradeScore != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GradeScore);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GradeScore);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Score);
 		}
 		if (Distance != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Distance);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Distance);
 		}
 		if (LastScoreUpdateTime != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt64(LastScoreUpdateTime);
+			p1.WriteRawTag(48);
+			p1.WriteInt64(LastScoreUpdateTime);
 		}
 		if (ReachDestinationTime != 0L)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt64(ReachDestinationTime);
+			p1.WriteRawTag(56);
+			p1.WriteInt64(ReachDestinationTime);
 		}
 		if (DefFormationIndexBreakCount != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(DefFormationIndexBreakCount);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(DefFormationIndexBreakCount);
 		}
 		if (SeasonTotalScore != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SeasonTotalScore);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SeasonTotalScore);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -412,96 +412,96 @@ public sealed class ProGuildBattleEntitySummary : IMessage<ProGuildBattleEntityS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleEntitySummary _1)
+	public void MergeFrom(ProGuildBattleEntitySummary p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.GuildInfo_ != null)
+		if (p1.GuildInfo_ != null)
 		{
 			if (GuildInfo_ == null)
 			{
 				GuildInfo_ = new ProGuildSimpleInfo();
 			}
-			GuildInfo.MergeFrom(_1.GuildInfo);
+			GuildInfo.MergeFrom(p1.GuildInfo);
 		}
-		if (_1.IsRobot)
+		if (p1.IsRobot)
 		{
-			IsRobot = _1.IsRobot;
+			IsRobot = p1.IsRobot;
 		}
-		if (_1.GradeScore != 0)
+		if (p1.GradeScore != 0)
 		{
-			GradeScore = _1.GradeScore;
+			GradeScore = p1.GradeScore;
 		}
-		if (_1.Score != 0)
+		if (p1.Score != 0)
 		{
-			Score = _1.Score;
+			Score = p1.Score;
 		}
-		if (_1.Distance != 0)
+		if (p1.Distance != 0)
 		{
-			Distance = _1.Distance;
+			Distance = p1.Distance;
 		}
-		if (_1.LastScoreUpdateTime != 0L)
+		if (p1.LastScoreUpdateTime != 0L)
 		{
-			LastScoreUpdateTime = _1.LastScoreUpdateTime;
+			LastScoreUpdateTime = p1.LastScoreUpdateTime;
 		}
-		if (_1.ReachDestinationTime != 0L)
+		if (p1.ReachDestinationTime != 0L)
 		{
-			ReachDestinationTime = _1.ReachDestinationTime;
+			ReachDestinationTime = p1.ReachDestinationTime;
 		}
-		if (_1.DefFormationIndexBreakCount != 0)
+		if (p1.DefFormationIndexBreakCount != 0)
 		{
-			DefFormationIndexBreakCount = _1.DefFormationIndexBreakCount;
+			DefFormationIndexBreakCount = p1.DefFormationIndexBreakCount;
 		}
-		if (_1.SeasonTotalScore != 0)
+		if (p1.SeasonTotalScore != 0)
 		{
-			SeasonTotalScore = _1.SeasonTotalScore;
+			SeasonTotalScore = p1.SeasonTotalScore;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (GuildInfo_ == null)
 				{
 					GuildInfo_ = new ProGuildSimpleInfo();
 				}
-				_1.ReadMessage(GuildInfo_);
+				p1.ReadMessage(GuildInfo_);
 				break;
 			case 16u:
-				IsRobot = _1.ReadBool();
+				IsRobot = p1.ReadBool();
 				break;
 			case 24u:
-				GradeScore = _1.ReadInt32();
+				GradeScore = p1.ReadInt32();
 				break;
 			case 32u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 40u:
-				Distance = _1.ReadInt32();
+				Distance = p1.ReadInt32();
 				break;
 			case 48u:
-				LastScoreUpdateTime = _1.ReadInt64();
+				LastScoreUpdateTime = p1.ReadInt64();
 				break;
 			case 56u:
-				ReachDestinationTime = _1.ReadInt64();
+				ReachDestinationTime = p1.ReadInt64();
 				break;
 			case 64u:
-				DefFormationIndexBreakCount = _1.ReadInt32();
+				DefFormationIndexBreakCount = p1.ReadInt32();
 				break;
 			case 72u:
-				SeasonTotalScore = _1.ReadInt32();
+				SeasonTotalScore = p1.ReadInt32();
 				break;
 			}
 		}

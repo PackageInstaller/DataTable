@@ -97,9 +97,9 @@ public sealed class CampDiaryUIController : UIControllerBase
 
 	public event Action<ItemType, int, int> EventShowItemApproach;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -152,29 +152,29 @@ public sealed class CampDiaryUIController : UIControllerBase
 		m_curScenarioItem = null;
 	}
 
-	public void SetDialogBg(bool _1)
+	public void SetDialogBg(bool p1)
 	{
-		m_dialogImage.SetActiveSafely(_1);
+		m_dialogImage.SetActiveSafely(p1);
 	}
 
-	public void InitMode(DiaryUIMode _1)
+	public void InitMode(DiaryUIMode p1)
 	{
-		m_curMode = _1;
-		SetBtnState(m_memeryToggle, _1: false);
-		SetBtnState(m_plotToggle, _1: false);
-		SetBtnState(m_chapterToggle, _1: false);
-		switch (_1)
+		m_curMode = p1;
+		SetBtnState(m_memeryToggle, p2: false);
+		SetBtnState(m_plotToggle, p2: false);
+		SetBtnState(m_chapterToggle, p2: false);
+		switch (p1)
 		{
 		case DiaryUIMode.Chapter:
-			SetBtnState(m_chapterToggle, _1: true);
+			SetBtnState(m_chapterToggle, p2: true);
 			m_detailGroupCtrl.SetToUIStateExtra("Chapter");
 			break;
 		case DiaryUIMode.Memory:
-			SetBtnState(m_memeryToggle, _1: true);
+			SetBtnState(m_memeryToggle, p2: true);
 			m_detailGroupCtrl.SetToUIStateExtra("Memery");
 			break;
 		case DiaryUIMode.Scenario:
-			SetBtnState(m_plotToggle, _1: true);
+			SetBtnState(m_plotToggle, p2: true);
 			m_detailGroupCtrl.SetToUIStateExtra("Plot");
 			break;
 		}
@@ -188,13 +188,13 @@ public sealed class CampDiaryUIController : UIControllerBase
 		m_memeryToggle.onClick.AddListener(OnMemoryCb);
 		m_plotToggle.onClick.AddListener(OnPlotCb);
 		m_chapterItemPool.Setup(m_item1, m_chapterContent);
-		m_item1.SetActiveSafely(_1: false);
+		m_item1.SetActiveSafely(p2: false);
 		m_chapterDetailObj = GameObjectInstanteUtil.Instantiate(m_itemDetails);
 		m_chapterDetailCtrl = GameObjectUtility.AddControllerToGameObject<CampDiaryChapterDetailUIController>(m_chapterDetailObj);
 		m_chapterDetailObj.transform.SetParent(m_chapterContent.transform);
 		m_chapterDetailObj.transform.localPosition = Vector3.zero;
 		m_chapterDetailObj.transform.localScale = Vector3.one;
-		m_chapterDetailObj.SetActiveSafely(_1: false);
+		m_chapterDetailObj.SetActiveSafely(p2: false);
 		m_chapterDetailCtrl.SetLevelItemPrefab(m_lineItem);
 		m_chapterDetailCtrl.EventOnReceiveChapterReward += OnReceiveChapterReward;
 		m_scenarioItemPool.Setup(m_item1, m_plotContent);
@@ -203,19 +203,19 @@ public sealed class CampDiaryUIController : UIControllerBase
 		m_scenarioDetailObj.transform.SetParent(m_plotContent.transform);
 		m_scenarioDetailObj.transform.localPosition = Vector3.zero;
 		m_scenarioDetailObj.transform.localScale = Vector3.one;
-		m_scenarioDetailObj.SetActiveSafely(_1: false);
+		m_scenarioDetailObj.SetActiveSafely(p2: false);
 		m_scenarioDetailCtrl.SetLevelItemPrefab(m_lineItem);
 		m_scenarioDetailCtrl.EventOnReceiveScenarioGroupReward += OnReceiveGroupReward;
 		m_scenarioDetailCtrl.EventOnOperationCb += ScenarioDetailOnOperationCb;
 		m_scenarioDetailCtrl.EventShowItemApproach += CtrlOnEventShowItemApproach;
 	}
 
-	private void SetBtnState(Button _1, bool _1)
+	private void SetBtnState(Button p1, bool p2)
 	{
-		CommonUIStateController componentInChildren = _1.GetComponentInChildren<CommonUIStateController>(includeInactive: true);
+		CommonUIStateController componentInChildren = p1.GetComponentInChildren<CommonUIStateController>(includeInactive: true);
 		if ((bool)componentInChildren)
 		{
-			componentInChildren.SetToUIStateExtra(_1 ? "Selected" : "Normal");
+			componentInChildren.SetToUIStateExtra(p2 ? "Selected" : "Normal");
 		}
 	}
 
@@ -242,47 +242,47 @@ public sealed class CampDiaryUIController : UIControllerBase
 		SetToggleMode(DiaryUIMode.Scenario, GameFunctionType.GameFunctionType_Story);
 	}
 
-	private void OnReceiveChapterReward(ConfigDataWayPointChapterInfo _1)
+	private void OnReceiveChapterReward(ConfigDataWayPointChapterInfo p1)
 	{
 		if (EventOnReceiveChapterReward != null)
 		{
-			EventOnReceiveChapterReward(_1);
+			EventOnReceiveChapterReward(p1);
 		}
 	}
 
-	private void OnReceiveGroupReward(ConfigDataCampDiaryScenarioGroup _1)
+	private void OnReceiveGroupReward(ConfigDataCampDiaryScenarioGroup p1)
 	{
 		if (EventOnReceiveScenarioGroupReward != null)
 		{
-			EventOnReceiveScenarioGroupReward(_1);
+			EventOnReceiveScenarioGroupReward(p1);
 		}
 	}
 
-	private void ScenarioDetailOnOperationCb(ConfigDataOperationInCamp _1)
+	private void ScenarioDetailOnOperationCb(ConfigDataOperationInCamp p1)
 	{
 		if (EventScenarioGroupOnOperationCb != null)
 		{
-			EventScenarioGroupOnOperationCb(_1);
+			EventScenarioGroupOnOperationCb(p1);
 		}
 	}
 
-	private void CtrlOnEventShowItemApproach(ItemType _1, int _1, int _1)
+	private void CtrlOnEventShowItemApproach(ItemType p1, int p2, int p3)
 	{
 		if (EventShowItemApproach != null)
 		{
-			EventShowItemApproach(ItemType.ItemType_Currency, _1, _1);
+			EventShowItemApproach(ItemType.ItemType_Currency, p2, p3);
 		}
 	}
 
-	private void SetToggleMode(DiaryUIMode _1, GameFunctionType _1)
+	private void SetToggleMode(DiaryUIMode p1, GameFunctionType p2)
 	{
-		if (UIUtility.CheckFunctionOpen(_1))
+		if (UIUtility.CheckFunctionOpen(p2))
 		{
 			m_curChapter = null;
 			m_curScenarioItem = null;
 			if (EventOnShowPanel != null)
 			{
-				EventOnShowPanel(_1);
+				EventOnShowPanel(p1);
 			}
 		}
 	}
@@ -296,33 +296,33 @@ public sealed class CampDiaryUIController : UIControllerBase
 		list.Sort(SortOperationInCamp);
 		foreach (ConfigDataWayPointChapterInfo item in list)
 		{
-			bool  = false;
-			m_playerContext.GamePlayer._0024cLD(item.ID);
+			bool p = false;
+			m_playerContext.GamePlayer._0024eMD(item.ID);
 			ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(item.WorldMapID);
 			if (configDataWorldMapInfo != null && WorldMapUtil.IsWorldMapByType(configDataWorldMapInfo.Type) && !item.IsHideInCampDiary)
 			{
-				CampDiaryChapterItemUIController campDiaryChapterItemUIController = m_chapterItemPool.Allocate(out );
-				if ()
+				CampDiaryChapterItemUIController campDiaryChapterItemUIController = m_chapterItemPool.Allocate(out p);
+				if (p)
 				{
 					campDiaryChapterItemUIController.EventOnClock += OnChapterItemClick;
 				}
 				campDiaryChapterItemUIController.ShowView(item);
-				campDiaryChapterItemUIController.SetSelect(_1: false);
+				campDiaryChapterItemUIController.SetSelect(p1: false);
 			}
 		}
-		m_chapterDetailCtrl.SetActiveSafely(_1: false);
+		m_chapterDetailCtrl.SetActiveSafely(p2: false);
 	}
 
-	public static int SortOperationInCamp(ConfigDataWayPointChapterInfo _1, ConfigDataWayPointChapterInfo _1)
+	public static int SortOperationInCamp(ConfigDataWayPointChapterInfo p1, ConfigDataWayPointChapterInfo p2)
 	{
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		bool flag = obj.GamePlayer._0024cLD(_1.ID);
-		bool flag2 = obj.GamePlayer._0024cLD(_1.ID);
+		bool flag = obj.GamePlayer._0024eMD(p1.ID);
+		bool flag2 = obj.GamePlayer._0024eMD(p2.ID);
 		if (flag != flag2)
 		{
 			return flag2.CompareTo(flag);
 		}
-		return _1.ID - _1.ID;
+		return p1.ID - p2.ID;
 	}
 
 	private void ChapterCurItemOpen()
@@ -339,34 +339,34 @@ public sealed class CampDiaryUIController : UIControllerBase
 		}
 	}
 
-	private void OnChapterItemClick(CampDiaryChapterItemUIController _1)
+	private void OnChapterItemClick(CampDiaryChapterItemUIController p1)
 	{
 		List<CampDiaryChapterItemUIController> list = m_chapterItemPool.GetList();
 		foreach (CampDiaryChapterItemUIController item in list)
 		{
-			item.SetSelect(_1: false);
+			item.SetSelect(p1: false);
 		}
-		if (_1 == m_curChapter)
+		if (p1 == m_curChapter)
 		{
 			m_curChapter = null;
-			m_chapterDetailCtrl.SetActiveSafely(_1: false);
+			m_chapterDetailCtrl.SetActiveSafely(p2: false);
 			return;
 		}
 		float num = 0f;
-		float num2 = (_1.transform as RectTransform).rect.width * (float)list.Count + m_chapterDetailCtrl.GetComponent<LayoutElement>().preferredWidth - (m_chapterListScoll.transform as RectTransform).rect.width;
-		_1.SetSelect(_1: true);
-		m_curChapter = _1;
-		m_chapterDetailCtrl.SetActiveSafely(_1: true);
+		float num2 = (p1.transform as RectTransform).rect.width * (float)list.Count + m_chapterDetailCtrl.GetComponent<LayoutElement>().preferredWidth - (m_chapterListScoll.transform as RectTransform).rect.width;
+		p1.SetSelect(p1: true);
+		m_curChapter = p1;
+		m_chapterDetailCtrl.SetActiveSafely(p2: true);
 		for (int i = 0; i < list.Count; i++)
 		{
-			if (list.get_Item(i) == _1)
+			if (list.get_Item(i) == p1)
 			{
 				m_chapterDetailCtrl.transform.SetSiblingIndex(i + 1);
-				num = (float)i * (_1.transform as RectTransform).rect.width;
+				num = (float)i * (p1.transform as RectTransform).rect.width;
 			}
 		}
 		m_chapterDetailCtrl.ResetScrollViewToTop();
-		m_chapterDetailCtrl.ShowChapter(_1.ChapterConf);
+		m_chapterDetailCtrl.ShowChapter(p1.ChapterConf);
 		Canvas.ForceUpdateCanvases();
 		DOTween.To(() => m_chapterListScoll.horizontalNormalizedPosition, (float horizontalNormalizedPosition) =>
 		{
@@ -401,16 +401,16 @@ public sealed class CampDiaryUIController : UIControllerBase
 		list3.AddRange(list2);
 		foreach (ConfigDataCampDiaryScenarioGroup item2 in list3)
 		{
-			bool  = false;
-			CampDiaryStoryItemUIController campDiaryStoryItemUIController = m_scenarioItemPool.Allocate(out );
-			if ()
+			bool p = false;
+			CampDiaryStoryItemUIController campDiaryStoryItemUIController = m_scenarioItemPool.Allocate(out p);
+			if (p)
 			{
 				campDiaryStoryItemUIController.EventOnClock += OnStoryItemClick;
 			}
 			campDiaryStoryItemUIController.ShowScenarioGroupView(item2);
-			campDiaryStoryItemUIController.SetSelect(_1: false);
+			campDiaryStoryItemUIController.SetSelect(p1: false);
 		}
-		m_scenarioDetailCtrl.SetActiveSafely(_1: false);
+		m_scenarioDetailCtrl.SetActiveSafely(p2: false);
 	}
 
 	public void UpdateScenarioList()
@@ -421,33 +421,33 @@ public sealed class CampDiaryUIController : UIControllerBase
 		}
 	}
 
-	private void OnStoryItemClick(CampDiaryStoryItemUIController _1)
+	private void OnStoryItemClick(CampDiaryStoryItemUIController p1)
 	{
 		List<CampDiaryStoryItemUIController> list = m_scenarioItemPool.GetList();
 		foreach (CampDiaryStoryItemUIController item in list)
 		{
-			item.SetSelect(_1: false);
+			item.SetSelect(p1: false);
 		}
-		if (_1 == m_curScenarioItem)
+		if (p1 == m_curScenarioItem)
 		{
 			m_curScenarioItem = null;
-			m_scenarioDetailCtrl.SetActiveSafely(_1: false);
+			m_scenarioDetailCtrl.SetActiveSafely(p2: false);
 			return;
 		}
 		float num = 0f;
-		float num2 = (_1.transform as RectTransform).rect.width * (float)list.Count + m_chapterDetailCtrl.GetComponent<LayoutElement>().preferredWidth - (m_plotScrollViewPanel.transform as RectTransform).rect.width;
-		_1.SetSelect(_1: true);
-		m_curScenarioItem = _1;
-		m_scenarioDetailCtrl.SetActiveSafely(_1: true);
+		float num2 = (p1.transform as RectTransform).rect.width * (float)list.Count + m_chapterDetailCtrl.GetComponent<LayoutElement>().preferredWidth - (m_plotScrollViewPanel.transform as RectTransform).rect.width;
+		p1.SetSelect(p1: true);
+		m_curScenarioItem = p1;
+		m_scenarioDetailCtrl.SetActiveSafely(p2: true);
 		for (int i = 0; i < list.Count; i++)
 		{
-			if (list.get_Item(i) == _1)
+			if (list.get_Item(i) == p1)
 			{
 				m_scenarioDetailCtrl.transform.SetSiblingIndex(i + 1);
-				num = (float)i * (_1.transform as RectTransform).rect.width;
+				num = (float)i * (p1.transform as RectTransform).rect.width;
 			}
 		}
-		m_scenarioDetailCtrl.ShowGroup(_1.ScenarioGroupConf);
+		m_scenarioDetailCtrl.ShowGroup(p1.ScenarioGroupConf);
 		m_scenarioDetailCtrl.ResetScrollViewToTop();
 		Canvas.ForceUpdateCanvases();
 		DOTween.To(() => m_plotScrollViewPanel.horizontalNormalizedPosition, (float horizontalNormalizedPosition) =>

@@ -19,14 +19,14 @@ public class CaveRaidProcesserChapterGroup : CaveRaidProcesser
 		m_chapterProcesser = null;
 		if (PlayerContextBase.GetInstance() is ProjectUPlayerContext projectUPlayerContext)
 		{
-			int num = projectUPlayerContext.GamePlayer._0024kyd();
-			bool flag = m_context.collection != null && m_context.collection.isWin;
-			if (info.TryGetChapterByIndex(num, flag, out var , out var _2, out m_context.needShowBattleReward))
+			int p = projectUPlayerContext.GamePlayer._0024mzd();
+			bool p2 = m_context.collection != null && m_context.collection.isWin;
+			if (info.TryGetChapterByIndex(p, p2, out var p3, out var p4, out m_context.needShowBattleReward))
 			{
-				uiTask.RefreshChapter(, _2);
+				uiTask.RefreshChapter(p3, p4);
 				m_chapterProcesser = new CaveRaidProcesserChapter();
-				m_chapterProcesser.nodeIndex = _2;
-				m_chapterProcesser.chapterInfo = ;
+				m_chapterProcesser.nodeIndex = p4;
+				m_chapterProcesser.chapterInfo = p3;
 				m_chapterProcesser.Start(m_context, OnChapterProcesserEnd);
 				return true;
 			}
@@ -42,11 +42,11 @@ public class CaveRaidProcesserChapterGroup : CaveRaidProcesser
 		}
 	}
 
-	protected override void OnContinue(object _1)
+	protected override void OnContinue(object p1)
 	{
 		if (m_chapterProcesser != null)
 		{
-			m_chapterProcesser.Continue(_1);
+			m_chapterProcesser.Continue(p1);
 		}
 	}
 }

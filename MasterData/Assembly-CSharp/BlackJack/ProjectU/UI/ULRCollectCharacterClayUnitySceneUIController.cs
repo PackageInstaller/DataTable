@@ -76,9 +76,9 @@ public class ULRCollectCharacterClayUnitySceneUIController : UIControllerBase
 		Init();
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		string uLRClayAsset = ConfigDataLoader.Instance.GetConfigDataULRBoxOtherInfo(_1).ULRClayAsset;
+		string uLRClayAsset = ConfigDataLoader.Instance.GetConfigDataULRBoxOtherInfo(p1).ULRClayAsset;
 		if (uLRClayAsset != null)
 		{
 			GameObject asset = AssetUtility.GetAsset<GameObject>(uLRClayAsset);
@@ -264,9 +264,9 @@ public class ULRCollectCharacterClayUnitySceneUIController : UIControllerBase
 		}
 	}
 
-	private void Rotate(Vector3 _1)
+	private void Rotate(Vector3 p1)
 	{
-		Quaternion quaternion = Quaternion.Euler(new Vector3(0f, _1.x, 0f));
+		Quaternion quaternion = Quaternion.Euler(new Vector3(0f, p1.x, 0f));
 		m_clayTransform.rotation *= quaternion;
 	}
 
@@ -279,8 +279,8 @@ public class ULRCollectCharacterClayUnitySceneUIController : UIControllerBase
 		m_isReset = false;
 	}
 
-	protected Vector2 GetDeltaMove(Vector2 _1)
+	protected Vector2 GetDeltaMove(Vector2 p1)
 	{
-		return new Vector2(_1.x * 1920f / (float)Screen.width, _1.y * 1080f / (float)Screen.height);
+		return new Vector2(p1.x * 1920f / (float)Screen.width, p1.y * 1080f / (float)Screen.height);
 	}
 }

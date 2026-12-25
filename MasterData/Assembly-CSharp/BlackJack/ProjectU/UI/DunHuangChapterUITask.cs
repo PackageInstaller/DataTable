@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUITask).Name)
+public class DunHuangChapterUITask(string p1) : UITask(typeof(DunHuangChapterUITask).Name)
 {
 	[Flags]
 	private enum StateMask
@@ -76,12 +76,12 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static DunHuangChapterUITask StartUITask(UIIntent _1, int _1 = 0, Action<bool> _1 = null)
+	public static DunHuangChapterUITask StartUITask(UIIntent p1, int p2 = 0, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(DunHuangChapterUITask).Name);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(DunHuangChapterUITask).Name);
 		uIIntentReturnable.SetParam(InitStrKey, true);
-		uIIntentReturnable.SetParam(s_unrealSeaInfoIdParam, _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) is DunHuangChapterUITask result))
+		uIIntentReturnable.SetParam(s_unrealSeaInfoIdParam, p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3) is DunHuangChapterUITask result))
 		{
 			Debug.LogError("start DunHuangChapterUITask error! ");
 			return null;
@@ -89,17 +89,17 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_stateMask |= StateMask.Init;
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_JiuSeLu");
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_JiuSeLu");
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -163,7 +163,7 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 			Debug.LogError("UpdateView Init");
 			int structParam = uIIntentReturnable.GetStructParam<int>(s_unrealSeaInfoIdParam);
 			ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(structParam);
-			if (configDataUnrealSeaInfo != null && CheckLevel(configDataUnrealSeaInfo, _1: false))
+			if (configDataUnrealSeaInfo != null && CheckLevel(configDataUnrealSeaInfo, p2: false))
 			{
 				DunHuangHelper.GetIndexByUnrealSeaInfoId(structParam, out m_currentChapterIndex, out m_currentStageIndex);
 			}
@@ -175,36 +175,36 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 		}
 		m_stateMask = StateMask.None;
 		m_mainCtrl.InitUIState();
-		PlayUIProcess(m_mainCtrl.ShowMainUI(_1: true));
-		RefreshChapterAndStageUI(m_currentChapterIndex, m_currentStageIndex, _1: true);
+		PlayUIProcess(m_mainCtrl.ShowMainUI(p1: true));
+		RefreshChapterAndStageUI(m_currentChapterIndex, m_currentStageIndex, p3: true);
 		m_bguiController.PlayCurrentMuralFillColorAnim();
 	}
 
-	private void OnBackBtnClick(UIControllerBase _1)
+	private void OnBackBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnBackBtnClick");
-		PlayUIProcess(m_mainCtrl.ShowMainUI(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.ShowMainUI(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnFirstChapterBtnClick(UIControllerBase _1)
+	private void OnFirstChapterBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnFirstChapterBtnClick");
 		if (m_currentChapterIndex == 1)
 		{
 			return;
 		}
-		int _2 = 0;
-		DunHuangHelper.GetFirstStageIndexByChapterIndex(1, out _2);
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_2);
+		int p2 = 0;
+		DunHuangHelper.GetFirstStageIndexByChapterIndex(1, out p2);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p2);
 		if (configDataUnrealSeaInfo != null)
 		{
-			if (CheckLevel(configDataUnrealSeaInfo, _1: true))
+			if (CheckLevel(configDataUnrealSeaInfo, p2: true))
 			{
-				RefreshChapterAndStageUI(1, DunHuangHelper.GetFirstStageIndexByChapterIndex(1, out _2));
+				RefreshChapterAndStageUI(1, DunHuangHelper.GetFirstStageIndexByChapterIndex(1, out p2));
 			}
 		}
 		else
@@ -213,21 +213,21 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 		}
 	}
 
-	private void OnSecondChapterBtnClick(UIControllerBase _1)
+	private void OnSecondChapterBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnSecondChapterBtnClick");
 		if (m_currentChapterIndex == 2)
 		{
 			return;
 		}
-		int _2 = 0;
-		DunHuangHelper.GetFirstStageIndexByChapterIndex(2, out _2);
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_2);
+		int p2 = 0;
+		DunHuangHelper.GetFirstStageIndexByChapterIndex(2, out p2);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p2);
 		if (configDataUnrealSeaInfo != null)
 		{
-			if (CheckLevel(configDataUnrealSeaInfo, _1: true))
+			if (CheckLevel(configDataUnrealSeaInfo, p2: true))
 			{
-				RefreshChapterAndStageUI(2, DunHuangHelper.GetFirstStageIndexByChapterIndex(2, out _2));
+				RefreshChapterAndStageUI(2, DunHuangHelper.GetFirstStageIndexByChapterIndex(2, out p2));
 			}
 		}
 		else
@@ -236,21 +236,21 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 		}
 	}
 
-	private void OnThirdChapterBtnClick(UIControllerBase _1)
+	private void OnThirdChapterBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnThirdChapterBtnClick");
 		if (m_currentChapterIndex == 3)
 		{
 			return;
 		}
-		int _2 = 0;
-		DunHuangHelper.GetFirstStageIndexByChapterIndex(3, out _2);
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_2);
+		int p2 = 0;
+		DunHuangHelper.GetFirstStageIndexByChapterIndex(3, out p2);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p2);
 		if (configDataUnrealSeaInfo != null)
 		{
-			if (CheckLevel(configDataUnrealSeaInfo, _1: true))
+			if (CheckLevel(configDataUnrealSeaInfo, p2: true))
 			{
-				RefreshChapterAndStageUI(3, DunHuangHelper.GetFirstStageIndexByChapterIndex(3, out _2));
+				RefreshChapterAndStageUI(3, DunHuangHelper.GetFirstStageIndexByChapterIndex(3, out p2));
 			}
 		}
 		else
@@ -259,17 +259,17 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 		}
 	}
 
-	private void OnChapterStageBtnClick(int _1, int _1)
+	private void OnChapterStageBtnClick(int p1, int p2)
 	{
-		Debug.Log($"OnChapterStageBtnClick chapterIndex:{_1.ToString()} stageIndex:{_1.ToString()}");
-		ConfigDataUnrealSeaInfo unrealSeaInfo = DunHuangHelper.GetUnrealSeaInfo(_1, _1);
-		if (unrealSeaInfo != null && CheckLevel(unrealSeaInfo, _1: true))
+		Debug.Log($"OnChapterStageBtnClick chapterIndex:{p1.ToString()} stageIndex:{p2.ToString()}");
+		ConfigDataUnrealSeaInfo unrealSeaInfo = DunHuangHelper.GetUnrealSeaInfo(p1, p2);
+		if (unrealSeaInfo != null && CheckLevel(unrealSeaInfo, p2: true))
 		{
-			RefreshChapterAndStageUI(_1, _1);
+			RefreshChapterAndStageUI(p1, p2);
 		}
 	}
 
-	private void OnQiChengBtnClick(UIControllerBase _1)
+	private void OnQiChengBtnClick(UIControllerBase p1)
 	{
 		Debug.Log($"OnQiChengBtnClick  chapterIndex:{m_currentChapterIndex} stageIndex:{m_currentStageIndex}");
 		ConfigDataUnrealSeaInfo unrealSeaInfo = DunHuangHelper.GetUnrealSeaInfo(m_currentChapterIndex, m_currentStageIndex);
@@ -287,7 +287,7 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 		}
 	}
 
-	private void OnRepairBtnClick(UIControllerBase _1)
+	private void OnRepairBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("OnRepairBtnClick");
 		FillColorMainUITask.StartUITask(CurrentIntent, (bool flag) =>
@@ -299,84 +299,84 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 		});
 	}
 
-	private void RefreshChapterAndStageUI(int _1, int _1, bool _1 = false)
+	private void RefreshChapterAndStageUI(int p1, int p2, bool p3 = false)
 	{
-		m_currentChapterIndex = _1;
-		m_currentStageIndex = _1;
+		m_currentChapterIndex = p1;
+		m_currentStageIndex = p2;
 		m_mainCtrl.RefreshUI(m_currentChapterIndex, m_currentStageIndex);
-		RefreshChapterNameUI(_1, _1);
-		ShowMuralArea(_1, _1, _1);
+		RefreshChapterNameUI(p1, p2);
+		ShowMuralArea(p1, p2, p3);
 	}
 
-	private void ShowMuralArea(int _1, int _1, bool _1 = false)
+	private void ShowMuralArea(int p1, int p2, bool p3 = false)
 	{
-		ConfigDataDunHuangUIComplement dunHuangUIConfig = DunHuangHelper.GetDunHuangUIConfig(_1, _1);
+		ConfigDataDunHuangUIComplement dunHuangUIConfig = DunHuangHelper.GetDunHuangUIConfig(p1, p2);
 		if (dunHuangUIConfig == null)
 		{
 			Debug.LogError("ShowMuralArea uiConfig==null ");
 		}
 		else if (dunHuangUIConfig.IsFullImage)
 		{
-			m_bguiController.ShowBigMural(dunHuangUIConfig.FullImageID, _1);
+			m_bguiController.ShowBigMural(dunHuangUIConfig.FullImageID, p3);
 		}
 		else
 		{
-			m_bguiController.ShowMuralArea(dunHuangUIConfig.ImageID, _1);
+			m_bguiController.ShowMuralArea(dunHuangUIConfig.ImageID, p3);
 		}
 	}
 
-	private void RefreshChapterNameUI(int _1, int _1)
+	private void RefreshChapterNameUI(int p1, int p2)
 	{
-		ConfigDataDunHuangUIComplement dunHuangUIConfig = DunHuangHelper.GetDunHuangUIConfig(_1, _1);
+		ConfigDataDunHuangUIComplement dunHuangUIConfig = DunHuangHelper.GetDunHuangUIConfig(p1, p2);
 		if (dunHuangUIConfig == null)
 		{
 			Debug.LogError("ShowMuralArea uiConfig==null ");
 			return;
 		}
-		m_mainCtrl.m_chapterNametext.text = ConfigDataUtils._0024MGb(dunHuangUIConfig.ChapterNameStrKey);
+		m_mainCtrl.m_chapterNametext.text = ConfigDataUtils._0024Shb(dunHuangUIConfig.ChapterNameStrKey);
 		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(dunHuangUIConfig.ID);
 		if (((configDataUnrealSeaInfo != null) ? ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(configDataUnrealSeaInfo.BattleSectionId) : null) == null)
 		{
 			Debug.LogError("ShowMuralArea battleSectionConfig==null ");
 			return;
 		}
-		m_mainCtrl.m_levelNameText.text = ConfigDataUtils._0024MGb(dunHuangUIConfig.NameStrKey);
+		m_mainCtrl.m_levelNameText.text = ConfigDataUtils._0024Shb(dunHuangUIConfig.NameStrKey);
 		RefreshLiChengEnengyButton(configDataUnrealSeaInfo);
 	}
 
-	private void RefreshLiChengEnengyButton(ConfigDataUnrealSeaInfo _1)
+	private void RefreshLiChengEnengyButton(ConfigDataUnrealSeaInfo p1)
 	{
-		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.BattleSectionId);
-		m_mainCtrl.m_energy.SetActiveSafely(_1: false);
+		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(p1.BattleSectionId);
+		m_mainCtrl.m_energy.SetActiveSafely(p2: false);
 		if (configDataUnrealSeaBattleSectionInfo != null)
 		{
 			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
-			if (configDataUnrealSeaLevelInfo != null && !GameStaticVar.gamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID))
+			if (configDataUnrealSeaLevelInfo != null && !GameStaticVar.gamePlayer._0024qae(configDataUnrealSeaLevelInfo.ID))
 			{
-				m_mainCtrl.m_energy.SetActiveSafely(_1: true);
+				m_mainCtrl.m_energy.SetActiveSafely(p2: true);
 				m_mainCtrl.m_energyValueText.text = configDataUnrealSeaLevelInfo.FirstEnergySuccess.ToString();
 			}
 		}
 	}
 
-	private void OnEnterSection(ConfigDataUnrealSeaInfo _1)
+	private void OnEnterSection(ConfigDataUnrealSeaInfo p1)
 	{
-		if (!CheckLevel(_1, _1: true))
+		if (!CheckLevel(p1, p2: true))
 		{
 			return;
 		}
-		if (_1.DialogSectionId != 0)
+		if (p1.DialogSectionId != 0)
 		{
-			DialogUITask.StartDialogUITask(ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(_1.DialogSectionId).DialogId, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(p1.DialogSectionId).DialogId, DialogCallType.Normal, (int num) =>
 			{
-				OnDlgEnd(_1.DialogSectionId);
+				OnDlgEnd(p1.DialogSectionId);
 			});
 			OnDialogShow();
 			return;
 		}
-		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.BattleSectionId);
+		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(p1.BattleSectionId);
 		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
-		if (configDataUnrealSeaLevelInfo.Next != 0 && m_playerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID))
+		if (configDataUnrealSeaLevelInfo.Next != 0 && m_playerContext.GamePlayer._0024qae(configDataUnrealSeaLevelInfo.ID))
 		{
 			DunHuangEventListUITask.StartTask(configDataUnrealSeaBattleSectionInfo, OperationalActivityType.OperationalActivityType_DunHuang);
 			return;
@@ -385,30 +385,30 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 		StartLevel(configDataUnrealSeaLevelInfo2);
 	}
 
-	public void OnDlgEnd(int _1)
+	public void OnDlgEnd(int p1)
 	{
-		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(DunHuangHelper.GetActivityInfo()._0024pIe(), _1);
+		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(DunHuangHelper.GetActivityInfo()._0024eke(), p1);
 		unRealSeaDialogueFinishNetTask.EventOnUnrealSeaDlgRecRewardAck = OnGetRwdAck;
 		unRealSeaDialogueFinishNetTask.Start();
 	}
 
-	private void OnGetRwdAck(int _1, int _1, List<BagItem> _1)
+	private void OnGetRwdAck(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		if (_1.Count > 0)
+		if (p3.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p3);
 		}
-		OnDlgActionFinish(_1);
+		OnDlgActionFinish(p2);
 	}
 
-	private void OnDlgActionFinish(int _1)
+	private void OnDlgActionFinish(int p1)
 	{
-		ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(_1);
+		ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(p1);
 		if (configDataUnrealSeaDialogSectionInfo != null && configDataUnrealSeaDialogSectionInfo.CutInVideoId != 0)
 		{
 			ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(configDataUnrealSeaDialogSectionInfo.CutInVideoId);
@@ -421,32 +421,32 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 	{
 	}
 
-	private bool CheckLevel(ConfigDataUnrealSeaInfo _1, bool _1)
+	private bool CheckLevel(ConfigDataUnrealSeaInfo p1, bool p2)
 	{
-		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024PzD(DunHuangHelper.GetActivityInfo()._0024pIe(), _1.ID, out _2))
+		int p3 = 0;
+		if (GameStaticVar.gamePlayer._0024Rae(DunHuangHelper.GetActivityInfo()._0024eke(), p1.ID, out p3))
 		{
 			return true;
 		}
-		if (_1)
+		if (p2)
 		{
-			switch (_2)
+			switch (p3)
 			{
 			case 7310:
 			{
-				TimeSpan timeSpan = TimeSpan.Zero;
-				if (_1.DaysSinceFuncOpen != 0)
+				TimeSpan p4 = TimeSpan.Zero;
+				if (p1.DaysSinceFuncOpen != 0)
 				{
-					DateTime dateTime = DunHuangHelper.GetActivityInfo()._0024RIe();
-					DateTime dateTime2 = GameStaticVar.gamePlayer._0024NTd();
-					DateTime dateTime3 = dateTime.AddDays(_1.DaysSinceFuncOpen);
-					DateTime dateTime4 = GameStaticVar.gamePlayer._0024DID(dateTime3);
-					if (dateTime2 < dateTime4)
+					DateTime dateTime = DunHuangHelper.GetActivityInfo()._0024Gke();
+					DateTime dateTime2 = GameStaticVar.gamePlayer._0024PUd();
+					DateTime p5 = dateTime.AddDays(p1.DaysSinceFuncOpen);
+					DateTime dateTime3 = GameStaticVar.gamePlayer._0024FJD(p5);
+					if (dateTime2 < dateTime3)
 					{
-						timeSpan = dateTime4 - dateTime2;
+						p4 = dateTime3 - dateTime2;
 					}
-					string arg = UIUtility.TimeSpanToString(timeSpan);
-					arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossUnlock2), arg);
+					string arg = UIUtility.TimeSpanToString(p4);
+					arg = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ChasmBossUnlock2), arg);
 					TipWindowUITask.ShowTipWindow(arg);
 				}
 				break;
@@ -462,27 +462,27 @@ public class DunHuangChapterUITask(string _1) : UITask(typeof(DunHuangChapterUIT
 		return false;
 	}
 
-	public void StartLevel(ConfigDataUnrealSeaLevelInfo _1)
+	public void StartLevel(ConfigDataUnrealSeaLevelInfo p1)
 	{
-		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, _1.BattleSceneId))
+		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, p1.BattleSceneId))
 		{
 			return;
 		}
 		ILBOperationalActivityBase activityInfo = DunHuangHelper.GetActivityInfo();
 		if (activityInfo != null)
 		{
-			if (activityInfo._0024uIe(GameStaticVar.playerContext.GetCurrServerTime()))
+			if (activityInfo._0024jke(GameStaticVar.playerContext.GetCurrServerTime()))
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			}
-			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZiD(GameStaticVar.gamePlayer._0024ozD(_1.ID) ? _1.EnergySuccess : _1.FirstEnergySuccess))
+			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024BJD(GameStaticVar.gamePlayer._0024qae(p1.ID) ? p1.EnergySuccess : p1.FirstEnergySuccess))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();
 			}
 			else
 			{
-				new UnRealSeaBattleReqNetTask(activityInfo._0024pIe(), _1).Start();
+				new UnRealSeaBattleReqNetTask(activityInfo._0024eke(), p1).Start();
 			}
 		}
 	}

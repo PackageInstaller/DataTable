@@ -5,26 +5,26 @@ namespace BlackJack.ProjectU.Common;
 public class LogicEventActorLeaveBattle : LogicEvent
 {
 	[CompilerGenerated]
-	private BattleActorChar _0024QK;
+	private BattleActorChar _0024rK;
 
 	public BattleActorChar Actor
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024QK;
+			return _0024rK;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024QK = value;
+			_0024rK = value;
 		}
 	}
 
-	public LogicEventActorLeaveBattle(BattleActorChar _1)
+	public LogicEventActorLeaveBattle(BattleActorChar p1)
 	{
 		m_eventCategory = LogicEventCategory.LogicEventCategory_SkillAndBattle;
 		m_eventId = LogicEventIDDefine.LogicEventIDDefine_ActorLeaveBattle;
-		Actor = _1;
+		Actor = p1;
 	}
 }

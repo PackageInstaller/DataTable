@@ -90,7 +90,7 @@ public sealed class ConfigDataRarityInfo : IMessage<ConfigDataRarityInfo>, IMess
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRarityInfo()
@@ -98,14 +98,14 @@ public sealed class ConfigDataRarityInfo : IMessage<ConfigDataRarityInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRarityInfo(ConfigDataRarityInfo _1)
+	public ConfigDataRarityInfo(ConfigDataRarityInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CirclePath_ = _1.CirclePath_;
-		HeroCircleBg_ = _1.HeroCircleBg_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CirclePath_ = p1.CirclePath_;
+		HeroCircleBg_ = p1.HeroCircleBg_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,39 +115,39 @@ public sealed class ConfigDataRarityInfo : IMessage<ConfigDataRarityInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRarityInfo);
+		return Equals(p1 as ConfigDataRarityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRarityInfo _1)
+	public bool Equals(ConfigDataRarityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CirclePath != _1.CirclePath)
+		if (CirclePath != p1.CirclePath)
 		{
 			return false;
 		}
-		if (HeroCircleBg != _1.HeroCircleBg)
+		if (HeroCircleBg != p1.HeroCircleBg)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,31 +184,31 @@ public sealed class ConfigDataRarityInfo : IMessage<ConfigDataRarityInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CirclePath.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(CirclePath);
+			p1.WriteRawTag(26);
+			p1.WriteString(CirclePath);
 		}
 		if (HeroCircleBg.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(HeroCircleBg);
+			p1.WriteRawTag(34);
+			p1.WriteString(HeroCircleBg);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -240,52 +240,52 @@ public sealed class ConfigDataRarityInfo : IMessage<ConfigDataRarityInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRarityInfo _1)
+	public void MergeFrom(ConfigDataRarityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.CirclePath.Length != 0)
+			if (p1.CirclePath.Length != 0)
 			{
-				CirclePath = _1.CirclePath;
+				CirclePath = p1.CirclePath;
 			}
-			if (_1.HeroCircleBg.Length != 0)
+			if (p1.HeroCircleBg.Length != 0)
 			{
-				HeroCircleBg = _1.HeroCircleBg;
+				HeroCircleBg = p1.HeroCircleBg;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				CirclePath = string.Intern(_1.ReadString());
+				CirclePath = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				HeroCircleBg = string.Intern(_1.ReadString());
+				HeroCircleBg = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

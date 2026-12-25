@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JianghuPracticeEventEditUITask(string _1) : UITask(_1)
+public class JianghuPracticeEventEditUITask(string p1) : UITask(p1)
 {
 	private LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -43,28 +43,28 @@ public class JianghuPracticeEventEditUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrlDescArray;
 
-	public static void StartUITask(UIIntent _1, CliqueChallengeCliqueType _1)
+	public static void StartUITask(UIIntent p1, CliqueChallengeCliqueType p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(JianghuPracticeEventEditUITask).Name);
-		uIIntentReturnable.SetParam(typeKey, _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, true);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(JianghuPracticeEventEditUITask).Name);
+		uIIntentReturnable.SetParam(typeKey, p2);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		OnAnalyzeParam(_1);
-		return base.OnStart(_1, _1);
+		OnAnalyzeParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		OnAnalyzeParam(_1);
-		return base.OnResume(_1, _1);
+		OnAnalyzeParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	private void OnAnalyzeParam(UIIntent _1)
+	private void OnAnalyzeParam(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = _1 as UIIntentReturnable;
+		UIIntentReturnable uIIntentReturnable = p1 as UIIntentReturnable;
 		m_type = uIIntentReturnable.GetStructParam<CliqueChallengeCliqueType>(typeKey);
 	}
 
@@ -103,16 +103,16 @@ public class JianghuPracticeEventEditUITask(string _1) : UITask(_1)
 
 	private void OnReturn()
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess("Close"), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess("Close"), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnSavePreference(List<JianghuEventParamInfo> _1)
+	private void OnSavePreference(List<JianghuEventParamInfo> p1)
 	{
-		JianghuPracticeConfirmMultipleEventsNetTask jianghuPracticeConfirmMultipleEventsNetTask = new JianghuPracticeConfirmMultipleEventsNetTask(_1);
+		JianghuPracticeConfirmMultipleEventsNetTask jianghuPracticeConfirmMultipleEventsNetTask = new JianghuPracticeConfirmMultipleEventsNetTask(p1);
 		jianghuPracticeConfirmMultipleEventsNetTask.EventOnStop += (Task task) =>
 		{
 			JianghuPracticeConfirmMultipleEventsNetTask jianghuPracticeConfirmMultipleEventsNetTask2 = task as JianghuPracticeConfirmMultipleEventsNetTask;

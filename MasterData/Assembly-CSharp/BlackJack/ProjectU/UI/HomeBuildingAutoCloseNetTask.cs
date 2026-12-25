@@ -33,10 +33,10 @@ public sealed class HomeBuildingAutoCloseNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendHomeAutoCloseReq();
 	}
 
-	private void OnHomeAutoCloseAck(int _1, List<BagItem> _1)
+	private void OnHomeAutoCloseAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		m_items.AddRange(_1);
+		Result = p1;
+		m_items.AddRange(p2);
 		OnTransactionComplete();
 	}
 }

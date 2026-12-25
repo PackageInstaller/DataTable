@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerEventDispatcher : IGamePlayerEventDispatcherBase
 {
-	void _0024vVd(Action<int> _1);
+	void _0024xWd(Action<int> p1);
 
-	void _0024VVd(Action<int> _1);
+	void _0024XWd(Action<int> p1);
 
-	void _0024wVd(Action<NotificationMessage> _1);
+	void _0024yWd(Action<NotificationMessage> p1);
 }

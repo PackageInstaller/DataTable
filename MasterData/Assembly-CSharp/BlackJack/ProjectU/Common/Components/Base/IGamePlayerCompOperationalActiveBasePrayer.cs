@@ -2,9 +2,9 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompOperationalActiveBasePrayer
 {
-	bool _0024GzD(out int _1);
+	bool _0024Iae(out int p1);
 
-	void _0024hzD(bool _1);
+	void _0024jae(bool p1);
 
-	void _0024HzD(int _1, int _1);
+	void _0024Jae(int p1, int p2);
 }

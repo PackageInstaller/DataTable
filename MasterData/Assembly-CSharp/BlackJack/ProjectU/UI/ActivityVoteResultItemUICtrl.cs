@@ -21,17 +21,17 @@ public class ActivityVoteResultItemUICtrl : UIControllerBase
 	[AutoBind("./NumText", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_numText;
 
-	public void UpdateInfo(int _1, int _1, int _1)
+	public void UpdateInfo(int p1, int p2, int p3)
 	{
-		float num = ((_1 == 0) ? 0f : ((float)_1 * 1f / (float)_1));
+		float num = ((p3 == 0) ? 0f : ((float)p2 * 1f / (float)p3));
 		m_numText.SetTextSafely($"{num * 100f:F2}%");
 		m_progressBar.fillAmount = num;
-		ConfigDataVoteItemInfo configDataVoteItemInfo = ConfigDataLoader.Instance.GetConfigDataVoteItemInfo(_1);
+		ConfigDataVoteItemInfo configDataVoteItemInfo = ConfigDataLoader.Instance.GetConfigDataVoteItemInfo(p1);
 		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataVoteItemInfo.CharacterID);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataCharacterShowInfo.OwnerCharId);
 		m_nameText.SetTextSafely(configDataCharacterInfo.Name);
 		m_charImage.sprite = AssetUtility.GetSprite(configDataCharacterShowInfo.CircleHead);
-		uint num2 = Convert.ToUInt32(configDataVoteItemInfo.Color, 16);
-		m_progressBar.color = UIUtility.HexToColor(num2);
+		uint p4 = Convert.ToUInt32(configDataVoteItemInfo.Color, 16);
+		m_progressBar.color = UIUtility.HexToColor(p4);
 	}
 }

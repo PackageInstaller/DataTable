@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerSurveyBase
 {
-	bool _0024pyD(int _1, out int _1);
+	bool _0024rzD(int p1, out int p2);
 
-	void _0024PyD(int _1, bool _1);
+	void _0024RzD(int p1, bool p2);
 }

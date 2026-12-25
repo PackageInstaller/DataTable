@@ -78,13 +78,13 @@ public sealed class ProPeakArenaBattleMapInfo : IMessage<ProPeakArenaBattleMapIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaBattleMapInfo(ProPeakArenaBattleMapInfo _1)
+	public ProPeakArenaBattleMapInfo(ProPeakArenaBattleMapInfo p1)
 		: this()
 	{
-		MapId_ = _1.MapId_;
-		BattleNum_ = _1.BattleNum_;
-		WinNum_ = _1.WinNum_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MapId_ = p1.MapId_;
+		BattleNum_ = p1.BattleNum_;
+		WinNum_ = p1.WinNum_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProPeakArenaBattleMapInfo : IMessage<ProPeakArenaBattleMapIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaBattleMapInfo);
+		return Equals(p1 as ProPeakArenaBattleMapInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaBattleMapInfo _1)
+	public bool Equals(ProPeakArenaBattleMapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MapId != _1.MapId)
+		if (MapId != p1.MapId)
 		{
 			return false;
 		}
-		if (BattleNum != _1.BattleNum)
+		if (BattleNum != p1.BattleNum)
 		{
 			return false;
 		}
-		if (WinNum != _1.WinNum)
+		if (WinNum != p1.WinNum)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProPeakArenaBattleMapInfo : IMessage<ProPeakArenaBattleMapIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MapId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(MapId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(MapId);
 		}
 		if (BattleNum != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BattleNum);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BattleNum);
 		}
 		if (WinNum != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(WinNum);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(WinNum);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProPeakArenaBattleMapInfo : IMessage<ProPeakArenaBattleMapIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaBattleMapInfo _1)
+	public void MergeFrom(ProPeakArenaBattleMapInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.MapId != 0)
+			if (p1.MapId != 0)
 			{
-				MapId = _1.MapId;
+				MapId = p1.MapId;
 			}
-			if (_1.BattleNum != 0)
+			if (p1.BattleNum != 0)
 			{
-				BattleNum = _1.BattleNum;
+				BattleNum = p1.BattleNum;
 			}
-			if (_1.WinNum != 0)
+			if (p1.WinNum != 0)
 			{
-				WinNum = _1.WinNum;
+				WinNum = p1.WinNum;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				MapId = _1.ReadInt32();
+				MapId = p1.ReadInt32();
 				break;
 			case 16u:
-				BattleNum = _1.ReadInt32();
+				BattleNum = p1.ReadInt32();
 				break;
 			case 24u:
-				WinNum = _1.ReadInt32();
+				WinNum = p1.ReadInt32();
 				break;
 			}
 		}

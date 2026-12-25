@@ -47,19 +47,19 @@ public class DishOutputTipUIController : UIControllerBase
 		m_itemPool.Setup(m_dishItem, m_content.gameObject);
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1, int _1, int _1)
+	public void UpdateView(int p1, int p2, int p3)
 	{
-		m_currPlantLevel = _1;
-		m_currCookingLevel = _1;
-		m_maxPlantLevel = _1;
+		m_currPlantLevel = p1;
+		m_currCookingLevel = p2;
+		m_maxPlantLevel = p3;
 		m_itemPool.Deactive();
-		for (int i = 1; i <= _1; i++)
+		for (int i = 1; i <= p3; i++)
 		{
 			m_itemPool.Allocate().UpdateInfo(i, m_currPlantLevel, m_currCookingLevel);
 		}
@@ -71,17 +71,17 @@ public class DishOutputTipUIController : UIControllerBase
 		yield return ScrollToPosCoroutine(currentLevelPos);
 	}
 
-	private IEnumerator ScrollToPosCoroutine(Vector2 _1)
+	private IEnumerator ScrollToPosCoroutine(Vector2 p1)
 	{
 		Vector2 startPosition = m_content.anchoredPosition;
 		float elapsed = 0f;
 		while (elapsed < 0.3f)
 		{
-			m_content.anchoredPosition = Vector2.Lerp(startPosition, _1, elapsed / 0.3f);
+			m_content.anchoredPosition = Vector2.Lerp(startPosition, p1, elapsed / 0.3f);
 			elapsed += Time.deltaTime;
 			yield return null;
 		}
-		m_content.anchoredPosition = _1;
+		m_content.anchoredPosition = p1;
 	}
 
 	private Vector2 GetCurrentLevelPos()

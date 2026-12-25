@@ -9,7 +9,7 @@ public interface ITurnTableTimelineUIController
 {
 	bool isPlaying { get; }
 
-	void GetReward(List<BagItem> _1, ConfigDataFateTurntableRewardInfo _1, Action _1 = null);
+	void GetReward(List<BagItem> p1, ConfigDataFateTurntableRewardInfo p2, Action p3 = null);
 
 	void AnimationEnd();
 }

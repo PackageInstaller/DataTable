@@ -29,9 +29,9 @@ public class DeadProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		Singleton<EventManager>.Instance._0024wNb<ActionProcess, Action>(EventID.CombatUIShowDetail, m_actionProcess, null);
-		int num = m_actionProcess.m_owner._0024AFC();
-		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num);
+		Singleton<EventManager>.Instance._0024cOb<ActionProcess, Action>(EventID.CombatUIShowDetail, m_actionProcess, null);
+		int p = m_actionProcess.m_owner._0024wgC();
+		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p);
 		ActionProcessDead actionProcessDead = m_actionProcess as ActionProcessDead;
 		m_isFinal = actionProcessDead.m_finalDead;
 		if (sceneActor == null)
@@ -40,12 +40,12 @@ public class DeadProcessClip : ActionProcessClip
 			{
 				BattleSceneActorManager.Instance.AppendToDeathList(new DeadActorEffectData
 				{
-					DeadActorId = actionProcessDead.m_owner._0024AFC(),
+					DeadActorId = actionProcessDead.m_owner._0024wgC(),
 					KillerActorId = actionProcessDead.m_killerActorId,
 					KillEffectId = actionProcessDead.m_killEffectId
 				});
 			}
-			Debug.LogError("角色已死亡:" + num);
+			Debug.LogError("角色已死亡:" + p);
 			End();
 			return;
 		}
@@ -82,7 +82,7 @@ public class DeadProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024oub(animationClip.name);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024VUb(animationClip.name);
 		if (dramaSequenceAnimationWrap != null)
 		{
 			dramaTimeline = dramaSequenceAnimationWrap.Register(sceneActor);
@@ -93,7 +93,7 @@ public class DeadProcessClip : ActionProcessClip
 		}
 		if (dramaTimeline == null)
 		{
-			Debug.LogError("找不到死亡Drama" + num);
+			Debug.LogError("找不到死亡Drama" + p);
 			End();
 			return;
 		}
@@ -111,33 +111,33 @@ public class DeadProcessClip : ActionProcessClip
 			DramaCallFunction dramaCallFunction = list.get_Item(i);
 			if (dramaCallFunction.Tag == "Dead")
 			{
-				dramaCallFunction.SetAction(delegate
+				dramaCallFunction.SetAction((Dictionary<string, object> dictionary) =>
 				{
 					sceneActor.IsDead = true;
 				});
 			}
 			else if (dramaCallFunction.Tag == "Hide")
 			{
-				dramaCallFunction.SetAction(delegate
+				dramaCallFunction.SetAction((Dictionary<string, object> dictionary) =>
 				{
 					sceneActor.SceneActorMaterialHandle.Transparent = SceneActorMaterialHandle.TransparentStruct.ImmediatelyHide;
 				});
 			}
 		}
 		List<DramaPlayEfx> list2 = dramaTimeline.FindDramas<DramaPlayEfx>();
-		for (int num2 = 0; num2 < list2.Count; num2++)
+		for (int num = 0; num < list2.Count; num++)
 		{
-			DramaPlayEfx dramaPlayEfx = list2.get_Item(num2);
+			DramaPlayEfx dramaPlayEfx = list2.get_Item(num);
 			dramaPlayEfx.isScenePerformance = isScenePerformance;
-			DramaAttachType  = DramaAttachType.Self;
-			dramaPlayEfx.TryGet("attachType", ref );
-			if ( == DramaAttachType.Self)
+			DramaAttachType p2 = DramaAttachType.Self;
+			dramaPlayEfx.TryGet("attachType", ref p2);
+			if (p2 == DramaAttachType.Self)
 			{
-				dramaPlayEfx.AddActorId(num);
+				dramaPlayEfx.AddActorId(p);
 			}
 			else
 			{
-				dramaPlayEfx.Set("mute", _1: true);
+				dramaPlayEfx.Set("mute", p2: true);
 			}
 			dramaPlayEfx.ParseData();
 		}
@@ -151,8 +151,8 @@ public class DeadProcessClip : ActionProcessClip
 
 	private void OnAnimStart()
 	{
-		int num = m_actionProcess.m_owner._0024AFC();
-		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num);
+		int p = m_actionProcess.m_owner._0024wgC();
+		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p);
 		if (sceneActor != null && sceneActor.CharacterMotionParams != null)
 		{
 			MotionParams valueSafely = sceneActor.CharacterMotionParams.m_deadIdleActs.GetValueSafely(0);
@@ -173,7 +173,7 @@ public class DeadProcessClip : ActionProcessClip
 	{
 		if (m_isFinal)
 		{
-			int num = m_actionProcess.m_owner._0024AFC();
+			int num = m_actionProcess.m_owner._0024wgC();
 			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num);
 			if (sceneActor != null && sceneActor.ActorType != ActorType.Actor)
 			{

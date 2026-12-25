@@ -157,7 +157,7 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 
 	public void ToggleFilterPanel()
 	{
-		SetFilterPanelVisible(!m_isFilterPanelShown, _1: false);
+		SetFilterPanelVisible(!m_isFilterPanelShown, p2: false);
 	}
 
 	private void InitFilterView()
@@ -169,20 +169,20 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 		InitFilterOptionButton(m_filterSrItem, OnFilterSrButtonClick);
 		InitFilterOptionButton(m_filterRItem, OnFilterRButtonClick);
 		UpdateFilterView();
-		SetFilterPanelVisible(false, true);
+		SetFilterPanelVisible(p1: false, p2: true);
 	}
 
-	private void InitFilterOptionButton(Transform _1, UnityAction _1)
+	private void InitFilterOptionButton(Transform p1, UnityAction p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return;
 		}
-		ButtonEx component = _1.GetComponent<ButtonEx>();
+		ButtonEx component = p1.GetComponent<ButtonEx>();
 		if (!(component == null))
 		{
-			component.onClick.RemoveListener(_1);
-			component.onClick.AddListener(_1);
+			component.onClick.RemoveListener(p2);
+			component.onClick.AddListener(p2);
 			if (!m_filterOptionButtons.Contains(component))
 			{
 				m_filterOptionButtons.Add(component);
@@ -226,21 +226,21 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 		SetFilterType(TalismanFilterType.R);
 	}
 
-	private void SetFilterType(TalismanFilterType _1)
+	private void SetFilterType(TalismanFilterType p1)
 	{
-		m_filterType = _1;
+		m_filterType = p1;
 		m_currentPageIndex = 0;
 		ApplyFilterToItemList();
 		UpdateFilterView();
-		SetFilterPanelVisible(false, false);
+		SetFilterPanelVisible(p1: false, p2: false);
 	}
 
-	private void UpdateItemList(IList<int> _1)
+	private void UpdateItemList(IList<int> p1)
 	{
 		m_allTalismanIds.Clear();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_allTalismanIds.AddRange(_1);
+			m_allTalismanIds.AddRange(p1);
 		}
 		ApplyFilterToItemList();
 	}
@@ -261,13 +261,13 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 		UpdatePageState();
 	}
 
-	private bool IsMatchFilter(int _1)
+	private bool IsMatchFilter(int p1)
 	{
 		if (m_filterType == TalismanFilterType.All)
 		{
 			return true;
 		}
-		ConfigDataSixXuanXuTalismanInfo configDataSixXuanXuTalismanInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuTalismanInfo(_1);
+		ConfigDataSixXuanXuTalismanInfo configDataSixXuanXuTalismanInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuTalismanInfo(p1);
 		if (configDataSixXuanXuTalismanInfo == null)
 		{
 			return false;
@@ -294,48 +294,48 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 		}
 	}
 
-	private static void SetFilterOptionState(CommonUIStateController _1, bool _1)
+	private static void SetFilterOptionState(CommonUIStateController p1, bool p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			_1.SetToUIStateExtra(_1 ? "Select" : "Unselect", true, false);
+			p1.SetToUIStateExtra(p2 ? "Select" : "Unselect", p2: true, p3: false);
 		}
 	}
 
-	private void SetFilterPanelVisible(bool _1, bool _1)
+	private void SetFilterPanelVisible(bool p1, bool p2)
 	{
-		m_isFilterPanelShown = _1;
+		m_isFilterPanelShown = p1;
 		if (m_filterPanel == null)
 		{
 			return;
 		}
-		if (_1)
+		if (p1)
 		{
-			m_filterPanel.gameObject.SetActiveSafely(_1: true);
+			m_filterPanel.gameObject.SetActiveSafely(p2: true);
 		}
 		if (m_filterPanelStateCtrl != null)
 		{
-			m_filterPanelStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1, _1: false, delegate
+			m_filterPanelStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2, p3: false, (bool flag) =>
 			{
 				if (!m_isFilterPanelShown && m_filterPanel != null)
 				{
-					m_filterPanel.gameObject.SetActiveSafely(_1: false);
+					m_filterPanel.gameObject.SetActiveSafely(p2: false);
 				}
 			});
 		}
 		else
 		{
-			m_filterPanel.gameObject.SetActiveSafely(_1);
+			m_filterPanel.gameObject.SetActiveSafely(p1);
 		}
-		if (!_1 & _1)
+		if (!p1 & p2)
 		{
-			m_filterPanel.gameObject.SetActiveSafely(_1: false);
+			m_filterPanel.gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
-	private static string GetFilterDisplayText(TalismanFilterType _1)
+	private static string GetFilterDisplayText(TalismanFilterType p1)
 	{
-		if (_1 == TalismanFilterType.All)
+		if (p1 == TalismanFilterType.All)
 		{
 			return StringTableId.StringTableId_Character_All.GetString();
 		}
@@ -373,17 +373,17 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateView(int _1, IList<int> _1, IList<int> _1)
+	public void UpdateView(int p1, IList<int> p2, IList<int> p3)
 	{
-		m_entryId = _1;
+		m_entryId = p1;
 		m_unlockedSlotCount = SixXuanXuUtil.GetUnlockedSlotCount(m_entryId);
 		m_equippedTalismanIds.Clear();
-		if (_1 != null)
+		if (p3 != null)
 		{
-			m_equippedTalismanIds.AddRange(_1);
+			m_equippedTalismanIds.AddRange(p3);
 		}
 		UpdateSlotList();
-		UpdateItemList(_1);
+		UpdateItemList(p2);
 	}
 
 	public void ShowPrevPage()
@@ -412,10 +412,10 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 		m_currentPageIndex = 0;
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(StateCtrl1, _1 ? "Show" : "Close", false, true);
-		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(StateCtrl2, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(StateCtrl1, p1 ? "Show" : "Close", p3: false, p4: true);
+		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(StateCtrl2, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo, uIPlayingEffectInfo2);
 	}
 
@@ -442,14 +442,14 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 		}
 	}
 
-	private void AddItemCtrl(GameObject _1)
+	private void AddItemCtrl(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			SixXuanXuTalismanEquipItemUIController sixXuanXuTalismanEquipItemUIController = _1.GetComponent<SixXuanXuTalismanEquipItemUIController>();
+			SixXuanXuTalismanEquipItemUIController sixXuanXuTalismanEquipItemUIController = p1.GetComponent<SixXuanXuTalismanEquipItemUIController>();
 			if (sixXuanXuTalismanEquipItemUIController == null)
 			{
-				sixXuanXuTalismanEquipItemUIController = GameObjectUtility.AddControllerToGameObject<SixXuanXuTalismanEquipItemUIController>(_1);
+				sixXuanXuTalismanEquipItemUIController = GameObjectUtility.AddControllerToGameObject<SixXuanXuTalismanEquipItemUIController>(p1);
 			}
 			if (!(sixXuanXuTalismanEquipItemUIController == null))
 			{
@@ -471,14 +471,14 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 		AddSlotCtrl(m_slotItem5);
 	}
 
-	private void AddSlotCtrl(GameObject _1)
+	private void AddSlotCtrl(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			SixXuanXuTalismanEquipSlotUIController sixXuanXuTalismanEquipSlotUIController = _1.GetComponent<SixXuanXuTalismanEquipSlotUIController>();
+			SixXuanXuTalismanEquipSlotUIController sixXuanXuTalismanEquipSlotUIController = p1.GetComponent<SixXuanXuTalismanEquipSlotUIController>();
 			if (sixXuanXuTalismanEquipSlotUIController == null)
 			{
-				sixXuanXuTalismanEquipSlotUIController = GameObjectUtility.AddControllerToGameObject<SixXuanXuTalismanEquipSlotUIController>(_1);
+				sixXuanXuTalismanEquipSlotUIController = GameObjectUtility.AddControllerToGameObject<SixXuanXuTalismanEquipSlotUIController>(p1);
 			}
 			if (!(sixXuanXuTalismanEquipSlotUIController == null))
 			{
@@ -501,8 +501,8 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 				int num2 = num + i;
 				int num3 = ((num2 >= 0 && num2 < m_talismanIds.Count) ? m_talismanIds.get_Item(num2) : 0);
 				bool flag2 = IsEquippedTalisman(num3);
-				bool flag3 = ((num3 > 0) & flag) && !flag2;
-				sixXuanXuTalismanEquipItemUIController.UpdateView(m_entryId, num3, flag2, flag3);
+				bool p = ((num3 > 0) & flag) && !flag2;
+				sixXuanXuTalismanEquipItemUIController.UpdateView(m_entryId, num3, flag2, p);
 			}
 		}
 		RefreshDraggingDarkMask();
@@ -539,105 +539,105 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 		RefreshDraggingDarkMask();
 	}
 
-	private void BindItemCtrl(SixXuanXuTalismanEquipItemUIController _1)
+	private void BindItemCtrl(SixXuanXuTalismanEquipItemUIController p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			_1.EventOnBeginDrag += OnItemBeginDrag;
-			_1.EventOnDrag += OnItemDrag;
-			_1.EventOnEndDrag += OnItemEndDrag;
+			p1.EventOnBeginDrag += OnItemBeginDrag;
+			p1.EventOnDrag += OnItemDrag;
+			p1.EventOnEndDrag += OnItemEndDrag;
 		}
 	}
 
-	private void UnbindItemCtrl(SixXuanXuTalismanEquipItemUIController _1)
+	private void UnbindItemCtrl(SixXuanXuTalismanEquipItemUIController p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			_1.EventOnBeginDrag -= OnItemBeginDrag;
-			_1.EventOnDrag -= OnItemDrag;
-			_1.EventOnEndDrag -= OnItemEndDrag;
+			p1.EventOnBeginDrag -= OnItemBeginDrag;
+			p1.EventOnDrag -= OnItemDrag;
+			p1.EventOnEndDrag -= OnItemEndDrag;
 		}
 	}
 
-	private void BindSlotCtrl(SixXuanXuTalismanEquipSlotUIController _1)
+	private void BindSlotCtrl(SixXuanXuTalismanEquipSlotUIController p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			_1.EventOnBeginDrag += OnSlotBeginDrag;
-			_1.EventOnDrag += OnSlotDrag;
-			_1.EventOnEndDrag += OnSlotEndDrag;
+			p1.EventOnBeginDrag += OnSlotBeginDrag;
+			p1.EventOnDrag += OnSlotDrag;
+			p1.EventOnEndDrag += OnSlotEndDrag;
 		}
 	}
 
-	private void UnbindSlotCtrl(SixXuanXuTalismanEquipSlotUIController _1)
+	private void UnbindSlotCtrl(SixXuanXuTalismanEquipSlotUIController p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			_1.EventOnBeginDrag -= OnSlotBeginDrag;
-			_1.EventOnDrag -= OnSlotDrag;
-			_1.EventOnEndDrag -= OnSlotEndDrag;
+			p1.EventOnBeginDrag -= OnSlotBeginDrag;
+			p1.EventOnDrag -= OnSlotDrag;
+			p1.EventOnEndDrag -= OnSlotEndDrag;
 		}
 	}
 
-	private void OnItemBeginDrag(SixXuanXuTalismanEquipItemUIController _1, PointerEventData _1)
+	private void OnItemBeginDrag(SixXuanXuTalismanEquipItemUIController p1, PointerEventData p2)
 	{
-		if (!(_1 == null) && _1.TalismanId > 0 && _1.IsUnlocked)
+		if (!(p1 == null) && p1.TalismanId > 0 && p1.IsUnlocked)
 		{
-			ShowDragItem(_1.TalismanId, _1);
+			ShowDragItem(p1.TalismanId, p2);
 		}
 	}
 
-	private void OnItemDrag(SixXuanXuTalismanEquipItemUIController _1, PointerEventData _1)
+	private void OnItemDrag(SixXuanXuTalismanEquipItemUIController p1, PointerEventData p2)
 	{
-		UpdateDragItemPosition(_1);
+		UpdateDragItemPosition(p2);
 	}
 
-	private void OnItemEndDrag(SixXuanXuTalismanEquipItemUIController _1, PointerEventData _1)
+	private void OnItemEndDrag(SixXuanXuTalismanEquipItemUIController p1, PointerEventData p2)
 	{
 		HideDragItem();
-		if (!(_1 == null) && _1.TalismanId > 0 && _1.IsUnlocked && TryFindTargetSlot(_1, out var _2, out var _3) && _2.ViewData != null && _2.ViewData.IsUnlocked)
+		if (!(p1 == null) && p1.TalismanId > 0 && p1.IsUnlocked && TryFindTargetSlot(p2, out var p3, out var p4) && p3.ViewData != null && p3.ViewData.IsUnlocked)
 		{
-			HandleTalismanDrop(_1.TalismanId, -1, _3);
+			HandleTalismanDrop(p1.TalismanId, -1, p4);
 		}
 	}
 
-	private void OnSlotBeginDrag(SixXuanXuTalismanEquipSlotUIController _1, PointerEventData _1)
+	private void OnSlotBeginDrag(SixXuanXuTalismanEquipSlotUIController p1, PointerEventData p2)
 	{
-		if (!(_1 == null) && _1.ViewData != null && _1.ViewData.TalismanId > 0)
+		if (!(p1 == null) && p1.ViewData != null && p1.ViewData.TalismanId > 0)
 		{
-			ShowDragItem(_1.ViewData.TalismanId, _1);
+			ShowDragItem(p1.ViewData.TalismanId, p2);
 		}
 	}
 
-	private void OnSlotDrag(SixXuanXuTalismanEquipSlotUIController _1, PointerEventData _1)
+	private void OnSlotDrag(SixXuanXuTalismanEquipSlotUIController p1, PointerEventData p2)
 	{
-		UpdateDragItemPosition(_1);
+		UpdateDragItemPosition(p2);
 	}
 
-	private void OnSlotEndDrag(SixXuanXuTalismanEquipSlotUIController _1, PointerEventData _1)
+	private void OnSlotEndDrag(SixXuanXuTalismanEquipSlotUIController p1, PointerEventData p2)
 	{
 		HideDragItem();
-		if (_1 == null || _1.ViewData == null || _1.ViewData.TalismanId <= 0)
+		if (p1 == null || p1.ViewData == null || p1.ViewData.TalismanId <= 0)
 		{
 			return;
 		}
-		int slotCtrlIndex = GetSlotCtrlIndex(_1);
+		int slotCtrlIndex = GetSlotCtrlIndex(p1);
 		if (slotCtrlIndex >= 0)
 		{
-			if (!TryFindTargetSlot(_1, out var _2, out var _3))
+			if (!TryFindTargetSlot(p2, out var p3, out var p4))
 			{
-				HandleTalismanDrop(_1.ViewData.TalismanId, slotCtrlIndex, -1);
+				HandleTalismanDrop(p1.ViewData.TalismanId, slotCtrlIndex, -1);
 			}
-			else if (_2.ViewData != null && _2.ViewData.IsUnlocked)
+			else if (p3.ViewData != null && p3.ViewData.IsUnlocked)
 			{
-				HandleTalismanDrop(_1.ViewData.TalismanId, slotCtrlIndex, _3);
+				HandleTalismanDrop(p1.ViewData.TalismanId, slotCtrlIndex, p4);
 			}
 		}
 	}
 
-	private void ShowDragItem(int _1, PointerEventData _1)
+	private void ShowDragItem(int p1, PointerEventData p2)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
 			if (m_dragItemCtrl == null)
 			{
@@ -645,23 +645,23 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 			}
 			if (!(m_dragItemCtrl == null) && !(m_dragItemGo == null))
 			{
-				m_dragItemCtrl.UpdateView(_1);
-				m_dragItemCtrl.SetDarkMaskVisible(_1: false);
+				m_dragItemCtrl.UpdateView(p1);
+				m_dragItemCtrl.SetDarkMaskVisible(p1: false);
 				m_dragItemGo.transform.SetAsLastSibling();
-				m_dragItemGo.SetActiveSafely(_1: true);
-				m_draggingTalismanId = _1;
+				m_dragItemGo.SetActiveSafely(p2: true);
+				m_draggingTalismanId = p1;
 				RefreshDraggingDarkMask();
-				UpdateDragItemPosition(_1);
+				UpdateDragItemPosition(p2);
 			}
 		}
 	}
 
-	private void UpdateDragItemPosition(PointerEventData _1)
+	private void UpdateDragItemPosition(PointerEventData p1)
 	{
-		if (!(m_dragItemRect == null) && _1 != null)
+		if (!(m_dragItemRect == null) && p1 != null)
 		{
 			RectTransform rectTransform = transform as RectTransform;
-			if (!(rectTransform == null) && RectTransformUtility.ScreenPointToLocalPointInRectangle(rectTransform, _1.position, GetDragCamera(_1), out var localPoint))
+			if (!(rectTransform == null) && RectTransformUtility.ScreenPointToLocalPointInRectangle(rectTransform, p1.position, GetDragCamera(p1), out var localPoint))
 			{
 				m_dragItemRect.anchoredPosition = localPoint;
 			}
@@ -672,7 +672,7 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 	{
 		if (m_dragItemGo != null)
 		{
-			m_dragItemGo.SetActiveSafely(_1: false);
+			m_dragItemGo.SetActiveSafely(p2: false);
 		}
 		if (m_draggingTalismanId > 0)
 		{
@@ -696,43 +696,43 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 			SixXuanXuTalismanEquipSlotUIController sixXuanXuTalismanEquipSlotUIController = m_slotCtrls.get_Item(j);
 			if (!(sixXuanXuTalismanEquipSlotUIController == null))
 			{
-				int num = ((sixXuanXuTalismanEquipSlotUIController.ViewData != null) ? sixXuanXuTalismanEquipSlotUIController.ViewData.TalismanId : 0);
-				sixXuanXuTalismanEquipSlotUIController.SetDarkMaskVisible(ShouldShowDraggingDarkMask(num));
+				int p = ((sixXuanXuTalismanEquipSlotUIController.ViewData != null) ? sixXuanXuTalismanEquipSlotUIController.ViewData.TalismanId : 0);
+				sixXuanXuTalismanEquipSlotUIController.SetDarkMaskVisible(ShouldShowDraggingDarkMask(p));
 			}
 		}
 	}
 
-	private bool ShouldShowDraggingDarkMask(int _1)
+	private bool ShouldShowDraggingDarkMask(int p1)
 	{
 		if (m_draggingTalismanId > 0)
 		{
-			return _1 == m_draggingTalismanId;
+			return p1 == m_draggingTalismanId;
 		}
 		return false;
 	}
 
 	private SixXuanXuTalismanItemUIController CreateDragItemCtrl()
 	{
-		Transform transform = base.transform;
+		Transform p = transform;
 		GameObject asset = AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/OB71LiuDaoGuiXuPrefab/OB71LiuDaoXuanJiFuItem.prefab");
 		if (asset == null)
 		{
 			Debug.LogWarningFormat("SixXuanXu talisman drag item prefab is null, path:{0}.", "Assets/GameProject/RuntimeAssets/UI/UIPrefab/OB71LiuDaoGuiXuPrefab/OB71LiuDaoXuanJiFuItem.prefab");
 			return null;
 		}
-		m_dragItemGo = GameObjectUtility.CloneGameObject(asset, transform);
+		m_dragItemGo = GameObjectUtility.CloneGameObject(asset, p);
 		m_dragItemGo.name = "SixXuanXuTalismanDragItem";
 		m_dragItemRect = m_dragItemGo.transform as RectTransform;
 		SixXuanXuTalismanItemUIController result = GameObjectUtility.AddControllerToGameObject<SixXuanXuTalismanItemUIController>(m_dragItemGo);
-		m_dragItemGo.SetActiveSafely(_1: false);
+		m_dragItemGo.SetActiveSafely(p2: false);
 		return result;
 	}
 
-	private Camera GetDragCamera(PointerEventData _1)
+	private Camera GetDragCamera(PointerEventData p1)
 	{
-		if (_1 != null && _1.pressEventCamera != null)
+		if (p1 != null && p1.pressEventCamera != null)
 		{
-			return _1.pressEventCamera;
+			return p1.pressEventCamera;
 		}
 		if (m_dragCamera == null)
 		{
@@ -742,38 +742,38 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 		return m_dragCamera;
 	}
 
-	private bool TryFindTargetSlot(PointerEventData _1, out SixXuanXuTalismanEquipSlotUIController _1, out int _1)
+	private bool TryFindTargetSlot(PointerEventData p1, out SixXuanXuTalismanEquipSlotUIController p2, out int p3)
 	{
-		_1 = null;
-		_1 = -1;
-		if (_1 == null)
+		p2 = null;
+		p3 = -1;
+		if (p1 == null)
 		{
 			return false;
 		}
-		Camera pressEventCamera = _1.pressEventCamera;
-		Vector2 position = _1.position;
+		Camera pressEventCamera = p1.pressEventCamera;
+		Vector2 position = p1.position;
 		for (int i = 0; i < m_slotCtrls.Count; i++)
 		{
 			SixXuanXuTalismanEquipSlotUIController sixXuanXuTalismanEquipSlotUIController = m_slotCtrls.get_Item(i);
 			if (sixXuanXuTalismanEquipSlotUIController != null && sixXuanXuTalismanEquipSlotUIController.ContainsScreenPoint(position, pressEventCamera))
 			{
-				_1 = sixXuanXuTalismanEquipSlotUIController;
-				_1 = i;
+				p2 = sixXuanXuTalismanEquipSlotUIController;
+				p3 = i;
 				return true;
 			}
 		}
 		return false;
 	}
 
-	private int GetSlotCtrlIndex(SixXuanXuTalismanEquipSlotUIController _1)
+	private int GetSlotCtrlIndex(SixXuanXuTalismanEquipSlotUIController p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return -1;
 		}
 		for (int i = 0; i < m_slotCtrls.Count; i++)
 		{
-			if (m_slotCtrls.get_Item(i) == _1)
+			if (m_slotCtrls.get_Item(i) == p1)
 			{
 				return i;
 			}
@@ -781,15 +781,15 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 		return -1;
 	}
 
-	private bool IsEquippedTalisman(int _1)
+	private bool IsEquippedTalisman(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return false;
 		}
 		for (int i = 0; i < m_equippedTalismanIds.Count; i++)
 		{
-			if (m_equippedTalismanIds.get_Item(i) == _1)
+			if (m_equippedTalismanIds.get_Item(i) == p1)
 			{
 				return true;
 			}
@@ -809,30 +809,30 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 		return false;
 	}
 
-	private void HandleTalismanDrop(int _1, int _1, int _1)
+	private void HandleTalismanDrop(int p1, int p2, int p3)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return;
 		}
-		bool flag = _1 >= 0;
-		int num = (flag ? _1 : GetEquippedTalismanIndex(_1));
+		bool flag = p2 >= 0;
+		int num = (flag ? p2 : GetEquippedTalismanIndex(p1));
 		bool flag2 = num >= 0;
-		if (_1 < 0)
+		if (p3 < 0)
 		{
-			if (flag && _1 < m_equippedTalismanIds.Count)
+			if (flag && p2 < m_equippedTalismanIds.Count)
 			{
-				m_equippedTalismanIds.RemoveAt(_1);
+				m_equippedTalismanIds.RemoveAt(p2);
 				SubmitChangedEquipList();
 			}
 		}
 		else
 		{
-			if (_1 >= m_unlockedSlotCount || (flag2 && num == _1))
+			if (p3 >= m_unlockedSlotCount || (flag2 && num == p3))
 			{
 				return;
 			}
-			bool flag3 = IsDisableOthersTalisman(_1);
+			bool flag3 = IsDisableOthersTalisman(p1);
 			if ((flag3 && HasOtherEquippedTalisman(num)) || (!flag3 && HasEquippedDisableOthersTalisman()))
 			{
 				TipWindowUITask.ShowTipWindow(16114, TipWindowUITask.TipType.Normal);
@@ -841,10 +841,10 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 			{
 				if (num < m_equippedTalismanIds.Count)
 				{
-					if (_1 < m_equippedTalismanIds.Count)
+					if (p3 < m_equippedTalismanIds.Count)
 					{
-						int value = m_equippedTalismanIds.get_Item(_1);
-						m_equippedTalismanIds.set_Item(_1, m_equippedTalismanIds.get_Item(num));
+						int value = m_equippedTalismanIds.get_Item(p3);
+						m_equippedTalismanIds.set_Item(p3, m_equippedTalismanIds.get_Item(num));
 						m_equippedTalismanIds.set_Item(num, value);
 					}
 					else
@@ -858,28 +858,28 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 			}
 			else
 			{
-				if (_1 < m_equippedTalismanIds.Count)
+				if (p3 < m_equippedTalismanIds.Count)
 				{
-					m_equippedTalismanIds.set_Item(_1, _1);
+					m_equippedTalismanIds.set_Item(p3, p1);
 				}
 				else
 				{
-					m_equippedTalismanIds.Add(_1);
+					m_equippedTalismanIds.Add(p1);
 				}
 				SubmitChangedEquipList();
 			}
 		}
 	}
 
-	private int GetEquippedTalismanIndex(int _1)
+	private int GetEquippedTalismanIndex(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return -1;
 		}
 		for (int i = 0; i < m_equippedTalismanIds.Count; i++)
 		{
-			if (m_equippedTalismanIds.get_Item(i) == _1)
+			if (m_equippedTalismanIds.get_Item(i) == p1)
 			{
 				return i;
 			}
@@ -887,11 +887,11 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 		return -1;
 	}
 
-	private bool HasOtherEquippedTalisman(int _1)
+	private bool HasOtherEquippedTalisman(int p1)
 	{
 		for (int i = 0; i < m_equippedTalismanIds.Count; i++)
 		{
-			if (i != _1 && m_equippedTalismanIds.get_Item(i) > 0)
+			if (i != p1 && m_equippedTalismanIds.get_Item(i) > 0)
 			{
 				return true;
 			}
@@ -899,9 +899,9 @@ public class SixXuanXuTalismanEquipUIController : UIControllerBase
 		return false;
 	}
 
-	private static bool IsDisableOthersTalisman(int _1)
+	private static bool IsDisableOthersTalisman(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataSixXuanXuTalismanInfo(_1)?.DisableOthers ?? false;
+		return ConfigDataLoader.Instance.GetConfigDataSixXuanXuTalismanInfo(p1)?.DisableOthers ?? false;
 	}
 
 	private void SubmitChangedEquipList()

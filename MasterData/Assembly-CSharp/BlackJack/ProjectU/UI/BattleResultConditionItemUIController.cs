@@ -38,27 +38,27 @@ public class BattleResultConditionItemUIController : BattleResultProcessUIContro
 		m_curTime = 0.1f;
 	}
 
-	public void UpdateView(string _1, bool _1)
+	public void UpdateView(string p1, bool p2)
 	{
-		m_isComplete = _1;
-		m_contentText.text = _1;
-		SetState(_1: false, null);
+		m_isComplete = p2;
+		m_contentText.text = p1;
+		SetState(p1: false, null);
 	}
 
-	public void SetState(bool _1, Action<bool> _1)
+	public void SetState(bool p1, Action<bool> p2)
 	{
-		string text = (_1 ? "Normal" : "Grey");
-		m_mainStateCtrl.SetToUIStateExtra(text, _1: false, _1: true, _1);
+		string p3 = (p1 ? "Normal" : "Grey");
+		m_mainStateCtrl.SetToUIStateExtra(p3, p2: false, p3: true, p2);
 	}
 
-	public void SwapIconPos(BattleResultConditionItemUIController _1)
+	public void SwapIconPos(BattleResultConditionItemUIController p1)
 	{
 		Vector3 localPosition = m_iconObj.transform.localPosition;
-		Vector3 localPosition2 = _1.m_iconObj.transform.localPosition;
+		Vector3 localPosition2 = p1.m_iconObj.transform.localPosition;
 		m_iconObj.transform.localPosition = localPosition2;
 		m_iconObj2.transform.localPosition = localPosition2;
-		_1.m_iconObj.transform.localPosition = localPosition;
-		_1.m_iconObj2.transform.localPosition = localPosition;
+		p1.m_iconObj.transform.localPosition = localPosition;
+		p1.m_iconObj2.transform.localPosition = localPosition;
 	}
 
 	private void Update()
@@ -68,7 +68,7 @@ public class BattleResultConditionItemUIController : BattleResultProcessUIContro
 			m_curTime -= Time.deltaTime;
 			if (m_curTime < 0f)
 			{
-				SetState(_1: true, null);
+				SetState(p1: true, null);
 				End();
 			}
 		}

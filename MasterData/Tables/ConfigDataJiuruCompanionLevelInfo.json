@@ -14128,5 +14128,2177 @@
       300200
     ],
     "NameStrKey": "ST:220046"
+  },
+  {
+    "ID": 80010101,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800101,
+    "BattleSceneId": 27510200,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023
+    ],
+    "AffixList": [
+      100297
+    ],
+    "NameStrKey": "ST:219530"
+  },
+  {
+    "ID": 80010102,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800101,
+    "BattleSceneId": 27510500,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033
+    ],
+    "AffixList": [
+      100297
+    ],
+    "NameStrKey": "ST:219531"
+  },
+  {
+    "ID": 80010103,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800101,
+    "BattleSceneId": 27510800,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043
+    ],
+    "AffixList": [
+      100297
+    ],
+    "NameStrKey": "ST:219532"
+  },
+  {
+    "ID": 80010104,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800101,
+    "BattleSceneId": 27511100,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053
+    ],
+    "AffixList": [
+      100297
+    ],
+    "NameStrKey": "ST:219533"
+  },
+  {
+    "ID": 80010105,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800101,
+    "BattleSceneId": 27511400,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063
+    ],
+    "AffixList": [
+      100297
+    ],
+    "NameStrKey": "ST:219534"
+  },
+  {
+    "ID": 80010106,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800101,
+    "BattleSceneId": 27511700,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073
+    ],
+    "AffixList": [
+      100297
+    ],
+    "NameStrKey": "ST:220041"
+  },
+  {
+    "ID": 80010201,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800102,
+    "BattleSceneId": 27510300,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023,
+      960024
+    ],
+    "AffixList": [
+      100297
+    ],
+    "NameStrKey": "ST:219530"
+  },
+  {
+    "ID": 80010202,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800102,
+    "BattleSceneId": 27510600,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033,
+      960034
+    ],
+    "AffixList": [
+      100297
+    ],
+    "NameStrKey": "ST:219531"
+  },
+  {
+    "ID": 80010203,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800102,
+    "BattleSceneId": 27510900,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043,
+      960044
+    ],
+    "AffixList": [
+      100297
+    ],
+    "NameStrKey": "ST:219532"
+  },
+  {
+    "ID": 80010204,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800102,
+    "BattleSceneId": 27511200,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053,
+      960054
+    ],
+    "AffixList": [
+      100297
+    ],
+    "NameStrKey": "ST:219533"
+  },
+  {
+    "ID": 80010205,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800102,
+    "BattleSceneId": 27511500,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063,
+      960064
+    ],
+    "AffixList": [
+      100297
+    ],
+    "NameStrKey": "ST:219534"
+  },
+  {
+    "ID": 80010206,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800102,
+    "BattleSceneId": 27511800,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073,
+      960074
+    ],
+    "AffixList": [
+      100297
+    ],
+    "NameStrKey": "ST:220041"
+  },
+  {
+    "ID": 80010301,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800103,
+    "BattleSceneId": 27510400,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023,
+      960024,
+      960025
+    ],
+    "AffixList": [
+      100297,
+      300100
+    ],
+    "NameStrKey": "ST:219530"
+  },
+  {
+    "ID": 80010302,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800103,
+    "BattleSceneId": 27510700,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033,
+      960034,
+      960035
+    ],
+    "AffixList": [
+      100297,
+      300100
+    ],
+    "NameStrKey": "ST:219531"
+  },
+  {
+    "ID": 80010303,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800103,
+    "BattleSceneId": 27511000,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043,
+      960044,
+      960045
+    ],
+    "AffixList": [
+      100297,
+      300100
+    ],
+    "NameStrKey": "ST:219532"
+  },
+  {
+    "ID": 80010304,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800103,
+    "BattleSceneId": 27511300,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053,
+      960054,
+      960055
+    ],
+    "AffixList": [
+      100297,
+      300100
+    ],
+    "NameStrKey": "ST:219533"
+  },
+  {
+    "ID": 80010305,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800103,
+    "BattleSceneId": 27511600,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063,
+      960064,
+      960065
+    ],
+    "AffixList": [
+      100297,
+      300100
+    ],
+    "NameStrKey": "ST:219534"
+  },
+  {
+    "ID": 80010306,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800103,
+    "BattleSceneId": 27511900,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073,
+      960074,
+      960075
+    ],
+    "AffixList": [
+      100297,
+      300100
+    ],
+    "NameStrKey": "ST:220041"
+  },
+  {
+    "ID": 80020101,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800201,
+    "BattleSceneId": 27510200,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023
+    ],
+    "AffixList": [
+      100297,
+      100298
+    ],
+    "NameStrKey": "ST:219536"
+  },
+  {
+    "ID": 80020102,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800201,
+    "BattleSceneId": 27510500,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033
+    ],
+    "AffixList": [
+      100297,
+      100298
+    ],
+    "NameStrKey": "ST:219537"
+  },
+  {
+    "ID": 80020103,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800201,
+    "BattleSceneId": 27510800,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043
+    ],
+    "AffixList": [
+      100297,
+      100298
+    ],
+    "NameStrKey": "ST:219538"
+  },
+  {
+    "ID": 80020104,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800201,
+    "BattleSceneId": 27511100,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053
+    ],
+    "AffixList": [
+      100297,
+      100298
+    ],
+    "NameStrKey": "ST:219539"
+  },
+  {
+    "ID": 80020105,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800201,
+    "BattleSceneId": 27511400,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063
+    ],
+    "AffixList": [
+      100297,
+      100298
+    ],
+    "NameStrKey": "ST:219540"
+  },
+  {
+    "ID": 80020106,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800201,
+    "BattleSceneId": 27511700,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073
+    ],
+    "AffixList": [
+      100297,
+      100298
+    ],
+    "NameStrKey": "ST:220042"
+  },
+  {
+    "ID": 80020201,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800202,
+    "BattleSceneId": 27510300,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023,
+      960024
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      200010
+    ],
+    "NameStrKey": "ST:219536"
+  },
+  {
+    "ID": 80020202,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800202,
+    "BattleSceneId": 27510600,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033,
+      960034
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      200010
+    ],
+    "NameStrKey": "ST:219537"
+  },
+  {
+    "ID": 80020203,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800202,
+    "BattleSceneId": 27510900,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043,
+      960044
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      200010
+    ],
+    "NameStrKey": "ST:219538"
+  },
+  {
+    "ID": 80020204,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800202,
+    "BattleSceneId": 27511200,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053,
+      960054
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      200010
+    ],
+    "NameStrKey": "ST:219539"
+  },
+  {
+    "ID": 80020205,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800202,
+    "BattleSceneId": 27511500,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063,
+      960064
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      200010
+    ],
+    "NameStrKey": "ST:219540"
+  },
+  {
+    "ID": 80020206,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800202,
+    "BattleSceneId": 27511800,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073,
+      960074
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      200010
+    ],
+    "NameStrKey": "ST:220042"
+  },
+  {
+    "ID": 80020301,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800203,
+    "BattleSceneId": 27510400,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023,
+      960024,
+      960025
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      300120
+    ],
+    "NameStrKey": "ST:219536"
+  },
+  {
+    "ID": 80020302,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800203,
+    "BattleSceneId": 27510700,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033,
+      960034,
+      960035
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      300120
+    ],
+    "NameStrKey": "ST:219537"
+  },
+  {
+    "ID": 80020303,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800203,
+    "BattleSceneId": 27511000,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043,
+      960044,
+      960045
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      300120
+    ],
+    "NameStrKey": "ST:219538"
+  },
+  {
+    "ID": 80020304,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800203,
+    "BattleSceneId": 27511300,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053,
+      960054,
+      960055
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      300120
+    ],
+    "NameStrKey": "ST:219539"
+  },
+  {
+    "ID": 80020305,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800203,
+    "BattleSceneId": 27511600,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063,
+      960064,
+      960065
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      300120
+    ],
+    "NameStrKey": "ST:219540"
+  },
+  {
+    "ID": 80020306,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800203,
+    "BattleSceneId": 27511900,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073,
+      960074,
+      960075
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      300120
+    ],
+    "NameStrKey": "ST:220042"
+  },
+  {
+    "ID": 80030101,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800301,
+    "BattleSceneId": 27510200,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299
+    ],
+    "NameStrKey": "ST:219542"
+  },
+  {
+    "ID": 80030102,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800301,
+    "BattleSceneId": 27510500,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299
+    ],
+    "NameStrKey": "ST:219543"
+  },
+  {
+    "ID": 80030103,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800301,
+    "BattleSceneId": 27510800,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299
+    ],
+    "NameStrKey": "ST:219544"
+  },
+  {
+    "ID": 80030104,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800301,
+    "BattleSceneId": 27511100,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299
+    ],
+    "NameStrKey": "ST:219545"
+  },
+  {
+    "ID": 80030105,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800301,
+    "BattleSceneId": 27511400,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299
+    ],
+    "NameStrKey": "ST:219546"
+  },
+  {
+    "ID": 80030106,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800301,
+    "BattleSceneId": 27511700,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299
+    ],
+    "NameStrKey": "ST:220043"
+  },
+  {
+    "ID": 80030201,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800302,
+    "BattleSceneId": 27510300,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023,
+      960024
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      200020
+    ],
+    "NameStrKey": "ST:219542"
+  },
+  {
+    "ID": 80030202,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800302,
+    "BattleSceneId": 27510600,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033,
+      960034
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      200020
+    ],
+    "NameStrKey": "ST:219543"
+  },
+  {
+    "ID": 80030203,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800302,
+    "BattleSceneId": 27510900,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043,
+      960044
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      200020
+    ],
+    "NameStrKey": "ST:219544"
+  },
+  {
+    "ID": 80030204,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800302,
+    "BattleSceneId": 27511200,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053,
+      960054
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      200020
+    ],
+    "NameStrKey": "ST:219545"
+  },
+  {
+    "ID": 80030205,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800302,
+    "BattleSceneId": 27511500,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063,
+      960064
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      200020
+    ],
+    "NameStrKey": "ST:219546"
+  },
+  {
+    "ID": 80030206,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800302,
+    "BattleSceneId": 27511800,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073,
+      960074
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      200020
+    ],
+    "NameStrKey": "ST:220043"
+  },
+  {
+    "ID": 80030301,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800303,
+    "BattleSceneId": 27510400,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023,
+      960024,
+      960025
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      300140
+    ],
+    "NameStrKey": "ST:219542"
+  },
+  {
+    "ID": 80030302,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800303,
+    "BattleSceneId": 27510700,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033,
+      960034,
+      960035
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      300140
+    ],
+    "NameStrKey": "ST:219543"
+  },
+  {
+    "ID": 80030303,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800303,
+    "BattleSceneId": 27511000,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043,
+      960044,
+      960045
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      300140
+    ],
+    "NameStrKey": "ST:219544"
+  },
+  {
+    "ID": 80030304,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800303,
+    "BattleSceneId": 27511300,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053,
+      960054,
+      960055
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      300140
+    ],
+    "NameStrKey": "ST:219545"
+  },
+  {
+    "ID": 80030305,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800303,
+    "BattleSceneId": 27511600,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063,
+      960064,
+      960065
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      300140
+    ],
+    "NameStrKey": "ST:219546"
+  },
+  {
+    "ID": 80030306,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800303,
+    "BattleSceneId": 27511900,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073,
+      960074,
+      960075
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      300140
+    ],
+    "NameStrKey": "ST:220043"
+  },
+  {
+    "ID": 80040101,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800401,
+    "BattleSceneId": 27510200,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300
+    ],
+    "NameStrKey": "ST:219548"
+  },
+  {
+    "ID": 80040102,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800401,
+    "BattleSceneId": 27510500,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300
+    ],
+    "NameStrKey": "ST:219549"
+  },
+  {
+    "ID": 80040103,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800401,
+    "BattleSceneId": 27510800,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300
+    ],
+    "NameStrKey": "ST:219550"
+  },
+  {
+    "ID": 80040104,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800401,
+    "BattleSceneId": 27511100,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300
+    ],
+    "NameStrKey": "ST:219551"
+  },
+  {
+    "ID": 80040105,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800401,
+    "BattleSceneId": 27511400,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300
+    ],
+    "NameStrKey": "ST:219552"
+  },
+  {
+    "ID": 80040106,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800401,
+    "BattleSceneId": 27511700,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300
+    ],
+    "NameStrKey": "ST:220044"
+  },
+  {
+    "ID": 80040201,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800402,
+    "BattleSceneId": 27510300,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023,
+      960024
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      200030
+    ],
+    "NameStrKey": "ST:219548"
+  },
+  {
+    "ID": 80040202,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800402,
+    "BattleSceneId": 27510600,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033,
+      960034
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      200030
+    ],
+    "NameStrKey": "ST:219549"
+  },
+  {
+    "ID": 80040203,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800402,
+    "BattleSceneId": 27510900,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043,
+      960044
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      200030
+    ],
+    "NameStrKey": "ST:219550"
+  },
+  {
+    "ID": 80040204,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800402,
+    "BattleSceneId": 27511200,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053,
+      960054
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      200030
+    ],
+    "NameStrKey": "ST:219551"
+  },
+  {
+    "ID": 80040205,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800402,
+    "BattleSceneId": 27511500,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063,
+      960064
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      200030
+    ],
+    "NameStrKey": "ST:219552"
+  },
+  {
+    "ID": 80040206,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800402,
+    "BattleSceneId": 27511800,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073,
+      960074
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      200030
+    ],
+    "NameStrKey": "ST:220044"
+  },
+  {
+    "ID": 80040301,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800403,
+    "BattleSceneId": 27510400,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023,
+      960024,
+      960025
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      300160
+    ],
+    "NameStrKey": "ST:219548"
+  },
+  {
+    "ID": 80040302,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800403,
+    "BattleSceneId": 27510700,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033,
+      960034,
+      960035
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      300160
+    ],
+    "NameStrKey": "ST:219549"
+  },
+  {
+    "ID": 80040303,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800403,
+    "BattleSceneId": 27511000,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043,
+      960044,
+      960045
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      300160
+    ],
+    "NameStrKey": "ST:219550"
+  },
+  {
+    "ID": 80040304,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800403,
+    "BattleSceneId": 27511300,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053,
+      960054,
+      960055
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      300160
+    ],
+    "NameStrKey": "ST:219551"
+  },
+  {
+    "ID": 80040305,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800403,
+    "BattleSceneId": 27511600,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063,
+      960064,
+      960065
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      300160
+    ],
+    "NameStrKey": "ST:219552"
+  },
+  {
+    "ID": 80040306,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800403,
+    "BattleSceneId": 27511900,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073,
+      960074,
+      960075
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      300160
+    ],
+    "NameStrKey": "ST:220044"
+  },
+  {
+    "ID": 80050101,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800501,
+    "BattleSceneId": 27510200,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301
+    ],
+    "NameStrKey": "ST:219554"
+  },
+  {
+    "ID": 80050102,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800501,
+    "BattleSceneId": 27510500,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301
+    ],
+    "NameStrKey": "ST:219555"
+  },
+  {
+    "ID": 80050103,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800501,
+    "BattleSceneId": 27510800,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301
+    ],
+    "NameStrKey": "ST:219556"
+  },
+  {
+    "ID": 80050104,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800501,
+    "BattleSceneId": 27511100,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301
+    ],
+    "NameStrKey": "ST:219557"
+  },
+  {
+    "ID": 80050105,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800501,
+    "BattleSceneId": 27511400,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301
+    ],
+    "NameStrKey": "ST:219558"
+  },
+  {
+    "ID": 80050106,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800501,
+    "BattleSceneId": 27511700,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301
+    ],
+    "NameStrKey": "ST:220045"
+  },
+  {
+    "ID": 80050201,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800502,
+    "BattleSceneId": 27510300,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023,
+      960024
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      200040
+    ],
+    "NameStrKey": "ST:219554"
+  },
+  {
+    "ID": 80050202,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800502,
+    "BattleSceneId": 27510600,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033,
+      960034
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      200040
+    ],
+    "NameStrKey": "ST:219555"
+  },
+  {
+    "ID": 80050203,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800502,
+    "BattleSceneId": 27510900,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043,
+      960044
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      200040
+    ],
+    "NameStrKey": "ST:219556"
+  },
+  {
+    "ID": 80050204,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800502,
+    "BattleSceneId": 27511200,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053,
+      960054
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      200040
+    ],
+    "NameStrKey": "ST:219557"
+  },
+  {
+    "ID": 80050205,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800502,
+    "BattleSceneId": 27511500,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063,
+      960064
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      200040
+    ],
+    "NameStrKey": "ST:219558"
+  },
+  {
+    "ID": 80050206,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800502,
+    "BattleSceneId": 27511800,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073,
+      960074
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      200040
+    ],
+    "NameStrKey": "ST:220045"
+  },
+  {
+    "ID": 80050301,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800503,
+    "BattleSceneId": 27510400,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023,
+      960024,
+      960025
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      300180
+    ],
+    "NameStrKey": "ST:219554"
+  },
+  {
+    "ID": 80050302,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800503,
+    "BattleSceneId": 27510700,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033,
+      960034,
+      960035
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      300180
+    ],
+    "NameStrKey": "ST:219555"
+  },
+  {
+    "ID": 80050303,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800503,
+    "BattleSceneId": 27511000,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043,
+      960044,
+      960045
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      300180
+    ],
+    "NameStrKey": "ST:219556"
+  },
+  {
+    "ID": 80050304,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800503,
+    "BattleSceneId": 27511300,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053,
+      960054,
+      960055
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      300180
+    ],
+    "NameStrKey": "ST:219557"
+  },
+  {
+    "ID": 80050305,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800503,
+    "BattleSceneId": 27511600,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063,
+      960064,
+      960065
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      300180
+    ],
+    "NameStrKey": "ST:219558"
+  },
+  {
+    "ID": 80050306,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800503,
+    "BattleSceneId": 27511900,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073,
+      960074,
+      960075
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      300180
+    ],
+    "NameStrKey": "ST:220045"
+  },
+  {
+    "ID": 80060101,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800601,
+    "BattleSceneId": 27510200,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302
+    ],
+    "NameStrKey": "ST:219560"
+  },
+  {
+    "ID": 80060102,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800601,
+    "BattleSceneId": 27510500,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302
+    ],
+    "NameStrKey": "ST:219561"
+  },
+  {
+    "ID": 80060103,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800601,
+    "BattleSceneId": 27510800,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302
+    ],
+    "NameStrKey": "ST:219562"
+  },
+  {
+    "ID": 80060104,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800601,
+    "BattleSceneId": 27511100,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302
+    ],
+    "NameStrKey": "ST:219563"
+  },
+  {
+    "ID": 80060105,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800601,
+    "BattleSceneId": 27511400,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302
+    ],
+    "NameStrKey": "ST:219564"
+  },
+  {
+    "ID": 80060106,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800601,
+    "BattleSceneId": 27511700,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302
+    ],
+    "NameStrKey": "ST:220046"
+  },
+  {
+    "ID": 80060201,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800602,
+    "BattleSceneId": 27510300,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023,
+      960024
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302,
+      200050
+    ],
+    "NameStrKey": "ST:219560"
+  },
+  {
+    "ID": 80060202,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800602,
+    "BattleSceneId": 27510600,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033,
+      960034
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302,
+      200050
+    ],
+    "NameStrKey": "ST:219561"
+  },
+  {
+    "ID": 80060203,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800602,
+    "BattleSceneId": 27510900,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043,
+      960044
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302,
+      200050
+    ],
+    "NameStrKey": "ST:219562"
+  },
+  {
+    "ID": 80060204,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800602,
+    "BattleSceneId": 27511200,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053,
+      960054
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302,
+      200050
+    ],
+    "NameStrKey": "ST:219563"
+  },
+  {
+    "ID": 80060205,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800602,
+    "BattleSceneId": 27511500,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063,
+      960064
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302,
+      200050
+    ],
+    "NameStrKey": "ST:219564"
+  },
+  {
+    "ID": 80060206,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800602,
+    "BattleSceneId": 27511800,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073,
+      960074
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302,
+      200050
+    ],
+    "NameStrKey": "ST:220046"
+  },
+  {
+    "ID": 80060301,
+    "EnterType": "JiuruCompanionEnterType_Fire",
+    "DifficultyId": 800603,
+    "BattleSceneId": 27510400,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960021,
+      960022,
+      960023,
+      960024,
+      960025
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302,
+      300200
+    ],
+    "NameStrKey": "ST:219560"
+  },
+  {
+    "ID": 80060302,
+    "EnterType": "JiuruCompanionEnterType_Ice",
+    "DifficultyId": 800603,
+    "BattleSceneId": 27510700,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960031,
+      960032,
+      960033,
+      960034,
+      960035
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302,
+      300200
+    ],
+    "NameStrKey": "ST:219561"
+  },
+  {
+    "ID": 80060303,
+    "EnterType": "JiuruCompanionEnterType_Electricity",
+    "DifficultyId": 800603,
+    "BattleSceneId": 27511000,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960041,
+      960042,
+      960043,
+      960044,
+      960045
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302,
+      300200
+    ],
+    "NameStrKey": "ST:219562"
+  },
+  {
+    "ID": 80060304,
+    "EnterType": "JiuruCompanionEnterType_Light",
+    "DifficultyId": 800603,
+    "BattleSceneId": 27511300,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960051,
+      960052,
+      960053,
+      960054,
+      960055
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302,
+      300200
+    ],
+    "NameStrKey": "ST:219563"
+  },
+  {
+    "ID": 80060305,
+    "EnterType": "JiuruCompanionEnterType_Shadow",
+    "DifficultyId": 800603,
+    "BattleSceneId": 27511600,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960061,
+      960062,
+      960063,
+      960064,
+      960065
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302,
+      300200
+    ],
+    "NameStrKey": "ST:219564"
+  },
+  {
+    "ID": 80060306,
+    "EnterType": "JiuruCompanionEnterType_Dusk",
+    "DifficultyId": 800603,
+    "BattleSceneId": 27511900,
+    "CondBufFilter": "CondBufFilterType_FormationFetter",
+    "CondBufList": [
+      960071,
+      960072,
+      960073,
+      960074,
+      960075
+    ],
+    "AffixList": [
+      100297,
+      100298,
+      100299,
+      100300,
+      100301,
+      100302,
+      300200
+    ],
+    "NameStrKey": "ST:220046"
   }
 ]

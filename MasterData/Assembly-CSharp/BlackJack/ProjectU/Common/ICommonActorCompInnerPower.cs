@@ -6,19 +6,19 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorCompInnerPower : ICommonActorInnerPower, ICommonActorComp
 {
-	void _0024roC(InnerPowerBranch _1, int _1);
+	void _0024PpC(InnerPowerBranch p1, int p2);
 
-	IEnumerable<int> _0024RoC(bool _1, bool _1 = false);
+	IEnumerable<int> _0024qpC(bool p1, bool p2 = false);
 
-	void _0024soC(Dictionary<PropertiesId, int> _1);
+	void _0024QpC(Dictionary<PropertiesId, int> p1);
 
-	void _0024SoC(Action _1);
+	void _0024rpC(Action p1);
 
-	void _0024toC(Action _1);
+	void _0024RpC(Action p1);
 
-	IEnumerable<int> _0024ToC(bool _1);
+	IEnumerable<int> GetInnerForceArcaneSkills(bool p1);
 
-	Dictionary<InnerPowerBranch, int> _0024uoC();
+	Dictionary<InnerPowerBranch, int> GetBranch2Level();
 
-	int _0024UoC();
+	int _0024tpC();
 }

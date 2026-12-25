@@ -10,9 +10,9 @@ public class MountainGetNodesNetTask : ProjectUNetWorkTansactionTask
 
 	public int id => m_id;
 
-	public MountainGetNodesNetTask(int _1)
+	public MountainGetNodesNetTask(int p1)
 	{
-		m_id = _1;
+		m_id = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -43,10 +43,10 @@ public class MountainGetNodesNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnMountainGetNodes(int _1, int _1)
+	private void OnMountainGetNodes(int p1, int p2)
 	{
-		m_result = _1;
-		m_id = _1;
+		m_result = p1;
+		m_id = p2;
 		OnTransactionComplete();
 	}
 }

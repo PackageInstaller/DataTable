@@ -32,16 +32,16 @@ public class GDTribulationMapStartPathPointUIController : GDTribulationMapPathPo
 
 	public event Action EventOnStartButtonClick;
 
-	public override void Init(int _1, JianghuStoryMapPathPointParam _1, GameObject _1, Vector3 _1)
+	public override void Init(int p1, JianghuStoryMapPathPointParam p2, GameObject p3, Vector3 p4)
 	{
-		base.Init(_1, _1, _1, _1);
-		m_heroIcon = _1.transform.Find("HeroItem/IconImage").GetComponent<Image>();
-		m_heroRarityIcon = _1.transform.Find("HeroItem/QualityImage").GetComponent<Image>();
-		m_spPointCountText = _1.transform.Find("SPpoints/Text").GetComponent<Text>();
-		m_popButton1 = _1.transform.Find("SPpoints").GetComponent<ButtonEx>();
-		m_popButton2 = _1.transform.Find("HeroItem").GetComponent<ButtonEx>();
-		m_spImage = _1.transform.Find("SPpoints/IconImage").GetComponent<Image>();
-		m_heroItemCtrl = _1.transform.Find("HeroItem").GetComponent<CommonUIStateController>();
+		base.Init(p1, p2, p3, p4);
+		m_heroIcon = p3.transform.Find("HeroItem/IconImage").GetComponent<Image>();
+		m_heroRarityIcon = p3.transform.Find("HeroItem/QualityImage").GetComponent<Image>();
+		m_spPointCountText = p3.transform.Find("SPpoints/Text").GetComponent<Text>();
+		m_popButton1 = p3.transform.Find("SPpoints").GetComponent<ButtonEx>();
+		m_popButton2 = p3.transform.Find("HeroItem").GetComponent<ButtonEx>();
+		m_spImage = p3.transform.Find("SPpoints/IconImage").GetComponent<Image>();
+		m_heroItemCtrl = p3.transform.Find("HeroItem").GetComponent<CommonUIStateController>();
 		if (m_popButton1 != null)
 		{
 			m_popButton1.onClick.RemoveListener(OnButtonClick);
@@ -64,7 +64,7 @@ public class GDTribulationMapStartPathPointUIController : GDTribulationMapPathPo
 		m_clockTime = 0.001f;
 		if (m_newHeroList.Count > 1)
 		{
-			m_heroItemCtrl.SetToUIStateExtra("Hide", _1: false, _1: true, delegate
+			m_heroItemCtrl.SetToUIStateExtra("Hide", p2: false, p3: true, (bool p1) =>
 			{
 				m_showHeroIndex++;
 				UpdateHeroIcon();
@@ -74,7 +74,7 @@ public class GDTribulationMapStartPathPointUIController : GDTribulationMapPathPo
 
 	protected override void UpdatePathPointState()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		m_pathStateCtrl.SetToUIStateExtra("None");
 		int spCount = GDTribulationSpUtil.GetSpCount(m_entryId);
 		m_showHeroIndex = 0;
@@ -105,11 +105,11 @@ public class GDTribulationMapStartPathPointUIController : GDTribulationMapPathPo
 		if (m_newHeroList.Count != 0)
 		{
 			m_showHeroIndex %= m_newHeroList.Count;
-			int num = m_newHeroList.get_Item(m_showHeroIndex);
-			m_heroIcon.sprite = UIUtility.GetHeadIconWithSkin(num);
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(num);
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
-			UIUtility.SetCircleRarityImgByCharId(num, staticActor?._0024EFC() ?? configDataCharacterInfo.Rarity, m_heroRarityIcon);
+			int p = m_newHeroList.get_Item(m_showHeroIndex);
+			m_heroIcon.sprite = UIUtility.GetHeadIconWithSkin(p);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p);
+			UIUtility.SetCircleRarityImgByCharId(p, staticActor?._0024aGC() ?? configDataCharacterInfo.Rarity, m_heroRarityIcon);
 			m_heroItemCtrl.SetToUIStateExtra("Show");
 		}
 	}

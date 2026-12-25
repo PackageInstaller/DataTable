@@ -88,14 +88,14 @@ public sealed class ProFundInfo : IMessage<ProFundInfo>, IMessage, IEquatable<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public ProFundInfo(ProFundInfo _1)
+	public ProFundInfo(ProFundInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		IsActive_ = _1.IsActive_;
-		SignDayCount_ = _1.SignDayCount_;
-		AlreadyGotRewardIds_ = _1.AlreadyGotRewardIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		IsActive_ = p1.IsActive_;
+		SignDayCount_ = p1.SignDayCount_;
+		AlreadyGotRewardIds_ = p1.AlreadyGotRewardIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProFundInfo : IMessage<ProFundInfo>, IMessage, IEquatable<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProFundInfo);
+		return Equals(p1 as ProFundInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProFundInfo _1)
+	public bool Equals(ProFundInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (IsActive != _1.IsActive)
+		if (IsActive != p1.IsActive)
 		{
 			return false;
 		}
-		if (SignDayCount != _1.SignDayCount)
+		if (SignDayCount != p1.SignDayCount)
 		{
 			return false;
 		}
-		if (!AlreadyGotRewardIds_.Equals(_1.AlreadyGotRewardIds_))
+		if (!AlreadyGotRewardIds_.Equals(p1.AlreadyGotRewardIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProFundInfo : IMessage<ProFundInfo>, IMessage, IEquatable<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Id);
 		}
 		if (IsActive)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsActive);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsActive);
 		}
 		if (SignDayCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SignDayCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SignDayCount);
 		}
-		AlreadyGotRewardIds_.WriteTo(_1, _repeated_AlreadyGotRewardIds_codec);
+		AlreadyGotRewardIds_.WriteTo(p1, _repeated_AlreadyGotRewardIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,50 +220,50 @@ public sealed class ProFundInfo : IMessage<ProFundInfo>, IMessage, IEquatable<Pr
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProFundInfo _1)
+	public void MergeFrom(ProFundInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.IsActive)
+			if (p1.IsActive)
 			{
-				IsActive = _1.IsActive;
+				IsActive = p1.IsActive;
 			}
-			if (_1.SignDayCount != 0)
+			if (p1.SignDayCount != 0)
 			{
-				SignDayCount = _1.SignDayCount;
+				SignDayCount = p1.SignDayCount;
 			}
-			AlreadyGotRewardIds_.Add(_1.AlreadyGotRewardIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			AlreadyGotRewardIds_.Add(p1.AlreadyGotRewardIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 24u:
-				IsActive = _1.ReadBool();
+				IsActive = p1.ReadBool();
 				break;
 			case 32u:
-				SignDayCount = _1.ReadInt32();
+				SignDayCount = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
-				AlreadyGotRewardIds_.AddEntriesFrom(_1, _repeated_AlreadyGotRewardIds_codec);
+				AlreadyGotRewardIds_.AddEntriesFrom(p1, _repeated_AlreadyGotRewardIds_codec);
 				break;
 			}
 		}

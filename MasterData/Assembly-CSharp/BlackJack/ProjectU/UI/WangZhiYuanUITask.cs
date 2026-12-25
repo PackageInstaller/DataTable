@@ -15,7 +15,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITask).Name)
+public sealed class WangZhiYuanUITask(string p1) : UITask(typeof(WangZhiYuanUITask).Name)
 {
 	private int m_abyssReappearActivityId;
 
@@ -97,17 +97,17 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
 	[ConsoleMethod("wangzhi", "打开妄执之渊UI", new string[] { })]
-	public static WangZhiYuanUITask StartUITask(int _1, UIIntent _1 = null, Action _1 = null)
+	public static WangZhiYuanUITask StartUITask(int p1, UIIntent p2 = null, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(WangZhiYuanUITask).Name);
-		uIIntentReturnable.SetParam("abyssReappearActivityId", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as WangZhiYuanUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(WangZhiYuanUITask).Name);
+		uIIntentReturnable.SetParam("abyssReappearActivityId", p1);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) as WangZhiYuanUITask;
 	}
 
-	public static void UpdateRedPoint(int _1)
+	public static void UpdateRedPoint(int p1)
 	{
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_WangZhi, 0);
-		AbyssReappearLevelInfo abyssReappearLevelInfo = GameStaticVar.gamePlayer._0024KSd(_1);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_WangZhi, 0);
+		AbyssReappearLevelInfo abyssReappearLevelInfo = GameStaticVar.gamePlayer._0024MTd(p1);
 		if (abyssReappearLevelInfo != null)
 		{
 			ConfigDataAbyssReappearLevelInfo configDataAbyssReappearLevelInfo = ConfigDataLoader.Instance.GetConfigDataAbyssReappearLevelInfo(abyssReappearLevelInfo.LevelId);
@@ -116,25 +116,25 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 				int index = i;
 				AbyssReappearDamageReward abyssReappearDamageReward = configDataAbyssReappearLevelInfo.DamageRewards.get_Item(index);
 				int evaluateValue = abyssReappearDamageReward.EvaluateValue;
-				int num = ((i > abyssReappearLevelInfo.ClaimedTopRewardIndex && evaluateValue <= abyssReappearLevelInfo.RewardRelatedValue) ? 1 : 0);
-				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_WangZhi_Reward, num, abyssReappearLevelInfo.LevelId, abyssReappearDamageReward.EvaluateValue);
+				int p2 = ((i > abyssReappearLevelInfo.ClaimedTopRewardIndex && evaluateValue <= abyssReappearLevelInfo.RewardRelatedValue) ? 1 : 0);
+				Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_WangZhi_Reward, p2, abyssReappearLevelInfo.LevelId, abyssReappearDamageReward.EvaluateValue);
 			}
 		}
 	}
 
-	private void ExtractParam(UIIntent _1)
+	private void ExtractParam(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_abyssReappearActivityId = uIIntentCustom.GetStructParam<int>("abyssReappearActivityId");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
+		ExtractParam(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -147,12 +147,12 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ShowOrHideLayer(_1: true, m_layerArray[3]);
-		ExtractParam(_1);
+		ShowOrHideLayer(p1: true, m_layerArray[3]);
+		ExtractParam(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -162,8 +162,8 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 
 	protected override void UpdateDataCache()
 	{
-		m_currLevelInfo = GameStaticVar.gamePlayer._0024KSd(m_abyssReappearActivityId);
-		m_abyssReappearContentConf = ConfigDataLoader.Instance.GetAllConfigDataAbyssReappearContent().LastOrDefault((KeyValuePair<int, ConfigDataAbyssReappearContent> keyValuePair) => keyValuePair.Value.ActivityId == m_abyssReappearActivityId).Value;
+		m_currLevelInfo = GameStaticVar.gamePlayer._0024MTd(m_abyssReappearActivityId);
+		m_abyssReappearContentConf = ConfigDataLoader.Instance.GetAllConfigDataAbyssReappearContent().LastOrDefault((KeyValuePair<int, ConfigDataAbyssReappearContent> p1) => p1.Value.ActivityId == m_abyssReappearActivityId).Value;
 		if (m_currLevelInfo == null)
 		{
 			return;
@@ -171,7 +171,7 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 		ConfigDataAbyssReappearLevelInfo configDataAbyssReappearLevelInfo = ConfigDataLoader.Instance.GetConfigDataAbyssReappearLevelInfo(m_currLevelInfo.LevelId);
 		if (configDataAbyssReappearLevelInfo != null && m_layerDescArray.Length != 0)
 		{
-			LayerDesc layerDesc = m_layerDescArray.FirstOrDefault((LayerDesc layerDesc2) => layerDesc2.m_layerName.Equals("WangZhiYuan3DBossLayer"));
+			LayerDesc layerDesc = m_layerDescArray.FirstOrDefault((LayerDesc p1) => p1.m_layerName.Equals("WangZhiYuan3DBossLayer"));
 			if (layerDesc != null)
 			{
 				layerDesc.m_layerResPath = configDataAbyssReappearLevelInfo.Boss3DPath;
@@ -263,62 +263,62 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 		QuickEnterUITask.SetBelongUITask(this);
 	}
 
-	private void OnStartBattle(int _1)
+	private void OnStartBattle(int p1)
 	{
-		new WangZhiYuanBattleStartNetTask(_1).Send((WangZhiYuanBattleStartNetTask wangZhiYuanBattleStartNetTask) =>
+		new WangZhiYuanBattleStartNetTask(p1).Send((WangZhiYuanBattleStartNetTask wangZhiYuanBattleStartNetTask) =>
 		{
 			if (wangZhiYuanBattleStartNetTask.Result == 0)
 			{
-				ConfigDataAbyssReappearLevelInfo configDataAbyssReappearLevelInfo = ConfigDataLoader.Instance.GetConfigDataAbyssReappearLevelInfo(_1);
+				ConfigDataAbyssReappearLevelInfo configDataAbyssReappearLevelInfo = ConfigDataLoader.Instance.GetConfigDataAbyssReappearLevelInfo(p1);
 				if (configDataAbyssReappearLevelInfo != null)
 				{
 					Singleton<BattleManager>.Instance.StartBattle(configDataAbyssReappearLevelInfo.BattleSceneId);
 				}
 				else
 				{
-					Debug.LogError("levelConf is null: " + _1);
+					Debug.LogError("levelConf is null: " + p1);
 				}
 			}
 		});
 	}
 
-	private void OnUpHeroBtnClick(int _1, GameObject _1)
+	private void OnUpHeroBtnClick(int p1, GameObject p2)
 	{
-		CharacterAssistTipUITask characterAssistTipUITask = CharacterAssistTipUITask.StartTask(_1, _1, null);
+		CharacterAssistTipUITask characterAssistTipUITask = CharacterAssistTipUITask.StartTask(p2, p1, null);
 		characterAssistTipUITask.EventOnPause -= OnUpHeroTipClose;
 		characterAssistTipUITask.EventOnPause += OnUpHeroTipClose;
 		characterAssistTipUITask.EventOnStop -= OnUpHeroTipClose;
 		characterAssistTipUITask.EventOnStop += OnUpHeroTipClose;
 	}
 
-	private void OnUpHeroTipClose(Task _1)
+	private void OnUpHeroTipClose(Task p1)
 	{
-		_1.EventOnPause -= OnUpHeroTipClose;
-		_1.EventOnStop -= OnUpHeroTipClose;
+		p1.EventOnPause -= OnUpHeroTipClose;
+		p1.EventOnStop -= OnUpHeroTipClose;
 		m_mainCtrl.SetAllUpHeroUnSelect();
 	}
 
-	private void OnRewardBtnClick(int _1, int _1, GameObject _1)
+	private void OnRewardBtnClick(int p1, int p2, GameObject p3)
 	{
-		if (GameStaticVar.gamePlayer._0024fFD(_1, _1, out var _2))
+		if (GameStaticVar.gamePlayer._0024hGD(p1, p2, out var p4))
 		{
-			new WangZhiYuanRewardReqNetTask(_1, _1).Send((WangZhiYuanRewardReqNetTask wangZhiYuanRewardReqNetTask) =>
+			new WangZhiYuanRewardReqNetTask(p1, p2).Send((WangZhiYuanRewardReqNetTask wangZhiYuanRewardReqNetTask) =>
 			{
 				if (wangZhiYuanRewardReqNetTask.Result == 0)
 				{
-					ShowRewardUITask.StartUITask(wangZhiYuanRewardReqNetTask.RewardItems, _1: false, OnRewardShowFinished);
+					ShowRewardUITask.StartUITask(wangZhiYuanRewardReqNetTask.RewardItems, p2: false, OnRewardShowFinished);
 				}
 			});
 		}
-		else if (_2 == 14814 || _2 == 14813)
+		else if (p4 == 14814 || p4 == 14813)
 		{
 			ConfigDataAbyssReappearLevelInfo configDataAbyssReappearLevelInfo = ConfigDataLoader.Instance.GetConfigDataAbyssReappearLevelInfo(m_currLevelInfo.LevelId);
-			if (configDataAbyssReappearLevelInfo != null && _1 < configDataAbyssReappearLevelInfo.DamageRewards.Count)
+			if (configDataAbyssReappearLevelInfo != null && p2 < configDataAbyssReappearLevelInfo.DamageRewards.Count)
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(configDataAbyssReappearLevelInfo.DamageRewards.get_Item(_1).DropId, out var _3);
-				if (_3.Count > 0)
+				CommonLogicUtil.ConvertDropIdToBagItemBase(configDataAbyssReappearLevelInfo.DamageRewards.get_Item(p2).DropId, out var p5);
+				if (p5.Count > 0)
 				{
-					CommonUITask.Instance.ShowItemDescView(_3.get_Item(0).m_type, _3.get_Item(0).m_itemId, _1);
+					CommonUITask.Instance.ShowItemDescView(p5.get_Item(0).m_type, p5.get_Item(0).m_itemId, p3);
 				}
 			}
 		}
@@ -347,13 +347,13 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 		});
 	}
 
-	private void UpdateRankingList(bool _1 = true)
+	private void UpdateRankingList(bool p1 = true)
 	{
-		string key = RankingListHelper._0024Ykb(m_rankingListType, m_currLevelInfo.LevelId);
-		m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(key);
+		string key = RankingListHelper._0024Elb(m_rankingListType, m_currLevelInfo.LevelId);
+		m_rankingListInfo = GameStaticVar.gamePlayer._0024NaD(key);
 		if (m_rankingListInfo != null)
 		{
-			m_rankCtrl.ShowRankingList(m_rankingListInfo, m_currLevelInfo, m_rankingListType, _1);
+			m_rankCtrl.ShowRankingList(m_rankingListInfo, m_currLevelInfo, m_rankingListType, p1);
 			return;
 		}
 		RankingListNetTask rankingListNetTask = new RankingListNetTask(m_rankingListType, m_currLevelInfo.LevelId);
@@ -366,8 +366,8 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 			}
 			else
 			{
-				m_rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(key);
-				m_rankCtrl.ShowRankingList(m_rankingListInfo, m_currLevelInfo, m_rankingListType, _1);
+				m_rankingListInfo = GameStaticVar.gamePlayer._0024NaD(key);
+				m_rankCtrl.ShowRankingList(m_rankingListInfo, m_currLevelInfo, m_rankingListType, p1);
 			}
 		};
 		rankingListNetTask.Start();
@@ -375,9 +375,9 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 
 	private void OnPeiZhuangBtnClick()
 	{
-		EquipSeparatorMainUITask.StartUITask(m_abyssReappearActivityId, m_currIntent, (bool flag) =>
+		EquipSeparatorMainUITask.StartUITask(m_abyssReappearActivityId, m_currIntent, (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				Pause();
 			}
@@ -387,9 +387,9 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 	private void OnRewardShowFinished()
 	{
 		AbyssReappearLevelInfo currLevelInfo = m_currLevelInfo;
-		m_currLevelInfo = GameStaticVar.gamePlayer._0024KSd(m_abyssReappearActivityId);
-		m_abyssReappearContentConf = ConfigDataLoader.Instance.GetAllConfigDataAbyssReappearContent().LastOrDefault((KeyValuePair<int, ConfigDataAbyssReappearContent> keyValuePair) => keyValuePair.Value.ActivityId == m_abyssReappearActivityId).Value;
-		m_mainCtrl.ShowUI(m_abyssReappearContentConf, m_currLevelInfo, _1: false);
+		m_currLevelInfo = GameStaticVar.gamePlayer._0024MTd(m_abyssReappearActivityId);
+		m_abyssReappearContentConf = ConfigDataLoader.Instance.GetAllConfigDataAbyssReappearContent().LastOrDefault((KeyValuePair<int, ConfigDataAbyssReappearContent> p1) => p1.Value.ActivityId == m_abyssReappearActivityId).Value;
+		m_mainCtrl.ShowUI(m_abyssReappearContentConf, m_currLevelInfo, p3: false);
 		UpdateRedPoint(m_abyssReappearActivityId);
 		if (currLevelInfo == null || m_currLevelInfo == null)
 		{
@@ -427,20 +427,20 @@ public sealed class WangZhiYuanUITask(string _1) : UITask(typeof(WangZhiYuanUITa
 		});
 	}
 
-	private void OnPassHeroIconClick(string _1, int _1)
+	private void OnPassHeroIconClick(string p1, int p2)
 	{
-		CharacterSinlgeDetailUITask.ShowCharacterSingleDetailInfo(_1, _1);
+		CharacterSinlgeDetailUITask.ShowCharacterSingleDetailInfo(p1, p2);
 	}
 
-	private void OnQueryCompletedInfo(RankingListPlayerInfo _1, int _1)
+	private void OnQueryCompletedInfo(RankingListPlayerInfo p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			m_rankCtrl.ShowCompletedLevelInfo(m_emptyCompletedInfo);
 			return;
 		}
-		WangZhiYuanChallengeCompletedInfoQueryNetTask queryNetTask = new WangZhiYuanChallengeCompletedInfoQueryNetTask(_1.UserSummary.UserId, _1);
-		queryNetTask.EventOnStop += delegate
+		WangZhiYuanChallengeCompletedInfoQueryNetTask queryNetTask = new WangZhiYuanChallengeCompletedInfoQueryNetTask(p1.UserSummary.UserId, p2);
+		queryNetTask.EventOnStop += (Task task) =>
 		{
 			if (queryNetTask.Result != 0)
 			{

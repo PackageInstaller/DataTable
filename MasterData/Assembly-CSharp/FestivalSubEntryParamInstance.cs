@@ -19,18 +19,18 @@ public class FestivalSubEntryParamInstance : IFestivalSubEntryParam, IEquatable<
 
 	public int Version => m_version;
 
-	public FestivalSubEntryParamInstance(GameFunctionType _1, OperationalActivityType _1, int _1 = 0)
+	public FestivalSubEntryParamInstance(GameFunctionType p1, OperationalActivityType p2, int p3 = 0)
 	{
-		m_gameFuncType = _1;
-		m_operateType = _1;
-		m_version = _1;
+		m_gameFuncType = p1;
+		m_operateType = p2;
+		m_version = p3;
 	}
 
-	public bool Equals(IFestivalSubEntryParam _1)
+	public bool Equals(IFestivalSubEntryParam p1)
 	{
-		if (m_gameFuncType == _1.FuncType && m_operateType == _1.ActivityType)
+		if (m_gameFuncType == p1.FuncType && m_operateType == p1.ActivityType)
 		{
-			return m_version == _1.Version;
+			return m_version == p1.Version;
 		}
 		return false;
 	}

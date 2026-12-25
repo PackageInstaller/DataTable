@@ -36,41 +36,41 @@ public class FreshLevelActivityLevelItemUIController : UIControllerBase
 		m_button.OnClick.AddListener(OnLevelBtnClick);
 	}
 
-	public void UpdateView(int _1, Action<int> _1)
+	public void UpdateView(int p1, Action<int> p2)
 	{
-		m_level = _1;
-		m_eventOnClick = _1;
-		m_txtLevel.text = _1.ToString() ?? "";
-		m_redMark.SetActiveSafely(FreshLevelActivityUITask.IsLevelMissionsHaveRedMark(_1));
-		bool flag = true;
+		m_level = p1;
+		m_eventOnClick = p2;
+		m_txtLevel.text = p1.ToString() ?? "";
+		m_redMark.SetActiveSafely(FreshLevelActivityUITask.IsLevelMissionsHaveRedMark(p1));
+		bool p3 = true;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		foreach (int item in ConfigDataLoader.Instance.GetConfigDataNoviceLevelMissionInfo(_1).AcceptQuest)
+		foreach (int item in ConfigDataLoader.Instance.GetConfigDataNoviceLevelMissionInfo(p1).AcceptQuest)
 		{
-			if (projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || !projectUPlayerContext.GamePlayer._0024rxD(item))
+			if (projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || !projectUPlayerContext.GamePlayer._0024tyD(item))
 			{
-				flag = false;
+				p3 = false;
 				break;
 			}
 		}
-		m_complete.SetActiveSafely(flag);
+		m_complete.SetActiveSafely(p3);
 	}
 
-	public void UpdateSelect(int _1)
+	public void UpdateSelect(int p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			bool flag = projectUPlayerContext.GamePlayer._0024uiD() >= m_level;
+			bool flag = projectUPlayerContext.GamePlayer._0024wjD() >= m_level;
 			CommonUIStateController state = m_state;
-			string text;
-			if (m_level == _1)
+			string p2;
+			if (m_level == p1)
 			{
-				text = "Normal";
+				p2 = "Normal";
 			}
 			else
 			{
-				text = (flag ? "Gray" : "Gray2");
+				p2 = (flag ? "Gray" : "Gray2");
 			}
-			state.SetToUIStateExtra(text);
+			state.SetToUIStateExtra(p2);
 		}
 	}
 

@@ -47,11 +47,11 @@ public class BotGameMainSceneBattleUIController : UIControllerBase
 		}
 	}
 
-	protected void OnTaskClick(int _1)
+	protected void OnTaskClick(int p1)
 	{
 		if (EventOnMissionClick != null)
 		{
-			EventOnMissionClick(_1);
+			EventOnMissionClick(p1);
 		}
 	}
 
@@ -61,9 +61,9 @@ public class BotGameMainSceneBattleUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateMainView(int _1, bool _1, BotGameSeasonStage _1)
+	public void UpdateMainView(int p1, bool p2, BotGameSeasonStage p3)
 	{
-		if ((null != m_virtualCamera) & _1)
+		if ((null != m_virtualCamera) & p2)
 		{
 			CinemachineTrackedDolly track = m_virtualCamera.GetCinemachineComponent<CinemachineTrackedDolly>();
 			float pathPosition = track.m_PathPosition;
@@ -77,27 +77,27 @@ public class BotGameMainSceneBattleUIController : UIControllerBase
 				}, num, 0.5f);
 			}
 		}
-		ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(_1);
+		ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(p1);
 		for (int num2 = 0; num2 < m_taskCtrls.Count; num2++)
 		{
 			BotGameMainSceneTaskItemUIController botGameMainSceneTaskItemUIController = m_taskCtrls.get_Item(num2);
-			RepeatedField<int> repeatedField = ((_1 < BotGameSeasonStage.BattleStage) ? configDataBotGameEntryInfo.MissionIds : configDataBotGameEntryInfo.BattleMissionIds);
+			RepeatedField<int> repeatedField = ((p3 < BotGameSeasonStage.BattleStage) ? configDataBotGameEntryInfo.MissionIds : configDataBotGameEntryInfo.BattleMissionIds);
 			if (num2 >= configDataBotGameEntryInfo.MissionIds.Count)
 			{
-				botGameMainSceneTaskItemUIController.gameObject.SetActiveSafely(_1: false);
+				botGameMainSceneTaskItemUIController.gameObject.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				botGameMainSceneTaskItemUIController.UpdateView(repeatedField.get_Item(num2), _1);
+				botGameMainSceneTaskItemUIController.UpdateView(repeatedField.get_Item(num2), p3);
 			}
 		}
-		m_weaponGo.SetActiveSafely(_1 <= BotGameSeasonStage.BattleStage);
-		m_cakesGo.SetActiveSafely(_1 > BotGameSeasonStage.BattleStage);
+		m_weaponGo.SetActiveSafely(p3 <= BotGameSeasonStage.BattleStage);
+		m_cakesGo.SetActiveSafely(p3 > BotGameSeasonStage.BattleStage);
 	}
 
-	public void UpdatePoolView(bool _1)
+	public void UpdatePoolView(bool p1)
 	{
-		if (!((null != m_virtualCamera) & _1))
+		if (!((null != m_virtualCamera) & p1))
 		{
 			return;
 		}
@@ -114,11 +114,11 @@ public class BotGameMainSceneBattleUIController : UIControllerBase
 		}
 	}
 
-	private void ResetTweener(Tweener _1, bool _1 = false)
+	private void ResetTweener(Tweener p1, bool p2 = false)
 	{
-		if (_1 != null && _1.active && _1.IsPlaying())
+		if (p1 != null && p1.active && p1.IsPlaying())
 		{
-			_1.Kill(_1);
+			p1.Kill(p2);
 		}
 	}
 }

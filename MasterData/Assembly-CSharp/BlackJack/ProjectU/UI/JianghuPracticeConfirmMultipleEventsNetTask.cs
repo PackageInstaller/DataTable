@@ -9,17 +9,17 @@ public class JianghuPracticeConfirmMultipleEventsNetTask : NetWorkTaskBase
 {
 	public List<CliqueChallengeEventInfo> m_eventInfos;
 
-	public JianghuPracticeConfirmMultipleEventsNetTask(List<JianghuEventParamInfo> _1)
+	public JianghuPracticeConfirmMultipleEventsNetTask(List<JianghuEventParamInfo> p1)
 	{
 		m_eventInfos = new List<CliqueChallengeEventInfo>();
-		foreach (JianghuEventParamInfo item in _1)
+		foreach (JianghuEventParamInfo item in p1)
 		{
 			CliqueChallengeEventInfo cliqueChallengeEventInfo = new CliqueChallengeEventInfo();
 			ConfigDataCliqueChallengeEventInfo configDataCliqueChallengeEventInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeEventInfo(item.eventId);
 			cliqueChallengeEventInfo.CliqueType = configDataCliqueChallengeEventInfo.CliqueType;
 			cliqueChallengeEventInfo.CharIds = item.charIds;
 			cliqueChallengeEventInfo.LevelId = item.eventId;
-			cliqueChallengeEventInfo.IsComplete = GameStaticVar.gamePlayer._0024hOD(item.eventId, item.charIds, out var _);
+			cliqueChallengeEventInfo.IsComplete = GameStaticVar.gamePlayer._0024jPD(item.eventId, item.charIds, out var _);
 			m_eventInfos.Add(cliqueChallengeEventInfo);
 		}
 	}
@@ -42,9 +42,9 @@ public class JianghuPracticeConfirmMultipleEventsNetTask : NetWorkTaskBase
 		return m_playerContext.SendCliqueChallengeUpdateEventsReq(m_eventInfos);
 	}
 
-	private void OnUpdateEventsAck(int _1, List<CliqueChallengeEventInfo> _1)
+	private void OnUpdateEventsAck(int p1, List<CliqueChallengeEventInfo> p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

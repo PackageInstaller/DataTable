@@ -26,12 +26,12 @@ public class BFPanelBaseUIController : MonoBehaviour
 		OnInit();
 	}
 
-	public virtual void OpenInfo(ConfigDataBackFlowActivity _1)
+	public virtual void OpenInfo(ConfigDataBackFlowActivity p1)
 	{
-		ActivityInfo = _1;
+		ActivityInfo = p1;
 		m_canvasGroup.alpha = 1f;
 		m_canvasGroup.blocksRaycasts = true;
-		UpdateInfo(_1);
+		UpdateInfo(p1);
 	}
 
 	public virtual void CloseInfo()
@@ -40,9 +40,9 @@ public class BFPanelBaseUIController : MonoBehaviour
 		m_canvasGroup.blocksRaycasts = false;
 	}
 
-	public virtual void UpdateInfo(ConfigDataBackFlowActivity _1)
+	public virtual void UpdateInfo(ConfigDataBackFlowActivity p1)
 	{
-		if (ActivityInfo != _1)
+		if (ActivityInfo != p1)
 		{
 			Debug.LogWarning("Update Wrong Info???");
 		}

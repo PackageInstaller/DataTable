@@ -39,22 +39,22 @@ public class BuildingMaxLevelReminderUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_descPool.Setup(m_descTemplate, m_content);
-		m_levelIconCtrl = HomeUpgradeLevelCtrl.CreateUpgradeLevelCtrl(m_buildingLevelDummy.transform, null, _1: true);
+		m_levelIconCtrl = HomeUpgradeLevelCtrl.CreateUpgradeLevelCtrl(m_buildingLevelDummy.transform, null, p3: true);
 	}
 
-	public UIProcess CreateUIProcess(string _1)
+	public UIProcess CreateUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainState, _1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainState, p1);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataHomeBuildingInfo _1, ConfigDataHomeBuildingLevelInfo _1)
+	public void UpdateView(ConfigDataHomeBuildingInfo p1, ConfigDataHomeBuildingLevelInfo p2)
 	{
-		m_levelIconCtrl.UpdateStatus(_1.BuildingType);
-		m_title.text = ConfigDataUtils._0024MGb(_1.BuildingNameStrKey);
-		m_buildingImage.sprite = AssetUtility.GetSprite(_1.BuildingIconPath);
+		m_levelIconCtrl.UpdateStatus(p1.BuildingType);
+		m_title.text = ConfigDataUtils._0024Shb(p1.BuildingNameStrKey);
+		m_buildingImage.sprite = AssetUtility.GetSprite(p2.BuildingIconPath);
 		m_descPool.Deactive();
-		foreach (int item in _1.BuildingDescGroupPerLevel)
+		foreach (int item in p2.BuildingDescGroupPerLevel)
 		{
 			ConfigDataHomeBuildingDescInfo configDataHomeBuildingDescInfo = ConfigDataLoader.Instance.GetConfigDataHomeBuildingDescInfo(item);
 			m_descPool.Allocate().Refresh(configDataHomeBuildingDescInfo);

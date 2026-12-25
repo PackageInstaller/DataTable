@@ -18,12 +18,12 @@ public class BotGameResidentRwdItemUICtrl : UIControllerBase
 	[AutoBind("./Text2", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_infoText;
 
-	public void UpdateInfo(int _1)
+	public void UpdateInfo(int p1)
 	{
-		ConfigDataBotGameResidentRewardInfo configDataBotGameResidentRewardInfo = ConfigDataLoader.Instance.GetConfigDataBotGameResidentRewardInfo(_1);
+		ConfigDataBotGameResidentRewardInfo configDataBotGameResidentRewardInfo = ConfigDataLoader.Instance.GetConfigDataBotGameResidentRewardInfo(p1);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataBotGameResidentRewardInfo.RewardItemId);
 		m_nameText.SetTextSafely(configDataItemInfo.ItemName);
 		m_infoText.SetTextSafely(configDataBotGameResidentRewardInfo.Desc);
-		CommonItemIconUIController.CreateItemIcon(m_iconDummy, new BagItem(configDataItemInfo.ItemType, configDataItemInfo.ID), false, true);
+		CommonItemIconUIController.CreateItemIcon(m_iconDummy, new BagItem(configDataItemInfo.ItemType, configDataItemInfo.ID), p3: false, p4: true);
 	}
 }

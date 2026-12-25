@@ -28,14 +28,14 @@ public class GuildImpeachNetWork : NetWorkTaskBase
 		bool flag = base.StartNetWorking();
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			flag &= projectUPlayerContext.SendGuildImpeachReq(projectUPlayerContext.GamePlayer._0024ojD());
+			flag &= projectUPlayerContext.SendGuildImpeachReq(projectUPlayerContext.GamePlayer._0024qkD());
 		}
 		return flag;
 	}
 
-	private void OnGuildImpeachAck(int _1)
+	private void OnGuildImpeachAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

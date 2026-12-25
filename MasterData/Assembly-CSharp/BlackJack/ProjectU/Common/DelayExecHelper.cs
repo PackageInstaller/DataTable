@@ -7,7 +7,7 @@ public class DelayExecHelper
 {
 	protected Queue<Action> m_actionQueue = new Queue<Action>();
 
-	public bool _0024URA()
+	public bool _0024NsA()
 	{
 		if (m_actionQueue.Count <= 0)
 		{
@@ -17,12 +17,12 @@ public class DelayExecHelper
 		return true;
 	}
 
-	public void _0024vRA(Action _1)
+	public void _0024osA(Action p1)
 	{
-		m_actionQueue.Enqueue(_1);
+		m_actionQueue.Enqueue(p1);
 	}
 
-	public bool _0024VRA()
+	public bool _0024OsA()
 	{
 		return m_actionQueue.Count > 0;
 	}

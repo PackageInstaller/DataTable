@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufDamage4SelfBeforeCastSkill : ActorBufDamage4Self
 {
-	public ActorBufDamage4SelfBeforeCastSkill(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufDamage4SelfBeforeCastSkill(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 }

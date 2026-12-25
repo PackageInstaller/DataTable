@@ -40,16 +40,16 @@ public class JianghuPracticeEventDetailUIController : UIControllerBase
 		m_leftPanelCtrl.EventOnActorIconClicked += OnActorIconClicked;
 	}
 
-	public UIProcess CreateUIProcess(string _1)
+	public UIProcess CreateUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainState, _1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainState, p1);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataCliqueChallengeEventInfo _1, JianghuPracticeDataModel _1)
+	public void UpdateView(ConfigDataCliqueChallengeEventInfo p1, JianghuPracticeDataModel p2)
 	{
-		m_leftPanelCtrl.UpdateView(_1, _1);
-		m_rightPanelCtrl.UpdateView(_1);
+		m_leftPanelCtrl.UpdateView(p1, p2);
+		m_rightPanelCtrl.UpdateView(p1);
 	}
 
 	public List<int> GetCurSelectedHeroGroup()
@@ -57,9 +57,9 @@ public class JianghuPracticeEventDetailUIController : UIControllerBase
 		return m_leftPanelCtrl.GetCurSelectedHeroIds();
 	}
 
-	private void OnActorIconClicked(List<int> _1)
+	private void OnActorIconClicked(List<int> p1)
 	{
-		m_rightPanelCtrl.SwitchCondStatus(_1);
+		m_rightPanelCtrl.SwitchCondStatus(p1);
 	}
 
 	public void UnRegisterEvent()
@@ -67,8 +67,8 @@ public class JianghuPracticeEventDetailUIController : UIControllerBase
 		m_leftPanelCtrl.UnRegisterEvent();
 	}
 
-	public void SetSkipButton(bool _1)
+	public void SetSkipButton(bool p1)
 	{
-		m_skipButton.SetActiveSafely(_1);
+		m_skipButton.SetActiveSafely(p1);
 	}
 }

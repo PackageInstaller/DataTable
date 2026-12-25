@@ -9,9 +9,9 @@ public class XiYouRogueFinishBattleNetTask : NetWorkTaskBase
 
 	private BattleRecord m_battleRecord;
 
-	public XiYouRogueFinishBattleNetTask(BattleRecord _1)
+	public XiYouRogueFinishBattleNetTask(BattleRecord p1)
 	{
-		m_battleRecord = _1;
+		m_battleRecord = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,10 +31,10 @@ public class XiYouRogueFinishBattleNetTask : NetWorkTaskBase
 		m_playerContext.EventOnXiYouWayPointBattleFinishAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1)
+	private void OnAck(int p1, int p2)
 	{
-		Result = _1;
-		m_beforeBattleHp = _1;
+		Result = p1;
+		m_beforeBattleHp = p2;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

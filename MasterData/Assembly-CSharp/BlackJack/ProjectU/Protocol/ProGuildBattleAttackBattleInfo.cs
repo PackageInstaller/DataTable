@@ -114,16 +114,16 @@ public sealed class ProGuildBattleAttackBattleInfo : IMessage<ProGuildBattleAtta
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleAttackBattleInfo(ProGuildBattleAttackBattleInfo _1)
+	public ProGuildBattleAttackBattleInfo(ProGuildBattleAttackBattleInfo p1)
 		: this()
 	{
-		TargetGuildId_ = _1.TargetGuildId_;
-		BattleExpiredTime_ = _1.BattleExpiredTime_;
-		FormationInfo_ = ((_1.FormationInfo_ != null) ? _1.FormationInfo_.Clone() : null);
-		AttackIndexInfo_ = ((_1.AttackIndexInfo_ != null) ? _1.AttackIndexInfo_.Clone() : null);
-		TalentTriggers_ = _1.TalentTriggers_.Clone();
-		TalentExtraDropIds_ = _1.TalentExtraDropIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TargetGuildId_ = p1.TargetGuildId_;
+		BattleExpiredTime_ = p1.BattleExpiredTime_;
+		FormationInfo_ = ((p1.FormationInfo_ != null) ? p1.FormationInfo_.Clone() : null);
+		AttackIndexInfo_ = ((p1.AttackIndexInfo_ != null) ? p1.AttackIndexInfo_.Clone() : null);
+		TalentTriggers_ = p1.TalentTriggers_.Clone();
+		TalentExtraDropIds_ = p1.TalentExtraDropIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,47 +133,47 @@ public sealed class ProGuildBattleAttackBattleInfo : IMessage<ProGuildBattleAtta
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleAttackBattleInfo);
+		return Equals(p1 as ProGuildBattleAttackBattleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleAttackBattleInfo _1)
+	public bool Equals(ProGuildBattleAttackBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TargetGuildId != _1.TargetGuildId)
+		if (TargetGuildId != p1.TargetGuildId)
 		{
 			return false;
 		}
-		if (BattleExpiredTime != _1.BattleExpiredTime)
+		if (BattleExpiredTime != p1.BattleExpiredTime)
 		{
 			return false;
 		}
-		if (!object.Equals(FormationInfo, _1.FormationInfo))
+		if (!object.Equals(FormationInfo, p1.FormationInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(AttackIndexInfo, _1.AttackIndexInfo))
+		if (!object.Equals(AttackIndexInfo, p1.AttackIndexInfo))
 		{
 			return false;
 		}
-		if (!TalentTriggers_.Equals(_1.TalentTriggers_))
+		if (!TalentTriggers_.Equals(p1.TalentTriggers_))
 		{
 			return false;
 		}
-		if (!TalentExtraDropIds_.Equals(_1.TalentExtraDropIds_))
+		if (!TalentExtraDropIds_.Equals(p1.TalentExtraDropIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,33 +212,33 @@ public sealed class ProGuildBattleAttackBattleInfo : IMessage<ProGuildBattleAtta
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TargetGuildId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(TargetGuildId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(TargetGuildId);
 		}
 		if (BattleExpiredTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(BattleExpiredTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(BattleExpiredTime);
 		}
 		if (FormationInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(FormationInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(FormationInfo);
 		}
 		if (AttackIndexInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(AttackIndexInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(AttackIndexInfo);
 		}
-		TalentTriggers_.WriteTo(_1, _repeated_TalentTriggers_codec);
-		TalentExtraDropIds_.WriteTo(_1, _repeated_TalentExtraDropIds_codec);
+		TalentTriggers_.WriteTo(p1, _repeated_TalentTriggers_codec);
+		TalentExtraDropIds_.WriteTo(p1, _repeated_TalentExtraDropIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,79 +272,79 @@ public sealed class ProGuildBattleAttackBattleInfo : IMessage<ProGuildBattleAtta
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleAttackBattleInfo _1)
+	public void MergeFrom(ProGuildBattleAttackBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.TargetGuildId != 0L)
+		if (p1.TargetGuildId != 0L)
 		{
-			TargetGuildId = _1.TargetGuildId;
+			TargetGuildId = p1.TargetGuildId;
 		}
-		if (_1.BattleExpiredTime != 0L)
+		if (p1.BattleExpiredTime != 0L)
 		{
-			BattleExpiredTime = _1.BattleExpiredTime;
+			BattleExpiredTime = p1.BattleExpiredTime;
 		}
-		if (_1.FormationInfo_ != null)
+		if (p1.FormationInfo_ != null)
 		{
 			if (FormationInfo_ == null)
 			{
 				FormationInfo_ = new ProGuildBattleDefFormationDetailInfo();
 			}
-			FormationInfo.MergeFrom(_1.FormationInfo);
+			FormationInfo.MergeFrom(p1.FormationInfo);
 		}
-		if (_1.AttackIndexInfo_ != null)
+		if (p1.AttackIndexInfo_ != null)
 		{
 			if (AttackIndexInfo_ == null)
 			{
 				AttackIndexInfo_ = new ProGuildBattleAttackIndexInfo();
 			}
-			AttackIndexInfo.MergeFrom(_1.AttackIndexInfo);
+			AttackIndexInfo.MergeFrom(p1.AttackIndexInfo);
 		}
-		TalentTriggers_.Add(_1.TalentTriggers_);
-		TalentExtraDropIds_.Add(_1.TalentExtraDropIds_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		TalentTriggers_.Add(p1.TalentTriggers_);
+		TalentExtraDropIds_.Add(p1.TalentExtraDropIds_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TargetGuildId = _1.ReadUInt64();
+				TargetGuildId = p1.ReadUInt64();
 				break;
 			case 16u:
-				BattleExpiredTime = _1.ReadInt64();
+				BattleExpiredTime = p1.ReadInt64();
 				break;
 			case 26u:
 				if (FormationInfo_ == null)
 				{
 					FormationInfo_ = new ProGuildBattleDefFormationDetailInfo();
 				}
-				_1.ReadMessage(FormationInfo_);
+				p1.ReadMessage(FormationInfo_);
 				break;
 			case 34u:
 				if (AttackIndexInfo_ == null)
 				{
 					AttackIndexInfo_ = new ProGuildBattleAttackIndexInfo();
 				}
-				_1.ReadMessage(AttackIndexInfo_);
+				p1.ReadMessage(AttackIndexInfo_);
 				break;
 			case 40u:
 			case 42u:
-				TalentTriggers_.AddEntriesFrom(_1, _repeated_TalentTriggers_codec);
+				TalentTriggers_.AddEntriesFrom(p1, _repeated_TalentTriggers_codec);
 				break;
 			case 48u:
 			case 50u:
-				TalentExtraDropIds_.AddEntriesFrom(_1, _repeated_TalentExtraDropIds_codec);
+				TalentExtraDropIds_.AddEntriesFrom(p1, _repeated_TalentExtraDropIds_codec);
 				break;
 			}
 		}

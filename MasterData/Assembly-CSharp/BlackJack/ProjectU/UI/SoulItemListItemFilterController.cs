@@ -58,35 +58,35 @@ public class SoulItemListItemFilterController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_confirmBtn.OnClick.AddListener(OnConfirm);
-		m_allToggle.onValueChanged.AddListener(delegate
+		m_allToggle.onValueChanged.AddListener((bool p1) =>
 		{
 			OnToggleQuality(Rarity.Rarity_None);
 		});
-		m_ssrToggle.onValueChanged.AddListener(delegate
+		m_ssrToggle.onValueChanged.AddListener((bool p1) =>
 		{
 			OnToggleQuality(Rarity.Rarity_SSR);
 		});
-		m_srToggle.onValueChanged.AddListener(delegate
+		m_srToggle.onValueChanged.AddListener((bool p1) =>
 		{
 			OnToggleQuality(Rarity.Rarity_SR);
 		});
-		m_rToggle.onValueChanged.AddListener(delegate
+		m_rToggle.onValueChanged.AddListener((bool p1) =>
 		{
 			OnToggleQuality(Rarity.Rarity_R);
 		});
-		m_typeAllToggle.onValueChanged.AddListener(delegate
+		m_typeAllToggle.onValueChanged.AddListener((bool p1) =>
 		{
 			OnToggleType(SoulStoneType.SoulStoneType_None);
 		});
-		m_typeTianToggle.onValueChanged.AddListener(delegate
+		m_typeTianToggle.onValueChanged.AddListener((bool p1) =>
 		{
 			OnToggleType(SoulStoneType.SoulStoneType_Heaven);
 		});
-		m_typeDiToggle.onValueChanged.AddListener(delegate
+		m_typeDiToggle.onValueChanged.AddListener((bool p1) =>
 		{
 			OnToggleType(SoulStoneType.SoulStoneType_Earth);
 		});
-		m_typeHuangToggle.onValueChanged.AddListener(delegate
+		m_typeHuangToggle.onValueChanged.AddListener((bool p1) =>
 		{
 			OnToggleType(SoulStoneType.SoulStoneType_Desolate);
 		});
@@ -128,20 +128,20 @@ public class SoulItemListItemFilterController : UIControllerBase
 		}
 	}
 
-	public void Close(bool _1)
+	public void Close(bool p1)
 	{
-		m_stateCtrl.SetToUIStateExtra("Close", _1);
+		m_stateCtrl.SetToUIStateExtra("Close", p1);
 		mbShow = false;
 	}
 
-	private void OnToggleQuality(Rarity _1)
+	private void OnToggleQuality(Rarity p1)
 	{
-		selFilterRarity = _1;
+		selFilterRarity = p1;
 	}
 
-	private void OnToggleType(SoulStoneType _1)
+	private void OnToggleType(SoulStoneType p1)
 	{
-		selFilterType = _1;
+		selFilterType = p1;
 	}
 
 	public void OnCancel()

@@ -158,18 +158,18 @@ public sealed class ConfigDataItemTimeLimitInfo : IMessage<ConfigDataItemTimeLim
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataItemTimeLimitInfo(ConfigDataItemTimeLimitInfo _1)
+	public ConfigDataItemTimeLimitInfo(ConfigDataItemTimeLimitInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		OvertimeDate_ = _1.OvertimeDate_;
-		RecycleRate_ = _1.RecycleRate_;
-		RecycleExchangeInfo_ = _1.RecycleExchangeInfo_.Clone();
-		ItemRecycleMail_ = _1.ItemRecycleMail_;
-		ExpiredWarning1_ = _1.ExpiredWarning1_;
-		ExpiredWarning2_ = _1.ExpiredWarning2_;
-		ExpiredWarning3_ = _1.ExpiredWarning3_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		OvertimeDate_ = p1.OvertimeDate_;
+		RecycleRate_ = p1.RecycleRate_;
+		RecycleExchangeInfo_ = p1.RecycleExchangeInfo_.Clone();
+		ItemRecycleMail_ = p1.ItemRecycleMail_;
+		ExpiredWarning1_ = p1.ExpiredWarning1_;
+		ExpiredWarning2_ = p1.ExpiredWarning2_;
+		ExpiredWarning3_ = p1.ExpiredWarning3_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -179,55 +179,55 @@ public sealed class ConfigDataItemTimeLimitInfo : IMessage<ConfigDataItemTimeLim
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataItemTimeLimitInfo);
+		return Equals(p1 as ConfigDataItemTimeLimitInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataItemTimeLimitInfo _1)
+	public bool Equals(ConfigDataItemTimeLimitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (OvertimeDate != _1.OvertimeDate)
+		if (OvertimeDate != p1.OvertimeDate)
 		{
 			return false;
 		}
-		if (RecycleRate != _1.RecycleRate)
+		if (RecycleRate != p1.RecycleRate)
 		{
 			return false;
 		}
-		if (!RecycleExchangeInfo_.Equals(_1.RecycleExchangeInfo_))
+		if (!RecycleExchangeInfo_.Equals(p1.RecycleExchangeInfo_))
 		{
 			return false;
 		}
-		if (ItemRecycleMail != _1.ItemRecycleMail)
+		if (ItemRecycleMail != p1.ItemRecycleMail)
 		{
 			return false;
 		}
-		if (ExpiredWarning1 != _1.ExpiredWarning1)
+		if (ExpiredWarning1 != p1.ExpiredWarning1)
 		{
 			return false;
 		}
-		if (ExpiredWarning2 != _1.ExpiredWarning2)
+		if (ExpiredWarning2 != p1.ExpiredWarning2)
 		{
 			return false;
 		}
-		if (ExpiredWarning3 != _1.ExpiredWarning3)
+		if (ExpiredWarning3 != p1.ExpiredWarning3)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -277,47 +277,47 @@ public sealed class ConfigDataItemTimeLimitInfo : IMessage<ConfigDataItemTimeLim
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (OvertimeDate.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(OvertimeDate);
+			p1.WriteRawTag(26);
+			p1.WriteString(OvertimeDate);
 		}
 		if (RecycleRate != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RecycleRate);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RecycleRate);
 		}
-		RecycleExchangeInfo_.WriteTo(_1, _repeated_RecycleExchangeInfo_codec);
+		RecycleExchangeInfo_.WriteTo(p1, _repeated_RecycleExchangeInfo_codec);
 		if (ItemRecycleMail != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ItemRecycleMail);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ItemRecycleMail);
 		}
 		if (ExpiredWarning1 != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(ExpiredWarning1);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(ExpiredWarning1);
 		}
 		if (ExpiredWarning2 != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(ExpiredWarning2);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(ExpiredWarning2);
 		}
 		if (ExpiredWarning3 != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(ExpiredWarning3);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(ExpiredWarning3);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -362,28 +362,28 @@ public sealed class ConfigDataItemTimeLimitInfo : IMessage<ConfigDataItemTimeLim
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataItemTimeLimitInfo _1)
+	public void MergeFrom(ConfigDataItemTimeLimitInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.OvertimeDate.Length != 0)
+		if (p1.OvertimeDate.Length != 0)
 		{
-			OvertimeDate = _1.OvertimeDate;
+			OvertimeDate = p1.OvertimeDate;
 		}
-		if (_1.RecycleRate != 0)
+		if (p1.RecycleRate != 0)
 		{
-			RecycleRate = _1.RecycleRate;
+			RecycleRate = p1.RecycleRate;
 		}
 		if (RecycleExchangeInfo_ == CommonFields.DefaultItemExchangeInfos)
 		{
 			RecycleExchangeInfo_ = CommonFields.TempItemExchangeInfos;
-			RecycleExchangeInfo_.Add(_1.RecycleExchangeInfo_);
+			RecycleExchangeInfo_.Add(p1.RecycleExchangeInfo_);
 			if (RecycleExchangeInfo_.Count != 0)
 			{
 				CommonFields.TempItemExchangeInfos = new RepeatedField<ItemExchangeInfo>();
@@ -395,52 +395,52 @@ public sealed class ConfigDataItemTimeLimitInfo : IMessage<ConfigDataItemTimeLim
 		}
 		else
 		{
-			RecycleExchangeInfo_.Add(_1.RecycleExchangeInfo_);
+			RecycleExchangeInfo_.Add(p1.RecycleExchangeInfo_);
 		}
-		if (_1.ItemRecycleMail != 0)
+		if (p1.ItemRecycleMail != 0)
 		{
-			ItemRecycleMail = _1.ItemRecycleMail;
+			ItemRecycleMail = p1.ItemRecycleMail;
 		}
-		if (_1.ExpiredWarning1 != 0)
+		if (p1.ExpiredWarning1 != 0)
 		{
-			ExpiredWarning1 = _1.ExpiredWarning1;
+			ExpiredWarning1 = p1.ExpiredWarning1;
 		}
-		if (_1.ExpiredWarning2 != 0)
+		if (p1.ExpiredWarning2 != 0)
 		{
-			ExpiredWarning2 = _1.ExpiredWarning2;
+			ExpiredWarning2 = p1.ExpiredWarning2;
 		}
-		if (_1.ExpiredWarning3 != 0)
+		if (p1.ExpiredWarning3 != 0)
 		{
-			ExpiredWarning3 = _1.ExpiredWarning3;
+			ExpiredWarning3 = p1.ExpiredWarning3;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				OvertimeDate = string.Intern(_1.ReadString());
+				OvertimeDate = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				RecycleRate = _1.ReadInt32();
+				RecycleRate = p1.ReadInt32();
 				break;
 			case 42u:
 				if (RecycleExchangeInfo_ == CommonFields.DefaultItemExchangeInfos)
 				{
 					RecycleExchangeInfo_ = CommonFields.TempItemExchangeInfos;
-					RecycleExchangeInfo_.AddEntriesFrom(_1, _repeated_RecycleExchangeInfo_codec);
+					RecycleExchangeInfo_.AddEntriesFrom(p1, _repeated_RecycleExchangeInfo_codec);
 					if (RecycleExchangeInfo_.Count != 0)
 					{
 						CommonFields.TempItemExchangeInfos = new RepeatedField<ItemExchangeInfo>();
@@ -452,20 +452,20 @@ public sealed class ConfigDataItemTimeLimitInfo : IMessage<ConfigDataItemTimeLim
 				}
 				else
 				{
-					RecycleExchangeInfo_.AddEntriesFrom(_1, _repeated_RecycleExchangeInfo_codec);
+					RecycleExchangeInfo_.AddEntriesFrom(p1, _repeated_RecycleExchangeInfo_codec);
 				}
 				break;
 			case 48u:
-				ItemRecycleMail = _1.ReadInt32();
+				ItemRecycleMail = p1.ReadInt32();
 				break;
 			case 56u:
-				ExpiredWarning1 = _1.ReadInt32();
+				ExpiredWarning1 = p1.ReadInt32();
 				break;
 			case 64u:
-				ExpiredWarning2 = _1.ReadInt32();
+				ExpiredWarning2 = p1.ReadInt32();
 				break;
 			case 72u:
-				ExpiredWarning3 = _1.ReadInt32();
+				ExpiredWarning3 = p1.ReadInt32();
 				break;
 			}
 		}

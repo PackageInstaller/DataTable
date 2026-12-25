@@ -7,8 +7,8 @@ public class ActorBufCreateGroundBufBySelf : ActorBufTriggerable
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	public ActorBufCreateGroundBufBySelf(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufCreateGroundBufBySelf(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 		if (_0024gM())
 		{
@@ -20,22 +20,22 @@ public class ActorBufCreateGroundBufBySelf : ActorBufTriggerable
 		}
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected override List<Grid2D> _0024kkC()
+	protected override List<Grid2D> _0024HlC()
 	{
-		return m_bufEffectTargetsCollector._0024ZkC();
+		return m_bufEffectTargetsCollector._0024xlC();
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 		if (_0024al() != null)
 		{
-			this._0024Op(_0024FM(), _0024kkC(), _0024fM(), _0024fM());
+			this._0024Op(_0024FM(), _0024HlC(), _0024fM(), _0024fM());
 		}
 	}
 

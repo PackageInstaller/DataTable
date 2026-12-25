@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface ISelectWishJewelryDataContainer : ISelectWishJewelryDataContainerBase
 {
-	void _0024WED(WishJewelrySelectResultInfo _1);
+	void _0024YFD(WishJewelrySelectResultInfo p1);
 }

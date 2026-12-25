@@ -7,7 +7,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JiuRuProCollectionUITask(string _1) : UITask(typeof(JiuRuProCollectionUITask).Name)
+public class JiuRuProCollectionUITask(string p1) : UITask(typeof(JiuRuProCollectionUITask).Name)
 {
 	private JiuRuProCollectionUICtrl m_mainCtrl;
 
@@ -55,10 +55,10 @@ public class JiuRuProCollectionUITask(string _1) : UITask(typeof(JiuRuProCollect
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static JiuRuProCollectionUITask StartUITask(JiuRuProCollectionPanelType _1 = JiuRuProCollectionPanelType.Affix)
+	public static JiuRuProCollectionUITask StartUITask(JiuRuProCollectionPanelType p1 = JiuRuProCollectionPanelType.Affix)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("JiuRuProCollectionUITask");
-		uIIntentCustom.SetParam("PanelTypeKey", _1);
+		uIIntentCustom.SetParam("PanelTypeKey", p1);
 		if (!(UIManager.Instance.StartUITask(uIIntentCustom) is JiuRuProCollectionUITask result))
 		{
 			Debug.LogError("start JiuRuProCollectionUITask error! ");
@@ -69,24 +69,24 @@ public class JiuRuProCollectionUITask(string _1) : UITask(typeof(JiuRuProCollect
 
 	public static void StopUITask()
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(JiuRuProCollectionUITask).Name, _1: false) is JiuRuProCollectionUITask jiuRuProCollectionUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(JiuRuProCollectionUITask).Name, p2: false) is JiuRuProCollectionUITask jiuRuProCollectionUITask)
 		{
 			jiuRuProCollectionUITask.Stop();
 		}
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_panelType = uIIntentCustom.GetStructParam<JiuRuProCollectionPanelType>("PanelTypeKey");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -101,10 +101,10 @@ public class JiuRuProCollectionUITask(string _1) : UITask(typeof(JiuRuProCollect
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -145,7 +145,7 @@ public class JiuRuProCollectionUITask(string _1) : UITask(typeof(JiuRuProCollect
 		}
 		else if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(p1: true));
 			m_mainCtrl.UpdateView(m_panelType);
 		}
 		else
@@ -180,31 +180,31 @@ public class JiuRuProCollectionUITask(string _1) : UITask(typeof(JiuRuProCollect
 
 	private void OnQuitBtnClick()
 	{
-		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 		});
 	}
 
-	private void OnPanelTypeChange(JiuRuProCollectionPanelType _1)
+	private void OnPanelTypeChange(JiuRuProCollectionPanelType p1)
 	{
-		if (m_panelType != _1)
+		if (m_panelType != p1)
 		{
-			m_panelType = _1;
+			m_panelType = p1;
 			m_mainCtrl.UpdateView(m_panelType);
 		}
 	}
 
-	private void OnBossDetailButtonClick(int _1)
+	private void OnBossDetailButtonClick(int p1)
 	{
-		if (_1 != -1)
+		if (p1 != -1)
 		{
 			SceneLayerBase sceneLayerBase = ((m_layerArray.Length > 1) ? m_layerArray[1] : null);
 			if (sceneLayerBase != null && sceneLayerBase.State != SceneLayerBase.LayerState.InStack)
 			{
 				SceneManager.Instance.PushLayer(sceneLayerBase);
 			}
-			m_skillDescCtrl.SkillDescUpdateAndShow(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1), true, false);
+			m_skillDescCtrl.SkillDescUpdateAndShow(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1), p2: true, p3: false);
 		}
 	}
 

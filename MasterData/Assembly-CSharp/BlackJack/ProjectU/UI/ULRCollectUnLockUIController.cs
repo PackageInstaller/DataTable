@@ -29,16 +29,16 @@ public class ULRCollectUnLockUIController : UIControllerBase
 	[AutoBind("./IconDummy/LinshiImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_linshiImage;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(ULRBoxInfo _1, ConfigDataULRBoxOtherInfo _1)
+	public void UpdatePanel(ULRBoxInfo p1, ConfigDataULRBoxOtherInfo p2)
 	{
-		m_text.text = _1.BoxConf.Name;
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ULRGuideUnlockId);
-		m_goButton.SetActiveSafely(GameStaticVar.gamePlayer._0024wID(num));
+		m_text.text = p1.BoxConf.Name;
+		int p3 = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ULRGuideUnlockId);
+		m_goButton.SetActiveSafely(GameStaticVar.gamePlayer._0024yJD(p3));
 	}
 
 	protected override void OnBindFiledsCompleted()

@@ -28,11 +28,11 @@ public class SixXuanXuBattleFinishNetTask : NetWorkTaskBase<SixXuanXuBattleFinis
 
 	public int RankScore { get; private set; }
 
-	public SixXuanXuBattleFinishNetTask(int _1, int _1, BattleRecord _1)
+	public SixXuanXuBattleFinishNetTask(int p1, int p2, BattleRecord p3)
 	{
-		m_entryId = _1;
-		m_levelId = _1;
-		m_battleRecord = _1;
+		m_entryId = p1;
+		m_levelId = p2;
+		m_battleRecord = p3;
 		m_unlockedSlotCountBeforeFinish = SixXuanXuUtil.GetUnlockedSlotCount(m_entryId);
 	}
 
@@ -53,28 +53,28 @@ public class SixXuanXuBattleFinishNetTask : NetWorkTaskBase<SixXuanXuBattleFinis
 		return m_playerContext.SendSixXuanXuBattleFinishReq(m_entryId, m_levelId, m_battleRecord);
 	}
 
-	private void OnAck(int _1, SixXuanXuBattleFinishResult _1)
+	private void OnAck(int p1, SixXuanXuBattleFinishResult p2)
 	{
-		Result = _1;
-		FinishResult = _1;
+		Result = p1;
+		FinishResult = p2;
 		Rewards.Clear();
 		UnlockedTalismanIds.Clear();
 		UnlockedSlotCount = 0;
-		if (_1 != null)
+		if (p2 != null)
 		{
-			if (_1.Rewards != null)
+			if (p2.Rewards != null)
 			{
-				Rewards.AddRange(_1.Rewards);
+				Rewards.AddRange(p2.Rewards);
 			}
-			if (_1.UnlockedTalismanIds != null)
+			if (p2.UnlockedTalismanIds != null)
 			{
-				UnlockedTalismanIds.AddRange(_1.UnlockedTalismanIds);
+				UnlockedTalismanIds.AddRange(p2.UnlockedTalismanIds);
 			}
-			IsFirstComplete = _1.IsFirstComplete;
-			IsRecordUpdated = _1.IsRecordUpdated;
-			RankScore = _1.RankScore;
+			IsFirstComplete = p2.IsFirstComplete;
+			IsRecordUpdated = p2.IsRecordUpdated;
+			RankScore = p2.RankScore;
 		}
-		if (_1 == 0 && _1 != null)
+		if (p1 == 0 && p2 != null)
 		{
 			UnlockedSlotCount = Math.Max(0, SixXuanXuUtil.GetUnlockedSlotCount(m_entryId) - m_unlockedSlotCountBeforeFinish);
 		}

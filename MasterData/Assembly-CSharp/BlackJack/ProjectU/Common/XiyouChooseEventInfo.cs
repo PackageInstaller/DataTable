@@ -4,32 +4,32 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public class XiyouChooseEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.XiyouEventType_Choose)
+public class XiyouChooseEventInfo(int p1) : XiyouEventInfo(p1, XiyouEventType.XiyouEventType_Choose)
 {
 	public class EffectExtraInfo
 	{
 		[CompilerGenerated]
-		private int _0024oWA;
+		private int _0024JxA;
 
 		[CompilerGenerated]
-		private int _0024OWA;
+		private int _0024kxA;
 
 		public List<int> IntParams = new List<int>();
 
 		[CompilerGenerated]
-		private XiyouRelicInfo _0024pWA;
+		private XiyouRelicInfo _0024KxA;
 
 		public int Index
 		{
 			[CompilerGenerated]
 			get
 			{
-				return _0024oWA;
+				return _0024JxA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024oWA = value;
+				_0024JxA = value;
 			}
 		}
 
@@ -38,12 +38,12 @@ public class XiyouChooseEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xi
 			[CompilerGenerated]
 			get
 			{
-				return _0024OWA;
+				return _0024kxA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024OWA = value;
+				_0024kxA = value;
 			}
 		}
 
@@ -52,12 +52,12 @@ public class XiyouChooseEventInfo(int _1) : XiyouEventInfo(_1, XiyouEventType.Xi
 			[CompilerGenerated]
 			get
 			{
-				return _0024pWA;
+				return _0024KxA;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024pWA = value;
+				_0024KxA = value;
 			}
 		}
 	}

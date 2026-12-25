@@ -31,22 +31,22 @@ public class HallRestTipUICtrl : UIControllerBase
 	[AutoBind("./Root/Detail/TimeIconMask", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_timeIconMask;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(SouShenDayPeriod _1, SouShenDayPeriod _1, Action _1 = null)
+	public void UpdatePanel(SouShenDayPeriod p1, SouShenDayPeriod p2, Action p3 = null)
 	{
-		m_endAction = _1;
-		m_mainStateController.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_endAction = p3;
+		m_mainStateController.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
 			m_textGroup.SetToUIStateExtra("TurnText");
-			ShowTimerAction(_1, _1);
+			ShowTimerAction(p1, p2);
 		});
-		SetGroupState(m_forwardGroup, _1);
-		SetGroupState(m_backGroup, _1);
-		SetGroupState(m_timeIconMask, _1);
+		SetGroupState(m_forwardGroup, p1);
+		SetGroupState(m_backGroup, p2);
+		SetGroupState(m_timeIconMask, p1);
 		m_textGroup.SetToUIStateExtra("ForwardLoop");
 	}
 
@@ -62,51 +62,51 @@ public class HallRestTipUICtrl : UIControllerBase
 		m_showPeroid.Add(SouShenDayPeriod.SouShenDayPeriod_Evening);
 	}
 
-	private void SetGroupState(CommonUIStateController _1, SouShenDayPeriod _1, Action _1 = null)
+	private void SetGroupState(CommonUIStateController p1, SouShenDayPeriod p2, Action p3 = null)
 	{
-		string text = "Morning";
-		switch (_1)
+		string p4 = "Morning";
+		switch (p2)
 		{
 		case SouShenDayPeriod.SouShenDayPeriod_Morning:
-			text = "Morning";
+			p4 = "Morning";
 			break;
 		case SouShenDayPeriod.SouShenDayPeriod_Noon:
-			text = "Noon";
+			p4 = "Noon";
 			break;
 		case SouShenDayPeriod.SouShenDayPeriod_Evening:
-			text = "Evening";
+			p4 = "Evening";
 			break;
 		case SouShenDayPeriod.SouShenDayPeriod_MidNight:
-			text = "Midnight";
+			p4 = "Midnight";
 			break;
 		}
-		_1.SetToUIStateExtra(text, _1: false, _1: true, delegate
+		p1.SetToUIStateExtra(p4, p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 		});
 	}
 
-	private void ShowTimerAction(SouShenDayPeriod _1, SouShenDayPeriod _1)
+	private void ShowTimerAction(SouShenDayPeriod p1, SouShenDayPeriod p2)
 	{
-		int num = m_showPeroid.FindIndex((SouShenDayPeriod souShenDayPeriod) => souShenDayPeriod == _1);
-		int num2 = num + 1;
-		for (int num3 = num; num3 < m_showPeroid.Count; num3++)
+		int num = m_showPeroid.FindIndex((SouShenDayPeriod souShenDayPeriod) => souShenDayPeriod == p1);
+		int p3 = num + 1;
+		for (int num2 = num; num2 < m_showPeroid.Count; num2++)
 		{
-			if (m_showPeroid.get_Item(num3) == _1)
+			if (m_showPeroid.get_Item(num2) == p2)
 			{
-				num2 = num3;
+				p3 = num2;
 				break;
 			}
 		}
-		ShowTimeState(num, num2);
+		ShowTimeState(num, p3);
 	}
 
-	private void ShowTimeState(int _1, int _1, Action _1 = null)
+	private void ShowTimeState(int p1, int p2, Action p3 = null)
 	{
-		if (_1 > _1)
+		if (p1 > p2)
 		{
 			if (m_endAction != null)
 			{
@@ -115,11 +115,11 @@ public class HallRestTipUICtrl : UIControllerBase
 			m_endAction = null;
 			return;
 		}
-		SouShenDayPeriod souShenDayPeriod = m_showPeroid.get_Item(_1);
-		Debug.LogWarning("startIndex is " + _1 + "  endIndex is " + _1 + "    state is " + souShenDayPeriod);
-		SetGroupState(m_timeIconMask, souShenDayPeriod, () =>
+		SouShenDayPeriod p4 = m_showPeroid.get_Item(p1);
+		Debug.LogWarning("startIndex is " + p1 + "  endIndex is " + p2 + "    state is " + p4);
+		SetGroupState(m_timeIconMask, p4, () =>
 		{
-			ShowTimeState(_1 + 1, _1, _1);
+			ShowTimeState(p1 + 1, p2, p3);
 		});
 	}
 }

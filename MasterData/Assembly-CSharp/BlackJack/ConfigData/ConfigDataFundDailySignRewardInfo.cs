@@ -88,14 +88,14 @@ public sealed class ConfigDataFundDailySignRewardInfo : IMessage<ConfigDataFundD
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFundDailySignRewardInfo(ConfigDataFundDailySignRewardInfo _1)
+	public ConfigDataFundDailySignRewardInfo(ConfigDataFundDailySignRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FundID_ = _1.FundID_;
-		DailySignCount_ = _1.DailySignCount_;
-		Reward_ = _1.Reward_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FundID_ = p1.FundID_;
+		DailySignCount_ = p1.DailySignCount_;
+		Reward_ = p1.Reward_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataFundDailySignRewardInfo : IMessage<ConfigDataFundD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFundDailySignRewardInfo);
+		return Equals(p1 as ConfigDataFundDailySignRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFundDailySignRewardInfo _1)
+	public bool Equals(ConfigDataFundDailySignRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FundID != _1.FundID)
+		if (FundID != p1.FundID)
 		{
 			return false;
 		}
-		if (DailySignCount != _1.DailySignCount)
+		if (DailySignCount != p1.DailySignCount)
 		{
 			return false;
 		}
-		if (!Reward_.Equals(_1.Reward_))
+		if (!Reward_.Equals(p1.Reward_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataFundDailySignRewardInfo : IMessage<ConfigDataFundD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FundID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FundID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FundID);
 		}
 		if (DailySignCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DailySignCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DailySignCount);
 		}
-		Reward_.WriteTo(_1, _repeated_Reward_codec);
+		Reward_.WriteTo(p1, _repeated_Reward_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,28 +220,28 @@ public sealed class ConfigDataFundDailySignRewardInfo : IMessage<ConfigDataFundD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFundDailySignRewardInfo _1)
+	public void MergeFrom(ConfigDataFundDailySignRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.FundID != 0)
+		if (p1.FundID != 0)
 		{
-			FundID = _1.FundID;
+			FundID = p1.FundID;
 		}
-		if (_1.DailySignCount != 0)
+		if (p1.DailySignCount != 0)
 		{
-			DailySignCount = _1.DailySignCount;
+			DailySignCount = p1.DailySignCount;
 		}
 		if (Reward_ == CommonFields.DefaultItemInfos)
 		{
 			Reward_ = CommonFields.TempItemInfos;
-			Reward_.Add(_1.Reward_);
+			Reward_.Add(p1.Reward_);
 			if (Reward_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -253,36 +253,36 @@ public sealed class ConfigDataFundDailySignRewardInfo : IMessage<ConfigDataFundD
 		}
 		else
 		{
-			Reward_.Add(_1.Reward_);
+			Reward_.Add(p1.Reward_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FundID = _1.ReadInt32();
+				FundID = p1.ReadInt32();
 				break;
 			case 32u:
-				DailySignCount = _1.ReadInt32();
+				DailySignCount = p1.ReadInt32();
 				break;
 			case 42u:
 				if (Reward_ == CommonFields.DefaultItemInfos)
 				{
 					Reward_ = CommonFields.TempItemInfos;
-					Reward_.AddEntriesFrom(_1, _repeated_Reward_codec);
+					Reward_.AddEntriesFrom(p1, _repeated_Reward_codec);
 					if (Reward_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -294,7 +294,7 @@ public sealed class ConfigDataFundDailySignRewardInfo : IMessage<ConfigDataFundD
 				}
 				else
 				{
-					Reward_.AddEntriesFrom(_1, _repeated_Reward_codec);
+					Reward_.AddEntriesFrom(p1, _repeated_Reward_codec);
 				}
 				break;
 			}

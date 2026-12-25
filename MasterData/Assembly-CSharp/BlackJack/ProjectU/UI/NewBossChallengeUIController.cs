@@ -181,22 +181,22 @@ public class NewBossChallengeUIController : UIControllerBase
 
 	public event Action<NewBossChallengeItemUIController> EventOnReset;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdateView(BossChallengeExEntryInfo _1, int _1, ChallengeUIType _1)
+	public void UpdateView(BossChallengeExEntryInfo p1, int p2, ChallengeUIType p3)
 	{
-		ChallengeEntryInfo = _1;
-		if (_1 == null)
+		ChallengeEntryInfo = p1;
+		if (p1 == null)
 		{
 			Debug.LogError("in NewBossChallengeUIController, get error !");
 			return;
 		}
 		m_cfg = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(ChallengeEntryInfo.Id);
-		InitInfos(_1, _1);
-		ShowList(_1);
+		InitInfos(p2, p3);
+		ShowList(p2);
 		UpdateInfo();
 	}
 
@@ -208,13 +208,13 @@ public class NewBossChallengeUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_item.SetActiveSafely(_1: false);
+		m_item.SetActiveSafely(p2: false);
 		m_levelItemPool.Setup(m_item.gameObject, m_content);
 		m_bufItemPool.Setup(m_baopoItem.gameObject, m_propGroup);
-		m_baopoItem.SetActiveSafely(_1: false);
+		m_baopoItem.SetActiveSafely(p2: false);
 		m_clickArea.onClick.AddListener(() =>
 		{
-			m_descPrefab.SetActiveSafely(_1: false);
+			m_descPrefab.SetActiveSafely(p2: false);
 		});
 		m_explainButton.onClick.AddListener(() =>
 		{
@@ -232,15 +232,15 @@ public class NewBossChallengeUIController : UIControllerBase
 		}
 	}
 
-	private void InitInfos(int _1, ChallengeUIType _1)
+	private void InitInfos(int p1, ChallengeUIType p2)
 	{
-		UIType = _1;
-		if (_1 != 0 && ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1) != null)
+		UIType = p2;
+		if (p1 != 0 && ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p1) != null)
 		{
-			ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1);
+			ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p1);
 			UIType = ((!configDataBossChallengeExLevelInfo.IsChallengeLevel) ? ChallengeUIType.Normal : ChallengeUIType.Challenge);
 		}
-		else if (_1 == ChallengeUIType.None)
+		else if (p2 == ChallengeUIType.None)
 		{
 			UIType = ((m_cfg.ChallengeUnlockLevelID != 0) ? ChallengeUIType.Normal : ChallengeUIType.Challenge);
 		}
@@ -252,28 +252,28 @@ public class NewBossChallengeUIController : UIControllerBase
 		m_expLevelInfos.Sort(LevelSor);
 	}
 
-	private void ShowList(int _1)
+	private void ShowList(int p1)
 	{
 		m_levelItemPool.Deactive();
 		bool flag = false;
 		int num = 0;
-		int num2 = 0;
+		int p2 = 0;
 		foreach (BossChallengeExLevelInfo expLevelInfo in m_expLevelInfos)
 		{
 			if ((UIType != ChallengeUIType.Challenge || m_cfg.LevelList.Contains(expLevelInfo.Id)) && (UIType != ChallengeUIType.Normal || m_cfg.NormalLevelList.Contains(expLevelInfo.Id)))
 			{
-				bool _2 = false;
-				NewBossChallengeItemUIController newBossChallengeItemUIController = m_levelItemPool.Allocate(out _2);
-				if (_2)
+				bool p3 = false;
+				NewBossChallengeItemUIController newBossChallengeItemUIController = m_levelItemPool.Allocate(out p3);
+				if (p3)
 				{
 					newBossChallengeItemUIController.EventOnSelect += OnSelectCb;
 					newBossChallengeItemUIController.EventOnReset += OnResetCb;
 				}
 				newBossChallengeItemUIController.ShowItem(expLevelInfo);
-				if (_1 != 0 && expLevelInfo.Id == _1)
+				if (p1 != 0 && expLevelInfo.Id == p1)
 				{
 					m_curBossItemCtrl = newBossChallengeItemUIController;
-					num2 = num;
+					p2 = num;
 					flag = true;
 				}
 				num++;
@@ -287,7 +287,7 @@ public class NewBossChallengeUIController : UIControllerBase
 				if (m_curBossItemCtrl == null && item.CanEnter)
 				{
 					m_curBossItemCtrl = item;
-					num2 = num;
+					p2 = num;
 					flag = true;
 				}
 				num++;
@@ -299,17 +299,17 @@ public class NewBossChallengeUIController : UIControllerBase
 		}
 		if (m_curBossItemCtrl != null)
 		{
-			m_curBossItemCtrl.SetSelect(_1: true);
+			m_curBossItemCtrl.SetSelect(p1: true);
 		}
 		if (flag)
 		{
-			UIUtility.SetNormalizeOfScrollIndex(m_scrollRect, num2, num + 1);
+			UIUtility.SetNormalizeOfScrollIndex(m_scrollRect, p2, num + 1);
 		}
 	}
 
-	private int LevelSor(BossChallengeExLevelInfo _1, BossChallengeExLevelInfo _1)
+	private int LevelSor(BossChallengeExLevelInfo p1, BossChallengeExLevelInfo p2)
 	{
-		return _1.Id - _1.Id;
+		return p2.Id - p1.Id;
 	}
 
 	private void UpdateInfo()
@@ -345,9 +345,9 @@ public class NewBossChallengeUIController : UIControllerBase
 		m_sweepButton.SetActiveSafely(UIType == ChallengeUIType.Normal);
 		m_ruleButton.SetActiveSafely(UIType == ChallengeUIType.Challenge);
 		m_storeButton.SetActiveSafely(UIType == ChallengeUIType.Normal);
-		m_switchCtrl.SetActiveSafely(_1: false);
-		m_normalButton.SetActiveSafely(_1: false);
-		m_challengeBtn.SetActiveSafely(_1: false);
+		m_switchCtrl.SetActiveSafely(p2: false);
+		m_normalButton.SetActiveSafely(p2: false);
+		m_challengeBtn.SetActiveSafely(p2: false);
 		int challengeUnlockLevelID = m_cfg.ChallengeUnlockLevelID;
 		BossChallengeExLevelInfo value = null;
 		bool flag = ChallengeInfos.TryGetValue(challengeUnlockLevelID, out value);
@@ -357,28 +357,28 @@ public class NewBossChallengeUIController : UIControllerBase
 			bool flag2 = value.State != BossChallengeExLevelSate.New;
 			m_normalButton.GetComponent<CommonUIStateController>().SetToUIStateExtra((UIType == ChallengeUIType.Normal) ? "Normal" : "Gray");
 			CommonUIStateController component = m_challengeBtn.GetComponent<CommonUIStateController>();
-			string text;
+			string p;
 			if (flag2)
 			{
-				text = ((UIType == ChallengeUIType.Challenge) ? "Normal" : "Gray");
+				p = ((UIType == ChallengeUIType.Challenge) ? "Normal" : "Gray");
 			}
 			else
 			{
-				text = "Lock";
+				p = "Lock";
 			}
-			component.SetToUIStateExtra(text);
+			component.SetToUIStateExtra(p);
 		}
 	}
 
 	private void ShowCurrency()
 	{
-		m_commonCurrencyCtrl.SetActiveSafely(_1: false);
+		m_commonCurrencyCtrl.SetActiveSafely(p2: false);
 		if (UIType != ChallengeUIType.Normal)
 		{
 			return;
 		}
 		int storeID = m_cfg.StoreID;
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(storeID);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Axd(storeID);
 		List<int> list = new List<int>();
 		if (exchangeStore.Conf != null)
 		{
@@ -389,61 +389,61 @@ public class NewBossChallengeUIController : UIControllerBase
 		}
 		if (list.Count != 0)
 		{
-			m_commonCurrencyCtrl.SetActiveSafely(_1: true);
+			m_commonCurrencyCtrl.SetActiveSafely(p2: true);
 			m_commonCurrencyCtrl.RefreshItems(list);
 		}
 	}
 
-	private void ShowBufGroup(ConfigDataBossChallengeExLevelInfo _1)
+	private void ShowBufGroup(ConfigDataBossChallengeExLevelInfo p1)
 	{
 		m_bufItemPool.Deactive();
-		foreach (int affixId in _1.AffixIdList)
+		foreach (int affixId in p1.AffixIdList)
 		{
-			bool _2 = false;
-			NewChallengeAffixItemUIController newChallengeAffixItemUIController = m_bufItemPool.Allocate(out _2);
+			bool p2 = false;
+			NewChallengeAffixItemUIController newChallengeAffixItemUIController = m_bufItemPool.Allocate(out p2);
 			ConfigDataAffixInfo configDataAffixInfo = ConfigDataLoader.Instance.GetConfigDataAffixInfo(affixId);
 			newChallengeAffixItemUIController.ShowView(configDataAffixInfo);
-			if (_2)
+			if (p2)
 			{
 				newChallengeAffixItemUIController.OnClick += ItemOnOnClick;
 			}
 		}
 	}
 
-	private void ItemOnOnClick(NewChallengeAffixItemUIController _1)
+	private void ItemOnOnClick(NewChallengeAffixItemUIController p1)
 	{
 		m_descPrefab.SetToUIStateExtra("Show");
-		ConfigDataAffixInfo affixInfoConf = _1.m_affixInfoConf;
-		m_titleText.text = ConfigDataUtils._0024MGb(affixInfoConf.NameStrKey);
-		m_detailText.text = ConfigDataUtils._0024MGb(affixInfoConf.DescStrKey);
+		ConfigDataAffixInfo affixInfoConf = p1.m_affixInfoConf;
+		m_titleText.text = ConfigDataUtils._0024Shb(affixInfoConf.NameStrKey);
+		m_detailText.text = ConfigDataUtils._0024Shb(affixInfoConf.DescStrKey);
 	}
 
 	private void UpdateRightUI()
 	{
-		int  = 0;
-		int _2 = 0;
-		GetCurMaxRoundAndDifficult(ref , ref _2);
-		m_curTurnNum.text = .ToString();
-		m_curHardLevel.text = _2.ToString();
+		int p = 0;
+		int p2 = 0;
+		GetCurMaxRoundAndDifficult(ref p, ref p2);
+		m_curTurnNum.text = p.ToString();
+		m_curHardLevel.text = p2.ToString();
 		m_bestTurnNum.text = BestResult.ScoreInfo.RoundCount.ToString();
 		m_bestHardLevel.text = BestResult.ScoreInfo.Difficulty.ToString();
 		m_bestGrades.SetActiveSafely(UIType == ChallengeUIType.Challenge);
 		m_curGrades.SetActiveSafely(UIType == ChallengeUIType.Challenge);
 	}
 
-	private void GetCurMaxRoundAndDifficult(ref int _1, ref int _1)
+	private void GetCurMaxRoundAndDifficult(ref int p1, ref int p2)
 	{
-		_1 = 0;
-		_1 = 0;
+		p1 = 0;
+		p2 = 0;
 		foreach (KeyValuePair<int, BossChallengeExLevelInfo> challengeInfo in ChallengeInfos)
 		{
 			if ((!challengeInfo.Value.ConfExLevelInfo.IsChallengeLevel || UIType == ChallengeUIType.Challenge) && (challengeInfo.Value.ConfExLevelInfo.IsChallengeLevel || UIType == ChallengeUIType.Normal))
 			{
 				ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(challengeInfo.Key);
-				if (configDataBossChallengeExLevelInfo != null && challengeInfo.Value.State == BossChallengeExLevelSate.Cleared && configDataBossChallengeExLevelInfo.LevelDifficulty > _1)
+				if (configDataBossChallengeExLevelInfo != null && challengeInfo.Value.State == BossChallengeExLevelSate.Cleared && configDataBossChallengeExLevelInfo.LevelDifficulty > p2)
 				{
-					_1 = challengeInfo.Value.RoundNum;
-					_1 = configDataBossChallengeExLevelInfo.LevelDifficulty;
+					p1 = challengeInfo.Value.RoundNum;
+					p2 = configDataBossChallengeExLevelInfo.LevelDifficulty;
 				}
 			}
 		}
@@ -453,43 +453,43 @@ public class NewBossChallengeUIController : UIControllerBase
 	{
 		BossChallengeExLevelInfo bossChallengeLevelInfo = m_curBossItemCtrl.BossChallengeLevelInfo;
 		BossChallengeExLevelSate state = bossChallengeLevelInfo.State;
-		int  = 0;
-		GameStaticVar.gamePlayer._0024dkD(bossChallengeLevelInfo.Id, out );
-		string text;
+		int p = 0;
+		GameStaticVar.gamePlayer._0024flD(bossChallengeLevelInfo.Id, out p);
+		string p2;
 		if (state == BossChallengeExLevelSate.Cleared)
 		{
-			text = "ReBattle";
+			p2 = "ReBattle";
 		}
 		else
 		{
-			text = (( == 12003) ? "Gray" : "Battle");
+			p2 = ((p == 12003) ? "Gray" : "Battle");
 		}
-		m_fightCtrl.SetToUIStateExtra(text);
+		m_fightCtrl.SetToUIStateExtra(p2);
 	}
 
-	private void OnSelectCb(NewBossChallengeItemUIController _1)
+	private void OnSelectCb(NewBossChallengeItemUIController p1)
 	{
-		if (!(_1 == m_curBossItemCtrl))
+		if (!(p1 == m_curBossItemCtrl))
 		{
 			if (m_curBossItemCtrl != null)
 			{
-				m_curBossItemCtrl.SetSelect(_1: false);
+				m_curBossItemCtrl.SetSelect(p1: false);
 			}
-			m_curBossItemCtrl = _1;
-			_1.SetSelect(_1: true);
+			m_curBossItemCtrl = p1;
+			p1.SetSelect(p1: true);
 			UpdateInfo();
 			if (EventOnSelect != null)
 			{
-				EventOnSelect(_1);
+				EventOnSelect(p1);
 			}
 		}
 	}
 
-	private void OnResetCb(NewBossChallengeItemUIController _1)
+	private void OnResetCb(NewBossChallengeItemUIController p1)
 	{
 		if (EventOnReset != null)
 		{
-			EventOnReset(_1);
+			EventOnReset(p1);
 		}
 	}
 }

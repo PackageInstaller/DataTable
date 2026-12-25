@@ -30,72 +30,72 @@ public class NetDataReader
 
 	public int AvailableBytes => _dataSize - _position;
 
-	public void SkipBytes(int _1)
+	public void SkipBytes(int p1)
 	{
-		_position += _1;
+		_position += p1;
 	}
 
-	public void SetSource(NetDataWriter _1)
+	public void SetSource(NetDataWriter p1)
 	{
-		_data = _1.Data;
+		_data = p1.Data;
 		_position = 0;
 		_offset = 0;
-		_dataSize = _1.Length;
+		_dataSize = p1.Length;
 	}
 
-	public void SetSource(byte[] _1)
+	public void SetSource(byte[] p1)
 	{
-		_data = _1;
+		_data = p1;
 		_position = 0;
 		_offset = 0;
-		_dataSize = _1.Length;
+		_dataSize = p1.Length;
 	}
 
-	public void SetSource(byte[] _1, int _1)
+	public void SetSource(byte[] p1, int p2)
 	{
-		_data = _1;
-		_position = _1;
-		_offset = _1;
-		_dataSize = _1.Length;
+		_data = p1;
+		_position = p2;
+		_offset = p2;
+		_dataSize = p1.Length;
 	}
 
-	public void SetSource(byte[] _1, int _1, int _1)
+	public void SetSource(byte[] p1, int p2, int p3)
 	{
-		_data = _1;
-		_position = _1;
-		_offset = _1;
-		_dataSize = _1;
+		_data = p1;
+		_position = p2;
+		_offset = p2;
+		_dataSize = p3;
 	}
 
 	public NetDataReader()
 	{
 	}
 
-	public NetDataReader(NetDataWriter _1)
+	public NetDataReader(NetDataWriter p1)
 	{
-		SetSource(_1);
+		SetSource(p1);
 	}
 
-	public NetDataReader(byte[] _1)
+	public NetDataReader(byte[] p1)
 	{
-		SetSource(_1);
+		SetSource(p1);
 	}
 
-	public NetDataReader(byte[] _1, int _1)
+	public NetDataReader(byte[] p1, int p2)
 	{
-		SetSource(_1, _1);
+		SetSource(p1, p2);
 	}
 
-	public NetDataReader(byte[] _1, int _1, int _1)
+	public NetDataReader(byte[] p1, int p2, int p3)
 	{
-		SetSource(_1, _1, _1);
+		SetSource(p1, p2, p3);
 	}
 
 	public IPEndPoint GetNetEndPoint()
 	{
-		string text = GetString(1000);
-		int num = GetInt();
-		return NetUtils.MakeEndPoint(text, num);
+		string p = GetString(1000);
+		int p2 = GetInt();
+		return NetUtils.MakeEndPoint(p, p2);
 	}
 
 	public byte GetByte()
@@ -214,14 +214,14 @@ public class NetDataReader
 		return array;
 	}
 
-	public string[] GetStringArray(int _1)
+	public string[] GetStringArray(int p1)
 	{
 		ushort num = BitConverter.ToUInt16(_data, _position);
 		_position += 2;
 		string[] array = new string[num];
 		for (int i = 0; i < num; i++)
 		{
-			array[i] = GetString(_1);
+			array[i] = GetString(p1);
 		}
 		return array;
 	}
@@ -296,14 +296,14 @@ public class NetDataReader
 		return result;
 	}
 
-	public string GetString(int _1)
+	public string GetString(int p1)
 	{
 		int num = GetInt();
-		if (num <= 0 || num > _1 * 2)
+		if (num <= 0 || num > p1 * 2)
 		{
 			return string.Empty;
 		}
-		if (Encoding.UTF8.GetCharCount(_data, _position, num) > _1)
+		if (Encoding.UTF8.GetCharCount(_data, _position, num) > p1)
 		{
 			return string.Empty;
 		}
@@ -346,16 +346,16 @@ public class NetDataReader
 		return array;
 	}
 
-	public void GetBytes(byte[] _1, int _1, int _1)
+	public void GetBytes(byte[] p1, int p2, int p3)
 	{
-		Buffer.BlockCopy(_data, _position, _1, _1, _1);
-		_position += _1;
+		Buffer.BlockCopy(_data, _position, p1, p2, p3);
+		_position += p3;
 	}
 
-	public void GetBytes(byte[] _1, int _1)
+	public void GetBytes(byte[] p1, int p2)
 	{
-		Buffer.BlockCopy(_data, _position, _1, 0, _1);
-		_position += _1;
+		Buffer.BlockCopy(_data, _position, p1, 0, p2);
+		_position += p2;
 	}
 
 	public sbyte[] GetSBytesWithLength()
@@ -436,14 +436,14 @@ public class NetDataReader
 		return BitConverter.ToDouble(_data, _position);
 	}
 
-	public string PeekString(int _1)
+	public string PeekString(int p1)
 	{
 		int num = BitConverter.ToInt32(_data, _position);
-		if (num <= 0 || num > _1 * 2)
+		if (num <= 0 || num > p1 * 2)
 		{
 			return string.Empty;
 		}
-		if (Encoding.UTF8.GetCharCount(_data, _position + 4, num) > _1)
+		if (Encoding.UTF8.GetCharCount(_data, _position + 4, num) > p1)
 		{
 			return string.Empty;
 		}
@@ -460,184 +460,184 @@ public class NetDataReader
 		return Encoding.UTF8.GetString(_data, _position + 4, num);
 	}
 
-	public bool TryGetByte(out byte _1)
+	public bool TryGetByte(out byte p1)
 	{
 		if (AvailableBytes >= 1)
 		{
-			_1 = GetByte();
+			p1 = GetByte();
 			return true;
 		}
-		_1 = 0;
+		p1 = 0;
 		return false;
 	}
 
-	public bool TryGetSByte(out sbyte _1)
+	public bool TryGetSByte(out sbyte p1)
 	{
 		if (AvailableBytes >= 1)
 		{
-			_1 = GetSByte();
+			p1 = GetSByte();
 			return true;
 		}
-		_1 = 0;
+		p1 = 0;
 		return false;
 	}
 
-	public bool TryGetBool(out bool _1)
+	public bool TryGetBool(out bool p1)
 	{
 		if (AvailableBytes >= 1)
 		{
-			_1 = GetBool();
+			p1 = GetBool();
 			return true;
 		}
-		_1 = false;
+		p1 = false;
 		return false;
 	}
 
-	public bool TryGetChar(out char _1)
+	public bool TryGetChar(out char p1)
 	{
 		if (AvailableBytes >= 2)
 		{
-			_1 = GetChar();
+			p1 = GetChar();
 			return true;
 		}
-		_1 = '\0';
+		p1 = '\0';
 		return false;
 	}
 
-	public bool TryGetShort(out short _1)
+	public bool TryGetShort(out short p1)
 	{
 		if (AvailableBytes >= 2)
 		{
-			_1 = GetShort();
+			p1 = GetShort();
 			return true;
 		}
-		_1 = 0;
+		p1 = 0;
 		return false;
 	}
 
-	public bool TryGetUShort(out ushort _1)
+	public bool TryGetUShort(out ushort p1)
 	{
 		if (AvailableBytes >= 2)
 		{
-			_1 = GetUShort();
+			p1 = GetUShort();
 			return true;
 		}
-		_1 = 0;
+		p1 = 0;
 		return false;
 	}
 
-	public bool TryGetInt(out int _1)
+	public bool TryGetInt(out int p1)
 	{
 		if (AvailableBytes >= 4)
 		{
-			_1 = GetInt();
+			p1 = GetInt();
 			return true;
 		}
-		_1 = 0;
+		p1 = 0;
 		return false;
 	}
 
-	public bool TryGetUInt(out uint _1)
+	public bool TryGetUInt(out uint p1)
 	{
 		if (AvailableBytes >= 4)
 		{
-			_1 = GetUInt();
+			p1 = GetUInt();
 			return true;
 		}
-		_1 = 0u;
+		p1 = 0u;
 		return false;
 	}
 
-	public bool TryGetLong(out long _1)
+	public bool TryGetLong(out long p1)
 	{
 		if (AvailableBytes >= 8)
 		{
-			_1 = GetLong();
+			p1 = GetLong();
 			return true;
 		}
-		_1 = 0L;
+		p1 = 0L;
 		return false;
 	}
 
-	public bool TryGetULong(out ulong _1)
+	public bool TryGetULong(out ulong p1)
 	{
 		if (AvailableBytes >= 8)
 		{
-			_1 = GetULong();
+			p1 = GetULong();
 			return true;
 		}
-		_1 = 0uL;
+		p1 = 0uL;
 		return false;
 	}
 
-	public bool TryGetFloat(out float _1)
+	public bool TryGetFloat(out float p1)
 	{
 		if (AvailableBytes >= 4)
 		{
-			_1 = GetFloat();
+			p1 = GetFloat();
 			return true;
 		}
-		_1 = 0f;
+		p1 = 0f;
 		return false;
 	}
 
-	public bool TryGetDouble(out double _1)
+	public bool TryGetDouble(out double p1)
 	{
 		if (AvailableBytes >= 8)
 		{
-			_1 = GetDouble();
+			p1 = GetDouble();
 			return true;
 		}
-		_1 = 0.0;
+		p1 = 0.0;
 		return false;
 	}
 
-	public bool TryGetString(out string _1)
+	public bool TryGetString(out string p1)
 	{
 		if (AvailableBytes >= 4)
 		{
 			int num = PeekInt();
 			if (AvailableBytes >= num + 4)
 			{
-				_1 = GetString();
+				p1 = GetString();
 				return true;
 			}
 		}
-		_1 = null;
+		p1 = null;
 		return false;
 	}
 
-	public bool TryGetStringArray(out string[] _1)
+	public bool TryGetStringArray(out string[] p1)
 	{
-		if (!TryGetUShort(out var _2))
+		if (!TryGetUShort(out var p2))
 		{
-			_1 = null;
+			p1 = null;
 			return false;
 		}
-		_1 = new string[_2];
-		for (int i = 0; i < _2; i++)
+		p1 = new string[p2];
+		for (int i = 0; i < p2; i++)
 		{
-			if (!TryGetString(out _1[i]))
+			if (!TryGetString(out p1[i]))
 			{
-				_1 = null;
+				p1 = null;
 				return false;
 			}
 		}
 		return true;
 	}
 
-	public bool TryGetBytesWithLength(out byte[] _1)
+	public bool TryGetBytesWithLength(out byte[] p1)
 	{
 		if (AvailableBytes >= 4)
 		{
 			int num = PeekInt();
 			if (num >= 0 && AvailableBytes >= num + 4)
 			{
-				_1 = GetBytesWithLength();
+				p1 = GetBytesWithLength();
 				return true;
 			}
 		}
-		_1 = null;
+		p1 = null;
 		return false;
 	}
 

@@ -97,15 +97,15 @@ public sealed class CompletedCookingAck : IMessage<CompletedCookingAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public CompletedCookingAck(CompletedCookingAck _1)
+	public CompletedCookingAck(CompletedCookingAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		FoodId_ = _1.FoodId_;
-		ChangeKnackVal_ = _1.ChangeKnackVal_;
-		SeasoningSequences_ = _1.SeasoningSequences_.Clone();
-		Products_ = _1.Products_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		FoodId_ = p1.FoodId_;
+		ChangeKnackVal_ = p1.ChangeKnackVal_;
+		SeasoningSequences_ = p1.SeasoningSequences_.Clone();
+		Products_ = p1.Products_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class CompletedCookingAck : IMessage<CompletedCookingAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CompletedCookingAck);
+		return Equals(p1 as CompletedCookingAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CompletedCookingAck _1)
+	public bool Equals(CompletedCookingAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (FoodId != _1.FoodId)
+		if (FoodId != p1.FoodId)
 		{
 			return false;
 		}
-		if (ChangeKnackVal != _1.ChangeKnackVal)
+		if (ChangeKnackVal != p1.ChangeKnackVal)
 		{
 			return false;
 		}
-		if (!SeasoningSequences_.Equals(_1.SeasoningSequences_))
+		if (!SeasoningSequences_.Equals(p1.SeasoningSequences_))
 		{
 			return false;
 		}
-		if (!Products_.Equals(_1.Products_))
+		if (!Products_.Equals(p1.Products_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class CompletedCookingAck : IMessage<CompletedCookingAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (FoodId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(FoodId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(FoodId);
 		}
 		if (ChangeKnackVal != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ChangeKnackVal);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ChangeKnackVal);
 		}
-		SeasoningSequences_.WriteTo(_1, _repeated_SeasoningSequences_codec);
-		Products_.WriteTo(_1, _repeated_Products_codec);
+		SeasoningSequences_.WriteTo(p1, _repeated_SeasoningSequences_codec);
+		Products_.WriteTo(p1, _repeated_Products_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,54 +237,54 @@ public sealed class CompletedCookingAck : IMessage<CompletedCookingAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CompletedCookingAck _1)
+	public void MergeFrom(CompletedCookingAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.FoodId != 0)
+			if (p1.FoodId != 0)
 			{
-				FoodId = _1.FoodId;
+				FoodId = p1.FoodId;
 			}
-			if (_1.ChangeKnackVal != 0)
+			if (p1.ChangeKnackVal != 0)
 			{
-				ChangeKnackVal = _1.ChangeKnackVal;
+				ChangeKnackVal = p1.ChangeKnackVal;
 			}
-			SeasoningSequences_.Add(_1.SeasoningSequences_);
-			Products_.Add(_1.Products_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			SeasoningSequences_.Add(p1.SeasoningSequences_);
+			Products_.Add(p1.Products_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				FoodId = _1.ReadInt32();
+				FoodId = p1.ReadInt32();
 				break;
 			case 24u:
-				ChangeKnackVal = _1.ReadInt32();
+				ChangeKnackVal = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				SeasoningSequences_.AddEntriesFrom(_1, _repeated_SeasoningSequences_codec);
+				SeasoningSequences_.AddEntriesFrom(p1, _repeated_SeasoningSequences_codec);
 				break;
 			case 42u:
-				Products_.AddEntriesFrom(_1, _repeated_Products_codec);
+				Products_.AddEntriesFrom(p1, _repeated_Products_codec);
 				break;
 			}
 		}

@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class BattleStrategyUITask(string _1) : UITask(typeof(BattleStrategyUITask).Name)
+public sealed class BattleStrategyUITask(string p1) : UITask(typeof(BattleStrategyUITask).Name)
 {
 	private BattleStrategyUIController m_battleStrategyUICtrl;
 
@@ -39,13 +39,13 @@ public sealed class BattleStrategyUITask(string _1) : UITask(typeof(BattleStrate
 
 	public static BattleStrategyUITask StartUITask()
 	{
-		UIIntent uIIntent = new UIIntent(typeof(BattleStrategyUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntent) as BattleStrategyUITask;
+		UIIntent p = new UIIntent(typeof(BattleStrategyUITask).Name);
+		return UIManager.Instance.StartUITask(p) as BattleStrategyUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -58,9 +58,9 @@ public sealed class BattleStrategyUITask(string _1) : UITask(typeof(BattleStrate
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -105,7 +105,7 @@ public sealed class BattleStrategyUITask(string _1) : UITask(typeof(BattleStrate
 
 	protected override void UpdateView()
 	{
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024gdd();
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = Singleton<BattleManager>.Instance.mainBattle._0024ied();
 		m_battleStrategyUICtrl.ShowUI(configDataBattleSceneInfo?.Strategy ?? 0);
 	}
 

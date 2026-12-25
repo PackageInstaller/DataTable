@@ -36,7 +36,7 @@ public class RotaryTableRewardRecordUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_itemPool.EventOnPoolObjectCreated += OnRecordItemCreate;
 		m_itemPool.CreatePools();
-		m_itemPrefabObj.SetActiveSafely(_1: false);
+		m_itemPrefabObj.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -45,9 +45,9 @@ public class RotaryTableRewardRecordUIController : UIControllerBase
 		m_recordList.Clear();
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
@@ -58,34 +58,34 @@ public class RotaryTableRewardRecordUIController : UIControllerBase
 		m_scrollView.RefillCells();
 	}
 
-	private void OnRecordItemCreate(string _1, GameObject _1)
+	private void OnRecordItemCreate(string p1, GameObject p2)
 	{
-		GameObjectUtility.AddControllerToGameObject<RotaryTableRewardRecordItemController>(_1).EventOnUIItemUpdate = OnRecordItemUpdate;
+		GameObjectUtility.AddControllerToGameObject<RotaryTableRewardRecordItemController>(p2).EventOnUIItemUpdate = OnRecordItemUpdate;
 	}
 
-	private void OnRecordItemUpdate(RotaryTableRewardRecordItemController _1)
+	private void OnRecordItemUpdate(RotaryTableRewardRecordItemController p1)
 	{
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			_1.UpdateView(m_recordList.GetValueSafely(_1.ItemIndex));
+			p1.UpdateView(m_recordList.GetValueSafely(p1.ItemIndex));
 		}
 	}
 
 	private void UpdateRecord()
 	{
-		List<DiceHistoryInfo> collection = GameStaticVar.gamePlayer._0024GQD();
+		List<DiceHistoryInfo> collection = GameStaticVar.gamePlayer._0024IRD();
 		m_recordList.Clear();
 		m_recordList.AddRange(collection);
 		m_recordList.Sort(recordSortor);
 	}
 
-	private int recordSortor(DiceHistoryInfo _1, DiceHistoryInfo _1)
+	private int recordSortor(DiceHistoryInfo p1, DiceHistoryInfo p2)
 	{
-		if (_1.RewardTime > _1.RewardTime)
+		if (p1.RewardTime > p2.RewardTime)
 		{
 			return -1;
 		}
-		if (_1.RewardTime == _1.RewardTime)
+		if (p1.RewardTime == p2.RewardTime)
 		{
 			return 0;
 		}

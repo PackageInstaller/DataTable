@@ -64,62 +64,62 @@ public class WuDaoCupSectItemUIController : UIControllerBase
 		m_heroSetBtn.OnClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(WuDaoCupSectItemData _1)
+	public void UpdateItem(WuDaoCupSectItemData p1)
 	{
-		m_itemData = _1;
-		if (_1 == null)
+		m_itemData = p1;
+		if (p1 == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
-		m_nameText.SetTextSafely(_1.SectConfig.Name);
-		m_icon.SetSpriteSafely(AssetUtility.GetSprite(_1.SectConfig.Icon));
+		gameObject.SetActiveSafely(p2: true);
+		m_nameText.SetTextSafely(p1.SectConfig.Name);
+		m_icon.SetSpriteSafely(AssetUtility.GetSprite(p1.SectConfig.Icon));
 		if (m_stateCtrl != null)
 		{
-			m_stateCtrl.SetToUIStateExtra(GetHeadState(_1));
+			m_stateCtrl.SetToUIStateExtra(GetHeadState(p1));
 		}
 		if (m_championStateCtrl != null)
 		{
-			m_championStateCtrl.SetToUIStateExtra(IsShowChampionTag(_1) ? "LeiZhu" : "JinYong");
+			m_championStateCtrl.SetToUIStateExtra(IsShowChampionTag(p1) ? "LeiZhu" : "JinYong");
 		}
 		UpdateBanJobIcons(m_itemData.SectConfig.BannedCareers);
-		UpdateChampionInfo(_1.ChampionCharId);
+		UpdateChampionInfo(p1.ChampionCharId);
 	}
 
-	public void PlayLevelUpEffect(bool _1)
+	public void PlayLevelUpEffect(bool p1)
 	{
-		m_light.SetActiveSafely(!_1);
+		m_light.SetActiveSafely(!p1);
 	}
 
-	private void UpdateChampionInfo(int _1)
+	private void UpdateChampionInfo(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return;
 		}
-		m_headImage.SetSpriteSafely(UIUtility.GetHeadIconWithSkin(_1));
-		if (GameStaticVar.gamePlayer._0024qmD(_1) is StaticActor staticActor)
+		m_headImage.SetSpriteSafely(UIUtility.GetHeadIconWithSkin(p1));
+		if (GameStaticVar.gamePlayer._0024snD(p1) is StaticActor staticActor)
 		{
-			m_levelText.SetTextSafely(staticActor._0024bFC());
+			m_levelText.SetTextSafely(staticActor._0024WgC());
 			ActorSignCareerCtrl.SetInfo(staticActor, m_jobDummy);
-			List<int> list = staticActor._0024wJC();
+			List<int> list = staticActor._0024TKC();
 			if (!list.IsNullOrEmpty())
 			{
 				ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(list.get_Item(0));
 				m_battleAssist.SetSpriteSafely(AssetUtility.GetSprite(configDataBattleAssistInfo.Icon));
-				m_battleAssist.SetActiveSafely(_1: true);
+				m_battleAssist.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_battleAssist.SetActiveSafely(_1: false);
+				m_battleAssist.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	private void UpdateBanJobIcons(IList<int> _1)
+	private void UpdateBanJobIcons(IList<int> p1)
 	{
-		int num = _1?.Count ?? 0;
+		int num = p1?.Count ?? 0;
 		EnsureBanJobItemCount(num);
 		for (int i = 0; i < m_banJobImageList.Count; i++)
 		{
@@ -132,7 +132,7 @@ public class WuDaoCupSectItemUIController : UIControllerBase
 			image.transform.parent.gameObject.SetActiveSafely(flag);
 			if (flag)
 			{
-				ConfigDataCareerShowInfo careerShowInfo = ConfigDataLoader.Instance.GetCareerShowInfo((CareerType)_1.get_Item(i));
+				ConfigDataCareerShowInfo careerShowInfo = ConfigDataLoader.Instance.GetCareerShowInfo((CareerType)p1.get_Item(i));
 				flag = careerShowInfo != null;
 				image.transform.parent.gameObject.SetActiveSafely(flag);
 				if (flag)
@@ -143,7 +143,7 @@ public class WuDaoCupSectItemUIController : UIControllerBase
 		}
 	}
 
-	private void EnsureBanJobItemCount(int _1)
+	private void EnsureBanJobItemCount(int p1)
 	{
 		if (m_banJobImage == null)
 		{
@@ -158,7 +158,7 @@ public class WuDaoCupSectItemUIController : UIControllerBase
 		{
 			return;
 		}
-		while (m_banJobImageList.Count < _1)
+		while (m_banJobImageList.Count < p1)
 		{
 			GameObject gameObject = UnityEngine.Object.Instantiate(parent.gameObject, parent.parent);
 			gameObject.name = $"{parent.name}_{m_banJobImageList.Count}";
@@ -167,19 +167,19 @@ public class WuDaoCupSectItemUIController : UIControllerBase
 			Image image = ((transform != null) ? transform.GetComponent<Image>() : null);
 			if (image == null)
 			{
-				gameObject.SetActiveSafely(_1: false);
+				gameObject.SetActiveSafely(p2: false);
 			}
 			m_banJobImageList.Add(image);
 		}
 	}
 
-	private string GetHeadState(WuDaoCupSectItemData _1)
+	private string GetHeadState(WuDaoCupSectItemData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return "None";
 		}
-		return _1.Status switch
+		return p1.Status switch
 		{
 			WuDaoCupSectStatus.ChampionSet => "HeadGroup", 
 			WuDaoCupSectStatus.Finished => "Empty", 
@@ -187,13 +187,13 @@ public class WuDaoCupSectItemUIController : UIControllerBase
 		};
 	}
 
-	private bool IsShowChampionTag(WuDaoCupSectItemData _1)
+	private bool IsShowChampionTag(WuDaoCupSectItemData p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Status != WuDaoCupSectStatus.ChampionSet)
+			if (p1.Status != WuDaoCupSectStatus.ChampionSet)
 			{
-				return _1.Status == WuDaoCupSectStatus.Finished;
+				return p1.Status == WuDaoCupSectStatus.Finished;
 			}
 			return true;
 		}

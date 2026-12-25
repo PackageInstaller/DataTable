@@ -74,24 +74,24 @@ public class TaiWuMapMoveLineBodyGraphic : MaskableGraphic
 
 	private int RemainingPointCount => m_pathLocalPositions.Count - m_activePointIndex;
 
-	public void SetPath(IList<Vector3> _1, int _1, Vector3 _1)
+	public void SetPath(IList<Vector3> p1, int p2, Vector3 p3)
 	{
 		m_pathLocalPositions.Clear();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p1.Count; i++)
 			{
-				m_pathLocalPositions.Add(_1.get_Item(i));
+				m_pathLocalPositions.Add(p1.get_Item(i));
 			}
 		}
-		m_activePointIndex = Mathf.Clamp(_1, 0, Mathf.Max(0, m_pathLocalPositions.Count - 1));
-		m_lineHeadLocalPosition = _1;
+		m_activePointIndex = Mathf.Clamp(p2, 0, Mathf.Max(0, m_pathLocalPositions.Count - 1));
+		m_lineHeadLocalPosition = p3;
 		SetVerticesDirty();
 	}
 
-	public void SetLineHead(Vector3 _1)
+	public void SetLineHead(Vector3 p1)
 	{
-		m_lineHeadLocalPosition = _1;
+		m_lineHeadLocalPosition = p1;
 		SetVerticesDirty();
 	}
 
@@ -103,9 +103,9 @@ public class TaiWuMapMoveLineBodyGraphic : MaskableGraphic
 		SetVerticesDirty();
 	}
 
-	protected override void OnPopulateMesh(VertexHelper _1)
+	protected override void OnPopulateMesh(VertexHelper p1)
 	{
-		_1.Clear();
+		p1.Clear();
 		int remainingPointCount = RemainingPointCount;
 		if (remainingPointCount <= 1 || m_bodySprite == null)
 		{
@@ -114,31 +114,31 @@ public class TaiWuMapMoveLineBodyGraphic : MaskableGraphic
 		Color32 color = this.color;
 		Vector4 outerUV = DataUtility.GetOuterUV(m_bodySprite);
 		bool flag = CanDrawCorner();
-		Vector4 vector = (flag ? DataUtility.GetOuterUV(m_cornerSprite) : Vector4.zero);
+		Vector4 p2 = (flag ? DataUtility.GetOuterUV(m_cornerSprite) : Vector4.zero);
 		int num = remainingPointCount - 2;
 		while (num >= 1)
 		{
 			int num2 = FindStableBodyRunStart(num);
-			AddStableBodyRun(_1, num2, num + 1, flag, outerUV, color);
+			AddStableBodyRun(p1, num2, num + 1, flag, outerUV, color);
 			num = num2 - 1;
 		}
-		AddBodySegment(_1, 0, flag, outerUV, color);
+		AddBodySegment(p1, 0, flag, outerUV, color);
 		if (flag)
 		{
 			for (int num3 = remainingPointCount - 2; num3 >= 1; num3--)
 			{
-				AddCorner(_1, num3, vector, color);
+				AddCorner(p1, num3, p2, color);
 			}
 		}
 	}
 
-	private Vector2 GetRemainingPoint(int _1)
+	private Vector2 GetRemainingPoint(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return m_lineHeadLocalPosition;
 		}
-		int num = m_activePointIndex + _1;
+		int num = m_activePointIndex + p1;
 		if (num < 0 || num >= m_pathLocalPositions.Count)
 		{
 			return Vector2.zero;
@@ -146,9 +146,9 @@ public class TaiWuMapMoveLineBodyGraphic : MaskableGraphic
 		return m_pathLocalPositions.get_Item(num);
 	}
 
-	private Vector2 GetStablePathPoint(int _1)
+	private Vector2 GetStablePathPoint(int p1)
 	{
-		int num = m_activePointIndex + _1;
+		int num = m_activePointIndex + p1;
 		if (num < 0 || num >= m_pathLocalPositions.Count)
 		{
 			return Vector2.zero;
@@ -169,29 +169,29 @@ public class TaiWuMapMoveLineBodyGraphic : MaskableGraphic
 		return m_bodySprite.texture == m_cornerSprite.texture;
 	}
 
-	private void AddBodySegment(VertexHelper _1, int _1, bool _1, Vector4 _1, Color32 _1)
+	private void AddBodySegment(VertexHelper p1, int p2, bool p3, Vector4 p4, Color32 p5)
 	{
-		Vector2 remainingPoint = GetRemainingPoint(_1);
-		Vector2 remainingPoint2 = GetRemainingPoint(_1 + 1);
-		Vector2 stablePathPoint = GetStablePathPoint(_1);
-		Vector2 stablePathPoint2 = GetStablePathPoint(_1 + 1);
-		if (TryGetDirection(stablePathPoint, stablePathPoint2, out var _2, out var _))
+		Vector2 remainingPoint = GetRemainingPoint(p2);
+		Vector2 remainingPoint2 = GetRemainingPoint(p2 + 1);
+		Vector2 stablePathPoint = GetStablePathPoint(p2);
+		Vector2 stablePathPoint2 = GetStablePathPoint(p2 + 1);
+		if (TryGetDirection(stablePathPoint, stablePathPoint2, out var p6, out var _))
 		{
-			if (_1 && _1 > 0 && IsCornerAt(_1))
+			if (p3 && p2 > 0 && IsCornerAt(p2))
 			{
-				remainingPoint += _2 * GetCornerBodyReserve();
+				remainingPoint += p6 * GetCornerBodyReserve();
 			}
-			if (_1 && _1 + 1 < RemainingPointCount - 1 && IsCornerAt(_1 + 1))
+			if (p3 && p2 + 1 < RemainingPointCount - 1 && IsCornerAt(p2 + 1))
 			{
-				remainingPoint2 -= _2 * GetCornerBodyReserve();
+				remainingPoint2 -= p6 * GetCornerBodyReserve();
 			}
-			AddBodyTiles(_1, remainingPoint, remainingPoint2, _1, _1);
+			AddBodyTiles(p1, remainingPoint, remainingPoint2, p4, p5);
 		}
 	}
 
-	private int FindStableBodyRunStart(int _1)
+	private int FindStableBodyRunStart(int p1)
 	{
-		int num = _1;
+		int num = p1;
 		while (num > 1 && IsStraightContinuationAt(num))
 		{
 			num--;
@@ -199,172 +199,172 @@ public class TaiWuMapMoveLineBodyGraphic : MaskableGraphic
 		return num;
 	}
 
-	private void AddStableBodyRun(VertexHelper _1, int _1, int _1, bool _1, Vector4 _1, Color32 _1)
+	private void AddStableBodyRun(VertexHelper p1, int p2, int p3, bool p4, Vector4 p5, Color32 p6)
 	{
-		if (_1 < 1 || _1 <= _1)
+		if (p2 < 1 || p3 <= p2)
 		{
 			return;
 		}
-		Vector2 stablePathPoint = GetStablePathPoint(_1);
-		Vector2 stablePathPoint2 = GetStablePathPoint(_1);
-		if (TryGetDirection(stablePathPoint, stablePathPoint2, out var _2, out var _))
+		Vector2 stablePathPoint = GetStablePathPoint(p2);
+		Vector2 stablePathPoint2 = GetStablePathPoint(p3);
+		if (TryGetDirection(stablePathPoint, stablePathPoint2, out var p7, out var _))
 		{
-			if (_1 && _1 > 0 && IsCornerAt(_1))
+			if (p4 && p2 > 0 && IsCornerAt(p2))
 			{
-				stablePathPoint += _2 * GetCornerBodyReserve();
+				stablePathPoint += p7 * GetCornerBodyReserve();
 			}
-			if (_1 && _1 < RemainingPointCount - 1 && IsCornerAt(_1))
+			if (p4 && p3 < RemainingPointCount - 1 && IsCornerAt(p3))
 			{
-				stablePathPoint2 -= _2 * GetCornerBodyReserve();
+				stablePathPoint2 -= p7 * GetCornerBodyReserve();
 			}
-			AddBodyTiles(_1, stablePathPoint, stablePathPoint2, _1, _1);
+			AddBodyTiles(p1, stablePathPoint, stablePathPoint2, p5, p6);
 		}
 	}
 
-	private void AddBodyTiles(VertexHelper _1, Vector2 _1, Vector2 _1, Vector4 _1, Color32 _1)
+	private void AddBodyTiles(VertexHelper p1, Vector2 p2, Vector2 p3, Vector4 p4, Color32 p5)
 	{
-		if (TryGetDirection(_1, _1, out var _2, out var _3))
+		if (TryGetDirection(p2, p3, out var p6, out var p7))
 		{
 			float bodyTileLength = GetBodyTileLength();
-			int num = Mathf.Max(1, Mathf.FloorToInt(_3 / bodyTileLength)) - 1;
+			int num = Mathf.Max(1, Mathf.FloorToInt(p7 / bodyTileLength)) - 1;
 			float num2 = 0f;
 			for (int i = 0; i < num; i++)
 			{
-				AddBodyQuad(_1, _1 + _2 * num2, _1 + _2 * (num2 + bodyTileLength), _1, _1);
+				AddBodyQuad(p1, p2 + p6 * num2, p2 + p6 * (num2 + bodyTileLength), p4, p5);
 				num2 += bodyTileLength;
 			}
-			if (_3 - num2 > 0.001f)
+			if (p7 - num2 > 0.001f)
 			{
-				AddBodyQuad(_1, _1 + _2 * num2, _1, _1, _1);
+				AddBodyQuad(p1, p2 + p6 * num2, p3, p4, p5);
 			}
 		}
 	}
 
-	private void AddBodyQuad(VertexHelper _1, Vector2 _1, Vector2 _1, Vector4 _1, Color32 _1)
+	private void AddBodyQuad(VertexHelper p1, Vector2 p2, Vector2 p3, Vector4 p4, Color32 p5)
 	{
-		if (TryGetDirection(_1, _1, out var _2, out var _))
+		if (TryGetDirection(p2, p3, out var p6, out var _))
 		{
-			Vector2 vector = new Vector2(0f - _2.y, _2.x) * (GetLineWidth() * 0.5f);
-			AddQuad(_1, _1 - vector, _1 + vector, _1 + vector, _1 - vector, _1, _1);
+			Vector2 vector = new Vector2(0f - p6.y, p6.x) * (GetLineWidth() * 0.5f);
+			AddQuad(p1, p2 - vector, p2 + vector, p3 + vector, p3 - vector, p4, p5);
 		}
 	}
 
-	private void AddCorner(VertexHelper _1, int _1, Vector4 _1, Color32 _1)
+	private void AddCorner(VertexHelper p1, int p2, Vector4 p3, Color32 p4)
 	{
-		if (IsCornerAt(_1))
+		if (IsCornerAt(p2))
 		{
-			Vector2 stablePathPoint = GetStablePathPoint(_1 - 1);
-			Vector2 stablePathPoint2 = GetStablePathPoint(_1);
-			Vector2 stablePathPoint3 = GetStablePathPoint(_1 + 1);
-			if (TryGetDirection(stablePathPoint, stablePathPoint2, out var _2, out var _) && TryGetDirection(stablePathPoint2, stablePathPoint3, out var _4, out var _) && TryGetCornerBasis(_2, _4, out var _6, out var _7))
+			Vector2 stablePathPoint = GetStablePathPoint(p2 - 1);
+			Vector2 stablePathPoint2 = GetStablePathPoint(p2);
+			Vector2 stablePathPoint3 = GetStablePathPoint(p2 + 1);
+			if (TryGetDirection(stablePathPoint, stablePathPoint2, out var p5, out var _) && TryGetDirection(stablePathPoint2, stablePathPoint3, out var p7, out var _) && TryGetCornerBasis(p5, p7, out var p9, out var p10))
 			{
 				float cornerInReserve = GetCornerInReserve();
 				float cornerOutReserve = GetCornerOutReserve();
-				Vector2 vector = stablePathPoint2 + GetCornerOffset(_7);
-				Vector2 vector2 = _6 * (cornerInReserve * 0.5f);
-				Vector2 vector3 = _7 * (cornerOutReserve * 0.5f);
-				AddCornerQuad(_1, vector - vector3 - vector2, vector + vector3 - vector2, vector + vector3 + vector2, vector - vector3 + vector2, _1, _1);
+				Vector2 vector = stablePathPoint2 + GetCornerOffset(p10);
+				Vector2 vector2 = p9 * (cornerInReserve * 0.5f);
+				Vector2 vector3 = p10 * (cornerOutReserve * 0.5f);
+				AddCornerQuad(p1, vector - vector3 - vector2, vector + vector3 - vector2, vector + vector3 + vector2, vector - vector3 + vector2, p3, p4);
 			}
 		}
 	}
 
-	private bool IsCornerAt(int _1)
+	private bool IsCornerAt(int p1)
 	{
-		if (_1 <= 0 || _1 >= RemainingPointCount - 1)
+		if (p1 <= 0 || p1 >= RemainingPointCount - 1)
 		{
 			return false;
 		}
-		Vector2 stablePathPoint = GetStablePathPoint(_1 - 1);
-		Vector2 stablePathPoint2 = GetStablePathPoint(_1);
-		Vector2 stablePathPoint3 = GetStablePathPoint(_1 + 1);
-		if (!TryGetDirection(stablePathPoint, stablePathPoint2, out var _2, out var _) || !TryGetDirection(stablePathPoint2, stablePathPoint3, out var _4, out var _))
+		Vector2 stablePathPoint = GetStablePathPoint(p1 - 1);
+		Vector2 stablePathPoint2 = GetStablePathPoint(p1);
+		Vector2 stablePathPoint3 = GetStablePathPoint(p1 + 1);
+		if (!TryGetDirection(stablePathPoint, stablePathPoint2, out var p2, out var _) || !TryGetDirection(stablePathPoint2, stablePathPoint3, out var p4, out var _))
 		{
 			return false;
 		}
-		return Mathf.Abs(Vector2.Dot(_2, _4)) < 0.99f;
+		return Mathf.Abs(Vector2.Dot(p2, p4)) < 0.99f;
 	}
 
-	private bool IsStraightContinuationAt(int _1)
+	private bool IsStraightContinuationAt(int p1)
 	{
-		if (_1 <= 0 || _1 >= RemainingPointCount - 1)
+		if (p1 <= 0 || p1 >= RemainingPointCount - 1)
 		{
 			return false;
 		}
-		Vector2 stablePathPoint = GetStablePathPoint(_1 - 1);
-		Vector2 stablePathPoint2 = GetStablePathPoint(_1);
-		Vector2 stablePathPoint3 = GetStablePathPoint(_1 + 1);
-		if (!TryGetDirection(stablePathPoint, stablePathPoint2, out var _2, out var _) || !TryGetDirection(stablePathPoint2, stablePathPoint3, out var _4, out var _))
+		Vector2 stablePathPoint = GetStablePathPoint(p1 - 1);
+		Vector2 stablePathPoint2 = GetStablePathPoint(p1);
+		Vector2 stablePathPoint3 = GetStablePathPoint(p1 + 1);
+		if (!TryGetDirection(stablePathPoint, stablePathPoint2, out var p2, out var _) || !TryGetDirection(stablePathPoint2, stablePathPoint3, out var p4, out var _))
 		{
 			return false;
 		}
-		return Vector2.Dot(_2, _4) > 0.99f;
+		return Vector2.Dot(p2, p4) > 0.99f;
 	}
 
-	private static bool TryGetDirection(Vector2 _1, Vector2 _1, out Vector2 _1, out float _1)
+	private static bool TryGetDirection(Vector2 p1, Vector2 p2, out Vector2 p3, out float p4)
 	{
-		Vector2 vector = _1 - _1;
-		_1 = vector.magnitude;
-		if (_1 <= 0.001f)
+		Vector2 vector = p2 - p1;
+		p4 = vector.magnitude;
+		if (p4 <= 0.001f)
 		{
-			_1 = Vector2.zero;
+			p3 = Vector2.zero;
 			return false;
 		}
-		_1 = vector / _1;
+		p3 = vector / p4;
 		return true;
 	}
 
-	private static bool TryGetCornerBasis(Vector2 _1, Vector2 _1, out Vector2 _1, out Vector2 _1)
+	private static bool TryGetCornerBasis(Vector2 p1, Vector2 p2, out Vector2 p3, out Vector2 p4)
 	{
-		_1 += _1;
-		if (_1.sqrMagnitude <= 0.001f)
+		p3 = p1 + p2;
+		if (p3.sqrMagnitude <= 0.001f)
 		{
-			_1 = Vector2.zero;
+			p4 = Vector2.zero;
 			return false;
 		}
-		_1 -= _1;
-		if (_1.sqrMagnitude <= 0.001f)
+		p4 = p2 - p1;
+		if (p4.sqrMagnitude <= 0.001f)
 		{
-			_1 = Vector2.zero;
+			p3 = Vector2.zero;
 			return false;
 		}
-		_1.Normalize();
-		_1.Normalize();
+		p3.Normalize();
+		p4.Normalize();
 		return true;
 	}
 
-	private Vector2 GetCornerOffset(Vector2 _1)
+	private Vector2 GetCornerOffset(Vector2 p1)
 	{
 		if (Mathf.Abs(m_cornerOffset) <= 0.001f)
 		{
 			return Vector2.zero;
 		}
-		return -_1 * m_cornerOffset;
+		return -p1 * m_cornerOffset;
 	}
 
-	private void AddQuad(VertexHelper _1, Vector2 _1, Vector2 _1, Vector2 _1, Vector2 _1, Vector4 _1, Color32 _1)
+	private void AddQuad(VertexHelper p1, Vector2 p2, Vector2 p3, Vector2 p4, Vector2 p5, Vector4 p6, Color32 p7)
 	{
-		int currentVertCount = _1.currentVertCount;
-		_1.AddVert(_1, _1, new Vector2(_1.x, _1.y));
-		_1.AddVert(_1, _1, new Vector2(_1.z, _1.y));
-		_1.AddVert(_1, _1, new Vector2(_1.z, _1.w));
-		_1.AddVert(_1, _1, new Vector2(_1.x, _1.w));
-		_1.AddTriangle(currentVertCount, currentVertCount + 1, currentVertCount + 2);
-		_1.AddTriangle(currentVertCount + 2, currentVertCount + 3, currentVertCount);
+		int currentVertCount = p1.currentVertCount;
+		p1.AddVert(p2, p7, new Vector2(p6.x, p6.y));
+		p1.AddVert(p3, p7, new Vector2(p6.z, p6.y));
+		p1.AddVert(p4, p7, new Vector2(p6.z, p6.w));
+		p1.AddVert(p5, p7, new Vector2(p6.x, p6.w));
+		p1.AddTriangle(currentVertCount, currentVertCount + 1, currentVertCount + 2);
+		p1.AddTriangle(currentVertCount + 2, currentVertCount + 3, currentVertCount);
 	}
 
-	private void AddCornerQuad(VertexHelper _1, Vector2 _1, Vector2 _1, Vector2 _1, Vector2 _1, Vector4 _1, Color32 _1)
+	private void AddCornerQuad(VertexHelper p1, Vector2 p2, Vector2 p3, Vector2 p4, Vector2 p5, Vector4 p6, Color32 p7)
 	{
-		float x = (m_flipCornerUvX ? _1.z : _1.x);
-		float x2 = (m_flipCornerUvX ? _1.x : _1.z);
-		float y = (m_flipCornerUvY ? _1.w : _1.y);
-		float y2 = (m_flipCornerUvY ? _1.y : _1.w);
-		int currentVertCount = _1.currentVertCount;
-		_1.AddVert(_1, _1, new Vector2(x, y));
-		_1.AddVert(_1, _1, new Vector2(x2, y));
-		_1.AddVert(_1, _1, new Vector2(x2, y2));
-		_1.AddVert(_1, _1, new Vector2(x, y2));
-		_1.AddTriangle(currentVertCount, currentVertCount + 1, currentVertCount + 2);
-		_1.AddTriangle(currentVertCount + 2, currentVertCount + 3, currentVertCount);
+		float x = (m_flipCornerUvX ? p6.z : p6.x);
+		float x2 = (m_flipCornerUvX ? p6.x : p6.z);
+		float y = (m_flipCornerUvY ? p6.w : p6.y);
+		float y2 = (m_flipCornerUvY ? p6.y : p6.w);
+		int currentVertCount = p1.currentVertCount;
+		p1.AddVert(p2, p7, new Vector2(x, y));
+		p1.AddVert(p3, p7, new Vector2(x2, y));
+		p1.AddVert(p4, p7, new Vector2(x2, y2));
+		p1.AddVert(p5, p7, new Vector2(x, y2));
+		p1.AddTriangle(currentVertCount, currentVertCount + 1, currentVertCount + 2);
+		p1.AddTriangle(currentVertCount + 2, currentVertCount + 3, currentVertCount);
 	}
 
 	private float GetLineWidth()

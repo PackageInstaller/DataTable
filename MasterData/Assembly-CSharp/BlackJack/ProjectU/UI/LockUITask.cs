@@ -7,7 +7,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class LockUITask(string _1) : UITask(typeof(LockUITask).Name)
+public class LockUITask(string p1) : UITask(typeof(LockUITask).Name)
 {
 	private static LockUITask m_instance;
 
@@ -52,8 +52,8 @@ public class LockUITask(string _1) : UITask(typeof(LockUITask).Name)
 
 	public static LockUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom("LockUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom) is LockUITask result))
+		UIIntentCustom p = new UIIntentCustom("LockUITask");
+		if (!(UIManager.Instance.StartUITask(p) is LockUITask result))
 		{
 			Debug.LogError("start LockUITask error! ");
 			return null;
@@ -61,7 +61,7 @@ public class LockUITask(string _1) : UITask(typeof(LockUITask).Name)
 		return result;
 	}
 
-	public static void ShowLockUI(LockUIType _1 = LockUIType.NetLock, float? _1 = null, float? _1 = null)
+	public static void ShowLockUI(LockUIType p1 = LockUIType.NetLock, float? p2 = null, float? p3 = null)
 	{
 		if (m_instance == null)
 		{
@@ -70,23 +70,23 @@ public class LockUITask(string _1) : UITask(typeof(LockUITask).Name)
 		}
 		Debug.Log("LockUITask ShowLockUI!");
 		int num = 86400;
-		if (_1.HasValue && _1.Value > (float)num)
+		if (p3.HasValue && p3.Value > (float)num)
 		{
-			_1 = num;
+			p3 = num;
 		}
-		if (_1.HasValue && _1.Value > (float)num)
+		if (p2.HasValue && p2.Value > (float)num)
 		{
-			_1 = num;
+			p2 = num;
 		}
-		m_instance.ShowLockType(_1);
-		if (_1.HasValue)
+		m_instance.ShowLockType(p1);
+		if (p2.HasValue)
 		{
-			m_instance.m_delayShowNetTime = _1.Value;
+			m_instance.m_delayShowNetTime = p2.Value;
 		}
-		if (_1.HasValue)
+		if (p3.HasValue)
 		{
-			m_instance.m_delayTime = _1.Value;
-			m_instance.m_delayOutTime = DateTime.Now.AddSeconds(_1.Value);
+			m_instance.m_delayTime = p3.Value;
+			m_instance.m_delayOutTime = DateTime.Now.AddSeconds(p3.Value);
 		}
 	}
 
@@ -110,16 +110,16 @@ public class LockUITask(string _1) : UITask(typeof(LockUITask).Name)
 		return false;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_isInTaskPool = false;
 		m_instance = this;
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1 = null)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2 = null)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -140,7 +140,7 @@ public class LockUITask(string _1) : UITask(typeof(LockUITask).Name)
 			}
 			if (m_mainCtrl != null && m_lockType == LockUIType.NetLock && m_delayShowNetTime <= 0f)
 			{
-				m_mainCtrl.SetNetLockBgActive(_1: true);
+				m_mainCtrl.SetNetLockBgActive(p1: true);
 			}
 			base.OnTick();
 		}
@@ -166,12 +166,12 @@ public class LockUITask(string _1) : UITask(typeof(LockUITask).Name)
 		}
 	}
 
-	private void ShowLockType(LockUIType _1)
+	private void ShowLockType(LockUIType p1)
 	{
-		m_lockType = _1;
+		m_lockType = p1;
 		UpdateLockUI();
-		m_delayTime = ((_1 == LockUIType.None) ? 0f : 10f);
-		m_delayShowNetTime = ((_1 == LockUIType.None) ? 0f : 1.9f);
+		m_delayTime = ((p1 == LockUIType.None) ? 0f : 10f);
+		m_delayShowNetTime = ((p1 == LockUIType.None) ? 0f : 1.9f);
 		m_delayOutTime = DateTime.Now.AddSeconds(m_delayTime);
 	}
 

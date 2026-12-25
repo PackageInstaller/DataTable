@@ -6,18 +6,18 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class SoulPlanDataSection : SoulPlanDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		SoulPlanDataSectionNtf soulPlanDataSectionNtf = _1 as SoulPlanDataSectionNtf;
-		_0024Kcb((ushort)soulPlanDataSectionNtf.Version, (ushort)soulPlanDataSectionNtf.Version);
+		SoulPlanDataSectionNtf soulPlanDataSectionNtf = p1 as SoulPlanDataSectionNtf;
+		_0024PCb((ushort)soulPlanDataSectionNtf.Version, (ushort)soulPlanDataSectionNtf.Version);
 		foreach (ProSoulPlanInfo soulPlanInfo in soulPlanDataSectionNtf.SoulPlanInfos)
 		{
-			m_soulPlanInfoList.Add(PBTransformer._0024efB(soulPlanInfo));
+			m_soulPlanInfoList.Add(PBTransformer._0024LFB(soulPlanInfo));
 		}
 		foreach (ProSoulFilterPlanInfo filterPlanInfo in soulPlanDataSectionNtf.FilterPlanInfos)
 		{
-			m_filterPlanInfos.Add(PBTransformer._0024ffB(filterPlanInfo));
+			m_filterPlanInfos.Add(PBTransformer._0024MFB(filterPlanInfo));
 		}
 	}
 

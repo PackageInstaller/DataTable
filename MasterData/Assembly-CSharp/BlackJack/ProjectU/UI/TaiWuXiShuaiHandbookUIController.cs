@@ -111,27 +111,27 @@ public sealed class TaiWuXiShuaiHandbookUIController : UIControllerBase
 	[AutoBind("./Root/Detail/Mask/BottomGroup/RewardGroup/Item5", AutoBindAttribute.InitState.NotInit, true)]
 	public GameObject m_rewardItem5Root;
 
-	internal void UpdatePanel(int _1, IReadOnlyList<TaiWuXiShuaiHandbookDisplayItem> _1, IReadOnlyList<TaiWuXSHandBookInfo> _1, TaiWuXiShuaiHandbookKey _1, bool _1)
+	internal void UpdatePanel(int p1, IReadOnlyList<TaiWuXiShuaiHandbookDisplayItem> p2, IReadOnlyList<TaiWuXSHandBookInfo> p3, TaiWuXiShuaiHandbookKey p4, bool p5)
 	{
-		m_entryId = _1;
-		m_selectedKey = _1;
-		ResetList(m_items, _1);
-		ResetList(m_rewardInfos, _1);
+		m_entryId = p1;
+		m_selectedKey = p4;
+		ResetList(m_items, p2);
+		ResetList(m_rewardInfos, p3);
 		RefreshProgress();
 		RefreshSelectedDetail();
 		RefreshRewards();
-		RefreshScrollItems(_1);
-		m_gmRoot.SetActiveSafely(_1: false);
+		RefreshScrollItems(p5);
+		m_gmRoot.SetActiveSafely(p2: false);
 	}
 
-	internal UIProcess CreateShowPanelState(bool _1)
+	internal UIProcess CreateShowPanelState(bool p1)
 	{
-		string text = (_1 ? "Show" : "Close");
-		if (!HasState(m_rootState, text))
+		string p2 = (p1 ? "Show" : "Close");
+		if (!HasState(m_rootState, p2))
 		{
 			return null;
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_rootState, text, false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_rootState, p2, p3: false, p4: true));
 	}
 
 	public override void Clear()
@@ -172,11 +172,11 @@ public sealed class TaiWuXiShuaiHandbookUIController : UIControllerBase
 		AddRewardItem(m_rewardItem5Root);
 	}
 
-	private void AddRewardItem(GameObject _1)
+	private void AddRewardItem(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			TaiWuXiShuaiHandbookRewardItemUIController taiWuXiShuaiHandbookRewardItemUIController = GameObjectUtility.AddControllerToGameObject<TaiWuXiShuaiHandbookRewardItemUIController>(_1);
+			TaiWuXiShuaiHandbookRewardItemUIController taiWuXiShuaiHandbookRewardItemUIController = GameObjectUtility.AddControllerToGameObject<TaiWuXiShuaiHandbookRewardItemUIController>(p1);
 			if (!(taiWuXiShuaiHandbookRewardItemUIController == null))
 			{
 				taiWuXiShuaiHandbookRewardItemUIController.ActionOnClick = OnRewardItemClick;
@@ -194,23 +194,23 @@ public sealed class TaiWuXiShuaiHandbookUIController : UIControllerBase
 			m_easyObjectPool.CreatePools();
 			if (m_itemTemplate != null)
 			{
-				m_itemTemplate.SetActiveSafely(_1: false);
+				m_itemTemplate.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!(_1 != "item") && !(_1 == null))
+		if (!(p1 != "item") && !(p2 == null))
 		{
-			TaiWuXiShuaiHandbookItemUIController taiWuXiShuaiHandbookItemUIController = _1.GetComponent<TaiWuXiShuaiHandbookItemUIController>();
+			TaiWuXiShuaiHandbookItemUIController taiWuXiShuaiHandbookItemUIController = p2.GetComponent<TaiWuXiShuaiHandbookItemUIController>();
 			if (taiWuXiShuaiHandbookItemUIController == null)
 			{
-				taiWuXiShuaiHandbookItemUIController = GameObjectUtility.AddControllerToGameObject<TaiWuXiShuaiHandbookItemUIController>(_1);
+				taiWuXiShuaiHandbookItemUIController = GameObjectUtility.AddControllerToGameObject<TaiWuXiShuaiHandbookItemUIController>(p2);
 			}
 			if (!(taiWuXiShuaiHandbookItemUIController == null))
 			{
-				taiWuXiShuaiHandbookItemUIController.Init(taiWuXiShuaiHandbookItemUIController, _1: false);
+				taiWuXiShuaiHandbookItemUIController.Init(taiWuXiShuaiHandbookItemUIController, p2: false);
 				TaiWuXiShuaiHandbookItemUIController taiWuXiShuaiHandbookItemUIController2 = taiWuXiShuaiHandbookItemUIController;
 				taiWuXiShuaiHandbookItemUIController2.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Remove(taiWuXiShuaiHandbookItemUIController2.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnItemNeedFill));
 				TaiWuXiShuaiHandbookItemUIController taiWuXiShuaiHandbookItemUIController3 = taiWuXiShuaiHandbookItemUIController;
@@ -221,15 +221,15 @@ public sealed class TaiWuXiShuaiHandbookUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		TaiWuXiShuaiHandbookItemUIController taiWuXiShuaiHandbookItemUIController = _1 as TaiWuXiShuaiHandbookItemUIController;
+		TaiWuXiShuaiHandbookItemUIController taiWuXiShuaiHandbookItemUIController = p1 as TaiWuXiShuaiHandbookItemUIController;
 		if (!(taiWuXiShuaiHandbookItemUIController == null))
 		{
 			int itemIndex = taiWuXiShuaiHandbookItemUIController.ItemIndex;
 			if (itemIndex < 0 || itemIndex >= m_items.Count)
 			{
-				taiWuXiShuaiHandbookItemUIController.UpdateView(m_entryId, null, _1: false);
+				taiWuXiShuaiHandbookItemUIController.UpdateView(m_entryId, null, p3: false);
 				return;
 			}
 			TaiWuXiShuaiHandbookDisplayItem taiWuXiShuaiHandbookDisplayItem = m_items.get_Item(itemIndex);
@@ -237,7 +237,7 @@ public sealed class TaiWuXiShuaiHandbookUIController : UIControllerBase
 		}
 	}
 
-	private void RefreshScrollItems(bool _1)
+	private void RefreshScrollItems(bool p1)
 	{
 		if (!(m_scrollRect == null))
 		{
@@ -247,8 +247,8 @@ public sealed class TaiWuXiShuaiHandbookUIController : UIControllerBase
 				m_scrollRect.RefillCells();
 				return;
 			}
-			int num = ((!_1) ? Mathf.Clamp(m_scrollRect.StartItemIndex, 0, m_items.Count - 1) : 0);
-			m_scrollRect.RefillCells(num, _1);
+			int p2 = ((!p1) ? Mathf.Clamp(m_scrollRect.StartItemIndex, 0, m_items.Count - 1) : 0);
+			m_scrollRect.RefillCells(p2, p1);
 		}
 	}
 
@@ -264,7 +264,7 @@ public sealed class TaiWuXiShuaiHandbookUIController : UIControllerBase
 	private void RefreshSelectedDetail()
 	{
 		TaiWuXiShuaiHandbookDisplayItem taiWuXiShuaiHandbookDisplayItem = FindSelectedItem();
-		TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = TaiWuXiShuaiViewDataUtility.BuildHandbookDisplayCricketInfo(taiWuXiShuaiHandbookDisplayItem);
+		TaiWuXiShuaiCricketInfo p = TaiWuXiShuaiViewDataUtility.BuildHandbookDisplayCricketInfo(taiWuXiShuaiHandbookDisplayItem);
 		if (m_nameText != null)
 		{
 			m_nameText.text = ((taiWuXiShuaiHandbookDisplayItem == null) ? string.Empty : taiWuXiShuaiHandbookDisplayItem.GetName());
@@ -274,25 +274,25 @@ public sealed class TaiWuXiShuaiHandbookUIController : UIControllerBase
 		{
 			m_storyText.text = BuildStoryText(taiWuXiShuaiHandbookDisplayItem);
 		}
-		RefreshDetailCricketItem(taiWuXiShuaiCricketInfo);
-		RefreshPropertyValues(taiWuXiShuaiCricketInfo);
+		RefreshDetailCricketItem(p);
+		RefreshPropertyValues(p);
 	}
 
-	private void RefreshDetailCricketItem(TaiWuXiShuaiCricketInfo _1)
+	private void RefreshDetailCricketItem(TaiWuXiShuaiCricketInfo p1)
 	{
 		if (!(m_detailCricketItemCtrl == null))
 		{
-			m_detailCricketItemCtrl.Refresh(_1);
-			m_detailCricketItemCtrl.SetInteractable(_1: false);
+			m_detailCricketItemCtrl.Refresh(p1);
+			m_detailCricketItemCtrl.SetInteractable(p1: false);
 		}
 	}
 
-	private void RefreshPropertyValues(TaiWuXiShuaiCricketInfo _1)
+	private void RefreshPropertyValues(TaiWuXiShuaiCricketInfo p1)
 	{
-		TaiWuXiShuaiBattleCore _2 = default;
-		if (_1 != null && TaiWuXiShuaiViewDataUtility.TryBuildDisplayBattleCore(_1, out _2))
+		TaiWuXiShuaiBattleCore p2 = default;
+		if (p1 != null && TaiWuXiShuaiViewDataUtility.TryBuildDisplayBattleCore(p1, out p2))
 		{
-			SetPropertyValues(_2);
+			SetPropertyValues(p2);
 		}
 		else
 		{
@@ -300,20 +300,20 @@ public sealed class TaiWuXiShuaiHandbookUIController : UIControllerBase
 		}
 	}
 
-	private void SetPropertyValues(TaiWuXiShuaiBattleCore? _1)
+	private void SetPropertyValues(TaiWuXiShuaiBattleCore? p1)
 	{
-		SetText(m_hpText, _1.HasValue ? _1.Value.Hp.ToString() : "-");
-		SetText(m_spText, _1.HasValue ? _1.Value.Sp.ToString() : "-");
-		SetText(m_biteText, _1.HasValue ? _1.Value.Bite.ToString() : "-");
-		SetText(m_vigorText, _1.HasValue ? _1.Value.Vigor.ToString() : "-");
-		SetText(m_strengthText, _1.HasValue ? _1.Value.Strength.ToString() : "-");
+		SetText(m_hpText, p1.HasValue ? p1.Value.Hp.ToString() : "-");
+		SetText(m_spText, p1.HasValue ? p1.Value.Sp.ToString() : "-");
+		SetText(m_biteText, p1.HasValue ? p1.Value.Bite.ToString() : "-");
+		SetText(m_vigorText, p1.HasValue ? p1.Value.Vigor.ToString() : "-");
+		SetText(m_strengthText, p1.HasValue ? p1.Value.Strength.ToString() : "-");
 	}
 
-	private void RefreshQualityState(TaiWuXiShuaiHandbookDisplayItem _1)
+	private void RefreshQualityState(TaiWuXiShuaiHandbookDisplayItem p1)
 	{
 		if (!(m_qualityText == null))
 		{
-			bool flag = _1 != null;
+			bool flag = p1 != null;
 			m_qualityText.SetActiveSafely(flag);
 			if (!flag)
 			{
@@ -322,9 +322,9 @@ public sealed class TaiWuXiShuaiHandbookUIController : UIControllerBase
 			}
 			else
 			{
-				ConfigDataTaiWuXiShuaiIGradeInfo configDataTaiWuXiShuaiIGradeInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiIGradeInfo(_1.GetGrade());
-				m_qualityText.text = ((configDataTaiWuXiShuaiIGradeInfo == null) ? _1.GetGrade().ToString() : configDataTaiWuXiShuaiIGradeInfo.GradeName);
-				m_qualityText.color = (TryParseColor((configDataTaiWuXiShuaiIGradeInfo == null) ? string.Empty : configDataTaiWuXiShuaiIGradeInfo.DisplayColor, out var _2) ? _2 : Color.white);
+				ConfigDataTaiWuXiShuaiIGradeInfo configDataTaiWuXiShuaiIGradeInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiIGradeInfo(p1.GetGrade());
+				m_qualityText.text = ((configDataTaiWuXiShuaiIGradeInfo == null) ? p1.GetGrade().ToString() : configDataTaiWuXiShuaiIGradeInfo.GradeName);
+				m_qualityText.color = (TryParseColor((configDataTaiWuXiShuaiIGradeInfo == null) ? string.Empty : configDataTaiWuXiShuaiIGradeInfo.DisplayColor, out var p2) ? p2 : Color.white);
 			}
 		}
 	}
@@ -332,15 +332,15 @@ public sealed class TaiWuXiShuaiHandbookUIController : UIControllerBase
 	private void RefreshRewards()
 	{
 		int collectedHandbookCount = TaiWuXiShuaiViewDataUtility.GetCollectedHandbookCount(m_entryId);
-		int num = 0;
+		int p = 0;
 		for (int i = 0; i < m_rewardItemCtrls.Count; i++)
 		{
 			TaiWuXSHandBookInfo taiWuXSHandBookInfo = ((i < m_rewardInfos.Count) ? m_rewardInfos.get_Item(i) : null);
-			TaiWuXiShuaiHandbookRewardState taiWuXiShuaiHandbookRewardState = ((taiWuXSHandBookInfo != null) ? TaiWuXiShuaiViewDataUtility.GetHandbookRewardState(m_entryId, taiWuXSHandBookInfo) : TaiWuXiShuaiHandbookRewardState.Normal);
-			m_rewardItemCtrls.get_Item(i).Refresh(taiWuXSHandBookInfo, taiWuXiShuaiHandbookRewardState, collectedHandbookCount, num);
+			TaiWuXiShuaiHandbookRewardState p2 = ((taiWuXSHandBookInfo != null) ? TaiWuXiShuaiViewDataUtility.GetHandbookRewardState(m_entryId, taiWuXSHandBookInfo) : TaiWuXiShuaiHandbookRewardState.Normal);
+			m_rewardItemCtrls.get_Item(i).Refresh(taiWuXSHandBookInfo, p2, collectedHandbookCount, p);
 			if (taiWuXSHandBookInfo != null)
 			{
-				num = taiWuXSHandBookInfo.XiShuaiNum;
+				p = taiWuXSHandBookInfo.XiShuaiNum;
 			}
 		}
 	}
@@ -361,23 +361,23 @@ public sealed class TaiWuXiShuaiHandbookUIController : UIControllerBase
 		return m_items.get_Item(0);
 	}
 
-	private static string BuildStoryText(TaiWuXiShuaiHandbookDisplayItem _1)
+	private static string BuildStoryText(TaiWuXiShuaiHandbookDisplayItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
-		return _1.GetPoemText();
+		return p1.GetPoemText();
 	}
 
-	private void OnHandbookItemClick(TaiWuXiShuaiHandbookDisplayItem _1, GameObject _1)
+	private void OnHandbookItemClick(TaiWuXiShuaiHandbookDisplayItem p1, GameObject p2)
 	{
-		ActionOnHandbookItemClick?.Invoke(_1, _1);
+		ActionOnHandbookItemClick?.Invoke(p1, p2);
 	}
 
-	private void OnRewardItemClick(TaiWuXSHandBookInfo _1, GameObject _1)
+	private void OnRewardItemClick(TaiWuXSHandBookInfo p1, GameObject p2)
 	{
-		ActionOnRewardClick?.Invoke(_1, _1);
+		ActionOnRewardClick?.Invoke(p1, p2);
 	}
 
 	private void ClearItemPool()
@@ -428,50 +428,50 @@ public sealed class TaiWuXiShuaiHandbookUIController : UIControllerBase
 		m_entryId = 0;
 	}
 
-	private static void ResetList<T>(List<T> _1, IReadOnlyList<T> _1)
+	private static void ResetList<T>(List<T> p1, IReadOnlyList<T> p2)
 	{
-		_1.Clear();
-		if (_1 != null)
+		p1.Clear();
+		if (p2 != null)
 		{
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p2.Count; i++)
 			{
-				_1.Add(_1.get_Item(i));
+				p1.Add(p2.get_Item(i));
 			}
 		}
 	}
 
-	private static void SetText(Text _1, string _1)
+	private static void SetText(Text p1, string p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.text = _1 ?? string.Empty;
+			p1.text = p2 ?? string.Empty;
 		}
 	}
 
-	private static void SetState(CommonUIStateController _1, string _1)
+	private static void SetState(CommonUIStateController p1, string p2)
 	{
-		if (HasState(_1, _1))
+		if (HasState(p1, p2))
 		{
-			_1.SetToUIStateExtra(_1);
+			p1.SetToUIStateExtra(p2);
 		}
 	}
 
-	private static bool HasState(CommonUIStateController _1, string _1)
+	private static bool HasState(CommonUIStateController p1, string p2)
 	{
-		if (_1 != null && !string.IsNullOrEmpty(_1))
+		if (p1 != null && !string.IsNullOrEmpty(p2))
 		{
-			return _1.GetUIStateDescByName(_1) != null;
+			return p1.GetUIStateDescByName(p2) != null;
 		}
 		return false;
 	}
 
-	private static bool TryParseColor(string _1, out Color _1)
+	private static bool TryParseColor(string p1, out Color p2)
 	{
-		_1 = Color.white;
-		if (string.IsNullOrEmpty(_1))
+		p2 = Color.white;
+		if (string.IsNullOrEmpty(p1))
 		{
 			return false;
 		}
-		return ColorUtility.TryParseHtmlString((_1.get_Chars(0) == '#') ? _1 : ("#" + _1), out _1);
+		return ColorUtility.TryParseHtmlString((p1.get_Chars(0) == '#') ? p1 : ("#" + p1), out p2);
 	}
 }

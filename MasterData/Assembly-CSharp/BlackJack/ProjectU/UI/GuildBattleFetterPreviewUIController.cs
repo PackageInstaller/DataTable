@@ -28,12 +28,12 @@ public class GuildBattleFetterPreviewUIController : UIControllerBase
 	public void Init()
 	{
 		m_itemPool.Setup(m_item, m_itemRoot);
-		m_item.SetActiveSafely(_1: false);
+		m_item.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateItem(List<int> _1)
+	public void UpdateItem(List<int> p1)
 	{
-		List<int> fetterIdList = GuildBattleUtil.GetFetterIdList(_1);
+		List<int> fetterIdList = GuildBattleUtil.GetFetterIdList(p1);
 		Dictionary<GuildBattleFetterAttrType, ConfigDataGuildBattleFetterInfo> dictionary = new Dictionary<GuildBattleFetterAttrType, ConfigDataGuildBattleFetterInfo>();
 		foreach (int item in fetterIdList)
 		{
@@ -59,9 +59,9 @@ public class GuildBattleFetterPreviewUIController : UIControllerBase
 		m_itemPool.Deactive();
 		for (int i = 0; i < m_fetterInfoList.Count; i++)
 		{
-			bool  = false;
-			GuildBattleFetterPreviewItemUIController guildBattleFetterPreviewItemUIController = m_itemPool.Allocate(out );
-			if ()
+			bool p = false;
+			GuildBattleFetterPreviewItemUIController guildBattleFetterPreviewItemUIController = m_itemPool.Allocate(out p);
+			if (p)
 			{
 				guildBattleFetterPreviewItemUIController.Init();
 			}
@@ -69,8 +69,8 @@ public class GuildBattleFetterPreviewUIController : UIControllerBase
 		}
 	}
 
-	public void ShowOrHideItem(bool _1)
+	public void ShowOrHideItem(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 }

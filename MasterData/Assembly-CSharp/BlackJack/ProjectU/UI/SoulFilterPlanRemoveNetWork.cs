@@ -7,9 +7,9 @@ internal class SoulFilterPlanRemoveNetWork : NetWorkTaskBase
 {
 	private int m_index;
 
-	public SoulFilterPlanRemoveNetWork(int _1)
+	public SoulFilterPlanRemoveNetWork(int p1)
 	{
-		m_index = _1;
+		m_index = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -40,9 +40,9 @@ internal class SoulFilterPlanRemoveNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -14,8 +14,8 @@ public class ArenaShiLunMissionUIData
 
 	public bool IsReceived;
 
-	public bool IsRewardLocked(DateTime _1)
+	public bool IsRewardLocked(DateTime p1)
 	{
-		return RewardLockTime > _1;
+		return RewardLockTime > p1;
 	}
 }

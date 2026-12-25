@@ -114,16 +114,16 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleMapFxInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUnrealSeaCTriditionalStyleMapFxInfo(ConfigDataUnrealSeaCTriditionalStyleMapFxInfo _1)
+	public ConfigDataUnrealSeaCTriditionalStyleMapFxInfo(ConfigDataUnrealSeaCTriditionalStyleMapFxInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		SettingId_ = _1.SettingId_;
-		Type_ = _1.Type_;
-		ShowCond_ = _1.ShowCond_.Clone();
-		HideCond_ = _1.HideCond_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		SettingId_ = p1.SettingId_;
+		Type_ = p1.Type_;
+		ShowCond_ = p1.ShowCond_.Clone();
+		HideCond_ = p1.HideCond_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,47 +133,47 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleMapFxInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUnrealSeaCTriditionalStyleMapFxInfo);
+		return Equals(p1 as ConfigDataUnrealSeaCTriditionalStyleMapFxInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUnrealSeaCTriditionalStyleMapFxInfo _1)
+	public bool Equals(ConfigDataUnrealSeaCTriditionalStyleMapFxInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (SettingId != _1.SettingId)
+		if (SettingId != p1.SettingId)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (!ShowCond_.Equals(_1.ShowCond_))
+		if (!ShowCond_.Equals(p1.ShowCond_))
 		{
 			return false;
 		}
-		if (!HideCond_.Equals(_1.HideCond_))
+		if (!HideCond_.Equals(p1.HideCond_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,33 +212,33 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleMapFxInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (SettingId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SettingId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SettingId);
 		}
 		if (Type != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Type);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Type);
 		}
-		ShowCond_.WriteTo(_1, _repeated_ShowCond_codec);
-		HideCond_.WriteTo(_1, _repeated_HideCond_codec);
+		ShowCond_.WriteTo(p1, _repeated_ShowCond_codec);
+		HideCond_.WriteTo(p1, _repeated_HideCond_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,32 +272,32 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleMapFxInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUnrealSeaCTriditionalStyleMapFxInfo _1)
+	public void MergeFrom(ConfigDataUnrealSeaCTriditionalStyleMapFxInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Name.Length != 0)
+		if (p1.Name.Length != 0)
 		{
-			Name = _1.Name;
+			Name = p1.Name;
 		}
-		if (_1.SettingId != 0)
+		if (p1.SettingId != 0)
 		{
-			SettingId = _1.SettingId;
+			SettingId = p1.SettingId;
 		}
-		if (_1.Type != 0)
+		if (p1.Type != 0)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
 		if (ShowCond_ == CommonFields.DefaultConditionInfos)
 		{
 			ShowCond_ = CommonFields.TempConditionInfos;
-			ShowCond_.Add(_1.ShowCond_);
+			ShowCond_.Add(p1.ShowCond_);
 			if (ShowCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -309,12 +309,12 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleMapFxInfo : IMessage<Con
 		}
 		else
 		{
-			ShowCond_.Add(_1.ShowCond_);
+			ShowCond_.Add(p1.ShowCond_);
 		}
 		if (HideCond_ == CommonFields.DefaultConditionInfos)
 		{
 			HideCond_ = CommonFields.TempConditionInfos;
-			HideCond_.Add(_1.HideCond_);
+			HideCond_.Add(p1.HideCond_);
 			if (HideCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -326,39 +326,39 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleMapFxInfo : IMessage<Con
 		}
 		else
 		{
-			HideCond_.Add(_1.HideCond_);
+			HideCond_.Add(p1.HideCond_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				SettingId = _1.ReadInt32();
+				SettingId = p1.ReadInt32();
 				break;
 			case 40u:
-				Type = _1.ReadInt32();
+				Type = p1.ReadInt32();
 				break;
 			case 50u:
 				if (ShowCond_ == CommonFields.DefaultConditionInfos)
 				{
 					ShowCond_ = CommonFields.TempConditionInfos;
-					ShowCond_.AddEntriesFrom(_1, _repeated_ShowCond_codec);
+					ShowCond_.AddEntriesFrom(p1, _repeated_ShowCond_codec);
 					if (ShowCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -370,14 +370,14 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleMapFxInfo : IMessage<Con
 				}
 				else
 				{
-					ShowCond_.AddEntriesFrom(_1, _repeated_ShowCond_codec);
+					ShowCond_.AddEntriesFrom(p1, _repeated_ShowCond_codec);
 				}
 				break;
 			case 58u:
 				if (HideCond_ == CommonFields.DefaultConditionInfos)
 				{
 					HideCond_ = CommonFields.TempConditionInfos;
-					HideCond_.AddEntriesFrom(_1, _repeated_HideCond_codec);
+					HideCond_.AddEntriesFrom(p1, _repeated_HideCond_codec);
 					if (HideCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -389,7 +389,7 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleMapFxInfo : IMessage<Con
 				}
 				else
 				{
-					HideCond_.AddEntriesFrom(_1, _repeated_HideCond_codec);
+					HideCond_.AddEntriesFrom(p1, _repeated_HideCond_codec);
 				}
 				break;
 			}

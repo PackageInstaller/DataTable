@@ -18,8 +18,8 @@ public class BattleResultCTriditionalStyle : BattleResultLocal
 	protected override void OnInit()
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		m_entryId = gamePlayer._0024DlD();
-		m_levelId = gamePlayer._0024elD();
+		m_entryId = gamePlayer._0024FmD();
+		m_levelId = gamePlayer._0024gmD();
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -35,9 +35,9 @@ public class BattleResultCTriditionalStyle : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		CTriditionalStyleStartBattleNetTask cTriditionalStyleStartBattleNetTask = _1 as CTriditionalStyleStartBattleNetTask;
+		CTriditionalStyleStartBattleNetTask cTriditionalStyleStartBattleNetTask = p1 as CTriditionalStyleStartBattleNetTask;
 		HandleRestartBattleNetTask(cTriditionalStyleStartBattleNetTask.IsNetworkError, cTriditionalStyleStartBattleNetTask.Result);
 	}
 

@@ -28,28 +28,28 @@ public class DelegateShopPreviewLevelItemUIController : UIControllerBase
 		m_dotPool.Init();
 	}
 
-	public void UpdateView(PrestigeLevel _1, List<ItemInfo> _1)
+	public void UpdateView(PrestigeLevel p1, List<ItemInfo> p2)
 	{
-		m_relationStateCtrl.SetToUIStateExtra(GetStateName(_1));
+		m_relationStateCtrl.SetToUIStateExtra(GetStateName(p1));
 		m_itemPool.ReleaseAll();
 		m_dotPool.ReleaseAll();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p2.Count; i++)
 		{
-			m_itemPool.FetchComponent<DelegateShopPreviewItemUIController>().UpdateView(_1.get_Item(i));
+			m_itemPool.FetchComponent<DelegateShopPreviewItemUIController>().UpdateView(p2.get_Item(i));
 			m_dotPool.Fetch();
 		}
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		DelegateShopPreviewItemUIController delegateShopPreviewItemUIController = GameObjectUtility.AddControllerToGameObject<DelegateShopPreviewItemUIController>(_1.obj);
-		_1.AddComponent(delegateShopPreviewItemUIController);
+		DelegateShopPreviewItemUIController p2 = GameObjectUtility.AddControllerToGameObject<DelegateShopPreviewItemUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 
-	private string GetStateName(PrestigeLevel _1)
+	private string GetStateName(PrestigeLevel p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			PrestigeLevel.PrestigeLevel_P0 => "Cold", 
 			PrestigeLevel.PrestigeLevel_P1 => "Neutrality", 

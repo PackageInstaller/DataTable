@@ -74,17 +74,17 @@ public class ULRCollectSoundVoiceListUIController : UIControllerBase
 		m_processSlider.EventOnPointUp += OnSliderPointUp;
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
 		m_pool.Deactive();
 		m_rollScrollView.Clear();
-		ConfigDataULRBoxInfo configDataULRBoxInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(_1);
+		ConfigDataULRBoxInfo configDataULRBoxInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(p1);
 		int num = 0;
 		foreach (int cDContent in configDataULRBoxInfo.CDContents)
 		{
-			bool _2 = false;
-			UIRCollectSoundVoiceItemUIController uIRCollectSoundVoiceItemUIController = m_pool.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			UIRCollectSoundVoiceItemUIController uIRCollectSoundVoiceItemUIController = m_pool.Allocate(out p2);
+			if (p2)
 			{
 				uIRCollectSoundVoiceItemUIController.Init();
 				uIRCollectSoundVoiceItemUIController.EventOnVoiceItemClick += OnVoiceItemClick;
@@ -98,9 +98,9 @@ public class ULRCollectSoundVoiceListUIController : UIControllerBase
 		m_titleText.SetTextSafely(configDataULRBoxInfo.CDTitle1);
 	}
 
-	public void OnVoicePlay(int _1, float _1)
+	public void OnVoicePlay(int p1, float p2)
 	{
-		m_playVoiceId = _1;
+		m_playVoiceId = p1;
 		ConfigDataULRBoxCDVoiceInfo configDataULRBoxCDVoiceInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxCDVoiceInfo(m_playVoiceId);
 		if (configDataULRBoxCDVoiceInfo == null || string.IsNullOrEmpty(configDataULRBoxCDVoiceInfo.VoiceAsset))
 		{
@@ -113,7 +113,7 @@ public class ULRCollectSoundVoiceListUIController : UIControllerBase
 		else
 		{
 			m_playTime = 0f;
-			m_totalTime = UIRCollectSoundUtils.GetVoiceLength(_1);
+			m_totalTime = UIRCollectSoundUtils.GetVoiceLength(p1);
 			TimeSpan timeSpan = new TimeSpan(0, 0, (int)m_totalTime);
 			m_totalTimeText.SetTextSafely($"{timeSpan.Minutes:D2}:{timeSpan.Seconds:D2}");
 			UpdateVoiceProcess();
@@ -123,8 +123,8 @@ public class ULRCollectSoundVoiceListUIController : UIControllerBase
 			UIRCollectSoundVoiceItemUIController uIRCollectSoundVoiceItemUIController = listRollItem as UIRCollectSoundVoiceItemUIController;
 			if (uIRCollectSoundVoiceItemUIController != null)
 			{
-				uIRCollectSoundVoiceItemUIController.RefreshItem(_1);
-				if (uIRCollectSoundVoiceItemUIController.VoiceId == _1)
+				uIRCollectSoundVoiceItemUIController.RefreshItem(p1);
+				if (uIRCollectSoundVoiceItemUIController.VoiceId == p1)
 				{
 					m_rollScrollView.SetTargetItemIndex(listRollItem);
 				}
@@ -132,26 +132,26 @@ public class ULRCollectSoundVoiceListUIController : UIControllerBase
 		}
 	}
 
-	public void OnVoiceSeekTo(float _1)
+	public void OnVoiceSeekTo(float p1)
 	{
-		m_playTime = _1;
+		m_playTime = p1;
 		UpdateVoiceProcess();
 	}
 
-	public void OnTick(bool _1, float _1)
+	public void OnTick(bool p1, float p2)
 	{
-		m_pauseOrResumeStateCtrl.SetToUIStateExtra(_1 ? "Play" : "Pause", false, false);
-		m_liziObj.SetActiveSafely(_1);
-		m_playTime = _1;
-		if (_1)
+		m_pauseOrResumeStateCtrl.SetToUIStateExtra(p1 ? "Play" : "Pause", p2: false, p3: false);
+		m_liziObj.SetActiveSafely(p1);
+		m_playTime = p2;
+		if (p1)
 		{
 			UpdateVoiceProcess();
 		}
 	}
 
-	public void LockProcessBar(bool _1)
+	public void LockProcessBar(bool p1)
 	{
-		m_processSlider.interactable = !_1;
+		m_processSlider.interactable = !p1;
 	}
 
 	private void UpdateVoiceProcess()
@@ -177,11 +177,11 @@ public class ULRCollectSoundVoiceListUIController : UIControllerBase
 		}
 	}
 
-	private void OnVoiceItemClick(int _1)
+	private void OnVoiceItemClick(int p1)
 	{
 		if (EventOnVoiceItemClick != null)
 		{
-			EventOnVoiceItemClick(_1);
+			EventOnVoiceItemClick(p1);
 		}
 	}
 

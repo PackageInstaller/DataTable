@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ImmediateDetailUITask(string _1) : UITask(typeof(ImmediateDetailUITask).Name)
+public sealed class ImmediateDetailUITask(string p1) : UITask(typeof(ImmediateDetailUITask).Name)
 {
 	private ImmediateDetailUIController m_mainCtrl;
 
@@ -46,12 +46,12 @@ public sealed class ImmediateDetailUITask(string _1) : UITask(typeof(ImmediateDe
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ImmediateDetailUITask StartTask(StaticActor _1, BagItem _1, UIIntent _1)
+	public static ImmediateDetailUITask StartTask(StaticActor p1, BagItem p2, UIIntent p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ImmediateDetailUITask).Name);
-		uIIntentReturnable.SetParam("Actor", _1);
-		uIIntentReturnable.SetParam("BagItem", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is ImmediateDetailUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, typeof(ImmediateDetailUITask).Name);
+		uIIntentReturnable.SetParam("Actor", p1);
+		uIIntentReturnable.SetParam("BagItem", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is ImmediateDetailUITask result))
 		{
 			Debug.LogError("start ImmediateDetailUITask error! ");
 			return null;
@@ -59,10 +59,10 @@ public sealed class ImmediateDetailUITask(string _1) : UITask(typeof(ImmediateDe
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -75,10 +75,10 @@ public sealed class ImmediateDetailUITask(string _1) : UITask(typeof(ImmediateDe
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -118,7 +118,7 @@ public sealed class ImmediateDetailUITask(string _1) : UITask(typeof(ImmediateDe
 		{
 			m_mainCtrl.SetButtonClickListener("m_closeButton", ImmediateDetailUIController_OnBack);
 			m_mainCtrl.SetButtonClickListener("m_purchaseButton", ImmediateDetailUIController_OnPurchase);
-			m_mainCtrl.SetButtonClickListener("m_explainBtn", delegate
+			m_mainCtrl.SetButtonClickListener("m_explainBtn", (UIControllerBase p1) =>
 			{
 				FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Shenlinjindan);
 			});
@@ -138,7 +138,7 @@ public sealed class ImmediateDetailUITask(string _1) : UITask(typeof(ImmediateDe
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIState(), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateUIState(), p2: true, (UIProcess p1, bool p2) =>
 			{
 			});
 			m_mainCtrl.ResetZero();
@@ -150,9 +150,9 @@ public sealed class ImmediateDetailUITask(string _1) : UITask(typeof(ImmediateDe
 	{
 	}
 
-	private void ImmediateDetailUIController_OnBack(UIControllerBase _1)
+	private void ImmediateDetailUIController_OnBack(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIState(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			m_mainCtrl.CleanCache();
 			Pause();
@@ -160,13 +160,13 @@ public sealed class ImmediateDetailUITask(string _1) : UITask(typeof(ImmediateDe
 		});
 	}
 
-	private void ImmediateDetailUIController_OnPurchase(UIControllerBase _1)
+	private void ImmediateDetailUIController_OnPurchase(UIControllerBase p1)
 	{
 		if (m_item.m_count > 0)
 		{
-			if (ImmediateGradeUtils.IsSpeicalChar(m_item.m_itemId, m_actor._0024MIC()))
+			if (ImmediateGradeUtils.IsSpeicalChar(m_item.m_itemId, m_actor._0024IJC()))
 			{
-				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OneImmediateTip2), MessageSureCb, null);
+				MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_OneImmediateTip2), MessageSureCb, null);
 			}
 			else
 			{
@@ -181,21 +181,21 @@ public sealed class ImmediateDetailUITask(string _1) : UITask(typeof(ImmediateDe
 
 	private void MessageSureCb()
 	{
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShenlinTip10), OnSure, null);
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_ShenlinTip10), OnSure, null);
 	}
 
 	private void OnSure()
 	{
-		if (!GameStaticVar.gamePlayer._0024aMD(m_actor._0024MIC(), m_item.m_itemId, out var ))
+		if (!GameStaticVar.gamePlayer._0024cND(m_actor._0024IJC(), m_item.m_itemId, out var p))
 		{
-			CommonUtility.ShowErrorCodeStringInfo();
+			CommonUtility.ShowErrorCodeStringInfo(p);
 			return;
 		}
-		List<int> list = new List<int> { m_actor._0024MIC() };
-		List<FuncItemInfo> list2 = m_mainCtrl.m_funList;
-		BagUtilty.UseItemNetTask(m_item, 1, 0, list, delegate
+		List<int> p2 = new List<int> { m_actor._0024IJC() };
+		List<FuncItemInfo> list = m_mainCtrl.m_funList;
+		BagUtilty.UseItemNetTask(m_item, 1, 0, p2, (List<BagItem> list2) =>
 		{
-			ImmediateGradeSuccessUITask.StartTask(m_actor, list2);
+			ImmediateGradeSuccessUITask.StartTask(m_actor, list);
 			Pause();
 		});
 	}
@@ -207,38 +207,38 @@ public sealed class ImmediateDetailUITask(string _1) : UITask(typeof(ImmediateDe
 			TipWindowUITask.ShowTipWindow(5001, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		int num = m_configDataSJInfo.StoreItemId.get_Item(0);
-		FixedStore fixedStore = m_playerContext.GamePlayer._0024duD(7);
+		int p = m_configDataSJInfo.StoreItemId.get_Item(0);
+		FixedStore fixedStore = m_playerContext.GamePlayer._0024fvD(7);
 		if (fixedStore == null)
 		{
 			return;
 		}
 		foreach (int item in m_configDataSJInfo.StoreItemId)
 		{
-			FixedStoreItem fixedStoreItem = fixedStore._0024lib(item);
-			if (fixedStoreItem != null && !fixedStoreItem._0024wHb())
+			FixedStoreItem fixedStoreItem = fixedStore._0024rIb(item);
+			if (fixedStoreItem != null && !fixedStoreItem._0024cIb())
 			{
-				num = item;
+				p = item;
 				break;
 			}
 		}
 		StoreItemBuyUITask.StartTask(m_curGiftData = new GiftWareItemData
 		{
-			ItemCfg = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(num),
-			StoreItem = GameStaticVar.gamePlayer._0024lzD(num)
+			ItemCfg = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p),
+			StoreItem = GameStaticVar.gamePlayer._0024nae(p)
 		}, null, OnBuyCallBack);
 	}
 
-	private bool OnBuyCallBack(int _1)
+	private bool OnBuyCallBack(int p1)
 	{
-		return GameDoPay.GiftStoreBuyReq(m_curGiftData.ItemCfg, _1);
+		return GameDoPay.GiftStoreBuyReq(m_curGiftData.ItemCfg, p1);
 	}
 
-	private void EventOnGiftStoreItemBuyAck(int _1, int _1, string _1, long _1)
+	private void EventOnGiftStoreItemBuyAck(int p1, int p2, string p3, long p4)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 		}
 		else
 		{
@@ -246,14 +246,14 @@ public sealed class ImmediateDetailUITask(string _1) : UITask(typeof(ImmediateDe
 		}
 	}
 
-	private void EventOnGiftStoreBuyItemNtf(string _1)
+	private void EventOnGiftStoreBuyItemNtf(string p1)
 	{
 		OnBuyStoreItemSuccess();
 	}
 
 	private void OnBuyStoreItemSuccess()
 	{
-		BagItem bagItem = m_playerContext.GamePlayer._0024jhD<BagItem>(m_item.m_type, m_item.m_itemId);
+		BagItem bagItem = m_playerContext.GamePlayer._0024liD<BagItem>(m_item.m_type, m_item.m_itemId);
 		if (bagItem != null)
 		{
 			m_item = bagItem;
@@ -262,9 +262,9 @@ public sealed class ImmediateDetailUITask(string _1) : UITask(typeof(ImmediateDe
 		StartUpdatePipeLine();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_actor = uIIntentCustom.GetClassParam<StaticActor>("Actor");
 			m_item = uIIntentCustom.GetClassParam<BagItem>("BagItem");

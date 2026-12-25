@@ -43224,6 +43224,500 @@
     "NameStrKey": "ST:267423"
   },
   {
+    "ID": 203401,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "Index": 1,
+    "NameStrKey": "ST:116743"
+  },
+  {
+    "ID": 203402,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203401,
+        "Level": 3
+      }
+    ],
+    "Index": 2,
+    "NameStrKey": "ST:116744"
+  },
+  {
+    "ID": 203403,
+    "UnitType": "DivineWeaponEnhanceUnitType_StarCrystalUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203402,
+        "Level": 3
+      }
+    ],
+    "SlotType": "StarCrystalSlotType_AttackPhysic",
+    "Index": 3,
+    "SlotRecommend1": 10112,
+    "SlotRecommend2": 10105,
+    "SlotRecommend3": 10103,
+    "SlotRecommend4": 10108,
+    "NameStrKey": "ST:119544"
+  },
+  {
+    "ID": 203404,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203403,
+        "Level": 1
+      }
+    ],
+    "Index": 4,
+    "NameStrKey": "ST:116746"
+  },
+  {
+    "ID": 203405,
+    "UnitType": "DivineWeaponEnhanceUnitType_StarCrystalUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203404,
+        "Level": 3
+      }
+    ],
+    "SlotType": "StarCrystalSlotType_AttackPhysic",
+    "Index": 5,
+    "SlotRecommend1": 10112,
+    "SlotRecommend2": 10105,
+    "SlotRecommend3": 10103,
+    "SlotRecommend4": 10108,
+    "NameStrKey": "ST:119545"
+  },
+  {
+    "ID": 203406,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203405,
+        "Level": 1
+      }
+    ],
+    "Index": 6,
+    "NameStrKey": "ST:116747"
+  },
+  {
+    "ID": 203411,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "Index": 1,
+    "NameStrKey": "ST:116748"
+  },
+  {
+    "ID": 203412,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203411,
+        "Level": 3
+      }
+    ],
+    "Index": 2,
+    "NameStrKey": "ST:116749"
+  },
+  {
+    "ID": 203413,
+    "UnitType": "DivineWeaponEnhanceUnitType_StarCrystalUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203412,
+        "Level": 3
+      }
+    ],
+    "SlotType": "StarCrystalSlotType_DefendPhysic",
+    "Index": 3,
+    "SlotRecommend1": 20412,
+    "SlotRecommend2": 20405,
+    "SlotRecommend3": 20403,
+    "SlotRecommend4": 20408,
+    "NameStrKey": "ST:119546"
+  },
+  {
+    "ID": 203414,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203413,
+        "Level": 1
+      }
+    ],
+    "Index": 4,
+    "NameStrKey": "ST:116751"
+  },
+  {
+    "ID": 203415,
+    "UnitType": "DivineWeaponEnhanceUnitType_StarCrystalUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203414,
+        "Level": 3
+      }
+    ],
+    "SlotType": "StarCrystalSlotType_DefendPhysic",
+    "Index": 5,
+    "SlotRecommend1": 20412,
+    "SlotRecommend2": 20405,
+    "SlotRecommend3": 20403,
+    "SlotRecommend4": 20408,
+    "NameStrKey": "ST:119547"
+  },
+  {
+    "ID": 203416,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203415,
+        "Level": 1
+      }
+    ],
+    "Index": 6,
+    "NameStrKey": "ST:116752"
+  },
+  {
+    "ID": 203421,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "Index": 1,
+    "NameStrKey": "ST:116753"
+  },
+  {
+    "ID": 203422,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203421,
+        "Level": 3
+      }
+    ],
+    "Index": 2,
+    "NameStrKey": "ST:116754"
+  },
+  {
+    "ID": 203423,
+    "UnitType": "DivineWeaponEnhanceUnitType_StarCrystalUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203422,
+        "Level": 3
+      }
+    ],
+    "SlotType": "StarCrystalSlotType_HpPhysic",
+    "Index": 3,
+    "SlotRecommend1": 30212,
+    "SlotRecommend2": 30205,
+    "SlotRecommend3": 30203,
+    "SlotRecommend4": 30208,
+    "NameStrKey": "ST:119548"
+  },
+  {
+    "ID": 203424,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203423,
+        "Level": 1
+      }
+    ],
+    "Index": 4,
+    "NameStrKey": "ST:116756"
+  },
+  {
+    "ID": 203425,
+    "UnitType": "DivineWeaponEnhanceUnitType_StarCrystalUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203424,
+        "Level": 3
+      }
+    ],
+    "SlotType": "StarCrystalSlotType_HpPhysic",
+    "Index": 5,
+    "SlotRecommend1": 30212,
+    "SlotRecommend2": 30205,
+    "SlotRecommend3": 30203,
+    "SlotRecommend4": 30208,
+    "NameStrKey": "ST:119549"
+  },
+  {
+    "ID": 203426,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203425,
+        "Level": 1
+      }
+    ],
+    "Index": 6,
+    "NameStrKey": "ST:116757"
+  },
+  {
+    "ID": 203431,
+    "UnitType": "DivineWeaponEnhanceUnitType_SkillUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203403,
+        "Level": 1
+      },
+      {
+        "UnitId": 203413,
+        "Level": 1
+      },
+      {
+        "UnitId": 203423,
+        "Level": 1
+      }
+    ],
+    "NameStrKey": "ST:273701"
+  },
+  {
+    "ID": 203601,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "Index": 1,
+    "NameStrKey": "ST:116743"
+  },
+  {
+    "ID": 203602,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203601,
+        "Level": 3
+      }
+    ],
+    "Index": 2,
+    "NameStrKey": "ST:116744"
+  },
+  {
+    "ID": 203603,
+    "UnitType": "DivineWeaponEnhanceUnitType_StarCrystalUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203602,
+        "Level": 3
+      }
+    ],
+    "SlotType": "StarCrystalSlotType_AttackPhysic",
+    "Index": 3,
+    "SlotRecommend1": 10712,
+    "SlotRecommend2": 10705,
+    "SlotRecommend3": 10703,
+    "SlotRecommend4": 10708,
+    "NameStrKey": "ST:119544"
+  },
+  {
+    "ID": 203604,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203603,
+        "Level": 1
+      }
+    ],
+    "Index": 4,
+    "NameStrKey": "ST:116746"
+  },
+  {
+    "ID": 203605,
+    "UnitType": "DivineWeaponEnhanceUnitType_StarCrystalUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203604,
+        "Level": 3
+      }
+    ],
+    "SlotType": "StarCrystalSlotType_AttackPhysic",
+    "Index": 5,
+    "SlotRecommend1": 10712,
+    "SlotRecommend2": 10705,
+    "SlotRecommend3": 10703,
+    "SlotRecommend4": 10708,
+    "NameStrKey": "ST:119545"
+  },
+  {
+    "ID": 203606,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203605,
+        "Level": 1
+      }
+    ],
+    "Index": 6,
+    "NameStrKey": "ST:116747"
+  },
+  {
+    "ID": 203611,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "Index": 1,
+    "NameStrKey": "ST:116748"
+  },
+  {
+    "ID": 203612,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203611,
+        "Level": 3
+      }
+    ],
+    "Index": 2,
+    "NameStrKey": "ST:116749"
+  },
+  {
+    "ID": 203613,
+    "UnitType": "DivineWeaponEnhanceUnitType_StarCrystalUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203612,
+        "Level": 3
+      }
+    ],
+    "SlotType": "StarCrystalSlotType_DefendPhysic",
+    "Index": 3,
+    "SlotRecommend1": 20712,
+    "SlotRecommend2": 20705,
+    "SlotRecommend3": 20703,
+    "SlotRecommend4": 20708,
+    "NameStrKey": "ST:119546"
+  },
+  {
+    "ID": 203614,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203613,
+        "Level": 1
+      }
+    ],
+    "Index": 4,
+    "NameStrKey": "ST:116751"
+  },
+  {
+    "ID": 203615,
+    "UnitType": "DivineWeaponEnhanceUnitType_StarCrystalUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203614,
+        "Level": 3
+      }
+    ],
+    "SlotType": "StarCrystalSlotType_DefendPhysic",
+    "Index": 5,
+    "SlotRecommend1": 21112,
+    "SlotRecommend2": 21105,
+    "SlotRecommend3": 21103,
+    "SlotRecommend4": 21108,
+    "NameStrKey": "ST:119547"
+  },
+  {
+    "ID": 203616,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203615,
+        "Level": 1
+      }
+    ],
+    "Index": 6,
+    "NameStrKey": "ST:116752"
+  },
+  {
+    "ID": 203621,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "Index": 1,
+    "NameStrKey": "ST:116753"
+  },
+  {
+    "ID": 203622,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203621,
+        "Level": 3
+      }
+    ],
+    "Index": 2,
+    "NameStrKey": "ST:116754"
+  },
+  {
+    "ID": 203623,
+    "UnitType": "DivineWeaponEnhanceUnitType_StarCrystalUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203622,
+        "Level": 3
+      }
+    ],
+    "SlotType": "StarCrystalSlotType_HpPhysic",
+    "Index": 3,
+    "SlotRecommend1": 30112,
+    "SlotRecommend2": 30105,
+    "SlotRecommend3": 30103,
+    "SlotRecommend4": 30108,
+    "NameStrKey": "ST:119548"
+  },
+  {
+    "ID": 203624,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203623,
+        "Level": 1
+      }
+    ],
+    "Index": 4,
+    "NameStrKey": "ST:116756"
+  },
+  {
+    "ID": 203625,
+    "UnitType": "DivineWeaponEnhanceUnitType_StarCrystalUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203624,
+        "Level": 3
+      }
+    ],
+    "SlotType": "StarCrystalSlotType_HpPhysic",
+    "Index": 5,
+    "SlotRecommend1": 30112,
+    "SlotRecommend2": 30105,
+    "SlotRecommend3": 30103,
+    "SlotRecommend4": 30108,
+    "NameStrKey": "ST:119549"
+  },
+  {
+    "ID": 203626,
+    "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203625,
+        "Level": 1
+      }
+    ],
+    "Index": 6,
+    "NameStrKey": "ST:116757"
+  },
+  {
+    "ID": 203631,
+    "UnitType": "DivineWeaponEnhanceUnitType_SkillUnit",
+    "UnlockConditions": [
+      {
+        "UnitId": 203603,
+        "Level": 1
+      },
+      {
+        "UnitId": 203613,
+        "Level": 1
+      },
+      {
+        "UnitId": 203623,
+        "Level": 1
+      }
+    ],
+    "NameStrKey": "ST:273154"
+  },
+  {
     "ID": 250001,
     "UnitType": "DivineWeaponEnhanceUnitType_PropertyUnit",
     "Index": 1,

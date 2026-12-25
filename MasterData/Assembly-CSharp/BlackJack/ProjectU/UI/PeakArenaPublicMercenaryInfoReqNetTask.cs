@@ -19,9 +19,9 @@ public class PeakArenaPublicMercenaryInfoReqNetTask : PeakArenaNetTaskBase<PeakA
 		m_playerContext.EventOnPeakArenaPublicBoxCharacterInfosNtf -= OnReqMercenaryInfoAck;
 	}
 
-	private void OnReqMercenaryInfoAck(int _1)
+	private void OnReqMercenaryInfoAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -11,16 +11,16 @@ public class PeakArenaUITimer : MonoBehaviour
 
 	private Action m_timeoutCallback;
 
-	public void StartHideTimer(float _1)
+	public void StartHideTimer(float p1)
 	{
-		StartTimer(_1, OnDisable);
+		StartTimer(p1, OnDisable);
 	}
 
-	public void StartTimer(float _1, Action _1)
+	public void StartTimer(float p1, Action p2)
 	{
 		m_isTimerEnable = true;
-		m_timer = _1;
-		m_timeoutCallback = _1;
+		m_timer = p1;
+		m_timeoutCallback = p2;
 	}
 
 	public void DisableTimer()

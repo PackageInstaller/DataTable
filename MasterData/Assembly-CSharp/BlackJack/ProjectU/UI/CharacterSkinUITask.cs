@@ -14,7 +14,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask")
+public sealed class CharacterSkinUITask(string p1) : UITask("CharacterSkinUITask")
 {
 	public struct SkillEffectData
 	{
@@ -183,14 +183,14 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CharacterSkinUITask StartTask(CharacterShowInfo _1, UIIntent _1, CharacterMode _1 = CharacterMode.MyCharacter, Action _1 = null)
+	public static CharacterSkinUITask StartTask(CharacterShowInfo p1, UIIntent p2, CharacterMode p3 = CharacterMode.MyCharacter, Action p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "CharacterSkinUITask");
-		uIIntentReturnable.SetParam("1", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, "CharacterSkinUITask");
+		uIIntentReturnable.SetParam("1", p1);
 		uIIntentReturnable.SetParam("0", CharacterSkinShowMode.CharcterShow);
-		uIIntentReturnable.SetParam("2", _1);
+		uIIntentReturnable.SetParam("2", p3);
 		uIIntentReturnable.SetParam("6", true);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is CharacterSkinUITask result))
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4) is CharacterSkinUITask result))
 		{
 			Debug.LogError("start CharacterSkinUITask error! ");
 			return null;
@@ -198,14 +198,14 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		return result;
 	}
 
-	public static CharacterSkinUITask StartTask(ConfigDataCharacterSkinInfo _1, UIIntent _1, Func<ConfigDataCharacterSkinInfo, bool> _1, CharacterSkinShowMode _1 = CharacterSkinShowMode.StoreBuy, Action _1 = null, bool _1 = true)
+	public static CharacterSkinUITask StartTask(ConfigDataCharacterSkinInfo p1, UIIntent p2, Func<ConfigDataCharacterSkinInfo, bool> p3, CharacterSkinShowMode p4 = CharacterSkinShowMode.StoreBuy, Action p5 = null, bool p6 = true)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "CharacterSkinUITask");
-		uIIntentReturnable.SetParam("3", _1);
-		uIIntentReturnable.SetParam("4", _1);
-		uIIntentReturnable.SetParam("0", _1);
-		uIIntentReturnable.SetParam("6", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is CharacterSkinUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, "CharacterSkinUITask");
+		uIIntentReturnable.SetParam("3", p1);
+		uIIntentReturnable.SetParam("4", p3);
+		uIIntentReturnable.SetParam("0", p4);
+		uIIntentReturnable.SetParam("6", p6);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p5) is CharacterSkinUITask result))
 		{
 			Debug.LogError("start CharacterSkinUITask error! ");
 			return null;
@@ -213,13 +213,13 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		return result;
 	}
 
-	public static CharacterSkinUITask StartTaskForKillEffectPreview(int _1, UIIntent _1, Action _1 = null)
+	public static CharacterSkinUITask StartTaskForKillEffectPreview(int p1, UIIntent p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "CharacterSkinUITask");
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, "CharacterSkinUITask");
 		uIIntentReturnable.SetParam("0", CharacterSkinShowMode.StoreKillEffectShow);
-		uIIntentReturnable.SetParam("5", _1);
+		uIIntentReturnable.SetParam("5", p1);
 		uIIntentReturnable.SetParam("6", true);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is CharacterSkinUITask result))
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) is CharacterSkinUITask result))
 		{
 			Debug.LogError("start CharacterSkinUITask error! ");
 			return null;
@@ -227,13 +227,13 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		return result;
 	}
 
-	public static CharacterSkinUITask StartTaskForBattleEffectPreview(int _1, UIIntent _1, Action _1 = null)
+	public static CharacterSkinUITask StartTaskForBattleEffectPreview(int p1, UIIntent p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "CharacterSkinUITask");
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, "CharacterSkinUITask");
 		uIIntentReturnable.SetParam("0", CharacterSkinShowMode.CheckBattleEffectShow);
-		uIIntentReturnable.SetParam("5", _1);
+		uIIntentReturnable.SetParam("5", p1);
 		uIIntentReturnable.SetParam("6", true);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is CharacterSkinUITask result))
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) is CharacterSkinUITask result))
 		{
 			Debug.LogError("start CharacterSkinUITask error! ");
 			return null;
@@ -241,11 +241,11 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
+		InitDataFromUIIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -265,17 +265,17 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
+		InitDataFromUIIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -309,7 +309,7 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 				return;
 			}
 			Dictionary<int, ConfigDataCharacterSkillEffectInfo> allConfigDataCharacterSkillEffectInfo = ConfigDataLoader.Instance.GetAllConfigDataCharacterSkillEffectInfo();
-			HashSet<int> hashSet = GameStaticVar.gamePlayer._0024kMD(m_characterShowInfo.m_confInfo.ID);
+			HashSet<int> hashSet = GameStaticVar.gamePlayer._0024mND(m_characterShowInfo.m_confInfo.ID);
 			foreach (KeyValuePair<int, ConfigDataCharacterSkillEffectInfo> item in allConfigDataCharacterSkillEffectInfo)
 			{
 				if (item.Value.CharId == m_characterShowInfo.m_confInfo.ID)
@@ -463,86 +463,86 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 			bool flag2 = IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ChangeChar);
 			UIUtility.SetLayerProperty(m_layerArray[2], MainLayer.GetLayerPriority() - 1);
 			UIUtility.SetLayerProperty(m_layerArray[3], MainLayer.GetLayerPriority() + 1);
-			ShowOrHideLayer(_1: false, m_layerArray[1]);
-			ShowOrHideLayer(_1: true, m_layerArray[2]);
-			ShowOrHideLayer(_1: false, m_layerArray[3]);
-			ShowOrHideLayer(_1: false, m_layerArray[5]);
+			ShowOrHideLayer(p1: false, m_layerArray[1]);
+			ShowOrHideLayer(p1: true, m_layerArray[2]);
+			ShowOrHideLayer(p1: false, m_layerArray[3]);
+			ShowOrHideLayer(p1: false, m_layerArray[5]);
 			m_killEffectUI.ReloadAndRefreshEffectListUI(m_characterShowInfo, !flag2);
 			m_killEffectUI.SetSelectedChar(m_characterShowInfo, !flag2);
-			m_killEffect3DUI.PlayKillEffect(m_killEffectUI.m_selectedKillEffectId, _1: true);
-			m_playerResourceCtrl.SetActiveSafely(_1: false);
-			m_mainCtrl.m_panelTitle.SetToUIStateExtra("Effect", true, false);
+			m_killEffect3DUI.PlayKillEffect(m_killEffectUI.m_selectedKillEffectId, p2: true);
+			m_playerResourceCtrl.SetActiveSafely(p2: false);
+			m_mainCtrl.m_panelTitle.SetToUIStateExtra("Effect", p2: true, p3: false);
 			m_mainCtrl.m_videoCtrl.TryEnd();
 			m_mainCtrl.m_dialogUICtrl.StopPerformace();
-			m_mainCtrl.m_changeSkin.SetActiveSafely(_1: false);
+			m_mainCtrl.m_changeSkin.SetActiveSafely(p2: false);
 			break;
 		}
 		case CharacterSkinShowMode.StoreKillEffectShow:
 			UIUtility.SetLayerProperty(MainLayer, 200);
-			ShowOrHideLayer(_1: false, m_layerArray[1]);
-			ShowOrHideLayer(_1: true, m_layerArray[2]);
-			ShowOrHideLayer(_1: false, m_layerArray[3]);
-			ShowOrHideLayer(_1: false, m_layerArray[5]);
+			ShowOrHideLayer(p1: false, m_layerArray[1]);
+			ShowOrHideLayer(p1: true, m_layerArray[2]);
+			ShowOrHideLayer(p1: false, m_layerArray[3]);
+			ShowOrHideLayer(p1: false, m_layerArray[5]);
 			UIUtility.SetLayerProperty(m_layerArray[2], MainLayer.GetLayerPriority() - 1);
 			UIUtility.SetLayerProperty(m_layerArray[3], MainLayer.GetLayerPriority() + 1);
 			m_killEffectUI.RefreshUIOnStorePreview(m_storeShowKillEffectId);
-			m_killEffect3DUI.PlayKillEffect(m_storeShowKillEffectId, _1: true);
-			m_playerResourceCtrl.SetActiveSafely(_1: false);
+			m_killEffect3DUI.PlayKillEffect(m_storeShowKillEffectId, p2: true);
+			m_playerResourceCtrl.SetActiveSafely(p2: false);
 			m_mainCtrl.m_videoCtrl.TryEnd();
 			m_mainCtrl.m_dialogUICtrl.StopPerformace();
-			m_mainCtrl.m_panelTitle.SetToUIStateExtra("Effect", true, false);
-			m_mainCtrl.m_changeSkin.SetActiveSafely(_1: false);
+			m_mainCtrl.m_panelTitle.SetToUIStateExtra("Effect", p2: true, p3: false);
+			m_mainCtrl.m_changeSkin.SetActiveSafely(p2: false);
 			break;
 		case CharacterSkinShowMode.BattleEffectShow:
 		{
 			bool flag = IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ChangeChar);
 			UIUtility.SetLayerProperty(m_layerArray[5], MainLayer.GetLayerPriority() - 1);
 			UIUtility.SetLayerProperty(m_layerArray[3], MainLayer.GetLayerPriority() + 1);
-			ShowOrHideLayer(_1: false, m_layerArray[1]);
-			ShowOrHideLayer(_1: false, m_layerArray[2]);
-			ShowOrHideLayer(_1: true, m_layerArray[5]);
-			ShowOrHideLayer(_1: false, m_layerArray[3]);
+			ShowOrHideLayer(p1: false, m_layerArray[1]);
+			ShowOrHideLayer(p1: false, m_layerArray[2]);
+			ShowOrHideLayer(p1: true, m_layerArray[5]);
+			ShowOrHideLayer(p1: false, m_layerArray[3]);
 			m_killEffectUI.ReloadAndRefreshEffectListUI4SkillEffect(m_characterShowInfo, !flag, m_totalSkillEffectIdList);
 			m_killEffectUI.SetSelectedChar4SkillEffect(m_characterShowInfo, !flag);
 			if (m_killEffectUI.m_selectedSkillEffectData.HasValue)
 			{
 				m_battleEffectShowUI.UpdateView(m_killEffectUI.m_selectedSkillEffectData.Value.ConfigId);
 			}
-			m_playerResourceCtrl.SetActiveSafely(_1: false);
-			m_mainCtrl.m_panelTitle.SetToUIStateExtra("Effect", true, false);
+			m_playerResourceCtrl.SetActiveSafely(p2: false);
+			m_mainCtrl.m_panelTitle.SetToUIStateExtra("Effect", p2: true, p3: false);
 			m_mainCtrl.m_videoCtrl.TryEnd();
 			m_mainCtrl.m_dialogUICtrl.StopPerformace();
-			m_mainCtrl.m_changeSkin.SetActiveSafely(_1: false);
+			m_mainCtrl.m_changeSkin.SetActiveSafely(p2: false);
 			break;
 		}
 		case CharacterSkinShowMode.CheckBattleEffectShow:
 			UIUtility.SetLayerProperty(MainLayer, 200);
-			ShowOrHideLayer(_1: false, m_layerArray[1]);
-			ShowOrHideLayer(_1: false, m_layerArray[2]);
-			ShowOrHideLayer(_1: true, m_layerArray[5]);
-			ShowOrHideLayer(_1: false, m_layerArray[3]);
+			ShowOrHideLayer(p1: false, m_layerArray[1]);
+			ShowOrHideLayer(p1: false, m_layerArray[2]);
+			ShowOrHideLayer(p1: true, m_layerArray[5]);
+			ShowOrHideLayer(p1: false, m_layerArray[3]);
 			UIUtility.SetLayerProperty(m_layerArray[5], MainLayer.GetLayerPriority() - 1);
 			m_killEffectUI.RefreshUIOnStorePreview4SkillEffect(m_storeShowKillEffectId, m_totalSkillEffectIdList);
-			m_killEffectUI.SetSelectedChar4SkillEffect(m_characterShowInfo, _1: true);
+			m_killEffectUI.SetSelectedChar4SkillEffect(m_characterShowInfo, p2: true);
 			m_battleEffectShowUI.UpdateView(m_storeShowKillEffectId);
-			m_playerResourceCtrl.SetActiveSafely(_1: false);
-			m_mainCtrl.m_panelTitle.SetToUIStateExtra("Effect", true, false);
+			m_playerResourceCtrl.SetActiveSafely(p2: false);
+			m_mainCtrl.m_panelTitle.SetToUIStateExtra("Effect", p2: true, p3: false);
 			m_mainCtrl.m_videoCtrl.TryEnd();
 			m_mainCtrl.m_dialogUICtrl.StopPerformace();
-			m_mainCtrl.m_changeSkin.SetActiveSafely(_1: false);
+			m_mainCtrl.m_changeSkin.SetActiveSafely(p2: false);
 			break;
 		default:
 		{
-			ShowOrHideLayer(_1: true, m_layerArray[1]);
-			ShowOrHideLayer(_1: false, m_layerArray[2]);
-			ShowOrHideLayer(_1: false, m_layerArray[3]);
-			ShowOrHideLayer(_1: false, m_layerArray[5]);
+			ShowOrHideLayer(p1: true, m_layerArray[1]);
+			ShowOrHideLayer(p1: false, m_layerArray[2]);
+			ShowOrHideLayer(p1: false, m_layerArray[3]);
+			ShowOrHideLayer(p1: false, m_layerArray[5]);
 			m_playerResourceCtrl.SetActiveSafely(m_showMode != CharacterSkinShowMode.SkinShow);
-			m_mainCtrl.m_stateGroup.SetActiveSafely(_1: true);
+			m_mainCtrl.m_stateGroup.SetActiveSafely(p2: true);
 			m_mainCtrl.UpdateView(m_characterShowInfo, m_skinConfInfo, m_showMode, m_characterMode);
 			if (!m_showStateGroup)
 			{
-				m_mainCtrl.m_stateGroup.SetActiveSafely(_1: false);
+				m_mainCtrl.m_stateGroup.SetActiveSafely(p2: false);
 			}
 			ConfigDataCharacterSkinInfo curSelSkinConf = m_mainCtrl.CurSelSkinConf;
 			if (curSelSkinConf != null)
@@ -550,19 +550,23 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 				m_playerSkin3DCtrl.UpdateChracters(curSelSkinConf, m_mainCtrl.StaticActor);
 				m_playerSkin3DCtrl.AdjustActorPos(m_mainCtrl.m_modelShowImage.gameObject);
 			}
-			m_mainCtrl.m_panelTitle.SetToUIStateExtra("Skin", true, false);
+			else
+			{
+				m_playerSkin3DCtrl.Clear();
+			}
+			m_mainCtrl.m_panelTitle.SetToUIStateExtra("Skin", p2: true, p3: false);
 			break;
 		}
 		}
 		UIUtility.SetLayerProperty(m_layerArray[4], MainLayer.GetLayerPriority() + 1);
-		ShowOrHideLayer(_1: true, m_layerArray[4]);
+		ShowOrHideLayer(p1: true, m_layerArray[4]);
 		m_toggleUI.UpdateToggleUI(m_showMode, m_characterMode, !m_totalSkillEffectIdList.IsNullOrEmpty());
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
 		m_showStateGroup = true;
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_characterShowInfo = uIIntentCustom.GetClassParam<CharacterShowInfo>("1");
 			m_showMode = uIIntentCustom.GetStructParam<CharacterSkinShowMode>("0");
@@ -570,14 +574,14 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 			m_skinConfInfo = uIIntentCustom.GetClassParam<ConfigDataCharacterSkinInfo>("3");
 			m_buyAction = uIIntentCustom.GetClassParam<Func<ConfigDataCharacterSkinInfo, bool>>("4");
 			m_storeShowKillEffectId = uIIntentCustom.GetStructParam<int>("5");
-			if (uIIntentCustom.TryGetParam("6", out var _2) && _2 is bool)
+			if (uIIntentCustom.TryGetParam("6", out var p2) && p2 is bool)
 			{
-				m_showStateGroup = (bool)_2;
+				m_showStateGroup = (bool)p2;
 			}
 		}
 	}
 
-	private void OnGetKillEffectBtnClick(UIControllerBase _1)
+	private void OnGetKillEffectBtnClick(UIControllerBase p1)
 	{
 		int selectedKillEffectId = m_killEffectUI.m_selectedKillEffectId;
 		if (selectedKillEffectId == 0)
@@ -595,7 +599,7 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		}
 	}
 
-	private void OnEquipKillEffectBtnClick(UIControllerBase _1)
+	private void OnEquipKillEffectBtnClick(UIControllerBase p1)
 	{
 		int killEffect = m_killEffectUI.m_selectedKillEffectId;
 		if (killEffect == 0)
@@ -607,74 +611,74 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		{
 			MessageBox.Show(StringTableId.StringTableId_EffectKillTip2.GetString(), () =>
 			{
-				EquipKillEffectInternal(killEffect, _1: false, 0);
+				EquipKillEffectInternal(killEffect, p2: false, 0);
 			}, null);
 			return;
 		}
 		if (m_killEffectUI.m_slotList.get_Item(selectedSlotIndex) == 0)
 		{
-			EquipKillEffectInternal(killEffect, _1: true, 0);
+			EquipKillEffectInternal(killEffect, p2: true, 0);
 			return;
 		}
 		int equipedCharId = m_killEffectUI.m_slotList.get_Item(selectedSlotIndex);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(equipedCharId);
 		MessageBox.Show(string.Format(StringTableId.StringTableId_EffectKillTip1.GetString(), configDataCharacterInfo.Name), () =>
 		{
-			EquipKillEffectInternal(killEffect, _1: true, equipedCharId);
+			EquipKillEffectInternal(killEffect, p2: true, equipedCharId);
 		}, null);
 	}
 
-	private void EquipKillEffectInternal(int _1, bool _1, int _1)
+	private void EquipKillEffectInternal(int p1, bool p2, int p3)
 	{
-		new KillEffectEquipNetTask(m_characterShowInfo.m_info._0024MIC(), _1, _1, _1).Send((KillEffectEquipNetTask killEffectEquipNetTask) =>
+		new KillEffectEquipNetTask(m_characterShowInfo.m_info._0024IJC(), p1, p2, p3).Send((KillEffectEquipNetTask killEffectEquipNetTask) =>
 		{
 			if (killEffectEquipNetTask.Result == 0)
 			{
-				OnKillEffectItemClick(_1);
+				OnKillEffectItemClick(p1);
 				m_killEffectUI.RefreshEffectListUI();
-				m_killEffectUI.RefreshBottomUI(_1: true);
+				m_killEffectUI.RefreshBottomUI(p1: true);
 			}
 		});
 	}
 
-	private void OnCharChange(int _1)
+	private void OnCharChange(int p1)
 	{
-		ShowOrHideLayer(_1: false, m_layerArray[3]);
-		StaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor;
-		m_characterShowInfo._0024YSb(staticActor);
+		ShowOrHideLayer(p1: false, m_layerArray[3]);
+		StaticActor p2 = GameStaticVar.gamePlayer._0024snD(p1) as StaticActor;
+		m_characterShowInfo._0024gTb(p2);
 		EnablePipelineStateMask(PipeLineStateMaskType.ChangeChar);
 		StartUpdatePipeLine();
 	}
 
-	private void OnClickCloseChooseChar(UIControllerBase _1)
+	private void OnClickCloseChooseChar(UIControllerBase p1)
 	{
-		PlayUIProcess(m_charChooseUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_charChooseUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
-			ShowOrHideLayer(_1: false, m_layerArray[3]);
+			ShowOrHideLayer(p1: false, m_layerArray[3]);
 		});
 	}
 
-	private void OnKillEffectItemClick(int _1)
+	private void OnKillEffectItemClick(int p1)
 	{
 		CharacterSkinShowMode showMode = m_showMode;
 		if ((uint)(showMode - 5) <= 1u)
 		{
-			m_killEffectUI.SetSelectEffect4SkillEffect(_1, _1: false);
+			m_killEffectUI.SetSelectEffect4SkillEffect(p1, p2: false);
 			return;
 		}
-		m_killEffectUI.SetSelectEffect(_1, _1: false);
-		m_killEffect3DUI.PlayKillEffect(_1, _1: false);
+		m_killEffectUI.SetSelectEffect(p1, p2: false);
+		m_killEffect3DUI.PlayKillEffect(p1, p2: false);
 	}
 
-	private void OnChangeCharBtnClick(UIControllerBase _1)
+	private void OnChangeCharBtnClick(UIControllerBase p1)
 	{
-		ShowOrHideLayer(_1: true, m_layerArray[3]);
-		PlayUIProcess(m_charChooseUICtrl.CreateUIProcess(_1: true));
+		ShowOrHideLayer(p1: true, m_layerArray[3]);
+		PlayUIProcess(m_charChooseUICtrl.CreateUIProcess(p1: true));
 		m_charChooseUICtrl.InitStatus(CharacterChooseUIFilterType.Normal);
-		m_charChooseUICtrl.UpdateView(m_characterShowInfo.m_info._0024MIC());
+		m_charChooseUICtrl.UpdateView(m_characterShowInfo.m_info._0024IJC());
 	}
 
-	private void OnSkinToggleClick(UIControllerBase _1)
+	private void OnSkinToggleClick(UIControllerBase p1)
 	{
 		m_battleEffectShowUI?.StopDrama();
 		m_toggleUI.ToggleKillEffect(CharacterSkinShowMode.CharcterShow);
@@ -684,7 +688,7 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		StartUpdatePipeLine();
 	}
 
-	private void OnKillEffectToggleClick(UIControllerBase _1)
+	private void OnKillEffectToggleClick(UIControllerBase p1)
 	{
 		m_battleEffectShowUI?.StopDrama();
 		m_toggleUI.ToggleKillEffect(CharacterSkinShowMode.KillEffectShow);
@@ -694,7 +698,7 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		StartUpdatePipeLine();
 	}
 
-	private void OnBattleEffectToggleClick(UIControllerBase _1)
+	private void OnBattleEffectToggleClick(UIControllerBase p1)
 	{
 		if (m_showMode != CharacterSkinShowMode.BattleEffectShow)
 		{
@@ -720,20 +724,20 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		}
 		if (uIIntentReturnable.PrevTaskIntent is UIIntentReturnable uIIntentReturnable2)
 		{
-			uIIntentReturnable2.SetParam("CharacterCharID", m_characterShowInfo.m_info._0024MIC());
+			uIIntentReturnable2.SetParam("CharacterCharID", m_characterShowInfo.m_info._0024IJC());
 		}
 		ReturnPrevUITask();
 	}
 
-	private void CharacterSkinUIController_OnCurrency(ConfigDataCharacterSkinInfo _1, CurrencyType _1)
+	private void CharacterSkinUIController_OnCurrency(ConfigDataCharacterSkinInfo p1, CurrencyType p2)
 	{
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SkinTicketNotEnoughToPay), () =>
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_SkinTicketNotEnoughToPay), () =>
 		{
 			GiftInfo giftInfo = null;
-			ConfigDataCurrencyInfo configDataCurrencyInfo = ConfigDataLoader.Instance.GetConfigDataCurrencyInfo((int)_1);
+			ConfigDataCurrencyInfo configDataCurrencyInfo = ConfigDataLoader.Instance.GetConfigDataCurrencyInfo((int)p2);
 			if (configDataCurrencyInfo != null)
 			{
-				giftInfo = configDataCurrencyInfo.SellInGiftInfos.FirstOrDefault((GiftInfo giftInfo2) => GameStaticVar.gamePlayer._0024LzD(giftInfo2.GiftItemId, out var _));
+				giftInfo = configDataCurrencyInfo.SellInGiftInfos.FirstOrDefault((GiftInfo giftInfo2) => GameStaticVar.gamePlayer._0024Nae(giftInfo2.GiftItemId, out var _));
 			}
 			if (giftInfo != null)
 			{
@@ -748,27 +752,27 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		});
 	}
 
-	private void CharacterSkinUIController_OnBuy(ConfigDataCharacterSkinInfo _1)
+	private void CharacterSkinUIController_OnBuy(ConfigDataCharacterSkinInfo p1)
 	{
-		MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuyAsk), ConfigDataUtils._0024MGb(_1.NameStrKey)), () =>
+		MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_BuyAsk), ConfigDataUtils._0024Shb(p1.NameStrKey)), () =>
 		{
-			CharacterSkinUIController_BuyAction(_1);
+			CharacterSkinUIController_BuyAction(p1);
 		}, () =>
 		{
 		});
 	}
 
-	private void CharacterSkinUIController_BuyAction(ConfigDataCharacterSkinInfo _1)
+	private void CharacterSkinUIController_BuyAction(ConfigDataCharacterSkinInfo p1)
 	{
 		if (m_showMode == CharacterSkinShowMode.StoreBuy)
 		{
-			if (m_buyAction != null && m_buyAction(_1))
+			if (m_buyAction != null && m_buyAction(p1))
 			{
 				CharacterSkinUIController_OnClose();
 			}
 			return;
 		}
-		FixedStoreItem charSkinStoreItem = GetCharSkinStoreItem(_1);
+		FixedStoreItem charSkinStoreItem = GetCharSkinStoreItem(p1);
 		if (charSkinStoreItem == null)
 		{
 			Debug.LogError("in CharacterSkinUIController_BuyAction, fixItem is null !");
@@ -779,18 +783,18 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		}
 	}
 
-	private void CharacterSkinUIController_BuyResult(int _1, int _1, int _1, List<BagItem> _1)
+	private void CharacterSkinUIController_BuyResult(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			StoreUITask.HandleNetError(_1, _1, _1);
+			StoreUITask.HandleNetError(p2, p3, p1);
 			return;
 		}
-		ShowRewardUITask.StartUITask(_1, false, null, false);
+		ShowRewardUITask.StartUITask(p4, p2: false, null, p4: false);
 		UpdateView();
 	}
 
-	private void OnEquipSkillEffectBtnClick(UIControllerBase _1)
+	private void OnEquipSkillEffectBtnClick(UIControllerBase p1)
 	{
 		SkillEffectData? selectedSkillEffectData = m_killEffectUI.m_selectedSkillEffectData;
 		if (selectedSkillEffectData.HasValue)
@@ -798,7 +802,7 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 			bool flag = false;
 			if (m_characterShowInfo != null && m_characterShowInfo.m_info != null)
 			{
-				flag = m_characterShowInfo.m_info._0024OIC() == selectedSkillEffectData.Value.ConfigId;
+				flag = m_characterShowInfo.m_info._0024KJC() == selectedSkillEffectData.Value.ConfigId;
 			}
 			if (flag)
 			{
@@ -811,19 +815,19 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		}
 	}
 
-	private void EquipSkillEffectInternal(int _1)
+	private void EquipSkillEffectInternal(int p1)
 	{
-		new SkillEffectEquipNetTask(m_characterShowInfo.m_info._0024MIC(), _1).Send((SkillEffectEquipNetTask skillEffectEquipNetTask) =>
+		new SkillEffectEquipNetTask(m_characterShowInfo.m_info._0024IJC(), p1).Send((SkillEffectEquipNetTask skillEffectEquipNetTask) =>
 		{
 			if (skillEffectEquipNetTask.Result == 0)
 			{
-				TipWindowUITask.ShowTipWindow((_1 == 0) ? StringTableId.StringTableId_SkillEffectUnequipped : StringTableId.StringTableId_SkillEffectEquipped);
-				m_killEffectUI.RefreshBottomUI4SkillEffect(_1: true);
+				TipWindowUITask.ShowTipWindow((p1 == 0) ? StringTableId.StringTableId_SkillEffectUnequipped : StringTableId.StringTableId_SkillEffectEquipped);
+				m_killEffectUI.RefreshBottomUI4SkillEffect(p1: true);
 			}
 		});
 	}
 
-	private void OnSkillEffectPreviewClick(UIControllerBase _1)
+	private void OnSkillEffectPreviewClick(UIControllerBase p1)
 	{
 		BattleStaticVar.PreIntent = m_currIntent;
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
@@ -834,53 +838,53 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		num = ((m_showMode != CharacterSkinShowMode.CheckBattleEffectShow) ? m_characterShowInfo.m_confInfo.ID : ConfigDataLoader.Instance.GetConfigDataCharacterSkillEffectInfo(m_storeShowKillEffectId).CharId);
 		int num2 = 26899100;
 		int skillEffectPreviewCharId = GetSkillEffectPreviewCharId(num2, num);
-		BattleType battleType = BattleType.BattleType_SkillEffectPreview;
-		GameStaticVar.gamePlayer._0024JJd(battleType, skillEffectPreviewCharId);
-		Singleton<BattleManager>.Instance.StartBattleLocal(battleType, num2);
+		BattleType p2 = BattleType.BattleType_SkillEffectPreview;
+		GameStaticVar.gamePlayer._0024LKd(p2, skillEffectPreviewCharId);
+		Singleton<BattleManager>.Instance.StartBattleLocal(p2, num2);
 	}
 
-	private int GetSkillEffectPreviewCharId(int _1, int _1)
+	private int GetSkillEffectPreviewCharId(int p1, int p2)
 	{
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1);
 		if (configDataBattleSceneInfo == null)
 		{
-			return _1;
+			return p2;
 		}
 		ConfigDataStaticActorPoolInfo configDataStaticActorPoolInfo = ConfigDataLoader.Instance.GetConfigDataStaticActorPoolInfo(configDataBattleSceneInfo.AttackStaticActorPoolId);
 		if (configDataStaticActorPoolInfo == null)
 		{
-			return _1;
+			return p2;
 		}
 		foreach (int filterParam in configDataStaticActorPoolInfo.FilterParams)
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(filterParam);
-			if (configDataCharacterInfo != null && configDataCharacterInfo.RelationalBasicCharacterId == _1)
+			if (configDataCharacterInfo != null && configDataCharacterInfo.RelationalBasicCharacterId == p2)
 			{
 				return filterParam;
 			}
 		}
-		return _1;
+		return p2;
 	}
 
-	public FixedStoreItem GetCharSkinStoreItem(ConfigDataCharacterSkinInfo _1)
+	public FixedStoreItem GetCharSkinStoreItem(ConfigDataCharacterSkinInfo p1)
 	{
-		m_playerContext.GamePlayer._0024NTd();
-		FixedStore fixedStore = m_playerContext.GamePlayer._0024duD(5);
+		m_playerContext.GamePlayer._0024PUd();
+		FixedStore fixedStore = m_playerContext.GamePlayer._0024fvD(5);
 		if (fixedStore == null)
 		{
 			return null;
 		}
-		foreach (FixedStoreItem item in fixedStore._0024kib())
+		foreach (FixedStoreItem item in fixedStore._0024qIb())
 		{
-			if (!item._0024Gib())
+			if (!item._0024MIb())
 			{
 				continue;
 			}
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item._0024MHb().ItemId);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item._0024Sib().ItemId);
 			if (configDataItemInfo != null && configDataItemInfo.FunType == ItemFunType.ItemFunType_AddCharacterSkin && configDataItemInfo.FunParams.Count > 0)
 			{
-				int num = configDataItemInfo.FunParams.get_Item(0);
-				if (ConfigDataLoader.Instance.GetConfigDataCharacterSkinInfo(num) == _1 && item.ShowEndTime >= GameStaticVar.playerContext.GetCurrServerTime() && item.ShowStartTime <= GameStaticVar.playerContext.GetCurrServerTime())
+				int p2 = configDataItemInfo.FunParams.get_Item(0);
+				if (ConfigDataLoader.Instance.GetConfigDataCharacterSkinInfo(p2) == p1 && item.ShowEndTime >= GameStaticVar.playerContext.GetCurrServerTime() && item.ShowStartTime <= GameStaticVar.playerContext.GetCurrServerTime())
 				{
 					return item;
 				}
@@ -889,10 +893,10 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		return null;
 	}
 
-	public bool OnBuySkinGoods(FixedStoreItem _1, Action<int, int, int, List<BagItem>> _1)
+	public bool OnBuySkinGoods(FixedStoreItem p1, Action<int, int, int, List<BagItem>> p2)
 	{
-		int num = 5;
-		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(num);
+		int p3 = 5;
+		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(p3);
 		if (configDataStoreInfo == null)
 		{
 			Debug.Log("Miss Store: StoreId_SkinHero");
@@ -900,73 +904,73 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		}
 		if (configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 		{
-			FixedStore fixedStore = GameStaticVar.gamePlayer._0024duD(num);
+			FixedStore fixedStore = GameStaticVar.gamePlayer._0024fvD(p3);
 			if (fixedStore == null)
 			{
-				Debug.Log("Miss FixedStore:" + num);
+				Debug.Log("Miss FixedStore:" + p3);
 				return false;
 			}
-			int num2 = _1._0024mHb();
-			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1._0024mHb());
+			int p4 = p1._0024sib();
+			FixedStoreItem fixedStoreItem = fixedStore._0024rIb(p1._0024sib());
 			if (fixedStoreItem == null)
 			{
-				Debug.Log("in OnBuySkinGoods, Miss StoreItem:" + num2);
+				Debug.Log("in OnBuySkinGoods, Miss StoreItem:" + p4);
 				return false;
 			}
-			if (fixedStoreItem._0024wHb())
+			if (fixedStoreItem._0024cIb())
 			{
-				Debug.Log("in OnBuySkinGoods, SelOut StoreItem:" + num2);
+				Debug.Log("in OnBuySkinGoods, SelOut StoreItem:" + p4);
 				return false;
 			}
-			fixedStoreItem._0024MHb();
-			int _2 = int.MinValue;
-			if (GameStaticVar.gamePlayer._0024ywd(fixedStore, fixedStoreItem, 1, out _2))
+			fixedStoreItem._0024Sib();
+			int p5 = int.MinValue;
+			if (GameStaticVar.gamePlayer._0024aXd(fixedStore, fixedStoreItem, 1, out p5))
 			{
-				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask(num, num2, -1, 1);
-				storeBuyFixItemNetTask.OnAck = _1;
+				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask(p3, p4, -1, 1);
+				storeBuyFixItemNetTask.OnAck = p2;
 				storeBuyFixItemNetTask.Start();
 				return true;
 			}
-			OnStoreError(_2, fixedStoreItem);
+			OnStoreError(p5, fixedStoreItem);
 		}
 		return false;
 	}
 
-	public void OnStoreError(int _1, FixedStoreItem _1)
+	public void OnStoreError(int p1, FixedStoreItem p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 2006:
 		case 3001:
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 			break;
 		case 5002:
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)_1._0024nHb());
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo((int)p2._0024tib());
 			if (configDataItemInfo != null)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotEnough), ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey)));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_NotEnough), ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey)));
 			}
 			else
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_1);
+				CommonUtility.ShowErrorCodeStringInfo(p1);
 			}
 			break;
 		}
 		default:
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 			break;
 		}
 	}
 
-	private void CharacterSkinUIController_OnPutOnSkin(ConfigDataCharacterSkinInfo _1)
+	private void CharacterSkinUIController_OnPutOnSkin(ConfigDataCharacterSkinInfo p1)
 	{
-		CharacterSkinChangeNetTask netTask = new CharacterSkinChangeNetTask(m_characterShowInfo.m_confInfo.ID, _1.ID);
+		CharacterSkinChangeNetTask netTask = new CharacterSkinChangeNetTask(m_characterShowInfo.m_confInfo.ID, p1.ID);
 		netTask.EventOnStop += (Task task) =>
 		{
 			if ((task as CharacterSkinChangeNetTask).Result == 0)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChangeSkinSuccess));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_ChangeSkinSuccess));
 				EnablePipelineStateMask(PipeLineStateMaskType.ChangeSkin);
 				StartUpdatePipeLine();
 			}
@@ -983,19 +987,19 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		StartUpdatePipeLine();
 	}
 
-	private void CharacterSkinUIController_Offset(Vector3 _1)
+	private void CharacterSkinUIController_Offset(Vector3 p1)
 	{
-		m_playerSkin3DCtrl.UpdateRaoation(_1);
+		m_playerSkin3DCtrl.UpdateRaoation(p1);
 	}
 
-	private void OnUnLockCb(UIControllerBase _1)
+	private void OnUnLockCb(UIControllerBase p1)
 	{
 		ConfigDataCharacterSkinInfo curSelSkinConf = m_mainCtrl.CurSelSkinConf;
 		if (curSelSkinConf.UnlockItemId > 0)
 		{
-			if (!GameStaticVar.gamePlayer._0024DMD(curSelSkinConf.OwnCharShowInfo.OwnerCharId, curSelSkinConf.ID, out var _2))
+			if (!GameStaticVar.gamePlayer._0024FND(curSelSkinConf.OwnCharShowInfo.OwnerCharId, curSelSkinConf.ID, out var p2))
 			{
-				TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+				TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 				return;
 			}
 			new CharacterSkinUnlockNetTask(curSelSkinConf.OwnCharShowInfo.OwnerCharId, curSelSkinConf.ID).Send((CharacterSkinUnlockNetTask characterSkinUnlockNetTask) =>
@@ -1018,8 +1022,8 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 			Debug.LogError("OnUnLockCb curSkinId is zero !!!");
 			return;
 		}
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(missionId);
-		if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024oyD(missionId);
+		if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024ije())
 		{
 			MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(missionId);
 			missionCompletedConfirmReqNetTask.EventOnStop += OnMissionCompletedConfirmAck;
@@ -1027,9 +1031,9 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		}
 	}
 
-	private void OnMissionCompletedConfirmAck(Task _1)
+	private void OnMissionCompletedConfirmAck(Task p1)
 	{
-		if (!(_1 is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask))
+		if (!(p1 is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask))
 		{
 			Debug.LogError("MissionCompletedConfirmReqNetTask == null");
 		}
@@ -1044,22 +1048,22 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		}
 	}
 
-	public new void ShowOrHideLayer(bool _1, SceneLayerBase _1)
+	public new void ShowOrHideLayer(bool p1, SceneLayerBase p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p2 == null || p2 == null)
 		{
 			return;
 		}
-		if (_1)
+		if (p1)
 		{
-			if (_1.State != SceneLayerBase.LayerState.InStack)
+			if (p2.State != SceneLayerBase.LayerState.InStack)
 			{
-				SceneManager.Instance.PushLayer(_1);
+				SceneManager.Instance.PushLayer(p2);
 			}
 		}
-		else if (_1.State == SceneLayerBase.LayerState.InStack)
+		else if (p2.State == SceneLayerBase.LayerState.InStack)
 		{
-			SceneManager.Instance.PopLayer(_1);
+			SceneManager.Instance.PopLayer(p2);
 		}
 	}
 
@@ -1072,7 +1076,7 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 			switch (m_characterMode)
 			{
 			case CharacterMode.ShowOther:
-				AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_SelectCardBGM));
+				AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_SelectCardBGM));
 				break;
 			case CharacterMode.MyCharacter:
 				AudioPlayUtility.PlayBackGroundMusic("BGM_Character_0");
@@ -1084,13 +1088,13 @@ public sealed class CharacterSkinUITask(string _1) : UITask("CharacterSkinUITask
 		}
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 }

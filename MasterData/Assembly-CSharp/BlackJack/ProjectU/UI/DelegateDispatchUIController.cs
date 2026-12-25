@@ -91,33 +91,33 @@ public class DelegateDispatchUIController : UIControllerBase
 		}
 	}
 
-	public void SetState(EState _1, bool _1 = false)
+	public void SetState(EState p1, bool p2 = false)
 	{
-		m_state = _1;
-		string stateName = GetStateName(_1);
+		m_state = p1;
+		string stateName = GetStateName(p1);
 		if (!string.IsNullOrEmpty(stateName))
 		{
-			m_mainStateCtrl.SetToUIStateExtra(stateName, _1);
+			m_mainStateCtrl.SetToUIStateExtra(stateName, p2);
 		}
 	}
 
-	public void UpdateView(DelegateDistrictInfo _1)
+	public void UpdateView(DelegateDistrictInfo p1)
 	{
-		m_districtInfo = _1;
-		m_bgImage.sprite = AssetUtility.GetSprite(_1.configInfo.BackgroundPath);
-		m_mapNameText.text = _1.configInfo.Name;
-		m_repNameText.text = _1.prestigeInfo.Name;
-		int prestigeValue = _1.prestigeValue;
-		int num = ((_1.prestigeInfo != null) ? _1.prestigeInfo.MaxValue : 0);
+		m_districtInfo = p1;
+		m_bgImage.sprite = AssetUtility.GetSprite(p1.configInfo.BackgroundPath);
+		m_mapNameText.text = p1.configInfo.Name;
+		m_repNameText.text = p1.prestigeInfo.Name;
+		int prestigeValue = p1.prestigeValue;
+		int num = ((p1.prestigeInfo != null) ? p1.prestigeInfo.MaxValue : 0);
 		m_curRepValueText.text = prestigeValue.ToString();
 		m_maxRepValueText.text = num.ToString();
-		m_storeBtn.SetActiveSafely(_1.hasPrestige);
-		m_prestigeGroup.SetActiveSafely(_1.hasPrestige);
+		m_storeBtn.SetActiveSafely(p1.hasPrestige);
+		m_prestigeGroup.SetActiveSafely(p1.hasPrestige);
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.Show => "Show", 
 			EState.List => "HeroListToDelegation", 

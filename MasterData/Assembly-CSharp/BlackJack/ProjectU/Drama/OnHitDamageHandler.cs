@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.Drama;
 
-public class OnHitDamageHandler(DramaBase _1) : OnHitCombatHandler(_1)
+public class OnHitDamageHandler(DramaBase p1) : OnHitCombatHandler(p1)
 {
 	public int attackerId;
 
@@ -210,16 +210,16 @@ public class OnHitDamageHandler(DramaBase _1) : OnHitCombatHandler(_1)
 			m_needDefToAtt = false;
 			randomHitAnimationClip = GetRandomHitAnimationClip();
 		}
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024oub((randomHitAnimationClip != null) ? randomHitAnimationClip.name : string.Empty);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024VUb((randomHitAnimationClip != null) ? randomHitAnimationClip.name : string.Empty);
 		if (dramaSequenceAnimationWrap == null)
 		{
 			if (restraint < 0)
 			{
-				dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024oub(ConstDefine.m_hitBlockAnimationClipName);
+				dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024VUb(ConstDefine.m_hitBlockAnimationClipName);
 			}
 			if (dramaSequenceAnimationWrap == null)
 			{
-				dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024oub(ConstDefine.m_hitAnimationClipName);
+				dramaSequenceAnimationWrap = m_hitter.DramaContainer._0024VUb(ConstDefine.m_hitAnimationClipName);
 			}
 		}
 		if (dramaSequenceAnimationWrap == null)
@@ -239,7 +239,7 @@ public class OnHitDamageHandler(DramaBase _1) : OnHitCombatHandler(_1)
 			}
 			else
 			{
-				dramaCharacterChangeMaterial.Set("mute", _1: true);
+				dramaCharacterChangeMaterial.Set("mute", p2: true);
 				dramaCharacterChangeMaterial.ParseData();
 			}
 		}
@@ -258,7 +258,7 @@ public class OnHitDamageHandler(DramaBase _1) : OnHitCombatHandler(_1)
 				}
 				else
 				{
-					BattleHelper._0024AUb(item, hitBehaviourInfo.hitEffect);
+					BattleHelper._0024ivb(item, hitBehaviourInfo.hitEffect);
 				}
 			}
 			item.AddActorId(targetId);
@@ -302,17 +302,17 @@ public class OnHitDamageHandler(DramaBase _1) : OnHitCombatHandler(_1)
 		});
 	}
 
-	private void HandleDramaPlayAnim(DramaPlayAnimation _1, AnimationClip _1)
+	private void HandleDramaPlayAnim(DramaPlayAnimation p1, AnimationClip p2)
 	{
 		if (disableAnim)
 		{
-			_1.isMute = true;
+			p1.isMute = true;
 			return;
 		}
-		_1.actor = m_hitter;
+		p1.actor = m_hitter;
 		if (needSkipLastHitPerformance && m_isLastHit)
 		{
-			_1.isMute = true;
+			p1.isMute = true;
 		}
 		else if (m_isLastHit)
 		{
@@ -321,14 +321,14 @@ public class OnHitDamageHandler(DramaBase _1) : OnHitCombatHandler(_1)
 			case ProcessType.ProcessType_NormalDoubleHit:
 				if (m_attacker != null)
 				{
-					_1.validTime = 1f / 30f * m_attacker.CharacterMotionParams.m_doubleAttackAfterHitTime;
+					p1.validTime = 1f / 30f * m_attacker.CharacterMotionParams.m_doubleAttackAfterHitTime;
 				}
 				m_hitter.SetAnimatorSpeed(EActorAnimSpeedPriority.Double, BattlePipelineTimeSetting.Instance.m_attackDoubleSlowMotionSpeed);
 				break;
 			case ProcessType.ProcessType_NormalChasingStrike:
 				if (m_attacker != null)
 				{
-					_1.validTime = 1f / 30f * (isSwitchCamp ? m_attacker : m_hitter).CharacterMotionParams.m_chasingAttackAfterHitTime;
+					p1.validTime = 1f / 30f * (isSwitchCamp ? m_attacker : m_hitter).CharacterMotionParams.m_chasingAttackAfterHitTime;
 					SceneActorBase sceneActorBase = (isSwitchCamp ? m_attacker : m_hitter);
 					if (sceneActorBase != null)
 					{
@@ -340,25 +340,25 @@ public class OnHitDamageHandler(DramaBase _1) : OnHitCombatHandler(_1)
 		}
 		else
 		{
-			_1.validTime = 0f;
+			p1.validTime = 0f;
 		}
 		if (m_isAir && !m_needDefToAtt)
 		{
-			_1.path = "OnHitAir.OnHitAir";
+			p1.path = "OnHitAir.OnHitAir";
 		}
 		else
 		{
-			_1.path = ConstDefine.m_dummyStateName;
-			_1.replaceName = ((_1 != null) ? _1.name : string.Empty);
+			p1.path = ConstDefine.m_dummyStateName;
+			p1.replaceName = ((p2 != null) ? p2.name : string.Empty);
 		}
 		if (!m_needDefToAtt)
 		{
-			_1.blendIdleTrigger = true;
-			_1.xzRatioRootMotion = (m_hitter.canPushBack ? m_moveLength : 0f);
+			p1.blendIdleTrigger = true;
+			p1.xzRatioRootMotion = (m_hitter.canPushBack ? m_moveLength : 0f);
 		}
 		else if (m_hitter.CharacterMotionParams.m_airActualHeight > 0f)
 		{
-			_1.yRatioRootMotion = m_hitter.transform.position.y / m_hitter.CharacterMotionParams.m_airActualHeight;
+			p1.yRatioRootMotion = m_hitter.transform.position.y / m_hitter.CharacterMotionParams.m_airActualHeight;
 		}
 	}
 

@@ -37,43 +37,43 @@ public class TianDiJourneyUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_controllers;
 
-	public static bool CanOpen(bool _1 = false)
+	public static bool CanOpen(bool p1 = false)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		int _2 = 0;
-		if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_TiandiJourneyMilestone, out _2))
+		int p2 = 0;
+		if (!projectUPlayerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_TiandiJourneyMilestone, out p2))
 		{
-			if (_1)
+			if (p1)
 			{
-				CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
+				CommonUtility.ShowErroCodesStringInfoAndSpecial(p2);
 			}
 			return false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_TiandiJourney, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_TiandiJourney, p1))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static void StartTask(UIIntent _1, Action _1 = null)
+	public static void StartTask(UIIntent p1, Action p2 = null)
 	{
-		if (CanOpen(_1: true))
+		if (CanOpen(p1: true))
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(TianDiJourneyUITask).Name);
-			UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, null, _1: true, null, _1);
+			UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(TianDiJourneyUITask).Name);
+			UIManager.Instance.StartUITaskWithPrepare(p3, null, p3: true, null, p2);
 		}
 	}
 
-	public TianDiJourneyUITask(string _1)
+	public TianDiJourneyUITask(string p1)
 		: base("TianDiJourneyUITask")
 	{
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
 		TianDiJourneyMilestoneRankingQueryNetwork tianDiJourneyMilestoneRankingQueryNetwork = new TianDiJourneyMilestoneRankingQueryNetwork();
 		tianDiJourneyMilestoneRankingQueryNetwork.EventOnStop += (Task task) =>
@@ -83,9 +83,9 @@ public class TianDiJourneyUITask : UITask
 			{
 				CommonUtility.ShowErrorCodeStringInfo(tianDiJourneyMilestoneRankingQueryNetwork2.Result);
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(tianDiJourneyMilestoneRankingQueryNetwork2.Result == 0);
+				p2(tianDiJourneyMilestoneRankingQueryNetwork2.Result == 0);
 			}
 		};
 		tianDiJourneyMilestoneRankingQueryNetwork.Start();
@@ -98,7 +98,7 @@ public class TianDiJourneyUITask : UITask
 		m_mainCtrl.SetButtonClickListener("m_backBtn", OnBackBtnClick);
 		m_mainCtrl.SetButtonClickListener("m_explainBtn", OnExplainBtnClick);
 		m_mainCtrl.SetButtonClickListener("m_trophyBtn", OnTrophyBtnClick);
-		m_mainCtrl.SetButtonClickListener("m_mainButton", delegate
+		m_mainCtrl.SetButtonClickListener("m_mainButton", (UIControllerBase p1) =>
 		{
 			QuickEnterUITask.SetBelongUITask(this);
 		});
@@ -115,18 +115,18 @@ public class TianDiJourneyUITask : UITask
 		m_mainCtrl.UpdateView(flag);
 	}
 
-	private void OnBackBtnClick(UIControllerBase _1)
+	private void OnBackBtnClick(UIControllerBase p1)
 	{
 		Pause();
 		ReturnPrevUITask();
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_TiandiJourneyMilestone);
 	}
 
-	private void OnTrophyBtnClick(UIControllerBase _1)
+	private void OnTrophyBtnClick(UIControllerBase p1)
 	{
 		TianDiJourneyTrophyUITask.StartTask(m_currIntent, () =>
 		{

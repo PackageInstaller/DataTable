@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompCustomizedCharacter : GamePlayerCompCustomizedCharacterBase, IGamePlayerCompCustomizedCharacter, IGamePlayerCompCustomizedCharacterBase, IGamePlayerComp, IGamePlayerCustomizedCharacterBase, IGamePlayerCustomizedCharacterBattleBase, IGamePlayerCustomizedCharacter
 {
-	private ICustomizedCharacterDataContainer _0024Edb;
+	private ICustomizedCharacterDataContainer _0024cDb;
 
-	public GamePlayerCompCustomizedCharacter(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompCustomizedCharacter(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -19,147 +19,147 @@ public sealed class GamePlayerCompCustomizedCharacter : GamePlayerCompCustomized
 		{
 			return false;
 		}
-		_0024Edb = _0024fQB()._0024gQd() as ICustomizedCharacterDataContainer;
+		_0024cDb = _0024NrB()._0024iRd() as ICustomizedCharacterDataContainer;
 		return true;
 	}
 
-	public override bool _0024Kvd()
+	public override bool _0024Mwd()
 	{
-		if (!base._0024Kvd())
+		if (!base._0024Mwd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024lvd(int _1, out int _1, out int _1, out int _1)
+	public bool _0024nwd(int p1, out int p2, out int p3, out int p4)
 	{
-		_1 = 0;
-		_1 = 0;
-		_1 = 0;
-		CustomizedCharacterInfo customizedCharacterInfo = _0024Edb._0024BWe(_1);
+		p2 = 0;
+		p3 = 0;
+		p4 = 0;
+		CustomizedCharacterInfo customizedCharacterInfo = _0024cDb._0024QXe(p1);
 		if (customizedCharacterInfo == null)
 		{
 			return false;
 		}
-		_1 = customizedCharacterInfo._0024qGb();
+		p2 = customizedCharacterInfo._0024whb();
 		long[] soulStoneInstanceIds = customizedCharacterInfo.SoulStoneInstanceIds;
 		for (int i = 0; i < soulStoneInstanceIds.Length; i++)
 		{
 			if (soulStoneInstanceIds[i] > 0)
 			{
-				_1++;
+				p3++;
 			}
 		}
 		foreach (KeyValuePair<CharacterEquipType, long> equipInfo in customizedCharacterInfo.EquipInfos)
 		{
 			if (equipInfo.Value > 0)
 			{
-				_1++;
+				p4++;
 			}
 		}
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CanEquipSkillCountMax);
-		if (_1 < configDataConfigableConstInt || _1 < customizedCharacterInfo.SoulStoneInstanceIds.Length || _1 < customizedCharacterInfo.EquipInfos.Count)
+		if (p2 < configDataConfigableConstInt || p3 < customizedCharacterInfo.SoulStoneInstanceIds.Length || p4 < customizedCharacterInfo.EquipInfos.Count)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public int _0024Lvd(long _1)
+	public int _0024Nwd(long p1)
 	{
-		return _0024xQB(_1);
+		return _0024FRB(p1);
 	}
 
-	public int _0024mvd(long _1)
+	public int _0024owd(long p1)
 	{
-		return _0024VQB(_1);
+		return _0024eRB(p1);
 	}
 
-	public void _0024Mvd(bool _1, List<CustomizedCharacterInfo> _1)
+	public void _0024Owd(bool p1, List<CustomizedCharacterInfo> p2)
 	{
-		if (!_0024Edb._0024ywe() & _1)
+		if (!_0024cDb._0024nXe() & p1)
 		{
-			_0024Edb._0024Ywe();
-			foreach (CustomizedCharacterInfo item in _1)
+			_0024cDb._0024NXe();
+			foreach (CustomizedCharacterInfo item in p2)
 			{
-				_0024Edb._0024bWe(item);
+				_0024cDb._0024qXe(item);
 			}
-			_0024UQB();
+			_0024dRB();
 		}
 		m_pvpActorCache.Clear();
 	}
 
-	public void _0024nvd(List<CustomizedCharacterInfo> _1)
+	public void _0024pwd(List<CustomizedCharacterInfo> p1)
 	{
-		if (!_0024Edb._0024ywe())
+		if (!_0024cDb._0024nXe())
 		{
 			return;
 		}
-		_0024Edb._0024zwe();
-		foreach (CustomizedCharacterInfo item in _1)
+		_0024cDb._0024oXe();
+		foreach (CustomizedCharacterInfo item in p1)
 		{
-			_0024Edb._0024bWe(item);
+			_0024cDb._0024qXe(item);
 		}
-		_0024UQB();
+		_0024dRB();
 		m_pvpActorCache.Clear();
 	}
 
-	public void _0024Nvd()
-	{
-		m_pvpActorCache.Clear();
-	}
-
-	public void _0024ovd()
+	public void _0024Pwd()
 	{
 		m_pvpActorCache.Clear();
 	}
 
-	public void _0024Ovd(int _1, int _1, bool _1, bool _1)
+	public void _0024qwd()
 	{
-		if (m_pvpActorCache.TryGetValue(_1, out var _))
+		m_pvpActorCache.Clear();
+	}
+
+	public void _0024Qwd(int p1, int p2, bool p3, bool p4)
+	{
+		if (m_pvpActorCache.TryGetValue(p1, out var _))
 		{
-			_0024MQB(_1, _1, _1, out var _);
+			_0024vrB(p1, p2, p3, out var _);
 		}
 	}
 
-	public void _0024pvd(int _1, int _1, bool _1, bool _1)
+	public void _0024rwd(int p1, int p2, bool p3, bool p4)
 	{
-		if (m_pvpActorCache.TryGetValue(_1, out var _))
+		if (m_pvpActorCache.TryGetValue(p1, out var _))
 		{
-			_0024nQB(_1, _1, _1, out var _);
+			_0024VrB(p1, p2, p3, out var _);
 		}
 	}
 
-	public void _0024Pvd(int _1, long _1)
+	public void _0024Rwd(int p1, long p2)
 	{
-		if (m_pvpActorCache.TryGetValue(_1, out var _) && _0024HPD(_1, _1, out var _2))
+		if (m_pvpActorCache.TryGetValue(p1, out var _) && _0024JQD(p1, p2, out var p3))
 		{
-			_0024NQB(_1, _1, out _2);
+			_0024wrB(p1, p2, out p3);
 		}
 	}
 
-	public void _0024qvd(int _1, CharacterEquipType _1)
+	public void _0024swd(int p1, CharacterEquipType p2)
 	{
-		if (m_pvpActorCache.TryGetValue(_1, out var _) && _0024iPD(_1, _1, out var _))
+		if (m_pvpActorCache.TryGetValue(p1, out var _) && _0024kQD(p1, p2, out var _))
 		{
-			_0024oQB(_1, _1);
+			_0024WrB(p1, p2);
 		}
 	}
 
-	public void _0024Qvd(int _1, long _1, int _1)
+	public void _0024Swd(int p1, long p2, int p3)
 	{
-		if (m_pvpActorCache.TryGetValue(_1, out var _) && _0024IPD(_1, _1, _1, out var _2))
+		if (m_pvpActorCache.TryGetValue(p1, out var _) && _0024KQD(p1, p2, p3, out var p4))
 		{
-			_0024PQB(_1, _1, _1, out _2);
+			_0024yrB(p1, p2, p3, out p4);
 		}
 	}
 
-	public void _0024rvd(int _1, long _1)
+	public void _0024twd(int p1, long p2)
 	{
-		if (m_pvpActorCache.TryGetValue(_1, out var _) && _0024jPD(_1, _1, out var _2))
+		if (m_pvpActorCache.TryGetValue(p1, out var _) && _0024lQD(p1, p2, out var p3))
 		{
-			_0024qQB(_1, _1, out _2);
+			_0024YrB(p1, p2, out p3);
 		}
 	}
 }

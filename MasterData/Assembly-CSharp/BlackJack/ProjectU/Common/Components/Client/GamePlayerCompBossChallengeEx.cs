@@ -7,14 +7,14 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompBossChallengeEx : GamePlayerCompBossChallengeExBase, IGamePlayerCompBossChallengeEx, IGamePlayerCompBossChallengeExBase, IGamePlayerComp, IGamePlayerBossChallengeExBase, IGamePlayerBossChallengeEx
 {
-	private IBossChallengeExDataContainer _0024OCb;
+	private IBossChallengeExDataContainer _0024mdb;
 
-	private IGamePlayerCompBattle _0024pCb;
+	private IGamePlayerCompBattle _0024Mdb;
 
-	private IGamePlayerCompBasicCtx _0024PCb;
+	private IGamePlayerCompBasicCtx _0024ndb;
 
-	public GamePlayerCompBossChallengeEx(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompBossChallengeEx(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -24,16 +24,16 @@ public sealed class GamePlayerCompBossChallengeEx : GamePlayerCompBossChallengeE
 		{
 			return false;
 		}
-		_0024PCb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtx>("BasicCtx");
-		_0024pCb = _0024fQB()._0024ypD<IGamePlayerCompBattle>("Battle");
-		_0024OCb = _0024fQB()._0024Yqd() as IBossChallengeExDataContainer;
+		_0024ndb = _0024NrB()._0024aQD<IGamePlayerCompBasicCtx>("BasicCtx");
+		_0024Mdb = _0024NrB()._0024aQD<IGamePlayerCompBattle>("Battle");
+		_0024mdb = _0024NrB()._0024ARd() as IBossChallengeExDataContainer;
 		return true;
 	}
 
-	public int _0024wTd()
+	public int _0024yUd()
 	{
 		int result = 0;
-		DateTime dateTime = _0024PCb._0024NTd();
+		DateTime dateTime = _0024ndb._0024PUd();
 		foreach (KeyValuePair<int, ConfigDataBossChallengeExEntryInfo> item in ConfigDataLoader.Instance.GetAllConfigDataBossChallengeExEntryInfo())
 		{
 			ConfigDataBossChallengeExEntryInfo value = item.Value;
@@ -46,30 +46,30 @@ public sealed class GamePlayerCompBossChallengeEx : GamePlayerCompBossChallengeE
 		return result;
 	}
 
-	public void _0024WTd(int _1, bool _1, bool _1, List<int> _1)
+	public void _0024YUd(int p1, bool p2, bool p3, List<int> p4)
 	{
-		_0024HnB(_1, _1, _1, _1);
+		_0024qNB(p1, p2, p3, p4);
 	}
 
-	public void _0024xTd(int _1)
+	public void _0024zUd(int p1)
 	{
-		_0024inB(_1);
+		_0024QNB(p1);
 	}
 
-	public override void _0024XTd(bool _1, int _1, bool _1, BattleResultStatInfo _1)
+	public override void _0024ZUd(bool p1, int p2, bool p3, BattleResultStatInfo p4)
 	{
-		base._0024XTd(_1, _1, _1, _1);
-		if (!_1 || _1 == null)
+		base._0024ZUd(p1, p2, p3, p4);
+		if (!p1 || p4 == null)
 		{
 			return;
 		}
-		foreach (int completedAchievementId in _1.m_completedAchievementIds)
+		foreach (int completedAchievementId in p4.m_completedAchievementIds)
 		{
-			_0024pCb._0024WJd(completedAchievementId);
+			_0024Mdb._0024YKd(completedAchievementId);
 		}
-		foreach (int gainedTreasureBoxId in _1.m_gainedTreasureBoxIds)
+		foreach (int gainedTreasureBoxId in p4.m_gainedTreasureBoxIds)
 		{
-			_0024pCb._0024zJd(gainedTreasureBoxId);
+			_0024Mdb._0024bld(gainedTreasureBoxId);
 		}
 	}
 }

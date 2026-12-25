@@ -6,13 +6,13 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class RiftReviewDataSection : RiftReviewDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		RiftReviewDataSectionNtf riftReviewDataSectionNtf = _1 as RiftReviewDataSectionNtf;
-		_0024Kcb((ushort)riftReviewDataSectionNtf.Version, (ushort)riftReviewDataSectionNtf.Version);
-		m_sectionInfos.AddRange(PBTransformer._0024JDB(riftReviewDataSectionNtf.SectionInfos));
-		m_achievementDialogInfos.AddRange(PBTransformer._0024LDB(riftReviewDataSectionNtf.AchievementDialogInfos));
+		RiftReviewDataSectionNtf riftReviewDataSectionNtf = p1 as RiftReviewDataSectionNtf;
+		_0024PCb((ushort)riftReviewDataSectionNtf.Version, (ushort)riftReviewDataSectionNtf.Version);
+		m_sectionInfos.AddRange(PBTransformer._0024reB(riftReviewDataSectionNtf.SectionInfos));
+		m_achievementDialogInfos.AddRange(PBTransformer._0024teB(riftReviewDataSectionNtf.AchievementDialogInfos));
 	}
 
 	public override void ClearInitedData()

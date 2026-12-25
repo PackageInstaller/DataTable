@@ -23,30 +23,30 @@ public class SoulTipController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public bool ShowState(WeaponInfo _1, int _1, SoulItemInfo _1, bool _1, IStaticActor _1)
+	public bool ShowState(WeaponInfo p1, int p2, SoulItemInfo p3, bool p4, IStaticActor p5)
 	{
-		CareerType item = _1._0024eFC();
-		if (!_1.Config.Careers.Contains(item))
+		CareerType item = p5._0024ZgC();
+		if (!p3.Config.Careers.Contains(item))
 		{
 			m_uiStateCtrl.SetToUIStateExtra("Jin");
 		}
 		else
 		{
-			List<SoulItemInfo> list = (from keyValuePair in _1._0024gMd()
+			List<SoulItemInfo> list = (from keyValuePair in p5._0024iNd()
 				select keyValuePair.Value).ToList();
-			if (SoulUIUtil.IsActiveSoulSuit(list, _1))
+			if (SoulUIUtil.IsActiveSoulSuit(list, p3))
 			{
 				m_uiStateCtrl.SetToUIStateExtra("Tong");
 			}
 			else
 			{
 				bool flag = false;
-				if (!_1 && list.get_Item(_1) == null)
+				if (!p4 && list.get_Item(p2) == null)
 				{
-					ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(_1.CharacterId);
+					ConfigDataCharacterBaseInfo configDataCharacterBaseInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(p1.CharacterId);
 					if (configDataCharacterBaseInfo != null)
 					{
-						flag = configDataCharacterBaseInfo.RecommendSoulSuitGroupIds.Contains(_1.Config.SuitGroupId);
+						flag = configDataCharacterBaseInfo.RecommendSoulSuitGroupIds.Contains(p3.Config.SuitGroupId);
 					}
 				}
 				if (flag)
@@ -60,14 +60,14 @@ public class SoulTipController : UIControllerBase
 			}
 		}
 		m_btnGetWay.onClick.RemoveAllListeners();
-		m_btnGetWay.SetActiveSafely(_1: false);
+		m_btnGetWay.SetActiveSafely(p2: false);
 		return false;
 	}
 
-	public bool ShowState(List<SoulItemInfo> _1, SoulItemInfo _1, bool _1)
+	public bool ShowState(List<SoulItemInfo> p1, SoulItemInfo p2, bool p3)
 	{
 		_ = GameManager.Instance.PlayerContext;
-		if (SoulUIUtil.IsActiveSoulSuit(_1, _1))
+		if (SoulUIUtil.IsActiveSoulSuit(p1, p2))
 		{
 			m_uiStateCtrl.SetToUIStateExtra("Tong");
 		}
@@ -76,25 +76,25 @@ public class SoulTipController : UIControllerBase
 			m_uiStateCtrl.SetToUIStateExtra("NoThing");
 		}
 		m_btnGetWay.onClick.RemoveAllListeners();
-		m_btnGetWay.SetActiveSafely(_1: false);
+		m_btnGetWay.SetActiveSafely(p2: false);
 		return false;
 	}
 
 	public void ShowGetWay()
 	{
 		m_uiStateCtrl.SetToUIStateExtra("NoThing");
-		m_btnGetWay.SetActiveSafely(_1: true);
+		m_btnGetWay.SetActiveSafely(p2: true);
 	}
 
 	public void ShowEmpty()
 	{
 		m_uiStateCtrl.SetToUIStateExtra("NoThing");
-		m_btnGetWay.SetActiveSafely(_1: false);
+		m_btnGetWay.SetActiveSafely(p2: false);
 	}
 
 	public void ShowNew()
 	{
 		m_uiStateCtrl.SetToUIStateExtra("New");
-		m_btnGetWay.SetActiveSafely(_1: false);
+		m_btnGetWay.SetActiveSafely(p2: false);
 	}
 }

@@ -9,8 +9,8 @@ public class IDAttribute : Attribute
 
 	public string Id => _id;
 
-	public IDAttribute(string _1)
+	public IDAttribute(string p1)
 	{
-		_id = _1;
+		_id = p1;
 	}
 }

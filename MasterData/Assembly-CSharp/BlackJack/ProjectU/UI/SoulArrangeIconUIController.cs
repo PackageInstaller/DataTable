@@ -28,11 +28,11 @@ public sealed class SoulArrangeIconUIController : UIControllerBase
 	[AutoBind("./LockOpen", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_lockOpen;
 
-	public void ShowIcon(int _1, bool _1)
+	public void ShowIcon(int p1, bool p2)
 	{
-		m_labelId = _1;
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Lock" : "Unlock");
-		ConfigDataSoulStoneLabelInfo configDataSoulStoneLabelInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneLabelInfo(_1);
+		m_labelId = p1;
+		m_stateCtrl.SetToUIStateExtra(p2 ? "Lock" : "Unlock");
+		ConfigDataSoulStoneLabelInfo configDataSoulStoneLabelInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneLabelInfo(p1);
 		if (configDataSoulStoneLabelInfo != null)
 		{
 			m_lockGrey.sprite = AssetUtility.GetSprite(configDataSoulStoneLabelInfo.GrayImg);

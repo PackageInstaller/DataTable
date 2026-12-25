@@ -50,61 +50,61 @@ public sealed class BattleResourcePlan
 		}
 	}
 
-	public BattleResourcePlan(string _1)
+	public BattleResourcePlan(string p1)
 	{
 		BatchId = ++m_nextBatchId;
 		CreateTime = Time.realtimeSinceStartup;
 		Deadline = CreateTime + 10f;
-		ProcessName = _1;
+		ProcessName = p1;
 	}
 
-	public void SetContext(int _1, int _1)
+	public void SetContext(int p1, int p2)
 	{
-		if (SkillId <= 0 && _1 > 0)
+		if (SkillId <= 0 && p1 > 0)
 		{
-			SkillId = _1;
+			SkillId = p1;
 		}
-		if (ActorId <= 0 && _1 > 0)
+		if (ActorId <= 0 && p2 > 0)
 		{
-			ActorId = _1;
+			ActorId = p2;
 		}
 	}
 
-	public void Add<T>(string _1, BattleResourcePriority _1, string _1, BattleResourceWarmupType _1 = BattleResourceWarmupType.None) where T : UnityEngine.Object
+	public void Add<T>(string p1, BattleResourcePriority p2, string p3, BattleResourceWarmupType p4 = BattleResourceWarmupType.None) where T : UnityEngine.Object
 	{
-		Add(_1, typeof(T), _1, _1, _1);
+		Add(p1, typeof(T), p2, p3, p4);
 	}
 
-	public void Add(string _1, Type _1, BattleResourcePriority _1, string _1, BattleResourceWarmupType _1 = BattleResourceWarmupType.None)
+	public void Add(string p1, Type p2, BattleResourcePriority p3, string p4, BattleResourceWarmupType p5 = BattleResourceWarmupType.None)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return;
 		}
-		Type type = _1 ?? typeof(UnityEngine.Object);
-		string key = BattleResourceRequest.GetKey(_1, type);
+		Type p6 = p2 ?? typeof(UnityEngine.Object);
+		string key = BattleResourceRequest.GetKey(p1, p6);
 		if (m_requestMap.TryGetValue(key, out var value))
 		{
-			if (value.Merge(_1, _1, _1))
+			if (value.Merge(p3, p5, p4))
 			{
 				m_requestVersion++;
 			}
 		}
 		else
 		{
-			value = new BattleResourceRequest(_1, type, _1, BattleResourceScope.Battle, _1, _1);
+			value = new BattleResourceRequest(p1, p6, p3, BattleResourceScope.Battle, p5, p4);
 			m_requestMap.Add(key, value);
 			m_requests.Add(value);
 			m_requestVersion++;
 		}
 	}
 
-	private int CountByPriority(BattleResourcePriority _1)
+	private int CountByPriority(BattleResourcePriority p1)
 	{
 		int num = 0;
 		for (int i = 0; i < m_requests.Count; i++)
 		{
-			if (m_requests.get_Item(i).Priority == _1)
+			if (m_requests.get_Item(i).Priority == p1)
 			{
 				num++;
 			}

@@ -173,19 +173,19 @@ public sealed class ConfigDataFlyObjetInfo : IMessage<ConfigDataFlyObjetInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFlyObjetInfo(ConfigDataFlyObjetInfo _1)
+	public ConfigDataFlyObjetInfo(ConfigDataFlyObjetInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LaunchCoordinateX_ = _1.LaunchCoordinateX_;
-		LaunchCoordinateY_ = _1.LaunchCoordinateY_;
-		LaunchCoordinateZ_ = _1.LaunchCoordinateZ_;
-		TrajectoryType_ = _1.TrajectoryType_;
-		TrajectoryParams_ = _1.TrajectoryParams_.Clone();
-		FlyObjetVelocity_ = _1.FlyObjetVelocity_;
-		FlyObjetEffect_ = _1.FlyObjetEffect_;
-		ReplaceFlyId_ = _1.ReplaceFlyId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LaunchCoordinateX_ = p1.LaunchCoordinateX_;
+		LaunchCoordinateY_ = p1.LaunchCoordinateY_;
+		LaunchCoordinateZ_ = p1.LaunchCoordinateZ_;
+		TrajectoryType_ = p1.TrajectoryType_;
+		TrajectoryParams_ = p1.TrajectoryParams_.Clone();
+		FlyObjetVelocity_ = p1.FlyObjetVelocity_;
+		FlyObjetEffect_ = p1.FlyObjetEffect_;
+		ReplaceFlyId_ = p1.ReplaceFlyId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -195,59 +195,59 @@ public sealed class ConfigDataFlyObjetInfo : IMessage<ConfigDataFlyObjetInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFlyObjetInfo);
+		return Equals(p1 as ConfigDataFlyObjetInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFlyObjetInfo _1)
+	public bool Equals(ConfigDataFlyObjetInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(LaunchCoordinateX, _1.LaunchCoordinateX))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(LaunchCoordinateX, p1.LaunchCoordinateX))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(LaunchCoordinateY, _1.LaunchCoordinateY))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(LaunchCoordinateY, p1.LaunchCoordinateY))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(LaunchCoordinateZ, _1.LaunchCoordinateZ))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(LaunchCoordinateZ, p1.LaunchCoordinateZ))
 		{
 			return false;
 		}
-		if (TrajectoryType != _1.TrajectoryType)
+		if (TrajectoryType != p1.TrajectoryType)
 		{
 			return false;
 		}
-		if (!TrajectoryParams_.Equals(_1.TrajectoryParams_))
+		if (!TrajectoryParams_.Equals(p1.TrajectoryParams_))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(FlyObjetVelocity, _1.FlyObjetVelocity))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(FlyObjetVelocity, p1.FlyObjetVelocity))
 		{
 			return false;
 		}
-		if (FlyObjetEffect != _1.FlyObjetEffect)
+		if (FlyObjetEffect != p1.FlyObjetEffect)
 		{
 			return false;
 		}
-		if (ReplaceFlyId != _1.ReplaceFlyId)
+		if (ReplaceFlyId != p1.ReplaceFlyId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -301,52 +301,52 @@ public sealed class ConfigDataFlyObjetInfo : IMessage<ConfigDataFlyObjetInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (LaunchCoordinateX != 0f)
 		{
-			_1.WriteRawTag(29);
-			_1.WriteFloat(LaunchCoordinateX);
+			p1.WriteRawTag(29);
+			p1.WriteFloat(LaunchCoordinateX);
 		}
 		if (LaunchCoordinateY != 0f)
 		{
-			_1.WriteRawTag(37);
-			_1.WriteFloat(LaunchCoordinateY);
+			p1.WriteRawTag(37);
+			p1.WriteFloat(LaunchCoordinateY);
 		}
 		if (LaunchCoordinateZ != 0f)
 		{
-			_1.WriteRawTag(45);
-			_1.WriteFloat(LaunchCoordinateZ);
+			p1.WriteRawTag(45);
+			p1.WriteFloat(LaunchCoordinateZ);
 		}
 		if (TrajectoryType != TrajectoryType.TrajectoryType_Unknow)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)TrajectoryType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)TrajectoryType);
 		}
-		TrajectoryParams_.WriteTo(_1, _repeated_TrajectoryParams_codec);
+		TrajectoryParams_.WriteTo(p1, _repeated_TrajectoryParams_codec);
 		if (FlyObjetVelocity != 0f)
 		{
-			_1.WriteRawTag(69);
-			_1.WriteFloat(FlyObjetVelocity);
+			p1.WriteRawTag(69);
+			p1.WriteFloat(FlyObjetVelocity);
 		}
 		if (FlyObjetEffect != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(FlyObjetEffect);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(FlyObjetEffect);
 		}
 		if (ReplaceFlyId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(ReplaceFlyId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(ReplaceFlyId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -395,36 +395,36 @@ public sealed class ConfigDataFlyObjetInfo : IMessage<ConfigDataFlyObjetInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFlyObjetInfo _1)
+	public void MergeFrom(ConfigDataFlyObjetInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.LaunchCoordinateX != 0f)
+		if (p1.LaunchCoordinateX != 0f)
 		{
-			LaunchCoordinateX = _1.LaunchCoordinateX;
+			LaunchCoordinateX = p1.LaunchCoordinateX;
 		}
-		if (_1.LaunchCoordinateY != 0f)
+		if (p1.LaunchCoordinateY != 0f)
 		{
-			LaunchCoordinateY = _1.LaunchCoordinateY;
+			LaunchCoordinateY = p1.LaunchCoordinateY;
 		}
-		if (_1.LaunchCoordinateZ != 0f)
+		if (p1.LaunchCoordinateZ != 0f)
 		{
-			LaunchCoordinateZ = _1.LaunchCoordinateZ;
+			LaunchCoordinateZ = p1.LaunchCoordinateZ;
 		}
-		if (_1.TrajectoryType != TrajectoryType.TrajectoryType_Unknow)
+		if (p1.TrajectoryType != TrajectoryType.TrajectoryType_Unknow)
 		{
-			TrajectoryType = _1.TrajectoryType;
+			TrajectoryType = p1.TrajectoryType;
 		}
 		if (TrajectoryParams_ == CommonFields.DefaultInts)
 		{
 			TrajectoryParams_ = CommonFields.TempInts;
-			TrajectoryParams_.Add(_1.TrajectoryParams_);
+			TrajectoryParams_.Add(p1.TrajectoryParams_);
 			if (TrajectoryParams_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -436,55 +436,55 @@ public sealed class ConfigDataFlyObjetInfo : IMessage<ConfigDataFlyObjetInfo>, I
 		}
 		else
 		{
-			TrajectoryParams_.Add(_1.TrajectoryParams_);
+			TrajectoryParams_.Add(p1.TrajectoryParams_);
 		}
-		if (_1.FlyObjetVelocity != 0f)
+		if (p1.FlyObjetVelocity != 0f)
 		{
-			FlyObjetVelocity = _1.FlyObjetVelocity;
+			FlyObjetVelocity = p1.FlyObjetVelocity;
 		}
-		if (_1.FlyObjetEffect != 0)
+		if (p1.FlyObjetEffect != 0)
 		{
-			FlyObjetEffect = _1.FlyObjetEffect;
+			FlyObjetEffect = p1.FlyObjetEffect;
 		}
-		if (_1.ReplaceFlyId != 0)
+		if (p1.ReplaceFlyId != 0)
 		{
-			ReplaceFlyId = _1.ReplaceFlyId;
+			ReplaceFlyId = p1.ReplaceFlyId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 29u:
-				LaunchCoordinateX = _1.ReadFloat();
+				LaunchCoordinateX = p1.ReadFloat();
 				break;
 			case 37u:
-				LaunchCoordinateY = _1.ReadFloat();
+				LaunchCoordinateY = p1.ReadFloat();
 				break;
 			case 45u:
-				LaunchCoordinateZ = _1.ReadFloat();
+				LaunchCoordinateZ = p1.ReadFloat();
 				break;
 			case 48u:
-				TrajectoryType_ = (TrajectoryType)_1.ReadEnum();
+				TrajectoryType_ = (TrajectoryType)p1.ReadEnum();
 				break;
 			case 56u:
 			case 58u:
 				if (TrajectoryParams_ == CommonFields.DefaultInts)
 				{
 					TrajectoryParams_ = CommonFields.TempInts;
-					TrajectoryParams_.AddEntriesFrom(_1, _repeated_TrajectoryParams_codec);
+					TrajectoryParams_.AddEntriesFrom(p1, _repeated_TrajectoryParams_codec);
 					if (TrajectoryParams_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -496,17 +496,17 @@ public sealed class ConfigDataFlyObjetInfo : IMessage<ConfigDataFlyObjetInfo>, I
 				}
 				else
 				{
-					TrajectoryParams_.AddEntriesFrom(_1, _repeated_TrajectoryParams_codec);
+					TrajectoryParams_.AddEntriesFrom(p1, _repeated_TrajectoryParams_codec);
 				}
 				break;
 			case 69u:
-				FlyObjetVelocity = _1.ReadFloat();
+				FlyObjetVelocity = p1.ReadFloat();
 				break;
 			case 72u:
-				FlyObjetEffect = _1.ReadInt32();
+				FlyObjetEffect = p1.ReadInt32();
 				break;
 			case 80u:
-				ReplaceFlyId = _1.ReadInt32();
+				ReplaceFlyId = p1.ReadInt32();
 				break;
 			}
 		}

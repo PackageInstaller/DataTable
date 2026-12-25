@@ -17,10 +17,10 @@ public class NewBossChallengeRankRewardPreviewItemUIController : UIControllerBas
 	[AutoBind("./HeadframeDummy", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_frameRoot;
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		m_id = _1;
-		ConfigDataBossChallengeExRankRewardInfo configDataBossChallengeExRankRewardInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExRankRewardInfo(_1);
+		m_id = p1;
+		ConfigDataBossChallengeExRankRewardInfo configDataBossChallengeExRankRewardInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExRankRewardInfo(p1);
 		ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(configDataBossChallengeExRankRewardInfo.MailId);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataMailInfo.Attachments.get_Item(0).ItemId);
 		if (configDataItemInfo.FunType == ItemFunType.ItemFunType_AddFrame)

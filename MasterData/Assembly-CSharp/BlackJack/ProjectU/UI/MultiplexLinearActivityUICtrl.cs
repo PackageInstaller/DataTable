@@ -66,7 +66,7 @@ public class MultiplexLinearActivityUICtrl : UIControllerBase
 
 	public void Hide()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	public void OnPlayVideo()
@@ -82,7 +82,7 @@ public class MultiplexLinearActivityUICtrl : UIControllerBase
 			Debug.LogError("MultiplexLinearActivityUICtrl storeId is null !");
 			return;
 		}
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Axd(recycleStoreInstanceId.Value);
 		if (exchangeStore == null)
 		{
 			int? num = recycleStoreInstanceId;
@@ -94,35 +94,35 @@ public class MultiplexLinearActivityUICtrl : UIControllerBase
 		}
 	}
 
-	public void Show(ConfigDataUnrealSeaInfo _1)
+	public void Show(ConfigDataUnrealSeaInfo p1)
 	{
-		if (_1.DialogSectionId > 0)
+		if (p1.DialogSectionId > 0)
 		{
-			mLvDlgCtrl.Show(_1, mUITask.MapTask.mSetting);
+			mLvDlgCtrl.Show(p1, mUITask.MapTask.mSetting);
 		}
 		else
 		{
-			mLvDesCtrl.Show(_1, mUITask.MapTask.mSetting);
+			mLvDesCtrl.Show(p1, mUITask.MapTask.mSetting);
 		}
 	}
 
 	public void Show()
 	{
-		gameObject.SetActiveSafely(_1: true);
-		mLvDesCtrl.SetActiveSafely(_1: false);
-		mLvDlgCtrl.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: true);
+		mLvDesCtrl.SetActiveSafely(p2: false);
+		mLvDlgCtrl.SetActiveSafely(p2: false);
 		mBonusCtrl.Show(mUITask.MapTask.mSetting);
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(mUITask.MapTask.mSetting.ActivityID);
 		if (activityInfo != null)
 		{
-			m_goTime.SetActiveSafely(_1: true);
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
-			m_txtActivityTime.text = activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024sIe().ToString(text);
-			m_txtActivityStoreTime.text = activityInfo._0024RIe().ToString(text) + "-" + activityInfo._0024SIe().ToString(text);
+			m_goTime.SetActiveSafely(p2: true);
+			string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+			m_txtActivityTime.text = activityInfo._0024Gke().ToString(text) + "-" + activityInfo._0024hke().ToString(text);
+			m_txtActivityStoreTime.text = activityInfo._0024Gke().ToString(text) + "-" + activityInfo._0024Hke().ToString(text);
 		}
 		else
 		{
-			m_goTime.SetActiveSafely(_1: false);
+			m_goTime.SetActiveSafely(p2: false);
 		}
 	}
 

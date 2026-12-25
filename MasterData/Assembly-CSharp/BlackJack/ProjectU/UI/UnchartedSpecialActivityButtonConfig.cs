@@ -12,21 +12,21 @@ public class UnchartedSpecialActivityButtonConfig : UnchartedButtonConfig
 
 	public override GameFunctionType gameFuncType => m_gameFuncType;
 
-	public void SetGameFuncType(GameFunctionType _1)
+	public void SetGameFuncType(GameFunctionType p1)
 	{
-		m_gameFuncType = _1;
+		m_gameFuncType = p1;
 	}
 
 	public bool CheckActive()
 	{
-		return GameStaticVar.gamePlayer._0024BUD(m_gameFuncType);
+		return GameStaticVar.gamePlayer._0024DVD(m_gameFuncType);
 	}
 
 	protected override void OnRefresh()
 	{
 		if (m_gameFuncType == GameFunctionType.GameFunctionType_OldRegionBattle)
 		{
-			int? num = GameStaticVar.gamePlayer._0024Oyd();
+			int? num = GameStaticVar.gamePlayer._0024Qzd();
 			if (num.HasValue)
 			{
 				ConfigDataOldRegionInfo configDataOldRegionInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionInfo(num.Value);

@@ -6,51 +6,51 @@ namespace BlackJack.ProjectU.Battle;
 
 public class ModeOfDeafult : ModeBase
 {
-	public override void Process(BattleModeHandler _1, Grid2D _1)
+	public override void Process(BattleModeHandler p1, Grid2D p2)
 	{
-		_1.ShowFacilityInfo(_1);
-		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1, _1: true);
+		p1.ShowFacilityInfo(p2);
+		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(p2, p2: true);
 		if (Singleton<BattleManager>.Instance.isReportReplay && BattleLocalManager.Instance.IsReplaying)
 		{
-			_1.SetUIState2BattleReplay(actor);
+			p1.SetUIState2BattleReplay(actor);
 		}
 		if (actor != null && actor.IsVisible)
 		{
-			int num = BattleStaticVar.activeTeam._0024GHA();
-			if (actor.TeamId == num && actor._0024Vtb() && ControllerUtility.HasControllerPermission(actor))
+			int num = BattleStaticVar.activeTeam._0024vHA();
+			if (actor.TeamId == num && actor._0024dub() && ControllerUtility.HasControllerPermission(actor))
 			{
-				if (_1.IsForceActorAction && !actor.BattleActor._0024MjC())
+				if (p1.IsForceActorAction && !actor.BattleActor._0024IkC())
 				{
-					string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectForceMoveActorTip);
-					BattleActorInfo highestPriorityForceMoveActorInfo = _1.GetHighestPriorityForceMoveActorInfo();
+					string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_SelectForceMoveActorTip);
+					BattleActorInfo highestPriorityForceMoveActorInfo = p1.GetHighestPriorityForceMoveActorInfo();
 					TipWindowUITask.ShowTipWindow(string.Format(format, (highestPriorityForceMoveActorInfo != null) ? highestPriorityForceMoveActorInfo.Name : ""));
-					_1.SetUIState2SelectNormalActor(actor);
+					p1.SetUIState2SelectNormalActor(actor);
 				}
-				else if (_1.IsForceActorAction && actor.BattleActor._0024MjC() && actor.BattleActor._0024GFC()._0024KHA() != null && actor.BattleActor._0024GFC()._0024KHA() != actor.BattleActor)
+				else if (p1.IsForceActorAction && actor.BattleActor._0024IkC() && actor.BattleActor._0024cGC()._0024zHA() != null && actor.BattleActor._0024cGC()._0024zHA() != actor.BattleActor)
 				{
-					string format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectForceMoveActorTip);
-					BattleActorInfo highestPriorityForceMoveActorInfo2 = _1.GetHighestPriorityForceMoveActorInfo();
+					string format2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_SelectForceMoveActorTip);
+					BattleActorInfo highestPriorityForceMoveActorInfo2 = p1.GetHighestPriorityForceMoveActorInfo();
 					TipWindowUITask.ShowTipWindow(string.Format(format2, (highestPriorityForceMoveActorInfo2 != null) ? highestPriorityForceMoveActorInfo2.Name : ""));
-					_1.SetUIState2SelectNormalActor(actor);
+					p1.SetUIState2SelectNormalActor(actor);
 				}
 				else
 				{
-					_1.SetUIState2MoveActor(actor, _1: true, _1: true, 5);
+					p1.SetUIState2MoveActor(actor, p2: true, p3: true, 5);
 				}
 			}
-			else if (ControllerUtility.HasControllerPermission(actor) && actor._0024aTb())
+			else if (ControllerUtility.HasControllerPermission(actor) && actor._0024Hub())
 			{
-				_1.SwitchUIStateBetweenShouShenHandCardAndActorDetail(actor);
+				p1.SwitchUIStateBetweenShouShenHandCardAndActorDetail(actor);
 			}
 			else
 			{
-				_1.SetUIState2SelectNormalActor(actor);
+				p1.SetUIState2SelectNormalActor(actor);
 			}
 		}
 		else
 		{
-			_1.SetUIState2Default();
-			TryProcessFacility(_1, _1);
+			p1.SetUIState2Default();
+			TryProcessFacility(p1, p2);
 		}
 	}
 }

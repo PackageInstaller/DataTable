@@ -105,15 +105,15 @@ public sealed class ConfigDataDiceTableSetting : IMessage<ConfigDataDiceTableSet
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDiceTableSetting(ConfigDataDiceTableSetting _1)
+	public ConfigDataDiceTableSetting(ConfigDataDiceTableSetting p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityID_ = _1.ActivityID_;
-		UIType_ = _1.UIType_;
-		OldCatCheckItemId_ = _1.OldCatCheckItemId_;
-		DiceConsumeItemInfos_ = _1.DiceConsumeItemInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityID_ = p1.ActivityID_;
+		UIType_ = p1.UIType_;
+		OldCatCheckItemId_ = p1.OldCatCheckItemId_;
+		DiceConsumeItemInfos_ = p1.DiceConsumeItemInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ConfigDataDiceTableSetting : IMessage<ConfigDataDiceTableSet
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDiceTableSetting);
+		return Equals(p1 as ConfigDataDiceTableSetting);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDiceTableSetting _1)
+	public bool Equals(ConfigDataDiceTableSetting p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityID != _1.ActivityID)
+		if (ActivityID != p1.ActivityID)
 		{
 			return false;
 		}
-		if (UIType != _1.UIType)
+		if (UIType != p1.UIType)
 		{
 			return false;
 		}
-		if (OldCatCheckItemId != _1.OldCatCheckItemId)
+		if (OldCatCheckItemId != p1.OldCatCheckItemId)
 		{
 			return false;
 		}
-		if (!DiceConsumeItemInfos_.Equals(_1.DiceConsumeItemInfos_))
+		if (!DiceConsumeItemInfos_.Equals(p1.DiceConsumeItemInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ConfigDataDiceTableSetting : IMessage<ConfigDataDiceTableSet
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityID);
 		}
 		if (UIType != DiceTableUIType.DiceTableUIType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)UIType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)UIType);
 		}
 		if (OldCatCheckItemId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(OldCatCheckItemId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(OldCatCheckItemId);
 		}
-		DiceConsumeItemInfos_.WriteTo(_1, _repeated_DiceConsumeItemInfos_codec);
+		DiceConsumeItemInfos_.WriteTo(p1, _repeated_DiceConsumeItemInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,32 +255,32 @@ public sealed class ConfigDataDiceTableSetting : IMessage<ConfigDataDiceTableSet
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDiceTableSetting _1)
+	public void MergeFrom(ConfigDataDiceTableSetting p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityID != 0)
+		if (p1.ActivityID != 0)
 		{
-			ActivityID = _1.ActivityID;
+			ActivityID = p1.ActivityID;
 		}
-		if (_1.UIType != DiceTableUIType.DiceTableUIType_Unknow)
+		if (p1.UIType != DiceTableUIType.DiceTableUIType_Unknow)
 		{
-			UIType = _1.UIType;
+			UIType = p1.UIType;
 		}
-		if (_1.OldCatCheckItemId != 0)
+		if (p1.OldCatCheckItemId != 0)
 		{
-			OldCatCheckItemId = _1.OldCatCheckItemId;
+			OldCatCheckItemId = p1.OldCatCheckItemId;
 		}
 		if (DiceConsumeItemInfos_ == CommonFields.DefaultItemInfos)
 		{
 			DiceConsumeItemInfos_ = CommonFields.TempItemInfos;
-			DiceConsumeItemInfos_.Add(_1.DiceConsumeItemInfos_);
+			DiceConsumeItemInfos_.Add(p1.DiceConsumeItemInfos_);
 			if (DiceConsumeItemInfos_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -292,39 +292,39 @@ public sealed class ConfigDataDiceTableSetting : IMessage<ConfigDataDiceTableSet
 		}
 		else
 		{
-			DiceConsumeItemInfos_.Add(_1.DiceConsumeItemInfos_);
+			DiceConsumeItemInfos_.Add(p1.DiceConsumeItemInfos_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityID = _1.ReadInt32();
+				ActivityID = p1.ReadInt32();
 				break;
 			case 32u:
-				UIType_ = (DiceTableUIType)_1.ReadEnum();
+				UIType_ = (DiceTableUIType)p1.ReadEnum();
 				break;
 			case 40u:
-				OldCatCheckItemId = _1.ReadInt32();
+				OldCatCheckItemId = p1.ReadInt32();
 				break;
 			case 50u:
 				if (DiceConsumeItemInfos_ == CommonFields.DefaultItemInfos)
 				{
 					DiceConsumeItemInfos_ = CommonFields.TempItemInfos;
-					DiceConsumeItemInfos_.AddEntriesFrom(_1, _repeated_DiceConsumeItemInfos_codec);
+					DiceConsumeItemInfos_.AddEntriesFrom(p1, _repeated_DiceConsumeItemInfos_codec);
 					if (DiceConsumeItemInfos_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -336,7 +336,7 @@ public sealed class ConfigDataDiceTableSetting : IMessage<ConfigDataDiceTableSet
 				}
 				else
 				{
-					DiceConsumeItemInfos_.AddEntriesFrom(_1, _repeated_DiceConsumeItemInfos_codec);
+					DiceConsumeItemInfos_.AddEntriesFrom(p1, _repeated_DiceConsumeItemInfos_codec);
 				}
 				break;
 			}

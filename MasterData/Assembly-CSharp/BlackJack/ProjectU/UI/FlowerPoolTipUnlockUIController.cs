@@ -14,10 +14,10 @@ public sealed class FlowerPoolTipUnlockUIController : UIControllerBase
 	[AutoBind("./LvNum", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_lvNum;
 
-	public void ShowView(string _1, ConditionInfo _1)
+	public void ShowView(string p1, ConditionInfo p2)
 	{
-		m_text.text = _1;
-		bool flag = GameStaticVar.gamePlayer._0024ZpD(_1, out var _);
+		m_text.text = p1;
+		bool flag = GameStaticVar.gamePlayer._0024BQD(p2, out var _);
 		m_lvNum.SetToUIStateExtra(flag ? "Normal" : "Red");
 	}
 }

@@ -87,40 +87,40 @@ public class FarmSowSeedPopUpUIController : UIControllerBase
 				EventOnPlantAllLandWithOneSeed(m_selectedSeedId);
 			}
 		});
-		m_iconItemCtrl = CommonItemIconUIController.CreateItemIcon(m_iconDummy.transform, null, _1: false);
+		m_iconItemCtrl = CommonItemIconUIController.CreateItemIcon(m_iconDummy.transform, null, p3: false);
 		GameObject asset = AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath);
 		m_seedPool.Setup(asset, m_content);
 	}
 
-	public void UpdateView(PlantHomeBuilding _1)
+	public void UpdateView(PlantHomeBuilding p1)
 	{
-		if (GameStaticVar.gamePlayer._0024CBe().Count == 0)
+		if (GameStaticVar.gamePlayer._0024ECe().Count == 0)
 		{
 			Debug.LogError("FarmSowSeedPopUpUIController :: unlock seed count is zero");
 			return;
 		}
 		bool flag = false;
-		if (GameStaticVar.gamePlayer._0024lbe() != null)
+		if (GameStaticVar.gamePlayer._0024nce() != null)
 		{
-			flag = GameStaticVar.gamePlayer._0024lbe().IsAuto;
+			flag = GameStaticVar.gamePlayer._0024nce().IsAuto;
 		}
 		InitAllSeeds(flag);
 		m_seedPool.Deactive();
 		foreach (ConfigDataHomeSeedInfo item in m_allSeedInfo)
 		{
-			CommonItemIconUIController commonItemIconUIController = m_seedPool.Allocate(out var _2);
+			CommonItemIconUIController commonItemIconUIController = m_seedPool.Allocate(out var p2);
 			if (item.SeedItemID == 0)
 			{
-				commonItemIconUIController.SetItemInfo(item.SeedIcon, Rarity.Rarity_N, 0, _1: false);
+				commonItemIconUIController.SetItemInfo(item.SeedIcon, Rarity.Rarity_N, 0, p4: false);
 			}
 			else
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item.SeedItemID);
-				int num = GameStaticVar.gamePlayer._0024Qtd(item.SeedItemID, configDataItemInfo.ItemType);
-				commonItemIconUIController.SetItemInfo(item.SeedIcon, configDataItemInfo.Rarity, num);
+				int p3 = GameStaticVar.gamePlayer._0024Sud(item.SeedItemID, configDataItemInfo.ItemType);
+				commonItemIconUIController.SetItemInfo(item.SeedIcon, configDataItemInfo.Rarity, p3);
 				commonItemIconUIController.SetDark(flag && item.IsMutexWithAuto);
 			}
-			if (_2)
+			if (p2)
 			{
 				commonItemIconUIController.Init();
 				commonItemIconUIController.RegisterItemClickEvent(OnItemClicked);
@@ -130,60 +130,60 @@ public class FarmSowSeedPopUpUIController : UIControllerBase
 		UpdateAuto();
 	}
 
-	private void InitAllSeeds(bool _1)
+	private void InitAllSeeds(bool p1)
 	{
-		List<int> list = GameStaticVar.gamePlayer._0024CBe();
+		List<int> list = GameStaticVar.gamePlayer._0024ECe();
 		m_allSeedInfo.Clear();
 		foreach (int item in list)
 		{
 			m_allSeedInfo.Add(ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(item));
 		}
-		if (_1)
+		if (p1)
 		{
 			m_allSeedInfo.Sort(ItemRareCompare);
 		}
 	}
 
-	public int ItemRareCompare(ConfigDataHomeSeedInfo _1, ConfigDataHomeSeedInfo _1)
+	public int ItemRareCompare(ConfigDataHomeSeedInfo p1, ConfigDataHomeSeedInfo p2)
 	{
-		int num = ((!_1.IsMutexWithAuto) ? 1 : 0);
-		int num2 = ((!_1.IsMutexWithAuto) ? 1 : 0) - num;
+		int num = ((!p1.IsMutexWithAuto) ? 1 : 0);
+		int num2 = ((!p2.IsMutexWithAuto) ? 1 : 0) - num;
 		if (num2 != 0)
 		{
 			return num2;
 		}
-		return _1.ID - _1.ID;
+		return p1.ID - p2.ID;
 	}
 
-	public void Show(GameObject _1, Camera _1, Transform _1)
+	public void Show(GameObject p1, Camera p2, Transform p3)
 	{
-		UIUtility.UpdateTargetGoPosByReferenceGo(gameObject, _1, _1 as RectTransform, _1);
+		UIUtility.UpdateTargetGoPosByReferenceGo(gameObject, p1, p3 as RectTransform, p2);
 		m_state.SetToUIStateExtra("Show");
 		if (m_curLandIndex == -1)
 		{
-			m_plantAllButton.SetActiveSafely(_1: true);
-			m_plantButton.SetActiveSafely(_1: false);
+			m_plantAllButton.SetActiveSafely(p2: true);
+			m_plantButton.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_plantAllButton.SetActiveSafely(_1: false);
-			m_plantButton.SetActiveSafely(_1: true);
+			m_plantAllButton.SetActiveSafely(p2: false);
+			m_plantButton.SetActiveSafely(p2: true);
 		}
 	}
 
-	public void SetLandIndex(int _1)
+	public void SetLandIndex(int p1)
 	{
-		m_curLandIndex = _1;
+		m_curLandIndex = p1;
 	}
 
-	private void OnItemClicked(UIControllerBase _1)
+	private void OnItemClicked(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		foreach (CommonItemIconUIController item in m_seedPool.GetList())
 		{
-			item.ShowFrame(_1: false);
+			item.ShowFrame(p1: false);
 		}
-		commonItemIconUIController.ShowFrame(_1: true);
+		commonItemIconUIController.ShowFrame(p1: true);
 		int num = m_seedPool.GetList().IndexOf(commonItemIconUIController);
 		if (num == -1)
 		{
@@ -199,48 +199,48 @@ public class FarmSowSeedPopUpUIController : UIControllerBase
 	private void SelectFirstSeed()
 	{
 		ConfigDataHomeSeedInfo configDataHomeSeedInfo = m_allSeedInfo.get_Item(0);
-		m_seedPool.GetList().get_Item(0).ShowFrame(_1: true);
+		m_seedPool.GetList().get_Item(0).ShowFrame(p1: true);
 		m_selectedSeedId = configDataHomeSeedInfo.ID;
 		RefreshLowerPanelState(configDataHomeSeedInfo);
 	}
 
-	private void RefreshLowerPanelState(ConfigDataHomeSeedInfo _1)
+	private void RefreshLowerPanelState(ConfigDataHomeSeedInfo p1)
 	{
-		if (_1.SeedItemID == 0)
+		if (p1.SeedItemID == 0)
 		{
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.Produce.get_Item(0).ItemId);
-			m_iconItemCtrl.SetItemInfo(configDataItemInfo.ItemIcon, configDataItemInfo.Rarity, 0, _1: false);
-			m_seedText.text = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.Produce.get_Item(0).ItemId).ItemNameStrKey);
-			List<ItemInfo> list = GameStaticVar.gamePlayer._0024bBe(-1, _1.ID);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.Produce.get_Item(0).ItemId);
+			m_iconItemCtrl.SetItemInfo(configDataItemInfo.ItemIcon, configDataItemInfo.Rarity, 0, p4: false);
+			m_seedText.text = ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.Produce.get_Item(0).ItemId).ItemNameStrKey);
+			List<ItemInfo> list = GameStaticVar.gamePlayer._0024dCe(-1, p1.ID);
 			m_numberText.text = list.get_Item(0).Count.ToString();
 		}
 		else
 		{
-			ItemInfo itemInfo = FarmUtility.FindFlowerFirstDropItem(_1.Produce2);
+			ItemInfo itemInfo = FarmUtility.FindFlowerFirstDropItem(p1.Produce2);
 			ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);
-			m_iconItemCtrl.SetItemInfo(configDataItemInfo2.ItemIcon, configDataItemInfo2.Rarity, 0, _1: false);
-			m_seedText.text = ConfigDataUtils._0024MGb(configDataItemInfo2.ItemNameStrKey);
+			m_iconItemCtrl.SetItemInfo(configDataItemInfo2.ItemIcon, configDataItemInfo2.Rarity, 0, p4: false);
+			m_seedText.text = ConfigDataUtils._0024Shb(configDataItemInfo2.ItemNameStrKey);
 			m_numberText.text = itemInfo.Count.ToString();
 		}
-		m_timeText.text = UIUtility.TimeSpanToStringHMS(TimeSpan.FromSeconds(_1.CompleteTime));
+		m_timeText.text = UIUtility.TimeSpanToStringHMS(TimeSpan.FromSeconds(p1.CompleteTime));
 	}
 
 	public void Close()
 	{
-		m_state.SetToUIStateExtra("Close", false, false);
+		m_state.SetToUIStateExtra("Close", p2: false, p3: false);
 	}
 
 	public void UpdateAuto()
 	{
-		m_border.SetActiveSafely(_1: true);
-		m_buttonGroup.SetActiveSafely(_1: true);
+		m_border.SetActiveSafely(p2: true);
+		m_buttonGroup.SetActiveSafely(p2: true);
 		bool flag = false;
-		if (GameStaticVar.gamePlayer._0024lbe() != null)
+		if (GameStaticVar.gamePlayer._0024nce() != null)
 		{
-			flag = GameStaticVar.gamePlayer._0024lbe().IsAuto;
+			flag = GameStaticVar.gamePlayer._0024nce().IsAuto;
 		}
 		ConfigDataHomeSeedInfo configDataHomeSeedInfo = ConfigDataLoader.Instance.GetConfigDataHomeSeedInfo(m_selectedSeedId);
-		m_tuoGuanGroup.SetActiveSafely(_1: false);
+		m_tuoGuanGroup.SetActiveSafely(p2: false);
 		if ((configDataHomeSeedInfo != null) & flag)
 		{
 			m_tuoGuanGroup.SetActiveSafely(configDataHomeSeedInfo.IsMutexWithAuto);

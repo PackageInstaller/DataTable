@@ -34,12 +34,12 @@ public class HuanShouPrayPointPreviewItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(ItemInfo _1)
+	public void UpdateItem(ItemInfo p1)
 	{
-		m_itemInfo = _1;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
+		m_itemInfo = p1;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.ItemId);
 		m_image.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		m_countText.text = _1.Count.ToString();
+		m_countText.text = p1.Count.ToString();
 	}
 
 	private void OnButtonClick()

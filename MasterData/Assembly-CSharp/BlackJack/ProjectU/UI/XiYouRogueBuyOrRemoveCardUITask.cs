@@ -12,7 +12,7 @@ using IngameDebugConsole;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class XiYouRogueBuyOrRemoveCardUITask(string _1) : UITask(typeof(XiYouRogueBuyOrRemoveCardUITask).Name)
+public sealed class XiYouRogueBuyOrRemoveCardUITask(string p1) : UITask(typeof(XiYouRogueBuyOrRemoveCardUITask).Name)
 {
 	public Action<int[]> ActionOnConfirmChoose;
 
@@ -95,36 +95,36 @@ public sealed class XiYouRogueBuyOrRemoveCardUITask(string _1) : UITask(typeof(X
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
 	[ConsoleMethod("xiyoubuyorremove", "西游定制移除卡牌", new string[] { })]
-	public static XiYouRogueBuyOrRemoveCardUITask StartUITask(UIIntent _1, int _1, int _1 = 0)
+	public static XiYouRogueBuyOrRemoveCardUITask StartUITask(UIIntent p1, int p2, int p3 = 0)
 	{
-		ConfigDataXiyouShopItemInfo configDataXiyouShopItemInfo = ConfigDataLoader.Instance.GetConfigDataXiyouShopItemInfo(_1);
-		RepeatedField<int> p = configDataXiyouShopItemInfo.P3;
-		int p2 = configDataXiyouShopItemInfo.P2;
-		int p3 = configDataXiyouShopItemInfo.P1;
-		bool flag = configDataXiyouShopItemInfo.Type == XiyouShopItemType.XiyouShopItemType_RemoveCard;
-		return StartUITask(_1, p, flag, p2, _1: true, _1, p3);
+		ConfigDataXiyouShopItemInfo configDataXiyouShopItemInfo = ConfigDataLoader.Instance.GetConfigDataXiyouShopItemInfo(p2);
+		RepeatedField<int> p4 = configDataXiyouShopItemInfo.P3;
+		int p5 = configDataXiyouShopItemInfo.P2;
+		int p6 = configDataXiyouShopItemInfo.P1;
+		bool p7 = configDataXiyouShopItemInfo.Type == XiyouShopItemType.XiyouShopItemType_RemoveCard;
+		return StartUITask(p1, p4, p7, p5, p5: true, p3, p6);
 	}
 
-	public static XiYouRogueBuyOrRemoveCardUITask StartUITask_RemoveModel(UIIntent _1, int _1 = 1, bool _1 = false, int _1 = 0, int _1 = 1)
+	public static XiYouRogueBuyOrRemoveCardUITask StartUITask_RemoveModel(UIIntent p1, int p2 = 1, bool p3 = false, int p4 = 0, int p5 = 1)
 	{
-		return StartUITask(_1, null, _1: true, _1, _1, _1, _1);
+		return StartUITask(p1, null, p3: true, p2, p3, p4, p5);
 	}
 
-	public static XiYouRogueBuyOrRemoveCardUITask StartUITask_BuyModel(UIIntent _1, List<int> _1, int _1 = 1, bool _1 = false, int _1 = 0, int _1 = 1)
+	public static XiYouRogueBuyOrRemoveCardUITask StartUITask_BuyModel(UIIntent p1, List<int> p2, int p3 = 1, bool p4 = false, int p5 = 0, int p6 = 1)
 	{
-		return StartUITask(_1, _1, _1: false, _1, _1, _1, _1);
+		return StartUITask(p1, p2, p3: false, p3, p4, p5, p6);
 	}
 
-	private static XiYouRogueBuyOrRemoveCardUITask StartUITask(UIIntent _1, List<int> _1 = null, bool _1 = false, int _1 = 1, bool _1 = false, int _1 = 0, int _1 = 1)
+	private static XiYouRogueBuyOrRemoveCardUITask StartUITask(UIIntent p1, List<int> p2 = null, bool p3 = false, int p4 = 1, bool p5 = false, int p6 = 0, int p7 = 1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouRogueBuyOrRemoveCardUITask).Name);
-		uIIntentReturnable.SetParam("removeCardMold", _1);
-		uIIntentReturnable.SetParam("maxSelectCount", _1);
-		uIIntentReturnable.SetParam("cardIds4Choose", _1);
-		uIIntentReturnable.SetParam("showOwnedCount", _1);
-		uIIntentReturnable.SetParam("price", _1);
-		uIIntentReturnable.SetParam("maxUseTimes", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is XiYouRogueBuyOrRemoveCardUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(XiYouRogueBuyOrRemoveCardUITask).Name);
+		uIIntentReturnable.SetParam("removeCardMold", p3);
+		uIIntentReturnable.SetParam("maxSelectCount", p4);
+		uIIntentReturnable.SetParam("cardIds4Choose", p2);
+		uIIntentReturnable.SetParam("showOwnedCount", p5);
+		uIIntentReturnable.SetParam("price", p6);
+		uIIntentReturnable.SetParam("maxUseTimes", p7);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is XiYouRogueBuyOrRemoveCardUITask result))
 		{
 			Debug.LogError("start XiYouRogueBuyOrRemoveCardUITask error! ");
 			return null;
@@ -132,10 +132,10 @@ public sealed class XiYouRogueBuyOrRemoveCardUITask(string _1) : UITask(typeof(X
 		return result;
 	}
 
-	protected void ExtractParam(UIIntent _1)
+	protected void ExtractParam(UIIntent p1)
 	{
 		m_cardIds.Clear();
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_cardIds = uIIntentCustom.GetClassParam<List<int>>("cardIds4Choose");
 			m_removeCardModel = uIIntentCustom.GetStructParam<bool>("removeCardMold");
@@ -146,10 +146,10 @@ public sealed class XiYouRogueBuyOrRemoveCardUITask(string _1) : UITask(typeof(X
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnStart(_1, _1);
+		ExtractParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -162,10 +162,10 @@ public sealed class XiYouRogueBuyOrRemoveCardUITask(string _1) : UITask(typeof(X
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnResume(_1, _1);
+		ExtractParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -175,7 +175,7 @@ public sealed class XiYouRogueBuyOrRemoveCardUITask(string _1) : UITask(typeof(X
 
 	protected override void UpdateDataCache()
 	{
-		m_gameInfo = GameStaticVar.gamePlayer._0024lae();
+		m_gameInfo = GameStaticVar.gamePlayer._0024nbe();
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -256,9 +256,9 @@ public sealed class XiYouRogueBuyOrRemoveCardUITask(string _1) : UITask(typeof(X
 		});
 	}
 
-	private void OnChooseCardConfirm(int[] _1)
+	private void OnChooseCardConfirm(int[] p1)
 	{
-		if (_1.Length == 0)
+		if (p1.Length == 0)
 		{
 			if (m_price > 0)
 			{
@@ -271,13 +271,13 @@ public sealed class XiYouRogueBuyOrRemoveCardUITask(string _1) : UITask(typeof(X
 		}
 		else if (m_price > 0)
 		{
-			ShowConfirmMessageBox(_1, (bool flag) =>
+			ShowConfirmMessageBox(p1, (bool flag) =>
 			{
 				if (flag)
 				{
 					if (ActionOnConfirmChoose != null)
 					{
-						ActionOnConfirmChoose(_1);
+						ActionOnConfirmChoose(p1);
 					}
 					Stop();
 					ReturnPrevUITask();
@@ -288,38 +288,38 @@ public sealed class XiYouRogueBuyOrRemoveCardUITask(string _1) : UITask(typeof(X
 		{
 			if (ActionOnConfirmChoose != null)
 			{
-				ActionOnConfirmChoose(_1);
+				ActionOnConfirmChoose(p1);
 			}
 			Stop();
 			ReturnPrevUITask();
 		}
 	}
 
-	private void ShowConfirmMessageBox(int[] _1, Action<bool> _1)
+	private void ShowConfirmMessageBox(int[] p1, Action<bool> p2)
 	{
 		ConfigDataXiyouConstInfo value = ConfigDataLoader.Instance.GetAllConfigDataXiyouConstInfo().LastOrDefault().Value;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(value.GoldItemId);
 		string arg = string.Format("{0}{1}", m_price, (configDataItemInfo != null) ? configDataItemInfo.ItemName : "");
-		string arg2 = string.Join("*1，", _1.Select((int num) => ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(num).Name).ToArray()) + "*1";
-		string text = (m_removeCardModel ? string.Format(StringTableId.StringTableId_XiyouRemoveCardConfirmTip.GetString(), arg, arg2) : string.Format(StringTableId.StringTableId_XiyouBuyCardConfirmTip.GetString(), arg, arg2));
+		string arg2 = string.Join("*1，", p1.Select((int p4) => ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p4).Name).ToArray()) + "*1";
+		string p3 = (m_removeCardModel ? string.Format(StringTableId.StringTableId_XiyouRemoveCardConfirmTip.GetString(), arg, arg2) : string.Format(StringTableId.StringTableId_XiyouBuyCardConfirmTip.GetString(), arg, arg2));
 		SceneManager.Instance.BringLayerToTop(m_layerArray[1] as UISceneLayer);
-		m_removeConfirmMsgBox.ShowUI(text, m_removeCardModel, (bool obj) =>
+		m_removeConfirmMsgBox.ShowUI(p3, m_removeCardModel, (bool obj) =>
 		{
 			SceneManager.Instance.PopLayer(m_layerArray[1] as UISceneLayer);
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(obj);
+				p2(obj);
 			}
 		});
 	}
 
-	private void OnCardDetailBtnClick(int _1)
+	private void OnCardDetailBtnClick(int p1)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			List<int> list = (m_gameInfo.CardGroupInfo.CharacterCards.ContainsKey(_1) ? m_gameInfo.CardGroupInfo.CharacterCards.get_Item(_1).ActiveSkillIds : null);
-			List<int> list2 = (m_gameInfo.CardGroupInfo.CharacterCards.ContainsKey(_1) ? m_gameInfo.CardGroupInfo.CharacterCards.get_Item(_1).PassiveSkillIds : null);
-			SouShenCardDetailUITask.StartUITask(null, _1, list, list2);
+			List<int> p2 = (m_gameInfo.CardGroupInfo.CharacterCards.ContainsKey(p1) ? m_gameInfo.CardGroupInfo.CharacterCards.get_Item(p1).ActiveSkillIds : null);
+			List<int> p3 = (m_gameInfo.CardGroupInfo.CharacterCards.ContainsKey(p1) ? m_gameInfo.CardGroupInfo.CharacterCards.get_Item(p1).PassiveSkillIds : null);
+			SouShenCardDetailUITask.StartUITask(null, p1, p2, p3);
 		}
 	}
 }

@@ -41,35 +41,35 @@ public class MoziRoadMissionScoreItemUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemIconCtrl = UIUtility.AttachCommonItemIconCtrl(m_itemDummy.transform, _1: true, _1: false, OnItemBtnClick);
+		m_itemIconCtrl = UIUtility.AttachCommonItemIconCtrl(m_itemDummy.transform, p2: true, p3: false, OnItemBtnClick);
 	}
 
-	public void Init(int _1, Text _1)
+	public void Init(int p1, Text p2)
 	{
-		m_index = _1;
-		m_scoreText = _1;
+		m_index = p1;
+		m_scoreText = p2;
 	}
 
-	public void SetShow(bool _1)
+	public void SetShow(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
-		m_scoreText.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
+		m_scoreText.SetActiveSafely(p1);
 	}
 
-	public void Refresh(MoziRoadMissionScoreItemData _1)
+	public void Refresh(MoziRoadMissionScoreItemData p1)
 	{
-		m_data = _1;
-		if (_1 != null)
+		m_data = p1;
+		if (p1 != null)
 		{
-			m_rootStateCtrl.SetToUIStateExtra((_1.rewardState == MoziRoadRewardState.Got) ? "Got" : "Normal");
-			m_redPointObj.SetActiveSafely(_1.rewardState == MoziRoadRewardState.CanGet);
-			m_effectStateCtrl.SetToUIStateExtra((_1.rewardState == MoziRoadRewardState.CanGet) ? "Show" : "Close");
-			m_scoreText.text = _1.scoreConfig.Score.ToString();
-			MoziRoadUtils.RefreshItemCtrl(m_itemIconCtrl, _1.scoreConfig.Reward, true);
+			m_rootStateCtrl.SetToUIStateExtra((p1.rewardState == MoziRoadRewardState.Got) ? "Got" : "Normal");
+			m_redPointObj.SetActiveSafely(p1.rewardState == MoziRoadRewardState.CanGet);
+			m_effectStateCtrl.SetToUIStateExtra((p1.rewardState == MoziRoadRewardState.CanGet) ? "Show" : "Close");
+			m_scoreText.text = p1.scoreConfig.Score.ToString();
+			MoziRoadUtils.RefreshItemCtrl(m_itemIconCtrl, p1.scoreConfig.Reward, p3: true);
 		}
 	}
 
-	private void OnItemBtnClick(UIControllerBase _1)
+	private void OnItemBtnClick(UIControllerBase p1)
 	{
 		if (m_data == null)
 		{

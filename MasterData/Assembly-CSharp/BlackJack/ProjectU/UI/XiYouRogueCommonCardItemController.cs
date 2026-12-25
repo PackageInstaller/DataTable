@@ -42,44 +42,44 @@ public class XiYouRogueCommonCardItemController : ScrollItemBaseUIController
 		m_itemCtrl.EventOnDetailButtonClick = OnCardDetalClick;
 	}
 
-	public void UpdateView(int _1, int _1 = 1, List<int> _1 = null, List<int> _1 = null)
+	public void UpdateView(int p1, int p2 = 1, List<int> p3 = null, List<int> p4 = null)
 	{
-		CardId = _1;
-		m_emptyGroup.SetActiveSafely(_1 == 0);
-		m_shortCardGroup.SetActiveSafely(_1 != 0);
-		m_valueGroup.SetActiveSafely(_1 != 0 && _1 > 1);
-		if (_1 != 0)
+		CardId = p1;
+		m_emptyGroup.SetActiveSafely(p1 == 0);
+		m_shortCardGroup.SetActiveSafely(p1 != 0);
+		m_valueGroup.SetActiveSafely(p1 != 0 && p2 > 1);
+		if (p1 != 0)
 		{
-			m_itemCtrl.UpdateItem(_1, false, true, true, true);
-			m_itemCtrl.SetCostText(SouShenCardGroupEditUtil.GetSouShenCardCost(_1, _1, _1));
+			m_itemCtrl.UpdateItem(p1, p2: false, p3: true, p4: true, p5: true);
+			m_itemCtrl.SetCostText(SouShenCardGroupEditUtil.GetSouShenCardCost(p1, p3, p4));
 			if (null != m_numTxt)
 			{
-				m_numTxt.text = _1.ToString();
+				m_numTxt.text = p2.ToString();
 			}
 		}
 	}
 
-	public void UpdateSelect(int _1)
+	public void UpdateSelect(int p1)
 	{
 		if (null != m_selectCtrl)
 		{
-			m_selectCtrl.SetToUIStateExtra((_1 == CardId) ? "Select" : "Normal");
+			m_selectCtrl.SetToUIStateExtra((p1 == CardId) ? "Select" : "Normal");
 		}
 	}
 
-	protected virtual void OnCardClick(int _1)
+	protected virtual void OnCardClick(int p1)
 	{
 		if (EventOnButtonClick != null)
 		{
-			EventOnButtonClick(_1);
+			EventOnButtonClick(p1);
 		}
 	}
 
-	protected virtual void OnCardDetalClick(int _1)
+	protected virtual void OnCardDetalClick(int p1)
 	{
 		if (EventOnDetailButtonClick != null)
 		{
-			EventOnDetailButtonClick(_1);
+			EventOnDetailButtonClick(p1);
 		}
 	}
 }

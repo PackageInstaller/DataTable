@@ -4,32 +4,32 @@ namespace BlackJack.ProjectU.Common;
 
 public class Battle4PVPSouShen : Battle4SouShenCard
 {
-	public Battle4PVPSouShen(BattleType _1, IPropertiesCalculaterPool _1 = null)
-		: base(_1, _1)
+	public Battle4PVPSouShen(BattleType p1, IPropertiesCalculaterPool p2 = null)
+		: base(p1, p2)
 	{
 	}
 
-	protected override BattleCompFormationSetupBase _0024Xcd()
+	protected override BattleCompFormationSetupBase _0024Zdd()
 	{
 		return new BattleCompFormationSetupPVPSouShenCard(this, m_playerTeamInitFormations, m_formationConfirmTimeout);
 	}
 
-	protected override BattleCompFightBase _0024ycd()
+	protected override BattleCompFightBase _0024aDd()
 	{
 		return new BattleCompFight4PVPSouShenCard(this, m_playerTeamInputTimeout);
 	}
 
-	protected override BattleCompReferee _0024lCd()
+	protected override BattleCompReferee _0024nDd()
 	{
 		return new BattleCompReferee4PVPSouShenCard(this);
 	}
 
-	public override long _0024ted()
+	public override long _0024vfd()
 	{
-		return m_compFormationSetup._0024aXC();
+		return m_compFormationSetup._0024AYC();
 	}
 
-	public override bool _0024Zcd()
+	public override bool _0024BDd()
 	{
 		return false;
 	}

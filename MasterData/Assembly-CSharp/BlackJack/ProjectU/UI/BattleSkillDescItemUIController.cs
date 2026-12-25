@@ -80,14 +80,14 @@ public class BattleSkillDescItemUIController : SKillDescItemBase
 		}
 	}
 
-	public static BattleSkillDescItemUIController Create(Transform _1)
+	public static BattleSkillDescItemUIController Create(Transform p1)
 	{
-		GameObject gameObject = UnityEngine.Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefabNew_ABS/SkillDetailRoot.prefab"), _1);
-		GameObject gameObject2 = gameObject.FindChild("MainRoot");
-		BattleSkillDescItemUIController ui = GameObjectUtility.AddControllerToGameObject<BattleSkillDescItemUIController>(gameObject2);
+		GameObject gameObject = UnityEngine.Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefabNew_ABS/SkillDetailRoot.prefab"), p1);
+		GameObject p2 = gameObject.FindChild("MainRoot");
+		BattleSkillDescItemUIController ui = GameObjectUtility.AddControllerToGameObject<BattleSkillDescItemUIController>(p2);
 		if (ui.m_skillDesc != null)
 		{
-			ui.m_skillDesc.SetContentAutoData(new LinkClickAutoShowData(true));
+			ui.m_skillDesc.SetContentAutoData(new LinkClickAutoShowData(p1: true));
 		}
 		ButtonEx component = gameObject.GetComponent<ButtonEx>();
 		if ((bool)component)
@@ -104,94 +104,94 @@ public class BattleSkillDescItemUIController : SKillDescItemBase
 	{
 		if (m_mainStateCtrl != null)
 		{
-			m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 			{
-				m_skillTip.SetActiveSafely(_1: false);
+				m_skillTip.SetActiveSafely(p2: false);
 			});
 		}
 		else
 		{
-			m_skillTip.SetActiveSafely(_1: false);
+			m_skillTip.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void UpdateSkillInfo(SkillTypeEnum _1, int _1, ISkill _1, bool _1, Vector2 _1)
+	public void UpdateSkillInfo(SkillTypeEnum p1, int p2, ISkill p3, bool p4, Vector2 p5)
 	{
-		UpdateSkillInfo(_1, _1, _1, _1);
+		UpdateSkillInfo(p1, p2, p3, p4);
 		LayoutRebuilder.ForceRebuildLayoutImmediate(m_skillDetailRect);
-		m_skillDetailRect.anchoredPosition = AdjustSkillDetailVerticalPosition(_1);
+		m_skillDetailRect.anchoredPosition = AdjustSkillDetailVerticalPosition(p5);
 	}
 
-	private Vector2 AdjustSkillDetailVerticalPosition(Vector2 _1)
+	private Vector2 AdjustSkillDetailVerticalPosition(Vector2 p1)
 	{
 		if (m_skillDetailRect == null)
 		{
-			return _1;
+			return p1;
 		}
 		Canvas componentInParent = GetComponentInParent<Canvas>();
 		RectTransform rectTransform = ((componentInParent != null) ? componentInParent.GetComponent<RectTransform>() : null);
 		if (rectTransform == null)
 		{
-			return _1;
+			return p1;
 		}
-		m_skillDetailRect.anchoredPosition = _1;
+		m_skillDetailRect.anchoredPosition = p1;
 		Canvas.ForceUpdateCanvases();
 		Bounds bounds = RectTransformUtility.CalculateRelativeRectTransformBounds(rectTransform, m_skillDetailRect);
 		float num = rectTransform.rect.yMin - bounds.min.y;
 		if (num > 0f)
 		{
-			_1.y += num;
-			m_skillDetailRect.anchoredPosition = _1;
+			p1.y += num;
+			m_skillDetailRect.anchoredPosition = p1;
 			Canvas.ForceUpdateCanvases();
 			bounds = RectTransformUtility.CalculateRelativeRectTransformBounds(rectTransform, m_skillDetailRect);
 		}
 		num = rectTransform.rect.yMax - bounds.max.y;
 		if (num < 0f)
 		{
-			_1.y += num;
+			p1.y += num;
 		}
-		return _1;
+		return p1;
 	}
 
-	public void UpdateSkillInfo(SkillTypeEnum _1, int _1, ISkill _1, bool _1)
+	public void UpdateSkillInfo(SkillTypeEnum p1, int p2, ISkill p3, bool p4)
 	{
-		if (_1 != null)
+		if (p3 != null)
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case SkillTypeEnum.PassiveSkill:
-				UpdatePassiveSkillInfo(_1, _1: false);
+				UpdatePassiveSkillInfo(p3, p2: false);
 				break;
 			case SkillTypeEnum.PositiveSkill:
-				UpdatePositiveSkillInfo(_1, _1, _1: false);
+				UpdatePositiveSkillInfo(p3, p4, p3: false);
 				break;
 			}
 		}
 		else
 		{
-			UpdateSkillInfoWithId(_1, _1, _1);
+			UpdateSkillInfoWithId(p2, p1, p4);
 		}
-		m_skillTip.SetActiveSafely(_1: true);
-		gameObject.SetActiveSafely(_1: true);
+		m_skillTip.SetActiveSafely(p2: true);
+		gameObject.SetActiveSafely(p2: true);
 		if (m_mainStateCtrl != null)
 		{
 			m_mainStateCtrl.SetToUIStateExtra("Show");
 		}
 	}
 
-	public void UpdateSkillInfoWithId(int _1, SkillTypeEnum _1, bool _1)
+	public void UpdateSkillInfoWithId(int p1, SkillTypeEnum p2, bool p3)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case SkillTypeEnum.PassiveSkill:
 		{
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p1);
 			if (configDataPassiveSkillInfo != null)
 			{
-				UpdateSkillName(m_skillName, ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey));
+				UpdateSkillName(m_skillName, ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.NameStrKey));
 				ShowFormatSkillDesc(configDataPassiveSkillInfo.Desc, SkillTypeEnum.PassiveSkill);
 				UpdateSkillIcon(m_icon, configDataPassiveSkillInfo.Icon);
-				m_skillTypeValue.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.SkillTypeDescStrKey);
+				m_skillTypeValue.text = ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.SkillTypeDescStrKey);
 				m_skillCdValue.text = "-";
 				m_skillSelectRangeValue.text = "-";
 				m_skillRangeValue.text = "-";
@@ -200,108 +200,108 @@ public class BattleSkillDescItemUIController : SKillDescItemBase
 		}
 		case SkillTypeEnum.PositiveSkill:
 		{
-			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1);
 			if (configDataSkillInfo != null)
 			{
-				UpdateSkillName(m_skillName, ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey));
+				UpdateSkillName(m_skillName, ConfigDataUtils._0024Shb(configDataSkillInfo.NameStrKey));
 				ShowFormatSkillDesc(configDataSkillInfo.SkillDesc, SkillTypeEnum.PositiveSkill);
 				UpdateSkillIcon(m_icon, configDataSkillInfo.Icon);
-				m_skillTypeValue.text = ConfigDataUtils._0024MGb(configDataSkillInfo.SkillTypeDescStrKey);
-				m_skillCdValue.text = $"{configDataSkillInfo.SkillCD}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
+				m_skillTypeValue.text = ConfigDataUtils._0024Shb(configDataSkillInfo.SkillTypeDescStrKey);
+				m_skillCdValue.text = $"{configDataSkillInfo.SkillCD}{ConfigDataUtils._0024thb(StringTableId.StringTableId_TurnTip)}";
 				SkillFormType gridSelectFormType = configDataSkillInfo.GridSelectFormType;
 				SkillFormType castAreaFormType = configDataSkillInfo.CastAreaFormType;
 				Color color = m_skillSelectRangeValue.color;
 				Color color2 = m_skillRangeValue.color;
-				UpdateSkillRangeInfo(gridSelectFormType, color, castAreaFormType, color2, _1);
+				UpdateSkillRangeInfo(gridSelectFormType, color, castAreaFormType, color2, p3);
 			}
 			break;
 		}
 		}
-		m_skillTip.SetActiveSafely(_1: true);
-		gameObject.SetActiveSafely(_1: true);
+		m_skillTip.SetActiveSafely(p2: true);
+		gameObject.SetActiveSafely(p2: true);
 		if (m_mainStateCtrl != null)
 		{
 			m_mainStateCtrl.SetToUIStateExtra("Show");
 		}
 	}
 
-	private void UpdatePassiveSkillInfo(ISkill _1, bool _1)
+	private void UpdatePassiveSkillInfo(ISkill p1, bool p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1._0024XsC());
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p1._0024wtC());
 			if (configDataPassiveSkillInfo != null)
 			{
-				UpdateSkillName(m_skillName, ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey));
+				UpdateSkillName(m_skillName, ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.NameStrKey));
 				ShowFormatSkillDesc(configDataPassiveSkillInfo.Desc, SkillTypeEnum.PassiveSkill);
 				UpdateSkillIcon(m_icon, configDataPassiveSkillInfo.Icon);
-				m_skillTypeValue.text = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.SkillTypeDescStrKey);
+				m_skillTypeValue.text = ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.SkillTypeDescStrKey);
 				m_skillCdValue.text = "-";
 				m_skillSelectRangeValue.text = "-";
 				m_skillRangeValue.text = "-";
-				UpdateSkillCastPointInfo(_1, configDataPassiveSkillInfo.SkillPointsCost);
+				UpdateSkillCastPointInfo(p2, configDataPassiveSkillInfo.SkillPointsCost);
 			}
 		}
 	}
 
-	private void UpdatePositiveSkillInfo(ISkill _1, bool _1, bool _1)
+	private void UpdatePositiveSkillInfo(ISkill p1, bool p2, bool p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1._0024XsC());
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1._0024wtC());
 		if (configDataSkillInfo == null)
 		{
 			return;
 		}
-		UpdateSkillName(m_skillName, ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey));
+		UpdateSkillName(m_skillName, ConfigDataUtils._0024Shb(configDataSkillInfo.NameStrKey));
 		ShowFormatSkillDesc(configDataSkillInfo.SkillDesc, SkillTypeEnum.PositiveSkill);
 		UpdateSkillIcon(m_icon, configDataSkillInfo.Icon);
 		SkillFormType skillFormType = configDataSkillInfo.GridSelectFormType;
 		SkillFormType skillFormType2 = configDataSkillInfo.CastAreaFormType;
-		Color color = m_skillSelectRangeValue.color;
-		Color color2 = m_skillRangeValue.color;
-		if (_1 is ActorSkillBase actorSkillBase)
+		Color p4 = m_skillSelectRangeValue.color;
+		Color p5 = m_skillRangeValue.color;
+		if (p1 is ActorSkillBase actorSkillBase)
 		{
-			SkillFormType skillFormType3 = actorSkillBase._0024dEA();
+			SkillFormType skillFormType3 = actorSkillBase._0024HEA();
 			if (skillFormType != skillFormType3)
 			{
 				if (skillFormType3 > skillFormType)
 				{
-					color = Color.green;
+					p4 = Color.green;
 				}
 				else if (skillFormType3 < skillFormType)
 				{
-					color = Color.red;
+					p4 = Color.red;
 				}
 				skillFormType = skillFormType3;
 			}
-			if (!actorSkillBase._0024ACA())
+			if (!actorSkillBase._0024FCA())
 			{
-				int num = (int)(long)actorSkillBase._0024qdA();
+				int num = (int)(long)actorSkillBase._0024vdA();
 				SkillFormType effectFormByAdditionalRange = SkillRangeInfoHelper.GetEffectFormByAdditionalRange(skillFormType2, num);
 				if (skillFormType2 != effectFormByAdditionalRange)
 				{
 					if (num > 0)
 					{
-						color2 = Color.green;
+						p5 = Color.green;
 					}
 					else if (num < 0)
 					{
-						color2 = Color.red;
+						p5 = Color.red;
 					}
 					skillFormType2 = effectFormByAdditionalRange;
 				}
 			}
 		}
-		UpdateSkillRangeInfo(skillFormType, color, skillFormType2, color2, _1);
-		m_skillTypeValue.text = ConfigDataUtils._0024MGb(configDataSkillInfo.SkillTypeDescStrKey);
-		m_skillCdValue.text = $"{configDataSkillInfo.SkillCD}{ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)}";
-		UpdateSkillCastPointInfo(_1, configDataSkillInfo.SkillPointsCost);
+		UpdateSkillRangeInfo(skillFormType, p4, skillFormType2, p5, p2);
+		m_skillTypeValue.text = ConfigDataUtils._0024Shb(configDataSkillInfo.SkillTypeDescStrKey);
+		m_skillCdValue.text = $"{configDataSkillInfo.SkillCD}{ConfigDataUtils._0024thb(StringTableId.StringTableId_TurnTip)}";
+		UpdateSkillCastPointInfo(p3, configDataSkillInfo.SkillPointsCost);
 	}
 
-	private void UpdateSkillRangeInfo(SkillFormType _1, Color _1, SkillFormType _1, Color _1, bool _1)
+	private void UpdateSkillRangeInfo(SkillFormType p1, Color p2, SkillFormType p3, Color p4, bool p5)
 	{
 		m_skillSelectRangeValue.text = "-";
 		m_skillRangeValue.text = "-";
@@ -310,21 +310,21 @@ public class BattleSkillDescItemUIController : SKillDescItemBase
 		bool flag2 = false;
 		foreach (KeyValuePair<int, ConfigDataSkillRangeInfo> item in allConfigDataSkillRangeInfo)
 		{
-			if (!flag && item.Value.SrcSkillFromType == _1)
+			if (!flag && item.Value.SrcSkillFromType == p1)
 			{
 				flag = true;
-				string text = (_1 ? item.Value.BossSkillSelectRangeStrKey : item.Value.SkillSelectRangeStrKey);
-				m_skillSelectRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024MGb(text), _1);
+				string p6 = (p5 ? item.Value.BossSkillSelectRangeStrKey : item.Value.SkillSelectRangeStrKey);
+				m_skillSelectRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024Shb(p6), p2);
 				if (flag2)
 				{
 					break;
 				}
 			}
-			if (!flag2 && item.Value.SrcSkillFromType == _1)
+			if (!flag2 && item.Value.SrcSkillFromType == p3)
 			{
 				flag2 = true;
-				string text2 = (_1 ? item.Value.BossSkillEffectRangeStrKey : item.Value.SkillEffectRangeStrKey);
-				m_skillRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024MGb(text2), _1);
+				string p7 = (p5 ? item.Value.BossSkillEffectRangeStrKey : item.Value.SkillEffectRangeStrKey);
+				m_skillRangeValue.text = UIUtility.AddColorTag(ConfigDataUtils._0024Shb(p7), p4);
 				if (flag)
 				{
 					break;
@@ -333,41 +333,41 @@ public class BattleSkillDescItemUIController : SKillDescItemBase
 		}
 	}
 
-	private void UpdateSkillCastPointInfo(bool _1, int _1)
+	private void UpdateSkillCastPointInfo(bool p1, int p2)
 	{
-		if (_1 && _1 > 0)
+		if (p1 && p2 > 0)
 		{
-			m_costGroupState.SetToUIStateExtra(_1.ToString());
-			m_costGroupState.SetActiveSafely(_1: true);
+			m_costGroupState.SetToUIStateExtra(p2.ToString());
+			m_costGroupState.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_costGroupState.SetActiveSafely(_1: false);
+			m_costGroupState.SetActiveSafely(p2: false);
 		}
 	}
 
-	private bool ShowFormatSkillDesc(string _1, SkillTypeEnum _1)
+	private bool ShowFormatSkillDesc(string p1, SkillTypeEnum p2)
 	{
-		m_formatDescScrollView.SetActiveSafely(_1: false);
-		m_descParent.SetActiveSafely(_1: false);
+		m_formatDescScrollView.SetActiveSafely(p2: false);
+		m_descParent.SetActiveSafely(p2: false);
 		if (m_formatDescCtrl == null)
 		{
-			m_descParent.SetActiveSafely(_1: true);
-			UpdateSkillDesc(m_skillDesc, _1);
+			m_descParent.SetActiveSafely(p2: true);
+			UpdateSkillDesc(m_skillDesc, p1);
 			return false;
 		}
-		if (!m_formatDescCtrl.ShowFormatDesc(_1, _1))
+		if (!m_formatDescCtrl.ShowFormatDesc(p1, p2))
 		{
-			m_descParent.SetActiveSafely(_1: true);
-			UpdateSkillDesc(m_skillDesc, _1);
+			m_descParent.SetActiveSafely(p2: true);
+			UpdateSkillDesc(m_skillDesc, p1);
 			return false;
 		}
-		m_formatDescScrollView.SetActiveSafely(_1: true);
+		m_formatDescScrollView.SetActiveSafely(p2: true);
 		return true;
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		ActionOnContentClick?.Invoke(_1, int.Parse(_1));
+		ActionOnContentClick?.Invoke(p1, int.Parse(p2));
 	}
 }

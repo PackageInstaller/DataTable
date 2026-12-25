@@ -6,175 +6,175 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerPeakArenaBase
 {
-	bool _0024LCe();
+	bool _0024uDe();
 
-	List<ConfigDataPVPLobbyBattleTeamInfo> _0024mCe();
+	List<ConfigDataPVPLobbyBattleTeamInfo> _0024UDe();
 
-	GSPVPLobbyInfo _0024MCe();
+	GSPVPLobbyInfo _0024vDe();
 
-	bool _0024nCe(int _1, List<int> _1, List<int> _1, out int _1);
+	bool _0024VDe(int p1, List<int> p2, List<int> p3, out int p4);
 
-	List<CharInstanceInfo> _0024NCe(PVPLobbyBattleModeType _1);
+	List<CharInstanceInfo> _0024wDe(PVPLobbyBattleModeType p1);
 
-	List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024oCe(PVPLobbyBattleModeType _1);
+	List<PlayerTeamBattleFormationInfo.ReInforceItem> _0024WDe(PVPLobbyBattleModeType p1);
 
-	void _0024OCe(PVPLobbyRoomBaseInfo _1);
+	void _0024xDe(PVPLobbyRoomBaseInfo p1);
 
-	void _0024pCe(PVPLobbyRoomBaseInfo _1);
+	void _0024XDe(PVPLobbyRoomBaseInfo p1);
 
-	bool _0024PCe(PVPLobbyRoomUpdateState _1);
+	bool _0024yDe(PVPLobbyRoomUpdateState p1);
 
-	bool _0024qCe(int _1, PVPLobbyRoomInitInfo _1, out PVPLobbyRoomBaseInfo _1, out int _1);
+	bool _0024YDe(int p1, PVPLobbyRoomInitInfo p2, out PVPLobbyRoomBaseInfo p3, out int p4);
 
-	bool _0024QCe(int _1, List<int> _1, out PVPLobbyRoomBaseInfo _1, out int _1);
+	bool _0024zDe(int p1, List<int> p2, out PVPLobbyRoomBaseInfo p3, out int p4);
 
-	bool _0024rCe(int _1, out PVPLobbyRoomBaseInfo _1, out int _1);
+	bool _0024ZDe(int p1, out PVPLobbyRoomBaseInfo p2, out int p3);
 
-	bool _0024RCe(int _1, string _1, out PVPLobbyRoomBaseInfo _1, out int _1);
+	bool _0024aee(int p1, string p2, out PVPLobbyRoomBaseInfo p3, out int p4);
 
-	bool _0024sCe(int _1, bool _1, out PVPLobbyRoomBaseInfo _1, out int _1);
+	bool _0024Aee(int p1, bool p2, out PVPLobbyRoomBaseInfo p3, out int p4);
 
-	bool _0024SCe(List<int> _1, List<int> _1, out int _1);
+	bool _0024bee(List<int> p1, List<int> p2, out int p3);
 
-	bool _0024UCe(out PVPLobbyRoomBaseInfo _1, out int _1);
+	bool _0024dee(out PVPLobbyRoomBaseInfo p1, out int p2);
 
-	void _0024tCe(PVPLobbyBattleReportInfo _1);
+	void _0024Bee(PVPLobbyBattleReportInfo p1);
 
-	List<PVPLobbyBattleReportInfo> _0024uCe();
+	List<PVPLobbyBattleReportInfo> _0024Cee();
 
-	int _0024TCe();
+	int _0024cee();
 
-	int _0024OZD();
+	int _0024QAe();
 
-	PeakArenaPlayerInfo _0024AFD();
+	PeakArenaPlayerInfo _0024CGD();
 
-	PeakArenaSeasonInfo _0024bFD();
+	PeakArenaSeasonInfo _0024dGD();
 
-	bool _0024cFD();
+	bool _0024eGD();
 
-	TimeSpan _0024pZD();
+	TimeSpan _0024rAe();
 
-	void _0024PZD(DateTime _1);
+	void _0024RAe(DateTime p1);
 
-	void _0024BFD(PeakArenaBattleReportInfo _1);
+	void _0024DGD(PeakArenaBattleReportInfo p1);
 
-	List<PeakArenaBattleReportInfo> _0024QZD();
+	List<PeakArenaBattleReportInfo> _0024SAe();
 
-	int _0024qZD();
+	int _0024sAe();
 
-	bool _0024rZD(ulong _1, int _1, out int _1);
+	bool _0024tAe(ulong p1, int p2, out int p3);
 
-	PeakArenaBattleReportInfo _0024RZD(ulong _1);
+	PeakArenaBattleReportInfo _0024TAe(ulong p1);
 
-	void _0024sZD(ulong _1);
+	void _0024uAe(ulong p1);
 
-	bool _0024SZD(out int _1);
+	bool _0024UAe(out int p1);
 
-	bool _0024tZD(int _1, int _1);
+	bool _0024vAe(int p1, int p2);
 
-	void _0024TZD(BattleType _1, List<int> _1, List<int> _1, List<int> _1, List<int> _1);
+	void _0024VAe(BattleType p1, List<int> p2, List<int> p3, List<int> p4, List<int> p5);
 
-	bool _0024uZD(int _1);
+	bool _0024wAe(int p1);
 
-	bool _0024UZD(int _1);
+	bool _0024WAe(int p1);
 
-	bool _0024vZD(int _1);
+	bool _0024xAe(int p1);
 
-	bool _0024VZD(int _1);
+	bool _0024XAe(int p1);
 
-	void _0024wZD(out List<int> _1, out List<int> _1, out List<int> _1, out List<int> _1);
+	void _0024yAe(out List<int> p1, out List<int> p2, out List<int> p3, out List<int> p4);
 
-	void _0024WZD(out List<int> _1, out List<int> _1);
+	void _0024YAe(out List<int> p1, out List<int> p2);
 
-	void _0024xZD(out List<int> _1);
+	void _0024zAe(out List<int> p1);
 
-	bool _0024XZD(int _1, bool _1, int _1, out int _1);
+	bool _0024ZAe(int p1, bool p2, int p3, out int p4);
 
-	bool _0024yZD(int _1, bool _1, int _1, out int _1);
+	bool _0024abe(int p1, bool p2, int p3, out int p4);
 
-	IStaticActor _0024YZD(int _1);
+	IStaticActor _0024Abe(int p1);
 
-	bool _0024zZD(int _1, out int _1);
+	bool _0024bbe(int p1, out int p2);
 
-	void _0024ZZD();
+	void _0024Bbe();
 
-	bool _0024aae(string _1 = null);
+	bool _0024cbe(string p1 = null);
 
-	PeakArenaPlayOffMatchupInfo _0024UYd(string _1);
+	PeakArenaPlayOffMatchupInfo _0024WZd(string p1);
 
-	void _0024Aae(ulong _1);
+	void _0024Cbe(ulong p1);
 
-	ulong _0024bae();
+	ulong _0024dbe();
 
-	int _0024Bae(int _1);
+	int _0024Dbe(int p1);
 
-	int _0024cae(int _1);
+	int _0024ebe(int p1);
 
-	bool _0024Cae(int _1, out int _1);
+	bool _0024Ebe(int p1, out int p2);
 
-	bool _0024vYd(int _1, string _1, int _1, out int _1);
+	bool _0024xZd(int p1, string p2, int p3, out int p4);
 
-	void _0024VYd(int _1, int _1, string _1, int _1);
+	void _0024XZd(int p1, int p2, string p3, int p4);
 
-	int _0024dae(int _1, string _1);
+	int _0024fbe(int p1, string p2);
 
-	bool _0024Dae(int _1);
+	bool _0024Fbe(int p1);
 
-	void _0024eae(int _1);
+	void _0024gbe(int p1);
 
-	PeakArenaInfo _0024Eae(int _1);
+	PeakArenaInfo _0024Gbe(int p1);
 
-	IEnumerable<PeakArenaInfo> _0024fae();
+	IEnumerable<PeakArenaInfo> _0024hbe();
 
-	bool _0024Fae(int _1, out int _1);
+	bool _0024Hbe(int p1, out int p2);
 
-	int _0024gae();
+	int _0024ibe();
 
-	PeakArenaInfo _0024Gae();
+	PeakArenaInfo _0024Ibe();
 
-	int _0024XxD();
+	int _0024ZyD();
 
-	int _0024yxD();
+	int _0024aYD();
 
-	bool _0024YxD(int _1, out int _1);
+	bool _0024AYD(int p1, out int p2);
 
-	void _0024zxD();
+	void _0024bYD();
 
-	void _0024ZxD();
+	void _0024BYD();
 
-	bool _0024aXD();
+	bool _0024cYD();
 
-	void _0024AXD(int _1);
+	void _0024CYD(int p1);
 
-	int _0024bXD();
+	int _0024dYD();
 
-	int _0024BXD();
+	int _0024DYD();
 
-	void _0024cXD(int _1);
+	void _0024eYD(int p1);
 
-	int _0024CXD();
+	int _0024EYD();
 
-	int _0024dXD();
+	int _0024fYD();
 
-	int _0024DXD();
+	int _0024FYD();
 
-	bool _0024eXD(ulong _1);
+	bool _0024gYD(ulong p1);
 
-	ConfigDataPeakArenaProtectStarActivityInfo _0024EXD();
+	ConfigDataPeakArenaProtectStarActivityInfo _0024GYD();
 
-	void _0024fXD(PeakArenaBattleDataInfo _1);
+	void _0024hYD(PeakArenaBattleDataInfo p1);
 
-	bool _0024FXD(int _1, int _1, out int _1);
+	bool _0024HYD(int p1, int p2, out int p3);
 
-	bool _0024gXD(List<int> _1, out int _1);
+	bool _0024iYD(List<int> p1, out int p2);
 
-	IEnumerable<PeakArenaPlayerSeasonInfo> _0024GXD();
+	IEnumerable<PeakArenaPlayerSeasonInfo> _0024IYD();
 
-	PeakArenaPlayerSeasonInfo _0024hXD(int _1);
+	PeakArenaPlayerSeasonInfo _0024jYD(int p1);
 
-	IEnumerable<PeakArenaCharacterTotalInfo> _0024HXD();
+	IEnumerable<PeakArenaCharacterTotalInfo> _0024JYD();
 
-	PeakArenaCharacterTotalInfo _0024iXD(int _1);
+	PeakArenaCharacterTotalInfo _0024kYD(int p1);
 
-	PeakArenaAchieveInfo _0024IXD();
+	PeakArenaAchieveInfo _0024KYD();
 }

@@ -53,7 +53,7 @@ public class HuanShouCrystalGrowBagUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_objPool.EventOnPoolObjectCreated += OnBagItemCreate;
 		m_objPool.CreatePools();
-		m_crystalPrefab.SetActiveSafely(_1: false);
+		m_crystalPrefab.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -64,80 +64,80 @@ public class HuanShouCrystalGrowBagUIController : UIControllerBase
 		m_showCrystals = null;
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(List<SBSectHuanShouCrystalInstance> _1, long _1, bool _1, HuanShouCrystalBagSorter _1, bool _1)
+	public void RefreshView(List<SBSectHuanShouCrystalInstance> p1, long p2, bool p3, HuanShouCrystalBagSorter p4, bool p5)
 	{
-		m_showCrystals = _1;
-		selectCrystalInstanceId = _1;
-		m_sortBtnStateCtrl.SetToUIStateExtra((_1 != null && _1.isAscending) ? "Up" : "Down");
-		m_filterBtnStateCtrl.SetToUIStateExtra(_1 ? "Orange" : "Blue", true);
-		RefreshListView(_1);
+		m_showCrystals = p1;
+		selectCrystalInstanceId = p2;
+		m_sortBtnStateCtrl.SetToUIStateExtra((p4 != null && p4.isAscending) ? "Up" : "Down");
+		m_filterBtnStateCtrl.SetToUIStateExtra(p5 ? "Orange" : "Blue", p2: true);
+		RefreshListView(p3);
 	}
 
-	public void RefreshListView(bool _1)
+	public void RefreshListView(bool p1)
 	{
 		m_bagScrollRect.totalCount = ((m_showCrystals != null) ? Mathf.Max(m_showCrystals.Count + 4, 18) : 18);
-		m_bagScrollRect.RefillCells((!_1) ? m_bagScrollRect.StartItemIndex : 0, _1);
+		m_bagScrollRect.RefillCells((!p1) ? m_bagScrollRect.StartItemIndex : 0, p1);
 	}
 
-	private void OnFilterBtnClick(UIControllerBase _1)
+	private void OnFilterBtnClick(UIControllerBase p1)
 	{
 	}
 
-	private void OnSortBtnClick(UIControllerBase _1)
+	private void OnSortBtnClick(UIControllerBase p1)
 	{
 	}
 
-	private void OnBagItemCreate(string _1, GameObject _1)
+	private void OnBagItemCreate(string p1, GameObject p2)
 	{
-		HuanShouCrystalGrowBagItemUIController huanShouCrystalGrowBagItemUIController = GameObjectUtility.AddControllerToGameObject<HuanShouCrystalGrowBagItemUIController>(_1);
+		HuanShouCrystalGrowBagItemUIController huanShouCrystalGrowBagItemUIController = GameObjectUtility.AddControllerToGameObject<HuanShouCrystalGrowBagItemUIController>(p2);
 		huanShouCrystalGrowBagItemUIController.EventOnUpdate += OnBagItemUpdate;
 		huanShouCrystalGrowBagItemUIController.EventOnClick += OnBagItemClick;
 	}
 
-	private void OnBagItemUpdate(HuanShouCrystalGrowBagItemUIController _1)
+	private void OnBagItemUpdate(HuanShouCrystalGrowBagItemUIController p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
 			int num = ((m_showCrystals != null) ? m_showCrystals.Count : 0);
-			if (_1.ItemIndex == num)
+			if (p1.ItemIndex == num)
 			{
-				_1.SetAdd();
+				p1.SetAdd();
 			}
-			else if (_1.ItemIndex > num || _1.ItemIndex < 0)
+			else if (p1.ItemIndex > num || p1.ItemIndex < 0)
 			{
-				_1.SetEmpty();
+				p1.SetEmpty();
 			}
 			else
 			{
-				_1.Refresh(m_showCrystals.get_Item(_1.ItemIndex), selectCrystalInstanceId, IsCrystalChoosed(m_showCrystals.get_Item(_1.ItemIndex)));
+				p1.Refresh(m_showCrystals.get_Item(p1.ItemIndex), selectCrystalInstanceId, IsCrystalChoosed(m_showCrystals.get_Item(p1.ItemIndex)));
 			}
 		}
 	}
 
-	private void OnBagItemClick(HuanShouCrystalGrowBagItemUIController _1)
+	private void OnBagItemClick(HuanShouCrystalGrowBagItemUIController p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		int num = ((m_showCrystals != null) ? m_showCrystals.Count : 0);
-		if (_1.ItemIndex == num)
+		if (p1.ItemIndex == num)
 		{
 			if (EventOnShowCrystalGetWay != null)
 			{
 				EventOnShowCrystalGetWay();
 			}
 		}
-		else if (_1.ItemIndex >= 0 && _1.ItemIndex < num)
+		else if (p1.ItemIndex >= 0 && p1.ItemIndex < num)
 		{
-			SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance = m_showCrystals.get_Item(_1.ItemIndex);
-			selectCrystalInstanceId = sBSectHuanShouCrystalInstance?._0024gme() ?? 0;
+			SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance = m_showCrystals.get_Item(p1.ItemIndex);
+			selectCrystalInstanceId = sBSectHuanShouCrystalInstance?._0024vne() ?? 0;
 			if (EventOnSelectBagCrystal != null)
 			{
 				EventOnSelectBagCrystal(sBSectHuanShouCrystalInstance);
@@ -145,11 +145,11 @@ public class HuanShouCrystalGrowBagUIController : UIControllerBase
 		}
 	}
 
-	private bool IsCrystalChoosed(SBSectHuanShouCrystalInstance _1)
+	private bool IsCrystalChoosed(SBSectHuanShouCrystalInstance p1)
 	{
-		if (_1 != null && chooseDecomposeCrystals != null)
+		if (p1 != null && chooseDecomposeCrystals != null)
 		{
-			return chooseDecomposeCrystals.Contains(_1);
+			return chooseDecomposeCrystals.Contains(p1);
 		}
 		return false;
 	}

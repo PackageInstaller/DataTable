@@ -13,18 +13,18 @@ public class ActorBufActiveCondTargetNearbyActorCount : ActorBufActiveCondWithAc
 
 	protected readonly int m_isFriend;
 
-	public ActorBufActiveCondTargetNearbyActorCount(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondTargetNearbyActorCount(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		m_range = _1.CondParam1;
-		m_operator = _1.CondParam2;
-		m_condCount = _1.CondParam3;
-		m_isFriend = _1.CondParam4;
+		m_range = p1.CondParam1;
+		m_operator = p1.CondParam2;
+		m_condCount = p1.CondParam3;
+		m_isFriend = p1.CondParam4;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (!base._0024EkC(_1))
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}
@@ -33,16 +33,12 @@ public class ActorBufActiveCondTargetNearbyActorCount : ActorBufActiveCondWithAc
 		{
 			return false;
 		}
-		BattleActorChar battleActorChar = _1._0024al();
-		foreach (BattleActorBase item in activeSkill._0024XeA())
+		BattleActorChar battleActorChar = p1._0024al();
+		foreach (BattleActorBase item in activeSkill._0024cEA())
 		{
-			if (item != battleActorChar)
+			if (item != battleActorChar && PropertyCompare._0024mf(p2: (m_isFriend != 1) ? item._0024tGC(m_range) : item._0024SGC(m_range), p1: m_operator, p3: m_condCount))
 			{
-				int num = ((m_isFriend != 1) ? item._0024XFC(m_range) : item._0024xFC(m_range));
-				if (PropertyCompare._0024mf(m_operator, num, m_condCount))
-				{
-					return true;
-				}
+				return true;
 			}
 		}
 		return false;

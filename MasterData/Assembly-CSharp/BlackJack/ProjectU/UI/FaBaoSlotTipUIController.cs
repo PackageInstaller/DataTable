@@ -106,8 +106,8 @@ public class FaBaoSlotTipUIController : UIControllerBase
 			{
 				return m_slotConf.GetLinbaoSlotExtInfo();
 			}
-			int num = ((m_slotInfo != null) ? m_slotInfo.PointLevel : 0);
-			return m_slotConf.GetPointLevelInfo(num);
+			int p = ((m_slotInfo != null) ? m_slotInfo.PointLevel : 0);
+			return m_slotConf.GetPointLevelInfo(p);
 		}
 	}
 
@@ -137,8 +137,8 @@ public class FaBaoSlotTipUIController : UIControllerBase
 			{
 				return false;
 			}
-			int ;
-			return GameStaticVar.gamePlayer._0024hSD(m_faBaoActor, getUnlockSlotExtInfo.PreCondInfoList, out );
+			int p;
+			return GameStaticVar.gamePlayer._0024jTD(m_faBaoActor, getUnlockSlotExtInfo.PreCondInfoList, out p);
 		}
 	}
 
@@ -163,17 +163,17 @@ public class FaBaoSlotTipUIController : UIControllerBase
 
 	public event Action<ItemType, int, int> EventWeaponShowMat;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(int _1, FaBaoActor _1)
+	public void UpdatePanel(int p1, FaBaoActor p2)
 	{
-		m_slotId = _1;
-		m_faBaoActor = _1;
-		m_slotConf = ConfigDataLoader.Instance.GetConfigDataFaBaoSoulSlotInfo(_1);
-		m_slotInfo = _1._0024wNC(_1, out m_soulType);
+		m_slotId = p1;
+		m_faBaoActor = p2;
+		m_slotConf = ConfigDataLoader.Instance.GetConfigDataFaBaoSoulSlotInfo(p1);
+		m_slotInfo = p2._0024UOC(p1, out m_soulType);
 		ShowInternal();
 	}
 
@@ -196,15 +196,15 @@ public class FaBaoSlotTipUIController : UIControllerBase
 		m_titleStr = m_title2.text;
 	}
 
-	public void RefreshPos(GameObject _1, int _1)
+	public void RefreshPos(GameObject p1, int p2)
 	{
-		UIUtility.RefreshTipPos(m_panelGroup as RectTransform, _1.transform as RectTransform, 0f, false, true, true);
+		UIUtility.RefreshTipPos(m_panelGroup as RectTransform, p1.transform as RectTransform, 0f, p4: false, p5: true, p6: true);
 	}
 
 	private void ShowInternal()
 	{
-		m_littleIconCtrl.SetActiveSafely(_1: false);
-		m_iconCtrl.SetActiveSafely(_1: false);
+		m_littleIconCtrl.SetActiveSafely(p2: false);
+		m_iconCtrl.SetActiveSafely(p2: false);
 		if (m_soulType == FaBaoSoulType.FaBaoSoulType_Point)
 		{
 			m_littleIconCtrl.ShowItem(m_slotId, m_faBaoActor);
@@ -232,7 +232,7 @@ public class FaBaoSlotTipUIController : UIControllerBase
 		CurUIState = (flag ? UIState.Full : UIState.LevelUp);
 		if (flag)
 		{
-			m_underButton.SetActiveSafely(_1: false);
+			m_underButton.SetActiveSafely(p2: false);
 		}
 		else
 		{
@@ -243,34 +243,34 @@ public class FaBaoSlotTipUIController : UIControllerBase
 	private void ShowBasic()
 	{
 		LayoutRebuilder.ForceRebuildLayoutImmediate(m_scrollRect.transform as RectTransform);
-		m_titleText.text = ConfigDataUtils._0024MGb(m_slotConf.NameStrKey);
+		m_titleText.text = ConfigDataUtils._0024Shb(m_slotConf.NameStrKey);
 		if (CurSoulSlotExtInfo != null)
 		{
-			m_desc1.text = ConfigDataUtils._0024MGb(CurSoulSlotExtInfo.SlotDescStrKey);
+			m_desc1.text = ConfigDataUtils._0024Shb(CurSoulSlotExtInfo.SlotDescStrKey);
 		}
 		else
 		{
-			m_desc1.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_None);
+			m_desc1.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_None);
 		}
 		if (m_slotConf.SlotType == FaBaoSoulType.FaBaoSoulType_Linbao && m_slotInfo != null && m_slotInfo.LinbaoId != 0)
 		{
 			ConfigDataFaBaoLinbaoInfo configDataFaBaoLinbaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoInfo(m_slotInfo.LinbaoId);
-			m_titleText.text = ConfigDataUtils._0024MGb(configDataFaBaoLinbaoInfo.ItemInfo.ItemNameStrKey);
-			m_desc1.text = ConfigDataUtils._0024MGb(configDataFaBaoLinbaoInfo.ItemInfo.ItemDescStrKey);
+			m_titleText.text = ConfigDataUtils._0024Shb(configDataFaBaoLinbaoInfo.ItemInfo.ItemNameStrKey);
+			m_desc1.text = ConfigDataUtils._0024Shb(configDataFaBaoLinbaoInfo.ItemInfo.ItemDescStrKey);
 		}
-		m_desc1.SetActiveSafely(_1: true);
+		m_desc1.SetActiveSafely(p2: true);
 		if (NextSoulSlotExtInfo != null)
 		{
-			m_desc2.text = ConfigDataUtils._0024MGb(NextSoulSlotExtInfo.SlotDescStrKey);
+			m_desc2.text = ConfigDataUtils._0024Shb(NextSoulSlotExtInfo.SlotDescStrKey);
 		}
 		else
 		{
 			m_desc2.text = "";
 		}
-		m_needText.text = ((GetUnlockSlotExtInfo != null) ? ConfigDataUtils._0024MGb(GetUnlockSlotExtInfo.PreCondInfoStrKey) : "");
+		m_needText.text = ((GetUnlockSlotExtInfo != null) ? ConfigDataUtils._0024Shb(GetUnlockSlotExtInfo.PreCondInfoStrKey) : "");
 		m_title1.SetActiveSafely(m_slotConf.SlotType == FaBaoSoulType.FaBaoSoulType_Point);
 		m_title2.text = ((NextSoulSlotExtInfo != null) ? m_titleStr : "");
-		m_title2.SetActiveSafely(_1: false);
+		m_title2.SetActiveSafely(p2: false);
 		Singleton<TimerManager>.Instance.Start(0f, () =>
 		{
 			m_title2.gameObject.SetActive(value: true);
@@ -292,7 +292,7 @@ public class FaBaoSlotTipUIController : UIControllerBase
 		{
 			ItemInfo item = new ItemInfo
 			{
-				ItemId = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoMatPointId),
+				ItemId = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_FaBaoMatPointId),
 				ItemType = ItemType.ItemType_Material,
 				Count = getUnlockSlotExtInfo.UnlockSkillPoint
 			};
@@ -304,12 +304,12 @@ public class FaBaoSlotTipUIController : UIControllerBase
 			FaBalSlotTipItemBtnUICtrl faBalSlotTipItemBtnUICtrl = m_itemBtnLst.get_Item(i);
 			if (i < m_matInfos.Count)
 			{
-				int num = -1;
-				if (m_matInfos.get_Item(i).ItemId == ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FaBaoMatPointId))
+				int p = -1;
+				if (m_matInfos.get_Item(i).ItemId == ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_FaBaoMatPointId))
 				{
-					num = m_faBaoActor._0024fpd();
+					p = m_faBaoActor._0024hqd();
 				}
-				faBalSlotTipItemBtnUICtrl.ShowView(m_matInfos.get_Item(i), num);
+				faBalSlotTipItemBtnUICtrl.ShowView(m_matInfos.get_Item(i), p);
 			}
 			else
 			{
@@ -318,11 +318,11 @@ public class FaBaoSlotTipUIController : UIControllerBase
 		}
 	}
 
-	private void OnMatClick(ItemInfo _1)
+	private void OnMatClick(ItemInfo p1)
 	{
 		if (EventWeaponShowMat != null)
 		{
-			EventWeaponShowMat(_1.ItemType, _1.ItemId, _1.Count);
+			EventWeaponShowMat(p1.ItemType, p1.ItemId, p1.Count);
 		}
 	}
 }

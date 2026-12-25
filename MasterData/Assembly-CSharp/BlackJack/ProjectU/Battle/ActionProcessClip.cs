@@ -10,9 +10,9 @@ public class ActionProcessClip : ProcessClip
 
 	public ActionProcess diagnosticProcess => m_actionProcess;
 
-	public void SetActionProcess(ActionProcess _1)
+	public void SetActionProcess(ActionProcess p1)
 	{
-		m_actionProcess = _1;
+		m_actionProcess = p1;
 	}
 
 	public override void OnRelease()

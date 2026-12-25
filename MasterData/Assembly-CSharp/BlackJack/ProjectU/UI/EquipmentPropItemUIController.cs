@@ -18,16 +18,16 @@ public sealed class EquipmentPropItemUIController : UIControllerBase
 	[AutoBind("./AddValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_propNumText;
 
-	public void ShowProp(PropertiesId _1, int _1)
+	public void ShowProp(PropertiesId p1, int p2)
 	{
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1);
 		if (configDataPropertiesInfo == null)
 		{
 			Debug.LogError("in  CharacterEquiptPropUIController , get conf error !");
 			return;
 		}
-		m_propText.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
-		m_propNumText.text = CharacterUtil.GetPropertyValueById((int)_1, _1);
-		UIUtility.SetCharacterPropImg(m_propImg, _1);
+		m_propText.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
+		m_propNumText.text = CharacterUtil.GetPropertyValueById((int)p1, p2);
+		UIUtility.SetCharacterPropImg(m_propImg, p1);
 	}
 }

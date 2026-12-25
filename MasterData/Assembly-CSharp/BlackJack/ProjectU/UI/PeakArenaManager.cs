@@ -30,11 +30,11 @@ public class PeakArenaManager : Singleton<PeakArenaManager>
 
 	public static float[] timePoints = new float[5];
 
-	public bool isComparePractice => battleMode._0024keb();
+	public bool isComparePractice => battleMode._0024PEb();
 
-	public bool isComparePlayOff => battleMode._0024jeb();
+	public bool isComparePlayOff => battleMode._0024OEb();
 
-	public bool isComparePlus => (GameStaticVar.gamePlayer._0024QTd()?._0024cId())?._0024MDC()._0024Geb() ?? false;
+	public bool isComparePlus => (GameStaticVar.gamePlayer._0024SUd()?._0024eJd())?._0024HEC()._0024mEb() ?? false;
 
 	public PeakArenaRealTimeProcess realTimeProcess => m_realTimeProcess;
 
@@ -73,45 +73,45 @@ public class PeakArenaManager : Singleton<PeakArenaManager>
 		m_playbackProcess.Clear();
 	}
 
-	public void OnTick(float _1)
+	public void OnTick(float p1)
 	{
 		TickProcess(Time.unscaledDeltaTime);
 	}
 
-	private void TickProcess(float _1)
+	private void TickProcess(float p1)
 	{
 		if (isPlayback)
 		{
-			m_playbackProcess.Update(_1);
+			m_playbackProcess.Update(p1);
 		}
 		else
 		{
-			m_realTimeProcess.Update(_1);
+			m_realTimeProcess.Update(p1);
 		}
 	}
 
-	public void EnterBanPickAfterMatchOk(UIIntent _1, int _1, string _1, int _1, string _1, int _1)
+	public void EnterBanPickAfterMatchOk(UIIntent p1, int p2, string p3, int p4, string p5, int p6)
 	{
 	}
 
 	public void EnterBanPickAfterMatchOk()
 	{
-		BattleBase battleBase = GameStaticVar.gamePlayer._0024QTd()?._0024cId();
+		BattleBase battleBase = GameStaticVar.gamePlayer._0024SUd()?._0024eJd();
 		Battle4PeakArena battle4PeakArena = battleBase as Battle4PeakArena;
-		int num = battle4PeakArena?._0024azA() ?? 0;
+		int num = battle4PeakArena?._0024EZA() ?? 0;
 		PeakArenaDefine.LoadSeasonConfigParam();
-		userId = GameStaticVar.gamePlayer._0024ojD();
+		userId = GameStaticVar.gamePlayer._0024qkD();
 		isPlayback = false;
 		if (battleBase != null)
 		{
-			battleMode = battleBase._0024Sed();
+			battleMode = battleBase._0024Ufd();
 		}
 		Debug.Log($"[PeakArenaManager]EnterBanPickAfterMatchOk,user={userId}");
 		if (battleBase != null)
 		{
-			m_realTimeProcess.winRule = (battleBase._0024sXA() ? PeakArenaWinRule.ThreeRound : PeakArenaWinRule.SingleRound);
-			m_realTimeProcess.currentRound = ((!battleBase._0024sXA()) ? 1 : Mathf.Max(1, num + 1));
-			m_realTimeProcess.battleSceneID = battleBase._0024gdd().ID;
+			m_realTimeProcess.winRule = (battleBase._0024myA() ? PeakArenaWinRule.ThreeRound : PeakArenaWinRule.SingleRound);
+			m_realTimeProcess.currentRound = ((!battleBase._0024myA()) ? 1 : Mathf.Max(1, num + 1));
+			m_realTimeProcess.battleSceneID = battleBase._0024ied().ID;
 		}
 		else
 		{
@@ -133,10 +133,10 @@ public class PeakArenaManager : Singleton<PeakArenaManager>
 			Debug.Log("[EnterBanPick]匹配成功。三局两胜制第一局，直接开始BanPick");
 			m_realTimeProcess.BeginWithBanPick();
 		}
-		bool flag = battle4PeakArena != null && battle4PeakArena._0024MDC() == BattleType.BattleType_PeakArenaPlus;
-		if (battleBase._0024MDC() == BattleType.BattleType_PeakArenaLobby)
+		bool flag = battle4PeakArena != null && battle4PeakArena._0024HEC() == BattleType.BattleType_PeakArenaPlus;
+		if (battleBase._0024HEC() == BattleType.BattleType_PeakArenaLobby)
 		{
-			flag = battleBase._0024nDC(GameInitParamType.PVPLobby_BattleMode) == 3;
+			flag = battleBase._0024iEC(GameInitParamType.PVPLobby_BattleMode) == 3;
 		}
 		if (flag)
 		{
@@ -148,7 +148,7 @@ public class PeakArenaManager : Singleton<PeakArenaManager>
 		}
 	}
 
-	public void ExitBanPickAfterBanPickOk(bool _1, Action _1 = null)
+	public void ExitBanPickAfterBanPickOk(bool p1, Action p2 = null)
 	{
 		if (isPlayback)
 		{
@@ -156,32 +156,32 @@ public class PeakArenaManager : Singleton<PeakArenaManager>
 		}
 		else
 		{
-			(GameStaticVar.gamePlayer._0024QTd()?._0024cId())?._0024MDC();
+			(GameStaticVar.gamePlayer._0024SUd()?._0024eJd())?._0024HEC();
 		}
-		Debug.Log($"[PeakArenaManager]ExitBanPickAfterBanPickOk,isPlayCloseAnim={_1}");
+		Debug.Log($"[PeakArenaManager]ExitBanPickAfterBanPickOk,isPlayCloseAnim={p1}");
 		EmotionUITask.StopEmotionUITask();
 		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(PeakArenaPlusBanPickUITask).Name);
 		bool flag = uITaskBase != null && uITaskBase.State == Task.TaskState.Running;
-		if (_1)
+		if (p1)
 		{
 			if (flag)
 			{
-				PeakArenaPlusBanPickUITask.PlayAnimation(_1: false, () =>
+				PeakArenaPlusBanPickUITask.PlayAnimation(p1: false, () =>
 				{
 					PeakArenaPlusBanPickUITask.StopTask();
-					if (_1 != null)
+					if (p2 != null)
 					{
-						_1();
+						p2();
 					}
 				});
 				return;
 			}
-			PeakArenaBanPickUITask.PlayAnimation(_1: false, () =>
+			PeakArenaBanPickUITask.PlayAnimation(p1: false, () =>
 			{
 				PeakArenaBanPickUITask.StopTask();
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			});
 		}
@@ -195,35 +195,35 @@ public class PeakArenaManager : Singleton<PeakArenaManager>
 			{
 				PeakArenaBanPickUITask.StopTask();
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		}
 	}
 
-	public void StartBanPickPlayback(UIIntent _1)
+	public void StartBanPickPlayback(UIIntent p1)
 	{
 	}
 
-	public void StartBanPickPlayback(BattleRecord _1)
+	public void StartBanPickPlayback(BattleRecord p1)
 	{
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 		Battle4PeakArenaReplay battle4PeakArenaReplay = mainBattle as Battle4PeakArenaReplay;
-		int num = battle4PeakArenaReplay?._0024BzA() ?? 0;
+		int num = battle4PeakArenaReplay?._0024gZA() ?? 0;
 		PeakArenaDefine.LoadSeasonConfigParam();
-		userId = GameStaticVar.gamePlayer._0024ojD();
+		userId = GameStaticVar.gamePlayer._0024qkD();
 		isPlayback = true;
 		if (mainBattle != null)
 		{
-			battleMode = mainBattle._0024Sed();
+			battleMode = mainBattle._0024Ufd();
 		}
 		Debug.Log($"[PeakArenaManager]开始回放BanPick,user={userId}");
 		if (mainBattle != null)
 		{
-			m_playbackProcess.winRule = (mainBattle._0024sXA() ? PeakArenaWinRule.ThreeRound : PeakArenaWinRule.SingleRound);
-			m_playbackProcess.currentRound = ((!mainBattle._0024sXA()) ? 1 : Mathf.Max(1, num + 1));
-			m_playbackProcess.battleSceneID = mainBattle._0024gdd().ID;
+			m_playbackProcess.winRule = (mainBattle._0024myA() ? PeakArenaWinRule.ThreeRound : PeakArenaWinRule.SingleRound);
+			m_playbackProcess.currentRound = ((!mainBattle._0024myA()) ? 1 : Mathf.Max(1, num + 1));
+			m_playbackProcess.battleSceneID = mainBattle._0024ied().ID;
 		}
 		else
 		{
@@ -231,11 +231,11 @@ public class PeakArenaManager : Singleton<PeakArenaManager>
 			m_playbackProcess.currentRound = 1;
 		}
 		Debug.Log($"[PeakArenaManager]回放BanPick,winRule={m_playbackProcess.winRule},round={m_playbackProcess.currentRound},battleSceneId={m_playbackProcess.battleSceneID}");
-		m_playbackProcess.LoadRecord(_1);
-		bool flag = battle4PeakArenaReplay != null && battle4PeakArenaReplay._0024MDC() == BattleType.BattleType_PeakArenaPlus;
-		if (mainBattle._0024MDC() == BattleType.BattleType_PeakArenaLobby)
+		m_playbackProcess.LoadRecord(p1);
+		bool flag = battle4PeakArenaReplay != null && battle4PeakArenaReplay._0024HEC() == BattleType.BattleType_PeakArenaPlus;
+		if (mainBattle._0024HEC() == BattleType.BattleType_PeakArenaLobby)
 		{
-			flag = mainBattle._0024nDC(GameInitParamType.PVPLobby_BattleMode) == 3;
+			flag = mainBattle._0024iEC(GameInitParamType.PVPLobby_BattleMode) == 3;
 		}
 		if (flag)
 		{

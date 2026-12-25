@@ -2,23 +2,23 @@ namespace behaviac;
 
 public class ComputeValueUShort : IComputeValue<ushort>, IComputeValue
 {
-	public ushort _0024dYc(ushort _1, ushort _1)
+	public ushort _0024yzc(ushort p1, ushort p2)
 	{
-		return (ushort)(_1 + _1);
+		return (ushort)(p1 + p2);
 	}
 
-	public ushort _0024DYc(ushort _1, ushort _1)
+	public ushort _0024Yzc(ushort p1, ushort p2)
 	{
-		return (ushort)(_1 - _1);
+		return (ushort)(p1 - p2);
 	}
 
-	public ushort _0024eYc(ushort _1, ushort _1)
+	public ushort _0024zzc(ushort p1, ushort p2)
 	{
-		return (ushort)(_1 * _1);
+		return (ushort)(p1 * p2);
 	}
 
-	public ushort _0024EYc(ushort _1, ushort _1)
+	public ushort _0024Zzc(ushort p1, ushort p2)
 	{
-		return (ushort)(_1 / _1);
+		return (ushort)(p1 / p2);
 	}
 }

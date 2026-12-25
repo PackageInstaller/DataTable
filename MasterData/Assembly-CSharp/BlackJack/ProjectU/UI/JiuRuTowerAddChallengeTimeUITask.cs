@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JiuRuTowerAddChallengeTimeUITask(string _1) : UITask(_1)
+public class JiuRuTowerAddChallengeTimeUITask(string p1) : UITask(p1)
 {
 	private ConfigDataItemInfo m_itemInfo;
 
@@ -49,29 +49,29 @@ public class JiuRuTowerAddChallengeTimeUITask(string _1) : UITask(_1)
 
 	private event Action EventOnChallengeCountAdd;
 
-	public static JiuRuTowerAddChallengeTimeUITask StartUITask(bool _1, Action _1)
+	public static JiuRuTowerAddChallengeTimeUITask StartUITask(bool p1, Action p2)
 	{
-		ConfigDataItemInfo addChallengeTimeItem = JiuRuTowerUtil.GetAddChallengeTimeItem(_1);
+		ConfigDataItemInfo addChallengeTimeItem = JiuRuTowerUtil.GetAddChallengeTimeItem(p1);
 		if (addChallengeTimeItem == null)
 		{
 			return null;
 		}
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(TaskName);
-		uIIntentCustom.SetParam("EventOnChallengeCountAdd", _1);
+		uIIntentCustom.SetParam("EventOnChallengeCountAdd", p2);
 		uIIntentCustom.SetParam("ItemInfo", addChallengeTimeItem);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as JiuRuTowerAddChallengeTimeUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -110,7 +110,7 @@ public class JiuRuTowerAddChallengeTimeUITask(string _1) : UITask(_1)
 
 	protected override void UpdateDataCache()
 	{
-		m_itemCount = m_playerContext.GamePlayer._0024Qtd(m_itemInfo.ID, ItemType.ItemType_Item);
+		m_itemCount = m_playerContext.GamePlayer._0024Sud(m_itemInfo.ID, ItemType.ItemType_Item);
 	}
 
 	protected override void UpdateView()
@@ -118,14 +118,14 @@ public class JiuRuTowerAddChallengeTimeUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdatePanel(m_itemInfo, m_itemCount);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuTowerAddChallengeTimeUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -134,11 +134,11 @@ public class JiuRuTowerAddChallengeTimeUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnUseItemButtonClick(UIControllerBase _1)
+	private void OnUseItemButtonClick(UIControllerBase p1)
 	{
 		if (m_itemCount == 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuLingNotEnoughTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_JiuRuLingNotEnoughTip));
 			return;
 		}
 		ItemUseNetTask itemUseNetTask = new ItemUseNetTask(m_itemInfo.ID, m_itemInfo.ItemType, 1);
@@ -147,8 +147,8 @@ public class JiuRuTowerAddChallengeTimeUITask(string _1) : UITask(_1)
 			ItemUseNetTask itemUseNetTask2 = task as ItemUseNetTask;
 			if (itemUseNetTask2.Result == 0)
 			{
-				StringTableId stringTableId = ((m_itemInfo.FunParams.Count > 0 && m_itemInfo.FunParams.get_Item(0) == 1) ? StringTableId.StringTableId_JiuRuTowerMainTowerTip : StringTableId.StringTableId_JiuRuTowerPropertyTowerTip);
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuTowreChallengeTimeAddTip), ConfigDataUtils._0024nGb(stringTableId)));
+				StringTableId p2 = ((m_itemInfo.FunParams.Count > 0 && m_itemInfo.FunParams.get_Item(0) == 1) ? StringTableId.StringTableId_JiuRuTowerMainTowerTip : StringTableId.StringTableId_JiuRuTowerPropertyTowerTip);
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_JiuRuTowreChallengeTimeAddTip), ConfigDataUtils._0024thb(p2)));
 				OnBackButtonClick(null);
 				if (EventOnChallengeCountAdd != null)
 				{
@@ -163,9 +163,9 @@ public class JiuRuTowerAddChallengeTimeUITask(string _1) : UITask(_1)
 		itemUseNetTask.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			EventOnChallengeCountAdd = null;
 			EventOnChallengeCountAdd += uIIntentCustom.GetClassParam<Action>("EventOnChallengeCountAdd");

@@ -39,10 +39,10 @@ public class BattleCardHistoryCharItem : BattleCardHistoryItemUIBase
 		m_skillItemList.Add(GameObjectUtility.AddControllerToGameObject<BattleCardSkillItemUI>(m_skill3));
 	}
 
-	public override void RefreshUI(CardRecord _1)
+	public override void RefreshUI(CardRecord p1)
 	{
-		base.RefreshUI(_1);
-		m_previewActor = BattleStaticVar.mainBattle._0024BVC(m_cardInstanceIfo.ControllerId, m_cardInstanceIfo.CardInstanceId) as BattleActorChar;
+		base.RefreshUI(p1);
+		m_previewActor = BattleStaticVar.mainBattle._0024cWC(m_cardInstanceIfo.ControllerId, m_cardInstanceIfo.CardInstanceId) as BattleActorChar;
 		if (m_previewActor == null)
 		{
 			Debug.LogError($"m_previewActor==null ControllerId:{m_cardInstanceIfo.ControllerId} CardInstanceId:{m_cardInstanceIfo.CardInstanceId}");
@@ -57,16 +57,16 @@ public class BattleCardHistoryCharItem : BattleCardHistoryItemUIBase
 	{
 		RefreshTalentIcon(m_previewActor._0024hi().GetValueOrDefault(), m_talentPassiveSkill);
 		skillIdList.Clear();
-		foreach (ActorSkillBase item in m_previewActor._0024fhC())
+		foreach (ActorSkillBase item in m_previewActor._0024biC())
 		{
-			if (!item._0024LSC())
+			if (!item._0024kTC())
 			{
-				skillIdList.Add(item._0024XsC());
+				skillIdList.Add(item._0024wtC());
 			}
 		}
-		foreach (ActorPassiveSkill item2 in m_previewActor._0024THC())
+		foreach (ActorPassiveSkill item2 in m_previewActor._0024PIC())
 		{
-			skillIdList.Add(item2._0024XsC());
+			skillIdList.Add(item2._0024wtC());
 		}
 		for (int i = 0; i < m_skillItemList.Count; i++)
 		{
@@ -74,31 +74,31 @@ public class BattleCardHistoryCharItem : BattleCardHistoryItemUIBase
 		}
 	}
 
-	private void RefreshTalentIcon(int _1, Image _1)
+	private void RefreshTalentIcon(int p1, Image p2)
 	{
 		try
 		{
-			if (SBSectMechanismUIUtil.GetSkillType(_1) == SkillTypeEnum.PositiveSkill)
+			if (SBSectMechanismUIUtil.GetSkillType(p1) == SkillTypeEnum.PositiveSkill)
 			{
-				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1);
 				if (configDataSkillInfo == null)
 				{
-					_1.SetActiveSafely(_1: false);
+					p2.SetActiveSafely(p2: false);
 					return;
 				}
-				_1.SetActiveSafely(_1: true);
-				_1.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
+				p2.SetActiveSafely(p2: true);
+				p2.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
 			}
 			else
 			{
-				ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
+				ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p1);
 				if (configDataPassiveSkillInfo == null)
 				{
-					_1.SetActiveSafely(_1: false);
+					p2.SetActiveSafely(p2: false);
 					return;
 				}
-				_1.SetActiveSafely(_1: true);
-				_1.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
+				p2.SetActiveSafely(p2: true);
+				p2.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
 			}
 		}
 		catch (Exception ex)

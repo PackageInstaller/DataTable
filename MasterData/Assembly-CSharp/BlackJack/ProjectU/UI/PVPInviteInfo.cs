@@ -18,15 +18,15 @@ public class PVPInviteInfo
 
 	public int m_battleSceneId;
 
-	public PVPInviteInfo(int _1, string _1, string _1, int _1, int _1, int _1, int _1, int _1)
+	public PVPInviteInfo(int p1, string p2, string p3, int p4, int p5, int p6, int p7, int p8)
 	{
-		m_errorCode = _1;
-		m_inviterUserId = _1;
-		m_inviterName = _1;
-		m_inviterLevel = _1;
-		m_overdueTime = _1;
-		m_battleType = _1;
-		m_battleMode = _1;
-		m_battleSceneId = _1;
+		m_errorCode = p1;
+		m_inviterUserId = p2;
+		m_inviterName = p3;
+		m_inviterLevel = p4;
+		m_overdueTime = p5;
+		m_battleType = p6;
+		m_battleMode = p7;
+		m_battleSceneId = p8;
 	}
 }

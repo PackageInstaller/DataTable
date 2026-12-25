@@ -11,8 +11,8 @@ public class ActionProcessHandCardRemove : ActionProcess
 
 	public SouShenCardRemoveSrcType m_srcType;
 
-	public ActionProcessHandCardRemove(int _1)
-		: base(_1)
+	public ActionProcessHandCardRemove(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_HandCardRemove;
 	}

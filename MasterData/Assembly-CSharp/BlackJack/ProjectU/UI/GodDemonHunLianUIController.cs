@@ -50,19 +50,19 @@ public class GodDemonHunLianUIController : UIControllerBase
 	[AutoBind("./PropertyGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public Transform m_hunlianProperty;
 
-	public static GodDemonHunLianUIController Bind(Transform _1)
+	public static GodDemonHunLianUIController Bind(Transform p1)
 	{
-		if (null == _1)
+		if (null == p1)
 		{
 			return null;
 		}
 		GodDemonHunLianUIController godDemonHunLianUIController = null;
-		if (_1.childCount > 0)
+		if (p1.childCount > 0)
 		{
-			godDemonHunLianUIController = _1.GetChild(0).GetComponent<GodDemonHunLianUIController>();
+			godDemonHunLianUIController = p1.GetChild(0).GetComponent<GodDemonHunLianUIController>();
 			if (null == godDemonHunLianUIController)
 			{
-				godDemonHunLianUIController = _1.GetComponentInChildren<GodDemonHunLianUIController>();
+				godDemonHunLianUIController = p1.GetComponentInChildren<GodDemonHunLianUIController>();
 			}
 		}
 		if (null != godDemonHunLianUIController)
@@ -74,7 +74,7 @@ public class GodDemonHunLianUIController : UIControllerBase
 		{
 			return null;
 		}
-		return GameObjectUtility.AddControllerToGameObject<GodDemonHunLianUIController>(GameObjectUtility.CloneGameObject(asset, _1));
+		return GameObjectUtility.AddControllerToGameObject<GodDemonHunLianUIController>(GameObjectUtility.CloneGameObject(asset, p1));
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -96,34 +96,34 @@ public class GodDemonHunLianUIController : UIControllerBase
 		}
 	}
 
-	private GodDemonHunLianSlotCharUIController InstantSlotObj(Transform _1)
+	private GodDemonHunLianSlotCharUIController InstantSlotObj(Transform p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<GodDemonHunLianSlotCharUIController>(GameObjectUtility.CloneGameObject(m_heroPrefab, _1).gameObject);
+		return GameObjectUtility.AddControllerToGameObject<GodDemonHunLianSlotCharUIController>(GameObjectUtility.CloneGameObject(m_heroPrefab, p1).gameObject);
 	}
 
-	public void UpdateView(StaticActor _1, CharacterDetailDataType _1, List<int> _1 = null)
+	public void UpdateView(StaticActor p1, CharacterDetailDataType p2, List<int> p3 = null)
 	{
-		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-		if (_1 != null)
+		ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
+		if (p1 != null)
 		{
-			m_charType = _1;
-			m_charId = _1._0024MIC();
-			m_slotRatioCtrl.UpdateView(_1, _1);
-			List<int> list = _1._0024YiC(_1: true);
-			List<int> list2 = _1._0024YiC(_1: false);
-			UpdateSlotInfo(_1, list, list2);
+			m_charType = p2;
+			m_charId = p1._0024IJC();
+			m_slotRatioCtrl.UpdateView(p1, p3);
+			List<int> p4 = p1._0024UjC(p1: true);
+			List<int> p5 = p1._0024UjC(p1: false);
+			UpdateSlotInfo(p1, p4, p5);
 		}
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo != null)
 		{
 			m_charType = CharacterDetailDataType.Normal;
-			m_charId = _1;
-			m_slotRatioCtrl.UpdateView(_1);
+			m_charId = p1;
+			m_slotRatioCtrl.UpdateView(p1);
 			ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)configDataCharacterInfo.ActorSign);
 			if (configDataCharacterBaseGodDemonInfo != null)
 			{
@@ -132,31 +132,31 @@ public class GodDemonHunLianUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateSlotInfo(StaticActor _1, List<int> _1, List<int> _1)
+	private void UpdateSlotInfo(StaticActor p1, List<int> p2, List<int> p3)
 	{
-		for (int i = 0; i < m_attackCharList.Count && i < _1.Count; i++)
+		for (int i = 0; i < m_attackCharList.Count && i < p2.Count; i++)
 		{
 			GodDemonHunLianSlotCharUIController godDemonHunLianSlotCharUIController = m_attackCharList.get_Item(i);
-			int num = _1.get_Item(i);
-			int num2 = _1?._0024wiC(_1: true, num) ?? 0;
-			StaticActor staticActor = ((num2 == 0) ? null : (CustomizedCharacterUIUtility.GetStaticActorPreview(m_charType, num2) as StaticActor));
-			godDemonHunLianSlotCharUIController.UpdateView(_1, num, staticActor);
+			int p4 = p2.get_Item(i);
+			int num = p1?._0024sjC(p1: true, p4) ?? 0;
+			StaticActor p5 = ((num == 0) ? null : (CustomizedCharacterUIUtility.GetStaticActorPreview(m_charType, num) as StaticActor));
+			godDemonHunLianSlotCharUIController.UpdateView(p1, p4, p5);
 		}
-		for (int j = 0; j < m_defendCharList.Count && j < _1.Count; j++)
+		for (int j = 0; j < m_defendCharList.Count && j < p3.Count; j++)
 		{
 			GodDemonHunLianSlotCharUIController godDemonHunLianSlotCharUIController2 = m_defendCharList.get_Item(j);
-			int num3 = _1.get_Item(j);
-			int num4 = _1?._0024wiC(_1: false, num3) ?? 0;
-			StaticActor staticActor2 = ((num4 == 0) ? null : (CustomizedCharacterUIUtility.GetStaticActorPreview(m_charType, num4) as StaticActor));
-			godDemonHunLianSlotCharUIController2.UpdateView(_1, num3, staticActor2);
+			int p6 = p3.get_Item(j);
+			int num2 = p1?._0024sjC(p1: false, p6) ?? 0;
+			StaticActor p7 = ((num2 == 0) ? null : (CustomizedCharacterUIUtility.GetStaticActorPreview(m_charType, num2) as StaticActor));
+			godDemonHunLianSlotCharUIController2.UpdateView(p1, p6, p7);
 		}
 	}
 
-	private void ClickSlot(int _1)
+	private void ClickSlot(int p1)
 	{
 		if (EventOnClickSlot != null)
 		{
-			EventOnClickSlot(m_charId, _1);
+			EventOnClickSlot(m_charId, p1);
 		}
 	}
 }

@@ -23,9 +23,9 @@ public class EntrustInfo
 
 	private List<ItemInfo> m_itemList;
 
-	public string nameStr => ConfigDataUtils._0024MGb(config.NameStrKey);
+	public string nameStr => ConfigDataUtils._0024Shb(config.NameStrKey);
 
-	public string descStr => ConfigDataUtils._0024MGb(config.DesStrKey);
+	public string descStr => ConfigDataUtils._0024Shb(config.DesStrKey);
 
 	public bool needShowDialog => ConfigDataLoader.Instance.GetConfigDataDialogueInfo(dialogId) != null;
 
@@ -43,7 +43,7 @@ public class EntrustInfo
 			{
 				foreach (ConfigDataBattleAchievementInfo battleAchievementInfo in configDataBattleSceneInfo.BattleAchievementInfos)
 				{
-					targetStrList.Add(ConfigDataUtils._0024MGb(battleAchievementInfo.DescStrKey));
+					targetStrList.Add(ConfigDataUtils._0024Shb(battleAchievementInfo.DescStrKey));
 				}
 			}
 			return m_targetStrList;
@@ -73,21 +73,21 @@ public class EntrustInfo
 
 	private ConfigDataCliqueMission config => ConfigDataLoader.Instance.GetConfigDataCliqueMission(id);
 
-	public void Init(ConfigDataCliqueMission _1)
+	public void Init(ConfigDataCliqueMission p1)
 	{
-		id = _1.ID;
-		actorId = _1.ActorId;
-		dialogId = _1.MissionDlg;
-		cliqueId = _1.CliqueId;
-		if (_1.MissionType.Count > 0)
+		id = p1.ID;
+		actorId = p1.ActorId;
+		dialogId = p1.MissionDlg;
+		cliqueId = p1.CliqueId;
+		if (p1.MissionType.Count > 0)
 		{
-			CliqueMissionTypeInfo cliqueMissionTypeInfo = _1.MissionType.get_Item(0);
+			CliqueMissionTypeInfo cliqueMissionTypeInfo = p1.MissionType.get_Item(0);
 			GameFunctionType gameFunctionType = UnchartedUIUtility.AdaptGameFunctionType(cliqueMissionTypeInfo.CondType);
 			if (gameFunctionType != GameFunctionType.GameFunctionType_None)
 			{
-				int p = cliqueMissionTypeInfo.P1;
+				int p2 = cliqueMissionTypeInfo.P1;
 				battleSceneId = cliqueMissionTypeInfo.P2;
-				groupItemInfo = Singleton<UnchartedManager>.Instance.GetGroupItem(gameFunctionType, p);
+				groupItemInfo = Singleton<UnchartedManager>.Instance.GetGroupItem(gameFunctionType, p2);
 			}
 		}
 	}

@@ -62,13 +62,13 @@ public class SeasonDataHistoryItemUIController : UIControllerBase
 		m_viewBtn.AddClickListener(OnViewBtnClick);
 	}
 
-	public void FillInfo(int _1)
+	public void FillInfo(int p1)
 	{
-		Debug.Log("SeasonDataHistoryItemUIController fillInfo " + _1);
-		m_seasonId = _1;
-		PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo = GameStaticVar.gamePlayer._0024hXD(_1);
+		Debug.Log("SeasonDataHistoryItemUIController fillInfo " + p1);
+		m_seasonId = p1;
+		PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo = GameStaticVar.gamePlayer._0024jYD(p1);
 		List<PeakArenaCharacterSeasonInfo> source = (from peakArenaCharacterSeasonInfo2 in peakArenaPlayerSeasonInfo.CharInfos.Values
-			orderby peakArenaCharacterSeasonInfo2._0024ZJb(PeakArenaStaticsQueryType.Statistic_BattleTotal), peakArenaCharacterSeasonInfo2._0024ZJb(PeakArenaStaticsQueryType.Statistic_WinTotal), peakArenaCharacterSeasonInfo2.CharId descending
+			orderby peakArenaCharacterSeasonInfo2._0024FKb(PeakArenaStaticsQueryType.Statistic_BattleTotal), peakArenaCharacterSeasonInfo2._0024FKb(PeakArenaStaticsQueryType.Statistic_WinTotal), peakArenaCharacterSeasonInfo2.CharId descending
 			select peakArenaCharacterSeasonInfo2).ToList();
 		PeakArenaCharacterSeasonInfo seed = new PeakArenaCharacterSeasonInfo();
 		for (int num = 0; num < m_topStaticType.Length; num++)
@@ -78,21 +78,21 @@ public class SeasonDataHistoryItemUIController : UIControllerBase
 				break;
 			}
 			PeakArenaStaticsQueryType staticType = m_topStaticType[num];
-			PeakArenaCharacterSeasonInfo peakArenaCharacterSeasonInfo = source.Aggregate(seed, (PeakArenaCharacterSeasonInfo peakArenaCharacterSeasonInfo2, PeakArenaCharacterSeasonInfo peakArenaCharacterSeasonInfo3) => (peakArenaCharacterSeasonInfo2._0024ZJb(staticType) <= peakArenaCharacterSeasonInfo3._0024ZJb(staticType)) ? peakArenaCharacterSeasonInfo3 : peakArenaCharacterSeasonInfo2);
+			PeakArenaCharacterSeasonInfo peakArenaCharacterSeasonInfo = source.Aggregate(seed, (PeakArenaCharacterSeasonInfo peakArenaCharacterSeasonInfo2, PeakArenaCharacterSeasonInfo peakArenaCharacterSeasonInfo3) => (peakArenaCharacterSeasonInfo2._0024FKb(staticType) <= peakArenaCharacterSeasonInfo3._0024FKb(staticType)) ? peakArenaCharacterSeasonInfo3 : peakArenaCharacterSeasonInfo2);
 			SeasonDataHistoryBestHeroUIController seasonDataHistoryBestHeroUIController = m_bestHeroesCtrls.get_Item(num);
-			int num2 = ((peakArenaCharacterSeasonInfo._0024ZJb(staticType) > 0) ? peakArenaCharacterSeasonInfo.CharId : 0);
-			seasonDataHistoryBestHeroUIController.FillInfo(num2);
+			int p2 = ((peakArenaCharacterSeasonInfo._0024FKb(staticType) > 0) ? peakArenaCharacterSeasonInfo.CharId : 0);
+			seasonDataHistoryBestHeroUIController.FillInfo(p2);
 		}
-		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(_1);
-		string text = string.Format(StringTableId.StringTableId_PeakArenaSeasonNumber.GetString(), UIUtility.GetChineseNumbers(configDataPeakArenaSeasonInfo.PlayOffSeasonNum));
-		m_seasonTitle.SetTextSafely(text);
+		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(p1);
+		string p3 = string.Format(StringTableId.StringTableId_PeakArenaSeasonNumber.GetString(), UIUtility.GetChineseNumbers(configDataPeakArenaSeasonInfo.PlayOffSeasonNum));
+		m_seasonTitle.SetTextSafely(p3);
 		m_maxScore.SetTextSafely(peakArenaPlayerSeasonInfo?.Score ?? 0);
-		float num3 = ((peakArenaPlayerSeasonInfo != null && peakArenaPlayerSeasonInfo.TotalBattles > 0) ? (1f * (float)peakArenaPlayerSeasonInfo.Wins / (float)peakArenaPlayerSeasonInfo.TotalBattles) : 0f);
-		m_winRate.SetTextSafely(num3.ToString("P1"));
+		float num2 = ((peakArenaPlayerSeasonInfo != null && peakArenaPlayerSeasonInfo.TotalBattles > 0) ? (1f * (float)peakArenaPlayerSeasonInfo.Wins / (float)peakArenaPlayerSeasonInfo.TotalBattles) : 0f);
+		m_winRate.SetTextSafely(num2.ToString("P1"));
 		m_totalBattleTimes.SetTextSafely(peakArenaPlayerSeasonInfo?.TotalBattles ?? 0);
 		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(peakArenaPlayerSeasonInfo?.Grade ?? 0);
 		m_grade.SetTextSafely(configDataPeakArenaDanInfo?.Name ?? "— —");
-		PeakArenaUtils.AttachGradeIcon(peakArenaPlayerSeasonInfo?.Grade ?? 0, m_gradeImgDummy.transform, _1: true);
+		PeakArenaUtils.AttachGradeIcon(peakArenaPlayerSeasonInfo?.Grade ?? 0, m_gradeImgDummy.transform, p3: true);
 	}
 
 	private void OnViewBtnClick()

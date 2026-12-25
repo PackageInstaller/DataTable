@@ -300,7 +300,7 @@ public sealed class ConfigDataOperationInCamp : IMessage<ConfigDataOperationInCa
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024MGb(WordsStrKey);
+	public string Title => ConfigDataUtils._0024Shb(WordsStrKey);
 
 	[DebuggerNonUserCode]
 	public string Title2StrKey
@@ -315,7 +315,7 @@ public sealed class ConfigDataOperationInCamp : IMessage<ConfigDataOperationInCa
 		}
 	}
 
-	public string Title2 => ConfigDataUtils._0024MGb(Title2StrKey);
+	public string Title2 => ConfigDataUtils._0024Shb(Title2StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataOperationInCamp()
@@ -323,28 +323,28 @@ public sealed class ConfigDataOperationInCamp : IMessage<ConfigDataOperationInCa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataOperationInCamp(ConfigDataOperationInCamp _1)
+	public ConfigDataOperationInCamp(ConfigDataOperationInCamp p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		IsInDiary_ = _1.IsInDiary_;
-		DialogueID_ = _1.DialogueID_;
-		TriggerTimeLine_ = _1.TriggerTimeLine_;
-		AppearCondition_ = _1.AppearCondition_.Clone();
-		DisappearCondition_ = _1.DisappearCondition_.Clone();
-		FuncInfos_ = _1.FuncInfos_.Clone();
-		Reward_ = _1.Reward_;
-		ShowType_ = _1.ShowType_;
-		IsHiddenEvent_ = _1.IsHiddenEvent_;
-		NotRequiredRefresh_ = _1.NotRequiredRefresh_;
-		IsWaitFunc_ = _1.IsWaitFunc_;
-		ChapterId_ = _1.ChapterId_;
-		ReCallCurrencyType_ = _1.ReCallCurrencyType_;
-		ReCallCost_ = _1.ReCallCost_;
-		WordsStrKey_ = _1.WordsStrKey_;
-		Title2StrKey_ = _1.Title2StrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		IsInDiary_ = p1.IsInDiary_;
+		DialogueID_ = p1.DialogueID_;
+		TriggerTimeLine_ = p1.TriggerTimeLine_;
+		AppearCondition_ = p1.AppearCondition_.Clone();
+		DisappearCondition_ = p1.DisappearCondition_.Clone();
+		FuncInfos_ = p1.FuncInfos_.Clone();
+		Reward_ = p1.Reward_;
+		ShowType_ = p1.ShowType_;
+		IsHiddenEvent_ = p1.IsHiddenEvent_;
+		NotRequiredRefresh_ = p1.NotRequiredRefresh_;
+		IsWaitFunc_ = p1.IsWaitFunc_;
+		ChapterId_ = p1.ChapterId_;
+		ReCallCurrencyType_ = p1.ReCallCurrencyType_;
+		ReCallCost_ = p1.ReCallCost_;
+		WordsStrKey_ = p1.WordsStrKey_;
+		Title2StrKey_ = p1.Title2StrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -354,95 +354,95 @@ public sealed class ConfigDataOperationInCamp : IMessage<ConfigDataOperationInCa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataOperationInCamp);
+		return Equals(p1 as ConfigDataOperationInCamp);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataOperationInCamp _1)
+	public bool Equals(ConfigDataOperationInCamp p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (IsInDiary != _1.IsInDiary)
+		if (IsInDiary != p1.IsInDiary)
 		{
 			return false;
 		}
-		if (DialogueID != _1.DialogueID)
+		if (DialogueID != p1.DialogueID)
 		{
 			return false;
 		}
-		if (TriggerTimeLine != _1.TriggerTimeLine)
+		if (TriggerTimeLine != p1.TriggerTimeLine)
 		{
 			return false;
 		}
-		if (!AppearCondition_.Equals(_1.AppearCondition_))
+		if (!AppearCondition_.Equals(p1.AppearCondition_))
 		{
 			return false;
 		}
-		if (!DisappearCondition_.Equals(_1.DisappearCondition_))
+		if (!DisappearCondition_.Equals(p1.DisappearCondition_))
 		{
 			return false;
 		}
-		if (!FuncInfos_.Equals(_1.FuncInfos_))
+		if (!FuncInfos_.Equals(p1.FuncInfos_))
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (ShowType != _1.ShowType)
+		if (ShowType != p1.ShowType)
 		{
 			return false;
 		}
-		if (IsHiddenEvent != _1.IsHiddenEvent)
+		if (IsHiddenEvent != p1.IsHiddenEvent)
 		{
 			return false;
 		}
-		if (NotRequiredRefresh != _1.NotRequiredRefresh)
+		if (NotRequiredRefresh != p1.NotRequiredRefresh)
 		{
 			return false;
 		}
-		if (IsWaitFunc != _1.IsWaitFunc)
+		if (IsWaitFunc != p1.IsWaitFunc)
 		{
 			return false;
 		}
-		if (ChapterId != _1.ChapterId)
+		if (ChapterId != p1.ChapterId)
 		{
 			return false;
 		}
-		if (ReCallCurrencyType != _1.ReCallCurrencyType)
+		if (ReCallCurrencyType != p1.ReCallCurrencyType)
 		{
 			return false;
 		}
-		if (ReCallCost != _1.ReCallCost)
+		if (ReCallCost != p1.ReCallCost)
 		{
 			return false;
 		}
-		if (WordsStrKey != _1.WordsStrKey)
+		if (WordsStrKey != p1.WordsStrKey)
 		{
 			return false;
 		}
-		if (Title2StrKey != _1.Title2StrKey)
+		if (Title2StrKey != p1.Title2StrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -526,89 +526,89 @@ public sealed class ConfigDataOperationInCamp : IMessage<ConfigDataOperationInCa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (IsInDiary)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsInDiary);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsInDiary);
 		}
 		if (DialogueID != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DialogueID);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DialogueID);
 		}
 		if (TriggerTimeLine != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TriggerTimeLine);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TriggerTimeLine);
 		}
-		AppearCondition_.WriteTo(_1, _repeated_AppearCondition_codec);
-		DisappearCondition_.WriteTo(_1, _repeated_DisappearCondition_codec);
-		FuncInfos_.WriteTo(_1, _repeated_FuncInfos_codec);
+		AppearCondition_.WriteTo(p1, _repeated_AppearCondition_codec);
+		DisappearCondition_.WriteTo(p1, _repeated_DisappearCondition_codec);
+		FuncInfos_.WriteTo(p1, _repeated_FuncInfos_codec);
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Reward);
 		}
 		if (ShowType != DialogueShowTypeEnum.DialogueShowTypeEnum_Chat)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteEnum((int)ShowType);
+			p1.WriteRawTag(88);
+			p1.WriteEnum((int)ShowType);
 		}
 		if (IsHiddenEvent)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteBool(IsHiddenEvent);
+			p1.WriteRawTag(96);
+			p1.WriteBool(IsHiddenEvent);
 		}
 		if (NotRequiredRefresh)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteBool(NotRequiredRefresh);
+			p1.WriteRawTag(104);
+			p1.WriteBool(NotRequiredRefresh);
 		}
 		if (IsWaitFunc)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteBool(IsWaitFunc);
+			p1.WriteRawTag(112);
+			p1.WriteBool(IsWaitFunc);
 		}
 		if (ChapterId != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(ChapterId);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(ChapterId);
 		}
 		if (ReCallCurrencyType != CurrencyType.CurrencyType_Unknow)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteEnum((int)ReCallCurrencyType);
+			p1.WriteRawTag(128, 1);
+			p1.WriteEnum((int)ReCallCurrencyType);
 		}
 		if (ReCallCost != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(ReCallCost);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(ReCallCost);
 		}
 		if (WordsStrKey.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(WordsStrKey);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(WordsStrKey);
 		}
 		if (Title2StrKey.Length != 0)
 		{
-			_1.WriteRawTag(154, 1);
-			_1.WriteString(Title2StrKey);
+			p1.WriteRawTag(154, 1);
+			p1.WriteString(Title2StrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -687,36 +687,36 @@ public sealed class ConfigDataOperationInCamp : IMessage<ConfigDataOperationInCa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataOperationInCamp _1)
+	public void MergeFrom(ConfigDataOperationInCamp p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.IsInDiary)
+		if (p1.IsInDiary)
 		{
-			IsInDiary = _1.IsInDiary;
+			IsInDiary = p1.IsInDiary;
 		}
-		if (_1.DialogueID != 0)
+		if (p1.DialogueID != 0)
 		{
-			DialogueID = _1.DialogueID;
+			DialogueID = p1.DialogueID;
 		}
-		if (_1.TriggerTimeLine != 0)
+		if (p1.TriggerTimeLine != 0)
 		{
-			TriggerTimeLine = _1.TriggerTimeLine;
+			TriggerTimeLine = p1.TriggerTimeLine;
 		}
 		if (AppearCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			AppearCondition_ = CommonFields.TempConditionInfos;
-			AppearCondition_.Add(_1.AppearCondition_);
+			AppearCondition_.Add(p1.AppearCondition_);
 			if (AppearCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -728,12 +728,12 @@ public sealed class ConfigDataOperationInCamp : IMessage<ConfigDataOperationInCa
 		}
 		else
 		{
-			AppearCondition_.Add(_1.AppearCondition_);
+			AppearCondition_.Add(p1.AppearCondition_);
 		}
 		if (DisappearCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			DisappearCondition_ = CommonFields.TempConditionInfos;
-			DisappearCondition_.Add(_1.DisappearCondition_);
+			DisappearCondition_.Add(p1.DisappearCondition_);
 			if (DisappearCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -745,12 +745,12 @@ public sealed class ConfigDataOperationInCamp : IMessage<ConfigDataOperationInCa
 		}
 		else
 		{
-			DisappearCondition_.Add(_1.DisappearCondition_);
+			DisappearCondition_.Add(p1.DisappearCondition_);
 		}
 		if (FuncInfos_ == CommonFields.DefaultCampOperationFuncInfos)
 		{
 			FuncInfos_ = CommonFields.TempCampOperationFuncInfos;
-			FuncInfos_.Add(_1.FuncInfos_);
+			FuncInfos_.Add(p1.FuncInfos_);
 			if (FuncInfos_.Count != 0)
 			{
 				CommonFields.TempCampOperationFuncInfos = new RepeatedField<CampOperationFuncInfo>();
@@ -762,82 +762,82 @@ public sealed class ConfigDataOperationInCamp : IMessage<ConfigDataOperationInCa
 		}
 		else
 		{
-			FuncInfos_.Add(_1.FuncInfos_);
+			FuncInfos_.Add(p1.FuncInfos_);
 		}
-		if (_1.Reward != 0)
+		if (p1.Reward != 0)
 		{
-			Reward = _1.Reward;
+			Reward = p1.Reward;
 		}
-		if (_1.ShowType != DialogueShowTypeEnum.DialogueShowTypeEnum_Chat)
+		if (p1.ShowType != DialogueShowTypeEnum.DialogueShowTypeEnum_Chat)
 		{
-			ShowType = _1.ShowType;
+			ShowType = p1.ShowType;
 		}
-		if (_1.IsHiddenEvent)
+		if (p1.IsHiddenEvent)
 		{
-			IsHiddenEvent = _1.IsHiddenEvent;
+			IsHiddenEvent = p1.IsHiddenEvent;
 		}
-		if (_1.NotRequiredRefresh)
+		if (p1.NotRequiredRefresh)
 		{
-			NotRequiredRefresh = _1.NotRequiredRefresh;
+			NotRequiredRefresh = p1.NotRequiredRefresh;
 		}
-		if (_1.IsWaitFunc)
+		if (p1.IsWaitFunc)
 		{
-			IsWaitFunc = _1.IsWaitFunc;
+			IsWaitFunc = p1.IsWaitFunc;
 		}
-		if (_1.ChapterId != 0)
+		if (p1.ChapterId != 0)
 		{
-			ChapterId = _1.ChapterId;
+			ChapterId = p1.ChapterId;
 		}
-		if (_1.ReCallCurrencyType != CurrencyType.CurrencyType_Unknow)
+		if (p1.ReCallCurrencyType != CurrencyType.CurrencyType_Unknow)
 		{
-			ReCallCurrencyType = _1.ReCallCurrencyType;
+			ReCallCurrencyType = p1.ReCallCurrencyType;
 		}
-		if (_1.ReCallCost != 0)
+		if (p1.ReCallCost != 0)
 		{
-			ReCallCost = _1.ReCallCost;
+			ReCallCost = p1.ReCallCost;
 		}
-		if (_1.WordsStrKey.Length != 0)
+		if (p1.WordsStrKey.Length != 0)
 		{
-			WordsStrKey = _1.WordsStrKey;
+			WordsStrKey = p1.WordsStrKey;
 		}
-		if (_1.Title2StrKey.Length != 0)
+		if (p1.Title2StrKey.Length != 0)
 		{
-			Title2StrKey = _1.Title2StrKey;
+			Title2StrKey = p1.Title2StrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				IsInDiary = _1.ReadBool();
+				IsInDiary = p1.ReadBool();
 				break;
 			case 40u:
-				DialogueID = _1.ReadInt32();
+				DialogueID = p1.ReadInt32();
 				break;
 			case 48u:
-				TriggerTimeLine = _1.ReadInt32();
+				TriggerTimeLine = p1.ReadInt32();
 				break;
 			case 58u:
 				if (AppearCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					AppearCondition_ = CommonFields.TempConditionInfos;
-					AppearCondition_.AddEntriesFrom(_1, _repeated_AppearCondition_codec);
+					AppearCondition_.AddEntriesFrom(p1, _repeated_AppearCondition_codec);
 					if (AppearCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -849,14 +849,14 @@ public sealed class ConfigDataOperationInCamp : IMessage<ConfigDataOperationInCa
 				}
 				else
 				{
-					AppearCondition_.AddEntriesFrom(_1, _repeated_AppearCondition_codec);
+					AppearCondition_.AddEntriesFrom(p1, _repeated_AppearCondition_codec);
 				}
 				break;
 			case 66u:
 				if (DisappearCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					DisappearCondition_ = CommonFields.TempConditionInfos;
-					DisappearCondition_.AddEntriesFrom(_1, _repeated_DisappearCondition_codec);
+					DisappearCondition_.AddEntriesFrom(p1, _repeated_DisappearCondition_codec);
 					if (DisappearCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -868,14 +868,14 @@ public sealed class ConfigDataOperationInCamp : IMessage<ConfigDataOperationInCa
 				}
 				else
 				{
-					DisappearCondition_.AddEntriesFrom(_1, _repeated_DisappearCondition_codec);
+					DisappearCondition_.AddEntriesFrom(p1, _repeated_DisappearCondition_codec);
 				}
 				break;
 			case 74u:
 				if (FuncInfos_ == CommonFields.DefaultCampOperationFuncInfos)
 				{
 					FuncInfos_ = CommonFields.TempCampOperationFuncInfos;
-					FuncInfos_.AddEntriesFrom(_1, _repeated_FuncInfos_codec);
+					FuncInfos_.AddEntriesFrom(p1, _repeated_FuncInfos_codec);
 					if (FuncInfos_.Count != 0)
 					{
 						CommonFields.TempCampOperationFuncInfos = new RepeatedField<CampOperationFuncInfo>();
@@ -887,38 +887,38 @@ public sealed class ConfigDataOperationInCamp : IMessage<ConfigDataOperationInCa
 				}
 				else
 				{
-					FuncInfos_.AddEntriesFrom(_1, _repeated_FuncInfos_codec);
+					FuncInfos_.AddEntriesFrom(p1, _repeated_FuncInfos_codec);
 				}
 				break;
 			case 80u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 88u:
-				ShowType_ = (DialogueShowTypeEnum)_1.ReadEnum();
+				ShowType_ = (DialogueShowTypeEnum)p1.ReadEnum();
 				break;
 			case 96u:
-				IsHiddenEvent = _1.ReadBool();
+				IsHiddenEvent = p1.ReadBool();
 				break;
 			case 104u:
-				NotRequiredRefresh = _1.ReadBool();
+				NotRequiredRefresh = p1.ReadBool();
 				break;
 			case 112u:
-				IsWaitFunc = _1.ReadBool();
+				IsWaitFunc = p1.ReadBool();
 				break;
 			case 120u:
-				ChapterId = _1.ReadInt32();
+				ChapterId = p1.ReadInt32();
 				break;
 			case 128u:
-				ReCallCurrencyType_ = (CurrencyType)_1.ReadEnum();
+				ReCallCurrencyType_ = (CurrencyType)p1.ReadEnum();
 				break;
 			case 136u:
-				ReCallCost = _1.ReadInt32();
+				ReCallCost = p1.ReadInt32();
 				break;
 			case 146u:
-				WordsStrKey = string.Intern(_1.ReadString());
+				WordsStrKey = string.Intern(p1.ReadString());
 				break;
 			case 154u:
-				Title2StrKey = string.Intern(_1.ReadString());
+				Title2StrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

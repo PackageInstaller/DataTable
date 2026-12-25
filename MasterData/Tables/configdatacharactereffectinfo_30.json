@@ -1,5 +1,12 @@
 [
   {
+    "ID": 140300001,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1403/Prefab/playEFx_Hero1403_quanxi_1.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsFollow": true,
+    "IsLoop": true
+  },
+  {
     "ID": 140300002,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1403/Prefab/playEFx_Hero1403_haiji_1.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot",
@@ -549,11 +556,6 @@
   {
     "ID": 200400010,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2004/Prefab/playEFx_0_Hero2004_Combat_AttackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 200400011,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2004/Prefab/playEFx_1_Hero2004_Combat_AttackRootMotion.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   }
 ]

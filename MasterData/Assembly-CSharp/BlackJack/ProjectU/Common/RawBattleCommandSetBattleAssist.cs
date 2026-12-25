@@ -5,30 +5,30 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandSetBattleAssist : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024LGA;
+	private int _0024DhA;
 
 	public int BattleAssistId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024LGA;
+			return _0024DhA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024LGA = value;
+			_0024DhA = value;
 		}
 	}
 
-	public RawBattleCommandSetBattleAssist(ControllerId _1, int _1)
-		: base(_1, BattleCommandType.SetBattleAssist)
+	public RawBattleCommandSetBattleAssist(ControllerId p1, int p2)
+		: base(p1, BattleCommandType.SetBattleAssist)
 	{
-		BattleAssistId = _1;
+		BattleAssistId = p2;
 	}
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} BattleAssistId:{BattleAssistId} ";
+		return $"CommandType:{_0024rId()} ControllerId:{_0024QId()} BattleAssistId:{BattleAssistId} ";
 	}
 }

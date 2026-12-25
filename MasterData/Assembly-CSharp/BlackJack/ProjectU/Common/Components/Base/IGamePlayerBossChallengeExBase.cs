@@ -4,23 +4,23 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerBossChallengeExBase
 {
-	bool _0024dkD(int _1, out int _1);
+	bool _0024flD(int p1, out int p2);
 
-	void _0024DkD(int _1);
+	void _0024FlD(int p1);
 
-	bool _0024ekD(int _1, out int _1);
+	bool _0024glD(int p1, out int p2);
 
-	void _0024EkD(int _1);
+	void _0024GlD(int p1);
 
-	void _0024XTd(bool _1, int _1, bool _1, BattleResultStatInfo _1);
+	void _0024ZUd(bool p1, int p2, bool p3, BattleResultStatInfo p4);
 
-	void _0024FkD(int _1);
+	void _0024HlD(int p1);
 
-	BossChallengeExEntryInfo _0024gkD(int _1);
+	BossChallengeExEntryInfo _0024ilD(int p1);
 
-	BossChallengeExResultScoreInfo _0024fkD(int _1, bool _1);
+	BossChallengeExResultScoreInfo _0024hlD(int p1, bool p2);
 
-	bool _0024GkD(int _1, bool _1, bool _1, List<int> _1, out int _1);
+	bool _0024IlD(int p1, bool p2, bool p3, List<int> p4, out int p5);
 
-	IEnumerable<int> _0024hkD(int _1);
+	IEnumerable<int> _0024jlD(int p1);
 }

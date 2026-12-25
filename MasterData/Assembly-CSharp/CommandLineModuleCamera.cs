@@ -16,12 +16,12 @@ public class CommandLineModuleCamera : CommandLineModule
 		CommandLineCore.Print(new StringBuilder().ToString());
 	}
 
-	private void SceneCamera(string[] _1)
+	private void SceneCamera(string[] p1)
 	{
-		if (_1.Length >= 3)
+		if (p1.Length >= 3)
 		{
-			string text = _1[2];
-			float num = float.Parse(_1[3]);
+			string text = p1[2];
+			float num = float.Parse(p1[3]);
 			switch (text)
 			{
 			case "automovespeed":
@@ -42,12 +42,12 @@ public class CommandLineModuleCamera : CommandLineModule
 		}
 	}
 
-	private void WorldCamera(string[] _1)
+	private void WorldCamera(string[] p1)
 	{
-		if (_1.Length >= 3)
+		if (p1.Length >= 3)
 		{
-			string text = _1[2];
-			float num = float.Parse(_1[3]);
+			string text = p1[2];
+			float num = float.Parse(p1[3]);
 			switch (text)
 			{
 			case "automovespeed":

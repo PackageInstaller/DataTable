@@ -97,15 +97,15 @@ public sealed class ProFaBaoInstanceInfo : IMessage<ProFaBaoInstanceInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProFaBaoInstanceInfo(ProFaBaoInstanceInfo _1)
+	public ProFaBaoInstanceInfo(ProFaBaoInstanceInfo p1)
 		: this()
 	{
-		FaBaoId_ = _1.FaBaoId_;
-		CurLevel_ = ((_1.CurLevel_ != null) ? _1.CurLevel_.Clone() : null);
-		SoulSlotInfos_ = _1.SoulSlotInfos_.Clone();
-		Points_ = _1.Points_;
-		EnchantSlotInfos_ = _1.EnchantSlotInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		FaBaoId_ = p1.FaBaoId_;
+		CurLevel_ = ((p1.CurLevel_ != null) ? p1.CurLevel_.Clone() : null);
+		SoulSlotInfos_ = p1.SoulSlotInfos_.Clone();
+		Points_ = p1.Points_;
+		EnchantSlotInfos_ = p1.EnchantSlotInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class ProFaBaoInstanceInfo : IMessage<ProFaBaoInstanceInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProFaBaoInstanceInfo);
+		return Equals(p1 as ProFaBaoInstanceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProFaBaoInstanceInfo _1)
+	public bool Equals(ProFaBaoInstanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (FaBaoId != _1.FaBaoId)
+		if (FaBaoId != p1.FaBaoId)
 		{
 			return false;
 		}
-		if (!object.Equals(CurLevel, _1.CurLevel))
+		if (!object.Equals(CurLevel, p1.CurLevel))
 		{
 			return false;
 		}
-		if (!SoulSlotInfos_.Equals(_1.SoulSlotInfos_))
+		if (!SoulSlotInfos_.Equals(p1.SoulSlotInfos_))
 		{
 			return false;
 		}
-		if (Points != _1.Points)
+		if (Points != p1.Points)
 		{
 			return false;
 		}
-		if (!EnchantSlotInfos_.Equals(_1.EnchantSlotInfos_))
+		if (!EnchantSlotInfos_.Equals(p1.EnchantSlotInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class ProFaBaoInstanceInfo : IMessage<ProFaBaoInstanceInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (FaBaoId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(FaBaoId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(FaBaoId);
 		}
 		if (CurLevel_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(CurLevel);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(CurLevel);
 		}
-		SoulSlotInfos_.WriteTo(_1, _repeated_SoulSlotInfos_codec);
+		SoulSlotInfos_.WriteTo(p1, _repeated_SoulSlotInfos_codec);
 		if (Points != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Points);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Points);
 		}
-		EnchantSlotInfos_.WriteTo(_1, _repeated_EnchantSlotInfos_codec);
+		EnchantSlotInfos_.WriteTo(p1, _repeated_EnchantSlotInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,62 +237,62 @@ public sealed class ProFaBaoInstanceInfo : IMessage<ProFaBaoInstanceInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProFaBaoInstanceInfo _1)
+	public void MergeFrom(ProFaBaoInstanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.FaBaoId != 0)
+		if (p1.FaBaoId != 0)
 		{
-			FaBaoId = _1.FaBaoId;
+			FaBaoId = p1.FaBaoId;
 		}
-		if (_1.CurLevel_ != null)
+		if (p1.CurLevel_ != null)
 		{
 			if (CurLevel_ == null)
 			{
 				CurLevel_ = new ProFaBaoLevelInfo();
 			}
-			CurLevel.MergeFrom(_1.CurLevel);
+			CurLevel.MergeFrom(p1.CurLevel);
 		}
-		SoulSlotInfos_.Add(_1.SoulSlotInfos_);
-		if (_1.Points != 0)
+		SoulSlotInfos_.Add(p1.SoulSlotInfos_);
+		if (p1.Points != 0)
 		{
-			Points = _1.Points;
+			Points = p1.Points;
 		}
-		EnchantSlotInfos_.Add(_1.EnchantSlotInfos_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		EnchantSlotInfos_.Add(p1.EnchantSlotInfos_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				FaBaoId = _1.ReadInt32();
+				FaBaoId = p1.ReadInt32();
 				break;
 			case 18u:
 				if (CurLevel_ == null)
 				{
 					CurLevel_ = new ProFaBaoLevelInfo();
 				}
-				_1.ReadMessage(CurLevel_);
+				p1.ReadMessage(CurLevel_);
 				break;
 			case 26u:
-				SoulSlotInfos_.AddEntriesFrom(_1, _repeated_SoulSlotInfos_codec);
+				SoulSlotInfos_.AddEntriesFrom(p1, _repeated_SoulSlotInfos_codec);
 				break;
 			case 32u:
-				Points = _1.ReadInt32();
+				Points = p1.ReadInt32();
 				break;
 			case 42u:
-				EnchantSlotInfos_.AddEntriesFrom(_1, _repeated_EnchantSlotInfos_codec);
+				EnchantSlotInfos_.AddEntriesFrom(p1, _repeated_EnchantSlotInfos_codec);
 				break;
 			}
 		}

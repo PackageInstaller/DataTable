@@ -112,15 +112,15 @@ public sealed class ProHotSpringRoleInteractInfo : IMessage<ProHotSpringRoleInte
 	}
 
 	[DebuggerNonUserCode]
-	public ProHotSpringRoleInteractInfo(ProHotSpringRoleInteractInfo _1)
+	public ProHotSpringRoleInteractInfo(ProHotSpringRoleInteractInfo p1)
 		: this()
 	{
-		RoleId_ = _1.RoleId_;
-		HeartCount_ = _1.HeartCount_;
-		FinishWishCount_ = _1.FinishWishCount_;
-		FinishTimeLimitWishCount_ = _1.FinishTimeLimitWishCount_;
-		Feeling_ = _1.Feeling_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		RoleId_ = p1.RoleId_;
+		HeartCount_ = p1.HeartCount_;
+		FinishWishCount_ = p1.FinishWishCount_;
+		FinishTimeLimitWishCount_ = p1.FinishTimeLimitWishCount_;
+		Feeling_ = p1.Feeling_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProHotSpringRoleInteractInfo : IMessage<ProHotSpringRoleInte
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProHotSpringRoleInteractInfo);
+		return Equals(p1 as ProHotSpringRoleInteractInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProHotSpringRoleInteractInfo _1)
+	public bool Equals(ProHotSpringRoleInteractInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (RoleId != _1.RoleId)
+		if (RoleId != p1.RoleId)
 		{
 			return false;
 		}
-		if (HeartCount != _1.HeartCount)
+		if (HeartCount != p1.HeartCount)
 		{
 			return false;
 		}
-		if (FinishWishCount != _1.FinishWishCount)
+		if (FinishWishCount != p1.FinishWishCount)
 		{
 			return false;
 		}
-		if (FinishTimeLimitWishCount != _1.FinishTimeLimitWishCount)
+		if (FinishTimeLimitWishCount != p1.FinishTimeLimitWishCount)
 		{
 			return false;
 		}
-		if (Feeling != _1.Feeling)
+		if (Feeling != p1.Feeling)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProHotSpringRoleInteractInfo : IMessage<ProHotSpringRoleInte
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (RoleId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(RoleId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(RoleId);
 		}
 		if (HeartCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(HeartCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(HeartCount);
 		}
 		if (FinishWishCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FinishWishCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FinishWishCount);
 		}
 		if (FinishTimeLimitWishCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(FinishTimeLimitWishCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(FinishTimeLimitWishCount);
 		}
 		if (Feeling != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Feeling);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Feeling);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ProHotSpringRoleInteractInfo : IMessage<ProHotSpringRoleInte
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProHotSpringRoleInteractInfo _1)
+	public void MergeFrom(ProHotSpringRoleInteractInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.RoleId != 0)
+			if (p1.RoleId != 0)
 			{
-				RoleId = _1.RoleId;
+				RoleId = p1.RoleId;
 			}
-			if (_1.HeartCount != 0)
+			if (p1.HeartCount != 0)
 			{
-				HeartCount = _1.HeartCount;
+				HeartCount = p1.HeartCount;
 			}
-			if (_1.FinishWishCount != 0)
+			if (p1.FinishWishCount != 0)
 			{
-				FinishWishCount = _1.FinishWishCount;
+				FinishWishCount = p1.FinishWishCount;
 			}
-			if (_1.FinishTimeLimitWishCount != 0)
+			if (p1.FinishTimeLimitWishCount != 0)
 			{
-				FinishTimeLimitWishCount = _1.FinishTimeLimitWishCount;
+				FinishTimeLimitWishCount = p1.FinishTimeLimitWishCount;
 			}
-			if (_1.Feeling != 0)
+			if (p1.Feeling != 0)
 			{
-				Feeling = _1.Feeling;
+				Feeling = p1.Feeling;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				RoleId = _1.ReadInt32();
+				RoleId = p1.ReadInt32();
 				break;
 			case 16u:
-				HeartCount = _1.ReadInt32();
+				HeartCount = p1.ReadInt32();
 				break;
 			case 24u:
-				FinishWishCount = _1.ReadInt32();
+				FinishWishCount = p1.ReadInt32();
 				break;
 			case 32u:
-				FinishTimeLimitWishCount = _1.ReadInt32();
+				FinishTimeLimitWishCount = p1.ReadInt32();
 				break;
 			case 40u:
-				Feeling = _1.ReadInt32();
+				Feeling = p1.ReadInt32();
 				break;
 			}
 		}

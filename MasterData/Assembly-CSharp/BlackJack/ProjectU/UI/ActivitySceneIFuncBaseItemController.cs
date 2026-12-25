@@ -20,14 +20,14 @@ public abstract class ActivitySceneIFuncBaseItemController : ActivityEntrySceneI
 
 	public RedPointComponent m_redCmp;
 
-	public void ShowItem(int _1)
+	public void ShowItem(int p1)
 	{
-		ShowItem((GameFunctionType)_1);
+		ShowItem((GameFunctionType)p1);
 	}
 
-	public void ShowItem(GameFunctionType _1)
+	public void ShowItem(GameFunctionType p1)
 	{
-		m_funType = _1;
+		m_funType = p1;
 		ShowInternal();
 	}
 
@@ -53,7 +53,7 @@ public abstract class ActivitySceneIFuncBaseItemController : ActivityEntrySceneI
 	{
 		if (m_redCmp != null)
 		{
-			m_redCmp._0024Fpb();
+			m_redCmp._0024nPb();
 		}
 	}
 

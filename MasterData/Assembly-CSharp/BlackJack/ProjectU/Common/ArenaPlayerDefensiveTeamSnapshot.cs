@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class ArenaPlayerDefensiveTeamSnapshot
 {
 	[CompilerGenerated]
-	private int _0024GY;
+	private int _0024xY;
 
 	[CompilerGenerated]
-	private int _0024hY;
+	private int _0024XY;
 
 	public ArenaPlayerSimpleInfo PlayerInfo = new ArenaPlayerSimpleInfo();
 
@@ -20,12 +20,12 @@ public class ArenaPlayerDefensiveTeamSnapshot
 		[CompilerGenerated]
 		get
 		{
-			return _0024GY;
+			return _0024xY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GY = value;
+			_0024xY = value;
 		}
 	}
 
@@ -34,12 +34,12 @@ public class ArenaPlayerDefensiveTeamSnapshot
 		[CompilerGenerated]
 		get
 		{
-			return _0024hY;
+			return _0024XY;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hY = value;
+			_0024XY = value;
 		}
 	}
 }

@@ -11,10 +11,10 @@ public class GuildGetGuildSimpleInfoNetWork : NetWorkTaskBase
 
 	public List<GuildSimpleInfo> m_guildInfos { get; private set; }
 
-	public GuildGetGuildSimpleInfoNetWork(IEnumerable<ulong> _1)
-		: base(10f, true, false)
+	public GuildGetGuildSimpleInfoNetWork(IEnumerable<ulong> p1)
+		: base(10f, p2: true, p3: false)
 	{
-		m_guildIds = _1;
+		m_guildIds = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -45,10 +45,10 @@ public class GuildGetGuildSimpleInfoNetWork : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGetGuildSimpleInfoAck(int _1, List<GuildSimpleInfo> _1)
+	private void OnGetGuildSimpleInfoAck(int p1, List<GuildSimpleInfo> p2)
 	{
-		Result = _1;
-		m_guildInfos = _1;
+		Result = p1;
+		m_guildInfos = p2;
 		OnTransactionComplete();
 	}
 }

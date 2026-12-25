@@ -29,9 +29,9 @@ public class NewBossChallengeSceneController : PrefabControllerBase
 
 	private NewCharacterManager m_newCharacterManager;
 
-	public void Init(UnitySceneLayer _1)
+	public void Init(UnitySceneLayer p1)
 	{
-		m_sceneLayer = _1;
+		m_sceneLayer = p1;
 		m_environment.Clear();
 		m_camera = gameObject.GetComponentInChildren<Camera>();
 		if (m_camera != null)
@@ -63,7 +63,7 @@ public class NewBossChallengeSceneController : PrefabControllerBase
 		}
 	}
 
-	public void UpdateInfo(ConfigDataBossChallengeExLevelInfo _1)
+	public void UpdateInfo(ConfigDataBossChallengeExLevelInfo p1)
 	{
 		if (m_sceneOverlay != null)
 		{
@@ -72,7 +72,7 @@ public class NewBossChallengeSceneController : PrefabControllerBase
 		ClearSceneActor();
 		if (m_charParent == null)
 		{
-			ConfigDataBossChallengeExEntryInfo configDataBossChallengeExEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(_1.EntryId);
+			ConfigDataBossChallengeExEntryInfo configDataBossChallengeExEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(p1.EntryId);
 			m_charParent = UIUtility.FindChildGameObject(m_charGroup, configDataBossChallengeExEntryInfo.BgSignImageStr);
 		}
 		if (m_charParent == null)
@@ -80,35 +80,35 @@ public class NewBossChallengeSceneController : PrefabControllerBase
 			Debug.LogError("in NewBossChallengeSceneController, get charParent error !!!");
 			return;
 		}
-		if (_1.ShowMonsterId > 0)
+		if (p1.ShowMonsterId > 0)
 		{
-			NormalSceneActor item = AddActor(_1.ShowMonsterId, 0, 0, m_charParent.transform);
+			NormalSceneActor item = AddActor(p1.ShowMonsterId, 0, 0, m_charParent.transform);
 			m_sceneObjList.Add(item);
 		}
-		UpdateEnvironment(_1);
+		UpdateEnvironment(p1);
 	}
 
-	private void UpdateEnvironment(ConfigDataBossChallengeExLevelInfo _1)
+	private void UpdateEnvironment(ConfigDataBossChallengeExLevelInfo p1)
 	{
-		if (string.IsNullOrEmpty(_1.Environment))
+		if (string.IsNullOrEmpty(p1.Environment))
 		{
 			m_environment.ForEach((GameObject gameObject) =>
 			{
-				bool flag = gameObject.name.ToLower().Equals(_1.Environment);
-				gameObject.SetActiveSafely(flag);
+				bool p2 = gameObject.name.ToLower().Equals(p1.Environment);
+				gameObject.SetActiveSafely(p2);
 			});
 		}
 	}
 
-	private NormalSceneActor AddActor(int _1, int _1, int _1, Transform _1)
+	private NormalSceneActor AddActor(int p1, int p2, int p3, Transform p4)
 	{
-		NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(_1, _1, _1, _1);
+		NormalSceneActor normalSceneActor = SceneActorUtility.CreateNormalSceneActor(p1, p3, p2, p4);
 		normalSceneActor.transform.localPosition = Vector3.zero;
 		normalSceneActor.transform.localRotation = Quaternion.Euler(Vector3.zero);
 		normalSceneActor.transform.localScale = Vector3.one;
 		if (m_newCharacterManager != null)
 		{
-			m_newCharacterManager.AddActor(_1, normalSceneActor);
+			m_newCharacterManager.AddActor(p1, normalSceneActor);
 		}
 		return normalSceneActor;
 	}

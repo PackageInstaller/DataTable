@@ -34,22 +34,22 @@ public class JianghuPracticeEventCondPanelUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_additionalBuff = GameObjectUtility.AddControllerToGameObject<JianghuPracticeEventAdditionalBuffUICtrl>(m_additionalBuffItem);
 		m_condPool.Setup(m_condItem.gameObject, m_condRoot);
-		m_condItem.SetActiveSafely(_1: false);
+		m_condItem.SetActiveSafely(p2: false);
 	}
 
-	public void RefreshState(string _1)
+	public void RefreshState(string p1)
 	{
 		m_state = gameObject.GetComponent<CommonUIStateController>();
-		m_state.SetToUIStateExtra(_1);
+		m_state.SetToUIStateExtra(p1);
 	}
 
-	public void UpdateView(ConfigDataCliqueChallengeEventInfo _1, JianghuPracticeDataModel _1, List<CliqueChallengeEventInfo> _1)
+	public void UpdateView(ConfigDataCliqueChallengeEventInfo p1, JianghuPracticeDataModel p2, List<CliqueChallengeEventInfo> p3)
 	{
-		m_eventCfg = _1;
+		m_eventCfg = p1;
 		CliqueChallengeEventInfo cliqueChallengeEventInfo = null;
-		foreach (CliqueChallengeEventInfo item in _1)
+		foreach (CliqueChallengeEventInfo item in p3)
 		{
-			if (item.LevelId == _1.ID)
+			if (item.LevelId == p1.ID)
 			{
 				cliqueChallengeEventInfo = item;
 			}
@@ -59,21 +59,21 @@ public class JianghuPracticeEventCondPanelUICtrl : UIControllerBase
 			return;
 		}
 		m_condPool.Deactive();
-		foreach (int completeCond in _1.CompleteCondList)
+		foreach (int completeCond in p1.CompleteCondList)
 		{
 			JianghuPracticeEventCondItemUICtrl jianghuPracticeEventCondItemUICtrl = m_condPool.Allocate();
 			ConfigDataCliqueChallengeEventCompleteInfo configDataCliqueChallengeEventCompleteInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeEventCompleteInfo(completeCond);
 			jianghuPracticeEventCondItemUICtrl.UpdateView(configDataCliqueChallengeEventCompleteInfo, cliqueChallengeEventInfo.CharIds);
 		}
-		m_additionalBuff.UpdateView(_1, cliqueChallengeEventInfo.CharIds);
+		m_additionalBuff.UpdateView(p1, cliqueChallengeEventInfo.CharIds);
 	}
 
-	public void SwitchCondItemStatus(List<int> _1)
+	public void SwitchCondItemStatus(List<int> p1)
 	{
 		foreach (JianghuPracticeEventCondItemUICtrl item in m_condPool.GetList())
 		{
-			item.ChangeStatus(_1);
+			item.ChangeStatus(p1);
 		}
-		m_additionalBuff.UpdateView(m_eventCfg, _1);
+		m_additionalBuff.UpdateView(m_eventCfg, p1);
 	}
 }

@@ -80,14 +80,14 @@ public sealed class ReceiveHomeCharacterLevelRewardAck : IMessage<ReceiveHomeCha
 	}
 
 	[DebuggerNonUserCode]
-	public ReceiveHomeCharacterLevelRewardAck(ReceiveHomeCharacterLevelRewardAck _1)
+	public ReceiveHomeCharacterLevelRewardAck(ReceiveHomeCharacterLevelRewardAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		CharacterId_ = _1.CharacterId_;
-		Rewards_ = _1.Rewards_.Clone();
-		Levels_ = _1.Levels_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		CharacterId_ = p1.CharacterId_;
+		Rewards_ = p1.Rewards_.Clone();
+		Levels_ = p1.Levels_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class ReceiveHomeCharacterLevelRewardAck : IMessage<ReceiveHomeCha
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ReceiveHomeCharacterLevelRewardAck);
+		return Equals(p1 as ReceiveHomeCharacterLevelRewardAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ReceiveHomeCharacterLevelRewardAck _1)
+	public bool Equals(ReceiveHomeCharacterLevelRewardAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		if (!Levels_.Equals(_1.Levels_))
+		if (!Levels_.Equals(p1.Levels_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class ReceiveHomeCharacterLevelRewardAck : IMessage<ReceiveHomeCha
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CharacterId);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
-		Levels_.WriteTo(_1, _repeated_Levels_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
+		Levels_.WriteTo(p1, _repeated_Levels_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,47 +202,47 @@ public sealed class ReceiveHomeCharacterLevelRewardAck : IMessage<ReceiveHomeCha
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ReceiveHomeCharacterLevelRewardAck _1)
+	public void MergeFrom(ReceiveHomeCharacterLevelRewardAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.CharacterId != 0)
+			if (p1.CharacterId != 0)
 			{
-				CharacterId = _1.CharacterId;
+				CharacterId = p1.CharacterId;
 			}
-			Rewards_.Add(_1.Rewards_);
-			Levels_.Add(_1.Levels_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Rewards_.Add(p1.Rewards_);
+			Levels_.Add(p1.Levels_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 26u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			case 32u:
 			case 34u:
-				Levels_.AddEntriesFrom(_1, _repeated_Levels_codec);
+				Levels_.AddEntriesFrom(p1, _repeated_Levels_codec);
 				break;
 			}
 		}

@@ -79,14 +79,14 @@ public class MirrorCameraScript : MonoBehaviour
 		}
 	}
 
-	private void UpdateCameraProperties(Camera _1, Camera _1)
+	private void UpdateCameraProperties(Camera p1, Camera p2)
 	{
-		_1.clearFlags = _1.clearFlags;
-		_1.backgroundColor = _1.backgroundColor;
-		if (_1.clearFlags == CameraClearFlags.Skybox)
+		p2.clearFlags = p1.clearFlags;
+		p2.backgroundColor = p1.backgroundColor;
+		if (p1.clearFlags == CameraClearFlags.Skybox)
 		{
-			Skybox component = _1.GetComponent<Skybox>();
-			Skybox component2 = _1.GetComponent<Skybox>();
+			Skybox component = p1.GetComponent<Skybox>();
+			Skybox component2 = p2.GetComponent<Skybox>();
 			if (!component || !component.material)
 			{
 				if (component2 != null)
@@ -100,17 +100,17 @@ public class MirrorCameraScript : MonoBehaviour
 				component2.material = component.material;
 			}
 		}
-		_1.orthographic = _1.orthographic;
-		_1.orthographicSize = _1.orthographicSize;
+		p2.orthographic = p1.orthographic;
+		p2.orthographicSize = p1.orthographicSize;
 		if (m_mirrorScript.m_aspectRatio > 0f)
 		{
-			_1.aspect = m_mirrorScript.m_aspectRatio;
+			p2.aspect = m_mirrorScript.m_aspectRatio;
 		}
 		else
 		{
-			_1.aspect = _1.aspect;
+			p2.aspect = p1.aspect;
 		}
-		_1.renderingPath = _1.renderingPath;
+		p2.renderingPath = p1.renderingPath;
 	}
 
 	internal void RenderMirror()
@@ -142,18 +142,18 @@ public class MirrorCameraScript : MonoBehaviour
 				return;
 			}
 			m_mirrorMaterial.DisableKeyword("MIRROR_RECURSION");
-			Vector3  = transform.position;
-			Vector3 _2 = (m_mirrorScript.m_normalIsForward ? transform.forward : transform.up);
-			float w = 0f - Vector3.Dot(_2, ) - m_mirrorScript.m_clipPlaneOffset;
-			Vector4 _3 = new Vector4(_2.x, _2.y, _2.z, w);
-			CalculateReflectionMatrix(ref _3);
+			Vector3 p = transform.position;
+			Vector3 p2 = (m_mirrorScript.m_normalIsForward ? transform.forward : transform.up);
+			float w = 0f - Vector3.Dot(p2, p) - m_mirrorScript.m_clipPlaneOffset;
+			Vector4 p3 = new Vector4(p2.x, p2.y, p2.z, w);
+			CalculateReflectionMatrix(ref p3);
 			Vector3 position = m_cameraObject.transform.position;
 			float farClipPlane = m_cameraObject.farClipPlane;
 			Vector3 position2 = m_reflectionMatrix.MultiplyPoint(position);
-			Matrix4x4 _4 = current.worldToCameraMatrix;
-			_4 *= m_reflectionMatrix;
-			m_cameraObject.worldToCameraMatrix = _4;
-			Vector4 clipPlane = CameraSpacePlane(ref _4, ref , ref _2, 1f);
+			Matrix4x4 p4 = current.worldToCameraMatrix;
+			p4 *= m_reflectionMatrix;
+			m_cameraObject.worldToCameraMatrix = p4;
+			Vector4 clipPlane = CameraSpacePlane(ref p4, ref p, ref p2, 1f);
 			m_cameraObject.projectionMatrix = current.CalculateObliqueMatrix(clipPlane);
 			GL.invertCulling = true;
 			m_cameraObject.transform.position = position2;
@@ -183,51 +183,51 @@ public class MirrorCameraScript : MonoBehaviour
 		}
 	}
 
-	private Vector4 CameraSpacePlane(ref Matrix4x4 _1, ref Vector3 _1, ref Vector3 _1, float _1)
+	private Vector4 CameraSpacePlane(ref Matrix4x4 p1, ref Vector3 p2, ref Vector3 p3, float p4)
 	{
-		Vector3 point = _1 + _1 * m_mirrorScript.m_clipPlaneOffset;
-		Vector3 lhs = _1.MultiplyPoint(point);
-		Vector3 rhs = _1.MultiplyVector(_1).normalized * _1;
+		Vector3 point = p2 + p3 * m_mirrorScript.m_clipPlaneOffset;
+		Vector3 lhs = p1.MultiplyPoint(point);
+		Vector3 rhs = p1.MultiplyVector(p3).normalized * p4;
 		return new Vector4(rhs.x, rhs.y, rhs.z, 0f - Vector3.Dot(lhs, rhs));
 	}
 
-	private void CalculateReflectionMatrix(ref Vector4 _1)
+	private void CalculateReflectionMatrix(ref Vector4 p1)
 	{
-		m_reflectionMatrix.m00 = 1f - 2f * _1.get_Item(0) * _1.get_Item(0);
-		m_reflectionMatrix.m01 = -2f * _1.get_Item(0) * _1.get_Item(1);
-		m_reflectionMatrix.m02 = -2f * _1.get_Item(0) * _1.get_Item(2);
-		m_reflectionMatrix.m03 = -2f * _1.get_Item(3) * _1.get_Item(0);
-		m_reflectionMatrix.m10 = -2f * _1.get_Item(1) * _1.get_Item(0);
-		m_reflectionMatrix.m11 = 1f - 2f * _1.get_Item(1) * _1.get_Item(1);
-		m_reflectionMatrix.m12 = -2f * _1.get_Item(1) * _1.get_Item(2);
-		m_reflectionMatrix.m13 = -2f * _1.get_Item(3) * _1.get_Item(1);
-		m_reflectionMatrix.m20 = -2f * _1.get_Item(2) * _1.get_Item(0);
-		m_reflectionMatrix.m21 = -2f * _1.get_Item(2) * _1.get_Item(1);
-		m_reflectionMatrix.m22 = 1f - 2f * _1.get_Item(2) * _1.get_Item(2);
-		m_reflectionMatrix.m23 = -2f * _1.get_Item(3) * _1.get_Item(2);
+		m_reflectionMatrix.m00 = 1f - 2f * p1.get_Item(0) * p1.get_Item(0);
+		m_reflectionMatrix.m01 = -2f * p1.get_Item(0) * p1.get_Item(1);
+		m_reflectionMatrix.m02 = -2f * p1.get_Item(0) * p1.get_Item(2);
+		m_reflectionMatrix.m03 = -2f * p1.get_Item(3) * p1.get_Item(0);
+		m_reflectionMatrix.m10 = -2f * p1.get_Item(1) * p1.get_Item(0);
+		m_reflectionMatrix.m11 = 1f - 2f * p1.get_Item(1) * p1.get_Item(1);
+		m_reflectionMatrix.m12 = -2f * p1.get_Item(1) * p1.get_Item(2);
+		m_reflectionMatrix.m13 = -2f * p1.get_Item(3) * p1.get_Item(1);
+		m_reflectionMatrix.m20 = -2f * p1.get_Item(2) * p1.get_Item(0);
+		m_reflectionMatrix.m21 = -2f * p1.get_Item(2) * p1.get_Item(1);
+		m_reflectionMatrix.m22 = 1f - 2f * p1.get_Item(2) * p1.get_Item(2);
+		m_reflectionMatrix.m23 = -2f * p1.get_Item(3) * p1.get_Item(2);
 		m_reflectionMatrix.m30 = 0f;
 		m_reflectionMatrix.m31 = 0f;
 		m_reflectionMatrix.m32 = 0f;
 		m_reflectionMatrix.m33 = 1f;
 	}
 
-	private static void CalculateObliqueMatrix(ref Matrix4x4 _1, ref Vector4 _1)
+	private static void CalculateObliqueMatrix(ref Matrix4x4 p1, ref Vector4 p2)
 	{
-		Vector4 b = _1.inverse * new Vector4(Sign(_1.x), Sign(_1.y), 1f, 1f);
-		Vector4 vector = _1 * (2f / Vector4.Dot(_1, b));
-		_1.set_Item(2, vector.x - _1.get_Item(3));
-		_1.set_Item(6, vector.y - _1.get_Item(7));
-		_1.set_Item(10, vector.z - _1.get_Item(11));
-		_1.set_Item(14, vector.w - _1.get_Item(15));
+		Vector4 b = p1.inverse * new Vector4(Sign(p2.x), Sign(p2.y), 1f, 1f);
+		Vector4 vector = p2 * (2f / Vector4.Dot(p2, b));
+		p1.set_Item(2, vector.x - p1.get_Item(3));
+		p1.set_Item(6, vector.y - p1.get_Item(7));
+		p1.set_Item(10, vector.z - p1.get_Item(11));
+		p1.set_Item(14, vector.w - p1.get_Item(15));
 	}
 
-	private static float Sign(float _1)
+	private static float Sign(float p1)
 	{
-		if (_1 > 0f)
+		if (p1 > 0f)
 		{
 			return 1f;
 		}
-		if (_1 < 0f)
+		if (p1 < 0f)
 		{
 			return -1f;
 		}

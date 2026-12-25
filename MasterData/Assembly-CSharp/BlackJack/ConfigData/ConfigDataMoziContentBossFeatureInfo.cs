@@ -102,7 +102,7 @@ public sealed class ConfigDataMoziContentBossFeatureInfo : IMessage<ConfigDataMo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DamageTypeStrKey
@@ -117,7 +117,7 @@ public sealed class ConfigDataMoziContentBossFeatureInfo : IMessage<ConfigDataMo
 		}
 	}
 
-	public string DamageType => ConfigDataUtils._0024MGb(DamageTypeStrKey);
+	public string DamageType => ConfigDataUtils._0024Shb(DamageTypeStrKey);
 
 	[DebuggerNonUserCode]
 	public string FeatureNameStrKey
@@ -132,7 +132,7 @@ public sealed class ConfigDataMoziContentBossFeatureInfo : IMessage<ConfigDataMo
 		}
 	}
 
-	public string FeatureName => ConfigDataUtils._0024MGb(FeatureNameStrKey);
+	public string FeatureName => ConfigDataUtils._0024Shb(FeatureNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string FeatureDescStrKey
@@ -147,7 +147,7 @@ public sealed class ConfigDataMoziContentBossFeatureInfo : IMessage<ConfigDataMo
 		}
 	}
 
-	public string FeatureDesc => ConfigDataUtils._0024MGb(FeatureDescStrKey);
+	public string FeatureDesc => ConfigDataUtils._0024Shb(FeatureDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMoziContentBossFeatureInfo()
@@ -155,17 +155,17 @@ public sealed class ConfigDataMoziContentBossFeatureInfo : IMessage<ConfigDataMo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMoziContentBossFeatureInfo(ConfigDataMoziContentBossFeatureInfo _1)
+	public ConfigDataMoziContentBossFeatureInfo(ConfigDataMoziContentBossFeatureInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActorSign_ = _1.ActorSign_;
-		ContentId_ = _1.ContentId_;
-		NameStrKey_ = _1.NameStrKey_;
-		DamageTypeStrKey_ = _1.DamageTypeStrKey_;
-		FeatureNameStrKey_ = _1.FeatureNameStrKey_;
-		FeatureDescStrKey_ = _1.FeatureDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActorSign_ = p1.ActorSign_;
+		ContentId_ = p1.ContentId_;
+		NameStrKey_ = p1.NameStrKey_;
+		DamageTypeStrKey_ = p1.DamageTypeStrKey_;
+		FeatureNameStrKey_ = p1.FeatureNameStrKey_;
+		FeatureDescStrKey_ = p1.FeatureDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -175,51 +175,51 @@ public sealed class ConfigDataMoziContentBossFeatureInfo : IMessage<ConfigDataMo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMoziContentBossFeatureInfo);
+		return Equals(p1 as ConfigDataMoziContentBossFeatureInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMoziContentBossFeatureInfo _1)
+	public bool Equals(ConfigDataMoziContentBossFeatureInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActorSign != _1.ActorSign)
+		if (ActorSign != p1.ActorSign)
 		{
 			return false;
 		}
-		if (ContentId != _1.ContentId)
+		if (ContentId != p1.ContentId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DamageTypeStrKey != _1.DamageTypeStrKey)
+		if (DamageTypeStrKey != p1.DamageTypeStrKey)
 		{
 			return false;
 		}
-		if (FeatureNameStrKey != _1.FeatureNameStrKey)
+		if (FeatureNameStrKey != p1.FeatureNameStrKey)
 		{
 			return false;
 		}
-		if (FeatureDescStrKey != _1.FeatureDescStrKey)
+		if (FeatureDescStrKey != p1.FeatureDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -268,46 +268,46 @@ public sealed class ConfigDataMoziContentBossFeatureInfo : IMessage<ConfigDataMo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActorSign != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)ActorSign);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)ActorSign);
 		}
 		if (ContentId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ContentId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ContentId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(NameStrKey);
 		}
 		if (DamageTypeStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(DamageTypeStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(DamageTypeStrKey);
 		}
 		if (FeatureNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(FeatureNameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(FeatureNameStrKey);
 		}
 		if (FeatureDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(FeatureDescStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(FeatureDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -351,73 +351,73 @@ public sealed class ConfigDataMoziContentBossFeatureInfo : IMessage<ConfigDataMo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMoziContentBossFeatureInfo _1)
+	public void MergeFrom(ConfigDataMoziContentBossFeatureInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ActorSign != ActorSign.ActorSign_Unknow)
+			if (p1.ActorSign != ActorSign.ActorSign_Unknow)
 			{
-				ActorSign = _1.ActorSign;
+				ActorSign = p1.ActorSign;
 			}
-			if (_1.ContentId != 0)
+			if (p1.ContentId != 0)
 			{
-				ContentId = _1.ContentId;
+				ContentId = p1.ContentId;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.DamageTypeStrKey.Length != 0)
+			if (p1.DamageTypeStrKey.Length != 0)
 			{
-				DamageTypeStrKey = _1.DamageTypeStrKey;
+				DamageTypeStrKey = p1.DamageTypeStrKey;
 			}
-			if (_1.FeatureNameStrKey.Length != 0)
+			if (p1.FeatureNameStrKey.Length != 0)
 			{
-				FeatureNameStrKey = _1.FeatureNameStrKey;
+				FeatureNameStrKey = p1.FeatureNameStrKey;
 			}
-			if (_1.FeatureDescStrKey.Length != 0)
+			if (p1.FeatureDescStrKey.Length != 0)
 			{
-				FeatureDescStrKey = _1.FeatureDescStrKey;
+				FeatureDescStrKey = p1.FeatureDescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActorSign_ = (ActorSign)_1.ReadEnum();
+				ActorSign_ = (ActorSign)p1.ReadEnum();
 				break;
 			case 32u:
-				ContentId = _1.ReadInt32();
+				ContentId = p1.ReadInt32();
 				break;
 			case 42u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				DamageTypeStrKey = string.Intern(_1.ReadString());
+				DamageTypeStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				FeatureNameStrKey = string.Intern(_1.ReadString());
+				FeatureNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				FeatureDescStrKey = string.Intern(_1.ReadString());
+				FeatureDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

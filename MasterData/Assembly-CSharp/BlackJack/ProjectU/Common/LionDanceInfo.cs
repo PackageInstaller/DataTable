@@ -6,20 +6,20 @@ namespace BlackJack.ProjectU.Common;
 public sealed class LionDanceInfo : OperationalActivityInfoBase
 {
 	[CompilerGenerated]
-	private readonly List<LionDanceSongInfo> _0024glA;
+	private readonly List<LionDanceSongInfo> _0024zlA;
 
 	[CompilerGenerated]
-	private int _0024GlA;
+	private int _0024ZlA;
 
 	[CompilerGenerated]
-	private int _0024hlA;
+	private int _0024aLA;
 
 	public List<LionDanceSongInfo> LionDanceSongInfos
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024glA;
+			return _0024zlA;
 		}
 	}
 
@@ -28,12 +28,12 @@ public sealed class LionDanceInfo : OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024GlA;
+			return _0024ZlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GlA = value;
+			_0024ZlA = value;
 		}
 	}
 
@@ -42,17 +42,17 @@ public sealed class LionDanceInfo : OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024hlA;
+			return _0024aLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hlA = value;
+			_0024aLA = value;
 		}
 	}
 
 	public LionDanceInfo()
 	{
-		_0024glA = new List<LionDanceSongInfo>();
+		_0024zlA = new List<LionDanceSongInfo>();
 	}
 }

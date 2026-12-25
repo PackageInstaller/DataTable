@@ -10,9 +10,9 @@ public class BusinessCardGetNetTask : NetWorkTaskBase
 
 	public BusinessCard BusinessCard { get; set; }
 
-	public BusinessCardGetNetTask(string _1)
+	public BusinessCardGetNetTask(string p1)
 	{
-		m_userID = _1;
+		m_userID = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -30,10 +30,10 @@ public class BusinessCardGetNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnBusinessCardGetAck(int _1, BusinessCard _1)
+	protected void OnBusinessCardGetAck(int p1, BusinessCard p2)
 	{
-		Result = _1;
-		BusinessCard = _1;
+		Result = p1;
+		BusinessCard = p2;
 		OnTransactionComplete();
 	}
 

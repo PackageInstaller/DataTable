@@ -42,21 +42,21 @@ internal class GamePlotSubEntryShenMoItemUpUIController : GamePlotSubEntryShenMo
 		m_itemBtn.AddClickListener(OnItemClick);
 	}
 
-	public override void UpdateView(ConfigDataStorySumItemInfo _1, int _1, int _1)
+	public override void UpdateView(ConfigDataStorySumItemInfo p1, int p2, int p3)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_itemInfo = _1;
-			m_catalogId = _1;
-			m_titleText.SetTextSafely(_1.Title);
-			m_smallBg.SetSpriteSafely(AssetUtility.GetSprite(_1.SubSmallBGImage));
-			RefreshRedPoint(_1);
+			m_itemInfo = p1;
+			m_catalogId = p3;
+			m_titleText.SetTextSafely(p1.Title);
+			m_smallBg.SetSpriteSafely(AssetUtility.GetSprite(p1.SubSmallBGImage));
+			RefreshRedPoint(p2);
 		}
 	}
 
-	public override void UpdateProgress(float _1)
+	public override void UpdateProgress(float p1)
 	{
-		m_completionProgressText.SetTextSafely($"{_1 * 100f:0.#}%");
+		m_completionProgressText.SetTextSafely($"{p1 * 100f:0.#}%");
 	}
 
 	private void OnItemClick()
@@ -64,13 +64,13 @@ internal class GamePlotSubEntryShenMoItemUpUIController : GamePlotSubEntryShenMo
 		ActionOnItemClick?.Invoke(ItemInfoId, m_catalogId);
 	}
 
-	private void RefreshRedPoint(int _1)
+	private void RefreshRedPoint(int p1)
 	{
 		if (m_redPoint != null)
 		{
-			m_redPoint._0024hpb(0, _1, _1: false);
-			m_redPoint._0024hpb(1, ItemInfoId, _1: false);
-			m_redPoint._0024Fpb();
+			m_redPoint._0024OPb(0, p1, p3: false);
+			m_redPoint._0024OPb(1, ItemInfoId, p3: false);
+			m_redPoint._0024nPb();
 		}
 	}
 }

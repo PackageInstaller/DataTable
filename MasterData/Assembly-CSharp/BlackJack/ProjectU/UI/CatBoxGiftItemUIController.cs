@@ -36,22 +36,22 @@ public class CatBoxGiftItemUIController : UIControllerBase
 		m_itemBtn.AddClickListener(OnItemBtnClick);
 	}
 
-	public void FillRewardItemInfo(CatBoxRewardItem _1)
+	public void FillRewardItemInfo(CatBoxRewardItem p1)
 	{
-		m_bagItem = _1.RewardBagItem;
-		if (_1.RemainAmount <= 0)
+		m_bagItem = p1.RewardBagItem;
+		if (p1.RemainAmount <= 0)
 		{
 			m_remainState.SetToUIStateExtra("LeftOutText");
 		}
 		else
 		{
 			m_remainState.SetToUIStateExtra("BottomText");
-			string text = string.Format(StringTableId.StringTableId_CatBoxRemainAmount.GetString(), _1.RemainAmount);
-			m_RemainAmountText.SetTextSafely(text);
+			string p2 = string.Format(StringTableId.StringTableId_CatBoxRemainAmount.GetString(), p1.RemainAmount);
+			m_RemainAmountText.SetTextSafely(p2);
 		}
-		Sprite sprite = AssetUtility.GetSprite(_1.RewardBagItem.ItemConfig.ItemIcon);
+		Sprite sprite = AssetUtility.GetSprite(p1.RewardBagItem.ItemConfig.ItemIcon);
 		m_itemImg.SetSpriteSafely(sprite);
-		m_countText.SetTextSafely(_1.RewardBagItem.m_count);
+		m_countText.SetTextSafely(p1.RewardBagItem.m_count);
 	}
 
 	private void OnItemBtnClick()

@@ -163,18 +163,18 @@ public sealed class BattlePassDataSectionNtf : IMessage<BattlePassDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public BattlePassDataSectionNtf(BattlePassDataSectionNtf _1)
+	public BattlePassDataSectionNtf(BattlePassDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		CurrBattlePassId_ = _1.CurrBattlePassId_;
-		BattlePassLevel_ = _1.BattlePassLevel_;
-		BattlePassExp_ = _1.BattlePassExp_;
-		LevelOfNormalRewardInvalid_ = _1.LevelOfNormalRewardInvalid_;
-		LevelOfAdvanceRewardInvalid_ = _1.LevelOfAdvanceRewardInvalid_;
-		IsBattlePassActivated_ = _1.IsBattlePassActivated_;
-		BattlePassWeeklyExp_ = _1.BattlePassWeeklyExp_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		CurrBattlePassId_ = p1.CurrBattlePassId_;
+		BattlePassLevel_ = p1.BattlePassLevel_;
+		BattlePassExp_ = p1.BattlePassExp_;
+		LevelOfNormalRewardInvalid_ = p1.LevelOfNormalRewardInvalid_;
+		LevelOfAdvanceRewardInvalid_ = p1.LevelOfAdvanceRewardInvalid_;
+		IsBattlePassActivated_ = p1.IsBattlePassActivated_;
+		BattlePassWeeklyExp_ = p1.BattlePassWeeklyExp_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class BattlePassDataSectionNtf : IMessage<BattlePassDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BattlePassDataSectionNtf);
+		return Equals(p1 as BattlePassDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BattlePassDataSectionNtf _1)
+	public bool Equals(BattlePassDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (CurrBattlePassId != _1.CurrBattlePassId)
+		if (CurrBattlePassId != p1.CurrBattlePassId)
 		{
 			return false;
 		}
-		if (BattlePassLevel != _1.BattlePassLevel)
+		if (BattlePassLevel != p1.BattlePassLevel)
 		{
 			return false;
 		}
-		if (BattlePassExp != _1.BattlePassExp)
+		if (BattlePassExp != p1.BattlePassExp)
 		{
 			return false;
 		}
-		if (LevelOfNormalRewardInvalid != _1.LevelOfNormalRewardInvalid)
+		if (LevelOfNormalRewardInvalid != p1.LevelOfNormalRewardInvalid)
 		{
 			return false;
 		}
-		if (LevelOfAdvanceRewardInvalid != _1.LevelOfAdvanceRewardInvalid)
+		if (LevelOfAdvanceRewardInvalid != p1.LevelOfAdvanceRewardInvalid)
 		{
 			return false;
 		}
-		if (IsBattlePassActivated != _1.IsBattlePassActivated)
+		if (IsBattlePassActivated != p1.IsBattlePassActivated)
 		{
 			return false;
 		}
-		if (BattlePassWeeklyExp != _1.BattlePassWeeklyExp)
+		if (BattlePassWeeklyExp != p1.BattlePassWeeklyExp)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,51 +285,51 @@ public sealed class BattlePassDataSectionNtf : IMessage<BattlePassDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (CurrBattlePassId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CurrBattlePassId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CurrBattlePassId);
 		}
 		if (BattlePassLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattlePassLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattlePassLevel);
 		}
 		if (BattlePassExp != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BattlePassExp);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BattlePassExp);
 		}
 		if (LevelOfNormalRewardInvalid != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(LevelOfNormalRewardInvalid);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(LevelOfNormalRewardInvalid);
 		}
 		if (LevelOfAdvanceRewardInvalid != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(LevelOfAdvanceRewardInvalid);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(LevelOfAdvanceRewardInvalid);
 		}
 		if (IsBattlePassActivated)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsBattlePassActivated);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsBattlePassActivated);
 		}
 		if (BattlePassWeeklyExp != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BattlePassWeeklyExp);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BattlePassWeeklyExp);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,80 +377,80 @@ public sealed class BattlePassDataSectionNtf : IMessage<BattlePassDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BattlePassDataSectionNtf _1)
+	public void MergeFrom(BattlePassDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.CurrBattlePassId != 0)
+			if (p1.CurrBattlePassId != 0)
 			{
-				CurrBattlePassId = _1.CurrBattlePassId;
+				CurrBattlePassId = p1.CurrBattlePassId;
 			}
-			if (_1.BattlePassLevel != 0)
+			if (p1.BattlePassLevel != 0)
 			{
-				BattlePassLevel = _1.BattlePassLevel;
+				BattlePassLevel = p1.BattlePassLevel;
 			}
-			if (_1.BattlePassExp != 0)
+			if (p1.BattlePassExp != 0)
 			{
-				BattlePassExp = _1.BattlePassExp;
+				BattlePassExp = p1.BattlePassExp;
 			}
-			if (_1.LevelOfNormalRewardInvalid != 0)
+			if (p1.LevelOfNormalRewardInvalid != 0)
 			{
-				LevelOfNormalRewardInvalid = _1.LevelOfNormalRewardInvalid;
+				LevelOfNormalRewardInvalid = p1.LevelOfNormalRewardInvalid;
 			}
-			if (_1.LevelOfAdvanceRewardInvalid != 0)
+			if (p1.LevelOfAdvanceRewardInvalid != 0)
 			{
-				LevelOfAdvanceRewardInvalid = _1.LevelOfAdvanceRewardInvalid;
+				LevelOfAdvanceRewardInvalid = p1.LevelOfAdvanceRewardInvalid;
 			}
-			if (_1.IsBattlePassActivated)
+			if (p1.IsBattlePassActivated)
 			{
-				IsBattlePassActivated = _1.IsBattlePassActivated;
+				IsBattlePassActivated = p1.IsBattlePassActivated;
 			}
-			if (_1.BattlePassWeeklyExp != 0)
+			if (p1.BattlePassWeeklyExp != 0)
 			{
-				BattlePassWeeklyExp = _1.BattlePassWeeklyExp;
+				BattlePassWeeklyExp = p1.BattlePassWeeklyExp;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 16u:
-				CurrBattlePassId = _1.ReadInt32();
+				CurrBattlePassId = p1.ReadInt32();
 				break;
 			case 24u:
-				BattlePassLevel = _1.ReadInt32();
+				BattlePassLevel = p1.ReadInt32();
 				break;
 			case 32u:
-				BattlePassExp = _1.ReadInt32();
+				BattlePassExp = p1.ReadInt32();
 				break;
 			case 40u:
-				LevelOfNormalRewardInvalid = _1.ReadInt32();
+				LevelOfNormalRewardInvalid = p1.ReadInt32();
 				break;
 			case 48u:
-				LevelOfAdvanceRewardInvalid = _1.ReadInt32();
+				LevelOfAdvanceRewardInvalid = p1.ReadInt32();
 				break;
 			case 56u:
-				IsBattlePassActivated = _1.ReadBool();
+				IsBattlePassActivated = p1.ReadBool();
 				break;
 			case 64u:
-				BattlePassWeeklyExp = _1.ReadInt32();
+				BattlePassWeeklyExp = p1.ReadInt32();
 				break;
 			}
 		}

@@ -19,20 +19,20 @@ public sealed class SimulationGamePerformanceTuneConditionItemUIController : UIC
 
 	public SimulationGameTuneTitleInfo TuneInfo { get; private set; }
 
-	public void UpdateItem(SimulationGameTuneTitleInfo _1, SGShowCond _1)
+	public void UpdateItem(SimulationGameTuneTitleInfo p1, SGShowCond p2)
 	{
-		TuneInfo = _1;
-		if (_1 == null)
+		TuneInfo = p1;
+		if (p2 == null)
 		{
-			transform.SetActiveSafely(_1: false);
+			transform.SetActiveSafely(p2: false);
 			return;
 		}
 		SimulationGameUtility.GetSimulationGameInfo();
 		m_tempIds.Clear();
-		m_tempIds.AddRange(_1.JoinActorIds);
-		bool flag = GameStaticVar.gamePlayer._0024Iee(m_tempIds, _1);
+		m_tempIds.AddRange(p1.JoinActorIds);
+		bool flag = GameStaticVar.gamePlayer._0024rfe(m_tempIds, p2);
 		m_stateCtrl.SetToUIStateExtra(flag ? "Normal" : "Gray");
-		string text = ((_1.Conf.ShowConds.IndexOf(_1) == 0) ? _1.Conf.ShowCond1Msg : _1.Conf.ShowCond2Msg);
+		string text = ((p1.Conf.ShowConds.IndexOf(p2) == 0) ? p1.Conf.ShowCond1Msg : p1.Conf.ShowCond2Msg);
 		m_content.SetTextSafely(text);
 		transform.SetActiveSafely(!string.IsNullOrEmpty(text));
 	}

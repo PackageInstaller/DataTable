@@ -25,23 +25,23 @@ public class SBSectDefenseRedPointComponent : RedPointComponent
 		}
 	}
 
-	public void SetRewardItemInfo(BagItem _1)
+	public void SetRewardItemInfo(BagItem p1)
 	{
 		if (!(m_rewardItemDummy == null) && !(m_iconCtrl != null))
 		{
-			m_iconCtrl = CommonItemIconUIController.CreateItemIcon(m_rewardItemDummy.transform, _1);
+			m_iconCtrl = CommonItemIconUIController.CreateItemIcon(m_rewardItemDummy.transform, p1);
 			m_iconCtrl.Init();
 			m_iconCtrl.RegisterItemClickEvent(OnRewardItemClick);
 		}
 	}
 
-	private void OnRewardItemClick(UIControllerBase _1)
+	private void OnRewardItemClick(UIControllerBase p1)
 	{
 		if (m_iconCtrl == null)
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024yDe(out var _))
+		if (!GameStaticVar.gamePlayer._0024Gfe(out var _))
 		{
 			m_iconCtrl.OnDefaultItemIconClickEvent(m_iconCtrl);
 			return;
@@ -51,7 +51,7 @@ public class SBSectDefenseRedPointComponent : RedPointComponent
 		{
 			if (task is SBSectDefenseRewardNetTask { Result: 0 } sBSectDefenseRewardNetTask2)
 			{
-				ShowRewardUITask.StartUITask(sBSectDefenseRewardNetTask2.RewardBagItems, _1: false, () =>
+				ShowRewardUITask.StartUITask(sBSectDefenseRewardNetTask2.RewardBagItems, p2: false, () =>
 				{
 					SBSectAttackDefenseUtility.UpdateCityDefenseRedPoint();
 					RefreshUI();
@@ -63,7 +63,7 @@ public class SBSectDefenseRedPointComponent : RedPointComponent
 
 	private void OnExplainBtnClick()
 	{
-		if (!GameStaticVar.gamePlayer._0024SaD() && !GameStaticVar.gamePlayer._0024yDe(out var _))
+		if (!GameStaticVar.gamePlayer._0024UbD() && !GameStaticVar.gamePlayer._0024Gfe(out var _))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SBSectDeployReward);
 		}
@@ -71,35 +71,35 @@ public class SBSectDefenseRedPointComponent : RedPointComponent
 
 	protected override void RefreshUI()
 	{
-		int num = Singleton<RedPointSystem>.Instance._0024Ppb(msTreeNodeName);
-		UpdateRedPointState(num);
+		int p = Singleton<RedPointSystem>.Instance._0024xPb(msTreeNodeName);
+		UpdateRedPointState(p);
 	}
 
-	protected override void OnNotifyChangeNum(RedPointNode _1)
+	protected override void OnNotifyChangeNum(RedPointNode p1)
 	{
-		UpdateRedPointState(_1.PointNum);
+		UpdateRedPointState(p1.PointNum);
 	}
 
-	private void UpdateRedPointState(int _1)
+	private void UpdateRedPointState(int p1)
 	{
-		int _2;
+		int p2;
 		if (m_redPointState == null)
 		{
 			Debug.LogWarning("m_redPointState == nul");
 		}
-		else if (GameStaticVar.gamePlayer._0024yDe(out _2))
+		else if (GameStaticVar.gamePlayer._0024Gfe(out p2))
 		{
-			m_redPointState.SetActiveSafely(_1: true);
+			m_redPointState.SetActiveSafely(p2: true);
 			m_redPointState.SetToUIStateExtra("CanGet");
 		}
-		else if (_1 <= 0)
+		else if (p1 <= 0)
 		{
-			m_redPointState.SetActiveSafely(_1: false);
+			m_redPointState.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			bool flag = GameStaticVar.gamePlayer._0024SaD();
-			m_redPointState.SetActiveSafely(_1: true);
+			bool flag = GameStaticVar.gamePlayer._0024UbD();
+			m_redPointState.SetActiveSafely(p2: true);
 			m_redPointState.SetToUIStateExtra(flag ? "StillEmpty" : "Common");
 		}
 	}

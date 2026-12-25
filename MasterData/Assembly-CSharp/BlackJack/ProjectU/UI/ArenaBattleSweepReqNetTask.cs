@@ -13,9 +13,9 @@ public class ArenaBattleSweepReqNetTask : ArenaNetTask
 
 	public List<BagItem> rewards => m_rewards;
 
-	public ArenaBattleSweepReqNetTask(ulong _1)
+	public ArenaBattleSweepReqNetTask(ulong p1)
 	{
-		m_instanceId = _1;
+		m_instanceId = p1;
 		m_autoRetry = false;
 	}
 
@@ -47,11 +47,11 @@ public class ArenaBattleSweepReqNetTask : ArenaNetTask
 		return result;
 	}
 
-	private void OnArenaSweepAck(int _1, ulong _1, List<BagItem> _1)
+	private void OnArenaSweepAck(int p1, ulong p2, List<BagItem> p3)
 	{
-		m_result = _1;
-		m_instanceId = _1;
-		m_rewards = _1;
+		m_result = p1;
+		m_instanceId = p2;
+		m_rewards = p3;
 		OnTransactionComplete();
 	}
 }

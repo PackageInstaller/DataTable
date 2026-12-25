@@ -8,25 +8,25 @@ public static class ConfigDataOldRegionHelper
 
 	private static readonly List<int> m_teamLevelIds = new List<int>();
 
-	public static void AddLevelId2CopyId(int _1, int _1)
+	public static void AddLevelId2CopyId(int p1, int p2)
 	{
-		m_levelId2CopyId.set_Item(_1, _1);
+		m_levelId2CopyId.set_Item(p1, p2);
 	}
 
-	public static int? GetCopyId(int _1)
+	public static int? GetCopyId(int p1)
 	{
-		if (m_levelId2CopyId.TryGetValue(_1, out var value))
+		if (m_levelId2CopyId.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
 		return null;
 	}
 
-	public static void AddTeamLevelId(int _1)
+	public static void AddTeamLevelId(int p1)
 	{
-		if (!m_teamLevelIds.Contains(_1))
+		if (!m_teamLevelIds.Contains(p1))
 		{
-			m_teamLevelIds.Add(_1);
+			m_teamLevelIds.Add(p1);
 		}
 	}
 

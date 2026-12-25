@@ -6,8 +6,8 @@ public class ActionProcessShieldLifeTimeUpdate : ActionProcess
 {
 	public int m_curShieldHp;
 
-	public ActionProcessShieldLifeTimeUpdate(int _1)
-		: base(_1)
+	public ActionProcessShieldLifeTimeUpdate(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ShieldLifeTimeUpdate;
 	}

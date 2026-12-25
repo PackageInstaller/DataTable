@@ -92,9 +92,9 @@ public class CloudGalleryLevelListUIController : UIControllerBase
 		m_originalButtonGroupPos = m_buttonGroup.transform.position;
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Hide", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Hide", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -119,9 +119,9 @@ public class CloudGalleryLevelListUIController : UIControllerBase
 	{
 		m_sliderItemPool.Deactive();
 		int? num = CloudGalleryHelper.CurrentEntryId();
-		if (num.HasValue && GameStaticVar.gamePlayer._0024Evd(num.Value, out var ))
+		if (num.HasValue && GameStaticVar.gamePlayer._0024Gwd(num.Value, out var p))
 		{
-			ConfigDataCloudGalleryDifficultyInfo configDataCloudGalleryDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryDifficultyInfo();
+			ConfigDataCloudGalleryDifficultyInfo configDataCloudGalleryDifficultyInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryDifficultyInfo(p);
 			for (int i = 0; i < configDataCloudGalleryDifficultyInfo.RandomLevelNum; i++)
 			{
 				CloudGallerySliderItemUI cloudGallerySliderItemUI = m_sliderItemPool.Allocate();
@@ -134,22 +134,22 @@ public class CloudGalleryLevelListUIController : UIControllerBase
 		}
 	}
 
-	public void SetSliderItemState(int _1, CloudGallerySliderItemUI.EState _1)
+	public void SetSliderItemState(int p1, CloudGallerySliderItemUI.EState p2)
 	{
 		for (int i = 0; i < m_sliderItemPool.GetList().Count; i++)
 		{
 			CloudGallerySliderItemUI cloudGallerySliderItemUI = m_sliderItemPool.GetList().get_Item(i);
-			if (i < _1)
+			if (i < p1)
 			{
 				cloudGallerySliderItemUI.SetState(CloudGallerySliderItemUI.EState.Completed);
 			}
-			else if (i > _1)
+			else if (i > p1)
 			{
 				cloudGallerySliderItemUI.SetState(CloudGallerySliderItemUI.EState.NotArrived);
 			}
 			else
 			{
-				cloudGallerySliderItemUI.SetState(_1);
+				cloudGallerySliderItemUI.SetState(p2);
 			}
 		}
 	}
@@ -159,10 +159,10 @@ public class CloudGalleryLevelListUIController : UIControllerBase
 		m_limitActorPool.Deactive();
 		if (CloudGalleryHelper.CurrentCanStartLevelIndex() == 0)
 		{
-			m_bottomGroup.SetToUIStateExtra("Text", true);
+			m_bottomGroup.SetToUIStateExtra("Text", p2: true);
 			return;
 		}
-		m_bottomGroup.SetToUIStateExtra("Hero", true);
+		m_bottomGroup.SetToUIStateExtra("Hero", p2: true);
 		GetSortedFormationCharList(ref m_tempCharList);
 		foreach (int tempChar in m_tempCharList)
 		{
@@ -176,11 +176,11 @@ public class CloudGalleryLevelListUIController : UIControllerBase
 		m_rewardBtnRedPointImage.SetActiveSafely(CloudGalleryHelper.HasAnyRewardCanReceive());
 	}
 
-	private void GetSortedFormationCharList(ref List<int> _1)
+	private void GetSortedFormationCharList(ref List<int> p1)
 	{
-		_1.Clear();
+		p1.Clear();
 		int value = CloudGalleryHelper.CurrentEntryId().Value;
-		foreach (CloudGalleryLevelInfo item in GameStaticVar.gamePlayer._0024fvd(value))
+		foreach (CloudGalleryLevelInfo item in GameStaticVar.gamePlayer._0024hwd(value))
 		{
 			if (item.CompleteCharIdList == null || item.CompleteCharIdList.Count <= 0)
 			{
@@ -188,29 +188,29 @@ public class CloudGalleryLevelListUIController : UIControllerBase
 			}
 			foreach (int completeCharId in item.CompleteCharIdList)
 			{
-				if (!_1.Contains(completeCharId))
+				if (!p1.Contains(completeCharId))
 				{
-					_1.Add(completeCharId);
+					p1.Add(completeCharId);
 				}
 			}
 		}
-		_1.Sort((int num, int num2) =>
+		p1.Sort((int p2, int p3) =>
 		{
-			StaticActor staticActor = EquipSeparatorWrapper.GetStaticActor(num);
-			StaticActor staticActor2 = EquipSeparatorWrapper.GetStaticActor(num2);
-			int num3 = CloudGalleryHelper.ActorLeftUseCount(num);
-			int num4 = CloudGalleryHelper.ActorLeftUseCount(num2);
-			int num5 = Mathf.Clamp(staticActor2._0024dJC() - staticActor._0024dJC(), -1, 1);
-			int leftCountSortWeight = GetLeftCountSortWeight(num3);
-			int num6 = Mathf.Clamp(GetLeftCountSortWeight(num4) - leftCountSortWeight, -1, 1) << 2;
-			num5 <<= 1;
-			return Mathf.Clamp(num6 + num5, -1, 1);
+			StaticActor staticActor = EquipSeparatorWrapper.GetStaticActor(p2);
+			StaticActor staticActor2 = EquipSeparatorWrapper.GetStaticActor(p3);
+			int p4 = CloudGalleryHelper.ActorLeftUseCount(p2);
+			int p5 = CloudGalleryHelper.ActorLeftUseCount(p3);
+			int num = Mathf.Clamp(staticActor2._0024AKC() - staticActor._0024AKC(), -1, 1);
+			int leftCountSortWeight = GetLeftCountSortWeight(p4);
+			int num2 = Mathf.Clamp(GetLeftCountSortWeight(p5) - leftCountSortWeight, -1, 1) << 2;
+			num <<= 1;
+			return Mathf.Clamp(num2 + num, -1, 1);
 		});
 	}
 
-	private int GetLeftCountSortWeight(int _1)
+	private int GetLeftCountSortWeight(int p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			2 => 4, 
 			1 => 3, 

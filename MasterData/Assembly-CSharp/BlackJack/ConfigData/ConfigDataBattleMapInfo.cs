@@ -148,11 +148,11 @@ public sealed class ConfigDataBattleMapInfo : IMessage<ConfigDataBattleMapInfo>,
 	[DebuggerNonUserCode]
 	public RepeatedField<BattleGridInfo> Grids => Grids_;
 
-	public BattleGridInfo GetGridInfo(int _1, int _1)
+	public BattleGridInfo GetGridInfo(int p1, int p2)
 	{
-		if (_1 >= 0 && _1 < Width && _1 >= 0 && _1 < Height)
+		if (p1 >= 0 && p1 < Width && p2 >= 0 && p2 < Height)
 		{
-			return Grids.get_Item(_1 + _1 * Width);
+			return Grids.get_Item(p1 + p2 * Width);
 		}
 		return null;
 	}
@@ -163,17 +163,17 @@ public sealed class ConfigDataBattleMapInfo : IMessage<ConfigDataBattleMapInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleMapInfo(ConfigDataBattleMapInfo _1)
+	public ConfigDataBattleMapInfo(ConfigDataBattleMapInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Width_ = _1.Width_;
-		Height_ = _1.Height_;
-		AttackPosX_ = _1.AttackPosX_;
-		AttackPosY_ = _1.AttackPosY_;
-		LockBattleAngels_ = _1.LockBattleAngels_.Clone();
-		Grids_ = _1.Grids_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Width_ = p1.Width_;
+		Height_ = p1.Height_;
+		AttackPosX_ = p1.AttackPosX_;
+		AttackPosY_ = p1.AttackPosY_;
+		LockBattleAngels_ = p1.LockBattleAngels_.Clone();
+		Grids_ = p1.Grids_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -183,51 +183,51 @@ public sealed class ConfigDataBattleMapInfo : IMessage<ConfigDataBattleMapInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleMapInfo);
+		return Equals(p1 as ConfigDataBattleMapInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleMapInfo _1)
+	public bool Equals(ConfigDataBattleMapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Width != _1.Width)
+		if (Width != p1.Width)
 		{
 			return false;
 		}
-		if (Height != _1.Height)
+		if (Height != p1.Height)
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(AttackPosX, _1.AttackPosX))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(AttackPosX, p1.AttackPosX))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(AttackPosY, _1.AttackPosY))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(AttackPosY, p1.AttackPosY))
 		{
 			return false;
 		}
-		if (!LockBattleAngels_.Equals(_1.LockBattleAngels_))
+		if (!LockBattleAngels_.Equals(p1.LockBattleAngels_))
 		{
 			return false;
 		}
-		if (!Grids_.Equals(_1.Grids_))
+		if (!Grids_.Equals(p1.Grids_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -270,38 +270,38 @@ public sealed class ConfigDataBattleMapInfo : IMessage<ConfigDataBattleMapInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Width != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Width);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Width);
 		}
 		if (Height != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Height);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Height);
 		}
 		if (AttackPosX != 0f)
 		{
-			_1.WriteRawTag(45);
-			_1.WriteFloat(AttackPosX);
+			p1.WriteRawTag(45);
+			p1.WriteFloat(AttackPosX);
 		}
 		if (AttackPosY != 0f)
 		{
-			_1.WriteRawTag(53);
-			_1.WriteFloat(AttackPosY);
+			p1.WriteRawTag(53);
+			p1.WriteFloat(AttackPosY);
 		}
-		LockBattleAngels_.WriteTo(_1, _repeated_LockBattleAngels_codec);
-		Grids_.WriteTo(_1, _repeated_Grids_codec);
+		LockBattleAngels_.WriteTo(p1, _repeated_LockBattleAngels_codec);
+		Grids_.WriteTo(p1, _repeated_Grids_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -339,36 +339,36 @@ public sealed class ConfigDataBattleMapInfo : IMessage<ConfigDataBattleMapInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleMapInfo _1)
+	public void MergeFrom(ConfigDataBattleMapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Width != 0)
+		if (p1.Width != 0)
 		{
-			Width = _1.Width;
+			Width = p1.Width;
 		}
-		if (_1.Height != 0)
+		if (p1.Height != 0)
 		{
-			Height = _1.Height;
+			Height = p1.Height;
 		}
-		if (_1.AttackPosX != 0f)
+		if (p1.AttackPosX != 0f)
 		{
-			AttackPosX = _1.AttackPosX;
+			AttackPosX = p1.AttackPosX;
 		}
-		if (_1.AttackPosY != 0f)
+		if (p1.AttackPosY != 0f)
 		{
-			AttackPosY = _1.AttackPosY;
+			AttackPosY = p1.AttackPosY;
 		}
 		if (LockBattleAngels_ == CommonFields.DefaultInts)
 		{
 			LockBattleAngels_ = CommonFields.TempInts;
-			LockBattleAngels_.Add(_1.LockBattleAngels_);
+			LockBattleAngels_.Add(p1.LockBattleAngels_);
 			if (LockBattleAngels_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -380,12 +380,12 @@ public sealed class ConfigDataBattleMapInfo : IMessage<ConfigDataBattleMapInfo>,
 		}
 		else
 		{
-			LockBattleAngels_.Add(_1.LockBattleAngels_);
+			LockBattleAngels_.Add(p1.LockBattleAngels_);
 		}
 		if (Grids_ == CommonFields.DefaultBattleGridInfos)
 		{
 			Grids_ = CommonFields.TempBattleGridInfos;
-			Grids_.Add(_1.Grids_);
+			Grids_.Add(p1.Grids_);
 			if (Grids_.Count != 0)
 			{
 				CommonFields.TempBattleGridInfos = new RepeatedField<BattleGridInfo>();
@@ -397,43 +397,43 @@ public sealed class ConfigDataBattleMapInfo : IMessage<ConfigDataBattleMapInfo>,
 		}
 		else
 		{
-			Grids_.Add(_1.Grids_);
+			Grids_.Add(p1.Grids_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Width = _1.ReadInt32();
+				Width = p1.ReadInt32();
 				break;
 			case 32u:
-				Height = _1.ReadInt32();
+				Height = p1.ReadInt32();
 				break;
 			case 45u:
-				AttackPosX = _1.ReadFloat();
+				AttackPosX = p1.ReadFloat();
 				break;
 			case 53u:
-				AttackPosY = _1.ReadFloat();
+				AttackPosY = p1.ReadFloat();
 				break;
 			case 56u:
 			case 58u:
 				if (LockBattleAngels_ == CommonFields.DefaultInts)
 				{
 					LockBattleAngels_ = CommonFields.TempInts;
-					LockBattleAngels_.AddEntriesFrom(_1, _repeated_LockBattleAngels_codec);
+					LockBattleAngels_.AddEntriesFrom(p1, _repeated_LockBattleAngels_codec);
 					if (LockBattleAngels_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -445,14 +445,14 @@ public sealed class ConfigDataBattleMapInfo : IMessage<ConfigDataBattleMapInfo>,
 				}
 				else
 				{
-					LockBattleAngels_.AddEntriesFrom(_1, _repeated_LockBattleAngels_codec);
+					LockBattleAngels_.AddEntriesFrom(p1, _repeated_LockBattleAngels_codec);
 				}
 				break;
 			case 66u:
 				if (Grids_ == CommonFields.DefaultBattleGridInfos)
 				{
 					Grids_ = CommonFields.TempBattleGridInfos;
-					Grids_.AddEntriesFrom(_1, _repeated_Grids_codec);
+					Grids_.AddEntriesFrom(p1, _repeated_Grids_codec);
 					if (Grids_.Count != 0)
 					{
 						CommonFields.TempBattleGridInfos = new RepeatedField<BattleGridInfo>();
@@ -464,14 +464,14 @@ public sealed class ConfigDataBattleMapInfo : IMessage<ConfigDataBattleMapInfo>,
 				}
 				else
 				{
-					Grids_.AddEntriesFrom(_1, _repeated_Grids_codec);
+					Grids_.AddEntriesFrom(p1, _repeated_Grids_codec);
 				}
 				break;
 			}
 		}
 	}
 
-	public BattleGridInfo GetGridFollowPos(Vector3 _1)
+	public BattleGridInfo GetGridFollowPos(Vector3 p1)
 	{
 		if (Grids == null)
 		{
@@ -479,7 +479,7 @@ public sealed class ConfigDataBattleMapInfo : IMessage<ConfigDataBattleMapInfo>,
 		}
 		foreach (BattleGridInfo grid in Grids)
 		{
-			if (CheckPosInGrid(grid, _1))
+			if (CheckPosInGrid(grid, p1))
 			{
 				return grid;
 			}
@@ -487,26 +487,26 @@ public sealed class ConfigDataBattleMapInfo : IMessage<ConfigDataBattleMapInfo>,
 		return null;
 	}
 
-	public Vector3 GetPosFollowGrid(int _1, int _1)
+	public Vector3 GetPosFollowGrid(int p1, int p2)
 	{
-		return GetPosFollowGrid2D(new Grid2D(_1, _1));
+		return GetPosFollowGrid2D(new Grid2D(p1, p2));
 	}
 
-	public Grid2D GetPosFollowGrid(Grid2D _1, Vector3 _1, float _1)
+	public Grid2D GetPosFollowGrid(Grid2D p1, Vector3 p2, float p3)
 	{
-		float f = Mathf.Atan2(_1.z, _1.x);
-		Vector3 posFollowGrid2D = GetPosFollowGrid2D(_1);
-		float f2 = posFollowGrid2D.x + Mathf.Cos(f) * _1;
-		float f3 = posFollowGrid2D.z + Mathf.Sin(f) * _1;
+		float f = Mathf.Atan2(p2.z, p2.x);
+		Vector3 posFollowGrid2D = GetPosFollowGrid2D(p1);
+		float f2 = posFollowGrid2D.x + Mathf.Cos(f) * p3;
+		float f3 = posFollowGrid2D.z + Mathf.Sin(f) * p3;
 		return new Grid2D(Mathf.RoundToInt(f2), Mathf.RoundToInt(f3));
 	}
 
-	public Vector3 GetPosFollowGrid2D(Grid2D _1)
+	public Vector3 GetPosFollowGrid2D(Grid2D p1)
 	{
-		float x = _1.m_x;
-		float z = _1.m_y;
+		float x = p1.m_x;
+		float z = p1.m_y;
 		float y = 0f;
-		BattleGridInfo gridInfo = GetGridInfo(_1.m_x, _1.m_y);
+		BattleGridInfo gridInfo = GetGridInfo(p1.m_x, p1.m_y);
 		if (gridInfo != null)
 		{
 			y = GetGridRealHeight(gridInfo);
@@ -514,20 +514,20 @@ public sealed class ConfigDataBattleMapInfo : IMessage<ConfigDataBattleMapInfo>,
 		return new Vector3(x, y, z);
 	}
 
-	public Vector3 GetPosFollowGrid(BattleGridInfo _1)
+	public Vector3 GetPosFollowGrid(BattleGridInfo p1)
 	{
-		float x = _1.X;
-		float z = _1.Y;
-		float gridRealHeight = GetGridRealHeight(_1);
+		float x = p1.X;
+		float z = p1.Y;
+		float gridRealHeight = GetGridRealHeight(p1);
 		return new Vector3(x, gridRealHeight, z);
 	}
 
-	public float GetBestBattleDir(Vector3 _1)
+	public float GetBestBattleDir(Vector3 p1)
 	{
 		float result = 0f;
 		if (LockBattleAngels.Count > 0)
 		{
-			float num = Mathf.Atan2(_1.z, _1.x) * 57.29578f;
+			float num = Mathf.Atan2(p1.z, p1.x) * 57.29578f;
 			float num2 = (num + 360f) % 360f;
 			float num3 = float.MaxValue;
 			foreach (int lockBattleAngel in LockBattleAngels)
@@ -547,23 +547,23 @@ public sealed class ConfigDataBattleMapInfo : IMessage<ConfigDataBattleMapInfo>,
 		return result;
 	}
 
-	private bool CheckPosInGrid(BattleGridInfo _1, Vector3 _1)
+	private bool CheckPosInGrid(BattleGridInfo p1, Vector3 p2)
 	{
-		float num = _1.X;
-		float num2 = _1.Y;
-		if (_1.x > num - 0.5f && _1.x < num + 0.5f && _1.z > num2 - 0.5f && _1.z < num2 + 0.5f)
+		float num = p1.X;
+		float num2 = p1.Y;
+		if (p2.x > num - 0.5f && p2.x < num + 0.5f && p2.z > num2 - 0.5f && p2.z < num2 + 0.5f)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	private float GetGridRealHeight(BattleGridInfo _1)
+	private float GetGridRealHeight(BattleGridInfo p1)
 	{
 		return 0f;
 	}
 
-	public Vector3 GetBattleGridOffsetValue(Grid2D _1)
+	public Vector3 GetBattleGridOffsetValue(Grid2D p1)
 	{
 		return new Vector3(AttackPosX, 0f, AttackPosY);
 	}

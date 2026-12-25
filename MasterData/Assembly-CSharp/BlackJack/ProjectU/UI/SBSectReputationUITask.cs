@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SBSectReputationUITask(string _1) : UITask(typeof(SBSectReputationUITask).Name)
+public class SBSectReputationUITask(string p1) : UITask(typeof(SBSectReputationUITask).Name)
 {
 	private SBSectReputationUIController m_mainCtrl;
 
@@ -36,28 +36,28 @@ public class SBSectReputationUITask(string _1) : UITask(typeof(SBSectReputationU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SBSectReputationUITask StartUITask(UIIntent _1)
+	public static SBSectReputationUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectReputationUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as SBSectReputationUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(SBSectReputationUITask).Name);
+		return UIManager.Instance.StartUITask(p2, p2: true) as SBSectReputationUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -100,27 +100,27 @@ public class SBSectReputationUITask(string _1) : UITask(typeof(SBSectReputationU
 		m_mainCtrl.UpdatePanelInfo(flag);
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnHintButtonClick(UIControllerBase _1)
+	private void OnHintButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SelfBuildSectSeasonMission);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()
@@ -134,9 +134,9 @@ public class SBSectReputationUITask(string _1) : UITask(typeof(SBSectReputationU
 	private void GetReputationLevelReward()
 	{
 		SBSectClaimReputationRewardNetWork sBSectClaimReputationRewardNetWork = new SBSectClaimReputationRewardNetWork();
-		sBSectClaimReputationRewardNetWork.EventOnStop += (Task task) =>
+		sBSectClaimReputationRewardNetWork.EventOnStop += (Task p1) =>
 		{
-			SBSectClaimReputationRewardNetWork sBSectClaimReputationRewardNetWork2 = task as SBSectClaimReputationRewardNetWork;
+			SBSectClaimReputationRewardNetWork sBSectClaimReputationRewardNetWork2 = p1 as SBSectClaimReputationRewardNetWork;
 			if (sBSectClaimReputationRewardNetWork2.Result != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(sBSectClaimReputationRewardNetWork2.Result);
@@ -150,9 +150,9 @@ public class SBSectReputationUITask(string _1) : UITask(typeof(SBSectReputationU
 		sBSectClaimReputationRewardNetWork.Start();
 	}
 
-	private void GetMissonReward(int _1)
+	private void GetMissonReward(int p1)
 	{
-		CommonActivityAchievementUITask.GetMissionReward(_1, (bool flag) =>
+		CommonActivityAchievementUITask.GetMissionReward(p1, (bool flag) =>
 		{
 			if (flag)
 			{

@@ -73,38 +73,38 @@ public class DunHuangEventItemUIController : UIControllerBase
 
 	public event Action<GameObject, ConfigDataUnrealSeaLevelInfo> EventOnBless;
 
-	public void ShowItem(ConfigDataUnrealSeaLevelInfo _1)
+	public void ShowItem(ConfigDataUnrealSeaLevelInfo p1)
 	{
-		ConfUnrealSeaLevelInfo = _1;
-		IsComplete = GameStaticVar.gamePlayer._0024ozD(_1.ID);
-		m_titleText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.BattleSceneId);
+		ConfUnrealSeaLevelInfo = p1;
+		IsComplete = GameStaticVar.gamePlayer._0024qae(p1.ID);
+		m_titleText.text = ConfigDataUtils._0024Shb(p1.DescStrKey);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.BattleSceneId);
 		if (configDataBattleSceneInfo == null)
 		{
 			m_levelText.text = "??";
 		}
 		else
 		{
-			m_levelText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip1), configDataBattleSceneInfo.DefaultNpcLevel);
+			m_levelText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelTip1), configDataBattleSceneInfo.DefaultNpcLevel);
 		}
-		m_tipImage.SetActiveSafely(_1.ShowType != UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_UnKnown);
-		if (_1.ShowType != UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_UnKnown)
+		m_tipImage.SetActiveSafely(p1.ShowType != UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_UnKnown);
+		if (p1.ShowType != UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_UnKnown)
 		{
-			string text = ((_1.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario) ? "Green" : "Purple");
-			m_tipImage.SetToUIStateExtra(text);
-			m_textChallenge.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChallengeTip);
+			string p2 = ((p1.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario) ? "Green" : "Purple");
+			m_tipImage.SetToUIStateExtra(p2);
+			m_textChallenge.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ChallengeTip);
 		}
-		int num = (IsComplete ? _1.EnergySuccess : _1.FirstEnergySuccess);
+		int num = (IsComplete ? p1.EnergySuccess : p1.FirstEnergySuccess);
 		m_textNum.text = num.ToString();
-		bool flag = IsComplete && _1.Buff.Count != 0;
+		bool flag = IsComplete && p1.Buff.Count != 0;
 		m_blessingBtn.SetActiveSafely(flag);
 		if (flag && (bool)m_blessingBtn.GetComponent<Image>())
 		{
 			Image component = m_blessingBtn.GetComponent<Image>();
-			ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1.Buff.get_Item(0));
+			ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p1.Buff.get_Item(0));
 			component.sprite = AssetUtility.GetSprite(configDataActorBufInfo.Icon);
 		}
-		m_saoButtonButton.SetActiveSafely(IsComplete && _1.LoopStage);
+		m_saoButtonButton.SetActiveSafely(IsComplete && p1.LoopStage);
 		UpdateDropReward();
 	}
 
@@ -123,19 +123,19 @@ public class DunHuangEventItemUIController : UIControllerBase
 
 	private void UpdateDropReward()
 	{
-		CommonLogicUtil.ConvertDropIdToBagItemBase(IsComplete ? ConfUnrealSeaLevelInfo.DropId : ConfUnrealSeaLevelInfo.FirstRewardDropId, out var );
+		CommonLogicUtil.ConvertDropIdToBagItemBase(IsComplete ? ConfUnrealSeaLevelInfo.DropId : ConfUnrealSeaLevelInfo.FirstRewardDropId, out var p);
 		for (int i = 0; i < m_itemCtrls.Count; i++)
 		{
 			CommonItemIconUIController commonItemIconUIController = m_itemCtrls.get_Item(i);
-			if (i < .Count)
+			if (i < p.Count)
 			{
-				commonItemIconUIController.SetActiveSafely(_1: true);
-				commonItemIconUIController.SetItemInfo(.get_Item(i), .get_Item(i).m_count > 0);
+				commonItemIconUIController.SetActiveSafely(p2: true);
+				commonItemIconUIController.SetItemInfo(p.get_Item(i), p.get_Item(i).m_count > 0);
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}
 			else
 			{
-				commonItemIconUIController.SetActiveSafely(_1: false);
+				commonItemIconUIController.SetActiveSafely(p2: false);
 			}
 		}
 	}

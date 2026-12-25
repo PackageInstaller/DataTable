@@ -53,7 +53,7 @@ public class SoulFilterItemSimpleCtrl : UIControllerBase, IPointerClickHandler, 
 		}
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		if ((m_iCount != 0 || IsCount0Clickable) && onsel != null)
 		{
@@ -61,21 +61,21 @@ public class SoulFilterItemSimpleCtrl : UIControllerBase, IPointerClickHandler, 
 		}
 	}
 
-	private int GetItemCount(List<SoulItemInfo> _1)
+	private int GetItemCount(List<SoulItemInfo> p1)
 	{
-		return SoulItemListFilterController.GetSoulNameCount(_1, Cfg);
+		return SoulItemListFilterController.GetSoulNameCount(p1, Cfg);
 	}
 
-	public void Show(WeaponInfo _1, ConfigDataSoulSuitInfo _1, List<SoulItemInfo> _1)
+	public void Show(WeaponInfo p1, ConfigDataSoulSuitInfo p2, List<SoulItemInfo> p3)
 	{
-		Cfg = _1;
-		m_nameTxt.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		m_imgItem.sprite = AssetUtility.GetAsset<Sprite>(_1.Icon);
-		m_iCount = GetItemCount(_1);
+		Cfg = p2;
+		m_nameTxt.text = ConfigDataUtils._0024Shb(p2.NameStrKey);
+		m_imgItem.sprite = AssetUtility.GetAsset<Sprite>(p2.Icon);
+		m_iCount = GetItemCount(p3);
 		m_countTxt.text = m_iCount.ToString();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			switch (SoulUIUtil.GetSoulItemState(_1, _1))
+			switch (SoulUIUtil.GetSoulItemState(p1, p2))
 			{
 			case SoulUIUtil.SoulsItemState.Tong:
 				m_itemstate.SetToUIStateExtra("Tong");
@@ -90,9 +90,9 @@ public class SoulFilterItemSimpleCtrl : UIControllerBase, IPointerClickHandler, 
 		}
 	}
 
-	public void Select(bool _1, bool _1)
+	public void Select(bool p1, bool p2)
 	{
-		m_preChooseImg.SetActiveSafely(_1);
-		m_chooseImg.SetActiveSafely(_1);
+		m_preChooseImg.SetActiveSafely(p1);
+		m_chooseImg.SetActiveSafely(p2);
 	}
 }

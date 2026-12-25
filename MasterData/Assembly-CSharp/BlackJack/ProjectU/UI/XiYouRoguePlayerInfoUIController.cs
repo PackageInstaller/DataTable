@@ -67,9 +67,9 @@ public class XiYouRoguePlayerInfoUIController : UIControllerBase
 
 	public event Action<XiYouRogueRelicItemUIController> EventOnRelicItemClick;
 
-	public static XiYouRoguePlayerInfoUIController CreateUIController(Transform _1)
+	public static XiYouRoguePlayerInfoUIController CreateUIController(Transform p1)
 	{
-		return UIUtility.CreateUIController<XiYouRoguePlayerInfoUIController>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/XiYouJiUIPrefab_ABS/XiYouDownListUIPrefab.prefab", _1);
+		return UIUtility.CreateUIController<XiYouRoguePlayerInfoUIController>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/XiYouJiUIPrefab_ABS/XiYouDownListUIPrefab.prefab", p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -81,33 +81,33 @@ public class XiYouRoguePlayerInfoUIController : UIControllerBase
 		m_relicItemPool.Setup(m_itemObj, m_itemRoot);
 	}
 
-	public void Show(bool _1, bool _1)
+	public void Show(bool p1, bool p2)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1);
+		m_mainStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2);
 	}
 
-	public void UpdatePlayerInfo(XiyouGameInfo _1, bool _1 = false)
+	public void UpdatePlayerInfo(XiyouGameInfo p1, bool p2 = false)
 	{
-		if (_1 && m_cardDisappearStateCtrl != null)
+		if (p2 && m_cardDisappearStateCtrl != null)
 		{
-			m_cardDisappearStateCtrl.gameObject.SetActiveSafely(_1: false);
+			m_cardDisappearStateCtrl.gameObject.SetActiveSafely(p2: false);
 		}
-		if (_1 == null || _1.CardGroupInfo == null)
+		if (p1 == null || p1.CardGroupInfo == null)
 		{
 			return;
 		}
-		int num = _1.CardGroupInfo._0024QLb();
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(num);
-		m_refinerImage.sprite = UIUtility.GetHeadIconWithSkin((configDataSouShenMonsterRefinerInfo.CharacterId != 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId, _1: false);
+		int p3 = p1.CardGroupInfo._0024Wmb();
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(p3);
+		m_refinerImage.sprite = UIUtility.GetHeadIconWithSkin((configDataSouShenMonsterRefinerInfo.CharacterId != 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId, p2: false);
 		m_refinerSkillImage.sprite = AssetUtility.GetSprite(configDataSouShenMonsterRefinerInfo.SepllIcon);
 		m_refinerSkillCost.text = configDataSouShenMonsterRefinerInfo.MonsterRefinerSpellCost.ToString();
 		m_skillTagStetCtrl.SetToUIStateExtra(configDataSouShenMonsterRefinerInfo.SpellEffects.IsNullOrEmpty() ? "Passive" : "Cost");
-		m_cardCountText.text = _1.CardGroupInfo._0024ILb().ToString();
-		m_hpText.text = $"{_1.MosterRefinerCurHp}/{_1.MosterRefinerHpMax}";
-		m_hpImage.fillAmount = Mathf.Clamp01(1f * (float)_1.MosterRefinerCurHp / (float)_1.MosterRefinerHpMax);
+		m_cardCountText.text = p1.CardGroupInfo._0024Omb().ToString();
+		m_hpText.text = $"{p1.MosterRefinerCurHp}/{p1.MosterRefinerHpMax}";
+		m_hpImage.fillAmount = Mathf.Clamp01(1f * (float)p1.MosterRefinerCurHp / (float)p1.MosterRefinerHpMax);
 		m_relicItemPool.Deactive();
 		Dictionary<int, List<XiyouRelicInfo>> dictionary = new Dictionary<int, List<XiyouRelicInfo>>();
-		foreach (XiyouRelicInfo visibleRelic in _1.GetVisibleRelicList())
+		foreach (XiyouRelicInfo visibleRelic in p1.GetVisibleRelicList())
 		{
 			if (dictionary.ContainsKey(visibleRelic.m_id))
 			{
@@ -130,41 +130,41 @@ public class XiYouRoguePlayerInfoUIController : UIControllerBase
 		}
 	}
 
-	public void PlayCardDisappearFx(bool _1, List<int> _1, Action _1, Action<bool> _1)
+	public void PlayCardDisappearFx(bool p1, List<int> p2, Action p3, Action<bool> p4)
 	{
 		InitCardDisappearFx();
 		if (!m_cardDisappearInit)
 		{
 			return;
 		}
-		m_cardDisappearStateCtrl.SetToUIStateExtra(_1 ? "5Card" : "3Card", _1: false, _1: true, (bool obj) =>
+		m_cardDisappearStateCtrl.SetToUIStateExtra(p1 ? "5Card" : "3Card", p2: false, p3: true, (bool obj) =>
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
-			if (_1 == null || _1.Count == 0)
+			if (p2 == null || p2.Count == 0)
 			{
-				_1(obj);
+				p4(obj);
 				return;
 			}
-			int finishCount = _1.Count;
-			Action<bool> waitEndAction = delegate
+			int finishCount = p2.Count;
+			Action<bool> waitEndAction = (bool flag) =>
 			{
 				finishCount--;
-				if (finishCount <= 0 && _1 != null)
+				if (finishCount <= 0 && p4 != null)
 				{
-					Action<bool> action = _1;
-					_1 = null;
+					Action<bool> action = p4;
+					p4 = null;
 					action(obj);
 				}
 			};
-			foreach (int item in _1)
+			foreach (int item in p2)
 			{
-				SplineEffectPlayer splineEffectPlayer = m_cardSplinePlayerList.get_Item(item + (_1 ? 3 : 0));
+				SplineEffectPlayer splineEffectPlayer = m_cardSplinePlayerList.get_Item(item + (p1 ? 3 : 0));
 				if (splineEffectPlayer != null)
 				{
-					splineEffectPlayer._0024pPb(() =>
+					splineEffectPlayer._0024Wqb(() =>
 					{
 						CardDisappearSplineEndFx(waitEndAction);
 					});
@@ -177,26 +177,26 @@ public class XiYouRoguePlayerInfoUIController : UIControllerBase
 		});
 	}
 
-	private void CardDisappearSplineEndFx(Action<bool> _1)
+	private void CardDisappearSplineEndFx(Action<bool> p1)
 	{
 		if (m_getCardShowStateCtrl != null)
 		{
-			Action<bool> action = delegate
+			Action<bool> p2 = (bool flag) =>
 			{
 				if (m_cardDisappearStateCtrl != null)
 				{
-					m_cardDisappearStateCtrl.gameObject.SetActiveSafely(_1: false);
+					m_cardDisappearStateCtrl.gameObject.SetActiveSafely(p2: false);
 				}
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1(obj: false);
+					p1(obj: false);
 				}
 			};
-			m_getCardShowStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, action);
+			m_getCardShowStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, p2);
 		}
-		else if (_1 != null)
+		else if (p1 != null)
 		{
-			_1(obj: false);
+			p1(obj: false);
 		}
 	}
 
@@ -222,9 +222,9 @@ public class XiYouRoguePlayerInfoUIController : UIControllerBase
 
 	private XiYouRogueRelicItemUIController CreateCtrl()
 	{
-		bool  = false;
-		XiYouRogueRelicItemUIController xiYouRogueRelicItemUIController = m_relicItemPool.Allocate(out );
-		if ()
+		bool p = false;
+		XiYouRogueRelicItemUIController xiYouRogueRelicItemUIController = m_relicItemPool.Allocate(out p);
+		if (p)
 		{
 			xiYouRogueRelicItemUIController.Init();
 			xiYouRogueRelicItemUIController.EventOnRelicItemClick += OnRelicItemClick;
@@ -232,32 +232,32 @@ public class XiYouRoguePlayerInfoUIController : UIControllerBase
 		return xiYouRogueRelicItemUIController;
 	}
 
-	private void OnRelicItemClick(XiYouRogueRelicItemUIController _1)
+	private void OnRelicItemClick(XiYouRogueRelicItemUIController p1)
 	{
 		if (EventOnRelicItemClick != null)
 		{
-			EventOnRelicItemClick(_1);
+			EventOnRelicItemClick(p1);
 		}
 		else
 		{
-			_1.OnDefaultButtonClick(null);
+			p1.OnDefaultButtonClick(null);
 		}
 	}
 
 	private void OnCardGroupClick()
 	{
 		Debug.Log("XiYouRoguePlayerInfoUIController.OnRefinerSkillButtonClick");
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer?._0024lae();
-		XiYouRogueGroupInfoUITask.StartUITask(null, xiyouGameInfo);
+		XiyouGameInfo p = GameStaticVar.gamePlayer?._0024nbe();
+		XiYouRogueGroupInfoUITask.StartUITask(null, p);
 	}
 
 	private void OnRefinerSkillButtonClick()
 	{
 		Debug.Log("XiYouRoguePlayerInfoUIController.OnRefinerSkillButtonClick");
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024nbe();
 		if (xiyouGameInfo != null)
 		{
-			SouShenCardSpellTipUITask.StartRefinerUITask(xiyouGameInfo.CardGroupInfo._0024QLb(), _1: false);
+			SouShenCardSpellTipUITask.StartRefinerUITask(xiyouGameInfo.CardGroupInfo._0024Wmb(), p2: false);
 		}
 	}
 }

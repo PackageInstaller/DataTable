@@ -5,44 +5,44 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompBufProviderPassiveSkill : BattleActorCompBase, IBattleActorCompBufProviderPassiveSkill, IBattleActorComp, ICommonActorComp, IBattleActorBufProviderPassiveSkill, IBufProvider
 {
-	private IBattleActorCompSkill _0024Zl;
+	private IBattleActorCompSkill _0024aL;
 
-	public BattleActorCompBufProviderPassiveSkill(IBattleActorCompOwner _1, IBattleActorCompSkill _1)
-		: base(_1)
+	public BattleActorCompBufProviderPassiveSkill(IBattleActorCompOwner p1, IBattleActorCompSkill p2)
+		: base(p1)
 	{
-		_0024Zl = _1;
+		_0024aL = p2;
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
-		m_owner._0024rGd()._0024CNC(this);
+		m_owner._0024tHd()._0024bOC(this);
 		return true;
 	}
 
-	public BufSrcType _0024KnC()
+	public BufSrcType _0024joC()
 	{
 		return BufSrcType.PassiveSkill;
 	}
 
-	public IEnumerable<int> _0024lnC()
+	public IEnumerable<int> _0024JoC()
 	{
 		List<int> list = new List<int>();
-		foreach (ActorPassiveSkill item in _0024Zl._0024THC())
+		foreach (ActorPassiveSkill item in _0024aL._0024PIC())
 		{
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(item._0024XsC());
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(item._0024wtC());
 			if (configDataPassiveSkillInfo != null && configDataPassiveSkillInfo.BufIds.Count > 0)
 			{
 				list.AddRange(configDataPassiveSkillInfo.BufIds);
@@ -51,8 +51,8 @@ public class BattleActorCompBufProviderPassiveSkill : BattleActorCompBase, IBatt
 		return list;
 	}
 
-	public IEnumerable<ActorPassiveSkill> _0024qqC()
+	public IEnumerable<ActorPassiveSkill> _0024OrC()
 	{
-		return _0024Zl._0024THC();
+		return _0024aL._0024PIC();
 	}
 }

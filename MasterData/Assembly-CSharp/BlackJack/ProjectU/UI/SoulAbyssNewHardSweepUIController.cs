@@ -77,21 +77,20 @@ public class SoulAbyssNewHardSweepUIController : UIControllerBase
 		m_closeBtn.AddClickListener(OnCloseBtnClick);
 	}
 
-	public void ShowUI(int _1, bool _1 = true)
+	public void ShowUI(int p1, bool p2 = true)
 	{
 		List<KeyValuePair<int, ConfigDataAbysslChallengeSweepInfo>> list = (from keyValuePair in ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeSweepInfo()
-			where keyValuePair.Value.GroupId == _1
+			where keyValuePair.Value.GroupId == p1
 			select keyValuePair).ToList();
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
-		int num = GameStaticVar.gamePlayer._0024FgD(abyssChallengeRoundInfo.SecondTopDamage);
-		int latestStage = GameStaticVar.gamePlayer._0024HgD();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024EhD();
+		int num = GameStaticVar.gamePlayer._0024HhD(abyssChallengeRoundInfo.SecondTopDamage);
+		int latestStage = GameStaticVar.gamePlayer._0024JhD();
 		m_damageStageCtrlPool.Deactive();
 		foreach (KeyValuePair<int, ConfigDataAbysslChallengeSweepInfo> item in list)
 		{
 			SoulAbyssNewHardSweepStageItemUIController soulAbyssNewHardSweepStageItemUIController = m_damageStageCtrlPool.Allocate();
 			bool flag = latestStage == item.Key;
-			bool flag2 = flag && num < latestStage;
-			soulAbyssNewHardSweepStageItemUIController.FillInfo(item.Value, flag, flag2);
+			soulAbyssNewHardSweepStageItemUIController.FillInfo(p3: flag && num < latestStage, p1: item.Value, p2: flag);
 		}
 		int num2 = list.FindIndex((KeyValuePair<int, ConfigDataAbysslChallengeSweepInfo> keyValuePair) => keyValuePair.Key == latestStage);
 		num2 = ((num2 >= 0) ? num2 : 0);
@@ -100,32 +99,32 @@ public class SoulAbyssNewHardSweepUIController : UIControllerBase
 		m_totalDamageText.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(abyssChallengeRoundInfo.SecondTopDamage));
 		m_energyCount.SetTextSafely(configDataAbysslChallengeSweepInfo.SweepEnergy);
 		int num3 = Math.Max(0, ConfigDataAbysslChallengeExtInfo.Default.NewHardSweepNum - abyssChallengeRoundInfo.WeekSweepTimes);
-		string text = $"{num3}/{ConfigDataAbysslChallengeExtInfo.Default.NewHardSweepNum}";
-		m_remainTimesText.SetTextSafely(text);
+		string p3 = $"{num3}/{ConfigDataAbysslChallengeExtInfo.Default.NewHardSweepNum}";
+		m_remainTimesText.SetTextSafely(p3);
 		UpdateSweepReward(abyssChallengeRoundInfo);
-		if (_1)
+		if (p2)
 		{
 			m_mainStateCtrl.SetToUIStateExtra("Show");
 		}
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void UpdateSweepReward(AbyssChallengeRoundInfo _1)
+	private void UpdateSweepReward(AbyssChallengeRoundInfo p1)
 	{
 		int num = ConfigDataAbysslChallengeExtInfo.Default.SweepRewards.Max((SweepRewardInfo sweepRewardInfo2) => sweepRewardInfo2.Num);
-		int num2 = Math.Min(_1.TotalSweepTimes, num);
-		string text = $"{num2}/{num}";
-		m_totalSweepCount.SetTextSafely(text);
+		int num2 = Math.Min(p1.TotalSweepTimes, num);
+		string p2 = $"{num2}/{num}";
+		m_totalSweepCount.SetTextSafely(p2);
 		float num3 = (float)num2 / (float)num;
 		float num4 = (m_progressEndSlot.transform.localPosition.x - m_progressStartSlot.transform.localPosition.x) / (float)ConfigDataAbysslChallengeExtInfo.Default.SweepRewards.Count;
 		float num5 = 1f / (float)ConfigDataAbysslChallengeExtInfo.Default.SweepRewards.Count;
@@ -145,11 +144,11 @@ public class SoulAbyssNewHardSweepUIController : UIControllerBase
 			{
 				num8 = (float)sweepRewardInfo.Num / (float)num;
 			}
-			CommonLogicUtil.ConvertDropIdToBagItemBase(sweepRewardInfo.DropId, out var _2);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(sweepRewardInfo.DropId, out var p3);
 			SoulAbyssNewHardSweepProgressRewardItemUIController itemCtrl = m_sweepRewardItemPool.Allocate();
 			itemCtrl.transform.localPosition = m_progressStartSlot.transform.localPosition + new Vector3((float)(num9 + 1) * num4, 0f, 0f);
-			int gotState = ((sweepRewardInfo.Num <= _1.SweepRewardNum) ? 1 : ((sweepRewardInfo.Num > _1.TotalSweepTimes) ? (-1) : 0));
-			BagItem showBagItem = _2.get_Item(0);
+			int gotState = ((sweepRewardInfo.Num <= p1.SweepRewardNum) ? 1 : ((sweepRewardInfo.Num > p1.TotalSweepTimes) ? (-1) : 0));
+			BagItem showBagItem = p3.get_Item(0);
 			itemCtrl.FillItemInfo(showBagItem, sweepRewardInfo.Num, gotState);
 			itemCtrl.ActionOnRewardIconClick = (int obj) =>
 			{

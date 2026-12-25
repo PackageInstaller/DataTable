@@ -27,16 +27,16 @@ public class GMAddItemView : MonoBehaviour
 
 	public Text TextAddBtn;
 
-	public static GMAddItemView Create(Transform _1, Vector2 _1, string _1 = "GMAddItemView")
+	public static GMAddItemView Create(Transform p1, Vector2 p2, string p3 = "GMAddItemView")
 	{
-		Transform transform = _1.Find(_1);
+		Transform transform = p1.Find(p3);
 		if (!transform)
 		{
-			transform = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab_ABS/GMAddItemView.prefab"), _1, _1: false).transform;
+			transform = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/CommonPrefab_ABS/GMAddItemView.prefab"), p1, p3: false).transform;
 		}
-		transform.name = _1;
-		transform.SetParent(_1, worldPositionStays: false);
-		(transform as RectTransform).anchoredPosition = _1;
+		transform.name = p3;
+		transform.SetParent(p1, worldPositionStays: false);
+		(transform as RectTransform).anchoredPosition = p2;
 		GMAddItemView gMAddItemView = transform.gameObject.GetComponent<GMAddItemView>();
 		if (!gMAddItemView)
 		{
@@ -104,19 +104,19 @@ public class GMAddItemView : MonoBehaviour
 		}
 	}
 
-	private void OnSendGMCmdEndInternal(int _1)
+	private void OnSendGMCmdEndInternal(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+			Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
 		}
 		if (m_onSendGMCmdEnd != null)
 		{
-			m_onSendGMCmdEnd(_1);
+			m_onSendGMCmdEnd(p1);
 		}
 	}
 
-	private void OnEnterBtnAdd(GameObject _1)
+	private void OnEnterBtnAdd(GameObject p1)
 	{
 		if (EnableHoverItemDetail && (bool)TextDetail)
 		{
@@ -125,7 +125,7 @@ public class GMAddItemView : MonoBehaviour
 		}
 	}
 
-	private void OnExitBtnAdd(GameObject _1)
+	private void OnExitBtnAdd(GameObject p1)
 	{
 		if ((bool)TextDetail)
 		{
@@ -133,29 +133,29 @@ public class GMAddItemView : MonoBehaviour
 		}
 	}
 
-	public GMAddItemView SetItemId(int _1)
+	public GMAddItemView SetItemId(int p1)
 	{
-		ItemId = _1;
+		ItemId = p1;
 		return this;
 	}
 
-	public GMAddItemView SetEnableHoverItemDetail(bool _1)
+	public GMAddItemView SetEnableHoverItemDetail(bool p1)
 	{
-		EnableHoverItemDetail = _1;
+		EnableHoverItemDetail = p1;
 		return this;
 	}
 
-	public GMAddItemView SetOnSendGMCmdEnd(Action<int> _1)
+	public GMAddItemView SetOnSendGMCmdEnd(Action<int> p1)
 	{
-		m_onSendGMCmdEnd = _1;
+		m_onSendGMCmdEnd = p1;
 		return this;
 	}
 
-	public GMAddItemView SetAddBtnText(string _1)
+	public GMAddItemView SetAddBtnText(string p1)
 	{
 		if ((bool)TextAddBtn)
 		{
-			TextAddBtn.text = _1;
+			TextAddBtn.text = p1;
 		}
 		return this;
 	}

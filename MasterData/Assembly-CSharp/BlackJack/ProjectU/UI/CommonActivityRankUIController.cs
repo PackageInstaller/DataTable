@@ -32,50 +32,50 @@ public class CommonActivityRankUIController : RankingListUIController
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<CommonRankingToggleUIController>(ToggleItem);
 		m_togglePool.Setup(ToggleItem, ToggleRoot.gameObject);
-		ToggleItem.SetActiveSafely(_1: false);
+		ToggleItem.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(StateCtrl, _1 ? "Open" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(StateCtrl, p1 ? "Open" : "Close"));
 	}
 
-	public void UpdatePanel(RankingListType _1, RankingListInfo _1)
+	public void UpdatePanel(RankingListType p1, RankingListInfo p2)
 	{
-		UpdateRankingList(_1, _1);
-		UpdateTabToggle(_1);
+		UpdateRankingList(p1, p2);
+		UpdateTabToggle(p1);
 	}
 
-	public void UpdateRankingList(RankingListType _1, RankingListInfo _1)
+	public void UpdateRankingList(RankingListType p1, RankingListInfo p2)
 	{
-		ShowRankingList(_1, _1);
-		UpdateOtherInfo(_1);
+		ShowRankingList(p2, p1);
+		UpdateOtherInfo(p1);
 	}
 
-	public void UpdateTabToggle(RankingListType _1)
+	public void UpdateTabToggle(RankingListType p1)
 	{
-		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)_1);
-		RankingListNameText.text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024MGb(configDataRankingListInfo.NameStrKey) : string.Empty);
+		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)p1);
+		RankingListNameText.text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024Shb(configDataRankingListInfo.NameStrKey) : string.Empty);
 	}
 
-	public void UpdateTabToggle(RankingListType _1, int _1, List<RankingListType> _1, List<int> _1)
+	public void UpdateTabToggle(RankingListType p1, int p2, List<RankingListType> p3, List<int> p4)
 	{
 		m_togglePool.Deactive();
 		List<CommonRankingToggleUIController> list = new List<CommonRankingToggleUIController>();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p3.Count; i++)
 		{
-			CommonRankingToggleUIController commonRankingToggleUIController = m_togglePool.Allocate(out var _2);
-			if (_2)
+			CommonRankingToggleUIController commonRankingToggleUIController = m_togglePool.Allocate(out var p5);
+			if (p5)
 			{
 				commonRankingToggleUIController.InitToggle();
 				commonRankingToggleUIController.EventOnToggleClick += OnTabToggleClick;
 			}
-			commonRankingToggleUIController.UpdateItem(_1.get_Item(i), (_1.Count > i) ? _1.get_Item(i) : 0);
+			commonRankingToggleUIController.UpdateItem(p3.get_Item(i), (p4.Count > i) ? p4.get_Item(i) : 0);
 			list.Add(commonRankingToggleUIController);
 		}
-		if (_1 == RankingListType.RankingListType_CliqueChallengeEnergyAct)
+		if (p1 == RankingListType.RankingListType_CliqueChallengeEnergyAct)
 		{
-			int num = _1.IndexOf(_1);
+			int num = p4.IndexOf(p2);
 			for (int j = 0; j < list.Count; j++)
 			{
 				list.get_Item(j).RefreshToggle(j == num);
@@ -83,7 +83,7 @@ public class CommonActivityRankUIController : RankingListUIController
 		}
 		else
 		{
-			int num2 = _1.IndexOf(_1);
+			int num2 = p3.IndexOf(p1);
 			for (int k = 0; k < list.Count; k++)
 			{
 				list.get_Item(k).RefreshToggle(k == num2);
@@ -91,15 +91,15 @@ public class CommonActivityRankUIController : RankingListUIController
 		}
 	}
 
-	public virtual void UpdateOtherInfo(RankingListType _1)
+	public virtual void UpdateOtherInfo(RankingListType p1)
 	{
 	}
 
-	private void OnTabToggleClick(RankingListType _1, int _1)
+	private void OnTabToggleClick(RankingListType p1, int p2)
 	{
 		if (EventOnTabToggleClick != null)
 		{
-			EventOnTabToggleClick(_1, _1);
+			EventOnTabToggleClick(p1, p2);
 		}
 	}
 }

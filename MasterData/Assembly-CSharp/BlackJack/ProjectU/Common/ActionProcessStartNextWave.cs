@@ -8,8 +8,8 @@ public class ActionProcessStartNextWave : ActionProcess
 
 	public bool m_isBoss;
 
-	public ActionProcessStartNextWave(int _1)
-		: base(_1)
+	public ActionProcessStartNextWave(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_StartNextWave;
 	}

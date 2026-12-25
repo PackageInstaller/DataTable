@@ -2,8 +2,8 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompGridOverwrite : BattleActorCompBase, IBattleActorCompGridOverwrite, IBattleActorComp, ICommonActorComp
 {
-	public BattleActorCompGridOverwrite(IBattleActorCompOwner _1)
-		: base(_1)
+	public BattleActorCompGridOverwrite(IBattleActorCompOwner p1)
+		: base(p1)
 	{
 	}
 }

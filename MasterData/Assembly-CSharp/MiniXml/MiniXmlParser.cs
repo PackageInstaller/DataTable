@@ -10,19 +10,19 @@ internal class MiniXmlParser
 {
 	public interface IXmlHandler
 	{
-		void OnStartParsing(MiniXmlParser _1);
+		void OnStartParsing(MiniXmlParser p1);
 
-		void OnEndParsing(MiniXmlParser _1);
+		void OnEndParsing(MiniXmlParser p1);
 
-		void OnStart(string _1, IAttributeList _1);
+		void OnStart(string p1, IAttributeList p2);
 
-		void OnEnd(string _1);
+		void OnEnd(string p1);
 
-		void OnProcess(string _1, string _1);
+		void OnProcess(string p1, string p2);
 
-		void OnChars(string _1);
+		void OnChars(string p1);
 
-		void OnIgnorableSpaces(string _1);
+		void OnIgnorableSpaces(string p1);
 	}
 
 	public interface IAttributeList
@@ -35,11 +35,11 @@ internal class MiniXmlParser
 
 		string[] Values { get; }
 
-		string GetAttrName(int _1);
+		string GetAttrName(int p1);
 
-		string GetAttrValue(int _1);
+		string GetAttrValue(int p1);
 
-		string GetAttrValue(string _1);
+		string GetAttrValue(string p1);
 	}
 
 	private class AttributeListImpl : IAttributeList
@@ -56,21 +56,21 @@ internal class MiniXmlParser
 
 		public string[] Values => (string[])attrValues.ToArray(typeof(string));
 
-		public string GetAttrName(int _1)
+		public string GetAttrName(int p1)
 		{
-			return (string)attrNames.get_Item(_1);
+			return (string)attrNames.get_Item(p1);
 		}
 
-		public string GetAttrValue(int _1)
+		public string GetAttrValue(int p1)
 		{
-			return (string)attrValues.get_Item(_1);
+			return (string)attrValues.get_Item(p1);
 		}
 
-		public string GetAttrValue(string _1)
+		public string GetAttrValue(string p1)
 		{
 			for (int i = 0; i < attrNames.Count; i++)
 			{
-				if ((string)attrNames.get_Item(i) == _1)
+				if ((string)attrNames.get_Item(i) == p1)
 				{
 					return (string)attrValues.get_Item(i);
 				}
@@ -84,10 +84,10 @@ internal class MiniXmlParser
 			attrValues.Clear();
 		}
 
-		internal void Add(string _1, string _1)
+		internal void Add(string p1, string p2)
 		{
-			attrNames.Add(_1);
-			attrValues.Add(_1);
+			attrNames.Add(p1);
+			attrValues.Add(p2);
 		}
 	}
 
@@ -115,9 +115,9 @@ internal class MiniXmlParser
 
 	private bool resetCol_;
 
-	private static bool IsUnicodeSep(char _1, bool _1)
+	private static bool IsUnicodeSep(char p1, bool p2)
 	{
-		switch (char.GetUnicodeCategory(_1))
+		switch (char.GetUnicodeCategory(p1))
 		{
 		case UnicodeCategory.UppercaseLetter:
 		case UnicodeCategory.LowercaseLetter:
@@ -130,15 +130,15 @@ internal class MiniXmlParser
 		case UnicodeCategory.SpacingCombiningMark:
 		case UnicodeCategory.EnclosingMark:
 		case UnicodeCategory.DecimalDigitNumber:
-			return !_1;
+			return !p2;
 		default:
 			return false;
 		}
 	}
 
-	private Exception ErrorMsg_(string _1)
+	private Exception ErrorMsg_(string p1)
 	{
-		return new MiniXmlParserException(_1, line, column);
+		return new MiniXmlParserException(p1, line, column);
 	}
 
 	private Exception UnexpectedEndException_()
@@ -148,35 +148,35 @@ internal class MiniXmlParser
 		return ErrorMsg_(string.Format("Unexpected end of stream. Element stack content is {0}", string.Join(",", array)));
 	}
 
-	private bool IsNameChararcter_(char _1, bool _1)
+	private bool IsNameChararcter_(char p1, bool p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case ':':
 		case '_':
 			return true;
 		case '-':
 		case '.':
-			return !_1;
+			return !p2;
 		default:
-			if (_1 > 'Ā')
+			if (p1 > 'Ā')
 			{
-				if (_1 == 'ՙ' || _1 == 'ۥ' || _1 == 'ۦ')
+				if (p1 == 'ՙ' || p1 == 'ۥ' || p1 == 'ۦ')
 				{
 					return true;
 				}
-				if ('ʻ' <= _1 && _1 <= 'ˁ')
+				if ('ʻ' <= p1 && p1 <= 'ˁ')
 				{
 					return true;
 				}
 			}
-			return IsUnicodeSep(_1, _1);
+			return IsUnicodeSep(p1, p2);
 		}
 	}
 
-	private bool IsBlank_(int _1)
+	private bool IsBlank_(int p1)
 	{
-		if ((uint)(_1 - 9) <= 1u || _1 == 13 || _1 == 32)
+		if ((uint)(p1 - 9) <= 1u || p1 == 13 || p1 == 32)
 		{
 			return true;
 		}
@@ -185,10 +185,10 @@ internal class MiniXmlParser
 
 	public void SkipBlank()
 	{
-		SkipBlanks_(_1: false);
+		SkipBlanks_(p1: false);
 	}
 
-	public void SkipBlanks_(bool _1)
+	public void SkipBlanks_(bool p1)
 	{
 		while (true)
 		{
@@ -198,12 +198,12 @@ internal class MiniXmlParser
 				break;
 			}
 			ReadNext_();
-			if (_1)
+			if (p1)
 			{
-				_1 = false;
+				p1 = false;
 			}
 		}
-		if (_1)
+		if (p1)
 		{
 			throw ErrorMsg_("Whitespace is expected.");
 		}
@@ -244,30 +244,30 @@ internal class MiniXmlParser
 		return textReader_.Peek();
 	}
 
-	public void Expect(int _1)
+	public void Expect(int p1)
 	{
 		int num = ReadNext_();
 		if (num < 0)
 		{
 			throw UnexpectedEndException_();
 		}
-		if (num != _1)
+		if (num != p1)
 		{
-			throw ErrorMsg_($"Expected '{(char)_1}' but got {(char)num}");
+			throw ErrorMsg_($"Expected '{(char)p1}' but got {(char)num}");
 		}
 	}
 
 	public string ReadName()
 	{
 		int num = 0;
-		if (PeekNext_() < 0 || !IsNameChararcter_((char)PeekNext_(), _1: true))
+		if (PeekNext_() < 0 || !IsNameChararcter_((char)PeekNext_(), p2: true))
 		{
 			throw ErrorMsg_("XML name start character is expected.");
 		}
 		for (int num2 = PeekNext_(); num2 >= 0; num2 = PeekNext_())
 		{
 			char c = (char)num2;
-			if (!IsNameChararcter_(c, _1: false))
+			if (!IsNameChararcter_(c, p2: false))
 			{
 				break;
 			}
@@ -287,11 +287,11 @@ internal class MiniXmlParser
 		return new string(nameBufferArray_, 0, num);
 	}
 
-	public void Parse(TextReader _1, IXmlHandler _1)
+	public void Parse(TextReader p1, IXmlHandler p2)
 	{
-		textReader_ = _1;
-		xmlHandler_ = _1;
-		_1.OnStartParsing(this);
+		textReader_ = p1;
+		xmlHandler_ = p2;
+		p2.OnStartParsing(this);
 		while (PeekNext_() >= 0)
 		{
 			ReadAll();
@@ -301,11 +301,11 @@ internal class MiniXmlParser
 		{
 			throw ErrorMsg_($"Insufficient close tag: {elementNames_.Peek()}");
 		}
-		_1.OnEndParsing(this);
+		p2.OnEndParsing(this);
 		Cleanup();
 	}
 
-	private string ReadUntil_(char _1, bool _1)
+	private string ReadUntil_(char p1, bool p2)
 	{
 		while (true)
 		{
@@ -314,11 +314,11 @@ internal class MiniXmlParser
 				throw UnexpectedEndException_();
 			}
 			char c = (char)ReadNext_();
-			if (c == _1)
+			if (c == p1)
 			{
 				break;
 			}
-			if (_1 && c == '&')
+			if (p2 && c == '&')
 			{
 				ReadRef_();
 			}
@@ -395,7 +395,7 @@ internal class MiniXmlParser
 				{
 					while (true)
 					{
-						text3 += ReadUntil_('?', _1: false);
+						text3 += ReadUntil_('?', p2: false);
 						if (PeekNext_() == 62)
 						{
 							break;
@@ -577,26 +577,26 @@ internal class MiniXmlParser
 		return num;
 	}
 
-	private void ReadAttr_(AttributeListImpl _1)
+	private void ReadAttr_(AttributeListImpl p1)
 	{
-		SkipBlanks_(_1: true);
+		SkipBlanks_(p1: true);
 		if (PeekNext_() != 47 && PeekNext_() != 62)
 		{
 			string text = ReadName();
 			SkipBlank();
 			Expect(61);
 			SkipBlank();
-			string text2 = ReadNext_() switch
+			string p2 = ReadNext_() switch
 			{
-				39 => ReadUntil_('\'', _1: true), 
-				34 => ReadUntil_('"', _1: true), 
+				39 => ReadUntil_('\'', p2: true), 
+				34 => ReadUntil_('"', p2: true), 
 				_ => throw ErrorMsg_("Invalid attribute value markup."), 
 			};
 			if (text == "xml:space")
 			{
-				xmlBlank_ = text2;
+				xmlBlank_ = p2;
 			}
-			_1.Add(text, text2);
+			p1.Add(text, p2);
 		}
 	}
 

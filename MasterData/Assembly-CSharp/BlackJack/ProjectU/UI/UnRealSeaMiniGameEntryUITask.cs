@@ -12,7 +12,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMiniGameEntryUITask).Name)
+public class UnRealSeaMiniGameEntryUITask(string p1) : UITask(typeof(UnRealSeaMiniGameEntryUITask).Name)
 {
 	private enum EntryState
 	{
@@ -55,10 +55,10 @@ public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMi
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static UnRealSeaMiniGameEntryUITask StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static UnRealSeaMiniGameEntryUITask StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(UnRealSeaMiniGameEntryUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) is UnRealSeaMiniGameEntryUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(UnRealSeaMiniGameEntryUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2) is UnRealSeaMiniGameEntryUITask result))
 		{
 			Debug.LogError("start MiniGameShiLiPoEntryUITask Error!");
 			return null;
@@ -66,19 +66,19 @@ public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMi
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_entryState = EntryState.StartEntry;
 		m_playerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		m_entryState = EntryState.StartEntry;
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -91,7 +91,7 @@ public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMi
 	{
 		if (m_entryState == EntryState.StartEntry)
 		{
-			ShowEntryUI(_1: true);
+			ShowEntryUI(p1: true);
 		}
 		else if (m_entryState == EntryState.ShowAchievement)
 		{
@@ -99,7 +99,7 @@ public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMi
 		}
 		else if (m_entryState == EntryState.ReturnToEntry)
 		{
-			ShowEntryUI(_1: false);
+			ShowEntryUI(p1: false);
 		}
 	}
 
@@ -140,10 +140,10 @@ public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMi
 	{
 	}
 
-	private void EventOnGetAchievementReward(int _1)
+	private void EventOnGetAchievementReward(int p1)
 	{
-		Debug.Log($"点击领取任务ID:{_1.ToString()}");
-		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(_1);
+		Debug.Log($"点击领取任务ID:{p1.ToString()}");
+		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(p1);
 		missionCompletedConfirmReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2))
@@ -163,15 +163,15 @@ public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMi
 		missionCompletedConfirmReqNetTask.Start();
 	}
 
-	private void OnStartGameBtnClick(UIControllerBase _1)
+	private void OnStartGameBtnClick(UIControllerBase p1)
 	{
 		GetXianJianActivityState();
 		if (!m_activityIsOpen)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityNotOpen));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityNotOpen));
 			return;
 		}
-		int num = m_playerContext.GamePlayer._0024bAe();
+		int num = m_playerContext.GamePlayer._0024dBe();
 		int value = ConfigDataLoader.Instance.GetConfigDataConfigableConst(323).Value;
 		if (num < value)
 		{
@@ -180,34 +180,34 @@ public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMi
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NewYearChallgeLimit));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_NewYearChallgeLimit));
 		}
 	}
 
-	private void OnDescriptionBtnClick(UIControllerBase _1)
+	private void OnDescriptionBtnClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_TianQueWanLiHan);
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Clear();
 		Pause();
 		ReturnPrevUITask();
 	}
 
-	private void OnAchievementOpenBtnClick(UIControllerBase _1)
+	private void OnAchievementOpenBtnClick(UIControllerBase p1)
 	{
 		m_entryState = EntryState.ShowAchievement;
 		StartUpdatePipeLine();
 	}
 
-	private void ShowEntryUI(bool _1)
+	private void ShowEntryUI(bool p1)
 	{
 		GetXianJianActivityState();
 		if (m_activityIsOpen)
 		{
-			int num = m_playerContext.GamePlayer._0024bAe();
+			int num = m_playerContext.GamePlayer._0024dBe();
 			int value = ConfigDataLoader.Instance.GetConfigDataConfigableConst(323).Value;
 			m_mainController.UpdateGameNumTxt(value - num, value);
 		}
@@ -217,7 +217,7 @@ public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMi
 		}
 		MiniGameShiLiPoHelper.UpdateXianJianShiLiPoChallengeRedPoint();
 		MiniGameShiLiPoHelper.UpdateShiLiPoIconRedPoint();
-		if (_1)
+		if (p1)
 		{
 			PlayUIProcess(m_mainController.CreateUIProcess("Entrance"));
 		}
@@ -241,20 +241,20 @@ public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMi
 
 	private void UpdateAchievementViewData()
 	{
-		int num = m_playerContext.GamePlayer._0024cAe();
+		int p = m_playerContext.GamePlayer._0024eBe();
 		List<ILBGamePlayerProcessingMissionBase> list = new List<ILBGamePlayerProcessingMissionBase>();
 		List<int> list2 = new List<int>();
-		IEnumerable<ILBGamePlayerProcessingMissionBase> enumerable = m_playerContext.GamePlayer._0024KxD();
-		foreach (int mission in ConfigDataLoader.Instance.GetConfigDataXianJianGameInfo(num).MissionList)
+		IEnumerable<ILBGamePlayerProcessingMissionBase> enumerable = m_playerContext.GamePlayer._0024MyD();
+		foreach (int mission in ConfigDataLoader.Instance.GetConfigDataXianJianGameInfo(p).MissionList)
 		{
-			if (m_playerContext.GamePlayer._0024rxD(mission))
+			if (m_playerContext.GamePlayer._0024tyD(mission))
 			{
 				list2.Add(mission);
 				continue;
 			}
 			foreach (ILBGamePlayerProcessingMissionBase item in enumerable)
 			{
-				if (item._0024SHe() == mission)
+				if (item._0024Hje() == mission)
 				{
 					list.Add(item);
 				}
@@ -273,7 +273,7 @@ public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMi
 
 	private void GetXianJianActivityState()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = m_playerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_ShilipoGame);
+		ILBOperationalActivityBase iLBOperationalActivityBase = m_playerContext.GamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_ShilipoGame);
 		if (iLBOperationalActivityBase == null)
 		{
 			Debug.Log("仙剑活动 is null");
@@ -281,7 +281,7 @@ public class UnRealSeaMiniGameEntryUITask(string _1) : UITask(typeof(UnRealSeaMi
 		}
 		else
 		{
-			m_activityIsOpen = iLBOperationalActivityBase._0024VIe(m_playerContext.GetCurrServerTime()) && !iLBOperationalActivityBase._0024uIe(m_playerContext.GetCurrServerTime());
+			m_activityIsOpen = iLBOperationalActivityBase._0024Kke(m_playerContext.GetCurrServerTime()) && !iLBOperationalActivityBase._0024jke(m_playerContext.GetCurrServerTime());
 		}
 	}
 

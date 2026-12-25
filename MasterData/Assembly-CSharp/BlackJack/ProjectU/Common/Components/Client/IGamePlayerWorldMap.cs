@@ -5,41 +5,41 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerWorldMap : IGamePlayerWorldMapBase
 {
-	WayPointInfo _0024jDD();
+	WayPointInfo _0024lED();
 
-	WayPointInfo _0024JDD(int _1);
+	WayPointInfo _0024LED(int p1);
 
-	int _0024kDD();
+	int _0024mED();
 
-	int _0024KDD();
+	int _0024MED();
 
-	int _0024lDD(int _1);
+	int _0024nED(int p1);
 
-	int _0024LDD();
+	int _0024NED();
 
-	int _0024mDD(int _1);
+	int _0024oED(int p1);
 
-	void _0024MDD(ref int _1);
+	void _0024OED(ref int p1);
 
-	void _0024nDD(int _1, int _1, int _1);
+	void _0024pED(int p1, int p2, int p3);
 
-	void _0024NDD(int _1, int _1, int _1, bool _1, List<int> _1, List<int> _1, BattleRecord _1, int _1, bool _1);
+	void _0024PED(int p1, int p2, int p3, bool p4, List<int> p5, List<int> p6, BattleRecord p7, int p8, bool p9);
 
-	void _0024oDD(IDictionary<int, int> _1);
+	void _0024qED(IDictionary<int, int> p1);
 
-	List<RandomEvent> _0024ODD();
+	List<RandomEvent> _0024QED();
 
-	RandomEvent _0024pDD(int _1, int _1);
+	RandomEvent _0024rED(int p1, int p2);
 
-	List<KeyValuePair<int, int>> _0024PDD(int _1);
+	List<KeyValuePair<int, int>> _0024RED(int p1);
 
-	bool _0024qDD(int _1);
+	bool _0024sED(int p1);
 
-	bool _0024QDD(int _1);
+	bool _0024SED(int p1);
 
-	int _0024rDD(int _1);
+	int _0024tED(int p1);
 
-	void _0024RDD(int _1, int _1, int _1);
+	void _0024TED(int p1, int p2, int p3);
 
-	bool _0024sDD();
+	bool _0024uED();
 }

@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class WaitCompletedCliqueMission
 {
 	[CompilerGenerated]
-	private int _0024xDA;
+	private int _0024peA;
 
 	[CompilerGenerated]
-	private ConfigDataCliqueMission _0024XDA;
+	private ConfigDataCliqueMission _0024PeA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024xDA;
+			return _0024peA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xDA = value;
+			_0024peA = value;
 		}
 	}
 
@@ -30,18 +30,18 @@ public class WaitCompletedCliqueMission
 		[CompilerGenerated]
 		get
 		{
-			return _0024XDA;
+			return _0024PeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XDA = value;
+			_0024PeA = value;
 		}
 	}
 
-	public WaitCompletedCliqueMission(int _1, ConfigDataCliqueMission _1)
+	public WaitCompletedCliqueMission(int p1, ConfigDataCliqueMission p2)
 	{
-		Id = _1;
-		Conf = _1;
+		Id = p1;
+		Conf = p2;
 	}
 }

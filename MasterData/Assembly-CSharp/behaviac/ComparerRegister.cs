@@ -70,11 +70,11 @@ public class ComparerRegister
 		return null;
 	}
 
-	public static ICompareValue _0024ic(Type _1)
+	public static ICompareValue _0024ic(Type p1)
 	{
-		if (_0024Je.ContainsKey(_1))
+		if (_0024Je.ContainsKey(p1))
 		{
-			return _0024Je.get_Item(_1);
+			return _0024Je.get_Item(p1);
 		}
 		return null;
 	}

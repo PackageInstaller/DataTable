@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class OperationalActivityEmbedMission
 {
 	[CompilerGenerated]
-	private int _0024xKA;
+	private int _0024qlA;
 
 	[CompilerGenerated]
-	private OperationalActivityMissionStatus _0024XKA;
+	private OperationalActivityMissionStatus _0024QlA;
 
 	public int Progress
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024xKA;
+			return _0024qlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xKA = value;
+			_0024qlA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class OperationalActivityEmbedMission
 		[CompilerGenerated]
 		get
 		{
-			return _0024XKA;
+			return _0024QlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XKA = value;
+			_0024QlA = value;
 		}
 	}
 }

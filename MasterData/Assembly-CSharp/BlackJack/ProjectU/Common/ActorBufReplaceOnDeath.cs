@@ -8,7 +8,7 @@ using ProjectU.LogicBase.Utility;
 
 namespace BlackJack.ProjectU.Common;
 
-public class ActorBufReplaceOnDeath(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufTriggerable(_1, _1, _1, _1)
+public class ActorBufReplaceOnDeath(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufTriggerable(p1, p2, p3, p4)
 {
 	private class ReplaceActorItem
 	{
@@ -20,13 +20,13 @@ public class ActorBufReplaceOnDeath(int _1, ConfigDataActorBufInfo _1, int _1, i
 	}
 
 	[CompilerGenerated]
-	private BattleActorChar _0024bj;
+	private BattleActorChar _0024Bj;
 
-	private List<ReplaceActorItem> _0024Bj = new List<ReplaceActorItem>();
-
-	private int _0024cj;
+	private List<ReplaceActorItem> _0024cj = new List<ReplaceActorItem>();
 
 	private int _0024Cj;
+
+	private int _0024dj;
 
 	protected bool m_inheritGodDemon;
 
@@ -37,22 +37,22 @@ public class ActorBufReplaceOnDeath(int _1, ConfigDataActorBufInfo _1, int _1, i
 		[CompilerGenerated]
 		get
 		{
-			return _0024bj;
+			return _0024Bj;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bj = value;
+			_0024Bj = value;
 		}
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		IsBreakWhenOwnerIsDead = false;
 		try
 		{
-			_0024Cj = m_confInfo.FuncParams.get_Item(0);
-			int num = _0024kmC();
+			_0024dj = m_confInfo.FuncParams.get_Item(0);
+			int num = _0024HnC();
 			int num2 = num;
 			while (num + 2 < m_confInfo.FuncParams.Count)
 			{
@@ -61,12 +61,12 @@ public class ActorBufReplaceOnDeath(int _1, ConfigDataActorBufInfo _1, int _1, i
 				int teamType = m_confInfo.FuncParams.get_Item(num++);
 				ReplaceActorItem item = new ReplaceActorItem
 				{
-					m_weight = _0024cj,
+					m_weight = _0024Cj,
 					m_charId = charId,
 					m_teamType = teamType
 				};
-				_0024Bj.Add(item);
-				_0024cj += num3;
+				_0024cj.Add(item);
+				_0024Cj += num3;
 				num2 += 3;
 			}
 			if (m_confInfo.FuncParams.Count > num2)
@@ -80,20 +80,20 @@ public class ActorBufReplaceOnDeath(int _1, ConfigDataActorBufInfo _1, int _1, i
 		}
 		catch (Exception ex)
 		{
-			DebugUtility._0024rdb("ActorBufReplaceOnDeath::init fail bufId:{0} exception:{1}", _0024wK(), ex);
+			DebugUtility._0024WDb("ActorBufReplaceOnDeath::init fail bufId:{0} exception:{1}", _0024wK(), ex);
 		}
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		BattleActorBase  = null;
-		m_owner._0024OjC();
+		BattleActorBase p = null;
+		m_owner._0024KkC();
 		bool flag = false;
 		if (StashedActor == null)
 		{
-			int num = _0024El()._0024Pfd(_0024cj);
+			int num = _0024El()._0024Rgd(_0024Cj);
 			ReplaceActorItem replaceActorItem = null;
-			foreach (ReplaceActorItem item in _0024Bj)
+			foreach (ReplaceActorItem item in _0024cj)
 			{
 				if (num >= item.m_weight)
 				{
@@ -103,28 +103,28 @@ public class ActorBufReplaceOnDeath(int _1, ConfigDataActorBufInfo _1, int _1, i
 			}
 			if (replaceActorItem != null)
 			{
-				BattleGrid[,] array = _0024El()._0024idd();
-				Grid2D grid2D = m_owner._0024lFC();
+				BattleGrid[,] p2 = _0024El()._0024ked();
+				Grid2D p3 = m_owner._0024GGC();
 				List<BattleGrid> destGrids = new List<BattleGrid>();
-				int num2 = replaceActorItem.m_charId;
+				int p4 = replaceActorItem.m_charId;
 				ConfigDataFacilitieInfo facilitieInfo = null;
-				if (_0024LmC())
+				if (_0024jnC())
 				{
 					facilitieInfo = ConfigDataLoader.Instance.GetConfigDataFacilitieInfo(replaceActorItem.m_charId);
 					if (facilitieInfo == null)
 					{
-						DebugUtility._0024rdb("ActorBufReplaceOnDeath::OnTriggerAction SummonFacility fail facilitieId:{0}", replaceActorItem.m_charId);
+						DebugUtility._0024WDb("ActorBufReplaceOnDeath::OnTriggerAction SummonFacility fail facilitieId:{0}", replaceActorItem.m_charId);
 						return;
 					}
-					num2 = facilitieInfo.CharacterID;
+					p4 = facilitieInfo.CharacterID;
 				}
-				ConfigDataCharacterInfo charInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num2);
-				IBattleCompMap map = ((IBattleCompOwner)_0024El())._0024QCd();
-				GridUtility._0024ef(array, grid2D, 1, (BattleGrid battleGrid2) =>
+				ConfigDataCharacterInfo charInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p4);
+				IBattleCompMap map = ((IBattleCompOwner)_0024El())._0024SDd();
+				GridUtility._0024ef(p2, p3, 1, (BattleGrid battleGrid2) =>
 				{
-					if (_0024LmC())
+					if (_0024jnC())
 					{
-						if (BattleCompActorContainer._0024ejA(BattleDir.BattleDir_Up, battleGrid2._0024DH(), facilitieInfo, null, map, null, BattleActorSourceType.Summon, m_owner))
+						if (BattleCompActorContainer._0024ujA(BattleDir.BattleDir_Up, battleGrid2._0024DH(), facilitieInfo, null, map, null, BattleActorSourceType.Summon, m_owner))
 						{
 							destGrids.Add(battleGrid2);
 							return true;
@@ -139,37 +139,37 @@ public class ActorBufReplaceOnDeath(int _1, ConfigDataActorBufInfo _1, int _1, i
 				});
 				if (destGrids.Any())
 				{
-					Dictionary<PropertiesId, Fix64> _2 = null;
-					PropertyUtil._0024Rf(out _2, m_owner, m_inheritProperty);
-					Grid2D grid2D2 = destGrids.get_Item(0)._0024DH();
-					int _3;
-					if (_0024LmC())
+					Dictionary<PropertiesId, Fix64> p5 = null;
+					PropertyUtil._0024Rf(out p5, m_owner, m_inheritProperty);
+					Grid2D grid2D = destGrids.get_Item(0)._0024DH();
+					int p6;
+					if (_0024jnC())
 					{
-						if (!_0024El()._0024efd(replaceActorItem.m_charId, 0, 10000, 7, m_owner._0024FFC(), grid2D2.m_x, grid2D2.m_y, 0, out , out _3, m_owner, m_inheritGodDemon, _2))
+						if (!_0024El()._0024ggd(replaceActorItem.m_charId, 0, 10000, 7, m_owner._0024bGC(), grid2D.m_x, grid2D.m_y, 0, out p, out p6, m_owner, m_inheritGodDemon, p5))
 						{
-							DebugUtility._0024rdb("ActorBufReplaceOnDeath::OnTriggerAction SummonFacility fail errCode:{0}", _3);
+							DebugUtility._0024WDb("ActorBufReplaceOnDeath::OnTriggerAction SummonFacility fail errCode:{0}", p6);
 						}
-						else if ( is BattleActorFacilitie battleActorFacilitie)
+						else if (p is BattleActorFacilitie battleActorFacilitie)
 						{
-							battleActorFacilitie._0024OBA(m_owner);
-							int num3 = _0024mmC();
-							if (num3 > 1)
+							battleActorFacilitie._0024TBA(m_owner);
+							int num2 = _0024JnC();
+							if (num2 > 1)
 							{
-								battleActorFacilitie._0024bcA(num3);
+								battleActorFacilitie._0024gcA(num2);
 							}
 						}
 					}
 					else
 					{
-						int num4 = ((replaceActorItem.m_teamType == -1) ? ((int)m_owner._0024gFC()) : replaceActorItem.m_teamType);
-						int num5 = _0024KmC();
-						if (!_0024El()._0024dfd(replaceActorItem.m_charId, _0024lmC(), 10000, num4, num5, grid2D2.m_x, grid2D2.m_y, _2, out , out _3, m_owner, m_inheritGodDemon))
+						int p7 = ((replaceActorItem.m_teamType == -1) ? ((int)m_owner._0024BGC()) : replaceActorItem.m_teamType);
+						int p8 = _0024inC();
+						if (!_0024El()._0024fgd(replaceActorItem.m_charId, _0024InC(), 10000, p7, p8, grid2D.m_x, grid2D.m_y, p5, out p, out p6, m_owner, m_inheritGodDemon))
 						{
-							DebugUtility._0024rdb("ActorBufReplaceOnDeath::OnTriggerAction SummonActor fail errCode:{0}", _3);
+							DebugUtility._0024WDb("ActorBufReplaceOnDeath::OnTriggerAction SummonActor fail errCode:{0}", p6);
 						}
 						else
 						{
-							._0024eEC();
+							p._0024ZfC();
 						}
 					}
 				}
@@ -177,18 +177,18 @@ public class ActorBufReplaceOnDeath(int _1, ConfigDataActorBufInfo _1, int _1, i
 		}
 		else
 		{
-			Grid2D loc = m_owner._0024lFC();
-			BattleGrid battleGrid = _0024El()._0024tEd(loc);
+			Grid2D loc = m_owner._0024GGC();
+			BattleGrid battleGrid = _0024El()._0024vFd(loc);
 			if (battleGrid != null)
 			{
 				BattleActorChar srcActor = battleGrid._0024JH();
 				if (srcActor != null && srcActor != StashedActor)
 				{
-					BattleGrid[,] array2 = _0024El()._0024idd();
+					BattleGrid[,] p9 = _0024El()._0024ked();
 					List<BattleGrid> destGrids2 = new List<BattleGrid>();
-					GridUtility._0024ef(array2, loc, 1, (BattleGrid battleGrid2) =>
+					GridUtility._0024ef(p9, loc, 1, (BattleGrid battleGrid2) =>
 					{
-						if (battleGrid2 != null && Grid2D._0024bfb(battleGrid2._0024DH(), loc))
+						if (battleGrid2 != null && Grid2D._0024hFb(battleGrid2._0024DH(), loc))
 						{
 							return false;
 						}
@@ -201,44 +201,44 @@ public class ActorBufReplaceOnDeath(int _1, ConfigDataActorBufInfo _1, int _1, i
 					});
 					if (destGrids2.Any())
 					{
-						Grid2D grid2D3 = destGrids2.First()._0024DH();
-						_0024El()._0024fed(srcActor, grid2D3);
-						DebugUtility._0024qdb("ActorBufReplaceOnDeath, move:{0}({1}) from {2} to {3}", srcActor._0024AFC(), srcActor._0024MIC(), loc, grid2D3);
+						Grid2D grid2D2 = destGrids2.First()._0024DH();
+						_0024El()._0024hfd(srcActor, grid2D2);
+						DebugUtility._0024VDb("ActorBufReplaceOnDeath, move:{0}({1}) from {2} to {3}", srcActor._0024wgC(), srcActor._0024IJC(), loc, grid2D2);
 					}
 					else
 					{
-						DebugUtility._0024qdb("ActorBufReplaceOnDeath, failed to find grid for:{0}({1}) at {2}", srcActor._0024AFC(), srcActor._0024MIC(), loc);
+						DebugUtility._0024VDb("ActorBufReplaceOnDeath, failed to find grid for:{0}({1}) at {2}", srcActor._0024wgC(), srcActor._0024IJC(), loc);
 					}
 				}
 			}
-			if (Grid2D._0024Bfb(StashedActor._0024lFC(), loc))
+			if (Grid2D._0024HFb(StashedActor._0024GGC(), loc))
 			{
-				DebugUtility._0024qdb("ActorBufReplaceOnDeath, move stashed actor from:{0} to {1}", StashedActor._0024lFC(), loc);
-				StashedActor._0024kFC(loc);
+				DebugUtility._0024VDb("ActorBufReplaceOnDeath, move stashed actor from:{0} to {1}", StashedActor._0024GGC(), loc);
+				StashedActor._0024FGC(loc);
 			}
-			_0024El()._0024bed(StashedActor);
-			int num6 = _0024nmC();
-			if (num6 == 2)
+			_0024El()._0024dfd(StashedActor);
+			int num3 = _0024KnC();
+			if (num3 == 2)
 			{
-				num6 = (StashedActor._0024HFC() ? 1 : 0);
+				num3 = (StashedActor._0024dGC() ? 1 : 0);
 			}
-			StashedActor._0024EEC(_0024MmC());
-			if (!StashedActor._0024bGC(FightLogicFlag.FightLogicFlag_BanBeExtraActive))
+			StashedActor._0024aFC(_0024knC());
+			if (!StashedActor._0024xhC(FightLogicFlag.FightLogicFlag_BanBeExtraActive))
 			{
-				StashedActor._0024iEC();
-				if (num6 == 0)
+				StashedActor._0024DFC();
+				if (num3 == 0)
 				{
-					StashedActor._0024zfC(0);
-					StashedActor._0024ljC(_1: true);
+					StashedActor._0024UgC(0);
+					StashedActor._0024hkC(p1: true);
 					flag = true;
 				}
 			}
-			 = StashedActor;
+			p = StashedActor;
 		}
-		_0024El()._0024Cab();
-		if ( != null)
+		_0024El()._0024hAb();
+		if (p != null)
 		{
-			_0024El()._0024pab(m_owner, , _0024yr(), _1: true);
+			_0024El()._0024TAb(m_owner, p, _0024zr(), p5: true);
 		}
 		if (StashedActor != null)
 		{
@@ -246,54 +246,54 @@ public class ActorBufReplaceOnDeath(int _1, ConfigDataActorBufInfo _1, int _1, i
 		}
 		if (flag)
 		{
-			._0024aab();
+			p._0024EAb(p);
 		}
-		if ( != null)
+		if (p != null)
 		{
-			BattleEventOnActorMove battleEventOnActorMove = new BattleEventOnActorMove( as BattleActorChar);
-			_0024El()._0024rfd(battleEventOnActorMove);
+			BattleEventOnActorMove p10 = new BattleEventOnActorMove(p as BattleActorChar);
+			_0024El()._0024tgd(p10);
 		}
-		_0024El()._0024Lfd();
-		_0024El()._0024Cab();
+		_0024El()._0024Ngd();
+		_0024El()._0024hAb();
 	}
 
-	protected virtual int _0024kmC()
+	protected virtual int _0024HnC()
 	{
 		return 1;
 	}
 
-	protected virtual int _0024MmC()
+	protected virtual int _0024knC()
 	{
 		return -1;
 	}
 
-	protected virtual int _0024nmC()
+	protected virtual int _0024KnC()
 	{
 		return 1;
 	}
 
-	protected virtual bool _0024LmC()
+	protected virtual bool _0024jnC()
 	{
 		return false;
 	}
 
-	protected virtual int _0024mmC()
+	protected virtual int _0024JnC()
 	{
 		return 1;
 	}
 
-	protected virtual int _0024KmC()
+	protected virtual int _0024inC()
 	{
 		return 0;
 	}
 
-	protected virtual int _0024lmC()
+	protected virtual int _0024InC()
 	{
-		return m_owner._0024bFC();
+		return m_owner._0024WgC();
 	}
 
-	private int _0024yr()
+	private int _0024zr()
 	{
-		return _0024Cj;
+		return _0024dj;
 	}
 }

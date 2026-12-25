@@ -8,9 +8,9 @@ public class PeakArenaBattleReportBattleDataReqNetTask : PeakArenaNetTaskBase<Pe
 
 	public PeakArenaBattleReport BattleReport { get; protected set; }
 
-	public PeakArenaBattleReportBattleDataReqNetTask(ulong _1)
+	public PeakArenaBattleReportBattleDataReqNetTask(ulong p1)
 	{
-		m_instanceId = _1;
+		m_instanceId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -30,10 +30,10 @@ public class PeakArenaBattleReportBattleDataReqNetTask : PeakArenaNetTaskBase<Pe
 		m_playerContext.EventOnGetPeakArenaBattleRecordAck -= OnGetBattleRecordAck;
 	}
 
-	private void OnGetBattleRecordAck(int _1, ulong _1, PeakArenaBattleReport _1)
+	private void OnGetBattleRecordAck(int p1, ulong p2, PeakArenaBattleReport p3)
 	{
-		Result = _1;
-		BattleReport = _1;
+		Result = p1;
+		BattleReport = p3;
 		OnTransactionComplete();
 	}
 }

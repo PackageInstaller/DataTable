@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FengShenLearnSkillUITask(string _1) : UITask(_1)
+public class FengShenLearnSkillUITask(string p1) : UITask(p1)
 {
 	private FengShenRoundInfo m_roundInfo;
 
@@ -40,27 +40,27 @@ public class FengShenLearnSkillUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
 		if (FengShenGameUtil.CanOpen())
 		{
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FengShenLearnSkillUITask).Name);
-			UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);
+			UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(FengShenLearnSkillUITask).Name);
+			UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -110,20 +110,20 @@ public class FengShenLearnSkillUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdatePanel(m_roundInfo, flag);
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnSetTargetButtonClick(UIControllerBase _1)
+	private void OnSetTargetButtonClick(UIControllerBase p1)
 	{
 		int curSelectNodeId = m_mainCtrl.CurSelectNodeId;
 		if (FengShenGameUtil.GetLocalTargetPracticeNodeId() == curSelectNodeId)
@@ -138,12 +138,12 @@ public class FengShenLearnSkillUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnLearnButtonClick(UIControllerBase _1)
+	private void OnLearnButtonClick(UIControllerBase p1)
 	{
 		int selectNodeId = m_mainCtrl.CurSelectNodeId;
-		if (!GameStaticVar.gamePlayer._0024LtD(selectNodeId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024NuD(selectNodeId, out var p2))
 		{
-			CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
+			CommonUtility.ShowErroCodesStringInfoAndSpecial(p2);
 			return;
 		}
 		FengShenPracticeNetTask fengShenPracticeNetTask = new FengShenPracticeNetTask(selectNodeId);
@@ -163,21 +163,21 @@ public class FengShenLearnSkillUITask(string _1) : UITask(_1)
 					FengShenGameUtil.UpdateLocalTargetPracticeNodeId(0);
 				}
 				m_mainCtrl.PlayActiveState(selectNodeId);
-				m_mainCtrl.UpdatePanel(m_roundInfo, _1: false);
+				m_mainCtrl.UpdatePanel(m_roundInfo, p2: false);
 				m_mainCtrl.UpdateDetailPanel();
 			}
 		};
 		fengShenPracticeNetTask.Start();
 	}
 
-	private void OnExplainButtonClick(UIControllerBase _1)
+	private void OnExplainButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_FengShen);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()

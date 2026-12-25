@@ -40,17 +40,17 @@ public class ActorRewardBaseUIController : UIControllerBase
 		}
 	}
 
-	public void SetInfo(BattleResultDataCollection.ActorResultInfo _1)
+	public void SetInfo(BattleResultDataCollection.ActorResultInfo p1)
 	{
-		IStaticActor staticActor = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024qmD(_1.id);
-		SetIconImage(_1.id);
-		SetLevelText(_1.preLevel);
+		IStaticActor staticActor = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024snD(p1.id);
+		SetIconImage(p1.id);
+		SetLevelText(p1.preLevel);
 		int maxLevel = GetMaxLevel();
 		if (expCtrl != null)
 		{
-			expCtrl.Ready(_1.preLevel, _1.preExp, staticActor._0024bFC(), staticActor._0024Dld(), maxLevel);
+			expCtrl.Ready(p1.preLevel, p1.preExp, staticActor._0024WgC(), staticActor._0024Fmd(), maxLevel);
 		}
-		bool flag = _1.preLevel == maxLevel;
+		bool flag = p1.preLevel == maxLevel;
 		m_needPlay = !flag;
 		if (flag)
 		{
@@ -93,9 +93,9 @@ public class ActorRewardBaseUIController : UIControllerBase
 		}
 	}
 
-	private void PlayLevelUp(bool _1)
+	private void PlayLevelUp(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			SetUIState("LevelUp", () =>
 			{
@@ -128,9 +128,9 @@ public class ActorRewardBaseUIController : UIControllerBase
 		return num;
 	}
 
-	private int GetLevelMaxExp(int _1)
+	private int GetLevelMaxExp(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataCharacterLevelInfo(_1)?.Exp ?? 0;
+		return ConfigDataLoader.Instance.GetConfigDataCharacterLevelInfo(p1)?.Exp ?? 0;
 	}
 
 	protected void SetExpFillCtrlResume()
@@ -149,15 +149,15 @@ public class ActorRewardBaseUIController : UIControllerBase
 		}
 	}
 
-	protected virtual void SetUIState(string _1, Action _1 = null)
+	protected virtual void SetUIState(string p1, Action p2 = null)
 	{
 	}
 
-	protected virtual void SetLevelText(int _1)
+	protected virtual void SetLevelText(int p1)
 	{
 	}
 
-	protected virtual void SetIconImage(int _1)
+	protected virtual void SetIconImage(int p1)
 	{
 	}
 }

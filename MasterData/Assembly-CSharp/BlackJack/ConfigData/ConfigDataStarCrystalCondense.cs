@@ -114,16 +114,16 @@ public sealed class ConfigDataStarCrystalCondense : IMessage<ConfigDataStarCryst
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataStarCrystalCondense(ConfigDataStarCrystalCondense _1)
+	public ConfigDataStarCrystalCondense(ConfigDataStarCrystalCondense p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SlotType_ = _1.SlotType_;
-		ConsumeItemID_ = _1.ConsumeItemID_;
-		NeedItems_ = _1.NeedItems_.Clone();
-		RandomPool_ = _1.RandomPool_.Clone();
-		SparkleAdd_ = _1.SparkleAdd_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SlotType_ = p1.SlotType_;
+		ConsumeItemID_ = p1.ConsumeItemID_;
+		NeedItems_ = p1.NeedItems_.Clone();
+		RandomPool_ = p1.RandomPool_.Clone();
+		SparkleAdd_ = p1.SparkleAdd_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,47 +133,47 @@ public sealed class ConfigDataStarCrystalCondense : IMessage<ConfigDataStarCryst
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataStarCrystalCondense);
+		return Equals(p1 as ConfigDataStarCrystalCondense);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataStarCrystalCondense _1)
+	public bool Equals(ConfigDataStarCrystalCondense p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SlotType != _1.SlotType)
+		if (SlotType != p1.SlotType)
 		{
 			return false;
 		}
-		if (ConsumeItemID != _1.ConsumeItemID)
+		if (ConsumeItemID != p1.ConsumeItemID)
 		{
 			return false;
 		}
-		if (!NeedItems_.Equals(_1.NeedItems_))
+		if (!NeedItems_.Equals(p1.NeedItems_))
 		{
 			return false;
 		}
-		if (!RandomPool_.Equals(_1.RandomPool_))
+		if (!RandomPool_.Equals(p1.RandomPool_))
 		{
 			return false;
 		}
-		if (SparkleAdd != _1.SparkleAdd)
+		if (SparkleAdd != p1.SparkleAdd)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,33 +212,33 @@ public sealed class ConfigDataStarCrystalCondense : IMessage<ConfigDataStarCryst
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SlotType != StarCrystalSlotType.StarCrystalSlotType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)SlotType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)SlotType);
 		}
 		if (ConsumeItemID != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ConsumeItemID);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ConsumeItemID);
 		}
-		NeedItems_.WriteTo(_1, _repeated_NeedItems_codec);
-		RandomPool_.WriteTo(_1, _repeated_RandomPool_codec);
+		NeedItems_.WriteTo(p1, _repeated_NeedItems_codec);
+		RandomPool_.WriteTo(p1, _repeated_RandomPool_codec);
 		if (SparkleAdd != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(SparkleAdd);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(SparkleAdd);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,28 +272,28 @@ public sealed class ConfigDataStarCrystalCondense : IMessage<ConfigDataStarCryst
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataStarCrystalCondense _1)
+	public void MergeFrom(ConfigDataStarCrystalCondense p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SlotType != StarCrystalSlotType.StarCrystalSlotType_None)
+		if (p1.SlotType != StarCrystalSlotType.StarCrystalSlotType_None)
 		{
-			SlotType = _1.SlotType;
+			SlotType = p1.SlotType;
 		}
-		if (_1.ConsumeItemID != 0)
+		if (p1.ConsumeItemID != 0)
 		{
-			ConsumeItemID = _1.ConsumeItemID;
+			ConsumeItemID = p1.ConsumeItemID;
 		}
 		if (NeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			NeedItems_ = CommonFields.TempItemInfos;
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 			if (NeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -305,12 +305,12 @@ public sealed class ConfigDataStarCrystalCondense : IMessage<ConfigDataStarCryst
 		}
 		else
 		{
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 		}
 		if (RandomPool_ == CommonFields.DefaultStarCrystalWeights)
 		{
 			RandomPool_ = CommonFields.TempStarCrystalWeights;
-			RandomPool_.Add(_1.RandomPool_);
+			RandomPool_.Add(p1.RandomPool_);
 			if (RandomPool_.Count != 0)
 			{
 				CommonFields.TempStarCrystalWeights = new RepeatedField<StarCrystalWeight>();
@@ -322,40 +322,40 @@ public sealed class ConfigDataStarCrystalCondense : IMessage<ConfigDataStarCryst
 		}
 		else
 		{
-			RandomPool_.Add(_1.RandomPool_);
+			RandomPool_.Add(p1.RandomPool_);
 		}
-		if (_1.SparkleAdd != 0)
+		if (p1.SparkleAdd != 0)
 		{
-			SparkleAdd = _1.SparkleAdd;
+			SparkleAdd = p1.SparkleAdd;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SlotType_ = (StarCrystalSlotType)_1.ReadEnum();
+				SlotType_ = (StarCrystalSlotType)p1.ReadEnum();
 				break;
 			case 32u:
-				ConsumeItemID = _1.ReadInt32();
+				ConsumeItemID = p1.ReadInt32();
 				break;
 			case 42u:
 				if (NeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					NeedItems_ = CommonFields.TempItemInfos;
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 					if (NeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -367,14 +367,14 @@ public sealed class ConfigDataStarCrystalCondense : IMessage<ConfigDataStarCryst
 				}
 				else
 				{
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 				}
 				break;
 			case 50u:
 				if (RandomPool_ == CommonFields.DefaultStarCrystalWeights)
 				{
 					RandomPool_ = CommonFields.TempStarCrystalWeights;
-					RandomPool_.AddEntriesFrom(_1, _repeated_RandomPool_codec);
+					RandomPool_.AddEntriesFrom(p1, _repeated_RandomPool_codec);
 					if (RandomPool_.Count != 0)
 					{
 						CommonFields.TempStarCrystalWeights = new RepeatedField<StarCrystalWeight>();
@@ -386,11 +386,11 @@ public sealed class ConfigDataStarCrystalCondense : IMessage<ConfigDataStarCryst
 				}
 				else
 				{
-					RandomPool_.AddEntriesFrom(_1, _repeated_RandomPool_codec);
+					RandomPool_.AddEntriesFrom(p1, _repeated_RandomPool_codec);
 				}
 				break;
 			case 56u:
-				SparkleAdd = _1.ReadInt32();
+				SparkleAdd = p1.ReadInt32();
 				break;
 			}
 		}

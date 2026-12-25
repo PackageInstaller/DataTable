@@ -71,13 +71,13 @@ public sealed class FishGameFinishReq : IMessage<FishGameFinishReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public FishGameFinishReq(FishGameFinishReq _1)
+	public FishGameFinishReq(FishGameFinishReq p1)
 		: this()
 	{
-		LevelId_ = _1.LevelId_;
-		Score_ = _1.Score_;
-		FishList_ = _1.FishList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LevelId_ = p1.LevelId_;
+		Score_ = p1.Score_;
+		FishList_ = p1.FishList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class FishGameFinishReq : IMessage<FishGameFinishReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FishGameFinishReq);
+		return Equals(p1 as FishGameFinishReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FishGameFinishReq _1)
+	public bool Equals(FishGameFinishReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (!FishList_.Equals(_1.FishList_))
+		if (!FishList_.Equals(p1.FishList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class FishGameFinishReq : IMessage<FishGameFinishReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(LevelId);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Score);
 		}
-		FishList_.WriteTo(_1, _repeated_FishList_codec);
+		FishList_.WriteTo(p1, _repeated_FishList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,43 +185,43 @@ public sealed class FishGameFinishReq : IMessage<FishGameFinishReq>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FishGameFinishReq _1)
+	public void MergeFrom(FishGameFinishReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.LevelId != 0)
+			if (p1.LevelId != 0)
 			{
-				LevelId = _1.LevelId;
+				LevelId = p1.LevelId;
 			}
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			FishList_.Add(_1.FishList_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			FishList_.Add(p1.FishList_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 16u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				FishList_.AddEntriesFrom(_1, _repeated_FishList_codec);
+				FishList_.AddEntriesFrom(p1, _repeated_FishList_codec);
 				break;
 			}
 		}

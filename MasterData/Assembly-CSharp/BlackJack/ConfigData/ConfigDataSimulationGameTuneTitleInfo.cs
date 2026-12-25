@@ -32,9 +32,11 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 
 	private int FamePointsBase_;
 
-	public const int VoiceFieldNumber = 6;
+	public const int WorldVoiceIdsFieldNumber = 6;
 
-	private string Voice_ = "";
+	private static readonly FieldCodec<int> _repeated_WorldVoiceIds_codec = FieldCodec.ForInt32(50u);
+
+	private RepeatedField<int> WorldVoiceIds_ = CommonFields.DefaultInts;
 
 	public const int ShowCondsFieldNumber = 7;
 
@@ -62,19 +64,15 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 
 	private string NameStrKey_ = "";
 
-	public const int WordStrKeyFieldNumber = 13;
-
-	private string WordStrKey_ = "";
-
-	public const int ShowCond1MsgStrKeyFieldNumber = 14;
+	public const int ShowCond1MsgStrKeyFieldNumber = 13;
 
 	private string ShowCond1MsgStrKey_ = "";
 
-	public const int ShowCond2MsgStrKeyFieldNumber = 15;
+	public const int ShowCond2MsgStrKeyFieldNumber = 14;
 
 	private string ShowCond2MsgStrKey_ = "";
 
-	public const int IntroductionStrKeyFieldNumber = 16;
+	public const int IntroductionStrKeyFieldNumber = 15;
 
 	private string IntroductionStrKey_ = "";
 
@@ -130,17 +128,7 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public string Voice
-	{
-		get
-		{
-			return Voice_;
-		}
-		set
-		{
-			Voice_ = ProtoPreconditions.CheckNotNull(value, "value");
-		}
-	}
+	public RepeatedField<int> WorldVoiceIds => WorldVoiceIds_;
 
 	[DebuggerNonUserCode]
 	public RepeatedField<SGShowCond> ShowConds => ShowConds_;
@@ -210,22 +198,7 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
-
-	[DebuggerNonUserCode]
-	public string WordStrKey
-	{
-		get
-		{
-			return WordStrKey_;
-		}
-		set
-		{
-			WordStrKey_ = ProtoPreconditions.CheckNotNull(value, "value");
-		}
-	}
-
-	public string Word => ConfigDataUtils._0024MGb(WordStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string ShowCond1MsgStrKey
@@ -240,7 +213,7 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 		}
 	}
 
-	public string ShowCond1Msg => ConfigDataUtils._0024MGb(ShowCond1MsgStrKey);
+	public string ShowCond1Msg => ConfigDataUtils._0024Shb(ShowCond1MsgStrKey);
 
 	[DebuggerNonUserCode]
 	public string ShowCond2MsgStrKey
@@ -255,7 +228,7 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 		}
 	}
 
-	public string ShowCond2Msg => ConfigDataUtils._0024MGb(ShowCond2MsgStrKey);
+	public string ShowCond2Msg => ConfigDataUtils._0024Shb(ShowCond2MsgStrKey);
 
 	[DebuggerNonUserCode]
 	public string IntroductionStrKey
@@ -270,7 +243,7 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 		}
 	}
 
-	public string Introduction => ConfigDataUtils._0024MGb(IntroductionStrKey);
+	public string Introduction => ConfigDataUtils._0024Shb(IntroductionStrKey);
 
 	public int SlotCount()
 	{
@@ -291,25 +264,24 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSimulationGameTuneTitleInfo(ConfigDataSimulationGameTuneTitleInfo _1)
+	public ConfigDataSimulationGameTuneTitleInfo(ConfigDataSimulationGameTuneTitleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockConds_ = _1.UnlockConds_.Clone();
-		Sort_ = _1.Sort_;
-		FamePointsBase_ = _1.FamePointsBase_;
-		Voice_ = _1.Voice_;
-		ShowConds_ = _1.ShowConds_.Clone();
-		Icon_ = _1.Icon_;
-		TotalTime_ = _1.TotalTime_;
-		WordSpeed_ = _1.WordSpeed_;
-		Animation_ = _1.Animation_;
-		NameStrKey_ = _1.NameStrKey_;
-		WordStrKey_ = _1.WordStrKey_;
-		ShowCond1MsgStrKey_ = _1.ShowCond1MsgStrKey_;
-		ShowCond2MsgStrKey_ = _1.ShowCond2MsgStrKey_;
-		IntroductionStrKey_ = _1.IntroductionStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockConds_ = p1.UnlockConds_.Clone();
+		Sort_ = p1.Sort_;
+		FamePointsBase_ = p1.FamePointsBase_;
+		WorldVoiceIds_ = p1.WorldVoiceIds_.Clone();
+		ShowConds_ = p1.ShowConds_.Clone();
+		Icon_ = p1.Icon_;
+		TotalTime_ = p1.TotalTime_;
+		WordSpeed_ = p1.WordSpeed_;
+		Animation_ = p1.Animation_;
+		NameStrKey_ = p1.NameStrKey_;
+		ShowCond1MsgStrKey_ = p1.ShowCond1MsgStrKey_;
+		ShowCond2MsgStrKey_ = p1.ShowCond2MsgStrKey_;
+		IntroductionStrKey_ = p1.IntroductionStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -319,83 +291,79 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSimulationGameTuneTitleInfo);
+		return Equals(p1 as ConfigDataSimulationGameTuneTitleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSimulationGameTuneTitleInfo _1)
+	public bool Equals(ConfigDataSimulationGameTuneTitleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!UnlockConds_.Equals(_1.UnlockConds_))
+		if (!UnlockConds_.Equals(p1.UnlockConds_))
 		{
 			return false;
 		}
-		if (Sort != _1.Sort)
+		if (Sort != p1.Sort)
 		{
 			return false;
 		}
-		if (FamePointsBase != _1.FamePointsBase)
+		if (FamePointsBase != p1.FamePointsBase)
 		{
 			return false;
 		}
-		if (Voice != _1.Voice)
+		if (!WorldVoiceIds_.Equals(p1.WorldVoiceIds_))
 		{
 			return false;
 		}
-		if (!ShowConds_.Equals(_1.ShowConds_))
+		if (!ShowConds_.Equals(p1.ShowConds_))
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (TotalTime != _1.TotalTime)
+		if (TotalTime != p1.TotalTime)
 		{
 			return false;
 		}
-		if (WordSpeed != _1.WordSpeed)
+		if (WordSpeed != p1.WordSpeed)
 		{
 			return false;
 		}
-		if (Animation != _1.Animation)
+		if (Animation != p1.Animation)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (WordStrKey != _1.WordStrKey)
+		if (ShowCond1MsgStrKey != p1.ShowCond1MsgStrKey)
 		{
 			return false;
 		}
-		if (ShowCond1MsgStrKey != _1.ShowCond1MsgStrKey)
+		if (ShowCond2MsgStrKey != p1.ShowCond2MsgStrKey)
 		{
 			return false;
 		}
-		if (ShowCond2MsgStrKey != _1.ShowCond2MsgStrKey)
+		if (IntroductionStrKey != p1.IntroductionStrKey)
 		{
 			return false;
 		}
-		if (IntroductionStrKey != _1.IntroductionStrKey)
-		{
-			return false;
-		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -415,10 +383,7 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 		{
 			num ^= FamePointsBase.GetHashCode();
 		}
-		if (Voice.Length != 0)
-		{
-			num ^= Voice.GetHashCode();
-		}
+		num ^= WorldVoiceIds_.GetHashCode();
 		num ^= ShowConds_.GetHashCode();
 		if (Icon.Length != 0)
 		{
@@ -439,10 +404,6 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 		if (NameStrKey.Length != 0)
 		{
 			num ^= NameStrKey.GetHashCode();
-		}
-		if (WordStrKey.Length != 0)
-		{
-			num ^= WordStrKey.GetHashCode();
 		}
 		if (ShowCond1MsgStrKey.Length != 0)
 		{
@@ -470,78 +431,69 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		UnlockConds_.WriteTo(_1, _repeated_UnlockConds_codec);
+		UnlockConds_.WriteTo(p1, _repeated_UnlockConds_codec);
 		if (Sort != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Sort);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Sort);
 		}
 		if (FamePointsBase != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(FamePointsBase);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(FamePointsBase);
 		}
-		if (Voice.Length != 0)
-		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Voice);
-		}
-		ShowConds_.WriteTo(_1, _repeated_ShowConds_codec);
+		WorldVoiceIds_.WriteTo(p1, _repeated_WorldVoiceIds_codec);
+		ShowConds_.WriteTo(p1, _repeated_ShowConds_codec);
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(66);
+			p1.WriteString(Icon);
 		}
 		if (TotalTime != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(TotalTime);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(TotalTime);
 		}
 		if (WordSpeed != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(WordSpeed);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(WordSpeed);
 		}
 		if (Animation.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(Animation);
+			p1.WriteRawTag(90);
+			p1.WriteString(Animation);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(NameStrKey);
-		}
-		if (WordStrKey.Length != 0)
-		{
-			_1.WriteRawTag(106);
-			_1.WriteString(WordStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(NameStrKey);
 		}
 		if (ShowCond1MsgStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(ShowCond1MsgStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(ShowCond1MsgStrKey);
 		}
 		if (ShowCond2MsgStrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(ShowCond2MsgStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(ShowCond2MsgStrKey);
 		}
 		if (IntroductionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(IntroductionStrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(IntroductionStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -562,10 +514,7 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 		{
 			num += 1 + CodedOutputStream.ComputeInt32Size(FamePointsBase);
 		}
-		if (Voice.Length != 0)
-		{
-			num += 1 + CodedOutputStream.ComputeStringSize(Voice);
-		}
+		num += WorldVoiceIds_.CalculateSize(_repeated_WorldVoiceIds_codec);
 		num += ShowConds_.CalculateSize(_repeated_ShowConds_codec);
 		if (Icon.Length != 0)
 		{
@@ -587,10 +536,6 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 		{
 			num += 1 + CodedOutputStream.ComputeStringSize(NameStrKey);
 		}
-		if (WordStrKey.Length != 0)
-		{
-			num += 1 + CodedOutputStream.ComputeStringSize(WordStrKey);
-		}
 		if (ShowCond1MsgStrKey.Length != 0)
 		{
 			num += 1 + CodedOutputStream.ComputeStringSize(ShowCond1MsgStrKey);
@@ -601,7 +546,7 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 		}
 		if (IntroductionStrKey.Length != 0)
 		{
-			num += 2 + CodedOutputStream.ComputeStringSize(IntroductionStrKey);
+			num += 1 + CodedOutputStream.ComputeStringSize(IntroductionStrKey);
 		}
 		if (_unknownFields != null)
 		{
@@ -611,20 +556,20 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSimulationGameTuneTitleInfo _1)
+	public void MergeFrom(ConfigDataSimulationGameTuneTitleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (UnlockConds_ == CommonFields.DefaultSGUnLockConds)
 		{
 			UnlockConds_ = CommonFields.TempSGUnLockConds;
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 			if (UnlockConds_.Count != 0)
 			{
 				CommonFields.TempSGUnLockConds = new RepeatedField<SGUnLockCond>();
@@ -636,24 +581,37 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 		}
 		else
 		{
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 		}
-		if (_1.Sort != 0)
+		if (p1.Sort != 0)
 		{
-			Sort = _1.Sort;
+			Sort = p1.Sort;
 		}
-		if (_1.FamePointsBase != 0)
+		if (p1.FamePointsBase != 0)
 		{
-			FamePointsBase = _1.FamePointsBase;
+			FamePointsBase = p1.FamePointsBase;
 		}
-		if (_1.Voice.Length != 0)
+		if (WorldVoiceIds_ == CommonFields.DefaultInts)
 		{
-			Voice = _1.Voice;
+			WorldVoiceIds_ = CommonFields.TempInts;
+			WorldVoiceIds_.Add(p1.WorldVoiceIds_);
+			if (WorldVoiceIds_.Count != 0)
+			{
+				CommonFields.TempInts = new RepeatedField<int>();
+			}
+			else
+			{
+				WorldVoiceIds_ = CommonFields.DefaultInts;
+			}
+		}
+		else
+		{
+			WorldVoiceIds_.Add(p1.WorldVoiceIds_);
 		}
 		if (ShowConds_ == CommonFields.DefaultSGShowConds)
 		{
 			ShowConds_ = CommonFields.TempSGShowConds;
-			ShowConds_.Add(_1.ShowConds_);
+			ShowConds_.Add(p1.ShowConds_);
 			if (ShowConds_.Count != 0)
 			{
 				CommonFields.TempSGShowConds = new RepeatedField<SGShowCond>();
@@ -665,66 +623,62 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 		}
 		else
 		{
-			ShowConds_.Add(_1.ShowConds_);
+			ShowConds_.Add(p1.ShowConds_);
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.TotalTime != 0)
+		if (p1.TotalTime != 0)
 		{
-			TotalTime = _1.TotalTime;
+			TotalTime = p1.TotalTime;
 		}
-		if (_1.WordSpeed != 0)
+		if (p1.WordSpeed != 0)
 		{
-			WordSpeed = _1.WordSpeed;
+			WordSpeed = p1.WordSpeed;
 		}
-		if (_1.Animation.Length != 0)
+		if (p1.Animation.Length != 0)
 		{
-			Animation = _1.Animation;
+			Animation = p1.Animation;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.WordStrKey.Length != 0)
+		if (p1.ShowCond1MsgStrKey.Length != 0)
 		{
-			WordStrKey = _1.WordStrKey;
+			ShowCond1MsgStrKey = p1.ShowCond1MsgStrKey;
 		}
-		if (_1.ShowCond1MsgStrKey.Length != 0)
+		if (p1.ShowCond2MsgStrKey.Length != 0)
 		{
-			ShowCond1MsgStrKey = _1.ShowCond1MsgStrKey;
+			ShowCond2MsgStrKey = p1.ShowCond2MsgStrKey;
 		}
-		if (_1.ShowCond2MsgStrKey.Length != 0)
+		if (p1.IntroductionStrKey.Length != 0)
 		{
-			ShowCond2MsgStrKey = _1.ShowCond2MsgStrKey;
+			IntroductionStrKey = p1.IntroductionStrKey;
 		}
-		if (_1.IntroductionStrKey.Length != 0)
-		{
-			IntroductionStrKey = _1.IntroductionStrKey;
-		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (UnlockConds_ == CommonFields.DefaultSGUnLockConds)
 				{
 					UnlockConds_ = CommonFields.TempSGUnLockConds;
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 					if (UnlockConds_.Count != 0)
 					{
 						CommonFields.TempSGUnLockConds = new RepeatedField<SGUnLockCond>();
@@ -736,23 +690,40 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 				}
 				else
 				{
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 				}
 				break;
 			case 32u:
-				Sort = _1.ReadInt32();
+				Sort = p1.ReadInt32();
 				break;
 			case 40u:
-				FamePointsBase = _1.ReadInt32();
+				FamePointsBase = p1.ReadInt32();
 				break;
+			case 48u:
 			case 50u:
-				Voice = string.Intern(_1.ReadString());
+				if (WorldVoiceIds_ == CommonFields.DefaultInts)
+				{
+					WorldVoiceIds_ = CommonFields.TempInts;
+					WorldVoiceIds_.AddEntriesFrom(p1, _repeated_WorldVoiceIds_codec);
+					if (WorldVoiceIds_.Count != 0)
+					{
+						CommonFields.TempInts = new RepeatedField<int>();
+					}
+					else
+					{
+						WorldVoiceIds_ = CommonFields.DefaultInts;
+					}
+				}
+				else
+				{
+					WorldVoiceIds_.AddEntriesFrom(p1, _repeated_WorldVoiceIds_codec);
+				}
 				break;
 			case 58u:
 				if (ShowConds_ == CommonFields.DefaultSGShowConds)
 				{
 					ShowConds_ = CommonFields.TempSGShowConds;
-					ShowConds_.AddEntriesFrom(_1, _repeated_ShowConds_codec);
+					ShowConds_.AddEntriesFrom(p1, _repeated_ShowConds_codec);
 					if (ShowConds_.Count != 0)
 					{
 						CommonFields.TempSGShowConds = new RepeatedField<SGShowCond>();
@@ -764,35 +735,32 @@ public sealed class ConfigDataSimulationGameTuneTitleInfo : IMessage<ConfigDataS
 				}
 				else
 				{
-					ShowConds_.AddEntriesFrom(_1, _repeated_ShowConds_codec);
+					ShowConds_.AddEntriesFrom(p1, _repeated_ShowConds_codec);
 				}
 				break;
 			case 66u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 72u:
-				TotalTime = _1.ReadInt32();
+				TotalTime = p1.ReadInt32();
 				break;
 			case 80u:
-				WordSpeed = _1.ReadInt32();
+				WordSpeed = p1.ReadInt32();
 				break;
 			case 90u:
-				Animation = string.Intern(_1.ReadString());
+				Animation = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				WordStrKey = string.Intern(_1.ReadString());
+				ShowCond1MsgStrKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				ShowCond1MsgStrKey = string.Intern(_1.ReadString());
+				ShowCond2MsgStrKey = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				ShowCond2MsgStrKey = string.Intern(_1.ReadString());
-				break;
-			case 130u:
-				IntroductionStrKey = string.Intern(_1.ReadString());
+				IntroductionStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -16,7 +16,7 @@ public class SouShenBattleClientManager : Singleton<SouShenBattleClientManager>
 	{
 		m_cardDic = new Dictionary<int, BattleSouShenCard>();
 		m_allTeamHandCard = new Dictionary<ControllerId, List<int>>();
-		Singleton<EventManager>.Instance._0024QNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, OnFormationEnd);
+		Singleton<EventManager>.Instance._0024Wob<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, OnFormationEnd);
 		ActiveHandCardControllerId = ControllerId.ControllerId_AttackPlayer0;
 	}
 
@@ -24,91 +24,91 @@ public class SouShenBattleClientManager : Singleton<SouShenBattleClientManager>
 	{
 		m_cardDic = null;
 		m_allTeamHandCard = null;
-		Singleton<EventManager>.Instance._0024tNb<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, OnFormationEnd);
+		Singleton<EventManager>.Instance._0024zob<BattleTeamPlayer>(EventID.Formation_OnTeamFormationEnd, OnFormationEnd);
 		ActiveHandCardControllerId = ControllerId.ControllerId_AttackPlayer0;
 	}
 
-	public void AddCardToHand(ControllerId _1, int _1)
+	public void AddCardToHand(ControllerId p1, int p2)
 	{
-		BattleSouShenCard value = BattleStaticVar.mainBattle._0024bVC(_1, _1);
-		m_cardDic.set_Item(_1, value);
-		if (!m_allTeamHandCard.ContainsKey(_1))
+		BattleSouShenCard value = BattleStaticVar.mainBattle._0024BWC(p1, p2);
+		m_cardDic.set_Item(p2, value);
+		if (!m_allTeamHandCard.ContainsKey(p1))
 		{
-			m_allTeamHandCard.Add(_1, new List<int>());
+			m_allTeamHandCard.Add(p1, new List<int>());
 		}
-		if (m_allTeamHandCard.get_Item(_1).Contains(_1))
+		if (m_allTeamHandCard.get_Item(p1).Contains(p2))
 		{
-			Debug.LogError("重复添加卡牌 cardInstanceId:" + _1);
+			Debug.LogError("重复添加卡牌 cardInstanceId:" + p2);
 		}
 		else
 		{
-			m_allTeamHandCard.get_Item(_1).Add(_1);
+			m_allTeamHandCard.get_Item(p1).Add(p2);
 		}
 	}
 
-	public void AddCardsToHand(ControllerId _1, List<int> _1)
+	public void AddCardsToHand(ControllerId p1, List<int> p2)
 	{
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			AddCardToHand(_1, item);
+			AddCardToHand(p1, item);
 		}
 	}
 
-	public void AddCardsToHand(ControllerId _1, List<BattleSouShenCard> _1)
+	public void AddCardsToHand(ControllerId p1, List<BattleSouShenCard> p2)
 	{
-		foreach (BattleSouShenCard item in _1)
+		foreach (BattleSouShenCard item in p2)
 		{
-			AddCardToHand(_1, item._0024sLA());
+			AddCardToHand(p1, item._0024imA());
 		}
 	}
 
-	public void RemoveCardFromHand(ControllerId _1, int _1)
+	public void RemoveCardFromHand(ControllerId p1, int p2)
 	{
-		if (!m_allTeamHandCard.ContainsKey(_1))
+		if (!m_allTeamHandCard.ContainsKey(p1))
 		{
-			Debug.LogError("移除不存在的卡牌 cardInstanceId:" + _1);
+			Debug.LogError("移除不存在的卡牌 cardInstanceId:" + p2);
 		}
-		else if (!m_allTeamHandCard.get_Item(_1).Contains(_1))
+		else if (!m_allTeamHandCard.get_Item(p1).Contains(p2))
 		{
-			Debug.LogError("移除不存在的卡牌 cardInstanceId:" + _1);
+			Debug.LogError("移除不存在的卡牌 cardInstanceId:" + p2);
 		}
 		else
 		{
-			m_allTeamHandCard.get_Item(_1).Remove(_1);
+			m_allTeamHandCard.get_Item(p1).Remove(p2);
 		}
 	}
 
-	public void RemoveCardsFromHand(ControllerId _1, List<int> _1)
+	public void RemoveCardsFromHand(ControllerId p1, List<int> p2)
 	{
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			RemoveCardFromHand(_1, item);
+			RemoveCardFromHand(p1, item);
 		}
 	}
 
-	public void RemoveCardsFromHand(ControllerId _1, List<BattleSouShenCard> _1)
+	public void RemoveCardsFromHand(ControllerId p1, List<BattleSouShenCard> p2)
 	{
-		foreach (BattleSouShenCard item in _1)
+		foreach (BattleSouShenCard item in p2)
 		{
-			RemoveCardFromHand(_1, item._0024sLA());
+			RemoveCardFromHand(p1, item._0024imA());
 		}
 	}
 
-	public List<int> GetHandCardList(ControllerId _1)
+	public List<int> GetHandCardList(ControllerId p1)
 	{
-		if (!m_allTeamHandCard.TryGetValue(_1, out var value))
+		if (!m_allTeamHandCard.TryGetValue(p1, out var value))
 		{
 			return new List<int>();
 		}
 		return value;
 	}
 
-	public int IndexOfHandCard(ControllerId _1, int _1)
+	public int IndexOfHandCard(ControllerId p1, int p2)
 	{
-		return GetHandCardList(_1).IndexOf(_1);
+		return GetHandCardList(p1).IndexOf(p2);
 	}
 
-	private void OnFormationEnd(BattleTeamPlayer _1)
+	private void OnFormationEnd(BattleTeamPlayer p1)
 	{
 	}
 
@@ -116,30 +116,30 @@ public class SouShenBattleClientManager : Singleton<SouShenBattleClientManager>
 	{
 		m_cardDic.Clear();
 		m_allTeamHandCard.Clear();
-		foreach (BattleSouShenCard item in BattleStaticVar.mainBattle._0024aVC(ControllerId.ControllerId_AttackPlayer0))
+		foreach (BattleSouShenCard item in BattleStaticVar.mainBattle._0024AWC(ControllerId.ControllerId_AttackPlayer0))
 		{
-			AddCardToHand(ControllerId.ControllerId_AttackPlayer0, item._0024sLA());
+			AddCardToHand(ControllerId.ControllerId_AttackPlayer0, item._0024imA());
 		}
-		foreach (BattleSouShenCard item2 in BattleStaticVar.mainBattle._0024aVC(ControllerId.ControllerId_DefendPlayer0))
+		foreach (BattleSouShenCard item2 in BattleStaticVar.mainBattle._0024AWC(ControllerId.ControllerId_DefendPlayer0))
 		{
-			AddCardToHand(ControllerId.ControllerId_DefendPlayer0, item2._0024sLA());
+			AddCardToHand(ControllerId.ControllerId_DefendPlayer0, item2._0024imA());
 		}
 	}
 
-	public void SetActiveHandCardController(ControllerId _1)
+	public void SetActiveHandCardController(ControllerId p1)
 	{
-		ActiveHandCardControllerId = _1;
+		ActiveHandCardControllerId = p1;
 	}
 
-	public void BatchReplaceHandCard(ControllerId _1, List<BattleSouShenCard> _1, List<BattleSouShenCard> _1)
+	public void BatchReplaceHandCard(ControllerId p1, List<BattleSouShenCard> p2, List<BattleSouShenCard> p3)
 	{
-		foreach (BattleSouShenCard item in _1)
+		foreach (BattleSouShenCard item in p2)
 		{
-			RemoveCardFromHand(_1, item._0024sLA());
+			RemoveCardFromHand(p1, item._0024imA());
 		}
-		foreach (BattleSouShenCard item2 in _1)
+		foreach (BattleSouShenCard item2 in p3)
 		{
-			AddCardToHand(_1, item2._0024sLA());
+			AddCardToHand(p1, item2._0024imA());
 		}
 	}
 }

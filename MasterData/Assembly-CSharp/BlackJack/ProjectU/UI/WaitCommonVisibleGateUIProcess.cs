@@ -7,10 +7,10 @@ public class WaitCommonVisibleGateUIProcess : UIProcess
 {
 	private readonly UITaskBase m_owner;
 
-	public WaitCommonVisibleGateUIProcess(UITaskBase _1, ProcessExecMode _1)
-		: base(_1)
+	public WaitCommonVisibleGateUIProcess(UITaskBase p1, ProcessExecMode p2)
+		: base(p2)
 	{
-		m_owner = _1;
+		m_owner = p1;
 	}
 
 	protected override void OnStart()

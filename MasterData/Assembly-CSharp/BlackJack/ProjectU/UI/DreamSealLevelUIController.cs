@@ -50,7 +50,7 @@ public sealed class DreamSealLevelUIController : UIControllerBase
 		m_LvItemLst.Add(GameObjectUtility.AddControllerToGameObject<DreamSealLevelItemCtrl>(m_LvItemObj3));
 	}
 
-	public void Show(ConfigDataHalloweenLevelGroup _1)
+	public void Show(ConfigDataHalloweenLevelGroup p1)
 	{
 		Dictionary<int, ConfigDataHalloweenLevel> allConfigDataHalloweenLevel = ConfigDataLoader.Instance.GetAllConfigDataHalloweenLevel();
 		int num = 0;
@@ -60,10 +60,10 @@ public sealed class DreamSealLevelUIController : UIControllerBase
 			{
 				break;
 			}
-			if (lv.Value.GroupId == _1.ID)
+			if (lv.Value.GroupId == p1.ID)
 			{
 				DreamSealLevelItemCtrl dreamSealLevelItemCtrl = m_LvItemLst.get_Item(num);
-				dreamSealLevelItemCtrl.ShowLevel(_1, lv.Value);
+				dreamSealLevelItemCtrl.ShowLevel(p1, lv.Value);
 				dreamSealLevelItemCtrl.OnClick = () =>
 				{
 					StartLevel(lv.Value);
@@ -71,36 +71,36 @@ public sealed class DreamSealLevelUIController : UIControllerBase
 				num++;
 			}
 		}
-		GroupCfg = _1;
-		m_txtTitle.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DreamSealTitle) + _1.Name;
+		GroupCfg = p1;
+		m_txtTitle.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_DreamSealTitle) + p1.Name;
 		LevelStarting = false;
 	}
 
-	private void StartLevel(ConfigDataHalloweenLevel _1)
+	private void StartLevel(ConfigDataHalloweenLevel p1)
 	{
 		if (LevelStarting)
 		{
 			return;
 		}
-		if (PlayerContext.GamePlayer._0024uxd().Contains(_1.ID))
+		if (PlayerContext.GamePlayer._0024wyd().Contains(p1.ID))
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DreamSealReplay), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_DreamSealReplay), () =>
 			{
-				new DreamSealStartBattleNetTask(_1.ID).Start();
+				new DreamSealStartBattleNetTask(p1.ID).Start();
 			}, () =>
 			{
 			});
 			return;
 		}
-		if (PlayerContext.GamePlayer._0024Qtd(_1.NeedItemId, ItemType.ItemType_Material) <= 0)
+		if (PlayerContext.GamePlayer._0024Sud(p1.NeedItemId, ItemType.ItemType_Material) <= 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HalloweenTicket));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_HalloweenTicket));
 			return;
 		}
 		LevelStarting = true;
-		m_mainCtrl.m_fusfxCtrl.ShowLevel(GroupCfg, _1, () =>
+		m_mainCtrl.m_fusfxCtrl.ShowLevel(GroupCfg, p1, () =>
 		{
-			new DreamSealStartBattleNetTask(_1.ID).Start();
+			new DreamSealStartBattleNetTask(p1.ID).Start();
 			LevelStarting = false;
 		});
 	}

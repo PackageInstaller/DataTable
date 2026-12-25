@@ -7,12 +7,12 @@ using BlackJack.ProjectU.Common.OperatorLog;
 
 namespace BlackJack.ProjectU.Common.Components.Base;
 
-public abstract class GamePlayerCompULRBoxBase(IGamePlayerCompOwner _1) : GamePlayerCompBase(_1), IGamePlayerCompULRBoxBase, IGamePlayerComp, IGamePlayerULRBoxBase, IGameEventPipeListener
+public abstract class GamePlayerCompULRBoxBase(IGamePlayerCompOwner p1) : GamePlayerCompBase(p1), IGamePlayerCompULRBoxBase, IGamePlayerComp, IGamePlayerULRBoxBase, IGameEventPipeListener
 {
 	[CompilerGenerated]
-	private Action<int, bool> _0024HQb;
+	private Action<int, bool> _0024erb;
 
-	private IULRBoxDataContainerBase _0024iQb;
+	private IULRBoxDataContainerBase _0024Erb;
 
 	protected IGamePlayerCompBasicCtxBase m_compBasicCtxBase;
 
@@ -35,26 +35,26 @@ public abstract class GamePlayerCompULRBoxBase(IGamePlayerCompOwner _1) : GamePl
 		[CompilerGenerated]
 		add
 		{
-			Action<int, bool> action = _0024HQb;
+			Action<int, bool> action = _0024erb;
 			Action<int, bool> action2;
 			do
 			{
 				action2 = action;
 				Action<int, bool> value2 = (Action<int, bool>)Delegate.Combine(action2, value);
-				action = Interlocked.CompareExchange(ref _0024HQb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024erb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
 		[CompilerGenerated]
 		remove
 		{
-			Action<int, bool> action = _0024HQb;
+			Action<int, bool> action = _0024erb;
 			Action<int, bool> action2;
 			do
 			{
 				action2 = action;
 				Action<int, bool> value2 = (Action<int, bool>)Delegate.Remove(action2, value);
-				action = Interlocked.CompareExchange(ref _0024HQb, value2, action2);
+				action = Interlocked.CompareExchange(ref _0024erb, value2, action2);
 			}
 			while ((object)action != action2);
 		}
@@ -71,74 +71,74 @@ public abstract class GamePlayerCompULRBoxBase(IGamePlayerCompOwner _1) : GamePl
 		{
 			return false;
 		}
-		_0024iQb = _0024fQB()._0024lQd();
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
-		m_compPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compGameFunBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compConditionBase = _0024fQB()._0024ypD<IGamePlayerCompConditionBase>("Condition");
-		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
-		m_compPipeBase._0024PsD(this);
-		m_compBagBase._0024BHD((BagItem bagItem) =>
+		_0024Erb = _0024NrB()._0024nRd();
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compBagBase = _0024NrB()._0024aQD<IGamePlayerCompBagBase>("Bag");
+		m_compPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compGameFunBase = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compConditionBase = _0024NrB()._0024aQD<IGamePlayerCompConditionBase>("Condition");
+		m_operateLog = _0024NrB()._0024bQD().GetOperateLog();
+		m_compPipeBase._0024RtD(this);
+		m_compBagBase._0024DID((BagItem p1) =>
 		{
-			if (bagItem != null && bagItem.ItemConfig.FunParams.Count == 1)
+			if (p1 != null && p1.ItemConfig.FunParams.Count == 1)
 			{
-				int num = bagItem.ItemConfig.FunParams.get_Item(0);
-				if (ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(num) != null)
+				int p2 = p1.ItemConfig.FunParams.get_Item(0);
+				if (ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(p2) != null)
 				{
-					_0024Opc(num, bagItem.m_itemId);
+					_0024Iqc(p2, p1.m_itemId);
 				}
 			}
 		}, ItemType.ItemType_ULRBoxItem, 0);
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override bool _0024Kvd()
+	public override bool _0024Mwd()
 	{
-		if (!base._0024Kvd())
+		if (!base._0024Mwd())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override void _0024ZVd()
+	public override void _0024Bxd()
 	{
-		base._0024ZVd();
+		base._0024Bxd();
 		if (m_compBagBase == null)
 		{
 			return;
 		}
-		m_compBagBase._0024cHD((BagItem bagItem) =>
+		m_compBagBase._0024eID((BagItem p1) =>
 		{
-			if (bagItem != null && bagItem.ItemConfig.FunParams.Count == 1)
+			if (p1 != null && p1.ItemConfig.FunParams.Count == 1)
 			{
-				int num = bagItem.ItemConfig.FunParams.get_Item(0);
-				if (ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(num) != null)
+				int p2 = p1.ItemConfig.FunParams.get_Item(0);
+				if (ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(p2) != null)
 				{
-					_0024Opc(num, bagItem.m_itemId);
+					_0024Iqc(p2, p1.m_itemId);
 				}
 			}
 		}, ItemType.ItemType_ULRBoxItem, 0);
 	}
 
-	public bool _0024LPe(int _1, int _1)
+	public bool _0024Are(int p1, int p2)
 	{
-		ULRBoxInfo uLRBoxInfo = _0024iQb._0024dKE(_1);
+		ULRBoxInfo uLRBoxInfo = _0024Erb._0024ULE(p1);
 		if (uLRBoxInfo == null)
 		{
 			return false;
 		}
-		int num = uLRBoxInfo._0024tMb();
+		int num = uLRBoxInfo._0024znb();
 		if (num <= 0)
 		{
 			return false;
@@ -148,22 +148,22 @@ public abstract class GamePlayerCompULRBoxBase(IGamePlayerCompOwner _1) : GamePl
 		{
 			return false;
 		}
-		return configDataUnrealSeaSetting.ActivityID == _1;
+		return configDataUnrealSeaSetting.ActivityID == p2;
 	}
 
-	public ULRBoxInfo _0024mPe(int _1)
+	public ULRBoxInfo _0024bre(int p1)
 	{
-		return _0024iQb._0024dKE(_1);
+		return _0024Erb._0024ULE(p1);
 	}
 
-	protected void _0024mpc()
+	protected void _0024gqc()
 	{
 		m_waitUnlockOfCondition.Clear();
 		m_waitUnlockOfItem.Clear();
 		foreach (KeyValuePair<int, ConfigDataULRBoxInfo> item in ConfigDataLoader.Instance.GetAllConfigDataULRBoxInfo())
 		{
 			ConfigDataULRBoxInfo value = item.Value;
-			if (_0024iQb._0024dKE(value.ID) == null)
+			if (_0024Erb._0024ULE(value.ID) == null)
 			{
 				if (value.NeedListenEvent())
 				{
@@ -181,29 +181,29 @@ public abstract class GamePlayerCompULRBoxBase(IGamePlayerCompOwner _1) : GamePl
 		}
 	}
 
-	protected bool _0024Mpc()
+	protected bool _0024Gqc()
 	{
-		int ;
-		return m_compGameFunBase._0024bUD(GameFunctionType.GameFunctionType_ULRBox, out );
+		int p;
+		return m_compGameFunBase._0024dVD(GameFunctionType.GameFunctionType_ULRBox, out p);
 	}
 
-	protected bool _0024npc(ConfigDataULRBoxInfo _1)
+	protected bool _0024hqc(ConfigDataULRBoxInfo p1)
 	{
-		if (_1 == null || _1.NormalUnlockConds.Count == 0)
+		if (p1 == null || p1.NormalUnlockConds.Count == 0)
 		{
 			return false;
 		}
-		int _2;
-		return m_compConditionBase._0024aPD(_1.NormalUnlockConds, out _2);
+		int p2;
+		return m_compConditionBase._0024cQD(p1.NormalUnlockConds, out p2);
 	}
 
-	private void _0024Npc(int _1)
+	private void _0024Hqc(int p1)
 	{
-		m_waitUnlockOfCondition.Remove(_1);
+		m_waitUnlockOfCondition.Remove(p1);
 		List<int> list = new List<int>();
 		foreach (KeyValuePair<int, ConfigDataULRBoxInfo> item in m_waitUnlockOfItem)
 		{
-			if (item.Value.ID == _1)
+			if (item.Value.ID == p1)
 			{
 				list.Add(item.Key);
 			}
@@ -214,7 +214,7 @@ public abstract class GamePlayerCompULRBoxBase(IGamePlayerCompOwner _1) : GamePl
 		}
 	}
 
-	private void _0024opc()
+	private void _0024iqc()
 	{
 		if (m_waitUnlockOfCondition.Count == 0)
 		{
@@ -224,70 +224,70 @@ public abstract class GamePlayerCompULRBoxBase(IGamePlayerCompOwner _1) : GamePl
 		m_waitUnlockOfCondition.Values.CopyTo(array, 0);
 		foreach (ConfigDataULRBoxInfo configDataULRBoxInfo in array)
 		{
-			if (!_0024npc(configDataULRBoxInfo))
+			if (!_0024hqc(configDataULRBoxInfo))
 			{
 				continue;
 			}
-			ULRBoxInfo uLRBoxInfo = _0024iQb._0024DKE(configDataULRBoxInfo.ID, m_compBasicCtxBase._0024NTd(), _1: false);
+			ULRBoxInfo uLRBoxInfo = _0024Erb._0024vLE(configDataULRBoxInfo.ID, m_compBasicCtxBase._0024PUd(), p3: false);
 			if (uLRBoxInfo != null)
 			{
-				_0024gQB("[ULRBox] unlock box:{0} unlock time:{1} ULRVersion:{2}", uLRBoxInfo.BoxId, uLRBoxInfo.UnlockDate, uLRBoxInfo.ULRVersion);
-				_0024Npc(configDataULRBoxInfo.ID);
-				m_compPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ULRBoxUpgrade, uLRBoxInfo.BoxId));
-				if (_0024HQb != null)
+				_0024OrB("[ULRBox] unlock box:{0} unlock time:{1} ULRVersion:{2}", uLRBoxInfo.BoxId, uLRBoxInfo.UnlockDate, uLRBoxInfo.ULRVersion);
+				_0024Hqc(configDataULRBoxInfo.ID);
+				m_compPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.ULRBoxUpgrade, uLRBoxInfo.BoxId));
+				if (_0024erb != null)
 				{
-					_0024HQb(uLRBoxInfo.BoxId, arg2: false);
+					_0024erb(uLRBoxInfo.BoxId, arg2: false);
 				}
 			}
 		}
 	}
 
-	private void _0024Opc(int _1, int _1)
+	private void _0024Iqc(int p1, int p2)
 	{
-		ULRBoxInfo uLRBoxInfo = _0024iQb._0024dKE(_1);
+		ULRBoxInfo uLRBoxInfo = _0024Erb._0024ULE(p1);
 		if (uLRBoxInfo != null)
 		{
-			if (!uLRBoxInfo.ULRVersion && uLRBoxInfo.BoxConf.CanUseItemUnlockULRVersion(_1))
+			if (!uLRBoxInfo.ULRVersion && uLRBoxInfo.BoxConf.CanUseItemUnlockULRVersion(p2))
 			{
-				_0024iQb._0024eKE(_1);
-				if (_0024HQb != null)
+				_0024Erb._0024VLE(p1);
+				if (_0024erb != null)
 				{
-					_0024HQb(uLRBoxInfo.BoxId, arg2: false);
+					_0024erb(uLRBoxInfo.BoxId, arg2: false);
 				}
-				m_compPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ULRBoxUpgrade, uLRBoxInfo.BoxId, 1));
-				_0024gQB("[ULRBox] upgrage box:{0} unlock time:{1} ULRVersion:{2}", uLRBoxInfo.BoxId, uLRBoxInfo.UnlockDate, uLRBoxInfo.ULRVersion);
+				m_compPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.ULRBoxUpgrade, uLRBoxInfo.BoxId, 1));
+				_0024OrB("[ULRBox] upgrage box:{0} unlock time:{1} ULRVersion:{2}", uLRBoxInfo.BoxId, uLRBoxInfo.UnlockDate, uLRBoxInfo.ULRVersion);
 			}
 			return;
 		}
 		ConfigDataULRBoxInfo value = null;
-		if (!m_waitUnlockOfItem.TryGetValue(_1, out value))
+		if (!m_waitUnlockOfItem.TryGetValue(p2, out value))
 		{
 			return;
 		}
 		uLRBoxInfo = null;
-		if (value.CanUseItemUnlockULRVersion(_1))
+		if (value.CanUseItemUnlockULRVersion(p2))
 		{
-			uLRBoxInfo = _0024iQb._0024DKE(_1, m_compBasicCtxBase._0024NTd(), _1: true);
+			uLRBoxInfo = _0024Erb._0024vLE(p1, m_compBasicCtxBase._0024PUd(), p3: true);
 		}
-		else if (value.CanUseItemUnlockNormalVersion(_1))
+		else if (value.CanUseItemUnlockNormalVersion(p2))
 		{
-			uLRBoxInfo = _0024iQb._0024DKE(_1, m_compBasicCtxBase._0024NTd(), _1: false);
+			uLRBoxInfo = _0024Erb._0024vLE(p1, m_compBasicCtxBase._0024PUd(), p3: false);
 		}
 		if (uLRBoxInfo != null)
 		{
-			if (_0024HQb != null)
+			if (_0024erb != null)
 			{
-				_0024HQb(uLRBoxInfo.BoxId, arg2: false);
+				_0024erb(uLRBoxInfo.BoxId, arg2: false);
 			}
-			m_compPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.ULRBoxUpgrade, uLRBoxInfo.BoxId));
-			_0024gQB("[ULRBox] unlock box:{0} unlock time:{1} ULRVersion:{2}", uLRBoxInfo.BoxId, uLRBoxInfo.UnlockDate, uLRBoxInfo.ULRVersion);
-			_0024Npc(uLRBoxInfo.BoxId);
+			m_compPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.ULRBoxUpgrade, uLRBoxInfo.BoxId));
+			_0024OrB("[ULRBox] unlock box:{0} unlock time:{1} ULRVersion:{2}", uLRBoxInfo.BoxId, uLRBoxInfo.UnlockDate, uLRBoxInfo.ULRVersion);
+			_0024Hqc(uLRBoxInfo.BoxId);
 		}
 	}
 
 	public EventCategory GetCategoryMask()
 	{
-		return EventPipeHelper._0024Ehb()._0024ghb(GetSupportEventIds());
+		return EventPipeHelper._0024KHb()._0024mHb(GetSupportEventIds());
 	}
 
 	public virtual List<GameEventIdDefine> GetSupportEventIds()
@@ -299,44 +299,44 @@ public abstract class GamePlayerCompULRBoxBase(IGamePlayerCompOwner _1) : GamePl
 		};
 	}
 
-	public virtual void OnEvent(GameEvent _1)
+	public virtual void OnEvent(GameEvent p1)
 	{
-		switch (_1.m_eventId)
+		switch (p1.m_eventId)
 		{
 		case GameEventIdDefine.CharacterAdd:
-			if (_1 is GameEventDefault gameEventDefault2)
+			if (p1 is GameEventDefault gameEventDefault2)
 			{
-				_0024ppc(gameEventDefault2.m_p1);
+				_0024jqc(gameEventDefault2.m_p1);
 			}
 			break;
 		case GameEventIdDefine.PlayerLevelUp:
-			if (_1 is GameEventDefault gameEventDefault)
+			if (p1 is GameEventDefault gameEventDefault)
 			{
-				_0024Ppc(gameEventDefault.m_p1);
+				_0024Jqc(gameEventDefault.m_p1);
 			}
 			break;
 		}
 	}
 
-	private void _0024ppc(int _1)
+	private void _0024jqc(int p1)
 	{
-		_0024gQB("[ULRBox] OnNewCharacterNotify have a new character:{0}", _1);
-		_0024opc();
+		_0024OrB("[ULRBox] OnNewCharacterNotify have a new character:{0}", p1);
+		_0024iqc();
 	}
 
-	private void _0024Ppc(int _1)
+	private void _0024Jqc(int p1)
 	{
-		_0024opc();
+		_0024iqc();
 	}
 
-	private void _0024qpc(BagItem _1)
+	private void _0024kqc(BagItem p1)
 	{
-		if (_1 != null && _1.ItemConfig.FunParams.Count == 1)
+		if (p1 != null && p1.ItemConfig.FunParams.Count == 1)
 		{
-			int num = _1.ItemConfig.FunParams.get_Item(0);
-			if (ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(num) != null)
+			int p2 = p1.ItemConfig.FunParams.get_Item(0);
+			if (ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(p2) != null)
 			{
-				_0024Opc(num, _1.m_itemId);
+				_0024Iqc(p2, p1.m_itemId);
 			}
 		}
 	}

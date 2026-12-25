@@ -26,10 +26,10 @@ public class ChatItemUIController : UIControllerBase
 
 	public bool IsInit { get; private set; }
 
-	public virtual void Init(SmallExpressionParseDesc _1, Image _1)
+	public virtual void Init(SmallExpressionParseDesc p1, Image p2)
 	{
 		IsInit = true;
-		m_contentText.Init(_1, _1);
+		m_contentText.Init(p1, p2);
 	}
 
 	public override void Clear()
@@ -38,14 +38,14 @@ public class ChatItemUIController : UIControllerBase
 		IsInit = false;
 	}
 
-	public virtual void UpdateView(ChatInfo _1, bool _1, ChatChannelType _1)
+	public virtual void UpdateView(ChatInfo p1, bool p2, ChatChannelType p3)
 	{
-		m_chatInfo = _1;
-		ShowOrHideTimeState(_1);
+		m_chatInfo = p1;
+		ShowOrHideTimeState(p2);
 		UpdateChatInfoWithContentType();
 	}
 
-	public virtual void UpdateHeadIcon(UserSummary _1)
+	public virtual void UpdateHeadIcon(UserSummary p1)
 	{
 	}
 
@@ -54,10 +54,10 @@ public class ChatItemUIController : UIControllerBase
 		m_contentText.SetContent(((ChatContentText)m_chatInfo).m_text);
 	}
 
-	protected void ShowOrHideTimeState(bool _1)
+	protected void ShowOrHideTimeState(bool p1)
 	{
-		m_timeRoot.SetActiveSafely(_1);
-		if (_1)
+		m_timeRoot.SetActiveSafely(p1);
+		if (p1)
 		{
 			m_time.text = $"[{m_chatInfo.m_sendTime.Hour:00}:{m_chatInfo.m_sendTime.Minute:00}]";
 		}

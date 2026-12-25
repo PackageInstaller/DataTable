@@ -24,7 +24,7 @@ public sealed class MoziBossUnitUnlockInfo : IMessage<MoziBossUnitUnlockInfo>, I
 	public static MessageParser<MoziBossUnitUnlockInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(156);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(159);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -55,13 +55,13 @@ public sealed class MoziBossUnitUnlockInfo : IMessage<MoziBossUnitUnlockInfo>, I
 		}
 	}
 
-	public bool Equals(MoziBossUnitType _1, int _1)
+	public bool Equals(MoziBossUnitType p1, int p2)
 	{
-		if (UnitType != _1)
+		if (UnitType != p1)
 		{
 			return false;
 		}
-		if (Param1 != _1)
+		if (Param1 != p2)
 		{
 			return false;
 		}
@@ -74,12 +74,12 @@ public sealed class MoziBossUnitUnlockInfo : IMessage<MoziBossUnitUnlockInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public MoziBossUnitUnlockInfo(MoziBossUnitUnlockInfo _1)
+	public MoziBossUnitUnlockInfo(MoziBossUnitUnlockInfo p1)
 		: this()
 	{
-		UnitType_ = _1.UnitType_;
-		Param1_ = _1.Param1_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UnitType_ = p1.UnitType_;
+		Param1_ = p1.Param1_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -89,31 +89,31 @@ public sealed class MoziBossUnitUnlockInfo : IMessage<MoziBossUnitUnlockInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as MoziBossUnitUnlockInfo);
+		return Equals(p1 as MoziBossUnitUnlockInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(MoziBossUnitUnlockInfo _1)
+	public bool Equals(MoziBossUnitUnlockInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UnitType != _1.UnitType)
+		if (UnitType != p1.UnitType)
 		{
 			return false;
 		}
-		if (Param1 != _1.Param1)
+		if (Param1 != p1.Param1)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -142,21 +142,21 @@ public sealed class MoziBossUnitUnlockInfo : IMessage<MoziBossUnitUnlockInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UnitType != MoziBossUnitType.MoziBossUnitType_None)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)UnitType);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)UnitType);
 		}
 		if (Param1 != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Param1);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Param1);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -180,38 +180,38 @@ public sealed class MoziBossUnitUnlockInfo : IMessage<MoziBossUnitUnlockInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(MoziBossUnitUnlockInfo _1)
+	public void MergeFrom(MoziBossUnitUnlockInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.UnitType != MoziBossUnitType.MoziBossUnitType_None)
+			if (p1.UnitType != MoziBossUnitType.MoziBossUnitType_None)
 			{
-				UnitType = _1.UnitType;
+				UnitType = p1.UnitType;
 			}
-			if (_1.Param1 != 0)
+			if (p1.Param1 != 0)
 			{
-				Param1 = _1.Param1;
+				Param1 = p1.Param1;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				UnitType_ = (MoziBossUnitType)_1.ReadEnum();
+				UnitType_ = (MoziBossUnitType)p1.ReadEnum();
 				break;
 			case 16u:
-				Param1 = _1.ReadInt32();
+				Param1 = p1.ReadInt32();
 				break;
 			}
 		}

@@ -4,63 +4,63 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufActiveCondPositionDirection : ActorBufActiveCondWithActionCtx
 {
-	public ActorBufActiveCondPositionDirection(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondPositionDirection(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (!base._0024EkC(_1))
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}
-		ActorSkillBase actorSkillBase = _1._0024el();
+		ActorSkillBase actorSkillBase = p1._0024el();
 		if (actorSkillBase == null)
 		{
 			return false;
 		}
 		BattleActorBase battleActorBase = null;
-		BattleActorChar battleActorChar = _1._0024al();
-		if (actorSkillBase._0024ysC() != battleActorChar)
+		BattleActorChar battleActorChar = p1._0024al();
+		if (actorSkillBase._0024WtC() != battleActorChar)
 		{
-			battleActorBase = actorSkillBase._0024ysC();
+			battleActorBase = actorSkillBase._0024WtC();
 		}
-		else if (actorSkillBase._0024XeA().Count > 0)
+		else if (actorSkillBase._0024cEA().Count > 0)
 		{
-			battleActorBase = actorSkillBase._0024XeA().get_Item(0);
+			battleActorBase = actorSkillBase._0024cEA().get_Item(0);
 		}
 		if (battleActorBase == null)
 		{
 			return false;
 		}
-		if (!ActorBufTargetFilter._0024vT(battleActorChar, battleActorBase, _0024DJ(), _1))
+		if (!ActorBufTargetFilter._0024vx(battleActorChar, battleActorBase, _0024DJ(), p1))
 		{
 			return false;
 		}
-		Grid2D grid2D = battleActorBase._0024lFC();
-		Grid2D grid2D2 = battleActorChar._0024lFC();
-		BattleActorChar battleActorChar2 = actorSkillBase._0024mDA();
+		Grid2D p2 = battleActorBase._0024GGC();
+		Grid2D p3 = battleActorChar._0024GGC();
+		BattleActorChar battleActorChar2 = actorSkillBase._0024QDA();
 		if (battleActorChar2 != null)
 		{
 			if (battleActorChar2 == battleActorChar)
 			{
-				grid2D2 = actorSkillBase._0024LDA()._0024lFC();
+				p3 = actorSkillBase._0024qDA()._0024GGC();
 			}
 			else if (battleActorChar2 == battleActorBase)
 			{
-				grid2D = actorSkillBase._0024LDA()._0024lFC();
+				p2 = actorSkillBase._0024qDA()._0024GGC();
 			}
 		}
-		if (_0024dJ(grid2D2, grid2D))
+		if (_0024dJ(p3, p2))
 		{
 			return true;
 		}
 		if (battleActorChar._0024LI())
 		{
-			foreach (BattleGrid item in battleActorChar._0024SFC()._0024LH())
+			foreach (BattleGrid item in battleActorChar._0024oGC()._0024LH())
 			{
-				if (_0024dJ(item._0024DH(), battleActorBase._0024lFC()))
+				if (_0024dJ(item._0024DH(), battleActorBase._0024GGC()))
 				{
 					return true;
 				}
@@ -68,9 +68,9 @@ public class ActorBufActiveCondPositionDirection : ActorBufActiveCondWithActionC
 		}
 		else if ((battleActorBase as BattleActorChar)._0024LI())
 		{
-			foreach (BattleGrid item2 in battleActorBase._0024SFC()._0024LH())
+			foreach (BattleGrid item2 in battleActorBase._0024oGC()._0024LH())
 			{
-				if (_0024dJ(battleActorChar._0024lFC(), item2._0024DH()))
+				if (_0024dJ(battleActorChar._0024GGC(), item2._0024DH()))
 				{
 					return true;
 				}
@@ -79,9 +79,9 @@ public class ActorBufActiveCondPositionDirection : ActorBufActiveCondWithActionC
 		return false;
 	}
 
-	private bool _0024dJ(Grid2D _1, Grid2D _1)
+	private bool _0024dJ(Grid2D p1, Grid2D p2)
 	{
-		BattleDir? battleDir = Grid2D._0024Hfb(_1, _1);
+		BattleDir? battleDir = Grid2D._0024NFb(p1, p2);
 		if (battleDir.HasValue)
 		{
 			return battleDir.Value == (BattleDir)m_conf.CondParam1;

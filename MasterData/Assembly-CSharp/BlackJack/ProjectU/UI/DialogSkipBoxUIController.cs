@@ -36,23 +36,23 @@ public class DialogSkipBoxUIController : UIControllerBase
 		SetToggleValueChangedListener("m_skipToggle", OnSkipToggleSwitch);
 	}
 
-	public UIProcess PanelShowHideUIProcessGet(bool _1)
+	public UIProcess PanelShowHideUIProcessGet(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdateInfo(string _1, string _1, string _1, string _1)
+	public void UpdateInfo(string p1, string p2, string p3, string p4)
 	{
-		m_title.text = _1;
-		m_contentText.text = _1;
-		m_confirmButtonText.text = _1;
-		m_cancelButtonText.text = _1;
+		m_title.text = p1;
+		m_contentText.text = p2;
+		m_confirmButtonText.text = p3;
+		m_cancelButtonText.text = p4;
 		m_skipToggle.isOn = false;
 	}
 
-	private void OnSkipToggleSwitch(UIControllerBase _1, bool _1)
+	private void OnSkipToggleSwitch(UIControllerBase p1, bool p2)
 	{
-		bool flag = !_1;
-		MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.SkipDialogue, flag);
+		bool p3 = !p2;
+		MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.SkipDialogue, p3);
 	}
 }

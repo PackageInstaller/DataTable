@@ -112,7 +112,7 @@ public class CookingGameFastTrackUIController : UIControllerBase
 		m_closeButton.onClick.AddListener(() =>
 		{
 			m_fastTrackState = FastTrackState.Normal;
-			m_state.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_state.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 			{
 				m_valueInputField.text = "1";
 			});
@@ -122,9 +122,9 @@ public class CookingGameFastTrackUIController : UIControllerBase
 			int num = Math.Min(int.Parse(m_valueInputField.text) + 1, m_maxCookableNum);
 			m_valueInputField.text = num.ToString();
 		});
-		m_valueInputField.onEndEdit.AddListener((string s) =>
+		m_valueInputField.onEndEdit.AddListener((string p1) =>
 		{
-			if (int.TryParse(s, out var result))
+			if (int.TryParse(p1, out var result))
 			{
 				m_valueInputField.text = Math.Min(result, m_maxCookableNum).ToString();
 			}
@@ -139,22 +139,22 @@ public class CookingGameFastTrackUIController : UIControllerBase
 		});
 	}
 
-	public void UpdateView(ConfigDataFoodInfo _1, CookingHomeBuilding _1)
+	public void UpdateView(ConfigDataFoodInfo p1, CookingHomeBuilding p2)
 	{
-		m_foodCfg = _1;
-		m_cookingInterface = _1;
-		m_speicalFoodCfg = ConfigDataLoader.Instance.GetConfigDataFoodInfo(_1.DeliciousFoodId);
+		m_foodCfg = p1;
+		m_cookingInterface = p2;
+		m_speicalFoodCfg = ConfigDataLoader.Instance.GetConfigDataFoodInfo(p1.DeliciousFoodId);
 		ShowInternal();
 	}
 
-	private void ChgUIState(FastTrackState _1)
+	private void ChgUIState(FastTrackState p1)
 	{
-		if (_1 == FastTrackState.Speical && !m_cookingInterface.IsPreciousUnlockedDelicious(m_foodCfg.ID))
+		if (p1 == FastTrackState.Speical && !m_cookingInterface.IsPreciousUnlockedDelicious(m_foodCfg.ID))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeCookSpeicalTip1);
 			return;
 		}
-		m_fastTrackState = _1;
+		m_fastTrackState = p1;
 		ShowInternal();
 	}
 
@@ -165,7 +165,7 @@ public class CookingGameFastTrackUIController : UIControllerBase
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(curFoodInfo.ID);
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		m_valueInputField.text = "1";
-		m_iconTitleText.text = ConfigDataUtils._0024MGb(curFoodInfo.DishNameStrKey);
+		m_iconTitleText.text = ConfigDataUtils._0024Shb(curFoodInfo.DishNameStrKey);
 		if (m_cookingInterface.IsPreciousUnlockedDelicious(m_foodCfg.ID))
 		{
 			m_toggleState.SetToUIStateExtra((m_fastTrackState == FastTrackState.Normal) ? "Tra" : "Sce");
@@ -176,11 +176,11 @@ public class CookingGameFastTrackUIController : UIControllerBase
 		}
 	}
 
-	private void ActionOnModeChanged(FastTrackState _1)
+	private void ActionOnModeChanged(FastTrackState p1)
 	{
-		if (_1 != m_fastTrackState)
+		if (p1 != m_fastTrackState)
 		{
-			ChgUIState(_1);
+			ChgUIState(p1);
 		}
 	}
 }

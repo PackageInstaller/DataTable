@@ -17,11 +17,11 @@ public class OperationalActivityGainRewardNetTask : NetWorkTaskBase
 
 	public List<BagItem> RewardItems { get; private set; }
 
-	public OperationalActivityGainRewardNetTask(ILBOperationalActivityBase _1, ActivityParam _1, int _1 = 0)
+	public OperationalActivityGainRewardNetTask(ILBOperationalActivityBase p1, ActivityParam p2, int p3 = 0)
 	{
-		m_activityInfo = _1;
-		m_activityMissionItemInfo = _1;
-		m_selectedRewardId = _1;
+		m_activityInfo = p1;
+		m_activityMissionItemInfo = p2;
+		m_selectedRewardId = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -48,15 +48,15 @@ public class OperationalActivityGainRewardNetTask : NetWorkTaskBase
 		int missionIndex = OperateActivityUIUtil.GetMissionIndex(m_activityInfo, m_activityMissionItemInfo);
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && missionIndex >= 0)
 		{
-			flag |= projectUPlayerContext.SendOperationalActivityGainRewardReq(m_activityInfo._0024PIe(), missionIndex, m_selectedRewardId);
+			flag |= projectUPlayerContext.SendOperationalActivityGainRewardReq(m_activityInfo._0024Eke(), missionIndex, m_selectedRewardId);
 		}
 		return flag;
 	}
 
-	private void OnOperationalActivityGainRewardAck(int _1, List<BagItem> _1)
+	private void OnOperationalActivityGainRewardAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		RewardItems = _1;
+		Result = p1;
+		RewardItems = p2;
 		OnTransactionComplete();
 	}
 }

@@ -90,7 +90,7 @@ public sealed class ConfigDataSelfBuildSectTuDiInfo : IMessage<ConfigDataSelfBui
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSelfBuildSectTuDiInfo()
@@ -98,14 +98,14 @@ public sealed class ConfigDataSelfBuildSectTuDiInfo : IMessage<ConfigDataSelfBui
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSelfBuildSectTuDiInfo(ConfigDataSelfBuildSectTuDiInfo _1)
+	public ConfigDataSelfBuildSectTuDiInfo(ConfigDataSelfBuildSectTuDiInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ShiFuType_ = _1.ShiFuType_;
-		ReputationLevel_ = _1.ReputationLevel_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ShiFuType_ = p1.ShiFuType_;
+		ReputationLevel_ = p1.ReputationLevel_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,39 +115,39 @@ public sealed class ConfigDataSelfBuildSectTuDiInfo : IMessage<ConfigDataSelfBui
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSelfBuildSectTuDiInfo);
+		return Equals(p1 as ConfigDataSelfBuildSectTuDiInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSelfBuildSectTuDiInfo _1)
+	public bool Equals(ConfigDataSelfBuildSectTuDiInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ShiFuType != _1.ShiFuType)
+		if (ShiFuType != p1.ShiFuType)
 		{
 			return false;
 		}
-		if (ReputationLevel != _1.ReputationLevel)
+		if (ReputationLevel != p1.ReputationLevel)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,31 +184,31 @@ public sealed class ConfigDataSelfBuildSectTuDiInfo : IMessage<ConfigDataSelfBui
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ShiFuType != SBSectShiTuType.SBSectShiTuType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)ShiFuType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)ShiFuType);
 		}
 		if (ReputationLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ReputationLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ReputationLevel);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -240,52 +240,52 @@ public sealed class ConfigDataSelfBuildSectTuDiInfo : IMessage<ConfigDataSelfBui
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSelfBuildSectTuDiInfo _1)
+	public void MergeFrom(ConfigDataSelfBuildSectTuDiInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ShiFuType != SBSectShiTuType.SBSectShiTuType_Unknow)
+			if (p1.ShiFuType != SBSectShiTuType.SBSectShiTuType_Unknow)
 			{
-				ShiFuType = _1.ShiFuType;
+				ShiFuType = p1.ShiFuType;
 			}
-			if (_1.ReputationLevel != 0)
+			if (p1.ReputationLevel != 0)
 			{
-				ReputationLevel = _1.ReputationLevel;
+				ReputationLevel = p1.ReputationLevel;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ShiFuType_ = (SBSectShiTuType)_1.ReadEnum();
+				ShiFuType_ = (SBSectShiTuType)p1.ReadEnum();
 				break;
 			case 32u:
-				ReputationLevel = _1.ReadInt32();
+				ReputationLevel = p1.ReadInt32();
 				break;
 			case 42u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

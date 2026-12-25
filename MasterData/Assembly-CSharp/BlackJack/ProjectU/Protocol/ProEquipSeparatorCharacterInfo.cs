@@ -149,19 +149,19 @@ public sealed class ProEquipSeparatorCharacterInfo : IMessage<ProEquipSeparatorC
 	}
 
 	[DebuggerNonUserCode]
-	public ProEquipSeparatorCharacterInfo(ProEquipSeparatorCharacterInfo _1)
+	public ProEquipSeparatorCharacterInfo(ProEquipSeparatorCharacterInfo p1)
 		: this()
 	{
-		CharId_ = _1.CharId_;
-		ActiveSkillIds_ = _1.ActiveSkillIds_.Clone();
-		PassiveSkillIds_ = _1.PassiveSkillIds_.Clone();
-		SoulInstanceIds_ = _1.SoulInstanceIds_.Clone();
-		EquipInfos_ = _1.EquipInfos_.Clone();
-		EnhanceFabaoId_ = _1.EnhanceFabaoId_;
-		EnhanceSlot_ = _1.EnhanceSlot_;
-		BigStarStepId_ = _1.BigStarStepId_;
-		GodDemonInfo_ = ((_1.GodDemonInfo_ != null) ? _1.GodDemonInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharId_ = p1.CharId_;
+		ActiveSkillIds_ = p1.ActiveSkillIds_.Clone();
+		PassiveSkillIds_ = p1.PassiveSkillIds_.Clone();
+		SoulInstanceIds_ = p1.SoulInstanceIds_.Clone();
+		EquipInfos_ = p1.EquipInfos_.Clone();
+		EnhanceFabaoId_ = p1.EnhanceFabaoId_;
+		EnhanceSlot_ = p1.EnhanceSlot_;
+		BigStarStepId_ = p1.BigStarStepId_;
+		GodDemonInfo_ = ((p1.GodDemonInfo_ != null) ? p1.GodDemonInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,59 +171,59 @@ public sealed class ProEquipSeparatorCharacterInfo : IMessage<ProEquipSeparatorC
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProEquipSeparatorCharacterInfo);
+		return Equals(p1 as ProEquipSeparatorCharacterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProEquipSeparatorCharacterInfo _1)
+	public bool Equals(ProEquipSeparatorCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (!ActiveSkillIds_.Equals(_1.ActiveSkillIds_))
+		if (!ActiveSkillIds_.Equals(p1.ActiveSkillIds_))
 		{
 			return false;
 		}
-		if (!PassiveSkillIds_.Equals(_1.PassiveSkillIds_))
+		if (!PassiveSkillIds_.Equals(p1.PassiveSkillIds_))
 		{
 			return false;
 		}
-		if (!SoulInstanceIds_.Equals(_1.SoulInstanceIds_))
+		if (!SoulInstanceIds_.Equals(p1.SoulInstanceIds_))
 		{
 			return false;
 		}
-		if (!EquipInfos_.Equals(_1.EquipInfos_))
+		if (!EquipInfos_.Equals(p1.EquipInfos_))
 		{
 			return false;
 		}
-		if (EnhanceFabaoId != _1.EnhanceFabaoId)
+		if (EnhanceFabaoId != p1.EnhanceFabaoId)
 		{
 			return false;
 		}
-		if (EnhanceSlot != _1.EnhanceSlot)
+		if (EnhanceSlot != p1.EnhanceSlot)
 		{
 			return false;
 		}
-		if (BigStarStepId != _1.BigStarStepId)
+		if (BigStarStepId != p1.BigStarStepId)
 		{
 			return false;
 		}
-		if (!object.Equals(GodDemonInfo, _1.GodDemonInfo))
+		if (!object.Equals(GodDemonInfo, p1.GodDemonInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -268,40 +268,40 @@ public sealed class ProEquipSeparatorCharacterInfo : IMessage<ProEquipSeparatorC
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharId);
 		}
-		ActiveSkillIds_.WriteTo(_1, _repeated_ActiveSkillIds_codec);
-		PassiveSkillIds_.WriteTo(_1, _repeated_PassiveSkillIds_codec);
-		SoulInstanceIds_.WriteTo(_1, _repeated_SoulInstanceIds_codec);
-		EquipInfos_.WriteTo(_1, _repeated_EquipInfos_codec);
+		ActiveSkillIds_.WriteTo(p1, _repeated_ActiveSkillIds_codec);
+		PassiveSkillIds_.WriteTo(p1, _repeated_PassiveSkillIds_codec);
+		SoulInstanceIds_.WriteTo(p1, _repeated_SoulInstanceIds_codec);
+		EquipInfos_.WriteTo(p1, _repeated_EquipInfos_codec);
 		if (EnhanceFabaoId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(EnhanceFabaoId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(EnhanceFabaoId);
 		}
 		if (EnhanceSlot != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(EnhanceSlot);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(EnhanceSlot);
 		}
 		if (BigStarStepId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BigStarStepId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BigStarStepId);
 		}
 		if (GodDemonInfo_ != null)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteMessage(GodDemonInfo);
+			p1.WriteRawTag(74);
+			p1.WriteMessage(GodDemonInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -341,87 +341,87 @@ public sealed class ProEquipSeparatorCharacterInfo : IMessage<ProEquipSeparatorC
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProEquipSeparatorCharacterInfo _1)
+	public void MergeFrom(ProEquipSeparatorCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			CharId = _1.CharId;
+			CharId = p1.CharId;
 		}
-		ActiveSkillIds_.Add(_1.ActiveSkillIds_);
-		PassiveSkillIds_.Add(_1.PassiveSkillIds_);
-		SoulInstanceIds_.Add(_1.SoulInstanceIds_);
-		EquipInfos_.Add(_1.EquipInfos_);
-		if (_1.EnhanceFabaoId != 0)
+		ActiveSkillIds_.Add(p1.ActiveSkillIds_);
+		PassiveSkillIds_.Add(p1.PassiveSkillIds_);
+		SoulInstanceIds_.Add(p1.SoulInstanceIds_);
+		EquipInfos_.Add(p1.EquipInfos_);
+		if (p1.EnhanceFabaoId != 0)
 		{
-			EnhanceFabaoId = _1.EnhanceFabaoId;
+			EnhanceFabaoId = p1.EnhanceFabaoId;
 		}
-		if (_1.EnhanceSlot != 0)
+		if (p1.EnhanceSlot != 0)
 		{
-			EnhanceSlot = _1.EnhanceSlot;
+			EnhanceSlot = p1.EnhanceSlot;
 		}
-		if (_1.BigStarStepId != 0)
+		if (p1.BigStarStepId != 0)
 		{
-			BigStarStepId = _1.BigStarStepId;
+			BigStarStepId = p1.BigStarStepId;
 		}
-		if (_1.GodDemonInfo_ != null)
+		if (p1.GodDemonInfo_ != null)
 		{
 			if (GodDemonInfo_ == null)
 			{
 				GodDemonInfo_ = new ProCharacterGodDemonRefInfo();
 			}
-			GodDemonInfo.MergeFrom(_1.GodDemonInfo);
+			GodDemonInfo.MergeFrom(p1.GodDemonInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				ActiveSkillIds_.AddEntriesFrom(_1, _repeated_ActiveSkillIds_codec);
+				ActiveSkillIds_.AddEntriesFrom(p1, _repeated_ActiveSkillIds_codec);
 				break;
 			case 24u:
 			case 26u:
-				PassiveSkillIds_.AddEntriesFrom(_1, _repeated_PassiveSkillIds_codec);
+				PassiveSkillIds_.AddEntriesFrom(p1, _repeated_PassiveSkillIds_codec);
 				break;
 			case 32u:
 			case 34u:
-				SoulInstanceIds_.AddEntriesFrom(_1, _repeated_SoulInstanceIds_codec);
+				SoulInstanceIds_.AddEntriesFrom(p1, _repeated_SoulInstanceIds_codec);
 				break;
 			case 42u:
-				EquipInfos_.AddEntriesFrom(_1, _repeated_EquipInfos_codec);
+				EquipInfos_.AddEntriesFrom(p1, _repeated_EquipInfos_codec);
 				break;
 			case 48u:
-				EnhanceFabaoId = _1.ReadInt32();
+				EnhanceFabaoId = p1.ReadInt32();
 				break;
 			case 56u:
-				EnhanceSlot = _1.ReadInt32();
+				EnhanceSlot = p1.ReadInt32();
 				break;
 			case 64u:
-				BigStarStepId = _1.ReadInt32();
+				BigStarStepId = p1.ReadInt32();
 				break;
 			case 74u:
 				if (GodDemonInfo_ == null)
 				{
 					GodDemonInfo_ = new ProCharacterGodDemonRefInfo();
 				}
-				_1.ReadMessage(GodDemonInfo_);
+				p1.ReadMessage(GodDemonInfo_);
 				break;
 			}
 		}

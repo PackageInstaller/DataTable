@@ -71,13 +71,13 @@ public sealed class CompletedMakeMoneyGameReq : IMessage<CompletedMakeMoneyGameR
 	}
 
 	[DebuggerNonUserCode]
-	public CompletedMakeMoneyGameReq(CompletedMakeMoneyGameReq _1)
+	public CompletedMakeMoneyGameReq(CompletedMakeMoneyGameReq p1)
 		: this()
 	{
-		Enemy2CountMap_ = _1.Enemy2CountMap_.Clone();
-		Score_ = _1.Score_;
-		ScoreOffset_ = _1.ScoreOffset_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Enemy2CountMap_ = p1.Enemy2CountMap_.Clone();
+		Score_ = p1.Score_;
+		ScoreOffset_ = p1.ScoreOffset_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class CompletedMakeMoneyGameReq : IMessage<CompletedMakeMoneyGameR
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CompletedMakeMoneyGameReq);
+		return Equals(p1 as CompletedMakeMoneyGameReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CompletedMakeMoneyGameReq _1)
+	public bool Equals(CompletedMakeMoneyGameReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!Enemy2CountMap.Equals(_1.Enemy2CountMap))
+		if (!Enemy2CountMap.Equals(p1.Enemy2CountMap))
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (ScoreOffset != _1.ScoreOffset)
+		if (ScoreOffset != p1.ScoreOffset)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class CompletedMakeMoneyGameReq : IMessage<CompletedMakeMoneyGameR
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		Enemy2CountMap_.WriteTo(_1, _map_Enemy2CountMap_codec);
+		Enemy2CountMap_.WriteTo(p1, _map_Enemy2CountMap_codec);
 		if (Score != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Score);
 		}
 		if (ScoreOffset != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ScoreOffset);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ScoreOffset);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class CompletedMakeMoneyGameReq : IMessage<CompletedMakeMoneyGameR
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CompletedMakeMoneyGameReq _1)
+	public void MergeFrom(CompletedMakeMoneyGameReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Enemy2CountMap_.Add(_1.Enemy2CountMap_);
-			if (_1.Score != 0)
+			Enemy2CountMap_.Add(p1.Enemy2CountMap_);
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			if (_1.ScoreOffset != 0)
+			if (p1.ScoreOffset != 0)
 			{
-				ScoreOffset = _1.ScoreOffset;
+				ScoreOffset = p1.ScoreOffset;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				Enemy2CountMap_.AddEntriesFrom(_1, _map_Enemy2CountMap_codec);
+				Enemy2CountMap_.AddEntriesFrom(p1, _map_Enemy2CountMap_codec);
 				break;
 			case 16u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 24u:
-				ScoreOffset = _1.ReadInt32();
+				ScoreOffset = p1.ReadInt32();
 				break;
 			}
 		}

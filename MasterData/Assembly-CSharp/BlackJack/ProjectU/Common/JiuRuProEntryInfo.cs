@@ -8,30 +8,30 @@ namespace BlackJack.ProjectU.Common;
 public class JiuRuProEntryInfo
 {
 	[CompilerGenerated]
-	private int _0024TjA;
+	private int _0024LJA;
 
 	[CompilerGenerated]
-	private int _0024ujA;
+	private int _0024mJA;
 
 	[CompilerGenerated]
-	private int _0024UjA;
+	private int _0024MJA;
 
 	[CompilerGenerated]
-	private int _0024vjA;
+	private int _0024nJA;
 
 	[CompilerGenerated]
-	private int _0024VjA;
+	private int _0024NJA;
 
 	public List<int> SelectAffixIds = new List<int>();
 
 	[CompilerGenerated]
-	private bool _0024wjA;
+	private bool _0024oJA;
 
 	[CompilerGenerated]
-	private DateTime _0024WjA;
+	private DateTime _0024OJA;
 
 	[CompilerGenerated]
-	private DateTime _0024xjA;
+	private DateTime _0024pJA;
 
 	public ConfigDataJiuRuProEntryInfo Config => ConfigDataLoader.Instance.GetConfigDataJiuRuProEntryInfo(EntryId);
 
@@ -40,12 +40,12 @@ public class JiuRuProEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TjA;
+			return _0024LJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TjA = value;
+			_0024LJA = value;
 		}
 	}
 
@@ -54,12 +54,12 @@ public class JiuRuProEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ujA;
+			return _0024mJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ujA = value;
+			_0024mJA = value;
 		}
 	}
 
@@ -68,12 +68,12 @@ public class JiuRuProEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UjA;
+			return _0024MJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UjA = value;
+			_0024MJA = value;
 		}
 	}
 
@@ -82,12 +82,12 @@ public class JiuRuProEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vjA;
+			return _0024nJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vjA = value;
+			_0024nJA = value;
 		}
 	}
 
@@ -96,12 +96,12 @@ public class JiuRuProEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VjA;
+			return _0024NJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VjA = value;
+			_0024NJA = value;
 		}
 	}
 
@@ -110,12 +110,12 @@ public class JiuRuProEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wjA;
+			return _0024oJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wjA = value;
+			_0024oJA = value;
 		}
 	}
 
@@ -124,12 +124,12 @@ public class JiuRuProEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WjA;
+			return _0024OJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WjA = value;
+			_0024OJA = value;
 		}
 	}
 
@@ -138,31 +138,31 @@ public class JiuRuProEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xjA;
+			return _0024pJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xjA = value;
+			_0024pJA = value;
 		}
 	}
 
-	public static int _0024Gjb(int _1, int _1)
+	public static int _0024MJb(int p1, int p2)
 	{
-		return _1 * 10000 + (ConfigDataJiuRuProEntryInfo.TURNROUND_MAX - _1);
+		return p1 * 10000 + (ConfigDataJiuRuProEntryInfo.TURNROUND_MAX - p2);
 	}
 
-	public static void _0024hjb(int _1, ref int _1, ref int _1)
+	public static void _0024nJb(int p1, ref int p2, ref int p3)
 	{
-		_1 /= 10000;
-		_1 = ConfigDataJiuRuProEntryInfo.TURNROUND_MAX - (_1 - _1 * 10000);
-		if (_1 <= 0)
+		p2 = p1 / 10000;
+		p3 = ConfigDataJiuRuProEntryInfo.TURNROUND_MAX - (p1 - p2 * 10000);
+		if (p2 <= 0)
 		{
-			_1 = 1;
+			p2 = 1;
 		}
-		if (_1 <= 0)
+		if (p3 <= 0)
 		{
-			_1 = ConfigDataJiuRuProEntryInfo.TURNROUND_MAX;
+			p3 = ConfigDataJiuRuProEntryInfo.TURNROUND_MAX;
 		}
 	}
 
@@ -171,12 +171,12 @@ public class JiuRuProEntryInfo
 		GetRankReward = false;
 	}
 
-	public int _0024Hjb()
+	public int _0024NJb()
 	{
 		if (BattleHeighLevel <= 0)
 		{
 			return 0;
 		}
-		return _0024Gjb(BattleHeighLevel, BattleHeighLevelRound);
+		return _0024MJb(BattleHeighLevel, BattleHeighLevelRound);
 	}
 }

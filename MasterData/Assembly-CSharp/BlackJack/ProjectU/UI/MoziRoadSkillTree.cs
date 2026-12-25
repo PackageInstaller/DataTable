@@ -37,24 +37,24 @@ public static class MoziRoadSkillTree
 
 	private static StringBuilder m_Sb = new StringBuilder();
 
-	public static int ResolveMapid(int _1, int _1, List<int> _1, List<int> _1)
+	public static int ResolveMapid(int p1, int p2, List<int> p3, List<int> p4)
 	{
-		if (_1 == null)
+		if (p3 == null)
 		{
-			_1 = m_emptyList;
+			p3 = m_emptyList;
 		}
-		return ResolveMapid(GetOrCreateTree(_1, _1), _1, _1);
+		return ResolveMapid(GetOrCreateTree(p1, p2), p3, p4);
 	}
 
-	public static int ChangeCore(int _1, int _1, List<int> _1, List<int> _1)
+	public static int ChangeCore(int p1, int p2, List<int> p3, List<int> p4)
 	{
-		if (_1 == null)
+		if (p3 == null)
 		{
-			_1 = m_emptyList;
+			p3 = m_emptyList;
 		}
-		TreeNode<NodeData> orCreateTree = GetOrCreateTree(_1, _1);
-		ChangeCore(orCreateTree, _1);
-		return ResolveMapid(orCreateTree, _1, _1);
+		TreeNode<NodeData> orCreateTree = GetOrCreateTree(p1, p2);
+		ChangeCore(orCreateTree, p3);
+		return ResolveMapid(orCreateTree, p3, p4);
 	}
 
 	public static void Dispose()
@@ -64,58 +64,58 @@ public static class MoziRoadSkillTree
 		m_Sb.Length = 0;
 	}
 
-	private static int ConvertToKey(int _1, int _1)
+	private static int ConvertToKey(int p1, int p2)
 	{
-		return _1 + 100 * _1;
+		return p1 + 100 * p2;
 	}
 
-	private static TreeNode<NodeData> GetOrCreateTree(int _1, int _1)
+	private static TreeNode<NodeData> GetOrCreateTree(int p1, int p2)
 	{
-		if (m_skillTrees.TryGetValue(ConvertToKey(_1, _1), out var value))
+		if (m_skillTrees.TryGetValue(ConvertToKey(p1, p2), out var value))
 		{
 			return value;
 		}
-		return BuildTree(_1, _1);
+		return BuildTree(p1, p2);
 	}
 
-	private static TreeNode<NodeData> BuildTree(int _1, int _1)
+	private static TreeNode<NodeData> BuildTree(int p1, int p2)
 	{
 		Dictionary<int, ArrayGroup> dictionary = new Dictionary<int, ArrayGroup>();
 		TreeNode<NodeData> treeNode = new TreeNode<NodeData>(new NodeData
 		{
-			skill = _1
+			skill = p2
 		});
 		foreach (ConfigDataMoziBossInfo value in ConfigDataLoader.Instance.GetAllConfigDataMoziBossInfo().Values)
 		{
-			if (value.ContentId == _1 && value.Core == _1)
+			if (value.ContentId == p1 && value.Core == p2)
 			{
 				AddConfigToTree(treeNode, value, dictionary);
 			}
 		}
-		m_skillTrees.set_Item(ConvertToKey(_1, _1), treeNode);
+		m_skillTrees.set_Item(ConvertToKey(p1, p2), treeNode);
 		dictionary.Clear();
 		return treeNode;
 	}
 
-	private static void AddConfigToTree(TreeNode<NodeData> _1, ConfigDataMoziBossInfo _1, Dictionary<int, ArrayGroup> _1)
+	private static void AddConfigToTree(TreeNode<NodeData> p1, ConfigDataMoziBossInfo p2, Dictionary<int, ArrayGroup> p3)
 	{
-		if (_1 != null)
+		if (p2 != null)
 		{
 			m_tempIntList.Clear();
-			if (_1.Unit1 > 0)
+			if (p2.Unit1 > 0)
 			{
-				m_tempIntList.Add(_1.Unit1);
+				m_tempIntList.Add(p2.Unit1);
 			}
-			if (_1.Unit2 > 0)
+			if (p2.Unit2 > 0)
 			{
-				m_tempIntList.Add(_1.Unit2);
+				m_tempIntList.Add(p2.Unit2);
 			}
-			if (_1.Unit3 > 0)
+			if (p2.Unit3 > 0)
 			{
-				m_tempIntList.Add(_1.Unit3);
+				m_tempIntList.Add(p2.Unit3);
 			}
 			int count = m_tempIntList.Count;
-			if (!_1.TryGetValue(count, out var value))
+			if (!p3.TryGetValue(count, out var value))
 			{
 				value = new ArrayGroup
 				{
@@ -123,7 +123,7 @@ public static class MoziRoadSkillTree
 					book = new int[count],
 					skills = new int[count]
 				};
-				_1.Add(count, value);
+				p3.Add(count, value);
 			}
 			for (int i = 0; i < count; i++)
 			{
@@ -134,8 +134,8 @@ public static class MoziRoadSkillTree
 			int[] skills = value.skills;
 			int[] a = value.a;
 			int[] book = value.book;
-			int mapid = _1.ID;
-			TreeNode<NodeData> root = _1;
+			int mapid = p2.ID;
+			TreeNode<NodeData> root = p1;
 			DFS(a, book, count, 0, () =>
 			{
 				AddTreePath(root, a, skills, mapid);
@@ -143,46 +143,46 @@ public static class MoziRoadSkillTree
 		}
 	}
 
-	private static void DFS(int[] _1, int[] _1, int _1, int _1, Action _1)
+	private static void DFS(int[] p1, int[] p2, int p3, int p4, Action p5)
 	{
-		if (_1 == _1)
+		if (p4 == p3)
 		{
-			_1?.Invoke();
+			p5?.Invoke();
 			return;
 		}
-		for (int i = 0; i < _1; i++)
+		for (int i = 0; i < p3; i++)
 		{
-			if (_1[i] == 0)
+			if (p2[i] == 0)
 			{
-				_1[_1] = i;
-				_1[i] = 1;
-				DFS(_1, _1, _1, _1 + 1, _1);
-				_1[i] = 0;
+				p1[p4] = i;
+				p2[i] = 1;
+				DFS(p1, p2, p3, p4 + 1, p5);
+				p2[i] = 0;
 			}
 		}
 	}
 
-	private static void AddTreePath(TreeNode<NodeData> _1, int[] _1, int[] _1, int _1)
+	private static void AddTreePath(TreeNode<NodeData> p1, int[] p2, int[] p3, int p4)
 	{
-		TreeNode<NodeData> treeNode = _1;
-		if (_1.Length == 0)
+		TreeNode<NodeData> treeNode = p1;
+		if (p2.Length == 0)
 		{
-			treeNode.Data.mapid = _1;
+			treeNode.Data.mapid = p4;
 			return;
 		}
-		for (int i = 0; i < _1.Length; i++)
+		for (int i = 0; i < p2.Length; i++)
 		{
 			bool flag = false;
-			int num = _1[_1[i]];
+			int num = p3[p2[i]];
 			foreach (TreeNode<NodeData> child in treeNode.Children)
 			{
 				if (child.Data.skill == num)
 				{
 					flag = true;
 					treeNode = child;
-					if (i == _1.Length - 1)
+					if (i == p2.Length - 1)
 					{
-						treeNode.Data.mapid = _1;
+						treeNode.Data.mapid = p4;
 					}
 					break;
 				}
@@ -192,67 +192,67 @@ public static class MoziRoadSkillTree
 				TreeNode<NodeData> treeNode2 = new TreeNode<NodeData>(new NodeData
 				{
 					skill = num,
-					mapid = ((i == _1.Length - 1) ? _1 : 0)
+					mapid = ((i == p2.Length - 1) ? p4 : 0)
 				});
-				treeNode._0024WPb(treeNode2);
+				treeNode._0024eQb(treeNode2);
 				treeNode = treeNode2;
 			}
 		}
 	}
 
-	private static void DisplayTreePath(TreeNode<NodeData> _1, TreeNode<NodeData> _1)
+	private static void DisplayTreePath(TreeNode<NodeData> p1, TreeNode<NodeData> p2)
 	{
-		if (_1.Data.mapid > 0)
+		if (p1.Data.mapid > 0)
 		{
-			Debug.Log($"{GetTreePath(_1, _1)} : {_1.Data.mapid.ToString()}");
+			Debug.Log($"{GetTreePath(p1, p2)} : {p1.Data.mapid.ToString()}");
 		}
-		foreach (TreeNode<NodeData> child in _1.Children)
+		foreach (TreeNode<NodeData> child in p1.Children)
 		{
-			DisplayTreePath(child, _1);
+			DisplayTreePath(child, p2);
 		}
 	}
 
-	private static string GetTreePath(TreeNode<NodeData> _1, TreeNode<NodeData> _1)
+	private static string GetTreePath(TreeNode<NodeData> p1, TreeNode<NodeData> p2)
 	{
-		if (_1.IsRoot || _1 == _1)
+		if (p1.IsRoot || p1 == p2)
 		{
-			if (_1.Data.skill > 0)
+			if (p1.Data.skill > 0)
 			{
-				return $"{_1.Data.skill,5}";
+				return $"{p1.Data.skill,5}";
 			}
 			return string.Empty;
 		}
-		return GetTreePath(_1.Parent, _1) + $"{_1.Data.skill,5}";
+		return GetTreePath(p1.Parent, p2) + $"{p1.Data.skill,5}";
 	}
 
-	private static void DisplayTreeNode(TreeNode<NodeData> _1, int _1)
+	private static void DisplayTreeNode(TreeNode<NodeData> p1, int p2)
 	{
 		m_Sb.Length = 0;
-		for (int i = 0; i < _1; i++)
+		for (int i = 0; i < p2; i++)
 		{
 			m_Sb.Append(">");
 		}
-		m_Sb.Append(_1.ToString());
+		m_Sb.Append(p1.ToString());
 		Debug.Log(m_Sb);
-		foreach (TreeNode<NodeData> child in _1.Children)
+		foreach (TreeNode<NodeData> child in p1.Children)
 		{
-			DisplayTreeNode(child, _1 + 1);
+			DisplayTreeNode(child, p2 + 1);
 		}
 	}
 
-	private static int ResolveMapid(TreeNode<NodeData> _1, List<int> _1, List<int> _1)
+	private static int ResolveMapid(TreeNode<NodeData> p1, List<int> p2, List<int> p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 0;
 		}
-		TreeNode<NodeData> treeNode = _1;
-		for (int i = 0; i < _1.Count; i++)
+		TreeNode<NodeData> treeNode = p1;
+		for (int i = 0; i < p2.Count; i++)
 		{
 			bool flag = false;
 			foreach (TreeNode<NodeData> child in treeNode.Children)
 			{
-				if (child.Data.skill == _1.get_Item(i))
+				if (child.Data.skill == p2.get_Item(i))
 				{
 					treeNode = child;
 					flag = true;
@@ -261,42 +261,42 @@ public static class MoziRoadSkillTree
 			}
 			if (!flag)
 			{
-				Debug.LogError("错误，路径失败，找不到子节点:" + _1.get_Item(i));
+				Debug.LogError("错误，路径失败，找不到子节点:" + p2.get_Item(i));
 				return 0;
 			}
 		}
-		if (_1 != null)
+		if (p3 != null)
 		{
-			_1.Clear();
+			p3.Clear();
 			foreach (TreeNode<NodeData> child2 in treeNode.Children)
 			{
-				_1.Add(child2.Data.skill);
+				p3.Add(child2.Data.skill);
 			}
 		}
 		return treeNode.Data.mapid;
 	}
 
-	private static void ChangeCore(TreeNode<NodeData> _1, List<int> _1)
+	private static void ChangeCore(TreeNode<NodeData> p1, List<int> p2)
 	{
-		if (_1 == null || !_1.IsRoot)
+		if (p1 == null || !p1.IsRoot)
 		{
-			_1.Clear();
+			p2.Clear();
 			return;
 		}
 		List<int> optionalSkills = m_tempIntList;
 		optionalSkills.Clear();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p2.Count; i++)
 		{
-			foreach (TreeNode<NodeData> child in _1.Children)
+			foreach (TreeNode<NodeData> child in p1.Children)
 			{
-				if (child.Data.skill == _1.get_Item(i))
+				if (child.Data.skill == p2.get_Item(i))
 				{
-					optionalSkills.Add(_1.get_Item(i));
+					optionalSkills.Add(p2.get_Item(i));
 					break;
 				}
 			}
 		}
-		_1.Clear();
+		p2.Clear();
 		if (optionalSkills.Count <= 0)
 		{
 			return;
@@ -309,39 +309,39 @@ public static class MoziRoadSkillTree
 		{
 			DFS4Combination(a, count, j, 0, 0, () =>
 			{
-				isFind = IsConbinationMatch(_1, optionalSkills, a, j);
+				isFind = IsConbinationMatch(p1, optionalSkills, a, j);
 				if (isFind)
 				{
 					for (int k = 0; k < j; k++)
 					{
-						_1.Add(optionalSkills.get_Item(a[k]));
+						p2.Add(optionalSkills.get_Item(a[k]));
 					}
 				}
 			}, () => isFind);
 		}
 	}
 
-	private static void DFS4Combination(int[] _1, int _1, int _1, int _1, int _1, Action _1, Func<bool> _1)
+	private static void DFS4Combination(int[] p1, int p2, int p3, int p4, int p5, Action p6, Func<bool> p7)
 	{
-		if (_1 == _1)
+		if (p4 == p3)
 		{
-			_1?.Invoke();
+			p6?.Invoke();
 		}
-		else if (_1 < _1 && (_1 == null || !_1()))
+		else if (p5 < p2 && (p7 == null || !p7()))
 		{
-			_1[_1] = _1;
-			DFS4Combination(_1, _1, _1, _1 + 1, _1 + 1, _1, _1);
-			DFS4Combination(_1, _1, _1, _1, _1 + 1, _1, _1);
+			p1[p4] = p5;
+			DFS4Combination(p1, p2, p3, p4 + 1, p5 + 1, p6, p7);
+			DFS4Combination(p1, p2, p3, p4, p5 + 1, p6, p7);
 		}
 	}
 
-	private static bool IsConbinationMatch(TreeNode<NodeData> _1, List<int> _1, int[] _1, int _1)
+	private static bool IsConbinationMatch(TreeNode<NodeData> p1, List<int> p2, int[] p3, int p4)
 	{
-		TreeNode<NodeData> treeNode = _1;
-		for (int i = 0; i < _1; i++)
+		TreeNode<NodeData> treeNode = p1;
+		for (int i = 0; i < p4; i++)
 		{
 			bool flag = false;
-			int num = _1.get_Item(_1[i]);
+			int num = p2.get_Item(p3[i]);
 			foreach (TreeNode<NodeData> child in treeNode.Children)
 			{
 				if (child.Data.skill == num)

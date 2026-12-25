@@ -16,7 +16,7 @@ using UnityEngine.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITask).Name)
+public class ULRCollectMainUITask(string p1) : UITask(typeof(ULRCollectMainUITask).Name)
 {
 	private bool m_isDraging;
 
@@ -73,30 +73,30 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ULRCollectMainUITask StartUITask(ULRBoxInfo _1, UIIntent _1, Action _1 = null, Action<bool> _1 = null)
+	public static ULRCollectMainUITask StartUITask(ULRBoxInfo p1, UIIntent p2, Action p3 = null, Action<bool> p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ULRCollectMainUITask).Name);
-		uIIntentReturnable.SetParam("ULRBoxInfo", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1, _1) as ULRCollectMainUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(ULRCollectMainUITask).Name);
+		uIIntentReturnable.SetParam("ULRBoxInfo", p1);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3, p4) as ULRCollectMainUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.ActivityEntryBase);
 		}
 		WorldMapUtil.HideScene();
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -141,10 +141,10 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 			m_unitySceneLayer = m_layerArray[1] as UnitySceneLayer;
 			m_sceneCtrl = GameObjectUtility.AddControllerToGameObject<ULRCollectMainSceneController>(m_unitySceneLayer.gameObject);
 			m_sceneCtrl.Init(m_unitySceneLayer, m_boxInfo);
-			ShowScene(_1: true, m_unitySceneLayer);
+			ShowScene(p1: true, m_unitySceneLayer);
 			m_sceneCtrl.mCameraCtrl.m_MainCamera = m_sceneCtrl.CampCamera;
 		}
-		Singleton<EventManager>.Instance._0024rNb<ULRBoxPosIndex, int>(EventID.ULR_Type_Click, OnCollectionTypeCb);
+		Singleton<EventManager>.Instance._0024xob<ULRBoxPosIndex, int>(EventID.ULR_Type_Click, OnCollectionTypeCb);
 		m_sceneCtrl.mCameraCtrl.EventOnTouchBegan += EventOnFingerDragBegin;
 		m_sceneCtrl.mCameraCtrl.EventOnTouchMoved += EventOnFingerDrag;
 		m_sceneCtrl.mCameraCtrl.EventOnTouchEnded += EventOnFingerDragEnd;
@@ -157,18 +157,18 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 		m_sceneCtrl.mCameraCtrl.EventOnTouchBegan -= EventOnFingerDragBegin;
 		m_sceneCtrl.mCameraCtrl.EventOnTouchMoved -= EventOnFingerDrag;
 		m_sceneCtrl.mCameraCtrl.EventOnTouchEnded -= EventOnFingerDragEnd;
-		Singleton<EventManager>.Instance._0024TNb<ULRBoxPosIndex, int>(EventID.ULR_Type_Click, OnCollectionTypeCb);
+		Singleton<EventManager>.Instance._0024Zob<ULRBoxPosIndex, int>(EventID.ULR_Type_Click, OnCollectionTypeCb);
 	}
 
-	protected void EventOnFingerDragBegin(Vector2 _1)
+	protected void EventOnFingerDragBegin(Vector2 p1)
 	{
 		if (!(m_virCamActor == null))
 		{
-			m_sceenPos = _1;
+			m_sceenPos = p1;
 		}
 	}
 
-	protected void EventOnFingerDrag(Vector2 _1)
+	protected void EventOnFingerDrag(Vector2 p1)
 	{
 		if (!(m_virCamActor == null))
 		{
@@ -176,11 +176,11 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 			{
 				_ = m_virCamActor as ULRCollectCharActor != null;
 			}
-			m_virCamActor.UpdateRotation(_1 - m_sceenPos);
+			m_virCamActor.UpdateRotation(p1 - m_sceenPos);
 		}
 	}
 
-	protected void EventOnFingerDragEnd(Vector2 _1)
+	protected void EventOnFingerDragEnd(Vector2 p1)
 	{
 		m_isDraging = false;
 		m_sceenPos = Vector2.zero;
@@ -199,7 +199,7 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 			PlayFirstShowTimeLine();
 		}
 		ULRCollectUtils.UpdateRedPoint();
@@ -210,40 +210,40 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 
 	private void PlayFirstShowTimeLine()
 	{
-		if (LocalUserConfig.Instance.Data.m_ulrDefaultId != m_boxInfo.BoxId && !string.IsNullOrEmpty(m_boxInfo._0024uMb().StartTimeLineAsset))
+		if (LocalUserConfig.Instance.Data.m_ulrDefaultId != m_boxInfo.BoxId && !string.IsNullOrEmpty(m_boxInfo._0024aNb().StartTimeLineAsset))
 		{
-			m_sceneCtrl.SetAllActorVis(_1: false);
-			m_mainCtrl.SetActiveSafely(_1: false);
+			m_sceneCtrl.SetAllActorVis(p1: false);
+			m_mainCtrl.SetActiveSafely(p2: false);
 			ULRCollectActorBase actor = m_sceneCtrl.GetActor(ULRBoxPosIndex.ULRBoxPosIndex_EntryBox);
 			if (actor != null)
 			{
-				actor.SetActiveSafely(_1: true);
+				actor.SetActiveSafely(p2: true);
 				actor.PlayOpenAni();
 			}
-			PlayTimeLine(m_boxInfo._0024uMb().StartTimeLineAsset, () =>
+			PlayTimeLine(m_boxInfo._0024aNb().StartTimeLineAsset, () =>
 			{
 			});
 			Singleton<TimerManager>.Instance.Start(1.5f, () =>
 			{
-				m_mainCtrl.SetActiveSafely(_1: true);
-				m_sceneCtrl.SetAllActorVis(_1: true);
+				m_mainCtrl.SetActiveSafely(p2: true);
+				m_sceneCtrl.SetAllActorVis(p1: true);
 			});
 		}
 	}
 
-	public bool PlayTimeLine(string _1, Action _1, GameObject _1 = null)
+	public bool PlayTimeLine(string p1, Action p2, GameObject p3 = null)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return true;
 		}
-		GameObject asset = AssetUtility.GetAsset<GameObject>(_1);
+		GameObject asset = AssetUtility.GetAsset<GameObject>(p1);
 		if (asset != null)
 		{
 			GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset);
-			if (gameObject != null && _1 != null)
+			if (gameObject != null && p3 != null)
 			{
-				gameObject.SetParent(_1);
+				gameObject.SetParent(p3);
 				gameObject.transform.localPosition = Vector3.zero;
 				Button componentInChildren = gameObject.GetComponentInChildren<Button>(includeInactive: true);
 				if (componentInChildren != null)
@@ -253,11 +253,11 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 				}
 			}
 			m_isPlayTimeLine = true;
-			m_timeLinePlayer.PlayTimeLine(gameObject, _1: true, m_sceneCtrl.CampCamera.GetComponent<CinemachineBrain>(), () =>
+			m_timeLinePlayer.PlayTimeLine(gameObject, p2: true, m_sceneCtrl.CampCamera.GetComponent<CinemachineBrain>(), () =>
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 				m_isPlayTimeLine = false;
 			}, null);
@@ -271,14 +271,14 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 		m_timeLinePlayer.ForceStop();
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
 		if (m_virCamActor != null)
 		{
 			ReleaseVirCamActor();
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
@@ -290,7 +290,7 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 		});
 	}
 
-	private void OnResetCb(UIControllerBase _1)
+	private void OnResetCb(UIControllerBase p1)
 	{
 		if (m_virCamActor == null)
 		{
@@ -302,24 +302,24 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 		}
 	}
 
-	public void OnCollectionTypeCb(ULRBoxPosIndex _1, int _1 = 0)
+	public void OnCollectionTypeCb(ULRBoxPosIndex p1, int p2 = 0)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case ULRBoxPosIndex.ULRBoxPosIndex_HeroDisplay:
 			ULRCollectCharacterUITask.StartUITask(m_currIntent, m_boxInfo.BoxId);
 			break;
 		case ULRBoxPosIndex.ULRBoxPosIndex_HeroCard:
 		{
-			int _2 = 0;
-			ConfigDataULRBoxCardInfo configDataULRBoxCardInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxCardInfo(_1);
-			if (configDataULRBoxCardInfo != null && !GameStaticVar.gamePlayer._0024aPD(configDataULRBoxCardInfo.UnlockConds, out _2))
+			int p3 = 0;
+			ConfigDataULRBoxCardInfo configDataULRBoxCardInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxCardInfo(p2);
+			if (configDataULRBoxCardInfo != null && !GameStaticVar.gamePlayer._0024cQD(configDataULRBoxCardInfo.UnlockConds, out p3))
 			{
 				TipWindowUITask.ShowTipWindow(configDataULRBoxCardInfo.NormalUnlockStr);
 			}
 			else
 			{
-				EnableSlotVirCam(_1, _1);
+				EnableSlotVirCam(p1, p2);
 			}
 			break;
 		}
@@ -328,7 +328,7 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 			Pause();
 			break;
 		case ULRBoxPosIndex.ULRBoxPosIndex_Clay:
-			EnableSlotVirCam(_1, _1);
+			EnableSlotVirCam(p1, p2);
 			break;
 		case ULRBoxPosIndex.ULRBoxPosIndex_HangSet:
 			ULRCollectCharacterDesignCollectionUITask.StartUITask(m_boxInfo.BoxId, m_currIntent);
@@ -351,13 +351,13 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 
 	private void ShowEntryBox()
 	{
-		if (string.IsNullOrEmpty(m_boxInfo._0024uMb().TimeLineAsset))
+		if (string.IsNullOrEmpty(m_boxInfo._0024aNb().TimeLineAsset))
 		{
 			StartBoxDisplayTask();
 		}
 		else
 		{
-			PlayTimeLine(m_boxInfo._0024uMb().TimeLineAsset, StartBoxDisplayTask);
+			PlayTimeLine(m_boxInfo._0024aNb().TimeLineAsset, StartBoxDisplayTask);
 		}
 	}
 
@@ -377,60 +377,60 @@ public class ULRCollectMainUITask(string _1) : UITask(typeof(ULRCollectMainUITas
 	{
 		if (m_virCamActor != null)
 		{
-			m_sceneCtrl.SetAllActorVis(_1: true);
-			m_sceneCtrl.m_environment.SetActiveSafely(_1: true);
-			m_virCamActor.EnableVirtualCamera(_1: false);
+			m_sceneCtrl.SetAllActorVis(p1: true);
+			m_sceneCtrl.m_environment.SetActiveSafely(p2: true);
+			m_virCamActor.EnableVirtualCamera(p1: false);
 			m_virCamActor.ResetRotationAndScale();
 			m_virCamActor.PlayAnimation(m_virCamActor.m_idleAni);
 			m_virCamActor = null;
-			m_mainCtrl.m_textDummy.SetActiveSafely(_1: true);
-			m_sceneCtrl.ProcessLock4TouchMove(_1: false);
+			m_mainCtrl.m_textDummy.SetActiveSafely(p2: true);
+			m_sceneCtrl.ProcessLock4TouchMove(p1: false);
 		}
-		m_mainCtrl.m_resetButton.SetActiveSafely(_1: false);
+		m_mainCtrl.m_resetButton.SetActiveSafely(p2: false);
 	}
 
-	private void EnableSlotVirCam(ULRBoxPosIndex _1, int _1 = 0)
+	private void EnableSlotVirCam(ULRBoxPosIndex p1, int p2 = 0)
 	{
-		m_sceneCtrl.SetAllActorVis(_1: false);
-		m_virCamActor = m_sceneCtrl.GetSlotActor(_1, _1);
+		m_sceneCtrl.SetAllActorVis(p1: false);
+		m_virCamActor = m_sceneCtrl.GetSlotActor(p1, p2);
 		if (m_virCamActor != null)
 		{
-			m_virCamActor.EnableVirtualCamera(_1: true);
-			m_virCamActor.SetActiveSafely(_1: true);
-			m_mainCtrl.m_textDummy.SetActiveSafely(_1: false);
-			m_sceneCtrl.m_environment.SetActiveSafely(_1: false);
-			m_sceneCtrl.ProcessLock4TouchMove(_1: true);
-			m_mainCtrl.m_resetButton.SetActiveSafely(_1: true);
+			m_virCamActor.EnableVirtualCamera(p1: true);
+			m_virCamActor.SetActiveSafely(p2: true);
+			m_mainCtrl.m_textDummy.SetActiveSafely(p2: false);
+			m_sceneCtrl.m_environment.SetActiveSafely(p2: false);
+			m_sceneCtrl.ProcessLock4TouchMove(p1: true);
+			m_mainCtrl.m_resetButton.SetActiveSafely(p2: true);
 		}
 	}
 
 	private void OnShowHeroFrame()
 	{
-		int unlockHeadFrame = m_boxInfo._0024uMb().UnlockHeadFrame;
+		int unlockHeadFrame = m_boxInfo._0024aNb().UnlockHeadFrame;
 		if (unlockHeadFrame == 0)
 		{
-			int num = m_boxInfo.BoxConf.OtherIds.get_Item((!m_boxInfo.ULRVersion) ? 1 : 0);
-			unlockHeadFrame = ConfigDataLoader.Instance.GetConfigDataULRBoxOtherInfo(num).UnlockHeadFrame;
+			int p = m_boxInfo.BoxConf.OtherIds.get_Item((!m_boxInfo.ULRVersion) ? 1 : 0);
+			unlockHeadFrame = ConfigDataLoader.Instance.GetConfigDataULRBoxOtherInfo(p).UnlockHeadFrame;
 			if (unlockHeadFrame == 0)
 			{
 				Debug.LogError("in OnShowHeroFrame, get item error !!!");
 				return;
 			}
 		}
-		if (!GameStaticVar.gamePlayer._0024cJD().ToList().Contains(unlockHeadFrame))
+		if (!GameStaticVar.gamePlayer._0024eKD().ToList().Contains(unlockHeadFrame))
 		{
 			ConfigDataHeadFrameInfo configDataHeadFrameInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(unlockHeadFrame);
 			TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_ULRTip1.GetString(), configDataHeadFrameInfo.Name));
 		}
 		else
 		{
-			PlayerInfoUITask.StartTask(null, PlayerInfoUITask.PlayerInfoMode.HeadIconChange, PlayerInfoHeadIconPanelType.HeadFrame, unlockHeadFrame, _1: true);
+			PlayerInfoUITask.StartTask(null, PlayerInfoUITask.PlayerInfoMode.HeadIconChange, PlayerInfoHeadIconPanelType.HeadFrame, unlockHeadFrame, p5: true);
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_boxInfo = uIIntentCustom.GetClassParam<ULRBoxInfo>("ULRBoxInfo");
 			if (m_boxInfo == null)

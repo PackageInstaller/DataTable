@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Guild.Client;
 
 public class GuildCompMoment : GuildCompMomentBase, IGuildCompMoment, IGuildCompMomentBase, IGuildCompBase, IGuildMomentBase, IGuildMoment
 {
-	public GuildCompMoment(IGuildCompOwner _1, IGuildMomentDataContainer _1)
-		: base(_1, _1)
+	public GuildCompMoment(IGuildCompOwner p1, IGuildMomentDataContainer p2)
+		: base(p1, p2)
 	{
 	}
 }

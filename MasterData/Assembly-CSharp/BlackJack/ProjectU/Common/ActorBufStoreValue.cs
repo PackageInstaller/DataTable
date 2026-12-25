@@ -12,16 +12,16 @@ public class ActorBufStoreValue
 
 	public float m_storeValue5;
 
-	public void _0024Ys(ActorBufStoreValue _1)
+	public void _0024Zs(ActorBufStoreValue p1)
 	{
-		m_storeValue1 = _1.m_storeValue1;
-		m_storeValue2 = _1.m_storeValue2;
-		m_storeValue3 = _1.m_storeValue3;
-		m_storeValue4 = _1.m_storeValue4;
-		m_storeValue5 = _1.m_storeValue5;
+		m_storeValue1 = p1.m_storeValue1;
+		m_storeValue2 = p1.m_storeValue2;
+		m_storeValue3 = p1.m_storeValue3;
+		m_storeValue4 = p1.m_storeValue4;
+		m_storeValue5 = p1.m_storeValue5;
 	}
 
-	public void _0024zs()
+	public void _0024aS()
 	{
 		m_storeValue1 = 0;
 		m_storeValue2 = 0;

@@ -11,9 +11,9 @@ public class GDChallengeRewardNetTask : NetWorkTaskBase<GDChallengeRewardNetTask
 
 	public List<BagItem> Reward = new List<BagItem>();
 
-	public GDChallengeRewardNetTask(int _1)
+	public GDChallengeRewardNetTask(int p1)
 	{
-		m_rewardIndex = _1;
+		m_rewardIndex = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -33,10 +33,10 @@ public class GDChallengeRewardNetTask : NetWorkTaskBase<GDChallengeRewardNetTask
 		m_playerContext.EventOnGDTribulationChallengeGetRewardAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1, List<BagItem> _1)
+	private void OnAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		Reward.AddRange(_1);
+		Result = p1;
+		Reward.AddRange(p3);
 		OnTransactionComplete();
 	}
 }

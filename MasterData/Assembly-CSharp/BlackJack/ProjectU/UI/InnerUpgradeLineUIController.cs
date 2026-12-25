@@ -34,19 +34,19 @@ public class InnerUpgradeLineUIController : MonoBehaviour
 
 	public event Action<ENInnerPipeLineMaskType, object> EventOnItemClick;
 
-	public void SetLineItemPrefabs(GameObject _1, GameObject _1, GameObject _1)
+	public void SetLineItemPrefabs(GameObject p1, GameObject p2, GameObject p3)
 	{
-		m_innerItemPrefab = _1;
-		m_3cSkillItemPrefab = _1;
-		m_innerItemActiveEffect = _1;
+		m_innerItemPrefab = p1;
+		m_3cSkillItemPrefab = p2;
+		m_innerItemActiveEffect = p3;
 	}
 
-	public void UpdateView(InnerPowerBranch _1, InnerPowerType _1, int _1, InnerPowerBranch _1)
+	public void UpdateView(InnerPowerBranch p1, InnerPowerType p2, int p3, InnerPowerBranch p4)
 	{
-		Branch = _1;
-		PowerType = _1;
-		m_charId = _1;
-		m_selectBranch = _1;
+		Branch = p1;
+		PowerType = p2;
+		m_charId = p3;
+		m_selectBranch = p4;
 		InitItemCtrls();
 		UpdateItemCtrls();
 	}
@@ -121,11 +121,11 @@ public class InnerUpgradeLineUIController : MonoBehaviour
 		}
 	}
 
-	private void OnItemClickCb(ENInnerPipeLineMaskType _1, object _1)
+	private void OnItemClickCb(ENInnerPipeLineMaskType p1, object p2)
 	{
 		if (EventOnItemClick != null)
 		{
-			EventOnItemClick(_1, _1);
+			EventOnItemClick(p1, p2);
 		}
 	}
 }

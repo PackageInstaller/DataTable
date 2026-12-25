@@ -104,19 +104,19 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 
 	private static int m_itemKeyConstValue = 10000;
 
-	public void Initialize(GameObject _1, GameObject _1)
+	public void Initialize(GameObject p1, GameObject p2)
 	{
 		m_isShowGridPosText = false;
-		m_decalRoot = _1;
-		m_dynamicGridRoot = _1;
+		m_decalRoot = p1;
+		m_dynamicGridRoot = p2;
 		InitializeEffectPrefab();
 		InitializeMaterial();
 		InitializeDecalGrid();
-		ShowOrHideGridBorderLine(_1: false);
+		ShowOrHideGridBorderLine(p1: false);
 		if (m_battleGridSelected == null)
 		{
-			GameObject gameObject = new GameObject("SelectItemDecal");
-			m_battleGridSelected = new BattleGridSelected(gameObject);
+			GameObject p3 = new GameObject("SelectItemDecal");
+			m_battleGridSelected = new BattleGridSelected(p3);
 			m_battleGridSelected.UpdateGridMaterial(ref m_gridMatOfSelected);
 			m_battleGridSelected.Hide();
 		}
@@ -131,9 +131,9 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 		m_dynamicGridRoot = null;
 	}
 
-	public void UnInitByIndex(int _1)
+	public void UnInitByIndex(int p1)
 	{
-		if (!m_mapGridDic.TryGetValue(_1, out var value))
+		if (!m_mapGridDic.TryGetValue(p1, out var value))
 		{
 			return;
 		}
@@ -142,7 +142,7 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 			item.Value.Dispose();
 		}
 		value.Clear();
-		m_mapGridDic.Remove(_1);
+		m_mapGridDic.Remove(p1);
 	}
 
 	protected override void UnInit()
@@ -164,38 +164,38 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 			item2.Value.m_gridEffectType = GridEffectType.None;
 			item2.Value.m_delayTime = 0f;
 		}
-		Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_gridDic.Values, _1: true);
+		Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_gridDic.Values, p2: true);
 		m_gridDic.Clear();
 	}
 
-	public void AddGirdSomeEfx(Grid2D _1, GridEffectType _1, float _1 = 0f, int _1 = 0, GameObject _1 = null)
+	public void AddGirdSomeEfx(Grid2D p1, GridEffectType p2, float p3 = 0f, int p4 = 0, GameObject p5 = null)
 	{
-		if (!m_battleGridEffectDic.ContainsKey(_1))
+		if (!m_battleGridEffectDic.ContainsKey(p1))
 		{
-			m_battleGridEffectDic.set_Item(_1, new BattleGridEfx
+			m_battleGridEffectDic.set_Item(p1, new BattleGridEfx
 			{
 				m_gridEffectType = GridEffectType.None
 			});
 		}
-		m_battleGridEffectDic.get_Item(_1).m_gridEffectType |= _1;
-		m_battleGridEffectDic.get_Item(_1).m_delayTime = _1;
-		m_battleGridEffectDic.get_Item(_1).m_rotation = _1;
-		m_battleGridEffectDic.get_Item(_1).m_dynamicEffect = _1;
+		m_battleGridEffectDic.get_Item(p1).m_gridEffectType |= p2;
+		m_battleGridEffectDic.get_Item(p1).m_delayTime = p3;
+		m_battleGridEffectDic.get_Item(p1).m_rotation = p4;
+		m_battleGridEffectDic.get_Item(p1).m_dynamicEffect = p5;
 	}
 
-	public void RemoveGridSomeEfx(Grid2D _1, GridEffectType _1)
+	public void RemoveGridSomeEfx(Grid2D p1, GridEffectType p2)
 	{
-		if (m_battleGridEffectDic.ContainsKey(_1))
+		if (m_battleGridEffectDic.ContainsKey(p1))
 		{
-			m_battleGridEffectDic.get_Item(_1).m_gridEffectType &= ~_1;
+			m_battleGridEffectDic.get_Item(p1).m_gridEffectType &= ~p2;
 		}
 	}
 
-	public void RemoveAllGridSomeEfx(GridEffectType _1)
+	public void RemoveAllGridSomeEfx(GridEffectType p1)
 	{
 		foreach (KeyValuePair<Grid2D, BattleGridEfx> item in m_battleGridEffectDic)
 		{
-			RemoveGridSomeEfx(item.Key, _1);
+			RemoveGridSomeEfx(item.Key, p1);
 		}
 	}
 
@@ -207,9 +207,9 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 		}
 	}
 
-	public BattleSceneGridItem GetGridItem(Grid2D _1)
+	public BattleSceneGridItem GetGridItem(Grid2D p1)
 	{
-		if (m_gridItemDic.TryGetValue(GetGridKey(_1), out var value))
+		if (m_gridItemDic.TryGetValue(GetGridKey(p1), out var value))
 		{
 			return value;
 		}
@@ -227,68 +227,68 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 			}
 			float delayTime = item.Value.m_delayTime;
 			GridEffectType gridEffectType = item.Value.m_gridEffectType;
-			value.ShowOrHideGridEffect(m_mineSetupPrefab, "MineSetupPrefab", ContainEfx(gridEffectType, GridEffectType.MineSetup), delayTime, _1: true, item.Value.m_rotation);
-			value.ShowOrHideGridEffect(m_mineSetupArrowPrefab, "MineSetupArrowPrefab", ContainEfx(gridEffectType, GridEffectType.MineSetupArrow), delayTime, _1: true, item.Value.m_rotation);
-			value.ShowOrHideGridEffect(m_enemySetupPrefab, "EnemySetupPrefab", ContainEfx(gridEffectType, GridEffectType.EnemySetup), delayTime, _1: true, item.Value.m_rotation);
-			value.ShowOrHideGridEffect(m_enemySetupArrowPrefab, "EnemySetupArrowPrefab", ContainEfx(gridEffectType, GridEffectType.EnemySetupArrow), delayTime, _1: true, item.Value.m_rotation);
-			value.ShowOrHideGridEffect(m_actorActivablePrefab, "ActorActivablePrefab", ContainEfx(gridEffectType, GridEffectType.Activable), delayTime, _1: true, item.Value.m_rotation);
-			value.ShowOrHideGridEffect(m_actorActivePrefab, "ActorActivePrefab", ContainEfx(gridEffectType, GridEffectType.Active), delayTime, _1: true, item.Value.m_rotation);
-			value.ShowOrHideGridEffect(m_attackablePrefab, "AttackablePrefab", ContainEfx(gridEffectType, GridEffectType.Attackable), delayTime, _1: true, item.Value.m_rotation);
-			value.ShowOrHideGridEffect(m_skillHurtRangePrefab, "SkillHurtRangePrefab", ContainEfx(gridEffectType, GridEffectType.SkillHurtRange), delayTime, _1: true, item.Value.m_rotation);
-			value.ShowOrHideGridEffect(m_skillCureRangePrefab, "SkillCureRangePrefab", ContainEfx(gridEffectType, GridEffectType.SkillCureRange), delayTime, _1: true, item.Value.m_rotation);
-			value.ShowOrHideGridEffect(m_skillMoveRangePrefab, "SkillMoveRangePrefab", ContainEfx(gridEffectType, GridEffectType.SkillMoveRange), delayTime, _1: true, item.Value.m_rotation);
-			value.ShowOrHideGridEffect(m_skillDirHurtRangePrefab, "SkillDirHurtRangePrefab", ContainEfx(gridEffectType, GridEffectType.SkillDirHurtRange), delayTime, _1: true, item.Value.m_rotation);
+			value.ShowOrHideGridEffect(m_mineSetupPrefab, "MineSetupPrefab", ContainEfx(gridEffectType, GridEffectType.MineSetup), delayTime, p5: true, item.Value.m_rotation);
+			value.ShowOrHideGridEffect(m_mineSetupArrowPrefab, "MineSetupArrowPrefab", ContainEfx(gridEffectType, GridEffectType.MineSetupArrow), delayTime, p5: true, item.Value.m_rotation);
+			value.ShowOrHideGridEffect(m_enemySetupPrefab, "EnemySetupPrefab", ContainEfx(gridEffectType, GridEffectType.EnemySetup), delayTime, p5: true, item.Value.m_rotation);
+			value.ShowOrHideGridEffect(m_enemySetupArrowPrefab, "EnemySetupArrowPrefab", ContainEfx(gridEffectType, GridEffectType.EnemySetupArrow), delayTime, p5: true, item.Value.m_rotation);
+			value.ShowOrHideGridEffect(m_actorActivablePrefab, "ActorActivablePrefab", ContainEfx(gridEffectType, GridEffectType.Activable), delayTime, p5: true, item.Value.m_rotation);
+			value.ShowOrHideGridEffect(m_actorActivePrefab, "ActorActivePrefab", ContainEfx(gridEffectType, GridEffectType.Active), delayTime, p5: true, item.Value.m_rotation);
+			value.ShowOrHideGridEffect(m_attackablePrefab, "AttackablePrefab", ContainEfx(gridEffectType, GridEffectType.Attackable), delayTime, p5: true, item.Value.m_rotation);
+			value.ShowOrHideGridEffect(m_skillHurtRangePrefab, "SkillHurtRangePrefab", ContainEfx(gridEffectType, GridEffectType.SkillHurtRange), delayTime, p5: true, item.Value.m_rotation);
+			value.ShowOrHideGridEffect(m_skillCureRangePrefab, "SkillCureRangePrefab", ContainEfx(gridEffectType, GridEffectType.SkillCureRange), delayTime, p5: true, item.Value.m_rotation);
+			value.ShowOrHideGridEffect(m_skillMoveRangePrefab, "SkillMoveRangePrefab", ContainEfx(gridEffectType, GridEffectType.SkillMoveRange), delayTime, p5: true, item.Value.m_rotation);
+			value.ShowOrHideGridEffect(m_skillDirHurtRangePrefab, "SkillDirHurtRangePrefab", ContainEfx(gridEffectType, GridEffectType.SkillDirHurtRange), delayTime, p5: true, item.Value.m_rotation);
 			value.ShowOrHideGridEffect(m_specialSkillSign1, "SpecialSkillSign1", ContainEfx(gridEffectType, GridEffectType.SpecialSkillSign1), delayTime);
 			GameObject dynamicEffect = item.Value.m_dynamicEffect;
-			string text = ((dynamicEffect == null) ? string.Empty : dynamicEffect.name);
-			value.ShowOrHideGridEffect(dynamicEffect, text, ContainEfx(gridEffectType, GridEffectType.DynamicSetUp), delayTime);
+			string p = ((dynamicEffect == null) ? string.Empty : dynamicEffect.name);
+			value.ShowOrHideGridEffect(dynamicEffect, p, ContainEfx(gridEffectType, GridEffectType.DynamicSetUp), delayTime);
 		}
 	}
 
-	private bool ContainEfx(GridEffectType _1, GridEffectType _1)
+	private bool ContainEfx(GridEffectType p1, GridEffectType p2)
 	{
-		return (_1 & _1) == _1;
+		return (p1 & p2) == p2;
 	}
 
-	public void ShowInteractionBornGrid(IEnumerable<BattleGrid> _1)
+	public void ShowInteractionBornGrid(IEnumerable<BattleGrid> p1)
 	{
-		HideAllInteractionGird(_1: true);
-		Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_gridDic.Values, _1: true);
+		HideAllInteractionGird(p1: true);
+		Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_gridDic.Values, p2: true);
 		m_gridDic.Clear();
-		foreach (BattleGrid item in _1)
+		foreach (BattleGrid item in p1)
 		{
 			BattleGridHelper battleGridHelper = Singleton<ClassPoolManager>.Instance.Fetch<BattleGridHelper>();
 			battleGridHelper.Reset();
 			battleGridHelper.m_battleGrid = item;
 			battleGridHelper.m_gridDecalType = BattleGridDecalType.Skill;
 			battleGridHelper.m_delayTime = 0f;
-			SetGridDic(new Grid2D(item._0024ueC(), item._0024UeC()), battleGridHelper);
+			SetGridDic(new Grid2D(item._0024PfC(), item._0024qfC()), battleGridHelper);
 		}
 		ShowInteractionGrid(m_gridDic);
 	}
 
-	public void ShowSummonBeastTargetGrid(BattleGrid _1)
+	public void ShowSummonBeastTargetGrid(BattleGrid p1)
 	{
-		HideAllInteractionGird(_1: true);
-		Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_gridDic.Values, _1: true);
+		HideAllInteractionGird(p1: true);
+		Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_gridDic.Values, p2: true);
 		m_gridDic.Clear();
 		BattleGridHelper battleGridHelper = Singleton<ClassPoolManager>.Instance.Fetch<BattleGridHelper>();
 		battleGridHelper.Reset();
-		battleGridHelper.m_battleGrid = _1;
+		battleGridHelper.m_battleGrid = p1;
 		battleGridHelper.m_gridDecalType = BattleGridDecalType.GreenGrid;
 		battleGridHelper.m_delayTime = 0f;
-		SetGridDic(new Grid2D(_1._0024ueC(), _1._0024UeC()), battleGridHelper);
+		SetGridDic(new Grid2D(p1._0024PfC(), p1._0024qfC()), battleGridHelper);
 		ShowInteractionGrid(m_gridDic);
 	}
 
-	public void ShowOrHideClickGrid(bool _1, Grid2D _1 = default(Grid2D))
+	public void ShowOrHideClickGrid(bool p1, Grid2D p2 = default(Grid2D))
 	{
 		BattleSceneGridItem value;
-		if (!_1 && m_battleGridSelected != null)
+		if (!p1 && m_battleGridSelected != null)
 		{
 			m_battleGridSelected.Hide();
 		}
-		else if (m_gridItemDic.TryGetValue(GetGridKey(_1.m_x, _1.m_y), out value))
+		else if (m_gridItemDic.TryGetValue(GetGridKey(p2.m_x, p2.m_y), out value))
 		{
 			Mesh sharedMesh = value.BattleGridDecal.DecalMeshFilter.sharedMesh;
 			m_battleGridSelected.UpdateGridMeshAndPosition(sharedMesh, value.BattleGridDecal.Position, GetNormalGridVertexColor(BattleGridDecalType.GridSelected));
@@ -301,57 +301,57 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 		HideAllInteractionGird();
 	}
 
-	public void ShowInteractionGrid(List<BattleGrid> _1, List<BattleGridInfo4Move> _1, List<BattleGridInfo4Select> _1, OtherGridSet _1, bool _1 = false)
+	public void ShowInteractionGrid(List<BattleGrid> p1, List<BattleGridInfo4Move> p2, List<BattleGridInfo4Select> p3, OtherGridSet p4, bool p5 = false)
 	{
-		HideAllInteractionGird(_1: true);
-		if (_1 == null || _1.Count == 0)
+		HideAllInteractionGird(p1: true);
+		if (p2 == null || p2.Count == 0)
 		{
 			return;
 		}
-		Grid2D grid2D = _1.get_Item(0).m_battleGrid._0024DH();
-		Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_gridDic.Values, _1: true);
+		Grid2D p6 = p2.get_Item(0).m_battleGrid._0024DH();
+		Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_gridDic.Values, p2: true);
 		m_gridDic.Clear();
-		if (_1 != null)
+		if (p3 != null)
 		{
-			foreach (BattleGridInfo4Select item in _1)
+			foreach (BattleGridInfo4Select item in p3)
 			{
-				Grid2D grid2D2 = item.m_battleGrid._0024DH();
-				float num = (float)Grid2D._0024afb(grid2D, grid2D2) * 0.05f;
+				Grid2D grid2D = item.m_battleGrid._0024DH();
+				float num = (float)Grid2D._0024gFb(p6, grid2D) * 0.05f;
 				BattleGridHelper battleGridHelper = Singleton<ClassPoolManager>.Instance.Fetch<BattleGridHelper>();
 				battleGridHelper.m_battleGrid = item.m_battleGrid;
 				battleGridHelper.m_isCanAttack = item.m_selectable;
 				battleGridHelper.m_gridDecalType = BattleGridDecalType.Attack;
 				battleGridHelper.m_delayTime = num;
-				SetGridDic(grid2D2, battleGridHelper);
-				if (_1 && item.m_selectable)
+				SetGridDic(grid2D, battleGridHelper);
+				if (p5 && item.m_selectable)
 				{
 					AddGirdSomeEfx(item.m_battleGrid._0024DH(), GridEffectType.Attackable, num);
 				}
 			}
 		}
-		foreach (BattleGrid item2 in _1)
+		foreach (BattleGrid item2 in p1)
 		{
-			Grid2D grid2D3 = item2._0024DH();
+			Grid2D grid2D2 = item2._0024DH();
 			if (!m_gridDic.TryGetValue(item2._0024DH(), out var value))
 			{
 				value = Singleton<ClassPoolManager>.Instance.Fetch<BattleGridHelper>();
 				value.Reset();
-				SetGridDic(grid2D3, value);
+				SetGridDic(grid2D2, value);
 			}
-			value.m_delayTime = (float)Grid2D._0024afb(grid2D, grid2D3) * 0.05f;
+			value.m_delayTime = (float)Grid2D._0024gFb(p6, grid2D2) * 0.05f;
 			value.m_battleGrid = item2;
 			value.m_gridDecalType = BattleGridDecalType.Move;
 		}
-		foreach (BattleGridInfo4Move item3 in _1)
+		foreach (BattleGridInfo4Move item3 in p2)
 		{
-			Grid2D grid2D4 = item3.m_battleGrid._0024DH();
+			Grid2D grid2D3 = item3.m_battleGrid._0024DH();
 			if (!m_gridDic.TryGetValue(item3.m_battleGrid._0024DH(), out var value2))
 			{
 				value2 = Singleton<ClassPoolManager>.Instance.Fetch<BattleGridHelper>();
 				value2.Reset();
-				SetGridDic(grid2D4, value2);
+				SetGridDic(grid2D3, value2);
 			}
-			value2.m_delayTime = (float)Grid2D._0024afb(grid2D, grid2D4) * 0.05f;
+			value2.m_delayTime = (float)Grid2D._0024gFb(p6, grid2D3) * 0.05f;
 			value2.m_battleGrid = item3.m_battleGrid;
 			if (item3.m_stayable)
 			{
@@ -362,11 +362,11 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 				value2.m_gridDecalType = BattleGridDecalType.Attack;
 			}
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
-			if (_1.m_cooperateGrids != null && _1.m_cooperateGrids.Count > 0)
+			if (p4.m_cooperateGrids != null && p4.m_cooperateGrids.Count > 0)
 			{
-				foreach (BattleGrid cooperateGrid in _1.m_cooperateGrids)
+				foreach (BattleGrid cooperateGrid in p4.m_cooperateGrids)
 				{
 					Grid2D key = cooperateGrid._0024DH();
 					if (m_gridDic.TryGetValue(key, out var value3) && (value3.m_gridDecalType == BattleGridDecalType.Move || value3.m_gridDecalType == BattleGridDecalType.MoveJump))
@@ -375,14 +375,14 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 					}
 				}
 			}
-			if (_1.m_countlessTiesGrids != null && _1.m_countlessTiesGrids.Count > 0)
+			if (p4.m_countlessTiesGrids != null && p4.m_countlessTiesGrids.Count > 0)
 			{
-				foreach (BattleGrid countlessTiesGrid in _1.m_countlessTiesGrids)
+				foreach (BattleGrid countlessTiesGrid in p4.m_countlessTiesGrids)
 				{
-					Grid2D grid2D5 = countlessTiesGrid._0024DH();
-					if (m_gridDic.TryGetValue(grid2D5, out var value4) && (value4.m_gridDecalType == BattleGridDecalType.Move || value4.m_gridDecalType == BattleGridDecalType.MoveJump))
+					Grid2D grid2D4 = countlessTiesGrid._0024DH();
+					if (m_gridDic.TryGetValue(grid2D4, out var value4) && (value4.m_gridDecalType == BattleGridDecalType.Move || value4.m_gridDecalType == BattleGridDecalType.MoveJump))
 					{
-						AddGirdSomeEfx(grid2D5, GridEffectType.SpecialSkillSign1, value4.m_delayTime);
+						AddGirdSomeEfx(grid2D4, GridEffectType.SpecialSkillSign1, value4.m_delayTime);
 					}
 				}
 			}
@@ -390,23 +390,23 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 		ShowInteractionGrid(m_gridDic);
 	}
 
-	public void ShowInteractionSkillGrid(Grid2D _1, List<BattleGridInfo4Select> _1, SkillEffectType _1, bool _1 = false, Grid2D? _1 = null)
+	public void ShowInteractionSkillGrid(Grid2D p1, List<BattleGridInfo4Select> p2, SkillEffectType p3, bool p4 = false, Grid2D? p5 = null)
 	{
-		HideAllInteractionGird(_1: true);
-		if (_1 == null || _1.Count == 0)
+		HideAllInteractionGird(p1: true);
+		if (p2 == null || p2.Count == 0)
 		{
 			return;
 		}
-		Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_gridDic.Values, _1: true);
+		Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_gridDic.Values, p2: true);
 		m_gridDic.Clear();
-		foreach (BattleGridInfo4Select item in _1)
+		foreach (BattleGridInfo4Select item in p2)
 		{
 			if (item.m_battleGrid == null)
 			{
 				continue;
 			}
 			Grid2D grid2D = item.m_battleGrid._0024DH();
-			float num = (_1 ? 0f : ((float)Grid2D._0024afb(_1, grid2D) * 0.05f));
+			float num = (p4 ? 0f : ((float)Grid2D._0024gFb(p1, grid2D) * 0.05f));
 			BattleGridHelper battleGridHelper = Singleton<ClassPoolManager>.Instance.Fetch<BattleGridHelper>();
 			battleGridHelper.Reset();
 			battleGridHelper.m_battleGrid = item.m_battleGrid;
@@ -415,7 +415,7 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 			SetGridDic(grid2D, battleGridHelper);
 			if (item.m_selectable)
 			{
-				switch (_1)
+				switch (p3)
 				{
 				case SkillEffectType.SkillEffectType_Damage:
 				case SkillEffectType.SkillEffectType_BounceDamage:
@@ -433,41 +433,41 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 					break;
 				case SkillEffectType.SkillEffectType_DirDamage:
 				{
-					Grid2D grid2D2 = Grid2D._0024Efb(grid2D, _1);
-					int num2;
+					Grid2D grid2D2 = Grid2D._0024KFb(grid2D, p1);
+					int p6;
 					if (grid2D2.m_x != 0)
 					{
-						num2 = ((grid2D2.m_x > 0) ? 90 : 270);
+						p6 = ((grid2D2.m_x > 0) ? 90 : 270);
 					}
 					else
 					{
-						num2 = ((grid2D2.m_y <= 0) ? 180 : 0);
+						p6 = ((grid2D2.m_y <= 0) ? 180 : 0);
 					}
-					AddGirdSomeEfx(item.m_battleGrid._0024DH(), GridEffectType.SkillDirHurtRange, num, num2);
+					AddGirdSomeEfx(item.m_battleGrid._0024DH(), GridEffectType.SkillDirHurtRange, num, p6);
 					break;
 				}
 				}
 			}
-			if (_1.HasValue && Grid2D._0024bfb(_1.Value, grid2D))
+			if (p5.HasValue && Grid2D._0024hFb(p5.Value, grid2D))
 			{
-				SetGridDecalType(_1, battleGridHelper);
+				SetGridDecalType(p3, battleGridHelper);
 			}
 		}
 		ShowInteractionGrid(m_gridDic);
 	}
 
-	public void ShowInteractionGrid(Grid2D _1, List<BattleGrid> _1)
+	public void ShowInteractionGrid(Grid2D p1, List<BattleGrid> p2)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p2 == null || p2.Count == 0)
 		{
 			return;
 		}
-		Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_gridDic.Values, _1: true);
+		Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_gridDic.Values, p2: true);
 		m_gridDic.Clear();
-		foreach (BattleGrid item in _1)
+		foreach (BattleGrid item in p2)
 		{
 			Grid2D grid2D = item._0024DH();
-			float delayTime = (float)Grid2D._0024afb(_1, grid2D) * 0.05f;
+			float delayTime = (float)Grid2D._0024gFb(p1, grid2D) * 0.05f;
 			BattleGridHelper battleGridHelper = Singleton<ClassPoolManager>.Instance.Fetch<BattleGridHelper>();
 			battleGridHelper.Reset();
 			battleGridHelper.m_battleGrid = item;
@@ -478,27 +478,27 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 		ShowInteractionGrid(m_gridDic);
 	}
 
-	public void ShowInteractionSkillAttackGrid(List<BattleGridInfo4Attack> _1, Grid2D _1, SkillEffectType _1 = SkillEffectType.SkillEffectType_Damage, Grid2D? _1 = null)
+	public void ShowInteractionSkillAttackGrid(List<BattleGridInfo4Attack> p1, Grid2D p2, SkillEffectType p3 = SkillEffectType.SkillEffectType_Damage, Grid2D? p4 = null)
 	{
-		HideAllInteractionGird(_1: true);
-		if (_1 == null || _1.Count == 0)
+		HideAllInteractionGird(p1: true);
+		if (p1 == null || p1.Count == 0)
 		{
 			return;
 		}
-		Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_gridDic.Values, _1: true);
+		Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_gridDic.Values, p2: true);
 		m_gridDic.Clear();
-		Grid2D grid2D = _1.get_Item(0).m_battleGrid._0024DH();
-		foreach (BattleGridInfo4Attack item in _1)
+		Grid2D p5 = p1.get_Item(0).m_battleGrid._0024DH();
+		foreach (BattleGridInfo4Attack item in p1)
 		{
-			Grid2D grid2D2 = item.m_battleGrid._0024DH();
-			float delayTime = (float)Grid2D._0024afb(grid2D, grid2D2) * 0.05f;
+			Grid2D grid2D = item.m_battleGrid._0024DH();
+			float delayTime = (float)Grid2D._0024gFb(p5, grid2D) * 0.05f;
 			BattleGridHelper battleGridHelper = Singleton<ClassPoolManager>.Instance.Fetch<BattleGridHelper>();
 			battleGridHelper.Reset();
 			battleGridHelper.m_battleGrid = item.m_battleGrid;
 			battleGridHelper.m_gridDecalType = BattleGridDecalType.Skill;
 			battleGridHelper.m_delayTime = delayTime;
-			SetGridDic(grid2D2, battleGridHelper);
-			SetGridDecalType(_1, battleGridHelper);
+			SetGridDic(grid2D, battleGridHelper);
+			SetGridDecalType(p3, battleGridHelper);
 			if (item.m_extraLogic)
 			{
 				battleGridHelper.m_gridDecalType = BattleGridDecalType.ExtraLogicGrid;
@@ -513,9 +513,9 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 				battleGridHelper.m_gridDecalType = BattleGridDecalType.DoubleDamageGrid;
 				break;
 			}
-			if (item.m_gridInfoType == GridInfoType.None && (Grid2D._0024bfb(_1, grid2D2) || (_1.HasValue && Grid2D._0024bfb(_1.Value, grid2D2))))
+			if (item.m_gridInfoType == GridInfoType.None && (Grid2D._0024hFb(p2, grid2D) || (p4.HasValue && Grid2D._0024hFb(p4.Value, grid2D))))
 			{
-				switch (_1)
+				switch (p3)
 				{
 				case SkillEffectType.SkillEffectType_BounceDamage:
 					battleGridHelper.m_gridDecalType = BattleGridDecalType.Attack;
@@ -529,14 +529,14 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 		ShowInteractionGrid(m_gridDic);
 	}
 
-	public void ShowGridDecal(List<GridDecalData> _1, bool _1 = false)
+	public void ShowGridDecal(List<GridDecalData> p1, bool p2 = false)
 	{
-		HideAllInteractionGird(_1: true);
-		Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_gridDic.Values, _1: true);
+		HideAllInteractionGird(p1: true);
+		Singleton<ClassPoolManager>.Instance.ReleaseCollection(m_gridDic.Values, p2: true);
 		m_gridDic.Clear();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			foreach (GridDecalData item in _1)
+			foreach (GridDecalData item in p1)
 			{
 				Grid2D grid2D = item.m_grid2D;
 				BattleGridHelper battleGridHelper = Singleton<ClassPoolManager>.Instance.Fetch<BattleGridHelper>();
@@ -546,7 +546,7 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 				SetGridDic(grid2D, battleGridHelper);
 			}
 		}
-		ShowInteractionGrid(m_gridDic, _1);
+		ShowInteractionGrid(m_gridDic, p2);
 	}
 
 	public void HideAllGrid()
@@ -556,11 +556,11 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 		HideAllInteractionGird();
 	}
 
-	public void AbsolutelyShowOrHideGridEffect(bool _1)
+	public void AbsolutelyShowOrHideGridEffect(bool p1)
 	{
 		if (!(m_dynamicGridRoot == null))
 		{
-			if (_1)
+			if (p1)
 			{
 				m_hideGridRootReferenceCount = Mathf.Max(0, m_hideGridRootReferenceCount - 1);
 			}
@@ -583,18 +583,18 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 		ShowOrHideGridBorderLine(m_isShowGridPosText);
 	}
 
-	public void SetRedGrid(Grid2D _1)
+	public void SetRedGrid(Grid2D p1)
 	{
-		if (m_gridItemDic.TryGetValue(GetGridKey(_1.m_x, _1.m_y), out var value))
+		if (m_gridItemDic.TryGetValue(GetGridKey(p1.m_x, p1.m_y), out var value))
 		{
 			Color normalGridVertexColor = GetNormalGridVertexColor(BattleGridDecalType.RedGrid);
 			value.UpdateGirdVertexColor(normalGridVertexColor, ref m_gridMatOfNormalDecal);
 		}
 	}
 
-	public void SetGreenGrid(Grid2D _1)
+	public void SetGreenGrid(Grid2D p1)
 	{
-		if (m_gridItemDic.TryGetValue(GetGridKey(_1.m_x, _1.m_y), out var value))
+		if (m_gridItemDic.TryGetValue(GetGridKey(p1.m_x, p1.m_y), out var value))
 		{
 			Color normalGridVertexColor = GetNormalGridVertexColor(BattleGridDecalType.GreenGrid);
 			value.UpdateGirdVertexColor(normalGridVertexColor, ref m_gridMatOfNormalDecal);
@@ -609,64 +609,64 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 		}
 	}
 
-	public void ShowGuidePath(List<BattleGrid> _1)
+	public void ShowGuidePath(List<BattleGrid> p1)
 	{
 		foreach (KeyValuePair<int, BattleSceneGridItem> item in m_gridItemDic)
 		{
 			item.Value.HideGuidePath();
 		}
-		if (_1 == null || _1.Count <= 1)
+		if (p1 == null || p1.Count <= 1)
 		{
 			return;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			if (m_gridItemDic.TryGetValue(GetGridKey(_1.get_Item(i)._0024DH()), out var value))
+			if (m_gridItemDic.TryGetValue(GetGridKey(p1.get_Item(i)._0024DH()), out var value))
 			{
-				GuideGridType guideGridType;
+				GuideGridType p2;
 				if (i != 0)
 				{
-					guideGridType = ((i != _1.Count - 1) ? value.BattleGridGuidePath.CalculateGridTypeAndRotation(_1.get_Item(i - 1), _1.get_Item(i), _1.get_Item(i + 1)) : value.BattleGridGuidePath.CalculateGridTypeAndRotation(_1.get_Item(i - 1), _1.get_Item(i), null));
+					p2 = ((i != p1.Count - 1) ? value.BattleGridGuidePath.CalculateGridTypeAndRotation(p1.get_Item(i - 1), p1.get_Item(i), p1.get_Item(i + 1)) : value.BattleGridGuidePath.CalculateGridTypeAndRotation(p1.get_Item(i - 1), p1.get_Item(i), null));
 				}
 				else
 				{
-					guideGridType = value.BattleGridGuidePath.CalculateGridTypeAndRotation(null, _1.get_Item(i), _1.get_Item(i + 1));
+					p2 = value.BattleGridGuidePath.CalculateGridTypeAndRotation(null, p1.get_Item(i), p1.get_Item(i + 1));
 				}
-				value.ShowGuidePath(GetPathGridVertexColor(guideGridType), ref m_girdMatOfGuidePath);
+				value.ShowGuidePath(GetPathGridVertexColor(p2), ref m_girdMatOfGuidePath);
 			}
 		}
 	}
 
-	public void ShowBattleAimRange(List<Grid2D> _1, List<Grid2D> _1)
+	public void ShowBattleAimRange(List<Grid2D> p1, List<Grid2D> p2)
 	{
 		foreach (KeyValuePair<int, BattleSceneGridItem> item in m_gridItemDic)
 		{
 			item.Value.HideAllAimRangeGridEffect();
 		}
-		if (_1 != null && _1.Count > 0)
+		if (p2 != null && p2.Count > 0)
 		{
-			foreach (Grid2D item2 in _1)
+			foreach (Grid2D item2 in p2)
 			{
 				if (m_gridItemDic.TryGetValue(GetGridKey(item2), out var value))
 				{
-					value.ShowOrHideAimRangeGridEffect(m_redAimRangePrefab, "RedAimRangePrefab", true, true);
+					value.ShowOrHideAimRangeGridEffect(m_redAimRangePrefab, "RedAimRangePrefab", p3: true, p4: true);
 				}
 			}
 		}
-		if (_1 == null || _1.Count <= 0)
+		if (p1 == null || p1.Count <= 0)
 		{
 			return;
 		}
-		foreach (Grid2D item3 in _1)
+		foreach (Grid2D item3 in p1)
 		{
 			if (m_gridItemDic.TryGetValue(GetGridKey(item3), out var value2))
 			{
-				value2.ShowOrHideAimRangeGridEffect(m_blueAimRangePrefab, "BlueAimRangePrefab", true, true);
+				value2.ShowOrHideAimRangeGridEffect(m_blueAimRangePrefab, "BlueAimRangePrefab", p3: true, p4: true);
 			}
 		}
 	}
 
-	public void ShowDangerRange(List<BattleGrid> _1)
+	public void ShowDangerRange(List<BattleGrid> p1)
 	{
 		foreach (KeyValuePair<int, BattleSceneGridItem> item in m_gridItemDic)
 		{
@@ -674,9 +674,9 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 		}
 		Dictionary<Grid2D, BattleGrid> dictionary = Singleton<BattleObjectPool>.Instance.Fetch<Dictionary<Grid2D, BattleGrid>>();
 		dictionary.Clear();
-		if (_1 != null && _1.Count > 0)
+		if (p1 != null && p1.Count > 0)
 		{
-			foreach (BattleGrid item2 in _1)
+			foreach (BattleGrid item2 in p1)
 			{
 				dictionary.set_Item(item2._0024DH(), item2);
 				if (!item2._0024NH())
@@ -693,97 +693,97 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 		foreach (KeyValuePair<int, BattleSceneGridItem> item4 in m_gridItemDic)
 		{
 			Grid2D gridPosition = item4.Value.m_gridPosition;
-			DangerRangeGridType dangerRangeGridType = DangerRangeGridType.None;
+			DangerRangeGridType p2 = DangerRangeGridType.None;
 			if (dictionary.ContainsKey(gridPosition))
 			{
-				dictionary.TryGetValue(Grid2D._0024efb(gridPosition, new Grid2D(0, 1)), out var value);
-				dictionary.TryGetValue(Grid2D._0024efb(gridPosition, new Grid2D(0, -1)), out var value2);
-				dictionary.TryGetValue(Grid2D._0024efb(gridPosition, new Grid2D(-1, 0)), out var value3);
-				dictionary.TryGetValue(Grid2D._0024efb(gridPosition, new Grid2D(1, 0)), out var value4);
-				dictionary.TryGetValue(Grid2D._0024efb(gridPosition, new Grid2D(1, 1)), out var value5);
-				dictionary.TryGetValue(Grid2D._0024efb(gridPosition, new Grid2D(-1, 1)), out var value6);
-				dictionary.TryGetValue(Grid2D._0024efb(gridPosition, new Grid2D(1, -1)), out var value7);
-				dictionary.TryGetValue(Grid2D._0024efb(gridPosition, new Grid2D(-1, -1)), out var value8);
-				dangerRangeGridType = item4.Value.BattleGridDangerRange.CalculateGridTypeAndRotation(value, value2, value3, value4, value5, value6, value7, value8);
+				dictionary.TryGetValue(Grid2D._0024kFb(gridPosition, new Grid2D(0, 1)), out var value);
+				dictionary.TryGetValue(Grid2D._0024kFb(gridPosition, new Grid2D(0, -1)), out var value2);
+				dictionary.TryGetValue(Grid2D._0024kFb(gridPosition, new Grid2D(-1, 0)), out var value3);
+				dictionary.TryGetValue(Grid2D._0024kFb(gridPosition, new Grid2D(1, 0)), out var value4);
+				dictionary.TryGetValue(Grid2D._0024kFb(gridPosition, new Grid2D(1, 1)), out var value5);
+				dictionary.TryGetValue(Grid2D._0024kFb(gridPosition, new Grid2D(-1, 1)), out var value6);
+				dictionary.TryGetValue(Grid2D._0024kFb(gridPosition, new Grid2D(1, -1)), out var value7);
+				dictionary.TryGetValue(Grid2D._0024kFb(gridPosition, new Grid2D(-1, -1)), out var value8);
+				p2 = item4.Value.BattleGridDangerRange.CalculateGridTypeAndRotation(value, value2, value3, value4, value5, value6, value7, value8);
 			}
-			Color _2 = GetDangerRangeGridVertexColor(dangerRangeGridType);
-			item4.Value.ShowDangerRange(ref _2, ref m_gridMatOfDangerRange);
+			Color p3 = GetDangerRangeGridVertexColor(p2);
+			item4.Value.ShowDangerRange(ref p3, ref m_gridMatOfDangerRange);
 		}
 	}
 
-	public void ShowOrHideGridBorderLine(bool _1)
+	public void ShowOrHideGridBorderLine(bool p1)
 	{
-		Shader.SetGlobalFloat("_Global_BorderLineRatio", _1 ? 1 : 0);
+		Shader.SetGlobalFloat("_Global_BorderLineRatio", p1 ? 1 : 0);
 	}
 
 	private void InitializeEffectPrefab()
 	{
-		Object resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SetupPrefab_Mine.prefab", _1: false);
+		Object resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SetupPrefab_Mine.prefab", p2: false);
 		if (resource != null)
 		{
 			m_mineSetupPrefab = resource as GameObject;
 		}
-		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SetupArrowPrefab_Mine.prefab", _1: false);
+		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SetupArrowPrefab_Mine.prefab", p2: false);
 		if (resource != null)
 		{
 			m_mineSetupArrowPrefab = resource as GameObject;
 		}
-		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SetupPrefab_Enemy.prefab", _1: false);
+		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SetupPrefab_Enemy.prefab", p2: false);
 		if (resource != null)
 		{
 			m_enemySetupPrefab = resource as GameObject;
 		}
-		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SetupArrowPrefab_Enemy.prefab", _1: false);
+		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SetupArrowPrefab_Enemy.prefab", p2: false);
 		if (resource != null)
 		{
 			m_enemySetupArrowPrefab = resource as GameObject;
 		}
-		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/Activable.prefab", _1: false);
+		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/Activable.prefab", p2: false);
 		if (resource != null)
 		{
 			m_actorActivablePrefab = resource as GameObject;
 		}
-		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/Active.prefab", _1: false);
+		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/Active.prefab", p2: false);
 		if (resource != null)
 		{
 			m_actorActivePrefab = resource as GameObject;
 		}
-		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/Attackable.prefab", _1: false);
+		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/Attackable.prefab", p2: false);
 		if (resource != null)
 		{
 			m_attackablePrefab = resource as GameObject;
 		}
-		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SkillRangeOfRed.prefab", _1: false);
+		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SkillRangeOfRed.prefab", p2: false);
 		if (resource != null)
 		{
 			m_skillHurtRangePrefab = resource as GameObject;
 		}
-		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SkillDirRange.prefab", _1: false);
+		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SkillDirRange.prefab", p2: false);
 		if (resource != null)
 		{
 			m_skillDirHurtRangePrefab = resource as GameObject;
 		}
-		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SkillRangeOfGreen.prefab", _1: false);
+		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SkillRangeOfGreen.prefab", p2: false);
 		if (resource != null)
 		{
 			m_skillCureRangePrefab = resource as GameObject;
 		}
-		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SkillRangeOfBlue.prefab", _1: false);
+		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SkillRangeOfBlue.prefab", p2: false);
 		if (resource != null)
 		{
 			m_skillMoveRangePrefab = resource as GameObject;
 		}
-		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SkillRangeOfdiamond.prefab", _1: false);
+		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SkillRangeOfdiamond.prefab", p2: false);
 		if (resource != null)
 		{
 			m_redAimRangePrefab = resource as GameObject;
 		}
-		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SkillRangeOfdiamond2.prefab", _1: false);
+		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/CommonFX/GridFX_ABS/Prefab/SkillRangeOfdiamond2.prefab", p2: false);
 		if (resource != null)
 		{
 			m_blueAimRangePrefab = resource as GameObject;
 		}
-		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1041/Prefab/PlayEFx_Hero1041_Caution.prefab", _1: false);
+		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1041/Prefab/PlayEFx_Hero1041_Caution.prefab", p2: false);
 		if (resource != null)
 		{
 			m_specialSkillSign1 = resource as GameObject;
@@ -792,37 +792,37 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 
 	private void InitializeMaterial()
 	{
-		Object resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/Materials_ABS/GridMaterial/GridMatPathOfSelected.mat", _1: false);
+		Object resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/Materials_ABS/GridMaterial/GridMatPathOfSelected.mat", p2: false);
 		if (resource != null)
 		{
 			m_gridMatOfSelected = resource as Material;
 		}
-		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/Materials_ABS/GridMaterial/GridMatPathOfNormalDecal.mat", _1: false);
+		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/Materials_ABS/GridMaterial/GridMatPathOfNormalDecal.mat", p2: false);
 		if (resource != null)
 		{
 			m_gridMatOfNormalDecal = resource as Material;
 		}
-		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/Materials_ABS/GridMaterial/GridMatPathOfGuidePath.mat", _1: false);
+		resource = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/Materials_ABS/GridMaterial/GridMatPathOfGuidePath.mat", p2: false);
 		if (resource != null)
 		{
 			m_girdMatOfGuidePath = resource as Material;
 		}
-		resource = Singleton<LoaderManager>.Instance.GetResource(ConstDefine.GridMatPathOfDangerRange, _1: false);
+		resource = Singleton<LoaderManager>.Instance.GetResource(ConstDefine.GridMatPathOfDangerRange, p2: false);
 		if (resource != null)
 		{
 			m_gridMatOfDangerRange = resource as Material;
 		}
-		resource = Singleton<LoaderManager>.Instance.GetResource(ConstDefine.GridMatPathOfBounceDamageRange, _1: false);
+		resource = Singleton<LoaderManager>.Instance.GetResource(ConstDefine.GridMatPathOfBounceDamageRange, p2: false);
 		if (resource != null)
 		{
 			m_gridMatOfSkillBounceDamage = resource as Material;
 		}
 	}
 
-	private Color GetNormalGridVertexColor(BattleGridDecalType _1, float _1 = 0f)
+	private Color GetNormalGridVertexColor(BattleGridDecalType p1, float p2 = 0f)
 	{
 		Color result = new Color(0f, 0f, 0f);
-		switch (_1)
+		switch (p1)
 		{
 		case BattleGridDecalType.Move:
 			result = new Color(2f, 0f, 0f);
@@ -863,7 +863,7 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 			result = new Color(1f, 2f, 0f);
 			break;
 		case BattleGridDecalType.ArrowGrid:
-			result = new Color(2f, 2f, _1);
+			result = new Color(2f, 2f, p2);
 			break;
 		case BattleGridDecalType.DoubleDamageGrid:
 			result = new Color(1f, 3f, 0f);
@@ -872,10 +872,10 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 		return result;
 	}
 
-	private Color GetPathGridVertexColor(GuideGridType _1)
+	private Color GetPathGridVertexColor(GuideGridType p1)
 	{
 		Color result = Color.black;
-		switch (_1)
+		switch (p1)
 		{
 		case GuideGridType.Begin:
 			result = new Color(1f, 1f, 0f, 1f);
@@ -893,10 +893,10 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 		return result;
 	}
 
-	private Color GetDangerRangeGridVertexColor(DangerRangeGridType _1)
+	private Color GetDangerRangeGridVertexColor(DangerRangeGridType p1)
 	{
 		Color result = Color.black;
-		switch (_1)
+		switch (p1)
 		{
 		case DangerRangeGridType.Edge0Corner0:
 			result = new Color(2f, 2f, 0f);
@@ -950,28 +950,28 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 		return result;
 	}
 
-	private void ShowInteractionGrid(Dictionary<Grid2D, BattleGridHelper> _1, bool _1 = false)
+	private void ShowInteractionGrid(Dictionary<Grid2D, BattleGridHelper> p1, bool p2 = false)
 	{
-		foreach (KeyValuePair<Grid2D, BattleGridHelper> item in _1)
+		foreach (KeyValuePair<Grid2D, BattleGridHelper> item in p1)
 		{
 			Grid2D key = item.Key;
 			if (m_gridItemDic.TryGetValue(GetGridKey(key.m_x, key.m_y), out var value))
 			{
 				if (item.Value.m_gridDecalType == BattleGridDecalType.SkillBounceDamageRange)
 				{
-					value.ShowDecal(ref m_gridMatOfSkillBounceDamage, item.Value.m_delayTime, _1);
+					value.ShowDecal(ref m_gridMatOfSkillBounceDamage, item.Value.m_delayTime, p2);
 				}
 				else
 				{
 					Color normalGridVertexColor = GetNormalGridVertexColor(item.Value.m_gridDecalType, item.Value.m_rotation);
-					value.ShowDecal(normalGridVertexColor, ref m_gridMatOfNormalDecal, item.Value.m_delayTime, _1);
+					value.ShowDecal(normalGridVertexColor, ref m_gridMatOfNormalDecal, item.Value.m_delayTime, p2);
 				}
 				m_maxDelayShowTime = ((m_maxDelayShowTime < item.Value.m_delayTime) ? item.Value.m_delayTime : m_maxDelayShowTime);
 			}
 		}
 	}
 
-	private void HideAllInteractionGird(bool _1 = false)
+	private void HideAllInteractionGird(bool p1 = false)
 	{
 		if (m_gridDic.Count > 0)
 		{
@@ -979,34 +979,34 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 			Grid2D key = m_gridDic.First().Key;
 			foreach (KeyValuePair<int, BattleSceneGridItem> item in m_gridItemDic)
 			{
-				float num = m_maxDelayShowTime - (float)Grid2D._0024afb(key, item.Value.m_gridPosition) * 0.05f;
-				item.Value.HideDecal(num * 0.5f, _1);
+				float num = m_maxDelayShowTime - (float)Grid2D._0024gFb(key, item.Value.m_gridPosition) * 0.05f;
+				item.Value.HideDecal(num * 0.5f, p1);
 			}
 		}
 		m_maxDelayShowTime = 0f;
 	}
 
-	private void SetGridDic(Grid2D _1, BattleGridHelper _1)
+	private void SetGridDic(Grid2D p1, BattleGridHelper p2)
 	{
-		if (m_gridDic.TryGetValue(_1, out var value))
+		if (m_gridDic.TryGetValue(p1, out var value))
 		{
-			Singleton<ClassPoolManager>.Instance.Release(value, _1: true);
-			m_gridDic.set_Item(_1, _1);
+			Singleton<ClassPoolManager>.Instance.Release(value, p2: true);
+			m_gridDic.set_Item(p1, p2);
 		}
 		else
 		{
-			m_gridDic.Add(_1, _1);
+			m_gridDic.Add(p1, p2);
 		}
 	}
 
-	private int GetGridKey(int _1, int _1)
+	private int GetGridKey(int p1, int p2)
 	{
-		return _1 * m_itemKeyConstValue + _1;
+		return p1 * m_itemKeyConstValue + p2;
 	}
 
-	private int GetGridKey(Grid2D _1)
+	private int GetGridKey(Grid2D p1)
 	{
-		return _1.m_x * m_itemKeyConstValue + _1.m_y;
+		return p1.m_x * m_itemKeyConstValue + p1.m_y;
 	}
 
 	private void InitializeDecalGrid()
@@ -1027,9 +1027,9 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 		}
 	}
 
-	private void InitializeDecalGrid(Dictionary<int, BattleSceneGridItem> _1)
+	private void InitializeDecalGrid(Dictionary<int, BattleSceneGridItem> p1)
 	{
-		_1.Clear();
+		p1.Clear();
 		MeshFilter[] componentsInChildren = m_decalRoot.GetComponentsInChildren<MeshFilter>();
 		foreach (MeshFilter meshFilter in componentsInChildren)
 		{
@@ -1037,32 +1037,32 @@ public class BattleSceneGridManager : Singleton<BattleSceneGridManager>, ITickab
 			Grid2D grid2D = new Grid2D(int.Parse(array[0]), int.Parse(array[1]));
 			BattleSceneGridItem battleSceneGridItem = new BattleSceneGridItem(m_dynamicGridRoot.transform, grid2D);
 			battleSceneGridItem.InitDecalGameObject(meshFilter.gameObject);
-			_1.set_Item(GetGridKey(grid2D), battleSceneGridItem);
+			p1.set_Item(GetGridKey(grid2D), battleSceneGridItem);
 		}
 	}
 
-	private void SetGridDecalType(SkillEffectType _1, BattleGridHelper _1)
+	private void SetGridDecalType(SkillEffectType p1, BattleGridHelper p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case SkillEffectType.SkillEffectType_Damage:
 		case SkillEffectType.SkillEffectType_ExtraMoveDamage:
 		case SkillEffectType.SkillEffectType_None:
-			_1.m_gridDecalType = BattleGridDecalType.Attack;
+			p2.m_gridDecalType = BattleGridDecalType.Attack;
 			break;
 		case SkillEffectType.SkillEffectType_Heal:
 		case SkillEffectType.SkillEffectType_ExtraMoveHeal:
-			_1.m_gridDecalType = BattleGridDecalType.SkillCureRange;
+			p2.m_gridDecalType = BattleGridDecalType.SkillCureRange;
 			break;
 		case SkillEffectType.SkillEffectType_ExtraMove:
-			_1.m_gridDecalType = BattleGridDecalType.Move;
+			p2.m_gridDecalType = BattleGridDecalType.Move;
 			break;
 		case SkillEffectType.SkillEffectType_DirDamage:
-			_1.m_gridDecalType = BattleGridDecalType.Attack;
+			p2.m_gridDecalType = BattleGridDecalType.Attack;
 			break;
 		case SkillEffectType.SkillEffectType_BounceDamage:
 		case SkillEffectType.SkillEffectType_BounceHeal:
-			_1.m_gridDecalType = BattleGridDecalType.SkillBounceDamageRange;
+			p2.m_gridDecalType = BattleGridDecalType.SkillBounceDamageRange;
 			break;
 		}
 	}

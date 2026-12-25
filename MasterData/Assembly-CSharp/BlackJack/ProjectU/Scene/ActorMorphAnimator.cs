@@ -64,24 +64,24 @@ public class ActorMorphAnimator : MonoBehaviour
 		}
 	}
 
-	public void Play(string _1, float _1, int _1 = 0)
+	public void Play(string p1, float p2, int p3 = 0)
 	{
 		PlayInfo item = new PlayInfo
 		{
-			clipName = _1,
-			fadeTime = _1,
-			layerIndex = _1
+			clipName = p1,
+			fadeTime = p2,
+			layerIndex = p3
 		};
 		m_playInfoList.Add(item);
 	}
 
-	public void ResetState(float _1, int _1 = 0)
+	public void ResetState(float p1, int p2 = 0)
 	{
 		PlayInfo item = new PlayInfo
 		{
 			clipName = string.Empty,
-			fadeTime = _1,
-			layerIndex = _1
+			fadeTime = p1,
+			layerIndex = p2
 		};
 		m_playInfoList.Add(item);
 	}
@@ -90,56 +90,56 @@ public class ActorMorphAnimator : MonoBehaviour
 	{
 	}
 
-	public void ApplyClip(string _1)
+	public void ApplyClip(string p1)
 	{
 	}
 
-	public void SetOverrideValue(string _1, float _1, float _1, int _1 = 0)
+	public void SetOverrideValue(string p1, float p2, float p3, int p4 = 0)
 	{
-		int blendShapeIndex = GetBlendShapeIndex(_1);
+		int blendShapeIndex = GetBlendShapeIndex(p1);
 		if (blendShapeIndex >= 0)
 		{
-			SetOverrideValue(blendShapeIndex, _1, _1, _1);
+			SetOverrideValue(blendShapeIndex, p2, p3, p4);
 		}
 	}
 
-	public void SetOverrideValue(int _1, float _1, float _1, int _1 = 0)
+	public void SetOverrideValue(int p1, float p2, float p3, int p4 = 0)
 	{
-		GetLayer(_1).SetOverride(_1, _1, _1);
+		GetLayer(p4).SetOverride(p1, p2, p3);
 	}
 
-	public void SetOverrideValue(int _1, float _1, float _1, Action _1, int _1 = 0)
-	{
-	}
-
-	public void ResetOverrideValue(int _1, float _1, int _1 = 0)
-	{
-		GetLayer(_1).ResetOverride(_1);
-	}
-
-	public void ResetOverrideValue(int _1, float _1, Action _1, int _1 = 0)
+	public void SetOverrideValue(int p1, float p2, float p3, Action p4, int p5 = 0)
 	{
 	}
 
-	public int GetBlendShapeIndex(string _1)
+	public void ResetOverrideValue(int p1, float p2, int p3 = 0)
 	{
-		return m_blendShapeNameList.IndexOf(_1);
+		GetLayer(p3).ResetOverride(p1);
 	}
 
-	public string GetBlendShapeName(int _1)
+	public void ResetOverrideValue(int p1, float p2, Action p3, int p4 = 0)
 	{
-		if (_1 >= 0 && _1 < m_blendShapeNameList.Count)
+	}
+
+	public int GetBlendShapeIndex(string p1)
+	{
+		return m_blendShapeNameList.IndexOf(p1);
+	}
+
+	public string GetBlendShapeName(int p1)
+	{
+		if (p1 >= 0 && p1 < m_blendShapeNameList.Count)
 		{
-			return m_blendShapeNameList.get_Item(_1);
+			return m_blendShapeNameList.get_Item(p1);
 		}
 		return string.Empty;
 	}
 
-	private void PlayInternal(PlayInfo _1)
+	private void PlayInternal(PlayInfo p1)
 	{
-		string clipName = _1.clipName;
-		int layerIndex = _1.layerIndex;
-		float fadeTime = _1.fadeTime;
+		string clipName = p1.clipName;
+		int layerIndex = p1.layerIndex;
+		float fadeTime = p1.fadeTime;
 		ActorMorphLayer layer = GetLayer(layerIndex);
 		ActorMorphAnimClipInfo clipInfo = GetClipInfo(clipName);
 		ActorMorphAnimClipInfo clipInfo2 = GetClipInfo(layer.curClipName);
@@ -159,9 +159,9 @@ public class ActorMorphAnimator : MonoBehaviour
 			int num = m_tempIntList.get_Item(i);
 			int blendShapeIndexLocation = GetBlendShapeIndexLocation(clipInfo2, clipInfo, num);
 			ActorMorphLayer topLayerUsing = GetTopLayerUsing(num, layerIndex);
-			ActorMorphFadeHandler fadeHandler = m_fadePool.GetFadeHandler(num, _1: true);
+			ActorMorphFadeHandler fadeHandler = m_fadePool.GetFadeHandler(num, p2: true);
 			float blendShapeWeight = GetBlendShapeWeight(num);
-			float _2;
+			float p2;
 			if (blendShapeIndexLocation < 0)
 			{
 				if (topLayerUsing != null)
@@ -173,9 +173,9 @@ public class ActorMorphAnimator : MonoBehaviour
 					fadeHandler.Start(num, blendShapeWeight, 0f, fadeTime);
 				}
 			}
-			else if (clipInfo.TryGetStartValue(num, out _2))
+			else if (clipInfo.TryGetStartValue(num, out p2))
 			{
-				fadeHandler.Start(num, blendShapeWeight, _2, fadeTime);
+				fadeHandler.Start(num, blendShapeWeight, p2, fadeTime);
 			}
 		}
 		m_tempIntList.Clear();
@@ -188,59 +188,59 @@ public class ActorMorphAnimator : MonoBehaviour
 		}
 	}
 
-	private void CollectAllBlendShapeIndex(ActorMorphAnimClipInfo _1, List<int> _1)
+	private void CollectAllBlendShapeIndex(ActorMorphAnimClipInfo p1, List<int> p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		for (int i = 0; i < _1.blendShapeIndexList.Count; i++)
+		for (int i = 0; i < p1.blendShapeIndexList.Count; i++)
 		{
-			if (!_1.Contains(_1.blendShapeIndexList.get_Item(i)))
+			if (!p2.Contains(p1.blendShapeIndexList.get_Item(i)))
 			{
-				_1.Add(_1.blendShapeIndexList.get_Item(i));
+				p2.Add(p1.blendShapeIndexList.get_Item(i));
 			}
 		}
 	}
 
-	private void ExceptAllHigherLayerBlendShapeIndex(List<int> _1, int _1)
+	private void ExceptAllHigherLayerBlendShapeIndex(List<int> p1, int p2)
 	{
-		for (int num = _1.Count - 1; num >= 0; num--)
+		for (int num = p1.Count - 1; num >= 0; num--)
 		{
-			ActorMorphLayer topLayerUsing = GetTopLayerUsing(m_tempIntList.get_Item(num), _1);
-			if (topLayerUsing != null && topLayerUsing.index > _1)
+			ActorMorphLayer topLayerUsing = GetTopLayerUsing(m_tempIntList.get_Item(num), p2);
+			if (topLayerUsing != null && topLayerUsing.index > p2)
 			{
-				_1.RemoveAt(num);
+				p1.RemoveAt(num);
 			}
 		}
 	}
 
-	private int GetBlendShapeIndexLocation(ActorMorphAnimClipInfo _1, ActorMorphAnimClipInfo _1, int _1)
+	private int GetBlendShapeIndexLocation(ActorMorphAnimClipInfo p1, ActorMorphAnimClipInfo p2, int p3)
 	{
-		if (_1 == null && _1 == null)
+		if (p1 == null && p2 == null)
 		{
 			Debug.LogError("Error: Both Clip Info is Null");
 		}
 		int num = 0;
-		if (_1 != null && _1.blendShapeIndexList.Contains(_1))
+		if (p1 != null && p1.blendShapeIndexList.Contains(p3))
 		{
 			num--;
 		}
-		if (_1 != null && _1.blendShapeIndexList.Contains(_1))
+		if (p2 != null && p2.blendShapeIndexList.Contains(p3))
 		{
 			num++;
 		}
 		return num;
 	}
 
-	private ActorMorphLayer GetTopLayerUsing(int _1, int _1 = -1)
+	private ActorMorphLayer GetTopLayerUsing(int p1, int p2 = -1)
 	{
 		for (int num = m_layerList.Count - 1; num >= 0; num--)
 		{
-			if (m_layerList.get_Item(num).index != _1)
+			if (m_layerList.get_Item(num).index != p2)
 			{
 				ActorMorphAnimClipInfo clipInfo = GetClipInfo(m_layerList.get_Item(num).curClipName);
-				if (clipInfo != null && clipInfo.blendShapeIndexList.Contains(_1))
+				if (clipInfo != null && clipInfo.blendShapeIndexList.Contains(p1))
 				{
 					return m_layerList.get_Item(num);
 				}
@@ -249,11 +249,11 @@ public class ActorMorphAnimator : MonoBehaviour
 		return null;
 	}
 
-	public ActorMorphAnimClipInfo GetClipInfo(string _1)
+	public ActorMorphAnimClipInfo GetClipInfo(string p1)
 	{
 		for (int i = 0; i < m_clipInfoList.Count; i++)
 		{
-			if (m_clipInfoList.get_Item(i).name == _1)
+			if (m_clipInfoList.get_Item(i).name == p1)
 			{
 				return m_clipInfoList.get_Item(i);
 			}
@@ -261,46 +261,46 @@ public class ActorMorphAnimator : MonoBehaviour
 		return null;
 	}
 
-	private float OnFadeGetEndValue(int _1)
+	private float OnFadeGetEndValue(int p1)
 	{
-		return GetBlendShapeWeight(_1);
+		return GetBlendShapeWeight(p1);
 	}
 
-	private void OnFadeSetValue(int _1, float _1)
+	private void OnFadeSetValue(int p1, float p2)
 	{
-		SetBlendShapeWeight(_1, _1);
+		SetBlendShapeWeight(p1, p2);
 	}
 
-	private float GetBlendShapeWeight(int _1)
+	private float GetBlendShapeWeight(int p1)
 	{
 		if (m_meshRenderer == null)
 		{
 			return 0f;
 		}
-		return m_meshRenderer.GetBlendShapeWeight(_1);
+		return m_meshRenderer.GetBlendShapeWeight(p1);
 	}
 
-	private void SetBlendShapeWeight(int _1, float _1)
+	private void SetBlendShapeWeight(int p1, float p2)
 	{
-		if (!(m_meshRenderer == null) && _1 >= 0 && _1 < m_meshRenderer.sharedMesh.blendShapeCount)
+		if (!(m_meshRenderer == null) && p1 >= 0 && p1 < m_meshRenderer.sharedMesh.blendShapeCount)
 		{
-			m_meshRenderer.SetBlendShapeWeight(_1, _1);
+			m_meshRenderer.SetBlendShapeWeight(p1, p2);
 		}
 	}
 
-	public ActorMorphLayer GetLayer(int _1)
+	public ActorMorphLayer GetLayer(int p1)
 	{
 		ActorMorphLayer actorMorphLayer;
 		for (int i = 0; i < m_layerList.Count; i++)
 		{
 			actorMorphLayer = m_layerList.get_Item(i);
-			if (actorMorphLayer.index == _1)
+			if (actorMorphLayer.index == p1)
 			{
 				return actorMorphLayer;
 			}
 		}
 		actorMorphLayer = new ActorMorphLayer();
-		actorMorphLayer.index = _1;
+		actorMorphLayer.index = p1;
 		int num = -1;
 		for (int j = 0; j < m_layerList.Count; j++)
 		{

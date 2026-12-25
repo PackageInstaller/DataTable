@@ -46,23 +46,23 @@ public class FlopGameRandomStoreItemUIController : UIControllerBase
 	{
 	}
 
-	public void InitItem(FlopGameRandomStoreUITask.RandomStoreItemData _1)
+	public void InitItem(FlopGameRandomStoreUITask.RandomStoreItemData p1)
 	{
-		m_data = _1;
-		m_itemNameText.text = ConfigDataUtils._0024MGb(m_data.Config.NameStrKey);
+		m_data = p1;
+		m_itemNameText.text = ConfigDataUtils._0024Shb(m_data.Config.NameStrKey);
 		m_itemCount.text = m_data.Config.Count.ToString();
 		UIUtility.SetItemIcon(m_itemIconImage, m_data.Config.ItemId, m_data.Config.ItemType);
 		int itemRarity = (int)UIUtility.GetItemRarity(m_data.Config.ItemId, m_data.Config.ItemType);
 		if (itemRarity >= 1)
 		{
-			m_qualityImage.SetActiveSafely(_1: true);
+			m_qualityImage.SetActiveSafely(p2: true);
 			m_qualityImage.SetSpriteSafely(AssetUtility.GetSprite(ConstDefine.StoreItemRarityBg[itemRarity - 1]));
 		}
 		else
 		{
-			m_qualityImage.SetActiveSafely(_1: false);
+			m_qualityImage.SetActiveSafely(p2: false);
 		}
-		int num = GameStaticVar.gamePlayer._0024fce();
+		int num = GameStaticVar.gamePlayer._0024hde();
 		m_discountObj.SetActiveSafely(num < 100);
 		m_discountText.text = ((float)num / 10f).ToString();
 		foreach (ItemInfo needItem in m_data.Config.NeedItems)

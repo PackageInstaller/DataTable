@@ -1,0 +1,25 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum MajorBattleFieldPresentationTriggerType
+{
+	[OriginalName("MajorBattleFieldPresentationTriggerType_Unknow")]
+	MajorBattleFieldPresentationTriggerType_Unknow,
+	[OriginalName("MajorBattleFieldPresentationTriggerType_SupplyRange")]
+	MajorBattleFieldPresentationTriggerType_SupplyRange,
+	[OriginalName("MajorBattleFieldPresentationTriggerType_MapEvent")]
+	MajorBattleFieldPresentationTriggerType_MapEvent,
+	[OriginalName("MajorBattleFieldPresentationTriggerType_CaptureGrid")]
+	MajorBattleFieldPresentationTriggerType_CaptureGrid,
+	[OriginalName("MajorBattleFieldPresentationTriggerType_ClickMove")]
+	MajorBattleFieldPresentationTriggerType_ClickMove,
+	[OriginalName("MajorBattleFieldPresentationTriggerType_FirstArrival")]
+	MajorBattleFieldPresentationTriggerType_FirstArrival,
+	[OriginalName("MajorBattleFieldPresentationTriggerType_DayChanged")]
+	MajorBattleFieldPresentationTriggerType_DayChanged,
+	[OriginalName("MajorBattleFieldPresentationTriggerType_BeforeBattle")]
+	MajorBattleFieldPresentationTriggerType_BeforeBattle,
+	[OriginalName("MajorBattleFieldPresentationTriggerType_MoveSucceeded")]
+	MajorBattleFieldPresentationTriggerType_MoveSucceeded
+}

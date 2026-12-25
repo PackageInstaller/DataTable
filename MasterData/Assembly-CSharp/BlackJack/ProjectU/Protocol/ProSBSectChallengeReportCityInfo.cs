@@ -78,13 +78,13 @@ public sealed class ProSBSectChallengeReportCityInfo : IMessage<ProSBSectChallen
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectChallengeReportCityInfo(ProSBSectChallengeReportCityInfo _1)
+	public ProSBSectChallengeReportCityInfo(ProSBSectChallengeReportCityInfo p1)
 		: this()
 	{
-		CityId_ = _1.CityId_;
-		IsWin_ = _1.IsWin_;
-		BattleReportId_ = _1.BattleReportId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CityId_ = p1.CityId_;
+		IsWin_ = p1.IsWin_;
+		BattleReportId_ = p1.BattleReportId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProSBSectChallengeReportCityInfo : IMessage<ProSBSectChallen
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectChallengeReportCityInfo);
+		return Equals(p1 as ProSBSectChallengeReportCityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectChallengeReportCityInfo _1)
+	public bool Equals(ProSBSectChallengeReportCityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CityId != _1.CityId)
+		if (CityId != p1.CityId)
 		{
 			return false;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		if (BattleReportId != _1.BattleReportId)
+		if (BattleReportId != p1.BattleReportId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProSBSectChallengeReportCityInfo : IMessage<ProSBSectChallen
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CityId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CityId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CityId);
 		}
 		if (IsWin)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsWin);
 		}
 		if (BattleReportId != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteUInt64(BattleReportId);
+			p1.WriteRawTag(24);
+			p1.WriteUInt64(BattleReportId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProSBSectChallengeReportCityInfo : IMessage<ProSBSectChallen
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectChallengeReportCityInfo _1)
+	public void MergeFrom(ProSBSectChallengeReportCityInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CityId != 0)
+			if (p1.CityId != 0)
 			{
-				CityId = _1.CityId;
+				CityId = p1.CityId;
 			}
-			if (_1.IsWin)
+			if (p1.IsWin)
 			{
-				IsWin = _1.IsWin;
+				IsWin = p1.IsWin;
 			}
-			if (_1.BattleReportId != 0L)
+			if (p1.BattleReportId != 0L)
 			{
-				BattleReportId = _1.BattleReportId;
+				BattleReportId = p1.BattleReportId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CityId = _1.ReadInt32();
+				CityId = p1.ReadInt32();
 				break;
 			case 16u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			case 24u:
-				BattleReportId = _1.ReadUInt64();
+				BattleReportId = p1.ReadUInt64();
 				break;
 			}
 		}

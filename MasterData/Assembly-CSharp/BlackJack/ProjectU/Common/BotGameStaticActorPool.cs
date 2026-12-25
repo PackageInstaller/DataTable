@@ -6,54 +6,54 @@ namespace BlackJack.ProjectU.Common;
 
 public class BotGameStaticActorPool : StaticActorPoolBase
 {
-	private int _0024KZA;
+	private int _0024iab;
 
-	private IGamePlayerCompBotGameBase _0024lZA;
+	private IGamePlayerCompBotGameBase _0024Iab;
 
-	private bool _0024LZA;
+	private bool _0024jab;
 
-	public BotGameStaticActorPool(IGamePlayerCompBotGameBase _1, int _1)
+	public BotGameStaticActorPool(IGamePlayerCompBotGameBase p1, int p2)
 	{
-		_0024KZA = _1;
-		_0024lZA = _1;
+		_0024iab = p2;
+		_0024Iab = p1;
 	}
 
-	public override IEnumerable<IStaticActor> _0024OPd()
+	public override IEnumerable<IStaticActor> _0024QQd()
 	{
-		if (!_0024LZA)
+		if (!_0024jab)
 		{
-			foreach (IStaticActor item in _0024lZA._0024AKD(_0024KZA))
+			foreach (IStaticActor item in _0024Iab._0024CLD(_0024iab))
 			{
 				m_staticActors.Add(item);
 			}
-			_0024LZA = true;
+			_0024jab = true;
 		}
 		return m_staticActors;
 	}
 
-	public override bool _0024pPd(StaticActorPoolType _1)
+	public override bool _0024rQd(StaticActorPoolType p1)
 	{
-		return _1 == StaticActorPoolType.StaticActorPoolType_BotGame;
+		return p1 == StaticActorPoolType.StaticActorPoolType_BotGame;
 	}
 
-	public override bool _0024qPd(out EquipSeparatorType _1)
+	public override bool _0024sQd(out EquipSeparatorType p1)
 	{
-		_1 = EquipSeparatorType.EquipSeparatorType_BotGame;
-		ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(_0024KZA);
+		p1 = EquipSeparatorType.EquipSeparatorType_BotGame;
+		ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(_0024iab);
 		if (configDataBotGameEntryInfo == null)
 		{
 			return false;
 		}
-		_1 = configDataBotGameEntryInfo.ESType;
+		p1 = configDataBotGameEntryInfo.ESType;
 		return true;
 	}
 
-	public override IStaticActor _0024PPd(int _1)
+	public override IStaticActor _0024RQd(int p1)
 	{
-		IStaticActor staticActor = _0024lZA._0024bKD(_0024KZA, _1);
-		if (staticActor != null && _0024LZA)
+		IStaticActor staticActor = _0024Iab._0024dLD(_0024iab, p1);
+		if (staticActor != null && _0024jab)
 		{
-			IStaticActor staticActor2 = m_staticActors.Find((IStaticActor staticActor3) => staticActor3.GetCharacterId() == _1);
+			IStaticActor staticActor2 = m_staticActors.Find((IStaticActor staticActor3) => staticActor3.GetCharacterId() == p1);
 			if (staticActor2 != null)
 			{
 				m_staticActors.Remove(staticActor2);

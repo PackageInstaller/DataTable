@@ -32,9 +32,9 @@ public class FengShenIntoNextDayNetWork : NetWorkTaskBase<FengShenIntoNextDayNet
 		}
 	}
 
-	private void OnFengShenIntoNextDayAck(int _1)
+	private void OnFengShenIntoNextDayAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -49,7 +49,7 @@ public class CatBlindBoxRewardPreviewUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_rewardGroupPools.Setup(m_rewardGroupPrefab, m_rewardGroupRoot);
-		m_rewardGroupPrefab.SetActiveSafely(_1: false);
+		m_rewardGroupPrefab.SetActiveSafely(p2: false);
 		m_bgBackBtn.AddClickListener(OnCloseBtnClick);
 		m_prevBtn.AddClickListener(() =>
 		{
@@ -61,43 +61,43 @@ public class CatBlindBoxRewardPreviewUIController : UIControllerBase
 		});
 	}
 
-	public void Show(PrizePoolInfo _1)
+	public void Show(PrizePoolInfo p1)
 	{
-		m_showPoolInfo = _1;
-		FillContent(_1);
+		m_showPoolInfo = p1;
+		FillContent(p1);
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void Switch(PrizePoolInfo _1)
+	public void Switch(PrizePoolInfo p1)
 	{
-		m_showPoolInfo = _1;
-		FillContent(_1);
+		m_showPoolInfo = p1;
+		FillContent(p1);
 		m_switchStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void Close(Action _1)
+	public void Close(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void FillContent(PrizePoolInfo _1)
+	private void FillContent(PrizePoolInfo p1)
 	{
 		m_rewardGroupPools.Deactive();
-		IEnumerable<CatBoxRewardItem> enumerable = _1.RewardItems.Where((CatBoxRewardItem catBoxRewardItem) => catBoxRewardItem.IsGrandPrize);
-		m_rewardGroupPools.Allocate().FillItems(enumerable, StringTableId.StringTableId_CatBoxGrandPrize.GetString());
-		IEnumerable<CatBoxRewardItem> enumerable2 = _1.RewardItems.Where((CatBoxRewardItem catBoxRewardItem) => catBoxRewardItem.IsSecondPrize);
-		m_rewardGroupPools.Allocate().FillItems(enumerable2, StringTableId.StringTableId_CatBoxSecondPrize.GetString());
-		IEnumerable<CatBoxRewardItem> enumerable3 = _1.RewardItems.Where((CatBoxRewardItem catBoxRewardItem) => !catBoxRewardItem.IsGrandPrize && !catBoxRewardItem.IsSecondPrize);
-		m_rewardGroupPools.Allocate().FillItems(enumerable3, StringTableId.StringTableId_CatBoxSmallPrize.GetString());
-		m_poolTitleText.SetTextSafely(ConfigDataUtils._0024MGb(_1.ConfigDataPrizePoolInfo.RemarkStrKey));
-		m_prevBtn.SetActiveSafely(_1.Prev != null);
-		m_nextBtn.SetActiveSafely(_1.Next != null);
+		IEnumerable<CatBoxRewardItem> p2 = p1.RewardItems.Where((CatBoxRewardItem catBoxRewardItem) => catBoxRewardItem.IsGrandPrize);
+		m_rewardGroupPools.Allocate().FillItems(p2, StringTableId.StringTableId_CatBoxGrandPrize.GetString());
+		IEnumerable<CatBoxRewardItem> p3 = p1.RewardItems.Where((CatBoxRewardItem catBoxRewardItem) => catBoxRewardItem.IsSecondPrize);
+		m_rewardGroupPools.Allocate().FillItems(p3, StringTableId.StringTableId_CatBoxSecondPrize.GetString());
+		IEnumerable<CatBoxRewardItem> p4 = p1.RewardItems.Where((CatBoxRewardItem catBoxRewardItem) => !catBoxRewardItem.IsGrandPrize && !catBoxRewardItem.IsSecondPrize);
+		m_rewardGroupPools.Allocate().FillItems(p4, StringTableId.StringTableId_CatBoxSmallPrize.GetString());
+		m_poolTitleText.SetTextSafely(ConfigDataUtils._0024Shb(p1.ConfigDataPrizePoolInfo.RemarkStrKey));
+		m_prevBtn.SetActiveSafely(p1.Prev != null);
+		m_nextBtn.SetActiveSafely(p1.Next != null);
 	}
 
 	private void OnCloseBtnClick()
@@ -108,11 +108,11 @@ public class CatBlindBoxRewardPreviewUIController : UIControllerBase
 		}
 	}
 
-	private void OnNavigate(NavigateType _1)
+	private void OnNavigate(NavigateType p1)
 	{
 		if (ActionOnRewardPreviewNavigate != null)
 		{
-			ActionOnRewardPreviewNavigate(m_showPoolInfo.PoolId, _1);
+			ActionOnRewardPreviewNavigate(m_showPoolInfo.PoolId, p1);
 		}
 	}
 }

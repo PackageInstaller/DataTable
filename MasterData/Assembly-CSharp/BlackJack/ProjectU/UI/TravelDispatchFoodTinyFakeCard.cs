@@ -20,13 +20,13 @@ public class TravelDispatchFoodTinyFakeCard : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
-	public void SetCardClickListener(Action<UIControllerBase> _1)
+	public void SetCardClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btnCard", _1);
+		SetButtonClickListener("m_btnCard", p1);
 	}
 }

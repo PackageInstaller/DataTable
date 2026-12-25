@@ -11,18 +11,18 @@ public class ControllerUtility
 {
 	public static ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public static bool HasControllerPermission(ControllerId _1)
+	public static bool HasControllerPermission(ControllerId p1)
 	{
-		if (!CheckIsActiveTeam(_1))
+		if (!CheckIsActiveTeam(p1))
 		{
 			return false;
 		}
-		return CheckPermission(_1);
+		return CheckPermission(p1);
 	}
 
-	public static bool HasControllerPermission(SceneActorBase _1)
+	public static bool HasControllerPermission(SceneActorBase p1)
 	{
-		ControllerId controllerId = _1.BattleActorInfo.ControllerId;
+		ControllerId controllerId = p1.BattleActorInfo.ControllerId;
 		if (!CheckIsActiveTeam(controllerId))
 		{
 			return false;
@@ -30,9 +30,9 @@ public class ControllerUtility
 		return CheckPermission(controllerId);
 	}
 
-	public static bool HasControllerPermission(BattleActorInfo _1)
+	public static bool HasControllerPermission(BattleActorInfo p1)
 	{
-		ControllerId controllerId = _1.ControllerId;
+		ControllerId controllerId = p1.ControllerId;
 		if (!CheckIsActiveTeam(controllerId))
 		{
 			return false;
@@ -40,31 +40,31 @@ public class ControllerUtility
 		return CheckPermission(controllerId);
 	}
 
-	public static bool HasControllerPermission(BattleTeamBase _1)
+	public static bool HasControllerPermission(BattleTeamBase p1)
 	{
-		ControllerId controllerId = _1._0024oHA();
-		if (!CheckIsActiveTeam(controllerId))
+		ControllerId p2 = p1._0024CiA();
+		if (!CheckIsActiveTeam(p2))
 		{
 			return false;
 		}
-		return CheckPermission(controllerId);
+		return CheckPermission(p2);
 	}
 
-	private static bool CheckIsActiveTeam(ControllerId _1)
+	private static bool CheckIsActiveTeam(ControllerId p1)
 	{
 		if (BattleStaticVar.activeTeam == null)
 		{
 			return false;
 		}
-		return BattleStaticVar.activeTeam._0024oHA() == _1;
+		return BattleStaticVar.activeTeam._0024CiA() == p1;
 	}
 
-	private static bool CheckPermission(ControllerId _1)
+	private static bool CheckPermission(ControllerId p1)
 	{
 		if (BattleStaticVar.battleType == BattleType.BattleType_GMTest || BattleStaticVar.IsSouShenPVPTest)
 		{
 			return true;
 		}
-		return PlayerContext.GamePlayer._0024LJd(_1);
+		return PlayerContext.GamePlayer._0024NKd(p1);
 	}
 }

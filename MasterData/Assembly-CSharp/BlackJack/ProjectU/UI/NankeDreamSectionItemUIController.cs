@@ -69,23 +69,23 @@ public class NankeDreamSectionItemUIController : UIControllerBase
 		UpdateSection();
 	}
 
-	public void UpdateView(ConfigDataRiftReviewSectionInfo _1, RiftChapterDifficult _1)
+	public void UpdateView(ConfigDataRiftReviewSectionInfo p1, RiftChapterDifficult p2)
 	{
-		m_sectionInfo = _1;
-		m_difficult = _1;
+		m_sectionInfo = p1;
+		m_difficult = p2;
 		m_levelInfo = ConfigDataLoader.Instance.GetConfigDataRiftReviewLevelInfo(m_sectionInfo.RiftLevelId);
-		m_levelNameText.text = ConfigDataUtils._0024MGb(m_sectionInfo.NameStrKey);
-		m_isUnLock = GameStaticVar.gamePlayer._0024Nce(m_sectionInfo.ID, out var _);
-		m_redMark.SetActiveSafely(_1: false);
+		m_levelNameText.text = ConfigDataUtils._0024Shb(m_sectionInfo.NameStrKey);
+		m_isUnLock = GameStaticVar.gamePlayer._0024Pde(m_sectionInfo.ID, out var _);
+		m_redMark.SetActiveSafely(p2: false);
 		if (m_isUnLock)
 		{
 			SetSectionUnlock();
 			return;
 		}
 		m_tipsText.text = GetTipText();
-		m_uiStateController.SetToUIStateExtra("Lock", true);
-		m_rewardGroup.SetActiveSafely(_1: false);
-		m_battlePassText.SetActiveSafely(_1: false);
+		m_uiStateController.SetToUIStateExtra("Lock", p2: true);
+		m_rewardGroup.SetActiveSafely(p2: false);
+		m_battlePassText.SetActiveSafely(p2: false);
 	}
 
 	private string GetTipText()
@@ -94,17 +94,17 @@ public class NankeDreamSectionItemUIController : UIControllerBase
 		if (!leftOpenTime.Equals(TimeSpan.Zero))
 		{
 			string arg = UIUtility.TimeSpanToString(leftOpenTime);
-			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziUnlockTimeInfo), arg);
+			return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MoziUnlockTimeInfo), arg);
 		}
-		return ConfigDataUtils._0024nGb(StringTableId.StringTableId_OldRegionTip1);
+		return ConfigDataUtils._0024thb(StringTableId.StringTableId_OldRegionTip1);
 	}
 
 	private void UpdateRewardGroup()
 	{
-		m_rewardGroup.SetActiveSafely(_1: true);
+		m_rewardGroup.SetActiveSafely(p2: true);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(m_levelInfo.BattleSceneId);
 		bool flag = RiftUtils.GetCompleteBattleShowBoxNum(configDataBattleSceneInfo.BattleTreasureBoxIds) > 0;
-		string text = ((m_difficult == RiftChapterDifficult.RiftChapterDifficult_Hard) ? "Normal" : "Challenge");
+		string p = ((m_difficult == RiftChapterDifficult.RiftChapterDifficult_Hard) ? "Normal" : "Challenge");
 		ConfigDataRiftReviewDifficultyInfo difficultyInfo = NankeDreamUtils.GetDifficultyInfo(m_difficult);
 		if (flag)
 		{
@@ -117,7 +117,7 @@ public class NankeDreamSectionItemUIController : UIControllerBase
 		}
 		else
 		{
-			m_treasureChestIconUIStateCtor.SetToUIStateExtra(text);
+			m_treasureChestIconUIStateCtor.SetToUIStateExtra(p);
 		}
 		if (RiftUtils.GetCompleteBattleShowAchNum(configDataBattleSceneInfo.BattleAchievementIds) > 0)
 		{
@@ -130,7 +130,7 @@ public class NankeDreamSectionItemUIController : UIControllerBase
 		}
 		else
 		{
-			m_achievementIconUIStateCtor.SetToUIStateExtra(text);
+			m_achievementIconUIStateCtor.SetToUIStateExtra(p);
 		}
 	}
 
@@ -144,7 +144,7 @@ public class NankeDreamSectionItemUIController : UIControllerBase
 		if (m_timer >= m_checkTimeInterval)
 		{
 			m_timer -= m_checkTimeInterval;
-			if (GameStaticVar.gamePlayer._0024Nce(m_sectionInfo.ID, out var _) && !m_isUnLock)
+			if (GameStaticVar.gamePlayer._0024Pde(m_sectionInfo.ID, out var _) && !m_isUnLock)
 			{
 				m_isUnLock = true;
 				SetSectionUnlock();
@@ -154,19 +154,19 @@ public class NankeDreamSectionItemUIController : UIControllerBase
 
 	private void SetSectionUnlock()
 	{
-		m_uiStateController.SetToUIStateExtra((m_difficult == RiftChapterDifficult.RiftChapterDifficult_Hard) ? "Normal" : "Challenge", true);
-		bool flag = GameStaticVar.gamePlayer._0024oce(m_sectionInfo.ID);
+		m_uiStateController.SetToUIStateExtra((m_difficult == RiftChapterDifficult.RiftChapterDifficult_Hard) ? "Normal" : "Challenge", p2: true);
+		bool flag = GameStaticVar.gamePlayer._0024qde(m_sectionInfo.ID);
 		m_battlePassText.SetActiveSafely(flag);
 		if (!flag && !NankeDreamUtils.IsUnlockedSectionVisited(m_sectionInfo.ID))
 		{
-			m_redMark.SetActiveSafely(_1: true);
+			m_redMark.SetActiveSafely(p2: true);
 		}
 		UpdateRewardGroup();
 	}
 
-	private void OnChapterItemClick(UIControllerBase _1)
+	private void OnChapterItemClick(UIControllerBase p1)
 	{
-		if (NankeDreamUtils.IsActivityOpen(_1: true))
+		if (NankeDreamUtils.IsActivityOpen(p1: true))
 		{
 			string arg = "";
 			if (!m_isUnLock)
@@ -175,7 +175,7 @@ public class NankeDreamSectionItemUIController : UIControllerBase
 			}
 			else if (!NankeDreamUtils.IsUnlockedSectionVisited(m_sectionInfo.ID))
 			{
-				m_redMark.SetActiveSafely(_1: false);
+				m_redMark.SetActiveSafely(p2: false);
 				NankeDreamUtils.SetUnlockedSectionVisited(m_sectionInfo.ID);
 			}
 			if (EventOnSectionItemClick != null)

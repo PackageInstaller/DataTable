@@ -6,42 +6,42 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class YunShanDataContainerBase : IYunShanDataContainerBase
 {
-	private YunShanDataSectionBase _0024USb;
+	private YunShanDataSectionBase _0024rtb;
 
-	public virtual void _0024UfD(YunShanDataSectionBase _1)
+	public virtual void _0024WgD(YunShanDataSectionBase p1)
 	{
-		_0024USb = _1;
+		_0024rtb = p1;
 	}
 
-	public void _0024aLE(int _1)
+	public void _0024RME(int p1)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
 		if (yunShanEntryInfo == null)
 		{
 			yunShanEntryInfo = new YunShanEntryInfo();
-			yunShanEntryInfo.Id = _1;
+			yunShanEntryInfo.Id = p1;
 			yunShanEntryInfo.Level = 1;
-			_0024USb.m_entries.Add(_1, yunShanEntryInfo);
-			_0024USb._0024uGd();
+			_0024rtb.m_entries.Add(p1, yunShanEntryInfo);
+			_0024rtb._0024wHd();
 		}
 	}
 
-	public void _0024ALE(int _1)
+	public void _0024sME(int p1)
 	{
-		_0024kuc(_1)?._0024unb();
+		_0024fvc(p1)?._0024aob();
 	}
 
-	public void _0024bLE(int _1, int _1, int _1)
+	public void _0024SME(int p1, int p2, int p3)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
 		if (yunShanEntryInfo == null)
 		{
 			return;
 		}
 		bool flag = false;
-		for (int i = 0; i < _1; i++)
+		for (int i = 0; i < p3; i++)
 		{
-			if (!yunShanEntryInfo._0024Unb(_1))
+			if (!yunShanEntryInfo._0024Aob(p2))
 			{
 				break;
 			}
@@ -49,80 +49,80 @@ public class YunShanDataContainerBase : IYunShanDataContainerBase
 		}
 		if (flag)
 		{
-			_0024USb._0024uGd();
+			_0024rtb._0024wHd();
 		}
 	}
 
-	public bool _0024BLE(int _1, int _1)
+	public bool _0024tME(int p1, int p2)
 	{
-		return _0024kuc(_1)?.Guards.ContainsKey(_1) ?? false;
+		return _0024fvc(p1)?.Guards.ContainsKey(p2) ?? false;
 	}
 
-	public int _0024cLE(int _1, int _1)
+	public int _0024TME(int p1, int p2)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
 		if (yunShanEntryInfo == null)
 		{
 			return 0;
 		}
-		if (!yunShanEntryInfo.Guards.TryGetValue(_1, out var value))
+		if (!yunShanEntryInfo.Guards.TryGetValue(p2, out var value))
 		{
 			return 0;
 		}
 		return value.ItemId;
 	}
 
-	public int _0024CLE(int _1, int _1)
+	public int _0024uME(int p1, int p2)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
 		if (yunShanEntryInfo == null)
 		{
 			return 0;
 		}
-		if (!yunShanEntryInfo.Guards.TryGetValue(_1, out var value))
+		if (!yunShanEntryInfo.Guards.TryGetValue(p2, out var value))
 		{
 			return 0;
 		}
 		return value.CharId;
 	}
 
-	public void _0024dLE(int _1, int _1)
+	public void _0024UME(int p1, int p2)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
-		if (yunShanEntryInfo != null && yunShanEntryInfo.ReceivedRewardAreas.Add(_1))
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
+		if (yunShanEntryInfo != null && yunShanEntryInfo.ReceivedRewardAreas.Add(p2))
 		{
-			_0024USb._0024uGd();
+			_0024rtb._0024wHd();
 		}
 	}
 
-	public bool _0024DLE(int _1, int _1)
+	public bool _0024vME(int p1, int p2)
 	{
-		return _0024kuc(_1)?.ReceivedRewardAreas.Contains(_1) ?? false;
+		return _0024fvc(p1)?.ReceivedRewardAreas.Contains(p2) ?? false;
 	}
 
-	public void _0024eLE(int _1, YunShanActorInfo _1)
+	public void _0024VME(int p1, YunShanActorInfo p2)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
-		if (yunShanEntryInfo != null && !yunShanEntryInfo.Actors.ContainsKey(_1.CharId))
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
+		if (yunShanEntryInfo != null && !yunShanEntryInfo.Actors.ContainsKey(p2.CharId))
 		{
-			yunShanEntryInfo.Actors.Add(_1.CharId, _1);
-			_0024USb._0024uGd();
+			yunShanEntryInfo.Actors.Add(p2.CharId, p2);
+			_0024rtb._0024wHd();
 		}
 	}
 
-	public void _0024ELE(int _1, int _1)
+	public void _0024wME(int p1, int p2)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
-		if (yunShanEntryInfo != null && yunShanEntryInfo.Actors.TryGetValue(_1, out var value))
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
+		if (yunShanEntryInfo != null && yunShanEntryInfo.Actors.TryGetValue(p2, out var value))
 		{
 			value.CanUse = false;
-			_0024USb._0024uGd();
+			_0024rtb._0024wHd();
 		}
 	}
 
-	public bool _0024fLE(int _1)
+	public bool _0024WME(int p1)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
 		if (yunShanEntryInfo == null)
 		{
 			return false;
@@ -130,23 +130,23 @@ public class YunShanDataContainerBase : IYunShanDataContainerBase
 		return yunShanEntryInfo.Actors.Count > 0;
 	}
 
-	public YunShanActorInfo _0024FLE(int _1, int _1)
+	public YunShanActorInfo _0024xME(int p1, int p2)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
 		if (yunShanEntryInfo == null)
 		{
 			return null;
 		}
-		if (!yunShanEntryInfo.Actors.TryGetValue(_1, out var value) || !value.CanUse)
+		if (!yunShanEntryInfo.Actors.TryGetValue(p2, out var value) || !value.CanUse)
 		{
 			return null;
 		}
 		return value;
 	}
 
-	public IEnumerable<YunShanActorInfo> _0024gLE(int _1)
+	public IEnumerable<YunShanActorInfo> _0024XME(int p1)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
 		if (yunShanEntryInfo == null)
 		{
 			yield break;
@@ -160,168 +160,168 @@ public class YunShanDataContainerBase : IYunShanDataContainerBase
 		}
 	}
 
-	public List<int> _0024GLE(int _1)
+	public List<int> _0024yME(int p1)
 	{
-		return _0024kuc(_1)?.Actors.Keys.ToList();
+		return _0024fvc(p1)?.Actors.Keys.ToList();
 	}
 
-	public void _0024hLE(int _1, int _1, bool _1, int _1)
+	public void _0024YME(int p1, int p2, bool p3, int p4)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
-		if (yunShanEntryInfo != null && yunShanEntryInfo.Actors.TryGetValue(_1, out var value))
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
+		if (yunShanEntryInfo != null && yunShanEntryInfo.Actors.TryGetValue(p2, out var value))
 		{
-			(_1 ? value.Skills : value.PassiveSkills).Add(_1);
-			_0024USb._0024uGd();
+			(p3 ? value.Skills : value.PassiveSkills).Add(p4);
+			_0024rtb._0024wHd();
 		}
 	}
 
-	public void _0024HLE(int _1, int _1, bool _1, int _1)
+	public void _0024zME(int p1, int p2, bool p3, int p4)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
-		if (yunShanEntryInfo != null && yunShanEntryInfo.Actors.TryGetValue(_1, out var value) && (_1 ? value.Skills : value.PassiveSkills).Remove(_1))
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
+		if (yunShanEntryInfo != null && yunShanEntryInfo.Actors.TryGetValue(p2, out var value) && (p3 ? value.Skills : value.PassiveSkills).Remove(p4))
 		{
-			_0024USb._0024uGd();
+			_0024rtb._0024wHd();
 		}
 	}
 
-	public void _0024iLE(int _1, int _1, ushort _1, int _1)
+	public void _0024ZME(int p1, int p2, ushort p3, int p4)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
-		if (yunShanEntryInfo != null && yunShanEntryInfo.Actors.TryGetValue(_1, out var value) && yunShanEntryInfo.Guards.TryGetValue(_1, out var value2) && value._0024Wnb(_1, _1))
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
+		if (yunShanEntryInfo != null && yunShanEntryInfo.Actors.TryGetValue(p2, out var value) && yunShanEntryInfo.Guards.TryGetValue(p4, out var value2) && value._0024Cob(p4, p3))
 		{
-			value2.CharId = _1;
-			_0024USb._0024uGd();
+			value2.CharId = p2;
+			_0024rtb._0024wHd();
 		}
 	}
 
-	public void _0024ILE(int _1, int _1, ushort _1)
+	public void _0024anE(int p1, int p2, ushort p3)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
-		if (yunShanEntryInfo == null || !yunShanEntryInfo.Actors.TryGetValue(_1, out var value))
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
+		if (yunShanEntryInfo == null || !yunShanEntryInfo.Actors.TryGetValue(p2, out var value))
 		{
 			return;
 		}
-		int num = value._0024wnb(_1);
+		int num = value._0024cob(p3);
 		if (num != 0)
 		{
-			value._0024xnb(_1);
+			value._0024dob(p3);
 			if (yunShanEntryInfo.Guards.TryGetValue(num, out var value2))
 			{
 				value2.CharId = 0;
 			}
-			_0024USb._0024uGd();
+			_0024rtb._0024wHd();
 		}
 	}
 
-	public void _0024jLE(int _1, int _1, int _1)
+	public void _0024AnE(int p1, int p2, int p3)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
-		if (yunShanEntryInfo != null && yunShanEntryInfo.Actors.TryGetValue(_1, out var value))
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
+		if (yunShanEntryInfo != null && yunShanEntryInfo.Actors.TryGetValue(p2, out var value))
 		{
-			value._0024Xnb(_1);
-			if (yunShanEntryInfo.Guards.TryGetValue(_1, out var value2))
+			value._0024Dob(p3);
+			if (yunShanEntryInfo.Guards.TryGetValue(p3, out var value2))
 			{
 				value2.CharId = 0;
 			}
-			_0024USb._0024uGd();
+			_0024rtb._0024wHd();
 		}
 	}
 
-	public int _0024JLE(int _1, int _1, ushort _1)
+	public int _0024bnE(int p1, int p2, ushort p3)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
 		if (yunShanEntryInfo == null)
 		{
 			return 0;
 		}
-		if (!yunShanEntryInfo.Actors.TryGetValue(_1, out var value))
+		if (!yunShanEntryInfo.Actors.TryGetValue(p2, out var value))
 		{
 			return 0;
 		}
-		return value._0024wnb(_1);
+		return value._0024cob(p3);
 	}
 
-	public void _0024kLE(int _1, int _1, int _1)
+	public void _0024BnE(int p1, int p2, int p3)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
-		if (yunShanEntryInfo != null && (yunShanEntryInfo.Level != _1 || yunShanEntryInfo.Exp != _1))
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
+		if (yunShanEntryInfo != null && (yunShanEntryInfo.Level != p2 || yunShanEntryInfo.Exp != p3))
 		{
-			yunShanEntryInfo.Level = _1;
-			yunShanEntryInfo.Exp = _1;
-			_0024USb._0024uGd();
+			yunShanEntryInfo.Level = p2;
+			yunShanEntryInfo.Exp = p3;
+			_0024rtb._0024wHd();
 		}
 	}
 
-	public void _0024KLE(int _1, out int _1, out int _1)
+	public void _0024cnE(int p1, out int p2, out int p3)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
 		if (yunShanEntryInfo != null)
 		{
-			_1 = yunShanEntryInfo.Level;
-			_1 = yunShanEntryInfo.Exp;
+			p2 = yunShanEntryInfo.Level;
+			p3 = yunShanEntryInfo.Exp;
 		}
 		else
 		{
-			_1 = 1;
-			_1 = 0;
+			p2 = 1;
+			p3 = 0;
 		}
 	}
 
-	public int _0024lLE(int _1)
+	public int _0024CnE(int p1)
 	{
-		return _0024kuc(_1)?.Level ?? 1;
+		return _0024fvc(p1)?.Level ?? 1;
 	}
 
-	public void _0024LLE(int _1, int _1)
+	public void _0024dnE(int p1, int p2)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
-		if (yunShanEntryInfo != null && yunShanEntryInfo.FinishedEvents.Add(_1))
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
+		if (yunShanEntryInfo != null && yunShanEntryInfo.FinishedEvents.Add(p2))
 		{
-			_0024USb._0024uGd();
+			_0024rtb._0024wHd();
 		}
 	}
 
-	public bool _0024mLE(int _1, int _1)
+	public bool _0024DnE(int p1, int p2)
 	{
-		return _0024kuc(_1)?.FinishedEvents.Contains(_1) ?? false;
+		return _0024fvc(p1)?.FinishedEvents.Contains(p2) ?? false;
 	}
 
-	public void _0024MLE(int _1, int _1)
+	public void _0024enE(int p1, int p2)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
-		if (yunShanEntryInfo != null && yunShanEntryInfo.FinishedRepeats.Add(_1))
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
+		if (yunShanEntryInfo != null && yunShanEntryInfo.FinishedRepeats.Add(p2))
 		{
-			_0024USb._0024uGd();
+			_0024rtb._0024wHd();
 		}
 	}
 
-	public bool _0024nLE(int _1, int _1)
+	public bool _0024EnE(int p1, int p2)
 	{
-		return _0024kuc(_1)?.FinishedRepeats.Contains(_1) ?? false;
+		return _0024fvc(p1)?.FinishedRepeats.Contains(p2) ?? false;
 	}
 
-	public void _0024NLE(int _1, int _1)
+	public void _0024fnE(int p1, int p2)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
-		if (yunShanEntryInfo != null && yunShanEntryInfo.FinishedEvents.Remove(_1))
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
+		if (yunShanEntryInfo != null && yunShanEntryInfo.FinishedEvents.Remove(p2))
 		{
-			_0024USb._0024uGd();
+			_0024rtb._0024wHd();
 		}
 	}
 
-	public void _0024oLE(int _1, YunShanActorInfo _1)
+	public void _0024FnE(int p1, YunShanActorInfo p2)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
-		if (yunShanEntryInfo != null && (!yunShanEntryInfo.Actors.TryGetValue(_1.CharId, out var value) || !value.CanUse))
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
+		if (yunShanEntryInfo != null && (!yunShanEntryInfo.Actors.TryGetValue(p2.CharId, out var value) || !value.CanUse))
 		{
-			yunShanEntryInfo.Actors.set_Item(_1.CharId, _1);
-			_0024USb._0024uGd();
+			yunShanEntryInfo.Actors.set_Item(p2.CharId, p2);
+			_0024rtb._0024wHd();
 		}
 	}
 
-	public List<int> _0024OLE(int _1)
+	public List<int> _0024gnE(int p1)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
 		if (yunShanEntryInfo == null)
 		{
 			return null;
@@ -333,61 +333,61 @@ public class YunShanDataContainerBase : IYunShanDataContainerBase
 		return yunShanEntryInfo.Guards.Keys.ToList();
 	}
 
-	public void _0024pLE(int _1, int _1)
+	public void _0024GnE(int p1, int p2)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
-		if (yunShanEntryInfo != null && yunShanEntryInfo.Guards.Remove(_1))
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
+		if (yunShanEntryInfo != null && yunShanEntryInfo.Guards.Remove(p2))
 		{
-			_0024USb._0024uGd();
+			_0024rtb._0024wHd();
 		}
 	}
 
-	public bool _0024PLE(int _1, int _1)
+	public bool _0024hnE(int p1, int p2)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
 		if (yunShanEntryInfo == null)
 		{
 			return false;
 		}
-		if (yunShanEntryInfo.RefineDemonInfo.CompletedFixOrders.Contains(_1))
+		if (yunShanEntryInfo.RefineDemonInfo.CompletedFixOrders.Contains(p2))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public void _0024qLE(int _1, int _1)
+	public void _0024HnE(int p1, int p2)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
-		if (yunShanEntryInfo != null && yunShanEntryInfo.RefineDemonInfo.CompletedFixOrders.Add(_1))
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
+		if (yunShanEntryInfo != null && yunShanEntryInfo.RefineDemonInfo.CompletedFixOrders.Add(p2))
 		{
-			_0024USb._0024uGd();
+			_0024rtb._0024wHd();
 		}
 	}
 
-	public int _0024QLE(int _1)
+	public int _0024inE(int p1)
 	{
-		return _0024kuc(_1)?.RefineDemonInfo.BestRecordScore ?? 0;
+		return _0024fvc(p1)?.RefineDemonInfo.BestRecordScore ?? 0;
 	}
 
-	public void _0024rLE(int _1, int _1, DateTime _1)
+	public void _0024InE(int p1, int p2, DateTime p3)
 	{
-		YunShanEntryInfo yunShanEntryInfo = _0024kuc(_1);
+		YunShanEntryInfo yunShanEntryInfo = _0024fvc(p1);
 		if (yunShanEntryInfo != null)
 		{
 			YunShanRefineDemonInfo refineDemonInfo = yunShanEntryInfo.RefineDemonInfo;
-			if (refineDemonInfo.BestRecordScore < _1)
+			if (refineDemonInfo.BestRecordScore < p2)
 			{
-				refineDemonInfo.BestRecordScore = _1;
-				refineDemonInfo.BestRecordReachTime = _1;
-				_0024USb._0024uGd();
+				refineDemonInfo.BestRecordScore = p2;
+				refineDemonInfo.BestRecordReachTime = p3;
+				_0024rtb._0024wHd();
 			}
 		}
 	}
 
-	protected YunShanEntryInfo _0024kuc(int _1)
+	protected YunShanEntryInfo _0024fvc(int p1)
 	{
-		_0024USb.m_entries.TryGetValue(_1, out var value);
+		_0024rtb.m_entries.TryGetValue(p1, out var value);
 		return value;
 	}
 }

@@ -24,13 +24,13 @@ public class SouShenCardGroupEditCharItemUIController : ScrollItemBaseUIControll
 	[AutoBind("./Root/CharacterGroup/PropertyGroup/PropertyDummy", AutoBindAttribute.InitState.NotInit, false)]
 	public Transform m_propertyDummy;
 
-	public void UpdateView(int _1, int _1, ENSouShenCardGroupCardType _1)
+	public void UpdateView(int p1, int p2, ENSouShenCardGroupCardType p3)
 	{
-		ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
-		ConfigDataSouShenCharacterCardInfo configDataSouShenCharacterCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCharacterCardInfo(_1);
+		ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1);
+		ConfigDataSouShenCharacterCardInfo configDataSouShenCharacterCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCharacterCardInfo(p1);
 		ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataSouShenCharacterCardInfo.CharacterId);
-		bool flag = SouShenCardGroupEditUtil.HaveCard(_1, _1);
-		Rarity cardRarity = SouShenCardGroupEditUtil.GetCardRarity(_1, _1);
+		bool flag = SouShenCardGroupEditUtil.HaveCard(p1, p3);
+		Rarity cardRarity = SouShenCardGroupEditUtil.GetCardRarity(p1, p3);
 		string rarityStateName = UIUtility.GetRarityStateName(cardRarity, configDataSouShenCharacterCardInfo.CharacterId);
 		m_haveStateCtrl.SetToUIStateExtra(flag ? "Normal" : "Gray");
 		m_charQuality.SetToUIStateExtra(rarityStateName);

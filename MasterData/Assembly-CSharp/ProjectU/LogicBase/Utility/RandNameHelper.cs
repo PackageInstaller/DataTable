@@ -8,15 +8,15 @@ public class RandNameHelper
 {
 	private Random _0024Hf;
 
-	public RandNameHelper(Random _1 = null)
+	public RandNameHelper(Random p1 = null)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			_0024Hf = new Random();
 		}
 		else
 		{
-			_0024Hf = _1;
+			_0024Hf = p1;
 		}
 	}
 

@@ -11,9 +11,9 @@ public sealed class XianJianPeotryUIController : UIControllerBase
 
 	public event Action EventOnClose;
 
-	public UIProcess CreateUIProcess(string _1)
+	public UIProcess CreateUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1, false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 

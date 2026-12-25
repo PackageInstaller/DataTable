@@ -7,22 +7,22 @@ namespace BlackJack.ProjectU.Common;
 public class GuildBattleAttackIndexInfo
 {
 	[CompilerGenerated]
-	private int _0024uiA;
+	private int _0024mIA;
 
 	[CompilerGenerated]
-	private int _0024UiA;
+	private int _0024MIA;
 
 	[CompilerGenerated]
-	private ulong _0024viA;
+	private ulong _0024nIA;
 
 	[CompilerGenerated]
-	private string _0024ViA;
+	private string _0024NIA;
 
 	[CompilerGenerated]
-	private string _0024wiA;
+	private string _0024oIA;
 
 	[CompilerGenerated]
-	private ulong _0024WiA;
+	private ulong _0024OIA;
 
 	public List<int> AttackCrystalLostHpPercentList = new List<int>();
 
@@ -33,12 +33,12 @@ public class GuildBattleAttackIndexInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024uiA;
+			return _0024mIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uiA = value;
+			_0024mIA = value;
 		}
 	}
 
@@ -47,12 +47,12 @@ public class GuildBattleAttackIndexInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024UiA;
+			return _0024MIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UiA = value;
+			_0024MIA = value;
 		}
 	}
 
@@ -61,12 +61,12 @@ public class GuildBattleAttackIndexInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024viA;
+			return _0024nIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024viA = value;
+			_0024nIA = value;
 		}
 	}
 
@@ -75,12 +75,12 @@ public class GuildBattleAttackIndexInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ViA;
+			return _0024NIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ViA = value;
+			_0024NIA = value;
 		}
 	}
 
@@ -89,12 +89,12 @@ public class GuildBattleAttackIndexInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wiA;
+			return _0024oIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wiA = value;
+			_0024oIA = value;
 		}
 	}
 
@@ -103,21 +103,21 @@ public class GuildBattleAttackIndexInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WiA;
+			return _0024OIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WiA = value;
+			_0024OIA = value;
 		}
 	}
 
 	public GuildBattleAttackIndexInfo()
 	{
-		_0024qIb();
+		_0024wjb();
 	}
 
-	public void _0024qIb()
+	public void _0024wjb()
 	{
 		AttackCrystalLostHpPercentList.Clear();
 		for (int i = 0; i < ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildBattleDefFormationCrystalCount); i++)
@@ -126,45 +126,45 @@ public class GuildBattleAttackIndexInfo
 		}
 	}
 
-	public void _0024QIb(ulong _1, string _1, string _1)
+	public void _0024Wjb(ulong p1, string p2, string p3)
 	{
 		AttackTimes++;
-		AttackGuildId = _1;
-		AttackUserId = _1;
-		AttackUserName = _1;
+		AttackGuildId = p1;
+		AttackUserId = p2;
+		AttackUserName = p3;
 	}
 
-	public void _0024rIb(bool _1, ulong _1 = 0uL, List<int> _1 = null, HashSet<int> _1 = null)
+	public void _0024xjb(bool p1, ulong p2 = 0uL, List<int> p3 = null, HashSet<int> p4 = null)
 	{
 		AttackGuildId = 0uL;
 		AttackUserId = null;
 		AttackUserName = null;
-		if (_1)
+		if (p1)
 		{
 			AttackIdx++;
 			AttackTimes = 0;
 			LastRecordInstanceId = 0uL;
 			AttackCharacterKilledSet.Clear();
-			_0024qIb();
+			_0024wjb();
 			return;
 		}
-		if (_1 != 0)
+		if (p2 != 0)
 		{
-			LastRecordInstanceId = _1;
+			LastRecordInstanceId = p2;
 		}
-		if (_1 != null)
+		if (p3 != null)
 		{
-			for (int i = 0; i < _1.Count && i < ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildBattleDefFormationCrystalCount); i++)
+			for (int i = 0; i < p3.Count && i < ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildBattleDefFormationCrystalCount); i++)
 			{
-				if (_1.get_Item(i) > AttackCrystalLostHpPercentList.get_Item(i))
+				if (p3.get_Item(i) > AttackCrystalLostHpPercentList.get_Item(i))
 				{
-					AttackCrystalLostHpPercentList.set_Item(i, _1.get_Item(i));
+					AttackCrystalLostHpPercentList.set_Item(i, p3.get_Item(i));
 				}
 			}
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
-			AttackCharacterKilledSet.UnionWith(_1);
+			AttackCharacterKilledSet.UnionWith(p4);
 		}
 	}
 }

@@ -163,14 +163,14 @@ public class SouShenCardDetailPanelUIController : UIControllerBase
 		}
 	}
 
-	public void UpdatePanel(int _1, int _1, StaticActor _1, SouShenCharacterCard _1, bool _1)
+	public void UpdatePanel(int p1, int p2, StaticActor p3, SouShenCharacterCard p4, bool p5)
 	{
-		m_groupId = _1;
-		m_actor = _1;
-		m_cardId = _1;
-		m_characterInfo = _1;
-		m_isNpcCard = _1;
-		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
+		m_groupId = p1;
+		m_actor = p3;
+		m_cardId = p2;
+		m_characterInfo = p4;
+		m_isNpcCard = p5;
+		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p2);
 		if (configDataSouShenCardInfo != null)
 		{
 			switch (configDataSouShenCardInfo.CardType)
@@ -272,13 +272,13 @@ public class SouShenCardDetailPanelUIController : UIControllerBase
 			if (configDataCareerInfo != null)
 			{
 				m_jobIcon.sprite = AssetUtility.GetSprite(configDataCareerInfo.RectIconPath);
-				m_jobTxt.text = ConfigDataUtils._0024MGb(configDataCareerInfo.NameStrKey);
+				m_jobTxt.text = ConfigDataUtils._0024Shb(configDataCareerInfo.NameStrKey);
 			}
 		}
 		else if (configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Monster)
 		{
 			m_jobIcon.sprite = AssetUtility.GetSprite("Assets/GameProject/RuntimeAssets/UI/UIImage/SearchGodImage_ABS/Bianzu_35.png@Bianzu_35");
-			m_jobTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenMonsterCardCareerName);
+			m_jobTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_SouShenMonsterCardCareerName);
 			m_monsterCostText.text = (configDataSouShenCardInfo.InitCost / 100).ToString();
 		}
 		ColorWeaknessComp component = m_propertyIcon.GetComponent<ColorWeaknessComp>();
@@ -288,12 +288,12 @@ public class SouShenCardDetailPanelUIController : UIControllerBase
 		}
 		if (m_actor != null)
 		{
-			ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_actor._0024Smd();
+			ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_actor._0024Und();
 			if (configDataSkillRangeInfo != null)
 			{
-				m_attackTypeTxt.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.AttackTypeNameStrKey);
-				m_attackDistanceTxt.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
-				m_moveDistanceTxt.text = ((int)(long)m_actor._0024WfC() / 1000).ToString();
+				m_attackTypeTxt.text = ConfigDataUtils._0024Shb(configDataSkillRangeInfo.AttackTypeNameStrKey);
+				m_attackDistanceTxt.text = ConfigDataUtils._0024Shb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
+				m_moveDistanceTxt.text = ((int)(long)m_actor._0024sgC() / 1000).ToString();
 			}
 		}
 		else
@@ -301,8 +301,8 @@ public class SouShenCardDetailPanelUIController : UIControllerBase
 			ConfigDataSkillRangeInfo skillRangeInfoBySkillFormType = SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(SkillRangeInfoHelper.GetCommonSkillSelectFormByAdditionalRange(ConfigDataLoader.Instance.GetConfigDataSkillInfo(configDataCharacterInfo.InitNormalSkillId).GridSelectFormType, GetPropertyValue(PropertiesId.PropertiesId_AdditionalCommonSkillSelectRange_D, configDataCharacterInfo.PropertiesTemplateGroupIds.get_Item(0))));
 			if (skillRangeInfoBySkillFormType != null)
 			{
-				m_attackTypeTxt.text = ConfigDataUtils._0024MGb(skillRangeInfoBySkillFormType.AttackTypeNameStrKey);
-				m_attackDistanceTxt.text = ConfigDataUtils._0024MGb(skillRangeInfoBySkillFormType.CommonSkillSelectRangeStrKey);
+				m_attackTypeTxt.text = ConfigDataUtils._0024Shb(skillRangeInfoBySkillFormType.AttackTypeNameStrKey);
+				m_attackDistanceTxt.text = ConfigDataUtils._0024Shb(skillRangeInfoBySkillFormType.CommonSkillSelectRangeStrKey);
 			}
 			m_moveDistanceTxt.text = (GetPropertyValue(PropertiesId.PropertiesId_MovePointBaseMax, configDataCharacterInfo.PropertiesTemplateGroupIds.get_Item(0)) / 1000).ToString();
 		}
@@ -345,7 +345,7 @@ public class SouShenCardDetailPanelUIController : UIControllerBase
 		m_heroSkillStateCtrl.SetToUIStateExtra((m_characterInfo != null) ? "Normal" : "Empty");
 		if (m_characterInfo != null)
 		{
-			m_heroCostText.text = (m_characterInfo._0024QcD() / 100).ToString();
+			m_heroCostText.text = (m_characterInfo._0024SdD() / 100).ToString();
 			List<int> list = new List<int>();
 			list.AddRange(m_characterInfo.ActiveSkillIds);
 			list.AddRange(m_characterInfo.PassiveSkillIds);
@@ -353,15 +353,15 @@ public class SouShenCardDetailPanelUIController : UIControllerBase
 			{
 				if (i < list.Count)
 				{
-					m_skillItemList.get_Item(i).SetActiveSafely(_1: true);
+					m_skillItemList.get_Item(i).SetActiveSafely(p2: true);
 					m_skillItemList.get_Item(i).UpdateItem(list.get_Item(i), SBSectMechanismUIUtil.GetSkillType(list.get_Item(i)));
 					m_skillItemList.get_Item(i).SetCostGroupActive(list.get_Item(i) != 0);
 				}
 				else
 				{
-					m_skillItemList.get_Item(i).SetActiveSafely(_1: true);
+					m_skillItemList.get_Item(i).SetActiveSafely(p2: true);
 					m_skillItemList.get_Item(i).UpdateItem(0, SkillTypeEnum.PositiveSkill);
-					m_skillItemList.get_Item(i).SetCostGroupActive(_1: false);
+					m_skillItemList.get_Item(i).SetCostGroupActive(p1: false);
 				}
 			}
 		}
@@ -385,20 +385,20 @@ public class SouShenCardDetailPanelUIController : UIControllerBase
 		{
 			if (i < list.Count)
 			{
-				m_monsterSkillItemList.get_Item(i).SetActiveSafely(_1: true);
+				m_monsterSkillItemList.get_Item(i).SetActiveSafely(p2: true);
 				m_monsterSkillItemList.get_Item(i).UpdateItem(list.get_Item(i), SBSectMechanismUIUtil.GetSkillType(list.get_Item(i)));
-				m_monsterSkillItemList.get_Item(i).SetCostGroupActive(_1: false);
+				m_monsterSkillItemList.get_Item(i).SetCostGroupActive(p1: false);
 				m_monsterSkillItemList.get_Item(i).SetBackGroundActive(list.get_Item(i) != talentSkillId);
 				if (list.get_Item(i) == talentSkillId)
 				{
-					m_monsterSkillItemList.get_Item(i).SetPassiveTag(_1: false);
+					m_monsterSkillItemList.get_Item(i).SetPassiveTag(p1: false);
 				}
 			}
 			else
 			{
-				m_monsterSkillItemList.get_Item(i).SetActiveSafely(_1: true);
+				m_monsterSkillItemList.get_Item(i).SetActiveSafely(p2: true);
 				m_monsterSkillItemList.get_Item(i).UpdateItem(0, SkillTypeEnum.PositiveSkill);
-				m_monsterSkillItemList.get_Item(i).SetCostGroupActive(_1: false);
+				m_monsterSkillItemList.get_Item(i).SetCostGroupActive(p1: false);
 			}
 		}
 	}
@@ -412,7 +412,7 @@ public class SouShenCardDetailPanelUIController : UIControllerBase
 		{
 			if (m_actor != null)
 			{
-				return m_actor._0024YoC();
+				return m_actor._0024xpC();
 			}
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(CharacterId);
 			if (configDataCharacterInfo.StarSkillIdList.Count <= 0)
@@ -428,27 +428,27 @@ public class SouShenCardDetailPanelUIController : UIControllerBase
 		}
 	}
 
-	private void OnSkillClick(int _1, SkillTypeEnum _1)
+	private void OnSkillClick(int p1, SkillTypeEnum p2)
 	{
 		if (EventOnSkillClick != null)
 		{
-			EventOnSkillClick(_1, _1);
+			EventOnSkillClick(p1, p2);
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
 		if (EventOnContentLinkTextClick != null)
 		{
-			EventOnContentLinkTextClick(_1, _1);
+			EventOnContentLinkTextClick(p1, p2);
 		}
 	}
 
-	private int GetPropertyValue(PropertiesId _1, int _1)
+	private int GetPropertyValue(PropertiesId p1, int p2)
 	{
-		foreach (CommonPropertyInfo properties in ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(_1).PropertiesList)
+		foreach (CommonPropertyInfo properties in ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(p2).PropertiesList)
 		{
-			if (properties.Id == _1)
+			if (properties.Id == p1)
 			{
 				return properties.Value;
 			}

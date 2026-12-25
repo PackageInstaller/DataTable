@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class XianJianPeotryUITask(string _1) : UITask(typeof(XianJianPeotryUITask).Name)
+public sealed class XianJianPeotryUITask(string p1) : UITask(typeof(XianJianPeotryUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -38,12 +38,12 @@ public sealed class XianJianPeotryUITask(string _1) : UITask(typeof(XianJianPeot
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static XianJianPeotryUITask StartUITask(string _1, Action _1)
+	public static XianJianPeotryUITask StartUITask(string p1, Action p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(XianJianPeotryUITask).Name);
-		uIIntentCustom.SetParam("StateName", _1);
-		uIIntentCustom.SetParam("ActionOnEnd", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is XianJianPeotryUITask result))
+		uIIntentCustom.SetParam("StateName", p1);
+		uIIntentCustom.SetParam("ActionOnEnd", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is XianJianPeotryUITask result))
 		{
 			Debug.LogError("start XianJianPeotryUITask error! ");
 			return null;
@@ -51,10 +51,10 @@ public sealed class XianJianPeotryUITask(string _1) : UITask(typeof(XianJianPeot
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -67,10 +67,10 @@ public sealed class XianJianPeotryUITask(string _1) : UITask(typeof(XianJianPeot
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -129,7 +129,7 @@ public sealed class XianJianPeotryUITask(string _1) : UITask(typeof(XianJianPeot
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(m_stateName), _1: true, OnProcessEnd);
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(m_stateName), p2: true, OnProcessEnd);
 		}
 		m_mainCtrl.UpdateView();
 	}
@@ -143,7 +143,7 @@ public sealed class XianJianPeotryUITask(string _1) : UITask(typeof(XianJianPeot
 		Stop();
 	}
 
-	private void OnProcessEnd(UIProcess _1, bool _1)
+	private void OnProcessEnd(UIProcess p1, bool p2)
 	{
 		if (m_actionOnEnd != null)
 		{
@@ -152,12 +152,12 @@ public sealed class XianJianPeotryUITask(string _1) : UITask(typeof(XianJianPeot
 		Stop();
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_stateName = _1.GetClassParam<string>("StateName");
-			m_actionOnEnd = _1.GetClassParam<Action>("ActionOnEnd");
+			m_stateName = p1.GetClassParam<string>("StateName");
+			m_actionOnEnd = p1.GetClassParam<Action>("ActionOnEnd");
 		}
 	}
 }

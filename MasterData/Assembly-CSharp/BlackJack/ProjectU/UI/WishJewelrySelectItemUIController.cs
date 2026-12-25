@@ -37,41 +37,41 @@ public class WishJewelrySelectItemUIController : UIControllerBase
 
 	public event Action<GameObject, int> EventOnItemClick;
 
-	public void InitItem(Action<GameObject, int> _1)
+	public void InitItem(Action<GameObject, int> p1)
 	{
 		m_button.onClick.RemoveListener(OnButtonClick);
 		m_button.onClick.AddListener(OnButtonClick);
 		EventOnItemClick = null;
-		EventOnItemClick += _1;
+		EventOnItemClick += p1;
 		transform.localPosition = Vector3.zero;
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_itemId = _1;
+		m_itemId = p1;
 		ConfigDataWishJewelryItemInfo configDataWishJewelryItemInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryItemInfo(m_itemId);
 		if (m_itemId == 0 || configDataWishJewelryItemInfo == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataWishJewelryItemInfo.Items.get_Item(0).ItemId);
 		m_image.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		AtlasUtils.SetAtlasEnchantmentRareBg(m_rarityImage, configDataItemInfo.Rarity);
 		m_nameText.SetTextSafely(configDataItemInfo.ItemName);
 	}
 
-	public void RefreshItem(bool _1, bool _1, bool _1)
+	public void RefreshItem(bool p1, bool p2, bool p3)
 	{
 		if (m_itemId != 0)
 		{
-			m_curStateCtrl.SetToUIStateExtra(_1 ? "Present" : "Normal");
+			m_curStateCtrl.SetToUIStateExtra(p1 ? "Present" : "Normal");
 			if (m_gotStateCtrl != null)
 			{
-				m_gotStateCtrl.SetToUIStateExtra(_1 ? "Got" : "Normal");
+				m_gotStateCtrl.SetToUIStateExtra(p3 ? "Got" : "Normal");
 			}
-			m_selectStateCtrl.SetToUIStateExtra(_1 ? "Select" : "UnSelect");
+			m_selectStateCtrl.SetToUIStateExtra(p2 ? "Select" : "UnSelect");
 		}
 	}
 

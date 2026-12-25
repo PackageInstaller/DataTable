@@ -8,10 +8,10 @@ public class XiYouBossChallengeStartBattleNetTask : NetWorkTaskBase
 
 	private int m_bossId;
 
-	public XiYouBossChallengeStartBattleNetTask(int _1, int _1)
+	public XiYouBossChallengeStartBattleNetTask(int p1, int p2)
 	{
-		m_gameRecordId = _1;
-		m_bossId = _1;
+		m_gameRecordId = p1;
+		m_bossId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,9 +31,9 @@ public class XiYouBossChallengeStartBattleNetTask : NetWorkTaskBase
 		m_playerContext.EventOnXiYouBossBattleStartAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1, int _1)
+	private void OnAck(int p1, int p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

@@ -54,12 +54,12 @@ public sealed class ArenaFlushOpponentsNtf : IMessage<ArenaFlushOpponentsNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ArenaFlushOpponentsNtf(ArenaFlushOpponentsNtf _1)
+	public ArenaFlushOpponentsNtf(ArenaFlushOpponentsNtf p1)
 		: this()
 	{
-		Opponents_ = _1.Opponents_.Clone();
-		NextFlushOpponentTime_ = _1.NextFlushOpponentTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Opponents_ = p1.Opponents_.Clone();
+		NextFlushOpponentTime_ = p1.NextFlushOpponentTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ArenaFlushOpponentsNtf : IMessage<ArenaFlushOpponentsNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ArenaFlushOpponentsNtf);
+		return Equals(p1 as ArenaFlushOpponentsNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ArenaFlushOpponentsNtf _1)
+	public bool Equals(ArenaFlushOpponentsNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!Opponents_.Equals(_1.Opponents_))
+		if (!Opponents_.Equals(p1.Opponents_))
 		{
 			return false;
 		}
-		if (NextFlushOpponentTime != _1.NextFlushOpponentTime)
+		if (NextFlushOpponentTime != p1.NextFlushOpponentTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ArenaFlushOpponentsNtf : IMessage<ArenaFlushOpponentsNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		Opponents_.WriteTo(_1, _repeated_Opponents_codec);
+		Opponents_.WriteTo(p1, _repeated_Opponents_codec);
 		if (NextFlushOpponentTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(NextFlushOpponentTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(NextFlushOpponentTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ArenaFlushOpponentsNtf : IMessage<ArenaFlushOpponentsNtf>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ArenaFlushOpponentsNtf _1)
+	public void MergeFrom(ArenaFlushOpponentsNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Opponents_.Add(_1.Opponents_);
-			if (_1.NextFlushOpponentTime != 0L)
+			Opponents_.Add(p1.Opponents_);
+			if (p1.NextFlushOpponentTime != 0L)
 			{
-				NextFlushOpponentTime = _1.NextFlushOpponentTime;
+				NextFlushOpponentTime = p1.NextFlushOpponentTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				Opponents_.AddEntriesFrom(_1, _repeated_Opponents_codec);
+				Opponents_.AddEntriesFrom(p1, _repeated_Opponents_codec);
 				break;
 			case 16u:
-				NextFlushOpponentTime = _1.ReadInt64();
+				NextFlushOpponentTime = p1.ReadInt64();
 				break;
 			}
 		}

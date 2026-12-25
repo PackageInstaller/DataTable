@@ -47,29 +47,29 @@ public class FlopGameFaBaoMissionCheckUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(bool _1 = true)
+	public void RefreshView(bool p1 = true)
 	{
-		int num = 0;
-		int num2 = 0;
-		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024pCD();
+		int p2 = 0;
+		int p3 = 0;
+		TearlessGateGameInfo tearlessGateGameInfo = GameStaticVar.gamePlayer._0024rDD();
 		if (tearlessGateGameInfo != null)
 		{
 			if (tearlessGateGameInfo.UsedFaBaoList.Count > 0)
 			{
-				num = tearlessGateGameInfo.UsedFaBaoList.get_Item(0);
+				p2 = tearlessGateGameInfo.UsedFaBaoList.get_Item(0);
 			}
 			if (tearlessGateGameInfo.UsedFaBaoList.Count > 1)
 			{
-				num2 = tearlessGateGameInfo.UsedFaBaoList.get_Item(1);
+				p3 = tearlessGateGameInfo.UsedFaBaoList.get_Item(1);
 			}
 		}
-		m_leftFabaoCtrl.RefreshView(num, _1);
-		m_rightFabaoCtrl.RefreshView(num2, _1);
+		m_leftFabaoCtrl.RefreshView(p2, p1);
+		m_rightFabaoCtrl.RefreshView(p3, p1);
 	}
 }

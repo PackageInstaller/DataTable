@@ -95,14 +95,14 @@ public sealed class ConfigDataUnrealSeaAnniversaryVoiceInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUnrealSeaAnniversaryVoiceInfo(ConfigDataUnrealSeaAnniversaryVoiceInfo _1)
+	public ConfigDataUnrealSeaAnniversaryVoiceInfo(ConfigDataUnrealSeaAnniversaryVoiceInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockActionId_ = _1.UnlockActionId_;
-		PerformanceId_ = _1.PerformanceId_;
-		CharId_ = _1.CharId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockActionId_ = p1.UnlockActionId_;
+		PerformanceId_ = p1.PerformanceId_;
+		CharId_ = p1.CharId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataUnrealSeaAnniversaryVoiceInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUnrealSeaAnniversaryVoiceInfo);
+		return Equals(p1 as ConfigDataUnrealSeaAnniversaryVoiceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUnrealSeaAnniversaryVoiceInfo _1)
+	public bool Equals(ConfigDataUnrealSeaAnniversaryVoiceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UnlockActionId != _1.UnlockActionId)
+		if (UnlockActionId != p1.UnlockActionId)
 		{
 			return false;
 		}
-		if (PerformanceId != _1.PerformanceId)
+		if (PerformanceId != p1.PerformanceId)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataUnrealSeaAnniversaryVoiceInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UnlockActionId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(UnlockActionId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(UnlockActionId);
 		}
 		if (PerformanceId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PerformanceId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PerformanceId);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CharId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataUnrealSeaAnniversaryVoiceInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUnrealSeaAnniversaryVoiceInfo _1)
+	public void MergeFrom(ConfigDataUnrealSeaAnniversaryVoiceInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.UnlockActionId != 0)
+			if (p1.UnlockActionId != 0)
 			{
-				UnlockActionId = _1.UnlockActionId;
+				UnlockActionId = p1.UnlockActionId;
 			}
-			if (_1.PerformanceId != 0)
+			if (p1.PerformanceId != 0)
 			{
-				PerformanceId = _1.PerformanceId;
+				PerformanceId = p1.PerformanceId;
 			}
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				UnlockActionId = _1.ReadInt32();
+				UnlockActionId = p1.ReadInt32();
 				break;
 			case 32u:
-				PerformanceId = _1.ReadInt32();
+				PerformanceId = p1.ReadInt32();
 				break;
 			case 40u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			}
 		}

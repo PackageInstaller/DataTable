@@ -2,26 +2,26 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class LBXiyouRelicTriggerEffectOnEnterWayPoint : LBXiyouRelic, IEventListener<XiyouEvent>
 {
-	public LBXiyouRelicTriggerEffectOnEnterWayPoint(XiyouRelicInfo _1, IXiyouGameEnv _1)
-		: base(_1, _1)
+	public LBXiyouRelicTriggerEffectOnEnterWayPoint(XiyouRelicInfo p1, IXiyouGameEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	public void _0024lHd(XiyouEvent _1)
+	public void _0024nId(XiyouEvent p1)
 	{
-		if (_1 is XiyouEventSelectWayPoint)
+		if (p1 is XiyouEventSelectWayPoint)
 		{
-			_0024Qrc();
+			_0024Ksc();
 		}
 	}
 
-	private void _0024Qrc()
+	private void _0024Ksc()
 	{
-		m_env._0024kQe(_0024rrc());
+		m_env._0024zRe(_0024lsc());
 	}
 
-	private int _0024rrc()
+	private int _0024lsc()
 	{
-		return _0024Irc().P1;
+		return _0024Csc().P1;
 	}
 }

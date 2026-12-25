@@ -6,18 +6,18 @@ public class ActorBufActiveCondActiveSkillTargetsContainsEthnic : ActorBufActive
 {
 	private readonly EthnicType _0024Pg;
 
-	public ActorBufActiveCondActiveSkillTargetsContainsEthnic(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondActiveSkillTargetsContainsEthnic(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024Pg = (EthnicType)_1.CondParam1;
+		_0024Pg = (EthnicType)p1.CondParam1;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (!base._0024EkC(_1))
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}
-		return _0024tj().ActiveSkill?._0024XeA().Exists((BattleActorBase battleActorBase) => battleActorBase._0024CFC() == _0024Pg) ?? false;
+		return _0024tj().ActiveSkill?._0024cEA().Exists((BattleActorBase battleActorBase) => battleActorBase._0024ygC() == _0024Pg) ?? false;
 	}
 }

@@ -95,14 +95,14 @@ public sealed class SouShenCardGroupExportGetAck : IMessage<SouShenCardGroupExpo
 	}
 
 	[DebuggerNonUserCode]
-	public SouShenCardGroupExportGetAck(SouShenCardGroupExportGetAck _1)
+	public SouShenCardGroupExportGetAck(SouShenCardGroupExportGetAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		ExportKey_ = _1.ExportKey_;
-		GroupInfo_ = ((_1.GroupInfo_ != null) ? _1.GroupInfo_.Clone() : null);
-		PartValid_ = _1.PartValid_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		ExportKey_ = p1.ExportKey_;
+		GroupInfo_ = ((p1.GroupInfo_ != null) ? p1.GroupInfo_.Clone() : null);
+		PartValid_ = p1.PartValid_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class SouShenCardGroupExportGetAck : IMessage<SouShenCardGroupExpo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SouShenCardGroupExportGetAck);
+		return Equals(p1 as SouShenCardGroupExportGetAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SouShenCardGroupExportGetAck _1)
+	public bool Equals(SouShenCardGroupExportGetAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (ExportKey != _1.ExportKey)
+		if (ExportKey != p1.ExportKey)
 		{
 			return false;
 		}
-		if (!object.Equals(GroupInfo, _1.GroupInfo))
+		if (!object.Equals(GroupInfo, p1.GroupInfo))
 		{
 			return false;
 		}
-		if (PartValid != _1.PartValid)
+		if (PartValid != p1.PartValid)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class SouShenCardGroupExportGetAck : IMessage<SouShenCardGroupExpo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (ExportKey.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(ExportKey);
+			p1.WriteRawTag(18);
+			p1.WriteString(ExportKey);
 		}
 		if (GroupInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(GroupInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(GroupInfo);
 		}
 		if (PartValid)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(PartValid);
+			p1.WriteRawTag(32);
+			p1.WriteBool(PartValid);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,61 +237,61 @@ public sealed class SouShenCardGroupExportGetAck : IMessage<SouShenCardGroupExpo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SouShenCardGroupExportGetAck _1)
+	public void MergeFrom(SouShenCardGroupExportGetAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.ExportKey.Length != 0)
+		if (p1.ExportKey.Length != 0)
 		{
-			ExportKey = _1.ExportKey;
+			ExportKey = p1.ExportKey;
 		}
-		if (_1.GroupInfo_ != null)
+		if (p1.GroupInfo_ != null)
 		{
 			if (GroupInfo_ == null)
 			{
 				GroupInfo_ = new ProSouShenCardGroupExportInfo();
 			}
-			GroupInfo.MergeFrom(_1.GroupInfo);
+			GroupInfo.MergeFrom(p1.GroupInfo);
 		}
-		if (_1.PartValid)
+		if (p1.PartValid)
 		{
-			PartValid = _1.PartValid;
+			PartValid = p1.PartValid;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
-				ExportKey = _1.ReadString();
+				ExportKey = p1.ReadString();
 				break;
 			case 26u:
 				if (GroupInfo_ == null)
 				{
 					GroupInfo_ = new ProSouShenCardGroupExportInfo();
 				}
-				_1.ReadMessage(GroupInfo_);
+				p1.ReadMessage(GroupInfo_);
 				break;
 			case 32u:
-				PartValid = _1.ReadBool();
+				PartValid = p1.ReadBool();
 				break;
 			}
 		}

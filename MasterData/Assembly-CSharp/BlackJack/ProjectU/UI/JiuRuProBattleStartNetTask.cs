@@ -12,11 +12,11 @@ public class JiuRuProBattleStartNetTask : NetWorkTaskBase<JiuRuProBattleStartNet
 
 	public int BattleSceneId { get; private set; }
 
-	public JiuRuProBattleStartNetTask(int _1, int _1, List<int> _1)
+	public JiuRuProBattleStartNetTask(int p1, int p2, List<int> p3)
 	{
-		m_activityId = _1;
-		m_level = _1;
-		m_affixIds = _1;
+		m_activityId = p1;
+		m_level = p2;
+		m_affixIds = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -36,10 +36,10 @@ public class JiuRuProBattleStartNetTask : NetWorkTaskBase<JiuRuProBattleStartNet
 		m_playerContext.EventOnJiuRuProBattleStartAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1)
+	private void OnAck(int p1, int p2)
 	{
-		Result = _1;
-		BattleSceneId = _1;
+		Result = p1;
+		BattleSceneId = p2;
 		OnTransactionComplete();
 	}
 }

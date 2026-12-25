@@ -131,7 +131,7 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockTipStrKey
@@ -146,7 +146,7 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 		}
 	}
 
-	public string UnlockTip => ConfigDataUtils._0024MGb(UnlockTipStrKey);
+	public string UnlockTip => ConfigDataUtils._0024Shb(UnlockTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenBossChallengeInfo()
@@ -154,19 +154,19 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenBossChallengeInfo(ConfigDataSouShenBossChallengeInfo _1)
+	public ConfigDataSouShenBossChallengeInfo(ConfigDataSouShenBossChallengeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ShowBossId_ = _1.ShowBossId_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		DisplayUnlockConds_ = _1.DisplayUnlockConds_.Clone();
-		UnlockCondition_ = _1.UnlockCondition_.Clone();
-		DamageRewards_ = _1.DamageRewards_.Clone();
-		DisplayAchievements_ = _1.DisplayAchievements_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		UnlockTipStrKey_ = _1.UnlockTipStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ShowBossId_ = p1.ShowBossId_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		DisplayUnlockConds_ = p1.DisplayUnlockConds_.Clone();
+		UnlockCondition_ = p1.UnlockCondition_.Clone();
+		DamageRewards_ = p1.DamageRewards_.Clone();
+		DisplayAchievements_ = p1.DisplayAchievements_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		UnlockTipStrKey_ = p1.UnlockTipStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -176,59 +176,59 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenBossChallengeInfo);
+		return Equals(p1 as ConfigDataSouShenBossChallengeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenBossChallengeInfo _1)
+	public bool Equals(ConfigDataSouShenBossChallengeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ShowBossId != _1.ShowBossId)
+		if (ShowBossId != p1.ShowBossId)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (!DisplayUnlockConds_.Equals(_1.DisplayUnlockConds_))
+		if (!DisplayUnlockConds_.Equals(p1.DisplayUnlockConds_))
 		{
 			return false;
 		}
-		if (!UnlockCondition_.Equals(_1.UnlockCondition_))
+		if (!UnlockCondition_.Equals(p1.UnlockCondition_))
 		{
 			return false;
 		}
-		if (!DamageRewards_.Equals(_1.DamageRewards_))
+		if (!DamageRewards_.Equals(p1.DamageRewards_))
 		{
 			return false;
 		}
-		if (!DisplayAchievements_.Equals(_1.DisplayAchievements_))
+		if (!DisplayAchievements_.Equals(p1.DisplayAchievements_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (UnlockTipStrKey != _1.UnlockTipStrKey)
+		if (UnlockTipStrKey != p1.UnlockTipStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -273,40 +273,40 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ShowBossId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ShowBossId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ShowBossId);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BattleSceneId);
 		}
-		DisplayUnlockConds_.WriteTo(_1, _repeated_DisplayUnlockConds_codec);
-		UnlockCondition_.WriteTo(_1, _repeated_UnlockCondition_codec);
-		DamageRewards_.WriteTo(_1, _repeated_DamageRewards_codec);
-		DisplayAchievements_.WriteTo(_1, _repeated_DisplayAchievements_codec);
+		DisplayUnlockConds_.WriteTo(p1, _repeated_DisplayUnlockConds_codec);
+		UnlockCondition_.WriteTo(p1, _repeated_UnlockCondition_codec);
+		DamageRewards_.WriteTo(p1, _repeated_DamageRewards_codec);
+		DisplayAchievements_.WriteTo(p1, _repeated_DisplayAchievements_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (UnlockTipStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(UnlockTipStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(UnlockTipStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -346,28 +346,28 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenBossChallengeInfo _1)
+	public void MergeFrom(ConfigDataSouShenBossChallengeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ShowBossId != 0)
+		if (p1.ShowBossId != 0)
 		{
-			ShowBossId = _1.ShowBossId;
+			ShowBossId = p1.ShowBossId;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
 		if (DisplayUnlockConds_ == CommonFields.DefaultInts)
 		{
 			DisplayUnlockConds_ = CommonFields.TempInts;
-			DisplayUnlockConds_.Add(_1.DisplayUnlockConds_);
+			DisplayUnlockConds_.Add(p1.DisplayUnlockConds_);
 			if (DisplayUnlockConds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -379,12 +379,12 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 		}
 		else
 		{
-			DisplayUnlockConds_.Add(_1.DisplayUnlockConds_);
+			DisplayUnlockConds_.Add(p1.DisplayUnlockConds_);
 		}
 		if (UnlockCondition_ == CommonFields.DefaultInts)
 		{
 			UnlockCondition_ = CommonFields.TempInts;
-			UnlockCondition_.Add(_1.UnlockCondition_);
+			UnlockCondition_.Add(p1.UnlockCondition_);
 			if (UnlockCondition_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -396,12 +396,12 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 		}
 		else
 		{
-			UnlockCondition_.Add(_1.UnlockCondition_);
+			UnlockCondition_.Add(p1.UnlockCondition_);
 		}
 		if (DamageRewards_ == CommonFields.DefaultBossDamageRewardInfos)
 		{
 			DamageRewards_ = CommonFields.TempBossDamageRewardInfos;
-			DamageRewards_.Add(_1.DamageRewards_);
+			DamageRewards_.Add(p1.DamageRewards_);
 			if (DamageRewards_.Count != 0)
 			{
 				CommonFields.TempBossDamageRewardInfos = new RepeatedField<BossDamageRewardInfo>();
@@ -413,12 +413,12 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 		}
 		else
 		{
-			DamageRewards_.Add(_1.DamageRewards_);
+			DamageRewards_.Add(p1.DamageRewards_);
 		}
 		if (DisplayAchievements_ == CommonFields.DefaultInts)
 		{
 			DisplayAchievements_ = CommonFields.TempInts;
-			DisplayAchievements_.Add(_1.DisplayAchievements_);
+			DisplayAchievements_.Add(p1.DisplayAchievements_);
 			if (DisplayAchievements_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -430,45 +430,45 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 		}
 		else
 		{
-			DisplayAchievements_.Add(_1.DisplayAchievements_);
+			DisplayAchievements_.Add(p1.DisplayAchievements_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.UnlockTipStrKey.Length != 0)
+		if (p1.UnlockTipStrKey.Length != 0)
 		{
-			UnlockTipStrKey = _1.UnlockTipStrKey;
+			UnlockTipStrKey = p1.UnlockTipStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ShowBossId = _1.ReadInt32();
+				ShowBossId = p1.ReadInt32();
 				break;
 			case 32u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (DisplayUnlockConds_ == CommonFields.DefaultInts)
 				{
 					DisplayUnlockConds_ = CommonFields.TempInts;
-					DisplayUnlockConds_.AddEntriesFrom(_1, _repeated_DisplayUnlockConds_codec);
+					DisplayUnlockConds_.AddEntriesFrom(p1, _repeated_DisplayUnlockConds_codec);
 					if (DisplayUnlockConds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -480,7 +480,7 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 				}
 				else
 				{
-					DisplayUnlockConds_.AddEntriesFrom(_1, _repeated_DisplayUnlockConds_codec);
+					DisplayUnlockConds_.AddEntriesFrom(p1, _repeated_DisplayUnlockConds_codec);
 				}
 				break;
 			case 48u:
@@ -488,7 +488,7 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 				if (UnlockCondition_ == CommonFields.DefaultInts)
 				{
 					UnlockCondition_ = CommonFields.TempInts;
-					UnlockCondition_.AddEntriesFrom(_1, _repeated_UnlockCondition_codec);
+					UnlockCondition_.AddEntriesFrom(p1, _repeated_UnlockCondition_codec);
 					if (UnlockCondition_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -500,14 +500,14 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 				}
 				else
 				{
-					UnlockCondition_.AddEntriesFrom(_1, _repeated_UnlockCondition_codec);
+					UnlockCondition_.AddEntriesFrom(p1, _repeated_UnlockCondition_codec);
 				}
 				break;
 			case 58u:
 				if (DamageRewards_ == CommonFields.DefaultBossDamageRewardInfos)
 				{
 					DamageRewards_ = CommonFields.TempBossDamageRewardInfos;
-					DamageRewards_.AddEntriesFrom(_1, _repeated_DamageRewards_codec);
+					DamageRewards_.AddEntriesFrom(p1, _repeated_DamageRewards_codec);
 					if (DamageRewards_.Count != 0)
 					{
 						CommonFields.TempBossDamageRewardInfos = new RepeatedField<BossDamageRewardInfo>();
@@ -519,7 +519,7 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 				}
 				else
 				{
-					DamageRewards_.AddEntriesFrom(_1, _repeated_DamageRewards_codec);
+					DamageRewards_.AddEntriesFrom(p1, _repeated_DamageRewards_codec);
 				}
 				break;
 			case 64u:
@@ -527,7 +527,7 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 				if (DisplayAchievements_ == CommonFields.DefaultInts)
 				{
 					DisplayAchievements_ = CommonFields.TempInts;
-					DisplayAchievements_.AddEntriesFrom(_1, _repeated_DisplayAchievements_codec);
+					DisplayAchievements_.AddEntriesFrom(p1, _repeated_DisplayAchievements_codec);
 					if (DisplayAchievements_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -539,14 +539,14 @@ public sealed class ConfigDataSouShenBossChallengeInfo : IMessage<ConfigDataSouS
 				}
 				else
 				{
-					DisplayAchievements_.AddEntriesFrom(_1, _repeated_DisplayAchievements_codec);
+					DisplayAchievements_.AddEntriesFrom(p1, _repeated_DisplayAchievements_codec);
 				}
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				UnlockTipStrKey = string.Intern(_1.ReadString());
+				UnlockTipStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

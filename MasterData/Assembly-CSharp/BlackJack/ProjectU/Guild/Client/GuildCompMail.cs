@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Guild.Client;
 
 public class GuildCompMail : GuildCompBase, IGuildCompMail, IGuildMail, IGuildMailBase, IGuildCompMailBase, IGuildCompBase
 {
-	public GuildCompMail(IGuildCompOwner _1)
-		: base(_1)
+	public GuildCompMail(IGuildCompOwner p1)
+		: base(p1)
 	{
 	}
 }

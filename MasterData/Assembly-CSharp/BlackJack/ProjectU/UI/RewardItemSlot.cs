@@ -23,15 +23,15 @@ public class RewardItemSlot : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemIconCtrl = UIUtility.AttachCommonItemIconCtrl(m_itemIconRoot, true, false);
+		m_itemIconCtrl = UIUtility.AttachCommonItemIconCtrl(m_itemIconRoot, p2: true, p3: false);
 		m_itemIconCtrl.transform.localScale = Vector3.one;
 	}
 
-	public void FillItemInfo(CatBoxRewardItem _1)
+	public void FillItemInfo(CatBoxRewardItem p1)
 	{
-		m_itemIconCtrl.SetItemInfo(_1.RewardBagItem);
+		m_itemIconCtrl.SetItemInfo(p1.RewardBagItem);
 		m_itemIconCtrl.RegisterDefaultItemClick();
-		m_mainStateCtrl.SetToUIStateExtra((_1.RemainAmount > 0) ? "normal" : "Gray");
-		m_remainText.SetTextSafely(string.Format(StringTableId.StringTableId_CatBoxRemainAmount.GetString(), _1.RemainAmount));
+		m_mainStateCtrl.SetToUIStateExtra((p1.RemainAmount > 0) ? "normal" : "Gray");
+		m_remainText.SetTextSafely(string.Format(StringTableId.StringTableId_CatBoxRemainAmount.GetString(), p1.RemainAmount));
 	}
 }

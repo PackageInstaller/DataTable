@@ -12,13 +12,13 @@ public class OPATPanelLiLianUIController : OPATPanelBaseUIController
 
 	public CommonUIStateController m_stateCtrl;
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		if (_1 != null)
+		base.UpdateInfo(p1);
+		if (p1 != null)
 		{
-			OperateActivityUIUtil.SetTimeGroup(m_timeGroup, _1, OperateActivityUIUtil.GetMissionUIState(_1));
-			m_missionsCtrl.UpdateInfo(_1, m_onPanelItemClickCb);
+			OperateActivityUIUtil.SetTimeGroup(m_timeGroup, p1, OperateActivityUIUtil.GetMissionUIState(p1));
+			m_missionsCtrl.UpdateInfo(p1, m_onPanelItemClickCb);
 		}
 	}
 

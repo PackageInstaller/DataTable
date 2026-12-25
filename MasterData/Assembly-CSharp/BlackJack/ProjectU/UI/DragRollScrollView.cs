@@ -14,30 +14,30 @@ public class DragRollScrollView : EventTrigger
 		return m_isIndrag;
 	}
 
-	public void SetRollScrollView(IRollScrollView _1)
+	public void SetRollScrollView(IRollScrollView p1)
 	{
-		m_rollScrollView = _1;
+		m_rollScrollView = p1;
 	}
 
-	public override void OnBeginDrag(PointerEventData _1)
+	public override void OnBeginDrag(PointerEventData p1)
 	{
-		base.OnBeginDrag(_1);
+		base.OnBeginDrag(p1);
 		m_rollScrollView?.OnDragScrollViewBegin();
 	}
 
-	public override void OnDrag(PointerEventData _1)
+	public override void OnDrag(PointerEventData p1)
 	{
-		base.OnDrag(_1);
-		m_rollScrollView?.OnDragScrollViewMove(_1.delta);
-		if (Mathf.Abs(_1.delta.y) > 0.5f)
+		base.OnDrag(p1);
+		m_rollScrollView?.OnDragScrollViewMove(p1.delta);
+		if (Mathf.Abs(p1.delta.y) > 0.5f)
 		{
 			m_isIndrag = true;
 		}
 	}
 
-	public override void OnEndDrag(PointerEventData _1)
+	public override void OnEndDrag(PointerEventData p1)
 	{
-		base.OnEndDrag(_1);
+		base.OnEndDrag(p1);
 		m_rollScrollView?.OnDragScrollViewEnd();
 		m_isIndrag = false;
 	}

@@ -37,11 +37,11 @@ public sealed class ProBattleRecordPVPGradeExtraInfo : IMessage<ProBattleRecordP
 	}
 
 	[DebuggerNonUserCode]
-	public ProBattleRecordPVPGradeExtraInfo(ProBattleRecordPVPGradeExtraInfo _1)
+	public ProBattleRecordPVPGradeExtraInfo(ProBattleRecordPVPGradeExtraInfo p1)
 		: this()
 	{
-		GradeInfos_ = _1.GradeInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GradeInfos_ = p1.GradeInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class ProBattleRecordPVPGradeExtraInfo : IMessage<ProBattleRecordP
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBattleRecordPVPGradeExtraInfo);
+		return Equals(p1 as ProBattleRecordPVPGradeExtraInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBattleRecordPVPGradeExtraInfo _1)
+	public bool Equals(ProBattleRecordPVPGradeExtraInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!GradeInfos_.Equals(_1.GradeInfos_))
+		if (!GradeInfos_.Equals(p1.GradeInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class ProBattleRecordPVPGradeExtraInfo : IMessage<ProBattleRecordP
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		GradeInfos_.WriteTo(_1, _repeated_GradeInfos_codec);
+		GradeInfos_.WriteTo(p1, _repeated_GradeInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class ProBattleRecordPVPGradeExtraInfo : IMessage<ProBattleRecordP
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBattleRecordPVPGradeExtraInfo _1)
+	public void MergeFrom(ProBattleRecordPVPGradeExtraInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			GradeInfos_.Add(_1.GradeInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			GradeInfos_.Add(p1.GradeInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				GradeInfos_.AddEntriesFrom(_1, _repeated_GradeInfos_codec);
+				GradeInfos_.AddEntriesFrom(p1, _repeated_GradeInfos_codec);
 			}
 		}
 	}

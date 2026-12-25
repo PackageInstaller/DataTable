@@ -32,38 +32,38 @@ public class XiYouRogueDifficultUIController : UIControllerBase
 		m_pool.Setup(m_prefab.gameObject, m_scroll.content.gameObject);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanelInfo(bool _1, bool _1)
+	public void UpdatePanelInfo(bool p1, bool p2)
 	{
 		int localGameDifficult = XiYouRogueEnterUIUtil.GetLocalGameDifficult();
 		Dictionary<int, ConfigDataXiyouDifficultyEffectInfo> allConfigDataXiyouDifficultyEffectInfo = ConfigDataLoader.Instance.GetAllConfigDataXiyouDifficultyEffectInfo();
 		m_pool.Deactive();
 		foreach (KeyValuePair<int, ConfigDataXiyouDifficultyEffectInfo> item in allConfigDataXiyouDifficultyEffectInfo)
 		{
-			XiYouRogueDifficultItemUIController xiYouRogueDifficultItemUIController = m_pool.Allocate(out var _2);
-			if (_2)
+			XiYouRogueDifficultItemUIController xiYouRogueDifficultItemUIController = m_pool.Allocate(out var p3);
+			if (p3)
 			{
 				xiYouRogueDifficultItemUIController.OnSelectEventCallBack = (Action<int>)Delegate.Combine(xiYouRogueDifficultItemUIController.OnSelectEventCallBack, new Action<int>(OnDifficultItemClick));
 			}
-			xiYouRogueDifficultItemUIController.UpdatePanelInfo(item.Value, _1);
+			xiYouRogueDifficultItemUIController.UpdatePanelInfo(item.Value, p2);
 			xiYouRogueDifficultItemUIController.UpdateSelectState(localGameDifficult);
 		}
 	}
 
-	private void OnDifficultItemClick(int _1)
+	private void OnDifficultItemClick(int p1)
 	{
-		if (_1 <= XiYouRogueEnterUIUtil.MaxUnlockDifficultID)
+		if (p1 <= XiYouRogueEnterUIUtil.MaxUnlockDifficultID)
 		{
-			XiYouRogueEnterUIUtil.SetLocalGameDifficult(_1);
+			XiYouRogueEnterUIUtil.SetLocalGameDifficult(p1);
 			List<XiYouRogueDifficultItemUIController> list = m_pool.GetList();
 			int num = list?.Count ?? 0;
 			for (int i = 0; i < num; i++)
 			{
-				list.get_Item(i).UpdateSelectState(_1);
+				list.get_Item(i).UpdateSelectState(p1);
 			}
 		}
 	}

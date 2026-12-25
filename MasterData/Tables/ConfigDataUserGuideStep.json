@@ -21477,6 +21477,13 @@
       "SanGuoGameOB68UIPrefab",
       "Show"
     ],
+    "TriggerConditionList": [
+      {
+        "Type": "UserGuideTriggerConditionType_PlayerLevel",
+        "Param1": "99",
+        "Param2": "0"
+      }
+    ],
     "TriggerActionType": "UserGuideTriggerActionType_WaitSeconds",
     "TriggerActionParamList": [
       "0"
@@ -21514,6 +21521,13 @@
     "TriggerParamList": [
       "SanGuoGameArtistOB68UIPrefab",
       "Show"
+    ],
+    "TriggerConditionList": [
+      {
+        "Type": "UserGuideTriggerConditionType_PlayerLevel",
+        "Param1": "99",
+        "Param2": "0"
+      }
     ],
     "TriggerActionType": "UserGuideTriggerActionType_WaitSeconds",
     "TriggerActionParamList": [
@@ -21600,6 +21614,13 @@
       "SanGuoGamePerformanceOB68UIPrefab",
       "Show"
     ],
+    "TriggerConditionList": [
+      {
+        "Type": "UserGuideTriggerConditionType_PlayerLevel",
+        "Param1": "99",
+        "Param2": "0"
+      }
+    ],
     "TriggerActionType": "UserGuideTriggerActionType_WaitSeconds",
     "TriggerActionParamList": [
       "0.8"
@@ -21621,6 +21642,13 @@
       "SanGuoGamePerformanceOB68UIPrefab",
       "Close"
     ],
+    "TriggerConditionList": [
+      {
+        "Type": "UserGuideTriggerConditionType_PlayerLevel",
+        "Param1": "99",
+        "Param2": "0"
+      }
+    ],
     "TriggerActionType": "UserGuideTriggerActionType_WaitSeconds",
     "TriggerActionParamList": [
       "0"
@@ -21641,6 +21669,13 @@
     "TriggerParamList": [
       "SanGuobutton4",
       "True"
+    ],
+    "TriggerConditionList": [
+      {
+        "Type": "UserGuideTriggerConditionType_PlayerLevel",
+        "Param1": "99",
+        "Param2": "0"
+      }
     ],
     "TriggerActionType": "UserGuideTriggerActionType_WaitSeconds",
     "TriggerActionParamList": [
@@ -21688,6 +21723,13 @@
   },
   {
     "ID": 43103,
+    "TriggerConditionList": [
+      {
+        "Type": "UserGuideTriggerConditionType_PlayerLevel",
+        "Param1": "99",
+        "Param2": "0"
+      }
+    ],
     "TriggerActionType": "UserGuideTriggerActionType_ClickButton",
     "TriggerActionParamList": [
       "SanGuobutton2",
@@ -21947,6 +21989,32 @@
       "720191720"
     ],
     "DescStrKey": "ST:262273"
+  },
+  {
+    "ID": 44001,
+    "TriggerType": "UserGuideTriggerType_UIStateChanged",
+    "TriggerParamList": [
+      "SanGuoGameOB75UIPrefab",
+      "Show"
+    ],
+    "TriggerActionType": "UserGuideTriggerActionType_StartDialog",
+    "TriggerActionParamList": [
+      "275023131"
+    ],
+    "DescStrKey": "ST:275797"
+  },
+  {
+    "ID": 44101,
+    "TriggerType": "UserGuideTriggerType_UIStateChanged",
+    "TriggerParamList": [
+      "SanGuoGameOB75Entry",
+      "Show"
+    ],
+    "TriggerActionType": "UserGuideTriggerActionType_StartDialog",
+    "TriggerActionParamList": [
+      "275023100"
+    ],
+    "DescStrKey": "ST:275798"
   },
   {
     "ID": 999901,

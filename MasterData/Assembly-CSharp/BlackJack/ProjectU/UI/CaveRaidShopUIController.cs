@@ -38,17 +38,17 @@ public class CaveRaidShopUIController : UIControllerBase
 		m_leaveBtn.onClick.AddListener(OnLeaveBtnClicked);
 	}
 
-	public void UpdateView(MountainEventInfo _1, List<int> _1)
+	public void UpdateView(MountainEventInfo p1, List<int> p2)
 	{
-		ConfigDataMountainShopEventInfo configDataMountainShopEventInfo = ConfigDataLoader.Instance.GetConfigDataMountainShopEventInfo(_1.EventId);
+		ConfigDataMountainShopEventInfo configDataMountainShopEventInfo = ConfigDataLoader.Instance.GetConfigDataMountainShopEventInfo(p1.EventId);
 		m_pool.ReleaseAll();
-		for (int i = 0; i < _1.ShopItemIndexes.Count; i++)
+		for (int i = 0; i < p1.ShopItemIndexes.Count; i++)
 		{
 			CaveRaidShopItemUIController caveRaidShopItemUIController = m_pool.FetchComponent<CaveRaidShopItemUIController>();
-			int num = _1.ShopItemIndexes.get_Item(i);
+			int num = p1.ShopItemIndexes.get_Item(i);
 			ItemInfoWithWeight valueSafely = configDataMountainShopEventInfo.Items.GetValueSafely(num);
 			caveRaidShopItemUIController.UpdateView(valueSafely, num);
-			caveRaidShopItemUIController.SetState(_1.Contains(num) ? CaveRaidShopItemUIController.EState.SoldOut : CaveRaidShopItemUIController.EState.Normal);
+			caveRaidShopItemUIController.SetState(p2.Contains(num) ? CaveRaidShopItemUIController.EState.SoldOut : CaveRaidShopItemUIController.EState.Normal);
 		}
 	}
 
@@ -57,22 +57,22 @@ public class CaveRaidShopUIController : UIControllerBase
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		CaveRaidShopItemUIController caveRaidShopItemUIController = GameObjectUtility.AddControllerToGameObject<CaveRaidShopItemUIController>(_1.obj);
+		CaveRaidShopItemUIController caveRaidShopItemUIController = GameObjectUtility.AddControllerToGameObject<CaveRaidShopItemUIController>(p1.obj);
 		caveRaidShopItemUIController.actionOnClicked = OnItemClicked;
-		_1.AddComponent(caveRaidShopItemUIController);
+		p1.AddComponent(caveRaidShopItemUIController);
 	}
 
 	private void OnLeaveBtnClicked()
@@ -91,11 +91,11 @@ public class CaveRaidShopUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemClicked(ItemInfoWithWeight _1, int _1)
+	private void OnItemClicked(ItemInfoWithWeight p1, int p2)
 	{
 		if (actionOnItemClicked != null)
 		{
-			actionOnItemClicked(_1, _1);
+			actionOnItemClicked(p1, p2);
 		}
 	}
 }

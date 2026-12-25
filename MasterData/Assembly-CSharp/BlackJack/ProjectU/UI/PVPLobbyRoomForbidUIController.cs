@@ -50,63 +50,62 @@ public class PVPLobbyRoomForbidUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(ConstDefine.m_characterItemResPath);
-		m_heroPrefabObj = GameObjectInstanteUtil.Instantiate(gameObject, m_heroScrollView.viewport);
-		m_heroPrefabObj.SetActiveSafely(_1: false);
+		GameObject p = ResourceManager.Instance.LoadAssetSync<GameObject>(ConstDefine.m_characterItemResPath);
+		m_heroPrefabObj = GameObjectInstanteUtil.Instantiate(p, m_heroScrollView.viewport);
+		m_heroPrefabObj.SetActiveSafely(p2: false);
 		PoolInfo poolInfoByName = m_heroItemPool.GetPoolInfoByName(m_heroScrollView.prefabPoolName);
-		poolInfoByName.prefab.SetActiveSafely(_1: false);
+		poolInfoByName.prefab.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<PVPLobbyRoomForbidHeroUIController>(poolInfoByName.prefab);
 		m_heroItemPool.EventOnPoolObjectCreated += OnHeroItemCreated;
 		m_heroItemPool.CreatePools();
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateInfo(List<int> _1, bool _1)
+	public void UpdateInfo(List<int> p1, bool p2)
 	{
 		ConfigDataPVPLobbySetupInfo setUpCnf = PVPLobbyRoomUtil.SetUpCnf;
-		m_heroIds = _1;
-		int count = _1.Count;
+		m_heroIds = p1;
+		int count = p1.Count;
 		bool flag = PVPLobbyRoomUtil.IsHost();
 		count += (flag ? 1 : 0);
 		m_heroScrollView.totalCount = count;
-		int num = ((!_1) ? m_heroScrollView.StartItemIndex : 0);
-		m_heroScrollView.RefillCells(num, _1);
-		string text = _1.Count + "/" + setUpCnf.IgnoreCharMax;
-		text = ((_1.Count <= setUpCnf.IgnoreCharMax) ? UIUtility.AddColorTag(text, "#785442") : UIUtility.AddColorTag(text));
-		m_numTxt.SetTextSafely(text);
+		int p3 = ((!p2) ? m_heroScrollView.StartItemIndex : 0);
+		m_heroScrollView.RefillCells(p3, p2);
+		string p4 = p1.Count + "/" + setUpCnf.IgnoreCharMax;
+		MonoExtension.SetTextSafely(p2: (p1.Count <= setUpCnf.IgnoreCharMax) ? UIUtility.AddColorTag(p4, "#785442") : UIUtility.AddColorTag(p4), p1: m_numTxt);
 		m_emptyTrans.SetActiveSafely(count < 1);
 	}
 
-	protected void OnHeroItemCreated(string _1, GameObject _1)
+	protected void OnHeroItemCreated(string p1, GameObject p2)
 	{
-		PVPLobbyRoomForbidHeroUIController component = _1.gameObject.GetComponent<PVPLobbyRoomForbidHeroUIController>();
+		PVPLobbyRoomForbidHeroUIController component = p2.gameObject.GetComponent<PVPLobbyRoomForbidHeroUIController>();
 		component.Init(m_heroPrefabObj);
 		component.EventOnUIItemNeedFill = OnHeroItemFill;
 		component.EventOnHeroDelete = OnHeroItemDelete;
 		component.EventOnHeroAdd = OnAddHeroBtnClick;
 	}
 
-	protected void OnHeroItemFill(UIControllerBase _1)
+	protected void OnHeroItemFill(UIControllerBase p1)
 	{
-		PVPLobbyRoomForbidHeroUIController pVPLobbyRoomForbidHeroUIController = _1 as PVPLobbyRoomForbidHeroUIController;
+		PVPLobbyRoomForbidHeroUIController pVPLobbyRoomForbidHeroUIController = p1 as PVPLobbyRoomForbidHeroUIController;
 		if (!(pVPLobbyRoomForbidHeroUIController == null))
 		{
-			int num = ((pVPLobbyRoomForbidHeroUIController.ItemIndex < m_heroIds.Count) ? m_heroIds.get_Item(pVPLobbyRoomForbidHeroUIController.ItemIndex) : 0);
-			pVPLobbyRoomForbidHeroUIController.UpdateView(num);
+			int p2 = ((pVPLobbyRoomForbidHeroUIController.ItemIndex < m_heroIds.Count) ? m_heroIds.get_Item(pVPLobbyRoomForbidHeroUIController.ItemIndex) : 0);
+			pVPLobbyRoomForbidHeroUIController.UpdateView(p2);
 		}
 	}
 
-	protected void OnHeroItemDelete(int _1)
+	protected void OnHeroItemDelete(int p1)
 	{
-		if (m_heroIds.Contains(_1))
+		if (m_heroIds.Contains(p1))
 		{
-			m_heroIds.Remove(_1);
-			UpdateInfo(m_heroIds, _1: false);
+			m_heroIds.Remove(p1);
+			UpdateInfo(m_heroIds, p2: false);
 		}
 	}
 

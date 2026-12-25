@@ -63,13 +63,13 @@ public sealed class ConfigDataMissionLevelRewardInfo : IMessage<ConfigDataMissio
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMissionLevelRewardInfo(ConfigDataMissionLevelRewardInfo _1)
+	public ConfigDataMissionLevelRewardInfo(ConfigDataMissionLevelRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Level_ = _1.Level_.Clone();
-		DropReward_ = _1.DropReward_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Level_ = p1.Level_.Clone();
+		DropReward_ = p1.DropReward_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ConfigDataMissionLevelRewardInfo : IMessage<ConfigDataMissio
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMissionLevelRewardInfo);
+		return Equals(p1 as ConfigDataMissionLevelRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMissionLevelRewardInfo _1)
+	public bool Equals(ConfigDataMissionLevelRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Level_.Equals(_1.Level_))
+		if (!Level_.Equals(p1.Level_))
 		{
 			return false;
 		}
-		if (!DropReward_.Equals(_1.DropReward_))
+		if (!DropReward_.Equals(p1.DropReward_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ConfigDataMissionLevelRewardInfo : IMessage<ConfigDataMissio
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Level_.WriteTo(_1, _repeated_Level_codec);
-		DropReward_.WriteTo(_1, _repeated_DropReward_codec);
+		Level_.WriteTo(p1, _repeated_Level_codec);
+		DropReward_.WriteTo(p1, _repeated_DropReward_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,20 +167,20 @@ public sealed class ConfigDataMissionLevelRewardInfo : IMessage<ConfigDataMissio
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMissionLevelRewardInfo _1)
+	public void MergeFrom(ConfigDataMissionLevelRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Level_ == CommonFields.DefaultInts)
 		{
 			Level_ = CommonFields.TempInts;
-			Level_.Add(_1.Level_);
+			Level_.Add(p1.Level_);
 			if (Level_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -192,12 +192,12 @@ public sealed class ConfigDataMissionLevelRewardInfo : IMessage<ConfigDataMissio
 		}
 		else
 		{
-			Level_.Add(_1.Level_);
+			Level_.Add(p1.Level_);
 		}
 		if (DropReward_ == CommonFields.DefaultInts)
 		{
 			DropReward_ = CommonFields.TempInts;
-			DropReward_.Add(_1.DropReward_);
+			DropReward_.Add(p1.DropReward_);
 			if (DropReward_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -209,31 +209,31 @@ public sealed class ConfigDataMissionLevelRewardInfo : IMessage<ConfigDataMissio
 		}
 		else
 		{
-			DropReward_.Add(_1.DropReward_);
+			DropReward_.Add(p1.DropReward_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (Level_ == CommonFields.DefaultInts)
 				{
 					Level_ = CommonFields.TempInts;
-					Level_.AddEntriesFrom(_1, _repeated_Level_codec);
+					Level_.AddEntriesFrom(p1, _repeated_Level_codec);
 					if (Level_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -245,7 +245,7 @@ public sealed class ConfigDataMissionLevelRewardInfo : IMessage<ConfigDataMissio
 				}
 				else
 				{
-					Level_.AddEntriesFrom(_1, _repeated_Level_codec);
+					Level_.AddEntriesFrom(p1, _repeated_Level_codec);
 				}
 				break;
 			case 32u:
@@ -253,7 +253,7 @@ public sealed class ConfigDataMissionLevelRewardInfo : IMessage<ConfigDataMissio
 				if (DropReward_ == CommonFields.DefaultInts)
 				{
 					DropReward_ = CommonFields.TempInts;
-					DropReward_.AddEntriesFrom(_1, _repeated_DropReward_codec);
+					DropReward_.AddEntriesFrom(p1, _repeated_DropReward_codec);
 					if (DropReward_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -265,7 +265,7 @@ public sealed class ConfigDataMissionLevelRewardInfo : IMessage<ConfigDataMissio
 				}
 				else
 				{
-					DropReward_.AddEntriesFrom(_1, _repeated_DropReward_codec);
+					DropReward_.AddEntriesFrom(p1, _repeated_DropReward_codec);
 				}
 				break;
 			}

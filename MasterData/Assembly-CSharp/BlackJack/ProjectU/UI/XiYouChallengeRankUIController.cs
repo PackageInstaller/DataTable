@@ -57,57 +57,57 @@ public class XiYouChallengeRankUIController : RankingListUIController
 		ScrollPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		ScrollPool.CreatePools();
 		m_selfItemCtrl = GameObjectUtility.AddControllerToGameObject<XiYouChallengeRankListItemController>(SelfItem);
-		m_selfItemCtrl.StrongCharBtn.SetActiveSafely(_1: false);
+		m_selfItemCtrl.StrongCharBtn.SetActiveSafely(p2: false);
 	}
 
-	public void Close(Action _1)
+	public void Close(Action p1)
 	{
-		StateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		StateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	public void ShowRankingList(RankingListInfo _1, int _1, List<int> _1, RankingListType _1 = RankingListType.RankingListType_XiyouBossChallenge, bool _1 = true)
+	public void ShowRankingList(RankingListInfo p1, int p2, List<int> p3, RankingListType p4 = RankingListType.RankingListType_XiyouBossChallenge, bool p5 = true)
 	{
-		ShowRankingList(_1, _1);
-		UpdateRankTabState(_1, _1);
-		if (_1 == null)
+		ShowRankingList(p1, p4);
+		UpdateRankTabState(p2, p3);
+		if (p1 == null)
 		{
 			AbyssChallengeRankingListItemController abyssChallengeRankingListItemController = m_selfItemCtrl as AbyssChallengeRankingListItemController;
 			if (abyssChallengeRankingListItemController != null)
 			{
-				int num = GameStaticVar.gamePlayer._0024mFe(_1);
+				int num = GameStaticVar.gamePlayer._0024WGe(p2);
 				abyssChallengeRankingListItemController.SetSelfDefaultScore(SoulAbyssUtility.GetFormatDamageNum(num));
 			}
 		}
-		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)_1);
-		string text = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024MGb(configDataRankingListInfo.NameStrKey) : string.Empty);
-		m_rankTitle.SetTextSafely(text);
-		if (_1)
+		ConfigDataRankingListInfo configDataRankingListInfo = ConfigDataLoader.Instance.GetConfigDataRankingListInfo((int)p4);
+		string p6 = ((configDataRankingListInfo != null) ? ConfigDataUtils._0024Shb(configDataRankingListInfo.NameStrKey) : string.Empty);
+		m_rankTitle.SetTextSafely(p6);
+		if (p5)
 		{
 			StateCtrl.SetToUIStateExtra("Open");
 		}
 	}
 
-	private void OnToggleChange(int _1)
+	private void OnToggleChange(int p1)
 	{
-		if (m_levelToggles.TryGetValue(_1, out var value) && value.isOn && m_selectedLevelId != _1)
+		if (m_levelToggles.TryGetValue(p1, out var value) && value.isOn && m_selectedLevelId != p1)
 		{
-			ActionOnRankLevelChange(_1);
+			ActionOnRankLevelChange(p1);
 		}
 	}
 
-	private void UpdateRankTabState(int _1, List<int> _1)
+	private void UpdateRankTabState(int p1, List<int> p2)
 	{
 		if (m_levelToggles == null || m_levelToggles.Count == 0)
 		{
 			BuildToggles();
 		}
-		List<XiyouBossBattleInfo> source = GameStaticVar.gamePlayer._0024KFe().ToList();
+		List<XiyouBossBattleInfo> source = GameStaticVar.gamePlayer._0024vGe().ToList();
 		foreach (KeyValuePair<int, UTuple<Text, Text>> levelToggleTextPair in m_levelToggleTexts)
 		{
 			XiyouBossBattleInfo xiyouBossBattleInfo = source.FirstOrDefault((XiyouBossBattleInfo xiyouBossBattleInfo2) => xiyouBossBattleInfo2.Id == levelToggleTextPair.Key);
@@ -116,23 +116,23 @@ public class XiYouChallengeRankUIController : RankingListUIController
 				Debug.LogError("bossChallengeInfo == null: " + levelToggleTextPair.Key);
 				continue;
 			}
-			string text = xiyouBossBattleInfo.BossConf.Name;
-			levelToggleTextPair.Value.Item1.SetTextSafely(text);
-			levelToggleTextPair.Value.Item2.SetTextSafely(text);
+			string p3 = xiyouBossBattleInfo.BossConf.Name;
+			levelToggleTextPair.Value.Item1.SetTextSafely(p3);
+			levelToggleTextPair.Value.Item2.SetTextSafely(p3);
 		}
-		if (!m_levelToggles.TryGetValue(_1, out var _))
+		if (!m_levelToggles.TryGetValue(p1, out var _))
 		{
-			Debug.LogError("toggleEx not found: " + _1);
+			Debug.LogError("toggleEx not found: " + p1);
 			return;
 		}
-		bool flag = m_selectedLevelId != _1;
-		m_selectedLevelId = _1;
-		m_openedLevelIds = _1;
+		bool flag = m_selectedLevelId != p1;
+		m_selectedLevelId = p1;
+		m_openedLevelIds = p2;
 		foreach (KeyValuePair<int, LevelToggleEx> levelToggle in m_levelToggles)
 		{
 			m_rankToggleGroup.RegisterToggle(levelToggle.Value.m_toggleEx);
 		}
-		if (flag && m_levelToggles.TryGetValue(_1, out var value2))
+		if (flag && m_levelToggles.TryGetValue(p1, out var value2))
 		{
 			m_rankToggleGroup.SetAllTogglesOff();
 			value2.isOn = true;
@@ -141,8 +141,8 @@ public class XiYouChallengeRankUIController : RankingListUIController
 
 	private void BuildToggles()
 	{
-		List<int> list = (from xiyouBossBattleInfo in GameStaticVar.gamePlayer._0024KFe()
-			select xiyouBossBattleInfo.Id).ToList();
+		List<int> list = (from p1 in GameStaticVar.gamePlayer._0024vGe()
+			select p1.Id).ToList();
 		m_levelToggles = new Dictionary<int, LevelToggleEx>();
 		m_levelToggleTexts = new Dictionary<int, UTuple<Text, Text>>();
 		m_ToggleBtnPool.Deactive();
@@ -152,7 +152,7 @@ public class XiYouChallengeRankUIController : RankingListUIController
 			LevelToggleEx levelToggleEx = m_ToggleBtnPool.Allocate();
 			m_levelToggles.Add(bossBattleId, levelToggleEx);
 			m_levelToggleTexts.Add(bossBattleId, new UTuple<Text, Text>(levelToggleEx.m_levelNameText, levelToggleEx.m_lightLevelNameText));
-			levelToggleEx.m_toggleEx.onValueChanged.AddListener(delegate
+			levelToggleEx.m_toggleEx.onValueChanged.AddListener((bool p1) =>
 			{
 				OnToggleChange(bossBattleId);
 			});
@@ -169,14 +169,14 @@ public class XiYouChallengeRankUIController : RankingListUIController
 		}
 	}
 
-	private void OnPlayerItemClick(int _1)
+	private void OnPlayerItemClick(int p1)
 	{
-		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(RankingListType.RankingListType_XiyouBossChallenge, _1, m_selectedLevelId);
+		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(RankingListType.RankingListType_XiyouBossChallenge, p1, m_selectedLevelId);
 		if (playerSummaryInfo == null)
 		{
-			Debug.LogError($"SoulAbyssRankUIController {RankingListType.RankingListType_XiyouBossChallenge} PlayerClick userSummary Error index={_1}");
+			Debug.LogError($"SoulAbyssRankUIController {RankingListType.RankingListType_XiyouBossChallenge} PlayerClick userSummary Error index={p1}");
 		}
-		else if (!(playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024ojD()))
+		else if (!(playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024qkD()))
 		{
 			GuildBattleMainUIUtil.ShowPlayerSimpleInfoUITask(playerSummaryInfo.UserId);
 		}

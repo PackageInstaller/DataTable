@@ -78,13 +78,13 @@ public sealed class TeamViewReq : IMessage<TeamViewReq>, IMessage, IEquatable<Te
 	}
 
 	[DebuggerNonUserCode]
-	public TeamViewReq(TeamViewReq _1)
+	public TeamViewReq(TeamViewReq p1)
 		: this()
 	{
-		GameFunctionType_ = _1.GameFunctionType_;
-		ChapterId_ = _1.ChapterId_;
-		SectionId_ = _1.SectionId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GameFunctionType_ = p1.GameFunctionType_;
+		ChapterId_ = p1.ChapterId_;
+		SectionId_ = p1.SectionId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class TeamViewReq : IMessage<TeamViewReq>, IMessage, IEquatable<Te
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TeamViewReq);
+		return Equals(p1 as TeamViewReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TeamViewReq _1)
+	public bool Equals(TeamViewReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GameFunctionType != _1.GameFunctionType)
+		if (GameFunctionType != p1.GameFunctionType)
 		{
 			return false;
 		}
-		if (ChapterId != _1.ChapterId)
+		if (ChapterId != p1.ChapterId)
 		{
 			return false;
 		}
-		if (SectionId != _1.SectionId)
+		if (SectionId != p1.SectionId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class TeamViewReq : IMessage<TeamViewReq>, IMessage, IEquatable<Te
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GameFunctionType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(GameFunctionType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(GameFunctionType);
 		}
 		if (ChapterId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ChapterId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ChapterId);
 		}
 		if (SectionId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SectionId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SectionId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class TeamViewReq : IMessage<TeamViewReq>, IMessage, IEquatable<Te
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TeamViewReq _1)
+	public void MergeFrom(TeamViewReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GameFunctionType != 0)
+			if (p1.GameFunctionType != 0)
 			{
-				GameFunctionType = _1.GameFunctionType;
+				GameFunctionType = p1.GameFunctionType;
 			}
-			if (_1.ChapterId != 0)
+			if (p1.ChapterId != 0)
 			{
-				ChapterId = _1.ChapterId;
+				ChapterId = p1.ChapterId;
 			}
-			if (_1.SectionId != 0)
+			if (p1.SectionId != 0)
 			{
-				SectionId = _1.SectionId;
+				SectionId = p1.SectionId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GameFunctionType = _1.ReadInt32();
+				GameFunctionType = p1.ReadInt32();
 				break;
 			case 16u:
-				ChapterId = _1.ReadInt32();
+				ChapterId = p1.ReadInt32();
 				break;
 			case 24u:
-				SectionId = _1.ReadInt32();
+				SectionId = p1.ReadInt32();
 				break;
 			}
 		}

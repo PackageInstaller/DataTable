@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class HotSpringRoleInfo
 {
 	[CompilerGenerated]
-	private int _0024gjA;
+	private int _0024yjA;
 
 	[CompilerGenerated]
-	private int _0024GjA;
+	private int _0024YjA;
 
 	[CompilerGenerated]
-	private int _0024hjA;
+	private int _0024zjA;
 
 	[CompilerGenerated]
-	private int _0024HjA;
+	private int _0024ZjA;
 
 	[CompilerGenerated]
-	private int _0024ijA;
+	private int _0024aJA;
 
 	[CompilerGenerated]
-	private int _0024IjA;
+	private int _0024AJA;
 
 	public HashSet<int> FeelingRewardRecords = new HashSet<int>();
 
@@ -30,12 +30,12 @@ public class HotSpringRoleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gjA;
+			return _0024yjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gjA = value;
+			_0024yjA = value;
 		}
 	}
 
@@ -44,12 +44,12 @@ public class HotSpringRoleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GjA;
+			return _0024YjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GjA = value;
+			_0024YjA = value;
 		}
 	}
 
@@ -58,12 +58,12 @@ public class HotSpringRoleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hjA;
+			return _0024zjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hjA = value;
+			_0024zjA = value;
 		}
 	}
 
@@ -72,12 +72,12 @@ public class HotSpringRoleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HjA;
+			return _0024ZjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HjA = value;
+			_0024ZjA = value;
 		}
 	}
 
@@ -86,12 +86,12 @@ public class HotSpringRoleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ijA;
+			return _0024aJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ijA = value;
+			_0024aJA = value;
 		}
 	}
 
@@ -100,12 +100,12 @@ public class HotSpringRoleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024IjA;
+			return _0024AJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IjA = value;
+			_0024AJA = value;
 		}
 	}
 }

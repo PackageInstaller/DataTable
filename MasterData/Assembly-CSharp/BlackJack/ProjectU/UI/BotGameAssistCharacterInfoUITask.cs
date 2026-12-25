@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BotGameAssistCharacterInfoUITask(string _1) : UITask(typeof(BotGameAssistCharacterInfoUITask).Name)
+public class BotGameAssistCharacterInfoUITask(string p1) : UITask(typeof(BotGameAssistCharacterInfoUITask).Name)
 {
 	private static string ParamKey_EntryId = "EntryId";
 
@@ -54,64 +54,63 @@ public class BotGameAssistCharacterInfoUITask(string _1) : UITask(typeof(BotGame
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(int _1, BotGameAssistUserInfo _1, int _1)
+	public static void StartUITask(int p1, BotGameAssistUserInfo p2, int p3)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BotGameAssistCharacterInfoUITask).Name);
-		uIIntentCustom.SetParam(ParamKey_EntryId, _1);
-		uIIntentCustom.SetParam(ParamKey_UserInfo, _1);
-		uIIntentCustom.SetParam(ParamKey_CharId, _1);
+		uIIntentCustom.SetParam(ParamKey_EntryId, p1);
+		uIIntentCustom.SetParam(ParamKey_UserInfo, p2);
+		uIIntentCustom.SetParam(ParamKey_CharId, p3);
 		UIManager.Instance.StartUITaskWithPrepare(uIIntentCustom, null);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		UIIntentCustom customIntent = _1 as UIIntentCustom;
+		UIIntentCustom customIntent = p1 as UIIntentCustom;
 		if (customIntent == null)
 		{
 			return;
 		}
 		BotGameAssistUserInfo classParam = customIntent.GetClassParam<BotGameAssistUserInfo>(ParamKey_UserInfo);
-		int structParam = customIntent.GetStructParam<int>(ParamKey_CharId);
-		BotGameAssistCharQueryNetTask botGameAssistCharQueryNetTask = new BotGameAssistCharQueryNetTask(classParam._0024yfb(), structParam);
+		BotGameAssistCharQueryNetTask botGameAssistCharQueryNetTask = new BotGameAssistCharQueryNetTask(p2: customIntent.GetStructParam<int>(ParamKey_CharId), p1: classParam._0024egb());
 		botGameAssistCharQueryNetTask.EventOnStop += (Task task) =>
 		{
 			BotGameAssistCharQueryNetTask botGameAssistCharQueryNetTask2 = task as BotGameAssistCharQueryNetTask;
 			if (botGameAssistCharQueryNetTask2.Result != 0)
 			{
 				CommonUtility.ShowErroCodesStringInfoAndSpecial(botGameAssistCharQueryNetTask2.Result);
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(obj: false);
+					p2(obj: false);
 				}
 			}
 			else
 			{
 				customIntent.SetParam(ParamKey_CharInstanceInfo, botGameAssistCharQueryNetTask2.CharInstanceInfo);
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(obj: true);
+					p2(obj: true);
 				}
 			}
 		};
 		botGameAssistCharQueryNetTask.Start();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -157,22 +156,22 @@ public class BotGameAssistCharacterInfoUITask(string _1) : UITask(typeof(BotGame
 		m_mainCtrl.UpdatePanel(m_entryId, m_userInfo, m_charSimpleInfo);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameAssistMainUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 			m_userInfo = uIIntentCustom.GetClassParam<BotGameAssistUserInfo>(ParamKey_UserInfo);

@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""《天地劫：幽城再临》（Kalpa of Universe）公共常量与工具函数模块。"""
 from __future__ import annotations
 
 import hashlib

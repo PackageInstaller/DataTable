@@ -57,9 +57,9 @@ public class FlopGameContext
 
 	public void UpdateData()
 	{
-		m_gateGameInfo = GameStaticVar.gamePlayer._0024pCD();
-		m_levelInfo = GameStaticVar.gamePlayer._0024PCD();
-		m_gridInfo = GameStaticVar.gamePlayer._0024qCD();
+		m_gateGameInfo = GameStaticVar.gamePlayer._0024rDD();
+		m_levelInfo = GameStaticVar.gamePlayer._0024RDD();
+		m_gridInfo = GameStaticVar.gamePlayer._0024sDD();
 		m_flopGameSkip = LocalUserConfig.Instance.Data.m_flopSkipDialgue;
 	}
 
@@ -85,12 +85,12 @@ public class FlopGameContext
 		return null;
 	}
 
-	public TearlessGateGridInfo GetGridInfo(Grid2D _1)
+	public TearlessGateGridInfo GetGridInfo(Grid2D p1)
 	{
 		TearlessGateGridInfo[,] gridInfo = m_gridInfo;
 		foreach (TearlessGateGridInfo tearlessGateGridInfo in gridInfo)
 		{
-			if (Grid2D._0024bfb(tearlessGateGridInfo.Pos, _1))
+			if (Grid2D._0024hFb(tearlessGateGridInfo.Pos, p1))
 			{
 				return tearlessGateGridInfo;
 			}
@@ -98,7 +98,7 @@ public class FlopGameContext
 		return null;
 	}
 
-	public TearlessGateMonsterType GetMonsterType(Grid2D _1)
+	public TearlessGateMonsterType GetMonsterType(Grid2D p1)
 	{
 		TearlessGateGridInfo tearlessGateGridInfo = null;
 		TearlessGateGridInfo[,] gridInfo = m_gridInfo;
@@ -111,7 +111,7 @@ public class FlopGameContext
 			while (num <= upperBound2)
 			{
 				tearlessGateGridInfo2 = gridInfo[i, num];
-				if (!Grid2D._0024bfb(tearlessGateGridInfo2.Pos, _1))
+				if (!Grid2D._0024hFb(tearlessGateGridInfo2.Pos, p1))
 				{
 					num++;
 					continue;

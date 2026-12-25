@@ -14,8 +14,8 @@ public class ShieldBrokenProcessClip : ActionProcessClip
 		}
 		else if (actionProcessShieldBroken.m_brokenStage == 0)
 		{
-			int num = actionProcessShieldBroken.m_owner._0024AFC();
-			ActorDamageParam actorDamageParam = new ActorDamageParam
+			int num = actionProcessShieldBroken.m_owner._0024wgC();
+			ActorDamageParam p = new ActorDamageParam
 			{
 				m_actorId = num,
 				m_value = actionProcessShieldBroken.m_hpChange,
@@ -25,24 +25,24 @@ public class ShieldBrokenProcessClip : ActionProcessClip
 				m_shieldRestore = true
 			};
 			BattleActorInfoManager.Instance.UpdateActorHp(num, 0, actionProcessShieldBroken.m_hpChange);
-			Singleton<EventManager>.Instance._0024VNb(EventID.UpdateSceneActorBloodValue, num);
+			Singleton<EventManager>.Instance._0024BOb(EventID.UpdateSceneActorBloodValue, num);
 			if (isInstant)
 			{
 				End();
 				return;
 			}
-			Singleton<EventManager>.Instance._0024VNb(EventID.SceneBloodValueChange, actorDamageParam);
-			Singleton<EventManager>.Instance._0024wNb<ActionProcess, Action>(EventID.CombatUIShowDetail, m_actionProcess, null);
+			Singleton<EventManager>.Instance._0024BOb(EventID.SceneBloodValueChange, p);
+			Singleton<EventManager>.Instance._0024cOb<ActionProcess, Action>(EventID.CombatUIShowDetail, m_actionProcess, null);
 			DelayEnd(BattlePipelineTimeSetting.Instance.m_buffRemoveSheildTime);
 		}
 		else if (actionProcessShieldBroken.m_brokenStage == 1)
 		{
-			int num2 = actionProcessShieldBroken.m_owner._0024AFC();
+			int num2 = actionProcessShieldBroken.m_owner._0024wgC();
 			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(num2);
 			if (actor != null)
 			{
-				actor._0024mtb(null);
-				Singleton<EventManager>.Instance._0024VNb(EventID.UpdateSceneActorBloodValue, num2);
+				actor._0024TTb(null);
+				Singleton<EventManager>.Instance._0024BOb(EventID.UpdateSceneActorBloodValue, num2);
 			}
 			End();
 		}

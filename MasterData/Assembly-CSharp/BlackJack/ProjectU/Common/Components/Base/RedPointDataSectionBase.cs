@@ -4,7 +4,7 @@ public abstract class RedPointDataSectionBase : DataSection
 {
 	public RedPointSystemInfo m_redPointData = new RedPointSystemInfo();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_RedPoint;
 	}

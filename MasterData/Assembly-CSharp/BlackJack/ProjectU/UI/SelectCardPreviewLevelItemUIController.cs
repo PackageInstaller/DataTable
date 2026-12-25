@@ -49,48 +49,48 @@ public class SelectCardPreviewLevelItemUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemCtrl.Add(UIUtility.AttachCommonItemIconCtrl(m_itemDummy1, true, false));
-		m_itemCtrl.Add(UIUtility.AttachCommonItemIconCtrl(m_itemDummy2, true, false));
-		m_itemCtrl.Add(UIUtility.AttachCommonItemIconCtrl(m_itemDummy3, true, false));
+		m_itemCtrl.Add(UIUtility.AttachCommonItemIconCtrl(m_itemDummy1, p2: true, p3: false));
+		m_itemCtrl.Add(UIUtility.AttachCommonItemIconCtrl(m_itemDummy2, p2: true, p3: false));
+		m_itemCtrl.Add(UIUtility.AttachCommonItemIconCtrl(m_itemDummy3, p2: true, p3: false));
 		m_itemStateCtrl.Add(m_itemDummy1.GetComponent<CommonUIStateController>());
 		m_itemStateCtrl.Add(m_itemDummy2.GetComponent<CommonUIStateController>());
 		m_itemStateCtrl.Add(m_itemDummy3.GetComponent<CommonUIStateController>());
 	}
 
-	public void UpdateView(int _1, ConfigDataPreviewLevelInfo _1)
+	public void UpdateView(int p1, ConfigDataPreviewLevelInfo p2)
 	{
-		CardPoolId = _1;
-		LevelInfo = _1;
+		CardPoolId = p1;
+		LevelInfo = p2;
 		if (LevelInfo == null)
 		{
 			return;
 		}
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CharacterId);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2.CharacterId);
 		if (configDataCharacterInfo != null)
 		{
 			m_nameText.text = configDataCharacterInfo.Name;
 			m_headIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath());
 		}
-		int _2 = 0;
-		int _3 = 0;
-		PreviewLevelUIUtility.GetPreviewLevelAchievementCount(_1, out _2, out _3);
-		m_achievementRoot.SetActiveSafely(_2 > 0);
-		m_achievementCount.text = _3 + "/" + _2;
-		bool flag = GameStaticVar.gamePlayer._0024Mce(_1.ID);
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.FirstDropId, out var _4);
+		int p3 = 0;
+		int p4 = 0;
+		PreviewLevelUIUtility.GetPreviewLevelAchievementCount(p2, out p3, out p4);
+		m_achievementRoot.SetActiveSafely(p3 > 0);
+		m_achievementCount.text = p4 + "/" + p3;
+		bool flag = GameStaticVar.gamePlayer._0024Ode(p2.ID);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p2.FirstDropId, out var p5);
 		for (int i = 0; i < m_itemCtrl.Count; i++)
 		{
 			CommonItemIconUIController commonItemIconUIController = m_itemCtrl.get_Item(i);
 			CommonUIStateController commonUIStateController = m_itemStateCtrl.get_Item(i);
-			if (i < _4.Count)
+			if (i < p5.Count)
 			{
-				commonItemIconUIController.SetActiveSafely(_1: true);
-				commonItemIconUIController.SetItemInfo(_4.get_Item(i));
+				commonItemIconUIController.SetActiveSafely(p2: true);
+				commonItemIconUIController.SetItemInfo(p5.get_Item(i));
 				commonUIStateController.SetToUIStateExtra(flag ? "Obtain" : "Item");
 			}
 			else
 			{
-				commonItemIconUIController.SetActiveSafely(_1: false);
+				commonItemIconUIController.SetActiveSafely(p2: false);
 				commonUIStateController.SetToUIStateExtra("Empty");
 			}
 		}

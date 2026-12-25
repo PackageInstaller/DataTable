@@ -34,9 +34,9 @@ public class TeamQuitNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnTeamQuitAck(int _1)
+	private void OnTeamQuitAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

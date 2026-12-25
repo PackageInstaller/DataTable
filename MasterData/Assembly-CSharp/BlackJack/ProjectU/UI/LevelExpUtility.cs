@@ -32,52 +32,52 @@ public static class LevelExpUtility
 		}
 	}
 
-	public static int GetDifferenceTotalExp(EExpType _1, int _1, int _1, int _1, int _1)
+	public static int GetDifferenceTotalExp(EExpType p1, int p2, int p3, int p4, int p5)
 	{
-		return GetTotalExp(_1, _1, _1) - GetTotalExp(_1, _1, _1);
+		return GetTotalExp(p1, p2, p3) - GetTotalExp(p1, p4, p5);
 	}
 
-	public static int GetTotalExp(EExpType _1, int _1, int _1)
+	public static int GetTotalExp(EExpType p1, int p2, int p3)
 	{
-		for (int i = 0; i < _1; i++)
+		for (int i = 0; i < p2; i++)
 		{
-			_1 += GetLevelExp(_1, i);
+			p3 += GetLevelExp(p1, i);
 		}
-		return _1;
+		return p3;
 	}
 
-	public static void GetLevelExp(EExpType _1, int _1, out int _1, out int _1)
+	public static void GetLevelExp(EExpType p1, int p2, out int p3, out int p4)
 	{
-		int maxLevel = GetMaxLevel(_1);
+		int maxLevel = GetMaxLevel(p1);
 		for (int i = 0; i < maxLevel; i++)
 		{
-			int levelExp = GetLevelExp(_1, i);
-			if (levelExp > _1 || (_1 == 0 && levelExp == 0))
+			int levelExp = GetLevelExp(p1, i);
+			if (levelExp > p2 || (p2 == 0 && levelExp == 0))
 			{
-				_1 = i;
-				_1 = _1;
+				p3 = i;
+				p4 = p2;
 				return;
 			}
-			_1 -= levelExp;
+			p2 -= levelExp;
 		}
-		_1 = maxLevel;
-		_1 = _1;
+		p3 = maxLevel;
+		p4 = p2;
 	}
 
-	public static int GetLevelExp(EExpType _1, int _1)
+	public static int GetLevelExp(EExpType p1, int p2)
 	{
-		return _1 switch
+		return p1 switch
 		{
-			EExpType.Character => GetCharacterLevelExp(_1), 
-			EExpType.Player => GetPlayerLevelExp(_1), 
-			EExpType.PeakArenaStar => GetPeakArenaStar(_1), 
+			EExpType.Character => GetCharacterLevelExp(p2), 
+			EExpType.Player => GetPlayerLevelExp(p2), 
+			EExpType.PeakArenaStar => GetPeakArenaStar(p2), 
 			_ => 0, 
 		};
 	}
 
-	public static int GetMaxLevel(EExpType _1)
+	public static int GetMaxLevel(EExpType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EExpType.Character => GetCharacterMaxLevel(), 
 			EExpType.Player => GetPlayerMaxLevel(), 
@@ -86,26 +86,26 @@ public static class LevelExpUtility
 		};
 	}
 
-	public static int GetCharacterLevelExp(int _1)
+	public static int GetCharacterLevelExp(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataCharacterLevelInfo(_1)?.Exp ?? 0;
+		return ConfigDataLoader.Instance.GetConfigDataCharacterLevelInfo(p1)?.Exp ?? 0;
 	}
 
-	public static int GetPlayerLevelExp(int _1)
+	public static int GetPlayerLevelExp(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataPlayerLevelInfo(_1)?.Exp ?? 0;
+		return ConfigDataLoader.Instance.GetConfigDataPlayerLevelInfo(p1)?.Exp ?? 0;
 	}
 
-	public static int GetPeakArenaStar(int _1)
+	public static int GetPeakArenaStar(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(_1)?.BaselineStar ?? 0;
+		return ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(p1)?.BaselineStar ?? 0;
 	}
 
-	public static int GetArenaLevelExp(int _1, int _1)
+	public static int GetArenaLevelExp(int p1, int p2)
 	{
 		foreach (KeyValuePair<int, ConfigDataArenaSeasonLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataArenaSeasonLevelInfo())
 		{
-			if (item.Value.Season == _1 && item.Value.Level == _1)
+			if (item.Value.Season == p1 && item.Value.Level == p2)
 			{
 				return item.Value.Exp;
 			}
@@ -139,12 +139,12 @@ public static class LevelExpUtility
 		return num;
 	}
 
-	public static int GetMaxArenaLevel(int _1)
+	public static int GetMaxArenaLevel(int p1)
 	{
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataArenaSeasonLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataArenaSeasonLevelInfo())
 		{
-			if (item.Value.Season == _1 && item.Key > num)
+			if (item.Value.Season == p1 && item.Key > num)
 			{
 				num = item.Key;
 			}

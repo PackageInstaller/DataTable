@@ -78,13 +78,13 @@ public sealed class ProBattleRecordGDTribulationExtraInfo : IMessage<ProBattleRe
 	}
 
 	[DebuggerNonUserCode]
-	public ProBattleRecordGDTribulationExtraInfo(ProBattleRecordGDTribulationExtraInfo _1)
+	public ProBattleRecordGDTribulationExtraInfo(ProBattleRecordGDTribulationExtraInfo p1)
 		: this()
 	{
-		EntryId_ = _1.EntryId_;
-		LevelId_ = _1.LevelId_;
-		LeaderCharId_ = _1.LeaderCharId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EntryId_ = p1.EntryId_;
+		LevelId_ = p1.LevelId_;
+		LeaderCharId_ = p1.LeaderCharId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProBattleRecordGDTribulationExtraInfo : IMessage<ProBattleRe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBattleRecordGDTribulationExtraInfo);
+		return Equals(p1 as ProBattleRecordGDTribulationExtraInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBattleRecordGDTribulationExtraInfo _1)
+	public bool Equals(ProBattleRecordGDTribulationExtraInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (LeaderCharId != _1.LeaderCharId)
+		if (LeaderCharId != p1.LeaderCharId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProBattleRecordGDTribulationExtraInfo : IMessage<ProBattleRe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EntryId);
 		}
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LevelId);
 		}
 		if (LeaderCharId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LeaderCharId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LeaderCharId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProBattleRecordGDTribulationExtraInfo : IMessage<ProBattleRe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBattleRecordGDTribulationExtraInfo _1)
+	public void MergeFrom(ProBattleRecordGDTribulationExtraInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EntryId != 0)
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.LevelId != 0)
+			if (p1.LevelId != 0)
 			{
-				LevelId = _1.LevelId;
+				LevelId = p1.LevelId;
 			}
-			if (_1.LeaderCharId != 0)
+			if (p1.LeaderCharId != 0)
 			{
-				LeaderCharId = _1.LeaderCharId;
+				LeaderCharId = p1.LeaderCharId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 16u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 24u:
-				LeaderCharId = _1.ReadInt32();
+				LeaderCharId = p1.ReadInt32();
 				break;
 			}
 		}

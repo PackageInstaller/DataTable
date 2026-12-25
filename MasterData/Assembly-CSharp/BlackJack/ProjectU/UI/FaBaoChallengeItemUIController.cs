@@ -44,38 +44,38 @@ public class FaBaoChallengeItemUIController : UIControllerBase
 
 	public int LevelId { get; private set; }
 
-	public void UpdateItem(string _1, int _1)
+	public void UpdateItem(string p1, int p2)
 	{
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		LevelId = _1;
-		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(_1);
+		LevelId = p2;
+		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(p2);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ((configDataFaBaoChallengeLevelInfo == null) ? null : ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataFaBaoChallengeLevelInfo.BattleSceneId));
 		if (gamePlayer != null && configDataFaBaoChallengeLevelInfo != null && configDataBattleSceneInfo != null)
 		{
 			m_valueTxt.text = UIUtility.GetComplexChineseNumber(configDataFaBaoChallengeLevelInfo.LevelNumber);
 			Text nameTxt = m_nameTxt;
-			string text = (m_nameGrayTxt.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.SceneNameStrKey));
+			string text = (m_nameGrayTxt.text = ConfigDataUtils._0024Shb(configDataBattleSceneInfo.SceneNameStrKey));
 			nameTxt.text = text;
-			int num = gamePlayer._0024tSD(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber ?? 0;
-			bool flag = gamePlayer._0024Iwd(configDataFaBaoChallengeLevelInfo.LevelDifficulty, configDataFaBaoChallengeLevelInfo.LevelNumber);
+			int num = gamePlayer._0024vTD(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber ?? 0;
+			bool flag = gamePlayer._0024Kxd(configDataFaBaoChallengeLevelInfo.LevelDifficulty, configDataFaBaoChallengeLevelInfo.LevelNumber);
 			bool flag2 = FaBaoChallengeUtil.IsPerfect(configDataFaBaoChallengeLevelInfo.BattleSceneId);
 			int achieveNum = FaBaoChallengeUtil.GetAchieveNum(configDataFaBaoChallengeLevelInfo.BattleSceneId);
 			if (!flag && configDataFaBaoChallengeLevelInfo.LevelNumber == num + 1)
 			{
-				DateTime dateTime = gamePlayer._0024VYD(FaBaoChallengeUtil.GetCurrActivityId())._0024RIe().AddDays(configDataFaBaoChallengeLevelInfo.UnlockDay);
-				m_unlockTimeTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmTimeUnlock), UIUtility.TimeSpanToString3(dateTime - gamePlayer._0024NTd(), "00:00:00"));
+				DateTime dateTime = gamePlayer._0024XZD(FaBaoChallengeUtil.GetCurrActivityId())._0024Gke().AddDays(configDataFaBaoChallengeLevelInfo.UnlockDay);
+				m_unlockTimeTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ChasmTimeUnlock), UIUtility.TimeSpanToString3(dateTime - gamePlayer._0024PUd(), "00:00:00"));
 			}
 			CommonUIStateController buttonCtrl = m_buttonCtrl;
-			string text3;
+			string p3;
 			if (flag)
 			{
-				text3 = _1;
+				p3 = p1;
 			}
 			else
 			{
-				text3 = ((configDataFaBaoChallengeLevelInfo.LevelNumber > num + 1) ? "Gray" : "GrayLockDays");
+				p3 = ((configDataFaBaoChallengeLevelInfo.LevelNumber > num + 1) ? "Gray" : "GrayLockDays");
 			}
-			buttonCtrl.SetToUIStateExtra(text3);
+			buttonCtrl.SetToUIStateExtra(p3);
 			m_new.SetActiveSafely(flag && num < configDataFaBaoChallengeLevelInfo.LevelNumber);
 			m_perfect.SetActiveSafely((flag && num >= configDataFaBaoChallengeLevelInfo.LevelNumber) & flag2);
 			m_clear.SetActiveSafely(flag && num >= configDataFaBaoChallengeLevelInfo.LevelNumber && !flag2);

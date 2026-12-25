@@ -17,29 +17,29 @@ public class PeakArenaBanPickEndCharItemUIController : UIControllerBase
 	[AutoBind("./SkinItemDummy", AutoBindAttribute.InitState.NotInit, false)]
 	public Transform m_skinItemDummy;
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
 		GameObjectUtility.DestroyChildren(m_skinItemDummy.gameObject);
-		ConfigDataCharacterSkinInfo configDataCharacterSkinInfo = ConfigDataLoader.Instance.GetConfigDataCharacterSkinInfo(_1);
+		ConfigDataCharacterSkinInfo configDataCharacterSkinInfo = ConfigDataLoader.Instance.GetConfigDataCharacterSkinInfo(p1);
 		string text = configDataCharacterSkinInfo?.HeadResPath;
 		GameObject gameObject = ((!string.IsNullOrEmpty(text)) ? AssetUtility.GetAsset<GameObject>(text) : null);
 		if (gameObject != null)
 		{
-			GameObject gameObject2 = GameObjectUtility.CloneGameObject(gameObject, m_skinItemDummy);
-			m_headCtrl = GameObjectUtility.AddControllerToGameObject<CharacterSkinItemHeadUIController>(gameObject2);
+			GameObject p2 = GameObjectUtility.CloneGameObject(gameObject, m_skinItemDummy);
+			m_headCtrl = GameObjectUtility.AddControllerToGameObject<CharacterSkinItemHeadUIController>(p2);
 			if ((bool)m_headCtrl)
 			{
-				m_headCtrl.ShowItem(configDataCharacterSkinInfo, true, false);
+				m_headCtrl.ShowItem(configDataCharacterSkinInfo, p2: true, p3: false);
 			}
 		}
 		if (configDataCharacterSkinInfo != null && !string.IsNullOrEmpty(configDataCharacterSkinInfo.PeakLabelImage))
 		{
-			m_nameImage.SetActiveSafely(_1: true);
+			m_nameImage.SetActiveSafely(p2: true);
 			m_nameImage.sprite = AssetUtility.GetAsset<Sprite>(configDataCharacterSkinInfo.PeakLabelImage);
 		}
 		else
 		{
-			m_nameImage.SetActiveSafely(_1: false);
+			m_nameImage.SetActiveSafely(p2: false);
 		}
 	}
 }

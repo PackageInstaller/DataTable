@@ -146,17 +146,17 @@ public sealed class ProTaiWuXiShuaiHandbookInfo : IMessage<ProTaiWuXiShuaiHandbo
 	}
 
 	[DebuggerNonUserCode]
-	public ProTaiWuXiShuaiHandbookInfo(ProTaiWuXiShuaiHandbookInfo _1)
+	public ProTaiWuXiShuaiHandbookInfo(ProTaiWuXiShuaiHandbookInfo p1)
 		: this()
 	{
-		CricketType_ = _1.CricketType_;
-		ColorId_ = _1.ColorId_;
-		PartId_ = _1.PartId_;
-		SpecialId_ = _1.SpecialId_;
-		Count_ = _1.Count_;
-		Grade_ = _1.Grade_;
-		FirstGotTime_ = _1.FirstGotTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CricketType_ = p1.CricketType_;
+		ColorId_ = p1.ColorId_;
+		PartId_ = p1.PartId_;
+		SpecialId_ = p1.SpecialId_;
+		Count_ = p1.Count_;
+		Grade_ = p1.Grade_;
+		FirstGotTime_ = p1.FirstGotTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ProTaiWuXiShuaiHandbookInfo : IMessage<ProTaiWuXiShuaiHandbo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTaiWuXiShuaiHandbookInfo);
+		return Equals(p1 as ProTaiWuXiShuaiHandbookInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTaiWuXiShuaiHandbookInfo _1)
+	public bool Equals(ProTaiWuXiShuaiHandbookInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CricketType != _1.CricketType)
+		if (CricketType != p1.CricketType)
 		{
 			return false;
 		}
-		if (ColorId != _1.ColorId)
+		if (ColorId != p1.ColorId)
 		{
 			return false;
 		}
-		if (PartId != _1.PartId)
+		if (PartId != p1.PartId)
 		{
 			return false;
 		}
-		if (SpecialId != _1.SpecialId)
+		if (SpecialId != p1.SpecialId)
 		{
 			return false;
 		}
-		if (Count != _1.Count)
+		if (Count != p1.Count)
 		{
 			return false;
 		}
-		if (Grade != _1.Grade)
+		if (Grade != p1.Grade)
 		{
 			return false;
 		}
-		if (FirstGotTime != _1.FirstGotTime)
+		if (FirstGotTime != p1.FirstGotTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,46 +259,46 @@ public sealed class ProTaiWuXiShuaiHandbookInfo : IMessage<ProTaiWuXiShuaiHandbo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CricketType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CricketType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CricketType);
 		}
 		if (ColorId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ColorId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ColorId);
 		}
 		if (PartId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PartId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PartId);
 		}
 		if (SpecialId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SpecialId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SpecialId);
 		}
 		if (Count != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Count);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Count);
 		}
 		if (Grade != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Grade);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Grade);
 		}
 		if (FirstGotTime != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(FirstGotTime);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(FirstGotTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,73 +342,73 @@ public sealed class ProTaiWuXiShuaiHandbookInfo : IMessage<ProTaiWuXiShuaiHandbo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTaiWuXiShuaiHandbookInfo _1)
+	public void MergeFrom(ProTaiWuXiShuaiHandbookInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CricketType != 0)
+			if (p1.CricketType != 0)
 			{
-				CricketType = _1.CricketType;
+				CricketType = p1.CricketType;
 			}
-			if (_1.ColorId != 0)
+			if (p1.ColorId != 0)
 			{
-				ColorId = _1.ColorId;
+				ColorId = p1.ColorId;
 			}
-			if (_1.PartId != 0)
+			if (p1.PartId != 0)
 			{
-				PartId = _1.PartId;
+				PartId = p1.PartId;
 			}
-			if (_1.SpecialId != 0)
+			if (p1.SpecialId != 0)
 			{
-				SpecialId = _1.SpecialId;
+				SpecialId = p1.SpecialId;
 			}
-			if (_1.Count != 0)
+			if (p1.Count != 0)
 			{
-				Count = _1.Count;
+				Count = p1.Count;
 			}
-			if (_1.Grade != 0)
+			if (p1.Grade != 0)
 			{
-				Grade = _1.Grade;
+				Grade = p1.Grade;
 			}
-			if (_1.FirstGotTime != 0)
+			if (p1.FirstGotTime != 0)
 			{
-				FirstGotTime = _1.FirstGotTime;
+				FirstGotTime = p1.FirstGotTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CricketType = _1.ReadInt32();
+				CricketType = p1.ReadInt32();
 				break;
 			case 16u:
-				ColorId = _1.ReadInt32();
+				ColorId = p1.ReadInt32();
 				break;
 			case 24u:
-				PartId = _1.ReadInt32();
+				PartId = p1.ReadInt32();
 				break;
 			case 32u:
-				SpecialId = _1.ReadInt32();
+				SpecialId = p1.ReadInt32();
 				break;
 			case 40u:
-				Count = _1.ReadInt32();
+				Count = p1.ReadInt32();
 				break;
 			case 48u:
-				Grade = _1.ReadInt32();
+				Grade = p1.ReadInt32();
 				break;
 			case 56u:
-				FirstGotTime = _1.ReadInt32();
+				FirstGotTime = p1.ReadInt32();
 				break;
 			}
 		}

@@ -163,18 +163,18 @@ public sealed class ConfigDataSoulRandomPropertyInfo : IMessage<ConfigDataSoulRa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSoulRandomPropertyInfo(ConfigDataSoulRandomPropertyInfo _1)
+	public ConfigDataSoulRandomPropertyInfo(ConfigDataSoulRandomPropertyInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupId_ = _1.GroupId_;
-		SubGroup_ = _1.SubGroup_;
-		PropertyId_ = _1.PropertyId_;
-		PropertyValue_ = _1.PropertyValue_;
-		Weight_ = _1.Weight_;
-		AggregateProbability_ = _1.AggregateProbability_;
-		Icon_ = _1.Icon_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupId_ = p1.GroupId_;
+		SubGroup_ = p1.SubGroup_;
+		PropertyId_ = p1.PropertyId_;
+		PropertyValue_ = p1.PropertyValue_;
+		Weight_ = p1.Weight_;
+		AggregateProbability_ = p1.AggregateProbability_;
+		Icon_ = p1.Icon_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class ConfigDataSoulRandomPropertyInfo : IMessage<ConfigDataSoulRa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSoulRandomPropertyInfo);
+		return Equals(p1 as ConfigDataSoulRandomPropertyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSoulRandomPropertyInfo _1)
+	public bool Equals(ConfigDataSoulRandomPropertyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (SubGroup != _1.SubGroup)
+		if (SubGroup != p1.SubGroup)
 		{
 			return false;
 		}
-		if (PropertyId != _1.PropertyId)
+		if (PropertyId != p1.PropertyId)
 		{
 			return false;
 		}
-		if (PropertyValue != _1.PropertyValue)
+		if (PropertyValue != p1.PropertyValue)
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		if (AggregateProbability != _1.AggregateProbability)
+		if (AggregateProbability != p1.AggregateProbability)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,51 +285,51 @@ public sealed class ConfigDataSoulRandomPropertyInfo : IMessage<ConfigDataSoulRa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupId);
 		}
 		if (SubGroup != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SubGroup);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SubGroup);
 		}
 		if (PropertyId != PropertiesId.PropertiesId_Level)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)PropertyId);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)PropertyId);
 		}
 		if (PropertyValue != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(PropertyValue);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(PropertyValue);
 		}
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Weight);
 		}
 		if (AggregateProbability != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(AggregateProbability);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(AggregateProbability);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(74);
+			p1.WriteString(Icon);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,80 +377,80 @@ public sealed class ConfigDataSoulRandomPropertyInfo : IMessage<ConfigDataSoulRa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSoulRandomPropertyInfo _1)
+	public void MergeFrom(ConfigDataSoulRandomPropertyInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.GroupId != 0)
+			if (p1.GroupId != 0)
 			{
-				GroupId = _1.GroupId;
+				GroupId = p1.GroupId;
 			}
-			if (_1.SubGroup != 0)
+			if (p1.SubGroup != 0)
 			{
-				SubGroup = _1.SubGroup;
+				SubGroup = p1.SubGroup;
 			}
-			if (_1.PropertyId != PropertiesId.PropertiesId_Level)
+			if (p1.PropertyId != PropertiesId.PropertiesId_Level)
 			{
-				PropertyId = _1.PropertyId;
+				PropertyId = p1.PropertyId;
 			}
-			if (_1.PropertyValue != 0)
+			if (p1.PropertyValue != 0)
 			{
-				PropertyValue = _1.PropertyValue;
+				PropertyValue = p1.PropertyValue;
 			}
-			if (_1.Weight != 0)
+			if (p1.Weight != 0)
 			{
-				Weight = _1.Weight;
+				Weight = p1.Weight;
 			}
-			if (_1.AggregateProbability != 0)
+			if (p1.AggregateProbability != 0)
 			{
-				AggregateProbability = _1.AggregateProbability;
+				AggregateProbability = p1.AggregateProbability;
 			}
-			if (_1.Icon.Length != 0)
+			if (p1.Icon.Length != 0)
 			{
-				Icon = _1.Icon;
+				Icon = p1.Icon;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				SubGroup = _1.ReadInt32();
+				SubGroup = p1.ReadInt32();
 				break;
 			case 40u:
-				PropertyId_ = (PropertiesId)_1.ReadEnum();
+				PropertyId_ = (PropertiesId)p1.ReadEnum();
 				break;
 			case 48u:
-				PropertyValue = _1.ReadInt32();
+				PropertyValue = p1.ReadInt32();
 				break;
 			case 56u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			case 64u:
-				AggregateProbability = _1.ReadInt32();
+				AggregateProbability = p1.ReadInt32();
 				break;
 			case 74u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			}
 		}

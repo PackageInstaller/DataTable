@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class PreviewRewardWithCondUITask(string _1) : UITask(typeof(PreviewRewardWithCondUITask).Name)
+public sealed class PreviewRewardWithCondUITask(string p1) : UITask(typeof(PreviewRewardWithCondUITask).Name)
 {
 	private PreviewRewardWithCondUIController m_mainCtrl;
 
@@ -36,11 +36,11 @@ public sealed class PreviewRewardWithCondUITask(string _1) : UITask(typeof(Previ
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PreviewRewardWithCondUITask StartUITask(List<(BagItemWithGotState, string)> _1, bool _1 = false)
+	public static PreviewRewardWithCondUITask StartUITask(List<(BagItemWithGotState, string)> p1, bool p2 = false)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("PreviewRewardWithCondUITask");
-		uIIntentCustom.SetParam("RewardsWithConditions", _1);
-		uIIntentCustom.SetParam("expiredState", _1);
+		uIIntentCustom.SetParam("RewardsWithConditions", p1);
+		uIIntentCustom.SetParam("expiredState", p2);
 		if (!(UIManager.Instance.StartUITask(uIIntentCustom) is PreviewRewardWithCondUITask result))
 		{
 			Debug.LogError("start PreviewRewardUITask error! ");
@@ -49,9 +49,9 @@ public sealed class PreviewRewardWithCondUITask(string _1) : UITask(typeof(Previ
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -64,9 +64,9 @@ public sealed class PreviewRewardWithCondUITask(string _1) : UITask(typeof(Previ
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -127,9 +127,9 @@ public sealed class PreviewRewardWithCondUITask(string _1) : UITask(typeof(Previ
 	{
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
-			List<(BagItemWithGotState, string)> list = uIIntentCustom.GetClassParam<List<(BagItemWithGotState, string)>>("RewardsWithConditions") ?? new List<(BagItemWithGotState, string)>();
+			List<(BagItemWithGotState, string)> p = uIIntentCustom.GetClassParam<List<(BagItemWithGotState, string)>>("RewardsWithConditions") ?? new List<(BagItemWithGotState, string)>();
 			bool structParam = uIIntentCustom.GetStructParam<bool>("expiredState");
-			m_mainCtrl.UpdateView(list, structParam);
+			m_mainCtrl.UpdateView(p, structParam);
 			if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 			{
 				PlayUIProcess(m_mainCtrl.CreateUIProcess());
@@ -142,9 +142,9 @@ public sealed class PreviewRewardWithCondUITask(string _1) : UITask(typeof(Previ
 		base.PostUpdateView();
 	}
 
-	private void OnQuitCb(UIControllerBase _1)
+	private void OnQuitCb(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});

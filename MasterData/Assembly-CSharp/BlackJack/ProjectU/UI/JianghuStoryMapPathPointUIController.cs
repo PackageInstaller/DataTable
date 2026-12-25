@@ -87,9 +87,9 @@ public class JianghuStoryMapPathPointUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Init(JianghuStoryMapPathPointParam _1)
+	public void Init(JianghuStoryMapPathPointParam p1)
 	{
-		m_param = _1;
+		m_param = p1;
 		m_button = gameObject.GetComponent<ButtonEx>();
 		if (m_button == null)
 		{
@@ -99,11 +99,11 @@ public class JianghuStoryMapPathPointUIController : UIControllerBase
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void InitSign(GameObject _1)
+	public void InitSign(GameObject p1)
 	{
-		m_signStateCtrl = _1.GetComponent<CommonUIStateController>();
-		m_currentObj = _1.FindChild("CurrentImage");
-		m_currentObj.SetActiveSafely(_1: false);
+		m_signStateCtrl = p1.GetComponent<CommonUIStateController>();
+		m_currentObj = p1.FindChild("CurrentImage");
+		m_currentObj.SetActiveSafely(p2: false);
 		GameObject gameObject = m_currentObj.FindChild("Text");
 		if (gameObject != null)
 		{
@@ -126,19 +126,19 @@ public class JianghuStoryMapPathPointUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItem(CliqueChallengeMode _1, int _1)
+	public void UpdateItem(CliqueChallengeMode p1, int p2)
 	{
 		IsTimeLock = false;
-		m_mode = _1;
+		m_mode = p1;
 		if (IsEmptyPoint)
 		{
-			gameObject.SetActiveSafely(_1: false);
-			m_signStateCtrl.gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
+			m_signStateCtrl.gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		m_nextLevlId = _1;
-		gameObject.SetActiveSafely(_1: true);
-		m_signStateCtrl.gameObject.SetActiveSafely(_1: true);
+		m_nextLevlId = p2;
+		gameObject.SetActiveSafely(p2: true);
+		m_signStateCtrl.gameObject.SetActiveSafely(p2: true);
 		UpdatePathPointState();
 		m_clockTime = 0.001f;
 	}
@@ -158,18 +158,18 @@ public class JianghuStoryMapPathPointUIController : UIControllerBase
 		{
 			arg2 = (IsTimeLock ? "Lock" : "Inactive");
 		}
-		pathStateCtrl.SetToUIStateExtra($"{arg}{arg2}", false, false);
+		pathStateCtrl.SetToUIStateExtra($"{arg}{arg2}", p2: false, p3: false);
 		CommonUIStateController signStateCtrl = m_signStateCtrl;
-		string text;
+		string p;
 		if (configDataCliqueChallengeLevelInfo.IsBossLevel)
 		{
-			text = "Boss";
+			p = "Boss";
 		}
 		else
 		{
-			text = ((configDataCliqueChallengeLevelInfo.LevelType == CliqueChallengeLevelType.CliqueChallengeLevelType_NormalEvent) ? "Event" : "None");
+			p = ((configDataCliqueChallengeLevelInfo.LevelType == CliqueChallengeLevelType.CliqueChallengeLevelType_NormalEvent) ? "Event" : "None");
 		}
-		signStateCtrl.SetToUIStateExtra(text, false, false);
+		signStateCtrl.SetToUIStateExtra(p, p2: false, p3: false);
 		m_currentObj.SetActiveSafely(IsContainLevel(m_nextLevlId));
 	}
 
@@ -182,24 +182,24 @@ public class JianghuStoryMapPathPointUIController : UIControllerBase
 		return gameObject.transform.localPosition + m_playerDummy.transform.localPosition;
 	}
 
-	public bool IsContainLevel(int _1)
+	public bool IsContainLevel(int p1)
 	{
 		if (m_param == null)
 		{
 			return false;
 		}
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return false;
 		}
 		if (m_mode == CliqueChallengeMode.CliqueChallengeMode_Normal)
 		{
-			if (m_param.NormalEventId == _1 || m_param.NormalBattleId == _1)
+			if (m_param.NormalEventId == p1 || m_param.NormalBattleId == p1)
 			{
 				return true;
 			}
 		}
-		else if (m_mode == CliqueChallengeMode.CliqueChallengeMode_Challenge && m_param.ChallengeBattleId == _1)
+		else if (m_mode == CliqueChallengeMode.CliqueChallengeMode_Challenge && m_param.ChallengeBattleId == p1)
 		{
 			return true;
 		}

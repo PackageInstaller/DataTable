@@ -35,17 +35,17 @@ public class EmotionItemUIController : UIControllerBase
 	{
 		m_emotionInfo = null;
 		EventOnClickEmotionItem = null;
-		m_emotionIcon.SetActiveSafely(_1: false);
+		m_emotionIcon.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateInfo(ConfigDataBigExpressionInfo _1, UnityEngine.Object _1)
+	public void UpdateInfo(ConfigDataBigExpressionInfo p1, UnityEngine.Object p2)
 	{
-		m_emotionIcon.SetActiveSafely(_1: true);
-		m_emotionInfo = _1;
-		m_emotionIcon.sprite = _1 as Sprite;
+		m_emotionIcon.SetActiveSafely(p2: true);
+		m_emotionInfo = p1;
+		m_emotionIcon.sprite = p2 as Sprite;
 	}
 
-	private void OnEmotionItemClick(UIControllerBase _1)
+	private void OnEmotionItemClick(UIControllerBase p1)
 	{
 		if (EventOnClickEmotionItem != null)
 		{

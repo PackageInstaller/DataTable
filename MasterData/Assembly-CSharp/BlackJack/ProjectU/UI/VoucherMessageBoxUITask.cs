@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class VoucherMessageBoxUITask(string _1) : UITask(typeof(VoucherMessageBoxUITask).Name)
+public sealed class VoucherMessageBoxUITask(string p1) : UITask(typeof(VoucherMessageBoxUITask).Name)
 {
 	public Action<bool> ActionOnUseVoucherResult;
 
@@ -38,16 +38,16 @@ public sealed class VoucherMessageBoxUITask(string _1) : UITask(typeof(VoucherMe
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static VoucherMessageBoxUITask StartUITask(int _1, Action _1 = null)
+	public static VoucherMessageBoxUITask StartUITask(int p1, Action p2 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(VoucherMessageBoxUITask).Name);
-		uIIntentCustom.SetParam("price", _1 * 10);
-		return UIManager.Instance.StartUITask(uIIntentCustom, _1: false, _1: false, _1) as VoucherMessageBoxUITask;
+		uIIntentCustom.SetParam("price", p1 * 10);
+		return UIManager.Instance.StartUITask(uIIntentCustom, p2: false, p3: false, p2) as VoucherMessageBoxUITask;
 	}
 
-	private void ExtractParam(UIIntent _1)
+	private void ExtractParam(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_price = uIIntentCustom.GetStructParam<int>("price");
 			if (m_price <= 0)
@@ -57,10 +57,10 @@ public sealed class VoucherMessageBoxUITask(string _1) : UITask(typeof(VoucherMe
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnStart(_1, _1);
+		ExtractParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -73,10 +73,10 @@ public sealed class VoucherMessageBoxUITask(string _1) : UITask(typeof(VoucherMe
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1);
-		return base.OnResume(_1, _1);
+		ExtractParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -129,11 +129,11 @@ public sealed class VoucherMessageBoxUITask(string _1) : UITask(typeof(VoucherMe
 		base.PostUpdateView();
 	}
 
-	private void OnUseVoucherConfirm(bool _1)
+	private void OnUseVoucherConfirm(bool p1)
 	{
 		if (ActionOnUseVoucherResult != null)
 		{
-			ActionOnUseVoucherResult(_1);
+			ActionOnUseVoucherResult(p1);
 		}
 		m_msgBoxCtrl.Close(Stop);
 	}

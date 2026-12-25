@@ -124,7 +124,7 @@ public sealed class ConfigDataCharacterPicture : IMessage<ConfigDataCharacterPic
 		}
 	}
 
-	public string CharName => ConfigDataUtils._0024MGb(CharNameStrKey);
+	public string CharName => ConfigDataUtils._0024Shb(CharNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCharacterPicture()
@@ -132,16 +132,16 @@ public sealed class ConfigDataCharacterPicture : IMessage<ConfigDataCharacterPic
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterPicture(ConfigDataCharacterPicture _1)
+	public ConfigDataCharacterPicture(ConfigDataCharacterPicture p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ValidSpine_ = _1.ValidSpine_;
-		SpineInverted_ = _1.SpineInverted_;
-		Spine_ = _1.Spine_;
-		WishCardSpineScale_ = _1.WishCardSpineScale_;
-		CharNameStrKey_ = _1.CharNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ValidSpine_ = p1.ValidSpine_;
+		SpineInverted_ = p1.SpineInverted_;
+		Spine_ = p1.Spine_;
+		WishCardSpineScale_ = p1.WishCardSpineScale_;
+		CharNameStrKey_ = p1.CharNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,47 +151,47 @@ public sealed class ConfigDataCharacterPicture : IMessage<ConfigDataCharacterPic
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterPicture);
+		return Equals(p1 as ConfigDataCharacterPicture);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterPicture _1)
+	public bool Equals(ConfigDataCharacterPicture p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ValidSpine != _1.ValidSpine)
+		if (ValidSpine != p1.ValidSpine)
 		{
 			return false;
 		}
-		if (SpineInverted != _1.SpineInverted)
+		if (SpineInverted != p1.SpineInverted)
 		{
 			return false;
 		}
-		if (Spine != _1.Spine)
+		if (Spine != p1.Spine)
 		{
 			return false;
 		}
-		if (WishCardSpineScale != _1.WishCardSpineScale)
+		if (WishCardSpineScale != p1.WishCardSpineScale)
 		{
 			return false;
 		}
-		if (CharNameStrKey != _1.CharNameStrKey)
+		if (CharNameStrKey != p1.CharNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -236,41 +236,41 @@ public sealed class ConfigDataCharacterPicture : IMessage<ConfigDataCharacterPic
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ValidSpine)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(ValidSpine);
+			p1.WriteRawTag(24);
+			p1.WriteBool(ValidSpine);
 		}
 		if (SpineInverted != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SpineInverted);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SpineInverted);
 		}
 		if (Spine.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Spine);
+			p1.WriteRawTag(42);
+			p1.WriteString(Spine);
 		}
 		if (WishCardSpineScale != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(WishCardSpineScale);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(WishCardSpineScale);
 		}
 		if (CharNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(CharNameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(CharNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -310,66 +310,66 @@ public sealed class ConfigDataCharacterPicture : IMessage<ConfigDataCharacterPic
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterPicture _1)
+	public void MergeFrom(ConfigDataCharacterPicture p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ValidSpine)
+			if (p1.ValidSpine)
 			{
-				ValidSpine = _1.ValidSpine;
+				ValidSpine = p1.ValidSpine;
 			}
-			if (_1.SpineInverted != 0)
+			if (p1.SpineInverted != 0)
 			{
-				SpineInverted = _1.SpineInverted;
+				SpineInverted = p1.SpineInverted;
 			}
-			if (_1.Spine.Length != 0)
+			if (p1.Spine.Length != 0)
 			{
-				Spine = _1.Spine;
+				Spine = p1.Spine;
 			}
-			if (_1.WishCardSpineScale != 0)
+			if (p1.WishCardSpineScale != 0)
 			{
-				WishCardSpineScale = _1.WishCardSpineScale;
+				WishCardSpineScale = p1.WishCardSpineScale;
 			}
-			if (_1.CharNameStrKey.Length != 0)
+			if (p1.CharNameStrKey.Length != 0)
 			{
-				CharNameStrKey = _1.CharNameStrKey;
+				CharNameStrKey = p1.CharNameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ValidSpine = _1.ReadBool();
+				ValidSpine = p1.ReadBool();
 				break;
 			case 32u:
-				SpineInverted = _1.ReadInt32();
+				SpineInverted = p1.ReadInt32();
 				break;
 			case 42u:
-				Spine = string.Intern(_1.ReadString());
+				Spine = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				WishCardSpineScale = _1.ReadInt32();
+				WishCardSpineScale = p1.ReadInt32();
 				break;
 			case 58u:
-				CharNameStrKey = string.Intern(_1.ReadString());
+				CharNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

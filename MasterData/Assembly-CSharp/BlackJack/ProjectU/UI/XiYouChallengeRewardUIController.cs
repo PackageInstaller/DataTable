@@ -34,12 +34,12 @@ public class XiYouChallengeRewardUIController : UIControllerBase
 		m_closeBtn.AddClickListener(OnCloseBtnClick);
 	}
 
-	public void ShowRewardPreview(XiyouBossBattleInfo _1)
+	public void ShowRewardPreview(XiyouBossBattleInfo p1)
 	{
 		m_rewardItemPool.Deactive();
-		foreach (DamageRewardInfo damageReward in _1.BossConf.DamageRewards)
+		foreach (DamageRewardInfo damageReward in p1.BossConf.DamageRewards)
 		{
-			m_rewardItemPool.Allocate().FillInfo(damageReward, damageReward.Damage <= _1.DamageMax);
+			m_rewardItemPool.Allocate().FillInfo(damageReward, damageReward.Damage <= p1.DamageMax);
 		}
 		m_mainCtrl.SetToUIStateExtra("Show");
 	}

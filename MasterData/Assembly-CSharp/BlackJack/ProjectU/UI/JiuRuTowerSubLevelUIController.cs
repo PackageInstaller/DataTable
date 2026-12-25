@@ -56,44 +56,44 @@ public class JiuRuTowerSubLevelUIController : JiuRuTowerLevelDescBaseUIControlle
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<JiuRuTowerHeroIconWithEmptyUIController>(m_heroIconPrefab);
 		m_heroIconPool.Setup(m_heroIconPrefab, m_heroIconRoot);
-		m_heroIconPrefab.SetActiveSafely(_1: false);
+		m_heroIconPrefab.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<JiuRuTowerHeroIconWithEmptyUIController>(m_recommendHeroIconPrefab);
 		m_recommendHeroIconPool.Setup(m_recommendHeroIconPrefab, m_recommendHeroIconRoot);
-		m_recommendHeroIconPrefab.SetActiveSafely(_1: false);
-		m_resetButton.SetActiveSafely(_1: false);
+		m_recommendHeroIconPrefab.SetActiveSafely(p2: false);
+		m_resetButton.SetActiveSafely(p2: false);
 	}
 
-	public override UIProcess GetShowOrCloseUIProcess(bool _1)
+	public override UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, (!JiuRuTowerUtil.IsLevelClear(m_levelId)) ? (_1 ? "Show" : "Close") : (_1 ? "ShowRepeat" : "CloseRepeat")));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, (!JiuRuTowerUtil.IsLevelClear(m_levelId)) ? (p1 ? "Show" : "Close") : (p1 ? "ShowRepeat" : "CloseRepeat")));
 	}
 
-	public void UpdatePanel(int _1, int _1, JiuruTowerType _1, List<int> _1)
+	public void UpdatePanel(int p1, int p2, JiuruTowerType p3, List<int> p4)
 	{
-		m_levelId = _1;
-		ConfigDataJiuruSubLevelInfo configDataJiuruSubLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruSubLevelInfo(_1);
-		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(_1);
-		UpdatePanel(_1, configDataJiuruSubLevelInfo.NameStrKey, configDataJiuruSubLevelInfo.BattleSceneId, _1, JiuRuTowerUtil.GetVisibleAffixIdList(configDataJiuruSubLevelInfo.AffixIdList), configDataJiuruTowerLevelInfo.EnergyCost);
-		bool flag = JiuRuTowerUtil.IsLevelClear(_1);
+		m_levelId = p1;
+		ConfigDataJiuruSubLevelInfo configDataJiuruSubLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruSubLevelInfo(p2);
+		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(p1);
+		UpdatePanel(p1, configDataJiuruSubLevelInfo.NameStrKey, configDataJiuruSubLevelInfo.BattleSceneId, p3, JiuRuTowerUtil.GetVisibleAffixIdList(configDataJiuruSubLevelInfo.AffixIdList), configDataJiuruTowerLevelInfo.EnergyCost);
+		bool flag = JiuRuTowerUtil.IsLevelClear(p1);
 		if (!flag)
 		{
 			m_heroIconPool.Deactive();
 			for (int i = 0; i < configDataJiuruSubLevelInfo.TeamMaxCount; i++)
 			{
-				if (_1 != null && i < _1.Count && _1.get_Item(i) > 0)
+				if (p4 != null && i < p4.Count && p4.get_Item(i) > 0)
 				{
-					m_heroIconPool.Allocate(out var _).UpdateHeroIcon(_1.get_Item(i));
+					m_heroIconPool.Allocate(out var _).UpdateHeroIcon(p4.get_Item(i));
 				}
 				else
 				{
 					m_heroIconPool.Allocate(out var _).UpdateEmptyIcon();
 				}
 			}
-			m_clearTip.SetActiveSafely(_1: false);
+			m_clearTip.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_clearTip.SetActiveSafely(_1: true);
+			m_clearTip.SetActiveSafely(p2: true);
 		}
 		RepeatedField<int> recommendHeroIdList = configDataJiuruSubLevelInfo.RecommendHeroIdList;
 		m_recommendHeroRoot.SetActiveSafely(recommendHeroIdList != null && recommendHeroIdList.Count > 0);
@@ -109,16 +109,16 @@ public class JiuRuTowerSubLevelUIController : JiuRuTowerLevelDescBaseUIControlle
 				m_recommendHeroIconPool.Allocate(out var _).UpdateEmptyIcon();
 			}
 		}
-		m_recommendSingleHeroCapacity.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RecommendSingleCharCapacity), configDataJiuruSubLevelInfo.TeamCapacity);
-		bool flag2 = _1 != null && _1.Count > 0;
+		m_recommendSingleHeroCapacity.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_RecommendSingleCharCapacity), configDataJiuruSubLevelInfo.TeamCapacity);
+		bool flag2 = p4 != null && p4.Count > 0;
 		m_resetButtonStateCtrl.SetToUIStateExtra(flag2 ? "Normal" : "Gray");
 		m_resetButton.SetActiveSafely(!flag);
 	}
 
-	public void UpdateButtonGroup(int _1, List<int> _1)
+	public void UpdateButtonGroup(int p1, List<int> p2)
 	{
-		int num = _1.IndexOf(_1);
-		m_nextLevelButton.SetActiveSafely(num < _1.Count - 1);
+		int num = p2.IndexOf(p1);
+		m_nextLevelButton.SetActiveSafely(num < p2.Count - 1);
 		m_preLevelButton.SetActiveSafely(num > 0);
 	}
 }

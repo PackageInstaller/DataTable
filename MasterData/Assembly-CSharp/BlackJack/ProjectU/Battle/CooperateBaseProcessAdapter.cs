@@ -43,16 +43,16 @@ public class CooperateBaseProcessAdapter : AttackBaseProcessAdapter
 		base.OnPrepareGetClip();
 		if (FindActionProcessByProcessType(ProcessType.ProcessType_OnHit) is ActionProcessOnHit actionProcessOnHit)
 		{
-			int num = actionProcessOnHit.m_owner._0024AFC();
-			m_hitter = BattleSceneActorManager.Instance.GetSceneActor(num);
+			int p = actionProcessOnHit.m_owner._0024wgC();
+			m_hitter = BattleSceneActorManager.Instance.GetSceneActor(p);
 		}
 		else if (FindActionProcessByProcessType(ProcessType.ProcessType_AttachBuf) is ActionProcessAttachBuf actionProcessAttachBuf)
 		{
-			int num2 = actionProcessAttachBuf.m_owner._0024AFC();
-			m_hitter = BattleSceneActorManager.Instance.GetSceneActor(num2);
+			int p2 = actionProcessAttachBuf.m_owner._0024wgC();
+			m_hitter = BattleSceneActorManager.Instance.GetSceneActor(p2);
 		}
-		int num3 = GetParentOf(ProcessType.ProcessType_SkillHead).openProcess.m_owner._0024AFC();
-		m_leader = BattleSceneActorManager.Instance.GetSceneActor(num3);
+		int p3 = GetParentOf(ProcessType.ProcessType_SkillHead).openProcess.m_owner._0024wgC();
+		m_leader = BattleSceneActorManager.Instance.GetSceneActor(p3);
 		m_dramaHandler.SetLeader(m_leader);
 	}
 
@@ -68,23 +68,23 @@ public class CooperateBaseProcessAdapter : AttackBaseProcessAdapter
 	{
 	}
 
-	protected DramaTimeline GetHandledDrama(string _1, bool _1, Action _1)
+	protected DramaTimeline GetHandledDrama(string p1, bool p2, Action p3)
 	{
-		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = m_attacker.DramaContainer._0024oub(_1);
+		DramaSequenceAnimationWrap dramaSequenceAnimationWrap = m_attacker.DramaContainer._0024VUb(p1);
 		if (dramaSequenceAnimationWrap == null)
 		{
-			Debug.LogError("cannot find drama: " + _1 + " in " + m_attacker.name);
+			Debug.LogError("cannot find drama: " + p1 + " in " + m_attacker.name);
 			return null;
 		}
 		DramaTimeline dramaTimeline = dramaSequenceAnimationWrap.Register(m_attacker);
 		DramaPlayAnimation dramaPlayAnimation = dramaTimeline.FindDrama<DramaPlayAnimation>();
 		dramaPlayAnimation.actor = m_attacker;
 		dramaPlayAnimation.path = ConstDefine.m_dummyStateName;
-		if (_1)
+		if (p2)
 		{
 			dramaPlayAnimation.validTime = 0f;
 		}
-		dramaPlayAnimation.actionOnStart = (Action)Delegate.Combine(dramaPlayAnimation.actionOnStart, _1);
+		dramaPlayAnimation.actionOnStart = (Action)Delegate.Combine(dramaPlayAnimation.actionOnStart, p3);
 		DramaPlayUnityTimeline dramaPlayUnityTimeline = dramaTimeline.FindDrama<DramaPlayUnityTimeline>();
 		if (dramaPlayUnityTimeline != null)
 		{
@@ -99,32 +99,32 @@ public class CooperateBaseProcessAdapter : AttackBaseProcessAdapter
 		return dramaTimeline;
 	}
 
-	protected void HandleDramaCallFunction(DramaCallFunction _1)
+	protected void HandleDramaCallFunction(DramaCallFunction p1)
 	{
-		if (_1.Tag == "Dead")
+		if (p1.Tag == "Dead")
 		{
-			_1.SetAction(delegate
+			p1.SetAction((Dictionary<string, object> dictionary) =>
 			{
 				m_attacker.IsDead = true;
 			});
 		}
-		else if (_1.Tag == "CombatShow")
+		else if (p1.Tag == "CombatShow")
 		{
-			_1.SetAction(delegate
+			p1.SetAction((Dictionary<string, object> dictionary) =>
 			{
 				m_attacker.SceneActorMaterialHandle.IsSwitch2Combat = SceneActorMaterialHandle.Switch2CombatState.PositiveSwitch2CombatScene;
 			});
 		}
-		else if (_1.Tag == "CombatHide")
+		else if (p1.Tag == "CombatHide")
 		{
-			_1.SetAction(delegate
+			p1.SetAction((Dictionary<string, object> dictionary) =>
 			{
 				m_attacker.SceneActorMaterialHandle.IsSwitch2Combat = SceneActorMaterialHandle.Switch2CombatState.Switch2BattleScene;
 			});
 		}
-		else if (_1.Tag == "Hide")
+		else if (p1.Tag == "Hide")
 		{
-			_1.SetAction(delegate
+			p1.SetAction((Dictionary<string, object> dictionary) =>
 			{
 				m_attacker.SceneActorMaterialHandle.Transparent = SceneActorMaterialHandle.TransparentStruct.ImmediatelyHide;
 			});

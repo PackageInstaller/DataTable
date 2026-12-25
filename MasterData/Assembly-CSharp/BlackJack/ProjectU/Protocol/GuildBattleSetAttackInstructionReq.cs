@@ -61,12 +61,12 @@ public sealed class GuildBattleSetAttackInstructionReq : IMessage<GuildBattleSet
 	}
 
 	[DebuggerNonUserCode]
-	public GuildBattleSetAttackInstructionReq(GuildBattleSetAttackInstructionReq _1)
+	public GuildBattleSetAttackInstructionReq(GuildBattleSetAttackInstructionReq p1)
 		: this()
 	{
-		GuildId_ = _1.GuildId_;
-		InstructionId_ = _1.InstructionId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GuildId_ = p1.GuildId_;
+		InstructionId_ = p1.InstructionId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class GuildBattleSetAttackInstructionReq : IMessage<GuildBattleSet
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GuildBattleSetAttackInstructionReq);
+		return Equals(p1 as GuildBattleSetAttackInstructionReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GuildBattleSetAttackInstructionReq _1)
+	public bool Equals(GuildBattleSetAttackInstructionReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GuildId != _1.GuildId)
+		if (GuildId != p1.GuildId)
 		{
 			return false;
 		}
-		if (InstructionId != _1.InstructionId)
+		if (InstructionId != p1.InstructionId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class GuildBattleSetAttackInstructionReq : IMessage<GuildBattleSet
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GuildId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(GuildId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(GuildId);
 		}
 		if (InstructionId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(InstructionId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(InstructionId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class GuildBattleSetAttackInstructionReq : IMessage<GuildBattleSet
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GuildBattleSetAttackInstructionReq _1)
+	public void MergeFrom(GuildBattleSetAttackInstructionReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GuildId != 0L)
+			if (p1.GuildId != 0L)
 			{
-				GuildId = _1.GuildId;
+				GuildId = p1.GuildId;
 			}
-			if (_1.InstructionId != 0)
+			if (p1.InstructionId != 0)
 			{
-				InstructionId = _1.InstructionId;
+				InstructionId = p1.InstructionId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GuildId = _1.ReadUInt64();
+				GuildId = p1.ReadUInt64();
 				break;
 			case 16u:
-				InstructionId = _1.ReadInt32();
+				InstructionId = p1.ReadInt32();
 				break;
 			}
 		}

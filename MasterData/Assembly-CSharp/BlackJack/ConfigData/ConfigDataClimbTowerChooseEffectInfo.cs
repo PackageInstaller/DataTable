@@ -146,17 +146,17 @@ public sealed class ConfigDataClimbTowerChooseEffectInfo : IMessage<ConfigDataCl
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataClimbTowerChooseEffectInfo(ConfigDataClimbTowerChooseEffectInfo _1)
+	public ConfigDataClimbTowerChooseEffectInfo(ConfigDataClimbTowerChooseEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PreEventId_ = _1.PreEventId_;
-		Type_ = _1.Type_;
-		P1_ = _1.P1_;
-		P2_ = _1.P2_;
-		P3_ = _1.P3_;
-		PostEventId_ = _1.PostEventId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PreEventId_ = p1.PreEventId_;
+		Type_ = p1.Type_;
+		P1_ = p1.P1_;
+		P2_ = p1.P2_;
+		P3_ = p1.P3_;
+		PostEventId_ = p1.PostEventId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ConfigDataClimbTowerChooseEffectInfo : IMessage<ConfigDataCl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataClimbTowerChooseEffectInfo);
+		return Equals(p1 as ConfigDataClimbTowerChooseEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataClimbTowerChooseEffectInfo _1)
+	public bool Equals(ConfigDataClimbTowerChooseEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PreEventId != _1.PreEventId)
+		if (PreEventId != p1.PreEventId)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (P2 != _1.P2)
+		if (P2 != p1.P2)
 		{
 			return false;
 		}
-		if (P3 != _1.P3)
+		if (P3 != p1.P3)
 		{
 			return false;
 		}
-		if (PostEventId != _1.PostEventId)
+		if (PostEventId != p1.PostEventId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,46 +259,46 @@ public sealed class ConfigDataClimbTowerChooseEffectInfo : IMessage<ConfigDataCl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PreEventId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PreEventId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PreEventId);
 		}
 		if (Type != ClimbTowerChooseEffectType.ClimbTowerChooseEffectType_Text)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)Type);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(P1);
 		}
 		if (P2 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(P2);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(P2);
 		}
 		if (P3 != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(P3);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(P3);
 		}
 		if (PostEventId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(PostEventId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(PostEventId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,73 +342,73 @@ public sealed class ConfigDataClimbTowerChooseEffectInfo : IMessage<ConfigDataCl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataClimbTowerChooseEffectInfo _1)
+	public void MergeFrom(ConfigDataClimbTowerChooseEffectInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.PreEventId != 0)
+			if (p1.PreEventId != 0)
 			{
-				PreEventId = _1.PreEventId;
+				PreEventId = p1.PreEventId;
 			}
-			if (_1.Type != ClimbTowerChooseEffectType.ClimbTowerChooseEffectType_Text)
+			if (p1.Type != ClimbTowerChooseEffectType.ClimbTowerChooseEffectType_Text)
 			{
-				Type = _1.Type;
+				Type = p1.Type;
 			}
-			if (_1.P1 != 0)
+			if (p1.P1 != 0)
 			{
-				P1 = _1.P1;
+				P1 = p1.P1;
 			}
-			if (_1.P2 != 0)
+			if (p1.P2 != 0)
 			{
-				P2 = _1.P2;
+				P2 = p1.P2;
 			}
-			if (_1.P3 != 0)
+			if (p1.P3 != 0)
 			{
-				P3 = _1.P3;
+				P3 = p1.P3;
 			}
-			if (_1.PostEventId != 0)
+			if (p1.PostEventId != 0)
 			{
-				PostEventId = _1.PostEventId;
+				PostEventId = p1.PostEventId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				PreEventId = _1.ReadInt32();
+				PreEventId = p1.ReadInt32();
 				break;
 			case 32u:
-				Type_ = (ClimbTowerChooseEffectType)_1.ReadEnum();
+				Type_ = (ClimbTowerChooseEffectType)p1.ReadEnum();
 				break;
 			case 40u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 48u:
-				P2 = _1.ReadInt32();
+				P2 = p1.ReadInt32();
 				break;
 			case 56u:
-				P3 = _1.ReadInt32();
+				P3 = p1.ReadInt32();
 				break;
 			case 64u:
-				PostEventId = _1.ReadInt32();
+				PostEventId = p1.ReadInt32();
 				break;
 			}
 		}

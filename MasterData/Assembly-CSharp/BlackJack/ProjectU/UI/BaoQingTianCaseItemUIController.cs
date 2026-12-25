@@ -30,7 +30,7 @@ public class BaoQingTianCaseItemUIController : UIControllerBase
 			{
 				return false;
 			}
-			if (GameStaticVar.gamePlayer._0024aPD(configDataBaoQingTianCaseInfo.UnlockCond, out var ))
+			if (GameStaticVar.gamePlayer._0024cQD(configDataBaoQingTianCaseInfo.UnlockCond, out var p))
 			{
 				return true;
 			}
@@ -38,7 +38,7 @@ public class BaoQingTianCaseItemUIController : UIControllerBase
 			{
 				foreach (ConfigDataBaoQingTianCaseDescriptInfo descriptConf in configDataBaoQingTianCaseInfo.DescriptConfs)
 				{
-					if (GameStaticVar.gamePlayer._0024aPD(descriptConf.UnlockCond, out ))
+					if (GameStaticVar.gamePlayer._0024cQD(descriptConf.UnlockCond, out p))
 					{
 						return true;
 					}
@@ -50,13 +50,13 @@ public class BaoQingTianCaseItemUIController : UIControllerBase
 
 	private event Action<int> EventOnButtonClick;
 
-	public void InitItem(int _1, Action<int> _1)
+	public void InitItem(int p1, Action<int> p2)
 	{
-		m_caseId = _1;
+		m_caseId = p1;
 		m_button.OnClick.RemoveListener(OnButtonClick);
 		m_button.OnClick.AddListener(OnButtonClick);
 		EventOnButtonClick = null;
-		EventOnButtonClick += _1;
+		EventOnButtonClick += p2;
 	}
 
 	private void UpdateRedMask()
@@ -65,9 +65,9 @@ public class BaoQingTianCaseItemUIController : UIControllerBase
 		m_redMaskObj.SetActiveSafely(BaoQTUtilty.GetCaseDesList(m_caseId).Count != caseDescReadList.Count);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_stateCtrl.SetToUIStateExtra((_1 == m_caseId) ? "Selected" : "Gray");
+		m_stateCtrl.SetToUIStateExtra((p1 == m_caseId) ? "Selected" : "Gray");
 		gameObject.SetActiveSafely(IsUnlock);
 		UpdateRedMask();
 	}

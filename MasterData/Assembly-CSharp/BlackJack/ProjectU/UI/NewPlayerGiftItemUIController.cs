@@ -22,32 +22,32 @@ public class NewPlayerGiftItemUIController : ScrollItemBaseUIController
 		m_giftWareItem.BuyOperation = OnBuyGiftGoods;
 	}
 
-	public void FillInfo(GiftWareItemData _1)
+	public void FillInfo(GiftWareItemData p1)
 	{
-		m_giftWareItem.FillItem(_1);
-		int num = (_1.IsFixStoreItem ? _1.ItemGold.itemfix.Cfg.ID : _1.ItemCfg.ID);
+		m_giftWareItem.FillItem(p1);
+		int num = (p1.IsFixStoreItem ? p1.ItemGold.itemfix.Cfg.ID : p1.ItemCfg.ID);
 		m_rdComp.mDynamicParams.Clear();
 		m_rdComp.mDynamicParams.Add(num.ToString());
-		m_rdComp.mDynamicParams.Add(_1.IsFixStoreItem ? "free" : "pay");
-		m_rdComp._0024Fpb();
-		int dayOfYear = UnnaturalTimeCalculator._0024YMb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
-		if (_1.IsFixStoreItem)
+		m_rdComp.mDynamicParams.Add(p1.IsFixStoreItem ? "free" : "pay");
+		m_rdComp._0024nPb();
+		int dayOfYear = UnnaturalTimeCalculator._0024ENb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
+		if (p1.IsFixStoreItem)
 		{
-			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, _1.ItemGold.itemfix.Cfg.ID);
-			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, _1.ItemGold.itemfix.Cfg.ID, dayOfYear);
+			GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, p1.ItemGold.itemfix.Cfg.ID);
+			GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, p1.ItemGold.itemfix.Cfg.ID, dayOfYear);
 		}
-		else if (_1.ItemCfg.SpecialRedPoint != SpecialRedPointType.SpecialRedPointType_UntilGiftDescShow)
+		else if (p1.ItemCfg.SpecialRedPoint != SpecialRedPointType.SpecialRedPointType_UntilGiftDescShow)
 		{
-			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, _1.ItemCfg.ID);
-			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_NewPlayerLimitGift, _1.ItemCfg.ID, dayOfYear);
+			GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_NewPlayerLimitGift, p1.ItemCfg.ID);
+			GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_NewPlayerLimitGift, p1.ItemCfg.ID, dayOfYear);
 		}
 	}
 
-	private void OnBuyGiftGoods(StoreGiftWareItem _1)
+	private void OnBuyGiftGoods(StoreGiftWareItem p1)
 	{
 		if (ActionOnGiftItemClick != null)
 		{
-			ActionOnGiftItemClick(_1);
+			ActionOnGiftItemClick(p1);
 		}
 	}
 }

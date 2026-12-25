@@ -61,12 +61,12 @@ public sealed class DamageStage : IMessage<DamageStage>, IMessage, IEquatable<Da
 	}
 
 	[DebuggerNonUserCode]
-	public DamageStage(DamageStage _1)
+	public DamageStage(DamageStage p1)
 		: this()
 	{
-		DamageUpLimit_ = _1.DamageUpLimit_;
-		DamageLevelState_ = _1.DamageLevelState_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		DamageUpLimit_ = p1.DamageUpLimit_;
+		DamageLevelState_ = p1.DamageLevelState_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class DamageStage : IMessage<DamageStage>, IMessage, IEquatable<Da
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as DamageStage);
+		return Equals(p1 as DamageStage);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(DamageStage _1)
+	public bool Equals(DamageStage p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (DamageUpLimit != _1.DamageUpLimit)
+		if (DamageUpLimit != p1.DamageUpLimit)
 		{
 			return false;
 		}
-		if (DamageLevelState != _1.DamageLevelState)
+		if (DamageLevelState != p1.DamageLevelState)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class DamageStage : IMessage<DamageStage>, IMessage, IEquatable<Da
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (DamageUpLimit != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(DamageUpLimit);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(DamageUpLimit);
 		}
 		if (DamageLevelState.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(DamageLevelState);
+			p1.WriteRawTag(18);
+			p1.WriteString(DamageLevelState);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class DamageStage : IMessage<DamageStage>, IMessage, IEquatable<Da
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(DamageStage _1)
+	public void MergeFrom(DamageStage p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.DamageUpLimit != 0)
+			if (p1.DamageUpLimit != 0)
 			{
-				DamageUpLimit = _1.DamageUpLimit;
+				DamageUpLimit = p1.DamageUpLimit;
 			}
-			if (_1.DamageLevelState.Length != 0)
+			if (p1.DamageLevelState.Length != 0)
 			{
-				DamageLevelState = _1.DamageLevelState;
+				DamageLevelState = p1.DamageLevelState;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				DamageUpLimit = _1.ReadInt32();
+				DamageUpLimit = p1.ReadInt32();
 				break;
 			case 18u:
-				DamageLevelState = string.Intern(_1.ReadString());
+				DamageLevelState = string.Intern(p1.ReadString());
 				break;
 			}
 		}

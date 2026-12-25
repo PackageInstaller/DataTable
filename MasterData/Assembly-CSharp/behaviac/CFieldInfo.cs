@@ -9,33 +9,33 @@ public class CFieldInfo : CMemberBase
 
 	public override Type MemberType => field_.FieldType;
 
-	public CFieldInfo(FieldInfo _1, MemberMetaInfoAttribute _1)
-		: base(_1.Name, _1)
+	public CFieldInfo(FieldInfo p1, MemberMetaInfoAttribute p2)
+		: base(p1.Name, p2)
 	{
-		field_ = _1;
+		field_ = p1;
 	}
 
-	public override bool _0024HYc()
+	public override bool _0024CZc()
 	{
 		return field_.IsStatic;
 	}
 
-	public override string _0024iYc()
+	public override string _0024dZc()
 	{
 		return field_.DeclaringType.FullName;
 	}
 
-	public override object _0024kYc(object _1)
+	public override object _0024fZc(object p1)
 	{
-		if (_0024HYc())
+		if (_0024CZc())
 		{
 			return field_.GetValue(null);
 		}
-		return field_.GetValue(_1);
+		return field_.GetValue(p1);
 	}
 
-	public override void _0024KYc(object _1, object _1)
+	public override void _0024FZc(object p1, object p2)
 	{
-		field_.SetValue(_1, _1);
+		field_.SetValue(p1, p2);
 	}
 }

@@ -84,22 +84,22 @@ public sealed class CharacterEquipmentForgeItemUIController : UIControllerBase
 
 	public event Action<CharacterEquipmentForgeItemUIController> EventeEchantingCb;
 
-	public void Initialize(CharacterEquipInfo _1, int _1)
+	public void Initialize(CharacterEquipInfo p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("in CharacterEquipmentForgeItemUIController, info is null !");
 			return;
 		}
-		m_characterEquipInfo = _1;
-		UpdateInfo(_1);
+		m_characterEquipInfo = p1;
+		UpdateInfo(p2);
 	}
 
-	public void ShowFrame(bool _1)
+	public void ShowFrame(bool p1)
 	{
 		if (m_equiptIemCtrl != null)
 		{
-			m_equiptIemCtrl.ShowFrame(_1);
+			m_equiptIemCtrl.ShowFrame(p1);
 		}
 	}
 
@@ -119,35 +119,35 @@ public sealed class CharacterEquipmentForgeItemUIController : UIControllerBase
 		m_enchantingBtn.onClick.AddListener(OnEnchantingBtnCb);
 		m_propItemPool = new GameObjectPool<EquipmentPropItemUIController>();
 		m_propItemPool.Setup(m_propertyObj, m_propertyGroupObj.gameObject);
-		m_itemStarGroup.SetActiveSafely(_1: false);
+		m_itemStarGroup.SetActiveSafely(p2: false);
 	}
 
 	public void UpdateRedCompoment()
 	{
-		m_equiptRedPointComponent._0024hpb(0, m_characterEquipInfo.CharId);
-		m_equiptRedPointComponent._0024Fpb();
+		m_equiptRedPointComponent._0024OPb(0, m_characterEquipInfo.CharId);
+		m_equiptRedPointComponent._0024nPb();
 		string msTreeNodeName = m_equiptRedPointComponent.msTreeNodeName;
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		int  = 0;
-		bool flag = obj.GamePlayer._0024WMD(m_characterEquipInfo.CharId, m_characterEquipInfo.EquipType, out );
-		UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhance, _1: false);
-		StaticActor staticActor = obj.GamePlayer._0024qmD(m_characterEquipInfo.CharId) as StaticActor;
-		staticActor?._0024bFC();
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterGrowSetUp, _1: false))
+		int p = 0;
+		bool flag = obj.GamePlayer._0024YND(m_characterEquipInfo.CharId, m_characterEquipInfo.EquipType, out p);
+		UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhance, p2: false);
+		StaticActor staticActor = obj.GamePlayer._0024snD(m_characterEquipInfo.CharId) as StaticActor;
+		staticActor?._0024WgC();
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterGrowSetUp, p2: false))
 		{
 			if (CharacterUtil.IsCharGameFuncSel(staticActor, GameFunctionType.GameFunctionType_EquipEnhance))
 			{
-				Singleton<RedPointSystem>.Instance._0024ppb(msTreeNodeName, flag ? 1 : 0);
+				Singleton<RedPointSystem>.Instance._0024WPb(msTreeNodeName, flag ? 1 : 0);
 			}
 		}
 		else
 		{
-			Singleton<RedPointSystem>.Instance._0024ppb(msTreeNodeName, (flag && CharacterUtil.CanShowCharacterRedPoint(staticActor)) ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024WPb(msTreeNodeName, (flag && CharacterUtil.CanShowCharacterRedPoint(staticActor)) ? 1 : 0);
 		}
-		m_equiptRedPointComponent._0024Fpb();
+		m_equiptRedPointComponent._0024nPb();
 	}
 
-	private void UpdateInfo(int _1)
+	private void UpdateInfo(int p1)
 	{
 		ConfigDataCharacterEquipRarityInfo confEquipRarityInfo = CharacterUtil.GetConfEquipRarityInfo(m_characterEquipInfo);
 		string text = "";
@@ -155,17 +155,17 @@ public sealed class CharacterEquipmentForgeItemUIController : UIControllerBase
 		{
 			text = UIUtility.ReplaceBreakingSpaceStr("+" + (m_characterEquipInfo.Section - 1));
 		}
-		m_equiptNameText.text = ConfigDataUtils._0024MGb(confEquipRarityInfo.NameStrKey);
+		m_equiptNameText.text = ConfigDataUtils._0024Shb(confEquipRarityInfo.NameStrKey);
 		m_equiptLevelText.text = text;
 		int curSectionByRaraty = CharacterUtil.GetCurSectionByRaraty(m_characterEquipInfo);
-		m_characterEquipInfo._0024Qgb(out var _2);
-		m_equiptIemCtrl.ShowInfo(confEquipRarityInfo, _2, curSectionByRaraty);
-		m_qualityCtrl.SetActiveSafely(_1: false);
-		m_equiptIemCtrl.ShowStarGroup(_1: false);
+		m_characterEquipInfo._0024WGb(out var p2);
+		m_equiptIemCtrl.ShowInfo(confEquipRarityInfo, p2, curSectionByRaraty);
+		m_qualityCtrl.SetActiveSafely(p2: false);
+		m_equiptIemCtrl.ShowStarGroup(p1: false);
 		ShowProp();
 		UpdateRedCompoment();
-		m_enchantingUIState.gameObject.SetActiveSafely(_1: false);
-		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<InstanceBagItem>(EquipInfo.ScrollInstanceId);
+		m_enchantingUIState.gameObject.SetActiveSafely(p2: false);
+		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LiD<InstanceBagItem>(EquipInfo.ScrollInstanceId);
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = null;
 		if (instanceBagItem != null)
 		{
@@ -174,29 +174,29 @@ public sealed class CharacterEquipmentForgeItemUIController : UIControllerBase
 		if (configDataEnchantmentScrollInfo != null)
 		{
 			m_enchantingUIState.SetToUIStateExtra("EnchOn");
-			m_enchantingImg.SetActiveSafely(_1: true);
+			m_enchantingImg.SetActiveSafely(p2: true);
 			m_enchantingImg.sprite = AssetUtility.GetSprite(configDataEnchantmentScrollInfo.Icon);
-			m_fx.SetActiveSafely(_1: true);
-			m_fxLizi.SetActiveSafely(_1: false);
+			m_fx.SetActiveSafely(p2: true);
+			m_fxLizi.SetActiveSafely(p2: false);
 			UIUtility.SetGameObjectChildrenActive(m_fx, 0);
-			string text2 = "R";
+			string p3 = "R";
 			if (configDataEnchantmentScrollInfo.Rarity == Rarity.Rarity_SR)
 			{
-				text2 = "SR";
+				p3 = "SR";
 			}
 			else if (configDataEnchantmentScrollInfo.Rarity == Rarity.Rarity_SSR)
 			{
-				text2 = "SSR";
-				m_fxLizi.SetActiveSafely(_1: true);
-				m_sSR.SetActiveSafely(_1: true);
+				p3 = "SSR";
+				m_fxLizi.SetActiveSafely(p2: true);
+				m_sSR.SetActiveSafely(p2: true);
 			}
-			m_effectImage.SetToUIStateExtra(text2);
+			m_effectImage.SetToUIStateExtra(p3);
 		}
 		else
 		{
 			m_enchantingUIState.SetToUIStateExtra("None");
-			m_enchantingImg.SetActiveSafely(_1: false);
-			m_fx.SetActiveSafely(_1: false);
+			m_enchantingImg.SetActiveSafely(p2: false);
+			m_fx.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -219,23 +219,23 @@ public sealed class CharacterEquipmentForgeItemUIController : UIControllerBase
 				equipmentPropItemUIController.ShowProp(commonPropertyInfo.Id, commonPropertyInfo.Value);
 			}
 		}
-		m_propertyObj.gameObject.SetActiveSafely(_1: false);
+		m_propertyObj.gameObject.SetActiveSafely(p2: false);
 	}
 
-	private void ShowStarGroup(int _1, int _1 = 6)
+	private void ShowStarGroup(int p1, int p2 = 6)
 	{
-		m_itemStarGroup.SetActiveSafely(_1: true);
+		m_itemStarGroup.SetActiveSafely(p2: true);
 		int childCount = m_itemStarGroup.transform.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
 			CommonUIStateController componentInChildren = m_itemStarGroup.transform.GetChild(i).gameObject.GetComponentInChildren<CommonUIStateController>();
 			if (componentInChildren != null)
 			{
-				if (i < _1)
+				if (i < p1)
 				{
 					componentInChildren.SetToUIStateExtra("Light");
 				}
-				else if (i < _1)
+				else if (i < p2)
 				{
 					componentInChildren.SetToUIStateExtra("Empty");
 				}
@@ -255,7 +255,7 @@ public sealed class CharacterEquipmentForgeItemUIController : UIControllerBase
 		}
 	}
 
-	private void EquiptItemCb(CharacterEquipmentItemUIController _1)
+	private void EquiptItemCb(CharacterEquipmentItemUIController p1)
 	{
 		if (EventEquiptItemClick != null)
 		{

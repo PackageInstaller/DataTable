@@ -126,7 +126,7 @@ public sealed class ConfigDataYunShanQuestInfo : IMessage<ConfigDataYunShanQuest
 		}
 	}
 
-	public string Words => ConfigDataUtils._0024MGb(WordsStrKey);
+	public string Words => ConfigDataUtils._0024Shb(WordsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataYunShanQuestInfo()
@@ -134,17 +134,17 @@ public sealed class ConfigDataYunShanQuestInfo : IMessage<ConfigDataYunShanQuest
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataYunShanQuestInfo(ConfigDataYunShanQuestInfo _1)
+	public ConfigDataYunShanQuestInfo(ConfigDataYunShanQuestInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Area_ = _1.Area_;
-		ShowEventList_ = _1.ShowEventList_.Clone();
-		DisapperEventList_ = _1.DisapperEventList_.Clone();
-		DisapperGuardId_ = _1.DisapperGuardId_;
-		IsMaster_ = _1.IsMaster_;
-		WordsStrKey_ = _1.WordsStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Area_ = p1.Area_;
+		ShowEventList_ = p1.ShowEventList_.Clone();
+		DisapperEventList_ = p1.DisapperEventList_.Clone();
+		DisapperGuardId_ = p1.DisapperGuardId_;
+		IsMaster_ = p1.IsMaster_;
+		WordsStrKey_ = p1.WordsStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -154,51 +154,51 @@ public sealed class ConfigDataYunShanQuestInfo : IMessage<ConfigDataYunShanQuest
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataYunShanQuestInfo);
+		return Equals(p1 as ConfigDataYunShanQuestInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataYunShanQuestInfo _1)
+	public bool Equals(ConfigDataYunShanQuestInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Area != _1.Area)
+		if (Area != p1.Area)
 		{
 			return false;
 		}
-		if (!ShowEventList_.Equals(_1.ShowEventList_))
+		if (!ShowEventList_.Equals(p1.ShowEventList_))
 		{
 			return false;
 		}
-		if (!DisapperEventList_.Equals(_1.DisapperEventList_))
+		if (!DisapperEventList_.Equals(p1.DisapperEventList_))
 		{
 			return false;
 		}
-		if (DisapperGuardId != _1.DisapperGuardId)
+		if (DisapperGuardId != p1.DisapperGuardId)
 		{
 			return false;
 		}
-		if (IsMaster != _1.IsMaster)
+		if (IsMaster != p1.IsMaster)
 		{
 			return false;
 		}
-		if (WordsStrKey != _1.WordsStrKey)
+		if (WordsStrKey != p1.WordsStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -241,38 +241,38 @@ public sealed class ConfigDataYunShanQuestInfo : IMessage<ConfigDataYunShanQuest
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Area != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Area);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Area);
 		}
-		ShowEventList_.WriteTo(_1, _repeated_ShowEventList_codec);
-		DisapperEventList_.WriteTo(_1, _repeated_DisapperEventList_codec);
+		ShowEventList_.WriteTo(p1, _repeated_ShowEventList_codec);
+		DisapperEventList_.WriteTo(p1, _repeated_DisapperEventList_codec);
 		if (DisapperGuardId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(DisapperGuardId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(DisapperGuardId);
 		}
 		if (IsMaster)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsMaster);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsMaster);
 		}
 		if (WordsStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(WordsStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(WordsStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -310,24 +310,24 @@ public sealed class ConfigDataYunShanQuestInfo : IMessage<ConfigDataYunShanQuest
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataYunShanQuestInfo _1)
+	public void MergeFrom(ConfigDataYunShanQuestInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Area != 0)
+		if (p1.Area != 0)
 		{
-			Area = _1.Area;
+			Area = p1.Area;
 		}
 		if (ShowEventList_ == CommonFields.DefaultInts)
 		{
 			ShowEventList_ = CommonFields.TempInts;
-			ShowEventList_.Add(_1.ShowEventList_);
+			ShowEventList_.Add(p1.ShowEventList_);
 			if (ShowEventList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -339,12 +339,12 @@ public sealed class ConfigDataYunShanQuestInfo : IMessage<ConfigDataYunShanQuest
 		}
 		else
 		{
-			ShowEventList_.Add(_1.ShowEventList_);
+			ShowEventList_.Add(p1.ShowEventList_);
 		}
 		if (DisapperEventList_ == CommonFields.DefaultInts)
 		{
 			DisapperEventList_ = CommonFields.TempInts;
-			DisapperEventList_.Add(_1.DisapperEventList_);
+			DisapperEventList_.Add(p1.DisapperEventList_);
 			if (DisapperEventList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -356,46 +356,46 @@ public sealed class ConfigDataYunShanQuestInfo : IMessage<ConfigDataYunShanQuest
 		}
 		else
 		{
-			DisapperEventList_.Add(_1.DisapperEventList_);
+			DisapperEventList_.Add(p1.DisapperEventList_);
 		}
-		if (_1.DisapperGuardId != 0)
+		if (p1.DisapperGuardId != 0)
 		{
-			DisapperGuardId = _1.DisapperGuardId;
+			DisapperGuardId = p1.DisapperGuardId;
 		}
-		if (_1.IsMaster)
+		if (p1.IsMaster)
 		{
-			IsMaster = _1.IsMaster;
+			IsMaster = p1.IsMaster;
 		}
-		if (_1.WordsStrKey.Length != 0)
+		if (p1.WordsStrKey.Length != 0)
 		{
-			WordsStrKey = _1.WordsStrKey;
+			WordsStrKey = p1.WordsStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Area = _1.ReadInt32();
+				Area = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (ShowEventList_ == CommonFields.DefaultInts)
 				{
 					ShowEventList_ = CommonFields.TempInts;
-					ShowEventList_.AddEntriesFrom(_1, _repeated_ShowEventList_codec);
+					ShowEventList_.AddEntriesFrom(p1, _repeated_ShowEventList_codec);
 					if (ShowEventList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -407,7 +407,7 @@ public sealed class ConfigDataYunShanQuestInfo : IMessage<ConfigDataYunShanQuest
 				}
 				else
 				{
-					ShowEventList_.AddEntriesFrom(_1, _repeated_ShowEventList_codec);
+					ShowEventList_.AddEntriesFrom(p1, _repeated_ShowEventList_codec);
 				}
 				break;
 			case 40u:
@@ -415,7 +415,7 @@ public sealed class ConfigDataYunShanQuestInfo : IMessage<ConfigDataYunShanQuest
 				if (DisapperEventList_ == CommonFields.DefaultInts)
 				{
 					DisapperEventList_ = CommonFields.TempInts;
-					DisapperEventList_.AddEntriesFrom(_1, _repeated_DisapperEventList_codec);
+					DisapperEventList_.AddEntriesFrom(p1, _repeated_DisapperEventList_codec);
 					if (DisapperEventList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -427,17 +427,17 @@ public sealed class ConfigDataYunShanQuestInfo : IMessage<ConfigDataYunShanQuest
 				}
 				else
 				{
-					DisapperEventList_.AddEntriesFrom(_1, _repeated_DisapperEventList_codec);
+					DisapperEventList_.AddEntriesFrom(p1, _repeated_DisapperEventList_codec);
 				}
 				break;
 			case 48u:
-				DisapperGuardId = _1.ReadInt32();
+				DisapperGuardId = p1.ReadInt32();
 				break;
 			case 56u:
-				IsMaster = _1.ReadBool();
+				IsMaster = p1.ReadBool();
 				break;
 			case 66u:
-				WordsStrKey = string.Intern(_1.ReadString());
+				WordsStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

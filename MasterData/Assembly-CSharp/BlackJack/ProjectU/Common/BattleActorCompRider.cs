@@ -7,7 +7,7 @@ public class BattleActorCompRider : BattleActorCompBase, IBattleActorCompRider, 
 {
 	protected ConfigDataBattleActorRiderInfo m_configRiderInfo;
 
-	private IBattleActorBufContainer _0024XN;
+	private IBattleActorBufContainer _0024do;
 
 	protected IBattleActorCompMoveable m_compMoveable;
 
@@ -17,237 +17,237 @@ public class BattleActorCompRider : BattleActorCompBase, IBattleActorCompRider, 
 
 	protected bool m_delayGetOffRider;
 
-	public BattleActorCompRider(IBattleActorCompOwner _1, int _1)
-		: base(_1)
+	public BattleActorCompRider(IBattleActorCompOwner p1, int p2)
+		: base(p1)
 	{
-		m_configRiderInfo = ConfigDataLoader.Instance.GetConfigDataBattleActorRiderInfo(_1);
+		m_configRiderInfo = ConfigDataLoader.Instance.GetConfigDataBattleActorRiderInfo(p2);
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		_0024XN = m_owner._0024TsC();
-		m_compMoveable = ((IBattleActorCharCompOwner)m_owner)._0024msC();
-		m_owner._0024QsC()._0024rFC(this);
+		_0024do = m_owner._0024stC();
+		m_compMoveable = ((IBattleActorCharCompOwner)m_owner)._0024KtC();
+		m_owner._0024ptC()._0024MGC(this);
 		return true;
 	}
 
-	public bool _0024CkC()
+	public bool _0024alC()
 	{
 		int riderBufId = m_configRiderInfo.RiderBufId;
-		return _0024XN._0024mgC(riderBufId) != null;
+		return _0024do._0024ihC(riderBufId) != null;
 	}
 
-	public int _0024dkC()
+	public int _0024AlC()
 	{
 		int shiBufId = m_configRiderInfo.ShiBufId;
-		return _0024XN._0024mgC(shiBufId)?._0024xK() ?? 0;
+		return _0024do._0024ihC(shiBufId)?._0024xK() ?? 0;
 	}
 
-	public void _0024PrC()
+	public void _0024osC()
 	{
-		int num = m_compMoveable._0024EjC() - m_preActionMoveDistance;
-		_0024xbA(num);
+		int p = m_compMoveable._0024AkC() - m_preActionMoveDistance;
+		_0024bBA(p);
 		m_preActionMoveDistance = 0;
-		_0024TbA();
+		_0024XbA();
 	}
 
-	public void _0024qrC(BattleActorChar _1)
+	public void _0024OsC(BattleActorChar p1)
 	{
 		m_lastDamageSkillId = 0;
-		_0024vbA();
+		_0024zbA();
 	}
 
-	public void _0024QrC()
+	public void _0024psC()
 	{
-		int num = m_compMoveable._0024CjC();
-		_0024xbA(num);
+		int num = m_compMoveable._0024YJC();
+		_0024bBA(num);
 		if (num > 0)
 		{
-			m_preActionMoveDistance = num;
+			m_preActionMoveDistance += num;
 		}
 	}
 
-	public LogicEventCategory _0024wOC()
+	public LogicEventCategory _0024UPC()
 	{
 		return LogicEventCategory.LogicEventCategory_SkillAndBattle;
 	}
 
-	public void _0024WOC(LogicEvent _1)
+	public void _0024vPC(LogicEvent p1)
 	{
-		if (_1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_OnEnterBattle)
+		if (p1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_OnEnterBattle)
 		{
-			_0024tbA();
+			_0024xbA();
 		}
-		else if (_1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_OnHit)
+		else if (p1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_OnHit)
 		{
-			DamageInfo damageInfo = (_1 as LogicEventOnHit).DamageInfo;
-			_0024ubA(damageInfo);
+			DamageInfo damageInfo = (p1 as LogicEventOnHit).DamageInfo;
+			_0024ybA(damageInfo);
 		}
-		else if (_1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_BufDetach)
+		else if (p1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_BufDetach)
 		{
-			LogicEventBufDetach logicEventBufDetach = _1 as LogicEventBufDetach;
+			LogicEventBufDetach logicEventBufDetach = p1 as LogicEventBufDetach;
 			if (logicEventBufDetach.Buf._0024wK() == m_configRiderInfo.ShiBufId && !logicEventBufDetach.IsReplace && m_owner is BattleActorChar battleActorChar)
 			{
 				m_delayGetOffRider = true;
-				battleActorChar._0024mAb(battleActorChar._0024AFC(), -1 * m_configRiderInfo.MaxShiLevel);
+				battleActorChar._0024rbb(battleActorChar._0024wgC(), -1 * m_configRiderInfo.MaxShiLevel);
 			}
 		}
-		else if (_1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_BufAttach)
+		else if (p1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_BufAttach)
 		{
-			LogicEventBufAttach logicEventBufAttach = _1 as LogicEventBufAttach;
+			LogicEventBufAttach logicEventBufAttach = p1 as LogicEventBufAttach;
 			if (logicEventBufAttach.Buf._0024wK() == m_configRiderInfo.ShiBufId && m_owner is BattleActorChar battleActorChar2)
 			{
-				int num = logicEventBufAttach.Buf._0024xK();
-				battleActorChar2._0024mAb(battleActorChar2._0024AFC(), 0, num);
-				if (m_owner._0024qsC()._0024iDd() != m_owner)
+				int p2 = logicEventBufAttach.Buf._0024xK();
+				battleActorChar2._0024rbb(battleActorChar2._0024wgC(), 0, p2);
+				if (m_owner._0024OtC()._0024kEd() != m_owner)
 				{
-					_0024TbA();
+					_0024XbA();
 				}
 			}
 		}
-		else if (_1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_ActorLeaveBattle)
+		else if (p1.m_eventId == LogicEventIDDefine.LogicEventIDDefine_ActorLeaveBattle)
 		{
-			BattleActorChar actor = (_1 as LogicEventActorLeaveBattle).Actor;
-			if (actor._0024AFC() == m_owner._0024rsC()._0024AFC() && actor._0024ojC() && !actor._0024MFC())
+			BattleActorChar actor = (p1 as LogicEventActorLeaveBattle).Actor;
+			if (actor._0024wgC() == m_owner._0024PtC()._0024wgC() && actor._0024kkC() && !actor._0024iGC())
 			{
-				_0024vbA();
+				_0024zbA();
 			}
 		}
 	}
 
-	protected void _0024tbA()
+	protected void _0024xbA()
 	{
-		BattleActorChar battleActorChar = (BattleActorChar)m_owner;
+		BattleActorChar p = (BattleActorChar)m_owner;
 		if (m_configRiderInfo.RiderBufId > 0)
 		{
-			_0024VbA(_1: true);
+			_0024ZbA(p1: true);
 		}
 		if (m_configRiderInfo.ShiBufId > 0 && m_configRiderInfo.InitShiLevel > 0)
 		{
-			_0024XN._0024EGC(m_configRiderInfo.ShiBufId, m_configRiderInfo.InitShiLevel, -1, BufSrcType.TalentPassiveSkill, battleActorChar, null, null, null);
-			if (m_owner is BattleActorChar battleActorChar2)
+			_0024do._0024AHC(m_configRiderInfo.ShiBufId, m_configRiderInfo.InitShiLevel, -1, BufSrcType.TalentPassiveSkill, p, null, null, null);
+			if (m_owner is BattleActorChar battleActorChar)
 			{
-				battleActorChar2._0024mAb(battleActorChar2._0024AFC(), m_configRiderInfo.InitShiLevel);
+				battleActorChar._0024rbb(battleActorChar._0024wgC(), m_configRiderInfo.InitShiLevel);
 			}
 		}
 	}
 
-	protected void _0024TbA()
+	protected void _0024XbA()
 	{
-		if (!_0024CkC() && _0024dkC() >= m_configRiderInfo.MaxShiLevel)
+		if (!_0024alC() && _0024AlC() >= m_configRiderInfo.MaxShiLevel)
 		{
-			_0024VbA(_1: false);
+			_0024ZbA(p1: false);
 		}
 	}
 
-	protected void _0024ubA(DamageInfo _1)
+	protected void _0024ybA(DamageInfo p1)
 	{
-		if (_1.m_destActor == m_owner && !_0024UbA(_1) && !_0024XN._0024bGC(FightLogicFlag.FightLogicFlag_ImmuneRemoveShiOnHit, _1: true))
+		if (p1.m_destActor == m_owner && !_0024YbA(p1) && !_0024do._0024xhC(FightLogicFlag.FightLogicFlag_ImmuneRemoveShiOnHit, p2: true))
 		{
-			_0024WbA(-m_configRiderInfo.RemoveShiInRiderWhenAttacked);
-			if (_0024CkC() && _0024dkC() <= 0)
+			_0024ABA(-m_configRiderInfo.RemoveShiInRiderWhenAttacked);
+			if (_0024alC() && _0024AlC() <= 0)
 			{
 				m_delayGetOffRider = true;
 			}
 		}
 	}
 
-	protected bool _0024UbA(DamageInfo _1)
+	protected bool _0024YbA(DamageInfo p1)
 	{
-		if (_1.m_damage == 0)
+		if (p1.m_damage == 0 && (p1.m_destActor == null || !p1.m_destActor._0024Ki() || p1.m_showDamage <= p1.m_shieldDamage))
 		{
 			return true;
 		}
-		if (_1.m_sourceInfo == null)
+		if (p1.m_sourceInfo == null)
 		{
 			return false;
 		}
-		if (_1.m_sourceInfo.m_srcType != DamageSourceType.Skill)
+		if (p1.m_sourceInfo.m_srcType != DamageSourceType.Skill)
 		{
 			return true;
 		}
-		if ((_1.m_damageFlag & 0x400) != 0 || (_1.m_damageFlag & 0x40) != 0 || (_1.m_damageFlag & 4) != 0)
+		if ((p1.m_damageFlag & 0x400) != 0 || (p1.m_damageFlag & 0x40) != 0 || (p1.m_damageFlag & 4) != 0)
 		{
 			return true;
 		}
-		if ((_1.m_damageFlag & 0x200) != 0 && m_owner._0024qsC()._0024Udd().ActionInitiatorActiveSkill is ActorSkillNormalAttackBase actorSkillNormalAttackBase && !actorSkillNormalAttackBase._0024rhA())
+		if ((p1.m_damageFlag & 0x200) != 0 && m_owner._0024OtC()._0024Wed().ActionInitiatorActiveSkill is ActorSkillNormalAttackBase actorSkillNormalAttackBase && !actorSkillNormalAttackBase._0024FHA())
 		{
 			return true;
 		}
 		if (m_lastDamageSkillId == 0)
 		{
-			m_lastDamageSkillId = _1.m_sourceInfo.m_srcParam1;
+			m_lastDamageSkillId = p1.m_sourceInfo.m_srcParam1;
 			return false;
 		}
-		if (m_lastDamageSkillId == _1.m_sourceInfo.m_srcParam1 && (_1.m_damageFlag & 0x80) == 0 && (_1.m_damageFlag & 0x100) == 0)
+		if (m_lastDamageSkillId == p1.m_sourceInfo.m_srcParam1 && (p1.m_damageFlag & 0x80) == 0 && (p1.m_damageFlag & 0x100) == 0)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	protected void _0024vbA()
+	protected void _0024zbA()
 	{
 		if (m_delayGetOffRider)
 		{
-			_0024wbA();
+			_0024aBA();
 			m_delayGetOffRider = false;
 		}
 	}
 
-	protected void _0024VbA(bool _1)
+	protected void _0024ZbA(bool p1)
 	{
-		BattleActorChar battleActorChar = (BattleActorChar)m_owner;
-		_0024XN._0024EGC(m_configRiderInfo.RiderBufId, 1, -1, BufSrcType.TalentPassiveSkill, battleActorChar, null, null, null);
-		if (_1)
+		BattleActorChar p2 = (BattleActorChar)m_owner;
+		_0024do._0024AHC(m_configRiderInfo.RiderBufId, 1, -1, BufSrcType.TalentPassiveSkill, p2, null, null, null);
+		if (p1)
 		{
 			return;
 		}
 		foreach (int getOnRiderAttachBuf in m_configRiderInfo.GetOnRiderAttachBufList)
 		{
-			_0024XN._0024EGC(getOnRiderAttachBuf, 1, -1, BufSrcType.BuffApply, battleActorChar, null, null, null);
+			_0024do._0024AHC(getOnRiderAttachBuf, 1, -1, BufSrcType.BuffApply, p2, null, null, null);
 		}
 	}
 
-	protected void _0024wbA()
+	protected void _0024aBA()
 	{
-		ActorBufBase actorBufBase = _0024XN._0024mgC(m_configRiderInfo.RiderBufId);
+		ActorBufBase actorBufBase = _0024do._0024ihC(m_configRiderInfo.RiderBufId);
 		if (actorBufBase == null)
 		{
 			return;
 		}
-		_0024XN._0024fGC(actorBufBase);
-		BattleActorChar battleActorChar = (BattleActorChar)m_owner;
+		_0024do._0024bHC(actorBufBase);
+		BattleActorChar p = (BattleActorChar)m_owner;
 		foreach (int getOffRiderAttachBuf in m_configRiderInfo.GetOffRiderAttachBufList)
 		{
-			_0024XN._0024EGC(getOffRiderAttachBuf, 1, -1, BufSrcType.BuffApply, battleActorChar, null, null, null);
+			_0024do._0024AHC(getOffRiderAttachBuf, 1, -1, BufSrcType.BuffApply, p, null, null, null);
 		}
-		int num = _0024dkC();
+		int num = _0024AlC();
 		if (num > 0)
 		{
-			_0024WbA(-num);
+			_0024ABA(-num);
 		}
-		m_owner._0024qsC()._0024ked();
+		m_owner._0024OtC()._0024mfd();
 	}
 
-	protected void _0024WbA(int _1)
+	protected void _0024ABA(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return;
 		}
 		int shiBufId = m_configRiderInfo.ShiBufId;
-		ActorBufBase actorBufBase = _0024XN._0024mgC(shiBufId);
+		ActorBufBase actorBufBase = _0024do._0024ihC(shiBufId);
 		if (actorBufBase != null)
 		{
-			int num = actorBufBase._0024xK() + _1;
+			int num = actorBufBase._0024xK() + p1;
 			if (num <= 0)
 			{
-				_0024XN._0024fGC(actorBufBase);
+				_0024do._0024bHC(actorBufBase);
 			}
 			else
 			{
@@ -259,23 +259,23 @@ public class BattleActorCompRider : BattleActorCompBase, IBattleActorCompRider, 
 			}
 			if (m_owner is BattleActorChar battleActorChar)
 			{
-				battleActorChar._0024mAb(battleActorChar._0024AFC(), _1);
+				battleActorChar._0024rbb(battleActorChar._0024wgC(), p1);
 			}
 		}
-		else if (_1 >= 0)
+		else if (p1 >= 0)
 		{
-			int num2 = Math.Min(_1, m_configRiderInfo.MaxShiLevel);
-			_0024XN._0024EGC(m_configRiderInfo.ShiBufId, num2, -1, BufSrcType.TalentPassiveSkill, (BattleActorChar)m_owner, null, null, null);
+			int p2 = Math.Min(p1, m_configRiderInfo.MaxShiLevel);
+			_0024do._0024AHC(m_configRiderInfo.ShiBufId, p2, -1, BufSrcType.TalentPassiveSkill, (BattleActorChar)m_owner, null, null, null);
 		}
 	}
 
-	protected void _0024xbA(int _1)
+	protected void _0024bBA(int p1)
 	{
-		if (!m_delayGetOffRider && _1 > 0)
+		if (!m_delayGetOffRider && p1 > 0)
 		{
-			int num = (_0024CkC() ? m_configRiderInfo.MoveLengthToGetShiInRider : m_configRiderInfo.MoveLengthToGetShiInNoRider);
-			int num2 = _1 / num;
-			_0024WbA(num2);
+			int num = (_0024alC() ? m_configRiderInfo.MoveLengthToGetShiInRider : m_configRiderInfo.MoveLengthToGetShiInNoRider);
+			int p2 = p1 / num;
+			_0024ABA(p2);
 		}
 	}
 }

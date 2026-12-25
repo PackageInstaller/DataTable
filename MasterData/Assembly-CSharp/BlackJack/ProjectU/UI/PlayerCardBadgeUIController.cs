@@ -30,25 +30,25 @@ public class PlayerCardBadgeUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Init(int _1)
+	public void Init(int p1)
 	{
-		Index = _1;
-		SetSelected(_1: false);
+		Index = p1;
+		SetSelected(p1: false);
 	}
 
-	public void UpdateView(int _1, bool _1)
+	public void UpdateView(int p1, bool p2)
 	{
-		m_iconImage.SetActiveSafely(_1 != 0);
-		m_emptyImage.SetActiveSafely(_1 == 0);
-		m_emptyContainImage.SetActiveSafely((_1 == 0) & _1);
-		if (_1 != 0)
+		m_iconImage.SetActiveSafely(p1 != 0);
+		m_emptyImage.SetActiveSafely(p1 == 0);
+		m_emptyContainImage.SetActiveSafely((p1 == 0) & p2);
+		if (p1 != 0)
 		{
-			UIUtility.SetPlayerBadge(m_iconImage, _1);
+			UIUtility.SetPlayerBadge(m_iconImage, p1);
 		}
 	}
 
-	public void SetSelected(bool _1)
+	public void SetSelected(bool p1)
 	{
-		m_selectImage.SetActiveSafely(_1);
+		m_selectImage.SetActiveSafely(p1);
 	}
 }

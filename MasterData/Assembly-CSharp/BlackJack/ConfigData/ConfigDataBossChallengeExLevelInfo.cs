@@ -368,7 +368,7 @@ public sealed class ConfigDataBossChallengeExLevelInfo : IMessage<ConfigDataBoss
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBossChallengeExLevelInfo()
@@ -376,31 +376,31 @@ public sealed class ConfigDataBossChallengeExLevelInfo : IMessage<ConfigDataBoss
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBossChallengeExLevelInfo(ConfigDataBossChallengeExLevelInfo _1)
+	public ConfigDataBossChallengeExLevelInfo(ConfigDataBossChallengeExLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RecommandProperty_ = _1.RecommandProperty_.Clone();
-		BattleSceneID_ = _1.BattleSceneID_;
-		ShowMonsterId_ = _1.ShowMonsterId_;
-		ShowMonsterPos_ = _1.ShowMonsterPos_;
-		LoopStage_ = _1.LoopStage_;
-		EnergySuccess_ = _1.EnergySuccess_;
-		PlayerExp_ = _1.PlayerExp_;
-		SweepDropId_ = _1.SweepDropId_;
-		ShowMonsterPropImg_ = _1.ShowMonsterPropImg_;
-		ShowLevelBgImg_ = _1.ShowLevelBgImg_;
-		ActorSignId_ = _1.ActorSignId_;
-		LevelType_ = _1.LevelType_;
-		LevelDifficulty_ = _1.LevelDifficulty_;
-		AffixIdList_ = _1.AffixIdList_.Clone();
-		Level_ = _1.Level_;
-		RecommandPower_ = _1.RecommandPower_;
-		FirstRewardDropId_ = _1.FirstRewardDropId_;
-		DropId_ = _1.DropId_;
-		Environment_ = _1.Environment_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RecommandProperty_ = p1.RecommandProperty_.Clone();
+		BattleSceneID_ = p1.BattleSceneID_;
+		ShowMonsterId_ = p1.ShowMonsterId_;
+		ShowMonsterPos_ = p1.ShowMonsterPos_;
+		LoopStage_ = p1.LoopStage_;
+		EnergySuccess_ = p1.EnergySuccess_;
+		PlayerExp_ = p1.PlayerExp_;
+		SweepDropId_ = p1.SweepDropId_;
+		ShowMonsterPropImg_ = p1.ShowMonsterPropImg_;
+		ShowLevelBgImg_ = p1.ShowLevelBgImg_;
+		ActorSignId_ = p1.ActorSignId_;
+		LevelType_ = p1.LevelType_;
+		LevelDifficulty_ = p1.LevelDifficulty_;
+		AffixIdList_ = p1.AffixIdList_.Clone();
+		Level_ = p1.Level_;
+		RecommandPower_ = p1.RecommandPower_;
+		FirstRewardDropId_ = p1.FirstRewardDropId_;
+		DropId_ = p1.DropId_;
+		Environment_ = p1.Environment_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -410,107 +410,107 @@ public sealed class ConfigDataBossChallengeExLevelInfo : IMessage<ConfigDataBoss
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBossChallengeExLevelInfo);
+		return Equals(p1 as ConfigDataBossChallengeExLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBossChallengeExLevelInfo _1)
+	public bool Equals(ConfigDataBossChallengeExLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!RecommandProperty_.Equals(_1.RecommandProperty_))
+		if (!RecommandProperty_.Equals(p1.RecommandProperty_))
 		{
 			return false;
 		}
-		if (BattleSceneID != _1.BattleSceneID)
+		if (BattleSceneID != p1.BattleSceneID)
 		{
 			return false;
 		}
-		if (ShowMonsterId != _1.ShowMonsterId)
+		if (ShowMonsterId != p1.ShowMonsterId)
 		{
 			return false;
 		}
-		if (ShowMonsterPos != _1.ShowMonsterPos)
+		if (ShowMonsterPos != p1.ShowMonsterPos)
 		{
 			return false;
 		}
-		if (LoopStage != _1.LoopStage)
+		if (LoopStage != p1.LoopStage)
 		{
 			return false;
 		}
-		if (EnergySuccess != _1.EnergySuccess)
+		if (EnergySuccess != p1.EnergySuccess)
 		{
 			return false;
 		}
-		if (PlayerExp != _1.PlayerExp)
+		if (PlayerExp != p1.PlayerExp)
 		{
 			return false;
 		}
-		if (SweepDropId != _1.SweepDropId)
+		if (SweepDropId != p1.SweepDropId)
 		{
 			return false;
 		}
-		if (ShowMonsterPropImg != _1.ShowMonsterPropImg)
+		if (ShowMonsterPropImg != p1.ShowMonsterPropImg)
 		{
 			return false;
 		}
-		if (ShowLevelBgImg != _1.ShowLevelBgImg)
+		if (ShowLevelBgImg != p1.ShowLevelBgImg)
 		{
 			return false;
 		}
-		if (ActorSignId != _1.ActorSignId)
+		if (ActorSignId != p1.ActorSignId)
 		{
 			return false;
 		}
-		if (LevelType != _1.LevelType)
+		if (LevelType != p1.LevelType)
 		{
 			return false;
 		}
-		if (LevelDifficulty != _1.LevelDifficulty)
+		if (LevelDifficulty != p1.LevelDifficulty)
 		{
 			return false;
 		}
-		if (!AffixIdList_.Equals(_1.AffixIdList_))
+		if (!AffixIdList_.Equals(p1.AffixIdList_))
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (RecommandPower != _1.RecommandPower)
+		if (RecommandPower != p1.RecommandPower)
 		{
 			return false;
 		}
-		if (FirstRewardDropId != _1.FirstRewardDropId)
+		if (FirstRewardDropId != p1.FirstRewardDropId)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		if (Environment != _1.Environment)
+		if (Environment != p1.Environment)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -609,108 +609,108 @@ public sealed class ConfigDataBossChallengeExLevelInfo : IMessage<ConfigDataBoss
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		RecommandProperty_.WriteTo(_1, _repeated_RecommandProperty_codec);
+		RecommandProperty_.WriteTo(p1, _repeated_RecommandProperty_codec);
 		if (BattleSceneID != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BattleSceneID);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BattleSceneID);
 		}
 		if (ShowMonsterId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ShowMonsterId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ShowMonsterId);
 		}
 		if (ShowMonsterPos.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(ShowMonsterPos);
+			p1.WriteRawTag(50);
+			p1.WriteString(ShowMonsterPos);
 		}
 		if (LoopStage)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(LoopStage);
+			p1.WriteRawTag(56);
+			p1.WriteBool(LoopStage);
 		}
 		if (EnergySuccess != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(EnergySuccess);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(EnergySuccess);
 		}
 		if (PlayerExp != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(PlayerExp);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(PlayerExp);
 		}
 		if (SweepDropId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(SweepDropId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(SweepDropId);
 		}
 		if (ShowMonsterPropImg.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(ShowMonsterPropImg);
+			p1.WriteRawTag(90);
+			p1.WriteString(ShowMonsterPropImg);
 		}
 		if (ShowLevelBgImg.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(ShowLevelBgImg);
+			p1.WriteRawTag(98);
+			p1.WriteString(ShowLevelBgImg);
 		}
 		if (ActorSignId != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteEnum((int)ActorSignId);
+			p1.WriteRawTag(104);
+			p1.WriteEnum((int)ActorSignId);
 		}
 		if (LevelType != BossChallengeExLevelType.BossChallengeExLevelType_Easy)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteEnum((int)LevelType);
+			p1.WriteRawTag(112);
+			p1.WriteEnum((int)LevelType);
 		}
 		if (LevelDifficulty != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(LevelDifficulty);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(LevelDifficulty);
 		}
-		AffixIdList_.WriteTo(_1, _repeated_AffixIdList_codec);
+		AffixIdList_.WriteTo(p1, _repeated_AffixIdList_codec);
 		if (Level != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(Level);
 		}
 		if (RecommandPower != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(RecommandPower);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(RecommandPower);
 		}
 		if (FirstRewardDropId != 0)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt32(FirstRewardDropId);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt32(FirstRewardDropId);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(DropId);
 		}
 		if (Environment.Length != 0)
 		{
-			_1.WriteRawTag(170, 1);
-			_1.WriteString(Environment);
+			p1.WriteRawTag(170, 1);
+			p1.WriteString(Environment);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(178, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(178, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -804,20 +804,20 @@ public sealed class ConfigDataBossChallengeExLevelInfo : IMessage<ConfigDataBoss
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBossChallengeExLevelInfo _1)
+	public void MergeFrom(ConfigDataBossChallengeExLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (RecommandProperty_ == CommonFields.DefaultInts)
 		{
 			RecommandProperty_ = CommonFields.TempInts;
-			RecommandProperty_.Add(_1.RecommandProperty_);
+			RecommandProperty_.Add(p1.RecommandProperty_);
 			if (RecommandProperty_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -829,60 +829,60 @@ public sealed class ConfigDataBossChallengeExLevelInfo : IMessage<ConfigDataBoss
 		}
 		else
 		{
-			RecommandProperty_.Add(_1.RecommandProperty_);
+			RecommandProperty_.Add(p1.RecommandProperty_);
 		}
-		if (_1.BattleSceneID != 0)
+		if (p1.BattleSceneID != 0)
 		{
-			BattleSceneID = _1.BattleSceneID;
+			BattleSceneID = p1.BattleSceneID;
 		}
-		if (_1.ShowMonsterId != 0)
+		if (p1.ShowMonsterId != 0)
 		{
-			ShowMonsterId = _1.ShowMonsterId;
+			ShowMonsterId = p1.ShowMonsterId;
 		}
-		if (_1.ShowMonsterPos.Length != 0)
+		if (p1.ShowMonsterPos.Length != 0)
 		{
-			ShowMonsterPos = _1.ShowMonsterPos;
+			ShowMonsterPos = p1.ShowMonsterPos;
 		}
-		if (_1.LoopStage)
+		if (p1.LoopStage)
 		{
-			LoopStage = _1.LoopStage;
+			LoopStage = p1.LoopStage;
 		}
-		if (_1.EnergySuccess != 0)
+		if (p1.EnergySuccess != 0)
 		{
-			EnergySuccess = _1.EnergySuccess;
+			EnergySuccess = p1.EnergySuccess;
 		}
-		if (_1.PlayerExp != 0)
+		if (p1.PlayerExp != 0)
 		{
-			PlayerExp = _1.PlayerExp;
+			PlayerExp = p1.PlayerExp;
 		}
-		if (_1.SweepDropId != 0)
+		if (p1.SweepDropId != 0)
 		{
-			SweepDropId = _1.SweepDropId;
+			SweepDropId = p1.SweepDropId;
 		}
-		if (_1.ShowMonsterPropImg.Length != 0)
+		if (p1.ShowMonsterPropImg.Length != 0)
 		{
-			ShowMonsterPropImg = _1.ShowMonsterPropImg;
+			ShowMonsterPropImg = p1.ShowMonsterPropImg;
 		}
-		if (_1.ShowLevelBgImg.Length != 0)
+		if (p1.ShowLevelBgImg.Length != 0)
 		{
-			ShowLevelBgImg = _1.ShowLevelBgImg;
+			ShowLevelBgImg = p1.ShowLevelBgImg;
 		}
-		if (_1.ActorSignId != ActorSign.ActorSign_Unknow)
+		if (p1.ActorSignId != ActorSign.ActorSign_Unknow)
 		{
-			ActorSignId = _1.ActorSignId;
+			ActorSignId = p1.ActorSignId;
 		}
-		if (_1.LevelType != BossChallengeExLevelType.BossChallengeExLevelType_Easy)
+		if (p1.LevelType != BossChallengeExLevelType.BossChallengeExLevelType_Easy)
 		{
-			LevelType = _1.LevelType;
+			LevelType = p1.LevelType;
 		}
-		if (_1.LevelDifficulty != 0)
+		if (p1.LevelDifficulty != 0)
 		{
-			LevelDifficulty = _1.LevelDifficulty;
+			LevelDifficulty = p1.LevelDifficulty;
 		}
 		if (AffixIdList_ == CommonFields.DefaultInts)
 		{
 			AffixIdList_ = CommonFields.TempInts;
-			AffixIdList_.Add(_1.AffixIdList_);
+			AffixIdList_.Add(p1.AffixIdList_);
 			if (AffixIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -894,55 +894,55 @@ public sealed class ConfigDataBossChallengeExLevelInfo : IMessage<ConfigDataBoss
 		}
 		else
 		{
-			AffixIdList_.Add(_1.AffixIdList_);
+			AffixIdList_.Add(p1.AffixIdList_);
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.RecommandPower != 0)
+		if (p1.RecommandPower != 0)
 		{
-			RecommandPower = _1.RecommandPower;
+			RecommandPower = p1.RecommandPower;
 		}
-		if (_1.FirstRewardDropId != 0)
+		if (p1.FirstRewardDropId != 0)
 		{
-			FirstRewardDropId = _1.FirstRewardDropId;
+			FirstRewardDropId = p1.FirstRewardDropId;
 		}
-		if (_1.DropId != 0)
+		if (p1.DropId != 0)
 		{
-			DropId = _1.DropId;
+			DropId = p1.DropId;
 		}
-		if (_1.Environment.Length != 0)
+		if (p1.Environment.Length != 0)
 		{
-			Environment = _1.Environment;
+			Environment = p1.Environment;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (RecommandProperty_ == CommonFields.DefaultInts)
 				{
 					RecommandProperty_ = CommonFields.TempInts;
-					RecommandProperty_.AddEntriesFrom(_1, _repeated_RecommandProperty_codec);
+					RecommandProperty_.AddEntriesFrom(p1, _repeated_RecommandProperty_codec);
 					if (RecommandProperty_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -954,51 +954,51 @@ public sealed class ConfigDataBossChallengeExLevelInfo : IMessage<ConfigDataBoss
 				}
 				else
 				{
-					RecommandProperty_.AddEntriesFrom(_1, _repeated_RecommandProperty_codec);
+					RecommandProperty_.AddEntriesFrom(p1, _repeated_RecommandProperty_codec);
 				}
 				break;
 			case 32u:
-				BattleSceneID = _1.ReadInt32();
+				BattleSceneID = p1.ReadInt32();
 				break;
 			case 40u:
-				ShowMonsterId = _1.ReadInt32();
+				ShowMonsterId = p1.ReadInt32();
 				break;
 			case 50u:
-				ShowMonsterPos = string.Intern(_1.ReadString());
+				ShowMonsterPos = string.Intern(p1.ReadString());
 				break;
 			case 56u:
-				LoopStage = _1.ReadBool();
+				LoopStage = p1.ReadBool();
 				break;
 			case 64u:
-				EnergySuccess = _1.ReadInt32();
+				EnergySuccess = p1.ReadInt32();
 				break;
 			case 72u:
-				PlayerExp = _1.ReadInt32();
+				PlayerExp = p1.ReadInt32();
 				break;
 			case 80u:
-				SweepDropId = _1.ReadInt32();
+				SweepDropId = p1.ReadInt32();
 				break;
 			case 90u:
-				ShowMonsterPropImg = string.Intern(_1.ReadString());
+				ShowMonsterPropImg = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				ShowLevelBgImg = string.Intern(_1.ReadString());
+				ShowLevelBgImg = string.Intern(p1.ReadString());
 				break;
 			case 104u:
-				ActorSignId_ = (ActorSign)_1.ReadEnum();
+				ActorSignId_ = (ActorSign)p1.ReadEnum();
 				break;
 			case 112u:
-				LevelType_ = (BossChallengeExLevelType)_1.ReadEnum();
+				LevelType_ = (BossChallengeExLevelType)p1.ReadEnum();
 				break;
 			case 120u:
-				LevelDifficulty = _1.ReadInt32();
+				LevelDifficulty = p1.ReadInt32();
 				break;
 			case 128u:
 			case 130u:
 				if (AffixIdList_ == CommonFields.DefaultInts)
 				{
 					AffixIdList_ = CommonFields.TempInts;
-					AffixIdList_.AddEntriesFrom(_1, _repeated_AffixIdList_codec);
+					AffixIdList_.AddEntriesFrom(p1, _repeated_AffixIdList_codec);
 					if (AffixIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1010,26 +1010,26 @@ public sealed class ConfigDataBossChallengeExLevelInfo : IMessage<ConfigDataBoss
 				}
 				else
 				{
-					AffixIdList_.AddEntriesFrom(_1, _repeated_AffixIdList_codec);
+					AffixIdList_.AddEntriesFrom(p1, _repeated_AffixIdList_codec);
 				}
 				break;
 			case 136u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 144u:
-				RecommandPower = _1.ReadInt32();
+				RecommandPower = p1.ReadInt32();
 				break;
 			case 152u:
-				FirstRewardDropId = _1.ReadInt32();
+				FirstRewardDropId = p1.ReadInt32();
 				break;
 			case 160u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			case 170u:
-				Environment = string.Intern(_1.ReadString());
+				Environment = string.Intern(p1.ReadString());
 				break;
 			case 178u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

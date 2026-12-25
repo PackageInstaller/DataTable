@@ -34,13 +34,13 @@ public class EightDiagramLimitedDiagramUIController : UIControllerBase
 		m_itemPool.Setup(m_itemPrefab, m_content);
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(List<int> _1)
+	public void UpdateView(List<int> p1)
 	{
 		m_itemPool.Deactive();
 		ConfigDataEightDiagramEntryInfo curEntryInfo = EightDiagramUtils.GetCurEntryInfo();
@@ -52,13 +52,13 @@ public class EightDiagramLimitedDiagramUIController : UIControllerBase
 		{
 			ConfigDataEightDiagramAssistInfo configDataEightDiagramAssistInfo = ConfigDataLoader.Instance.GetConfigDataEightDiagramAssistInfo(assist);
 			EightDiagramLimitedDiagramItemUIController eightDiagramLimitedDiagramItemUIController = m_itemPool.Allocate(out var _);
-			if (_1.Contains(configDataEightDiagramAssistInfo.ID))
+			if (p1.Contains(configDataEightDiagramAssistInfo.ID))
 			{
-				eightDiagramLimitedDiagramItemUIController.UpdateView(configDataEightDiagramAssistInfo.ID, _1: true);
+				eightDiagramLimitedDiagramItemUIController.UpdateView(configDataEightDiagramAssistInfo.ID, p2: true);
 			}
 			else
 			{
-				eightDiagramLimitedDiagramItemUIController.UpdateView(configDataEightDiagramAssistInfo.ID, _1: false);
+				eightDiagramLimitedDiagramItemUIController.UpdateView(configDataEightDiagramAssistInfo.ID, p2: false);
 			}
 		}
 	}

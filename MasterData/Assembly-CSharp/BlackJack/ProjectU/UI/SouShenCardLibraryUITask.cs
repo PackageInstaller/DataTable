@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SouShenCardLibraryUITask(string _1) : UITask(typeof(SouShenCardLibraryUITask).Name)
+public class SouShenCardLibraryUITask(string p1) : UITask(typeof(SouShenCardLibraryUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -59,16 +59,16 @@ public class SouShenCardLibraryUITask(string _1) : UITask(typeof(SouShenCardLibr
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SouShenCardLibraryUITask StartUITask(UIIntent _1, SouShenCardType _1, int _1 = 0)
+	public static SouShenCardLibraryUITask StartUITask(UIIntent p1, SouShenCardType p2, int p3 = 0)
 	{
-		if (_1 != SouShenCardType.SouShenCardType_Monster && _1 != SouShenCardType.SouShenCardType_Spell)
+		if (p2 != SouShenCardType.SouShenCardType_Monster && p2 != SouShenCardType.SouShenCardType_Spell)
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SouShenCardLibraryUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_CardType, _1);
-		uIIntentReturnable.SetParam(ParamKey_CardId, _1);
-		SouShenCardLibraryUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as SouShenCardLibraryUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SouShenCardLibraryUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_CardType, p2);
+		uIIntentReturnable.SetParam(ParamKey_CardId, p3);
+		SouShenCardLibraryUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as SouShenCardLibraryUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start SouShenCardLibraryUITask failed.");
@@ -76,22 +76,22 @@ public class SouShenCardLibraryUITask(string _1) : UITask(typeof(SouShenCardLibr
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -168,28 +168,28 @@ public class SouShenCardLibraryUITask(string _1) : UITask(typeof(SouShenCardLibr
 		}
 	}
 
-	private void GetCardList(SouShenCardType _1, List<int> _1)
+	private void GetCardList(SouShenCardType p1, List<int> p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
-			_1 = new List<int>();
+			p2 = new List<int>();
 		}
-		_1.Clear();
-		List<int> _2 = new List<int>();
+		p2.Clear();
+		List<int> p3 = new List<int>();
 		ENSouShenCardGroupViewType viewType = m_viewType;
-		ENSouShenCardGroupCardType cardType = SouShenUIUtility.GetENCardType(_1);
-		SouShenCardGroupEditUtil.GetCardIdList(cardType, ref _2, viewType);
-		foreach (int item in _2)
+		ENSouShenCardGroupCardType cardType = SouShenUIUtility.GetENCardType(p1);
+		SouShenCardGroupEditUtil.GetCardIdList(cardType, ref p3, viewType);
+		foreach (int item in p3)
 		{
 			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(item);
 			int cardCost = SouShenCardGroupEditUtil.GetCardCost(item, cardType);
 			cardCost = Mathf.Clamp(cardCost, 1, 7);
 			if (configDataSouShenCardInfo != null && !configDataSouShenCardInfo.IsDisabled && (m_panelCostTypes == null || m_panelCostTypes.Count == 0 || m_panelCostTypes.Contains(cardCost)))
 			{
-				_1.Add(item);
+				p2.Add(item);
 			}
 		}
-		_1.Sort((int num, int num2) =>
+		p2.Sort((int num, int num2) =>
 		{
 			bool flag = SouShenCardGroupEditUtil.HaveCard(num, cardType);
 			bool flag2 = SouShenCardGroupEditUtil.HaveCard(num2, cardType);
@@ -215,63 +215,63 @@ public class SouShenCardLibraryUITask(string _1) : UITask(typeof(SouShenCardLibr
 
 	protected override void UpdateView()
 	{
-		bool flag = IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.RefreshCardList) && !IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ContainCardListPos);
+		bool p = IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.RefreshCardList) && !IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ContainCardListPos);
 		m_mainCtrl.UpdateCardDetail(m_selectCardId);
-		m_mainCtrl.UpdateCardList(m_cardType, m_cardIdDic.get_Item(m_cardType), m_panelCostTypes, m_viewType, flag);
+		m_mainCtrl.UpdateCardList(m_cardType, m_cardIdDic.get_Item(m_cardType), m_panelCostTypes, m_viewType, p);
 		m_mainCtrl.UpdateCardTabList(m_cardType, m_cardIdDic);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenCardLibraryUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnSkillItemClick(int _1, SkillTypeEnum _1)
+	private void OnSkillItemClick(int p1, SkillTypeEnum p2)
 	{
 		Debug.Log("SouShenCardLibraryUITask.OnSkillItemClick");
-		if (_1 > 0)
+		if (p1 > 0)
 		{
 			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(m_selectCardId);
-			m_mainCtrl.ShowSkillDesc(_1, _1, configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character);
+			m_mainCtrl.ShowSkillDesc(p1, p2, configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character);
 		}
 	}
 
-	private void OnSkillDetailLinkClick(string _1, string _1)
+	private void OnSkillDetailLinkClick(string p1, string p2)
 	{
 		Debug.Log("SouShenCardLibraryUITask.OnSkillDetailLinkClick");
-		if (_1.Equals("skill"))
+		if (p1.Equals("skill"))
 		{
-			int num = int.Parse(_1);
-			SkillTypeEnum skillTypeEnum = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(num) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
+			int p3 = int.Parse(p2);
+			SkillTypeEnum p4 = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(p3) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
 			ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(m_selectCardId);
-			m_mainCtrl.ShowSkillDesc(num, skillTypeEnum, configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character);
+			m_mainCtrl.ShowSkillDesc(p3, p4, configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character);
 		}
-		else if (_1.Equals("buff"))
+		else if (p1.Equals("buff"))
 		{
-			int num2 = int.Parse(_1);
-			m_mainCtrl.ShowBufDesc(num2);
+			int p5 = int.Parse(p2);
+			m_mainCtrl.ShowBufDesc(p5);
 		}
 	}
 
-	private void OnChgPanelToCostBtnClick(int _1)
+	private void OnChgPanelToCostBtnClick(int p1)
 	{
 		Debug.Log("SouShenCardLibraryUITask.OnChgPanelToCostBtnClick");
-		if (m_panelCostTypes.Contains(_1))
+		if (m_panelCostTypes.Contains(p1))
 		{
-			m_panelCostTypes.Remove(_1);
+			m_panelCostTypes.Remove(p1);
 		}
 		else
 		{
-			m_panelCostTypes.Add(_1);
+			m_panelCostTypes.Add(p1);
 		}
 		EnablePipelineStateMask(PipeLineStateMaskType.RefreshCardList);
 		StartUpdatePipeLine();
@@ -285,23 +285,23 @@ public class SouShenCardLibraryUITask(string _1) : UITask(typeof(SouShenCardLibr
 		StartUpdatePipeLine();
 	}
 
-	private void OnCardTypeButtonClick(SouShenCardType _1)
+	private void OnCardTypeButtonClick(SouShenCardType p1)
 	{
 		Debug.Log("SouShenCardLibraryUITask.OnCardTypeButtonClick");
-		if (m_cardType != _1)
+		if (m_cardType != p1)
 		{
-			m_cardType = _1;
+			m_cardType = p1;
 			EnablePipelineStateMask(PipeLineStateMaskType.RefreshCardList);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnCardGroupButtonClick(UIControllerBase _1)
+	private void OnCardGroupButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenCardLibraryUITask.OnCardGroupButtonClick");
-		if (!GameStaticVar.gamePlayer._0024uee(out var _2))
+		if (!GameStaticVar.gamePlayer._0024CFe(out var p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 		}
 		else
 		{
@@ -309,23 +309,23 @@ public class SouShenCardLibraryUITask(string _1) : UITask(typeof(SouShenCardLibr
 		}
 	}
 
-	private void OnCardItemClick(int _1)
+	private void OnCardItemClick(int p1)
 	{
 		Debug.Log("SouShenCardLibraryUITask.OnCardItemClick");
-		if (m_selectCardId != _1)
+		if (m_selectCardId != p1)
 		{
-			m_selectCardId = _1;
+			m_selectCardId = p1;
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnComposeButtonClick(UIControllerBase _1)
+	private void OnComposeButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenCardLibraryUITask.OnComposeButtonClick");
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024pEe(m_selectCardId, out _2))
+		int p2 = 0;
+		if (!GameStaticVar.gamePlayer._0024XFe(m_selectCardId, out p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		SouShenComposeCardNetTask souShenComposeCardNetTask = new SouShenComposeCardNetTask(m_selectCardId);
@@ -340,7 +340,7 @@ public class SouShenCardLibraryUITask(string _1) : UITask(typeof(SouShenCardLibr
 			else
 			{
 				List<int> list = new List<int> { m_selectCardId };
-				SouShenLotteryUITask.StartTask(list, list, false);
+				SouShenLotteryUITask.StartTask(list, list, p3: false);
 				EnablePipelineStateMask(PipeLineStateMaskType.RefreshCardList);
 				StartUpdatePipeLine();
 			}
@@ -348,7 +348,7 @@ public class SouShenCardLibraryUITask(string _1) : UITask(typeof(SouShenCardLibr
 		souShenComposeCardNetTask.Start();
 	}
 
-	private void OnChgViewTypeBtnClick(UIControllerBase _1)
+	private void OnChgViewTypeBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenCardLibraryUITask.OnChgViewTypeBtnClick");
 		if (m_viewType == ENSouShenCardGroupViewType.All)
@@ -364,7 +364,7 @@ public class SouShenCardLibraryUITask(string _1) : UITask(typeof(SouShenCardLibr
 		StartUpdatePipeLine();
 	}
 
-	private void OnComposeItemClick(UIControllerBase _1)
+	private void OnComposeItemClick(UIControllerBase p1)
 	{
 		Debug.Log("SouShenCardLibraryUITask.OnComposeItemClick");
 		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(m_selectCardId);
@@ -376,9 +376,9 @@ public class SouShenCardLibraryUITask(string _1) : UITask(typeof(SouShenCardLibr
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_cardType = uIIntentCustom.GetStructParam<SouShenCardType>(ParamKey_CardType);
 			m_selectCardId = uIIntentCustom.GetStructParam<int>(ParamKey_CardId);
@@ -394,13 +394,13 @@ public class SouShenCardLibraryUITask(string _1) : UITask(typeof(SouShenCardLibr
 	{
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

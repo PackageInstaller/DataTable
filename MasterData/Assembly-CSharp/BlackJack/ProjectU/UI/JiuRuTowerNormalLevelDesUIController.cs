@@ -23,39 +23,39 @@ public class JiuRuTowerNormalLevelDesUIController : JiuRuTowerLevelDescBaseUICon
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<RewardPreviewPanelItemUIController>(m_itemDummy);
 		m_gameObjectPool.Setup(m_itemDummy, m_itemContent);
-		m_itemDummy.SetActiveSafely(_1: false);
+		m_itemDummy.SetActiveSafely(p2: false);
 	}
 
-	public void UpdatePanel(int _1, JiuruTowerType _1)
+	public void UpdatePanel(int p1, JiuruTowerType p2)
 	{
-		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(_1);
-		UpdatePanel(_1, configDataJiuruTowerLevelInfo.NameStrKey, configDataJiuruTowerLevelInfo.BattleSceneId, _1, JiuRuTowerUtil.GetVisibleAffixIdList(configDataJiuruTowerLevelInfo.AffixIdList), configDataJiuruTowerLevelInfo.EnergyCost);
+		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(p1);
+		UpdatePanel(p1, configDataJiuruTowerLevelInfo.NameStrKey, configDataJiuruTowerLevelInfo.BattleSceneId, p2, JiuRuTowerUtil.GetVisibleAffixIdList(configDataJiuruTowerLevelInfo.AffixIdList), configDataJiuruTowerLevelInfo.EnergyCost);
 		m_gameObjectPool.Deactive();
-		if (!JiuRuTowerUtil.IsLevelClear(_1))
+		if (!JiuRuTowerUtil.IsLevelClear(p1))
 		{
-			foreach (ItemInfo item in JiuRuTowerUtil.GetLevelReward(_1))
+			foreach (ItemInfo item in JiuRuTowerUtil.GetLevelReward(p1))
 			{
-				RewardPreviewPanelItemUIController rewardPreviewPanelItemUIController = m_gameObjectPool.Allocate(out var _2);
-				if (_2)
+				RewardPreviewPanelItemUIController rewardPreviewPanelItemUIController = m_gameObjectPool.Allocate(out var p3);
+				if (p3)
 				{
 					rewardPreviewPanelItemUIController.RegisterDefaultItemClick();
 				}
 				rewardPreviewPanelItemUIController.SetItemInfo(item);
 			}
-			foreach (ItemInfo item2 in JiuRuTowerUtil.GetLevelRandomReward(_1))
+			foreach (ItemInfo item2 in JiuRuTowerUtil.GetLevelRandomReward(p1))
 			{
-				RewardPreviewPanelItemUIController rewardPreviewPanelItemUIController2 = m_gameObjectPool.Allocate(out var _3);
-				if (_3)
+				RewardPreviewPanelItemUIController rewardPreviewPanelItemUIController2 = m_gameObjectPool.Allocate(out var p4);
+				if (p4)
 				{
 					rewardPreviewPanelItemUIController2.RegisterDefaultItemClick();
 				}
-				rewardPreviewPanelItemUIController2.SetItemInfo(item2, _1: false);
+				rewardPreviewPanelItemUIController2.SetItemInfo(item2, p2: false);
 			}
-			m_clearTip.SetActiveSafely(_1: false);
+			m_clearTip.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_clearTip.SetActiveSafely(_1: true);
+			m_clearTip.SetActiveSafely(p2: true);
 		}
 	}
 }

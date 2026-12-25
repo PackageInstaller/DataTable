@@ -100,8 +100,8 @@ public class BattleCardHistoryUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_scrollViewAuto.GetComponent<CommonUIStateController>().SetToUIStateExtra("Close", true);
-		m_scrollViewFixed.GetComponent<CommonUIStateController>().SetToUIStateExtra("Close", true);
+		m_scrollViewAuto.GetComponent<CommonUIStateController>().SetToUIStateExtra("Close", p2: true);
+		m_scrollViewFixed.GetComponent<CommonUIStateController>().SetToUIStateExtra("Close", p2: true);
 		m_charCardItemPool = new GameObjectPool<BattleCardHistoryCharItem>();
 		m_charCardItemPool.Setup(m_charCardItem1, m_scrollViewSingleRoot);
 		m_spellCardItemPool = new GameObjectPool<BattleCardHistorySpellItem>();
@@ -111,22 +111,22 @@ public class BattleCardHistoryUIController : UIControllerBase
 		m_fatigueDamageItemPool = new GameObjectPool<BattleCardHistoryFatigueDamageItem>();
 		m_fatigueDamageItemPool.Setup(m_spellCardItem1, m_scrollViewSingleRoot);
 		m_skillDetailUIController = BattleSkillDescItemUIController.Create(m_tipsDummy.transform);
-		m_skillDetailUIController.SetActiveSafely(_1: false);
+		m_skillDetailUIController.SetActiveSafely(p2: false);
 		m_buffDetailUIController = BuffDescItemUIController.Create(m_tipsDummy.transform);
-		m_buffDetailUIController.SetActiveSafely(_1: false);
+		m_buffDetailUIController.SetActiveSafely(p2: false);
 		HideAllScroll();
 	}
 
-	public static BattleCardHistoryUIController Create(Transform _1)
+	public static BattleCardHistoryUIController Create(Transform p1)
 	{
-		GameObject gameObject = Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SearchGodBattlePrefab/SearchGodSearchHistoryPrefab.prefab"), _1);
+		GameObject gameObject = Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SearchGodBattlePrefab/SearchGodSearchHistoryPrefab.prefab"), p1);
 		BattleCardHistoryUIController historyUI = GameObjectUtility.AddControllerToGameObject<BattleCardHistoryUIController>(gameObject);
 		historyUI.m_closeSelfUIWhenClickOut = gameObject.AddComponent<CloseSelfUIWhenClickOut>();
 		historyUI.m_closeSelfUIWhenClickOut.EventOnCloseUI += () =>
 		{
-			historyUI.ShowMainUI(false, false).Start(delegate
+			historyUI.ShowMainUI(p1: false).Start((UIProcess uIProcess, bool flag) =>
 			{
-				Singleton<EventManager>.Instance._0024VNb(EventID.SouShenBattleHistoryCloseEnd, _1: false);
+				Singleton<EventManager>.Instance._0024BOb(EventID.SouShenBattleHistoryCloseEnd, p2: false);
 				historyUI.HideAllScroll();
 			});
 		};
@@ -134,18 +134,18 @@ public class BattleCardHistoryUIController : UIControllerBase
 		historyUI.m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(historyUI.m_scroll2bGImage.gameObject);
 		historyUI.m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(historyUI.m_skillDetailUIController.gameObject);
 		historyUI.m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(historyUI.m_buffDetailUIController.gameObject);
-		historyUI.m_bGImage.SetActiveSafely(_1: false);
+		historyUI.m_bGImage.SetActiveSafely(p2: false);
 		return historyUI;
 	}
 
-	public UIProcess ShowMainUI(bool _1, bool _1 = false)
+	public UIProcess ShowMainUI(bool p1, bool p2 = false)
 	{
-		if (_1 && m_closeSelfUIWhenClickOut != null)
+		if (p1 && m_closeSelfUIWhenClickOut != null)
 		{
 			m_closeSelfUIWhenClickOut.OpenUI();
 		}
 		ScrollRect scrollRect;
-		if (_1 && m_cardRecords.Count == 1)
+		if (p2 && m_cardRecords.Count == 1)
 		{
 			scrollRect = m_scrollViewSingle;
 		}
@@ -153,18 +153,18 @@ public class BattleCardHistoryUIController : UIControllerBase
 		{
 			scrollRect = ((m_cardRecords.Count > 4) ? m_scrollViewFixed : m_scrollViewAuto);
 		}
-		string text = (_1 ? "Close1" : "Close");
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(scrollRect.GetComponent<CommonUIStateController>(), _1 ? "Show" : text, false, true);
+		string text = (p2 ? "Close1" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(scrollRect.GetComponent<CommonUIStateController>(), p1 ? "Show" : text, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void RefreshUI(List<CardRecord> _1, bool _1 = false)
+	public void RefreshUI(List<CardRecord> p1, bool p2 = false)
 	{
 		m_charCardItemPool.Deactive();
 		m_spellCardItemPool.Deactive();
 		m_refinerSkillItemPool.Deactive();
 		m_fatigueDamageItemPool.Deactive();
-		m_cardRecords = _1;
+		m_cardRecords = p1;
 		if (m_cardRecords == null)
 		{
 			return;
@@ -172,7 +172,7 @@ public class BattleCardHistoryUIController : UIControllerBase
 		ScrollRect scrollRect = null;
 		GameObject gameObject = null;
 		_ = m_cardRecords.Count;
-		if (_1 && m_cardRecords.Count == 1)
+		if (p2 && m_cardRecords.Count == 1)
 		{
 			scrollRect = m_scrollViewSingle;
 			gameObject = m_scrollViewSingleRoot;
@@ -195,9 +195,9 @@ public class BattleCardHistoryUIController : UIControllerBase
 			{
 			case RecordType.RecordType_MonsterRefinerSpell:
 			{
-				bool _4 = false;
-				BattleCardHistoryRefinerSkillItem battleCardHistoryRefinerSkillItem = m_refinerSkillItemPool.Allocate(out _4, gameObject);
-				if (_4)
+				bool p5 = false;
+				BattleCardHistoryRefinerSkillItem battleCardHistoryRefinerSkillItem = m_refinerSkillItemPool.Allocate(out p5, gameObject);
+				if (p5)
 				{
 					battleCardHistoryRefinerSkillItem.SetLinkTextEvent(OnClickLinkText);
 				}
@@ -206,11 +206,11 @@ public class BattleCardHistoryUIController : UIControllerBase
 			}
 			case RecordType.RecordType_PlayCard:
 			{
-				bool _3 = false;
-				if (cardRecord.Card._0024SLA() == SouShenCardType.SouShenCardType_Spell)
+				bool p4 = false;
+				if (cardRecord.Card._0024ImA() == SouShenCardType.SouShenCardType_Spell)
 				{
-					BattleCardHistorySpellItem battleCardHistorySpellItem = m_spellCardItemPool.Allocate(out _3, gameObject);
-					if (_3)
+					BattleCardHistorySpellItem battleCardHistorySpellItem = m_spellCardItemPool.Allocate(out p4, gameObject);
+					if (p4)
 					{
 						battleCardHistorySpellItem.SetLinkTextEvent(OnClickLinkText);
 					}
@@ -218,14 +218,14 @@ public class BattleCardHistoryUIController : UIControllerBase
 				}
 				else
 				{
-					m_charCardItemPool.Allocate(out _3, gameObject).RefreshUI(cardRecord);
+					m_charCardItemPool.Allocate(out p4, gameObject).RefreshUI(cardRecord);
 				}
 				break;
 			}
 			case RecordType.RecordType_FatigueDamage:
 			{
-				bool _2 = false;
-				m_fatigueDamageItemPool.Allocate(out _2, gameObject).RefreshUI(cardRecord);
+				bool p3 = false;
+				m_fatigueDamageItemPool.Allocate(out p3, gameObject).RefreshUI(cardRecord);
 				break;
 			}
 			}
@@ -234,20 +234,20 @@ public class BattleCardHistoryUIController : UIControllerBase
 
 	private void HideAllScroll()
 	{
-		m_scrollViewAuto.SetActiveSafely(_1: false);
-		m_scrollViewFixed.SetActiveSafely(_1: false);
-		m_scrollViewSingle.SetActiveSafely(_1: false);
+		m_scrollViewAuto.SetActiveSafely(p2: false);
+		m_scrollViewFixed.SetActiveSafely(p2: false);
+		m_scrollViewSingle.SetActiveSafely(p2: false);
 	}
 
-	private void OnClickLinkText(string _1, string _1)
+	private void OnClickLinkText(string p1, string p2)
 	{
-		if (int.TryParse(_1, out var result))
+		if (int.TryParse(p2, out var result))
 		{
-			if (_1 == "skill")
+			if (p1 == "skill")
 			{
-				m_skillDetailUIController.UpdateSkillInfoWithId(result, SkillTypeEnum.PositiveSkill, _1: false);
+				m_skillDetailUIController.UpdateSkillInfoWithId(result, SkillTypeEnum.PositiveSkill, p3: false);
 			}
-			else if (_1 == "buff")
+			else if (p1 == "buff")
 			{
 				m_buffDetailUIController.UpdateAndShow(result);
 			}

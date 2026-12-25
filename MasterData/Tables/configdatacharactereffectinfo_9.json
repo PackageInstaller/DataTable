@@ -1,5 +1,10 @@
 [
   {
+    "ID": 104100011,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1041/Prefab/PlayEFx_1_Hero1041_Combat_AttackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
     "ID": 104100012,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1041/Prefab/PlayEFx_2_Hero1041_Combat_AttackRootMotion.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
@@ -527,10 +532,5 @@
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1043/Prefab/playEFx_1_Hero1043_buff03.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot",
     "IsFollow": true
-  },
-  {
-    "ID": 104400010,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1044/Prefab/playEFx_0_Hero1044_Combat_AttackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
   }
 ]

@@ -61,12 +61,12 @@ public sealed class NoviceMissionReceiveExtraRewardReq : IMessage<NoviceMissionR
 	}
 
 	[DebuggerNonUserCode]
-	public NoviceMissionReceiveExtraRewardReq(NoviceMissionReceiveExtraRewardReq _1)
+	public NoviceMissionReceiveExtraRewardReq(NoviceMissionReceiveExtraRewardReq p1)
 		: this()
 	{
-		GroupId_ = _1.GroupId_;
-		Point_ = _1.Point_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GroupId_ = p1.GroupId_;
+		Point_ = p1.Point_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class NoviceMissionReceiveExtraRewardReq : IMessage<NoviceMissionR
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as NoviceMissionReceiveExtraRewardReq);
+		return Equals(p1 as NoviceMissionReceiveExtraRewardReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(NoviceMissionReceiveExtraRewardReq _1)
+	public bool Equals(NoviceMissionReceiveExtraRewardReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (Point != _1.Point)
+		if (Point != p1.Point)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class NoviceMissionReceiveExtraRewardReq : IMessage<NoviceMissionR
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(GroupId);
 		}
 		if (Point != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Point);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Point);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class NoviceMissionReceiveExtraRewardReq : IMessage<NoviceMissionR
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(NoviceMissionReceiveExtraRewardReq _1)
+	public void MergeFrom(NoviceMissionReceiveExtraRewardReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GroupId != 0)
+			if (p1.GroupId != 0)
 			{
-				GroupId = _1.GroupId;
+				GroupId = p1.GroupId;
 			}
-			if (_1.Point != 0)
+			if (p1.Point != 0)
 			{
-				Point = _1.Point;
+				Point = p1.Point;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 16u:
-				Point = _1.ReadInt32();
+				Point = p1.ReadInt32();
 				break;
 			}
 		}

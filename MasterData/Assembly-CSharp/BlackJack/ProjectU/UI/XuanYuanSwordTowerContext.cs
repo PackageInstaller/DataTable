@@ -54,13 +54,13 @@ public class XuanYuanSwordTowerContext : MonoBehaviour
 		m_climbTimeline.SetCurStep(m_curAreaStep);
 	}
 
-	public void SetupTotalSteps(int _1)
+	public void SetupTotalSteps(int p1)
 	{
-		m_curAreaTotalSteps = ((_1 < 1) ? 1 : _1);
+		m_curAreaTotalSteps = ((p1 < 1) ? 1 : p1);
 	}
 
-	public void SetupCurStep(int _1)
+	public void SetupCurStep(int p1)
 	{
-		m_curAreaStep = Mathf.Clamp(_1, 0, m_curAreaTotalSteps);
+		m_curAreaStep = Mathf.Clamp(p1, 0, m_curAreaTotalSteps);
 	}
 }

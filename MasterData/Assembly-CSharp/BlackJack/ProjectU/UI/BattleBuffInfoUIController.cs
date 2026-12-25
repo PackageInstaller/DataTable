@@ -39,49 +39,49 @@ public class BattleBuffInfoUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void SetBuffInfo(Buf _1)
+	public void SetBuffInfo(Buf p1)
 	{
-		m_buffInfo = _1;
-		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1.BufId);
+		m_buffInfo = p1;
+		ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p1.BufId);
 		if (configDataActorBufInfo != null)
 		{
-			string arg = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
-			string arg2 = ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDescStrKey);
-			if (_1.StoreValue.m_isStoreValue)
+			string arg = ConfigDataUtils._0024Shb(configDataActorBufInfo.NameDescStrKey);
+			string arg2 = ConfigDataUtils._0024Shb(configDataActorBufInfo.BuffDescStrKey);
+			if (p1.StoreValue.m_isStoreValue)
 			{
-				arg2 = string.Format(ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDynamicDescStrKey), string.Empty, _1.StoreValue.m_storeValue1, _1.StoreValue.m_storeValue2, _1.StoreValue.m_storeValue3, _1.StoreValue.m_storeValue4, _1.StoreValue.m_storeValue5);
+				arg2 = string.Format(ConfigDataUtils._0024Shb(configDataActorBufInfo.BuffDynamicDescStrKey), string.Empty, p1.StoreValue.m_storeValue1, p1.StoreValue.m_storeValue2, p1.StoreValue.m_storeValue3, p1.StoreValue.m_storeValue4, p1.StoreValue.m_storeValue5);
 			}
-			m_descText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuffDescFormat), arg, arg2);
+			m_descText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_BuffDescFormat), arg, arg2);
 			if (BattleUtility.IsBuffLifeTimeInfinite(configDataActorBufInfo.LifeTime))
 			{
-				m_leftTimeText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PermanentBuffDescription);
+				m_leftTimeText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PermanentBuffDescription);
 			}
 			else
 			{
-				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnLeftDescFormat);
-				m_leftTimeText.text = string.Format(format, _1.LifeTime);
+				string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_TurnLeftDescFormat);
+				m_leftTimeText.text = string.Format(format, p1.LifeTime);
 			}
 			m_buffIcon.sprite = (string.IsNullOrEmpty(configDataActorBufInfo.Icon) ? null : ResourceManager.Instance.LoadAssetSync<Sprite>(configDataActorBufInfo.Icon));
-			string text = "Green";
+			string p2 = "Green";
 			if (configDataActorBufInfo.IconBackgroundType == IconBackgroundType.IconBackgroundType_Good)
 			{
-				text = "Blue";
+				p2 = "Blue";
 			}
 			else if (configDataActorBufInfo.IconBackgroundType == IconBackgroundType.IconBackgroundType_Bad)
 			{
-				text = "Red";
+				p2 = "Red";
 			}
 			else if (configDataActorBufInfo.IconBackgroundType == IconBackgroundType.IconBackgroundType_Other || configDataActorBufInfo.IconBackgroundType == IconBackgroundType.IconBackgroundType_Special)
 			{
-				text = "Other";
+				p2 = "Other";
 			}
-			m_buffBg.SetToUIStateExtra(text);
+			m_buffBg.SetToUIStateExtra(p2);
 			if (m_buffLine != null)
 			{
-				m_buffLine.SetToUIStateExtra(text);
+				m_buffLine.SetToUIStateExtra(p2);
 			}
-			m_buffNum.text = ((_1.Level <= 1) ? "" : _1.Level.ToString());
-			gameObject.SetActiveSafely(_1: true);
+			m_buffNum.text = ((p1.Level <= 1) ? "" : p1.Level.ToString());
+			gameObject.SetActiveSafely(p2: true);
 			bool flag = configDataActorBufInfo.OtherBuffFlag || (!configDataActorBufInfo.OtherBuffFlag && configDataActorBufInfo.CanBeDispersed && (configDataActorBufInfo.Categories.ContainsForBufCategory(BufCategory.BufCategory_Enhance) || configDataActorBufInfo.Categories.ContainsForBufCategory(BufCategory.BufCategory_Weak)));
 			m_buffLine.SetActiveSafely(!flag);
 		}

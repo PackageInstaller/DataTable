@@ -15,9 +15,9 @@ public class ArenaOpponentRevengeViewNetTask : ArenaNetTask
 
 	public int m_arenaBattleMapId;
 
-	public ArenaOpponentRevengeViewNetTask(ulong _1)
+	public ArenaOpponentRevengeViewNetTask(ulong p1)
 	{
-		m_instanceId = _1;
+		m_instanceId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -38,12 +38,12 @@ public class ArenaOpponentRevengeViewNetTask : ArenaNetTask
 		m_playerContext.EventOnArenaRevengeOpponentGetAck -= ArenaOpponentViewOnMessageAck;
 	}
 
-	private void ArenaOpponentViewOnMessageAck(int _1, ArenaPlayerSimpleInfo _1, List<CharInstanceInfo> _1, int _1, int _1)
+	private void ArenaOpponentViewOnMessageAck(int p1, ArenaPlayerSimpleInfo p2, List<CharInstanceInfo> p3, int p4, int p5)
 	{
-		m_charInsInfos = _1;
-		m_arenaPlayerSimpleInfo = _1;
-		m_battlePower = _1;
-		m_arenaBattleMapId = _1;
-		OnMessageAck(_1);
+		m_charInsInfos = p3;
+		m_arenaPlayerSimpleInfo = p2;
+		m_battlePower = p4;
+		m_arenaBattleMapId = p5;
+		OnMessageAck(p1);
 	}
 }

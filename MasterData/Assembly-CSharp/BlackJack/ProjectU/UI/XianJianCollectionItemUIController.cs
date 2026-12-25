@@ -53,23 +53,23 @@ public class XianJianCollectionItemUIController : UIControllerBase
 		SetButtonClickListener("m_button", OnClick);
 	}
 
-	public void UpdateItem(ConfigDataCollectionInfo _1, bool _1)
+	public void UpdateItem(ConfigDataCollectionInfo p1, bool p2)
 	{
-		CollectionId = _1.ID;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
-		bool flag = !PlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_CollectionItem, CollectionId);
-		IsEmpty = !_1;
+		CollectionId = p1.ID;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.ItemId);
+		bool flag = !PlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_CollectionItem, CollectionId);
+		IsEmpty = !p2;
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		string text;
+		string p3;
 		if (IsEmpty)
 		{
-			text = "Empty";
+			p3 = "Empty";
 		}
 		else
 		{
-			text = (flag ? "New" : "Normal");
+			p3 = (flag ? "New" : "Normal");
 		}
-		m_stateCtrl.SetToUIStateExtra(text, false, false);
+		m_stateCtrl.SetToUIStateExtra(p3, p2: false, p3: false);
 		UpdateReward();
 	}
 
@@ -77,44 +77,44 @@ public class XianJianCollectionItemUIController : UIControllerBase
 	{
 		ConfigDataCollectionInfo configDataCollectionInfo = ConfigDataLoader.Instance.GetConfigDataCollectionInfo(CollectionId);
 		ConfigDataDropGroupInfo configDataDropGroupInfo = ConfigDataLoader.Instance.GetConfigDataDropGroupInfo(configDataCollectionInfo.Reward);
-		int  = 0;
-		if (PlayerContext.GamePlayer._0024PgD(CollectionId, out ) && configDataDropGroupInfo != null)
+		int p = 0;
+		if (PlayerContext.GamePlayer._0024RhD(CollectionId, out p) && configDataDropGroupInfo != null)
 		{
 			ItemInfo itemInfo = ConfigDataLoader.Instance.GetConfigDataDropRewardInfo(configDataDropGroupInfo.ConstantDropIds.get_Item(0)).DropRewards.get_Item(0);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);
-			m_reward.SetActiveSafely(_1: true);
+			m_reward.SetActiveSafely(p2: true);
 			m_rewardImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			m_rewardText.SetActiveSafely(_1: false);
+			m_rewardText.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_reward.SetActiveSafely(_1: false);
+			m_reward.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void RegisterItemClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemClickEvent(Action<UIControllerBase> p1)
 	{
-		EventOnClick += _1;
+		EventOnClick += p1;
 	}
 
-	public void SetSelected(bool _1)
+	public void SetSelected(bool p1)
 	{
 		if (!IsEmpty)
 		{
-			m_selectedImage.SetActiveSafely(_1);
-			if (_1)
+			m_selectedImage.SetActiveSafely(p1);
+			if (p1)
 			{
-				PlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_CollectionItem, CollectionId);
-				m_stateCtrl.SetToUIStateExtra("Normal", false, false);
+				PlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_CollectionItem, CollectionId);
+				m_stateCtrl.SetToUIStateExtra("Normal", p2: false, p3: false);
 			}
 		}
 	}
 
-	private void OnClick(UIControllerBase _1)
+	private void OnClick(UIControllerBase p1)
 	{
 		if (EventOnClick != null)
 		{
-			EventOnClick(_1);
+			EventOnClick(p1);
 		}
 	}
 }

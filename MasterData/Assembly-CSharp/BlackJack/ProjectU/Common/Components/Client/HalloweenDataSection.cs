@@ -5,11 +5,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class HalloweenDataSection : HalloweenDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		HalloweenDataSectionNtf halloweenDataSectionNtf = _1 as HalloweenDataSectionNtf;
-		_0024Kcb((ushort)halloweenDataSectionNtf.Version, (ushort)halloweenDataSectionNtf.Version);
+		HalloweenDataSectionNtf halloweenDataSectionNtf = p1 as HalloweenDataSectionNtf;
+		_0024PCb((ushort)halloweenDataSectionNtf.Version, (ushort)halloweenDataSectionNtf.Version);
 		halloweenDataSectionNtf.CompletedLevelIds.ForEach((int item) =>
 		{
 			CompletedLevelIds.Add(item);

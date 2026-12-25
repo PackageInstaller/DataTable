@@ -43,49 +43,49 @@ public class OPATItemSevenDayUIController_V2 : UIControllerBase
 		component.localScale = vector;
 	}
 
-	public void Init(Action<int, GameObject> _1)
+	public void Init(Action<int, GameObject> p1)
 	{
 		EventOnItemClick = null;
-		EventOnItemClick = _1;
+		EventOnItemClick = p1;
 	}
 
-	public void UpdateItem(int _1, ILBOperationalActivityBase _1, ActivityParam _1, int _1)
+	public void UpdateItem(int p1, ILBOperationalActivityBase p2, ActivityParam p3, int p4)
 	{
-		m_index = _1;
+		m_index = p1;
 		List<ItemInfo> list = new List<ItemInfo>();
-		UIUtility.AddItemInfoToListByDropGroup(_1, list);
+		UIUtility.AddItemInfoToListByDropGroup(p4, list);
 		m_stateCtrl.SetToUIStateExtra("Blue");
 		if (list.Count > 0)
 		{
 			m_itemCtrl.SetItemInfo(list.get_Item(0));
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(list.get_Item(0).ItemId);
 			CommonUIStateController stateCtrl = m_stateCtrl;
-			string text;
-			if (_1.P2 == 1)
+			string p5;
+			if (p3.P2 == 1)
 			{
-				text = "Award";
+				p5 = "Award";
 			}
 			else
 			{
-				text = ((configDataItemInfo.Rarity == Rarity.Rarity_SSR || configDataItemInfo.Rarity == Rarity.Rarity_LLR) ? "Yellow" : "Blue");
+				p5 = ((configDataItemInfo.Rarity == Rarity.Rarity_SSR || configDataItemInfo.Rarity == Rarity.Rarity_LLR) ? "Yellow" : "Blue");
 			}
-			stateCtrl.SetToUIStateExtra(text);
+			stateCtrl.SetToUIStateExtra(p5);
 		}
-		m_dayText.SetTextSafely(_1.P1);
-		bool flag = OperateActivityUIUtil.CanMissionGetReward(_1, _1);
-		if (OperateActivityUIUtil.GetMissionStatus(_1, _1) == OperationalActivityMissionStatus.GetReward)
+		m_dayText.SetTextSafely(p3.P1);
+		bool flag = OperateActivityUIUtil.CanMissionGetReward(p2, p3);
+		if (OperateActivityUIUtil.GetMissionStatus(p2, p3) == OperationalActivityMissionStatus.GetReward)
 		{
 			m_getStateCtrl.SetToUIStateExtra("Reached");
-			m_itemCtrl.SetDark(_1: true);
+			m_itemCtrl.SetDark(p1: true);
 		}
 		else
 		{
 			m_getStateCtrl.SetToUIStateExtra(flag ? "Claimed" : "NotReached");
-			m_itemCtrl.SetDark(_1: false);
+			m_itemCtrl.SetDark(p1: false);
 		}
 	}
 
-	private void OnItemIconClick(UIControllerBase _1)
+	private void OnItemIconClick(UIControllerBase p1)
 	{
 		if (EventOnItemClick != null)
 		{

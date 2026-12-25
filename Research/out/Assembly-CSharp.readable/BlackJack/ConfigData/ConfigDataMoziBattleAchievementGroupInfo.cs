@@ -1,0 +1,220 @@
+using System;
+using System.Diagnostics;
+using Google.Protobuf;
+using Google.Protobuf.Collections;
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+[Serializable]
+public sealed class ConfigDataMoziBattleAchievementGroupInfo : IMessage<ConfigDataMoziBattleAchievementGroupInfo>, IMessage, IEquatable<ConfigDataMoziBattleAchievementGroupInfo>, IDeepCloneable<ConfigDataMoziBattleAchievementGroupInfo>
+{
+	private static readonly MessageParser<ConfigDataMoziBattleAchievementGroupInfo> _parser = new MessageParser<ConfigDataMoziBattleAchievementGroupInfo>(() => new ConfigDataMoziBattleAchievementGroupInfo());
+
+	private UnknownFieldSet _unknownFields;
+
+	public const int IDFieldNumber = 2;
+
+	private int ID_;
+
+	public const int BattleAchievementListFieldNumber = 3;
+
+	private static readonly FieldCodec<int> _repeated_BattleAchievementList_codec = FieldCodec.ForInt32(26u);
+
+	private RepeatedField<int> BattleAchievementList_ = CommonFields.DefaultInts;
+
+	[DebuggerNonUserCode]
+	public static MessageParser<ConfigDataMoziBattleAchievementGroupInfo> Parser => _parser;
+
+	[DebuggerNonUserCode]
+	public static MessageDescriptor Descriptor => ConfigDataMoziBattleAchievementGroupInfoReflection.Descriptor.MessageTypes.get_Item(0);
+
+	[DebuggerNonUserCode]
+	MessageDescriptor IMessage.Descriptor => Descriptor;
+
+	[DebuggerNonUserCode]
+	public int ID
+	{
+		get
+		{
+			return ID_;
+		}
+		set
+		{
+			ID_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public RepeatedField<int> BattleAchievementList => BattleAchievementList_;
+
+	[DebuggerNonUserCode]
+	public ConfigDataMoziBattleAchievementGroupInfo()
+	{
+	}
+
+	[DebuggerNonUserCode]
+	public ConfigDataMoziBattleAchievementGroupInfo(ConfigDataMoziBattleAchievementGroupInfo p1)
+		: this()
+	{
+		ID_ = p1.ID_;
+		BattleAchievementList_ = p1.BattleAchievementList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public ConfigDataMoziBattleAchievementGroupInfo Clone()
+	{
+		return new ConfigDataMoziBattleAchievementGroupInfo(this);
+	}
+
+	[DebuggerNonUserCode]
+	public override bool Equals(object p1)
+	{
+		return Equals(p1 as ConfigDataMoziBattleAchievementGroupInfo);
+	}
+
+	[DebuggerNonUserCode]
+	public bool Equals(ConfigDataMoziBattleAchievementGroupInfo p1)
+	{
+		if (p1 == null)
+		{
+			return false;
+		}
+		if (p1 == this)
+		{
+			return true;
+		}
+		if (ID != p1.ID)
+		{
+			return false;
+		}
+		if (!BattleAchievementList_.Equals(p1.BattleAchievementList_))
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, p1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public override int GetHashCode()
+	{
+		int num = 1;
+		if (ID != 0)
+		{
+			num ^= ID.GetHashCode();
+		}
+		num ^= BattleAchievementList_.GetHashCode();
+		if (_unknownFields != null)
+		{
+			num ^= _unknownFields.GetHashCode();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public override string ToString()
+	{
+		return JsonFormatter.ToDiagnosticString(this);
+	}
+
+	[DebuggerNonUserCode]
+	public void WriteTo(CodedOutputStream p1)
+	{
+		if (ID != 0)
+		{
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
+		}
+		BattleAchievementList_.WriteTo(p1, _repeated_BattleAchievementList_codec);
+		if (_unknownFields != null)
+		{
+			_unknownFields.WriteTo(p1);
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public int CalculateSize()
+	{
+		int num = 0;
+		if (ID != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeInt32Size(ID);
+		}
+		num += BattleAchievementList_.CalculateSize(_repeated_BattleAchievementList_codec);
+		if (_unknownFields != null)
+		{
+			num += _unknownFields.CalculateSize();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(ConfigDataMoziBattleAchievementGroupInfo p1)
+	{
+		if (p1 == null)
+		{
+			return;
+		}
+		if (p1.ID != 0)
+		{
+			ID = p1.ID;
+		}
+		if (BattleAchievementList_ == CommonFields.DefaultInts)
+		{
+			BattleAchievementList_ = CommonFields.TempInts;
+			BattleAchievementList_.Add(p1.BattleAchievementList_);
+			if (BattleAchievementList_.Count != 0)
+			{
+				CommonFields.TempInts = new RepeatedField<int>();
+			}
+			else
+			{
+				BattleAchievementList_ = CommonFields.DefaultInts;
+			}
+		}
+		else
+		{
+			BattleAchievementList_.Add(p1.BattleAchievementList_);
+		}
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(CodedInputStream p1)
+	{
+		uint num;
+		while ((num = p1.ReadTag()) != 0)
+		{
+			switch (num)
+			{
+			default:
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
+				break;
+			case 16u:
+				ID = p1.ReadInt32();
+				break;
+			case 24u:
+			case 26u:
+				if (BattleAchievementList_ == CommonFields.DefaultInts)
+				{
+					BattleAchievementList_ = CommonFields.TempInts;
+					BattleAchievementList_.AddEntriesFrom(p1, _repeated_BattleAchievementList_codec);
+					if (BattleAchievementList_.Count != 0)
+					{
+						CommonFields.TempInts = new RepeatedField<int>();
+					}
+					else
+					{
+						BattleAchievementList_ = CommonFields.DefaultInts;
+					}
+				}
+				else
+				{
+					BattleAchievementList_.AddEntriesFrom(p1, _repeated_BattleAchievementList_codec);
+				}
+				break;
+			}
+		}
+	}
+}

@@ -92,19 +92,19 @@ public class CommandLineCore : MonoBehaviour
 		}
 	}
 
-	public void RunCommand(string[] _1)
+	public void RunCommand(string[] p1)
 	{
 		try
 		{
 			if (focusedModule == "")
 			{
-				string text = _1[0].ToLower();
+				string text = p1[0].ToLower();
 				switch (text)
 				{
 				case "help":
 				case "h":
 				case "-h":
-					ShowHelp(_1);
+					ShowHelp(p1);
 					break;
 				case "modules":
 				case "m":
@@ -124,31 +124,31 @@ public class CommandLineCore : MonoBehaviour
 					ResetWindow();
 					break;
 				case "focus":
-					if (_1.Length > 1)
+					if (p1.Length > 1)
 					{
-						SetFocus(_1[1].ToLower());
+						SetFocus(p1[1].ToLower());
 					}
 					break;
 				case "alpha":
-					window.GetComponent<CanvasGroup>().alpha = float.Parse(_1[1]);
+					window.GetComponent<CanvasGroup>().alpha = float.Parse(p1[1]);
 					break;
 				default:
-					if (_1.Length > 1 && moduleNames.Contains(text))
+					if (p1.Length > 1 && moduleNames.Contains(text))
 					{
-						SendCommandTo(text, "Execute", _1);
+						SendCommandTo(text, "Execute", p1);
 					}
 					else
 					{
-						SendCommandToAllModules("Execute", _1);
+						SendCommandToAllModules("Execute", p1);
 					}
 					break;
 				}
 			}
-			else if (_1[0].ToLower() == "focus")
+			else if (p1[0].ToLower() == "focus")
 			{
-				if (_1.Length > 1)
+				if (p1.Length > 1)
 				{
-					SetFocus(_1[1].ToLower());
+					SetFocus(p1[1].ToLower());
 				}
 				else if (!preventUnfocus)
 				{
@@ -157,11 +157,11 @@ public class CommandLineCore : MonoBehaviour
 			}
 			else
 			{
-				string[] array = new string[_1.Length + 1];
+				string[] array = new string[p1.Length + 1];
 				array[0] = "";
 				for (int i = 1; i < array.Length; i++)
 				{
-					array[i] = _1[i - 1];
+					array[i] = p1[i - 1];
 				}
 				SendCommandTo(focusedModule, "Execute", array);
 			}
@@ -172,18 +172,18 @@ public class CommandLineCore : MonoBehaviour
 		}
 	}
 
-	public void ShowHelp(string[] _1)
+	public void ShowHelp(string[] p1)
 	{
-		if (_1.Length > 1)
+		if (p1.Length > 1)
 		{
-			SendCommandTo(_1[1].ToLower(), "help", _1);
+			SendCommandTo(p1[1].ToLower(), "help", p1);
 			return;
 		}
 		Print("help: show this message\nmodules: List the code of all the modules running\nhelp moduleCode: show the help message of the module specified\nhide: Hide the CLIU window\nexit: Exit the entire application/game\nclear: Clear all the text on the output\nreset: Returns the CLIU window to its initial position\nfocus moduleCode: specify a module so only its commands can be executed (even Core commands won’t run). Enter focus again to return to the normal CLIU behaviour.\nalpha value: sets the transparency of the window");
 		Print("Be sure to check the documentation PDF if you need more help.");
 	}
 
-	public static void Print(string _1)
+	public static void Print(string p1)
 	{
 		GameObject gameObject = GameObject.Find("CLIU-InputField");
 		if (gameObject != null)
@@ -191,16 +191,16 @@ public class CommandLineCore : MonoBehaviour
 			CommandLineInputField component = gameObject.GetComponent<CommandLineInputField>();
 			if (component != null)
 			{
-				component.PrintOutputOnView(_1);
+				component.PrintOutputOnView(p1);
 			}
 		}
 		if (PrintAction != null)
 		{
-			PrintAction(_1, string.Empty);
+			PrintAction(p1, string.Empty);
 		}
 	}
 
-	public static void Print(string _1, string _1)
+	public static void Print(string p1, string p2)
 	{
 		GameObject gameObject = GameObject.Find("CLIU-InputField");
 		if (gameObject != null)
@@ -208,37 +208,37 @@ public class CommandLineCore : MonoBehaviour
 			CommandLineInputField component = gameObject.GetComponent<CommandLineInputField>();
 			if (component != null)
 			{
-				component.PrintColoredOutputOnView(_1, _1);
+				component.PrintColoredOutputOnView(p1, p2);
 			}
 		}
 		if (PrintAction != null)
 		{
-			PrintAction(_1, _1);
+			PrintAction(p1, p2);
 		}
 	}
 
-	public static void PrintError(string _1)
+	public static void PrintError(string p1)
 	{
-		Print(_1, "#ff0000ff");
+		Print(p1, "#ff0000ff");
 	}
 
-	public static void PrintWarning(string _1)
+	public static void PrintWarning(string p1)
 	{
-		Print(_1, "#ffff00ff");
+		Print(p1, "#ffff00ff");
 	}
 
-	public static void PrintSuccess(string _1)
+	public static void PrintSuccess(string p1)
 	{
-		Print(_1, "#008000ff");
+		Print(p1, "#008000ff");
 	}
 
-	public static string StringWithSpaces(string[] _1, int _1)
+	public static string StringWithSpaces(string[] p1, int p2)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		for (int i = _1; i < _1.Length; i++)
+		for (int i = p2; i < p1.Length; i++)
 		{
-			stringBuilder.Append(_1[i]);
-			if (i + 1 < _1.Length)
+			stringBuilder.Append(p1[i]);
+			if (i + 1 < p1.Length)
 			{
 				stringBuilder.Append(" ");
 			}
@@ -246,9 +246,9 @@ public class CommandLineCore : MonoBehaviour
 		return stringBuilder.ToString();
 	}
 
-	public static string StringWithPipes(string _1)
+	public static string StringWithPipes(string p1)
 	{
-		return _1.Replace('|', ' ');
+		return p1.Replace('|', ' ');
 	}
 
 	public void ResetSettings()
@@ -287,13 +287,13 @@ public class CommandLineCore : MonoBehaviour
 		Print("Modules loaded: " + stringBuilder.ToString());
 	}
 
-	private void SendCommandToAllModules(string _1, string[] _1)
+	private void SendCommandToAllModules(string p1, string[] p2)
 	{
-		string[] array = new string[_1.Length + 1];
+		string[] array = new string[p2.Length + 1];
 		array[0] = "";
 		for (int i = 1; i < array.Length; i++)
 		{
-			array[i] = _1[i - 1];
+			array[i] = p2[i - 1];
 		}
 		for (int j = 0; j < commandLineModules.Length; j++)
 		{
@@ -301,13 +301,13 @@ public class CommandLineCore : MonoBehaviour
 		}
 	}
 
-	private void SendCommandTo(string _1, string _1, string[] _1)
+	private void SendCommandTo(string p1, string p2, string[] p3)
 	{
 		for (int i = 0; i < commandLineModules.Length; i++)
 		{
-			if (moduleNames.get_Item(i) == _1)
+			if (moduleNames.get_Item(i) == p1)
 			{
-				commandLineModules[i].Execute(_1);
+				commandLineModules[i].Execute(p3);
 				i = commandLineModules.Length;
 			}
 		}
@@ -366,8 +366,8 @@ public class CommandLineCore : MonoBehaviour
 		UnityEngine.Object[] array = new UnityEngine.Object[list.Count];
 		for (int i = 0; i < list.Count; i++)
 		{
-			string text = list.get_Item(i);
-			array[i] = ResourceManager.Instance.LoadAssetSync<GameObject>(text);
+			string p = list.get_Item(i);
+			array[i] = ResourceManager.Instance.LoadAssetSync<GameObject>(p);
 		}
 		return array;
 	}
@@ -410,14 +410,14 @@ public class CommandLineCore : MonoBehaviour
 		window.transform.position = initPos;
 	}
 
-	private void SetFocus(string _1)
+	private void SetFocus(string p1)
 	{
-		if (moduleNames.Contains(_1))
+		if (moduleNames.Contains(p1))
 		{
-			focusedModule = _1.ToLower();
+			focusedModule = p1.ToLower();
 			if (showFocusedModule)
 			{
-				placeholderText.text = "Focused Module: " + _1.ToLower();
+				placeholderText.text = "Focused Module: " + p1.ToLower();
 			}
 		}
 		else

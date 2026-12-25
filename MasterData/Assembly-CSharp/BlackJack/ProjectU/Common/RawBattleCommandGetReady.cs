@@ -5,30 +5,30 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandGetReady : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private long _0024nGA;
+	private long _0024fhA;
 
 	public long GetReadyTime
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024nGA;
+			return _0024fhA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024nGA = value;
+			_0024fhA = value;
 		}
 	}
 
-	public RawBattleCommandGetReady(ControllerId _1, long _1)
-		: base(_1, BattleCommandType.GetReady)
+	public RawBattleCommandGetReady(ControllerId p1, long p2)
+		: base(p1, BattleCommandType.GetReady)
 	{
-		GetReadyTime = _1;
+		GetReadyTime = p2;
 	}
 
-	public void _0024CIb(long _1)
+	public void _0024Ijb(long p1)
 	{
-		GetReadyTime = _1;
+		GetReadyTime = p1;
 	}
 }

@@ -6,7 +6,7 @@ public class ChasmDataSectionBase : DataSection
 {
 	public Dictionary<int, SelfChasmInfo> m_chasm = new Dictionary<int, SelfChasmInfo>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_Chasm;
 	}

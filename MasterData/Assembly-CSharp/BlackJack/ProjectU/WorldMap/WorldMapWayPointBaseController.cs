@@ -62,10 +62,10 @@ public class WorldMapWayPointBaseController : PrefabControllerBase, IPointerClic
 
 	protected ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public static WorldMapWayPointBaseController CreateWayPoint(WayPointInfo _1, WorldMapWayPointDes _1, WorldMapRegionController _1)
+	public static WorldMapWayPointBaseController CreateWayPoint(WayPointInfo p1, WorldMapWayPointDes p2, WorldMapRegionController p3)
 	{
 		WorldMapWayPointBaseController worldMapWayPointBaseController = null;
-		ConfigDataWayPointInfo configDataWayPointInfo = ConfigDataLoader.Instance.GetConfigDataWayPointInfo(_1.m_id);
+		ConfigDataWayPointInfo configDataWayPointInfo = ConfigDataLoader.Instance.GetConfigDataWayPointInfo(p1.m_id);
 		if (configDataWayPointInfo == null)
 		{
 			Debug.LogError("in CreateWayPoint error , get window error !");
@@ -77,21 +77,21 @@ public class WorldMapWayPointBaseController : PrefabControllerBase, IPointerClic
 			GameObject gameObject = GameObjectInstanteUtil.Instantiate(resource);
 			gameObject.name = gameObject.name.Replace("(Clone)", "");
 			worldMapWayPointBaseController = GameObjectUtility.AddControllerToGameObject<WorldMapWayPointBaseController>(gameObject);
-			worldMapWayPointBaseController.transform.SetParent(_1.transform, worldPositionStays: false);
+			worldMapWayPointBaseController.transform.SetParent(p2.transform, worldPositionStays: false);
 			worldMapWayPointBaseController.transform.localPosition = Vector3.zero;
 			worldMapWayPointBaseController.transform.localScale = Vector3.one;
 			worldMapWayPointBaseController.transform.localRotation = Quaternion.identity;
-			worldMapWayPointBaseController.m_des = _1;
-			worldMapWayPointBaseController.Initialize(_1, _1);
+			worldMapWayPointBaseController.m_des = p2;
+			worldMapWayPointBaseController.Initialize(p1, p3);
 		}
 		return worldMapWayPointBaseController;
 	}
 
-	public virtual void Initialize(WayPointInfo _1, WorldMapRegionController _1)
+	public virtual void Initialize(WayPointInfo p1, WorldMapRegionController p2)
 	{
-		m_wayPointInfo = _1;
+		m_wayPointInfo = p1;
 		m_configInfo = ConfigDataLoader.Instance.GetConfigDataWayPointInfo(m_wayPointInfo.m_id);
-		m_regionCtrl = _1;
+		m_regionCtrl = p2;
 		WayPointCtrlType = WayPointCtrlType.Normal;
 		m_collider = GetComponentInChildren<Collider>(includeInactive: true);
 		InitWayPointClick();
@@ -103,30 +103,30 @@ public class WorldMapWayPointBaseController : PrefabControllerBase, IPointerClic
 		m_spRenderArr = GetComponentsInChildren<SpriteRenderer>(includeInactive: true);
 		m_meshRenderArr = GetComponentsInChildren<MeshRenderer>(includeInactive: true);
 		UIUtility.SetSortingOrder(gameObject, -2);
-		SetStatus(_1.m_state);
+		SetStatus(p1.m_state);
 		m_direction = Quaternion.FromToRotation(new Vector3(0f, 0f, 1f), m_normal);
 	}
 
-	public void UpdateInfoView(WayPointInfo _1)
+	public void UpdateInfoView(WayPointInfo p1)
 	{
-		m_wayPointInfo = _1;
+		m_wayPointInfo = p1;
 		m_configInfo = ConfigDataLoader.Instance.GetConfigDataWayPointInfo(m_wayPointInfo.m_id);
-		SetStatus(_1.m_state);
+		SetStatus(p1.m_state);
 	}
 
-	public virtual void SetStatus(WayPointState _1)
+	public virtual void SetStatus(WayPointState p1)
 	{
-		m_state = _1;
+		m_state = p1;
 		bool flag = m_state != WayPointState.Hide;
 		if (m_configInfo.WayPointType == WayPointType.WayPointType_Fortuitous)
 		{
 			if ((WorldMapUtil.GetHappeningEventIdOnWayPoint(m_configInfo.ID) > 0) & flag)
 			{
-				SetWayPointActice(_1: true);
+				SetWayPointActice(p1: true);
 			}
 			else
 			{
-				SetWayPointActice(_1: false);
+				SetWayPointActice(p1: false);
 			}
 		}
 		else
@@ -137,20 +137,20 @@ public class WorldMapWayPointBaseController : PrefabControllerBase, IPointerClic
 		UpdateSpecialShow();
 	}
 
-	public void SetCanClick(bool _1)
+	public void SetCanClick(bool p1)
 	{
 		if ((bool)m_collider)
 		{
-			m_collider.enabled = _1;
+			m_collider.enabled = p1;
 		}
 	}
 
-	public void SetColor(Color _1)
+	public void SetColor(Color p1)
 	{
 		SpriteRenderer[] spRenderArr = m_spRenderArr;
 		for (int i = 0; i < spRenderArr.Length; i++)
 		{
-			spRenderArr[i].color = _1;
+			spRenderArr[i].color = p1;
 		}
 	}
 
@@ -158,42 +158,42 @@ public class WorldMapWayPointBaseController : PrefabControllerBase, IPointerClic
 	{
 		if (m_configInfo.WayPointType == WayPointType.WayPointType_Empty)
 		{
-			SetCanClick(_1: false);
+			SetCanClick(p1: false);
 		}
 		else
 		{
-			SetCanClick(_1: true);
+			SetCanClick(p1: true);
 		}
 	}
 
-	protected void SetWayPointActice(bool _1)
+	protected void SetWayPointActice(bool p1)
 	{
-		m_isShow = _1;
+		m_isShow = p1;
 		SpriteRenderer[] spRenderArr = m_spRenderArr;
 		for (int i = 0; i < spRenderArr.Length; i++)
 		{
-			spRenderArr[i].enabled = _1;
+			spRenderArr[i].enabled = p1;
 		}
 		MeshRenderer[] meshRenderArr = m_meshRenderArr;
 		for (int i = 0; i < meshRenderArr.Length; i++)
 		{
-			meshRenderArr[i].enabled = _1;
+			meshRenderArr[i].enabled = p1;
 		}
 		if (m_collider != null)
 		{
-			m_collider.enabled = _1;
+			m_collider.enabled = p1;
 		}
 	}
 
-	public virtual void OnPointerClick(PointerEventData _1)
+	public virtual void OnPointerClick(PointerEventData p1)
 	{
 		if (m_wayPointInfo != null && m_wayPointInfo.m_state >= WayPointState.Display && m_isShow)
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.WolrdMap_OnRoadPointClick, m_wayPointInfo);
+			Singleton<EventManager>.Instance._0024BOb(EventID.WolrdMap_OnRoadPointClick, m_wayPointInfo);
 		}
 	}
 
-	public void ShowOrHidePositionText(bool _1)
+	public void ShowOrHidePositionText(bool p1)
 	{
 		if (m_textMesh == null)
 		{
@@ -210,7 +210,7 @@ public class WorldMapWayPointBaseController : PrefabControllerBase, IPointerClic
 			m_textMesh.color = Color.black;
 			m_textMesh.text = WayPointInfo.m_id.ToString();
 		}
-		m_textMesh.SetActiveSafely(_1);
+		m_textMesh.SetActiveSafely(p1);
 	}
 
 	protected virtual void UpdateSpecialShow()
@@ -232,7 +232,7 @@ public class WorldMapWayPointBaseController : PrefabControllerBase, IPointerClic
 			if (cityEffectId != 0 && m_regionCtrl.GetRelateDescById(m_wayPointInfo.m_id) == null)
 			{
 				float y = (float)configDataWayPointSpecialShow.CityEffectSmallHeight / 100f;
-				m_praticleTransform = Singleton<ParticleManager>.Instance._0024BOb(new EfxOptions
+				m_praticleTransform = Singleton<ParticleManager>.Instance._0024Hpb(new EfxOptions
 				{
 					EfxId = cityEffectId,
 					Offset = new Vector3(0f, y, 0f),
@@ -246,7 +246,7 @@ public class WorldMapWayPointBaseController : PrefabControllerBase, IPointerClic
 	{
 		if (m_praticleTransform != null)
 		{
-			Singleton<ParticleManager>.Instance._0024COb(m_praticleTransform);
+			Singleton<ParticleManager>.Instance._0024Ipb(m_praticleTransform);
 			m_praticleTransform = null;
 		}
 	}
@@ -265,15 +265,15 @@ public class WorldMapWayPointBaseController : PrefabControllerBase, IPointerClic
 		}
 		else if (m_state == WayPointState.Completed)
 		{
-			IPointNode pointNode = m_playerContext.GamePlayer._0024jWD(m_wayPointInfo.m_id);
+			IPointNode pointNode = m_playerContext.GamePlayer._0024lXD(m_wayPointInfo.m_id);
 			if (pointNode != null)
 			{
 				int num = 0;
-				foreach (IPointEvent item in pointNode._0024wME())
+				foreach (IPointEvent item in pointNode._0024NoE())
 				{
-					if (item._0024kME(0))
+					if (item._0024BoE(0))
 					{
-						num = Math.Max(item._0024LME().EventId, num);
+						num = Math.Max(item._0024doE().EventId, num);
 					}
 				}
 				ConfigDataWayPointEventInfo configDataWayPointEventInfo2 = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(num);

@@ -13,10 +13,10 @@ public class GetFreeLinearGiftRewardNetTask : NetWorkTaskBase
 
 	public List<BagItem> m_rewardList { get; private set; }
 
-	public GetFreeLinearGiftRewardNetTask(ulong _1, int _1)
+	public GetFreeLinearGiftRewardNetTask(ulong p1, int p2)
 	{
-		m_instanceId = _1;
-		m_giftId = _1;
+		m_instanceId = p1;
+		m_giftId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -47,10 +47,10 @@ public class GetFreeLinearGiftRewardNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnActivityGetFreeLinearGiftRewardsAck(int _1, ulong _1, int _1, List<BagItem> _1)
+	private void OnActivityGetFreeLinearGiftRewardsAck(int p1, ulong p2, int p3, List<BagItem> p4)
 	{
-		Result = _1;
-		m_rewardList = _1;
+		Result = p1;
+		m_rewardList = p4;
 		OnTransactionComplete();
 	}
 }

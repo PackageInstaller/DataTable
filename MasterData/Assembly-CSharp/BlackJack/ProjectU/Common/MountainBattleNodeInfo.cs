@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class MountainBattleNodeInfo : MountainNodeInfo
 {
 	[CompilerGenerated]
-	private int _0024FKA;
+	private int _0024YKA;
 
 	[CompilerGenerated]
-	private int _0024gKA;
+	private int _0024zKA;
 
 	public int BattleAssistId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024FKA;
+			return _0024YKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FKA = value;
+			_0024YKA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class MountainBattleNodeInfo : MountainNodeInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gKA;
+			return _0024zKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gKA = value;
+			_0024zKA = value;
 		}
 	}
 }

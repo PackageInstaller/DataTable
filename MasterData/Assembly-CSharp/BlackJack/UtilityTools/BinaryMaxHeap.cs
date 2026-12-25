@@ -13,26 +13,26 @@ public class BinaryMaxHeap<T> : IMaxHeap<T> where T : IComparable<T>
 
 	public bool IsEmpty => _collection.Count == 0;
 
-	public T this[int _1]
+	public T this[int p1]
 	{
 		get
 		{
-			if (_1 < 0 || _1 > Count || Count == 0)
+			if (p1 < 0 || p1 > Count || Count == 0)
 			{
 				throw new IndexOutOfRangeException();
 			}
-			return _collection[_1];
+			return _collection[p1];
 		}
 		set
 		{
-			if (_1 < 0 || _1 >= Count)
+			if (p1 < 0 || p1 >= Count)
 			{
 				throw new IndexOutOfRangeException();
 			}
-			_collection[_1] = value;
-			if (_heapComparer.Compare(_collection[_1], _collection[0]) >= 0)
+			_collection[p1] = value;
+			if (_heapComparer.Compare(_collection[p1], _collection[0]) >= 0)
 			{
-				_collection.Swap(0, _1);
+				_collection.Swap(0, p1);
 				_buildMaxHeap();
 			}
 		}
@@ -43,15 +43,15 @@ public class BinaryMaxHeap<T> : IMaxHeap<T> where T : IComparable<T>
 	{
 	}
 
-	public BinaryMaxHeap(Comparer<T> _1)
-		: this(0, _1)
+	public BinaryMaxHeap(Comparer<T> p1)
+		: this(0, p1)
 	{
 	}
 
-	public BinaryMaxHeap(int _1, Comparer<T> _1)
+	public BinaryMaxHeap(int p1, Comparer<T> p2)
 	{
-		_collection = new ArrayList<T>(_1);
-		_heapComparer = _1 ?? Comparer<T>.Default;
+		_collection = new ArrayList<T>(p1);
+		_heapComparer = p2 ?? Comparer<T>.Default;
 	}
 
 	private void _buildMaxHeap()
@@ -63,47 +63,47 @@ public class BinaryMaxHeap<T> : IMaxHeap<T> where T : IComparable<T>
 		}
 	}
 
-	private void _maxHeapify(int _1, int _1)
+	private void _maxHeapify(int p1, int p2)
 	{
-		int num = _1 * 2 + 1;
+		int num = p1 * 2 + 1;
 		int num2 = num + 1;
-		int num3 = _1;
-		if (num <= _1 && _heapComparer.Compare(_collection[num], _collection[_1]) > 0)
+		int num3 = p1;
+		if (num <= p2 && _heapComparer.Compare(_collection[num], _collection[p1]) > 0)
 		{
 			num3 = num;
 		}
-		if (num2 <= _1 && _heapComparer.Compare(_collection[num2], _collection[num3]) > 0)
+		if (num2 <= p2 && _heapComparer.Compare(_collection[num2], _collection[num3]) > 0)
 		{
 			num3 = num2;
 		}
-		if (num3 != _1)
+		if (num3 != p1)
 		{
-			_collection.Swap(_1, num3);
-			_maxHeapify(num3, _1);
+			_collection.Swap(p1, num3);
+			_maxHeapify(num3, p2);
 		}
 	}
 
-	public void Initialize(IList<T> _1)
+	public void Initialize(IList<T> p1)
 	{
-		if (_1.Count > 0)
+		if (p1.Count > 0)
 		{
-			_collection = new ArrayList<T>(_1.Count);
-			for (int i = 0; i < _1.Count; i++)
+			_collection = new ArrayList<T>(p1.Count);
+			for (int i = 0; i < p1.Count; i++)
 			{
-				_collection.InsertAt(_1.get_Item(i), i);
+				_collection.InsertAt(p1.get_Item(i), i);
 			}
 			_buildMaxHeap();
 		}
 	}
 
-	public void Add(T _1)
+	public void Add(T p1)
 	{
 		if (IsEmpty)
 		{
-			_collection.Add(_1);
+			_collection.Add(p1);
 			return;
 		}
-		_collection.Add(_1);
+		_collection.Add(p1);
 		_buildMaxHeap();
 	}
 
@@ -122,12 +122,12 @@ public class BinaryMaxHeap<T> : IMaxHeap<T> where T : IComparable<T>
 		{
 			throw new Exception("Heap is empty.");
 		}
-		int num = 0;
-		int num2 = _collection.Count - 1;
-		_collection.Swap(num, num2);
-		_collection.RemoveAt(num2);
-		num2--;
-		_maxHeapify(0, num2);
+		int p = 0;
+		int num = _collection.Count - 1;
+		_collection.Swap(p, num);
+		_collection.RemoveAt(num);
+		num--;
+		_maxHeapify(0, num);
 	}
 
 	public T ExtractMax()
@@ -161,22 +161,22 @@ public class BinaryMaxHeap<T> : IMaxHeap<T> where T : IComparable<T>
 		return _collection.ToList();
 	}
 
-	public BinaryMaxHeap<T> Union(ref BinaryMaxHeap<T> _1, ref BinaryMaxHeap<T> _1)
+	public BinaryMaxHeap<T> Union(ref BinaryMaxHeap<T> p1, ref BinaryMaxHeap<T> p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			throw new ArgumentNullException("Null heaps are not allowed.");
 		}
-		BinaryMaxHeap<T> binaryMaxHeap = new BinaryMaxHeap<T>(_1.Count + _1.Count, Comparer<T>.Default);
-		while (!_1.IsEmpty)
+		BinaryMaxHeap<T> binaryMaxHeap = new BinaryMaxHeap<T>(p1.Count + p2.Count, Comparer<T>.Default);
+		while (!p1.IsEmpty)
 		{
-			binaryMaxHeap.Add(_1.ExtractMax());
+			binaryMaxHeap.Add(p1.ExtractMax());
 		}
-		while (!_1.IsEmpty)
+		while (!p2.IsEmpty)
 		{
-			binaryMaxHeap.Add(_1.ExtractMax());
+			binaryMaxHeap.Add(p2.ExtractMax());
 		}
-		_1 = (_1 = null);
+		p1 = (p2 = null);
 		return binaryMaxHeap;
 	}
 

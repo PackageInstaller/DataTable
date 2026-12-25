@@ -29,12 +29,12 @@ public class CatBoxCurrencyController : UIControllerBase
 		m_clickAreaBtn.AddClickListener(OnCoinAreaClick);
 	}
 
-	public void FillContent(BagItem _1)
+	public void FillContent(BagItem p1)
 	{
-		m_costItemId = _1.m_itemId;
-		Sprite sprite = AssetUtility.GetSprite(_1.ItemConfig.ItemIcon);
+		m_costItemId = p1.m_itemId;
+		Sprite sprite = AssetUtility.GetSprite(p1.ItemConfig.ItemIcon);
 		m_costImg.SetSpriteSafely(sprite);
-		m_coinCount.SetTextSafely(_1.m_count);
+		m_coinCount.SetTextSafely(p1.m_count);
 	}
 
 	private void OnCoinAreaClick()

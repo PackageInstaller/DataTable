@@ -5,37 +5,37 @@ namespace BlackJack.ProjectU.Common;
 public class JiuRuProBattleResult
 {
 	[CompilerGenerated]
-	private int _0024yjA;
+	private int _0024qJA;
 
 	[CompilerGenerated]
-	private bool _0024YjA;
+	private bool _0024QJA;
 
 	[CompilerGenerated]
-	private int _0024zjA;
+	private int _0024rJA;
 
 	[CompilerGenerated]
-	private int _0024ZjA;
+	private int _0024RJA;
 
 	[CompilerGenerated]
-	private int _0024aJA;
+	private int _0024sJA;
 
 	[CompilerGenerated]
-	private int _0024AJA;
+	private int _0024SJA;
 
 	[CompilerGenerated]
-	private BattleResultStatInfo _0024bJA;
+	private BattleResultStatInfo _0024tJA;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024yjA;
+			return _0024qJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yjA = value;
+			_0024qJA = value;
 		}
 	}
 
@@ -44,12 +44,12 @@ public class JiuRuProBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024YjA;
+			return _0024QJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YjA = value;
+			_0024QJA = value;
 		}
 	}
 
@@ -58,12 +58,12 @@ public class JiuRuProBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024zjA;
+			return _0024rJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zjA = value;
+			_0024rJA = value;
 		}
 	}
 
@@ -72,12 +72,12 @@ public class JiuRuProBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZjA;
+			return _0024RJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZjA = value;
+			_0024RJA = value;
 		}
 	}
 
@@ -86,12 +86,12 @@ public class JiuRuProBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024aJA;
+			return _0024sJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aJA = value;
+			_0024sJA = value;
 		}
 	}
 
@@ -100,12 +100,12 @@ public class JiuRuProBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024AJA;
+			return _0024SJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AJA = value;
+			_0024SJA = value;
 		}
 	}
 
@@ -114,12 +114,12 @@ public class JiuRuProBattleResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024bJA;
+			return _0024tJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bJA = value;
+			_0024tJA = value;
 		}
 	}
 }

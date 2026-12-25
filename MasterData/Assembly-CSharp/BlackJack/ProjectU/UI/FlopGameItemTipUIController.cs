@@ -39,18 +39,18 @@ public class FlopGameItemTipUIController : UIControllerBase
 
 	public event Action<BagItem> EventOnBuffClick;
 
-	public void ShowView(BagItem _1)
+	public void ShowView(BagItem p1)
 	{
-		m_item = _1;
+		m_item = p1;
 		ConfGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(m_item.m_itemId);
-		FlopGameUtils.GetItemBuff(_1.m_itemId, m_bufConfLst);
-		gameObject.SetActiveSafely(_1: true);
+		FlopGameUtils.GetItemBuff(p1.m_itemId, m_bufConfLst);
+		gameObject.SetActiveSafely(p2: true);
 		ShowInternal();
 	}
 
 	public void Hide()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -60,7 +60,7 @@ public class FlopGameItemTipUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		m_itemNameText.text = ConfigDataUtils._0024MGb(m_item.ItemConfig.ItemNameStrKey);
+		m_itemNameText.text = ConfigDataUtils._0024Shb(m_item.ItemConfig.ItemNameStrKey);
 		m_iconImage.sprite = AssetUtility.GetSprite(m_item.ItemConfig.ItemIcon);
 		m_descText.text = FlopGameUtils.GetArtifactDesc(m_item.m_itemId);
 		m_rangeText.text = ConfGateItemInfo.Field;

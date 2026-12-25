@@ -2,7 +2,7 @@ namespace behaviac;
 
 public static class SocketUtils
 {
-	internal static bool _0024cd(bool _1, ushort _1)
+	internal static bool _0024cd(bool p1, ushort p2)
 	{
 		return false;
 	}
@@ -11,11 +11,11 @@ public static class SocketUtils
 	{
 	}
 
-	public static void _0024dd(string _1)
+	public static void _0024dd(string p1)
 	{
 	}
 
-	public static bool _0024Dd(ref string _1)
+	public static bool _0024Dd(ref string p1)
 	{
 		return false;
 	}

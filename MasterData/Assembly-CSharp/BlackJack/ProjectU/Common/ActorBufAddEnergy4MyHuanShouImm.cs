@@ -4,18 +4,18 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufAddEnergy4MyHuanShouImm : ActorBufTriggerable
 {
-	public ActorBufAddEnergy4MyHuanShouImm(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAddEnergy4MyHuanShouImm(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		BattleTeamBase battleTeamBase = m_owner._0024GFC();
+		BattleTeamBase battleTeamBase = m_owner._0024cGC();
 		BattleActorHuanShou battleActorHuanShou = null;
-		foreach (BattleActorBase item in battleTeamBase._0024JHA())
+		foreach (BattleActorBase item in battleTeamBase._0024yHA())
 		{
-			if (item._0024aFC() == BattleActorType.HuanShou)
+			if (item._0024VgC() == BattleActorType.HuanShou)
 			{
 				battleActorHuanShou = item as BattleActorHuanShou;
 				break;
@@ -23,7 +23,7 @@ public class ActorBufAddEnergy4MyHuanShouImm : ActorBufTriggerable
 		}
 		if (battleActorHuanShou == null)
 		{
-			DebugUtility._0024qdb("no huan shou in team");
+			DebugUtility._0024VDb("no huan shou in team");
 			return;
 		}
 		int num = _0024KJ();
@@ -37,10 +37,10 @@ public class ActorBufAddEnergy4MyHuanShouImm : ActorBufTriggerable
 		}
 	}
 
-	public override void _0024IkC(BattleActorChar _1)
+	public override void _0024glC(BattleActorChar p1)
 	{
-		base._0024IkC(_1);
-		_0024tkC();
+		base._0024glC(p1);
+		_0024QlC();
 	}
 
 	private int _0024KJ()

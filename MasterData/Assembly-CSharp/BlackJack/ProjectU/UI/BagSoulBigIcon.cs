@@ -28,24 +28,24 @@ public sealed class BagSoulBigIcon : UIControllerBase
 	[AutoBind("./QualityImage", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_qualityState;
 
-	public void ShowSoul(SoulItemInfo _1, int _1 = 0)
+	public void ShowSoul(SoulItemInfo p1, int p2 = 0)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("ShowSoul null");
 			return;
 		}
-		if (_1.Config == null)
+		if (p1.Config == null)
 		{
 			Debug.LogError("ShowSoul null 2");
 			return;
 		}
-		m_nameText.text = _1.ItemConfig.ItemName;
-		m_starGroup.SetActiveSafely(_1: false);
-		m_imgCurIcon.sprite = AssetUtility.GetSprite(_1.Config.Icon);
-		m_tagBgImage.SetSpriteSafely(SoulUIUtil.GetSoulTagBg(_1.Config.ID));
-		m_propState.SetActiveSafely(_1: false);
-		switch (_1.Config.SoulType)
+		m_nameText.text = p1.ItemConfig.ItemName;
+		m_starGroup.SetActiveSafely(p2: false);
+		m_imgCurIcon.sprite = AssetUtility.GetSprite(p1.Config.Icon);
+		m_tagBgImage.SetSpriteSafely(SoulUIUtil.GetSoulTagBg(p1.Config.ID));
+		m_propState.SetActiveSafely(p2: false);
+		switch (p1.Config.SoulType)
 		{
 		case SoulStoneType.SoulStoneType_Desolate:
 			m_propState.SetToUIStateExtra("Huang");
@@ -59,7 +59,7 @@ public sealed class BagSoulBigIcon : UIControllerBase
 		}
 		if (m_qualityState != null)
 		{
-			switch ((int)_1.ItemConfig.Rarity)
+			switch ((int)p1.ItemConfig.Rarity)
 			{
 			case 1:
 				m_qualityState.SetToUIStateExtra("N");

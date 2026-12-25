@@ -158,7 +158,7 @@ public sealed class ConfigDataArenaLevelInfo : IMessage<ConfigDataArenaLevelInfo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataArenaLevelInfo()
@@ -166,18 +166,18 @@ public sealed class ConfigDataArenaLevelInfo : IMessage<ConfigDataArenaLevelInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataArenaLevelInfo(ConfigDataArenaLevelInfo _1)
+	public ConfigDataArenaLevelInfo(ConfigDataArenaLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UpgradePoints_ = _1.UpgradePoints_;
-		LevelMaxPoints_ = _1.LevelMaxPoints_;
-		DowngradePoints_ = _1.DowngradePoints_;
-		LevelRewardMailTemplateId_ = _1.LevelRewardMailTemplateId_;
-		DecreasePointsPerWeek_ = _1.DecreasePointsPerWeek_;
-		Icon_ = _1.Icon_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UpgradePoints_ = p1.UpgradePoints_;
+		LevelMaxPoints_ = p1.LevelMaxPoints_;
+		DowngradePoints_ = p1.DowngradePoints_;
+		LevelRewardMailTemplateId_ = p1.LevelRewardMailTemplateId_;
+		DecreasePointsPerWeek_ = p1.DecreasePointsPerWeek_;
+		Icon_ = p1.Icon_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -187,55 +187,55 @@ public sealed class ConfigDataArenaLevelInfo : IMessage<ConfigDataArenaLevelInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataArenaLevelInfo);
+		return Equals(p1 as ConfigDataArenaLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataArenaLevelInfo _1)
+	public bool Equals(ConfigDataArenaLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UpgradePoints != _1.UpgradePoints)
+		if (UpgradePoints != p1.UpgradePoints)
 		{
 			return false;
 		}
-		if (LevelMaxPoints != _1.LevelMaxPoints)
+		if (LevelMaxPoints != p1.LevelMaxPoints)
 		{
 			return false;
 		}
-		if (DowngradePoints != _1.DowngradePoints)
+		if (DowngradePoints != p1.DowngradePoints)
 		{
 			return false;
 		}
-		if (LevelRewardMailTemplateId != _1.LevelRewardMailTemplateId)
+		if (LevelRewardMailTemplateId != p1.LevelRewardMailTemplateId)
 		{
 			return false;
 		}
-		if (DecreasePointsPerWeek != _1.DecreasePointsPerWeek)
+		if (DecreasePointsPerWeek != p1.DecreasePointsPerWeek)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -288,51 +288,51 @@ public sealed class ConfigDataArenaLevelInfo : IMessage<ConfigDataArenaLevelInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UpgradePoints != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(UpgradePoints);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(UpgradePoints);
 		}
 		if (LevelMaxPoints != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(LevelMaxPoints);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(LevelMaxPoints);
 		}
 		if (DowngradePoints != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DowngradePoints);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DowngradePoints);
 		}
 		if (LevelRewardMailTemplateId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(LevelRewardMailTemplateId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(LevelRewardMailTemplateId);
 		}
 		if (DecreasePointsPerWeek != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(DecreasePointsPerWeek);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(DecreasePointsPerWeek);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(66);
+			p1.WriteString(Icon);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -380,80 +380,80 @@ public sealed class ConfigDataArenaLevelInfo : IMessage<ConfigDataArenaLevelInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataArenaLevelInfo _1)
+	public void MergeFrom(ConfigDataArenaLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.UpgradePoints != 0)
+			if (p1.UpgradePoints != 0)
 			{
-				UpgradePoints = _1.UpgradePoints;
+				UpgradePoints = p1.UpgradePoints;
 			}
-			if (_1.LevelMaxPoints != 0)
+			if (p1.LevelMaxPoints != 0)
 			{
-				LevelMaxPoints = _1.LevelMaxPoints;
+				LevelMaxPoints = p1.LevelMaxPoints;
 			}
-			if (_1.DowngradePoints != 0)
+			if (p1.DowngradePoints != 0)
 			{
-				DowngradePoints = _1.DowngradePoints;
+				DowngradePoints = p1.DowngradePoints;
 			}
-			if (_1.LevelRewardMailTemplateId != 0)
+			if (p1.LevelRewardMailTemplateId != 0)
 			{
-				LevelRewardMailTemplateId = _1.LevelRewardMailTemplateId;
+				LevelRewardMailTemplateId = p1.LevelRewardMailTemplateId;
 			}
-			if (_1.DecreasePointsPerWeek != 0)
+			if (p1.DecreasePointsPerWeek != 0)
 			{
-				DecreasePointsPerWeek = _1.DecreasePointsPerWeek;
+				DecreasePointsPerWeek = p1.DecreasePointsPerWeek;
 			}
-			if (_1.Icon.Length != 0)
+			if (p1.Icon.Length != 0)
 			{
-				Icon = _1.Icon;
+				Icon = p1.Icon;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				UpgradePoints = _1.ReadInt32();
+				UpgradePoints = p1.ReadInt32();
 				break;
 			case 32u:
-				LevelMaxPoints = _1.ReadInt32();
+				LevelMaxPoints = p1.ReadInt32();
 				break;
 			case 40u:
-				DowngradePoints = _1.ReadInt32();
+				DowngradePoints = p1.ReadInt32();
 				break;
 			case 48u:
-				LevelRewardMailTemplateId = _1.ReadInt32();
+				LevelRewardMailTemplateId = p1.ReadInt32();
 				break;
 			case 56u:
-				DecreasePointsPerWeek = _1.ReadInt32();
+				DecreasePointsPerWeek = p1.ReadInt32();
 				break;
 			case 66u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

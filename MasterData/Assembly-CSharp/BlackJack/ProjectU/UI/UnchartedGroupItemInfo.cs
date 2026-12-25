@@ -27,20 +27,20 @@ public abstract class UnchartedGroupItemInfo
 
 	public abstract int energyCost { get; }
 
-	public virtual void UpdateState(List<int> _1)
+	public virtual void UpdateState(List<int> p1)
 	{
-		isOpened = _1?.Contains(id) ?? false;
+		isOpened = p1?.Contains(id) ?? false;
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		isUnlocked = projectUPlayerContext.GamePlayer._0024WXD(secretsType, id);
-		isCompleted = projectUPlayerContext.GamePlayer._0024YXD(secretsType, id);
+		isUnlocked = projectUPlayerContext.GamePlayer._0024YYD(secretsType, id);
+		isCompleted = projectUPlayerContext.GamePlayer._0024AzD(secretsType, id);
 	}
 
-	public static int SortByLevel(UnchartedGroupItemInfo _1, UnchartedGroupItemInfo _1)
+	public static int SortByLevel(UnchartedGroupItemInfo p1, UnchartedGroupItemInfo p2)
 	{
-		int num = _1.level.CompareTo(_1.level);
+		int num = p1.level.CompareTo(p2.level);
 		if (num == 0)
 		{
-			num = _1.id.CompareTo(_1.id);
+			num = p1.id.CompareTo(p2.id);
 		}
 		return num;
 	}

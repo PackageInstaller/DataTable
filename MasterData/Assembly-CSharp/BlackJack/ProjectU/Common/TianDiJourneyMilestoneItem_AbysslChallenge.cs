@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiJourneyMilestoneItem_AbysslChallenge : TianDiJourneyMilestoneItem
 {
 	[CompilerGenerated]
-	private bool _0024QuA;
+	private bool _0024JUA;
 
 	[CompilerGenerated]
-	private int _0024ruA;
+	private int _0024kUA;
 
 	[CompilerGenerated]
-	private int _0024RuA;
+	private int _0024KUA;
 
 	[CompilerGenerated]
-	private int _0024suA;
+	private int _0024lUA;
 
 	public bool IsNewHard
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024QuA;
+			return _0024JUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QuA = value;
+			_0024JUA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class TianDiJourneyMilestoneItem_AbysslChallenge : TianDiJourneyMilestone
 		[CompilerGenerated]
 		get
 		{
-			return _0024ruA;
+			return _0024kUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ruA = value;
+			_0024kUA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class TianDiJourneyMilestoneItem_AbysslChallenge : TianDiJourneyMilestone
 		[CompilerGenerated]
 		get
 		{
-			return _0024RuA;
+			return _0024KUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RuA = value;
+			_0024KUA = value;
 		}
 	}
 
@@ -63,19 +63,19 @@ public class TianDiJourneyMilestoneItem_AbysslChallenge : TianDiJourneyMilestone
 		[CompilerGenerated]
 		get
 		{
-			return _0024suA;
+			return _0024lUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024suA = value;
+			_0024lUA = value;
 		}
 	}
 
-	public override void _0024rid(TianDiJourneyMilestoneItem _1)
+	public override void _0024tjd(TianDiJourneyMilestoneItem p1)
 	{
-		base._0024rid(_1);
-		if (_1 is TianDiJourneyMilestoneItem_AbysslChallenge tianDiJourneyMilestoneItem_AbysslChallenge)
+		base._0024tjd(p1);
+		if (p1 is TianDiJourneyMilestoneItem_AbysslChallenge tianDiJourneyMilestoneItem_AbysslChallenge)
 		{
 			IsNewHard = tianDiJourneyMilestoneItem_AbysslChallenge.IsNewHard;
 			Round = tianDiJourneyMilestoneItem_AbysslChallenge.Round;

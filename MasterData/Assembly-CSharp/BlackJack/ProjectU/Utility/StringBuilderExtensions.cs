@@ -17,331 +17,331 @@ public static class StringBuilderExtensions
 
 	private static readonly char ms_default_pad_char = '0';
 
-	public static StringBuilder Concat(this StringBuilder _1, uint _1, uint _1, char _1, uint _1)
+	public static StringBuilder Concat(this StringBuilder p1, uint p2, uint p3, char p4, uint p5)
 	{
-		Debug.Assert(_1 >= 0);
-		Debug.Assert(_1 != 0 && _1 <= 16);
+		Debug.Assert(p3 >= 0);
+		Debug.Assert(p5 != 0 && p5 <= 16);
 		uint num = 0u;
-		uint num2 = _1;
+		uint num2 = p2;
 		do
 		{
-			num2 /= _1;
+			num2 /= p5;
 			num++;
 		}
 		while (num2 != 0);
-		_1.Append(_1, (int)Math.Max(_1, num));
-		int num3 = _1.Length;
+		p1.Append(p4, (int)Math.Max(p3, num));
+		int num3 = p1.Length;
 		while (num != 0)
 		{
 			num3--;
-			_1.set_Chars(num3, ms_digits[_1 % _1]);
-			_1 /= _1;
+			p1.set_Chars(num3, ms_digits[p2 % p5]);
+			p2 /= p5;
 			num--;
 		}
-		return _1;
+		return p1;
 	}
 
-	public static StringBuilder Concat(this StringBuilder _1, uint _1)
+	public static StringBuilder Concat(this StringBuilder p1, uint p2)
 	{
-		_1.Concat(_1, 0u, ms_default_pad_char, 10u);
-		return _1;
+		p1.Concat(p2, 0u, ms_default_pad_char, 10u);
+		return p1;
 	}
 
-	public static StringBuilder Concat(this StringBuilder _1, uint _1, uint _1)
+	public static StringBuilder Concat(this StringBuilder p1, uint p2, uint p3)
 	{
-		_1.Concat(_1, _1, ms_default_pad_char, 10u);
-		return _1;
+		p1.Concat(p2, p3, ms_default_pad_char, 10u);
+		return p1;
 	}
 
-	public static StringBuilder Concat(this StringBuilder _1, uint _1, uint _1, char _1)
+	public static StringBuilder Concat(this StringBuilder p1, uint p2, uint p3, char p4)
 	{
-		_1.Concat(_1, _1, _1, 10u);
-		return _1;
+		p1.Concat(p2, p3, p4, 10u);
+		return p1;
 	}
 
-	public static StringBuilder Concat(this StringBuilder _1, int _1, uint _1, char _1, uint _1)
+	public static StringBuilder Concat(this StringBuilder p1, int p2, uint p3, char p4, uint p5)
 	{
-		Debug.Assert(_1 >= 0);
-		Debug.Assert(_1 != 0 && _1 <= 16);
-		if (_1 < 0)
+		Debug.Assert(p3 >= 0);
+		Debug.Assert(p5 != 0 && p5 <= 16);
+		if (p2 < 0)
 		{
-			_1.Append('-');
-			uint num = (uint)(-1 - _1 + 1);
-			_1.Concat(num, _1, _1, _1);
+			p1.Append('-');
+			uint p6 = (uint)(-1 - p2 + 1);
+			p1.Concat(p6, p3, p4, p5);
 		}
 		else
 		{
-			_1.Concat((uint)_1, _1, _1, _1);
+			p1.Concat((uint)p2, p3, p4, p5);
 		}
-		return _1;
+		return p1;
 	}
 
-	public static StringBuilder Concat(this StringBuilder _1, int _1)
+	public static StringBuilder Concat(this StringBuilder p1, int p2)
 	{
-		_1.Concat(_1, 0u, ms_default_pad_char, 10u);
-		return _1;
+		p1.Concat(p2, 0u, ms_default_pad_char, 10u);
+		return p1;
 	}
 
-	public static StringBuilder Concat(this StringBuilder _1, int _1, uint _1)
+	public static StringBuilder Concat(this StringBuilder p1, int p2, uint p3)
 	{
-		_1.Concat(_1, _1, ms_default_pad_char, 10u);
-		return _1;
+		p1.Concat(p2, p3, ms_default_pad_char, 10u);
+		return p1;
 	}
 
-	public static StringBuilder Concat(this StringBuilder _1, int _1, uint _1, char _1)
+	public static StringBuilder Concat(this StringBuilder p1, int p2, uint p3, char p4)
 	{
-		_1.Concat(_1, _1, _1, 10u);
-		return _1;
+		p1.Concat(p2, p3, p4, 10u);
+		return p1;
 	}
 
-	public static StringBuilder Concat(this StringBuilder _1, float _1, uint _1, uint _1, char _1)
+	public static StringBuilder Concat(this StringBuilder p1, float p2, uint p3, uint p4, char p5)
 	{
-		Debug.Assert(_1 >= 0);
-		if (_1 == 0)
+		Debug.Assert(p4 >= 0);
+		if (p3 == 0)
 		{
-			int num = ((!(_1 >= 0f)) ? ((int)(_1 - 0.5f)) : ((int)(_1 + 0.5f)));
-			_1.Concat(num, _1, _1, 10u);
+			int p6 = ((!(p2 >= 0f)) ? ((int)(p2 - 0.5f)) : ((int)(p2 + 0.5f)));
+			p1.Concat(p6, p4, p5, 10u);
 		}
 		else
 		{
-			int num2 = (int)_1;
-			_1.Concat(num2, _1, _1, 10u);
-			_1.Append('.');
-			float num3 = Math.Abs(_1 - (float)num2);
+			int num = (int)p2;
+			p1.Concat(num, p4, p5, 10u);
+			p1.Append('.');
+			float num2 = Math.Abs(p2 - (float)num);
 			do
 			{
-				num3 *= 10f;
-				if ((double)num3 + 0.5 < 1.0)
+				num2 *= 10f;
+				if ((double)num2 + 0.5 < 1.0)
 				{
-					_1.Concat(0u, 0u, '0', 10u);
+					p1.Concat(0u, 0u, '0', 10u);
 				}
-				_1--;
+				p3--;
 			}
-			while (_1 != 0);
-			num3 += 0.5f;
-			_1.Concat((uint)num3, 0u, '0', 10u);
+			while (p3 != 0);
+			num2 += 0.5f;
+			p1.Concat((uint)num2, 0u, '0', 10u);
 		}
-		return _1;
+		return p1;
 	}
 
-	public static StringBuilder Concat(this StringBuilder _1, float _1)
+	public static StringBuilder Concat(this StringBuilder p1, float p2)
 	{
-		_1.Concat(_1, ms_default_decimal_places, 0u, ms_default_pad_char);
-		return _1;
+		p1.Concat(p2, ms_default_decimal_places, 0u, ms_default_pad_char);
+		return p1;
 	}
 
-	public static StringBuilder Concat(this StringBuilder _1, float _1, uint _1)
+	public static StringBuilder Concat(this StringBuilder p1, float p2, uint p3)
 	{
-		_1.Concat(_1, _1, 0u, ms_default_pad_char);
-		return _1;
+		p1.Concat(p2, p3, 0u, ms_default_pad_char);
+		return p1;
 	}
 
-	public static StringBuilder Concat(this StringBuilder _1, float _1, uint _1, uint _1)
+	public static StringBuilder Concat(this StringBuilder p1, float p2, uint p3, uint p4)
 	{
-		_1.Concat(_1, _1, _1, ms_default_pad_char);
-		return _1;
+		p1.Concat(p2, p3, p4, ms_default_pad_char);
+		return p1;
 	}
 
-	public static StringBuilder Concat(this StringBuilder _1, double _1, uint _1, uint _1, char _1)
+	public static StringBuilder Concat(this StringBuilder p1, double p2, uint p3, uint p4, char p5)
 	{
-		Debug.Assert(_1 >= 0);
-		if (_1 == 0)
+		Debug.Assert(p4 >= 0);
+		if (p3 == 0)
 		{
-			int num = ((!(_1 >= 0.0)) ? ((int)(_1 - 0.5)) : ((int)(_1 + 0.5)));
-			_1.Concat(num, _1, _1, 10u);
+			int p6 = ((!(p2 >= 0.0)) ? ((int)(p2 - 0.5)) : ((int)(p2 + 0.5)));
+			p1.Concat(p6, p4, p5, 10u);
 		}
 		else
 		{
-			int num2 = (int)_1;
-			_1.Concat(num2, _1, _1, 10u);
-			_1.Append('.');
-			double num3 = Math.Abs(_1 - (double)num2);
+			int num = (int)p2;
+			p1.Concat(num, p4, p5, 10u);
+			p1.Append('.');
+			double num2 = Math.Abs(p2 - (double)num);
 			do
 			{
-				num3 *= 10.0;
-				if (num3 + 0.5 < 1.0)
+				num2 *= 10.0;
+				if (num2 + 0.5 < 1.0)
 				{
-					_1.Concat(0u, 0u, '0', 10u);
+					p1.Concat(0u, 0u, '0', 10u);
 				}
-				_1--;
+				p3--;
 			}
-			while (_1 != 0);
-			num3 += 0.5;
-			_1.Concat((uint)num3, 0u, '0', 10u);
+			while (p3 != 0);
+			num2 += 0.5;
+			p1.Concat((uint)num2, 0u, '0', 10u);
 		}
-		return _1;
+		return p1;
 	}
 
-	public static StringBuilder Concat(this StringBuilder _1, double _1)
+	public static StringBuilder Concat(this StringBuilder p1, double p2)
 	{
-		_1.Concat(_1, ms_default_decimal_places, 0u, ms_default_pad_char);
-		return _1;
+		p1.Concat(p2, ms_default_decimal_places, 0u, ms_default_pad_char);
+		return p1;
 	}
 
-	public static StringBuilder Concat(this StringBuilder _1, double _1, uint _1)
+	public static StringBuilder Concat(this StringBuilder p1, double p2, uint p3)
 	{
-		_1.Concat(_1, _1, 0u, ms_default_pad_char);
-		return _1;
+		p1.Concat(p2, p3, 0u, ms_default_pad_char);
+		return p1;
 	}
 
-	public static StringBuilder Concat(this StringBuilder _1, double _1, uint _1, uint _1)
+	public static StringBuilder Concat(this StringBuilder p1, double p2, uint p3, uint p4)
 	{
-		_1.Concat(_1, _1, _1, ms_default_pad_char);
-		return _1;
+		p1.Concat(p2, p3, p4, ms_default_pad_char);
+		return p1;
 	}
 
-	public static StringBuilder ConcatFormat<A>(this StringBuilder _1, string _1, A _1) where A : IConvertible
+	public static StringBuilder ConcatFormat<A>(this StringBuilder p1, string p2, A p3) where A : IConvertible
 	{
-		return _1.ConcatFormat(_1, _1, 0, 0, 0);
+		return p1.ConcatFormat(p2, p3, 0, 0, 0);
 	}
 
-	public static StringBuilder ConcatFormat<A, B>(this StringBuilder _1, string _1, A _1, B _1) where A : IConvertible where B : IConvertible
+	public static StringBuilder ConcatFormat<A, B>(this StringBuilder p1, string p2, A p3, B p4) where A : IConvertible where B : IConvertible
 	{
-		return _1.ConcatFormat(_1, _1, _1, 0, 0);
+		return p1.ConcatFormat(p2, p3, p4, 0, 0);
 	}
 
-	public static StringBuilder ConcatFormat<A, B, C>(this StringBuilder _1, string _1, A _1, B _1, C _1) where A : IConvertible where B : IConvertible where C : IConvertible
+	public static StringBuilder ConcatFormat<A, B, C>(this StringBuilder p1, string p2, A p3, B p4, C p5) where A : IConvertible where B : IConvertible where C : IConvertible
 	{
-		return _1.ConcatFormat(_1, _1, _1, _1, 0);
+		return p1.ConcatFormat(p2, p3, p4, p5, 0);
 	}
 
-	public static StringBuilder ConcatFormat<A, B, C, D>(this StringBuilder _1, string _1, A _1, B _1, C _1, D _1) where A : IConvertible where B : IConvertible where C : IConvertible where D : IConvertible
+	public static StringBuilder ConcatFormat<A, B, C, D>(this StringBuilder p1, string p2, A p3, B p4, C p5, D p6) where A : IConvertible where B : IConvertible where C : IConvertible where D : IConvertible
 	{
 		int num = 0;
-		for (int i = 0; i < _1.Length; i++)
+		for (int i = 0; i < p2.Length; i++)
 		{
-			if (_1.get_Chars(i) != '{')
+			if (p2.get_Chars(i) != '{')
 			{
 				continue;
 			}
 			if (num < i)
 			{
-				_1.Append(_1, num, i - num);
+				p1.Append(p2, num, i - num);
 			}
-			uint num2 = 10u;
-			uint num3 = 0u;
-			uint num4 = 5u;
+			uint p7 = 10u;
+			uint num2 = 0u;
+			uint num3 = 5u;
 			i++;
-			char c = _1.get_Chars(i);
+			char c = p2.get_Chars(i);
 			if (c == '{')
 			{
-				_1.Append('{');
+				p1.Append('{');
 				i++;
 			}
 			else
 			{
 				i++;
-				if (_1.get_Chars(i) == ':')
+				if (p2.get_Chars(i) == ':')
 				{
 					i++;
-					while (_1.get_Chars(i) == '0')
+					while (p2.get_Chars(i) == '0')
 					{
 						i++;
-						num3++;
+						num2++;
 					}
-					if (_1.get_Chars(i) == 'X')
+					if (p2.get_Chars(i) == 'X')
 					{
 						i++;
-						num2 = 16u;
-						if (_1.get_Chars(i) >= '0' && _1.get_Chars(i) <= '9')
+						p7 = 16u;
+						if (p2.get_Chars(i) >= '0' && p2.get_Chars(i) <= '9')
 						{
-							num3 = (uint)(_1.get_Chars(i) - 48);
+							num2 = (uint)(p2.get_Chars(i) - 48);
 							i++;
 						}
 					}
-					else if (_1.get_Chars(i) == '.')
+					else if (p2.get_Chars(i) == '.')
 					{
 						i++;
-						num4 = 0u;
-						while (_1.get_Chars(i) == '0')
+						num3 = 0u;
+						while (p2.get_Chars(i) == '0')
 						{
 							i++;
-							num4++;
+							num3++;
 						}
 					}
 				}
-				for (; _1.get_Chars(i) != '}'; i++)
+				for (; p2.get_Chars(i) != '}'; i++)
 				{
 				}
 				switch (c)
 				{
 				case '0':
-					_1.ConcatFormatValue(_1, num3, num2, num4);
+					p1.ConcatFormatValue(p3, num2, p7, num3);
 					break;
 				case '1':
-					_1.ConcatFormatValue(_1, num3, num2, num4);
+					p1.ConcatFormatValue(p4, num2, p7, num3);
 					break;
 				case '2':
-					_1.ConcatFormatValue(_1, num3, num2, num4);
+					p1.ConcatFormatValue(p5, num2, p7, num3);
 					break;
 				case '3':
-					_1.ConcatFormatValue(_1, num3, num2, num4);
+					p1.ConcatFormatValue(p6, num2, p7, num3);
 					break;
 				default:
-					Debug.Assert(_1: false, "Invalid parameter index");
+					Debug.Assert(p1: false, "Invalid parameter index");
 					break;
 				}
 			}
 			num = i + 1;
 		}
-		if (num < _1.Length)
+		if (num < p2.Length)
 		{
-			_1.Append(_1, num, _1.Length - num);
+			p1.Append(p2, num, p2.Length - num);
 		}
-		return _1;
+		return p1;
 	}
 
-	private static void ConcatFormatValue<T>(this StringBuilder _1, T _1, uint _1, uint _1, uint _1) where T : IConvertible
+	private static void ConcatFormatValue<T>(this StringBuilder p1, T p2, uint p3, uint p4, uint p5) where T : IConvertible
 	{
-		switch (_1.GetTypeCode())
+		switch (p2.GetTypeCode())
 		{
 		case TypeCode.UInt32:
 		{
 			NumberFormatInfo currentInfo4 = NumberFormatInfo.CurrentInfo;
-			_1.Concat(_1.ToUInt32(currentInfo4), _1, '0', _1);
+			p1.Concat(p2.ToUInt32(currentInfo4), p3, '0', p4);
 			break;
 		}
 		case TypeCode.Int32:
 		{
 			NumberFormatInfo currentInfo3 = NumberFormatInfo.CurrentInfo;
-			_1.Concat(_1.ToInt32(currentInfo3), _1, '0', _1);
+			p1.Concat(p2.ToInt32(currentInfo3), p3, '0', p4);
 			break;
 		}
 		case TypeCode.Single:
 		{
 			NumberFormatInfo currentInfo2 = NumberFormatInfo.CurrentInfo;
-			_1.Concat(_1.ToSingle(currentInfo2), _1, _1, '0');
+			p1.Concat(p2.ToSingle(currentInfo2), p5, p3, '0');
 			break;
 		}
 		case TypeCode.Double:
 		{
 			NumberFormatInfo currentInfo = NumberFormatInfo.CurrentInfo;
-			_1.Concat(_1.ToDouble(currentInfo), _1, _1, '0');
+			p1.Concat(p2.ToDouble(currentInfo), p5, p3, '0');
 			break;
 		}
 		case TypeCode.String:
-			_1.Append(Convert.ToString(_1));
+			p1.Append(Convert.ToString(p2));
 			break;
 		default:
-			Debug.Assert(_1: false, $"Unknown parameter type : {_1.GetTypeCode().ToString()}");
+			Debug.Assert(p1: false, $"Unknown parameter type : {p2.GetTypeCode().ToString()}");
 			break;
 		}
 	}
 
-	public static void Empty(this StringBuilder _1)
+	public static void Empty(this StringBuilder p1)
 	{
-		_1.Length = 0;
+		p1.Length = 0;
 	}
 
-	public static string GetGarbageFreeString(this StringBuilder _1)
+	public static string GetGarbageFreeString(this StringBuilder p1)
 	{
-		return (string)_1.GetType().GetField("_str", BindingFlags.Instance | BindingFlags.NonPublic).GetValue(_1);
+		return (string)p1.GetType().GetField("_str", BindingFlags.Instance | BindingFlags.NonPublic).GetValue(p1);
 	}
 
-	public static void GarbageFreeClear(this StringBuilder _1)
+	public static void GarbageFreeClear(this StringBuilder p1)
 	{
-		_1.Length = 0;
-		_1.Append(' ', _1.Capacity);
-		_1.Length = 0;
+		p1.Length = 0;
+		p1.Append(' ', p1.Capacity);
+		p1.Length = 0;
 	}
 }

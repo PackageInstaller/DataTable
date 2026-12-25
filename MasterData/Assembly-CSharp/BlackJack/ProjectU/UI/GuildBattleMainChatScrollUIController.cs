@@ -32,9 +32,9 @@ public class GuildBattleMainChatScrollUIController : MonoBehaviour
 		m_detailTxt.Init(component, component2);
 	}
 
-	public void OnReceiveChatMsg(ChatInfo _1)
+	public void OnReceiveChatMsg(ChatInfo p1)
 	{
-		m_showList.Enqueue(_1);
+		m_showList.Enqueue(p1);
 		if (!m_isShowing)
 		{
 			RefreshChatText();
@@ -88,9 +88,9 @@ public class GuildBattleMainChatScrollUIController : MonoBehaviour
 			{
 				empty = ((chatInfo.m_contentType != ChatContentType.VoiceFile) ? ("error type: " + chatInfo.m_contentType) : (chatInfo as ChatContentVoiceFile).m_text);
 			}
-			m_detailTxt.SetActiveSafely(_1: true);
+			m_detailTxt.SetActiveSafely(p2: true);
 			m_detailTxt.SetContent(empty);
-			m_tageState.SetActiveSafely(_1: true);
+			m_tageState.SetActiveSafely(p2: true);
 			m_playerNameTxt.text = chatInfo.m_playerInfo.Name + ":";
 		}
 	}
@@ -98,8 +98,8 @@ public class GuildBattleMainChatScrollUIController : MonoBehaviour
 	private void ShowEnd()
 	{
 		m_detailScroll.horizontalNormalizedPosition = 0f;
-		m_detailTxt.SetActiveSafely(_1: false);
-		m_tageState.SetActiveSafely(_1: false);
+		m_detailTxt.SetActiveSafely(p2: false);
+		m_tageState.SetActiveSafely(p2: false);
 		m_playerNameTxt.text = string.Empty;
 		m_showStartTime = 0f;
 		m_isShowing = false;

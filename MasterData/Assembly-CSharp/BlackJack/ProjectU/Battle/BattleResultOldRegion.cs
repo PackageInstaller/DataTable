@@ -13,12 +13,12 @@ public class BattleResultOldRegion : BattleResultLocal
 
 	protected override bool IsLevelCompleted()
 	{
-		return GameStaticVar.gamePlayer._0024Nae(m_sectionId);
+		return GameStaticVar.gamePlayer._0024Pbe(m_sectionId);
 	}
 
 	protected override void OnInit()
 	{
-		m_sectionId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_sectionId = GameStaticVar.gamePlayer._0024KKd(0);
 		m_battleEndStepParamMap.Add("OldRegionId", m_sectionId);
 	}
 
@@ -49,9 +49,9 @@ public class BattleResultOldRegion : BattleResultLocal
 	{
 	}
 
-	protected virtual void OnNetTaskEnd(Task _1)
+	protected virtual void OnNetTaskEnd(Task p1)
 	{
-		OldRegionSingleEnterNetTask oldRegionSingleEnterNetTask = _1 as OldRegionSingleEnterNetTask;
+		OldRegionSingleEnterNetTask oldRegionSingleEnterNetTask = p1 as OldRegionSingleEnterNetTask;
 		HandleRestartBattleNetTask(oldRegionSingleEnterNetTask.IsNetworkError, oldRegionSingleEnterNetTask.Result);
 	}
 }

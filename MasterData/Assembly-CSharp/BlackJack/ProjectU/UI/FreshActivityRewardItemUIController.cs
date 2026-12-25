@@ -35,30 +35,30 @@ public sealed class FreshActivityRewardItemUIController : UIControllerBase
 
 	public ItemInfo curItemInfo => m_curItemInfo;
 
-	public void Show(ConfigDataNoviceMissionRewardInfo _1, NoviceStageStatus _1, int _1, int _1)
+	public void Show(ConfigDataNoviceMissionRewardInfo p1, NoviceStageStatus p2, int p3, int p4)
 	{
-		m_curState = _1;
-		m_curStage = _1;
-		m_curGrp = _1;
+		m_curState = p2;
+		m_curStage = p3;
+		m_curGrp = p4;
 		Transform transform = base.transform.Find("RedMark");
 		if (transform != null)
 		{
-			transform.SetActiveSafely(_1: false);
+			transform.SetActiveSafely(p2: false);
 		}
 		m_uiStateCanGet.SetToUIStateExtra("Close");
-		if (_1 == NoviceStageStatus.RewardReceived)
+		if (p2 == NoviceStageStatus.RewardReceived)
 		{
 			m_commonUIState.SetToUIStateExtra("Got");
 		}
 		else
 		{
 			m_commonUIState.SetToUIStateExtra("Normal");
-			if (_1 == NoviceStageStatus.Reached && transform != null)
+			if (p2 == NoviceStageStatus.Reached && transform != null)
 			{
-				transform.SetActiveSafely(_1: true);
+				transform.SetActiveSafely(p2: true);
 			}
 		}
-		ConfigDataDropRewardInfo configDataDropRewardInfo = ConfigDataLoader.Instance.GetConfigDataDropRewardInfo(_1.DropReward.get_Item(_1));
+		ConfigDataDropRewardInfo configDataDropRewardInfo = ConfigDataLoader.Instance.GetConfigDataDropRewardInfo(p1.DropReward.get_Item(p3));
 		if (configDataDropRewardInfo != null && configDataDropRewardInfo.DropRewards.Count > 0)
 		{
 			m_curItemInfo = configDataDropRewardInfo.DropRewards.get_Item(0);
@@ -83,21 +83,21 @@ public sealed class FreshActivityRewardItemUIController : UIControllerBase
 		}
 	}
 
-	public void ShowItemInfo(BagItem _1, bool _1, Action<UIControllerBase> _1 = null)
+	public void ShowItemInfo(BagItem p1, bool p2, Action<UIControllerBase> p3 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			m_curItemInfo = new ItemInfo();
-			m_curItemInfo.ItemId = _1.m_itemId;
-			m_curItemInfo.ItemType = _1.m_type;
-			m_curItemInfo.Count = _1.m_count;
+			m_curItemInfo.ItemId = p1.m_itemId;
+			m_curItemInfo.ItemType = p1.m_type;
+			m_curItemInfo.Count = p1.m_count;
 			Transform transform = base.transform.Find("RedMark");
 			if (transform != null)
 			{
-				transform.SetActiveSafely(_1: false);
+				transform.SetActiveSafely(p2: false);
 			}
 			m_uiStateCanGet.SetToUIStateExtra("Close");
-			if (_1)
+			if (p2)
 			{
 				m_commonUIState.SetToUIStateExtra("Got");
 			}
@@ -117,7 +117,7 @@ public sealed class FreshActivityRewardItemUIController : UIControllerBase
 				gameObject.transform.SetParent(m_itemRoot, worldPositionStays: false);
 				mItemCtrl = gameObject.GetComponent<CommonItemIconUIController>();
 				mItemCtrl.Init();
-				mItemCtrl.RegisterItemClickEvent((_1 != null) ? _1 : new Action<UIControllerBase>(OnGetReward));
+				mItemCtrl.RegisterItemClickEvent((p3 != null) ? p3 : new Action<UIControllerBase>(OnGetReward));
 			}
 			if (mItemCtrl != null)
 			{
@@ -126,14 +126,14 @@ public sealed class FreshActivityRewardItemUIController : UIControllerBase
 		}
 	}
 
-	public void ShowExtraReward(ItemInfo _1, int _1, int _1)
+	public void ShowExtraReward(ItemInfo p1, int p2, int p3)
 	{
-		m_curItemInfo = _1;
-		m_curStage = _1;
-		m_curGrp = _1;
-		int _2 = 0;
-		bool flag = GameStaticVar.gamePlayer._0024Cyd(m_curGrp, m_curStage);
-		bool flag2 = GameStaticVar.gamePlayer._0024rXD(m_curGrp, m_curStage, out _2);
+		m_curItemInfo = p1;
+		m_curStage = p2;
+		m_curGrp = p3;
+		int p4 = 0;
+		bool flag = GameStaticVar.gamePlayer._0024Ezd(m_curGrp, m_curStage);
+		bool flag2 = GameStaticVar.gamePlayer._0024tYD(m_curGrp, m_curStage, out p4);
 		m_curState = NoviceStageStatus.Unreached;
 		m_uiStateCanGet.SetToUIStateExtra("Close");
 		Transform transform = base.transform.Find("RedMark");
@@ -179,7 +179,7 @@ public sealed class FreshActivityRewardItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	private void OnGetReward(UIControllerBase _1)
+	private void OnGetReward(UIControllerBase p1)
 	{
 		if (m_curState == NoviceStageStatus.Reached)
 		{
@@ -191,7 +191,7 @@ public sealed class FreshActivityRewardItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnGetExtraReward(UIControllerBase _1)
+	private void OnGetExtraReward(UIControllerBase p1)
 	{
 		if (m_curState == NoviceStageStatus.Reached)
 		{

@@ -7,7 +7,7 @@ public abstract class CaveRaidNodeInfo
 {
 	public abstract MountainNodeType nodeType { get; }
 
-	public abstract void Init(int _1);
+	public abstract void Init(int p1);
 
-	public abstract void SetInfo(MountainNodeInfo _1);
+	public abstract void SetInfo(MountainNodeInfo p1);
 }

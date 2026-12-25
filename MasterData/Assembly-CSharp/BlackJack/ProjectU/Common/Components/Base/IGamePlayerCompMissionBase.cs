@@ -8,39 +8,39 @@ public interface IGamePlayerCompMissionBase : IGamePlayerMissionBase, IGamePlaye
 {
 	event Action<ILBGamePlayerProcessingMissionBase, List<BagItem>> EventOnMissionCompleted;
 
-	bool _0024yhe(int _1);
+	bool _0024nIe(int p1);
 
-	bool _0024Xhe(int _1);
+	bool _0024MIe(int p1);
 
-	bool _0024uhe(int _1);
+	bool _0024jIe(int p1);
 
-	bool _0024Uhe(int _1, out int _1, bool _1 = true);
+	bool _0024JIe(int p1, out int p2, bool p3 = true);
 
-	bool _0024vhe(int _1, out int _1);
+	bool _0024kIe(int p1, out int p2);
 
-	void _0024EHe(int _1);
+	void _0024TIe(int p1);
 
-	IEnumerable<ConfigDataMissionInfo> _0024Vhe();
+	IEnumerable<ConfigDataMissionInfo> _0024KIe();
 
-	bool _0024whe(out int _1);
+	bool _0024lIe(out int p1);
 
-	void _0024Whe(MissionType _1, bool _1 = true);
+	void _0024LIe(MissionType p1, bool p2 = true);
 
-	void _0024xhe(int _1, int _1, string _1);
+	void _0024mIe(int p1, int p2, string p3);
 
-	void _0024dHe(ILBGamePlayerProcessingMissionBase _1);
+	void _0024sIe(ILBGamePlayerProcessingMissionBase p1);
 
-	void _0024DHe(ILBGamePlayerProcessingMissionBase _1, int _1);
+	void _0024SIe(ILBGamePlayerProcessingMissionBase p1, int p2);
 
-	void _0024eHe(ILBGamePlayerProcessingMissionBase _1);
+	void _0024tIe(ILBGamePlayerProcessingMissionBase p1);
 
-	bool _0024cHe(int _1, out int _1);
+	bool _0024rIe(int p1, out int p2);
 
-	bool _0024CHe(out int _1);
+	bool _0024RIe(out int p1);
 
-	void _0024bHe(int _1, int _1);
+	void _0024qIe(int p1, int p2);
 
-	void _0024BHe();
+	void _0024QIe();
 
-	void _0024Yhe(int _1);
+	void _0024NIe(int p1);
 }

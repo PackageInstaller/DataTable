@@ -95,29 +95,29 @@ public sealed class TaiWuXiShuaiIdentifyEffectUIController : UIControllerBase
 		}
 	}
 
-	public void Show(TaiWuXiShuaiCricketInfo _1, string _1)
+	public void Show(TaiWuXiShuaiCricketInfo p1, string p2)
 	{
-		RefreshCatchPointSpine(_1);
-		bool flag = _1 != null;
-		m_cricketNameText.SetTextSafely(TaiWuXiShuaiUIUtility.GetCricketName(_1));
-		RefreshPoemTexts(GetCricketPoemText(_1));
-		SetQualityState(flag ? TaiWuXiShuaiUIUtility.GetCricketQualityStateName(_1.Grade) : string.Empty);
-		m_fx.SetActiveSafely(flag && _1.Grade >= 8);
+		RefreshCatchPointSpine(p2);
+		bool flag = p1 != null;
+		m_cricketNameText.SetTextSafely(TaiWuXiShuaiUIUtility.GetCricketName(p1));
+		RefreshPoemTexts(GetCricketPoemText(p1));
+		SetQualityState(flag ? TaiWuXiShuaiUIUtility.GetCricketQualityStateName(p1.Grade) : string.Empty);
+		m_fx.SetActiveSafely(flag && p1.Grade >= 8);
 		if (m_cricketItemCtrl != null)
 		{
-			m_cricketItemCtrl.Refresh(_1);
-			m_cricketItemCtrl.SetInteractable(_1: false);
+			m_cricketItemCtrl.Refresh(p1);
+			m_cricketItemCtrl.SetInteractable(p1: false);
 		}
 	}
 
-	private void RefreshCatchPointSpine(string _1)
+	private void RefreshCatchPointSpine(string p1)
 	{
 		ClearCatchPointSpine();
-		if (string.IsNullOrEmpty(_1) || m_spineDummy == null)
+		if (string.IsNullOrEmpty(p1) || m_spineDummy == null)
 		{
 			return;
 		}
-		GameObject asset = AssetUtility.GetAsset<GameObject>(_1);
+		GameObject asset = AssetUtility.GetAsset<GameObject>(p1);
 		m_catchPointObject = GameObjectUtility.CreateObject(asset, m_spineDummy.transform);
 		if (!(m_catchPointObject == null))
 		{
@@ -126,7 +126,7 @@ public sealed class TaiWuXiShuaiIdentifyEffectUIController : UIControllerBase
 			if (!(m_catchPointSpineActor == null))
 			{
 				m_catchPointSpineActor.Init();
-				m_catchPointSpineActor.Play("catch", 0f, false);
+				m_catchPointSpineActor.Play("catch", 0f, p3: false);
 			}
 		}
 	}
@@ -139,33 +139,33 @@ public sealed class TaiWuXiShuaiIdentifyEffectUIController : UIControllerBase
 		}
 		if (m_catchPointObject != null)
 		{
-			m_catchPointObject.SetActiveSafely(_1: false);
+			m_catchPointObject.SetActiveSafely(p2: false);
 			UnityEngine.Object.Destroy(m_catchPointObject);
 		}
 		m_catchPointSpineActor = null;
 		m_catchPointObject = null;
 	}
 
-	public void PlayCallingSoundAfterShow(TaiWuXiShuaiCricketInfo _1, bool _1)
+	public void PlayCallingSoundAfterShow(TaiWuXiShuaiCricketInfo p1, bool p2)
 	{
-		StopCallingSound(_1: true);
-		if (_1 != null)
+		StopCallingSound(p1: true);
+		if (p1 != null)
 		{
-			m_callingCricket = _1;
-			m_callingDelayTween = DOVirtual.DelayedCall(_1 ? 0.5f : 2.5f, PlayCallingSound, ignoreTimeScale: false);
+			m_callingCricket = p1;
+			m_callingDelayTween = DOVirtual.DelayedCall(p2 ? 0.5f : 2.5f, PlayCallingSound, ignoreTimeScale: false);
 		}
 	}
 
-	public UIProcess CreateUIProcess(bool _1, bool _1 = false)
+	public UIProcess CreateUIProcess(bool p1, bool p2 = false)
 	{
 		if (m_rootState == null)
 		{
 			return null;
 		}
 		string text;
-		if (_1)
+		if (p1)
 		{
-			text = (_1 ? "ShowSecond" : "Show");
+			text = (p2 ? "ShowSecond" : "Show");
 		}
 		else
 		{
@@ -175,20 +175,20 @@ public sealed class TaiWuXiShuaiIdentifyEffectUIController : UIControllerBase
 		{
 			return null;
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_rootState, text, false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_rootState, text, p3: false, p4: true));
 	}
 
-	private bool SetQualityState(string _1)
+	private bool SetQualityState(string p1)
 	{
-		if (string.IsNullOrEmpty(_1) || m_qualityState == null || m_qualityState.GetUIStateDescByName(_1) == null)
+		if (string.IsNullOrEmpty(p1) || m_qualityState == null || m_qualityState.GetUIStateDescByName(p1) == null)
 		{
 			return false;
 		}
-		m_qualityState.SetToUIStateExtra(_1);
+		m_qualityState.SetToUIStateExtra(p1);
 		return true;
 	}
 
-	public void StopCallingSound(bool _1 = false)
+	public void StopCallingSound(bool p1 = false)
 	{
 		if (m_callingDelayTween != null)
 		{
@@ -201,56 +201,56 @@ public sealed class TaiWuXiShuaiIdentifyEffectUIController : UIControllerBase
 			m_callingStopTween = null;
 		}
 		m_callingCricket = null;
-		if (m_isCallingSoundPlaying || _1)
+		if (m_isCallingSoundPlaying || p1)
 		{
-			AudioPlayUtility.Stop3DSound("EFT_Scene_LianDong_TWHJ_QuanChang", gameObject, (!_1) ? 600 : 0);
+			AudioPlayUtility.Stop3DSound("EFT_Scene_LianDong_TWHJ_QuanChang", gameObject, (!p1) ? 600 : 0);
 			m_isCallingSoundPlaying = false;
 		}
 	}
 
 	public override void Clear()
 	{
-		StopCallingSound(_1: true);
+		StopCallingSound(p1: true);
 		ClearCatchPointSpine();
 		m_cricketItemCtrl?.Clear();
 		base.Clear();
 	}
 
-	private void RefreshPoemTexts(string _1)
+	private void RefreshPoemTexts(string p1)
 	{
-		SplitPoemLines(_1, m_poemLineCache);
+		SplitPoemLines(p1, m_poemLineCache);
 		RefreshPoemText(m_poemText4, GetPoemLine(0));
 		RefreshPoemText(m_poemText3, GetPoemLine(1));
 		RefreshPoemText(m_poemText2, GetPoemLine(2));
 		RefreshPoemText(m_poemText1, GetPoemLine(3));
 	}
 
-	private string GetPoemLine(int _1)
+	private string GetPoemLine(int p1)
 	{
-		if (_1 < 0 || _1 >= m_poemLineCache.Count)
+		if (p1 < 0 || p1 >= m_poemLineCache.Count)
 		{
 			return string.Empty;
 		}
-		return m_poemLineCache.get_Item(_1);
+		return m_poemLineCache.get_Item(p1);
 	}
 
-	private static void RefreshPoemText(Text _1, string _1)
+	private static void RefreshPoemText(Text p1, string p2)
 	{
-		bool flag = !string.IsNullOrWhiteSpace(_1);
-		_1.SetTextSafely(flag ? _1 : string.Empty);
-		if (!(_1?.transform?.parent == null))
+		bool flag = !string.IsNullOrWhiteSpace(p2);
+		p1.SetTextSafely(flag ? p2 : string.Empty);
+		if (!(p1?.transform?.parent == null))
 		{
-			_1.transform.parent.gameObject.SetActiveSafely(flag);
+			p1.transform.parent.gameObject.SetActiveSafely(flag);
 		}
 	}
 
-	private static string GetCricketPoemText(TaiWuXiShuaiCricketInfo _1)
+	private static string GetCricketPoemText(TaiWuXiShuaiCricketInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
-		return new TaiWuXiShuaiHandbookDisplayItem(TaiWuXiShuaiHandbookKey.FromCricket(_1)).GetPoemText();
+		return new TaiWuXiShuaiHandbookDisplayItem(TaiWuXiShuaiHandbookKey.FromCricket(p1)).GetPoemText();
 	}
 
 	private void PlayCallingSound()
@@ -276,28 +276,28 @@ public sealed class TaiWuXiShuaiIdentifyEffectUIController : UIControllerBase
 		StopCallingSound();
 	}
 
-	private static void SplitPoemLines(string _1, List<string> _1)
+	private static void SplitPoemLines(string p1, List<string> p2)
 	{
-		_1.Clear();
-		if (!string.IsNullOrEmpty(_1))
+		p2.Clear();
+		if (!string.IsNullOrEmpty(p1))
 		{
-			string[] array = _1.Split(PoemSeparators, StringSplitOptions.RemoveEmptyEntries);
+			string[] array = p1.Split(PoemSeparators, StringSplitOptions.RemoveEmptyEntries);
 			for (int i = 0; i < array.Length; i++)
 			{
-				if (_1.Count >= 4)
+				if (p2.Count >= 4)
 				{
 					break;
 				}
 				string text = array[i].Trim();
 				if (!string.IsNullOrEmpty(text))
 				{
-					_1.Add(text);
+					p2.Add(text);
 				}
 			}
 		}
-		while (_1.Count < 4)
+		while (p2.Count < 4)
 		{
-			_1.Add(string.Empty);
+			p2.Add(string.Empty);
 		}
 	}
 }

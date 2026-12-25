@@ -142,17 +142,17 @@ public sealed class ConfigDataSkillSwapInfo : IMessage<ConfigDataSkillSwapInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSkillSwapInfo(ConfigDataSkillSwapInfo _1)
+	public ConfigDataSkillSwapInfo(ConfigDataSkillSwapInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SwapSkill_ = _1.SwapSkill_;
-		SwapCondIds_ = _1.SwapCondIds_.Clone();
-		IsShowAnnounce_ = _1.IsShowAnnounce_;
-		SkillSignIndex_ = _1.SkillSignIndex_;
-		IsInheritCoolDown_ = _1.IsInheritCoolDown_;
-		NeedSuccessiveCheck_ = _1.NeedSuccessiveCheck_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SwapSkill_ = p1.SwapSkill_;
+		SwapCondIds_ = p1.SwapCondIds_.Clone();
+		IsShowAnnounce_ = p1.IsShowAnnounce_;
+		SkillSignIndex_ = p1.SkillSignIndex_;
+		IsInheritCoolDown_ = p1.IsInheritCoolDown_;
+		NeedSuccessiveCheck_ = p1.NeedSuccessiveCheck_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -162,51 +162,51 @@ public sealed class ConfigDataSkillSwapInfo : IMessage<ConfigDataSkillSwapInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSkillSwapInfo);
+		return Equals(p1 as ConfigDataSkillSwapInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSkillSwapInfo _1)
+	public bool Equals(ConfigDataSkillSwapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SwapSkill != _1.SwapSkill)
+		if (SwapSkill != p1.SwapSkill)
 		{
 			return false;
 		}
-		if (!SwapCondIds_.Equals(_1.SwapCondIds_))
+		if (!SwapCondIds_.Equals(p1.SwapCondIds_))
 		{
 			return false;
 		}
-		if (IsShowAnnounce != _1.IsShowAnnounce)
+		if (IsShowAnnounce != p1.IsShowAnnounce)
 		{
 			return false;
 		}
-		if (SkillSignIndex != _1.SkillSignIndex)
+		if (SkillSignIndex != p1.SkillSignIndex)
 		{
 			return false;
 		}
-		if (IsInheritCoolDown != _1.IsInheritCoolDown)
+		if (IsInheritCoolDown != p1.IsInheritCoolDown)
 		{
 			return false;
 		}
-		if (NeedSuccessiveCheck != _1.NeedSuccessiveCheck)
+		if (NeedSuccessiveCheck != p1.NeedSuccessiveCheck)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -252,42 +252,42 @@ public sealed class ConfigDataSkillSwapInfo : IMessage<ConfigDataSkillSwapInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SwapSkill != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SwapSkill);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SwapSkill);
 		}
-		SwapCondIds_.WriteTo(_1, _repeated_SwapCondIds_codec);
+		SwapCondIds_.WriteTo(p1, _repeated_SwapCondIds_codec);
 		if (IsShowAnnounce)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsShowAnnounce);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsShowAnnounce);
 		}
 		if (SkillSignIndex != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SkillSignIndex);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SkillSignIndex);
 		}
 		if (IsInheritCoolDown != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(IsInheritCoolDown);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(IsInheritCoolDown);
 		}
 		if (NeedSuccessiveCheck)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(NeedSuccessiveCheck);
+			p1.WriteRawTag(64);
+			p1.WriteBool(NeedSuccessiveCheck);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -328,24 +328,24 @@ public sealed class ConfigDataSkillSwapInfo : IMessage<ConfigDataSkillSwapInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSkillSwapInfo _1)
+	public void MergeFrom(ConfigDataSkillSwapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SwapSkill != 0)
+		if (p1.SwapSkill != 0)
 		{
-			SwapSkill = _1.SwapSkill;
+			SwapSkill = p1.SwapSkill;
 		}
 		if (SwapCondIds_ == CommonFields.DefaultInts)
 		{
 			SwapCondIds_ = CommonFields.TempInts;
-			SwapCondIds_.Add(_1.SwapCondIds_);
+			SwapCondIds_.Add(p1.SwapCondIds_);
 			if (SwapCondIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -357,50 +357,50 @@ public sealed class ConfigDataSkillSwapInfo : IMessage<ConfigDataSkillSwapInfo>,
 		}
 		else
 		{
-			SwapCondIds_.Add(_1.SwapCondIds_);
+			SwapCondIds_.Add(p1.SwapCondIds_);
 		}
-		if (_1.IsShowAnnounce)
+		if (p1.IsShowAnnounce)
 		{
-			IsShowAnnounce = _1.IsShowAnnounce;
+			IsShowAnnounce = p1.IsShowAnnounce;
 		}
-		if (_1.SkillSignIndex != 0)
+		if (p1.SkillSignIndex != 0)
 		{
-			SkillSignIndex = _1.SkillSignIndex;
+			SkillSignIndex = p1.SkillSignIndex;
 		}
-		if (_1.IsInheritCoolDown != 0)
+		if (p1.IsInheritCoolDown != 0)
 		{
-			IsInheritCoolDown = _1.IsInheritCoolDown;
+			IsInheritCoolDown = p1.IsInheritCoolDown;
 		}
-		if (_1.NeedSuccessiveCheck)
+		if (p1.NeedSuccessiveCheck)
 		{
-			NeedSuccessiveCheck = _1.NeedSuccessiveCheck;
+			NeedSuccessiveCheck = p1.NeedSuccessiveCheck;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SwapSkill = _1.ReadInt32();
+				SwapSkill = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (SwapCondIds_ == CommonFields.DefaultInts)
 				{
 					SwapCondIds_ = CommonFields.TempInts;
-					SwapCondIds_.AddEntriesFrom(_1, _repeated_SwapCondIds_codec);
+					SwapCondIds_.AddEntriesFrom(p1, _repeated_SwapCondIds_codec);
 					if (SwapCondIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -412,20 +412,20 @@ public sealed class ConfigDataSkillSwapInfo : IMessage<ConfigDataSkillSwapInfo>,
 				}
 				else
 				{
-					SwapCondIds_.AddEntriesFrom(_1, _repeated_SwapCondIds_codec);
+					SwapCondIds_.AddEntriesFrom(p1, _repeated_SwapCondIds_codec);
 				}
 				break;
 			case 40u:
-				IsShowAnnounce = _1.ReadBool();
+				IsShowAnnounce = p1.ReadBool();
 				break;
 			case 48u:
-				SkillSignIndex = _1.ReadInt32();
+				SkillSignIndex = p1.ReadInt32();
 				break;
 			case 56u:
-				IsInheritCoolDown = _1.ReadInt32();
+				IsInheritCoolDown = p1.ReadInt32();
 				break;
 			case 64u:
-				NeedSuccessiveCheck = _1.ReadBool();
+				NeedSuccessiveCheck = p1.ReadBool();
 				break;
 			}
 		}

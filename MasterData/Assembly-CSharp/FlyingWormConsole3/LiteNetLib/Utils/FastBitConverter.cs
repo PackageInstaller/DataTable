@@ -24,77 +24,77 @@ public static class FastBitConverter
 		public float Afloat;
 	}
 
-	private static void WriteLittleEndian(byte[] _1, int _1, ulong _1)
+	private static void WriteLittleEndian(byte[] p1, int p2, ulong p3)
 	{
-		_1[_1] = (byte)_1;
-		_1[_1 + 1] = (byte)(_1 >> 8);
-		_1[_1 + 2] = (byte)(_1 >> 16);
-		_1[_1 + 3] = (byte)(_1 >> 24);
-		_1[_1 + 4] = (byte)(_1 >> 32);
-		_1[_1 + 5] = (byte)(_1 >> 40);
-		_1[_1 + 6] = (byte)(_1 >> 48);
-		_1[_1 + 7] = (byte)(_1 >> 56);
+		p1[p2] = (byte)p3;
+		p1[p2 + 1] = (byte)(p3 >> 8);
+		p1[p2 + 2] = (byte)(p3 >> 16);
+		p1[p2 + 3] = (byte)(p3 >> 24);
+		p1[p2 + 4] = (byte)(p3 >> 32);
+		p1[p2 + 5] = (byte)(p3 >> 40);
+		p1[p2 + 6] = (byte)(p3 >> 48);
+		p1[p2 + 7] = (byte)(p3 >> 56);
 	}
 
-	private static void WriteLittleEndian(byte[] _1, int _1, int _1)
+	private static void WriteLittleEndian(byte[] p1, int p2, int p3)
 	{
-		_1[_1] = (byte)_1;
-		_1[_1 + 1] = (byte)(_1 >> 8);
-		_1[_1 + 2] = (byte)(_1 >> 16);
-		_1[_1 + 3] = (byte)(_1 >> 24);
+		p1[p2] = (byte)p3;
+		p1[p2 + 1] = (byte)(p3 >> 8);
+		p1[p2 + 2] = (byte)(p3 >> 16);
+		p1[p2 + 3] = (byte)(p3 >> 24);
 	}
 
-	public static void WriteLittleEndian(byte[] _1, int _1, short _1)
+	public static void WriteLittleEndian(byte[] p1, int p2, short p3)
 	{
-		_1[_1] = (byte)_1;
-		_1[_1 + 1] = (byte)(_1 >> 8);
+		p1[p2] = (byte)p3;
+		p1[p2 + 1] = (byte)(p3 >> 8);
 	}
 
-	public static void GetBytes(byte[] _1, int _1, double _1)
+	public static void GetBytes(byte[] p1, int p2, double p3)
 	{
 		ConverterHelperDouble converterHelperDouble = new ConverterHelperDouble
 		{
-			Adouble = _1
+			Adouble = p3
 		};
-		WriteLittleEndian(_1, _1, converterHelperDouble.Along);
+		WriteLittleEndian(p1, p2, converterHelperDouble.Along);
 	}
 
-	public static void GetBytes(byte[] _1, int _1, float _1)
+	public static void GetBytes(byte[] p1, int p2, float p3)
 	{
 		ConverterHelperFloat converterHelperFloat = new ConverterHelperFloat
 		{
-			Afloat = _1
+			Afloat = p3
 		};
-		WriteLittleEndian(_1, _1, converterHelperFloat.Aint);
+		WriteLittleEndian(p1, p2, converterHelperFloat.Aint);
 	}
 
-	public static void GetBytes(byte[] _1, int _1, short _1)
+	public static void GetBytes(byte[] p1, int p2, short p3)
 	{
-		WriteLittleEndian(_1, _1, _1);
+		WriteLittleEndian(p1, p2, p3);
 	}
 
-	public static void GetBytes(byte[] _1, int _1, ushort _1)
+	public static void GetBytes(byte[] p1, int p2, ushort p3)
 	{
-		WriteLittleEndian(_1, _1, (short)_1);
+		WriteLittleEndian(p1, p2, (short)p3);
 	}
 
-	public static void GetBytes(byte[] _1, int _1, int _1)
+	public static void GetBytes(byte[] p1, int p2, int p3)
 	{
-		WriteLittleEndian(_1, _1, _1);
+		WriteLittleEndian(p1, p2, p3);
 	}
 
-	public static void GetBytes(byte[] _1, int _1, uint _1)
+	public static void GetBytes(byte[] p1, int p2, uint p3)
 	{
-		WriteLittleEndian(_1, _1, (int)_1);
+		WriteLittleEndian(p1, p2, (int)p3);
 	}
 
-	public static void GetBytes(byte[] _1, int _1, long _1)
+	public static void GetBytes(byte[] p1, int p2, long p3)
 	{
-		WriteLittleEndian(_1, _1, (ulong)_1);
+		WriteLittleEndian(p1, p2, (ulong)p3);
 	}
 
-	public static void GetBytes(byte[] _1, int _1, ulong _1)
+	public static void GetBytes(byte[] p1, int p2, ulong p3)
 	{
-		WriteLittleEndian(_1, _1, _1);
+		WriteLittleEndian(p1, p2, p3);
 	}
 }

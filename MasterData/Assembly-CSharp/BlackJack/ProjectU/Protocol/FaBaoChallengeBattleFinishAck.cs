@@ -105,15 +105,15 @@ public sealed class FaBaoChallengeBattleFinishAck : IMessage<FaBaoChallengeBattl
 	}
 
 	[DebuggerNonUserCode]
-	public FaBaoChallengeBattleFinishAck(FaBaoChallengeBattleFinishAck _1)
+	public FaBaoChallengeBattleFinishAck(FaBaoChallengeBattleFinishAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		LevelDifficulty_ = _1.LevelDifficulty_;
-		LevelNumber_ = _1.LevelNumber_;
-		IsWin_ = _1.IsWin_;
-		AchievementIds_ = _1.AchievementIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		LevelDifficulty_ = p1.LevelDifficulty_;
+		LevelNumber_ = p1.LevelNumber_;
+		IsWin_ = p1.IsWin_;
+		AchievementIds_ = p1.AchievementIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class FaBaoChallengeBattleFinishAck : IMessage<FaBaoChallengeBattl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FaBaoChallengeBattleFinishAck);
+		return Equals(p1 as FaBaoChallengeBattleFinishAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FaBaoChallengeBattleFinishAck _1)
+	public bool Equals(FaBaoChallengeBattleFinishAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (LevelDifficulty != _1.LevelDifficulty)
+		if (LevelDifficulty != p1.LevelDifficulty)
 		{
 			return false;
 		}
-		if (LevelNumber != _1.LevelNumber)
+		if (LevelNumber != p1.LevelNumber)
 		{
 			return false;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		if (!AchievementIds_.Equals(_1.AchievementIds_))
+		if (!AchievementIds_.Equals(p1.AchievementIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class FaBaoChallengeBattleFinishAck : IMessage<FaBaoChallengeBattl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (LevelDifficulty != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LevelDifficulty);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LevelDifficulty);
 		}
 		if (LevelNumber != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LevelNumber);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LevelNumber);
 		}
 		if (IsWin)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsWin);
 		}
-		AchievementIds_.WriteTo(_1, _repeated_AchievementIds_codec);
+		AchievementIds_.WriteTo(p1, _repeated_AchievementIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,57 +255,57 @@ public sealed class FaBaoChallengeBattleFinishAck : IMessage<FaBaoChallengeBattl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FaBaoChallengeBattleFinishAck _1)
+	public void MergeFrom(FaBaoChallengeBattleFinishAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.LevelDifficulty != 0)
+			if (p1.LevelDifficulty != 0)
 			{
-				LevelDifficulty = _1.LevelDifficulty;
+				LevelDifficulty = p1.LevelDifficulty;
 			}
-			if (_1.LevelNumber != 0)
+			if (p1.LevelNumber != 0)
 			{
-				LevelNumber = _1.LevelNumber;
+				LevelNumber = p1.LevelNumber;
 			}
-			if (_1.IsWin)
+			if (p1.IsWin)
 			{
-				IsWin = _1.IsWin;
+				IsWin = p1.IsWin;
 			}
-			AchievementIds_.Add(_1.AchievementIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			AchievementIds_.Add(p1.AchievementIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				LevelDifficulty = _1.ReadInt32();
+				LevelDifficulty = p1.ReadInt32();
 				break;
 			case 24u:
-				LevelNumber = _1.ReadInt32();
+				LevelNumber = p1.ReadInt32();
 				break;
 			case 32u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			case 40u:
 			case 42u:
-				AchievementIds_.AddEntriesFrom(_1, _repeated_AchievementIds_codec);
+				AchievementIds_.AddEntriesFrom(p1, _repeated_AchievementIds_codec);
 				break;
 			}
 		}

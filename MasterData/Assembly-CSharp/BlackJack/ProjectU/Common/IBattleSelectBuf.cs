@@ -5,9 +5,9 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleSelectBuf
 {
-	int _0024GEd(CTriditionalStyleBufType _1);
+	int _0024IFd(CTriditionalStyleBufType p1);
 
-	int _0024hEd();
+	int _0024jFd();
 
-	List<ConfigDataCTriditionalStyleBufInfo> _0024HEd();
+	List<ConfigDataCTriditionalStyleBufInfo> _0024JFd();
 }

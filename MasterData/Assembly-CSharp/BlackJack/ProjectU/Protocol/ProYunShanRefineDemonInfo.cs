@@ -54,12 +54,12 @@ public sealed class ProYunShanRefineDemonInfo : IMessage<ProYunShanRefineDemonIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProYunShanRefineDemonInfo(ProYunShanRefineDemonInfo _1)
+	public ProYunShanRefineDemonInfo(ProYunShanRefineDemonInfo p1)
 		: this()
 	{
-		BestRecordScore_ = _1.BestRecordScore_;
-		CompletedFixOrders_ = _1.CompletedFixOrders_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BestRecordScore_ = p1.BestRecordScore_;
+		CompletedFixOrders_ = p1.CompletedFixOrders_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProYunShanRefineDemonInfo : IMessage<ProYunShanRefineDemonIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProYunShanRefineDemonInfo);
+		return Equals(p1 as ProYunShanRefineDemonInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProYunShanRefineDemonInfo _1)
+	public bool Equals(ProYunShanRefineDemonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (BestRecordScore != _1.BestRecordScore)
+		if (BestRecordScore != p1.BestRecordScore)
 		{
 			return false;
 		}
-		if (!CompletedFixOrders_.Equals(_1.CompletedFixOrders_))
+		if (!CompletedFixOrders_.Equals(p1.CompletedFixOrders_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProYunShanRefineDemonInfo : IMessage<ProYunShanRefineDemonIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BestRecordScore != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(BestRecordScore);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(BestRecordScore);
 		}
-		CompletedFixOrders_.WriteTo(_1, _repeated_CompletedFixOrders_codec);
+		CompletedFixOrders_.WriteTo(p1, _repeated_CompletedFixOrders_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,36 +150,36 @@ public sealed class ProYunShanRefineDemonInfo : IMessage<ProYunShanRefineDemonIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProYunShanRefineDemonInfo _1)
+	public void MergeFrom(ProYunShanRefineDemonInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.BestRecordScore != 0)
+			if (p1.BestRecordScore != 0)
 			{
-				BestRecordScore = _1.BestRecordScore;
+				BestRecordScore = p1.BestRecordScore;
 			}
-			CompletedFixOrders_.Add(_1.CompletedFixOrders_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CompletedFixOrders_.Add(p1.CompletedFixOrders_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				BestRecordScore = _1.ReadInt32();
+				BestRecordScore = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				CompletedFixOrders_.AddEntriesFrom(_1, _repeated_CompletedFixOrders_codec);
+				CompletedFixOrders_.AddEntriesFrom(p1, _repeated_CompletedFixOrders_codec);
 				break;
 			}
 		}

@@ -19,7 +19,7 @@ public sealed class ConfigDataCopySkillInheritBufFilterInfo : IMessage<ConfigDat
 
 	public const int BufFuncTypesFieldNumber = 3;
 
-	private static readonly FieldCodec<BufFuncType> _repeated_BufFuncTypes_codec = FieldCodec.ForEnum(26u, (BufFuncType result) => (int)result, (int result) => (BufFuncType)result);
+	private static readonly FieldCodec<BufFuncType> _repeated_BufFuncTypes_codec = FieldCodec.ForEnum(26u, (BufFuncType p1) => (int)p1, (int p1) => (BufFuncType)p1);
 
 	private RepeatedField<BufFuncType> BufFuncTypes_ = CommonFields.DefaultBufFuncTypes;
 
@@ -54,12 +54,12 @@ public sealed class ConfigDataCopySkillInheritBufFilterInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCopySkillInheritBufFilterInfo(ConfigDataCopySkillInheritBufFilterInfo _1)
+	public ConfigDataCopySkillInheritBufFilterInfo(ConfigDataCopySkillInheritBufFilterInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BufFuncTypes_ = _1.BufFuncTypes_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BufFuncTypes_ = p1.BufFuncTypes_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ConfigDataCopySkillInheritBufFilterInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCopySkillInheritBufFilterInfo);
+		return Equals(p1 as ConfigDataCopySkillInheritBufFilterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCopySkillInheritBufFilterInfo _1)
+	public bool Equals(ConfigDataCopySkillInheritBufFilterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!BufFuncTypes_.Equals(_1.BufFuncTypes_))
+		if (!BufFuncTypes_.Equals(p1.BufFuncTypes_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ConfigDataCopySkillInheritBufFilterInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		BufFuncTypes_.WriteTo(_1, _repeated_BufFuncTypes_codec);
+		BufFuncTypes_.WriteTo(p1, _repeated_BufFuncTypes_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,20 +150,20 @@ public sealed class ConfigDataCopySkillInheritBufFilterInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCopySkillInheritBufFilterInfo _1)
+	public void MergeFrom(ConfigDataCopySkillInheritBufFilterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (BufFuncTypes_ == CommonFields.DefaultBufFuncTypes)
 		{
 			BufFuncTypes_ = CommonFields.TempBufFuncTypes;
-			BufFuncTypes_.Add(_1.BufFuncTypes_);
+			BufFuncTypes_.Add(p1.BufFuncTypes_);
 			if (BufFuncTypes_.Count != 0)
 			{
 				CommonFields.TempBufFuncTypes = new RepeatedField<BufFuncType>();
@@ -175,31 +175,31 @@ public sealed class ConfigDataCopySkillInheritBufFilterInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			BufFuncTypes_.Add(_1.BufFuncTypes_);
+			BufFuncTypes_.Add(p1.BufFuncTypes_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (BufFuncTypes_ == CommonFields.DefaultBufFuncTypes)
 				{
 					BufFuncTypes_ = CommonFields.TempBufFuncTypes;
-					BufFuncTypes_.AddEntriesFrom(_1, _repeated_BufFuncTypes_codec);
+					BufFuncTypes_.AddEntriesFrom(p1, _repeated_BufFuncTypes_codec);
 					if (BufFuncTypes_.Count != 0)
 					{
 						CommonFields.TempBufFuncTypes = new RepeatedField<BufFuncType>();
@@ -211,7 +211,7 @@ public sealed class ConfigDataCopySkillInheritBufFilterInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					BufFuncTypes_.AddEntriesFrom(_1, _repeated_BufFuncTypes_codec);
+					BufFuncTypes_.AddEntriesFrom(p1, _repeated_BufFuncTypes_codec);
 				}
 				break;
 			}

@@ -60,19 +60,19 @@ public class ArenaSweepUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		SetButtonClickListener("m_blackBGButton", OnCloseButtonClickCallBack);
-		m_mainUIState.SetActiveSafely(_1: false);
+		m_mainUIState.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateInfo(ArenaPlayerInfo _1)
+	public void UpdateInfo(ArenaPlayerInfo p1)
 	{
-		ArenaBattleReportInfo arenaBattleReportInfo = ArenaHelper._0024PDb();
+		ArenaBattleReportInfo arenaBattleReportInfo = ArenaHelper._0024veb();
 		if (arenaBattleReportInfo != null)
 		{
 			m_nameText.text = arenaBattleReportInfo.DefenderInfo.Name;
 			m_levelText.text = arenaBattleReportInfo.DefenderInfo.Level.ToString();
-			int num = ArenaHelper._0024eDb(_1: true, arenaBattleReportInfo.Difficulty);
+			int num = ArenaHelper._0024Jeb(p1: true, arenaBattleReportInfo.Difficulty);
 			m_integralValue.text = $"+{num}";
-			int num2 = ArenaHelper._0024DDb(arenaBattleReportInfo.IsAutoBattle, arenaBattleReportInfo.Difficulty);
+			int num2 = ArenaHelper._0024jeb(arenaBattleReportInfo.IsAutoBattle, arenaBattleReportInfo.Difficulty);
 			m_winPointValue.text = $"+{num2}";
 			UIUtility.SetPlayerHeadIcon(arenaBattleReportInfo.DefenderInfo.HeadIcon, m_charImage, m_rarityImage, m_headFrameDummy);
 			m_infoGroupUIState.SetToUIStateExtra("Normal");
@@ -87,10 +87,10 @@ public class ArenaSweepUIController : UIControllerBase
 			ReportInstanceId = 0uL;
 			m_sweepConfirmButtonUIState.SetToUIStateExtra("Grey");
 		}
-		int num3 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ArenaSweepDailyMaxCount);
-		int num4 = GameStaticVar.gamePlayer._0024nGD();
+		int num3 = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ArenaSweepDailyMaxCount);
+		int num4 = GameStaticVar.gamePlayer._0024pHD();
 		m_timeNumText.text = (num3 - num4).ToString();
-		m_mainUIState.SetActiveSafely(_1: true);
+		m_mainUIState.SetActiveSafely(p2: true);
 		m_mainUIState.SetToUIStateExtra("Show");
 	}
 
@@ -99,16 +99,16 @@ public class ArenaSweepUIController : UIControllerBase
 		InternalCloseUI();
 	}
 
-	private void OnCloseButtonClickCallBack(UIControllerBase _1)
+	private void OnCloseButtonClickCallBack(UIControllerBase p1)
 	{
 		InternalCloseUI();
 	}
 
 	private void InternalCloseUI()
 	{
-		m_mainUIState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			m_mainUIState.SetActiveSafely(_1: false);
+			m_mainUIState.SetActiveSafely(p2: false);
 		});
 	}
 }

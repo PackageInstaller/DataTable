@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class RiftReviewDataContainer : RiftReviewDataContainerBase, IRiftReviewDataContainer, IRiftReviewDataContainerBase
 {
-	private RiftReviewDataSection _0024Fgb;
+	private RiftReviewDataSection _0024dGb;
 
-	public override void _0024wED(RiftReviewDataSectionBase _1)
+	public override void _0024yFD(RiftReviewDataSectionBase p1)
 	{
-		base._0024wED(_1);
-		_0024Fgb = _1 as RiftReviewDataSection;
+		base._0024yFD(p1);
+		_0024dGb = p1 as RiftReviewDataSection;
 	}
 }

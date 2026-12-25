@@ -5,12 +5,12 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillAttachBufToFacilitie : ActorSkillAttachBuf
 {
-	public ActorSkillAttachBufToFacilitie(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillAttachBufToFacilitie(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	private int _0024VcA()
+	private int _0024ACA()
 	{
 		if (m_conf.FuncParams.Count > 0)
 		{
@@ -19,7 +19,7 @@ public class ActorSkillAttachBufToFacilitie : ActorSkillAttachBuf
 		return 0;
 	}
 
-	protected override List<int> _0024gSC()
+	protected override List<int> _0024ETC()
 	{
 		int count = m_conf.FuncParams.Count;
 		if (count > 1)
@@ -29,17 +29,17 @@ public class ActorSkillAttachBufToFacilitie : ActorSkillAttachBuf
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	protected override bool _0024jSC(BattleActorBase _1)
+	protected override bool _0024HTC(BattleActorBase p1)
 	{
-		if (_1._0024aFC() != BattleActorType.Facilitie)
+		if (p1._0024VgC() != BattleActorType.Facilitie)
 		{
 			return false;
 		}
-		if (!(_1 is BattleActorFacilitie battleActorFacilitie))
+		if (!(p1 is BattleActorFacilitie battleActorFacilitie))
 		{
 			return false;
 		}
-		int num = _0024VcA();
+		int num = _0024ACA();
 		if (num > 0 && battleActorFacilitie.CurrentState != null && battleActorFacilitie.CurrentState.Config.ID != num)
 		{
 			return false;

@@ -11,16 +11,16 @@ public class GuildTalentDataSection : GuildTalentDataSectionBase, IGuildDataSect
 
 	public DateTime NextRefreshTime { get; set; }
 
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		ProGuildTalentDSInfo proGuildTalentDSInfo = _1 as ProGuildTalentDSInfo;
+		ProGuildTalentDSInfo proGuildTalentDSInfo = p1 as ProGuildTalentDSInfo;
 		foreach (ProGuildTalentStatusInfo item in proGuildTalentDSInfo.GuildTalentInfo)
 		{
-			m_talentId2Exp.Add(item.TalentID, PBTransformer._0024uAB(item));
+			m_talentId2Exp.Add(item.TalentID, PBTransformer._0024BBB(item));
 		}
 		m_recommendedTalentId = proGuildTalentDSInfo.RecommendedTalentID;
-		_0024Kcb((ushort)proGuildTalentDSInfo.Version, (ushort)proGuildTalentDSInfo.Version);
+		_0024PCb((ushort)proGuildTalentDSInfo.Version, (ushort)proGuildTalentDSInfo.Version);
 	}
 
 	public override void ClearInitedData()

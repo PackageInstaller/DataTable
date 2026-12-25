@@ -143,7 +143,7 @@ public sealed class ConfigDataRelicBattleRelicInfo : IMessage<ConfigDataRelicBat
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRelicBattleRelicInfo()
@@ -151,18 +151,18 @@ public sealed class ConfigDataRelicBattleRelicInfo : IMessage<ConfigDataRelicBat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRelicBattleRelicInfo(ConfigDataRelicBattleRelicInfo _1)
+	public ConfigDataRelicBattleRelicInfo(ConfigDataRelicBattleRelicInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RefBufId_ = _1.RefBufId_;
-		ResPath_ = _1.ResPath_;
-		ShowSkillId_ = _1.ShowSkillId_;
-		ShowBuffList_ = _1.ShowBuffList_.Clone();
-		ShowBattleAssistList_ = _1.ShowBattleAssistList_.Clone();
-		prefabPath_ = _1.prefabPath_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RefBufId_ = p1.RefBufId_;
+		ResPath_ = p1.ResPath_;
+		ShowSkillId_ = p1.ShowSkillId_;
+		ShowBuffList_ = p1.ShowBuffList_.Clone();
+		ShowBattleAssistList_ = p1.ShowBattleAssistList_.Clone();
+		prefabPath_ = p1.prefabPath_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -172,55 +172,55 @@ public sealed class ConfigDataRelicBattleRelicInfo : IMessage<ConfigDataRelicBat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRelicBattleRelicInfo);
+		return Equals(p1 as ConfigDataRelicBattleRelicInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRelicBattleRelicInfo _1)
+	public bool Equals(ConfigDataRelicBattleRelicInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (RefBufId != _1.RefBufId)
+		if (RefBufId != p1.RefBufId)
 		{
 			return false;
 		}
-		if (ResPath != _1.ResPath)
+		if (ResPath != p1.ResPath)
 		{
 			return false;
 		}
-		if (ShowSkillId != _1.ShowSkillId)
+		if (ShowSkillId != p1.ShowSkillId)
 		{
 			return false;
 		}
-		if (!ShowBuffList_.Equals(_1.ShowBuffList_))
+		if (!ShowBuffList_.Equals(p1.ShowBuffList_))
 		{
 			return false;
 		}
-		if (!ShowBattleAssistList_.Equals(_1.ShowBattleAssistList_))
+		if (!ShowBattleAssistList_.Equals(p1.ShowBattleAssistList_))
 		{
 			return false;
 		}
-		if (prefabPath != _1.prefabPath)
+		if (prefabPath != p1.prefabPath)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -267,43 +267,43 @@ public sealed class ConfigDataRelicBattleRelicInfo : IMessage<ConfigDataRelicBat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (RefBufId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RefBufId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RefBufId);
 		}
 		if (ResPath.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(ResPath);
+			p1.WriteRawTag(34);
+			p1.WriteString(ResPath);
 		}
 		if (ShowSkillId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ShowSkillId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ShowSkillId);
 		}
-		ShowBuffList_.WriteTo(_1, _repeated_ShowBuffList_codec);
-		ShowBattleAssistList_.WriteTo(_1, _repeated_ShowBattleAssistList_codec);
+		ShowBuffList_.WriteTo(p1, _repeated_ShowBuffList_codec);
+		ShowBattleAssistList_.WriteTo(p1, _repeated_ShowBattleAssistList_codec);
 		if (prefabPath.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(prefabPath);
+			p1.WriteRawTag(66);
+			p1.WriteString(prefabPath);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -345,32 +345,32 @@ public sealed class ConfigDataRelicBattleRelicInfo : IMessage<ConfigDataRelicBat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRelicBattleRelicInfo _1)
+	public void MergeFrom(ConfigDataRelicBattleRelicInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.RefBufId != 0)
+		if (p1.RefBufId != 0)
 		{
-			RefBufId = _1.RefBufId;
+			RefBufId = p1.RefBufId;
 		}
-		if (_1.ResPath.Length != 0)
+		if (p1.ResPath.Length != 0)
 		{
-			ResPath = _1.ResPath;
+			ResPath = p1.ResPath;
 		}
-		if (_1.ShowSkillId != 0)
+		if (p1.ShowSkillId != 0)
 		{
-			ShowSkillId = _1.ShowSkillId;
+			ShowSkillId = p1.ShowSkillId;
 		}
 		if (ShowBuffList_ == CommonFields.DefaultInts)
 		{
 			ShowBuffList_ = CommonFields.TempInts;
-			ShowBuffList_.Add(_1.ShowBuffList_);
+			ShowBuffList_.Add(p1.ShowBuffList_);
 			if (ShowBuffList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -382,12 +382,12 @@ public sealed class ConfigDataRelicBattleRelicInfo : IMessage<ConfigDataRelicBat
 		}
 		else
 		{
-			ShowBuffList_.Add(_1.ShowBuffList_);
+			ShowBuffList_.Add(p1.ShowBuffList_);
 		}
 		if (ShowBattleAssistList_ == CommonFields.DefaultInts)
 		{
 			ShowBattleAssistList_ = CommonFields.TempInts;
-			ShowBattleAssistList_.Add(_1.ShowBattleAssistList_);
+			ShowBattleAssistList_.Add(p1.ShowBattleAssistList_);
 			if (ShowBattleAssistList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -399,48 +399,48 @@ public sealed class ConfigDataRelicBattleRelicInfo : IMessage<ConfigDataRelicBat
 		}
 		else
 		{
-			ShowBattleAssistList_.Add(_1.ShowBattleAssistList_);
+			ShowBattleAssistList_.Add(p1.ShowBattleAssistList_);
 		}
-		if (_1.prefabPath.Length != 0)
+		if (p1.prefabPath.Length != 0)
 		{
-			prefabPath = _1.prefabPath;
+			prefabPath = p1.prefabPath;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				RefBufId = _1.ReadInt32();
+				RefBufId = p1.ReadInt32();
 				break;
 			case 34u:
-				ResPath = string.Intern(_1.ReadString());
+				ResPath = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				ShowSkillId = _1.ReadInt32();
+				ShowSkillId = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (ShowBuffList_ == CommonFields.DefaultInts)
 				{
 					ShowBuffList_ = CommonFields.TempInts;
-					ShowBuffList_.AddEntriesFrom(_1, _repeated_ShowBuffList_codec);
+					ShowBuffList_.AddEntriesFrom(p1, _repeated_ShowBuffList_codec);
 					if (ShowBuffList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -452,7 +452,7 @@ public sealed class ConfigDataRelicBattleRelicInfo : IMessage<ConfigDataRelicBat
 				}
 				else
 				{
-					ShowBuffList_.AddEntriesFrom(_1, _repeated_ShowBuffList_codec);
+					ShowBuffList_.AddEntriesFrom(p1, _repeated_ShowBuffList_codec);
 				}
 				break;
 			case 56u:
@@ -460,7 +460,7 @@ public sealed class ConfigDataRelicBattleRelicInfo : IMessage<ConfigDataRelicBat
 				if (ShowBattleAssistList_ == CommonFields.DefaultInts)
 				{
 					ShowBattleAssistList_ = CommonFields.TempInts;
-					ShowBattleAssistList_.AddEntriesFrom(_1, _repeated_ShowBattleAssistList_codec);
+					ShowBattleAssistList_.AddEntriesFrom(p1, _repeated_ShowBattleAssistList_codec);
 					if (ShowBattleAssistList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -472,14 +472,14 @@ public sealed class ConfigDataRelicBattleRelicInfo : IMessage<ConfigDataRelicBat
 				}
 				else
 				{
-					ShowBattleAssistList_.AddEntriesFrom(_1, _repeated_ShowBattleAssistList_codec);
+					ShowBattleAssistList_.AddEntriesFrom(p1, _repeated_ShowBattleAssistList_codec);
 				}
 				break;
 			case 66u:
-				prefabPath = string.Intern(_1.ReadString());
+				prefabPath = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

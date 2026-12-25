@@ -95,14 +95,14 @@ public sealed class SouShenPVPMatchingReq : IMessage<SouShenPVPMatchingReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public SouShenPVPMatchingReq(SouShenPVPMatchingReq _1)
+	public SouShenPVPMatchingReq(SouShenPVPMatchingReq p1)
 		: this()
 	{
-		BattleType_ = _1.BattleType_;
-		CardGroupId_ = _1.CardGroupId_;
-		PreCardGroupId_ = _1.PreCardGroupId_;
-		AlterEffectId_ = _1.AlterEffectId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BattleType_ = p1.BattleType_;
+		CardGroupId_ = p1.CardGroupId_;
+		PreCardGroupId_ = p1.PreCardGroupId_;
+		AlterEffectId_ = p1.AlterEffectId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class SouShenPVPMatchingReq : IMessage<SouShenPVPMatchingReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SouShenPVPMatchingReq);
+		return Equals(p1 as SouShenPVPMatchingReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SouShenPVPMatchingReq _1)
+	public bool Equals(SouShenPVPMatchingReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (BattleType != _1.BattleType)
+		if (BattleType != p1.BattleType)
 		{
 			return false;
 		}
-		if (CardGroupId != _1.CardGroupId)
+		if (CardGroupId != p1.CardGroupId)
 		{
 			return false;
 		}
-		if (PreCardGroupId != _1.PreCardGroupId)
+		if (PreCardGroupId != p1.PreCardGroupId)
 		{
 			return false;
 		}
-		if (AlterEffectId != _1.AlterEffectId)
+		if (AlterEffectId != p1.AlterEffectId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class SouShenPVPMatchingReq : IMessage<SouShenPVPMatchingReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BattleType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(BattleType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(BattleType);
 		}
 		if (CardGroupId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CardGroupId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CardGroupId);
 		}
 		if (PreCardGroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PreCardGroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PreCardGroupId);
 		}
 		if (AlterEffectId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(AlterEffectId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(AlterEffectId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class SouShenPVPMatchingReq : IMessage<SouShenPVPMatchingReq>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SouShenPVPMatchingReq _1)
+	public void MergeFrom(SouShenPVPMatchingReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.BattleType != 0)
+			if (p1.BattleType != 0)
 			{
-				BattleType = _1.BattleType;
+				BattleType = p1.BattleType;
 			}
-			if (_1.CardGroupId != 0)
+			if (p1.CardGroupId != 0)
 			{
-				CardGroupId = _1.CardGroupId;
+				CardGroupId = p1.CardGroupId;
 			}
-			if (_1.PreCardGroupId != 0)
+			if (p1.PreCardGroupId != 0)
 			{
-				PreCardGroupId = _1.PreCardGroupId;
+				PreCardGroupId = p1.PreCardGroupId;
 			}
-			if (_1.AlterEffectId != 0)
+			if (p1.AlterEffectId != 0)
 			{
-				AlterEffectId = _1.AlterEffectId;
+				AlterEffectId = p1.AlterEffectId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				BattleType = _1.ReadInt32();
+				BattleType = p1.ReadInt32();
 				break;
 			case 16u:
-				CardGroupId = _1.ReadInt32();
+				CardGroupId = p1.ReadInt32();
 				break;
 			case 24u:
-				PreCardGroupId = _1.ReadInt32();
+				PreCardGroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				AlterEffectId = _1.ReadInt32();
+				AlterEffectId = p1.ReadInt32();
 				break;
 			}
 		}

@@ -28,32 +28,32 @@ public class XiYouStoryLineReviewItemController : UIControllerBase
 		m_gotoBtn.AddClickListener(OnGotoBtnClick);
 	}
 
-	public void FillInfo(LineSectionInfo _1)
+	public void FillInfo(LineSectionInfo p1)
 	{
-		m_sectionInfo = _1;
-		if (_1.SectionType == UnrealSeaLineSectionType.UnrealSeaLineSectionType_Dialog)
+		m_sectionInfo = p1;
+		if (p1.SectionType == UnrealSeaLineSectionType.UnrealSeaLineSectionType_Dialog)
 		{
-			ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(_1.SectionId);
+			ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(p1.SectionId);
 			if (configDataUnrealSeaDialogSectionInfo != null)
 			{
 				m_titleText.SetTextSafely(configDataUnrealSeaDialogSectionInfo.Name);
 			}
 		}
-		else if (_1.SectionType == UnrealSeaLineSectionType.UnrealSeaLineSectionType_Battle)
+		else if (p1.SectionType == UnrealSeaLineSectionType.UnrealSeaLineSectionType_Battle)
 		{
-			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.SectionId);
+			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(p1.SectionId);
 			if (configDataUnrealSeaBattleSectionInfo != null)
 			{
 				m_titleText.SetTextSafely(configDataUnrealSeaBattleSectionInfo.Name);
 			}
 		}
-		bool flag = GameStaticVar.gamePlayer._0024yzD(_1.SectionType, _1.SectionId);
+		bool flag = GameStaticVar.gamePlayer._0024aAe(p1.SectionType, p1.SectionId);
 		m_unlockState.SetToUIStateExtra(flag ? "Common" : "Locking");
 	}
 
 	private void OnGotoBtnClick()
 	{
-		if (GameStaticVar.gamePlayer._0024yzD(m_sectionInfo.SectionType, m_sectionInfo.SectionId) && ActionOnGotoBtnClick != null)
+		if (GameStaticVar.gamePlayer._0024aAe(m_sectionInfo.SectionType, m_sectionInfo.SectionId) && ActionOnGotoBtnClick != null)
 		{
 			ActionOnGotoBtnClick(m_sectionInfo);
 		}

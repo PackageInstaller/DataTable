@@ -24,12 +24,12 @@ public class FunctionAchTipManager : Singleton<FunctionAchTipManager>
 
 	protected ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public List<NotificationMessage> GetMessagesByType(NotificationMessageType _1)
+	public List<NotificationMessage> GetMessagesByType(NotificationMessageType p1)
 	{
 		List<NotificationMessage> list = new List<NotificationMessage>();
 		foreach (NotificationMessage messages in m_messagesList)
 		{
-			if (messages.MessageType == _1)
+			if (messages.MessageType == p1)
 			{
 				list.Add(messages);
 			}
@@ -37,11 +37,11 @@ public class FunctionAchTipManager : Singleton<FunctionAchTipManager>
 		return list;
 	}
 
-	public NotificationMessage GetWeaponReciptGainById(int _1)
+	public NotificationMessage GetWeaponReciptGainById(int p1)
 	{
 		foreach (NotificationMessage weaponRecipeGain in m_weaponRecipeGainList)
 		{
-			if ((int)weaponRecipeGain.MessageParams.get_Item(0) == _1)
+			if ((int)weaponRecipeGain.MessageParams.get_Item(0) == p1)
 			{
 				return weaponRecipeGain;
 			}
@@ -49,7 +49,7 @@ public class FunctionAchTipManager : Singleton<FunctionAchTipManager>
 		return null;
 	}
 
-	public void RemoveWeaponReciptGainById(int _1)
+	public void RemoveWeaponReciptGainById(int p1)
 	{
 		if (m_weaponRecipeGainList.Count == 0)
 		{
@@ -57,7 +57,7 @@ public class FunctionAchTipManager : Singleton<FunctionAchTipManager>
 		}
 		foreach (NotificationMessage weaponRecipeGain in m_weaponRecipeGainList)
 		{
-			if ((int)weaponRecipeGain.MessageParams.get_Item(0) == _1)
+			if ((int)weaponRecipeGain.MessageParams.get_Item(0) == p1)
 			{
 				m_weaponRecipeGainList.Remove(weaponRecipeGain);
 				break;
@@ -70,15 +70,15 @@ public class FunctionAchTipManager : Singleton<FunctionAchTipManager>
 		return m_messagesList;
 	}
 
-	public void RemoveIndexMessageList(int _1)
+	public void RemoveIndexMessageList(int p1)
 	{
-		if (m_messagesList.Count <= _1)
+		if (m_messagesList.Count <= p1)
 		{
 			Debug.LogError("RemoveIndexMessageList index is error !");
 		}
 		else
 		{
-			m_messagesList.RemoveAt(_1);
+			m_messagesList.RemoveAt(p1);
 		}
 	}
 
@@ -87,33 +87,33 @@ public class FunctionAchTipManager : Singleton<FunctionAchTipManager>
 		return m_divineWeaponAchList;
 	}
 
-	public void RemoveIndexDivineWeaponAchList(int _1)
+	public void RemoveIndexDivineWeaponAchList(int p1)
 	{
-		if (m_divineWeaponAchList.Count <= _1)
+		if (m_divineWeaponAchList.Count <= p1)
 		{
 			Debug.LogError("RemoveIndexMessageList index is error !");
 		}
 		else
 		{
-			m_divineWeaponAchList.RemoveAt(_1);
+			m_divineWeaponAchList.RemoveAt(p1);
 		}
 	}
 
-	public void ChangeExcludeTipFunList(string _1, bool _1)
+	public void ChangeExcludeTipFunList(string p1, bool p2)
 	{
-		if (m_excludeTipFunList.Contains(_1) && !_1)
+		if (m_excludeTipFunList.Contains(p1) && !p2)
 		{
-			m_excludeTipFunList.Remove(_1);
+			m_excludeTipFunList.Remove(p1);
 		}
-		else if (!m_excludeTipFunList.Contains(_1) & _1)
+		else if (!m_excludeTipFunList.Contains(p1) & p2)
 		{
-			m_excludeTipFunList.Add(_1);
+			m_excludeTipFunList.Add(p1);
 		}
 	}
 
 	protected override void Init()
 	{
-		m_playerContext.GamePlayer._0024wVd(OnMessageNotify);
+		m_playerContext.GamePlayer._0024yWd(OnMessageNotify);
 	}
 
 	protected override void UnInit()
@@ -122,28 +122,28 @@ public class FunctionAchTipManager : Singleton<FunctionAchTipManager>
 		m_weaponRecipeGainList.Clear();
 	}
 
-	private void OnMessageNotify(NotificationMessage _1)
+	private void OnMessageNotify(NotificationMessage p1)
 	{
-		if (_1 == null || m_excludeTipFunList.Count > 0)
+		if (p1 == null || m_excludeTipFunList.Count > 0)
 		{
 			return;
 		}
-		if (_1.MessageType == NotificationMessageType.NotificationMessageType_weaponReceipt)
+		if (p1.MessageType == NotificationMessageType.NotificationMessageType_weaponReceipt)
 		{
-			m_weaponRecipeGainList.Add(_1);
+			m_weaponRecipeGainList.Add(p1);
 			CharacterUtil.UpdateAllWeaponUpgrade();
 		}
-		bool flag = IsMessageValid(_1);
-		Debug.Log($"[FunctionAchTipManager] isValid: {flag}, msgType: {_1.MessageType}, msgParams: {JsonConvert.SerializeObject(_1.MessageParams)}");
+		bool flag = IsMessageValid(p1);
+		Debug.Log($"[FunctionAchTipManager] isValid: {flag}, msgType: {p1.MessageType}, msgParams: {JsonConvert.SerializeObject(p1.MessageParams)}");
 		if (flag)
 		{
-			if (IsDivineWeaponList(_1))
+			if (IsDivineWeaponList(p1))
 			{
-				m_divineWeaponAchList.Add(_1);
+				m_divineWeaponAchList.Add(p1);
 			}
 			else
 			{
-				m_messagesList.Add(_1);
+				m_messagesList.Add(p1);
 			}
 			ShowFuncAchTip();
 			ShowWeaponDivineTip();
@@ -170,9 +170,9 @@ public class FunctionAchTipManager : Singleton<FunctionAchTipManager>
 		if (m_divineWeaponAchList.Count > 0 && CanShowTip() && !ArtifactNewQuestUITask.IsActive())
 		{
 			NotificationMessage notificationMessage = m_divineWeaponAchList.get_Item(0);
-			int num = (int)notificationMessage.MessageParams.get_Item(0);
-			int num2 = (int)notificationMessage.MessageParams.get_Item(1);
-			ArtifactNewQuestUITask.StartUITask(num, num2);
+			int p = (int)notificationMessage.MessageParams.get_Item(0);
+			int p2 = (int)notificationMessage.MessageParams.get_Item(1);
+			ArtifactNewQuestUITask.StartUITask(p, p2);
 			m_divineWeaponAchList.RemoveAt(0);
 		}
 	}
@@ -186,38 +186,38 @@ public class FunctionAchTipManager : Singleton<FunctionAchTipManager>
 		return true;
 	}
 
-	private bool IsMessageValid(NotificationMessage _1)
+	private bool IsMessageValid(NotificationMessage p1)
 	{
-		if (_1.MessageType == NotificationMessageType.NotificationMessageType_FootprintAchievementComplete)
+		if (p1.MessageType == NotificationMessageType.NotificationMessageType_FootprintAchievementComplete)
 		{
-			int messageType = (int)_1.MessageType;
+			int messageType = (int)p1.MessageType;
 			if (ConfigDataLoader.Instance.GetConfigDataNotificationTemplate(messageType) == null)
 			{
 				return false;
 			}
-			_ = (int)_1.MessageParams.get_Item(0);
-			int num = (int)_1.MessageParams.get_Item(1);
-			ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(num);
+			_ = (int)p1.MessageParams.get_Item(0);
+			int p2 = (int)p1.MessageParams.get_Item(1);
+			ConfigDataCharacterAchievementInfo configDataCharacterAchievementInfo = ConfigDataLoader.Instance.GetConfigDataCharacterAchievementInfo(p2);
 			if (configDataCharacterAchievementInfo != null && configDataCharacterAchievementInfo.Type == CharacterAchievementType.CharacterAchievementType_Home)
 			{
 				return false;
 			}
-			if (IsChildAchievement(_1))
+			if (IsChildAchievement(p1))
 			{
 				return false;
 			}
 		}
-		else if (_1.MessageType == NotificationMessageType.NotificationMessageType_CourseMissionComplete)
+		else if (p1.MessageType == NotificationMessageType.NotificationMessageType_CourseMissionComplete)
 		{
-			return IsMessageValid_CourseMissionComplete(_1);
+			return IsMessageValid_CourseMissionComplete(p1);
 		}
 		return true;
 	}
 
-	private bool IsMessageValid_CourseMissionComplete(NotificationMessage _1)
+	private bool IsMessageValid_CourseMissionComplete(NotificationMessage p1)
 	{
-		int num = (int)_1.MessageParams.get_Item(0);
-		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(num);
+		int p2 = (int)p1.MessageParams.get_Item(0);
+		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p2);
 		if (configDataMissionInfo != null && configDataMissionInfo.RelatedActivityId > 0)
 		{
 			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(configDataMissionInfo.RelatedActivityId);
@@ -233,38 +233,38 @@ public class FunctionAchTipManager : Singleton<FunctionAchTipManager>
 		return true;
 	}
 
-	private bool IsDivineWeaponList(NotificationMessage _1)
+	private bool IsDivineWeaponList(NotificationMessage p1)
 	{
-		if (_1.MessageType != NotificationMessageType.NotificationMessageType_FootprintAchievementComplete)
+		if (p1.MessageType != NotificationMessageType.NotificationMessageType_FootprintAchievementComplete)
 		{
 			return false;
 		}
-		int num = (int)_1.MessageParams.get_Item(0);
-		int item = (int)_1.MessageParams.get_Item(1);
-		if (!(m_playerContext.GamePlayer._0024qmD(num) is StaticActor staticActor))
+		int p2 = (int)p1.MessageParams.get_Item(0);
+		int item = (int)p1.MessageParams.get_Item(1);
+		if (!(m_playerContext.GamePlayer._0024snD(p2) is StaticActor staticActor))
 		{
 			return false;
 		}
-		return staticActor._0024uld()?.Achievements.Contains(item) ?? false;
+		return staticActor._0024wmd()?.Achievements.Contains(item) ?? false;
 	}
 
-	private bool IsChildAchievement(NotificationMessage _1)
+	private bool IsChildAchievement(NotificationMessage p1)
 	{
-		if (_1.MessageType != NotificationMessageType.NotificationMessageType_FootprintAchievementComplete)
+		if (p1.MessageType != NotificationMessageType.NotificationMessageType_FootprintAchievementComplete)
 		{
 			return false;
 		}
-		int num = (int)_1.MessageParams.get_Item(0);
-		int num2 = (int)_1.MessageParams.get_Item(1);
-		if (!(m_playerContext.GamePlayer._0024qmD(num) is StaticActor staticActor))
+		int p2 = (int)p1.MessageParams.get_Item(0);
+		int p3 = (int)p1.MessageParams.get_Item(1);
+		if (!(m_playerContext.GamePlayer._0024snD(p2) is StaticActor staticActor))
 		{
 			return false;
 		}
-		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = staticActor._0024kKd(num2);
+		ILBStaticActorProcessingAchievement iLBStaticActorProcessingAchievement = staticActor._0024mLd(p3);
 		if (iLBStaticActorProcessingAchievement == null)
 		{
 			return false;
 		}
-		return iLBStaticActorProcessingAchievement._0024eKd() != 0;
+		return iLBStaticActorProcessingAchievement._0024gLd() != 0;
 	}
 }

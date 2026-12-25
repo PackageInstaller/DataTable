@@ -27,19 +27,19 @@ public class JianghuPracticeEventDetailLeftPanelUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_heroListCtrl = GameObjectUtility.AddControllerToGameObject<JianghuPracticeEventHeroListUICtrl>(m_heroPanel);
 		m_heroGroupCtrl = GameObjectUtility.AddControllerToGameObject<JianghuPracticeEditEventHeroGroupCtrl>(m_heroGroup);
-		m_heroListCtrl.actionAfterActorClick += (List<int> obj) =>
+		m_heroListCtrl.actionAfterActorClick += (List<int> p1) =>
 		{
 			if (EventOnActorIconClicked != null)
 			{
-				EventOnActorIconClicked(obj);
+				EventOnActorIconClicked(p1);
 			}
 		};
 	}
 
-	public void UpdateView(ConfigDataCliqueChallengeEventInfo _1, JianghuPracticeDataModel _1)
+	public void UpdateView(ConfigDataCliqueChallengeEventInfo p1, JianghuPracticeDataModel p2)
 	{
-		m_heroListCtrl.RefreshList(m_heroGroupCtrl, _1, _1, _1.ProvideAllOccupiedActorsByType(_1.CliqueType, _1.ID));
-		m_heroGroupCtrl.InitSlots(new List<int>(), _1.FormationCount);
+		m_heroListCtrl.RefreshList(m_heroGroupCtrl, p2, p1, p2.ProvideAllOccupiedActorsByType(p1.CliqueType, p1.ID));
+		m_heroGroupCtrl.InitSlots(new List<int>(), p1.FormationCount);
 	}
 
 	public List<int> GetCurSelectedHeroIds()

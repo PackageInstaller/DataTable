@@ -10,16 +10,16 @@ namespace BlackJack.ProjectU.Common;
 public class PlayerBusinessCardInfo
 {
 	[CompilerGenerated]
-	private int _0024QFA;
+	private int _0024IgA;
 
 	[CompilerGenerated]
-	private int _0024rFA;
+	private int _0024jgA;
 
 	[CompilerGenerated]
-	private int _0024RFA;
+	private int _0024JgA;
 
 	[CompilerGenerated]
-	private int _0024sFA;
+	private int _0024kgA;
 
 	public List<CharSimplestInfo> Characters = new List<CharSimplestInfo>();
 
@@ -30,13 +30,13 @@ public class PlayerBusinessCardInfo
 	public List<PeakArenaInfo> PeakArenaInfos = new List<PeakArenaInfo>();
 
 	[CompilerGenerated]
-	private int _0024SFA;
+	private int _0024KgA;
 
 	[CompilerGenerated]
-	private List<KeyValuePair<int, DateTime>> _0024tFA;
+	private List<KeyValuePair<int, DateTime>> _0024lgA;
 
 	[CompilerGenerated]
-	private int _0024TFA;
+	private int _0024LgA;
 
 	public Dictionary<Rarity, int> UnlockTrophiesRarityAndCount = new Dictionary<Rarity, int>();
 
@@ -45,12 +45,12 @@ public class PlayerBusinessCardInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QFA;
+			return _0024IgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QFA = value;
+			_0024IgA = value;
 		}
 	}
 
@@ -59,12 +59,12 @@ public class PlayerBusinessCardInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rFA;
+			return _0024jgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rFA = value;
+			_0024jgA = value;
 		}
 	}
 
@@ -73,12 +73,12 @@ public class PlayerBusinessCardInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RFA;
+			return _0024JgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RFA = value;
+			_0024JgA = value;
 		}
 	}
 
@@ -87,12 +87,12 @@ public class PlayerBusinessCardInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sFA;
+			return _0024kgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sFA = value;
+			_0024kgA = value;
 		}
 	}
 
@@ -101,12 +101,12 @@ public class PlayerBusinessCardInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SFA;
+			return _0024KgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SFA = value;
+			_0024KgA = value;
 		}
 	}
 
@@ -115,12 +115,12 @@ public class PlayerBusinessCardInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tFA;
+			return _0024lgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tFA = value;
+			_0024lgA = value;
 		}
 	}
 
@@ -129,12 +129,12 @@ public class PlayerBusinessCardInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TFA;
+			return _0024LgA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TFA = value;
+			_0024LgA = value;
 		}
 	}
 

@@ -6,8 +6,8 @@ public class ActionProcessShowExtraHpBarEfx : ActionProcess
 {
 	public bool m_isShow;
 
-	public ActionProcessShowExtraHpBarEfx(int _1)
-		: base(_1)
+	public ActionProcessShowExtraHpBarEfx(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ShowExtraHpBarEfx;
 	}

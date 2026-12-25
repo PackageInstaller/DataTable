@@ -28,19 +28,19 @@ public class PlayerDetailUIController : UIControllerBase
 		SetButtonClickListener("m_closeButton", OnPlayerDetailCloseButtonClick);
 	}
 
-	public void UpdateAndShowInfo(UserSummary _1)
+	public void UpdateAndShowInfo(UserSummary p1)
 	{
-		m_root.SetActiveSafely(_1: true);
-		m_curFocusPlayerInfo = _1;
+		m_root.SetActiveSafely(p2: true);
+		m_curFocusPlayerInfo = p1;
 	}
 
-	private void OnPlayerDetailCloseButtonClick(UIControllerBase _1 = null)
+	private void OnPlayerDetailCloseButtonClick(UIControllerBase p1 = null)
 	{
-		m_root.SetActiveSafely(_1: false);
+		m_root.SetActiveSafely(p2: false);
 		m_curFocusPlayerInfo = null;
 	}
 
-	private void OnPlayerPrivateChatButtonClick(UIControllerBase _1)
+	private void OnPlayerPrivateChatButtonClick(UIControllerBase p1)
 	{
 		if (m_curFocusPlayerInfo != null)
 		{

@@ -55,10 +55,10 @@ public sealed class CommonPropertyInfo : IMessage<CommonPropertyInfo>, IMessage,
 		}
 	}
 
-	public CommonPropertyInfo(PropertiesId _1, int _1)
+	public CommonPropertyInfo(PropertiesId p1, int p2)
 	{
-		Id = _1;
-		Value = _1;
+		Id = p1;
+		Value = p2;
 	}
 
 	[DebuggerNonUserCode]
@@ -67,12 +67,12 @@ public sealed class CommonPropertyInfo : IMessage<CommonPropertyInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public CommonPropertyInfo(CommonPropertyInfo _1)
+	public CommonPropertyInfo(CommonPropertyInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		Value_ = _1.Value_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		Value_ = p1.Value_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -82,31 +82,31 @@ public sealed class CommonPropertyInfo : IMessage<CommonPropertyInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CommonPropertyInfo);
+		return Equals(p1 as CommonPropertyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CommonPropertyInfo _1)
+	public bool Equals(CommonPropertyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (Value != _1.Value)
+		if (Value != p1.Value)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -135,21 +135,21 @@ public sealed class CommonPropertyInfo : IMessage<CommonPropertyInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != PropertiesId.PropertiesId_Level)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)Id);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)Id);
 		}
 		if (Value != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Value);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Value);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -173,38 +173,38 @@ public sealed class CommonPropertyInfo : IMessage<CommonPropertyInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CommonPropertyInfo _1)
+	public void MergeFrom(CommonPropertyInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != PropertiesId.PropertiesId_Level)
+			if (p1.Id != PropertiesId.PropertiesId_Level)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.Value != 0)
+			if (p1.Value != 0)
 			{
-				Value = _1.Value;
+				Value = p1.Value;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id_ = (PropertiesId)_1.ReadEnum();
+				Id_ = (PropertiesId)p1.ReadEnum();
 				break;
 			case 16u:
-				Value = _1.ReadInt32();
+				Value = p1.ReadInt32();
 				break;
 			}
 		}

@@ -26,10 +26,10 @@ public class LoaderBase
 
 	public LoaderState LoadState { get; set; }
 
-	public LoaderBase(int _1)
+	public LoaderBase(int p1)
 	{
 		LoadState = LoaderState.Init;
-		miResID = _1;
+		miResID = p1;
 	}
 
 	public int ID()
@@ -41,12 +41,12 @@ public class LoaderBase
 	{
 	}
 
-	public virtual int StartLoad(Action<LoaderBase> _1, bool _1 = false)
+	public virtual int StartLoad(Action<LoaderBase> p1, bool p2 = false)
 	{
 		LoadState = LoaderState.Running;
 		CollectResource();
-		mFinishLoaderCB = _1;
-		return LoadImpl(_1);
+		mFinishLoaderCB = p1;
+		return LoadImpl(p2);
 	}
 
 	public void Clear()
@@ -59,7 +59,7 @@ public class LoaderBase
 		return mResGameObjects;
 	}
 
-	protected virtual int LoadImpl(bool _1 = false)
+	protected virtual int LoadImpl(bool p1 = false)
 	{
 		int num = 0;
 		if (msResNameList.Count > 0)
@@ -82,12 +82,12 @@ public class LoaderBase
 				}
 				foreach (HashSet<string> value in dictionary.Values)
 				{
-					ResourceManager.Instance.StartLoadAssetsCorutineEx(value, mResGameObjects, OnCompleteLoad, _1);
+					ResourceManager.Instance.StartLoadAssetsCorutineEx(value, mResGameObjects, OnCompleteLoad, p1);
 				}
 			}
 			else
 			{
-				ResourceManager.Instance.StartLoadAssetsCorutineEx(msResNameList, mResGameObjects, OnCompleteLoad, _1);
+				ResourceManager.Instance.StartLoadAssetsCorutineEx(msResNameList, mResGameObjects, OnCompleteLoad, p1);
 				num = 1;
 			}
 		}
@@ -103,11 +103,11 @@ public class LoaderBase
 		LoadState = LoaderState.End;
 	}
 
-	public void AddResourcePath(string _1)
+	public void AddResourcePath(string p1)
 	{
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p1))
 		{
-			msResNameList.Add(_1);
+			msResNameList.Add(p1);
 		}
 	}
 }

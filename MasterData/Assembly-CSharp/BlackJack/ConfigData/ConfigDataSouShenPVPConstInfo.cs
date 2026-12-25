@@ -363,7 +363,7 @@ public sealed class ConfigDataSouShenPVPConstInfo : IMessage<ConfigDataSouShenPV
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024Shb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public string MatchDescStrKey
@@ -378,11 +378,11 @@ public sealed class ConfigDataSouShenPVPConstInfo : IMessage<ConfigDataSouShenPV
 		}
 	}
 
-	public string MatchDesc => ConfigDataUtils._0024MGb(MatchDescStrKey);
+	public string MatchDesc => ConfigDataUtils._0024Shb(MatchDescStrKey);
 
-	public bool IsMatchmakingOpen(DateTime _1)
+	public bool IsMatchmakingOpen(DateTime p1)
 	{
-		if (_1 < PVPStart || _1 > PVPEnd)
+		if (p1 < PVPStart || p1 > PVPEnd)
 		{
 			return false;
 		}
@@ -392,7 +392,7 @@ public sealed class ConfigDataSouShenPVPConstInfo : IMessage<ConfigDataSouShenPV
 		}
 		foreach (MatchTimeInfo matchTime in MatchTimes)
 		{
-			if (MatchOnePeriod(matchTime, _1))
+			if (MatchOnePeriod(matchTime, p1))
 			{
 				return true;
 			}
@@ -400,22 +400,22 @@ public sealed class ConfigDataSouShenPVPConstInfo : IMessage<ConfigDataSouShenPV
 		return false;
 	}
 
-	private bool MatchOnePeriod(MatchTimeInfo _1, DateTime _1)
+	private bool MatchOnePeriod(MatchTimeInfo p1, DateTime p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		int num = (int)_1.DayOfWeek;
+		int num = (int)p2.DayOfWeek;
 		if (num == 0)
 		{
 			num = 7;
 		}
-		if (num >= _1.BeginWeekDay && num <= _1.EndWeekDay)
+		if (num >= p1.BeginWeekDay && num <= p1.EndWeekDay)
 		{
-			DateTime dateTime = BuildDateTime(_1, _1.BeginWeekDay, _1.BeginTime);
-			DateTime dateTime2 = BuildDateTime(_1, _1.EndWeekDay, _1.EndTime);
-			if (_1 >= dateTime && _1 <= dateTime2)
+			DateTime dateTime = BuildDateTime(p2, p1.BeginWeekDay, p1.BeginTime);
+			DateTime dateTime2 = BuildDateTime(p2, p1.EndWeekDay, p1.EndTime);
+			if (p2 >= dateTime && p2 <= dateTime2)
 			{
 				return true;
 			}
@@ -423,17 +423,17 @@ public sealed class ConfigDataSouShenPVPConstInfo : IMessage<ConfigDataSouShenPV
 		return false;
 	}
 
-	private DateTime BuildDateTime(DateTime _1, int _1, int _1)
+	private DateTime BuildDateTime(DateTime p1, int p2, int p3)
 	{
-		int num = _1 / 100;
-		int minute = _1 - num * 100;
-		int num2 = (int)_1.DayOfWeek;
+		int num = p3 / 100;
+		int minute = p3 - num * 100;
+		int num2 = (int)p1.DayOfWeek;
 		if (num2 == 0)
 		{
 			num2 = 7;
 		}
-		int num3 = _1 - num2;
-		DateTime dateTime = _1.AddDays(num3);
+		int num3 = p2 - num2;
+		DateTime dateTime = p1.AddDays(num3);
 		return new DateTime(dateTime.Year, dateTime.Month, dateTime.Day, num, minute, 0);
 	}
 
@@ -443,31 +443,31 @@ public sealed class ConfigDataSouShenPVPConstInfo : IMessage<ConfigDataSouShenPV
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenPVPConstInfo(ConfigDataSouShenPVPConstInfo _1)
+	public ConfigDataSouShenPVPConstInfo(ConfigDataSouShenPVPConstInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PVPStartDate_ = _1.PVPStartDate_;
-		PVPEndDate_ = _1.PVPEndDate_;
-		MatchTimes_ = _1.MatchTimes_.Clone();
-		battleSceneIds_ = _1.battleSceneIds_.Clone();
-		AlterEffectBeginTime_ = _1.AlterEffectBeginTime_;
-		alterEffectGroupId_ = _1.alterEffectGroupId_;
-		matchStepSecond_ = _1.matchStepSecond_;
-		matchWaitMax_ = _1.matchWaitMax_;
-		WeekFirstWinDate_ = _1.WeekFirstWinDate_;
-		weekFirstWinReward_ = _1.weekFirstWinReward_;
-		weekFirstWinMailId_ = _1.weekFirstWinMailId_;
-		reportSaveMax_ = _1.reportSaveMax_;
-		LoadingTimeout_ = _1.LoadingTimeout_;
-		FormationTimeout_ = _1.FormationTimeout_;
-		TeamInputTimeout_ = _1.TeamInputTimeout_;
-		TeamInputFireTimeout_ = _1.TeamInputFireTimeout_;
-		AutoActionTime_ = _1.AutoActionTime_;
-		MaxOfflineTimeout_ = _1.MaxOfflineTimeout_;
-		DescriptionStrKey_ = _1.DescriptionStrKey_;
-		MatchDescStrKey_ = _1.MatchDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PVPStartDate_ = p1.PVPStartDate_;
+		PVPEndDate_ = p1.PVPEndDate_;
+		MatchTimes_ = p1.MatchTimes_.Clone();
+		battleSceneIds_ = p1.battleSceneIds_.Clone();
+		AlterEffectBeginTime_ = p1.AlterEffectBeginTime_;
+		alterEffectGroupId_ = p1.alterEffectGroupId_;
+		matchStepSecond_ = p1.matchStepSecond_;
+		matchWaitMax_ = p1.matchWaitMax_;
+		WeekFirstWinDate_ = p1.WeekFirstWinDate_;
+		weekFirstWinReward_ = p1.weekFirstWinReward_;
+		weekFirstWinMailId_ = p1.weekFirstWinMailId_;
+		reportSaveMax_ = p1.reportSaveMax_;
+		LoadingTimeout_ = p1.LoadingTimeout_;
+		FormationTimeout_ = p1.FormationTimeout_;
+		TeamInputTimeout_ = p1.TeamInputTimeout_;
+		TeamInputFireTimeout_ = p1.TeamInputFireTimeout_;
+		AutoActionTime_ = p1.AutoActionTime_;
+		MaxOfflineTimeout_ = p1.MaxOfflineTimeout_;
+		DescriptionStrKey_ = p1.DescriptionStrKey_;
+		MatchDescStrKey_ = p1.MatchDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -477,107 +477,107 @@ public sealed class ConfigDataSouShenPVPConstInfo : IMessage<ConfigDataSouShenPV
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenPVPConstInfo);
+		return Equals(p1 as ConfigDataSouShenPVPConstInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenPVPConstInfo _1)
+	public bool Equals(ConfigDataSouShenPVPConstInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PVPStartDate != _1.PVPStartDate)
+		if (PVPStartDate != p1.PVPStartDate)
 		{
 			return false;
 		}
-		if (PVPEndDate != _1.PVPEndDate)
+		if (PVPEndDate != p1.PVPEndDate)
 		{
 			return false;
 		}
-		if (!MatchTimes_.Equals(_1.MatchTimes_))
+		if (!MatchTimes_.Equals(p1.MatchTimes_))
 		{
 			return false;
 		}
-		if (!battleSceneIds_.Equals(_1.battleSceneIds_))
+		if (!battleSceneIds_.Equals(p1.battleSceneIds_))
 		{
 			return false;
 		}
-		if (AlterEffectBeginTime != _1.AlterEffectBeginTime)
+		if (AlterEffectBeginTime != p1.AlterEffectBeginTime)
 		{
 			return false;
 		}
-		if (alterEffectGroupId != _1.alterEffectGroupId)
+		if (alterEffectGroupId != p1.alterEffectGroupId)
 		{
 			return false;
 		}
-		if (matchStepSecond != _1.matchStepSecond)
+		if (matchStepSecond != p1.matchStepSecond)
 		{
 			return false;
 		}
-		if (matchWaitMax != _1.matchWaitMax)
+		if (matchWaitMax != p1.matchWaitMax)
 		{
 			return false;
 		}
-		if (WeekFirstWinDate != _1.WeekFirstWinDate)
+		if (WeekFirstWinDate != p1.WeekFirstWinDate)
 		{
 			return false;
 		}
-		if (weekFirstWinReward != _1.weekFirstWinReward)
+		if (weekFirstWinReward != p1.weekFirstWinReward)
 		{
 			return false;
 		}
-		if (weekFirstWinMailId != _1.weekFirstWinMailId)
+		if (weekFirstWinMailId != p1.weekFirstWinMailId)
 		{
 			return false;
 		}
-		if (reportSaveMax != _1.reportSaveMax)
+		if (reportSaveMax != p1.reportSaveMax)
 		{
 			return false;
 		}
-		if (LoadingTimeout != _1.LoadingTimeout)
+		if (LoadingTimeout != p1.LoadingTimeout)
 		{
 			return false;
 		}
-		if (FormationTimeout != _1.FormationTimeout)
+		if (FormationTimeout != p1.FormationTimeout)
 		{
 			return false;
 		}
-		if (TeamInputTimeout != _1.TeamInputTimeout)
+		if (TeamInputTimeout != p1.TeamInputTimeout)
 		{
 			return false;
 		}
-		if (TeamInputFireTimeout != _1.TeamInputFireTimeout)
+		if (TeamInputFireTimeout != p1.TeamInputFireTimeout)
 		{
 			return false;
 		}
-		if (AutoActionTime != _1.AutoActionTime)
+		if (AutoActionTime != p1.AutoActionTime)
 		{
 			return false;
 		}
-		if (MaxOfflineTimeout != _1.MaxOfflineTimeout)
+		if (MaxOfflineTimeout != p1.MaxOfflineTimeout)
 		{
 			return false;
 		}
-		if (DescriptionStrKey != _1.DescriptionStrKey)
+		if (DescriptionStrKey != p1.DescriptionStrKey)
 		{
 			return false;
 		}
-		if (MatchDescStrKey != _1.MatchDescStrKey)
+		if (MatchDescStrKey != p1.MatchDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -676,108 +676,108 @@ public sealed class ConfigDataSouShenPVPConstInfo : IMessage<ConfigDataSouShenPV
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PVPStartDate.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(PVPStartDate);
+			p1.WriteRawTag(26);
+			p1.WriteString(PVPStartDate);
 		}
 		if (PVPEndDate.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(PVPEndDate);
+			p1.WriteRawTag(34);
+			p1.WriteString(PVPEndDate);
 		}
-		MatchTimes_.WriteTo(_1, _repeated_MatchTimes_codec);
-		battleSceneIds_.WriteTo(_1, _repeated_battleSceneIds_codec);
+		MatchTimes_.WriteTo(p1, _repeated_MatchTimes_codec);
+		battleSceneIds_.WriteTo(p1, _repeated_battleSceneIds_codec);
 		if (AlterEffectBeginTime.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(AlterEffectBeginTime);
+			p1.WriteRawTag(58);
+			p1.WriteString(AlterEffectBeginTime);
 		}
 		if (alterEffectGroupId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(alterEffectGroupId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(alterEffectGroupId);
 		}
 		if (matchStepSecond != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(matchStepSecond);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(matchStepSecond);
 		}
 		if (matchWaitMax != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(matchWaitMax);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(matchWaitMax);
 		}
 		if (WeekFirstWinDate.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(WeekFirstWinDate);
+			p1.WriteRawTag(90);
+			p1.WriteString(WeekFirstWinDate);
 		}
 		if (weekFirstWinReward != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(weekFirstWinReward);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(weekFirstWinReward);
 		}
 		if (weekFirstWinMailId != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(weekFirstWinMailId);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(weekFirstWinMailId);
 		}
 		if (reportSaveMax != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(reportSaveMax);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(reportSaveMax);
 		}
 		if (LoadingTimeout != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(LoadingTimeout);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(LoadingTimeout);
 		}
 		if (FormationTimeout != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(FormationTimeout);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(FormationTimeout);
 		}
 		if (TeamInputTimeout != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(TeamInputTimeout);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(TeamInputTimeout);
 		}
 		if (TeamInputFireTimeout != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(TeamInputFireTimeout);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(TeamInputFireTimeout);
 		}
 		if (AutoActionTime != 0)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt32(AutoActionTime);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt32(AutoActionTime);
 		}
 		if (MaxOfflineTimeout != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(MaxOfflineTimeout);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(MaxOfflineTimeout);
 		}
 		if (DescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(170, 1);
-			_1.WriteString(DescriptionStrKey);
+			p1.WriteRawTag(170, 1);
+			p1.WriteString(DescriptionStrKey);
 		}
 		if (MatchDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(178, 1);
-			_1.WriteString(MatchDescStrKey);
+			p1.WriteRawTag(178, 1);
+			p1.WriteString(MatchDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -871,28 +871,28 @@ public sealed class ConfigDataSouShenPVPConstInfo : IMessage<ConfigDataSouShenPV
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenPVPConstInfo _1)
+	public void MergeFrom(ConfigDataSouShenPVPConstInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.PVPStartDate.Length != 0)
+		if (p1.PVPStartDate.Length != 0)
 		{
-			PVPStartDate = _1.PVPStartDate;
+			PVPStartDate = p1.PVPStartDate;
 		}
-		if (_1.PVPEndDate.Length != 0)
+		if (p1.PVPEndDate.Length != 0)
 		{
-			PVPEndDate = _1.PVPEndDate;
+			PVPEndDate = p1.PVPEndDate;
 		}
 		if (MatchTimes_ == CommonFields.DefaultMatchTimeInfos)
 		{
 			MatchTimes_ = CommonFields.TempMatchTimeInfos;
-			MatchTimes_.Add(_1.MatchTimes_);
+			MatchTimes_.Add(p1.MatchTimes_);
 			if (MatchTimes_.Count != 0)
 			{
 				CommonFields.TempMatchTimeInfos = new RepeatedField<MatchTimeInfo>();
@@ -904,12 +904,12 @@ public sealed class ConfigDataSouShenPVPConstInfo : IMessage<ConfigDataSouShenPV
 		}
 		else
 		{
-			MatchTimes_.Add(_1.MatchTimes_);
+			MatchTimes_.Add(p1.MatchTimes_);
 		}
 		if (battleSceneIds_ == CommonFields.DefaultInts)
 		{
 			battleSceneIds_ = CommonFields.TempInts;
-			battleSceneIds_.Add(_1.battleSceneIds_);
+			battleSceneIds_.Add(p1.battleSceneIds_);
 			if (battleSceneIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -921,100 +921,100 @@ public sealed class ConfigDataSouShenPVPConstInfo : IMessage<ConfigDataSouShenPV
 		}
 		else
 		{
-			battleSceneIds_.Add(_1.battleSceneIds_);
+			battleSceneIds_.Add(p1.battleSceneIds_);
 		}
-		if (_1.AlterEffectBeginTime.Length != 0)
+		if (p1.AlterEffectBeginTime.Length != 0)
 		{
-			AlterEffectBeginTime = _1.AlterEffectBeginTime;
+			AlterEffectBeginTime = p1.AlterEffectBeginTime;
 		}
-		if (_1.alterEffectGroupId != 0)
+		if (p1.alterEffectGroupId != 0)
 		{
-			alterEffectGroupId = _1.alterEffectGroupId;
+			alterEffectGroupId = p1.alterEffectGroupId;
 		}
-		if (_1.matchStepSecond != 0)
+		if (p1.matchStepSecond != 0)
 		{
-			matchStepSecond = _1.matchStepSecond;
+			matchStepSecond = p1.matchStepSecond;
 		}
-		if (_1.matchWaitMax != 0)
+		if (p1.matchWaitMax != 0)
 		{
-			matchWaitMax = _1.matchWaitMax;
+			matchWaitMax = p1.matchWaitMax;
 		}
-		if (_1.WeekFirstWinDate.Length != 0)
+		if (p1.WeekFirstWinDate.Length != 0)
 		{
-			WeekFirstWinDate = _1.WeekFirstWinDate;
+			WeekFirstWinDate = p1.WeekFirstWinDate;
 		}
-		if (_1.weekFirstWinReward != 0)
+		if (p1.weekFirstWinReward != 0)
 		{
-			weekFirstWinReward = _1.weekFirstWinReward;
+			weekFirstWinReward = p1.weekFirstWinReward;
 		}
-		if (_1.weekFirstWinMailId != 0)
+		if (p1.weekFirstWinMailId != 0)
 		{
-			weekFirstWinMailId = _1.weekFirstWinMailId;
+			weekFirstWinMailId = p1.weekFirstWinMailId;
 		}
-		if (_1.reportSaveMax != 0)
+		if (p1.reportSaveMax != 0)
 		{
-			reportSaveMax = _1.reportSaveMax;
+			reportSaveMax = p1.reportSaveMax;
 		}
-		if (_1.LoadingTimeout != 0)
+		if (p1.LoadingTimeout != 0)
 		{
-			LoadingTimeout = _1.LoadingTimeout;
+			LoadingTimeout = p1.LoadingTimeout;
 		}
-		if (_1.FormationTimeout != 0)
+		if (p1.FormationTimeout != 0)
 		{
-			FormationTimeout = _1.FormationTimeout;
+			FormationTimeout = p1.FormationTimeout;
 		}
-		if (_1.TeamInputTimeout != 0)
+		if (p1.TeamInputTimeout != 0)
 		{
-			TeamInputTimeout = _1.TeamInputTimeout;
+			TeamInputTimeout = p1.TeamInputTimeout;
 		}
-		if (_1.TeamInputFireTimeout != 0)
+		if (p1.TeamInputFireTimeout != 0)
 		{
-			TeamInputFireTimeout = _1.TeamInputFireTimeout;
+			TeamInputFireTimeout = p1.TeamInputFireTimeout;
 		}
-		if (_1.AutoActionTime != 0)
+		if (p1.AutoActionTime != 0)
 		{
-			AutoActionTime = _1.AutoActionTime;
+			AutoActionTime = p1.AutoActionTime;
 		}
-		if (_1.MaxOfflineTimeout != 0)
+		if (p1.MaxOfflineTimeout != 0)
 		{
-			MaxOfflineTimeout = _1.MaxOfflineTimeout;
+			MaxOfflineTimeout = p1.MaxOfflineTimeout;
 		}
-		if (_1.DescriptionStrKey.Length != 0)
+		if (p1.DescriptionStrKey.Length != 0)
 		{
-			DescriptionStrKey = _1.DescriptionStrKey;
+			DescriptionStrKey = p1.DescriptionStrKey;
 		}
-		if (_1.MatchDescStrKey.Length != 0)
+		if (p1.MatchDescStrKey.Length != 0)
 		{
-			MatchDescStrKey = _1.MatchDescStrKey;
+			MatchDescStrKey = p1.MatchDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				PVPStartDate = string.Intern(_1.ReadString());
+				PVPStartDate = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				PVPEndDate = string.Intern(_1.ReadString());
+				PVPEndDate = string.Intern(p1.ReadString());
 				break;
 			case 42u:
 				if (MatchTimes_ == CommonFields.DefaultMatchTimeInfos)
 				{
 					MatchTimes_ = CommonFields.TempMatchTimeInfos;
-					MatchTimes_.AddEntriesFrom(_1, _repeated_MatchTimes_codec);
+					MatchTimes_.AddEntriesFrom(p1, _repeated_MatchTimes_codec);
 					if (MatchTimes_.Count != 0)
 					{
 						CommonFields.TempMatchTimeInfos = new RepeatedField<MatchTimeInfo>();
@@ -1026,7 +1026,7 @@ public sealed class ConfigDataSouShenPVPConstInfo : IMessage<ConfigDataSouShenPV
 				}
 				else
 				{
-					MatchTimes_.AddEntriesFrom(_1, _repeated_MatchTimes_codec);
+					MatchTimes_.AddEntriesFrom(p1, _repeated_MatchTimes_codec);
 				}
 				break;
 			case 48u:
@@ -1034,7 +1034,7 @@ public sealed class ConfigDataSouShenPVPConstInfo : IMessage<ConfigDataSouShenPV
 				if (battleSceneIds_ == CommonFields.DefaultInts)
 				{
 					battleSceneIds_ = CommonFields.TempInts;
-					battleSceneIds_.AddEntriesFrom(_1, _repeated_battleSceneIds_codec);
+					battleSceneIds_.AddEntriesFrom(p1, _repeated_battleSceneIds_codec);
 					if (battleSceneIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1046,56 +1046,56 @@ public sealed class ConfigDataSouShenPVPConstInfo : IMessage<ConfigDataSouShenPV
 				}
 				else
 				{
-					battleSceneIds_.AddEntriesFrom(_1, _repeated_battleSceneIds_codec);
+					battleSceneIds_.AddEntriesFrom(p1, _repeated_battleSceneIds_codec);
 				}
 				break;
 			case 58u:
-				AlterEffectBeginTime = string.Intern(_1.ReadString());
+				AlterEffectBeginTime = string.Intern(p1.ReadString());
 				break;
 			case 64u:
-				alterEffectGroupId = _1.ReadInt32();
+				alterEffectGroupId = p1.ReadInt32();
 				break;
 			case 72u:
-				matchStepSecond = _1.ReadInt32();
+				matchStepSecond = p1.ReadInt32();
 				break;
 			case 80u:
-				matchWaitMax = _1.ReadInt32();
+				matchWaitMax = p1.ReadInt32();
 				break;
 			case 90u:
-				WeekFirstWinDate = string.Intern(_1.ReadString());
+				WeekFirstWinDate = string.Intern(p1.ReadString());
 				break;
 			case 96u:
-				weekFirstWinReward = _1.ReadInt32();
+				weekFirstWinReward = p1.ReadInt32();
 				break;
 			case 104u:
-				weekFirstWinMailId = _1.ReadInt32();
+				weekFirstWinMailId = p1.ReadInt32();
 				break;
 			case 112u:
-				reportSaveMax = _1.ReadInt32();
+				reportSaveMax = p1.ReadInt32();
 				break;
 			case 120u:
-				LoadingTimeout = _1.ReadInt32();
+				LoadingTimeout = p1.ReadInt32();
 				break;
 			case 128u:
-				FormationTimeout = _1.ReadInt32();
+				FormationTimeout = p1.ReadInt32();
 				break;
 			case 136u:
-				TeamInputTimeout = _1.ReadInt32();
+				TeamInputTimeout = p1.ReadInt32();
 				break;
 			case 144u:
-				TeamInputFireTimeout = _1.ReadInt32();
+				TeamInputFireTimeout = p1.ReadInt32();
 				break;
 			case 152u:
-				AutoActionTime = _1.ReadInt32();
+				AutoActionTime = p1.ReadInt32();
 				break;
 			case 160u:
-				MaxOfflineTimeout = _1.ReadInt32();
+				MaxOfflineTimeout = p1.ReadInt32();
 				break;
 			case 170u:
-				DescriptionStrKey = string.Intern(_1.ReadString());
+				DescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			case 178u:
-				MatchDescStrKey = string.Intern(_1.ReadString());
+				MatchDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

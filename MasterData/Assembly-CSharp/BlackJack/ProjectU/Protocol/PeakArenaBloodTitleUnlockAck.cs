@@ -78,13 +78,13 @@ public sealed class PeakArenaBloodTitleUnlockAck : IMessage<PeakArenaBloodTitleU
 	}
 
 	[DebuggerNonUserCode]
-	public PeakArenaBloodTitleUnlockAck(PeakArenaBloodTitleUnlockAck _1)
+	public PeakArenaBloodTitleUnlockAck(PeakArenaBloodTitleUnlockAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		CharId_ = _1.CharId_;
-		BloodTitleId_ = _1.BloodTitleId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		CharId_ = p1.CharId_;
+		BloodTitleId_ = p1.BloodTitleId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class PeakArenaBloodTitleUnlockAck : IMessage<PeakArenaBloodTitleU
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PeakArenaBloodTitleUnlockAck);
+		return Equals(p1 as PeakArenaBloodTitleUnlockAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PeakArenaBloodTitleUnlockAck _1)
+	public bool Equals(PeakArenaBloodTitleUnlockAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (BloodTitleId != _1.BloodTitleId)
+		if (BloodTitleId != p1.BloodTitleId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class PeakArenaBloodTitleUnlockAck : IMessage<PeakArenaBloodTitleU
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CharId);
 		}
 		if (BloodTitleId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BloodTitleId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BloodTitleId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class PeakArenaBloodTitleUnlockAck : IMessage<PeakArenaBloodTitleU
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PeakArenaBloodTitleUnlockAck _1)
+	public void MergeFrom(PeakArenaBloodTitleUnlockAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.BloodTitleId != 0)
+			if (p1.BloodTitleId != 0)
 			{
-				BloodTitleId = _1.BloodTitleId;
+				BloodTitleId = p1.BloodTitleId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 24u:
-				BloodTitleId = _1.ReadInt32();
+				BloodTitleId = p1.ReadInt32();
 				break;
 			}
 		}

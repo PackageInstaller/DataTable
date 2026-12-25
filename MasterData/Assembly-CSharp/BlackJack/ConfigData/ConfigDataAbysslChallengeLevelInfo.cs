@@ -61,7 +61,7 @@ public sealed class ConfigDataAbysslChallengeLevelInfo : IMessage<ConfigDataAbys
 
 	public const int MonsterSignActorFieldNumber = 12;
 
-	private static readonly FieldCodec<ActorSign> _repeated_MonsterSignActor_codec = FieldCodec.ForEnum(98u, (ActorSign result) => (int)result, (int result) => (ActorSign)result);
+	private static readonly FieldCodec<ActorSign> _repeated_MonsterSignActor_codec = FieldCodec.ForEnum(98u, (ActorSign p1) => (int)p1, (int p1) => (ActorSign)p1);
 
 	private RepeatedField<ActorSign> MonsterSignActor_ = CommonFields.DefaultActorSigns;
 
@@ -299,17 +299,17 @@ public sealed class ConfigDataAbysslChallengeLevelInfo : IMessage<ConfigDataAbys
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	public IEnumerable<ConfigDataAbysslChallengeDamageInfo> GetChallengeDamageInfos()
 	{
 		return ChallengeDamageInfos;
 	}
 
-	public void InitChallengeDamageInfos(IEnumerable<ConfigDataAbysslChallengeDamageInfo> _1)
+	public void InitChallengeDamageInfos(IEnumerable<ConfigDataAbysslChallengeDamageInfo> p1)
 	{
 		ChallengeDamageInfos.Clear();
-		ChallengeDamageInfos.AddRange(_1);
+		ChallengeDamageInfos.AddRange(p1);
 		ChallengeDamageInfos.Sort((ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo, ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo2) => configDataAbysslChallengeDamageInfo.StageIndex.CompareTo(configDataAbysslChallengeDamageInfo2.StageIndex));
 	}
 
@@ -319,27 +319,27 @@ public sealed class ConfigDataAbysslChallengeLevelInfo : IMessage<ConfigDataAbys
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAbysslChallengeLevelInfo(ConfigDataAbysslChallengeLevelInfo _1)
+	public ConfigDataAbysslChallengeLevelInfo(ConfigDataAbysslChallengeLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ChallengeType_ = _1.ChallengeType_;
-		Conditions_ = _1.Conditions_.Clone();
-		MonsterLevel_ = _1.MonsterLevel_;
-		PlayerExp_ = _1.PlayerExp_;
-		CharExp_ = _1.CharExp_;
-		Energy_ = _1.Energy_;
-		SweepPlayerExp_ = _1.SweepPlayerExp_;
-		SweepEnergy_ = _1.SweepEnergy_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		MonsterSignActor_ = _1.MonsterSignActor_.Clone();
-		ESType_ = _1.ESType_;
-		ItemIcon_ = _1.ItemIcon_;
-		SpineCharId_ = _1.SpineCharId_;
-		DropSoulGroupID_ = _1.DropSoulGroupID_;
-		DamageGroupId_ = _1.DamageGroupId_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ChallengeType_ = p1.ChallengeType_;
+		Conditions_ = p1.Conditions_.Clone();
+		MonsterLevel_ = p1.MonsterLevel_;
+		PlayerExp_ = p1.PlayerExp_;
+		CharExp_ = p1.CharExp_;
+		Energy_ = p1.Energy_;
+		SweepPlayerExp_ = p1.SweepPlayerExp_;
+		SweepEnergy_ = p1.SweepEnergy_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		MonsterSignActor_ = p1.MonsterSignActor_.Clone();
+		ESType_ = p1.ESType_;
+		ItemIcon_ = p1.ItemIcon_;
+		SpineCharId_ = p1.SpineCharId_;
+		DropSoulGroupID_ = p1.DropSoulGroupID_;
+		DamageGroupId_ = p1.DamageGroupId_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -349,91 +349,91 @@ public sealed class ConfigDataAbysslChallengeLevelInfo : IMessage<ConfigDataAbys
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAbysslChallengeLevelInfo);
+		return Equals(p1 as ConfigDataAbysslChallengeLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAbysslChallengeLevelInfo _1)
+	public bool Equals(ConfigDataAbysslChallengeLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ChallengeType != _1.ChallengeType)
+		if (ChallengeType != p1.ChallengeType)
 		{
 			return false;
 		}
-		if (!Conditions_.Equals(_1.Conditions_))
+		if (!Conditions_.Equals(p1.Conditions_))
 		{
 			return false;
 		}
-		if (MonsterLevel != _1.MonsterLevel)
+		if (MonsterLevel != p1.MonsterLevel)
 		{
 			return false;
 		}
-		if (PlayerExp != _1.PlayerExp)
+		if (PlayerExp != p1.PlayerExp)
 		{
 			return false;
 		}
-		if (CharExp != _1.CharExp)
+		if (CharExp != p1.CharExp)
 		{
 			return false;
 		}
-		if (Energy != _1.Energy)
+		if (Energy != p1.Energy)
 		{
 			return false;
 		}
-		if (SweepPlayerExp != _1.SweepPlayerExp)
+		if (SweepPlayerExp != p1.SweepPlayerExp)
 		{
 			return false;
 		}
-		if (SweepEnergy != _1.SweepEnergy)
+		if (SweepEnergy != p1.SweepEnergy)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (!MonsterSignActor_.Equals(_1.MonsterSignActor_))
+		if (!MonsterSignActor_.Equals(p1.MonsterSignActor_))
 		{
 			return false;
 		}
-		if (ESType != _1.ESType)
+		if (ESType != p1.ESType)
 		{
 			return false;
 		}
-		if (ItemIcon != _1.ItemIcon)
+		if (ItemIcon != p1.ItemIcon)
 		{
 			return false;
 		}
-		if (SpineCharId != _1.SpineCharId)
+		if (SpineCharId != p1.SpineCharId)
 		{
 			return false;
 		}
-		if (DropSoulGroupID != _1.DropSoulGroupID)
+		if (DropSoulGroupID != p1.DropSoulGroupID)
 		{
 			return false;
 		}
-		if (DamageGroupId != _1.DamageGroupId)
+		if (DamageGroupId != p1.DamageGroupId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -516,88 +516,88 @@ public sealed class ConfigDataAbysslChallengeLevelInfo : IMessage<ConfigDataAbys
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ChallengeType != AbysslChallengeType.AbysslChallengeType_Normal)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)ChallengeType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)ChallengeType);
 		}
-		Conditions_.WriteTo(_1, _repeated_Conditions_codec);
+		Conditions_.WriteTo(p1, _repeated_Conditions_codec);
 		if (MonsterLevel != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(MonsterLevel);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(MonsterLevel);
 		}
 		if (PlayerExp != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(PlayerExp);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(PlayerExp);
 		}
 		if (CharExp != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CharExp);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CharExp);
 		}
 		if (Energy != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(Energy);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(Energy);
 		}
 		if (SweepPlayerExp != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SweepPlayerExp);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SweepPlayerExp);
 		}
 		if (SweepEnergy != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(SweepEnergy);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(SweepEnergy);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(BattleSceneId);
 		}
-		MonsterSignActor_.WriteTo(_1, _repeated_MonsterSignActor_codec);
+		MonsterSignActor_.WriteTo(p1, _repeated_MonsterSignActor_codec);
 		if (ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteEnum((int)ESType);
+			p1.WriteRawTag(104);
+			p1.WriteEnum((int)ESType);
 		}
 		if (ItemIcon.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(ItemIcon);
+			p1.WriteRawTag(114);
+			p1.WriteString(ItemIcon);
 		}
 		if (SpineCharId != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(SpineCharId);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(SpineCharId);
 		}
 		if (DropSoulGroupID != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(DropSoulGroupID);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(DropSoulGroupID);
 		}
 		if (DamageGroupId != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(DamageGroupId);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(DamageGroupId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -675,24 +675,24 @@ public sealed class ConfigDataAbysslChallengeLevelInfo : IMessage<ConfigDataAbys
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAbysslChallengeLevelInfo _1)
+	public void MergeFrom(ConfigDataAbysslChallengeLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ChallengeType != AbysslChallengeType.AbysslChallengeType_Normal)
+		if (p1.ChallengeType != AbysslChallengeType.AbysslChallengeType_Normal)
 		{
-			ChallengeType = _1.ChallengeType;
+			ChallengeType = p1.ChallengeType;
 		}
 		if (Conditions_ == CommonFields.DefaultConditionInfos)
 		{
 			Conditions_ = CommonFields.TempConditionInfos;
-			Conditions_.Add(_1.Conditions_);
+			Conditions_.Add(p1.Conditions_);
 			if (Conditions_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -704,40 +704,40 @@ public sealed class ConfigDataAbysslChallengeLevelInfo : IMessage<ConfigDataAbys
 		}
 		else
 		{
-			Conditions_.Add(_1.Conditions_);
+			Conditions_.Add(p1.Conditions_);
 		}
-		if (_1.MonsterLevel != 0)
+		if (p1.MonsterLevel != 0)
 		{
-			MonsterLevel = _1.MonsterLevel;
+			MonsterLevel = p1.MonsterLevel;
 		}
-		if (_1.PlayerExp != 0)
+		if (p1.PlayerExp != 0)
 		{
-			PlayerExp = _1.PlayerExp;
+			PlayerExp = p1.PlayerExp;
 		}
-		if (_1.CharExp != 0)
+		if (p1.CharExp != 0)
 		{
-			CharExp = _1.CharExp;
+			CharExp = p1.CharExp;
 		}
-		if (_1.Energy != 0)
+		if (p1.Energy != 0)
 		{
-			Energy = _1.Energy;
+			Energy = p1.Energy;
 		}
-		if (_1.SweepPlayerExp != 0)
+		if (p1.SweepPlayerExp != 0)
 		{
-			SweepPlayerExp = _1.SweepPlayerExp;
+			SweepPlayerExp = p1.SweepPlayerExp;
 		}
-		if (_1.SweepEnergy != 0)
+		if (p1.SweepEnergy != 0)
 		{
-			SweepEnergy = _1.SweepEnergy;
+			SweepEnergy = p1.SweepEnergy;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
 		if (MonsterSignActor_ == CommonFields.DefaultActorSigns)
 		{
 			MonsterSignActor_ = CommonFields.TempActorSigns;
-			MonsterSignActor_.Add(_1.MonsterSignActor_);
+			MonsterSignActor_.Add(p1.MonsterSignActor_);
 			if (MonsterSignActor_.Count != 0)
 			{
 				CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -749,57 +749,57 @@ public sealed class ConfigDataAbysslChallengeLevelInfo : IMessage<ConfigDataAbys
 		}
 		else
 		{
-			MonsterSignActor_.Add(_1.MonsterSignActor_);
+			MonsterSignActor_.Add(p1.MonsterSignActor_);
 		}
-		if (_1.ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
+		if (p1.ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			ESType = _1.ESType;
+			ESType = p1.ESType;
 		}
-		if (_1.ItemIcon.Length != 0)
+		if (p1.ItemIcon.Length != 0)
 		{
-			ItemIcon = _1.ItemIcon;
+			ItemIcon = p1.ItemIcon;
 		}
-		if (_1.SpineCharId != 0)
+		if (p1.SpineCharId != 0)
 		{
-			SpineCharId = _1.SpineCharId;
+			SpineCharId = p1.SpineCharId;
 		}
-		if (_1.DropSoulGroupID != 0)
+		if (p1.DropSoulGroupID != 0)
 		{
-			DropSoulGroupID = _1.DropSoulGroupID;
+			DropSoulGroupID = p1.DropSoulGroupID;
 		}
-		if (_1.DamageGroupId != 0)
+		if (p1.DamageGroupId != 0)
 		{
-			DamageGroupId = _1.DamageGroupId;
+			DamageGroupId = p1.DamageGroupId;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ChallengeType_ = (AbysslChallengeType)_1.ReadEnum();
+				ChallengeType_ = (AbysslChallengeType)p1.ReadEnum();
 				break;
 			case 34u:
 				if (Conditions_ == CommonFields.DefaultConditionInfos)
 				{
 					Conditions_ = CommonFields.TempConditionInfos;
-					Conditions_.AddEntriesFrom(_1, _repeated_Conditions_codec);
+					Conditions_.AddEntriesFrom(p1, _repeated_Conditions_codec);
 					if (Conditions_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -811,36 +811,36 @@ public sealed class ConfigDataAbysslChallengeLevelInfo : IMessage<ConfigDataAbys
 				}
 				else
 				{
-					Conditions_.AddEntriesFrom(_1, _repeated_Conditions_codec);
+					Conditions_.AddEntriesFrom(p1, _repeated_Conditions_codec);
 				}
 				break;
 			case 40u:
-				MonsterLevel = _1.ReadInt32();
+				MonsterLevel = p1.ReadInt32();
 				break;
 			case 48u:
-				PlayerExp = _1.ReadInt32();
+				PlayerExp = p1.ReadInt32();
 				break;
 			case 56u:
-				CharExp = _1.ReadInt32();
+				CharExp = p1.ReadInt32();
 				break;
 			case 64u:
-				Energy = _1.ReadInt32();
+				Energy = p1.ReadInt32();
 				break;
 			case 72u:
-				SweepPlayerExp = _1.ReadInt32();
+				SweepPlayerExp = p1.ReadInt32();
 				break;
 			case 80u:
-				SweepEnergy = _1.ReadInt32();
+				SweepEnergy = p1.ReadInt32();
 				break;
 			case 88u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 96u:
 			case 98u:
 				if (MonsterSignActor_ == CommonFields.DefaultActorSigns)
 				{
 					MonsterSignActor_ = CommonFields.TempActorSigns;
-					MonsterSignActor_.AddEntriesFrom(_1, _repeated_MonsterSignActor_codec);
+					MonsterSignActor_.AddEntriesFrom(p1, _repeated_MonsterSignActor_codec);
 					if (MonsterSignActor_.Count != 0)
 					{
 						CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -852,26 +852,26 @@ public sealed class ConfigDataAbysslChallengeLevelInfo : IMessage<ConfigDataAbys
 				}
 				else
 				{
-					MonsterSignActor_.AddEntriesFrom(_1, _repeated_MonsterSignActor_codec);
+					MonsterSignActor_.AddEntriesFrom(p1, _repeated_MonsterSignActor_codec);
 				}
 				break;
 			case 104u:
-				ESType_ = (EquipSeparatorType)_1.ReadEnum();
+				ESType_ = (EquipSeparatorType)p1.ReadEnum();
 				break;
 			case 114u:
-				ItemIcon = string.Intern(_1.ReadString());
+				ItemIcon = string.Intern(p1.ReadString());
 				break;
 			case 120u:
-				SpineCharId = _1.ReadInt32();
+				SpineCharId = p1.ReadInt32();
 				break;
 			case 128u:
-				DropSoulGroupID = _1.ReadInt32();
+				DropSoulGroupID = p1.ReadInt32();
 				break;
 			case 136u:
-				DamageGroupId = _1.ReadInt32();
+				DamageGroupId = p1.ReadInt32();
 				break;
 			case 146u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

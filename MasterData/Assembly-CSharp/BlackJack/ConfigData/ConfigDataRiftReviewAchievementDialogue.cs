@@ -112,15 +112,15 @@ public sealed class ConfigDataRiftReviewAchievementDialogue : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRiftReviewAchievementDialogue(ConfigDataRiftReviewAchievementDialogue _1)
+	public ConfigDataRiftReviewAchievementDialogue(ConfigDataRiftReviewAchievementDialogue p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		InfoId_ = _1.InfoId_;
-		UnlockAchievementCount_ = _1.UnlockAchievementCount_;
-		StartDialogId_ = _1.StartDialogId_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		InfoId_ = p1.InfoId_;
+		UnlockAchievementCount_ = p1.UnlockAchievementCount_;
+		StartDialogId_ = p1.StartDialogId_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ConfigDataRiftReviewAchievementDialogue : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRiftReviewAchievementDialogue);
+		return Equals(p1 as ConfigDataRiftReviewAchievementDialogue);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRiftReviewAchievementDialogue _1)
+	public bool Equals(ConfigDataRiftReviewAchievementDialogue p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (InfoId != _1.InfoId)
+		if (InfoId != p1.InfoId)
 		{
 			return false;
 		}
-		if (UnlockAchievementCount != _1.UnlockAchievementCount)
+		if (UnlockAchievementCount != p1.UnlockAchievementCount)
 		{
 			return false;
 		}
-		if (StartDialogId != _1.StartDialogId)
+		if (StartDialogId != p1.StartDialogId)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ConfigDataRiftReviewAchievementDialogue : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (InfoId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(InfoId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(InfoId);
 		}
 		if (UnlockAchievementCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(UnlockAchievementCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(UnlockAchievementCount);
 		}
 		if (StartDialogId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(StartDialogId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(StartDialogId);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ConfigDataRiftReviewAchievementDialogue : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRiftReviewAchievementDialogue _1)
+	public void MergeFrom(ConfigDataRiftReviewAchievementDialogue p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.InfoId != 0)
+			if (p1.InfoId != 0)
 			{
-				InfoId = _1.InfoId;
+				InfoId = p1.InfoId;
 			}
-			if (_1.UnlockAchievementCount != 0)
+			if (p1.UnlockAchievementCount != 0)
 			{
-				UnlockAchievementCount = _1.UnlockAchievementCount;
+				UnlockAchievementCount = p1.UnlockAchievementCount;
 			}
-			if (_1.StartDialogId != 0)
+			if (p1.StartDialogId != 0)
 			{
-				StartDialogId = _1.StartDialogId;
+				StartDialogId = p1.StartDialogId;
 			}
-			if (_1.BattleSceneId != 0)
+			if (p1.BattleSceneId != 0)
 			{
-				BattleSceneId = _1.BattleSceneId;
+				BattleSceneId = p1.BattleSceneId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				InfoId = _1.ReadInt32();
+				InfoId = p1.ReadInt32();
 				break;
 			case 32u:
-				UnlockAchievementCount = _1.ReadInt32();
+				UnlockAchievementCount = p1.ReadInt32();
 				break;
 			case 40u:
-				StartDialogId = _1.ReadInt32();
+				StartDialogId = p1.ReadInt32();
 				break;
 			case 48u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			}
 		}

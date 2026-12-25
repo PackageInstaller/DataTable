@@ -82,11 +82,11 @@ public class CTriditionalStyleMainUIController : UIControllerBase
 		m_endLessLevelUICtrl.ActionOnLevelClick = OnLevelClick;
 	}
 
-	public void ShowUI(CTriditionalStyleEntryInfo _1, bool _1 = true)
+	public void ShowUI(CTriditionalStyleEntryInfo p1, bool p2 = true)
 	{
-		m_entryInfo = _1;
-		HashSet<int> levelIds = new HashSet<int>(_1.Config.LevelIds);
-		HashSet<int> hashSet = new HashSet<int>(from keyValuePair in _1.LevelInfos
+		m_entryInfo = p1;
+		HashSet<int> levelIds = new HashSet<int>(p1.Config.LevelIds);
+		HashSet<int> hashSet = new HashSet<int>(from keyValuePair in p1.LevelInfos
 			where keyValuePair.Value.FirstPass
 			select keyValuePair.Key);
 		Dictionary<int, int> dictionary = (from keyValuePair in ConfigDataLoader.Instance.GetAllConfigDataCTriditionalStyleLevelInfo()
@@ -95,40 +95,40 @@ public class CTriditionalStyleMainUIController : UIControllerBase
 		m_sortedLevels = CTriditionalStyleUtil.SortLevels(dictionary);
 		for (int num = 0; num < m_sortedLevels.Count; num++)
 		{
-			int num2 = num;
-			int num3 = m_sortedLevels.get_Item(num);
-			bool flag = hashSet.Contains(num3) || hashSet.Contains(dictionary.get_Item(num3)) || dictionary.get_Item(num3) == 0;
-			bool flag2 = hashSet.Contains(num3);
-			UpdateLevelState(num2, flag, flag2);
+			int p3 = num;
+			int num2 = m_sortedLevels.get_Item(num);
+			bool p4 = hashSet.Contains(num2) || hashSet.Contains(dictionary.get_Item(num2)) || dictionary.get_Item(num2) == 0;
+			bool p5 = hashSet.Contains(num2);
+			UpdateLevelState(p3, p4, p5);
 		}
-		m_chuanGongTag.SetActiveSafely(EquipSeparatorWrapper.IsKongfu(OperationalActivityType.OperationalActivityType_CTriditionalStyle, _1.Config.ActivityID));
-		m_mainState.SetToUIStateExtra("Show", !_1);
+		m_chuanGongTag.SetActiveSafely(EquipSeparatorWrapper.IsKongfu(OperationalActivityType.OperationalActivityType_CTriditionalStyle, p1.Config.ActivityID));
+		m_mainState.SetToUIStateExtra("Show", !p2);
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void UpdateLevelState(int _1, bool _1, bool _1)
+	private void UpdateLevelState(int p1, bool p2, bool p3)
 	{
-		if (_1 >= m_sortedLevels.Count)
+		if (p1 >= m_sortedLevels.Count)
 		{
-			Debug.LogError($"levelIdx:{_1} m_sortedLevels.Count:{m_sortedLevels.Count}");
+			Debug.LogError($"levelIdx:{p1} m_sortedLevels.Count:{m_sortedLevels.Count}");
 		}
-		else if (_1 < m_levelItemUICtrls.Count)
+		else if (p1 < m_levelItemUICtrls.Count)
 		{
-			m_levelItemUICtrls.get_Item(_1).UpdateInfo(m_sortedLevels.get_Item(_1), _1, _1);
+			m_levelItemUICtrls.get_Item(p1).UpdateInfo(m_sortedLevels.get_Item(p1), p2, p3);
 		}
 		else
 		{
-			m_endLessLevelUICtrl.UpdateInfo(m_sortedLevels.get_Item(_1), _1, m_entryInfo.InfinitTopDamage);
+			m_endLessLevelUICtrl.UpdateInfo(m_sortedLevels.get_Item(p1), p2, m_entryInfo.InfinitTopDamage);
 		}
 	}
 
@@ -157,8 +157,8 @@ public class CTriditionalStyleMainUIController : UIControllerBase
 		ActionOnPeizhuangClick?.Invoke();
 	}
 
-	private void OnLevelClick(int _1)
+	private void OnLevelClick(int p1)
 	{
-		ActionOnLevelClick?.Invoke(_1);
+		ActionOnLevelClick?.Invoke(p1);
 	}
 }

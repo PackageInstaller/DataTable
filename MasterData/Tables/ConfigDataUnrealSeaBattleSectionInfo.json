@@ -864,6 +864,60 @@
     "NameStrKey": "ST:127379"
   },
   {
+    "ID": 7901,
+    "StartLevel": 7901,
+    "CompleteLevel": 7901,
+    "NameStrKey": "ST:237806"
+  },
+  {
+    "ID": 7902,
+    "StartLevel": 7902,
+    "CompleteLevel": 7902,
+    "NameStrKey": "ST:237807"
+  },
+  {
+    "ID": 7903,
+    "StartLevel": 7903,
+    "CompleteLevel": 7903,
+    "NameStrKey": "ST:237808"
+  },
+  {
+    "ID": 7904,
+    "StartLevel": 7904,
+    "CompleteLevel": 7904,
+    "NameStrKey": "ST:237809"
+  },
+  {
+    "ID": 7905,
+    "StartLevel": 7905,
+    "CompleteLevel": 7905,
+    "NameStrKey": "ST:237810"
+  },
+  {
+    "ID": 7906,
+    "StartLevel": 7906,
+    "CompleteLevel": 7906,
+    "NameStrKey": "ST:237811"
+  },
+  {
+    "ID": 7907,
+    "StartLevel": 7907,
+    "CompleteLevel": 7907,
+    "NameStrKey": "ST:237812"
+  },
+  {
+    "ID": 7908,
+    "StartLevel": 7908,
+    "CompleteLevel": 7908,
+    "NameStrKey": "ST:237813"
+  },
+  {
+    "ID": 7909,
+    "StartLevel": 7909,
+    "CompleteLevel": 7909,
+    "NameStrKey": "ST:237814"
+  },
+  {
     "ID": 8001,
     "StartLevel": 801,
     "CompleteLevel": 801,
@@ -3307,19 +3361,19 @@
     "ID": 76001,
     "StartLevel": 7601,
     "CompleteLevel": 7601,
-    "NameStrKey": "ST:272541"
+    "NameStrKey": "ST:272607"
   },
   {
     "ID": 76002,
     "StartLevel": 7602,
     "CompleteLevel": 7602,
-    "NameStrKey": "ST:272678"
+    "NameStrKey": "ST:272608"
   },
   {
     "ID": 76003,
     "StartLevel": 7603,
     "CompleteLevel": 7603,
-    "NameStrKey": "ST:272679"
+    "NameStrKey": "ST:272609"
   },
   {
     "ID": 76004,
@@ -3331,19 +3385,19 @@
     "ID": 76005,
     "StartLevel": 7605,
     "CompleteLevel": 7605,
-    "NameStrKey": "ST:272680"
+    "NameStrKey": "ST:272610"
   },
   {
     "ID": 76006,
     "StartLevel": 7606,
     "CompleteLevel": 7606,
-    "NameStrKey": "ST:272681"
+    "NameStrKey": "ST:272611"
   },
   {
     "ID": 76007,
     "StartLevel": 7607,
     "CompleteLevel": 7607,
-    "NameStrKey": "ST:272682"
+    "NameStrKey": "ST:272612"
   },
   {
     "ID": 77001,
@@ -3392,5 +3446,122 @@
     "StartLevel": 7714,
     "CompleteLevel": 7714,
     "NameStrKey": "ST:167178"
+  },
+  {
+    "ID": 78002,
+    "StartLevel": 7802,
+    "CompleteLevel": 7802,
+    "TianDiJourneyCompleteLevelIds": [
+      7802,
+      78021
+    ],
+    "ShowType": "UnrealSeaLevelInfotShowType_Boss",
+    "NameStrKey": "ST:274853"
+  },
+  {
+    "ID": 78003,
+    "StartLevel": 7803,
+    "CompleteLevel": 7803,
+    "TianDiJourneyCompleteLevelIds": [
+      7803,
+      78031
+    ],
+    "ShowType": "UnrealSeaLevelInfotShowType_Normal",
+    "NameStrKey": "ST:274854"
+  },
+  {
+    "ID": 78004,
+    "StartLevel": 7804,
+    "CompleteLevel": 7804,
+    "TianDiJourneyCompleteLevelIds": [
+      7804,
+      78041
+    ],
+    "ShowType": "UnrealSeaLevelInfotShowType_Normal",
+    "NameStrKey": "ST:274855"
+  },
+  {
+    "ID": 78005,
+    "StartLevel": 7805,
+    "CompleteLevel": 7805,
+    "TianDiJourneyCompleteLevelIds": [
+      7805,
+      78051
+    ],
+    "ShowType": "UnrealSeaLevelInfotShowType_Normal",
+    "NameStrKey": "ST:274856"
+  },
+  {
+    "ID": 78006,
+    "StartLevel": 7806,
+    "CompleteLevel": 7806,
+    "TianDiJourneyCompleteLevelIds": [
+      7806,
+      78061
+    ],
+    "ShowType": "UnrealSeaLevelInfotShowType_Normal",
+    "NameStrKey": "ST:274374"
+  },
+  {
+    "ID": 78007,
+    "StartLevel": 7807,
+    "CompleteLevel": 7807,
+    "TianDiJourneyCompleteLevelIds": [
+      7807,
+      78071
+    ],
+    "ShowType": "UnrealSeaLevelInfotShowType_Normal",
+    "NameStrKey": "ST:209653"
+  },
+  {
+    "ID": 78008,
+    "StartLevel": 7808,
+    "CompleteLevel": 7808,
+    "TianDiJourneyCompleteLevelIds": [
+      7808,
+      78081
+    ],
+    "ShowType": "UnrealSeaLevelInfotShowType_Normal",
+    "NameStrKey": "ST:274465"
+  },
+  {
+    "ID": 78009,
+    "StartLevel": 7809,
+    "CompleteLevel": 7809,
+    "TianDiJourneyCompleteLevelIds": [
+      7809,
+      78091
+    ],
+    "ShowType": "UnrealSeaLevelInfotShowType_Normal",
+    "NameStrKey": "ST:274857"
+  },
+  {
+    "ID": 78010,
+    "StartLevel": 7810,
+    "CompleteLevel": 7810,
+    "TianDiJourneyCompleteLevelIds": [
+      7810,
+      78101
+    ],
+    "ShowType": "UnrealSeaLevelInfotShowType_Boss",
+    "NameStrKey": "ST:274858"
+  },
+  {
+    "ID": 78011,
+    "StartLevel": 7811,
+    "CompleteLevel": 7811,
+    "TianDiJourneyCompleteLevelIds": [
+      7811,
+      78111
+    ],
+    "ShowType": "UnrealSeaLevelInfotShowType_Boss",
+    "NameStrKey": "ST:197952"
+  },
+  {
+    "ID": 78012,
+    "StartLevel": 7812,
+    "CompleteLevel": 7812,
+    "ShowType": "UnrealSeaLevelInfotShowType_Normal",
+    "NameStrKey": "ST:261125"
   }
 ]

@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common;
 public class BossChallengeEntryInfo
 {
 	[CompilerGenerated]
-	private int _0024PaA;
+	private int _0024HAA;
 
 	[CompilerGenerated]
-	private int _0024qaA;
+	private int _0024iAA;
 
 	public Dictionary<int, BossChallengeNodeInfo> NodeInfos = new Dictionary<int, BossChallengeNodeInfo>();
 
@@ -18,12 +18,12 @@ public class BossChallengeEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PaA;
+			return _0024HAA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024PaA = value;
+			_0024HAA = value;
 		}
 	}
 
@@ -45,41 +45,41 @@ public class BossChallengeEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qaA;
+			return _0024iAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qaA = value;
+			_0024iAA = value;
 		}
 	}
 
-	public BossChallengeEntryInfo(int _1, BossChallengeNodeInfo _1)
+	public BossChallengeEntryInfo(int p1, BossChallengeNodeInfo p2)
 	{
-		EntryId = _1;
-		NodeInfos.Add(_1.NodeId, _1);
+		EntryId = p1;
+		NodeInfos.Add(p2.NodeId, p2);
 	}
 
-	public BossChallengeEntryInfo(int _1, int _1)
+	public BossChallengeEntryInfo(int p1, int p2)
 	{
-		EntryId = _1;
-		HistoryMaxScore = _1;
+		EntryId = p1;
+		HistoryMaxScore = p2;
 	}
 
-	public BossChallengeEntryInfo(int _1, int _1, IEnumerable<BossChallengeNodeInfo> _1)
+	public BossChallengeEntryInfo(int p1, int p2, IEnumerable<BossChallengeNodeInfo> p3)
 	{
-		EntryId = _1;
-		HistoryMaxScore = _1;
-		foreach (BossChallengeNodeInfo item in _1)
+		EntryId = p1;
+		HistoryMaxScore = p2;
+		foreach (BossChallengeNodeInfo item in p3)
 		{
 			NodeInfos.Add(item.NodeId, item);
 		}
 	}
 
-	public BossChallengeEntryInfo(int _1, IEnumerable<BossChallengeNodeInfo> _1)
+	public BossChallengeEntryInfo(int p1, IEnumerable<BossChallengeNodeInfo> p2)
 	{
-		EntryId = _1;
-		foreach (BossChallengeNodeInfo item in _1)
+		EntryId = p1;
+		foreach (BossChallengeNodeInfo item in p2)
 		{
 			NodeInfos.Add(item.NodeId, item);
 		}

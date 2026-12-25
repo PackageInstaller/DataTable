@@ -49,7 +49,7 @@ public class GuildMeDescUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		SetButtonClickListener("CloseBtn", delegate
+		SetButtonClickListener("CloseBtn", (UIControllerBase p1) =>
 		{
 			OnCloseBtnClick();
 		});
@@ -70,9 +70,9 @@ public class GuildMeDescUIController : UIControllerBase
 			GuildMemberInfo myGuildMemberInfo = GuildUIUtil.GetMyGuildMemberInfo();
 			bool flag = ((myGuildMemberInfo != null && myGuildMemberInfo.Title == GuildTitle.Chairman) ? true : false);
 			onlineCtrl.SetToUIStateExtra("Online");
-			UIUtility.SetPlayerHead(null, m_head, m_rarity, m_headFrame, _1: false);
-			m_level.text = projectUPlayerContext.GamePlayer._0024uiD().ToString();
-			m_name.text = projectUPlayerContext.GamePlayer._0024tiD();
+			UIUtility.SetPlayerHead(null, m_head, m_rarity, m_headFrame, p5: false);
+			m_level.text = projectUPlayerContext.GamePlayer._0024wjD().ToString();
+			m_name.text = projectUPlayerContext.GamePlayer._0024vjD();
 			m_leaveBtn.SetActiveSafely(!flag);
 			m_dissolutionBtn.SetActiveSafely(flag);
 		}

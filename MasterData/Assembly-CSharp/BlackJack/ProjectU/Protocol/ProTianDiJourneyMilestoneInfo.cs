@@ -91,17 +91,17 @@ public sealed class ProTianDiJourneyMilestoneInfo : IMessage<ProTianDiJourneyMil
 	}
 
 	[DebuggerNonUserCode]
-	public ProTianDiJourneyMilestoneInfo(ProTianDiJourneyMilestoneInfo _1)
+	public ProTianDiJourneyMilestoneInfo(ProTianDiJourneyMilestoneInfo p1)
 		: this()
 	{
-		MilestoneItems_ = _1.MilestoneItems_.Clone();
-		ParticipatedActivityRecords_ = _1.ParticipatedActivityRecords_.Clone();
-		ActivityHistory_ = _1.ActivityHistory_.Clone();
-		ClimbTowerHistroyList_ = _1.ClimbTowerHistroyList_.Clone();
-		AbyssChallengeHardItems_ = _1.AbyssChallengeHardItems_.Clone();
-		SBSectSeasonRecords_ = _1.SBSectSeasonRecords_.Clone();
-		GDTribulationRecords_ = _1.GDTribulationRecords_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MilestoneItems_ = p1.MilestoneItems_.Clone();
+		ParticipatedActivityRecords_ = p1.ParticipatedActivityRecords_.Clone();
+		ActivityHistory_ = p1.ActivityHistory_.Clone();
+		ClimbTowerHistroyList_ = p1.ClimbTowerHistroyList_.Clone();
+		AbyssChallengeHardItems_ = p1.AbyssChallengeHardItems_.Clone();
+		SBSectSeasonRecords_ = p1.SBSectSeasonRecords_.Clone();
+		GDTribulationRecords_ = p1.GDTribulationRecords_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -111,51 +111,51 @@ public sealed class ProTianDiJourneyMilestoneInfo : IMessage<ProTianDiJourneyMil
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTianDiJourneyMilestoneInfo);
+		return Equals(p1 as ProTianDiJourneyMilestoneInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTianDiJourneyMilestoneInfo _1)
+	public bool Equals(ProTianDiJourneyMilestoneInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!MilestoneItems_.Equals(_1.MilestoneItems_))
+		if (!MilestoneItems_.Equals(p1.MilestoneItems_))
 		{
 			return false;
 		}
-		if (!ParticipatedActivityRecords_.Equals(_1.ParticipatedActivityRecords_))
+		if (!ParticipatedActivityRecords_.Equals(p1.ParticipatedActivityRecords_))
 		{
 			return false;
 		}
-		if (!ActivityHistory_.Equals(_1.ActivityHistory_))
+		if (!ActivityHistory_.Equals(p1.ActivityHistory_))
 		{
 			return false;
 		}
-		if (!ClimbTowerHistroyList_.Equals(_1.ClimbTowerHistroyList_))
+		if (!ClimbTowerHistroyList_.Equals(p1.ClimbTowerHistroyList_))
 		{
 			return false;
 		}
-		if (!AbyssChallengeHardItems_.Equals(_1.AbyssChallengeHardItems_))
+		if (!AbyssChallengeHardItems_.Equals(p1.AbyssChallengeHardItems_))
 		{
 			return false;
 		}
-		if (!SBSectSeasonRecords_.Equals(_1.SBSectSeasonRecords_))
+		if (!SBSectSeasonRecords_.Equals(p1.SBSectSeasonRecords_))
 		{
 			return false;
 		}
-		if (!GDTribulationRecords_.Equals(_1.GDTribulationRecords_))
+		if (!GDTribulationRecords_.Equals(p1.GDTribulationRecords_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -183,18 +183,18 @@ public sealed class ProTianDiJourneyMilestoneInfo : IMessage<ProTianDiJourneyMil
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		MilestoneItems_.WriteTo(_1, _repeated_MilestoneItems_codec);
-		ParticipatedActivityRecords_.WriteTo(_1, _repeated_ParticipatedActivityRecords_codec);
-		ActivityHistory_.WriteTo(_1, _repeated_ActivityHistory_codec);
-		ClimbTowerHistroyList_.WriteTo(_1, _repeated_ClimbTowerHistroyList_codec);
-		AbyssChallengeHardItems_.WriteTo(_1, _repeated_AbyssChallengeHardItems_codec);
-		SBSectSeasonRecords_.WriteTo(_1, _repeated_SBSectSeasonRecords_codec);
-		GDTribulationRecords_.WriteTo(_1, _repeated_GDTribulationRecords_codec);
+		MilestoneItems_.WriteTo(p1, _repeated_MilestoneItems_codec);
+		ParticipatedActivityRecords_.WriteTo(p1, _repeated_ParticipatedActivityRecords_codec);
+		ActivityHistory_.WriteTo(p1, _repeated_ActivityHistory_codec);
+		ClimbTowerHistroyList_.WriteTo(p1, _repeated_ClimbTowerHistroyList_codec);
+		AbyssChallengeHardItems_.WriteTo(p1, _repeated_AbyssChallengeHardItems_codec);
+		SBSectSeasonRecords_.WriteTo(p1, _repeated_SBSectSeasonRecords_codec);
+		GDTribulationRecords_.WriteTo(p1, _repeated_GDTribulationRecords_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -217,53 +217,53 @@ public sealed class ProTianDiJourneyMilestoneInfo : IMessage<ProTianDiJourneyMil
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTianDiJourneyMilestoneInfo _1)
+	public void MergeFrom(ProTianDiJourneyMilestoneInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			MilestoneItems_.Add(_1.MilestoneItems_);
-			ParticipatedActivityRecords_.Add(_1.ParticipatedActivityRecords_);
-			ActivityHistory_.Add(_1.ActivityHistory_);
-			ClimbTowerHistroyList_.Add(_1.ClimbTowerHistroyList_);
-			AbyssChallengeHardItems_.Add(_1.AbyssChallengeHardItems_);
-			SBSectSeasonRecords_.Add(_1.SBSectSeasonRecords_);
-			GDTribulationRecords_.Add(_1.GDTribulationRecords_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			MilestoneItems_.Add(p1.MilestoneItems_);
+			ParticipatedActivityRecords_.Add(p1.ParticipatedActivityRecords_);
+			ActivityHistory_.Add(p1.ActivityHistory_);
+			ClimbTowerHistroyList_.Add(p1.ClimbTowerHistroyList_);
+			AbyssChallengeHardItems_.Add(p1.AbyssChallengeHardItems_);
+			SBSectSeasonRecords_.Add(p1.SBSectSeasonRecords_);
+			GDTribulationRecords_.Add(p1.GDTribulationRecords_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				MilestoneItems_.AddEntriesFrom(_1, _repeated_MilestoneItems_codec);
+				MilestoneItems_.AddEntriesFrom(p1, _repeated_MilestoneItems_codec);
 				break;
 			case 16u:
 			case 18u:
-				ParticipatedActivityRecords_.AddEntriesFrom(_1, _repeated_ParticipatedActivityRecords_codec);
+				ParticipatedActivityRecords_.AddEntriesFrom(p1, _repeated_ParticipatedActivityRecords_codec);
 				break;
 			case 26u:
-				ActivityHistory_.AddEntriesFrom(_1, _repeated_ActivityHistory_codec);
+				ActivityHistory_.AddEntriesFrom(p1, _repeated_ActivityHistory_codec);
 				break;
 			case 34u:
-				ClimbTowerHistroyList_.AddEntriesFrom(_1, _repeated_ClimbTowerHistroyList_codec);
+				ClimbTowerHistroyList_.AddEntriesFrom(p1, _repeated_ClimbTowerHistroyList_codec);
 				break;
 			case 42u:
-				AbyssChallengeHardItems_.AddEntriesFrom(_1, _repeated_AbyssChallengeHardItems_codec);
+				AbyssChallengeHardItems_.AddEntriesFrom(p1, _repeated_AbyssChallengeHardItems_codec);
 				break;
 			case 50u:
-				SBSectSeasonRecords_.AddEntriesFrom(_1, _repeated_SBSectSeasonRecords_codec);
+				SBSectSeasonRecords_.AddEntriesFrom(p1, _repeated_SBSectSeasonRecords_codec);
 				break;
 			case 58u:
-				GDTribulationRecords_.AddEntriesFrom(_1, _repeated_GDTribulationRecords_codec);
+				GDTribulationRecords_.AddEntriesFrom(p1, _repeated_GDTribulationRecords_codec);
 				break;
 			}
 		}

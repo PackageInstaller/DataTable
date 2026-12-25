@@ -4,9 +4,9 @@ public class SouShenSelectCardGroupNetTask : NetWorkTaskBase<SouShenSelectCardGr
 {
 	private readonly int m_cardGroupId;
 
-	public SouShenSelectCardGroupNetTask(int _1)
+	public SouShenSelectCardGroupNetTask(int p1)
 	{
-		m_cardGroupId = _1;
+		m_cardGroupId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -26,11 +26,11 @@ public class SouShenSelectCardGroupNetTask : NetWorkTaskBase<SouShenSelectCardGr
 		m_playerContext.EventOnSouShenBattleSelectCardGroupAck -= OnSouShenBattleSelectCardGroupAck;
 	}
 
-	private void OnSouShenBattleSelectCardGroupAck(int _1, int _1)
+	private void OnSouShenBattleSelectCardGroupAck(int p1, int p2)
 	{
-		if (m_cardGroupId == _1)
+		if (m_cardGroupId == p2)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

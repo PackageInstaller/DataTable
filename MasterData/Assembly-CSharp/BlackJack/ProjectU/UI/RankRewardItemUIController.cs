@@ -44,11 +44,11 @@ public class RankRewardItemUIController : UIControllerBase
 		m_itemCtrls.Clear();
 	}
 
-	public void UpdatView(ConfigDataArenaLevelInfo _1)
+	public void UpdatView(ConfigDataArenaLevelInfo p1)
 	{
-		m_uiState.SetToUIStateExtra((_1.UpgradePoints > 0) ? "Normal" : "None", true);
-		m_value.text = _1.UpgradePoints.ToString();
-		ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(_1.LevelRewardMailTemplateId);
+		m_uiState.SetToUIStateExtra((p1.UpgradePoints > 0) ? "Normal" : "None", p2: true);
+		m_value.text = p1.UpgradePoints.ToString();
+		ConfigDataMailInfo configDataMailInfo = ConfigDataLoader.Instance.GetConfigDataMailInfo(p1.LevelRewardMailTemplateId);
 		if (configDataMailInfo == null || configDataMailInfo.Attachments == null || configDataMailInfo.Attachments.Count <= 0)
 		{
 			return;

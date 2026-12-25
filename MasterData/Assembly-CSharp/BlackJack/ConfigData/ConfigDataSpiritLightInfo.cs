@@ -181,7 +181,7 @@ public sealed class ConfigDataSpiritLightInfo : IMessage<ConfigDataSpiritLightIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -196,7 +196,7 @@ public sealed class ConfigDataSpiritLightInfo : IMessage<ConfigDataSpiritLightIn
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSpiritLightInfo()
@@ -204,21 +204,21 @@ public sealed class ConfigDataSpiritLightInfo : IMessage<ConfigDataSpiritLightIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSpiritLightInfo(ConfigDataSpiritLightInfo _1)
+	public ConfigDataSpiritLightInfo(ConfigDataSpiritLightInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LevelList_ = _1.LevelList_.Clone();
-		StartTimeList_ = _1.StartTimeList_.Clone();
-		Sign_ = _1.Sign_;
-		Fx_ = _1.Fx_;
-		SweepEnergy_ = _1.SweepEnergy_;
-		PlayerExp_ = _1.PlayerExp_;
-		SweepDropId_ = _1.SweepDropId_;
-		SweepId_ = _1.SweepId_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LevelList_ = p1.LevelList_.Clone();
+		StartTimeList_ = p1.StartTimeList_.Clone();
+		Sign_ = p1.Sign_;
+		Fx_ = p1.Fx_;
+		SweepEnergy_ = p1.SweepEnergy_;
+		PlayerExp_ = p1.PlayerExp_;
+		SweepDropId_ = p1.SweepDropId_;
+		SweepId_ = p1.SweepId_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -228,67 +228,67 @@ public sealed class ConfigDataSpiritLightInfo : IMessage<ConfigDataSpiritLightIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSpiritLightInfo);
+		return Equals(p1 as ConfigDataSpiritLightInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSpiritLightInfo _1)
+	public bool Equals(ConfigDataSpiritLightInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!LevelList_.Equals(_1.LevelList_))
+		if (!LevelList_.Equals(p1.LevelList_))
 		{
 			return false;
 		}
-		if (!StartTimeList_.Equals(_1.StartTimeList_))
+		if (!StartTimeList_.Equals(p1.StartTimeList_))
 		{
 			return false;
 		}
-		if (Sign != _1.Sign)
+		if (Sign != p1.Sign)
 		{
 			return false;
 		}
-		if (Fx != _1.Fx)
+		if (Fx != p1.Fx)
 		{
 			return false;
 		}
-		if (SweepEnergy != _1.SweepEnergy)
+		if (SweepEnergy != p1.SweepEnergy)
 		{
 			return false;
 		}
-		if (PlayerExp != _1.PlayerExp)
+		if (PlayerExp != p1.PlayerExp)
 		{
 			return false;
 		}
-		if (SweepDropId != _1.SweepDropId)
+		if (SweepDropId != p1.SweepDropId)
 		{
 			return false;
 		}
-		if (SweepId != _1.SweepId)
+		if (SweepId != p1.SweepId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -347,58 +347,58 @@ public sealed class ConfigDataSpiritLightInfo : IMessage<ConfigDataSpiritLightIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		LevelList_.WriteTo(_1, _repeated_LevelList_codec);
-		StartTimeList_.WriteTo(_1, _repeated_StartTimeList_codec);
+		LevelList_.WriteTo(p1, _repeated_LevelList_codec);
+		StartTimeList_.WriteTo(p1, _repeated_StartTimeList_codec);
 		if (Sign != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)Sign);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)Sign);
 		}
 		if (Fx.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Fx);
+			p1.WriteRawTag(50);
+			p1.WriteString(Fx);
 		}
 		if (SweepEnergy != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(SweepEnergy);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(SweepEnergy);
 		}
 		if (PlayerExp != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(PlayerExp);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(PlayerExp);
 		}
 		if (SweepDropId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SweepDropId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SweepDropId);
 		}
 		if (SweepId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(SweepId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(SweepId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -452,20 +452,20 @@ public sealed class ConfigDataSpiritLightInfo : IMessage<ConfigDataSpiritLightIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSpiritLightInfo _1)
+	public void MergeFrom(ConfigDataSpiritLightInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (LevelList_ == CommonFields.DefaultInts)
 		{
 			LevelList_ = CommonFields.TempInts;
-			LevelList_.Add(_1.LevelList_);
+			LevelList_.Add(p1.LevelList_);
 			if (LevelList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -477,12 +477,12 @@ public sealed class ConfigDataSpiritLightInfo : IMessage<ConfigDataSpiritLightIn
 		}
 		else
 		{
-			LevelList_.Add(_1.LevelList_);
+			LevelList_.Add(p1.LevelList_);
 		}
 		if (StartTimeList_ == CommonFields.DefaultInts)
 		{
 			StartTimeList_ = CommonFields.TempInts;
-			StartTimeList_.Add(_1.StartTimeList_);
+			StartTimeList_.Add(p1.StartTimeList_);
 			if (StartTimeList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -494,63 +494,63 @@ public sealed class ConfigDataSpiritLightInfo : IMessage<ConfigDataSpiritLightIn
 		}
 		else
 		{
-			StartTimeList_.Add(_1.StartTimeList_);
+			StartTimeList_.Add(p1.StartTimeList_);
 		}
-		if (_1.Sign != ActorSign.ActorSign_Unknow)
+		if (p1.Sign != ActorSign.ActorSign_Unknow)
 		{
-			Sign = _1.Sign;
+			Sign = p1.Sign;
 		}
-		if (_1.Fx.Length != 0)
+		if (p1.Fx.Length != 0)
 		{
-			Fx = _1.Fx;
+			Fx = p1.Fx;
 		}
-		if (_1.SweepEnergy != 0)
+		if (p1.SweepEnergy != 0)
 		{
-			SweepEnergy = _1.SweepEnergy;
+			SweepEnergy = p1.SweepEnergy;
 		}
-		if (_1.PlayerExp != 0)
+		if (p1.PlayerExp != 0)
 		{
-			PlayerExp = _1.PlayerExp;
+			PlayerExp = p1.PlayerExp;
 		}
-		if (_1.SweepDropId != 0)
+		if (p1.SweepDropId != 0)
 		{
-			SweepDropId = _1.SweepDropId;
+			SweepDropId = p1.SweepDropId;
 		}
-		if (_1.SweepId != 0)
+		if (p1.SweepId != 0)
 		{
-			SweepId = _1.SweepId;
+			SweepId = p1.SweepId;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (LevelList_ == CommonFields.DefaultInts)
 				{
 					LevelList_ = CommonFields.TempInts;
-					LevelList_.AddEntriesFrom(_1, _repeated_LevelList_codec);
+					LevelList_.AddEntriesFrom(p1, _repeated_LevelList_codec);
 					if (LevelList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -562,7 +562,7 @@ public sealed class ConfigDataSpiritLightInfo : IMessage<ConfigDataSpiritLightIn
 				}
 				else
 				{
-					LevelList_.AddEntriesFrom(_1, _repeated_LevelList_codec);
+					LevelList_.AddEntriesFrom(p1, _repeated_LevelList_codec);
 				}
 				break;
 			case 32u:
@@ -570,7 +570,7 @@ public sealed class ConfigDataSpiritLightInfo : IMessage<ConfigDataSpiritLightIn
 				if (StartTimeList_ == CommonFields.DefaultInts)
 				{
 					StartTimeList_ = CommonFields.TempInts;
-					StartTimeList_.AddEntriesFrom(_1, _repeated_StartTimeList_codec);
+					StartTimeList_.AddEntriesFrom(p1, _repeated_StartTimeList_codec);
 					if (StartTimeList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -582,32 +582,32 @@ public sealed class ConfigDataSpiritLightInfo : IMessage<ConfigDataSpiritLightIn
 				}
 				else
 				{
-					StartTimeList_.AddEntriesFrom(_1, _repeated_StartTimeList_codec);
+					StartTimeList_.AddEntriesFrom(p1, _repeated_StartTimeList_codec);
 				}
 				break;
 			case 40u:
-				Sign_ = (ActorSign)_1.ReadEnum();
+				Sign_ = (ActorSign)p1.ReadEnum();
 				break;
 			case 50u:
-				Fx = string.Intern(_1.ReadString());
+				Fx = string.Intern(p1.ReadString());
 				break;
 			case 56u:
-				SweepEnergy = _1.ReadInt32();
+				SweepEnergy = p1.ReadInt32();
 				break;
 			case 64u:
-				PlayerExp = _1.ReadInt32();
+				PlayerExp = p1.ReadInt32();
 				break;
 			case 72u:
-				SweepDropId = _1.ReadInt32();
+				SweepDropId = p1.ReadInt32();
 				break;
 			case 80u:
-				SweepId = _1.ReadInt32();
+				SweepId = p1.ReadInt32();
 				break;
 			case 90u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

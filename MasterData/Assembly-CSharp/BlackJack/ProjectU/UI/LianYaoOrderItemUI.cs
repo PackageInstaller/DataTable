@@ -61,24 +61,24 @@ public class LianYaoOrderItemUI : UIControllerBase
 		m_gemUIs.Add(m_gem3);
 	}
 
-	public void SetOrderData(RefineDemonOrder _1)
+	public void SetOrderData(RefineDemonOrder p1)
 	{
-		m_order = _1;
+		m_order = p1;
 		m_furnace = null;
 		m_isInFurnace = false;
-		m_mainUiState.SetToUIStateExtra("Normal", true);
-		m_mainUiState.SetToUIStateExtra("Warning", true);
-		m_mainUiState.SetToUIStateExtra("Normal", true);
+		m_mainUiState.SetToUIStateExtra("Normal", p2: true);
+		m_mainUiState.SetToUIStateExtra("Warning", p2: true);
+		m_mainUiState.SetToUIStateExtra("Normal", p2: true);
 	}
 
-	public void SetFurnaceItemData(DemonRefiningFurnace _1)
+	public void SetFurnaceItemData(DemonRefiningFurnace p1)
 	{
-		m_furnace = _1;
+		m_furnace = p1;
 		m_order = null;
 		m_isInFurnace = true;
-		m_mainUiState.SetToUIStateExtra("Normal", true);
-		m_mainUiState.SetToUIStateExtra("Warning", true);
-		m_mainUiState.SetToUIStateExtra("Normal", true);
+		m_mainUiState.SetToUIStateExtra("Normal", p2: true);
+		m_mainUiState.SetToUIStateExtra("Warning", p2: true);
+		m_mainUiState.SetToUIStateExtra("Normal", p2: true);
 	}
 
 	public void RefreshUI()
@@ -100,34 +100,34 @@ public class LianYaoOrderItemUI : UIControllerBase
 
 	private void RefreshUIInOrderList()
 	{
-		m_progressObj.SetActiveSafely(_1: true);
+		m_progressObj.SetActiveSafely(p2: true);
 		m_dubleText.SetActiveSafely(m_order.m_isBonusOrder);
 		m_specialText.SetActiveSafely(m_order.m_isConditionalOrder);
-		m_bGImage.SetActiveSafely(_1: true);
-		m_weaponImage.SetActiveSafely(_1: true);
+		m_bGImage.SetActiveSafely(p2: true);
+		m_weaponImage.SetActiveSafely(p2: true);
 		m_weaponImage.sprite = LianYaoHelper.GetMatIconById(m_order.m_requiredWeaponId);
-		m_demonImage.SetActiveSafely(_1: true);
+		m_demonImage.SetActiveSafely(p2: true);
 		m_demonImage.sprite = LianYaoHelper.GetMatIconById(m_order.m_requiredDemonId);
 		for (int i = 0; i < m_gemUIs.Count; i++)
 		{
 			if (i < m_order.m_requiredGemIds.Count)
 			{
-				m_gemUIs.get_Item(i).SetActiveSafely(_1: true);
+				m_gemUIs.get_Item(i).SetActiveSafely(p2: true);
 				m_gemUIs.get_Item(i).sprite = LianYaoHelper.GetMatIconById(m_order.m_requiredGemIds.get_Item(i));
 			}
 			else
 			{
-				m_gemUIs.get_Item(i).SetActiveSafely(_1: false);
+				m_gemUIs.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 	}
 
 	private void RefreshUiInFurnace()
 	{
-		m_progressObj.SetActiveSafely(_1: false);
-		m_dubleText.SetActiveSafely(_1: false);
-		m_specialText.SetActiveSafely(_1: false);
-		bool flag = m_furnace._0024XRc();
+		m_progressObj.SetActiveSafely(p2: false);
+		m_dubleText.SetActiveSafely(p2: false);
+		m_specialText.SetActiveSafely(p2: false);
+		bool flag = m_furnace._0024RSc();
 		m_bGImage.SetActiveSafely(!flag);
 		m_weaponImage.SetActiveSafely(m_furnace.m_weaponId != 0);
 		if (m_furnace.m_weaponId != 0)
@@ -143,12 +143,12 @@ public class LianYaoOrderItemUI : UIControllerBase
 		{
 			if (i < m_furnace.m_gemIds.Count)
 			{
-				m_gemUIs.get_Item(i).SetActiveSafely(_1: true);
+				m_gemUIs.get_Item(i).SetActiveSafely(p2: true);
 				m_gemUIs.get_Item(i).sprite = LianYaoHelper.GetMatIconById(m_furnace.m_gemIds.get_Item(i));
 			}
 			else
 			{
-				m_gemUIs.get_Item(i).SetActiveSafely(_1: false);
+				m_gemUIs.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -160,18 +160,18 @@ public class LianYaoOrderItemUI : UIControllerBase
 			Debug.LogError("不是订单列表item");
 			return;
 		}
-		m_progressObj.SetActiveSafely(_1: true);
-		m_progressBar.fillAmount = Mathf.Clamp01(m_order._0024Rsc());
-		switch (m_order._0024Ssc())
+		m_progressObj.SetActiveSafely(p2: true);
+		m_progressBar.fillAmount = Mathf.Clamp01(m_order._0024Ltc());
+		switch (m_order._0024Mtc())
 		{
 		case 1:
-			m_mainUiState.SetToUIStateExtra("Green", false, false);
+			m_mainUiState.SetToUIStateExtra("Green", p2: false, p3: false);
 			break;
 		case 2:
-			m_mainUiState.SetToUIStateExtra("Normal", false, false);
+			m_mainUiState.SetToUIStateExtra("Normal", p2: false, p3: false);
 			break;
 		default:
-			m_mainUiState.SetToUIStateExtra("Warning", false, false);
+			m_mainUiState.SetToUIStateExtra("Warning", p2: false, p3: false);
 			break;
 		}
 	}

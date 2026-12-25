@@ -96,79 +96,79 @@ public class BotGameRecordFormationUIController : UIControllerBase
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_badgeItemObj);
 		GameObjectUtility.AddControllerToGameObject<BotGameBetListBadgeItemUIController>(m_badgeItemObj);
 		m_easyObjectPool.GetPoolInfoByName("ItemPool").prefab = m_badgeItemObj;
-		m_badgeItemObj.SetActiveSafely(_1: false);
+		m_badgeItemObj.SetActiveSafely(p2: false);
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("ItemPool" != _1))
+		if (!("ItemPool" != p1))
 		{
-			BotGameBetListBadgeItemUIController component = _1.GetComponent<BotGameBetListBadgeItemUIController>();
+			BotGameBetListBadgeItemUIController component = p2.GetComponent<BotGameBetListBadgeItemUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnItemNeedFill);
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1, UserSummary _1, BotGameDisplayInfo _1, RankingListPlayerInfo _1, List<KeyValuePair<int, int>> _1, int _1, BotGameSeasonStage _1, BotGameRecordFormationUITask.UIMode _1, bool _1)
+	public void UpdatePanel(int p1, UserSummary p2, BotGameDisplayInfo p3, RankingListPlayerInfo p4, List<KeyValuePair<int, int>> p5, int p6, BotGameSeasonStage p7, BotGameRecordFormationUITask.UIMode p8, bool p9)
 	{
-		m_userSummary = _1;
-		m_displayInfo = _1;
-		m_rankInfo = _1;
-		m_joinModeIdList = _1;
-		UIUtility.SetPlayerHead(_1, m_charImage, m_rarityImage, m_frameImage, _1: false);
-		m_nameText.text = _1.Name;
-		UIUtility.SetPlayerNameplate(m_nameTagDummy, _1.EquipTitleId);
-		m_levelText.SetTextSafely(_1.Level);
-		m_botRoot.SetActiveSafely(_1 > 0);
-		m_botText.SetTextSafely(_1);
-		m_nameGroupCtrl.UpdatePanel(_1.FormationPosInfos);
+		m_userSummary = p2;
+		m_displayInfo = p3;
+		m_rankInfo = p4;
+		m_joinModeIdList = p5;
+		UIUtility.SetPlayerHead(p2, m_charImage, m_rarityImage, m_frameImage, p5: false);
+		m_nameText.text = p2.Name;
+		UIUtility.SetPlayerNameplate(m_nameTagDummy, p2.EquipTitleId);
+		m_levelText.SetTextSafely(p2.Level);
+		m_botRoot.SetActiveSafely(p6 > 0);
+		m_botText.SetTextSafely(p6);
+		m_nameGroupCtrl.UpdatePanel(p3.FormationPosInfos);
 		m_scrollView.totalCount = m_joinModeIdList.Count;
 		m_scrollView.RefillCells();
 		m_joinModeStateCtrl.SetToUIStateExtra((m_joinModeIdList.Count == 0) ? "Empty" : "Normal");
 		CommonUIStateController rankStateCtrl = m_rankStateCtrl;
-		string text;
-		if (_1 != 0)
+		string p10;
+		if (p1 != 0)
 		{
-			if (_1 == 1)
+			if (p1 == 1)
 			{
-				text = "two";
+				p10 = "two";
 			}
-			else if (_1 == 2)
+			else if (p1 == 2)
 			{
-				text = "three";
+				p10 = "three";
 			}
 			else
 			{
-				text = ((_1 > 0) ? "Num" : "selfnothing");
+				p10 = ((p1 > 0) ? "Num" : "selfnothing");
 			}
 		}
 		else
 		{
-			text = "one";
+			p10 = "one";
 		}
-		rankStateCtrl.SetToUIStateExtra(text);
-		m_rankText.SetTextSafely(_1 + 1);
+		rankStateCtrl.SetToUIStateExtra(p10);
+		m_rankText.SetTextSafely(p1 + 1);
 		m_damageText.SetTextSafely((m_rankInfo != null) ? SoulAbyssUtility.GetFormatDamageNum(m_rankInfo.Score) : "--");
-		m_recordViewStateCtrl.SetToUIStateExtra((_1 >= BotGameSeasonStage.RewardStage) ? "Normal" : "Gray");
-		m_recordViewButton.SetActiveSafely(_1 == BotGameRecordFormationUITask.UIMode.Normal);
-		m_dataButton.SetActiveSafely(_1);
+		m_recordViewStateCtrl.SetToUIStateExtra((p7 >= BotGameSeasonStage.RewardStage) ? "Normal" : "Gray");
+		m_recordViewButton.SetActiveSafely(p8 == BotGameRecordFormationUITask.UIMode.Normal);
+		m_dataButton.SetActiveSafely(p9);
 	}
 
-	protected virtual void OnItemNeedFill(UIControllerBase _1)
+	protected virtual void OnItemNeedFill(UIControllerBase p1)
 	{
-		BotGameBetListBadgeItemUIController botGameBetListBadgeItemUIController = _1 as BotGameBetListBadgeItemUIController;
+		BotGameBetListBadgeItemUIController botGameBetListBadgeItemUIController = p1 as BotGameBetListBadgeItemUIController;
 		if (!(botGameBetListBadgeItemUIController == null))
 		{
 			KeyValuePair<int, int> keyValuePair = m_joinModeIdList.get_Item(botGameBetListBadgeItemUIController.ItemIndex);
-			int num = m_displayInfo.JoinModeInfos.get_Item(keyValuePair.Key).P0Rank.get_Item(keyValuePair.Value);
-			botGameBetListBadgeItemUIController.UpdateItem(keyValuePair.Key, keyValuePair.Value, num, BotGameUtility.GetBotGameJoinModeResId(keyValuePair.Key, keyValuePair.Value));
+			int p2 = m_displayInfo.JoinModeInfos.get_Item(keyValuePair.Key).P0Rank.get_Item(keyValuePair.Value);
+			botGameBetListBadgeItemUIController.UpdateItem(keyValuePair.Key, keyValuePair.Value, p2, BotGameUtility.GetBotGameJoinModeResId(keyValuePair.Key, keyValuePair.Value));
 		}
 	}
 }

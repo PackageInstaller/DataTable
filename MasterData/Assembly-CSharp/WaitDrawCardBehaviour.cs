@@ -26,37 +26,37 @@ public class WaitDrawCardBehaviour : PlayableBehaviour
 
 	public string LightRoot;
 
-	public override void OnPlayableCreate(Playable _1)
+	public override void OnPlayableCreate(Playable p1)
 	{
 		Debug.Log("[WaitDrawCard] Init.");
-		director = _1.GetGraph().GetResolver() as PlayableDirector;
+		director = p1.GetGraph().GetResolver() as PlayableDirector;
 		if (!end)
 		{
-			Singleton<EventManager>.Instance._0024RNb<bool, int, List<int>>(EventID.DrawCard_Ret, ResumeAndShowRetTimeline);
+			Singleton<EventManager>.Instance._0024Xob<bool, int, List<int>>(EventID.DrawCard_Ret, ResumeAndShowRetTimeline);
 		}
 	}
 
-	public override void OnBehaviourPlay(Playable _1, FrameData _1)
+	public override void OnBehaviourPlay(Playable p1, FrameData p2)
 	{
 		Debug.Log("[WaitDrawCard] Play.");
-		Singleton<EventManager>.Instance._0024VNb(EventID.DrawCard_Wait, end);
+		Singleton<EventManager>.Instance._0024BOb(EventID.DrawCard_Wait, end);
 		if (!end)
 		{
 			PauseTimeline();
 		}
-		base.OnBehaviourPlay(_1, _1);
+		base.OnBehaviourPlay(p1, p2);
 	}
 
-	public override void OnGraphStop(Playable _1)
+	public override void OnGraphStop(Playable p1)
 	{
-		Singleton<EventManager>.Instance._0024uNb<bool, int, List<int>>(EventID.DrawCard_Ret, ResumeAndShowRetTimeline);
-		base.OnGraphStop(_1);
+		Singleton<EventManager>.Instance._0024aOb<bool, int, List<int>>(EventID.DrawCard_Ret, ResumeAndShowRetTimeline);
+		base.OnGraphStop(p1);
 	}
 
-	public override void OnPlayableDestroy(Playable _1)
+	public override void OnPlayableDestroy(Playable p1)
 	{
-		Singleton<EventManager>.Instance._0024uNb<bool, int, List<int>>(EventID.DrawCard_Ret, ResumeAndShowRetTimeline);
-		base.OnPlayableDestroy(_1);
+		Singleton<EventManager>.Instance._0024aOb<bool, int, List<int>>(EventID.DrawCard_Ret, ResumeAndShowRetTimeline);
+		base.OnPlayableDestroy(p1);
 	}
 
 	private void PauseTimeline()
@@ -67,16 +67,16 @@ public class WaitDrawCardBehaviour : PlayableBehaviour
 		}
 	}
 
-	private void ResumeAndShowRetTimeline(bool _1, int _1, List<int> _1)
+	private void ResumeAndShowRetTimeline(bool p1, int p2, List<int> p3)
 	{
 		if (director != null)
 		{
 			director.playableGraph.GetRootPlayable(0).SetSpeed(1.0);
 		}
 		Transform transform = null;
-		if (_1)
+		if (p1)
 		{
-			switch (_1)
+			switch (p2)
 			{
 			case 0:
 				transform = director.transform.Find(RTMName);
@@ -91,7 +91,7 @@ public class WaitDrawCardBehaviour : PlayableBehaviour
 		}
 		else
 		{
-			switch (_1)
+			switch (p2)
 			{
 			case 0:
 				transform = director.transform.Find(RTMNameOne);
@@ -120,15 +120,15 @@ public class WaitDrawCardBehaviour : PlayableBehaviour
 		for (int i = 0; i < transform2.childCount; i++)
 		{
 			Transform child = transform2.GetChild(i);
-			if (i >= _1.Count)
+			if (i >= p3.Count)
 			{
 				EnableChild(child, -1);
 			}
-			else if (_1.get_Item(i) == 0)
+			else if (p3.get_Item(i) == 0)
 			{
 				EnableChild(child, 2);
 			}
-			else if (_1.get_Item(i) == 1)
+			else if (p3.get_Item(i) == 1)
 			{
 				EnableChild(child, 1);
 			}
@@ -139,11 +139,11 @@ public class WaitDrawCardBehaviour : PlayableBehaviour
 		}
 	}
 
-	private void EnableChild(Transform _1, int _1)
+	private void EnableChild(Transform p1, int p2)
 	{
-		for (int i = 0; i < _1.childCount; i++)
+		for (int i = 0; i < p1.childCount; i++)
 		{
-			_1.GetChild(i).SetActiveSafely(_1 == i);
+			p1.GetChild(i).SetActiveSafely(p2 == i);
 		}
 	}
 }

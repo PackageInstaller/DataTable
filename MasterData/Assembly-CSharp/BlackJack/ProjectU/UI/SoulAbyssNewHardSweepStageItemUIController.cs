@@ -33,28 +33,28 @@ public class SoulAbyssNewHardSweepStageItemUIController : UIControllerBase
 		m_damageRewardItemPool.Setup(m_rewardDummyProto, m_rewardDummyRoot);
 	}
 
-	public void FillInfo(ConfigDataAbysslChallengeSweepInfo _1, bool _1, bool _1)
+	public void FillInfo(ConfigDataAbysslChallengeSweepInfo p1, bool p2, bool p3)
 	{
 		m_damageRewardItemPool.Deactive();
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
-		WeekDropInfo weekDropInfo = GameStaticVar.gamePlayer._0024hgD(_1, abyssChallengeRoundInfo.StartTime);
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024EhD();
+		WeekDropInfo weekDropInfo = GameStaticVar.gamePlayer._0024jhD(p1, abyssChallengeRoundInfo.StartTime);
 		if (weekDropInfo == null)
 		{
 			return;
 		}
-		m_damageNum.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(_1.StageDamage));
-		CommonLogicUtil.ConvertDropIdToBagItemBase(weekDropInfo.DropId, out var _2);
-		foreach (BagItem item in _2)
+		m_damageNum.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(p1.StageDamage));
+		CommonLogicUtil.ConvertDropIdToBagItemBase(weekDropInfo.DropId, out var p4);
+		foreach (BagItem item in p4)
 		{
-			SoulAbyssNewHardSweepDamageRewardItemUIController soulAbyssNewHardSweepDamageRewardItemUIController = m_damageRewardItemPool.Allocate(out var _3);
+			SoulAbyssNewHardSweepDamageRewardItemUIController soulAbyssNewHardSweepDamageRewardItemUIController = m_damageRewardItemPool.Allocate(out var p5);
 			soulAbyssNewHardSweepDamageRewardItemUIController.CommonIconItemCtrl.SetItemInfo(item, item.m_count > 0);
-			if (_3)
+			if (p5)
 			{
 				soulAbyssNewHardSweepDamageRewardItemUIController.CommonIconItemCtrl.RegisterDefaultItemClick();
 			}
-			m_mainState.SetToUIStateExtra(_1 ? "HighLight" : "Common", _1: false, _1: true, delegate
+			m_mainState.SetToUIStateExtra(p2 ? "HighLight" : "Common", p2: false, p3: true, (bool flag) =>
 			{
-				m_inheritTag.SetActiveSafely(_1);
+				m_inheritTag.SetActiveSafely(p3);
 			});
 		}
 	}

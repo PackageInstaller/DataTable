@@ -6,10 +6,10 @@ public class XuanYuanTowerTimelineProcessInfoFloat : XuanYuanTowerTimelineProces
 
 	public float m_end;
 
-	public XuanYuanTowerTimelineProcessInfoFloat(float _1, float _1, float _1, float _1 = 0f)
-		: base(_1, _1)
+	public XuanYuanTowerTimelineProcessInfoFloat(float p1, float p2, float p3, float p4 = 0f)
+		: base(p3, p4)
 	{
-		m_start = _1;
-		m_end = _1;
+		m_start = p1;
+		m_end = p2;
 	}
 }

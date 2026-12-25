@@ -20,20 +20,20 @@ public class EquipSeparatorSkillItemUI : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = Object.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillItemResPath), m_skillIconDummy.transform);
-		m_skillItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterSkillItemUIController>(gameObject);
+		GameObject p = Object.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillItemResPath), m_skillIconDummy.transform);
+		m_skillItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterSkillItemUIController>(p);
 	}
 
-	public void RefreshUI(int _1, SkillTypeEnum _1, bool _1, IStaticActor _1)
+	public void RefreshUI(int p1, SkillTypeEnum p2, bool p3, IStaticActor p4)
 	{
-		m_skillItemUIController.ShowSkillItemInfo(_1, _1, SkillStatus.Learned, _1: true, _1: false, UISkillStatus.Unknow, _1);
-		if (_1)
+		m_skillItemUIController.ShowSkillItemInfo(p1, p2, SkillStatus.Learned, p4: true, p5: false, UISkillStatus.Unknow, p4);
+		if (p3)
 		{
-			m_mainUiState.SetToUIStateExtra("Lock", true);
+			m_mainUiState.SetToUIStateExtra("Lock", p2: true);
 		}
-		else if (_1 == 0)
+		else if (p1 == 0)
 		{
-			m_mainUiState.SetToUIStateExtra("Empty", true);
+			m_mainUiState.SetToUIStateExtra("Empty", p2: true);
 		}
 	}
 }

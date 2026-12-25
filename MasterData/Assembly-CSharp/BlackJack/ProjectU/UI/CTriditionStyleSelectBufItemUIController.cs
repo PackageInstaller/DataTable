@@ -58,33 +58,33 @@ public class CTriditionStyleSelectBufItemUIController : UIControllerBase
 	[AutoBind("./ItemGroup/WeiJieGroup/WeiJie1/Text1", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_lvUp2;
 
-	public void Init(Action<int> _1)
+	public void Init(Action<int> p1)
 	{
 		m_itemCtrl = m_itemDummy.GetComponentInChildren<CommonItemIconUIController>();
 		if (null == m_itemCtrl)
 		{
-			m_itemCtrl = UIUtility.AttachCommonItemIconCtrl(m_itemDummy.transform, false, false);
+			m_itemCtrl = UIUtility.AttachCommonItemIconCtrl(m_itemDummy.transform, p2: false, p3: false);
 		}
 		m_btn.onClick.AddListener(() =>
 		{
-			_1(m_bufId);
+			p1(m_bufId);
 		});
-		m_bufDesc.SetContentAutoData(new LinkClickAutoShowData(true));
+		m_bufDesc.SetContentAutoData(new LinkClickAutoShowData(p1: true));
 		m_bufDesc.NeedPassClickEvent = true;
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		m_bufId = _1;
-		ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufInfo(_1);
+		m_bufId = p1;
+		ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufInfo(p1);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataCTriditionalStyleBufInfo?.ItemId ?? 0);
 		if (configDataItemInfo != null)
 		{
-			m_itemCtrl.SetItemInfo(configDataItemInfo.ItemType, configDataItemInfo.ID, "", _1: false);
+			m_itemCtrl.SetItemInfo(configDataItemInfo.ItemType, configDataItemInfo.ID, "", p4: false);
 		}
 		m_bufName.text = ((configDataItemInfo != null) ? configDataItemInfo.ItemName : string.Empty);
 		m_bufDesc.text = ((configDataCTriditionalStyleBufInfo != null) ? configDataCTriditionalStyleBufInfo.BuffDesc : string.Empty);
-		m_itemStateCtrl.SetToUIStateExtra(BattleCTriditionalStyleBufBagUITask.GetBufStateName(_1));
+		m_itemStateCtrl.SetToUIStateExtra(BattleCTriditionalStyleBufBagUITask.GetBufStateName(p1));
 		m_weiJieCtrl.SetToUIStateExtra((configDataCTriditionalStyleBufInfo == null || configDataCTriditionalStyleBufInfo.Level == 1) ? "Normal" : "Up");
 		if (configDataCTriditionalStyleBufInfo != null)
 		{
@@ -93,18 +93,18 @@ public class CTriditionStyleSelectBufItemUIController : UIControllerBase
 			lv.text = text;
 			m_lvUp1.text = ((configDataCTriditionalStyleBufInfo.Level > 1) ? (configDataCTriditionalStyleBufInfo.Level - 1).ToString() : string.Empty);
 		}
-		UpdateRelateItem(_1);
+		UpdateRelateItem(p2);
 		UpdateProp();
 	}
 
-	public void UpdateSelect(int _1)
+	public void UpdateSelect(int p1)
 	{
-		m_selectObj.SetActiveSafely(_1 == m_bufId);
+		m_selectObj.SetActiveSafely(p1 == m_bufId);
 	}
 
-	private void UpdateRelateItem(int _1)
+	private void UpdateRelateItem(int p1)
 	{
-		ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufInfo(_1);
+		ConfigDataCTriditionalStyleBufInfo configDataCTriditionalStyleBufInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufInfo(p1);
 		m_relateGroup.SetActiveSafely(configDataCTriditionalStyleBufInfo != null);
 		if (configDataCTriditionalStyleBufInfo == null)
 		{
@@ -117,9 +117,9 @@ public class CTriditionStyleSelectBufItemUIController : UIControllerBase
 			m_relateItemCtrl = m_relateItemDummy.GetComponentInChildren<CommonItemIconUIController>();
 			if (null == m_relateItemCtrl)
 			{
-				m_relateItemCtrl = UIUtility.AttachCommonItemIconCtrl(m_relateItemDummy.transform, false, false);
+				m_relateItemCtrl = UIUtility.AttachCommonItemIconCtrl(m_relateItemDummy.transform, p2: false, p3: false);
 			}
-			m_relateItemCtrl.SetItemInfo(configDataItemInfo.ItemType, configDataItemInfo.ID, "", _1: false);
+			m_relateItemCtrl.SetItemInfo(configDataItemInfo.ItemType, configDataItemInfo.ID, "", p4: false);
 		}
 	}
 

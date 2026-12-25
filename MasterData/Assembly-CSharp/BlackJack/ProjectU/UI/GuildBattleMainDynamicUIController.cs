@@ -56,27 +56,27 @@ public class GuildBattleMainDynamicUIController : MonoBehaviour
 		UpdateToEnd();
 	}
 
-	private void RefreshBattleReplay(int _1)
+	private void RefreshBattleReplay(int p1)
 	{
 		List<GuildBattleReportInfo> battleReplayLst = GetBattleReplayLst();
-		if (battleReplayLst == null || _1 >= battleReplayLst.Count || _1 < 0)
+		if (battleReplayLst == null || p1 >= battleReplayLst.Count || p1 < 0)
 		{
 			UpdateToEnd();
 			return;
 		}
-		GuildBattleMainUIUtil.UpdateLastBattleReplayIndex(_1);
+		GuildBattleMainUIUtil.UpdateLastBattleReplayIndex(p1);
 		m_isShowing = true;
 		m_showStartTime = Time.realtimeSinceStartup;
-		GuildBattleReportInfo guildBattleReportInfo = battleReplayLst.get_Item(_1);
+		GuildBattleReportInfo guildBattleReportInfo = battleReplayLst.get_Item(p1);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(guildBattleReportInfo.BattleSceneId);
-		m_battleReplayText1.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleReplayDynamicHint), guildBattleReportInfo.AttackerInfo.Name, (configDataBattleSceneInfo != null) ? ConfigDataUtils._0024MGb(configDataBattleSceneInfo.SceneNameStrKey) : guildBattleReportInfo.DefenderGuildName);
+		m_battleReplayText1.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleReplayDynamicHint), guildBattleReportInfo.AttackerInfo.Name, (configDataBattleSceneInfo != null) ? ConfigDataUtils._0024Shb(configDataBattleSceneInfo.SceneNameStrKey) : guildBattleReportInfo.DefenderGuildName);
 		m_battleReplayText2.text = guildBattleReportInfo.AttackerInfo.Score.ToString();
-		m_stateCtrl.SetToUIStateExtra("FeedInfo", _1: false, _1: true, FeedInfoStateEnd);
+		m_stateCtrl.SetToUIStateExtra("FeedInfo", p2: false, p3: true, FeedInfoStateEnd);
 	}
 
 	private List<GuildBattleReportInfo> GetBattleReplayLst()
 	{
-		return ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null)?.GetAllBattleReports();
+		return ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024oyd() : null)?.GetAllBattleReports();
 	}
 
 	public void UpdateView()
@@ -96,7 +96,7 @@ public class GuildBattleMainDynamicUIController : MonoBehaviour
 		m_isShowing = false;
 		if (null != m_battleReplayPop && m_battleReplayPop.gameObject.activeInHierarchy)
 		{
-			m_stateCtrl.SetToUIStateExtra("HideFeed", false, false);
+			m_stateCtrl.SetToUIStateExtra("HideFeed", p2: false, p3: false);
 		}
 		if (GameManager.Instance != null && GuildBattleMainUIUtil.isInOrAfterBattle())
 		{
@@ -106,9 +106,9 @@ public class GuildBattleMainDynamicUIController : MonoBehaviour
 		}
 	}
 
-	private void FeedInfoStateEnd(bool _1)
+	private void FeedInfoStateEnd(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			TextGenerator cachedTextGenerator = m_battleReplayText1.cachedTextGenerator;
 			if (cachedTextGenerator != null && cachedTextGenerator.verts.Count > 0)

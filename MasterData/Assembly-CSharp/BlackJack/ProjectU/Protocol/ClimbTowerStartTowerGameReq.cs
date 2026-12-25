@@ -80,14 +80,14 @@ public sealed class ClimbTowerStartTowerGameReq : IMessage<ClimbTowerStartTowerG
 	}
 
 	[DebuggerNonUserCode]
-	public ClimbTowerStartTowerGameReq(ClimbTowerStartTowerGameReq _1)
+	public ClimbTowerStartTowerGameReq(ClimbTowerStartTowerGameReq p1)
 		: this()
 	{
-		TowerId_ = _1.TowerId_;
-		FormationCharIds_ = _1.FormationCharIds_.Clone();
-		Difficulty_ = _1.Difficulty_;
-		UsedLimitators_ = _1.UsedLimitators_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TowerId_ = p1.TowerId_;
+		FormationCharIds_ = p1.FormationCharIds_.Clone();
+		Difficulty_ = p1.Difficulty_;
+		UsedLimitators_ = p1.UsedLimitators_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class ClimbTowerStartTowerGameReq : IMessage<ClimbTowerStartTowerG
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ClimbTowerStartTowerGameReq);
+		return Equals(p1 as ClimbTowerStartTowerGameReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ClimbTowerStartTowerGameReq _1)
+	public bool Equals(ClimbTowerStartTowerGameReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TowerId != _1.TowerId)
+		if (TowerId != p1.TowerId)
 		{
 			return false;
 		}
-		if (!FormationCharIds_.Equals(_1.FormationCharIds_))
+		if (!FormationCharIds_.Equals(p1.FormationCharIds_))
 		{
 			return false;
 		}
-		if (Difficulty != _1.Difficulty)
+		if (Difficulty != p1.Difficulty)
 		{
 			return false;
 		}
-		if (!UsedLimitators_.Equals(_1.UsedLimitators_))
+		if (!UsedLimitators_.Equals(p1.UsedLimitators_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class ClimbTowerStartTowerGameReq : IMessage<ClimbTowerStartTowerG
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TowerId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TowerId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TowerId);
 		}
-		FormationCharIds_.WriteTo(_1, _repeated_FormationCharIds_codec);
+		FormationCharIds_.WriteTo(p1, _repeated_FormationCharIds_codec);
 		if (Difficulty != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Difficulty);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Difficulty);
 		}
-		UsedLimitators_.WriteTo(_1, _repeated_UsedLimitators_codec);
+		UsedLimitators_.WriteTo(p1, _repeated_UsedLimitators_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,48 +202,48 @@ public sealed class ClimbTowerStartTowerGameReq : IMessage<ClimbTowerStartTowerG
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ClimbTowerStartTowerGameReq _1)
+	public void MergeFrom(ClimbTowerStartTowerGameReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TowerId != 0)
+			if (p1.TowerId != 0)
 			{
-				TowerId = _1.TowerId;
+				TowerId = p1.TowerId;
 			}
-			FormationCharIds_.Add(_1.FormationCharIds_);
-			if (_1.Difficulty != 0)
+			FormationCharIds_.Add(p1.FormationCharIds_);
+			if (p1.Difficulty != 0)
 			{
-				Difficulty = _1.Difficulty;
+				Difficulty = p1.Difficulty;
 			}
-			UsedLimitators_.Add(_1.UsedLimitators_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			UsedLimitators_.Add(p1.UsedLimitators_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TowerId = _1.ReadInt32();
+				TowerId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				FormationCharIds_.AddEntriesFrom(_1, _repeated_FormationCharIds_codec);
+				FormationCharIds_.AddEntriesFrom(p1, _repeated_FormationCharIds_codec);
 				break;
 			case 24u:
-				Difficulty = _1.ReadInt32();
+				Difficulty = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				UsedLimitators_.AddEntriesFrom(_1, _repeated_UsedLimitators_codec);
+				UsedLimitators_.AddEntriesFrom(p1, _repeated_UsedLimitators_codec);
 				break;
 			}
 		}

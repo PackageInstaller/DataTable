@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class AppointEnergyUITask(string _1) : UITask(typeof(AppointEnergyUITask).Name)
+public class AppointEnergyUITask(string p1) : UITask(typeof(AppointEnergyUITask).Name)
 {
 	public enum EnergyFromType
 	{
@@ -60,23 +60,23 @@ public class AppointEnergyUITask(string _1) : UITask(typeof(AppointEnergyUITask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static AppointEnergyUITask StartUITask(UIIntent _1, EnergyFromType _1 = EnergyFromType.Fish)
+	public static AppointEnergyUITask StartUITask(UIIntent p1, EnergyFromType p2 = EnergyFromType.Fish)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(AppointEnergyUITask).Name);
-		uIIntentReturnable.SetParam("EnergyFromType", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(AppointEnergyUITask).Name);
+		uIIntentReturnable.SetParam("EnergyFromType", p2);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as AppointEnergyUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -128,49 +128,49 @@ public class AppointEnergyUITask(string _1) : UITask(typeof(AppointEnergyUITask)
 
 	protected override void UpdateView()
 	{
-		ShowOrHideLayer(_1: false, m_layerArray[0]);
-		ShowOrHideLayer(_1: false, m_layerArray[1]);
+		ShowOrHideLayer(p1: false, m_layerArray[0]);
+		ShowOrHideLayer(p1: false, m_layerArray[1]);
 		if (m_energyFromType == EnergyFromType.Fish)
 		{
-			ShowOrHideLayer(_1: true, m_layerArray[0]);
+			ShowOrHideLayer(p1: true, m_layerArray[0]);
 			if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 			{
-				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 			}
 			m_mainCtrl.UpdatePanel();
 		}
 		else if (m_energyFromType == EnergyFromType.FoodBox)
 		{
-			ShowOrHideLayer(_1: true, m_layerArray[1]);
+			ShowOrHideLayer(p1: true, m_layerArray[1]);
 			m_foodBoxCtrl.UpdateView(m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume);
 		}
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		StartAddEnergyFish(m_mainCtrl.m_curLevel - m_mainCtrl.m_originLevel);
 	}
 
-	private void OnFoodBoxConfirmBtnClick(int _1)
+	private void OnFoodBoxConfirmBtnClick(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AppointTip4));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_AppointTip4));
 			return;
 		}
-		new AppointAddEnergyFoodBoxNetTask(_1).Send((AppointAddEnergyFoodBoxNetTask appointAddEnergyFoodBoxNetTask) =>
+		new AppointAddEnergyFoodBoxNetTask(p1).Send((AppointAddEnergyFoodBoxNetTask appointAddEnergyFoodBoxNetTask) =>
 		{
 			if (appointAddEnergyFoodBoxNetTask.Result == 0)
 			{
-				Singleton<EventManager>.Instance._0024vNb(EventID.Appoint_ChgFish);
+				Singleton<EventManager>.Instance._0024bOb(EventID.Appoint_ChgFish);
 				Stop();
 			}
 		});
@@ -181,37 +181,37 @@ public class AppointEnergyUITask(string _1) : UITask(typeof(AppointEnergyUITask)
 		m_foodBoxCtrl.Close(Stop);
 	}
 
-	private void OnRecoverEnergy(int _1, int _1, DateTime _1, bool _1)
+	private void OnRecoverEnergy(int p1, int p2, DateTime p3, bool p4)
 	{
-		if (_1)
+		if (p4)
 		{
 			UpdateView();
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_energyFromType = uIIntentCustom.GetStructParam<EnergyFromType>("EnergyFromType");
 		}
 	}
 
-	private void StartAddEnergyFish(int _1)
+	private void StartAddEnergyFish(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_AppointTip4));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_AppointTip4));
 			return;
 		}
-		AppointAddEnergyFishNetTask appointAddEnergyFishNetTask = new AppointAddEnergyFishNetTask(_1);
+		AppointAddEnergyFishNetTask appointAddEnergyFishNetTask = new AppointAddEnergyFishNetTask(p1);
 		appointAddEnergyFishNetTask.EventOnStop += (Task task) =>
 		{
 			AppointAddEnergyFishNetTask appointAddEnergyFishNetTask2 = task as AppointAddEnergyFishNetTask;
 			if (appointAddEnergyFishNetTask2.Result == 0)
 			{
 				Stop();
-				Singleton<EventManager>.Instance._0024vNb(EventID.Appoint_ChgFish);
+				Singleton<EventManager>.Instance._0024bOb(EventID.Appoint_ChgFish);
 			}
 			else
 			{

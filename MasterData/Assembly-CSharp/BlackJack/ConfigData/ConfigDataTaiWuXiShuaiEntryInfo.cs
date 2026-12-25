@@ -393,7 +393,7 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 		}
 	}
 
-	public string OpenConditionDesc => ConfigDataUtils._0024MGb(OpenConditionDescStrKey);
+	public string OpenConditionDesc => ConfigDataUtils._0024Shb(OpenConditionDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string HandbookButtonUnlockConditionDescStrKey
@@ -408,7 +408,7 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 		}
 	}
 
-	public string HandbookButtonUnlockConditionDesc => ConfigDataUtils._0024MGb(HandbookButtonUnlockConditionDescStrKey);
+	public string HandbookButtonUnlockConditionDesc => ConfigDataUtils._0024Shb(HandbookButtonUnlockConditionDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string CricketJarButtonUnlockConditionDescStrKey
@@ -423,7 +423,7 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 		}
 	}
 
-	public string CricketJarButtonUnlockConditionDesc => ConfigDataUtils._0024MGb(CricketJarButtonUnlockConditionDescStrKey);
+	public string CricketJarButtonUnlockConditionDesc => ConfigDataUtils._0024Shb(CricketJarButtonUnlockConditionDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTaiWuXiShuaiEntryInfo()
@@ -431,38 +431,38 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTaiWuXiShuaiEntryInfo(ConfigDataTaiWuXiShuaiEntryInfo _1)
+	public ConfigDataTaiWuXiShuaiEntryInfo(ConfigDataTaiWuXiShuaiEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityId_ = _1.ActivityId_;
-		OpenCondition_ = _1.OpenCondition_.Clone();
-		MapIdList_ = _1.MapIdList_.Clone();
-		HandbookRewards_ = _1.HandbookRewards_.Clone();
-		InitItems_ = _1.InitItems_.Clone();
-		CricketLuckMin_ = _1.CricketLuckMin_;
-		CricketLuckMax_ = _1.CricketLuckMax_;
-		KingGridLuckStepList_ = _1.KingGridLuckStepList_.Clone();
-		KingGridMax_ = _1.KingGridMax_;
-		KingPromoteMaxNumerator_ = _1.KingPromoteMaxNumerator_;
-		KingPromoteLuckFactor_ = _1.KingPromoteLuckFactor_;
-		ProbabilityDenominator_ = _1.ProbabilityDenominator_;
-		KingWeightInc_ = _1.KingWeightInc_;
-		NormalWeightInc_ = _1.NormalWeightInc_;
-		CatchDurationSec_ = _1.CatchDurationSec_;
-		AutoSellMaxGrade_ = _1.AutoSellMaxGrade_;
-		CricketJarCapacity_ = _1.CricketJarCapacity_;
-		CurrencyItemId_ = _1.CurrencyItemId_;
-		InitCrickets_ = _1.InitCrickets_.Clone();
-		CaptureSingConfigId_ = _1.CaptureSingConfigId_;
-		IndentifySuccDialogIds_ = _1.IndentifySuccDialogIds_.Clone();
-		IndentifyFailDialogIds_ = _1.IndentifyFailDialogIds_.Clone();
-		HandbookButtonUnlockConditionList_ = _1.HandbookButtonUnlockConditionList_.Clone();
-		CricketJarButtonUnlockConditionList_ = _1.CricketJarButtonUnlockConditionList_.Clone();
-		OpenConditionDescStrKey_ = _1.OpenConditionDescStrKey_;
-		HandbookButtonUnlockConditionDescStrKey_ = _1.HandbookButtonUnlockConditionDescStrKey_;
-		CricketJarButtonUnlockConditionDescStrKey_ = _1.CricketJarButtonUnlockConditionDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityId_ = p1.ActivityId_;
+		OpenCondition_ = p1.OpenCondition_.Clone();
+		MapIdList_ = p1.MapIdList_.Clone();
+		HandbookRewards_ = p1.HandbookRewards_.Clone();
+		InitItems_ = p1.InitItems_.Clone();
+		CricketLuckMin_ = p1.CricketLuckMin_;
+		CricketLuckMax_ = p1.CricketLuckMax_;
+		KingGridLuckStepList_ = p1.KingGridLuckStepList_.Clone();
+		KingGridMax_ = p1.KingGridMax_;
+		KingPromoteMaxNumerator_ = p1.KingPromoteMaxNumerator_;
+		KingPromoteLuckFactor_ = p1.KingPromoteLuckFactor_;
+		ProbabilityDenominator_ = p1.ProbabilityDenominator_;
+		KingWeightInc_ = p1.KingWeightInc_;
+		NormalWeightInc_ = p1.NormalWeightInc_;
+		CatchDurationSec_ = p1.CatchDurationSec_;
+		AutoSellMaxGrade_ = p1.AutoSellMaxGrade_;
+		CricketJarCapacity_ = p1.CricketJarCapacity_;
+		CurrencyItemId_ = p1.CurrencyItemId_;
+		InitCrickets_ = p1.InitCrickets_.Clone();
+		CaptureSingConfigId_ = p1.CaptureSingConfigId_;
+		IndentifySuccDialogIds_ = p1.IndentifySuccDialogIds_.Clone();
+		IndentifyFailDialogIds_ = p1.IndentifyFailDialogIds_.Clone();
+		HandbookButtonUnlockConditionList_ = p1.HandbookButtonUnlockConditionList_.Clone();
+		CricketJarButtonUnlockConditionList_ = p1.CricketJarButtonUnlockConditionList_.Clone();
+		OpenConditionDescStrKey_ = p1.OpenConditionDescStrKey_;
+		HandbookButtonUnlockConditionDescStrKey_ = p1.HandbookButtonUnlockConditionDescStrKey_;
+		CricketJarButtonUnlockConditionDescStrKey_ = p1.CricketJarButtonUnlockConditionDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -472,135 +472,135 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTaiWuXiShuaiEntryInfo);
+		return Equals(p1 as ConfigDataTaiWuXiShuaiEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTaiWuXiShuaiEntryInfo _1)
+	public bool Equals(ConfigDataTaiWuXiShuaiEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (!OpenCondition_.Equals(_1.OpenCondition_))
+		if (!OpenCondition_.Equals(p1.OpenCondition_))
 		{
 			return false;
 		}
-		if (!MapIdList_.Equals(_1.MapIdList_))
+		if (!MapIdList_.Equals(p1.MapIdList_))
 		{
 			return false;
 		}
-		if (!HandbookRewards_.Equals(_1.HandbookRewards_))
+		if (!HandbookRewards_.Equals(p1.HandbookRewards_))
 		{
 			return false;
 		}
-		if (!InitItems_.Equals(_1.InitItems_))
+		if (!InitItems_.Equals(p1.InitItems_))
 		{
 			return false;
 		}
-		if (CricketLuckMin != _1.CricketLuckMin)
+		if (CricketLuckMin != p1.CricketLuckMin)
 		{
 			return false;
 		}
-		if (CricketLuckMax != _1.CricketLuckMax)
+		if (CricketLuckMax != p1.CricketLuckMax)
 		{
 			return false;
 		}
-		if (!KingGridLuckStepList_.Equals(_1.KingGridLuckStepList_))
+		if (!KingGridLuckStepList_.Equals(p1.KingGridLuckStepList_))
 		{
 			return false;
 		}
-		if (KingGridMax != _1.KingGridMax)
+		if (KingGridMax != p1.KingGridMax)
 		{
 			return false;
 		}
-		if (KingPromoteMaxNumerator != _1.KingPromoteMaxNumerator)
+		if (KingPromoteMaxNumerator != p1.KingPromoteMaxNumerator)
 		{
 			return false;
 		}
-		if (KingPromoteLuckFactor != _1.KingPromoteLuckFactor)
+		if (KingPromoteLuckFactor != p1.KingPromoteLuckFactor)
 		{
 			return false;
 		}
-		if (ProbabilityDenominator != _1.ProbabilityDenominator)
+		if (ProbabilityDenominator != p1.ProbabilityDenominator)
 		{
 			return false;
 		}
-		if (KingWeightInc != _1.KingWeightInc)
+		if (KingWeightInc != p1.KingWeightInc)
 		{
 			return false;
 		}
-		if (NormalWeightInc != _1.NormalWeightInc)
+		if (NormalWeightInc != p1.NormalWeightInc)
 		{
 			return false;
 		}
-		if (CatchDurationSec != _1.CatchDurationSec)
+		if (CatchDurationSec != p1.CatchDurationSec)
 		{
 			return false;
 		}
-		if (AutoSellMaxGrade != _1.AutoSellMaxGrade)
+		if (AutoSellMaxGrade != p1.AutoSellMaxGrade)
 		{
 			return false;
 		}
-		if (CricketJarCapacity != _1.CricketJarCapacity)
+		if (CricketJarCapacity != p1.CricketJarCapacity)
 		{
 			return false;
 		}
-		if (CurrencyItemId != _1.CurrencyItemId)
+		if (CurrencyItemId != p1.CurrencyItemId)
 		{
 			return false;
 		}
-		if (!InitCrickets_.Equals(_1.InitCrickets_))
+		if (!InitCrickets_.Equals(p1.InitCrickets_))
 		{
 			return false;
 		}
-		if (CaptureSingConfigId != _1.CaptureSingConfigId)
+		if (CaptureSingConfigId != p1.CaptureSingConfigId)
 		{
 			return false;
 		}
-		if (!IndentifySuccDialogIds_.Equals(_1.IndentifySuccDialogIds_))
+		if (!IndentifySuccDialogIds_.Equals(p1.IndentifySuccDialogIds_))
 		{
 			return false;
 		}
-		if (!IndentifyFailDialogIds_.Equals(_1.IndentifyFailDialogIds_))
+		if (!IndentifyFailDialogIds_.Equals(p1.IndentifyFailDialogIds_))
 		{
 			return false;
 		}
-		if (!HandbookButtonUnlockConditionList_.Equals(_1.HandbookButtonUnlockConditionList_))
+		if (!HandbookButtonUnlockConditionList_.Equals(p1.HandbookButtonUnlockConditionList_))
 		{
 			return false;
 		}
-		if (!CricketJarButtonUnlockConditionList_.Equals(_1.CricketJarButtonUnlockConditionList_))
+		if (!CricketJarButtonUnlockConditionList_.Equals(p1.CricketJarButtonUnlockConditionList_))
 		{
 			return false;
 		}
-		if (OpenConditionDescStrKey != _1.OpenConditionDescStrKey)
+		if (OpenConditionDescStrKey != p1.OpenConditionDescStrKey)
 		{
 			return false;
 		}
-		if (HandbookButtonUnlockConditionDescStrKey != _1.HandbookButtonUnlockConditionDescStrKey)
+		if (HandbookButtonUnlockConditionDescStrKey != p1.HandbookButtonUnlockConditionDescStrKey)
 		{
 			return false;
 		}
-		if (CricketJarButtonUnlockConditionDescStrKey != _1.CricketJarButtonUnlockConditionDescStrKey)
+		if (CricketJarButtonUnlockConditionDescStrKey != p1.CricketJarButtonUnlockConditionDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -703,111 +703,111 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityId);
 		}
-		OpenCondition_.WriteTo(_1, _repeated_OpenCondition_codec);
-		MapIdList_.WriteTo(_1, _repeated_MapIdList_codec);
-		HandbookRewards_.WriteTo(_1, _repeated_HandbookRewards_codec);
-		InitItems_.WriteTo(_1, _repeated_InitItems_codec);
+		OpenCondition_.WriteTo(p1, _repeated_OpenCondition_codec);
+		MapIdList_.WriteTo(p1, _repeated_MapIdList_codec);
+		HandbookRewards_.WriteTo(p1, _repeated_HandbookRewards_codec);
+		InitItems_.WriteTo(p1, _repeated_InitItems_codec);
 		if (CricketLuckMin != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CricketLuckMin);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CricketLuckMin);
 		}
 		if (CricketLuckMax != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(CricketLuckMax);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(CricketLuckMax);
 		}
-		KingGridLuckStepList_.WriteTo(_1, _repeated_KingGridLuckStepList_codec);
+		KingGridLuckStepList_.WriteTo(p1, _repeated_KingGridLuckStepList_codec);
 		if (KingGridMax != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(KingGridMax);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(KingGridMax);
 		}
 		if (KingPromoteMaxNumerator != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(KingPromoteMaxNumerator);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(KingPromoteMaxNumerator);
 		}
 		if (KingPromoteLuckFactor != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(KingPromoteLuckFactor);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(KingPromoteLuckFactor);
 		}
 		if (ProbabilityDenominator != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(ProbabilityDenominator);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(ProbabilityDenominator);
 		}
 		if (KingWeightInc != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(KingWeightInc);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(KingWeightInc);
 		}
 		if (NormalWeightInc != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(NormalWeightInc);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(NormalWeightInc);
 		}
 		if (CatchDurationSec != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(CatchDurationSec);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(CatchDurationSec);
 		}
 		if (AutoSellMaxGrade != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(AutoSellMaxGrade);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(AutoSellMaxGrade);
 		}
 		if (CricketJarCapacity != 0)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt32(CricketJarCapacity);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt32(CricketJarCapacity);
 		}
 		if (CurrencyItemId != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(CurrencyItemId);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(CurrencyItemId);
 		}
-		InitCrickets_.WriteTo(_1, _repeated_InitCrickets_codec);
+		InitCrickets_.WriteTo(p1, _repeated_InitCrickets_codec);
 		if (CaptureSingConfigId != 0)
 		{
-			_1.WriteRawTag(176, 1);
-			_1.WriteInt32(CaptureSingConfigId);
+			p1.WriteRawTag(176, 1);
+			p1.WriteInt32(CaptureSingConfigId);
 		}
-		IndentifySuccDialogIds_.WriteTo(_1, _repeated_IndentifySuccDialogIds_codec);
-		IndentifyFailDialogIds_.WriteTo(_1, _repeated_IndentifyFailDialogIds_codec);
-		HandbookButtonUnlockConditionList_.WriteTo(_1, _repeated_HandbookButtonUnlockConditionList_codec);
-		CricketJarButtonUnlockConditionList_.WriteTo(_1, _repeated_CricketJarButtonUnlockConditionList_codec);
+		IndentifySuccDialogIds_.WriteTo(p1, _repeated_IndentifySuccDialogIds_codec);
+		IndentifyFailDialogIds_.WriteTo(p1, _repeated_IndentifyFailDialogIds_codec);
+		HandbookButtonUnlockConditionList_.WriteTo(p1, _repeated_HandbookButtonUnlockConditionList_codec);
+		CricketJarButtonUnlockConditionList_.WriteTo(p1, _repeated_CricketJarButtonUnlockConditionList_codec);
 		if (OpenConditionDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(218, 1);
-			_1.WriteString(OpenConditionDescStrKey);
+			p1.WriteRawTag(218, 1);
+			p1.WriteString(OpenConditionDescStrKey);
 		}
 		if (HandbookButtonUnlockConditionDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(226, 1);
-			_1.WriteString(HandbookButtonUnlockConditionDescStrKey);
+			p1.WriteRawTag(226, 1);
+			p1.WriteString(HandbookButtonUnlockConditionDescStrKey);
 		}
 		if (CricketJarButtonUnlockConditionDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(234, 1);
-			_1.WriteString(CricketJarButtonUnlockConditionDescStrKey);
+			p1.WriteRawTag(234, 1);
+			p1.WriteString(CricketJarButtonUnlockConditionDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -905,24 +905,24 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTaiWuXiShuaiEntryInfo _1)
+	public void MergeFrom(ConfigDataTaiWuXiShuaiEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
 		if (OpenCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			OpenCondition_ = CommonFields.TempConditionInfos;
-			OpenCondition_.Add(_1.OpenCondition_);
+			OpenCondition_.Add(p1.OpenCondition_);
 			if (OpenCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -934,12 +934,12 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 		}
 		else
 		{
-			OpenCondition_.Add(_1.OpenCondition_);
+			OpenCondition_.Add(p1.OpenCondition_);
 		}
 		if (MapIdList_ == CommonFields.DefaultInts)
 		{
 			MapIdList_ = CommonFields.TempInts;
-			MapIdList_.Add(_1.MapIdList_);
+			MapIdList_.Add(p1.MapIdList_);
 			if (MapIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -951,12 +951,12 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 		}
 		else
 		{
-			MapIdList_.Add(_1.MapIdList_);
+			MapIdList_.Add(p1.MapIdList_);
 		}
 		if (HandbookRewards_ == CommonFields.DefaultTaiWuXSHandBookInfos)
 		{
 			HandbookRewards_ = CommonFields.TempTaiWuXSHandBookInfos;
-			HandbookRewards_.Add(_1.HandbookRewards_);
+			HandbookRewards_.Add(p1.HandbookRewards_);
 			if (HandbookRewards_.Count != 0)
 			{
 				CommonFields.TempTaiWuXSHandBookInfos = new RepeatedField<TaiWuXSHandBookInfo>();
@@ -968,12 +968,12 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 		}
 		else
 		{
-			HandbookRewards_.Add(_1.HandbookRewards_);
+			HandbookRewards_.Add(p1.HandbookRewards_);
 		}
 		if (InitItems_ == CommonFields.DefaultTaiWuXSInitIteminfos)
 		{
 			InitItems_ = CommonFields.TempTaiWuXSInitIteminfos;
-			InitItems_.Add(_1.InitItems_);
+			InitItems_.Add(p1.InitItems_);
 			if (InitItems_.Count != 0)
 			{
 				CommonFields.TempTaiWuXSInitIteminfos = new RepeatedField<TaiWuXSInitIteminfo>();
@@ -985,20 +985,20 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 		}
 		else
 		{
-			InitItems_.Add(_1.InitItems_);
+			InitItems_.Add(p1.InitItems_);
 		}
-		if (_1.CricketLuckMin != 0)
+		if (p1.CricketLuckMin != 0)
 		{
-			CricketLuckMin = _1.CricketLuckMin;
+			CricketLuckMin = p1.CricketLuckMin;
 		}
-		if (_1.CricketLuckMax != 0)
+		if (p1.CricketLuckMax != 0)
 		{
-			CricketLuckMax = _1.CricketLuckMax;
+			CricketLuckMax = p1.CricketLuckMax;
 		}
 		if (KingGridLuckStepList_ == CommonFields.DefaultTaiWuXSKingGridInfos)
 		{
 			KingGridLuckStepList_ = CommonFields.TempTaiWuXSKingGridInfos;
-			KingGridLuckStepList_.Add(_1.KingGridLuckStepList_);
+			KingGridLuckStepList_.Add(p1.KingGridLuckStepList_);
 			if (KingGridLuckStepList_.Count != 0)
 			{
 				CommonFields.TempTaiWuXSKingGridInfos = new RepeatedField<TaiWuXSKingGridInfo>();
@@ -1010,52 +1010,52 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 		}
 		else
 		{
-			KingGridLuckStepList_.Add(_1.KingGridLuckStepList_);
+			KingGridLuckStepList_.Add(p1.KingGridLuckStepList_);
 		}
-		if (_1.KingGridMax != 0)
+		if (p1.KingGridMax != 0)
 		{
-			KingGridMax = _1.KingGridMax;
+			KingGridMax = p1.KingGridMax;
 		}
-		if (_1.KingPromoteMaxNumerator != 0)
+		if (p1.KingPromoteMaxNumerator != 0)
 		{
-			KingPromoteMaxNumerator = _1.KingPromoteMaxNumerator;
+			KingPromoteMaxNumerator = p1.KingPromoteMaxNumerator;
 		}
-		if (_1.KingPromoteLuckFactor != 0)
+		if (p1.KingPromoteLuckFactor != 0)
 		{
-			KingPromoteLuckFactor = _1.KingPromoteLuckFactor;
+			KingPromoteLuckFactor = p1.KingPromoteLuckFactor;
 		}
-		if (_1.ProbabilityDenominator != 0)
+		if (p1.ProbabilityDenominator != 0)
 		{
-			ProbabilityDenominator = _1.ProbabilityDenominator;
+			ProbabilityDenominator = p1.ProbabilityDenominator;
 		}
-		if (_1.KingWeightInc != 0)
+		if (p1.KingWeightInc != 0)
 		{
-			KingWeightInc = _1.KingWeightInc;
+			KingWeightInc = p1.KingWeightInc;
 		}
-		if (_1.NormalWeightInc != 0)
+		if (p1.NormalWeightInc != 0)
 		{
-			NormalWeightInc = _1.NormalWeightInc;
+			NormalWeightInc = p1.NormalWeightInc;
 		}
-		if (_1.CatchDurationSec != 0)
+		if (p1.CatchDurationSec != 0)
 		{
-			CatchDurationSec = _1.CatchDurationSec;
+			CatchDurationSec = p1.CatchDurationSec;
 		}
-		if (_1.AutoSellMaxGrade != 0)
+		if (p1.AutoSellMaxGrade != 0)
 		{
-			AutoSellMaxGrade = _1.AutoSellMaxGrade;
+			AutoSellMaxGrade = p1.AutoSellMaxGrade;
 		}
-		if (_1.CricketJarCapacity != 0)
+		if (p1.CricketJarCapacity != 0)
 		{
-			CricketJarCapacity = _1.CricketJarCapacity;
+			CricketJarCapacity = p1.CricketJarCapacity;
 		}
-		if (_1.CurrencyItemId != 0)
+		if (p1.CurrencyItemId != 0)
 		{
-			CurrencyItemId = _1.CurrencyItemId;
+			CurrencyItemId = p1.CurrencyItemId;
 		}
 		if (InitCrickets_ == CommonFields.DefaultTaiWuXSInitCricketInfos)
 		{
 			InitCrickets_ = CommonFields.TempTaiWuXSInitCricketInfos;
-			InitCrickets_.Add(_1.InitCrickets_);
+			InitCrickets_.Add(p1.InitCrickets_);
 			if (InitCrickets_.Count != 0)
 			{
 				CommonFields.TempTaiWuXSInitCricketInfos = new RepeatedField<TaiWuXSInitCricketInfo>();
@@ -1067,16 +1067,16 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 		}
 		else
 		{
-			InitCrickets_.Add(_1.InitCrickets_);
+			InitCrickets_.Add(p1.InitCrickets_);
 		}
-		if (_1.CaptureSingConfigId != 0)
+		if (p1.CaptureSingConfigId != 0)
 		{
-			CaptureSingConfigId = _1.CaptureSingConfigId;
+			CaptureSingConfigId = p1.CaptureSingConfigId;
 		}
 		if (IndentifySuccDialogIds_ == CommonFields.DefaultInts)
 		{
 			IndentifySuccDialogIds_ = CommonFields.TempInts;
-			IndentifySuccDialogIds_.Add(_1.IndentifySuccDialogIds_);
+			IndentifySuccDialogIds_.Add(p1.IndentifySuccDialogIds_);
 			if (IndentifySuccDialogIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1088,12 +1088,12 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 		}
 		else
 		{
-			IndentifySuccDialogIds_.Add(_1.IndentifySuccDialogIds_);
+			IndentifySuccDialogIds_.Add(p1.IndentifySuccDialogIds_);
 		}
 		if (IndentifyFailDialogIds_ == CommonFields.DefaultInts)
 		{
 			IndentifyFailDialogIds_ = CommonFields.TempInts;
-			IndentifyFailDialogIds_.Add(_1.IndentifyFailDialogIds_);
+			IndentifyFailDialogIds_.Add(p1.IndentifyFailDialogIds_);
 			if (IndentifyFailDialogIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1105,12 +1105,12 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 		}
 		else
 		{
-			IndentifyFailDialogIds_.Add(_1.IndentifyFailDialogIds_);
+			IndentifyFailDialogIds_.Add(p1.IndentifyFailDialogIds_);
 		}
 		if (HandbookButtonUnlockConditionList_ == CommonFields.DefaultConditionInfos)
 		{
 			HandbookButtonUnlockConditionList_ = CommonFields.TempConditionInfos;
-			HandbookButtonUnlockConditionList_.Add(_1.HandbookButtonUnlockConditionList_);
+			HandbookButtonUnlockConditionList_.Add(p1.HandbookButtonUnlockConditionList_);
 			if (HandbookButtonUnlockConditionList_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1122,12 +1122,12 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 		}
 		else
 		{
-			HandbookButtonUnlockConditionList_.Add(_1.HandbookButtonUnlockConditionList_);
+			HandbookButtonUnlockConditionList_.Add(p1.HandbookButtonUnlockConditionList_);
 		}
 		if (CricketJarButtonUnlockConditionList_ == CommonFields.DefaultConditionInfos)
 		{
 			CricketJarButtonUnlockConditionList_ = CommonFields.TempConditionInfos;
-			CricketJarButtonUnlockConditionList_.Add(_1.CricketJarButtonUnlockConditionList_);
+			CricketJarButtonUnlockConditionList_.Add(p1.CricketJarButtonUnlockConditionList_);
 			if (CricketJarButtonUnlockConditionList_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1139,45 +1139,45 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 		}
 		else
 		{
-			CricketJarButtonUnlockConditionList_.Add(_1.CricketJarButtonUnlockConditionList_);
+			CricketJarButtonUnlockConditionList_.Add(p1.CricketJarButtonUnlockConditionList_);
 		}
-		if (_1.OpenConditionDescStrKey.Length != 0)
+		if (p1.OpenConditionDescStrKey.Length != 0)
 		{
-			OpenConditionDescStrKey = _1.OpenConditionDescStrKey;
+			OpenConditionDescStrKey = p1.OpenConditionDescStrKey;
 		}
-		if (_1.HandbookButtonUnlockConditionDescStrKey.Length != 0)
+		if (p1.HandbookButtonUnlockConditionDescStrKey.Length != 0)
 		{
-			HandbookButtonUnlockConditionDescStrKey = _1.HandbookButtonUnlockConditionDescStrKey;
+			HandbookButtonUnlockConditionDescStrKey = p1.HandbookButtonUnlockConditionDescStrKey;
 		}
-		if (_1.CricketJarButtonUnlockConditionDescStrKey.Length != 0)
+		if (p1.CricketJarButtonUnlockConditionDescStrKey.Length != 0)
 		{
-			CricketJarButtonUnlockConditionDescStrKey = _1.CricketJarButtonUnlockConditionDescStrKey;
+			CricketJarButtonUnlockConditionDescStrKey = p1.CricketJarButtonUnlockConditionDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (OpenCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					OpenCondition_ = CommonFields.TempConditionInfos;
-					OpenCondition_.AddEntriesFrom(_1, _repeated_OpenCondition_codec);
+					OpenCondition_.AddEntriesFrom(p1, _repeated_OpenCondition_codec);
 					if (OpenCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1189,7 +1189,7 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 				}
 				else
 				{
-					OpenCondition_.AddEntriesFrom(_1, _repeated_OpenCondition_codec);
+					OpenCondition_.AddEntriesFrom(p1, _repeated_OpenCondition_codec);
 				}
 				break;
 			case 40u:
@@ -1197,7 +1197,7 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 				if (MapIdList_ == CommonFields.DefaultInts)
 				{
 					MapIdList_ = CommonFields.TempInts;
-					MapIdList_.AddEntriesFrom(_1, _repeated_MapIdList_codec);
+					MapIdList_.AddEntriesFrom(p1, _repeated_MapIdList_codec);
 					if (MapIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1209,14 +1209,14 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 				}
 				else
 				{
-					MapIdList_.AddEntriesFrom(_1, _repeated_MapIdList_codec);
+					MapIdList_.AddEntriesFrom(p1, _repeated_MapIdList_codec);
 				}
 				break;
 			case 50u:
 				if (HandbookRewards_ == CommonFields.DefaultTaiWuXSHandBookInfos)
 				{
 					HandbookRewards_ = CommonFields.TempTaiWuXSHandBookInfos;
-					HandbookRewards_.AddEntriesFrom(_1, _repeated_HandbookRewards_codec);
+					HandbookRewards_.AddEntriesFrom(p1, _repeated_HandbookRewards_codec);
 					if (HandbookRewards_.Count != 0)
 					{
 						CommonFields.TempTaiWuXSHandBookInfos = new RepeatedField<TaiWuXSHandBookInfo>();
@@ -1228,14 +1228,14 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 				}
 				else
 				{
-					HandbookRewards_.AddEntriesFrom(_1, _repeated_HandbookRewards_codec);
+					HandbookRewards_.AddEntriesFrom(p1, _repeated_HandbookRewards_codec);
 				}
 				break;
 			case 58u:
 				if (InitItems_ == CommonFields.DefaultTaiWuXSInitIteminfos)
 				{
 					InitItems_ = CommonFields.TempTaiWuXSInitIteminfos;
-					InitItems_.AddEntriesFrom(_1, _repeated_InitItems_codec);
+					InitItems_.AddEntriesFrom(p1, _repeated_InitItems_codec);
 					if (InitItems_.Count != 0)
 					{
 						CommonFields.TempTaiWuXSInitIteminfos = new RepeatedField<TaiWuXSInitIteminfo>();
@@ -1247,20 +1247,20 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 				}
 				else
 				{
-					InitItems_.AddEntriesFrom(_1, _repeated_InitItems_codec);
+					InitItems_.AddEntriesFrom(p1, _repeated_InitItems_codec);
 				}
 				break;
 			case 64u:
-				CricketLuckMin = _1.ReadInt32();
+				CricketLuckMin = p1.ReadInt32();
 				break;
 			case 72u:
-				CricketLuckMax = _1.ReadInt32();
+				CricketLuckMax = p1.ReadInt32();
 				break;
 			case 82u:
 				if (KingGridLuckStepList_ == CommonFields.DefaultTaiWuXSKingGridInfos)
 				{
 					KingGridLuckStepList_ = CommonFields.TempTaiWuXSKingGridInfos;
-					KingGridLuckStepList_.AddEntriesFrom(_1, _repeated_KingGridLuckStepList_codec);
+					KingGridLuckStepList_.AddEntriesFrom(p1, _repeated_KingGridLuckStepList_codec);
 					if (KingGridLuckStepList_.Count != 0)
 					{
 						CommonFields.TempTaiWuXSKingGridInfos = new RepeatedField<TaiWuXSKingGridInfo>();
@@ -1272,44 +1272,44 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 				}
 				else
 				{
-					KingGridLuckStepList_.AddEntriesFrom(_1, _repeated_KingGridLuckStepList_codec);
+					KingGridLuckStepList_.AddEntriesFrom(p1, _repeated_KingGridLuckStepList_codec);
 				}
 				break;
 			case 88u:
-				KingGridMax = _1.ReadInt32();
+				KingGridMax = p1.ReadInt32();
 				break;
 			case 96u:
-				KingPromoteMaxNumerator = _1.ReadInt32();
+				KingPromoteMaxNumerator = p1.ReadInt32();
 				break;
 			case 104u:
-				KingPromoteLuckFactor = _1.ReadInt32();
+				KingPromoteLuckFactor = p1.ReadInt32();
 				break;
 			case 112u:
-				ProbabilityDenominator = _1.ReadInt32();
+				ProbabilityDenominator = p1.ReadInt32();
 				break;
 			case 120u:
-				KingWeightInc = _1.ReadInt32();
+				KingWeightInc = p1.ReadInt32();
 				break;
 			case 128u:
-				NormalWeightInc = _1.ReadInt32();
+				NormalWeightInc = p1.ReadInt32();
 				break;
 			case 136u:
-				CatchDurationSec = _1.ReadInt32();
+				CatchDurationSec = p1.ReadInt32();
 				break;
 			case 144u:
-				AutoSellMaxGrade = _1.ReadInt32();
+				AutoSellMaxGrade = p1.ReadInt32();
 				break;
 			case 152u:
-				CricketJarCapacity = _1.ReadInt32();
+				CricketJarCapacity = p1.ReadInt32();
 				break;
 			case 160u:
-				CurrencyItemId = _1.ReadInt32();
+				CurrencyItemId = p1.ReadInt32();
 				break;
 			case 170u:
 				if (InitCrickets_ == CommonFields.DefaultTaiWuXSInitCricketInfos)
 				{
 					InitCrickets_ = CommonFields.TempTaiWuXSInitCricketInfos;
-					InitCrickets_.AddEntriesFrom(_1, _repeated_InitCrickets_codec);
+					InitCrickets_.AddEntriesFrom(p1, _repeated_InitCrickets_codec);
 					if (InitCrickets_.Count != 0)
 					{
 						CommonFields.TempTaiWuXSInitCricketInfos = new RepeatedField<TaiWuXSInitCricketInfo>();
@@ -1321,18 +1321,18 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 				}
 				else
 				{
-					InitCrickets_.AddEntriesFrom(_1, _repeated_InitCrickets_codec);
+					InitCrickets_.AddEntriesFrom(p1, _repeated_InitCrickets_codec);
 				}
 				break;
 			case 176u:
-				CaptureSingConfigId = _1.ReadInt32();
+				CaptureSingConfigId = p1.ReadInt32();
 				break;
 			case 184u:
 			case 186u:
 				if (IndentifySuccDialogIds_ == CommonFields.DefaultInts)
 				{
 					IndentifySuccDialogIds_ = CommonFields.TempInts;
-					IndentifySuccDialogIds_.AddEntriesFrom(_1, _repeated_IndentifySuccDialogIds_codec);
+					IndentifySuccDialogIds_.AddEntriesFrom(p1, _repeated_IndentifySuccDialogIds_codec);
 					if (IndentifySuccDialogIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1344,7 +1344,7 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 				}
 				else
 				{
-					IndentifySuccDialogIds_.AddEntriesFrom(_1, _repeated_IndentifySuccDialogIds_codec);
+					IndentifySuccDialogIds_.AddEntriesFrom(p1, _repeated_IndentifySuccDialogIds_codec);
 				}
 				break;
 			case 192u:
@@ -1352,7 +1352,7 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 				if (IndentifyFailDialogIds_ == CommonFields.DefaultInts)
 				{
 					IndentifyFailDialogIds_ = CommonFields.TempInts;
-					IndentifyFailDialogIds_.AddEntriesFrom(_1, _repeated_IndentifyFailDialogIds_codec);
+					IndentifyFailDialogIds_.AddEntriesFrom(p1, _repeated_IndentifyFailDialogIds_codec);
 					if (IndentifyFailDialogIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1364,14 +1364,14 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 				}
 				else
 				{
-					IndentifyFailDialogIds_.AddEntriesFrom(_1, _repeated_IndentifyFailDialogIds_codec);
+					IndentifyFailDialogIds_.AddEntriesFrom(p1, _repeated_IndentifyFailDialogIds_codec);
 				}
 				break;
 			case 202u:
 				if (HandbookButtonUnlockConditionList_ == CommonFields.DefaultConditionInfos)
 				{
 					HandbookButtonUnlockConditionList_ = CommonFields.TempConditionInfos;
-					HandbookButtonUnlockConditionList_.AddEntriesFrom(_1, _repeated_HandbookButtonUnlockConditionList_codec);
+					HandbookButtonUnlockConditionList_.AddEntriesFrom(p1, _repeated_HandbookButtonUnlockConditionList_codec);
 					if (HandbookButtonUnlockConditionList_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1383,14 +1383,14 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 				}
 				else
 				{
-					HandbookButtonUnlockConditionList_.AddEntriesFrom(_1, _repeated_HandbookButtonUnlockConditionList_codec);
+					HandbookButtonUnlockConditionList_.AddEntriesFrom(p1, _repeated_HandbookButtonUnlockConditionList_codec);
 				}
 				break;
 			case 210u:
 				if (CricketJarButtonUnlockConditionList_ == CommonFields.DefaultConditionInfos)
 				{
 					CricketJarButtonUnlockConditionList_ = CommonFields.TempConditionInfos;
-					CricketJarButtonUnlockConditionList_.AddEntriesFrom(_1, _repeated_CricketJarButtonUnlockConditionList_codec);
+					CricketJarButtonUnlockConditionList_.AddEntriesFrom(p1, _repeated_CricketJarButtonUnlockConditionList_codec);
 					if (CricketJarButtonUnlockConditionList_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1402,17 +1402,17 @@ public sealed class ConfigDataTaiWuXiShuaiEntryInfo : IMessage<ConfigDataTaiWuXi
 				}
 				else
 				{
-					CricketJarButtonUnlockConditionList_.AddEntriesFrom(_1, _repeated_CricketJarButtonUnlockConditionList_codec);
+					CricketJarButtonUnlockConditionList_.AddEntriesFrom(p1, _repeated_CricketJarButtonUnlockConditionList_codec);
 				}
 				break;
 			case 218u:
-				OpenConditionDescStrKey = string.Intern(_1.ReadString());
+				OpenConditionDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 226u:
-				HandbookButtonUnlockConditionDescStrKey = string.Intern(_1.ReadString());
+				HandbookButtonUnlockConditionDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 234u:
-				CricketJarButtonUnlockConditionDescStrKey = string.Intern(_1.ReadString());
+				CricketJarButtonUnlockConditionDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

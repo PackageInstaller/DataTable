@@ -7,9 +7,9 @@ public class WordsAuspiciousSetAskWordNetTask : NetWorkTaskBase
 {
 	private int m_wordId;
 
-	public WordsAuspiciousSetAskWordNetTask(int _1)
+	public WordsAuspiciousSetAskWordNetTask(int p1)
 	{
-		m_wordId = _1;
+		m_wordId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -27,10 +27,10 @@ public class WordsAuspiciousSetAskWordNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnItemUserAck(int _1, int _1)
+	protected void OnItemUserAck(int p1, int p2)
 	{
-		Result = _1;
-		m_wordId = _1;
+		Result = p1;
+		m_wordId = p2;
 		OnTransactionComplete();
 	}
 

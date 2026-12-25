@@ -49,19 +49,19 @@ public class HallSceneController : UIControllerBase
 
 	public Camera CampCamera { get; private set; }
 
-	public void UpdateGuildInfo(SouShenGuildHallInfo _1)
+	public void UpdateGuildInfo(SouShenGuildHallInfo p1)
 	{
-		m_souShenGuildHallInfo = _1;
+		m_souShenGuildHallInfo = p1;
 	}
 
-	public void Init(UnitySceneLayer _1, SouShenGuildHallInfo _1)
+	public void Init(UnitySceneLayer p1, SouShenGuildHallInfo p2)
 	{
 		m_shenConstInfo = ConfigDataLoader.Instance.GetConfigDataSouShenConstInfo(1);
-		m_sceneLayer = _1;
-		m_souShenGuildHallInfo = _1;
-		if (_1 != null)
+		m_sceneLayer = p1;
+		m_souShenGuildHallInfo = p2;
+		if (p1 != null)
 		{
-			foreach (GameObject unitySceneRootObj in _1.UnitySceneRootObjs)
+			foreach (GameObject unitySceneRootObj in p1.UnitySceneRootObjs)
 			{
 				if (unitySceneRootObj.name.Equals("CampMapCinemachineCamera"))
 				{
@@ -110,9 +110,9 @@ public class HallSceneController : UIControllerBase
 
 	public virtual void OnInit()
 	{
-		RestSlotSetting = m_charSlotSettings.Find((HallCharSlotSetting hallCharSlotSetting) => hallCharSlotSetting.SlotType == E_HallCharPosType.Rest);
-		BossSlotSetting = m_charSlotSettings.Find((HallCharSlotSetting hallCharSlotSetting) => hallCharSlotSetting.SlotType == E_HallCharPosType.BossChallenge);
-		DrawCardSlotSetting = m_charSlotSettings.Find((HallCharSlotSetting hallCharSlotSetting) => hallCharSlotSetting.SlotType == E_HallCharPosType.DrawCard);
+		RestSlotSetting = m_charSlotSettings.Find((HallCharSlotSetting p1) => p1.SlotType == E_HallCharPosType.Rest);
+		BossSlotSetting = m_charSlotSettings.Find((HallCharSlotSetting p1) => p1.SlotType == E_HallCharPosType.BossChallenge);
+		DrawCardSlotSetting = m_charSlotSettings.Find((HallCharSlotSetting p1) => p1.SlotType == E_HallCharPosType.DrawCard);
 		UpdateCharacter();
 	}
 
@@ -141,15 +141,15 @@ public class HallSceneController : UIControllerBase
 			return;
 		}
 		Debug.LogWarning(" m_souShenGuildHallInfo.OnlinedMonsterRefiners count is " + m_souShenGuildHallInfo.OnlinedMonsterRefiners.Count + "    npccount is " + m_souShenGuildHallInfo.MissionNPCs.Count);
-		List<KeyValuePair<int, SouShenGuildHallMonsterRefinerInfo>> list = m_souShenGuildHallInfo.OnlinedMonsterRefiners.ToList();
-		List<KeyValuePair<int, SouShenMissionNPCInfo>> list2 = m_souShenGuildHallInfo.MissionNPCs.ToList();
+		List<KeyValuePair<int, SouShenGuildHallMonsterRefinerInfo>> p = m_souShenGuildHallInfo.OnlinedMonsterRefiners.ToList();
+		List<KeyValuePair<int, SouShenMissionNPCInfo>> p2 = m_souShenGuildHallInfo.MissionNPCs.ToList();
 		int num = 0;
 		int num2 = 0;
 		foreach (HallCharSlotSetting charSlotSetting in m_charSlotSettings)
 		{
 			if (charSlotSetting.SlotType == E_HallCharPosType.FengYaoLu)
 			{
-				KeyValuePair<int, SouShenGuildHallMonsterRefinerInfo> valueSafely = list.GetValueSafely(num);
+				KeyValuePair<int, SouShenGuildHallMonsterRefinerInfo> valueSafely = p.GetValueSafely(num);
 				num++;
 				if (valueSafely.Value != null)
 				{
@@ -163,7 +163,7 @@ public class HallSceneController : UIControllerBase
 			}
 			else if (charSlotSetting.SlotType == E_HallCharPosType.NPC)
 			{
-				KeyValuePair<int, SouShenMissionNPCInfo> valueSafely2 = list2.GetValueSafely(num2);
+				KeyValuePair<int, SouShenMissionNPCInfo> valueSafely2 = p2.GetValueSafely(num2);
 				num2++;
 				if (valueSafely2.Value != null && !valueSafely2.Value.Completed)
 				{
@@ -192,19 +192,19 @@ public class HallSceneController : UIControllerBase
 		return mCameraCtrl.IsSmoothZooming();
 	}
 
-	public HallCharSlotSetting GetHallSlot(E_HallCharPosType _1, int _1)
+	public HallCharSlotSetting GetHallSlot(E_HallCharPosType p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case E_HallCharPosType.FengYaoLu:
 			foreach (HallCharActor refineActor in m_refineActors)
 			{
-				if (refineActor.m_confMonsterRefineInfo.ID == _1)
+				if (refineActor.m_confMonsterRefineInfo.ID == p2)
 				{
 					return refineActor.HallCharSlotSetting;
 				}
 			}
-			if (_1 == 0)
+			if (p2 == 0)
 			{
 				if (m_refineActors.Count <= 0)
 				{
@@ -216,12 +216,12 @@ public class HallSceneController : UIControllerBase
 		case E_HallCharPosType.NPC:
 			foreach (HallNpcCharActor npcActor in m_npcActors)
 			{
-				if (npcActor.m_npcInfo.ID == _1)
+				if (npcActor.m_npcInfo.ID == p2)
 				{
 					return npcActor.HallCharSlotSetting;
 				}
 			}
-			if (_1 == 0)
+			if (p2 == 0)
 			{
 				if (m_npcActors.Count <= 0)
 				{
@@ -261,18 +261,18 @@ public class HallSceneController : UIControllerBase
 		m_newCharacterManager.RemoveAll();
 	}
 
-	private HallCharActor AddActor(SouShenGuildHallMonsterRefinerInfo _1, HallCharSlotSetting _1)
+	private HallCharActor AddActor(SouShenGuildHallMonsterRefinerInfo p1, HallCharSlotSetting p2)
 	{
-		return HallCharActor.CreateActor(_1, _1);
+		return HallCharActor.CreateActor(p1, p2);
 	}
 
-	private HallNpcCharActor AddNpcActor(SouShenMissionNPCInfo _1, HallCharSlotSetting _1)
+	private HallNpcCharActor AddNpcActor(SouShenMissionNPCInfo p1, HallCharSlotSetting p2)
 	{
-		return HallNpcCharActor.CreateActor(_1, _1);
+		return HallNpcCharActor.CreateActor(p1, p2);
 	}
 
-	private HallNorCharActor AddBossActor(int _1, HallCharSlotSetting _1)
+	private HallNorCharActor AddBossActor(int p1, HallCharSlotSetting p2)
 	{
-		return HallNorCharActor.CreateActor(_1, 0, _1);
+		return HallNorCharActor.CreateActor(p1, 0, p2);
 	}
 }

@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class FengShenDailyExtraAddGoldEffectInfo
 {
 	[CompilerGenerated]
-	private int _0024xfA;
+	private int _0024pFA;
 
 	[CompilerGenerated]
-	private int _0024XfA;
+	private int _0024PFA;
 
 	public int Value
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024xfA;
+			return _0024pFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xfA = value;
+			_0024pFA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class FengShenDailyExtraAddGoldEffectInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XfA;
+			return _0024PFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XfA = value;
+			_0024PFA = value;
 		}
 	}
 }

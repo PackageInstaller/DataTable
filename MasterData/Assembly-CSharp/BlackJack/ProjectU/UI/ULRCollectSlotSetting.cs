@@ -27,9 +27,9 @@ public class ULRCollectSlotSetting : MonoBehaviour
 
 	public int P1 => m_p1;
 
-	public void SetParam(int _1)
+	public void SetParam(int p1)
 	{
-		m_p1 = _1;
+		m_p1 = p1;
 	}
 
 	private void Awake()
@@ -41,7 +41,7 @@ public class ULRCollectSlotSetting : MonoBehaviour
 		}
 		m_hud = null;
 		HudRoot();
-		m_relationObj.SetActiveSafely(_1: false);
+		m_relationObj.SetActiveSafely(p2: false);
 	}
 
 	public GameObject HudRoot()

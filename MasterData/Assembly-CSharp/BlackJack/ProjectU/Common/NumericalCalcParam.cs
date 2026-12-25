@@ -4,55 +4,55 @@ namespace BlackJack.ProjectU.Common;
 
 public class NumericalCalcParam
 {
-	private readonly object[] _0024cR;
+	private readonly object[] _0024mR;
 
-	private readonly int[] _0024CR;
+	private readonly int[] _0024MR;
 
-	public NumericalCalcParam(int _1, int _1)
+	public NumericalCalcParam(int p1, int p2)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			_0024CR = new int[_1];
+			_0024MR = new int[p1];
 		}
-		if (_1 > 0)
+		if (p2 > 0)
 		{
-			_0024cR = new object[_1];
+			_0024mR = new object[p2];
 		}
 	}
 
-	public T _0024JmA<T>(int _1) where T : class
+	public T _0024ZmA<T>(int p1) where T : class
 	{
-		if (_1 < 0 || _0024cR == null || _1 >= _0024cR.Length)
+		if (p1 < 0 || _0024mR == null || p1 >= _0024mR.Length)
 		{
 			throw new IndexOutOfRangeException();
 		}
-		return (T)_0024cR[_1];
+		return (T)_0024mR[p1];
 	}
 
-	public void _0024kmA(int _1, object _1)
+	public void _0024aMA(int p1, object p2)
 	{
-		if (_1 < 0 || _0024cR == null || _1 >= _0024cR.Length)
+		if (p1 < 0 || _0024mR == null || p1 >= _0024mR.Length)
 		{
 			throw new IndexOutOfRangeException();
 		}
-		_0024cR[_1] = _1;
+		_0024mR[p1] = p2;
 	}
 
-	public int _0024KmA(int _1)
+	public int _0024AMA(int p1)
 	{
-		if (_1 < 0 || _0024CR == null || _1 >= _0024CR.Length)
+		if (p1 < 0 || _0024MR == null || p1 >= _0024MR.Length)
 		{
 			throw new IndexOutOfRangeException();
 		}
-		return _0024CR[_1];
+		return _0024MR[p1];
 	}
 
-	public void _0024lmA(int _1, int _1)
+	public void _0024bMA(int p1, int p2)
 	{
-		if (_1 < 0 || _0024CR == null || _1 >= _0024CR.Length)
+		if (p1 < 0 || _0024MR == null || p1 >= _0024MR.Length)
 		{
 			throw new IndexOutOfRangeException();
 		}
-		_0024CR[_1] = _1;
+		_0024MR[p1] = p2;
 	}
 }

@@ -6,34 +6,34 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class FaBaoDataSection : FaBaoDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		FaBaoDataSectionNtf faBaoDataSectionNtf = _1 as FaBaoDataSectionNtf;
-		_0024Kcb((ushort)faBaoDataSectionNtf.Version, (ushort)faBaoDataSectionNtf.Version);
+		FaBaoDataSectionNtf faBaoDataSectionNtf = p1 as FaBaoDataSectionNtf;
+		_0024PCb((ushort)faBaoDataSectionNtf.Version, (ushort)faBaoDataSectionNtf.Version);
 		if (faBaoDataSectionNtf.FaBaoInfos != null)
 		{
-			foreach (ProFaBaoInfo faBaoInfo2 in faBaoDataSectionNtf.FaBaoInfos)
+			foreach (ProFaBaoInfo faBaoInfo in faBaoDataSectionNtf.FaBaoInfos)
 			{
-				FaBaoInfo faBaoInfo = PBTransformer._0024Qzb(faBaoInfo2);
-				_0024fvc(faBaoInfo);
+				FaBaoInfo p2 = PBTransformer._0024yZb(faBaoInfo);
+				_0024awc(p2);
 			}
 		}
 		if (faBaoDataSectionNtf.LinbaoHandBooks != null)
 		{
 			foreach (ProFaBaoLinbaoHandbookInfo linbaoHandBook in faBaoDataSectionNtf.LinbaoHandBooks)
 			{
-				FaBaoLinbaoHandBookInfo faBaoLinbaoHandBookInfo = PBTransformer._0024wzb(linbaoHandBook);
+				FaBaoLinbaoHandBookInfo faBaoLinbaoHandBookInfo = PBTransformer._0024DaB(linbaoHandBook);
 				m_fabaoLinbaoHandBooks.Add(faBaoLinbaoHandBookInfo.LinbaoHandBookId, faBaoLinbaoHandBookInfo);
 			}
 		}
 		if (faBaoDataSectionNtf.CarryInfo != null)
 		{
-			CurCarryInfo = PBTransformer._0024xzb(faBaoDataSectionNtf.CarryInfo);
+			CurCarryInfo = PBTransformer._0024EaB(faBaoDataSectionNtf.CarryInfo);
 		}
 		foreach (ProFaBaoModeLimitOpenInfo limitOpenInfo in faBaoDataSectionNtf.LimitOpenInfos)
 		{
-			FaBaoModeLimitOpenInfo faBaoModeLimitOpenInfo = PBTransformer._0024zzb(limitOpenInfo);
+			FaBaoModeLimitOpenInfo faBaoModeLimitOpenInfo = PBTransformer._0024GaB(limitOpenInfo);
 			if (faBaoModeLimitOpenInfo != null)
 			{
 				m_limitOpenInfos.set_Item(faBaoModeLimitOpenInfo.ModeType, faBaoModeLimitOpenInfo);

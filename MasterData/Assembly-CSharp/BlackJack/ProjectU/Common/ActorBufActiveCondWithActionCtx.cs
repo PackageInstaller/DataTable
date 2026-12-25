@@ -6,14 +6,14 @@ public abstract class ActorBufActiveCondWithActionCtx : ActorBufActiveCondBase
 {
 	private FightCtx _0024Og;
 
-	protected ActorBufActiveCondWithActionCtx(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	protected ActorBufActiveCondWithActionCtx(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		FightCtx fightCtx = _1._0024al()._0024kgC();
+		FightCtx fightCtx = p1._0024al()._0024ghC();
 		if (fightCtx.CurStage == BattleActionStage.None)
 		{
 			return false;

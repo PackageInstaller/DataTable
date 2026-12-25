@@ -4,8 +4,8 @@ public sealed class PocoMethodAttribute : Attribute
 {
 	public string Name { get; private set; }
 
-	public PocoMethodAttribute(string _1)
+	public PocoMethodAttribute(string p1)
 	{
-		Name = _1;
+		Name = p1;
 	}
 }

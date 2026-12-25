@@ -61,12 +61,12 @@ public sealed class GiveHomeCharacterGiftReq : IMessage<GiveHomeCharacterGiftReq
 	}
 
 	[DebuggerNonUserCode]
-	public GiveHomeCharacterGiftReq(GiveHomeCharacterGiftReq _1)
+	public GiveHomeCharacterGiftReq(GiveHomeCharacterGiftReq p1)
 		: this()
 	{
-		CharacterId_ = _1.CharacterId_;
-		Gift_ = ((_1.Gift_ != null) ? _1.Gift_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharacterId_ = p1.CharacterId_;
+		Gift_ = ((p1.Gift_ != null) ? p1.Gift_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class GiveHomeCharacterGiftReq : IMessage<GiveHomeCharacterGiftReq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GiveHomeCharacterGiftReq);
+		return Equals(p1 as GiveHomeCharacterGiftReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GiveHomeCharacterGiftReq _1)
+	public bool Equals(GiveHomeCharacterGiftReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (!object.Equals(Gift, _1.Gift))
+		if (!object.Equals(Gift, p1.Gift))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class GiveHomeCharacterGiftReq : IMessage<GiveHomeCharacterGiftReq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharacterId);
 		}
 		if (Gift_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(Gift);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(Gift);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,47 +167,47 @@ public sealed class GiveHomeCharacterGiftReq : IMessage<GiveHomeCharacterGiftReq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GiveHomeCharacterGiftReq _1)
+	public void MergeFrom(GiveHomeCharacterGiftReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.CharacterId != 0)
+		if (p1.CharacterId != 0)
 		{
-			CharacterId = _1.CharacterId;
+			CharacterId = p1.CharacterId;
 		}
-		if (_1.Gift_ != null)
+		if (p1.Gift_ != null)
 		{
 			if (Gift_ == null)
 			{
 				Gift_ = new ProBagItemInfo();
 			}
-			Gift.MergeFrom(_1.Gift);
+			Gift.MergeFrom(p1.Gift);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 18u:
 				if (Gift_ == null)
 				{
 					Gift_ = new ProBagItemInfo();
 				}
-				_1.ReadMessage(Gift_);
+				p1.ReadMessage(Gift_);
 				break;
 			}
 		}

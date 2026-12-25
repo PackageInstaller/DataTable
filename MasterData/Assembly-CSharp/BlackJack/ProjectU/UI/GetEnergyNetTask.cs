@@ -36,10 +36,10 @@ public class GetEnergyNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnGetEnergyAck(int _1, int _1)
+	private void OnGetEnergyAck(int p1, int p2)
 	{
-		m_result = _1;
-		m_energy = _1;
+		m_result = p1;
+		m_energy = p2;
 		OnTransactionComplete();
 	}
 }

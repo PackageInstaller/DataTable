@@ -396,5 +396,22 @@
     "EntryType": "SecretsTopType_Past",
     "PrefabPath": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnchartedPrefab_ABS/StageListItems/MonsterAndGodButton.prefab",
     "ActivityButtonId": 66
+  },
+  {
+    "ID": 56,
+    "SortOrder": 26,
+    "EntryType": "SecretsTopType_Past",
+    "PrefabPath": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnchartedPrefab_ABS/StageListItems/ChangQiangYingYueButton.prefab",
+    "ActivityButtonId": 67
+  },
+  {
+    "ID": 57,
+    "SortOrder": 53,
+    "EntryType": "SecretsTopType_Special",
+    "PrefabPath": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/UnchartedPrefab_ABS/StageListItems/ChongShanWuYunButton.prefab",
+    "CopyType": "SecretsCopyType_GDTribulation",
+    "SecretsId": 16,
+    "ActivityButtonId": 61,
+    "GameFuncType": "GameFunctionType_GDTribulation"
   }
 ]

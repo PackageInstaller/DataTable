@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FlopGameBagUITask(string _1) : UITask(typeof(FlopGameBagUITask).Name)
+public class FlopGameBagUITask(string p1) : UITask(typeof(FlopGameBagUITask).Name)
 {
 	private FlopGameBagUIController m_mainCtrl;
 
@@ -40,22 +40,22 @@ public class FlopGameBagUITask(string _1) : UITask(typeof(FlopGameBagUITask).Nam
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FlopGameBagUITask StartUITask(UIIntent _1)
+	public static FlopGameBagUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FlopGameBagUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable) as FlopGameBagUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(FlopGameBagUITask).Name);
+		return UIManager.Instance.StartUITask(p2) as FlopGameBagUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -88,9 +88,9 @@ public class FlopGameBagUITask(string _1) : UITask(typeof(FlopGameBagUITask).Nam
 	protected override void UpdateDataCache()
 	{
 		m_items.Clear();
-		List<BagItem> list = GameStaticVar.gamePlayer._0024khD<BagItem>(ItemType.ItemType_TearlessGateSecret).ToList().FindAll((BagItem bagItem) =>
+		List<BagItem> list = GameStaticVar.gamePlayer._0024miD<BagItem>(ItemType.ItemType_TearlessGateSecret).ToList().FindAll((BagItem p1) =>
 		{
-			ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(bagItem.m_itemId);
+			ConfigDataTearlessGateItemInfo configDataTearlessGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1.m_itemId);
 			return configDataTearlessGateItemInfo != null && configDataTearlessGateItemInfo.ItemType != TearlessGateItemType.TearlessGateItemType_Active && configDataTearlessGateItemInfo.ItemType != TearlessGateItemType.TearlessGateItemType_MissionActive && configDataTearlessGateItemInfo.ItemType != TearlessGateItemType.TearlessGateItemType_FaBaoActive;
 		});
 		if (list.Count > 0)
@@ -115,10 +115,10 @@ public class FlopGameBagUITask(string _1) : UITask(typeof(FlopGameBagUITask).Nam
 		m_mainCtrl.UpdateView(m_items);
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
 		m_mainCtrl.CleanCache();
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -127,8 +127,8 @@ public class FlopGameBagUITask(string _1) : UITask(typeof(FlopGameBagUITask).Nam
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 }

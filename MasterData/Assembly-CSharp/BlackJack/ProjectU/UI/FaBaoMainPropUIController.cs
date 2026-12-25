@@ -24,11 +24,11 @@ public class FaBaoMainPropUIController : UIControllerBase
 	[AutoBind("./ImageIcon/ImageIconFilled", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_imageIconFilled;
 
-	public void ShowProp(int _1, PropertiesId _1, Fix64 _1)
+	public void ShowProp(int p1, PropertiesId p2, Fix64 p3)
 	{
-		m_faBaoId = _1;
-		m_propId = _1;
-		m_val = _1;
+		m_faBaoId = p1;
+		m_propId = p2;
+		m_val = p3;
 		ShowInternal();
 	}
 

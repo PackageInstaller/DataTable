@@ -46,12 +46,12 @@ public sealed class ProTearlessGateStatInfo : IMessage<ProTearlessGateStatInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateStatInfo(ProTearlessGateStatInfo _1)
+	public ProTearlessGateStatInfo(ProTearlessGateStatInfo p1)
 		: this()
 	{
-		SingleData_ = _1.SingleData_.Clone();
-		KeyValueData_ = _1.KeyValueData_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SingleData_ = p1.SingleData_.Clone();
+		KeyValueData_ = p1.KeyValueData_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -61,31 +61,31 @@ public sealed class ProTearlessGateStatInfo : IMessage<ProTearlessGateStatInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateStatInfo);
+		return Equals(p1 as ProTearlessGateStatInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateStatInfo _1)
+	public bool Equals(ProTearlessGateStatInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!SingleData.Equals(_1.SingleData))
+		if (!SingleData.Equals(p1.SingleData))
 		{
 			return false;
 		}
-		if (!KeyValueData.Equals(_1.KeyValueData))
+		if (!KeyValueData.Equals(p1.KeyValueData))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -108,13 +108,13 @@ public sealed class ProTearlessGateStatInfo : IMessage<ProTearlessGateStatInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		SingleData_.WriteTo(_1, _map_SingleData_codec);
-		KeyValueData_.WriteTo(_1, _map_KeyValueData_codec);
+		SingleData_.WriteTo(p1, _map_SingleData_codec);
+		KeyValueData_.WriteTo(p1, _map_KeyValueData_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,32 +132,32 @@ public sealed class ProTearlessGateStatInfo : IMessage<ProTearlessGateStatInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateStatInfo _1)
+	public void MergeFrom(ProTearlessGateStatInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			SingleData_.Add(_1.SingleData_);
-			KeyValueData_.Add(_1.KeyValueData_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			SingleData_.Add(p1.SingleData_);
+			KeyValueData_.Add(p1.KeyValueData_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				SingleData_.AddEntriesFrom(_1, _map_SingleData_codec);
+				SingleData_.AddEntriesFrom(p1, _map_SingleData_codec);
 				break;
 			case 18u:
-				KeyValueData_.AddEntriesFrom(_1, _map_KeyValueData_codec);
+				KeyValueData_.AddEntriesFrom(p1, _map_KeyValueData_codec);
 				break;
 			}
 		}

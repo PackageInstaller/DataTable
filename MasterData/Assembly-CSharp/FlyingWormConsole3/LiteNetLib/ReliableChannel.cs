@@ -21,38 +21,38 @@ internal sealed class ReliableChannel : BaseChannel
 			return "Empty";
 		}
 
-		public void Init(NetPacket _1)
+		public void Init(NetPacket p1)
 		{
-			_packet = _1;
+			_packet = p1;
 			_isSent = false;
 		}
 
-		public void TrySend(long _1, NetPeer _1, out bool _1)
+		public void TrySend(long p1, NetPeer p2, out bool p3)
 		{
 			if (_packet == null)
 			{
-				_1 = false;
+				p3 = false;
 				return;
 			}
-			_1 = true;
+			p3 = true;
 			if (_isSent)
 			{
-				double num = _1.ResendDelay * 10000.0;
-				if ((double)(_1 - _timeStamp) < num)
+				double num = p2.ResendDelay * 10000.0;
+				if ((double)(p1 - _timeStamp) < num)
 				{
 					return;
 				}
 			}
-			_timeStamp = _1;
+			_timeStamp = p1;
 			_isSent = true;
-			_1.SendUserData(_packet);
+			p2.SendUserData(_packet);
 		}
 
-		public bool Clear(NetPeer _1)
+		public bool Clear(NetPeer p1)
 		{
 			if (_packet != null)
 			{
-				_1.RecycleAndDeliver(_packet);
+				p1.RecycleAndDeliver(_packet);
 				_packet = null;
 				return true;
 			}
@@ -88,12 +88,12 @@ internal sealed class ReliableChannel : BaseChannel
 
 	private readonly byte _id;
 
-	public ReliableChannel(NetPeer _1, bool _1, byte _1)
-		: base(_1)
+	public ReliableChannel(NetPeer p1, bool p2, byte p3)
+		: base(p1)
 	{
-		_id = _1;
+		_id = p3;
 		_windowSize = 64;
-		_ordered = _1;
+		_ordered = p2;
 		_pendingPackets = new PendingPacket[_windowSize];
 		for (int i = 0; i < _pendingPackets.Length; i++)
 		{
@@ -115,23 +115,23 @@ internal sealed class ReliableChannel : BaseChannel
 		_remoteWindowStart = 0;
 		_outgoingAcks = new NetPacket(PacketProperty.Ack, (_windowSize - 1) / 8 + 2)
 		{
-			ChannelId = _1
+			ChannelId = p3
 		};
 	}
 
-	private void ProcessAck(NetPacket _1)
+	private void ProcessAck(NetPacket p1)
 	{
-		if (_1.Size != _outgoingAcks.Size)
+		if (p1.Size != _outgoingAcks.Size)
 		{
 			return;
 		}
-		ushort sequence = _1.Sequence;
+		ushort sequence = p1.Sequence;
 		int num = NetUtils.RelativeSequenceNumber(_localWindowStart, sequence);
 		if (sequence >= 32768 || num < 0 || num >= _windowSize)
 		{
 			return;
 		}
-		byte[] rawData = _1.RawData;
+		byte[] rawData = p1.RawData;
 		lock (_pendingPackets)
 		{
 			int num2 = _localWindowStart;
@@ -188,8 +188,8 @@ internal sealed class ReliableChannel : BaseChannel
 			}
 			for (int num = _localWindowStart; num != _localSeqence; num = (num + 1) % 32768)
 			{
-				_pendingPackets[num % _windowSize].TrySend(ticks, Peer, out var );
-				if ()
+				_pendingPackets[num % _windowSize].TrySend(ticks, Peer, out var p);
+				if (p)
 				{
 					flag = true;
 				}
@@ -202,14 +202,14 @@ internal sealed class ReliableChannel : BaseChannel
 		return true;
 	}
 
-	public override bool ProcessPacket(NetPacket _1)
+	public override bool ProcessPacket(NetPacket p1)
 	{
-		if (_1.Property == PacketProperty.Ack)
+		if (p1.Property == PacketProperty.Ack)
 		{
-			ProcessAck(_1);
+			ProcessAck(p1);
 			return false;
 		}
-		int sequence = _1.Sequence;
+		int sequence = p1.Sequence;
 		if (sequence >= 32768)
 		{
 			return false;
@@ -258,15 +258,15 @@ internal sealed class ReliableChannel : BaseChannel
 		AddToPeerChannelSendQueue();
 		if (sequence == _remoteSequence)
 		{
-			Peer.AddReliablePacket(_deliveryMethod, _1);
+			Peer.AddReliablePacket(_deliveryMethod, p1);
 			_remoteSequence = (_remoteSequence + 1) % 32768;
 			if (_ordered)
 			{
-				NetPacket netPacket;
-				while ((netPacket = _receivedPackets[_remoteSequence % _windowSize]) != null)
+				NetPacket p2;
+				while ((p2 = _receivedPackets[_remoteSequence % _windowSize]) != null)
 				{
 					_receivedPackets[_remoteSequence % _windowSize] = null;
-					Peer.AddReliablePacket(_deliveryMethod, netPacket);
+					Peer.AddReliablePacket(_deliveryMethod, p2);
 					_remoteSequence = (_remoteSequence + 1) % 32768;
 				}
 			}
@@ -282,12 +282,12 @@ internal sealed class ReliableChannel : BaseChannel
 		}
 		if (_ordered)
 		{
-			_receivedPackets[num3] = _1;
+			_receivedPackets[num3] = p1;
 		}
 		else
 		{
 			_earlyReceived[num3] = true;
-			Peer.AddReliablePacket(_deliveryMethod, _1);
+			Peer.AddReliablePacket(_deliveryMethod, p1);
 		}
 		return true;
 	}

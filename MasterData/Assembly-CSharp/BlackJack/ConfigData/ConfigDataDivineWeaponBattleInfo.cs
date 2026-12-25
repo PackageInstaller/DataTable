@@ -145,7 +145,7 @@ public sealed class ConfigDataDivineWeaponBattleInfo : IMessage<ConfigDataDivine
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -160,7 +160,7 @@ public sealed class ConfigDataDivineWeaponBattleInfo : IMessage<ConfigDataDivine
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDivineWeaponBattleInfo()
@@ -168,18 +168,18 @@ public sealed class ConfigDataDivineWeaponBattleInfo : IMessage<ConfigDataDivine
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDivineWeaponBattleInfo(ConfigDataDivineWeaponBattleInfo _1)
+	public ConfigDataDivineWeaponBattleInfo(ConfigDataDivineWeaponBattleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		PlayerExpReward_ = _1.PlayerExpReward_;
-		CharExpReward_ = _1.CharExpReward_;
-		EnergySuccess_ = _1.EnergySuccess_;
-		MinMap_ = _1.MinMap_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		PlayerExpReward_ = p1.PlayerExpReward_;
+		CharExpReward_ = p1.CharExpReward_;
+		EnergySuccess_ = p1.EnergySuccess_;
+		MinMap_ = p1.MinMap_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -189,55 +189,55 @@ public sealed class ConfigDataDivineWeaponBattleInfo : IMessage<ConfigDataDivine
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDivineWeaponBattleInfo);
+		return Equals(p1 as ConfigDataDivineWeaponBattleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDivineWeaponBattleInfo _1)
+	public bool Equals(ConfigDataDivineWeaponBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (PlayerExpReward != _1.PlayerExpReward)
+		if (PlayerExpReward != p1.PlayerExpReward)
 		{
 			return false;
 		}
-		if (CharExpReward != _1.CharExpReward)
+		if (CharExpReward != p1.CharExpReward)
 		{
 			return false;
 		}
-		if (EnergySuccess != _1.EnergySuccess)
+		if (EnergySuccess != p1.EnergySuccess)
 		{
 			return false;
 		}
-		if (MinMap != _1.MinMap)
+		if (MinMap != p1.MinMap)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -290,51 +290,51 @@ public sealed class ConfigDataDivineWeaponBattleInfo : IMessage<ConfigDataDivine
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (PlayerExpReward != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PlayerExpReward);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PlayerExpReward);
 		}
 		if (CharExpReward != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CharExpReward);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CharExpReward);
 		}
 		if (EnergySuccess != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(EnergySuccess);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(EnergySuccess);
 		}
 		if (MinMap.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(MinMap);
+			p1.WriteRawTag(58);
+			p1.WriteString(MinMap);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -382,80 +382,80 @@ public sealed class ConfigDataDivineWeaponBattleInfo : IMessage<ConfigDataDivine
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDivineWeaponBattleInfo _1)
+	public void MergeFrom(ConfigDataDivineWeaponBattleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.BattleSceneId != 0)
+			if (p1.BattleSceneId != 0)
 			{
-				BattleSceneId = _1.BattleSceneId;
+				BattleSceneId = p1.BattleSceneId;
 			}
-			if (_1.PlayerExpReward != 0)
+			if (p1.PlayerExpReward != 0)
 			{
-				PlayerExpReward = _1.PlayerExpReward;
+				PlayerExpReward = p1.PlayerExpReward;
 			}
-			if (_1.CharExpReward != 0)
+			if (p1.CharExpReward != 0)
 			{
-				CharExpReward = _1.CharExpReward;
+				CharExpReward = p1.CharExpReward;
 			}
-			if (_1.EnergySuccess != 0)
+			if (p1.EnergySuccess != 0)
 			{
-				EnergySuccess = _1.EnergySuccess;
+				EnergySuccess = p1.EnergySuccess;
 			}
-			if (_1.MinMap.Length != 0)
+			if (p1.MinMap.Length != 0)
 			{
-				MinMap = _1.MinMap;
+				MinMap = p1.MinMap;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 32u:
-				PlayerExpReward = _1.ReadInt32();
+				PlayerExpReward = p1.ReadInt32();
 				break;
 			case 40u:
-				CharExpReward = _1.ReadInt32();
+				CharExpReward = p1.ReadInt32();
 				break;
 			case 48u:
-				EnergySuccess = _1.ReadInt32();
+				EnergySuccess = p1.ReadInt32();
 				break;
 			case 58u:
-				MinMap = string.Intern(_1.ReadString());
+				MinMap = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

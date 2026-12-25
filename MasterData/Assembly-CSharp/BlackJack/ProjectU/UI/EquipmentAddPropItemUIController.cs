@@ -29,24 +29,24 @@ public sealed class EquipmentAddPropItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void ShowProp(PropertiesId _1, int _1, int _1)
+	public void ShowProp(PropertiesId p1, int p2, int p3)
 	{
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1);
 		if (configDataPropertiesInfo == null)
 		{
 			Debug.LogError("in  CharacterEquiptPropUIController , get conf error !");
 			return;
 		}
-		m_propText.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
-		m_propNumText.text = CharacterUtil.GetPropertyValueById((int)_1, _1);
-		m_propAddNumText.text = CharacterUtil.GetPropertyValueById((int)_1, _1);
-		UIUtility.SetCharacterPropImg(m_propImg, _1);
-		m_propAddNumText.SetActiveSafely(_1: true);
-		m_arrowImage.SetActiveSafely(_1: true);
-		if (_1 == 0)
+		m_propText.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
+		m_propNumText.text = CharacterUtil.GetPropertyValueById((int)p1, p2);
+		m_propAddNumText.text = CharacterUtil.GetPropertyValueById((int)p1, p3);
+		UIUtility.SetCharacterPropImg(m_propImg, p1);
+		m_propAddNumText.SetActiveSafely(p2: true);
+		m_arrowImage.SetActiveSafely(p2: true);
+		if (p3 == 0)
 		{
-			m_propAddNumText.SetActiveSafely(_1: false);
-			m_arrowImage.SetActiveSafely(_1: false);
+			m_propAddNumText.SetActiveSafely(p2: false);
+			m_arrowImage.SetActiveSafely(p2: false);
 		}
 	}
 }

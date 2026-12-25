@@ -5,49 +5,49 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterStarCrystalCondenseLog
 {
 	[CompilerGenerated]
-	private int _0024uCA;
+	private int _0024mdA;
 
 	[CompilerGenerated]
-	private int _0024UCA;
+	private int _0024MdA;
 
 	[CompilerGenerated]
-	private int _0024vCA;
+	private int _0024ndA;
 
 	[CompilerGenerated]
-	private int _0024VCA;
+	private int _0024NdA;
 
 	[CompilerGenerated]
-	private int _0024wCA;
+	private int _0024odA;
 
 	[CompilerGenerated]
-	private int _0024WCA;
+	private int _0024OdA;
 
 	[CompilerGenerated]
-	private int _0024xCA;
+	private int _0024pdA;
 
 	[CompilerGenerated]
-	private int _0024XCA;
+	private int _0024PdA;
 
 	[CompilerGenerated]
-	private int _0024yCA;
+	private int _0024qdA;
 
 	[CompilerGenerated]
-	private int _0024YCA;
+	private int _0024QdA;
 
 	[CompilerGenerated]
-	private int _0024zCA;
+	private int _0024rdA;
 
 	public int SlotId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024uCA;
+			return _0024mdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uCA = value;
+			_0024mdA = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public class CharacterStarCrystalCondenseLog
 		[CompilerGenerated]
 		get
 		{
-			return _0024UCA;
+			return _0024MdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UCA = value;
+			_0024MdA = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class CharacterStarCrystalCondenseLog
 		[CompilerGenerated]
 		get
 		{
-			return _0024vCA;
+			return _0024ndA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vCA = value;
+			_0024ndA = value;
 		}
 	}
 
@@ -84,12 +84,12 @@ public class CharacterStarCrystalCondenseLog
 		[CompilerGenerated]
 		get
 		{
-			return _0024VCA;
+			return _0024NdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VCA = value;
+			_0024NdA = value;
 		}
 	}
 
@@ -98,12 +98,12 @@ public class CharacterStarCrystalCondenseLog
 		[CompilerGenerated]
 		get
 		{
-			return _0024wCA;
+			return _0024odA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wCA = value;
+			_0024odA = value;
 		}
 	}
 
@@ -112,12 +112,12 @@ public class CharacterStarCrystalCondenseLog
 		[CompilerGenerated]
 		get
 		{
-			return _0024WCA;
+			return _0024OdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WCA = value;
+			_0024OdA = value;
 		}
 	}
 
@@ -126,12 +126,12 @@ public class CharacterStarCrystalCondenseLog
 		[CompilerGenerated]
 		get
 		{
-			return _0024xCA;
+			return _0024pdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xCA = value;
+			_0024pdA = value;
 		}
 	}
 
@@ -140,12 +140,12 @@ public class CharacterStarCrystalCondenseLog
 		[CompilerGenerated]
 		get
 		{
-			return _0024XCA;
+			return _0024PdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XCA = value;
+			_0024PdA = value;
 		}
 	}
 
@@ -154,12 +154,12 @@ public class CharacterStarCrystalCondenseLog
 		[CompilerGenerated]
 		get
 		{
-			return _0024yCA;
+			return _0024qdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yCA = value;
+			_0024qdA = value;
 		}
 	}
 
@@ -168,12 +168,12 @@ public class CharacterStarCrystalCondenseLog
 		[CompilerGenerated]
 		get
 		{
-			return _0024YCA;
+			return _0024QdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YCA = value;
+			_0024QdA = value;
 		}
 	}
 
@@ -182,12 +182,12 @@ public class CharacterStarCrystalCondenseLog
 		[CompilerGenerated]
 		get
 		{
-			return _0024zCA;
+			return _0024rdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zCA = value;
+			_0024rdA = value;
 		}
 	}
 
@@ -206,22 +206,22 @@ public class CharacterStarCrystalCondenseLog
 		SparkleStepNew = 0;
 	}
 
-	public CharacterStarCrystalCondenseLog(int _1, int _1, int _1, int _1, int _1, int _1, int _1, int _1, int _1, int _1, int _1)
+	public CharacterStarCrystalCondenseLog(int p1, int p2, int p3, int p4, int p5, int p6, int p7, int p8, int p9, int p10, int p11)
 	{
-		SlotId = _1;
-		ConsumeItemId = _1;
-		OldStarCrystalId = _1;
-		OldLevel = _1;
-		NewStarCrystalId = _1;
-		NewLevel = _1;
-		NewStarCrystalIdAfterSparkle = _1;
-		NewLevelAfterSparkle = _1;
-		SlotType = _1;
-		SparkleStepOld = _1;
-		SparkleStepNew = _1;
+		SlotId = p1;
+		ConsumeItemId = p2;
+		OldStarCrystalId = p3;
+		OldLevel = p4;
+		NewStarCrystalId = p5;
+		NewLevel = p6;
+		NewStarCrystalIdAfterSparkle = p7;
+		NewLevelAfterSparkle = p8;
+		SlotType = p9;
+		SparkleStepOld = p10;
+		SparkleStepNew = p11;
 	}
 
-	public CharacterStarCrystalCondenseLog _0024bGb()
+	public CharacterStarCrystalCondenseLog _0024hhb()
 	{
 		return new CharacterStarCrystalCondenseLog(SlotId, ConsumeItemId, OldStarCrystalId, OldLevel, NewStarCrystalId, NewLevel, NewStarCrystalIdAfterSparkle, NewLevelAfterSparkle, SlotType, SparkleStepOld, SparkleStepNew);
 	}

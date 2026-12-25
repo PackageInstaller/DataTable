@@ -63,13 +63,13 @@ public sealed class ProBotGameJoinModeInfo : IMessage<ProBotGameJoinModeInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProBotGameJoinModeInfo(ProBotGameJoinModeInfo _1)
+	public ProBotGameJoinModeInfo(ProBotGameJoinModeInfo p1)
 		: this()
 	{
-		P0Rank_ = _1.P0Rank_.Clone();
-		P0Weight_ = _1.P0Weight_.Clone();
-		Id_ = _1.Id_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		P0Rank_ = p1.P0Rank_.Clone();
+		P0Weight_ = p1.P0Weight_.Clone();
+		Id_ = p1.Id_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ProBotGameJoinModeInfo : IMessage<ProBotGameJoinModeInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBotGameJoinModeInfo);
+		return Equals(p1 as ProBotGameJoinModeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBotGameJoinModeInfo _1)
+	public bool Equals(ProBotGameJoinModeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!P0Rank.Equals(_1.P0Rank))
+		if (!P0Rank.Equals(p1.P0Rank))
 		{
 			return false;
 		}
-		if (!P0Weight.Equals(_1.P0Weight))
+		if (!P0Weight.Equals(p1.P0Weight))
 		{
 			return false;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ProBotGameJoinModeInfo : IMessage<ProBotGameJoinModeInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		P0Rank_.WriteTo(_1, _map_P0Rank_codec);
-		P0Weight_.WriteTo(_1, _map_P0Weight_codec);
+		P0Rank_.WriteTo(p1, _map_P0Rank_codec);
+		P0Weight_.WriteTo(p1, _map_P0Weight_codec);
 		if (Id != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Id);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,39 +167,39 @@ public sealed class ProBotGameJoinModeInfo : IMessage<ProBotGameJoinModeInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBotGameJoinModeInfo _1)
+	public void MergeFrom(ProBotGameJoinModeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			P0Rank_.Add(_1.P0Rank_);
-			P0Weight_.Add(_1.P0Weight_);
-			if (_1.Id != 0)
+			P0Rank_.Add(p1.P0Rank_);
+			P0Weight_.Add(p1.P0Weight_);
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				P0Rank_.AddEntriesFrom(_1, _map_P0Rank_codec);
+				P0Rank_.AddEntriesFrom(p1, _map_P0Rank_codec);
 				break;
 			case 18u:
-				P0Weight_.AddEntriesFrom(_1, _map_P0Weight_codec);
+				P0Weight_.AddEntriesFrom(p1, _map_P0Weight_codec);
 				break;
 			case 24u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			}
 		}

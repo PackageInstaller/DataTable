@@ -5,7 +5,7 @@ using ProjectU.LogicBase.Utility;
 
 namespace BlackJack.ProjectU.Common;
 
-public class BattleActorCompSkill4Char(IBattleActorCompOwner _1) : BattleActorCompSkill(_1), IBattleActorCompSkill4Char, IBattleActorSkill4Char, IBattleActorSkill, IBattleActorCompSkill, IBattleActorComp, ICommonActorComp
+public class BattleActorCompSkill4Char(IBattleActorCompOwner p1) : BattleActorCompSkill(p1), IBattleActorCompSkill4Char, IBattleActorSkill4Char, IBattleActorSkill, IBattleActorCompSkill, IBattleActorComp, ICommonActorComp
 {
 	protected new IBattleActorCompEventPipe m_compEventPipe;
 
@@ -15,7 +15,7 @@ public class BattleActorCompSkill4Char(IBattleActorCompOwner _1) : BattleActorCo
 
 	protected List<BattleGridInfo4Attack> m_allAttackGrids = new List<BattleGridInfo4Attack>(32);
 
-	private static readonly List<SkillFuncType> _0024KL = new List<SkillFuncType>
+	private static readonly List<SkillFuncType> _0024lL = new List<SkillFuncType>
 	{
 		SkillFuncType.SkillFuncType_Teleport,
 		SkillFuncType.SkillFuncType_TeleportFacilitie,
@@ -25,103 +25,105 @@ public class BattleActorCompSkill4Char(IBattleActorCompOwner _1) : BattleActorCo
 		SkillFuncType.SkillFuncType_TeleportAndCastDirSkill,
 		SkillFuncType.SkillFuncType_TeleportAndSummonRush,
 		SkillFuncType.SkillFuncType_DoubleNonNormal,
+		SkillFuncType.SkillFuncType_DivertBufBetweenTwoSelect,
 		SkillFuncType.SkillFuncType_SummonFacilitieOnTwoPos,
 		SkillFuncType.SkillFuncType_SelectTargetAndDir,
+		SkillFuncType.SkillFuncType_SelectTargetAndDirWithOtherCharacter,
 		SkillFuncType.SkillFuncType_DisplaceToFacilitie,
 		SkillFuncType.SkillFuncType_NorNormalLine
 	};
 
-	private static readonly List<BufFuncType> _0024lL = new List<BufFuncType>
+	private static readonly List<BufFuncType> _0024LL = new List<BufFuncType>
 	{
 		BufFuncType.BufFuncType_DamageByTargetLocationAfterOtherCastSkill,
 		BufFuncType.BufFuncType_DamageByFixedLocationAfterOtherCastSkill,
 		BufFuncType.BufFuncType_DamageByTargetLocationWithSwitchAfterOtherCastSkill
 	};
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		m_compBufContainer = ((IBattleActorCharCompOwner)m_owner)._0024TsC();
-		m_compEventPipe = m_owner._0024QsC();
-		if (!_0024QX())
+		m_compBufContainer = ((IBattleActorCharCompOwner)m_owner)._0024stC();
+		m_compEventPipe = m_owner._0024ptC();
+		if (!_0024tX())
 		{
-			DebugUtility._0024rdb("CreateNormalSkill fail");
+			DebugUtility._0024WDb("CreateNormalSkill fail");
 			return false;
 		}
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private bool _0024QX()
+	private bool _0024tX()
 	{
-		int num = m_owner._0024TGd()._0024jhC();
+		int num = m_owner._0024VHd()._0024fiC();
 		if (num == 0)
 		{
 			return true;
 		}
 		if (ConfigDataLoader.Instance.GetConfigDataSkillInfo(num) == null)
 		{
-			DebugUtility._0024rdb("normalSkillId:{0} not exist", num);
+			DebugUtility._0024WDb("normalSkillId:{0} not exist", num);
 			return false;
 		}
-		m_normalSkill = ActorSkillFactory._0024xfA(num, m_owner._0024usC()) as ActorSkillNormalAttackBase;
+		m_normalSkill = ActorSkillFactory._0024CFA(num, m_owner._0024StC()) as ActorSkillNormalAttackBase;
 		m_skills.Add(m_normalSkill);
 		return true;
 	}
 
-	public override bool _0024whC(int _1, out int _1, List<int> _1 = null)
+	public override bool _0024siC(int p1, out int p2, List<int> p3 = null)
 	{
 		if (BattleAutoCastSkillManager.IsInAutoPlaying())
 		{
-			_1 = 0;
+			p2 = 0;
 			return true;
 		}
-		if (!base._0024whC(_1, out _1, _1))
+		if (!base._0024siC(p1, out p2, p3))
 		{
 			return false;
 		}
-		if (m_compBasicCtx._0024IFC() && m_compBasicCtx._0024jFC().Count == 0)
+		if (m_compBasicCtx._0024eGC() && m_compBasicCtx._0024EGC().Count == 0)
 		{
-			_1 = 1022;
+			p2 = 1022;
 			return false;
 		}
-		if (m_compBufContainer._0024YPC())
+		if (m_compBufContainer._0024xQC())
 		{
-			_1 = 1023;
+			p2 = 1023;
 			return false;
 		}
 		return true;
 	}
 
-	public ActorSkillBase _0024VIC(int _1, ActorBufBase _1)
+	public ActorSkillBase _0024RJC(int p1, ActorBufBase p2)
 	{
-		bool flag = _1._0024ykC();
+		bool flag = p2._0024VlC();
 		PropertiesCache propertiesCache = null;
 		if (flag)
 		{
-			propertiesCache = _1._0024xl();
+			propertiesCache = p2._0024xl();
 			if (propertiesCache == null && m_normalSkill != null)
 			{
-				propertiesCache = m_normalSkill._0024tCA();
+				propertiesCache = m_normalSkill._0024yCA();
 			}
-			if (_1._0024YkC() && _1._0024yl() != null)
+			if (p2._0024wlC() && p2._0024yl() != null)
 			{
-				propertiesCache = _1._0024yl();
+				propertiesCache = p2._0024yl();
 			}
 		}
-		FakeSkillEnv fakeSkillEnv = new FakeSkillEnv((BattleActorChar)m_owner, propertiesCache, flag);
-		ActorSkillBase actorSkillBase = ActorSkillFactory._0024xfA(_1, fakeSkillEnv);
-		actorSkillBase._0024iCA(_1._0024wK());
-		actorSkillBase.SrcBufActor = _1._0024bl();
-		actorSkillBase.DirectSrcBuf = _1;
+		FakeSkillEnv p3 = new FakeSkillEnv((BattleActorChar)m_owner, propertiesCache, flag);
+		ActorSkillBase actorSkillBase = ActorSkillFactory._0024CFA(p1, p3);
+		actorSkillBase._0024nCA(p2._0024wK());
+		actorSkillBase.SrcBufActor = p2._0024bl();
+		actorSkillBase.DirectSrcBuf = p2;
 		return actorSkillBase;
 	}
 
-	public BattleActorChar _0024wIC(BattleActorBase _1)
+	public BattleActorChar _0024sJC(BattleActorBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
@@ -130,15 +132,15 @@ public class BattleActorCompSkill4Char(IBattleActorCompOwner _1) : BattleActorCo
 		int num2 = int.MaxValue;
 		int num3 = int.MaxValue;
 		BattleActorBase battleActorBase = (BattleActorBase)m_owner;
-		foreach (BattleActorChar item in m_owner._0024qsC()._0024qUC())
+		foreach (BattleActorChar item in m_owner._0024OtC()._0024QVC())
 		{
-			if (item == battleActorBase || !BattleTeamTypeRelationship._0024HyA(item._0024gFC(), battleActorBase._0024gFC()) || item._0024ti())
+			if (item == battleActorBase || !BattleTeamTypeRelationship._0024BYA(item._0024BGC(), battleActorBase._0024BGC()) || item._0024ti())
 			{
 				continue;
 			}
-			foreach (ActorBufCooperateAttack item2 in item._0024ugC(ActorSkillBase.CooperateAttackBufFuncTypes))
+			foreach (ActorBufCooperateAttack item2 in item._0024qhC(ActorSkillBase.CooperateAttackBufFuncTypes))
 			{
-				if (item2 == null || !item2._0024vKC())
+				if (item2 == null || !item2._0024SLC())
 				{
 					continue;
 				}
@@ -147,12 +149,12 @@ public class BattleActorCompSkill4Char(IBattleActorCompOwner _1) : BattleActorCo
 				bool? flag3 = null;
 				if (flag2)
 				{
-					if (item2._0024Xm(_1._0024SFC()))
+					if (item2._0024Xm(p1._0024oGC()))
 					{
 						flag3 = false;
 					}
 				}
-				else if (flag && item2._0024Xm(battleActorBase._0024SFC()))
+				else if (flag && item2._0024Xm(battleActorBase._0024oGC()))
 				{
 					flag3 = true;
 				}
@@ -168,16 +170,16 @@ public class BattleActorCompSkill4Char(IBattleActorCompOwner _1) : BattleActorCo
 				num3 = item2.Priority;
 				if (flag3.Value)
 				{
-					int num4 = Grid2D._0024afb(battleActorBase._0024lFC(), item._0024lFC());
+					int num4 = Grid2D._0024gFb(battleActorBase._0024GGC(), item._0024GGC());
 					if (num4 < num)
 					{
 						num = num4;
 						result = item2._0024al();
-						num2 = Grid2D._0024afb(item._0024lFC(), _1._0024lFC());
+						num2 = Grid2D._0024gFb(item._0024GGC(), p1._0024GGC());
 					}
 					else if (num4 == num)
 					{
-						int num5 = Grid2D._0024afb(item._0024lFC(), _1._0024lFC());
+						int num5 = Grid2D._0024gFb(item._0024GGC(), p1._0024GGC());
 						if (num5 < num2)
 						{
 							num2 = num5;
@@ -187,7 +189,7 @@ public class BattleActorCompSkill4Char(IBattleActorCompOwner _1) : BattleActorCo
 				}
 				else
 				{
-					int num6 = Grid2D._0024afb(_1._0024lFC(), item._0024lFC());
+					int num6 = Grid2D._0024gFb(p1._0024GGC(), item._0024GGC());
 					if (num6 < num2)
 					{
 						num2 = num6;
@@ -199,9 +201,9 @@ public class BattleActorCompSkill4Char(IBattleActorCompOwner _1) : BattleActorCo
 		return result;
 	}
 
-	public BattleActorChar _0024WIC(BattleActorBase _1, bool _1)
+	public BattleActorChar _0024SJC(BattleActorBase p1, bool p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
@@ -210,21 +212,21 @@ public class BattleActorCompSkill4Char(IBattleActorCompOwner _1) : BattleActorCo
 		int num2 = int.MaxValue;
 		int num3 = int.MaxValue;
 		BattleActorBase battleActorBase = (BattleActorBase)m_owner;
-		foreach (BattleActorChar item in m_owner._0024qsC()._0024qUC())
+		foreach (BattleActorChar item in m_owner._0024OtC()._0024QVC())
 		{
-			if (item == battleActorBase || !BattleTeamTypeRelationship._0024HyA(item._0024gFC(), battleActorBase._0024gFC()) || item._0024ti())
+			if (item == battleActorBase || !BattleTeamTypeRelationship._0024BYA(item._0024BGC(), battleActorBase._0024BGC()) || item._0024ti())
 			{
 				continue;
 			}
-			foreach (ActorBufCooperateAttack item2 in item._0024ugC(ActorSkillBase.CooperateAttackBufFuncTypes))
+			foreach (ActorBufCooperateAttack item2 in item._0024qhC(ActorSkillBase.CooperateAttackBufFuncTypes))
 			{
-				if (item2 == null || !item2._0024vKC())
+				if (item2 == null || !item2._0024SLC())
 				{
 					continue;
 				}
 				bool flag = item2._0024Vm();
 				bool flag2 = item2._0024wm();
-				if ((_1 && (!flag | flag2)) || (!_1 && !flag2) || ((!_1 || !item2._0024Xm(battleActorBase._0024SFC())) && (_1 || !item2._0024Xm(_1._0024SFC()))) || item2.Priority >= num3)
+				if ((p2 && (!flag | flag2)) || (!p2 && !flag2) || ((!p2 || !item2._0024Xm(battleActorBase._0024oGC())) && (p2 || !item2._0024Xm(p1._0024oGC()))) || item2.Priority >= num3)
 				{
 					continue;
 				}
@@ -234,18 +236,18 @@ public class BattleActorCompSkill4Char(IBattleActorCompOwner _1) : BattleActorCo
 					num2 = int.MaxValue;
 				}
 				num3 = item2.Priority;
-				if (_1)
+				if (p2)
 				{
-					int num4 = Grid2D._0024afb(battleActorBase._0024lFC(), item._0024lFC());
+					int num4 = Grid2D._0024gFb(battleActorBase._0024GGC(), item._0024GGC());
 					if (num4 < num)
 					{
 						num = num4;
 						result = item2._0024al();
-						num2 = Grid2D._0024afb(item._0024lFC(), _1._0024lFC());
+						num2 = Grid2D._0024gFb(item._0024GGC(), p1._0024GGC());
 					}
 					else if (num4 == num)
 					{
-						int num5 = Grid2D._0024afb(item._0024lFC(), _1._0024lFC());
+						int num5 = Grid2D._0024gFb(item._0024GGC(), p1._0024GGC());
 						if (num5 < num2)
 						{
 							num2 = num5;
@@ -255,7 +257,7 @@ public class BattleActorCompSkill4Char(IBattleActorCompOwner _1) : BattleActorCo
 				}
 				else
 				{
-					int num6 = Grid2D._0024afb(_1._0024lFC(), item._0024lFC());
+					int num6 = Grid2D._0024gFb(p1._0024GGC(), item._0024GGC());
 					if (num6 < num2)
 					{
 						num2 = num6;
@@ -267,29 +269,29 @@ public class BattleActorCompSkill4Char(IBattleActorCompOwner _1) : BattleActorCo
 		return result;
 	}
 
-	public BattleActorChar _0024rX(BattleActorBase _1)
+	public BattleActorChar _0024TX(BattleActorBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
 		BattleActorChar result = null;
 		BattleActorBase battleActorBase = (BattleActorBase)m_owner;
-		foreach (BattleActorChar item in m_owner._0024qsC()._0024qUC())
+		foreach (BattleActorChar item in m_owner._0024OtC()._0024QVC())
 		{
-			if (!BattleTeamTypeRelationship._0024HyA(item._0024gFC(), battleActorBase._0024gFC()))
+			if (!BattleTeamTypeRelationship._0024BYA(item._0024BGC(), battleActorBase._0024BGC()))
 			{
 				continue;
 			}
-			foreach (ActorBufDamageByTargetLocationAfterOtherCastSkill item2 in item._0024ugC(_0024lL))
+			foreach (ActorBufDamageByTargetLocationAfterOtherCastSkill item2 in item._0024qhC(_0024LL))
 			{
 				if (item2 != null)
 				{
-					if (item == battleActorBase && !item2._0024glC())
+					if (item == battleActorBase && !item2._0024DmC())
 					{
 						break;
 					}
-					if (!item2._0024Ol() && !item2._0024pl() && !item2._0024Pl() && item2._0024cN(_1 as BattleActorChar))
+					if (!item2._0024Ol() && !item2._0024pl() && !item2._0024Pl() && item2._0024cN(p1 as BattleActorChar))
 					{
 						result = item;
 					}
@@ -299,12 +301,12 @@ public class BattleActorCompSkill4Char(IBattleActorCompOwner _1) : BattleActorCo
 		return result;
 	}
 
-	public CooperateAttackInfo _0024xIC()
+	public CooperateAttackInfo _0024tJC()
 	{
 		ActorBufCooperateAttack actorBufCooperateAttack = null;
-		foreach (ActorBufCooperateAttack item in m_compBufContainer._0024ugC(ActorSkillBase.CooperateAttackBufFuncTypes))
+		foreach (ActorBufCooperateAttack item in m_compBufContainer._0024qhC(ActorSkillBase.CooperateAttackBufFuncTypes))
 		{
-			if (item != null && item._0024vKC())
+			if (item != null && item._0024SLC())
 			{
 				actorBufCooperateAttack = item;
 				break;
@@ -317,166 +319,166 @@ public class BattleActorCompSkill4Char(IBattleActorCompOwner _1) : BattleActorCo
 		return null;
 	}
 
-	public BattleActorChar _0024XIC(BattleActorChar _1, ActorSkillBase _1, out ActorBufCooperateBase _1)
+	public BattleActorChar _0024TJC(BattleActorChar p1, ActorSkillBase p2, out ActorBufCooperateBase p3)
 	{
-		m_env._0024kfd(null);
+		m_env._0024mgd(null);
 		BattleActorChar battleActorChar = (BattleActorChar)m_owner;
-		if (_1 == null || battleActorChar == null)
+		if (p1 == null || battleActorChar == null)
 		{
-			_1 = null;
+			p3 = null;
 			return null;
 		}
-		if (_1._0024bGC(FightLogicFlag.FightLogicFlag_IgnoreProtect))
+		if (p1._0024xhC(FightLogicFlag.FightLogicFlag_IgnoreProtect))
 		{
-			_1 = null;
+			p3 = null;
 			return null;
 		}
-		if (battleActorChar._0024bGC(FightLogicFlag.FightLogicFlag_UnableToBeProtected))
+		if (battleActorChar._0024xhC(FightLogicFlag.FightLogicFlag_UnableToBeProtected))
 		{
-			_1 = null;
+			p3 = null;
 			return null;
 		}
-		BattleActorChar battleActorChar2 = _0024RX(_1, _1, out _1);
+		BattleActorChar battleActorChar2 = _0024uX(p1, p2, out p3);
 		if (battleActorChar2 == null)
 		{
-			battleActorChar2 = _0024sX<ActorBufCooperateDefend>(_1, _1, BufFuncType.BufFuncType_CooperateDefend, out _1);
+			battleActorChar2 = _0024UX<ActorBufCooperateDefend>(p1, p2, BufFuncType.BufFuncType_CooperateDefend, out p3);
 		}
 		if (battleActorChar2 == null)
 		{
-			_1 = null;
+			p3 = null;
 		}
 		return battleActorChar2;
 	}
 
-	protected BattleActorChar _0024RX(BattleActorChar _1, ActorSkillBase _1, out ActorBufCooperateBase _1)
+	protected BattleActorChar _0024uX(BattleActorChar p1, ActorSkillBase p2, out ActorBufCooperateBase p3)
 	{
 		BattleActorChar battleActorChar = (BattleActorChar)m_owner;
 		BattleActorChar battleActorChar2 = null;
-		_1 = null;
+		p3 = null;
 		int num = int.MaxValue;
 		int num2 = int.MaxValue;
-		foreach (ActorBufExclusiveCooperateDefend item in battleActorChar._0024sgC<ActorBufExclusiveCooperateDefend>(BufFuncType.BufFuncType_ExclusiveCooperateDefend))
+		foreach (ActorBufExclusiveCooperateDefend item in battleActorChar._0024ohC<ActorBufExclusiveCooperateDefend>(BufFuncType.BufFuncType_ExclusiveCooperateDefend))
 		{
-			if (!item._0024zkC() || !item._0024vKC() || !item._0024Ym(_1))
+			if (!item._0024WlC() || !item._0024SLC() || !item._0024Ym(p2))
 			{
 				continue;
 			}
 			BattleActorChar battleActorChar3 = item._0024bl();
-			if (battleActorChar3 != battleActorChar && BattleTeamTypeRelationship._0024HyA(battleActorChar3._0024gFC(), battleActorChar._0024gFC()) && !battleActorChar3._0024bGC(FightLogicFlag.FightLogicFlag_ProtectDisable) && item._0024Xm(battleActorChar3._0024SFC()) && battleActorChar3._0024kjC(battleActorChar._0024SFC()))
+			if (battleActorChar3 != battleActorChar && BattleTeamTypeRelationship._0024BYA(battleActorChar3._0024BGC(), battleActorChar._0024BGC()) && !battleActorChar3._0024xhC(FightLogicFlag.FightLogicFlag_ProtectDisable) && item._0024Xm(battleActorChar3._0024oGC()) && battleActorChar3._0024gkC(battleActorChar._0024oGC()))
 			{
-				int num3 = Grid2D._0024afb(battleActorChar._0024lFC(), battleActorChar3._0024lFC());
+				int num3 = Grid2D._0024gFb(battleActorChar._0024GGC(), battleActorChar3._0024GGC());
 				if (num3 < num)
 				{
 					num = num3;
 					battleActorChar2 = battleActorChar3;
-					_1 = item;
-					num2 = Grid2D._0024afb(battleActorChar3._0024lFC(), _1._0024lFC());
+					p3 = item;
+					num2 = Grid2D._0024gFb(battleActorChar3._0024GGC(), p1._0024GGC());
 				}
-				else if (num3 == num && Grid2D._0024afb(battleActorChar3._0024lFC(), _1._0024lFC()) < num2)
+				else if (num3 == num && Grid2D._0024gFb(battleActorChar3._0024GGC(), p1._0024GGC()) < num2)
 				{
 					battleActorChar2 = battleActorChar3;
-					_1 = item;
+					p3 = item;
 				}
 			}
 		}
-		if (battleActorChar2 != null && _1 != null)
+		if (battleActorChar2 != null && p3 != null)
 		{
-			m_env._0024kfd(battleActorChar2);
+			m_env._0024mgd(battleActorChar2);
 			return battleActorChar2;
 		}
 		return null;
 	}
 
-	protected BattleActorChar _0024sX<T>(BattleActorChar _1, ActorSkillBase _1, BufFuncType _1, out ActorBufCooperateBase _1) where T : ActorBufBase
+	protected BattleActorChar _0024UX<T>(BattleActorChar p1, ActorSkillBase p2, BufFuncType p3, out ActorBufCooperateBase p4) where T : ActorBufBase
 	{
 		BattleActorChar battleActorChar = (BattleActorChar)m_owner;
 		BattleActorChar battleActorChar2 = null;
-		_1 = null;
+		p4 = null;
 		int num = int.MaxValue;
 		int num2 = int.MaxValue;
-		foreach (BattleActorChar item in m_owner._0024qsC()._0024qUC())
+		foreach (BattleActorChar item in m_owner._0024OtC()._0024QVC())
 		{
-			if (item == null || item == battleActorChar || !BattleTeamTypeRelationship._0024HyA(item._0024gFC(), battleActorChar._0024gFC()) || item._0024bGC(FightLogicFlag.FightLogicFlag_ProtectDisable))
+			if (item == null || item == battleActorChar || !BattleTeamTypeRelationship._0024BYA(item._0024BGC(), battleActorChar._0024BGC()) || item._0024xhC(FightLogicFlag.FightLogicFlag_ProtectDisable))
 			{
 				continue;
 			}
-			foreach (T item2 in item._0024sgC<T>(_1))
+			foreach (T item2 in item._0024ohC<T>(p3))
 			{
-				if (item2._0024zkC() && item2 is ActorBufCooperateDefend actorBufCooperateDefend && actorBufCooperateDefend._0024vKC() && actorBufCooperateDefend._0024Ym(_1) && actorBufCooperateDefend._0024Xm(battleActorChar._0024SFC()) && item._0024kjC(battleActorChar._0024SFC()))
+				if (item2._0024WlC() && item2 is ActorBufCooperateDefend actorBufCooperateDefend && actorBufCooperateDefend._0024SLC() && actorBufCooperateDefend._0024Ym(p2) && actorBufCooperateDefend._0024Xm(battleActorChar._0024oGC()) && item._0024gkC(battleActorChar._0024oGC()))
 				{
-					int num3 = Grid2D._0024afb(battleActorChar._0024lFC(), item._0024lFC());
+					int num3 = Grid2D._0024gFb(battleActorChar._0024GGC(), item._0024GGC());
 					if (num3 < num)
 					{
 						num = num3;
 						battleActorChar2 = actorBufCooperateDefend._0024al();
-						_1 = actorBufCooperateDefend;
-						num2 = Grid2D._0024afb(item._0024lFC(), _1._0024lFC());
+						p4 = actorBufCooperateDefend;
+						num2 = Grid2D._0024gFb(item._0024GGC(), p1._0024GGC());
 					}
-					else if (num3 == num && Grid2D._0024afb(item._0024lFC(), _1._0024lFC()) < num2)
+					else if (num3 == num && Grid2D._0024gFb(item._0024GGC(), p1._0024GGC()) < num2)
 					{
 						battleActorChar2 = actorBufCooperateDefend._0024al();
-						_1 = actorBufCooperateDefend;
+						p4 = actorBufCooperateDefend;
 					}
 				}
 			}
 		}
-		if (battleActorChar2 != null && _1 != null)
+		if (battleActorChar2 != null && p4 != null)
 		{
-			m_env._0024kfd(battleActorChar2);
+			m_env._0024mgd(battleActorChar2);
 			return battleActorChar2;
 		}
 		return null;
 	}
 
-	public void _0024yIC(int _1)
+	public void _0024uJC(int p1)
 	{
-		int num = m_normalSkill._0024XsC();
-		if (num == _1)
+		int num = m_normalSkill._0024wtC();
+		if (num == p1)
 		{
 			return;
 		}
-		ActorSkillNormalAttackBase actorSkillNormalAttackBase = (m_normalSkill = ActorSkillFactory._0024xfA(_1, m_owner._0024usC()) as ActorSkillNormalAttackBase);
+		ActorSkillNormalAttackBase p2 = (m_normalSkill = ActorSkillFactory._0024CFA(p1, m_owner._0024StC()) as ActorSkillNormalAttackBase);
 		for (int i = 0; i < m_skills.Count; i++)
 		{
-			if (m_skills.get_Item(i)._0024XsC() == num)
+			if (m_skills.get_Item(i)._0024wtC() == num)
 			{
-				_0024hX(i, actorSkillNormalAttackBase);
+				_0024JX(i, p2);
 				break;
 			}
 		}
 	}
 
-	public ActorSkillNormalAttackBase _0024QIC()
+	public ActorSkillNormalAttackBase _0024MJC()
 	{
 		return m_normalSkill;
 	}
 
-	public List<BattleGridInfo4Select> _0024rIC(Grid2D _1)
+	public List<BattleGridInfo4Select> _0024nJC(Grid2D p1)
 	{
-		return _0024sIC(_1, m_normalSkill);
+		return _0024oJC(p1, m_normalSkill);
 	}
 
-	public List<BattleGridInfo4Attack> _0024RIC(Grid2D _1)
+	public List<BattleGridInfo4Attack> _0024NJC(Grid2D p1)
 	{
-		return _0024SIC(_1, m_normalSkill);
+		return _0024OJC(p1, m_normalSkill);
 	}
 
-	public List<BattleGridInfo4Select> _0024sIC(Grid2D _1, ActorSkillBase _1)
+	public List<BattleGridInfo4Select> _0024oJC(Grid2D p1, ActorSkillBase p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return EnumerableEmptyRefs.Empty4SelGridLst;
 		}
-		return _1._0024jtC(m_env._0024tEd(_1));
+		return p2._0024juC(m_env._0024vFd(p1));
 	}
 
-	public List<BattleGridInfo4Attack> _0024SIC(Grid2D _1, ActorSkillBase _1)
+	public List<BattleGridInfo4Attack> _0024OJC(Grid2D p1, ActorSkillBase p2)
 	{
 		List<BattleGridInfo4Attack> allAttackGrids = m_allAttackGrids;
 		allAttackGrids.Clear();
-		foreach (BattleGridInfo4Select item in _0024sIC(_1, _1))
+		foreach (BattleGridInfo4Select item in _0024oJC(p1, p2))
 		{
-			foreach (BattleGridInfo4Attack item2 in _1._0024HSC(item.m_battleGrid))
+			foreach (BattleGridInfo4Attack item2 in p2._0024gTC(item.m_battleGrid))
 			{
 				if (!allAttackGrids.Contains(item2))
 				{
@@ -487,39 +489,39 @@ public class BattleActorCompSkill4Char(IBattleActorCompOwner _1) : BattleActorCo
 		return allAttackGrids;
 	}
 
-	public override ActorSkillBase _0024thC(int _1)
+	public override ActorSkillBase _0024piC(int p1)
 	{
-		if (m_normalSkill != null && _1 == m_normalSkill._0024XsC())
+		if (m_normalSkill != null && p1 == m_normalSkill._0024wtC())
 		{
 			return m_normalSkill;
 		}
-		return base._0024thC(_1);
+		return base._0024piC(p1);
 	}
 
-	public override bool _0024sqC()
+	public override bool _0024QrC()
 	{
-		return m_compBufContainer._0024zPC();
+		return m_compBufContainer._0024XQC();
 	}
 
-	public bool _0024fQC(int _1, ref Grid2D _1)
+	public bool _0024DRC(int p1, ref Grid2D p2)
 	{
-		ActorSkillBase actorSkillBase = _0024thC(_1);
+		ActorSkillBase actorSkillBase = _0024piC(p1);
 		if (actorSkillBase == null)
 		{
 			return false;
 		}
-		if (_0024KL.ContainsForSkillFuncType(actorSkillBase._0024gCA()))
+		if (_0024lL.ContainsForSkillFuncType(actorSkillBase._0024lCA()))
 		{
 			return false;
 		}
-		foreach (ActorBufDirectionalChaos item in m_compBufContainer._0024RgC<ActorBufDirectionalChaos>(BufFuncType.BufFuncType_DirectionalChaos))
+		foreach (ActorBufDirectionalChaos item in m_compBufContainer._0024NhC<ActorBufDirectionalChaos>(BufFuncType.BufFuncType_DirectionalChaos))
 		{
 			if (!item._0024bo())
 			{
 				continue;
 			}
-			BattleGrid battleGrid = m_owner._0024ssC()._0024SFC();
-			List<BattleGridInfo4Select> list = actorSkillBase._0024jtC(battleGrid);
+			BattleGrid p3 = m_owner._0024QtC()._0024oGC();
+			List<BattleGridInfo4Select> list = actorSkillBase._0024juC(p3);
 			List<Grid2D> list2 = new List<Grid2D>();
 			foreach (BattleGridInfo4Select item2 in list)
 			{
@@ -530,26 +532,26 @@ public class BattleActorCompSkill4Char(IBattleActorCompOwner _1) : BattleActorCo
 			}
 			if (list2.Count > 0)
 			{
-				int index = m_owner._0024qsC()._0024Pfd(list2.Count);
-				Grid2D grid2D = _1;
-				_1 = list2.get_Item(index);
-				BattleGrid battleGrid2 = m_owner._0024qsC()._0024tEd(_1);
-				List<BattleGridInfo4Attack> list3 = actorSkillBase._0024HSC(battleGrid2);
-				m_owner._0024qsC()._0024hAb(_1, grid2D, (BattleActorBase)m_owner, actorSkillBase, list3);
+				int index = m_owner._0024OtC()._0024Rgd(list2.Count);
+				Grid2D p4 = p2;
+				p2 = list2.get_Item(index);
+				BattleGrid p5 = m_owner._0024OtC()._0024vFd(p2);
+				List<BattleGridInfo4Attack> p6 = actorSkillBase._0024gTC(p5);
+				m_owner._0024OtC()._0024mbb(p2, p4, (BattleActorBase)m_owner, actorSkillBase, p6);
 				return true;
 			}
 		}
 		return false;
 	}
 
-	public bool _0024FQC(int _1, ref Grid2D _1)
+	public bool _0024eRC(int p1, ref Grid2D p2)
 	{
-		ActorSkillBase actorSkillBase = _0024thC(_1);
+		ActorSkillBase actorSkillBase = _0024piC(p1);
 		if (actorSkillBase == null)
 		{
 			return false;
 		}
-		if (actorSkillBase._0024dEA() != SkillFormType.SkillFormType_Dir)
+		if (actorSkillBase._0024HEA() != SkillFormType.SkillFormType_Dir)
 		{
 			return false;
 		}
@@ -562,43 +564,43 @@ public class BattleActorCompSkill4Char(IBattleActorCompOwner _1) : BattleActorCo
 		{
 			return false;
 		}
-		Grid2D grid2D = battleActorChar._0024lFC();
-		Grid2D? grid2D2 = battleActorChar._0024mFC(_1)._0024gf();
-		if (!grid2D2.HasValue)
+		Grid2D p3 = battleActorChar._0024GGC();
+		Grid2D? grid2D = battleActorChar._0024HGC(p2)._0024gf();
+		if (!grid2D.HasValue)
 		{
 			return false;
 		}
-		_1 = Grid2D._0024efb(grid2D, grid2D2.Value);
+		p2 = Grid2D._0024kFb(p3, grid2D.Value);
 		return true;
 	}
 
-	public override int _0024jhC()
+	public override int _0024fiC()
 	{
 		if (m_normalSkill != null)
 		{
-			return m_normalSkill._0024XsC();
+			return m_normalSkill._0024wtC();
 		}
-		return base._0024jhC();
+		return base._0024fiC();
 	}
 
-	public override void _0024hHC()
+	public override void _0024dIC()
 	{
-		base._0024hHC();
-		m_useableSkills.Add(_0024QIC());
+		base._0024dIC();
+		m_useableSkills.Add(_0024MJC());
 	}
 
-	protected override void _0024tqC(ISkill _1, ISkill _1)
+	protected override void _0024RrC(ISkill p1, ISkill p2)
 	{
-		if (_1 == m_normalSkill)
+		if (p1 == m_normalSkill)
 		{
-			if (!(_1 is ActorSkillNormalAttackBase))
+			if (!(p2 is ActorSkillNormalAttackBase))
 			{
-				DebugUtility._0024rdb("BattleActorCompSkill4Char::OnSkillSwap srcSkill:{0} is normal, but destSkill:{1} is not", _1._0024XsC(), _1._0024XsC());
+				DebugUtility._0024WDb("BattleActorCompSkill4Char::OnSkillSwap srcSkill:{0} is normal, but destSkill:{1} is not", p1._0024wtC(), p2._0024wtC());
 				return;
 			}
-			m_normalSkill = _1 as ActorSkillNormalAttackBase;
+			m_normalSkill = p2 as ActorSkillNormalAttackBase;
 		}
-		_1._0024fSC(_1);
-		base._0024tqC(_1, _1);
+		p1._0024DTC(p2);
+		base._0024RrC(p1, p2);
 	}
 }

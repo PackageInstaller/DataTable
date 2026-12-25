@@ -25,11 +25,11 @@ public class OnHitProcessClip : ActionProcessClip
 		if (!isHandledBefore)
 		{
 			DamageInfo damageInfo = actionProcessOnHit.m_damageInfo;
-			int num = actionProcessOnHit.m_owner._0024AFC();
+			int num = actionProcessOnHit.m_owner._0024wgC();
 			BattleActorInfoManager.Instance.UpdateActorHp(num, -damageInfo.m_damage, -damageInfo.m_shieldDamage);
 			if (damageInfo.m_damage != 0 || damageInfo.m_shieldDamage != 0)
 			{
-				Singleton<EventManager>.Instance._0024VNb(EventID.UpdateSceneActorBloodValue, num);
+				Singleton<EventManager>.Instance._0024BOb(EventID.UpdateSceneActorBloodValue, num);
 			}
 			if (!isInstant)
 			{
@@ -39,23 +39,23 @@ public class OnHitProcessClip : ActionProcessClip
 					MotionParams valueSafely = battleSceneActor.CharacterMotionParams.m_onHitActs.GetValueSafely(0);
 					if (valueSafely != null && valueSafely.m_anmationClip != null)
 					{
-						battleSceneActor.PlayDummyAnimation(valueSafely.m_anmationClip.name, _1: false, 0f, EDummyReturnType.Blend);
+						battleSceneActor.PlayDummyAnimation(valueSafely.m_anmationClip.name, p2: false, 0f, EDummyReturnType.Blend);
 					}
 				}
 			}
 		}
 		if (isInstant)
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.UpdateSceneActorBloodState, actionProcessOnHit.m_owner._0024AFC());
+			Singleton<EventManager>.Instance._0024BOb(EventID.UpdateSceneActorBloodState, actionProcessOnHit.m_owner._0024wgC());
 			End();
 			return;
 		}
 		if (skillId <= 0 || !isHandledBefore)
 		{
-			int actorId = actionProcessOnHit.m_owner._0024AFC();
+			int actorId = actionProcessOnHit.m_owner._0024wgC();
 			int value = -actionProcessOnHit.m_damageInfo.m_showDamage;
 			bool isCritical = (actionProcessOnHit.m_damageInfo.m_damageFlag & 1) != 0;
-			ActorDamageParam actorDamageParam = new ActorDamageParam
+			ActorDamageParam p = new ActorDamageParam
 			{
 				m_actorId = actorId,
 				m_value = value,
@@ -63,16 +63,16 @@ public class OnHitProcessClip : ActionProcessClip
 				m_restraint = ((actionProcessOnHit.m_damageInfo.m_damgeType != DamageInfo.DamageType.Absolute) ? actionProcessOnHit.m_damageInfo.m_signRestraint : 0),
 				m_isCritical = isCritical
 			};
-			Singleton<EventManager>.Instance._0024VNb(EventID.SceneBloodValueChange, actorDamageParam);
+			Singleton<EventManager>.Instance._0024BOb(EventID.SceneBloodValueChange, p);
 		}
 		if (skipWaitPerformance)
 		{
-			Singleton<EventManager>.Instance._0024wNb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcessOnHit, null);
+			Singleton<EventManager>.Instance._0024cOb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcessOnHit, null);
 			End();
 		}
 		else
 		{
-			Singleton<EventManager>.Instance._0024wNb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcessOnHit, End);
+			Singleton<EventManager>.Instance._0024cOb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcessOnHit, End);
 		}
 	}
 

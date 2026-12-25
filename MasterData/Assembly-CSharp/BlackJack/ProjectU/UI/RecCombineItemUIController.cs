@@ -32,9 +32,9 @@ public class RecCombineItemUIController : UIControllerBase
 	[AutoBind("./NameText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_heroName;
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		bool flag = configDataCharacterInfo != null;
 		m_emptyImg.SetActiveSafely(!flag);
 		m_rareImg.SetActiveSafely(flag);
@@ -46,13 +46,13 @@ public class RecCombineItemUIController : UIControllerBase
 		{
 			return;
 		}
-		m_heroName.SetTextSafely(ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey));
-		UIUtility.SetCircleRarityImgByCharId(_1, configDataCharacterInfo.Rarity, m_rareImg);
-		UIUtility.SetHeadIcon(m_headImg, _1);
-		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
+		m_heroName.SetTextSafely(ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey));
+		UIUtility.SetCircleRarityImgByCharId(p1, configDataCharacterInfo.Rarity, m_rareImg);
+		UIUtility.SetHeadIcon(m_headImg, p1);
+		ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1);
 		m_haveImg.SetActiveSafely(staticActor != null);
-		int battleAssistByCharId = CharacterUtil.GetBattleAssistByCharId(_1);
+		int battleAssistByCharId = CharacterUtil.GetBattleAssistByCharId(p1);
 		bool flag2 = battleAssistByCharId != 0;
 		m_battleAssistImg.SetActiveSafely(flag2);
 		if (flag2)

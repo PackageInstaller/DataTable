@@ -72,14 +72,14 @@ public sealed class CliqueManualDataSectionNtf : IMessage<CliqueManualDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public CliqueManualDataSectionNtf(CliqueManualDataSectionNtf _1)
+	public CliqueManualDataSectionNtf(CliqueManualDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		UnlockMnaualIds_ = _1.UnlockMnaualIds_.Clone();
-		UnlockCharacterIds_ = _1.UnlockCharacterIds_.Clone();
-		UnlockMissionInfos_ = _1.UnlockMissionInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		UnlockMnaualIds_ = p1.UnlockMnaualIds_.Clone();
+		UnlockCharacterIds_ = p1.UnlockCharacterIds_.Clone();
+		UnlockMissionInfos_ = p1.UnlockMissionInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -89,39 +89,39 @@ public sealed class CliqueManualDataSectionNtf : IMessage<CliqueManualDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CliqueManualDataSectionNtf);
+		return Equals(p1 as CliqueManualDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CliqueManualDataSectionNtf _1)
+	public bool Equals(CliqueManualDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!UnlockMnaualIds_.Equals(_1.UnlockMnaualIds_))
+		if (!UnlockMnaualIds_.Equals(p1.UnlockMnaualIds_))
 		{
 			return false;
 		}
-		if (!UnlockCharacterIds_.Equals(_1.UnlockCharacterIds_))
+		if (!UnlockCharacterIds_.Equals(p1.UnlockCharacterIds_))
 		{
 			return false;
 		}
-		if (!UnlockMissionInfos_.Equals(_1.UnlockMissionInfos_))
+		if (!UnlockMissionInfos_.Equals(p1.UnlockMissionInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -149,19 +149,19 @@ public sealed class CliqueManualDataSectionNtf : IMessage<CliqueManualDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Version);
 		}
-		UnlockMnaualIds_.WriteTo(_1, _repeated_UnlockMnaualIds_codec);
-		UnlockCharacterIds_.WriteTo(_1, _repeated_UnlockCharacterIds_codec);
-		UnlockMissionInfos_.WriteTo(_1, _repeated_UnlockMissionInfos_codec);
+		UnlockMnaualIds_.WriteTo(p1, _repeated_UnlockMnaualIds_codec);
+		UnlockCharacterIds_.WriteTo(p1, _repeated_UnlockCharacterIds_codec);
+		UnlockMissionInfos_.WriteTo(p1, _repeated_UnlockMissionInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -184,45 +184,45 @@ public sealed class CliqueManualDataSectionNtf : IMessage<CliqueManualDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CliqueManualDataSectionNtf _1)
+	public void MergeFrom(CliqueManualDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			UnlockMnaualIds_.Add(_1.UnlockMnaualIds_);
-			UnlockCharacterIds_.Add(_1.UnlockCharacterIds_);
-			UnlockMissionInfos_.Add(_1.UnlockMissionInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			UnlockMnaualIds_.Add(p1.UnlockMnaualIds_);
+			UnlockCharacterIds_.Add(p1.UnlockCharacterIds_);
+			UnlockMissionInfos_.Add(p1.UnlockMissionInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				UnlockMnaualIds_.AddEntriesFrom(_1, _repeated_UnlockMnaualIds_codec);
+				UnlockMnaualIds_.AddEntriesFrom(p1, _repeated_UnlockMnaualIds_codec);
 				break;
 			case 24u:
 			case 26u:
-				UnlockCharacterIds_.AddEntriesFrom(_1, _repeated_UnlockCharacterIds_codec);
+				UnlockCharacterIds_.AddEntriesFrom(p1, _repeated_UnlockCharacterIds_codec);
 				break;
 			case 34u:
-				UnlockMissionInfos_.AddEntriesFrom(_1, _repeated_UnlockMissionInfos_codec);
+				UnlockMissionInfos_.AddEntriesFrom(p1, _repeated_UnlockMissionInfos_codec);
 				break;
 			}
 		}

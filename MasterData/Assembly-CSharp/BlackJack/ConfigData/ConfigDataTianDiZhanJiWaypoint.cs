@@ -112,15 +112,15 @@ public sealed class ConfigDataTianDiZhanJiWaypoint : IMessage<ConfigDataTianDiZh
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTianDiZhanJiWaypoint(ConfigDataTianDiZhanJiWaypoint _1)
+	public ConfigDataTianDiZhanJiWaypoint(ConfigDataTianDiZhanJiWaypoint p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		WaypointType_ = _1.WaypointType_;
-		Npc_ = _1.Npc_;
-		SceneID_ = _1.SceneID_;
-		TransferToID_ = _1.TransferToID_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		WaypointType_ = p1.WaypointType_;
+		Npc_ = p1.Npc_;
+		SceneID_ = p1.SceneID_;
+		TransferToID_ = p1.TransferToID_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ConfigDataTianDiZhanJiWaypoint : IMessage<ConfigDataTianDiZh
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTianDiZhanJiWaypoint);
+		return Equals(p1 as ConfigDataTianDiZhanJiWaypoint);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTianDiZhanJiWaypoint _1)
+	public bool Equals(ConfigDataTianDiZhanJiWaypoint p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (WaypointType != _1.WaypointType)
+		if (WaypointType != p1.WaypointType)
 		{
 			return false;
 		}
-		if (Npc != _1.Npc)
+		if (Npc != p1.Npc)
 		{
 			return false;
 		}
-		if (SceneID != _1.SceneID)
+		if (SceneID != p1.SceneID)
 		{
 			return false;
 		}
-		if (TransferToID != _1.TransferToID)
+		if (TransferToID != p1.TransferToID)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ConfigDataTianDiZhanJiWaypoint : IMessage<ConfigDataTianDiZh
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (WaypointType != TianDiZhanJiWaypointTypeEnum.TianDiZhanJiWaypointTypeEnum_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)WaypointType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)WaypointType);
 		}
 		if (Npc.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Npc);
+			p1.WriteRawTag(34);
+			p1.WriteString(Npc);
 		}
 		if (SceneID != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SceneID);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SceneID);
 		}
 		if (TransferToID != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TransferToID);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TransferToID);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ConfigDataTianDiZhanJiWaypoint : IMessage<ConfigDataTianDiZh
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTianDiZhanJiWaypoint _1)
+	public void MergeFrom(ConfigDataTianDiZhanJiWaypoint p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.WaypointType != TianDiZhanJiWaypointTypeEnum.TianDiZhanJiWaypointTypeEnum_None)
+			if (p1.WaypointType != TianDiZhanJiWaypointTypeEnum.TianDiZhanJiWaypointTypeEnum_None)
 			{
-				WaypointType = _1.WaypointType;
+				WaypointType = p1.WaypointType;
 			}
-			if (_1.Npc.Length != 0)
+			if (p1.Npc.Length != 0)
 			{
-				Npc = _1.Npc;
+				Npc = p1.Npc;
 			}
-			if (_1.SceneID != 0)
+			if (p1.SceneID != 0)
 			{
-				SceneID = _1.SceneID;
+				SceneID = p1.SceneID;
 			}
-			if (_1.TransferToID != 0)
+			if (p1.TransferToID != 0)
 			{
-				TransferToID = _1.TransferToID;
+				TransferToID = p1.TransferToID;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				WaypointType_ = (TianDiZhanJiWaypointTypeEnum)_1.ReadEnum();
+				WaypointType_ = (TianDiZhanJiWaypointTypeEnum)p1.ReadEnum();
 				break;
 			case 34u:
-				Npc = string.Intern(_1.ReadString());
+				Npc = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				SceneID = _1.ReadInt32();
+				SceneID = p1.ReadInt32();
 				break;
 			case 48u:
-				TransferToID = _1.ReadInt32();
+				TransferToID = p1.ReadInt32();
 				break;
 			}
 		}

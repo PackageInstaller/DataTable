@@ -7,9 +7,9 @@ public sealed class FriendAidGetCharacterListNetTask : NetWorkTaskBase
 {
 	private bool m_isRefresh;
 
-	public FriendAidGetCharacterListNetTask(bool _1)
+	public FriendAidGetCharacterListNetTask(bool p1)
 	{
-		m_isRefresh = _1;
+		m_isRefresh = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,9 +36,9 @@ public sealed class FriendAidGetCharacterListNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendFriendAidGetCharacterListReq(m_isRefresh);
 	}
 
-	private void OnFriendAidGetCharacterListAck(int _1)
+	private void OnFriendAidGetCharacterListAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

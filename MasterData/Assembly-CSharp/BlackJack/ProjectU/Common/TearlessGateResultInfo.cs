@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateResultInfo
 {
 	[CompilerGenerated]
-	private TearlessGateResultType _0024QTA;
+	private TearlessGateResultType _0024JuA;
 
 	[CompilerGenerated]
-	private Grid2D _0024rTA;
+	private Grid2D _0024kuA;
 
 	public TearlessGateResultType ResultType
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024QTA;
+			return _0024JuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QTA = value;
+			_0024JuA = value;
 		}
 	}
 
@@ -29,19 +29,19 @@ public class TearlessGateResultInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rTA;
+			return _0024kuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rTA = value;
+			_0024kuA = value;
 		}
 	}
 
-	public TearlessGateResultInfo(TearlessGateResultType _1, Grid2D _1)
+	public TearlessGateResultInfo(TearlessGateResultType p1, Grid2D p2)
 	{
-		ResultType = _1;
-		Pos = _1;
+		ResultType = p1;
+		Pos = p2;
 	}
 
 	public override string ToString()

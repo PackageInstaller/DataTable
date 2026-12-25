@@ -34,9 +34,9 @@ public class EightDiagramUISceneController : UIControllerBase
 
 	public Camera CampCamera { get; private set; }
 
-	public void Init(ConfigDataEightDiagramEntryInfo _1)
+	public void Init(ConfigDataEightDiagramEntryInfo p1)
 	{
-		m_entryInfo = _1;
+		m_entryInfo = p1;
 		InitRoot();
 		if (mCameraCtrlObj != null)
 		{
@@ -81,21 +81,21 @@ public class EightDiagramUISceneController : UIControllerBase
 		}
 	}
 
-	public void AdjustActorPos(List<EightDiagramEntryBtnUICtrl> _1)
+	public void AdjustActorPos(List<EightDiagramEntryBtnUICtrl> p1)
 	{
 		if (m_actors.Count == 0)
 		{
 			return;
 		}
-		Camera componentInParent = _1.get_Item(0).GetComponentInParent<Camera>();
+		Camera componentInParent = p1.get_Item(0).GetComponentInParent<Camera>();
 		if (componentInParent == null)
 		{
 			Debug.LogError("in the AdjustActorPos , get camera error !");
 			return;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			GameObject gameObject = _1.get_Item(i).gameObject;
+			GameObject gameObject = p1.get_Item(i).gameObject;
 			EightDiagramActor valueSafely = m_actors.GetValueSafely(i);
 			Vector3 position = componentInParent.WorldToScreenPoint(gameObject.transform.position);
 			Vector3 vector = CampCamera.ScreenToWorldPoint(position);

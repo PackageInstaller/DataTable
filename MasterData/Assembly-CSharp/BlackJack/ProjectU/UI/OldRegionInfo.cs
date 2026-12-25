@@ -12,7 +12,7 @@ public class OldRegionInfo : UnchartedDailyGroupItemInfo
 
 	public override int id => config.ID;
 
-	public override string name => ConfigDataUtils._0024MGb(config.NameStrKey);
+	public override string name => ConfigDataUtils._0024Shb(config.NameStrKey);
 
 	public override int level => config.MonsterLevel;
 
@@ -30,12 +30,12 @@ public class OldRegionInfo : UnchartedDailyGroupItemInfo
 
 	public override int raidBuffId => 0;
 
-	public void Init(ConfigDataOldRegionLevelInfo _1)
+	public void Init(ConfigDataOldRegionLevelInfo p1)
 	{
-		config = _1;
+		config = p1;
 	}
 
-	public override void UpdateState(List<int> _1)
+	public override void UpdateState(List<int> p1)
 	{
 		isOpened = OldRegionUtils.IsRegionTeamOpen();
 		isUnlocked = true;

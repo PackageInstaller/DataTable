@@ -26,37 +26,37 @@ public sealed class CharacterSingleEnhantUIController : UIControllerBase
 	[AutoBind("./QualityImage", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_qualityImage;
 
-	public void ShowView(ConfigDataEnchantmentScrollInfo _1)
+	public void ShowView(ConfigDataEnchantmentScrollInfo p1)
 	{
-		m_enchantmentScrollInfo = _1;
+		m_enchantmentScrollInfo = p1;
 		CommonUIStateController component = m_enhantBtn.GetComponent<CommonUIStateController>();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			component.SetToUIStateExtra("Empty");
 			m_qualityImage.SetToUIStateExtra("N");
-			m_qualityImage.SetActiveSafely(_1: false);
+			m_qualityImage.SetActiveSafely(p2: false);
 			return;
 		}
 		component.SetToUIStateExtra("Equip");
-		m_iconImage.sprite = AssetUtility.GetSprite(_1.Icon);
-		Rarity rarity = _1.Rarity;
-		string text = "N";
+		m_iconImage.sprite = AssetUtility.GetSprite(p1.Icon);
+		Rarity rarity = p1.Rarity;
+		string p2 = "N";
 		switch (rarity)
 		{
 		case Rarity.Rarity_N:
-			text = "N";
+			p2 = "N";
 			break;
 		case Rarity.Rarity_R:
-			text = "R";
+			p2 = "R";
 			break;
 		case Rarity.Rarity_SR:
-			text = "SR";
+			p2 = "SR";
 			break;
 		case Rarity.Rarity_SSR:
-			text = "SSR";
+			p2 = "SSR";
 			break;
 		}
-		m_qualityImage.SetToUIStateExtra(text);
+		m_qualityImage.SetToUIStateExtra(p2);
 	}
 
 	protected override void OnBindFiledsCompleted()

@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenActiveTaskInfo
 {
 	[CompilerGenerated]
-	private DateTime _0024bSA;
+	private DateTime _0024uSA;
 
 	[CompilerGenerated]
-	private int _0024BSA;
+	private int _0024USA;
 
 	public DateTime GetActiveTaskTime
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024bSA;
+			return _0024uSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bSA = value;
+			_0024uSA = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class SouShenActiveTaskInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BSA;
+			return _0024USA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BSA = value;
+			_0024USA = value;
 		}
 	}
 
@@ -45,7 +45,7 @@ public class SouShenActiveTaskInfo
 		ActiveNumWhenGetReward = 0;
 	}
 
-	public bool _0024Fmb()
+	public bool _0024LMb()
 	{
 		return GetActiveTaskTime != DateTime.MinValue;
 	}

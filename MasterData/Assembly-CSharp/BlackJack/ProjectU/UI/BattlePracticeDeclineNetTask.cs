@@ -26,9 +26,9 @@ public class BattlePracticeDeclineNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendArenaBattleDeclineReq();
 	}
 
-	protected void OnBattlePracticeDeclineAck(int _1)
+	protected void OnBattlePracticeDeclineAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

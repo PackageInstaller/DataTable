@@ -9,10 +9,10 @@ public class ExecuteDeadActorProcessClip : ProcessClip
 
 	private bool m_hasDeadActor;
 
-	public static ExecuteDeadActorProcessClip Create(bool _1 = false)
+	public static ExecuteDeadActorProcessClip Create(bool p1 = false)
 	{
 		ExecuteDeadActorProcessClip executeDeadActorProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<ExecuteDeadActorProcessClip>();
-		executeDeadActorProcessClip.m_needClear = _1;
+		executeDeadActorProcessClip.m_needClear = p1;
 		return executeDeadActorProcessClip;
 	}
 
@@ -26,14 +26,14 @@ public class ExecuteDeadActorProcessClip : ProcessClip
 		m_hasDeadActor = BattleSceneActorManager.Instance.ExecuteDeadList(isInstant, out var _);
 		if (m_needClear)
 		{
-			BattleSceneActorManager.Instance.ClearDeadList(_1: false);
+			BattleSceneActorManager.Instance.ClearDeadList(p1: false);
 		}
 		CheckAndEnd();
 	}
 
-	protected override void OnUpdate(float _1)
+	protected override void OnUpdate(float p1)
 	{
-		base.OnUpdate(_1);
+		base.OnUpdate(p1);
 		CheckAndEnd();
 	}
 

@@ -30,13 +30,13 @@ public class UnLockHintUIController : UIControllerBase
 		m_itemPool.Setup(ConditionItem, ConditionGroup);
 	}
 
-	public void UpdatView(List<UnLockHintInfo> _1)
+	public void UpdatView(List<UnLockHintInfo> p1)
 	{
 		GameObjectUtility.SetGameObjectChildrenActiveCount(ConditionGroup, 0);
-		bool _2 = false;
-		foreach (UnLockHintInfo item in _1)
+		bool p2 = false;
+		foreach (UnLockHintInfo item in p1)
 		{
-			GameObject gameObject = m_itemPool.Allocate(out _2);
+			GameObject gameObject = m_itemPool.Allocate(out p2);
 			gameObject.GetComponent<CommonUIStateController>().SetToUIStateExtra(item.isUnlock ? "Unlock" : "Lock");
 			gameObject.GetComponent<Text>().text = item.strHint;
 		}
@@ -44,7 +44,7 @@ public class UnLockHintUIController : UIControllerBase
 
 	public UIProcess CreateUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(StateCtrl, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(StateCtrl, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 }

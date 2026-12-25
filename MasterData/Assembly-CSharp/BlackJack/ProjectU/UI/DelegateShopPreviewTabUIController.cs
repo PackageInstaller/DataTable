@@ -31,25 +31,25 @@ public class DelegateShopPreviewTabUIController : ToggleUIController
 		m_btn.onClick.AddListener(OnClicked);
 	}
 
-	public void UpdateView(DelegateDistrictInfo _1)
+	public void UpdateView(DelegateDistrictInfo p1)
 	{
-		m_textLight.text = _1.configInfo.Name;
-		m_textGrey.text = _1.configInfo.Name;
+		m_textLight.text = p1.configInfo.Name;
+		m_textGrey.text = p1.configInfo.Name;
 	}
 
-	protected override void OnToggleViewChanged(bool _1)
+	protected override void OnToggleViewChanged(bool p1)
 	{
-		SetState((!_1) ? EState.Off : EState.On);
+		SetState((!p1) ? EState.Off : EState.On);
 	}
 
-	public void SetState(EState _1, bool _1 = false, bool _1 = true, Action<bool> _1 = null)
+	public void SetState(EState p1, bool p2 = false, bool p3 = true, Action<bool> p4 = null)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(GetStateName(_1), _1, _1, _1);
+		m_mainStateCtrl.SetToUIStateExtra(GetStateName(p1), p2, p3, p4);
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.On => "Light", 
 			EState.Off => "Grey", 

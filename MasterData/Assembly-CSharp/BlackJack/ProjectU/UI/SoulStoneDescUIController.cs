@@ -28,24 +28,24 @@ public class SoulStoneDescUIController : UIControllerBase
 		m_bgButton.onClick.AddListener(HidePanel);
 	}
 
-	public void ShowSoulStoneDesc(SoulItemInfo _1)
+	public void ShowSoulStoneDesc(SoulItemInfo p1)
 	{
 		if (!m_isPanelShow)
 		{
-			m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: false, delegate
+			m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: false, (bool flag) =>
 			{
 				m_isPanelShow = true;
 			});
 		}
 		m_mainInfoCtrl.m_curActor = null;
-		m_mainInfoCtrl.ShowSoulTipDesc(_1, false, false);
+		m_mainInfoCtrl.ShowSoulTipDesc(p1, p2: false, p3: false);
 	}
 
 	public void HidePanel()
 	{
 		if (m_isPanelShow)
 		{
-			m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 			{
 				m_isPanelShow = false;
 			});

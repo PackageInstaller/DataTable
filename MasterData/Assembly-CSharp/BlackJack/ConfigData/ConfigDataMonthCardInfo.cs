@@ -130,7 +130,7 @@ public sealed class ConfigDataMonthCardInfo : IMessage<ConfigDataMonthCardInfo>,
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string SimpleDescStrKey
@@ -145,7 +145,7 @@ public sealed class ConfigDataMonthCardInfo : IMessage<ConfigDataMonthCardInfo>,
 		}
 	}
 
-	public string SimpleDesc => ConfigDataUtils._0024MGb(SimpleDescStrKey);
+	public string SimpleDesc => ConfigDataUtils._0024Shb(SimpleDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMonthCardInfo()
@@ -153,18 +153,18 @@ public sealed class ConfigDataMonthCardInfo : IMessage<ConfigDataMonthCardInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMonthCardInfo(ConfigDataMonthCardInfo _1)
+	public ConfigDataMonthCardInfo(ConfigDataMonthCardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		NeedItems_ = _1.NeedItems_.Clone();
-		DailyMissionId_ = _1.DailyMissionId_;
-		EffectInfoList_ = _1.EffectInfoList_.Clone();
-		Spine_ = _1.Spine_;
-		DescStrKey_ = _1.DescStrKey_;
-		SimpleDescStrKey_ = _1.SimpleDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		NeedItems_ = p1.NeedItems_.Clone();
+		DailyMissionId_ = p1.DailyMissionId_;
+		EffectInfoList_ = p1.EffectInfoList_.Clone();
+		Spine_ = p1.Spine_;
+		DescStrKey_ = p1.DescStrKey_;
+		SimpleDescStrKey_ = p1.SimpleDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -174,55 +174,55 @@ public sealed class ConfigDataMonthCardInfo : IMessage<ConfigDataMonthCardInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMonthCardInfo);
+		return Equals(p1 as ConfigDataMonthCardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMonthCardInfo _1)
+	public bool Equals(ConfigDataMonthCardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (!NeedItems_.Equals(_1.NeedItems_))
+		if (!NeedItems_.Equals(p1.NeedItems_))
 		{
 			return false;
 		}
-		if (DailyMissionId != _1.DailyMissionId)
+		if (DailyMissionId != p1.DailyMissionId)
 		{
 			return false;
 		}
-		if (!EffectInfoList_.Equals(_1.EffectInfoList_))
+		if (!EffectInfoList_.Equals(p1.EffectInfoList_))
 		{
 			return false;
 		}
-		if (Spine != _1.Spine)
+		if (Spine != p1.Spine)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (SimpleDescStrKey != _1.SimpleDescStrKey)
+		if (SimpleDescStrKey != p1.SimpleDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -269,43 +269,43 @@ public sealed class ConfigDataMonthCardInfo : IMessage<ConfigDataMonthCardInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
-		NeedItems_.WriteTo(_1, _repeated_NeedItems_codec);
+		NeedItems_.WriteTo(p1, _repeated_NeedItems_codec);
 		if (DailyMissionId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DailyMissionId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DailyMissionId);
 		}
-		EffectInfoList_.WriteTo(_1, _repeated_EffectInfoList_codec);
+		EffectInfoList_.WriteTo(p1, _repeated_EffectInfoList_codec);
 		if (Spine.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(Spine);
+			p1.WriteRawTag(58);
+			p1.WriteString(Spine);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(DescStrKey);
 		}
 		if (SimpleDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(SimpleDescStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(SimpleDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -347,24 +347,24 @@ public sealed class ConfigDataMonthCardInfo : IMessage<ConfigDataMonthCardInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMonthCardInfo _1)
+	public void MergeFrom(ConfigDataMonthCardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Name.Length != 0)
+		if (p1.Name.Length != 0)
 		{
-			Name = _1.Name;
+			Name = p1.Name;
 		}
 		if (NeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			NeedItems_ = CommonFields.TempItemInfos;
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 			if (NeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -376,16 +376,16 @@ public sealed class ConfigDataMonthCardInfo : IMessage<ConfigDataMonthCardInfo>,
 		}
 		else
 		{
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 		}
-		if (_1.DailyMissionId != 0)
+		if (p1.DailyMissionId != 0)
 		{
-			DailyMissionId = _1.DailyMissionId;
+			DailyMissionId = p1.DailyMissionId;
 		}
 		if (EffectInfoList_ == CommonFields.DefaultMonthCardEffectInfos)
 		{
 			EffectInfoList_ = CommonFields.TempMonthCardEffectInfos;
-			EffectInfoList_.Add(_1.EffectInfoList_);
+			EffectInfoList_.Add(p1.EffectInfoList_);
 			if (EffectInfoList_.Count != 0)
 			{
 				CommonFields.TempMonthCardEffectInfos = new RepeatedField<MonthCardEffectInfo>();
@@ -397,45 +397,45 @@ public sealed class ConfigDataMonthCardInfo : IMessage<ConfigDataMonthCardInfo>,
 		}
 		else
 		{
-			EffectInfoList_.Add(_1.EffectInfoList_);
+			EffectInfoList_.Add(p1.EffectInfoList_);
 		}
-		if (_1.Spine.Length != 0)
+		if (p1.Spine.Length != 0)
 		{
-			Spine = _1.Spine;
+			Spine = p1.Spine;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.SimpleDescStrKey.Length != 0)
+		if (p1.SimpleDescStrKey.Length != 0)
 		{
-			SimpleDescStrKey = _1.SimpleDescStrKey;
+			SimpleDescStrKey = p1.SimpleDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 34u:
 				if (NeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					NeedItems_ = CommonFields.TempItemInfos;
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 					if (NeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -447,17 +447,17 @@ public sealed class ConfigDataMonthCardInfo : IMessage<ConfigDataMonthCardInfo>,
 				}
 				else
 				{
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 				}
 				break;
 			case 40u:
-				DailyMissionId = _1.ReadInt32();
+				DailyMissionId = p1.ReadInt32();
 				break;
 			case 50u:
 				if (EffectInfoList_ == CommonFields.DefaultMonthCardEffectInfos)
 				{
 					EffectInfoList_ = CommonFields.TempMonthCardEffectInfos;
-					EffectInfoList_.AddEntriesFrom(_1, _repeated_EffectInfoList_codec);
+					EffectInfoList_.AddEntriesFrom(p1, _repeated_EffectInfoList_codec);
 					if (EffectInfoList_.Count != 0)
 					{
 						CommonFields.TempMonthCardEffectInfos = new RepeatedField<MonthCardEffectInfo>();
@@ -469,17 +469,17 @@ public sealed class ConfigDataMonthCardInfo : IMessage<ConfigDataMonthCardInfo>,
 				}
 				else
 				{
-					EffectInfoList_.AddEntriesFrom(_1, _repeated_EffectInfoList_codec);
+					EffectInfoList_.AddEntriesFrom(p1, _repeated_EffectInfoList_codec);
 				}
 				break;
 			case 58u:
-				Spine = string.Intern(_1.ReadString());
+				Spine = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				SimpleDescStrKey = string.Intern(_1.ReadString());
+				SimpleDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

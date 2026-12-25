@@ -34,17 +34,17 @@ public class ComposeLianHuaSuccessUIController : UIControllerBase
 	[AutoBind("./ClickButton", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_composeSuccessCloseButton;
 
-	public void ShowComposeSuccess(List<BagItem> _1)
+	public void ShowComposeSuccess(List<BagItem> p1)
 	{
-		if (_1.Count <= 0)
+		if (p1.Count <= 0)
 		{
 			return;
 		}
-		BagItem bagItem = _1.get_Item(0);
+		BagItem bagItem = p1.get_Item(0);
 		m_composeSuccessStateCtrl.SetToUIStateExtra("Show");
-		m_weaponImage.SetActiveSafely(_1: false);
+		m_weaponImage.SetActiveSafely(p2: false);
 		int num = 0;
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p1)
 		{
 			num += item.m_count;
 		}
@@ -54,14 +54,14 @@ public class ComposeLianHuaSuccessUIController : UIControllerBase
 		m_composeSuccessItemText.text = UIUtility.GetItemName(bagItem.m_itemId, bagItem.m_type);
 	}
 
-	public void ShowWeaponSuccess(StaticActor _1, Action _1 = null)
+	public void ShowWeaponSuccess(StaticActor p1, Action p2 = null)
 	{
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024siC();
-		m_weaponSueecssEndAction = _1;
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = p1._0024ojC();
+		m_weaponSueecssEndAction = p2;
 		m_composeSuccessStateCtrl.SetToUIStateExtra("Show");
-		m_rewardItemCtrl.SetActiveSafely(_1: false);
-		m_weaponImage.SetActiveSafely(_1: true);
-		m_composeSuccessItemText.text = ConfigDataUtils._0024MGb(configDataWeaponGradeInfo.NameStrKey);
+		m_rewardItemCtrl.SetActiveSafely(p2: false);
+		m_weaponImage.SetActiveSafely(p2: true);
+		m_composeSuccessItemText.text = ConfigDataUtils._0024Shb(configDataWeaponGradeInfo.NameStrKey);
 		if (!string.IsNullOrEmpty(configDataWeaponGradeInfo.Image))
 		{
 			m_weaponImage.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Image);
@@ -71,8 +71,8 @@ public class ComposeLianHuaSuccessUIController : UIControllerBase
 	private void OnComposeSuccessCloseCb()
 	{
 		m_composeSuccessStateCtrl.SetToUIStateExtra("Close");
-		m_rewardItemCtrl.SetActiveSafely(_1: false);
-		m_weaponImage.SetActiveSafely(_1: false);
+		m_rewardItemCtrl.SetActiveSafely(p2: false);
+		m_weaponImage.SetActiveSafely(p2: false);
 		if (m_weaponSueecssEndAction != null)
 		{
 			m_weaponSueecssEndAction();
@@ -87,6 +87,6 @@ public class ComposeLianHuaSuccessUIController : UIControllerBase
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath));
 		gameObject.transform.SetParent(m_composeSuccessItemDummy.transform, worldPositionStays: false);
 		m_rewardItemCtrl = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
-		m_weaponImage.SetActiveSafely(_1: false);
+		m_weaponImage.SetActiveSafely(p2: false);
 	}
 }

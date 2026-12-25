@@ -49,11 +49,11 @@ public static class WorldMapUtil
 		}
 	}
 
-	public static string GetWayPointResByType(WayPointType _1, int _1 = 0)
+	public static string GetWayPointResByType(WayPointType p1, int p2 = 0)
 	{
-		if (_1 == WayPointType.WayPointType_Event || _1 == WayPointType.WayPointType_Fortuitous || _1 == WayPointType.WayPointType_Mirror)
+		if (p1 == WayPointType.WayPointType_Event || p1 == WayPointType.WayPointType_Fortuitous || p1 == WayPointType.WayPointType_Mirror)
 		{
-			ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(_1);
+			ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(p2);
 			if (configDataWorldMapInfo != null && configDataWorldMapInfo.Type == WorldMapType.WorldMapType_StrangeMaze)
 			{
 				return "Assets/GameProject/RuntimeAssets/Scenes/WorldMap/World/Prefab/SmallCity02.prefab";
@@ -63,13 +63,13 @@ public static class WorldMapUtil
 		return "Assets/GameProject/RuntimeAssets/Scenes/WorldMap/World/Prefab/EmptyCity.prefab";
 	}
 
-	public static string GetScenarioResByType(ConfigDataWorldMapInfo _1)
+	public static string GetScenarioResByType(ConfigDataWorldMapInfo p1)
 	{
-		if (_1.Type == WorldMapType.WorldMapType_XianJian)
+		if (p1.Type == WorldMapType.WorldMapType_XianJian)
 		{
 			return "Assets/GameProject/RuntimeAssets/Scenes/WorldMap/World/Prefab/MainGameIcon_01.prefab";
 		}
-		if (_1.Type == WorldMapType.WorldMapType_BaoQingTian)
+		if (p1.Type == WorldMapType.WorldMapType_BaoQingTian)
 		{
 			return "Assets/GameProject/RuntimeAssets/Scenes/WorldMap/BaoQingTianMap/BaoQingTianIcon_Goto.prefab";
 		}
@@ -88,8 +88,8 @@ public static class WorldMapUtil
 		{
 			return null;
 		}
-		int num = playerContext.GamePlayer._0024kDD();
-		return ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(num);
+		int p = playerContext.GamePlayer._0024mED();
+		return ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(p);
 	}
 
 	public static bool IsCurMapWorldMap()
@@ -102,20 +102,20 @@ public static class WorldMapUtil
 		return false;
 	}
 
-	public static bool IsWorldMapByType(WorldMapType _1)
+	public static bool IsWorldMapByType(WorldMapType p1)
 	{
-		if (_1 != WorldMapType.WorldMapType_Normal && _1 != WorldMapType.WorldMapType_Ghostdom)
+		if (p1 != WorldMapType.WorldMapType_Normal && p1 != WorldMapType.WorldMapType_Ghostdom)
 		{
-			return _1 == WorldMapType.WorldMapType_NewNormal;
+			return p1 == WorldMapType.WorldMapType_NewNormal;
 		}
 		return true;
 	}
 
-	public static int GetWorldMapIdByType(WorldMapType _1)
+	public static int GetWorldMapIdByType(WorldMapType p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataWorldMapInfo> item in ConfigDataLoader.Instance.GetAllConfigDataWorldMapInfo())
 		{
-			if (item.Value.Type == _1)
+			if (item.Value.Type == p1)
 			{
 				return item.Value.ID;
 			}
@@ -123,9 +123,9 @@ public static class WorldMapUtil
 		return 0;
 	}
 
-	public static ConfigDataWorldMapInfo GetWorldMapInfoByType(WorldMapType _1)
+	public static ConfigDataWorldMapInfo GetWorldMapInfoByType(WorldMapType p1)
 	{
-		int worldMapIdByType = GetWorldMapIdByType(_1);
+		int worldMapIdByType = GetWorldMapIdByType(p1);
 		ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(worldMapIdByType);
 		if (configDataWorldMapInfo == null)
 		{
@@ -135,9 +135,9 @@ public static class WorldMapUtil
 		return configDataWorldMapInfo;
 	}
 
-	public static ConfigDataWorldMapInfo GetWorldMapInfoByEvent(ConfigDataWayPointEventInfo _1)
+	public static ConfigDataWorldMapInfo GetWorldMapInfoByEvent(ConfigDataWayPointEventInfo p1)
 	{
-		int wayPointId = _1.GetWayPointId();
+		int wayPointId = p1.GetWayPointId();
 		if (wayPointId == 0)
 		{
 			return null;
@@ -164,7 +164,7 @@ public static class WorldMapUtil
 	{
 	}
 
-	public static void DestroyScene(bool _1, bool _1 = true)
+	public static void DestroyScene(bool p1, bool p2 = true)
 	{
 		Action action = () =>
 		{
@@ -173,11 +173,11 @@ public static class WorldMapUtil
 			ResourceManager.Instance.UnloadUnusedAssets();
 			CommonUITask.Instance.EnterBattleState();
 		};
-		if (_1)
+		if (p2)
 		{
 			LoadingUITask.StopLoadingUITask();
 		}
-		if (_1)
+		if (p1)
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
@@ -191,62 +191,62 @@ public static class WorldMapUtil
 		}
 	}
 
-	public static void DestroySceneByUITaskWithFade<T>(out Action _1, Action _1 = null, float _1 = 0f, float _1 = 0f) where T : UITask
+	public static void DestroySceneByUITaskWithFade<T>(out Action p1, Action p2 = null, float p3 = 0f, float p4 = 0f) where T : UITask
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			DestroyScene(false, true);
-			if (_1 != null)
+			DestroyScene(p1: false);
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
-		}, FadeStyle.Black, _1, _1);
-		_1 = () =>
+		}, FadeStyle.Black, p3, p4);
+		p1 = () =>
 		{
 			UIUtility.UITaskLoadAllResCompleted(typeof(T));
 		};
 	}
 
-	public static void CreateCampScene(Action _1, bool _1, bool _1 = true)
+	public static void CreateCampScene(Action p1, bool p2, bool p3 = true)
 	{
-		Func<bool> func = () =>
+		Func<bool> p4 = () =>
 		{
-			if (_1)
+			if (p3)
 			{
-				Singleton<GuideManager>.Instance.DisableTriggerCampGuide(_1: false);
+				Singleton<GuideManager>.Instance.DisableTriggerCampGuide(p1: false);
 			}
-			if (_1 && CampMapTask.Instance != null && CampMapTask.Instance.m_mapUITask != null)
+			if (p2 && CampMapTask.Instance != null && CampMapTask.Instance.m_mapUITask != null)
 			{
 				CampMapTask.Instance.m_mapUITask.Pause();
 			}
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 			return true;
 		};
-		Singleton<GuideManager>.Instance.DisableTriggerCampGuide(_1);
-		CommonUITask.Instance.EnterCamp(func);
+		Singleton<GuideManager>.Instance.DisableTriggerCampGuide(p3);
+		CommonUITask.Instance.EnterCamp(p4);
 	}
 
-	public static bool CheckCurrentActivityCamp(OperationalActivityType _1)
+	public static bool CheckCurrentActivityCamp(OperationalActivityType p1)
 	{
 		if (ActivityCampMapTask.Instance != null && ActivityCampMapTask.Instance.State == Task.TaskState.Running)
 		{
 			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(ActivityCampMapTask.CurrentActivityID());
 			if (configDataOperationalActivityInfo != null)
 			{
-				return configDataOperationalActivityInfo.ActivityType == _1;
+				return configDataOperationalActivityInfo.ActivityType == p1;
 			}
 		}
 		return false;
 	}
 
-	public static bool CanStartWayPointEventWithOption(int _1, int _1, int _1, out int _1)
+	public static bool CanStartWayPointEventWithOption(int p1, int p2, int p3, out int p4)
 	{
-		if (!GameStaticVar.gamePlayer._0024JWD(_1, _1, _1, out _1))
+		if (!GameStaticVar.gamePlayer._0024LXD(p1, p2, p3, out p4))
 		{
-			if (GameStaticVar.gamePlayer._0024kWD(_1, _1))
+			if (GameStaticVar.gamePlayer._0024mXD(p1, p2))
 			{
 				return true;
 			}
@@ -255,16 +255,16 @@ public static class WorldMapUtil
 		return true;
 	}
 
-	public static bool HaveEventInPath(List<int> _1)
+	public static bool HaveEventInPath(List<int> p1)
 	{
-		if (_1.Count < 0)
+		if (p1.Count < 0)
 		{
 			return false;
 		}
-		for (int i = 0; i < _1.Count - 1; i++)
+		for (int i = 0; i < p1.Count - 1; i++)
 		{
-			int happeningEventIdOnWayPoint = GetHappeningEventIdOnWayPoint(_1.get_Item(i));
-			WayPointInfo wayPointInfo = GameStaticVar.gamePlayer._0024cWD(_1.get_Item(i));
+			int happeningEventIdOnWayPoint = GetHappeningEventIdOnWayPoint(p1.get_Item(i));
+			WayPointInfo wayPointInfo = GameStaticVar.gamePlayer._0024eXD(p1.get_Item(i));
 			ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(happeningEventIdOnWayPoint);
 			if (configDataWayPointEventInfo != null && !configDataWayPointEventInfo.FindPathSkip && wayPointInfo.m_state > WayPointState.Display)
 			{
@@ -284,40 +284,40 @@ public static class WorldMapUtil
 		return m_openStrategyBase;
 	}
 
-	public static WorldWayPointEventInfo GetHappeningEventInfoOnWayPoint(int _1)
+	public static WorldWayPointEventInfo GetHappeningEventInfoOnWayPoint(int p1)
 	{
 		WorldWayPointEventInfo result = null;
 		WorldEventOpenStrategyBase eventOpenStrategy = GetEventOpenStrategy();
 		if (eventOpenStrategy != null)
 		{
-			result = eventOpenStrategy.GetHappeningEventInfoOnWayPoint(_1);
+			result = eventOpenStrategy.GetHappeningEventInfoOnWayPoint(p1);
 		}
 		return result;
 	}
 
-	public static int GetHappeningEventIdOnWayPoint(int _1)
+	public static int GetHappeningEventIdOnWayPoint(int p1)
 	{
-		return GetHappeningEventInfoOnWayPoint(_1)?.EventId ?? 0;
+		return GetHappeningEventInfoOnWayPoint(p1)?.EventId ?? 0;
 	}
 
-	public static int GetHappeningEventCountOnWayPoint(int _1)
+	public static int GetHappeningEventCountOnWayPoint(int p1)
 	{
 		int result = 0;
 		WorldEventOpenStrategyBase eventOpenStrategy = GetEventOpenStrategy();
 		if (eventOpenStrategy != null)
 		{
-			result = eventOpenStrategy.GetHappeningEventCountOnWayPoint(_1);
+			result = eventOpenStrategy.GetHappeningEventCountOnWayPoint(p1);
 		}
 		return result;
 	}
 
-	public static bool CanEventStart(IPointEvent _1)
+	public static bool CanEventStart(IPointEvent p1)
 	{
 		bool result = false;
 		WorldEventOpenStrategyBase eventOpenStrategy = GetEventOpenStrategy();
 		if (eventOpenStrategy != null)
 		{
-			result = eventOpenStrategy.CanEventStart(_1);
+			result = eventOpenStrategy.CanEventStart(p1);
 		}
 		return result;
 	}
@@ -342,45 +342,45 @@ public static class WorldMapUtil
 		return ConfigDataLoader.Instance.GetConfigDataInitInfo(1)?.StartXiJianWayPointEventId ?? 0;
 	}
 
-	public static bool IsMatchWayPointEventCondition(int _1 = 0)
+	public static bool IsMatchWayPointEventCondition(int p1 = 0)
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		if (playerContext == null)
 		{
 			return false;
 		}
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return true;
 		}
-		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1);
+		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p1);
 		if (configDataWayPointEventInfo == null)
 		{
 			return true;
 		}
 		RepeatedField<ConditionInfo> unlockCondition = configDataWayPointEventInfo.UnlockCondition;
-		int _2 = 1;
-		return playerContext.GamePlayer._0024aPD(unlockCondition, out _2);
+		int p2 = 1;
+		return playerContext.GamePlayer._0024cQD(unlockCondition, out p2);
 	}
 
-	public static WorldChapterState GetChapterState(int _1)
+	public static WorldChapterState GetChapterState(int p1)
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		if (playerContext == null)
 		{
 			return WorldChapterState.Unlock;
 		}
-		return playerContext.GamePlayer._0024gWD(_1)?._0024fME() ?? WorldChapterState.Unlock;
+		return playerContext.GamePlayer._0024iXD(p1)?._0024WNE() ?? WorldChapterState.Unlock;
 	}
 
-	public static void GetMapGroupEventAndMonsterCount(int _1, ref int _1, ref int _1, ref int _1, ref int _1)
+	public static void GetMapGroupEventAndMonsterCount(int p1, ref int p2, ref int p3, ref int p4, ref int p5)
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		if (playerContext == null)
 		{
 			return;
 		}
-		ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(_1);
+		ConfigDataWorldMapInfo configDataWorldMapInfo = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(p1);
 		if (configDataWorldMapInfo == null)
 		{
 			return;
@@ -392,41 +392,41 @@ public static class WorldMapUtil
 		}
 		RepeatedField<int> battleEventProgress = configDataWorldGroupInfo.BattleEventProgress;
 		RepeatedField<int> treasureBoxEventProgress = configDataWorldGroupInfo.TreasureBoxEventProgress;
-		_1 = battleEventProgress.Count;
-		_1 = treasureBoxEventProgress.Count;
+		p2 = battleEventProgress.Count;
+		p4 = treasureBoxEventProgress.Count;
 		foreach (int item in battleEventProgress)
 		{
-			if (playerContext.GamePlayer._0024dWD(item))
+			if (playerContext.GamePlayer._0024fXD(item))
 			{
-				_1++;
+				p3++;
 			}
 		}
 		foreach (int item2 in treasureBoxEventProgress)
 		{
-			if (playerContext.GamePlayer._0024dWD(item2))
+			if (playerContext.GamePlayer._0024fXD(item2))
 			{
-				_1++;
+				p5++;
 			}
 		}
 	}
 
-	public static bool IsMapGroupBattleAndBoxEventComplete(int _1)
+	public static bool IsMapGroupBattleAndBoxEventComplete(int p1)
 	{
-		int _2 = 0;
-		int _3 = 0;
-		int _4 = 0;
-		int _5 = 0;
-		GetMapGroupEventAndMonsterCount(_1, ref _2, ref _3, ref _4, ref _5);
-		if (_2 == _3 && _4 == _5)
+		int p2 = 0;
+		int p3 = 0;
+		int p4 = 0;
+		int p5 = 0;
+		GetMapGroupEventAndMonsterCount(p1, ref p2, ref p3, ref p4, ref p5);
+		if (p2 == p3 && p4 == p5)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public static int GetWorldMapIdByWayPointId(int _1)
+	public static int GetWorldMapIdByWayPointId(int p1)
 	{
-		ConfigDataWayPointInfo configDataWayPointInfo = ConfigDataLoader.Instance.GetConfigDataWayPointInfo(_1);
+		ConfigDataWayPointInfo configDataWayPointInfo = ConfigDataLoader.Instance.GetConfigDataWayPointInfo(p1);
 		if (configDataWayPointInfo == null)
 		{
 			return 0;
@@ -434,42 +434,42 @@ public static class WorldMapUtil
 		return ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(configDataWayPointInfo.Chapter)?.WorldMapID ?? 0;
 	}
 
-	public static void HandlePlayerMoveError(int _1, int _1 = 0)
+	public static void HandlePlayerMoveError(int p1, int p2 = 0)
 	{
-		if (_1 == 2005)
+		if (p1 == 2005)
 		{
 			BuyEnergyUITask.StartUITask();
 		}
-		else if (!IsMatchWayPointEventCondition(_1))
+		else if (!IsMatchWayPointEventCondition(p2))
 		{
-			UnLockHintUITask.StartByWayPoint(_1);
+			UnLockHintUITask.StartByWayPoint(p2);
 		}
 		else
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 		}
 	}
 
-	public static void HanleEnterLevelError(int _1)
+	public static void HanleEnterLevelError(int p1)
 	{
-		if (_1 == 2005)
+		if (p1 == 2005)
 		{
 			BuyEnergyUITask.StartUITask();
 		}
 		else
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 		}
 	}
 
-	public static int GetShowCharIdBySlotType(Dictionary<int, CampSlotType> _1, CampSlotType _1)
+	public static int GetShowCharIdBySlotType(Dictionary<int, CampSlotType> p1, CampSlotType p2)
 	{
 		int result = 0;
-		if (_1.ContainsValue(_1))
+		if (p1.ContainsValue(p2))
 		{
-			foreach (KeyValuePair<int, CampSlotType> item in _1)
+			foreach (KeyValuePair<int, CampSlotType> item in p1)
 			{
-				if (item.Value == _1)
+				if (item.Value == p2)
 				{
 					result = item.Key;
 				}
@@ -478,71 +478,71 @@ public static class WorldMapUtil
 		return result;
 	}
 
-	public static void GetCharacterLst(ref List<int> _1, ref List<int> _1, ref bool _1)
+	public static void GetCharacterLst(ref List<int> p1, ref List<int> p2, ref bool p3)
 	{
 		if (GetCurMapInfo() != null)
 		{
 			if (GetCurMapInfo().Type == WorldMapType.WorldMapType_StrangeMaze)
 			{
-				GetCharacterLstInActivityMap(ref _1, ref _1);
-				_1 = false;
+				GetCharacterLstInActivityMap(ref p1, ref p2);
+				p3 = false;
 			}
-			else if (GetCurMapInfo().Type == WorldMapType.WorldMapType_XianJian && GetCharacterLstInActivityMap(ref _1, ref _1))
+			else if (GetCurMapInfo().Type == WorldMapType.WorldMapType_XianJian && GetCharacterLstInActivityMap(ref p1, ref p2))
 			{
-				GetCharacterLstInActivityMap(ref _1, ref _1);
-				_1 = false;
+				GetCharacterLstInActivityMap(ref p1, ref p2);
+				p3 = false;
 			}
 			else if (GetCurMapInfo().Type == WorldMapType.WorldMapType_BaoQingTian)
 			{
-				GetCharacterLstInActivityMap(ref _1, ref _1);
-				_1 = false;
+				GetCharacterLstInActivityMap(ref p1, ref p2);
+				p3 = false;
 			}
 			else
 			{
-				GetCharacterLstInWorld(ref _1, ref _1);
-				_1 = true;
+				GetCharacterLstInWorld(ref p1, ref p2);
+				p3 = true;
 			}
 		}
 	}
 
-	private static bool GetCharacterLstInStrangeMaze(ref List<int> _1, ref List<int> _1)
+	private static bool GetCharacterLstInStrangeMaze(ref List<int> p1, ref List<int> p2)
 	{
-		_1.Clear();
-		_1.Clear();
-		if (GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024dWD(8011000))
+		p1.Clear();
+		p2.Clear();
+		if (GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024fXD(8011000))
 		{
-			_1 = new List<int> { 100100700, 100114500, 100111300, 0, 0 };
-			_1 = new List<int> { 0, 0, 111301, 0, 0 };
+			p1 = new List<int> { 100100700, 100114500, 100111300, 0, 0 };
+			p2 = new List<int> { 0, 0, 111301, 0, 0 };
 		}
 		else
 		{
-			_1 = new List<int> { 100100700, 0, 100111300, 0, 0 };
-			_1 = new List<int> { 0, 0, 111301, 0, 0 };
+			p1 = new List<int> { 100100700, 0, 100111300, 0, 0 };
+			p2 = new List<int> { 0, 0, 111301, 0, 0 };
 		}
 		return true;
 	}
 
-	private static bool GetCharacterLstInActivityMap(ref List<int> _1, ref List<int> _1)
+	private static bool GetCharacterLstInActivityMap(ref List<int> p1, ref List<int> p2)
 	{
-		_1.Clear();
-		_1.Clear();
-		int num = GameStaticVar.gamePlayer._0024kDD();
-		RepeatedField<int> showStageEventId = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(num).ShowStageEventId;
+		p1.Clear();
+		p2.Clear();
+		int p3 = GameStaticVar.gamePlayer._0024mED();
+		RepeatedField<int> showStageEventId = ConfigDataLoader.Instance.GetConfigDataWorldMapInfo(p3).ShowStageEventId;
 		if (showStageEventId.Count == 0)
 		{
 			Debug.LogError("in GetCharacterLstInActivityMap, eventList is zero !");
 			return false;
 		}
-		int num2 = 0;
+		int num = 0;
 		foreach (int item in showStageEventId)
 		{
-			if (GameStaticVar.gamePlayer._0024dWD(item))
+			if (GameStaticVar.gamePlayer._0024fXD(item))
 			{
-				num2 = item;
+				num = item;
 			}
 		}
-		num2 = ((num2 != 0) ? num2 : showStageEventId.get_Item(0));
-		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(num2);
+		num = ((num != 0) ? num : showStageEventId.get_Item(0));
+		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(num);
 		if (configDataWayPointEventInfo == null)
 		{
 			Debug.LogError("in GetCharacterLstInXianJian, confEvent error !");
@@ -550,98 +550,98 @@ public static class WorldMapUtil
 		}
 		if (configDataWayPointEventInfo.ShowStageCharId.Count == 0)
 		{
-			Debug.LogWarning("showEventId, ShowStageCharId is zero ! ", num2);
+			Debug.LogWarning("showEventId, ShowStageCharId is zero ! ", num);
 			return false;
 		}
-		_1.AddRange(configDataWayPointEventInfo.ShowStageCharId);
-		foreach (int item2 in _1)
+		p2.AddRange(configDataWayPointEventInfo.ShowStageCharId);
+		foreach (int item2 in p2)
 		{
 			ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(item2);
 			if (configDataCharacterShowInfo != null)
 			{
-				_1.Add(configDataCharacterShowInfo.OwnerCharId);
+				p1.Add(configDataCharacterShowInfo.OwnerCharId);
 			}
 			else
 			{
-				_1.Add(0);
+				p1.Add(0);
 			}
 		}
 		return true;
 	}
 
-	private static void GetCharacterLstInWorld(ref List<int> _1, ref List<int> _1)
+	private static void GetCharacterLstInWorld(ref List<int> p1, ref List<int> p2)
 	{
-		_1.Clear();
+		p1.Clear();
 		List<int> collection = new List<int> { 0, 0, 0, 0, 0 };
-		_1 = new List<int> { 0, 0, 0, 0, 0 };
-		_1.AddRange(collection);
+		p2 = new List<int> { 0, 0, 0, 0, 0 };
+		p1.AddRange(collection);
 		Dictionary<int, CampSlotType> showCharacters = CampMapTask.ShowCharacters;
 		if (showCharacters.Count > 0)
 		{
-			_1.set_Item(0, GetShowCharIdBySlotType(showCharacters, CampSlotType.CampSlotType_ALiang));
-			_1.set_Item(1, GetShowCharIdBySlotType(showCharacters, CampSlotType.CampSlotType_YuXi));
-			_1.set_Item(2, GetShowCharIdBySlotType(showCharacters, CampSlotType.CampSlotType_YiYi));
+			p1.set_Item(0, GetShowCharIdBySlotType(showCharacters, CampSlotType.CampSlotType_ALiang));
+			p1.set_Item(1, GetShowCharIdBySlotType(showCharacters, CampSlotType.CampSlotType_YuXi));
+			p1.set_Item(2, GetShowCharIdBySlotType(showCharacters, CampSlotType.CampSlotType_YiYi));
 			foreach (KeyValuePair<int, CampSlotType> item in showCharacters)
 			{
-				if ((item.Value == CampSlotType.CampSlotType_MainRole || item.Value == CampSlotType.CampSlotType_Common) && (_1.get_Item(3) == 0 || _1.get_Item(4) == 0))
+				if ((item.Value == CampSlotType.CampSlotType_MainRole || item.Value == CampSlotType.CampSlotType_Common) && (p1.get_Item(3) == 0 || p1.get_Item(4) == 0))
 				{
-					if (_1.get_Item(3) == 0)
+					if (p1.get_Item(3) == 0)
 					{
-						_1.set_Item(3, item.Key);
+						p1.set_Item(3, item.Key);
 					}
 					else
 					{
-						_1.set_Item(4, item.Key);
+						p1.set_Item(4, item.Key);
 					}
 				}
 			}
-			if (_1.get_Item(3) == 0)
+			if (p1.get_Item(3) == 0)
 			{
-				_1.set_Item(3, GetBattleComposeInfo(_1));
+				p1.set_Item(3, GetBattleComposeInfo(p1));
 			}
-			if (_1.get_Item(4) == 0)
+			if (p1.get_Item(4) == 0)
 			{
-				_1.set_Item(4, GetBattleComposeInfo(_1));
+				p1.set_Item(4, GetBattleComposeInfo(p1));
 			}
-			ChangeFirst(_1);
+			ChangeFirst(p1);
 		}
 		else
 		{
-			GetCharacterNoCamp(ref _1);
-			ChangeFirst(_1);
+			GetCharacterNoCamp(ref p1);
+			ChangeFirst(p1);
 		}
 	}
 
-	private static void ChangeFirst(List<int> _1)
+	private static void ChangeFirst(List<int> p1)
 	{
-		int num = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024WiD();
+		int num = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024YjD();
 		if (num == 100100200)
 		{
 			num = 100100000;
 		}
 		for (int i = 0; i < 3; i++)
 		{
-			if (num == _1.get_Item(i))
+			if (num == p1.get_Item(i))
 			{
-				int value = _1.get_Item(0);
-				_1.set_Item(0, num);
-				_1.set_Item(i, value);
+				int value = p1.get_Item(0);
+				p1.set_Item(0, num);
+				p1.set_Item(i, value);
 				break;
 			}
 		}
 	}
 
-	private static int GetBattleComposeInfo(List<int> _1)
+	private static int GetBattleComposeInfo(List<int> p1)
 	{
-		IEnumerable<IStaticActor> enumerable = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024QmD();
+		IEnumerable<IStaticActor> enumerable = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024SnD();
 		int num = 0;
 		int num2 = 0;
 		foreach (IStaticActor item in enumerable)
 		{
-			int num3 = item._0024MIC();
-			if (!_1.Contains(num3))
+			int num3 = item._0024IJC();
+			if (!p1.Contains(num3))
 			{
-				int num4 = item._0024dJC();
+				int num4 = item._0024AKC();
 				if (num4 > num2)
 				{
 					num = num3;
@@ -656,10 +656,10 @@ public static class WorldMapUtil
 		return num;
 	}
 
-	private static void GetCharacterNoCamp(ref List<int> _1)
+	private static void GetCharacterNoCamp(ref List<int> p1)
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		int _2 = 0;
+		int p2 = 0;
 		Dictionary<int, ConfigDataCharacterRefreshInCamp> allConfigDataCharacterRefreshInCamp = ConfigDataLoader.Instance.GetAllConfigDataCharacterRefreshInCamp();
 		foreach (KeyValuePair<int, ConfigDataCharacterRefreshInCamp> item in allConfigDataCharacterRefreshInCamp)
 		{
@@ -669,14 +669,14 @@ public static class WorldMapUtil
 				continue;
 			}
 			List<int> characterID = item.Value.CharacterID;
-			if (!playerContext.GamePlayer._0024xlD(item.Key, out _2))
+			if (!playerContext.GamePlayer._0024zmD(item.Key, out p2))
 			{
 				continue;
 			}
 			foreach (int item2 in characterID)
 			{
 				ConfigDataCharacterInCamp configDataCharacterInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(item2);
-				if (_1.Contains(configDataCharacterInCamp.CharacterID) || ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(configDataCharacterInCamp.CharacterID) == null)
+				if (p1.Contains(configDataCharacterInCamp.CharacterID) || ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(configDataCharacterInCamp.CharacterID) == null)
 				{
 					continue;
 				}
@@ -684,22 +684,22 @@ public static class WorldMapUtil
 				switch (validCampSlotType)
 				{
 				case CampSlotType.CampSlotType_ALiang:
-					_1.set_Item(0, characterID2);
+					p1.set_Item(0, characterID2);
 					continue;
 				case CampSlotType.CampSlotType_YuXi:
-					_1.set_Item(1, characterID2);
+					p1.set_Item(1, characterID2);
 					continue;
 				case CampSlotType.CampSlotType_YiYi:
-					_1.set_Item(2, characterID2);
+					p1.set_Item(2, characterID2);
 					continue;
 				}
-				if (_1.get_Item(3) == 0)
+				if (p1.get_Item(3) == 0)
 				{
-					_1.set_Item(3, characterID2);
+					p1.set_Item(3, characterID2);
 				}
 				else
 				{
-					_1.set_Item(4, characterID2);
+					p1.set_Item(4, characterID2);
 				}
 			}
 		}
@@ -710,20 +710,20 @@ public static class WorldMapUtil
 				continue;
 			}
 			RepeatedField<int> characterID3 = item3.Value.CharacterID;
-			bool flag = playerContext.GamePlayer._0024xlD(item3.Key, out _2);
+			bool flag = playerContext.GamePlayer._0024zmD(item3.Key, out p2);
 			foreach (int item4 in characterID3)
 			{
 				ConfigDataCharacterInCamp configDataCharacterInCamp2 = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(item4);
-				if (flag && !_1.Contains(configDataCharacterInCamp2.CharacterID) && ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(configDataCharacterInCamp2.CharacterID) != null)
+				if (flag && !p1.Contains(configDataCharacterInCamp2.CharacterID) && ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(configDataCharacterInCamp2.CharacterID) != null)
 				{
 					int characterID4 = configDataCharacterInCamp2.CharacterID;
-					if (_1.get_Item(3) == 0)
+					if (p1.get_Item(3) == 0)
 					{
-						_1.set_Item(3, characterID4);
+						p1.set_Item(3, characterID4);
 					}
 					else
 					{
-						_1.set_Item(4, characterID4);
+						p1.set_Item(4, characterID4);
 					}
 				}
 			}
@@ -732,11 +732,11 @@ public static class WorldMapUtil
 
 	public static bool CheckXianJianOpen()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_XianJian);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_XianJian);
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(currServerTime))
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024ike(currServerTime))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityNotOpen));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityNotOpen));
 			return false;
 		}
 		return true;
@@ -744,11 +744,11 @@ public static class WorldMapUtil
 
 	public static bool CheckQianNvOpen()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_QianNv);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_QianNv);
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024tIe(currServerTime))
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024ike(currServerTime))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityNotOpen));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityNotOpen));
 			return false;
 		}
 		return true;

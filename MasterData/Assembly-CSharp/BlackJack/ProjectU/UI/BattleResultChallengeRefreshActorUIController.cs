@@ -13,8 +13,8 @@ public class BattleResultChallengeRefreshActorUIController : UIControllerBase
 	[AutoBind("./CharImage", AutoBindAttribute.InitState.NotInit, false)]
 	private Image m_charImage;
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		UIUtility.SetSmallHeadIcon(m_charImage, m_rarityImage, _1);
+		UIUtility.SetSmallHeadIcon(m_charImage, m_rarityImage, p1);
 	}
 }

@@ -214,21 +214,21 @@ public sealed class ProArenaBattleReportInfo : IMessage<ProArenaBattleReportInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProArenaBattleReportInfo(ProArenaBattleReportInfo _1)
+	public ProArenaBattleReportInfo(ProArenaBattleReportInfo p1)
 		: this()
 	{
-		InstanceId_ = _1.InstanceId_;
-		IsFought_ = _1.IsFought_;
-		ArenaBattleId_ = _1.ArenaBattleId_;
-		IsAutoBattle_ = _1.IsAutoBattle_;
-		Status_ = _1.Status_;
-		Difficulty_ = _1.Difficulty_;
-		CreateTime_ = _1.CreateTime_;
-		OpponentHeadIcon_ = _1.OpponentHeadIcon_;
-		AttackerInfo_ = ((_1.AttackerInfo_ != null) ? _1.AttackerInfo_.Clone() : null);
-		DefenderInfo_ = ((_1.DefenderInfo_ != null) ? _1.DefenderInfo_.Clone() : null);
-		BattleReportVersion_ = _1.BattleReportVersion_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InstanceId_ = p1.InstanceId_;
+		IsFought_ = p1.IsFought_;
+		ArenaBattleId_ = p1.ArenaBattleId_;
+		IsAutoBattle_ = p1.IsAutoBattle_;
+		Status_ = p1.Status_;
+		Difficulty_ = p1.Difficulty_;
+		CreateTime_ = p1.CreateTime_;
+		OpponentHeadIcon_ = p1.OpponentHeadIcon_;
+		AttackerInfo_ = ((p1.AttackerInfo_ != null) ? p1.AttackerInfo_.Clone() : null);
+		DefenderInfo_ = ((p1.DefenderInfo_ != null) ? p1.DefenderInfo_.Clone() : null);
+		BattleReportVersion_ = p1.BattleReportVersion_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,67 +238,67 @@ public sealed class ProArenaBattleReportInfo : IMessage<ProArenaBattleReportInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProArenaBattleReportInfo);
+		return Equals(p1 as ProArenaBattleReportInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProArenaBattleReportInfo _1)
+	public bool Equals(ProArenaBattleReportInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (IsFought != _1.IsFought)
+		if (IsFought != p1.IsFought)
 		{
 			return false;
 		}
-		if (ArenaBattleId != _1.ArenaBattleId)
+		if (ArenaBattleId != p1.ArenaBattleId)
 		{
 			return false;
 		}
-		if (IsAutoBattle != _1.IsAutoBattle)
+		if (IsAutoBattle != p1.IsAutoBattle)
 		{
 			return false;
 		}
-		if (Status != _1.Status)
+		if (Status != p1.Status)
 		{
 			return false;
 		}
-		if (Difficulty != _1.Difficulty)
+		if (Difficulty != p1.Difficulty)
 		{
 			return false;
 		}
-		if (CreateTime != _1.CreateTime)
+		if (CreateTime != p1.CreateTime)
 		{
 			return false;
 		}
-		if (OpponentHeadIcon != _1.OpponentHeadIcon)
+		if (OpponentHeadIcon != p1.OpponentHeadIcon)
 		{
 			return false;
 		}
-		if (!object.Equals(AttackerInfo, _1.AttackerInfo))
+		if (!object.Equals(AttackerInfo, p1.AttackerInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(DefenderInfo, _1.DefenderInfo))
+		if (!object.Equals(DefenderInfo, p1.DefenderInfo))
 		{
 			return false;
 		}
-		if (BattleReportVersion != _1.BattleReportVersion)
+		if (BattleReportVersion != p1.BattleReportVersion)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -363,66 +363,66 @@ public sealed class ProArenaBattleReportInfo : IMessage<ProArenaBattleReportInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(InstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(InstanceId);
 		}
 		if (IsFought)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsFought);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsFought);
 		}
 		if (ArenaBattleId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ArenaBattleId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ArenaBattleId);
 		}
 		if (IsAutoBattle)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsAutoBattle);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsAutoBattle);
 		}
 		if (Status != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Status);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Status);
 		}
 		if (Difficulty != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Difficulty);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Difficulty);
 		}
 		if (CreateTime != 0L)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt64(CreateTime);
+			p1.WriteRawTag(56);
+			p1.WriteInt64(CreateTime);
 		}
 		if (OpponentHeadIcon != 0L)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt64(OpponentHeadIcon);
+			p1.WriteRawTag(64);
+			p1.WriteInt64(OpponentHeadIcon);
 		}
 		if (AttackerInfo_ != null)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteMessage(AttackerInfo);
+			p1.WriteRawTag(74);
+			p1.WriteMessage(AttackerInfo);
 		}
 		if (DefenderInfo_ != null)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteMessage(DefenderInfo);
+			p1.WriteRawTag(82);
+			p1.WriteMessage(DefenderInfo);
 		}
 		if (BattleReportVersion != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(BattleReportVersion);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(BattleReportVersion);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -482,118 +482,118 @@ public sealed class ProArenaBattleReportInfo : IMessage<ProArenaBattleReportInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProArenaBattleReportInfo _1)
+	public void MergeFrom(ProArenaBattleReportInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.InstanceId != 0L)
+		if (p1.InstanceId != 0L)
 		{
-			InstanceId = _1.InstanceId;
+			InstanceId = p1.InstanceId;
 		}
-		if (_1.IsFought)
+		if (p1.IsFought)
 		{
-			IsFought = _1.IsFought;
+			IsFought = p1.IsFought;
 		}
-		if (_1.ArenaBattleId != 0)
+		if (p1.ArenaBattleId != 0)
 		{
-			ArenaBattleId = _1.ArenaBattleId;
+			ArenaBattleId = p1.ArenaBattleId;
 		}
-		if (_1.IsAutoBattle)
+		if (p1.IsAutoBattle)
 		{
-			IsAutoBattle = _1.IsAutoBattle;
+			IsAutoBattle = p1.IsAutoBattle;
 		}
-		if (_1.Status != 0)
+		if (p1.Status != 0)
 		{
-			Status = _1.Status;
+			Status = p1.Status;
 		}
-		if (_1.Difficulty != 0)
+		if (p1.Difficulty != 0)
 		{
-			Difficulty = _1.Difficulty;
+			Difficulty = p1.Difficulty;
 		}
-		if (_1.CreateTime != 0L)
+		if (p1.CreateTime != 0L)
 		{
-			CreateTime = _1.CreateTime;
+			CreateTime = p1.CreateTime;
 		}
-		if (_1.OpponentHeadIcon != 0L)
+		if (p1.OpponentHeadIcon != 0L)
 		{
-			OpponentHeadIcon = _1.OpponentHeadIcon;
+			OpponentHeadIcon = p1.OpponentHeadIcon;
 		}
-		if (_1.AttackerInfo_ != null)
+		if (p1.AttackerInfo_ != null)
 		{
 			if (AttackerInfo_ == null)
 			{
 				AttackerInfo_ = new ProArenaReportPlayerSimpleInfo();
 			}
-			AttackerInfo.MergeFrom(_1.AttackerInfo);
+			AttackerInfo.MergeFrom(p1.AttackerInfo);
 		}
-		if (_1.DefenderInfo_ != null)
+		if (p1.DefenderInfo_ != null)
 		{
 			if (DefenderInfo_ == null)
 			{
 				DefenderInfo_ = new ProArenaReportPlayerSimpleInfo();
 			}
-			DefenderInfo.MergeFrom(_1.DefenderInfo);
+			DefenderInfo.MergeFrom(p1.DefenderInfo);
 		}
-		if (_1.BattleReportVersion != 0)
+		if (p1.BattleReportVersion != 0)
 		{
-			BattleReportVersion = _1.BattleReportVersion;
+			BattleReportVersion = p1.BattleReportVersion;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				InstanceId = _1.ReadUInt64();
+				InstanceId = p1.ReadUInt64();
 				break;
 			case 16u:
-				IsFought = _1.ReadBool();
+				IsFought = p1.ReadBool();
 				break;
 			case 24u:
-				ArenaBattleId = _1.ReadInt32();
+				ArenaBattleId = p1.ReadInt32();
 				break;
 			case 32u:
-				IsAutoBattle = _1.ReadBool();
+				IsAutoBattle = p1.ReadBool();
 				break;
 			case 40u:
-				Status = _1.ReadInt32();
+				Status = p1.ReadInt32();
 				break;
 			case 48u:
-				Difficulty = _1.ReadInt32();
+				Difficulty = p1.ReadInt32();
 				break;
 			case 56u:
-				CreateTime = _1.ReadInt64();
+				CreateTime = p1.ReadInt64();
 				break;
 			case 64u:
-				OpponentHeadIcon = _1.ReadInt64();
+				OpponentHeadIcon = p1.ReadInt64();
 				break;
 			case 74u:
 				if (AttackerInfo_ == null)
 				{
 					AttackerInfo_ = new ProArenaReportPlayerSimpleInfo();
 				}
-				_1.ReadMessage(AttackerInfo_);
+				p1.ReadMessage(AttackerInfo_);
 				break;
 			case 82u:
 				if (DefenderInfo_ == null)
 				{
 					DefenderInfo_ = new ProArenaReportPlayerSimpleInfo();
 				}
-				_1.ReadMessage(DefenderInfo_);
+				p1.ReadMessage(DefenderInfo_);
 				break;
 			case 88u:
-				BattleReportVersion = _1.ReadInt32();
+				BattleReportVersion = p1.ReadInt32();
 				break;
 			}
 		}

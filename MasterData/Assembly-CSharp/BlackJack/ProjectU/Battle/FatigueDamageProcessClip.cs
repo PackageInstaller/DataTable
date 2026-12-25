@@ -39,15 +39,15 @@ public class FatigueDamageProcessClip : ActionProcessClip
 		}
 	}
 
-	private void AfterCardShow(ActionProcessSouShenFatigueDamage _1)
+	private void AfterCardShow(ActionProcessSouShenFatigueDamage p1)
 	{
-		BattleActorInfo refinerActorInfo = BattleActorInfoManager.Instance.GetRefinerActorInfo(_1.m_controllerId);
+		BattleActorInfo refinerActorInfo = BattleActorInfoManager.Instance.GetRefinerActorInfo(p1.m_controllerId);
 		if (refinerActorInfo == null)
 		{
 			DelayEnd(0.1f);
 			return;
 		}
-		MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(refinerActorInfo.RawLocation, _1: true, _1: false, () =>
+		MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(refinerActorInfo.RawLocation, p2: true, p3: false, () =>
 		{
 			DelayEnd(0.1f);
 		});

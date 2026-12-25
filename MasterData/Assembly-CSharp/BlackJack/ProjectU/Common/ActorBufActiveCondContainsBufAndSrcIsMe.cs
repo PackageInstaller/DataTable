@@ -8,32 +8,32 @@ public class ActorBufActiveCondContainsBufAndSrcIsMe : ActorBufActiveCondWithAct
 
 	private readonly int _0024gG;
 
-	public ActorBufActiveCondContainsBufAndSrcIsMe(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondContainsBufAndSrcIsMe(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024FG = _1.CondParam1;
-		_0024gG = _1.CondParam2;
+		_0024FG = p1.CondParam1;
+		_0024gG = p1.CondParam2;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (!base._0024EkC(_1))
+		if (!base._0024clC(p1))
 		{
 			return false;
 		}
-		ActorSkillBase actorSkillBase = _1._0024el();
+		ActorSkillBase actorSkillBase = p1._0024el();
 		if (actorSkillBase == null)
 		{
 			return false;
 		}
-		if (_0024FG == 1 && _1._0024al() == actorSkillBase._0024ysC())
+		if (_0024FG == 1 && p1._0024al() == actorSkillBase._0024WtC())
 		{
-			foreach (BattleActorBase item in actorSkillBase._0024XeA())
+			foreach (BattleActorBase item in actorSkillBase._0024cEA())
 			{
 				bool flag = false;
-				foreach (ActorBufBase item2 in item._0024PgC())
+				foreach (ActorBufBase item2 in item._0024LhC())
 				{
-					if (item2._0024wK() == _0024gG && _1._0024al() == item2._0024bl())
+					if (item2._0024wK() == _0024gG && p1._0024al() == item2._0024bl())
 					{
 						flag = true;
 						break;

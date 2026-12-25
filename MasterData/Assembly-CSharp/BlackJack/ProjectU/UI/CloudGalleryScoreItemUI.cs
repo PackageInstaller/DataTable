@@ -72,11 +72,11 @@ public class CloudGalleryScoreItemUI : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void RefreshUI(int _1)
+	public void RefreshUI(int p1)
 	{
-		m_rewardId = _1;
-		m_normalNumText.SetActiveSafely(_1: false);
-		m_greyNumText.SetActiveSafely(_1: false);
+		m_rewardId = p1;
+		m_normalNumText.SetActiveSafely(p2: false);
+		m_greyNumText.SetActiveSafely(p2: false);
 		RefreshLeftScoreUI();
 		RefreshRewardIconUI();
 		HandleRewardUIForEvent();
@@ -87,35 +87,35 @@ public class CloudGalleryScoreItemUI : UIControllerBase
 	public void SetEmptyUI()
 	{
 		m_rewardId = 0;
-		m_numberUIState.SetActiveSafely(_1: false);
-		m_event.SetActiveSafely(_1: false);
-		m_fraction.SetActiveSafely(_1: false);
-		m_rewardBtn.SetActiveSafely(_1: false);
-		m_cloudyGroup.SetActiveSafely(_1: false);
+		m_numberUIState.SetActiveSafely(p2: false);
+		m_event.SetActiveSafely(p2: false);
+		m_fraction.SetActiveSafely(p2: false);
+		m_rewardBtn.SetActiveSafely(p2: false);
+		m_cloudyGroup.SetActiveSafely(p2: false);
 		int num = CloudGalleryHelper.CurrentTotalScore();
-		int num2 = CloudGalleryHelper.GetEntryInfo().ScoreRewardIdList.get_Item(0);
-		ConfigDataCloudGalleryScoreRewardInfo configDataCloudGalleryScoreRewardInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryScoreRewardInfo(num2);
+		int p = CloudGalleryHelper.GetEntryInfo().ScoreRewardIdList.get_Item(0);
+		ConfigDataCloudGalleryScoreRewardInfo configDataCloudGalleryScoreRewardInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryScoreRewardInfo(p);
 		if (num < configDataCloudGalleryScoreRewardInfo.Score)
 		{
-			m_fraction.SetActiveSafely(_1: true);
+			m_fraction.SetActiveSafely(p2: true);
 			Vector3 localPosition = m_fraction.transform.localPosition;
 			m_fraction.transform.localPosition = localPosition;
-			float num3 = 1f * (float)num / (float)configDataCloudGalleryScoreRewardInfo.Score + 0.5f;
-			localPosition.y = m_bottomScorePos + num3 * (m_topScorePos - m_bottomScorePos);
+			float num2 = 1f * (float)num / (float)configDataCloudGalleryScoreRewardInfo.Score + 0.5f;
+			localPosition.y = m_bottomScorePos + num2 * (m_topScorePos - m_bottomScorePos);
 			m_fraction.transform.localPosition = localPosition;
 			SetScoreUIInternal();
 		}
-		m_mainUIState.SetToUIStateExtra("Bridge01", true);
+		m_mainUIState.SetToUIStateExtra("Bridge01", p2: true);
 		m_glowGroup.SetToUIStateExtra("Show");
-		m_zhuanShu.SetActiveSafely(_1: false);
-		m_limitTime.SetActiveSafely(_1: false);
+		m_zhuanShu.SetActiveSafely(p2: false);
+		m_limitTime.SetActiveSafely(p2: false);
 	}
 
 	private void RefreshLeftScoreUI()
 	{
 		int num = CloudGalleryHelper.GetEntryInfo().ScoreRewardIdList.IndexOf(m_rewardId);
 		bool flag = CloudGalleryHelper.CurrentScoreRewardIndex() >= num;
-		m_numberUIState.SetToUIStateExtra((!flag) ? "Grey" : "Normal", true);
+		m_numberUIState.SetToUIStateExtra((!flag) ? "Grey" : "Normal", p2: true);
 		ConfigDataCloudGalleryScoreRewardInfo configDataCloudGalleryScoreRewardInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryScoreRewardInfo(m_rewardId);
 		if (!flag)
 		{
@@ -131,7 +131,7 @@ public class CloudGalleryScoreItemUI : UIControllerBase
 	{
 		try
 		{
-			m_rewardBtn.SetActiveSafely(_1: true);
+			m_rewardBtn.SetActiveSafely(p2: true);
 			m_rewardBtn.enabled = true;
 			ConfigDataCloudGalleryScoreRewardInfo configDataCloudGalleryScoreRewardInfo = ConfigDataLoader.Instance.GetConfigDataCloudGalleryScoreRewardInfo(m_rewardId);
 			int num = CloudGalleryHelper.CurrentTotalScore();
@@ -144,22 +144,22 @@ public class CloudGalleryScoreItemUI : UIControllerBase
 			m_limitTime.SetActiveSafely(SpecificMaterialUtility.IsTimeLimitItem(itemInfo.ItemId, out var _, out var _));
 			if (CloudGalleryHelper.IsRewardReceived(m_rewardId))
 			{
-				m_iconGroupUIState.SetToUIStateExtra("Receive", true);
+				m_iconGroupUIState.SetToUIStateExtra("Receive", p2: true);
 				m_glowGroup.SetToUIStateExtra("Show");
 			}
 			else if (num < configDataCloudGalleryScoreRewardInfo.Score)
 			{
-				m_iconGroupUIState.SetToUIStateExtra("Lock", true);
-				m_glowGroup.SetActiveSafely(_1: false);
+				m_iconGroupUIState.SetToUIStateExtra("Lock", p2: true);
+				m_glowGroup.SetActiveSafely(p2: false);
 			}
 			else if (!CloudGalleryHelper.CanGetReward(m_rewardId))
 			{
-				m_iconGroupUIState.SetToUIStateExtra("NormalGlow", true);
-				m_glowGroup.SetActiveSafely(_1: false);
+				m_iconGroupUIState.SetToUIStateExtra("NormalGlow", p2: true);
+				m_glowGroup.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				m_iconGroupUIState.SetToUIStateExtra("Normal", true);
+				m_iconGroupUIState.SetToUIStateExtra("Normal", p2: true);
 				m_glowGroup.SetToUIStateExtra("Show");
 			}
 		}
@@ -174,14 +174,14 @@ public class CloudGalleryScoreItemUI : UIControllerBase
 		if (CloudGalleryHelper.FirstRewardIdAfterPassHardMode() == m_rewardId)
 		{
 			m_event.SetActiveSafely(!CloudGalleryHelper.HasPassedHardMode());
-			m_mainUIState.SetToUIStateExtra(CloudGalleryHelper.HasPassedHardMode() ? "Bridge04" : "Bridge03", true);
+			m_mainUIState.SetToUIStateExtra(CloudGalleryHelper.HasPassedHardMode() ? "Bridge04" : "Bridge03", p2: true);
 			m_rewardBtn.SetActiveSafely(CloudGalleryHelper.HasPassedHardMode());
 		}
 		else
 		{
-			m_event.SetActiveSafely(_1: false);
-			m_mainUIState.SetToUIStateExtra("Bridge01", true);
-			m_rewardBtn.SetActiveSafely(_1: true);
+			m_event.SetActiveSafely(p2: false);
+			m_mainUIState.SetToUIStateExtra("Bridge01", p2: true);
+			m_rewardBtn.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -193,16 +193,16 @@ public class CloudGalleryScoreItemUI : UIControllerBase
 		int num3 = CloudGalleryHelper.CurrentScoreRewardIndex();
 		if (num2 == 0)
 		{
-			m_cloudyGroup.SetActiveSafely(_1: false);
+			m_cloudyGroup.SetActiveSafely(p2: false);
 		}
 		else if (num < configDataCloudGalleryScoreRewardInfo.Score && num2 - num3 > 1)
 		{
-			m_cloudyGroup.SetActiveSafely(_1: true);
+			m_cloudyGroup.SetActiveSafely(p2: true);
 			m_cloudyGroup.SetToUIStateExtra("Close");
 		}
 		else
 		{
-			m_cloudyGroup.SetActiveSafely(_1: false);
+			m_cloudyGroup.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -214,15 +214,15 @@ public class CloudGalleryScoreItemUI : UIControllerBase
 		int num2 = entryInfo.ScoreRewardIdList.IndexOf(m_rewardId);
 		if (num < configDataCloudGalleryScoreRewardInfo.Score)
 		{
-			m_fraction.SetActiveSafely(_1: false);
+			m_fraction.SetActiveSafely(p2: false);
 			return;
 		}
 		if (entryInfo.ScoreRewardIdList.Count > num2 + 1 && num >= ConfigDataLoader.Instance.GetConfigDataCloudGalleryScoreRewardInfo(entryInfo.ScoreRewardIdList.get_Item(num2 + 1)).Score)
 		{
-			m_fraction.SetActiveSafely(_1: false);
+			m_fraction.SetActiveSafely(p2: false);
 			return;
 		}
-		m_fraction.SetActiveSafely(_1: true);
+		m_fraction.SetActiveSafely(p2: true);
 		Vector3 localPosition = m_fraction.transform.localPosition;
 		if (entryInfo.ScoreRewardIdList.Count > num2 + 1)
 		{

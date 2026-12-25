@@ -62,29 +62,29 @@ public abstract class GPUParticleEmitter : MonoBehaviour
 		return list;
 	}
 
-	protected virtual void _InitParticle(GPUParticle _1)
+	protected virtual void _InitParticle(GPUParticle p1)
 	{
-		_1.m_timeToLive = UnityEngine.Random.Range(m_particleTimeToLiveInSecondsMin, m_particleTimeToLiveInSecondsMax);
-		_1.m_scale.x = UnityEngine.Random.Range(m_particleInitScaleMin.x, m_particleInitScaleMax.x);
-		_1.m_scale.y = UnityEngine.Random.Range(m_particleInitScaleMin.y, m_particleInitScaleMax.y);
-		_1.m_scaleSpeed.x = UnityEngine.Random.Range(m_particleScaleSpeedPerSecondsMin.x, m_particleScaleSpeedPerSecondsMax.x);
-		_1.m_scaleSpeed.y = UnityEngine.Random.Range(m_particleScaleSpeedPerSecondsMin.y, m_particleScaleSpeedPerSecondsMax.y);
-		_1.m_selfRotateSpeed = UnityEngine.Random.Range(m_particleSelfRotateSpeedInDegreePerSecondsMin, m_particleSelfRotateSpeedInDegreePerSecondsMax) / 180f * (float)Math.PI;
-		_1.m_selfRotation = UnityEngine.Random.Range(m_particleInitSelfRotationInDegreeMin, m_particleInitSelfRotationInDegreeMax) / 180f * (float)Math.PI;
-		_1.m_velocity = UnityEngine.Random.Range(m_particleVelocityPerSecondsMin, m_particleVelocityPerSecondsMax);
-		_InitParticlePosition(_1);
-		_InitParticleDirection(_1);
+		p1.m_timeToLive = UnityEngine.Random.Range(m_particleTimeToLiveInSecondsMin, m_particleTimeToLiveInSecondsMax);
+		p1.m_scale.x = UnityEngine.Random.Range(m_particleInitScaleMin.x, m_particleInitScaleMax.x);
+		p1.m_scale.y = UnityEngine.Random.Range(m_particleInitScaleMin.y, m_particleInitScaleMax.y);
+		p1.m_scaleSpeed.x = UnityEngine.Random.Range(m_particleScaleSpeedPerSecondsMin.x, m_particleScaleSpeedPerSecondsMax.x);
+		p1.m_scaleSpeed.y = UnityEngine.Random.Range(m_particleScaleSpeedPerSecondsMin.y, m_particleScaleSpeedPerSecondsMax.y);
+		p1.m_selfRotateSpeed = UnityEngine.Random.Range(m_particleSelfRotateSpeedInDegreePerSecondsMin, m_particleSelfRotateSpeedInDegreePerSecondsMax) / 180f * (float)Math.PI;
+		p1.m_selfRotation = UnityEngine.Random.Range(m_particleInitSelfRotationInDegreeMin, m_particleInitSelfRotationInDegreeMax) / 180f * (float)Math.PI;
+		p1.m_velocity = UnityEngine.Random.Range(m_particleVelocityPerSecondsMin, m_particleVelocityPerSecondsMax);
+		_InitParticlePosition(p1);
+		_InitParticleDirection(p1);
 	}
 
-	protected virtual void _InitParticlePosition(GPUParticle _1)
+	protected virtual void _InitParticlePosition(GPUParticle p1)
 	{
 	}
 
-	protected virtual void _InitParticleDirection(GPUParticle _1)
+	protected virtual void _InitParticleDirection(GPUParticle p1)
 	{
-		_1.m_direction.x = UnityEngine.Random.Range(m_directionMin.x, m_directionMax.x);
-		_1.m_direction.y = UnityEngine.Random.Range(m_directionMin.y, m_directionMax.y);
-		_1.m_direction.z = UnityEngine.Random.Range(m_directionMin.z, m_directionMax.z);
-		_1.m_direction.Normalize();
+		p1.m_direction.x = UnityEngine.Random.Range(m_directionMin.x, m_directionMax.x);
+		p1.m_direction.y = UnityEngine.Random.Range(m_directionMin.y, m_directionMax.y);
+		p1.m_direction.z = UnityEngine.Random.Range(m_directionMin.z, m_directionMax.z);
+		p1.m_direction.Normalize();
 	}
 }

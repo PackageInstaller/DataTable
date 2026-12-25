@@ -12,19 +12,19 @@ public class ActorBufActiveCondInOpenSpace : ActorBufActiveCondBase
 
 	private readonly int _0024pG;
 
-	public ActorBufActiveCondInOpenSpace(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondInOpenSpace(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024oG = _1.CondParam1;
-		_0024OG = _1.CondParam2 > 0;
-		_0024pG = _1.CondParam3;
+		_0024oG = p1.CondParam1;
+		_0024OG = p1.CondParam2 > 0;
+		_0024pG = p1.CondParam3;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		BattleActorChar battleActorChar = _1._0024al();
-		BattleGrid battleGrid = battleActorChar._0024SFC();
-		IEnumerable<BattleGrid> enumerable = SkillFormHelper._0024ay(_1._0024El(), battleGrid, null, _0024oG);
+		BattleActorChar battleActorChar = p1._0024al();
+		BattleGrid p2 = battleActorChar._0024oGC();
+		IEnumerable<BattleGrid> enumerable = SkillFormHelper._0024Cy(p1._0024El(), p2, null, _0024oG);
 		if (_0024pG > 0 && _0024pG != enumerable.Count())
 		{
 			return false;

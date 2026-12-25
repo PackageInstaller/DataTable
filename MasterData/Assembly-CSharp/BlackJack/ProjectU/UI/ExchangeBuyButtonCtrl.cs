@@ -34,31 +34,31 @@ public class ExchangeBuyButtonCtrl : UIControllerBase
 	[AutoBind("./ExchangeText", AutoBindAttribute.InitState.NotInit, true)]
 	public Text m_exchangeText;
 
-	public void ShowBuyState(bool _1)
+	public void ShowBuyState(bool p1)
 	{
-		m_buyBtnState.SetToUIStateExtra(_1 ? "Normal" : "Grey", true);
-		m_goVoucher.SetActiveSafely(_1: false);
-		m_txtVoucher.SetActiveSafely(_1: false);
-		m_goMoney.SetActiveSafely(_1: false);
-		m_imgCurrency.SetActiveSafely(_1: false);
-		m_exchangeText.SetActiveSafely(_1: false);
-		m_txtPriceGrey.SetActiveSafely(!_1);
-		m_txtPrice.SetActiveSafely(_1);
-		m_txtPrice.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ExchangeStoreTip2);
-		m_txtPriceGrey.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ExchangeStoreTip2);
+		m_buyBtnState.SetToUIStateExtra(p1 ? "Normal" : "Grey", p2: true);
+		m_goVoucher.SetActiveSafely(p2: false);
+		m_txtVoucher.SetActiveSafely(p2: false);
+		m_goMoney.SetActiveSafely(p2: false);
+		m_imgCurrency.SetActiveSafely(p2: false);
+		m_exchangeText.SetActiveSafely(p2: false);
+		m_txtPriceGrey.SetActiveSafely(!p1);
+		m_txtPrice.SetActiveSafely(p1);
+		m_txtPrice.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ExchangeStoreTip2);
+		m_txtPriceGrey.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_ExchangeStoreTip2);
 	}
 
-	public void ShowBuyState2(bool _1)
+	public void ShowBuyState2(bool p1)
 	{
-		m_buyBtnState.SetToUIStateExtra(_1 ? "Normal" : "Grey", true);
-		m_goVoucher.SetActiveSafely(_1: false);
-		m_txtVoucher.SetActiveSafely(_1: false);
-		m_goMoney.SetActiveSafely(_1: false);
-		m_imgCurrency.SetActiveSafely(_1: false);
-		m_txtPriceGrey.SetActiveSafely(_1: false);
-		m_txtPrice.SetActiveSafely(_1: false);
-		m_exchangeText.SetActiveSafely(_1: true);
-		if (_1)
+		m_buyBtnState.SetToUIStateExtra(p1 ? "Normal" : "Grey", p2: true);
+		m_goVoucher.SetActiveSafely(p2: false);
+		m_txtVoucher.SetActiveSafely(p2: false);
+		m_goMoney.SetActiveSafely(p2: false);
+		m_imgCurrency.SetActiveSafely(p2: false);
+		m_txtPriceGrey.SetActiveSafely(p2: false);
+		m_txtPrice.SetActiveSafely(p2: false);
+		m_exchangeText.SetActiveSafely(p2: true);
+		if (p1)
 		{
 			UIUtility.SetTextGray(m_exchangeText.gameObject);
 		}

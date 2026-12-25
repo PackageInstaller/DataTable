@@ -21,12 +21,12 @@ public class UIToggleList<T> where T : UIToggleItemBase
 
 	public Transform m_itemListRoot;
 
-	public void Create(Transform _1, int _1, int _1, bool _1, int _1 = -1)
+	public void Create(Transform p1, int p2, int p3, bool p4, int p5 = -1)
 	{
-		m_itemListRoot = _1;
-		for (int i = _1; i < m_itemListRoot.childCount; i++)
+		m_itemListRoot = p1;
+		for (int i = p2; i < m_itemListRoot.childCount; i++)
 		{
-			if (i >= _1)
+			if (i >= p3)
 			{
 				break;
 			}
@@ -39,25 +39,25 @@ public class UIToggleList<T> where T : UIToggleItemBase
 			};
 			m_toggleList.Add(itemToggleCtrl);
 		}
-		m_isAutoExclusive = _1;
-		m_defaultToggleIdx = _1;
+		m_isAutoExclusive = p4;
+		m_defaultToggleIdx = p5;
 		m_toggleFlag = 0;
 	}
 
-	public virtual bool ToggleClickableCheck(T _1)
+	public virtual bool ToggleClickableCheck(T p1)
 	{
 		return true;
 	}
 
-	public virtual void OnSelectChanged(T _1)
+	public virtual void OnSelectChanged(T p1)
 	{
-		if (_1.m_isSelected && m_isAutoExclusive)
+		if (p1.m_isSelected && m_isAutoExclusive)
 		{
 			for (int i = 0; i < m_toggleList.Count; i++)
 			{
-				if (!(m_toggleList.get_Item(i) == _1) && m_toggleList.get_Item(i).m_isSelected)
+				if (!(m_toggleList.get_Item(i) == p1) && m_toggleList.get_Item(i).m_isSelected)
 				{
-					m_toggleList.get_Item(i).SetSelected(false, false);
+					m_toggleList.get_Item(i).SetSelected(p1: false, p2: false);
 				}
 			}
 		}
@@ -82,45 +82,45 @@ public class UIToggleList<T> where T : UIToggleItemBase
 		}
 		if (m_toggleFlag == 0 && m_defaultToggleIdx >= 0)
 		{
-			m_toggleList.get_Item(m_defaultToggleIdx).SetSelected(true, false);
+			m_toggleList.get_Item(m_defaultToggleIdx).SetSelected(p1: true, p2: false);
 			m_toggleFlag |= 1 << m_defaultToggleIdx;
 			m_toggleIdx = m_defaultToggleIdx;
 		}
 	}
 
-	public T GetToggle(int _1)
+	public T GetToggle(int p1)
 	{
-		if (_1 >= 0 && _1 < m_toggleList.Count)
+		if (p1 >= 0 && p1 < m_toggleList.Count)
 		{
-			return m_toggleList.get_Item(_1);
+			return m_toggleList.get_Item(p1);
 		}
 		return null;
 	}
 
-	public bool CheckToggleSelect(int _1)
+	public bool CheckToggleSelect(int p1)
 	{
-		return (m_toggleFlag & _1) != 0;
+		return (m_toggleFlag & p1) != 0;
 	}
 
-	public int ToggleFlagWithMask(int _1)
+	public int ToggleFlagWithMask(int p1)
 	{
-		return m_toggleFlag & _1;
+		return m_toggleFlag & p1;
 	}
 
-	public void ResetSelect(int _1)
+	public void ResetSelect(int p1)
 	{
 		m_toggleIdx = -1;
-		m_toggleFlag = _1 & ~(-1 << m_toggleList.Count);
+		m_toggleFlag = p1 & ~(-1 << m_toggleList.Count);
 		for (int i = 0; i < m_toggleList.Count; i++)
 		{
 			if (CheckToggleSelect(1 << i))
 			{
-				m_toggleList.get_Item(i).SetSelected(true, false);
+				m_toggleList.get_Item(i).SetSelected(p1: true, p2: false);
 				m_toggleIdx = i;
 			}
 			else
 			{
-				m_toggleList.get_Item(i).SetSelected(false, false);
+				m_toggleList.get_Item(i).SetSelected(p1: false, p2: false);
 			}
 		}
 		if (m_eventOnToggleSetChanged != null)

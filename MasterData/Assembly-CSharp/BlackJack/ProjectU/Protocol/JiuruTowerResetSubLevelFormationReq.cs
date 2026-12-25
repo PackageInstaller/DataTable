@@ -44,11 +44,11 @@ public sealed class JiuruTowerResetSubLevelFormationReq : IMessage<JiuruTowerRes
 	}
 
 	[DebuggerNonUserCode]
-	public JiuruTowerResetSubLevelFormationReq(JiuruTowerResetSubLevelFormationReq _1)
+	public JiuruTowerResetSubLevelFormationReq(JiuruTowerResetSubLevelFormationReq p1)
 		: this()
 	{
-		SubLevelId_ = _1.SubLevelId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SubLevelId_ = p1.SubLevelId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class JiuruTowerResetSubLevelFormationReq : IMessage<JiuruTowerRes
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as JiuruTowerResetSubLevelFormationReq);
+		return Equals(p1 as JiuruTowerResetSubLevelFormationReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(JiuruTowerResetSubLevelFormationReq _1)
+	public bool Equals(JiuruTowerResetSubLevelFormationReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SubLevelId != _1.SubLevelId)
+		if (SubLevelId != p1.SubLevelId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class JiuruTowerResetSubLevelFormationReq : IMessage<JiuruTowerRes
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SubLevelId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SubLevelId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SubLevelId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class JiuruTowerResetSubLevelFormationReq : IMessage<JiuruTowerRes
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(JiuruTowerResetSubLevelFormationReq _1)
+	public void MergeFrom(JiuruTowerResetSubLevelFormationReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SubLevelId != 0)
+			if (p1.SubLevelId != 0)
 			{
-				SubLevelId = _1.SubLevelId;
+				SubLevelId = p1.SubLevelId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				SubLevelId = _1.ReadInt32();
+				SubLevelId = p1.ReadInt32();
 			}
 		}
 	}

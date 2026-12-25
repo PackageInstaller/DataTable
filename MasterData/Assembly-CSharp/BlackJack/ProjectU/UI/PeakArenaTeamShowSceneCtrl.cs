@@ -11,31 +11,31 @@ public class PeakArenaTeamShowSceneCtrl : PeakArenaResultSceneCtrlBase
 
 	private Camera m_sceneCamera;
 
-	protected override void OnInit(BattleResultDataCollection _1)
+	protected override void OnInit(BattleResultDataCollection p1)
 	{
-		base.OnInit(_1);
-		m_mvpCampRoot.SetActiveSafely(_1: false);
-		m_mvpCameraRoot.SetActiveSafely(_1: false);
-		m_teamCampRoot.SetActiveSafely(_1: true);
-		m_teamCameraRoot.SetActiveSafely(_1: true);
+		base.OnInit(p1);
+		m_mvpCampRoot.SetActiveSafely(p2: false);
+		m_mvpCameraRoot.SetActiveSafely(p2: false);
+		m_teamCampRoot.SetActiveSafely(p2: true);
+		m_teamCameraRoot.SetActiveSafely(p2: true);
 		EnsureRoleCtrls();
 		if (m_roleCtrls.Count == 0)
 		{
 			return;
 		}
-		List<PeakArenaTeamCharInfo> peakArenaTeamDisplayActors = _1.peakArenaResultFeatureData.peakArenaTeamDisplayActors;
+		List<PeakArenaTeamCharInfo> peakArenaTeamDisplayActors = p1.peakArenaResultFeatureData.peakArenaTeamDisplayActors;
 		for (int i = 0; i < m_roleCtrls.Count; i++)
 		{
-			int num = 0;
-			int num2 = 0;
+			int p2 = 0;
+			int p3 = 0;
 			if (i < peakArenaTeamDisplayActors.Count)
 			{
-				num = peakArenaTeamDisplayActors.get_Item(i).CharId;
-				num2 = peakArenaTeamDisplayActors.get_Item(i).SkinId;
+				p2 = peakArenaTeamDisplayActors.get_Item(i).CharId;
+				p3 = peakArenaTeamDisplayActors.get_Item(i).SkinId;
 			}
 			PeakArenaResultSlotSetting component = m_roleCtrls.get_Item(i).GetComponent<PeakArenaResultSlotSetting>();
-			bool flag = !(component != null) || !component.Animation.Contains("Sit");
-			m_roleCtrls.get_Item(i).UpdateRole(num, num2, flag);
+			bool p4 = !(component != null) || !component.Animation.Contains("Sit");
+			m_roleCtrls.get_Item(i).UpdateRole(p2, p3, p4);
 		}
 	}
 
@@ -59,8 +59,8 @@ public class PeakArenaTeamShowSceneCtrl : PeakArenaResultSceneCtrlBase
 		{
 			for (int i = 0; i < m_teamCampRoot.transform.childCount; i++)
 			{
-				GameObject gameObject = m_teamCampRoot.transform.GetChild(i).gameObject;
-				m_roleCtrls.Add(gameObject.GetOrAddComponent<PeakArenaResultRoleCtrl>());
+				GameObject p = m_teamCampRoot.transform.GetChild(i).gameObject;
+				m_roleCtrls.Add(p.GetOrAddComponent<PeakArenaResultRoleCtrl>());
 			}
 		}
 	}

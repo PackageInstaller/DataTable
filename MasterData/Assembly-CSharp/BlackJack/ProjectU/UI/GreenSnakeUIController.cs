@@ -119,17 +119,17 @@ public class GreenSnakeUIController : UIControllerBase
 
 	public event Action<ConfigDataUnrealSeaInfo> EventOnClick;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdateView(ILBOperationalActivityBase _1, int _1 = 0)
+	public void UpdateView(ILBOperationalActivityBase p1, int p2 = 0)
 	{
-		m_activityBase = _1;
-		InitData(_1);
+		m_activityBase = p1;
+		InitData(p2);
 		InitList();
-		ShowList(_1);
+		ShowList(p2);
 		PlayCurItemSelectState();
 		UpdateContent();
 		UpdateOnceAgainBtn();
@@ -137,35 +137,35 @@ public class GreenSnakeUIController : UIControllerBase
 
 	public void UpdatePageChg()
 	{
-		m_shangItemList.ForEach((GreenSnakeLevelItemUIController greenSnakeLevelItemUIController) =>
+		m_shangItemList.ForEach((GreenSnakeLevelItemUIController p2) =>
 		{
-			greenSnakeLevelItemUIController.SetActiveSafely(_1: true);
+			p2.SetActiveSafely(p2: true);
 		});
-		m_xiaItemList.ForEach((GreenSnakeLevelItemUIController greenSnakeLevelItemUIController) =>
+		m_xiaItemList.ForEach((GreenSnakeLevelItemUIController p2) =>
 		{
-			greenSnakeLevelItemUIController.SetActiveSafely(_1: true);
+			p2.SetActiveSafely(p2: true);
 		});
 		LockUITask.ShowLockUI(LockUIType.GameLock);
 		bool isShang = m_curChapterType == UnrealSeaNodeChapterType.UnrealSeaNodeChapterType_ShangTie;
-		m_curItemCtrl.SetSelect(_1: false);
+		m_curItemCtrl.SetSelect(p1: false);
 		m_curItemCtrl = null;
 		m_curChapterType = ((!isShang) ? UnrealSeaNodeChapterType.UnrealSeaNodeChapterType_ShangTie : UnrealSeaNodeChapterType.UnrealSeaNodeChapterType_DownTie);
-		string text = (isShang ? "Show" : "ShowBack");
+		string p = (isShang ? "Show" : "ShowBack");
 		m_buttonGroup.enabled = true;
-		m_buttonGroupCtrl.SetToUIStateExtra(text, _1: false, _1: true, delegate
+		m_buttonGroupCtrl.SetToUIStateExtra(p, p2: false, p3: true, (bool flag) =>
 		{
 			m_isPlayPageAni = false;
 			if (m_curItemCtrl != null)
 			{
-				m_curItemCtrl.SetSelect(_1: true);
+				m_curItemCtrl.SetSelect(p1: true);
 			}
-			m_shangItemList.ForEach((GreenSnakeLevelItemUIController greenSnakeLevelItemUIController) =>
+			m_shangItemList.ForEach((GreenSnakeLevelItemUIController p2) =>
 			{
-				greenSnakeLevelItemUIController.SetActiveSafely(!isShang);
+				p2.SetActiveSafely(!isShang);
 			});
-			m_xiaItemList.ForEach((GreenSnakeLevelItemUIController greenSnakeLevelItemUIController) =>
+			m_xiaItemList.ForEach((GreenSnakeLevelItemUIController p2) =>
 			{
-				greenSnakeLevelItemUIController.SetActiveSafely(isShang);
+				p2.SetActiveSafely(isShang);
 			});
 			LockUITask.HideLockUI();
 		});
@@ -193,25 +193,25 @@ public class GreenSnakeUIController : UIControllerBase
 		m_spineContentCtrl.ClearCharActor();
 	}
 
-	public void PlayChapterAni(int _1, int _1, bool _1 = true)
+	public void PlayChapterAni(int p1, int p2, bool p3 = true)
 	{
-		if (_1)
+		if (p3)
 		{
 			LockUITask.ShowLockUI(LockUIType.GameLock);
 		}
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			m_spineContentCtrl.PlayChapterOutAnimation(_1, () =>
+			m_spineContentCtrl.PlayChapterOutAnimation(p1, () =>
 			{
-				if (_1 != 0)
+				if (p2 != 0)
 				{
-					PlayChapterAni(0, _1);
+					PlayChapterAni(0, p2);
 				}
 			});
 			return;
 		}
-		m_spineContentCtrl.PlayChapterAnimation(_1);
-		if (_1)
+		m_spineContentCtrl.PlayChapterAnimation(p2);
+		if (p3)
 		{
 			Singleton<TimerManager>.Instance.Start(1f, () =>
 			{
@@ -220,14 +220,14 @@ public class GreenSnakeUIController : UIControllerBase
 		}
 	}
 
-	public void PlayPassAnimation(Action _1 = null)
+	public void PlayPassAnimation(Action p1 = null)
 	{
-		m_spineContentCtrl.PlayPassAnimation(_1);
+		m_spineContentCtrl.PlayPassAnimation(p1);
 	}
 
-	public void SetPassSpineActive(bool _1)
+	public void SetPassSpineActive(bool p1)
 	{
-		m_spineContentCtrl.SetPassSpineActive(_1);
+		m_spineContentCtrl.SetPassSpineActive(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -248,7 +248,7 @@ public class GreenSnakeUIController : UIControllerBase
 		m_spineContentCtrl = GameObjectUtility.AddControllerToGameObject<GreenSnakeSpineContentController>(m_spineDummy);
 	}
 
-	private void InitData(int _1)
+	private void InitData(int p1)
 	{
 		m_shangConfList.Clear();
 		m_xiaConfList.Clear();
@@ -265,7 +265,7 @@ public class GreenSnakeUIController : UIControllerBase
 				m_xiaConfList.Add(item);
 			}
 		}
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p1);
 		if (configDataUnrealSeaInfo != null)
 		{
 			m_curChapterType = configDataUnrealSeaInfo.ChapterType;
@@ -275,19 +275,19 @@ public class GreenSnakeUIController : UIControllerBase
 	private void InitList()
 	{
 		m_buttonGroup.enabled = false;
-		m_shangItemList.ForEach((GreenSnakeLevelItemUIController greenSnakeLevelItemUIController) =>
+		m_shangItemList.ForEach((GreenSnakeLevelItemUIController p1) =>
 		{
-			greenSnakeLevelItemUIController.SetActiveSafely(_1: false);
-			greenSnakeLevelItemUIController.GetComponent<CanvasGroup>().alpha = 1f;
+			p1.SetActiveSafely(p2: false);
+			p1.GetComponent<CanvasGroup>().alpha = 1f;
 		});
-		m_xiaItemList.ForEach((GreenSnakeLevelItemUIController greenSnakeLevelItemUIController) =>
+		m_xiaItemList.ForEach((GreenSnakeLevelItemUIController p1) =>
 		{
-			greenSnakeLevelItemUIController.SetActiveSafely(_1: false);
-			greenSnakeLevelItemUIController.GetComponent<CanvasGroup>().alpha = 1f;
+			p1.SetActiveSafely(p2: false);
+			p1.GetComponent<CanvasGroup>().alpha = 1f;
 		});
 	}
 
-	private void ShowList(int _1 = 0)
+	private void ShowList(int p1 = 0)
 	{
 		List<GreenSnakeLevelItemUIController> curItemList = CurItemList;
 		List<ConfigDataUnrealSeaInfo> curConfList = CurConfList;
@@ -296,16 +296,16 @@ public class GreenSnakeUIController : UIControllerBase
 			GreenSnakeLevelItemUIController greenSnakeLevelItemUIController = curItemList.get_Item(i);
 			if (i < curConfList.Count)
 			{
-				greenSnakeLevelItemUIController.SetActiveSafely(_1: true);
+				greenSnakeLevelItemUIController.SetActiveSafely(p2: true);
 				greenSnakeLevelItemUIController.ShowItem(curConfList.get_Item(i), i);
-				if (_1 != 0 && _1 == curConfList.get_Item(i).ID)
+				if (p1 != 0 && p1 == curConfList.get_Item(i).ID)
 				{
 					m_curItemCtrl = greenSnakeLevelItemUIController;
 				}
 			}
 			else
 			{
-				greenSnakeLevelItemUIController.SetActiveSafely(_1: false);
+				greenSnakeLevelItemUIController.SetActiveSafely(p2: false);
 			}
 			if (m_curItemCtrl == null)
 			{
@@ -318,7 +318,7 @@ public class GreenSnakeUIController : UIControllerBase
 	{
 		if (m_curItemCtrl != null)
 		{
-			m_curItemCtrl.SetSelect(_1: true);
+			m_curItemCtrl.SetSelect(p1: true);
 			PlayChapterAni(0, m_curItemCtrl.ConfSeaInfo.ID);
 		}
 	}
@@ -326,9 +326,9 @@ public class GreenSnakeUIController : UIControllerBase
 	public void UpdateOnceAgainBtn()
 	{
 		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = m_xiaConfList.get_Item(0);
-		int  = 0;
-		bool flag = GameStaticVar.gamePlayer._0024PzD(m_activityBase._0024pIe(), configDataUnrealSeaInfo.ID, out );
-		m_onceAgainButton.SetActiveSafely(flag);
+		int p = 0;
+		bool p2 = GameStaticVar.gamePlayer._0024Rae(m_activityBase._0024eke(), configDataUnrealSeaInfo.ID, out p);
+		m_onceAgainButton.SetActiveSafely(p2);
 		CanvasGroup component = m_onceAgainButton.GetComponent<CanvasGroup>();
 		if ((bool)component)
 		{
@@ -337,21 +337,21 @@ public class GreenSnakeUIController : UIControllerBase
 		m_showState.SetToUIStateExtra("Normal");
 	}
 
-	private void OnEventOnClickCb(GreenSnakeLevelItemUIController _1)
+	private void OnEventOnClickCb(GreenSnakeLevelItemUIController p1)
 	{
-		if (m_isPlayPageAni || m_curItemCtrl == _1)
+		if (m_isPlayPageAni || m_curItemCtrl == p1)
 		{
 			return;
 		}
-		if (!_1.IsUnLock)
+		if (!p1.IsUnLock)
 		{
-			if (_1.m_error == 7310 && !GreenSnakeUtils.GetLeftOpenTime(_1.ConfSeaInfo).Equals(TimeSpan.Zero))
+			if (p1.m_error == 7310 && !GreenSnakeUtils.GetLeftOpenTime(p1.ConfSeaInfo).Equals(TimeSpan.Zero))
 			{
-				string arg = UIUtility.TimeSpanToString(GreenSnakeUtils.GetLeftOpenTime(_1.ConfSeaInfo));
-				arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossUnlock2), arg);
+				string arg = UIUtility.TimeSpanToString(GreenSnakeUtils.GetLeftOpenTime(p1.ConfSeaInfo));
+				arg = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ChasmBossUnlock2), arg);
 				TipWindowUITask.ShowTipWindow(arg);
 			}
-			else if (_1.m_error == 7303)
+			else if (p1.m_error == 7303)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_OldRegionTip1);
 			}
@@ -361,15 +361,15 @@ public class GreenSnakeUIController : UIControllerBase
 			}
 			return;
 		}
-		int num = 0;
+		int p2 = 0;
 		if (m_curItemCtrl != null)
 		{
-			m_curItemCtrl.SetSelect(_1: false);
-			num = m_curItemCtrl.ConfSeaInfo.ID;
+			m_curItemCtrl.SetSelect(p1: false);
+			p2 = m_curItemCtrl.ConfSeaInfo.ID;
 		}
-		m_curItemCtrl = _1;
-		m_curItemCtrl.SetSelect(_1: true);
-		PlayChapterAni(num, m_curItemCtrl.ConfSeaInfo.ID);
+		m_curItemCtrl = p1;
+		m_curItemCtrl.SetSelect(p1: true);
+		PlayChapterAni(p2, m_curItemCtrl.ConfSeaInfo.ID);
 		UpdateContent();
 		AudioPlayUtility.PlaySoundIndependently("UI_BaiShe_Transition");
 		AudioPlayUtility.PlaySoundIndependently("UI_BaiShe_XuanZe");
@@ -384,13 +384,13 @@ public class GreenSnakeUIController : UIControllerBase
 		ConfigDataUnrealSeaInfo confSeaInfo = m_curItemCtrl.ConfSeaInfo;
 		m_titleText.text = confSeaInfo.Name;
 		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(confSeaInfo.BattleSectionId);
-		m_energy.SetActiveSafely(_1: false);
+		m_energy.SetActiveSafely(p2: false);
 		if (configDataUnrealSeaBattleSectionInfo != null)
 		{
 			ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel);
-			if (configDataUnrealSeaLevelInfo != null && !GameStaticVar.gamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID))
+			if (configDataUnrealSeaLevelInfo != null && !GameStaticVar.gamePlayer._0024qae(configDataUnrealSeaLevelInfo.ID))
 			{
-				m_energy.SetActiveSafely(_1: true);
+				m_energy.SetActiveSafely(p2: true);
 				m_energyValueTxt.text = configDataUnrealSeaLevelInfo.FirstEnergySuccess.ToString();
 			}
 		}

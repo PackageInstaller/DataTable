@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerTianDiJourney : IGamePlayerTianDiJourneyBase
 {
-	void _0024MdD(List<TianDiJourneyMilestoneRankQueryItem> _1);
+	void _0024OeD(List<TianDiJourneyMilestoneRankQueryItem> p1);
 
-	void _0024ndD(List<TianDiJourneyAbyssChallengeHardItem> _1);
+	void _0024peD(List<TianDiJourneyAbyssChallengeHardItem> p1);
 }

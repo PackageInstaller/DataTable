@@ -71,13 +71,13 @@ public sealed class ConfigDataRandomDropRewardInfo : IMessage<ConfigDataRandomDr
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRandomDropRewardInfo(ConfigDataRandomDropRewardInfo _1)
+	public ConfigDataRandomDropRewardInfo(ConfigDataRandomDropRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		DropType_ = _1.DropType_;
-		ShowItems_ = _1.ShowItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		DropType_ = p1.DropType_;
+		ShowItems_ = p1.ShowItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ConfigDataRandomDropRewardInfo : IMessage<ConfigDataRandomDr
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRandomDropRewardInfo);
+		return Equals(p1 as ConfigDataRandomDropRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRandomDropRewardInfo _1)
+	public bool Equals(ConfigDataRandomDropRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (DropType != _1.DropType)
+		if (DropType != p1.DropType)
 		{
 			return false;
 		}
-		if (!ShowItems_.Equals(_1.ShowItems_))
+		if (!ShowItems_.Equals(p1.ShowItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ConfigDataRandomDropRewardInfo : IMessage<ConfigDataRandomDr
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (DropType != DropType.DropType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)DropType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)DropType);
 		}
-		ShowItems_.WriteTo(_1, _repeated_ShowItems_codec);
+		ShowItems_.WriteTo(p1, _repeated_ShowItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,24 +185,24 @@ public sealed class ConfigDataRandomDropRewardInfo : IMessage<ConfigDataRandomDr
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRandomDropRewardInfo _1)
+	public void MergeFrom(ConfigDataRandomDropRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.DropType != DropType.DropType_Unknow)
+		if (p1.DropType != DropType.DropType_Unknow)
 		{
-			DropType = _1.DropType;
+			DropType = p1.DropType;
 		}
 		if (ShowItems_ == CommonFields.DefaultItemInfos)
 		{
 			ShowItems_ = CommonFields.TempItemInfos;
-			ShowItems_.Add(_1.ShowItems_);
+			ShowItems_.Add(p1.ShowItems_);
 			if (ShowItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -214,33 +214,33 @@ public sealed class ConfigDataRandomDropRewardInfo : IMessage<ConfigDataRandomDr
 		}
 		else
 		{
-			ShowItems_.Add(_1.ShowItems_);
+			ShowItems_.Add(p1.ShowItems_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				DropType_ = (DropType)_1.ReadEnum();
+				DropType_ = (DropType)p1.ReadEnum();
 				break;
 			case 34u:
 				if (ShowItems_ == CommonFields.DefaultItemInfos)
 				{
 					ShowItems_ = CommonFields.TempItemInfos;
-					ShowItems_.AddEntriesFrom(_1, _repeated_ShowItems_codec);
+					ShowItems_.AddEntriesFrom(p1, _repeated_ShowItems_codec);
 					if (ShowItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -252,7 +252,7 @@ public sealed class ConfigDataRandomDropRewardInfo : IMessage<ConfigDataRandomDr
 				}
 				else
 				{
-					ShowItems_.AddEntriesFrom(_1, _repeated_ShowItems_codec);
+					ShowItems_.AddEntriesFrom(p1, _repeated_ShowItems_codec);
 				}
 				break;
 			}

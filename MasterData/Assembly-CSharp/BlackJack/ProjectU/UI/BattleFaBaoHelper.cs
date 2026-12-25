@@ -12,7 +12,7 @@ public class BattleFaBaoHelper
 {
 	private static int GetFabaoCarryId()
 	{
-		return GameStaticVar.gamePlayer._0024gwd();
+		return GameStaticVar.gamePlayer._0024ixd();
 	}
 
 	public static bool IsFaBaoFunctionOpen()
@@ -20,10 +20,10 @@ public class BattleFaBaoHelper
 		bool result = false;
 		if (BattleStaticVar.mainBattle != null)
 		{
-			ConfigDataBattleSceneInfo configDataBattleSceneInfo = BattleStaticVar.mainBattle._0024gdd();
+			ConfigDataBattleSceneInfo configDataBattleSceneInfo = BattleStaticVar.mainBattle._0024ied();
 			if (configDataBattleSceneInfo != null)
 			{
-				result = GameStaticVar.gamePlayer._0024ESD(configDataBattleSceneInfo.ID);
+				result = GameStaticVar.gamePlayer._0024GTD(configDataBattleSceneInfo.ID);
 			}
 		}
 		return result;
@@ -31,11 +31,11 @@ public class BattleFaBaoHelper
 
 	public static bool IsBattleEquippedAnyFaBao()
 	{
-		if (!(BattleStaticVar.mainBattle._0024lUC(BattleStaticVar.hostTeamControllerId) is BattleTeamPlayer battleTeamPlayer))
+		if (!(BattleStaticVar.mainBattle._0024LVC(BattleStaticVar.hostTeamControllerId) is BattleTeamPlayer battleTeamPlayer))
 		{
 			return false;
 		}
-		return battleTeamPlayer._0024hIA().Any();
+		return battleTeamPlayer._0024WIA().Any();
 	}
 
 	public static bool IsHaveEmptyFaBaoSlot()
@@ -43,7 +43,7 @@ public class BattleFaBaoHelper
 		bool result = false;
 		foreach (ConfigDataFaBaoCarryInfo carrySlot in ConfigDataLoader.Instance.GetConfigDataFaBaoCarry(GetFabaoCarryId()).CarrySlots)
 		{
-			if (GameStaticVar.gamePlayer._0024DSD(carrySlot.SlotId) && GameStaticVar.gamePlayer._0024eSD(carrySlot.SlotId) == 0)
+			if (GameStaticVar.gamePlayer._0024FTD(carrySlot.SlotId) && GameStaticVar.gamePlayer._0024gTD(carrySlot.SlotId) == 0)
 			{
 				result = true;
 				break;
@@ -52,33 +52,33 @@ public class BattleFaBaoHelper
 		return result;
 	}
 
-	public static bool TryGetFaBaoEquipSlotId(IFaBaoActor _1, ref int _1)
+	public static bool TryGetFaBaoEquipSlotId(IFaBaoActor p1, ref int p2)
 	{
 		bool result = false;
-		int num = _1._0024RNC();
+		int num = p1._0024qOC();
 		foreach (ConfigDataFaBaoCarryInfo carrySlot in ConfigDataLoader.Instance.GetConfigDataFaBaoCarry(GetFabaoCarryId()).CarrySlots)
 		{
-			if (GameStaticVar.gamePlayer._0024DSD(carrySlot.SlotId) && GameStaticVar.gamePlayer._0024eSD(carrySlot.SlotId) == num)
+			if (GameStaticVar.gamePlayer._0024FTD(carrySlot.SlotId) && GameStaticVar.gamePlayer._0024gTD(carrySlot.SlotId) == num)
 			{
 				result = true;
-				_1 = carrySlot.SlotId;
+				p2 = carrySlot.SlotId;
 				break;
 			}
 		}
 		return result;
 	}
 
-	public static bool IsFaBaoEquipped(IFaBaoActor _1)
+	public static bool IsFaBaoEquipped(IFaBaoActor p1)
 	{
-		int _2 = -1;
-		return TryGetFaBaoEquipSlotId(_1, ref _2);
+		int p2 = -1;
+		return TryGetFaBaoEquipSlotId(p1, ref p2);
 	}
 
-	public static int GetFaBaoEquipSlotId(IFaBaoActor _1)
+	public static int GetFaBaoEquipSlotId(IFaBaoActor p1)
 	{
-		int _2 = -1;
-		TryGetFaBaoEquipSlotId(_1, ref _2);
-		return _2;
+		int p2 = -1;
+		TryGetFaBaoEquipSlotId(p1, ref p2);
+		return p2;
 	}
 
 	public static int GetBestSlotId4FaBao()
@@ -87,7 +87,7 @@ public class BattleFaBaoHelper
 		int num = int.MinValue;
 		foreach (ConfigDataFaBaoCarryInfo carrySlot in ConfigDataLoader.Instance.GetConfigDataFaBaoCarry(GetFabaoCarryId()).CarrySlots)
 		{
-			if (GameStaticVar.gamePlayer._0024DSD(carrySlot.SlotId) && GameStaticVar.gamePlayer._0024eSD(carrySlot.SlotId) == 0 && num < carrySlot.SlotRatio)
+			if (GameStaticVar.gamePlayer._0024FTD(carrySlot.SlotId) && GameStaticVar.gamePlayer._0024gTD(carrySlot.SlotId) == 0 && num < carrySlot.SlotRatio)
 			{
 				num = carrySlot.SlotRatio;
 				result = carrySlot.SlotId;
@@ -96,20 +96,20 @@ public class BattleFaBaoHelper
 		return result;
 	}
 
-	public static bool TryGetFaBaoActorWithSlotId(int _1, out BattleActorFaBao _1)
+	public static bool TryGetFaBaoActorWithSlotId(int p1, out BattleActorFaBao p2)
 	{
-		_1 = null;
-		BattleTeamBase battleTeamBase = BattleStaticVar.mainBattle._0024lUC(BattleStaticVar.hostTeamControllerId);
+		p2 = null;
+		BattleTeamBase battleTeamBase = BattleStaticVar.mainBattle._0024LVC(BattleStaticVar.hostTeamControllerId);
 		if (battleTeamBase == null)
 		{
 			return false;
 		}
-		int num = battleTeamBase._0024qiA(_1);
+		int p3 = battleTeamBase._0024fIA(p1);
 		if (!(battleTeamBase is BattleTeamPlayer battleTeamPlayer))
 		{
 			return false;
 		}
-		_1 = battleTeamPlayer._0024GIA(num);
+		p2 = battleTeamPlayer._0024wIA(p3);
 		return true;
 	}
 
@@ -118,7 +118,7 @@ public class BattleFaBaoHelper
 		int num = 0;
 		foreach (ConfigDataFaBaoCarryInfo carrySlot in ConfigDataLoader.Instance.GetConfigDataFaBaoCarry(GetFabaoCarryId()).CarrySlots)
 		{
-			if (GameStaticVar.gamePlayer._0024DSD(carrySlot.SlotId))
+			if (GameStaticVar.gamePlayer._0024FTD(carrySlot.SlotId))
 			{
 				num++;
 			}
@@ -126,65 +126,65 @@ public class BattleFaBaoHelper
 		return num;
 	}
 
-	public static string GetFaBaoDescription(IFaBaoActor _1)
+	public static string GetFaBaoDescription(IFaBaoActor p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
 		StringBuilder stringBuilder = new StringBuilder();
-		_1._0024uNC(out var _2, out var _);
-		if (_2 != null)
+		p1._0024SOC(out var p2, out var _);
+		if (p2 != null)
 		{
-			stringBuilder.Append(ConfigDataUtils._0024MGb(_2.SkillDescStrKey));
+			stringBuilder.Append(ConfigDataUtils._0024Shb(p2.SkillDescStrKey));
 		}
-		ConfigDataFaBaoInfo configDataFaBaoInfo = _1._0024Dpd();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = p1._0024Fqd();
 		new List<FaBaoSoulSlotInfo>();
 		foreach (int soulSlot in configDataFaBaoInfo.SoulSlots)
 		{
-			FaBaoSoulSlotInfo faBaoSoulSlotInfo = _1._0024wNC(soulSlot, out var _4);
-			if (faBaoSoulSlotInfo != null && (_4 == FaBaoSoulType.FaBaoSoulType_Linbao || faBaoSoulSlotInfo.LinbaoId != 0) && ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoInfo(faBaoSoulSlotInfo.LinbaoId) != null)
+			FaBaoSoulSlotInfo faBaoSoulSlotInfo = p1._0024UOC(soulSlot, out var p4);
+			if (faBaoSoulSlotInfo != null && (p4 == FaBaoSoulType.FaBaoSoulType_Linbao || faBaoSoulSlotInfo.LinbaoId != 0) && ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoInfo(faBaoSoulSlotInfo.LinbaoId) != null)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(faBaoSoulSlotInfo.LinbaoId);
 				if (configDataItemInfo != null)
 				{
-					stringBuilder.AppendFormat("\n\n[{0}]{1}", ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey), ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey));
+					stringBuilder.AppendFormat("\n\n[{0}]{1}", ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey), ConfigDataUtils._0024Shb(configDataItemInfo.ItemDescStrKey));
 				}
 			}
 		}
 		return stringBuilder.ToString();
 	}
 
-	public static string GetFaBaoDescription(ICommonActorCompFaBao _1)
+	public static string GetFaBaoDescription(ICommonActorCompFaBao p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
 		StringBuilder stringBuilder = new StringBuilder();
-		_1._0024uNC(out var _2, out var _);
-		if (_2 != null)
+		p1._0024SOC(out var p2, out var _);
+		if (p2 != null)
 		{
-			stringBuilder.Append(ConfigDataUtils._0024MGb(_2.SkillDescStrKey));
+			stringBuilder.Append(ConfigDataUtils._0024Shb(p2.SkillDescStrKey));
 		}
-		ConfigDataFaBaoInfo configDataFaBaoInfo = _1._0024nNC();
+		ConfigDataFaBaoInfo configDataFaBaoInfo = p1._0024LOC();
 		new List<FaBaoSoulSlotInfo>();
 		foreach (int soulSlot in configDataFaBaoInfo.SoulSlots)
 		{
-			FaBaoSoulSlotInfo faBaoSoulSlotInfo = _1._0024wNC(soulSlot, out var _4);
-			if (faBaoSoulSlotInfo != null && (_4 == FaBaoSoulType.FaBaoSoulType_Linbao || faBaoSoulSlotInfo.LinbaoId != 0) && ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoInfo(faBaoSoulSlotInfo.LinbaoId) != null)
+			FaBaoSoulSlotInfo faBaoSoulSlotInfo = p1._0024UOC(soulSlot, out var p4);
+			if (faBaoSoulSlotInfo != null && (p4 == FaBaoSoulType.FaBaoSoulType_Linbao || faBaoSoulSlotInfo.LinbaoId != 0) && ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoInfo(faBaoSoulSlotInfo.LinbaoId) != null)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(faBaoSoulSlotInfo.LinbaoId);
 				if (configDataItemInfo != null)
 				{
-					stringBuilder.AppendFormat("\n\n[{0}]{1}", ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey), ConfigDataUtils._0024MGb(configDataItemInfo.ItemDescStrKey));
+					stringBuilder.AppendFormat("\n\n[{0}]{1}", ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey), ConfigDataUtils._0024Shb(configDataItemInfo.ItemDescStrKey));
 				}
 			}
 		}
 		return stringBuilder.ToString();
 	}
 
-	public static void DebugLogError(string _1)
+	public static void DebugLogError(string p1)
 	{
 	}
 
@@ -195,6 +195,6 @@ public class BattleFaBaoHelper
 		{
 			return false;
 		}
-		return gamePlayer._0024lkd(BattleStaticVar.battleType)?._0024AKd(BattleStaticVar.battleType) ?? false;
+		return gamePlayer._0024nld(BattleStaticVar.battleType)?._0024CLd(BattleStaticVar.battleType) ?? false;
 	}
 }

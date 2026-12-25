@@ -34,32 +34,32 @@ public class HomeXianSetUIController : UIControllerBase
 	[AutoBind("./ButtonGroup/Text3", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_text3;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public void ShowPanel()
 	{
-		m_toggleGroup._0024SSb(LocalUserConfig.Instance.Data.m_homeSettingIndex, true, false);
+		m_toggleGroup._0024aTb(LocalUserConfig.Instance.Data.m_homeSettingIndex, p2: true, p3: false);
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
 		m_toggleGroup.actionOnSelectionChanged = ActionOnModeChanged;
-		m_toggleGroup._0024USb(m_button1);
-		m_button1._0024xSb(0);
-		m_toggleGroup._0024USb(m_button2);
-		m_button2._0024xSb(1);
-		m_toggleGroup._0024USb(m_button3);
-		m_button3._0024xSb(2);
+		m_toggleGroup._0024cTb(m_button1);
+		m_button1._0024ETb(0);
+		m_toggleGroup._0024cTb(m_button2);
+		m_button2._0024ETb(1);
+		m_toggleGroup._0024cTb(m_button3);
+		m_button3._0024ETb(2);
 	}
 
-	private void ActionOnModeChanged(ToggleStateBtnUIController _1)
+	private void ActionOnModeChanged(ToggleStateBtnUIController p1)
 	{
-		int homeSettingIndex = (int)_1._0024XSb();
+		int homeSettingIndex = (int)p1._0024fTb();
 		LocalUserConfig.Instance.Data.m_homeSettingIndex = homeSettingIndex;
 		LocalUserConfig.Instance.Save();
 	}

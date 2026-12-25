@@ -24,19 +24,19 @@ public class GuildBattleStageItemController : ScrollItemBaseUIController
 		m_stageTxt = transform.Find("TopTitleGroup/DateText").GetComponent<Text>();
 	}
 
-	public void UpdateView(GuildBattleStageRecordInfo _1, Action<string> _1)
+	public void UpdateView(GuildBattleStageRecordInfo p1, Action<string> p2)
 	{
-		int num = ((_1 != null && _1.GuildInfos != null) ? _1.GuildInfos.Count : 0);
+		int num = ((p1 != null && p1.GuildInfos != null) ? p1.GuildInfos.Count : 0);
 		for (int i = 0; i < num && i < m_items.Count; i++)
 		{
-			m_items.get_Item(i).SetActiveSafely(_1: true);
-			m_items.get_Item(i).UpdateView(i + 1, _1.GuildInfos.get_Item(i), _1);
+			m_items.get_Item(i).SetActiveSafely(p2: true);
+			m_items.get_Item(i).UpdateView(i + 1, p1.GuildInfos.get_Item(i), p2);
 		}
 		for (int j = num; j < m_items.Count; j++)
 		{
-			m_items.get_Item(j).SetActiveSafely(_1: false);
+			m_items.get_Item(j).SetActiveSafely(p2: false);
 		}
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleBattle);
-		m_stageTxt.text = string.Format(format, UIUtility.GetSingleChineseNumber((int)(_1.Stage - 4)));
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleBattle);
+		m_stageTxt.text = string.Format(format, UIUtility.GetSingleChineseNumber((int)(p1.Stage - 4)));
 	}
 }

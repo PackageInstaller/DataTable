@@ -6,13 +6,13 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectHuanShouCrystalPlanInfo
 {
 	[CompilerGenerated]
-	private int _0024vQA;
+	private int _0024orA;
 
 	[CompilerGenerated]
-	private string _0024VQA;
+	private string _0024OrA;
 
 	[CompilerGenerated]
-	private int _0024wQA;
+	private int _0024prA;
 
 	public List<long> SlotCrystalIdList = new List<long>();
 
@@ -21,12 +21,12 @@ public class SBSectHuanShouCrystalPlanInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vQA;
+			return _0024orA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vQA = value;
+			_0024orA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class SBSectHuanShouCrystalPlanInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VQA;
+			return _0024OrA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VQA = value;
+			_0024OrA = value;
 		}
 	}
 
@@ -49,16 +49,16 @@ public class SBSectHuanShouCrystalPlanInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wQA;
+			return _0024prA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wQA = value;
+			_0024prA = value;
 		}
 	}
 
-	public bool _0024Ylb()
+	public bool _0024Emb()
 	{
 		if (PlateId == 0)
 		{

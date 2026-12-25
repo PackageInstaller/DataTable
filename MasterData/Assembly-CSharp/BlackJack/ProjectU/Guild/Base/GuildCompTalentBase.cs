@@ -12,10 +12,10 @@ public abstract class GuildCompTalentBase : GuildCompBase, IGuildCompTalentBase,
 
 	protected IGuildCompMembersBase m_compMembersBase;
 
-	protected GuildCompTalentBase(IGuildCompOwner _1, IGuildTalentDataContainerBase _1)
-		: base(_1)
+	protected GuildCompTalentBase(IGuildCompOwner p1, IGuildTalentDataContainerBase p2)
+		: base(p1)
 	{
-		m_dcBase = _1;
+		m_dcBase = p2;
 	}
 
 	public override bool Init()
@@ -24,113 +24,113 @@ public abstract class GuildCompTalentBase : GuildCompBase, IGuildCompTalentBase,
 		{
 			return false;
 		}
-		m_compBasicBase = m_owner._0024hcC();
-		m_compMembersBase = m_owner._0024HcC();
+		m_compBasicBase = m_owner._0024cdC();
+		m_compMembersBase = m_owner._0024CdC();
 		return true;
 	}
 
-	public GuildTalentStatusInfo _0024WbC(int _1)
+	public GuildTalentStatusInfo _0024RcC(int p1)
 	{
-		return m_dcBase._0024udC(_1);
+		return m_dcBase._0024peC(p1);
 	}
 
-	public bool _0024xbC(string _1, int _1, bool _1, out int _1)
+	public bool _0024scC(string p1, int p2, bool p3, out int p4)
 	{
-		if (!_0024fG(_1))
+		if (!_0024fG(p2))
 		{
-			_1 = 6184;
+			p4 = 6184;
 			return false;
 		}
-		if (_0024FG(_1))
+		if (_0024FG(p2))
 		{
-			_1 = 6183;
+			p4 = 6183;
 			return false;
 		}
-		GuildMemberInfo guildMemberInfo = _0024hG(_1);
+		GuildMemberInfo guildMemberInfo = _0024hG(p1);
 		if (guildMemberInfo == null)
 		{
-			_1 = 6105;
+			p4 = 6105;
 			return false;
 		}
 		int num = 0;
-		ConfigableConstId configableConstId;
-		if (_1)
+		ConfigableConstId p5;
+		if (p3)
 		{
-			configableConstId = ConfigableConstId.ConfigableConstId_GuildTalentDonateItemWeekTimes;
+			p5 = ConfigableConstId.ConfigableConstId_GuildTalentDonateItemWeekTimes;
 			num = guildMemberInfo.WeekDonationItem;
 		}
 		else
 		{
-			configableConstId = ConfigableConstId.ConfigableConstId_GuildTalentDonateCurrencyWeekTimes;
+			p5 = ConfigableConstId.ConfigableConstId_GuildTalentDonateCurrencyWeekTimes;
 			num = guildMemberInfo.WeekDonationCrystal;
 		}
-		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
+		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(p5);
 		if (num >= configDataConfigableConstInt)
 		{
-			_1 = 6181;
+			p4 = 6181;
 			return false;
 		}
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	public int _0024XbC()
+	public int _0024ScC()
 	{
-		return m_dcBase._0024vdC();
+		return m_dcBase._0024qeC();
 	}
 
-	public bool _0024ybC(string _1, int _1, out int _1)
+	public bool _0024tcC(string p1, int p2, out int p3)
 	{
-		GuildMemberInfo guildMemberInfo = _0024hG(_1);
+		GuildMemberInfo guildMemberInfo = _0024hG(p1);
 		if (guildMemberInfo.Title != GuildTitle.Chairman && guildMemberInfo.Title != GuildTitle.ViceChairman)
 		{
-			_1 = 6185;
+			p3 = 6185;
 			return false;
 		}
-		if (!_0024fG(_1))
+		if (!_0024fG(p2))
 		{
-			_1 = 6184;
+			p3 = 6184;
 			return false;
 		}
-		if (_0024FG(_1))
+		if (_0024FG(p2))
 		{
-			_1 = 6183;
+			p3 = 6183;
 			return false;
 		}
-		_1 = 0;
+		p3 = 0;
 		return true;
 	}
 
-	public bool _0024YbC(string _1, out int _1)
+	public bool _0024TcC(string p1, out int p2)
 	{
-		if (_0024XbC() == 0)
+		if (_0024ScC() == 0)
 		{
-			_1 = 6186;
+			p2 = 6186;
 			return false;
 		}
-		GuildMemberInfo guildMemberInfo = _0024hG(_1);
+		GuildMemberInfo guildMemberInfo = _0024hG(p1);
 		if (guildMemberInfo.Title != GuildTitle.Chairman && guildMemberInfo.Title != GuildTitle.ViceChairman)
 		{
-			_1 = 6185;
+			p2 = 6185;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public void _0024zbC(int _1)
+	public void _0024ucC(int p1)
 	{
-		m_dcBase._0024VdC(_1);
+		m_dcBase._0024QeC(p1);
 	}
 
-	public void _0024ZbC()
+	public void _0024UcC()
 	{
-		m_dcBase._0024VdC(0);
+		m_dcBase._0024QeC(0);
 	}
 
-	public int _0024aBC(GuildTalentTreeEffectType _1)
+	public int _0024vcC(GuildTalentTreeEffectType p1)
 	{
-		List<ConfigDataGuildTalentTree> guildTalentsFromEffectId = ConfigDataLoader.Instance.GetGuildTalentsFromEffectId(_1);
+		List<ConfigDataGuildTalentTree> guildTalentsFromEffectId = ConfigDataLoader.Instance.GetGuildTalentsFromEffectId(p1);
 		if (guildTalentsFromEffectId == null || guildTalentsFromEffectId.Count == 0)
 		{
 			return 0;
@@ -147,10 +147,10 @@ public abstract class GuildCompTalentBase : GuildCompBase, IGuildCompTalentBase,
 		return num;
 	}
 
-	public List<int> _0024ABC()
+	public List<int> _0024VcC()
 	{
-		GuildTalentTreeEffectType guildTalentTreeEffectType = GuildTalentTreeEffectType.GuildTalentTreeEffectType_BuffEffect;
-		List<ConfigDataGuildTalentTree> guildTalentsFromEffectId = ConfigDataLoader.Instance.GetGuildTalentsFromEffectId(guildTalentTreeEffectType);
+		GuildTalentTreeEffectType p = GuildTalentTreeEffectType.GuildTalentTreeEffectType_BuffEffect;
+		List<ConfigDataGuildTalentTree> guildTalentsFromEffectId = ConfigDataLoader.Instance.GetGuildTalentsFromEffectId(p);
 		if (guildTalentsFromEffectId == null || guildTalentsFromEffectId.Count == 0)
 		{
 			return EnumerableEmptyRefs.EmptyListInts;
@@ -167,21 +167,21 @@ public abstract class GuildCompTalentBase : GuildCompBase, IGuildCompTalentBase,
 		return list;
 	}
 
-	protected void _0024EG(int _1, int _1, int _1)
+	protected void _0024EG(int p1, int p2, int p3)
 	{
-		m_dcBase._0024UdC(_1, _1, _1);
+		m_dcBase._0024PeC(p1, p2, p3);
 	}
 
-	protected bool _0024fG(int _1)
+	protected bool _0024fG(int p1)
 	{
-		ConfigDataGuildTalentTree configDataGuildTalentTree = ConfigDataLoader.Instance.GetConfigDataGuildTalentTree(_1);
+		ConfigDataGuildTalentTree configDataGuildTalentTree = ConfigDataLoader.Instance.GetConfigDataGuildTalentTree(p1);
 		if (configDataGuildTalentTree == null)
 		{
 			return false;
 		}
 		foreach (Prerequest prerequest in configDataGuildTalentTree.Prerequests)
 		{
-			if (_0024WbC(prerequest.TalentID).m_level < prerequest.Level)
+			if (_0024RcC(prerequest.TalentID).m_level < prerequest.Level)
 			{
 				return false;
 			}
@@ -189,34 +189,34 @@ public abstract class GuildCompTalentBase : GuildCompBase, IGuildCompTalentBase,
 		return true;
 	}
 
-	protected bool _0024FG(int _1)
+	protected bool _0024FG(int p1)
 	{
-		ConfigDataGuildTalentTree configDataGuildTalentTree = ConfigDataLoader.Instance.GetConfigDataGuildTalentTree(_1);
+		ConfigDataGuildTalentTree configDataGuildTalentTree = ConfigDataLoader.Instance.GetConfigDataGuildTalentTree(p1);
 		if (configDataGuildTalentTree == null)
 		{
 			return false;
 		}
-		return configDataGuildTalentTree.LevelExp.Count <= _0024gG(_1);
+		return configDataGuildTalentTree.LevelExp.Count <= _0024gG(p1);
 	}
 
-	protected int _0024gG(int _1)
+	protected int _0024gG(int p1)
 	{
-		return _0024WbC(_1)?.m_level ?? 0;
+		return _0024RcC(p1)?.m_level ?? 0;
 	}
 
 	protected void _0024GG()
 	{
 		foreach (KeyValuePair<int, ConfigDataGuildTalentTree> item in ConfigDataLoader.Instance.GetAllConfigDataGuildTalentTree())
 		{
-			if (_0024WbC(item.Key) == null)
+			if (_0024RcC(item.Key) == null)
 			{
-				m_dcBase._0024wdC(item.Key);
+				m_dcBase._0024reC(item.Key);
 			}
 		}
 	}
 
-	protected GuildMemberInfo _0024hG(string _1)
+	protected GuildMemberInfo _0024hG(string p1)
 	{
-		return m_compMembersBase._0024FBC(_1);
+		return m_compMembersBase._0024ACC(p1);
 	}
 }

@@ -44,11 +44,11 @@ public sealed class EnchantmentScrollSelectReceiveRewardReq : IMessage<Enchantme
 	}
 
 	[DebuggerNonUserCode]
-	public EnchantmentScrollSelectReceiveRewardReq(EnchantmentScrollSelectReceiveRewardReq _1)
+	public EnchantmentScrollSelectReceiveRewardReq(EnchantmentScrollSelectReceiveRewardReq p1)
 		: this()
 	{
-		SelectTimesRewardIndex_ = _1.SelectTimesRewardIndex_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SelectTimesRewardIndex_ = p1.SelectTimesRewardIndex_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class EnchantmentScrollSelectReceiveRewardReq : IMessage<Enchantme
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as EnchantmentScrollSelectReceiveRewardReq);
+		return Equals(p1 as EnchantmentScrollSelectReceiveRewardReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(EnchantmentScrollSelectReceiveRewardReq _1)
+	public bool Equals(EnchantmentScrollSelectReceiveRewardReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SelectTimesRewardIndex != _1.SelectTimesRewardIndex)
+		if (SelectTimesRewardIndex != p1.SelectTimesRewardIndex)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class EnchantmentScrollSelectReceiveRewardReq : IMessage<Enchantme
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SelectTimesRewardIndex != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SelectTimesRewardIndex);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SelectTimesRewardIndex);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class EnchantmentScrollSelectReceiveRewardReq : IMessage<Enchantme
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(EnchantmentScrollSelectReceiveRewardReq _1)
+	public void MergeFrom(EnchantmentScrollSelectReceiveRewardReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SelectTimesRewardIndex != 0)
+			if (p1.SelectTimesRewardIndex != 0)
 			{
-				SelectTimesRewardIndex = _1.SelectTimesRewardIndex;
+				SelectTimesRewardIndex = p1.SelectTimesRewardIndex;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				SelectTimesRewardIndex = _1.ReadInt32();
+				SelectTimesRewardIndex = p1.ReadInt32();
 			}
 		}
 	}

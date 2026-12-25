@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.CommonDefine.CommonDefine;
 
 public static class CliqueChallengeHelper
 {
-	public static CliqueChallengeMode GetModeByLevelType(CliqueChallengeLevelType _1)
+	public static CliqueChallengeMode GetModeByLevelType(CliqueChallengeLevelType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case CliqueChallengeLevelType.CliqueChallengeLevelType_NormalEvent:
 		case CliqueChallengeLevelType.CliqueChallengeLevelType_NormalBattle:
@@ -18,9 +18,9 @@ public static class CliqueChallengeHelper
 		}
 	}
 
-	public static BattleType GetBattleTypeByLevelType(CliqueChallengeLevelType _1)
+	public static BattleType GetBattleTypeByLevelType(CliqueChallengeLevelType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			CliqueChallengeLevelType.CliqueChallengeLevelType_NormalBattle => BattleType.BattleType_CliqueChallengeNormal, 
 			CliqueChallengeLevelType.CliqueChallengeLevelType_ChallengeBattle => BattleType.BattleType_CliqueChallengeChallenge, 
@@ -28,13 +28,13 @@ public static class CliqueChallengeHelper
 		};
 	}
 
-	public static RankingListType GetRankingListTypeByCliqueType(CliqueChallengeCliqueType _1, bool _1)
+	public static RankingListType GetRankingListTypeByCliqueType(CliqueChallengeCliqueType p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
 			return RankingListType.RankingListType_CliqueChallengeEnergyAct;
 		}
-		return _1 switch
+		return p1 switch
 		{
 			CliqueChallengeCliqueType.CliqueChallengeCliqueType_PanSha => RankingListType.RankingListType_PanShaChallengeTotalScore, 
 			CliqueChallengeCliqueType.CliqueChallengeCliqueType_TianXuan => RankingListType.RankingListType_TianXuanChallengeTotalScore, 
@@ -49,9 +49,9 @@ public static class CliqueChallengeHelper
 		};
 	}
 
-	public static CliqueChallengeCliqueType GetCliqueTypeByRankingListType(RankingListType _1)
+	public static CliqueChallengeCliqueType GetCliqueTypeByRankingListType(RankingListType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			RankingListType.RankingListType_PanShaChallengeTotalScore => CliqueChallengeCliqueType.CliqueChallengeCliqueType_PanSha, 
 			RankingListType.RankingListType_TianXuanChallengeTotalScore => CliqueChallengeCliqueType.CliqueChallengeCliqueType_TianXuan, 

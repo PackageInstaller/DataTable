@@ -4,9 +4,9 @@ namespace MarchingBytes;
 
 public interface IPool
 {
-	GameObject GetObjectFromPool(string _1, Vector3 _1, Quaternion _1);
+	GameObject GetObjectFromPool(string p1, Vector3 p2, Quaternion p3);
 
-	GameObject GetObjectFromPool(string _1);
+	GameObject GetObjectFromPool(string p1);
 
-	void ReturnObjectToPool(GameObject _1, bool _1 = true);
+	void ReturnObjectToPool(GameObject p1, bool p2 = true);
 }

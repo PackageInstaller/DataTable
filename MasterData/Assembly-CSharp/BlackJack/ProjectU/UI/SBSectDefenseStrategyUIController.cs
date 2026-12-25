@@ -31,13 +31,13 @@ public class SBSectDefenseStrategyUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Init(bool _1, int _1)
+	public void Init(bool p1, int p2)
 	{
-		m_isReadOnly = _1;
-		GameObject gameObject = (_1 ? m_scrollViewOutBattle : m_scrollViewInBattle);
-		GameObject gameObject2 = ((!_1) ? m_scrollViewOutBattle : m_scrollViewInBattle);
-		gameObject.SetActiveSafely(_1: true);
-		gameObject2.SetActiveSafely(_1: false);
+		m_isReadOnly = p1;
+		GameObject gameObject = (p1 ? m_scrollViewOutBattle : m_scrollViewInBattle);
+		GameObject p3 = ((!p1) ? m_scrollViewOutBattle : m_scrollViewInBattle);
+		gameObject.SetActiveSafely(p2: true);
+		p3.SetActiveSafely(p2: false);
 		m_currentStrategyScrollViewUI = gameObject.GetComponent<DefenseStrategyScrollViewUI>();
 		if (m_currentStrategyScrollViewUI == null)
 		{
@@ -49,18 +49,18 @@ public class SBSectDefenseStrategyUIController : UIControllerBase
 			{
 				EventOnStrategyItemSelect(obj);
 			}
-		}, _1, _1);
+		}, p1, p2);
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
 		string text = (m_isReadOnly ? "Show1" : "Show");
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainState, _1 ? text : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainState, p1 ? text : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void RefreshUI(int _1)
+	public void RefreshUI(int p1)
 	{
-		m_currentStrategyScrollViewUI.RefreshUI(_1);
+		m_currentStrategyScrollViewUI.RefreshUI(p1);
 	}
 }

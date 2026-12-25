@@ -37,8 +37,8 @@ public class TianDiJourneyTrophyTotalItemUIController : UIControllerBase
 		{
 			return;
 		}
-		BusinessCard businessCard = projectUPlayerContext.GamePlayer._0024FyD();
-		IDictionary<int, DateTime> dictionary = projectUPlayerContext.GamePlayer._0024QjD();
+		BusinessCard businessCard = projectUPlayerContext.GamePlayer._0024HzD();
+		IDictionary<int, DateTime> dictionary = projectUPlayerContext.GamePlayer._0024SkD();
 		int num = 0;
 		int num2 = 0;
 		int num3 = 0;

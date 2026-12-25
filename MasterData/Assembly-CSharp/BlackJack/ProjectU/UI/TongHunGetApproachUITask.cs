@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class TongHunGetApproachUITask(string _1) : UITask(typeof(TongHunGetApproachUITask).Name)
+public sealed class TongHunGetApproachUITask(string p1) : UITask(typeof(TongHunGetApproachUITask).Name)
 {
 	private TongHunGetApproachUIController m_mainCtrl;
 
@@ -43,12 +43,12 @@ public sealed class TongHunGetApproachUITask(string _1) : UITask(typeof(TongHunG
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static TongHunGetApproachUITask StartUITask(ConfigDataSoulSuitInfo _1, UIIntent _1, List<SoulItemInfo> _1 = null)
+	public static TongHunGetApproachUITask StartUITask(ConfigDataSoulSuitInfo p1, UIIntent p2, List<SoulItemInfo> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(TongHunGetApproachUITask).Name);
-		uIIntentReturnable.SetParam("suitInfo", _1);
-		uIIntentReturnable.SetParam("totalItems", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is TongHunGetApproachUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(TongHunGetApproachUITask).Name);
+		uIIntentReturnable.SetParam("suitInfo", p1);
+		uIIntentReturnable.SetParam("totalItems", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is TongHunGetApproachUITask result))
 		{
 			Debug.LogError("start TongHunGetApproachUITask error! ");
 			return null;
@@ -56,9 +56,9 @@ public sealed class TongHunGetApproachUITask(string _1) : UITask(typeof(TongHunG
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -71,9 +71,9 @@ public sealed class TongHunGetApproachUITask(string _1) : UITask(typeof(TongHunG
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -132,7 +132,7 @@ public sealed class TongHunGetApproachUITask(string _1) : UITask(typeof(TongHunG
 				m_suitCnfInfo = uIIntentReturnable.GetClassParam<ConfigDataSoulSuitInfo>("suitInfo");
 				m_totalItems = uIIntentReturnable.GetClassParam<List<SoulItemInfo>>("totalItems");
 			}
-			PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_suitCnfInfo, m_totalItems);
 	}
@@ -155,18 +155,18 @@ public sealed class TongHunGetApproachUITask(string _1) : UITask(typeof(TongHunG
 		base.UnregisterPlayerContextEvents();
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnGetApproachClick(int _1)
+	private void OnGetApproachClick(int p1)
 	{
 		Pause();
-		ItemGetApproachUITask.StartUITask(ItemType.ItemType_Soul, _1, m_currIntent, -1, () =>
+		ItemGetApproachUITask.StartUITask(ItemType.ItemType_Soul, p1, m_currIntent, -1, () =>
 		{
 			UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(ItemGetApproachUITask).Name);
 			if (uITaskBase != null && uITaskBase.CurrentIntent is UIIntentReturnable uIIntentReturnable)

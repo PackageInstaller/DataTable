@@ -14,13 +14,13 @@ public class DivineWeaponEnhanceOneClickUpgradeNetTask : NetWorkTaskBase
 
 	private DivineWeaponEnhanceGroupType m_groupType;
 
-	public DivineWeaponEnhanceOneClickUpgradeNetTask(int _1, DivineWeaponEnhanceGroupType _1, int _1, int _1)
-		: base(10f, true, false)
+	public DivineWeaponEnhanceOneClickUpgradeNetTask(int p1, DivineWeaponEnhanceGroupType p2, int p3, int p4)
+		: base(10f, p2: true, p3: false)
 	{
-		m_charId = _1;
-		m_groupType = _1;
-		m_index = _1;
-		m_level = _1;
+		m_charId = p1;
+		m_groupType = p2;
+		m_index = p3;
+		m_level = p4;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -38,12 +38,12 @@ public class DivineWeaponEnhanceOneClickUpgradeNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnDivineWeaponEnhance(int _1, int _1, DivineWeaponEnhanceGroupType _1, int _1, int _1)
+	protected void OnDivineWeaponEnhance(int p1, int p2, DivineWeaponEnhanceGroupType p3, int p4, int p5)
 	{
-		Result = _1;
-		m_charId = _1;
-		m_groupType = _1;
-		m_index = _1;
+		Result = p1;
+		m_charId = p2;
+		m_groupType = p3;
+		m_index = p4;
 		OnTransactionComplete();
 	}
 

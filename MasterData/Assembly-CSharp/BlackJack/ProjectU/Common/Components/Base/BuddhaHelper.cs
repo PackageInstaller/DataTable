@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class BuddhaHelper
 {
-	public static int _0024RnB(int _1, List<int> _1)
+	public static int _0024aoB(int p1, List<int> p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return 0;
 		}
 		int num = 0;
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			num += _0024snB(_1, item);
+			num += _0024AoB(p1, item);
 		}
 		return num;
 	}
 
-	public static int _0024snB(int _1, int _1)
+	public static int _0024AoB(int p1, int p2)
 	{
-		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(_1);
+		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(p2);
 		if (configDataBuddhaAffixInfo == null)
 		{
 			return 0;
 		}
-		ConfigDataBuddhaAffixLevelInfo levelData = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
+		ConfigDataBuddhaAffixLevelInfo levelData = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(p1);
 		if (levelData == null || levelData.LevelType == BuddhaLevelType.BuddhaLevelType_Daily)
 		{
 			return configDataBuddhaAffixInfo.DifficultyScore;

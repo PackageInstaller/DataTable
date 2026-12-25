@@ -112,15 +112,15 @@ public sealed class BotGameBotAck : IMessage<BotGameBotAck>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public BotGameBotAck(BotGameBotAck _1)
+	public BotGameBotAck(BotGameBotAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		BeBottedUserId_ = _1.BeBottedUserId_;
-		BotPoints_ = _1.BotPoints_;
-		AddBot_ = _1.AddBot_;
-		BottedInfo_ = ((_1.BottedInfo_ != null) ? _1.BottedInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		BeBottedUserId_ = p1.BeBottedUserId_;
+		BotPoints_ = p1.BotPoints_;
+		AddBot_ = p1.AddBot_;
+		BottedInfo_ = ((p1.BottedInfo_ != null) ? p1.BottedInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class BotGameBotAck : IMessage<BotGameBotAck>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BotGameBotAck);
+		return Equals(p1 as BotGameBotAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BotGameBotAck _1)
+	public bool Equals(BotGameBotAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (BeBottedUserId != _1.BeBottedUserId)
+		if (BeBottedUserId != p1.BeBottedUserId)
 		{
 			return false;
 		}
-		if (BotPoints != _1.BotPoints)
+		if (BotPoints != p1.BotPoints)
 		{
 			return false;
 		}
-		if (AddBot != _1.AddBot)
+		if (AddBot != p1.AddBot)
 		{
 			return false;
 		}
-		if (!object.Equals(BottedInfo, _1.BottedInfo))
+		if (!object.Equals(BottedInfo, p1.BottedInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class BotGameBotAck : IMessage<BotGameBotAck>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (BeBottedUserId.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(BeBottedUserId);
+			p1.WriteRawTag(18);
+			p1.WriteString(BeBottedUserId);
 		}
 		if (BotPoints != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BotPoints);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BotPoints);
 		}
 		if (AddBot)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(AddBot);
+			p1.WriteRawTag(32);
+			p1.WriteBool(AddBot);
 		}
 		if (BottedInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(BottedInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(BottedInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,68 +272,68 @@ public sealed class BotGameBotAck : IMessage<BotGameBotAck>, IMessage, IEquatabl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BotGameBotAck _1)
+	public void MergeFrom(BotGameBotAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.BeBottedUserId.Length != 0)
+		if (p1.BeBottedUserId.Length != 0)
 		{
-			BeBottedUserId = _1.BeBottedUserId;
+			BeBottedUserId = p1.BeBottedUserId;
 		}
-		if (_1.BotPoints != 0)
+		if (p1.BotPoints != 0)
 		{
-			BotPoints = _1.BotPoints;
+			BotPoints = p1.BotPoints;
 		}
-		if (_1.AddBot)
+		if (p1.AddBot)
 		{
-			AddBot = _1.AddBot;
+			AddBot = p1.AddBot;
 		}
-		if (_1.BottedInfo_ != null)
+		if (p1.BottedInfo_ != null)
 		{
 			if (BottedInfo_ == null)
 			{
 				BottedInfo_ = new ProBotGameBottedInfo();
 			}
-			BottedInfo.MergeFrom(_1.BottedInfo);
+			BottedInfo.MergeFrom(p1.BottedInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
-				BeBottedUserId = _1.ReadString();
+				BeBottedUserId = p1.ReadString();
 				break;
 			case 24u:
-				BotPoints = _1.ReadInt32();
+				BotPoints = p1.ReadInt32();
 				break;
 			case 32u:
-				AddBot = _1.ReadBool();
+				AddBot = p1.ReadBool();
 				break;
 			case 42u:
 				if (BottedInfo_ == null)
 				{
 					BottedInfo_ = new ProBotGameBottedInfo();
 				}
-				_1.ReadMessage(BottedInfo_);
+				p1.ReadMessage(BottedInfo_);
 				break;
 			}
 		}

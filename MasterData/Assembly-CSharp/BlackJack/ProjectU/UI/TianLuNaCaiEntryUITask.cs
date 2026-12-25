@@ -12,7 +12,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class TianLuNaCaiEntryUITask(string _1) : UITask(typeof(TianLuNaCaiEntryUITask).Name)
+public class TianLuNaCaiEntryUITask(string p1) : UITask(typeof(TianLuNaCaiEntryUITask).Name)
 {
 	private enum EntryState
 	{
@@ -55,10 +55,10 @@ public class TianLuNaCaiEntryUITask(string _1) : UITask(typeof(TianLuNaCaiEntryU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static TianLuNaCaiEntryUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static TianLuNaCaiEntryUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(TianLuNaCaiEntryUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is TianLuNaCaiEntryUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(TianLuNaCaiEntryUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is TianLuNaCaiEntryUITask result))
 		{
 			Debug.LogError("start TianLuNaCaiEntryUITask Error!");
 			return null;
@@ -66,17 +66,17 @@ public class TianLuNaCaiEntryUITask(string _1) : UITask(typeof(TianLuNaCaiEntryU
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_entryState = EntryState.StartEntry;
 		m_playerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		m_entryState = EntryState.StartEntry;
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -89,7 +89,7 @@ public class TianLuNaCaiEntryUITask(string _1) : UITask(typeof(TianLuNaCaiEntryU
 	{
 		if (m_entryState == EntryState.StartEntry)
 		{
-			ShowEntryUI(_1: true);
+			ShowEntryUI(p1: true);
 		}
 		else if (m_entryState == EntryState.ShowAchievement)
 		{
@@ -97,7 +97,7 @@ public class TianLuNaCaiEntryUITask(string _1) : UITask(typeof(TianLuNaCaiEntryU
 		}
 		else if (m_entryState == EntryState.ReturnToEntry)
 		{
-			ShowEntryUI(_1: false);
+			ShowEntryUI(p1: false);
 		}
 	}
 
@@ -138,10 +138,10 @@ public class TianLuNaCaiEntryUITask(string _1) : UITask(typeof(TianLuNaCaiEntryU
 	{
 	}
 
-	private void EventOnGetAchievementReward(int _1)
+	private void EventOnGetAchievementReward(int p1)
 	{
-		Debug.Log($"点击领取任务ID:{_1.ToString()}");
-		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(_1);
+		Debug.Log($"点击领取任务ID:{p1.ToString()}");
+		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(p1);
 		missionCompletedConfirmReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2))
@@ -161,16 +161,16 @@ public class TianLuNaCaiEntryUITask(string _1) : UITask(typeof(TianLuNaCaiEntryU
 		missionCompletedConfirmReqNetTask.Start();
 	}
 
-	private void OnStartGameBtnClick(UIControllerBase _1)
+	private void OnStartGameBtnClick(UIControllerBase p1)
 	{
 		if (!FestivalUtility.CheckActivityOpenBetweenStartAndEnd(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney))
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityNotOpen));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityNotOpen));
 			return;
 		}
-		ILBSpringFestivalMakeMoneyOperationalActivityBase iLBSpringFestivalMakeMoneyOperationalActivityBase = m_playerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney) as ILBSpringFestivalMakeMoneyOperationalActivityBase;
-		ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(iLBSpringFestivalMakeMoneyOperationalActivityBase._0024Nje());
-		int num = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024pje();
+		ILBSpringFestivalMakeMoneyOperationalActivityBase iLBSpringFestivalMakeMoneyOperationalActivityBase = m_playerContext.GamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney) as ILBSpringFestivalMakeMoneyOperationalActivityBase;
+		ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(iLBSpringFestivalMakeMoneyOperationalActivityBase._0024CKe());
+		int num = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024eKe();
 		int num2 = configDataSpringFestivalInfo?.PlayMakeMoneyCount ?? 0;
 		if (num < num2)
 		{
@@ -179,18 +179,18 @@ public class TianLuNaCaiEntryUITask(string _1) : UITask(typeof(TianLuNaCaiEntryU
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NewYearChallgeLimit));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_NewYearChallgeLimit));
 		}
 	}
 
-	private void OnDescriptionBtnClick(UIControllerBase _1)
+	private void OnDescriptionBtnClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SpringFestivallMakeMoney);
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainController.CreateUIProcess("Close"), _1: true, delegate
+		PlayUIProcess(m_mainController.CreateUIProcess("Close"), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Clear();
 			Pause();
@@ -198,7 +198,7 @@ public class TianLuNaCaiEntryUITask(string _1) : UITask(typeof(TianLuNaCaiEntryU
 		});
 	}
 
-	private void OnAchievementOpenBtnClick(UIControllerBase _1)
+	private void OnAchievementOpenBtnClick(UIControllerBase p1)
 	{
 		if (FestivalUtility.CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney))
 		{
@@ -207,21 +207,21 @@ public class TianLuNaCaiEntryUITask(string _1) : UITask(typeof(TianLuNaCaiEntryU
 		}
 	}
 
-	private void ShowEntryUI(bool _1)
+	private void ShowEntryUI(bool p1)
 	{
-		if (FestivalUtility.CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney, _1: false))
+		if (FestivalUtility.CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney, p2: false))
 		{
-			if (!(GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney) is ILBSpringFestivalMakeMoneyOperationalActivityBase iLBSpringFestivalMakeMoneyOperationalActivityBase))
+			if (!(GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney) is ILBSpringFestivalMakeMoneyOperationalActivityBase iLBSpringFestivalMakeMoneyOperationalActivityBase))
 			{
 				Debug.LogError("TianLuNaCaiEntryUITask :: ShowEntryUI: MakeMoney activity is null");
 				return;
 			}
-			ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(iLBSpringFestivalMakeMoneyOperationalActivityBase._0024Nje());
+			ConfigDataSpringFestivalInfo configDataSpringFestivalInfo = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(iLBSpringFestivalMakeMoneyOperationalActivityBase._0024CKe());
 			if (configDataSpringFestivalInfo == null)
 			{
 				return;
 			}
-			int num = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024pje();
+			int num = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024eKe();
 			int playMakeMoneyCount = configDataSpringFestivalInfo.PlayMakeMoneyCount;
 			m_mainController.UpdateGameNumTxt(playMakeMoneyCount - num, playMakeMoneyCount);
 		}
@@ -231,7 +231,7 @@ public class TianLuNaCaiEntryUITask(string _1) : UITask(typeof(TianLuNaCaiEntryU
 		}
 		TianLuNaCaiHelper.UpdateTianLuNaCaiChallengeRedPoint();
 		TianLuNaCaiHelper.UpdateTianLuNaCaiIconRedPoint();
-		if (_1)
+		if (p1)
 		{
 			PlayUIProcess(m_mainController.CreateUIProcess("Entrance"));
 		}
@@ -251,17 +251,17 @@ public class TianLuNaCaiEntryUITask(string _1) : UITask(typeof(TianLuNaCaiEntryU
 
 	private void UpdateAchievementViewData()
 	{
-		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024lxD(MissionType.MissionType_SpringFestivalMakeMoneyInfo).ToList();
+		List<ILBGamePlayerProcessingMissionBase> list = m_playerContext.GamePlayer._0024nyD(MissionType.MissionType_SpringFestivalMakeMoneyInfo).ToList();
 		foreach (ILBGamePlayerProcessingMissionBase item in list)
 		{
-			if (item._0024tHe())
+			if (item._0024ije())
 			{
-				Debug.Log($"可领取成就： {ConfigDataUtils._0024MGb(item._0024RHe().TitleStrKey)}");
+				Debug.Log($"可领取成就： {ConfigDataUtils._0024Shb(item._0024Gje().TitleStrKey)}");
 			}
 		}
-		List<int> list2 = m_playerContext.GamePlayer._0024LxD().ToList();
+		List<int> p = m_playerContext.GamePlayer._0024NyD().ToList();
 		Debug.Log(list.Count.ToString());
-		m_mainController.UpdateAchievementView(list, list2);
+		m_mainController.UpdateAchievementView(list, p);
 		Debug.Log(list.Count.ToString());
 		m_mainController.RegisterRewardEvent(EventOnGetAchievementReward);
 	}

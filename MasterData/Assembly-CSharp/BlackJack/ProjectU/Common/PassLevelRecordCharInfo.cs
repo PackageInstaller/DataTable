@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class PassLevelRecordCharInfo
 {
 	[CompilerGenerated]
-	private int _0024CLA;
+	private int _0024VLA;
 
 	[CompilerGenerated]
-	private Rarity _0024dLA;
+	private Rarity _0024wLA;
 
 	[CompilerGenerated]
-	private int _0024DLA;
+	private int _0024WLA;
 
 	[CompilerGenerated]
-	private int _0024eLA;
+	private int _0024xLA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024CLA;
+			return _0024VLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CLA = value;
+			_0024VLA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class PassLevelRecordCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024dLA;
+			return _0024wLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dLA = value;
+			_0024wLA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class PassLevelRecordCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DLA;
+			return _0024WLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DLA = value;
+			_0024WLA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class PassLevelRecordCharInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024eLA;
+			return _0024xLA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024eLA = value;
+			_0024xLA = value;
 		}
 	}
 

@@ -10,9 +10,9 @@ public class SBSectMechanismOrganSurgeryLearnNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public SBSectMechanismOrganSurgeryLearnNetTask(int _1)
+	public SBSectMechanismOrganSurgeryLearnNetTask(int p1)
 	{
-		m_organSurgeryId = _1;
+		m_organSurgeryId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class SBSectMechanismOrganSurgeryLearnNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSBSectOrganSurgeryStudyAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, int _1)
+	private void OnNetAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

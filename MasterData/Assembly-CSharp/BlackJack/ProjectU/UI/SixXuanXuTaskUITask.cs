@@ -56,29 +56,29 @@ public class SixXuanXuTaskUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, int _1, Action<bool> _1 = null, Action _1 = null)
+	public static void StartUITask(UIIntent p1, int p2, Action<bool> p3 = null, Action p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SixXuanXuTaskUITask).Name);
-		uIIntentReturnable.SetParam("EntryId", _1);
-		uIIntentReturnable.SetParam("ActionOnGetReward", _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SixXuanXuTaskUITask).Name);
+		uIIntentReturnable.SetParam("EntryId", p2);
+		uIIntentReturnable.SetParam("ActionOnGetReward", p4);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3);
 	}
 
-	public SixXuanXuTaskUITask(string _1)
-		: base(_1)
+	public SixXuanXuTaskUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1, _1: true);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1, p2: true);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1, _1: false);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1, p2: false);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -125,12 +125,12 @@ public class SixXuanXuTaskUITask : UITask
 		RefreshMainView(m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1, bool _1)
+	private void InitPipeLineCtx(UIIntent p1, bool p2)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			int structParam = uIIntentCustom.GetStructParam<int>("EntryId");
-			if (_1 || m_entryId != structParam)
+			if (p2 || m_entryId != structParam)
 			{
 				m_selectedTabType = SixXuanXuTaskTabType.Limited;
 				m_isNeedResetScrollPosition = true;
@@ -152,23 +152,23 @@ public class SixXuanXuTaskUITask : UITask
 		CommonActivityAchievementUITask.GetMissionList(m_limitedMissionIds, ref m_processingMissions, ref m_completedMissionList);
 	}
 
-	private void RefreshMainView(bool _1)
+	private void RefreshMainView(bool p1)
 	{
 		if (!(m_mainCtrl == null))
 		{
 			m_mainCtrl.UpdateTabView(m_entryConfig);
 			m_mainCtrl.UpdateMissionList(m_processingMissions, m_completedMissionList, m_isNeedResetScrollPosition);
 			m_isNeedResetScrollPosition = false;
-			if (_1)
+			if (p1)
 			{
-				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 			}
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -178,20 +178,20 @@ public class SixXuanXuTaskUITask : UITask
 		});
 	}
 
-	private void OnTabChanged(SixXuanXuTaskTabType _1)
+	private void OnTabChanged(SixXuanXuTaskTabType p1)
 	{
-		if (m_selectedTabType != _1)
+		if (m_selectedTabType != p1)
 		{
-			m_selectedTabType = _1;
+			m_selectedTabType = p1;
 			m_isNeedResetScrollPosition = true;
 			RefreshCurrentMissionList();
-			RefreshMainView(_1: false);
+			RefreshMainView(p1: false);
 		}
 	}
 
-	private void OnGetRewardButtonClick(int _1)
+	private void OnGetRewardButtonClick(int p1)
 	{
-		CommonActivityAchievementUITask.GetMissionReward(_1, (bool flag) =>
+		CommonActivityAchievementUITask.GetMissionReward(p1, (bool flag) =>
 		{
 			if (flag)
 			{

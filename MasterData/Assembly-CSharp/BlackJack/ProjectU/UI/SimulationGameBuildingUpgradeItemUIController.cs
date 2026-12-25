@@ -40,13 +40,13 @@ public sealed class SimulationGameBuildingUpgradeItemUIController : UIController
 	[AutoBind("./RightGroup", AutoBindAttribute.InitState.NotInit, false)]
 	private CommonUIStateController m_rightGroupState;
 
-	public void UpdateItem(ConfigDataSimulationGameHallTechInfo _1, ConfigDataSimulationGameHallTechInfo _1, int _1, bool _1, bool _1, bool _1)
+	public void UpdateItem(ConfigDataSimulationGameHallTechInfo p1, ConfigDataSimulationGameHallTechInfo p2, int p3, bool p4, bool p5, bool p6)
 	{
-		m_techId = _1.TechId;
-		m_iconImage.SetSpriteSafely(AssetUtility.GetSprite(_1.Icon));
-		m_nameText.SetTextSafely(_1.Name);
-		int level = _1.Level;
-		ConfigDataSimulationGameHallTechInfo configDataSimulationGameHallTechInfo = _1;
+		m_techId = p1.TechId;
+		m_iconImage.SetSpriteSafely(AssetUtility.GetSprite(p1.Icon));
+		m_nameText.SetTextSafely(p1.Name);
+		int level = p1.Level;
+		ConfigDataSimulationGameHallTechInfo configDataSimulationGameHallTechInfo = p2;
 		int num = 0;
 		while (configDataSimulationGameHallTechInfo != null && num < 30)
 		{
@@ -54,22 +54,22 @@ public sealed class SimulationGameBuildingUpgradeItemUIController : UIController
 			configDataSimulationGameHallTechInfo = ConfigDataSimulationGameHallTechInfo.GetNextLevel(configDataSimulationGameHallTechInfo.TechId, configDataSimulationGameHallTechInfo.Level);
 			num++;
 		}
-		m_levelText.SetTextSafely($"<color=#EF6139>{_1}</color>/{level}");
-		m_descText.SetTextSafely(_1.Desc);
-		if (_1 == null)
+		m_levelText.SetTextSafely($"<color=#EF6139>{p3}</color>/{level}");
+		m_descText.SetTextSafely(p1.Desc);
+		if (p2 == null)
 		{
 			ShowCompleteState();
 			m_costText.SetTextSafely("");
 		}
 		else
 		{
-			int consumeInCome = _1.ConsumeInCome;
+			int consumeInCome = p2.ConsumeInCome;
 			m_costText.SetTextSafely(consumeInCome);
 			if (m_costText != null)
 			{
-				m_costText.color = (_1 ? m_normalCostColor : Color.red);
+				m_costText.color = (p4 ? m_normalCostColor : Color.red);
 			}
-			if (_1 & _1)
+			if (p4 & p5)
 			{
 				ShowNormalState();
 			}
@@ -78,7 +78,7 @@ public sealed class SimulationGameBuildingUpgradeItemUIController : UIController
 				ShowGrayState();
 			}
 		}
-		m_itemState?.SetToUIStateExtra(_1 ? "Upgrade" : "Normal");
+		m_itemState?.SetToUIStateExtra(p6 ? "Upgrade" : "Normal");
 	}
 
 	private void ShowNormalState()

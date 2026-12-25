@@ -97,7 +97,7 @@ public sealed class ConfigDataHalloweenLevelGroup : IMessage<ConfigDataHalloween
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string Reward_InfoStrKey
@@ -112,7 +112,7 @@ public sealed class ConfigDataHalloweenLevelGroup : IMessage<ConfigDataHalloween
 		}
 	}
 
-	public string Reward_Info => ConfigDataUtils._0024MGb(Reward_InfoStrKey);
+	public string Reward_Info => ConfigDataUtils._0024Shb(Reward_InfoStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHalloweenLevelGroup()
@@ -120,15 +120,15 @@ public sealed class ConfigDataHalloweenLevelGroup : IMessage<ConfigDataHalloween
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHalloweenLevelGroup(ConfigDataHalloweenLevelGroup _1)
+	public ConfigDataHalloweenLevelGroup(ConfigDataHalloweenLevelGroup p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Reward_ = _1.Reward_;
-		Reward_Icon_ = _1.Reward_Icon_;
-		NameStrKey_ = _1.NameStrKey_;
-		Reward_InfoStrKey_ = _1.Reward_InfoStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Reward_ = p1.Reward_;
+		Reward_Icon_ = p1.Reward_Icon_;
+		NameStrKey_ = p1.NameStrKey_;
+		Reward_InfoStrKey_ = p1.Reward_InfoStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -138,43 +138,43 @@ public sealed class ConfigDataHalloweenLevelGroup : IMessage<ConfigDataHalloween
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHalloweenLevelGroup);
+		return Equals(p1 as ConfigDataHalloweenLevelGroup);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHalloweenLevelGroup _1)
+	public bool Equals(ConfigDataHalloweenLevelGroup p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (Reward_Icon != _1.Reward_Icon)
+		if (Reward_Icon != p1.Reward_Icon)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (Reward_InfoStrKey != _1.Reward_InfoStrKey)
+		if (Reward_InfoStrKey != p1.Reward_InfoStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -215,36 +215,36 @@ public sealed class ConfigDataHalloweenLevelGroup : IMessage<ConfigDataHalloween
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Reward);
 		}
 		if (Reward_Icon.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Reward_Icon);
+			p1.WriteRawTag(34);
+			p1.WriteString(Reward_Icon);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(NameStrKey);
 		}
 		if (Reward_InfoStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Reward_InfoStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(Reward_InfoStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -280,59 +280,59 @@ public sealed class ConfigDataHalloweenLevelGroup : IMessage<ConfigDataHalloween
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHalloweenLevelGroup _1)
+	public void MergeFrom(ConfigDataHalloweenLevelGroup p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Reward != 0)
+			if (p1.Reward != 0)
 			{
-				Reward = _1.Reward;
+				Reward = p1.Reward;
 			}
-			if (_1.Reward_Icon.Length != 0)
+			if (p1.Reward_Icon.Length != 0)
 			{
-				Reward_Icon = _1.Reward_Icon;
+				Reward_Icon = p1.Reward_Icon;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.Reward_InfoStrKey.Length != 0)
+			if (p1.Reward_InfoStrKey.Length != 0)
 			{
-				Reward_InfoStrKey = _1.Reward_InfoStrKey;
+				Reward_InfoStrKey = p1.Reward_InfoStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 34u:
-				Reward_Icon = string.Intern(_1.ReadString());
+				Reward_Icon = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				Reward_InfoStrKey = string.Intern(_1.ReadString());
+				Reward_InfoStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

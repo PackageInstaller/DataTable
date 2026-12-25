@@ -23,7 +23,7 @@ public class CusGiftChooseItemCtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void ShowItem(ItemType _1, int _1, int _1, Action<UIControllerBase> _1 = null)
+	public void ShowItem(ItemType p1, int p2, int p3, Action<UIControllerBase> p4 = null)
 	{
 		if (mItemCtrl == null)
 		{
@@ -40,15 +40,15 @@ public class CusGiftChooseItemCtrl : UIControllerBase
 			mItemCtrl = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
 			mItemCtrl.Init();
 		}
-		mItemCtrl.SetActiveSafely(_1: true);
-		mItemCtrl.SetItemInfo(_1, _1, _1.ToString(), _1 > 0);
-		if (_1 == null)
+		mItemCtrl.SetActiveSafely(p2: true);
+		mItemCtrl.SetItemInfo(p1, p2, p3.ToString(), p3 > 0);
+		if (p4 == null)
 		{
 			mItemCtrl.RegisterDefaultItemClick();
 		}
 		else
 		{
-			mItemCtrl.RegisterItemClickEvent(_1);
+			mItemCtrl.RegisterItemClickEvent(p4);
 		}
 	}
 
@@ -56,15 +56,15 @@ public class CusGiftChooseItemCtrl : UIControllerBase
 	{
 		if (mItemCtrl != null)
 		{
-			mItemCtrl.SetActiveSafely(_1: false);
+			mItemCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
 		if (mItemCtrl != null)
 		{
-			mItemCtrl.ShowFrame(_1);
+			mItemCtrl.ShowFrame(p1);
 		}
 	}
 }

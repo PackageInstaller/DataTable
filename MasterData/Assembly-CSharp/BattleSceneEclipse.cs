@@ -73,22 +73,22 @@ public class BattleSceneEclipse : MonoBehaviour
 		}
 	}
 
-	public void UpdateSceneEclipseWithCircle(bool _1, int _1, Vector3 _1, float _1)
+	public void UpdateSceneEclipseWithCircle(bool p1, int p2, Vector3 p3, float p4)
 	{
-		mbEnable = _1;
-		m_style = _1;
-		mEclipseParam = _1;
-		mEclipseParam.w = _1;
+		mbEnable = p1;
+		m_style = p2;
+		mEclipseParam = p3;
+		mEclipseParam.w = p4;
 		mfEclipseType = 0f;
 		Refresh();
 	}
 
-	public void UpdateSceneEclipseWithRect(bool _1, int _1, Vector3 _1, Vector2 _1)
+	public void UpdateSceneEclipseWithRect(bool p1, int p2, Vector3 p3, Vector2 p4)
 	{
-		mbEnable = _1;
-		m_style = _1;
-		mEclipseParam = _1;
-		mfEclipseWH = _1;
+		mbEnable = p1;
+		m_style = p2;
+		mEclipseParam = p3;
+		mfEclipseWH = p4;
 		mfEclipseType = 1f;
 		Refresh();
 	}
@@ -98,9 +98,9 @@ public class BattleSceneEclipse : MonoBehaviour
 		Refresh();
 	}
 
-	public void SetEnable(bool _1)
+	public void SetEnable(bool p1)
 	{
-		mbEnable = _1;
+		mbEnable = p1;
 		Refresh();
 	}
 
@@ -152,10 +152,10 @@ public class BattleSceneEclipse : MonoBehaviour
 			}
 			return;
 		}
-		mEclipseEfx.SetActiveSafely(_1: false);
+		mEclipseEfx.SetActiveSafely(p2: false);
 		foreach (EclipseParamInfo eclipseParamInfo in m_eclipseParamInfos)
 		{
-			eclipseParamInfo.SetActive(_1: false);
+			eclipseParamInfo.SetActive(p1: false);
 		}
 	}
 
@@ -173,11 +173,11 @@ public class BattleSceneEclipse : MonoBehaviour
 		}
 	}
 
-	public void SetEclipseCenter(Vector3 _1)
+	public void SetEclipseCenter(Vector3 p1)
 	{
-		mEclipseParam.x = _1.x;
-		mEclipseParam.y = _1.y;
-		mEclipseParam.z = _1.z;
+		mEclipseParam.x = p1.x;
+		mEclipseParam.y = p1.y;
+		mEclipseParam.z = p1.z;
 		Shader.SetGlobalVector(msGrayPosProperty, mEclipseParam);
 	}
 
@@ -186,9 +186,9 @@ public class BattleSceneEclipse : MonoBehaviour
 		return new Vector3(mEclipseParam.x, mEclipseParam.y, mEclipseParam.z);
 	}
 
-	public void SetEclipseRadius(float _1)
+	public void SetEclipseRadius(float p1)
 	{
-		mEclipseParam.w = _1;
+		mEclipseParam.w = p1;
 		Shader.SetGlobalVector(msGrayPosProperty, mEclipseParam);
 	}
 

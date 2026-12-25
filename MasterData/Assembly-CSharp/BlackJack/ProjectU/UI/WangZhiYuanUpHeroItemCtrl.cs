@@ -38,19 +38,19 @@ public class WangZhiYuanUpHeroItemCtrl : UIControllerBase
 		m_heroBtn.AddClickListener(OnHeroBtnClick);
 	}
 
-	public void FillInfo(int _1)
+	public void FillInfo(int p1)
 	{
-		m_upCharConf = ConfigDataLoader.Instance.GetConfigDataAbyssReappearUpCharacterInfo(_1);
+		m_upCharConf = ConfigDataLoader.Instance.GetConfigDataAbyssReappearUpCharacterInfo(p1);
 		if (m_upCharConf != null)
 		{
 			UIUtility.SetSmallHeadIcon(m_heroImg, m_heroRareImg, m_upCharConf.CharId);
 		}
-		m_mainState.SetToUIStateExtra("CharImage", true);
+		m_mainState.SetToUIStateExtra("CharImage", p2: true);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectState.SetActiveSafely(_1);
+		m_selectState.SetActiveSafely(p1);
 	}
 
 	private void OnHeroBtnClick()
@@ -58,7 +58,7 @@ public class WangZhiYuanUpHeroItemCtrl : UIControllerBase
 		if (ActionOnHeroBtnClick != null && m_upCharConf != null)
 		{
 			ActionOnHeroBtnClick(m_upCharConf.CharId);
-			SetSelect(_1: true);
+			SetSelect(p1: true);
 		}
 	}
 }

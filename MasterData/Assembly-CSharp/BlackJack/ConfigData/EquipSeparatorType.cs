@@ -197,5 +197,13 @@ public enum EquipSeparatorType
 	[OriginalName("EquipSeparatorType_WuDaoCup1")]
 	EquipSeparatorType_WuDaoCup1 = 95,
 	[OriginalName("EquipSeparatorType_BotGame103")]
-	EquipSeparatorType_BotGame103 = 96
+	EquipSeparatorType_BotGame103 = 96,
+	[OriginalName("EquipSeparatorType_SixXuanXu3")]
+	EquipSeparatorType_SixXuanXu3 = 97,
+	[OriginalName("EquipSeparatorType_BotGame9")]
+	EquipSeparatorType_BotGame9 = 10075,
+	[OriginalName("EquipSeparatorType_GDTribulationRS05")]
+	EquipSeparatorType_GDTribulationRS05 = 98,
+	[OriginalName("EquipSeparatorType_JiuruCompanion8")]
+	EquipSeparatorType_JiuruCompanion8 = 99
 }

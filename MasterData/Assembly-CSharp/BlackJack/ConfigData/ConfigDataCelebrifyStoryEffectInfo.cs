@@ -123,17 +123,17 @@ public sealed class ConfigDataCelebrifyStoryEffectInfo : IMessage<ConfigDataCele
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCelebrifyStoryEffectInfo(ConfigDataCelebrifyStoryEffectInfo _1)
+	public ConfigDataCelebrifyStoryEffectInfo(ConfigDataCelebrifyStoryEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Conditons_ = _1.Conditons_.Clone();
-		Desc_ = _1.Desc_;
-		EffectInfos_ = _1.EffectInfos_.Clone();
-		TriggeEnd_ = _1.TriggeEnd_;
-		Rate_ = _1.Rate_;
-		ExtRateInfo_ = _1.ExtRateInfo_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Conditons_ = p1.Conditons_.Clone();
+		Desc_ = p1.Desc_;
+		EffectInfos_ = p1.EffectInfos_.Clone();
+		TriggeEnd_ = p1.TriggeEnd_;
+		Rate_ = p1.Rate_;
+		ExtRateInfo_ = p1.ExtRateInfo_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -143,51 +143,51 @@ public sealed class ConfigDataCelebrifyStoryEffectInfo : IMessage<ConfigDataCele
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCelebrifyStoryEffectInfo);
+		return Equals(p1 as ConfigDataCelebrifyStoryEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCelebrifyStoryEffectInfo _1)
+	public bool Equals(ConfigDataCelebrifyStoryEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!Conditons_.Equals(_1.Conditons_))
+		if (!Conditons_.Equals(p1.Conditons_))
 		{
 			return false;
 		}
-		if (Desc != _1.Desc)
+		if (Desc != p1.Desc)
 		{
 			return false;
 		}
-		if (!EffectInfos_.Equals(_1.EffectInfos_))
+		if (!EffectInfos_.Equals(p1.EffectInfos_))
 		{
 			return false;
 		}
-		if (TriggeEnd != _1.TriggeEnd)
+		if (TriggeEnd != p1.TriggeEnd)
 		{
 			return false;
 		}
-		if (Rate != _1.Rate)
+		if (Rate != p1.Rate)
 		{
 			return false;
 		}
-		if (!ExtRateInfo_.Equals(_1.ExtRateInfo_))
+		if (!ExtRateInfo_.Equals(p1.ExtRateInfo_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -227,34 +227,34 @@ public sealed class ConfigDataCelebrifyStoryEffectInfo : IMessage<ConfigDataCele
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		Conditons_.WriteTo(_1, _repeated_Conditons_codec);
+		Conditons_.WriteTo(p1, _repeated_Conditons_codec);
 		if (Desc.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Desc);
+			p1.WriteRawTag(34);
+			p1.WriteString(Desc);
 		}
-		EffectInfos_.WriteTo(_1, _repeated_EffectInfos_codec);
+		EffectInfos_.WriteTo(p1, _repeated_EffectInfos_codec);
 		if (TriggeEnd != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TriggeEnd);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TriggeEnd);
 		}
 		if (Rate != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Rate);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Rate);
 		}
-		ExtRateInfo_.WriteTo(_1, _repeated_ExtRateInfo_codec);
+		ExtRateInfo_.WriteTo(p1, _repeated_ExtRateInfo_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -289,20 +289,20 @@ public sealed class ConfigDataCelebrifyStoryEffectInfo : IMessage<ConfigDataCele
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCelebrifyStoryEffectInfo _1)
+	public void MergeFrom(ConfigDataCelebrifyStoryEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (Conditons_ == CommonFields.DefaultInts)
 		{
 			Conditons_ = CommonFields.TempInts;
-			Conditons_.Add(_1.Conditons_);
+			Conditons_.Add(p1.Conditons_);
 			if (Conditons_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -314,16 +314,16 @@ public sealed class ConfigDataCelebrifyStoryEffectInfo : IMessage<ConfigDataCele
 		}
 		else
 		{
-			Conditons_.Add(_1.Conditons_);
+			Conditons_.Add(p1.Conditons_);
 		}
-		if (_1.Desc.Length != 0)
+		if (p1.Desc.Length != 0)
 		{
-			Desc = _1.Desc;
+			Desc = p1.Desc;
 		}
 		if (EffectInfos_ == CommonFields.DefaultCStoryEffectInfos)
 		{
 			EffectInfos_ = CommonFields.TempCStoryEffectInfos;
-			EffectInfos_.Add(_1.EffectInfos_);
+			EffectInfos_.Add(p1.EffectInfos_);
 			if (EffectInfos_.Count != 0)
 			{
 				CommonFields.TempCStoryEffectInfos = new RepeatedField<CStoryEffectInfo>();
@@ -335,20 +335,20 @@ public sealed class ConfigDataCelebrifyStoryEffectInfo : IMessage<ConfigDataCele
 		}
 		else
 		{
-			EffectInfos_.Add(_1.EffectInfos_);
+			EffectInfos_.Add(p1.EffectInfos_);
 		}
-		if (_1.TriggeEnd != 0)
+		if (p1.TriggeEnd != 0)
 		{
-			TriggeEnd = _1.TriggeEnd;
+			TriggeEnd = p1.TriggeEnd;
 		}
-		if (_1.Rate != 0)
+		if (p1.Rate != 0)
 		{
-			Rate = _1.Rate;
+			Rate = p1.Rate;
 		}
 		if (ExtRateInfo_ == CommonFields.DefaultCSEffectExtRateInfos)
 		{
 			ExtRateInfo_ = CommonFields.TempCSEffectExtRateInfos;
-			ExtRateInfo_.Add(_1.ExtRateInfo_);
+			ExtRateInfo_.Add(p1.ExtRateInfo_);
 			if (ExtRateInfo_.Count != 0)
 			{
 				CommonFields.TempCSEffectExtRateInfos = new RepeatedField<CSEffectExtRateInfo>();
@@ -360,31 +360,31 @@ public sealed class ConfigDataCelebrifyStoryEffectInfo : IMessage<ConfigDataCele
 		}
 		else
 		{
-			ExtRateInfo_.Add(_1.ExtRateInfo_);
+			ExtRateInfo_.Add(p1.ExtRateInfo_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (Conditons_ == CommonFields.DefaultInts)
 				{
 					Conditons_ = CommonFields.TempInts;
-					Conditons_.AddEntriesFrom(_1, _repeated_Conditons_codec);
+					Conditons_.AddEntriesFrom(p1, _repeated_Conditons_codec);
 					if (Conditons_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -396,17 +396,17 @@ public sealed class ConfigDataCelebrifyStoryEffectInfo : IMessage<ConfigDataCele
 				}
 				else
 				{
-					Conditons_.AddEntriesFrom(_1, _repeated_Conditons_codec);
+					Conditons_.AddEntriesFrom(p1, _repeated_Conditons_codec);
 				}
 				break;
 			case 34u:
-				Desc = string.Intern(_1.ReadString());
+				Desc = string.Intern(p1.ReadString());
 				break;
 			case 42u:
 				if (EffectInfos_ == CommonFields.DefaultCStoryEffectInfos)
 				{
 					EffectInfos_ = CommonFields.TempCStoryEffectInfos;
-					EffectInfos_.AddEntriesFrom(_1, _repeated_EffectInfos_codec);
+					EffectInfos_.AddEntriesFrom(p1, _repeated_EffectInfos_codec);
 					if (EffectInfos_.Count != 0)
 					{
 						CommonFields.TempCStoryEffectInfos = new RepeatedField<CStoryEffectInfo>();
@@ -418,20 +418,20 @@ public sealed class ConfigDataCelebrifyStoryEffectInfo : IMessage<ConfigDataCele
 				}
 				else
 				{
-					EffectInfos_.AddEntriesFrom(_1, _repeated_EffectInfos_codec);
+					EffectInfos_.AddEntriesFrom(p1, _repeated_EffectInfos_codec);
 				}
 				break;
 			case 48u:
-				TriggeEnd = _1.ReadInt32();
+				TriggeEnd = p1.ReadInt32();
 				break;
 			case 56u:
-				Rate = _1.ReadInt32();
+				Rate = p1.ReadInt32();
 				break;
 			case 66u:
 				if (ExtRateInfo_ == CommonFields.DefaultCSEffectExtRateInfos)
 				{
 					ExtRateInfo_ = CommonFields.TempCSEffectExtRateInfos;
-					ExtRateInfo_.AddEntriesFrom(_1, _repeated_ExtRateInfo_codec);
+					ExtRateInfo_.AddEntriesFrom(p1, _repeated_ExtRateInfo_codec);
 					if (ExtRateInfo_.Count != 0)
 					{
 						CommonFields.TempCSEffectExtRateInfos = new RepeatedField<CSEffectExtRateInfo>();
@@ -443,7 +443,7 @@ public sealed class ConfigDataCelebrifyStoryEffectInfo : IMessage<ConfigDataCele
 				}
 				else
 				{
-					ExtRateInfo_.AddEntriesFrom(_1, _repeated_ExtRateInfo_codec);
+					ExtRateInfo_.AddEntriesFrom(p1, _repeated_ExtRateInfo_codec);
 				}
 				break;
 			}

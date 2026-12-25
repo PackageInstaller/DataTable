@@ -6,59 +6,59 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorNpc : BattleActorChar, IBattleActorNpc, IBattleActorChar, ICommonActorBasic, ICommonActorBattlePower, IBattleActorBase, IBattleActorUnsfae, ICommonActorPropertiesEntry, IBattleActorTalent, ICommonActorSkill, ICommonActorExtraProperties, IBattleActorBasicCtx, ICommonActorBasicCtx, IBattleActorPropertiesCalc, IPropertiesCalculater, IBattleActorPlainPropertiesEntry, IBattleActorEventPipe, IBattleActorGridCtx, IBattleActorFightCtx, IBattleActorBufContainer, IBattleActorSkill, IBattleActorPassiveSkill, ICommonActorWeapon, IProcessQueue, IBattleActorEventDispatcher, IBattleActorAI, IBattleActorEquip, ICommonActorGodDemon, IBattleActorAttackableTarget, IBattleActorMoveable, IBattleActorSkill4Char, IBattleActorCharGridCtx, IBattleActorAI4Char, IBattleActorCmdExec, IBattleActorCompOpCtx, IBattleActorAction, IBattleActorPerform, IBattleActorShield, IBattleActorManualActionCtx, IBattleActorControl, ICommonActorInnerPower, IBattleActorCountlessTies, IBattleActorCharCtx, IBattleActorSBSectOrgan, IBattleActorExtraHpBar, IBattleActorRider
 {
-	public BattleActorNpc(ConfigDataCharacterInfo _1)
-		: base(_1)
+	public BattleActorNpc(ConfigDataCharacterInfo p1)
+		: base(p1)
 	{
 	}
 
-	protected override IBattleActorCompBasicCtx _0024oEC()
+	protected override IBattleActorCompBasicCtx _0024JFC()
 	{
 		return new BattleActorCompBasicCtx(this, m_sourceType, BattleActorType.Npc, m_actorId);
 	}
 
-	public override bool _0024hJC()
+	public override bool _0024EKC()
 	{
 		return _0024UI();
 	}
 
-	public override IEnumerable<BattleGrid> _0024HJC(Grid2D? _1 = null)
+	public override IEnumerable<BattleGrid> _0024fKC(Grid2D? p1 = null)
 	{
-		if (!_0024hJC())
+		if (!_0024EKC())
 		{
 			return EnumerableEmptyRefs.EmptyGrids;
 		}
-		if (_0024gFC()._0024iyA())
+		if (_0024BGC()._0024cYA())
 		{
-			return m_compMoveable._0024VpC(_1);
+			return m_compMoveable._0024uqC(p1);
 		}
-		BattleTeamBase battleTeamBase = _0024GFC();
-		if (battleTeamBase != null && battleTeamBase._0024MHA())
+		BattleTeamBase battleTeamBase = _0024cGC();
+		if (battleTeamBase != null && battleTeamBase._0024biA())
 		{
-			return m_compMoveable._0024VpC(_1);
+			return m_compMoveable._0024uqC(p1);
 		}
-		return m_compBufContainer._0024pqC();
+		return m_compBufContainer._0024NrC();
 	}
 
-	public override bool _0024DkC(FightCmdType _1, out int _1)
+	public override bool _0024blC(FightCmdType p1, out int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case FightCmdType.Wait:
 		case FightCmdType.CastSkill:
-			_1 = 0;
+			p2 = 0;
 			return true;
 		case FightCmdType.CastFaBaoSkill:
-			_1 = 1090;
+			p2 = 1090;
 			return false;
 		default:
-			_1 = 1110;
+			p2 = 1110;
 			return false;
 		}
 	}
 
-	public override void _0024hEC()
+	public override void _0024CFC()
 	{
-		base._0024hEC();
-		_0024iEC();
+		base._0024CFC();
+		_0024DFC();
 	}
 }

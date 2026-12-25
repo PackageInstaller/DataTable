@@ -32,7 +32,7 @@ public class GuildBattleScoreRankRewardItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_rewardItemRoot.transform);
 		PrefabControllerCreater.CreateAllControllers(gameObject);
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 		m_itemObj = gameObject;
 	}
 
@@ -41,37 +41,37 @@ public class GuildBattleScoreRankRewardItemUIController : UIControllerBase
 		m_rewardItemPool.Setup(m_itemObj, m_rewardItemRoot);
 	}
 
-	public void UpdateItem(GuildBattleGrade _1, int _1, List<ItemInfo> _1)
+	public void UpdateItem(GuildBattleGrade p1, int p2, List<ItemInfo> p3)
 	{
-		ConfigDataGuildBattleGradeInfo configDataGuildBattleGradeInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int)_1);
+		ConfigDataGuildBattleGradeInfo configDataGuildBattleGradeInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int)p1);
 		m_gradeImage.sprite = AssetUtility.GetSprite(configDataGuildBattleGradeInfo.ResPath);
-		m_bgStateCtrl.SetToUIStateExtra((_1 % 2 == 0) ? "White" : "Normal");
-		string text = "None";
-		switch (_1)
+		m_bgStateCtrl.SetToUIStateExtra((p2 % 2 == 0) ? "White" : "Normal");
+		string p4 = "None";
+		switch (p2)
 		{
 		case 0:
-			text = "First";
+			p4 = "First";
 			break;
 		case 1:
-			text = "Second";
+			p4 = "Second";
 			break;
 		case 2:
-			text = "Third";
+			p4 = "Third";
 			break;
 		case 3:
-			text = "Fourth";
+			p4 = "Fourth";
 			break;
 		case 4:
-			text = "Fifth";
+			p4 = "Fifth";
 			break;
 		}
-		m_numState.SetToUIStateExtra(text);
+		m_numState.SetToUIStateExtra(p4);
 		m_rewardItemPool.Deactive();
-		foreach (ItemInfo item in _1)
+		foreach (ItemInfo item in p3)
 		{
-			CommonItemIconUIController commonItemIconUIController = m_rewardItemPool.Allocate(out var _2);
+			CommonItemIconUIController commonItemIconUIController = m_rewardItemPool.Allocate(out var p5);
 			commonItemIconUIController.SetItemInfo(item);
-			if (_2)
+			if (p5)
 			{
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}

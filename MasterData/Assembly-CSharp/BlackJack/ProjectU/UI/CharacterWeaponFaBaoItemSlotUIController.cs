@@ -64,57 +64,57 @@ public class CharacterWeaponFaBaoItemSlotUIController : UIControllerBase
 		m_data = null;
 	}
 
-	public void Init(int _1)
+	public void Init(int p1)
 	{
-		Index = _1;
+		Index = p1;
 	}
 
-	public void Refresh(FaBaoFuMoSlotUIData _1, bool _1)
+	public void Refresh(FaBaoFuMoSlotUIData p1, bool p2)
 	{
-		m_data = _1;
-		if (_1 != null)
+		m_data = p1;
+		if (p1 != null)
 		{
-			SetState(_1.state, _1);
-			SetHero(_1.charId);
+			SetState(p1.state, p2);
+			SetHero(p1.charId);
 		}
 		else
 		{
-			SetState(FaBaoFuMoSlotState.Locked, _1);
-			SetSelect(_1: false);
+			SetState(FaBaoFuMoSlotState.Locked, p2);
+			SetSelect(p1: false);
 		}
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectImg.SetActiveSafely(_1);
+		m_selectImg.SetActiveSafely(p1);
 	}
 
-	private void SetState(FaBaoFuMoSlotState _1, bool _1)
+	private void SetState(FaBaoFuMoSlotState p1, bool p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		default:
-			m_rootStateCtrl.SetToUIStateExtra("Lock", true, false);
+			m_rootStateCtrl.SetToUIStateExtra("Lock", p2: true, p3: false);
 			break;
 		case FaBaoFuMoSlotState.UnlockAndEmpty:
-			m_rootStateCtrl.SetToUIStateExtra("Add", true, false);
+			m_rootStateCtrl.SetToUIStateExtra("Add", p2: true, p3: false);
 			break;
 		case FaBaoFuMoSlotState.Used:
-			m_rootStateCtrl.SetToUIStateExtra("Normal", true, false);
+			m_rootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
 			break;
 		}
-		m_clearBtn.SetActiveSafely(_1 == FaBaoFuMoSlotState.Used);
-		m_addBtn.SetActiveSafely(_1 == FaBaoFuMoSlotState.UnlockAndEmpty);
-		m_grayImg.SetActiveSafely(_1 == FaBaoFuMoSlotState.UnlockAndEmpty && !_1);
+		m_clearBtn.SetActiveSafely(p1 == FaBaoFuMoSlotState.Used);
+		m_addBtn.SetActiveSafely(p1 == FaBaoFuMoSlotState.UnlockAndEmpty);
+		m_grayImg.SetActiveSafely(p1 == FaBaoFuMoSlotState.UnlockAndEmpty && !p2);
 	}
 
-	private void SetHero(int _1)
+	private void SetHero(int p1)
 	{
-		StaticActor staticActor = ((_1 > 0) ? (GameStaticVar.gamePlayer._0024qmD(_1) as StaticActor) : null);
+		StaticActor staticActor = ((p1 > 0) ? (GameStaticVar.gamePlayer._0024snD(p1) as StaticActor) : null);
 		if (staticActor != null)
 		{
-			m_qualityImg.sprite = AssetUtility.GetSprite(UIUtility.GetItemFrame(staticActor._0024EFC()));
-			m_heroImg.sprite = ((staticActor._0024Old() != null) ? AssetUtility.GetSprite(staticActor._0024Old().GetCharacterCircleHeadIconPath(staticActor._0024NIC())) : null);
+			m_qualityImg.sprite = AssetUtility.GetSprite(UIUtility.GetItemFrame(staticActor._0024aGC()));
+			m_heroImg.sprite = ((staticActor._0024Qmd() != null) ? AssetUtility.GetSprite(staticActor._0024Qmd().GetCharacterCircleHeadIconPath(staticActor._0024JJC())) : null);
 		}
 		else
 		{
@@ -123,7 +123,7 @@ public class CharacterWeaponFaBaoItemSlotUIController : UIControllerBase
 		}
 	}
 
-	private void OnSlotClick(UIControllerBase _1)
+	private void OnSlotClick(UIControllerBase p1)
 	{
 		if (EventOnClick != null)
 		{
@@ -131,7 +131,7 @@ public class CharacterWeaponFaBaoItemSlotUIController : UIControllerBase
 		}
 	}
 
-	private void OnAddBtnClick(UIControllerBase _1)
+	private void OnAddBtnClick(UIControllerBase p1)
 	{
 		if (EventOnAddClick != null)
 		{
@@ -139,7 +139,7 @@ public class CharacterWeaponFaBaoItemSlotUIController : UIControllerBase
 		}
 	}
 
-	private void OnClearBtnClick(UIControllerBase _1)
+	private void OnClearBtnClick(UIControllerBase p1)
 	{
 		if (EventOnClearClick != null)
 		{

@@ -108,9 +108,9 @@ public sealed class ConfigDataPlayerLevelInfo : IMessage<ConfigDataPlayerLevelIn
 		}
 	}
 
-	public static void InitPlayerLevelMax(int _1)
+	public static void InitPlayerLevelMax(int p1)
 	{
-		PlayerLevelMax = _1;
+		PlayerLevelMax = p1;
 	}
 
 	public static int GetPlayerLevelMax()
@@ -124,15 +124,15 @@ public sealed class ConfigDataPlayerLevelInfo : IMessage<ConfigDataPlayerLevelIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPlayerLevelInfo(ConfigDataPlayerLevelInfo _1)
+	public ConfigDataPlayerLevelInfo(ConfigDataPlayerLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Exp_ = _1.Exp_;
-		Energy_ = _1.Energy_;
-		EnergyLimited_ = _1.EnergyLimited_;
-		EnergyBoxLimited_ = _1.EnergyBoxLimited_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Exp_ = p1.Exp_;
+		Energy_ = p1.Energy_;
+		EnergyLimited_ = p1.EnergyLimited_;
+		EnergyBoxLimited_ = p1.EnergyBoxLimited_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -142,43 +142,43 @@ public sealed class ConfigDataPlayerLevelInfo : IMessage<ConfigDataPlayerLevelIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPlayerLevelInfo);
+		return Equals(p1 as ConfigDataPlayerLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPlayerLevelInfo _1)
+	public bool Equals(ConfigDataPlayerLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Exp != _1.Exp)
+		if (Exp != p1.Exp)
 		{
 			return false;
 		}
-		if (Energy != _1.Energy)
+		if (Energy != p1.Energy)
 		{
 			return false;
 		}
-		if (EnergyLimited != _1.EnergyLimited)
+		if (EnergyLimited != p1.EnergyLimited)
 		{
 			return false;
 		}
-		if (EnergyBoxLimited != _1.EnergyBoxLimited)
+		if (EnergyBoxLimited != p1.EnergyBoxLimited)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -219,36 +219,36 @@ public sealed class ConfigDataPlayerLevelInfo : IMessage<ConfigDataPlayerLevelIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Exp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Exp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Exp);
 		}
 		if (Energy != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Energy);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Energy);
 		}
 		if (EnergyLimited != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(EnergyLimited);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(EnergyLimited);
 		}
 		if (EnergyBoxLimited != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(EnergyBoxLimited);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(EnergyBoxLimited);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -284,59 +284,59 @@ public sealed class ConfigDataPlayerLevelInfo : IMessage<ConfigDataPlayerLevelIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPlayerLevelInfo _1)
+	public void MergeFrom(ConfigDataPlayerLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Exp != 0)
+			if (p1.Exp != 0)
 			{
-				Exp = _1.Exp;
+				Exp = p1.Exp;
 			}
-			if (_1.Energy != 0)
+			if (p1.Energy != 0)
 			{
-				Energy = _1.Energy;
+				Energy = p1.Energy;
 			}
-			if (_1.EnergyLimited != 0)
+			if (p1.EnergyLimited != 0)
 			{
-				EnergyLimited = _1.EnergyLimited;
+				EnergyLimited = p1.EnergyLimited;
 			}
-			if (_1.EnergyBoxLimited != 0)
+			if (p1.EnergyBoxLimited != 0)
 			{
-				EnergyBoxLimited = _1.EnergyBoxLimited;
+				EnergyBoxLimited = p1.EnergyBoxLimited;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Exp = _1.ReadInt32();
+				Exp = p1.ReadInt32();
 				break;
 			case 32u:
-				Energy = _1.ReadInt32();
+				Energy = p1.ReadInt32();
 				break;
 			case 40u:
-				EnergyLimited = _1.ReadInt32();
+				EnergyLimited = p1.ReadInt32();
 				break;
 			case 48u:
-				EnergyBoxLimited = _1.ReadInt32();
+				EnergyBoxLimited = p1.ReadInt32();
 				break;
 			}
 		}

@@ -49,43 +49,43 @@ public sealed class BotGameBattleResultContext
 
 	public bool IsWin { get; private set; }
 
-	public static BotGameBattleResultContext CreateSnapshot(int _1, UserSummary _1, List<CharSimplestInfo> _1, bool? _1)
+	public static BotGameBattleResultContext CreateSnapshot(int p1, UserSummary p2, List<CharSimplestInfo> p3, bool? p4)
 	{
-		if (_1 <= 0 || _1 == null || _1 == null || _1.Count != 8)
+		if (p1 <= 0 || p2 == null || p3 == null || p3.Count != 8)
 		{
 			return null;
 		}
 		HashSet<int> hashSet = new HashSet<int>();
 		List<CharSimplestInfo> list = new List<CharSimplestInfo>(8);
-		foreach (CharSimplestInfo item in _1)
+		foreach (CharSimplestInfo item in p3)
 		{
 			if (item == null || item.CharId <= 0 || !hashSet.Add(item.CharId))
 			{
 				return null;
 			}
-			list.Add(item._0024Cgb());
+			list.Add(item._0024IGb());
 		}
 		return new BotGameBattleResultContext
 		{
-			EntryId = _1,
-			UserSummary = _1,
+			EntryId = p1,
+			UserSummary = p2,
 			FormationInfos = list,
-			HasBattleResult = _1.HasValue,
-			IsWin = (_1 == true)
+			HasBattleResult = p4.HasValue,
+			IsWin = (p4 == true)
 		};
 	}
 
-	public static BotGameBattleResultContext Create(int _1, UserSummary _1, List<CharSimplestInfo> _1, BotGameBattleDisplayInfo _1, bool? _1)
+	public static BotGameBattleResultContext Create(int p1, UserSummary p2, List<CharSimplestInfo> p3, BotGameBattleDisplayInfo p4, bool? p5)
 	{
-		BotGameBattleResultContext botGameBattleResultContext = CreateSnapshot(_1, _1, _1, _1);
-		if (botGameBattleResultContext == null || !botGameBattleResultContext.SetBattleDisplayInfo(_1))
+		BotGameBattleResultContext botGameBattleResultContext = CreateSnapshot(p1, p2, p3, p5);
+		if (botGameBattleResultContext == null || !botGameBattleResultContext.SetBattleDisplayInfo(p4))
 		{
 			return null;
 		}
 		return botGameBattleResultContext;
 	}
 
-	public bool SetBattleDisplayInfo(BotGameBattleDisplayInfo _1)
+	public bool SetBattleDisplayInfo(BotGameBattleDisplayInfo p1)
 	{
 		m_sortedRows.Clear();
 		m_undeployedCharInfos.Clear();
@@ -93,7 +93,7 @@ public sealed class BotGameBattleResultContext
 		m_sceneRows.Clear();
 		m_sceneShowSlotIndexes.Clear();
 		BattleDisplayInfo = null;
-		if (_1 == null || !_1._0024rfb())
+		if (p1 == null || !p1._0024xFb())
 		{
 			return false;
 		}
@@ -103,9 +103,9 @@ public sealed class BotGameBattleResultContext
 			dictionary.Add(formationInfo.CharId, formationInfo);
 		}
 		HashSet<int> hashSet = new HashSet<int>();
-		for (int i = 0; i < _1.CharInfos.Count; i++)
+		for (int i = 0; i < p1.CharInfos.Count; i++)
 		{
-			BotGameBattleDisplayCharInfo botGameBattleDisplayCharInfo = _1.CharInfos.get_Item(i);
+			BotGameBattleDisplayCharInfo botGameBattleDisplayCharInfo = p1.CharInfos.get_Item(i);
 			if (botGameBattleDisplayCharInfo == null || !hashSet.Add(botGameBattleDisplayCharInfo.CharId) || !dictionary.TryGetValue(botGameBattleDisplayCharInfo.CharId, out var value))
 			{
 				m_sortedRows.Clear();
@@ -114,7 +114,7 @@ public sealed class BotGameBattleResultContext
 			m_sortedRows.Add(new BotGameBattleResultRow
 			{
 				CharInfo = value,
-				DisplayInfo = botGameBattleDisplayCharInfo._0024qfb(),
+				DisplayInfo = botGameBattleDisplayCharInfo._0024wFb(),
 				OriginalIndex = i
 			});
 		}
@@ -135,7 +135,7 @@ public sealed class BotGameBattleResultContext
 			m_sortedRows.get_Item(num).DamageRank = num;
 		}
 		BuildSceneFormationInfos();
-		BattleDisplayInfo = _1._0024Rfb();
+		BattleDisplayInfo = p1._0024XFb();
 		return true;
 	}
 
@@ -149,13 +149,13 @@ public sealed class BotGameBattleResultContext
 		return m_sceneShowSlotIndexes;
 	}
 
-	public BotGameBattleResultRow GetSceneRow(int _1)
+	public BotGameBattleResultRow GetSceneRow(int p1)
 	{
-		if (_1 < 0 || _1 >= m_sceneRows.Count)
+		if (p1 < 0 || p1 >= m_sceneRows.Count)
 		{
 			return null;
 		}
-		return m_sceneRows.get_Item(_1);
+		return m_sceneRows.get_Item(p1);
 	}
 
 	private void BuildSceneFormationInfos()
@@ -190,10 +190,10 @@ public sealed class BotGameBattleResultContext
 		}
 	}
 
-	private void SetSceneSlot(int _1, CharSimplestInfo _1, BotGameBattleResultRow _1)
+	private void SetSceneSlot(int p1, CharSimplestInfo p2, BotGameBattleResultRow p3)
 	{
-		m_sceneFormationInfos.set_Item(_1, _1);
-		m_sceneRows.set_Item(_1, _1);
-		m_sceneShowSlotIndexes.Add(_1);
+		m_sceneFormationInfos.set_Item(p1, p2);
+		m_sceneRows.set_Item(p1, p3);
+		m_sceneShowSlotIndexes.Add(p1);
 	}
 }

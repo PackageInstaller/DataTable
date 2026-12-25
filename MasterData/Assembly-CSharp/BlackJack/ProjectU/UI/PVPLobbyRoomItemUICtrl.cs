@@ -66,36 +66,36 @@ public class PVPLobbyRoomItemUICtrl : UIControllerBase
 
 	public virtual void Init()
 	{
-		m_scrollCtrl.Init(this, _1: false);
+		m_scrollCtrl.Init(this, p2: false);
 		m_roomTagInfoDict = ConfigDataLoader.Instance.GetAllConfigDataPVPLobbyRoomTagInfo();
 		m_roomTagIdList = m_roomTagInfoDict.Keys.ToList();
 		m_roomTagIdList.Sort();
 		m_joinRoomBtn.onClick.AddListener(OnJoinRoomBtnClick);
-		m_roomTagPrefab.SetActiveSafely(_1: false);
+		m_roomTagPrefab.SetActiveSafely(p2: false);
 		m_roomTagPool.Setup(m_roomTagPrefab, m_roomTagContent);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollCtrl = m_scrollCtrl;
-		scrollCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollCtrl.EventOnUIItemNeedFill, _1);
+		scrollCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollCtrl.EventOnUIItemNeedFill, p1);
 	}
 
-	public void UpdateItem(PVPLobbyRoomBaseInfo _1)
+	public void UpdateItem(PVPLobbyRoomBaseInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("PVPLobbyRoomItemUICtrl RoomInfo Is Null");
 			return;
 		}
-		m_roomInfo = _1;
+		m_roomInfo = p1;
 		m_roomId = m_roomInfo.RoomId;
 		int num = m_roomInfo.PlayerInfos.get_Item(m_roomInfo.HostUserId).Grade;
 		if (num == 0)
 		{
 			num = 1;
 		}
-		PeakArenaUtils.AttachGradeIcon(num, m_rankPrefabDummy.transform, _1: true);
+		PeakArenaUtils.AttachGradeIcon(num, m_rankPrefabDummy.transform, p3: true);
 		ConfigDataPeakArenaDanInfo configDataPeakArenaDanInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaDanInfo(num);
 		ConfigDataPVPLobbyBattleSceneInfo configDataPVPLobbyBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataPVPLobbyBattleSceneInfo(m_roomInfo.InitInfo.BattleSceneId);
 		if (configDataPeakArenaDanInfo == null || configDataPVPLobbyBattleSceneInfo == null)
@@ -104,9 +104,9 @@ public class PVPLobbyRoomItemUICtrl : UIControllerBase
 			return;
 		}
 		m_rankNameText.SetTextSafely(configDataPeakArenaDanInfo.Name);
-		m_roomNameText.SetTextSafely(_1.InitInfo.RoomName);
+		m_roomNameText.SetTextSafely(p1.InitInfo.RoomName);
 		m_mapNameText.SetTextSafely(configDataPVPLobbyBattleSceneInfo.MapName);
-		if (_1.InitInfo._0024ikb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus)
+		if (p1.InitInfo._0024oKb() == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus)
 		{
 			m_roomTypeState.SetToUIStateExtra("QunXiong");
 		}
@@ -145,7 +145,7 @@ public class PVPLobbyRoomItemUICtrl : UIControllerBase
 			{
 				foreach (PVPLobbyBattleModeType battleMode in configDataPVPLobbyRoomTagInfo.BattleModes)
 				{
-					if (battleMode == m_roomInfo._0024Okb())
+					if (battleMode == m_roomInfo._0024UKb())
 					{
 						flag = true;
 						break;
@@ -221,8 +221,8 @@ public class PVPLobbyRoomItemUICtrl : UIControllerBase
 		m_roomTagPool.Deactive();
 		foreach (int item2 in list)
 		{
-			bool  = false;
-			PVPLobbyRoomTagItemUICtrl pVPLobbyRoomTagItemUICtrl = m_roomTagPool.Allocate(out );
+			bool p = false;
+			PVPLobbyRoomTagItemUICtrl pVPLobbyRoomTagItemUICtrl = m_roomTagPool.Allocate(out p);
 			pVPLobbyRoomTagItemUICtrl.EventOnTagDecsBtnClick -= OnTagBtnClick;
 			pVPLobbyRoomTagItemUICtrl.EventOnTagDecsBtnClick += OnTagBtnClick;
 			pVPLobbyRoomTagItemUICtrl.UpdateItem(item2);
@@ -238,11 +238,11 @@ public class PVPLobbyRoomItemUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnTagBtnClick(Transform _1, string _1)
+	private void OnTagBtnClick(Transform p1, string p2)
 	{
 		if (EventOnTagDecsBtnClick != null)
 		{
-			EventOnTagDecsBtnClick(_1, _1);
+			EventOnTagDecsBtnClick(p1, p2);
 		}
 	}
 }

@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.UI;
 
 public interface IInnerUpgradeUnitInfoUIController
 {
-	void UpdateView(int _1, ConfigDataInnerPowerUnitInfo _1, bool _1 = true, int _1 = 0);
+	void UpdateView(int p1, ConfigDataInnerPowerUnitInfo p2, bool p3 = true, int p4 = 0);
 
 	void Close();
 }

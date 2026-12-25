@@ -189,7 +189,7 @@ public sealed class ConfigDataBattleAssistInfo : IMessage<ConfigDataBattleAssist
 		}
 	}
 
-	public string AssistName => ConfigDataUtils._0024MGb(SceneNameStrKey);
+	public string AssistName => ConfigDataUtils._0024Shb(SceneNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string AssistDescStrKey
@@ -204,7 +204,7 @@ public sealed class ConfigDataBattleAssistInfo : IMessage<ConfigDataBattleAssist
 		}
 	}
 
-	public string AssistDesc => ConfigDataUtils._0024MGb(AssistDescStrKey);
+	public string AssistDesc => ConfigDataUtils._0024Shb(AssistDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBattleAssistInfo()
@@ -212,21 +212,21 @@ public sealed class ConfigDataBattleAssistInfo : IMessage<ConfigDataBattleAssist
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleAssistInfo(ConfigDataBattleAssistInfo _1)
+	public ConfigDataBattleAssistInfo(ConfigDataBattleAssistInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		Icon_ = _1.Icon_;
-		AssistType_ = _1.AssistType_;
-		EyeCharacter_ = _1.EyeCharacter_;
-		AssistActiveCondGroup_ = _1.AssistActiveCondGroup_;
-		AssistEffect_ = _1.AssistEffect_.Clone();
-		ShowCharacter_ = _1.ShowCharacter_;
-		EffectCareer_ = _1.EffectCareer_;
-		SceneNameStrKey_ = _1.SceneNameStrKey_;
-		AssistDescStrKey_ = _1.AssistDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		Icon_ = p1.Icon_;
+		AssistType_ = p1.AssistType_;
+		EyeCharacter_ = p1.EyeCharacter_;
+		AssistActiveCondGroup_ = p1.AssistActiveCondGroup_;
+		AssistEffect_ = p1.AssistEffect_.Clone();
+		ShowCharacter_ = p1.ShowCharacter_;
+		EffectCareer_ = p1.EffectCareer_;
+		SceneNameStrKey_ = p1.SceneNameStrKey_;
+		AssistDescStrKey_ = p1.AssistDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -236,67 +236,67 @@ public sealed class ConfigDataBattleAssistInfo : IMessage<ConfigDataBattleAssist
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleAssistInfo);
+		return Equals(p1 as ConfigDataBattleAssistInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleAssistInfo _1)
+	public bool Equals(ConfigDataBattleAssistInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (AssistType != _1.AssistType)
+		if (AssistType != p1.AssistType)
 		{
 			return false;
 		}
-		if (EyeCharacter != _1.EyeCharacter)
+		if (EyeCharacter != p1.EyeCharacter)
 		{
 			return false;
 		}
-		if (AssistActiveCondGroup != _1.AssistActiveCondGroup)
+		if (AssistActiveCondGroup != p1.AssistActiveCondGroup)
 		{
 			return false;
 		}
-		if (!AssistEffect_.Equals(_1.AssistEffect_))
+		if (!AssistEffect_.Equals(p1.AssistEffect_))
 		{
 			return false;
 		}
-		if (ShowCharacter != _1.ShowCharacter)
+		if (ShowCharacter != p1.ShowCharacter)
 		{
 			return false;
 		}
-		if (EffectCareer != _1.EffectCareer)
+		if (EffectCareer != p1.EffectCareer)
 		{
 			return false;
 		}
-		if (SceneNameStrKey != _1.SceneNameStrKey)
+		if (SceneNameStrKey != p1.SceneNameStrKey)
 		{
 			return false;
 		}
-		if (AssistDescStrKey != _1.AssistDescStrKey)
+		if (AssistDescStrKey != p1.AssistDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -358,62 +358,62 @@ public sealed class ConfigDataBattleAssistInfo : IMessage<ConfigDataBattleAssist
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(34);
+			p1.WriteString(Icon);
 		}
 		if (AssistType != BattleAssistType.BattleAssistType_Unknow)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)AssistType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)AssistType);
 		}
 		if (EyeCharacter != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(EyeCharacter);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(EyeCharacter);
 		}
 		if (AssistActiveCondGroup != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(AssistActiveCondGroup);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(AssistActiveCondGroup);
 		}
-		AssistEffect_.WriteTo(_1, _repeated_AssistEffect_codec);
+		AssistEffect_.WriteTo(p1, _repeated_AssistEffect_codec);
 		if (ShowCharacter)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(ShowCharacter);
+			p1.WriteRawTag(72);
+			p1.WriteBool(ShowCharacter);
 		}
 		if (EffectCareer != CareerType.CareerType_Swordsman)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteEnum((int)EffectCareer);
+			p1.WriteRawTag(80);
+			p1.WriteEnum((int)EffectCareer);
 		}
 		if (SceneNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(SceneNameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(SceneNameStrKey);
 		}
 		if (AssistDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(AssistDescStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(AssistDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -470,40 +470,40 @@ public sealed class ConfigDataBattleAssistInfo : IMessage<ConfigDataBattleAssist
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleAssistInfo _1)
+	public void MergeFrom(ConfigDataBattleAssistInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.AssistType != BattleAssistType.BattleAssistType_Unknow)
+		if (p1.AssistType != BattleAssistType.BattleAssistType_Unknow)
 		{
-			AssistType = _1.AssistType;
+			AssistType = p1.AssistType;
 		}
-		if (_1.EyeCharacter != 0)
+		if (p1.EyeCharacter != 0)
 		{
-			EyeCharacter = _1.EyeCharacter;
+			EyeCharacter = p1.EyeCharacter;
 		}
-		if (_1.AssistActiveCondGroup != 0)
+		if (p1.AssistActiveCondGroup != 0)
 		{
-			AssistActiveCondGroup = _1.AssistActiveCondGroup;
+			AssistActiveCondGroup = p1.AssistActiveCondGroup;
 		}
 		if (AssistEffect_ == CommonFields.DefaultBattleAssistEffectInfos)
 		{
 			AssistEffect_ = CommonFields.TempBattleAssistEffectInfos;
-			AssistEffect_.Add(_1.AssistEffect_);
+			AssistEffect_.Add(p1.AssistEffect_);
 			if (AssistEffect_.Count != 0)
 			{
 				CommonFields.TempBattleAssistEffectInfos = new RepeatedField<BattleAssistEffectInfo>();
@@ -515,61 +515,61 @@ public sealed class ConfigDataBattleAssistInfo : IMessage<ConfigDataBattleAssist
 		}
 		else
 		{
-			AssistEffect_.Add(_1.AssistEffect_);
+			AssistEffect_.Add(p1.AssistEffect_);
 		}
-		if (_1.ShowCharacter)
+		if (p1.ShowCharacter)
 		{
-			ShowCharacter = _1.ShowCharacter;
+			ShowCharacter = p1.ShowCharacter;
 		}
-		if (_1.EffectCareer != CareerType.CareerType_Swordsman)
+		if (p1.EffectCareer != CareerType.CareerType_Swordsman)
 		{
-			EffectCareer = _1.EffectCareer;
+			EffectCareer = p1.EffectCareer;
 		}
-		if (_1.SceneNameStrKey.Length != 0)
+		if (p1.SceneNameStrKey.Length != 0)
 		{
-			SceneNameStrKey = _1.SceneNameStrKey;
+			SceneNameStrKey = p1.SceneNameStrKey;
 		}
-		if (_1.AssistDescStrKey.Length != 0)
+		if (p1.AssistDescStrKey.Length != 0)
 		{
-			AssistDescStrKey = _1.AssistDescStrKey;
+			AssistDescStrKey = p1.AssistDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 34u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				AssistType_ = (BattleAssistType)_1.ReadEnum();
+				AssistType_ = (BattleAssistType)p1.ReadEnum();
 				break;
 			case 48u:
-				EyeCharacter = _1.ReadInt32();
+				EyeCharacter = p1.ReadInt32();
 				break;
 			case 56u:
-				AssistActiveCondGroup = _1.ReadInt32();
+				AssistActiveCondGroup = p1.ReadInt32();
 				break;
 			case 66u:
 				if (AssistEffect_ == CommonFields.DefaultBattleAssistEffectInfos)
 				{
 					AssistEffect_ = CommonFields.TempBattleAssistEffectInfos;
-					AssistEffect_.AddEntriesFrom(_1, _repeated_AssistEffect_codec);
+					AssistEffect_.AddEntriesFrom(p1, _repeated_AssistEffect_codec);
 					if (AssistEffect_.Count != 0)
 					{
 						CommonFields.TempBattleAssistEffectInfos = new RepeatedField<BattleAssistEffectInfo>();
@@ -581,20 +581,20 @@ public sealed class ConfigDataBattleAssistInfo : IMessage<ConfigDataBattleAssist
 				}
 				else
 				{
-					AssistEffect_.AddEntriesFrom(_1, _repeated_AssistEffect_codec);
+					AssistEffect_.AddEntriesFrom(p1, _repeated_AssistEffect_codec);
 				}
 				break;
 			case 72u:
-				ShowCharacter = _1.ReadBool();
+				ShowCharacter = p1.ReadBool();
 				break;
 			case 80u:
-				EffectCareer_ = (CareerType)_1.ReadEnum();
+				EffectCareer_ = (CareerType)p1.ReadEnum();
 				break;
 			case 90u:
-				SceneNameStrKey = string.Intern(_1.ReadString());
+				SceneNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				AssistDescStrKey = string.Intern(_1.ReadString());
+				AssistDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

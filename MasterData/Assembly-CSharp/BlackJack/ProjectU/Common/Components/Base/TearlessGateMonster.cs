@@ -6,104 +6,104 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TearlessGateMonster : ITearlessGateBufOwner
 {
-	private TearlessGateBattleGridInfo _0024dqb;
+	private TearlessGateBattleGridInfo _0024AQb;
 
-	private IGamePlayerTearlessGateEnv _0024Dqb;
+	private IGamePlayerTearlessGateEnv _0024bQb;
 
-	private List<ITearlessGateBuf> _0024eqb = new List<ITearlessGateBuf>();
+	private List<ITearlessGateBuf> _0024BQb = new List<ITearlessGateBuf>();
 
-	private List<ITearlessGateBuf> _0024Eqb = new List<ITearlessGateBuf>();
+	private List<ITearlessGateBuf> _0024cQb = new List<ITearlessGateBuf>();
 
-	private PropertiesCalculater _0024fqb;
+	private PropertiesCalculater _0024CQb;
 
-	public ConfigDataTearlessGateBattleEventInfo Config => _0024Bnc()._0024DMb();
+	public ConfigDataTearlessGateBattleEventInfo Config => _0024PNc()._0024Jnb();
 
-	public TearlessGateMonster(TearlessGateBattleGridInfo _1, IGamePlayerTearlessGateEnv _1)
+	public TearlessGateMonster(TearlessGateBattleGridInfo p1, IGamePlayerTearlessGateEnv p2)
 	{
-		_0024dqb = _1;
-		_0024Dqb = _1;
-		_0024anc();
+		_0024AQb = p1;
+		_0024bQb = p2;
+		_0024oNc();
 	}
 
-	private void _0024anc()
+	private void _0024oNc()
 	{
-		_0024fqb = _0024Dqb._0024IOe()._0024ppC() as PropertiesCalculater;
-		foreach (int bufId in _0024dqb.BufIds)
+		_0024CQb = _0024bQb._0024XPe()._0024NqC() as PropertiesCalculater;
+		foreach (int bufId in _0024AQb.BufIds)
 		{
-			_0024enc(bufId);
+			_0024sNc(bufId);
 		}
 		TearlessGatePropertiesProviderBufs tearlessGatePropertiesProviderBufs = new TearlessGatePropertiesProviderBufs();
-		tearlessGatePropertiesProviderBufs._0024Jnc(_0024eqb);
-		_0024fqb._0024Lw(tearlessGatePropertiesProviderBufs);
+		tearlessGatePropertiesProviderBufs._0024XNc(_0024BQb);
+		_0024CQb._0024nw(tearlessGatePropertiesProviderBufs);
 	}
 
-	public void _0024Voe(ITearlessGateBuf _1)
+	public void _0024KPe(ITearlessGateBuf p1)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataTearlessGateBufInfo(_1._0024Cpe()).RemoveAfterTrigger)
+		if (ConfigDataLoader.Instance.GetConfigDataTearlessGateBufInfo(p1._0024Rqe()).RemoveAfterTrigger)
 		{
-			_0024Fnc(_1);
+			_0024TNc(p1);
 		}
 	}
 
-	public List<ITearlessGateBuf> _0024woe()
+	public List<ITearlessGateBuf> _0024lPe()
 	{
-		foreach (ITearlessGateBuf item in _0024Eqb)
+		foreach (ITearlessGateBuf item in _0024cQb)
 		{
-			_0024eqb.Remove(item);
+			_0024BQb.Remove(item);
 		}
-		return _0024eqb;
+		return _0024BQb;
 	}
 
-	public Grid2D _0024Woe()
+	public Grid2D _0024LPe()
 	{
-		return _0024Bnc().Pos;
+		return _0024PNc().Pos;
 	}
 
-	public void _0024Anc(TearlessGateDamageInfo _1)
+	public void _0024ONc(TearlessGateDamageInfo p1)
 	{
-		List<TearlessGateBufMonster_DamageChange> list = _0024Dnc<TearlessGateBufMonster_DamageChange>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_DamageChange);
+		List<TearlessGateBufMonster_DamageChange> list = _0024RNc<TearlessGateBufMonster_DamageChange>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_DamageChange);
 		if (list != null)
 		{
 			foreach (TearlessGateBufMonster_DamageChange item in list)
 			{
-				item._0024IMc(_1, this);
+				item._0024Wnc(p1, this);
 			}
 		}
-		_0024dnc<TearlessGateBufMonster_DamageProtect>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_DamageProtect)?._0024JMc(_1, this);
-		_0024dnc<TearlessGateBufMonster_HpLock>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_HpLock)?._0024MMc(_1, this);
-		_0024dnc<TearlessGateBufMonster_Invincible>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_Invincible)?._0024NMc(_1, this);
-		_0024Bnc()._0024CMb(_1);
-		if (_0024Cnc())
+		_0024rNc<TearlessGateBufMonster_DamageProtect>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_DamageProtect)?._0024Xnc(p1, this);
+		_0024rNc<TearlessGateBufMonster_HpLock>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_HpLock)?._0024ANc(p1, this);
+		_0024rNc<TearlessGateBufMonster_Invincible>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_Invincible)?._0024BNc(p1, this);
+		_0024PNc()._0024Inb(p1);
+		if (_0024QNc())
 		{
-			_1._0024ymb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_Death);
+			p1._0024enb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_Death);
 		}
 	}
 
-	public void _0024bnc(TearlessGateHealInfo _1)
+	public void _0024pNc(TearlessGateHealInfo p1)
 	{
-		_0024Bnc()._0024dMb(_1);
+		_0024PNc()._0024jnb(p1);
 	}
 
-	public TearlessGateBattleGridInfo _0024Bnc()
+	public TearlessGateBattleGridInfo _0024PNc()
 	{
-		return _0024dqb;
+		return _0024AQb;
 	}
 
-	public Fix64 _0024cnc(PropertiesId _1)
+	public Fix64 _0024qNc(PropertiesId p1)
 	{
-		return _0024fqb._0024qFC(_1);
+		return _0024CQb._0024LGC(p1);
 	}
 
-	public bool _0024Cnc()
+	public bool _0024QNc()
 	{
-		return _0024Bnc()._0024BMb();
+		return _0024PNc()._0024Hnb();
 	}
 
-	public T _0024dnc<T>(TearlessGateBufFuncType _1) where T : TearlessGateBufBase
+	public T _0024rNc<T>(TearlessGateBufFuncType p1) where T : TearlessGateBufBase
 	{
-		foreach (ITearlessGateBuf item in _0024woe())
+		foreach (ITearlessGateBuf item in _0024lPe())
 		{
-			if (item._0024dpe() == _1 && item._0024epe())
+			if (item._0024sqe() == p1 && item._0024tqe())
 			{
 				return item as T;
 			}
@@ -111,12 +111,12 @@ public class TearlessGateMonster : ITearlessGateBufOwner
 		return null;
 	}
 
-	public List<T> _0024Dnc<T>(TearlessGateBufFuncType _1) where T : TearlessGateBufBase
+	public List<T> _0024RNc<T>(TearlessGateBufFuncType p1) where T : TearlessGateBufBase
 	{
 		List<T> list = null;
-		foreach (ITearlessGateBuf item in _0024woe())
+		foreach (ITearlessGateBuf item in _0024lPe())
 		{
-			if (item._0024dpe() == _1 && item._0024epe())
+			if (item._0024sqe() == p1 && item._0024tqe())
 			{
 				if (list == null)
 				{
@@ -128,50 +128,50 @@ public class TearlessGateMonster : ITearlessGateBufOwner
 		return list;
 	}
 
-	private bool _0024enc(int _1)
+	private bool _0024sNc(int p1)
 	{
-		if (_0024woe().Exists((ITearlessGateBuf tearlessGateBuf2) => tearlessGateBuf2._0024Cpe() == _1))
+		if (_0024lPe().Exists((ITearlessGateBuf tearlessGateBuf2) => tearlessGateBuf2._0024Rqe() == p1))
 		{
 			return false;
 		}
-		ITearlessGateBuf tearlessGateBuf = TearlessGateBufFactory._0024fMc(_1, _0024Dqb, this);
+		ITearlessGateBuf tearlessGateBuf = TearlessGateBufFactory._0024tnc(p1, _0024bQb, this);
 		if (tearlessGateBuf == null)
 		{
 			return false;
 		}
-		_0024eqb.Add(tearlessGateBuf);
+		_0024BQb.Add(tearlessGateBuf);
 		return true;
 	}
 
-	public void _0024Enc(int _1)
+	public void _0024SNc(int p1)
 	{
-		if (_0024enc(_1))
+		if (_0024sNc(p1))
 		{
-			_0024Dqb._0024hOe(_0024Woe(), _1);
+			_0024bQb._0024wPe(_0024LPe(), p1);
 		}
 	}
 
-	public void _0024fnc(int _1)
+	public void _0024tNc(int p1)
 	{
-		ITearlessGateBuf tearlessGateBuf = _0024woe().Find((ITearlessGateBuf tearlessGateBuf2) => tearlessGateBuf2._0024Cpe() == _1);
+		ITearlessGateBuf tearlessGateBuf = _0024lPe().Find((ITearlessGateBuf tearlessGateBuf2) => tearlessGateBuf2._0024Rqe() == p1);
 		if (tearlessGateBuf != null)
 		{
-			_0024Fnc(tearlessGateBuf);
+			_0024TNc(tearlessGateBuf);
 		}
 	}
 
-	public void _0024Fnc(ITearlessGateBuf _1)
+	public void _0024TNc(ITearlessGateBuf p1)
 	{
-		_1._0024Epe();
-		_0024Eqb.Add(_1);
-		_0024Dqb._0024HOe(_0024Woe(), _1._0024Cpe());
+		p1._0024Tqe();
+		_0024cQb.Add(p1);
+		_0024bQb._0024WPe(_0024LPe(), p1._0024Rqe());
 	}
 
-	public bool _0024gnc(TearlessGateBufFuncType _1)
+	public bool _0024uNc(TearlessGateBufFuncType p1)
 	{
-		foreach (ITearlessGateBuf item in _0024woe())
+		foreach (ITearlessGateBuf item in _0024lPe())
 		{
-			if (item._0024dpe() == _1 && item._0024epe())
+			if (item._0024sqe() == p1 && item._0024tqe())
 			{
 				return true;
 			}
@@ -179,68 +179,68 @@ public class TearlessGateMonster : ITearlessGateBufOwner
 		return false;
 	}
 
-	public void _0024Gnc(TearlessGateStageType _1, bool _1 = true)
+	public void _0024UNc(TearlessGateStageType p1, bool p2 = true)
 	{
-		TearlessGateGridState gridState = _0024Bnc().GridState;
-		if (gridState != TearlessGateGridState.Init && gridState != TearlessGateGridState.Complete && (!_1 || !_0024Cnc()))
+		TearlessGateGridState gridState = _0024PNc().GridState;
+		if (gridState != TearlessGateGridState.Init && gridState != TearlessGateGridState.Complete && (!p2 || !_0024QNc()))
 		{
-			_0024hnc(_1, TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_ReduceHpOnStageForOtherMonster, _1);
-			_0024hnc(_1, TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_HealHpOnStageForOtherMonster, _1);
-			_0024hnc(_1, TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_SummonMonsterOnStage, _1);
-			_0024hnc(_1, TearlessGateBufFuncType.TearlessGateBufFuncType_TriggerEventOnStage, _1);
+			_0024vNc(p1, TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_ReduceHpOnStageForOtherMonster, p2);
+			_0024vNc(p1, TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_HealHpOnStageForOtherMonster, p2);
+			_0024vNc(p1, TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_SummonMonsterOnStage, p2);
+			_0024vNc(p1, TearlessGateBufFuncType.TearlessGateBufFuncType_TriggerEventOnStage, p2);
 		}
 	}
 
-	private bool _0024hnc(TearlessGateStageType _1, TearlessGateBufFuncType _1, bool _1 = true)
+	private bool _0024vNc(TearlessGateStageType p1, TearlessGateBufFuncType p2, bool p3 = true)
 	{
 		bool flag = false;
-		TearlessGateGridState gridState = _0024Bnc().GridState;
-		if ((_1 && _0024Cnc()) || gridState == TearlessGateGridState.Init || gridState == TearlessGateGridState.Complete)
+		TearlessGateGridState gridState = _0024PNc().GridState;
+		if ((p3 && _0024QNc()) || gridState == TearlessGateGridState.Init || gridState == TearlessGateGridState.Complete)
 		{
 			return true;
 		}
-		foreach (ITearlessGateBuf item in _0024woe())
+		foreach (ITearlessGateBuf item in _0024lPe())
 		{
-			if (item._0024Dpe() == _1 && item._0024dpe() == _1 && item is ITearlessGateBufTriggerAble tearlessGateBufTriggerAble)
+			if (item._0024Sqe() == p1 && item._0024sqe() == p2 && item is ITearlessGateBufTriggerAble tearlessGateBufTriggerAble)
 			{
-				flag |= tearlessGateBufTriggerAble._0024Ppe();
+				flag |= tearlessGateBufTriggerAble._0024EQe();
 			}
 		}
 		return flag;
 	}
 
-	public void _0024Hnc(Grid2D _1)
+	public void _0024VNc(Grid2D p1)
 	{
-		if (Grid2D._0024bfb(_1, _0024Bnc().Pos) || _0024Bnc().GridState != TearlessGateGridState.Reveal || _0024Cnc())
+		if (Grid2D._0024hFb(p1, _0024PNc().Pos) || _0024PNc().GridState != TearlessGateGridState.Reveal || _0024QNc())
 		{
 			return;
 		}
-		foreach (ITearlessGateBuf item in _0024woe())
+		foreach (ITearlessGateBuf item in _0024lPe())
 		{
-			if (item._0024dpe() == TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_HealHpMaxOnRevealOtherMonster)
+			if (item._0024sqe() == TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_HealHpMaxOnRevealOtherMonster)
 			{
-				(item as TearlessGateBufMonster_HealHpMaxOnRevealOtherMonster)._0024KMc(_1);
+				(item as TearlessGateBufMonster_HealHpMaxOnRevealOtherMonster)._0024Ync(p1);
 			}
 		}
 	}
 
-	public bool _0024inc()
+	public bool _0024wNc()
 	{
-		if (!_0024Bnc()._0024Qid())
+		if (!_0024PNc()._0024Sjd())
 		{
 			return false;
 		}
-		if (_0024gnc(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_NotSelectable))
+		if (_0024uNc(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_NotSelectable))
 		{
 			return false;
 		}
-		List<TearlessGateBufMonster_Invincible> list = _0024Dnc<TearlessGateBufMonster_Invincible>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_Invincible);
+		List<TearlessGateBufMonster_Invincible> list = _0024RNc<TearlessGateBufMonster_Invincible>(TearlessGateBufFuncType.TearlessGateBufFuncType_Monster_Invincible);
 		if (list != null)
 		{
-			int num = _0024Bnc()._0024cMb();
+			int num = _0024PNc()._0024inb();
 			foreach (TearlessGateBufMonster_Invincible item in list)
 			{
-				if (num <= item._0024oMc())
+				if (num <= item._0024cNc())
 				{
 					return false;
 				}

@@ -4,33 +4,33 @@ namespace behaviac;
 
 public class CompareValue_BlackJack_ProjectU_Common_BattleTeamType : ICompareValue<BattleTeamType>
 {
-	public override bool _0024Dyc(BattleTeamType _1, BattleTeamType _1)
+	public override bool _0024YYc(BattleTeamType p1, BattleTeamType p2)
 	{
-		return _1 == _1;
+		return p1 == p2;
 	}
 
-	public override bool _0024eyc(BattleTeamType _1, BattleTeamType _1)
+	public override bool _0024zYc(BattleTeamType p1, BattleTeamType p2)
 	{
-		return _1 != _1;
+		return p1 != p2;
 	}
 
-	public override bool _0024Eyc(BattleTeamType _1, BattleTeamType _1)
+	public override bool _0024ZYc(BattleTeamType p1, BattleTeamType p2)
 	{
-		return _1 > _1;
+		return p1 > p2;
 	}
 
-	public override bool _0024fyc(BattleTeamType _1, BattleTeamType _1)
+	public override bool _0024azc(BattleTeamType p1, BattleTeamType p2)
 	{
-		return _1 >= _1;
+		return p1 >= p2;
 	}
 
-	public override bool _0024Fyc(BattleTeamType _1, BattleTeamType _1)
+	public override bool _0024Azc(BattleTeamType p1, BattleTeamType p2)
 	{
-		return _1 < _1;
+		return p1 < p2;
 	}
 
-	public override bool _0024gyc(BattleTeamType _1, BattleTeamType _1)
+	public override bool _0024bzc(BattleTeamType p1, BattleTeamType p2)
 	{
-		return _1 <= _1;
+		return p1 <= p2;
 	}
 }

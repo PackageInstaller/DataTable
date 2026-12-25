@@ -101,7 +101,7 @@ public class XiYouRogueStoreUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_loopScrollRect.prefabPool.EventOnPoolObjectCreated += OnActorItemCreate;
 		m_loopScrollRect.prefabPool.CreatePools();
-		m_itemProto.SetActiveSafely(_1: false);
+		m_itemProto.SetActiveSafely(p2: false);
 		m_playerInfoCtrl = XiYouRoguePlayerInfoUIController.CreateUIController(m_playerInfoDummy);
 		m_currencyCtrl = GameObjectUtility.AddControllerToGameObject<XiYouRogueStoreCurrency>(m_currency);
 		m_closeBtn.AddClickListener(OnCloseBtnClick);
@@ -112,33 +112,33 @@ public class XiYouRogueStoreUIController : UIControllerBase
 		m_explainBtn.AddClickListener(OnExplainBtnClick);
 	}
 
-	private void OnActorItemCreate(string _1, GameObject _1)
+	private void OnActorItemCreate(string p1, GameObject p2)
 	{
-		XiYouRogueStoreItem xiYouRogueStoreItem = GameObjectUtility.AddControllerToGameObject<XiYouRogueStoreItem>(_1);
+		XiYouRogueStoreItem xiYouRogueStoreItem = GameObjectUtility.AddControllerToGameObject<XiYouRogueStoreItem>(p2);
 		xiYouRogueStoreItem.Init(xiYouRogueStoreItem);
 		xiYouRogueStoreItem.EventOnUIItemNeedFill = OnItemNeedFill;
 		xiYouRogueStoreItem.ActionOnBuyOperation = ActionOnBuyItemOperation;
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		XiYouRogueStoreItem xiYouRogueStoreItem = _1 as XiYouRogueStoreItem;
+		XiYouRogueStoreItem xiYouRogueStoreItem = p1 as XiYouRogueStoreItem;
 		if (xiYouRogueStoreItem == null || xiYouRogueStoreItem.ItemIndex >= m_normalItemList.Count)
 		{
 			Debug.LogError("itemCtrl == null || itemCtrl.ItemIndex >= m_normalItemList.Count");
 			return;
 		}
-		XiyouShopEventInfo.ShopItem shopItem = m_normalItemList.get_Item(xiYouRogueStoreItem.ItemIndex);
-		xiYouRogueStoreItem.FillInfo(shopItem, m_xiyouCoinItmeConf);
+		XiyouShopEventInfo.ShopItem p2 = m_normalItemList.get_Item(xiYouRogueStoreItem.ItemIndex);
+		xiYouRogueStoreItem.FillInfo(p2, m_xiyouCoinItmeConf);
 	}
 
-	public void ShowStoreUI(XiyouGameInfo _1, List<XiyouShopEventInfo.ShopItem> _1, bool _1 = true)
+	public void ShowStoreUI(XiyouGameInfo p1, List<XiyouShopEventInfo.ShopItem> p2, bool p3 = true)
 	{
-		m_gameInfo = _1;
+		m_gameInfo = p1;
 		m_normalItemList.Clear();
 		m_buyCardShopItem = null;
 		m_removeCardShopItem = null;
-		foreach (XiyouShopEventInfo.ShopItem item in _1)
+		foreach (XiyouShopEventInfo.ShopItem item in p2)
 		{
 			ConfigDataXiyouShopItemInfo configDataXiyouShopItemInfo = ConfigDataLoader.Instance.GetConfigDataXiyouShopItemInfo(item.Id);
 			if (configDataXiyouShopItemInfo != null)
@@ -146,8 +146,8 @@ public class XiYouRogueStoreUIController : UIControllerBase
 				if (configDataXiyouShopItemInfo.Type == XiyouShopItemType.XiyouShopItemType_CustomizeCard)
 				{
 					m_buyCardShopItem = item;
-					ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(_1.GameConfId);
-					int val = GameStaticVar.gamePlayer._0024oFe() + configDataXiyouGameInfo.CanCustomizeCardCount - _1.CardShopInfo.CustomizeCardTimes;
+					ConfigDataXiyouGameInfo configDataXiyouGameInfo = ConfigDataLoader.Instance.GetConfigDataXiyouGameInfo(p1.GameConfId);
+					int val = GameStaticVar.gamePlayer._0024YGe() + configDataXiyouGameInfo.CanCustomizeCardCount - p1.CardShopInfo.CustomizeCardTimes;
 					m_buyCardShopItem.BuyTimesMax = Math.Min(m_buyCardShopItem.BuyTimesMax, Math.Max(0, val));
 				}
 				else if (configDataXiyouShopItemInfo.Type == XiyouShopItemType.XiyouShopItemType_RemoveCard)
@@ -160,26 +160,26 @@ public class XiYouRogueStoreUIController : UIControllerBase
 				}
 			}
 		}
-		string text;
+		string p4;
 		if (m_buyCardShopItem == null)
 		{
-			text = "NoChance";
+			p4 = "NoChance";
 		}
 		else
 		{
-			text = ((m_buyCardShopItem.BuyTimes >= m_buyCardShopItem.BuyTimesMax) ? "Sold" : "Text2");
+			p4 = ((m_buyCardShopItem.BuyTimes >= m_buyCardShopItem.BuyTimesMax) ? "Sold" : "Text2");
 		}
-		m_buyCardBtnState.SetToUIStateExtra(text);
-		string text2;
+		m_buyCardBtnState.SetToUIStateExtra(p4);
+		string p5;
 		if (m_removeCardShopItem == null)
 		{
-			text2 = "NoChance";
+			p5 = "NoChance";
 		}
 		else
 		{
-			text2 = ((m_removeCardShopItem.BuyTimes >= m_removeCardShopItem.BuyTimesMax) ? "Sold" : "Text2");
+			p5 = ((m_removeCardShopItem.BuyTimes >= m_removeCardShopItem.BuyTimesMax) ? "Sold" : "Text2");
 		}
-		m_removeCardBtnState.SetToUIStateExtra(text2);
+		m_removeCardBtnState.SetToUIStateExtra(p5);
 		ConfigDataXiyouConstInfo value = ConfigDataLoader.Instance.GetAllConfigDataXiyouConstInfo().LastOrDefault().Value;
 		m_xiyouCoinItmeConf = ConfigDataLoader.Instance.GetConfigDataItemInfo(value.GoldItemId);
 		if (m_xiyouCoinItmeConf != null)
@@ -196,25 +196,25 @@ public class XiYouRogueStoreUIController : UIControllerBase
 		{
 			m_removePriceText.SetTextSafely(m_removeCardShopItem.Price);
 		}
-		m_shopCoinCount.SetTextSafely(_1.CardShopInfo.PackCoinCount);
+		m_shopCoinCount.SetTextSafely(p1.CardShopInfo.PackCoinCount);
 		m_currencyCtrl.ShowItem(value.GoldItemId, m_gameInfo.Gold);
 		m_currencyCtrl.ActionOnCurrencyClick = ActionOnCurrencyClick;
-		m_playerInfoCtrl.UpdatePlayerInfo(_1, _1);
+		m_playerInfoCtrl.UpdatePlayerInfo(p1, p3);
 		m_loopScrollRect.totalCount = m_normalItemList.Count;
 		m_loopScrollRect.RefillCells();
-		if (_1)
+		if (p3)
 		{
 			m_mainState.SetToUIStateExtra("Show");
 		}
 	}
 
-	public void CloseStoreUI(Action _1 = null)
+	public void CloseStoreUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

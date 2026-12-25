@@ -29,8 +29,8 @@ public class HomeTravelInfo
 		EventTextProcesses.Clear();
 		for (int i = 0; i < EventIds.Count; i++)
 		{
-			int num = EventIds.get_Item(i);
-			ConfigDataHomeTravelEventInfo configDataHomeTravelEventInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelEventInfo(num);
+			int p = EventIds.get_Item(i);
+			ConfigDataHomeTravelEventInfo configDataHomeTravelEventInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelEventInfo(p);
 			if (configDataHomeTravelEventInfo == null)
 			{
 				continue;
@@ -44,8 +44,8 @@ public class HomeTravelInfo
 			}
 		}
 		double totalSeconds = (EndTime - StartTime).TotalSeconds;
-		int num2 = EventTextProcesses.Count - 1;
-		double value = totalSeconds / (double)num2;
+		int num = EventTextProcesses.Count - 1;
+		double value = totalSeconds / (double)num;
 		DateTime endTime = StartTime;
 		for (int j = 0; j < EventTextProcesses.Count; j++)
 		{
@@ -54,13 +54,13 @@ public class HomeTravelInfo
 		}
 	}
 
-	public bool IsTravelComplete(DateTime _1)
+	public bool IsTravelComplete(DateTime p1)
 	{
 		if (!IsAllEventTextProcessEnd())
 		{
 			return false;
 		}
-		return _1 >= EndTime;
+		return p1 >= EndTime;
 	}
 
 	public bool IsAllEventTextProcessEnd()
@@ -85,15 +85,15 @@ public class HomeTravelInfo
 		return list;
 	}
 
-	public void GetStartEndTimeByEventPoolType(HomeTravelEventPoolType _1, out DateTime _1, out DateTime _1)
+	public void GetStartEndTimeByEventPoolType(HomeTravelEventPoolType p1, out DateTime p2, out DateTime p3)
 	{
-		_1 = (_1 = DateTime.MinValue);
+		p2 = (p3 = DateTime.MinValue);
 		int num = 0;
 		int num2 = 0;
 		for (int i = 0; i < EventIds.Count; i++)
 		{
 			ConfigDataHomeTravelEventInfo configDataHomeTravelEventInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelEventInfo(EventIds.get_Item(i));
-			if (configDataHomeTravelEventInfo.EventPoolType == _1 && configDataHomeTravelEventInfo.Drsc.Count != 0)
+			if (configDataHomeTravelEventInfo.EventPoolType == p1 && configDataHomeTravelEventInfo.Drsc.Count != 0)
 			{
 				if (num == 0)
 				{
@@ -107,17 +107,17 @@ public class HomeTravelInfo
 			HomeTravelEventTextProcess homeTravelEventTextProcess = EventTextProcesses.get_Item(j);
 			if (homeTravelEventTextProcess.TextId == num)
 			{
-				_1 = homeTravelEventTextProcess.EndTime;
+				p2 = homeTravelEventTextProcess.EndTime;
 			}
 			if (homeTravelEventTextProcess.TextId == num2)
 			{
 				if (j < EventTextProcesses.Count - 1)
 				{
-					_1 = EventTextProcesses.get_Item(j + 1).EndTime;
+					p3 = EventTextProcesses.get_Item(j + 1).EndTime;
 				}
 				else
 				{
-					_1 = homeTravelEventTextProcess.EndTime;
+					p3 = homeTravelEventTextProcess.EndTime;
 				}
 				break;
 			}

@@ -6,7 +6,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class DescriptionUITask(string _1) : UITask(typeof(DescriptionUITask).Name)
+public sealed class DescriptionUITask(string p1) : UITask(typeof(DescriptionUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -37,21 +37,21 @@ public sealed class DescriptionUITask(string _1) : UITask(typeof(DescriptionUITa
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static DescriptionUITask StartTask(UIIntent _1, List<string> _1, Action _1)
+	public static DescriptionUITask StartTask(UIIntent p1, List<string> p2, Action p3)
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom("DescriptionUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, _1: true, _1: false, _1) is DescriptionUITask descriptionUITask))
+		UIIntentCustom p4 = new UIIntentCustom("DescriptionUITask");
+		if (!(UIManager.Instance.StartUITask(p4, p2: true, p3: false, p3) is DescriptionUITask descriptionUITask))
 		{
 			Debug.LogError("start DescriptionUITask error! ");
 			return null;
 		}
-		descriptionUITask.ShowDesc = _1;
+		descriptionUITask.ShowDesc = p2;
 		return descriptionUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -64,9 +64,9 @@ public sealed class DescriptionUITask(string _1) : UITask(typeof(DescriptionUITa
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -118,18 +118,18 @@ public sealed class DescriptionUITask(string _1) : UITask(typeof(DescriptionUITa
 	{
 	}
 
-	private void OnQuitBtnCb(UIControllerBase _1)
+	private void OnQuitBtnCb(UIControllerBase p1)
 	{
 		Pause();
 		ReturnPrevUITask();
 		MonoSingleton<WorldMapCameraManager>.Instance.WorldMapCamera.MainCamera.enabled = true;
 	}
 
-	private void PlayUIProcessSafe(UIProcess _1, Action<UIProcess, bool> _1 = null)
+	private void PlayUIProcessSafe(UIProcess p1, Action<UIProcess, bool> p2 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			PlayUIProcess(_1, _1: true, _1);
+			PlayUIProcess(p1, p2: true, p2);
 		}
 	}
 }

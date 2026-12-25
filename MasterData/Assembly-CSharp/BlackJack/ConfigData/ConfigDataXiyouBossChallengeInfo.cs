@@ -121,7 +121,7 @@ public sealed class ConfigDataXiyouBossChallengeInfo : IMessage<ConfigDataXiyouB
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockTipStrKey
@@ -136,7 +136,7 @@ public sealed class ConfigDataXiyouBossChallengeInfo : IMessage<ConfigDataXiyouB
 		}
 	}
 
-	public string UnlockTip => ConfigDataUtils._0024MGb(UnlockTipStrKey);
+	public string UnlockTip => ConfigDataUtils._0024Shb(UnlockTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouBossChallengeInfo()
@@ -144,17 +144,17 @@ public sealed class ConfigDataXiyouBossChallengeInfo : IMessage<ConfigDataXiyouB
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXiyouBossChallengeInfo(ConfigDataXiyouBossChallengeInfo _1)
+	public ConfigDataXiyouBossChallengeInfo(ConfigDataXiyouBossChallengeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ShowBossId_ = _1.ShowBossId_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		UnlockDays_ = _1.UnlockDays_;
-		DamageRewards_ = _1.DamageRewards_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		UnlockTipStrKey_ = _1.UnlockTipStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ShowBossId_ = p1.ShowBossId_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		UnlockDays_ = p1.UnlockDays_;
+		DamageRewards_ = p1.DamageRewards_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		UnlockTipStrKey_ = p1.UnlockTipStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,51 +164,51 @@ public sealed class ConfigDataXiyouBossChallengeInfo : IMessage<ConfigDataXiyouB
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXiyouBossChallengeInfo);
+		return Equals(p1 as ConfigDataXiyouBossChallengeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXiyouBossChallengeInfo _1)
+	public bool Equals(ConfigDataXiyouBossChallengeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ShowBossId != _1.ShowBossId)
+		if (ShowBossId != p1.ShowBossId)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (UnlockDays != _1.UnlockDays)
+		if (UnlockDays != p1.UnlockDays)
 		{
 			return false;
 		}
-		if (!DamageRewards_.Equals(_1.DamageRewards_))
+		if (!DamageRewards_.Equals(p1.DamageRewards_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (UnlockTipStrKey != _1.UnlockTipStrKey)
+		if (UnlockTipStrKey != p1.UnlockTipStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -254,42 +254,42 @@ public sealed class ConfigDataXiyouBossChallengeInfo : IMessage<ConfigDataXiyouB
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ShowBossId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ShowBossId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ShowBossId);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (UnlockDays != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(UnlockDays);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(UnlockDays);
 		}
-		DamageRewards_.WriteTo(_1, _repeated_DamageRewards_codec);
+		DamageRewards_.WriteTo(p1, _repeated_DamageRewards_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (UnlockTipStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(UnlockTipStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(UnlockTipStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -330,32 +330,32 @@ public sealed class ConfigDataXiyouBossChallengeInfo : IMessage<ConfigDataXiyouB
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXiyouBossChallengeInfo _1)
+	public void MergeFrom(ConfigDataXiyouBossChallengeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ShowBossId != 0)
+		if (p1.ShowBossId != 0)
 		{
-			ShowBossId = _1.ShowBossId;
+			ShowBossId = p1.ShowBossId;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.UnlockDays != 0)
+		if (p1.UnlockDays != 0)
 		{
-			UnlockDays = _1.UnlockDays;
+			UnlockDays = p1.UnlockDays;
 		}
 		if (DamageRewards_ == CommonFields.DefaultDamageRewardInfos)
 		{
 			DamageRewards_ = CommonFields.TempDamageRewardInfos;
-			DamageRewards_.Add(_1.DamageRewards_);
+			DamageRewards_.Add(p1.DamageRewards_);
 			if (DamageRewards_.Count != 0)
 			{
 				CommonFields.TempDamageRewardInfos = new RepeatedField<DamageRewardInfo>();
@@ -367,47 +367,47 @@ public sealed class ConfigDataXiyouBossChallengeInfo : IMessage<ConfigDataXiyouB
 		}
 		else
 		{
-			DamageRewards_.Add(_1.DamageRewards_);
+			DamageRewards_.Add(p1.DamageRewards_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.UnlockTipStrKey.Length != 0)
+		if (p1.UnlockTipStrKey.Length != 0)
 		{
-			UnlockTipStrKey = _1.UnlockTipStrKey;
+			UnlockTipStrKey = p1.UnlockTipStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ShowBossId = _1.ReadInt32();
+				ShowBossId = p1.ReadInt32();
 				break;
 			case 32u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 40u:
-				UnlockDays = _1.ReadInt32();
+				UnlockDays = p1.ReadInt32();
 				break;
 			case 50u:
 				if (DamageRewards_ == CommonFields.DefaultDamageRewardInfos)
 				{
 					DamageRewards_ = CommonFields.TempDamageRewardInfos;
-					DamageRewards_.AddEntriesFrom(_1, _repeated_DamageRewards_codec);
+					DamageRewards_.AddEntriesFrom(p1, _repeated_DamageRewards_codec);
 					if (DamageRewards_.Count != 0)
 					{
 						CommonFields.TempDamageRewardInfos = new RepeatedField<DamageRewardInfo>();
@@ -419,14 +419,14 @@ public sealed class ConfigDataXiyouBossChallengeInfo : IMessage<ConfigDataXiyouB
 				}
 				else
 				{
-					DamageRewards_.AddEntriesFrom(_1, _repeated_DamageRewards_codec);
+					DamageRewards_.AddEntriesFrom(p1, _repeated_DamageRewards_codec);
 				}
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				UnlockTipStrKey = string.Intern(_1.ReadString());
+				UnlockTipStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

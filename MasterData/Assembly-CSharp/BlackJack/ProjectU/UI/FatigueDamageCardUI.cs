@@ -33,15 +33,15 @@ public class FatigueDamageCardUI : UIControllerBase
 
 	public const string m_resPath = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/CardFxLongCardUIPrefab.prefab";
 
-	public static FatigueDamageCardUI Create(Transform _1)
+	public static FatigueDamageCardUI Create(Transform p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<FatigueDamageCardUI>(Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/CardFxLongCardUIPrefab.prefab"), _1));
+		return GameObjectUtility.AddControllerToGameObject<FatigueDamageCardUI>(Object.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/CardFxLongCardUIPrefab.prefab"), p1));
 	}
 
-	public void RefreshUI(int _1)
+	public void RefreshUI(int p1)
 	{
-		m_mainUIState.SetToUIStateExtra("Normal", true);
-		m_categoryStateChange.SetToUIStateExtra("HuanShowSanJin", true);
-		m_desText.text = string.Format(StringTableId.StringTableId_BattleCardFatigueDamageDesc2.GetString(), _1.ToString());
+		m_mainUIState.SetToUIStateExtra("Normal", p2: true);
+		m_categoryStateChange.SetToUIStateExtra("HuanShowSanJin", p2: true);
+		m_desText.text = string.Format(StringTableId.StringTableId_BattleCardFatigueDamageDesc2.GetString(), p1.ToString());
 	}
 }

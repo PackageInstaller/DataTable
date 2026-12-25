@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.UI;
 public class GuildBattleUrgentAllReqNetTask : NetWorkTaskBase
 {
 	public GuildBattleUrgentAllReqNetTask()
-		: base(10f, true, false)
+		: base(10f, p2: true, p3: false)
 	{
 	}
 
@@ -38,9 +38,9 @@ public class GuildBattleUrgentAllReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnGuildBattleAutoUrgeAttackAck(int _1)
+	private void OnGuildBattleAutoUrgeAttackAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

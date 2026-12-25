@@ -4,13 +4,13 @@ namespace BlackJack.ConfigData;
 
 public class InnerPowerBranchComparer : IEqualityComparer<InnerPowerBranch>
 {
-	public bool Equals(InnerPowerBranch _1, InnerPowerBranch _1)
+	public bool Equals(InnerPowerBranch p1, InnerPowerBranch p2)
 	{
-		return _1 == _1;
+		return p1 == p2;
 	}
 
-	public int GetHashCode(InnerPowerBranch _1)
+	public int GetHashCode(InnerPowerBranch p1)
 	{
-		return (int)_1;
+		return (int)p1;
 	}
 }

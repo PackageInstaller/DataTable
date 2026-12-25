@@ -62,10 +62,10 @@ public class OrbitCamera : ManualCamera
 		}
 	}
 
-	public OrbitCamera(GameObject _1)
-		: base(_1)
+	public OrbitCamera(GameObject p1)
+		: base(p1)
 	{
-		m_orbitSetting = _1.GetComponentInChildren<OrbitCameraSettings>();
+		m_orbitSetting = p1.GetComponentInChildren<OrbitCameraSettings>();
 		m_orbitRoot = ((null != m_orbitSetting && null != m_orbitSetting.m_oribtRoot) ? m_orbitSetting.m_oribtRoot.gameObject : m_root);
 		m_orbitAim = ((null != m_orbitSetting && null != m_orbitSetting.m_oribtAimTrans) ? m_orbitSetting.m_oribtAimTrans.gameObject : ((m_virtualCamera.LookAt != null) ? m_virtualCamera.LookAt.gameObject : m_root));
 		m_orbitDistance = Vector3.Distance(m_orbitRoot.transform.position, m_orbitAim.transform.position);
@@ -126,30 +126,30 @@ public class OrbitCamera : ManualCamera
 
 	public override void Enable()
 	{
-		m_root.SetActiveSafely(_1: true);
+		m_root.SetActiveSafely(p2: true);
 	}
 
 	public override void Disable()
 	{
-		m_root.SetActiveSafely(_1: false);
+		m_root.SetActiveSafely(p2: false);
 	}
 
-	public override void Tick(float _1)
+	public override void Tick(float p1)
 	{
 		if (IsSmoothOrbitMoving())
 		{
-			SmoothUpdateFaceTarget(_1);
+			SmoothUpdateFaceTarget(p1);
 		}
 		else if (IsDampMoving())
 		{
-			DampUpdateFaceTarget(_1);
+			DampUpdateFaceTarget(p1);
 		}
 		else
 		{
 			Vector3 position = m_position;
-			UpdateTouch(_1);
-			Vector3 vector = m_position - position;
-			UpdateCameraPosition(vector);
+			UpdateTouch(p1);
+			Vector3 p2 = m_position - position;
+			UpdateCameraPosition(p2);
 		}
 		if (MainCamera != null)
 		{
@@ -157,20 +157,20 @@ public class OrbitCamera : ManualCamera
 		}
 	}
 
-	public void OrbitCameraFaceTarget(GameObject _1, Action _1 = null)
+	public void OrbitCameraFaceTarget(GameObject p1, Action p2 = null)
 	{
-		if (null == _1)
+		if (null == p1)
 		{
 			return;
 		}
-		m_cameraMoveEndAction = _1;
+		m_cameraMoveEndAction = p2;
 		m_currentSmoothMoveTime = 0f;
-		Vector3 vector = -_1.transform.forward;
+		Vector3 vector = -p1.transform.forward;
 		vector.y = m_orbitRoot.transform.forward.y;
 		vector = vector.normalized;
 		m_targetOribtRotation = Quaternion.LookRotation(vector);
 		GameObject gameObject = ((m_virtualCamera.LookAt != null) ? m_virtualCamera.LookAt.gameObject : m_orbitAim);
-		float num = _1.transform.position.y - gameObject.transform.position.y;
+		float num = p1.transform.position.y - gameObject.transform.position.y;
 		Vector3 position = m_upDownRoot.transform.position;
 		m_targetUpDownPosition = ClampUpDownToTargetY(position.y + num);
 		if (m_cameraMoveMode == OrbitCameraMoveMode.Smooth)
@@ -205,13 +205,13 @@ public class OrbitCamera : ManualCamera
 		}
 	}
 
-	public void OrbitSetting(OrbitCameraMoveMode _1, float _1)
+	public void OrbitSetting(OrbitCameraMoveMode p1, float p2)
 	{
-		m_cameraMoveMode = _1;
-		m_timeScale = _1;
+		m_cameraMoveMode = p1;
+		m_timeScale = p2;
 	}
 
-	protected void UpdateCameraPosition(Vector3 _1)
+	protected void UpdateCameraPosition(Vector3 p1)
 	{
 		float num = 0f;
 		if (null != m_cameraZoomDollyCart)
@@ -219,34 +219,34 @@ public class OrbitCamera : ManualCamera
 			num = Mathf.Abs(m_cameraZoomDollyCart.m_PathPosition - CurrentZoomValue);
 			m_cameraZoomDollyCart.m_PathPosition = CurrentZoomValue;
 		}
-		if (Mathf.Abs(_1.x) > Mathf.Abs(_1.y))
+		if (Mathf.Abs(p1.x) > Mathf.Abs(p1.y))
 		{
-			m_orbitRotateYaw -= _1.x * OrbitRotateSpeed;
+			m_orbitRotateYaw -= p1.x * OrbitRotateSpeed;
 			Vector3 eulerAngles = m_orbitRoot.transform.eulerAngles;
 			m_orbitRoot.transform.rotation = Quaternion.Euler(eulerAngles.x, m_orbitRotateYaw, eulerAngles.z);
 			m_orbitRoot.transform.position = m_orbitRoot.transform.rotation * new Vector3(0f, 0f, 0f - m_orbitDistance) + m_orbitAim.transform.position;
 		}
-		else if (Mathf.Abs(_1.y) > float.Epsilon)
+		else if (Mathf.Abs(p1.y) > float.Epsilon)
 		{
 			Vector3 position = m_upDownRoot.transform.position;
-			m_upDownRoot.transform.position = ClampUpDownToTargetY(position.y + _1.y * UpDownSpeed);
+			m_upDownRoot.transform.position = ClampUpDownToTargetY(position.y + p1.y * UpDownSpeed);
 		}
-		if (num > 0.1f || Mathf.Abs(_1.x) > 0.1f || Mathf.Abs(_1.y) > 0.1f)
+		if (num > 0.1f || Mathf.Abs(p1.x) > 0.1f || Mathf.Abs(p1.y) > 0.1f)
 		{
 			UpdateCameraNoise();
 		}
 	}
 
-	protected Vector3 ClampUpDownToTargetY(float _1)
+	protected Vector3 ClampUpDownToTargetY(float p1)
 	{
 		Vector3 position = m_upDownRoot.transform.position;
-		position.y = Mathf.Clamp(_1, m_minWorldPos.y, m_maxWorldPos.y);
+		position.y = Mathf.Clamp(p1, m_minWorldPos.y, m_maxWorldPos.y);
 		return position;
 	}
 
-	protected void SmoothUpdateFaceTarget(float _1)
+	protected void SmoothUpdateFaceTarget(float p1)
 	{
-		m_currentSmoothMoveTime += _1 * m_timeScale;
+		m_currentSmoothMoveTime += p1 * m_timeScale;
 		float t = Easing.Sinusoidal.InOut(Mathf.Clamp01(m_currentSmoothMoveTime / m_smoothMoveTotalTime));
 		m_orbitRoot.transform.rotation = Quaternion.Lerp(m_startOribtRotation, m_targetOribtRotation, t);
 		m_orbitRoot.transform.position = m_orbitRoot.transform.rotation * new Vector3(0f, 0f, 0f - m_orbitDistance) + m_orbitAim.transform.position;
@@ -258,17 +258,17 @@ public class OrbitCamera : ManualCamera
 		}
 	}
 
-	protected void DampUpdateFaceTarget(float _1)
+	protected void DampUpdateFaceTarget(float p1)
 	{
-		_1 *= m_timeScale;
+		p1 *= m_timeScale;
 		float num = 0.25f;
-		float num2 = _1 / num;
+		float num2 = p1 / num;
 		float t = num2 - num2 * num2 / 2f;
 		m_orbitRoot.transform.rotation = Quaternion.Slerp(m_orbitRoot.transform.rotation, m_targetOribtRotation, t);
 		m_orbitRoot.transform.position = m_orbitRoot.transform.rotation * new Vector3(0f, 0f, 0f - m_orbitDistance) + m_orbitAim.transform.position;
 		m_orbitRotateYaw = m_orbitRoot.transform.eulerAngles.y;
 		Vector3 position = m_upDownRoot.transform.position;
-		float num3 = Damper.Damp(m_targetUpDownPosition.y - position.y, num, _1);
+		float num3 = Damper.Damp(m_targetUpDownPosition.y - position.y, num, p1);
 		position.y += num3;
 		m_upDownRoot.transform.position = position;
 		if (!IsDampMoving())

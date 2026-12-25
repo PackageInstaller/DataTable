@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiJourneyMilestoneItem_ArenaRecord : TianDiJourneyMilestoneItem
 {
 	[CompilerGenerated]
-	private int _0024iuA;
+	private int _0024bUA;
 
 	[CompilerGenerated]
-	private int _0024IuA;
+	private int _0024BUA;
 
 	[CompilerGenerated]
-	private int _0024juA;
+	private int _0024cUA;
 
 	[CompilerGenerated]
-	private int _0024JuA;
+	private int _0024CUA;
 
 	public int SeasonId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024iuA;
+			return _0024bUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024iuA = value;
+			_0024bUA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class TianDiJourneyMilestoneItem_ArenaRecord : TianDiJourneyMilestoneItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024IuA;
+			return _0024BUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IuA = value;
+			_0024BUA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class TianDiJourneyMilestoneItem_ArenaRecord : TianDiJourneyMilestoneItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024juA;
+			return _0024cUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024juA = value;
+			_0024cUA = value;
 		}
 	}
 
@@ -63,22 +63,22 @@ public class TianDiJourneyMilestoneItem_ArenaRecord : TianDiJourneyMilestoneItem
 		[CompilerGenerated]
 		get
 		{
-			return _0024JuA;
+			return _0024CUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JuA = value;
+			_0024CUA = value;
 		}
 	}
 
-	public override bool _0024Rid(TianDiJourneyMilestoneItem _1)
+	public override bool _0024Tjd(TianDiJourneyMilestoneItem p1)
 	{
-		if (!base._0024Rid(_1))
+		if (!base._0024Tjd(p1))
 		{
 			return false;
 		}
-		if (!(_1 is TianDiJourneyMilestoneItem_ArenaRecord tianDiJourneyMilestoneItem_ArenaRecord))
+		if (!(p1 is TianDiJourneyMilestoneItem_ArenaRecord tianDiJourneyMilestoneItem_ArenaRecord))
 		{
 			return false;
 		}
@@ -93,10 +93,10 @@ public class TianDiJourneyMilestoneItem_ArenaRecord : TianDiJourneyMilestoneItem
 		return true;
 	}
 
-	public override void _0024rid(TianDiJourneyMilestoneItem _1)
+	public override void _0024tjd(TianDiJourneyMilestoneItem p1)
 	{
-		base._0024rid(_1);
-		if (_1 is TianDiJourneyMilestoneItem_ArenaRecord tianDiJourneyMilestoneItem_ArenaRecord)
+		base._0024tjd(p1);
+		if (p1 is TianDiJourneyMilestoneItem_ArenaRecord tianDiJourneyMilestoneItem_ArenaRecord)
 		{
 			SeasonId = tianDiJourneyMilestoneItem_ArenaRecord.SeasonId;
 			Round = tianDiJourneyMilestoneItem_ArenaRecord.Round;

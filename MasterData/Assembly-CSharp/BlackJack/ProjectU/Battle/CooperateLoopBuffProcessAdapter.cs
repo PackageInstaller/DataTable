@@ -44,10 +44,10 @@ public class CooperateLoopBuffProcessAdapter : CooperateBaseProcessAdapter
 		}
 		sequenceProcessClip.Add(CameraStartSceneOverlayProcessClip.Create(0.2f, 0.1f, SceneOverlayType.Cooperate));
 		ManualEndProcessClip endClip = Singleton<ClassPoolManager>.Instance.Fetch<ManualEndProcessClip>();
-		DramaTimeline handledDrama = GetHandledDrama("Cooperate_In01", _1: false, ShowActor);
+		DramaTimeline handledDrama = GetHandledDrama("Cooperate_In01", p2: false, ShowActor);
 		if (handledDrama != null)
 		{
-			sequenceProcessClip.Add(WaitDramaTimelineProcessClip.Create(handledDrama, _1: true, () =>
+			sequenceProcessClip.Add(WaitDramaTimelineProcessClip.Create(handledDrama, p2: true, () =>
 			{
 				endClip.End();
 			}));
@@ -69,8 +69,8 @@ public class CooperateLoopBuffProcessAdapter : CooperateBaseProcessAdapter
 
 	protected override ProcessClip GetPreEndClip()
 	{
-		ProcessClip ;
-		return m_dramaHandler.GetDramaTimelineProcessClip(out );
+		ProcessClip p;
+		return m_dramaHandler.GetDramaTimelineProcessClip(out p);
 	}
 
 	protected void ShowActor()
@@ -97,7 +97,7 @@ public class CooperateLoopBuffProcessAdapter : CooperateBaseProcessAdapter
 		Singleton<BattleSceneManager>.Instance.FinishSceneOverlay(0.5f, SceneOverlayType.Cooperate);
 		if (!m_isHandleEndOver)
 		{
-			m_leaveSceneTimeline = GetHandledDrama("Cooperate_Out01", _1: false, null);
+			m_leaveSceneTimeline = GetHandledDrama("Cooperate_Out01", p2: false, null);
 			if (m_leaveSceneTimeline == null)
 			{
 				HandleEnd();
@@ -115,10 +115,10 @@ public class CooperateLoopBuffProcessAdapter : CooperateBaseProcessAdapter
 		{
 			m_isHandleEndOver = true;
 			attacker.SetAnimatorTrigger(attacker.AnimCtrl.cutIdleImmTriggerName);
-			attacker.ResumeActorNormalPosition(_1: true);
+			attacker.ResumeActorNormalPosition(p1: true);
 			attacker.SceneActorMaterialHandle.Transparent = SceneActorMaterialHandle.TransparentStruct.ImmediatelyHide;
 			attacker.SceneActorMaterialHandle.IsSwitch2Combat = SceneActorMaterialHandle.Switch2CombatState.Switch2BattleScene;
-			attacker.ShowOrHideActor(false, false);
+			attacker.ShowOrHideActor(p1: false);
 		}
 	}
 
@@ -136,7 +136,7 @@ public class CooperateLoopBuffProcessAdapter : CooperateBaseProcessAdapter
 
 	protected ProcessClip GetLoopDrama()
 	{
-		DramaTimeline handledDrama = GetHandledDrama("Cooperate_Skill01_Loop", _1: true, null);
+		DramaTimeline handledDrama = GetHandledDrama("Cooperate_Skill01_Loop", p2: true, null);
 		if (handledDrama == null)
 		{
 			return null;

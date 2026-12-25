@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandSetPlayerActorInFormation : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private CharInstanceInfo _0024zgA;
+	private CharInstanceInfo _0024rGA;
 
 	[CompilerGenerated]
-	private Grid2D _0024ZgA;
+	private Grid2D _0024RGA;
 
 	public CharInstanceInfo CharInstanceInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024zgA;
+			return _0024rGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024zgA = value;
+			_0024rGA = value;
 		}
 	}
 
@@ -29,24 +29,24 @@ public class RawBattleCommandSetPlayerActorInFormation : AbstractRawBattleComman
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZgA;
+			return _0024RGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024ZgA = value;
+			_0024RGA = value;
 		}
 	}
 
-	public RawBattleCommandSetPlayerActorInFormation(ControllerId _1, CharInstanceInfo _1, Grid2D _1)
-		: base(_1, BattleCommandType.SetPlayerActorInFormation)
+	public RawBattleCommandSetPlayerActorInFormation(ControllerId p1, CharInstanceInfo p2, Grid2D p3)
+		: base(p1, BattleCommandType.SetPlayerActorInFormation)
 	{
-		CharInstanceInfo = _1;
-		Location = _1;
+		CharInstanceInfo = p2;
+		Location = p3;
 	}
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} CharId:{CharInstanceInfo.m_charId} Location:{Location}";
+		return $"CommandType:{_0024rId()} ControllerId:{_0024QId()} CharId:{CharInstanceInfo.m_charId} Location:{Location}";
 	}
 }

@@ -8,7 +8,7 @@ namespace BlackJack.ProjectU.Common.Components.Base.WayPoint;
 public class PointNode : IPointNode, IEventOwner
 {
 	[CompilerGenerated]
-	private ConfigDataWayPointInfo _0024rTb;
+	private ConfigDataWayPointInfo _0024Nub;
 
 	protected IPointNode m_preNode;
 
@@ -27,58 +27,58 @@ public class PointNode : IPointNode, IEventOwner
 		[CompilerGenerated]
 		get
 		{
-			return _0024rTb;
+			return _0024Nub;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rTb = value;
+			_0024Nub = value;
 		}
 	}
 
-	public PointNode(int _1)
+	public PointNode(int p1)
 	{
-		Config = ConfigDataLoader.Instance.GetConfigDataWayPointInfo(_1);
-		m_wayPointInfo = new WayPointInfo(_1);
+		Config = ConfigDataLoader.Instance.GetConfigDataWayPointInfo(p1);
+		m_wayPointInfo = new WayPointInfo(p1);
 	}
 
-	public PointNode(int _1, IWayPointEnv _1)
-		: this(_1)
+	public PointNode(int p1, IWayPointEnv p2)
+		: this(p1)
 	{
-		m_env = _1;
+		m_env = p2;
 		foreach (ConfigDataWayPointEventInfo @event in Config.Events)
 		{
 			if (@event.EventType != WayPointEventType.WayPointEventType_Fortuitous)
 			{
-				_0024vME(_0024Twc(@event.ID));
+				_0024MoE(_0024Oxc(@event.ID));
 			}
 		}
 	}
 
-	protected IPointEvent _0024Twc(int _1)
+	protected IPointEvent _0024Oxc(int p1)
 	{
-		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1);
+		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p1);
 		if (configDataWayPointEventInfo == null)
 		{
-			DebugUtility._0024rdb("找不到路点事件：" + _1);
+			DebugUtility._0024WDb("找不到路点事件：" + p1);
 			return null;
 		}
 		IPointEvent pointEvent = null;
-		pointEvent = ((configDataWayPointEventInfo.FuncType != WayPointEventFuncType.WayPointEventFuncType_Transfer) ? ((PointEventBase)new NormalPointEvent(_1, m_env._0024jqe(), this)) : ((PointEventBase)new TransferEvent(_1, m_env._0024jqe(), this)));
-		ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(_1);
+		pointEvent = ((configDataWayPointEventInfo.FuncType != WayPointEventFuncType.WayPointEventFuncType_Transfer) ? ((PointEventBase)new NormalPointEvent(p1, m_env._0024yre(), this)) : ((PointEventBase)new TransferEvent(p1, m_env._0024yre(), this)));
+		ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(p1);
 		if (configDataWayPointEventLogicFuncInfo != null && configDataWayPointEventLogicFuncInfo.RefreshType != WayPointEventRefreshType.WayPointEventRefreshType_None)
 		{
 			pointEvent = new RefreshEventDecorate(pointEvent);
 		}
-		else if (TimesLimitEventDecorate._0024rwc(_1))
+		else if (TimesLimitEventDecorate._0024mxc(p1))
 		{
 			pointEvent = new TimesLimitEventDecorate(pointEvent);
 		}
-		if (ActivityEventDecorate._0024lwc(_1))
+		if (ActivityEventDecorate._0024gxc(p1))
 		{
 			pointEvent = new ActivityEventDecorate(pointEvent);
 		}
-		if (SemaphoreEventDecorate._0024Pwc(_1))
+		if (SemaphoreEventDecorate._0024Kxc(p1))
 		{
 			pointEvent = new SemaphoreEventDecorate(pointEvent);
 		}
@@ -104,23 +104,23 @@ public class PointNode : IPointNode, IEventOwner
 		return pointEvent;
 	}
 
-	public WayPointInfo _0024QME()
+	public WayPointInfo _0024ioE()
 	{
-		m_wayPointInfo.m_state = _0024rME();
+		m_wayPointInfo.m_state = _0024IoE();
 		m_wayPointInfo.OpeningEvents.Clear();
 		foreach (IPointEvent pointEvent in m_pointEvents)
 		{
-			if (pointEvent._0024jME(out var _))
+			if (pointEvent._0024AoE(out var _))
 			{
-				m_wayPointInfo.OpeningEvents.Add(pointEvent._0024LME());
+				m_wayPointInfo.OpeningEvents.Add(pointEvent._0024doE());
 			}
 		}
 		return m_wayPointInfo;
 	}
 
-	public WayPointState _0024rME()
+	public WayPointState _0024IoE()
 	{
-		if (!m_env._0024hqe(Config.AppearCondition, out var _))
+		if (!m_env._0024wre(Config.AppearCondition, out var _))
 		{
 			return WayPointState.Hide;
 		}
@@ -138,7 +138,7 @@ public class PointNode : IPointNode, IEventOwner
 		}
 		foreach (IPointEvent pointEvent in m_pointEvents)
 		{
-			if (pointEvent._0024kME(0))
+			if (pointEvent._0024BoE(0))
 			{
 				return WayPointState.Completed;
 			}
@@ -146,99 +146,99 @@ public class PointNode : IPointNode, IEventOwner
 		return WayPointState.Unlock;
 	}
 
-	public bool _0024RME()
+	public bool _0024joE()
 	{
 		if (Config.WayPointType == WayPointType.WayPointType_Empty || Config.WayPointType == WayPointType.WayPointType_Fortuitous)
 		{
 			return false;
 		}
-		return _0024rME() >= WayPointState.Unlock;
+		return _0024IoE() >= WayPointState.Unlock;
 	}
 
-	public bool _0024sME()
+	public bool _0024JoE()
 	{
 		return m_isComingWayUnblocked;
 	}
 
-	public void _0024SME(bool _1)
+	public void _0024koE(bool p1)
 	{
-		if (m_isComingWayUnblocked == _1)
+		if (m_isComingWayUnblocked == p1)
 		{
 			return;
 		}
-		m_isComingWayUnblocked = _1;
+		m_isComingWayUnblocked = p1;
 		if (m_isComingWayUnblocked)
 		{
-			_0024yME();
+			_0024PoE();
 		}
-		if (_0024rME() < WayPointState.Completed)
+		if (_0024IoE() < WayPointState.Completed)
 		{
 			return;
 		}
 		foreach (IPointNode nextNode in m_nextNodes)
 		{
-			nextNode._0024SME(_1);
+			nextNode._0024koE(p1);
 		}
 	}
 
-	public void _0024YME()
+	public void _0024qoE()
 	{
-		bool flag = m_isComingWayUnblocked && _0024rME() >= WayPointState.Completed;
+		bool p = m_isComingWayUnblocked && _0024IoE() >= WayPointState.Completed;
 		foreach (IPointNode nextNode in m_nextNodes)
 		{
-			nextNode._0024SME(flag);
+			nextNode._0024koE(p);
 		}
 	}
 
-	public IPointNode _0024tME()
+	public IPointNode _0024KoE()
 	{
 		return m_preNode;
 	}
 
-	public void _0024TME(IPointNode _1)
+	public void _0024loE(IPointNode p1)
 	{
-		m_preNode = _1;
+		m_preNode = p1;
 	}
 
-	public HashSet<IPointNode> _0024uME()
+	public HashSet<IPointNode> _0024LoE()
 	{
 		return m_nextNodes;
 	}
 
-	public void _0024UME(IPointNode _1)
+	public void _0024moE(IPointNode p1)
 	{
-		m_nextNodes.Add(_1);
+		m_nextNodes.Add(p1);
 	}
 
-	public void _0024vME(IPointEvent _1)
+	public void _0024MoE(IPointEvent p1)
 	{
-		bool flag = _1 is RandomPointEvent;
+		bool flag = p1 is RandomPointEvent;
 		if (flag)
 		{
-			DebugUtility._0024qdb("start add random event point:{0} event:{1}", Config.ID, _1._0024mME().ID);
+			DebugUtility._0024VDb("start add random event point:{0} event:{1}", Config.ID, p1._0024DoE().ID);
 		}
-		if (_1 == null || m_pointEvents.Contains(_1))
+		if (p1 == null || m_pointEvents.Contains(p1))
 		{
 			return;
 		}
-		_1._0024OME(delegate
+		p1._0024goE((IPointEvent pointEvent) =>
 		{
-			if (_0024rME() >= WayPointState.Completed)
+			if (_0024IoE() >= WayPointState.Completed)
 			{
 				foreach (IPointNode nextNode in m_nextNodes)
 				{
-					nextNode._0024SME(_1: true);
+					nextNode._0024koE(p1: true);
 				}
 			}
 		}, EventCompleteCalBackPriority.High);
-		m_pointEvents.Add(_1);
+		m_pointEvents.Add(p1);
 		if (flag)
 		{
-			DebugUtility._0024qdb("end add random event point:{0} event:{1}", Config.ID, _1._0024mME().ID);
+			DebugUtility._0024VDb("end add random event point:{0} event:{1}", Config.ID, p1._0024DoE().ID);
 		}
 	}
 
-	public bool _0024VME()
+	public bool _0024noE()
 	{
 		if (m_pointEvents == null || m_pointEvents.Count == 0)
 		{
@@ -246,7 +246,7 @@ public class PointNode : IPointNode, IEventOwner
 		}
 		foreach (IPointEvent pointEvent in m_pointEvents)
 		{
-			if (pointEvent._0024jME(out var _))
+			if (pointEvent._0024AoE(out var _))
 			{
 				return true;
 			}
@@ -254,16 +254,16 @@ public class PointNode : IPointNode, IEventOwner
 		return false;
 	}
 
-	public HashSet<IPointEvent> _0024wME()
+	public HashSet<IPointEvent> _0024NoE()
 	{
 		return m_pointEvents;
 	}
 
-	public IPointEvent _0024WME(int _1)
+	public IPointEvent _0024ooE(int p1)
 	{
 		foreach (IPointEvent pointEvent in m_pointEvents)
 		{
-			if (pointEvent._0024LME().EventId == _1)
+			if (pointEvent._0024doE().EventId == p1)
 			{
 				return pointEvent;
 			}
@@ -271,12 +271,12 @@ public class PointNode : IPointNode, IEventOwner
 		return null;
 	}
 
-	public void _0024xME(int _1)
+	public void _0024OoE(int p1)
 	{
 		IPointEvent pointEvent = null;
 		foreach (IPointEvent pointEvent2 in m_pointEvents)
 		{
-			if (pointEvent2._0024mME().ID == _1)
+			if (pointEvent2._0024DoE().ID == p1)
 			{
 				pointEvent = pointEvent2;
 				break;
@@ -284,53 +284,53 @@ public class PointNode : IPointNode, IEventOwner
 		}
 		if (pointEvent != null)
 		{
-			_0024HME(pointEvent);
+			_0024zNE(pointEvent);
 		}
 	}
 
-	public void _0024HME(IPointEvent _1)
+	public void _0024zNE(IPointEvent p1)
 	{
-		if (_1 == null || !m_pointEvents.Contains(_1))
+		if (p1 == null || !m_pointEvents.Contains(p1))
 		{
 			return;
 		}
-		m_pointEvents.Remove(_1);
-		m_env._0024jqe()._0024TKE(Config.ID, _1._0024mME().ID);
-		_1._0024pME(delegate
+		m_pointEvents.Remove(p1);
+		m_env._0024yre()._0024lmE(Config.ID, p1._0024DoE().ID);
+		p1._0024GoE((IPointEvent pointEvent) =>
 		{
-			if (_0024rME() >= WayPointState.Completed)
+			if (_0024IoE() >= WayPointState.Completed)
 			{
 				foreach (IPointNode nextNode in m_nextNodes)
 				{
-					nextNode._0024SME(_1: true);
+					nextNode._0024koE(p1: true);
 				}
 			}
 		}, EventCompleteCalBackPriority.High);
 	}
 
-	public int _0024iME()
+	public int _0024ZNE()
 	{
 		return Config.ID;
 	}
 
-	public IWayPointEnv _0024IME()
+	public IWayPointEnv _0024aoE()
 	{
 		return m_env;
 	}
 
-	private void _0024uwc(IPointEvent _1)
+	private void _0024pxc(IPointEvent p1)
 	{
-		if (_0024rME() < WayPointState.Completed)
+		if (_0024IoE() < WayPointState.Completed)
 		{
 			return;
 		}
 		foreach (IPointNode nextNode in m_nextNodes)
 		{
-			nextNode._0024SME(_1: true);
+			nextNode._0024koE(p1: true);
 		}
 	}
 
-	public void _0024XME()
+	public void _0024poE()
 	{
 		foreach (ConditionInfo item in Config.AppearCondition)
 		{
@@ -338,21 +338,21 @@ public class PointNode : IPointNode, IEventOwner
 			{
 				continue;
 			}
-			m_env._0024Iqe(item.P1)?._0024OME(delegate
+			m_env._0024Xre(item.P1)?._0024goE((IPointEvent p1) =>
 			{
-				if (_0024rME() >= WayPointState.Completed)
+				if (_0024IoE() >= WayPointState.Completed)
 				{
 					foreach (IPointNode nextNode in m_nextNodes)
 					{
-						nextNode._0024SME(_1: true);
+						nextNode._0024koE(p1: true);
 					}
 				}
 			}, EventCompleteCalBackPriority.Low);
 		}
-		_0024yME();
+		_0024PoE();
 	}
 
-	public void _0024yME()
+	public void _0024PoE()
 	{
 		if (!m_isComingWayUnblocked)
 		{
@@ -360,28 +360,28 @@ public class PointNode : IPointNode, IEventOwner
 		}
 		foreach (IPointEvent pointEvent in m_pointEvents)
 		{
-			pointEvent._0024MME();
+			pointEvent._0024eoE();
 		}
 	}
 
-	public void _0024zME(Action<IPointEvent> _1, int _1)
+	public void _0024QoE(Action<IPointEvent> p1, int p2)
 	{
 		foreach (IPointEvent pointEvent in m_pointEvents)
 		{
-			if (pointEvent._0024mME().ID == _1 && !pointEvent._0024jME(out var _))
+			if (pointEvent._0024DoE().ID == p2 && !pointEvent._0024AoE(out var _))
 			{
-				pointEvent._0024PME(_1);
+				pointEvent._0024hoE(p1);
 			}
 		}
 	}
 
-	public void _0024ZME(Action<IPointEvent> _1, int _1)
+	public void _0024roE(Action<IPointEvent> p1, int p2)
 	{
 		foreach (IPointEvent pointEvent in m_pointEvents)
 		{
-			if (pointEvent._0024mME().ID == _1)
+			if (pointEvent._0024DoE().ID == p2)
 			{
-				pointEvent._0024qME(_1);
+				pointEvent._0024HoE(p1);
 			}
 		}
 	}

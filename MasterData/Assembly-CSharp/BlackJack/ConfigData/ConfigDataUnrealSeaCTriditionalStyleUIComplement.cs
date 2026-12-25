@@ -104,7 +104,7 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleUIComplement : IMessage<
 		}
 	}
 
-	public string MapPointName => ConfigDataUtils._0024MGb(MapPointNameStrKey);
+	public string MapPointName => ConfigDataUtils._0024Shb(MapPointNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string StroyDescStrKey
@@ -119,7 +119,7 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleUIComplement : IMessage<
 		}
 	}
 
-	public string StroyDesc => ConfigDataUtils._0024MGb(StroyDescStrKey);
+	public string StroyDesc => ConfigDataUtils._0024Shb(StroyDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaCTriditionalStyleUIComplement()
@@ -127,16 +127,16 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleUIComplement : IMessage<
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUnrealSeaCTriditionalStyleUIComplement(ConfigDataUnrealSeaCTriditionalStyleUIComplement _1)
+	public ConfigDataUnrealSeaCTriditionalStyleUIComplement(ConfigDataUnrealSeaCTriditionalStyleUIComplement p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		DummyName_ = _1.DummyName_;
-		CharacterIdList_ = _1.CharacterIdList_.Clone();
-		TimeLineID_ = _1.TimeLineID_;
-		MapPointNameStrKey_ = _1.MapPointNameStrKey_;
-		StroyDescStrKey_ = _1.StroyDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		DummyName_ = p1.DummyName_;
+		CharacterIdList_ = p1.CharacterIdList_.Clone();
+		TimeLineID_ = p1.TimeLineID_;
+		MapPointNameStrKey_ = p1.MapPointNameStrKey_;
+		StroyDescStrKey_ = p1.StroyDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -146,47 +146,47 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleUIComplement : IMessage<
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUnrealSeaCTriditionalStyleUIComplement);
+		return Equals(p1 as ConfigDataUnrealSeaCTriditionalStyleUIComplement);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUnrealSeaCTriditionalStyleUIComplement _1)
+	public bool Equals(ConfigDataUnrealSeaCTriditionalStyleUIComplement p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (DummyName != _1.DummyName)
+		if (DummyName != p1.DummyName)
 		{
 			return false;
 		}
-		if (!CharacterIdList_.Equals(_1.CharacterIdList_))
+		if (!CharacterIdList_.Equals(p1.CharacterIdList_))
 		{
 			return false;
 		}
-		if (TimeLineID != _1.TimeLineID)
+		if (TimeLineID != p1.TimeLineID)
 		{
 			return false;
 		}
-		if (MapPointNameStrKey != _1.MapPointNameStrKey)
+		if (MapPointNameStrKey != p1.MapPointNameStrKey)
 		{
 			return false;
 		}
-		if (StroyDescStrKey != _1.StroyDescStrKey)
+		if (StroyDescStrKey != p1.StroyDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -228,37 +228,37 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleUIComplement : IMessage<
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (DummyName.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(DummyName);
+			p1.WriteRawTag(26);
+			p1.WriteString(DummyName);
 		}
-		CharacterIdList_.WriteTo(_1, _repeated_CharacterIdList_codec);
+		CharacterIdList_.WriteTo(p1, _repeated_CharacterIdList_codec);
 		if (TimeLineID != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(TimeLineID);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(TimeLineID);
 		}
 		if (MapPointNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(MapPointNameStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(MapPointNameStrKey);
 		}
 		if (StroyDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(StroyDescStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(StroyDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -295,24 +295,24 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleUIComplement : IMessage<
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUnrealSeaCTriditionalStyleUIComplement _1)
+	public void MergeFrom(ConfigDataUnrealSeaCTriditionalStyleUIComplement p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.DummyName.Length != 0)
+		if (p1.DummyName.Length != 0)
 		{
-			DummyName = _1.DummyName;
+			DummyName = p1.DummyName;
 		}
 		if (CharacterIdList_ == CommonFields.DefaultInts)
 		{
 			CharacterIdList_ = CommonFields.TempInts;
-			CharacterIdList_.Add(_1.CharacterIdList_);
+			CharacterIdList_.Add(p1.CharacterIdList_);
 			if (CharacterIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -324,46 +324,46 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleUIComplement : IMessage<
 		}
 		else
 		{
-			CharacterIdList_.Add(_1.CharacterIdList_);
+			CharacterIdList_.Add(p1.CharacterIdList_);
 		}
-		if (_1.TimeLineID != 0)
+		if (p1.TimeLineID != 0)
 		{
-			TimeLineID = _1.TimeLineID;
+			TimeLineID = p1.TimeLineID;
 		}
-		if (_1.MapPointNameStrKey.Length != 0)
+		if (p1.MapPointNameStrKey.Length != 0)
 		{
-			MapPointNameStrKey = _1.MapPointNameStrKey;
+			MapPointNameStrKey = p1.MapPointNameStrKey;
 		}
-		if (_1.StroyDescStrKey.Length != 0)
+		if (p1.StroyDescStrKey.Length != 0)
 		{
-			StroyDescStrKey = _1.StroyDescStrKey;
+			StroyDescStrKey = p1.StroyDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				DummyName = string.Intern(_1.ReadString());
+				DummyName = string.Intern(p1.ReadString());
 				break;
 			case 32u:
 			case 34u:
 				if (CharacterIdList_ == CommonFields.DefaultInts)
 				{
 					CharacterIdList_ = CommonFields.TempInts;
-					CharacterIdList_.AddEntriesFrom(_1, _repeated_CharacterIdList_codec);
+					CharacterIdList_.AddEntriesFrom(p1, _repeated_CharacterIdList_codec);
 					if (CharacterIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -375,17 +375,17 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleUIComplement : IMessage<
 				}
 				else
 				{
-					CharacterIdList_.AddEntriesFrom(_1, _repeated_CharacterIdList_codec);
+					CharacterIdList_.AddEntriesFrom(p1, _repeated_CharacterIdList_codec);
 				}
 				break;
 			case 40u:
-				TimeLineID = _1.ReadInt32();
+				TimeLineID = p1.ReadInt32();
 				break;
 			case 50u:
-				MapPointNameStrKey = string.Intern(_1.ReadString());
+				MapPointNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				StroyDescStrKey = string.Intern(_1.ReadString());
+				StroyDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

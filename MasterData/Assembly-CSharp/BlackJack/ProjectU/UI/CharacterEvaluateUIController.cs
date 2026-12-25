@@ -34,24 +34,24 @@ public class CharacterEvaluateUIController : UIControllerBase
 
 	public event Action<int> EventOnActorGrowup;
 
-	public UIProcess CreateShowPanelState(bool _1)
+	public UIProcess CreateShowPanelState(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(List<int> _1)
+	public void UpdateView(List<int> p1)
 	{
 		m_itemList.ClearItem();
-		bool flag = !BattleStaticVar.isTeamUpMode;
-		for (int i = 0; i < _1.Count; i++)
+		bool p2 = !BattleStaticVar.isTeamUpMode;
+		for (int i = 0; i < p1.Count; i++)
 		{
-			IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(_1.get_Item(i));
+			IStaticActor staticActor = m_playerContext.GamePlayer._0024snD(p1.get_Item(i));
 			if (staticActor != null)
 			{
 				CharacterEvaluateItemUIController characterEvaluateItemUIController = m_itemList.CreateItem();
-				characterEvaluateItemUIController.ShowView(staticActor, flag);
-				int actorID = staticActor._0024MIC();
+				characterEvaluateItemUIController.ShowView(staticActor, p2);
+				int actorID = staticActor._0024IJC();
 				characterEvaluateItemUIController.EventOnClick = () =>
 				{
 					OnClickActor(actorID);
@@ -64,19 +64,19 @@ public class CharacterEvaluateUIController : UIControllerBase
 		}
 	}
 
-	public void OnClickActor(int _1)
+	public void OnClickActor(int p1)
 	{
 		if (EventOnClickActor != null)
 		{
-			EventOnClickActor(_1);
+			EventOnClickActor(p1);
 		}
 	}
 
-	private void OnEventActorGrowup(int _1)
+	private void OnEventActorGrowup(int p1)
 	{
 		if (EventOnActorGrowup != null)
 		{
-			EventOnActorGrowup(_1);
+			EventOnActorGrowup(p1);
 		}
 	}
 

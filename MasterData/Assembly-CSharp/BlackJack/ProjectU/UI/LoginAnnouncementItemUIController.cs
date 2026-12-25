@@ -39,18 +39,18 @@ public class LoginAnnouncementItemUIController : UIControllerBase
 	{
 		if (mcsMonth == null)
 		{
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_January);
-			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_February);
-			string text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_March);
-			string text4 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_April);
-			string text5 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_May);
-			string text6 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_June);
-			string text7 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_July);
-			string text8 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_August);
-			string text9 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_September);
-			string text10 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_October);
-			string text11 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_November);
-			string text12 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_December);
+			string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_January);
+			string text2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_February);
+			string text3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_March);
+			string text4 = ConfigDataUtils._0024thb(StringTableId.StringTableId_April);
+			string text5 = ConfigDataUtils._0024thb(StringTableId.StringTableId_May);
+			string text6 = ConfigDataUtils._0024thb(StringTableId.StringTableId_June);
+			string text7 = ConfigDataUtils._0024thb(StringTableId.StringTableId_July);
+			string text8 = ConfigDataUtils._0024thb(StringTableId.StringTableId_August);
+			string text9 = ConfigDataUtils._0024thb(StringTableId.StringTableId_September);
+			string text10 = ConfigDataUtils._0024thb(StringTableId.StringTableId_October);
+			string text11 = ConfigDataUtils._0024thb(StringTableId.StringTableId_November);
+			string text12 = ConfigDataUtils._0024thb(StringTableId.StringTableId_December);
 			mcsMonth = new string[12]
 			{
 				text, text2, text3, text4, text5, text6, text7, text8, text9, text10,
@@ -59,28 +59,28 @@ public class LoginAnnouncementItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateInfo(int _1, LoginAnnouncementUIController.LoginAnnouncement _1)
+	public void UpdateInfo(int p1, LoginAnnouncementUIController.LoginAnnouncement p2)
 	{
-		mData = _1;
-		miIndex = _1;
+		mData = p2;
+		miIndex = p1;
 		m_month.text = Month2String(mData.Month);
 		m_day.text = mData.Day.ToString();
 		m_name.text = mData.Name;
 	}
 
-	private void OnToggle(UIControllerBase _1, bool _1)
+	private void OnToggle(UIControllerBase p1, bool p2)
 	{
-		if ((m_announcementUIController != null) & _1)
+		if ((m_announcementUIController != null) & p2)
 		{
 			m_announcementUIController.ChangeAnnouncementContent(this);
 		}
 	}
 
-	private string Month2String(int _1)
+	private string Month2String(int p1)
 	{
-		if (_1 > 0 && _1 < 13)
+		if (p1 > 0 && p1 < 13)
 		{
-			return mcsMonth[_1 - 1];
+			return mcsMonth[p1 - 1];
 		}
 		return mcsMonth[0];
 	}

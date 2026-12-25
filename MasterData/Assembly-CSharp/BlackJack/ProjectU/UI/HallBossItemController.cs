@@ -16,9 +16,9 @@ public class HallBossItemController : HallSceneBaseItemController
 	[AutoBind("./Qipao", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_qipaoBtn;
 
-	public void ShowItem(HallCharSlotSetting _1)
+	public void ShowItem(HallCharSlotSetting p1)
 	{
-		m_slot = _1;
+		m_slot = p1;
 		ShowInternal();
 	}
 

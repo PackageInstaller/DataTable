@@ -18,99 +18,99 @@ public class GDTribulationMapFxItemUIController : UIControllerBase
 
 	private event Action EventOnStateChangeEnd;
 
-	public void InitItem(int _1)
+	public void InitItem(int p1)
 	{
-		m_fxIdList.Add(_1);
+		m_fxIdList.Add(p1);
 	}
 
-	public void UpdateItem(bool _1, Action _1)
+	public void UpdateItem(bool p1, Action p2)
 	{
-		EventOnStateChangeEnd = _1;
+		EventOnStateChangeEnd = p2;
 		if (m_fxIdList.Count == 0)
 		{
 			return;
 		}
 		m_fxIdList.Sort();
-		int num = m_fxIdList.get_Item(0);
+		int p3 = m_fxIdList.get_Item(0);
 		foreach (int fxId in m_fxIdList)
 		{
-			if (!GDTribulationMainUtil.IsFxConditionMatch(fxId, _1: false))
+			if (!GDTribulationMainUtil.IsFxConditionMatch(fxId, p2: false))
 			{
-				num = fxId;
+				p3 = fxId;
 				break;
 			}
 		}
-		bool flag = GDTribulationMainUtil.HasMapFxChange(num, _1: true);
-		if (GDTribulationMainUtil.HasMapFxChange(num, _1: false))
+		bool flag = GDTribulationMainUtil.HasMapFxChange(p3, p2: true);
+		if (GDTribulationMainUtil.HasMapFxChange(p3, p2: false))
 		{
 			if (m_stateCtrl != null)
 			{
-				m_stateCtrl.SetToUIStateExtra("Hide", _1, _1: false, OnStateEnd);
+				m_stateCtrl.SetToUIStateExtra("Hide", p1, p3: false, OnStateEnd);
 				return;
 			}
-			gameObject.SetActiveSafely(_1: false);
-			OnStateEnd(_1: true);
+			gameObject.SetActiveSafely(p2: false);
+			OnStateEnd(p1: true);
 		}
 		else if (flag)
 		{
 			if (m_stateCtrl != null)
 			{
-				m_stateCtrl.SetToUIStateExtra("ShowAni", _1, _1: false, OnStateEnd);
+				m_stateCtrl.SetToUIStateExtra("ShowAni", p1, p3: false, OnStateEnd);
 				return;
 			}
-			gameObject.SetActiveSafely(_1: true);
-			OnStateEnd(_1: true);
+			gameObject.SetActiveSafely(p2: true);
+			OnStateEnd(p1: true);
 		}
 		else
 		{
-			gameObject.SetActiveSafely(_1: false);
-			OnStateEnd(_1: true);
+			gameObject.SetActiveSafely(p2: false);
+			OnStateEnd(p1: true);
 		}
 	}
 
-	public void SyncFinalStateByConfig(Action _1)
+	public void SyncFinalStateByConfig(Action p1)
 	{
-		EventOnStateChangeEnd = _1;
+		EventOnStateChangeEnd = p1;
 		if (m_fxIdList.Count == 0)
 		{
-			OnStateEnd(_1: true);
+			OnStateEnd(p1: true);
 			return;
 		}
 		if (!TryPrepareProcessAniStartState())
 		{
 			SetFinalState(GetShowFxId() > 0);
 		}
-		OnStateEnd(_1: true);
+		OnStateEnd(p1: true);
 	}
 
-	public void PlayStateByConfig(bool _1, Action _1)
+	public void PlayStateByConfig(bool p1, Action p2)
 	{
-		EventOnStateChangeEnd = _1;
+		EventOnStateChangeEnd = p2;
 		if (m_fxIdList.Count == 0)
 		{
-			OnStateEnd(_1: true);
+			OnStateEnd(p1: true);
 			return;
 		}
 		int showFxId = GetShowFxId();
 		if (showFxId > 0)
 		{
-			if (NeedPlayProcessAni(showFxId, _1: true))
+			if (NeedPlayProcessAni(showFxId, p2: true))
 			{
-				PlayProcessAni(showFxId, _1: true, _1);
+				PlayProcessAni(showFxId, p2: true, p1);
 				return;
 			}
-			SetFinalState(_1: true);
-			OnStateEnd(_1: true);
+			SetFinalState(p1: true);
+			OnStateEnd(p1: true);
 			return;
 		}
 		int hideFxId = GetHideFxId();
-		if (hideFxId > 0 && NeedPlayProcessAni(hideFxId, _1: false))
+		if (hideFxId > 0 && NeedPlayProcessAni(hideFxId, p2: false))
 		{
-			PlayProcessAni(hideFxId, _1: false, _1);
+			PlayProcessAni(hideFxId, p2: false, p1);
 			return;
 		}
-		SetFinalState(_1: false);
-		OnStateEnd(_1: true);
+		SetFinalState(p1: false);
+		OnStateEnd(p1: true);
 	}
 
 	public void FinishProcessStateByConfig()
@@ -122,25 +122,25 @@ public class GDTribulationMapFxItemUIController : UIControllerBase
 		int showFxId = GetShowFxId();
 		if (showFxId > 0)
 		{
-			SetFinalState(_1: true);
-			if (NeedPlayProcessAni(showFxId, _1: true))
+			SetFinalState(p1: true);
+			if (NeedPlayProcessAni(showFxId, p2: true))
 			{
-				GDTribulationMainUtil.SetMapFxProcessAniPlayed(showFxId, _1: true);
+				GDTribulationMainUtil.SetMapFxProcessAniPlayed(showFxId, p2: true);
 			}
 			return;
 		}
 		int hideFxId = GetHideFxId();
 		if (hideFxId > 0)
 		{
-			SetFinalState(_1: false);
-			if (NeedPlayProcessAni(hideFxId, _1: false))
+			SetFinalState(p1: false);
+			if (NeedPlayProcessAni(hideFxId, p2: false))
 			{
-				GDTribulationMainUtil.SetMapFxProcessAniPlayed(hideFxId, _1: false);
+				GDTribulationMainUtil.SetMapFxProcessAniPlayed(hideFxId, p2: false);
 			}
 		}
 		else
 		{
-			SetFinalState(_1: false);
+			SetFinalState(p1: false);
 		}
 	}
 
@@ -162,7 +162,7 @@ public class GDTribulationMapFxItemUIController : UIControllerBase
 		m_fxIdList.Sort();
 		foreach (int fxId in m_fxIdList)
 		{
-			if (GDTribulationMainUtil.IsFxConditionMatch(fxId, _1: false))
+			if (GDTribulationMainUtil.IsFxConditionMatch(fxId, p2: false))
 			{
 				return fxId;
 			}
@@ -170,11 +170,11 @@ public class GDTribulationMapFxItemUIController : UIControllerBase
 		return 0;
 	}
 
-	private bool IsFxShow(int _1)
+	private bool IsFxShow(int p1)
 	{
-		if (GDTribulationMainUtil.IsFxConditionMatch(_1, _1: true))
+		if (GDTribulationMainUtil.IsFxConditionMatch(p1, p2: true))
 		{
-			return !GDTribulationMainUtil.IsFxConditionMatch(_1, _1: false);
+			return !GDTribulationMainUtil.IsFxConditionMatch(p1, p2: false);
 		}
 		return false;
 	}
@@ -184,72 +184,72 @@ public class GDTribulationMapFxItemUIController : UIControllerBase
 		int showFxId = GetShowFxId();
 		if (showFxId > 0)
 		{
-			if (!NeedPrepareProcessAni(showFxId, _1: true))
+			if (!NeedPrepareProcessAni(showFxId, p2: true))
 			{
 				return false;
 			}
-			SetProcessAniStartState(_1: true);
+			SetProcessAniStartState(p1: true);
 			return true;
 		}
 		int hideFxId = GetHideFxId();
-		if (hideFxId <= 0 || !NeedPrepareProcessAni(hideFxId, _1: false))
+		if (hideFxId <= 0 || !NeedPrepareProcessAni(hideFxId, p2: false))
 		{
 			return false;
 		}
-		SetProcessAniStartState(_1: false);
+		SetProcessAniStartState(p1: false);
 		return true;
 	}
 
-	private bool NeedPlayProcessAni(int _1, bool _1)
+	private bool NeedPlayProcessAni(int p1, bool p2)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			return !GDTribulationMainUtil.HasMapFxProcessAniPlayed(_1, _1);
+			return !GDTribulationMainUtil.HasMapFxProcessAniPlayed(p1, p2);
 		}
 		return false;
 	}
 
-	private bool NeedPrepareProcessAni(int _1, bool _1)
+	private bool NeedPrepareProcessAni(int p1, bool p2)
 	{
-		string text = (_1 ? "ShowAni" : "HideAni");
-		if (NeedPlayProcessAni(_1, _1))
+		string p3 = (p2 ? "ShowAni" : "HideAni");
+		if (NeedPlayProcessAni(p1, p2))
 		{
-			return HasUIState(text);
+			return HasUIState(p3);
 		}
 		return false;
 	}
 
-	private void PlayProcessAni(int _1, bool _1, bool _1)
+	private void PlayProcessAni(int p1, bool p2, bool p3)
 	{
 		if (m_stateCtrl == null)
 		{
-			gameObject.SetActiveSafely(_1);
-			GDTribulationMainUtil.SetMapFxProcessAniPlayed(_1, _1);
-			OnStateEnd(_1: true);
+			gameObject.SetActiveSafely(p2);
+			GDTribulationMainUtil.SetMapFxProcessAniPlayed(p1, p2);
+			OnStateEnd(p1: true);
 			return;
 		}
-		string text = (_1 ? "ShowAni" : "HideAni");
-		if (!HasUIState(text))
+		string p4 = (p2 ? "ShowAni" : "HideAni");
+		if (!HasUIState(p4))
 		{
-			SetFinalState(_1);
-			GDTribulationMainUtil.SetMapFxProcessAniPlayed(_1, _1);
-			OnStateEnd(_1: true);
+			SetFinalState(p2);
+			GDTribulationMainUtil.SetMapFxProcessAniPlayed(p1, p2);
+			OnStateEnd(p1: true);
 		}
 		else
 		{
-			SetProcessAniStartState(_1);
-			m_playingFxId = _1;
-			m_playingShow = _1;
-			m_stateCtrl.SetToUIStateExtra(text, _1, _1: false, OnProcessAniEnd);
+			SetProcessAniStartState(p2);
+			m_playingFxId = p1;
+			m_playingShow = p2;
+			m_stateCtrl.SetToUIStateExtra(p4, p3, p3: false, OnProcessAniEnd);
 		}
 	}
 
-	private void SetProcessAniStartState(bool _1)
+	private void SetProcessAniStartState(bool p1)
 	{
-		SetState(_1 ? "Hide" : "Show", _1: true, _1: true, null);
+		SetState(p1 ? "Hide" : "Show", p2: true, p3: true, null);
 	}
 
-	private void OnProcessAniEnd(bool _1)
+	private void OnProcessAniEnd(bool p1)
 	{
 		if (m_playingFxId > 0)
 		{
@@ -259,43 +259,43 @@ public class GDTribulationMapFxItemUIController : UIControllerBase
 		m_playingFxId = 0;
 		m_playingShow = false;
 		SetFinalState(playingShow);
-		OnStateEnd(_1);
+		OnStateEnd(p1);
 	}
 
-	private void SetFinalState(bool _1)
+	private void SetFinalState(bool p1)
 	{
 		if (m_stateCtrl != null)
 		{
-			SetState(_1 ? "Show" : "Hide", _1: true, _1: false, null);
+			SetState(p1 ? "Show" : "Hide", p2: true, p3: false, null);
 		}
 		else
 		{
-			gameObject.SetActiveSafely(_1);
+			gameObject.SetActiveSafely(p1);
 		}
 	}
 
-	private void SetState(string _1, bool _1, bool _1, Action<bool> _1)
+	private void SetState(string p1, bool p2, bool p3, Action<bool> p4)
 	{
-		if (m_stateCtrl == null || !HasUIState(_1))
+		if (m_stateCtrl == null || !HasUIState(p1))
 		{
-			gameObject.SetActiveSafely(_1 != "Hide");
+			gameObject.SetActiveSafely(p1 != "Hide");
 		}
 		else
 		{
-			m_stateCtrl.SetToUIStateExtra(_1, _1, _1, _1);
+			m_stateCtrl.SetToUIStateExtra(p1, p2, p3, p4);
 		}
 	}
 
-	private bool HasUIState(string _1)
+	private bool HasUIState(string p1)
 	{
 		if (m_stateCtrl != null)
 		{
-			return m_stateCtrl.GetUIStateDescByName(_1) != null;
+			return m_stateCtrl.GetUIStateDescByName(p1) != null;
 		}
 		return false;
 	}
 
-	private void OnStateEnd(bool _1)
+	private void OnStateEnd(bool p1)
 	{
 		if (EventOnStateChangeEnd != null)
 		{

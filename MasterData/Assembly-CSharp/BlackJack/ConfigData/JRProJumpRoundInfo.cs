@@ -61,12 +61,12 @@ public sealed class JRProJumpRoundInfo : IMessage<JRProJumpRoundInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public JRProJumpRoundInfo(JRProJumpRoundInfo _1)
+	public JRProJumpRoundInfo(JRProJumpRoundInfo p1)
 		: this()
 	{
-		Round_ = _1.Round_;
-		LevelInc_ = _1.LevelInc_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Round_ = p1.Round_;
+		LevelInc_ = p1.LevelInc_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class JRProJumpRoundInfo : IMessage<JRProJumpRoundInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as JRProJumpRoundInfo);
+		return Equals(p1 as JRProJumpRoundInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(JRProJumpRoundInfo _1)
+	public bool Equals(JRProJumpRoundInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Round != _1.Round)
+		if (Round != p1.Round)
 		{
 			return false;
 		}
-		if (LevelInc != _1.LevelInc)
+		if (LevelInc != p1.LevelInc)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class JRProJumpRoundInfo : IMessage<JRProJumpRoundInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Round != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Round);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Round);
 		}
 		if (LevelInc != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LevelInc);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LevelInc);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class JRProJumpRoundInfo : IMessage<JRProJumpRoundInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(JRProJumpRoundInfo _1)
+	public void MergeFrom(JRProJumpRoundInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Round != 0)
+			if (p1.Round != 0)
 			{
-				Round = _1.Round;
+				Round = p1.Round;
 			}
-			if (_1.LevelInc != 0)
+			if (p1.LevelInc != 0)
 			{
-				LevelInc = _1.LevelInc;
+				LevelInc = p1.LevelInc;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Round = _1.ReadInt32();
+				Round = p1.ReadInt32();
 				break;
 			case 16u:
-				LevelInc = _1.ReadInt32();
+				LevelInc = p1.ReadInt32();
 				break;
 			}
 		}

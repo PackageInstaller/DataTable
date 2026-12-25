@@ -5,24 +5,24 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufAttachBufBySelfAfterCastSkillByKillTarget : ActorBufAttachBufBySelf
 {
-	public ActorBufAttachBufBySelfAfterCastSkillByKillTarget(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAttachBufBySelfAfterCastSkillByKillTarget(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		return _0024okC() >= 1;
+		return _0024LlC() >= 1;
 	}
 
-	protected override int _0024okC()
+	protected override int _0024LlC()
 	{
-		FightCtx fightCtx = _0024El()._0024Udd();
+		FightCtx fightCtx = _0024El()._0024Wed();
 		if (fightCtx.ActionInitiatorActiveSkill == null)
 		{
 			return 0;
 		}
-		if (fightCtx.ActionInitiatorActiveSkill._0024ysC() != m_owner)
+		if (fightCtx.ActionInitiatorActiveSkill._0024WtC() != m_owner)
 		{
 			return 0;
 		}
@@ -30,7 +30,7 @@ public class ActorBufAttachBufBySelfAfterCastSkillByKillTarget : ActorBufAttachB
 		List<BattleActorBase> list = new List<BattleActorBase>();
 		foreach (DamageInfo item in fightCtx.ListDeadDamageInfo)
 		{
-			if (!BattleTeamTypeRelationship._0024hyA(m_owner, item.m_destActor) && (item.m_destActor._0024Ji() == m_owner || item.m_destActor._0024ki() == m_owner) && !list.Contains(item.m_destActor))
+			if (!BattleTeamTypeRelationship._0024bYA(m_owner, item.m_destActor) && (item.m_destActor._0024Ji() == m_owner || item.m_destActor._0024ki() == m_owner) && !list.Contains(item.m_destActor))
 			{
 				list.Add(item.m_destActor);
 				num++;

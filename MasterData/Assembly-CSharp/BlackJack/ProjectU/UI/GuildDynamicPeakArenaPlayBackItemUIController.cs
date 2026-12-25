@@ -36,10 +36,10 @@ public class GuildDynamicPeakArenaPlayBackItemUIController : GuildDynamicItemBas
 		m_player2LoseObj = transform.Find("Info/DetailGroup/HeroGroup/Winorlose2/LoseText");
 	}
 
-	public override void UpdateInfo(GuildMomentInfo _1, bool _1)
+	public override void UpdateInfo(GuildMomentInfo p1, bool p2)
 	{
-		base.UpdateInfo(_1, _1);
-		if (_1 is MomentOfSharedPeakArenaBattle momentOfSharedPeakArenaBattle)
+		base.UpdateInfo(p1, p2);
+		if (p1 is MomentOfSharedPeakArenaBattle momentOfSharedPeakArenaBattle)
 		{
 			bool flag = momentOfSharedPeakArenaBattle.ReportInfo.AttackerInfo.UserId == momentOfSharedPeakArenaBattle.ReportInfo.WinUserId;
 			bool flag2 = momentOfSharedPeakArenaBattle.ReportInfo.DefenderInfo.UserId == momentOfSharedPeakArenaBattle.ReportInfo.WinUserId;

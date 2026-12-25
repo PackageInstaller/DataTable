@@ -99,12 +99,12 @@ public class ULRCollectCatalogueUICtrl : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<ULRCollectLevelItemUICtrl>(m_levelItemObj);
-		m_levelItemObj.SetActiveSafely(_1: false);
+		m_levelItemObj.SetActiveSafely(p2: false);
 	}
 
-	public void Init(bool _1)
+	public void Init(bool p1)
 	{
-		m_isActivity = _1;
+		m_isActivity = p1;
 		m_button.onClick.RemoveListener(OnCatalogueItemClick);
 		m_button.onClick.AddListener(OnCatalogueItemClick);
 		m_dialogueGoButton.onClick.RemoveListener(OnDialogueGoButtonClick);
@@ -112,13 +112,13 @@ public class ULRCollectCatalogueUICtrl : UIControllerBase
 		m_levelItemPool.Setup(m_levelItemObj, m_detailPanelRoot);
 	}
 
-	public void UpdateItem(int _1, int _1, int _1)
+	public void UpdateItem(int p1, int p2, int p3)
 	{
-		m_catalogueId = _1;
-		m_activityId = _1;
-		m_boxId = _1;
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
-		ConfigDataULRCollectUIComplement configDataULRCollectUIComplement = ConfigDataLoader.Instance.GetConfigDataULRCollectUIComplement(_1);
+		m_catalogueId = p3;
+		m_activityId = p1;
+		m_boxId = p2;
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p3);
+		ConfigDataULRCollectUIComplement configDataULRCollectUIComplement = ConfigDataLoader.Instance.GetConfigDataULRCollectUIComplement(p3);
 		StringBuilder stringBuilder = new StringBuilder();
 		string characterStoryName = configDataULRCollectUIComplement.CharacterStoryName;
 		for (int i = 0; i < characterStoryName.Length; i++)
@@ -134,31 +134,31 @@ public class ULRCollectCatalogueUICtrl : UIControllerBase
 		m_bookBackImage.sprite = AssetUtility.GetSprite(configDataULRCollectUIComplement.BookImage);
 		m_chapterCompImage.sprite = AssetUtility.GetSprite(configDataUnrealSeaInfo.Image);
 		RefreshItem();
-		ShowOrHideLevelList(false, true);
+		ShowOrHideLevelList(p1: false, p2: true);
 	}
 
 	public void RefreshItem()
 	{
-		int  = 0;
-		bool flag = (m_isActivity ? GameStaticVar.gamePlayer._0024PzD(m_activityId, m_catalogueId, out ) : GameStaticVar.gamePlayer._0024qzD(m_activityId, m_catalogueId, out ));
-		bool flag2 = GameStaticVar.gamePlayer._0024OzD(m_catalogueId);
+		int p = 0;
+		bool flag = (m_isActivity ? GameStaticVar.gamePlayer._0024Rae(m_activityId, m_catalogueId, out p) : GameStaticVar.gamePlayer._0024sae(m_activityId, m_catalogueId, out p));
+		bool flag2 = GameStaticVar.gamePlayer._0024Qae(m_catalogueId);
 		CommonUIStateController bookStateCtrl = m_bookStateCtrl;
-		string text;
+		string p2;
 		if (flag)
 		{
-			text = (flag2 ? "Compeleted" : "Normal");
+			p2 = (flag2 ? "Compeleted" : "Normal");
 		}
 		else
 		{
-			text = "Lock";
+			p2 = "Lock";
 		}
-		bookStateCtrl.SetToUIStateExtra(text);
+		bookStateCtrl.SetToUIStateExtra(p2);
 	}
 
-	public void UpdateRedPoint(bool _1)
+	public void UpdateRedPoint(bool p1)
 	{
-		m_dialogueGoButtonRedMark.SetActiveSafely(_1: false);
-		m_redPoint.SetActiveSafely(ULRCollectLevelUtils.HasRedPoint(m_activityId, m_catalogueId, _1));
+		m_dialogueGoButtonRedMark.SetActiveSafely(p2: false);
+		m_redPoint.SetActiveSafely(ULRCollectLevelUtils.HasRedPoint(m_activityId, m_catalogueId, p1));
 		UIStateDesc currentUIState = m_stateCtrl.GetCurrentUIState();
 		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(m_catalogueId);
 		if (!(currentUIState.StateName == "Show"))
@@ -171,29 +171,29 @@ public class ULRCollectCatalogueUICtrl : UIControllerBase
 			{
 				if (item.gameObject.activeSelf)
 				{
-					item.UpdateRedPoint(_1);
+					item.UpdateRedPoint(p1);
 				}
 			}
 			return;
 		}
-		m_dialogueGoButtonRedMark.SetActiveSafely(GameStaticVar.gamePlayer._0024OzD(m_catalogueId));
+		m_dialogueGoButtonRedMark.SetActiveSafely(GameStaticVar.gamePlayer._0024Qae(m_catalogueId));
 	}
 
 	public void UpdateLevelList()
 	{
-		m_detailPanelRoot.SetActiveSafely(_1: false);
-		m_dialogueDetailRoot.SetActiveSafely(_1: false);
+		m_detailPanelRoot.SetActiveSafely(p2: false);
+		m_dialogueDetailRoot.SetActiveSafely(p2: false);
 		m_levelItemPool.Deactive();
 		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(m_catalogueId);
 		if (configDataUnrealSeaInfo.BattleSectionId != 0)
 		{
-			m_detailPanelRoot.SetActiveSafely(_1: true);
+			m_detailPanelRoot.SetActiveSafely(p2: true);
 			ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(configDataUnrealSeaInfo.BattleSectionId);
 			for (ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel); configDataUnrealSeaLevelInfo != null; configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaLevelInfo.Next))
 			{
-				bool  = false;
-				ULRCollectLevelItemUICtrl uLRCollectLevelItemUICtrl = m_levelItemPool.Allocate(out );
-				if ()
+				bool p = false;
+				ULRCollectLevelItemUICtrl uLRCollectLevelItemUICtrl = m_levelItemPool.Allocate(out p);
+				if (p)
 				{
 					uLRCollectLevelItemUICtrl.Init(m_isActivity);
 					uLRCollectLevelItemUICtrl.EventOnFightButtonClick = (Action<bool, int, int, int>)Delegate.Combine(uLRCollectLevelItemUICtrl.EventOnFightButtonClick, new Action<bool, int, int, int>(OnLevelItemClick));
@@ -203,22 +203,22 @@ public class ULRCollectCatalogueUICtrl : UIControllerBase
 		}
 		else if (configDataUnrealSeaInfo.DialogSectionId != 0)
 		{
-			m_dialogueDetailRoot.SetActiveSafely(_1: true);
+			m_dialogueDetailRoot.SetActiveSafely(p2: true);
 			m_dialogueDescText.SetTextSafely(configDataUnrealSeaInfo.Scenario);
-			m_dialogueGoButtonRedMark.SetActiveSafely(!GameStaticVar.gamePlayer._0024OzD(m_catalogueId));
+			m_dialogueGoButtonRedMark.SetActiveSafely(!GameStaticVar.gamePlayer._0024Qae(m_catalogueId));
 		}
 	}
 
-	public void ShowOrHideLevelList(bool _1, bool _1)
+	public void ShowOrHideLevelList(bool p1, bool p2)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1, false);
+		m_stateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2, p3: false);
 	}
 
-	public void PlayShowState(float _1)
+	public void PlayShowState(float p1)
 	{
-		m_showStateCtrl.SetActiveSafely(_1: false);
+		m_showStateCtrl.SetActiveSafely(p2: false);
 		StopAllCoroutines();
-		StartCoroutine(DelayPlayState(_1));
+		StartCoroutine(DelayPlayState(p1));
 	}
 
 	public void HideItem()
@@ -226,13 +226,13 @@ public class ULRCollectCatalogueUICtrl : UIControllerBase
 		m_group.alpha = 0f;
 	}
 
-	private IEnumerator DelayPlayState(float _1)
+	private IEnumerator DelayPlayState(float p1)
 	{
-		if (_1 > 0f)
+		if (p1 > 0f)
 		{
-			yield return new WaitForSecondsRealtime(_1);
+			yield return new WaitForSecondsRealtime(p1);
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		m_showStateCtrl.SetToUIStateExtra("Open");
 	}
 
@@ -244,11 +244,11 @@ public class ULRCollectCatalogueUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnLevelItemClick(bool _1, int _1, int _1, int _1)
+	private void OnLevelItemClick(bool p1, int p2, int p3, int p4)
 	{
 		if (EventOnLevelItemClick != null)
 		{
-			EventOnLevelItemClick(_1, _1, _1, _1);
+			EventOnLevelItemClick(p1, p2, p3, p4);
 		}
 	}
 
@@ -257,7 +257,7 @@ public class ULRCollectCatalogueUICtrl : UIControllerBase
 		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(CatalogueId);
 		if (configDataUnrealSeaInfo.DialogSectionId != 0)
 		{
-			OnLevelItemClick(_1: true, m_catalogueId, configDataUnrealSeaInfo.DialogSectionId, 0);
+			OnLevelItemClick(p1: true, m_catalogueId, configDataUnrealSeaInfo.DialogSectionId, 0);
 		}
 	}
 }

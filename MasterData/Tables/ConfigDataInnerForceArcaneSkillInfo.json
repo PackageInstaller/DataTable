@@ -28350,6 +28350,384 @@
     ]
   },
   {
+    "ID": 61203410,
+    "IsActive": true,
+    "Skill1": 61203411,
+    "IsActive1": true,
+    "NeedProperties1": [
+      {
+        "Id": "PropertiesId_AttackAdditional_S",
+        "Value": 140
+      },
+      {
+        "Id": "PropertiesId_HpAdditional_S",
+        "Value": 290
+      }
+    ],
+    "NeedInnerForcePoint1": 6,
+    "SkillMaterials1": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024001,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024201,
+        "Count": 4
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024902,
+        "Count": 2
+      }
+    ],
+    "Skill2": 61203412,
+    "IsActive2": true,
+    "NeedProperties2": [
+      {
+        "Id": "PropertiesId_AttackAdditional_S",
+        "Value": 270
+      },
+      {
+        "Id": "PropertiesId_HpAdditional_S",
+        "Value": 590
+      }
+    ],
+    "SkillMaterials2": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024002,
+        "Count": 16
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024202,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024902,
+        "Count": 4
+      }
+    ]
+  },
+  {
+    "ID": 61203430,
+    "IsActive": true,
+    "Skill1": 61203431,
+    "IsActive1": true,
+    "NeedProperties1": [
+      {
+        "Id": "PropertiesId_AttackAdditional_S",
+        "Value": 140
+      },
+      {
+        "Id": "PropertiesId_PhysicDefendAdditional_S",
+        "Value": 90
+      }
+    ],
+    "NeedInnerForcePoint1": 6,
+    "SkillMaterials1": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024001,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024201,
+        "Count": 4
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024902,
+        "Count": 2
+      }
+    ],
+    "Skill2": 61203432,
+    "IsActive2": true,
+    "NeedProperties2": [
+      {
+        "Id": "PropertiesId_AttackAdditional_S",
+        "Value": 270
+      },
+      {
+        "Id": "PropertiesId_PhysicDefendAdditional_S",
+        "Value": 190
+      }
+    ],
+    "SkillMaterials2": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024002,
+        "Count": 16
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024202,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024902,
+        "Count": 4
+      }
+    ]
+  },
+  {
+    "ID": 61203440,
+    "IsActive": true,
+    "Skill1": 61203441,
+    "IsActive1": true,
+    "NeedProperties1": [
+      {
+        "Id": "PropertiesId_AttackAdditional_S",
+        "Value": 140
+      },
+      {
+        "Id": "PropertiesId_MagicDefendAdditional_S",
+        "Value": 50
+      }
+    ],
+    "NeedInnerForcePoint1": 6,
+    "SkillMaterials1": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024001,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024201,
+        "Count": 4
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024902,
+        "Count": 2
+      }
+    ],
+    "Skill2": 61203442,
+    "IsActive2": true,
+    "NeedProperties2": [
+      {
+        "Id": "PropertiesId_AttackAdditional_S",
+        "Value": 270
+      },
+      {
+        "Id": "PropertiesId_MagicDefendAdditional_S",
+        "Value": 110
+      }
+    ],
+    "SkillMaterials2": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024002,
+        "Count": 16
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024202,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024902,
+        "Count": 4
+      }
+    ]
+  },
+  {
+    "ID": 61203620,
+    "IsActive": true,
+    "Skill1": 61203621,
+    "IsActive1": true,
+    "NeedProperties1": [
+      {
+        "Id": "PropertiesId_HpAdditional_S",
+        "Value": 360
+      },
+      {
+        "Id": "PropertiesId_PhysicDefendAdditional_S",
+        "Value": 90
+      }
+    ],
+    "NeedInnerForcePoint1": 6,
+    "SkillMaterials1": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024001,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024101,
+        "Count": 4
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024902,
+        "Count": 2
+      }
+    ],
+    "Skill2": 61203622,
+    "IsActive2": true,
+    "NeedProperties2": [
+      {
+        "Id": "PropertiesId_HpAdditional_S",
+        "Value": 710
+      },
+      {
+        "Id": "PropertiesId_PhysicDefendAdditional_S",
+        "Value": 190
+      }
+    ],
+    "SkillMaterials2": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024002,
+        "Count": 16
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024102,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024902,
+        "Count": 4
+      }
+    ]
+  },
+  {
+    "ID": 61203630,
+    "IsActive": true,
+    "Skill1": 61203631,
+    "IsActive1": true,
+    "NeedProperties1": [
+      {
+        "Id": "PropertiesId_HpAdditional_S",
+        "Value": 360
+      },
+      {
+        "Id": "PropertiesId_MagicDefendAdditional_S",
+        "Value": 50
+      }
+    ],
+    "NeedInnerForcePoint1": 6,
+    "SkillMaterials1": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024001,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024101,
+        "Count": 4
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024902,
+        "Count": 2
+      }
+    ],
+    "Skill2": 61203632,
+    "IsActive2": true,
+    "NeedProperties2": [
+      {
+        "Id": "PropertiesId_HpAdditional_S",
+        "Value": 710
+      },
+      {
+        "Id": "PropertiesId_MagicDefendAdditional_S",
+        "Value": 110
+      }
+    ],
+    "SkillMaterials2": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024002,
+        "Count": 16
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024102,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024902,
+        "Count": 4
+      }
+    ]
+  },
+  {
+    "ID": 61203640,
+    "IsActive": true,
+    "Skill1": 61203641,
+    "IsActive1": true,
+    "NeedProperties1": [
+      {
+        "Id": "PropertiesId_HpAdditional_S",
+        "Value": 360
+      },
+      {
+        "Id": "PropertiesId_AttackAdditional_S",
+        "Value": 120
+      }
+    ],
+    "NeedInnerForcePoint1": 6,
+    "SkillMaterials1": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024001,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024101,
+        "Count": 4
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024902,
+        "Count": 2
+      }
+    ],
+    "Skill2": 61203642,
+    "IsActive2": true,
+    "NeedProperties2": [
+      {
+        "Id": "PropertiesId_HpAdditional_S",
+        "Value": 710
+      },
+      {
+        "Id": "PropertiesId_AttackAdditional_S",
+        "Value": 230
+      }
+    ],
+    "SkillMaterials2": [
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024002,
+        "Count": 16
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024102,
+        "Count": 8
+      },
+      {
+        "ItemType": "ItemType_Material",
+        "ItemId": 402024902,
+        "Count": 4
+      }
+    ]
+  },
+  {
     "ID": 61250010,
     "IsActive": true,
     "Skill1": 61250011,

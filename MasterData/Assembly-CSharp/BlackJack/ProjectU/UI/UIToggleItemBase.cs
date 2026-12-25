@@ -13,10 +13,10 @@ public class UIToggleItemBase : UIControllerBase
 
 	public virtual string ToggleName => "";
 
-	public virtual void SetSelected(bool _1, bool _1 = true)
+	public virtual void SetSelected(bool p1, bool p2 = true)
 	{
-		m_isSelected = _1;
-		if (_1 && m_selectionChangeAction != null)
+		m_isSelected = p1;
+		if (p2 && m_selectionChangeAction != null)
 		{
 			m_selectionChangeAction();
 		}

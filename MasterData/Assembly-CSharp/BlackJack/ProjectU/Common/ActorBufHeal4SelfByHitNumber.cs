@@ -2,22 +2,22 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public class ActorBufHeal4SelfByHitNumber(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufHeal4Targets(_1, _1, _1, _1)
+public class ActorBufHeal4SelfByHitNumber(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufHeal4Targets(p1, p2, p3, p4)
 {
-	private int _0024si = 1;
+	private int _0024Si = 1;
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelf(m_owner);
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 		int num = _0024Gp();
 		if (num != 0)
 		{
-			_0024si = num;
-			base._0024ikC();
+			_0024Si = num;
+			base._0024FlC();
 		}
 	}
 
@@ -25,10 +25,10 @@ public class ActorBufHeal4SelfByHitNumber(int _1, ConfigDataActorBufInfo _1, int
 	{
 		int num = m_confInfo.FuncParams.get_Item(8);
 		int num2 = 0;
-		FightCtx fightCtx = m_owner._0024kgC();
+		FightCtx fightCtx = m_owner._0024ghC();
 		if (fightCtx.ActiveSkillAttackInfo != null)
 		{
-			foreach (AttackEffectInfo item in fightCtx.ActiveSkillAttackInfo._0024wyA())
+			foreach (AttackEffectInfo item in fightCtx.ActiveSkillAttackInfo._0024qYA())
 			{
 				DamageInfo damageInfo = item.m_damageInfo;
 				if (damageInfo != null && damageInfo.m_destActor != null && (damageInfo.m_damageFlag & 2) == 0)
@@ -44,43 +44,43 @@ public class ActorBufHeal4SelfByHitNumber(int _1, ConfigDataActorBufInfo _1, int
 		return num;
 	}
 
-	public override bool _0024ykC()
+	public override bool _0024VlC()
 	{
 		return m_confInfo.FuncParams.get_Item(0) == 1;
 	}
 
-	protected override int _0024ELC()
+	protected override int _0024cMC()
 	{
-		return m_confInfo.FuncParams.get_Item(1) * _0024si;
+		return m_confInfo.FuncParams.get_Item(1) * _0024Si;
 	}
 
-	protected override int _0024fLC()
+	protected override int _0024CMC()
 	{
-		return m_confInfo.FuncParams.get_Item(2) * _0024si;
+		return m_confInfo.FuncParams.get_Item(2) * _0024Si;
 	}
 
-	protected override int _0024FLC()
+	protected override int _0024dMC()
 	{
-		return m_confInfo.FuncParams.get_Item(3) * _0024si;
+		return m_confInfo.FuncParams.get_Item(3) * _0024Si;
 	}
 
-	protected override int _0024gLC()
+	protected override int _0024DMC()
 	{
-		return m_confInfo.FuncParams.get_Item(4) * _0024si;
+		return m_confInfo.FuncParams.get_Item(4) * _0024Si;
 	}
 
-	protected override int _0024GLC()
+	protected override int _0024eMC()
 	{
-		return m_confInfo.FuncParams.get_Item(5) * _0024si;
+		return m_confInfo.FuncParams.get_Item(5) * _0024Si;
 	}
 
-	protected override int _0024hLC()
+	protected override int _0024EMC()
 	{
-		return m_confInfo.FuncParams.get_Item(6) * _0024si;
+		return m_confInfo.FuncParams.get_Item(6) * _0024Si;
 	}
 
-	protected override int _0024HLC()
+	protected override int _0024fMC()
 	{
-		return m_confInfo.FuncParams.get_Item(7) * _0024si;
+		return m_confInfo.FuncParams.get_Item(7) * _0024Si;
 	}
 }

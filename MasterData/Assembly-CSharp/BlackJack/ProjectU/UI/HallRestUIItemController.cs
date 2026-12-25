@@ -15,9 +15,9 @@ public class HallRestUIItemController : UIControllerBase
 
 	public event Action<SouShenDayPeriod> EventOnClick;
 
-	public void ShowItem(SouShenDayPeriod _1)
+	public void ShowItem(SouShenDayPeriod p1)
 	{
-		SouShenDayPeriod = _1;
+		SouShenDayPeriod = p1;
 	}
 
 	protected override void OnBindFiledsCompleted()

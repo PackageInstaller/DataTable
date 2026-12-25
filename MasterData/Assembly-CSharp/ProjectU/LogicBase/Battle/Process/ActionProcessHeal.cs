@@ -15,8 +15,8 @@ public class ActionProcessHeal : ActionProcess
 
 	public int m_srcActorId;
 
-	public ActionProcessHeal(int _1)
-		: base(_1)
+	public ActionProcessHeal(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_Heal;
 	}

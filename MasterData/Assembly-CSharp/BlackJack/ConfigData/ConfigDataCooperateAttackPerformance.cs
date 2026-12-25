@@ -156,18 +156,18 @@ public sealed class ConfigDataCooperateAttackPerformance : IMessage<ConfigDataCo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCooperateAttackPerformance(ConfigDataCooperateAttackPerformance _1)
+	public ConfigDataCooperateAttackPerformance(ConfigDataCooperateAttackPerformance p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CooperateType_ = _1.CooperateType_;
-		DramaBehaviorName_ = _1.DramaBehaviorName_;
-		DramaBehviorIds_ = _1.DramaBehviorIds_.Clone();
-		OffsetX_ = _1.OffsetX_;
-		OffsetY_ = _1.OffsetY_;
-		OffsetZ_ = _1.OffsetZ_;
-		OverrideHitEffectId_ = _1.OverrideHitEffectId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CooperateType_ = p1.CooperateType_;
+		DramaBehaviorName_ = p1.DramaBehaviorName_;
+		DramaBehviorIds_ = p1.DramaBehviorIds_.Clone();
+		OffsetX_ = p1.OffsetX_;
+		OffsetY_ = p1.OffsetY_;
+		OffsetZ_ = p1.OffsetZ_;
+		OverrideHitEffectId_ = p1.OverrideHitEffectId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -177,55 +177,55 @@ public sealed class ConfigDataCooperateAttackPerformance : IMessage<ConfigDataCo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCooperateAttackPerformance);
+		return Equals(p1 as ConfigDataCooperateAttackPerformance);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCooperateAttackPerformance _1)
+	public bool Equals(ConfigDataCooperateAttackPerformance p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CooperateType != _1.CooperateType)
+		if (CooperateType != p1.CooperateType)
 		{
 			return false;
 		}
-		if (DramaBehaviorName != _1.DramaBehaviorName)
+		if (DramaBehaviorName != p1.DramaBehaviorName)
 		{
 			return false;
 		}
-		if (!DramaBehviorIds_.Equals(_1.DramaBehviorIds_))
+		if (!DramaBehviorIds_.Equals(p1.DramaBehviorIds_))
 		{
 			return false;
 		}
-		if (OffsetX != _1.OffsetX)
+		if (OffsetX != p1.OffsetX)
 		{
 			return false;
 		}
-		if (OffsetY != _1.OffsetY)
+		if (OffsetY != p1.OffsetY)
 		{
 			return false;
 		}
-		if (OffsetZ != _1.OffsetZ)
+		if (OffsetZ != p1.OffsetZ)
 		{
 			return false;
 		}
-		if (OverrideHitEffectId != _1.OverrideHitEffectId)
+		if (OverrideHitEffectId != p1.OverrideHitEffectId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -275,47 +275,47 @@ public sealed class ConfigDataCooperateAttackPerformance : IMessage<ConfigDataCo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CooperateType != CooperateType.CooperateType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)CooperateType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)CooperateType);
 		}
 		if (DramaBehaviorName.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(DramaBehaviorName);
+			p1.WriteRawTag(34);
+			p1.WriteString(DramaBehaviorName);
 		}
-		DramaBehviorIds_.WriteTo(_1, _repeated_DramaBehviorIds_codec);
+		DramaBehviorIds_.WriteTo(p1, _repeated_DramaBehviorIds_codec);
 		if (OffsetX != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(OffsetX);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(OffsetX);
 		}
 		if (OffsetY != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(OffsetY);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(OffsetY);
 		}
 		if (OffsetZ != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(OffsetZ);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(OffsetZ);
 		}
 		if (OverrideHitEffectId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(OverrideHitEffectId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(OverrideHitEffectId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -360,28 +360,28 @@ public sealed class ConfigDataCooperateAttackPerformance : IMessage<ConfigDataCo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCooperateAttackPerformance _1)
+	public void MergeFrom(ConfigDataCooperateAttackPerformance p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CooperateType != CooperateType.CooperateType_None)
+		if (p1.CooperateType != CooperateType.CooperateType_None)
 		{
-			CooperateType = _1.CooperateType;
+			CooperateType = p1.CooperateType;
 		}
-		if (_1.DramaBehaviorName.Length != 0)
+		if (p1.DramaBehaviorName.Length != 0)
 		{
-			DramaBehaviorName = _1.DramaBehaviorName;
+			DramaBehaviorName = p1.DramaBehaviorName;
 		}
 		if (DramaBehviorIds_ == CommonFields.DefaultInts)
 		{
 			DramaBehviorIds_ = CommonFields.TempInts;
-			DramaBehviorIds_.Add(_1.DramaBehviorIds_);
+			DramaBehviorIds_.Add(p1.DramaBehviorIds_);
 			if (DramaBehviorIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -393,53 +393,53 @@ public sealed class ConfigDataCooperateAttackPerformance : IMessage<ConfigDataCo
 		}
 		else
 		{
-			DramaBehviorIds_.Add(_1.DramaBehviorIds_);
+			DramaBehviorIds_.Add(p1.DramaBehviorIds_);
 		}
-		if (_1.OffsetX != 0)
+		if (p1.OffsetX != 0)
 		{
-			OffsetX = _1.OffsetX;
+			OffsetX = p1.OffsetX;
 		}
-		if (_1.OffsetY != 0)
+		if (p1.OffsetY != 0)
 		{
-			OffsetY = _1.OffsetY;
+			OffsetY = p1.OffsetY;
 		}
-		if (_1.OffsetZ != 0)
+		if (p1.OffsetZ != 0)
 		{
-			OffsetZ = _1.OffsetZ;
+			OffsetZ = p1.OffsetZ;
 		}
-		if (_1.OverrideHitEffectId != 0)
+		if (p1.OverrideHitEffectId != 0)
 		{
-			OverrideHitEffectId = _1.OverrideHitEffectId;
+			OverrideHitEffectId = p1.OverrideHitEffectId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CooperateType_ = (CooperateType)_1.ReadEnum();
+				CooperateType_ = (CooperateType)p1.ReadEnum();
 				break;
 			case 34u:
-				DramaBehaviorName = string.Intern(_1.ReadString());
+				DramaBehaviorName = string.Intern(p1.ReadString());
 				break;
 			case 40u:
 			case 42u:
 				if (DramaBehviorIds_ == CommonFields.DefaultInts)
 				{
 					DramaBehviorIds_ = CommonFields.TempInts;
-					DramaBehviorIds_.AddEntriesFrom(_1, _repeated_DramaBehviorIds_codec);
+					DramaBehviorIds_.AddEntriesFrom(p1, _repeated_DramaBehviorIds_codec);
 					if (DramaBehviorIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -451,20 +451,20 @@ public sealed class ConfigDataCooperateAttackPerformance : IMessage<ConfigDataCo
 				}
 				else
 				{
-					DramaBehviorIds_.AddEntriesFrom(_1, _repeated_DramaBehviorIds_codec);
+					DramaBehviorIds_.AddEntriesFrom(p1, _repeated_DramaBehviorIds_codec);
 				}
 				break;
 			case 48u:
-				OffsetX = _1.ReadInt32();
+				OffsetX = p1.ReadInt32();
 				break;
 			case 56u:
-				OffsetY = _1.ReadInt32();
+				OffsetY = p1.ReadInt32();
 				break;
 			case 64u:
-				OffsetZ = _1.ReadInt32();
+				OffsetZ = p1.ReadInt32();
 				break;
 			case 72u:
-				OverrideHitEffectId = _1.ReadInt32();
+				OverrideHitEffectId = p1.ReadInt32();
 				break;
 			}
 		}

@@ -7,9 +7,9 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class GamePlayerCompCrosswordBase : GamePlayerCompBase, IGamePlayerCompCrosswordBase, IGamePlayerComp, IGamePlayerCrosswordBase
 {
-	private ICrosswordDataContainerBase _0024wjb;
+	private ICrosswordDataContainerBase _0024TJb;
 
-	private IGamePlayerCompProgressRewardBase _0024Wjb;
+	private IGamePlayerCompProgressRewardBase _0024uJb;
 
 	protected IGamePlayerCompOperationalActivityBase m_compActivityBase;
 
@@ -21,8 +21,8 @@ public abstract class GamePlayerCompCrosswordBase : GamePlayerCompBase, IGamePla
 
 	protected IGamePlayerCompBasicCtxBase m_compBasicCtxBase;
 
-	protected GamePlayerCompCrosswordBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompCrosswordBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -37,180 +37,177 @@ public abstract class GamePlayerCompCrosswordBase : GamePlayerCompBase, IGamePla
 		{
 			return false;
 		}
-		_0024wjb = _0024fQB()._0024oQd();
-		IGamePlayerCompOwner gamePlayerCompOwner = _0024fQB();
-		_0024Wjb = gamePlayerCompOwner._0024ypD<IGamePlayerCompProgressRewardBase>("ProgressReward");
-		m_compActivityBase = _0024fQB()._0024ypD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
-		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
-		m_compBattleBase = _0024fQB()._0024ypD<IGamePlayerCompBattleBase>("Battle");
-		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase iLBOperationalActivityBase) =>
+		_0024TJb = _0024NrB()._0024qRd();
+		IGamePlayerCompOwner gamePlayerCompOwner = _0024NrB();
+		_0024uJb = gamePlayerCompOwner._0024aQD<IGamePlayerCompProgressRewardBase>("ProgressReward");
+		m_compActivityBase = _0024NrB()._0024aQD<IGamePlayerCompOperationalActivityBase>("OperationalActivity");
+		m_compBagBase = _0024NrB()._0024aQD<IGamePlayerCompBagBase>("Bag");
+		m_compBattleBase = _0024NrB()._0024aQD<IGamePlayerCompBattleBase>("Battle");
+		m_compFuncOpenBase = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compActivityBase.EventOnRuntimeRemoveOperationActivity += (ILBOperationalActivityBase p1) =>
 		{
-			if (iLBOperationalActivityBase._0024qIe() == OperationalActivityType.OperationalActivityType_Crossword)
+			if (p1._0024fke() == OperationalActivityType.OperationalActivityType_Crossword)
 			{
-				m_compBagBase._0024qhD(ItemType.ItemType_CrosswordChar, GameFunctionType.GameFunctionType_Crossword);
-				_0024wjb._0024Xwe();
+				m_compBagBase._0024siD(ItemType.ItemType_CrosswordChar, GameFunctionType.GameFunctionType_Crossword);
+				_0024TJb._0024MXe();
 			}
 		};
-		_0024Wjb._0024Wke(ProgressRewardType.ProgressRewardType_CrosswordSentence, delegate
-		{
-			return _0024wjb._0024Vwe();
-		});
+		_0024uJb._0024LLe(ProgressRewardType.ProgressRewardType_CrosswordSentence, (int p1) => _0024TJb._0024KXe());
 		return true;
 	}
 
-	public bool _0024APD(IEnumerable<int> _1, out int _1)
+	public bool _0024CQD(IEnumerable<int> p1, out int p2)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_Crossword, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_Crossword, out p2))
 		{
 			return false;
 		}
-		if (_0024KQB() == null)
+		if (_0024trB() == null)
 		{
-			_1 = 15000;
+			p2 = 15000;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public void _0024bPD(IEnumerable<int> _1)
+	public void _0024dQD(IEnumerable<int> p1)
 	{
-		_0024wjb._0024Uwe(_1);
-		int val = _0024wjb._0024Vwe();
-		val = Math.Max(val, _0024wjb._0024vwe().Count());
-		_0024wjb._0024wwe(val);
+		_0024TJb._0024JXe(p1);
+		int val = _0024TJb._0024KXe();
+		val = Math.Max(val, _0024TJb._0024kXe().Count());
+		_0024TJb._0024lXe(val);
 	}
 
-	public bool _0024BPD(int _1, out int _1)
+	public bool _0024DQD(int p1, out int p2)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_Crossword, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_Crossword, out p2))
 		{
 			return false;
 		}
-		ConfigDataCrosswordActivityInfo configDataCrosswordActivityInfo = _0024KQB();
+		ConfigDataCrosswordActivityInfo configDataCrosswordActivityInfo = _0024trB();
 		if (configDataCrosswordActivityInfo == null)
 		{
-			_1 = 15000;
+			p2 = 15000;
 			return false;
 		}
-		if (!configDataCrosswordActivityInfo.LevelIds.Contains(_1))
+		if (!configDataCrosswordActivityInfo.LevelIds.Contains(p1))
 		{
-			_1 = 15001;
+			p2 = 15001;
 			return false;
 		}
-		if (!_0024lQB(_1))
+		if (!_0024TrB(p1))
 		{
-			_1 = 15002;
+			p2 = 15002;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public void _0024cPD(int _1)
+	public void _0024eQD(int p1)
 	{
-		m_compBattleBase._0024JJd(BattleType.BattleType_Crossword, _1);
+		m_compBattleBase._0024LKd(BattleType.BattleType_Crossword, p1);
 	}
 
-	protected bool _0024IQB(int _1, out int _1)
+	protected bool _0024rrB(int p1, out int p2)
 	{
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_Crossword, out _1))
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_Crossword, out p2))
 		{
 			return false;
 		}
-		ConfigDataCrosswordActivityInfo configDataCrosswordActivityInfo = _0024KQB();
+		ConfigDataCrosswordActivityInfo configDataCrosswordActivityInfo = _0024trB();
 		if (configDataCrosswordActivityInfo == null)
 		{
-			_1 = 15000;
+			p2 = 15000;
 			return false;
 		}
-		if (!configDataCrosswordActivityInfo.LevelIds.Contains(_1))
+		if (!configDataCrosswordActivityInfo.LevelIds.Contains(p1))
 		{
-			_1 = 15001;
+			p2 = 15001;
 			return false;
 		}
-		if (!_0024wjb._0024xwe().Contains(_1))
+		if (!_0024TJb._0024mXe().Contains(p1))
 		{
-			ConfigDataCrosswordLevelInfo configDataCrosswordLevelInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordLevelInfo(_1);
-			if (!m_compBasicCtxBase._0024ZiD(configDataCrosswordLevelInfo.FirstEnergySuccess))
+			ConfigDataCrosswordLevelInfo configDataCrosswordLevelInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordLevelInfo(p1);
+			if (!m_compBasicCtxBase._0024BJD(configDataCrosswordLevelInfo.FirstEnergySuccess))
 			{
-				_1 = 15003;
+				p2 = 15003;
 				return false;
 			}
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public void _0024CPD(int _1, bool _1, List<int> _1)
+	public void _0024EQD(int p1, bool p2, List<int> p3)
 	{
-		if (!_1)
+		if (!p2)
 		{
 			return;
 		}
-		bool flag = !_0024wjb._0024xwe().Contains(_1);
-		_0024wjb._0024Wwe(_1);
-		if (_1 != null)
+		bool flag = !_0024TJb._0024mXe().Contains(p1);
+		_0024TJb._0024LXe(p1);
+		if (p3 != null)
 		{
-			foreach (int item in _1)
+			foreach (int item in p3)
 			{
-				_0024jQB(item);
+				_0024RrB(item);
 			}
 		}
-		ConfigDataCrosswordLevelInfo configDataCrosswordLevelInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordLevelInfo(_1);
+		ConfigDataCrosswordLevelInfo configDataCrosswordLevelInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordLevelInfo(p1);
 		if (flag && configDataCrosswordLevelInfo.FirstEnergySuccess > 0)
 		{
-			m_compBasicCtxBase._0024BjD(-configDataCrosswordLevelInfo.FirstEnergySuccess, GameFunctionType.GameFunctionType_Crossword, _1: true, _1.ToString());
+			m_compBasicCtxBase._0024DkD(-configDataCrosswordLevelInfo.FirstEnergySuccess, GameFunctionType.GameFunctionType_Crossword, p3: true, p1.ToString());
 		}
 	}
 
-	public IEnumerable<int> _0024dPD()
+	public IEnumerable<int> _0024fQD()
 	{
-		return _0024wjb._0024vwe();
+		return _0024TJb._0024kXe();
 	}
 
-	protected void _0024jQB(int _1)
+	protected void _0024RrB(int p1)
 	{
-		if (!m_compBattleBase._0024wJd(_1))
+		if (!m_compBattleBase._0024yKd(p1))
 		{
-			m_compBattleBase._0024WJd(_1);
+			m_compBattleBase._0024YKd(p1);
 		}
 	}
 
-	private int _0024JQB(int _1)
+	private int _0024srB(int p1)
 	{
-		return _0024wjb._0024Vwe();
+		return _0024TJb._0024KXe();
 	}
 
-	private void _0024kQB(ILBOperationalActivityBase _1)
+	private void _0024SrB(ILBOperationalActivityBase p1)
 	{
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_Crossword)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_Crossword)
 		{
-			m_compBagBase._0024qhD(ItemType.ItemType_CrosswordChar, GameFunctionType.GameFunctionType_Crossword);
-			_0024wjb._0024Xwe();
+			m_compBagBase._0024siD(ItemType.ItemType_CrosswordChar, GameFunctionType.GameFunctionType_Crossword);
+			_0024TJb._0024MXe();
 		}
 	}
 
-	protected ConfigDataCrosswordActivityInfo _0024KQB()
+	protected ConfigDataCrosswordActivityInfo _0024trB()
 	{
-		LBOperationalActivityBase lBOperationalActivityBase = m_compActivityBase._0024WYD<LBOperationalActivityBase>(OperationalActivityType.OperationalActivityType_Crossword);
+		LBOperationalActivityBase lBOperationalActivityBase = m_compActivityBase._0024YZD<LBOperationalActivityBase>(OperationalActivityType.OperationalActivityType_Crossword);
 		if (lBOperationalActivityBase == null)
 		{
 			return null;
 		}
-		return ConfigDataLoader.Instance.GetConfigDataCrosswordActivityInfo(lBOperationalActivityBase._0024pIe());
+		return ConfigDataLoader.Instance.GetConfigDataCrosswordActivityInfo(lBOperationalActivityBase._0024eke());
 	}
 
-	protected bool _0024lQB(int _1)
+	protected bool _0024TrB(int p1)
 	{
-		int num = _0024LQB();
+		int num = _0024urB();
 		if (num == 0)
 		{
 			return false;
 		}
-		ConfigDataCrosswordLevelInfo configDataCrosswordLevelInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordLevelInfo(_1);
+		ConfigDataCrosswordLevelInfo configDataCrosswordLevelInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordLevelInfo(p1);
 		if (configDataCrosswordLevelInfo == null)
 		{
 			return false;
@@ -218,28 +215,28 @@ public abstract class GamePlayerCompCrosswordBase : GamePlayerCompBase, IGamePla
 		return num >= configDataCrosswordLevelInfo.UnlockDay;
 	}
 
-	public int _0024LQB()
+	public int _0024urB()
 	{
-		LBOperationalActivityBase lBOperationalActivityBase = m_compActivityBase._0024WYD<LBOperationalActivityBase>(OperationalActivityType.OperationalActivityType_Crossword);
+		LBOperationalActivityBase lBOperationalActivityBase = m_compActivityBase._0024YZD<LBOperationalActivityBase>(OperationalActivityType.OperationalActivityType_Crossword);
 		if (lBOperationalActivityBase == null)
 		{
 			return 0;
 		}
-		DateTime dateTime = lBOperationalActivityBase._0024RIe();
-		dateTime = UnnaturalTimeCalculator._0024vMb(dateTime);
-		DateTime dateTime2 = UnnaturalTimeCalculator._0024vMb(m_compBasicCtxBase._0024NTd());
-		if (dateTime2 < dateTime)
+		DateTime p = lBOperationalActivityBase._0024Gke();
+		p = UnnaturalTimeCalculator._0024bNb(p);
+		DateTime dateTime = UnnaturalTimeCalculator._0024bNb(m_compBasicCtxBase._0024PUd());
+		if (dateTime < p)
 		{
 			return 0;
 		}
-		return (int)(dateTime2 - dateTime).TotalDays + 1;
+		return (int)(dateTime - p).TotalDays + 1;
 	}
 
-	public void _0024DPD()
+	public void _0024FQD()
 	{
-		_0024wjb._0024Xwe();
-		_0024Wjb._0024xke(ProgressRewardType.ProgressRewardType_CrosswordSentence);
-		ConfigDataCrosswordActivityInfo configDataCrosswordActivityInfo = _0024KQB();
+		_0024TJb._0024MXe();
+		_0024uJb._0024mLe(ProgressRewardType.ProgressRewardType_CrosswordSentence);
+		ConfigDataCrosswordActivityInfo configDataCrosswordActivityInfo = _0024trB();
 		if (configDataCrosswordActivityInfo == null)
 		{
 			return;
@@ -247,7 +244,7 @@ public abstract class GamePlayerCompCrosswordBase : GamePlayerCompBase, IGamePla
 		foreach (int levelId in configDataCrosswordActivityInfo.LevelIds)
 		{
 			ConfigDataCrosswordLevelInfo configDataCrosswordLevelInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordLevelInfo(levelId);
-			m_compBattleBase._0024XJd(configDataCrosswordLevelInfo.SceneId, _1: true);
+			m_compBattleBase._0024ZKd(configDataCrosswordLevelInfo.SceneId, p2: true);
 		}
 	}
 }

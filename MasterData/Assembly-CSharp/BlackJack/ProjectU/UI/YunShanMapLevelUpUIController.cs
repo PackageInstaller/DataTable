@@ -21,18 +21,18 @@ public class YunShanMapLevelUpUIController : UIControllerBase
 	[AutoBind("./BlackBGButton", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_closeButton;
 
-	public static YunShanMapLevelUpUIController Create(Transform _1)
+	public static YunShanMapLevelUpUIController Create(Transform p1)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/XuanYuanJianPrefab_ABS/XYJTeamUpgradePanel.prefab"), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/XuanYuanJianPrefab_ABS/XYJTeamUpgradePanel.prefab"), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		YunShanMapLevelUpUIController yunShanMapLevelUpUIController = GameObjectUtility.AddControllerToGameObject<YunShanMapLevelUpUIController>(gameObject);
-		yunShanMapLevelUpUIController.m_panelStateCtrl.SetToUIStateExtra("Close", true);
+		yunShanMapLevelUpUIController.m_panelStateCtrl.SetToUIStateExtra("Close", p2: true);
 		return yunShanMapLevelUpUIController;
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_levelUpText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_YunShanTeamLevelUp), _1);
+		m_levelUpText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_YunShanTeamLevelUp), p1);
 	}
 }

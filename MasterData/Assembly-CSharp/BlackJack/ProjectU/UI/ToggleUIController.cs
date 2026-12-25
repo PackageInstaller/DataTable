@@ -13,9 +13,9 @@ public abstract class ToggleUIController : UIControllerBase, IToggleHandler
 
 	public UIToggleGroup toggleGroup { get; set; }
 
-	public void SetToggle(bool _1, bool _1)
+	public void SetToggle(bool p1, bool p2)
 	{
-		HandleToggleChanged(_1, _1);
+		HandleToggleChanged(p1, p2);
 	}
 
 	protected virtual void OnClicked()
@@ -30,15 +30,15 @@ public abstract class ToggleUIController : UIControllerBase, IToggleHandler
 		}
 	}
 
-	protected void HandleToggleChanged(bool _1, bool _1 = false)
+	protected void HandleToggleChanged(bool p1, bool p2 = false)
 	{
-		m_isOn = _1;
+		m_isOn = p1;
 		OnToggleViewChanged(m_isOn);
-		if (!_1 && actionOnToggleChanged != null)
+		if (!p2 && actionOnToggleChanged != null)
 		{
 			actionOnToggleChanged(m_isOn);
 		}
 	}
 
-	protected abstract void OnToggleViewChanged(bool _1);
+	protected abstract void OnToggleViewChanged(bool p1);
 }

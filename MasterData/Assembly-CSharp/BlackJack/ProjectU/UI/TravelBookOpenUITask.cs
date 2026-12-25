@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITask).Name)
+public class TravelBookOpenUITask(string p1) : UITask(typeof(TravelBookOpenUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -43,12 +43,12 @@ public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITas
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool StartTask(TravelBookOpenUIParam _1)
+	public static bool StartTask(TravelBookOpenUIParam p1)
 	{
 		string name = typeof(TravelBookOpenUITask).Name;
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(name);
-		uIIntentCustom.SetParam("data", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is TravelBookOpenUITask))
+		uIIntentCustom.SetParam("data", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is TravelBookOpenUITask))
 		{
 			Debug.LogError($"start {name} error!");
 			return false;
@@ -56,20 +56,20 @@ public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITas
 		return true;
 	}
 
-	public static void Log(string _1)
+	public static void Log(string p1)
 	{
-		Debug.Log($"[TravelBookOpenUITask] {_1}");
+		Debug.Log($"[TravelBookOpenUITask] {p1}");
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitData(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -122,7 +122,7 @@ public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITas
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: true));
 		}
 		RefreshViews();
 	}
@@ -133,12 +133,12 @@ public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITas
 		Log("OnReconnect");
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
 		Quit();
 	}
 
-	private void OnFullCollectionRewardButtonClick(UIControllerBase _1)
+	private void OnFullCollectionRewardButtonClick(UIControllerBase p1)
 	{
 		HomeTravelNoteFullCollectionRewardNetTask homeTravelNoteFullCollectionRewardNetTask = new HomeTravelNoteFullCollectionRewardNetTask(m_data.BookVO.ID);
 		homeTravelNoteFullCollectionRewardNetTask.EventOnStop += (Task task) =>
@@ -156,7 +156,7 @@ public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITas
 				case 0:
 					ShowRewardUITask.StartUITask(homeTravelNoteFullCollectionRewardNetTask2.RespBagItems);
 					UpdateView();
-					Singleton<EventManager>.Instance._0024vNb(EventID.HomeTravel_RefreshRedPoint);
+					Singleton<EventManager>.Instance._0024bOb(EventID.HomeTravel_RefreshRedPoint);
 					break;
 				default:
 					CommonUtility.ShowErrorCodeStringInfo(result);
@@ -169,10 +169,10 @@ public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITas
 		homeTravelNoteFullCollectionRewardNetTask.Start();
 	}
 
-	private void OnAchievementRewardButtonClick(UIControllerBase _1)
+	private void OnAchievementRewardButtonClick(UIControllerBase p1)
 	{
-		ConfigDataHomeTravelAchievementInfo achievementVO = (_1 as TravelBookAchievementCard).m_achievementVO;
-		if (m_playerContext.GamePlayer._0024jBe(achievementVO.ID, out var _2))
+		ConfigDataHomeTravelAchievementInfo achievementVO = (p1 as TravelBookAchievementCard).m_achievementVO;
+		if (m_playerContext.GamePlayer._0024lCe(achievementVO.ID, out var p2))
 		{
 			HomeTravelAchievementRewardNetTask homeTravelAchievementRewardNetTask = new HomeTravelAchievementRewardNetTask(m_data.BookVO.ID, achievementVO.ID);
 			homeTravelAchievementRewardNetTask.EventOnStop += (Task task) =>
@@ -189,7 +189,7 @@ public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITas
 					{
 						ShowRewardUITask.StartUITask(homeTravelAchievementRewardNetTask2.RespBagItems);
 						UpdateView();
-						Singleton<EventManager>.Instance._0024vNb(EventID.HomeTravel_RefreshRedPoint);
+						Singleton<EventManager>.Instance._0024bOb(EventID.HomeTravel_RefreshRedPoint);
 					}
 					else
 					{
@@ -199,16 +199,16 @@ public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITas
 			};
 			homeTravelAchievementRewardNetTask.Start();
 		}
-		else if (_2 != 10853)
+		else if (p2 != 10853)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 		}
 	}
 
-	private void InitData(UIIntentCustom _1)
+	private void InitData(UIIntentCustom p1)
 	{
-		m_data = _1.GetClassParam<TravelBookOpenUIParam>("data");
-		m_travelBuilding = m_playerContext.GamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		m_data = p1.GetClassParam<TravelBookOpenUIParam>("data");
+		m_travelBuilding = m_playerContext.GamePlayer._0024bce<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 	}
 
 	public void Quit()
@@ -224,10 +224,10 @@ public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITas
 		List<HomeTravelNoteAchievementInfo> achievementInfosByNoteId = m_travelBuilding.GetAchievementInfosByNoteId(bookVO.ID);
 		int achievementCount = bookVO.GetAchievementCount();
 		int count = achievementInfosByNoteId.Count;
-		bool flag = achievementCount > 0 && count >= achievementCount;
-		bool flag2 = note?.IsReceiveReward ?? false;
+		bool p = achievementCount > 0 && count >= achievementCount;
+		bool p2 = note?.IsReceiveReward ?? false;
 		m_uiCtrl.SetProgressText(bookVO.GetLocName(), count, achievementCount);
-		m_uiCtrl.SetInfo(bookVO, flag, flag2);
+		m_uiCtrl.SetInfo(bookVO, p, p2);
 		RefreshAchievements();
 	}
 
@@ -242,11 +242,11 @@ public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITas
 			ConfigDataHomeTravelAchievementInfo configDataHomeTravelAchievementInfo = achievementVOs.get_Item(i);
 			HomeTravelNoteAchievementInfo achievementInfo = m_travelBuilding.GetAchievementInfo(configDataHomeTravelAchievementInfo.ID);
 			bool flag = achievementInfo?.IsComplete ?? false;
-			bool flag2 = achievementInfo?.IsReceiveReward ?? false;
+			bool p = achievementInfo?.IsReceiveReward ?? false;
 			TravelBookAchievementCard travelBookAchievementCard = (m_uiCtrl.Cards.IsIndexValid(i) ? m_uiCtrl.Cards.get_Item(i) : m_uiCtrl.CreateAchievementCard());
 			travelBookAchievementCard.m_achievementVO = configDataHomeTravelAchievementInfo;
-			travelBookAchievementCard.SetActive(_1: true);
-			travelBookAchievementCard.SetStyle(flag, flag2);
+			travelBookAchievementCard.SetActive(p1: true);
+			travelBookAchievementCard.SetStyle(flag, p);
 			travelBookAchievementCard.SetTitle(configDataHomeTravelAchievementInfo.GetLocTitle());
 			if (flag)
 			{
@@ -256,24 +256,24 @@ public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITas
 			{
 				travelBookAchievementCard.SetContent(string.Empty, -1, DateTime.MinValue);
 			}
-			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataHomeTravelAchievementInfo.Reward, out var );
-			if ( != null && .Count > 1)
+			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataHomeTravelAchievementInfo.Reward, out var p2);
+			if (p2 != null && p2.Count > 1)
 			{
-				Debug.LogWarning($"游记'{bookVO.ID} {ConfigDataUtils._0024MGb(bookVO.NameLoc)}'的成就'{configDataHomeTravelAchievementInfo.ID} {ConfigDataUtils._0024MGb(configDataHomeTravelAchievementInfo.TitleLoc)}'奖励有{.Count}个，但只能显示1个");
+				Debug.LogWarning($"游记'{bookVO.ID} {ConfigDataUtils._0024Shb(bookVO.NameLoc)}'的成就'{configDataHomeTravelAchievementInfo.ID} {ConfigDataUtils._0024Shb(configDataHomeTravelAchievementInfo.TitleLoc)}'奖励有{p2.Count}个，但只能显示1个");
 			}
-			travelBookAchievementCard.SetRewardInfo();
+			travelBookAchievementCard.SetRewardInfo(p2);
 			travelBookAchievementCard.SetButtonClickListener("m_btnReward", OnAchievementRewardButtonClick);
 		}
 		for (int j = count; j < m_uiCtrl.Cards.Count; j++)
 		{
-			m_uiCtrl.Cards.get_Item(j).SetActive(_1: false);
+			m_uiCtrl.Cards.get_Item(j).SetActive(p1: false);
 		}
 	}
 
-	public int SortAchievements(ConfigDataHomeTravelAchievementInfo _1, ConfigDataHomeTravelAchievementInfo _1)
+	public int SortAchievements(ConfigDataHomeTravelAchievementInfo p1, ConfigDataHomeTravelAchievementInfo p2)
 	{
-		HomeTravelNoteAchievementInfo achievementInfo = m_travelBuilding.GetAchievementInfo(_1.ID);
-		HomeTravelNoteAchievementInfo achievementInfo2 = m_travelBuilding.GetAchievementInfo(_1.ID);
+		HomeTravelNoteAchievementInfo achievementInfo = m_travelBuilding.GetAchievementInfo(p1.ID);
+		HomeTravelNoteAchievementInfo achievementInfo2 = m_travelBuilding.GetAchievementInfo(p2.ID);
 		int num = ((achievementInfo != null && achievementInfo.IsComplete) ? 1 : 0);
 		int num2 = ((achievementInfo2 != null && achievementInfo2.IsComplete) ? 1 : 0);
 		if (num != num2)
@@ -292,6 +292,6 @@ public class TravelBookOpenUITask(string _1) : UITask(typeof(TravelBookOpenUITas
 		{
 			return -dateTime.CompareTo(dateTime2);
 		}
-		return _1.ID.CompareTo(_1.ID);
+		return p1.ID.CompareTo(p2.ID);
 	}
 }

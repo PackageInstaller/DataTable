@@ -7,9 +7,9 @@ public class FaBaoLevelUpNetTask : PeakArenaNetTaskBase<FaBaoLevelUpNetTask>
 {
 	public int m_faBaoId;
 
-	public FaBaoLevelUpNetTask(int _1)
+	public FaBaoLevelUpNetTask(int p1)
 	{
-		m_faBaoId = _1;
+		m_faBaoId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -27,9 +27,9 @@ public class FaBaoLevelUpNetTask : PeakArenaNetTaskBase<FaBaoLevelUpNetTask>
 		}
 	}
 
-	protected void OnLevelUpAck(int _1, int _1)
+	protected void OnLevelUpAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

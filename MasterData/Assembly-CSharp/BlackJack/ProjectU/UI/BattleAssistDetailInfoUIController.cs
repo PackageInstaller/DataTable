@@ -55,49 +55,49 @@ public class BattleAssistDetailInfoUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		SetButtonClickListener("m_replaceButton", OnReplaceButtonClick);
-		ShowOrHideAssistDetailPanel(false, false);
+		ShowOrHideAssistDetailPanel(p1: false);
 	}
 
-	public void ShowOrHideAssistDetailPanel(bool _1, bool _1 = false)
+	public void ShowOrHideAssistDetailPanel(bool p1, bool p2 = false)
 	{
-		m_root.SetActiveSafely(_1);
-		ShowReturnBgImage(_1);
-		if (_1 && null != m_rootStateCtrl)
+		m_root.SetActiveSafely(p1);
+		ShowReturnBgImage(p1);
+		if (p2 && null != m_rootStateCtrl)
 		{
-			m_rootStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close");
+			m_rootStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close");
 		}
 	}
 
-	public void UpdateInfo(int _1, bool _1, List<int> _1)
+	public void UpdateInfo(int p1, bool p2, List<int> p3)
 	{
-		m_curAssist = _1;
-		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
+		m_curAssist = p1;
+		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p1);
 		if (configDataBattleAssistInfo == null)
 		{
-			throw new NullReferenceException("策划配置表填错了，BattleAssistInfo id不存在 " + _1);
+			throw new NullReferenceException("策划配置表填错了，BattleAssistInfo id不存在 " + p1);
 		}
-		ShowOrHideAssistDetailPanel(true, false);
+		ShowOrHideAssistDetailPanel(p1: true);
 		m_conditionItems.ForEach((BattleAssistConditionBaseItemUIController battleAssistConditionBaseItemUIController2) =>
 		{
 			battleAssistConditionBaseItemUIController2.Hide();
 		});
 		m_iconImage.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(configDataBattleAssistInfo.Icon);
-		m_assistName.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.SceneNameStrKey);
+		m_assistName.text = ConfigDataUtils._0024Shb(configDataBattleAssistInfo.SceneNameStrKey);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataBattleAssistInfo.EyeCharacter);
-		m_heroName.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
-		m_descText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
+		m_heroName.text = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataBattleAssistInfo.AssistDescStrKey);
 		ConfigDataBattleAssistActiveCondGroupInfo configDataBattleAssistActiveCondGroupInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondGroupInfo(configDataBattleAssistInfo.AssistActiveCondGroup);
 		if (configDataBattleAssistActiveCondGroupInfo != null)
 		{
-			List<int> _2 = new List<int>();
-			_2.AddRange(_1);
+			List<int> p4 = new List<int>();
+			p4.AddRange(p3);
 			int num = 0;
 			if (m_conditionItems.Count <= num)
 			{
 				BattleAssistConditionBaseItemUIController item = GameObjectUtility.AddControllerToGameObject<BattleAssistConditionBaseItemUIController>(GameObjectInstanteUtil.Instantiate(m_conditionItem, m_conditionContent));
 				m_conditionItems.Add(item);
 			}
-			_2.Remove(configDataBattleAssistInfo.EyeCharacter);
+			p4.Remove(configDataBattleAssistInfo.EyeCharacter);
 			m_conditionItems.get_Item(num).UpdateInfo(configDataBattleAssistInfo.EyeCharacter);
 			num = 1;
 			foreach (int activeCond in configDataBattleAssistActiveCondGroupInfo.ActiveCondList)
@@ -116,13 +116,13 @@ public class BattleAssistDetailInfoUIController : UIControllerBase
 						m_conditionItems.Add(battleAssistConditionBaseItemUIController);
 					}
 					battleAssistConditionBaseItemUIController.UpdateInfo(configDataBattleAssistActiveCondInfo);
-					bool flag = FormationHelper.CheckIsGray(ref _2, configDataBattleAssistActiveCondInfo, out var _);
-					battleAssistConditionBaseItemUIController.Gray(flag);
+					bool p5 = FormationHelper.CheckIsGray(ref p4, configDataBattleAssistActiveCondInfo, out var _);
+					battleAssistConditionBaseItemUIController.Gray(p5);
 					num++;
 				}
 			}
 		}
-		m_buttonGroup.SetActiveSafely(_1);
+		m_buttonGroup.SetActiveSafely(p2);
 	}
 
 	public void AddPointDescComponent()
@@ -130,25 +130,25 @@ public class BattleAssistDetailInfoUIController : UIControllerBase
 		if (!(null == gameObject) && !(gameObject.GetComponent<PointDescComponent>() != null))
 		{
 			m_descComponent = GameObjectUtility.AddControllerToGameObject<PointDescComponent>(gameObject);
-			m_descComponent.SetGameObject(gameObject, _1: true, null, gameObject);
+			m_descComponent.SetGameObject(gameObject, p2: true, null, gameObject);
 			m_descComponent.EventOnClose += () =>
 			{
-				ShowOrHideAssistDetailPanel(false, false);
+				ShowOrHideAssistDetailPanel(p1: false);
 			};
-			m_descComponent.ShowReturnBgImage(_1: false);
+			m_descComponent.ShowReturnBgImage(p1: false);
 		}
 	}
 
-	public void ShowReturnBgImage(bool _1)
+	public void ShowReturnBgImage(bool p1)
 	{
 		if (m_descComponent != null)
 		{
-			m_descComponent.ShowReturnBgImage(_1);
-			m_descComponent.enabled = _1;
+			m_descComponent.ShowReturnBgImage(p1);
+			m_descComponent.enabled = p1;
 		}
 	}
 
-	private void OnReplaceButtonClick(UIControllerBase _1)
+	private void OnReplaceButtonClick(UIControllerBase p1)
 	{
 		if (EventOnBattleAssistReplace != null)
 		{

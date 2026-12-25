@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectDenfenseOrganInfo4Export
 {
 	[CompilerGenerated]
-	private int _0024fQA;
+	private int _0024yQA;
 
 	[CompilerGenerated]
-	private int _0024FQA;
+	private int _0024YQA;
 
 	[CompilerGenerated]
-	private Grid2D _0024gQA;
+	private Grid2D _0024zQA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024fQA;
+			return _0024yQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fQA = value;
+			_0024yQA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class SBSectDenfenseOrganInfo4Export
 		[CompilerGenerated]
 		get
 		{
-			return _0024FQA;
+			return _0024YQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FQA = value;
+			_0024YQA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class SBSectDenfenseOrganInfo4Export
 		[CompilerGenerated]
 		get
 		{
-			return _0024gQA;
+			return _0024zQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gQA = value;
+			_0024zQA = value;
 		}
 	}
 }

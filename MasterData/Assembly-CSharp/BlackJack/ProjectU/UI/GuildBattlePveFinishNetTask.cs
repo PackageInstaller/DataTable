@@ -27,11 +27,11 @@ public class GuildBattlePveFinishNetTask : NetWorkTaskBase
 		}
 	}
 
-	public GuildBattlePveFinishNetTask(int _1, int _1, BattleRecord _1)
+	public GuildBattlePveFinishNetTask(int p1, int p2, BattleRecord p3)
 	{
-		m_libraryId = _1;
-		m_teamIndex = _1;
-		m_battleRecord = _1;
+		m_libraryId = p1;
+		m_teamIndex = p2;
+		m_battleRecord = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -62,10 +62,10 @@ public class GuildBattlePveFinishNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	private void OnRestAck(int _1, GuildBattlePVEFinishInterfaceInfo _1)
+	private void OnRestAck(int p1, GuildBattlePVEFinishInterfaceInfo p2)
 	{
-		Result = _1;
-		m_interfaceInfo = _1;
+		Result = p1;
+		m_interfaceInfo = p2;
 		Stop();
 	}
 }

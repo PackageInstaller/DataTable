@@ -89,15 +89,15 @@ public sealed class ConfigDataRefineDemonOrderRecipeFireInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRefineDemonOrderRecipeFireInfo(ConfigDataRefineDemonOrderRecipeFireInfo _1)
+	public ConfigDataRefineDemonOrderRecipeFireInfo(ConfigDataRefineDemonOrderRecipeFireInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MaterialCount_ = _1.MaterialCount_;
-		LowFireRefineTime_ = _1.LowFireRefineTime_.Clone();
-		MediumFireRefineTime_ = _1.MediumFireRefineTime_.Clone();
-		HighFireRefineTime_ = _1.HighFireRefineTime_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MaterialCount_ = p1.MaterialCount_;
+		LowFireRefineTime_ = p1.LowFireRefineTime_.Clone();
+		MediumFireRefineTime_ = p1.MediumFireRefineTime_.Clone();
+		HighFireRefineTime_ = p1.HighFireRefineTime_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -107,43 +107,43 @@ public sealed class ConfigDataRefineDemonOrderRecipeFireInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRefineDemonOrderRecipeFireInfo);
+		return Equals(p1 as ConfigDataRefineDemonOrderRecipeFireInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRefineDemonOrderRecipeFireInfo _1)
+	public bool Equals(ConfigDataRefineDemonOrderRecipeFireInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MaterialCount != _1.MaterialCount)
+		if (MaterialCount != p1.MaterialCount)
 		{
 			return false;
 		}
-		if (!LowFireRefineTime_.Equals(_1.LowFireRefineTime_))
+		if (!LowFireRefineTime_.Equals(p1.LowFireRefineTime_))
 		{
 			return false;
 		}
-		if (!MediumFireRefineTime_.Equals(_1.MediumFireRefineTime_))
+		if (!MediumFireRefineTime_.Equals(p1.MediumFireRefineTime_))
 		{
 			return false;
 		}
-		if (!HighFireRefineTime_.Equals(_1.HighFireRefineTime_))
+		if (!HighFireRefineTime_.Equals(p1.HighFireRefineTime_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -175,24 +175,24 @@ public sealed class ConfigDataRefineDemonOrderRecipeFireInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MaterialCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MaterialCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MaterialCount);
 		}
-		LowFireRefineTime_.WriteTo(_1, _repeated_LowFireRefineTime_codec);
-		MediumFireRefineTime_.WriteTo(_1, _repeated_MediumFireRefineTime_codec);
-		HighFireRefineTime_.WriteTo(_1, _repeated_HighFireRefineTime_codec);
+		LowFireRefineTime_.WriteTo(p1, _repeated_LowFireRefineTime_codec);
+		MediumFireRefineTime_.WriteTo(p1, _repeated_MediumFireRefineTime_codec);
+		HighFireRefineTime_.WriteTo(p1, _repeated_HighFireRefineTime_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -219,24 +219,24 @@ public sealed class ConfigDataRefineDemonOrderRecipeFireInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRefineDemonOrderRecipeFireInfo _1)
+	public void MergeFrom(ConfigDataRefineDemonOrderRecipeFireInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.MaterialCount != 0)
+		if (p1.MaterialCount != 0)
 		{
-			MaterialCount = _1.MaterialCount;
+			MaterialCount = p1.MaterialCount;
 		}
 		if (LowFireRefineTime_ == CommonFields.DefaultInts)
 		{
 			LowFireRefineTime_ = CommonFields.TempInts;
-			LowFireRefineTime_.Add(_1.LowFireRefineTime_);
+			LowFireRefineTime_.Add(p1.LowFireRefineTime_);
 			if (LowFireRefineTime_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -248,12 +248,12 @@ public sealed class ConfigDataRefineDemonOrderRecipeFireInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			LowFireRefineTime_.Add(_1.LowFireRefineTime_);
+			LowFireRefineTime_.Add(p1.LowFireRefineTime_);
 		}
 		if (MediumFireRefineTime_ == CommonFields.DefaultInts)
 		{
 			MediumFireRefineTime_ = CommonFields.TempInts;
-			MediumFireRefineTime_.Add(_1.MediumFireRefineTime_);
+			MediumFireRefineTime_.Add(p1.MediumFireRefineTime_);
 			if (MediumFireRefineTime_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -265,12 +265,12 @@ public sealed class ConfigDataRefineDemonOrderRecipeFireInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			MediumFireRefineTime_.Add(_1.MediumFireRefineTime_);
+			MediumFireRefineTime_.Add(p1.MediumFireRefineTime_);
 		}
 		if (HighFireRefineTime_ == CommonFields.DefaultInts)
 		{
 			HighFireRefineTime_ = CommonFields.TempInts;
-			HighFireRefineTime_.Add(_1.HighFireRefineTime_);
+			HighFireRefineTime_.Add(p1.HighFireRefineTime_);
 			if (HighFireRefineTime_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -282,34 +282,34 @@ public sealed class ConfigDataRefineDemonOrderRecipeFireInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			HighFireRefineTime_.Add(_1.HighFireRefineTime_);
+			HighFireRefineTime_.Add(p1.HighFireRefineTime_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				MaterialCount = _1.ReadInt32();
+				MaterialCount = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (LowFireRefineTime_ == CommonFields.DefaultInts)
 				{
 					LowFireRefineTime_ = CommonFields.TempInts;
-					LowFireRefineTime_.AddEntriesFrom(_1, _repeated_LowFireRefineTime_codec);
+					LowFireRefineTime_.AddEntriesFrom(p1, _repeated_LowFireRefineTime_codec);
 					if (LowFireRefineTime_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -321,7 +321,7 @@ public sealed class ConfigDataRefineDemonOrderRecipeFireInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					LowFireRefineTime_.AddEntriesFrom(_1, _repeated_LowFireRefineTime_codec);
+					LowFireRefineTime_.AddEntriesFrom(p1, _repeated_LowFireRefineTime_codec);
 				}
 				break;
 			case 40u:
@@ -329,7 +329,7 @@ public sealed class ConfigDataRefineDemonOrderRecipeFireInfo : IMessage<ConfigDa
 				if (MediumFireRefineTime_ == CommonFields.DefaultInts)
 				{
 					MediumFireRefineTime_ = CommonFields.TempInts;
-					MediumFireRefineTime_.AddEntriesFrom(_1, _repeated_MediumFireRefineTime_codec);
+					MediumFireRefineTime_.AddEntriesFrom(p1, _repeated_MediumFireRefineTime_codec);
 					if (MediumFireRefineTime_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -341,7 +341,7 @@ public sealed class ConfigDataRefineDemonOrderRecipeFireInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					MediumFireRefineTime_.AddEntriesFrom(_1, _repeated_MediumFireRefineTime_codec);
+					MediumFireRefineTime_.AddEntriesFrom(p1, _repeated_MediumFireRefineTime_codec);
 				}
 				break;
 			case 48u:
@@ -349,7 +349,7 @@ public sealed class ConfigDataRefineDemonOrderRecipeFireInfo : IMessage<ConfigDa
 				if (HighFireRefineTime_ == CommonFields.DefaultInts)
 				{
 					HighFireRefineTime_ = CommonFields.TempInts;
-					HighFireRefineTime_.AddEntriesFrom(_1, _repeated_HighFireRefineTime_codec);
+					HighFireRefineTime_.AddEntriesFrom(p1, _repeated_HighFireRefineTime_codec);
 					if (HighFireRefineTime_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -361,7 +361,7 @@ public sealed class ConfigDataRefineDemonOrderRecipeFireInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					HighFireRefineTime_.AddEntriesFrom(_1, _repeated_HighFireRefineTime_codec);
+					HighFireRefineTime_.AddEntriesFrom(p1, _repeated_HighFireRefineTime_codec);
 				}
 				break;
 			}

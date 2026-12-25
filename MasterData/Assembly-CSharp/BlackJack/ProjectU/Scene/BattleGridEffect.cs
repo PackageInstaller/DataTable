@@ -16,24 +16,24 @@ public class BattleGridEffect : BattleGridBase
 
 	public override Vector3 Offset => new Vector3(0f, 0.01f, 0f);
 
-	public void InitializePrefab(GameObject _1, string _1)
+	public void InitializePrefab(GameObject p1, string p2)
 	{
-		if (!m_prefabs.ContainsKey(_1))
+		if (!m_prefabs.ContainsKey(p2))
 		{
-			m_prefabs.set_Item(_1, _1);
+			m_prefabs.set_Item(p2, p1);
 		}
 	}
 
-	public void InitializePosition(Vector3 _1)
+	public void InitializePosition(Vector3 p1)
 	{
-		m_position = _1;
+		m_position = p1;
 	}
 
-	public void SetParent(Transform _1)
+	public void SetParent(Transform p1)
 	{
 		foreach (KeyValuePair<string, Transform> transform in m_transforms)
 		{
-			transform.Value.SetParent(_1, worldPositionStays: false);
+			transform.Value.SetParent(p1, worldPositionStays: false);
 		}
 	}
 
@@ -60,33 +60,33 @@ public class BattleGridEffect : BattleGridBase
 		base.Dispose();
 	}
 
-	public void Show(string _1, Mesh _1 = null, float _1 = 0f)
+	public void Show(string p1, Mesh p2 = null, float p3 = 0f)
 	{
-		if (_1 == null || m_transforms.ContainsKey(_1))
+		if (p1 == null || m_transforms.ContainsKey(p1))
 		{
 			return;
 		}
-		if (m_prefabs.TryGetValue(_1, out var value))
+		if (m_prefabs.TryGetValue(p1, out var value))
 		{
-			m_transforms.set_Item(_1, EZ_PoolManager.Spawn(value.transform, m_position + Offset, Quaternion.identity));
-			m_transforms.get_Item(_1).gameObject.SetActive(value: false);
+			m_transforms.set_Item(p1, EZ_PoolManager.Spawn(value.transform, m_position + Offset, Quaternion.identity));
+			m_transforms.get_Item(p1).gameObject.SetActive(value: false);
 		}
-		if (_1 != null && m_transforms.get_Item(_1) != null)
+		if (p2 != null && m_transforms.get_Item(p1) != null)
 		{
-			UpdateMesh(m_transforms.get_Item(_1), _1);
+			UpdateMesh(m_transforms.get_Item(p1), p2);
 		}
 		int rotation = Rotation;
 		Action action = () =>
 		{
-			if (m_transforms.TryGetValue(_1, out var value2))
+			if (m_transforms.TryGetValue(p1, out var value2))
 			{
-				value2.SetActiveSafely(_1: true);
+				value2.SetActiveSafely(p2: true);
 				value2.rotation = Quaternion.Euler(new Vector3(0f, rotation, 0f));
 			}
 		};
-		if ((double)_1 > 0.001 && Singleton<BattleManager>.Instance != null)
+		if ((double)p3 > 0.001 && Singleton<BattleManager>.Instance != null)
 		{
-			Singleton<TimerManager>.Instance.Start(_1, action);
+			Singleton<TimerManager>.Instance.Start(p3, action);
 		}
 		else
 		{
@@ -94,31 +94,31 @@ public class BattleGridEffect : BattleGridBase
 		}
 	}
 
-	public void Hide(string _1, float _1 = 0f)
+	public void Hide(string p1, float p2 = 0f)
 	{
-		if (_1 != null && m_transforms.TryGetValue(_1, out var value))
+		if (p1 != null && m_transforms.TryGetValue(p1, out var value))
 		{
 			EZ_PoolManager.Despawn(value);
-			m_transforms.Remove(_1);
+			m_transforms.Remove(p1);
 		}
 	}
 
-	private void GetPhysicsGroundPosition(Transform _1)
+	private void GetPhysicsGroundPosition(Transform p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.position = SceneUtility.GetPhysicsGroundPosition(_1.position) + Offset;
+			p1.position = SceneUtility.GetPhysicsGroundPosition(p1.position) + Offset;
 		}
 	}
 
-	private void UpdateMesh(Transform _1, Mesh _1)
+	private void UpdateMesh(Transform p1, Mesh p2)
 	{
-		ParticleSystemRenderer[] componentsInChildren = _1.GetComponentsInChildren<ParticleSystemRenderer>();
+		ParticleSystemRenderer[] componentsInChildren = p1.GetComponentsInChildren<ParticleSystemRenderer>();
 		foreach (ParticleSystemRenderer particleSystemRenderer in componentsInChildren)
 		{
 			if (particleSystemRenderer.gameObject.name.StartsWith("plane_"))
 			{
-				particleSystemRenderer.mesh = _1;
+				particleSystemRenderer.mesh = p2;
 			}
 		}
 	}

@@ -6,9 +6,9 @@ public class CharAssistUint
 
 	public ControllerId m_controllerId;
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is CharAssistUint charAssistUint))
+		if (!(p1 is CharAssistUint charAssistUint))
 		{
 			return false;
 		}

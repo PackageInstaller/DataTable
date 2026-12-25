@@ -23,20 +23,20 @@ public class GuildBattleReportPastItemController : ScrollItemBaseUIController
 		m_dateTimeTxt = transform.Find("TopTitleGroup/DateText").GetComponent<Text>();
 	}
 
-	public void UpdateView(GuildBattleSeasonRecord _1, Action<string> _1)
+	public void UpdateView(GuildBattleSeasonRecord p1, Action<string> p2)
 	{
-		int num = ((_1 != null && _1.GuildInfos != null) ? _1.GuildInfos.Count : 0);
+		int num = ((p1 != null && p1.GuildInfos != null) ? p1.GuildInfos.Count : 0);
 		for (int i = 0; i < num && i < m_items.Count; i++)
 		{
-			m_items.get_Item(i).SetActiveSafely(_1: true);
-			m_items.get_Item(i).UpdateView(i + 1, _1.GuildInfos.get_Item(i), _1);
+			m_items.get_Item(i).SetActiveSafely(p2: true);
+			m_items.get_Item(i).UpdateView(i + 1, p1.GuildInfos.get_Item(i), p2);
 		}
 		for (int j = num; j < m_items.Count; j++)
 		{
-			m_items.get_Item(j).SetActiveSafely(_1: false);
+			m_items.get_Item(j).SetActiveSafely(p2: false);
 		}
-		DateTime dateTime = ((_1 != null) ? new DateTime(_1.SeasonStartDate) : DateTime.Now);
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuilBattleSeasonRankDate);
+		DateTime dateTime = ((p1 != null) ? new DateTime(p1.SeasonStartDate) : DateTime.Now);
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuilBattleSeasonRankDate);
 		m_dateTimeTxt.text = string.Format(format, dateTime.ToString("yyyy"), dateTime.ToString("MM"), dateTime.ToString("dd"));
 	}
 }

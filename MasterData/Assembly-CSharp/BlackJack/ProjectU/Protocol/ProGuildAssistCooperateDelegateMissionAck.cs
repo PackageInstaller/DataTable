@@ -88,14 +88,14 @@ public sealed class ProGuildAssistCooperateDelegateMissionAck : IMessage<ProGuil
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildAssistCooperateDelegateMissionAck(ProGuildAssistCooperateDelegateMissionAck _1)
+	public ProGuildAssistCooperateDelegateMissionAck(ProGuildAssistCooperateDelegateMissionAck p1)
 		: this()
 	{
-		MomentSeq_ = _1.MomentSeq_;
-		DelegateMissionId_ = _1.DelegateMissionId_;
-		AssistCharId_ = _1.AssistCharId_;
-		Rewards_ = _1.Rewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MomentSeq_ = p1.MomentSeq_;
+		DelegateMissionId_ = p1.DelegateMissionId_;
+		AssistCharId_ = p1.AssistCharId_;
+		Rewards_ = p1.Rewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProGuildAssistCooperateDelegateMissionAck : IMessage<ProGuil
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildAssistCooperateDelegateMissionAck);
+		return Equals(p1 as ProGuildAssistCooperateDelegateMissionAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildAssistCooperateDelegateMissionAck _1)
+	public bool Equals(ProGuildAssistCooperateDelegateMissionAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MomentSeq != _1.MomentSeq)
+		if (MomentSeq != p1.MomentSeq)
 		{
 			return false;
 		}
-		if (DelegateMissionId != _1.DelegateMissionId)
+		if (DelegateMissionId != p1.DelegateMissionId)
 		{
 			return false;
 		}
-		if (AssistCharId != _1.AssistCharId)
+		if (AssistCharId != p1.AssistCharId)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProGuildAssistCooperateDelegateMissionAck : IMessage<ProGuil
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MomentSeq != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(MomentSeq);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(MomentSeq);
 		}
 		if (DelegateMissionId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(DelegateMissionId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(DelegateMissionId);
 		}
 		if (AssistCharId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(AssistCharId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(AssistCharId);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,49 +220,49 @@ public sealed class ProGuildAssistCooperateDelegateMissionAck : IMessage<ProGuil
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildAssistCooperateDelegateMissionAck _1)
+	public void MergeFrom(ProGuildAssistCooperateDelegateMissionAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.MomentSeq != 0L)
+			if (p1.MomentSeq != 0L)
 			{
-				MomentSeq = _1.MomentSeq;
+				MomentSeq = p1.MomentSeq;
 			}
-			if (_1.DelegateMissionId != 0)
+			if (p1.DelegateMissionId != 0)
 			{
-				DelegateMissionId = _1.DelegateMissionId;
+				DelegateMissionId = p1.DelegateMissionId;
 			}
-			if (_1.AssistCharId != 0)
+			if (p1.AssistCharId != 0)
 			{
-				AssistCharId = _1.AssistCharId;
+				AssistCharId = p1.AssistCharId;
 			}
-			Rewards_.Add(_1.Rewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Rewards_.Add(p1.Rewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				MomentSeq = _1.ReadUInt64();
+				MomentSeq = p1.ReadUInt64();
 				break;
 			case 16u:
-				DelegateMissionId = _1.ReadInt32();
+				DelegateMissionId = p1.ReadInt32();
 				break;
 			case 24u:
-				AssistCharId = _1.ReadInt32();
+				AssistCharId = p1.ReadInt32();
 				break;
 			case 34u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			}
 		}

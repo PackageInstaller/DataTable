@@ -7,6 +7,6 @@ public class GuideConditionGuideGroupNotFinished : GuideCondition
 {
 	protected override bool OnCheck()
 	{
-		return !Singleton<GuideManager>.Instance.CheckStepGroupComplete(GetParam<int>(0), _1: false);
+		return !Singleton<GuideManager>.Instance.CheckStepGroupComplete(GetParam<int>(0), p2: false);
 	}
 }

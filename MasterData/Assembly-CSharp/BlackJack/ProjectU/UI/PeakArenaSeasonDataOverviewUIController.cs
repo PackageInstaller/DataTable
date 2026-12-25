@@ -74,13 +74,13 @@ public class PeakArenaSeasonDataOverviewUIController : UIControllerBase
 		}
 	}
 
-	public void ShowUI(int _1)
+	public void ShowUI(int p1)
 	{
-		m_currentSeasonId = _1;
-		PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo = GameStaticVar.gamePlayer._0024hXD(_1);
+		m_currentSeasonId = p1;
+		PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo = GameStaticVar.gamePlayer._0024jYD(p1);
 		ConfigDataPeakArenaSeasonInfo configDataPeakArenaSeasonInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaSeasonInfo(m_currentSeasonId);
-		string text = string.Format(StringTableId.StringTableId_PeakArenaSeasonNumber.GetString(), UIUtility.GetChineseNumbers(configDataPeakArenaSeasonInfo.PlayOffSeasonNum));
-		m_seasonTitle.SetTextSafely(text);
+		string p2 = string.Format(StringTableId.StringTableId_PeakArenaSeasonNumber.GetString(), UIUtility.GetChineseNumbers(configDataPeakArenaSeasonInfo.PlayOffSeasonNum));
+		m_seasonTitle.SetTextSafely(p2);
 		if (peakArenaPlayerSeasonInfo == null || peakArenaPlayerSeasonInfo.CharInfos.Count == 0)
 		{
 			m_topHeroCtrls.ForEach((SeasonTopHeroItemUIController seasonTopHeroItemUIController) =>
@@ -93,9 +93,9 @@ public class PeakArenaSeasonDataOverviewUIController : UIControllerBase
 			m_winStreakMaxState.SetToUIStateExtra("None");
 			return;
 		}
-		List<PeakArenaCharacterSeasonInfo> source = (from peakArenaCharacterSeasonInfo2 in peakArenaPlayerSeasonInfo.CharInfos.Values
-			orderby peakArenaCharacterSeasonInfo2._0024ZJb(PeakArenaStaticsQueryType.Statistic_BattleTotal), peakArenaCharacterSeasonInfo2._0024ZJb(PeakArenaStaticsQueryType.Statistic_WinTotal), peakArenaCharacterSeasonInfo2.CharId descending
-			select peakArenaCharacterSeasonInfo2).ToList();
+		List<PeakArenaCharacterSeasonInfo> source = (from peakArenaCharacterSeasonInfo in peakArenaPlayerSeasonInfo.CharInfos.Values
+			orderby peakArenaCharacterSeasonInfo._0024FKb(PeakArenaStaticsQueryType.Statistic_BattleTotal), peakArenaCharacterSeasonInfo._0024FKb(PeakArenaStaticsQueryType.Statistic_WinTotal), peakArenaCharacterSeasonInfo.CharId descending
+			select peakArenaCharacterSeasonInfo).ToList();
 		PeakArenaCharacterSeasonInfo seed = new PeakArenaCharacterSeasonInfo();
 		for (int num = 0; num < m_topStaticType.Length; num++)
 		{
@@ -104,8 +104,8 @@ public class PeakArenaSeasonDataOverviewUIController : UIControllerBase
 				break;
 			}
 			PeakArenaStaticsQueryType staticType = m_topStaticType[num];
-			PeakArenaCharacterSeasonInfo peakArenaCharacterSeasonInfo = source.Aggregate(seed, (PeakArenaCharacterSeasonInfo peakArenaCharacterSeasonInfo2, PeakArenaCharacterSeasonInfo peakArenaCharacterSeasonInfo3) => (peakArenaCharacterSeasonInfo2._0024ZJb(staticType) <= peakArenaCharacterSeasonInfo3._0024ZJb(staticType)) ? peakArenaCharacterSeasonInfo3 : peakArenaCharacterSeasonInfo2);
-			m_topHeroCtrls.get_Item(num).UpdateInfo(peakArenaCharacterSeasonInfo, staticType);
+			PeakArenaCharacterSeasonInfo p3 = source.Aggregate(seed, (PeakArenaCharacterSeasonInfo peakArenaCharacterSeasonInfo, PeakArenaCharacterSeasonInfo peakArenaCharacterSeasonInfo2) => (peakArenaCharacterSeasonInfo._0024FKb(staticType) <= peakArenaCharacterSeasonInfo2._0024FKb(staticType)) ? peakArenaCharacterSeasonInfo2 : peakArenaCharacterSeasonInfo);
+			m_topHeroCtrls.get_Item(num).UpdateInfo(p3, staticType);
 		}
 		m_battleTimes.SetTextSafely(peakArenaPlayerSeasonInfo.TotalBattles);
 		float num2 = ((peakArenaPlayerSeasonInfo.TotalBattles > 0) ? (1f * (float)peakArenaPlayerSeasonInfo.Wins / (float)peakArenaPlayerSeasonInfo.TotalBattles) : 0f);
@@ -118,8 +118,8 @@ public class PeakArenaSeasonDataOverviewUIController : UIControllerBase
 		m_winStreakMaxState.SetToUIStateExtra("Common");
 	}
 
-	private void OnHeroItemClick(int _1)
+	private void OnHeroItemClick(int p1)
 	{
-		SeasonHeroDataDetailUITask.StartUITask(m_currentSeasonId, _1);
+		SeasonHeroDataDetailUITask.StartUITask(m_currentSeasonId, p1);
 	}
 }

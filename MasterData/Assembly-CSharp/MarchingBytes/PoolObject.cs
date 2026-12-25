@@ -11,11 +11,11 @@ public class PoolObject : MonoBehaviour
 
 	public event Action<int> EventOnScrollCellIndex;
 
-	public void ScrollCellIndex(int _1)
+	public void ScrollCellIndex(int p1)
 	{
 		if (EventOnScrollCellIndex != null)
 		{
-			EventOnScrollCellIndex(_1);
+			EventOnScrollCellIndex(p1);
 		}
 	}
 }

@@ -89,17 +89,17 @@ public class GmBagUIController : UIControllerBase
 		SetButtonClickListener("m_addItemBtn", OnAddItemBtnClick);
 	}
 
-	private void OnClearAllBtnClick(UIControllerBase _1)
+	private void OnClearAllBtnClick(UIControllerBase p1)
 	{
 		StartCoroutine(ClearAllBag());
 	}
 
-	private void OnAddAllBtnClick(UIControllerBase _1)
+	private void OnAddAllBtnClick(UIControllerBase p1)
 	{
 		StartCoroutine(AddAll());
 	}
 
-	private void OnAddItemBtnClick(UIControllerBase _1)
+	private void OnAddItemBtnClick(UIControllerBase p1)
 	{
 		StartCoroutine(AddItem());
 	}
@@ -108,7 +108,7 @@ public class GmBagUIController : UIControllerBase
 	{
 		yield return new WaitForSeconds(0.1f);
 		TipWindowUITask.ShowTipWindow("操作成功,1秒后重新登录");
-		CommandLineModuleNet.GMCmd.SendGMCmdReq("ClearBagByType", delegate
+		CommandLineModuleNet.GMCmd.SendGMCmdReq("ClearBagByType", (int p1) =>
 		{
 			Relogin();
 		});
@@ -145,7 +145,7 @@ public class GmBagUIController : UIControllerBase
 			TipWindowUITask.ShowTipWindow("物品数量非法，请重新输入");
 			yield break;
 		}
-		ItemType key = m_itemType2ItemNameList.FirstOrDefault((KeyValuePair<ItemType, string> keyValuePair) => keyValuePair.Value == m_itemTypeDropdown.captionText.text).Key;
+		ItemType key = m_itemType2ItemNameList.FirstOrDefault((KeyValuePair<ItemType, string> p1) => p1.Value == m_itemTypeDropdown.captionText.text).Key;
 		TipWindowUITask.ShowTipWindow("操作成功,10秒后重新登录");
 		foreach (KeyValuePair<int, ConfigDataItemInfo> item in ConfigDataLoader.Instance.GetAllConfigDataItemInfo())
 		{
@@ -154,13 +154,13 @@ public class GmBagUIController : UIControllerBase
 			{
 				if (!item.Value.Stackable)
 				{
-					CommandLineModuleNet.GMCmd.BuildGMCmd($"AddItem {(int)key} {key2} {1}", delegate
+					CommandLineModuleNet.GMCmd.BuildGMCmd($"AddItem {(int)key} {key2} {1}", (int p1) =>
 					{
 					});
 				}
 				else
 				{
-					CommandLineModuleNet.GMCmd.BuildGMCmd($"AddItem {(int)key} {key2} {result}", delegate
+					CommandLineModuleNet.GMCmd.BuildGMCmd($"AddItem {(int)key} {key2} {result}", (int p1) =>
 					{
 					});
 				}
@@ -182,15 +182,15 @@ public class GmBagUIController : UIControllerBase
 		SetDropdownCaption(m_itemTypeDropdown);
 	}
 
-	private void SetDropdownCaption(Dropdown _1)
+	private void SetDropdownCaption(Dropdown p1)
 	{
-		_1.captionText.text = _1.options.get_Item(0).text;
-		_1.value = -1;
+		p1.captionText.text = p1.options.get_Item(0).text;
+		p1.value = -1;
 	}
 
-	private bool IsExistBag(ItemType _1)
+	private bool IsExistBag(ItemType p1)
 	{
-		return m_itemType2ItemNameList.ContainsKey(_1);
+		return m_itemType2ItemNameList.ContainsKey(p1);
 	}
 
 	private void Relogin()

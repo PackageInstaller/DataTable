@@ -22,16 +22,16 @@ public class PlayTalkMorphBehaviour : TimelineBehaviourEx
 		}
 	}
 
-	public override void OnBehaviourPlay(Playable _1, FrameData _1)
+	public override void OnBehaviourPlay(Playable p1, FrameData p2)
 	{
 		PlayTalkMorphClip playTalkMorphClip = m_clip as PlayTalkMorphClip;
 		if (ctrl != null && playTalkMorphClip != null)
 		{
-			ctrl.StartTalk(_1: true, !playTalkMorphClip.useSound, playTalkMorphClip.RTPCKey);
+			ctrl.StartTalk(p1: true, !playTalkMorphClip.useSound, playTalkMorphClip.RTPCKey);
 		}
 	}
 
-	public override void OnBehaviourPause(Playable _1, FrameData _1)
+	public override void OnBehaviourPause(Playable p1, FrameData p2)
 	{
 		if (ctrl != null)
 		{

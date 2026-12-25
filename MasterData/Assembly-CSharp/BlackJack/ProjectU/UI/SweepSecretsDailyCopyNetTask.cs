@@ -18,11 +18,11 @@ public class SweepSecretsDailyCopyNetTask : ProjectUNetWorkTansactionTask
 
 	public SecretsDailyCopyFinishedInterfaceInfo info => m_info;
 
-	public SweepSecretsDailyCopyNetTask(SecretsCopyType _1, int _1, bool _1)
+	public SweepSecretsDailyCopyNetTask(SecretsCopyType p1, int p2, bool p3)
 	{
-		m_copyType = _1;
-		m_id = _1;
-		m_useSweepItem = _1;
+		m_copyType = p1;
+		m_id = p2;
+		m_useSweepItem = p3;
 		m_autoRetry = false;
 	}
 
@@ -54,10 +54,10 @@ public class SweepSecretsDailyCopyNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnSecretsDailyCopySweepAck(int _1, SecretsDailyCopyFinishedInterfaceInfo _1)
+	private void OnSecretsDailyCopySweepAck(int p1, SecretsDailyCopyFinishedInterfaceInfo p2)
 	{
-		m_result = _1;
-		m_info = _1;
+		m_result = p1;
+		m_info = p2;
 		OnTransactionComplete();
 	}
 }

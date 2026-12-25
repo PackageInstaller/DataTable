@@ -107,7 +107,7 @@ public sealed class ConfigDataHomeTravelCityDailyEventInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameLoc);
+	public string Name => ConfigDataUtils._0024Shb(NameLoc);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHomeTravelCityDailyEventInfo()
@@ -115,15 +115,15 @@ public sealed class ConfigDataHomeTravelCityDailyEventInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHomeTravelCityDailyEventInfo(ConfigDataHomeTravelCityDailyEventInfo _1)
+	public ConfigDataHomeTravelCityDailyEventInfo(ConfigDataHomeTravelCityDailyEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CityId_ = _1.CityId_;
-		Week_ = _1.Week_;
-		DailyEvent_ = _1.DailyEvent_;
-		NameLoc_ = _1.NameLoc_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CityId_ = p1.CityId_;
+		Week_ = p1.Week_;
+		DailyEvent_ = p1.DailyEvent_;
+		NameLoc_ = p1.NameLoc_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,43 +133,43 @@ public sealed class ConfigDataHomeTravelCityDailyEventInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHomeTravelCityDailyEventInfo);
+		return Equals(p1 as ConfigDataHomeTravelCityDailyEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHomeTravelCityDailyEventInfo _1)
+	public bool Equals(ConfigDataHomeTravelCityDailyEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CityId != _1.CityId)
+		if (CityId != p1.CityId)
 		{
 			return false;
 		}
-		if (Week != _1.Week)
+		if (Week != p1.Week)
 		{
 			return false;
 		}
-		if (DailyEvent != _1.DailyEvent)
+		if (DailyEvent != p1.DailyEvent)
 		{
 			return false;
 		}
-		if (NameLoc != _1.NameLoc)
+		if (NameLoc != p1.NameLoc)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -210,36 +210,36 @@ public sealed class ConfigDataHomeTravelCityDailyEventInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CityId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CityId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CityId);
 		}
 		if (Week != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Week);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Week);
 		}
 		if (DailyEvent != HomeTravelEventType.HomeTravelEventType_None)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)DailyEvent);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)DailyEvent);
 		}
 		if (NameLoc.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(NameLoc);
+			p1.WriteRawTag(50);
+			p1.WriteString(NameLoc);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -275,59 +275,59 @@ public sealed class ConfigDataHomeTravelCityDailyEventInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHomeTravelCityDailyEventInfo _1)
+	public void MergeFrom(ConfigDataHomeTravelCityDailyEventInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.CityId != 0)
+			if (p1.CityId != 0)
 			{
-				CityId = _1.CityId;
+				CityId = p1.CityId;
 			}
-			if (_1.Week != 0)
+			if (p1.Week != 0)
 			{
-				Week = _1.Week;
+				Week = p1.Week;
 			}
-			if (_1.DailyEvent != HomeTravelEventType.HomeTravelEventType_None)
+			if (p1.DailyEvent != HomeTravelEventType.HomeTravelEventType_None)
 			{
-				DailyEvent = _1.DailyEvent;
+				DailyEvent = p1.DailyEvent;
 			}
-			if (_1.NameLoc.Length != 0)
+			if (p1.NameLoc.Length != 0)
 			{
-				NameLoc = _1.NameLoc;
+				NameLoc = p1.NameLoc;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CityId = _1.ReadInt32();
+				CityId = p1.ReadInt32();
 				break;
 			case 32u:
-				Week = _1.ReadInt32();
+				Week = p1.ReadInt32();
 				break;
 			case 40u:
-				DailyEvent_ = (HomeTravelEventType)_1.ReadEnum();
+				DailyEvent_ = (HomeTravelEventType)p1.ReadEnum();
 				break;
 			case 50u:
-				NameLoc = string.Intern(_1.ReadString());
+				NameLoc = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -18,14 +18,14 @@ public class JiuRuProDifficultyAdjustUIController : UIControllerBase
 	[AutoBind("./BlackBGButton", AutoBindAttribute.InitState.Active, false)]
 	public ButtonEx m_backButton;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void ShowPanel(int _1, int _1)
+	public void ShowPanel(int p1, int p2)
 	{
-		m_curLevelText.SetTextSafely(_1);
-		m_preLevelText.SetTextSafely(_1);
+		m_curLevelText.SetTextSafely(p2);
+		m_preLevelText.SetTextSafely(p1);
 	}
 }

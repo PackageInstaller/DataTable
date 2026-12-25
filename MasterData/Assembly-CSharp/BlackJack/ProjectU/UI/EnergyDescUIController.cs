@@ -43,7 +43,7 @@ public class EnergyDescUIController : UIControllerBase
 		SetButtonClickListener("CloseBtn", OnCloseBtnClick);
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		if (EventOnClose != null)
 		{
@@ -61,18 +61,18 @@ public class EnergyDescUIController : UIControllerBase
 		while (true)
 		{
 			GamePlayer gamePlayer = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer;
-			DateTime dateTime = gamePlayer._0024NTd();
-			DateTime dateTime2 = gamePlayer._0024yID();
-			int num = gamePlayer._0024YiD();
-			int num2 = gamePlayer._0024aID();
+			DateTime dateTime = gamePlayer._0024PUd();
+			DateTime dateTime2 = gamePlayer._0024akD();
+			int num = gamePlayer._0024AJD();
+			int num2 = gamePlayer._0024cJD();
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_EnergyRegainTimeInterval);
 			int num3 = Math.Max(num2 - num - 1, 0);
 			DateTime dateTime3 = dateTime2.AddSeconds(configDataConfigableConstInt * num3);
 			NowTime.text = UIUtility.DateTimeHoursString(dateTime);
 			RecoverTime.text = ((dateTime2 > dateTime && num < num2) ? UIUtility.TimeSpanToStringDay2(dateTime2 - dateTime) : "00:00:00");
 			AllRecoverTime.text = ((dateTime3 > dateTime && num < num2) ? UIUtility.TimeSpanToStringDay2(dateTime3 - dateTime) : "00:00:00");
-			string text = $"{gamePlayer._0024ziD()}/{gamePlayer._0024AID()}";
-			m_foodBoxEnergyText.SetTextSafely(text);
+			string p = $"{gamePlayer._0024bJD()}/{gamePlayer._0024CJD()}";
+			m_foodBoxEnergyText.SetTextSafely(p);
 			yield return new WaitForSeconds(1f);
 		}
 	}
@@ -89,7 +89,7 @@ public class EnergyDescUIController : UIControllerBase
 
 	public UIProcess CreateUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(StateCtrl, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(StateCtrl, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 }

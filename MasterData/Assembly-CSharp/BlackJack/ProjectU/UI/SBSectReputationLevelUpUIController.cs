@@ -38,16 +38,16 @@ public class SBSectReputationLevelUpUIController : UIControllerBase
 		m_unlockPool.Setup(m_unlockItem.gameObject, m_unlockParent.gameObject);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanelInfo(int _1)
+	public void UpdatePanelInfo(int p1)
 	{
-		SBSectHomeUIUtil.GetReputationInfo(out var _2, out var _, out var _);
-		SBSectHomeUIUtil.UpdateReputationIconInfo(m_level1Parent, _1);
-		SBSectHomeUIUtil.UpdateReputationIconInfo(m_level2Parent, _2);
+		SBSectHomeUIUtil.GetReputationInfo(out var p2, out var _, out var _);
+		SBSectHomeUIUtil.UpdateReputationIconInfo(m_level1Parent, p1);
+		SBSectHomeUIUtil.UpdateReputationIconInfo(m_level2Parent, p2);
 		List<ConfigDataSBSectReputationInfo> list = new List<ConfigDataSBSectReputationInfo>();
 		ConfigDataSelfBuildSectSeasonInfo curSeasonConfig = SBSectHomeUIUtil.GetCurSeasonConfig();
 		if (curSeasonConfig != null)
@@ -57,7 +57,7 @@ public class SBSectReputationLevelUpUIController : UIControllerBase
 			{
 				foreach (KeyValuePair<int, ConfigDataSBSectReputationInfo> item in sBSectReputationSeasonInfo.ReputationLevelInfoMap)
 				{
-					if (item.Value.Level > _1 && item.Value.Level <= _2 && item.Value.UnlockFunction.Count > 0)
+					if (item.Value.Level > p1 && item.Value.Level <= p2 && item.Value.UnlockFunction.Count > 0)
 					{
 						list.Add(item.Value);
 					}
@@ -68,7 +68,7 @@ public class SBSectReputationLevelUpUIController : UIControllerBase
 		m_unlockPool.Deactive();
 		for (int num = 0; num < list.Count; num++)
 		{
-			m_unlockPool.Allocate(out var _).transform.Find("TextUnlock").GetComponent<Text>().text = ConfigDataUtils._0024MGb(list.get_Item(num).UnlockDescStrKey);
+			m_unlockPool.Allocate(out var _).transform.Find("TextUnlock").GetComponent<Text>().text = ConfigDataUtils._0024Shb(list.get_Item(num).UnlockDescStrKey);
 		}
 		m_unlockParent.SetActiveSafely(list.Count > 0);
 	}

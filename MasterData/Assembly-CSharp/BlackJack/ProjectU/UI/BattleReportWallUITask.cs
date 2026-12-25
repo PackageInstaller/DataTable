@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BattleReportWallUITask(string _1) : UITask(_1)
+public class BattleReportWallUITask(string p1) : UITask(p1)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -65,38 +65,38 @@ public class BattleReportWallUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null, Action<bool> p3 = null)
 	{
-		StartUITaskByIntent(new UIIntentReturnable(_1, TaskName), _1, _1);
+		StartUITaskByIntent(new UIIntentReturnable(p1, TaskName), p2, p3);
 	}
 
-	public static void StartUITaskByIntent(UIIntent _1, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITaskByIntent(UIIntent p1, Action<bool> p2 = null, Action<bool> p3 = null)
 	{
 		if (!BattleReportWallUtil.IsBattleReportOpen())
 		{
 			Debug.LogError("BattleReportWallUITask.StartUITask BattleReportWallUITask is not running");
 		}
-		UIManager.Instance.StartUITaskWithPrepare(_1, _1, _1: true, _1);
+		UIManager.Instance.StartUITaskWithPrepare(p1, p2, p3: true, p3);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentCustom && _1 != null)
+		if (p1 is UIIntentCustom && p2 != null)
 		{
-			SendBattleReportWallReq(_1);
+			SendBattleReportWallReq(p2);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -155,24 +155,24 @@ public class BattleReportWallUITask(string _1) : UITask(_1)
 			{
 				m_dailyTabDateList.Add(dailyReport.DayTime);
 			}
-			m_dailyTabDateList.Sort((DateTime dateTime2, DateTime dateTime) => (int)(dateTime - dateTime2).TotalSeconds);
+			m_dailyTabDateList.Sort((DateTime p1, DateTime p2) => (int)(p2 - p1).TotalSeconds);
 			m_curDailyTabDate = ((m_dailyTabDateList.Count > 0) ? m_dailyTabDateList.get_Item(0) : DateTime.Now);
 		}
 		if (m_currMode == "WeeklyReportMode")
 		{
 			m_peakArenaReportList = m_weeklyReportList;
-			m_peakArenaReportList.Sort((BattleReportWallShowInfo battleReportWallShowInfo, BattleReportWallShowInfo battleReportWallShowInfo2) =>
+			m_peakArenaReportList.Sort((BattleReportWallShowInfo p1, BattleReportWallShowInfo p2) =>
 			{
-				long weeklyReportSortFactor = GetWeeklyReportSortFactor(battleReportWallShowInfo);
-				long weeklyReportSortFactor2 = GetWeeklyReportSortFactor(battleReportWallShowInfo2);
+				long weeklyReportSortFactor = GetWeeklyReportSortFactor(p1);
+				long weeklyReportSortFactor2 = GetWeeklyReportSortFactor(p2);
 				if (weeklyReportSortFactor2 != weeklyReportSortFactor)
 				{
 					return (int)(weeklyReportSortFactor2 - weeklyReportSortFactor);
 				}
-				DateTime dateTime = new DateTime(battleReportWallShowInfo.CreatedTime);
-				return (int)(new DateTime(battleReportWallShowInfo2.CreatedTime) - dateTime).TotalSeconds;
+				DateTime dateTime = new DateTime(p1.CreatedTime);
+				return (int)(new DateTime(p2.CreatedTime) - dateTime).TotalSeconds;
 			});
-			int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallWeeklyMaxShowNumber);
+			int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleReportWallWeeklyMaxShowNumber);
 			if (m_peakArenaReportList.Count > num)
 			{
 				m_peakArenaReportList.RemoveRange(num - 1, m_peakArenaReportList.Count - num);
@@ -197,25 +197,25 @@ public class BattleReportWallUITask(string _1) : UITask(_1)
 			{
 				m_peakArenaReportList.Clear();
 			}
-			m_peakArenaReportList.Sort((BattleReportWallShowInfo battleReportWallShowInfo, BattleReportWallShowInfo battleReportWallShowInfo2) =>
+			m_peakArenaReportList.Sort((BattleReportWallShowInfo p1, BattleReportWallShowInfo p2) =>
 			{
-				DateTime dateTime = new DateTime(battleReportWallShowInfo.CreatedTime);
-				return (int)(new DateTime(battleReportWallShowInfo2.CreatedTime) - dateTime).TotalSeconds;
+				DateTime dateTime = new DateTime(p1.CreatedTime);
+				return (int)(new DateTime(p2.CreatedTime) - dateTime).TotalSeconds;
 			});
 		}
 	}
 
 	protected override void UpdateView()
 	{
-		ulong num = 0uL;
+		ulong p = 0uL;
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			UIIntentCustom obj = m_currIntent as UIIntentCustom;
-			num = obj.GetStructParam<ulong>("reportinsid");
+			p = obj.GetStructParam<ulong>("reportinsid");
 			obj.RemoveParam("reportinsid");
 		}
-		int num2 = ((m_currMode == "WeeklyReportMode") ? 1 : ((m_currMode == "DailyReportMode") ? 2 : 3));
-		m_mainCtrl.UpdatePanel(m_peakArenaReportList, m_weeklyReportLastUpdateTime, num2, num);
+		int p2 = ((m_currMode == "WeeklyReportMode") ? 1 : ((m_currMode == "DailyReportMode") ? 2 : 3));
+		m_mainCtrl.UpdatePanel(m_peakArenaReportList, m_weeklyReportLastUpdateTime, p2, p);
 		if (m_currMode == "DailyReportMode")
 		{
 			m_mainCtrl.UpdateDailyTabPanel(m_dailyTabDateList, m_curDailyTabDate);
@@ -223,29 +223,29 @@ public class BattleReportWallUITask(string _1) : UITask(_1)
 		BattleReportWallUtil.SetBattleReportView(m_weeklyReportLastUpdateTime);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true, m_peakArenaReportList.Count));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true, m_peakArenaReportList.Count));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BattleReportWallUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
-				Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnRedPointChg);
+				Singleton<EventManager>.Instance._0024bOb(EventID.WorldMap_OnRedPointChg);
 				Pause();
 			}
 		});
 	}
 
-	private void OnPlayBackButtonClick(BattleReportWallShowInfo _1)
+	private void OnPlayBackButtonClick(BattleReportWallShowInfo p1)
 	{
 		Debug.Log("BattleReportWallUITask.OnPlayBackButtonClick");
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildArenaBattleShared), () =>
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildArenaBattleShared), () =>
 		{
-			BattleReportWallBattleInfoNetTask netTask = new BattleReportWallBattleInfoNetTask(_1.InstanceId);
+			BattleReportWallBattleInfoNetTask netTask = new BattleReportWallBattleInfoNetTask(p1.InstanceId);
 			netTask.EventOnStop += (Task task) =>
 			{
 				BattleReportWallBattleInfoNetTask battleReportWallBattleInfoNetTask = task as BattleReportWallBattleInfoNetTask;
@@ -253,38 +253,38 @@ public class BattleReportWallUITask(string _1) : UITask(_1)
 				{
 					PeakArenaBattleReport reportInfo = battleReportWallBattleInfoNetTask.ReportInfo;
 					AmendReportInfo(reportInfo);
-					m_playerContext.GamePlayer._0024svd(netTask.LevelDanmaku);
-					PeakArenaUtils.PlayBackReport(reportInfo, PeakArenaBattleReportPlaybackSource.BattleReportWall, false);
+					m_playerContext.GamePlayer._0024uwd(netTask.LevelDanmaku);
+					PeakArenaUtils.PlayBackReport(reportInfo, PeakArenaBattleReportPlaybackSource.BattleReportWall, p3: false);
 				}
 			};
 			netTask.Start();
 		}, null);
 	}
 
-	private void OnDateTimeItemButtonClick(DateTime _1)
+	private void OnDateTimeItemButtonClick(DateTime p1)
 	{
 		Debug.Log("BattleReportWallUITask.OnDateTimeItemButtonClick");
-		m_curDailyTabDate = _1;
+		m_curDailyTabDate = p1;
 		EnablePipelineStateMask(PipeLineStateMaskType.ChangeDailyDate);
 		StartUpdatePipeLine();
 	}
 
-	private void OnLikeButtonClick(BattleReportWallShowInfo _1)
+	private void OnLikeButtonClick(BattleReportWallShowInfo p1)
 	{
 		Debug.Log("BattleReportWallUITask.OnLikeButtonClick");
-		BattleReportWallLikeNetTask battleReportWallLikeNetTask = new BattleReportWallLikeNetTask(_1.InstanceId, !_1.IsLike);
+		BattleReportWallLikeNetTask battleReportWallLikeNetTask = new BattleReportWallLikeNetTask(p1.InstanceId, !p1.IsLike);
 		battleReportWallLikeNetTask.EventOnStop += (Task task) =>
 		{
 			if ((task as BattleReportWallLikeNetTask).Result == 0)
 			{
-				_1.IsLike = !_1.IsLike;
-				if (_1.IsLike)
+				p1.IsLike = !p1.IsLike;
+				if (p1.IsLike)
 				{
-					_1.LikeCount++;
+					p1.LikeCount++;
 				}
 				else
 				{
-					_1.LikeCount--;
+					p1.LikeCount--;
 				}
 				m_mainCtrl.RefreshScrollView();
 			}
@@ -292,7 +292,7 @@ public class BattleReportWallUITask(string _1) : UITask(_1)
 		battleReportWallLikeNetTask.Start();
 	}
 
-	private void OnWeeklyButtonClick(UIControllerBase _1)
+	private void OnWeeklyButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BattleReportWallUITask.OnWeeklyButtonClick");
 		if (!(m_currMode == "WeeklyReportMode"))
@@ -302,7 +302,7 @@ public class BattleReportWallUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnDailyButtonClick(UIControllerBase _1)
+	private void OnDailyButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BattleReportWallUITask.OnDailyButtonClick");
 		if (!(m_currMode == "DailyReportMode"))
@@ -312,7 +312,7 @@ public class BattleReportWallUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnSearchButtonClick(UIControllerBase _1)
+	private void OnSearchButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BattleReportWallUITask.OnSearchButtonClick");
 		if (!(m_currMode == "srMode"))
@@ -329,41 +329,41 @@ public class BattleReportWallUITask(string _1) : UITask(_1)
 		StartUpdatePipeLine();
 	}
 
-	private long GetWeeklyReportSortFactor(BattleReportWallShowInfo _1)
+	private long GetWeeklyReportSortFactor(BattleReportWallShowInfo p1)
 	{
-		DateTime dateTime = new DateTime(_1.CreatedTime);
-		return (_1.LikeCount * ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendThumbCoe) + _1.WatchCount * ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendWatchCoe)) * GetDateCoe(dateTime.DayOfWeek);
+		DateTime dateTime = new DateTime(p1.CreatedTime);
+		return (p1.LikeCount * ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendThumbCoe) + p1.WatchCount * ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendWatchCoe)) * GetDateCoe(dateTime.DayOfWeek);
 	}
 
-	private int GetDateCoe(DayOfWeek _1)
+	private int GetDateCoe(DayOfWeek p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
-			DayOfWeek.Monday => ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendMonCoe), 
-			DayOfWeek.Tuesday => ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendTuesCoe), 
-			DayOfWeek.Wednesday => ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendWedCoe), 
-			DayOfWeek.Thursday => ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendThurCoe), 
-			DayOfWeek.Friday => ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendFriCoe), 
-			DayOfWeek.Saturday => ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendSatCoe), 
-			DayOfWeek.Sunday => ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendSunCoe), 
+			DayOfWeek.Monday => ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendMonCoe), 
+			DayOfWeek.Tuesday => ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendTuesCoe), 
+			DayOfWeek.Wednesday => ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendWedCoe), 
+			DayOfWeek.Thursday => ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendThurCoe), 
+			DayOfWeek.Friday => ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendFriCoe), 
+			DayOfWeek.Saturday => ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendSatCoe), 
+			DayOfWeek.Sunday => ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleReportWallRecommendSunCoe), 
 			_ => 0, 
 		};
 	}
 
-	private void AmendReportInfo(PeakArenaBattleReport _1)
+	private void AmendReportInfo(PeakArenaBattleReport p1)
 	{
-		PeakArenaPlayerSimpleInfo attackerInfo = _1.ReportInfo.AttackerInfo;
-		PeakArenaPlayerSimpleInfo defenderInfo = _1.ReportInfo.DefenderInfo;
-		bool flag = _1.BattleRecord._0024bEb(attackerInfo.UserId);
-		long headIcon = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleReportWallCharacterId) << 16;
-		string _2 = string.Empty;
-		string _3 = string.Empty;
-		BattleReportWallUtil.GetPlayerName(_1.ReportInfo.InstanceId, ref _2, ref _3);
-		attackerInfo.Name = (flag ? _2 : _3);
+		PeakArenaPlayerSimpleInfo attackerInfo = p1.ReportInfo.AttackerInfo;
+		PeakArenaPlayerSimpleInfo defenderInfo = p1.ReportInfo.DefenderInfo;
+		bool flag = p1.BattleRecord._0024hfb(attackerInfo.UserId);
+		long headIcon = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleReportWallCharacterId) << 16;
+		string p2 = string.Empty;
+		string p3 = string.Empty;
+		BattleReportWallUtil.GetPlayerName(p1.ReportInfo.InstanceId, ref p2, ref p3);
+		attackerInfo.Name = (flag ? p2 : p3);
 		attackerInfo.HeadIcon = headIcon;
-		defenderInfo.Name = (flag ? _3 : _2);
+		defenderInfo.Name = (flag ? p3 : p2);
 		defenderInfo.HeadIcon = headIcon;
-		foreach (PlayerTeamBattleFormationInfo playerFormation in _1.BattleRecord.m_playerFormationList)
+		foreach (PlayerTeamBattleFormationInfo playerFormation in p1.BattleRecord.m_playerFormationList)
 		{
 			if (playerFormation.m_playerInfo.UserId == attackerInfo.UserId)
 			{
@@ -380,7 +380,7 @@ public class BattleReportWallUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void SendBattleReportWallReq(Action<bool> _1 = null)
+	private void SendBattleReportWallReq(Action<bool> p1 = null)
 	{
 		bool result = true;
 		BattleReportWallNetTask netTask = new BattleReportWallNetTask();
@@ -391,30 +391,30 @@ public class BattleReportWallUITask(string _1) : UITask(_1)
 				result = false;
 				Debug.LogError("BattleReportWallUITask.SendBattleReportWallReq fail");
 			}
-			if (_1 != null)
+			if (p1 != null)
 			{
 				m_weeklyReportList = netTask.WeeklyReportList;
 				m_weeklyReportLastUpdateTime = netTask.WeeklyReportUpdateTime;
 				m_dailyReportList = netTask.DailyReportList;
 				m_lastUpdateDataTime = Timer.m_currTime;
-				_1(result);
+				p1(result);
 			}
 		};
 		netTask.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

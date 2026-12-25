@@ -129,16 +129,16 @@ public sealed class LoginByAuthTokenReq : IMessage<LoginByAuthTokenReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public LoginByAuthTokenReq(LoginByAuthTokenReq _1)
+	public LoginByAuthTokenReq(LoginByAuthTokenReq p1)
 		: this()
 	{
-		AuthToken_ = _1.AuthToken_;
-		ClientVersion_ = _1.ClientVersion_;
-		ClientDeviceId_ = _1.ClientDeviceId_;
-		Localization_ = _1.Localization_;
-		CurrChannelId_ = _1.CurrChannelId_;
-		BornChannelId_ = _1.BornChannelId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		AuthToken_ = p1.AuthToken_;
+		ClientVersion_ = p1.ClientVersion_;
+		ClientDeviceId_ = p1.ClientDeviceId_;
+		Localization_ = p1.Localization_;
+		CurrChannelId_ = p1.CurrChannelId_;
+		BornChannelId_ = p1.BornChannelId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class LoginByAuthTokenReq : IMessage<LoginByAuthTokenReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as LoginByAuthTokenReq);
+		return Equals(p1 as LoginByAuthTokenReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(LoginByAuthTokenReq _1)
+	public bool Equals(LoginByAuthTokenReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (AuthToken != _1.AuthToken)
+		if (AuthToken != p1.AuthToken)
 		{
 			return false;
 		}
-		if (ClientVersion != _1.ClientVersion)
+		if (ClientVersion != p1.ClientVersion)
 		{
 			return false;
 		}
-		if (ClientDeviceId != _1.ClientDeviceId)
+		if (ClientDeviceId != p1.ClientDeviceId)
 		{
 			return false;
 		}
-		if (Localization != _1.Localization)
+		if (Localization != p1.Localization)
 		{
 			return false;
 		}
-		if (CurrChannelId != _1.CurrChannelId)
+		if (CurrChannelId != p1.CurrChannelId)
 		{
 			return false;
 		}
-		if (BornChannelId != _1.BornChannelId)
+		if (BornChannelId != p1.BornChannelId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class LoginByAuthTokenReq : IMessage<LoginByAuthTokenReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (AuthToken.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(AuthToken);
+			p1.WriteRawTag(10);
+			p1.WriteString(AuthToken);
 		}
 		if (ClientVersion.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(ClientVersion);
+			p1.WriteRawTag(18);
+			p1.WriteString(ClientVersion);
 		}
 		if (ClientDeviceId.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(ClientDeviceId);
+			p1.WriteRawTag(26);
+			p1.WriteString(ClientDeviceId);
 		}
 		if (Localization.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Localization);
+			p1.WriteRawTag(34);
+			p1.WriteString(Localization);
 		}
 		if (CurrChannelId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CurrChannelId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CurrChannelId);
 		}
 		if (BornChannelId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BornChannelId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BornChannelId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class LoginByAuthTokenReq : IMessage<LoginByAuthTokenReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(LoginByAuthTokenReq _1)
+	public void MergeFrom(LoginByAuthTokenReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.AuthToken.Length != 0)
+			if (p1.AuthToken.Length != 0)
 			{
-				AuthToken = _1.AuthToken;
+				AuthToken = p1.AuthToken;
 			}
-			if (_1.ClientVersion.Length != 0)
+			if (p1.ClientVersion.Length != 0)
 			{
-				ClientVersion = _1.ClientVersion;
+				ClientVersion = p1.ClientVersion;
 			}
-			if (_1.ClientDeviceId.Length != 0)
+			if (p1.ClientDeviceId.Length != 0)
 			{
-				ClientDeviceId = _1.ClientDeviceId;
+				ClientDeviceId = p1.ClientDeviceId;
 			}
-			if (_1.Localization.Length != 0)
+			if (p1.Localization.Length != 0)
 			{
-				Localization = _1.Localization;
+				Localization = p1.Localization;
 			}
-			if (_1.CurrChannelId != 0)
+			if (p1.CurrChannelId != 0)
 			{
-				CurrChannelId = _1.CurrChannelId;
+				CurrChannelId = p1.CurrChannelId;
 			}
-			if (_1.BornChannelId != 0)
+			if (p1.BornChannelId != 0)
 			{
-				BornChannelId = _1.BornChannelId;
+				BornChannelId = p1.BornChannelId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				AuthToken = _1.ReadString();
+				AuthToken = p1.ReadString();
 				break;
 			case 18u:
-				ClientVersion = _1.ReadString();
+				ClientVersion = p1.ReadString();
 				break;
 			case 26u:
-				ClientDeviceId = _1.ReadString();
+				ClientDeviceId = p1.ReadString();
 				break;
 			case 34u:
-				Localization = _1.ReadString();
+				Localization = p1.ReadString();
 				break;
 			case 40u:
-				CurrChannelId = _1.ReadInt32();
+				CurrChannelId = p1.ReadInt32();
 				break;
 			case 48u:
-				BornChannelId = _1.ReadInt32();
+				BornChannelId = p1.ReadInt32();
 				break;
 			}
 		}

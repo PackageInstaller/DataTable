@@ -44,20 +44,20 @@ public class ScrollText : MonoBehaviour
 			}
 		}
 
-		public Number(Text _1, int _1)
+		public Number(Text p1, int p2)
 		{
-			m_text = _1;
-			m_number = _1;
-			m_rectTransform = _1.GetComponent<RectTransform>();
-			m_commonUIStateController = _1.GetComponent<CommonUIStateController>();
+			m_text = p1;
+			m_number = p2;
+			m_rectTransform = p1.GetComponent<RectTransform>();
+			m_commonUIStateController = p1.GetComponent<CommonUIStateController>();
 			m_isDirty = true;
 		}
 
-		public void SetLocalPosition(Vector3 _1, Vector2 _1)
+		public void SetLocalPosition(Vector3 p1, Vector2 p2)
 		{
 			if (m_isEnable)
 			{
-				m_rectTransform.localPosition = _1;
+				m_rectTransform.localPosition = p1;
 				PlayAnimation();
 			}
 		}
@@ -116,17 +116,17 @@ public class ScrollText : MonoBehaviour
 
 	private Action m_onEnd;
 
-	public void OnValueChange(int _1, Action _1 = null)
+	public void OnValueChange(int p1, Action p2 = null)
 	{
 		if (m_isPlaying && m_currentTimes < m_times)
 		{
-			ValueChange(m_totalValue + _1);
+			ValueChange(m_totalValue + p1);
 			RaiseOnEndEvent();
 		}
 		m_isPlaying = true;
-		m_onEnd = _1;
+		m_onEnd = p2;
 		m_currentTimes = 0;
-		m_value = _1;
+		m_value = p1;
 		m_timeSlice = m_duration / (float)m_times;
 	}
 
@@ -161,7 +161,7 @@ public class ScrollText : MonoBehaviour
 		m_mainUIState = GetComponent<CommonUIStateController>();
 		m_width = component.sizeDelta.x;
 		m_height = component.sizeDelta.y;
-		m_textPrefab.SetActiveSafely(_1: false);
+		m_textPrefab.SetActiveSafely(p2: false);
 	}
 
 	protected void Update()
@@ -194,9 +194,9 @@ public class ScrollText : MonoBehaviour
 		}
 	}
 
-	private void ValueChange(int _1)
+	private void ValueChange(int p1)
 	{
-		m_currentNumber = _1;
+		m_currentNumber = p1;
 		int num = m_currentNumber;
 		int num2 = ((m_currentNumber == 0) ? 1 : (Mathf.FloorToInt(Mathf.Log(m_currentNumber) / Mathf.Log(10f)) + 1));
 		for (int i = 0; i < num2; i++)
@@ -227,8 +227,8 @@ public class ScrollText : MonoBehaviour
 			component.sizeDelta = new Vector2((float)num2 * m_width, m_height);
 			for (int l = 0; l < num2; l++)
 			{
-				Vector3 vector2 = new Vector3(((float)num2 - 0.5f - (float)l - (float)num2 / 2f) * m_width, 0f, 0f);
-				m_numbers.get_Item(l).SetLocalPosition(vector2, new Vector2(0.5f, 0.5f));
+				Vector3 p3 = new Vector3(((float)num2 - 0.5f - (float)l - (float)num2 / 2f) * m_width, 0f, 0f);
+				m_numbers.get_Item(l).SetLocalPosition(p3, new Vector2(0.5f, 0.5f));
 			}
 			break;
 		}
@@ -238,8 +238,8 @@ public class ScrollText : MonoBehaviour
 			component.sizeDelta = new Vector2((float)num2 * m_width, m_height);
 			for (int m = 0; m < num2; m++)
 			{
-				Vector3 vector3 = new Vector3(((float)num2 - 0.5f - (float)m) * m_width, 0f, 0f);
-				m_numbers.get_Item(m).SetLocalPosition(vector3, new Vector2(0.5f, 0.5f));
+				Vector3 p4 = new Vector3(((float)num2 - 0.5f - (float)m) * m_width, 0f, 0f);
+				m_numbers.get_Item(m).SetLocalPosition(p4, new Vector2(0.5f, 0.5f));
 			}
 			break;
 		}
@@ -249,8 +249,8 @@ public class ScrollText : MonoBehaviour
 			component.sizeDelta = new Vector2((float)num2 * m_width, m_height);
 			for (int k = 0; k < num2; k++)
 			{
-				Vector3 vector = new Vector3(((float)num2 - 0.5f - (float)k - (float)num2) * m_width, 0f, 0f);
-				m_numbers.get_Item(k).SetLocalPosition(vector, new Vector2(0.5f, 0.5f));
+				Vector3 p2 = new Vector3(((float)num2 - 0.5f - (float)k - (float)num2) * m_width, 0f, 0f);
+				m_numbers.get_Item(k).SetLocalPosition(p2, new Vector2(0.5f, 0.5f));
 			}
 			break;
 		}
@@ -263,6 +263,6 @@ public class ScrollText : MonoBehaviour
 
 	private Text CreateNumberText()
 	{
-		return GameObjectInstanteUtil.Instantiate(m_textPrefab, m_content, _1: false);
+		return GameObjectInstanteUtil.Instantiate(m_textPrefab, m_content, p3: false);
 	}
 }

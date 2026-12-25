@@ -61,12 +61,12 @@ public sealed class SBSectHuanShouCrystalPlanChangeNameReq : IMessage<SBSectHuan
 	}
 
 	[DebuggerNonUserCode]
-	public SBSectHuanShouCrystalPlanChangeNameReq(SBSectHuanShouCrystalPlanChangeNameReq _1)
+	public SBSectHuanShouCrystalPlanChangeNameReq(SBSectHuanShouCrystalPlanChangeNameReq p1)
 		: this()
 	{
-		CrystalPlanIdx_ = _1.CrystalPlanIdx_;
-		Name_ = _1.Name_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CrystalPlanIdx_ = p1.CrystalPlanIdx_;
+		Name_ = p1.Name_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class SBSectHuanShouCrystalPlanChangeNameReq : IMessage<SBSectHuan
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SBSectHuanShouCrystalPlanChangeNameReq);
+		return Equals(p1 as SBSectHuanShouCrystalPlanChangeNameReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SBSectHuanShouCrystalPlanChangeNameReq _1)
+	public bool Equals(SBSectHuanShouCrystalPlanChangeNameReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CrystalPlanIdx != _1.CrystalPlanIdx)
+		if (CrystalPlanIdx != p1.CrystalPlanIdx)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class SBSectHuanShouCrystalPlanChangeNameReq : IMessage<SBSectHuan
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CrystalPlanIdx != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CrystalPlanIdx);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CrystalPlanIdx);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(Name);
+			p1.WriteRawTag(18);
+			p1.WriteString(Name);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class SBSectHuanShouCrystalPlanChangeNameReq : IMessage<SBSectHuan
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SBSectHuanShouCrystalPlanChangeNameReq _1)
+	public void MergeFrom(SBSectHuanShouCrystalPlanChangeNameReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CrystalPlanIdx != 0)
+			if (p1.CrystalPlanIdx != 0)
 			{
-				CrystalPlanIdx = _1.CrystalPlanIdx;
+				CrystalPlanIdx = p1.CrystalPlanIdx;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CrystalPlanIdx = _1.ReadInt32();
+				CrystalPlanIdx = p1.ReadInt32();
 				break;
 			case 18u:
-				Name = _1.ReadString();
+				Name = p1.ReadString();
 				break;
 			}
 		}

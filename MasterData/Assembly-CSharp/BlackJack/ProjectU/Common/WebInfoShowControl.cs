@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class WebInfoShowControl
 {
 	[CompilerGenerated]
-	private DateTime _0024BlA;
+	private DateTime _0024UlA;
 
 	[CompilerGenerated]
-	private DateTime _0024clA;
+	private DateTime _0024vlA;
 
 	public DateTime BeginTime
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024BlA;
+			return _0024UlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BlA = value;
+			_0024UlA = value;
 		}
 	}
 
@@ -30,19 +30,19 @@ public class WebInfoShowControl
 		[CompilerGenerated]
 		get
 		{
-			return _0024clA;
+			return _0024vlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024clA = value;
+			_0024vlA = value;
 		}
 	}
 
-	public WebInfoShowControl(WebInfoShowControl _1)
+	public WebInfoShowControl(WebInfoShowControl p1)
 	{
-		BeginTime = _1.BeginTime;
-		EndTime = _1.EndTime;
+		BeginTime = p1.BeginTime;
+		EndTime = p1.EndTime;
 	}
 
 	public WebInfoShowControl()

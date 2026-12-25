@@ -27,22 +27,22 @@ public class TianDiJourneyTrophyItemPartTipUIController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_desc;
 
-	public void UpdateView(BadgeType _1, int _1)
+	public void UpdateView(BadgeType p1, int p2)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null }))
 		{
 			return;
 		}
-		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
+		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p2);
 		m_temBagItems.Clear();
 		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(configDataMissionInfo?.DropReward ?? 0, m_temBagItems);
-		m_icon.SetActiveSafely(_1: false);
-		m_nameBoardDummy.SetActiveSafely(_1: false);
+		m_icon.SetActiveSafely(p2: false);
+		m_nameBoardDummy.SetActiveSafely(p2: false);
 		if (m_temBagItems.Count > 0)
 		{
 			if (m_temBagItems.get_Item(0).ItemConfig.FunType == ItemFunType.ItemFunType_AddTitle)
 			{
-				m_nameBoardDummy.SetActiveSafely(_1: true);
+				m_nameBoardDummy.SetActiveSafely(p2: true);
 				ConfigDataNameplateInfo configDataNameplateInfo = ConfigDataLoader.Instance.GetConfigDataNameplateInfo(m_temBagItems.get_Item(0).ItemConfig.ID);
 				if (configDataNameplateInfo == null)
 				{
@@ -55,11 +55,11 @@ public class TianDiJourneyTrophyItemPartTipUIController : UIControllerBase
 			}
 			else
 			{
-				m_icon.SetActiveSafely(_1: true);
+				m_icon.SetActiveSafely(p2: true);
 				m_icon.sprite = AssetUtility.GetSprite(m_temBagItems.get_Item(0).ItemConfig.ItemIcon);
 				m_icon.SetNativeSize();
 			}
 		}
-		m_desc.text = ((configDataMissionInfo != null) ? ConfigDataUtils._0024MGb(configDataMissionInfo.DescStrKey) : string.Empty);
+		m_desc.text = ((configDataMissionInfo != null) ? ConfigDataUtils._0024Shb(configDataMissionInfo.DescStrKey) : string.Empty);
 	}
 }

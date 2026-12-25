@@ -51,29 +51,29 @@ public class GuildBuildHeroPoolItemUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateView(int _1, GuildBuildTeamUITask.GuildBuildTeamHeroUIData _1)
+	public void UpdateView(int p1, GuildBuildTeamUITask.GuildBuildTeamHeroUIData p2)
 	{
-		m_data = _1;
-		m_itemIndex = _1;
-		if (_1 == null || _1.sActor == null)
+		m_data = p2;
+		m_itemIndex = p1;
+		if (p2 == null || p2.sActor == null)
 		{
 			m_charId = 0;
 			return;
 		}
-		m_charId = _1.sActor._0024MIC();
+		m_charId = p2.sActor._0024IJC();
 		UIUtility.SetSmallHeadIcon(m_headIconImage, m_qualityImage, m_charId);
 		ActorSignCareerCtrl.SetInfo(m_data.sActor, m_propertyDummy);
-		m_levelValueText.text = m_data.sActor._0024bFC().ToString();
-		List<int> list = m_data.sActor._0024wJC();
-		if (m_data.sActor._0024WJC() && list.Count > 0)
+		m_levelValueText.text = m_data.sActor._0024WgC().ToString();
+		List<int> list = m_data.sActor._0024TKC();
+		if (m_data.sActor._0024uKC() && list.Count > 0)
 		{
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(list.get_Item(0));
 			m_battleAssitIconImage.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);
-			m_battleAssitIconImage.SetActiveSafely(_1: true);
+			m_battleAssitIconImage.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_battleAssitIconImage.SetActiveSafely(_1: false);
+			m_battleAssitIconImage.SetActiveSafely(p2: false);
 		}
 		UpdateUIState();
 	}
@@ -83,18 +83,18 @@ public class GuildBuildHeroPoolItemUIController : UIControllerBase
 		SetUIState(m_data.teamIndex);
 	}
 
-	private void SetUIState(int _1)
+	private void SetUIState(int p1)
 	{
-		if (_1 < 0)
+		if (p1 < 0)
 		{
 			m_commonUIStateController.SetToUIStateExtra("Normal");
 			return;
 		}
-		_1++;
-		m_commonUIStateController.SetToUIStateExtra(_1.ToString());
+		p1++;
+		m_commonUIStateController.SetToUIStateExtra(p1.ToString());
 	}
 
-	private void OnHeroItemClick(UIControllerBase _1)
+	private void OnHeroItemClick(UIControllerBase p1)
 	{
 		if (EventOnHeroClick != null)
 		{

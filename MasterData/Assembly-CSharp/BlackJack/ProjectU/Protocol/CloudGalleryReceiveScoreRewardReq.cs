@@ -44,11 +44,11 @@ public sealed class CloudGalleryReceiveScoreRewardReq : IMessage<CloudGalleryRec
 	}
 
 	[DebuggerNonUserCode]
-	public CloudGalleryReceiveScoreRewardReq(CloudGalleryReceiveScoreRewardReq _1)
+	public CloudGalleryReceiveScoreRewardReq(CloudGalleryReceiveScoreRewardReq p1)
 		: this()
 	{
-		TargetScoreRewardId_ = _1.TargetScoreRewardId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TargetScoreRewardId_ = p1.TargetScoreRewardId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class CloudGalleryReceiveScoreRewardReq : IMessage<CloudGalleryRec
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CloudGalleryReceiveScoreRewardReq);
+		return Equals(p1 as CloudGalleryReceiveScoreRewardReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CloudGalleryReceiveScoreRewardReq _1)
+	public bool Equals(CloudGalleryReceiveScoreRewardReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TargetScoreRewardId != _1.TargetScoreRewardId)
+		if (TargetScoreRewardId != p1.TargetScoreRewardId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class CloudGalleryReceiveScoreRewardReq : IMessage<CloudGalleryRec
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TargetScoreRewardId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TargetScoreRewardId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TargetScoreRewardId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class CloudGalleryReceiveScoreRewardReq : IMessage<CloudGalleryRec
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CloudGalleryReceiveScoreRewardReq _1)
+	public void MergeFrom(CloudGalleryReceiveScoreRewardReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TargetScoreRewardId != 0)
+			if (p1.TargetScoreRewardId != 0)
 			{
-				TargetScoreRewardId = _1.TargetScoreRewardId;
+				TargetScoreRewardId = p1.TargetScoreRewardId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				TargetScoreRewardId = _1.ReadInt32();
+				TargetScoreRewardId = p1.ReadInt32();
 			}
 		}
 	}

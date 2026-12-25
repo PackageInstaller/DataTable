@@ -8,7 +8,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CharacterAssistTipUITask(string _1) : UITask(typeof(CharacterAssistTipUITask).Name)
+public sealed class CharacterAssistTipUITask(string p1) : UITask(typeof(CharacterAssistTipUITask).Name)
 {
 	public enum CharacterAssistTip
 	{
@@ -43,13 +43,13 @@ public sealed class CharacterAssistTipUITask(string _1) : UITask(typeof(Characte
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CharacterAssistTipUITask StartTask(GameObject _1, int _1, ConfigDataBattleAssistActiveCondInfo _1)
+	public static CharacterAssistTipUITask StartTask(GameObject p1, int p2, ConfigDataBattleAssistActiveCondInfo p3)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CharacterAssistTipUITask).Name);
-		uIIntentCustom.SetParam("charId", _1);
-		uIIntentCustom.SetParam("ConfigDataBattleAssistActiveCondInfo", _1);
-		uIIntentCustom.SetParam("GameObject", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is CharacterAssistTipUITask result))
+		uIIntentCustom.SetParam("charId", p2);
+		uIIntentCustom.SetParam("ConfigDataBattleAssistActiveCondInfo", p3);
+		uIIntentCustom.SetParam("GameObject", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is CharacterAssistTipUITask result))
 		{
 			Debug.LogError("start CharacterAssistInfoUITask error! ");
 			return null;
@@ -57,9 +57,9 @@ public sealed class CharacterAssistTipUITask(string _1) : UITask(typeof(Characte
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -72,9 +72,9 @@ public sealed class CharacterAssistTipUITask(string _1) : UITask(typeof(Characte
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()

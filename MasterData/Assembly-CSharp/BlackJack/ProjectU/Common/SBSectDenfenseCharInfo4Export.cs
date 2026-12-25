@@ -5,34 +5,34 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectDenfenseCharInfo4Export
 {
 	[CompilerGenerated]
-	private int _0024cQA;
+	private int _0024vQA;
 
 	[CompilerGenerated]
-	private int _0024CQA;
+	private int _0024VQA;
 
 	[CompilerGenerated]
-	private int _0024dQA;
+	private int _0024wQA;
 
 	[CompilerGenerated]
-	private Grid2D _0024DQA;
+	private Grid2D _0024WQA;
 
 	[CompilerGenerated]
-	private int _0024eQA;
+	private int _0024xQA;
 
 	[CompilerGenerated]
-	private int _0024EQA;
+	private int _0024XQA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024cQA;
+			return _0024vQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cQA = value;
+			_0024vQA = value;
 		}
 	}
 
@@ -41,12 +41,12 @@ public class SBSectDenfenseCharInfo4Export
 		[CompilerGenerated]
 		get
 		{
-			return _0024CQA;
+			return _0024VQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CQA = value;
+			_0024VQA = value;
 		}
 	}
 
@@ -55,12 +55,12 @@ public class SBSectDenfenseCharInfo4Export
 		[CompilerGenerated]
 		get
 		{
-			return _0024dQA;
+			return _0024wQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dQA = value;
+			_0024wQA = value;
 		}
 	}
 
@@ -69,12 +69,12 @@ public class SBSectDenfenseCharInfo4Export
 		[CompilerGenerated]
 		get
 		{
-			return _0024DQA;
+			return _0024WQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DQA = value;
+			_0024WQA = value;
 		}
 	}
 
@@ -83,12 +83,12 @@ public class SBSectDenfenseCharInfo4Export
 		[CompilerGenerated]
 		get
 		{
-			return _0024eQA;
+			return _0024xQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024eQA = value;
+			_0024xQA = value;
 		}
 	}
 
@@ -97,12 +97,12 @@ public class SBSectDenfenseCharInfo4Export
 		[CompilerGenerated]
 		get
 		{
-			return _0024EQA;
+			return _0024XQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EQA = value;
+			_0024XQA = value;
 		}
 	}
 }

@@ -7,7 +7,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompCelebrityStory : GamePlayerCompCelebrityStoryBase, IGamePlayerCompCelebrityStory, IGamePlayerCompCelebrityStoryBase, IGamePlayerComp, IGamePlayerCelebrityStoryBase, IGamePlayerCelebrityStory
 {
-	private ICelebrityStoryDataContainer _0024TCb;
+	private ICelebrityStoryDataContainer _0024rdb;
 
 	public static List<CelebrifyStoryOriginPropType> m_propIds = new List<CelebrifyStoryOriginPropType>
 	{
@@ -18,8 +18,8 @@ public sealed class GamePlayerCompCelebrityStory : GamePlayerCompCelebrityStoryB
 		CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_MeiLi
 	};
 
-	public GamePlayerCompCelebrityStory(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompCelebrityStory(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -29,36 +29,36 @@ public sealed class GamePlayerCompCelebrityStory : GamePlayerCompCelebrityStoryB
 		{
 			return false;
 		}
-		_0024TCb = _0024fQB()._0024SQd() as ICelebrityStoryDataContainer;
+		_0024rdb = _0024NrB()._0024URd() as ICelebrityStoryDataContainer;
 		return true;
 	}
 
-	public void _0024iud(int _1, List<int> _1, Dictionary<int, int> _1, CelebrityStoryEventInfo _1)
+	public void _0024kvd(int p1, List<int> p2, Dictionary<int, int> p3, CelebrityStoryEventInfo p4)
 	{
-		if (_1 != null && _1 != null && _1 != null)
+		if (p2 != null && p3 != null && p4 != null)
 		{
-			_0024ZNB(_1, _1, _1, ref _1, _1: false);
+			_0024iOB(p1, p2, p3, ref p4, p5: false);
 		}
 	}
 
-	public void _0024Iud(int _1)
+	public void _0024Kvd(int p1)
 	{
-		_0024TCb._0024LUe(_1);
+		_0024rdb._0024Awe(p1);
 	}
 
-	public void _0024jud(int _1, CelebrityStoryEventInfo _1)
+	public void _0024lvd(int p1, CelebrityStoryEventInfo p2)
 	{
-		_0024doB(_1, ref _1);
+		_0024LOB(p1, ref p2);
 	}
 
-	public Dictionary<int, int> _0024Jud(int _1)
+	public Dictionary<int, int> _0024Lvd(int p1)
 	{
-		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(_1);
+		ConfigDataCelebrifyStoryEntryInfo configDataCelebrifyStoryEntryInfo = ConfigDataLoader.Instance.GetConfigDataCelebrifyStoryEntryInfo(p1);
 		if (configDataCelebrifyStoryEntryInfo == null)
 		{
 			return null;
 		}
-		int num = configDataCelebrifyStoryEntryInfo.InitOrginPoints + _0024kLD(_1);
+		int num = configDataCelebrifyStoryEntryInfo.InitOrginPoints + _0024mMD(p1);
 		Random random = new Random();
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		foreach (CelebrifyStoryOriginPropType propId in m_propIds)

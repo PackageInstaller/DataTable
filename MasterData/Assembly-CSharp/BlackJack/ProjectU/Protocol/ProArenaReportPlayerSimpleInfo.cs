@@ -61,12 +61,12 @@ public sealed class ProArenaReportPlayerSimpleInfo : IMessage<ProArenaReportPlay
 	}
 
 	[DebuggerNonUserCode]
-	public ProArenaReportPlayerSimpleInfo(ProArenaReportPlayerSimpleInfo _1)
+	public ProArenaReportPlayerSimpleInfo(ProArenaReportPlayerSimpleInfo p1)
 		: this()
 	{
-		SimpleInfo_ = ((_1.SimpleInfo_ != null) ? _1.SimpleInfo_.Clone() : null);
-		GotArenaPoints_ = _1.GotArenaPoints_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SimpleInfo_ = ((p1.SimpleInfo_ != null) ? p1.SimpleInfo_.Clone() : null);
+		GotArenaPoints_ = p1.GotArenaPoints_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProArenaReportPlayerSimpleInfo : IMessage<ProArenaReportPlay
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProArenaReportPlayerSimpleInfo);
+		return Equals(p1 as ProArenaReportPlayerSimpleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProArenaReportPlayerSimpleInfo _1)
+	public bool Equals(ProArenaReportPlayerSimpleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(SimpleInfo, _1.SimpleInfo))
+		if (!object.Equals(SimpleInfo, p1.SimpleInfo))
 		{
 			return false;
 		}
-		if (GotArenaPoints != _1.GotArenaPoints)
+		if (GotArenaPoints != p1.GotArenaPoints)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProArenaReportPlayerSimpleInfo : IMessage<ProArenaReportPlay
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SimpleInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(SimpleInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(SimpleInfo);
 		}
 		if (GotArenaPoints != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(GotArenaPoints);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(GotArenaPoints);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,47 +167,47 @@ public sealed class ProArenaReportPlayerSimpleInfo : IMessage<ProArenaReportPlay
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProArenaReportPlayerSimpleInfo _1)
+	public void MergeFrom(ProArenaReportPlayerSimpleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.SimpleInfo_ != null)
+		if (p1.SimpleInfo_ != null)
 		{
 			if (SimpleInfo_ == null)
 			{
 				SimpleInfo_ = new ProPlayerSimplestInfo();
 			}
-			SimpleInfo.MergeFrom(_1.SimpleInfo);
+			SimpleInfo.MergeFrom(p1.SimpleInfo);
 		}
-		if (_1.GotArenaPoints != 0)
+		if (p1.GotArenaPoints != 0)
 		{
-			GotArenaPoints = _1.GotArenaPoints;
+			GotArenaPoints = p1.GotArenaPoints;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (SimpleInfo_ == null)
 				{
 					SimpleInfo_ = new ProPlayerSimplestInfo();
 				}
-				_1.ReadMessage(SimpleInfo_);
+				p1.ReadMessage(SimpleInfo_);
 				break;
 			case 16u:
-				GotArenaPoints = _1.ReadInt32();
+				GotArenaPoints = p1.ReadInt32();
 				break;
 			}
 		}

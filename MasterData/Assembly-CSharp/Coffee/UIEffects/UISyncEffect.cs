@@ -50,7 +50,7 @@ public class UISyncEffect : BaseMaterialEffect
 		base.OnDisable();
 	}
 
-	public override Hash128 GetMaterialHash(Material _1)
+	public override Hash128 GetMaterialHash(Material p1)
 	{
 		if (!isActiveAndEnabled)
 		{
@@ -61,26 +61,26 @@ public class UISyncEffect : BaseMaterialEffect
 		{
 			return BaseMaterialEffect.k_InvalidHash;
 		}
-		return baseMaterialEffect.GetMaterialHash(_1);
+		return baseMaterialEffect.GetMaterialHash(p1);
 	}
 
-	public override void ModifyMaterial(Material _1, Graphic _1)
+	public override void ModifyMaterial(Material p1, Graphic p2)
 	{
 		if (isActiveAndEnabled)
 		{
 			BaseMaterialEffect baseMaterialEffect = targetEffect as BaseMaterialEffect;
 			if ((bool)baseMaterialEffect && baseMaterialEffect.isActiveAndEnabled)
 			{
-				baseMaterialEffect.ModifyMaterial(_1, _1);
+				baseMaterialEffect.ModifyMaterial(p1, p2);
 			}
 		}
 	}
 
-	public override void ModifyMesh(VertexHelper _1, Graphic _1)
+	public override void ModifyMesh(VertexHelper p1, Graphic p2)
 	{
 		if (isActiveAndEnabled && (bool)targetEffect && targetEffect.isActiveAndEnabled)
 		{
-			targetEffect.ModifyMesh(_1, _1);
+			targetEffect.ModifyMesh(p1, p2);
 		}
 	}
 }

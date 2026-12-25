@@ -128,7 +128,7 @@ public sealed class ConfigDataPeakArenaAchieveInfo : IMessage<ConfigDataPeakAren
 		}
 	}
 
-	public string Descript => ConfigDataUtils._0024MGb(DescriptStrKey);
+	public string Descript => ConfigDataUtils._0024Shb(DescriptStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPeakArenaAchieveInfo()
@@ -136,16 +136,16 @@ public sealed class ConfigDataPeakArenaAchieveInfo : IMessage<ConfigDataPeakAren
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPeakArenaAchieveInfo(ConfigDataPeakArenaAchieveInfo _1)
+	public ConfigDataPeakArenaAchieveInfo(ConfigDataPeakArenaAchieveInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RelatedMissionId_ = _1.RelatedMissionId_;
-		StartTime_ = _1.StartTime_;
-		EndTime_ = _1.EndTime_;
-		TagId_ = _1.TagId_;
-		DescriptStrKey_ = _1.DescriptStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RelatedMissionId_ = p1.RelatedMissionId_;
+		StartTime_ = p1.StartTime_;
+		EndTime_ = p1.EndTime_;
+		TagId_ = p1.TagId_;
+		DescriptStrKey_ = p1.DescriptStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,47 +155,47 @@ public sealed class ConfigDataPeakArenaAchieveInfo : IMessage<ConfigDataPeakAren
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPeakArenaAchieveInfo);
+		return Equals(p1 as ConfigDataPeakArenaAchieveInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPeakArenaAchieveInfo _1)
+	public bool Equals(ConfigDataPeakArenaAchieveInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (RelatedMissionId != _1.RelatedMissionId)
+		if (RelatedMissionId != p1.RelatedMissionId)
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		if (TagId != _1.TagId)
+		if (TagId != p1.TagId)
 		{
 			return false;
 		}
-		if (DescriptStrKey != _1.DescriptStrKey)
+		if (DescriptStrKey != p1.DescriptStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -240,41 +240,41 @@ public sealed class ConfigDataPeakArenaAchieveInfo : IMessage<ConfigDataPeakAren
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (RelatedMissionId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RelatedMissionId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RelatedMissionId);
 		}
 		if (StartTime.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(StartTime);
+			p1.WriteRawTag(34);
+			p1.WriteString(StartTime);
 		}
 		if (EndTime.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(EndTime);
+			p1.WriteRawTag(42);
+			p1.WriteString(EndTime);
 		}
 		if (TagId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TagId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TagId);
 		}
 		if (DescriptStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(DescriptStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(DescriptStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -314,66 +314,66 @@ public sealed class ConfigDataPeakArenaAchieveInfo : IMessage<ConfigDataPeakAren
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPeakArenaAchieveInfo _1)
+	public void MergeFrom(ConfigDataPeakArenaAchieveInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.RelatedMissionId != 0)
+			if (p1.RelatedMissionId != 0)
 			{
-				RelatedMissionId = _1.RelatedMissionId;
+				RelatedMissionId = p1.RelatedMissionId;
 			}
-			if (_1.StartTime.Length != 0)
+			if (p1.StartTime.Length != 0)
 			{
-				StartTime = _1.StartTime;
+				StartTime = p1.StartTime;
 			}
-			if (_1.EndTime.Length != 0)
+			if (p1.EndTime.Length != 0)
 			{
-				EndTime = _1.EndTime;
+				EndTime = p1.EndTime;
 			}
-			if (_1.TagId != 0)
+			if (p1.TagId != 0)
 			{
-				TagId = _1.TagId;
+				TagId = p1.TagId;
 			}
-			if (_1.DescriptStrKey.Length != 0)
+			if (p1.DescriptStrKey.Length != 0)
 			{
-				DescriptStrKey = _1.DescriptStrKey;
+				DescriptStrKey = p1.DescriptStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				RelatedMissionId = _1.ReadInt32();
+				RelatedMissionId = p1.ReadInt32();
 				break;
 			case 34u:
-				StartTime = string.Intern(_1.ReadString());
+				StartTime = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				EndTime = string.Intern(_1.ReadString());
+				EndTime = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				TagId = _1.ReadInt32();
+				TagId = p1.ReadInt32();
 				break;
 			case 58u:
-				DescriptStrKey = string.Intern(_1.ReadString());
+				DescriptStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

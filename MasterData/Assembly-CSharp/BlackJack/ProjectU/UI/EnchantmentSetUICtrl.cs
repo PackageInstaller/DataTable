@@ -70,19 +70,19 @@ public class EnchantmentSetUICtrl : UIControllerBase
 	[AutoBind("./Detail/DownGroup/SequenceGroup/3", AutoBindAttribute.InitState.NotInit, false)]
 	private CommonUIStateController m_thirdState;
 
-	public UIProcess CreateUIProcess(string _1)
+	public UIProcess CreateUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_state, _1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_state, p1);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_equiptItemResPath));
-		GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath));
-		m_equipGroupList.Create(m_equipGroup, m_equipGroup.transform, gameObject, 10);
-		m_equipSetList.Create(m_itemGroup, m_itemGroup.transform, gameObject2, 10);
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_equiptItemResPath));
+		GameObject p2 = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath));
+		m_equipGroupList.Create(m_equipGroup, m_equipGroup.transform, p, 10);
+		m_equipSetList.Create(m_itemGroup, m_itemGroup.transform, p2, 10);
 		m_allNumberStates.Add(m_firstState);
 		m_allNumberStates.Add(m_secondState);
 		m_allNumberStates.Add(m_thirdState);
@@ -116,19 +116,19 @@ public class EnchantmentSetUICtrl : UIControllerBase
 		});
 	}
 
-	public void UpdateView(List<CharacterEquipInfo> _1, List<JewelryPlanInfo> _1)
+	public void UpdateView(List<CharacterEquipInfo> p1, List<JewelryPlanInfo> p2)
 	{
-		m_curCharEquipInfo = _1;
-		_1.Sort(new JewelryPlanSorter());
-		m_enchantmentSetList = _1;
+		m_curCharEquipInfo = p1;
+		p2.Sort(new JewelryPlanSorter());
+		m_enchantmentSetList = p2;
 		m_equipGroupList.ClearItem();
 		for (int i = 0; i < 4; i++)
 		{
 			CharacterEquipmentItemUIController characterEquipmentItemUIController = m_equipGroupList.CreateItem();
-			if (i < _1.Count)
+			if (i < p1.Count)
 			{
-				CharacterEquipInfo characterEquipInfo = _1.get_Item(i);
-				characterEquipmentItemUIController.ShowScrollInfo(characterEquipInfo);
+				CharacterEquipInfo p3 = p1.get_Item(i);
+				characterEquipmentItemUIController.ShowScrollInfo(p3);
 				characterEquipmentItemUIController.EventOnEquiptIconClick -= OnEnchantmentIconClicked;
 				characterEquipmentItemUIController.EventOnEquiptIconClick += OnEnchantmentIconClicked;
 			}
@@ -138,13 +138,13 @@ public class EnchantmentSetUICtrl : UIControllerBase
 		UpdateSequenceBtnState(m_index);
 	}
 
-	public void UpdateEnchantmentSet(int _1)
+	public void UpdateEnchantmentSet(int p1)
 	{
-		if (_1 >= 0)
+		if (p1 >= 0)
 		{
-			m_index = _1;
-			UpdateSequenceBtnState(_1);
-			JewelryPlanInfo enchantmentSetByIndex = GetEnchantmentSetByIndex(_1);
+			m_index = p1;
+			UpdateSequenceBtnState(p1);
+			JewelryPlanInfo enchantmentSetByIndex = GetEnchantmentSetByIndex(p1);
 			RefreshEnchantmentContent(enchantmentSetByIndex);
 		}
 	}
@@ -164,31 +164,31 @@ public class EnchantmentSetUICtrl : UIControllerBase
 		return m_index;
 	}
 
-	private void OnEnchantmentIconClicked(CharacterEquipmentItemUIController _1)
+	private void OnEnchantmentIconClicked(CharacterEquipmentItemUIController p1)
 	{
-		CharacterEquipInfo info = _1.m_info;
+		CharacterEquipInfo info = p1.m_info;
 		if (info.ScrollId != 0)
 		{
 			int charId = info.CharId;
-			StaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(charId) as StaticActor;
-			EnchantmentTipUITask.StartUITask(info, EnchantmentTipMode.TipMode, _1.gameObject, null, null, staticActor);
+			StaticActor p2 = GameStaticVar.gamePlayer._0024snD(charId) as StaticActor;
+			EnchantmentTipUITask.StartUITask(info, EnchantmentTipMode.TipMode, p1.gameObject, null, null, p2);
 			UpdateCharEnchantmentFrame(info);
 		}
 	}
 
-	private void UpdateCharEnchantmentFrame(CharacterEquipInfo _1)
+	private void UpdateCharEnchantmentFrame(CharacterEquipInfo p1)
 	{
 		foreach (CharacterEquipmentItemUIController showItem in m_equipGroupList.GetShowItemList())
 		{
-			bool flag = ((showItem.m_info != null) ? showItem.m_info.ScrollId : 0) == _1.ScrollId;
-			showItem.ShowFrame(flag);
+			bool p2 = ((showItem.m_info != null) ? showItem.m_info.ScrollId : 0) == p1.ScrollId;
+			showItem.ShowFrame(p2);
 		}
 	}
 
-	private void RefreshEnchantmentContent(JewelryPlanInfo _1)
+	private void RefreshEnchantmentContent(JewelryPlanInfo p1)
 	{
 		m_equipSetList.ClearItem();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			SpawnEmptyItems();
 			return;
@@ -197,7 +197,7 @@ public class EnchantmentSetUICtrl : UIControllerBase
 		{
 			CommonItemIconUIController commonItemIconUIController = m_equipSetList.CreateItem();
 			commonItemIconUIController.RegisterDefaultItemClick();
-			int[] jewelryIds = _1.m_jewelryIds;
+			int[] jewelryIds = p1.m_jewelryIds;
 			if (jewelryIds[i] != 0)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(jewelryIds[i]);
@@ -220,19 +220,19 @@ public class EnchantmentSetUICtrl : UIControllerBase
 		}
 	}
 
-	private void UpdateSequenceBtnState(int _1)
+	private void UpdateSequenceBtnState(int p1)
 	{
 		for (int i = 0; i < m_allNumberStates.Count; i++)
 		{
-			m_allNumberStates.get_Item(i).SetToUIStateExtra((_1 == i) ? "Selected" : "Unselected");
+			m_allNumberStates.get_Item(i).SetToUIStateExtra((p1 == i) ? "Selected" : "Unselected");
 		}
 	}
 
-	private JewelryPlanInfo GetEnchantmentSetByIndex(int _1)
+	private JewelryPlanInfo GetEnchantmentSetByIndex(int p1)
 	{
 		foreach (JewelryPlanInfo enchantmentSet in m_enchantmentSetList)
 		{
-			if (enchantmentSet.m_index == _1)
+			if (enchantmentSet.m_index == p1)
 			{
 				return enchantmentSet;
 			}

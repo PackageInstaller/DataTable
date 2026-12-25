@@ -58,7 +58,7 @@ public class FlopGameCollectionItemData
 			{
 				return id.ToString();
 			}
-			return ConfigDataUtils._0024MGb(configDataMissionInfo.TitleStrKey);
+			return ConfigDataUtils._0024Shb(configDataMissionInfo.TitleStrKey);
 		}
 	}
 
@@ -71,7 +71,7 @@ public class FlopGameCollectionItemData
 			{
 				return string.Empty;
 			}
-			return ConfigDataUtils._0024MGb(configDataMissionInfo.DescStrKey);
+			return ConfigDataUtils._0024Shb(configDataMissionInfo.DescStrKey);
 		}
 	}
 
@@ -83,7 +83,7 @@ public class FlopGameCollectionItemData
 			{
 				return string.Empty;
 			}
-			return ConfigDataUtils._0024MGb(collectionCfg.DescStrKey);
+			return ConfigDataUtils._0024Shb(collectionCfg.DescStrKey);
 		}
 	}
 
@@ -99,14 +99,14 @@ public class FlopGameCollectionItemData
 		}
 	}
 
-	public void GetReward(List<BagItem> _1)
+	public void GetReward(List<BagItem> p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			ConfigDataMissionInfo configDataMissionInfo = missionCfg;
 			if (configDataMissionInfo != null)
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBaseImp(configDataMissionInfo.DropReward, _1);
+				CommonLogicUtil.ConvertDropIdToBagItemBaseImp(configDataMissionInfo.DropReward, p1);
 			}
 		}
 	}

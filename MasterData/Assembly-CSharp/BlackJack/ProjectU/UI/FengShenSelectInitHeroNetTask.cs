@@ -9,10 +9,10 @@ public class FengShenSelectInitHeroNetTask : NetWorkTaskBase<FengShenSelectInitH
 
 	private int m_chiefId;
 
-	public FengShenSelectInitHeroNetTask(int _1, int _1)
+	public FengShenSelectInitHeroNetTask(int p1, int p2)
 	{
-		m_roundId = _1;
-		m_chiefId = _1;
+		m_roundId = p1;
+		m_chiefId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -42,9 +42,9 @@ public class FengShenSelectInitHeroNetTask : NetWorkTaskBase<FengShenSelectInitH
 		}
 	}
 
-	private void OnEventFengShenStartRound(int _1)
+	private void OnEventFengShenStartRound(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

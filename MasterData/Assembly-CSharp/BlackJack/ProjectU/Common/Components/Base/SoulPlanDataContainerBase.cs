@@ -4,23 +4,23 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class SoulPlanDataContainerBase : ISoulPlanDataContainerBase
 {
-	private SoulPlanDataSectionBase _0024PSb;
+	private SoulPlanDataSectionBase _0024mtb;
 
-	public virtual void _0024hfD(SoulPlanDataSectionBase _1)
+	public virtual void _0024jgD(SoulPlanDataSectionBase p1)
 	{
-		_0024PSb = _1;
+		_0024mtb = p1;
 	}
 
-	public List<SoulPlanInfo> _0024JiE()
+	public List<SoulPlanInfo> _0024aJE()
 	{
-		return _0024PSb.m_soulPlanInfoList;
+		return _0024mtb.m_soulPlanInfoList;
 	}
 
-	public SoulPlanInfo _0024kiE(int _1)
+	public SoulPlanInfo _0024AJE(int p1)
 	{
-		foreach (SoulPlanInfo soulPlanInfo in _0024PSb.m_soulPlanInfoList)
+		foreach (SoulPlanInfo soulPlanInfo in _0024mtb.m_soulPlanInfoList)
 		{
-			if (soulPlanInfo.m_instanceId == _1)
+			if (soulPlanInfo.m_instanceId == p1)
 			{
 				return soulPlanInfo;
 			}
@@ -28,39 +28,39 @@ public class SoulPlanDataContainerBase : ISoulPlanDataContainerBase
 		return null;
 	}
 
-	public int _0024KiE()
+	public int _0024bJE()
 	{
-		return _0024PSb.m_soulPlanInfoList.Count;
+		return _0024mtb.m_soulPlanInfoList.Count;
 	}
 
-	public void _0024liE(int _1)
+	public void _0024BJE(int p1)
 	{
-		SoulPlanInfo soulPlanInfo = _0024kiE(_1);
+		SoulPlanInfo soulPlanInfo = _0024AJE(p1);
 		if (soulPlanInfo != null)
 		{
-			_0024PSb.m_soulPlanInfoList.Remove(soulPlanInfo);
-			_0024PSb._0024uGd();
+			_0024mtb.m_soulPlanInfoList.Remove(soulPlanInfo);
+			_0024mtb._0024wHd();
 		}
 	}
 
-	public void _0024LiE(SoulPlanInfo _1)
+	public void _0024cJE(SoulPlanInfo p1)
 	{
-		_0024PSb.m_soulPlanInfoList.Remove(_1);
-		_0024PSb._0024uGd();
+		_0024mtb.m_soulPlanInfoList.Remove(p1);
+		_0024mtb._0024wHd();
 	}
 
-	public void _0024miE(SoulPlanInfo _1, int _1)
+	public void _0024CJE(SoulPlanInfo p1, int p2)
 	{
-		_0024PSb.m_soulPlanInfoList.Insert(_1, _1);
-		_0024PSb._0024uGd();
+		_0024mtb.m_soulPlanInfoList.Insert(p2, p1);
+		_0024mtb._0024wHd();
 	}
 
-	public void _0024MiE(SoulPlanInfo _1)
+	public void _0024dJE(SoulPlanInfo p1)
 	{
 		SoulPlanInfo soulPlanInfo = null;
-		foreach (SoulPlanInfo soulPlanInfo2 in _0024PSb.m_soulPlanInfoList)
+		foreach (SoulPlanInfo soulPlanInfo2 in _0024mtb.m_soulPlanInfoList)
 		{
-			if (soulPlanInfo2.m_instanceId == _1.m_instanceId)
+			if (soulPlanInfo2.m_instanceId == p1.m_instanceId)
 			{
 				soulPlanInfo = soulPlanInfo2;
 				break;
@@ -68,70 +68,70 @@ public class SoulPlanDataContainerBase : ISoulPlanDataContainerBase
 		}
 		if (soulPlanInfo != null)
 		{
-			soulPlanInfo.m_name = _1.m_name;
-			soulPlanInfo.m_soulInstanceIds = _1.m_soulInstanceIds;
-			soulPlanInfo.m_isTop = _1.m_isTop;
-			_0024PSb._0024uGd();
+			soulPlanInfo.m_name = p1.m_name;
+			soulPlanInfo.m_soulInstanceIds = p1.m_soulInstanceIds;
+			soulPlanInfo.m_isTop = p1.m_isTop;
+			_0024mtb._0024wHd();
 		}
 	}
 
-	public int _0024niE()
+	public int _0024DJE()
 	{
-		return _0024PSb.m_filterPlanInfos.Count;
+		return _0024mtb.m_filterPlanInfos.Count;
 	}
 
-	public SoulFilterPlanInfo _0024NiE(int _1)
+	public SoulFilterPlanInfo _0024eJE(int p1)
 	{
-		if (_1 < 0 || _1 >= _0024PSb.m_filterPlanInfos.Count)
+		if (p1 < 0 || p1 >= _0024mtb.m_filterPlanInfos.Count)
 		{
 			return null;
 		}
-		return _0024PSb.m_filterPlanInfos.get_Item(_1);
+		return _0024mtb.m_filterPlanInfos.get_Item(p1);
 	}
 
-	public void _0024oiE(SoulFilterPlanInfo _1)
+	public void _0024EJE(SoulFilterPlanInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_0024PSb.m_filterPlanInfos.Add(_1);
-			_0024PSb._0024uGd();
+			_0024mtb.m_filterPlanInfos.Add(p1);
+			_0024mtb._0024wHd();
 		}
 	}
 
-	public void _0024OiE(List<SoulFilterPlanInfo> _1)
+	public void _0024fJE(List<SoulFilterPlanInfo> p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_0024PSb.m_filterPlanInfos.AddRange(_1);
-			_0024PSb._0024uGd();
+			_0024mtb.m_filterPlanInfos.AddRange(p1);
+			_0024mtb._0024wHd();
 		}
 	}
 
-	public void _0024piE(int _1, SoulFilterPlanInfo _1)
+	public void _0024FJE(int p1, SoulFilterPlanInfo p2)
 	{
-		if (_1 != null)
+		if (p2 != null)
 		{
-			_0024PSb.m_filterPlanInfos.set_Item(_1, _1);
-			_0024PSb._0024uGd();
+			_0024mtb.m_filterPlanInfos.set_Item(p1, p2);
+			_0024mtb._0024wHd();
 		}
 	}
 
-	public void _0024PiE(int _1, string _1)
+	public void _0024gJE(int p1, string p2)
 	{
-		SoulFilterPlanInfo soulFilterPlanInfo = _0024NiE(_1);
-		if (soulFilterPlanInfo != null && _1 != null)
+		SoulFilterPlanInfo soulFilterPlanInfo = _0024eJE(p1);
+		if (soulFilterPlanInfo != null && p2 != null)
 		{
-			soulFilterPlanInfo.Name = _1;
-			_0024PSb._0024uGd();
+			soulFilterPlanInfo.Name = p2;
+			_0024mtb._0024wHd();
 		}
 	}
 
-	public void _0024qiE(int _1)
+	public void _0024GJE(int p1)
 	{
-		if (_1 >= 0 && _1 < _0024PSb.m_filterPlanInfos.Count)
+		if (p1 >= 0 && p1 < _0024mtb.m_filterPlanInfos.Count)
 		{
-			_0024PSb.m_filterPlanInfos.RemoveAt(_1);
-			_0024PSb._0024uGd();
+			_0024mtb.m_filterPlanInfos.RemoveAt(p1);
+			_0024mtb._0024wHd();
 		}
 	}
 }

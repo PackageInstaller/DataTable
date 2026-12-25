@@ -772,5 +772,77 @@
       500
     ],
     "Rate": 1
+  },
+  {
+    "ID": 7501,
+    "GroupId": 9,
+    "RankRange": [
+      1,
+      1
+    ],
+    "Rate": 40
+  },
+  {
+    "ID": 7502,
+    "GroupId": 9,
+    "RankRange": [
+      2,
+      2
+    ],
+    "Rate": 20
+  },
+  {
+    "ID": 7503,
+    "GroupId": 9,
+    "RankRange": [
+      3,
+      3
+    ],
+    "Rate": 10
+  },
+  {
+    "ID": 7504,
+    "GroupId": 9,
+    "RankRange": [
+      4,
+      5
+    ],
+    "Rate": 5
+  },
+  {
+    "ID": 7505,
+    "GroupId": 9,
+    "RankRange": [
+      6,
+      10
+    ],
+    "Rate": 4
+  },
+  {
+    "ID": 7506,
+    "GroupId": 9,
+    "RankRange": [
+      11,
+      20
+    ],
+    "Rate": 3
+  },
+  {
+    "ID": 7507,
+    "GroupId": 9,
+    "RankRange": [
+      21,
+      100
+    ],
+    "Rate": 2
+  },
+  {
+    "ID": 7508,
+    "GroupId": 9,
+    "RankRange": [
+      101,
+      500
+    ],
+    "Rate": 1
   }
 ]

@@ -7,48 +7,48 @@ public abstract class ActorBufChangeBufLifetime : ActorBufTriggerable
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	protected ActorBufChangeBufLifetime(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufChangeBufLifetime(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetCollectorSpecificSelf(m_owner);
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
+		m_bufEffectTargetsCollector._0024plC();
 		_0024im();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		return _0024JkC().Count > 0;
+		return _0024hlC().Count > 0;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		List<BufCategory> list = new List<BufCategory>();
+		List<BufCategory> p = new List<BufCategory>();
 		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024Im());
 		if (configDataBufCategorySetInfo != null)
 		{
-			list = configDataBufCategorySetInfo.Categories;
+			p = configDataBufCategorySetInfo.Categories;
 		}
-		m_owner._0024Cab();
-		ActorBufTriggerHelper._0024AU(_0024JkC(), list, _0024jm(), _0024Jm(), _0024km(), _0024Km(), _0024lm(), _0024Lm());
-		m_owner._0024Cab();
+		m_owner._0024hAb();
+		ActorBufTriggerHelper._0024cU(_0024hlC(), p, _0024jm(), _0024Jm(), _0024km(), _0024Km(), _0024lm(), _0024Lm());
+		m_owner._0024hAb();
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
 	protected void _0024im()
 	{
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
 	protected int _0024Im()

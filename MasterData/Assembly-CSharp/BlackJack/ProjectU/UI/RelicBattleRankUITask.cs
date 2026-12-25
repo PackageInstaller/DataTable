@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class RelicBattleRankUITask(string _1) : CommonActivityRankUITask(_1)
+public class RelicBattleRankUITask(string p1) : CommonActivityRankUITask(p1)
 {
 	private RelicBattleRankUIController m_relicRankCtrl;
 
@@ -44,39 +44,39 @@ public class RelicBattleRankUITask(string _1) : CommonActivityRankUITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_layerControllDesaArray;
 
-	public static void StartTask(UIIntent _1, RankingListType _1 = RankingListType.RankingListType_RelicBattleTotalDamage, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartTask(UIIntent p1, RankingListType p2 = RankingListType.RankingListType_RelicBattleTotalDamage, Action<bool> p3 = null, Action<bool> p4 = null)
 	{
-		if (!RelicBattleMainUtil.IsFuncOpen(_1: true))
+		if (!RelicBattleMainUtil.IsFuncOpen(p1: true))
 		{
-			_1?.Invoke(obj: false);
-			_1?.Invoke(obj: false);
+			p4?.Invoke(obj: false);
+			p3?.Invoke(obj: false);
 			return;
 		}
 		int curEntryId = RelicBattleMainUtil.GetCurEntryId();
-		List<RankingListType> list = new List<RankingListType>
+		List<RankingListType> p5 = new List<RankingListType>
 		{
 			RankingListType.RankingListType_RelicBattleTotalDamage,
 			RankingListType.RankingListType_RelicBattleCharDamage,
 			RankingListType.RankingListType_RelicBattleSkillDamage
 		};
-		List<int> list2 = new List<int> { curEntryId, curEntryId, curEntryId };
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(RelicBattleRankUITask).Name);
-		uIIntentReturnable.SetParam(CommonActivityRankUITask.ParamKey_RankingListType, list);
-		uIIntentReturnable.SetParam(CommonActivityRankUITask.ParamKey_RankingParam, list2);
-		uIIntentReturnable.SetParam(CommonActivityRankUITask.ParamKey_SelectedRankingListType, _1);
+		List<int> p6 = new List<int> { curEntryId, curEntryId, curEntryId };
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(RelicBattleRankUITask).Name);
+		uIIntentReturnable.SetParam(CommonActivityRankUITask.ParamKey_RankingListType, p5);
+		uIIntentReturnable.SetParam(CommonActivityRankUITask.ParamKey_RankingParam, p6);
+		uIIntentReturnable.SetParam(CommonActivityRankUITask.ParamKey_SelectedRankingListType, p2);
 		uIIntentReturnable.SetParam(CommonActivityRankUITask.ParamKey_SelectedRankingListParam, curEntryId);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
+		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, p3, p3: true, p4);
 	}
 
-	public static RelicBattleCompletedInfo GetCompleteInfo(string _1, List<RelicBattleCompletedInfo> _1)
+	public static RelicBattleCompletedInfo GetCompleteInfo(string p1, List<RelicBattleCompletedInfo> p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return null;
 		}
-		foreach (RelicBattleCompletedInfo item in _1)
+		foreach (RelicBattleCompletedInfo item in p2)
 		{
-			if (item.UserId == _1)
+			if (item.UserId == p1)
 			{
 				return item;
 			}
@@ -84,14 +84,14 @@ public class RelicBattleRankUITask(string _1) : CommonActivityRankUITask(_1)
 		return null;
 	}
 
-	public static string GetSeasonStr(int _1)
+	public static string GetSeasonStr(int p1)
 	{
-		return string.Format(StringTableId.StringTableId_RelicBattleSeasonTip.GetString(), UIUtility.GetChineseNumbers(_1));
+		return string.Format(StringTableId.StringTableId_RelicBattleSeasonTip.GetString(), UIUtility.GetChineseNumbers(p1));
 	}
 
-	public static string GetSeasonNameStr(int _1)
+	public static string GetSeasonNameStr(int p1)
 	{
-		ConfigDataRelicBattleEntryInfo configDataRelicBattleEntryInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleEntryInfo(_1);
+		ConfigDataRelicBattleEntryInfo configDataRelicBattleEntryInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleEntryInfo(p1);
 		int num = configDataRelicBattleEntryInfo?.RelicIds.get_Item(configDataRelicBattleEntryInfo.RelicIds.Count - 1) ?? 0;
 		if (num == 0)
 		{
@@ -113,9 +113,9 @@ public class RelicBattleRankUITask(string _1) : CommonActivityRankUITask(_1)
 		return false;
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			List<RankingListType> classParam = uIIntentCustom.GetClassParam<List<RankingListType>>(CommonActivityRankUITask.ParamKey_RankingListType);
 			List<int> classParam2 = uIIntentCustom.GetClassParam<List<int>>(CommonActivityRankUITask.ParamKey_RankingParam);
@@ -124,8 +124,8 @@ public class RelicBattleRankUITask(string _1) : CommonActivityRankUITask(_1)
 			{
 				rankingListType = classParam.GetValueSafely(0, RankingListType.RankingListType_None);
 			}
-			int num = ((classParam2 != null && classParam2.Count >= classParam.IndexOf(rankingListType)) ? classParam2.get_Item(classParam.IndexOf(rankingListType)) : 0);
-			SendGetRankingInfoReq(rankingListType, num, _1);
+			int p3 = ((classParam2 != null && classParam2.Count >= classParam.IndexOf(rankingListType)) ? classParam2.get_Item(classParam.IndexOf(rankingListType)) : 0);
+			SendGetRankingInfoReq(rankingListType, p3, p2);
 		}
 	}
 
@@ -138,76 +138,76 @@ public class RelicBattleRankUITask(string _1) : CommonActivityRankUITask(_1)
 		m_relicRankCtrl.UpdateRelicRank(m_rankingListType, m_rankingParam, m_rankingListInfo, GetBattleRecord(m_rankingListType, m_rankingParam));
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_relicRankCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_relicRankCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	protected override void OnTabToggleClick(RankingListType _1, int _1)
+	protected override void OnTabToggleClick(RankingListType p1, int p2)
 	{
-		if (m_rankingListType != _1)
+		if (m_rankingListType != p1)
 		{
-			m_rankingListType = _1;
-			SendGetRankingInfoReq(m_rankingListType, m_rankingParam, delegate
+			m_rankingListType = p1;
+			SendGetRankingInfoReq(m_rankingListType, m_rankingParam, (bool flag) =>
 			{
 				StartUpdatePipeLine();
 			});
 		}
 	}
 
-	private void OnSeasonBtnClick(int _1)
+	private void OnSeasonBtnClick(int p1)
 	{
-		if (m_rankingParam != _1)
+		if (m_rankingParam != p1)
 		{
-			m_rankingParam = _1;
-			SendGetRankingInfoReq(m_rankingListType, m_rankingParam, delegate
+			m_rankingParam = p1;
+			SendGetRankingInfoReq(m_rankingListType, m_rankingParam, (bool flag) =>
 			{
 				StartUpdatePipeLine();
 			});
 		}
 	}
 
-	private void SendGetRankingInfoReq(RankingListType _1, int _1, Action<bool> _1)
+	private void SendGetRankingInfoReq(RankingListType p1, int p2, Action<bool> p3)
 	{
 		RankingListInfo rankingListInfo = null;
-		string text = RankingListHelper._0024Ykb(_1, _1);
-		rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+		string p4 = RankingListHelper._0024Elb(p1, p2);
+		rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p4);
 		if (rankingListInfo == null)
 		{
-			ClearBattleRecord(_1, _1);
+			ClearBattleRecord(p1, p2);
 		}
-		CommonActivityRankUITask.SendRankingListReq(_1, _1, (bool flag) =>
+		CommonActivityRankUITask.SendRankingListReq(p1, p2, (bool flag) =>
 		{
 			if (!flag)
 			{
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1(obj: false);
+					p3(obj: false);
 				}
 			}
 			else
 			{
-				GetRankRelicBattleRecord(_1, _1, _1);
+				GetRankRelicBattleRecord(p1, p2, p3);
 			}
 		});
 	}
 
-	private void GetRankRelicBattleRecord(RankingListType _1, int _1, Action<bool> _1 = null)
+	private void GetRankRelicBattleRecord(RankingListType p1, int p2, Action<bool> p3 = null)
 	{
-		string text = RankingListHelper._0024Ykb(_1, _1);
-		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+		string p4 = RankingListHelper._0024Elb(p1, p2);
+		RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p4);
 		if (rankingListInfo == null || rankingListInfo.PlayerList == null || rankingListInfo.PlayerList.Count == 0)
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1(obj: true);
+				p3(obj: true);
 			}
 			return;
 		}
 		string singleUserId = string.Empty;
 		List<string> list = new List<string>();
-		if (_1 == RankingListType.RankingListType_RelicBattleTotalDamage || GetBattleRecord(_1, _1) != null)
+		if (p1 == RankingListType.RankingListType_RelicBattleTotalDamage || GetBattleRecord(p1, p2) != null)
 		{
-			singleUserId = GameStaticVar.gamePlayer._0024ojD();
+			singleUserId = GameStaticVar.gamePlayer._0024qkD();
 			list.Add(singleUserId);
 		}
 		else
@@ -219,152 +219,152 @@ public class RelicBattleRankUITask(string _1) : CommonActivityRankUITask(_1)
 					list.Add(player.UserSummary.UserId);
 				}
 			}
-			list.Add(GameStaticVar.gamePlayer._0024ojD());
+			list.Add(GameStaticVar.gamePlayer._0024qkD());
 		}
-		int completeType = ((_1 == RankingListType.RankingListType_RelicBattleTotalDamage) ? 1 : ((_1 == RankingListType.RankingListType_RelicBattleCharDamage) ? 2 : 3));
+		int completeType = ((p1 == RankingListType.RankingListType_RelicBattleTotalDamage) ? 1 : ((p1 == RankingListType.RankingListType_RelicBattleCharDamage) ? 2 : 3));
 		int userIdistCount = list.Count;
-		RelicBattleRecordGetNetTask relicBattleRecordGetNetTask = new RelicBattleRecordGetNetTask(list, _1, 2, completeType, _1: false);
+		RelicBattleRecordGetNetTask relicBattleRecordGetNetTask = new RelicBattleRecordGetNetTask(list, p2, 2, completeType, p5: false);
 		relicBattleRecordGetNetTask.EventOnStop += (Task task) =>
 		{
 			RelicBattleRecordGetNetTask relicBattleRecordGetNetTask2 = task as RelicBattleRecordGetNetTask;
 			if (relicBattleRecordGetNetTask2.Result != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(relicBattleRecordGetNetTask2.Result);
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1(obj: false);
+					p3(obj: false);
 				}
 			}
 			else
 			{
-				List<RelicBattleCompletedInfo> list2 = ((_1 == RankingListType.RankingListType_RelicBattleSkillDamage) ? relicBattleRecordGetNetTask2.SkillDamageCompInfos : ((_1 == RankingListType.RankingListType_RelicBattleCharDamage) ? relicBattleRecordGetNetTask2.CharDamageCompInfos : relicBattleRecordGetNetTask2.TotalDamageCompInfos));
-				Debug.Log($"RelicBattleRankUITask record getrecord {_1},{_1},{completeType},{list2.Count},{userIdistCount},{singleUserId})");
+				List<RelicBattleCompletedInfo> list2 = ((p1 == RankingListType.RankingListType_RelicBattleSkillDamage) ? relicBattleRecordGetNetTask2.SkillDamageCompInfos : ((p1 == RankingListType.RankingListType_RelicBattleCharDamage) ? relicBattleRecordGetNetTask2.CharDamageCompInfos : relicBattleRecordGetNetTask2.TotalDamageCompInfos));
+				Debug.Log($"RelicBattleRankUITask record getrecord {p1},{p2},{completeType},{list2.Count},{userIdistCount},{singleUserId})");
 				if (string.IsNullOrEmpty(singleUserId))
 				{
-					SetBattleRecord(_1, _1, list2);
+					SetBattleRecord(p1, p2, list2);
 				}
 				else
 				{
-					RelicBattleCompletedInfo relicBattleCompletedInfo = ((list2 != null && list2.Count > 0) ? list2.get_Item(0) : null);
-					SetBattleRecordofSingle(_1, _1, singleUserId, relicBattleCompletedInfo);
+					RelicBattleCompletedInfo p5 = ((list2 != null && list2.Count > 0) ? list2.get_Item(0) : null);
+					SetBattleRecordofSingle(p1, p2, singleUserId, p5);
 				}
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1(obj: true);
+					p3(obj: true);
 				}
 			}
 		};
 		relicBattleRecordGetNetTask.Start();
 	}
 
-	private void GetTotalRelicBattleRecord(string _1, int _1, Action<bool> _1 = null)
+	private void GetTotalRelicBattleRecord(string p1, int p2, Action<bool> p3 = null)
 	{
 		RankingListType rankType = RankingListType.RankingListType_RelicBattleTotalDamage;
-		if (GetBattleRecord(rankType, _1, _1) != null)
+		if (GetBattleRecord(rankType, p2, p1) != null)
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1(obj: true);
+				p3(obj: true);
 			}
 			return;
 		}
-		RelicBattleRecordGetNetTask relicBattleRecordGetNetTask = new RelicBattleRecordGetNetTask(new List<string> { _1 }, _1, 2, 1, _1: false);
+		RelicBattleRecordGetNetTask relicBattleRecordGetNetTask = new RelicBattleRecordGetNetTask(new List<string> { p1 }, p2, 2, 1, p5: false);
 		relicBattleRecordGetNetTask.EventOnStop += (Task task) =>
 		{
 			RelicBattleRecordGetNetTask relicBattleRecordGetNetTask2 = task as RelicBattleRecordGetNetTask;
 			if (relicBattleRecordGetNetTask2.Result != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(relicBattleRecordGetNetTask2.Result);
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1(obj: false);
+					p3(obj: false);
 				}
 			}
 			else
 			{
-				Debug.Log($"RelicBattleRankUITask record getSingle {rankType},{_1},{_1},{relicBattleRecordGetNetTask2.TotalDamageCompInfos.Count})");
+				Debug.Log($"RelicBattleRankUITask record getSingle {rankType},{p2},{p1},{relicBattleRecordGetNetTask2.TotalDamageCompInfos.Count})");
 				if (relicBattleRecordGetNetTask2.TotalDamageCompInfos.Count > 0)
 				{
-					SetBattleRecordofSingle(RankingListType.RankingListType_RelicBattleTotalDamage, _1, _1, relicBattleRecordGetNetTask2.TotalDamageCompInfos.get_Item(0));
+					SetBattleRecordofSingle(RankingListType.RankingListType_RelicBattleTotalDamage, p2, p1, relicBattleRecordGetNetTask2.TotalDamageCompInfos.get_Item(0));
 				}
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1(obj: true);
+					p3(obj: true);
 				}
 			}
 		};
 		relicBattleRecordGetNetTask.Start();
 	}
 
-	private void ClearBattleRecord(RankingListType _1, int _1)
+	private void ClearBattleRecord(RankingListType p1, int p2)
 	{
-		Debug.Log($"RelicBattleRankUITask record clearRecord {_1},{_1})");
-		SetBattleRecord(_1, _1, null);
+		Debug.Log($"RelicBattleRankUITask record clearRecord {p1},{p2})");
+		SetBattleRecord(p1, p2, null);
 	}
 
-	private List<RelicBattleCompletedInfo> GetBattleRecord(RankingListType _1, int _1)
+	private List<RelicBattleCompletedInfo> GetBattleRecord(RankingListType p1, int p2)
 	{
 		List<RelicBattleCompletedInfo> value = null;
-		if (_1 == RankingListType.RankingListType_RelicBattleTotalDamage)
+		if (p1 == RankingListType.RankingListType_RelicBattleTotalDamage)
 		{
-			m_totalRecords.TryGetValue(_1, out value);
+			m_totalRecords.TryGetValue(p2, out value);
 		}
-		if (_1 == RankingListType.RankingListType_RelicBattleCharDamage)
+		if (p1 == RankingListType.RankingListType_RelicBattleCharDamage)
 		{
-			m_charRecords.TryGetValue(_1, out value);
+			m_charRecords.TryGetValue(p2, out value);
 		}
-		if (_1 == RankingListType.RankingListType_RelicBattleSkillDamage)
+		if (p1 == RankingListType.RankingListType_RelicBattleSkillDamage)
 		{
-			m_skillRecords.TryGetValue(_1, out value);
+			m_skillRecords.TryGetValue(p2, out value);
 		}
 		return value;
 	}
 
-	private RelicBattleCompletedInfo GetBattleRecord(RankingListType _1, int _1, string _1)
+	private RelicBattleCompletedInfo GetBattleRecord(RankingListType p1, int p2, string p3)
 	{
-		List<RelicBattleCompletedInfo> battleRecord = GetBattleRecord(_1, _1);
+		List<RelicBattleCompletedInfo> battleRecord = GetBattleRecord(p1, p2);
 		if (battleRecord != null)
 		{
 			foreach (RelicBattleCompletedInfo item in battleRecord)
 			{
-				if (item.UserId == _1)
+				if (item.UserId == p3)
 				{
 					return item;
 				}
 			}
 		}
-		Debug.Log($"RelicBattleRankUITask record get {_1},{_1},{_1} not found");
+		Debug.Log($"RelicBattleRankUITask record get {p1},{p2},{p3} not found");
 		return null;
 	}
 
-	private void SetBattleRecord(RankingListType _1, int _1, List<RelicBattleCompletedInfo> _1)
+	private void SetBattleRecord(RankingListType p1, int p2, List<RelicBattleCompletedInfo> p3)
 	{
-		if (_1 == RankingListType.RankingListType_RelicBattleTotalDamage)
+		if (p1 == RankingListType.RankingListType_RelicBattleTotalDamage)
 		{
-			m_totalRecords.set_Item(_1, _1);
+			m_totalRecords.set_Item(p2, p3);
 		}
-		if (_1 == RankingListType.RankingListType_RelicBattleCharDamage)
+		if (p1 == RankingListType.RankingListType_RelicBattleCharDamage)
 		{
-			m_charRecords.set_Item(_1, _1);
+			m_charRecords.set_Item(p2, p3);
 		}
-		if (_1 == RankingListType.RankingListType_RelicBattleSkillDamage)
+		if (p1 == RankingListType.RankingListType_RelicBattleSkillDamage)
 		{
-			m_skillRecords.set_Item(_1, _1);
+			m_skillRecords.set_Item(p2, p3);
 		}
 	}
 
-	private void SetBattleRecordofSingle(RankingListType _1, int _1, string _1, RelicBattleCompletedInfo _1)
+	private void SetBattleRecordofSingle(RankingListType p1, int p2, string p3, RelicBattleCompletedInfo p4)
 	{
-		if (_1 == null)
+		if (p4 == null)
 		{
 			return;
 		}
-		List<RelicBattleCompletedInfo> list = GetBattleRecord(_1, _1);
-		RelicBattleCompletedInfo battleRecord = GetBattleRecord(_1, _1, _1);
+		List<RelicBattleCompletedInfo> list = GetBattleRecord(p1, p2);
+		RelicBattleCompletedInfo battleRecord = GetBattleRecord(p1, p2, p3);
 		if (list == null)
 		{
 			list = new List<RelicBattleCompletedInfo>();
-			SetBattleRecord(_1, _1, list);
+			SetBattleRecord(p1, p2, list);
 		}
 		if (list == null)
 		{
@@ -377,23 +377,23 @@ public class RelicBattleRankUITask(string _1) : CommonActivityRankUITask(_1)
 			{
 				list.Remove(battleRecord);
 			}
-			battleRecord = GetBattleRecord(_1, _1, _1);
+			battleRecord = GetBattleRecord(p1, p2, p3);
 		}
-		list.Add(_1);
+		list.Add(p4);
 	}
 
-	private void OnDetailBtnClick(string _1)
+	private void OnDetailBtnClick(string p1)
 	{
 		if (m_rankingListType == RankingListType.RankingListType_RelicBattleTotalDamage)
 		{
-			GetTotalRelicBattleRecord(_1, m_rankingParam, delegate
+			GetTotalRelicBattleRecord(p1, m_rankingParam, (bool flag) =>
 			{
-				m_relicRankCtrl.ShowDetailTip(m_rankingListType, m_rankingParam, GetBattleRecord(m_rankingListType, m_rankingParam, _1));
+				m_relicRankCtrl.ShowDetailTip(m_rankingListType, m_rankingParam, GetBattleRecord(m_rankingListType, m_rankingParam, p1));
 			});
 		}
 		else
 		{
-			m_relicRankCtrl.ShowDetailTip(m_rankingListType, m_rankingParam, GetBattleRecord(m_rankingListType, m_rankingParam, _1));
+			m_relicRankCtrl.ShowDetailTip(m_rankingListType, m_rankingParam, GetBattleRecord(m_rankingListType, m_rankingParam, p1));
 		}
 	}
 }

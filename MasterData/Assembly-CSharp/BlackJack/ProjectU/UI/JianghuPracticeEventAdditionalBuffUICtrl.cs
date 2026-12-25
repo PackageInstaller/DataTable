@@ -22,23 +22,23 @@ public class JianghuPracticeEventAdditionalBuffUICtrl : UIControllerBase
 	[AutoBind("./ConditionsText", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_conditionsText;
 
-	public void UpdateView(ConfigDataCliqueChallengeEventInfo _1, List<int> _1)
+	public void UpdateView(ConfigDataCliqueChallengeEventInfo p1, List<int> p2)
 	{
 		JianghuPracticeDataModel instance = Singleton<JianghuPracticeDataModel>.Instance;
-		if (_1 == null)
+		if (p2 == null)
 		{
-			m_bonusRoot.SetActiveSafely(_1: false);
+			m_bonusRoot.SetActiveSafely(p2: false);
 			return;
 		}
-		bool flag = instance.IsSSRSelectedInActors(_1);
-		m_bonusRoot.SetActiveSafely(flag);
-		m_switchState.SetToUIStateExtra(instance.CanEventHaveBonusForDisplay(_1.ID, _1, out var _) ? "Completed" : "Normal");
-		m_condStarNum.text = instance.GetAllStarNumOfSSRinActors(_1).ToString();
-		int eventLevelBonusBattleAssistIdForDisplay = instance.GetEventLevelBonusBattleAssistIdForDisplay(_1.ID, _1);
+		bool p3 = instance.IsSSRSelectedInActors(p2);
+		m_bonusRoot.SetActiveSafely(p3);
+		m_switchState.SetToUIStateExtra(instance.CanEventHaveBonusForDisplay(p1.ID, p2, out var _) ? "Completed" : "Normal");
+		m_condStarNum.text = instance.GetAllStarNumOfSSRinActors(p2).ToString();
+		int eventLevelBonusBattleAssistIdForDisplay = instance.GetEventLevelBonusBattleAssistIdForDisplay(p1.ID, p2);
 		if (eventLevelBonusBattleAssistIdForDisplay != 0)
 		{
 			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(eventLevelBonusBattleAssistIdForDisplay);
-			m_conditionsText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
+			m_conditionsText.text = ConfigDataUtils._0024Shb(configDataBattleAssistInfo.AssistDescStrKey);
 		}
 	}
 }

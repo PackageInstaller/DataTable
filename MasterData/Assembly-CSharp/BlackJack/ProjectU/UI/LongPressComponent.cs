@@ -26,14 +26,14 @@ public class LongPressComponent : MonoBehaviour, IPointerDownHandler, IEventSyst
 
 	private event Action EventOnPointUp;
 
-	public void SetBasicParam(float _1 = 1f, float _1 = 0.3f, Action _1 = null, Action _1 = null, Action _1 = null, bool _1 = true)
+	public void SetBasicParam(float p1 = 1f, float p2 = 0.3f, Action p3 = null, Action p4 = null, Action p5 = null, bool p6 = true)
 	{
-		Interval = _1;
-		Delay = _1;
-		EventOnLongPress = _1;
-		EventOnPointDown = _1;
-		EventOnPointUp = _1;
-		IsNeedEventOnLongPressLoop = _1;
+		Interval = p2;
+		Delay = p1;
+		EventOnLongPress = p3;
+		EventOnPointDown = p4;
+		EventOnPointUp = p5;
+		IsNeedEventOnLongPressLoop = p6;
 	}
 
 	private void Update()
@@ -49,7 +49,7 @@ public class LongPressComponent : MonoBehaviour, IPointerDownHandler, IEventSyst
 		}
 	}
 
-	public void OnPointerDown(PointerEventData _1)
+	public void OnPointerDown(PointerEventData p1)
 	{
 		hasInvokeLongPressEvent = false;
 		m_isPointDown = true;
@@ -60,7 +60,7 @@ public class LongPressComponent : MonoBehaviour, IPointerDownHandler, IEventSyst
 		}
 	}
 
-	public void OnPointerUp(PointerEventData _1)
+	public void OnPointerUp(PointerEventData p1)
 	{
 		m_isPointDown = false;
 		if (EventOnPointUp != null)
@@ -69,7 +69,7 @@ public class LongPressComponent : MonoBehaviour, IPointerDownHandler, IEventSyst
 		}
 	}
 
-	public void OnPointerExit(PointerEventData _1)
+	public void OnPointerExit(PointerEventData p1)
 	{
 		m_isPointDown = false;
 	}

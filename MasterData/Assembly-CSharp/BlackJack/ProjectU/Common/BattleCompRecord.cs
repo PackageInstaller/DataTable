@@ -3,80 +3,80 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common;
 
-public class BattleCompRecord(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCompRecord, IBattleCompBase
+public class BattleCompRecord(IBattleCompOwner p1) : BattleCompBase(p1), IBattleCompRecord, IBattleCompBase
 {
 	protected BattleRecord m_record = new BattleRecord();
 
-	public override bool _0024BDC()
+	public override bool _0024WeC()
 	{
-		if (!base._0024BDC())
+		if (!base._0024WeC())
 		{
 			return false;
 		}
 		m_record.m_version = ConfigDataLoader.Instance.GetConfigDataVersionInfo(3).Value;
-		m_record.m_randomSeed = m_compBasicCtx._0024HDC();
-		m_record.m_battleType = m_compBasicCtx._0024MDC();
+		m_record.m_randomSeed = m_compBasicCtx._0024CEC();
+		m_record.m_battleType = m_compBasicCtx._0024HEC();
 		return true;
 	}
 
-	public override bool _0024iUC()
+	public override bool _0024IVC()
 	{
-		if (!base._0024iUC())
+		if (!base._0024IVC())
 		{
 			return false;
 		}
-		m_record.m_battleSceneId = m_compBasicCtx._0024dDC().ID;
+		m_record.m_battleSceneId = m_compBasicCtx._0024yeC().ID;
 		return true;
 	}
 
-	public BattleRecord _0024XAd()
+	public BattleRecord _0024YBd()
 	{
 		return m_record;
 	}
 
-	public void _0024yAd(FightCmd _1)
+	public void _0024zBd(FightCmd p1)
 	{
-		m_record._0024Yeb(_1);
-		DebugUtility._0024qdb("Record cmd:{0}, total count:{1}", _1.ToString(), m_record._0024aEb());
+		m_record._0024Efb(p1);
+		DebugUtility._0024VDb("Record cmd:{0}, total count:{1}", p1.ToString(), m_record._0024gfb());
 	}
 
-	public void _0024YAd(PlayerTeamBattleFormationInfo _1)
+	public void _0024ZBd(PlayerTeamBattleFormationInfo p1)
 	{
-		int num = m_record.m_playerFormationList.FindIndex((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo) => playerTeamBattleFormationInfo.m_playerCtxKey == _1.m_playerCtxKey);
+		int num = m_record.m_playerFormationList.FindIndex((PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo) => playerTeamBattleFormationInfo.m_playerCtxKey == p1.m_playerCtxKey);
 		if (num != -1)
 		{
-			m_record.m_playerFormationList.set_Item(num, _1);
+			m_record.m_playerFormationList.set_Item(num, p1);
 		}
 		else
 		{
-			m_record.m_playerFormationList.Add(_1);
+			m_record.m_playerFormationList.Add(p1);
 		}
 	}
 
-	public void _0024zAd(ControllerId _1, Dictionary<int, int> _1)
+	public void _0024acd(ControllerId p1, Dictionary<int, int> p2)
 	{
 		foreach (PlayerTeamBattleFormationInfo playerFormation in m_record.m_playerFormationList)
 		{
-			if (playerFormation.m_controllerId != _1)
+			if (playerFormation.m_controllerId != p1)
 			{
 				continue;
 			}
 			foreach (PlayerTeamBattleFormationInfo.Item member in playerFormation.m_members)
 			{
-				if (_1.ContainsKey(member.m_actorId) && _1.get_Item(member.m_actorId) != 0)
+				if (p2.ContainsKey(member.m_actorId) && p2.get_Item(member.m_actorId) != 0)
 				{
-					member.m_actionValue = _1.get_Item(member.m_actorId);
+					member.m_actionValue = p2.get_Item(member.m_actorId);
 				}
 			}
 		}
 	}
 
-	public List<int> _0024ZAd(ControllerId _1)
+	public List<int> _0024Acd(ControllerId p1)
 	{
 		List<PlayerTeamBattleFormationInfo.Item> list = new List<PlayerTeamBattleFormationInfo.Item>();
 		foreach (PlayerTeamBattleFormationInfo playerFormation in m_record.m_playerFormationList)
 		{
-			if (playerFormation.m_controllerId != _1)
+			if (playerFormation.m_controllerId != p1)
 			{
 				continue;
 			}
@@ -94,68 +94,68 @@ public class BattleCompRecord(IBattleCompOwner _1) : BattleCompBase(_1), IBattle
 		return charIds;
 	}
 
-	public void _0024abd(BattleCamp _1, int _1)
+	public void _0024bcd(BattleCamp p1, int p2)
 	{
-		if (_1 == 0)
+		if (p2 == 0)
 		{
 			return;
 		}
-		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1);
+		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p2);
 		if (configDataBattleAssistInfo == null)
 		{
 			return;
 		}
 		if (configDataBattleAssistInfo.AssistType == BattleAssistType.BattleAssistType_TearlessGateAssist || configDataBattleAssistInfo.AssistType == BattleAssistType.BattleAssistType_EightDiagram)
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case BattleCamp.Attack:
-				m_record.m_attackCampBattleAssist.Add(_1);
+				m_record.m_attackCampBattleAssist.Add(p2);
 				m_record.m_attackCampBattleAssist.Sort();
 				break;
 			case BattleCamp.Defend:
-				m_record.m_defendCampBattleAssist.Add(_1);
+				m_record.m_defendCampBattleAssist.Add(p2);
 				m_record.m_defendCampBattleAssist.Sort();
 				break;
 			}
 			return;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case BattleCamp.Attack:
-			if (!m_record.m_attackCampBattleAssist.Contains(_1))
+			if (!m_record.m_attackCampBattleAssist.Contains(p2))
 			{
-				m_record.m_attackCampBattleAssist.Add(_1);
+				m_record.m_attackCampBattleAssist.Add(p2);
 				m_record.m_attackCampBattleAssist.Sort();
 			}
 			break;
 		case BattleCamp.Defend:
-			if (!m_record.m_defendCampBattleAssist.Contains(_1))
+			if (!m_record.m_defendCampBattleAssist.Contains(p2))
 			{
-				m_record.m_defendCampBattleAssist.Add(_1);
+				m_record.m_defendCampBattleAssist.Add(p2);
 				m_record.m_defendCampBattleAssist.Sort();
 			}
 			break;
 		}
 	}
 
-	public bool _0024Abd(BattleCamp _1, int _1)
+	public bool _0024Bcd(BattleCamp p1, int p2)
 	{
-		return _1 switch
+		return p1 switch
 		{
-			BattleCamp.Attack => m_record.m_attackCampBattleAssist.Remove(_1), 
-			BattleCamp.Defend => m_record.m_defendCampBattleAssist.Remove(_1), 
+			BattleCamp.Attack => m_record.m_attackCampBattleAssist.Remove(p2), 
+			BattleCamp.Defend => m_record.m_defendCampBattleAssist.Remove(p2), 
 			_ => false, 
 		};
 	}
 
-	public void _0024bbd(ControllerId _1, PlayerTeamBattleFormationInfo.HuanShouItem _1)
+	public void _0024ccd(ControllerId p1, PlayerTeamBattleFormationInfo.HuanShouItem p2)
 	{
 		foreach (PlayerTeamBattleFormationInfo playerFormation in m_record.m_playerFormationList)
 		{
-			if (playerFormation.m_controllerId == _1)
+			if (playerFormation.m_controllerId == p1)
 			{
-				playerFormation.m_huanShouItem = _1;
+				playerFormation.m_huanShouItem = p2;
 				break;
 			}
 		}

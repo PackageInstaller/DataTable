@@ -96,10 +96,10 @@ public class NankeDreamLevelUIController : UIControllerBase
 		Initialize();
 	}
 
-	public void UpdateView(ConfigDataRiftReviewSectionInfo _1, RiftChapterDifficult _1)
+	public void UpdateView(ConfigDataRiftReviewSectionInfo p1, RiftChapterDifficult p2)
 	{
-		m_sectionInfo = _1;
-		m_difficulty = _1;
+		m_sectionInfo = p1;
+		m_difficulty = p2;
 		m_levelInfo = ConfigDataLoader.Instance.GetConfigDataRiftReviewLevelInfo(m_sectionInfo.RiftLevelId);
 		m_mainUIStateController.SetToUIStateExtra("Show");
 		UpdateLevelInfo();
@@ -118,8 +118,8 @@ public class NankeDreamLevelUIController : UIControllerBase
 		m_itemDummyList.AddRange(collection);
 		foreach (GameObject itemDummy in m_itemDummyList)
 		{
-			itemDummy.SetActiveSafely(_1: false);
-			CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(itemDummy.transform, true, false);
+			itemDummy.SetActiveSafely(p2: false);
+			CommonItemIconUIController item = UIUtility.AttachCommonItemIconCtrl(itemDummy.transform, p2: true, p3: false);
 			m_dropItemCtrlList.Add(item);
 		}
 	}
@@ -133,23 +133,23 @@ public class NankeDreamLevelUIController : UIControllerBase
 
 	private void UpdateLevelInfo()
 	{
-		m_levelStageText.SetActiveSafely(_1: false);
-		m_levelNameText.text = ConfigDataUtils._0024MGb(m_sectionInfo.NameStrKey);
-		string text = ConfigDataUtils._0024MGb(m_sectionInfo.DescStrKey);
+		m_levelStageText.SetActiveSafely(p2: false);
+		m_levelNameText.text = ConfigDataUtils._0024Shb(m_sectionInfo.NameStrKey);
+		string text = ConfigDataUtils._0024Shb(m_sectionInfo.DescStrKey);
 		if (text.Contains("\\n"))
 		{
 			text = text.Replace("\\n", "\n");
 		}
 		m_levelDescText.text = text;
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(m_levelInfo.BattleSceneId);
-		m_winConditionText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
-		m_difficultValueText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterLevel) + RiftReviewUtils.GetDifficultConf(m_difficulty).RecommendLevel;
+		m_winConditionText.text = ConfigDataUtils._0024Shb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		m_difficultValueText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterLevel) + RiftReviewUtils.GetDifficultConf(m_difficulty).RecommendLevel;
 		if (!string.IsNullOrEmpty(configDataBattleSceneInfo.MinMap))
 		{
 			m_mapImage.sprite = AssetUtility.GetSprite(configDataBattleSceneInfo.MinMap);
 		}
-		m_perfectImage.SetActiveSafely(_1: false);
-		bool flag = GameStaticVar.gamePlayer._0024oce(m_sectionInfo.ID);
+		m_perfectImage.SetActiveSafely(p2: false);
+		bool flag = GameStaticVar.gamePlayer._0024qde(m_sectionInfo.ID);
 		m_passImage.SetActiveSafely(flag);
 		m_treasureBox.SetActiveSafely(configDataBattleSceneInfo.BattleTreasureBoxIds.Count > 0);
 		m_treasureBoxValueText.text = RiftUtils.GetCompleteBattleShowBoxNum(configDataBattleSceneInfo.BattleTreasureBoxIds) + "/" + configDataBattleSceneInfo.BattleTreasureBoxIds.Count;
@@ -175,46 +175,46 @@ public class NankeDreamLevelUIController : UIControllerBase
 	{
 		foreach (GameObject itemDummy in m_itemDummyList)
 		{
-			itemDummy.SetActiveSafely(_1: false);
+			itemDummy.SetActiveSafely(p2: false);
 		}
-		if (GameStaticVar.gamePlayer._0024oce(m_sectionInfo.ID))
+		if (GameStaticVar.gamePlayer._0024qde(m_sectionInfo.ID))
 		{
 			return;
 		}
-		CommonLogicUtil.ConvertDropIdToBagItemBase(m_levelInfo.FirstRewardDropId, out var );
+		CommonLogicUtil.ConvertDropIdToBagItemBase(m_levelInfo.FirstRewardDropId, out var p);
 		for (int i = 0; i < m_dropItemCtrlList.Count; i++)
 		{
 			CommonItemIconUIController commonItemIconUIController = m_dropItemCtrlList.get_Item(i);
-			if (i < .Count)
+			if (i < p.Count)
 			{
-				BagItem bagItem = .get_Item(i);
-				commonItemIconUIController.transform.parent.SetActiveSafely(_1: true);
+				BagItem bagItem = p.get_Item(i);
+				commonItemIconUIController.transform.parent.SetActiveSafely(p2: true);
 				commonItemIconUIController.SetItemInfo(bagItem, bagItem.m_count > 0);
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}
 			else
 			{
-				commonItemIconUIController.SetActiveSafely(_1: false);
+				commonItemIconUIController.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
 		m_mainUIStateController.SetToUIStateExtra("Close");
 	}
 
-	private void OnAchievementButtonClick(UIControllerBase _1)
+	private void OnAchievementButtonClick(UIControllerBase p1)
 	{
 		int battleSceneId = m_levelInfo.BattleSceneId;
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(battleSceneId);
 		if (configDataBattleSceneInfo != null)
 		{
-			NankeDreamAchievementUITask.Show(configDataBattleSceneInfo, _1: true, BattleType.BattleType_RiftReview);
+			NankeDreamAchievementUITask.Show(configDataBattleSceneInfo, p2: true, BattleType.BattleType_RiftReview);
 		}
 	}
 
-	private void OnBattleStartButtonClick(UIControllerBase _1)
+	private void OnBattleStartButtonClick(UIControllerBase p1)
 	{
 		if (EventOnBattleStartButtonClick != null)
 		{

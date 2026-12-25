@@ -129,16 +129,16 @@ public sealed class ProPeakArenaSeasonChampionInfo : IMessage<ProPeakArenaSeason
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaSeasonChampionInfo(ProPeakArenaSeasonChampionInfo _1)
+	public ProPeakArenaSeasonChampionInfo(ProPeakArenaSeasonChampionInfo p1)
 		: this()
 	{
-		SeasonId_ = _1.SeasonId_;
-		UserId_ = _1.UserId_;
-		Name_ = _1.Name_;
-		EquipTitleId_ = _1.EquipTitleId_;
-		Level_ = _1.Level_;
-		HeadIcon_ = _1.HeadIcon_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SeasonId_ = p1.SeasonId_;
+		UserId_ = p1.UserId_;
+		Name_ = p1.Name_;
+		EquipTitleId_ = p1.EquipTitleId_;
+		Level_ = p1.Level_;
+		HeadIcon_ = p1.HeadIcon_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ProPeakArenaSeasonChampionInfo : IMessage<ProPeakArenaSeason
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaSeasonChampionInfo);
+		return Equals(p1 as ProPeakArenaSeasonChampionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaSeasonChampionInfo _1)
+	public bool Equals(ProPeakArenaSeasonChampionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (EquipTitleId != _1.EquipTitleId)
+		if (EquipTitleId != p1.EquipTitleId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (HeadIcon != _1.HeadIcon)
+		if (HeadIcon != p1.HeadIcon)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ProPeakArenaSeasonChampionInfo : IMessage<ProPeakArenaSeason
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SeasonId);
 		}
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(18);
+			p1.WriteString(UserId);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (EquipTitleId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(EquipTitleId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(EquipTitleId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Level);
 		}
 		if (HeadIcon != 0L)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt64(HeadIcon);
+			p1.WriteRawTag(48);
+			p1.WriteInt64(HeadIcon);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ProPeakArenaSeasonChampionInfo : IMessage<ProPeakArenaSeason
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaSeasonChampionInfo _1)
+	public void MergeFrom(ProPeakArenaSeasonChampionInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SeasonId != 0)
+			if (p1.SeasonId != 0)
 			{
-				SeasonId = _1.SeasonId;
+				SeasonId = p1.SeasonId;
 			}
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			if (_1.EquipTitleId != 0)
+			if (p1.EquipTitleId != 0)
 			{
-				EquipTitleId = _1.EquipTitleId;
+				EquipTitleId = p1.EquipTitleId;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.HeadIcon != 0L)
+			if (p1.HeadIcon != 0L)
 			{
-				HeadIcon = _1.HeadIcon;
+				HeadIcon = p1.HeadIcon;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			case 18u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 26u:
-				Name = _1.ReadString();
+				Name = p1.ReadString();
 				break;
 			case 32u:
-				EquipTitleId = _1.ReadInt32();
+				EquipTitleId = p1.ReadInt32();
 				break;
 			case 40u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 48u:
-				HeadIcon = _1.ReadInt64();
+				HeadIcon = p1.ReadInt64();
 				break;
 			}
 		}

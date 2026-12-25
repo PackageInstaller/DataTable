@@ -7,37 +7,37 @@ namespace BlackJack.ProjectU.Common;
 public class WorldWayPointEventInfo
 {
 	[CompilerGenerated]
-	private int _0024awA;
+	private int _0024VwA;
 
 	[CompilerGenerated]
-	private byte _0024AwA;
+	private byte _0024wwA;
 
 	[CompilerGenerated]
-	private byte _0024bwA;
+	private byte _0024WwA;
 
 	[CompilerGenerated]
-	private int _0024BwA;
+	private int _0024xwA;
 
 	[CompilerGenerated]
-	private int _0024cwA;
+	private int _0024XwA;
 
 	[CompilerGenerated]
-	private DateTime _0024CwA;
+	private DateTime _0024ywA;
 
 	[CompilerGenerated]
-	private ConfigDataWayPointEventInfo _0024dwA;
+	private ConfigDataWayPointEventInfo _0024YwA;
 
 	public int EventId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024awA;
+			return _0024VwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024awA = value;
+			_0024VwA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class WorldWayPointEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AwA;
+			return _0024wwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AwA = value;
+			_0024wwA = value;
 		}
 	}
 
@@ -60,12 +60,12 @@ public class WorldWayPointEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bwA;
+			return _0024WwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bwA = value;
+			_0024WwA = value;
 		}
 	}
 
@@ -74,12 +74,12 @@ public class WorldWayPointEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024BwA;
+			return _0024xwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BwA = value;
+			_0024xwA = value;
 		}
 	}
 
@@ -88,12 +88,12 @@ public class WorldWayPointEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cwA;
+			return _0024XwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cwA = value;
+			_0024XwA = value;
 		}
 	}
 
@@ -102,12 +102,12 @@ public class WorldWayPointEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024CwA;
+			return _0024ywA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CwA = value;
+			_0024ywA = value;
 		}
 	}
 
@@ -116,18 +116,18 @@ public class WorldWayPointEventInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024dwA;
+			return _0024YwA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dwA = value;
+			_0024YwA = value;
 		}
 	}
 
-	public WorldWayPointEventInfo(int _1)
+	public WorldWayPointEventInfo(int p1)
 	{
-		EventId = _1;
-		Config = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1);
+		EventId = p1;
+		Config = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p1);
 	}
 }

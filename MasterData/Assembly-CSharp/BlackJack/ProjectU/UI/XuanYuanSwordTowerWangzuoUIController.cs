@@ -30,20 +30,20 @@ public class XuanYuanSwordTowerWangzuoUIController : UIControllerBase
 		m_whiteImage.SetParent(transform.parent.parent, worldPositionStays: true);
 	}
 
-	public void UpdateWaypointInfo(ClimbTowerWayPointInitInfo _1)
+	public void UpdateWaypointInfo(ClimbTowerWayPointInitInfo p1)
 	{
-		m_waypointInfo = _1;
-		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ((m_waypointInfo != null) ? ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(_1.InitEventId) : null);
+		m_waypointInfo = p1;
+		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ((m_waypointInfo != null) ? ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(p1.InitEventId) : null);
 		if (configDataClimbTowerEventInfo != null)
 		{
 			ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo2 = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(configDataClimbTowerEventInfo.HardMysteryShow);
-			m_bubbleImage.sprite = (XuanYuanSwordTowerClimbData.Instance.NeedHideEventDesc(_1.InitEventId) ? AssetUtility.GetSprite(configDataClimbTowerEventInfo2.PopIcon) : AssetUtility.GetSprite(configDataClimbTowerEventInfo.PopIcon));
+			m_bubbleImage.sprite = (XuanYuanSwordTowerClimbData.Instance.NeedHideEventDesc(p1.InitEventId) ? AssetUtility.GetSprite(configDataClimbTowerEventInfo2.PopIcon) : AssetUtility.GetSprite(configDataClimbTowerEventInfo.PopIcon));
 		}
 	}
 
 	public void Hide()
 	{
-		transform.SetActiveSafely(_1: false);
-		m_whiteImage.SetActiveSafely(_1: false);
+		transform.SetActiveSafely(p2: false);
+		m_whiteImage.SetActiveSafely(p2: false);
 	}
 }

@@ -20,15 +20,15 @@ public class JiuRuProTrapCollectionPageUICtrl : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_trapItemPrefab.AddPrefabController<JiuRuProTrapCollectionItemUICtrl>();
-		m_trapItemPrefab.SetActiveSafely(_1: false);
+		m_trapItemPrefab.SetActiveSafely(p2: false);
 		m_trapItemPool.Setup(m_trapItemPrefab, m_trapParent);
 	}
 
-	public void UpdateView(List<int> _1)
+	public void UpdateView(List<int> p1)
 	{
-		_1.Sort();
+		p1.Sort();
 		m_trapItemPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			m_trapItemPool.Allocate().UpdateTrapInfo(item);
 		}

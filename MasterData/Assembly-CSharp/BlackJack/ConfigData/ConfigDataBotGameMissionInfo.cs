@@ -155,7 +155,7 @@ public sealed class ConfigDataBotGameMissionInfo : IMessage<ConfigDataBotGameMis
 		}
 	}
 
-	public string MissionDesc => ConfigDataUtils._0024MGb(MissionDescStrKey);
+	public string MissionDesc => ConfigDataUtils._0024Shb(MissionDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string MissionTitleStrKey
@@ -170,7 +170,7 @@ public sealed class ConfigDataBotGameMissionInfo : IMessage<ConfigDataBotGameMis
 		}
 	}
 
-	public string MissionTitle => ConfigDataUtils._0024MGb(MissionTitleStrKey);
+	public string MissionTitle => ConfigDataUtils._0024Shb(MissionTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBotGameMissionInfo()
@@ -178,19 +178,19 @@ public sealed class ConfigDataBotGameMissionInfo : IMessage<ConfigDataBotGameMis
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBotGameMissionInfo(ConfigDataBotGameMissionInfo _1)
+	public ConfigDataBotGameMissionInfo(ConfigDataBotGameMissionInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TitleCond1_ = _1.TitleCond1_.Clone();
-		TitleWeight_ = _1.TitleWeight_;
-		RewardCond2_ = _1.RewardCond2_;
-		RewardDropId_ = _1.RewardDropId_;
-		Icon_ = _1.Icon_;
-		MissionIcon_ = _1.MissionIcon_;
-		MissionDescStrKey_ = _1.MissionDescStrKey_;
-		MissionTitleStrKey_ = _1.MissionTitleStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TitleCond1_ = p1.TitleCond1_.Clone();
+		TitleWeight_ = p1.TitleWeight_;
+		RewardCond2_ = p1.RewardCond2_;
+		RewardDropId_ = p1.RewardDropId_;
+		Icon_ = p1.Icon_;
+		MissionIcon_ = p1.MissionIcon_;
+		MissionDescStrKey_ = p1.MissionDescStrKey_;
+		MissionTitleStrKey_ = p1.MissionTitleStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -200,59 +200,59 @@ public sealed class ConfigDataBotGameMissionInfo : IMessage<ConfigDataBotGameMis
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBotGameMissionInfo);
+		return Equals(p1 as ConfigDataBotGameMissionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBotGameMissionInfo _1)
+	public bool Equals(ConfigDataBotGameMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!TitleCond1_.Equals(_1.TitleCond1_))
+		if (!TitleCond1_.Equals(p1.TitleCond1_))
 		{
 			return false;
 		}
-		if (TitleWeight != _1.TitleWeight)
+		if (TitleWeight != p1.TitleWeight)
 		{
 			return false;
 		}
-		if (RewardCond2 != _1.RewardCond2)
+		if (RewardCond2 != p1.RewardCond2)
 		{
 			return false;
 		}
-		if (RewardDropId != _1.RewardDropId)
+		if (RewardDropId != p1.RewardDropId)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (MissionIcon != _1.MissionIcon)
+		if (MissionIcon != p1.MissionIcon)
 		{
 			return false;
 		}
-		if (MissionDescStrKey != _1.MissionDescStrKey)
+		if (MissionDescStrKey != p1.MissionDescStrKey)
 		{
 			return false;
 		}
-		if (MissionTitleStrKey != _1.MissionTitleStrKey)
+		if (MissionTitleStrKey != p1.MissionTitleStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -306,52 +306,52 @@ public sealed class ConfigDataBotGameMissionInfo : IMessage<ConfigDataBotGameMis
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		TitleCond1_.WriteTo(_1, _repeated_TitleCond1_codec);
+		TitleCond1_.WriteTo(p1, _repeated_TitleCond1_codec);
 		if (TitleWeight != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TitleWeight);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TitleWeight);
 		}
 		if (RewardCond2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(RewardCond2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(RewardCond2);
 		}
 		if (RewardDropId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(RewardDropId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(RewardDropId);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(58);
+			p1.WriteString(Icon);
 		}
 		if (MissionIcon.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(MissionIcon);
+			p1.WriteRawTag(66);
+			p1.WriteString(MissionIcon);
 		}
 		if (MissionDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(MissionDescStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(MissionDescStrKey);
 		}
 		if (MissionTitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(MissionTitleStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(MissionTitleStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -400,20 +400,20 @@ public sealed class ConfigDataBotGameMissionInfo : IMessage<ConfigDataBotGameMis
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBotGameMissionInfo _1)
+	public void MergeFrom(ConfigDataBotGameMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (TitleCond1_ == CommonFields.DefaultBotTitleCondInfos)
 		{
 			TitleCond1_ = CommonFields.TempBotTitleCondInfos;
-			TitleCond1_.Add(_1.TitleCond1_);
+			TitleCond1_.Add(p1.TitleCond1_);
 			if (TitleCond1_.Count != 0)
 			{
 				CommonFields.TempBotTitleCondInfos = new RepeatedField<BotTitleCondInfo>();
@@ -425,58 +425,58 @@ public sealed class ConfigDataBotGameMissionInfo : IMessage<ConfigDataBotGameMis
 		}
 		else
 		{
-			TitleCond1_.Add(_1.TitleCond1_);
+			TitleCond1_.Add(p1.TitleCond1_);
 		}
-		if (_1.TitleWeight != 0)
+		if (p1.TitleWeight != 0)
 		{
-			TitleWeight = _1.TitleWeight;
+			TitleWeight = p1.TitleWeight;
 		}
-		if (_1.RewardCond2 != 0)
+		if (p1.RewardCond2 != 0)
 		{
-			RewardCond2 = _1.RewardCond2;
+			RewardCond2 = p1.RewardCond2;
 		}
-		if (_1.RewardDropId != 0)
+		if (p1.RewardDropId != 0)
 		{
-			RewardDropId = _1.RewardDropId;
+			RewardDropId = p1.RewardDropId;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.MissionIcon.Length != 0)
+		if (p1.MissionIcon.Length != 0)
 		{
-			MissionIcon = _1.MissionIcon;
+			MissionIcon = p1.MissionIcon;
 		}
-		if (_1.MissionDescStrKey.Length != 0)
+		if (p1.MissionDescStrKey.Length != 0)
 		{
-			MissionDescStrKey = _1.MissionDescStrKey;
+			MissionDescStrKey = p1.MissionDescStrKey;
 		}
-		if (_1.MissionTitleStrKey.Length != 0)
+		if (p1.MissionTitleStrKey.Length != 0)
 		{
-			MissionTitleStrKey = _1.MissionTitleStrKey;
+			MissionTitleStrKey = p1.MissionTitleStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (TitleCond1_ == CommonFields.DefaultBotTitleCondInfos)
 				{
 					TitleCond1_ = CommonFields.TempBotTitleCondInfos;
-					TitleCond1_.AddEntriesFrom(_1, _repeated_TitleCond1_codec);
+					TitleCond1_.AddEntriesFrom(p1, _repeated_TitleCond1_codec);
 					if (TitleCond1_.Count != 0)
 					{
 						CommonFields.TempBotTitleCondInfos = new RepeatedField<BotTitleCondInfo>();
@@ -488,29 +488,29 @@ public sealed class ConfigDataBotGameMissionInfo : IMessage<ConfigDataBotGameMis
 				}
 				else
 				{
-					TitleCond1_.AddEntriesFrom(_1, _repeated_TitleCond1_codec);
+					TitleCond1_.AddEntriesFrom(p1, _repeated_TitleCond1_codec);
 				}
 				break;
 			case 32u:
-				TitleWeight = _1.ReadInt32();
+				TitleWeight = p1.ReadInt32();
 				break;
 			case 40u:
-				RewardCond2 = _1.ReadInt32();
+				RewardCond2 = p1.ReadInt32();
 				break;
 			case 48u:
-				RewardDropId = _1.ReadInt32();
+				RewardDropId = p1.ReadInt32();
 				break;
 			case 58u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				MissionIcon = string.Intern(_1.ReadString());
+				MissionIcon = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				MissionDescStrKey = string.Intern(_1.ReadString());
+				MissionDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				MissionTitleStrKey = string.Intern(_1.ReadString());
+				MissionTitleStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

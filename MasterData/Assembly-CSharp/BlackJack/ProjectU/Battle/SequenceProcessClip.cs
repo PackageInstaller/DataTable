@@ -53,15 +53,15 @@ public class SequenceProcessClip : ProcessClip
 		m_onSubProcessClipEndAction = OnSubProcessClipEnd;
 	}
 
-	public void Add(ProcessClip _1)
+	public void Add(ProcessClip p1)
 	{
 		if (this.IsReleased())
 		{
 			Debug.LogError("Clip已经被回收，不能做Add操作");
 		}
-		else if (_1 != null)
+		else if (p1 != null)
 		{
-			m_subProcessList.Add(_1);
+			m_subProcessList.Add(p1);
 		}
 	}
 
@@ -84,52 +84,52 @@ public class SequenceProcessClip : ProcessClip
 		Singleton<BattleObjectPool>.Instance.Recycle(list);
 	}
 
-	private void FlattenSequenceClip(ProcessClip _1, List<ProcessClip> _1)
+	private void FlattenSequenceClip(ProcessClip p1, List<ProcessClip> p2)
 	{
-		if (_1 is SequenceProcessClip)
+		if (p1 is SequenceProcessClip)
 		{
-			SequenceProcessClip sequenceProcessClip = _1 as SequenceProcessClip;
+			SequenceProcessClip sequenceProcessClip = p1 as SequenceProcessClip;
 			if (sequenceProcessClip.funcOnCustomCheckCanStart != null)
 			{
-				_1.Add(sequenceProcessClip);
+				p2.Add(sequenceProcessClip);
 				return;
 			}
 			for (int i = 0; i < sequenceProcessClip.m_subProcessList.Count; i++)
 			{
-				FlattenSequenceClip(sequenceProcessClip.m_subProcessList.get_Item(i), _1);
+				FlattenSequenceClip(sequenceProcessClip.m_subProcessList.get_Item(i), p2);
 			}
 			sequenceProcessClip.m_subProcessList.Clear();
 			sequenceProcessClip.Release();
 		}
-		else if (_1 is ParallelProcessClip)
+		else if (p1 is ParallelProcessClip)
 		{
-			ParallelProcessClip parallelProcessClip = _1 as ParallelProcessClip;
+			ParallelProcessClip parallelProcessClip = p1 as ParallelProcessClip;
 			if (parallelProcessClip.funcOnCustomCheckCanStart != null || parallelProcessClip.subProcessList.Count > 1)
 			{
-				_1.Add(parallelProcessClip);
+				p2.Add(parallelProcessClip);
 				return;
 			}
 			for (int j = 0; j < parallelProcessClip.subProcessList.Count; j++)
 			{
-				FlattenSequenceClip(parallelProcessClip.subProcessList.get_Item(j), _1);
+				FlattenSequenceClip(parallelProcessClip.subProcessList.get_Item(j), p2);
 			}
 			parallelProcessClip.subProcessList.Clear();
 			parallelProcessClip.Release();
 		}
 		else
 		{
-			_1.Add(_1);
+			p2.Add(p1);
 		}
 	}
 
-	private void OnSubProcessClipEnd(ProcessClip _1)
+	private void OnSubProcessClipEnd(ProcessClip p1)
 	{
-		if (m_curProcess != _1)
+		if (m_curProcess != p1)
 		{
 			Debug.LogWarning("Cannot End ProcessClip which is not Current Process Clip. Please Remove it or Skip it.");
 			return;
 		}
-		_1.UnInit();
+		p1.UnInit();
 		ProcessNext();
 	}
 
@@ -178,11 +178,11 @@ public class SequenceProcessClip : ProcessClip
 		}
 	}
 
-	protected override void OnUpdate(float _1)
+	protected override void OnUpdate(float p1)
 	{
 		if (m_curProcess != null)
 		{
-			m_curProcess.Update(_1);
+			m_curProcess.Update(p1);
 		}
 	}
 

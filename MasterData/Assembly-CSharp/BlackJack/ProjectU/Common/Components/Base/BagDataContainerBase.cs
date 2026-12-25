@@ -12,164 +12,164 @@ public class BagDataContainerBase : IBagDataContainerBase
 
 	protected Dictionary<long, int> m_scrollInstanceId2CharId = new Dictionary<long, int>();
 
-	public virtual void _0024Yte(BagDataSectionBase _1)
+	public virtual void _0024NUe(BagDataSectionBase p1)
 	{
-		m_dsBase = _1;
+		m_dsBase = p1;
 	}
 
-	public Dictionary<long, int> _0024ote()
+	public Dictionary<long, int> _0024dUe()
 	{
 		return m_scrollInstanceId2CharId;
 	}
 
-	public void _0024Ote()
+	public void _0024DUe()
 	{
 		m_scrollInstanceId2CharId.Clear();
 	}
 
-	public void _0024pte(long _1, bool _1)
+	public void _0024eUe(long p1, bool p2)
 	{
-		BagItem bagItem = _0024Ite<BagItem>(_1);
+		BagItem bagItem = _0024Xue<BagItem>(p1);
 		if (bagItem != null)
 		{
-			_0024Pte(bagItem);
-			bagItem.IsLocked = _1;
-			m_dsBase._0024uGd();
+			_0024EUe(bagItem);
+			bagItem.IsLocked = p2;
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024lte(long _1, int _1)
+	public void _0024aUe(long p1, int p2)
 	{
-		m_soulInsId2CharId.set_Item(_1, _1);
+		m_soulInsId2CharId.set_Item(p1, p2);
 	}
 
-	public void _0024Lte(long _1)
+	public void _0024AUe(long p1)
 	{
-		if (m_soulInsId2CharId.ContainsKey(_1))
+		if (m_soulInsId2CharId.ContainsKey(p1))
 		{
-			m_soulInsId2CharId.Remove(_1);
+			m_soulInsId2CharId.Remove(p1);
 		}
 	}
 
-	public Dictionary<long, int> _0024mte()
+	public Dictionary<long, int> _0024bUe()
 	{
 		return m_soulInsId2CharId;
 	}
 
-	public void _0024Mte()
+	public void _0024BUe()
 	{
 		m_soulInsId2CharId.Clear();
 	}
 
-	public void _0024nte(long _1, int _1)
+	public void _0024cUe(long p1, int p2)
 	{
-		m_scrollInstanceId2CharId.set_Item(_1, _1);
+		m_scrollInstanceId2CharId.set_Item(p1, p2);
 	}
 
-	public void _0024Nte(long _1)
+	public void _0024CUe(long p1)
 	{
-		if (m_scrollInstanceId2CharId.ContainsKey(_1))
+		if (m_scrollInstanceId2CharId.ContainsKey(p1))
 		{
-			m_scrollInstanceId2CharId.Remove(_1);
+			m_scrollInstanceId2CharId.Remove(p1);
 		}
 	}
 
-	public void _0024Pte(BagItem _1)
+	public void _0024EUe(BagItem p1)
 	{
-		_0024xsc(_1).Dirty = true;
-		m_dsBase._0024uGd();
+		_0024rtc(p1).Dirty = true;
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024Jte(ItemType _1, int _1, int _1)
+	public void _0024Yue(ItemType p1, int p2, int p3)
 	{
-		BagItem bagItem = _0024ite<BagItem>(_1, _1);
+		BagItem bagItem = _0024xue<BagItem>(p1, p2);
 		if (bagItem == null)
 		{
-			foreach (BagItem item in BagItemHelper._0024FLB(_1, _1, _1))
+			foreach (BagItem item in BagItemHelper._0024omB(p1, p2, p3))
 			{
-				int value = m_dsBase.m_bagUpdateCache._0024Bnb(item);
+				int value = m_dsBase.m_bagUpdateCache._0024HNb(item);
 				m_dsBase.m_instanceId2CacheIndex.Add(item.InstanceId, value);
 			}
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 		else
 		{
-			UpdateCache<BagItem> updateCache = _0024xsc(bagItem);
-			updateCache.Data.m_count += _1;
+			UpdateCache<BagItem> updateCache = _0024rtc(bagItem);
+			updateCache.Data.m_count += p3;
 			updateCache.Dirty = true;
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024kte(BagItem _1)
+	public void _0024zue(BagItem p1)
 	{
-		UpdateCache<BagItem> updateCache = _0024xsc(_1);
+		UpdateCache<BagItem> updateCache = _0024rtc(p1);
 		if (updateCache == null)
 		{
-			int value = m_dsBase.m_bagUpdateCache._0024Bnb(_1);
-			m_dsBase.m_instanceId2CacheIndex.Add(_1.InstanceId, value);
-			m_dsBase._0024uGd();
+			int value = m_dsBase.m_bagUpdateCache._0024HNb(p1);
+			m_dsBase.m_instanceId2CacheIndex.Add(p1.InstanceId, value);
+			m_dsBase._0024wHd();
 		}
 		else
 		{
-			updateCache.Data.m_count += _1.m_count;
+			updateCache.Data.m_count += p1.m_count;
 			updateCache.Dirty = true;
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public void _0024Kte(long _1, int _1)
+	public void _0024Zue(long p1, int p2)
 	{
-		BagItem bagItem = _0024Ite<BagItem>(_1);
+		BagItem bagItem = _0024Xue<BagItem>(p1);
 		if (bagItem == null)
 		{
 			return;
 		}
-		UpdateCache<BagItem> updateCache = _0024xsc(bagItem);
+		UpdateCache<BagItem> updateCache = _0024rtc(bagItem);
 		if (updateCache != null && updateCache.Data != null)
 		{
-			updateCache.Data.m_count -= _1;
+			updateCache.Data.m_count -= p2;
 			if (updateCache.Data.m_count <= 0)
 			{
-				int num = _0024Xsc(bagItem);
-				m_dsBase.m_bagUpdateCache._0024Cnb(num);
+				int p3 = _0024Rtc(bagItem);
+				m_dsBase.m_bagUpdateCache._0024INb(p3);
 				m_dsBase.m_instanceId2CacheIndex.Remove(bagItem.InstanceId);
 			}
 			else
 			{
 				updateCache.Dirty = true;
 			}
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public IEnumerable<T> _0024Hte<T>(ItemType _1) where T : BagItem
+	public IEnumerable<T> _0024Wue<T>(ItemType p1) where T : BagItem
 	{
-		foreach (BagItem item in m_dsBase.m_bagUpdateCache._0024Fnb())
+		foreach (BagItem item in m_dsBase.m_bagUpdateCache._0024LNb())
 		{
-			if (item is T val && val.m_type == _1)
+			if (item is T val && val.m_type == p1)
 			{
 				yield return val;
 			}
 		}
 	}
 
-	public T _0024ite<T>(ItemType _1, int _1, Predicate<T> _1 = null) where T : BagItem
+	public T _0024xue<T>(ItemType p1, int p2, Predicate<T> p3 = null) where T : BagItem
 	{
-		if (!BagItemHelper._0024OLB(_1))
+		if (!BagItemHelper._0024xmB(p1))
 		{
-			long num = BagItem._0024vDb(_1, _1);
-			return _0024Ite<T>(num);
+			long p4 = BagItem._0024AEb(p1, p2);
+			return _0024Xue<T>(p4);
 		}
-		foreach (BagItem item in m_dsBase.m_bagUpdateCache._0024Fnb())
+		foreach (BagItem item in m_dsBase.m_bagUpdateCache._0024LNb())
 		{
-			if (item is T val && val.m_type == _1 && val.m_itemId == _1)
+			if (item is T val && val.m_type == p1 && val.m_itemId == p2)
 			{
-				if (_1 == null)
+				if (p3 == null)
 				{
 					return val;
 				}
-				if (_1(val))
+				if (p3(val))
 				{
 					return val;
 				}
@@ -178,11 +178,11 @@ public class BagDataContainerBase : IBagDataContainerBase
 		return null;
 	}
 
-	public T _0024Ite<T>(long _1) where T : BagItem
+	public T _0024Xue<T>(long p1) where T : BagItem
 	{
-		if (m_dsBase.m_instanceId2CacheIndex.TryGetValue(_1, out var value))
+		if (m_dsBase.m_instanceId2CacheIndex.TryGetValue(p1, out var value))
 		{
-			UpdateCache<BagItem> updateCache = m_dsBase.m_bagUpdateCache._0024enb(value);
+			UpdateCache<BagItem> updateCache = m_dsBase.m_bagUpdateCache._0024kNb(value);
 			if (updateCache != null)
 			{
 				return updateCache.Data as T;
@@ -191,9 +191,9 @@ public class BagDataContainerBase : IBagDataContainerBase
 		return null;
 	}
 
-	public IEnumerable<T> _0024jte<T>() where T : BagItem
+	public IEnumerable<T> _0024yue<T>() where T : BagItem
 	{
-		foreach (BagItem item in m_dsBase.m_bagUpdateCache._0024Fnb())
+		foreach (BagItem item in m_dsBase.m_bagUpdateCache._0024LNb())
 		{
 			if (item is T val)
 			{
@@ -202,136 +202,136 @@ public class BagDataContainerBase : IBagDataContainerBase
 		}
 	}
 
-	private UpdateCache<BagItem> _0024xsc(BagItem _1)
+	private UpdateCache<BagItem> _0024rtc(BagItem p1)
 	{
-		int num = _0024Xsc(_1);
-		return m_dsBase.m_bagUpdateCache._0024enb(num);
+		int p2 = _0024Rtc(p1);
+		return m_dsBase.m_bagUpdateCache._0024kNb(p2);
 	}
 
-	private int _0024Xsc(BagItem _1)
+	private int _0024Rtc(BagItem p1)
 	{
-		if (!m_dsBase.m_instanceId2CacheIndex.TryGetValue(_1.InstanceId, out var value))
+		if (!m_dsBase.m_instanceId2CacheIndex.TryGetValue(p1.InstanceId, out var value))
 		{
 			return int.MinValue;
 		}
 		return value;
 	}
 
-	public int _0024qte()
+	public int _0024fUe()
 	{
 		return m_dsBase.m_instanceId2CacheIndex.Count;
 	}
 
-	public void _0024Qte(long _1, bool _1)
+	public void _0024FUe(long p1, bool p2)
 	{
-		SoulItemInfo soulItemInfo = _0024Ite<SoulItemInfo>(_1);
+		SoulItemInfo soulItemInfo = _0024Xue<SoulItemInfo>(p1);
 		if (soulItemInfo != null)
 		{
-			soulItemInfo.PreDiscard = _1;
-			m_dsBase._0024uGd();
-			_0024Pte(soulItemInfo);
+			soulItemInfo.PreDiscard = p2;
+			m_dsBase._0024wHd();
+			_0024EUe(soulItemInfo);
 		}
 	}
 
-	public void _0024rte(List<SoulRemakeWaitSelectItemInfo> _1)
+	public void _0024gUe(List<SoulRemakeWaitSelectItemInfo> p1)
 	{
 		m_dsBase.m_soulRemakeWaitSelectItems.Clear();
-		m_dsBase.m_soulRemakeWaitSelectItems.AddRange(_1);
-		m_dsBase._0024uGd();
+		m_dsBase.m_soulRemakeWaitSelectItems.AddRange(p1);
+		m_dsBase._0024wHd();
 	}
 
-	public IEnumerable<SoulRemakeWaitSelectItemInfo> _0024Rte()
+	public IEnumerable<SoulRemakeWaitSelectItemInfo> _0024GUe()
 	{
 		return m_dsBase.m_soulRemakeWaitSelectItems;
 	}
 
-	public void _0024ste()
+	public void _0024hUe()
 	{
 		m_dsBase.m_soulRemakeWaitSelectItems.Clear();
-		m_dsBase._0024uGd();
+		m_dsBase._0024wHd();
 	}
 
-	public void _0024Ste(long _1, int _1)
+	public void _0024HUe(long p1, int p2)
 	{
-		SoulItemInfo soulItemInfo = _0024Ite<SoulItemInfo>(_1);
-		soulItemInfo.m_redefineLockPropertyId = _1;
-		_0024Pte(soulItemInfo);
+		SoulItemInfo soulItemInfo = _0024Xue<SoulItemInfo>(p1);
+		soulItemInfo.m_redefineLockPropertyId = p2;
+		_0024EUe(soulItemInfo);
 	}
 
-	public int _0024tte()
+	public int _0024iUe()
 	{
 		return m_dsBase.m_soulRefineLuckValue;
 	}
 
-	public void _0024Tte(long _1)
+	public void _0024IUe(long p1)
 	{
-		SoulItemInfo soulItemInfo = _0024Ite<SoulItemInfo>(_1);
+		SoulItemInfo soulItemInfo = _0024Xue<SoulItemInfo>(p1);
 		PropertiesId propertyId = (PropertiesId)soulItemInfo.m_redefineLockPropertyId;
 		soulItemInfo.AdvanceProperties.Find((CommonPropertyInfo commonPropertyInfo) => commonPropertyInfo.Id == propertyId).Value += 100;
-		_0024Pte(soulItemInfo);
+		_0024EUe(soulItemInfo);
 	}
 
-	public void _0024ute(int _1)
+	public void _0024jUe(int p1)
 	{
-		m_dsBase.m_soulRefineLuckValue = _1;
-		m_dsBase._0024uGd();
+		m_dsBase.m_soulRefineLuckValue = p1;
+		m_dsBase._0024wHd();
 	}
 
-	public int _0024Ute()
+	public int _0024JUe()
 	{
 		return m_dsBase.m_handbook.Count;
 	}
 
-	public DateTime _0024vte(int _1)
+	public DateTime _0024kUe(int p1)
 	{
-		if (m_dsBase.m_handbook.TryGetValue(_1, out var value))
+		if (m_dsBase.m_handbook.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
 		return DateTime.MinValue;
 	}
 
-	public IEnumerable<KeyValuePair<int, DateTime>> _0024Vte()
+	public IEnumerable<KeyValuePair<int, DateTime>> _0024KUe()
 	{
 		return m_dsBase.m_handbook;
 	}
 
-	public void _0024wte(int _1, DateTime _1)
+	public void _0024lUe(int p1, DateTime p2)
 	{
-		if (!m_dsBase.m_handbook.ContainsKey(_1))
+		if (!m_dsBase.m_handbook.ContainsKey(p1))
 		{
-			m_dsBase.m_handbook.Add(_1, _1);
-			m_dsBase._0024uGd();
+			m_dsBase.m_handbook.Add(p1, p2);
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public int _0024Wte()
+	public int _0024LUe()
 	{
 		return m_dsBase.m_soulExtraCapacity;
 	}
 
-	public void _0024xte(int _1, bool _1)
+	public void _0024mUe(int p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			if (m_dsBase.LockedFragmentIds.Add(_1))
+			if (m_dsBase.LockedFragmentIds.Add(p1))
 			{
-				m_dsBase._0024uGd();
+				m_dsBase._0024wHd();
 			}
 		}
-		else if (m_dsBase.LockedFragmentIds.Remove(_1))
+		else if (m_dsBase.LockedFragmentIds.Remove(p1))
 		{
-			m_dsBase._0024uGd();
+			m_dsBase._0024wHd();
 		}
 	}
 
-	public IEnumerable<int> _0024Xte()
+	public IEnumerable<int> _0024MUe()
 	{
 		return m_dsBase.LockedFragmentIds;
 	}
 
-	public bool _0024yte(int _1)
+	public bool _0024nUe(int p1)
 	{
-		return m_dsBase.LockedFragmentIds.Contains(_1);
+		return m_dsBase.LockedFragmentIds.Contains(p1);
 	}
 }

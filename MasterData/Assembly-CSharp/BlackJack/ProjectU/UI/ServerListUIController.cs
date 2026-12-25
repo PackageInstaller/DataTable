@@ -68,40 +68,40 @@ public class ServerListUIController : UIControllerBase
 		m_areaPool.Init(OnAreaItemInit);
 	}
 
-	private void OnServerItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnServerItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		_1.AddComponent(GameObjectUtility.AddControllerToGameObject<ServerListItemUIController>(_1.obj));
+		p1.AddComponent(GameObjectUtility.AddControllerToGameObject<ServerListItemUIController>(p1.obj));
 	}
 
-	private void OnCharaItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnCharaItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		_1.AddComponent(GameObjectUtility.AddControllerToGameObject<ServerListCharaUIController>(_1.obj));
+		p1.AddComponent(GameObjectUtility.AddControllerToGameObject<ServerListCharaUIController>(p1.obj));
 	}
 
-	private void OnAreaItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnAreaItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		_1.AddComponent(GameObjectUtility.AddControllerToGameObject<ServerListAreaItemController>(_1.obj));
+		p1.AddComponent(GameObjectUtility.AddControllerToGameObject<ServerListAreaItemController>(p1.obj));
 	}
 
-	public void SetAreaServerId(int _1, int _1)
+	public void SetAreaServerId(int p1, int p2)
 	{
-		m_currentSelectedAreaId = _1;
-		m_currentSelectedServerId = _1;
+		m_currentSelectedAreaId = p1;
+		m_currentSelectedServerId = p2;
 	}
 
-	public void SetAreaId(int _1)
+	public void SetAreaId(int p1)
 	{
-		m_currentSelectedAreaId = _1;
+		m_currentSelectedAreaId = p1;
 	}
 
-	public void UpdateAreaList(LoginUIServerInfo _1)
+	public void UpdateAreaList(LoginUIServerInfo p1)
 	{
-		List<LoginUIServerInfo.AreaInfo> areaInfoList = _1.GetAreaInfoList();
+		List<LoginUIServerInfo.AreaInfo> areaInfoList = p1.GetAreaInfoList();
 		if (areaInfoList == null)
 		{
 			return;
 		}
-		mServerInfos = _1;
+		mServerInfos = p1;
 		m_areaPool.ReleaseAll();
 		foreach (LoginUIServerInfo.AreaInfo item in areaInfoList)
 		{
@@ -113,26 +113,26 @@ public class ServerListUIController : UIControllerBase
 				if (num != m_currentSelectedAreaId)
 				{
 					SetAreaId(num);
-					UpdateAndShowServerList(_1: false);
+					UpdateAndShowServerList(p1: false);
 					m_areaPool.HandleFunc(OnAreaItemSelected, num);
 				}
 			};
 		}
 	}
 
-	private void OnAreaItemSelected(GameObjectPool.PoolObjHolder _1, int _1)
+	private void OnAreaItemSelected(GameObjectPool.PoolObjHolder p1, int p2)
 	{
-		_1.GetComponent<ServerListAreaItemController>().Select(_1);
+		p1.GetComponent<ServerListAreaItemController>().Select(p2);
 	}
 
-	public void UpdateAndShowServerList(bool _1)
+	public void UpdateAndShowServerList(bool p1)
 	{
 		if (mServerInfos.GetAreaInfo(m_currentSelectedAreaId) == null)
 		{
 			Debug.LogError("Can't Open ServerList UI: Area Id Error" + m_currentSelectedAreaId);
 			return;
 		}
-		if (_1)
+		if (p1)
 		{
 			m_serverStateUICtrl.SetToUIStateExtra("Show");
 		}
@@ -142,19 +142,19 @@ public class ServerListUIController : UIControllerBase
 			ServerListItemUIController serverListItemUIController = m_serverPool.FetchComponent<ServerListItemUIController>();
 			serverListItemUIController.BindFields();
 			serverListItemUIController.EventOnToggleSelected = EventOnSelectServer;
-			LoginUIServerInfo.ExistCharInfo existCharInfo = null;
+			LoginUIServerInfo.ExistCharInfo p2 = null;
 			if (mServerInfos.mExistCharaMap.ContainsKey(m_currentSelectedAreaId))
 			{
 				foreach (LoginUIServerInfo.ExistCharInfo item in mServerInfos.mExistCharaMap.get_Item(m_currentSelectedAreaId))
 				{
 					if (item.ServerId == serverInfo2.m_bornChannelId)
 					{
-						existCharInfo = item;
+						p2 = item;
 						break;
 					}
 				}
 			}
-			serverListItemUIController.UpdateInfo(serverInfo2, existCharInfo, serverInfo2.m_serverId == GetCurSelectServerId().ToString());
+			serverListItemUIController.UpdateInfo(serverInfo2, p2, serverInfo2.m_serverId == GetCurSelectServerId().ToString());
 		}
 		m_charPool.ReleaseAll();
 		if (mServerInfos.mExistCharaMap.ContainsKey(m_currentSelectedAreaId))
@@ -162,13 +162,13 @@ public class ServerListUIController : UIControllerBase
 			List<LoginUIServerInfo.ExistCharInfo> list = mServerInfos.mExistCharaMap.get_Item(m_currentSelectedAreaId);
 			if (list.Count > 0)
 			{
-				list.Sort((LoginUIServerInfo.ExistCharInfo existCharInfo2, LoginUIServerInfo.ExistCharInfo existCharInfo3) =>
+				list.Sort((LoginUIServerInfo.ExistCharInfo existCharInfo, LoginUIServerInfo.ExistCharInfo existCharInfo2) =>
 				{
-					if (existCharInfo2.LastLoginHours != existCharInfo3.LastLoginHours)
+					if (existCharInfo.LastLoginHours != existCharInfo2.LastLoginHours)
 					{
-						return existCharInfo2.LastLoginHours - existCharInfo3.LastLoginHours;
+						return existCharInfo.LastLoginHours - existCharInfo2.LastLoginHours;
 					}
-					return (existCharInfo3.PlayerLevel != existCharInfo2.PlayerLevel) ? (existCharInfo3.PlayerLevel - existCharInfo2.PlayerLevel) : existCharInfo2.Name.CompareTo(existCharInfo3.Name);
+					return (existCharInfo2.PlayerLevel != existCharInfo.PlayerLevel) ? (existCharInfo2.PlayerLevel - existCharInfo.PlayerLevel) : existCharInfo.Name.CompareTo(existCharInfo2.Name);
 				});
 				foreach (LoginUIServerInfo.ExistCharInfo item2 in list)
 				{
@@ -204,10 +204,10 @@ public class ServerListUIController : UIControllerBase
 		return m_currentSelectedServerId;
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		Singleton<SDKProxy>.Instance.Event(24);
-		m_serverStateUICtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_serverStateUICtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (EventOnConfirmButtonClick != null && m_currentSelectedServerId != -1)
 			{
@@ -217,15 +217,15 @@ public class ServerListUIController : UIControllerBase
 		});
 	}
 
-	private void EventOnSelectChara(int _1)
+	private void EventOnSelectChara(int p1)
 	{
-		m_currentSelectedServerId = _1;
+		m_currentSelectedServerId = p1;
 		OnConfirmButtonClick(null);
 	}
 
-	private void EventOnSelectServer(int _1)
+	private void EventOnSelectServer(int p1)
 	{
-		m_currentSelectedServerId = _1;
+		m_currentSelectedServerId = p1;
 		OnConfirmButtonClick(null);
 	}
 }

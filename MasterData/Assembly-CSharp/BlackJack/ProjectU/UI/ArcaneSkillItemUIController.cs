@@ -39,28 +39,28 @@ public class ArcaneSkillItemUIController : MonoBehaviour
 		}
 	}
 
-	public void UpdateInfo(int _1)
+	public void UpdateInfo(int p1)
 	{
-		m_charId = _1;
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		m_charId = p1;
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo == null)
 		{
 			return;
 		}
-		m_heroImage.sprite = AssetUtility.GetSprite(UIUtility.GetPlayerHeadIconImageName(_1));
-		m_heroNameTxt.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+		m_heroImage.sprite = AssetUtility.GetSprite(UIUtility.GetPlayerHeadIconImageName(p1));
+		m_heroNameTxt.text = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
 		CommonUIStateController heroRarity = m_heroRarity;
-		string text;
+		string p2;
 		if (configDataCharacterInfo.Rarity == Rarity.Rarity_SSR)
 		{
-			text = "SSR";
+			p2 = "SSR";
 		}
 		else
 		{
-			text = ((configDataCharacterInfo.Rarity == Rarity.Rarity_SR) ? "SR" : "R");
+			p2 = ((configDataCharacterInfo.Rarity == Rarity.Rarity_SR) ? "SR" : "R");
 		}
-		heroRarity.SetToUIStateExtra(text);
-		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(_1);
+		heroRarity.SetToUIStateExtra(p2);
+		ConfigDataInnerForceCharacterInfo configDataInnerForceCharacterInfo = ConfigDataLoader.Instance.GetConfigDataInnerForceCharacterInfo(p1);
 		if (configDataInnerForceCharacterInfo == null)
 		{
 			return;

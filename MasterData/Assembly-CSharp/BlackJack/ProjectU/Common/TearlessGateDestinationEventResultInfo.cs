@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class TearlessGateDestinationEventResultInfo : TearlessGateEventResultInfo
 {
 	[CompilerGenerated]
-	private int _0024sTA;
+	private int _0024luA;
 
 	[CompilerGenerated]
-	private TearlessGateLevelInfo _0024STA;
+	private TearlessGateLevelInfo _0024LuA;
 
 	[CompilerGenerated]
-	private TearlessGateResidentShopInfo _0024tTA;
+	private TearlessGateResidentShopInfo _0024muA;
 
 	public int NextLevelGroupConfId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024sTA;
+			return _0024luA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sTA = value;
+			_0024luA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class TearlessGateDestinationEventResultInfo : TearlessGateEventResultInf
 		[CompilerGenerated]
 		get
 		{
-			return _0024STA;
+			return _0024LuA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024STA = value;
+			_0024LuA = value;
 		}
 	}
 
@@ -46,21 +46,21 @@ public class TearlessGateDestinationEventResultInfo : TearlessGateEventResultInf
 		[CompilerGenerated]
 		get
 		{
-			return _0024tTA;
+			return _0024muA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tTA = value;
+			_0024muA = value;
 		}
 	}
 
-	public TearlessGateDestinationEventResultInfo(Grid2D _1, int _1, int _1, TearlessGateLevelInfo _1, TearlessGateResidentShopInfo _1)
-		: base(TearlessGateResultType.Destination, _1, _1)
+	public TearlessGateDestinationEventResultInfo(Grid2D p1, int p2, int p3, TearlessGateLevelInfo p4, TearlessGateResidentShopInfo p5)
+		: base(TearlessGateResultType.Destination, p1, p2)
 	{
-		NextLevelGroupConfId = _1;
-		NextLevelInfo = _1;
-		ResidentShopInfo = _1;
+		NextLevelGroupConfId = p3;
+		NextLevelInfo = p4;
+		ResidentShopInfo = p5;
 	}
 
 	public override string ToString()

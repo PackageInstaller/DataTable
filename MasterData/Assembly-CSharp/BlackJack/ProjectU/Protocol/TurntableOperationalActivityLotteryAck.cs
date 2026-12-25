@@ -88,14 +88,14 @@ public sealed class TurntableOperationalActivityLotteryAck : IMessage<TurntableO
 	}
 
 	[DebuggerNonUserCode]
-	public TurntableOperationalActivityLotteryAck(TurntableOperationalActivityLotteryAck _1)
+	public TurntableOperationalActivityLotteryAck(TurntableOperationalActivityLotteryAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		ActivityId_ = _1.ActivityId_;
-		RewardId_ = _1.RewardId_;
-		Rewards_ = _1.Rewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		ActivityId_ = p1.ActivityId_;
+		RewardId_ = p1.RewardId_;
+		Rewards_ = p1.Rewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class TurntableOperationalActivityLotteryAck : IMessage<TurntableO
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TurntableOperationalActivityLotteryAck);
+		return Equals(p1 as TurntableOperationalActivityLotteryAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TurntableOperationalActivityLotteryAck _1)
+	public bool Equals(TurntableOperationalActivityLotteryAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (RewardId != _1.RewardId)
+		if (RewardId != p1.RewardId)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class TurntableOperationalActivityLotteryAck : IMessage<TurntableO
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ActivityId);
 		}
 		if (RewardId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RewardId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RewardId);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,49 +220,49 @@ public sealed class TurntableOperationalActivityLotteryAck : IMessage<TurntableO
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TurntableOperationalActivityLotteryAck _1)
+	public void MergeFrom(TurntableOperationalActivityLotteryAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.ActivityId != 0)
+			if (p1.ActivityId != 0)
 			{
-				ActivityId = _1.ActivityId;
+				ActivityId = p1.ActivityId;
 			}
-			if (_1.RewardId != 0)
+			if (p1.RewardId != 0)
 			{
-				RewardId = _1.RewardId;
+				RewardId = p1.RewardId;
 			}
-			Rewards_.Add(_1.Rewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Rewards_.Add(p1.Rewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 24u:
-				RewardId = _1.ReadInt32();
+				RewardId = p1.ReadInt32();
 				break;
 			case 34u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			}
 		}

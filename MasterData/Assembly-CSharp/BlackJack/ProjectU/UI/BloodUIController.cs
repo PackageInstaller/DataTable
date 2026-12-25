@@ -189,8 +189,8 @@ public class BloodUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_buffGroupCtrl = GameObjectUtility.AddControllerToGameObject<BattleBuffGroupUIController>(m_buffGroupRoot);
-		m_buffGroupCtrl.PreInit(_1: false, 3);
-		m_deathRoot.SetActiveSafely(_1: false);
+		m_buffGroupCtrl.PreInit(p1: false, 3);
+		m_deathRoot.SetActiveSafely(p2: false);
 	}
 
 	protected override void OnDestroy()
@@ -225,11 +225,11 @@ public class BloodUIController : UIControllerBase
 		}
 	}
 
-	public void Initialize(SceneActorBase _1)
+	public void Initialize(SceneActorBase p1)
 	{
-		m_owner = _1 as BattleSceneActor;
-		m_actorId = _1.ActorId;
-		_1.SceneActorMaterialHandle.EventOnValueChange += EventOnChangeBloodState;
+		m_owner = p1 as BattleSceneActor;
+		m_actorId = p1.ActorId;
+		p1.SceneActorMaterialHandle.EventOnValueChange += EventOnChangeBloodState;
 		m_buffGroupCtrl.Init(m_actorId);
 		if (m_parentUICamera == null)
 		{
@@ -244,8 +244,9 @@ public class BloodUIController : UIControllerBase
 		{
 			HideAllBloodSymbol();
 		}
+		m_shiPreviewFill.SetActiveSafely(p2: false);
 		UpdateBloodState();
-		ShowOrHideBloodPercentText(false);
+		ShowOrHideBloodPercentText(p1: false);
 		if (m_teamNumUIState != null)
 		{
 			m_teamNumUIState.SetActiveSafely(BattleStaticVar.isTeamUpMode);
@@ -263,7 +264,7 @@ public class BloodUIController : UIControllerBase
 					m_teamNumUIState.SetToUIStateExtra("3");
 					break;
 				default:
-					m_teamNumUIState.SetActiveSafely(_1: false);
+					m_teamNumUIState.SetActiveSafely(p2: false);
 					break;
 				}
 			}
@@ -286,30 +287,30 @@ public class BloodUIController : UIControllerBase
 		}
 		InitBeastPointProgressBar();
 		PostInit();
-		string text = "Common";
+		string p2 = "Common";
 		if (m_owner != null && m_owner.BattleActorInfo != null)
 		{
 			if (BattleStaticVar.battleType == BattleType.BattleType_GDTribulation)
 			{
-				int num = GameStaticVar.gamePlayer._0024DlD();
-				bool flag = GameStaticVar.gamePlayer._0024cxd(m_owner.BattleActorInfo.CharacterId);
-				m_differentRoot.SetActiveSafely(!flag && GDTribulationMainUtil.IsSPCharacter(num, m_owner.BattleActorInfo.BattleActor));
+				int p3 = GameStaticVar.gamePlayer._0024FmD();
+				bool flag = GameStaticVar.gamePlayer._0024eyd(m_owner.BattleActorInfo.CharacterId);
+				m_differentRoot.SetActiveSafely(!flag && GDTribulationMainUtil.IsSPCharacter(p3, m_owner.BattleActorInfo.BattleActor));
 			}
-			if (BattleHelper._0024SUb() && m_piFuState != null)
+			if (BattleHelper._0024aVb() && m_piFuState != null)
 			{
-				int num2 = m_owner.BattleActorInfo.BattleActor._0024pIC();
-				if (num2 > 0)
+				int num = m_owner.BattleActorInfo.BattleActor._0024lJC();
+				if (num > 0)
 				{
-					ConfigDataPeakArenaBloodTitleInfo configDataPeakArenaBloodTitleInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaBloodTitleInfo(num2);
+					ConfigDataPeakArenaBloodTitleInfo configDataPeakArenaBloodTitleInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaBloodTitleInfo(num);
 					if (configDataPeakArenaBloodTitleInfo != null && !string.IsNullOrEmpty(configDataPeakArenaBloodTitleInfo.Icon))
 					{
-						text = "PiFu";
+						p2 = "PiFu";
 						m_piFuState.SetToUIStateExtra(configDataPeakArenaBloodTitleInfo.Icon);
 					}
 				}
 			}
 		}
-		m_bloodState.SetToUIStateExtra(text);
+		m_bloodState.SetToUIStateExtra(p2);
 	}
 
 	public void UpdateBloodState()
@@ -318,7 +319,7 @@ public class BloodUIController : UIControllerBase
 		bool flag2 = TeamUtility.IsFriendTeamType(m_owner.BattleActorInfo.TeamType);
 		if (BattleStaticVar.hostTeam == null)
 		{
-			flag = ControllerIdHelper._0024deb(m_owner.BattleActorInfo.ControllerId) == BattleCamp.Attack;
+			flag = ControllerIdHelper._0024IEb(m_owner.BattleActorInfo.ControllerId) == BattleCamp.Attack;
 		}
 		m_greenBlood.gameObject.SetActive(flag);
 		m_blueBlood.gameObject.SetActive(!flag & flag2);
@@ -336,15 +337,15 @@ public class BloodUIController : UIControllerBase
 		blood = image;
 		m_blood.fillAmount = (float)m_owner.BattleActorInfo.Hp * 1f / (float)m_owner.BattleActorInfo.MaxHp;
 		ActorSignCareerCtrl.SetInfo(m_owner.BattleActorInfo, m_propertyDummy);
-		m_beastPointRoot.SetActiveSafely(m_owner.BattleActorInfo._0024Ztb());
+		m_beastPointRoot.SetActiveSafely(m_owner.BattleActorInfo._0024hub());
 		m_shiRoot.SetActiveSafely(m_owner.BattleActorInfo.CareerType == CareerType.CareerType_Rider);
-		m_buffGroupUIState.SetToUIStateExtra((m_owner.BattleActorInfo._0024Rtb() || m_owner.BattleActorInfo._0024Ztb() || m_owner.BattleActorInfo.CareerType == CareerType.CareerType_Rider) ? "Up" : "Down");
+		m_buffGroupUIState.SetToUIStateExtra((m_owner.BattleActorInfo._0024zTb() || m_owner.BattleActorInfo._0024hub() || m_owner.BattleActorInfo.CareerType == CareerType.CareerType_Rider) ? "Up" : "Down");
 		HidePropertyRelationSymbol();
 		Enable();
 		UpdateBloodValue();
 	}
 
-	public void ShowImmune(Action _1, int _1)
+	public void ShowImmune(Action p1, int p2)
 	{
 		if (BloodShowState)
 		{
@@ -354,17 +355,17 @@ public class BloodUIController : UIControllerBase
 			}
 			if (m_immuneQueue.IsNullOrEmpty())
 			{
-				m_immuneQueue.Enqueue(new Tuple<int, Action>(_1, _1));
+				m_immuneQueue.Enqueue(new Tuple<int, Action>(p2, p1));
 				ShowImmuneInQueue();
 			}
 			else
 			{
-				m_immuneQueue.Enqueue(new Tuple<int, Action>(_1, _1));
+				m_immuneQueue.Enqueue(new Tuple<int, Action>(p2, p1));
 			}
 		}
 		else
 		{
-			_1?.Invoke();
+			p1?.Invoke();
 		}
 	}
 
@@ -375,10 +376,11 @@ public class BloodUIController : UIControllerBase
 			return;
 		}
 		Tuple<int, Action> immuneData = m_immuneQueue.Peek();
-		switch ((ProcessImmuneType)immuneData.Item1)
+		ProcessImmuneType item = (ProcessImmuneType)immuneData.Item1;
+		switch (item)
 		{
 		case ProcessImmuneType.Buf:
-			m_buffUIState.SetToUIStateExtra("Immune", _1: false, _1: true, delegate
+			m_buffUIState.SetToUIStateExtra("Immune", p2: false, p3: true, (bool p1) =>
 			{
 				if (immuneData.Item2 != null)
 				{
@@ -389,7 +391,8 @@ public class BloodUIController : UIControllerBase
 			});
 			break;
 		case ProcessImmuneType.ExtraAction:
-			m_xinDongState.SetToUIStateExtra("Immune", _1: false, _1: true, delegate
+		case ProcessImmuneType.ExtraActionCountLimited:
+			m_xinDongState.SetToUIStateExtra((item == ProcessImmuneType.ExtraActionCountLimited) ? "ExtraActionCountLimited" : "Immune", p2: false, p3: true, (bool p1) =>
 			{
 				if (immuneData.Item2 != null)
 				{
@@ -400,7 +403,7 @@ public class BloodUIController : UIControllerBase
 			});
 			break;
 		case ProcessImmuneType.ExtraMove:
-			m_yiDongState.SetToUIStateExtra("Immune", _1: false, _1: true, delegate
+			m_yiDongState.SetToUIStateExtra("Immune", p2: false, p3: true, (bool p1) =>
 			{
 				if (immuneData.Item2 != null)
 				{
@@ -411,7 +414,7 @@ public class BloodUIController : UIControllerBase
 			});
 			break;
 		case ProcessImmuneType.ExtraActive:
-			m_jiHuoState.SetToUIStateExtra("Immune", _1: false, _1: true, delegate
+			m_jiHuoState.SetToUIStateExtra("Immune", p2: false, p3: true, (bool p1) =>
 			{
 				if (immuneData.Item2 != null)
 				{
@@ -428,48 +431,48 @@ public class BloodUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateBlood(bool _1 = true)
+	public void UpdateBlood(bool p1 = true)
 	{
-		UpdateBloodValue(_1);
+		UpdateBloodValue(p1);
 	}
 
-	public void UpdatePropertyRelationSymbol(BattleActorInfo _1, List<BattleGridInfo4Select> _1, int _1 = -1)
+	public void UpdatePropertyRelationSymbol(BattleActorInfo p1, List<BattleGridInfo4Select> p2, int p3 = -1)
 	{
 		Grid2D rawLocation = m_owner.BattleActorInfo.RawLocation;
 		HidePropertyRelationSymbol();
-		foreach (BattleGridInfo4Select item in _1)
+		foreach (BattleGridInfo4Select item in p2)
 		{
-			if (!Grid2D._0024bfb(item.m_battleGrid._0024DH(), rawLocation) || !item.m_selectable)
+			if (!Grid2D._0024hFb(item.m_battleGrid._0024DH(), rawLocation) || !item.m_selectable)
 			{
 				continue;
 			}
-			ActorSkillBase actorSkillBase = ((_1 == -1) ? _1.NormalSkill : _1._0024PTb(_1));
-			string text = "Hide";
+			ActorSkillBase actorSkillBase = ((p3 == -1) ? p1.NormalSkill : p1._0024xub(p3));
+			string p4 = "Hide";
 			if (actorSkillBase != null)
 			{
-				int num = BattleHelper._0024fUb(actorSkillBase, m_owner.BattleActorInfo.BattleActor);
+				int num = BattleHelper._0024Mvb(actorSkillBase, m_owner.BattleActorInfo.BattleActor);
 				if (num > 0)
 				{
-					text = "Advantage";
+					p4 = "Advantage";
 				}
 				else if (num < 0)
 				{
-					text = "Disadvantage";
+					p4 = "Disadvantage";
 				}
 			}
-			m_signCompareUIState.SetToUIStateExtra(text, false, false);
+			m_signCompareUIState.SetToUIStateExtra(p4, p2: false, p3: false);
 			break;
 		}
 	}
 
 	public void HidePropertyRelationSymbol()
 	{
-		m_signCompareUIState.SetToUIStateExtra("Hide", false, false);
+		m_signCompareUIState.SetToUIStateExtra("Hide", p2: false, p3: false);
 	}
 
-	public void UpdateCooperateSymbol(bool _1)
+	public void UpdateCooperateSymbol(bool p1)
 	{
-		m_cooperateRoot.SetActiveSafely(_1);
+		m_cooperateRoot.SetActiveSafely(p1);
 	}
 
 	public void BattleStart()
@@ -497,41 +500,41 @@ public class BloodUIController : UIControllerBase
 		m_bloodColorIsNormal = true;
 	}
 
-	public void PreviewSceneBloodChange(int _1)
+	public void PreviewSceneBloodChange(int p1)
 	{
-		if (_1 >= 0)
+		if (p1 >= 0)
 		{
-			float num = m_owner.BattleActorInfo.Hp + _1;
+			float num = m_owner.BattleActorInfo.Hp + p1;
 			m_bloodCureFill.fillAmount = num / (float)m_owner.BattleActorInfo.MaxHp;
-			m_bloodCureFill.SetActiveSafely(_1: true);
+			m_bloodCureFill.SetActiveSafely(p2: true);
 			return;
 		}
-		_1 = -_1;
-		if (m_owner.BattleActorInfo.Shield > _1)
+		p1 = -p1;
+		if (m_owner.BattleActorInfo.Shield > p1)
 		{
-			m_shieldFill1.fillAmount = ((m_owner.BattleActorInfo.MaxShield == 0) ? 0f : ((float)(m_owner.BattleActorInfo.Shield - _1) * 1f / (float)m_owner.BattleActorInfo.MaxShield));
-			m_shieldFill2.fillAmount = ((m_owner.BattleActorInfo.MaxShield == 0) ? 0f : ((float)(m_owner.BattleActorInfo.Shield - _1) * 1f / (float)m_owner.BattleActorInfo.MaxShield));
+			m_shieldFill1.fillAmount = ((m_owner.BattleActorInfo.MaxShield == 0) ? 0f : ((float)(m_owner.BattleActorInfo.Shield - p1) * 1f / (float)m_owner.BattleActorInfo.MaxShield));
+			m_shieldFill2.fillAmount = ((m_owner.BattleActorInfo.MaxShield == 0) ? 0f : ((float)(m_owner.BattleActorInfo.Shield - p1) * 1f / (float)m_owner.BattleActorInfo.MaxShield));
 			m_shieldPreviewFill.fillAmount = ((m_owner.BattleActorInfo.MaxShield == 0) ? 0f : ((float)m_owner.BattleActorInfo.Shield * 1f / (float)m_owner.BattleActorInfo.MaxShield));
-			m_shieldPreviewFill.SetActiveSafely(_1: true);
-			m_deathRoot.SetActiveSafely(_1: false);
+			m_shieldPreviewFill.SetActiveSafely(p2: true);
+			m_deathRoot.SetActiveSafely(p2: false);
 		}
 		else if (m_owner.BattleActorInfo.Shield > 0)
 		{
 			m_shieldPreviewFill.fillAmount = ((m_owner.BattleActorInfo.MaxShield == 0) ? 0f : ((float)m_owner.BattleActorInfo.Shield * 1f / (float)m_owner.BattleActorInfo.MaxShield));
-			m_shieldPreviewFill.SetActiveSafely(_1: true);
+			m_shieldPreviewFill.SetActiveSafely(p2: true);
 			m_shieldFill1.fillAmount = 0f;
 			m_shieldFill2.fillAmount = 0f;
 			m_bloodHurtFill.fillAmount = 1f;
-			m_bloodHurtFill.SetActiveSafely(_1: true);
-			float num2 = m_owner.BattleActorInfo.Hp - _1 + m_owner.BattleActorInfo.Shield;
+			m_bloodHurtFill.SetActiveSafely(p2: true);
+			float num2 = m_owner.BattleActorInfo.Hp - p1 + m_owner.BattleActorInfo.Shield;
 			m_blood.fillAmount = ((num2 < 0f) ? 0f : num2) / (float)m_owner.BattleActorInfo.MaxHp;
 			m_deathRoot.SetActiveSafely(num2 <= 0f);
 		}
 		else
 		{
 			m_bloodHurtFill.fillAmount = (float)m_owner.BattleActorInfo.Hp * 1f / (float)m_owner.BattleActorInfo.MaxHp;
-			m_bloodHurtFill.SetActiveSafely(_1: true);
-			float num3 = m_owner.BattleActorInfo.Hp - _1;
+			m_bloodHurtFill.SetActiveSafely(p2: true);
+			float num3 = m_owner.BattleActorInfo.Hp - p1;
 			m_blood.fillAmount = ((num3 < 0f) ? 0f : num3) / (float)m_owner.BattleActorInfo.MaxHp;
 			m_deathRoot.SetActiveSafely(num3 <= 0f);
 		}
@@ -539,14 +542,14 @@ public class BloodUIController : UIControllerBase
 
 	public void CancelPreviewSceneActorBlood()
 	{
-		m_shieldPreviewFill.SetActiveSafely(_1: false);
-		m_bloodHurtFill.SetActiveSafely(_1: false);
-		m_bloodCureFill.SetActiveSafely(_1: false);
-		m_deathRoot.SetActiveSafely(_1: false);
+		m_shieldPreviewFill.SetActiveSafely(p2: false);
+		m_bloodHurtFill.SetActiveSafely(p2: false);
+		m_bloodCureFill.SetActiveSafely(p2: false);
+		m_deathRoot.SetActiveSafely(p2: false);
 		UpdateBloodValue();
 	}
 
-	public void UpdateShi(bool _1)
+	public void UpdateShi(bool p1)
 	{
 		if (m_owner.BattleActorInfo.CareerType != CareerType.CareerType_Rider)
 		{
@@ -557,37 +560,39 @@ public class BloodUIController : UIControllerBase
 		if (configDataBattleActorRiderInfo == null)
 		{
 			m_shiFill.value = 0f;
-			m_shiPreviewFill.SetActiveSafely(_1: false);
+			m_shiPreviewFill.SetActiveSafely(p2: false);
 			return;
 		}
 		float num = (float)m_owner.BattleActorInfo.RiderShi * 1f / (float)configDataBattleActorRiderInfo.MaxShiLevel;
-		if (_1)
+		DOTween.Kill(m_shiFill);
+		if (p1)
 		{
 			m_shiFill.value = num;
-			return;
 		}
-		DOTween.Kill(m_shiFill);
-		m_shiFill.DOValue(num, 0.55f).SetEase(Ease.Linear);
+		else
+		{
+			m_shiFill.DOValue(num, 0.55f).SetEase(Ease.Linear);
+		}
 	}
 
 	public void ResetPreviewRiderShi()
 	{
-		m_shiPreviewFill.SetActiveSafely(_1: false);
-		UpdateShi(_1: true);
+		m_shiPreviewFill.SetActiveSafely(p2: false);
+		UpdateShi(p1: true);
 	}
 
-	public void OnBaseCameraSwitch(bool _1)
+	public void OnBaseCameraSwitch(bool p1)
 	{
-		m_bloodShowState.SetToUIStateExtra("FadeIn", _1: false, _1: true, delegate
+		m_bloodShowState.SetToUIStateExtra("FadeIn", p2: false, p3: true, (bool flag) =>
 		{
-			m_cameraTopViewFlag = _1;
+			m_cameraTopViewFlag = p1;
 			m_bloodShowState.SetToUIStateExtra("FadeOut");
 		});
 	}
 
-	public void ShowOrHideBloodPercentText(bool _1, int _1 = 0)
+	public void ShowOrHideBloodPercentText(bool p1, int p2 = 0)
 	{
-		if (_1)
+		if (p1)
 		{
 			float num = (float)m_owner.BattleActorInfo.Hp * 100f / (float)m_owner.BattleActorInfo.MaxHp;
 			if (num > 0f && num < 1f)
@@ -597,19 +602,19 @@ public class BloodUIController : UIControllerBase
 			int num2 = Mathf.FloorToInt(num);
 			m_percentValueText.text = $"{num2}%";
 		}
-		m_percentValueText.SetActiveSafely(_1);
-		ShowOrHideKeZhiView(_1, _1);
+		m_percentValueText.SetActiveSafely(p1);
+		ShowOrHideKeZhiView(p1, p2);
 	}
 
-	public void AddBloodMask(BloodShowBit _1)
+	public void AddBloodMask(BloodShowBit p1)
 	{
-		m_bloodShowBit |= _1;
+		m_bloodShowBit |= p1;
 		UpdateBloodValue();
 	}
 
-	public void RemoveBloodMask(BloodShowBit _1)
+	public void RemoveBloodMask(BloodShowBit p1)
 	{
-		m_bloodShowBit &= (BloodShowBit)(byte)(~(int)_1);
+		m_bloodShowBit &= (BloodShowBit)(byte)(~(int)p1);
 		UpdateBloodValue();
 	}
 
@@ -618,7 +623,7 @@ public class BloodUIController : UIControllerBase
 		m_buffGroupCtrl.UpdateBuffGroup(m_actorId);
 	}
 
-	public void PreviewRiderShi(int _1)
+	public void PreviewRiderShi(int p1)
 	{
 		if (m_owner.BattleActorInfo.CareerType != CareerType.CareerType_Rider)
 		{
@@ -628,15 +633,15 @@ public class BloodUIController : UIControllerBase
 		ConfigDataBattleActorRiderInfo configDataBattleActorRiderInfo = ((configDataCharacterRiderInfo != null) ? ConfigDataLoader.Instance.GetConfigDataBattleActorRiderInfo(configDataCharacterRiderInfo.RiderId) : null);
 		if (configDataBattleActorRiderInfo != null)
 		{
-			if (_1 <= 1)
+			if (p1 <= 1)
 			{
-				m_shiPreviewFill.SetActiveSafely(_1: false);
+				m_shiPreviewFill.SetActiveSafely(p2: false);
 				return;
 			}
-			int num = (m_owner.BattleActorInfo.BattleActor._0024CkC() ? configDataBattleActorRiderInfo.MoveLengthToGetShiInRider : configDataBattleActorRiderInfo.MoveLengthToGetShiInNoRider);
-			int num2 = (_1 - 1) / num;
+			int num = (m_owner.BattleActorInfo.BattleActor._0024alC() ? configDataBattleActorRiderInfo.MoveLengthToGetShiInRider : configDataBattleActorRiderInfo.MoveLengthToGetShiInNoRider);
+			int num2 = (p1 - 1) / num;
 			int num3 = Mathf.Clamp(m_owner.BattleActorInfo.RiderShi + num2, 0, configDataBattleActorRiderInfo.MaxShiLevel);
-			m_shiPreviewFill.SetActiveSafely(_1: true);
+			m_shiPreviewFill.SetActiveSafely(p2: true);
 			m_shiPreviewFill.value = (float)num3 * 1f / (float)configDataBattleActorRiderInfo.MaxShiLevel;
 		}
 	}
@@ -649,12 +654,12 @@ public class BloodUIController : UIControllerBase
 		}
 	}
 
-	private void EventOnChangeBloodState(SceneActorMaterialHandle.ActorMaterialType _1, float _1, params object[] _1)
+	private void EventOnChangeBloodState(SceneActorMaterialHandle.ActorMaterialType p1, float p2, params object[] p3)
 	{
 		if (!(m_owner == null))
 		{
-			bool flag = _1 == SceneActorMaterialHandle.ActorMaterialType.Transparent && _1.Length != 0;
-			if (_1 != SceneActorMaterialHandle.ActorMaterialType.DeadDissolve && ((_1 != SceneActorMaterialHandle.ActorMaterialType.Transparent) | flag) && _1 != SceneActorMaterialHandle.ActorMaterialType.OutBattleGray)
+			bool flag = p1 == SceneActorMaterialHandle.ActorMaterialType.Transparent && p3.Length != 0;
+			if (p1 != SceneActorMaterialHandle.ActorMaterialType.DeadDissolve && ((p1 != SceneActorMaterialHandle.ActorMaterialType.Transparent) | flag) && p1 != SceneActorMaterialHandle.ActorMaterialType.OutBattleGray)
 			{
 				RemoveBloodMask(BloodShowBit.SceneActorHide);
 			}
@@ -662,16 +667,16 @@ public class BloodUIController : UIControllerBase
 			{
 				AddBloodMask(BloodShowBit.SceneActorHide);
 			}
-			switch (_1)
+			switch (p1)
 			{
 			case SceneActorMaterialHandle.ActorMaterialType.ActionEndGray:
-				UpdateBloodUIColorState(_1: false);
+				UpdateBloodUIColorState(p1: false);
 				break;
 			case SceneActorMaterialHandle.ActorMaterialType.Normal:
 			case SceneActorMaterialHandle.ActorMaterialType.Skill_Common:
 			case SceneActorMaterialHandle.ActorMaterialType.Skill_Good:
 			case SceneActorMaterialHandle.ActorMaterialType.Skill_Bad:
-				UpdateBloodUIColorState(_1: true);
+				UpdateBloodUIColorState(p1: true);
 				break;
 			case SceneActorMaterialHandle.ActorMaterialType.OutBattleGray:
 				break;
@@ -686,7 +691,7 @@ public class BloodUIController : UIControllerBase
 			return;
 		}
 		Vector3 position = m_owner.HudRoot.position;
-		if (m_owner.BattleActorInfo._0024aTb())
+		if (m_owner.BattleActorInfo._0024Hub())
 		{
 			position.y += 0.2f;
 		}
@@ -709,12 +714,12 @@ public class BloodUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateBloodUIColorState(bool _1)
+	private void UpdateBloodUIColorState(bool p1)
 	{
-		m_bloodColorIsNormal = _1;
+		m_bloodColorIsNormal = p1;
 		if (BloodShowState)
 		{
-			m_bloodStateUIController.SetToUIStateExtra(m_bloodColorIsNormal ? "Normal" : "Gray", false, false);
+			m_bloodStateUIController.SetToUIStateExtra(m_bloodColorIsNormal ? "Normal" : "Gray", p2: false, p3: false);
 			m_buffGroupCtrl.UpdateBuffUIState(m_bloodColorIsNormal);
 		}
 	}
@@ -738,11 +743,11 @@ public class BloodUIController : UIControllerBase
 		UpdateBloodUIColorState(m_bloodColorIsNormal);
 	}
 
-	private void UpdateBloodValue(bool _1 = true)
+	private void UpdateBloodValue(bool p1 = true)
 	{
 		if (BloodShowState)
 		{
-			if (_1)
+			if (p1)
 			{
 				m_blood.fillAmount = (float)m_owner.BattleActorInfo.Hp * 1f / (float)m_owner.BattleActorInfo.MaxHp;
 				m_shieldFill1.fillAmount = ((m_owner.BattleActorInfo.MaxShield == 0) ? 0f : ((float)m_owner.BattleActorInfo.Shield * 1f / (float)m_owner.BattleActorInfo.MaxShield));
@@ -754,25 +759,25 @@ public class BloodUIController : UIControllerBase
 				int hp = m_owner.BattleActorInfo.Hp;
 				int shield = m_owner.BattleActorInfo.Shield;
 				m_blood.DOFillAmount((float)hp * 1f / (float)m_owner.BattleActorInfo.MaxHp, 0.55f).SetEase(Ease.Linear);
-				if (!m_owner.BattleActorInfo._0024rtb())
+				if (!m_owner.BattleActorInfo._0024YTb())
 				{
-					ShowOrHideShieldUI(_1: false);
+					ShowOrHideShieldUI(p1: false);
 				}
 				else if (!Mathf.Approximately((float)shield * 1f / (float)m_owner.BattleActorInfo.MaxShield, m_shieldFill1.fillAmount))
 				{
-					ShowOrHideShieldUI(_1: true);
+					ShowOrHideShieldUI(p1: true);
 					m_shieldFill1.DOFillAmount((m_owner.BattleActorInfo.MaxShield == 0) ? 0f : ((float)shield * 1f / (float)m_owner.BattleActorInfo.MaxShield), 0.55f).SetEase(Ease.Linear);
 					m_shieldFill2.DOFillAmount((m_owner.BattleActorInfo.MaxShield == 0) ? 0f : ((float)shield * 1f / (float)m_owner.BattleActorInfo.MaxShield), 0.55f).SetEase(Ease.Linear);
 					Singleton<TimerManager>.Instance.Start(1f, CheckAndHideShieldUI);
 				}
 				Singleton<TimerManager>.Instance.Start(1f, CheckAndHideBlood);
 			}
-			UpdateBeastActionPoint(_1);
-			UpdateShi(_1);
-			m_shieldPreviewFill.SetActiveSafely(_1: false);
-			m_bloodHurtFill.SetActiveSafely(_1: false);
-			m_bloodCureFill.SetActiveSafely(_1: false);
-			m_deathRoot.SetActiveSafely(_1: false);
+			UpdateBeastActionPoint(p1);
+			UpdateShi(p1);
+			m_shieldPreviewFill.SetActiveSafely(p2: false);
+			m_bloodHurtFill.SetActiveSafely(p2: false);
+			m_bloodCureFill.SetActiveSafely(p2: false);
+			m_deathRoot.SetActiveSafely(p2: false);
 			BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, m_owner.BattleActorInfo.Shield, m_owner.BattleActorInfo.ShieldLifeTime);
 			ShowBlood();
 			UpdateBloodRectTransform();
@@ -783,12 +788,12 @@ public class BloodUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateBeastActionPoint(bool _1)
+	private void UpdateBeastActionPoint(bool p1)
 	{
-		if (m_owner.BattleActorInfo._0024Ztb())
+		if (m_owner.BattleActorInfo._0024hub())
 		{
-			float num = ((m_owner.BattleActorInfo._0024zTb() == 0) ? 0f : ((float)m_owner.BattleActorInfo._0024zTb() * 1f / (float)m_owner.BattleActorInfo._0024ZTb()));
-			if (_1)
+			float num = ((m_owner.BattleActorInfo._0024GUb() == 0) ? 0f : ((float)m_owner.BattleActorInfo._0024GUb() * 1f / (float)m_owner.BattleActorInfo._0024hUb()));
+			if (p1)
 			{
 				m_beastPointProgressBar.value = num;
 			}
@@ -801,33 +806,33 @@ public class BloodUIController : UIControllerBase
 
 	private void HideAllBloodSymbol()
 	{
-		m_friendRoot.SetActiveSafely(_1: false);
-		m_missonRoot.SetActiveSafely(_1: false);
-		m_forceFormationRoot.SetActiveSafely(_1: false);
-		m_killRoot.SetActiveSafely(_1: false);
-		m_protectRoot.SetActiveSafely(_1: false);
-		m_differentRoot.SetActiveSafely(_1: false);
-		m_leaderRoot.SetActiveSafely(_1: false);
+		m_friendRoot.SetActiveSafely(p2: false);
+		m_missonRoot.SetActiveSafely(p2: false);
+		m_forceFormationRoot.SetActiveSafely(p2: false);
+		m_killRoot.SetActiveSafely(p2: false);
+		m_protectRoot.SetActiveSafely(p2: false);
+		m_differentRoot.SetActiveSafely(p2: false);
+		m_leaderRoot.SetActiveSafely(p2: false);
 	}
 
 	private void ShowBloodSymbol()
 	{
 		bool flag = TeamUtility.IsHostTeamActor(m_owner.BattleActorInfo);
 		bool flag2 = TeamUtility.IsFriendTeamType(m_owner.BattleActorInfo.TeamType);
-		bool flag3 = m_owner.BattleActorInfo._0024utb();
-		bool flag4 = m_owner.BattleActorInfo._0024Ttb();
-		bool flag5 = BattleStaticVar.battleType == BattleType.BattleType_GDTribulation && GameStaticVar.gamePlayer._0024cxd(m_owner.BattleActorInfo.CharacterId);
+		bool flag3 = m_owner.BattleActorInfo._0024Bub();
+		bool flag4 = m_owner.BattleActorInfo._0024bub();
+		bool flag5 = BattleStaticVar.battleType == BattleType.BattleType_GDTribulation && GameStaticVar.gamePlayer._0024eyd(m_owner.BattleActorInfo.CharacterId);
 		m_friendRoot.SetActiveSafely((!flag & flag2) && !BattleStaticVar.isTeamUpMode);
 		m_missonRoot.SetActiveSafely(flag & flag3);
 		m_forceFormationRoot.SetActiveSafely(flag && !flag3 && !flag4);
 		m_leaderRoot.SetActiveSafely(flag & flag5);
-		m_killRoot.SetActiveSafely(m_owner.BattleActorInfo._0024Utb());
-		m_protectRoot.SetActiveSafely(m_owner.BattleActorInfo._0024vtb());
+		m_killRoot.SetActiveSafely(m_owner.BattleActorInfo._0024cub());
+		m_protectRoot.SetActiveSafely(m_owner.BattleActorInfo._0024Cub());
 	}
 
 	private void InitBeastPointProgressBar()
 	{
-		if (!m_owner.BattleActorInfo._0024Ztb())
+		if (!m_owner.BattleActorInfo._0024hub())
 		{
 			return;
 		}
@@ -837,28 +842,28 @@ public class BloodUIController : UIControllerBase
 		}
 		foreach (GameObject actionPointLine in m_actionPointLineList)
 		{
-			actionPointLine.SetActiveSafely(_1: false);
+			actionPointLine.SetActiveSafely(p2: false);
 		}
-		m_actionPointLine.SetActiveSafely(_1: false);
-		int num = m_owner.BattleActorInfo._0024ZTb();
+		m_actionPointLine.SetActiveSafely(p2: false);
+		int num = m_owner.BattleActorInfo._0024hUb();
 		int num2 = ((num % 5 != 0) ? (num / 5 + 1) : (num / 5)) - 1;
 		for (int i = 0; i < num2; i++)
 		{
 			if (i < m_actionPointLineList.Count)
 			{
-				m_actionPointLineList.get_Item(i).SetActiveSafely(_1: true);
+				m_actionPointLineList.get_Item(i).SetActiveSafely(p2: true);
 				continue;
 			}
 			Image image = UnityEngine.Object.Instantiate(m_actionPointLine, m_actionPointLine.transform.parent);
-			image.SetActiveSafely(_1: true);
+			image.SetActiveSafely(p2: true);
 			m_actionPointLineList.Add(image.gameObject);
 		}
 	}
 
-	private void ShowOrHideShieldUI(bool _1)
+	private void ShowOrHideShieldUI(bool p1)
 	{
-		m_shieldRoot.SetActiveSafely(_1);
-		m_buffGroupUIState.SetToUIStateExtra((_1 || m_owner.BattleActorInfo._0024Ztb() || m_owner.BattleActorInfo.CareerType == CareerType.CareerType_Rider) ? "Up" : "Down", true, false);
+		m_shieldRoot.SetActiveSafely(p1);
+		m_buffGroupUIState.SetToUIStateExtra((p1 || m_owner.BattleActorInfo._0024hub() || m_owner.BattleActorInfo.CareerType == CareerType.CareerType_Rider) ? "Up" : "Down", p2: true, p3: false);
 	}
 
 	private void CheckAndHideShieldUI()
@@ -866,24 +871,24 @@ public class BloodUIController : UIControllerBase
 		ShowOrHideShieldUI(m_owner.BattleActorInfo.Shield != 0);
 	}
 
-	private void ShowOrHideKeZhiView(bool _1, int _1)
+	private void ShowOrHideKeZhiView(bool p1, int p2)
 	{
-		m_keZhiGroup.SetActiveSafely(_1: false);
-		if (!TeamUtility.IsFriendTeamActorId(_1) || TeamUtility.IsFriendTeamActorId(m_owner.ActorId) || LocalUserConfig.Instance == null || LocalUserConfig.Instance.Data == null || LocalUserConfig.Instance.Data.CombatKeZhi == 0)
+		m_keZhiGroup.SetActiveSafely(p2: false);
+		if (!TeamUtility.IsFriendTeamActorId(p2) || TeamUtility.IsFriendTeamActorId(m_owner.ActorId) || LocalUserConfig.Instance == null || LocalUserConfig.Instance.Data == null || LocalUserConfig.Instance.Data.CombatKeZhi == 0)
 		{
 			return;
 		}
-		m_keZhiGroup.SetActiveSafely(_1);
-		if (_1)
+		m_keZhiGroup.SetActiveSafely(p1);
+		if (p1)
 		{
-			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1);
+			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(p2);
 			if (actor == null)
 			{
-				m_keZhiGroup.SetActiveSafely(_1: false);
+				m_keZhiGroup.SetActiveSafely(p2: false);
 				return;
 			}
-			int num = ((Singleton<BattleModeHandler>.HasInstance && Singleton<BattleModeHandler>.Instance.CastSkillInfo != null) ? Singleton<BattleModeHandler>.Instance.CastSkillInfo._0024XsC() : actor.NormalSkillId);
-			m_keZhiText.SetTextSafely(GodDemonUIUtil.GetAttackPercent(actor, m_owner.BattleActorInfo, num));
+			int p3 = ((Singleton<BattleModeHandler>.HasInstance && Singleton<BattleModeHandler>.Instance.CastSkillInfo != null) ? Singleton<BattleModeHandler>.Instance.CastSkillInfo._0024wtC() : actor.NormalSkillId);
+			m_keZhiText.SetTextSafely(GodDemonUIUtil.GetAttackPercent(actor, m_owner.BattleActorInfo, p3));
 		}
 	}
 }

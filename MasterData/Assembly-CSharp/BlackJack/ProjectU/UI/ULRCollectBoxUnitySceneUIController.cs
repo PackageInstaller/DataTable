@@ -111,13 +111,13 @@ public class ULRCollectBoxUnitySceneUIController : UIControllerBase
 		m_lineRenderer = m_dollyTrack.GetComponent<LineRenderer>();
 		m_path = m_dollyTrack.GetComponent<CinemachineSmoothPath>();
 		m_setting = GetComponent<ULRCollectBoxDisplaySetting>();
-		m_ulrBoxFX.SetActiveSafely(_1: false);
-		m_trackObjPrefab.SetActiveSafely(_1: false);
+		m_ulrBoxFX.SetActiveSafely(p2: false);
+		m_trackObjPrefab.SetActiveSafely(p2: false);
 	}
 
-	public void Initialize(int _1, List<ULRBoxInfo> _1)
+	public void Initialize(int p1, List<ULRBoxInfo> p2)
 	{
-		InitBoxInfo(_1);
+		InitBoxInfo(p2);
 		InitTrackInfo();
 		SpawnULRBox();
 		m_isInited = true;
@@ -133,28 +133,28 @@ public class ULRCollectBoxUnitySceneUIController : UIControllerBase
 		}
 	}
 
-	public void SelectULRBox(int _1)
+	public void SelectULRBox(int p1)
 	{
-		if (!Singleton<GuideManager>.Instance.isGuiding && _1 >= 0 && !m_isEnterULRBox && !m_isDragging)
+		if (!Singleton<GuideManager>.Instance.isGuiding && p1 >= 0 && !m_isEnterULRBox && !m_isDragging)
 		{
 			int iD = GetFrontBox().GetID();
-			if (_1 != iD || m_isSlowlyRotating)
+			if (p1 != iD || m_isSlowlyRotating)
 			{
-				Debug.Log("切换典藏盒：id = " + _1);
-				MoveBoxToFront(_1);
+				Debug.Log("切换典藏盒：id = " + p1);
+				MoveBoxToFront(p1);
 			}
 			else
 			{
-				Debug.Log("进入典藏盒：id = " + _1);
+				Debug.Log("进入典藏盒：id = " + p1);
 				m_isEnterULRBox = true;
-				StartCoroutine(EnterULRBox(_1));
+				StartCoroutine(EnterULRBox(p1));
 			}
 		}
 	}
 
-	public void MoveBoxToFront(int _1)
+	public void MoveBoxToFront(int p1)
 	{
-		if (_1 < 0)
+		if (p1 < 0)
 		{
 			return;
 		}
@@ -171,19 +171,19 @@ public class ULRCollectBoxUnitySceneUIController : UIControllerBase
 			}
 		}
 		m_isPinning = true;
-		ActiveULRBox(_1);
-		CalcPinningDistance(_1);
+		ActiveULRBox(p1);
+		CalcPinningDistance(p1);
 		AudioPlayUtility.Stop3DSound("UI_Collection_ButtonClick_Loop", null, 500);
 		m_dragAudioPlaying = false;
 	}
 
-	public void ActiveULRBox(int _1)
+	public void ActiveULRBox(int p1)
 	{
 		if (m_activeBoxCtrl != null)
 		{
-			m_activeBoxCtrl.ShowActiveFX(_1: false);
+			m_activeBoxCtrl.ShowActiveFX(p1: false);
 		}
-		ULRCollectBoxItemController uLRBoxCtrl = GetULRBoxCtrl(_1);
+		ULRCollectBoxItemController uLRBoxCtrl = GetULRBoxCtrl(p1);
 		uLRBoxCtrl.ShowActiveFX();
 		m_activeBoxCtrl = uLRBoxCtrl;
 	}
@@ -193,10 +193,10 @@ public class ULRCollectBoxUnitySceneUIController : UIControllerBase
 		return m_activeBoxCtrl.GetID();
 	}
 
-	private void InitBoxInfo(List<ULRBoxInfo> _1)
+	private void InitBoxInfo(List<ULRBoxInfo> p1)
 	{
-		m_unlockedBoxInfoList = _1;
-		m_unlockedBoxAmount = _1.Count;
+		m_unlockedBoxInfoList = p1;
+		m_unlockedBoxAmount = p1.Count;
 		m_totalBoxAmount = Math.Max(m_unlockedBoxAmount, 4);
 	}
 
@@ -389,11 +389,11 @@ public class ULRCollectBoxUnitySceneUIController : UIControllerBase
 		}
 	}
 
-	private void Rotate(float _1)
+	private void Rotate(float p1)
 	{
 		foreach (MyCinemachineDollyCart carts in m_cartsList)
 		{
-			carts.m_Position += _1;
+			carts.m_Position += p1;
 		}
 	}
 
@@ -412,10 +412,10 @@ public class ULRCollectBoxUnitySceneUIController : UIControllerBase
 		ActiveULRBox(frontBox.GetID());
 	}
 
-	private void CalcPinningDistance(int _1)
+	private void CalcPinningDistance(int p1)
 	{
 		m_currPinningDistance = 0f;
-		float position = m_itemCtrlList.Find((ULRCollectBoxItemController uLRCollectBoxItemController) => uLRCollectBoxItemController.GetID() == _1).GetPosition();
+		float position = m_itemCtrlList.Find((ULRCollectBoxItemController uLRCollectBoxItemController) => uLRCollectBoxItemController.GetID() == p1).GetPosition();
 		if (position <= 0.5f)
 		{
 			m_pinningDistance = 0f - position;
@@ -426,9 +426,9 @@ public class ULRCollectBoxUnitySceneUIController : UIControllerBase
 		}
 	}
 
-	private ULRCollectBoxItemController GetULRBoxCtrl(int _1)
+	private ULRCollectBoxItemController GetULRBoxCtrl(int p1)
 	{
-		return m_itemCtrlList.Find((ULRCollectBoxItemController uLRCollectBoxItemController) => uLRCollectBoxItemController.GetID() == _1);
+		return m_itemCtrlList.Find((ULRCollectBoxItemController uLRCollectBoxItemController) => uLRCollectBoxItemController.GetID() == p1);
 	}
 
 	private ULRCollectBoxItemController GetFrontBox()
@@ -444,9 +444,9 @@ public class ULRCollectBoxUnitySceneUIController : UIControllerBase
 		return null;
 	}
 
-	private IEnumerator EnterULRBox(int _1)
+	private IEnumerator EnterULRBox(int p1)
 	{
-		m_activeBoxCtrl = GetULRBoxCtrl(_1);
+		m_activeBoxCtrl = GetULRBoxCtrl(p1);
 		if ((bool)m_activeBoxCtrl)
 		{
 			m_activeBoxCtrl.ScaleUp();
@@ -456,18 +456,18 @@ public class ULRCollectBoxUnitySceneUIController : UIControllerBase
 		{
 			if (EventOnSelectBox != null)
 			{
-				EventOnSelectBox(_1);
+				EventOnSelectBox(p1);
 			}
 		});
 	}
 
-	private ULRCollectBoxItemController GetNearUnlockBox(ULRCollectBoxItemController _1)
+	private ULRCollectBoxItemController GetNearUnlockBox(ULRCollectBoxItemController p1)
 	{
 		ULRCollectBoxItemController result = null;
 		float num = float.MaxValue;
 		foreach (ULRCollectBoxItemController itemCtrl in m_itemCtrlList)
 		{
-			if (itemCtrl.GetID() > 0 && Mathf.Abs(itemCtrl.GetPosition() - _1.GetPosition()) < num && itemCtrl != _1)
+			if (itemCtrl.GetID() > 0 && Mathf.Abs(itemCtrl.GetPosition() - p1.GetPosition()) < num && itemCtrl != p1)
 			{
 				result = itemCtrl;
 			}
@@ -495,21 +495,21 @@ public class ULRCollectBoxUnitySceneUIController : UIControllerBase
 		}
 	}
 
-	private void SpawnOneULRBox(ULRBoxInfo _1, int _1)
+	private void SpawnOneULRBox(ULRBoxInfo p1, int p2)
 	{
 		GameObject gameObject = UnityEngine.Object.Instantiate(m_trackObjPrefab, m_dollyTrack.transform);
-		Vector3 position = m_path.EvaluatePositionAtUnit((float)_1 / (float)m_totalBoxAmount, CinemachinePathBase.PositionUnits.Normalized);
-		Quaternion quaternionAtPos = GetQuaternionAtPos((float)_1 / (float)m_totalBoxAmount);
+		Vector3 position = m_path.EvaluatePositionAtUnit((float)p2 / (float)m_totalBoxAmount, CinemachinePathBase.PositionUnits.Normalized);
+		Quaternion quaternionAtPos = GetQuaternionAtPos((float)p2 / (float)m_totalBoxAmount);
 		gameObject.transform.position = position;
 		gameObject.transform.rotation = quaternionAtPos;
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		MyCinemachineDollyCart component = gameObject.GetComponent<MyCinemachineDollyCart>();
 		m_cartsList.Add(component);
 		component.m_Path = m_path;
 		component.m_Position = m_spawnPos;
 		component.m_Speed = 0f;
 		ULRCollectBoxItemController uLRCollectBoxItemController = GameObjectUtility.AddControllerToGameObject<ULRCollectBoxItemController>(gameObject, "./Dummy");
-		uLRCollectBoxItemController.Init(this, _1, m_ulrBoxFX, m_rotateRange, m_quaternionA, m_quaternionB, m_quaternionO, m_posA, m_posB, m_posO);
+		uLRCollectBoxItemController.Init(this, p1, m_ulrBoxFX, m_rotateRange, m_quaternionA, m_quaternionB, m_quaternionO, m_posA, m_posB, m_posO);
 		m_itemCtrlList.Add(uLRCollectBoxItemController);
 	}
 
@@ -529,9 +529,9 @@ public class ULRCollectBoxUnitySceneUIController : UIControllerBase
 		}
 	}
 
-	private Quaternion GetQuaternionAtPos(float _1)
+	private Quaternion GetQuaternionAtPos(float p1)
 	{
-		return m_path.EvaluateOrientationAtUnit(_1, CinemachinePathBase.PositionUnits.Normalized);
+		return m_path.EvaluateOrientationAtUnit(p1, CinemachinePathBase.PositionUnits.Normalized);
 	}
 
 	private void SpawnSpheres()
@@ -543,12 +543,12 @@ public class ULRCollectBoxUnitySceneUIController : UIControllerBase
 		}
 	}
 
-	private void SpawnOneSphere(Vector3 _1)
+	private void SpawnOneSphere(Vector3 p1)
 	{
 		GameObject gameObject = GameObject.CreatePrimitive(PrimitiveType.Sphere);
 		gameObject.SetParent(m_dollyTrack);
 		gameObject.GetComponent<MeshRenderer>().materials[0].color = Color.red;
 		gameObject.transform.localScale = new Vector3(0.1f, 0.1f, 0.1f);
-		gameObject.transform.position = _1;
+		gameObject.transform.position = p1;
 	}
 }

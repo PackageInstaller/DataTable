@@ -96,27 +96,27 @@ public class FestivalMissionUIController : UIControllerBase
 
 	public event Action<int> EventOnGetReward;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(List<int> _1, List<ILBGamePlayerProcessingMissionBase> _1, int _1 = 0)
+	public void UpdateView(List<int> p1, List<ILBGamePlayerProcessingMissionBase> p2, int p3 = 0)
 	{
 		m_completeMission.Clear();
-		m_completeMission.AddRange(_1);
+		m_completeMission.AddRange(p1);
 		m_goOnMissions.Clear();
-		m_goOnMissions.AddRange(_1);
-		if (_1 != 0)
+		m_goOnMissions.AddRange(p2);
+		if (p3 != 0)
 		{
-			if (m_completeMission.Contains(_1))
+			if (m_completeMission.Contains(p3))
 			{
-				m_curMissionIndex = m_completeMission.FindIndex((int num2) => num2 == _1);
+				m_curMissionIndex = m_completeMission.FindIndex((int num2) => num2 == p3);
 			}
 			else
 			{
-				int num = m_goOnMissions.FindIndex((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024SHe() == _1);
+				int num = m_goOnMissions.FindIndex((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024Hje() == p3);
 				if (num != -1)
 				{
 					m_curMissionIndex = m_completeMission.Count + num;
@@ -161,13 +161,13 @@ public class FestivalMissionUIController : UIControllerBase
 
 	private void ShowBoxInfo()
 	{
-		if (!(GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SpringFestival) is ILBSpringFestivalOperationalBase iLBSpringFestivalOperationalBase))
+		if (!(GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_SpringFestival) is ILBSpringFestivalOperationalBase iLBSpringFestivalOperationalBase))
 		{
 			return;
 		}
-		int count = iLBSpringFestivalOperationalBase._0024Tje().Count;
-		int num = iLBSpringFestivalOperationalBase._0024uje();
-		bool flag = iLBSpringFestivalOperationalBase._0024Sje();
+		int count = iLBSpringFestivalOperationalBase._0024IKe().Count;
+		int num = iLBSpringFestivalOperationalBase._0024jKe();
+		bool flag = iLBSpringFestivalOperationalBase._0024HKe();
 		m_wishPacketGroup.SetActiveSafely(!flag);
 		if (!flag)
 		{
@@ -188,12 +188,12 @@ public class FestivalMissionUIController : UIControllerBase
 			Debug.LogError("in ShowNoteInfo, curConf is null !");
 			return;
 		}
-		m_noteText.text = ConfigDataUtils._0024MGb(curMissionConf.MissionNoteStrKey);
-		m_descText.text = ConfigDataUtils._0024MGb(curMissionConf.DescStrKey);
-		m_upDescText.text = ConfigDataUtils._0024MGb(curMissionConf.BatchDesStrKey);
-		m_upTitleText.text = ConfigDataUtils._0024MGb(curMissionConf.TripodDesStrKey);
+		m_noteText.text = ConfigDataUtils._0024Shb(curMissionConf.MissionNoteStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(curMissionConf.DescStrKey);
+		m_upDescText.text = ConfigDataUtils._0024Shb(curMissionConf.BatchDesStrKey);
+		m_upTitleText.text = ConfigDataUtils._0024Shb(curMissionConf.TripodDesStrKey);
 		bool flag = IsCurComplete();
-		GameStaticVar.gamePlayer._0024mxD(curMissionConf.ID);
+		GameStaticVar.gamePlayer._0024oyD(curMissionConf.ID);
 		int showCharId = curMissionConf.ShowCharId;
 		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(showCharId);
 		if (configDataCharacterShowInfo != null)
@@ -211,35 +211,35 @@ public class FestivalMissionUIController : UIControllerBase
 		m_rightImage.SetActiveSafely(m_curMissionIndex < m_completeMission.Count + m_goOnMissions.Count - 1);
 	}
 
-	protected void UpdateMissionItem(ILBGamePlayerProcessingMissionBase _1)
+	protected void UpdateMissionItem(ILBGamePlayerProcessingMissionBase p1)
 	{
-		float num = (float)_1._0024RHe()._0024tjb(0) * 1f;
-		float num2 = ((_1 != null) ? ((float)_1._0024THe() * 1f) : num);
+		float num = (float)p1._0024Gje()._0024zJb(0) * 1f;
+		float num2 = ((p1 != null) ? ((float)p1._0024Ije() * 1f) : num);
 		m_missionValueText.text = $"<size=32><color=#F19149FF>{num2}</color></size>/{num}";
-		m_missionTitleText.text = ConfigDataUtils._0024MGb(_1._0024RHe().TitleStrKey);
-		m_missionContentText.text = ConfigDataUtils._0024MGb(_1._0024RHe().DescStrKey);
+		m_missionTitleText.text = ConfigDataUtils._0024Shb(p1._0024Gje().TitleStrKey);
+		m_missionContentText.text = ConfigDataUtils._0024Shb(p1._0024Gje().DescStrKey);
 		m_itemsPool.Deactive();
-		int num3 = -1;
+		int p2 = -1;
 		if (GameStaticVar.gamePlayer != null)
 		{
-			num3 = GameStaticVar.gamePlayer._0024SXD(_1._0024SHe());
-			if (GameStaticVar.gamePlayer._0024jjD())
+			p2 = GameStaticVar.gamePlayer._0024UYD(p1._0024Hje());
+			if (GameStaticVar.gamePlayer._0024lkD())
 			{
-				_ = _1._0024RHe().NoviceSpeedReward;
+				_ = p1._0024Gje().NoviceSpeedReward;
 			}
 		}
-		CommonLogicUtil.ConvertDropIdToBagItemBase(num3, out var _2);
-		foreach (BagItem item in _2)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p2, out var p3);
+		foreach (BagItem item in p3)
 		{
-			bool _3 = false;
-			CommonItemIconUIController commonItemIconUIController = m_itemsPool.Allocate(out _3);
-			if (_3)
+			bool p4 = false;
+			CommonItemIconUIController commonItemIconUIController = m_itemsPool.Allocate(out p4);
+			if (p4)
 			{
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}
 			commonItemIconUIController.SetItemInfo(item);
 		}
-		bool flag = _1._0024tHe();
+		bool flag = p1._0024ije();
 		CommonUIStateController component = m_getButton.GetComponent<CommonUIStateController>();
 		if ((bool)component)
 		{
@@ -259,7 +259,7 @@ public class FestivalMissionUIController : UIControllerBase
 		}
 		if (m_goOnMissions.Count > m_curMissionIndex - m_completeMission.Count)
 		{
-			return m_goOnMissions.get_Item(m_curMissionIndex - m_completeMission.Count)._0024SHe();
+			return m_goOnMissions.get_Item(m_curMissionIndex - m_completeMission.Count)._0024Hje();
 		}
 		return 0;
 	}

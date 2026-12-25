@@ -58,43 +58,43 @@ public class HuanShouWishUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<HuanShouPrayPointPreviewItemUIController>(m_rewardPreviewItemObj);
 		m_rewardPreviewItemPool.Setup(m_rewardPreviewItemObj, m_rewardPreviewRoot);
-		m_rewardPreviewItemObj.SetActiveSafely(_1: false);
+		m_rewardPreviewItemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<HuanShouPrayPointItemUIController>(m_prayItemObj);
 		m_prayItemPool.Setup(m_prayItemObj, m_prayItemRoot);
-		m_prayItemObj.SetActiveSafely(_1: false);
+		m_prayItemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
 	public UIProcess GetSweepResultUIProcess()
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_rewardItemStateCtrl, "OutGold", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_rewardItemStateCtrl, "OutGold", p3: false, p4: true));
 	}
 
 	public void ClearPanel()
 	{
 		m_rewardItemStateCtrl.SetToUIStateExtra("Normal");
-		m_prayButton.SetActiveSafely(_1: false);
+		m_prayButton.SetActiveSafely(p2: false);
 	}
 
-	public void UpdatePanel(int _1, List<int> _1)
+	public void UpdatePanel(int p1, List<int> p2)
 	{
-		ConfigDataSBSectHuanShouPrayPointInfo configDataSBSectHuanShouPrayPointInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouPrayPointInfo(_1);
-		m_rewardItemStateCtrl.SetToUIStateExtra((configDataSBSectHuanShouPrayPointInfo == null) ? "Normal" : "GoldAni+Stay", false, false);
+		ConfigDataSBSectHuanShouPrayPointInfo configDataSBSectHuanShouPrayPointInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouPrayPointInfo(p1);
+		m_rewardItemStateCtrl.SetToUIStateExtra((configDataSBSectHuanShouPrayPointInfo == null) ? "Normal" : "GoldAni+Stay", p2: false, p3: false);
 		m_prayItemPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			bool _2 = false;
-			HuanShouPrayPointItemUIController huanShouPrayPointItemUIController = m_prayItemPool.Allocate(out _2);
-			if (_2)
+			bool p3 = false;
+			HuanShouPrayPointItemUIController huanShouPrayPointItemUIController = m_prayItemPool.Allocate(out p3);
+			if (p3)
 			{
 				huanShouPrayPointItemUIController.Init();
 				huanShouPrayPointItemUIController.EventOnButtonClick += OnPrayPointItemClick;
 			}
-			huanShouPrayPointItemUIController.UpdateItem(item, _1);
+			huanShouPrayPointItemUIController.UpdateItem(item, p1);
 		}
 		List<ItemInfo> list = new List<ItemInfo>();
 		if (configDataSBSectHuanShouPrayPointInfo != null)
@@ -104,9 +104,9 @@ public class HuanShouWishUIController : UIControllerBase
 		m_rewardPreviewItemPool.Deactive();
 		foreach (ItemInfo item2 in list)
 		{
-			bool _3 = false;
-			HuanShouPrayPointPreviewItemUIController huanShouPrayPointPreviewItemUIController = m_rewardPreviewItemPool.Allocate(out _3);
-			if (_3)
+			bool p4 = false;
+			HuanShouPrayPointPreviewItemUIController huanShouPrayPointPreviewItemUIController = m_rewardPreviewItemPool.Allocate(out p4);
+			if (p4)
 			{
 				huanShouPrayPointPreviewItemUIController.Init();
 				huanShouPrayPointPreviewItemUIController.EventOnButtonClick += OnPrayPointPreviewItemClick;
@@ -114,22 +114,22 @@ public class HuanShouWishUIController : UIControllerBase
 			huanShouPrayPointPreviewItemUIController.UpdateItem(item2);
 		}
 		m_prayButton.SetActiveSafely(configDataSBSectHuanShouPrayPointInfo != null);
-		m_timeText.text = $"{GameStaticVar.gamePlayer._0024dde()}/{ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouDailyPrayTime)}";
+		m_timeText.text = $"{GameStaticVar.gamePlayer._0024Lee()}/{ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SBSectHuanShouDailyPrayTime)}";
 	}
 
-	private void OnPrayPointItemClick(int _1)
+	private void OnPrayPointItemClick(int p1)
 	{
 		if (EventOnPrayItemClick != null)
 		{
-			EventOnPrayItemClick(_1);
+			EventOnPrayItemClick(p1);
 		}
 	}
 
-	private void OnPrayPointPreviewItemClick(ItemInfo _1, GameObject _1)
+	private void OnPrayPointPreviewItemClick(ItemInfo p1, GameObject p2)
 	{
 		if (EventOnPrayPreviewItemClick != null)
 		{
-			EventOnPrayPreviewItemClick(_1, _1);
+			EventOnPrayPreviewItemClick(p1, p2);
 		}
 	}
 }

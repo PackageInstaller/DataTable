@@ -51,34 +51,34 @@ public class FengShenTrainUpgradeItemUIController : UIControllerBase
 		m_levelUpBtn.onClick.AddListener(OnLevelUpBtnClick);
 	}
 
-	public void UpdateItem(FengShenTrainingInstructionInfo _1, int _1)
+	public void UpdateItem(FengShenTrainingInstructionInfo p1, int p2)
 	{
-		m_instructionId = _1.Id;
-		ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(_1.Id);
-		string text = ConfigDataUtils._0024MGb(configDataFengShenTrainingInstructionInfo.NameStrKey);
+		m_instructionId = p1.Id;
+		ConfigDataFengShenTrainingInstructionInfo configDataFengShenTrainingInstructionInfo = ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(p1.Id);
+		string text = ConfigDataUtils._0024Shb(configDataFengShenTrainingInstructionInfo.NameStrKey);
 		m_titleTxt.text = text;
 		m_instructionImg.sprite = AssetUtility.GetSprite(configDataFengShenTrainingInstructionInfo.Icon);
-		string text2 = ConfigDataUtils._0024MGb(configDataFengShenTrainingInstructionInfo.DescStrKey);
+		string text2 = ConfigDataUtils._0024Shb(configDataFengShenTrainingInstructionInfo.DescStrKey);
 		m_curDescTxt.text = text2;
 		int nextLevel = configDataFengShenTrainingInstructionInfo.NextLevel;
 		if (nextLevel == 0)
 		{
-			m_nexDescTxt.SetActiveSafely(_1: false);
-			m_nexFullObj.SetActiveSafely(_1: true);
-			m_fullObj.SetActiveSafely(_1: true);
-			m_btnStateCtrl.SetActiveSafely(_1: false);
+			m_nexDescTxt.SetActiveSafely(p2: false);
+			m_nexFullObj.SetActiveSafely(p2: true);
+			m_fullObj.SetActiveSafely(p2: true);
+			m_btnStateCtrl.SetActiveSafely(p2: false);
 			return;
 		}
-		m_btnStateCtrl.SetActiveSafely(_1: true);
-		m_nexFullObj.SetActiveSafely(_1: false);
-		m_fullObj.SetActiveSafely(_1: false);
-		string text3 = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(nextLevel).DescStrKey);
-		m_nexDescTxt.SetActiveSafely(_1: true);
+		m_btnStateCtrl.SetActiveSafely(p2: true);
+		m_nexFullObj.SetActiveSafely(p2: false);
+		m_fullObj.SetActiveSafely(p2: false);
+		string text3 = ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataFengShenTrainingInstructionInfo(nextLevel).DescStrKey);
+		m_nexDescTxt.SetActiveSafely(p2: true);
 		m_nexDescTxt.text = text3;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(FengShenGameUtil.GetEntryInfo().CurrencyId);
 		m_goldIconImage.sprite = AssetUtility.GetAsset<Sprite>(configDataItemInfo.ItemIcon);
 		m_goldTxt.text = configDataFengShenTrainingInstructionInfo.UpgradeCostGold.ToString();
-		m_btnStateCtrl.SetToUIStateExtra((_1 < configDataFengShenTrainingInstructionInfo.UpgradeCostGold) ? "Gray" : "Normal");
+		m_btnStateCtrl.SetToUIStateExtra((p2 < configDataFengShenTrainingInstructionInfo.UpgradeCostGold) ? "Gray" : "Normal");
 	}
 
 	private void OnLevelUpBtnClick()

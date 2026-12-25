@@ -18,31 +18,31 @@ public abstract class GuideActionClickBase : GuideAction
 
 	private bool m_canTriggerLongPress;
 
-	protected void HandleCommonParamsFrom(int _1)
+	protected void HandleCommonParamsFrom(int p1)
 	{
-		int param = GetParam<int>(_1);
-		int param2 = GetParam<int>(_1 + 1);
-		int param3 = GetParam<int>(_1 + 2);
+		int param = GetParam<int>(p1);
+		int param2 = GetParam<int>(p1 + 1);
+		int param3 = GetParam<int>(p1 + 2);
 		if (!m_isTouchProtected)
 		{
 			m_isTouchProtected = true;
 			m_isTouchProtecting = true;
 			m_leftProtectTime = 0.1f;
 		}
-		Singleton<EventManager>.Instance._0024VNb(EventID.GuideHintShowNextClick, param);
-		Singleton<EventManager>.Instance._0024WNb(EventID.GuideTipShowNextClick, param2, param3, 0);
+		Singleton<EventManager>.Instance._0024BOb(EventID.GuideHintShowNextClick, param);
+		Singleton<EventManager>.Instance._0024COb(EventID.GuideTipShowNextClick, param2, param3, 0);
 	}
 
-	protected void CheckAndHandleButtonEx(Transform _1)
+	protected void CheckAndHandleButtonEx(Transform p1)
 	{
-		if (m_buttonEx == null || m_buttonEx.transform != _1)
+		if (m_buttonEx == null || m_buttonEx.transform != p1)
 		{
-			m_buttonEx = _1.GetComponent<ButtonEx>();
+			m_buttonEx = p1.GetComponent<ButtonEx>();
 		}
 		if (m_buttonEx != null && m_buttonEx.canTriggerLongPress)
 		{
 			m_canTriggerLongPress = m_buttonEx.canTriggerLongPress;
-			m_buttonEx.SetCanTriggerLongPress(_1: false);
+			m_buttonEx.SetCanTriggerLongPress(p1: false);
 		}
 	}
 
@@ -56,9 +56,9 @@ public abstract class GuideActionClickBase : GuideAction
 	{
 		if (m_buttonEx != null && m_canTriggerLongPress)
 		{
-			m_buttonEx.SetCanTriggerLongPress(_1: true);
+			m_buttonEx.SetCanTriggerLongPress(p1: true);
 		}
-		Singleton<GuideManager>.Instance.SetEnableInput(EGuideEnableInputType.UIEvent, _1: false);
+		Singleton<GuideManager>.Instance.SetEnableInput(EGuideEnableInputType.UIEvent, p2: false);
 		m_isTouchProtecting = false;
 		m_isTouchProtected = false;
 		UnRegisterListener();
@@ -75,18 +75,18 @@ public abstract class GuideActionClickBase : GuideAction
 		UnRegisterListener();
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		if (m_isTouchProtecting)
 		{
-			m_leftProtectTime -= _1;
+			m_leftProtectTime -= p1;
 			if (m_leftProtectTime < 0f)
 			{
 				m_isTouchProtecting = false;
-				Singleton<GuideManager>.Instance.SetEnableInput(EGuideEnableInputType.UIEvent, _1: true);
+				Singleton<GuideManager>.Instance.SetEnableInput(EGuideEnableInputType.UIEvent, p2: true);
 			}
 		}
-		OnTickAction(_1);
+		OnTickAction(p1);
 	}
 
 	protected virtual void RegisterListener()
@@ -97,7 +97,7 @@ public abstract class GuideActionClickBase : GuideAction
 	{
 	}
 
-	protected virtual void OnTickAction(float _1)
+	protected virtual void OnTickAction(float p1)
 	{
 	}
 }

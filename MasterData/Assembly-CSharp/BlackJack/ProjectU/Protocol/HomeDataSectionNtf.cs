@@ -150,20 +150,20 @@ public sealed class HomeDataSectionNtf : IMessage<HomeDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public HomeDataSectionNtf(HomeDataSectionNtf _1)
+	public HomeDataSectionNtf(HomeDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		Buildings_ = _1.Buildings_.Clone();
-		CustsomizeObjectInfos_ = _1.CustsomizeObjectInfos_.Clone();
-		MusicGameSongInfos_ = _1.MusicGameSongInfos_.Clone();
-		UnlockMusicGameSongIds_ = _1.UnlockMusicGameSongIds_.Clone();
-		UnlockBgmSongIds_ = _1.UnlockBgmSongIds_.Clone();
-		CurrBgmSongId_ = _1.CurrBgmSongId_;
-		IsCollectionItem_ = _1.IsCollectionItem_;
-		AutoData_ = ((_1.AutoData_ != null) ? _1.AutoData_.Clone() : null);
-		UnlockedAutoFoods_ = _1.UnlockedAutoFoods_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		Buildings_ = p1.Buildings_.Clone();
+		CustsomizeObjectInfos_ = p1.CustsomizeObjectInfos_.Clone();
+		MusicGameSongInfos_ = p1.MusicGameSongInfos_.Clone();
+		UnlockMusicGameSongIds_ = p1.UnlockMusicGameSongIds_.Clone();
+		UnlockBgmSongIds_ = p1.UnlockBgmSongIds_.Clone();
+		CurrBgmSongId_ = p1.CurrBgmSongId_;
+		IsCollectionItem_ = p1.IsCollectionItem_;
+		AutoData_ = ((p1.AutoData_ != null) ? p1.AutoData_.Clone() : null);
+		UnlockedAutoFoods_ = p1.UnlockedAutoFoods_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -173,63 +173,63 @@ public sealed class HomeDataSectionNtf : IMessage<HomeDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as HomeDataSectionNtf);
+		return Equals(p1 as HomeDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(HomeDataSectionNtf _1)
+	public bool Equals(HomeDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!Buildings_.Equals(_1.Buildings_))
+		if (!Buildings_.Equals(p1.Buildings_))
 		{
 			return false;
 		}
-		if (!CustsomizeObjectInfos.Equals(_1.CustsomizeObjectInfos))
+		if (!CustsomizeObjectInfos.Equals(p1.CustsomizeObjectInfos))
 		{
 			return false;
 		}
-		if (!MusicGameSongInfos_.Equals(_1.MusicGameSongInfos_))
+		if (!MusicGameSongInfos_.Equals(p1.MusicGameSongInfos_))
 		{
 			return false;
 		}
-		if (!UnlockMusicGameSongIds_.Equals(_1.UnlockMusicGameSongIds_))
+		if (!UnlockMusicGameSongIds_.Equals(p1.UnlockMusicGameSongIds_))
 		{
 			return false;
 		}
-		if (!UnlockBgmSongIds_.Equals(_1.UnlockBgmSongIds_))
+		if (!UnlockBgmSongIds_.Equals(p1.UnlockBgmSongIds_))
 		{
 			return false;
 		}
-		if (CurrBgmSongId != _1.CurrBgmSongId)
+		if (CurrBgmSongId != p1.CurrBgmSongId)
 		{
 			return false;
 		}
-		if (IsCollectionItem != _1.IsCollectionItem)
+		if (IsCollectionItem != p1.IsCollectionItem)
 		{
 			return false;
 		}
-		if (!object.Equals(AutoData, _1.AutoData))
+		if (!object.Equals(AutoData, p1.AutoData))
 		{
 			return false;
 		}
-		if (!UnlockedAutoFoods_.Equals(_1.UnlockedAutoFoods_))
+		if (!UnlockedAutoFoods_.Equals(p1.UnlockedAutoFoods_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -272,37 +272,37 @@ public sealed class HomeDataSectionNtf : IMessage<HomeDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		Buildings_.WriteTo(_1, _repeated_Buildings_codec);
-		CustsomizeObjectInfos_.WriteTo(_1, _map_CustsomizeObjectInfos_codec);
-		MusicGameSongInfos_.WriteTo(_1, _repeated_MusicGameSongInfos_codec);
-		UnlockMusicGameSongIds_.WriteTo(_1, _repeated_UnlockMusicGameSongIds_codec);
-		UnlockBgmSongIds_.WriteTo(_1, _repeated_UnlockBgmSongIds_codec);
+		Buildings_.WriteTo(p1, _repeated_Buildings_codec);
+		CustsomizeObjectInfos_.WriteTo(p1, _map_CustsomizeObjectInfos_codec);
+		MusicGameSongInfos_.WriteTo(p1, _repeated_MusicGameSongInfos_codec);
+		UnlockMusicGameSongIds_.WriteTo(p1, _repeated_UnlockMusicGameSongIds_codec);
+		UnlockBgmSongIds_.WriteTo(p1, _repeated_UnlockBgmSongIds_codec);
 		if (CurrBgmSongId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CurrBgmSongId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CurrBgmSongId);
 		}
 		if (IsCollectionItem)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(IsCollectionItem);
+			p1.WriteRawTag(64);
+			p1.WriteBool(IsCollectionItem);
 		}
 		if (AutoData_ != null)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteMessage(AutoData);
+			p1.WriteRawTag(74);
+			p1.WriteMessage(AutoData);
 		}
-		UnlockedAutoFoods_.WriteTo(_1, _repeated_UnlockedAutoFoods_codec);
+		UnlockedAutoFoods_.WriteTo(p1, _repeated_UnlockedAutoFoods_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -340,88 +340,88 @@ public sealed class HomeDataSectionNtf : IMessage<HomeDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(HomeDataSectionNtf _1)
+	public void MergeFrom(HomeDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		Buildings_.Add(_1.Buildings_);
-		CustsomizeObjectInfos_.Add(_1.CustsomizeObjectInfos_);
-		MusicGameSongInfos_.Add(_1.MusicGameSongInfos_);
-		UnlockMusicGameSongIds_.Add(_1.UnlockMusicGameSongIds_);
-		UnlockBgmSongIds_.Add(_1.UnlockBgmSongIds_);
-		if (_1.CurrBgmSongId != 0)
+		Buildings_.Add(p1.Buildings_);
+		CustsomizeObjectInfos_.Add(p1.CustsomizeObjectInfos_);
+		MusicGameSongInfos_.Add(p1.MusicGameSongInfos_);
+		UnlockMusicGameSongIds_.Add(p1.UnlockMusicGameSongIds_);
+		UnlockBgmSongIds_.Add(p1.UnlockBgmSongIds_);
+		if (p1.CurrBgmSongId != 0)
 		{
-			CurrBgmSongId = _1.CurrBgmSongId;
+			CurrBgmSongId = p1.CurrBgmSongId;
 		}
-		if (_1.IsCollectionItem)
+		if (p1.IsCollectionItem)
 		{
-			IsCollectionItem = _1.IsCollectionItem;
+			IsCollectionItem = p1.IsCollectionItem;
 		}
-		if (_1.AutoData_ != null)
+		if (p1.AutoData_ != null)
 		{
 			if (AutoData_ == null)
 			{
 				AutoData_ = new ProHomeAutoData();
 			}
-			AutoData.MergeFrom(_1.AutoData);
+			AutoData.MergeFrom(p1.AutoData);
 		}
-		UnlockedAutoFoods_.Add(_1.UnlockedAutoFoods_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		UnlockedAutoFoods_.Add(p1.UnlockedAutoFoods_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				Buildings_.AddEntriesFrom(_1, _repeated_Buildings_codec);
+				Buildings_.AddEntriesFrom(p1, _repeated_Buildings_codec);
 				break;
 			case 26u:
-				CustsomizeObjectInfos_.AddEntriesFrom(_1, _map_CustsomizeObjectInfos_codec);
+				CustsomizeObjectInfos_.AddEntriesFrom(p1, _map_CustsomizeObjectInfos_codec);
 				break;
 			case 34u:
-				MusicGameSongInfos_.AddEntriesFrom(_1, _repeated_MusicGameSongInfos_codec);
+				MusicGameSongInfos_.AddEntriesFrom(p1, _repeated_MusicGameSongInfos_codec);
 				break;
 			case 40u:
 			case 42u:
-				UnlockMusicGameSongIds_.AddEntriesFrom(_1, _repeated_UnlockMusicGameSongIds_codec);
+				UnlockMusicGameSongIds_.AddEntriesFrom(p1, _repeated_UnlockMusicGameSongIds_codec);
 				break;
 			case 48u:
 			case 50u:
-				UnlockBgmSongIds_.AddEntriesFrom(_1, _repeated_UnlockBgmSongIds_codec);
+				UnlockBgmSongIds_.AddEntriesFrom(p1, _repeated_UnlockBgmSongIds_codec);
 				break;
 			case 56u:
-				CurrBgmSongId = _1.ReadInt32();
+				CurrBgmSongId = p1.ReadInt32();
 				break;
 			case 64u:
-				IsCollectionItem = _1.ReadBool();
+				IsCollectionItem = p1.ReadBool();
 				break;
 			case 74u:
 				if (AutoData_ == null)
 				{
 					AutoData_ = new ProHomeAutoData();
 				}
-				_1.ReadMessage(AutoData_);
+				p1.ReadMessage(AutoData_);
 				break;
 			case 80u:
 			case 82u:
-				UnlockedAutoFoods_.AddEntriesFrom(_1, _repeated_UnlockedAutoFoods_codec);
+				UnlockedAutoFoods_.AddEntriesFrom(p1, _repeated_UnlockedAutoFoods_codec);
 				break;
 			}
 		}

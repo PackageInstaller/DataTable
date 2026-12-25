@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class BackFlowHeadlinesInfo
 {
 	[CompilerGenerated]
-	private int _0024xY;
+	private int _0024Nz;
 
 	public List<int> ItemIds = new List<int>();
 
@@ -17,12 +17,12 @@ public class BackFlowHeadlinesInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xY;
+			return _0024Nz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xY = value;
+			_0024Nz = value;
 		}
 	}
 }

@@ -2,17 +2,17 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleTeamVote
 {
-	bool _0024Oed();
+	bool _0024Qfd();
 
-	TeamQuitVoteInfo _0024ped();
+	TeamQuitVoteInfo _0024rfd();
 
-	bool _0024Ped(ControllerId _1, out int _1);
+	bool _0024Rfd(ControllerId p1, out int p2);
 
-	bool _0024qed(ControllerId _1, out int _1);
+	bool _0024sfd(ControllerId p1, out int p2);
 
-	bool _0024Qed(ControllerId _1, TeamVoteStatus _1, out int _1);
+	bool _0024Sfd(ControllerId p1, TeamVoteStatus p2, out int p3);
 
-	bool _0024red(ControllerId _1, out int _1);
+	bool _0024tfd(ControllerId p1, out int p2);
 
-	bool _0024Red();
+	bool _0024Tfd();
 }

@@ -95,32 +95,32 @@ public class SBSectDefenseArrayDetailUIController : UIControllerBase
 		m_cancelBtn.AddClickListener(OnCancelBtnClick);
 		m_bgBtn.AddClickListener(OnCancelBtnClick);
 		m_defenseHeroItemPool.Setup(m_defenseHeroItemProto, m_defenseHeroItemRoot);
-		m_defenseHeroItemProto.SetActiveSafely(_1: false);
+		m_defenseHeroItemProto.SetActiveSafely(p2: false);
 		m_defenseFacilitiesItemPool.Setup(m_defenseFacilitiesItemProto, m_defenseFacilitiesItemRoot);
-		m_defenseFacilitiesItemProto.SetActiveSafely(_1: false);
+		m_defenseFacilitiesItemProto.SetActiveSafely(p2: false);
 	}
 
-	public void Show(int _1, int _1, SBSectDefenceInfo4Export _1)
+	public void Show(int p1, int p2, SBSectDefenceInfo4Export p3)
 	{
 		m_importSatisfy = false;
 		m_defenseHeroItemPool.Deactive();
 		m_defenseFacilitiesItemPool.Deactive();
-		ConfigDataSelfBuildSectCityLevelInfo cityLevelInfo = ConfigDataSelfBuildSectCityLevelInfo.GetCityLevelInfo(_1, _1);
-		if (cityLevelInfo == null || _1 == null)
+		ConfigDataSelfBuildSectCityLevelInfo cityLevelInfo = ConfigDataSelfBuildSectCityLevelInfo.GetCityLevelInfo(p1, p2);
+		if (cityLevelInfo == null || p3 == null)
 		{
 			Debug.LogError("myCityCfg == null");
-			m_heroCountText.SetActiveSafely(_1: false);
-			m_organCostText.SetActiveSafely(_1: false);
+			m_heroCountText.SetActiveSafely(p2: false);
+			m_organCostText.SetActiveSafely(p2: false);
 			m_mainState.SetToUIStateExtra("Show");
 			return;
 		}
-		m_heroCountText.SetActiveSafely(_1: true);
-		m_organCostText.SetActiveSafely(_1: true);
+		m_heroCountText.SetActiveSafely(p2: true);
+		m_organCostText.SetActiveSafely(p2: true);
 		m_simpleDefenseInfo = new SBSectCityDefenceSimpleInfo
 		{
-			Id = _1.CityId,
-			Strategy = _1.StrategyId,
-			BattleAssistId = _1.BattleAssistId,
+			Id = p3.CityId,
+			Strategy = p3.StrategyId,
+			BattleAssistId = p3.BattleAssistId,
 			CharSimpleInfos = new List<SBSectDefenceCharSimpleInfo>(),
 			OrganSimpleInfos = new List<SBSectDefenceOrganSimpleInfo>()
 		};
@@ -129,10 +129,10 @@ public class SBSectDefenseArrayDetailUIController : UIControllerBase
 		bool flag2 = true;
 		bool flag3 = true;
 		int num = 0;
-		if (_1.CharExportInfos != null)
+		if (p3.CharExportInfos != null)
 		{
-			num = _1.CharExportInfos.Count;
-			foreach (SBSectDenfenseCharInfo4Export charExportInfo in _1.CharExportInfos)
+			num = p3.CharExportInfos.Count;
+			foreach (SBSectDenfenseCharInfo4Export charExportInfo in p3.CharExportInfos)
 			{
 				SBSectDefenceCharSimpleInfo item = new SBSectDefenceCharSimpleInfo
 				{
@@ -142,13 +142,13 @@ public class SBSectDefenseArrayDetailUIController : UIControllerBase
 					AiTacticId = charExportInfo.TacticId
 				};
 				m_simpleDefenseInfo.CharSimpleInfos.Add(item);
-				SBSectAttackDefenseUtility.SBSectOwnerCharOrganState myCharState = SBSectAttackDefenseUtility.GetMyCharState(_1, charExportInfo, defenseCityCharMapping);
+				SBSectAttackDefenseUtility.SBSectOwnerCharOrganState myCharState = SBSectAttackDefenseUtility.GetMyCharState(p1, charExportInfo, defenseCityCharMapping);
 				if (myCharState == SBSectAttackDefenseUtility.SBSectOwnerCharOrganState.NotGet || myCharState == SBSectAttackDefenseUtility.SBSectOwnerCharOrganState.Occupy)
 				{
 					flag = false;
 				}
 				m_charStateNameMapping.TryGetValue(myCharState, out var value);
-				m_defenseHeroItemPool.Allocate().SetInfo(_1: false, charExportInfo.CharId, charExportInfo.Level, charExportInfo.Star, value);
+				m_defenseHeroItemPool.Allocate().SetInfo(p1: false, charExportInfo.CharId, charExportInfo.Level, charExportInfo.Star, value);
 			}
 			if (num > cityLevelInfo.MaxActor)
 			{
@@ -161,10 +161,10 @@ public class SBSectDefenseArrayDetailUIController : UIControllerBase
 			}
 		}
 		int num2 = 0;
-		if (_1.OrganExportInfos != null)
+		if (p3.OrganExportInfos != null)
 		{
 			Dictionary<int, int> dictionary = new Dictionary<int, int>();
-			foreach (SBSectDenfenseOrganInfo4Export organExportInfo in _1.OrganExportInfos)
+			foreach (SBSectDenfenseOrganInfo4Export organExportInfo in p3.OrganExportInfos)
 			{
 				SBSectDefenceOrganSimpleInfo item2 = new SBSectDefenceOrganSimpleInfo
 				{
@@ -186,24 +186,24 @@ public class SBSectDefenseArrayDetailUIController : UIControllerBase
 			foreach (KeyValuePair<int, int> item3 in dictionary)
 			{
 				DefenseOrganItemUICtrl defenseOrganItemUICtrl = m_defenseFacilitiesItemPool.Allocate();
-				SBSectOrganInfo sBSectOrganInfo = GameStaticVar.gamePlayer._0024jde(item3.Key);
-				int num3 = 1;
-				string text = m_charStateNameMapping.get_Item(SBSectAttackDefenseUtility.SBSectOwnerCharOrganState.Ok);
+				SBSectOrganInfo sBSectOrganInfo = GameStaticVar.gamePlayer._0024Ree(item3.Key);
+				int p4 = 1;
+				string p5 = m_charStateNameMapping.get_Item(SBSectAttackDefenseUtility.SBSectOwnerCharOrganState.Ok);
 				if (sBSectOrganInfo != null)
 				{
-					num3 = sBSectOrganInfo.Level;
-					if (GameStaticVar.gamePlayer._0024ide(item3.Key) < item3.Value)
+					p4 = sBSectOrganInfo.Level;
+					if (GameStaticVar.gamePlayer._0024Qee(item3.Key) < item3.Value)
 					{
-						text = m_charStateNameMapping.get_Item(SBSectAttackDefenseUtility.SBSectOwnerCharOrganState.NotSatisfy);
+						p5 = m_charStateNameMapping.get_Item(SBSectAttackDefenseUtility.SBSectOwnerCharOrganState.NotSatisfy);
 						flag3 = false;
 					}
 				}
 				else
 				{
-					text = m_charStateNameMapping.get_Item(SBSectAttackDefenseUtility.SBSectOwnerCharOrganState.NotGet);
+					p5 = m_charStateNameMapping.get_Item(SBSectAttackDefenseUtility.SBSectOwnerCharOrganState.NotGet);
 					flag2 = false;
 				}
-				defenseOrganItemUICtrl.SetInfo(item3.Key, num3, item3.Value, text);
+				defenseOrganItemUICtrl.SetInfo(item3.Key, p4, item3.Value, p5);
 			}
 		}
 		if (num2 > cityLevelInfo.MaxOrganCost)
@@ -230,13 +230,13 @@ public class SBSectDefenseArrayDetailUIController : UIControllerBase
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void Close(Action _1 = null)
+	public void Close(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

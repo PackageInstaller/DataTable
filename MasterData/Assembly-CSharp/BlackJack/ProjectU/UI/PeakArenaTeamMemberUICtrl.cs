@@ -24,17 +24,17 @@ public class PeakArenaTeamMemberUICtrl : UIControllerBase
 
 	public ConfigDataCharacterInfo CharInfo => m_charInfo;
 
-	public void UpdateView(PeakArenaTeamCharInfo _1, PeakArenaMvpInfo _1)
+	public void UpdateView(PeakArenaTeamCharInfo p1, PeakArenaMvpInfo p2)
 	{
-		m_stateName = GetStateName(_1, _1);
-		m_killGroup.SetActiveSafely(_1: false);
-		if (_1 != null)
+		m_stateName = GetStateName(p1, p2);
+		m_killGroup.SetActiveSafely(p2: false);
+		if (p1 != null)
 		{
-			m_charInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CharId);
-			if (_1.KillNum > 0)
+			m_charInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.CharId);
+			if (p1.KillNum > 0)
 			{
-				m_killGroup.SetActiveSafely(_1: true);
-				m_killNumText.SetTextSafely(_1.KillNum);
+				m_killGroup.SetActiveSafely(p2: true);
+				m_killNumText.SetTextSafely(p1.KillNum);
 			}
 		}
 	}
@@ -44,25 +44,25 @@ public class PeakArenaTeamMemberUICtrl : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra(m_stateName);
 	}
 
-	public void SetAnchoredPosition(Vector2 _1)
+	public void SetAnchoredPosition(Vector2 p1)
 	{
 		RectTransform component = GetComponent<RectTransform>();
 		if (component != null)
 		{
-			component.anchoredPosition = _1;
+			component.anchoredPosition = p1;
 		}
 	}
 
-	private string GetStateName(PeakArenaTeamCharInfo _1, PeakArenaMvpInfo _1)
+	private string GetStateName(PeakArenaTeamCharInfo p1, PeakArenaMvpInfo p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return "None";
 		}
-		switch (_1.SpecialTag)
+		switch (p1.SpecialTag)
 		{
 		case PeakArenaSpecialTag.MVP:
-			if (_1 != null && _1.MvpType == PeakArenaMvpType.DefendMvp)
+			if (p2 != null && p2.MvpType == PeakArenaMvpType.DefendMvp)
 			{
 				return "BiLeiGroup";
 			}

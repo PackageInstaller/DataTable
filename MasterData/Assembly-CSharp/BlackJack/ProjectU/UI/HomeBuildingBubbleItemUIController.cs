@@ -65,17 +65,17 @@ public class HomeBuildingBubbleItemUIController : UIControllerBase
 
 	public bool IsShow { get; private set; }
 
-	public void ShowView(HomeBuildingType _1, GameObject _1)
+	public void ShowView(HomeBuildingType p1, GameObject p2)
 	{
-		m_buildingType = _1;
-		m_bindObj = _1;
+		m_buildingType = p1;
+		m_bindObj = p2;
 		m_id = 0;
 		ShowInternal();
 	}
 
-	public void Tick(float _1, Camera _1)
+	public void Tick(float p1, Camera p2)
 	{
-		UpdateItemPos(_1, _1);
+		UpdateItemPos(p1, p2);
 		if (m_bubleInfo.m_status != HomeBubbleStatus.LevelUp)
 		{
 			return;
@@ -88,7 +88,7 @@ public class HomeBuildingBubbleItemUIController : UIControllerBase
 		ShowPercent();
 		if (m_bubleInfo.m_buildingType == HomeBuildingType.HomeBuildingType_Plant)
 		{
-			m_tick += _1;
+			m_tick += p1;
 			if (m_tick > 0.5f)
 			{
 				m_tick = 0f;
@@ -97,14 +97,14 @@ public class HomeBuildingBubbleItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItemPos(float _1, Camera _1)
+	public void UpdateItemPos(float p1, Camera p2)
 	{
-		if (_1 == null || !IsShow)
+		if (p2 == null || !IsShow)
 		{
 			return;
 		}
 		Vector3 vector = m_bindObj.transform.position + new Vector3(0f, 1.2f, 0f);
-		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(m_buildingType);
+		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024bce<HomeBuilding>(m_buildingType);
 		if (homeBuilding != null)
 		{
 			HomeBuildingState state = homeBuilding.GetState(GameStaticVar.playerContext.GetCurrServerTime());
@@ -114,7 +114,7 @@ public class HomeBuildingBubbleItemUIController : UIControllerBase
 			}
 		}
 		Vector3 lastposition;
-		if (_1 != 0f)
+		if (p1 != 0f)
 		{
 			float num = 0.02f;
 			float num2 = 0.001f;
@@ -128,7 +128,7 @@ public class HomeBuildingBubbleItemUIController : UIControllerBase
 						m_lerptimer = 0.2f;
 					}
 					lastposition = Vector3.Lerp(m_lastposition, vector, 0.2f);
-					m_lerptimer -= _1;
+					m_lerptimer -= p1;
 				}
 				else
 				{
@@ -159,16 +159,16 @@ public class HomeBuildingBubbleItemUIController : UIControllerBase
 			{
 				m_parentTransform = gameObject.transform.parent.transform as RectTransform;
 			}
-			Vector3 vector3 = _1.WorldToScreenPoint(vector);
+			Vector3 vector3 = p2.WorldToScreenPoint(vector);
 			RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, vector3, componentInParent, out var localPoint);
 			localPoint += new Vector2(0f, 100f);
 			SetAnchorPos(localPoint);
 		}
 	}
 
-	private void SetAnchorPos(Vector3 _1)
+	private void SetAnchorPos(Vector3 p1)
 	{
-		(gameObject.transform as RectTransform).anchoredPosition = _1;
+		(gameObject.transform as RectTransform).anchoredPosition = p1;
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -182,7 +182,7 @@ public class HomeBuildingBubbleItemUIController : UIControllerBase
 
 	private void OnPointBubble()
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_Click, m_buildingType);
+		Singleton<EventManager>.Instance._0024BOb(EventID.HomeBuilding_Click, m_buildingType);
 	}
 
 	private void ShowInternal()
@@ -192,16 +192,16 @@ public class HomeBuildingBubbleItemUIController : UIControllerBase
 		if (m_bubleInfo.m_status == HomeBubbleStatus.None)
 		{
 			Debug.LogWarning("in HomeBuildingBubbleItemUIController, info is null or info.state is None ");
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		IsShow = true;
 		string goOnBuildingSingImageByType = HomeUtility.GetGoOnBuildingSingImageByType(m_buildingType, m_bubleInfo);
-		string text = string.Empty;
+		string p = string.Empty;
 		if (m_bubleInfo.m_status == HomeBubbleStatus.CanUp)
 		{
-			text = "Point";
+			p = "Point";
 			if (!string.IsNullOrEmpty(goOnBuildingSingImageByType))
 			{
 				m_imageIcon.sprite = AssetUtility.GetSprite(goOnBuildingSingImageByType);
@@ -209,7 +209,7 @@ public class HomeBuildingBubbleItemUIController : UIControllerBase
 		}
 		else if (m_bubleInfo.m_status == HomeBubbleStatus.LevelUp)
 		{
-			text = "Time";
+			p = "Time";
 			if (!string.IsNullOrEmpty(goOnBuildingSingImageByType))
 			{
 				m_goOnImage.sprite = AssetUtility.GetSprite(goOnBuildingSingImageByType);
@@ -218,7 +218,7 @@ public class HomeBuildingBubbleItemUIController : UIControllerBase
 		}
 		else if (m_bubleInfo.m_status == HomeBubbleStatus.Completed)
 		{
-			text = "Harvest";
+			p = "Harvest";
 			if (!string.IsNullOrEmpty(goOnBuildingSingImageByType))
 			{
 				m_completeImage.sprite = AssetUtility.GetSprite(goOnBuildingSingImageByType);
@@ -226,7 +226,7 @@ public class HomeBuildingBubbleItemUIController : UIControllerBase
 		}
 		else if (m_bubleInfo.m_status == HomeBubbleStatus.InSeedEvent)
 		{
-			text = "FertilizeButton";
+			p = "FertilizeButton";
 			CommonUIStateController component = m_fertilizeButton.GetComponent<CommonUIStateController>();
 			if (component != null)
 			{
@@ -238,7 +238,7 @@ public class HomeBuildingBubbleItemUIController : UIControllerBase
 			}
 			m_id = m_bubleInfo.m_id;
 		}
-		m_panelState.SetToUIStateExtra(text);
+		m_panelState.SetToUIStateExtra(p);
 	}
 
 	private void ShowPercent()

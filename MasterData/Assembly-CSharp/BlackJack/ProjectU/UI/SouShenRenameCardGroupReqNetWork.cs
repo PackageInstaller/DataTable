@@ -9,10 +9,10 @@ internal class SouShenRenameCardGroupReqNetWork : NetWorkTaskBase
 
 	private string m_name;
 
-	public SouShenRenameCardGroupReqNetWork(int _1, string _1)
+	public SouShenRenameCardGroupReqNetWork(int p1, string p2)
 	{
-		m_groupId = _1;
-		m_name = _1;
+		m_groupId = p1;
+		m_name = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -43,9 +43,9 @@ internal class SouShenRenameCardGroupReqNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

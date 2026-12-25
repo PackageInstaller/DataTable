@@ -112,15 +112,15 @@ public sealed class VoucherRechargeReq : IMessage<VoucherRechargeReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public VoucherRechargeReq(VoucherRechargeReq _1)
+	public VoucherRechargeReq(VoucherRechargeReq p1)
 		: this()
 	{
-		ZiLongVoucherId_ = _1.ZiLongVoucherId_;
-		ZiLongItemId_ = _1.ZiLongItemId_;
-		ZiLongItemRegisterId_ = _1.ZiLongItemRegisterId_;
-		CustomParams_ = _1.CustomParams_;
-		ZiLongItemPrice_ = _1.ZiLongItemPrice_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ZiLongVoucherId_ = p1.ZiLongVoucherId_;
+		ZiLongItemId_ = p1.ZiLongItemId_;
+		ZiLongItemRegisterId_ = p1.ZiLongItemRegisterId_;
+		CustomParams_ = p1.CustomParams_;
+		ZiLongItemPrice_ = p1.ZiLongItemPrice_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class VoucherRechargeReq : IMessage<VoucherRechargeReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as VoucherRechargeReq);
+		return Equals(p1 as VoucherRechargeReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(VoucherRechargeReq _1)
+	public bool Equals(VoucherRechargeReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ZiLongVoucherId != _1.ZiLongVoucherId)
+		if (ZiLongVoucherId != p1.ZiLongVoucherId)
 		{
 			return false;
 		}
-		if (ZiLongItemId != _1.ZiLongItemId)
+		if (ZiLongItemId != p1.ZiLongItemId)
 		{
 			return false;
 		}
-		if (ZiLongItemRegisterId != _1.ZiLongItemRegisterId)
+		if (ZiLongItemRegisterId != p1.ZiLongItemRegisterId)
 		{
 			return false;
 		}
-		if (CustomParams != _1.CustomParams)
+		if (CustomParams != p1.CustomParams)
 		{
 			return false;
 		}
-		if (ZiLongItemPrice != _1.ZiLongItemPrice)
+		if (ZiLongItemPrice != p1.ZiLongItemPrice)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class VoucherRechargeReq : IMessage<VoucherRechargeReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ZiLongVoucherId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(ZiLongVoucherId);
+			p1.WriteRawTag(10);
+			p1.WriteString(ZiLongVoucherId);
 		}
 		if (ZiLongItemId.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(ZiLongItemId);
+			p1.WriteRawTag(18);
+			p1.WriteString(ZiLongItemId);
 		}
 		if (ZiLongItemRegisterId.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(ZiLongItemRegisterId);
+			p1.WriteRawTag(26);
+			p1.WriteString(ZiLongItemRegisterId);
 		}
 		if (CustomParams.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(CustomParams);
+			p1.WriteRawTag(34);
+			p1.WriteString(CustomParams);
 		}
 		if (ZiLongItemPrice != 0L)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt64(ZiLongItemPrice);
+			p1.WriteRawTag(40);
+			p1.WriteInt64(ZiLongItemPrice);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class VoucherRechargeReq : IMessage<VoucherRechargeReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(VoucherRechargeReq _1)
+	public void MergeFrom(VoucherRechargeReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ZiLongVoucherId.Length != 0)
+			if (p1.ZiLongVoucherId.Length != 0)
 			{
-				ZiLongVoucherId = _1.ZiLongVoucherId;
+				ZiLongVoucherId = p1.ZiLongVoucherId;
 			}
-			if (_1.ZiLongItemId.Length != 0)
+			if (p1.ZiLongItemId.Length != 0)
 			{
-				ZiLongItemId = _1.ZiLongItemId;
+				ZiLongItemId = p1.ZiLongItemId;
 			}
-			if (_1.ZiLongItemRegisterId.Length != 0)
+			if (p1.ZiLongItemRegisterId.Length != 0)
 			{
-				ZiLongItemRegisterId = _1.ZiLongItemRegisterId;
+				ZiLongItemRegisterId = p1.ZiLongItemRegisterId;
 			}
-			if (_1.CustomParams.Length != 0)
+			if (p1.CustomParams.Length != 0)
 			{
-				CustomParams = _1.CustomParams;
+				CustomParams = p1.CustomParams;
 			}
-			if (_1.ZiLongItemPrice != 0L)
+			if (p1.ZiLongItemPrice != 0L)
 			{
-				ZiLongItemPrice = _1.ZiLongItemPrice;
+				ZiLongItemPrice = p1.ZiLongItemPrice;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				ZiLongVoucherId = _1.ReadString();
+				ZiLongVoucherId = p1.ReadString();
 				break;
 			case 18u:
-				ZiLongItemId = _1.ReadString();
+				ZiLongItemId = p1.ReadString();
 				break;
 			case 26u:
-				ZiLongItemRegisterId = _1.ReadString();
+				ZiLongItemRegisterId = p1.ReadString();
 				break;
 			case 34u:
-				CustomParams = _1.ReadString();
+				CustomParams = p1.ReadString();
 				break;
 			case 40u:
-				ZiLongItemPrice = _1.ReadInt64();
+				ZiLongItemPrice = p1.ReadInt64();
 				break;
 			}
 		}

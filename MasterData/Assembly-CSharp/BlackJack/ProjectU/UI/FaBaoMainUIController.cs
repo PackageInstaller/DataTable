@@ -5,7 +5,6 @@ using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Common;
 using BlackJack.ProjectU.Utility;
-using FixMath.NET;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -134,14 +133,14 @@ public class FaBaoMainUIController : UIControllerBase
 
 	public event Action<ConfigDataFaBaoInfo> EventOnFaBaoCb;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1 = 0)
+	public void UpdatePanel(int p1 = 0)
 	{
-		ShowFaBaoList(_1);
+		ShowFaBaoList(p1);
 		ShowFaBaoDetail();
 		ShowProp();
 		ShowUnLock();
@@ -164,7 +163,7 @@ public class FaBaoMainUIController : UIControllerBase
 			}
 		}
 		m_pool.Setup(m_item.gameObject, m_content);
-		m_item.SetActiveSafely(_1: false);
+		m_item.SetActiveSafely(p2: false);
 		m_skillIconCtrl = FaBaoSkillIconUIController.CreateIcon(m_itemDummy.transform);
 		m_skillIconCtrl.EventOnClick = OnFaBaoIcnClick;
 		m_lockCtrl = GameObjectUtility.AddControllerToGameObject<FaBaoMainLockCtrl>(m_lockMag.gameObject);
@@ -178,26 +177,26 @@ public class FaBaoMainUIController : UIControllerBase
 			Debug.LogError("In ShowFaBaoDetail, get conf error!!!");
 			return;
 		}
-		m_nameText.text = ConfigDataUtils._0024MGb(CurFaBaoConf.NameStrKey);
-		int num = ((CurFaBaoActor != null) ? CurFaBaoActor._0024sNC() : 0);
-		m_levelText.text = UIUtility.GetComplexChineseNumber(num);
-		m_levelText.SetActiveSafely(CurFaBaoActor._0024SNC());
-		m_levelImg.SetActiveSafely(CurFaBaoActor._0024SNC());
+		m_nameText.text = ConfigDataUtils._0024Shb(CurFaBaoConf.NameStrKey);
+		int p = ((CurFaBaoActor != null) ? CurFaBaoActor._0024QOC() : 0);
+		m_levelText.text = UIUtility.GetComplexChineseNumber(p);
+		m_levelText.SetActiveSafely(CurFaBaoActor._0024rOC());
+		m_levelImg.SetActiveSafely(CurFaBaoActor._0024rOC());
 		CreateFaBaoSpine();
 		m_skillIconCtrl.ShowIcon(CurFaBaoActor);
-		m_buttonFa.SetActiveSafely(CurFaBaoActor._0024SNC());
-		m_fire.SetActiveSafely(_1: false);
+		m_buttonFa.SetActiveSafely(CurFaBaoActor._0024rOC());
+		m_fire.SetActiveSafely(p2: false);
 		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)CurFaBaoConf.ActorSign);
 		if (configDataActorSignInfo != null && CurFaBaoConf.ActorSign != ActorSign.ActorSign_None)
 		{
-			m_fire.SetActiveSafely(_1: true);
+			m_fire.SetActiveSafely(p2: true);
 			m_fire.sprite = AssetUtility.GetSprite(configDataActorSignInfo.SmallRectIconPath);
 		}
-		string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_FABAO_ID), CurFaBaoActor._0024RNC());
-		int num2 = Singleton<RedPointSystem>.Instance._0024Ppb(text);
-		m_buttonFaRedMark.SetActiveSafely(num2 > 0);
-		int num3 = GameStaticVar.gamePlayer._0024gwd();
-		m_redMark.SetActiveSafely(FaBaoUtility.GetFabaoNewCarryId() != num3 && FaBaoUtility.GetFabaoNewCarryId() != 0);
+		string p2 = string.Format(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_FABAO_ID), CurFaBaoActor._0024qOC());
+		int num = Singleton<RedPointSystem>.Instance._0024xPb(p2);
+		m_buttonFaRedMark.SetActiveSafely(num > 0);
+		int num2 = GameStaticVar.gamePlayer._0024ixd();
+		m_redMark.SetActiveSafely(FaBaoUtility.GetFabaoNewCarryId() != num2 && FaBaoUtility.GetFabaoNewCarryId() != 0);
 	}
 
 	private void CreateFaBaoSpine()
@@ -217,7 +216,7 @@ public class FaBaoMainUIController : UIControllerBase
 		m_faBaoSpine = null;
 	}
 
-	private void ShowFaBaoList(int _1)
+	private void ShowFaBaoList(int p1)
 	{
 		m_pool.Deactive();
 		Dictionary<int, ConfigDataFaBaoInfo> allConfigDataFaBaoInfo = ConfigDataLoader.Instance.GetAllConfigDataFaBaoInfo();
@@ -232,38 +231,38 @@ public class FaBaoMainUIController : UIControllerBase
 		list.Sort(OnBagItemSort);
 		foreach (ConfigDataFaBaoInfo item2 in list)
 		{
-			bool _2 = false;
-			FaBaoItemUIController faBaoItemUIController = m_pool.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			FaBaoItemUIController faBaoItemUIController = m_pool.Allocate(out p2);
+			if (p2)
 			{
 				faBaoItemUIController.EventOnClick += OnItemClick;
 			}
 			faBaoItemUIController.ShowItem(item2);
-			if (_1 == 0)
+			if (p1 == 0)
 			{
 				if (m_curFaBaoCtrl == null)
 				{
 					m_curFaBaoCtrl = faBaoItemUIController;
 				}
 			}
-			else if (_1 == item2.ID)
+			else if (p1 == item2.ID)
 			{
 				m_curFaBaoCtrl = faBaoItemUIController;
 			}
 		}
 		if ((bool)m_curFaBaoCtrl)
 		{
-			m_curFaBaoCtrl.SetSelect(_1: true);
+			m_curFaBaoCtrl.SetSelect(p1: true);
 		}
 	}
 
-	private static int OnBagItemSort(ConfigDataFaBaoInfo _1, ConfigDataFaBaoInfo _1)
+	private static int OnBagItemSort(ConfigDataFaBaoInfo p1, ConfigDataFaBaoInfo p2)
 	{
-		FaBaoActor faBaoActor = GameStaticVar.gamePlayer._0024WsD(_1.ID) as FaBaoActor;
-		FaBaoActor obj = GameStaticVar.gamePlayer._0024WsD(_1.ID) as FaBaoActor;
-		int num = (faBaoActor._0024SNC() ? 1 : 0);
-		int num2 = (obj._0024SNC() ? 1 : 0) - num;
-		int num3 = _1.Sort - _1.Sort;
+		FaBaoActor faBaoActor = GameStaticVar.gamePlayer._0024YtD(p1.ID) as FaBaoActor;
+		FaBaoActor obj = GameStaticVar.gamePlayer._0024YtD(p2.ID) as FaBaoActor;
+		int num = (faBaoActor._0024rOC() ? 1 : 0);
+		int num2 = (obj._0024rOC() ? 1 : 0) - num;
+		int num3 = p1.Sort - p2.Sort;
 		if (num2 != 0)
 		{
 			return num2;
@@ -272,17 +271,17 @@ public class FaBaoMainUIController : UIControllerBase
 		{
 			return num3;
 		}
-		return _1.ID - _1.ID;
+		return p1.ID - p2.ID;
 	}
 
-	private void OnItemClick(FaBaoItemUIController _1)
+	private void OnItemClick(FaBaoItemUIController p1)
 	{
 		if ((bool)m_curFaBaoCtrl)
 		{
-			m_curFaBaoCtrl.SetSelect(_1: false);
+			m_curFaBaoCtrl.SetSelect(p1: false);
 		}
-		m_curFaBaoCtrl = _1;
-		_1.SetSelect(_1: true);
+		m_curFaBaoCtrl = p1;
+		p1.SetSelect(p1: true);
 		ShowFaBaoDetail();
 		ShowProp();
 		ShowUnLock();
@@ -307,9 +306,7 @@ public class FaBaoMainUIController : UIControllerBase
 		for (int i = 0; i < array.Length; i++)
 		{
 			PropertiesId propertiesId = array[i];
-			FaBaoMainPropUIController faBaoMainPropUIController = m_propList.get_Item(i);
-			Fix64 fix = faBaoActor._0024qFC(propertiesId);
-			faBaoMainPropUIController.ShowProp(faBaoActor._0024RNC(), propertiesId, fix);
+			m_propList.get_Item(i).ShowProp(p3: faBaoActor._0024LGC(propertiesId), p1: faBaoActor._0024qOC(), p2: propertiesId);
 		}
 	}
 
@@ -317,23 +314,23 @@ public class FaBaoMainUIController : UIControllerBase
 	{
 		if (m_curFaBaoCtrl.IsUnlock)
 		{
-			m_lockObj.SetActiveSafely(_1: false);
-			m_lockCtrl.SetActiveSafely(_1: false);
-			m_remindGroup.SetActiveSafely(_1: false);
+			m_lockObj.SetActiveSafely(p2: false);
+			m_lockCtrl.SetActiveSafely(p2: false);
+			m_remindGroup.SetActiveSafely(p2: false);
 			return;
 		}
-		string text = ConfigDataUtils._0024MGb(m_curFaBaoCtrl.ConfFaBaoInfo.UnLockTipStrKey);
-		int  = 0;
-		bool flag = GameStaticVar.gamePlayer._0024hSD(m_curFaBaoCtrl.m_faBaoActor, m_curFaBaoCtrl.ConfFaBaoInfo.UnlockCondInfoList, out );
-		FaBaoCondInfo _2 = null;
-		bool flag2 = FaBaoUtility.IsFaBaoCondMatch(m_curFaBaoCtrl.m_faBaoActor, m_curFaBaoCtrl.m_faBaoActor._0024Dpd().UnlockCondInfoList, FaBaoConditionType.FaBaoConditionType_PlayerLevel, out , out _2);
-		m_remindGroup.SetActiveSafely(_1: false);
-		if (!flag2 && _2 != null)
+		string text = ConfigDataUtils._0024Shb(m_curFaBaoCtrl.ConfFaBaoInfo.UnLockTipStrKey);
+		int p = 0;
+		bool flag = GameStaticVar.gamePlayer._0024jTD(m_curFaBaoCtrl.m_faBaoActor, m_curFaBaoCtrl.ConfFaBaoInfo.UnlockCondInfoList, out p);
+		FaBaoCondInfo p2 = null;
+		bool flag2 = FaBaoUtility.IsFaBaoCondMatch(m_curFaBaoCtrl.m_faBaoActor, m_curFaBaoCtrl.m_faBaoActor._0024Fqd().UnlockCondInfoList, FaBaoConditionType.FaBaoConditionType_PlayerLevel, out p, out p2);
+		m_remindGroup.SetActiveSafely(p2: false);
+		if (!flag2 && p2 != null)
 		{
 			m_remindGroup.SetToUIStateExtra("Show");
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouTip3);
-			m_lvCondText.text = string.Format(format, _2.P1);
-			m_lockCtrl.SetActiveSafely(_1: false);
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_HuanShouTip3);
+			m_lvCondText.text = string.Format(format, p2.P1);
+			m_lockCtrl.SetActiveSafely(p2: false);
 		}
 		else
 		{
@@ -343,25 +340,25 @@ public class FaBaoMainUIController : UIControllerBase
 		m_lockText.text = text;
 	}
 
-	private void OnUnlockCb(int _1)
+	private void OnUnlockCb(int p1)
 	{
-		FaBaoCondInfo _2 = null;
-		int _3 = 0;
-		if (!FaBaoUtility.IsFaBaoCondMatch(m_curFaBaoCtrl.m_faBaoActor, m_curFaBaoCtrl.m_faBaoActor._0024Dpd().UnlockCondInfoList, FaBaoConditionType.FaBaoConditionType_PlayerLevel, out _3, out _2) && _2 != null)
+		FaBaoCondInfo p2 = null;
+		int p3 = 0;
+		if (!FaBaoUtility.IsFaBaoCondMatch(m_curFaBaoCtrl.m_faBaoActor, m_curFaBaoCtrl.m_faBaoActor._0024Fqd().UnlockCondInfoList, FaBaoConditionType.FaBaoConditionType_PlayerLevel, out p3, out p2) && p2 != null)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouTip3), _2.P1));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_HuanShouTip3), p2.P1));
 		}
 		else if (EventOnUnLockCb != null)
 		{
-			EventOnUnLockCb(_1);
+			EventOnUnLockCb(p1);
 		}
 	}
 
-	private void OnFaBaoIcnClick(ConfigDataFaBaoInfo _1)
+	private void OnFaBaoIcnClick(ConfigDataFaBaoInfo p1)
 	{
 		if (EventOnFaBaoCb != null)
 		{
-			EventOnFaBaoCb(_1);
+			EventOnFaBaoCb(p1);
 		}
 	}
 }

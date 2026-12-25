@@ -70,43 +70,43 @@ public class BotGameTeamShowUICtrl : UIControllerBase
 		HideResultUI();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(BotGameBattleResultContext _1, BotGameFormationSceneController _1, bool _1, bool _1, bool _1, Action _1)
+	public void UpdateView(BotGameBattleResultContext p1, BotGameFormationSceneController p2, bool p3, bool p4, bool p5, Action p6)
 	{
-		if (_1 != null && _1.IsValid)
+		if (p1 != null && p1.IsValid)
 		{
-			m_context = _1;
-			m_sceneCtrl = _1;
-			m_showHonourButton = _1;
-			m_sceneFormationInfos = _1.GetSceneFormationInfos();
-			m_sceneShowSlotIndexes = _1.GetSceneShowSlotIndexes();
-			m_nameGroupCtrl.UpdateView(_1);
-			m_totalDamageText.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(_1.BattleDisplayInfo.TotalDamage));
-			m_totalBeDamagedText.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(_1.BattleDisplayInfo.TotalBeDamaged));
-			m_totalHealText.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(_1.BattleDisplayInfo.TotalHeal));
-			if (_1)
+			m_context = p1;
+			m_sceneCtrl = p2;
+			m_showHonourButton = p3;
+			m_sceneFormationInfos = p1.GetSceneFormationInfos();
+			m_sceneShowSlotIndexes = p1.GetSceneShowSlotIndexes();
+			m_nameGroupCtrl.UpdateView(p1);
+			m_totalDamageText.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(p1.BattleDisplayInfo.TotalDamage));
+			m_totalBeDamagedText.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(p1.BattleDisplayInfo.TotalBeDamaged));
+			m_totalHealText.SetTextSafely(SoulAbyssUtility.GetFormatDamageNum(p1.BattleDisplayInfo.TotalHeal));
+			if (p4)
 			{
-				StartEntrance(_1);
+				StartEntrance(p6);
 			}
 			else
 			{
-				ShowFinal(_1);
+				ShowFinal(p5);
 			}
 		}
 	}
 
-	public void SetPageVisible(bool _1)
+	public void SetPageVisible(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			StopEntrance();
 		}
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
 	public void BeginEntrance()
@@ -169,7 +169,7 @@ public class BotGameTeamShowUICtrl : UIControllerBase
 		base.Clear();
 	}
 
-	private void StartEntrance(Action _1)
+	private void StartEntrance(Action p1)
 	{
 		StopEntrance();
 		HideResultUI();
@@ -177,37 +177,37 @@ public class BotGameTeamShowUICtrl : UIControllerBase
 		m_sceneCtrl.ClearCharacters();
 		m_nextShowIndex = 0;
 		m_nextShowTime = float.MaxValue;
-		m_actionOnEntranceEnd = _1;
+		m_actionOnEntranceEnd = p1;
 		m_isEntrancePlaying = true;
 	}
 
-	private void ShowFinal(bool _1)
+	private void ShowFinal(bool p1)
 	{
 		StopEntrance();
-		if (_1)
+		if (p1)
 		{
 			m_sceneCtrl.UpdateCharacters(m_sceneFormationInfos);
 		}
 		m_nameGroupCtrl.ShowAll();
 		ShowResultUI();
-		m_mainStateCtrl.SetToUIStateExtra("Show", true);
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: true);
 	}
 
 	private void HideResultUI()
 	{
-		m_bgGroup.SetActiveSafely(_1: false);
-		m_lowerGroup.SetActiveSafely(_1: false);
-		m_backButton.SetActiveSafely(_1: false);
-		m_detailButton.SetActiveSafely(_1: false);
-		m_honourButton.SetActiveSafely(_1: false);
+		m_bgGroup.SetActiveSafely(p2: false);
+		m_lowerGroup.SetActiveSafely(p2: false);
+		m_backButton.SetActiveSafely(p2: false);
+		m_detailButton.SetActiveSafely(p2: false);
+		m_honourButton.SetActiveSafely(p2: false);
 	}
 
 	private void ShowResultUI()
 	{
-		m_bgGroup.SetActiveSafely(_1: true);
-		m_lowerGroup.SetActiveSafely(_1: true);
-		m_backButton.SetActiveSafely(_1: true);
-		m_detailButton.SetActiveSafely(_1: true);
+		m_bgGroup.SetActiveSafely(p2: true);
+		m_lowerGroup.SetActiveSafely(p2: true);
+		m_backButton.SetActiveSafely(p2: true);
+		m_detailButton.SetActiveSafely(p2: true);
 		m_honourButton.SetActiveSafely(m_showHonourButton);
 	}
 }

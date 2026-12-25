@@ -15,23 +15,23 @@ public class AbysslChallengeLevelCompletedInfo
 	public Dictionary<int, List<PlayerTeamBattleFormationInfo.ReInforceItem>> OldReInforceSkills = new Dictionary<int, List<PlayerTeamBattleFormationInfo.ReInforceItem>>();
 
 	[CompilerGenerated]
-	private int _0024LX;
+	private int _0024cy;
 
 	public int RankIndex
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024LX;
+			return _0024cy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LX = value;
+			_0024cy = value;
 		}
 	}
 
-	public bool _0024ydb()
+	public bool _0024Deb()
 	{
 		return RankIndex == ConfigDataAbysslChallengeInfo.Default.CurRankIndex;
 	}

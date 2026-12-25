@@ -6,30 +6,30 @@ namespace BlackJack.ProjectU.Common;
 public class ClimbTowerGlobalGameInfo
 {
 	[CompilerGenerated]
-	private int _0024fDA;
+	private int _0024xDA;
 
 	[CompilerGenerated]
-	private int _0024FDA;
+	private int _0024XDA;
 
 	public Dictionary<int, int> EventCompletedCountRecord = new Dictionary<int, int>();
 
 	[CompilerGenerated]
-	private int _0024gDA;
+	private int _0024yDA;
 
 	[CompilerGenerated]
-	private int _0024GDA;
+	private int _0024YDA;
 
 	public int TowerId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024fDA;
+			return _0024xDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fDA = value;
+			_0024xDA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class ClimbTowerGlobalGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FDA;
+			return _0024XDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FDA = value;
+			_0024XDA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class ClimbTowerGlobalGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gDA;
+			return _0024yDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gDA = value;
+			_0024yDA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class ClimbTowerGlobalGameInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GDA;
+			return _0024YDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GDA = value;
+			_0024YDA = value;
 		}
 	}
 }

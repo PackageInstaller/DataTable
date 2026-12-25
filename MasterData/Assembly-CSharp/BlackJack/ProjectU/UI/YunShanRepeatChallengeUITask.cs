@@ -10,7 +10,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class YunShanRepeatChallengeUITask(string _1) : UITask(typeof(YunShanRepeatChallengeUITask).Name)
+public class YunShanRepeatChallengeUITask(string p1) : UITask(typeof(YunShanRepeatChallengeUITask).Name)
 {
 	private static string ParamKey_AreaId = "AreaId";
 
@@ -45,11 +45,11 @@ public class YunShanRepeatChallengeUITask(string _1) : UITask(typeof(YunShanRepe
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static YunShanRepeatChallengeUITask StartUITask(UIIntent _1, int _1)
+	public static YunShanRepeatChallengeUITask StartUITask(UIIntent p1, int p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(YunShanRepeatChallengeUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_AreaId, _1);
-		YunShanRepeatChallengeUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as YunShanRepeatChallengeUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(YunShanRepeatChallengeUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_AreaId, p2);
+		YunShanRepeatChallengeUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as YunShanRepeatChallengeUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start YunShanRepeatChallengeUITask failed.");
@@ -57,22 +57,22 @@ public class YunShanRepeatChallengeUITask(string _1) : UITask(typeof(YunShanRepe
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -130,30 +130,30 @@ public class YunShanRepeatChallengeUITask(string _1) : UITask(typeof(YunShanRepe
 		m_mainCtrl.UpdatePanel(m_levelIdList);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("YunShanRepeatChallengeUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnBattleButtonClick(int _1)
+	private void OnBattleButtonClick(int p1)
 	{
 		Debug.Log("YunShanRepeatChallengeUITask.OnBattleButtonClick");
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024TFe(_1, out _2))
+		int p2 = 0;
+		if (!GameStaticVar.gamePlayer._0024ehe(p1, out p2))
 		{
-			WorldMapUtil.HanleEnterLevelError(_2);
+			WorldMapUtil.HanleEnterLevelError(p2);
 			return;
 		}
-		YunShanRepeatChallengeStartBattleNetTask yunShanRepeatChallengeStartBattleNetTask = new YunShanRepeatChallengeStartBattleNetTask(_1);
+		YunShanRepeatChallengeStartBattleNetTask yunShanRepeatChallengeStartBattleNetTask = new YunShanRepeatChallengeStartBattleNetTask(p1);
 		yunShanRepeatChallengeStartBattleNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is YunShanRepeatChallengeStartBattleNetTask yunShanRepeatChallengeStartBattleNetTask2)
@@ -164,24 +164,24 @@ public class YunShanRepeatChallengeUITask(string _1) : UITask(typeof(YunShanRepe
 				}
 				else
 				{
-					ConfigDataYunShanRepeatInfo configDataYunShanRepeatInfo = ConfigDataLoader.Instance.GetConfigDataYunShanRepeatInfo(_1);
-					Singleton<BattleManager>.Instance.StartBattle(configDataYunShanRepeatInfo.BattleSceneId, false, true);
+					ConfigDataYunShanRepeatInfo configDataYunShanRepeatInfo = ConfigDataLoader.Instance.GetConfigDataYunShanRepeatInfo(p1);
+					Singleton<BattleManager>.Instance.StartBattle(configDataYunShanRepeatInfo.BattleSceneId, p2: false, p3: true);
 				}
 			}
 		};
 		yunShanRepeatChallengeStartBattleNetTask.Start();
 	}
 
-	private void OnSweepButtonClick(int _1)
+	private void OnSweepButtonClick(int p1)
 	{
 		Debug.Log("YunShanRepeatChallengeUITask.OnSweepButtonClick");
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024uFe(_1, out _2))
+		int p2 = 0;
+		if (!GameStaticVar.gamePlayer._0024Ehe(p1, out p2))
 		{
-			WorldMapUtil.HanleEnterLevelError(_2);
+			WorldMapUtil.HanleEnterLevelError(p2);
 			return;
 		}
-		YunShanRepeatChallengeSweepNetTask yunShanRepeatChallengeSweepNetTask = new YunShanRepeatChallengeSweepNetTask(_1);
+		YunShanRepeatChallengeSweepNetTask yunShanRepeatChallengeSweepNetTask = new YunShanRepeatChallengeSweepNetTask(p1);
 		yunShanRepeatChallengeSweepNetTask.EventOnStop += (Task task) =>
 		{
 			YunShanRepeatChallengeSweepNetTask yunShanRepeatChallengeSweepNetTask2 = task as YunShanRepeatChallengeSweepNetTask;
@@ -198,9 +198,9 @@ public class YunShanRepeatChallengeUITask(string _1) : UITask(typeof(YunShanRepe
 		yunShanRepeatChallengeSweepNetTask.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_areaId = uIIntentCustom.GetStructParam<int>(ParamKey_AreaId);
 		}

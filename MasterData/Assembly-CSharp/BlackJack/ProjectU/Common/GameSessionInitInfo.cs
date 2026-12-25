@@ -7,53 +7,53 @@ namespace BlackJack.ProjectU.Common;
 public class GameSessionInitInfo
 {
 	[CompilerGenerated]
-	private BattleType _0024dhA;
+	private BattleType _0024vhA;
 
 	public Dictionary<GameInitParamType, int> BattleParamExts = new Dictionary<GameInitParamType, int>();
 
 	public List<int> BattleParams = new List<int>();
 
 	[CompilerGenerated]
-	private int _0024DhA;
+	private int _0024VhA;
 
 	[CompilerGenerated]
-	private int _0024ehA;
+	private int _0024whA;
 
 	[CompilerGenerated]
-	private List<PlayerTeamBattleFormationInfo> _0024EhA;
+	private List<PlayerTeamBattleFormationInfo> _0024WhA;
 
 	[CompilerGenerated]
-	private List<GameSessionControllerInfo> _0024fhA;
+	private List<GameSessionControllerInfo> _0024xhA;
 
 	[CompilerGenerated]
-	private List<PlayerEnvironmentInfo> _0024FhA;
+	private List<PlayerEnvironmentInfo> _0024XhA;
 
 	[CompilerGenerated]
-	private List<int> _0024ghA;
+	private List<int> _0024yhA;
 
 	[CompilerGenerated]
-	private List<int> _0024GhA;
+	private List<int> _0024YhA;
 
 	[CompilerGenerated]
-	private TeamType _0024hhA;
+	private TeamType _0024zhA;
 
 	[CompilerGenerated]
-	private int _0024HhA;
+	private int _0024ZhA;
 
 	[CompilerGenerated]
-	private int _0024ihA;
+	private int _0024aHA;
 
 	public BattleType BattleType
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024dhA;
+			return _0024vhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dhA = value;
+			_0024vhA = value;
 		}
 	}
 
@@ -62,12 +62,12 @@ public class GameSessionInitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DhA;
+			return _0024VhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DhA = value;
+			_0024VhA = value;
 		}
 	}
 
@@ -76,12 +76,12 @@ public class GameSessionInitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ehA;
+			return _0024whA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ehA = value;
+			_0024whA = value;
 		}
 	}
 
@@ -90,12 +90,12 @@ public class GameSessionInitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EhA;
+			return _0024WhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EhA = value;
+			_0024WhA = value;
 		}
 	}
 
@@ -104,12 +104,12 @@ public class GameSessionInitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fhA;
+			return _0024xhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fhA = value;
+			_0024xhA = value;
 		}
 	}
 
@@ -118,12 +118,12 @@ public class GameSessionInitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FhA;
+			return _0024XhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FhA = value;
+			_0024XhA = value;
 		}
 	}
 
@@ -132,12 +132,12 @@ public class GameSessionInitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ghA;
+			return _0024yhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ghA = value;
+			_0024yhA = value;
 		}
 	}
 
@@ -146,12 +146,12 @@ public class GameSessionInitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GhA;
+			return _0024YhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GhA = value;
+			_0024YhA = value;
 		}
 	}
 
@@ -160,12 +160,12 @@ public class GameSessionInitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hhA;
+			return _0024zhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hhA = value;
+			_0024zhA = value;
 		}
 	}
 
@@ -174,12 +174,12 @@ public class GameSessionInitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HhA;
+			return _0024ZhA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HhA = value;
+			_0024ZhA = value;
 		}
 	}
 
@@ -188,19 +188,19 @@ public class GameSessionInitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ihA;
+			return _0024aHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ihA = value;
+			_0024aHA = value;
 		}
 	}
 
-	public int _0024DIb(GameInitParamType _1)
+	public int _0024Jjb(GameInitParamType p1)
 	{
 		int value = 0;
-		BattleParamExts.TryGetValue(_1, out value);
+		BattleParamExts.TryGetValue(p1, out value);
 		return value;
 	}
 }

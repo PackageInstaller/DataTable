@@ -4,17 +4,17 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerMailBase
 {
-	bool _0024ExD(Mail _1, out int _1);
+	bool _0024GyD(Mail p1, out int p2);
 
-	List<Mail> _0024fxD();
+	List<Mail> _0024hyD();
 
-	Mail _0024FxD(ulong _1);
+	Mail _0024HyD(ulong p1);
 
-	bool _0024gxD(ulong _1, out int _1);
+	bool _0024iyD(ulong p1, out int p2);
 
-	bool _0024GxD(ulong _1, out int _1, bool _1 = true);
+	bool _0024IyD(ulong p1, out int p2, bool p3 = true);
 
-	void _0024hxD(ulong _1);
+	void _0024jyD(ulong p1);
 
-	bool _0024HxD(out int _1);
+	bool _0024JyD(out int p1);
 }

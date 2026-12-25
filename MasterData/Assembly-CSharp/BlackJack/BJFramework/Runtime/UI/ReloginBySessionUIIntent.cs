@@ -6,9 +6,9 @@ public class ReloginBySessionUIIntent : UIIntent
 {
 	public Action m_onReloginSuccessCallBack;
 
-	public ReloginBySessionUIIntent(string _1, Action _1, string _1 = "WaitForReloginConfirm")
-		: base(_1, _1)
+	public ReloginBySessionUIIntent(string p1, Action p2, string p3 = "WaitForReloginConfirm")
+		: base(p1, p3)
 	{
-		m_onReloginSuccessCallBack = _1;
+		m_onReloginSuccessCallBack = p2;
 	}
 }

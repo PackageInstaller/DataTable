@@ -124,7 +124,7 @@ public sealed class ConfigDataUnrealSeaXiYouItem : IMessage<ConfigDataUnrealSeaX
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaXiYouItem()
@@ -132,16 +132,16 @@ public sealed class ConfigDataUnrealSeaXiYouItem : IMessage<ConfigDataUnrealSeaX
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUnrealSeaXiYouItem(ConfigDataUnrealSeaXiYouItem _1)
+	public ConfigDataUnrealSeaXiYouItem(ConfigDataUnrealSeaXiYouItem p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ItemType_ = _1.ItemType_;
-		Icon_ = _1.Icon_;
-		Spine_ = _1.Spine_;
-		Sound_ = _1.Sound_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ItemType_ = p1.ItemType_;
+		Icon_ = p1.Icon_;
+		Spine_ = p1.Spine_;
+		Sound_ = p1.Sound_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,47 +151,47 @@ public sealed class ConfigDataUnrealSeaXiYouItem : IMessage<ConfigDataUnrealSeaX
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUnrealSeaXiYouItem);
+		return Equals(p1 as ConfigDataUnrealSeaXiYouItem);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUnrealSeaXiYouItem _1)
+	public bool Equals(ConfigDataUnrealSeaXiYouItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ItemType != _1.ItemType)
+		if (ItemType != p1.ItemType)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (Spine != _1.Spine)
+		if (Spine != p1.Spine)
 		{
 			return false;
 		}
-		if (Sound != _1.Sound)
+		if (Sound != p1.Sound)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -236,41 +236,41 @@ public sealed class ConfigDataUnrealSeaXiYouItem : IMessage<ConfigDataUnrealSeaX
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ItemType != UnrealSeaXiYouItemType.UnrealSeaXiYouItemType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)ItemType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)ItemType);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(34);
+			p1.WriteString(Icon);
 		}
 		if (Spine.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Spine);
+			p1.WriteRawTag(42);
+			p1.WriteString(Spine);
 		}
 		if (Sound.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Sound);
+			p1.WriteRawTag(50);
+			p1.WriteString(Sound);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -310,66 +310,66 @@ public sealed class ConfigDataUnrealSeaXiYouItem : IMessage<ConfigDataUnrealSeaX
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUnrealSeaXiYouItem _1)
+	public void MergeFrom(ConfigDataUnrealSeaXiYouItem p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ItemType != UnrealSeaXiYouItemType.UnrealSeaXiYouItemType_Unknow)
+			if (p1.ItemType != UnrealSeaXiYouItemType.UnrealSeaXiYouItemType_Unknow)
 			{
-				ItemType = _1.ItemType;
+				ItemType = p1.ItemType;
 			}
-			if (_1.Icon.Length != 0)
+			if (p1.Icon.Length != 0)
 			{
-				Icon = _1.Icon;
+				Icon = p1.Icon;
 			}
-			if (_1.Spine.Length != 0)
+			if (p1.Spine.Length != 0)
 			{
-				Spine = _1.Spine;
+				Spine = p1.Spine;
 			}
-			if (_1.Sound.Length != 0)
+			if (p1.Sound.Length != 0)
 			{
-				Sound = _1.Sound;
+				Sound = p1.Sound;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ItemType_ = (UnrealSeaXiYouItemType)_1.ReadEnum();
+				ItemType_ = (UnrealSeaXiYouItemType)p1.ReadEnum();
 				break;
 			case 34u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				Spine = string.Intern(_1.ReadString());
+				Spine = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				Sound = string.Intern(_1.ReadString());
+				Sound = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

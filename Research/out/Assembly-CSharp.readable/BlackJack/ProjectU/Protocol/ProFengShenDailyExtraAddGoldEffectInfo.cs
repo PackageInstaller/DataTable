@@ -1,0 +1,206 @@
+using System;
+using System.Diagnostics;
+using Google.Protobuf;
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ProjectU.Protocol;
+
+[Serializable]
+public sealed class ProFengShenDailyExtraAddGoldEffectInfo : IMessage<ProFengShenDailyExtraAddGoldEffectInfo>, IMessage, IEquatable<ProFengShenDailyExtraAddGoldEffectInfo>, IDeepCloneable<ProFengShenDailyExtraAddGoldEffectInfo>
+{
+	private static readonly MessageParser<ProFengShenDailyExtraAddGoldEffectInfo> _parser = new MessageParser<ProFengShenDailyExtraAddGoldEffectInfo>(() => new ProFengShenDailyExtraAddGoldEffectInfo());
+
+	private UnknownFieldSet _unknownFields;
+
+	public const int ValueFieldNumber = 1;
+
+	private int Value_;
+
+	public const int LeftTimeFieldNumber = 2;
+
+	private int LeftTime_;
+
+	[DebuggerNonUserCode]
+	public static MessageParser<ProFengShenDailyExtraAddGoldEffectInfo> Parser => _parser;
+
+	[DebuggerNonUserCode]
+	public static MessageDescriptor Descriptor => FengShenReflection.Descriptor.MessageTypes.get_Item(7);
+
+	[DebuggerNonUserCode]
+	MessageDescriptor IMessage.Descriptor => Descriptor;
+
+	[DebuggerNonUserCode]
+	public int Value
+	{
+		get
+		{
+			return Value_;
+		}
+		set
+		{
+			Value_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public int LeftTime
+	{
+		get
+		{
+			return LeftTime_;
+		}
+		set
+		{
+			LeftTime_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public ProFengShenDailyExtraAddGoldEffectInfo()
+	{
+	}
+
+	[DebuggerNonUserCode]
+	public ProFengShenDailyExtraAddGoldEffectInfo(ProFengShenDailyExtraAddGoldEffectInfo p1)
+		: this()
+	{
+		Value_ = p1.Value_;
+		LeftTime_ = p1.LeftTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public ProFengShenDailyExtraAddGoldEffectInfo Clone()
+	{
+		return new ProFengShenDailyExtraAddGoldEffectInfo(this);
+	}
+
+	[DebuggerNonUserCode]
+	public override bool Equals(object p1)
+	{
+		return Equals(p1 as ProFengShenDailyExtraAddGoldEffectInfo);
+	}
+
+	[DebuggerNonUserCode]
+	public bool Equals(ProFengShenDailyExtraAddGoldEffectInfo p1)
+	{
+		if (p1 == null)
+		{
+			return false;
+		}
+		if (p1 == this)
+		{
+			return true;
+		}
+		if (Value != p1.Value)
+		{
+			return false;
+		}
+		if (LeftTime != p1.LeftTime)
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, p1._unknownFields);
+	}
+
+	[DebuggerNonUserCode]
+	public override int GetHashCode()
+	{
+		int num = 1;
+		if (Value != 0)
+		{
+			num ^= Value.GetHashCode();
+		}
+		if (LeftTime != 0)
+		{
+			num ^= LeftTime.GetHashCode();
+		}
+		if (_unknownFields != null)
+		{
+			num ^= _unknownFields.GetHashCode();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public override string ToString()
+	{
+		return JsonFormatter.ToDiagnosticString(this);
+	}
+
+	[DebuggerNonUserCode]
+	public void WriteTo(CodedOutputStream p1)
+	{
+		if (Value != 0)
+		{
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Value);
+		}
+		if (LeftTime != 0)
+		{
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LeftTime);
+		}
+		if (_unknownFields != null)
+		{
+			_unknownFields.WriteTo(p1);
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public int CalculateSize()
+	{
+		int num = 0;
+		if (Value != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeInt32Size(Value);
+		}
+		if (LeftTime != 0)
+		{
+			num += 1 + CodedOutputStream.ComputeInt32Size(LeftTime);
+		}
+		if (_unknownFields != null)
+		{
+			num += _unknownFields.CalculateSize();
+		}
+		return num;
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(ProFengShenDailyExtraAddGoldEffectInfo p1)
+	{
+		if (p1 != null)
+		{
+			if (p1.Value != 0)
+			{
+				Value = p1.Value;
+			}
+			if (p1.LeftTime != 0)
+			{
+				LeftTime = p1.LeftTime;
+			}
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
+		}
+	}
+
+	[DebuggerNonUserCode]
+	public void MergeFrom(CodedInputStream p1)
+	{
+		uint num;
+		while ((num = p1.ReadTag()) != 0)
+		{
+			switch (num)
+			{
+			default:
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
+				break;
+			case 8u:
+				Value = p1.ReadInt32();
+				break;
+			case 16u:
+				LeftTime = p1.ReadInt32();
+				break;
+			}
+		}
+	}
+}

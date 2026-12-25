@@ -26,22 +26,22 @@ public sealed class PinBallPrizePool : IReadyOnlyPinBallPrizePool
 		PrizeRecords = new List<PrizeRecord>();
 	}
 
-	public PinBallPrizePool(int _1)
+	public PinBallPrizePool(int p1)
 	{
-		Id = _1;
+		Id = p1;
 		AlreadyGetGrandPrizeIdAndCount = new Dictionary<int, int>();
 		AlreadyGetNormalPrizeIdAndCount = new Dictionary<int, int>();
 		PrizeRecords = new List<PrizeRecord>();
-		ConfInfo = ConfigDataLoader.Instance.GetConfigDataPrizePoolInfo(_1);
+		ConfInfo = ConfigDataLoader.Instance.GetConfigDataPrizePoolInfo(p1);
 	}
 
-	public PinBallPrizePool(int _1, IDictionary<int, int> _1, IDictionary<int, int> _1, IEnumerable<PrizeRecord> _1)
+	public PinBallPrizePool(int p1, IDictionary<int, int> p2, IDictionary<int, int> p3, IEnumerable<PrizeRecord> p4)
 	{
-		Id = _1;
-		ConfInfo = ConfigDataLoader.Instance.GetConfigDataPrizePoolInfo(_1);
-		AlreadyGetGrandPrizeIdAndCount = new Dictionary<int, int>(_1);
-		AlreadyGetNormalPrizeIdAndCount = new Dictionary<int, int>(_1);
-		PrizeRecords = new List<PrizeRecord>(_1);
+		Id = p1;
+		ConfInfo = ConfigDataLoader.Instance.GetConfigDataPrizePoolInfo(p1);
+		AlreadyGetGrandPrizeIdAndCount = new Dictionary<int, int>(p3);
+		AlreadyGetNormalPrizeIdAndCount = new Dictionary<int, int>(p2);
+		PrizeRecords = new List<PrizeRecord>(p4);
 	}
 
 	public void ResetUnlimitedRaffleReward()
@@ -53,7 +53,7 @@ public sealed class PinBallPrizePool : IReadyOnlyPinBallPrizePool
 		}
 	}
 
-	public IEnumerable<ItemInfo> DrawWithCount(int _1, Random _1, out IDictionary<int, int> _1, out IEnumerable<PrizeRecord> _1, DateTime _1)
+	public IEnumerable<ItemInfo> DrawWithCount(int p1, Random p2, out IDictionary<int, int> p3, out IEnumerable<PrizeRecord> p4, DateTime p5)
 	{
 		List<ItemInfo> list = new List<ItemInfo>();
 		List<PrizeRecord> list2 = new List<PrizeRecord>();
@@ -67,7 +67,7 @@ public sealed class PinBallPrizePool : IReadyOnlyPinBallPrizePool
 		Dictionary<int, int> dictionary2 = new Dictionary<int, int>();
 		int num = 0;
 		List<int> list4 = new List<int>();
-		while (_1 > 0)
+		while (p1 > 0)
 		{
 			num++;
 			foreach (KeyValuePair<int, int> item in allPrizeLeftRestrictionAppearCountInCurrentStatus)
@@ -92,14 +92,14 @@ public sealed class PinBallPrizePool : IReadyOnlyPinBallPrizePool
 				int weight = ConfigDataLoader.Instance.GetConfigDataPrizeInfo(prizeId2).Weight;
 				dictionary3.Add(prizeId2, weight * num2);
 			}
-			_1.ShuffleWithWeight(list5, dictionary3.Values.ToList());
+			p2.ShuffleWithWeight(list5, dictionary3.Values.ToList());
 			int num3 = list5.First();
 			ConfigDataPrizeInfo configDataPrizeInfo2 = ConfigDataLoader.Instance.GetConfigDataPrizeInfo(num3);
 			list.AddRange(configDataPrizeInfo2.PrizeItem);
 			list2.Add(new PrizeRecord
 			{
 				Id = num3,
-				GetTime = _1
+				GetTime = p5
 			});
 			if (configDataPrizeInfo2.IsGrandPrize)
 			{
@@ -121,14 +121,14 @@ public sealed class PinBallPrizePool : IReadyOnlyPinBallPrizePool
 				dictionary2.Add(configDataPrizeInfo2.ID, 1);
 			}
 			list3.Remove(num3);
-			_1--;
+			p1--;
 		}
-		_1 = new Dictionary<int, int>(dictionary2);
+		p3 = new Dictionary<int, int>(dictionary2);
 		foreach (KeyValuePair<int, int> item3 in dictionary)
 		{
-			_1.Add(item3.Key, item3.Value);
+			p3.Add(item3.Key, item3.Value);
 		}
-		_1 = list2;
+		p4 = list2;
 		return list;
 	}
 
@@ -172,9 +172,9 @@ public sealed class PinBallPrizePool : IReadyOnlyPinBallPrizePool
 		return num >= grandPrizeCount;
 	}
 
-	public IDictionary<int, int> GetAlreadyGetPrizeIdAndCountByPrizeType(PinBallMachinePrizeType _1)
+	public IDictionary<int, int> GetAlreadyGetPrizeIdAndCountByPrizeType(PinBallMachinePrizeType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			PinBallMachinePrizeType.Normal => (IDictionary<int, int>)AlreadyGetNormalPrizeIdAndCount, 
 			PinBallMachinePrizeType.Grand => AlreadyGetGrandPrizeIdAndCount, 
@@ -190,7 +190,7 @@ public sealed class PinBallPrizePool : IReadyOnlyPinBallPrizePool
 	private Dictionary<int, int> GetAllPrizeLeftRestrictionAppearCountInCurrentStatus()
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		int num = AlreadyGetNormalPrizeIdAndCount.Sum((KeyValuePair<int, int> keyValuePair) => keyValuePair.Value) + AlreadyGetGrandPrizeIdAndCount.Sum((KeyValuePair<int, int> keyValuePair) => keyValuePair.Value);
+		int num = AlreadyGetNormalPrizeIdAndCount.Sum((KeyValuePair<int, int> p1) => p1.Value) + AlreadyGetGrandPrizeIdAndCount.Sum((KeyValuePair<int, int> p1) => p1.Value);
 		foreach (KeyValuePair<int, int> item in ConfigDataLoader.Instance.GetPrizePoolPrizeIdAndCountByPrizePoolId(Id))
 		{
 			int key = item.Key;
@@ -224,7 +224,7 @@ public sealed class PinBallPrizePool : IReadyOnlyPinBallPrizePool
 			int count2 = prizePoolPrizeIdAndCountByPrizePoolId.get_Item(item3) - AlreadyGetNormalPrizeIdAndCount.get_Item(item3);
 			list.AddRange(Enumerable.Repeat(item3, count2));
 		}
-		DebugUtility._0024qdb("CombineAllLeftPrizeToList prizePool left prize ids is {0}", list.ToString());
+		DebugUtility._0024VDb("CombineAllLeftPrizeToList prizePool left prize ids is {0}", list.ToString());
 		return list;
 	}
 

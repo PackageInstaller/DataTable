@@ -14,9 +14,9 @@ public class SimulationGameReportNewTuneTitleItemUIController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_text;
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		ConfigDataSimulationGameTuneTitleInfo configDataSimulationGameTuneTitleInfo = ConfigDataLoader.Instance.GetConfigDataSimulationGameTuneTitleInfo(_1);
+		ConfigDataSimulationGameTuneTitleInfo configDataSimulationGameTuneTitleInfo = ConfigDataLoader.Instance.GetConfigDataSimulationGameTuneTitleInfo(p1);
 		if (configDataSimulationGameTuneTitleInfo != null)
 		{
 			if (m_itemIcon != null && configDataSimulationGameTuneTitleInfo.Icon != "")

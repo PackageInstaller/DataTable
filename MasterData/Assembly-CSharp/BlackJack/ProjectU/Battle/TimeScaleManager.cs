@@ -23,9 +23,9 @@ public class TimeScaleManager : Singleton<TimeScaleManager>
 
 			public bool enabled;
 
-			public void SetTimeScale(float _1)
+			public void SetTimeScale(float p1)
 			{
-				timeScale = _1;
+				timeScale = p1;
 			}
 		}
 
@@ -37,9 +37,9 @@ public class TimeScaleManager : Singleton<TimeScaleManager>
 
 		public float timeScale => m_timeScale;
 
-		public void Init(Action _1)
+		public void Init(Action p1)
 		{
-			m_actionOnTimeScaleChanged = _1;
+			m_actionOnTimeScaleChanged = p1;
 			UpdateTimeScale();
 		}
 
@@ -54,41 +54,41 @@ public class TimeScaleManager : Singleton<TimeScaleManager>
 			InvokeActionOnTimeScaleChanged();
 		}
 
-		public void SetTimeScale(int _1, float _1)
+		public void SetTimeScale(int p1, float p2)
 		{
-			int num = IndexOf(_1);
+			int num = IndexOf(p1);
 			if (num < 0)
 			{
-				if (!CheckSame(_1, 1f))
+				if (!CheckSame(p2, 1f))
 				{
 					TimeScaleInfo timeScaleInfo = Singleton<ClassPoolManager>.Instance.Fetch<TimeScaleInfo>();
-					timeScaleInfo.id = _1;
-					timeScaleInfo.timeScale = _1;
+					timeScaleInfo.id = p1;
+					timeScaleInfo.timeScale = p2;
 					timeScaleInfo.enabled = true;
 					m_list.Add(timeScaleInfo);
 					UpdateTimeScale();
 					InvokeActionOnTimeScaleChanged();
 				}
 			}
-			else if (!CheckSame(_1, m_list.get_Item(num).timeScale) || !m_list.get_Item(num).enabled)
+			else if (!CheckSame(p2, m_list.get_Item(num).timeScale) || !m_list.get_Item(num).enabled)
 			{
-				m_list.get_Item(num).timeScale = _1;
+				m_list.get_Item(num).timeScale = p2;
 				m_list.get_Item(num).enabled = true;
 				UpdateTimeScale();
 				InvokeActionOnTimeScaleChanged();
 			}
 		}
 
-		public void SetEnable(int _1, ETimeScaleEnableId _1, bool _1)
+		public void SetEnable(int p1, ETimeScaleEnableId p2, bool p3)
 		{
-			int num = IndexOf(_1);
+			int num = IndexOf(p1);
 			if (num < 0)
 			{
 				return;
 			}
-			if (_1)
+			if (p3)
 			{
-				m_list.get_Item(num).disableIdList.Remove((int)_1);
+				m_list.get_Item(num).disableIdList.Remove((int)p2);
 				if (m_list.get_Item(num).disableIdList.Count == 0)
 				{
 					m_list.get_Item(num).enabled = true;
@@ -103,15 +103,15 @@ public class TimeScaleManager : Singleton<TimeScaleManager>
 				UpdateTimeScale();
 				InvokeActionOnTimeScaleChanged();
 			}
-			if (!m_list.get_Item(num).disableIdList.Contains((int)_1))
+			if (!m_list.get_Item(num).disableIdList.Contains((int)p2))
 			{
-				m_list.get_Item(num).disableIdList.Add((int)_1);
+				m_list.get_Item(num).disableIdList.Add((int)p2);
 			}
 		}
 
-		public void ResetTimeScale(int _1)
+		public void ResetTimeScale(int p1)
 		{
-			int num = IndexOf(_1);
+			int num = IndexOf(p1);
 			if (num >= 0)
 			{
 				m_list.get_Item(num).Release();
@@ -121,16 +121,16 @@ public class TimeScaleManager : Singleton<TimeScaleManager>
 			}
 		}
 
-		private bool CheckSame(float _1, float _1)
+		private bool CheckSame(float p1, float p2)
 		{
-			return (double)Mathf.Abs(_1 - _1) < 0.0001;
+			return (double)Mathf.Abs(p1 - p2) < 0.0001;
 		}
 
-		private int IndexOf(int _1)
+		private int IndexOf(int p1)
 		{
 			for (int i = 0; i < m_list.Count; i++)
 			{
-				if (m_list.get_Item(i).id == _1)
+				if (m_list.get_Item(i).id == p1)
 				{
 					return i;
 				}
@@ -205,14 +205,14 @@ public class TimeScaleManager : Singleton<TimeScaleManager>
 		UpdateAudioSetting(num);
 	}
 
-	private void UpdateAudioSetting(float _1)
+	private void UpdateAudioSetting(float p1)
 	{
 		try
 		{
-			AudioPlayUtility.PlaySoundIndependently(((double)(_1 - 1f) > 0.01) ? "CB_CombatSpeedUpEnable" : "CB_CombatSpeedUpDisable");
-			float num = ((!((double)_1 > 0.01)) ? 1000f : (100f / _1));
-			AudioPlayUtility.SetRTPC("RTPC_CombatTimeStretchBus", num);
-			AudioPlayUtility.SetRTPC("RTPC_CombatTimeStretchGoEffect", num);
+			AudioPlayUtility.PlaySoundIndependently(((double)(p1 - 1f) > 0.01) ? "CB_CombatSpeedUpEnable" : "CB_CombatSpeedUpDisable");
+			float p2 = ((!((double)p1 > 0.01)) ? 1000f : (100f / p1));
+			AudioPlayUtility.SetRTPC("RTPC_CombatTimeStretchBus", p2);
+			AudioPlayUtility.SetRTPC("RTPC_CombatTimeStretchGoEffect", p2);
 		}
 		catch (Exception ex)
 		{
@@ -220,19 +220,19 @@ public class TimeScaleManager : Singleton<TimeScaleManager>
 		}
 	}
 
-	private void OnOverrideStackChanged(PriorityStack<float> _1)
+	private void OnOverrideStackChanged(PriorityStack<float> p1)
 	{
 		OnTimeScaleChanged();
 	}
 
-	private void OnStaticTimeUp(int _1)
+	private void OnStaticTimeUp(int p1)
 	{
-		m_staticMap.ResetTimeScale(_1);
+		m_staticMap.ResetTimeScale(p1);
 	}
 
-	private void OnTick(float _1)
+	private void OnTick(float p1)
 	{
-		m_staticTimerMap.Tick(_1);
+		m_staticTimerMap.Tick(p1);
 	}
 
 	public void ClearOnBattleEnd()
@@ -243,9 +243,9 @@ public class TimeScaleManager : Singleton<TimeScaleManager>
 		ResetStaticTimeScale(ETimeScaleId.Dodge);
 	}
 
-	public void SetPerformTimeScaleMode(EPerformTimeScaleMode _1)
+	public void SetPerformTimeScaleMode(EPerformTimeScaleMode p1)
 	{
-		m_performTimeScaleMode = _1;
+		m_performTimeScaleMode = p1;
 		if (!m_ignorePerformTimeScale)
 		{
 			SetStaticTimeScale(ETimeScaleId.Perform, GetPerformTimeScale(m_performTimeScaleMode));
@@ -268,31 +268,31 @@ public class TimeScaleManager : Singleton<TimeScaleManager>
 		return performTimeScaleMode;
 	}
 
-	public void SetStaticTimeScaleDuration(ETimeScaleId _1, float _1, float _1)
+	public void SetStaticTimeScaleDuration(ETimeScaleId p1, float p2, float p3)
 	{
-		m_staticTimerMap.Start((int)_1, _1);
-		SetStaticTimeScale(_1, _1);
+		m_staticTimerMap.Start((int)p1, p3);
+		SetStaticTimeScale(p1, p2);
 	}
 
-	public void SetStaticTimeScale(ETimeScaleId _1, float _1)
+	public void SetStaticTimeScale(ETimeScaleId p1, float p2)
 	{
-		Debug.Log($"TimeScaleManager SetStaticTimeScale {_1} {_1}");
-		m_staticMap.SetTimeScale((int)_1, _1);
+		Debug.Log($"TimeScaleManager SetStaticTimeScale {p1} {p2}");
+		m_staticMap.SetTimeScale((int)p1, p2);
 	}
 
-	public void ResetStaticTimeScale(ETimeScaleId _1)
+	public void ResetStaticTimeScale(ETimeScaleId p1)
 	{
-		m_staticMap.ResetTimeScale((int)_1);
+		m_staticMap.ResetTimeScale((int)p1);
 	}
 
-	public void SetOverrideTimeScale(EOverrideTimeScaleStackId _1, float _1)
+	public void SetOverrideTimeScale(EOverrideTimeScaleStackId p1, float p2)
 	{
-		m_overrideStack.AddItem((int)_1, _1);
+		m_overrideStack.AddItem((int)p1, p2);
 	}
 
-	public void ResetOverrideTimeScale(EOverrideTimeScaleStackId _1)
+	public void ResetOverrideTimeScale(EOverrideTimeScaleStackId p1)
 	{
-		m_overrideStack.Remove((int)_1);
+		m_overrideStack.Remove((int)p1);
 	}
 
 	public void ClearOverrideTimeScale()
@@ -300,70 +300,70 @@ public class TimeScaleManager : Singleton<TimeScaleManager>
 		m_overrideStack.RemoveAll();
 	}
 
-	public int SetDynamicTimeScale(float _1)
+	public int SetDynamicTimeScale(float p1)
 	{
 		if (m_dynamicIdCursor < 0)
 		{
 			m_dynamicIdCursor = 0;
 		}
 		m_dynamicIdCursor++;
-		m_dynamicMap.SetTimeScale(m_dynamicIdCursor, _1);
+		m_dynamicMap.SetTimeScale(m_dynamicIdCursor, p1);
 		return m_dynamicIdCursor;
 	}
 
-	public void ResetDynamicTimeScale(int _1)
+	public void ResetDynamicTimeScale(int p1)
 	{
-		m_dynamicMap.ResetTimeScale(_1);
+		m_dynamicMap.ResetTimeScale(p1);
 	}
 
-	public void ResetDynamicTimeScaleRef(ref int _1)
+	public void ResetDynamicTimeScaleRef(ref int p1)
 	{
-		ResetDynamicTimeScale(_1);
-		_1 = -1;
+		ResetDynamicTimeScale(p1);
+		p1 = -1;
 	}
 
-	private float GetPerformTimeScale(EPerformTimeScaleMode _1)
+	private float GetPerformTimeScale(EPerformTimeScaleMode p1)
 	{
 		float num = 100f;
-		switch (_1)
+		switch (p1)
 		{
 		case EPerformTimeScaleMode.Normal:
-			if (BattleHelper._0024MUb())
+			if (BattleHelper._0024uvb())
 			{
-				num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode3_1);
+				num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode3_1);
 			}
 			else
 			{
-				num = ((!BattleStaticVar.isTeamUpMode) ? ((float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode1_1)) : ((float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode2_1)));
+				num = ((!BattleStaticVar.isTeamUpMode) ? ((float)ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode1_1)) : ((float)ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode2_1)));
 			}
 			break;
 		case EPerformTimeScaleMode.SpeedX2:
-			if (BattleHelper._0024MUb())
+			if (BattleHelper._0024uvb())
 			{
-				num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode3_2);
+				num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode3_2);
 			}
 			else
 			{
-				num = ((!BattleStaticVar.isTeamUpMode) ? ((float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode1_2)) : ((float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode2_2)));
+				num = ((!BattleStaticVar.isTeamUpMode) ? ((float)ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode1_2)) : ((float)ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode2_2)));
 			}
 			break;
 		case EPerformTimeScaleMode.SpeedX3:
-			if (BattleHelper._0024MUb())
+			if (BattleHelper._0024uvb())
 			{
-				num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode3_3);
+				num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode3_3);
 			}
 			else
 			{
-				num = ((!BattleStaticVar.isTeamUpMode) ? ((float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode1_3)) : ((float)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode2_3)));
+				num = ((!BattleStaticVar.isTeamUpMode) ? ((float)ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode1_3)) : ((float)ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_BattleTimeScaleMode2_3)));
 			}
 			break;
 		}
 		return num / 100f;
 	}
 
-	public void SetIgnorePerformTimeScale(bool _1)
+	public void SetIgnorePerformTimeScale(bool p1)
 	{
-		m_ignorePerformTimeScale = _1;
+		m_ignorePerformTimeScale = p1;
 		if (m_ignorePerformTimeScale)
 		{
 			ResetStaticTimeScale(ETimeScaleId.Perform);
@@ -374,8 +374,8 @@ public class TimeScaleManager : Singleton<TimeScaleManager>
 		}
 	}
 
-	public void SetStaticTimeScaleEnable(ETimeScaleId _1, ETimeScaleEnableId _1, bool _1)
+	public void SetStaticTimeScaleEnable(ETimeScaleId p1, ETimeScaleEnableId p2, bool p3)
 	{
-		m_staticMap.SetEnable((int)_1, _1, _1);
+		m_staticMap.SetEnable((int)p1, p2, p3);
 	}
 }

@@ -112,15 +112,15 @@ public sealed class PeakArenaHistoricalRankAck : IMessage<PeakArenaHistoricalRan
 	}
 
 	[DebuggerNonUserCode]
-	public PeakArenaHistoricalRankAck(PeakArenaHistoricalRankAck _1)
+	public PeakArenaHistoricalRankAck(PeakArenaHistoricalRankAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		SeasonId_ = _1.SeasonId_;
-		PlayOffRank_ = _1.PlayOffRank_;
-		PeakArenaScore_ = _1.PeakArenaScore_;
-		PeakArenaRank_ = _1.PeakArenaRank_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		SeasonId_ = p1.SeasonId_;
+		PlayOffRank_ = p1.PlayOffRank_;
+		PeakArenaScore_ = p1.PeakArenaScore_;
+		PeakArenaRank_ = p1.PeakArenaRank_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class PeakArenaHistoricalRankAck : IMessage<PeakArenaHistoricalRan
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PeakArenaHistoricalRankAck);
+		return Equals(p1 as PeakArenaHistoricalRankAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PeakArenaHistoricalRankAck _1)
+	public bool Equals(PeakArenaHistoricalRankAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		if (PlayOffRank != _1.PlayOffRank)
+		if (PlayOffRank != p1.PlayOffRank)
 		{
 			return false;
 		}
-		if (PeakArenaScore != _1.PeakArenaScore)
+		if (PeakArenaScore != p1.PeakArenaScore)
 		{
 			return false;
 		}
-		if (PeakArenaRank != _1.PeakArenaRank)
+		if (PeakArenaRank != p1.PeakArenaRank)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class PeakArenaHistoricalRankAck : IMessage<PeakArenaHistoricalRan
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SeasonId);
 		}
 		if (PlayOffRank != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PlayOffRank);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PlayOffRank);
 		}
 		if (PeakArenaScore != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PeakArenaScore);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PeakArenaScore);
 		}
 		if (PeakArenaRank != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PeakArenaRank);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PeakArenaRank);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class PeakArenaHistoricalRankAck : IMessage<PeakArenaHistoricalRan
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PeakArenaHistoricalRankAck _1)
+	public void MergeFrom(PeakArenaHistoricalRankAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.SeasonId != 0)
+			if (p1.SeasonId != 0)
 			{
-				SeasonId = _1.SeasonId;
+				SeasonId = p1.SeasonId;
 			}
-			if (_1.PlayOffRank != 0)
+			if (p1.PlayOffRank != 0)
 			{
-				PlayOffRank = _1.PlayOffRank;
+				PlayOffRank = p1.PlayOffRank;
 			}
-			if (_1.PeakArenaScore != 0)
+			if (p1.PeakArenaScore != 0)
 			{
-				PeakArenaScore = _1.PeakArenaScore;
+				PeakArenaScore = p1.PeakArenaScore;
 			}
-			if (_1.PeakArenaRank != 0)
+			if (p1.PeakArenaRank != 0)
 			{
-				PeakArenaRank = _1.PeakArenaRank;
+				PeakArenaRank = p1.PeakArenaRank;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			case 24u:
-				PlayOffRank = _1.ReadInt32();
+				PlayOffRank = p1.ReadInt32();
 				break;
 			case 32u:
-				PeakArenaScore = _1.ReadInt32();
+				PeakArenaScore = p1.ReadInt32();
 				break;
 			case 40u:
-				PeakArenaRank = _1.ReadInt32();
+				PeakArenaRank = p1.ReadInt32();
 				break;
 			}
 		}

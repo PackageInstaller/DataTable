@@ -38,13 +38,13 @@ public class FishGameContext : Singleton<FishGameContext>
 
 	public ConfigDataFishMapInfo FishMapConf { get; private set; }
 
-	public void StartGame(int _1)
+	public void StartGame(int p1)
 	{
 		m_curTime = 0f;
 		m_fishLst.Clear();
 		m_score = 0;
 		m_readyTime = 3f;
-		FishLevelConf = ConfigDataLoader.Instance.GetConfigDataFishLevelInfo(_1);
+		FishLevelConf = ConfigDataLoader.Instance.GetConfigDataFishLevelInfo(p1);
 		FishMapConf = ConfigDataLoader.Instance.GetConfigDataFishMapInfo(FishLevelConf.MapId);
 		Singleton<TickManager>.Instance.RegisterGlobalTick(OnTick);
 		m_lasTime = FishLevelConf.LimitTime;
@@ -54,10 +54,10 @@ public class FishGameContext : Singleton<FishGameContext>
 		m_fishValScore = 0;
 	}
 
-	public void EndGame(bool _1)
+	public void EndGame(bool p1)
 	{
 		GetFishStatus = FishStatus.Normal;
-		if (_1)
+		if (p1)
 		{
 			StartFinishNetTask(m_fishLst, m_score, FishLevelConf.ID, null);
 		}
@@ -85,79 +85,79 @@ public class FishGameContext : Singleton<FishGameContext>
 		SetState(m_preFinishGameState);
 	}
 
-	public void AddFish(ConfigDataFishInfo _1)
+	public void AddFish(ConfigDataFishInfo p1)
 	{
-		m_fishLst.Add(_1);
-		m_score += _1.Score;
+		m_fishLst.Add(p1);
+		m_score += p1.Score;
 		if (FishLevelConf.FishScore > 0)
 		{
-			m_fishValScore += _1.Score;
+			m_fishValScore += p1.Score;
 			if (m_fishValScore >= FishLevelConf.FishScore && GetFishStatus != FishStatus.FishPower)
 			{
 				SetFishGetState(FishStatus.FishPower);
-				Singleton<EventManager>.Instance._0024vNb(EventID.Fish_GetState_Chg);
+				Singleton<EventManager>.Instance._0024bOb(EventID.Fish_GetState_Chg);
 			}
 		}
 	}
 
-	private void SetFishGetState(FishStatus _1)
+	private void SetFishGetState(FishStatus p1)
 	{
-		GetFishStatus = _1;
-		Singleton<EventManager>.Instance._0024VNb(EventID.Fish_GetState_Chg, GetFishStatus);
+		GetFishStatus = p1;
+		Singleton<EventManager>.Instance._0024BOb(EventID.Fish_GetState_Chg, GetFishStatus);
 		Debug.Log($"[FishGameContext] GetFishStatus State From {GetFishStatus} ");
-		if (_1 == FishStatus.Normal)
+		if (p1 == FishStatus.Normal)
 		{
 			m_fishValScore = 0;
 		}
 	}
 
-	public void SetState(E_FishGameState _1)
+	public void SetState(E_FishGameState p1)
 	{
-		if (m_finishGameState != _1)
+		if (m_finishGameState != p1)
 		{
 			m_preFinishGameState = m_finishGameState;
-			m_finishGameState = _1;
-			Singleton<EventManager>.Instance._0024VNb(EventID.Fish_State_Change, m_finishGameState);
+			m_finishGameState = p1;
+			Singleton<EventManager>.Instance._0024BOb(EventID.Fish_State_Change, m_finishGameState);
 			Debug.Log($"[FishGameContext] Change State From {m_finishGameState} ");
 		}
 	}
 
-	public void StartFinishNetTask(List<ConfigDataFishInfo> _1, int _1, int _1, Action<bool> _1)
+	public void StartFinishNetTask(List<ConfigDataFishInfo> p1, int p2, int p3, Action<bool> p4)
 	{
 		List<int> fishIds = new List<int>();
-		foreach (ConfigDataFishInfo item in _1)
+		foreach (ConfigDataFishInfo item in p1)
 		{
 			fishIds.Add(item.ID);
 		}
-		GetFishNetTask getFishNetTask = new GetFishNetTask(_1, m_score, fishIds);
+		GetFishNetTask getFishNetTask = new GetFishNetTask(p3, m_score, fishIds);
 		getFishNetTask.EventOnStop += (Task task) =>
 		{
 			GetFishNetTask getFishNetTask2 = task as GetFishNetTask;
 			if (getFishNetTask2.Result == 0)
 			{
-				MiniFishGameResultUITask.StartTask(_1, _1, fishIds, () =>
+				MiniFishGameResultUITask.StartTask(p3, p2, fishIds, () =>
 				{
 					UIUtility.StopUITask(typeof(MiniFishMainUITask).Name);
 					UIUtility.StopUITask(typeof(MiniFishGameUITask).Name);
 					UIUtility.UITaskLoadAllResCompleted(typeof(MiniFishGameResultUITask));
 				});
-				if (_1 != null)
+				if (p4 != null)
 				{
-					_1(obj: true);
+					p4(obj: true);
 				}
 			}
 			else
 			{
 				fishIds.Clear();
-				MiniFishGameResultUITask.StartTask(_1, 0, fishIds, () =>
+				MiniFishGameResultUITask.StartTask(p3, 0, fishIds, () =>
 				{
 					UIUtility.StopUITask(typeof(MiniFishMainUITask).Name);
 					UIUtility.StopUITask(typeof(MiniFishGameUITask).Name);
 					UIUtility.UITaskLoadAllResCompleted(typeof(MiniFishGameResultUITask));
 				});
-				if (_1 != null)
+				if (p4 != null)
 				{
-					_1(obj: false);
+					p4(obj: false);
 				}
 				CommonUtility.ShowErrorCodeStringInfo(getFishNetTask2.Result);
 			}
@@ -191,23 +191,23 @@ public class FishGameContext : Singleton<FishGameContext>
 		m_curTime = 3f;
 	}
 
-	private void OnTick(float _1)
+	private void OnTick(float p1)
 	{
-		_1 = Time.unscaledDeltaTime;
+		p1 = Time.unscaledDeltaTime;
 		if (Singleton<GuideManager>.HasInstance && Singleton<GuideManager>.Instance.isGuiding)
 		{
 			return;
 		}
 		if (m_finishGameState == E_FishGameState.Running || m_finishGameState == E_FishGameState.Fishing)
 		{
-			m_curTime += _1;
+			m_curTime += p1;
 			if (m_curTime >= m_lasTime)
 			{
-				EndGame(_1: true);
+				EndGame(p1: true);
 			}
 			else if (GetFishStatus == FishStatus.FishPower)
 			{
-				m_fishValTime += _1;
+				m_fishValTime += p1;
 				if (m_fishValTime >= (float)FishLevelConf.FishScoreTime)
 				{
 					m_fishValTime = 0f;
@@ -217,7 +217,7 @@ public class FishGameContext : Singleton<FishGameContext>
 		}
 		else if (m_finishGameState == E_FishGameState.Ready)
 		{
-			m_readyTime -= _1;
+			m_readyTime -= p1;
 			if (m_readyTime <= 0f)
 			{
 				SetState(E_FishGameState.Running);

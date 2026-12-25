@@ -41,9 +41,9 @@ public abstract class YunShanMapNavAgentController : MonoBehaviour
 
 	public virtual bool IsMoving => m_isNavigationMoving;
 
-	protected void Init(NavMeshAgent _1)
+	protected void Init(NavMeshAgent p1)
 	{
-		m_navMeshAgent = _1;
+		m_navMeshAgent = p1;
 		if (m_navMeshAgent != null)
 		{
 			m_navMeshAgent.autoBraking = true;
@@ -91,11 +91,11 @@ public abstract class YunShanMapNavAgentController : MonoBehaviour
 		}
 	}
 
-	public void StartNavigation(Vector3 _1)
+	public void StartNavigation(Vector3 p1)
 	{
 		if (!(m_navMeshAgent == null))
 		{
-			m_navigationTarget = _1;
+			m_navigationTarget = p1;
 			m_navMeshAgent.speed = m_speed / Time.timeScale;
 			m_navMeshAgent.SetDestination(m_navigationTarget);
 			m_navMeshAgent.isStopped = false;

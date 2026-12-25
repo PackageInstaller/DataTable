@@ -13,12 +13,12 @@ public class PeakArenaPRFirstRewardBonusItem : UIControllerBase
 	[AutoBind("./EffectGroup", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_itemBonusEftState;
 
-	public void Show(bool _1)
+	public void Show(bool p1)
 	{
-		m_itemBonusEftState.SetToUIStateExtra(_1 ? "Show" : "Close");
+		m_itemBonusEftState.SetToUIStateExtra(p1 ? "Show" : "Close");
 	}
 
-	public void Create(BagItem _1)
+	public void Create(BagItem p1)
 	{
 		if (m_ItemCtrl == null)
 		{
@@ -38,7 +38,7 @@ public class PeakArenaPRFirstRewardBonusItem : UIControllerBase
 		}
 		if (m_ItemCtrl != null)
 		{
-			m_ItemCtrl.SetItemInfo(_1, _1.m_count > 0);
+			m_ItemCtrl.SetItemInfo(p1, p1.m_count > 0);
 		}
 	}
 }

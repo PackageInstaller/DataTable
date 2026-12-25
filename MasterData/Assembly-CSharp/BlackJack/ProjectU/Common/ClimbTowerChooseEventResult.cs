@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class ClimbTowerChooseEventResult
 {
 	[CompilerGenerated]
-	private int _0024nDA;
+	private int _0024feA;
 
 	[CompilerGenerated]
-	private int _0024NDA;
+	private int _0024FeA;
 
 	public int OptionIndex
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024nDA;
+			return _0024feA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nDA = value;
+			_0024feA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class ClimbTowerChooseEventResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024NDA;
+			return _0024FeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NDA = value;
+			_0024FeA = value;
 		}
 	}
 }

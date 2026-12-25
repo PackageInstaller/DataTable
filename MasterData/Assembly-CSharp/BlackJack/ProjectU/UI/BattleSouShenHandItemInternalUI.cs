@@ -67,20 +67,20 @@ public class BattleSouShenHandItemInternalUI : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_btn.AddClickListener(() =>
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.SouShenBattleHandCardOnClick, m_cardInstanceInfo);
+			Singleton<EventManager>.Instance._0024BOb(EventID.SouShenBattleHandCardOnClick, m_cardInstanceInfo);
 		});
 	}
 
-	public static BattleSouShenHandItemInternalUI Create(Transform _1)
+	public static BattleSouShenHandItemInternalUI Create(Transform p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<BattleSouShenHandItemInternalUI>(Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodShortCardPrefab.prefab"), _1));
+		return GameObjectUtility.AddControllerToGameObject<BattleSouShenHandItemInternalUI>(Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodShortCardPrefab.prefab"), p1));
 	}
 
-	public void RefreshUI(BattleCardInstanceInfo _1, bool _1)
+	public void RefreshUI(BattleCardInstanceInfo p1, bool p2)
 	{
-		m_cardInstanceInfo = _1;
-		m_isHandCard = _1;
-		RefreshCostManaUI(_1: true);
+		m_cardInstanceInfo = p1;
+		m_isHandCard = p2;
+		RefreshCostManaUI(p1: true);
 		switch (m_cardInstanceInfo.CardType)
 		{
 		case SouShenCardType.SouShenCardType_Character:
@@ -95,31 +95,31 @@ public class BattleSouShenHandItemInternalUI : UIControllerBase
 		}
 	}
 
-	public void RefreshCostManaUI(bool _1)
+	public void RefreshCostManaUI(bool p1)
 	{
 		int num = BattleCardGameHelper.CardGameCurrentCostLeft();
 		int currentCostManaInView = m_cardInstanceInfo.CurrentCostManaInView;
 		m_costManaNumText.text = currentCostManaInView.ToString();
-		m_costNumUIState.SetToUIStateExtra(GetUpDateManaCostState(), _1);
+		m_costNumUIState.SetToUIStateExtra(GetUpDateManaCostState(), p1);
 		if (!m_isHandCard)
 		{
-			m_manaState.SetToUIStateExtra("Normal", true);
+			m_manaState.SetToUIStateExtra("Normal", p2: true);
 		}
 		else
 		{
-			m_manaState.SetToUIStateExtra((currentCostManaInView <= num) ? "Normal" : "Gray", true);
+			m_manaState.SetToUIStateExtra((currentCostManaInView <= num) ? "Normal" : "Gray", p2: true);
 		}
 	}
 
 	public void SetAsFatigueDamageCard()
 	{
-		m_costGroup.SetActiveSafely(_1: false);
-		m_cardTypeUIState.SetToUIStateExtra("HunFuSanJIn", true);
+		m_costGroup.SetActiveSafely(p2: false);
+		m_cardTypeUIState.SetToUIStateExtra("HunFuSanJIn", p2: true);
 	}
 
 	public UIProcess PlayUpdateCostManaProcess()
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_costNumUIState, GetUpDateManaCostState(), false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, new UIPlayingEffectInfo(m_costNumUIState, GetUpDateManaCostState(), p3: false, p4: true));
 	}
 
 	private string GetUpDateManaCostState()
@@ -139,23 +139,23 @@ public class BattleSouShenHandItemInternalUI : UIControllerBase
 
 	private void RefreshCharUI()
 	{
-		m_cardTypeUIState.SetToUIStateExtra("Character", true);
+		m_cardTypeUIState.SetToUIStateExtra("Character", p2: true);
 		ConfigDataSouShenCardInfo cardInfoConfig = m_cardInstanceInfo.CardInfoConfig;
 		ConfigDataSouShenCharacterCardInfo charCardConfig = m_cardInstanceInfo.CharCardConfig;
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(charCardConfig.CharacterId);
 		switch (cardInfoConfig.Rarity)
 		{
 		case Rarity.Rarity_R:
-			m_charRarityUIState.SetToUIStateExtra("R", true);
+			m_charRarityUIState.SetToUIStateExtra("R", p2: true);
 			break;
 		case Rarity.Rarity_SR:
-			m_charRarityUIState.SetToUIStateExtra("SR", true);
+			m_charRarityUIState.SetToUIStateExtra("SR", p2: true);
 			break;
 		case Rarity.Rarity_SSR:
-			m_charRarityUIState.SetToUIStateExtra("SSR", true);
+			m_charRarityUIState.SetToUIStateExtra("SSR", p2: true);
 			break;
 		}
-		if (m_cardInstanceInfo.CardLogicObj._0024ULA() is SouShenCharacterSimpleCardInfo souShenCharacterSimpleCardInfo)
+		if (m_cardInstanceInfo.CardLogicObj._0024KmA() is SouShenCharacterSimpleCardInfo souShenCharacterSimpleCardInfo)
 		{
 			m_heroImage.sprite = Singleton<LoaderManager>.Instance.GetResource(UIUtility.GetPlayerSmallHeadIconImageName(charCardConfig.CharacterId, souShenCharacterSimpleCardInfo.SkinId)) as Sprite;
 		}
@@ -168,18 +168,18 @@ public class BattleSouShenHandItemInternalUI : UIControllerBase
 
 	private void RefreshMonstorUI()
 	{
-		m_cardTypeUIState.SetToUIStateExtra("Monster", true);
+		m_cardTypeUIState.SetToUIStateExtra("Monster", p2: true);
 		ConfigDataSouShenCardInfo cardInfoConfig = m_cardInstanceInfo.CardInfoConfig;
 		switch (cardInfoConfig.Rarity)
 		{
 		case Rarity.Rarity_R:
-			m_monsterRarityUiState.SetToUIStateExtra("R", true);
+			m_monsterRarityUiState.SetToUIStateExtra("R", p2: true);
 			break;
 		case Rarity.Rarity_SR:
-			m_monsterRarityUiState.SetToUIStateExtra("SR", true);
+			m_monsterRarityUiState.SetToUIStateExtra("SR", p2: true);
 			break;
 		case Rarity.Rarity_SSR:
-			m_monsterRarityUiState.SetToUIStateExtra("SSR", true);
+			m_monsterRarityUiState.SetToUIStateExtra("SSR", p2: true);
 			break;
 		}
 		m_monsterImage.sprite = Singleton<LoaderManager>.Instance.GetResource(cardInfoConfig.RealIcon) as Sprite;
@@ -187,18 +187,18 @@ public class BattleSouShenHandItemInternalUI : UIControllerBase
 
 	private void RefreshSpellUI()
 	{
-		m_cardTypeUIState.SetToUIStateExtra("Skill", true);
+		m_cardTypeUIState.SetToUIStateExtra("Skill", p2: true);
 		ConfigDataSouShenCardInfo cardInfoConfig = m_cardInstanceInfo.CardInfoConfig;
 		switch (cardInfoConfig.Rarity)
 		{
 		case Rarity.Rarity_R:
-			m_spellRarityUiState.SetToUIStateExtra("R", true);
+			m_spellRarityUiState.SetToUIStateExtra("R", p2: true);
 			break;
 		case Rarity.Rarity_SR:
-			m_spellRarityUiState.SetToUIStateExtra("SR", true);
+			m_spellRarityUiState.SetToUIStateExtra("SR", p2: true);
 			break;
 		case Rarity.Rarity_SSR:
-			m_spellRarityUiState.SetToUIStateExtra("SSR", true);
+			m_spellRarityUiState.SetToUIStateExtra("SSR", p2: true);
 			break;
 		}
 		m_spellImage.sprite = Singleton<LoaderManager>.Instance.GetResource(cardInfoConfig.RealIcon) as Sprite;

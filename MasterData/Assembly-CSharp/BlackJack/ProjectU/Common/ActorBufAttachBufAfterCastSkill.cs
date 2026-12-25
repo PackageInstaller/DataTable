@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufAttachBufAfterCastSkill : ActorBufAttachBuf
 {
-	private ContextState _0024bH;
+	private ContextState _0024BH;
 
 	protected override bool IsParallelAttach
 	{
@@ -18,36 +18,36 @@ public class ActorBufAttachBufAfterCastSkill : ActorBufAttachBuf
 		}
 	}
 
-	public ActorBufAttachBufAfterCastSkill(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAttachBufAfterCastSkill(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public override void _0024IkC(BattleActorChar _1)
+	public override void _0024glC(BattleActorChar p1)
 	{
-		base._0024IkC(_1);
-		_0024bH = ((m_confInfo.FuncParams.Count > 7 && m_confInfo.FuncParams.get_Item(7) > 0) ? _0024fk(_1._0024kgC()) : null);
+		base._0024glC(p1);
+		_0024BH = ((m_confInfo.FuncParams.Count > 7 && m_confInfo.FuncParams.get_Item(7) > 0) ? _0024fk(p1._0024ghC()) : null);
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
 		if (!_0024Ek())
 		{
-			return base._0024jkC();
+			return base._0024GlC();
 		}
 		return false;
 	}
 
-	protected override bool _0024QkC()
+	protected override bool _0024olC()
 	{
 		if (!_0024Ek())
 		{
-			return base._0024QkC();
+			return base._0024olC();
 		}
 		return false;
 	}
 
-	protected override bool _0024OkC()
+	protected override bool _0024mlC()
 	{
 		if (m_confInfo.FuncParams.Count > 5)
 		{
@@ -58,18 +58,18 @@ public class ActorBufAttachBufAfterCastSkill : ActorBufAttachBuf
 
 	private bool _0024Ek()
 	{
-		if (_0024bH != null)
+		if (_0024BH != null)
 		{
-			return _0024bH == _0024fk(m_owner._0024kgC());
+			return _0024BH == _0024fk(m_owner._0024ghC());
 		}
 		return false;
 	}
 
-	private static ContextState _0024fk(FightCtx _1)
+	private static ContextState _0024fk(FightCtx p1)
 	{
-		foreach (ContextState item in _1.ContextStateStack)
+		foreach (ContextState item in p1.ContextStateStack)
 		{
-			if (item.TriggeredSkill != null && item.TriggeredSkill._0024DCA())
+			if (item.TriggeredSkill != null && item.TriggeredSkill._0024ICA())
 			{
 				return item;
 			}

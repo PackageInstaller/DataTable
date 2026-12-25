@@ -23,17 +23,17 @@ public class SBSectExtraAchievementUIController : UIControllerBase
 		if ((bool)m_achievementRoot && (bool)m_achievementProto)
 		{
 			m_attackAchieveItemPool.Setup(m_achievementProto, m_achievementRoot);
-			m_achievementProto.SetActiveSafely(_1: false);
+			m_achievementProto.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void UpdateExtraAchievement(SBSectCityDefenceInfo _1)
+	public void UpdateExtraAchievement(SBSectCityDefenceInfo p1)
 	{
 		m_attackAchieveItemPool.Deactive();
-		ConfigDataSelfBuildSectCityInfo configDataSelfBuildSectCityInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectCityInfo(_1.Id);
+		ConfigDataSelfBuildSectCityInfo configDataSelfBuildSectCityInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectCityInfo(p1.Id);
 		if (configDataSelfBuildSectCityInfo == null)
 		{
-			Debug.LogError("cityCfg == null:" + _1.Id);
+			Debug.LogError("cityCfg == null:" + p1.Id);
 			return;
 		}
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataSelfBuildSectCityInfo.BattleSceneId);
@@ -42,7 +42,7 @@ public class SBSectExtraAchievementUIController : UIControllerBase
 			Debug.LogError("battleSceneCfg == null:" + configDataSelfBuildSectCityInfo.BattleSceneId);
 			return;
 		}
-		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
+		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ife();
 		foreach (int battleAchievementId in configDataBattleSceneInfo.BattleAchievementIds)
 		{
 			ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(battleAchievementId);
@@ -51,12 +51,12 @@ public class SBSectExtraAchievementUIController : UIControllerBase
 				Debug.LogError("achieveCfg == null:" + battleAchievementId);
 				continue;
 			}
-			bool flag = false;
-			if (sBSectChallengeInfo != null && sBSectChallengeInfo.CityChallengeInfos.TryGetValue(_1.Id, out var value))
+			bool p2 = false;
+			if (sBSectChallengeInfo != null && sBSectChallengeInfo.CityChallengeInfos.TryGetValue(p1.Id, out var value))
 			{
-				flag = value.GainAchievements.Contains(battleAchievementId);
+				p2 = value.GainAchievements.Contains(battleAchievementId);
 			}
-			m_attackAchieveItemPool.Allocate().SetInfo(configDataBattleAchievementInfo.Desc, flag);
+			m_attackAchieveItemPool.Allocate().SetInfo(configDataBattleAchievementInfo.Desc, p2);
 		}
 	}
 }

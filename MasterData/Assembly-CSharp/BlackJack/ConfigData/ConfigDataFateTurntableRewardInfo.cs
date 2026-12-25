@@ -112,15 +112,15 @@ public sealed class ConfigDataFateTurntableRewardInfo : IMessage<ConfigDataFateT
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFateTurntableRewardInfo(ConfigDataFateTurntableRewardInfo _1)
+	public ConfigDataFateTurntableRewardInfo(ConfigDataFateTurntableRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Title_ = _1.Title_;
-		Reward_ = _1.Reward_;
-		AccLotteryTimes_ = _1.AccLotteryTimes_;
-		Weight_ = _1.Weight_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Title_ = p1.Title_;
+		Reward_ = p1.Reward_;
+		AccLotteryTimes_ = p1.AccLotteryTimes_;
+		Weight_ = p1.Weight_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ConfigDataFateTurntableRewardInfo : IMessage<ConfigDataFateT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFateTurntableRewardInfo);
+		return Equals(p1 as ConfigDataFateTurntableRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFateTurntableRewardInfo _1)
+	public bool Equals(ConfigDataFateTurntableRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Title != _1.Title)
+		if (Title != p1.Title)
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (AccLotteryTimes != _1.AccLotteryTimes)
+		if (AccLotteryTimes != p1.AccLotteryTimes)
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ConfigDataFateTurntableRewardInfo : IMessage<ConfigDataFateT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Title.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Title);
+			p1.WriteRawTag(26);
+			p1.WriteString(Title);
 		}
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Reward);
 		}
 		if (AccLotteryTimes != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(AccLotteryTimes);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(AccLotteryTimes);
 		}
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Weight);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ConfigDataFateTurntableRewardInfo : IMessage<ConfigDataFateT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFateTurntableRewardInfo _1)
+	public void MergeFrom(ConfigDataFateTurntableRewardInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Title.Length != 0)
+			if (p1.Title.Length != 0)
 			{
-				Title = _1.Title;
+				Title = p1.Title;
 			}
-			if (_1.Reward != 0)
+			if (p1.Reward != 0)
 			{
-				Reward = _1.Reward;
+				Reward = p1.Reward;
 			}
-			if (_1.AccLotteryTimes != 0)
+			if (p1.AccLotteryTimes != 0)
 			{
-				AccLotteryTimes = _1.AccLotteryTimes;
+				AccLotteryTimes = p1.AccLotteryTimes;
 			}
-			if (_1.Weight != 0)
+			if (p1.Weight != 0)
 			{
-				Weight = _1.Weight;
+				Weight = p1.Weight;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Title = string.Intern(_1.ReadString());
+				Title = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 40u:
-				AccLotteryTimes = _1.ReadInt32();
+				AccLotteryTimes = p1.ReadInt32();
 				break;
 			case 48u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			}
 		}

@@ -6,7 +6,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class StarCrystalGetUITask(string _1) : UITask(typeof(StarCrystalGetUITask).Name)
+public sealed class StarCrystalGetUITask(string p1) : UITask(typeof(StarCrystalGetUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -37,11 +37,11 @@ public sealed class StarCrystalGetUITask(string _1) : UITask(typeof(StarCrystalG
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static StarCrystalGetUITask StartUITask(UIIntent _1, StarCrystalSlotType _1)
+	public static StarCrystalGetUITask StartUITask(UIIntent p1, StarCrystalSlotType p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(StarCrystalGetUITask).Name);
-		uIIntentReturnable.SetParam("StarCrystalSlotType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is StarCrystalGetUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(StarCrystalGetUITask).Name);
+		uIIntentReturnable.SetParam("StarCrystalSlotType", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is StarCrystalGetUITask result))
 		{
 			Debug.LogError("start StarCrystalGetUITask error! ");
 			return null;
@@ -49,10 +49,10 @@ public sealed class StarCrystalGetUITask(string _1) : UITask(typeof(StarCrystalG
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -65,10 +65,10 @@ public sealed class StarCrystalGetUITask(string _1) : UITask(typeof(StarCrystalG
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -119,9 +119,9 @@ public sealed class StarCrystalGetUITask(string _1) : UITask(typeof(StarCrystalG
 		_ = m_mainCtrl != null;
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			ReturnPrevUITask();
@@ -141,11 +141,11 @@ public sealed class StarCrystalGetUITask(string _1) : UITask(typeof(StarCrystalG
 	{
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_slotType = _1.GetStructParam<StarCrystalSlotType>("StarCrystalSlotType");
+			m_slotType = p1.GetStructParam<StarCrystalSlotType>("StarCrystalSlotType");
 		}
 	}
 }

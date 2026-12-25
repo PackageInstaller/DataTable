@@ -20,9 +20,9 @@ public class BattleSingleStrategyUIController : UIControllerBase
 		m_strategyDesc.OnLinkClick.AddListener(OnContentLinkTextClick);
 	}
 
-	public void FillInfo(int _1)
+	public void FillInfo(int p1)
 	{
-		ConfigDataStrategyContent configDataStrategyContent = ConfigDataLoader.Instance.GetConfigDataStrategyContent(_1);
+		ConfigDataStrategyContent configDataStrategyContent = ConfigDataLoader.Instance.GetConfigDataStrategyContent(p1);
 		if (configDataStrategyContent == null)
 		{
 			m_strategyTitle.SetTextSafely(string.Empty);
@@ -35,8 +35,8 @@ public class BattleSingleStrategyUIController : UIControllerBase
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		UIUtility.OnContentLinkTextClick(_1, _1, m_strategyDesc.gameObject);
+		UIUtility.OnContentLinkTextClick(p1, p2, m_strategyDesc.gameObject);
 	}
 }

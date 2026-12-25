@@ -9,17 +9,17 @@ public class BuddhaLevelGroupInfo
 
 	public ConfigDataBuddhaLevelGroupInfo Config;
 
-	private readonly int _0024ybA;
+	private readonly int _0024qBA;
 
-	public int Id => _0024ybA;
+	public int Id => _0024qBA;
 
-	public BuddhaLevelGroupInfo(int _1)
+	public BuddhaLevelGroupInfo(int p1)
 	{
-		_0024ybA = _1;
-		Config = ConfigDataLoader.Instance.GetConfigDataBuddhaLevelGroupInfo(_1);
+		_0024qBA = p1;
+		Config = ConfigDataLoader.Instance.GetConfigDataBuddhaLevelGroupInfo(p1);
 	}
 
-	public int _0024cFb()
+	public int _0024igb()
 	{
 		int num = 0;
 		foreach (KeyValuePair<int, BuddhaLevelInfo> levelId2Info in LevelId2Infos)
@@ -32,7 +32,7 @@ public class BuddhaLevelGroupInfo
 		return num;
 	}
 
-	public int _0024CFb()
+	public int _0024Igb()
 	{
 		int num = 0;
 		foreach (KeyValuePair<int, BuddhaLevelInfo> levelId2Info in LevelId2Infos)

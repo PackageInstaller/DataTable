@@ -78,13 +78,13 @@ public sealed class ProKillEffectInfo : IMessage<ProKillEffectInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProKillEffectInfo(ProKillEffectInfo _1)
+	public ProKillEffectInfo(ProKillEffectInfo p1)
 		: this()
 	{
-		KillEffectId_ = _1.KillEffectId_;
-		KillCount_ = _1.KillCount_;
-		SlotCount_ = _1.SlotCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		KillEffectId_ = p1.KillEffectId_;
+		KillCount_ = p1.KillCount_;
+		SlotCount_ = p1.SlotCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProKillEffectInfo : IMessage<ProKillEffectInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProKillEffectInfo);
+		return Equals(p1 as ProKillEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProKillEffectInfo _1)
+	public bool Equals(ProKillEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (KillEffectId != _1.KillEffectId)
+		if (KillEffectId != p1.KillEffectId)
 		{
 			return false;
 		}
-		if (KillCount != _1.KillCount)
+		if (KillCount != p1.KillCount)
 		{
 			return false;
 		}
-		if (SlotCount != _1.SlotCount)
+		if (SlotCount != p1.SlotCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProKillEffectInfo : IMessage<ProKillEffectInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (KillEffectId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(KillEffectId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(KillEffectId);
 		}
 		if (KillCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(KillCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(KillCount);
 		}
 		if (SlotCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SlotCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SlotCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProKillEffectInfo : IMessage<ProKillEffectInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProKillEffectInfo _1)
+	public void MergeFrom(ProKillEffectInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.KillEffectId != 0)
+			if (p1.KillEffectId != 0)
 			{
-				KillEffectId = _1.KillEffectId;
+				KillEffectId = p1.KillEffectId;
 			}
-			if (_1.KillCount != 0)
+			if (p1.KillCount != 0)
 			{
-				KillCount = _1.KillCount;
+				KillCount = p1.KillCount;
 			}
-			if (_1.SlotCount != 0)
+			if (p1.SlotCount != 0)
 			{
-				SlotCount = _1.SlotCount;
+				SlotCount = p1.SlotCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				KillEffectId = _1.ReadInt32();
+				KillEffectId = p1.ReadInt32();
 				break;
 			case 16u:
-				KillCount = _1.ReadInt32();
+				KillCount = p1.ReadInt32();
 				break;
 			case 24u:
-				SlotCount = _1.ReadInt32();
+				SlotCount = p1.ReadInt32();
 				break;
 			}
 		}

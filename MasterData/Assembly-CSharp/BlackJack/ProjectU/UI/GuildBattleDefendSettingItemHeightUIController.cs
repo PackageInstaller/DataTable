@@ -31,15 +31,15 @@ public class GuildBattleDefendSettingItemHeightUIController : MonoBehaviour
 
 	private float CurHeight => LayoutElement.preferredHeight;
 
-	public void ExpendItem(bool _1, bool _1 = false, GameObject _1 = null, GameObject _1 = null)
+	public void ExpendItem(bool p1, bool p2 = false, GameObject p3 = null, GameObject p4 = null)
 	{
-		if (_1 != null)
+		if (p3 != null)
 		{
-			m_expendRect = _1.GetComponent<RectTransform>();
+			m_expendRect = p3.GetComponent<RectTransform>();
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
-			m_foldRect = _1.GetComponent<RectTransform>();
+			m_foldRect = p4.GetComponent<RectTransform>();
 		}
 		if (FoldSize > ExpendSize)
 		{
@@ -47,9 +47,9 @@ public class GuildBattleDefendSettingItemHeightUIController : MonoBehaviour
 			FoldSize = ExpendSize;
 			ExpendSize = foldSize;
 		}
-		m_targetSize = (_1 ? ExpendSize : FoldSize);
-		m_startSize = (_1 ? FoldSize : ExpendSize);
-		if (_1)
+		m_targetSize = (p1 ? ExpendSize : FoldSize);
+		m_startSize = (p1 ? FoldSize : ExpendSize);
+		if (p2)
 		{
 			m_isExpending = false;
 			SetItemHeight(m_targetSize);
@@ -61,17 +61,17 @@ public class GuildBattleDefendSettingItemHeightUIController : MonoBehaviour
 		}
 	}
 
-	private void SetItemHeight(float _1)
+	private void SetItemHeight(float p1)
 	{
-		Rect.SetHeight(_1);
-		LayoutElement.preferredHeight = _1;
+		Rect.SetHeight(p1);
+		LayoutElement.preferredHeight = p1;
 		if (m_expendRect != null)
 		{
-			m_expendRect.localScale = new Vector3(1f, _1 / m_expendRect.rect.height);
+			m_expendRect.localScale = new Vector3(1f, p1 / m_expendRect.rect.height);
 		}
 		if (m_foldRect != null)
 		{
-			m_foldRect.localScale = new Vector3(1f, _1 / m_foldRect.rect.height);
+			m_foldRect.localScale = new Vector3(1f, p1 / m_foldRect.rect.height);
 		}
 	}
 

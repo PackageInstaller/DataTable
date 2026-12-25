@@ -21,9 +21,9 @@ public class CharacterSlotParamSetting : MonoBehaviour
 		}
 	}
 
-	public List<AnimationBinder> FindAnimationBinder(string _1)
+	public List<AnimationBinder> FindAnimationBinder(string p1)
 	{
-		return AnimationBinders.FindAll((AnimationBinder animationBinder) => animationBinder.BindAnimation == _1);
+		return AnimationBinders.FindAll((AnimationBinder animationBinder) => animationBinder.BindAnimation == p1);
 	}
 
 	public void Update()
@@ -37,15 +37,15 @@ public class CharacterSlotParamSetting : MonoBehaviour
 		}
 	}
 
-	public int GetReplaceCharID(int _1)
+	public int GetReplaceCharID(int p1)
 	{
 		for (int i = 0; i < CharacterShowReplaces.Count; i++)
 		{
-			if (CharacterShowReplaces.get_Item(i).OriginChrID == _1)
+			if (CharacterShowReplaces.get_Item(i).OriginChrID == p1)
 			{
 				return CharacterShowReplaces.get_Item(i).ReplaceChrID;
 			}
 		}
-		return _1;
+		return p1;
 	}
 }

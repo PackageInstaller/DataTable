@@ -4,39 +4,39 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorCompStargazingPropertiesProvider : ActorCompPropertiesProvider
 {
-	private readonly CharacterStargazingPropertiesProvider _0024BK;
+	private readonly CharacterStargazingPropertiesProvider _0024cK;
 
-	private readonly CharacterBigStarStepPropertiesProvider _0024cK;
+	private readonly CharacterBigStarStepPropertiesProvider _0024CK;
 
-	public ActorCompStargazingPropertiesProvider(ICommonActorCompOwner _1, IEnumerable<CharacterStargazingStepInfo> _1, CharacterStargazingStepInfo _1, int _1)
-		: base(_1)
+	public ActorCompStargazingPropertiesProvider(ICommonActorCompOwner p1, IEnumerable<CharacterStargazingStepInfo> p2, CharacterStargazingStepInfo p3, int p4)
+		: base(p1)
 	{
-		int num = _1._0024SGd()._0024MIC();
-		_0024BK = new CharacterStargazingPropertiesProvider(num, _1);
-		_0024pV(_0024BK);
-		_0024cK = new CharacterBigStarStepPropertiesProvider(num, _1, _1);
-		_0024pV(_0024cK);
+		int p5 = p1._0024UHd()._0024IJC();
+		_0024cK = new CharacterStargazingPropertiesProvider(p5, p2);
+		_0024QV(_0024cK);
+		_0024CK = new CharacterBigStarStepPropertiesProvider(p5, p3, p4);
+		_0024QV(_0024CK);
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		_0024BK._0024Hbb();
-		_0024cK._0024MAb();
+		_0024cK._0024MBb();
+		_0024CK._0024Rbb();
 		return true;
 	}
 
-	public void _0024XV()
+	public void _0024zV()
 	{
-		_0024BK._0024ibb();
+		_0024cK._0024nBb();
 	}
 
-	public void _0024yV(int _1)
+	public void _0024ZV(int p1)
 	{
-		_0024cK._0024NAb(_1);
+		_0024CK._0024Sbb(p1);
 	}
 
-	public void _0024YV(CharacterStargazingStepInfo _1)
+	public void _0024aw(CharacterStargazingStepInfo p1)
 	{
-		_0024cK._0024nAb(_1);
+		_0024CK._0024sbb(p1);
 	}
 }

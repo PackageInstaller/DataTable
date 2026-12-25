@@ -44,9 +44,9 @@ public class EightDiagramInBattleTipUIController : UIControllerBase
 		m_assistItemList.Add(GameObjectUtility.AddControllerToGameObject<EightDiagramInBattleItemUI>(m_heroGroup3));
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -54,7 +54,7 @@ public class EightDiagramInBattleTipUIController : UIControllerBase
 	{
 		RefreshAssistLockEffectText();
 		ConfigDataEightDiagramEntryInfo curEntryInfo = EightDiagramUtils.GetCurEntryInfo();
-		int num = GameStaticVar.gamePlayer._0024IJd(0);
+		int num = GameStaticVar.gamePlayer._0024KKd(0);
 		for (int i = 0; i < 3; i++)
 		{
 			if (curEntryInfo.LevelList.get_Item(i) == num)
@@ -62,7 +62,7 @@ public class EightDiagramInBattleTipUIController : UIControllerBase
 				m_assistItemList.get_Item(i).RefreshUI(0);
 				continue;
 			}
-			EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024AVd(curEntryInfo.LevelList.get_Item(i));
+			EightDiagramFightRecord eightDiagramFightRecord = GameStaticVar.gamePlayer._0024CWd(curEntryInfo.LevelList.get_Item(i));
 			if (eightDiagramFightRecord == null)
 			{
 				m_assistItemList.get_Item(i).RefreshUI(0);
@@ -79,18 +79,18 @@ public class EightDiagramInBattleTipUIController : UIControllerBase
 		try
 		{
 			ConfigDataEightDiagramEntryInfo curEntryInfo = EightDiagramUtils.GetCurEntryInfo();
-			int num = GameStaticVar.gamePlayer._0024IJd(0);
-			int num2 = GameStaticVar.gamePlayer._0024BVd(num).Count((int num4) => num4 != 0);
-			if (num2 == 0)
+			int p = GameStaticVar.gamePlayer._0024KKd(0);
+			int num = GameStaticVar.gamePlayer._0024DWd(p).Count((int num3) => num3 != 0);
+			if (num == 0)
 			{
 				m_effectText.text = string.Empty;
-				m_effectText.SetActiveSafely(_1: false);
+				m_effectText.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				int num3 = curEntryInfo.AssistLockEffectValue.get_Item(num2 - 1);
-				m_effectText.SetActiveSafely(_1: true);
-				m_effectText.text = string.Format(StringTableId.StringTableId_EightDiagramAssistLockEffect.GetString(), num3.ToString());
+				int num2 = curEntryInfo.AssistLockEffectValue.get_Item(num - 1);
+				m_effectText.SetActiveSafely(p2: true);
+				m_effectText.text = string.Format(StringTableId.StringTableId_EightDiagramAssistLockEffect.GetString(), num2.ToString());
 			}
 		}
 		catch (Exception ex)

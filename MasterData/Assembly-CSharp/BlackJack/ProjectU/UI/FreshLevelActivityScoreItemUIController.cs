@@ -55,61 +55,61 @@ public class FreshLevelActivityScoreItemUIController : ScrollItemBaseUIControlle
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateView(int _1, int _1, Action<int, bool> _1)
+	public void UpdateView(int p1, int p2, Action<int, bool> p3)
 	{
-		EventOnClick = _1;
-		m_score = _1;
+		EventOnClick = p3;
+		m_score = p1;
 		ConfigDataNoviceLevelMissionRewardInfo configDataNoviceLevelMissionRewardInfo = ConfigDataLoader.Instance.GetConfigDataNoviceLevelMissionRewardInfo(m_score);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if (configDataNoviceLevelMissionRewardInfo != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			int _2 = 0;
-			bool flag = projectUPlayerContext.GamePlayer._0024oxD(_1, _1: true, out _2);
-			bool flag2 = _2 == 4617;
-			bool flag3 = projectUPlayerContext.GamePlayer._0024oxD(_1, _1: false, out _2);
-			bool flag4 = _2 == 4617;
-			bool flag5 = _2 == 4615;
-			m_txtScore.text = _1.ToString() ?? "";
-			m_lineDown.SetActiveSafely(_1 != 0);
+			int p4 = 0;
+			bool flag = projectUPlayerContext.GamePlayer._0024qyD(p1, p2: true, out p4);
+			bool flag2 = p4 == 4617;
+			bool flag3 = projectUPlayerContext.GamePlayer._0024qyD(p1, p2: false, out p4);
+			bool flag4 = p4 == 4617;
+			bool flag5 = p4 == 4615;
+			m_txtScore.text = p1.ToString() ?? "";
+			m_lineDown.SetActiveSafely(p2 != 0);
 			m_lineLeft.SetToUIStateExtra((flag | flag2) ? "Light" : "Normal");
 			m_lineRight.SetToUIStateExtra((flag | flag2) ? "Light" : "Normal");
 			m_centerCtrl.SetToUIStateExtra((flag | flag2) ? "Light" : "Normal");
-			float num = _1 - _1;
-			float num2 = projectUPlayerContext.GamePlayer._0024Eyd() - _1;
+			float num = p1 - p2;
+			float num2 = projectUPlayerContext.GamePlayer._0024Gzd() - p2;
 			m_lineDown.SetToUIStateExtra((num2 > 0f) ? "Light" : "Normal");
 			m_lineDown.transform.Find("ImageLight").GetComponent<Image>().fillAmount = num2 / num;
 			CommonUIStateController leftCtrl = m_leftCtrl;
-			string text;
+			string p5;
 			if (flag2)
 			{
-				text = "Gotten";
+				p5 = "Gotten";
 			}
 			else
 			{
-				text = (flag ? "CanGet" : "Normal");
+				p5 = (flag ? "CanGet" : "Normal");
 			}
-			leftCtrl.SetToUIStateExtra(text);
+			leftCtrl.SetToUIStateExtra(p5);
 			CommonUIStateController rightCtrl = m_rightCtrl;
-			string text2;
+			string p6;
 			if (flag4)
 			{
-				text2 = "Gotten";
+				p6 = "Gotten";
 			}
 			else if (flag3)
 			{
-				text2 = "CanGet";
+				p6 = "CanGet";
 			}
 			else
 			{
-				text2 = (flag5 ? "Lock" : "Normal");
+				p6 = (flag5 ? "Lock" : "Normal");
 			}
-			rightCtrl.SetToUIStateExtra(text2);
+			rightCtrl.SetToUIStateExtra(p6);
 			FreshLevelActivityUIController.UpdateItemIcon(m_leftItemDummy, configDataNoviceLevelMissionRewardInfo.FreeReward, m_temBagItems, OnLeftItemClick);
 			FreshLevelActivityUIController.UpdateItemIcon(m_rightItemDummy, configDataNoviceLevelMissionRewardInfo.ChargeReward, m_temBagItems, OnRightItemClick);
 		}
 	}
 
-	private void OnLeftItemClick(UIControllerBase _1)
+	private void OnLeftItemClick(UIControllerBase p1)
 	{
 		ConfigDataNoviceLevelMissionRewardInfo configDataNoviceLevelMissionRewardInfo = ConfigDataLoader.Instance.GetConfigDataNoviceLevelMissionRewardInfo(m_score);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
@@ -117,8 +117,8 @@ public class FreshLevelActivityScoreItemUIController : ScrollItemBaseUIControlle
 		{
 			return;
 		}
-		int _2 = 0;
-		if (projectUPlayerContext.GamePlayer._0024oxD(m_score, _1: true, out _2) && EventOnClick != null)
+		int p2 = 0;
+		if (projectUPlayerContext.GamePlayer._0024qyD(m_score, p2: true, out p2) && EventOnClick != null)
 		{
 			EventOnClick(m_score, arg2: true);
 			return;
@@ -131,7 +131,7 @@ public class FreshLevelActivityScoreItemUIController : ScrollItemBaseUIControlle
 		}
 	}
 
-	private void OnRightItemClick(UIControllerBase _1)
+	private void OnRightItemClick(UIControllerBase p1)
 	{
 		ConfigDataNoviceLevelMissionRewardInfo configDataNoviceLevelMissionRewardInfo = ConfigDataLoader.Instance.GetConfigDataNoviceLevelMissionRewardInfo(m_score);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
@@ -139,8 +139,8 @@ public class FreshLevelActivityScoreItemUIController : ScrollItemBaseUIControlle
 		{
 			return;
 		}
-		int _2 = 0;
-		if (projectUPlayerContext.GamePlayer._0024oxD(m_score, _1: false, out _2) && EventOnClick != null)
+		int p2 = 0;
+		if (projectUPlayerContext.GamePlayer._0024qyD(m_score, p2: false, out p2) && EventOnClick != null)
 		{
 			EventOnClick(m_score, arg2: false);
 			return;

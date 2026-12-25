@@ -17,6 +17,12 @@ public sealed class SimulationGameMainSpineUIController : UIControllerBase
 
 	private SimulationGameOperateInfo m_operateInfo;
 
+	private ConfigDataSimulationGameTuneTitleInfo m_tuneConfig;
+
+	private int m_nextWordVoiceIndex;
+
+	private bool m_isWordEnd;
+
 	private float m_playTotalTime;
 
 	private float m_duration;
@@ -24,6 +30,8 @@ public sealed class SimulationGameMainSpineUIController : UIControllerBase
 	private bool m_isVoiceEnd;
 
 	private bool m_isEnd;
+
+	private bool m_isPlaying;
 
 	private bool m_isSliderCb;
 
@@ -48,37 +56,39 @@ public sealed class SimulationGameMainSpineUIController : UIControllerBase
 		m_spineWrap.gameObject.SetActive(value: true);
 	}
 
-	public void ShowDialog(SimulationGameOperateInfo _1)
+	public void ShowDialog(SimulationGameOperateInfo p1)
 	{
-		m_operateInfo = _1;
-		int num = 2000;
-		if (_1.PlayedTuneTitleIds.Count > 0)
+		int p2 = 2000;
+		if (p1.PlayedTuneTitleIds.Count > 0)
 		{
-			num = SimulationGameUtility.GetPlayTuneId(_1.PlayedTuneTitleIds);
+			p2 = SimulationGameUtility.GetPlayTuneId(p1.PlayedTuneTitleIds);
 		}
-		ConfigDataSimulationGameTuneTitleInfo configDataSimulationGameTuneTitleInfo = ConfigDataLoader.Instance.GetConfigDataSimulationGameTuneTitleInfo(num);
+		ConfigDataSimulationGameTuneTitleInfo configDataSimulationGameTuneTitleInfo = ConfigDataLoader.Instance.GetConfigDataSimulationGameTuneTitleInfo(p2);
 		if (configDataSimulationGameTuneTitleInfo != null)
 		{
-			string word = configDataSimulationGameTuneTitleInfo.Word;
-			float num2 = configDataSimulationGameTuneTitleInfo.WordSpeed;
-			m_duration = configDataSimulationGameTuneTitleInfo.TotalTime;
-			m_playTotalTime = 0f;
-			m_isVoiceEnd = false;
-			m_isEnd = false;
-			m_isSliderCb = false;
-			SpineRandomPlayAni();
-			if (m_activeText != null && !string.IsNullOrEmpty(word))
-			{
-				m_textStateCtrl.SetToUIStateExtra("Show");
-				m_activeText.PlaySpeed(word, num2);
-				m_activeText.gameObject.SetActive(value: true);
-			}
-			AudioPlayUtility.PlaySpeechSound(configDataSimulationGameTuneTitleInfo.Voice, OnVoiceEnd);
+			ShowDialog(configDataSimulationGameTuneTitleInfo);
+			m_operateInfo = p1;
 		}
+	}
+
+	public void ShowDialog(ConfigDataSimulationGameTuneTitleInfo p1)
+	{
+		m_operateInfo = null;
+		m_isPlaying = true;
+		m_tuneConfig = p1;
+		m_nextWordVoiceIndex = 0;
+		m_duration = p1.TotalTime;
+		m_playTotalTime = 0f;
+		m_isVoiceEnd = false;
+		m_isEnd = false;
+		m_isSliderCb = false;
+		SpineRandomPlayAni();
+		PlayNextWordVoice();
 	}
 
 	public void Hide()
 	{
+		m_isPlaying = false;
 		if (m_spineWrap != null)
 		{
 			m_spineWrap.Stop(0.2f);
@@ -89,17 +99,21 @@ public sealed class SimulationGameMainSpineUIController : UIControllerBase
 			m_activeText.Finish();
 			m_activeText.gameObject.SetActive(value: false);
 		}
-		m_textStateCtrl.SetToUIStateExtra("Close", true);
+		m_textStateCtrl.SetToUIStateExtra("Close", p2: true);
 	}
 
-	public void OnUpdate(float _1)
+	public void OnUpdate(float p1)
 	{
-		if (m_isEnd || m_operateInfo == null)
+		if (m_isEnd || !m_isPlaying)
 		{
 			return;
 		}
-		m_playTotalTime += _1;
-		if (m_playTotalTime >= m_duration && m_isVoiceEnd)
+		m_playTotalTime += p1;
+		if (m_isWordEnd && m_isVoiceEnd && m_nextWordVoiceIndex < m_tuneConfig.WorldVoiceIds.Count)
+		{
+			PlayNextWordVoice();
+		}
+		if (m_playTotalTime >= m_duration && m_isWordEnd && m_isVoiceEnd && m_nextWordVoiceIndex >= m_tuneConfig.WorldVoiceIds.Count)
 		{
 			m_isEnd = true;
 			EventOnPerformanceEnd?.Invoke();
@@ -107,7 +121,7 @@ public sealed class SimulationGameMainSpineUIController : UIControllerBase
 		if (m_playTotalTime >= m_duration - 2f && !m_isSliderCb)
 		{
 			m_isSliderCb = true;
-			if (m_operateInfo.IncFamePoints > 0)
+			if (m_operateInfo != null && m_operateInfo.IncFamePoints > 0)
 			{
 				EventOnSliderChange?.Invoke();
 			}
@@ -129,6 +143,51 @@ public sealed class SimulationGameMainSpineUIController : UIControllerBase
 		m_spineWrap.InitSpine(m_spineCat);
 	}
 
+	private void PlayNextWordVoice()
+	{
+		m_isWordEnd = true;
+		m_isVoiceEnd = true;
+		if (m_activeText != null)
+		{
+			m_activeText.Finish();
+			m_activeText.gameObject.SetActive(value: false);
+		}
+		while (m_nextWordVoiceIndex < m_tuneConfig.WorldVoiceIds.Count)
+		{
+			ConfigDataSimulationGameTuneWorldVoiceInfo configDataSimulationGameTuneWorldVoiceInfo = ConfigDataLoader.Instance.GetConfigDataSimulationGameTuneWorldVoiceInfo(m_tuneConfig.WorldVoiceIds.get_Item(m_nextWordVoiceIndex++));
+			if (configDataSimulationGameTuneWorldVoiceInfo == null)
+			{
+				continue;
+			}
+			if (m_activeText != null && !string.IsNullOrEmpty(configDataSimulationGameTuneWorldVoiceInfo.Word))
+			{
+				m_textStateCtrl.SetToUIStateExtra("Show");
+				m_activeText.gameObject.SetActive(value: true);
+				m_activeText.PlaySpeed(configDataSimulationGameTuneWorldVoiceInfo.Word, m_tuneConfig.WordSpeed);
+				if (m_tuneConfig.WordSpeed > 0)
+				{
+					m_isWordEnd = false;
+					m_activeText.m_actionOnFinish = OnWordEnd;
+				}
+				else
+				{
+					m_activeText.Finish();
+				}
+			}
+			m_isVoiceEnd = false;
+			if (string.IsNullOrEmpty(configDataSimulationGameTuneWorldVoiceInfo.Voice) || AudioPlayUtility.PlaySpeechSound(configDataSimulationGameTuneWorldVoiceInfo.Voice, OnVoiceEnd) == 0)
+			{
+				m_isVoiceEnd = true;
+			}
+			break;
+		}
+	}
+
+	private void OnWordEnd()
+	{
+		m_isWordEnd = true;
+	}
+
 	private void OnVoiceEnd()
 	{
 		m_isVoiceEnd = true;
@@ -148,7 +207,7 @@ public sealed class SimulationGameMainSpineUIController : UIControllerBase
 				m_canPlayAnimationNames.AddRange(m_totalAnimationNames);
 			}
 			int index = UnityEngine.Random.Range(0, m_canPlayAnimationNames.Count);
-			m_spineWrap.Play(m_canPlayAnimationNames.get_Item(index), 0.2f, _1: false, OnAnimationEnd);
+			m_spineWrap.Play(m_canPlayAnimationNames.get_Item(index), 0.2f, p3: false, OnAnimationEnd);
 			m_canPlayAnimationNames.RemoveAt(index);
 		}
 	}

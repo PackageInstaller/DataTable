@@ -14,7 +14,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
+public class JiuRuProUITask(string p1) : UITask(typeof(JiuRuProUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -104,26 +104,26 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 		}
 	};
 
-	private string AffixIndexKey => m_playerContext.GamePlayer._0024ojD() + "_affixIndex";
+	private string AffixIndexKey => m_playerContext.GamePlayer._0024qkD() + "_affixIndex";
 
 	protected override LayerDesc[] LayerDescArray => m_layerDescArray;
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static JiuRuProUITask StartUITask(UIIntent _1, bool _1 = false, bool _1 = false, int _1 = 0)
+	public static JiuRuProUITask StartUITask(UIIntent p1, bool p2 = false, bool p3 = false, int p4 = 0)
 	{
-		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024sce();
+		JiuRuProEntryInfo jiuRuProEntryInfo = GameStaticVar.gamePlayer._0024ude();
 		if (!JiuRuProUtility.IsJiuRuProOpen() || jiuRuProEntryInfo == null)
 		{
 			Debug.LogError("JiuRuProUITask.StartUITask JiuRuProUITask is not running");
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(JiuRuProUITask).Name);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(JiuRuProUITask).Name);
 		uIIntentReturnable.SetParam(ParamKey_EntryId, jiuRuProEntryInfo.EntryId);
-		uIIntentReturnable.SetParam("IsWin", _1);
-		uIIntentReturnable.SetParam("FromLastBattle", _1);
-		uIIntentReturnable.SetParam("FromBattleLevelId", _1);
-		JiuRuProUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as JiuRuProUITask;
+		uIIntentReturnable.SetParam("IsWin", p3);
+		uIIntentReturnable.SetParam("FromLastBattle", p2);
+		uIIntentReturnable.SetParam("FromBattleLevelId", p4);
+		JiuRuProUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as JiuRuProUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start JiuRuProUITask failed.");
@@ -132,25 +132,25 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -230,7 +230,7 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_entryInfo = GameStaticVar.gamePlayer._0024sce();
+			m_entryInfo = GameStaticVar.gamePlayer._0024ude();
 			m_levelCount = Mathf.Max(m_entryInfo.TopLevel + 3, 5);
 			m_curLevel = Mathf.Max(1, m_entryInfo.TopLevel);
 			m_chooseAffixIdList.Clear();
@@ -268,7 +268,7 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.m_canSelectLayer = false;
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 			{
 				RaiseNotify(UIManager.UITaskNotifyType.UpdateViewComplete, m_currPipeLineCtx.m_taskNotifyDesc);
 				m_mainCtrl.m_canSelectLayer = true;
@@ -287,10 +287,10 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 		base.OnTick();
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuProUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask((bool flag2) =>
 			{
@@ -302,22 +302,22 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuProUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_JiuRuPro);
 	}
 
-	private void OnSelectLayer(int _1)
+	private void OnSelectLayer(int p1)
 	{
-		if (_1 > Mathf.Max(1, m_entryInfo.TopLevel))
+		if (p1 > Mathf.Max(1, m_entryInfo.TopLevel))
 		{
-			_1 = Mathf.Max(1, m_entryInfo.TopLevel);
+			p1 = Mathf.Max(1, m_entryInfo.TopLevel);
 		}
-		if (m_curLevel != _1)
+		if (m_curLevel != p1)
 		{
 			Debug.Log("JiuRuProUITask.OnSelectLayer");
-			m_curLevel = _1;
+			m_curLevel = p1;
 			UpdateAffix();
 			StartUpdateView();
 		}
@@ -328,19 +328,19 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 		m_mainCtrl.ShowLayerMoveAni(m_curLevel);
 	}
 
-	private void OnAffixItemClick(int _1, int _1)
+	private void OnAffixItemClick(int p1, int p2)
 	{
 		Debug.Log("JiuRuProUITask.OnAffixItemClick");
-		if (m_selectAffixId != _1)
+		if (m_selectAffixId != p1)
 		{
-			m_selectAffixId = _1;
-			PlayerPrefs.SetInt(AffixIndexKey, _1);
+			m_selectAffixId = p1;
+			PlayerPrefs.SetInt(AffixIndexKey, p2);
 			PlayerPrefs.Save();
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnAffixUseButtonClick(UIControllerBase _1)
+	private void OnAffixUseButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuProUITask.OnAffixUseButtonClick");
 		if (m_chooseAffixIdList.Contains(m_selectAffixId))
@@ -361,7 +361,7 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 		StartUpdateView();
 	}
 
-	private void OnFightButtonClick(UIControllerBase _1)
+	private void OnFightButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuProUITask.OnFightButtonClick");
 		int activityId = GetActivityId();
@@ -384,9 +384,9 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 		}
 	}
 
-	private void SendFightNetTask(int _1)
+	private void SendFightNetTask(int p1)
 	{
-		JiuRuProBattleStartNetTask jiuRuProBattleStartNetTask = new JiuRuProBattleStartNetTask(_1, m_curLevel, m_chooseAffixIdList);
+		JiuRuProBattleStartNetTask jiuRuProBattleStartNetTask = new JiuRuProBattleStartNetTask(p1, m_curLevel, m_chooseAffixIdList);
 		jiuRuProBattleStartNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is JiuRuProBattleStartNetTask jiuRuProBattleStartNetTask2)
@@ -405,7 +405,7 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 		jiuRuProBattleStartNetTask.Start();
 	}
 
-	private void OnMissionButtonClick(UIControllerBase _1)
+	private void OnMissionButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuProUITask.OnMissionButtonClick");
 		if (GetActivityId() == 0)
@@ -418,7 +418,7 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 		}
 	}
 
-	private void OnRankButtonClick(UIControllerBase _1)
+	private void OnRankButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuProUITask.OnRankButtonClick");
 		JiuRuProRankUITask.StartUITask(m_currIntent, RankingListType.RankingListType_JiuRuProScore, m_entryId, null, null, () =>
@@ -428,13 +428,13 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 		});
 	}
 
-	private void OnBookButtonClick(UIControllerBase _1)
+	private void OnBookButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuProUITask.OnBookButtonClick");
 		JiuRuProCollectionUITask.StartUITask();
 	}
 
-	private void OnEquipSeparatorButtonClick(UIControllerBase _1)
+	private void OnEquipSeparatorButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuProUITask.OnEquipSeparatorButtonClick");
 		if (GetActivityId() == 0)
@@ -451,10 +451,10 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 		});
 	}
 
-	private void OnChallengeUnlockCloseButtonClick(UIControllerBase _1)
+	private void OnChallengeUnlockCloseButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuProUITask.OnChallengeUnlockCloseButtonClick");
-		PlayUIProcess(m_challengeUnlockCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_challengeUnlockCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (m_layerArray[1].State == SceneLayerBase.LayerState.InStack)
 			{
@@ -464,10 +464,10 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 		});
 	}
 
-	private void OnDifficultyAdjustCloseButtonClick(UIControllerBase _1)
+	private void OnDifficultyAdjustCloseButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuProUITask.OnDifficultyAdjustCloseButtonClick");
-		PlayUIProcess(m_difficultyAdjustCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_difficultyAdjustCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (m_layerArray[2].State == SceneLayerBase.LayerState.InStack)
 			{
@@ -481,7 +481,7 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 	{
 		if (m_entryInfo == null)
 		{
-			m_entryInfo = GameStaticVar.gamePlayer._0024sce();
+			m_entryInfo = GameStaticVar.gamePlayer._0024ude();
 		}
 		return m_entryInfo.Config.GetLevelInfo(Mathf.Max(1, m_entryInfo.TopLevel)).GroupId == m_entryInfo.Config.InfinityGroupId;
 	}
@@ -529,7 +529,7 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 		{
 			SceneManager.Instance.PushLayer(m_layerArray[1]);
 		}
-		PlayUIProcess(m_challengeUnlockCtrl.GetShowOrCloseUIProcess(_1: true));
+		PlayUIProcess(m_challengeUnlockCtrl.GetShowOrCloseUIProcess(p1: true));
 	}
 
 	private void ShowDifficultyAdjust()
@@ -539,17 +539,17 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 			SceneManager.Instance.PushLayer(m_layerArray[2]);
 		}
 		m_difficultyAdjustCtrl.ShowPanel(m_entryInfo.BattleHeighLevel, m_entryInfo.TopLevel);
-		PlayUIProcess(m_difficultyAdjustCtrl.GetShowOrCloseUIProcess(_1: true));
+		PlayUIProcess(m_difficultyAdjustCtrl.GetShowOrCloseUIProcess(p1: true));
 	}
 
 	private int GetActivityId()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_JiuRuPro);
-		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024uIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_JiuRuPro);
+		if (iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024jke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			return 0;
 		}
-		return iLBOperationalActivityBase._0024pIe();
+		return iLBOperationalActivityBase._0024eke();
 	}
 
 	private void TryShowLayerUnlock()
@@ -559,9 +559,9 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 		m_mainCtrl.ShowLayerMoveAni(m_entryInfo.TopLevel);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 			if (uIIntentCustom.GetStructParam<bool>("FromLastBattle"))
@@ -586,19 +586,19 @@ public class JiuRuProUITask(string _1) : UITask(typeof(JiuRuProUITask).Name)
 		m_playerContext.EventOnMissionCompletedConfirmAck -= OnMissionComp;
 	}
 
-	private void OnMissionComp(int _1, ILBGamePlayerProcessingMissionBase _1, List<BagItem> _1, List<BagItem> _1, int _1)
+	private void OnMissionComp(int p1, ILBGamePlayerProcessingMissionBase p2, List<BagItem> p3, List<BagItem> p4, int p5)
 	{
 		JiuRuProUtility.UpdateRedPoint();
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 
 	private void HandleUIAudio()

@@ -171,7 +171,11 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 
 	private int OutBattleBossId_;
 
-	public const int NameStrKeyFieldNumber = 37;
+	public const int PopularityRewardMailTemplateIdFieldNumber = 37;
+
+	private int PopularityRewardMailTemplateId_;
+
+	public const int NameStrKeyFieldNumber = 38;
 
 	private string NameStrKey_ = "";
 
@@ -564,6 +568,19 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 	}
 
 	[DebuggerNonUserCode]
+	public int PopularityRewardMailTemplateId
+	{
+		get
+		{
+			return PopularityRewardMailTemplateId_;
+		}
+		set
+		{
+			PopularityRewardMailTemplateId_ = value;
+		}
+	}
+
+	[DebuggerNonUserCode]
 	public string NameStrKey
 	{
 		get
@@ -576,14 +593,14 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	public bool IsOldWorld()
 	{
 		return GameModeType == BotGameGameModeType.BotGameGameModeType_OldWorld;
 	}
 
-	public bool IsCharAllowed(int _1)
+	public bool IsCharAllowed(int p1)
 	{
 		if (GameModeType != BotGameGameModeType.BotGameGameModeType_OldWorld)
 		{
@@ -593,7 +610,7 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 		{
 			return false;
 		}
-		return AllowedCharIds.Contains(_1);
+		return AllowedCharIds.Contains(p1);
 	}
 
 	public BattleType GetBotGameBattleType()
@@ -614,11 +631,11 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 		return BattleType.BattleType_BotGameRewardOldWorld;
 	}
 
-	public BotBattleRewardInfo GetBattleRewardByScore(int _1)
+	public BotBattleRewardInfo GetBattleRewardByScore(int p1)
 	{
 		foreach (BotBattleRewardInfo item in BattleRewardInfo)
 		{
-			if (item.Score == _1)
+			if (item.Score == p1)
 			{
 				return item;
 			}
@@ -642,46 +659,47 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBotGameEntryInfo(ConfigDataBotGameEntryInfo _1)
+	public ConfigDataBotGameEntryInfo(ConfigDataBotGameEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		DisplaySeasonId_ = _1.DisplaySeasonId_;
-		GameModeType_ = _1.GameModeType_;
-		StartTime_ = _1.StartTime_;
-		StartExchangeTime_ = _1.StartExchangeTime_;
-		EndTime_ = _1.EndTime_;
-		BotPointId_ = _1.BotPointId_;
-		InitBotPoints_ = _1.InitBotPoints_;
-		DemoLevelID_ = _1.DemoLevelID_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		RewardBattleSceneId_ = _1.RewardBattleSceneId_;
-		ScoreCalc_ = _1.ScoreCalc_;
-		BattleRewardInfo_ = _1.BattleRewardInfo_.Clone();
-		MatchStageDays_ = _1.MatchStageDays_;
-		JoinConditions_ = _1.JoinConditions_.Clone();
-		AttackFomationNum_ = _1.AttackFomationNum_;
-		JoinModes_ = _1.JoinModes_.Clone();
-		MissionIds_ = _1.MissionIds_.Clone();
-		BattleStageDays_ = _1.BattleStageDays_;
-		BattleMissionIds_ = _1.BattleMissionIds_.Clone();
-		BotDistributeGroupId_ = _1.BotDistributeGroupId_;
-		RankRewardGroupId_ = _1.RankRewardGroupId_;
-		DistributeType_ = _1.DistributeType_;
-		ESType_ = _1.ESType_;
-		BossId_ = _1.BossId_;
-		TianDiJourneyZhanJiResPath_ = _1.TianDiJourneyZhanJiResPath_;
-		TianDiJourneyFenJinResPath_ = _1.TianDiJourneyFenJinResPath_;
-		BossIconPath_ = _1.BossIconPath_;
-		KillEffectId_ = _1.KillEffectId_;
-		ResidentRewardInfo_ = _1.ResidentRewardInfo_.Clone();
-		AllowedCharIds_ = _1.AllowedCharIds_.Clone();
-		BattleFaBaoIds_ = _1.BattleFaBaoIds_.Clone();
-		BattleFaBaoRuleId_ = _1.BattleFaBaoRuleId_;
-		BattleFaBaoCarryId_ = _1.BattleFaBaoCarryId_;
-		OutBattleBossId_ = _1.OutBattleBossId_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		DisplaySeasonId_ = p1.DisplaySeasonId_;
+		GameModeType_ = p1.GameModeType_;
+		StartTime_ = p1.StartTime_;
+		StartExchangeTime_ = p1.StartExchangeTime_;
+		EndTime_ = p1.EndTime_;
+		BotPointId_ = p1.BotPointId_;
+		InitBotPoints_ = p1.InitBotPoints_;
+		DemoLevelID_ = p1.DemoLevelID_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		RewardBattleSceneId_ = p1.RewardBattleSceneId_;
+		ScoreCalc_ = p1.ScoreCalc_;
+		BattleRewardInfo_ = p1.BattleRewardInfo_.Clone();
+		MatchStageDays_ = p1.MatchStageDays_;
+		JoinConditions_ = p1.JoinConditions_.Clone();
+		AttackFomationNum_ = p1.AttackFomationNum_;
+		JoinModes_ = p1.JoinModes_.Clone();
+		MissionIds_ = p1.MissionIds_.Clone();
+		BattleStageDays_ = p1.BattleStageDays_;
+		BattleMissionIds_ = p1.BattleMissionIds_.Clone();
+		BotDistributeGroupId_ = p1.BotDistributeGroupId_;
+		RankRewardGroupId_ = p1.RankRewardGroupId_;
+		DistributeType_ = p1.DistributeType_;
+		ESType_ = p1.ESType_;
+		BossId_ = p1.BossId_;
+		TianDiJourneyZhanJiResPath_ = p1.TianDiJourneyZhanJiResPath_;
+		TianDiJourneyFenJinResPath_ = p1.TianDiJourneyFenJinResPath_;
+		BossIconPath_ = p1.BossIconPath_;
+		KillEffectId_ = p1.KillEffectId_;
+		ResidentRewardInfo_ = p1.ResidentRewardInfo_.Clone();
+		AllowedCharIds_ = p1.AllowedCharIds_.Clone();
+		BattleFaBaoIds_ = p1.BattleFaBaoIds_.Clone();
+		BattleFaBaoRuleId_ = p1.BattleFaBaoRuleId_;
+		BattleFaBaoCarryId_ = p1.BattleFaBaoCarryId_;
+		OutBattleBossId_ = p1.OutBattleBossId_;
+		PopularityRewardMailTemplateId_ = p1.PopularityRewardMailTemplateId_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -691,167 +709,171 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBotGameEntryInfo);
+		return Equals(p1 as ConfigDataBotGameEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBotGameEntryInfo _1)
+	public bool Equals(ConfigDataBotGameEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (DisplaySeasonId != _1.DisplaySeasonId)
+		if (DisplaySeasonId != p1.DisplaySeasonId)
 		{
 			return false;
 		}
-		if (GameModeType != _1.GameModeType)
+		if (GameModeType != p1.GameModeType)
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (StartExchangeTime != _1.StartExchangeTime)
+		if (StartExchangeTime != p1.StartExchangeTime)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		if (BotPointId != _1.BotPointId)
+		if (BotPointId != p1.BotPointId)
 		{
 			return false;
 		}
-		if (InitBotPoints != _1.InitBotPoints)
+		if (InitBotPoints != p1.InitBotPoints)
 		{
 			return false;
 		}
-		if (DemoLevelID != _1.DemoLevelID)
+		if (DemoLevelID != p1.DemoLevelID)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (RewardBattleSceneId != _1.RewardBattleSceneId)
+		if (RewardBattleSceneId != p1.RewardBattleSceneId)
 		{
 			return false;
 		}
-		if (ScoreCalc != _1.ScoreCalc)
+		if (ScoreCalc != p1.ScoreCalc)
 		{
 			return false;
 		}
-		if (!BattleRewardInfo_.Equals(_1.BattleRewardInfo_))
+		if (!BattleRewardInfo_.Equals(p1.BattleRewardInfo_))
 		{
 			return false;
 		}
-		if (MatchStageDays != _1.MatchStageDays)
+		if (MatchStageDays != p1.MatchStageDays)
 		{
 			return false;
 		}
-		if (!JoinConditions_.Equals(_1.JoinConditions_))
+		if (!JoinConditions_.Equals(p1.JoinConditions_))
 		{
 			return false;
 		}
-		if (AttackFomationNum != _1.AttackFomationNum)
+		if (AttackFomationNum != p1.AttackFomationNum)
 		{
 			return false;
 		}
-		if (!JoinModes_.Equals(_1.JoinModes_))
+		if (!JoinModes_.Equals(p1.JoinModes_))
 		{
 			return false;
 		}
-		if (!MissionIds_.Equals(_1.MissionIds_))
+		if (!MissionIds_.Equals(p1.MissionIds_))
 		{
 			return false;
 		}
-		if (BattleStageDays != _1.BattleStageDays)
+		if (BattleStageDays != p1.BattleStageDays)
 		{
 			return false;
 		}
-		if (!BattleMissionIds_.Equals(_1.BattleMissionIds_))
+		if (!BattleMissionIds_.Equals(p1.BattleMissionIds_))
 		{
 			return false;
 		}
-		if (BotDistributeGroupId != _1.BotDistributeGroupId)
+		if (BotDistributeGroupId != p1.BotDistributeGroupId)
 		{
 			return false;
 		}
-		if (RankRewardGroupId != _1.RankRewardGroupId)
+		if (RankRewardGroupId != p1.RankRewardGroupId)
 		{
 			return false;
 		}
-		if (DistributeType != _1.DistributeType)
+		if (DistributeType != p1.DistributeType)
 		{
 			return false;
 		}
-		if (ESType != _1.ESType)
+		if (ESType != p1.ESType)
 		{
 			return false;
 		}
-		if (BossId != _1.BossId)
+		if (BossId != p1.BossId)
 		{
 			return false;
 		}
-		if (TianDiJourneyZhanJiResPath != _1.TianDiJourneyZhanJiResPath)
+		if (TianDiJourneyZhanJiResPath != p1.TianDiJourneyZhanJiResPath)
 		{
 			return false;
 		}
-		if (TianDiJourneyFenJinResPath != _1.TianDiJourneyFenJinResPath)
+		if (TianDiJourneyFenJinResPath != p1.TianDiJourneyFenJinResPath)
 		{
 			return false;
 		}
-		if (BossIconPath != _1.BossIconPath)
+		if (BossIconPath != p1.BossIconPath)
 		{
 			return false;
 		}
-		if (KillEffectId != _1.KillEffectId)
+		if (KillEffectId != p1.KillEffectId)
 		{
 			return false;
 		}
-		if (!ResidentRewardInfo_.Equals(_1.ResidentRewardInfo_))
+		if (!ResidentRewardInfo_.Equals(p1.ResidentRewardInfo_))
 		{
 			return false;
 		}
-		if (!AllowedCharIds_.Equals(_1.AllowedCharIds_))
+		if (!AllowedCharIds_.Equals(p1.AllowedCharIds_))
 		{
 			return false;
 		}
-		if (!BattleFaBaoIds_.Equals(_1.BattleFaBaoIds_))
+		if (!BattleFaBaoIds_.Equals(p1.BattleFaBaoIds_))
 		{
 			return false;
 		}
-		if (BattleFaBaoRuleId != _1.BattleFaBaoRuleId)
+		if (BattleFaBaoRuleId != p1.BattleFaBaoRuleId)
 		{
 			return false;
 		}
-		if (BattleFaBaoCarryId != _1.BattleFaBaoCarryId)
+		if (BattleFaBaoCarryId != p1.BattleFaBaoCarryId)
 		{
 			return false;
 		}
-		if (OutBattleBossId != _1.OutBattleBossId)
+		if (OutBattleBossId != p1.OutBattleBossId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (PopularityRewardMailTemplateId != p1.PopularityRewardMailTemplateId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		if (NameStrKey != p1.NameStrKey)
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -974,6 +996,10 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 		{
 			num ^= OutBattleBossId.GetHashCode();
 		}
+		if (PopularityRewardMailTemplateId != 0)
+		{
+			num ^= PopularityRewardMailTemplateId.GetHashCode();
+		}
 		if (NameStrKey.Length != 0)
 		{
 			num ^= NameStrKey.GetHashCode();
@@ -992,159 +1018,164 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (DisplaySeasonId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(DisplaySeasonId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(DisplaySeasonId);
 		}
 		if (GameModeType != BotGameGameModeType.BotGameGameModeType_Normal)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)GameModeType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)GameModeType);
 		}
 		if (StartTime.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(StartTime);
+			p1.WriteRawTag(42);
+			p1.WriteString(StartTime);
 		}
 		if (StartExchangeTime.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(StartExchangeTime);
+			p1.WriteRawTag(50);
+			p1.WriteString(StartExchangeTime);
 		}
 		if (EndTime.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(EndTime);
+			p1.WriteRawTag(58);
+			p1.WriteString(EndTime);
 		}
 		if (BotPointId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BotPointId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BotPointId);
 		}
 		if (InitBotPoints != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(InitBotPoints);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(InitBotPoints);
 		}
 		if (DemoLevelID != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(DemoLevelID);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(DemoLevelID);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (RewardBattleSceneId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(RewardBattleSceneId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(RewardBattleSceneId);
 		}
 		if (ScoreCalc != BotGameBattleScoreFunType.BotGameBattleScoreFunType_Default)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteEnum((int)ScoreCalc);
+			p1.WriteRawTag(104);
+			p1.WriteEnum((int)ScoreCalc);
 		}
-		BattleRewardInfo_.WriteTo(_1, _repeated_BattleRewardInfo_codec);
+		BattleRewardInfo_.WriteTo(p1, _repeated_BattleRewardInfo_codec);
 		if (MatchStageDays != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(MatchStageDays);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(MatchStageDays);
 		}
-		JoinConditions_.WriteTo(_1, _repeated_JoinConditions_codec);
+		JoinConditions_.WriteTo(p1, _repeated_JoinConditions_codec);
 		if (AttackFomationNum != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(AttackFomationNum);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(AttackFomationNum);
 		}
-		JoinModes_.WriteTo(_1, _repeated_JoinModes_codec);
-		MissionIds_.WriteTo(_1, _repeated_MissionIds_codec);
+		JoinModes_.WriteTo(p1, _repeated_JoinModes_codec);
+		MissionIds_.WriteTo(p1, _repeated_MissionIds_codec);
 		if (BattleStageDays != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(BattleStageDays);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(BattleStageDays);
 		}
-		BattleMissionIds_.WriteTo(_1, _repeated_BattleMissionIds_codec);
+		BattleMissionIds_.WriteTo(p1, _repeated_BattleMissionIds_codec);
 		if (BotDistributeGroupId != 0)
 		{
-			_1.WriteRawTag(176, 1);
-			_1.WriteInt32(BotDistributeGroupId);
+			p1.WriteRawTag(176, 1);
+			p1.WriteInt32(BotDistributeGroupId);
 		}
 		if (RankRewardGroupId != 0)
 		{
-			_1.WriteRawTag(184, 1);
-			_1.WriteInt32(RankRewardGroupId);
+			p1.WriteRawTag(184, 1);
+			p1.WriteInt32(RankRewardGroupId);
 		}
 		if (DistributeType != 0)
 		{
-			_1.WriteRawTag(192, 1);
-			_1.WriteInt32(DistributeType);
+			p1.WriteRawTag(192, 1);
+			p1.WriteInt32(DistributeType);
 		}
 		if (ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			_1.WriteRawTag(200, 1);
-			_1.WriteEnum((int)ESType);
+			p1.WriteRawTag(200, 1);
+			p1.WriteEnum((int)ESType);
 		}
 		if (BossId != 0)
 		{
-			_1.WriteRawTag(208, 1);
-			_1.WriteInt32(BossId);
+			p1.WriteRawTag(208, 1);
+			p1.WriteInt32(BossId);
 		}
 		if (TianDiJourneyZhanJiResPath.Length != 0)
 		{
-			_1.WriteRawTag(218, 1);
-			_1.WriteString(TianDiJourneyZhanJiResPath);
+			p1.WriteRawTag(218, 1);
+			p1.WriteString(TianDiJourneyZhanJiResPath);
 		}
 		if (TianDiJourneyFenJinResPath.Length != 0)
 		{
-			_1.WriteRawTag(226, 1);
-			_1.WriteString(TianDiJourneyFenJinResPath);
+			p1.WriteRawTag(226, 1);
+			p1.WriteString(TianDiJourneyFenJinResPath);
 		}
 		if (BossIconPath.Length != 0)
 		{
-			_1.WriteRawTag(234, 1);
-			_1.WriteString(BossIconPath);
+			p1.WriteRawTag(234, 1);
+			p1.WriteString(BossIconPath);
 		}
 		if (KillEffectId != 0)
 		{
-			_1.WriteRawTag(240, 1);
-			_1.WriteInt32(KillEffectId);
+			p1.WriteRawTag(240, 1);
+			p1.WriteInt32(KillEffectId);
 		}
-		ResidentRewardInfo_.WriteTo(_1, _repeated_ResidentRewardInfo_codec);
-		AllowedCharIds_.WriteTo(_1, _repeated_AllowedCharIds_codec);
-		BattleFaBaoIds_.WriteTo(_1, _repeated_BattleFaBaoIds_codec);
+		ResidentRewardInfo_.WriteTo(p1, _repeated_ResidentRewardInfo_codec);
+		AllowedCharIds_.WriteTo(p1, _repeated_AllowedCharIds_codec);
+		BattleFaBaoIds_.WriteTo(p1, _repeated_BattleFaBaoIds_codec);
 		if (BattleFaBaoRuleId != 0)
 		{
-			_1.WriteRawTag(144, 2);
-			_1.WriteInt32(BattleFaBaoRuleId);
+			p1.WriteRawTag(144, 2);
+			p1.WriteInt32(BattleFaBaoRuleId);
 		}
 		if (BattleFaBaoCarryId != 0)
 		{
-			_1.WriteRawTag(152, 2);
-			_1.WriteInt32(BattleFaBaoCarryId);
+			p1.WriteRawTag(152, 2);
+			p1.WriteInt32(BattleFaBaoCarryId);
 		}
 		if (OutBattleBossId != 0)
 		{
-			_1.WriteRawTag(160, 2);
-			_1.WriteInt32(OutBattleBossId);
+			p1.WriteRawTag(160, 2);
+			p1.WriteInt32(OutBattleBossId);
+		}
+		if (PopularityRewardMailTemplateId != 0)
+		{
+			p1.WriteRawTag(168, 2);
+			p1.WriteInt32(PopularityRewardMailTemplateId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(170, 2);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(178, 2);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -1268,6 +1299,10 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 		{
 			num += 2 + CodedOutputStream.ComputeInt32Size(OutBattleBossId);
 		}
+		if (PopularityRewardMailTemplateId != 0)
+		{
+			num += 2 + CodedOutputStream.ComputeInt32Size(PopularityRewardMailTemplateId);
+		}
 		if (NameStrKey.Length != 0)
 		{
 			num += 2 + CodedOutputStream.ComputeStringSize(NameStrKey);
@@ -1280,64 +1315,64 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBotGameEntryInfo _1)
+	public void MergeFrom(ConfigDataBotGameEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.DisplaySeasonId != 0)
+		if (p1.DisplaySeasonId != 0)
 		{
-			DisplaySeasonId = _1.DisplaySeasonId;
+			DisplaySeasonId = p1.DisplaySeasonId;
 		}
-		if (_1.GameModeType != BotGameGameModeType.BotGameGameModeType_Normal)
+		if (p1.GameModeType != BotGameGameModeType.BotGameGameModeType_Normal)
 		{
-			GameModeType = _1.GameModeType;
+			GameModeType = p1.GameModeType;
 		}
-		if (_1.StartTime.Length != 0)
+		if (p1.StartTime.Length != 0)
 		{
-			StartTime = _1.StartTime;
+			StartTime = p1.StartTime;
 		}
-		if (_1.StartExchangeTime.Length != 0)
+		if (p1.StartExchangeTime.Length != 0)
 		{
-			StartExchangeTime = _1.StartExchangeTime;
+			StartExchangeTime = p1.StartExchangeTime;
 		}
-		if (_1.EndTime.Length != 0)
+		if (p1.EndTime.Length != 0)
 		{
-			EndTime = _1.EndTime;
+			EndTime = p1.EndTime;
 		}
-		if (_1.BotPointId != 0)
+		if (p1.BotPointId != 0)
 		{
-			BotPointId = _1.BotPointId;
+			BotPointId = p1.BotPointId;
 		}
-		if (_1.InitBotPoints != 0)
+		if (p1.InitBotPoints != 0)
 		{
-			InitBotPoints = _1.InitBotPoints;
+			InitBotPoints = p1.InitBotPoints;
 		}
-		if (_1.DemoLevelID != 0)
+		if (p1.DemoLevelID != 0)
 		{
-			DemoLevelID = _1.DemoLevelID;
+			DemoLevelID = p1.DemoLevelID;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.RewardBattleSceneId != 0)
+		if (p1.RewardBattleSceneId != 0)
 		{
-			RewardBattleSceneId = _1.RewardBattleSceneId;
+			RewardBattleSceneId = p1.RewardBattleSceneId;
 		}
-		if (_1.ScoreCalc != BotGameBattleScoreFunType.BotGameBattleScoreFunType_Default)
+		if (p1.ScoreCalc != BotGameBattleScoreFunType.BotGameBattleScoreFunType_Default)
 		{
-			ScoreCalc = _1.ScoreCalc;
+			ScoreCalc = p1.ScoreCalc;
 		}
 		if (BattleRewardInfo_ == CommonFields.DefaultBotBattleRewardInfos)
 		{
 			BattleRewardInfo_ = CommonFields.TempBotBattleRewardInfos;
-			BattleRewardInfo_.Add(_1.BattleRewardInfo_);
+			BattleRewardInfo_.Add(p1.BattleRewardInfo_);
 			if (BattleRewardInfo_.Count != 0)
 			{
 				CommonFields.TempBotBattleRewardInfos = new RepeatedField<BotBattleRewardInfo>();
@@ -1349,16 +1384,16 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 		}
 		else
 		{
-			BattleRewardInfo_.Add(_1.BattleRewardInfo_);
+			BattleRewardInfo_.Add(p1.BattleRewardInfo_);
 		}
-		if (_1.MatchStageDays != 0)
+		if (p1.MatchStageDays != 0)
 		{
-			MatchStageDays = _1.MatchStageDays;
+			MatchStageDays = p1.MatchStageDays;
 		}
 		if (JoinConditions_ == CommonFields.DefaultConditionInfos)
 		{
 			JoinConditions_ = CommonFields.TempConditionInfos;
-			JoinConditions_.Add(_1.JoinConditions_);
+			JoinConditions_.Add(p1.JoinConditions_);
 			if (JoinConditions_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1370,16 +1405,16 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 		}
 		else
 		{
-			JoinConditions_.Add(_1.JoinConditions_);
+			JoinConditions_.Add(p1.JoinConditions_);
 		}
-		if (_1.AttackFomationNum != 0)
+		if (p1.AttackFomationNum != 0)
 		{
-			AttackFomationNum = _1.AttackFomationNum;
+			AttackFomationNum = p1.AttackFomationNum;
 		}
 		if (JoinModes_ == CommonFields.DefaultInts)
 		{
 			JoinModes_ = CommonFields.TempInts;
-			JoinModes_.Add(_1.JoinModes_);
+			JoinModes_.Add(p1.JoinModes_);
 			if (JoinModes_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1391,12 +1426,12 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 		}
 		else
 		{
-			JoinModes_.Add(_1.JoinModes_);
+			JoinModes_.Add(p1.JoinModes_);
 		}
 		if (MissionIds_ == CommonFields.DefaultInts)
 		{
 			MissionIds_ = CommonFields.TempInts;
-			MissionIds_.Add(_1.MissionIds_);
+			MissionIds_.Add(p1.MissionIds_);
 			if (MissionIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1408,16 +1443,16 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 		}
 		else
 		{
-			MissionIds_.Add(_1.MissionIds_);
+			MissionIds_.Add(p1.MissionIds_);
 		}
-		if (_1.BattleStageDays != 0)
+		if (p1.BattleStageDays != 0)
 		{
-			BattleStageDays = _1.BattleStageDays;
+			BattleStageDays = p1.BattleStageDays;
 		}
 		if (BattleMissionIds_ == CommonFields.DefaultInts)
 		{
 			BattleMissionIds_ = CommonFields.TempInts;
-			BattleMissionIds_.Add(_1.BattleMissionIds_);
+			BattleMissionIds_.Add(p1.BattleMissionIds_);
 			if (BattleMissionIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1429,48 +1464,48 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 		}
 		else
 		{
-			BattleMissionIds_.Add(_1.BattleMissionIds_);
+			BattleMissionIds_.Add(p1.BattleMissionIds_);
 		}
-		if (_1.BotDistributeGroupId != 0)
+		if (p1.BotDistributeGroupId != 0)
 		{
-			BotDistributeGroupId = _1.BotDistributeGroupId;
+			BotDistributeGroupId = p1.BotDistributeGroupId;
 		}
-		if (_1.RankRewardGroupId != 0)
+		if (p1.RankRewardGroupId != 0)
 		{
-			RankRewardGroupId = _1.RankRewardGroupId;
+			RankRewardGroupId = p1.RankRewardGroupId;
 		}
-		if (_1.DistributeType != 0)
+		if (p1.DistributeType != 0)
 		{
-			DistributeType = _1.DistributeType;
+			DistributeType = p1.DistributeType;
 		}
-		if (_1.ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
+		if (p1.ESType != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			ESType = _1.ESType;
+			ESType = p1.ESType;
 		}
-		if (_1.BossId != 0)
+		if (p1.BossId != 0)
 		{
-			BossId = _1.BossId;
+			BossId = p1.BossId;
 		}
-		if (_1.TianDiJourneyZhanJiResPath.Length != 0)
+		if (p1.TianDiJourneyZhanJiResPath.Length != 0)
 		{
-			TianDiJourneyZhanJiResPath = _1.TianDiJourneyZhanJiResPath;
+			TianDiJourneyZhanJiResPath = p1.TianDiJourneyZhanJiResPath;
 		}
-		if (_1.TianDiJourneyFenJinResPath.Length != 0)
+		if (p1.TianDiJourneyFenJinResPath.Length != 0)
 		{
-			TianDiJourneyFenJinResPath = _1.TianDiJourneyFenJinResPath;
+			TianDiJourneyFenJinResPath = p1.TianDiJourneyFenJinResPath;
 		}
-		if (_1.BossIconPath.Length != 0)
+		if (p1.BossIconPath.Length != 0)
 		{
-			BossIconPath = _1.BossIconPath;
+			BossIconPath = p1.BossIconPath;
 		}
-		if (_1.KillEffectId != 0)
+		if (p1.KillEffectId != 0)
 		{
-			KillEffectId = _1.KillEffectId;
+			KillEffectId = p1.KillEffectId;
 		}
 		if (ResidentRewardInfo_ == CommonFields.DefaultInts)
 		{
 			ResidentRewardInfo_ = CommonFields.TempInts;
-			ResidentRewardInfo_.Add(_1.ResidentRewardInfo_);
+			ResidentRewardInfo_.Add(p1.ResidentRewardInfo_);
 			if (ResidentRewardInfo_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1482,12 +1517,12 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 		}
 		else
 		{
-			ResidentRewardInfo_.Add(_1.ResidentRewardInfo_);
+			ResidentRewardInfo_.Add(p1.ResidentRewardInfo_);
 		}
 		if (AllowedCharIds_ == CommonFields.DefaultInts)
 		{
 			AllowedCharIds_ = CommonFields.TempInts;
-			AllowedCharIds_.Add(_1.AllowedCharIds_);
+			AllowedCharIds_.Add(p1.AllowedCharIds_);
 			if (AllowedCharIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1499,12 +1534,12 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 		}
 		else
 		{
-			AllowedCharIds_.Add(_1.AllowedCharIds_);
+			AllowedCharIds_.Add(p1.AllowedCharIds_);
 		}
 		if (BattleFaBaoIds_ == CommonFields.DefaultInts)
 		{
 			BattleFaBaoIds_ = CommonFields.TempInts;
-			BattleFaBaoIds_.Add(_1.BattleFaBaoIds_);
+			BattleFaBaoIds_.Add(p1.BattleFaBaoIds_);
 			if (BattleFaBaoIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1516,79 +1551,83 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 		}
 		else
 		{
-			BattleFaBaoIds_.Add(_1.BattleFaBaoIds_);
+			BattleFaBaoIds_.Add(p1.BattleFaBaoIds_);
 		}
-		if (_1.BattleFaBaoRuleId != 0)
+		if (p1.BattleFaBaoRuleId != 0)
 		{
-			BattleFaBaoRuleId = _1.BattleFaBaoRuleId;
+			BattleFaBaoRuleId = p1.BattleFaBaoRuleId;
 		}
-		if (_1.BattleFaBaoCarryId != 0)
+		if (p1.BattleFaBaoCarryId != 0)
 		{
-			BattleFaBaoCarryId = _1.BattleFaBaoCarryId;
+			BattleFaBaoCarryId = p1.BattleFaBaoCarryId;
 		}
-		if (_1.OutBattleBossId != 0)
+		if (p1.OutBattleBossId != 0)
 		{
-			OutBattleBossId = _1.OutBattleBossId;
+			OutBattleBossId = p1.OutBattleBossId;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.PopularityRewardMailTemplateId != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			PopularityRewardMailTemplateId = p1.PopularityRewardMailTemplateId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		if (p1.NameStrKey.Length != 0)
+		{
+			NameStrKey = p1.NameStrKey;
+		}
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				DisplaySeasonId = _1.ReadInt32();
+				DisplaySeasonId = p1.ReadInt32();
 				break;
 			case 32u:
-				GameModeType_ = (BotGameGameModeType)_1.ReadEnum();
+				GameModeType_ = (BotGameGameModeType)p1.ReadEnum();
 				break;
 			case 42u:
-				StartTime = string.Intern(_1.ReadString());
+				StartTime = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				StartExchangeTime = string.Intern(_1.ReadString());
+				StartExchangeTime = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				EndTime = string.Intern(_1.ReadString());
+				EndTime = string.Intern(p1.ReadString());
 				break;
 			case 64u:
-				BotPointId = _1.ReadInt32();
+				BotPointId = p1.ReadInt32();
 				break;
 			case 72u:
-				InitBotPoints = _1.ReadInt32();
+				InitBotPoints = p1.ReadInt32();
 				break;
 			case 80u:
-				DemoLevelID = _1.ReadInt32();
+				DemoLevelID = p1.ReadInt32();
 				break;
 			case 88u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 96u:
-				RewardBattleSceneId = _1.ReadInt32();
+				RewardBattleSceneId = p1.ReadInt32();
 				break;
 			case 104u:
-				ScoreCalc_ = (BotGameBattleScoreFunType)_1.ReadEnum();
+				ScoreCalc_ = (BotGameBattleScoreFunType)p1.ReadEnum();
 				break;
 			case 114u:
 				if (BattleRewardInfo_ == CommonFields.DefaultBotBattleRewardInfos)
 				{
 					BattleRewardInfo_ = CommonFields.TempBotBattleRewardInfos;
-					BattleRewardInfo_.AddEntriesFrom(_1, _repeated_BattleRewardInfo_codec);
+					BattleRewardInfo_.AddEntriesFrom(p1, _repeated_BattleRewardInfo_codec);
 					if (BattleRewardInfo_.Count != 0)
 					{
 						CommonFields.TempBotBattleRewardInfos = new RepeatedField<BotBattleRewardInfo>();
@@ -1600,17 +1639,17 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 				}
 				else
 				{
-					BattleRewardInfo_.AddEntriesFrom(_1, _repeated_BattleRewardInfo_codec);
+					BattleRewardInfo_.AddEntriesFrom(p1, _repeated_BattleRewardInfo_codec);
 				}
 				break;
 			case 120u:
-				MatchStageDays = _1.ReadInt32();
+				MatchStageDays = p1.ReadInt32();
 				break;
 			case 130u:
 				if (JoinConditions_ == CommonFields.DefaultConditionInfos)
 				{
 					JoinConditions_ = CommonFields.TempConditionInfos;
-					JoinConditions_.AddEntriesFrom(_1, _repeated_JoinConditions_codec);
+					JoinConditions_.AddEntriesFrom(p1, _repeated_JoinConditions_codec);
 					if (JoinConditions_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -1622,18 +1661,18 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 				}
 				else
 				{
-					JoinConditions_.AddEntriesFrom(_1, _repeated_JoinConditions_codec);
+					JoinConditions_.AddEntriesFrom(p1, _repeated_JoinConditions_codec);
 				}
 				break;
 			case 136u:
-				AttackFomationNum = _1.ReadInt32();
+				AttackFomationNum = p1.ReadInt32();
 				break;
 			case 144u:
 			case 146u:
 				if (JoinModes_ == CommonFields.DefaultInts)
 				{
 					JoinModes_ = CommonFields.TempInts;
-					JoinModes_.AddEntriesFrom(_1, _repeated_JoinModes_codec);
+					JoinModes_.AddEntriesFrom(p1, _repeated_JoinModes_codec);
 					if (JoinModes_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1645,7 +1684,7 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 				}
 				else
 				{
-					JoinModes_.AddEntriesFrom(_1, _repeated_JoinModes_codec);
+					JoinModes_.AddEntriesFrom(p1, _repeated_JoinModes_codec);
 				}
 				break;
 			case 152u:
@@ -1653,7 +1692,7 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 				if (MissionIds_ == CommonFields.DefaultInts)
 				{
 					MissionIds_ = CommonFields.TempInts;
-					MissionIds_.AddEntriesFrom(_1, _repeated_MissionIds_codec);
+					MissionIds_.AddEntriesFrom(p1, _repeated_MissionIds_codec);
 					if (MissionIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1665,18 +1704,18 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 				}
 				else
 				{
-					MissionIds_.AddEntriesFrom(_1, _repeated_MissionIds_codec);
+					MissionIds_.AddEntriesFrom(p1, _repeated_MissionIds_codec);
 				}
 				break;
 			case 160u:
-				BattleStageDays = _1.ReadInt32();
+				BattleStageDays = p1.ReadInt32();
 				break;
 			case 168u:
 			case 170u:
 				if (BattleMissionIds_ == CommonFields.DefaultInts)
 				{
 					BattleMissionIds_ = CommonFields.TempInts;
-					BattleMissionIds_.AddEntriesFrom(_1, _repeated_BattleMissionIds_codec);
+					BattleMissionIds_.AddEntriesFrom(p1, _repeated_BattleMissionIds_codec);
 					if (BattleMissionIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1688,42 +1727,42 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 				}
 				else
 				{
-					BattleMissionIds_.AddEntriesFrom(_1, _repeated_BattleMissionIds_codec);
+					BattleMissionIds_.AddEntriesFrom(p1, _repeated_BattleMissionIds_codec);
 				}
 				break;
 			case 176u:
-				BotDistributeGroupId = _1.ReadInt32();
+				BotDistributeGroupId = p1.ReadInt32();
 				break;
 			case 184u:
-				RankRewardGroupId = _1.ReadInt32();
+				RankRewardGroupId = p1.ReadInt32();
 				break;
 			case 192u:
-				DistributeType = _1.ReadInt32();
+				DistributeType = p1.ReadInt32();
 				break;
 			case 200u:
-				ESType_ = (EquipSeparatorType)_1.ReadEnum();
+				ESType_ = (EquipSeparatorType)p1.ReadEnum();
 				break;
 			case 208u:
-				BossId = _1.ReadInt32();
+				BossId = p1.ReadInt32();
 				break;
 			case 218u:
-				TianDiJourneyZhanJiResPath = string.Intern(_1.ReadString());
+				TianDiJourneyZhanJiResPath = string.Intern(p1.ReadString());
 				break;
 			case 226u:
-				TianDiJourneyFenJinResPath = string.Intern(_1.ReadString());
+				TianDiJourneyFenJinResPath = string.Intern(p1.ReadString());
 				break;
 			case 234u:
-				BossIconPath = string.Intern(_1.ReadString());
+				BossIconPath = string.Intern(p1.ReadString());
 				break;
 			case 240u:
-				KillEffectId = _1.ReadInt32();
+				KillEffectId = p1.ReadInt32();
 				break;
 			case 248u:
 			case 250u:
 				if (ResidentRewardInfo_ == CommonFields.DefaultInts)
 				{
 					ResidentRewardInfo_ = CommonFields.TempInts;
-					ResidentRewardInfo_.AddEntriesFrom(_1, _repeated_ResidentRewardInfo_codec);
+					ResidentRewardInfo_.AddEntriesFrom(p1, _repeated_ResidentRewardInfo_codec);
 					if (ResidentRewardInfo_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1735,7 +1774,7 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 				}
 				else
 				{
-					ResidentRewardInfo_.AddEntriesFrom(_1, _repeated_ResidentRewardInfo_codec);
+					ResidentRewardInfo_.AddEntriesFrom(p1, _repeated_ResidentRewardInfo_codec);
 				}
 				break;
 			case 256u:
@@ -1743,7 +1782,7 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 				if (AllowedCharIds_ == CommonFields.DefaultInts)
 				{
 					AllowedCharIds_ = CommonFields.TempInts;
-					AllowedCharIds_.AddEntriesFrom(_1, _repeated_AllowedCharIds_codec);
+					AllowedCharIds_.AddEntriesFrom(p1, _repeated_AllowedCharIds_codec);
 					if (AllowedCharIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1755,7 +1794,7 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 				}
 				else
 				{
-					AllowedCharIds_.AddEntriesFrom(_1, _repeated_AllowedCharIds_codec);
+					AllowedCharIds_.AddEntriesFrom(p1, _repeated_AllowedCharIds_codec);
 				}
 				break;
 			case 264u:
@@ -1763,7 +1802,7 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 				if (BattleFaBaoIds_ == CommonFields.DefaultInts)
 				{
 					BattleFaBaoIds_ = CommonFields.TempInts;
-					BattleFaBaoIds_.AddEntriesFrom(_1, _repeated_BattleFaBaoIds_codec);
+					BattleFaBaoIds_.AddEntriesFrom(p1, _repeated_BattleFaBaoIds_codec);
 					if (BattleFaBaoIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1775,20 +1814,23 @@ public sealed class ConfigDataBotGameEntryInfo : IMessage<ConfigDataBotGameEntry
 				}
 				else
 				{
-					BattleFaBaoIds_.AddEntriesFrom(_1, _repeated_BattleFaBaoIds_codec);
+					BattleFaBaoIds_.AddEntriesFrom(p1, _repeated_BattleFaBaoIds_codec);
 				}
 				break;
 			case 272u:
-				BattleFaBaoRuleId = _1.ReadInt32();
+				BattleFaBaoRuleId = p1.ReadInt32();
 				break;
 			case 280u:
-				BattleFaBaoCarryId = _1.ReadInt32();
+				BattleFaBaoCarryId = p1.ReadInt32();
 				break;
 			case 288u:
-				OutBattleBossId = _1.ReadInt32();
+				OutBattleBossId = p1.ReadInt32();
 				break;
-			case 298u:
-				NameStrKey = string.Intern(_1.ReadString());
+			case 296u:
+				PopularityRewardMailTemplateId = p1.ReadInt32();
+				break;
+			case 306u:
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

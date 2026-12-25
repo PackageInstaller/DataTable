@@ -8,20 +8,20 @@ namespace BlackJack.ProjectU.UI;
 
 public static class BattleStoreHelper
 {
-	public static int LeftCanAddStoreItem(int _1, List<int> _1)
+	public static int LeftCanAddStoreItem(int p1, List<int> p2)
 	{
 		try
 		{
 			int num = 0;
-			foreach (int item in _1)
+			foreach (int item in p2)
 			{
-				if (item == _1)
+				if (item == p1)
 				{
 					num++;
 				}
 			}
-			int num2 = BattleStaticVar.mainBattle._0024zed(_1);
-			return ConfigDataLoader.Instance.GetConfigDataBattleStoreItemInfo(_1).SellNumMax - (num2 + num);
+			int num2 = BattleStaticVar.mainBattle._0024bFd(p1);
+			return ConfigDataLoader.Instance.GetConfigDataBattleStoreItemInfo(p1).SellNumMax - (num2 + num);
 		}
 		catch (Exception ex)
 		{
@@ -30,26 +30,26 @@ public static class BattleStoreHelper
 		}
 	}
 
-	public static int GetLeftStorePoint(int _1)
+	public static int GetLeftStorePoint(int p1)
 	{
 		int currentBattleStorePointBuffID = GetCurrentBattleStorePointBuffID();
-		BattleActorBase battleActorBase = BattleStaticVar.mainBattle._0024Tdd(_1);
+		BattleActorBase battleActorBase = BattleStaticVar.mainBattle._0024Ved(p1);
 		if (battleActorBase == null)
 		{
-			Debug.LogError($"storeactor 找不到 actorId:{_1}");
+			Debug.LogError($"storeactor 找不到 actorId:{p1}");
 			return 0;
 		}
-		return battleActorBase._0024mgC(currentBattleStorePointBuffID)?._0024xK() ?? 0;
+		return battleActorBase._0024ihC(currentBattleStorePointBuffID)?._0024xK() ?? 0;
 	}
 
 	public static int GetCurrentBattleStorePointBuffID()
 	{
 		try
 		{
-			int num = BattleStaticVar.mainBattle._0024ADd();
-			ConfigDataBattleSceneStoreInfo configDataBattleSceneStoreInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneStoreInfo(num);
-			int num2 = ConfigDataLoader.Instance.GetConfigDataBattleStoreInfo(configDataBattleSceneStoreInfo.StoreId).ItemList.get_Item(0);
-			return ConfigDataLoader.Instance.GetConfigDataBattleStoreItemInfo(num2).NeedBufId;
+			int p = BattleStaticVar.mainBattle._0024CEd();
+			ConfigDataBattleSceneStoreInfo configDataBattleSceneStoreInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneStoreInfo(p);
+			int p2 = ConfigDataLoader.Instance.GetConfigDataBattleStoreInfo(configDataBattleSceneStoreInfo.StoreId).ItemList.get_Item(0);
+			return ConfigDataLoader.Instance.GetConfigDataBattleStoreItemInfo(p2).NeedBufId;
 		}
 		catch (Exception ex)
 		{
@@ -58,10 +58,10 @@ public static class BattleStoreHelper
 		}
 	}
 
-	public static int GetRecipeListCost(List<int> _1)
+	public static int GetRecipeListCost(List<int> p1)
 	{
 		int num = 0;
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataBattleStoreItemInfo configDataBattleStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataBattleStoreItemInfo(item);
 			num += configDataBattleStoreItemInfo.NeedBufLevel;
@@ -69,11 +69,11 @@ public static class BattleStoreHelper
 		return num;
 	}
 
-	public static void OnBattleStoreSkillBtnClick(int _1)
+	public static void OnBattleStoreSkillBtnClick(int p1)
 	{
-		BattleStoreUITask.StartUITask(_1, (List<int> list) =>
+		BattleStoreUITask.StartUITask(p1, (List<int> p2) =>
 		{
-			Singleton<BattleModeHandler>.Instance.StartCastSkill(list);
+			Singleton<BattleModeHandler>.Instance.StartCastSkill(p2);
 		});
 	}
 

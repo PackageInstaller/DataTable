@@ -18,18 +18,18 @@ public class InnerUpgradeUnitInfoInnerUIController : MonoBehaviour
 		m_levelText = transform.Find("Nums").GetComponent<Text>();
 	}
 
-	public void UpdateView(int _1, ConfigDataInnerPowerUnitInfo _1, InnerPowerBranch _1 = InnerPowerBranch.InnerPowerBranch_Unknow)
+	public void UpdateView(int p1, ConfigDataInnerPowerUnitInfo p2, InnerPowerBranch p3 = InnerPowerBranch.InnerPowerBranch_Unknow)
 	{
 		if (!gameObject.activeSelf)
 		{
 			gameObject.SetActive(value: true);
 		}
-		InnerPowerType innerPowerType = ((_1 != null) ? CharacterInnerUIUtil.GetInnerPowerType(_1, _1) : CharacterInnerUIUtil.GetInnerPowerType(_1, _1));
+		InnerPowerType innerPowerType = ((p2 != null) ? CharacterInnerUIUtil.GetInnerPowerType(p1, p2) : CharacterInnerUIUtil.GetInnerPowerType(p1, p3));
 		if (innerPowerType != InnerPowerType.InnerPowerType_Unknow)
 		{
 			m_stateCtrl.SetToUIStateExtra(CharacterInnerUIUtil.TypeStateNames[(int)(innerPowerType - 1)]);
 		}
-		int innerLevel = CharacterInnerUIUtil.GetInnerLevel(_1, _1);
+		int innerLevel = CharacterInnerUIUtil.GetInnerLevel(p1, p2);
 		m_levelText.text = UIUtility.GetComplexChineseNumber(innerLevel);
 	}
 }

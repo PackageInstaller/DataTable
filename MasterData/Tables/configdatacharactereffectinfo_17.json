@@ -1,5 +1,11 @@
 [
   {
+    "ID": 109300008,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1093/Prefab/PlayEfx_0_Hero1093_CastSkill09.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLockRotation": true
+  },
+  {
     "ID": 109400001,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1094/Prefab/PlayEFx_Hero1094_Dongjie.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot",
@@ -532,11 +538,6 @@
   {
     "ID": 110300032,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1103/Prefab/playEFx_2_Hero1103_Combat_DoubleHitRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 110300100,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1103/Prefab/playEFx_0_Hero1103_Combat_CastSkill01.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   }
 ]

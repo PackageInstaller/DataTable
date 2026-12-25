@@ -60,20 +60,20 @@ public class GDTribulationResidentRewardItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		ConfigDataGDTribulationResidentRewardInfo configDataGDTribulationResidentRewardInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationResidentRewardInfo(_1);
+		ConfigDataGDTribulationResidentRewardInfo configDataGDTribulationResidentRewardInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationResidentRewardInfo(p2);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataGDTribulationResidentRewardInfo.RewardItemId);
 		m_rewardItemCtrl.SetItemInfo(configDataItemInfo);
 		if (m_rewardStateCtrl != null)
 		{
-			m_rewardStateCtrl.SetToUIStateExtra(GDTribulationMainUtil.IsResidentRewardGet(_1, _1) ? "Complete" : "Normal");
+			m_rewardStateCtrl.SetToUIStateExtra(GDTribulationMainUtil.IsResidentRewardGet(p1, p2) ? "Complete" : "Normal");
 		}
 		m_nameText.SetTextSafely(configDataItemInfo.ItemName);
 		m_descText.SetTextSafely(configDataGDTribulationResidentRewardInfo.Desc);
 		if (configDataGDTribulationResidentRewardInfo.BindLevelList.Count > 0)
 		{
-			m_bubbleStateCtrl.SetActiveSafely(_1: true);
+			m_bubbleStateCtrl.SetActiveSafely(p2: true);
 			m_bubbleStateCtrl.SetToUIStateExtra((configDataGDTribulationResidentRewardInfo.BindLevelList.Count > 1) ? "Group" : "One");
 			m_bgStateCtrl.SetToUIStateExtra((configDataGDTribulationResidentRewardInfo.BindLevelList.Count > 1) ? "Pink" : "Common");
 			if (configDataGDTribulationResidentRewardInfo.BindLevelList.Count > 1)
@@ -86,12 +86,12 @@ public class GDTribulationResidentRewardItemUIController : UIControllerBase
 				{
 					if (i < configDataGDTribulationResidentRewardInfo.BindLevelList.Count)
 					{
-						list.get_Item(i).SetActiveSafely(_1: true);
+						list.get_Item(i).SetActiveSafely(p2: true);
 						list.get_Item(i).sprite = GetBossImage(configDataGDTribulationResidentRewardInfo.BindLevelList.get_Item(i));
 					}
 					else
 					{
-						list.get_Item(i).SetActiveSafely(_1: false);
+						list.get_Item(i).SetActiveSafely(p2: false);
 					}
 				}
 			}
@@ -104,20 +104,20 @@ public class GDTribulationResidentRewardItemUIController : UIControllerBase
 		else
 		{
 			m_bgStateCtrl.SetToUIStateExtra("Common");
-			m_bubbleStateCtrl.SetActiveSafely(_1: false);
+			m_bubbleStateCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	private Sprite GetBossImage(int _1)
+	private Sprite GetBossImage(int p1)
 	{
-		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(_1);
+		ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(p1);
 		if (configDataGDTribulationLevelInfo.LevelType == GDTribulationLevelType.GDTribulationLevelType_ChallengeBattle)
 		{
-			return AssetUtility.GetSprite(ConfigDataLoader.Instance.GetConfigDataGDTribulationChallengeBattleInfo(_1).CricleResPath);
+			return AssetUtility.GetSprite(ConfigDataLoader.Instance.GetConfigDataGDTribulationChallengeBattleInfo(p1).CricleResPath);
 		}
 		if (configDataGDTribulationLevelInfo.LevelType == GDTribulationLevelType.GDTribulationLevelType_BossBattle)
 		{
-			return AssetUtility.GetSprite(ConfigDataLoader.Instance.GetConfigDataGDTribulationBossBattleInfo(_1).CricleResPath);
+			return AssetUtility.GetSprite(ConfigDataLoader.Instance.GetConfigDataGDTribulationBossBattleInfo(p1).CricleResPath);
 		}
 		return null;
 	}

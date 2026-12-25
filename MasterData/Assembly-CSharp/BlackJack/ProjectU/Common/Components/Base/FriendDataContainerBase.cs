@@ -5,373 +5,373 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class FriendDataContainerBase : IFriendDataContainerBase
 {
-	private FriendDataSectionBase _0024Lsb;
+	private FriendDataSectionBase _0024iSb;
 
-	public virtual void _0024Rze(FriendDataSectionBase _1)
+	public virtual void _0024GAE(FriendDataSectionBase p1)
 	{
-		_0024Lsb = _1;
+		_0024iSb = p1;
 	}
 
-	public uint _0024SYe()
+	public uint _0024HaE()
 	{
-		return _0024Lsb.m_likes;
+		return _0024iSb.m_likes;
 	}
 
-	public uint _0024tYe(uint _1)
+	public uint _0024iaE(uint p1)
 	{
-		if ((uint)(-1 - (int)_0024Lsb.m_likes) < _1)
+		if ((uint)(-1 - (int)_0024iSb.m_likes) < p1)
 		{
-			_0024Lsb.m_likes = uint.MaxValue;
+			_0024iSb.m_likes = uint.MaxValue;
 		}
 		else
 		{
-			_0024Lsb.m_likes += _1;
+			_0024iSb.m_likes += p1;
 		}
-		_0024Lsb._0024uGd();
-		return _0024Lsb.m_likes;
+		_0024iSb._0024wHd();
+		return _0024iSb.m_likes;
 	}
 
-	public List<string> _0024TYe()
+	public List<string> _0024IaE()
 	{
-		return _0024Lsb.m_likedUsers;
+		return _0024iSb.m_likedUsers;
 	}
 
-	public void _0024uYe()
+	public void _0024jaE()
 	{
-		_0024Lsb.m_likedUsers.Clear();
-		_0024Lsb._0024uGd();
+		_0024iSb.m_likedUsers.Clear();
+		_0024iSb._0024wHd();
 	}
 
-	public void _0024UYe(string _1)
+	public void _0024JaE(string p1)
 	{
-		_0024Lsb.m_likedUsers.Add(_1);
-		_0024Lsb._0024uGd();
+		_0024iSb.m_likedUsers.Add(p1);
+		_0024iSb._0024wHd();
 	}
 
-	public void _0024vYe(string _1)
+	public void _0024kaE(string p1)
 	{
-		_0024Lsb.m_businessCardInfoSet.Desc = _1;
-		_0024Lsb._0024uGd();
+		_0024iSb.m_businessCardInfoSet.Desc = p1;
+		_0024iSb._0024wHd();
 	}
 
-	public BusinessCardInfoSet _0024VYe()
+	public BusinessCardInfoSet _0024KaE()
 	{
-		return _0024Lsb.m_businessCardInfoSet;
+		return _0024iSb.m_businessCardInfoSet;
 	}
 
-	public void _0024wYe(Dictionary<BusinessCardDisPlayCharacterSite, int> _1)
+	public void _0024laE(Dictionary<BusinessCardDisPlayCharacterSite, int> p1)
 	{
-		_0024Lsb.m_businessCardInfoSet.DisplayCharacterIdDic = _1;
-		_0024Lsb._0024uGd();
+		_0024iSb.m_businessCardInfoSet.DisplayCharacterIdDic = p1;
+		_0024iSb._0024wHd();
 	}
 
-	public HashSet<string> _0024WYe()
+	public HashSet<string> _0024LaE()
 	{
-		return _0024Lsb.m_todayGiveRepUsers;
+		return _0024iSb.m_todayGiveRepUsers;
 	}
 
-	public void _0024xYe()
+	public void _0024maE()
 	{
-		_0024Lsb.m_todayGiveRepUsers.Clear();
-		_0024Lsb.m_todayGainRepCount = 0;
-		_0024Lsb._0024uGd();
+		_0024iSb.m_todayGiveRepUsers.Clear();
+		_0024iSb.m_todayGainRepCount = 0;
+		_0024iSb._0024wHd();
 	}
 
-	public void _0024XYe(string _1)
+	public void _0024MaE(string p1)
 	{
-		_0024Lsb.m_todayGiveRepUsers.Add(_1);
-		_0024Lsb._0024uGd();
+		_0024iSb.m_todayGiveRepUsers.Add(p1);
+		_0024iSb._0024wHd();
 	}
 
-	public void _0024yYe(List<string> _1)
+	public void _0024naE(List<string> p1)
 	{
-		foreach (string item in _1)
+		foreach (string item in p1)
 		{
-			_0024Lsb.m_todayGiveRepUsers.Add(item);
+			_0024iSb.m_todayGiveRepUsers.Add(item);
 		}
-		_0024Lsb._0024uGd();
+		_0024iSb._0024wHd();
 	}
 
-	public void _0024yYe(List<UserSummary> _1)
+	public void _0024naE(List<UserSummary> p1)
 	{
-		foreach (UserSummary item in _1)
+		foreach (UserSummary item in p1)
 		{
-			_0024Lsb.m_todayGiveRepUsers.Add(item.UserId);
+			_0024iSb.m_todayGiveRepUsers.Add(item.UserId);
 		}
-		_0024Lsb._0024uGd();
+		_0024iSb._0024wHd();
 	}
 
-	public void _0024YYe(int _1)
+	public void _0024NaE(int p1)
 	{
-		_0024Lsb.m_todayGainRepCount += _1;
-		_0024Lsb._0024uGd();
+		_0024iSb.m_todayGainRepCount += p1;
+		_0024iSb._0024wHd();
 	}
 
-	public int _0024zYe()
+	public int _0024oaE()
 	{
-		return _0024Lsb.m_todayGainRepCount;
+		return _0024iSb.m_todayGainRepCount;
 	}
 
-	public HashSet<string> _0024ZYe()
+	public HashSet<string> _0024OaE()
 	{
-		return _0024Lsb.m_canRecvRepUsers;
+		return _0024iSb.m_canRecvRepUsers;
 	}
 
-	public void _0024aze(string _1)
+	public void _0024paE(string p1)
 	{
-		_0024Lsb.m_canRecvRepUsers.Add(_1);
-		_0024Lsb._0024uGd();
+		_0024iSb.m_canRecvRepUsers.Add(p1);
+		_0024iSb._0024wHd();
 	}
 
-	public void _0024Aze(string _1)
+	public void _0024PaE(string p1)
 	{
-		if (_0024Lsb.m_canRecvRepUsers.Remove(_1))
+		if (_0024iSb.m_canRecvRepUsers.Remove(p1))
 		{
-			_0024Lsb._0024uGd();
+			_0024iSb._0024wHd();
 		}
 	}
 
-	public void _0024bze(List<string> _1)
+	public void _0024qaE(List<string> p1)
 	{
-		_0024Lsb.m_canRecvRepUsers.ExceptWith(_1);
-		_0024Lsb._0024uGd();
+		_0024iSb.m_canRecvRepUsers.ExceptWith(p1);
+		_0024iSb._0024wHd();
 	}
 
-	public void _0024Bze(IEnumerable<string> _1)
+	public void _0024QaE(IEnumerable<string> p1)
 	{
-		int count = _0024Lsb.m_canRecvRepUsers.Count;
-		_0024Lsb.m_canRecvRepUsers.IntersectWith(_1);
-		if (_0024Lsb.m_canRecvRepUsers.Count < count)
+		int count = _0024iSb.m_canRecvRepUsers.Count;
+		_0024iSb.m_canRecvRepUsers.IntersectWith(p1);
+		if (_0024iSb.m_canRecvRepUsers.Count < count)
 		{
-			_0024Lsb._0024uGd();
+			_0024iSb._0024wHd();
 		}
 	}
 
-	public void _0024cze()
+	public void _0024raE()
 	{
-		_0024Lsb.m_todayReceiveRepCount = 0;
-		_0024Lsb._0024uGd();
+		_0024iSb.m_todayReceiveRepCount = 0;
+		_0024iSb._0024wHd();
 	}
 
-	public void _0024Cze(int _1)
+	public void _0024RaE(int p1)
 	{
-		_0024Lsb.m_todayReceiveRepCount += _1;
-		_0024Lsb._0024uGd();
+		_0024iSb.m_todayReceiveRepCount += p1;
+		_0024iSb._0024wHd();
 	}
 
-	public int _0024dze()
+	public int _0024saE()
 	{
-		return _0024Lsb.m_todayReceiveRepCount;
+		return _0024iSb.m_todayReceiveRepCount;
 	}
 
-	public void _0024Dze(int _1, int _1)
+	public void _0024SaE(int p1, int p2)
 	{
 		int value = 0;
-		_0024Lsb.m_wordsAuspiciousInfo.m_wordId2CountDic.TryGetValue(_1, out value);
-		value += _1;
+		_0024iSb.m_wordsAuspiciousInfo.m_wordId2CountDic.TryGetValue(p1, out value);
+		value += p2;
 		if (value > 0)
 		{
-			_0024Lsb.m_wordsAuspiciousInfo.m_wordId2CountDic.set_Item(_1, value);
+			_0024iSb.m_wordsAuspiciousInfo.m_wordId2CountDic.set_Item(p1, value);
 		}
 		else
 		{
-			_0024Lsb.m_wordsAuspiciousInfo.m_wordId2CountDic.Remove(_1);
+			_0024iSb.m_wordsAuspiciousInfo.m_wordId2CountDic.Remove(p1);
 		}
-		_0024Lsb._0024uGd();
+		_0024iSb._0024wHd();
 	}
 
-	public Dictionary<int, int> _0024eze()
+	public Dictionary<int, int> _0024taE()
 	{
-		return _0024Lsb.m_wordsAuspiciousInfo.m_wordId2CountDic;
+		return _0024iSb.m_wordsAuspiciousInfo.m_wordId2CountDic;
 	}
 
-	public int _0024Eze(int _1)
+	public int _0024TaE(int p1)
 	{
 		int value = 0;
-		_0024Lsb.m_wordsAuspiciousInfo.m_wordId2CountDic.TryGetValue(_1, out value);
+		_0024iSb.m_wordsAuspiciousInfo.m_wordId2CountDic.TryGetValue(p1, out value);
 		return value;
 	}
 
-	public void _0024fze(CoupletsScrollType _1, int _1)
+	public void _0024uaE(CoupletsScrollType p1, int p2)
 	{
-		if (_0024Lsb.m_wordsAuspiciousInfo.m_processingCoupletsInfo != null)
+		if (_0024iSb.m_wordsAuspiciousInfo.m_processingCoupletsInfo != null)
 		{
-			List<int> list = _0024Lsb.m_wordsAuspiciousInfo.m_processingCoupletsInfo.m_scrollType2FillWordIndexsDic.get_Item(_1);
-			if (!list.Contains(_1))
+			List<int> list = _0024iSb.m_wordsAuspiciousInfo.m_processingCoupletsInfo.m_scrollType2FillWordIndexsDic.get_Item(p1);
+			if (!list.Contains(p2))
 			{
-				list.Add(_1);
-				_0024Lsb._0024uGd();
+				list.Add(p2);
+				_0024iSb._0024wHd();
 			}
 		}
 	}
 
-	public IEnumerable<int> _0024Fze(CoupletsScrollType _1)
+	public IEnumerable<int> _0024UaE(CoupletsScrollType p1)
 	{
-		if (_0024Lsb.m_wordsAuspiciousInfo.m_processingCoupletsInfo == null)
+		if (_0024iSb.m_wordsAuspiciousInfo.m_processingCoupletsInfo == null)
 		{
 			return new List<int>();
 		}
-		return _0024Lsb.m_wordsAuspiciousInfo.m_processingCoupletsInfo.m_scrollType2FillWordIndexsDic.get_Item(_1);
+		return _0024iSb.m_wordsAuspiciousInfo.m_processingCoupletsInfo.m_scrollType2FillWordIndexsDic.get_Item(p1);
 	}
 
-	public void _0024gze(CoupletsInfo _1)
+	public void _0024vaE(CoupletsInfo p1)
 	{
-		_0024Lsb.m_wordsAuspiciousInfo.m_processingCoupletsInfo = _1;
-		_0024Lsb._0024uGd();
+		_0024iSb.m_wordsAuspiciousInfo.m_processingCoupletsInfo = p1;
+		_0024iSb._0024wHd();
 	}
 
-	public void _0024Gze()
+	public void _0024VaE()
 	{
-		if (_0024Lsb.m_wordsAuspiciousInfo.m_processingCoupletsInfo != null)
+		if (_0024iSb.m_wordsAuspiciousInfo.m_processingCoupletsInfo != null)
 		{
-			_0024Lsb.m_wordsAuspiciousInfo.m_processingCoupletsInfo.m_isReceiveReward = true;
-			_0024Lsb._0024uGd();
+			_0024iSb.m_wordsAuspiciousInfo.m_processingCoupletsInfo.m_isReceiveReward = true;
+			_0024iSb._0024wHd();
 		}
 	}
 
-	public CoupletsInfo _0024hze()
+	public CoupletsInfo _0024waE()
 	{
-		return _0024Lsb.m_wordsAuspiciousInfo.m_processingCoupletsInfo;
+		return _0024iSb.m_wordsAuspiciousInfo.m_processingCoupletsInfo;
 	}
 
-	public void _0024Hze(int _1)
+	public void _0024WaE(int p1)
 	{
-		if (!_0024Lsb.m_wordsAuspiciousInfo.m_completedCoupletsList.Contains(_1))
+		if (!_0024iSb.m_wordsAuspiciousInfo.m_completedCoupletsList.Contains(p1))
 		{
-			_0024Lsb.m_wordsAuspiciousInfo.m_completedCoupletsList.Add(_1);
-			_0024Lsb._0024uGd();
+			_0024iSb.m_wordsAuspiciousInfo.m_completedCoupletsList.Add(p1);
+			_0024iSb._0024wHd();
 		}
 	}
 
-	public List<int> _0024ize()
+	public List<int> _0024xaE()
 	{
-		return _0024Lsb.m_wordsAuspiciousInfo.m_completedCoupletsList;
+		return _0024iSb.m_wordsAuspiciousInfo.m_completedCoupletsList;
 	}
 
-	public void _0024Ize(string _1)
+	public void _0024XaE(string p1)
 	{
-		if (!_0024Lsb.m_wordsAuspiciousInfo.m_friend4PlayerGiveWordList.Contains(_1))
+		if (!_0024iSb.m_wordsAuspiciousInfo.m_friend4PlayerGiveWordList.Contains(p1))
 		{
-			_0024Lsb.m_wordsAuspiciousInfo.m_friend4PlayerGiveWordList.Add(_1);
-			_0024Lsb._0024uGd();
+			_0024iSb.m_wordsAuspiciousInfo.m_friend4PlayerGiveWordList.Add(p1);
+			_0024iSb._0024wHd();
 		}
 	}
 
-	public void _0024jze()
+	public void _0024yaE()
 	{
-		_0024Lsb.m_wordsAuspiciousInfo.m_friend4PlayerGiveWordList.Clear();
-		_0024Lsb._0024uGd();
+		_0024iSb.m_wordsAuspiciousInfo.m_friend4PlayerGiveWordList.Clear();
+		_0024iSb._0024wHd();
 	}
 
-	public List<string> _0024Jze()
+	public List<string> _0024YaE()
 	{
-		return _0024Lsb.m_wordsAuspiciousInfo.m_friend4PlayerGiveWordList;
+		return _0024iSb.m_wordsAuspiciousInfo.m_friend4PlayerGiveWordList;
 	}
 
-	public int _0024kze()
+	public int _0024zaE()
 	{
-		return _0024Lsb.m_wordsAuspiciousInfo.m_activityId;
+		return _0024iSb.m_wordsAuspiciousInfo.m_activityId;
 	}
 
-	public void _0024Kze(int _1)
+	public void _0024ZaE(int p1)
 	{
-		_0024Lsb.m_wordsAuspiciousInfo.m_activityId = _1;
-		_0024Lsb._0024uGd();
+		_0024iSb.m_wordsAuspiciousInfo.m_activityId = p1;
+		_0024iSb._0024wHd();
 	}
 
-	public void _0024lze(int _1)
+	public void _0024aAE(int p1)
 	{
-		_0024Lsb.m_wordsAuspiciousInfo.m_wordConfirmCount = _1;
-		_0024Lsb._0024uGd();
+		_0024iSb.m_wordsAuspiciousInfo.m_wordConfirmCount = p1;
+		_0024iSb._0024wHd();
 	}
 
-	public int _0024Lze()
+	public int _0024AAE()
 	{
-		return _0024Lsb.m_wordsAuspiciousInfo.m_wordConfirmCount;
+		return _0024iSb.m_wordsAuspiciousInfo.m_wordConfirmCount;
 	}
 
-	public List<int> _0024mze()
+	public List<int> _0024bAE()
 	{
-		return _0024Lsb.m_wordsAuspiciousInfo.m_receiveWordFromSystemList;
+		return _0024iSb.m_wordsAuspiciousInfo.m_receiveWordFromSystemList;
 	}
 
-	public void _0024Mze(List<int> _1)
+	public void _0024BAE(List<int> p1)
 	{
-		if (_1 != null && _1.Count > 0)
+		if (p1 != null && p1.Count > 0)
 		{
-			_0024Lsb.m_wordsAuspiciousInfo.m_receiveWordFromSystemList.Clear();
-			_0024Lsb.m_wordsAuspiciousInfo.m_receiveWordFromSystemList.AddRange(_1);
-			_0024Lsb._0024uGd();
+			_0024iSb.m_wordsAuspiciousInfo.m_receiveWordFromSystemList.Clear();
+			_0024iSb.m_wordsAuspiciousInfo.m_receiveWordFromSystemList.AddRange(p1);
+			_0024iSb._0024wHd();
 		}
 	}
 
-	public void _0024nze()
+	public void _0024cAE()
 	{
-		_0024Lsb.m_wordsAuspiciousInfo.m_receiveWordFromSystemList.Clear();
-		_0024Lsb._0024uGd();
+		_0024iSb.m_wordsAuspiciousInfo.m_receiveWordFromSystemList.Clear();
+		_0024iSb._0024wHd();
 	}
 
-	public void _0024Nze()
+	public void _0024CAE()
 	{
-		_0024Lsb.m_wordsAuspiciousInfo = new WordsAuspiciousInfo();
-		_0024Lsb._0024uGd();
+		_0024iSb.m_wordsAuspiciousInfo = new WordsAuspiciousInfo();
+		_0024iSb._0024wHd();
 	}
 
-	public List<int> _0024oze()
+	public List<int> _0024dAE()
 	{
-		return _0024Lsb.m_friendAidCharIds;
+		return _0024iSb.m_friendAidCharIds;
 	}
 
-	public void _0024Oze(List<int> _1)
+	public void _0024DAE(List<int> p1)
 	{
-		_0024Lsb.m_friendAidCharIds.Clear();
-		_0024Lsb.m_friendAidCharIds.AddRange(_1);
-		_0024Lsb._0024uGd();
+		_0024iSb.m_friendAidCharIds.Clear();
+		_0024iSb.m_friendAidCharIds.AddRange(p1);
+		_0024iSb._0024wHd();
 	}
 
-	public void _0024pze()
+	public void _0024eAE()
 	{
-		_0024Lsb.m_friendAidDailyReputation = 0;
-		_0024Lsb.m_friendAidDailyUseRecordList.Clear();
-		_0024Lsb._0024uGd();
+		_0024iSb.m_friendAidDailyReputation = 0;
+		_0024iSb.m_friendAidDailyUseRecordList.Clear();
+		_0024iSb._0024wHd();
 	}
 
-	public void _0024Pze(int _1)
+	public void _0024EAE(int p1)
 	{
-		_0024Lsb.m_friendAidDailyReputation += _1;
-		_0024Lsb._0024uGd();
+		_0024iSb.m_friendAidDailyReputation += p1;
+		_0024iSb._0024wHd();
 	}
 
-	public int _0024qze()
+	public int _0024fAE()
 	{
-		return _0024Lsb.m_friendAidDailyReputation;
+		return _0024iSb.m_friendAidDailyReputation;
 	}
 
-	public FriendAidUseRecord _0024Qze(string _1)
+	public FriendAidUseRecord _0024FAE(string p1)
 	{
-		return _0024Lsb.m_friendAidDailyUseRecordList.Find((FriendAidUseRecord friendAidUseRecord) => friendAidUseRecord.UserId == _1);
+		return _0024iSb.m_friendAidDailyUseRecordList.Find((FriendAidUseRecord friendAidUseRecord) => friendAidUseRecord.UserId == p1);
 	}
 
-	public void _0024rze(string _1, int _1)
+	public void _0024gAE(string p1, int p2)
 	{
-		FriendAidUseRecord friendAidUseRecord = _0024Lsb.m_friendAidDailyUseRecordList.Find((FriendAidUseRecord friendAidUseRecord2) => friendAidUseRecord2.UserId == _1);
+		FriendAidUseRecord friendAidUseRecord = _0024iSb.m_friendAidDailyUseRecordList.Find((FriendAidUseRecord friendAidUseRecord2) => friendAidUseRecord2.UserId == p1);
 		if (friendAidUseRecord == null)
 		{
 			friendAidUseRecord = new FriendAidUseRecord
 			{
-				UserId = _1
+				UserId = p1
 			};
-			_0024Lsb.m_friendAidDailyUseRecordList.Add(friendAidUseRecord);
+			_0024iSb.m_friendAidDailyUseRecordList.Add(friendAidUseRecord);
 		}
 		int value = 0;
-		if (friendAidUseRecord.CharUseInfo.TryGetValue(_1, out value))
+		if (friendAidUseRecord.CharUseInfo.TryGetValue(p2, out value))
 		{
-			friendAidUseRecord.CharUseInfo.set_Item(_1, value + 1);
+			friendAidUseRecord.CharUseInfo.set_Item(p2, value + 1);
 		}
 		else
 		{
-			friendAidUseRecord.CharUseInfo.Add(_1, 1);
+			friendAidUseRecord.CharUseInfo.Add(p2, 1);
 		}
-		_0024Lsb._0024uGd();
+		_0024iSb._0024wHd();
 	}
 }

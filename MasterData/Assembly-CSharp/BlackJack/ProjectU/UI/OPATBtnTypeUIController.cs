@@ -40,9 +40,9 @@ public class OPATBtnTypeUIController : MonoBehaviour
 		m_redMark = transform.Find("RedMark").gameObject;
 	}
 
-	public void UpdateInfo(List<ulong> _1)
+	public void UpdateInfo(List<ulong> p1)
 	{
-		m_activityInstanceIds = _1;
+		m_activityInstanceIds = p1;
 		RefreshRedPoint();
 		string text = string.Empty;
 		switch (m_type)
@@ -50,22 +50,22 @@ public class OPATBtnTypeUIController : MonoBehaviour
 		case OperationalActivityBigType.OperationalActivityBigType_Benefits:
 			m_typeCtrl.SetToUIStateExtra("welfare");
 			m_typeBGCtrl.SetToUIStateExtra("welfare");
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_OperationalActivityBigTypeBenefit);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_OperationalActivityBigTypeBenefit);
 			break;
 		case OperationalActivityBigType.OperationalActivityBigType_Hot:
 			m_typeCtrl.SetToUIStateExtra("hot");
 			m_typeBGCtrl.SetToUIStateExtra("hot");
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_OperationalActivityBigTypeHot);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_OperationalActivityBigTypeHot);
 			break;
 		case OperationalActivityBigType.OperationalActivityBigType_Limit:
 			m_typeCtrl.SetToUIStateExtra("limit");
 			m_typeBGCtrl.SetToUIStateExtra("limit");
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_OperationalActivityBigTypeLimit);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_OperationalActivityBigTypeLimit);
 			break;
 		case OperationalActivityBigType.OperationalActivityBigType_HotSale:
 			m_typeCtrl.SetToUIStateExtra("hotsale");
 			m_typeBGCtrl.SetToUIStateExtra("hotsale");
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_OperationalActivityBigTypeHotSale);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_OperationalActivityBigTypeHotSale);
 			break;
 		}
 		m_title.text = text;
@@ -78,7 +78,7 @@ public class OPATBtnTypeUIController : MonoBehaviour
 		for (int i = 0; i < num; i++)
 		{
 			ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(m_activityInstanceIds.get_Item(i));
-			m_type = ((activityInfo != null && activityInfo._0024QIe() != null) ? activityInfo._0024QIe().ActivityBigType : m_type);
+			m_type = ((activityInfo != null && activityInfo._0024Fke() != null) ? activityInfo._0024Fke().ActivityBigType : m_type);
 			flag |= OperateActivityUIUtil.HaveRedPoint(activityInfo);
 			if (flag)
 			{
@@ -88,9 +88,9 @@ public class OPATBtnTypeUIController : MonoBehaviour
 		m_redMark.SetActiveSafely(flag);
 	}
 
-	public void UpdateSelect(OperationalActivityBigType _1)
+	public void UpdateSelect(OperationalActivityBigType p1)
 	{
-		m_stateCtrl.SetToUIStateExtra((m_type == _1) ? "Select" : "Unselect");
+		m_stateCtrl.SetToUIStateExtra((m_type == p1) ? "Select" : "Unselect");
 	}
 
 	private void OnBtnClick()

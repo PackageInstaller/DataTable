@@ -29,15 +29,15 @@ public class NankeDreamLimitedHeroUITask : LimitedHeroDisplayUITaskBase
 		}
 	};
 
-	public NankeDreamLimitedHeroUITask(string _1)
+	public NankeDreamLimitedHeroUITask(string p1)
 		: base("NankeDreamLimitedHeroUITask")
 	{
 	}
 
 	public static NankeDreamLimitedHeroUITask StartUITask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom("NankeDreamLimitedHeroUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is NankeDreamLimitedHeroUITask result))
+		UIIntentCustom p = new UIIntentCustom("NankeDreamLimitedHeroUITask");
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is NankeDreamLimitedHeroUITask result))
 		{
 			Debug.LogError("start NankeDreamLimitedHeroUITask failure");
 			return null;

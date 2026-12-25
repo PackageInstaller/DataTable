@@ -1,26 +1,21 @@
 using System;
 using System.Collections.Generic;
-using BlackJack.BJFramework.Runtime;
 using BlackJack.BJFramework.Runtime.Prefab;
 using BlackJack.BJFramework.Runtime.UI;
+using BlackJack.ConfigData;
 using BlackJack.ProjectU.Common;
-using BlackJack.ProjectU.Common.Components.Base;
 using BlackJack.ProjectU.Utility;
 using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
 
 namespace BlackJack.ProjectU.UI;
 
 public class BotGameFormationSortUIController : UIControllerBase
 {
-	private List<int> m_actorIdList = new List<int>();
+	private CharacterListItemUIController m_dragPreview;
 
-	private Dictionary<int, CharacterListItemUIController> m_heroItemDic = new Dictionary<int, CharacterListItemUIController>();
-
-	private GameObjectPool<CharacterListItemUIController> m_heroItemPool = new GameObjectPool<CharacterListItemUIController>();
-
-	private List<GameObject> m_numObjList = new List<GameObject>();
-
-	private List<Vector3> m_numPosList = new List<Vector3>();
+	private readonly GameObjectPool<BotGameFormationSortItemUIController> m_heroItemPool = new GameObjectPool<BotGameFormationSortItemUIController>();
 
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_mainStateCtrl;
@@ -34,94 +29,103 @@ public class BotGameFormationSortUIController : UIControllerBase
 	[AutoBind("./Detail/ConfirmButton", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_confirmButton;
 
-	[AutoBind("./Detail/Num", AutoBindAttribute.InitState.NotInit, false)]
-	public GameObject m_numRoot;
+	[AutoBind("./Prefab/ItemPrefab", AutoBindAttribute.InitState.Inactive, false)]
+	private GameObject m_itemPrefab;
 
-	public event Action<int> EventOnHeroItemClick;
+	[AutoBind("./Detail/AllHideButton", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_toggleAllButton;
+
+	[AutoBind("./Detail/AllHideButton/Text", AutoBindAttribute.InitState.NotInit, false)]
+	private Text m_toggleAllText;
+
+	public event Action<int, int> EventOnSwap;
+
+	public event Action<int> EventOnToggleHidden;
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_characterItemResPath), m_heroItemRoot.transform);
-		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(gameObject);
-		GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(gameObject);
-		m_heroItemPool.Setup(gameObject.gameObject, m_heroItemRoot);
-		gameObject.SetActiveSafely(_1: false);
-		m_numObjList.Clear();
-		m_numPosList.Clear();
-		foreach (GameObject child in m_numRoot.GetChildren())
-		{
-			m_numObjList.Add(child);
-			m_numPosList.Add(child.transform.localPosition);
-			child.SetActiveSafely(_1: false);
-		}
+		m_heroItemPool.Setup(m_itemPrefab, m_heroItemRoot);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void InitPanel(List<int> _1)
+	public void InitPanel(int p1)
 	{
-		m_heroItemPool.Deactive();
-		m_heroItemDic.Clear();
-		m_actorIdList.Clear();
-		for (int i = 0; i < _1.Count; i++)
+		GameObject asset = AssetUtility.GetAsset<GameObject>(ConstDefine.m_characterItemResPath);
+		for (int i = 0; i < p1; i++)
 		{
-			if (_1.get_Item(i) == 0)
+			BotGameFormationSortItemUIController botGameFormationSortItemUIController = m_heroItemPool.Refresh(i, out var p2);
+			if (p2)
 			{
-				continue;
+				botGameFormationSortItemUIController.Setup(this, asset);
 			}
-			CharacterShowInfo characterShowInfo = ((GameStaticVar.gamePlayer._0024qmD(_1.get_Item(i)) is StaticActor staticActor) ? new CharacterShowInfo(staticActor) : null);
-			if (characterShowInfo != null)
-			{
-				m_actorIdList.Add(_1.get_Item(i));
-				bool _2 = false;
-				CharacterListItemUIController characterListItemUIController = m_heroItemPool.Allocate(out _2);
-				if (_2)
-				{
-					characterListItemUIController.BindFields();
-					characterListItemUIController.Init();
-					characterListItemUIController.EventOnHeroItemClick = (Action<CharacterListItemUIController>)Delegate.Combine(characterListItemUIController.EventOnHeroItemClick, new Action<CharacterListItemUIController>(OnHeroItemClick));
-				}
-				characterListItemUIController.Initialize(characterShowInfo, i, CharacterListItemUIController.CharacterListItemType.CharacterChg);
-				characterListItemUIController.SetCollectionActive(_1: false);
-				m_heroItemDic.set_Item(_1.get_Item(i), characterListItemUIController);
-			}
+			botGameFormationSortItemUIController.InitSlot(i);
+		}
+		m_heroItemPool.DeactiveFrom(p1);
+	}
+
+	public void UpdatePanel(Dictionary<int, int> p1, HashSet<int> p2, bool p3, bool p4)
+	{
+		List<BotGameFormationSortItemUIController> list = m_heroItemPool.GetList();
+		bool flag = false;
+		for (int i = 0; i < p1.Count; i++)
+		{
+			int num = p1.get_Item(i);
+			flag |= list.get_Item(i).Refresh(num, p3, p2.Contains(num));
+		}
+		m_toggleAllButton.SetActiveSafely(p3 & flag);
+		if (p3 & flag)
+		{
+			m_toggleAllText.SetTextSafely((p4 ? StringTableId.StringTableId_AllShowTip : StringTableId.StringTableId_AllHideTip).GetString());
 		}
 	}
 
-	public void UpdatePanel(Dictionary<int, int> _1)
+	internal void Swap(int p1, int p2)
 	{
-		foreach (GameObject numObj in m_numObjList)
+		EventOnSwap?.Invoke(p1, p2);
+	}
+
+	internal void ToggleHidden(int p1)
+	{
+		EventOnToggleHidden?.Invoke(p1);
+	}
+
+	internal bool TryShowDragPreview(CharacterListItemUIController p1, PointerEventData p2)
+	{
+		if (m_dragPreview != null && m_dragPreview.gameObject.activeSelf)
 		{
-			numObj.SetActiveSafely(_1: false);
+			return false;
 		}
-		foreach (CharacterListItemUIController value in m_heroItemDic.Values)
+		if (m_dragPreview == null)
 		{
-			value.SetSelectIndex(_1: false);
+			GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_characterItemResPath), p1.transform.parent, p3: false);
+			gameObject.transform.SetParent(transform, worldPositionStays: true);
+			CanvasGroup orAddComponent = gameObject.GetOrAddComponent<CanvasGroup>();
+			orAddComponent.blocksRaycasts = false;
+			orAddComponent.interactable = false;
+			m_dragPreview = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(gameObject);
 		}
-		foreach (KeyValuePair<int, int> item in _1)
+		m_dragPreview.SetActiveSafely(p2: true);
+		m_dragPreview.Initialize(p1.ShowInfo, p1.IndexCtrl, CharacterListItemUIController.CharacterListItemType.CharacterChg);
+		m_dragPreview.SetFormationHidden(p1: false);
+		MoveDragPreview(p2);
+		return true;
+	}
+
+	internal void MoveDragPreview(PointerEventData p1)
+	{
+		if (RectTransformUtility.ScreenPointToWorldPointInRectangle((RectTransform)transform, p1.position, p1.pressEventCamera, out var worldPoint))
 		{
-			if (m_heroItemDic.ContainsKey(item.Value))
-			{
-				m_heroItemDic.get_Item(item.Value).SetSelectIndex(_1: true);
-				GameObject valueSafely = m_numObjList.GetValueSafely(item.Key);
-				if (valueSafely != null)
-				{
-					valueSafely.SetActiveSafely(_1: true);
-					valueSafely.transform.localPosition = m_numPosList.GetValueSafely(m_actorIdList.IndexOf(item.Value));
-				}
-			}
+			m_dragPreview.transform.position = worldPoint;
 		}
 	}
 
-	private void OnHeroItemClick(CharacterListItemUIController _1)
+	internal void HideDragPreview()
 	{
-		if (EventOnHeroItemClick != null)
-		{
-			EventOnHeroItemClick(_1.ShowInfo.m_confInfo.ID);
-		}
+		m_dragPreview.SetActiveSafely(p2: false);
 	}
 }

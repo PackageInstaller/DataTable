@@ -41,20 +41,20 @@ public class GameAnnouncementItemUIController : UIControllerBase
 		SetToggleValueChangedListener("m_toggle", OnToggle);
 	}
 
-	public void UpdateInfo(GameAnnouncementUIController.LoginAnnouncement.AnnounceType _1, int _1, GameAnnouncementUIController.LoginAnnouncement _1)
+	public void UpdateInfo(GameAnnouncementUIController.LoginAnnouncement.AnnounceType p1, int p2, GameAnnouncementUIController.LoginAnnouncement p3)
 	{
-		mData = _1;
-		meAnnouncementType = _1;
+		mData = p3;
+		meAnnouncementType = p1;
 		meType = ((meAnnouncementType != GameAnnouncementUIController.LoginAnnouncement.AnnounceType.Notice) ? E_TYPE.E_SMALL : E_TYPE.E_NOTICE);
-		miIndex = _1;
+		miIndex = p2;
 		m_month.text = mData.Month.ToString();
 		m_day.text = mData.Day.ToString();
 		m_name.text = mData.Name;
 	}
 
-	private void OnToggle(UIControllerBase _1, bool _1)
+	private void OnToggle(UIControllerBase p1, bool p2)
 	{
-		if ((m_announcementUIController != null) & _1)
+		if ((m_announcementUIController != null) & p2)
 		{
 			m_announcementUIController.ChangeAnnouncementContent(this);
 		}

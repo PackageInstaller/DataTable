@@ -150,20 +150,20 @@ public sealed class SelectCardDataSectionNtf : IMessage<SelectCardDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public SelectCardDataSectionNtf(SelectCardDataSectionNtf _1)
+	public SelectCardDataSectionNtf(SelectCardDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		NextAccumulateRewardId_ = _1.NextAccumulateRewardId_;
-		SurplusAccumulateSelectTimes_ = _1.SurplusAccumulateSelectTimes_;
-		DailySelectedPoolIds_ = _1.DailySelectedPoolIds_.Clone();
-		CardPools_ = _1.CardPools_.Clone();
-		GuaranteedTimesInfo_ = _1.GuaranteedTimesInfo_.Clone();
-		ExchangeTimes_ = _1.ExchangeTimes_.Clone();
-		PoolId2CondCardPoolUnlockInfo_ = _1.PoolId2CondCardPoolUnlockInfo_.Clone();
-		BackFlowGiftId2UsedFreeTimes_ = _1.BackFlowGiftId2UsedFreeTimes_.Clone();
-		SelectTimesByMonthCardDailyFree_ = _1.SelectTimesByMonthCardDailyFree_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		NextAccumulateRewardId_ = p1.NextAccumulateRewardId_;
+		SurplusAccumulateSelectTimes_ = p1.SurplusAccumulateSelectTimes_;
+		DailySelectedPoolIds_ = p1.DailySelectedPoolIds_.Clone();
+		CardPools_ = p1.CardPools_.Clone();
+		GuaranteedTimesInfo_ = p1.GuaranteedTimesInfo_.Clone();
+		ExchangeTimes_ = p1.ExchangeTimes_.Clone();
+		PoolId2CondCardPoolUnlockInfo_ = p1.PoolId2CondCardPoolUnlockInfo_.Clone();
+		BackFlowGiftId2UsedFreeTimes_ = p1.BackFlowGiftId2UsedFreeTimes_.Clone();
+		SelectTimesByMonthCardDailyFree_ = p1.SelectTimesByMonthCardDailyFree_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -173,63 +173,63 @@ public sealed class SelectCardDataSectionNtf : IMessage<SelectCardDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SelectCardDataSectionNtf);
+		return Equals(p1 as SelectCardDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SelectCardDataSectionNtf _1)
+	public bool Equals(SelectCardDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (NextAccumulateRewardId != _1.NextAccumulateRewardId)
+		if (NextAccumulateRewardId != p1.NextAccumulateRewardId)
 		{
 			return false;
 		}
-		if (SurplusAccumulateSelectTimes != _1.SurplusAccumulateSelectTimes)
+		if (SurplusAccumulateSelectTimes != p1.SurplusAccumulateSelectTimes)
 		{
 			return false;
 		}
-		if (!DailySelectedPoolIds_.Equals(_1.DailySelectedPoolIds_))
+		if (!DailySelectedPoolIds_.Equals(p1.DailySelectedPoolIds_))
 		{
 			return false;
 		}
-		if (!CardPools_.Equals(_1.CardPools_))
+		if (!CardPools_.Equals(p1.CardPools_))
 		{
 			return false;
 		}
-		if (!GuaranteedTimesInfo_.Equals(_1.GuaranteedTimesInfo_))
+		if (!GuaranteedTimesInfo_.Equals(p1.GuaranteedTimesInfo_))
 		{
 			return false;
 		}
-		if (!ExchangeTimes_.Equals(_1.ExchangeTimes_))
+		if (!ExchangeTimes_.Equals(p1.ExchangeTimes_))
 		{
 			return false;
 		}
-		if (!PoolId2CondCardPoolUnlockInfo.Equals(_1.PoolId2CondCardPoolUnlockInfo))
+		if (!PoolId2CondCardPoolUnlockInfo.Equals(p1.PoolId2CondCardPoolUnlockInfo))
 		{
 			return false;
 		}
-		if (!BackFlowGiftId2UsedFreeTimes.Equals(_1.BackFlowGiftId2UsedFreeTimes))
+		if (!BackFlowGiftId2UsedFreeTimes.Equals(p1.BackFlowGiftId2UsedFreeTimes))
 		{
 			return false;
 		}
-		if (SelectTimesByMonthCardDailyFree != _1.SelectTimesByMonthCardDailyFree)
+		if (SelectTimesByMonthCardDailyFree != p1.SelectTimesByMonthCardDailyFree)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -272,37 +272,37 @@ public sealed class SelectCardDataSectionNtf : IMessage<SelectCardDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Version);
 		}
 		if (NextAccumulateRewardId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(NextAccumulateRewardId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(NextAccumulateRewardId);
 		}
 		if (SurplusAccumulateSelectTimes != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SurplusAccumulateSelectTimes);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SurplusAccumulateSelectTimes);
 		}
-		DailySelectedPoolIds_.WriteTo(_1, _repeated_DailySelectedPoolIds_codec);
-		CardPools_.WriteTo(_1, _repeated_CardPools_codec);
-		GuaranteedTimesInfo_.WriteTo(_1, _repeated_GuaranteedTimesInfo_codec);
-		ExchangeTimes_.WriteTo(_1, _repeated_ExchangeTimes_codec);
-		PoolId2CondCardPoolUnlockInfo_.WriteTo(_1, _map_PoolId2CondCardPoolUnlockInfo_codec);
-		BackFlowGiftId2UsedFreeTimes_.WriteTo(_1, _map_BackFlowGiftId2UsedFreeTimes_codec);
+		DailySelectedPoolIds_.WriteTo(p1, _repeated_DailySelectedPoolIds_codec);
+		CardPools_.WriteTo(p1, _repeated_CardPools_codec);
+		GuaranteedTimesInfo_.WriteTo(p1, _repeated_GuaranteedTimesInfo_codec);
+		ExchangeTimes_.WriteTo(p1, _repeated_ExchangeTimes_codec);
+		PoolId2CondCardPoolUnlockInfo_.WriteTo(p1, _map_PoolId2CondCardPoolUnlockInfo_codec);
+		BackFlowGiftId2UsedFreeTimes_.WriteTo(p1, _map_BackFlowGiftId2UsedFreeTimes_codec);
 		if (SelectTimesByMonthCardDailyFree != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(SelectTimesByMonthCardDailyFree);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(SelectTimesByMonthCardDailyFree);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -340,77 +340,77 @@ public sealed class SelectCardDataSectionNtf : IMessage<SelectCardDataSectionNtf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SelectCardDataSectionNtf _1)
+	public void MergeFrom(SelectCardDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.NextAccumulateRewardId != 0)
+			if (p1.NextAccumulateRewardId != 0)
 			{
-				NextAccumulateRewardId = _1.NextAccumulateRewardId;
+				NextAccumulateRewardId = p1.NextAccumulateRewardId;
 			}
-			if (_1.SurplusAccumulateSelectTimes != 0)
+			if (p1.SurplusAccumulateSelectTimes != 0)
 			{
-				SurplusAccumulateSelectTimes = _1.SurplusAccumulateSelectTimes;
+				SurplusAccumulateSelectTimes = p1.SurplusAccumulateSelectTimes;
 			}
-			DailySelectedPoolIds_.Add(_1.DailySelectedPoolIds_);
-			CardPools_.Add(_1.CardPools_);
-			GuaranteedTimesInfo_.Add(_1.GuaranteedTimesInfo_);
-			ExchangeTimes_.Add(_1.ExchangeTimes_);
-			PoolId2CondCardPoolUnlockInfo_.Add(_1.PoolId2CondCardPoolUnlockInfo_);
-			BackFlowGiftId2UsedFreeTimes_.Add(_1.BackFlowGiftId2UsedFreeTimes_);
-			if (_1.SelectTimesByMonthCardDailyFree != 0)
+			DailySelectedPoolIds_.Add(p1.DailySelectedPoolIds_);
+			CardPools_.Add(p1.CardPools_);
+			GuaranteedTimesInfo_.Add(p1.GuaranteedTimesInfo_);
+			ExchangeTimes_.Add(p1.ExchangeTimes_);
+			PoolId2CondCardPoolUnlockInfo_.Add(p1.PoolId2CondCardPoolUnlockInfo_);
+			BackFlowGiftId2UsedFreeTimes_.Add(p1.BackFlowGiftId2UsedFreeTimes_);
+			if (p1.SelectTimesByMonthCardDailyFree != 0)
 			{
-				SelectTimesByMonthCardDailyFree = _1.SelectTimesByMonthCardDailyFree;
+				SelectTimesByMonthCardDailyFree = p1.SelectTimesByMonthCardDailyFree;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 16u:
-				NextAccumulateRewardId = _1.ReadInt32();
+				NextAccumulateRewardId = p1.ReadInt32();
 				break;
 			case 24u:
-				SurplusAccumulateSelectTimes = _1.ReadInt32();
+				SurplusAccumulateSelectTimes = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				DailySelectedPoolIds_.AddEntriesFrom(_1, _repeated_DailySelectedPoolIds_codec);
+				DailySelectedPoolIds_.AddEntriesFrom(p1, _repeated_DailySelectedPoolIds_codec);
 				break;
 			case 42u:
-				CardPools_.AddEntriesFrom(_1, _repeated_CardPools_codec);
+				CardPools_.AddEntriesFrom(p1, _repeated_CardPools_codec);
 				break;
 			case 50u:
-				GuaranteedTimesInfo_.AddEntriesFrom(_1, _repeated_GuaranteedTimesInfo_codec);
+				GuaranteedTimesInfo_.AddEntriesFrom(p1, _repeated_GuaranteedTimesInfo_codec);
 				break;
 			case 58u:
-				ExchangeTimes_.AddEntriesFrom(_1, _repeated_ExchangeTimes_codec);
+				ExchangeTimes_.AddEntriesFrom(p1, _repeated_ExchangeTimes_codec);
 				break;
 			case 66u:
-				PoolId2CondCardPoolUnlockInfo_.AddEntriesFrom(_1, _map_PoolId2CondCardPoolUnlockInfo_codec);
+				PoolId2CondCardPoolUnlockInfo_.AddEntriesFrom(p1, _map_PoolId2CondCardPoolUnlockInfo_codec);
 				break;
 			case 74u:
-				BackFlowGiftId2UsedFreeTimes_.AddEntriesFrom(_1, _map_BackFlowGiftId2UsedFreeTimes_codec);
+				BackFlowGiftId2UsedFreeTimes_.AddEntriesFrom(p1, _map_BackFlowGiftId2UsedFreeTimes_codec);
 				break;
 			case 80u:
-				SelectTimesByMonthCardDailyFree = _1.ReadInt32();
+				SelectTimesByMonthCardDailyFree = p1.ReadInt32();
 				break;
 			}
 		}

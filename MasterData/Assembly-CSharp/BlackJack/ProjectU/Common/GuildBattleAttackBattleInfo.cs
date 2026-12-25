@@ -7,10 +7,10 @@ namespace BlackJack.ProjectU.Common;
 public class GuildBattleAttackBattleInfo
 {
 	[CompilerGenerated]
-	private ulong _0024cIA;
+	private ulong _0024uIA;
 
 	[CompilerGenerated]
-	private DateTime _0024CIA;
+	private DateTime _0024UIA;
 
 	public GuildBattleDefFormationDetailInfo FormationInfo = new GuildBattleDefFormationDetailInfo();
 
@@ -25,12 +25,12 @@ public class GuildBattleAttackBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cIA;
+			return _0024uIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cIA = value;
+			_0024uIA = value;
 		}
 	}
 
@@ -39,12 +39,12 @@ public class GuildBattleAttackBattleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024CIA;
+			return _0024UIA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CIA = value;
+			_0024UIA = value;
 		}
 	}
 }

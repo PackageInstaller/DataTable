@@ -5,95 +5,95 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class AppointDataContainerBase : IAppointDataContainerBase
 {
-	private AppointDataSectionBase _0024eRb;
+	private AppointDataSectionBase _0024Asb;
 
-	public virtual void _0024TeD(AppointDataSectionBase _1)
+	public virtual void _0024VfD(AppointDataSectionBase p1)
 	{
-		_0024eRb = _1;
+		_0024Asb = p1;
 	}
 
-	public void _0024ise(AppointInfo _1)
+	public void _0024xte(AppointInfo p1)
 	{
-		_0024eRb.CurAppointInfo = _1;
-		_0024eRb._0024uGd();
+		_0024Asb.CurAppointInfo = p1;
+		_0024Asb._0024wHd();
 	}
 
-	public AppointInfo _0024Ise()
+	public AppointInfo _0024Xte()
 	{
-		return _0024eRb.CurAppointInfo;
+		return _0024Asb.CurAppointInfo;
 	}
 
-	public void _0024jse(int _1)
+	public void _0024yte(int p1)
 	{
-		_0024eRb.AutoUseEnergyFishCount = _1;
-		_0024eRb._0024uGd();
+		_0024Asb.AutoUseEnergyFishCount = p1;
+		_0024Asb._0024wHd();
 	}
 
-	public int _0024Jse()
+	public int _0024Yte()
 	{
-		return _0024eRb.AutoUseEnergyFishCount;
+		return _0024Asb.AutoUseEnergyFishCount;
 	}
 
-	public void _0024kse(int _1)
+	public void _0024zte(int p1)
 	{
-		_0024eRb.AutoUseBoxEnergyCount = _1;
-		_0024eRb._0024uGd();
+		_0024Asb.AutoUseBoxEnergyCount = p1;
+		_0024Asb._0024wHd();
 	}
 
-	public int _0024Kse()
+	public int _0024Zte()
 	{
-		return _0024eRb.AutoUseBoxEnergyCount;
+		return _0024Asb.AutoUseBoxEnergyCount;
 	}
 
-	public void _0024lse(GameFunctionType _1, bool _1)
+	public void _0024aTe(GameFunctionType p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			if (!_0024eRb.UseDailyRewardTimesFunctionTypeList.Contains(_1))
+			if (!_0024Asb.UseDailyRewardTimesFunctionTypeList.Contains(p1))
 			{
-				_0024eRb.UseDailyRewardTimesFunctionTypeList.Add(_1);
-				_0024eRb._0024uGd();
+				_0024Asb.UseDailyRewardTimesFunctionTypeList.Add(p1);
+				_0024Asb._0024wHd();
 			}
 		}
-		else if (_0024eRb.UseDailyRewardTimesFunctionTypeList.Remove(_1))
+		else if (_0024Asb.UseDailyRewardTimesFunctionTypeList.Remove(p1))
 		{
-			_0024eRb._0024uGd();
+			_0024Asb._0024wHd();
 		}
 	}
 
-	public List<GameFunctionType> _0024Lse()
+	public List<GameFunctionType> _0024ATe()
 	{
-		return _0024eRb.UseDailyRewardTimesFunctionTypeList;
+		return _0024Asb.UseDailyRewardTimesFunctionTypeList;
 	}
 
-	public void _0024mse(GameFunctionType _1)
+	public void _0024bTe(GameFunctionType p1)
 	{
-		_0024eRb.PreferUseDailyRewardTimesFunctionType = _1;
-		_0024eRb._0024uGd();
+		_0024Asb.PreferUseDailyRewardTimesFunctionType = p1;
+		_0024Asb._0024wHd();
 	}
 
-	public GameFunctionType _0024Mse()
+	public GameFunctionType _0024BTe()
 	{
-		return _0024eRb.PreferUseDailyRewardTimesFunctionType;
+		return _0024Asb.PreferUseDailyRewardTimesFunctionType;
 	}
 
-	public void _0024nse(GameFunctionType _1, int _1, int _1)
+	public void _0024cTe(GameFunctionType p1, int p2, int p3)
 	{
-		ulong appointUniqueLevelId = ConfigDataLoader.Instance.GetAppointUniqueLevelId(_1, _1);
-		if (!_0024eRb.UniqueLevelId2PassRound.ContainsKey(appointUniqueLevelId) || _0024eRb.UniqueLevelId2PassRound.get_Item(appointUniqueLevelId) > _1)
+		ulong appointUniqueLevelId = ConfigDataLoader.Instance.GetAppointUniqueLevelId(p1, p2);
+		if (!_0024Asb.UniqueLevelId2PassRound.ContainsKey(appointUniqueLevelId) || _0024Asb.UniqueLevelId2PassRound.get_Item(appointUniqueLevelId) > p3)
 		{
-			_0024eRb.UniqueLevelId2PassRound.set_Item(appointUniqueLevelId, _1);
-			_0024eRb._0024uGd();
+			_0024Asb.UniqueLevelId2PassRound.set_Item(appointUniqueLevelId, p3);
+			_0024Asb._0024wHd();
 		}
 	}
 
-	public int _0024Nse(GameFunctionType _1, int _1)
+	public int _0024CTe(GameFunctionType p1, int p2)
 	{
-		ulong appointUniqueLevelId = ConfigDataLoader.Instance.GetAppointUniqueLevelId(_1, _1);
-		if (!_0024eRb.UniqueLevelId2PassRound.ContainsKey(appointUniqueLevelId))
+		ulong appointUniqueLevelId = ConfigDataLoader.Instance.GetAppointUniqueLevelId(p1, p2);
+		if (!_0024Asb.UniqueLevelId2PassRound.ContainsKey(appointUniqueLevelId))
 		{
 			return int.MaxValue;
 		}
-		return _0024eRb.UniqueLevelId2PassRound.get_Item(appointUniqueLevelId);
+		return _0024Asb.UniqueLevelId2PassRound.get_Item(appointUniqueLevelId);
 	}
 }

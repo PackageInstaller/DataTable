@@ -30,18 +30,18 @@ public class NankeDreamDifficultySelectionUITask : RiftReviewDifficultySelection
 		}
 	};
 
-	public NankeDreamDifficultySelectionUITask(string _1)
+	public NankeDreamDifficultySelectionUITask(string p1)
 		: base("NankeDreamDifficultySelectionUITask")
 	{
 	}
 
-	public static NankeDreamDifficultySelectionUITask StartUITask(RiftChapterDifficult _1 = RiftChapterDifficult.RiftChapterDifficult_Hard, RiftChapterDifficult _1 = RiftChapterDifficult.RiftChapterDifficult_Normal, Action<RiftChapterDifficult> _1 = null)
+	public static NankeDreamDifficultySelectionUITask StartUITask(RiftChapterDifficult p1 = RiftChapterDifficult.RiftChapterDifficult_Hard, RiftChapterDifficult p2 = RiftChapterDifficult.RiftChapterDifficult_Normal, Action<RiftChapterDifficult> p3 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("NankeDreamDifficultySelectionUITask");
-		uIIntentCustom.SetParam("CurrentDifficulty", _1);
-		uIIntentCustom.SetParam("SelectedDifficulty", _1);
-		uIIntentCustom.SetParam("EventOnDifficultyChange", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is NankeDreamDifficultySelectionUITask result))
+		uIIntentCustom.SetParam("CurrentDifficulty", p1);
+		uIIntentCustom.SetParam("SelectedDifficulty", p2);
+		uIIntentCustom.SetParam("EventOnDifficultyChange", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is NankeDreamDifficultySelectionUITask result))
 		{
 			Debug.LogError("start NankeDreamDifficultySelectionUITask failure");
 			return null;

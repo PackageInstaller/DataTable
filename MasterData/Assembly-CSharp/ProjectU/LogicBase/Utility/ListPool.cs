@@ -7,15 +7,15 @@ public class ListPool<T>
 {
 	private List<ListUsePool<T>> _0024hf = new List<ListUsePool<T>>();
 
-	public ListUsePool<T> _0024Jf(int _1)
+	public ListUsePool<T> _0024Jf(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return null;
 		}
 		for (int i = 0; i < _0024hf.Count; i++)
 		{
-			if (_0024hf.get_Item(i).Capacity >= _1)
+			if (_0024hf.get_Item(i).Capacity >= p1)
 			{
 				ListUsePool<T> listUsePool = _0024hf.get_Item(i);
 				_0024hf.RemoveAt(i);
@@ -24,23 +24,23 @@ public class ListPool<T>
 			}
 		}
 		int num = 0;
-		for (int num2 = _1; num2 > 0; num2 >>= 1)
+		for (int num2 = p1; num2 > 0; num2 >>= 1)
 		{
 			num++;
 		}
 		int num3 = 1 << num;
 		if (num3 > 10000)
 		{
-			DebugUtility._0024Qdb("ListPool New Warning:Too Big List");
+			DebugUtility._0024wDb("ListPool New Warning:Too Big List");
 		}
 		ListUsePool<T> listUsePool2 = new ListUsePool<T>(num3);
 		listUsePool2._0024If(this);
 		return listUsePool2;
 	}
 
-	public void _0024kf(ListUsePool<T> _1)
+	public void _0024kf(ListUsePool<T> p1)
 	{
-		_0024hf.Add(_1);
-		_1._0024jf();
+		_0024hf.Add(p1);
+		p1._0024jf();
 	}
 }

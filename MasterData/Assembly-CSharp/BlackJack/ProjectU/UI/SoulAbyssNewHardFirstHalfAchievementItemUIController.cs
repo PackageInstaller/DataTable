@@ -30,23 +30,23 @@ public class SoulAbyssNewHardFirstHalfAchievementItemUIController : UIController
 
 	private event Action<int, GameObject> EventOnButtonClick;
 
-	public void Init(Action<int, GameObject> _1)
+	public void Init(Action<int, GameObject> p1)
 	{
 		m_iconButton.onClick.RemoveListener(OnButtonClick);
 		m_iconButton.onClick.AddListener(OnButtonClick);
 		EventOnButtonClick = null;
-		EventOnButtonClick = _1;
+		EventOnButtonClick = p1;
 	}
 
-	public void UpdateItem(AbyssChallengeRoundInfo _1, int _1, int _1)
+	public void UpdateItem(AbyssChallengeRoundInfo p1, int p2, int p3)
 	{
-		ConfigDataAbysslChallengeAchieveAssistInfo configDataAbysslChallengeAchieveAssistInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeAchieveAssistInfo(_1.AchievementRandomEffects.get_Item(_1));
+		ConfigDataAbysslChallengeAchieveAssistInfo configDataAbysslChallengeAchieveAssistInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeAchieveAssistInfo(p1.AchievementRandomEffects.get_Item(p3));
 		m_assistId = configDataAbysslChallengeAchieveAssistInfo?.ID ?? 0;
 		m_icon.sprite = AssetUtility.GetSprite(configDataAbysslChallengeAchieveAssistInfo?.Icon);
-		bool flag = _1.FirstHalfAchievementIds.Contains(_1);
+		bool flag = p1.FirstHalfAchievementIds.Contains(p2);
 		m_stateCtrl.SetToUIStateExtra(flag ? "Completed" : "Normal");
-		ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(_1);
-		m_nameText.text = ConfigDataUtils._0024MGb(configDataBattleAchievementInfo.NameStrKey);
+		ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(p2);
+		m_nameText.text = ConfigDataUtils._0024Shb(configDataBattleAchievementInfo.NameStrKey);
 		m_descText.SetTextSafely(configDataBattleAchievementInfo.Desc);
 	}
 

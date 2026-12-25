@@ -20,39 +20,39 @@ public struct GodDemonChangeJoinIntentData
 
 	public Action<int, int, int, int> OnJoinChang { get; private set; }
 
-	public GodDemonChangeJoinIntentData(int _1, Action _1 = null)
+	public GodDemonChangeJoinIntentData(int p1, Action p2 = null)
 	{
 		this = default;
-		SlotId = _1;
+		SlotId = p1;
 		CharDataType = CharacterDetailDataType.Normal;
 		EquipType = EquipSeparatorType.EquipSeparatorType_Unknow;
-		OnClose = _1;
+		OnClose = p2;
 		OnJoinChang = null;
 		FormationList = null;
 		LayerPriority = 0;
 	}
 
-	public GodDemonChangeJoinIntentData(int _1, EquipSeparatorType _1, Action _1 = null)
+	public GodDemonChangeJoinIntentData(int p1, EquipSeparatorType p2, Action p3 = null)
 	{
 		this = default;
-		SlotId = _1;
-		EquipType = _1;
-		CharDataType = ((_1 != EquipSeparatorType.EquipSeparatorType_Unknow) ? CharacterDetailDataType.EquipSeparator : CharacterDetailDataType.Normal);
-		OnClose = _1;
+		SlotId = p1;
+		EquipType = p2;
+		CharDataType = ((p2 != EquipSeparatorType.EquipSeparatorType_Unknow) ? CharacterDetailDataType.EquipSeparator : CharacterDetailDataType.Normal);
+		OnClose = p3;
 		OnJoinChang = null;
 		FormationList = null;
 		LayerPriority = 0;
 	}
 
-	public GodDemonChangeJoinIntentData(int _1, EquipSeparatorType _1, CharacterDetailDataType _1, Action<int, int, int, int> _1, Action _1, List<int> _1 = null, int _1 = 0)
+	public GodDemonChangeJoinIntentData(int p1, EquipSeparatorType p2, CharacterDetailDataType p3, Action<int, int, int, int> p4, Action p5, List<int> p6 = null, int p7 = 0)
 	{
 		this = default;
-		SlotId = _1;
-		CharDataType = _1;
-		EquipType = _1;
-		OnClose = _1;
-		OnJoinChang = _1;
-		FormationList = _1;
-		LayerPriority = _1;
+		SlotId = p1;
+		CharDataType = p3;
+		EquipType = p2;
+		OnClose = p5;
+		OnJoinChang = p4;
+		FormationList = p6;
+		LayerPriority = p7;
 	}
 }

@@ -50,29 +50,29 @@ public class FriendHelperUIController : UIControllerBase
 
 	public void UpdateFriendHelperInfo()
 	{
-		m_charIds = GameStaticVar.gamePlayer._0024wuD().ToList();
-		StaticActor staticActor = ((m_charIds.Count > 0) ? (GameStaticVar.gamePlayer._0024qmD(m_charIds.get_Item(0)) as StaticActor) : null);
+		m_charIds = GameStaticVar.gamePlayer._0024yvD().ToList();
+		StaticActor staticActor = ((m_charIds.Count > 0) ? (GameStaticVar.gamePlayer._0024snD(m_charIds.get_Item(0)) as StaticActor) : null);
 		m_char1Info = ((staticActor != null) ? new CharacterShowInfo(staticActor) : null);
-		StaticActor staticActor2 = ((m_charIds.Count > 1) ? (GameStaticVar.gamePlayer._0024qmD(m_charIds.get_Item(1)) as StaticActor) : null);
+		StaticActor staticActor2 = ((m_charIds.Count > 1) ? (GameStaticVar.gamePlayer._0024snD(m_charIds.get_Item(1)) as StaticActor) : null);
 		m_char2Info = ((staticActor2 != null) ? new CharacterShowInfo(staticActor2) : null);
 		m_helperChar1Ctrl.UpdateFriendHelperItem(m_char1Info);
 		m_helperChar2Ctrl.UpdateFriendHelperItem(m_char2Info);
 		m_helperCountText.text = m_charIds.Count + "/2";
-		long num = GameStaticVar.gamePlayer._0024fID(CurrencyType.CurrencyType_OldWorldCoin2) + GameStaticVar.gamePlayer._0024GJD(CurrencyType.CurrencyType_OldWorldCoin2);
-		m_fameGainedTodayText.text = GameStaticVar.gamePlayer._0024GJD(CurrencyType.CurrencyType_OldWorldCoin2) + "/" + num;
-		m_helperFame.text = GameStaticVar.gamePlayer._0024YuD().ToString();
+		long num = GameStaticVar.gamePlayer._0024hJD(CurrencyType.CurrencyType_OldWorldCoin2) + GameStaticVar.gamePlayer._0024IKD(CurrencyType.CurrencyType_OldWorldCoin2);
+		m_fameGainedTodayText.text = GameStaticVar.gamePlayer._0024IKD(CurrencyType.CurrencyType_OldWorldCoin2) + "/" + num;
+		m_helperFame.text = GameStaticVar.gamePlayer._0024AVD().ToString();
 	}
 
-	public UIProcess GetFriendHelperCloseProcess(bool _1)
+	public UIProcess GetFriendHelperCloseProcess(bool p1)
 	{
-		return m_friendHelperSettingCtrl.GetClosePanelProcess(_1);
+		return m_friendHelperSettingCtrl.GetClosePanelProcess(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
 		m_friendHelperSettingCtrl = GameObjectUtility.AddControllerToGameObject<FriendHelperSettingUIController>(m_friendHelperSetting);
-		m_friendHelperSettingCtrl.SetActiveSafely(_1: false);
+		m_friendHelperSettingCtrl.SetActiveSafely(p2: false);
 		m_friendHelperSettingCtrl.EventOnCharClick += OnSettingCharSelected;
 		m_helperChar1Ctrl = GameObjectUtility.AddControllerToGameObject<FriendHelperItemUIController>(m_helperChar1);
 		m_helperChar1Ctrl.EventOnHelperCharClick += OnFriendHelperSlotClick;
@@ -80,25 +80,25 @@ public class FriendHelperUIController : UIControllerBase
 		m_helperChar2Ctrl.EventOnHelperCharClick += OnFriendHelperSlotClick;
 	}
 
-	private void OnFriendHelperSlotClick(FriendHelperItemUIController _1)
+	private void OnFriendHelperSlotClick(FriendHelperItemUIController p1)
 	{
-		m_selectedHelperChar = _1;
+		m_selectedHelperChar = p1;
 		m_friendHelperSettingCtrl.ShowView();
 	}
 
-	private void OnSettingCharSelected(int _1)
+	private void OnSettingCharSelected(int p1)
 	{
-		int num = m_selectedHelperChar.m_showInfo?.m_info._0024MIC() ?? 0;
+		int num = m_selectedHelperChar.m_showInfo?.m_info._0024IJC() ?? 0;
 		List<int> list = new List<int>();
 		list.AddRange(m_charIds);
 		if (num != 0)
 		{
 			int index = list.IndexOf(num);
-			list.set_Item(index, _1);
+			list.set_Item(index, p1);
 		}
 		else
 		{
-			list.Add(_1);
+			list.Add(p1);
 		}
 		if (EventOnAidSetCharacters != null)
 		{

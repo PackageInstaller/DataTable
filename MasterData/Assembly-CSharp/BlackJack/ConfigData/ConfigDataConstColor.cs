@@ -113,15 +113,15 @@ public sealed class ConfigDataConstColor : IMessage<ConfigDataConstColor>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataConstColor(ConfigDataConstColor _1)
+	public ConfigDataConstColor(ConfigDataConstColor p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		R_ = _1.R_;
-		G_ = _1.G_;
-		B_ = _1.B_;
-		A_ = _1.A_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		R_ = p1.R_;
+		G_ = p1.G_;
+		B_ = p1.B_;
+		A_ = p1.A_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -131,43 +131,43 @@ public sealed class ConfigDataConstColor : IMessage<ConfigDataConstColor>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataConstColor);
+		return Equals(p1 as ConfigDataConstColor);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataConstColor _1)
+	public bool Equals(ConfigDataConstColor p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(R, _1.R))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(R, p1.R))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(G, _1.G))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(G, p1.G))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(B, _1.B))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(B, p1.B))
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(A, _1.A))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(A, p1.A))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -208,36 +208,36 @@ public sealed class ConfigDataConstColor : IMessage<ConfigDataConstColor>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (R != 0f)
 		{
-			_1.WriteRawTag(29);
-			_1.WriteFloat(R);
+			p1.WriteRawTag(29);
+			p1.WriteFloat(R);
 		}
 		if (G != 0f)
 		{
-			_1.WriteRawTag(37);
-			_1.WriteFloat(G);
+			p1.WriteRawTag(37);
+			p1.WriteFloat(G);
 		}
 		if (B != 0f)
 		{
-			_1.WriteRawTag(45);
-			_1.WriteFloat(B);
+			p1.WriteRawTag(45);
+			p1.WriteFloat(B);
 		}
 		if (A != 0f)
 		{
-			_1.WriteRawTag(53);
-			_1.WriteFloat(A);
+			p1.WriteRawTag(53);
+			p1.WriteFloat(A);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -273,59 +273,59 @@ public sealed class ConfigDataConstColor : IMessage<ConfigDataConstColor>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataConstColor _1)
+	public void MergeFrom(ConfigDataConstColor p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.R != 0f)
+			if (p1.R != 0f)
 			{
-				R = _1.R;
+				R = p1.R;
 			}
-			if (_1.G != 0f)
+			if (p1.G != 0f)
 			{
-				G = _1.G;
+				G = p1.G;
 			}
-			if (_1.B != 0f)
+			if (p1.B != 0f)
 			{
-				B = _1.B;
+				B = p1.B;
 			}
-			if (_1.A != 0f)
+			if (p1.A != 0f)
 			{
-				A = _1.A;
+				A = p1.A;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 29u:
-				R = _1.ReadFloat();
+				R = p1.ReadFloat();
 				break;
 			case 37u:
-				G = _1.ReadFloat();
+				G = p1.ReadFloat();
 				break;
 			case 45u:
-				B = _1.ReadFloat();
+				B = p1.ReadFloat();
 				break;
 			case 53u:
-				A = _1.ReadFloat();
+				A = p1.ReadFloat();
 				break;
 			}
 		}

@@ -5,10 +5,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompSoulPlan : GamePlayerCompSoulPlanBase, IGamePlayerCompSoulPlan, IGamePlayerCompSoulPlanBase, IGamePlayerSoulPlanBase, IGamePlayerComp, IGamePlayerSoulPlan
 {
-	private ISoulPlanDataContainer _0024rfb;
+	private ISoulPlanDataContainer _0024OFb;
 
-	public GamePlayerCompSoulPlan(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompSoulPlan(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -18,84 +18,84 @@ public class GamePlayerCompSoulPlan : GamePlayerCompSoulPlanBase, IGamePlayerCom
 		{
 			return false;
 		}
-		_0024rfb = _0024fQB()._0024Sqd() as ISoulPlanDataContainer;
+		_0024OFb = _0024NrB()._0024Urd() as ISoulPlanDataContainer;
 		return true;
 	}
 
-	public void _0024rcD(SoulPlanInfo _1)
+	public void _0024tdD(SoulPlanInfo p1)
 	{
-		_1.m_name = _1.m_name.Trim();
-		_0024bjc(_1);
+		p1.m_name = p1.m_name.Trim();
+		_0024pJc(p1);
 	}
 
-	public void _0024RcD(int _1)
+	public void _0024TdD(int p1)
 	{
-		m_dcBase._0024liE(_1);
-		_0024gjc();
+		m_dcBase._0024BJE(p1);
+		_0024uJc();
 	}
 
-	public void _0024scD(int _1, int _1)
+	public void _0024udD(int p1, int p2)
 	{
-		SoulItemInfo[] array = m_compCharacter._0024qmD(_1)._0024riC();
-		int _2;
+		SoulItemInfo[] array = m_compCharacter._0024snD(p2)._0024njC();
+		int p3;
 		foreach (SoulItemInfo soulItemInfo in array)
 		{
-			if (soulItemInfo != null && !m_compCharacter._0024lND(_1, soulItemInfo.InstanceId, out _2))
+			if (soulItemInfo != null && !m_compCharacter._0024nOD(p2, soulItemInfo.InstanceId, out p3))
 			{
-				_0024hQB("GamePlayerCompSoulPlan::ApplySoulPlan take down soul fail. errCode={0} charId={1} soulInstanceId={2}", _2, _1, soulItemInfo.InstanceId);
+				_0024PrB("GamePlayerCompSoulPlan::ApplySoulPlan take down soul fail. errCode={0} charId={1} soulInstanceId={2}", p3, p2, soulItemInfo.InstanceId);
 				return;
 			}
 		}
-		SoulPlanInfo soulPlanInfo = m_dcBase._0024kiE(_1);
+		SoulPlanInfo soulPlanInfo = m_dcBase._0024AJE(p1);
 		for (int j = 0; j < soulPlanInfo.m_soulInstanceIds.Length; j++)
 		{
 			long num = soulPlanInfo.m_soulInstanceIds[j];
-			if (num != 0L && !m_compCharacter._0024kND(_1, num, j, out _2))
+			if (num != 0L && !m_compCharacter._0024mOD(p2, num, j, out p3))
 			{
-				_0024hQB("GamePlayerCompSoulPlan::ApplySoulPlan inlay soul fail. errCode={0} charId={1} soulInstanceId={2} slot={3}", _2, _1, num, j);
+				_0024PrB("GamePlayerCompSoulPlan::ApplySoulPlan inlay soul fail. errCode={0} charId={1} soulInstanceId={2} slot={3}", p3, p2, num, j);
 				break;
 			}
 		}
 	}
 
-	public void _0024ScD(int _1, bool _1)
+	public void _0024UdD(int p1, bool p2)
 	{
-		SoulPlanInfo soulPlanInfo = m_dcBase._0024kiE(_1);
+		SoulPlanInfo soulPlanInfo = m_dcBase._0024AJE(p1);
 		if (soulPlanInfo != null)
 		{
-			SoulPlanInfo soulPlanInfo2 = soulPlanInfo._0024Imb();
-			soulPlanInfo2.m_isTop = _1;
-			_0024bjc(soulPlanInfo2);
+			SoulPlanInfo soulPlanInfo2 = soulPlanInfo._0024OMb();
+			soulPlanInfo2.m_isTop = p2;
+			_0024pJc(soulPlanInfo2);
 		}
 	}
 
-	public IEnumerable<SoulFilterPlanInfo> _0024tcD()
+	public IEnumerable<SoulFilterPlanInfo> _0024vdD()
 	{
-		return _0024rfb._0024GfD();
+		return _0024OFb._0024IgD();
 	}
 
-	public void _0024TcD(SoulFilterPlanInfo _1)
+	public void _0024VdD(SoulFilterPlanInfo p1)
 	{
-		_0024Djc(_1);
+		_0024RJc(p1);
 	}
 
-	public void _0024ucD(int _1, SoulFilterPlanInfo _1)
+	public void _0024wdD(int p1, SoulFilterPlanInfo p2)
 	{
-		_0024ejc(_1, _1);
+		_0024sJc(p1, p2);
 	}
 
-	public void _0024UcD(int _1, string _1)
+	public void _0024WdD(int p1, string p2)
 	{
-		_0024Ejc(_1, _1);
+		_0024SJc(p1, p2);
 	}
 
-	public void _0024vcD(int _1)
+	public void _0024xdD(int p1)
 	{
-		_0024fjc(_1);
+		_0024tJc(p1);
 	}
 
-	public void _0024VcD(List<SoulFilterPlanInfo> _1)
+	public void _0024XdD(List<SoulFilterPlanInfo> p1)
 	{
-		_0024Fjc(_1);
+		_0024TJc(p1);
 	}
 }

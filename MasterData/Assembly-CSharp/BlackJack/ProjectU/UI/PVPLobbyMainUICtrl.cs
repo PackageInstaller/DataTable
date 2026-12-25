@@ -105,7 +105,7 @@ public class PVPLobbyMainUICtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_roomItemObj.SetActiveSafely(_1: false);
+		m_roomItemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_roomItemObj);
 		GameObjectUtility.AddControllerToGameObject<PVPLobbyRoomItemUICtrl>(m_roomItemObj);
 		m_easyObjectPool.GetPoolInfoByName("Room").prefab = m_roomItemObj;
@@ -119,21 +119,21 @@ public class PVPLobbyMainUICtrl : UIControllerBase
 		m_filteRoomBtn.onClick.AddListener(OnFilteRoomBtnClick);
 		m_filteBgBtn.onClick.AddListener(OnFilteRoomBtnClick);
 		m_refreshBtn.onClick.AddListener(OnRefreshRoomBtnClick);
-		m_filteQunXiongTog.SetIsOn(_1: true);
-		m_filteZhuLuTog.SetIsOn(_1: true);
+		m_filteQunXiongTog.SetIsOn(p1: true);
+		m_filteZhuLuTog.SetIsOn(p1: true);
 		m_filteQunXiongTog.onValueChanged.AddListener(OnFilteRoomQunXiongBtnClick);
 		m_filteZhuLuTog.onValueChanged.AddListener(OnFilteRoomZhuLuBtnClick);
 		m_explainBtn.onClick.AddListener(OnExplainBtnClick);
 		m_tagDescBgBtn.onClick.AddListener(OnTagDescBgBtnClick);
-		m_descRect.SetActiveSafely(_1: false);
-		m_filteRoomObj.SetActiveSafely(_1: false);
+		m_descRect.SetActiveSafely(p2: false);
+		m_filteRoomObj.SetActiveSafely(p2: false);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("Room" != _1))
+		if (!("Room" != p1))
 		{
-			PVPLobbyRoomItemUICtrl component = _1.GetComponent<PVPLobbyRoomItemUICtrl>();
+			PVPLobbyRoomItemUICtrl component = p2.GetComponent<PVPLobbyRoomItemUICtrl>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnItemNeedFill);
 			component.EventOnJoinRoomBtnClick += OnJoinRoomBtnClick;
@@ -141,9 +141,9 @@ public class PVPLobbyMainUICtrl : UIControllerBase
 		}
 	}
 
-	protected virtual void OnItemNeedFill(UIControllerBase _1)
+	protected virtual void OnItemNeedFill(UIControllerBase p1)
 	{
-		PVPLobbyRoomItemUICtrl pVPLobbyRoomItemUICtrl = _1 as PVPLobbyRoomItemUICtrl;
+		PVPLobbyRoomItemUICtrl pVPLobbyRoomItemUICtrl = p1 as PVPLobbyRoomItemUICtrl;
 		if (!(pVPLobbyRoomItemUICtrl == null))
 		{
 			int itemIndex = pVPLobbyRoomItemUICtrl.ItemIndex;
@@ -158,29 +158,29 @@ public class PVPLobbyMainUICtrl : UIControllerBase
 		}
 	}
 
-	public UIProcess CreateShowUIProcess(bool _1)
+	public UIProcess CreateShowUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(List<PVPLobbyRoomBaseInfo> _1, HashSet<RoomFilteType> _1)
+	public void UpdateView(List<PVPLobbyRoomBaseInfo> p1, HashSet<RoomFilteType> p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			Debug.LogError("PVPLobbyMainUICtrl roomInfoList is Null");
 			return;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024uYD(OperationalActivityType.OperationalActivityType_PVPLobby, ActivtyOpenLimitFlag.InOperation).FirstOrDefault();
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024wZD(OperationalActivityType.OperationalActivityType_PVPLobby, ActivtyOpenLimitFlag.InOperation).FirstOrDefault();
 		if (iLBOperationalActivityBase == null)
 		{
 			Debug.LogError("PVPLobby Conf Error");
 			return;
 		}
-		UpdateRoomFilteToggle(_1);
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
-		m_openTimeText.SetTextSafely(string.Format(StringTableId.StringTableId_ActivityTime.GetString(), iLBOperationalActivityBase._0024RIe().ToString(text), iLBOperationalActivityBase._0024sIe().ToString(text)));
-		m_roomInfoList = _1;
+		UpdateRoomFilteToggle(p2);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm);
+		m_openTimeText.SetTextSafely(string.Format(StringTableId.StringTableId_ActivityTime.GetString(), iLBOperationalActivityBase._0024Gke().ToString(text), iLBOperationalActivityBase._0024hke().ToString(text)));
+		m_roomInfoList = p1;
 		m_scrollView.totalCount = m_roomInfoList.Count;
 		m_scrollView.RefillCells();
 		if (m_roomInfoList.Count > 0)
@@ -241,11 +241,11 @@ public class PVPLobbyMainUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnJoinRoomBtnClick(int _1)
+	private void OnJoinRoomBtnClick(int p1)
 	{
 		if (EventOnJoinRoomBtnClick != null)
 		{
-			EventOnJoinRoomBtnClick(_1);
+			EventOnJoinRoomBtnClick(p1);
 		}
 	}
 
@@ -262,27 +262,27 @@ public class PVPLobbyMainUICtrl : UIControllerBase
 		m_filteRoomObj.SetActiveSafely(!m_filteRoomObj.activeSelf);
 	}
 
-	private void OnFilteRoomZhuLuBtnClick(bool _1)
+	private void OnFilteRoomZhuLuBtnClick(bool p1)
 	{
 		if (EventOnFilteRoomBtnClick != null)
 		{
-			EventOnFilteRoomBtnClick(RoomFilteType.ZhuLu, _1);
+			EventOnFilteRoomBtnClick(RoomFilteType.ZhuLu, p1);
 		}
 	}
 
-	private void OnFilteRoomQunXiongBtnClick(bool _1)
+	private void OnFilteRoomQunXiongBtnClick(bool p1)
 	{
 		if (EventOnFilteRoomBtnClick != null)
 		{
-			EventOnFilteRoomBtnClick(RoomFilteType.QunXiong, _1);
+			EventOnFilteRoomBtnClick(RoomFilteType.QunXiong, p1);
 		}
 	}
 
-	private void OnTagBtnClick(Transform _1, string _1)
+	private void OnTagBtnClick(Transform p1, string p2)
 	{
-		m_descRect.SetActiveSafely(_1: true);
-		m_tagDescText.SetTextSafely(_1);
-		RectTransform rectTransform = _1 as RectTransform;
+		m_descRect.SetActiveSafely(p2: true);
+		m_tagDescText.SetTextSafely(p2);
+		RectTransform rectTransform = p1 as RectTransform;
 		RectTransformUtility.ScreenPointToLocalPointInRectangle(m_descRect.parent as RectTransform, RectTransformUtility.WorldToScreenPoint(null, rectTransform.position), null, out var localPoint);
 		Vector2 vector = new Vector2(m_descRect.rect.width, (0f - m_descRect.rect.height) / 2f - 20f);
 		Vector2 anchoredPosition = localPoint + vector;
@@ -291,17 +291,17 @@ public class PVPLobbyMainUICtrl : UIControllerBase
 
 	private void OnTagDescBgBtnClick()
 	{
-		m_descRect.SetActiveSafely(_1: false);
+		m_descRect.SetActiveSafely(p2: false);
 	}
 
-	private void UpdateRoomFilteToggle(HashSet<RoomFilteType> _1)
+	private void UpdateRoomFilteToggle(HashSet<RoomFilteType> p1)
 	{
-		foreach (RoomFilteType item in _1)
+		foreach (RoomFilteType item in p1)
 		{
 			switch (item)
 			{
 			case RoomFilteType.ZhuLu:
-				if (_1.Count == 1)
+				if (p1.Count == 1)
 				{
 					m_filteZhuLuTog.interactable = false;
 				}
@@ -311,7 +311,7 @@ public class PVPLobbyMainUICtrl : UIControllerBase
 				}
 				break;
 			case RoomFilteType.QunXiong:
-				if (_1.Count == 1)
+				if (p1.Count == 1)
 				{
 					m_filteQunXiongTog.interactable = false;
 				}

@@ -3,7 +3,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.Guild.Base;
 
-public abstract class GuildCompSummaryBase(IGuildCompOwner _1) : GuildCompBase(_1), IGuildCompSummaryBase, IGuildCompBase, IGuildSummaryBase
+public abstract class GuildCompSummaryBase(IGuildCompOwner p1) : GuildCompBase(p1), IGuildCompSummaryBase, IGuildCompBase, IGuildSummaryBase
 {
 	protected GuildSummaryInfo m_guildSummaryInfo = new GuildSummaryInfo();
 
@@ -21,10 +21,10 @@ public abstract class GuildCompSummaryBase(IGuildCompOwner _1) : GuildCompBase(_
 		{
 			return false;
 		}
-		m_compBasicBase = _0024eG()._0024hcC();
-		m_compMembersBase = _0024eG()._0024HcC();
-		m_compActivityBase = _0024eG()._0024KcC();
-		m_compGuildBattleBase = _0024eG()._0024NcC();
+		m_compBasicBase = _0024eG()._0024cdC();
+		m_compMembersBase = _0024eG()._0024CdC();
+		m_compActivityBase = _0024eG()._0024FdC();
+		m_compGuildBattleBase = _0024eG()._0024IdC();
 		_0024pG();
 		return true;
 	}
@@ -38,7 +38,7 @@ public abstract class GuildCompSummaryBase(IGuildCompOwner _1) : GuildCompBase(_
 		return true;
 	}
 
-	public GuildSummaryInfo _0024EcC()
+	public GuildSummaryInfo _0024ZCC()
 	{
 		_0024pG();
 		return m_guildSummaryInfo;
@@ -46,18 +46,18 @@ public abstract class GuildCompSummaryBase(IGuildCompOwner _1) : GuildCompBase(_
 
 	protected void _0024pG()
 	{
-		m_guildSummaryInfo.GuildId = m_compBasicBase._0024wAC();
-		m_guildSummaryInfo.Announcement = m_compBasicBase._0024xAC();
-		m_guildSummaryInfo.MemberCount = m_compMembersBase._0024BBC().Count();
-		m_guildSummaryInfo.Chairman = m_compMembersBase._0024DBC();
-		m_guildSummaryInfo.GuildName = m_compBasicBase._0024WAC();
-		m_guildSummaryInfo.AutoJoin = m_compBasicBase._0024YAC();
-		m_guildSummaryInfo.LastWeekActivities = m_compMembersBase._0024JBC();
-		m_guildSummaryInfo.Fight = m_compMembersBase._0024kBC();
-		m_guildSummaryInfo.IsMemberFlowFrequently = m_compBasicBase._0024ebC();
-		m_guildSummaryInfo.LastWeekMemberActivity = m_compBasicBase._0024kbC();
-		m_guildSummaryInfo.LastRecruitTime = m_compBasicBase._0024KbC();
-		m_guildSummaryInfo.CompleteExpeditionCount = m_compActivityBase._0024qAC();
-		m_guildSummaryInfo.GuildBattleGradeScore = m_compGuildBattleBase._0024wbC();
+		m_guildSummaryInfo.GuildId = m_compBasicBase._0024rBC();
+		m_guildSummaryInfo.Announcement = m_compBasicBase._0024sBC();
+		m_guildSummaryInfo.MemberCount = m_compMembersBase._0024WcC().Count();
+		m_guildSummaryInfo.Chairman = m_compMembersBase._0024YcC();
+		m_guildSummaryInfo.GuildName = m_compBasicBase._0024RBC();
+		m_guildSummaryInfo.AutoJoin = m_compBasicBase._0024TBC();
+		m_guildSummaryInfo.LastWeekActivities = m_compMembersBase._0024ECC();
+		m_guildSummaryInfo.Fight = m_compMembersBase._0024fCC();
+		m_guildSummaryInfo.IsMemberFlowFrequently = m_compBasicBase._0024zBC();
+		m_guildSummaryInfo.LastWeekMemberActivity = m_compBasicBase._0024fcC();
+		m_guildSummaryInfo.LastRecruitTime = m_compBasicBase._0024FcC();
+		m_guildSummaryInfo.CompleteExpeditionCount = m_compActivityBase._0024lBC();
+		m_guildSummaryInfo.GuildBattleGradeScore = m_compGuildBattleBase._0024rcC();
 	}
 }

@@ -18,9 +18,9 @@ public class UnRealSea3DBLZCTagItemUIController : UIControllerBase
 
 	private RectTransform m_rectTransform;
 
-	public void SetBindSceneItem(UnRealSea3DBLZCSceneItemController _1)
+	public void SetBindSceneItem(UnRealSea3DBLZCSceneItemController p1)
 	{
-		m_sceneItem = _1;
+		m_sceneItem = p1;
 		m_sceneCameraTrans = m_sceneItem.LayerCamera.transform;
 		m_parentRect = transform.parent.GetComponent<RectTransform>();
 		m_rectTransform = GetComponent<RectTransform>();

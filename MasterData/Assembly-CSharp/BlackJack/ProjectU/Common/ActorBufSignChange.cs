@@ -4,26 +4,26 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufSignChange : ActorBufBase
 {
-	private readonly ActorSign _0024fj;
+	private readonly ActorSign _0024Fj;
 
-	public ActorSign ChangedSign => _0024fj;
+	public ActorSign ChangedSign => _0024Fj;
 
-	public ActorBufSignChange(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufSignChange(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
-		_0024fj = (ActorSign)_1.FuncParams.get_Item(0);
+		_0024Fj = (ActorSign)p2.FuncParams.get_Item(0);
 	}
 
-	public override void _0024IkC(BattleActorChar _1)
+	public override void _0024glC(BattleActorChar p1)
 	{
-		base._0024IkC(_1);
-		m_owner._0024Sab(m_owner._0024AFC(), _0024fj);
+		base._0024glC(p1);
+		m_owner._0024xAb(m_owner._0024wgC(), _0024Fj);
 	}
 
-	public override void _0024LkC()
+	public override void _0024jlC()
 	{
-		ActorSign value = m_owner._0024cFC();
-		m_owner._0024Sab(m_owner._0024AFC(), value);
-		base._0024LkC();
+		ActorSign value = m_owner._0024XgC();
+		m_owner._0024xAb(m_owner._0024wgC(), value);
+		base._0024jlC();
 	}
 }

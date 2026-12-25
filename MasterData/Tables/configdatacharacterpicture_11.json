@@ -1,5 +1,100 @@
 [
   {
+    "ID": 203602,
+    "ValidSpine": true,
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2036_ABS/Hero2036_Graphic_Prefab.prefab",
+    "WishCardSpineScale": 100,
+    "CharNameStrKey": "ST:9169"
+  },
+  {
+    "ID": 203603,
+    "WishCardSpineScale": 100,
+    "CharNameStrKey": "ST:9169"
+  },
+  {
+    "ID": 203604,
+    "ValidSpine": true,
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2036_Skin01_ABS/Hero2036_Skin01_Graphic_Prefab.prefab",
+    "WishCardSpineScale": 100,
+    "CharNameStrKey": "ST:273151"
+  },
+  {
+    "ID": 203605,
+    "ValidSpine": true,
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2036_Skin01_ABS/Hero2036_Skin01_Graphic_Prefab.prefab",
+    "WishCardSpineScale": 100,
+    "CharNameStrKey": "ST:9169"
+  },
+  {
+    "ID": 220001,
+    "WishCardSpineScale": 100,
+    "CharNameStrKey": "ST:100580"
+  },
+  {
+    "ID": 220002,
+    "ValidSpine": true,
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster310100_ABS/Monster310100_Graphic_Prefab.prefab",
+    "WishCardSpineScale": 100,
+    "CharNameStrKey": "ST:157223"
+  },
+  {
+    "ID": 220098,
+    "WishCardSpineScale": 100,
+    "CharNameStrKey": "ST:9169"
+  },
+  {
+    "ID": 220099,
+    "WishCardSpineScale": 100,
+    "CharNameStrKey": "ST:100580"
+  },
+  {
+    "ID": 220102,
+    "WishCardSpineScale": 100,
+    "CharNameStrKey": "ST:100581"
+  },
+  {
+    "ID": 220103,
+    "ValidSpine": true,
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster310100_ABS/Monster310100_Graphic_Prefab.prefab",
+    "WishCardSpineScale": 100,
+    "CharNameStrKey": "ST:100580"
+  },
+  {
+    "ID": 240704,
+    "ValidSpine": true,
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Boss/Boss240704_ABS/Boss240704_Graphic_Prefab.prefab",
+    "WishCardSpineScale": 100,
+    "CharNameStrKey": "ST:160927"
+  },
+  {
+    "ID": 250001,
+    "ValidSpine": true,
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2500_ABS/Hero2500_Graphic_Prefab.prefab",
+    "WishCardSpineScale": 100,
+    "CharNameStrKey": "ST:9169"
+  },
+  {
+    "ID": 250002,
+    "ValidSpine": true,
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2500_ABS/Hero2500_Graphic_Prefab.prefab",
+    "WishCardSpineScale": 100,
+    "CharNameStrKey": "ST:219442"
+  },
+  {
+    "ID": 250003,
+    "ValidSpine": true,
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2500_Skin01_ABS/Hero2500_Skin01_Graphic_Prefab.prefab",
+    "WishCardSpineScale": 100,
+    "CharNameStrKey": "ST:9169"
+  },
+  {
+    "ID": 250004,
+    "ValidSpine": true,
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2500_Skin01_ABS/Hero2500_Skin01_Graphic_Prefab.prefab",
+    "WishCardSpineScale": 100,
+    "CharNameStrKey": "ST:219442"
+  },
+  {
     "ID": 250005,
     "ValidSpine": true,
     "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2500_ABS/Hero2500_UI_Graphic_Prefab.prefab",
@@ -579,110 +674,5 @@
     "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
     "WishCardSpineScale": 100,
     "CharNameStrKey": "ST:4623"
-  },
-  {
-    "ID": 21030201,
-    "ValidSpine": true,
-    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
-    "WishCardSpineScale": 100,
-    "CharNameStrKey": "ST:4624"
-  },
-  {
-    "ID": 21030301,
-    "ValidSpine": true,
-    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
-    "WishCardSpineScale": 100,
-    "CharNameStrKey": "ST:4625"
-  },
-  {
-    "ID": 21110001,
-    "ValidSpine": true,
-    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
-    "WishCardSpineScale": 100,
-    "CharNameStrKey": "ST:4630"
-  },
-  {
-    "ID": 21110101,
-    "ValidSpine": true,
-    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
-    "WishCardSpineScale": 100,
-    "CharNameStrKey": "ST:4631"
-  },
-  {
-    "ID": 21120001,
-    "ValidSpine": true,
-    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
-    "WishCardSpineScale": 100,
-    "CharNameStrKey": "ST:1210"
-  },
-  {
-    "ID": 21120002,
-    "ValidSpine": true,
-    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
-    "WishCardSpineScale": 100,
-    "CharNameStrKey": "ST:100592"
-  },
-  {
-    "ID": 21120003,
-    "ValidSpine": true,
-    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
-    "WishCardSpineScale": 100,
-    "CharNameStrKey": "ST:100593"
-  },
-  {
-    "ID": 21120101,
-    "ValidSpine": true,
-    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
-    "WishCardSpineScale": 100,
-    "CharNameStrKey": "ST:4626"
-  },
-  {
-    "ID": 21200001,
-    "ValidSpine": true,
-    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
-    "WishCardSpineScale": 100,
-    "CharNameStrKey": "ST:6433"
-  },
-  {
-    "ID": 21200101,
-    "ValidSpine": true,
-    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
-    "WishCardSpineScale": 100,
-    "CharNameStrKey": "ST:6434"
-  },
-  {
-    "ID": 21200201,
-    "ValidSpine": true,
-    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
-    "WishCardSpineScale": 100,
-    "CharNameStrKey": "ST:6435"
-  },
-  {
-    "ID": 21200301,
-    "ValidSpine": true,
-    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
-    "WishCardSpineScale": 100,
-    "CharNameStrKey": "ST:4629"
-  },
-  {
-    "ID": 21200401,
-    "ValidSpine": true,
-    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
-    "WishCardSpineScale": 100,
-    "CharNameStrKey": "ST:93982"
-  },
-  {
-    "ID": 21200402,
-    "ValidSpine": true,
-    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster212004_ABS/Monster212004_Graphic_Prefab.prefab",
-    "WishCardSpineScale": 100,
-    "CharNameStrKey": "ST:9169"
-  },
-  {
-    "ID": 21200403,
-    "ValidSpine": true,
-    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster212004_ABS/Monster212004_Graphic_Prefab.prefab",
-    "WishCardSpineScale": 100,
-    "CharNameStrKey": "ST:132569"
   }
 ]

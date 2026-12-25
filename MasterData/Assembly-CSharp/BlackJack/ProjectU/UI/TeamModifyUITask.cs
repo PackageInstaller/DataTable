@@ -41,13 +41,13 @@ public class TeamModifyUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static TeamModifyUITask StartTask(UnchartedGroupInfo _1, UnchartedGroupItemInfo _1, Action<TeamModifyContext> _1)
+	public static TeamModifyUITask StartTask(UnchartedGroupInfo p1, UnchartedGroupItemInfo p2, Action<TeamModifyContext> p3)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(TeamModifyUITask).Name);
-		uIIntentCustom.SetParam("groupInfo", _1);
-		uIIntentCustom.SetParam("groupItemInfo", _1);
-		uIIntentCustom.SetParam("actionOnConfirm", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is TeamModifyUITask result))
+		uIIntentCustom.SetParam("groupInfo", p1);
+		uIIntentCustom.SetParam("groupItemInfo", p2);
+		uIIntentCustom.SetParam("actionOnConfirm", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is TeamModifyUITask result))
 		{
 			Debug.LogError("start TeamModifyUITask error! ");
 			return null;
@@ -55,28 +55,28 @@ public class TeamModifyUITask : UITask
 		return result;
 	}
 
-	public TeamModifyUITask(string _1)
-		: base(_1)
+	public TeamModifyUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_selectedGroupInfo = _1.GetClassParam<UnchartedGroupInfo>("groupInfo");
-		m_selectedGroupItemInfo = _1.GetClassParam<UnchartedGroupItemInfo>("groupItemInfo");
-		m_actionOnConfirm = _1.GetClassParam<Action<TeamModifyContext>>("actionOnConfirm");
+		m_selectedGroupInfo = p1.GetClassParam<UnchartedGroupInfo>("groupInfo");
+		m_selectedGroupItemInfo = p1.GetClassParam<UnchartedGroupItemInfo>("groupItemInfo");
+		m_actionOnConfirm = p1.GetClassParam<Action<TeamModifyContext>>("actionOnConfirm");
 	}
 
 	protected override void InitAllUIControllers()
@@ -115,11 +115,11 @@ public class TeamModifyUITask : UITask
 		Pause();
 	}
 
-	private void OnConfirm(TeamModifyContext _1)
+	private void OnConfirm(TeamModifyContext p1)
 	{
 		if (m_actionOnConfirm != null)
 		{
-			m_actionOnConfirm(_1);
+			m_actionOnConfirm(p1);
 		}
 	}
 }

@@ -34,15 +34,15 @@ public class UITaskPipeLineCtx
 		m_onPipelineEnd = null;
 	}
 
-	public void SetUpdateMask(ulong _1)
+	public void SetUpdateMask(ulong p1)
 	{
-		m_updateMask = _1;
+		m_updateMask = p1;
 	}
 
-	public void SetUpdateMask(params int[] _1)
+	public void SetUpdateMask(params int[] p1)
 	{
 		m_updateMask = 0uL;
-		foreach (int num in _1)
+		foreach (int num in p1)
 		{
 			if (num < 64)
 			{
@@ -51,27 +51,27 @@ public class UITaskPipeLineCtx
 		}
 	}
 
-	public void AddUpdateMask(int _1)
+	public void AddUpdateMask(int p1)
 	{
-		if (_1 < 64)
+		if (p1 < 64)
 		{
-			m_updateMask |= (ulong)(1L << _1);
+			m_updateMask |= (ulong)(1L << p1);
 		}
 	}
 
-	public void ClearUpdateMask(int _1)
+	public void ClearUpdateMask(int p1)
 	{
-		if (_1 < 64)
+		if (p1 < 64)
 		{
-			m_updateMask &= (ulong)(~(1 << _1));
+			m_updateMask &= (ulong)(~(1 << p1));
 		}
 	}
 
-	public bool IsNeedUpdate(int _1)
+	public bool IsNeedUpdate(int p1)
 	{
-		if (_1 < 64)
+		if (p1 < 64)
 		{
-			return (m_updateMask & (ulong)(1L << _1)) != 0;
+			return (m_updateMask & (ulong)(1L << p1)) != 0;
 		}
 		return false;
 	}

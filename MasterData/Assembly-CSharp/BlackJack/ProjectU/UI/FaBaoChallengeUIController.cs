@@ -106,21 +106,21 @@ public class FaBaoChallengeUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(int _1, List<int> _1, Dictionary<int, List<int>> _1)
+	public void UpdatePanel(int p1, List<int> p2, Dictionary<int, List<int>> p3)
 	{
-		m_levelDifficultys = _1;
-		m_difficultyId2LevelIds = _1;
-		m_timeTxt.text = OperateActivityUIUtil.GetTimeStr(GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_FaBaoChallenge));
+		m_levelDifficultys = p2;
+		m_difficultyId2LevelIds = p3;
+		m_timeTxt.text = OperateActivityUIUtil.GetTimeStr(GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_FaBaoChallenge));
 		UpdateRedMark();
 		m_kongfu.SetActiveSafely(EquipSeparatorWrapper.IsKongfu(OperationalActivityType.OperationalActivityType_FaBaoChallenge, FaBaoChallengeUtil.GetCurrActivityId()));
 		if (m_levelDifficultys.Count >= 1 && m_difficultyId2LevelIds.Count == m_levelDifficultys.Count)
 		{
-			UpdatePanelImp(_1);
+			UpdatePanelImp(p1);
 		}
 	}
 
@@ -129,12 +129,12 @@ public class FaBaoChallengeUIController : UIControllerBase
 		m_achieveRedMark.SetActiveSafely(FaBaoChallengeUtil.HaveMissionRedMark());
 	}
 
-	private void UpdatePanelImp(int _1)
+	private void UpdatePanelImp(int p1)
 	{
-		m_levelDifficulty = _1;
-		if (m_levelDifficultys.IndexOf(_1) == -1)
+		m_levelDifficulty = p1;
+		if (m_levelDifficultys.IndexOf(p1) == -1)
 		{
-			Debug.LogError("fabaochallenge error level difficulty:" + _1);
+			Debug.LogError("fabaochallenge error level difficulty:" + p1);
 			return;
 		}
 		ConfigDataFaBaoChallengeActivityInfo configDataFaBaoChallengeActivityInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataFaBaoChallengeActivityInfo(FaBaoChallengeUtil.GetCurrActivityId());
@@ -148,45 +148,45 @@ public class FaBaoChallengeUIController : UIControllerBase
 
 	private void UpdateFabaoLevelData()
 	{
-		FaBaoChallengeUtil.GetLevelFabaoInfo(m_levelDifficulty, out var , out var _2);
-		UIUtility.SetGameObjectChildrenActive(m_fabaoLevelParent.gameObject, _2 * 2);
-		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo();
+		FaBaoChallengeUtil.GetLevelFabaoInfo(m_levelDifficulty, out var p, out var p2);
+		UIUtility.SetGameObjectChildrenActive(m_fabaoLevelParent.gameObject, p2 * 2);
+		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(p);
 		if (configDataFaBaoInfo != null)
 		{
-			m_fabaoTitleTxt.text = ConfigDataUtils._0024MGb(configDataFaBaoInfo.NameStrKey);
-			for (int i = 0; i < _2 && i < m_fabaoLevelLst.Count; i++)
+			m_fabaoTitleTxt.text = ConfigDataUtils._0024Shb(configDataFaBaoInfo.NameStrKey);
+			for (int i = 0; i < p2 && i < m_fabaoLevelLst.Count; i++)
 			{
 				m_fabaoLevelLst.get_Item(i).UpdateItem(m_levelDifficulty, configDataFaBaoInfo.GetLevelInfo(i + 1));
 			}
-			int num = GameStaticVar.gamePlayer._0024tSD(m_levelDifficulty)?.FaBaoLevel ?? 1;
-			OnFabaoLevelItemClick(num);
+			int p3 = GameStaticVar.gamePlayer._0024vTD(m_levelDifficulty)?.FaBaoLevel ?? 1;
+			OnFabaoLevelItemClick(p3);
 		}
 	}
 
 	private void UpdateDifficultyLevelData()
 	{
-		string text = m_levelDifficultys.IndexOf(m_levelDifficulty) switch
+		string p = m_levelDifficultys.IndexOf(m_levelDifficulty) switch
 		{
 			1 => "Hard", 
 			0 => "Normal", 
 			_ => "Challenge", 
 		};
-		m_difficutyCtrl.SetToUIStateExtra(text);
-		m_difficultyStateCtrl.SetToUIStateExtra(text);
+		m_difficutyCtrl.SetToUIStateExtra(p);
+		m_difficultyStateCtrl.SetToUIStateExtra(p);
 		m_difficultyTxt.text = m_levelDifficulty.ToString();
 		List<int> list = m_difficultyId2LevelIds.get_Item(m_levelDifficulty);
-		bool  = false;
+		bool p2 = false;
 		for (int i = 0; i < list.Count; i++)
 		{
-			FaBaoChallengeItemUIController ctrl = m_itemPool.Refresh(i, out );
-			if ()
+			FaBaoChallengeItemUIController ctrl = m_itemPool.Refresh(i, out p2);
+			if (p2)
 			{
 				ctrl.m_button.OnClick.AddListener(() =>
 				{
 					OnLevelItemClick(ctrl.LevelId);
 				});
 			}
-			ctrl.UpdateItem(text, list.get_Item(i));
+			ctrl.UpdateItem(p, list.get_Item(i));
 		}
 		m_itemPool.DeactiveFrom(list.Count);
 	}
@@ -199,38 +199,38 @@ public class FaBaoChallengeUIController : UIControllerBase
 		}
 	}
 
-	private void OnDifficultyChange(int _1)
+	private void OnDifficultyChange(int p1)
 	{
-		UpdatePanelImp(_1);
+		UpdatePanelImp(p1);
 	}
 
-	private void OnLevelItemClick(int _1)
+	private void OnLevelItemClick(int p1)
 	{
 		if (!FaBaoChallengeUtil.CanOpen())
 		{
 			return;
 		}
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(_1);
+		ConfigDataFaBaoChallengeLevelInfo configDataFaBaoChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoChallengeLevelInfo(p1);
 		if (gamePlayer != null && configDataFaBaoChallengeLevelInfo != null)
 		{
-			_ = gamePlayer._0024tSD(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber;
-			if (!gamePlayer._0024Iwd(configDataFaBaoChallengeLevelInfo.LevelDifficulty, configDataFaBaoChallengeLevelInfo.LevelNumber))
+			_ = gamePlayer._0024vTD(configDataFaBaoChallengeLevelInfo.LevelDifficulty)?.HighestNumber;
+			if (!gamePlayer._0024Kxd(configDataFaBaoChallengeLevelInfo.LevelDifficulty, configDataFaBaoChallengeLevelInfo.LevelNumber))
 			{
-				Debug.Log("fabaochallenge level click unlock " + _1);
+				Debug.Log("fabaochallenge level click unlock " + p1);
 			}
 			else
 			{
-				FaBaoChallengeLevelUITask.StartUITask(_1);
+				FaBaoChallengeLevelUITask.StartUITask(p1);
 			}
 		}
 	}
 
-	private void OnFabaoLevelItemClick(int _1)
+	private void OnFabaoLevelItemClick(int p1)
 	{
 		foreach (FaBaoChallengeFaBaoLevelUIController item in m_fabaoLevelLst)
 		{
-			item.UpdateSelect(_1);
+			item.UpdateSelect(p1);
 		}
 	}
 

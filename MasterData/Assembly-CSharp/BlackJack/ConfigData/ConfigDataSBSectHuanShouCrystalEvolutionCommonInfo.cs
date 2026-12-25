@@ -104,15 +104,15 @@ public sealed class ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo : IMessag
 	[DebuggerNonUserCode]
 	public RepeatedField<int> AddStatus => AddStatus_;
 
-	public static ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo GetCommonConfByEvolveTimes(int _1)
+	public static ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo GetCommonConfByEvolveTimes(int p1)
 	{
 		if (!AllHasInit)
 		{
 			ConfigDataLoader.Instance.GetAllConfigDataSBSectHuanShouCrystalEvolutionCommonInfo();
 		}
-		if (s_CommonEvolutionInfoDict.ContainsKey(_1))
+		if (s_CommonEvolutionInfoDict.ContainsKey(p1))
 		{
-			return s_CommonEvolutionInfoDict.get_Item(_1);
+			return s_CommonEvolutionInfoDict.get_Item(p1);
 		}
 		return null;
 	}
@@ -123,15 +123,15 @@ public sealed class ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo : IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo(ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo _1)
+	public ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo(ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NeedLevel_ = _1.NeedLevel_;
-		UnlockSectLevel_ = _1.UnlockSectLevel_;
-		UnLockAbilityIndex_ = _1.UnLockAbilityIndex_;
-		AddStatus_ = _1.AddStatus_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NeedLevel_ = p1.NeedLevel_;
+		UnlockSectLevel_ = p1.UnlockSectLevel_;
+		UnLockAbilityIndex_ = p1.UnLockAbilityIndex_;
+		AddStatus_ = p1.AddStatus_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,43 +141,43 @@ public sealed class ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo : IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo);
+		return Equals(p1 as ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo _1)
+	public bool Equals(ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (NeedLevel != _1.NeedLevel)
+		if (NeedLevel != p1.NeedLevel)
 		{
 			return false;
 		}
-		if (UnlockSectLevel != _1.UnlockSectLevel)
+		if (UnlockSectLevel != p1.UnlockSectLevel)
 		{
 			return false;
 		}
-		if (UnLockAbilityIndex != _1.UnLockAbilityIndex)
+		if (UnLockAbilityIndex != p1.UnLockAbilityIndex)
 		{
 			return false;
 		}
-		if (!AddStatus_.Equals(_1.AddStatus_))
+		if (!AddStatus_.Equals(p1.AddStatus_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -215,32 +215,32 @@ public sealed class ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo : IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (NeedLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(NeedLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(NeedLevel);
 		}
 		if (UnlockSectLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(UnlockSectLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(UnlockSectLevel);
 		}
 		if (UnLockAbilityIndex != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(UnLockAbilityIndex);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(UnLockAbilityIndex);
 		}
-		AddStatus_.WriteTo(_1, _repeated_AddStatus_codec);
+		AddStatus_.WriteTo(p1, _repeated_AddStatus_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -273,32 +273,32 @@ public sealed class ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo : IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo _1)
+	public void MergeFrom(ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.NeedLevel != 0)
+		if (p1.NeedLevel != 0)
 		{
-			NeedLevel = _1.NeedLevel;
+			NeedLevel = p1.NeedLevel;
 		}
-		if (_1.UnlockSectLevel != 0)
+		if (p1.UnlockSectLevel != 0)
 		{
-			UnlockSectLevel = _1.UnlockSectLevel;
+			UnlockSectLevel = p1.UnlockSectLevel;
 		}
-		if (_1.UnLockAbilityIndex != 0)
+		if (p1.UnLockAbilityIndex != 0)
 		{
-			UnLockAbilityIndex = _1.UnLockAbilityIndex;
+			UnLockAbilityIndex = p1.UnLockAbilityIndex;
 		}
 		if (AddStatus_ == CommonFields.DefaultInts)
 		{
 			AddStatus_ = CommonFields.TempInts;
-			AddStatus_.Add(_1.AddStatus_);
+			AddStatus_.Add(p1.AddStatus_);
 			if (AddStatus_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -310,40 +310,40 @@ public sealed class ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo : IMessag
 		}
 		else
 		{
-			AddStatus_.Add(_1.AddStatus_);
+			AddStatus_.Add(p1.AddStatus_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				NeedLevel = _1.ReadInt32();
+				NeedLevel = p1.ReadInt32();
 				break;
 			case 32u:
-				UnlockSectLevel = _1.ReadInt32();
+				UnlockSectLevel = p1.ReadInt32();
 				break;
 			case 40u:
-				UnLockAbilityIndex = _1.ReadInt32();
+				UnLockAbilityIndex = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (AddStatus_ == CommonFields.DefaultInts)
 				{
 					AddStatus_ = CommonFields.TempInts;
-					AddStatus_.AddEntriesFrom(_1, _repeated_AddStatus_codec);
+					AddStatus_.AddEntriesFrom(p1, _repeated_AddStatus_codec);
 					if (AddStatus_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -355,7 +355,7 @@ public sealed class ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo : IMessag
 				}
 				else
 				{
-					AddStatus_.AddEntriesFrom(_1, _repeated_AddStatus_codec);
+					AddStatus_.AddEntriesFrom(p1, _repeated_AddStatus_codec);
 				}
 				break;
 			}

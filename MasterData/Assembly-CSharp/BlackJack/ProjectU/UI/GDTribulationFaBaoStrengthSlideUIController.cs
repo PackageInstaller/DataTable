@@ -127,9 +127,9 @@ public class GDTribulationFaBaoStrengthSlideUIController : UIControllerBase
 		}
 	}
 
-	public void ShowUI(int _1, int _1, int _1, bool _1 = true)
+	public void ShowUI(int p1, int p2, int p3, bool p4 = true)
 	{
-		if (_1)
+		if (p4)
 		{
 			m_mainStateCtrl.SetToUIStateExtra("Show");
 		}
@@ -137,7 +137,7 @@ public class GDTribulationFaBaoStrengthSlideUIController : UIControllerBase
 		{
 			m_upgradeStateCtrl.SetToUIStateExtra("UpGrade");
 		}
-		m_fabaoStrengthConf = ConfigDataLoader.Instance.GetConfigDataGDTribulationFabaoStrengthInfo(_1);
+		m_fabaoStrengthConf = ConfigDataLoader.Instance.GetConfigDataGDTribulationFabaoStrengthInfo(p2);
 		if (m_fabaoStrengthConf == null)
 		{
 			return;
@@ -145,35 +145,35 @@ public class GDTribulationFaBaoStrengthSlideUIController : UIControllerBase
 		m_titleText.SetTextSafely(m_fabaoStrengthConf.Name);
 		if (m_costRrefixSum == null)
 		{
-			int[] array = m_fabaoStrengthConf.LevelInfos.Select((FaBaoStrengthLevelInfo faBaoStrengthLevelInfo) => faBaoStrengthLevelInfo.NeedPoints).ToArray();
-			InitCostPrefixSum(array);
+			int[] p5 = m_fabaoStrengthConf.LevelInfos.Select((FaBaoStrengthLevelInfo faBaoStrengthLevelInfo) => faBaoStrengthLevelInfo.NeedPoints).ToArray();
+			InitCostPrefixSum(p5);
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p3);
 		if (configDataItemInfo != null && !string.IsNullOrEmpty(configDataItemInfo.ItemIcon))
 		{
 			m_costIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
 		}
 		m_faBaoActors.Clear();
-		if (((GamePlayer)GameStaticVar.gamePlayer)._0024Axd(_1, out var _2, out var _3, out var _4))
+		if (((GamePlayer)GameStaticVar.gamePlayer)._0024Cyd(p1, out var p6, out var p7, out var p8))
 		{
-			m_fabaoId = _2;
-			m_currentFaBaoLevel = _3;
-			m_slotId = _4.FirstOrDefault().Key;
+			m_fabaoId = p6;
+			m_currentFaBaoLevel = p7;
+			m_slotId = p8.FirstOrDefault().Key;
 			if (m_slotId == 0)
 			{
-				ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(_2);
+				ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(p6);
 				m_slotId = configDataFaBaoInfo.GetSoulSlotInfo(0)?.ID ?? 0;
 			}
-			m_currentSlotLevel = _4.FirstOrDefault().Value;
-			if (!m_faBaoActors.ContainsKey(_3))
+			m_currentSlotLevel = p8.FirstOrDefault().Value;
+			if (!m_faBaoActors.ContainsKey(p7))
 			{
-				IFaBaoActor value = ((GamePlayer)GameStaticVar.gamePlayer)._0024Hwd(_2, _3, _4);
+				IFaBaoActor value = ((GamePlayer)GameStaticVar.gamePlayer)._0024Jxd(p6, p7, p8);
 				m_faBaoActors.Add(m_currentSlotLevel, value);
 			}
 		}
 		int valueOrDefault = (m_fabaoStrengthConf.LevelInfos?.LastOrDefault()?.EffectNum).GetValueOrDefault();
 		m_isMaxLevel = m_currentSlotLevel >= valueOrDefault;
-		m_costItemCountInBag = GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType);
+		m_costItemCountInBag = GameStaticVar.gamePlayer._0024Sud(configDataItemInfo.ID, configDataItemInfo.ItemType);
 		m_maxSlideLevelLimit = m_currentSlotLevel;
 		for (int num = m_currentSlotLevel; num < m_costRrefixSum.Length && m_costRrefixSum[num] - m_costRrefixSum[m_currentSlotLevel] <= m_costItemCountInBag; num++)
 		{
@@ -209,27 +209,27 @@ public class GDTribulationFaBaoStrengthSlideUIController : UIControllerBase
 		UpdateCost(m_isMaxLevel);
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}
 
-	public void UpdateProps(int _1)
+	public void UpdateProps(int p1)
 	{
-		if (!m_faBaoActors.ContainsKey(_1))
+		if (!m_faBaoActors.ContainsKey(p1))
 		{
-			IFaBaoActor value = ((GamePlayer)GameStaticVar.gamePlayer)._0024Hwd(m_fabaoId, m_currentFaBaoLevel, new Dictionary<int, int> { { m_slotId, _1 } });
-			m_faBaoActors.Add(_1, value);
+			IFaBaoActor value = ((GamePlayer)GameStaticVar.gamePlayer)._0024Jxd(m_fabaoId, m_currentFaBaoLevel, new Dictionary<int, int> { { m_slotId, p1 } });
+			m_faBaoActors.Add(p1, value);
 		}
 		if (!m_faBaoActors.ContainsKey(0))
 		{
-			IFaBaoActor value2 = ((GamePlayer)GameStaticVar.gamePlayer)._0024Hwd(m_fabaoId, m_currentFaBaoLevel, new Dictionary<int, int> { { m_slotId, 0 } });
+			IFaBaoActor value2 = ((GamePlayer)GameStaticVar.gamePlayer)._0024Jxd(m_fabaoId, m_currentFaBaoLevel, new Dictionary<int, int> { { m_slotId, 0 } });
 			m_faBaoActors.Add(0, value2);
 		}
 		PropertiesId[] array = new PropertiesId[5]
@@ -242,37 +242,37 @@ public class GDTribulationFaBaoStrengthSlideUIController : UIControllerBase
 		};
 		for (int i = 0; i < array.Length; i++)
 		{
-			PropertiesId propertiesId = array[i];
+			PropertiesId p2 = array[i];
 			Text text = m_propList.get_Item(i);
-			Fix64 fix = m_faBaoActors.get_Item(_1)._0024qFC(propertiesId);
-			Fix64 fix2 = m_faBaoActors.get_Item(0)._0024qFC(propertiesId);
-			string propertyValueById = CharacterUtil.GetPropertyValueById((int)propertiesId, (int)(long)(fix - fix2));
+			Fix64 fix = m_faBaoActors.get_Item(p1)._0024LGC(p2);
+			Fix64 fix2 = m_faBaoActors.get_Item(0)._0024LGC(p2);
+			string propertyValueById = CharacterUtil.GetPropertyValueById((int)p2, (int)(long)(fix - fix2));
 			text.text = propertyValueById;
 		}
 	}
 
-	private void UpdateCost(bool _1 = false)
+	private void UpdateCost(bool p1 = false)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_costGo.SetActiveSafely(_1: false);
+			m_costGo.SetActiveSafely(p2: false);
 			return;
 		}
 		int num = (int)m_countSlider.value;
 		SetCostNum(m_costRrefixSum[num] - m_costRrefixSum[m_currentSlotLevel], m_costItemCountInBag);
-		m_costGo.SetActiveSafely(_1: true);
+		m_costGo.SetActiveSafely(p2: true);
 		m_fullState.SetToUIStateExtra(CanUpGrade(num) ? "Common" : "Grey");
 	}
 
-	public void SetCostNum(int _1, int _1)
+	public void SetCostNum(int p1, int p2)
 	{
-		if (_1 <= _1)
+		if (p1 <= p2)
 		{
-			m_costText.text = $"{_1}/{_1}";
+			m_costText.text = $"{p2}/{p1}";
 		}
 		else
 		{
-			m_costText.text = $"<color=#FF0000>{_1}</color>/{_1}";
+			m_costText.text = $"<color=#FF0000>{p2}</color>/{p1}";
 		}
 	}
 
@@ -285,42 +285,42 @@ public class GDTribulationFaBaoStrengthSlideUIController : UIControllerBase
 		}
 	}
 
-	private void OnSliderValueChange(float _1)
+	private void OnSliderValueChange(float p1)
 	{
 		if (!m_isMaxLevel)
 		{
-			if (_1 < (float)m_currentSlotLevel)
+			if (p1 < (float)m_currentSlotLevel)
 			{
-				_1 = m_currentSlotLevel;
+				p1 = m_currentSlotLevel;
 			}
-			else if (_1 > (float)m_maxSlideLevelLimit)
+			else if (p1 > (float)m_maxSlideLevelLimit)
 			{
-				_1 = m_maxSlideLevelLimit;
+				p1 = m_maxSlideLevelLimit;
 			}
-			else if (_1 < (float)(m_currentSlotLevel + 1))
+			else if (p1 < (float)(m_currentSlotLevel + 1))
 			{
-				_1 = m_currentSlotLevel + 1;
+				p1 = m_currentSlotLevel + 1;
 			}
 		}
 		else
 		{
-			_1 = (m_fabaoStrengthConf.LevelInfos?.LastOrDefault()?.EffectNum).GetValueOrDefault();
+			p1 = (m_fabaoStrengthConf.LevelInfos?.LastOrDefault()?.EffectNum).GetValueOrDefault();
 		}
-		if ((int)m_countSlider.value != (int)_1)
+		if ((int)m_countSlider.value != (int)p1)
 		{
-			m_countSlider.value = (int)_1;
+			m_countSlider.value = (int)p1;
 			return;
 		}
-		m_levelAfterText.SetTextSafely((int)_1);
-		UpdateProps((int)_1);
+		m_levelAfterText.SetTextSafely((int)p1);
+		UpdateProps((int)p1);
 		UpdateCost();
 	}
 
-	public bool CanUpGrade(int _1)
+	public bool CanUpGrade(int p1)
 	{
-		if (m_costRrefixSum[_1] - m_costRrefixSum[m_currentSlotLevel] <= m_costItemCountInBag)
+		if (m_costRrefixSum[p1] - m_costRrefixSum[m_currentSlotLevel] <= m_costItemCountInBag)
 		{
-			return _1 <= m_faBaoLevelLimit;
+			return p1 <= m_faBaoLevelLimit;
 		}
 		return false;
 	}
@@ -350,17 +350,17 @@ public class GDTribulationFaBaoStrengthSlideUIController : UIControllerBase
 		ActionOnClose?.Invoke();
 	}
 
-	private void InitCostPrefixSum(int[] _1)
+	private void InitCostPrefixSum(int[] p1)
 	{
-		if (_1 == null || _1.Length == 0)
+		if (p1 == null || p1.Length == 0)
 		{
 			throw new ArgumentException("数组不能为空");
 		}
-		m_costRrefixSum = new int[_1.Length + 1];
-		m_costRrefixSum[0] = _1[0];
-		for (int i = 1; i < _1.Length; i++)
+		m_costRrefixSum = new int[p1.Length + 1];
+		m_costRrefixSum[0] = p1[0];
+		for (int i = 1; i < p1.Length; i++)
 		{
-			m_costRrefixSum[i] = m_costRrefixSum[i - 1] + _1[i];
+			m_costRrefixSum[i] = m_costRrefixSum[i - 1] + p1[i];
 		}
 	}
 }

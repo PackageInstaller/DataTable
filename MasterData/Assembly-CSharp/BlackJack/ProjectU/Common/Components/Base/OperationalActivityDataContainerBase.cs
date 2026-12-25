@@ -6,229 +6,229 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class OperationalActivityDataContainerBase : IOperationalActivityDataContainerBase
 {
-	private OperationalActivityDataSectionBase _0024Ysb;
+	private OperationalActivityDataSectionBase _0024vSb;
 
-	public virtual void _0024nDE(OperationalActivityDataSectionBase _1)
+	public virtual void _0024DfE(OperationalActivityDataSectionBase p1)
 	{
-		_0024Ysb = _1;
+		_0024vSb = p1;
 	}
 
-	public OperationalActivityInfoBase _0024idE(ulong _1)
+	public OperationalActivityInfoBase _0024YeE(ulong p1)
 	{
-		return _0024Ysb.m_operationalActivityInfos.Find((OperationalActivityInfoBase operationalActivityInfoBase) => operationalActivityInfoBase.InstanceId == _1);
+		return _0024vSb.m_operationalActivityInfos.Find((OperationalActivityInfoBase operationalActivityInfoBase) => operationalActivityInfoBase.InstanceId == p1);
 	}
 
-	public T _0024idE<T>(ulong _1) where T : OperationalActivityInfoBase
+	public T _0024YeE<T>(ulong p1) where T : OperationalActivityInfoBase
 	{
-		return _0024Ysb.m_operationalActivityInfos.Find((OperationalActivityInfoBase operationalActivityInfoBase) => operationalActivityInfoBase.InstanceId == _1) as T;
+		return _0024vSb.m_operationalActivityInfos.Find((OperationalActivityInfoBase operationalActivityInfoBase) => operationalActivityInfoBase.InstanceId == p1) as T;
 	}
 
-	public bool _0024IdE(OperationalActivityInfoBase _1)
+	public bool _0024zeE(OperationalActivityInfoBase p1)
 	{
-		_0024Ysb.m_operationalActivityInfos.Add(_1);
-		_0024Ysb._0024uGd();
+		_0024vSb.m_operationalActivityInfos.Add(p1);
+		_0024vSb._0024wHd();
 		return true;
 	}
 
-	public bool _0024jdE(ulong _1)
+	public bool _0024ZeE(ulong p1)
 	{
-		OperationalActivityInfoBase operationalActivityInfoBase = _0024idE(_1);
+		OperationalActivityInfoBase operationalActivityInfoBase = _0024YeE(p1);
 		if (operationalActivityInfoBase == null)
 		{
 			return false;
 		}
-		_0024Ysb.m_operationalActivityInfos.Remove(operationalActivityInfoBase);
-		_0024Ysb._0024uGd();
+		_0024vSb.m_operationalActivityInfos.Remove(operationalActivityInfoBase);
+		_0024vSb._0024wHd();
 		return true;
 	}
 
-	public List<OperationalActivityInfoBase> _0024JdE()
+	public List<OperationalActivityInfoBase> _0024aEE()
 	{
-		return _0024Ysb.m_operationalActivityInfos;
+		return _0024vSb.m_operationalActivityInfos;
 	}
 
-	public void _0024kdE(ulong _1, DateTime _1)
+	public void _0024AEE(ulong p1, DateTime p2)
 	{
-		OperationalActivityInfoBase operationalActivityInfoBase = _0024idE(_1);
-		if (operationalActivityInfoBase != null && operationalActivityInfoBase.OperationShowTime != _1)
+		OperationalActivityInfoBase operationalActivityInfoBase = _0024YeE(p1);
+		if (operationalActivityInfoBase != null && operationalActivityInfoBase.OperationShowTime != p2)
 		{
-			operationalActivityInfoBase.OperationShowTime = _1;
-			_0024Ysb._0024uGd();
+			operationalActivityInfoBase.OperationShowTime = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024KdE(ulong _1, DateTime _1)
+	public void _0024bEE(ulong p1, DateTime p2)
 	{
-		OperationalActivityInfoBase operationalActivityInfoBase = _0024idE(_1);
-		if (operationalActivityInfoBase != null && operationalActivityInfoBase.OperationStartTime != _1)
+		OperationalActivityInfoBase operationalActivityInfoBase = _0024YeE(p1);
+		if (operationalActivityInfoBase != null && operationalActivityInfoBase.OperationStartTime != p2)
 		{
-			operationalActivityInfoBase.OperationStartTime = _1;
-			_0024Ysb._0024uGd();
+			operationalActivityInfoBase.OperationStartTime = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024ldE(ulong _1, DateTime _1)
+	public void _0024BEE(ulong p1, DateTime p2)
 	{
-		OperationalActivityInfoBase operationalActivityInfoBase = _0024idE(_1);
-		if (operationalActivityInfoBase != null && operationalActivityInfoBase.OperationEndTime != _1)
+		OperationalActivityInfoBase operationalActivityInfoBase = _0024YeE(p1);
+		if (operationalActivityInfoBase != null && operationalActivityInfoBase.OperationEndTime != p2)
 		{
-			operationalActivityInfoBase.OperationEndTime = _1;
-			_0024Ysb._0024uGd();
+			operationalActivityInfoBase.OperationEndTime = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024LdE(ulong _1, DateTime _1)
+	public void _0024cEE(ulong p1, DateTime p2)
 	{
-		OperationalActivityInfoBase operationalActivityInfoBase = _0024idE(_1);
-		if (operationalActivityInfoBase != null && operationalActivityInfoBase.GainRewardEndTime != _1)
+		OperationalActivityInfoBase operationalActivityInfoBase = _0024YeE(p1);
+		if (operationalActivityInfoBase != null && operationalActivityInfoBase.GainRewardEndTime != p2)
 		{
-			operationalActivityInfoBase.GainRewardEndTime = _1;
-			_0024Ysb._0024uGd();
+			operationalActivityInfoBase.GainRewardEndTime = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public bool _0024mdE(ulong _1, ulong _1)
+	public bool _0024CEE(ulong p1, ulong p2)
 	{
-		OperationalActivityInfoBase operationalActivityInfoBase = _0024idE(_1);
+		OperationalActivityInfoBase operationalActivityInfoBase = _0024YeE(p1);
 		if (operationalActivityInfoBase != null)
 		{
-			operationalActivityInfoBase.InstanceId = _1;
-			_0024Ysb._0024uGd();
+			operationalActivityInfoBase.InstanceId = p2;
+			_0024vSb._0024wHd();
 			return true;
 		}
 		return false;
 	}
 
-	public void _0024MdE(ulong _1, OperationalActivityEventTriggerStatus _1)
+	public void _0024dEE(ulong p1, OperationalActivityEventTriggerStatus p2)
 	{
-		OperationalActivityInfoBase operationalActivityInfoBase = _0024idE(_1);
-		if (operationalActivityInfoBase != null && operationalActivityInfoBase.TriggerStatus != _1)
+		OperationalActivityInfoBase operationalActivityInfoBase = _0024YeE(p1);
+		if (operationalActivityInfoBase != null && operationalActivityInfoBase.TriggerStatus != p2)
 		{
-			operationalActivityInfoBase.TriggerStatus = _1;
-			_0024Ysb._0024uGd();
+			operationalActivityInfoBase.TriggerStatus = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024ndE(ulong _1, int _1, int _1)
+	public void _0024DEE(ulong p1, int p2, int p3)
 	{
-		OperationalActivityInfoBase operationalActivityInfoBase = _0024idE(_1);
+		OperationalActivityInfoBase operationalActivityInfoBase = _0024YeE(p1);
 		if (operationalActivityInfoBase != null)
 		{
-			OperationalActivityEmbedMission operationalActivityEmbedMission = (operationalActivityInfoBase as MissionOperationalActivityInfo).Missions.get_Item(_1);
-			if (operationalActivityEmbedMission.Progress != _1)
+			OperationalActivityEmbedMission operationalActivityEmbedMission = (operationalActivityInfoBase as MissionOperationalActivityInfo).Missions.get_Item(p2);
+			if (operationalActivityEmbedMission.Progress != p3)
 			{
-				operationalActivityEmbedMission.Progress = _1;
-				_0024Ysb._0024uGd();
+				operationalActivityEmbedMission.Progress = p3;
+				_0024vSb._0024wHd();
 			}
 		}
 	}
 
-	public void _0024NdE(ulong _1, int _1, OperationalActivityMissionStatus _1)
+	public void _0024eEE(ulong p1, int p2, OperationalActivityMissionStatus p3)
 	{
-		OperationalActivityInfoBase operationalActivityInfoBase = _0024idE(_1);
-		if (operationalActivityInfoBase != null && operationalActivityInfoBase is MissionOperationalActivityInfo missionOperationalActivityInfo && _1 < missionOperationalActivityInfo.Missions.Count)
+		OperationalActivityInfoBase operationalActivityInfoBase = _0024YeE(p1);
+		if (operationalActivityInfoBase != null && operationalActivityInfoBase is MissionOperationalActivityInfo missionOperationalActivityInfo && p2 < missionOperationalActivityInfo.Missions.Count)
 		{
-			OperationalActivityEmbedMission operationalActivityEmbedMission = missionOperationalActivityInfo.Missions.get_Item(_1);
-			if (operationalActivityEmbedMission.Status != _1)
+			OperationalActivityEmbedMission operationalActivityEmbedMission = missionOperationalActivityInfo.Missions.get_Item(p2);
+			if (operationalActivityEmbedMission.Status != p3)
 			{
-				operationalActivityEmbedMission.Status = _1;
-				_0024Ysb._0024uGd();
+				operationalActivityEmbedMission.Status = p3;
+				_0024vSb._0024wHd();
 			}
 		}
 	}
 
-	public void _0024odE(ulong _1)
+	public void _0024EEE(ulong p1)
 	{
-		TurntableOperationalActivityInfo turntableOperationalActivityInfo = _0024gtc(_1);
+		TurntableOperationalActivityInfo turntableOperationalActivityInfo = _0024Auc(p1);
 		if (turntableOperationalActivityInfo != null)
 		{
 			turntableOperationalActivityInfo.AccLotteryTimes++;
-			_0024Ysb._0024uGd();
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024OdE(ulong _1, int _1)
+	public void _0024fEE(ulong p1, int p2)
 	{
-		TurntableOperationalActivityInfo turntableOperationalActivityInfo = _0024gtc(_1);
+		TurntableOperationalActivityInfo turntableOperationalActivityInfo = _0024Auc(p1);
 		if (turntableOperationalActivityInfo != null)
 		{
-			turntableOperationalActivityInfo.RewardIds.Add(_1);
-			_0024Ysb._0024uGd();
+			turntableOperationalActivityInfo.RewardIds.Add(p2);
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024pdE(ulong _1, RechargeBenefitLinkInfo _1)
+	public void _0024FEE(ulong p1, RechargeBenefitLinkInfo p2)
 	{
-		if (_0024idE(_1) is RechargeBenefitOperationActivityInfo rechargeBenefitOperationActivityInfo)
+		if (_0024YeE(p1) is RechargeBenefitOperationActivityInfo rechargeBenefitOperationActivityInfo)
 		{
-			rechargeBenefitOperationActivityInfo.LinkInfo = _1;
-			_0024Ysb._0024uGd();
+			rechargeBenefitOperationActivityInfo.LinkInfo = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024QdE(bool _1)
+	public void _0024hEE(bool p1)
 	{
-		_0024Ysb.m_isBackFlowClosed = _1;
+		_0024vSb.m_isBackFlowClosed = p1;
 	}
 
-	public bool _0024rdE()
+	public bool _0024HEE()
 	{
-		return _0024Ysb.m_isBackFlowClosed;
+		return _0024vSb.m_isBackFlowClosed;
 	}
 
-	public void _0024RdE(ulong _1, BackFlowActivityInfo _1)
+	public void _0024iEE(ulong p1, BackFlowActivityInfo p2)
 	{
-		if (_0024idE(_1) is BackFlowOperationalActivityInfo backFlowOperationalActivityInfo)
+		if (_0024YeE(p1) is BackFlowOperationalActivityInfo backFlowOperationalActivityInfo)
 		{
-			backFlowOperationalActivityInfo.BackFlowInfo = _1;
-			_0024Ysb._0024uGd();
+			backFlowOperationalActivityInfo.BackFlowInfo = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024sdE(ulong _1, DateTime _1)
+	public void _0024IEE(ulong p1, DateTime p2)
 	{
-		BackFlowOperationalActivityInfo backFlowOperationalActivityInfo = _0024idE<BackFlowOperationalActivityInfo>(_1);
+		BackFlowOperationalActivityInfo backFlowOperationalActivityInfo = _0024YeE<BackFlowOperationalActivityInfo>(p1);
 		if (backFlowOperationalActivityInfo != null && backFlowOperationalActivityInfo.BackFlowInfo != null)
 		{
 			backFlowOperationalActivityInfo.BackFlowInfo.LoginDays++;
-			backFlowOperationalActivityInfo.BackFlowInfo.LastLoginDate = _1;
-			_0024Ysb._0024uGd();
+			backFlowOperationalActivityInfo.BackFlowInfo.LastLoginDate = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024SdE(ulong _1, int _1, bool _1)
+	public void _0024jEE(ulong p1, int p2, bool p3)
 	{
-		if (!(_0024idE(_1) is BackFlowOperationalActivityInfo { BackFlowInfo: not null } backFlowOperationalActivityInfo))
+		if (!(_0024YeE(p1) is BackFlowOperationalActivityInfo { BackFlowInfo: not null } backFlowOperationalActivityInfo))
 		{
 			return;
 		}
-		if (backFlowOperationalActivityInfo.BackFlowInfo.RewardClaim != null && _1 > 0 && _1 <= backFlowOperationalActivityInfo.BackFlowInfo.RewardClaim.Count)
+		if (backFlowOperationalActivityInfo.BackFlowInfo.RewardClaim != null && p2 > 0 && p2 <= backFlowOperationalActivityInfo.BackFlowInfo.RewardClaim.Count)
 		{
-			backFlowOperationalActivityInfo.BackFlowInfo.RewardClaim.set_Item(_1 - 1, 1);
-			if (_1 && _1 <= backFlowOperationalActivityInfo.BackFlowInfo.ExtRewardClaim.Count)
+			backFlowOperationalActivityInfo.BackFlowInfo.RewardClaim.set_Item(p2 - 1, 1);
+			if (p3 && p2 <= backFlowOperationalActivityInfo.BackFlowInfo.ExtRewardClaim.Count)
 			{
-				backFlowOperationalActivityInfo.BackFlowInfo.ExtRewardClaim.set_Item(_1 - 1, 1);
+				backFlowOperationalActivityInfo.BackFlowInfo.ExtRewardClaim.set_Item(p2 - 1, 1);
 			}
 		}
-		_0024Ysb._0024uGd();
+		_0024vSb._0024wHd();
 	}
 
-	public void _0024tdE(ulong _1, int _1)
+	public void _0024JEE(ulong p1, int p2)
 	{
-		if (_0024idE(_1) is BackFlowOperationalActivityInfo { BackFlowInfo: not null } backFlowOperationalActivityInfo)
+		if (_0024YeE(p1) is BackFlowOperationalActivityInfo { BackFlowInfo: not null } backFlowOperationalActivityInfo)
 		{
-			if (backFlowOperationalActivityInfo.BackFlowInfo.MissionRewardClaim != null && _1 > 0 && _1 <= backFlowOperationalActivityInfo.BackFlowInfo.MissionRewardClaim.Count)
+			if (backFlowOperationalActivityInfo.BackFlowInfo.MissionRewardClaim != null && p2 > 0 && p2 <= backFlowOperationalActivityInfo.BackFlowInfo.MissionRewardClaim.Count)
 			{
-				backFlowOperationalActivityInfo.BackFlowInfo.MissionRewardClaim.set_Item(_1 - 1, 1);
+				backFlowOperationalActivityInfo.BackFlowInfo.MissionRewardClaim.set_Item(p2 - 1, 1);
 			}
-			_0024Ysb._0024uGd();
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024TdE(int _1)
+	public void _0024kEE(int p1)
 	{
 		Dictionary<int, ConfigDataBackFlowActivity> collection = ConfigDataLoader.Instance.GetAllConfigDataBackFlowActivity();
-		OperationalActivityInfoBase operationalActivityInfoBase = _0024JdE().Find((OperationalActivityInfoBase operationalActivityInfoBase2) =>
+		OperationalActivityInfoBase operationalActivityInfoBase = _0024aEE().Find((OperationalActivityInfoBase operationalActivityInfoBase2) =>
 		{
 			foreach (KeyValuePair<int, ConfigDataBackFlowActivity> item in collection)
 			{
@@ -241,129 +241,129 @@ public class OperationalActivityDataContainerBase : IOperationalActivityDataCont
 		});
 		if (operationalActivityInfoBase != null && operationalActivityInfoBase is BackFlowOperationalActivityInfo { BackFlowInfo: not null, BackFlowInfo: var backFlowInfo })
 		{
-			backFlowInfo.MissionScore += _1;
-			_0024Ysb._0024uGd();
+			backFlowInfo.MissionScore += p1;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024udE(ulong _1, bool _1)
+	public void _0024KEE(ulong p1, bool p2)
 	{
-		foreach (OperationalActivityInfoBase item in _0024JdE())
+		foreach (OperationalActivityInfoBase item in _0024aEE())
 		{
-			if (item.InstanceId == _1)
+			if (item.InstanceId == p1)
 			{
-				item.IsOpen = _1;
-				DebugUtility._0024qdb("SetOperationActivityOpenStatus: InsId={0} Status Change to {1}", _1, _1);
-				_0024Ysb._0024uGd();
+				item.IsOpen = p2;
+				DebugUtility._0024VDb("SetOperationActivityOpenStatus: InsId={0} Status Change to {1}", p1, p2);
+				_0024vSb._0024wHd();
 				return;
 			}
 		}
-		DebugUtility._0024qdb("SetOperationActivityOpenStatus: InsId={0}, not Found", _1);
+		DebugUtility._0024VDb("SetOperationActivityOpenStatus: InsId={0}, not Found", p1);
 	}
 
-	public void _0024WdE(ulong _1, bool _1)
+	public void _0024nEE(ulong p1, bool p2)
 	{
-		SpringFestivalActivityInfo springFestivalActivityInfo = _0024idE<SpringFestivalActivityInfo>(_1);
-		if (springFestivalActivityInfo != null && _1 != springFestivalActivityInfo.PrayerInfo.IsPrayerBoxRewarded)
+		SpringFestivalActivityInfo springFestivalActivityInfo = _0024YeE<SpringFestivalActivityInfo>(p1);
+		if (springFestivalActivityInfo != null && p2 != springFestivalActivityInfo.PrayerInfo.IsPrayerBoxRewarded)
 		{
-			springFestivalActivityInfo.PrayerInfo.IsPrayerBoxRewarded = _1;
-			_0024Ysb._0024uGd();
+			springFestivalActivityInfo.PrayerInfo.IsPrayerBoxRewarded = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024xdE(ulong _1, int _1, int _1)
+	public void _0024NEE(ulong p1, int p2, int p3)
 	{
-		LionDanceInfo lionDanceInfo = _0024idE<LionDanceInfo>(_1);
+		LionDanceInfo lionDanceInfo = _0024YeE<LionDanceInfo>(p1);
 		if (lionDanceInfo != null)
 		{
-			LionDanceSongInfo lionDanceSongInfo = lionDanceInfo.LionDanceSongInfos.Find((LionDanceSongInfo lionDanceSongInfo2) => lionDanceSongInfo2.SongConfId == _1);
+			LionDanceSongInfo lionDanceSongInfo = lionDanceInfo.LionDanceSongInfos.Find((LionDanceSongInfo lionDanceSongInfo2) => lionDanceSongInfo2.SongConfId == p2);
 			if (lionDanceSongInfo == null)
 			{
-				DebugUtility._0024rdb("UpdateSongHighestScore update failed not found song, songConfId={0}", _1);
+				DebugUtility._0024WDb("UpdateSongHighestScore update failed not found song, songConfId={0}", p2);
 			}
-			else if (lionDanceSongInfo.HighestScore != _1)
+			else if (lionDanceSongInfo.HighestScore != p3)
 			{
-				lionDanceSongInfo.HighestScore = _1;
-				_0024Ysb._0024uGd();
+				lionDanceSongInfo.HighestScore = p3;
+				_0024vSb._0024wHd();
 			}
 		}
 	}
 
-	public void _0024XdE(ulong _1, int _1, int _1)
+	public void _0024oEE(ulong p1, int p2, int p3)
 	{
-		LionDanceInfo lionDanceInfo = _0024idE<LionDanceInfo>(_1);
+		LionDanceInfo lionDanceInfo = _0024YeE<LionDanceInfo>(p1);
 		if (lionDanceInfo != null)
 		{
-			if (lionDanceInfo.LionDanceSongInfos.Find((LionDanceSongInfo lionDanceSongInfo) => lionDanceSongInfo.SongConfId == _1) == null)
+			if (lionDanceInfo.LionDanceSongInfos.Find((LionDanceSongInfo lionDanceSongInfo) => lionDanceSongInfo.SongConfId == p2) == null)
 			{
 				lionDanceInfo.LionDanceSongInfos.Add(new LionDanceSongInfo
 				{
-					HighestScore = _1,
-					SongConfId = _1
+					HighestScore = p3,
+					SongConfId = p2
 				});
 			}
-			_0024Ysb._0024uGd();
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024ydE(ulong _1, int _1)
+	public void _0024OEE(ulong p1, int p2)
 	{
-		LionDanceInfo lionDanceInfo = _0024idE<LionDanceInfo>(_1);
-		if (lionDanceInfo != null && _1 != lionDanceInfo.TodayLionDanceTimes)
+		LionDanceInfo lionDanceInfo = _0024YeE<LionDanceInfo>(p1);
+		if (lionDanceInfo != null && p2 != lionDanceInfo.TodayLionDanceTimes)
 		{
-			lionDanceInfo.TodayLionDanceTimes = _1;
-			_0024Ysb._0024uGd();
+			lionDanceInfo.TodayLionDanceTimes = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024YdE(ulong _1, int _1)
+	public void _0024pEE(ulong p1, int p2)
 	{
-		LionDanceInfo lionDanceInfo = _0024idE<LionDanceInfo>(_1);
-		if (lionDanceInfo != null && _1 != lionDanceInfo.AccumulateCompletedCount)
+		LionDanceInfo lionDanceInfo = _0024YeE<LionDanceInfo>(p1);
+		if (lionDanceInfo != null && p2 != lionDanceInfo.AccumulateCompletedCount)
 		{
-			lionDanceInfo.AccumulateCompletedCount = _1;
-			_0024Ysb._0024uGd();
+			lionDanceInfo.AccumulateCompletedCount = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024zdE(ulong _1, int _1)
+	public void _0024PEE(ulong p1, int p2)
 	{
-		MakeMoneyInfo makeMoneyInfo = _0024idE<MakeMoneyInfo>(_1);
-		if (makeMoneyInfo != null && makeMoneyInfo.HighestScore != _1)
+		MakeMoneyInfo makeMoneyInfo = _0024YeE<MakeMoneyInfo>(p1);
+		if (makeMoneyInfo != null && makeMoneyInfo.HighestScore != p2)
 		{
-			makeMoneyInfo.HighestScore = _1;
-			_0024Ysb._0024uGd();
+			makeMoneyInfo.HighestScore = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024ZdE(ulong _1, int _1)
+	public void _0024qEE(ulong p1, int p2)
 	{
-		MakeMoneyInfo makeMoneyInfo = _0024idE<MakeMoneyInfo>(_1);
-		if (makeMoneyInfo != null && makeMoneyInfo.Level != _1)
+		MakeMoneyInfo makeMoneyInfo = _0024YeE<MakeMoneyInfo>(p1);
+		if (makeMoneyInfo != null && makeMoneyInfo.Level != p2)
 		{
-			makeMoneyInfo.Level = _1;
-			_0024Ysb._0024uGd();
+			makeMoneyInfo.Level = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024aDE(ulong _1, int _1)
+	public void _0024QEE(ulong p1, int p2)
 	{
-		MakeMoneyInfo makeMoneyInfo = _0024idE<MakeMoneyInfo>(_1);
-		if (makeMoneyInfo != null && makeMoneyInfo.Exp != _1)
+		MakeMoneyInfo makeMoneyInfo = _0024YeE<MakeMoneyInfo>(p1);
+		if (makeMoneyInfo != null && makeMoneyInfo.Exp != p2)
 		{
-			makeMoneyInfo.Exp = _1;
-			_0024Ysb._0024uGd();
+			makeMoneyInfo.Exp = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024ADE(ulong _1, Dictionary<int, int> _1)
+	public void _0024rEE(ulong p1, Dictionary<int, int> p2)
 	{
-		MakeMoneyInfo makeMoneyInfo = _0024idE<MakeMoneyInfo>(_1);
+		MakeMoneyInfo makeMoneyInfo = _0024YeE<MakeMoneyInfo>(p1);
 		if (makeMoneyInfo == null)
 		{
 			return;
 		}
-		foreach (KeyValuePair<int, int> item in _1)
+		foreach (KeyValuePair<int, int> item in p2)
 		{
 			if (makeMoneyInfo.AccumulateKillMonsterCount.ContainsKey(item.Key))
 			{
@@ -374,280 +374,280 @@ public class OperationalActivityDataContainerBase : IOperationalActivityDataCont
 				makeMoneyInfo.AccumulateKillMonsterCount.Add(item.Key, item.Value);
 			}
 		}
-		_0024Ysb._0024uGd();
+		_0024vSb._0024wHd();
 	}
 
-	public void _0024bDE(ulong _1, int _1)
+	public void _0024REE(ulong p1, int p2)
 	{
-		MakeMoneyInfo makeMoneyInfo = _0024idE<MakeMoneyInfo>(_1);
-		if (makeMoneyInfo != null && _1 != makeMoneyInfo.TodayMakeMoneyTimes)
+		MakeMoneyInfo makeMoneyInfo = _0024YeE<MakeMoneyInfo>(p1);
+		if (makeMoneyInfo != null && p2 != makeMoneyInfo.TodayMakeMoneyTimes)
 		{
-			makeMoneyInfo.TodayMakeMoneyTimes = _1;
-			_0024Ysb._0024uGd();
+			makeMoneyInfo.TodayMakeMoneyTimes = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024BDE(ulong _1, int _1)
+	public void _0024sEE(ulong p1, int p2)
 	{
-		MakeMoneyInfo makeMoneyInfo = _0024idE<MakeMoneyInfo>(_1);
-		if (makeMoneyInfo != null && _1 != makeMoneyInfo.AccumulateCompletedCount)
+		MakeMoneyInfo makeMoneyInfo = _0024YeE<MakeMoneyInfo>(p1);
+		if (makeMoneyInfo != null && p2 != makeMoneyInfo.AccumulateCompletedCount)
 		{
-			makeMoneyInfo.AccumulateCompletedCount = _1;
-			_0024Ysb._0024uGd();
+			makeMoneyInfo.AccumulateCompletedCount = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024cDE(ulong _1, int _1, int _1)
+	public void _0024SEE(ulong p1, int p2, int p3)
 	{
-		EnchantmentScrollSelectActivityInfo enchantmentScrollSelectActivityInfo = _0024idE<EnchantmentScrollSelectActivityInfo>(_1);
-		if (enchantmentScrollSelectActivityInfo != null && enchantmentScrollSelectActivityInfo.SelectTimes + _1 >= 0)
+		EnchantmentScrollSelectActivityInfo enchantmentScrollSelectActivityInfo = _0024YeE<EnchantmentScrollSelectActivityInfo>(p1);
+		if (enchantmentScrollSelectActivityInfo != null && enchantmentScrollSelectActivityInfo.SelectTimes + p2 >= 0)
 		{
-			enchantmentScrollSelectActivityInfo.FreeTimes += _1;
-			enchantmentScrollSelectActivityInfo.SelectTimes += _1;
-			_0024Ysb._0024uGd();
+			enchantmentScrollSelectActivityInfo.FreeTimes += p3;
+			enchantmentScrollSelectActivityInfo.SelectTimes += p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024CDE(ulong _1, int _1)
+	public void _0024tEE(ulong p1, int p2)
 	{
-		EnchantmentScrollSelectActivityInfo enchantmentScrollSelectActivityInfo = _0024idE<EnchantmentScrollSelectActivityInfo>(_1);
+		EnchantmentScrollSelectActivityInfo enchantmentScrollSelectActivityInfo = _0024YeE<EnchantmentScrollSelectActivityInfo>(p1);
 		if (enchantmentScrollSelectActivityInfo != null)
 		{
-			enchantmentScrollSelectActivityInfo.SelectTimesRewardIndexes.Add(_1);
-			_0024Ysb._0024uGd();
+			enchantmentScrollSelectActivityInfo.SelectTimesRewardIndexes.Add(p2);
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024dDE(ulong _1, int _1)
+	public void _0024TEE(ulong p1, int p2)
 	{
-		ConveneOperationalActivityInfo conveneOperationalActivityInfo = _0024idE<ConveneOperationalActivityInfo>(_1);
+		ConveneOperationalActivityInfo conveneOperationalActivityInfo = _0024YeE<ConveneOperationalActivityInfo>(p1);
 		if (conveneOperationalActivityInfo != null)
 		{
-			int receiveRewardIndexes = (1 << _1) | conveneOperationalActivityInfo.ReceiveRewardIndexes;
+			int receiveRewardIndexes = (1 << p2) | conveneOperationalActivityInfo.ReceiveRewardIndexes;
 			conveneOperationalActivityInfo.ReceiveRewardIndexes = receiveRewardIndexes;
-			_0024Ysb._0024uGd();
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024DDE(ulong _1, int _1)
+	public void _0024uEE(ulong p1, int p2)
 	{
-		ConveneOperationalActivityInfo conveneOperationalActivityInfo = _0024idE<ConveneOperationalActivityInfo>(_1);
+		ConveneOperationalActivityInfo conveneOperationalActivityInfo = _0024YeE<ConveneOperationalActivityInfo>(p1);
 		if (conveneOperationalActivityInfo != null)
 		{
-			conveneOperationalActivityInfo.PlayerContribution += _1;
-			_0024Ysb._0024uGd();
+			conveneOperationalActivityInfo.PlayerContribution += p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024eDE(ulong _1)
+	public void _0024UEE(ulong p1)
 	{
-		ConveneOperationalActivityInfo conveneOperationalActivityInfo = _0024idE<ConveneOperationalActivityInfo>(_1);
+		ConveneOperationalActivityInfo conveneOperationalActivityInfo = _0024YeE<ConveneOperationalActivityInfo>(p1);
 		if (conveneOperationalActivityInfo != null)
 		{
 			conveneOperationalActivityInfo.PlayerContribution = 0;
-			_0024Ysb._0024uGd();
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024EDE(ulong _1, DateTime _1)
+	public void _0024vEE(ulong p1, DateTime p2)
 	{
-		FreeTenSelectOperationalActivityInfo freeTenSelectOperationalActivityInfo = _0024idE<FreeTenSelectOperationalActivityInfo>(_1);
+		FreeTenSelectOperationalActivityInfo freeTenSelectOperationalActivityInfo = _0024YeE<FreeTenSelectOperationalActivityInfo>(p1);
 		if (freeTenSelectOperationalActivityInfo != null)
 		{
 			freeTenSelectOperationalActivityInfo.SelectedTimes++;
-			freeTenSelectOperationalActivityInfo.LastSelectDateTime = _1;
-			_0024Ysb._0024uGd();
+			freeTenSelectOperationalActivityInfo.LastSelectDateTime = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024fDE(ulong _1)
+	public void _0024VEE(ulong p1)
 	{
-		FreeTenSelectOperationalActivityInfo freeTenSelectOperationalActivityInfo = _0024idE<FreeTenSelectOperationalActivityInfo>(_1);
+		FreeTenSelectOperationalActivityInfo freeTenSelectOperationalActivityInfo = _0024YeE<FreeTenSelectOperationalActivityInfo>(p1);
 		if (freeTenSelectOperationalActivityInfo != null)
 		{
 			freeTenSelectOperationalActivityInfo.SelectedTimes = 0;
 			freeTenSelectOperationalActivityInfo.LastSelectDateTime = DateTime.MinValue;
-			_0024Ysb._0024uGd();
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024FDE(int _1)
+	public void _0024wEE(int p1)
 	{
-		_0024Ysb.m_completedDisposableActivitiesConfIds.Add(_1);
-		_0024Ysb._0024uGd();
+		_0024vSb.m_completedDisposableActivitiesConfIds.Add(p1);
+		_0024vSb._0024wHd();
 	}
 
-	public IEnumerable<int> _0024UdE()
+	public IEnumerable<int> _0024lEE()
 	{
-		return _0024Ysb.m_completedDisposableActivitiesConfIds;
+		return _0024vSb.m_completedDisposableActivitiesConfIds;
 	}
 
-	public void _0024vdE(ulong _1, int _1, int _1)
+	public void _0024LEE(ulong p1, int p2, int p3)
 	{
-		SpringFestivalActivityInfo springFestivalActivityInfo = _0024idE<SpringFestivalActivityInfo>(_1);
+		SpringFestivalActivityInfo springFestivalActivityInfo = _0024YeE<SpringFestivalActivityInfo>(p1);
 		if (springFestivalActivityInfo == null)
 		{
 			return;
 		}
 		Dictionary<int, List<int>> acceptedMissions = springFestivalActivityInfo.PrayerInfo.AcceptedMissions;
-		if (acceptedMissions.ContainsKey(_1))
+		if (acceptedMissions.ContainsKey(p2))
 		{
-			if (!acceptedMissions.get_Item(_1).Contains(_1))
+			if (!acceptedMissions.get_Item(p2).Contains(p3))
 			{
-				acceptedMissions.get_Item(_1).Add(_1);
+				acceptedMissions.get_Item(p2).Add(p3);
 			}
 		}
 		else
 		{
-			acceptedMissions.Add(_1, new List<int> { _1 });
+			acceptedMissions.Add(p2, new List<int> { p3 });
 		}
-		_0024Ysb._0024uGd();
+		_0024vSb._0024wHd();
 	}
 
-	public void _0024VdE(ulong _1, int _1)
+	public void _0024mEE(ulong p1, int p2)
 	{
-		SpringFestivalActivityInfo springFestivalActivityInfo = _0024idE<SpringFestivalActivityInfo>(_1);
-		if (springFestivalActivityInfo != null && springFestivalActivityInfo.DecorateHouseInfo.FestiveValue != _1)
+		SpringFestivalActivityInfo springFestivalActivityInfo = _0024YeE<SpringFestivalActivityInfo>(p1);
+		if (springFestivalActivityInfo != null && springFestivalActivityInfo.DecorateHouseInfo.FestiveValue != p2)
 		{
-			springFestivalActivityInfo.DecorateHouseInfo.FestiveValue = _1;
-			_0024Ysb._0024uGd();
+			springFestivalActivityInfo.DecorateHouseInfo.FestiveValue = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024wdE(ulong _1, int _1)
+	public void _0024MEE(ulong p1, int p2)
 	{
-		SpringFestivalActivityInfo springFestivalActivityInfo = _0024idE<SpringFestivalActivityInfo>(_1);
-		if (springFestivalActivityInfo != null && springFestivalActivityInfo.DecorateHouseInfo.FestiveLevel != _1)
+		SpringFestivalActivityInfo springFestivalActivityInfo = _0024YeE<SpringFestivalActivityInfo>(p1);
+		if (springFestivalActivityInfo != null && springFestivalActivityInfo.DecorateHouseInfo.FestiveLevel != p2)
 		{
-			springFestivalActivityInfo.DecorateHouseInfo.FestiveLevel = _1;
-			_0024Ysb._0024uGd();
+			springFestivalActivityInfo.DecorateHouseInfo.FestiveLevel = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024gDE(int _1, bool _1)
+	public void _0024WEE(int p1, bool p2)
 	{
-		OperationalActivityInfoBase operationalActivityInfoBase = _0024Ysb.m_operationalActivityInfos.Find((OperationalActivityInfoBase operationalActivityInfoBase2) => operationalActivityInfoBase2.ActivityId == _1);
+		OperationalActivityInfoBase operationalActivityInfoBase = _0024vSb.m_operationalActivityInfos.Find((OperationalActivityInfoBase operationalActivityInfoBase2) => operationalActivityInfoBase2.ActivityId == p1);
 		if (operationalActivityInfoBase != null)
 		{
-			operationalActivityInfoBase.IsGMTLock = _1;
-			_0024Ysb._0024uGd();
+			operationalActivityInfoBase.IsGMTLock = p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public bool _0024GDE(int _1)
+	public bool _0024xEE(int p1)
 	{
-		return _0024Ysb.m_operationalActivityInfos.Find((OperationalActivityInfoBase operationalActivityInfoBase) => operationalActivityInfoBase.ActivityId == _1)?.IsGMTLock ?? false;
+		return _0024vSb.m_operationalActivityInfos.Find((OperationalActivityInfoBase operationalActivityInfoBase) => operationalActivityInfoBase.ActivityId == p1)?.IsGMTLock ?? false;
 	}
 
-	public void _0024hDE(ulong _1, int _1, bool _1, DateTime _1)
+	public void _0024XEE(ulong p1, int p2, bool p3, DateTime p4)
 	{
-		if (!(_0024idE(_1) is RechargeSignOperationalActivityInfo rechargeSignOperationalActivityInfo))
+		if (!(_0024YeE(p1) is RechargeSignOperationalActivityInfo rechargeSignOperationalActivityInfo))
 		{
 			return;
 		}
 		foreach (RechargeSignActivityInfo signInfo in rechargeSignOperationalActivityInfo.SignInfos)
 		{
-			if (signInfo.Id == _1)
+			if (signInfo.Id == p2)
 			{
-				signInfo.IsActive = _1;
-				signInfo.ActiveTime = _1;
-				_0024Ysb._0024uGd();
+				signInfo.IsActive = p3;
+				signInfo.ActiveTime = p4;
+				_0024vSb._0024wHd();
 				break;
 			}
 		}
 	}
 
-	public void _0024HDE(ulong _1, int _1, int _1, DateTime _1)
+	public void _0024yEE(ulong p1, int p2, int p3, DateTime p4)
 	{
-		if (!(_0024idE(_1) is RechargeSignOperationalActivityInfo rechargeSignOperationalActivityInfo))
+		if (!(_0024YeE(p1) is RechargeSignOperationalActivityInfo rechargeSignOperationalActivityInfo))
 		{
 			return;
 		}
 		foreach (RechargeSignActivityInfo signInfo in rechargeSignOperationalActivityInfo.SignInfos)
 		{
-			if (signInfo.Id == _1)
+			if (signInfo.Id == p2)
 			{
-				signInfo.SignedDays = _1;
-				signInfo.LastSignTime = _1;
-				_0024Ysb._0024uGd();
+				signInfo.SignedDays = p3;
+				signInfo.LastSignTime = p4;
+				_0024vSb._0024wHd();
 				break;
 			}
 		}
 	}
 
-	public void _0024iDE(ulong _1, int _1, int _1)
+	public void _0024YEE(ulong p1, int p2, int p3)
 	{
-		if (!(_0024idE(_1) is RechargeSignOperationalActivityInfo rechargeSignOperationalActivityInfo))
+		if (!(_0024YeE(p1) is RechargeSignOperationalActivityInfo rechargeSignOperationalActivityInfo))
 		{
 			return;
 		}
 		foreach (RechargeSignActivityInfo signInfo in rechargeSignOperationalActivityInfo.SignInfos)
 		{
-			if (signInfo.Id == _1 && !signInfo.GetRewardsDays.Contains(_1))
+			if (signInfo.Id == p2 && !signInfo.GetRewardsDays.Contains(p3))
 			{
-				signInfo.GetRewardsDays.Add(_1);
-				_0024Ysb._0024uGd();
+				signInfo.GetRewardsDays.Add(p3);
+				_0024vSb._0024wHd();
 				break;
 			}
 		}
 	}
 
-	public void _0024IDE(ulong _1, int _1)
+	public void _0024zEE(ulong p1, int p2)
 	{
-		if (_0024idE(_1) is LinearGiftOperationalActivityInfo linearGiftOperationalActivityInfo && !linearGiftOperationalActivityInfo.BoughtItems.Contains(_1))
+		if (_0024YeE(p1) is LinearGiftOperationalActivityInfo linearGiftOperationalActivityInfo && !linearGiftOperationalActivityInfo.BoughtItems.Contains(p2))
 		{
-			linearGiftOperationalActivityInfo.BoughtItems.Add(_1);
-			_0024Ysb._0024uGd();
+			linearGiftOperationalActivityInfo.BoughtItems.Add(p2);
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024jDE(ulong _1, int _1, int _1)
+	public void _0024ZEE(ulong p1, int p2, int p3)
 	{
-		if (_0024idE(_1) is AccumulateSelectCardActivityInfo accumulateSelectCardActivityInfo)
+		if (_0024YeE(p1) is AccumulateSelectCardActivityInfo accumulateSelectCardActivityInfo)
 		{
-			AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = accumulateSelectCardActivityInfo.PhaseInfos.Find((AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo2) => accumulateSelectCardPhaseInfo2.PhaseId == _1);
+			AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = accumulateSelectCardActivityInfo.PhaseInfos.Find((AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo2) => accumulateSelectCardPhaseInfo2.PhaseId == p2);
 			if (accumulateSelectCardPhaseInfo != null)
 			{
-				accumulateSelectCardPhaseInfo.PhaseSelectCardCount += _1;
-				_0024Ysb._0024uGd();
+				accumulateSelectCardPhaseInfo.PhaseSelectCardCount += p3;
+				_0024vSb._0024wHd();
 			}
 		}
 	}
 
-	public void _0024JDE(ulong _1, int _1, DateTime _1)
+	public void _0024afE(ulong p1, int p2, DateTime p3)
 	{
-		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = _0024Gtc(_1, _1);
+		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = _0024buc(p1, p2);
 		if (accumulateSelectCardPhaseInfo != null)
 		{
-			accumulateSelectCardPhaseInfo.PhaseLastSelectCardTime = _1;
-			_0024Ysb._0024uGd();
+			accumulateSelectCardPhaseInfo.PhaseLastSelectCardTime = p3;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024kDE(ulong _1, int _1, bool _1)
+	public void _0024AfE(ulong p1, int p2, bool p3)
 	{
-		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = _0024Gtc(_1, _1);
+		AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo = _0024buc(p1, p2);
 		if (accumulateSelectCardPhaseInfo != null)
 		{
-			accumulateSelectCardPhaseInfo.HasClaimedPhaseReward = _1;
-			_0024Ysb._0024uGd();
+			accumulateSelectCardPhaseInfo.HasClaimedPhaseReward = p3;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024KDE(ulong _1, int _1, bool _1 = false, int _1 = -1)
+	public void _0024bfE(ulong p1, int p2, bool p3 = false, int p4 = -1)
 	{
-		AccumulateSelectCardMilestoneInfo accumulateSelectCardMilestoneInfo = _0024htc(_1, _1);
+		AccumulateSelectCardMilestoneInfo accumulateSelectCardMilestoneInfo = _0024Buc(p1, p2);
 		if (accumulateSelectCardMilestoneInfo != null)
 		{
-			accumulateSelectCardMilestoneInfo.HasClaimedMilestoneReward = _1;
-			accumulateSelectCardMilestoneInfo.ClaimedTopRewardIndex = _1;
-			_0024Ysb._0024uGd();
+			accumulateSelectCardMilestoneInfo.HasClaimedMilestoneReward = p3;
+			accumulateSelectCardMilestoneInfo.ClaimedTopRewardIndex = p4;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024lDE(ulong _1)
+	public void _0024BfE(ulong p1)
 	{
-		if (!(_0024idE(_1) is AccumulateSelectCardActivityInfo accumulateSelectCardActivityInfo))
+		if (!(_0024YeE(p1) is AccumulateSelectCardActivityInfo accumulateSelectCardActivityInfo))
 		{
 			return;
 		}
@@ -662,57 +662,57 @@ public class OperationalActivityDataContainerBase : IOperationalActivityDataCont
 			}
 			accumulateSelectCardActivityInfo.PhaseInfos.set_Item(i, accumulateSelectCardPhaseInfo2);
 		}
-		_0024Ysb._0024uGd();
+		_0024vSb._0024wHd();
 	}
 
-	public void _0024LDE(ulong _1, int _1)
+	public void _0024cfE(ulong p1, int p2)
 	{
-		if (_0024idE(_1) is SelectWishJewelryActivityInfo selectWishJewelryActivityInfo && _1 >= 0)
+		if (_0024YeE(p1) is SelectWishJewelryActivityInfo selectWishJewelryActivityInfo && p2 >= 0)
 		{
-			selectWishJewelryActivityInfo.UsedExtSelectTime += _1;
-			_0024Ysb._0024uGd();
+			selectWishJewelryActivityInfo.UsedExtSelectTime += p2;
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024mDE(ulong _1)
+	public void _0024CfE(ulong p1)
 	{
-		if (_0024idE(_1) is SelectWishJewelryActivityInfo { GiftItemsClaimed: false } selectWishJewelryActivityInfo)
+		if (_0024YeE(p1) is SelectWishJewelryActivityInfo { GiftItemsClaimed: false } selectWishJewelryActivityInfo)
 		{
 			selectWishJewelryActivityInfo.GiftItemsClaimed = true;
-			_0024Ysb._0024uGd();
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024MDE(ulong _1)
+	public void _0024dfE(ulong p1)
 	{
-		if (_0024idE(_1) is CharacterSkinReClaimActivityInfo { Claimed: false } characterSkinReClaimActivityInfo)
+		if (_0024YeE(p1) is CharacterSkinReClaimActivityInfo { Claimed: false } characterSkinReClaimActivityInfo)
 		{
 			characterSkinReClaimActivityInfo.Claimed = true;
-			_0024Ysb._0024uGd();
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024PdE(ulong _1)
+	public void _0024gEE(ulong p1)
 	{
-		if (_0024idE(_1) is RechargeBenefitOperationActivityInfo rechargeBenefitOperationActivityInfo)
+		if (_0024YeE(p1) is RechargeBenefitOperationActivityInfo rechargeBenefitOperationActivityInfo)
 		{
 			rechargeBenefitOperationActivityInfo.LinkInfo.IsCanGet = false;
-			_0024Ysb._0024uGd();
+			_0024vSb._0024wHd();
 		}
 	}
 
-	public void _0024qdE(ulong _1)
+	public void _0024GEE(ulong p1)
 	{
-		if (_0024idE(_1) is ShareOperationalActivityInfo shareOperationalActivityInfo)
+		if (_0024YeE(p1) is ShareOperationalActivityInfo shareOperationalActivityInfo)
 		{
 			shareOperationalActivityInfo.IsAlreadyShared = true;
-			_0024Ysb._0024uGd();
+			_0024vSb._0024wHd();
 		}
 	}
 
-	private TurntableOperationalActivityInfo _0024gtc(ulong _1)
+	private TurntableOperationalActivityInfo _0024Auc(ulong p1)
 	{
-		OperationalActivityInfoBase operationalActivityInfoBase = _0024idE(_1);
+		OperationalActivityInfoBase operationalActivityInfoBase = _0024YeE(p1);
 		if (operationalActivityInfoBase == null)
 		{
 			return null;
@@ -720,18 +720,18 @@ public class OperationalActivityDataContainerBase : IOperationalActivityDataCont
 		return operationalActivityInfoBase as TurntableOperationalActivityInfo;
 	}
 
-	private AccumulateSelectCardPhaseInfo _0024Gtc(ulong _1, int _1)
+	private AccumulateSelectCardPhaseInfo _0024buc(ulong p1, int p2)
 	{
-		if (!(_0024idE(_1) is AccumulateSelectCardActivityInfo accumulateSelectCardActivityInfo))
+		if (!(_0024YeE(p1) is AccumulateSelectCardActivityInfo accumulateSelectCardActivityInfo))
 		{
 			return null;
 		}
-		return accumulateSelectCardActivityInfo.PhaseInfos.Find((AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo) => accumulateSelectCardPhaseInfo.PhaseId == _1);
+		return accumulateSelectCardActivityInfo.PhaseInfos.Find((AccumulateSelectCardPhaseInfo accumulateSelectCardPhaseInfo) => accumulateSelectCardPhaseInfo.PhaseId == p2);
 	}
 
-	public AccumulateSelectCardMilestoneInfo _0024htc(ulong _1, int _1)
+	public AccumulateSelectCardMilestoneInfo _0024Buc(ulong p1, int p2)
 	{
-		if (!(_0024idE(_1) is AccumulateSelectCardActivityInfo accumulateSelectCardActivityInfo))
+		if (!(_0024YeE(p1) is AccumulateSelectCardActivityInfo accumulateSelectCardActivityInfo))
 		{
 			return null;
 		}
@@ -739,7 +739,7 @@ public class OperationalActivityDataContainerBase : IOperationalActivityDataCont
 		{
 			foreach (AccumulateSelectCardMilestoneInfo milestoneInfo in phaseInfo.MilestoneInfos)
 			{
-				if (milestoneInfo.MilestoneId == _1)
+				if (milestoneInfo.MilestoneId == p2)
 				{
 					return milestoneInfo;
 				}

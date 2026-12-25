@@ -131,17 +131,17 @@ public sealed class ProInnerForceRefinedInfo : IMessage<ProInnerForceRefinedInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProInnerForceRefinedInfo(ProInnerForceRefinedInfo _1)
+	public ProInnerForceRefinedInfo(ProInnerForceRefinedInfo p1)
 		: this()
 	{
-		TempStageConfId_ = _1.TempStageConfId_;
-		TotalCount_ = _1.TotalCount_;
-		CurrCount_ = _1.CurrCount_;
-		UnitInfos_ = _1.UnitInfos_.Clone();
-		InstanceId_ = _1.InstanceId_;
-		TotalPropertiesSnap_ = _1.TotalPropertiesSnap_.Clone();
-		PointSnap_ = _1.PointSnap_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TempStageConfId_ = p1.TempStageConfId_;
+		TotalCount_ = p1.TotalCount_;
+		CurrCount_ = p1.CurrCount_;
+		UnitInfos_ = p1.UnitInfos_.Clone();
+		InstanceId_ = p1.InstanceId_;
+		TotalPropertiesSnap_ = p1.TotalPropertiesSnap_.Clone();
+		PointSnap_ = p1.PointSnap_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,51 +151,51 @@ public sealed class ProInnerForceRefinedInfo : IMessage<ProInnerForceRefinedInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProInnerForceRefinedInfo);
+		return Equals(p1 as ProInnerForceRefinedInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProInnerForceRefinedInfo _1)
+	public bool Equals(ProInnerForceRefinedInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TempStageConfId != _1.TempStageConfId)
+		if (TempStageConfId != p1.TempStageConfId)
 		{
 			return false;
 		}
-		if (TotalCount != _1.TotalCount)
+		if (TotalCount != p1.TotalCount)
 		{
 			return false;
 		}
-		if (CurrCount != _1.CurrCount)
+		if (CurrCount != p1.CurrCount)
 		{
 			return false;
 		}
-		if (!UnitInfos_.Equals(_1.UnitInfos_))
+		if (!UnitInfos_.Equals(p1.UnitInfos_))
 		{
 			return false;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (!TotalPropertiesSnap.Equals(_1.TotalPropertiesSnap))
+		if (!TotalPropertiesSnap.Equals(p1.TotalPropertiesSnap))
 		{
 			return false;
 		}
-		if (PointSnap != _1.PointSnap)
+		if (PointSnap != p1.PointSnap)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,38 +238,38 @@ public sealed class ProInnerForceRefinedInfo : IMessage<ProInnerForceRefinedInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TempStageConfId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TempStageConfId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TempStageConfId);
 		}
 		if (TotalCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(TotalCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(TotalCount);
 		}
 		if (CurrCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CurrCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CurrCount);
 		}
-		UnitInfos_.WriteTo(_1, _repeated_UnitInfos_codec);
+		UnitInfos_.WriteTo(p1, _repeated_UnitInfos_codec);
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt64(InstanceId);
+			p1.WriteRawTag(40);
+			p1.WriteInt64(InstanceId);
 		}
-		TotalPropertiesSnap_.WriteTo(_1, _map_TotalPropertiesSnap_codec);
+		TotalPropertiesSnap_.WriteTo(p1, _map_TotalPropertiesSnap_codec);
 		if (PointSnap != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(PointSnap);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(PointSnap);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,67 +307,67 @@ public sealed class ProInnerForceRefinedInfo : IMessage<ProInnerForceRefinedInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProInnerForceRefinedInfo _1)
+	public void MergeFrom(ProInnerForceRefinedInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TempStageConfId != 0)
+			if (p1.TempStageConfId != 0)
 			{
-				TempStageConfId = _1.TempStageConfId;
+				TempStageConfId = p1.TempStageConfId;
 			}
-			if (_1.TotalCount != 0)
+			if (p1.TotalCount != 0)
 			{
-				TotalCount = _1.TotalCount;
+				TotalCount = p1.TotalCount;
 			}
-			if (_1.CurrCount != 0)
+			if (p1.CurrCount != 0)
 			{
-				CurrCount = _1.CurrCount;
+				CurrCount = p1.CurrCount;
 			}
-			UnitInfos_.Add(_1.UnitInfos_);
-			if (_1.InstanceId != 0L)
+			UnitInfos_.Add(p1.UnitInfos_);
+			if (p1.InstanceId != 0L)
 			{
-				InstanceId = _1.InstanceId;
+				InstanceId = p1.InstanceId;
 			}
-			TotalPropertiesSnap_.Add(_1.TotalPropertiesSnap_);
-			if (_1.PointSnap != 0)
+			TotalPropertiesSnap_.Add(p1.TotalPropertiesSnap_);
+			if (p1.PointSnap != 0)
 			{
-				PointSnap = _1.PointSnap;
+				PointSnap = p1.PointSnap;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TempStageConfId = _1.ReadInt32();
+				TempStageConfId = p1.ReadInt32();
 				break;
 			case 16u:
-				TotalCount = _1.ReadInt32();
+				TotalCount = p1.ReadInt32();
 				break;
 			case 24u:
-				CurrCount = _1.ReadInt32();
+				CurrCount = p1.ReadInt32();
 				break;
 			case 34u:
-				UnitInfos_.AddEntriesFrom(_1, _repeated_UnitInfos_codec);
+				UnitInfos_.AddEntriesFrom(p1, _repeated_UnitInfos_codec);
 				break;
 			case 40u:
-				InstanceId = _1.ReadInt64();
+				InstanceId = p1.ReadInt64();
 				break;
 			case 66u:
-				TotalPropertiesSnap_.AddEntriesFrom(_1, _map_TotalPropertiesSnap_codec);
+				TotalPropertiesSnap_.AddEntriesFrom(p1, _map_TotalPropertiesSnap_codec);
 				break;
 			case 72u:
-				PointSnap = _1.ReadInt32();
+				PointSnap = p1.ReadInt32();
 				break;
 			}
 		}

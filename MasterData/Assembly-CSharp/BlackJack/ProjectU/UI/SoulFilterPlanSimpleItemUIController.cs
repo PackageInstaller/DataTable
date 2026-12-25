@@ -52,11 +52,11 @@ public class SoulFilterPlanSimpleItemUIController : ScrollItemBaseUIController
 		}
 	}
 
-	public void UpdateView(SoulFilterPlanInfo _1)
+	public void UpdateView(SoulFilterPlanInfo p1)
 	{
-		PlanInfo = _1;
-		m_nameTxt.SetTextSafely(_1.GetNameEx());
-		if (_1 == null)
+		PlanInfo = p1;
+		m_nameTxt.SetTextSafely(p1.GetNameEx());
+		if (p1 == null)
 		{
 			return;
 		}
@@ -66,11 +66,11 @@ public class SoulFilterPlanSimpleItemUIController : ScrollItemBaseUIController
 			{
 				m_tempList.Clear();
 			}
-			SoulFilterPlanFilterUIUtil.GetSoulFilterItems(ref m_tempList, _1.FilterInfos, _1.NameIds);
+			SoulFilterPlanFilterUIUtil.GetSoulFilterItems(ref m_tempList, p1.FilterInfos, p1.NameIds);
 			m_countTxt.text = ((m_tempList.Count > 999) ? "999+" : m_tempList.Count.ToString());
 		}
-		bool flag = _1.FilterInfos.HaveFilterValue(SoulFilterPlanKey.SoulFilterPlanKey_AutoMark);
-		bool flag2 = _1.FilterInfos.HaveFilterValue(SoulFilterPlanKey.SoulFilterPlanKey_AutoMark, 1);
+		bool flag = p1.FilterInfos.HaveFilterValue(SoulFilterPlanKey.SoulFilterPlanKey_AutoMark);
+		bool flag2 = p1.FilterInfos.HaveFilterValue(SoulFilterPlanKey.SoulFilterPlanKey_AutoMark, 1);
 		m_autoDiscardStateCtrl.SetActiveSafely(flag & flag2);
 		if (m_autoDiscardStateCtrl.gameObject.activeSelf)
 		{
@@ -83,37 +83,37 @@ public class SoulFilterPlanSimpleItemUIController : ScrollItemBaseUIController
 		}
 	}
 
-	public void UpdateMSelectState(bool _1)
+	public void UpdateMSelectState(bool p1)
 	{
-		m_selectImg.SetActiveSafely(_1);
+		m_selectImg.SetActiveSafely(p1);
 	}
 
-	public void UpdateGrayState(bool _1)
+	public void UpdateGrayState(bool p1)
 	{
-		m_grayGroup.SetActiveSafely(_1);
+		m_grayGroup.SetActiveSafely(p1);
 		if (null != m_itemBtn)
 		{
-			m_itemBtn.interactable = !_1;
+			m_itemBtn.interactable = !p1;
 		}
 	}
 
-	public void UpdateToggleState(bool _1, bool _1)
+	public void UpdateToggleState(bool p1, bool p2)
 	{
 		if (!(null == m_toggle))
 		{
-			m_toggle.interactable = _1;
+			m_toggle.interactable = p2;
 			m_sendToggleCallback = false;
-			m_toggle.isOn = _1;
-			m_toggle.SetIsOn(_1);
+			m_toggle.isOn = p1;
+			m_toggle.SetIsOn(p1);
 			m_sendToggleCallback = true;
 		}
 	}
 
-	private void OnToggleClick(bool _1)
+	private void OnToggleClick(bool p1)
 	{
 		if (m_sendToggleCallback && EventOnToggleClick != null)
 		{
-			EventOnToggleClick(_1, this);
+			EventOnToggleClick(p1, this);
 		}
 	}
 }

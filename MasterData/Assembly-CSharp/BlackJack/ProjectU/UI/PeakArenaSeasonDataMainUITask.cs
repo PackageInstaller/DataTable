@@ -8,7 +8,7 @@ using IngameDebugConsole;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class PeakArenaSeasonDataMainUITask(string _1) : UITask(typeof(PeakArenaSeasonDataMainUITask).Name)
+public sealed class PeakArenaSeasonDataMainUITask(string p1) : UITask(typeof(PeakArenaSeasonDataMainUITask).Name)
 {
 	private int m_rankIdx;
 
@@ -40,15 +40,15 @@ public sealed class PeakArenaSeasonDataMainUITask(string _1) : UITask(typeof(Pea
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
 	[ConsoleMethod("pvp_season_data_main", "PVP赛季数据展示主界面", new string[] { "prevIntent" })]
-	public static PeakArenaSeasonDataMainUITask StartUITask(UIIntent _1)
+	public static PeakArenaSeasonDataMainUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "PeakArenaSeasonDataMainUITask");
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as PeakArenaSeasonDataMainUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, "PeakArenaSeasonDataMainUITask");
+		return UIManager.Instance.StartUITask(p2, p2: true) as PeakArenaSeasonDataMainUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -61,9 +61,9 @@ public sealed class PeakArenaSeasonDataMainUITask(string _1) : UITask(typeof(Pea
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -74,9 +74,9 @@ public sealed class PeakArenaSeasonDataMainUITask(string _1) : UITask(typeof(Pea
 	protected override void UpdateDataCache()
 	{
 		RealTimePVPGetTopPlayersNetTask realTimePVPGetTopPlayersNetTask = new RealTimePVPGetTopPlayersNetTask(22);
-		realTimePVPGetTopPlayersNetTask.EventOnStop += (Task task) =>
+		realTimePVPGetTopPlayersNetTask.EventOnStop += (Task p1) =>
 		{
-			RealTimePVPGetTopPlayersNetTask realTimePVPGetTopPlayersNetTask2 = task as RealTimePVPGetTopPlayersNetTask;
+			RealTimePVPGetTopPlayersNetTask realTimePVPGetTopPlayersNetTask2 = p1 as RealTimePVPGetTopPlayersNetTask;
 			if (realTimePVPGetTopPlayersNetTask2 == null || realTimePVPGetTopPlayersNetTask2.Result != 0)
 			{
 				TipWindowUITask.ShowTipWindow(realTimePVPGetTopPlayersNetTask2?.Result ?? int.MinValue, TipWindowUITask.TipType.Normal);
@@ -133,7 +133,7 @@ public sealed class PeakArenaSeasonDataMainUITask(string _1) : UITask(typeof(Pea
 	protected override void PostUpdateView()
 	{
 		base.PostUpdateView();
-		PeakArenaSeasonDataUtils.UpdateAnySeasonHeroDataRedPoint(_1: false);
+		PeakArenaSeasonDataUtils.UpdateAnySeasonHeroDataRedPoint(p1: false);
 	}
 
 	private void OnBackBtnClick()

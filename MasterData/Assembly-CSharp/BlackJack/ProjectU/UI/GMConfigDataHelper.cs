@@ -12,14 +12,14 @@ public static class GMConfigDataHelper
 
 	public static string CaptureDir => $"{Application.persistentDataPath}/ConfigDataCapture";
 
-	public static void Save(GMConfigCapture _1)
+	public static void Save(GMConfigCapture p1)
 	{
 		if (SaveDirPath == null)
 		{
 			SaveDirPath = DateTime.Now.ToString("yyyy_MMdd_HHmm_ss");
 		}
-		string contents = JsonUtility.ToJson(_1);
-		string text = $"{CaptureDir}/{SaveDirPath}/{_1.m_time}.json";
+		string contents = JsonUtility.ToJson(p1);
+		string text = $"{CaptureDir}/{SaveDirPath}/{p1.m_time}.json";
 		string directoryName = Path.GetDirectoryName(text);
 		if (!Directory.Exists(directoryName))
 		{
@@ -86,12 +86,12 @@ public static class GMConfigDataHelper
 		}
 	}
 
-	public static void DeleteCaptureFile(GMCaptureFileInfo _1)
+	public static void DeleteCaptureFile(GMCaptureFileInfo p1)
 	{
 		Debug.Log("DeleteCaptureFile");
 		try
 		{
-			string captureFilePath = _1.GetCaptureFilePath();
+			string captureFilePath = p1.GetCaptureFilePath();
 			if (File.Exists(captureFilePath))
 			{
 				File.Delete(captureFilePath);
@@ -103,14 +103,14 @@ public static class GMConfigDataHelper
 		}
 	}
 
-	public static string GetCaptureFilePath(this GMCaptureFileInfo _1)
+	public static string GetCaptureFilePath(this GMCaptureFileInfo p1)
 	{
-		return $"{CaptureDir}/{_1.DirName}/{_1.FileName}";
+		return $"{CaptureDir}/{p1.DirName}/{p1.FileName}";
 	}
 
-	public static GMConfigCapture LoadConfigCapture(this GMCaptureFileInfo _1)
+	public static GMConfigCapture LoadConfigCapture(this GMCaptureFileInfo p1)
 	{
-		string captureFilePath = _1.GetCaptureFilePath();
+		string captureFilePath = p1.GetCaptureFilePath();
 		Debug.Log("LoadConfigCapture filepath: " + captureFilePath);
 		if (!File.Exists(captureFilePath))
 		{
@@ -120,15 +120,15 @@ public static class GMConfigDataHelper
 		return JsonUtility.FromJson<GMConfigCapture>(File.ReadAllText(captureFilePath));
 	}
 
-	public static List<GMCompareConfigInfo> GetCompareConfigInfoList(List<GMCaptureFileInfo> _1)
+	public static List<GMCompareConfigInfo> GetCompareConfigInfoList(List<GMCaptureFileInfo> p1)
 	{
 		List<GMCompareConfigInfo> list = new List<GMCompareConfigInfo>();
-		if (_1 == null || _1.Count != 2)
+		if (p1 == null || p1.Count != 2)
 		{
 			return list;
 		}
-		GMConfigCapture gMConfigCapture = _1.get_Item(0).LoadConfigCapture();
-		GMConfigCapture gMConfigCapture2 = _1.get_Item(1).LoadConfigCapture();
+		GMConfigCapture gMConfigCapture = p1.get_Item(0).LoadConfigCapture();
+		GMConfigCapture gMConfigCapture2 = p1.get_Item(1).LoadConfigCapture();
 		if (gMConfigCapture == null || gMConfigCapture2 == null)
 		{
 			Debug.LogError("oldCapture==null || newCapture==null");

@@ -50,10 +50,10 @@ public class PeakArenaAssistUICtrl : UIControllerBase
 		m_clickBtn.OnClick.AddListener(OnClick);
 	}
 
-	public void UpdateView(PeakArenaAssistInfo _1, bool _1)
+	public void UpdateView(PeakArenaAssistInfo p1, bool p2)
 	{
-		m_assistInfo = _1;
-		m_isLeft = _1;
+		m_assistInfo = p1;
+		m_isLeft = p2;
 		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(AssistId);
 		if (configDataBattleAssistInfo == null)
 		{
@@ -61,7 +61,7 @@ public class PeakArenaAssistUICtrl : UIControllerBase
 			return;
 		}
 		m_skillImage.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);
-		switch (_1.m_stateFlag)
+		switch (p1.m_stateFlag)
 		{
 		case PeakArenaAssistInfo.StateFlag.Active:
 			m_activeState.SetToUIStateExtra("Activate");
@@ -77,14 +77,14 @@ public class PeakArenaAssistUICtrl : UIControllerBase
 			break;
 		case PeakArenaAssistInfo.StateFlag.CantActive:
 			m_activeState.SetToUIStateExtra("Inactivate");
-			m_boardState.SetActiveSafely(_1: false);
+			m_boardState.SetActiveSafely(p2: false);
 			break;
 		case PeakArenaAssistInfo.StateFlag.Banned:
 			m_activeState.SetToUIStateExtra("Ban");
-			m_boardState.SetActiveSafely(_1: false);
+			m_boardState.SetActiveSafely(p2: false);
 			break;
 		}
-		if (_1.m_stateFlag == PeakArenaAssistInfo.StateFlag.Banned)
+		if (p1.m_stateFlag == PeakArenaAssistInfo.StateFlag.Banned)
 		{
 			m_activeState.SetToUIStateExtra("Ban");
 		}
@@ -93,14 +93,14 @@ public class PeakArenaAssistUICtrl : UIControllerBase
 	public void UpdateView4Empty()
 	{
 		m_assistInfo = null;
-		SetSelectState(_1: false);
+		SetSelectState(p1: false);
 		m_activeState.SetToUIStateExtra("Empty");
-		m_boardState.SetActiveSafely(_1: false);
+		m_boardState.SetActiveSafely(p2: false);
 	}
 
-	public void SetSelectState(bool _1)
+	public void SetSelectState(bool p1)
 	{
-		m_selectImage.SetActiveSafely(_1);
+		m_selectImage.SetActiveSafely(p1);
 	}
 
 	private void OnClick()

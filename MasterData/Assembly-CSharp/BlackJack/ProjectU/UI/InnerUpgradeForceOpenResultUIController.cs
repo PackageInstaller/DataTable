@@ -63,15 +63,15 @@ public class InnerUpgradeForceOpenResultUIController : UIControllerBase
 		}
 	}
 
-	public void StartCountAni(int _1)
+	public void StartCountAni(int p1)
 	{
-		m_endCount = (InnerFakeStaticActorHelper.GetStaticActor(_1)?._0024bmd())?.TotalCount ?? 0;
+		m_endCount = (InnerFakeStaticActorHelper.GetStaticActor(p1)?._0024dnd())?.TotalCount ?? 0;
 		m_duration = 0f;
 	}
 
-	public void ResetCountText(int _1)
+	public void ResetCountText(int p1)
 	{
-		int num = (InnerFakeStaticActorHelper.GetStaticActor(_1)?._0024bmd())?.TotalCount ?? 0;
+		int num = (InnerFakeStaticActorHelper.GetStaticActor(p1)?._0024dnd())?.TotalCount ?? 0;
 		Dictionary<int, ConfigDataInnerForceRefinedCountInfo> allConfigDataInnerForceRefinedCountInfo = ConfigDataLoader.Instance.GetAllConfigDataInnerForceRefinedCountInfo();
 		ConfigDataInnerForceRefinedCountInfo configDataInnerForceRefinedCountInfo = null;
 		foreach (KeyValuePair<int, ConfigDataInnerForceRefinedCountInfo> item in allConfigDataInnerForceRefinedCountInfo)
@@ -87,7 +87,7 @@ public class InnerUpgradeForceOpenResultUIController : UIControllerBase
 		m_duration = 0f;
 		if (configDataInnerForceRefinedCountInfo != null)
 		{
-			string text = ConfigDataUtils._0024MGb(configDataInnerForceRefinedCountInfo.DescStrKey);
+			string text = ConfigDataUtils._0024Shb(configDataInnerForceRefinedCountInfo.DescStrKey);
 			m_text1.text = ((text.Length > 0) ? text.Substring(0, 1) : "");
 			m_text2.text = ((text.Length > 1) ? text.Substring(1, 1) : "");
 			m_text3.text = ((text.Length > 2) ? text.Substring(2, 1) : "");
@@ -95,9 +95,9 @@ public class InnerUpgradeForceOpenResultUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 }

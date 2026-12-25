@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class BattleResultSixXuanXuExtraInfo : BattleResultExtraInfo
 {
 	[CompilerGenerated]
-	private int _0024Xz;
+	private int _0024PZ;
 
 	[CompilerGenerated]
-	private int _0024yz;
+	private int _0024qZ;
 
 	[CompilerGenerated]
-	private int _0024Yz;
+	private int _0024QZ;
 
 	public int EntryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Xz;
+			return _0024PZ;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Xz = value;
+			_0024PZ = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class BattleResultSixXuanXuExtraInfo : BattleResultExtraInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yz;
+			return _0024qZ;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yz = value;
+			_0024qZ = value;
 		}
 	}
 
@@ -46,16 +46,16 @@ public class BattleResultSixXuanXuExtraInfo : BattleResultExtraInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Yz;
+			return _0024QZ;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Yz = value;
+			_0024QZ = value;
 		}
 	}
 
-	public override BattleResultExtraInfoType _0024ihd()
+	public override BattleResultExtraInfoType _0024kid()
 	{
 		return BattleResultExtraInfoType.SixXuanXu;
 	}

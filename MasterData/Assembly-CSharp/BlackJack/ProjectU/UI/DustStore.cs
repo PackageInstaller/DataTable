@@ -46,10 +46,10 @@ public class DustStore : UIControllerBase
 		m_goodsItems.Create(m_itemRoot, m_itemRoot.transform, m_itemProtype, 5);
 	}
 
-	public void Show(ConfigDataCardPoolInfo _1)
+	public void Show(ConfigDataCardPoolInfo p1)
 	{
 		m_uiState.SetToUIStateExtra("Show");
-		m_curPool = _1;
+		m_curPool = p1;
 		UpdateView();
 	}
 
@@ -65,12 +65,12 @@ public class DustStore : UIControllerBase
 	public void UpdateView()
 	{
 		m_goodsItems.ClearItem();
-		int num = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024BaD(m_curPool.ID);
-		m_txtValue.text = num.ToString();
+		int p = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024DbD(m_curPool.ID);
+		m_txtValue.text = p.ToString();
 		foreach (ConfigDataSelectTimesExchangeInfo exchangeData in m_curPool.ExchangeDataList)
 		{
 			DustGoodsItem dustGoodsItem = m_goodsItems.CreateItem();
-			dustGoodsItem.Show(exchangeData, num);
+			dustGoodsItem.Show(exchangeData, p);
 			dustGoodsItem.onExchange = OnExchangeAck;
 		}
 	}

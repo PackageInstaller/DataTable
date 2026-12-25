@@ -25,11 +25,11 @@ public abstract class SingleCamera : ICamera
 		}
 	}
 
-	protected SingleCamera(GameObject _1)
+	protected SingleCamera(GameObject p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_root = _1;
+			m_root = p1;
 			m_virtualCamera = m_root.GetComponentInChildren<CinemachineVirtualCamera>();
 		}
 		else
@@ -47,29 +47,29 @@ public abstract class SingleCamera : ICamera
 		Disable();
 	}
 
-	public virtual void Tick(float _1)
+	public virtual void Tick(float p1)
 	{
 	}
 
 	public virtual void Enable()
 	{
-		m_virtualCamera.gameObject.SetActiveSafely(_1: true);
+		m_virtualCamera.gameObject.SetActiveSafely(p2: true);
 	}
 
 	public virtual void Disable()
 	{
-		m_virtualCamera.gameObject.SetActiveSafely(_1: false);
+		m_virtualCamera.gameObject.SetActiveSafely(p2: false);
 	}
 
 	public virtual void Reset()
 	{
 	}
 
-	public virtual void SetVirtualCameraFar(float _1)
+	public virtual void SetVirtualCameraFar(float p1)
 	{
 		if (m_virtualCamera != null)
 		{
-			m_virtualCamera.m_Lens.FarClipPlane = _1;
+			m_virtualCamera.m_Lens.FarClipPlane = p1;
 		}
 	}
 }

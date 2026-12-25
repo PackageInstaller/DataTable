@@ -24,13 +24,13 @@ public class UIPolygonCollider : Image
 		useLegacyMeshGeneration = true;
 	}
 
-	protected override void OnPopulateMesh(VertexHelper _1)
+	protected override void OnPopulateMesh(VertexHelper p1)
 	{
-		_1.Clear();
+		p1.Clear();
 	}
 
-	public override bool IsRaycastLocationValid(Vector2 _1, Camera _1)
+	public override bool IsRaycastLocationValid(Vector2 p1, Camera p2)
 	{
-		return Polygon.OverlapPoint(_1.ScreenToWorldPoint(_1));
+		return Polygon.OverlapPoint(p2.ScreenToWorldPoint(p1));
 	}
 }

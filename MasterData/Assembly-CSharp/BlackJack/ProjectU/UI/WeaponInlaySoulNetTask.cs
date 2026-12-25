@@ -11,11 +11,11 @@ public sealed class WeaponInlaySoulNetTask : NetWorkTaskBase
 
 	private long m_soulInstanceId;
 
-	public WeaponInlaySoulNetTask(int _1, int _1, long _1)
+	public WeaponInlaySoulNetTask(int p1, int p2, long p3)
 	{
-		m_charId = _1;
-		m_slotIndex = _1;
-		m_soulInstanceId = _1;
+		m_charId = p1;
+		m_slotIndex = p2;
+		m_soulInstanceId = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,12 +36,12 @@ public sealed class WeaponInlaySoulNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnWeaponInlaySoul(int _1, int _1, int _1, long _1)
+	private void OnWeaponInlaySoul(int p1, int p2, int p3, long p4)
 	{
-		Result = _1;
-		m_charId = _1;
-		m_slotIndex = _1;
-		m_soulInstanceId = _1;
+		Result = p1;
+		m_charId = p2;
+		m_slotIndex = p3;
+		m_soulInstanceId = p4;
 		Stop();
 	}
 

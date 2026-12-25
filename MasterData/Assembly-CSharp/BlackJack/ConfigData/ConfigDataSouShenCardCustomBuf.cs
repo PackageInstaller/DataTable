@@ -87,7 +87,7 @@ public sealed class ConfigDataSouShenCardCustomBuf : IMessage<ConfigDataSouShenC
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -102,7 +102,7 @@ public sealed class ConfigDataSouShenCardCustomBuf : IMessage<ConfigDataSouShenC
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024Shb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSouShenCardCustomBuf()
@@ -110,15 +110,15 @@ public sealed class ConfigDataSouShenCardCustomBuf : IMessage<ConfigDataSouShenC
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenCardCustomBuf(ConfigDataSouShenCardCustomBuf _1)
+	public ConfigDataSouShenCardCustomBuf(ConfigDataSouShenCardCustomBuf p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BufType_ = _1.BufType_;
-		FuncParams_ = _1.FuncParams_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		DescriptionStrKey_ = _1.DescriptionStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BufType_ = p1.BufType_;
+		FuncParams_ = p1.FuncParams_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		DescriptionStrKey_ = p1.DescriptionStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -128,43 +128,43 @@ public sealed class ConfigDataSouShenCardCustomBuf : IMessage<ConfigDataSouShenC
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenCardCustomBuf);
+		return Equals(p1 as ConfigDataSouShenCardCustomBuf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenCardCustomBuf _1)
+	public bool Equals(ConfigDataSouShenCardCustomBuf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BufType != _1.BufType)
+		if (BufType != p1.BufType)
 		{
 			return false;
 		}
-		if (!FuncParams_.Equals(_1.FuncParams_))
+		if (!FuncParams_.Equals(p1.FuncParams_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescriptionStrKey != _1.DescriptionStrKey)
+		if (DescriptionStrKey != p1.DescriptionStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,32 +202,32 @@ public sealed class ConfigDataSouShenCardCustomBuf : IMessage<ConfigDataSouShenC
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BufType != SouShenCardCustomBufType.SouShenCardCustomBufType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)BufType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)BufType);
 		}
-		FuncParams_.WriteTo(_1, _repeated_FuncParams_codec);
+		FuncParams_.WriteTo(p1, _repeated_FuncParams_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(DescriptionStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(DescriptionStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -260,24 +260,24 @@ public sealed class ConfigDataSouShenCardCustomBuf : IMessage<ConfigDataSouShenC
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenCardCustomBuf _1)
+	public void MergeFrom(ConfigDataSouShenCardCustomBuf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.BufType != SouShenCardCustomBufType.SouShenCardCustomBufType_None)
+		if (p1.BufType != SouShenCardCustomBufType.SouShenCardCustomBufType_None)
 		{
-			BufType = _1.BufType;
+			BufType = p1.BufType;
 		}
 		if (FuncParams_ == CommonFields.DefaultInts)
 		{
 			FuncParams_ = CommonFields.TempInts;
-			FuncParams_.Add(_1.FuncParams_);
+			FuncParams_.Add(p1.FuncParams_);
 			if (FuncParams_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -289,42 +289,42 @@ public sealed class ConfigDataSouShenCardCustomBuf : IMessage<ConfigDataSouShenC
 		}
 		else
 		{
-			FuncParams_.Add(_1.FuncParams_);
+			FuncParams_.Add(p1.FuncParams_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescriptionStrKey.Length != 0)
+		if (p1.DescriptionStrKey.Length != 0)
 		{
-			DescriptionStrKey = _1.DescriptionStrKey;
+			DescriptionStrKey = p1.DescriptionStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BufType_ = (SouShenCardCustomBufType)_1.ReadEnum();
+				BufType_ = (SouShenCardCustomBufType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (FuncParams_ == CommonFields.DefaultInts)
 				{
 					FuncParams_ = CommonFields.TempInts;
-					FuncParams_.AddEntriesFrom(_1, _repeated_FuncParams_codec);
+					FuncParams_.AddEntriesFrom(p1, _repeated_FuncParams_codec);
 					if (FuncParams_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -336,14 +336,14 @@ public sealed class ConfigDataSouShenCardCustomBuf : IMessage<ConfigDataSouShenC
 				}
 				else
 				{
-					FuncParams_.AddEntriesFrom(_1, _repeated_FuncParams_codec);
+					FuncParams_.AddEntriesFrom(p1, _repeated_FuncParams_codec);
 				}
 				break;
 			case 42u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				DescriptionStrKey = string.Intern(_1.ReadString());
+				DescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

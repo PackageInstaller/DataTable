@@ -5,97 +5,97 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IMountainDataContainerBase
 {
-	int _0024zcE();
+	int _0024PDE();
 
-	void _0024ZcE(int _1);
+	void _0024qDE(int p1);
 
-	DateTime _0024aCE();
+	DateTime _0024QDE();
 
-	void _0024ACE(DateTime _1);
+	void _0024rDE(DateTime p1);
 
-	int _0024bCE();
+	int _0024RDE();
 
-	void _0024BCE(int _1);
+	void _0024sDE(int p1);
 
-	void _0024cCE();
+	void _0024SDE();
 
-	int _0024CCE();
+	int _0024tDE();
 
-	void _0024dCE(int _1);
+	void _0024TDE(int p1);
 
-	int _0024DCE();
+	int _0024uDE();
 
-	void _0024eCE(int _1);
+	void _0024UDE(int p1);
 
-	bool _0024ECE();
+	bool _0024vDE();
 
-	void _0024fCE(bool _1);
+	void _0024VDE(bool p1);
 
-	int _0024FCE();
+	int _0024wDE();
 
-	void _0024gCE(int _1);
+	void _0024WDE(int p1);
 
-	List<int> _0024GCE();
+	List<int> _0024xDE();
 
-	void _0024hCE(int _1);
+	void _0024XDE(int p1);
 
-	void _0024HCE();
+	void _0024yDE();
 
-	MountainNodeInfo _0024iCE();
+	MountainNodeInfo _0024YDE();
 
-	List<MountainNodeInfo> _0024ICE();
+	List<MountainNodeInfo> _0024zDE();
 
-	List<int> _0024jCE();
+	List<int> _0024ZDE();
 
-	void _0024JCE(int _1);
+	void _0024aeE(int p1);
 
-	void _0024kCE(int _1);
+	void _0024AeE(int p1);
 
-	List<BagItem> _0024KCE();
+	List<BagItem> _0024beE();
 
-	void _0024lCE(BagItem _1);
+	void _0024BeE(BagItem p1);
 
-	void _0024LCE(List<BagItem> _1);
+	void _0024ceE(List<BagItem> p1);
 
-	Dictionary<int, int> _0024mCE();
+	Dictionary<int, int> _0024CeE();
 
-	void _0024MCE(int _1, int _1);
+	void _0024deE(int p1, int p2);
 
-	int _0024nCE();
+	int _0024DeE();
 
-	void _0024NCE(int _1);
+	void _0024eeE(int p1);
 
-	int _0024oCE();
+	int _0024EeE();
 
-	void _0024OCE(int _1);
+	void _0024feE(int p1);
 
-	int _0024pCE();
+	int _0024FeE();
 
-	void _0024PCE(int _1);
+	void _0024geE(int p1);
 
-	HashSet<int> _0024qCE();
+	HashSet<int> _0024GeE();
 
-	void _0024QCE(int _1);
+	void _0024heE(int p1);
 
-	void _0024rCE(List<BagItem> _1);
+	void _0024HeE(List<BagItem> p1);
 
-	bool _0024RCE();
+	bool _0024ieE();
 
-	void _0024sCE(List<MountainNodeInfo> _1);
+	void _0024IeE(List<MountainNodeInfo> p1);
 
-	void _0024SCE(int _1);
+	void _0024jeE(int p1);
 
-	int _0024tCE();
+	int _0024JeE();
 
-	void _0024TCE();
+	void _0024keE();
 
-	int _0024uCE(int _1);
+	int _0024KeE(int p1);
 
-	void _0024UCE(int _1, int _1);
+	void _0024leE(int p1, int p2);
 
-	int _0024vCE(int _1);
+	int _0024LeE(int p1);
 
-	int _0024VCE();
+	int _0024meE();
 
-	void _0024wCE(int _1);
+	void _0024MeE(int p1);
 }

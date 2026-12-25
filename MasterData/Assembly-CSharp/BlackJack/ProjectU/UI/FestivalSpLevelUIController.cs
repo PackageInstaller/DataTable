@@ -26,9 +26,9 @@ public sealed class FestivalSpLevelUIController : UIControllerBase
 	[AutoBind("./BackButton", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_backButton;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -37,10 +37,10 @@ public sealed class FestivalSpLevelUIController : UIControllerBase
 		m_catalogueUICtrl.ShowView();
 	}
 
-	public void SetBelongUITask(FestivalSpLevelUITask _1)
+	public void SetBelongUITask(FestivalSpLevelUITask p1)
 	{
-		m_belongtask = _1;
-		m_currencyCtrl.m_belongTask = _1;
+		m_belongtask = p1;
+		m_currencyCtrl.m_belongTask = p1;
 	}
 
 	public void CleanCache()

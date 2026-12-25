@@ -37,25 +37,25 @@ public class PropertyRefineItemCtrl : UIControllerBase
 	[AutoBind("./SORF", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_sfxstate;
 
-	public void ShowProp(CommonPropertyInfo _1, int _1 = 0, bool _1 = false, int _1 = 0)
+	public void ShowProp(CommonPropertyInfo p1, int p2 = 0, bool p3 = false, int p4 = 0)
 	{
-		m_sfxstate.SetActiveSafely(_1: false);
-		PropertiesId id = _1.Id;
+		m_sfxstate.SetActiveSafely(p2: false);
+		PropertiesId id = p1.Id;
 		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)id);
-		m_txtTitle.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
-		if (_1 > 0)
+		m_txtTitle.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
+		if (p2 > 0)
 		{
-			string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulPropUnLock), _1);
+			string text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulPropUnLock), p2);
 			m_txtValue.text = text;
 			m_stateCtrl.SetToUIStateExtra("Gray");
 			m_btn.interactable = false;
 		}
 		else
 		{
-			m_btn.interactable = !_1;
-			m_stateCtrl.SetToUIStateExtra(_1 ? "Gray" : "Normal");
-			string text2 = "+" + CharacterUtil.GetPropertyValueById((int)id, _1.Value);
-			if (!_1)
+			m_btn.interactable = !p3;
+			m_stateCtrl.SetToUIStateExtra(p3 ? "Gray" : "Normal");
+			string text2 = "+" + CharacterUtil.GetPropertyValueById((int)id, p1.Value);
+			if (!p3)
 			{
 				ConfigDataConstColor configDataConstColor = ConfigDataLoader.Instance.GetConfigDataConstColor(1);
 				if (configDataConstColor != null)
@@ -63,21 +63,21 @@ public class PropertyRefineItemCtrl : UIControllerBase
 					text2 = UIUtility.AddColorTag(text2, new Color(configDataConstColor.R, configDataConstColor.G, configDataConstColor.B, configDataConstColor.A));
 				}
 			}
-			if (!_1 && _1 > 0 && _1.Value < _1)
+			if (!p3 && p4 > 0 && p1.Value < p4)
 			{
-				text2 += $"<color=#EE8742FF>(~{CharacterUtil.GetPropertyValueById((int)id, _1)})</color>";
+				text2 += $"<color=#EE8742FF>(~{CharacterUtil.GetPropertyValueById((int)id, p4)})</color>";
 			}
 			m_txtValue.text = text2;
 		}
 		UIUtility.SetCharacterPropImg(m_imgIcon, id);
-		mPropID = _1.Id;
-		mValue = _1.Value;
+		mPropID = p1.Id;
+		mValue = p1.Value;
 		mbSel = false;
 	}
 
-	public void SetSel(bool _1)
+	public void SetSel(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			if (mbSel)
 			{
@@ -102,9 +102,9 @@ public class PropertyRefineItemCtrl : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra("Gray");
 	}
 
-	public void ShowRefineRes(bool _1)
+	public void ShowRefineRes(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_sfxstate.SetToUIStateExtra("ShowS");
 		}

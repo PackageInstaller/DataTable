@@ -8,24 +8,24 @@ public class ActorBufActiveCondSelfGodDemonLinkSign : ActorBufActiveCondBase
 
 	private readonly ActorSign _0024Eh;
 
-	public ActorBufActiveCondSelfGodDemonLinkSign(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondSelfGodDemonLinkSign(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024eh = _1.CondParam1 == 1;
-		_0024Eh = (ActorSign)_1.CondParam2;
+		_0024eh = p1.CondParam1 == 1;
+		_0024Eh = (ActorSign)p1.CondParam2;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		BattleActorChar battleActorChar = _1._0024al();
+		BattleActorChar battleActorChar = p1._0024al();
 		if (battleActorChar == null)
 		{
 			return false;
 		}
-		if (!battleActorChar._0024xiC(_0024eh, out var _2))
+		if (!battleActorChar._0024tjC(_0024eh, out var p2))
 		{
 			return false;
 		}
-		return _0024Eh == _2;
+		return _0024Eh == p2;
 	}
 }

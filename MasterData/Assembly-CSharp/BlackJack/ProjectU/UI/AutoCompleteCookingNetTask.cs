@@ -16,10 +16,10 @@ public class AutoCompleteCookingNetTask : NetWorkTaskBase
 
 	public int m_foodCount;
 
-	public AutoCompleteCookingNetTask(int _1, int _1)
+	public AutoCompleteCookingNetTask(int p1, int p2)
 	{
-		m_dishId = _1;
-		m_dishCount = _1;
+		m_dishId = p1;
+		m_dishCount = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -39,11 +39,11 @@ public class AutoCompleteCookingNetTask : NetWorkTaskBase
 		return m_playerContext.SendAutoCookingFoodReq(m_dishId, m_dishCount);
 	}
 
-	private void OnAutoCookingAck(int _1, int _1, int _1)
+	private void OnAutoCookingAck(int p1, int p2, int p3)
 	{
-		Result = _1;
-		m_foodId = _1;
-		m_foodCount = _1;
+		Result = p1;
+		m_foodId = p2;
+		m_foodCount = p3;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_foodId);
 		m_items = new List<BagItem>();
 		m_items.Add(new BagItem(configDataItemInfo.ItemType, configDataItemInfo.ID, m_foodCount));

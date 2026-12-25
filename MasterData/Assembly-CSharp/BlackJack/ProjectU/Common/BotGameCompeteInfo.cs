@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class BotGameCompeteInfo
 {
 	[CompilerGenerated]
-	private Dictionary<string, int> _0024jAA;
+	private Dictionary<string, int> _0024bbA;
 
 	[CompilerGenerated]
-	private Dictionary<string, int> _0024JAA;
+	private Dictionary<string, int> _0024BbA;
 
 	[CompilerGenerated]
-	private Dictionary<string, BotGameDisplayInfo> _0024kAA;
+	private Dictionary<string, BotGameDisplayInfo> _0024cbA;
 
 	[CompilerGenerated]
-	private Dictionary<string, UserSummary> _0024KAA;
+	private Dictionary<string, UserSummary> _0024CbA;
 
 	public Dictionary<string, int> UserScores
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024jAA;
+			return _0024bbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jAA = value;
+			_0024bbA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class BotGameCompeteInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JAA;
+			return _0024BbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JAA = value;
+			_0024BbA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class BotGameCompeteInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kAA;
+			return _0024cbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kAA = value;
+			_0024cbA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class BotGameCompeteInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KAA;
+			return _0024CbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KAA = value;
+			_0024CbA = value;
 		}
 	}
 }

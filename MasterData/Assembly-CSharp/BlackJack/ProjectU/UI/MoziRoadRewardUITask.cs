@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class MoziRoadRewardUITask(string _1) : UITask(_1)
+public class MoziRoadRewardUITask(string p1) : UITask(p1)
 {
 	private int m_moziContentId;
 
@@ -73,10 +73,10 @@ public class MoziRoadRewardUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static MoziRoadRewardUITask StartTask(UIIntent _1, int _1)
+	public static MoziRoadRewardUITask StartTask(UIIntent p1, int p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(MoziRoadRewardUITask).Name);
-		uIIntentReturnable.SetParam("MoziContentId", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(MoziRoadRewardUITask).Name);
+		uIIntentReturnable.SetParam("MoziContentId", p2);
 		MoziRoadRewardUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable) as MoziRoadRewardUITask;
 		if (obj == null)
 		{
@@ -85,22 +85,22 @@ public class MoziRoadRewardUITask(string _1) : UITask(_1)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseParam(_1);
-		return base.OnStart(_1, _1);
+		AnalyseParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseParam(_1);
-		return base.OnResume(_1, _1);
+		AnalyseParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseParam(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseParam(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void InitLayerStateOnLoadAllResCompleted()
@@ -133,9 +133,9 @@ public class MoziRoadRewardUITask(string _1) : UITask(_1)
 		base.UnregisterPlayerContextEvents();
 	}
 
-	private void AnalyseParam(UIIntent _1)
+	private void AnalyseParam(UIIntent p1)
 	{
-		UIIntentCustom uIIntentCustom = _1 as UIIntentCustom;
+		UIIntentCustom uIIntentCustom = p1 as UIIntentCustom;
 		m_moziContentId = uIIntentCustom.GetStructParam<int>("MoziContentId");
 	}
 
@@ -180,35 +180,35 @@ public class MoziRoadRewardUITask(string _1) : UITask(_1)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume || !m_mainCtrl.IsInShowState())
 		{
-			PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateSelfInfo(m_selfScore);
 		m_mainCtrl.UpdateListView(m_rewardList);
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			m_rewardList.Clear();
 			Pause();
 		});
 	}
 
-	private void OnRewardGetBtnClick(MoziRoadRewardItemData _1)
+	private void OnRewardGetBtnClick(MoziRoadRewardItemData p1)
 	{
-		if (!MoziRoadUtils.IsActivityOpen(MoziRoadUITask.s_moziActivityId) || _1 == null || _1.IsGot || _1.RewardConfig.Score > m_selfScore)
+		if (!MoziRoadUtils.IsActivityOpen(MoziRoadUITask.s_moziActivityId) || p1 == null || p1.IsGot || p1.RewardConfig.Score > m_selfScore)
 		{
 			return;
 		}
-		new MoziRoadReceiveScoreRewardNetTask(_1.RewardConfig.ID).Send((MoziRoadReceiveScoreRewardNetTask moziRoadReceiveScoreRewardNetTask) =>
+		new MoziRoadReceiveScoreRewardNetTask(p1.RewardConfig.ID).Send((MoziRoadReceiveScoreRewardNetTask moziRoadReceiveScoreRewardNetTask) =>
 		{
 			if (moziRoadReceiveScoreRewardNetTask.Result == 0)
 			{
 				ShowRewardUITask.StartUITask(moziRoadReceiveScoreRewardNetTask.Rewards);
 				UpdateData();
-				m_mainCtrl.UpdateListView(m_rewardList, _1: false);
-				Singleton<EventManager>.Instance._0024vNb(EventID.MoziRoad_RefreshRedPoint);
+				m_mainCtrl.UpdateListView(m_rewardList, p2: false);
+				Singleton<EventManager>.Instance._0024bOb(EventID.MoziRoad_RefreshRedPoint);
 			}
 		});
 	}
@@ -227,7 +227,7 @@ public class MoziRoadRewardUITask(string _1) : UITask(_1)
 				}
 			}
 		}
-		m_selfScore = m_playerContext.GamePlayer._0024dZD(m_moziContentId);
+		m_selfScore = m_playerContext.GamePlayer._0024fAe(m_moziContentId);
 		for (int i = 0; i < m_rewardList.Count; i++)
 		{
 			m_rewardList.get_Item(i).IsGot = MoziRoadUtils.IsRewardGot(m_moziContentId, m_rewardList.get_Item(i).RewardConfig.ID);

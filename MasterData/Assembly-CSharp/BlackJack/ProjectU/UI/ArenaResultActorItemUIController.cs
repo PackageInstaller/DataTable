@@ -31,16 +31,16 @@ public class ArenaResultActorItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void SetInfo(BattleResultDataCollection.ActorResultInfo _1)
+	public void SetInfo(BattleResultDataCollection.ActorResultInfo p1)
 	{
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1.id);
-		UIUtility.SetHeadIcon(m_headImage, _1.id);
-		m_expValueText.text = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Character, staticActor._0024bFC(), staticActor._0024Dld(), _1.preLevel, _1.preExp).ToString();
-		m_levelText.text = staticActor._0024bFC().ToString();
-		int levelExp = LevelExpUtility.GetLevelExp(LevelExpUtility.EExpType.Character, staticActor._0024bFC());
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1.id);
+		UIUtility.SetHeadIcon(m_headImage, p1.id);
+		m_expValueText.text = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Character, staticActor._0024WgC(), staticActor._0024Fmd(), p1.preLevel, p1.preExp).ToString();
+		m_levelText.text = staticActor._0024WgC().ToString();
+		int levelExp = LevelExpUtility.GetLevelExp(LevelExpUtility.EExpType.Character, staticActor._0024WgC());
 		if (levelExp > 0)
 		{
-			m_expFillImage.fillAmount = Mathf.Clamp01((float)staticActor._0024Dld() / (float)levelExp);
+			m_expFillImage.fillAmount = Mathf.Clamp01((float)staticActor._0024Fmd() / (float)levelExp);
 		}
 		else
 		{

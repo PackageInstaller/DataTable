@@ -44,11 +44,11 @@ public sealed class WordsAuspiciousSetAskWordReq : IMessage<WordsAuspiciousSetAs
 	}
 
 	[DebuggerNonUserCode]
-	public WordsAuspiciousSetAskWordReq(WordsAuspiciousSetAskWordReq _1)
+	public WordsAuspiciousSetAskWordReq(WordsAuspiciousSetAskWordReq p1)
 		: this()
 	{
-		WordId_ = _1.WordId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		WordId_ = p1.WordId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class WordsAuspiciousSetAskWordReq : IMessage<WordsAuspiciousSetAs
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as WordsAuspiciousSetAskWordReq);
+		return Equals(p1 as WordsAuspiciousSetAskWordReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(WordsAuspiciousSetAskWordReq _1)
+	public bool Equals(WordsAuspiciousSetAskWordReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (WordId != _1.WordId)
+		if (WordId != p1.WordId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class WordsAuspiciousSetAskWordReq : IMessage<WordsAuspiciousSetAs
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (WordId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(WordId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(WordId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class WordsAuspiciousSetAskWordReq : IMessage<WordsAuspiciousSetAs
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(WordsAuspiciousSetAskWordReq _1)
+	public void MergeFrom(WordsAuspiciousSetAskWordReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.WordId != 0)
+			if (p1.WordId != 0)
 			{
-				WordId = _1.WordId;
+				WordId = p1.WordId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				WordId = _1.ReadInt32();
+				WordId = p1.ReadInt32();
 			}
 		}
 	}

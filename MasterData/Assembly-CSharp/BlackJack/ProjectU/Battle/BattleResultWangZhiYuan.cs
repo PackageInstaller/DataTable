@@ -12,7 +12,7 @@ public class BattleResultWangZhiYuan : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelId = GameStaticVar.gamePlayer._0024IJd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024KKd(0);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -27,14 +27,14 @@ public class BattleResultWangZhiYuan : BattleResultLocal
 		return wangZhiYuanBattleStartNetTask.Start();
 	}
 
-	protected override void OnBattleFinishNetTaskStop(Task _1)
+	protected override void OnBattleFinishNetTaskStop(Task p1)
 	{
-		base.OnBattleFinishNetTaskStop(_1);
+		base.OnBattleFinishNetTaskStop(p1);
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		NetWorkTaskBase netWorkTaskBase = _1 as NetWorkTaskBase;
+		NetWorkTaskBase netWorkTaskBase = p1 as NetWorkTaskBase;
 		HandleRestartBattleNetTask(netWorkTaskBase.IsNetworkError, netWorkTaskBase.Result);
 	}
 }

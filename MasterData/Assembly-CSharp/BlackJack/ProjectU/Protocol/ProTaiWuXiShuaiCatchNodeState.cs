@@ -78,13 +78,13 @@ public sealed class ProTaiWuXiShuaiCatchNodeState : IMessage<ProTaiWuXiShuaiCatc
 	}
 
 	[DebuggerNonUserCode]
-	public ProTaiWuXiShuaiCatchNodeState(ProTaiWuXiShuaiCatchNodeState _1)
+	public ProTaiWuXiShuaiCatchNodeState(ProTaiWuXiShuaiCatchNodeState p1)
 		: this()
 	{
-		CatchNodeId_ = _1.CatchNodeId_;
-		CurrentCount_ = _1.CurrentCount_;
-		LastRecoverTime_ = _1.LastRecoverTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CatchNodeId_ = p1.CatchNodeId_;
+		CurrentCount_ = p1.CurrentCount_;
+		LastRecoverTime_ = p1.LastRecoverTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProTaiWuXiShuaiCatchNodeState : IMessage<ProTaiWuXiShuaiCatc
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTaiWuXiShuaiCatchNodeState);
+		return Equals(p1 as ProTaiWuXiShuaiCatchNodeState);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTaiWuXiShuaiCatchNodeState _1)
+	public bool Equals(ProTaiWuXiShuaiCatchNodeState p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CatchNodeId != _1.CatchNodeId)
+		if (CatchNodeId != p1.CatchNodeId)
 		{
 			return false;
 		}
-		if (CurrentCount != _1.CurrentCount)
+		if (CurrentCount != p1.CurrentCount)
 		{
 			return false;
 		}
-		if (LastRecoverTime != _1.LastRecoverTime)
+		if (LastRecoverTime != p1.LastRecoverTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProTaiWuXiShuaiCatchNodeState : IMessage<ProTaiWuXiShuaiCatc
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CatchNodeId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CatchNodeId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CatchNodeId);
 		}
 		if (CurrentCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CurrentCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CurrentCount);
 		}
 		if (LastRecoverTime != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LastRecoverTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LastRecoverTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProTaiWuXiShuaiCatchNodeState : IMessage<ProTaiWuXiShuaiCatc
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTaiWuXiShuaiCatchNodeState _1)
+	public void MergeFrom(ProTaiWuXiShuaiCatchNodeState p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CatchNodeId != 0)
+			if (p1.CatchNodeId != 0)
 			{
-				CatchNodeId = _1.CatchNodeId;
+				CatchNodeId = p1.CatchNodeId;
 			}
-			if (_1.CurrentCount != 0)
+			if (p1.CurrentCount != 0)
 			{
-				CurrentCount = _1.CurrentCount;
+				CurrentCount = p1.CurrentCount;
 			}
-			if (_1.LastRecoverTime != 0)
+			if (p1.LastRecoverTime != 0)
 			{
-				LastRecoverTime = _1.LastRecoverTime;
+				LastRecoverTime = p1.LastRecoverTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CatchNodeId = _1.ReadInt32();
+				CatchNodeId = p1.ReadInt32();
 				break;
 			case 16u:
-				CurrentCount = _1.ReadInt32();
+				CurrentCount = p1.ReadInt32();
 				break;
 			case 24u:
-				LastRecoverTime = _1.ReadInt32();
+				LastRecoverTime = p1.ReadInt32();
 				break;
 			}
 		}

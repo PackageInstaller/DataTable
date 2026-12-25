@@ -81,17 +81,17 @@ public class TeamSelectUIController : UIControllerBase
 		m_autoBtn.actionOnClicked = OnAutoBtnClicked;
 	}
 
-	public void UpdateView(UnchartedGroupInfo _1)
+	public void UpdateView(UnchartedGroupInfo p1)
 	{
-		m_teamListCtrl.UpdateView(null, _1: true);
+		m_teamListCtrl.UpdateView(null, p2: true);
 		m_teamListCtrl.ResetPos();
-		m_levelGroupTabCtrl.UpdateView(_1);
+		m_levelGroupTabCtrl.UpdateView(p1);
 		m_levelGroupTabCtrl.FocusSelected();
 	}
 
-	public void UpdateView(List<TeamSelectTeamContext> _1)
+	public void UpdateView(List<TeamSelectTeamContext> p1)
 	{
-		m_teamContextList = _1;
+		m_teamContextList = p1;
 		m_teamListCtrl.UpdateView(m_teamContextList, m_isLargeTeamList);
 		m_teamListCtrl.ResetPos();
 	}
@@ -101,13 +101,13 @@ public class TeamSelectUIController : UIControllerBase
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void PlayCloseAnim(Action _1)
+	public void PlayCloseAnim(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -117,40 +117,40 @@ public class TeamSelectUIController : UIControllerBase
 		m_levelGroupTabCtrl.FocusSelected();
 	}
 
-	public void SetAutoBtnState(TeamSelectAutoButtonUIController.EState _1)
+	public void SetAutoBtnState(TeamSelectAutoButtonUIController.EState p1)
 	{
-		m_autoBtn.SetState(_1);
+		m_autoBtn.SetState(p1);
 	}
 
-	public void SetSearchState(bool _1)
+	public void SetSearchState(bool p1)
 	{
-		m_teamListCtrl.SetSearch(_1);
+		m_teamListCtrl.SetSearch(p1);
 	}
 
-	private void OnSelectGroup(UnchartedGroupInfo _1)
+	private void OnSelectGroup(UnchartedGroupInfo p1)
 	{
-		m_selectedGroupInfo = _1;
-		m_isLargeTeamList = _1 == null || _1.itemInfoList.Count <= 1;
-		m_switchStateCtrl.SetToUIStateExtra(m_isLargeTeamList ? "Large" : "Small", false, false);
-		m_levelTabCtrl.UpdateView(_1);
+		m_selectedGroupInfo = p1;
+		m_isLargeTeamList = p1 == null || p1.itemInfoList.Count <= 1;
+		m_switchStateCtrl.SetToUIStateExtra(m_isLargeTeamList ? "Large" : "Small", p2: false, p3: false);
+		m_levelTabCtrl.UpdateView(p1);
 		m_levelTabCtrl.FocusSelected();
 	}
 
-	private void OnSelectGroupItem(UnchartedGroupItemInfo _1)
+	private void OnSelectGroupItem(UnchartedGroupItemInfo p1)
 	{
-		m_selectedGroupItemInfo = _1;
+		m_selectedGroupItemInfo = p1;
 		m_autoBtn.SetActiveSafely(m_selectedGroupItemInfo != null);
 		if (actionOnSelectedItemChanged != null)
 		{
-			actionOnSelectedItemChanged(m_selectedGroupInfo, _1);
+			actionOnSelectedItemChanged(m_selectedGroupInfo, p1);
 		}
 	}
 
-	private void OnTeamJoinBtnClicked(TeamSelectTeamContext _1)
+	private void OnTeamJoinBtnClicked(TeamSelectTeamContext p1)
 	{
 		if (actionOnTeamJoinBtnClicked != null)
 		{
-			actionOnTeamJoinBtnClicked(_1);
+			actionOnTeamJoinBtnClicked(p1);
 		}
 	}
 
@@ -178,11 +178,11 @@ public class TeamSelectUIController : UIControllerBase
 		}
 	}
 
-	private void OnAutoBtnClicked(TeamSelectAutoButtonUIController.EState _1)
+	private void OnAutoBtnClicked(TeamSelectAutoButtonUIController.EState p1)
 	{
 		if (actionOnAutoBtnClicked != null)
 		{
-			actionOnAutoBtnClicked(_1, m_selectedGroupInfo, m_selectedGroupItemInfo);
+			actionOnAutoBtnClicked(p1, m_selectedGroupInfo, m_selectedGroupItemInfo);
 		}
 	}
 }

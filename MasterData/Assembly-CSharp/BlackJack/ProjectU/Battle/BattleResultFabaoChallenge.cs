@@ -16,8 +16,8 @@ public class BattleResultFabaoChallenge : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelDifficulty = GameStaticVar.gamePlayer._0024IJd(0);
-		m_levelNumber = GameStaticVar.gamePlayer._0024IJd(1);
+		m_levelDifficulty = GameStaticVar.gamePlayer._0024KKd(0);
+		m_levelNumber = GameStaticVar.gamePlayer._0024KKd(1);
 	}
 
 	protected override void OnStartResult()
@@ -44,9 +44,9 @@ public class BattleResultFabaoChallenge : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		FaBaoChallengeBattleStartNetwork faBaoChallengeBattleStartNetwork = _1 as FaBaoChallengeBattleStartNetwork;
+		FaBaoChallengeBattleStartNetwork faBaoChallengeBattleStartNetwork = p1 as FaBaoChallengeBattleStartNetwork;
 		HandleRestartBattleNetTask(faBaoChallengeBattleStartNetwork.IsNetworkError, faBaoChallengeBattleStartNetwork.Result);
 	}
 

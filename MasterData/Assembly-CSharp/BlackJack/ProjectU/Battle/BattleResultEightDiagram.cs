@@ -19,8 +19,8 @@ public class BattleResultEightDiagram : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelId = GameStaticVar.gamePlayer._0024IJd(0);
-		m_isHard = GameStaticVar.gamePlayer._0024IJd(2);
+		m_levelId = GameStaticVar.gamePlayer._0024KKd(0);
+		m_isHard = GameStaticVar.gamePlayer._0024KKd(2);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -42,9 +42,9 @@ public class BattleResultEightDiagram : BattleResultLocal
 		m_battleEndStepParamMap.Add("IsHard", m_isHard);
 	}
 
-	protected virtual void OnNetTaskEnd(Task _1)
+	protected virtual void OnNetTaskEnd(Task p1)
 	{
-		EightDiagramStartBattleNetTask eightDiagramStartBattleNetTask = _1 as EightDiagramStartBattleNetTask;
+		EightDiagramStartBattleNetTask eightDiagramStartBattleNetTask = p1 as EightDiagramStartBattleNetTask;
 		HandleRestartBattleNetTask(eightDiagramStartBattleNetTask.IsNetworkError, eightDiagramStartBattleNetTask.Result);
 	}
 }

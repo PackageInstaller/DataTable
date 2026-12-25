@@ -37,11 +37,11 @@ public sealed class TeamMemberPositionChangeReq : IMessage<TeamMemberPositionCha
 	}
 
 	[DebuggerNonUserCode]
-	public TeamMemberPositionChangeReq(TeamMemberPositionChangeReq _1)
+	public TeamMemberPositionChangeReq(TeamMemberPositionChangeReq p1)
 		: this()
 	{
-		PositionInfos_ = _1.PositionInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PositionInfos_ = p1.PositionInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class TeamMemberPositionChangeReq : IMessage<TeamMemberPositionCha
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TeamMemberPositionChangeReq);
+		return Equals(p1 as TeamMemberPositionChangeReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TeamMemberPositionChangeReq _1)
+	public bool Equals(TeamMemberPositionChangeReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!PositionInfos_.Equals(_1.PositionInfos_))
+		if (!PositionInfos_.Equals(p1.PositionInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class TeamMemberPositionChangeReq : IMessage<TeamMemberPositionCha
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		PositionInfos_.WriteTo(_1, _repeated_PositionInfos_codec);
+		PositionInfos_.WriteTo(p1, _repeated_PositionInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class TeamMemberPositionChangeReq : IMessage<TeamMemberPositionCha
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TeamMemberPositionChangeReq _1)
+	public void MergeFrom(TeamMemberPositionChangeReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			PositionInfos_.Add(_1.PositionInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			PositionInfos_.Add(p1.PositionInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				PositionInfos_.AddEntriesFrom(_1, _repeated_PositionInfos_codec);
+				PositionInfos_.AddEntriesFrom(p1, _repeated_PositionInfos_codec);
 			}
 		}
 	}

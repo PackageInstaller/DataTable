@@ -51,36 +51,36 @@ public class BattleTalismanActorItemUICtrl : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateView(int _1, int _1, bool _1, LingMaiDamageRateInfo _1)
+	public void UpdateView(int p1, int p2, bool p3, LingMaiDamageRateInfo p4)
 	{
-		bool flag = _1 != null;
-		bool flag2 = _1 | flag;
-		gameObject.SetActiveSafely(_1: true);
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Select" : "Unselect", true);
-		m_headStateCtrl.SetToUIStateExtra(flag2 ? "Head" : "None", true);
-		m_numberText.SetTextSafely(_1);
+		bool flag = p4 != null;
+		bool flag2 = p3 | flag;
+		gameObject.SetActiveSafely(p2: true);
+		m_stateCtrl.SetToUIStateExtra(p3 ? "Select" : "Unselect", p2: true);
+		m_headStateCtrl.SetToUIStateExtra(flag2 ? "Head" : "None", p2: true);
+		m_numberText.SetTextSafely(p2);
 		m_valueGroup.SetActiveSafely(flag);
 		m_clickButton.interactable = flag2;
 		if (flag2)
 		{
-			UIUtility.SetSmallHeadIcon(m_headImage, m_qualityImage, _1);
+			UIUtility.SetSmallHeadIcon(m_headImage, m_qualityImage, p1);
 			if (flag)
 			{
-				m_rateText.SetTextSafely($"X{(float)_1.m_baseRate / 10000f:F1}");
-				int num = _1.m_finalRate - _1.m_baseRate;
+				m_rateText.SetTextSafely($"X{(float)p4.m_baseRate / 10000f:F1}");
+				int num = p4.m_finalRate - p4.m_baseRate;
 				m_addRateText.SetActiveSafely(num != 0);
 				m_addRateText.SetTextSafely((num >= 0) ? $"+{(float)num / 10000f:F1}" : $"<color=#FF0000>{(float)num / 10000f:F1}</color>");
 			}
 		}
 	}
 
-	public void UpdateEmpty(int _1, bool _1)
+	public void UpdateEmpty(int p1, bool p2)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Select" : "Unselect", true);
-		m_headStateCtrl.SetToUIStateExtra("None", true);
-		m_numberText.SetTextSafely(_1);
-		m_valueGroup.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: true);
+		m_stateCtrl.SetToUIStateExtra(p2 ? "Select" : "Unselect", p2: true);
+		m_headStateCtrl.SetToUIStateExtra("None", p2: true);
+		m_numberText.SetTextSafely(p1);
+		m_valueGroup.SetActiveSafely(p2: false);
 		m_clickButton.interactable = false;
 	}
 

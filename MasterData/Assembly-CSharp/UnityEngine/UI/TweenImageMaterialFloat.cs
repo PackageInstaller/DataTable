@@ -69,9 +69,9 @@ public class TweenImageMaterialFloat : TweenMain
 		base.ResetToBeginning();
 	}
 
-	protected override void OnUpdate(float _1)
+	protected override void OnUpdate(float p1)
 	{
-		value = Mathf.Lerp(m_from, m_to, _1);
+		value = Mathf.Lerp(m_from, m_to, p1);
 	}
 
 	public override void ToCurrentValue()
@@ -84,26 +84,26 @@ public class TweenImageMaterialFloat : TweenMain
 		from = value;
 	}
 
-	public static TweenImageMaterialFloat Tween(GameObject _1, float _1, float _1, UnityAction _1 = null)
+	public static TweenImageMaterialFloat Tween(GameObject p1, float p2, float p3, UnityAction p4 = null)
 	{
-		TweenImageMaterialFloat tweenImageMaterialFloat = TweenMain.Tween<TweenImageMaterialFloat>(_1, _1, _1);
+		TweenImageMaterialFloat tweenImageMaterialFloat = TweenMain.Tween<TweenImageMaterialFloat>(p1, p2, p4);
 		tweenImageMaterialFloat.from = tweenImageMaterialFloat.value;
-		tweenImageMaterialFloat.to = _1;
+		tweenImageMaterialFloat.to = p3;
 		tweenImageMaterialFloat.RefreshTweenValueRange();
 		tweenImageMaterialFloat.Play();
 		return tweenImageMaterialFloat;
 	}
 
-	public static TweenImageMaterialFloat Tween(GameObject _1, float _1, float _1, float _1, UnityAction _1 = null)
+	public static TweenImageMaterialFloat Tween(GameObject p1, float p2, float p3, float p4, UnityAction p5 = null)
 	{
-		return Tween(_1, _1, _1, _1, Style.Once, Method.Linear, _1);
+		return Tween(p1, p2, p3, p4, Style.Once, Method.Linear, p5);
 	}
 
-	public static TweenImageMaterialFloat Tween(GameObject _1, float _1, float _1, float _1, Style _1, Method _1, UnityAction _1 = null)
+	public static TweenImageMaterialFloat Tween(GameObject p1, float p2, float p3, float p4, Style p5, Method p6, UnityAction p7 = null)
 	{
-		TweenImageMaterialFloat tweenImageMaterialFloat = TweenMain.Tween<TweenImageMaterialFloat>(_1, _1, _1, _1, _1);
-		tweenImageMaterialFloat.from = _1;
-		tweenImageMaterialFloat.to = _1;
+		TweenImageMaterialFloat tweenImageMaterialFloat = TweenMain.Tween<TweenImageMaterialFloat>(p1, p2, p5, p6, p7);
+		tweenImageMaterialFloat.from = p3;
+		tweenImageMaterialFloat.to = p4;
 		tweenImageMaterialFloat.RefreshTweenValueRange();
 		tweenImageMaterialFloat.Play();
 		return tweenImageMaterialFloat;
@@ -196,7 +196,7 @@ public class TweenImageMaterialFloat : TweenMain
 		m_to = (toOffset ? (num + to) : to);
 	}
 
-	private void SetMaterialFloat(float _1)
+	private void SetMaterialFloat(float p1)
 	{
 		Material writeMaterial = GetWriteMaterial();
 		if (writeMaterial == null)
@@ -213,7 +213,7 @@ public class TweenImageMaterialFloat : TweenMain
 			}
 			return;
 		}
-		writeMaterial.SetFloat(validPropertyName, _1);
+		writeMaterial.SetFloat(validPropertyName, p1);
 		m_hasLoggedMissingProperty = false;
 		Image targetImage = GetTargetImage();
 		if (targetImage != null)
@@ -231,13 +231,13 @@ public class TweenImageMaterialFloat : TweenMain
 		return "_HoleRadius";
 	}
 
-	private static bool IsRuntimeMaterialInstance(Material _1)
+	private static bool IsRuntimeMaterialInstance(Material p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if ((_1.hideFlags & HideFlags.DontSave) == 0)
+			if ((p1.hideFlags & HideFlags.DontSave) == 0)
 			{
-				return _1.name.EndsWith(" (Tween Runtime)");
+				return p1.name.EndsWith(" (Tween Runtime)");
 			}
 			return true;
 		}

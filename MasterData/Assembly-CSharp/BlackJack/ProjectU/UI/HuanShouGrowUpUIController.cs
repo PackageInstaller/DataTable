@@ -39,15 +39,15 @@ public class HuanShouGrowUpUIController : UIControllerBase
 	[AutoBind("./Detail/TitleText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_titleText;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_ctrlState, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_ctrlState, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(ConfigDataSBSectHuanShouBaseInfo _1)
+	public void UpdatePanel(ConfigDataSBSectHuanShouBaseInfo p1)
 	{
-		m_huanShouConf = _1;
-		m_titleText.text = ConfigDataUtils._0024MGb(m_huanShouConf.NameStrKey);
+		m_huanShouConf = p1;
+		m_titleText.text = ConfigDataUtils._0024Shb(m_huanShouConf.NameStrKey);
 		ShowBasicProp();
 	}
 
@@ -55,7 +55,7 @@ public class HuanShouGrowUpUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_basicCtrl.Setup(m_item1, m_layoutGroup);
-		m_item1.SetActiveSafely(_1: false);
+		m_item1.SetActiveSafely(p2: false);
 		int childCount = m_layoutGroup2.transform.childCount;
 		for (int i = 1; i < childCount; i++)
 		{
@@ -91,9 +91,7 @@ public class HuanShouGrowUpUIController : UIControllerBase
 		int i;
 		for (i = 0; i < propIds.Length; i++)
 		{
-			HuanShouGrowRateItemCtrl huanShouGrowRateItemCtrl = m_basicCtrl.Allocate();
-			CommonPropertyInfo commonPropertyInfo = configDataCharPropertiesTemplate.PropertiesList.Find((CommonPropertyInfo commonPropertyInfo2) => commonPropertyInfo2.Id == propIds[i]);
-			huanShouGrowRateItemCtrl.ShowProp(propIds[i], commonPropertyInfo?.Value ?? 0);
+			m_basicCtrl.Allocate().ShowProp(p2: configDataCharPropertiesTemplate.PropertiesList.Find((CommonPropertyInfo p1) => p1.Id == propIds[i])?.Value ?? 0, p1: propIds[i]);
 		}
 	}
 }

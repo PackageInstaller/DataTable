@@ -2,17 +2,17 @@ namespace BlackJack.ProjectU.Common;
 
 public static class CharInstanceSourceFromHelper
 {
-	private static int _0024LFb(CharInstanceSourceFrom _1)
+	private static int _0024Rgb(CharInstanceSourceFrom p1)
 	{
-		if (_1 == CharInstanceSourceFrom.SourceFrom_PVPPlusBox || _1 == CharInstanceSourceFrom.SourceFrom_PVPPlusPublic || _1 == CharInstanceSourceFrom.SourceFrom_PVPOldWorldBox)
+		if (p1 == CharInstanceSourceFrom.SourceFrom_PVPPlusBox || p1 == CharInstanceSourceFrom.SourceFrom_PVPPlusPublic || p1 == CharInstanceSourceFrom.SourceFrom_PVPOldWorldBox)
 		{
 			return 0;
 		}
-		return (int)_1;
+		return (int)p1;
 	}
 
-	public static bool _0024mFb(this CharInstanceSourceFrom _1, CharInstanceSourceFrom _1)
+	public static bool _0024sgb(this CharInstanceSourceFrom p1, CharInstanceSourceFrom p2)
 	{
-		return _0024LFb(_1) == _0024LFb(_1);
+		return _0024Rgb(p1) == _0024Rgb(p2);
 	}
 }

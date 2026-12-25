@@ -5,35 +5,35 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public abstract class BossChallengeExDataSectionBase : DataSection
 {
-	private readonly Dictionary<int, bool> _0024htb = new Dictionary<int, bool>();
+	private readonly Dictionary<int, bool> _0024DTb = new Dictionary<int, bool>();
 
 	protected Dictionary<int, BossChallengeExEntryInfo> m_entryInfos = new Dictionary<int, BossChallengeExEntryInfo>();
 
 	public Dictionary<ActorSign, BossChallengeExSignFormationInfo> SignFormationInfos = new Dictionary<ActorSign, BossChallengeExSignFormationInfo>();
 
-	public void _0024AUc(int _1)
+	public void _0024Vvc(int p1)
 	{
-		_0024htb.set_Item(_1, true);
+		_0024DTb.set_Item(p1, true);
 	}
 
-	public bool _0024bUc(int _1)
+	public bool _0024wvc(int p1)
 	{
-		if (_0024htb.ContainsKey(_1))
+		if (_0024DTb.ContainsKey(p1))
 		{
-			return _0024htb.get_Item(_1);
+			return _0024DTb.get_Item(p1);
 		}
 		return false;
 	}
 
-	public void _0024BUc(int _1)
+	public void _0024Wvc(int p1)
 	{
-		if (_0024htb.ContainsKey(_1))
+		if (_0024DTb.ContainsKey(p1))
 		{
-			_0024htb.set_Item(_1, false);
+			_0024DTb.set_Item(p1, false);
 		}
 	}
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_BossChallengeEx;
 	}
@@ -45,23 +45,23 @@ public abstract class BossChallengeExDataSectionBase : DataSection
 		SignFormationInfos.Clear();
 	}
 
-	public BossChallengeExEntryInfo _0024cUc(int _1)
+	public BossChallengeExEntryInfo _0024xvc(int p1)
 	{
-		if (m_entryInfos.TryGetValue(_1, out var value))
+		if (m_entryInfos.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
 		return null;
 	}
 
-	public IEnumerable<BossChallengeExEntryInfo> _0024CUc()
+	public IEnumerable<BossChallengeExEntryInfo> _0024Xvc()
 	{
 		return m_entryInfos.Values;
 	}
 
-	public void _0024dUc(BossChallengeExEntryInfo _1)
+	public void _0024yvc(BossChallengeExEntryInfo p1)
 	{
-		m_entryInfos.Add(_1.Id, _1);
-		_0024uGd();
+		m_entryInfos.Add(p1.Id, p1);
+		_0024wHd();
 	}
 }

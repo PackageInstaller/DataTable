@@ -36,28 +36,28 @@ public class FlopGameTreasureHandbookTabData
 		}
 	}
 
-	public ProgressSlotData GetSlotData(int _1)
+	public ProgressSlotData GetSlotData(int p1)
 	{
-		if (slots != null && _1 >= 0 && _1 < slots.Count)
+		if (slots != null && p1 >= 0 && p1 < slots.Count)
 		{
-			return slots.get_Item(_1);
+			return slots.get_Item(p1);
 		}
 		return null;
 	}
 
-	public float GetProgressPercent(int _1)
+	public float GetProgressPercent(int p1)
 	{
-		if (_1 > 0 && slots != null && slots.Count > 0)
+		if (p1 > 0 && slots != null && slots.Count > 0)
 		{
 			float num = 1f / (float)slots.Count;
 			float num2 = 0f;
 			for (int i = 0; i < slots.Count; i++)
 			{
-				if (_1 <= slots.get_Item(i).key)
+				if (p1 <= slots.get_Item(i).key)
 				{
 					if ((float)slots.get_Item(i).key > num2)
 					{
-						return (((float)_1 - num2) / ((float)slots.get_Item(i).key - num2) + (float)i) * num;
+						return (((float)p1 - num2) / ((float)slots.get_Item(i).key - num2) + (float)i) * num;
 					}
 					return (float)i * num;
 				}

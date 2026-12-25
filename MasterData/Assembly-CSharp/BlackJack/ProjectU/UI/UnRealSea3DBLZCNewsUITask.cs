@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class UnRealSea3DBLZCNewsUITask(string _1) : UITask(_1)
+public class UnRealSea3DBLZCNewsUITask(string p1) : UITask(p1)
 {
 	private UnRealSea3DBLZCNewsUIController m_mainCtrl;
 
@@ -40,10 +40,10 @@ public class UnRealSea3DBLZCNewsUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, int _1)
+	public static void StartUITask(UIIntent p1, int p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(UnRealSea3DBLZCNewsUITask).Name);
-		uIIntentReturnable.SetParam("id", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(UnRealSea3DBLZCNewsUITask).Name);
+		uIIntentReturnable.SetParam("id", p2);
 		UIManager.Instance.StartUITask(uIIntentReturnable);
 	}
 
@@ -88,14 +88,14 @@ public class UnRealSea3DBLZCNewsUITask(string _1) : UITask(_1)
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateInfo(m_settingId, m_list);
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetCloseUIProcess(), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetCloseUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -105,20 +105,20 @@ public class UnRealSea3DBLZCNewsUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnGetItemReward(ConfigDataUnrealSeaAnniversaryNewsInfo _1)
+	private void OnGetItemReward(ConfigDataUnrealSeaAnniversaryNewsInfo p1)
 	{
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(m_settingId);
-		if (configDataUnrealSeaSetting == null || _1 == null)
+		if (configDataUnrealSeaSetting == null || p1 == null)
 		{
 			Debug.LogError("UnRealSea3DBLZCNewsUITask OnGetItemReward settingCnf is null,id:" + m_settingId);
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024WzD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _2))
+		if (!GameStaticVar.gamePlayer._0024Yae(configDataUnrealSeaSetting.ActivityID, p1.ID, out var p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 			return;
 		}
-		new UnrealSeaAnniversaryNewGetRewardNetTask(configDataUnrealSeaSetting.ActivityID, _1.ID).Send((UnrealSeaAnniversaryNewGetRewardNetTask unrealSeaAnniversaryNewGetRewardNetTask) =>
+		new UnrealSeaAnniversaryNewGetRewardNetTask(configDataUnrealSeaSetting.ActivityID, p1.ID).Send((UnrealSeaAnniversaryNewGetRewardNetTask unrealSeaAnniversaryNewGetRewardNetTask) =>
 		{
 			if (unrealSeaAnniversaryNewGetRewardNetTask.Result == 0)
 			{

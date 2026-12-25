@@ -18,21 +18,21 @@ public class AutoBindAttribute : Attribute
 
 	public readonly bool m_optional;
 
-	public AutoBindAttribute(string _1, InitState _1 = InitState.NotInit, bool _1 = false)
+	public AutoBindAttribute(string p1, InitState p2 = InitState.NotInit, bool p3 = false)
 	{
-		m_path = _1;
-		m_initState = _1;
-		m_optional = _1;
-		if (_1.Contains("../"))
+		m_path = p1;
+		m_initState = p2;
+		m_optional = p3;
+		if (p1.Contains("../"))
 		{
-			throw new Exception($"AutoBind不能使用../方式，如果必须请用AutoBindWithParent path:{_1}");
+			throw new Exception($"AutoBind不能使用../方式，如果必须请用AutoBindWithParent path:{p1}");
 		}
 	}
 
-	protected AutoBindAttribute(string _1, bool _1, InitState _1 = InitState.NotInit, bool _1 = false)
+	protected AutoBindAttribute(string p1, bool p2, InitState p3 = InitState.NotInit, bool p4 = false)
 	{
-		m_path = _1;
-		m_initState = _1;
-		m_optional = _1;
+		m_path = p1;
+		m_initState = p3;
+		m_optional = p4;
 	}
 }

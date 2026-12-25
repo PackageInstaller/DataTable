@@ -5,33 +5,33 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TianDiJourneyDataContainerBase : ITianDiJourneyDataContainerBase
 {
-	private TianDiJourneyDataSectionBase _0024sSb;
+	private TianDiJourneyDataSectionBase _0024Otb;
 
-	public virtual void _0024ofD(TianDiJourneyDataSectionBase _1)
+	public virtual void _0024qgD(TianDiJourneyDataSectionBase p1)
 	{
-		_0024sSb = _1;
+		_0024Otb = p1;
 	}
 
-	public List<TianDiJourneyOperationalActivityHistory> _0024GJE()
+	public List<TianDiJourneyOperationalActivityHistory> _0024xKE()
 	{
-		return _0024sSb.m_operationalActivityHistoryList;
+		return _0024Otb.m_operationalActivityHistoryList;
 	}
 
-	public void _0024HJE(int _1)
+	public void _0024yKE(int p1)
 	{
-		_0024sSb.m_operationalActivityHistoryList.RemoveAll((TianDiJourneyOperationalActivityHistory tianDiJourneyOperationalActivityHistory) => tianDiJourneyOperationalActivityHistory.ActivityId == _1);
+		_0024Otb.m_operationalActivityHistoryList.RemoveAll((TianDiJourneyOperationalActivityHistory tianDiJourneyOperationalActivityHistory) => tianDiJourneyOperationalActivityHistory.ActivityId == p1);
 	}
 
-	public void _0024hJE(TianDiJourneyOperationalActivityHistory _1)
+	public void _0024XKE(TianDiJourneyOperationalActivityHistory p1)
 	{
-		_0024sSb.m_operationalActivityHistoryList.Add(_1);
+		_0024Otb.m_operationalActivityHistoryList.Add(p1);
 	}
 
-	public TianDiJourneyOperationalActivityHistory _0024iJE(int _1)
+	public TianDiJourneyOperationalActivityHistory _0024YKE(int p1)
 	{
-		foreach (TianDiJourneyOperationalActivityHistory operationalActivityHistory in _0024sSb.m_operationalActivityHistoryList)
+		foreach (TianDiJourneyOperationalActivityHistory operationalActivityHistory in _0024Otb.m_operationalActivityHistoryList)
 		{
-			if (operationalActivityHistory.ActivityId == _1)
+			if (operationalActivityHistory.ActivityId == p1)
 			{
 				return operationalActivityHistory;
 			}
@@ -39,48 +39,48 @@ public class TianDiJourneyDataContainerBase : ITianDiJourneyDataContainerBase
 		return null;
 	}
 
-	public bool _0024JJE(int _1)
+	public bool _0024alE(int p1)
 	{
-		if (_0024sSb.m_activityParticipateSet.Contains(_1))
+		if (_0024Otb.m_activityParticipateSet.Contains(p1))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public void _0024kJE(int _1)
+	public void _0024AlE(int p1)
 	{
-		if (!_0024sSb.m_activityParticipateSet.Contains(_1))
+		if (!_0024Otb.m_activityParticipateSet.Contains(p1))
 		{
-			_0024sSb.m_activityParticipateSet.Add(_1);
-			_0024sSb._0024uGd();
+			_0024Otb.m_activityParticipateSet.Add(p1);
+			_0024Otb._0024wHd();
 		}
 	}
 
-	public List<TianDiJourneyMilestoneItem> _0024KJE()
+	public List<TianDiJourneyMilestoneItem> _0024blE()
 	{
-		return _0024sSb.m_milestonePersistentInfos;
+		return _0024Otb.m_milestonePersistentInfos;
 	}
 
-	public void _0024lJE(TianDiJourneyMilestoneItem _1)
+	public void _0024BlE(TianDiJourneyMilestoneItem p1)
 	{
-		TianDiJourneyMilestoneItem tianDiJourneyMilestoneItem = _0024sSb.m_milestonePersistentInfos.Find((TianDiJourneyMilestoneItem tianDiJourneyMilestoneItem2) => tianDiJourneyMilestoneItem2._0024Rid(_1));
+		TianDiJourneyMilestoneItem tianDiJourneyMilestoneItem = _0024Otb.m_milestonePersistentInfos.Find((TianDiJourneyMilestoneItem tianDiJourneyMilestoneItem2) => tianDiJourneyMilestoneItem2._0024Tjd(p1));
 		if (tianDiJourneyMilestoneItem == null)
 		{
-			_0024sSb.m_milestonePersistentInfos.Add(_1);
+			_0024Otb.m_milestonePersistentInfos.Add(p1);
 		}
 		else
 		{
-			tianDiJourneyMilestoneItem._0024rid(_1);
+			tianDiJourneyMilestoneItem._0024tjd(p1);
 		}
-		_0024sSb._0024uGd();
+		_0024Otb._0024wHd();
 	}
 
-	public TianDiJourneyMilestoneItem_ArenaRecord _0024LJE(int _1, int _1)
+	public TianDiJourneyMilestoneItem_ArenaRecord _0024clE(int p1, int p2)
 	{
-		foreach (TianDiJourneyMilestoneItem milestonePersistentInfo in _0024sSb.m_milestonePersistentInfos)
+		foreach (TianDiJourneyMilestoneItem milestonePersistentInfo in _0024Otb.m_milestonePersistentInfos)
 		{
-			if (milestonePersistentInfo.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Arena_SeasonRecord && milestonePersistentInfo is TianDiJourneyMilestoneItem_ArenaRecord tianDiJourneyMilestoneItem_ArenaRecord && tianDiJourneyMilestoneItem_ArenaRecord.SeasonId == _1 && tianDiJourneyMilestoneItem_ArenaRecord.Round == _1)
+			if (milestonePersistentInfo.MilestoneItemType == TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Arena_SeasonRecord && milestonePersistentInfo is TianDiJourneyMilestoneItem_ArenaRecord tianDiJourneyMilestoneItem_ArenaRecord && tianDiJourneyMilestoneItem_ArenaRecord.SeasonId == p1 && tianDiJourneyMilestoneItem_ArenaRecord.Round == p2)
 			{
 				return tianDiJourneyMilestoneItem_ArenaRecord;
 			}
@@ -88,126 +88,126 @@ public class TianDiJourneyDataContainerBase : ITianDiJourneyDataContainerBase
 		return null;
 	}
 
-	public void _0024mJE(TianDiJourneyMilestoneItem _1)
+	public void _0024ClE(TianDiJourneyMilestoneItem p1)
 	{
-		if (_0024sSb.m_milestonePersistentInfos.Find((TianDiJourneyMilestoneItem tianDiJourneyMilestoneItem) => tianDiJourneyMilestoneItem._0024Rid(_1)) == null)
+		if (_0024Otb.m_milestonePersistentInfos.Find((TianDiJourneyMilestoneItem tianDiJourneyMilestoneItem) => tianDiJourneyMilestoneItem._0024Tjd(p1)) == null)
 		{
-			_0024sSb.m_milestonePersistentInfos.Add(_1);
-			_0024sSb._0024uGd();
+			_0024Otb.m_milestonePersistentInfos.Add(p1);
+			_0024Otb._0024wHd();
 		}
 	}
 
-	public int _0024IJE(RankingListType _1, int _1)
+	public int _0024zKE(RankingListType p1, int p2)
 	{
-		if (!_0024sSb.m_activityHistoryRankCache.TryGetValue((int)_1, out var value))
+		if (!_0024Otb.m_activityHistoryRankCache.TryGetValue((int)p1, out var value))
 		{
 			return 0;
 		}
-		if (value.ContainsKey(_1))
+		if (value.ContainsKey(p2))
 		{
-			return value.get_Item(_1);
+			return value.get_Item(p2);
 		}
 		return 0;
 	}
 
-	public void _0024jJE(RankingListType _1, int _1, int _1)
+	public void _0024ZKE(RankingListType p1, int p2, int p3)
 	{
-		if (!_0024sSb.m_activityHistoryRankCache.TryGetValue((int)_1, out var value))
+		if (!_0024Otb.m_activityHistoryRankCache.TryGetValue((int)p1, out var value))
 		{
 			value = new Dictionary<int, int>();
-			_0024sSb.m_activityHistoryRankCache.set_Item((int)_1, value);
+			_0024Otb.m_activityHistoryRankCache.set_Item((int)p1, value);
 		}
-		value.set_Item(_1, _1);
-		_0024sSb._0024uGd();
+		value.set_Item(p2, p3);
+		_0024Otb._0024wHd();
 	}
 
-	public void _0024MJE(TianDiJourneyClimbTowerRecord _1)
+	public void _0024dlE(TianDiJourneyClimbTowerRecord p1)
 	{
-		_0024sSb.m_climbTowerHistroyList.set_Item(_1.TowerId, _1);
-		_0024sSb._0024uGd();
+		_0024Otb.m_climbTowerHistroyList.set_Item(p1.TowerId, p1);
+		_0024Otb._0024wHd();
 	}
 
-	public TianDiJourneyClimbTowerRecord _0024nJE(int _1)
+	public TianDiJourneyClimbTowerRecord _0024DlE(int p1)
 	{
-		if (!_0024sSb.m_climbTowerHistroyList.TryGetValue(_1, out var value))
+		if (!_0024Otb.m_climbTowerHistroyList.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
 		return value;
 	}
 
-	public List<TianDiJourneyAbyssChallengeHardItem> _0024NJE()
+	public List<TianDiJourneyAbyssChallengeHardItem> _0024elE()
 	{
-		return _0024sSb.m_abyssChallengeHardRecordList;
+		return _0024Otb.m_abyssChallengeHardRecordList;
 	}
 
-	public void _0024oJE(TianDiJourneyAbyssChallengeHardItem _1)
+	public void _0024ElE(TianDiJourneyAbyssChallengeHardItem p1)
 	{
 		bool flag = false;
-		foreach (TianDiJourneyAbyssChallengeHardItem abyssChallengeHardRecord in _0024sSb.m_abyssChallengeHardRecordList)
+		foreach (TianDiJourneyAbyssChallengeHardItem abyssChallengeHardRecord in _0024Otb.m_abyssChallengeHardRecordList)
 		{
-			if (_1.IsNewHard)
+			if (p1.IsNewHard)
 			{
-				if (abyssChallengeHardRecord.Round == _1.Round && abyssChallengeHardRecord.StartTime == _1.StartTime && abyssChallengeHardRecord.EndTime == _1.EndTime)
+				if (abyssChallengeHardRecord.Round == p1.Round && abyssChallengeHardRecord.StartTime == p1.StartTime && abyssChallengeHardRecord.EndTime == p1.EndTime)
 				{
 					flag = true;
-					abyssChallengeHardRecord.Rank = _1.Rank;
-					abyssChallengeHardRecord.Score = _1.Score;
+					abyssChallengeHardRecord.Rank = p1.Rank;
+					abyssChallengeHardRecord.Score = p1.Score;
 					break;
 				}
 			}
-			else if (abyssChallengeHardRecord.LevelId == _1.LevelId && abyssChallengeHardRecord.StartTime == _1.StartTime && abyssChallengeHardRecord.EndTime == _1.EndTime)
+			else if (abyssChallengeHardRecord.LevelId == p1.LevelId && abyssChallengeHardRecord.StartTime == p1.StartTime && abyssChallengeHardRecord.EndTime == p1.EndTime)
 			{
 				flag = true;
-				abyssChallengeHardRecord.Rank = _1.Rank;
-				abyssChallengeHardRecord.Score = _1.Score;
+				abyssChallengeHardRecord.Rank = p1.Rank;
+				abyssChallengeHardRecord.Score = p1.Score;
 				break;
 			}
 		}
 		if (!flag)
 		{
-			_0024sSb.m_abyssChallengeHardRecordList.Add(_1);
+			_0024Otb.m_abyssChallengeHardRecordList.Add(p1);
 		}
-		_0024sSb._0024uGd();
+		_0024Otb._0024wHd();
 	}
 
-	public TianDiJourneySBSectSeasonRecord _0024OJE(int _1)
+	public TianDiJourneySBSectSeasonRecord _0024flE(int p1)
 	{
-		if (!_0024sSb.m_sBSectSeasonRecordDict.ContainsKey(_1))
+		if (!_0024Otb.m_sBSectSeasonRecordDict.ContainsKey(p1))
 		{
 			return null;
 		}
-		return _0024sSb.m_sBSectSeasonRecordDict.get_Item(_1);
+		return _0024Otb.m_sBSectSeasonRecordDict.get_Item(p1);
 	}
 
-	public void _0024pJE(int _1, int _1, int _1)
+	public void _0024FlE(int p1, int p2, int p3)
 	{
-		if (!_0024sSb.m_sBSectSeasonRecordDict.ContainsKey(_1))
+		if (!_0024Otb.m_sBSectSeasonRecordDict.ContainsKey(p1))
 		{
-			_0024sSb.m_sBSectSeasonRecordDict.Add(_1, new TianDiJourneySBSectSeasonRecord
+			_0024Otb.m_sBSectSeasonRecordDict.Add(p1, new TianDiJourneySBSectSeasonRecord
 			{
-				Force = _1,
-				Rank = _1
+				Force = p2,
+				Rank = p3
 			});
-			_0024sSb._0024uGd();
+			_0024Otb._0024wHd();
 		}
 	}
 
-	public TianDiJourneyGDTribulationBossRecord _0024PJE(int _1)
+	public TianDiJourneyGDTribulationBossRecord _0024glE(int p1)
 	{
-		if (!_0024sSb.m_gdTribulationBossRecord.TryGetValue(_1, out var value))
+		if (!_0024Otb.m_gdTribulationBossRecord.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
 		return value;
 	}
 
-	public void _0024qJE(TianDiJourneyGDTribulationBossRecord _1)
+	public void _0024GlE(TianDiJourneyGDTribulationBossRecord p1)
 	{
-		if (_1 != null && !_0024sSb.m_gdTribulationBossRecord.ContainsKey(_1.EntryId))
+		if (p1 != null && !_0024Otb.m_gdTribulationBossRecord.ContainsKey(p1.EntryId))
 		{
-			_0024sSb.m_gdTribulationBossRecord.set_Item(_1.EntryId, _1);
-			_0024sSb._0024uGd();
+			_0024Otb.m_gdTribulationBossRecord.set_Item(p1.EntryId, p1);
+			_0024Otb._0024wHd();
 		}
 	}
 }

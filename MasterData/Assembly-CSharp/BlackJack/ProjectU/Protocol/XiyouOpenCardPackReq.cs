@@ -44,11 +44,11 @@ public sealed class XiyouOpenCardPackReq : IMessage<XiyouOpenCardPackReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public XiyouOpenCardPackReq(XiyouOpenCardPackReq _1)
+	public XiyouOpenCardPackReq(XiyouOpenCardPackReq p1)
 		: this()
 	{
-		PackId_ = _1.PackId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PackId_ = p1.PackId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class XiyouOpenCardPackReq : IMessage<XiyouOpenCardPackReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as XiyouOpenCardPackReq);
+		return Equals(p1 as XiyouOpenCardPackReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(XiyouOpenCardPackReq _1)
+	public bool Equals(XiyouOpenCardPackReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PackId != _1.PackId)
+		if (PackId != p1.PackId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class XiyouOpenCardPackReq : IMessage<XiyouOpenCardPackReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PackId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PackId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PackId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class XiyouOpenCardPackReq : IMessage<XiyouOpenCardPackReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(XiyouOpenCardPackReq _1)
+	public void MergeFrom(XiyouOpenCardPackReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PackId != 0)
+			if (p1.PackId != 0)
 			{
-				PackId = _1.PackId;
+				PackId = p1.PackId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				PackId = _1.ReadInt32();
+				PackId = p1.ReadInt32();
 			}
 		}
 	}

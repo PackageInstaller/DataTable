@@ -33,7 +33,7 @@ public class BattleResultPlayerExpUIController : BattleResultProcessUIController
 	{
 		if (m_collection.battleType != BattleType.BattleType_XiyouStory && m_collection.battleType != BattleType.BattleType_XiyouStoryBoss && m_collection.battleType != BattleType.BattleType_XiyouBoss)
 		{
-			this.SetActiveSafely(_1: true);
+			this.SetActiveSafely(p2: true);
 			base.OnBeforeStartProcess();
 		}
 	}
@@ -49,20 +49,20 @@ public class BattleResultPlayerExpUIController : BattleResultProcessUIController
 		m_expCtrl.ImmediateEnd();
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		m_collection = _1;
-		this.SetActiveSafely(_1: false);
+		m_collection = p1;
+		this.SetActiveSafely(p2: false);
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-		int prePlayerLevel = _1.prePlayerLevel;
-		int prePlayerExp = _1.prePlayerExp;
-		int num = projectUPlayerContext.GamePlayer._0024uiD();
-		int num2 = projectUPlayerContext.GamePlayer._0024viD();
+		int prePlayerLevel = p1.prePlayerLevel;
+		int prePlayerExp = p1.prePlayerExp;
+		int num = projectUPlayerContext.GamePlayer._0024wjD();
+		int num2 = projectUPlayerContext.GamePlayer._0024xjD();
 		m_canStart = prePlayerLevel != num || prePlayerExp != num2;
-		m_expCtrl.Ready(_1.prePlayerLevel, _1.prePlayerExp, projectUPlayerContext.GamePlayer._0024uiD(), projectUPlayerContext.GamePlayer._0024viD(), LevelExpUtility.GetPlayerMaxLevel());
+		m_expCtrl.Ready(p1.prePlayerLevel, p1.prePlayerExp, projectUPlayerContext.GamePlayer._0024wjD(), projectUPlayerContext.GamePlayer._0024xjD(), LevelExpUtility.GetPlayerMaxLevel());
 	}
 
-	private void OnLevelChanged(bool _1)
+	private void OnLevelChanged(bool p1)
 	{
 		if (!Singleton<BattleManager>.Instance.IsActiveContinuousBattle)
 		{
@@ -75,7 +75,7 @@ public class BattleResultPlayerExpUIController : BattleResultProcessUIController
 		if (m_needShowLevelUp)
 		{
 			ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
-			CommonUITask.Instance.HandlePlayerLevelUp(projectUPlayerContext.GamePlayer._0024uiD(), OnPlayerLevelUpEnd);
+			CommonUITask.Instance.HandlePlayerLevelUp(projectUPlayerContext.GamePlayer._0024wjD(), OnPlayerLevelUpEnd);
 		}
 		TryEnd();
 	}

@@ -48,9 +48,9 @@ public class ArenaBattleCancelNetTask : BattleFinishedNetTask
 		return false;
 	}
 
-	private void OnBattleCancelReqAck(BattleCancelAck _1)
+	private void OnBattleCancelReqAck(BattleCancelAck p1)
 	{
-		Result = _1.Result;
+		Result = p1.Result;
 		Stop();
 	}
 }

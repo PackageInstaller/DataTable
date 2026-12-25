@@ -30,46 +30,46 @@ public class GuideHintUIController : UIControllerBase
 		m_dragHintCtrl = GameObjectUtility.AddControllerToGameObject<GuideDragHintUIController>(m_dragHintObj);
 		for (int i = 0; i < m_inventory.Count; i++)
 		{
-			m_inventory[i].SetActiveSafely(_1: false);
+			m_inventory[i].SetActiveSafely(p2: false);
 		}
-		m_dragHintCtrl.SetActiveSafely(_1: false);
+		m_dragHintCtrl.SetActiveSafely(p2: false);
 	}
 
-	public void ShowHint(int _1, Vector3 _1, int _1)
+	public void ShowHint(int p1, Vector3 p2, int p3)
 	{
-		GameObject gameObject = m_inventory.Get(GetInventoryId(_1));
+		GameObject gameObject = m_inventory.Get(GetInventoryId(p1));
 		if (!(gameObject == null))
 		{
 			gameObject.SetActive(value: true);
 			RectTransform obj = gameObject.transform as RectTransform;
-			float x = (float)(_1 % 3) / 2f;
-			float y = 1f - (float)(_1 / 3) / 2f;
-			if (_1 % 3 == 0)
+			float x = (float)(p3 % 3) / 2f;
+			float y = 1f - (float)(p3 / 3) / 2f;
+			if (p3 % 3 == 0)
 			{
-				_1.x += Singleton<SDKProxy>.Instance.GetSafeAreaX();
+				p2.x += Singleton<SDKProxy>.Instance.GetSafeAreaX();
 			}
 			obj.anchorMin = new Vector2(x, y);
 			obj.anchorMax = new Vector2(x, y);
-			obj.anchoredPosition = _1;
+			obj.anchoredPosition = p2;
 		}
 	}
 
-	public void ShowHintNextClick(int _1)
+	public void ShowHintNextClick(int p1)
 	{
-		m_nextShowIdList.Add(_1);
+		m_nextShowIdList.Add(p1);
 	}
 
-	public void ShowCachedHint(Vector2 _1)
+	public void ShowCachedHint(Vector2 p1)
 	{
 		for (int num = m_nextShowIdList.Count - 1; num >= 0; num--)
 		{
 			RectTransform component = m_inventory.GetComponent<RectTransform>(GetInventoryId(m_nextShowIdList.get_Item(num)));
 			if (!(component == null))
 			{
-				component.SetActiveSafely(_1: true);
+				component.SetActiveSafely(p2: true);
 				component.anchorMin = Vector3.one / 2f;
 				component.anchorMax = Vector3.one / 2f;
-				RectTransformUtility.ScreenPointToLocalPointInRectangle(component.parent as RectTransform, _1, SceneManager.Instance.m_uiSceneGroup1Camera, out var localPoint);
+				RectTransformUtility.ScreenPointToLocalPointInRectangle(component.parent as RectTransform, p1, SceneManager.Instance.m_uiSceneGroup1Camera, out var localPoint);
 				component.anchoredPosition = localPoint;
 				m_showingId = m_nextShowIdList.get_Item(num);
 				break;
@@ -82,14 +82,14 @@ public class GuideHintUIController : UIControllerBase
 	{
 		if (m_showingId >= 0)
 		{
-			m_inventory.Get(GetInventoryId(m_showingId)).SetActiveSafely(_1: false);
+			m_inventory.Get(GetInventoryId(m_showingId)).SetActiveSafely(p2: false);
 			m_showingId = -1;
 		}
 	}
 
-	public void ShowHintByGrid(int _1, List<Vector3> _1)
+	public void ShowHintByGrid(int p1, List<Vector3> p2)
 	{
-		GameObject gameObject = m_inventory.Get(GetInventoryId(_1));
+		GameObject gameObject = m_inventory.Get(GetInventoryId(p1));
 		if (!(gameObject == null))
 		{
 			gameObject.SetActive(value: true);
@@ -97,8 +97,8 @@ public class GuideHintUIController : UIControllerBase
 			Camera worldCamera = GetWorldCamera();
 			if (!(worldCamera == null))
 			{
-				GuideUIUtility.GetScreenMinMax(_1, worldCamera, out var _2, out var _3);
-				RectTransformUtility.ScreenPointToLocalPointInRectangle(rectTransform.parent as RectTransform, (_2 + _3) / 2f, SceneManager.Instance.m_uiSceneGroup1Camera, out var localPoint);
+				GuideUIUtility.GetScreenMinMax(p2, worldCamera, out var p3, out var p4);
+				RectTransformUtility.ScreenPointToLocalPointInRectangle(rectTransform.parent as RectTransform, (p3 + p4) / 2f, SceneManager.Instance.m_uiSceneGroup1Camera, out var localPoint);
 				rectTransform.anchorMin = Vector3.one / 2f;
 				rectTransform.anchorMax = Vector3.one / 2f;
 				rectTransform.anchoredPosition = localPoint;
@@ -106,26 +106,26 @@ public class GuideHintUIController : UIControllerBase
 		}
 	}
 
-	public void StartDragHint(GameObject _1, List<Vector3> _1)
+	public void StartDragHint(GameObject p1, List<Vector3> p2)
 	{
-		Vector2 vector = RectTransformUtility.WorldToScreenPoint(SceneManager.Instance.m_uiSceneGroup1Camera, _1.transform.position);
+		Vector2 p3 = RectTransformUtility.WorldToScreenPoint(SceneManager.Instance.m_uiSceneGroup1Camera, p1.transform.position);
 		Camera worldCamera = GetWorldCamera();
 		if (!(worldCamera == null))
 		{
-			GuideUIUtility.GetScreenMinMax(_1, worldCamera, out var _2, out var _3);
-			Vector2 vector2 = (_2 + _3) / 2f;
-			m_dragHintCtrl.StartHint(vector, vector2);
+			GuideUIUtility.GetScreenMinMax(p2, worldCamera, out var p4, out var p5);
+			Vector2 p6 = (p4 + p5) / 2f;
+			m_dragHintCtrl.StartHint(p3, p6);
 		}
 	}
 
-	public void SetDragHintActive(bool _1)
+	public void SetDragHintActive(bool p1)
 	{
-		m_dragHintCtrl.SetActiveSafely(_1);
+		m_dragHintCtrl.SetActiveSafely(p1);
 	}
 
-	public void HideHint(int _1)
+	public void HideHint(int p1)
 	{
-		GameObject gameObject = m_inventory.Get(GetInventoryId(_1));
+		GameObject gameObject = m_inventory.Get(GetInventoryId(p1));
 		if (!(gameObject == null))
 		{
 			gameObject.SetActive(value: false);
@@ -136,13 +136,13 @@ public class GuideHintUIController : UIControllerBase
 	{
 		for (int i = 0; i < m_inventory.Count; i++)
 		{
-			m_inventory[i].SetActiveSafely(_1: false);
+			m_inventory[i].SetActiveSafely(p2: false);
 		}
 	}
 
-	private int GetInventoryId(int _1)
+	private int GetInventoryId(int p1)
 	{
-		return _1 - 1;
+		return p1 - 1;
 	}
 
 	private Camera GetWorldCamera()

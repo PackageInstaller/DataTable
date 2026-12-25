@@ -46,12 +46,12 @@ public sealed class ProCharacterGodDemonRefInfo : IMessage<ProCharacterGodDemonR
 	}
 
 	[DebuggerNonUserCode]
-	public ProCharacterGodDemonRefInfo(ProCharacterGodDemonRefInfo _1)
+	public ProCharacterGodDemonRefInfo(ProCharacterGodDemonRefInfo p1)
 		: this()
 	{
-		GodDemonAttackLinks_ = _1.GodDemonAttackLinks_.Clone();
-		GodDemonDefendLinks_ = _1.GodDemonDefendLinks_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GodDemonAttackLinks_ = p1.GodDemonAttackLinks_.Clone();
+		GodDemonDefendLinks_ = p1.GodDemonDefendLinks_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -61,31 +61,31 @@ public sealed class ProCharacterGodDemonRefInfo : IMessage<ProCharacterGodDemonR
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCharacterGodDemonRefInfo);
+		return Equals(p1 as ProCharacterGodDemonRefInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCharacterGodDemonRefInfo _1)
+	public bool Equals(ProCharacterGodDemonRefInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!GodDemonAttackLinks_.Equals(_1.GodDemonAttackLinks_))
+		if (!GodDemonAttackLinks_.Equals(p1.GodDemonAttackLinks_))
 		{
 			return false;
 		}
-		if (!GodDemonDefendLinks_.Equals(_1.GodDemonDefendLinks_))
+		if (!GodDemonDefendLinks_.Equals(p1.GodDemonDefendLinks_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -108,13 +108,13 @@ public sealed class ProCharacterGodDemonRefInfo : IMessage<ProCharacterGodDemonR
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		GodDemonAttackLinks_.WriteTo(_1, _repeated_GodDemonAttackLinks_codec);
-		GodDemonDefendLinks_.WriteTo(_1, _repeated_GodDemonDefendLinks_codec);
+		GodDemonAttackLinks_.WriteTo(p1, _repeated_GodDemonAttackLinks_codec);
+		GodDemonDefendLinks_.WriteTo(p1, _repeated_GodDemonDefendLinks_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,32 +132,32 @@ public sealed class ProCharacterGodDemonRefInfo : IMessage<ProCharacterGodDemonR
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCharacterGodDemonRefInfo _1)
+	public void MergeFrom(ProCharacterGodDemonRefInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			GodDemonAttackLinks_.Add(_1.GodDemonAttackLinks_);
-			GodDemonDefendLinks_.Add(_1.GodDemonDefendLinks_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			GodDemonAttackLinks_.Add(p1.GodDemonAttackLinks_);
+			GodDemonDefendLinks_.Add(p1.GodDemonDefendLinks_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				GodDemonAttackLinks_.AddEntriesFrom(_1, _repeated_GodDemonAttackLinks_codec);
+				GodDemonAttackLinks_.AddEntriesFrom(p1, _repeated_GodDemonAttackLinks_codec);
 				break;
 			case 18u:
-				GodDemonDefendLinks_.AddEntriesFrom(_1, _repeated_GodDemonDefendLinks_codec);
+				GodDemonDefendLinks_.AddEntriesFrom(p1, _repeated_GodDemonDefendLinks_codec);
 				break;
 			}
 		}

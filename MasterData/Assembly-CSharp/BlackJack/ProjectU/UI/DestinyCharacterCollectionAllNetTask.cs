@@ -25,11 +25,11 @@ public class DestinyCharacterCollectionAllNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnCharacterCollectionRwdAck(int _1, List<BagItem> _1)
+	private void OnCharacterCollectionRwdAck(int p1, List<BagItem> p2)
 	{
 		if (EventOnGetAllCharacterCollectionRewardAck != null)
 		{
-			EventOnGetAllCharacterCollectionRewardAck(_1, _1);
+			EventOnGetAllCharacterCollectionRewardAck(p1, p2);
 		}
 		Stop();
 	}

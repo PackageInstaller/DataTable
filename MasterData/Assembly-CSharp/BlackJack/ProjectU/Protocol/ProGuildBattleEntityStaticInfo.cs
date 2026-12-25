@@ -78,13 +78,13 @@ public sealed class ProGuildBattleEntityStaticInfo : IMessage<ProGuildBattleEnti
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleEntityStaticInfo(ProGuildBattleEntityStaticInfo _1)
+	public ProGuildBattleEntityStaticInfo(ProGuildBattleEntityStaticInfo p1)
 		: this()
 	{
-		BasicInfo_ = ((_1.BasicInfo_ != null) ? _1.BasicInfo_.Clone() : null);
-		ApplyInfo_ = ((_1.ApplyInfo_ != null) ? _1.ApplyInfo_.Clone() : null);
-		BalanceInfo_ = ((_1.BalanceInfo_ != null) ? _1.BalanceInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BasicInfo_ = ((p1.BasicInfo_ != null) ? p1.BasicInfo_.Clone() : null);
+		ApplyInfo_ = ((p1.ApplyInfo_ != null) ? p1.ApplyInfo_.Clone() : null);
+		BalanceInfo_ = ((p1.BalanceInfo_ != null) ? p1.BalanceInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProGuildBattleEntityStaticInfo : IMessage<ProGuildBattleEnti
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleEntityStaticInfo);
+		return Equals(p1 as ProGuildBattleEntityStaticInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleEntityStaticInfo _1)
+	public bool Equals(ProGuildBattleEntityStaticInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(BasicInfo, _1.BasicInfo))
+		if (!object.Equals(BasicInfo, p1.BasicInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(ApplyInfo, _1.ApplyInfo))
+		if (!object.Equals(ApplyInfo, p1.ApplyInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(BalanceInfo, _1.BalanceInfo))
+		if (!object.Equals(BalanceInfo, p1.BalanceInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProGuildBattleEntityStaticInfo : IMessage<ProGuildBattleEnti
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BasicInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(BasicInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(BasicInfo);
 		}
 		if (ApplyInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(ApplyInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(ApplyInfo);
 		}
 		if (BalanceInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(BalanceInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(BalanceInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,70 +202,70 @@ public sealed class ProGuildBattleEntityStaticInfo : IMessage<ProGuildBattleEnti
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleEntityStaticInfo _1)
+	public void MergeFrom(ProGuildBattleEntityStaticInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.BasicInfo_ != null)
+		if (p1.BasicInfo_ != null)
 		{
 			if (BasicInfo_ == null)
 			{
 				BasicInfo_ = new ProGuildBattleEntityBasicInfo();
 			}
-			BasicInfo.MergeFrom(_1.BasicInfo);
+			BasicInfo.MergeFrom(p1.BasicInfo);
 		}
-		if (_1.ApplyInfo_ != null)
+		if (p1.ApplyInfo_ != null)
 		{
 			if (ApplyInfo_ == null)
 			{
 				ApplyInfo_ = new ProGuildBattleEntityApplyInfo();
 			}
-			ApplyInfo.MergeFrom(_1.ApplyInfo);
+			ApplyInfo.MergeFrom(p1.ApplyInfo);
 		}
-		if (_1.BalanceInfo_ != null)
+		if (p1.BalanceInfo_ != null)
 		{
 			if (BalanceInfo_ == null)
 			{
 				BalanceInfo_ = new ProGuildBattleEntityBalanceInfo();
 			}
-			BalanceInfo.MergeFrom(_1.BalanceInfo);
+			BalanceInfo.MergeFrom(p1.BalanceInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (BasicInfo_ == null)
 				{
 					BasicInfo_ = new ProGuildBattleEntityBasicInfo();
 				}
-				_1.ReadMessage(BasicInfo_);
+				p1.ReadMessage(BasicInfo_);
 				break;
 			case 18u:
 				if (ApplyInfo_ == null)
 				{
 					ApplyInfo_ = new ProGuildBattleEntityApplyInfo();
 				}
-				_1.ReadMessage(ApplyInfo_);
+				p1.ReadMessage(ApplyInfo_);
 				break;
 			case 26u:
 				if (BalanceInfo_ == null)
 				{
 					BalanceInfo_ = new ProGuildBattleEntityBalanceInfo();
 				}
-				_1.ReadMessage(BalanceInfo_);
+				p1.ReadMessage(BalanceInfo_);
 				break;
 			}
 		}

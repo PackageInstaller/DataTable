@@ -71,13 +71,13 @@ public sealed class ConfigDataTreasureBoxItemInfo : IMessage<ConfigDataTreasureB
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTreasureBoxItemInfo(ConfigDataTreasureBoxItemInfo _1)
+	public ConfigDataTreasureBoxItemInfo(ConfigDataTreasureBoxItemInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SelectCount_ = _1.SelectCount_;
-		Items_ = _1.Items_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SelectCount_ = p1.SelectCount_;
+		Items_ = p1.Items_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ConfigDataTreasureBoxItemInfo : IMessage<ConfigDataTreasureB
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTreasureBoxItemInfo);
+		return Equals(p1 as ConfigDataTreasureBoxItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTreasureBoxItemInfo _1)
+	public bool Equals(ConfigDataTreasureBoxItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SelectCount != _1.SelectCount)
+		if (SelectCount != p1.SelectCount)
 		{
 			return false;
 		}
-		if (!Items_.Equals(_1.Items_))
+		if (!Items_.Equals(p1.Items_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ConfigDataTreasureBoxItemInfo : IMessage<ConfigDataTreasureB
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SelectCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SelectCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SelectCount);
 		}
-		Items_.WriteTo(_1, _repeated_Items_codec);
+		Items_.WriteTo(p1, _repeated_Items_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,24 +185,24 @@ public sealed class ConfigDataTreasureBoxItemInfo : IMessage<ConfigDataTreasureB
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTreasureBoxItemInfo _1)
+	public void MergeFrom(ConfigDataTreasureBoxItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SelectCount != 0)
+		if (p1.SelectCount != 0)
 		{
-			SelectCount = _1.SelectCount;
+			SelectCount = p1.SelectCount;
 		}
 		if (Items_ == CommonFields.DefaultItemInfos)
 		{
 			Items_ = CommonFields.TempItemInfos;
-			Items_.Add(_1.Items_);
+			Items_.Add(p1.Items_);
 			if (Items_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -214,33 +214,33 @@ public sealed class ConfigDataTreasureBoxItemInfo : IMessage<ConfigDataTreasureB
 		}
 		else
 		{
-			Items_.Add(_1.Items_);
+			Items_.Add(p1.Items_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SelectCount = _1.ReadInt32();
+				SelectCount = p1.ReadInt32();
 				break;
 			case 34u:
 				if (Items_ == CommonFields.DefaultItemInfos)
 				{
 					Items_ = CommonFields.TempItemInfos;
-					Items_.AddEntriesFrom(_1, _repeated_Items_codec);
+					Items_.AddEntriesFrom(p1, _repeated_Items_codec);
 					if (Items_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -252,7 +252,7 @@ public sealed class ConfigDataTreasureBoxItemInfo : IMessage<ConfigDataTreasureB
 				}
 				else
 				{
-					Items_.AddEntriesFrom(_1, _repeated_Items_codec);
+					Items_.AddEntriesFrom(p1, _repeated_Items_codec);
 				}
 				break;
 			}

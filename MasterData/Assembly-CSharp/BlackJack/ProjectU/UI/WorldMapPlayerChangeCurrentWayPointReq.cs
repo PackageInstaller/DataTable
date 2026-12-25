@@ -12,9 +12,9 @@ public class WorldMapPlayerChangeCurrentWayPointReq : NetWorkTaskBase
 
 	public int ToWayPoint => m_to;
 
-	public WorldMapPlayerChangeCurrentWayPointReq(int _1)
+	public WorldMapPlayerChangeCurrentWayPointReq(int p1)
 	{
-		m_to = _1;
+		m_to = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -35,11 +35,11 @@ public class WorldMapPlayerChangeCurrentWayPointReq : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendWorldMapPlayerWayPointMove(m_to);
 	}
 
-	private void OnWorldMapPlayerWayPointMoveAck(WorldMapPlayerWayPointMoveAck _1)
+	private void OnWorldMapPlayerWayPointMoveAck(WorldMapPlayerWayPointMoveAck p1)
 	{
-		Ack = _1;
-		Result = (int)_1.Result;
-		m_to = _1.Destination;
+		Ack = p1;
+		Result = (int)p1.Result;
+		m_to = p1.Destination;
 		Stop();
 	}
 }

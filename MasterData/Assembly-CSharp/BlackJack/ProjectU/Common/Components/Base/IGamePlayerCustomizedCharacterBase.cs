@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCustomizedCharacterBase
 {
-	bool _0024ePD();
+	bool _0024gQD();
 
-	bool _0024FPD(out int _1);
+	bool _0024HQD(out int p1);
 
-	IStaticActor _0024EPD(int _1);
+	IStaticActor _0024GQD(int p1);
 
-	IEnumerable<IStaticActor> _0024fPD();
+	IEnumerable<IStaticActor> _0024hQD();
 
-	bool _0024gPD(out int _1);
+	bool _0024iQD(out int p1);
 
-	bool _0024GPD(int _1, int _1, bool _1, out int _1);
+	bool _0024IQD(int p1, int p2, bool p3, out int p4);
 
-	bool _0024hPD(int _1, int _1, bool _1, out int _1);
+	bool _0024jQD(int p1, int p2, bool p3, out int p4);
 
-	bool _0024HPD(int _1, long _1, out int _1);
+	bool _0024JQD(int p1, long p2, out int p3);
 
-	bool _0024iPD(int _1, CharacterEquipType _1, out int _1);
+	bool _0024kQD(int p1, CharacterEquipType p2, out int p3);
 
-	bool _0024IPD(int _1, long _1, int _1, out int _1);
+	bool _0024KQD(int p1, long p2, int p3, out int p4);
 
-	bool _0024jPD(int _1, long _1, out int _1);
+	bool _0024lQD(int p1, long p2, out int p3);
 }

@@ -38,19 +38,19 @@ public class XiYouSingleResultUICtrl : UIControllerBase
 		m_itemCtrlPool.Setup(m_itemPrefab, m_itemParent);
 	}
 
-	public UIPlayingEffectInfo CreateUIPlayingEffectInfo(bool _1)
+	public UIPlayingEffectInfo CreateUIPlayingEffectInfo(bool p1)
 	{
-		return new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		return new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 	}
 
-	public void UpdateView(List<XiyouRewardEventInfo.RewardItem> _1)
+	public void UpdateView(List<XiyouRewardEventInfo.RewardItem> p1)
 	{
 		m_itemCtrlPool.Deactive();
 		int num = 0;
-		foreach (XiyouRewardEventInfo.RewardItem item in _1)
+		foreach (XiyouRewardEventInfo.RewardItem item in p1)
 		{
-			XiYouSingleResultItemUICtrl xiYouSingleResultItemUICtrl = m_itemCtrlPool.Allocate(out var _2);
-			if (_2)
+			XiYouSingleResultItemUICtrl xiYouSingleResultItemUICtrl = m_itemCtrlPool.Allocate(out var p2);
+			if (p2)
 			{
 				xiYouSingleResultItemUICtrl.ActionOnCollect = ActionOnCollect;
 			}
@@ -59,7 +59,7 @@ public class XiYouSingleResultUICtrl : UIControllerBase
 		}
 	}
 
-	public void UpdateViewByIndex(int _1)
+	public void UpdateViewByIndex(int p1)
 	{
 	}
 }

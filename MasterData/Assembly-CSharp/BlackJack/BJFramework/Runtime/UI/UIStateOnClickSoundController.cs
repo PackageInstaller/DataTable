@@ -76,10 +76,10 @@ public class UIStateOnClickSoundController : MonoBehaviour
 			}
 			if (uiStateOnClickSound.m_isEnableSound)
 			{
-				string text2 = (string.IsNullOrEmpty(uiStateOnClickSound.m_soundEventName) ? AudioUtil.GetDefaultButtonClickSoundName() : uiStateOnClickSound.m_soundEventName);
+				string p = (string.IsNullOrEmpty(uiStateOnClickSound.m_soundEventName) ? AudioUtil.GetDefaultButtonClickSoundName() : uiStateOnClickSound.m_soundEventName);
 				if (WwiseAudioManager != null)
 				{
-					WwiseAudioManager.PlayUISound(text2, gameObject);
+					WwiseAudioManager.PlayUISound(p, gameObject);
 				}
 			}
 			break;

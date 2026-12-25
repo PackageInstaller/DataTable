@@ -39,10 +39,10 @@ public class ArenaEntryUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ArenaEntryUITask StartTask(UIIntent _1, Action _1 = null)
+	public static ArenaEntryUITask StartTask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ArenaEntryUITask).Name);
-		ArenaEntryUITask arenaEntryUITask = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as ArenaEntryUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(ArenaEntryUITask).Name);
+		ArenaEntryUITask arenaEntryUITask = UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) as ArenaEntryUITask;
 		if (arenaEntryUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(ArenaEntryUITask).Name);
@@ -50,30 +50,30 @@ public class ArenaEntryUITask : UITask
 		return arenaEntryUITask;
 	}
 
-	public ArenaEntryUITask(string _1)
-		: base(_1)
+	public ArenaEntryUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnStart(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnResume(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
 	}
 
@@ -163,27 +163,27 @@ public class ArenaEntryUITask : UITask
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_isClicked = false;
-			PlayUIProcess(m_arenaEntryCtrl.GetUIProcess(_1: true), false);
+			PlayUIProcess(m_arenaEntryCtrl.GetUIProcess(p1: true), p2: false);
 		}
 	}
 
-	private void OnArenaEntryLeaveBtnClick(UIControllerBase _1)
+	private void OnArenaEntryLeaveBtnClick(UIControllerBase p1)
 	{
 		m_isClicked = false;
-		PlayUIProcess(m_arenaEntryCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_arenaEntryCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
 	}
 
-	private void OnNormalArenaBtnClick(UIControllerBase _1)
+	private void OnNormalArenaBtnClick(UIControllerBase p1)
 	{
-		if (m_isClicked || !ArenaHelper._0024iDb())
+		if (m_isClicked || !ArenaHelper._0024Neb())
 		{
 			return;
 		}
 		m_isClicked = true;
-		PlayUIProcess(m_arenaEntryCtrl.GetNormalArenaUIProcess(), _1: true, delegate
+		PlayUIProcess(m_arenaEntryCtrl.GetNormalArenaUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			StartShowFadeOutLoadingFadeIn(() =>
 			{
@@ -199,14 +199,14 @@ public class ArenaEntryUITask : UITask
 		});
 	}
 
-	private void OnTopArenaBtnClick(UIControllerBase _1)
+	private void OnTopArenaBtnClick(UIControllerBase p1)
 	{
 		if (m_isClicked || !PeakArenaUtils.IsFuncOpen())
 		{
 			return;
 		}
 		m_isClicked = true;
-		PlayUIProcess(m_arenaEntryCtrl.GetTopArenaUIProcess(), _1: true, delegate
+		PlayUIProcess(m_arenaEntryCtrl.GetTopArenaUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			StartShowFadeOutLoadingFadeIn(() =>
 			{
@@ -222,14 +222,14 @@ public class ArenaEntryUITask : UITask
 		});
 	}
 
-	private void OnPvPLobbyBtnClick(UIControllerBase _1)
+	private void OnPvPLobbyBtnClick(UIControllerBase p1)
 	{
 		if (m_isClicked || !PVPLobbyUtils.IsFuncOpen())
 		{
 			return;
 		}
 		m_isClicked = true;
-		PlayUIProcess(m_arenaEntryCtrl.GetVsBtnUIProcess(), _1: true, delegate
+		PlayUIProcess(m_arenaEntryCtrl.GetVsBtnUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			StartShowFadeOutLoadingFadeIn(() =>
 			{
@@ -254,24 +254,24 @@ public class ArenaEntryUITask : UITask
 		return uIIntentReturnable.PrevTaskIntent;
 	}
 
-	private void StartShowFadeOutLoadingFadeIn(Action _1)
+	private void StartShowFadeOutLoadingFadeIn(Action p1)
 	{
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
-		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(_1);
+		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(p1);
 	}
 
-	private void OnUITaskLoadAllResCompleted(Type _1, bool _1 = true)
+	private void OnUITaskLoadAllResCompleted(Type p1, bool p2 = true)
 	{
 		CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-		UITaskBase uITaskBase = UIUtility.FindUITaskWithType(_1);
+		UITaskBase uITaskBase = UIUtility.FindUITaskWithType(p1);
 		if (uITaskBase != null)
 		{
 			Pause();
-			if (_1)
+			if (p2)
 			{
 				UIIntent prevTaskIntent = GetPrevTaskIntent();
-				string text = ((prevTaskIntent != null) ? prevTaskIntent.TargetTaskName : string.Empty);
-				UIManager.Instance.PauseUITask(text);
+				string p3 = ((prevTaskIntent != null) ? prevTaskIntent.TargetTaskName : string.Empty);
+				UIManager.Instance.PauseUITask(p3);
 			}
 			uITaskBase.ReturnFromRedirectPipLineOnLoadAllResCompleted();
 		}

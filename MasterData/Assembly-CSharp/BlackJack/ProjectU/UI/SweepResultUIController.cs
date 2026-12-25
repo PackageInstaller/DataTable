@@ -114,146 +114,146 @@ public class SweepResultUIController : UIControllerBase
 		m_energyRoot.AddClickListener(OnEnergyRootClick);
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		RewardItemWithTagUIController rewardItemWithTagUIController = GameObjectUtility.AddControllerToGameObject<RewardItemWithTagUIController>(_1.obj);
+		RewardItemWithTagUIController rewardItemWithTagUIController = GameObjectUtility.AddControllerToGameObject<RewardItemWithTagUIController>(p1.obj);
 		rewardItemWithTagUIController.Init();
 		rewardItemWithTagUIController.ItemCtrl.RegisterDefaultItemClick();
-		_1.AddComponent(rewardItemWithTagUIController);
+		p1.AddComponent(rewardItemWithTagUIController);
 	}
 
-	public void Show(BattleResultDataCollection _1, ItemGetApproachData _1, bool _1, int _1 = 1, bool _1 = false, bool _1 = true)
+	public void Show(BattleResultDataCollection p1, ItemGetApproachData p2, bool p3, int p4 = 1, bool p5 = false, bool p6 = true)
 	{
-		m_approachData = _1;
-		m_energyRoot.SetActiveSafely(_1: false);
-		SetBtnsState(_1: false);
+		m_approachData = p2;
+		m_energyRoot.SetActiveSafely(p2: false);
+		SetBtnsState(p1: false);
 		GamePlayer gamePlayer = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer;
-		m_levelText.text = gamePlayer._0024uiD().ToString();
-		m_expText.text = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, gamePlayer._0024uiD(), gamePlayer._0024viD(), _1.prePlayerLevel, _1.prePlayerExp).ToString();
-		m_moneyText.SetTextSafely((gamePlayer._0024ajD(CurrencyType.CurrencyType_Gold) - _1.preMoneyCount).ToString());
-		m_fillImage.fillAmount = (float)gamePlayer._0024viD() / (float)gamePlayer._0024ViD();
+		m_levelText.text = gamePlayer._0024wjD().ToString();
+		m_expText.text = LevelExpUtility.GetDifferenceTotalExp(LevelExpUtility.EExpType.Player, gamePlayer._0024wjD(), gamePlayer._0024xjD(), p1.prePlayerLevel, p1.prePlayerExp).ToString();
+		m_moneyText.SetTextSafely((gamePlayer._0024ckD(CurrencyType.CurrencyType_Gold) - p1.preMoneyCount).ToString());
+		m_fillImage.fillAmount = (float)gamePlayer._0024xjD() / (float)gamePlayer._0024XjD();
 		m_pool.ReleaseAll();
 		m_poolSweep.ReleaseAll();
 		m_itemList.Clear();
 		bool flag = m_approachData != null;
-		UpdateBatchSweepState(_1, _1, _1, flag, _1);
+		UpdateBatchSweepState(p4, p5, p6, flag, p3);
 		if (flag)
 		{
-			SortByApproachData(_1.normalRewardList, _1);
-			SortByApproachData(_1.dailyRewardList, _1);
-			SortByApproachData(_1.newbeeRewardList, _1);
-			SortByApproachData(_1.blessRewardList, _1);
+			SortByApproachData(p1.normalRewardList, p2);
+			SortByApproachData(p1.dailyRewardList, p2);
+			SortByApproachData(p1.newbeeRewardList, p2);
+			SortByApproachData(p1.blessRewardList, p2);
 			m_approachCtrl.UpdateView(m_approachData);
 		}
-		m_itemList.AddRange(_1.normalRewardList);
-		m_itemList.AddRange(_1.dailyRewardList);
-		m_itemList.AddRange(_1.newbeeRewardList);
-		m_itemList.AddRange(_1.blessRewardList);
+		m_itemList.AddRange(p1.normalRewardList);
+		m_itemList.AddRange(p1.dailyRewardList);
+		m_itemList.AddRange(p1.newbeeRewardList);
+		m_itemList.AddRange(p1.blessRewardList);
 		for (int i = 0; i < m_itemList.Count; i++)
 		{
 			RewardItemWithTagUIController rewardItemWithTagUIController = (flag ? m_poolSweep.FetchComponent<RewardItemWithTagUIController>() : m_pool.FetchComponent<RewardItemWithTagUIController>());
-			string text = ((flag && m_itemList.get_Item(i).m_itemId == m_approachData.NeedItemId) ? $"<color=#C59E65FF>{m_itemList.get_Item(i).m_count}</color>" : m_itemList.get_Item(i).m_count.ToString());
+			string p7 = ((flag && m_itemList.get_Item(i).m_itemId == m_approachData.NeedItemId) ? $"<color=#C59E65FF>{m_itemList.get_Item(i).m_count}</color>" : m_itemList.get_Item(i).m_count.ToString());
 			rewardItemWithTagUIController.SetItemInfo(m_itemList.get_Item(i));
 			RewardItemWithTagUIController.ERewardState rewardState = RewardItemWithTagUIController.ERewardState.None;
-			if (_1.newbeeRewardList.Contains(m_itemList.get_Item(i)))
+			if (p1.newbeeRewardList.Contains(m_itemList.get_Item(i)))
 			{
 				rewardState = RewardItemWithTagUIController.ERewardState.Newbee;
 			}
-			else if (_1.dailyRewardList.Contains(m_itemList.get_Item(i)))
+			else if (p1.dailyRewardList.Contains(m_itemList.get_Item(i)))
 			{
 				rewardState = RewardItemWithTagUIController.ERewardState.Daily;
 			}
-			else if (_1.blessRewardList.Contains(m_itemList.get_Item(i)))
+			else if (p1.blessRewardList.Contains(m_itemList.get_Item(i)))
 			{
 				rewardState = RewardItemWithTagUIController.ERewardState.Bless;
 			}
 			rewardItemWithTagUIController.SetRewardState(rewardState);
-			rewardItemWithTagUIController.ItemCtrl.SetItemCountStr(text);
+			rewardItemWithTagUIController.ItemCtrl.SetItemCountStr(p7);
 		}
 		string empty = string.Empty;
 		if (flag)
 		{
-			empty = (_1 ? "Show2" : "Show2_2");
+			empty = (p3 ? "Show2" : "Show2_2");
 		}
 		else
 		{
-			empty = (_1 ? "ShowSweep" : "ShowSweep2");
+			empty = (p3 ? "ShowSweep" : "ShowSweep2");
 		}
-		m_mainStateCtrl.SetToUIStateExtra(empty, _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra(empty, p2: false, p3: true, (bool flag2) =>
 		{
-			SetBtnsState(_1: true);
-			m_energyRoot.SetActiveSafely(!_1);
+			SetBtnsState(p1: true);
+			m_energyRoot.SetActiveSafely(!p6);
 		});
 	}
 
-	public void UpdateEnergyCost(int _1)
+	public void UpdateEnergyCost(int p1)
 	{
-		NeedEnergy = _1;
-		int num = GameStaticVar.gamePlayer._0024YiD();
-		if (num >= _1)
+		NeedEnergy = p1;
+		int num = GameStaticVar.gamePlayer._0024AJD();
+		if (num >= p1)
 		{
-			m_energyText.SetTextSafely($"{num}/{_1}");
+			m_energyText.SetTextSafely($"{num}/{p1}");
 		}
 		else
 		{
-			m_energyText.SetTextSafely($"<color=red>{num}</color>/{_1}");
+			m_energyText.SetTextSafely($"<color=red>{num}</color>/{p1}");
 		}
 	}
 
-	public void ClosePanel(Action _1)
+	public void ClosePanel(Action p1)
 	{
-		OnCancelButtonClickedImp(_1);
+		OnCancelButtonClickedImp(p1);
 	}
 
-	private void SortByApproachData(List<BagItem> _1, ItemGetApproachData _1)
+	private void SortByApproachData(List<BagItem> p1, ItemGetApproachData p2)
 	{
-		BagItem bagItem = _1.Find((BagItem bagItem2) => bagItem2.m_itemId == _1.NeedItemId && bagItem2.m_type == _1.NeedItemType);
+		BagItem bagItem = p1.Find((BagItem bagItem2) => bagItem2.m_itemId == p2.NeedItemId && bagItem2.m_type == p2.NeedItemType);
 		if (bagItem != null)
 		{
-			_1.Remove(bagItem);
-			_1.Insert(0, bagItem);
+			p1.Remove(bagItem);
+			p1.Insert(0, bagItem);
 		}
 	}
 
-	private void SetBtnsState(bool _1)
+	private void SetBtnsState(bool p1)
 	{
 		if (m_againBtn != null)
 		{
-			m_againBtn.interactable = _1;
+			m_againBtn.interactable = p1;
 		}
 		if (m_cancelBtn != null)
 		{
-			m_cancelBtn.interactable = _1;
+			m_cancelBtn.interactable = p1;
 		}
 		if (m_cancelBtn2 != null)
 		{
-			m_cancelBtn2.interactable = _1;
+			m_cancelBtn2.interactable = p1;
 		}
 	}
 
-	private void UpdateBatchSweepState(int _1, bool _1, bool _1, bool _1, bool _1)
+	private void UpdateBatchSweepState(int p1, bool p2, bool p3, bool p4, bool p5)
 	{
-		m_approachCtrl.SetActiveSafely(_1);
-		m_middleGroupState.SetActiveSafely(!_1);
-		if (!_1)
+		m_approachCtrl.SetActiveSafely(p4);
+		m_middleGroupState.SetActiveSafely(!p4);
+		if (!p4)
 		{
-			m_middleGroupState.SetToUIStateExtra((!_1 & _1) ? "Small" : "Big");
+			m_middleGroupState.SetToUIStateExtra((!p3 & p2) ? "Small" : "Big");
 		}
-		m_expTitleState.SetToUIStateExtra((!_1 & _1) ? "Text2" : "Text1", true);
-		m_rewardTitleState.SetToUIStateExtra((!_1 & _1) ? "Text2" : "Text1", true);
-		m_rewardDetailBtn.SetActiveSafely(!_1 & _1);
-		m_countSliderRoot.SetActiveSafely(!_1);
-		int num = Math.Max(1, _1);
-		int num2 = (_1 ? 1 : Math.Min(_1, m_countSliderCtrl.SweepCount));
-		m_countSliderCtrl.UpdateSliderInfo(num2, num);
+		m_expTitleState.SetToUIStateExtra((!p3 & p2) ? "Text2" : "Text1", p2: true);
+		m_rewardTitleState.SetToUIStateExtra((!p3 & p2) ? "Text2" : "Text1", p2: true);
+		m_rewardDetailBtn.SetActiveSafely(!p3 & p2);
+		m_countSliderRoot.SetActiveSafely(!p3);
+		int p6 = Math.Max(1, p1);
+		int p7 = (p5 ? 1 : Math.Min(p1, m_countSliderCtrl.SweepCount));
+		m_countSliderCtrl.UpdateSliderInfo(p7, p6);
 		OnSweepCountChange(m_countSliderCtrl.SweepCount);
 	}
 
-	private void OnSweepCountChange(int _1)
+	private void OnSweepCountChange(int p1)
 	{
 		if (actionOnSweepCountChange != null)
 		{
-			actionOnSweepCountChange(_1);
+			actionOnSweepCountChange(p1);
 		}
 	}
 
@@ -279,26 +279,26 @@ public class SweepResultUIController : UIControllerBase
 		OnCancelButtonClickedImp();
 	}
 
-	private void OnCancelButtonClickedImp(Action _1 = null)
+	private void OnCancelButtonClickedImp(Action p1 = null)
 	{
-		SetBtnsState(_1: false);
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, (bool obj) =>
+		SetBtnsState(p1: false);
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool obj) =>
 		{
-			SetBtnsState(_1: true);
+			SetBtnsState(p1: true);
 			if (actionOnCloseStateEnd != null)
 			{
 				actionOnCloseStateEnd(obj);
 			}
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
 	private void OnEnergyRootClick()
 	{
-		int num = GameStaticVar.gamePlayer._0024YiD();
-		BuyEnergyUITask.StartUITask(Math.Max(1, NeedEnergy - num), _1: true);
+		int num = GameStaticVar.gamePlayer._0024AJD();
+		BuyEnergyUITask.StartUITask(Math.Max(1, NeedEnergy - num), p2: true);
 	}
 }

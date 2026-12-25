@@ -114,16 +114,16 @@ public sealed class TearlessGateBattleFinishAck : IMessage<TearlessGateBattleFin
 	}
 
 	[DebuggerNonUserCode]
-	public TearlessGateBattleFinishAck(TearlessGateBattleFinishAck _1)
+	public TearlessGateBattleFinishAck(TearlessGateBattleFinishAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		Pos_ = ((_1.Pos_ != null) ? _1.Pos_.Clone() : null);
-		IsWin_ = _1.IsWin_;
-		AchievementIds_ = _1.AchievementIds_.Clone();
-		RewardItems_ = _1.RewardItems_.Clone();
-		CostFatigueValue_ = _1.CostFatigueValue_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		Pos_ = ((p1.Pos_ != null) ? p1.Pos_.Clone() : null);
+		IsWin_ = p1.IsWin_;
+		AchievementIds_ = p1.AchievementIds_.Clone();
+		RewardItems_ = p1.RewardItems_.Clone();
+		CostFatigueValue_ = p1.CostFatigueValue_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,47 +133,47 @@ public sealed class TearlessGateBattleFinishAck : IMessage<TearlessGateBattleFin
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TearlessGateBattleFinishAck);
+		return Equals(p1 as TearlessGateBattleFinishAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TearlessGateBattleFinishAck _1)
+	public bool Equals(TearlessGateBattleFinishAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!object.Equals(Pos, _1.Pos))
+		if (!object.Equals(Pos, p1.Pos))
 		{
 			return false;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		if (!AchievementIds_.Equals(_1.AchievementIds_))
+		if (!AchievementIds_.Equals(p1.AchievementIds_))
 		{
 			return false;
 		}
-		if (!RewardItems_.Equals(_1.RewardItems_))
+		if (!RewardItems_.Equals(p1.RewardItems_))
 		{
 			return false;
 		}
-		if (CostFatigueValue != _1.CostFatigueValue)
+		if (CostFatigueValue != p1.CostFatigueValue)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,33 +212,33 @@ public sealed class TearlessGateBattleFinishAck : IMessage<TearlessGateBattleFin
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (Pos_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(Pos);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(Pos);
 		}
 		if (IsWin)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsWin);
 		}
-		AchievementIds_.WriteTo(_1, _repeated_AchievementIds_codec);
-		RewardItems_.WriteTo(_1, _repeated_RewardItems_codec);
+		AchievementIds_.WriteTo(p1, _repeated_AchievementIds_codec);
+		RewardItems_.WriteTo(p1, _repeated_RewardItems_codec);
 		if (CostFatigueValue != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(CostFatigueValue);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(CostFatigueValue);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,70 +272,70 @@ public sealed class TearlessGateBattleFinishAck : IMessage<TearlessGateBattleFin
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TearlessGateBattleFinishAck _1)
+	public void MergeFrom(TearlessGateBattleFinishAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.Pos_ != null)
+		if (p1.Pos_ != null)
 		{
 			if (Pos_ == null)
 			{
 				Pos_ = new ProGrid2D();
 			}
-			Pos.MergeFrom(_1.Pos);
+			Pos.MergeFrom(p1.Pos);
 		}
-		if (_1.IsWin)
+		if (p1.IsWin)
 		{
-			IsWin = _1.IsWin;
+			IsWin = p1.IsWin;
 		}
-		AchievementIds_.Add(_1.AchievementIds_);
-		RewardItems_.Add(_1.RewardItems_);
-		if (_1.CostFatigueValue != 0)
+		AchievementIds_.Add(p1.AchievementIds_);
+		RewardItems_.Add(p1.RewardItems_);
+		if (p1.CostFatigueValue != 0)
 		{
-			CostFatigueValue = _1.CostFatigueValue;
+			CostFatigueValue = p1.CostFatigueValue;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
 				if (Pos_ == null)
 				{
 					Pos_ = new ProGrid2D();
 				}
-				_1.ReadMessage(Pos_);
+				p1.ReadMessage(Pos_);
 				break;
 			case 24u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			case 32u:
 			case 34u:
-				AchievementIds_.AddEntriesFrom(_1, _repeated_AchievementIds_codec);
+				AchievementIds_.AddEntriesFrom(p1, _repeated_AchievementIds_codec);
 				break;
 			case 42u:
-				RewardItems_.AddEntriesFrom(_1, _repeated_RewardItems_codec);
+				RewardItems_.AddEntriesFrom(p1, _repeated_RewardItems_codec);
 				break;
 			case 48u:
-				CostFatigueValue = _1.ReadInt32();
+				CostFatigueValue = p1.ReadInt32();
 				break;
 			}
 		}

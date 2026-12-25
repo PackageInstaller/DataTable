@@ -146,17 +146,17 @@ public sealed class ProSBSectDefencePlayerInfo : IMessage<ProSBSectDefencePlayer
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectDefencePlayerInfo(ProSBSectDefencePlayerInfo _1)
+	public ProSBSectDefencePlayerInfo(ProSBSectDefencePlayerInfo p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		IsRobot_ = _1.IsRobot_;
-		ChiefId_ = _1.ChiefId_;
-		ChiefSkinId_ = _1.ChiefSkinId_;
-		HomeStyleId_ = _1.HomeStyleId_;
-		PlaqueStyleId_ = _1.PlaqueStyleId_;
-		Force_ = _1.Force_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		IsRobot_ = p1.IsRobot_;
+		ChiefId_ = p1.ChiefId_;
+		ChiefSkinId_ = p1.ChiefSkinId_;
+		HomeStyleId_ = p1.HomeStyleId_;
+		PlaqueStyleId_ = p1.PlaqueStyleId_;
+		Force_ = p1.Force_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ProSBSectDefencePlayerInfo : IMessage<ProSBSectDefencePlayer
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectDefencePlayerInfo);
+		return Equals(p1 as ProSBSectDefencePlayerInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectDefencePlayerInfo _1)
+	public bool Equals(ProSBSectDefencePlayerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (IsRobot != _1.IsRobot)
+		if (IsRobot != p1.IsRobot)
 		{
 			return false;
 		}
-		if (ChiefId != _1.ChiefId)
+		if (ChiefId != p1.ChiefId)
 		{
 			return false;
 		}
-		if (ChiefSkinId != _1.ChiefSkinId)
+		if (ChiefSkinId != p1.ChiefSkinId)
 		{
 			return false;
 		}
-		if (HomeStyleId != _1.HomeStyleId)
+		if (HomeStyleId != p1.HomeStyleId)
 		{
 			return false;
 		}
-		if (PlaqueStyleId != _1.PlaqueStyleId)
+		if (PlaqueStyleId != p1.PlaqueStyleId)
 		{
 			return false;
 		}
-		if (Force != _1.Force)
+		if (Force != p1.Force)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,46 +259,46 @@ public sealed class ProSBSectDefencePlayerInfo : IMessage<ProSBSectDefencePlayer
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (IsRobot)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsRobot);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsRobot);
 		}
 		if (ChiefId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ChiefId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ChiefId);
 		}
 		if (ChiefSkinId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ChiefSkinId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ChiefSkinId);
 		}
 		if (HomeStyleId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(HomeStyleId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(HomeStyleId);
 		}
 		if (PlaqueStyleId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(PlaqueStyleId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(PlaqueStyleId);
 		}
 		if (Force != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Force);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Force);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,73 +342,73 @@ public sealed class ProSBSectDefencePlayerInfo : IMessage<ProSBSectDefencePlayer
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectDefencePlayerInfo _1)
+	public void MergeFrom(ProSBSectDefencePlayerInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.IsRobot)
+			if (p1.IsRobot)
 			{
-				IsRobot = _1.IsRobot;
+				IsRobot = p1.IsRobot;
 			}
-			if (_1.ChiefId != 0)
+			if (p1.ChiefId != 0)
 			{
-				ChiefId = _1.ChiefId;
+				ChiefId = p1.ChiefId;
 			}
-			if (_1.ChiefSkinId != 0)
+			if (p1.ChiefSkinId != 0)
 			{
-				ChiefSkinId = _1.ChiefSkinId;
+				ChiefSkinId = p1.ChiefSkinId;
 			}
-			if (_1.HomeStyleId != 0)
+			if (p1.HomeStyleId != 0)
 			{
-				HomeStyleId = _1.HomeStyleId;
+				HomeStyleId = p1.HomeStyleId;
 			}
-			if (_1.PlaqueStyleId != 0)
+			if (p1.PlaqueStyleId != 0)
 			{
-				PlaqueStyleId = _1.PlaqueStyleId;
+				PlaqueStyleId = p1.PlaqueStyleId;
 			}
-			if (_1.Force != 0)
+			if (p1.Force != 0)
 			{
-				Force = _1.Force;
+				Force = p1.Force;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 16u:
-				IsRobot = _1.ReadBool();
+				IsRobot = p1.ReadBool();
 				break;
 			case 24u:
-				ChiefId = _1.ReadInt32();
+				ChiefId = p1.ReadInt32();
 				break;
 			case 32u:
-				ChiefSkinId = _1.ReadInt32();
+				ChiefSkinId = p1.ReadInt32();
 				break;
 			case 40u:
-				HomeStyleId = _1.ReadInt32();
+				HomeStyleId = p1.ReadInt32();
 				break;
 			case 48u:
-				PlaqueStyleId = _1.ReadInt32();
+				PlaqueStyleId = p1.ReadInt32();
 				break;
 			case 56u:
-				Force = _1.ReadInt32();
+				Force = p1.ReadInt32();
 				break;
 			}
 		}

@@ -158,7 +158,7 @@ public sealed class ConfigDataCelebrifyStoryEndInfo : IMessage<ConfigDataCelebri
 		}
 	}
 
-	public string EndDesc => ConfigDataUtils._0024MGb(EndDescStrKey);
+	public string EndDesc => ConfigDataUtils._0024Shb(EndDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCelebrifyStoryEndInfo()
@@ -166,18 +166,18 @@ public sealed class ConfigDataCelebrifyStoryEndInfo : IMessage<ConfigDataCelebri
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCelebrifyStoryEndInfo(ConfigDataCelebrifyStoryEndInfo _1)
+	public ConfigDataCelebrifyStoryEndInfo(ConfigDataCelebrifyStoryEndInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EndType_ = _1.EndType_;
-		EndLevel_ = _1.EndLevel_;
-		Rarity_ = _1.Rarity_;
-		EndName_ = _1.EndName_;
-		PicId_ = _1.PicId_;
-		SortId_ = _1.SortId_;
-		EndDescStrKey_ = _1.EndDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EndType_ = p1.EndType_;
+		EndLevel_ = p1.EndLevel_;
+		Rarity_ = p1.Rarity_;
+		EndName_ = p1.EndName_;
+		PicId_ = p1.PicId_;
+		SortId_ = p1.SortId_;
+		EndDescStrKey_ = p1.EndDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -187,55 +187,55 @@ public sealed class ConfigDataCelebrifyStoryEndInfo : IMessage<ConfigDataCelebri
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCelebrifyStoryEndInfo);
+		return Equals(p1 as ConfigDataCelebrifyStoryEndInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCelebrifyStoryEndInfo _1)
+	public bool Equals(ConfigDataCelebrifyStoryEndInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (EndType != _1.EndType)
+		if (EndType != p1.EndType)
 		{
 			return false;
 		}
-		if (EndLevel != _1.EndLevel)
+		if (EndLevel != p1.EndLevel)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (EndName != _1.EndName)
+		if (EndName != p1.EndName)
 		{
 			return false;
 		}
-		if (PicId != _1.PicId)
+		if (PicId != p1.PicId)
 		{
 			return false;
 		}
-		if (SortId != _1.SortId)
+		if (SortId != p1.SortId)
 		{
 			return false;
 		}
-		if (EndDescStrKey != _1.EndDescStrKey)
+		if (EndDescStrKey != p1.EndDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -288,51 +288,51 @@ public sealed class ConfigDataCelebrifyStoryEndInfo : IMessage<ConfigDataCelebri
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (EndType != CelebrifyStoryEndType.CelebrifyStoryEndType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)EndType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)EndType);
 		}
 		if (EndLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(EndLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(EndLevel);
 		}
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)Rarity);
 		}
 		if (EndName.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(EndName);
+			p1.WriteRawTag(50);
+			p1.WriteString(EndName);
 		}
 		if (PicId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(PicId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(PicId);
 		}
 		if (SortId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(SortId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(SortId);
 		}
 		if (EndDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(EndDescStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(EndDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -380,80 +380,80 @@ public sealed class ConfigDataCelebrifyStoryEndInfo : IMessage<ConfigDataCelebri
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCelebrifyStoryEndInfo _1)
+	public void MergeFrom(ConfigDataCelebrifyStoryEndInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.EndType != CelebrifyStoryEndType.CelebrifyStoryEndType_Unknow)
+			if (p1.EndType != CelebrifyStoryEndType.CelebrifyStoryEndType_Unknow)
 			{
-				EndType = _1.EndType;
+				EndType = p1.EndType;
 			}
-			if (_1.EndLevel != 0)
+			if (p1.EndLevel != 0)
 			{
-				EndLevel = _1.EndLevel;
+				EndLevel = p1.EndLevel;
 			}
-			if (_1.Rarity != Rarity.Rarity_None)
+			if (p1.Rarity != Rarity.Rarity_None)
 			{
-				Rarity = _1.Rarity;
+				Rarity = p1.Rarity;
 			}
-			if (_1.EndName.Length != 0)
+			if (p1.EndName.Length != 0)
 			{
-				EndName = _1.EndName;
+				EndName = p1.EndName;
 			}
-			if (_1.PicId != 0)
+			if (p1.PicId != 0)
 			{
-				PicId = _1.PicId;
+				PicId = p1.PicId;
 			}
-			if (_1.SortId != 0)
+			if (p1.SortId != 0)
 			{
-				SortId = _1.SortId;
+				SortId = p1.SortId;
 			}
-			if (_1.EndDescStrKey.Length != 0)
+			if (p1.EndDescStrKey.Length != 0)
 			{
-				EndDescStrKey = _1.EndDescStrKey;
+				EndDescStrKey = p1.EndDescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				EndType_ = (CelebrifyStoryEndType)_1.ReadEnum();
+				EndType_ = (CelebrifyStoryEndType)p1.ReadEnum();
 				break;
 			case 32u:
-				EndLevel = _1.ReadInt32();
+				EndLevel = p1.ReadInt32();
 				break;
 			case 40u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 50u:
-				EndName = string.Intern(_1.ReadString());
+				EndName = string.Intern(p1.ReadString());
 				break;
 			case 56u:
-				PicId = _1.ReadInt32();
+				PicId = p1.ReadInt32();
 				break;
 			case 64u:
-				SortId = _1.ReadInt32();
+				SortId = p1.ReadInt32();
 				break;
 			case 74u:
-				EndDescStrKey = string.Intern(_1.ReadString());
+				EndDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

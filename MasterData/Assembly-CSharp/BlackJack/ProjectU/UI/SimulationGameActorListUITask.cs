@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SimulationGameActorListUITask(string _1) : UITask(typeof(SimulationGameActorListUITask).Name)
+public sealed class SimulationGameActorListUITask(string p1) : UITask(typeof(SimulationGameActorListUITask).Name)
 {
 	private SimulationGameActorListUIController m_mainCtrl;
 
@@ -38,10 +38,10 @@ public sealed class SimulationGameActorListUITask(string _1) : UITask(typeof(Sim
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SimulationGameActorListUITask StartUITask(UIIntent _1)
+	public static SimulationGameActorListUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "SimulationGameActorListUITask");
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is SimulationGameActorListUITask result))
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, "SimulationGameActorListUITask");
+		if (!(UIManager.Instance.StartUITask(p2, p2: true) is SimulationGameActorListUITask result))
 		{
 			Debug.LogError("start SimulationGameActorListUITask error! ");
 			return null;
@@ -49,9 +49,9 @@ public sealed class SimulationGameActorListUITask(string _1) : UITask(typeof(Sim
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -64,9 +64,9 @@ public sealed class SimulationGameActorListUITask(string _1) : UITask(typeof(Sim
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -129,7 +129,7 @@ public sealed class SimulationGameActorListUITask(string _1) : UITask(typeof(Sim
 		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: true));
 		}
 		m_mainCtrl.UpdateActorList(m_unlockActors, flag);
 	}
@@ -146,18 +146,18 @@ public sealed class SimulationGameActorListUITask(string _1) : UITask(typeof(Sim
 		}
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.CreateShowPanelState(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowPanelState(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnRecruiteCb(UIControllerBase _1)
+	private void OnRecruiteCb(UIControllerBase p1)
 	{
-		if (!SimulationGameUtility.CanEnterSimulationGame(_1: true))
+		if (!SimulationGameUtility.CanEnterSimulationGame(p1: true))
 		{
 			return;
 		}

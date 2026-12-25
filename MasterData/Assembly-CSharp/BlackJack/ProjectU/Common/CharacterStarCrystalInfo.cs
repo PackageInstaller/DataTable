@@ -18,21 +18,21 @@ public class CharacterStarCrystalInfo
 	{
 	}
 
-	public CharacterStarCrystalInfo(int _1)
+	public CharacterStarCrystalInfo(int p1)
 	{
-		foreach (int item in ConfigDataLoader.Instance.GetStarCrystalSlotIdListByCharId(_1))
+		foreach (int item in ConfigDataLoader.Instance.GetStarCrystalSlotIdListByCharId(p1))
 		{
 			StarCrystalSlot.set_Item(item, 0);
 			StarCrystalSlotRandomResult.set_Item(item, 0);
 			StarCrystalCondenseLogs.set_Item(item, new CharacterStarCrystalCondenseLog());
 		}
-		foreach (StarCrystalSlotType item2 in ConfigDataLoader.Instance.GetStarCrystalSlotTypeListByCharId(_1))
+		foreach (StarCrystalSlotType item2 in ConfigDataLoader.Instance.GetStarCrystalSlotTypeListByCharId(p1))
 		{
 			StarCrystalSparkleStep.set_Item((int)item2, 0);
 		}
 	}
 
-	public CharacterStarCrystalInfo _0024aGb()
+	public CharacterStarCrystalInfo _0024ghb()
 	{
 		CharacterStarCrystalInfo characterStarCrystalInfo = new CharacterStarCrystalInfo();
 		foreach (KeyValuePair<int, int> item in StarCrystalSlot)
@@ -49,7 +49,7 @@ public class CharacterStarCrystalInfo
 		}
 		foreach (KeyValuePair<int, CharacterStarCrystalCondenseLog> starCrystalCondenseLog in StarCrystalCondenseLogs)
 		{
-			characterStarCrystalInfo.StarCrystalCondenseLogs.set_Item(starCrystalCondenseLog.Key, starCrystalCondenseLog.Value._0024bGb());
+			characterStarCrystalInfo.StarCrystalCondenseLogs.set_Item(starCrystalCondenseLog.Key, starCrystalCondenseLog.Value._0024hhb());
 		}
 		return characterStarCrystalInfo;
 	}
@@ -87,10 +87,10 @@ public class CharacterStarCrystalInfo
 		return stringBuilder.ToString();
 	}
 
-	public static CharacterStarCrystalInfo _0024AGb(CharInstanceStarCrystalInfo _1)
+	public static CharacterStarCrystalInfo _0024Ghb(CharInstanceStarCrystalInfo p1)
 	{
 		CharacterStarCrystalInfo characterStarCrystalInfo = new CharacterStarCrystalInfo();
-		foreach (KeyValuePair<int, int> item in _1.StarCrystalSlot)
+		foreach (KeyValuePair<int, int> item in p1.StarCrystalSlot)
 		{
 			characterStarCrystalInfo.StarCrystalSlot.set_Item(item.Key, item.Value);
 		}

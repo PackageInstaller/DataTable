@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
+public class TaiWuUnrealSeaUITask(string p1) : UITask(p1)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -71,9 +71,9 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool HaveRedMark(int _1)
+	public static bool HaveRedMark(int p1)
 	{
-		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(_1);
+		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(p1);
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(unrealSeaSettingIdByActivityId);
 		if (configDataUnrealSeaSetting == null)
 		{
@@ -86,76 +86,76 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		return true;
 	}
 
-	public static UITaskBase StartUITask(UIIntent _1, int _1 = 0, Action _1 = null, int _1 = 0, Action _1 = null, Action<bool> _1 = null)
+	public static UITaskBase StartUITask(UIIntent p1, int p2 = 0, Action p3 = null, int p4 = 0, Action p5 = null, Action<bool> p6 = null)
 	{
-		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(_1);
+		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(p2);
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(unrealSeaSettingIdByActivityId);
-		int num = ((_1 > 0) ? _1 : (configDataUnrealSeaSetting?.ActivityID ?? 0));
-		if (num > 0 && !UnRealSeaUtil.IsUnrealSeaSettingOpen(num, _1: true))
+		int num = ((p2 > 0) ? p2 : (configDataUnrealSeaSetting?.ActivityID ?? 0));
+		if (num > 0 && !UnRealSeaUtil.IsUnrealSeaSettingOpen(num, p2: true))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = CreateStartIntent(_1, unrealSeaSettingIdByActivityId, num, 0, _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1, (bool flag) =>
+		UIIntentReturnable p7 = CreateStartIntent(p1, unrealSeaSettingIdByActivityId, num, 0, p4);
+		return UIManager.Instance.StartUITask(p7, p2: true, p3: false, p5, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p3 != null)
 			{
-				_1();
+				p3();
 			}
-			_1?.Invoke(flag);
+			p6?.Invoke(flag);
 		}) as TaiWuUnrealSeaUITask;
 	}
 
-	public static UITaskBase StartUITaskBySettingId(UIIntent _1, int _1, Action _1 = null, int _1 = 0)
+	public static UITaskBase StartUITaskBySettingId(UIIntent p1, int p2, Action p3 = null, int p4 = 0)
 	{
-		int num = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1)?.ActivityID ?? 0;
-		UIIntentReturnable uIIntentReturnable = CreateStartIntent(_1, _1, num, 0, _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, (bool flag) =>
+		int p5 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(p2)?.ActivityID ?? 0;
+		UIIntentReturnable p6 = CreateStartIntent(p1, p2, p5, 0, p4);
+		return UIManager.Instance.StartUITask(p6, p2: true, p3: false, null, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p3 != null)
 			{
-				_1();
+				p3();
 			}
 		}) as TaiWuUnrealSeaUITask;
 	}
 
-	public static UITaskBase StartUITaskFromBattle(UIIntent _1, int _1, int _1, bool _1 = false)
+	public static UITaskBase StartUITaskFromBattle(UIIntent p1, int p2, int p3, bool p4 = false)
 	{
-		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(_1);
+		int unrealSeaSettingIdByActivityId = ULRCollectLevelUtils.GetUnrealSeaSettingIdByActivityId(p2);
 		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(unrealSeaSettingIdByActivityId);
 		if (configDataUnrealSeaSetting == null)
 		{
 			TaiWuUnrealSeaUIUtility.DebugLogError("TaiWuUnrealSeaUITask StartUITaskFromBattle settingId invalid:" + unrealSeaSettingIdByActivityId);
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = CreateStartIntent(_1, unrealSeaSettingIdByActivityId, configDataUnrealSeaSetting.ActivityID, _1, 0, _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as TaiWuUnrealSeaUITask;
+		UIIntentReturnable p5 = CreateStartIntent(p1, unrealSeaSettingIdByActivityId, configDataUnrealSeaSetting.ActivityID, p3, 0, p4);
+		return UIManager.Instance.StartUITask(p5, p2: true) as TaiWuUnrealSeaUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio(GetCurrentMapId());
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio(GetCurrentMapId());
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio(GetCurrentMapId());
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
 	{
-		LockInput(_1: false);
+		LockInput(p1: false);
 		if (m_mainCtrl != null)
 		{
 			m_mainCtrl.SetButtonClickListener("m_backButton", null);
@@ -218,33 +218,33 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 	protected override void UpdateView()
 	{
 		bool num = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
-		int num2 = ((m_viewData != null) ? m_viewData.CurrentMapId : 0);
+		int p = ((m_viewData != null) ? m_viewData.CurrentMapId : 0);
 		m_mainCtrl.UpdateInfo(m_viewData);
 		if (num)
 		{
-			HandleUIAudio(num2);
-			PlayUIProcess(m_mainCtrl.GetShowUIProcess(_1: true));
+			HandleUIAudio(p);
+			PlayUIProcess(m_mainCtrl.GetShowUIProcess(p1: true));
 			PlayEnterPerformanceAndAutoFocus();
 		}
 	}
 
-	private static UIIntentReturnable CreateStartIntent(UIIntent _1, int _1, int _1, int _1, int _1, bool _1 = false)
+	private static UIIntentReturnable CreateStartIntent(UIIntent p1, int p2, int p3, int p4, int p5, bool p6 = false)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(TaiWuUnrealSeaUITask).Name);
-		uIIntentReturnable.SetParam("id", _1);
-		uIIntentReturnable.SetParam("activityId", _1);
-		uIIntentReturnable.SetParam("levelId", _1);
-		uIIntentReturnable.SetParam("mapId", _1);
-		uIIntentReturnable.SetParam("isSectionCompleteBefore", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(TaiWuUnrealSeaUITask).Name);
+		uIIntentReturnable.SetParam("id", p2);
+		uIIntentReturnable.SetParam("activityId", p3);
+		uIIntentReturnable.SetParam("levelId", p4);
+		uIIntentReturnable.SetParam("mapId", p5);
+		uIIntentReturnable.SetParam("isSectionCompleteBefore", p6);
 		return uIIntentReturnable;
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
 		m_settingId = 0;
 		m_intentActivityId = 0;
@@ -253,7 +253,7 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		m_mapId = 0;
 		m_isFromBattle = false;
 		m_isBattleSectionCompleteBefore = false;
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			int structParam = uIIntentCustom.GetStructParam<int>("id");
 			if (structParam > 0)
@@ -288,9 +288,9 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		m_isFromBattle = m_intentBattleLevelId > 0 && m_intentBattleSeaInfoId > 0;
 	}
 
-	private void HandleUIAudio(int _1)
+	private void HandleUIAudio(int p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 1:
 			AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_TWHJ_DT_YZC");
@@ -305,7 +305,7 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		if (TaiWuUIExitUtility.WillReturnToTaiWuXiShuai(CurrentIntent))
 		{
@@ -328,18 +328,18 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void LockInput(bool _1)
+	private void LockInput(bool p1)
 	{
-		UIManager.Instance.GlobalUIInputEnable("TaiWuUnrealSeaUITask.Perform", !_1);
+		UIManager.Instance.GlobalUIInputEnable("TaiWuUnrealSeaUITask.Perform", !p1);
 	}
 
-	private void OnBattleButtonClick(UIControllerBase _1)
+	private void OnBattleButtonClick(UIControllerBase p1)
 	{
 		if (m_settingConfig == null)
 		{
 			return;
 		}
-		ConfigDataTaiWuXiShuaiEntryInfo entryConfig = GameStaticVar.gamePlayer._0024ZEe(m_settingConfig.ActivityID);
+		ConfigDataTaiWuXiShuaiEntryInfo entryConfig = GameStaticVar.gamePlayer._0024ige(m_settingConfig.ActivityID);
 		if (entryConfig == null)
 		{
 			TaiWuUnrealSeaUIUtility.DebugLogError("[TaiWuUnrealSea] missing TaiWuXiShuaiEntryInfo, activityId:" + m_settingConfig.ActivityID);
@@ -352,9 +352,9 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnShopButtonClick(UIControllerBase _1)
+	private void OnShopButtonClick(UIControllerBase p1)
 	{
-		if (m_settingConfig == null || !UnRealSeaUtil.IsActivityOpen(m_settingConfig.ActivityID, _1: true))
+		if (m_settingConfig == null || !UnRealSeaUtil.IsActivityOpen(m_settingConfig.ActivityID, p2: true))
 		{
 			return;
 		}
@@ -375,38 +375,38 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnBattleNodeClick(TaiWuUnrealSeaNodeViewData _1)
+	private void OnBattleNodeClick(TaiWuUnrealSeaNodeViewData p1)
 	{
-		if (_1 != null && _1.IsBattle && !(m_mainCtrl == null))
+		if (p1 != null && p1.IsBattle && !(m_mainCtrl == null))
 		{
-			m_mainCtrl.SelectBattleNode(_1);
-			m_mainCtrl.FocusNode(_1);
-			m_mainCtrl.ShowChapterInfo(_1);
+			m_mainCtrl.SelectBattleNode(p1);
+			m_mainCtrl.FocusNode(p1);
+			m_mainCtrl.ShowChapterInfo(p1);
 		}
 	}
 
-	private void OnDialogNodeClick(TaiWuUnrealSeaNodeViewData _1)
+	private void OnDialogNodeClick(TaiWuUnrealSeaNodeViewData p1)
 	{
-		if (_1 != null && _1.IsDialog && !(m_mainCtrl == null))
+		if (p1 != null && p1.IsDialog && !(m_mainCtrl == null))
 		{
-			m_mainCtrl.SelectDialogNode(_1);
+			m_mainCtrl.SelectDialogNode(p1);
 			m_mainCtrl.CloseChapterInfo();
-			StartDialogByNode(_1);
+			StartDialogByNode(p1);
 		}
 	}
 
-	private void OnBattleButtonClick(TaiWuUnrealSeaNodeViewData _1, int _1)
+	private void OnBattleButtonClick(TaiWuUnrealSeaNodeViewData p1, int p2)
 	{
-		if (_1 == null || !_1.IsBattle || m_settingConfig == null || _1 <= 0 || !UnRealSeaUtil.IsActivityOpen(m_settingConfig.ActivityID, _1: true))
+		if (p1 == null || !p1.IsBattle || m_settingConfig == null || p2 <= 0 || !UnRealSeaUtil.IsActivityOpen(m_settingConfig.ActivityID, p2: true))
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024PzD(m_settingConfig.ActivityID, _1.UnrealSeaInfoId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024Rae(m_settingConfig.ActivityID, p1.UnrealSeaInfoId, out var p3))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p3);
 			return;
 		}
-		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
+		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p2);
 		if (configDataUnrealSeaLevelInfo == null)
 		{
 			return;
@@ -422,16 +422,16 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		unRealSeaBattleReqNetTask.Start();
 	}
 
-	private void StartDialogByNode(TaiWuUnrealSeaNodeViewData _1)
+	private void StartDialogByNode(TaiWuUnrealSeaNodeViewData p1)
 	{
-		if (_1 == null || !_1.IsDialog || m_settingConfig == null)
+		if (p1 == null || !p1.IsDialog || m_settingConfig == null)
 		{
 			return;
 		}
-		ConfigDataUnrealSeaDialogSectionInfo dialogConfig = _1.DialogSectionInfo;
+		ConfigDataUnrealSeaDialogSectionInfo dialogConfig = p1.DialogSectionInfo;
 		if (dialogConfig != null && dialogConfig.DialogId > 0)
 		{
-			DialogUITask.StartDialogUITask(dialogConfig.DialogId, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(dialogConfig.DialogId, DialogCallType.Normal, (int num) =>
 			{
 				OnDialogEnd(dialogConfig.ID);
 			});
@@ -461,28 +461,28 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		return m_viewData.CurrentMapId;
 	}
 
-	private void OnDialogEnd(int _1)
+	private void OnDialogEnd(int p1)
 	{
 		if (m_settingConfig != null)
 		{
-			UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(m_settingConfig.ActivityID, _1);
+			UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(m_settingConfig.ActivityID, p1);
 			unRealSeaDialogueFinishNetTask.EventOnUnrealSeaDlgRecRewardAck = OnDialogRewardAck;
 			unRealSeaDialogueFinishNetTask.Start();
 		}
 	}
 
-	private void OnDialogRewardAck(int _1, int _1, List<BagItem> _1)
+	private void OnDialogRewardAck(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		if (_1 != null && _1.Count > 0)
+		if (p3 != null && p3.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p3);
 		}
-		ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(_1);
+		ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(p2);
 		if (configDataUnrealSeaDialogSectionInfo != null && configDataUnrealSeaDialogSectionInfo.CutInVideoId != 0)
 		{
 			ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(configDataUnrealSeaDialogSectionInfo.CutInVideoId);
@@ -547,40 +547,40 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private TaiWuUnrealSeaNodeViewData FindEnterFocusNode(bool _1, TaiWuUnrealSeaNodeViewData _1, int _1)
+	private TaiWuUnrealSeaNodeViewData FindEnterFocusNode(bool p1, TaiWuUnrealSeaNodeViewData p2, int p3)
 	{
-		if (_1 > 0)
+		if (p3 > 0)
 		{
-			return FindNodeInMap(_1, _1: false);
+			return FindNodeInMap(p3, p2: false);
 		}
-		if (!_1 || _1 == null)
+		if (!p1 || p2 == null)
 		{
-			return FindNodeInMaps(_1: true) ?? FindNodeInMaps(_1: false);
+			return FindNodeInMaps(p1: true) ?? FindNodeInMaps(p1: false);
 		}
-		if (!_1.IsComplete)
+		if (!p2.IsComplete)
 		{
-			return _1;
+			return p2;
 		}
-		return FindNodeInMap(_1.MapId, _1: true) ?? FindNodeInMaps(_1: true) ?? FindNodeInMap(_1.MapId, _1: false) ?? FindNodeInMaps(_1: false);
+		return FindNodeInMap(p2.MapId, p2: true) ?? FindNodeInMaps(p1: true) ?? FindNodeInMap(p2.MapId, p2: false) ?? FindNodeInMaps(p1: false);
 	}
 
-	private void OnMap1ButtonClick(UIControllerBase _1)
+	private void OnMap1ButtonClick(UIControllerBase p1)
 	{
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_TWHJ_DT_YZC");
 		OnMapButtonClick(0);
 	}
 
-	private void OnMap2ButtonClick(UIControllerBase _1)
+	private void OnMap2ButtonClick(UIControllerBase p1)
 	{
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_TWHJ_DT_GM");
 		OnMapButtonClick(1);
 	}
 
-	private void OnMapButtonClick(int _1)
+	private void OnMapButtonClick(int p1)
 	{
 		if (!(m_mainCtrl == null))
 		{
-			int mapIdByIndex = GetMapIdByIndex(_1);
+			int mapIdByIndex = GetMapIdByIndex(p1);
 			if (mapIdByIndex > 0)
 			{
 				SwitchMapByPlayer(mapIdByIndex);
@@ -588,42 +588,42 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void SwitchMapByPlayer(int _1)
+	private void SwitchMapByPlayer(int p1)
 	{
-		if (m_viewData == null || _1 <= 0)
+		if (m_viewData == null || p1 <= 0)
 		{
 			return;
 		}
 		int currentMapId = m_viewData.CurrentMapId;
-		if (_1 != currentMapId)
+		if (p1 != currentMapId)
 		{
-			m_viewData.CurrentMapId = _1;
-			if (!m_mainCtrl.SwitchMap(_1))
+			m_viewData.CurrentMapId = p1;
+			if (!m_mainCtrl.SwitchMap(p1))
 			{
 				m_viewData.CurrentMapId = currentMapId;
 				m_mainCtrl.UpdateMapToggleState();
-				TaiWuUnrealSeaUIUtility.DebugLogError("[TaiWuUnrealSea] SwitchMapByPlayer switch map failed, mapId:" + _1);
+				TaiWuUnrealSeaUIUtility.DebugLogError("[TaiWuUnrealSea] SwitchMapByPlayer switch map failed, mapId:" + p1);
 			}
 			else
 			{
 				m_mainCtrl.CloseChapterInfo();
-				AutoFocusProgressBattleNodeInMap(_1);
+				AutoFocusProgressBattleNodeInMap(p1);
 			}
 		}
 	}
 
-	private int GetMapIdByIndex(int _1)
+	private int GetMapIdByIndex(int p1)
 	{
-		if (m_viewData == null || m_viewData.ClientConfig == null || _1 < 0 || _1 >= m_viewData.ClientConfig.MapIds.Count)
+		if (m_viewData == null || m_viewData.ClientConfig == null || p1 < 0 || p1 >= m_viewData.ClientConfig.MapIds.Count)
 		{
 			return 0;
 		}
-		return m_viewData.ClientConfig.MapIds.get_Item(_1);
+		return m_viewData.ClientConfig.MapIds.get_Item(p1);
 	}
 
-	private void AutoFocusProgressBattleNodeInMap(int _1)
+	private void AutoFocusProgressBattleNodeInMap(int p1)
 	{
-		TaiWuUnrealSeaNodeViewData taiWuUnrealSeaNodeViewData = FindNodeInMap(_1, _1: false);
+		TaiWuUnrealSeaNodeViewData taiWuUnrealSeaNodeViewData = FindNodeInMap(p1, p2: false);
 		if (taiWuUnrealSeaNodeViewData != null)
 		{
 			m_mainCtrl.PlaceRolesToNode(taiWuUnrealSeaNodeViewData);
@@ -633,9 +633,9 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private TaiWuUnrealSeaNodeViewData FindNodeInMap(int _1, bool _1)
+	private TaiWuUnrealSeaNodeViewData FindNodeInMap(int p1, bool p2)
 	{
-		if (m_viewData == null || _1 <= 0)
+		if (m_viewData == null || p1 <= 0)
 		{
 			return null;
 		}
@@ -643,7 +643,7 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		for (int i = 0; i < m_viewData.Nodes.Count; i++)
 		{
 			TaiWuUnrealSeaNodeViewData taiWuUnrealSeaNodeViewData = m_viewData.Nodes.get_Item(i);
-			if (taiWuUnrealSeaNodeViewData != null && taiWuUnrealSeaNodeViewData.IsBattle && taiWuUnrealSeaNodeViewData.MapId == _1 && taiWuUnrealSeaNodeViewData.IsVisible)
+			if (taiWuUnrealSeaNodeViewData != null && taiWuUnrealSeaNodeViewData.IsBattle && taiWuUnrealSeaNodeViewData.MapId == p1 && taiWuUnrealSeaNodeViewData.IsVisible)
 			{
 				result = taiWuUnrealSeaNodeViewData;
 				if (taiWuUnrealSeaNodeViewData.IsOpen && !taiWuUnrealSeaNodeViewData.IsComplete)
@@ -652,14 +652,14 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 				}
 			}
 		}
-		if (!_1)
+		if (!p2)
 		{
 			return result;
 		}
 		return null;
 	}
 
-	private TaiWuUnrealSeaNodeViewData FindNodeInMaps(bool _1)
+	private TaiWuUnrealSeaNodeViewData FindNodeInMaps(bool p1)
 	{
 		if (m_viewData == null || m_viewData.ClientConfig == null)
 		{
@@ -667,7 +667,7 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		}
 		for (int i = 0; i < m_viewData.ClientConfig.MapIds.Count; i++)
 		{
-			TaiWuUnrealSeaNodeViewData taiWuUnrealSeaNodeViewData = FindNodeInMap(m_viewData.ClientConfig.MapIds.get_Item(i), _1);
+			TaiWuUnrealSeaNodeViewData taiWuUnrealSeaNodeViewData = FindNodeInMap(m_viewData.ClientConfig.MapIds.get_Item(i), p1);
 			if (taiWuUnrealSeaNodeViewData != null)
 			{
 				return taiWuUnrealSeaNodeViewData;
@@ -676,16 +676,16 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		return null;
 	}
 
-	private TaiWuUnrealSeaNodeViewData FindNodeBySeaInfoId(int _1)
+	private TaiWuUnrealSeaNodeViewData FindNodeBySeaInfoId(int p1)
 	{
-		if (m_viewData == null || _1 <= 0)
+		if (m_viewData == null || p1 <= 0)
 		{
 			return null;
 		}
 		for (int i = 0; i < m_viewData.Nodes.Count; i++)
 		{
 			TaiWuUnrealSeaNodeViewData taiWuUnrealSeaNodeViewData = m_viewData.Nodes.get_Item(i);
-			if (taiWuUnrealSeaNodeViewData != null && taiWuUnrealSeaNodeViewData.UnrealSeaInfoId == _1)
+			if (taiWuUnrealSeaNodeViewData != null && taiWuUnrealSeaNodeViewData.UnrealSeaInfoId == p1)
 			{
 				return taiWuUnrealSeaNodeViewData;
 			}
@@ -704,21 +704,21 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		bool shouldRestoreInputBlock = m_currPipeLineCtx != null && m_currPipeLineCtx.m_blockGlobalUIInput;
 		if (shouldRestoreInputBlock)
 		{
-			EnableUIInput(true, true);
+			EnableUIInput(p1: true, p2: true);
 		}
-		CreateFirstDialogProcessIfNeed(flag).Start(delegate
+		CreateFirstDialogProcessIfNeed(flag).Start((UIProcess p1, bool p2) =>
 		{
 			ContinueLoadAllResCompletedAfterFirstDialog(shouldRestoreInputBlock);
 		});
 	}
 
-	private void ContinueLoadAllResCompletedAfterFirstDialog(bool _1)
+	private void ContinueLoadAllResCompletedAfterFirstDialog(bool p1)
 	{
 		if (State == TaskState.Running)
 		{
-			if (_1)
+			if (p1)
 			{
-				EnableUIInput(false, false);
+				EnableUIInput(p1: false, p2: false);
 			}
 			base.OnLoadAllResCompleted();
 		}
@@ -736,16 +736,16 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 
 	private UIProcess CreateSwitchToEnterCurrentMapProcess()
 	{
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			bool flag = State == TaskState.Running;
-			action?.Invoke(flag && SwitchToEnterCurrentMap());
+			p1?.Invoke(flag && SwitchToEnterCurrentMap());
 		});
 	}
 
-	private UIProcess CreateFirstDialogProcessIfNeed(bool _1)
+	private UIProcess CreateFirstDialogProcessIfNeed(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			return ProjectUUIProcessFactory.CreateEmptyProcess();
 		}
@@ -754,24 +754,24 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 
 	private UIProcess CreateBattleReturnPerformanceOrAutoFocusProcess()
 	{
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			if (State != TaskState.Running)
 			{
-				action?.Invoke(obj: false);
+				p1?.Invoke(obj: false);
 			}
 			else
 			{
-				PlayBattleReturnPerformanceOrAutoFocus(action);
+				PlayBattleReturnPerformanceOrAutoFocus(p1);
 			}
 		});
 	}
 
-	private void OnEnterPerformanceEnd(UIProcess _1, bool _1)
+	private void OnEnterPerformanceEnd(UIProcess p1, bool p2)
 	{
-		if (!_1)
+		if (!p2)
 		{
-			LockInput(_1: false);
+			LockInput(p1: false);
 		}
 	}
 
@@ -812,9 +812,9 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		{
 			return false;
 		}
-		if (GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_UnrealSea, GetFirstDialogPlayedRedPointId(), out var ))
+		if (GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_UnrealSea, GetFirstDialogPlayedRedPointId(), out var p))
 		{
-			return  == m_settingId;
+			return p == m_settingId;
 		}
 		return false;
 	}
@@ -824,8 +824,8 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		if (GameStaticVar.gamePlayer != null)
 		{
 			int firstDialogPlayedRedPointId = GetFirstDialogPlayedRedPointId();
-			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_UnrealSea, firstDialogPlayedRedPointId);
-			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_UnrealSea, firstDialogPlayedRedPointId, m_settingId);
+			GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_UnrealSea, firstDialogPlayedRedPointId);
+			GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_UnrealSea, firstDialogPlayedRedPointId, m_settingId);
 		}
 	}
 
@@ -834,47 +834,47 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		return m_settingId * 100 + 2;
 	}
 
-	private void PlayBattleReturnPerformanceOrAutoFocus(Action<bool> _1)
+	private void PlayBattleReturnPerformanceOrAutoFocus(Action<bool> p1)
 	{
 		if (m_mainCtrl == null)
 		{
 			TaiWuUnrealSeaUIUtility.DebugLogError("[TaiWuUnrealSea] PlayBattleReturnPerformanceOrAutoFocus missing main controller.");
-			_1?.Invoke(obj: false);
+			p1?.Invoke(obj: false);
 			return;
 		}
 		if (m_viewData == null || !m_viewData.NeedRoleMove)
 		{
 			AutoFocusNode();
-			_1?.Invoke(obj: true);
+			p1?.Invoke(obj: true);
 			return;
 		}
-		LockInput(_1: true);
+		LockInput(p1: true);
 		m_mainCtrl.PlaceRolesToNode(m_viewData.BattleReturnFromNode);
 		m_mainCtrl.FocusNode(m_viewData.BattleReturnFromNode);
 		if (!m_mainCtrl.PlayRoleMove(m_viewData.BattleReturnFromNode, m_viewData.FocusNode, () =>
 		{
 			if (State != TaskState.Running || m_mainCtrl == null)
 			{
-				LockInput(_1: false);
-				_1?.Invoke(obj: false);
+				LockInput(p1: false);
+				p1?.Invoke(obj: false);
 			}
 			else
 			{
 				m_mainCtrl.RefreshMapEffects();
-				LockInput(_1: false);
-				AutoFocusNode(_1: false);
-				_1?.Invoke(obj: true);
+				LockInput(p1: false);
+				AutoFocusNode(p1: false);
+				p1?.Invoke(obj: true);
 			}
 		}))
 		{
 			m_mainCtrl.RefreshMapEffects();
-			LockInput(_1: false);
+			LockInput(p1: false);
 			AutoFocusNode();
-			_1?.Invoke(obj: true);
+			p1?.Invoke(obj: true);
 		}
 	}
 
-	private void AutoFocusNode(bool _1 = true)
+	private void AutoFocusNode(bool p1 = true)
 	{
 		if (m_mainCtrl == null)
 		{
@@ -884,7 +884,7 @@ public class TaiWuUnrealSeaUITask(string _1) : UITask(_1)
 		TaiWuUnrealSeaNodeViewData taiWuUnrealSeaNodeViewData = ((m_viewData != null) ? m_viewData.FocusNode : null);
 		if (taiWuUnrealSeaNodeViewData != null)
 		{
-			if (_1)
+			if (p1)
 			{
 				m_mainCtrl.PlaceRolesToNode(taiWuUnrealSeaNodeViewData);
 			}

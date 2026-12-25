@@ -71,13 +71,13 @@ public sealed class ProArenaDefensiveInfo : IMessage<ProArenaDefensiveInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ProArenaDefensiveInfo(ProArenaDefensiveInfo _1)
+	public ProArenaDefensiveInfo(ProArenaDefensiveInfo p1)
 		: this()
 	{
-		ArenaBattleId_ = _1.ArenaBattleId_;
-		BattleAssistId_ = _1.BattleAssistId_;
-		DefenderCharacteres_ = _1.DefenderCharacteres_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ArenaBattleId_ = p1.ArenaBattleId_;
+		BattleAssistId_ = p1.BattleAssistId_;
+		DefenderCharacteres_ = p1.DefenderCharacteres_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProArenaDefensiveInfo : IMessage<ProArenaDefensiveInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProArenaDefensiveInfo);
+		return Equals(p1 as ProArenaDefensiveInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProArenaDefensiveInfo _1)
+	public bool Equals(ProArenaDefensiveInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ArenaBattleId != _1.ArenaBattleId)
+		if (ArenaBattleId != p1.ArenaBattleId)
 		{
 			return false;
 		}
-		if (BattleAssistId != _1.BattleAssistId)
+		if (BattleAssistId != p1.BattleAssistId)
 		{
 			return false;
 		}
-		if (!DefenderCharacteres_.Equals(_1.DefenderCharacteres_))
+		if (!DefenderCharacteres_.Equals(p1.DefenderCharacteres_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProArenaDefensiveInfo : IMessage<ProArenaDefensiveInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ArenaBattleId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ArenaBattleId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ArenaBattleId);
 		}
 		if (BattleAssistId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BattleAssistId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BattleAssistId);
 		}
-		DefenderCharacteres_.WriteTo(_1, _repeated_DefenderCharacteres_codec);
+		DefenderCharacteres_.WriteTo(p1, _repeated_DefenderCharacteres_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProArenaDefensiveInfo : IMessage<ProArenaDefensiveInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProArenaDefensiveInfo _1)
+	public void MergeFrom(ProArenaDefensiveInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ArenaBattleId != 0)
+			if (p1.ArenaBattleId != 0)
 			{
-				ArenaBattleId = _1.ArenaBattleId;
+				ArenaBattleId = p1.ArenaBattleId;
 			}
-			if (_1.BattleAssistId != 0)
+			if (p1.BattleAssistId != 0)
 			{
-				BattleAssistId = _1.BattleAssistId;
+				BattleAssistId = p1.BattleAssistId;
 			}
-			DefenderCharacteres_.Add(_1.DefenderCharacteres_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			DefenderCharacteres_.Add(p1.DefenderCharacteres_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ArenaBattleId = _1.ReadInt32();
+				ArenaBattleId = p1.ReadInt32();
 				break;
 			case 16u:
-				BattleAssistId = _1.ReadInt32();
+				BattleAssistId = p1.ReadInt32();
 				break;
 			case 26u:
-				DefenderCharacteres_.AddEntriesFrom(_1, _repeated_DefenderCharacteres_codec);
+				DefenderCharacteres_.AddEntriesFrom(p1, _repeated_DefenderCharacteres_codec);
 				break;
 			}
 		}

@@ -27,15 +27,15 @@ public class ImmediateGradeListItemUIController : UIControllerBase
 
 	public event Action<ImmediateGradeListItemUIController> EventOnBoxClicked;
 
-	public void ShowItem(StaticActor _1)
+	public void ShowItem(StaticActor p1)
 	{
-		m_actor = _1;
+		m_actor = p1;
 		ShowInternal();
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		IsSelect = _1;
+		IsSelect = p1;
 		m_selectImage.SetActiveSafely(IsSelect);
 	}
 
@@ -55,6 +55,6 @@ public class ImmediateGradeListItemUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		UIUtility.SetSmallHeadIcon(m_heroImage, m_heroBg, m_actor._0024MIC());
+		UIUtility.SetSmallHeadIcon(m_heroImage, m_heroBg, m_actor._0024IJC());
 	}
 }

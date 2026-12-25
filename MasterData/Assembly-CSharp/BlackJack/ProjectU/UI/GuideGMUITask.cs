@@ -37,10 +37,10 @@ public class GuideGMUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GuideGMUITask StartTask(UIIntent _1)
+	public static GuideGMUITask StartTask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GuideGMUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is GuideGMUITask result))
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(GuideGMUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p2, p2: true) is GuideGMUITask result))
 		{
 			Debug.LogError("start GuideGMUITask error! ");
 			return null;
@@ -50,8 +50,8 @@ public class GuideGMUITask : UITask
 
 	public static GuideGMUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(GuideGMUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is GuideGMUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(GuideGMUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is GuideGMUITask result))
 		{
 			Debug.LogError("start GuideGMUITask error! ");
 			return null;
@@ -59,8 +59,8 @@ public class GuideGMUITask : UITask
 		return result;
 	}
 
-	public GuideGMUITask(string _1)
-		: base(_1)
+	public GuideGMUITask(string p1)
+		: base(p1)
 	{
 		RegisterListener();
 	}
@@ -71,21 +71,21 @@ public class GuideGMUITask : UITask
 		UIUtility.SetLayerProperty(MainLayer, 255);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		Singleton<GuideManager>.Instance.SetBlockEnableInput(_1: true);
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		Singleton<GuideManager>.Instance.SetBlockEnableInput(p1: true);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		Singleton<GuideManager>.Instance.SetBlockEnableInput(_1: true);
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		Singleton<GuideManager>.Instance.SetBlockEnableInput(p1: true);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
 	}
 
@@ -162,7 +162,7 @@ public class GuideGMUITask : UITask
 	private void OnReturnBtnClicked()
 	{
 		Pause();
-		Singleton<GuideManager>.Instance.SetBlockEnableInput(_1: false);
+		Singleton<GuideManager>.Instance.SetBlockEnableInput(p1: false);
 	}
 
 	private void OnCompleteCurBtnClicked()
@@ -183,65 +183,65 @@ public class GuideGMUITask : UITask
 		StartUpdatePipeLine();
 	}
 
-	private void OnStartBtnClicked(GuideGroupInfo _1)
+	private void OnStartBtnClicked(GuideGroupInfo p1)
 	{
-		Singleton<GuideManager>.Instance.ManualTriggerGuide(_1.id);
+		Singleton<GuideManager>.Instance.ManualTriggerGuide(p1.id);
 		StartUpdatePipeLine();
 	}
 
-	private void OnLockBtnClicked(GuideGroupInfo _1)
+	private void OnLockBtnClicked(GuideGroupInfo p1)
 	{
-		if (Singleton<GuideManager>.Instance.CheckStepGroupRunning(_1.id))
+		if (Singleton<GuideManager>.Instance.CheckStepGroupRunning(p1.id))
 		{
 			Singleton<GuideManager>.Instance.ResetAllState();
 		}
-		_1.enabled = false;
+		p1.enabled = false;
 		StartUpdatePipeLine();
 	}
 
-	private void OnUnlockBtnClicked(GuideGroupInfo _1)
+	private void OnUnlockBtnClicked(GuideGroupInfo p1)
 	{
-		_1.enabled = true;
+		p1.enabled = true;
 		StartUpdatePipeLine();
 	}
 
-	private void OnCompleteBtnClicked(GuideGroupInfo _1)
+	private void OnCompleteBtnClicked(GuideGroupInfo p1)
 	{
-		if (Singleton<GuideManager>.Instance.CheckStepGroupRunning(_1.id))
+		if (Singleton<GuideManager>.Instance.CheckStepGroupRunning(p1.id))
 		{
 			Singleton<GuideManager>.Instance.ResetAllState();
 		}
-		Singleton<GuideManager>.Instance.SendCompleteGuideGroup(_1.id);
+		Singleton<GuideManager>.Instance.SendCompleteGuideGroup(p1.id);
 		StartUpdatePipeLine();
 	}
 
-	private void OnActionBtnClicked(GuideGroupInfo _1, GuideStepInfo _1)
+	private void OnActionBtnClicked(GuideGroupInfo p1, GuideStepInfo p2)
 	{
-		if (Singleton<GuideManager>.Instance.CheckStepGroupRunning(_1.id))
+		if (Singleton<GuideManager>.Instance.CheckStepGroupRunning(p1.id))
 		{
 			Singleton<GuideManager>.Instance.ResetAllState();
 		}
-		Singleton<GuideManager>.Instance.GuideFromStep(_1, _1);
+		Singleton<GuideManager>.Instance.GuideFromStep(p1, p2);
 	}
 
-	private void OnResetBtnClicked(GuideGroupInfo _1)
+	private void OnResetBtnClicked(GuideGroupInfo p1)
 	{
-		CommandLineModuleNet.GMCmd.SendGMCmdReq("clearuserguide " + _1.id, delegate
+		CommandLineModuleNet.GMCmd.SendGMCmdReq("clearuserguide " + p1.id, (int num) =>
 		{
-			Singleton<GuideManager>.Instance.ResetGuideGroup(_1.id, _1: false);
+			Singleton<GuideManager>.Instance.ResetGuideGroup(p1.id, p2: false);
 			Singleton<GuideManager>.Instance.RestartAllTrigger();
 			StartUpdatePipeLine();
 		});
 	}
 
-	private void OnUnsafeBtnClicked(GuideGroupInfo _1)
+	private void OnUnsafeBtnClicked(GuideGroupInfo p1)
 	{
-		for (int num = _1.firstStep.config.TriggerConditionList.Count - 1; num >= 0; num--)
+		for (int num = p1.firstStep.config.TriggerConditionList.Count - 1; num >= 0; num--)
 		{
-			UserGuideTriggerConditionInfo userGuideTriggerConditionInfo = _1.firstStep.config.TriggerConditionList.get_Item(num);
+			UserGuideTriggerConditionInfo userGuideTriggerConditionInfo = p1.firstStep.config.TriggerConditionList.get_Item(num);
 			if (userGuideTriggerConditionInfo.Type == UserGuideTriggerConditionType.UserGuideTriggerConditionType_GuideGroupNotFinished || userGuideTriggerConditionInfo.Type == UserGuideTriggerConditionType.UserGuideTriggerConditionType_RiftLevelNotFinished || userGuideTriggerConditionInfo.Type == UserGuideTriggerConditionType.UserGuideTriggerConditionType_ScenarioNotFinished)
 			{
-				_1.firstStep.config.TriggerConditionList.RemoveAt(num);
+				p1.firstStep.config.TriggerConditionList.RemoveAt(num);
 			}
 		}
 	}

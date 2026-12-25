@@ -24,9 +24,9 @@ public class EnchantmentResultUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Show(CharacterEquipInfo _1)
+	public void Show(CharacterEquipInfo p1)
 	{
-		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<InstanceBagItem>(_1.ScrollInstanceId);
+		InstanceBagItem instanceBagItem = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LiD<InstanceBagItem>(p1.ScrollInstanceId);
 		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = null;
 		if (instanceBagItem != null)
 		{
@@ -38,13 +38,13 @@ public class EnchantmentResultUICtrl : UIControllerBase
 		}
 	}
 
-	public void ShowNext(CharacterEquipInfo _1, BagItem _1)
+	public void ShowNext(CharacterEquipInfo p1, BagItem p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			muiStateCtrl.SetToUIStateExtra("Undo");
 		}
-		else if (ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1.m_itemId) == null)
+		else if (ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(p2.m_itemId) == null)
 		{
 			muiStateCtrl.SetToUIStateExtra("Undo");
 		}

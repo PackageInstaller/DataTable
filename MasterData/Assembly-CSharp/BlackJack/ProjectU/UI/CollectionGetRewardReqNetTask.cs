@@ -14,9 +14,9 @@ public class CollectionGetRewardReqNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public CollectionGetRewardReqNetTask(int _1)
+	public CollectionGetRewardReqNetTask(int p1)
 	{
-		m_collectionId = _1;
+		m_collectionId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -36,10 +36,10 @@ public class CollectionGetRewardReqNetTask : NetWorkTaskBase
 		m_playerContext.EventOnActivityCampReceiveCollectionReward -= OnActivityCampReceiveCollectionRewardAck;
 	}
 
-	private void OnActivityCampReceiveCollectionRewardAck(int _1, int _1, List<BagItem> _1)
+	private void OnActivityCampReceiveCollectionRewardAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		RewardList = _1;
+		Result = p1;
+		RewardList = p3;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

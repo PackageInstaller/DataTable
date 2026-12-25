@@ -11,6 +11,8 @@ public class BattleInitInfo
 
 	public List<PlayerTeamBattleFormationInfo> m_playerInitFormations = new List<PlayerTeamBattleFormationInfo>();
 
+	public List<BattleNpcInitInfo> m_defendNpcInfos = new List<BattleNpcInitInfo>();
+
 	public List<int> m_completedAchievementIds;
 
 	public List<int> m_gainedTreasureBoxIds;
@@ -57,44 +59,44 @@ public class BattleInitInfo
 
 	public Dictionary<int, int> m_charId2HpRemainValue = new Dictionary<int, int>();
 
-	public int _0024hYA(GameInitParamType _1)
+	public int _0024BzA(GameInitParamType p1)
 	{
 		int value = 0;
-		m_battleParamExts.TryGetValue(_1, out value);
+		m_battleParamExts.TryGetValue(p1, out value);
 		return value;
 	}
 
-	public void _0024HYA(Dictionary<int, int> _1, Dictionary<int, int> _1, Dictionary<int, int> _1, Dictionary<int, int> _1)
+	public void _0024czA(Dictionary<int, int> p1, Dictionary<int, int> p2, Dictionary<int, int> p3, Dictionary<int, int> p4)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_actorId2HpRemainPercent = new Dictionary<int, int>(_1);
+			m_actorId2HpRemainPercent = new Dictionary<int, int>(p1);
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
-			m_charId2HpRemainPercent = new Dictionary<int, int>(_1);
+			m_charId2HpRemainPercent = new Dictionary<int, int>(p2);
 		}
-		if (_1 != null)
+		if (p3 != null)
 		{
-			m_actorId2HpRemainValue = new Dictionary<int, int>(_1);
+			m_actorId2HpRemainValue = new Dictionary<int, int>(p3);
 		}
-		if (_1 != null)
+		if (p4 != null)
 		{
-			m_charId2HpRemainValue = new Dictionary<int, int>(_1);
+			m_charId2HpRemainValue = new Dictionary<int, int>(p4);
 		}
 	}
 
-	public bool _0024iYA(string _1, BufSrcType _1, int _1)
+	public bool _0024CzA(string p1, BufSrcType p2, int p3)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return false;
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p3) == null)
 		{
 			return false;
 		}
-		PlayerEnvironmentInfo playerEnvironmentInfo = m_playerEnvironmentInfos.Find((PlayerEnvironmentInfo playerEnvironmentInfo2) => playerEnvironmentInfo2.UserId == _1);
+		PlayerEnvironmentInfo playerEnvironmentInfo = m_playerEnvironmentInfos.Find((PlayerEnvironmentInfo playerEnvironmentInfo2) => playerEnvironmentInfo2.UserId == p1);
 		if (playerEnvironmentInfo == null)
 		{
 			playerEnvironmentInfo = new PlayerEnvironmentInfo();
@@ -102,8 +104,8 @@ public class BattleInitInfo
 		}
 		PlayerEnvironmentInfo.BuffInfo item = new PlayerEnvironmentInfo.BuffInfo
 		{
-			BuffId = _1,
-			SrcType = _1
+			BuffId = p3,
+			SrcType = p2
 		};
 		playerEnvironmentInfo.EnvBuffs.Add(item);
 		return true;

@@ -36,50 +36,50 @@ public class YiJianLuLevelGraphUICtrl : UIControllerBase
 		m_groups = new List<YiJianLuLevelNodeViewGroup>();
 	}
 
-	public void Init(YiJianLuLevelNodeManager _1)
+	public void Init(YiJianLuLevelNodeManager p1)
 	{
-		m_levelNodeManager = _1;
+		m_levelNodeManager = p1;
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[YiJianLuLevelGraphUICtrl] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[YiJianLuLevelGraphUICtrl] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[YiJianLuLevelGraphUICtrl] {_1}");
+			Debug.Log($"[YiJianLuLevelGraphUICtrl] {p1}");
 		}
 	}
 
 	public YiJianLuLevelNodeViewGroup CreateGroup()
 	{
 		YiJianLuLevelNodeViewGroup yiJianLuLevelNodeViewGroup = GameObjectUtility.AddControllerToGameObject<YiJianLuLevelNodeViewGroup>(GameObjectInstanteUtil.Instantiate(m_prefabNodeGroup, m_layout.transform));
-		yiJianLuLevelNodeViewGroup.Initlize("YiJianLuLevelNodeViewGroup", _1: true);
+		yiJianLuLevelNodeViewGroup.Initlize("YiJianLuLevelNodeViewGroup", p2: true);
 		m_groups.Add(yiJianLuLevelNodeViewGroup);
 		return yiJianLuLevelNodeViewGroup;
 	}
 
-	public void ShowGroups(int _1, bool _1)
+	public void ShowGroups(int p1, bool p2)
 	{
 		List<YiJianLuLevelNodeGroupVO> levelNodeGroupVOs = m_levelNodeManager.GetLevelNodeGroupVOs();
 		int num = levelNodeGroupVOs?.Count ?? 0;
 		for (int i = 0; i < num; i++)
 		{
-			YiJianLuLevelNodeGroupVO yiJianLuLevelNodeGroupVO = levelNodeGroupVOs.get_Item(i);
+			YiJianLuLevelNodeGroupVO p3 = levelNodeGroupVOs.get_Item(i);
 			YiJianLuLevelNodeViewGroup yiJianLuLevelNodeViewGroup = (m_groups.IsIndexValid(i) ? m_groups.get_Item(i) : CreateGroup());
 			yiJianLuLevelNodeViewGroup.name = $"{m_prefabName}_{i}";
-			yiJianLuLevelNodeViewGroup.SetActive(_1: true);
-			yiJianLuLevelNodeViewGroup.ShowNodeViews(yiJianLuLevelNodeGroupVO, m_levelNodeManager, _1, OnNodeViewClicked);
+			yiJianLuLevelNodeViewGroup.SetActive(p1: true);
+			yiJianLuLevelNodeViewGroup.ShowNodeViews(p3, m_levelNodeManager, p1, OnNodeViewClicked);
 		}
 		for (int j = num; j < m_groups.Count; j++)
 		{
-			m_groups.get_Item(j).SetActive(_1: false);
+			m_groups.get_Item(j).SetActive(p1: false);
 		}
-		if (_1)
+		if (p2)
 		{
-			ScrollToNodeViewGroupByLevelId(_1);
+			ScrollToNodeViewGroupByLevelId(p1);
 		}
 	}
 
@@ -91,11 +91,11 @@ public class YiJianLuLevelGraphUICtrl : UIControllerBase
 		}
 		foreach (YiJianLuLevelNodeViewGroup group in m_groups)
 		{
-			group.SetActive(_1: false);
+			group.SetActive(p1: false);
 		}
 	}
 
-	public void SelectOneNodeView(int _1, bool _1)
+	public void SelectOneNodeView(int p1, bool p2)
 	{
 		if (m_groups == null)
 		{
@@ -105,46 +105,46 @@ public class YiJianLuLevelGraphUICtrl : UIControllerBase
 		{
 			if (group.gameObject.activeSelf)
 			{
-				group.SelectOneNodeView(_1);
+				group.SelectOneNodeView(p1);
 			}
 		}
-		if (_1)
+		if (p2)
 		{
-			ScrollToNodeViewGroupByLevelId(_1);
+			ScrollToNodeViewGroupByLevelId(p1);
 		}
 	}
 
-	public bool ScrollToNodeViewGroupByLevelId(int _1)
+	public bool ScrollToNodeViewGroupByLevelId(int p1)
 	{
-		int num = m_levelNodeManager.FindGroupByLevelId(_1);
-		return ScrollToNodeViewGroupByGroup(num);
+		int p2 = m_levelNodeManager.FindGroupByLevelId(p1);
+		return ScrollToNodeViewGroupByGroup(p2);
 	}
 
-	public bool ScrollToNodeViewGroupByGroup(int _1)
+	public bool ScrollToNodeViewGroupByGroup(int p1)
 	{
-		if (_1 < 0)
+		if (p1 < 0)
 		{
 			return false;
 		}
 		foreach (YiJianLuLevelNodeViewGroup group in m_groups)
 		{
-			if (group.gameObject.activeSelf && group.GroupVO != null && group.GroupVO.Group == _1)
+			if (group.gameObject.activeSelf && group.GroupVO != null && group.GroupVO.Group == p1)
 			{
-				float num = 0f - (group.transform as RectTransform).anchoredPosition.y - 60f;
-				ScrollToTargetAnchoredPosY(num);
+				float p2 = 0f - (group.transform as RectTransform).anchoredPosition.y - 60f;
+				ScrollToTargetAnchoredPosY(p2);
 				return true;
 			}
 		}
 		return false;
 	}
 
-	public void ScrollToTargetAnchoredPosY(float _1)
+	public void ScrollToTargetAnchoredPosY(float p1)
 	{
 		RectTransform obj = m_layout.transform as RectTransform;
 		float y = obj.sizeDelta.y;
-		_1 = Mathf.Clamp(_1, 0f, y);
+		p1 = Mathf.Clamp(p1, 0f, y);
 		m_scrollRect.StopMovement();
-		obj.SetAnchoredPositionY(_1);
+		obj.SetAnchoredPositionY(p1);
 	}
 
 	public void ScrollToTop()
@@ -182,9 +182,9 @@ public class YiJianLuLevelGraphUICtrl : UIControllerBase
 		RefreshDebugInfo();
 	}
 
-	private void OnNodeViewClicked(UIControllerBase _1)
+	private void OnNodeViewClicked(UIControllerBase p1)
 	{
-		YiJianLuLevelNodeView obj = _1 as YiJianLuLevelNodeView;
+		YiJianLuLevelNodeView obj = p1 as YiJianLuLevelNodeView;
 		if (EventOnNodeViewClicked != null)
 		{
 			EventOnNodeViewClicked(obj);

@@ -112,15 +112,15 @@ public sealed class ProBanPickSimpleCharInfo : IMessage<ProBanPickSimpleCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProBanPickSimpleCharInfo(ProBanPickSimpleCharInfo _1)
+	public ProBanPickSimpleCharInfo(ProBanPickSimpleCharInfo p1)
 		: this()
 	{
-		CharType_ = _1.CharType_;
-		CharId_ = _1.CharId_;
-		Star_ = _1.Star_;
-		Level_ = _1.Level_;
-		CurrentSkin_ = _1.CurrentSkin_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharType_ = p1.CharType_;
+		CharId_ = p1.CharId_;
+		Star_ = p1.Star_;
+		Level_ = p1.Level_;
+		CurrentSkin_ = p1.CurrentSkin_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProBanPickSimpleCharInfo : IMessage<ProBanPickSimpleCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBanPickSimpleCharInfo);
+		return Equals(p1 as ProBanPickSimpleCharInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBanPickSimpleCharInfo _1)
+	public bool Equals(ProBanPickSimpleCharInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharType != _1.CharType)
+		if (CharType != p1.CharType)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (Star != _1.Star)
+		if (Star != p1.Star)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (CurrentSkin != _1.CurrentSkin)
+		if (CurrentSkin != p1.CurrentSkin)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProBanPickSimpleCharInfo : IMessage<ProBanPickSimpleCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharType);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CharId);
 		}
 		if (Star != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Star);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Star);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (CurrentSkin != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CurrentSkin);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CurrentSkin);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ProBanPickSimpleCharInfo : IMessage<ProBanPickSimpleCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBanPickSimpleCharInfo _1)
+	public void MergeFrom(ProBanPickSimpleCharInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharType != 0)
+			if (p1.CharType != 0)
 			{
-				CharType = _1.CharType;
+				CharType = p1.CharType;
 			}
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.Star != 0)
+			if (p1.Star != 0)
 			{
-				Star = _1.Star;
+				Star = p1.Star;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.CurrentSkin != 0)
+			if (p1.CurrentSkin != 0)
 			{
-				CurrentSkin = _1.CurrentSkin;
+				CurrentSkin = p1.CurrentSkin;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharType = _1.ReadInt32();
+				CharType = p1.ReadInt32();
 				break;
 			case 16u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 24u:
-				Star = _1.ReadInt32();
+				Star = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
-				CurrentSkin = _1.ReadInt32();
+				CurrentSkin = p1.ReadInt32();
 				break;
 			}
 		}

@@ -42,26 +42,26 @@ public class UnRealSea3DBLZCVoiceUIItemController : UIControllerBase
 		m_button.onClick.AddListener(OnItemClick);
 	}
 
-	public void UpdateInfo(int _1, int _1, ConfigDataUnrealSeaAnniversaryVoiceInfo _1)
+	public void UpdateInfo(int p1, int p2, ConfigDataUnrealSeaAnniversaryVoiceInfo p3)
 	{
-		m_voiceCnf = _1;
-		ConfigDataCharacterPerformanceInfo configDataCharacterPerformanceInfo = ((_1 == null) ? null : ConfigDataLoader.Instance.GetConfigDataCharacterPerformanceInfo(_1.PerformanceId));
+		m_voiceCnf = p3;
+		ConfigDataCharacterPerformanceInfo configDataCharacterPerformanceInfo = ((p3 == null) ? null : ConfigDataLoader.Instance.GetConfigDataCharacterPerformanceInfo(p3.PerformanceId));
 		if (configDataCharacterPerformanceInfo != null)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024ZzD(_1.ID);
-			m_numberText.text = UIUtility.GetChineseNumbers(_1 + 1);
+			bool flag = GameStaticVar.gamePlayer._0024BAe(p3.ID);
+			m_numberText.text = UIUtility.GetChineseNumbers(p2 + 1);
 			m_descStateCtrl.SetToUIStateExtra(flag ? "Normal" : "Lock");
 			m_nameText.text = configDataCharacterPerformanceInfo.Name;
 			m_contentText.text = configDataCharacterPerformanceInfo.Word;
 			m_unlockText.text = configDataCharacterPerformanceInfo.UnlockDesc;
-			bool flag2 = flag && !CharacterLifeRedMarkUtil.HaveReaded(configDataCharacterPerformanceInfo);
-			m_redMark.SetActiveSafely(flag2);
+			bool p4 = flag && !CharacterLifeRedMarkUtil.HaveReaded(configDataCharacterPerformanceInfo);
+			m_redMark.SetActiveSafely(p4);
 		}
 	}
 
 	private void OnItemClick()
 	{
-		m_redMark.SetActiveSafely(_1: false);
+		m_redMark.SetActiveSafely(p2: false);
 		if (EventOnVoiceItemClick != null)
 		{
 			EventOnVoiceItemClick(m_voiceCnf);

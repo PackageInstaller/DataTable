@@ -67,7 +67,7 @@ public class FaBaoJuHuaUIController : UIControllerBase
 		m_lingJiCtrls.Add(CreateLingJi(m_itemDummy4));
 		m_lingJiCtrls.Add(CreateLingJi(m_itemDummy5));
 		m_lingJiCtrls.Add(CreateLingJi(m_itemDummy6));
-		m_lingJiPrefab.SetActiveSafely(_1: false);
+		m_lingJiPrefab.SetActiveSafely(p2: false);
 		SetButtonClickListener("m_juHuaBtn", OnJuHuaBtnClick);
 	}
 
@@ -87,23 +87,23 @@ public class FaBaoJuHuaUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshView(FaBaoActor _1)
+	public void RefreshView(FaBaoActor p1)
 	{
-		m_faBaoActor = _1;
+		m_faBaoActor = p1;
 		UpdateData();
 		RefreshLingJi();
 		RefreshJuHuaBtn();
 	}
 
-	public void PlayLingJiActiveAnim(int _1, int _1)
+	public void PlayLingJiActiveAnim(int p1, int p2)
 	{
-		if (m_faBaoActor == null || _1 != m_faBaoActor._0024RNC())
+		if (m_faBaoActor == null || p1 != m_faBaoActor._0024qOC())
 		{
 			return;
 		}
 		for (int i = 0; i < m_lingJiCtrls.Count && i < m_lingJiDatas.Count; i++)
 		{
-			if (m_lingJiCtrls.get_Item(i).forgeCfg != null && m_lingJiCtrls.get_Item(i).forgeCfg.ID == _1)
+			if (m_lingJiCtrls.get_Item(i).forgeCfg != null && m_lingJiCtrls.get_Item(i).forgeCfg.ID == p2)
 			{
 				m_lingJiCtrls.get_Item(i).m_rootStateCtrl.SetToUIStateExtra("Active");
 				break;
@@ -125,46 +125,46 @@ public class FaBaoJuHuaUIController : UIControllerBase
 
 	private void RefreshJuHuaBtn()
 	{
-		bool flag = m_faBaoActor != null && m_faBaoActor._0024sNC() < m_fabaoMaxLevel;
-		bool flag2 = flag && m_faBaoActor._0024ARb();
+		bool flag = m_faBaoActor != null && m_faBaoActor._0024QOC() < m_fabaoMaxLevel;
+		bool flag2 = flag && m_faBaoActor._0024isb();
 		m_juHuaBtn.SetActiveSafely(flag);
-		m_lvCondGroup.SetActiveSafely(_1: false);
+		m_lvCondGroup.SetActiveSafely(p2: false);
 		if (!flag)
 		{
 			return;
 		}
-		m_juHuaBtnStateCtrl.SetToUIStateExtra(flag2 ? "Normal" : "Gray", false, false);
-		ConfigDataFaBaoLevelInfo faBaoLevelConfig = FaBaoUtility.GetFaBaoLevelConfig(m_faBaoActor._0024RNC(), m_faBaoActor._0024sNC());
+		m_juHuaBtnStateCtrl.SetToUIStateExtra(flag2 ? "Normal" : "Gray", p2: false, p3: false);
+		ConfigDataFaBaoLevelInfo faBaoLevelConfig = FaBaoUtility.GetFaBaoLevelConfig(m_faBaoActor._0024qOC(), m_faBaoActor._0024QOC());
 		if (faBaoLevelConfig != null)
 		{
-			int  = 0;
-			FaBaoCondInfo _2 = null;
-			if (!FaBaoUtility.IsFaBaoCondMatch(m_faBaoActor, faBaoLevelConfig.ForgeUnlockCondInfoList, FaBaoConditionType.FaBaoConditionType_PlayerLevel, out , out _2) && _2 != null)
+			int p = 0;
+			FaBaoCondInfo p2 = null;
+			if (!FaBaoUtility.IsFaBaoCondMatch(m_faBaoActor, faBaoLevelConfig.ForgeUnlockCondInfoList, FaBaoConditionType.FaBaoConditionType_PlayerLevel, out p, out p2) && p2 != null)
 			{
-				m_juHuaBtnStateCtrl.SetToUIStateExtra("Lock", false, false);
-				m_lvCondGroup.SetActiveSafely(_1: true);
-				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouTip3);
-				m_lvCondText.text = string.Format(format, _2.P1);
+				m_juHuaBtnStateCtrl.SetToUIStateExtra("Lock", p2: false, p3: false);
+				m_lvCondGroup.SetActiveSafely(p2: true);
+				string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_HuanShouTip3);
+				m_lvCondText.text = string.Format(format, p2.P1);
 			}
 		}
 	}
 
-	private void OnEventLingJiClick(FaBaoJuHuaLingJiUIController _1)
+	private void OnEventLingJiClick(FaBaoJuHuaLingJiUIController p1)
 	{
 		if (EventOnLingJiSlotClick != null)
 		{
-			EventOnLingJiSlotClick(m_faBaoActor, _1.forgeCfg);
+			EventOnLingJiSlotClick(m_faBaoActor, p1.forgeCfg);
 		}
 	}
 
-	private void OnJuHuaBtnClick(UIControllerBase _1)
+	private void OnJuHuaBtnClick(UIControllerBase p1)
 	{
-		ConfigDataFaBaoLevelInfo faBaoLevelConfig = FaBaoUtility.GetFaBaoLevelConfig(m_faBaoActor._0024RNC(), m_faBaoActor._0024sNC());
-		int _2 = 0;
-		FaBaoCondInfo _3 = null;
-		if (faBaoLevelConfig != null && !FaBaoUtility.IsFaBaoCondMatch(m_faBaoActor, faBaoLevelConfig.ForgeUnlockCondInfoList, FaBaoConditionType.FaBaoConditionType_PlayerLevel, out _2, out _3) && _3 != null)
+		ConfigDataFaBaoLevelInfo faBaoLevelConfig = FaBaoUtility.GetFaBaoLevelConfig(m_faBaoActor._0024qOC(), m_faBaoActor._0024QOC());
+		int p2 = 0;
+		FaBaoCondInfo p3 = null;
+		if (faBaoLevelConfig != null && !FaBaoUtility.IsFaBaoCondMatch(m_faBaoActor, faBaoLevelConfig.ForgeUnlockCondInfoList, FaBaoConditionType.FaBaoConditionType_PlayerLevel, out p2, out p3) && p3 != null)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouTip3), _3.P1));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_HuanShouTip3), p3.P1));
 		}
 		else if (EventOnJuHuaBtnClick != null)
 		{
@@ -172,9 +172,9 @@ public class FaBaoJuHuaUIController : UIControllerBase
 		}
 	}
 
-	private FaBaoJuHuaLingJiUIController CreateLingJi(GameObject _1)
+	private FaBaoJuHuaLingJiUIController CreateLingJi(GameObject p1)
 	{
-		FaBaoJuHuaLingJiUIController faBaoJuHuaLingJiUIController = GameObjectUtility.AddControllerToGameObject<FaBaoJuHuaLingJiUIController>(GameObjectInstanteUtil.Instantiate(m_lingJiPrefab, _1.transform));
+		FaBaoJuHuaLingJiUIController faBaoJuHuaLingJiUIController = GameObjectUtility.AddControllerToGameObject<FaBaoJuHuaLingJiUIController>(GameObjectInstanteUtil.Instantiate(m_lingJiPrefab, p1.transform));
 		faBaoJuHuaLingJiUIController.EventOnClick = (Action<FaBaoJuHuaLingJiUIController>)Delegate.Combine(faBaoJuHuaLingJiUIController.EventOnClick, new Action<FaBaoJuHuaLingJiUIController>(OnEventLingJiClick));
 		return faBaoJuHuaLingJiUIController;
 	}
@@ -187,8 +187,8 @@ public class FaBaoJuHuaUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = m_faBaoActor._0024RNC();
-		ConfigDataFaBaoLevelInfo faBaoLevelConfig = FaBaoUtility.GetFaBaoLevelConfig(num, m_faBaoActor._0024sNC());
+		int num = m_faBaoActor._0024qOC();
+		ConfigDataFaBaoLevelInfo faBaoLevelConfig = FaBaoUtility.GetFaBaoLevelConfig(num, m_faBaoActor._0024QOC());
 		if (faBaoLevelConfig != null)
 		{
 			for (int i = 0; i < faBaoLevelConfig.SlotInfos.Count; i++)
@@ -207,26 +207,26 @@ public class FaBaoJuHuaUIController : UIControllerBase
 		}
 	}
 
-	private int OnSweepItemSort(ConfigDataFaBaoForgeSlotInfo _1, ConfigDataFaBaoForgeSlotInfo _1)
+	private int OnSweepItemSort(ConfigDataFaBaoForgeSlotInfo p1, ConfigDataFaBaoForgeSlotInfo p2)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ActiveNeedItems.get_Item(0).ItemId);
-		ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ActiveNeedItems.get_Item(0).ItemId);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.ActiveNeedItems.get_Item(0).ItemId);
+		ConfigDataItemInfo configDataItemInfo2 = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2.ActiveNeedItems.get_Item(0).ItemId);
 		if (configDataItemInfo != null && configDataItemInfo2 != null && configDataItemInfo.RewardSortIndex != configDataItemInfo2.RewardSortIndex)
 		{
 			return configDataItemInfo2.RewardSortIndex - configDataItemInfo.RewardSortIndex;
 		}
-		return _1.ActiveNeedItems.get_Item(0).ItemId - _1.ActiveNeedItems.get_Item(0).ItemId;
+		return p1.ActiveNeedItems.get_Item(0).ItemId - p2.ActiveNeedItems.get_Item(0).ItemId;
 	}
 
-	private bool IsMaterialsOk(List<ItemInfo> _1)
+	private bool IsMaterialsOk(List<ItemInfo> p1)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return true;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			if (BagUtilty.GetItemNum(_1.get_Item(i).ItemId, _1.get_Item(i).ItemType) < _1.get_Item(i).Count)
+			if (BagUtilty.GetItemNum(p1.get_Item(i).ItemId, p1.get_Item(i).ItemType) < p1.get_Item(i).Count)
 			{
 				return false;
 			}
@@ -236,9 +236,9 @@ public class FaBaoJuHuaUIController : UIControllerBase
 
 	private bool IsShowJuHuaBtn()
 	{
-		if (m_faBaoActor != null && m_faBaoActor._0024sNC() < m_fabaoMaxLevel)
+		if (m_faBaoActor != null && m_faBaoActor._0024QOC() < m_fabaoMaxLevel)
 		{
-			return m_faBaoActor._0024ARb();
+			return m_faBaoActor._0024isb();
 		}
 		return false;
 	}

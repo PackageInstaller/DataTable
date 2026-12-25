@@ -4,62 +4,62 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class CloudGalleryDataContainerBase : ICloudGalleryDataContainerBase
 {
-	private CloudGalleryDataSectionBase _0024QRb;
+	private CloudGalleryDataSectionBase _0024nsb;
 
-	public virtual void _0024dED(CloudGalleryDataSectionBase _1)
+	public virtual void _0024fFD(CloudGalleryDataSectionBase p1)
 	{
-		_0024QRb = _1;
+		_0024nsb = p1;
 	}
 
-	public void _0024ewe(int _1)
+	public void _0024txe(int p1)
 	{
-		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024hSc(_1);
+		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024bTc(p1);
 		if (cloudGalleryEntryInfo == null)
 		{
-			cloudGalleryEntryInfo = new CloudGalleryEntryInfo(_1);
-			_0024QRb.m_entryInfoDict.Add(_1, cloudGalleryEntryInfo);
-			_0024QRb._0024uGd();
+			cloudGalleryEntryInfo = new CloudGalleryEntryInfo(p1);
+			_0024nsb.m_entryInfoDict.Add(p1, cloudGalleryEntryInfo);
+			_0024nsb._0024wHd();
 		}
 	}
 
-	public void _0024Ewe(int _1)
+	public void _0024Txe(int p1)
 	{
-		if (_0024hSc(_1) != null)
+		if (_0024bTc(p1) != null)
 		{
-			_0024QRb.m_entryInfoDict.Remove(_1);
-			_0024QRb._0024uGd();
+			_0024nsb.m_entryInfoDict.Remove(p1);
+			_0024nsb._0024wHd();
 		}
 	}
 
-	public void _0024fwe(int _1)
+	public void _0024uxe(int p1)
 	{
-		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024hSc(_1);
+		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024bTc(p1);
 		if (cloudGalleryEntryInfo != null)
 		{
 			cloudGalleryEntryInfo.DifficultyId = 0;
 			cloudGalleryEntryInfo.LevelInfoList.Clear();
-			_0024QRb._0024uGd();
+			_0024nsb._0024wHd();
 		}
 	}
 
-	public void _0024Fwe(int _1, int _1, List<CloudGalleryLevelInfo> _1)
+	public void _0024Uxe(int p1, int p2, List<CloudGalleryLevelInfo> p3)
 	{
-		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024hSc(_1);
+		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024bTc(p1);
 		if (cloudGalleryEntryInfo != null)
 		{
-			cloudGalleryEntryInfo.DifficultyId = _1;
+			cloudGalleryEntryInfo.DifficultyId = p2;
 			cloudGalleryEntryInfo.LevelInfoList.Clear();
-			if (_1 != null)
+			if (p3 != null)
 			{
-				cloudGalleryEntryInfo.LevelInfoList.AddRange(_1);
+				cloudGalleryEntryInfo.LevelInfoList.AddRange(p3);
 			}
-			_0024QRb._0024uGd();
+			_0024nsb._0024wHd();
 		}
 	}
 
-	public IEnumerable<CloudGalleryLevelInfo> _0024gwe(int _1)
+	public IEnumerable<CloudGalleryLevelInfo> _0024vxe(int p1)
 	{
-		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024hSc(_1);
+		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024bTc(p1);
 		if (cloudGalleryEntryInfo == null)
 		{
 			yield break;
@@ -70,44 +70,44 @@ public class CloudGalleryDataContainerBase : ICloudGalleryDataContainerBase
 		}
 	}
 
-	public CloudGalleryLevelInfo _0024Gwe(int _1, int _1)
+	public CloudGalleryLevelInfo _0024Vxe(int p1, int p2)
 	{
-		return _0024hSc(_1)?.LevelInfoList.Find((CloudGalleryLevelInfo cloudGalleryLevelInfo) => cloudGalleryLevelInfo.LevelId == _1);
+		return _0024bTc(p1)?.LevelInfoList.Find((CloudGalleryLevelInfo cloudGalleryLevelInfo) => cloudGalleryLevelInfo.LevelId == p2);
 	}
 
-	public void _0024hwe(int _1, CloudGalleryLevelInfo _1)
+	public void _0024wxe(int p1, CloudGalleryLevelInfo p2)
 	{
-		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024hSc(_1);
+		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024bTc(p1);
 		if (cloudGalleryEntryInfo != null)
 		{
-			CloudGalleryLevelInfo cloudGalleryLevelInfo = cloudGalleryEntryInfo.LevelInfoList.Find((CloudGalleryLevelInfo cloudGalleryLevelInfo2) => cloudGalleryLevelInfo2.LevelId == _1.LevelId);
+			CloudGalleryLevelInfo cloudGalleryLevelInfo = cloudGalleryEntryInfo.LevelInfoList.Find((CloudGalleryLevelInfo cloudGalleryLevelInfo2) => cloudGalleryLevelInfo2.LevelId == p2.LevelId);
 			if (cloudGalleryLevelInfo != null)
 			{
 				int index = cloudGalleryEntryInfo.LevelInfoList.IndexOf(cloudGalleryLevelInfo);
-				cloudGalleryEntryInfo.LevelInfoList.set_Item(index, _1);
-				_0024QRb._0024uGd();
+				cloudGalleryEntryInfo.LevelInfoList.set_Item(index, p2);
+				_0024nsb._0024wHd();
 			}
 		}
 	}
 
-	public void _0024Hwe(int _1, int _1)
+	public void _0024Wxe(int p1, int p2)
 	{
-		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024hSc(_1);
-		if (cloudGalleryEntryInfo != null && !cloudGalleryEntryInfo.CompletedDifficultyIdList.Contains(_1))
+		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024bTc(p1);
+		if (cloudGalleryEntryInfo != null && !cloudGalleryEntryInfo.CompletedDifficultyIdList.Contains(p2))
 		{
-			cloudGalleryEntryInfo.CompletedDifficultyIdList.Add(_1);
-			_0024QRb._0024uGd();
+			cloudGalleryEntryInfo.CompletedDifficultyIdList.Add(p2);
+			_0024nsb._0024wHd();
 		}
 	}
 
-	public int _0024iwe(int _1)
+	public int _0024xxe(int p1)
 	{
-		return _0024hSc(_1)?.DifficultyId ?? 0;
+		return _0024bTc(p1)?.DifficultyId ?? 0;
 	}
 
-	public IEnumerable<int> _0024Iwe(int _1)
+	public IEnumerable<int> _0024Xxe(int p1)
 	{
-		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024hSc(_1);
+		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024bTc(p1);
 		if (cloudGalleryEntryInfo == null)
 		{
 			yield break;
@@ -118,39 +118,39 @@ public class CloudGalleryDataContainerBase : ICloudGalleryDataContainerBase
 		}
 	}
 
-	public int _0024jwe(int _1)
+	public int _0024yxe(int p1)
 	{
-		return _0024hSc(_1)?.ClaimedTopScoreRewardId ?? 0;
+		return _0024bTc(p1)?.ClaimedTopScoreRewardId ?? 0;
 	}
 
-	public void _0024Jwe(int _1, int _1)
+	public void _0024Yxe(int p1, int p2)
 	{
-		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024hSc(_1);
+		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024bTc(p1);
 		if (cloudGalleryEntryInfo != null)
 		{
-			cloudGalleryEntryInfo.ClaimedTopScoreRewardId = _1;
-			_0024QRb._0024uGd();
+			cloudGalleryEntryInfo.ClaimedTopScoreRewardId = p2;
+			_0024nsb._0024wHd();
 		}
 	}
 
-	public int _0024kwe(int _1)
+	public int _0024zxe(int p1)
 	{
-		return _0024hSc(_1)?.TotalScore ?? 0;
+		return _0024bTc(p1)?.TotalScore ?? 0;
 	}
 
-	public void _0024Kwe(int _1, int _1)
+	public void _0024Zxe(int p1, int p2)
 	{
-		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024hSc(_1);
+		CloudGalleryEntryInfo cloudGalleryEntryInfo = _0024bTc(p1);
 		if (cloudGalleryEntryInfo != null)
 		{
-			cloudGalleryEntryInfo.TotalScore += _1;
-			_0024QRb._0024uGd();
+			cloudGalleryEntryInfo.TotalScore += p2;
+			_0024nsb._0024wHd();
 		}
 	}
 
-	protected CloudGalleryEntryInfo _0024hSc(int _1)
+	protected CloudGalleryEntryInfo _0024bTc(int p1)
 	{
-		_0024QRb.m_entryInfoDict.TryGetValue(_1, out var value);
+		_0024nsb.m_entryInfoDict.TryGetValue(p1, out var value);
 		return value;
 	}
 }

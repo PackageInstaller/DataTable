@@ -60,8 +60,8 @@ public abstract class LoginUITaskBase : UITaskBase
 
 	protected float m_timeoutDelayTime = 10f;
 
-	public LoginUITaskBase(string _1)
-		: base(_1)
+	public LoginUITaskBase(string p1)
+		: base(p1)
 	{
 		m_loginTaskState = LoginState.None;
 	}
@@ -95,7 +95,7 @@ public abstract class LoginUITaskBase : UITaskBase
 			}
 			else
 			{
-				OnSDKInitEnd(true, false);
+				OnSDKInitEnd(p1: true);
 			}
 		}
 		else
@@ -117,19 +117,19 @@ public abstract class LoginUITaskBase : UITaskBase
 	protected virtual void StartInitSDK()
 	{
 		m_loginTaskState = LoginState.StartSDKInit;
-		EnableUIInput(_1: false);
+		EnableUIInput(p1: false);
 	}
 
-	protected virtual void OnSDKInitEnd(bool _1, bool _1 = false)
+	protected virtual void OnSDKInitEnd(bool p1, bool p2 = false)
 	{
 		m_loginTaskState = LoginState.SDKInitEnd;
-		EnableUIInput(_1: true);
-		if (_1)
+		EnableUIInput(p1: true);
+		if (p1)
 		{
 			s_sdkInitEnd = true;
-			if (_1)
+			if (p2)
 			{
-				m_corutineHelper.StartCorutine(DownloadGameServerLoginAnnouncementBeforeSDKLogin(_1: true, OnDownloadGameServerLoginAnnouncementEndBeforeSDKLogin));
+				m_corutineHelper.StartCorutine(DownloadGameServerLoginAnnouncementBeforeSDKLogin(p1: true, OnDownloadGameServerLoginAnnouncementEndBeforeSDKLogin));
 			}
 			else if (!s_sdkLogined)
 			{
@@ -137,20 +137,20 @@ public abstract class LoginUITaskBase : UITaskBase
 			}
 			else
 			{
-				OnSDKLoginEnd(_1: true);
+				OnSDKLoginEnd(p1: true);
 			}
 		}
 	}
 
 	protected virtual void MakeSDKLoginOut()
 	{
-		EnableUIInput(_1: false);
+		EnableUIInput(p1: false);
 	}
 
-	protected virtual void OnSDKLoginOut(bool _1)
+	protected virtual void OnSDKLoginOut(bool p1)
 	{
-		EnableUIInput(_1: true);
-		if (_1)
+		EnableUIInput(p1: true);
+		if (p1)
 		{
 			s_sdkLogined = false;
 			if (!s_sdkInitEnd)
@@ -159,14 +159,14 @@ public abstract class LoginUITaskBase : UITaskBase
 			}
 			else
 			{
-				OnSDKInitEnd(true, false);
+				OnSDKInitEnd(p1: true);
 			}
 		}
 	}
 
-	protected virtual IEnumerator DownloadGameServerLoginAnnouncementBeforeSDKLogin(bool _1, Action<bool, bool> _1)
+	protected virtual IEnumerator DownloadGameServerLoginAnnouncementBeforeSDKLogin(bool p1, Action<bool, bool> p2)
 	{
-		EnableUIInput(_1: false);
+		EnableUIInput(p1: false);
 		if (!IsSDKLogin())
 		{
 			yield break;
@@ -174,12 +174,12 @@ public abstract class LoginUITaskBase : UITaskBase
 		throw new NotImplementedException();
 	}
 
-	protected virtual void OnDownloadGameServerLoginAnnouncementEndBeforeSDKLogin(bool _1, bool _1)
+	protected virtual void OnDownloadGameServerLoginAnnouncementEndBeforeSDKLogin(bool p1, bool p2)
 	{
-		EnableUIInput(_1: true);
+		EnableUIInput(p1: true);
 		ShowGameServerLoginAnnouncementUI(() =>
 		{
-			if (_1)
+			if (p1)
 			{
 				if (!s_sdkLogined)
 				{
@@ -187,7 +187,7 @@ public abstract class LoginUITaskBase : UITaskBase
 				}
 				else
 				{
-					OnSDKLoginEnd(_1: true);
+					OnSDKLoginEnd(p1: true);
 				}
 			}
 			else
@@ -200,14 +200,14 @@ public abstract class LoginUITaskBase : UITaskBase
 	protected virtual void StartSDKLogin()
 	{
 		m_loginTaskState = LoginState.StartSDKLogin;
-		EnableUIInput(_1: false);
+		EnableUIInput(p1: false);
 	}
 
-	protected virtual void OnSDKLoginEnd(bool _1)
+	protected virtual void OnSDKLoginEnd(bool p1)
 	{
 		m_loginTaskState = LoginState.SDKLoginEnd;
-		EnableUIInput(_1: true);
-		if (_1)
+		EnableUIInput(p1: true);
+		if (p1)
 		{
 			s_sdkLogined = true;
 			s_sdkLoginTime = DateTime.Now;
@@ -248,7 +248,7 @@ public abstract class LoginUITaskBase : UITaskBase
 		return false;
 	}
 
-	protected virtual void GetPreCachedGameUserId(Action _1)
+	protected virtual void GetPreCachedGameUserId(Action p1)
 	{
 		throw new NotImplementedException();
 	}
@@ -263,16 +263,16 @@ public abstract class LoginUITaskBase : UITaskBase
 		m_corutineHelper.StartCorutine(DownloadServerList(OnDownloadServerListEnd));
 	}
 
-	protected virtual IEnumerator DownloadServerList(Action<bool> _1)
+	protected virtual IEnumerator DownloadServerList(Action<bool> p1)
 	{
-		EnableUIInput(_1: false);
+		EnableUIInput(p1: false);
 		throw new NotImplementedException();
 	}
 
-	protected virtual void OnDownloadServerListEnd(bool _1)
+	protected virtual void OnDownloadServerListEnd(bool p1)
 	{
-		EnableUIInput(_1: true);
-		if (_1)
+		EnableUIInput(p1: true);
+		if (p1)
 		{
 			ShowServerListUI();
 		}
@@ -282,14 +282,14 @@ public abstract class LoginUITaskBase : UITaskBase
 	{
 	}
 
-	protected virtual void OnGameServerConfirmed(string _1)
+	protected virtual void OnGameServerConfirmed(string p1)
 	{
-		Debug.Log($"LoginUITask::OnGameServerConfirmed 服务器选择确认: ServerId-{_1}");
-		InitServerCtxByServerId(_1);
+		Debug.Log($"LoginUITask::OnGameServerConfirmed 服务器选择确认: ServerId-{p1}");
+		InitServerCtxByServerId(p1);
 		LaunchEnterGameUI();
 	}
 
-	protected virtual void InitServerCtxByServerId(string _1)
+	protected virtual void InitServerCtxByServerId(string p1)
 	{
 		throw new NotImplementedException();
 	}
@@ -324,12 +324,12 @@ public abstract class LoginUITaskBase : UITaskBase
 		LaunchEnterGameUI();
 	}
 
-	protected virtual bool LoadLastLoginWithUIInputInfo(out string _1, out string _1, out int _1)
+	protected virtual bool LoadLastLoginWithUIInputInfo(out string p1, out string p2, out int p3)
 	{
 		throw new NotImplementedException();
 	}
 
-	protected virtual IEnumerator DownloadGameServerLoginAnnouncement(Action<bool> _1)
+	protected virtual IEnumerator DownloadGameServerLoginAnnouncement(Action<bool> p1)
 	{
 		if (!IsSDKLogin())
 		{
@@ -338,16 +338,16 @@ public abstract class LoginUITaskBase : UITaskBase
 		throw new NotImplementedException();
 	}
 
-	protected virtual void OnDownloadGameServerLoginAnnouncementEnd(bool _1)
+	protected virtual void OnDownloadGameServerLoginAnnouncementEnd(bool p1)
 	{
-		EnableUIInput(_1: true);
-		if (_1)
+		EnableUIInput(p1: true);
+		if (p1)
 		{
 			ShowGameServerLoginAnnouncementUI();
 		}
 	}
 
-	protected virtual void ShowGameServerLoginAnnouncementUI(Action _1 = null)
+	protected virtual void ShowGameServerLoginAnnouncementUI(Action p1 = null)
 	{
 		throw new NotImplementedException();
 	}
@@ -359,23 +359,23 @@ public abstract class LoginUITaskBase : UITaskBase
 
 	protected virtual void OnEnterGameConfirmed()
 	{
-		EnableUIInput(_1: false);
+		EnableUIInput(p1: false);
 		m_corutineHelper.StartCorutine(StartLoginAgentLogin(LoginAgentLoginEnd));
 	}
 
-	protected virtual IEnumerator StartLoginAgentLogin(Action<int, string, string> _1)
+	protected virtual IEnumerator StartLoginAgentLogin(Action<int, string, string> p1)
 	{
 		m_loginTaskState = LoginState.StartLoginAgentLogin;
 		throw new NotImplementedException();
 	}
 
-	protected virtual void LoginAgentLoginEnd(int _1, string _1, string _1)
+	protected virtual void LoginAgentLoginEnd(int p1, string p2, string p3)
 	{
 		m_loginTaskState = LoginState.LoginAgentLoginEnd;
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			m_authtoken = _1;
-			m_gameUserId = _1;
+			m_authtoken = p3;
+			m_gameUserId = p2;
 			StartAuthLogin();
 		}
 		else
@@ -463,10 +463,10 @@ public abstract class LoginUITaskBase : UITaskBase
 		throw new NotImplementedException();
 	}
 
-	protected void StartWaitingMsgAck(float _1)
+	protected void StartWaitingMsgAck(float p1)
 	{
 		m_isWaitingForMsgAck = true;
-		m_timeOutTime = Timer.m_currTime.AddSeconds(_1);
+		m_timeOutTime = Timer.m_currTime.AddSeconds(p1);
 	}
 
 	protected void StopWaitingMsgAck()
@@ -477,9 +477,9 @@ public abstract class LoginUITaskBase : UITaskBase
 	protected void ClearGameServerLoginState()
 	{
 		Debug.Log("LoginUITaskBase::ClearGameServerLoginState");
-		EnableUIInput(_1: true);
+		EnableUIInput(p1: true);
 		m_loginTaskState = LoginState.ReadyForEnterGame;
-		GameManager.Instance.Clear4Return2Login(_1: false);
+		GameManager.Instance.Clear4Return2Login(p1: false);
 		m_authtoken = null;
 		m_gameUserId = null;
 		m_lastSessionToken = null;
@@ -513,9 +513,9 @@ public abstract class LoginUITaskBase : UITaskBase
 		throw new NotImplementedException();
 	}
 
-	protected virtual bool OnLoginByAuthTokenAck(int _1, string _1, bool _1)
+	protected virtual bool OnLoginByAuthTokenAck(int p1, string p2, bool p3)
 	{
-		Debug.Log($"LoginUITask::OnLoginByAuthTokenAck ret {_1} sessionToken {_1}");
+		Debug.Log($"LoginUITask::OnLoginByAuthTokenAck ret {p1} sessionToken {p2}");
 		if (m_loginTaskState != LoginState.StartAuthLogin)
 		{
 			Debug.LogError($"LoginUITask::OnLoginByAuthTokenAck state error");
@@ -524,12 +524,12 @@ public abstract class LoginUITaskBase : UITaskBase
 		}
 		StopWaitingMsgAck();
 		m_loginTaskState = LoginState.AuthLoginEnd;
-		if (_1 != 0)
+		if (p1 != 0)
 		{
 			ClearGameServerLoginState();
 			return false;
 		}
-		if (_1)
+		if (p3)
 		{
 			m_loginTaskState = LoginState.RedirectWaitDisconnect;
 			GameManager.Instance.PlayerContext.Disconnect();
@@ -539,9 +539,9 @@ public abstract class LoginUITaskBase : UITaskBase
 		return true;
 	}
 
-	protected virtual bool OnLoginBySessionTokenAck(int _1)
+	protected virtual bool OnLoginBySessionTokenAck(int p1)
 	{
-		Debug.Log($"LoginUITask::OnLoginBySessionTokenAck: ret {_1} ");
+		Debug.Log($"LoginUITask::OnLoginBySessionTokenAck: ret {p1} ");
 		if (m_loginTaskState != LoginState.StartSessionLogin)
 		{
 			Debug.LogError("LoginUITask::OnLoginBySessionTokenAck state error");
@@ -549,20 +549,20 @@ public abstract class LoginUITaskBase : UITaskBase
 		}
 		StopWaitingMsgAck();
 		m_loginTaskState = LoginState.SessionLoginEnd;
-		if (_1 != 0)
+		if (p1 != 0)
 		{
 			ClearGameServerLoginState();
 			ShowEnterGameUI();
-			Debug.LogError($"LoginUITask::OnLoginBySessionTokenAck fail ret={_1}");
+			Debug.LogError($"LoginUITask::OnLoginBySessionTokenAck fail ret={p1}");
 			return false;
 		}
 		StartPlayerInfoInitReq();
 		return true;
 	}
 
-	protected virtual void OnConfigDataMd5InfoNtf(string _1, string _1, string _1)
+	protected virtual void OnConfigDataMd5InfoNtf(string p1, string p2, string p3)
 	{
-		Debug.LogError($"{_1} MD5 Not Match!Local MD5 {_1}, Server MD5 {_1}");
+		Debug.LogError($"{p1} MD5 Not Match!Local MD5 {p2}, Server MD5 {p3}");
 	}
 
 	protected virtual void OnPlayerInfoInitEnd()

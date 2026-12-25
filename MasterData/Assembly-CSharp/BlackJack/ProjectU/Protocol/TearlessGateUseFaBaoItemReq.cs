@@ -61,12 +61,12 @@ public sealed class TearlessGateUseFaBaoItemReq : IMessage<TearlessGateUseFaBaoI
 	}
 
 	[DebuggerNonUserCode]
-	public TearlessGateUseFaBaoItemReq(TearlessGateUseFaBaoItemReq _1)
+	public TearlessGateUseFaBaoItemReq(TearlessGateUseFaBaoItemReq p1)
 		: this()
 	{
-		FaBaoId_ = _1.FaBaoId_;
-		Pos_ = ((_1.Pos_ != null) ? _1.Pos_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		FaBaoId_ = p1.FaBaoId_;
+		Pos_ = ((p1.Pos_ != null) ? p1.Pos_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class TearlessGateUseFaBaoItemReq : IMessage<TearlessGateUseFaBaoI
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TearlessGateUseFaBaoItemReq);
+		return Equals(p1 as TearlessGateUseFaBaoItemReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TearlessGateUseFaBaoItemReq _1)
+	public bool Equals(TearlessGateUseFaBaoItemReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (FaBaoId != _1.FaBaoId)
+		if (FaBaoId != p1.FaBaoId)
 		{
 			return false;
 		}
-		if (!object.Equals(Pos, _1.Pos))
+		if (!object.Equals(Pos, p1.Pos))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class TearlessGateUseFaBaoItemReq : IMessage<TearlessGateUseFaBaoI
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (FaBaoId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(FaBaoId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(FaBaoId);
 		}
 		if (Pos_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(Pos);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(Pos);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,47 +167,47 @@ public sealed class TearlessGateUseFaBaoItemReq : IMessage<TearlessGateUseFaBaoI
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TearlessGateUseFaBaoItemReq _1)
+	public void MergeFrom(TearlessGateUseFaBaoItemReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.FaBaoId != 0)
+		if (p1.FaBaoId != 0)
 		{
-			FaBaoId = _1.FaBaoId;
+			FaBaoId = p1.FaBaoId;
 		}
-		if (_1.Pos_ != null)
+		if (p1.Pos_ != null)
 		{
 			if (Pos_ == null)
 			{
 				Pos_ = new ProGrid2D();
 			}
-			Pos.MergeFrom(_1.Pos);
+			Pos.MergeFrom(p1.Pos);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				FaBaoId = _1.ReadInt32();
+				FaBaoId = p1.ReadInt32();
 				break;
 			case 18u:
 				if (Pos_ == null)
 				{
 					Pos_ = new ProGrid2D();
 				}
-				_1.ReadMessage(Pos_);
+				p1.ReadMessage(Pos_);
 				break;
 			}
 		}

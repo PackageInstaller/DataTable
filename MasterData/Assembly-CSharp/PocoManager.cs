@@ -96,44 +96,41 @@ public class PocoManager : MonoBehaviour
 		vr_support.ClearCommands();
 	}
 
-	private static void server_ClientConnected(object _1, TcpClientConnectedEventArgs _1)
+	private static void server_ClientConnected(object p1, TcpClientConnectedEventArgs p2)
 	{
-		UnityEngine.Debug.Log($"TCP client {_1.TcpClient.Client.RemoteEndPoint.ToString()} has connected.");
+		UnityEngine.Debug.Log($"TCP client {p2.TcpClient.Client.RemoteEndPoint.ToString()} has connected.");
 	}
 
-	private static void server_ClientDisconnected(object _1, TcpClientDisconnectedEventArgs _1)
+	private static void server_ClientDisconnected(object p1, TcpClientDisconnectedEventArgs p2)
 	{
-		UnityEngine.Debug.Log($"TCP client {_1.TcpClient.Client.RemoteEndPoint.ToString()} has disconnected.");
+		UnityEngine.Debug.Log($"TCP client {p2.TcpClient.Client.RemoteEndPoint.ToString()} has disconnected.");
 	}
 
-	private void server_Received(object _1, TcpDatagramReceivedEventArgs<byte[]> _1)
+	private void server_Received(object p1, TcpDatagramReceivedEventArgs<byte[]> p2)
 	{
-		UnityEngine.Debug.Log($"Client : {_1.Client.TcpClient.Client.RemoteEndPoint.ToString()} --> {_1.Datagram.Length}");
-		TcpClientState internalClient = _1.Client;
-		string text = internalClient.TcpClient.Client.RemoteEndPoint.ToString();
-		inbox.AddOrUpdate(text, internalClient, delegate
-		{
-			return internalClient;
-		});
+		UnityEngine.Debug.Log($"Client : {p2.Client.TcpClient.Client.RemoteEndPoint.ToString()} --> {p2.Datagram.Length}");
+		TcpClientState internalClient = p2.Client;
+		string p3 = internalClient.TcpClient.Client.RemoteEndPoint.ToString();
+		inbox.AddOrUpdate(p3, internalClient, (string text, TcpClientState tcpClientState) => internalClient);
 	}
 
 	[RPC]
-	private object Dump(List<object> _1)
+	private object Dump(List<object> p1)
 	{
-		bool flag = true;
-		if (_1.Count > 0)
+		bool p2 = true;
+		if (p1.Count > 0)
 		{
-			flag = (bool)_1.get_Item(0);
+			p2 = (bool)p1.get_Item(0);
 		}
 		Stopwatch stopwatch = new Stopwatch();
 		stopwatch.Start();
-		Dictionary<string, object> result = dumper.dumpHierarchy(flag);
+		Dictionary<string, object> result = dumper.dumpHierarchy(p2);
 		debugProfilingData.set_Item("dump", stopwatch.ElapsedMilliseconds);
 		return result;
 	}
 
 	[RPC]
-	private object Screenshot(List<object> _1)
+	private object Screenshot(List<object> p1)
 	{
 		Stopwatch stopwatch = new Stopwatch();
 		stopwatch.Start();
@@ -146,7 +143,7 @@ public class PocoManager : MonoBehaviour
 	}
 
 	[RPC]
-	private object GetScreenSize(List<object> _1)
+	private object GetScreenSize(List<object> p1)
 	{
 		return new float[2]
 		{
@@ -162,41 +159,41 @@ public class PocoManager : MonoBehaviour
 	}
 
 	[RPC]
-	private object GetDebugProfilingData(List<object> _1)
+	private object GetDebugProfilingData(List<object> p1)
 	{
 		return debugProfilingData;
 	}
 
 	[RPC]
-	private object SetText(List<object> _1)
+	private object SetText(List<object> p1)
 	{
-		int num = Convert.ToInt32(_1.get_Item(0));
-		string text = _1.get_Item(1) as string;
+		int num = Convert.ToInt32(p1.get_Item(0));
+		string p2 = p1.get_Item(1) as string;
 		GameObject[] array = UnityEngine.Object.FindObjectsOfType<GameObject>();
 		foreach (GameObject gameObject in array)
 		{
 			if (gameObject.GetInstanceID() == num)
 			{
-				return UnityNode.SetText(gameObject, text);
+				return UnityNode.SetText(gameObject, p2);
 			}
 		}
 		return false;
 	}
 
 	[RPC]
-	private object SendMessage(List<object> _1)
+	private object SendMessage(List<object> p1)
 	{
 		if (MessageReceived == null)
 		{
 			return false;
 		}
-		string obj = _1.get_Item(0) as string;
+		string obj = p1.get_Item(0) as string;
 		MessageReceived(obj);
 		return true;
 	}
 
 	[RPC]
-	private object GetSDKVersion(List<object> _1)
+	private object GetSDKVersion(List<object> p1)
 	{
 		return 6;
 	}
@@ -205,21 +202,21 @@ public class PocoManager : MonoBehaviour
 	{
 		foreach (TcpClientState client in inbox.Values)
 		{
-			client.Prot.swap_msgs().ForEach((string text2) =>
+			client.Prot.swap_msgs().ForEach((string p1) =>
 			{
 				Stopwatch stopwatch = new Stopwatch();
 				stopwatch.Start();
 				long elapsedMilliseconds = stopwatch.ElapsedMilliseconds;
-				string text = rpc.HandleMessage(text2);
+				string p2 = rpc.HandleMessage(p1);
 				long elapsedMilliseconds2 = stopwatch.ElapsedMilliseconds;
-				byte[] array = prot.pack(text);
+				byte[] p3 = prot.pack(p2);
 				long elapsedMilliseconds3 = stopwatch.ElapsedMilliseconds;
-				server.Send(client.TcpClient, array);
+				server.Send(client.TcpClient, p3);
 				_ = stopwatch.ElapsedMilliseconds;
 				debugProfilingData.set_Item("handleRpcRequest", elapsedMilliseconds2 - elapsedMilliseconds);
 				debugProfilingData.set_Item("packRpcResponse", elapsedMilliseconds3 - elapsedMilliseconds2);
-				string text3 = client.TcpClient.Client.RemoteEndPoint.ToString();
-				inbox.TryRemove(text3, out var _);
+				string p4 = client.TcpClient.Client.RemoteEndPoint.ToString();
+				inbox.TryRemove(p4, out var _);
 			});
 		}
 		vr_support.PeekCommand();

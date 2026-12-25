@@ -5,39 +5,39 @@ namespace BlackJack.ProjectU.CommonDefine.CommonDefine;
 
 public interface ICookingHomeBuilding : IHomeBuilding
 {
-	bool IsFoodUnlock(int _1);
+	bool IsFoodUnlock(int p1);
 
-	bool IsDeliciousFoodUnlock(int _1);
+	bool IsDeliciousFoodUnlock(int p1);
 
-	bool CanAutoCookFood(int _1);
+	bool CanAutoCookFood(int p1);
 
-	bool CanAutoCookDeliciousFood(int _1);
+	bool CanAutoCookDeliciousFood(int p1);
 
-	int GetFoodKnackCount(int _1);
+	int GetFoodKnackCount(int p1);
 
 	IEnumerable<int> GetAllUnlockFoodIds();
 
-	int GetEnergyByChangeKnackVal(int _1, int _1);
+	int GetEnergyByChangeKnackVal(int p1, int p2);
 
-	void AddUnlockSeasoning(HomeCookingSeasoningType _1);
+	void AddUnlockSeasoning(HomeCookingSeasoningType p1);
 
 	IEnumerable<HomeCookingSeasoningType> GetAllUnlockSeasoning();
 
-	bool IsSeasoningsUnlocked(List<HomeCookingSeasoningType> _1);
+	bool IsSeasoningsUnlocked(List<HomeCookingSeasoningType> p1);
 
-	void AddUnlockFood(int _1);
+	void AddUnlockFood(int p1);
 
-	int GetResultFoodIdByMaterialFoodIdAndSeasonings(int _1, List<HomeCookingSeasoningType> _1 = null);
+	int GetResultFoodIdByMaterialFoodIdAndSeasonings(int p1, List<HomeCookingSeasoningType> p2 = null);
 
-	bool IsPreciousUnlockedDelicious(int _1);
+	bool IsPreciousUnlockedDelicious(int p1);
 
-	void SetUnlockedDeliciousStatus(int _1, bool _1);
+	void SetUnlockedDeliciousStatus(int p1, bool p2);
 
 	int GetDailyCookingDeliciousCount();
 
-	bool CanCookDeliciousFood(int _1 = 1);
+	bool CanCookDeliciousFood(int p1 = 1);
 
-	IEnumerable<HomeCookingSeasoningType> GetCorrectSelectSeasonings(int _1);
+	IEnumerable<HomeCookingSeasoningType> GetCorrectSelectSeasonings(int p1);
 
-	bool IsFoodSeasoningsAllCorrectSelect(int _1);
+	bool IsFoodSeasoningsAllCorrectSelect(int p1);
 }

@@ -180,19 +180,19 @@ public sealed class ConfigDataBattleGridTypeInfo : IMessage<ConfigDataBattleGrid
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleGridTypeInfo(ConfigDataBattleGridTypeInfo _1)
+	public ConfigDataBattleGridTypeInfo(ConfigDataBattleGridTypeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GridType_ = _1.GridType_;
-		Name_ = _1.Name_;
-		FlyCost_ = _1.FlyCost_;
-		WalkCost_ = _1.WalkCost_;
-		QingKungCost_ = _1.QingKungCost_;
-		JumpCost_ = _1.JumpCost_;
-		FlyJumpCost_ = _1.FlyJumpCost_;
-		GridStayFlags_ = _1.GridStayFlags_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GridType_ = p1.GridType_;
+		Name_ = p1.Name_;
+		FlyCost_ = p1.FlyCost_;
+		WalkCost_ = p1.WalkCost_;
+		QingKungCost_ = p1.QingKungCost_;
+		JumpCost_ = p1.JumpCost_;
+		FlyJumpCost_ = p1.FlyJumpCost_;
+		GridStayFlags_ = p1.GridStayFlags_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,59 +202,59 @@ public sealed class ConfigDataBattleGridTypeInfo : IMessage<ConfigDataBattleGrid
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleGridTypeInfo);
+		return Equals(p1 as ConfigDataBattleGridTypeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleGridTypeInfo _1)
+	public bool Equals(ConfigDataBattleGridTypeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GridType != _1.GridType)
+		if (GridType != p1.GridType)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (FlyCost != _1.FlyCost)
+		if (FlyCost != p1.FlyCost)
 		{
 			return false;
 		}
-		if (WalkCost != _1.WalkCost)
+		if (WalkCost != p1.WalkCost)
 		{
 			return false;
 		}
-		if (QingKungCost != _1.QingKungCost)
+		if (QingKungCost != p1.QingKungCost)
 		{
 			return false;
 		}
-		if (JumpCost != _1.JumpCost)
+		if (JumpCost != p1.JumpCost)
 		{
 			return false;
 		}
-		if (FlyJumpCost != _1.FlyJumpCost)
+		if (FlyJumpCost != p1.FlyJumpCost)
 		{
 			return false;
 		}
-		if (GridStayFlags != _1.GridStayFlags)
+		if (GridStayFlags != p1.GridStayFlags)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -311,56 +311,56 @@ public sealed class ConfigDataBattleGridTypeInfo : IMessage<ConfigDataBattleGrid
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GridType != GridType.GridType_Invalid)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)GridType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)GridType);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Name);
+			p1.WriteRawTag(34);
+			p1.WriteString(Name);
 		}
 		if (FlyCost != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(FlyCost);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(FlyCost);
 		}
 		if (WalkCost != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(WalkCost);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(WalkCost);
 		}
 		if (QingKungCost != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(QingKungCost);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(QingKungCost);
 		}
 		if (JumpCost != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(JumpCost);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(JumpCost);
 		}
 		if (FlyJumpCost != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(FlyJumpCost);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(FlyJumpCost);
 		}
 		if (GridStayFlags != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(GridStayFlags);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(GridStayFlags);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -412,87 +412,87 @@ public sealed class ConfigDataBattleGridTypeInfo : IMessage<ConfigDataBattleGrid
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleGridTypeInfo _1)
+	public void MergeFrom(ConfigDataBattleGridTypeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.GridType != GridType.GridType_Invalid)
+			if (p1.GridType != GridType.GridType_Invalid)
 			{
-				GridType = _1.GridType;
+				GridType = p1.GridType;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			if (_1.FlyCost != 0)
+			if (p1.FlyCost != 0)
 			{
-				FlyCost = _1.FlyCost;
+				FlyCost = p1.FlyCost;
 			}
-			if (_1.WalkCost != 0)
+			if (p1.WalkCost != 0)
 			{
-				WalkCost = _1.WalkCost;
+				WalkCost = p1.WalkCost;
 			}
-			if (_1.QingKungCost != 0)
+			if (p1.QingKungCost != 0)
 			{
-				QingKungCost = _1.QingKungCost;
+				QingKungCost = p1.QingKungCost;
 			}
-			if (_1.JumpCost != 0)
+			if (p1.JumpCost != 0)
 			{
-				JumpCost = _1.JumpCost;
+				JumpCost = p1.JumpCost;
 			}
-			if (_1.FlyJumpCost != 0)
+			if (p1.FlyJumpCost != 0)
 			{
-				FlyJumpCost = _1.FlyJumpCost;
+				FlyJumpCost = p1.FlyJumpCost;
 			}
-			if (_1.GridStayFlags != 0)
+			if (p1.GridStayFlags != 0)
 			{
-				GridStayFlags = _1.GridStayFlags;
+				GridStayFlags = p1.GridStayFlags;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GridType_ = (GridType)_1.ReadEnum();
+				GridType_ = (GridType)p1.ReadEnum();
 				break;
 			case 34u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				FlyCost = _1.ReadInt32();
+				FlyCost = p1.ReadInt32();
 				break;
 			case 48u:
-				WalkCost = _1.ReadInt32();
+				WalkCost = p1.ReadInt32();
 				break;
 			case 56u:
-				QingKungCost = _1.ReadInt32();
+				QingKungCost = p1.ReadInt32();
 				break;
 			case 64u:
-				JumpCost = _1.ReadInt32();
+				JumpCost = p1.ReadInt32();
 				break;
 			case 72u:
-				FlyJumpCost = _1.ReadInt32();
+				FlyJumpCost = p1.ReadInt32();
 				break;
 			case 80u:
-				GridStayFlags = _1.ReadInt32();
+				GridStayFlags = p1.ReadInt32();
 				break;
 			}
 		}

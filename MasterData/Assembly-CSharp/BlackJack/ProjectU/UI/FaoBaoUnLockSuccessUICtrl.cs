@@ -26,17 +26,17 @@ public class FaoBaoUnLockSuccessUICtrl : UIControllerBase
 	[AutoBind("./Detail/Text4", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_text4;
 
-	public void UpdatePanel(int _1, Action _1)
+	public void UpdatePanel(int p1, Action p2)
 	{
 		LockUITask.ShowLockUI(LockUIType.GameLock);
-		m_panelState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
 			LockUITask.HideLockUI();
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
-			_1 = null;
+			p2 = null;
 		});
 	}
 

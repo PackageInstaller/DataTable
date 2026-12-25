@@ -39,34 +39,34 @@ public class DamageAchievementUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static DamageAchievementUITask StartUITask(UIIntent _1, int _1, Action<bool> _1 = null)
+	public static DamageAchievementUITask StartUITask(UIIntent p1, int p2, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(DamageAchievementUITask).Name);
-		uIIntentReturnable.SetParam("EntryId", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as DamageAchievementUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(DamageAchievementUITask).Name);
+		uIIntentReturnable.SetParam("EntryId", p2);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3) as DamageAchievementUITask;
 	}
 
-	public DamageAchievementUITask(string _1)
-		: base(_1)
+	public DamageAchievementUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnNewIntent(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -98,20 +98,20 @@ public class DamageAchievementUITask : UITask
 			m_mainCtrl.FillSixXuanXuData(m_entryId);
 			if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 			{
-				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 			}
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>("EntryId");
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		if (m_mainCtrl == null)
 		{
@@ -119,7 +119,7 @@ public class DamageAchievementUITask : UITask
 			ReturnPrevUITask();
 			return;
 		}
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

@@ -8,8 +8,8 @@ public class MusicalNoteView : UIControllerBase
 	[SerializeField]
 	private MusicalNoteMediator m_mediator;
 
-	public void SetData(MusicalNoteMediator _1)
+	public void SetData(MusicalNoteMediator p1)
 	{
-		m_mediator = _1;
+		m_mediator = p1;
 	}
 }

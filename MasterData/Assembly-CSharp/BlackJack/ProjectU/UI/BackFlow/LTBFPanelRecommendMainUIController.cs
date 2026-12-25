@@ -63,59 +63,59 @@ public class LTBFPanelRecommendMainUIController : LTBFPanelBaseUIController
 		});
 	}
 
-	public static void UpdateRedPoint(ConfigDataBackFlowActivity _1, bool _1 = false)
+	public static void UpdateRedPoint(ConfigDataBackFlowActivity p1, bool p2 = false)
 	{
-		foreach (int item in GameStaticVar.gamePlayer._0024Ltd())
+		foreach (int item in GameStaticVar.gamePlayer._0024Nud())
 		{
-			if (GameStaticVar.gamePlayer._0024ihD(item, out var _))
+			if (GameStaticVar.gamePlayer._0024kiD(item, out var _))
 			{
-				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, 1, _1.ID, item);
+				Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, 1, p1.ID, item);
 			}
 			else
 			{
-				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, 0, _1.ID, item);
+				Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY_ITEM, 0, p1.ID, item);
 			}
 		}
 	}
 
-	public void InitRecInfos(ConfigDataBackFlowActivity _1, ConfigDataBackFlowActivity _1, int[] _1, RecActivityPreviewUIController _1)
+	public void InitRecInfos(ConfigDataBackFlowActivity p1, ConfigDataBackFlowActivity p2, int[] p3, RecActivityPreviewUIController p4)
 	{
-		m_backFlowActivityCfg = _1;
-		m_backFlowBlessCfg = _1;
-		m_activityRedComp._0024Gpb(0, _1.ID.ToString());
-		m_activityRedComp._0024Fpb();
-		m_activityRecPanel.InitRecInfo(_1, _1);
+		m_backFlowActivityCfg = p1;
+		m_backFlowBlessCfg = p2;
+		m_activityRedComp._0024oPb(0, p1.ID.ToString());
+		m_activityRedComp._0024nPb();
+		m_activityRecPanel.InitRecInfo(p3, p4);
 	}
 
-	public override void UpdatePanel(ConfigDataBackFlowActivity _1, bool _1)
+	public override void UpdatePanel(ConfigDataBackFlowActivity p1, bool p2)
 	{
-		base.UpdatePanel(_1, _1);
-		UpdateRedPoint(_1);
-		m_rightTab.SetActiveSafely(_1: true);
+		base.UpdatePanel(p1, p2);
+		UpdateRedPoint(p1);
+		m_rightTab.SetActiveSafely(p2: true);
 		SetAllToggleOff();
-		switch (_1.ActivityType)
+		switch (p1.ActivityType)
 		{
 		case BackFlowType.BackFlowType_RecommendActivity:
-			m_activityRecPanel.UpdatePanel(_1, _1);
+			m_activityRecPanel.UpdatePanel(p1, p2);
 			m_activityRecBtnState.SetToUIStateExtra("Select");
 			break;
 		case BackFlowType.BackFlowType_Bless:
-			m_blessPanel.UpdatePanel(_1, _1);
+			m_blessPanel.UpdatePanel(p1, p2);
 			m_blessBtnState.SetToUIStateExtra("Select");
 			break;
 		}
-		m_recSelectType = _1.ActivityType;
+		m_recSelectType = p1.ActivityType;
 	}
 
-	private void OnRecBtnClick(ConfigDataBackFlowActivity _1)
+	private void OnRecBtnClick(ConfigDataBackFlowActivity p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("backFlowCfg is null!");
 		}
 		else if (ActionOnToggleOn != null)
 		{
-			ActionOnToggleOn(_1.ActivityType);
+			ActionOnToggleOn(p1.ActivityType);
 		}
 	}
 

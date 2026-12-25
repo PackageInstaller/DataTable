@@ -8,31 +8,31 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenCardStat
 {
 	[CompilerGenerated]
-	private ControllerId _0024uZ;
+	private ControllerId _0024maA;
 
 	[CompilerGenerated]
-	private int _0024UZ;
+	private int _0024MaA;
 
 	[CompilerGenerated]
-	private int _0024vZ;
+	private int _0024naA;
 
 	[CompilerGenerated]
-	private int _0024VZ;
+	private int _0024NaA;
 
 	[CompilerGenerated]
-	private SouShenCardType _0024wZ;
+	private SouShenCardType _0024oaA;
 
 	[CompilerGenerated]
-	private int _0024WZ;
+	private int _0024OaA;
 
 	[CompilerGenerated]
-	private int _0024xZ;
+	private int _0024paA;
 
 	[CompilerGenerated]
-	private int _0024XZ;
+	private int _0024PaA;
 
 	[CompilerGenerated]
-	private DamageSourceInfo _0024yZ;
+	private DamageSourceInfo _0024qaA;
 
 	public List<SouShenCardDamageInfo> BeHitDamageInfoList = new List<SouShenCardDamageInfo>();
 
@@ -41,12 +41,12 @@ public class SouShenCardStat
 		[CompilerGenerated]
 		get
 		{
-			return _0024uZ;
+			return _0024maA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uZ = value;
+			_0024maA = value;
 		}
 	}
 
@@ -55,12 +55,12 @@ public class SouShenCardStat
 		[CompilerGenerated]
 		get
 		{
-			return _0024UZ;
+			return _0024MaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UZ = value;
+			_0024MaA = value;
 		}
 	}
 
@@ -69,12 +69,12 @@ public class SouShenCardStat
 		[CompilerGenerated]
 		get
 		{
-			return _0024vZ;
+			return _0024naA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vZ = value;
+			_0024naA = value;
 		}
 	}
 
@@ -83,12 +83,12 @@ public class SouShenCardStat
 		[CompilerGenerated]
 		get
 		{
-			return _0024VZ;
+			return _0024NaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VZ = value;
+			_0024NaA = value;
 		}
 	}
 
@@ -97,12 +97,12 @@ public class SouShenCardStat
 		[CompilerGenerated]
 		get
 		{
-			return _0024wZ;
+			return _0024oaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wZ = value;
+			_0024oaA = value;
 		}
 	}
 
@@ -111,12 +111,12 @@ public class SouShenCardStat
 		[CompilerGenerated]
 		get
 		{
-			return _0024WZ;
+			return _0024OaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WZ = value;
+			_0024OaA = value;
 		}
 	}
 
@@ -125,12 +125,12 @@ public class SouShenCardStat
 		[CompilerGenerated]
 		get
 		{
-			return _0024xZ;
+			return _0024paA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xZ = value;
+			_0024paA = value;
 		}
 	}
 
@@ -139,12 +139,12 @@ public class SouShenCardStat
 		[CompilerGenerated]
 		get
 		{
-			return _0024XZ;
+			return _0024PaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XZ = value;
+			_0024PaA = value;
 		}
 	}
 
@@ -153,18 +153,18 @@ public class SouShenCardStat
 		[CompilerGenerated]
 		get
 		{
-			return _0024yZ;
+			return _0024qaA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yZ = value;
+			_0024qaA = value;
 		}
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is SouShenCardStat souShenCardStat))
+		if (!(p1 is SouShenCardStat souShenCardStat))
 		{
 			return false;
 		}
@@ -218,7 +218,7 @@ public class SouShenCardStat
 		KilledTurn = -1;
 	}
 
-	public bool _0024WEb()
+	public bool _0024CFb()
 	{
 		return KilledTurn != -1;
 	}

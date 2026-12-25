@@ -68,16 +68,16 @@ public class HuanShouCrystalEditGroupUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(int _1, int _1)
+	public void RefreshView(int p1, int p2)
 	{
-		m_currPlateIndex = _1;
-		m_currPlateSlotIndex = _1;
+		m_currPlateIndex = p1;
+		m_currPlateSlotIndex = p2;
 		RefreshPlate();
 		RefreshProperty();
 		RefreshSign();
@@ -107,25 +107,25 @@ public class HuanShouCrystalEditGroupUIController : UIControllerBase
 	{
 	}
 
-	private void OnLeftArrowBtnClick(UIControllerBase _1)
+	private void OnLeftArrowBtnClick(UIControllerBase p1)
 	{
 		m_currPlateIndex--;
 		RefreshView(m_currPlateIndex, m_currPlateSlotIndex);
 	}
 
-	private void OnRightArrowBtnClick(UIControllerBase _1)
+	private void OnRightArrowBtnClick(UIControllerBase p1)
 	{
 		m_currPlateIndex++;
 		RefreshView(m_currPlateIndex, m_currPlateSlotIndex);
 	}
 
-	private void OnEventSlotClick(HuanShouCrystalBagPlateSlotUIController _1)
+	private void OnEventSlotClick(HuanShouCrystalBagPlateSlotUIController p1)
 	{
 	}
 
-	private HuanShouCrystalBagPlateSlotUIController InitSlotCtrl(GameObject _1)
+	private HuanShouCrystalBagPlateSlotUIController InitSlotCtrl(GameObject p1)
 	{
-		HuanShouCrystalBagPlateSlotUIController huanShouCrystalBagPlateSlotUIController = GameObjectUtility.AddControllerToGameObject<HuanShouCrystalBagPlateSlotUIController>(_1);
+		HuanShouCrystalBagPlateSlotUIController huanShouCrystalBagPlateSlotUIController = GameObjectUtility.AddControllerToGameObject<HuanShouCrystalBagPlateSlotUIController>(p1);
 		huanShouCrystalBagPlateSlotUIController.EventOnSlotClick = (Action<HuanShouCrystalBagPlateSlotUIController>)Delegate.Combine(huanShouCrystalBagPlateSlotUIController.EventOnSlotClick, new Action<HuanShouCrystalBagPlateSlotUIController>(OnEventSlotClick));
 		return huanShouCrystalBagPlateSlotUIController;
 	}

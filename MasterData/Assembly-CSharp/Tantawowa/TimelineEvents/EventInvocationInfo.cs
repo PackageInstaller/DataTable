@@ -22,24 +22,24 @@ public class EventInvocationInfo
 
 	public string Key;
 
-	public EventInvocationInfo(string _1, Behaviour _1, MethodInfo _1)
+	public EventInvocationInfo(string p1, Behaviour p2, MethodInfo p3)
 	{
-		Key = _1;
-		MethodInfo = _1;
-		TargetBehaviour = _1;
+		Key = p1;
+		MethodInfo = p3;
+		TargetBehaviour = p2;
 	}
 
-	public void Invoke(object _1)
+	public void Invoke(object p1)
 	{
 		if (MethodInfo != null)
 		{
-			MethodInfo.Invoke(TargetBehaviour, new object[1] { _1 });
+			MethodInfo.Invoke(TargetBehaviour, new object[1] { p1 });
 		}
 	}
 
-	public void InvokEnum(int _1)
+	public void InvokEnum(int p1)
 	{
-		object obj = Enum.ToObject(MethodInfo.GetParameters()[0].ParameterType, _1);
+		object obj = Enum.ToObject(MethodInfo.GetParameters()[0].ParameterType, p1);
 		if (MethodInfo != null)
 		{
 			MethodInfo.Invoke(TargetBehaviour, new object[1] { obj });
@@ -54,44 +54,44 @@ public class EventInvocationInfo
 		}
 	}
 
-	public void Invoke(bool _1, string _1)
+	public void Invoke(bool p1, string p2)
 	{
 		try
 		{
-			if (_1)
+			if (p1)
 			{
 				Type parameterType = MethodInfo.GetParameters()[0].ParameterType;
 				if (parameterType.IsEnum)
 				{
-					Invoke(_1.ConvertToType<int>());
+					Invoke(p2.ConvertToType<int>());
 				}
 				else if (SupportedTypes.Contains(parameterType))
 				{
 					if (parameterType == typeof(string))
 					{
-						Invoke(_1);
+						Invoke(p2);
 						return;
 					}
 					if (parameterType == typeof(int))
 					{
-						Invoke(_1.ConvertToType<int>());
+						Invoke(p2.ConvertToType<int>());
 						return;
 					}
 					if (parameterType == typeof(float))
 					{
-						Invoke(_1.ConvertToType<float>());
+						Invoke(p2.ConvertToType<float>());
 						return;
 					}
 					if (parameterType == typeof(bool))
 					{
-						Invoke(_1.ConvertToType<bool>());
+						Invoke(p2.ConvertToType<bool>());
 						return;
 					}
-					Debug.Log("Could not parse argument value " + _1 + " for method " + MethodInfo.Name + ". Ignoring");
+					Debug.Log("Could not parse argument value " + p2 + " for method " + MethodInfo.Name + ". Ignoring");
 				}
 				else
 				{
-					Debug.Log("Could not parse argument value " + _1 + " for method " + MethodInfo.Name + ". Ignoring");
+					Debug.Log("Could not parse argument value " + p2 + " for method " + MethodInfo.Name + ". Ignoring");
 				}
 			}
 			else

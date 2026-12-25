@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class CustomizedCharacterDataContainer : CustomizedCharacterDataContainerBase, ICustomizedCharacterDataContainer, ICustomizedCharacterDataContainerBase
 {
-	private CustomizedCharacterDataSection _0024TFb;
+	private CustomizedCharacterDataSection _0024rgb;
 
-	public override void _0024eED(CustomizedCharacterDataSectionBase _1)
+	public override void _0024gFD(CustomizedCharacterDataSectionBase p1)
 	{
-		base._0024eED(_1);
-		_0024TFb = _1 as CustomizedCharacterDataSection;
+		base._0024gFD(p1);
+		_0024rgb = p1 as CustomizedCharacterDataSection;
 	}
 }

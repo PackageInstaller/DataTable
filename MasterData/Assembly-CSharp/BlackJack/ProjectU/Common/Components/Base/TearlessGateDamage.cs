@@ -26,27 +26,27 @@ public class TearlessGateDamage
 	{
 	}
 
-	public TearlessGateDamage(int _1, ITearlessGateDamageEnv _1)
+	public TearlessGateDamage(int p1, ITearlessGateDamageEnv p2)
 	{
-		ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(_1);
+		ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(p1);
 		if (configDataTearlessGateDamageInfo != null)
 		{
-			m_random = _1._0024Eoe();
-			m_env = _1;
+			m_random = p2._0024Tpe();
+			m_env = p2;
 			m_damageConf = configDataTearlessGateDamageInfo;
-			m_propertiesCalculater = _1._0024IOe()._0024ppC() as PropertiesCalculater;
+			m_propertiesCalculater = p2._0024XPe()._0024NqC() as PropertiesCalculater;
 			TearlessGateDamagePropertiesProvider tearlessGateDamagePropertiesProvider = new TearlessGateDamagePropertiesProvider();
-			tearlessGateDamagePropertiesProvider._0024Wbb(configDataTearlessGateDamageInfo);
-			m_propertiesCalculater._0024Lw(tearlessGateDamagePropertiesProvider);
-			m_propertiesCalculater._0024Lw(m_env._0024Zoe());
+			tearlessGateDamagePropertiesProvider._0024Bcb(configDataTearlessGateDamageInfo);
+			m_propertiesCalculater._0024nw(tearlessGateDamagePropertiesProvider);
+			m_propertiesCalculater._0024nw(m_env._0024OPe());
 		}
 	}
 
-	public bool _0024jmc(Grid2D _1)
+	public bool _0024xMc(Grid2D p1)
 	{
 		int iD = m_damageConf.ID;
 		ConfigDataTearlessGateDamageInfo damageConf = m_damageConf;
-		int num = (int)(long)_0024rmc();
+		int num = (int)(long)_0024fnc();
 		switch (damageConf.SelectType)
 		{
 		case TearlessGateTargetSelectModeType.TearlessGateTargetSelectModeType_Specific:
@@ -55,16 +55,16 @@ public class TearlessGateDamage
 		{
 			for (int j = 0; j < num; j++)
 			{
-				_0024kmc(iD, _1);
+				_0024yMc(iD, p1);
 			}
 			break;
 		}
 		case TearlessGateTargetSelectModeType.TearlessGateTargetSelectModeType_Random:
 		{
-			_1 = _0024Jmc();
+			p1 = _0024XMc();
 			for (int k = 0; k < num; k++)
 			{
-				_0024kmc(iD, _1);
+				_0024yMc(iD, p1);
 			}
 			break;
 		}
@@ -72,8 +72,8 @@ public class TearlessGateDamage
 		{
 			for (int i = 0; i < num; i++)
 			{
-				_1 = _0024Jmc();
-				_0024kmc(iD, _1);
+				p1 = _0024XMc();
+				_0024yMc(iD, p1);
 			}
 			break;
 		}
@@ -83,9 +83,9 @@ public class TearlessGateDamage
 		return true;
 	}
 
-	protected Grid2D _0024Jmc()
+	protected Grid2D _0024XMc()
 	{
-		List<Grid2D> list = m_env._0024DOe();
+		List<Grid2D> list = m_env._0024SPe();
 		if (list.Count == 0)
 		{
 			return Grid2D.Null;
@@ -94,181 +94,181 @@ public class TearlessGateDamage
 		return list.get_Item(index);
 	}
 
-	protected void _0024kmc(int _1, Grid2D _1)
+	protected void _0024yMc(int p1, Grid2D p2)
 	{
-		ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(_1);
+		ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(p1);
 		if (configDataTearlessGateDamageInfo == null)
 		{
 			return;
 		}
-		List<TearlessGateBattleGridInfo> list = m_env._0024eOe(configDataTearlessGateDamageInfo.DamageFormType, _1);
+		List<TearlessGateBattleGridInfo> list = m_env._0024tPe(configDataTearlessGateDamageInfo.DamageFormType, p2);
 		if (list.Count == 0)
 		{
 			return;
 		}
-		m_env._0024boe(_1, list);
-		m_env._0024Uoe(TearlessGateStageType.TearlessGateStageType_DamageBefore);
+		m_env._0024qpe(p1, list);
+		m_env._0024JPe(TearlessGateStageType.TearlessGateStageType_DamageBefore);
 		TearlessGateDamageUnitResultInfo tearlessGateDamageUnitResultInfo = new TearlessGateDamageUnitResultInfo();
-		tearlessGateDamageUnitResultInfo.DamageId = _1;
-		tearlessGateDamageUnitResultInfo.Pos = _1;
+		tearlessGateDamageUnitResultInfo.DamageId = p1;
+		tearlessGateDamageUnitResultInfo.Pos = p2;
 		foreach (TearlessGateBattleGridInfo item in list)
 		{
-			if (!item._0024BMb())
+			if (!item._0024Hnb())
 			{
-				TearlessGateDamageInfo tearlessGateDamageInfo = _0024Kmc(_1, item);
-				tearlessGateDamageUnitResultInfo.DamageViewInfos.Add(TearlessGateHelper._0024LMb(tearlessGateDamageInfo, item));
+				TearlessGateDamageInfo p3 = _0024YMc(p1, item);
+				tearlessGateDamageUnitResultInfo.DamageViewInfos.Add(TearlessGateHelper._0024Rnb(p3, item));
 			}
 		}
-		m_env._0024ZNe(tearlessGateDamageUnitResultInfo);
-		_0024Vmc(tearlessGateDamageUnitResultInfo);
-		_0024wmc(tearlessGateDamageUnitResultInfo);
-		m_env._0024Uoe(TearlessGateStageType.TearlessGateStageType_DamageAfter);
-		m_env._0024fOe(list);
-		m_env._0024Boe(0, Grid2D.Null);
+		m_env._0024Ope(tearlessGateDamageUnitResultInfo);
+		_0024Jnc(tearlessGateDamageUnitResultInfo);
+		_0024knc(tearlessGateDamageUnitResultInfo);
+		m_env._0024JPe(TearlessGateStageType.TearlessGateStageType_DamageAfter);
+		m_env._0024uPe(list);
+		m_env._0024Qpe(0, Grid2D.Null);
 	}
 
-	protected TearlessGateDamageInfo _0024Kmc(int _1, TearlessGateBattleGridInfo _1)
+	protected TearlessGateDamageInfo _0024YMc(int p1, TearlessGateBattleGridInfo p2)
 	{
-		m_env._0024Boe(_1, _1.Pos);
-		TearlessGateDamageInfo tearlessGateDamageInfo = _0024Lmc(_1, _1);
-		_0024lmc(tearlessGateDamageInfo, _1.Pos);
+		m_env._0024Qpe(p1, p2.Pos);
+		TearlessGateDamageInfo tearlessGateDamageInfo = _0024ZMc(p1, p2);
+		_0024zMc(tearlessGateDamageInfo, p2.Pos);
 		return tearlessGateDamageInfo;
 	}
 
-	protected void _0024lmc(TearlessGateDamageInfo _1, Grid2D _1)
+	protected void _0024zMc(TearlessGateDamageInfo p1, Grid2D p2)
 	{
-		TearlessGateMonster tearlessGateMonster = m_env._0024dOe(_1);
-		if (_1 != null)
+		TearlessGateMonster tearlessGateMonster = m_env._0024sPe(p2);
+		if (p1 != null)
 		{
-			tearlessGateMonster?._0024Anc(_1);
+			tearlessGateMonster?._0024ONc(p1);
 		}
 	}
 
-	protected TearlessGateDamageInfo _0024Lmc(int _1, TearlessGateBattleGridInfo _1)
+	protected TearlessGateDamageInfo _0024ZMc(int p1, TearlessGateBattleGridInfo p2)
 	{
-		ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(_1);
+		ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(p1);
 		if (configDataTearlessGateDamageInfo == null)
 		{
 			return null;
 		}
 		TearlessGateDamageInfo tearlessGateDamageInfo = null;
-		if (_0024Tmc(configDataTearlessGateDamageInfo, TearlessGateDamageFlag.TearlessGateDamageFlag_Absolute))
+		if (_0024Hnc(configDataTearlessGateDamageInfo, TearlessGateDamageFlag.TearlessGateDamageFlag_Absolute))
 		{
-			return _0024Mmc(_1, _1);
+			return _0024Anc(p1, p2);
 		}
-		if (_0024Tmc(configDataTearlessGateDamageInfo, TearlessGateDamageFlag.TearlessGateDamageFlag_MaxHpPercent))
+		if (_0024Hnc(configDataTearlessGateDamageInfo, TearlessGateDamageFlag.TearlessGateDamageFlag_MaxHpPercent))
 		{
-			return _0024nmc(_1, _1);
+			return _0024bnc(p1, p2);
 		}
-		return _0024mmc(_1, _1);
+		return _0024anc(p1, p2);
 	}
 
-	protected TearlessGateDamageInfo _0024mmc(int _1, TearlessGateBattleGridInfo _1)
+	protected TearlessGateDamageInfo _0024anc(int p1, TearlessGateBattleGridInfo p2)
 	{
 		TearlessGateDamageInfo tearlessGateDamageInfo = new TearlessGateDamageInfo();
-		tearlessGateDamageInfo.Target = _1.Pos;
-		ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(_1);
-		if (_0024umc(configDataTearlessGateDamageInfo))
+		tearlessGateDamageInfo.Target = p2.Pos;
+		ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(p1);
+		if (_0024inc(configDataTearlessGateDamageInfo))
 		{
-			tearlessGateDamageInfo._0024ymb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_Miss);
+			tearlessGateDamageInfo._0024enb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_Miss);
 			return tearlessGateDamageInfo;
 		}
-		Fix64 fix = ((!_0024Tmc(configDataTearlessGateDamageInfo, TearlessGateDamageFlag.TearlessGateDamageFlag_ChasingStrike)) ? _0024pmc(configDataTearlessGateDamageInfo) : _0024Pmc(configDataTearlessGateDamageInfo));
-		bool flag = _0024Umc(configDataTearlessGateDamageInfo);
+		Fix64 p3 = ((!_0024Hnc(configDataTearlessGateDamageInfo, TearlessGateDamageFlag.TearlessGateDamageFlag_ChasingStrike)) ? _0024dnc(configDataTearlessGateDamageInfo) : _0024Dnc(configDataTearlessGateDamageInfo));
+		bool flag = _0024Inc(configDataTearlessGateDamageInfo);
 		if (flag)
 		{
-			tearlessGateDamageInfo._0024ymb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_Critical);
+			tearlessGateDamageInfo._0024enb(TearlessGateDamageResultFlag.TearlessGateDamageResultFlag_Critical);
 		}
-		Fix64 fix2 = _0024tmc(configDataTearlessGateDamageInfo, _1._0024DMb().ActSign);
-		Fix64 fix3 = _0024vmc(PropertiesId.PropertiesId_TearlessGateDamageMulti_NC);
-		Fix64 fix4 = m_env._0024dOe(_1.Pos)._0024cnc(PropertiesId.PropertiesId_TearlessGateTotalDamageSub);
-		Fix64 fix5 = Formula._0024Ig(fix, flag, _0024Smc(), fix2, fix3, fix4);
-		tearlessGateDamageInfo.Damage = _0024Wmc(fix5);
+		Fix64 p4 = _0024hnc(configDataTearlessGateDamageInfo, p2._0024Jnb().ActSign);
+		Fix64 p5 = _0024jnc(PropertiesId.PropertiesId_TearlessGateDamageMulti_NC);
+		Fix64 p6 = m_env._0024sPe(p2.Pos)._0024qNc(PropertiesId.PropertiesId_TearlessGateTotalDamageSub);
+		Fix64 p7 = Formula._0024Ig(p3, flag, _0024Gnc(), p4, p5, p6);
+		tearlessGateDamageInfo.Damage = _0024Knc(p7);
 		return tearlessGateDamageInfo;
 	}
 
-	protected TearlessGateDamageInfo _0024Mmc(int _1, TearlessGateBattleGridInfo _1)
+	protected TearlessGateDamageInfo _0024Anc(int p1, TearlessGateBattleGridInfo p2)
 	{
-		ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(_1);
+		ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(p1);
 		return new TearlessGateDamageInfo
 		{
-			Target = _1.Pos,
-			Damage = _0024Wmc(_0024qmc(configDataTearlessGateDamageInfo))
+			Target = p2.Pos,
+			Damage = _0024Knc(_0024enc(configDataTearlessGateDamageInfo))
 		};
 	}
 
-	protected TearlessGateDamageInfo _0024nmc(int _1, TearlessGateBattleGridInfo _1)
+	protected TearlessGateDamageInfo _0024bnc(int p1, TearlessGateBattleGridInfo p2)
 	{
-		ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(_1);
+		ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(p1);
 		return new TearlessGateDamageInfo
 		{
-			Target = _1.Pos,
-			Damage = _0024Wmc(_0024Qmc(configDataTearlessGateDamageInfo, _1))
+			Target = p2.Pos,
+			Damage = _0024Knc(_0024Enc(configDataTearlessGateDamageInfo, p2))
 		};
 	}
 
-	protected Fix64 _0024Nmc(ConfigDataTearlessGateDamageInfo _1)
+	protected Fix64 _0024Bnc(ConfigDataTearlessGateDamageInfo p1)
 	{
-		return new Fix64(_1.Damage);
+		return new Fix64(p1.Damage);
 	}
 
-	protected Fix64 _0024omc(ConfigDataTearlessGateDamageInfo _1)
+	protected Fix64 _0024cnc(ConfigDataTearlessGateDamageInfo p1)
 	{
-		return new Fix64(m_random.Next(_1.RandomDamageMin, _1.RandomDamageMax + 1));
+		return new Fix64(m_random.Next(p1.RandomDamageMin, p1.RandomDamageMax + 1));
 	}
 
-	protected Fix64 _0024Omc(ConfigDataTearlessGateDamageInfo _1)
+	protected Fix64 _0024Cnc(ConfigDataTearlessGateDamageInfo p1)
 	{
-		if (_0024Tmc(_1, TearlessGateDamageFlag.TearlessGateDamageFlag_Random))
+		if (_0024Hnc(p1, TearlessGateDamageFlag.TearlessGateDamageFlag_Random))
 		{
-			return _0024omc(_1);
+			return _0024cnc(p1);
 		}
-		return _0024Nmc(_1);
+		return _0024Bnc(p1);
 	}
 
-	protected Fix64 _0024pmc(ConfigDataTearlessGateDamageInfo _1)
+	protected Fix64 _0024dnc(ConfigDataTearlessGateDamageInfo p1)
 	{
-		return _0024Omc(_1) + _0024vmc(PropertiesId.PropertiesId_TearlessGateDamageAdd_NC);
+		return _0024Cnc(p1) + _0024jnc(PropertiesId.PropertiesId_TearlessGateDamageAdd_NC);
 	}
 
-	protected Fix64 _0024Pmc(ConfigDataTearlessGateDamageInfo _1)
+	protected Fix64 _0024Dnc(ConfigDataTearlessGateDamageInfo p1)
 	{
-		return _0024Omc(_1) + _0024vmc(PropertiesId.PropertiesId_TearlessGateChasingStrikeDamageAdd_NC);
+		return _0024Cnc(p1) + _0024jnc(PropertiesId.PropertiesId_TearlessGateChasingStrikeDamageAdd_NC);
 	}
 
-	protected Fix64 _0024qmc(ConfigDataTearlessGateDamageInfo _1)
+	protected Fix64 _0024enc(ConfigDataTearlessGateDamageInfo p1)
 	{
-		return _0024Omc(_1) + _0024vmc(PropertiesId.PropertiesId_TearlessGateAbsoluteDamageAdd_NC);
+		return _0024Cnc(p1) + _0024jnc(PropertiesId.PropertiesId_TearlessGateAbsoluteDamageAdd_NC);
 	}
 
-	protected Fix64 _0024Qmc(ConfigDataTearlessGateDamageInfo _1, TearlessGateBattleGridInfo _1)
+	protected Fix64 _0024Enc(ConfigDataTearlessGateDamageInfo p1, TearlessGateBattleGridInfo p2)
 	{
-		return new Fix64(_1.MaxHp) * new Fix64(_1.Damage) / PercentDenominatorFix64;
+		return new Fix64(p2.MaxHp) * new Fix64(p1.Damage) / PercentDenominatorFix64;
 	}
 
-	protected Fix64 _0024rmc()
+	protected Fix64 _0024fnc()
 	{
-		return _0024vmc(PropertiesId.PropertiesId_TearlessGateDamageCount_F);
+		return _0024jnc(PropertiesId.PropertiesId_TearlessGateDamageCount_F);
 	}
 
-	protected Fix64 _0024Rmc()
+	protected Fix64 _0024Fnc()
 	{
-		return _0024vmc(PropertiesId.PropertiesId_TearlessGateDamageProbability_F);
+		return _0024jnc(PropertiesId.PropertiesId_TearlessGateDamageProbability_F);
 	}
 
-	protected Fix64 _0024smc()
+	protected Fix64 _0024gnc()
 	{
-		return _0024vmc(PropertiesId.PropertiesId_TearlessGateDamageCritical_F);
+		return _0024jnc(PropertiesId.PropertiesId_TearlessGateDamageCritical_F);
 	}
 
-	protected Fix64 _0024Smc()
+	protected Fix64 _0024Gnc()
 	{
-		return _0024vmc(PropertiesId.PropertiesId_TearlessGateCriticalDamageMultiplier_F);
+		return _0024jnc(PropertiesId.PropertiesId_TearlessGateCriticalDamageMultiplier_F);
 	}
 
-	protected Fix64 _0024tmc(ConfigDataTearlessGateDamageInfo _1, ActorSign _1)
+	protected Fix64 _0024hnc(ConfigDataTearlessGateDamageInfo p1, ActorSign p2)
 	{
-		int actorSignRestraint = ActorSignMultHelper.GetActorSignRestraint(_1.Sign, _1);
+		int actorSignRestraint = ActorSignMultHelper.GetActorSignRestraint(p1.Sign, p2);
 		Fix64 result = Fix64.Zero;
 		switch (actorSignRestraint)
 		{
@@ -276,7 +276,7 @@ public class TearlessGateDamage
 		{
 			int configDataConfigableConstInt2 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateRestrainedMult);
 			result = new Fix64(configDataConfigableConstInt2);
-			result += _0024vmc(PropertiesId.PropertiesId_TearlessGateTotalSignEnhance_NC);
+			result += _0024jnc(PropertiesId.PropertiesId_TearlessGateTotalSignEnhance_NC);
 			break;
 		}
 		case -1:
@@ -289,14 +289,14 @@ public class TearlessGateDamage
 		return result;
 	}
 
-	protected static bool _0024Tmc(ConfigDataTearlessGateDamageInfo _1, TearlessGateDamageFlag _1)
+	protected static bool _0024Hnc(ConfigDataTearlessGateDamageInfo p1, TearlessGateDamageFlag p2)
 	{
-		return _1.HasDamageFlag(_1);
+		return p1.HasDamageFlag(p2);
 	}
 
-	protected bool _0024umc(ConfigDataTearlessGateDamageInfo _1)
+	protected bool _0024inc(ConfigDataTearlessGateDamageInfo p1)
 	{
-		int num = (int)(long)_0024Rmc();
+		int num = (int)(long)_0024Fnc();
 		if (num == 0)
 		{
 			return false;
@@ -304,9 +304,9 @@ public class TearlessGateDamage
 		return m_random.Next(10000) >= num;
 	}
 
-	protected bool _0024Umc(ConfigDataTearlessGateDamageInfo _1)
+	protected bool _0024Inc(ConfigDataTearlessGateDamageInfo p1)
 	{
-		int num = (int)(long)_0024smc();
+		int num = (int)(long)_0024gnc();
 		if (num == 0)
 		{
 			return false;
@@ -314,31 +314,31 @@ public class TearlessGateDamage
 		return m_random.Next(10000) < num;
 	}
 
-	protected Fix64 _0024vmc(PropertiesId _1)
+	protected Fix64 _0024jnc(PropertiesId p1)
 	{
-		return m_propertiesCalculater._0024qFC(_1);
+		return m_propertiesCalculater._0024LGC(p1);
 	}
 
-	private void _0024Vmc(TearlessGateDamageUnitResultInfo _1)
+	private void _0024Jnc(TearlessGateDamageUnitResultInfo p1)
 	{
-		foreach (TearlessGateDamageViewInfo damageViewInfo in _1.DamageViewInfos)
+		foreach (TearlessGateDamageViewInfo damageViewInfo in p1.DamageViewInfos)
 		{
 			if (damageViewInfo.Damage.Damage != 0)
 			{
-				m_env._0024dOe(damageViewInfo.Damage.Target)._0024Gnc(TearlessGateStageType.TearlessGateStageType_MonsterOnDamageAfter, _1: false);
+				m_env._0024sPe(damageViewInfo.Damage.Target)._0024UNc(TearlessGateStageType.TearlessGateStageType_MonsterOnDamageAfter, p2: false);
 			}
 		}
 	}
 
-	private void _0024wmc(TearlessGateDamageUnitResultInfo _1)
+	private void _0024knc(TearlessGateDamageUnitResultInfo p1)
 	{
-		int useFaBaoId = m_env._0024doe().UseFaBaoId;
+		int useFaBaoId = m_env._0024spe().UseFaBaoId;
 		if (useFaBaoId == 0)
 		{
 			return;
 		}
 		int num = 0;
-		foreach (ConfigDataTearlessGateFacultyEffectInfo item in m_env._0024AOe(TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_KillMonsterAfterDamageByHpPercent))
+		foreach (ConfigDataTearlessGateFacultyEffectInfo item in m_env._0024PPe(TearlessGateFacultyFuncType.TearlessGateFacultyFuncType_KillMonsterAfterDamageByHpPercent))
 		{
 			if (useFaBaoId == item.P1 && num < item.P2)
 			{
@@ -350,51 +350,51 @@ public class TearlessGateDamage
 			return;
 		}
 		List<Grid2D> list = null;
-		foreach (TearlessGateDamageViewInfo damageViewInfo in _1.DamageViewInfos)
+		foreach (TearlessGateDamageViewInfo damageViewInfo in p1.DamageViewInfos)
 		{
-			TearlessGateMonster tearlessGateMonster = m_env._0024dOe(damageViewInfo.Damage.Target);
-			if (!tearlessGateMonster._0024Cnc() && tearlessGateMonster.Config.MonsterType != TearlessGateMonsterType.TearlessGateMonsterType_Boss && tearlessGateMonster.Config.MonsterType != TearlessGateMonsterType.TearlessGateMonsterType_Elite && tearlessGateMonster._0024Bnc()._0024cMb() < num)
+			TearlessGateMonster tearlessGateMonster = m_env._0024sPe(damageViewInfo.Damage.Target);
+			if (!tearlessGateMonster._0024QNc() && tearlessGateMonster.Config.MonsterType != TearlessGateMonsterType.TearlessGateMonsterType_Boss && tearlessGateMonster.Config.MonsterType != TearlessGateMonsterType.TearlessGateMonsterType_Elite && tearlessGateMonster._0024PNc()._0024inb() < num)
 			{
 				if (list == null)
 				{
 					list = new List<Grid2D>();
 				}
-				list.Add(tearlessGateMonster._0024Woe());
+				list.Add(tearlessGateMonster._0024LPe());
 			}
 		}
-		m_env._0024gOe(list);
+		m_env._0024vPe(list);
 	}
 
-	protected int _0024Wmc(Fix64 _1)
+	protected int _0024Knc(Fix64 p1)
 	{
-		return (int)(long)(_1 + (Fix64)0.5f);
+		return (int)(long)(p1 + (Fix64)0.5f);
 	}
 
-	public int _0024xmc(int _1 = 0)
+	public int _0024lnc(int p1 = 0)
 	{
 		ConfigDataTearlessGateDamageInfo damageConf = m_damageConf;
-		Fix64 fix;
-		if (_0024Tmc(damageConf, TearlessGateDamageFlag.TearlessGateDamageFlag_Absolute))
+		Fix64 p2;
+		if (_0024Hnc(damageConf, TearlessGateDamageFlag.TearlessGateDamageFlag_Absolute))
 		{
-			fix = _0024qmc(damageConf);
+			p2 = _0024enc(damageConf);
 		}
 		else
 		{
-			fix = ((!_0024Tmc(damageConf, TearlessGateDamageFlag.TearlessGateDamageFlag_MaxHpPercent)) ? _0024Xmc(damageConf.ID) : new Fix64(damageConf.Damage));
+			p2 = ((!_0024Hnc(damageConf, TearlessGateDamageFlag.TearlessGateDamageFlag_MaxHpPercent)) ? _0024Lnc(damageConf.ID) : new Fix64(damageConf.Damage));
 		}
-		return _0024Wmc(fix);
+		return _0024Knc(p2);
 	}
 
-	private Fix64 _0024Xmc(int _1)
+	private Fix64 _0024Lnc(int p1)
 	{
-		ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(_1);
-		Fix64 fix = ((!_0024Tmc(configDataTearlessGateDamageInfo, TearlessGateDamageFlag.TearlessGateDamageFlag_ChasingStrike)) ? _0024pmc(configDataTearlessGateDamageInfo) : _0024Pmc(configDataTearlessGateDamageInfo));
-		Fix64 fix2 = _0024vmc(PropertiesId.PropertiesId_TearlessGateDamageMulti_NC);
-		return Formula._0024Ig(fix, _1: false, Fix64.Zero, Fix64.Zero, fix2, Fix64.Zero);
+		ConfigDataTearlessGateDamageInfo configDataTearlessGateDamageInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateDamageInfo(p1);
+		Fix64 p2 = ((!_0024Hnc(configDataTearlessGateDamageInfo, TearlessGateDamageFlag.TearlessGateDamageFlag_ChasingStrike)) ? _0024dnc(configDataTearlessGateDamageInfo) : _0024Dnc(configDataTearlessGateDamageInfo));
+		Fix64 p3 = _0024jnc(PropertiesId.PropertiesId_TearlessGateDamageMulti_NC);
+		return Formula._0024Ig(p2, p2: false, Fix64.Zero, Fix64.Zero, p3, Fix64.Zero);
 	}
 
-	public int _0024ymc()
+	public int _0024mnc()
 	{
-		return _0024Wmc(_0024rmc());
+		return _0024Knc(_0024fnc());
 	}
 }

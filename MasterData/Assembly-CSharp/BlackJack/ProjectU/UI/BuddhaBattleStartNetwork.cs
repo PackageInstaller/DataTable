@@ -12,12 +12,12 @@ public class BuddhaBattleStartNetwork : NetWorkTaskBase
 
 	public List<int> m_enemyAffixIds { get; private set; }
 
-	public BuddhaBattleStartNetwork(int _1, List<int> _1, List<int> _1)
-		: base(10f, true, false)
+	public BuddhaBattleStartNetwork(int p1, List<int> p2, List<int> p3)
+		: base(10f, p2: true, p3: false)
 	{
-		m_levelId = _1;
-		m_ourAffixIds = _1;
-		m_enemyAffixIds = _1;
+		m_levelId = p1;
+		m_ourAffixIds = p2;
+		m_enemyAffixIds = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -47,9 +47,9 @@ public class BuddhaBattleStartNetwork : NetWorkTaskBase
 		}
 	}
 
-	private void OnEventBuddhaBattleStart(int _1, int _1, List<int> _1, List<int> _1)
+	private void OnEventBuddhaBattleStart(int p1, int p2, List<int> p3, List<int> p4)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

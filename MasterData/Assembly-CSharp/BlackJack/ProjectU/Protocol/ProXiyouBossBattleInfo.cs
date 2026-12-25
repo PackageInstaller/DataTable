@@ -61,12 +61,12 @@ public sealed class ProXiyouBossBattleInfo : IMessage<ProXiyouBossBattleInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProXiyouBossBattleInfo(ProXiyouBossBattleInfo _1)
+	public ProXiyouBossBattleInfo(ProXiyouBossBattleInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		DamageMax_ = _1.DamageMax_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		DamageMax_ = p1.DamageMax_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProXiyouBossBattleInfo : IMessage<ProXiyouBossBattleInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProXiyouBossBattleInfo);
+		return Equals(p1 as ProXiyouBossBattleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProXiyouBossBattleInfo _1)
+	public bool Equals(ProXiyouBossBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (DamageMax != _1.DamageMax)
+		if (DamageMax != p1.DamageMax)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProXiyouBossBattleInfo : IMessage<ProXiyouBossBattleInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (DamageMax != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(DamageMax);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(DamageMax);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProXiyouBossBattleInfo : IMessage<ProXiyouBossBattleInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProXiyouBossBattleInfo _1)
+	public void MergeFrom(ProXiyouBossBattleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.DamageMax != 0)
+			if (p1.DamageMax != 0)
 			{
-				DamageMax = _1.DamageMax;
+				DamageMax = p1.DamageMax;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				DamageMax = _1.ReadInt32();
+				DamageMax = p1.ReadInt32();
 				break;
 			}
 		}

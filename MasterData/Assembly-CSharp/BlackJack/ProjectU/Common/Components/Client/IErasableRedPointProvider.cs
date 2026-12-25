@@ -4,31 +4,31 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IErasableRedPointProvider
 {
-	bool _0024Nzd(int _1);
+	bool _0024PaD(int p1);
 
-	bool _0024ozd(int _1);
+	bool _0024qaD(int p1);
 
-	bool _0024Ozd(int _1);
+	bool _0024QaD(int p1);
 
-	IEnumerable<int> _0024pzd();
+	IEnumerable<int> _0024raD();
 
-	bool _0024Pzd();
+	bool _0024RaD();
 
-	void _0024qzd();
+	void _0024saD();
 
-	void _0024Qzd();
+	void _0024SaD();
 
-	bool _0024rzd(int _1);
+	bool _0024taD(int p1);
 
-	bool _0024Rzd(int _1, out int _1);
+	bool _0024TaD(int p1, out int p2);
 
-	bool _0024szd(int _1, int _1);
+	bool _0024uaD(int p1, int p2);
 
-	void _0024Szd();
+	void _0024UaD();
 
-	bool _0024tzd(int _1);
+	bool _0024vaD(int p1);
 
-	bool _0024Tzd(int _1, out List<int> _1);
+	bool _0024VaD(int p1, out List<int> p2);
 
-	bool _0024uzd(int _1, List<int> _1);
+	bool _0024waD(int p1, List<int> p2);
 }

@@ -76,11 +76,11 @@ public class HuanShouCrystalGrowCrystalUIController : UIControllerBase
 		m_plateCtrl = null;
 	}
 
-	public void Refresh(SBSectHuanShouCrystalInstance _1, int _1)
+	public void Refresh(SBSectHuanShouCrystalInstance p1, int p2)
 	{
-		m_crystal = _1;
-		m_plate = GetPlateInfo(_1);
-		m_rootStateCtrl.SetToUIStateExtra((m_crystal != null) ? "Normal" : "Empty", false, false);
+		m_crystal = p1;
+		m_plate = GetPlateInfo(p2);
+		m_rootStateCtrl.SetToUIStateExtra((m_crystal != null) ? "Normal" : "Empty", p2: false, p3: false);
 		RefreshIcon();
 		RefreshLevel();
 		RefreshStage();
@@ -93,49 +93,49 @@ public class HuanShouCrystalGrowCrystalUIController : UIControllerBase
 		m_rootStateCtrl.SetToUIStateExtra("LevelUp");
 	}
 
-	public void PlayEvolveAnim(Action _1 = null)
+	public void PlayEvolveAnim(Action p1 = null)
 	{
-		Action<UIProcess, bool> onend = delegate
+		Action<UIProcess, bool> onend = (UIProcess uIProcess, bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 			m_stageEfxStateCtrl.SetToUIStateExtra("Update");
 		};
 		if (uiTask != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, "EnvolveActivate", false, true);
-			CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
-			uiTask.PlayUIProcess(commonUIStateEffectProcess, _1: true, onend);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, "EnvolveActivate", p3: false, p4: true);
+			CommonUIStateEffectProcess p2 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
+			uiTask.PlayUIProcess(p2, p2: true, onend);
 		}
 		else
 		{
-			m_rootStateCtrl.SetToUIStateExtra("EnvolveActivate", _1: false, _1: true, (bool arg) =>
+			m_rootStateCtrl.SetToUIStateExtra("EnvolveActivate", p2: false, p3: true, (bool arg) =>
 			{
 				onend(null, arg);
 			});
 		}
 	}
 
-	public void PlaySmeltAnim(Action _1 = null)
+	public void PlaySmeltAnim(Action p1 = null)
 	{
-		Action<UIProcess, bool> onend = delegate
+		Action<UIProcess, bool> onend = (UIProcess uIProcess, bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		};
 		if (uiTask != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, "SmeltActivate", false, true);
-			CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
-			uiTask.PlayUIProcess(commonUIStateEffectProcess, _1: true, onend);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, "SmeltActivate", p3: false, p4: true);
+			CommonUIStateEffectProcess p2 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
+			uiTask.PlayUIProcess(p2, p2: true, onend);
 		}
 		else
 		{
-			m_rootStateCtrl.SetToUIStateExtra("SmeltActivate", _1: false, _1: true, (bool arg) =>
+			m_rootStateCtrl.SetToUIStateExtra("SmeltActivate", p2: false, p3: true, (bool arg) =>
 			{
 				onend(null, arg);
 			});
@@ -144,37 +144,37 @@ public class HuanShouCrystalGrowCrystalUIController : UIControllerBase
 
 	private void RefreshIcon()
 	{
-		string text = string.Empty;
+		string p = string.Empty;
 		if (m_crystal != null)
 		{
-			ConfigDataSBSectHuanShouCrystalInfo configDataSBSectHuanShouCrystalInfo = m_crystal._0024Fme();
+			ConfigDataSBSectHuanShouCrystalInfo configDataSBSectHuanShouCrystalInfo = m_crystal._0024Une();
 			if (configDataSBSectHuanShouCrystalInfo != null)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataSBSectHuanShouCrystalInfo.ID);
 				if (configDataItemInfo != null)
 				{
-					text = configDataItemInfo.ItemIcon;
+					p = configDataItemInfo.ItemIcon;
 				}
 			}
 		}
-		m_iconImg.SetSpriteSafely(text);
+		m_iconImg.SetSpriteSafely(p);
 	}
 
 	private void RefreshLevel()
 	{
-		int num = ((m_crystal != null) ? m_crystal._0024Gme() : 0);
+		int num = ((m_crystal != null) ? m_crystal._0024Vne() : 0);
 		m_levelTxt.text = num.ToString();
 	}
 
 	private void RefreshStage()
 	{
-		int num = ((m_crystal == null) ? 1 : (m_crystal._0024hme() + 1));
+		int num = ((m_crystal == null) ? 1 : (m_crystal._0024wne() + 1));
 		m_stageNumStateCtrl.SetToUIStateExtra(num.ToString());
 	}
 
 	private void RefreshResetTag()
 	{
-		m_resetTagRoot.SetActiveSafely(m_crystal != null && m_crystal._0024jme());
+		m_resetTagRoot.SetActiveSafely(m_crystal != null && m_crystal._0024yne());
 	}
 
 	private void RefreshPlate()
@@ -205,13 +205,13 @@ public class HuanShouCrystalGrowCrystalUIController : UIControllerBase
 		}
 		if (m_plateCtrl != null)
 		{
-			m_plateCtrl.ShowView(m_plate, _1: false);
+			m_plateCtrl.ShowView(m_plate, p2: false);
 			m_plateCtrl.SetIndexChangeState(GetCrystalIndexOnPlate(m_crystal, m_plate));
 		}
 		m_plateCfg = configDataSBSectHuanShouCrystalPlateInfo;
 	}
 
-	private void OnItemBtnClick(UIControllerBase _1)
+	private void OnItemBtnClick(UIControllerBase p1)
 	{
 		if (EventOnClick != null)
 		{
@@ -219,7 +219,7 @@ public class HuanShouCrystalGrowCrystalUIController : UIControllerBase
 		}
 	}
 
-	private void OnBuffBtnClick(UIControllerBase _1)
+	private void OnBuffBtnClick(UIControllerBase p1)
 	{
 		if (EventOnClick != null)
 		{
@@ -227,13 +227,13 @@ public class HuanShouCrystalGrowCrystalUIController : UIControllerBase
 		}
 	}
 
-	private SBSectHuanShouCrystalPlanInfo GetPlateInfo(int _1)
+	private SBSectHuanShouCrystalPlanInfo GetPlateInfo(int p1)
 	{
-		if (_1 >= 0)
+		if (p1 >= 0)
 		{
-			foreach (SBSectHuanShouCrystalPlanInfo item in GameStaticVar.gamePlayer._0024ude())
+			foreach (SBSectHuanShouCrystalPlanInfo item in GameStaticVar.gamePlayer._0024CEe())
 			{
-				if (item != null && item.PlanIdx == _1)
+				if (item != null && item.PlanIdx == p1)
 				{
 					return item;
 				}
@@ -242,12 +242,12 @@ public class HuanShouCrystalGrowCrystalUIController : UIControllerBase
 		return null;
 	}
 
-	private int GetCrystalIndexOnPlate(SBSectHuanShouCrystalInstance _1, SBSectHuanShouCrystalPlanInfo _1)
+	private int GetCrystalIndexOnPlate(SBSectHuanShouCrystalInstance p1, SBSectHuanShouCrystalPlanInfo p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return -1;
 		}
-		return m_plate.SlotCrystalIdList.IndexOf(_1._0024gme());
+		return m_plate.SlotCrystalIdList.IndexOf(p1._0024vne());
 	}
 }

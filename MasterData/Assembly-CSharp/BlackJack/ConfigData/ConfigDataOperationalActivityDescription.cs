@@ -86,7 +86,7 @@ public sealed class ConfigDataOperationalActivityDescription : IMessage<ConfigDa
 		}
 	}
 
-	public string Name1 => ConfigDataUtils._0024MGb(Name1StrKey);
+	public string Name1 => ConfigDataUtils._0024Shb(Name1StrKey);
 
 	[DebuggerNonUserCode]
 	public string Desc1StrKey
@@ -101,7 +101,7 @@ public sealed class ConfigDataOperationalActivityDescription : IMessage<ConfigDa
 		}
 	}
 
-	public string Desc1 => ConfigDataUtils._0024MGb(Desc1StrKey);
+	public string Desc1 => ConfigDataUtils._0024Shb(Desc1StrKey);
 
 	[DebuggerNonUserCode]
 	public string Name2StrKey
@@ -116,7 +116,7 @@ public sealed class ConfigDataOperationalActivityDescription : IMessage<ConfigDa
 		}
 	}
 
-	public string Name2 => ConfigDataUtils._0024MGb(Name2StrKey);
+	public string Name2 => ConfigDataUtils._0024Shb(Name2StrKey);
 
 	[DebuggerNonUserCode]
 	public string Desc2StrKey
@@ -131,7 +131,7 @@ public sealed class ConfigDataOperationalActivityDescription : IMessage<ConfigDa
 		}
 	}
 
-	public string Desc2 => ConfigDataUtils._0024MGb(Desc2StrKey);
+	public string Desc2 => ConfigDataUtils._0024Shb(Desc2StrKey);
 
 	[DebuggerNonUserCode]
 	public string Name3StrKey
@@ -146,7 +146,7 @@ public sealed class ConfigDataOperationalActivityDescription : IMessage<ConfigDa
 		}
 	}
 
-	public string Name3 => ConfigDataUtils._0024MGb(Name3StrKey);
+	public string Name3 => ConfigDataUtils._0024Shb(Name3StrKey);
 
 	[DebuggerNonUserCode]
 	public string Desc3StrKey
@@ -161,7 +161,7 @@ public sealed class ConfigDataOperationalActivityDescription : IMessage<ConfigDa
 		}
 	}
 
-	public string Desc3 => ConfigDataUtils._0024MGb(Desc3StrKey);
+	public string Desc3 => ConfigDataUtils._0024Shb(Desc3StrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataOperationalActivityDescription()
@@ -169,18 +169,18 @@ public sealed class ConfigDataOperationalActivityDescription : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataOperationalActivityDescription(ConfigDataOperationalActivityDescription _1)
+	public ConfigDataOperationalActivityDescription(ConfigDataOperationalActivityDescription p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GuideGraphicIdList_ = _1.GuideGraphicIdList_.Clone();
-		Name1StrKey_ = _1.Name1StrKey_;
-		Desc1StrKey_ = _1.Desc1StrKey_;
-		Name2StrKey_ = _1.Name2StrKey_;
-		Desc2StrKey_ = _1.Desc2StrKey_;
-		Name3StrKey_ = _1.Name3StrKey_;
-		Desc3StrKey_ = _1.Desc3StrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GuideGraphicIdList_ = p1.GuideGraphicIdList_.Clone();
+		Name1StrKey_ = p1.Name1StrKey_;
+		Desc1StrKey_ = p1.Desc1StrKey_;
+		Name2StrKey_ = p1.Name2StrKey_;
+		Desc2StrKey_ = p1.Desc2StrKey_;
+		Name3StrKey_ = p1.Name3StrKey_;
+		Desc3StrKey_ = p1.Desc3StrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -190,55 +190,55 @@ public sealed class ConfigDataOperationalActivityDescription : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataOperationalActivityDescription);
+		return Equals(p1 as ConfigDataOperationalActivityDescription);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataOperationalActivityDescription _1)
+	public bool Equals(ConfigDataOperationalActivityDescription p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!GuideGraphicIdList_.Equals(_1.GuideGraphicIdList_))
+		if (!GuideGraphicIdList_.Equals(p1.GuideGraphicIdList_))
 		{
 			return false;
 		}
-		if (Name1StrKey != _1.Name1StrKey)
+		if (Name1StrKey != p1.Name1StrKey)
 		{
 			return false;
 		}
-		if (Desc1StrKey != _1.Desc1StrKey)
+		if (Desc1StrKey != p1.Desc1StrKey)
 		{
 			return false;
 		}
-		if (Name2StrKey != _1.Name2StrKey)
+		if (Name2StrKey != p1.Name2StrKey)
 		{
 			return false;
 		}
-		if (Desc2StrKey != _1.Desc2StrKey)
+		if (Desc2StrKey != p1.Desc2StrKey)
 		{
 			return false;
 		}
-		if (Name3StrKey != _1.Name3StrKey)
+		if (Name3StrKey != p1.Name3StrKey)
 		{
 			return false;
 		}
-		if (Desc3StrKey != _1.Desc3StrKey)
+		if (Desc3StrKey != p1.Desc3StrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -288,47 +288,47 @@ public sealed class ConfigDataOperationalActivityDescription : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		GuideGraphicIdList_.WriteTo(_1, _repeated_GuideGraphicIdList_codec);
+		GuideGraphicIdList_.WriteTo(p1, _repeated_GuideGraphicIdList_codec);
 		if (Name1StrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Name1StrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(Name1StrKey);
 		}
 		if (Desc1StrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Desc1StrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(Desc1StrKey);
 		}
 		if (Name2StrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Name2StrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(Name2StrKey);
 		}
 		if (Desc2StrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(Desc2StrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(Desc2StrKey);
 		}
 		if (Name3StrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(Name3StrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(Name3StrKey);
 		}
 		if (Desc3StrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(Desc3StrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(Desc3StrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -373,20 +373,20 @@ public sealed class ConfigDataOperationalActivityDescription : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataOperationalActivityDescription _1)
+	public void MergeFrom(ConfigDataOperationalActivityDescription p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (GuideGraphicIdList_ == CommonFields.DefaultInts)
 		{
 			GuideGraphicIdList_ = CommonFields.TempInts;
-			GuideGraphicIdList_.Add(_1.GuideGraphicIdList_);
+			GuideGraphicIdList_.Add(p1.GuideGraphicIdList_);
 			if (GuideGraphicIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -398,55 +398,55 @@ public sealed class ConfigDataOperationalActivityDescription : IMessage<ConfigDa
 		}
 		else
 		{
-			GuideGraphicIdList_.Add(_1.GuideGraphicIdList_);
+			GuideGraphicIdList_.Add(p1.GuideGraphicIdList_);
 		}
-		if (_1.Name1StrKey.Length != 0)
+		if (p1.Name1StrKey.Length != 0)
 		{
-			Name1StrKey = _1.Name1StrKey;
+			Name1StrKey = p1.Name1StrKey;
 		}
-		if (_1.Desc1StrKey.Length != 0)
+		if (p1.Desc1StrKey.Length != 0)
 		{
-			Desc1StrKey = _1.Desc1StrKey;
+			Desc1StrKey = p1.Desc1StrKey;
 		}
-		if (_1.Name2StrKey.Length != 0)
+		if (p1.Name2StrKey.Length != 0)
 		{
-			Name2StrKey = _1.Name2StrKey;
+			Name2StrKey = p1.Name2StrKey;
 		}
-		if (_1.Desc2StrKey.Length != 0)
+		if (p1.Desc2StrKey.Length != 0)
 		{
-			Desc2StrKey = _1.Desc2StrKey;
+			Desc2StrKey = p1.Desc2StrKey;
 		}
-		if (_1.Name3StrKey.Length != 0)
+		if (p1.Name3StrKey.Length != 0)
 		{
-			Name3StrKey = _1.Name3StrKey;
+			Name3StrKey = p1.Name3StrKey;
 		}
-		if (_1.Desc3StrKey.Length != 0)
+		if (p1.Desc3StrKey.Length != 0)
 		{
-			Desc3StrKey = _1.Desc3StrKey;
+			Desc3StrKey = p1.Desc3StrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (GuideGraphicIdList_ == CommonFields.DefaultInts)
 				{
 					GuideGraphicIdList_ = CommonFields.TempInts;
-					GuideGraphicIdList_.AddEntriesFrom(_1, _repeated_GuideGraphicIdList_codec);
+					GuideGraphicIdList_.AddEntriesFrom(p1, _repeated_GuideGraphicIdList_codec);
 					if (GuideGraphicIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -458,26 +458,26 @@ public sealed class ConfigDataOperationalActivityDescription : IMessage<ConfigDa
 				}
 				else
 				{
-					GuideGraphicIdList_.AddEntriesFrom(_1, _repeated_GuideGraphicIdList_codec);
+					GuideGraphicIdList_.AddEntriesFrom(p1, _repeated_GuideGraphicIdList_codec);
 				}
 				break;
 			case 34u:
-				Name1StrKey = string.Intern(_1.ReadString());
+				Name1StrKey = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				Desc1StrKey = string.Intern(_1.ReadString());
+				Desc1StrKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				Name2StrKey = string.Intern(_1.ReadString());
+				Name2StrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				Desc2StrKey = string.Intern(_1.ReadString());
+				Desc2StrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				Name3StrKey = string.Intern(_1.ReadString());
+				Name3StrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				Desc3StrKey = string.Intern(_1.ReadString());
+				Desc3StrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

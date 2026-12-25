@@ -66,7 +66,7 @@ public sealed class ConfigDataSelfBuildSectOrganRepelInfo : IMessage<ConfigDataS
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSelfBuildSectOrganRepelInfo()
@@ -74,13 +74,13 @@ public sealed class ConfigDataSelfBuildSectOrganRepelInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSelfBuildSectOrganRepelInfo(ConfigDataSelfBuildSectOrganRepelInfo _1)
+	public ConfigDataSelfBuildSectOrganRepelInfo(ConfigDataSelfBuildSectOrganRepelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RepelInfos_ = _1.RepelInfos_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RepelInfos_ = p1.RepelInfos_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -90,35 +90,35 @@ public sealed class ConfigDataSelfBuildSectOrganRepelInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSelfBuildSectOrganRepelInfo);
+		return Equals(p1 as ConfigDataSelfBuildSectOrganRepelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSelfBuildSectOrganRepelInfo _1)
+	public bool Equals(ConfigDataSelfBuildSectOrganRepelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!RepelInfos_.Equals(_1.RepelInfos_))
+		if (!RepelInfos_.Equals(p1.RepelInfos_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,22 +148,22 @@ public sealed class ConfigDataSelfBuildSectOrganRepelInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		RepelInfos_.WriteTo(_1, _repeated_RepelInfos_codec);
+		RepelInfos_.WriteTo(p1, _repeated_RepelInfos_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -188,20 +188,20 @@ public sealed class ConfigDataSelfBuildSectOrganRepelInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSelfBuildSectOrganRepelInfo _1)
+	public void MergeFrom(ConfigDataSelfBuildSectOrganRepelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (RepelInfos_ == CommonFields.DefaultSBSectOrganRepelInfos)
 		{
 			RepelInfos_ = CommonFields.TempSBSectOrganRepelInfos;
-			RepelInfos_.Add(_1.RepelInfos_);
+			RepelInfos_.Add(p1.RepelInfos_);
 			if (RepelInfos_.Count != 0)
 			{
 				CommonFields.TempSBSectOrganRepelInfos = new RepeatedField<SBSectOrganRepelInfo>();
@@ -213,34 +213,34 @@ public sealed class ConfigDataSelfBuildSectOrganRepelInfo : IMessage<ConfigDataS
 		}
 		else
 		{
-			RepelInfos_.Add(_1.RepelInfos_);
+			RepelInfos_.Add(p1.RepelInfos_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (RepelInfos_ == CommonFields.DefaultSBSectOrganRepelInfos)
 				{
 					RepelInfos_ = CommonFields.TempSBSectOrganRepelInfos;
-					RepelInfos_.AddEntriesFrom(_1, _repeated_RepelInfos_codec);
+					RepelInfos_.AddEntriesFrom(p1, _repeated_RepelInfos_codec);
 					if (RepelInfos_.Count != 0)
 					{
 						CommonFields.TempSBSectOrganRepelInfos = new RepeatedField<SBSectOrganRepelInfo>();
@@ -252,11 +252,11 @@ public sealed class ConfigDataSelfBuildSectOrganRepelInfo : IMessage<ConfigDataS
 				}
 				else
 				{
-					RepelInfos_.AddEntriesFrom(_1, _repeated_RepelInfos_codec);
+					RepelInfos_.AddEntriesFrom(p1, _repeated_RepelInfos_codec);
 				}
 				break;
 			case 34u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

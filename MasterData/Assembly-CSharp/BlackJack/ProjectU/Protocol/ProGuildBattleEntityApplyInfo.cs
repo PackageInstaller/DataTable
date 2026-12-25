@@ -78,13 +78,13 @@ public sealed class ProGuildBattleEntityApplyInfo : IMessage<ProGuildBattleEntit
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleEntityApplyInfo(ProGuildBattleEntityApplyInfo _1)
+	public ProGuildBattleEntityApplyInfo(ProGuildBattleEntityApplyInfo p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		IsApply_ = _1.IsApply_;
-		IsAutoApply_ = _1.IsAutoApply_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		IsApply_ = p1.IsApply_;
+		IsAutoApply_ = p1.IsAutoApply_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProGuildBattleEntityApplyInfo : IMessage<ProGuildBattleEntit
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleEntityApplyInfo);
+		return Equals(p1 as ProGuildBattleEntityApplyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleEntityApplyInfo _1)
+	public bool Equals(ProGuildBattleEntityApplyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (IsApply != _1.IsApply)
+		if (IsApply != p1.IsApply)
 		{
 			return false;
 		}
-		if (IsAutoApply != _1.IsAutoApply)
+		if (IsAutoApply != p1.IsAutoApply)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProGuildBattleEntityApplyInfo : IMessage<ProGuildBattleEntit
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Version);
 		}
 		if (IsApply)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsApply);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsApply);
 		}
 		if (IsAutoApply)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsAutoApply);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsAutoApply);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProGuildBattleEntityApplyInfo : IMessage<ProGuildBattleEntit
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleEntityApplyInfo _1)
+	public void MergeFrom(ProGuildBattleEntityApplyInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.IsApply)
+			if (p1.IsApply)
 			{
-				IsApply = _1.IsApply;
+				IsApply = p1.IsApply;
 			}
-			if (_1.IsAutoApply)
+			if (p1.IsAutoApply)
 			{
-				IsAutoApply = _1.IsAutoApply;
+				IsAutoApply = p1.IsAutoApply;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 16u:
-				IsApply = _1.ReadBool();
+				IsApply = p1.ReadBool();
 				break;
 			case 24u:
-				IsAutoApply = _1.ReadBool();
+				IsAutoApply = p1.ReadBool();
 				break;
 			}
 		}

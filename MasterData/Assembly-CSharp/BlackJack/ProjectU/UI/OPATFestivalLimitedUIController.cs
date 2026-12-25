@@ -92,7 +92,7 @@ public class OPATFestivalLimitedUIController : OPATPanelBaseUIController
 		m_fireWork5 = transform.Find("Detail/Fireworks/Itembanner5").GetComponent<CommonUIStateController>();
 		m_giftPackageTemplate = transform.Find("Detail/Item").gameObject;
 		GameObjectUtility.AddControllerToGameObject<FestivalGiftBoxUIController>(m_giftPackageTemplate);
-		m_giftPackageTemplate.SetActiveSafely(_1: false);
+		m_giftPackageTemplate.SetActiveSafely(p2: false);
 		m_fireWorkList.Add(m_fireWork1);
 		m_fireWorkList.Add(m_fireWork2);
 		m_fireWorkList.Add(m_fireWork3);
@@ -100,9 +100,9 @@ public class OPATFestivalLimitedUIController : OPATPanelBaseUIController
 		m_fireWorkList.Add(m_fireWork5);
 	}
 
-	public override void OpenInfo(ILBOperationalActivityBase _1)
+	public override void OpenInfo(ILBOperationalActivityBase p1)
 	{
-		base.OpenInfo(_1);
+		base.OpenInfo(p1);
 		GameStaticVar.playerContext.EventOnGiftStoreBuyItemNtf += OnPlayerBoughtGift;
 	}
 
@@ -112,11 +112,11 @@ public class OPATFestivalLimitedUIController : OPATPanelBaseUIController
 		GameStaticVar.playerContext.EventOnGiftStoreBuyItemNtf -= OnPlayerBoughtGift;
 	}
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = _1._0024QIe();
-		m_dateDurationText.text = OperateActivityUIUtil.GetActivityTimeDurationWithoutPrefix(_1);
+		base.UpdateInfo(p1);
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = p1._0024Fke();
+		m_dateDurationText.text = OperateActivityUIUtil.GetActivityTimeDurationWithoutPrefix(p1);
 		StartCoroutine(FireWorkCoroutine());
 		int count = configDataOperationalActivityInfo.OperationalActivityParms.Count;
 		List<GameObject> list;
@@ -137,15 +137,15 @@ public class OPATFestivalLimitedUIController : OPATPanelBaseUIController
 		}
 		for (int i = 0; i < count; i++)
 		{
-			int p = configDataOperationalActivityInfo.OperationalActivityParms.get_Item(i).P1;
-			ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p);
-			DateTime dateTime = GameStaticVar.gamePlayer._0024NTd();
-			if (!(configDataGiftStoreItemInfo.ShowStartDateTime > dateTime) && !(configDataGiftStoreItemInfo.ShowEndDateTime <= dateTime) && configDataGiftStoreItemInfo.PlayerBuyMinLevel <= GameStaticVar.gamePlayer._0024uiD() && i < list.Count)
+			int p2 = configDataOperationalActivityInfo.OperationalActivityParms.get_Item(i).P1;
+			ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p2);
+			DateTime dateTime = GameStaticVar.gamePlayer._0024PUd();
+			if (!(configDataGiftStoreItemInfo.ShowStartDateTime > dateTime) && !(configDataGiftStoreItemInfo.ShowEndDateTime <= dateTime) && configDataGiftStoreItemInfo.PlayerBuyMinLevel <= GameStaticVar.gamePlayer._0024wjD() && i < list.Count)
 			{
-				FestivalGiftBoxUIController festivalGiftBoxUIController = LoadTemplateOntoParent(list.get_Item(i), out var _2);
+				FestivalGiftBoxUIController festivalGiftBoxUIController = LoadTemplateOntoParent(list.get_Item(i), out var p3);
 				ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo2 = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(configDataOperationalActivityInfo.OperationalActivityParms.get_Item(i).P1);
-				festivalGiftBoxUIController.UpdateView(configDataGiftStoreItemInfo2, m_discountPositions.get_Item(i), m_discountBoardColors.get_Item(i), GameStaticVar.gamePlayer._0024vYD(ActivityInstanceId));
-				if (_2)
+				festivalGiftBoxUIController.UpdateView(configDataGiftStoreItemInfo2, m_discountPositions.get_Item(i), m_discountBoardColors.get_Item(i), GameStaticVar.gamePlayer._0024xZD(ActivityInstanceId));
+				if (p3)
 				{
 					festivalGiftBoxUIController.EventOnBoxClicked += OnBoxClicked;
 				}
@@ -153,16 +153,16 @@ public class OPATFestivalLimitedUIController : OPATPanelBaseUIController
 		}
 		for (int j = configDataOperationalActivityInfo.OperationalActivityParms.Count; j < list.Count; j++)
 		{
-			list.get_Item(j).SetActiveSafely(_1: false);
+			list.get_Item(j).SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnBoxClicked(int _1)
+	private void OnBoxClicked(int p1)
 	{
 		GiftWareItemData giftWareItemData = new GiftWareItemData
 		{
-			ItemCfg = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1),
-			StoreItem = GameStaticVar.gamePlayer._0024lzD(_1)
+			ItemCfg = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p1),
+			StoreItem = GameStaticVar.gamePlayer._0024nae(p1)
 		};
 		if (giftWareItemData.CanBuy)
 		{
@@ -178,26 +178,26 @@ public class OPATFestivalLimitedUIController : OPATPanelBaseUIController
 		}
 	}
 
-	private bool OnBuyCallBack(int _1)
+	private bool OnBuyCallBack(int p1)
 	{
-		bool result = GameDoPay.GiftStoreBuyReq(m_curGiftData.ItemCfg, _1);
+		bool result = GameDoPay.GiftStoreBuyReq(m_curGiftData.ItemCfg, p1);
 		if (m_onPanelItemClickCb != null)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024vYD(ActivityInstanceId);
-			ActivityParam arg = iLBOperationalActivityBase._0024QIe().OperationalActivityParms.Find((ActivityParam activityParam) => activityParam.P1 == m_curGiftData.ItemCfg.ID);
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xZD(ActivityInstanceId);
+			ActivityParam arg = iLBOperationalActivityBase._0024Fke().OperationalActivityParms.Find((ActivityParam activityParam) => activityParam.P1 == m_curGiftData.ItemCfg.ID);
 			m_onPanelItemClickCb(iLBOperationalActivityBase, arg);
 		}
 		return result;
 	}
 
-	private bool OnBuyCollectionCallBack(int[] _1, bool _1, string _1)
+	private bool OnBuyCollectionCallBack(int[] p1, bool p2, string p3)
 	{
 		bool result = false;
-		if (!_1)
+		if (!p2)
 		{
 			return result;
 		}
-		int[] array = (from result2 in _1
+		int[] array = (from result2 in p1
 			where result2 >= 0
 			select (result2)).ToArray();
 		GiftStoreCollectionItemCustomParams giftStoreCollectionItemCustomParams = new GiftStoreCollectionItemCustomParams();
@@ -206,39 +206,39 @@ public class OPATFestivalLimitedUIController : OPATPanelBaseUIController
 		{
 			giftStoreCollectionItemCustomParams.SelectIndexes.Add(item);
 		}
-		giftStoreCollectionItemCustomParams.chargeId = _1;
-		string text = JsonConvert.SerializeObject(giftStoreCollectionItemCustomParams);
-		result = GameDoPay.GiftStoreBuyReq(m_curGiftData.ItemCfg, 1, text);
+		giftStoreCollectionItemCustomParams.chargeId = p3;
+		string p4 = JsonConvert.SerializeObject(giftStoreCollectionItemCustomParams);
+		result = GameDoPay.GiftStoreBuyReq(m_curGiftData.ItemCfg, 1, p4);
 		if (m_onPanelItemClickCb != null)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024vYD(ActivityInstanceId);
-			ActivityParam arg = iLBOperationalActivityBase._0024QIe().OperationalActivityParms.Find((ActivityParam activityParam) => activityParam.P1 == m_curGiftData.ItemCfg.ID);
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xZD(ActivityInstanceId);
+			ActivityParam arg = iLBOperationalActivityBase._0024Fke().OperationalActivityParms.Find((ActivityParam activityParam) => activityParam.P1 == m_curGiftData.ItemCfg.ID);
 			m_onPanelItemClickCb(iLBOperationalActivityBase, arg);
 		}
 		return result;
 	}
 
-	private void OnPlayerBoughtGift(string _1)
+	private void OnPlayerBoughtGift(string p1)
 	{
 		GameDoPay.CheckOrderReward();
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024vYD(ActivityInstanceId);
-		UpdateInfo(iLBOperationalActivityBase);
+		ILBOperationalActivityBase p2 = GameStaticVar.gamePlayer._0024xZD(ActivityInstanceId);
+		UpdateInfo(p2);
 	}
 
-	private FestivalGiftBoxUIController LoadTemplateOntoParent(GameObject _1, out bool _1)
+	private FestivalGiftBoxUIController LoadTemplateOntoParent(GameObject p1, out bool p2)
 	{
-		_1 = false;
-		if (_1.transform.childCount != 0)
+		p2 = false;
+		if (p1.transform.childCount != 0)
 		{
-			return _1.GetComponentInChildren<FestivalGiftBoxUIController>();
+			return p1.GetComponentInChildren<FestivalGiftBoxUIController>();
 		}
-		_1 = true;
+		p2 = true;
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_giftPackageTemplate);
-		gameObject.SetParent(_1);
+		gameObject.SetParent(p1);
 		gameObject.transform.localPosition = Vector3.zero;
 		gameObject.transform.localScale = Vector3.one;
 		FestivalGiftBoxUIController component = gameObject.GetComponent<FestivalGiftBoxUIController>();
-		component.Initlize(typeof(FestivalGiftBoxUIController).Name, _1: true);
+		component.Initlize(typeof(FestivalGiftBoxUIController).Name, p2: true);
 		return component;
 	}
 

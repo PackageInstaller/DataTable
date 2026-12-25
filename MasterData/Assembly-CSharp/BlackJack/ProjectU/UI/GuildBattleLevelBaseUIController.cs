@@ -50,46 +50,46 @@ public class GuildBattleLevelBaseUIController : UIControllerBase
 				m_goalList.Add(GameObjectUtility.AddControllerToGameObject<GuildBattleGoalUIController>(child));
 			}
 		}
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), transform);
-		PrefabControllerCreater.CreateAllControllers(gameObject);
-		gameObject.SetActiveSafely(_1: false);
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), transform);
+		PrefabControllerCreater.CreateAllControllers(p);
+		p.SetActiveSafely(p2: false);
 		foreach (GameObject child2 in m_rewardRoot.GetChildren())
 		{
-			CommonItemIconUIController component = GameObjectInstanteUtil.Instantiate(gameObject, child2.transform).GetComponent<CommonItemIconUIController>();
+			CommonItemIconUIController component = GameObjectInstanteUtil.Instantiate(p, child2.transform).GetComponent<CommonItemIconUIController>();
 			component.RegisterDefaultItemClick();
 			m_rewardList.Add(component);
 		}
 	}
 
-	public virtual void UpdatePanel(int _1, List<ItemInfo> _1)
+	public virtual void UpdatePanel(int p1, List<ItemInfo> p2)
 	{
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1);
 		m_image.sprite = AssetUtility.GetSprite(configDataBattleSceneInfo.MinMap);
-		m_titleText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.SceneNameStrKey);
+		m_titleText.text = ConfigDataUtils._0024Shb(configDataBattleSceneInfo.SceneNameStrKey);
 		List<ConfigDataBattleAchievementInfo> battleAchievementInfos = configDataBattleSceneInfo.BattleAchievementInfos;
 		for (int i = 0; i < m_goalList.Count; i++)
 		{
 			if (i < battleAchievementInfos.Count)
 			{
-				m_goalList.get_Item(i).UpdateItem(battleAchievementInfos.get_Item(i).DescStrKey, battleAchievementInfos.get_Item(i).ID, _1);
+				m_goalList.get_Item(i).UpdateItem(battleAchievementInfos.get_Item(i).DescStrKey, battleAchievementInfos.get_Item(i).ID, p1);
 			}
 		}
 		for (int j = 0; j < m_rewardList.Count; j++)
 		{
-			if (j < _1.Count)
+			if (j < p2.Count)
 			{
-				m_rewardList.get_Item(j).SetActiveSafely(_1: true);
-				m_rewardList.get_Item(j).SetItemInfo(_1.get_Item(j));
+				m_rewardList.get_Item(j).SetActiveSafely(p2: true);
+				m_rewardList.get_Item(j).SetItemInfo(p2.get_Item(j));
 			}
 			else
 			{
-				m_rewardList.get_Item(j).SetActiveSafely(_1: false);
+				m_rewardList.get_Item(j).SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	public virtual UIProcess GetShowOrCloseUIProcess(bool _1)
+	public virtual UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 }

@@ -95,14 +95,14 @@ public sealed class ConfigDataGodDemonLinkSlotRatioInfo : IMessage<ConfigDataGod
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGodDemonLinkSlotRatioInfo(ConfigDataGodDemonLinkSlotRatioInfo _1)
+	public ConfigDataGodDemonLinkSlotRatioInfo(ConfigDataGodDemonLinkSlotRatioInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Rarity_ = _1.Rarity_;
-		Star_ = _1.Star_;
-		Ratio_ = _1.Ratio_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Rarity_ = p1.Rarity_;
+		Star_ = p1.Star_;
+		Ratio_ = p1.Ratio_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataGodDemonLinkSlotRatioInfo : IMessage<ConfigDataGod
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGodDemonLinkSlotRatioInfo);
+		return Equals(p1 as ConfigDataGodDemonLinkSlotRatioInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGodDemonLinkSlotRatioInfo _1)
+	public bool Equals(ConfigDataGodDemonLinkSlotRatioInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (Star != _1.Star)
+		if (Star != p1.Star)
 		{
 			return false;
 		}
-		if (Ratio != _1.Ratio)
+		if (Ratio != p1.Ratio)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataGodDemonLinkSlotRatioInfo : IMessage<ConfigDataGod
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Rarity);
 		}
 		if (Star != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Star);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Star);
 		}
 		if (Ratio != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Ratio);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Ratio);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataGodDemonLinkSlotRatioInfo : IMessage<ConfigDataGod
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGodDemonLinkSlotRatioInfo _1)
+	public void MergeFrom(ConfigDataGodDemonLinkSlotRatioInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Rarity != Rarity.Rarity_None)
+			if (p1.Rarity != Rarity.Rarity_None)
 			{
-				Rarity = _1.Rarity;
+				Rarity = p1.Rarity;
 			}
-			if (_1.Star != 0)
+			if (p1.Star != 0)
 			{
-				Star = _1.Star;
+				Star = p1.Star;
 			}
-			if (_1.Ratio != 0)
+			if (p1.Ratio != 0)
 			{
-				Ratio = _1.Ratio;
+				Ratio = p1.Ratio;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 32u:
-				Star = _1.ReadInt32();
+				Star = p1.ReadInt32();
 				break;
 			case 40u:
-				Ratio = _1.ReadInt32();
+				Ratio = p1.ReadInt32();
 				break;
 			}
 		}

@@ -51,9 +51,9 @@ public abstract class PeakArenaResultSceneCtrlBase : UIControllerBase
 
 	private Action m_onTrackEnd;
 
-	public void Init(List<GameObject> _1, BattleResultDataCollection _1)
+	public void Init(List<GameObject> p1, BattleResultDataCollection p2)
 	{
-		m_sceneRootObjs = _1;
+		m_sceneRootObjs = p1;
 		m_inited = m_sceneRootObjs != null && m_sceneRootObjs.Count > 0;
 		if (m_inited)
 		{
@@ -61,19 +61,19 @@ public abstract class PeakArenaResultSceneCtrlBase : UIControllerBase
 			m_mvpCampRoot = FindSceneNodeByName("CampConfig_1");
 			m_teamCameraRoot = FindSceneNodeByName("CampMapCinemachineCamera_5");
 			m_teamCampRoot = FindSceneNodeByName("CampConfig_5");
-			OnInit(_1);
+			OnInit(p2);
 		}
 	}
 
-	protected virtual void OnInit(BattleResultDataCollection _1)
+	protected virtual void OnInit(BattleResultDataCollection p1)
 	{
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		if (m_inited && _1 != null)
+		if (m_inited && p1 != null)
 		{
-			m_collection = _1;
+			m_collection = p1;
 		}
 	}
 
@@ -111,18 +111,18 @@ public abstract class PeakArenaResultSceneCtrlBase : UIControllerBase
 	{
 	}
 
-	public void StartCameraTrack(Action _1)
+	public void StartCameraTrack(Action p1)
 	{
 		GameObject activeCameraRoot = GetActiveCameraRoot();
 		if (activeCameraRoot == null)
 		{
-			_1?.Invoke();
+			p1?.Invoke();
 			return;
 		}
 		CinemachineTrackedDolly cinemachineTrackedDolly = activeCameraRoot.GetComponentInChildren<CinemachineVirtualCamera>()?.GetCinemachineComponent<CinemachineTrackedDolly>();
 		if (cinemachineTrackedDolly == null || cinemachineTrackedDolly.m_Path == null)
 		{
-			_1?.Invoke();
+			p1?.Invoke();
 			return;
 		}
 		m_trackDolly = cinemachineTrackedDolly;
@@ -138,16 +138,16 @@ public abstract class PeakArenaResultSceneCtrlBase : UIControllerBase
 		m_trackEndPos = cinemachineTrackedDolly.m_Path.MinPos + (cinemachineTrackedDolly.m_Path.MaxPos - cinemachineTrackedDolly.m_Path.MinPos) * num;
 		m_trackCurrentTime = 0f;
 		m_trackTotalTime = ((component != null) ? component.m_smoothZoomTotalTime : 2f);
-		m_onTrackEnd = _1;
+		m_onTrackEnd = p1;
 		m_isTracking = true;
 		cinemachineTrackedDolly.m_PathPosition = m_trackStartPos;
 	}
 
-	private void UpdateCameraTrack(float _1)
+	private void UpdateCameraTrack(float p1)
 	{
 		if (m_isTracking)
 		{
-			m_trackCurrentTime += _1;
+			m_trackCurrentTime += p1;
 			float num = Mathf.Clamp01(m_trackCurrentTime / m_trackTotalTime);
 			m_trackDolly.m_PathPosition = Mathf.LerpUnclamped(m_trackStartPos, m_trackEndPos, Easing.Sinusoidal.InOut(num));
 			if (num >= 1f)
@@ -173,15 +173,15 @@ public abstract class PeakArenaResultSceneCtrlBase : UIControllerBase
 
 	protected abstract GameObject GetActiveCameraRoot();
 
-	private GameObject FindSceneNodeByName(string _1)
+	private GameObject FindSceneNodeByName(string p1)
 	{
-		if (string.IsNullOrEmpty(_1) || m_sceneRootObjs == null)
+		if (string.IsNullOrEmpty(p1) || m_sceneRootObjs == null)
 		{
 			return null;
 		}
 		foreach (GameObject sceneRootObj in m_sceneRootObjs)
 		{
-			if (!(sceneRootObj == null) && sceneRootObj.name == _1)
+			if (!(sceneRootObj == null) && sceneRootObj.name == p1)
 			{
 				return sceneRootObj;
 			}

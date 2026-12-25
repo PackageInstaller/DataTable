@@ -6,15 +6,15 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorCompBufTriggerProcess : IBattleActorComp, ICommonActorComp, ILogicEventListener
 {
-	void _0024FrC(BattleStageType _1, bool _1, int _1, BattleActorBase _1);
+	void _0024esC(BattleStageType p1, bool p2, int p3, BattleActorBase p4);
 
-	bool _0024grC(List<ActorBufBase> _1, BufFuncType _1, Func<ActorBufBase, bool> _1 = null);
+	bool _0024EsC(List<ActorBufBase> p1, BufFuncType p2, Func<ActorBufBase, bool> p3 = null);
 
-	void _0024hrC();
+	void _0024FsC();
 
-	void _0024GrC();
+	void _0024fsC();
 
-	bool _0024HrC(bool _1);
+	bool _0024gsC(bool p1);
 
-	void _0024irC();
+	void _0024GsC();
 }

@@ -34,9 +34,9 @@ public class TeamCancelReadyNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnTeamCancelReadyAck(int _1)
+	private void OnTeamCancelReadyAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

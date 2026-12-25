@@ -95,14 +95,14 @@ public sealed class ProFaBaoModeLimitOpenInfo : IMessage<ProFaBaoModeLimitOpenIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProFaBaoModeLimitOpenInfo(ProFaBaoModeLimitOpenInfo _1)
+	public ProFaBaoModeLimitOpenInfo(ProFaBaoModeLimitOpenInfo p1)
 		: this()
 	{
-		LimitModeId_ = _1.LimitModeId_;
-		StartDate_ = _1.StartDate_;
-		EndDate_ = _1.EndDate_;
-		SourceFrom_ = _1.SourceFrom_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LimitModeId_ = p1.LimitModeId_;
+		StartDate_ = p1.StartDate_;
+		EndDate_ = p1.EndDate_;
+		SourceFrom_ = p1.SourceFrom_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProFaBaoModeLimitOpenInfo : IMessage<ProFaBaoModeLimitOpenIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProFaBaoModeLimitOpenInfo);
+		return Equals(p1 as ProFaBaoModeLimitOpenInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProFaBaoModeLimitOpenInfo _1)
+	public bool Equals(ProFaBaoModeLimitOpenInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LimitModeId != _1.LimitModeId)
+		if (LimitModeId != p1.LimitModeId)
 		{
 			return false;
 		}
-		if (StartDate != _1.StartDate)
+		if (StartDate != p1.StartDate)
 		{
 			return false;
 		}
-		if (EndDate != _1.EndDate)
+		if (EndDate != p1.EndDate)
 		{
 			return false;
 		}
-		if (SourceFrom != _1.SourceFrom)
+		if (SourceFrom != p1.SourceFrom)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProFaBaoModeLimitOpenInfo : IMessage<ProFaBaoModeLimitOpenIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LimitModeId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(LimitModeId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(LimitModeId);
 		}
 		if (StartDate != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(StartDate);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(StartDate);
 		}
 		if (EndDate != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(EndDate);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(EndDate);
 		}
 		if (SourceFrom != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SourceFrom);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SourceFrom);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProFaBaoModeLimitOpenInfo : IMessage<ProFaBaoModeLimitOpenIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProFaBaoModeLimitOpenInfo _1)
+	public void MergeFrom(ProFaBaoModeLimitOpenInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.LimitModeId != 0)
+			if (p1.LimitModeId != 0)
 			{
-				LimitModeId = _1.LimitModeId;
+				LimitModeId = p1.LimitModeId;
 			}
-			if (_1.StartDate != 0L)
+			if (p1.StartDate != 0L)
 			{
-				StartDate = _1.StartDate;
+				StartDate = p1.StartDate;
 			}
-			if (_1.EndDate != 0L)
+			if (p1.EndDate != 0L)
 			{
-				EndDate = _1.EndDate;
+				EndDate = p1.EndDate;
 			}
-			if (_1.SourceFrom != 0)
+			if (p1.SourceFrom != 0)
 			{
-				SourceFrom = _1.SourceFrom;
+				SourceFrom = p1.SourceFrom;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LimitModeId = _1.ReadInt32();
+				LimitModeId = p1.ReadInt32();
 				break;
 			case 16u:
-				StartDate = _1.ReadInt64();
+				StartDate = p1.ReadInt64();
 				break;
 			case 24u:
-				EndDate = _1.ReadInt64();
+				EndDate = p1.ReadInt64();
 				break;
 			case 32u:
-				SourceFrom = _1.ReadInt32();
+				SourceFrom = p1.ReadInt32();
 				break;
 			}
 		}

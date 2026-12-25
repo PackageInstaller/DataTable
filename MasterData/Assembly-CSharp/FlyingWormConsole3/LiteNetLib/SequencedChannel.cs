@@ -20,16 +20,16 @@ internal sealed class SequencedChannel : BaseChannel
 
 	private long _lastPacketSendTime;
 
-	public SequencedChannel(NetPeer _1, bool _1, byte _1)
-		: base(_1)
+	public SequencedChannel(NetPeer p1, bool p2, byte p3)
+		: base(p1)
 	{
-		_id = _1;
-		_reliable = _1;
+		_id = p3;
+		_reliable = p2;
 		if (_reliable)
 		{
 			_ackPacket = new NetPacket(PacketProperty.Ack, 0)
 			{
-				ChannelId = _1
+				ChannelId = p3
 			};
 		}
 	}
@@ -81,31 +81,31 @@ internal sealed class SequencedChannel : BaseChannel
 		return _lastPacket != null;
 	}
 
-	public override bool ProcessPacket(NetPacket _1)
+	public override bool ProcessPacket(NetPacket p1)
 	{
-		if (_1.IsFragmented)
+		if (p1.IsFragmented)
 		{
 			return false;
 		}
-		if (_1.Property == PacketProperty.Ack)
+		if (p1.Property == PacketProperty.Ack)
 		{
-			if (_reliable && _lastPacket != null && _1.Sequence == _lastPacket.Sequence)
+			if (_reliable && _lastPacket != null && p1.Sequence == _lastPacket.Sequence)
 			{
 				_lastPacket = null;
 			}
 			return false;
 		}
-		int num = NetUtils.RelativeSequenceNumber(_1.Sequence, _remoteSequence);
+		int num = NetUtils.RelativeSequenceNumber(p1.Sequence, _remoteSequence);
 		bool result = false;
-		if (_1.Sequence < 32768 && num > 0)
+		if (p1.Sequence < 32768 && num > 0)
 		{
 			if (Peer.NetManager.EnableStatistics)
 			{
 				Peer.Statistics.AddPacketLoss(num - 1);
 				Peer.NetManager.Statistics.AddPacketLoss(num - 1);
 			}
-			_remoteSequence = _1.Sequence;
-			Peer.NetManager.CreateReceiveEvent(_1, (!_reliable) ? DeliveryMethod.Sequenced : DeliveryMethod.ReliableSequenced, 4, Peer);
+			_remoteSequence = p1.Sequence;
+			Peer.NetManager.CreateReceiveEvent(p1, (!_reliable) ? DeliveryMethod.Sequenced : DeliveryMethod.ReliableSequenced, 4, Peer);
 			result = true;
 		}
 		if (_reliable)

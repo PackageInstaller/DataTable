@@ -7,9 +7,9 @@ public class ChangeNameplateNetTask : NetWorkTaskBase
 {
 	private int m_nameplateId;
 
-	public ChangeNameplateNetTask(int _1)
+	public ChangeNameplateNetTask(int p1)
 	{
-		m_nameplateId = _1;
+		m_nameplateId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +33,9 @@ public class ChangeNameplateNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendChangeTitleReq(m_nameplateId);
 	}
 
-	protected void OnNameplateSetAck(int _1)
+	protected void OnNameplateSetAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

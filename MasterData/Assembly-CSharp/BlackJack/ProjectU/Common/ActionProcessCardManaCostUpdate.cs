@@ -10,8 +10,8 @@ public class ActionProcessCardManaCostUpdate : ActionProcess
 
 	public int m_cost;
 
-	public ActionProcessCardManaCostUpdate(int _1)
-		: base(_1)
+	public ActionProcessCardManaCostUpdate(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_CardManaCostUpdate;
 	}

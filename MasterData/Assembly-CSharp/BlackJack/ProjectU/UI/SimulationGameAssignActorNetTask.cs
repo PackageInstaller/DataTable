@@ -13,12 +13,12 @@ public sealed class SimulationGameAssignActorNetTask : NetWorkTaskBase<Simulatio
 
 	public bool BAdd { get; private set; }
 
-	public SimulationGameAssignActorNetTask(int _1, int _1, List<int> _1, bool _1)
+	public SimulationGameAssignActorNetTask(int p1, int p2, List<int> p3, bool p4)
 	{
-		EntryId = _1;
-		TitleId = _1;
-		ActorIds = _1;
-		BAdd = _1;
+		EntryId = p1;
+		TitleId = p2;
+		ActorIds = p3;
+		BAdd = p4;
 		m_autoRetry = false;
 	}
 
@@ -34,9 +34,9 @@ public sealed class SimulationGameAssignActorNetTask : NetWorkTaskBase<Simulatio
 		GameStaticVar.playerContext.EventOnSimulationGameAssignActorAck -= OnAssignActor;
 	}
 
-	private void OnAssignActor(int _1, int _1, int _1)
+	private void OnAssignActor(int p1, int p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

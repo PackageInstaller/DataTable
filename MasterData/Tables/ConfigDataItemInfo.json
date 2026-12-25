@@ -17224,6 +17224,34 @@
     "ItemDescStrKey": "ST:176700"
   },
   {
+    "ID": 5559234,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Item",
+    "Stackable": true,
+    "FunType": "ItemFunType_SelfTreasureBox",
+    "FunParams": [
+      5559234
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/StorePackage01_ABS/Icon_Package_287.png@Icon_Package_287",
+    "RewardSortIndex": 99999,
+    "ItemNameStrKey": "ST:262312",
+    "ItemDescStrKey": "ST:276443"
+  },
+  {
+    "ID": 5559235,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Item",
+    "Stackable": true,
+    "FunType": "ItemFunType_SelfTreasureBox",
+    "FunParams": [
+      5559235
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/StorePackage01_ABS/Icon_Package_298.png@Icon_Package_298",
+    "RewardSortIndex": 99999,
+    "ItemNameStrKey": "ST:275081",
+    "ItemDescStrKey": "ST:276842"
+  },
+  {
     "ID": 5559299,
     "Rarity": "Rarity_SSR",
     "ItemType": "ItemType_Item",
@@ -17874,6 +17902,21 @@
     "QATest": 1,
     "RewardSortIndex": 30000,
     "ItemNameStrKey": "ST:211401",
+    "ItemDescStrKey": "ST:212260"
+  },
+  {
+    "ID": 55661005,
+    "Rarity": "Rarity_SR",
+    "ItemType": "ItemType_Item",
+    "DirectUse": true,
+    "FunType": "ItemFunType_TreasureBox",
+    "FunParams": [
+      401031105
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/StorePackage01_ABS/icon_weijie_37.png@icon_weijie_37",
+    "QATest": 1,
+    "RewardSortIndex": 30000,
+    "ItemNameStrKey": "ST:274924",
     "ItemDescStrKey": "ST:212260"
   },
   {
@@ -21438,7 +21481,7 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/I5551130.png@I5551130",
     "RewardSortIndex": 40000,
     "ItemNameStrKey": "ST:212200",
-    "ItemDescStrKey": "ST:273319"
+    "ItemDescStrKey": "ST:273539"
   },
   {
     "ID": 55662249,
@@ -21454,8 +21497,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/skinselectbox_Taozhuang.PNG@skinselectbox_Taozhuang",
     "RewardSortIndex": 40001,
     "BoxInfo": 1,
-    "ItemNameStrKey": "ST:273381",
-    "ItemDescStrKey": "ST:273425"
+    "ItemNameStrKey": "ST:273537",
+    "ItemDescStrKey": "ST:273540"
   },
   {
     "ID": 55662250,
@@ -21501,7 +21544,98 @@
     "RewardSortIndex": 40000,
     "BoxInfo": 1,
     "ItemNameStrKey": "ST:258853",
-    "ItemDescStrKey": "ST:273858"
+    "ItemDescStrKey": "ST:273972"
+  },
+  {
+    "ID": 55662253,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Item",
+    "Stackable": true,
+    "FunType": "ItemFunType_SelfSkinBox",
+    "FunParams": [
+      55662253
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/I555201101.PNG@I555201101",
+    "RewardSortIndex": 40000,
+    "BoxInfo": 1,
+    "ItemNameStrKey": "ST:258853",
+    "ItemDescStrKey": "ST:258855"
+  },
+  {
+    "ID": 55662254,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Item",
+    "Stackable": true,
+    "FunType": "ItemFunType_SelfSkinBox",
+    "FunParams": [
+      55662254
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/skinselectbox2.PNG@skinselectbox2",
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:274514",
+    "ItemDescStrKey": "ST:276894"
+  },
+  {
+    "ID": 55662255,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Item",
+    "Stackable": true,
+    "FunType": "ItemFunType_SelfSkinBox",
+    "FunParams": [
+      55662255
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/skinselectbox.PNG@skinselectbox",
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:274515",
+    "ItemDescStrKey": "ST:276895"
+  },
+  {
+    "ID": 55662256,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Item",
+    "Stackable": true,
+    "FunType": "ItemFunType_SelfSkinBox",
+    "FunParams": [
+      55662256
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/skinselectbox.PNG@skinselectbox",
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:123790",
+    "ItemDescStrKey": "ST:149402"
+  },
+  {
+    "ID": 55662257,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Item",
+    "Stackable": true,
+    "FunType": "ItemFunType_SelfTreasureBox",
+    "FunParams": [
+      55662257
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/I5551130.png@I5551130",
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:212200",
+    "ItemDescStrKey": "ST:274914"
+  },
+  {
+    "ID": 55662258,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Item",
+    "Stackable": true,
+    "FunType": "ItemFunType_SelfSkinBox",
+    "FunParams": [
+      55662258
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/skinselectbox.PNG@skinselectbox",
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:276300",
+    "ItemDescStrKey": "ST:276578"
   },
   {
     "ID": 55670001,
@@ -25916,7 +26050,7 @@
     "Hidden": true,
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/CourseNameCard_74.png@CourseNameCard_74",
     "RewardSortIndex": 10000,
-    "ItemNameStrKey": "ST:273172",
+    "ItemNameStrKey": "ST:273522",
     "ItemDescStrKey": "ST:84941"
   },
   {
@@ -25928,7 +26062,7 @@
     "Hidden": true,
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/CourseNameCard_75.png@CourseNameCard_75",
     "RewardSortIndex": 10000,
-    "ItemNameStrKey": "ST:273173",
+    "ItemNameStrKey": "ST:273523",
     "ItemDescStrKey": "ST:84941"
   },
   {
@@ -25940,7 +26074,7 @@
     "Hidden": true,
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/CourseNameCard_76.png@CourseNameCard_76",
     "RewardSortIndex": 10000,
-    "ItemNameStrKey": "ST:273174",
+    "ItemNameStrKey": "ST:273524",
     "ItemDescStrKey": "ST:84941"
   },
   {
@@ -25952,7 +26086,7 @@
     "Hidden": true,
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/CourseNameCard_77.png@CourseNameCard_77",
     "RewardSortIndex": 10000,
-    "ItemNameStrKey": "ST:273175",
+    "ItemNameStrKey": "ST:273525",
     "ItemDescStrKey": "ST:84941"
   },
   {
@@ -25966,6 +26100,42 @@
     "RewardSortIndex": 10000,
     "ItemNameStrKey": "ST:184498",
     "ItemDescStrKey": "ST:186278"
+  },
+  {
+    "ID": 201200199,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Item",
+    "DirectUse": true,
+    "FunType": "ItemFunType_AddTitle",
+    "Hidden": true,
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/CourseNameCard_78.png@CourseNameCard_78",
+    "RewardSortIndex": 10000,
+    "ItemNameStrKey": "ST:274565",
+    "ItemDescStrKey": "ST:84941"
+  },
+  {
+    "ID": 201200200,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Item",
+    "DirectUse": true,
+    "FunType": "ItemFunType_AddTitle",
+    "Hidden": true,
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/CourseNameCard_79.png@CourseNameCard_79",
+    "RewardSortIndex": 10000,
+    "ItemNameStrKey": "ST:274566",
+    "ItemDescStrKey": "ST:84941"
+  },
+  {
+    "ID": 201200201,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Item",
+    "DirectUse": true,
+    "FunType": "ItemFunType_AddTitle",
+    "Hidden": true,
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/CourseNameCard_80.png@CourseNameCard_80",
+    "RewardSortIndex": 10000,
+    "ItemNameStrKey": "ST:274567",
+    "ItemDescStrKey": "ST:84941"
   },
   {
     "ID": 400000000,
@@ -34054,8 +34224,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Frame_head_frame281.png@Frame_head_frame281",
     "QATest": 1,
     "RewardSortIndex": 40001,
-    "ItemNameStrKey": "ST:273157",
-    "ItemDescStrKey": "ST:273176"
+    "ItemNameStrKey": "ST:273507",
+    "ItemDescStrKey": "ST:273541"
   },
   {
     "ID": 400010567,
@@ -34070,8 +34240,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Frame_head_frame282.png@Frame_head_frame282",
     "QATest": 1,
     "RewardSortIndex": 30000,
-    "ItemNameStrKey": "ST:273158",
-    "ItemDescStrKey": "ST:273177"
+    "ItemNameStrKey": "ST:273508",
+    "ItemDescStrKey": "ST:273542"
   },
   {
     "ID": 400010568,
@@ -34086,8 +34256,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Frame_head_frame283.png@Frame_head_frame283",
     "QATest": 1,
     "RewardSortIndex": 30000,
-    "ItemNameStrKey": "ST:273159",
-    "ItemDescStrKey": "ST:273178"
+    "ItemNameStrKey": "ST:273509",
+    "ItemDescStrKey": "ST:273543"
   },
   {
     "ID": 400010569,
@@ -34102,8 +34272,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Frame_head_frame284.png@Frame_head_frame284",
     "QATest": 1,
     "RewardSortIndex": 30000,
-    "ItemNameStrKey": "ST:273160",
-    "ItemDescStrKey": "ST:273179"
+    "ItemNameStrKey": "ST:273510",
+    "ItemDescStrKey": "ST:273544"
   },
   {
     "ID": 400010570,
@@ -34118,8 +34288,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Frame_head_frame283.png@Frame_head_frame283",
     "QATest": 1,
     "RewardSortIndex": 30000,
-    "ItemNameStrKey": "ST:273159",
-    "ItemDescStrKey": "ST:273178"
+    "ItemNameStrKey": "ST:273509",
+    "ItemDescStrKey": "ST:273543"
   },
   {
     "ID": 400010571,
@@ -34134,8 +34304,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Frame_head_frame283.png@Frame_head_frame283",
     "QATest": 1,
     "RewardSortIndex": 30000,
-    "ItemNameStrKey": "ST:273159",
-    "ItemDescStrKey": "ST:273178"
+    "ItemNameStrKey": "ST:273509",
+    "ItemDescStrKey": "ST:273543"
   },
   {
     "ID": 400010572,
@@ -34150,8 +34320,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Frame_head_frame283.png@Frame_head_frame283",
     "QATest": 1,
     "RewardSortIndex": 30000,
-    "ItemNameStrKey": "ST:273159",
-    "ItemDescStrKey": "ST:273178"
+    "ItemNameStrKey": "ST:273509",
+    "ItemDescStrKey": "ST:273543"
   },
   {
     "ID": 400010573,
@@ -34166,8 +34336,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Frame_head_frame283.png@Frame_head_frame283",
     "QATest": 1,
     "RewardSortIndex": 30000,
-    "ItemNameStrKey": "ST:273159",
-    "ItemDescStrKey": "ST:273178"
+    "ItemNameStrKey": "ST:273509",
+    "ItemDescStrKey": "ST:273543"
   },
   {
     "ID": 400010574,
@@ -34182,8 +34352,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Frame_head_frame283.png@Frame_head_frame283",
     "QATest": 1,
     "RewardSortIndex": 30000,
-    "ItemNameStrKey": "ST:273159",
-    "ItemDescStrKey": "ST:273178"
+    "ItemNameStrKey": "ST:273509",
+    "ItemDescStrKey": "ST:273543"
   },
   {
     "ID": 400010575,
@@ -34198,8 +34368,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Frame_head_frame284.png@Frame_head_frame284",
     "QATest": 1,
     "RewardSortIndex": 30000,
-    "ItemNameStrKey": "ST:273160",
-    "ItemDescStrKey": "ST:273179"
+    "ItemNameStrKey": "ST:273510",
+    "ItemDescStrKey": "ST:273544"
   },
   {
     "ID": 400010576,
@@ -34214,8 +34384,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Frame_head_frame284.png@Frame_head_frame284",
     "QATest": 1,
     "RewardSortIndex": 30000,
-    "ItemNameStrKey": "ST:273160",
-    "ItemDescStrKey": "ST:273179"
+    "ItemNameStrKey": "ST:273510",
+    "ItemDescStrKey": "ST:273544"
   },
   {
     "ID": 400010577,
@@ -34230,8 +34400,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Frame_head_frame284.png@Frame_head_frame284",
     "QATest": 1,
     "RewardSortIndex": 30000,
-    "ItemNameStrKey": "ST:273160",
-    "ItemDescStrKey": "ST:273179"
+    "ItemNameStrKey": "ST:273510",
+    "ItemDescStrKey": "ST:273544"
   },
   {
     "ID": 400010578,
@@ -34246,8 +34416,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Frame_head_frame284.png@Frame_head_frame284",
     "QATest": 1,
     "RewardSortIndex": 30000,
-    "ItemNameStrKey": "ST:273160",
-    "ItemDescStrKey": "ST:273179"
+    "ItemNameStrKey": "ST:273510",
+    "ItemDescStrKey": "ST:273544"
   },
   {
     "ID": 400010579,
@@ -34262,8 +34432,56 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Frame_head_frame284.png@Frame_head_frame284",
     "QATest": 1,
     "RewardSortIndex": 30000,
-    "ItemNameStrKey": "ST:273160",
-    "ItemDescStrKey": "ST:273179"
+    "ItemNameStrKey": "ST:273510",
+    "ItemDescStrKey": "ST:273544"
+  },
+  {
+    "ID": 400010580,
+    "Rarity": "Rarity_SR",
+    "ItemType": "ItemType_Item",
+    "Stackable": true,
+    "DirectUse": true,
+    "FunType": "ItemFunType_AddFrame",
+    "FunParams": [
+      288
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Frame_head_frame285.png@Frame_head_frame285",
+    "QATest": 1,
+    "RewardSortIndex": 40001,
+    "ItemNameStrKey": "ST:274563",
+    "ItemDescStrKey": "ST:274568"
+  },
+  {
+    "ID": 400010581,
+    "Rarity": "Rarity_SR",
+    "ItemType": "ItemType_Item",
+    "Stackable": true,
+    "DirectUse": true,
+    "FunType": "ItemFunType_AddFrame",
+    "FunParams": [
+      289
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Frame_head_frame286.png@Frame_head_frame286",
+    "QATest": 1,
+    "RewardSortIndex": 30000,
+    "ItemNameStrKey": "ST:274564",
+    "ItemDescStrKey": "ST:274569"
+  },
+  {
+    "ID": 400010582,
+    "Rarity": "Rarity_SR",
+    "ItemType": "ItemType_Item",
+    "Stackable": true,
+    "DirectUse": true,
+    "FunType": "ItemFunType_AddFrame",
+    "FunParams": [
+      290
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/Frame_head_frame290.png@Frame_head_frame290",
+    "QATest": 1,
+    "RewardSortIndex": 30000,
+    "ItemNameStrKey": "ST:276833",
+    "ItemDescStrKey": "ST:276834"
   },
   {
     "ID": 400011000,
@@ -37261,8 +37479,8 @@
     ],
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I400020505.png@I400020505",
     "RewardSortIndex": 40700,
-    "ItemNameStrKey": "ST:272622",
-    "ItemDescStrKey": "ST:273222"
+    "ItemNameStrKey": "ST:272728",
+    "ItemDescStrKey": "ST:273545"
   },
   {
     "ID": 400020506,
@@ -37272,8 +37490,8 @@
     "Hidden": true,
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I400020506.png@I400020506",
     "RewardSortIndex": 40700,
-    "ItemNameStrKey": "ST:272623",
-    "ItemDescStrKey": "ST:272624"
+    "ItemNameStrKey": "ST:272729",
+    "ItemDescStrKey": "ST:272740"
   },
   {
     "ID": 400020510,
@@ -38901,8 +39119,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/I403062006.png@I403062006",
     "QATest": 1,
     "RewardSortIndex": 40700,
-    "ItemNameStrKey": "ST:273402",
-    "ItemDescStrKey": "ST:273403"
+    "ItemNameStrKey": "ST:273538",
+    "ItemDescStrKey": "ST:273546"
   },
   {
     "ID": 400021000,
@@ -39116,6 +39334,66 @@
     "RewardSortIndex": 40000,
     "ItemNameStrKey": "ST:268483",
     "ItemDescStrKey": "ST:268487"
+  },
+  {
+    "ID": 400021230,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Item",
+    "Stackable": true,
+    "GetPathList": [
+      {
+        "PathType": "GetPathType_TextOnly",
+        "Name": 200201
+      }
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/I400020405.png@I400020405",
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:103370",
+    "ItemDescStrKey": "ST:125309"
+  },
+  {
+    "ID": 400021231,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Item",
+    "Stackable": true,
+    "GetPathList": [
+      {
+        "PathType": "GetPathType_Store",
+        "ID": 2,
+        "P1": 3527,
+        "Name": 201326
+      }
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/I405000004.png@I405000004",
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:173598",
+    "ItemDescStrKey": "ST:173599"
+  },
+  {
+    "ID": 400021232,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Item",
+    "Stackable": true,
+    "Hidden": true,
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I400021232.png@I400021232",
+    "RewardSortIndex": 30000,
+    "ItemNameStrKey": "ST:274722",
+    "ItemDescStrKey": "ST:276453"
+  },
+  {
+    "ID": 400021233,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Item",
+    "Stackable": true,
+    "Hidden": true,
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I400020200.png@I400020200",
+    "RewardSortIndex": 30000,
+    "ItemNameStrKey": "ST:106516",
+    "ItemDescStrKey": "ST:239534"
   },
   {
     "ID": 400030001,
@@ -41408,7 +41686,7 @@
     "QATest": 1,
     "RewardSortIndex": 40000,
     "ItemNameStrKey": "ST:218778",
-    "ItemDescStrKey": "ST:272534"
+    "ItemDescStrKey": "ST:272733"
   },
   {
     "ID": 400120742,
@@ -41420,7 +41698,7 @@
     "QATest": 1,
     "RewardSortIndex": 40000,
     "ItemNameStrKey": "ST:218779",
-    "ItemDescStrKey": "ST:272535"
+    "ItemDescStrKey": "ST:272734"
   },
   {
     "ID": 400120743,
@@ -41432,7 +41710,7 @@
     "QATest": 1,
     "RewardSortIndex": 40000,
     "ItemNameStrKey": "ST:218780",
-    "ItemDescStrKey": "ST:272536"
+    "ItemDescStrKey": "ST:272735"
   },
   {
     "ID": 400120744,
@@ -41444,7 +41722,7 @@
     "QATest": 1,
     "RewardSortIndex": 40000,
     "ItemNameStrKey": "ST:218781",
-    "ItemDescStrKey": "ST:272537"
+    "ItemDescStrKey": "ST:272736"
   },
   {
     "ID": 400120745,
@@ -41456,7 +41734,7 @@
     "QATest": 1,
     "RewardSortIndex": 40000,
     "ItemNameStrKey": "ST:218782",
-    "ItemDescStrKey": "ST:272538"
+    "ItemDescStrKey": "ST:272737"
   },
   {
     "ID": 400120746,
@@ -41468,7 +41746,7 @@
     "QATest": 1,
     "RewardSortIndex": 40000,
     "ItemNameStrKey": "ST:218783",
-    "ItemDescStrKey": "ST:272539"
+    "ItemDescStrKey": "ST:272738"
   },
   {
     "ID": 400120747,
@@ -41480,7 +41758,91 @@
     "QATest": 1,
     "RewardSortIndex": 40000,
     "ItemNameStrKey": "ST:218784",
-    "ItemDescStrKey": "ST:272540"
+    "ItemDescStrKey": "ST:272739"
+  },
+  {
+    "ID": 400120751,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Material",
+    "Stackable": true,
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Item_ABS/Wunei-Yunhun3.png@Wunei-Yunhun3",
+    "QATest": 1,
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:218778",
+    "ItemDescStrKey": "ST:274126"
+  },
+  {
+    "ID": 400120752,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Material",
+    "Stackable": true,
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I400020462.png@I400020462",
+    "QATest": 1,
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:218779",
+    "ItemDescStrKey": "ST:274127"
+  },
+  {
+    "ID": 400120753,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Material",
+    "Stackable": true,
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I400020463.png@I400020463",
+    "QATest": 1,
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:218780",
+    "ItemDescStrKey": "ST:274128"
+  },
+  {
+    "ID": 400120754,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Material",
+    "Stackable": true,
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I400020464.png@I400020464",
+    "QATest": 1,
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:218781",
+    "ItemDescStrKey": "ST:274129"
+  },
+  {
+    "ID": 400120755,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Material",
+    "Stackable": true,
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I400020465.png@I400020465",
+    "QATest": 1,
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:218782",
+    "ItemDescStrKey": "ST:274130"
+  },
+  {
+    "ID": 400120756,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Material",
+    "Stackable": true,
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I400020466.png@I400020466",
+    "QATest": 1,
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:218783",
+    "ItemDescStrKey": "ST:274131"
+  },
+  {
+    "ID": 400120757,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Material",
+    "Stackable": true,
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I400020467.png@I400020467",
+    "QATest": 1,
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:218784",
+    "ItemDescStrKey": "ST:274132"
   },
   {
     "ID": 401000000,
@@ -44193,7 +44555,8 @@
     "Rarity": "Rarity_SSR",
     "ItemType": "ItemType_CharacterFragment",
     "DropGroup": [
-      102
+      102,
+      301
     ],
     "Stackable": true,
     "GetPathList": [
@@ -44231,7 +44594,8 @@
     "Rarity": "Rarity_SSR",
     "ItemType": "ItemType_CharacterFragment",
     "DropGroup": [
-      102
+      102,
+      301
     ],
     "Stackable": true,
     "GetPathList": [
@@ -48643,6 +49007,82 @@
     "RewardSortIndex": 40000,
     "ItemNameStrKey": "ST:267422",
     "ItemDescStrKey": "ST:270359"
+  },
+  {
+    "ID": 401203400,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_CharacterFragment",
+    "DropGroup": [
+      102
+    ],
+    "Stackable": true,
+    "GetPathList": [
+      {
+        "PathType": "GetPathType_Card",
+        "ID": 1,
+        "P1": 1,
+        "Name": 7
+      },
+      {
+        "PathType": "GetPathType_Delegate",
+        "ID": 1,
+        "Name": 8904
+      },
+      {
+        "PathType": "GetPathType_Delegate",
+        "ID": 2,
+        "Name": 8905
+      },
+      {
+        "PathType": "GetPathType_Delegate",
+        "ID": 3,
+        "Name": 8906
+      }
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I401203400.png@I401203400",
+    "QATest": 1,
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:273699",
+    "ItemDescStrKey": "ST:273700"
+  },
+  {
+    "ID": 401203600,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_CharacterFragment",
+    "DropGroup": [
+      102
+    ],
+    "Stackable": true,
+    "GetPathList": [
+      {
+        "PathType": "GetPathType_Card",
+        "ID": 1,
+        "P1": 1,
+        "Name": 7
+      },
+      {
+        "PathType": "GetPathType_Delegate",
+        "ID": 1,
+        "Name": 8904
+      },
+      {
+        "PathType": "GetPathType_Delegate",
+        "ID": 2,
+        "Name": 8905
+      },
+      {
+        "PathType": "GetPathType_Delegate",
+        "ID": 3,
+        "Name": 8906
+      }
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I401203600.png@I401203600",
+    "QATest": 1,
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:273152",
+    "ItemDescStrKey": "ST:273153"
   },
   {
     "ID": 401250000,
@@ -53815,7 +54255,7 @@
     "QATest": 1,
     "RewardSortIndex": 99999,
     "ItemNameStrKey": "ST:150633",
-    "ItemDescStrKey": "ST:272602"
+    "ItemDescStrKey": "ST:272741"
   },
   {
     "ID": 402084001,
@@ -79658,8 +80098,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Equip01_ABS/Equip_chuiyujueyun.png@Equip_chuiyujueyun",
     "QATest": 1,
     "RewardSortIndex": 40750,
-    "ItemNameStrKey": "ST:273309",
-    "ItemDescStrKey": "ST:273951"
+    "ItemNameStrKey": "ST:273251",
+    "ItemDescStrKey": "ST:274475"
   },
   {
     "ID": 431031000,
@@ -81506,8 +81946,44 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Equip01_ABS/Equip_zhenxuehuqiu.png@Equip_zhenxuehuqiu",
     "QATest": 1,
     "RewardSortIndex": 40750,
-    "ItemNameStrKey": "ST:273310",
-    "ItemDescStrKey": "ST:273318"
+    "ItemNameStrKey": "ST:273252",
+    "ItemDescStrKey": "ST:273548"
+  },
+  {
+    "ID": 431035016,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_EnchantmentScroll",
+    "DropGroup": [
+      4310030,
+      4310230,
+      4310033,
+      4310233,
+      4310034
+    ],
+    "Stackable": true,
+    "StackNum": 10000,
+    "GetPathList": [
+      {
+        "PathType": "GetPathType_SoulStoneSelect",
+        "ID": 2,
+        "P1": 5,
+        "Name": 20
+      },
+      {
+        "PathType": "GetPathType_Mountain",
+        "Name": 13
+      },
+      {
+        "PathType": "GetPathType_TextOnly",
+        "Name": 200221
+      }
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Equip01_ABS/Equip_shoumiantuntoukai.png@Equip_shoumiantuntoukai",
+    "QATest": 1,
+    "RewardSortIndex": 40750,
+    "ItemNameStrKey": "ST:274119",
+    "ItemDescStrKey": "ST:274123"
   },
   {
     "ID": 431041000,
@@ -82803,6 +83279,42 @@
     "ItemDescStrKey": "ST:270683"
   },
   {
+    "ID": 431044017,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_EnchantmentScroll",
+    "DropGroup": [
+      4310030,
+      4310330,
+      4310032,
+      4310332,
+      4310034
+    ],
+    "Stackable": true,
+    "StackNum": 10000,
+    "GetPathList": [
+      {
+        "PathType": "GetPathType_SoulStoneSelect",
+        "ID": 2,
+        "P1": 5,
+        "Name": 20
+      },
+      {
+        "PathType": "GetPathType_Mountain",
+        "Name": 13
+      },
+      {
+        "PathType": "GetPathType_TextOnly",
+        "Name": 200327
+      }
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Equip01_ABS/Equip_longshoudaigou.png@Equip_longshoudaigou",
+    "QATest": 1,
+    "RewardSortIndex": 40750,
+    "ItemNameStrKey": "ST:274120",
+    "ItemDescStrKey": "ST:274124"
+  },
+  {
     "ID": 431045000,
     "Rarity": "Rarity_SSR",
     "ItemType": "ItemType_EnchantmentScroll",
@@ -83253,8 +83765,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Equip01_ABS/Equip_qingyunxiri.png@Equip_qingyunxiri",
     "QATest": 1,
     "RewardSortIndex": 40750,
-    "ItemNameStrKey": "ST:273311",
-    "ItemDescStrKey": "ST:273884"
+    "ItemNameStrKey": "ST:273253",
+    "ItemDescStrKey": "ST:273973"
   },
   {
     "ID": 431052000,
@@ -85886,6 +86398,38 @@
     "RewardSortIndex": 40750,
     "ItemNameStrKey": "ST:260316",
     "ItemDescStrKey": "ST:260319"
+  },
+  {
+    "ID": 431055015,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_EnchantmentScroll",
+    "DropGroup": [
+      4310030,
+      4310430,
+      4310033,
+      4310433,
+      4310034
+    ],
+    "Stackable": true,
+    "StackNum": 10000,
+    "GetPathList": [
+      {
+        "PathType": "GetPathType_SoulStoneSelect",
+        "ID": 2,
+        "P1": 5,
+        "Name": 20
+      },
+      {
+        "PathType": "GetPathType_Mountain",
+        "Name": 13
+      }
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Equip01_ABS/Equip_tangnihubo.png@Equip_tangnihubo",
+    "QATest": 1,
+    "RewardSortIndex": 40750,
+    "ItemNameStrKey": "ST:274121",
+    "ItemDescStrKey": "ST:274125"
   },
   {
     "ID": 431060001,
@@ -98756,7 +99300,7 @@
   },
   {
     "ID": 504011029,
-    "VersionTag": 72,
+    "VersionTag": 73,
     "Rarity": "Rarity_SSR",
     "ItemType": "ItemType_KillEffectSkin",
     "DirectUse": true,
@@ -98764,12 +99308,12 @@
     "Hidden": true,
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I504011029.png@I504011029",
     "QATest": 1,
-    "ItemNameStrKey": "ST:273415",
-    "ItemDescStrKey": "ST:273417"
+    "ItemNameStrKey": "ST:273158",
+    "ItemDescStrKey": "ST:273550"
   },
   {
     "ID": 504011030,
-    "VersionTag": 72,
+    "VersionTag": 74,
     "Rarity": "Rarity_SSR",
     "ItemType": "ItemType_KillEffectSkin",
     "DirectUse": true,
@@ -98777,8 +99321,21 @@
     "Hidden": true,
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I504011030.png@I504011030",
     "QATest": 1,
-    "ItemNameStrKey": "ST:273416",
-    "ItemDescStrKey": "ST:273418"
+    "ItemNameStrKey": "ST:273159",
+    "ItemDescStrKey": "ST:273551"
+  },
+  {
+    "ID": 504011031,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_KillEffectSkin",
+    "DirectUse": true,
+    "FunType": "ItemFunType_UnlockKillEffectSkin",
+    "Hidden": true,
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I504011031.png@I504011031",
+    "QATest": 1,
+    "ItemNameStrKey": "ST:275955",
+    "ItemDescStrKey": "ST:275956"
   },
   {
     "ID": 504021000,
@@ -98837,8 +99394,8 @@
     "Hidden": true,
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Item01_ABS/I504021003.png@I504021003",
     "QATest": 1,
-    "ItemNameStrKey": "ST:273953",
-    "ItemDescStrKey": "ST:273954"
+    "ItemNameStrKey": "ST:274467",
+    "ItemDescStrKey": "ST:274476"
   },
   {
     "ID": 505010001,
@@ -101514,8 +102071,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero1095_Skin01_MountainsAndRivers.png@Hero1095_Skin01_MountainsAndRivers",
     "QATest": 1,
     "RewardSortIndex": 40000,
-    "ItemNameStrKey": "ST:272546",
-    "ItemDescStrKey": "ST:272549"
+    "ItemNameStrKey": "ST:272730",
+    "ItemDescStrKey": "ST:272742"
   },
   {
     "ID": 590109502,
@@ -101530,8 +102087,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero1095_Skin02_MountainsAndRivers.png@Hero1095_Skin02_MountainsAndRivers",
     "QATest": 1,
     "RewardSortIndex": 40000,
-    "ItemNameStrKey": "ST:272546",
-    "ItemDescStrKey": "ST:272549"
+    "ItemNameStrKey": "ST:272730",
+    "ItemDescStrKey": "ST:272742"
   },
   {
     "ID": 590110001,
@@ -103346,6 +103903,22 @@
     "ItemDescStrKey": "ST:238532"
   },
   {
+    "ID": 590140102,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_CharacterSkin",
+    "FunType": "ItemFunType_AddCharacterSkin",
+    "FunParams": [
+      140102
+    ],
+    "Hidden": true,
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero1401_Skin02_MountainsAndRivers.png@Hero1401_Skin02_MountainsAndRivers",
+    "QATest": 1,
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:274202",
+    "ItemDescStrKey": "ST:274800"
+  },
+  {
     "ID": 590140201,
     "VersionTag": 60,
     "Rarity": "Rarity_SSR",
@@ -103947,8 +104520,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero2027_Skin02_MountainsAndRivers.png@Hero2027_Skin02_MountainsAndRivers",
     "QATest": 1,
     "RewardSortIndex": 40000,
-    "ItemNameStrKey": "ST:272547",
-    "ItemDescStrKey": "ST:272550"
+    "ItemNameStrKey": "ST:272731",
+    "ItemDescStrKey": "ST:272743"
   },
   {
     "ID": 590202703,
@@ -103963,8 +104536,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero2027_Skin03_MountainsAndRivers.png@Hero2027_Skin03_MountainsAndRivers",
     "QATest": 1,
     "RewardSortIndex": 40000,
-    "ItemNameStrKey": "ST:272547",
-    "ItemDescStrKey": "ST:272550"
+    "ItemNameStrKey": "ST:272731",
+    "ItemDescStrKey": "ST:272743"
   },
   {
     "ID": 590202798,
@@ -103975,8 +104548,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Icon/SkinSign.PNG@SkinSign",
     "QATest": 1,
     "RewardSortIndex": 40000,
-    "ItemNameStrKey": "ST:272548",
-    "ItemDescStrKey": "ST:272552"
+    "ItemNameStrKey": "ST:272732",
+    "ItemDescStrKey": "ST:272745"
   },
   {
     "ID": 590202799,
@@ -103987,8 +104560,8 @@
     "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero2027_Skin03_MountainsAndRivers.png@Hero2027_Skin03_MountainsAndRivers",
     "QATest": 1,
     "RewardSortIndex": 40000,
-    "ItemNameStrKey": "ST:272547",
-    "ItemDescStrKey": "ST:272551"
+    "ItemNameStrKey": "ST:272731",
+    "ItemDescStrKey": "ST:272744"
   },
   {
     "ID": 590202801,
@@ -104069,6 +104642,38 @@
     "RewardSortIndex": 40000,
     "ItemNameStrKey": "ST:270357",
     "ItemDescStrKey": "ST:270367"
+  },
+  {
+    "ID": 590203401,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_CharacterSkin",
+    "FunType": "ItemFunType_AddCharacterSkin",
+    "FunParams": [
+      203401
+    ],
+    "Hidden": true,
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero2034_Skin01_MountainsAndRivers.png@Hero2034_Skin01_MountainsAndRivers",
+    "QATest": 1,
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:274204",
+    "ItemDescStrKey": "ST:274798"
+  },
+  {
+    "ID": 590203601,
+    "VersionTag": 75,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_CharacterSkin",
+    "FunType": "ItemFunType_AddCharacterSkin",
+    "FunParams": [
+      203601
+    ],
+    "Hidden": true,
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero2036_Skin01_MountainsAndRivers.png@Hero2036_Skin01_MountainsAndRivers",
+    "QATest": 1,
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:274203",
+    "ItemDescStrKey": "ST:274799"
   },
   {
     "ID": 590250001,
@@ -104495,6 +105100,24 @@
   {
     "ID": 591000008,
     "VersionTag": 73,
+    "Rarity": "Rarity_SSR",
+    "ItemType": "ItemType_Item",
+    "Stackable": true,
+    "Hidden": true,
+    "GetPathList": [
+      {
+        "PathType": "GetPathType_TextOnly",
+        "Name": 200316
+      }
+    ],
+    "ItemIcon": "Assets/GameProject/RuntimeAssets/UI/UIImage/XiaZhuImage_ABS/Icon_Shijinyu.png@Icon_Shijinyu",
+    "RewardSortIndex": 40000,
+    "ItemNameStrKey": "ST:243419",
+    "ItemDescStrKey": "ST:244563"
+  },
+  {
+    "ID": 591000009,
+    "VersionTag": 75,
     "Rarity": "Rarity_SSR",
     "ItemType": "ItemType_Item",
     "Stackable": true,

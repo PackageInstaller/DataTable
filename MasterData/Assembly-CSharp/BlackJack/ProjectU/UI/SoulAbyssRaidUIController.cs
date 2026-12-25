@@ -39,30 +39,30 @@ public class SoulAbyssRaidUIController : UIControllerBase
 	[AutoBind("./Detail/ConfirmButton/Engry/Text", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_energyTxt;
 
-	public void Show(long _1, int _1, List<BagItem> _1, bool _1)
+	public void Show(long p1, int p2, List<BagItem> p3, bool p4)
 	{
 		m_mainState.SetToUIStateExtra("Show");
 		m_rewardItems.ClearItem();
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p3)
 		{
 			CommonItemIconUIController commonItemIconUIController = m_rewardItems.CreateItem();
 			commonItemIconUIController.SetItemInfo(item);
 			commonItemIconUIController.ShowNorState();
 			commonItemIconUIController.RegisterDefaultItemClick();
 		}
-		string formatDamageNum = SoulAbyssUtility.GetFormatDamageNum(_1);
+		string formatDamageNum = SoulAbyssUtility.GetFormatDamageNum(p1);
 		m_damageValueText.SetTextSafely(formatDamageNum);
-		m_energyTxt.SetTextSafely(_1);
-		m_confirmBtnState.SetToUIStateExtra(_1 ? "Normal" : "Gray");
+		m_energyTxt.SetTextSafely(p2);
+		m_confirmBtnState.SetToUIStateExtra(p4 ? "Normal" : "Gray");
 	}
 
-	public void Close(Action _1)
+	public void Close(Action p1)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -71,7 +71,7 @@ public class SoulAbyssRaidUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		GameObject asset = AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath);
-		m_rewardItems.Create(m_rewardItemsRoot, m_rewardItemsRoot.transform, asset, 5, true);
+		m_rewardItems.Create(m_rewardItemsRoot, m_rewardItemsRoot.transform, asset, 5, p5: true);
 		m_confirmBtn.AddClickListener(OnConfirmBtnClick);
 		m_backBtn.AddClickListener(OnCancelBtnClick);
 		m_cancelBtn.AddClickListener(OnCancelBtnClick);

@@ -11,39 +11,39 @@ public class SBSectHuanShouCrystalItemInfo : InstanceBagItem
 	public SBSectHuanShouCrystalInfo InstanceInfo = new SBSectHuanShouCrystalInfo();
 
 	[JsonIgnore]
-	private ConfigDataSBSectHuanShouCrystalInfo _0024bz;
+	private ConfigDataSBSectHuanShouCrystalInfo _0024Rz;
 
 	[JsonIgnore]
 	public ConfigDataSBSectHuanShouCrystalInfo Config
 	{
 		get
 		{
-			if (_0024bz == null)
+			if (_0024Rz == null)
 			{
-				_0024bz = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalInfo(m_itemId);
+				_0024Rz = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalInfo(m_itemId);
 			}
-			return _0024bz;
+			return _0024Rz;
 		}
 	}
 
-	public SBSectHuanShouCrystalItemInfo(ItemType _1, int _1, long _1)
-		: base(_1, _1, _1)
+	public SBSectHuanShouCrystalItemInfo(ItemType p1, int p2, long p3)
+		: base(p1, p2, p3)
 	{
-		InstanceInfo.CrystalId = _1;
+		InstanceInfo.CrystalId = p2;
 	}
 
-	public override BagItem _0024dhd()
+	public override BagItem _0024fid()
 	{
 		SBSectHuanShouCrystalItemInfo sBSectHuanShouCrystalItemInfo = new SBSectHuanShouCrystalItemInfo(m_type, m_itemId, InstanceId);
 		sBSectHuanShouCrystalItemInfo.IsLocked = IsLocked;
 		if (InstanceInfo != null)
 		{
-			sBSectHuanShouCrystalItemInfo.InstanceInfo = InstanceInfo._0024ylb();
+			sBSectHuanShouCrystalItemInfo.InstanceInfo = InstanceInfo._0024emb();
 		}
 		return sBSectHuanShouCrystalItemInfo;
 	}
 
-	public override string _0024Dhd(Dictionary<string, object> _1 = null)
+	public override string _0024Fid(Dictionary<string, object> p1 = null)
 	{
 		Dictionary<string, object> dictionary = new Dictionary<string, object>();
 		dictionary.set_Item("realid", (object)InstanceId);
@@ -57,9 +57,9 @@ public class SBSectHuanShouCrystalItemInfo : InstanceBagItem
 			dictionary.set_Item("level", (object)0);
 			dictionary.set_Item("properties", (object)null);
 		}
-		if (_1 != null && _1.Count > 0)
+		if (p1 != null && p1.Count > 0)
 		{
-			foreach (KeyValuePair<string, object> item in _1)
+			foreach (KeyValuePair<string, object> item in p1)
 			{
 				string key = item.Key.ToLower();
 				if (!dictionary.ContainsKey(key))

@@ -54,29 +54,29 @@ public class ComposeLianHuaBatchCounter : UIControllerBase
 		});
 		m_resetToMaxBtn.AddClickListener(() =>
 		{
-			OnResetCount(_1: true);
+			OnResetCount(p1: true);
 		});
 	}
 
-	public int UpdateCounter(List<ItemInfo> _1, int _1)
+	public int UpdateCounter(List<ItemInfo> p1, int p2)
 	{
-		m_needItemsPerCompose = _1;
+		m_needItemsPerCompose = p1;
 		UpdateMaxCount();
-		m_itemChooseCount = Math.Min(m_itemChooseMaxCount, Math.Max(1, _1));
+		m_itemChooseCount = Math.Min(m_itemChooseMaxCount, Math.Max(1, p2));
 		SetItemChooseCount(m_itemChooseCount);
 		return m_itemChooseCount;
 	}
 
-	private void OnIncDecCount(int _1)
+	private void OnIncDecCount(int p1)
 	{
-		SetItemChooseCount(m_itemChooseCount + _1);
+		SetItemChooseCount(m_itemChooseCount + p1);
 	}
 
-	private void SetItemChooseCount(int _1)
+	private void SetItemChooseCount(int p1)
 	{
-		if (_1 >= 1 && _1 <= m_itemChooseMaxCount)
+		if (p1 >= 1 && p1 <= m_itemChooseMaxCount)
 		{
-			m_itemChooseCount = _1;
+			m_itemChooseCount = p1;
 		}
 		m_decBtnState.SetToUIStateExtra((m_itemChooseCount <= 1) ? "Grey" : "Normal");
 		m_incBtnState.SetToUIStateExtra((m_itemChooseCount >= m_itemChooseMaxCount) ? "Grey" : "Normal");
@@ -88,10 +88,10 @@ public class ComposeLianHuaBatchCounter : UIControllerBase
 		}
 	}
 
-	private void OnResetCount(bool _1)
+	private void OnResetCount(bool p1)
 	{
 		UpdateMaxCount();
-		SetItemChooseCount((!_1) ? 1 : Math.Max(1, m_itemChooseMaxCount));
+		SetItemChooseCount((!p1) ? 1 : Math.Max(1, m_itemChooseMaxCount));
 	}
 
 	private void UpdateMaxCount()
@@ -99,7 +99,7 @@ public class ComposeLianHuaBatchCounter : UIControllerBase
 		m_itemChooseMaxCount = 10;
 		foreach (ItemInfo item in m_needItemsPerCompose)
 		{
-			int num = GameStaticVar.gamePlayer._0024Qtd(item.ItemId, item.ItemType);
+			int num = GameStaticVar.gamePlayer._0024Sud(item.ItemId, item.ItemType);
 			m_itemChooseMaxCount = Math.Min(m_itemChooseMaxCount, Math.Max(1, num / item.Count));
 		}
 	}

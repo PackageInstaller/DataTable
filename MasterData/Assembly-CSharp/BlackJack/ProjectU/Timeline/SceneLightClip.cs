@@ -19,7 +19,7 @@ public class SceneLightClip : PlayableAsset, ITimelineClipAsset
 
 	public ClipCaps clipCaps => ClipCaps.None;
 
-	public override Playable CreatePlayable(PlayableGraph _1, GameObject _1)
+	public override Playable CreatePlayable(PlayableGraph p1, GameObject p2)
 	{
 		SceneLightBehaviour template = new SceneLightBehaviour
 		{
@@ -27,6 +27,6 @@ public class SceneLightClip : PlayableAsset, ITimelineClipAsset
 			m_duration = m_duration,
 			m_intensity = m_intensity
 		};
-		return ScriptPlayable<SceneLightBehaviour>.Create(_1, template);
+		return ScriptPlayable<SceneLightBehaviour>.Create(p1, template);
 	}
 }

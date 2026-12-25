@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class AdsFilterInfo
 {
 	[CompilerGenerated]
-	private int _0024Iy;
+	private int _0024zy;
 
 	public List<string> KeyWords;
 
@@ -15,12 +15,12 @@ public class AdsFilterInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Iy;
+			return _0024zy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Iy = value;
+			_0024zy = value;
 		}
 	}
 }

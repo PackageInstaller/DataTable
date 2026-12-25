@@ -40,10 +40,10 @@ public class BattleResultSouShen : BattleResultLocal
 		{
 			m_battleParam = new SouShenBattleParam();
 		}
-		m_battleParam.m_battleFrom = GameStaticVar.gamePlayer._0024IJd(1);
-		m_battleParam.m_param1 = GameStaticVar.gamePlayer._0024IJd(2);
-		m_battleParam.m_param2 = GameStaticVar.gamePlayer._0024IJd(3);
-		m_battleParam.m_monsterRefinerId = GameStaticVar.gamePlayer._0024IJd(4);
+		m_battleParam.m_battleFrom = GameStaticVar.gamePlayer._0024KKd(1);
+		m_battleParam.m_param1 = GameStaticVar.gamePlayer._0024KKd(2);
+		m_battleParam.m_param2 = GameStaticVar.gamePlayer._0024KKd(3);
+		m_battleParam.m_monsterRefinerId = GameStaticVar.gamePlayer._0024KKd(4);
 		m_battleParam.m_isReviewBattle = BattleStaticVar.IsReviewBattle;
 	}
 
@@ -67,7 +67,7 @@ public class BattleResultSouShen : BattleResultLocal
 		{
 			return true;
 		}
-		return GameStaticVar.gamePlayer._0024MEe(m_param1);
+		return GameStaticVar.gamePlayer._0024vFe(m_param1);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -84,7 +84,7 @@ public class BattleResultSouShen : BattleResultLocal
 		if (m_isReviewBattle)
 		{
 			Random random = new Random();
-			GameStaticVar.gamePlayer._0024KJd(random.Next());
+			GameStaticVar.gamePlayer._0024MKd(random.Next());
 			return false;
 		}
 		if (IsFromHall)
@@ -111,15 +111,15 @@ public class BattleResultSouShen : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		NetWorkTaskBase netWorkTaskBase = _1 as NetWorkTaskBase;
+		NetWorkTaskBase netWorkTaskBase = p1 as NetWorkTaskBase;
 		HandleRestartBattleNetTask(netWorkTaskBase.IsNetworkError, netWorkTaskBase.Result);
 	}
 
-	protected override void OnBattleFinishNetTaskStop(Task _1)
+	protected override void OnBattleFinishNetTaskStop(Task p1)
 	{
-		SouShenBattleFinishNetTask souShenBattleFinishNetTask = _1 as SouShenBattleFinishNetTask;
+		SouShenBattleFinishNetTask souShenBattleFinishNetTask = p1 as SouShenBattleFinishNetTask;
 		if (souShenBattleFinishNetTask != null && souShenBattleFinishNetTask.Result == 0)
 		{
 			m_battleEndStepParamMap.set_Item("ResultInfo", (object)souShenBattleFinishNetTask.ResultInfo);

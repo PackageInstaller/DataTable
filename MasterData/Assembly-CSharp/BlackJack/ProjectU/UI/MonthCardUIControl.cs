@@ -63,24 +63,24 @@ public class MonthCardUIControl : UIControllerBase, IPointerClickHandler, IEvent
 		m_btnContinue.onClick.AddListener(OnMonthCardBuy);
 	}
 
-	public void Show(ConfigDataGiftStoreItemInfo _1)
+	public void Show(ConfigDataGiftStoreItemInfo p1)
 	{
-		m_Cfg = _1;
+		m_Cfg = p1;
 		if (spineObj != null)
 		{
 			UnityEngine.Object.Destroy(spineObj);
 			spineObj = null;
 		}
-		m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		ConfigDataMonthCardInfo configDataMonthCardInfo = ConfigDataLoader.Instance.GetConfigDataMonthCardInfo(_1.GiftParams1);
+		m_nameText.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		ConfigDataMonthCardInfo configDataMonthCardInfo = ConfigDataLoader.Instance.GetConfigDataMonthCardInfo(p1.GiftParams1);
 		if (configDataMonthCardInfo == null)
 		{
 			return;
 		}
-		if (_1.Reward.Count > 0 && _1.Reward.get_Item(0).ItemType == ItemType.ItemType_Currency)
+		if (p1.Reward.Count > 0 && p1.Reward.get_Item(0).ItemType == ItemType.ItemType_Currency)
 		{
-			_ = _1.Reward.get_Item(0).ItemId;
-			_ = _1.Reward.get_Item(0).Count;
+			_ = p1.Reward.get_Item(0).ItemId;
+			_ = p1.Reward.get_Item(0).Count;
 		}
 		GameObject asset = AssetUtility.GetAsset<GameObject>(configDataMonthCardInfo.Spine);
 		if (asset != null)
@@ -93,74 +93,74 @@ public class MonthCardUIControl : UIControllerBase, IPointerClickHandler, IEvent
 				spineObj.transform.localScale = Vector3.one;
 			}
 		}
-		string text = "NTD";
-		double price = _1.Price;
-		m_redPoint.SetActiveSafely(_1: false);
-		m_discountRoot.SetActiveSafely(_1: false);
+		string p2 = "NTD";
+		double price = p1.Price;
+		m_redPoint.SetActiveSafely(p2: false);
+		m_discountRoot.SetActiveSafely(p2: false);
 		if (configDataMonthCardInfo.NeedItems == null || configDataMonthCardInfo.NeedItems.Count == 0)
 		{
-			m_buyState.ShowBuyPrice(CurrencyType.CurrencyType_Unknow, price, text);
-			m_buyState.CheckShowVoucher(_1);
+			m_buyState.ShowBuyPrice(CurrencyType.CurrencyType_Unknow, price, p2);
+			m_buyState.CheckShowVoucher(p1);
 		}
 		else
 		{
 			m_buyState.ShowBuyPrice((CurrencyType)configDataMonthCardInfo.NeedItems.get_Item(0).ItemId, configDataMonthCardInfo.NeedItems.get_Item(0).Count);
-			if (Math.Abs(_1.Discount) > 0.001)
+			if (Math.Abs(p1.Discount) > 0.001)
 			{
-				m_discountRoot.SetActiveSafely(_1: true);
-				m_discountText.text = _1.Discount.ToString("0.#");
+				m_discountRoot.SetActiveSafely(p2: true);
+				m_discountText.text = p1.Discount.ToString("0.#");
 			}
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		MonthCard monthCard = projectUPlayerContext.GamePlayer._0024aZD(_1.GiftParams1);
+		MonthCard monthCard = projectUPlayerContext.GamePlayer._0024cAe(p1.GiftParams1);
 		if (monthCard != null)
 		{
 			if (monthCard.ExpiredTime >= projectUPlayerContext.GetCurrServerTime())
 			{
 				m_uiMonthCardState.SetToUIStateExtra("Surplus");
-				if (projectUPlayerContext.GamePlayer._0024mzD(configDataMonthCardInfo.ID) >= _1.Count)
+				if (projectUPlayerContext.GamePlayer._0024oae(configDataMonthCardInfo.ID) >= p1.Count)
 				{
-					m_btnBuy.SetActiveSafely(_1: false);
-					m_btnContinue.SetActiveSafely(_1: false);
+					m_btnBuy.SetActiveSafely(p2: false);
+					m_btnContinue.SetActiveSafely(p2: false);
 				}
 				else
 				{
-					m_btnBuy.SetActiveSafely(_1: false);
-					m_btnContinue.SetActiveSafely(_1: true);
+					m_btnBuy.SetActiveSafely(p2: false);
+					m_btnContinue.SetActiveSafely(p2: true);
 				}
-				string text2 = UIUtility.TimeSpanToStringJustDay(monthCard.ExpiredTime - projectUPlayerContext.GetCurrServerTime());
-				m_txtMonthCardState.text = text2;
+				string text = UIUtility.TimeSpanToStringJustDay(monthCard.ExpiredTime - projectUPlayerContext.GetCurrServerTime());
+				m_txtMonthCardState.text = text;
 			}
 			else
 			{
-				m_btnBuy.SetActiveSafely(_1: true);
-				m_btnContinue.SetActiveSafely(_1: false);
+				m_btnBuy.SetActiveSafely(p2: true);
+				m_btnContinue.SetActiveSafely(p2: false);
 				m_uiMonthCardState.SetToUIStateExtra("Overdue");
 			}
-			if (Singleton<RedPointSystem>.Instance._0024Ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_PRI)) > 0)
+			if (Singleton<RedPointSystem>.Instance._0024xPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_STORE_GIFT_PRI)) > 0)
 			{
 				TimeSpan timeSpan = monthCard.ExpiredTime - GameStaticVar.playerContext.GetCurrServerTime();
 				if (timeSpan.TotalDays < (double)StoreUITask.s_MonthCardRedDays && timeSpan.TotalDays > 0.0)
 				{
-					m_redPoint.SetActiveSafely(_1: true);
+					m_redPoint.SetActiveSafely(p2: true);
 				}
 			}
 		}
 		else
 		{
-			m_btnBuy.SetActiveSafely(_1: true);
-			m_btnContinue.SetActiveSafely(_1: false);
-			m_uiMonthCardState.SetActiveSafely(_1: false);
-			List<int> _2 = new List<int>();
-			GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_MonthCard, 0, out _2);
-			if (_2 == null || !_2.Contains(_1.GiftParams1))
+			m_btnBuy.SetActiveSafely(p2: true);
+			m_btnContinue.SetActiveSafely(p2: false);
+			m_uiMonthCardState.SetActiveSafely(p2: false);
+			List<int> p3 = new List<int>();
+			GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_MonthCard, 0, out p3);
+			if (p3 == null || !p3.Contains(p1.GiftParams1))
 			{
-				m_redPoint.SetActiveSafely(_1: true);
+				m_redPoint.SetActiveSafely(p2: true);
 			}
 		}
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		OnMonthPick();
 	}
@@ -175,7 +175,7 @@ public class MonthCardUIControl : UIControllerBase, IPointerClickHandler, IEvent
 
 	private void OnMonthPick()
 	{
-		m_redPoint.SetActiveSafely(_1: false);
+		m_redPoint.SetActiveSafely(p2: false);
 		if (OnPickOperation != null)
 		{
 			OnPickOperation(m_Cfg, gameObject);

@@ -6,10 +6,10 @@ public class PeakArenaBattleReportShareReqNetTask : PeakArenaNetTaskBase<PeakAre
 
 	private int m_destination;
 
-	public PeakArenaBattleReportShareReqNetTask(ulong _1, int _1)
+	public PeakArenaBattleReportShareReqNetTask(ulong p1, int p2)
 	{
-		m_reportID = _1;
-		m_destination = _1;
+		m_reportID = p1;
+		m_destination = p2;
 		m_autoRetry = false;
 	}
 
@@ -30,9 +30,9 @@ public class PeakArenaBattleReportShareReqNetTask : PeakArenaNetTaskBase<PeakAre
 		m_playerContext.EventOnSharePeakArenaBattleRecordAck -= OnShareBattleRecordAck;
 	}
 
-	private void OnShareBattleRecordAck(int _1, ulong _1, int _1)
+	private void OnShareBattleRecordAck(int p1, ulong p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

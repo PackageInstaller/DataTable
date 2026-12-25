@@ -4,8 +4,8 @@ namespace FlyingWormConsole3.LiteNetLib.Utils;
 
 public class InvalidTypeException : ArgumentException
 {
-	public InvalidTypeException(string _1)
-		: base(_1)
+	public InvalidTypeException(string p1)
+		: base(p1)
 	{
 	}
 }

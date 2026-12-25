@@ -32,9 +32,9 @@ public class VirtualCameraShake : MonoSingleton<VirtualCameraShake>
 		}
 	}
 
-	public static void Shake(float _1, float _1 = 1f, float _1 = 2f, Action _1 = null)
+	public static void Shake(float p1, float p2 = 1f, float p3 = 2f, Action p4 = null)
 	{
-		MonoSingleton<VirtualCameraShake>.Instance.OnStart(_1, _1, _1, _1);
+		MonoSingleton<VirtualCameraShake>.Instance.OnStart(p1, p2, p3, p4);
 	}
 
 	public static void Stop()
@@ -57,13 +57,13 @@ public class VirtualCameraShake : MonoSingleton<VirtualCameraShake>
 		}
 	}
 
-	private void OnStart(float _1, float _1 = 1f, float _1 = 2f, Action _1 = null)
+	private void OnStart(float p1, float p2 = 1f, float p3 = 2f, Action p4 = null)
 	{
 		OnStop();
 		CurrentNoiseComponent = GetCurrentActiveVirtualCameraPerlinComponent();
-		m_duration = _1;
-		CurrentNoiseComponent.m_AmplitudeGain = _1;
-		CurrentNoiseComponent.m_FrequencyGain = _1;
+		m_duration = p1;
+		CurrentNoiseComponent.m_AmplitudeGain = p2;
+		CurrentNoiseComponent.m_FrequencyGain = p3;
 		if (CurrentNoiseComponent.m_NoiseProfile == null)
 		{
 			NoiseSettings resource = Singleton<LoaderManager>.Instance.GetResource<NoiseSettings>("Assets/GameProject/RuntimeAssets/Noise_ABS/Presets/Noise/ProjectUBattleCameraShake.asset");
@@ -76,7 +76,7 @@ public class VirtualCameraShake : MonoSingleton<VirtualCameraShake>
 				CurrentNoiseComponent.m_NoiseProfile = resource;
 			}
 		}
-		m_onEnd = _1;
+		m_onEnd = p4;
 		m_isShaking = true;
 	}
 

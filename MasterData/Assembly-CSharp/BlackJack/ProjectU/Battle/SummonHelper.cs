@@ -5,11 +5,11 @@ namespace BlackJack.ProjectU.Battle;
 
 public static class SummonHelper
 {
-	public static void OnSummonEnd(ActionProcessSummon _1)
+	public static void OnSummonEnd(ActionProcessSummon p1)
 	{
-		if (_1 != null && !_1.m_actor._0024HFC())
+		if (p1 != null && !p1.m_actor._0024dGC())
 		{
-			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1.m_actor._0024AFC());
+			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p1.m_actor._0024wgC());
 			if (!(sceneActor == null))
 			{
 				sceneActor.SceneActorMaterialHandle.IsActionEnd = true;

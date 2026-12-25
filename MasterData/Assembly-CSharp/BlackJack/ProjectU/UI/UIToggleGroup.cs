@@ -20,25 +20,25 @@ public class UIToggleGroup
 
 	public int selectedIndex => m_selectedIndex;
 
-	public void UpdateToggleList(IList _1)
+	public void UpdateToggleList(IList p1)
 	{
 		m_toggleList.Clear();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			if (_1.get_Item(i) is IToggleHandler toggleHandler)
+			if (p1.get_Item(i) is IToggleHandler p2)
 			{
-				AddToggle(toggleHandler);
+				AddToggle(p2);
 			}
 		}
 	}
 
-	public void AddToggle(IToggleHandler _1)
+	public void AddToggle(IToggleHandler p1)
 	{
-		if (!m_toggleList.Contains(_1))
+		if (!m_toggleList.Contains(p1))
 		{
-			_1.SetToggle(false, true);
-			_1.toggleGroup = this;
-			m_toggleList.Add(_1);
+			p1.SetToggle(p1: false, p2: true);
+			p1.toggleGroup = this;
+			m_toggleList.Add(p1);
 		}
 	}
 
@@ -47,9 +47,9 @@ public class UIToggleGroup
 		m_toggleList.Clear();
 	}
 
-	public void Select(int _1, bool _1 = false)
+	public void Select(int p1, bool p2 = false)
 	{
-		SelectInterval(_1, _1, _1: true);
+		SelectInterval(p1, p2, p3: true);
 	}
 
 	public void Refresh()
@@ -61,41 +61,41 @@ public class UIToggleGroup
 		}
 	}
 
-	public void OnToggleClicked(IToggleHandler _1)
+	public void OnToggleClicked(IToggleHandler p1)
 	{
-		int num = m_toggleList.IndexOf(_1);
-		SelectInterval(num, _1: false, autoRefresh);
+		int p2 = m_toggleList.IndexOf(p1);
+		SelectInterval(p2, p2: false, autoRefresh);
 	}
 
-	public void SelectInterval(int _1, bool _1, bool _1)
+	public void SelectInterval(int p1, bool p2, bool p3)
 	{
-		if (_1 < 0)
+		if (p1 < 0)
 		{
-			_1 = 0;
+			p1 = 0;
 		}
-		if (_1 >= m_toggleList.Count)
+		if (p1 >= m_toggleList.Count)
 		{
-			_1 = m_toggleList.Count - 1;
+			p1 = m_toggleList.Count - 1;
 		}
-		if (_1 != m_selectedIndex || canToggleSame || _1)
+		if (p1 != m_selectedIndex || canToggleSame || p2)
 		{
-			m_nextIndex = _1;
+			m_nextIndex = p1;
 			if (actionOnSelectionChanged != null)
 			{
-				actionOnSelectionChanged(_1);
+				actionOnSelectionChanged(p1);
 			}
-			if (_1)
+			if (p3)
 			{
 				Refresh();
 			}
 		}
 	}
 
-	private void ChangeToggle(int _1, bool _1)
+	private void ChangeToggle(int p1, bool p2)
 	{
-		if (_1 >= 0 && _1 < m_toggleList.Count)
+		if (p1 >= 0 && p1 < m_toggleList.Count)
 		{
-			m_toggleList.get_Item(_1).SetToggle(_1, _1: false);
+			m_toggleList.get_Item(p1).SetToggle(p2, p2: false);
 		}
 	}
 }

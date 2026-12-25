@@ -5,44 +5,44 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompBufProviderPostiveSkill : BattleActorCompBase, IBattleActorCompBufProviderPostiveSkill, IBattleActorComp, ICommonActorComp, IBattleActorBufProviderPostiveSkill, IBufProvider
 {
-	private IBattleActorCompSkill _0024aL;
+	private IBattleActorCompSkill _0024AL;
 
-	public BattleActorCompBufProviderPostiveSkill(IBattleActorCompOwner _1, IBattleActorCompSkill _1)
-		: base(_1)
+	public BattleActorCompBufProviderPostiveSkill(IBattleActorCompOwner p1, IBattleActorCompSkill p2)
+		: base(p1)
 	{
-		_0024aL = _1;
+		_0024AL = p2;
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
-		m_owner._0024rGd()._0024CNC(this);
+		m_owner._0024tHd()._0024bOC(this);
 		return true;
 	}
 
-	public BufSrcType _0024KnC()
+	public BufSrcType _0024joC()
 	{
 		return BufSrcType.SkillSelf;
 	}
 
-	public IEnumerable<int> _0024lnC()
+	public IEnumerable<int> _0024JoC()
 	{
 		List<int> list = new List<int>();
-		foreach (ActorSkillBase item in _0024aL._0024fhC())
+		foreach (ActorSkillBase item in _0024AL._0024biC())
 		{
-			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(item._0024XsC());
+			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(item._0024wtC());
 			if (configDataSkillInfo != null && configDataSkillInfo.BufIds.Count > 0)
 			{
 				list.AddRange(configDataSkillInfo.BufIds);
@@ -51,8 +51,8 @@ public class BattleActorCompBufProviderPostiveSkill : BattleActorCompBase, IBatt
 		return list;
 	}
 
-	public IEnumerable<ActorSkillBase> _0024QqC()
+	public IEnumerable<ActorSkillBase> _0024prC()
 	{
-		return _0024aL._0024fhC();
+		return _0024AL._0024biC();
 	}
 }

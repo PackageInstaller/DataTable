@@ -24,7 +24,7 @@ public sealed class WPBGM : IMessage<WPBGM>, IMessage, IEquatable<WPBGM>, IDeepC
 	public static MessageParser<WPBGM> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(235);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(240);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class WPBGM : IMessage<WPBGM>, IMessage, IEquatable<WPBGM>, IDeepC
 	}
 
 	[DebuggerNonUserCode]
-	public WPBGM(WPBGM _1)
+	public WPBGM(WPBGM p1)
 		: this()
 	{
-		WPID_ = _1.WPID_;
-		BGM_ = _1.BGM_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		WPID_ = p1.WPID_;
+		BGM_ = p1.BGM_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class WPBGM : IMessage<WPBGM>, IMessage, IEquatable<WPBGM>, IDeepC
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as WPBGM);
+		return Equals(p1 as WPBGM);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(WPBGM _1)
+	public bool Equals(WPBGM p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (WPID != _1.WPID)
+		if (WPID != p1.WPID)
 		{
 			return false;
 		}
-		if (BGM != _1.BGM)
+		if (BGM != p1.BGM)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class WPBGM : IMessage<WPBGM>, IMessage, IEquatable<WPBGM>, IDeepC
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (WPID != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(WPID);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(WPID);
 		}
 		if (BGM.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(BGM);
+			p1.WriteRawTag(18);
+			p1.WriteString(BGM);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class WPBGM : IMessage<WPBGM>, IMessage, IEquatable<WPBGM>, IDeepC
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(WPBGM _1)
+	public void MergeFrom(WPBGM p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.WPID != 0)
+			if (p1.WPID != 0)
 			{
-				WPID = _1.WPID;
+				WPID = p1.WPID;
 			}
-			if (_1.BGM.Length != 0)
+			if (p1.BGM.Length != 0)
 			{
-				BGM = _1.BGM;
+				BGM = p1.BGM;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				WPID = _1.ReadInt32();
+				WPID = p1.ReadInt32();
 				break;
 			case 18u:
-				BGM = string.Intern(_1.ReadString());
+				BGM = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
+public sealed class TaiWuXiShuaiMainUITask(string p1) : UITask(p1)
 {
 	private const string ParamEntryId = "EntryId";
 
@@ -68,50 +68,50 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static TaiWuXiShuaiMainUITask StartUITask(int _1, UIIntent _1, Action<bool> _1 = null, Action _1 = null, int _1 = 0)
+	public static TaiWuXiShuaiMainUITask StartUITask(int p1, UIIntent p2, Action<bool> p3 = null, Action p4 = null, int p5 = 0)
 	{
-		if (!GameStaticVar.gamePlayer._0024REe(_1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024age(p1, out var p6))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p6, TipWindowUITask.TipType.Normal);
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(TaiWuXiShuaiMainUITask).Name);
-		uIIntentReturnable.SetParam("EntryId", _1);
-		if (_1 > 0)
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(TaiWuXiShuaiMainUITask).Name);
+		uIIntentReturnable.SetParam("EntryId", p1);
+		if (p5 > 0)
 		{
-			uIIntentReturnable.SetParam("LinkageMapClientId", _1);
+			uIIntentReturnable.SetParam("LinkageMapClientId", p5);
 		}
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1, _1) as TaiWuXiShuaiMainUITask;
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p4, p3) as TaiWuXiShuaiMainUITask;
 	}
 
-	public static bool HaveRedMark(int _1)
+	public static bool HaveRedMark(int p1)
 	{
-		if (_1 <= 0 || GameStaticVar.gamePlayer == null)
+		if (p1 <= 0 || GameStaticVar.gamePlayer == null)
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024REe(_1, out var _))
+		if (!GameStaticVar.gamePlayer._0024age(p1, out var _))
 		{
 			return false;
 		}
-		if (!HasMissionRewardCanReceive(_1) && !HasTreasureRewardCanReceive(_1))
+		if (!HasMissionRewardCanReceive(p1) && !HasTreasureRewardCanReceive(p1))
 		{
-			if (TaiWuXiShuaiViewDataUtility.IsHandbookUnlocked(_1))
+			if (TaiWuXiShuaiViewDataUtility.IsHandbookUnlocked(p1))
 			{
-				return TaiWuXiShuaiViewDataUtility.HasHandbookRewardCanReceive(_1);
+				return TaiWuXiShuaiViewDataUtility.HasHandbookRewardCanReceive(p1);
 			}
 			return false;
 		}
 		return true;
 	}
 
-	public static bool HaveRedMarkByActivityId(int _1)
+	public static bool HaveRedMarkByActivityId(int p1)
 	{
-		if (_1 <= 0 || GameStaticVar.gamePlayer == null)
+		if (p1 <= 0 || GameStaticVar.gamePlayer == null)
 		{
 			return false;
 		}
-		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024ZEe(_1);
+		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = GameStaticVar.gamePlayer._0024ige(p1);
 		if (configDataTaiWuXiShuaiEntryInfo != null)
 		{
 			return HaveRedMark(configDataTaiWuXiShuaiEntryInfo.ID);
@@ -119,25 +119,25 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		return false;
 	}
 
-	public static bool HasMissionRewardCanReceive(int _1)
+	public static bool HasMissionRewardCanReceive(int p1)
 	{
-		return CommonActivityAchievementUITask.HasRedPoint(GetRelatedMissionIds(_1));
+		return CommonActivityAchievementUITask.HasRedPoint(GetRelatedMissionIds(p1));
 	}
 
-	public static bool HasTreasureRewardCanReceive(int _1)
+	public static bool HasTreasureRewardCanReceive(int p1)
 	{
-		if (_1 <= 0 || GameStaticVar.gamePlayer == null)
+		if (p1 <= 0 || GameStaticVar.gamePlayer == null)
 		{
 			return false;
 		}
-		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(_1);
+		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(p1);
 		if (configDataTaiWuXiShuaiEntryInfo == null)
 		{
 			return false;
 		}
 		foreach (int mapId in configDataTaiWuXiShuaiEntryInfo.MapIdList)
 		{
-			if (!GameStaticVar.gamePlayer._0024sEe(_1, mapId, out var _2))
+			if (!GameStaticVar.gamePlayer._0024Age(p1, mapId, out var p2))
 			{
 				continue;
 			}
@@ -149,7 +149,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 			foreach (int otherNodeId in configDataTaiWuXiShuaiMapInfo.OtherNodeIds)
 			{
 				ConfigDataTaiWuXiShuaiNodeInfo configDataTaiWuXiShuaiNodeInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiNodeInfo(otherNodeId);
-				if (configDataTaiWuXiShuaiNodeInfo != null && configDataTaiWuXiShuaiNodeInfo.NodeType == TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Treasure && GameStaticVar.gamePlayer._0024zEe(_1, mapId, otherNodeId, out _2))
+				if (configDataTaiWuXiShuaiNodeInfo != null && configDataTaiWuXiShuaiNodeInfo.NodeType == TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Treasure && GameStaticVar.gamePlayer._0024Hge(p1, mapId, otherNodeId, out p2))
 				{
 					return true;
 				}
@@ -158,25 +158,25 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		return false;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio(m_currentMapId);
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio(m_currentMapId);
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio(m_currentMapId);
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -318,7 +318,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		m_mapLayer = null;
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		MarkLeavingMainUITask();
 		UIProcess uIProcess = ((m_mainCtrl == null) ? null : m_mainCtrl.GetCloseUIProcess());
@@ -328,19 +328,19 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 			Pause();
 			return;
 		}
-		PlayUIProcess(uIProcess, _1: true, delegate
+		PlayUIProcess(uIProcess, p2: true, (UIProcess uIProcess2, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnExplainButtonClick(UIControllerBase _1)
+	private void OnExplainButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_TaiWuXiShuai);
 	}
 
-	private void OnStoryButtonClick(UIControllerBase _1)
+	private void OnStoryButtonClick(UIControllerBase p1)
 	{
 		ConfigDataTaiWuXiShuaiEntryInfo entryCfg = GetEntryConfig();
 		if (entryCfg != null && entryCfg.ActivityId > 0)
@@ -353,7 +353,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnMissionButtonClick(UIControllerBase _1)
+	private void OnMissionButtonClick(UIControllerBase p1)
 	{
 		List<int> relatedMissionIds = GetRelatedMissionIds(m_entryId);
 		if (relatedMissionIds != null && relatedMissionIds.Count != 0)
@@ -369,7 +369,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnHandbookButtonClick(UIControllerBase _1)
+	private void OnHandbookButtonClick(UIControllerBase p1)
 	{
 		if (!TaiWuXiShuaiViewDataUtility.IsHandbookUnlocked(m_entryId))
 		{
@@ -381,7 +381,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		Pause();
 	}
 
-	private void OnJarButtonClick(UIControllerBase _1)
+	private void OnJarButtonClick(UIControllerBase p1)
 	{
 		if (!TaiWuXiShuaiViewDataUtility.IsJarUnlocked(m_entryId))
 		{
@@ -393,59 +393,59 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		Pause();
 	}
 
-	private void OnProgressButtonClick(UIControllerBase _1)
+	private void OnProgressButtonClick(UIControllerBase p1)
 	{
-		SetProgressDescVisible(_1: true);
+		SetProgressDescVisible(p1: true);
 	}
 
-	private void OnProgressDescCloseButtonClick(UIControllerBase _1)
+	private void OnProgressDescCloseButtonClick(UIControllerBase p1)
 	{
-		SetProgressDescVisible(_1: false);
+		SetProgressDescVisible(p1: false);
 	}
 
-	private void OnToolBuyButtonClick(UIControllerBase _1)
+	private void OnToolBuyButtonClick(UIControllerBase p1)
 	{
 		OpenToolBuy(0);
 	}
 
-	private void OnToolProgressDesc1CloseButtonClick(UIControllerBase _1)
+	private void OnToolProgressDesc1CloseButtonClick(UIControllerBase p1)
 	{
-		SetToolProgressDescVisible(0, _1: false);
+		SetToolProgressDescVisible(0, p2: false);
 	}
 
-	private void OnToolProgressDesc2CloseButtonClick(UIControllerBase _1)
+	private void OnToolProgressDesc2CloseButtonClick(UIControllerBase p1)
 	{
-		SetToolProgressDescVisible(1, _1: false);
+		SetToolProgressDescVisible(1, p2: false);
 	}
 
-	private void OnMap1ButtonClick(UIControllerBase _1)
+	private void OnMap1ButtonClick(UIControllerBase p1)
 	{
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_TWHJ_DT_YZC");
 		SwitchVisibleMapByIndex(0);
 	}
 
-	private void OnMap2ButtonClick(UIControllerBase _1)
+	private void OnMap2ButtonClick(UIControllerBase p1)
 	{
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_TWHJ_DT_GM");
 		SwitchVisibleMapByIndex(1);
 	}
 
-	private void OnBattlePanelBgClick(UIControllerBase _1)
+	private void OnBattlePanelBgClick(UIControllerBase p1)
 	{
 		m_selectedMasterNodeId = 0;
 		m_mainCtrl.RefreshMap(m_currentMapId, m_currentMapNodeViewDatas, m_selectedMasterNodeId);
-		PlayBattlePanelLayoutChangeProcess(_1: false);
+		PlayBattlePanelLayoutChangeProcess(p1: false);
 	}
 
-	private void OnBattleButtonClick(UIControllerBase _1)
+	private void OnBattleButtonClick(UIControllerBase p1)
 	{
 		if (m_selectedMasterNodeId <= 0)
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024yEe(m_entryId, m_currentMapId, m_selectedMasterNodeId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024Gge(m_entryId, m_currentMapId, m_selectedMasterNodeId, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		SaveMapViewRecord();
@@ -458,132 +458,132 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnNodeClick(TaiWuXiShuaiMainNodeViewData _1)
+	private void OnNodeClick(TaiWuXiShuaiMainNodeViewData p1)
 	{
-		if (_1 != null && _1.MapId == m_currentMapId)
+		if (p1 != null && p1.MapId == m_currentMapId)
 		{
-			switch (_1.NodeType)
+			switch (p1.NodeType)
 			{
 			case TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Catch:
-				OnCatchNodeClick(_1);
+				OnCatchNodeClick(p1);
 				break;
 			case TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Master:
-				OnMasterNodeClick(_1);
+				OnMasterNodeClick(p1);
 				break;
 			case TaiWuXiShuaiNodeType.TaiWuXiShuaiNodeType_Treasure:
-				OnTreasureNodeClick(_1);
+				OnTreasureNodeClick(p1);
 				break;
 			}
 		}
 	}
 
-	private void OnToolSlotClick(int _1)
+	private void OnToolSlotClick(int p1)
 	{
-		SetToolProgressDescVisible(_1, _1: true);
+		SetToolProgressDescVisible(p1, p2: true);
 	}
 
-	private void OnMasterCricketClick(TaiWuXiShuaiCricketInfo _1, GameObject _1)
+	private void OnMasterCricketClick(TaiWuXiShuaiCricketInfo p1, GameObject p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			TaiWuXiShuaiDescUITask.StartUITask(_1, _1);
+			TaiWuXiShuaiDescUITask.StartUITask(p1, p2);
 		}
 	}
 
-	private void OnCatchNodeClick(TaiWuXiShuaiMainNodeViewData _1)
+	private void OnCatchNodeClick(TaiWuXiShuaiMainNodeViewData p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024SEe(m_entryId, m_currentMapId, _1.NodeId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024bge(m_entryId, m_currentMapId, p1.NodeId, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		if (TaiWuXiShuaiViewDataUtility.GetCatchNodeRemainCount(m_entryId, _1.NodeId) <= 0)
+		if (TaiWuXiShuaiViewDataUtility.GetCatchNodeRemainCount(m_entryId, p1.NodeId) <= 0)
 		{
 			TipWindowUITask.ShowTipWindow(16159, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		SaveMapViewRecord();
-		TaiWuXiShuaiCaptureUITask.StartUITask(m_entryId, m_currentMapId, _1.NodeId, CurrentIntent);
+		TaiWuXiShuaiCaptureUITask.StartUITask(m_entryId, m_currentMapId, p1.NodeId, CurrentIntent);
 	}
 
-	private void OnMasterNodeClick(TaiWuXiShuaiMainNodeViewData _1)
+	private void OnMasterNodeClick(TaiWuXiShuaiMainNodeViewData p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024yEe(m_entryId, m_currentMapId, _1.NodeId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024Gge(m_entryId, m_currentMapId, p1.NodeId, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		int dialogId = _1.GetMasterConfig()?.Dialog ?? 0;
+		int dialogId = p1.GetMasterConfig()?.Dialog ?? 0;
 		if (dialogId > 0 && !HasMasterDialogPlayed(dialogId))
 		{
-			UIProcess uIProcess = ProjectUUIProcessFactory.CreateDialogProcess(this, dialogId);
-			PlayUIProcess(uIProcess, _1: false, (UIProcess uIProcess2, bool flag) =>
+			UIProcess p3 = ProjectUUIProcessFactory.CreateDialogProcess(this, dialogId);
+			PlayUIProcess(p3, p2: false, (UIProcess uIProcess, bool flag) =>
 			{
 				if (flag)
 				{
 					SaveMasterDialogPlayed(dialogId);
-					ShowMasterNodeBattlePanel(_1);
+					ShowMasterNodeBattlePanel(p1);
 				}
 			});
 		}
 		else
 		{
-			ShowMasterNodeBattlePanel(_1);
+			ShowMasterNodeBattlePanel(p1);
 		}
 	}
 
-	private static bool HasMasterDialogPlayed(int _1)
+	private static bool HasMasterDialogPlayed(int p1)
 	{
-		if (_1 > 0 && GameStaticVar.gamePlayer != null)
+		if (p1 > 0 && GameStaticVar.gamePlayer != null)
 		{
-			return GameStaticVar.gamePlayer._0024CZd(GameFunctionType.GameFunctionType_TaiWuXiShuai, 0, _1);
+			return GameStaticVar.gamePlayer._0024EAD(GameFunctionType.GameFunctionType_TaiWuXiShuai, 0, p1);
 		}
 		return false;
 	}
 
-	private static void SaveMasterDialogPlayed(int _1)
+	private static void SaveMasterDialogPlayed(int p1)
 	{
-		if (_1 > 0 && GameStaticVar.gamePlayer != null)
+		if (p1 > 0 && GameStaticVar.gamePlayer != null)
 		{
-			GameStaticVar.gamePlayer._0024cZd(GameFunctionType.GameFunctionType_TaiWuXiShuai, 0, _1);
+			GameStaticVar.gamePlayer._0024eAD(GameFunctionType.GameFunctionType_TaiWuXiShuai, 0, p1);
 		}
 	}
 
-	private void ShowMasterNodeBattlePanel(TaiWuXiShuaiMainNodeViewData _1)
+	private void ShowMasterNodeBattlePanel(TaiWuXiShuaiMainNodeViewData p1)
 	{
-		if (_1 != null && _1.MapId == m_currentMapId && !(m_mainCtrl == null))
+		if (p1 != null && p1.MapId == m_currentMapId && !(m_mainCtrl == null))
 		{
-			m_selectedMasterNodeId = _1.NodeId;
+			m_selectedMasterNodeId = p1.NodeId;
 			m_mainCtrl.RefreshMap(m_currentMapId, m_currentMapNodeViewDatas, m_selectedMasterNodeId);
-			m_mainCtrl.RefreshBattlePanel(_1);
-			PlayBattlePanelLayoutChangeProcess(_1: true);
+			m_mainCtrl.RefreshBattlePanel(p1);
+			PlayBattlePanelLayoutChangeProcess(p1: true);
 		}
 	}
 
-	private void OnTreasureNodeClick(TaiWuXiShuaiMainNodeViewData _1)
+	private void OnTreasureNodeClick(TaiWuXiShuaiMainNodeViewData p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024zEe(m_entryId, m_currentMapId, _1.NodeId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024Hge(m_entryId, m_currentMapId, p1.NodeId, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		ConfigDataTaiWuXiShuaiTreasureNodeInfo configDataTaiWuXiShuaiTreasureNodeInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiTreasureNodeInfo(_1.NodeId);
+		ConfigDataTaiWuXiShuaiTreasureNodeInfo configDataTaiWuXiShuaiTreasureNodeInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiTreasureNodeInfo(p1.NodeId);
 		if (configDataTaiWuXiShuaiTreasureNodeInfo != null && configDataTaiWuXiShuaiTreasureNodeInfo.DialogId > 0)
 		{
-			DialogUITask.StartDialogUITask(configDataTaiWuXiShuaiTreasureNodeInfo.DialogId, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(configDataTaiWuXiShuaiTreasureNodeInfo.DialogId, DialogCallType.Normal, (int num) =>
 			{
-				SubmitTreasureReceive(_1.NodeId);
+				SubmitTreasureReceive(p1.NodeId);
 			});
 		}
 		else
 		{
-			SubmitTreasureReceive(_1.NodeId);
+			SubmitTreasureReceive(p1.NodeId);
 		}
 	}
 
-	private void SubmitTreasureReceive(int _1)
+	private void SubmitTreasureReceive(int p1)
 	{
-		new TaiWuXiShuaiTreasureReceiveNetTask(m_entryId, m_currentMapId, _1).Send((TaiWuXiShuaiTreasureReceiveNetTask taiWuXiShuaiTreasureReceiveNetTask) =>
+		new TaiWuXiShuaiTreasureReceiveNetTask(m_entryId, m_currentMapId, p1).Send((TaiWuXiShuaiTreasureReceiveNetTask taiWuXiShuaiTreasureReceiveNetTask) =>
 		{
 			if (taiWuXiShuaiTreasureReceiveNetTask == null || taiWuXiShuaiTreasureReceiveNetTask.Result != 0)
 			{
@@ -597,29 +597,29 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OpenToolBuy(int _1)
+	private void OpenToolBuy(int p1)
 	{
 		SaveMapViewRecord();
-		TaiWuXiShuaiBuyUITask.StartUITask(m_entryId, CurrentIntent, _1, () =>
+		TaiWuXiShuaiBuyUITask.StartUITask(m_entryId, CurrentIntent, p1, () =>
 		{
 			StartUpdatePipeLine();
 		});
 	}
 
-	private void SwitchVisibleMapByIndex(int _1)
+	private void SwitchVisibleMapByIndex(int p1)
 	{
 		if (m_mainCtrl == null)
 		{
 			return;
 		}
-		int visibleMapIdByIndex = m_mainCtrl.GetVisibleMapIdByIndex(_1);
+		int visibleMapIdByIndex = m_mainCtrl.GetVisibleMapIdByIndex(p1);
 		if (visibleMapIdByIndex <= 0 || visibleMapIdByIndex == m_currentMapId)
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024sEe(m_entryId, visibleMapIdByIndex, out var _2))
+		if (!GameStaticVar.gamePlayer._0024Age(m_entryId, visibleMapIdByIndex, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		m_currentMapId = visibleMapIdByIndex;
@@ -628,7 +628,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		EnsureCurrentMapNodeViewDatas();
 		m_mainCtrl.EnterMap(m_currentMapId);
 		m_mainCtrl.RefreshView(m_entryId, m_currentMapId, m_currentMapNodeViewDatas, m_selectedMasterNodeId);
-		PlayBattlePanelLayoutChangeProcess(_1: false);
+		PlayBattlePanelLayoutChangeProcess(p1: false);
 		TaiWuXiShuaiMainMapLayer mainMapLayer = GetMainMapLayer();
 		if (mainMapLayer != null)
 		{
@@ -645,13 +645,13 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		}
 		else
 		{
-			if (m_currentMapId > 0 && GameStaticVar.gamePlayer._0024sEe(m_entryId, m_currentMapId, out var ))
+			if (m_currentMapId > 0 && GameStaticVar.gamePlayer._0024Age(m_entryId, m_currentMapId, out var p))
 			{
 				return;
 			}
 			foreach (int mapId in entryConfig.MapIdList)
 			{
-				if (GameStaticVar.gamePlayer._0024sEe(m_entryId, mapId, out ))
+				if (GameStaticVar.gamePlayer._0024Age(m_entryId, mapId, out p))
 				{
 					m_currentMapId = mapId;
 					return;
@@ -682,7 +682,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024sEe(m_entryId, m_mapViewRecordMapId, out var _))
+		if (!GameStaticVar.gamePlayer._0024Age(m_entryId, m_mapViewRecordMapId, out var _))
 		{
 			ClearMapViewRecord();
 			return false;
@@ -691,14 +691,14 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		return true;
 	}
 
-	private bool TryUseLinkageMapClientId(int _1)
+	private bool TryUseLinkageMapClientId(int p1)
 	{
-		int xiShuaiMapIdByLinkageMapClientId = GetXiShuaiMapIdByLinkageMapClientId(_1);
+		int xiShuaiMapIdByLinkageMapClientId = GetXiShuaiMapIdByLinkageMapClientId(p1);
 		if (xiShuaiMapIdByLinkageMapClientId <= 0)
 		{
 			return false;
 		}
-		if (!GameStaticVar.gamePlayer._0024sEe(m_entryId, xiShuaiMapIdByLinkageMapClientId, out var _))
+		if (!GameStaticVar.gamePlayer._0024Age(m_entryId, xiShuaiMapIdByLinkageMapClientId, out var _))
 		{
 			return false;
 		}
@@ -719,10 +719,10 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 	private void SaveMapViewRecord()
 	{
 		TaiWuXiShuaiMainMapLayer mainMapLayer = GetMainMapLayer();
-		if (!(mainMapLayer == null) && m_currentMapId > 0 && mainMapLayer.TryGetMapAnchoredPosition(out var ))
+		if (!(mainMapLayer == null) && m_currentMapId > 0 && mainMapLayer.TryGetMapAnchoredPosition(out var p))
 		{
 			m_mapViewRecordMapId = m_currentMapId;
-			m_mapViewRecordAnchoredPosition = ;
+			m_mapViewRecordAnchoredPosition = p;
 			m_hasMapViewRecord = true;
 			m_isLeavingMainUITask = false;
 		}
@@ -746,19 +746,19 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		return TaiWuXiShuaiViewDataUtility.GetLinkageMapClientId(m_currentMapId);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
 		m_intentLinkageMapClientId = 0;
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_intentLinkageMapClientId = uIIntentCustom.GetStructParam<int>("LinkageMapClientId");
 			uIIntentCustom.RemoveParam("LinkageMapClientId");
 		}
 	}
 
-	private int GetXiShuaiMapIdByLinkageMapClientId(int _1)
+	private int GetXiShuaiMapIdByLinkageMapClientId(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return 0;
 		}
@@ -770,7 +770,7 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		foreach (int mapId in entryConfig.MapIdList)
 		{
 			ConfigDataTaiWuXiShuaiMapInfo configDataTaiWuXiShuaiMapInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiMapInfo(mapId);
-			if (configDataTaiWuXiShuaiMapInfo != null && configDataTaiWuXiShuaiMapInfo.LinkageMapClientId == _1)
+			if (configDataTaiWuXiShuaiMapInfo != null && configDataTaiWuXiShuaiMapInfo.LinkageMapClientId == p1)
 			{
 				return mapId;
 			}
@@ -792,9 +792,9 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		return ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(m_entryId);
 	}
 
-	private static List<int> GetRelatedMissionIds(int _1)
+	private static List<int> GetRelatedMissionIds(int p1)
 	{
-		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(_1);
+		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(p1);
 		if (configDataTaiWuXiShuaiEntryInfo == null || configDataTaiWuXiShuaiEntryInfo.ActivityId <= 0)
 		{
 			return null;
@@ -802,41 +802,41 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		return GetRelatedMissionIdsByActivityId(configDataTaiWuXiShuaiEntryInfo.ActivityId);
 	}
 
-	private static List<int> GetRelatedMissionIdsByActivityId(int _1)
+	private static List<int> GetRelatedMissionIdsByActivityId(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return null;
 		}
 		Dictionary<int, List<int>> allRelatedActivityMissions = ConfigDataLoader.Instance.GetAllRelatedActivityMissions();
-		if (allRelatedActivityMissions == null || !allRelatedActivityMissions.TryGetValue(_1, out var value) || value == null || value.Count == 0)
+		if (allRelatedActivityMissions == null || !allRelatedActivityMissions.TryGetValue(p1, out var value) || value == null || value.Count == 0)
 		{
 			return null;
 		}
 		return value;
 	}
 
-	private static void ShowLockedDesc(string _1)
+	private static void ShowLockedDesc(string p1)
 	{
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p1))
 		{
-			TipWindowUITask.ShowTipWindow(_1);
+			TipWindowUITask.ShowTipWindow(p1);
 		}
 	}
 
-	private static void ShowRewards(List<BagItem> _1)
+	private static void ShowRewards(List<BagItem> p1)
 	{
-		if (_1 != null && _1.Count != 0)
+		if (p1 != null && p1.Count != 0)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p1);
 		}
 	}
 
-	private void PlayBattlePanelLayoutChangeProcess(bool _1)
+	private void PlayBattlePanelLayoutChangeProcess(bool p1)
 	{
 		if (!(m_mainCtrl == null))
 		{
-			UIProcess battlePanelLayoutChangeProcess = m_mainCtrl.GetBattlePanelLayoutChangeProcess(_1);
+			UIProcess battlePanelLayoutChangeProcess = m_mainCtrl.GetBattlePanelLayoutChangeProcess(p1);
 			if (battlePanelLayoutChangeProcess != null)
 			{
 				PlayUIProcess(battlePanelLayoutChangeProcess);
@@ -844,11 +844,11 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void SetProgressDescVisible(bool _1)
+	private void SetProgressDescVisible(bool p1)
 	{
 		if (!(m_mainCtrl == null))
 		{
-			UIProcess progressDescUIProcess = m_mainCtrl.GetProgressDescUIProcess(_1);
+			UIProcess progressDescUIProcess = m_mainCtrl.GetProgressDescUIProcess(p1);
 			if (progressDescUIProcess != null)
 			{
 				PlayUIProcess(progressDescUIProcess);
@@ -856,11 +856,11 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void SetToolProgressDescVisible(int _1, bool _1)
+	private void SetToolProgressDescVisible(int p1, bool p2)
 	{
 		if (!(m_mainCtrl == null))
 		{
-			UIProcess toolProgressDescUIProcess = m_mainCtrl.GetToolProgressDescUIProcess(_1, _1);
+			UIProcess toolProgressDescUIProcess = m_mainCtrl.GetToolProgressDescUIProcess(p1, p2);
 			if (toolProgressDescUIProcess != null)
 			{
 				PlayUIProcess(toolProgressDescUIProcess);
@@ -868,9 +868,9 @@ public sealed class TaiWuXiShuaiMainUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void HandleUIAudio(int _1)
+	private void HandleUIAudio(int p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 1:
 			AudioPlayUtility.PlayBackGroundMusic("BGM_Theme_TWHJ_DT_YZC");

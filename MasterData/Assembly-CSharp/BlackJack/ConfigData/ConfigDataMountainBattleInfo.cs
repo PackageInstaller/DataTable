@@ -376,19 +376,19 @@ public sealed class ConfigDataMountainBattleInfo : IMessage<ConfigDataMountainBa
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
-	public static List<ConfigDataMountainBattleInfo> GetInfos(int _1, MountainBattleNodeType _1)
+	public static List<ConfigDataMountainBattleInfo> GetInfos(int p1, MountainBattleNodeType p2)
 	{
-		if (!MountainId2BattleInfos.ContainsKey(_1))
+		if (!MountainId2BattleInfos.ContainsKey(p1))
 		{
 			return null;
 		}
-		if (!MountainId2BattleInfos.get_Item(_1).ContainsKey(_1))
+		if (!MountainId2BattleInfos.get_Item(p1).ContainsKey(p2))
 		{
 			return null;
 		}
-		return MountainId2BattleInfos.get_Item(_1).get_Item(_1);
+		return MountainId2BattleInfos.get_Item(p1).get_Item(p2);
 	}
 
 	[DebuggerNonUserCode]
@@ -397,32 +397,32 @@ public sealed class ConfigDataMountainBattleInfo : IMessage<ConfigDataMountainBa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMountainBattleInfo(ConfigDataMountainBattleInfo _1)
+	public ConfigDataMountainBattleInfo(ConfigDataMountainBattleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Group_ = _1.Group_;
-		Type_ = _1.Type_;
-		Battle_ = _1.Battle_.Clone();
-		BattleAssists_ = _1.BattleAssists_.Clone();
-		BattlelPower_ = _1.BattlelPower_.Clone();
-		TriggerRatio_ = _1.TriggerRatio_;
-		AngryAssistId_ = _1.AngryAssistId_;
-		DialogEvent_ = _1.DialogEvent_;
-		DialogBeforeId_ = _1.DialogBeforeId_;
-		DialogAfterId_ = _1.DialogAfterId_;
-		PlayerExpReward_ = _1.PlayerExpReward_;
-		CharExpReward_ = _1.CharExpReward_;
-		EnergySuccess_ = _1.EnergySuccess_;
-		EnergyFail_ = _1.EnergyFail_;
-		CharacterID_ = _1.CharacterID_;
-		ModelId_ = _1.ModelId_;
-		GateType_ = _1.GateType_;
-		DialogExtortSuccess_ = _1.DialogExtortSuccess_;
-		DialogExtortFail_ = _1.DialogExtortFail_;
-		DialogRunAway_ = _1.DialogRunAway_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Group_ = p1.Group_;
+		Type_ = p1.Type_;
+		Battle_ = p1.Battle_.Clone();
+		BattleAssists_ = p1.BattleAssists_.Clone();
+		BattlelPower_ = p1.BattlelPower_.Clone();
+		TriggerRatio_ = p1.TriggerRatio_;
+		AngryAssistId_ = p1.AngryAssistId_;
+		DialogEvent_ = p1.DialogEvent_;
+		DialogBeforeId_ = p1.DialogBeforeId_;
+		DialogAfterId_ = p1.DialogAfterId_;
+		PlayerExpReward_ = p1.PlayerExpReward_;
+		CharExpReward_ = p1.CharExpReward_;
+		EnergySuccess_ = p1.EnergySuccess_;
+		EnergyFail_ = p1.EnergyFail_;
+		CharacterID_ = p1.CharacterID_;
+		ModelId_ = p1.ModelId_;
+		GateType_ = p1.GateType_;
+		DialogExtortSuccess_ = p1.DialogExtortSuccess_;
+		DialogExtortFail_ = p1.DialogExtortFail_;
+		DialogRunAway_ = p1.DialogRunAway_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -432,111 +432,111 @@ public sealed class ConfigDataMountainBattleInfo : IMessage<ConfigDataMountainBa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMountainBattleInfo);
+		return Equals(p1 as ConfigDataMountainBattleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMountainBattleInfo _1)
+	public bool Equals(ConfigDataMountainBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Group != _1.Group)
+		if (Group != p1.Group)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (!Battle_.Equals(_1.Battle_))
+		if (!Battle_.Equals(p1.Battle_))
 		{
 			return false;
 		}
-		if (!BattleAssists_.Equals(_1.BattleAssists_))
+		if (!BattleAssists_.Equals(p1.BattleAssists_))
 		{
 			return false;
 		}
-		if (!BattlelPower_.Equals(_1.BattlelPower_))
+		if (!BattlelPower_.Equals(p1.BattlelPower_))
 		{
 			return false;
 		}
-		if (TriggerRatio != _1.TriggerRatio)
+		if (TriggerRatio != p1.TriggerRatio)
 		{
 			return false;
 		}
-		if (AngryAssistId != _1.AngryAssistId)
+		if (AngryAssistId != p1.AngryAssistId)
 		{
 			return false;
 		}
-		if (DialogEvent != _1.DialogEvent)
+		if (DialogEvent != p1.DialogEvent)
 		{
 			return false;
 		}
-		if (DialogBeforeId != _1.DialogBeforeId)
+		if (DialogBeforeId != p1.DialogBeforeId)
 		{
 			return false;
 		}
-		if (DialogAfterId != _1.DialogAfterId)
+		if (DialogAfterId != p1.DialogAfterId)
 		{
 			return false;
 		}
-		if (PlayerExpReward != _1.PlayerExpReward)
+		if (PlayerExpReward != p1.PlayerExpReward)
 		{
 			return false;
 		}
-		if (CharExpReward != _1.CharExpReward)
+		if (CharExpReward != p1.CharExpReward)
 		{
 			return false;
 		}
-		if (EnergySuccess != _1.EnergySuccess)
+		if (EnergySuccess != p1.EnergySuccess)
 		{
 			return false;
 		}
-		if (EnergyFail != _1.EnergyFail)
+		if (EnergyFail != p1.EnergyFail)
 		{
 			return false;
 		}
-		if (CharacterID != _1.CharacterID)
+		if (CharacterID != p1.CharacterID)
 		{
 			return false;
 		}
-		if (ModelId != _1.ModelId)
+		if (ModelId != p1.ModelId)
 		{
 			return false;
 		}
-		if (GateType != _1.GateType)
+		if (GateType != p1.GateType)
 		{
 			return false;
 		}
-		if (DialogExtortSuccess != _1.DialogExtortSuccess)
+		if (DialogExtortSuccess != p1.DialogExtortSuccess)
 		{
 			return false;
 		}
-		if (DialogExtortFail != _1.DialogExtortFail)
+		if (DialogExtortFail != p1.DialogExtortFail)
 		{
 			return false;
 		}
-		if (DialogRunAway != _1.DialogRunAway)
+		if (DialogRunAway != p1.DialogRunAway)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -636,109 +636,109 @@ public sealed class ConfigDataMountainBattleInfo : IMessage<ConfigDataMountainBa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Group != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Group);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Group);
 		}
 		if (Type != MountainBattleNodeType.MountainBattleNodeType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)Type);
 		}
-		Battle_.WriteTo(_1, _repeated_Battle_codec);
-		BattleAssists_.WriteTo(_1, _repeated_BattleAssists_codec);
-		BattlelPower_.WriteTo(_1, _repeated_BattlelPower_codec);
+		Battle_.WriteTo(p1, _repeated_Battle_codec);
+		BattleAssists_.WriteTo(p1, _repeated_BattleAssists_codec);
+		BattlelPower_.WriteTo(p1, _repeated_BattlelPower_codec);
 		if (TriggerRatio != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(TriggerRatio);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(TriggerRatio);
 		}
 		if (AngryAssistId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(AngryAssistId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(AngryAssistId);
 		}
 		if (DialogEvent != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(DialogEvent);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(DialogEvent);
 		}
 		if (DialogBeforeId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(DialogBeforeId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(DialogBeforeId);
 		}
 		if (DialogAfterId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(DialogAfterId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(DialogAfterId);
 		}
 		if (PlayerExpReward != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(PlayerExpReward);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(PlayerExpReward);
 		}
 		if (CharExpReward != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(CharExpReward);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(CharExpReward);
 		}
 		if (EnergySuccess != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(EnergySuccess);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(EnergySuccess);
 		}
 		if (EnergyFail != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(EnergyFail);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(EnergyFail);
 		}
 		if (CharacterID != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(CharacterID);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(CharacterID);
 		}
 		if (ModelId != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(ModelId);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(ModelId);
 		}
 		if (GateType != MountainBattleGateType.MountainBattleGateType_Unknow)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteEnum((int)GateType);
+			p1.WriteRawTag(152, 1);
+			p1.WriteEnum((int)GateType);
 		}
 		if (DialogExtortSuccess != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(DialogExtortSuccess);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(DialogExtortSuccess);
 		}
 		if (DialogExtortFail != 0)
 		{
-			_1.WriteRawTag(168, 1);
-			_1.WriteInt32(DialogExtortFail);
+			p1.WriteRawTag(168, 1);
+			p1.WriteInt32(DialogExtortFail);
 		}
 		if (DialogRunAway != 0)
 		{
-			_1.WriteRawTag(176, 1);
-			_1.WriteInt32(DialogRunAway);
+			p1.WriteRawTag(176, 1);
+			p1.WriteInt32(DialogRunAway);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(186, 1);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(186, 1);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -833,28 +833,28 @@ public sealed class ConfigDataMountainBattleInfo : IMessage<ConfigDataMountainBa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMountainBattleInfo _1)
+	public void MergeFrom(ConfigDataMountainBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Group != 0)
+		if (p1.Group != 0)
 		{
-			Group = _1.Group;
+			Group = p1.Group;
 		}
-		if (_1.Type != MountainBattleNodeType.MountainBattleNodeType_Unknow)
+		if (p1.Type != MountainBattleNodeType.MountainBattleNodeType_Unknow)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
 		if (Battle_ == CommonFields.DefaultIntPairs)
 		{
 			Battle_ = CommonFields.TempIntPairs;
-			Battle_.Add(_1.Battle_);
+			Battle_.Add(p1.Battle_);
 			if (Battle_.Count != 0)
 			{
 				CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -866,12 +866,12 @@ public sealed class ConfigDataMountainBattleInfo : IMessage<ConfigDataMountainBa
 		}
 		else
 		{
-			Battle_.Add(_1.Battle_);
+			Battle_.Add(p1.Battle_);
 		}
 		if (BattleAssists_ == CommonFields.DefaultIntPairs)
 		{
 			BattleAssists_ = CommonFields.TempIntPairs;
-			BattleAssists_.Add(_1.BattleAssists_);
+			BattleAssists_.Add(p1.BattleAssists_);
 			if (BattleAssists_.Count != 0)
 			{
 				CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -883,12 +883,12 @@ public sealed class ConfigDataMountainBattleInfo : IMessage<ConfigDataMountainBa
 		}
 		else
 		{
-			BattleAssists_.Add(_1.BattleAssists_);
+			BattleAssists_.Add(p1.BattleAssists_);
 		}
 		if (BattlelPower_ == CommonFields.DefaultIntPairs)
 		{
 			BattlelPower_ = CommonFields.TempIntPairs;
-			BattlelPower_.Add(_1.BattlelPower_);
+			BattlelPower_.Add(p1.BattlelPower_);
 			if (BattlelPower_.Count != 0)
 			{
 				CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -900,100 +900,100 @@ public sealed class ConfigDataMountainBattleInfo : IMessage<ConfigDataMountainBa
 		}
 		else
 		{
-			BattlelPower_.Add(_1.BattlelPower_);
+			BattlelPower_.Add(p1.BattlelPower_);
 		}
-		if (_1.TriggerRatio != 0)
+		if (p1.TriggerRatio != 0)
 		{
-			TriggerRatio = _1.TriggerRatio;
+			TriggerRatio = p1.TriggerRatio;
 		}
-		if (_1.AngryAssistId != 0)
+		if (p1.AngryAssistId != 0)
 		{
-			AngryAssistId = _1.AngryAssistId;
+			AngryAssistId = p1.AngryAssistId;
 		}
-		if (_1.DialogEvent != 0)
+		if (p1.DialogEvent != 0)
 		{
-			DialogEvent = _1.DialogEvent;
+			DialogEvent = p1.DialogEvent;
 		}
-		if (_1.DialogBeforeId != 0)
+		if (p1.DialogBeforeId != 0)
 		{
-			DialogBeforeId = _1.DialogBeforeId;
+			DialogBeforeId = p1.DialogBeforeId;
 		}
-		if (_1.DialogAfterId != 0)
+		if (p1.DialogAfterId != 0)
 		{
-			DialogAfterId = _1.DialogAfterId;
+			DialogAfterId = p1.DialogAfterId;
 		}
-		if (_1.PlayerExpReward != 0)
+		if (p1.PlayerExpReward != 0)
 		{
-			PlayerExpReward = _1.PlayerExpReward;
+			PlayerExpReward = p1.PlayerExpReward;
 		}
-		if (_1.CharExpReward != 0)
+		if (p1.CharExpReward != 0)
 		{
-			CharExpReward = _1.CharExpReward;
+			CharExpReward = p1.CharExpReward;
 		}
-		if (_1.EnergySuccess != 0)
+		if (p1.EnergySuccess != 0)
 		{
-			EnergySuccess = _1.EnergySuccess;
+			EnergySuccess = p1.EnergySuccess;
 		}
-		if (_1.EnergyFail != 0)
+		if (p1.EnergyFail != 0)
 		{
-			EnergyFail = _1.EnergyFail;
+			EnergyFail = p1.EnergyFail;
 		}
-		if (_1.CharacterID != 0)
+		if (p1.CharacterID != 0)
 		{
-			CharacterID = _1.CharacterID;
+			CharacterID = p1.CharacterID;
 		}
-		if (_1.ModelId != 0)
+		if (p1.ModelId != 0)
 		{
-			ModelId = _1.ModelId;
+			ModelId = p1.ModelId;
 		}
-		if (_1.GateType != MountainBattleGateType.MountainBattleGateType_Unknow)
+		if (p1.GateType != MountainBattleGateType.MountainBattleGateType_Unknow)
 		{
-			GateType = _1.GateType;
+			GateType = p1.GateType;
 		}
-		if (_1.DialogExtortSuccess != 0)
+		if (p1.DialogExtortSuccess != 0)
 		{
-			DialogExtortSuccess = _1.DialogExtortSuccess;
+			DialogExtortSuccess = p1.DialogExtortSuccess;
 		}
-		if (_1.DialogExtortFail != 0)
+		if (p1.DialogExtortFail != 0)
 		{
-			DialogExtortFail = _1.DialogExtortFail;
+			DialogExtortFail = p1.DialogExtortFail;
 		}
-		if (_1.DialogRunAway != 0)
+		if (p1.DialogRunAway != 0)
 		{
-			DialogRunAway = _1.DialogRunAway;
+			DialogRunAway = p1.DialogRunAway;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Group = _1.ReadInt32();
+				Group = p1.ReadInt32();
 				break;
 			case 32u:
-				Type_ = (MountainBattleNodeType)_1.ReadEnum();
+				Type_ = (MountainBattleNodeType)p1.ReadEnum();
 				break;
 			case 42u:
 				if (Battle_ == CommonFields.DefaultIntPairs)
 				{
 					Battle_ = CommonFields.TempIntPairs;
-					Battle_.AddEntriesFrom(_1, _repeated_Battle_codec);
+					Battle_.AddEntriesFrom(p1, _repeated_Battle_codec);
 					if (Battle_.Count != 0)
 					{
 						CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -1005,14 +1005,14 @@ public sealed class ConfigDataMountainBattleInfo : IMessage<ConfigDataMountainBa
 				}
 				else
 				{
-					Battle_.AddEntriesFrom(_1, _repeated_Battle_codec);
+					Battle_.AddEntriesFrom(p1, _repeated_Battle_codec);
 				}
 				break;
 			case 50u:
 				if (BattleAssists_ == CommonFields.DefaultIntPairs)
 				{
 					BattleAssists_ = CommonFields.TempIntPairs;
-					BattleAssists_.AddEntriesFrom(_1, _repeated_BattleAssists_codec);
+					BattleAssists_.AddEntriesFrom(p1, _repeated_BattleAssists_codec);
 					if (BattleAssists_.Count != 0)
 					{
 						CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -1024,14 +1024,14 @@ public sealed class ConfigDataMountainBattleInfo : IMessage<ConfigDataMountainBa
 				}
 				else
 				{
-					BattleAssists_.AddEntriesFrom(_1, _repeated_BattleAssists_codec);
+					BattleAssists_.AddEntriesFrom(p1, _repeated_BattleAssists_codec);
 				}
 				break;
 			case 58u:
 				if (BattlelPower_ == CommonFields.DefaultIntPairs)
 				{
 					BattlelPower_ = CommonFields.TempIntPairs;
-					BattlelPower_.AddEntriesFrom(_1, _repeated_BattlelPower_codec);
+					BattlelPower_.AddEntriesFrom(p1, _repeated_BattlelPower_codec);
 					if (BattlelPower_.Count != 0)
 					{
 						CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -1043,56 +1043,56 @@ public sealed class ConfigDataMountainBattleInfo : IMessage<ConfigDataMountainBa
 				}
 				else
 				{
-					BattlelPower_.AddEntriesFrom(_1, _repeated_BattlelPower_codec);
+					BattlelPower_.AddEntriesFrom(p1, _repeated_BattlelPower_codec);
 				}
 				break;
 			case 64u:
-				TriggerRatio = _1.ReadInt32();
+				TriggerRatio = p1.ReadInt32();
 				break;
 			case 72u:
-				AngryAssistId = _1.ReadInt32();
+				AngryAssistId = p1.ReadInt32();
 				break;
 			case 80u:
-				DialogEvent = _1.ReadInt32();
+				DialogEvent = p1.ReadInt32();
 				break;
 			case 88u:
-				DialogBeforeId = _1.ReadInt32();
+				DialogBeforeId = p1.ReadInt32();
 				break;
 			case 96u:
-				DialogAfterId = _1.ReadInt32();
+				DialogAfterId = p1.ReadInt32();
 				break;
 			case 104u:
-				PlayerExpReward = _1.ReadInt32();
+				PlayerExpReward = p1.ReadInt32();
 				break;
 			case 112u:
-				CharExpReward = _1.ReadInt32();
+				CharExpReward = p1.ReadInt32();
 				break;
 			case 120u:
-				EnergySuccess = _1.ReadInt32();
+				EnergySuccess = p1.ReadInt32();
 				break;
 			case 128u:
-				EnergyFail = _1.ReadInt32();
+				EnergyFail = p1.ReadInt32();
 				break;
 			case 136u:
-				CharacterID = _1.ReadInt32();
+				CharacterID = p1.ReadInt32();
 				break;
 			case 144u:
-				ModelId = _1.ReadInt32();
+				ModelId = p1.ReadInt32();
 				break;
 			case 152u:
-				GateType_ = (MountainBattleGateType)_1.ReadEnum();
+				GateType_ = (MountainBattleGateType)p1.ReadEnum();
 				break;
 			case 160u:
-				DialogExtortSuccess = _1.ReadInt32();
+				DialogExtortSuccess = p1.ReadInt32();
 				break;
 			case 168u:
-				DialogExtortFail = _1.ReadInt32();
+				DialogExtortFail = p1.ReadInt32();
 				break;
 			case 176u:
-				DialogRunAway = _1.ReadInt32();
+				DialogRunAway = p1.ReadInt32();
 				break;
 			case 186u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

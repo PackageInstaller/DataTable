@@ -37,8 +37,8 @@ public class ArenaKnockoutsPlayerInfo
 	{
 		get
 		{
-			LatestPlayerBattleState(out var _, out var _, out var _3);
-			return m_playerContext.GamePlayer._0024qYd(_3.MatchupId, m_userSummary.UserId);
+			LatestPlayerBattleState(out var _, out var _, out var p3);
+			return m_playerContext.GamePlayer._0024sZd(p3.MatchupId, m_userSummary.UserId);
 		}
 	}
 
@@ -52,34 +52,34 @@ public class ArenaKnockoutsPlayerInfo
 
 	public UserSummary UserSummary => m_userSummary;
 
-	public static ArenaKnockoutsPlayerInfo Create(ArenaKnockoutsGroupType _1, int _1, int _1)
+	public static ArenaKnockoutsPlayerInfo Create(ArenaKnockoutsGroupType p1, int p2, int p3)
 	{
-		return new ArenaKnockoutsPlayerInfo(_1, _1, _1);
+		return new ArenaKnockoutsPlayerInfo(p1, p2, p3);
 	}
 
-	private ArenaKnockoutsPlayerInfo(ArenaKnockoutsGroupType _1, int _1, int _1)
+	private ArenaKnockoutsPlayerInfo(ArenaKnockoutsGroupType p1, int p2, int p3)
 	{
-		MatchIndexInGroup = _1;
-		PlayerIndexInMatch = _1;
-		KnockoutsGroupType = _1;
+		MatchIndexInGroup = p2;
+		PlayerIndexInMatch = p3;
+		KnockoutsGroupType = p1;
 		m_playerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if (m_playerContext != null)
 		{
-			m_userSummary = m_playerContext.GamePlayer._0024LYd(_1, _1, _1);
+			m_userSummary = m_playerContext.GamePlayer._0024NZd(p1, p2, p3);
 			if (m_userSummary == null)
 			{
 				Debug.Log("UsrSummary 为空");
 				return;
 			}
-			foreach (PeakArenaPlayOffMatchupInfo item in m_playerContext.GamePlayer._0024jYd(_1))
+			foreach (PeakArenaPlayOffMatchupInfo item in m_playerContext.GamePlayer._0024lZd(p1))
 			{
-				if ((_1 != ArenaKnockoutsGroupType.Finals || item.Round == 5) && (_1 == ArenaKnockoutsGroupType.Finals || item.Round == 1))
+				if ((p1 != ArenaKnockoutsGroupType.Finals || item.Round == 5) && (p1 == ArenaKnockoutsGroupType.Finals || item.Round == 1))
 				{
-					if (_1 == 0 && item.PlayerOnLeft.UserId == m_userSummary.UserId)
+					if (p3 == 0 && item.PlayerOnLeft.UserId == m_userSummary.UserId)
 					{
 						FirstRoundMatchUpInfo = item;
 					}
-					else if (_1 == 1 && item.PlayerOnRight.UserId == m_userSummary.UserId)
+					else if (p3 == 1 && item.PlayerOnRight.UserId == m_userSummary.UserId)
 					{
 						FirstRoundMatchUpInfo = item;
 					}
@@ -96,65 +96,65 @@ public class ArenaKnockoutsPlayerInfo
 		}
 	}
 
-	public void LatestPlayerBattleState(out ArenaKnockoutsMatchState _1, out ArenaKnockoutsPlayerState _1, out PeakArenaPlayOffMatchupInfo _1)
+	public void LatestPlayerBattleState(out ArenaKnockoutsMatchState p1, out ArenaKnockoutsPlayerState p2, out PeakArenaPlayOffMatchupInfo p3)
 	{
 		if (FirstRoundMatchUpInfo == null)
 		{
 			Debug.Log("无法获取 ArenaKnockoutsPlayerState");
-			_1 = ArenaKnockoutsMatchState.NoMatch;
-			_1 = ArenaKnockoutsPlayerState.Empty;
-			_1 = null;
+			p1 = ArenaKnockoutsMatchState.NoMatch;
+			p2 = ArenaKnockoutsPlayerState.Empty;
+			p3 = null;
 			return;
 		}
-		_1 = FirstRoundMatchUpInfo;
-		_1 = ArenaKnockoutsPlayerState.Empty;
+		p3 = FirstRoundMatchUpInfo;
+		p2 = ArenaKnockoutsPlayerState.Empty;
 		while (true)
 		{
-			_1 = m_playerContext.GamePlayer._0024kYd(_1.MatchupId);
-			switch (_1)
+			p1 = m_playerContext.GamePlayer._0024mZd(p3.MatchupId);
+			switch (p1)
 			{
 			case ArenaKnockoutsMatchState.NoMatch:
 				return;
 			case ArenaKnockoutsMatchState.NotStarted:
-				if (_1.Round == 1 || _1.Round == 5)
+				if (p3.Round == 1 || p3.Round == 5)
 				{
-					_1 = ArenaKnockoutsPlayerState.NoResult;
+					p2 = ArenaKnockoutsPlayerState.NoResult;
 				}
 				return;
 			case ArenaKnockoutsMatchState.Fighting:
-				_1 = ArenaKnockoutsPlayerState.Fighting;
+				p2 = ArenaKnockoutsPlayerState.Fighting;
 				return;
 			case ArenaKnockoutsMatchState.HasResult:
-				_1 = GetPlayerStateByMatch(_1.MatchupId);
-				if (_1 == ArenaKnockoutsPlayerState.Fail || _1 == ArenaKnockoutsPlayerState.GiveUp)
+				p2 = GetPlayerStateByMatch(p3.MatchupId);
+				if (p2 == ArenaKnockoutsPlayerState.Fail || p2 == ArenaKnockoutsPlayerState.GiveUp)
 				{
 					return;
 				}
 				break;
 			}
-			if (!m_playerContext.GamePlayer._0024MYd(KnockoutsGroupType, _1.MatchupId))
+			if (!m_playerContext.GamePlayer._0024OZd(KnockoutsGroupType, p3.MatchupId))
 			{
-				_1 = GetMatchUpInfo(_1.NextMatchupId);
+				p3 = GetMatchUpInfo(p3.NextMatchupId);
 				continue;
 			}
 			break;
 		}
 	}
 
-	public string LatestPlayerUIState(ArenaKnockoutsGroupType _1, out bool _1)
+	public string LatestPlayerUIState(ArenaKnockoutsGroupType p1, out bool p2)
 	{
-		_1 = false;
-		LatestPlayerBattleState(out var _2, out var _3, out var _4);
-		switch (_2)
+		p2 = false;
+		LatestPlayerBattleState(out var p3, out var p4, out var p5);
+		switch (p3)
 		{
 		case ArenaKnockoutsMatchState.Fighting:
-			if (_1 == ArenaKnockoutsGroupType.Finals)
+			if (p1 == ArenaKnockoutsGroupType.Finals)
 			{
-				_1 = true;
+				p2 = true;
 			}
 			return "Champion1";
 		case ArenaKnockoutsMatchState.HasResult:
-			return _3 switch
+			return p4 switch
 			{
 				ArenaKnockoutsPlayerState.Empty => "Empty", 
 				ArenaKnockoutsPlayerState.Win => "Win", 
@@ -163,16 +163,16 @@ public class ArenaKnockoutsPlayerInfo
 				_ => "Empty", 
 			};
 		case ArenaKnockoutsMatchState.NotStarted:
-			if (_1 == ArenaKnockoutsGroupType.Finals)
+			if (p1 == ArenaKnockoutsGroupType.Finals)
 			{
-				if (ArenaKnockoutsHelper.CheckIsTodayMatch(_4))
+				if (ArenaKnockoutsHelper.CheckIsTodayMatch(p5))
 				{
 					if (ArenaKnockoutsHelper.IsTicketFuncActive())
 					{
-						_1 = true;
+						p2 = true;
 						string userId = UserSummary.UserId;
-						m_playerContext.GamePlayer._0024vYd(_4.MatchupId, userId, 1, out var _5);
-						if (_5 != 0)
+						m_playerContext.GamePlayer._0024xZd(p5.MatchupId, userId, 1, out var p6);
+						if (p6 != 0)
 						{
 							return "Grey";
 						}
@@ -180,13 +180,13 @@ public class ArenaKnockoutsPlayerInfo
 					}
 					return "Champion1";
 				}
-				if (_4.Round == 5)
+				if (p5.Round == 5)
 				{
 					return "Champion1";
 				}
 				return "Win";
 			}
-			return _3 switch
+			return p4 switch
 			{
 				ArenaKnockoutsPlayerState.Empty => "Empty", 
 				ArenaKnockoutsPlayerState.Win => "Win", 
@@ -202,21 +202,21 @@ public class ArenaKnockoutsPlayerInfo
 		}
 	}
 
-	public ArenaKnockoutsPlayerState GetPlayerStateByMatch(int _1)
+	public ArenaKnockoutsPlayerState GetPlayerStateByMatch(int p1)
 	{
-		return m_playerContext.GamePlayer._0024KYd(_1, m_userSummary.UserId);
+		return m_playerContext.GamePlayer._0024MZd(p1, m_userSummary.UserId);
 	}
 
-	public PeakArenaPlayOffMatchupInfo GetMatchUpInfo(int _1)
+	public PeakArenaPlayOffMatchupInfo GetMatchUpInfo(int p1)
 	{
-		List<PeakArenaPlayOffMatchupInfo> list = m_playerContext.GamePlayer._0024jYd(KnockoutsGroupType);
+		List<PeakArenaPlayOffMatchupInfo> list = m_playerContext.GamePlayer._0024lZd(KnockoutsGroupType);
 		if (list == null)
 		{
 			return null;
 		}
 		foreach (PeakArenaPlayOffMatchupInfo item in list)
 		{
-			if (item.MatchupId == _1)
+			if (item.MatchupId == p1)
 			{
 				return item;
 			}
@@ -224,8 +224,8 @@ public class ArenaKnockoutsPlayerInfo
 		return null;
 	}
 
-	public ArenaKnockoutsMatchState getMatchState(int _1)
+	public ArenaKnockoutsMatchState getMatchState(int p1)
 	{
-		return m_playerContext.GamePlayer._0024kYd(_1);
+		return m_playerContext.GamePlayer._0024mZd(p1);
 	}
 }

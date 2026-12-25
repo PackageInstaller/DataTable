@@ -43,15 +43,15 @@ public class GuildBattleRemindUIController : UIControllerBase
 		SetButtonClickListener("m_closeBtn", OnCloseBtnClick);
 	}
 
-	public void UpdateRemindView(IEnumerable<GuildMemberInfo> _1, bool _1 = true)
+	public void UpdateRemindView(IEnumerable<GuildMemberInfo> p1, bool p2 = true)
 	{
-		m_memberLst = _1;
-		int num = _1?.Count() ?? 0;
-		if (!_1 && num > 0)
+		m_memberLst = p1;
+		int num = p1?.Count() ?? 0;
+		if (!p2 && num > 0)
 		{
 			Vector2 normalizedPosition = m_battleReplayVertical.normalizedPosition;
-			int num2 = ((m_battleReplayVertical.StartItemIndex < num - 1) ? m_battleReplayVertical.StartItemIndex : 0);
-			m_battleReplayVertical.RefillCells(num2, _1: false);
+			int p3 = ((m_battleReplayVertical.StartItemIndex < num - 1) ? m_battleReplayVertical.StartItemIndex : 0);
+			m_battleReplayVertical.RefillCells(p3, p2: false);
 			m_battleReplayVertical.normalizedPosition = normalizedPosition;
 		}
 		else
@@ -63,41 +63,41 @@ public class GuildBattleRemindUIController : UIControllerBase
 		m_remindAllBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra((!m_remindAllBtn.interactable) ? "Grey" : "Normal");
 	}
 
-	private void OnRemindPoolObjectCreated(string _1, GameObject _1)
+	private void OnRemindPoolObjectCreated(string p1, GameObject p2)
 	{
-		GuildBattleRemindBattleItemController component = _1.GetComponent<GuildBattleRemindBattleItemController>();
+		GuildBattleRemindBattleItemController component = p2.GetComponent<GuildBattleRemindBattleItemController>();
 		component.Init();
 		component.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnRemindItemNeedFill));
 	}
 
-	private void OnRemindItemNeedFill(UIControllerBase _1)
+	private void OnRemindItemNeedFill(UIControllerBase p1)
 	{
 		int num = ((m_memberLst != null) ? m_memberLst.Count() : 0);
-		GuildBattleRemindBattleItemController guildBattleRemindBattleItemController = _1 as GuildBattleRemindBattleItemController;
+		GuildBattleRemindBattleItemController guildBattleRemindBattleItemController = p1 as GuildBattleRemindBattleItemController;
 		if (num > guildBattleRemindBattleItemController.ItemIndex)
 		{
 			guildBattleRemindBattleItemController.UpdateView(m_memberLst.ElementAt(guildBattleRemindBattleItemController.ItemIndex), OnBattleReminBtnClick, OnPlayerItemBtnClick);
 		}
 	}
 
-	private void OnBattleReminBtnClick(GuildMemberInfo _1)
+	private void OnBattleReminBtnClick(GuildMemberInfo p1)
 	{
 		if (EventOnRemindBtnClick != null)
 		{
-			EventOnRemindBtnClick(_1);
+			EventOnRemindBtnClick(p1);
 		}
 	}
 
-	private void OnPlayerItemBtnClick(string _1)
+	private void OnPlayerItemBtnClick(string p1)
 	{
 		if (EventOnPlayerItemBtnClick != null)
 		{
-			EventOnPlayerItemBtnClick(_1);
+			EventOnPlayerItemBtnClick(p1);
 		}
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		m_stateCtrl.SetToUIStateExtra("Close", false, false);
+		m_stateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 	}
 }

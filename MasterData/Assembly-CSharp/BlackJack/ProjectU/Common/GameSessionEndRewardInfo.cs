@@ -14,19 +14,19 @@ public class GameSessionEndRewardInfo
 	public List<BagItem> NoviceSpeedRewards = new List<BagItem>();
 
 	[CompilerGenerated]
-	private BattleStatisticsInfo _0024IhA;
+	private BattleStatisticsInfo _0024AHA;
 
 	public BattleStatisticsInfo StatisticsInfo
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024IhA;
+			return _0024AHA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024IhA = value;
+			_0024AHA = value;
 		}
 	}
 }

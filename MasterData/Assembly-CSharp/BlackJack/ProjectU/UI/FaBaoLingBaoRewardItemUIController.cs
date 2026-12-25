@@ -31,11 +31,11 @@ public class FaBaoLingBaoRewardItemUIController : UIControllerBase
 		}
 	}
 
-	public void Refresh(BagItem _1)
+	public void Refresh(BagItem p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_itemCtrl.SetItemInfo(_1);
+			m_itemCtrl.SetItemInfo(p1);
 		}
 		else
 		{
@@ -43,9 +43,9 @@ public class FaBaoLingBaoRewardItemUIController : UIControllerBase
 		}
 	}
 
-	private void ScrollCellIndex(int _1)
+	private void ScrollCellIndex(int p1)
 	{
-		m_itemIndex = _1;
+		m_itemIndex = p1;
 		if (EventOnItemUpdate != null)
 		{
 			EventOnItemUpdate(this);

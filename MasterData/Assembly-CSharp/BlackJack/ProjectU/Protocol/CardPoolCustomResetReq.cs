@@ -44,11 +44,11 @@ public sealed class CardPoolCustomResetReq : IMessage<CardPoolCustomResetReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public CardPoolCustomResetReq(CardPoolCustomResetReq _1)
+	public CardPoolCustomResetReq(CardPoolCustomResetReq p1)
 		: this()
 	{
-		PoolId_ = _1.PoolId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PoolId_ = p1.PoolId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class CardPoolCustomResetReq : IMessage<CardPoolCustomResetReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CardPoolCustomResetReq);
+		return Equals(p1 as CardPoolCustomResetReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CardPoolCustomResetReq _1)
+	public bool Equals(CardPoolCustomResetReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PoolId != _1.PoolId)
+		if (PoolId != p1.PoolId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class CardPoolCustomResetReq : IMessage<CardPoolCustomResetReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PoolId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PoolId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PoolId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class CardPoolCustomResetReq : IMessage<CardPoolCustomResetReq>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CardPoolCustomResetReq _1)
+	public void MergeFrom(CardPoolCustomResetReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PoolId != 0)
+			if (p1.PoolId != 0)
 			{
-				PoolId = _1.PoolId;
+				PoolId = p1.PoolId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				PoolId = _1.ReadInt32();
+				PoolId = p1.ReadInt32();
 			}
 		}
 	}

@@ -63,13 +63,13 @@ public sealed class ProGuildMemberDSInfo : IMessage<ProGuildMemberDSInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildMemberDSInfo(ProGuildMemberDSInfo _1)
+	public ProGuildMemberDSInfo(ProGuildMemberDSInfo p1)
 		: this()
 	{
-		MembersInfo_ = _1.MembersInfo_.Clone();
-		ApplyUsers_ = _1.ApplyUsers_.Clone();
-		Version_ = _1.Version_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MembersInfo_ = p1.MembersInfo_.Clone();
+		ApplyUsers_ = p1.ApplyUsers_.Clone();
+		Version_ = p1.Version_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ProGuildMemberDSInfo : IMessage<ProGuildMemberDSInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildMemberDSInfo);
+		return Equals(p1 as ProGuildMemberDSInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildMemberDSInfo _1)
+	public bool Equals(ProGuildMemberDSInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!MembersInfo_.Equals(_1.MembersInfo_))
+		if (!MembersInfo_.Equals(p1.MembersInfo_))
 		{
 			return false;
 		}
-		if (!ApplyUsers_.Equals(_1.ApplyUsers_))
+		if (!ApplyUsers_.Equals(p1.ApplyUsers_))
 		{
 			return false;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ProGuildMemberDSInfo : IMessage<ProGuildMemberDSInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		MembersInfo_.WriteTo(_1, _repeated_MembersInfo_codec);
-		ApplyUsers_.WriteTo(_1, _repeated_ApplyUsers_codec);
+		MembersInfo_.WriteTo(p1, _repeated_MembersInfo_codec);
+		ApplyUsers_.WriteTo(p1, _repeated_ApplyUsers_codec);
 		if (Version != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Version);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,39 +167,39 @@ public sealed class ProGuildMemberDSInfo : IMessage<ProGuildMemberDSInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildMemberDSInfo _1)
+	public void MergeFrom(ProGuildMemberDSInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			MembersInfo_.Add(_1.MembersInfo_);
-			ApplyUsers_.Add(_1.ApplyUsers_);
-			if (_1.Version != 0)
+			MembersInfo_.Add(p1.MembersInfo_);
+			ApplyUsers_.Add(p1.ApplyUsers_);
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				MembersInfo_.AddEntriesFrom(_1, _repeated_MembersInfo_codec);
+				MembersInfo_.AddEntriesFrom(p1, _repeated_MembersInfo_codec);
 				break;
 			case 18u:
-				ApplyUsers_.AddEntriesFrom(_1, _repeated_ApplyUsers_codec);
+				ApplyUsers_.AddEntriesFrom(p1, _repeated_ApplyUsers_codec);
 				break;
 			case 24u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			}
 		}

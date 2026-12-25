@@ -5,13 +5,13 @@ namespace ProjectU.BT;
 
 public interface IPredictSkillAIAgent : ICastSkillAIAgent
 {
-	BattleGrid _0024qaC(int _1, int _1);
+	BattleGrid GetBattleGrid(int p1, int p2);
 
-	bool _0024QaC(ref ActorSkillBase _1);
+	bool GetNextSkillFromNextTurnByAll(ref ActorSkillBase p1);
 
-	bool _0024raC(List<SkillCastPreview> _1);
+	bool GenerateCastPredictSkillCmd(List<SkillCastPreview> p1);
 
-	bool _0024RaC(BattleGrid _1, ActorSkillBase _1, ref List<SkillCastPreview> _1);
+	bool CanCastNextTurnSkill(BattleGrid p1, ActorSkillBase p2, ref List<SkillCastPreview> p3);
 
-	bool _0024saC(ActorSkillBase _1);
+	bool IsPredictSkill(ActorSkillBase p1);
 }

@@ -71,21 +71,21 @@ public class CharacterLifeController : UIControllerBase
 		m_itemTextPools.Setup(LifeItem, LifeContent);
 		m_itemVoicePools = new GameObjectPool<CharacterLifeItemController>();
 		m_itemVoicePools.Setup(LanguageItem, LanguageContent);
-		SetToggleValueChangedListener("LifeButton", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("LifeButton", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				ShowLifeTextView();
 			}
 		});
-		SetToggleValueChangedListener("LanguageButton", (UIControllerBase uIControllerBase, bool flag) =>
+		SetToggleValueChangedListener("LanguageButton", (UIControllerBase p1, bool p2) =>
 		{
-			if (flag)
+			if (p2)
 			{
 				ShowLifeVoiceView();
 			}
 		});
-		SetButtonClickListener("m_closeDescPanel", delegate
+		SetButtonClickListener("m_closeDescPanel", (UIControllerBase p1) =>
 		{
 			m_descStateCtrl.SetToUIStateExtra("Close");
 		});
@@ -94,14 +94,14 @@ public class CharacterLifeController : UIControllerBase
 
 	public void CloseDesc()
 	{
-		m_descStateCtrl.SetActiveSafely(_1: false);
+		m_descStateCtrl.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateView(CharacterShowInfo _1)
+	public void UpdateView(CharacterShowInfo p1)
 	{
-		if (_1 != null && _1.m_info != null)
+		if (p1 != null && p1.m_info != null)
 		{
-			m_characterInfo = _1;
+			m_characterInfo = p1;
 			if (m_viewType == 0)
 			{
 				ShowLifeTextView();
@@ -121,14 +121,14 @@ public class CharacterLifeController : UIControllerBase
 		List<ConfigDataCharacterLifeData> charLife = m_characterInfo.charLife;
 		GameObjectUtility.SetGameObjectChildrenActiveCount(LifeContent, 0);
 		ConfigDataCharacterIntroduction configDataCharacterIntroduction = ConfigDataLoader.Instance.GetConfigDataCharacterIntroduction(m_characterInfo.m_confInfo.ID);
-		LifeIntroduce.SetActiveSafely(_1: true);
-		LifeIntroduce.Find("LockGroup/Text").GetComponent<Text>().text = ((configDataCharacterIntroduction != null) ? ConfigDataUtils._0024MGb(configDataCharacterIntroduction.ContentStrKey) : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterLifeNoIntroduce), m_characterInfo.m_confInfo.ID));
-		bool  = false;
+		LifeIntroduce.SetActiveSafely(p2: true);
+		LifeIntroduce.Find("LockGroup/Text").GetComponent<Text>().text = ((configDataCharacterIntroduction != null) ? ConfigDataUtils._0024Shb(configDataCharacterIntroduction.ContentStrKey) : string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterLifeNoIntroduce), m_characterInfo.m_confInfo.ID));
+		bool p = false;
 		for (int i = 0; i < charLife.Count; i++)
 		{
-			CharacterLifeItemController characterLifeItemController = m_itemTextPools.Allocate(out );
+			CharacterLifeItemController characterLifeItemController = m_itemTextPools.Allocate(out p);
 			characterLifeItemController.UpdateView(m_characterInfo, charLife.get_Item(i));
-			if ()
+			if (p)
 			{
 				characterLifeItemController.EventOnTextItemClick += LifeItemClickCb;
 			}
@@ -164,8 +164,8 @@ public class CharacterLifeController : UIControllerBase
 		m_characterPerformanceInfoList.Sort((ConfigDataCharacterPerformanceInfo configDataCharacterPerformanceInfo2, ConfigDataCharacterPerformanceInfo configDataCharacterPerformanceInfo3) =>
 		{
 			int num2 = configDataCharacterPerformanceInfo2.ID - configDataCharacterPerformanceInfo3.ID;
-			bool flag = GameStaticVar.gamePlayer._0024aPD(configDataCharacterPerformanceInfo2.UnlockValue, out var _2);
-			bool flag2 = GameStaticVar.gamePlayer._0024aPD(configDataCharacterPerformanceInfo3.UnlockValue, out _2);
+			bool flag = GameStaticVar.gamePlayer._0024cQD(configDataCharacterPerformanceInfo2.UnlockValue, out var p2);
+			bool flag2 = GameStaticVar.gamePlayer._0024cQD(configDataCharacterPerformanceInfo3.UnlockValue, out p2);
 			if (flag != flag2)
 			{
 				if (!flag)
@@ -185,39 +185,39 @@ public class CharacterLifeController : UIControllerBase
 			return (num3 - num4) * 100 + num2;
 		});
 		GameObjectUtility.SetGameObjectChildrenActiveCount(LanguageContent, 0);
-		bool  = false;
+		bool p = false;
 		for (int num = 0; num < m_characterPerformanceInfoList.Count; num++)
 		{
-			CharacterLifeItemController characterLifeItemController = m_itemVoicePools.Allocate(out );
+			CharacterLifeItemController characterLifeItemController = m_itemVoicePools.Allocate(out p);
 			characterLifeItemController.UpdateView(m_characterInfo, m_characterPerformanceInfoList.get_Item(num), num);
-			if ()
+			if (p)
 			{
 				characterLifeItemController.EventOnVoiceItemClick += VoiceItemClickCb;
 			}
 		}
 	}
 
-	private void LifeItemClickCb(ConfigDataCharacterLifeData _1)
+	private void LifeItemClickCb(ConfigDataCharacterLifeData p1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && _1 != null && projectUPlayerContext.GamePlayer._0024aPD(_1.UnlockValue, out var _))
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && p1 != null && projectUPlayerContext.GamePlayer._0024cQD(p1.UnlockValue, out var _))
 		{
-			CharacterLifeRedMarkUtil.SetHaveReaded(_1);
+			CharacterLifeRedMarkUtil.SetHaveReaded(p1);
 			m_descStateCtrl.SetToUIStateExtra("Show");
 			m_descContent.anchoredPosition = Vector2.zero;
-			m_descTitle.text = ConfigDataUtils._0024MGb(_1.TitleStrKey);
-			m_descDesc.text = ConfigDataUtils._0024MGb(_1.ContentStrKey);
-			m_smallTitle.text = ConfigDataUtils._0024MGb(_1.SmallTitleStrKey);
+			m_descTitle.text = ConfigDataUtils._0024Shb(p1.TitleStrKey);
+			m_descDesc.text = ConfigDataUtils._0024Shb(p1.ContentStrKey);
+			m_smallTitle.text = ConfigDataUtils._0024Shb(p1.SmallTitleStrKey);
 		}
 	}
 
-	private void VoiceItemClickCb(ConfigDataCharacterPerformanceInfo _1)
+	private void VoiceItemClickCb(ConfigDataCharacterPerformanceInfo p1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && _1 != null && projectUPlayerContext.GamePlayer._0024aPD(_1.UnlockValue, out var _))
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && p1 != null && projectUPlayerContext.GamePlayer._0024cQD(p1.UnlockValue, out var _))
 		{
-			CharacterLifeRedMarkUtil.SetHaveReaded(_1);
+			CharacterLifeRedMarkUtil.SetHaveReaded(p1);
 			if (EventOnVoiceClick != null)
 			{
-				EventOnVoiceClick(_1);
+				EventOnVoiceClick(p1);
 			}
 		}
 	}

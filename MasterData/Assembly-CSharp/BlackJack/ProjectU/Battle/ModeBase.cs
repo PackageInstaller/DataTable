@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Battle;
 
 public abstract class ModeBase
 {
-	public abstract void Process(BattleModeHandler _1, Grid2D _1);
+	public abstract void Process(BattleModeHandler p1, Grid2D p2);
 
-	public void TryProcessFacility(BattleModeHandler _1, Grid2D _1)
+	public void TryProcessFacility(BattleModeHandler p1, Grid2D p2)
 	{
-		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(_1, _1: false);
-		_1.Set2ShowFacilityRange(_1, actor);
+		BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(p2, p2: false);
+		p1.Set2ShowFacilityRange(p2, actor);
 	}
 }

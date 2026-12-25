@@ -22,9 +22,9 @@ public class FriendServerListUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void ShowServerInfo(GameObject _1)
+	public void ShowServerInfo(GameObject p1)
 	{
-		m_serverItemGameObject = _1;
+		m_serverItemGameObject = p1;
 		m_itemPool.Setup(m_serverItemGameObject, m_serverListGroup.gameObject);
 		SetServerListInfo();
 	}
@@ -35,26 +35,26 @@ public class FriendServerListUIController : UIControllerBase
 		LoginUITask.GetCurrentSelectServerInfo();
 		foreach (LoginUIServerInfo.ServerInfo server in LoginUITask.ServerList)
 		{
-			bool  = false;
-			FriendServerItemUIController friendServerItemUIController = m_itemPool.Allocate(out );
+			bool p = false;
+			FriendServerItemUIController friendServerItemUIController = m_itemPool.Allocate(out p);
 			friendServerItemUIController.ShowView(server);
-			if ()
+			if (p)
 			{
 				friendServerItemUIController.EventOnClick += CtrlOnEventOnClick;
 			}
 		}
 		if (LoginUITask.ServerList.Count < 10)
 		{
-			bool _2 = false;
-			m_itemPool.Allocate(out _2).ShowView(null);
+			bool p2 = false;
+			m_itemPool.Allocate(out p2).ShowView(null);
 		}
 	}
 
-	private void CtrlOnEventOnClick(LoginUIServerInfo.ServerInfo _1)
+	private void CtrlOnEventOnClick(LoginUIServerInfo.ServerInfo p1)
 	{
 		if (EventOnClick != null)
 		{
-			EventOnClick(_1);
+			EventOnClick(p1);
 		}
 	}
 }

@@ -26,21 +26,21 @@ public sealed class CliqueSecretItemUICtrl : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_uiState;
 
-	public void Show(ConfigDataCliqueSecret _1, bool _1 = false)
+	public void Show(ConfigDataCliqueSecret p1, bool p2 = false)
 	{
-		string text = ConfigDataUtils._0024MGb(_1.WordsStrKey);
+		string text = ConfigDataUtils._0024Shb(p1.WordsStrKey);
 		if (string.IsNullOrEmpty(text))
 		{
-			text = ConfigDataUtils._0024MGb(_1.WordsStrKey);
+			text = ConfigDataUtils._0024Shb(p1.WordsStrKey);
 		}
 		m_CliqueSecretTxt.text = text;
-		m_CliqueSecretNameTxt.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		m_CliqueSecretLabelTxt.text = ConfigDataUtils._0024MGb(_1.TagStrKey);
+		m_CliqueSecretNameTxt.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		m_CliqueSecretLabelTxt.text = ConfigDataUtils._0024Shb(p1.TagStrKey);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		bool flag = false;
-		for (int i = 0; i < _1.EventIDs.Count; i++)
+		for (int i = 0; i < p1.EventIDs.Count; i++)
 		{
-			CliqueMissionInfo cliqueMissionInfo = projectUPlayerContext.GamePlayer._0024avd(_1.EventIDs.get_Item(i));
+			CliqueMissionInfo cliqueMissionInfo = projectUPlayerContext.GamePlayer._0024cwd(p1.EventIDs.get_Item(i));
 			if (cliqueMissionInfo == null || cliqueMissionInfo.State != CliqueMissionState.GainReward)
 			{
 				flag = true;
@@ -50,35 +50,35 @@ public sealed class CliqueSecretItemUICtrl : UIControllerBase
 		if (!flag)
 		{
 			m_uiState.SetToUIStateExtra("Normal");
-			if (IsNew(_1.ID))
+			if (IsNew(p1.ID))
 			{
-				rdMark.SetActiveSafely(_1: true);
-				ClearNew(_1.ID);
+				rdMark.SetActiveSafely(p2: true);
+				ClearNew(p1.ID);
 			}
 			else
 			{
-				rdMark.SetActiveSafely(_1: false);
+				rdMark.SetActiveSafely(p2: false);
 			}
 		}
 		else
 		{
 			m_uiState.SetToUIStateExtra("Locked");
-			rdMark.SetActiveSafely(_1: false);
+			rdMark.SetActiveSafely(p2: false);
 		}
 	}
 
-	public static string CliqueSecretKey(int _1)
+	public static string CliqueSecretKey(int p1)
 	{
-		return "CliqueSecret" + _1;
+		return "CliqueSecret" + p1;
 	}
 
-	private void ClearNew(int _1)
+	private void ClearNew(int p1)
 	{
-		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_CliqueManual, _1);
+		(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_CliqueManual, p1);
 	}
 
-	public static bool IsNew(int _1)
+	public static bool IsNew(int p1)
 	{
-		return !(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024vzd(GameFunctionType.GameFunctionType_CliqueManual, _1);
+		return !(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024xaD(GameFunctionType.GameFunctionType_CliqueManual, p1);
 	}
 }

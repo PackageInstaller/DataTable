@@ -72,14 +72,14 @@ public sealed class BotGamePlayerInfoGetAck : IMessage<BotGamePlayerInfoGetAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public BotGamePlayerInfoGetAck(BotGamePlayerInfoGetAck _1)
+	public BotGamePlayerInfoGetAck(BotGamePlayerInfoGetAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		UserIds_ = _1.UserIds_.Clone();
-		UserInfos_ = _1.UserInfos_.Clone();
-		UserReportIds_ = _1.UserReportIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		UserIds_ = p1.UserIds_.Clone();
+		UserInfos_ = p1.UserInfos_.Clone();
+		UserReportIds_ = p1.UserReportIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -89,39 +89,39 @@ public sealed class BotGamePlayerInfoGetAck : IMessage<BotGamePlayerInfoGetAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BotGamePlayerInfoGetAck);
+		return Equals(p1 as BotGamePlayerInfoGetAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BotGamePlayerInfoGetAck _1)
+	public bool Equals(BotGamePlayerInfoGetAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!UserIds_.Equals(_1.UserIds_))
+		if (!UserIds_.Equals(p1.UserIds_))
 		{
 			return false;
 		}
-		if (!UserInfos_.Equals(_1.UserInfos_))
+		if (!UserInfos_.Equals(p1.UserInfos_))
 		{
 			return false;
 		}
-		if (!UserReportIds.Equals(_1.UserReportIds))
+		if (!UserReportIds.Equals(p1.UserReportIds))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -149,19 +149,19 @@ public sealed class BotGamePlayerInfoGetAck : IMessage<BotGamePlayerInfoGetAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
-		UserIds_.WriteTo(_1, _repeated_UserIds_codec);
-		UserInfos_.WriteTo(_1, _repeated_UserInfos_codec);
-		UserReportIds_.WriteTo(_1, _map_UserReportIds_codec);
+		UserIds_.WriteTo(p1, _repeated_UserIds_codec);
+		UserInfos_.WriteTo(p1, _repeated_UserInfos_codec);
+		UserReportIds_.WriteTo(p1, _map_UserReportIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -184,43 +184,43 @@ public sealed class BotGamePlayerInfoGetAck : IMessage<BotGamePlayerInfoGetAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BotGamePlayerInfoGetAck _1)
+	public void MergeFrom(BotGamePlayerInfoGetAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			UserIds_.Add(_1.UserIds_);
-			UserInfos_.Add(_1.UserInfos_);
-			UserReportIds_.Add(_1.UserReportIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			UserIds_.Add(p1.UserIds_);
+			UserInfos_.Add(p1.UserInfos_);
+			UserReportIds_.Add(p1.UserReportIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
-				UserIds_.AddEntriesFrom(_1, _repeated_UserIds_codec);
+				UserIds_.AddEntriesFrom(p1, _repeated_UserIds_codec);
 				break;
 			case 26u:
-				UserInfos_.AddEntriesFrom(_1, _repeated_UserInfos_codec);
+				UserInfos_.AddEntriesFrom(p1, _repeated_UserInfos_codec);
 				break;
 			case 34u:
-				UserReportIds_.AddEntriesFrom(_1, _map_UserReportIds_codec);
+				UserReportIds_.AddEntriesFrom(p1, _map_UserReportIds_codec);
 				break;
 			}
 		}

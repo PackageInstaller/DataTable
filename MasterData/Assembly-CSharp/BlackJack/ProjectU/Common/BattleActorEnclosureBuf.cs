@@ -8,36 +8,36 @@ namespace BlackJack.ProjectU.Common;
 public class BattleActorEnclosureBuf : BattleActorChar
 {
 	[CompilerGenerated]
-	private int _0024Eo;
+	private int _0024ko;
 
 	[CompilerGenerated]
-	private int _0024fo;
+	private int _0024Ko;
 
-	private readonly ConfigDataEnclosureBufInfo _0024Fo;
+	private readonly ConfigDataEnclosureBufInfo _0024lo;
 
-	private BattleGrid _0024go;
+	private BattleGrid _0024Lo;
 
-	private readonly List<BattleGridInfo4Move> _0024Go = new List<BattleGridInfo4Move>();
+	private readonly List<BattleGridInfo4Move> _0024mo = new List<BattleGridInfo4Move>();
 
-	private bool _0024ho;
+	private bool _0024Mo;
 
-	private bool _0024Px;
+	private bool _0024no;
 
-	private int _0024xP = -1;
+	private int _0024No = -1;
 
-	public ConfigDataEnclosureBufInfo Config => _0024Fo;
+	public ConfigDataEnclosureBufInfo Config => _0024lo;
 
 	public int EnclosureLevel
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024Eo;
+			return _0024ko;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024Eo = value;
+			_0024ko = value;
 		}
 	}
 
@@ -61,104 +61,104 @@ public class BattleActorEnclosureBuf : BattleActorChar
 		[CompilerGenerated]
 		get
 		{
-			return _0024fo;
+			return _0024Ko;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fo = value;
+			_0024Ko = value;
 		}
 	}
 
-	public BattleActorEnclosureBuf(ConfigDataEnclosureBufInfo _1, ConfigDataCharacterInfo _1)
-		: base(_1)
+	public BattleActorEnclosureBuf(ConfigDataEnclosureBufInfo p1, ConfigDataCharacterInfo p2)
+		: base(p2)
 	{
-		_0024Fo = _1;
+		_0024lo = p1;
 	}
 
-	protected override IBattleActorCompBasicCtx _0024oEC()
+	protected override IBattleActorCompBasicCtx _0024JFC()
 	{
 		m_compBasicCtx = new BattleFacilitieCompBasicCtx(this, m_sourceType, m_actorId);
 		return m_compBasicCtx;
 	}
 
-	protected override IBattleActorCompAttackableTarget _0024qEC()
+	protected override IBattleActorCompAttackableTarget _0024LFC()
 	{
 		return new BattleActorCompAttackableTarget4Facilite(this);
 	}
 
-	protected override IBattleActorCompFightCtx _0024QEC(int _1, int _1)
+	protected override IBattleActorCompFightCtx _0024mFC(int p1, int p2)
 	{
-		return new BattleActorCompFightCtx4Facilite(this, _1, _1);
+		return new BattleActorCompFightCtx4Facilite(this, p1, p2);
 	}
 
-	protected override ICommonActorCompBasic _0024wEC(bool _1)
+	protected override ICommonActorCompBasic _0024RFC(bool p1)
 	{
-		return new CommonActorCompBasicFake(this, _0024Fo.CharacterID);
+		return new CommonActorCompBasicFake(this, _0024lo.CharacterID);
 	}
 
-	protected override ICommonActorCompSkill _0024MEC()
+	protected override ICommonActorCompSkill _0024iFC()
 	{
 		return new CommonActorCompSkill(this, m_confInfo.InitNormalSkillId, new BattleActorFaciliteCharacterDataContainer());
 	}
 
-	protected override IBattleActorCompAI _0024tEC(string _1)
+	protected override IBattleActorCompAI _0024OFC(string p1)
 	{
 		return null;
 	}
 
-	protected override BattleActorCompMoveable _0024hIC()
+	protected override BattleActorCompMoveable _0024dJC()
 	{
 		return null;
 	}
 
-	protected override IBattleActorCompAction _0024HIC()
+	protected override IBattleActorCompAction _0024DJC()
 	{
 		return new BattleFacilitieComAction(this);
 	}
 
-	protected override ICommonActorCompBattlePower _0024xEC()
+	protected override ICommonActorCompBattlePower _0024SFC()
 	{
 		return new CommonActorCompBattlePowerFake(this);
 	}
 
-	public override void _0024eIC()
+	public override void _0024aJC()
 	{
 	}
 
-	public void _0024JBA(int _1)
+	public void _0024NBA(int p1)
 	{
-		MasterID = _1;
-		m_masterActor = m_actorEnv._0024Tdd(_1) as BattleActorChar;
+		MasterID = p1;
+		m_masterActor = m_actorEnv._0024Ved(p1) as BattleActorChar;
 	}
 
-	public override List<BattleGridInfo4Move> _0024FjC()
+	public override List<BattleGridInfo4Move> _0024BkC()
 	{
-		return _0024Go;
+		return _0024mo;
 	}
 
-	public override List<BattleGridInfo4Select> _0024gjC()
-	{
-		return EnumerableEmptyRefs.Empty4SelGridLst;
-	}
-
-	public override List<BattleGridInfo4Select> _0024hjC()
+	public override List<BattleGridInfo4Select> _0024ckC()
 	{
 		return EnumerableEmptyRefs.Empty4SelGridLst;
 	}
 
-	public override List<BattleGridInfo4Move> _0024AjC()
+	public override List<BattleGridInfo4Select> _0024dkC()
+	{
+		return EnumerableEmptyRefs.Empty4SelGridLst;
+	}
+
+	public override List<BattleGridInfo4Move> _0024WJC()
 	{
 		return EnumerableEmptyRefs.Empty4MoveGridLst;
 	}
 
-	public bool _0024kBA(BattleActorBase _1, BattleGrid _1, int _1 = -1)
+	public bool _0024oBA(BattleActorBase p1, BattleGrid p2, int p3 = -1)
 	{
-		if (_1 == null || _1._0024GFC() == null || _1 == null || _0024ho || _0024MFC())
+		if (p1 == null || p1._0024cGC() == null || p2 == null || _0024Mo || _0024iGC())
 		{
 			return false;
 		}
-		BattleActorEnclosureBuf battleActorEnclosureBuf = m_actorEnv._0024Wdd();
+		BattleActorEnclosureBuf battleActorEnclosureBuf = m_actorEnv._0024Yed();
 		if (battleActorEnclosureBuf == this)
 		{
 			return true;
@@ -169,111 +169,111 @@ public class BattleActorEnclosureBuf : BattleActorChar
 		}
 		if (battleActorEnclosureBuf != null)
 		{
-			battleActorEnclosureBuf._0024OjC();
-			battleActorEnclosureBuf._0024Pab(battleActorEnclosureBuf, false);
-			if (m_actorEnv._0024Wdd() != null)
+			battleActorEnclosureBuf._0024KkC();
+			battleActorEnclosureBuf._0024uAb(battleActorEnclosureBuf, p3: false);
+			if (m_actorEnv._0024Yed() != null)
 			{
 				return false;
 			}
 		}
-		_0024JBA(_1._0024AFC());
-		_0024fFC(_1._0024GFC());
-		_0024go = _1;
-		_0024go._0024qH(this);
-		ElapseTurn = ((_1 < 0) ? Config.ElapseTurn : _1);
-		m_actorEnv._0024xdd(this);
-		_0024Go.Clear();
+		_0024NBA(p1._0024wgC());
+		_0024AGC(p1._0024cGC());
+		_0024Lo = p2;
+		_0024Lo._0024qH(this);
+		ElapseTurn = ((p3 < 0) ? Config.ElapseTurn : p3);
+		m_actorEnv._0024zed(this);
+		_0024mo.Clear();
 		BattleGridInfo4Move item = new BattleGridInfo4Move
 		{
-			m_battleGrid = _0024go,
+			m_battleGrid = _0024Lo,
 			m_stayable = true
 		};
-		_0024Go.Add(item);
+		_0024mo.Add(item);
 		return true;
 	}
 
-	protected override void _0024FEC()
+	protected override void _0024bFC()
 	{
 		foreach (int buff in Config.BuffList)
 		{
-			if (_0024ho)
+			if (_0024Mo)
 			{
 				break;
 			}
-			_0024EGC(buff, 1, -1, BufSrcType.EnclosureBuf, m_masterActor, null, null, null);
+			_0024AHC(buff, 1, -1, BufSrcType.EnclosureBuf, m_masterActor, null, null, null);
 		}
-		if (!_0024ho && EnclosureLevel == 0 && Config.MaxLevel > 0)
+		if (!_0024Mo && EnclosureLevel == 0 && Config.MaxLevel > 0)
 		{
-			_0024LBA(1, m_masterActor);
+			_0024PBA(1, m_masterActor);
 		}
-		if (!_0024ho)
+		if (!_0024Mo)
 		{
-			base._0024FEC();
+			base._0024bFC();
 		}
 	}
 
-	public void _0024KBA()
+	public void _0024OBA()
 	{
-		ActionProcessEnclosureBufLevelUp actionProcessEnclosureBufLevelUp = ProcessFactory._0024QZA<ActionProcessEnclosureBufLevelUp>(ProcessType.ProcessType_EnclosureLevel);
+		ActionProcessEnclosureBufLevelUp actionProcessEnclosureBufLevelUp = ProcessFactory._0024vab<ActionProcessEnclosureBufLevelUp>(ProcessType.ProcessType_EnclosureLevel);
 		actionProcessEnclosureBufLevelUp.m_owner = this;
 		actionProcessEnclosureBufLevelUp.m_level = EnclosureLevel;
 		actionProcessEnclosureBufLevelUp.m_lifeTime = ElapseTurn;
-		actionProcessEnclosureBufLevelUp.m_curEnclosureBuf = m_actorEnv._0024Wdd();
-		_0024YDC(actionProcessEnclosureBufLevelUp);
+		actionProcessEnclosureBufLevelUp.m_curEnclosureBuf = m_actorEnv._0024Yed();
+		_0024uEC(actionProcessEnclosureBufLevelUp);
 	}
 
-	public void _0024lBA(BattleActorBase _1)
+	public void _0024pBA(BattleActorBase p1)
 	{
-		if (!_0024ho && EnclosureLevel < Config.MaxLevel)
+		if (!_0024Mo && EnclosureLevel < Config.MaxLevel)
 		{
 			ElapseTurn = Config.ElapseTurn;
-			_0024LBA(EnclosureLevel + 1, _1);
+			_0024PBA(EnclosureLevel + 1, p1);
 		}
 	}
 
-	private void _0024LBA(int _1, BattleActorBase _1)
+	private void _0024PBA(int p1, BattleActorBase p2)
 	{
-		EnclosureLevel = _1;
-		_0024KBA();
+		EnclosureLevel = p1;
+		_0024OBA();
 		foreach (KeyValuePair<int, ConfigDataEnclosureBufLevelInfo> levelConfigInfo in Config.LevelConfigInfos)
 		{
 			foreach (int buff in levelConfigInfo.Value.BuffList)
 			{
-				_0024FGC(buff);
+				_0024BHC(buff);
 			}
 		}
-		if (!Config.LevelConfigInfos.TryGetValue(_1, out var value))
+		if (!Config.LevelConfigInfos.TryGetValue(p1, out var value))
 		{
 			return;
 		}
 		foreach (int buff2 in value.BuffList)
 		{
-			if (_0024ho)
+			if (_0024Mo)
 			{
 				break;
 			}
-			_0024EGC(buff2, 1, -1, BufSrcType.EnclosureBuf, _1 as BattleActorChar, null, null, null);
+			_0024AHC(buff2, 1, -1, BufSrcType.EnclosureBuf, p2 as BattleActorChar, null, null, null);
 		}
 	}
 
-	public override void _0024OjC()
+	public override void _0024KkC()
 	{
-		if (!_0024ho && !_0024ojC())
+		if (!_0024Mo && !_0024kkC())
 		{
-			_0024ho = true;
-			_0024Px = false;
-			if (m_actorEnv._0024Wdd() == this)
+			_0024Mo = true;
+			_0024no = false;
+			if (m_actorEnv._0024Yed() == this)
 			{
-				m_actorEnv._0024xdd(null);
+				m_actorEnv._0024zed(null);
 			}
-			_0024mBA();
-			base._0024OjC();
-			_0024fgC(this, DamageSourceInfo.None);
-			_0024nBA();
+			_0024qBA();
+			base._0024KkC();
+			_0024bhC(this, DamageSourceInfo.None);
+			_0024sBA();
 		}
 	}
 
-	private void _0024mBA()
+	private void _0024qBA()
 	{
 		foreach (AddBufInfo item in Config.BuffListWhenLeave)
 		{
@@ -282,13 +282,13 @@ public class BattleActorEnclosureBuf : BattleActorChar
 				continue;
 			}
 			List<BattleActorBase> list = new List<BattleActorBase>();
-			list.AddRange(m_actorEnv._0024qUC());
-			BattleActorCollector._0024ucb(this, m_actorEnv, list, item.FilterId, item.MaxCount);
+			list.AddRange(m_actorEnv._0024QVC());
+			BattleActorCollector._0024zCb(this, m_actorEnv, list, item.FilterId, item.MaxCount);
 			ConfigDataActorBufTargetFilterInfo configDataActorBufTargetFilterInfo = ((item.FilterId != 0) ? ConfigDataLoader.Instance.GetConfigDataActorBufTargetFilterInfo(item.FilterId) : null);
 			List<BattleActorBase> list2 = new List<BattleActorBase>();
 			foreach (BattleActorBase item2 in list)
 			{
-				if ((item.FilterId == 0 || ActorBufTargetFilter._0024vT(this, item2, item.FilterId, null, _1: true, this)) && (!item2._0024MFC() || (configDataActorBufTargetFilterInfo != null && configDataActorBufTargetFilterInfo.IgnoreDead)))
+				if ((item.FilterId == 0 || ActorBufTargetFilter._0024vx(this, item2, item.FilterId, null, p5: true, this)) && (!item2._0024iGC() || (configDataActorBufTargetFilterInfo != null && configDataActorBufTargetFilterInfo.IgnoreDead)))
 				{
 					list2.Add(item2);
 					if (item.MaxCount > 0 && list2.Count >= item.MaxCount)
@@ -299,131 +299,131 @@ public class BattleActorEnclosureBuf : BattleActorChar
 			}
 			if (list2.Count != 0)
 			{
-				this._0024Cab();
-				ActorBufTriggerHelper._0024xu(list2, item.BufId, 1, -1, BufSrcType.BuffApply, this, null, null);
-				this._0024Cab();
+				this._0024hAb();
+				ActorBufTriggerHelper._0024Yu(list2, item.BufId, 1, -1, BufSrcType.BuffApply, this, null, null);
+				this._0024hAb();
 			}
 		}
 	}
 
-	public override void _0024fgC(BattleActorBase _1, DamageSourceInfo _1)
+	public override void _0024bhC(BattleActorBase p1, DamageSourceInfo p2)
 	{
 		if (!m_isProcessedDead)
 		{
 			m_isProcessedDead = true;
-			m_compFightCtx._0024fgC(_1, _1);
+			m_compFightCtx._0024bhC(p1, p2);
 		}
 	}
 
-	public override void _0024HEC()
+	public override void _0024dFC()
 	{
 	}
 
-	public void _0024MeA()
+	public void _0024QBA()
 	{
-		if (!_0024ho && !_0024MFC() && m_actorEnv._0024Wdd() == this)
+		if (!_0024Mo && !_0024iGC() && m_actorEnv._0024Yed() == this)
 		{
-			int num = m_actorEnv._0024izC();
-			if (_0024xP != num)
+			int num = m_actorEnv._0024jad();
+			if (_0024No != num)
 			{
-				_0024xP = num;
-				base._0024HEC();
+				_0024No = num;
+				base._0024dFC();
 			}
 		}
 	}
 
-	public override void _0024IEC()
+	public override void _0024eFC()
 	{
-		if (!_0024ho)
+		if (!_0024Mo)
 		{
-			_0024Px = true;
+			_0024no = true;
 		}
 	}
 
-	public void _0024AFA()
+	public void _0024rBA()
 	{
-		if (!_0024Px)
+		if (!_0024no)
 		{
 			return;
 		}
-		_0024Px = false;
-		if (!_0024ho && !_0024MFC() && m_actorEnv._0024Wdd() == this)
+		_0024no = false;
+		if (!_0024Mo && !_0024iGC() && m_actorEnv._0024Yed() == this)
 		{
-			base._0024IEC();
-			if (!_0024ho)
+			base._0024eFC();
+			if (!_0024Mo)
 			{
-				m_compAction._0024ZQC(_1: true);
-				_0024MBA(-1);
+				m_compAction._0024yRC(p1: true);
+				_0024RBA(-1);
 			}
 		}
 	}
 
-	public void _0024MBA(int _1, bool _1 = false)
+	public void _0024RBA(int p1, bool p2 = false)
 	{
-		if (!_0024ho)
+		if (!_0024Mo)
 		{
 			if (ElapseTurn > 0)
 			{
-				ElapseTurn += _1;
+				ElapseTurn += p1;
 			}
-			if (ElapseTurn <= 0 && !_0024MFC())
+			if (ElapseTurn <= 0 && !_0024iGC())
 			{
-				_0024OjC();
-				this._0024Pab(this, false);
-				m_actorEnv._0024ked();
+				_0024KkC();
+				this._0024uAb(this, p3: false);
+				m_actorEnv._0024mfd();
 			}
-			if (_1)
+			if (p2)
 			{
-				_0024KBA();
+				_0024OBA();
 			}
 		}
 	}
 
-	public override void _0024CIC()
+	public override void _0024YjC()
 	{
-		if (!_0024ho)
+		if (!_0024Mo)
 		{
-			m_compAction._0024arC();
-			base._0024CIC();
+			m_compAction._0024YRC();
+			base._0024YjC();
 		}
 	}
 
-	public override void _0024LEC(BattleGrid _1)
+	public override void _0024hFC(BattleGrid p1)
 	{
-		if (_0024go != null)
+		if (_0024Lo != null)
 		{
-			_0024go._0024hH(this);
+			_0024Lo._0024hH(this);
 		}
 	}
 
-	public void _0024nBA()
+	public void _0024sBA()
 	{
-		foreach (BattleActorChar item in new List<BattleActorChar>(m_actorEnv._0024qUC()))
+		foreach (BattleActorChar item in new List<BattleActorChar>(m_actorEnv._0024QVC()))
 		{
-			if (item._0024rfC())
+			if (item._0024MgC())
 			{
-				m_actorEnv._0024Qab(item, item._0024zFC(), item.GetCurrHp());
+				m_actorEnv._0024vAb(item, item._0024UGC(), item.GetCurrHp());
 			}
 		}
 	}
 
-	public override bool _0024DkC(FightCmdType _1, out int _1)
+	public override bool _0024blC(FightCmdType p1, out int p2)
 	{
-		_1 = 1110;
+		p2 = 1110;
 		return false;
 	}
 
-	public override bool _0024ekC()
-	{
-		return false;
-	}
-
-	public override bool _0024xhC()
+	public override bool _0024BlC()
 	{
 		return false;
 	}
 
-	public override bool _0024kEC()
+	public override bool _0024tiC()
+	{
+		return false;
+	}
+
+	public override bool _0024FFC()
 	{
 		return false;
 	}

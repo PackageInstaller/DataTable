@@ -27,17 +27,17 @@ public class NankeDreamAchievementUITask : AchievementUITask
 		}
 	};
 
-	public NankeDreamAchievementUITask(string _1)
+	public NankeDreamAchievementUITask(string p1)
 		: base(typeof(NankeDreamAchievementUITask).Name)
 	{
 	}
 
-	public new static void Show(ConfigDataBattleSceneInfo _1, bool _1 = true, BattleType _1 = BattleType.BattleType_None)
+	public new static void Show(ConfigDataBattleSceneInfo p1, bool p2 = true, BattleType p3 = BattleType.BattleType_None)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(NankeDreamAchievementUITask).Name);
-		uIIntentCustom.SetParam("SceneInfo", _1);
-		uIIntentCustom.SetParam("bShowNum", _1);
-		uIIntentCustom.SetParam("BattleType", _1);
+		uIIntentCustom.SetParam("SceneInfo", p1);
+		uIIntentCustom.SetParam("bShowNum", p2);
+		uIIntentCustom.SetParam("BattleType", p3);
 		UIManager.Instance.StartUITask(uIIntentCustom);
 	}
 }

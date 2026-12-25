@@ -58,11 +58,11 @@ public class InnerUpgradeLinesUIController : MonoBehaviour, IBeginDragHandler, I
 		m_scrollContentInitAnchoredPosition = m_scroll.content.anchoredPosition;
 	}
 
-	public void SetLineItemPrefabs(GameObject _1, GameObject _1, GameObject _1)
+	public void SetLineItemPrefabs(GameObject p1, GameObject p2, GameObject p3)
 	{
-		m_branch1.SetLineItemPrefabs(_1, _1, _1);
-		m_main.SetLineItemPrefabs(_1, _1, _1);
-		m_branch2.SetLineItemPrefabs(_1, _1, _1);
+		m_branch1.SetLineItemPrefabs(p1, p2, p3);
+		m_main.SetLineItemPrefabs(p1, p2, p3);
+		m_branch2.SetLineItemPrefabs(p1, p2, p3);
 	}
 
 	public void CloseUnitInfo()
@@ -76,26 +76,26 @@ public class InnerUpgradeLinesUIController : MonoBehaviour, IBeginDragHandler, I
 		m_selectItemCtrl = null;
 	}
 
-	public void OpenUnitInfo(int _1, ConfigDataInnerPowerUnitInfo _1, int _1 = 0)
+	public void OpenUnitInfo(int p1, ConfigDataInnerPowerUnitInfo p2, int p3 = 0)
 	{
 		CloseUnitInfo();
-		m_selectInnerInfo = _1;
-		m_lineGradeCtrl.OpenUnitInfo(_1, _1);
-		IInnerUpgradeItemUIController itemCtrl = GetItemCtrl(_1, _1);
+		m_selectInnerInfo = p2;
+		m_lineGradeCtrl.OpenUnitInfo(p1, p2);
+		IInnerUpgradeItemUIController itemCtrl = GetItemCtrl(p2, p1);
 		if (itemCtrl != null)
 		{
 			m_selectItemCtrl = itemCtrl;
-			itemCtrl.OpenUnitInfo(_1);
+			itemCtrl.OpenUnitInfo(p3);
 		}
 	}
 
-	public void OpenUnitInfo(int _1, InnerPowerSkillInfo _1)
+	public void OpenUnitInfo(int p1, InnerPowerSkillInfo p2)
 	{
 		CloseUnitInfo();
-		m_selectDskillInfo = _1;
-		List<InnerDSkillInfo> innerDSkillInfos = CharacterInnerUIUtil.GetInnerDSkillInfos(_1, _1);
-		m_lineGradeCtrl.OpenUnitInfo(_1, (innerDSkillInfos != null && innerDSkillInfos.Count > 0) ? innerDSkillInfos.get_Item(0).InnerInfo : null);
-		InnerUpgradeDItemUIController itemCtrl = GetItemCtrl(_1, _1);
+		m_selectDskillInfo = p2;
+		List<InnerDSkillInfo> innerDSkillInfos = CharacterInnerUIUtil.GetInnerDSkillInfos(p1, p2);
+		m_lineGradeCtrl.OpenUnitInfo(p1, (innerDSkillInfos != null && innerDSkillInfos.Count > 0) ? innerDSkillInfos.get_Item(0).InnerInfo : null);
+		InnerUpgradeDItemUIController itemCtrl = GetItemCtrl(p2, p1);
 		if (!(null == itemCtrl))
 		{
 			m_selectItemCtrl = itemCtrl;
@@ -110,92 +110,92 @@ public class InnerUpgradeLinesUIController : MonoBehaviour, IBeginDragHandler, I
 		m_selectItemCtrl.OpenUnitInfo();
 	}
 
-	public void UpdateView(int _1, InnerPowerBranch _1, bool _1)
+	public void UpdateView(int p1, InnerPowerBranch p2, bool p3)
 	{
-		if (_1)
+		if (p3)
 		{
 			CalculateInnermanPos();
 			m_scroll.content.anchoredPosition = m_scrollContentInitAnchoredPosition;
 		}
-		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(_1);
+		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(p1);
 		if (configDataInnerPowerInfo != null)
 		{
-			m_branch1.UpdateView(InnerPowerBranch.InnerPowerBranch_Support1, configDataInnerPowerInfo.Support1, _1, _1);
-			m_main.UpdateView(InnerPowerBranch.InnerPowerBranch_Main, configDataInnerPowerInfo.Main, _1, _1);
-			m_branch2.UpdateView(InnerPowerBranch.InnerPowerBranch_Support2, configDataInnerPowerInfo.Support2, _1, _1);
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+			m_branch1.UpdateView(InnerPowerBranch.InnerPowerBranch_Support1, configDataInnerPowerInfo.Support1, p1, p2);
+			m_main.UpdateView(InnerPowerBranch.InnerPowerBranch_Main, configDataInnerPowerInfo.Main, p1, p2);
+			m_branch2.UpdateView(InnerPowerBranch.InnerPowerBranch_Support2, configDataInnerPowerInfo.Support2, p1, p2);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 			m_reinforceLine.SetActiveSafely(configDataCharacterInfo != null && configDataCharacterInfo.ReInforceIds.Count > 0);
 		}
 	}
 
-	public void MoveToInnerItem(ConfigDataInnerPowerUnitInfo _1, int _1, InnerMoveType _1, ScrollRect.MovementType _1)
+	public void MoveToInnerItem(ConfigDataInnerPowerUnitInfo p1, int p2, InnerMoveType p3, ScrollRect.MovementType p4)
 	{
-		IInnerUpgradeItemUIController itemCtrl = GetItemCtrl(_1, _1);
+		IInnerUpgradeItemUIController itemCtrl = GetItemCtrl(p1, p2);
 		if (itemCtrl != null)
 		{
 			Vector3 position = (itemCtrl as MonoBehaviour).GetComponent<RectTransform>().position;
-			MoveToWorldPos(position, _1, _1);
+			MoveToWorldPos(position, p3, p4);
 		}
 	}
 
-	public void MoveToInnerItem(InnerPowerSkillInfo _1, int _1, InnerMoveType _1, ScrollRect.MovementType _1)
+	public void MoveToInnerItem(InnerPowerSkillInfo p1, int p2, InnerMoveType p3, ScrollRect.MovementType p4)
 	{
-		InnerUpgradeDItemUIController itemCtrl = GetItemCtrl(_1, _1);
+		InnerUpgradeDItemUIController itemCtrl = GetItemCtrl(p1, p2);
 		if (!(null == itemCtrl))
 		{
 			Vector3 position = itemCtrl.GetComponent<RectTransform>().position;
-			MoveToWorldPos(position, _1, _1);
+			MoveToWorldPos(position, p3, p4);
 		}
 	}
 
-	private IInnerUpgradeItemUIController GetItemCtrl(ConfigDataInnerPowerUnitInfo _1, int _1)
+	private IInnerUpgradeItemUIController GetItemCtrl(ConfigDataInnerPowerUnitInfo p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return m_main.ItemReinforceCtrl;
 		}
-		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(_1);
+		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(p2);
 		if (configDataInnerPowerInfo == null)
 		{
 			return null;
 		}
-		if (configDataInnerPowerInfo.AwakenUnit == _1)
+		if (configDataInnerPowerInfo.AwakenUnit == p1)
 		{
 			return m_main.ItemAwakenCtrl;
 		}
-		return (CharacterInnerUIUtil.GetInnerPowerBranch(_1, _1) switch
+		return (CharacterInnerUIUtil.GetInnerPowerBranch(p2, p1) switch
 		{
 			InnerPowerBranch.InnerPowerBranch_Support1 => m_branch1.ItemCtrls, 
 			InnerPowerBranch.InnerPowerBranch_Main => m_main.ItemCtrls, 
 			_ => m_branch2.ItemCtrls, 
-		}).Find((InnerUpgradeItemUIController innerUpgradeItemUIController) => innerUpgradeItemUIController.InnerInfo == _1);
+		}).Find((InnerUpgradeItemUIController innerUpgradeItemUIController) => innerUpgradeItemUIController.InnerInfo == p1);
 	}
 
-	private InnerUpgradeDItemUIController GetItemCtrl(InnerPowerSkillInfo _1, int _1)
+	private InnerUpgradeDItemUIController GetItemCtrl(InnerPowerSkillInfo p1, int p2)
 	{
 		InnerUpgradeDItemUIController result = null;
-		if (m_branch1.ItemCenterCtrl != null && m_branch1.ItemCenterCtrl.InnerSkillInfo == _1)
+		if (m_branch1.ItemCenterCtrl != null && m_branch1.ItemCenterCtrl.InnerSkillInfo == p1)
 		{
 			result = m_branch1.ItemCenterCtrl;
 		}
-		if (m_branch2.ItemCenterCtrl != null && m_branch2.ItemCenterCtrl.InnerSkillInfo == _1)
+		if (m_branch2.ItemCenterCtrl != null && m_branch2.ItemCenterCtrl.InnerSkillInfo == p1)
 		{
 			result = m_branch2.ItemCenterCtrl;
 		}
 		return result;
 	}
 
-	private void MoveToWorldPos(Vector3 _1, InnerMoveType _1, ScrollRect.MovementType _1)
+	private void MoveToWorldPos(Vector3 p1, InnerMoveType p2, ScrollRect.MovementType p3)
 	{
 		RectTransform viewport = m_scroll.viewport;
 		RectTransform content = m_scroll.content;
-		m_scroll.movementType = _1;
-		Vector3 vector = viewport.worldToLocalMatrix.MultiplyPoint(_1);
+		m_scroll.movementType = p3;
+		Vector3 vector = viewport.worldToLocalMatrix.MultiplyPoint(p1);
 		float num = m_innerManViewLocalPos.x - vector.x;
 		float num2 = content.anchoredPosition.x + num;
 		if (Math.Abs(num) > 1f)
 		{
-			switch (_1)
+			switch (p2)
 			{
 			case InnerMoveType.Init:
 				content.anchoredPosition = new Vector2(num2, content.anchoredPosition.y);
@@ -216,7 +216,7 @@ public class InnerUpgradeLinesUIController : MonoBehaviour, IBeginDragHandler, I
 		}
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
 		if (EventOnBeginDrag != null)
 		{
@@ -224,7 +224,7 @@ public class InnerUpgradeLinesUIController : MonoBehaviour, IBeginDragHandler, I
 		}
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		if (EventOnEndDrag != null)
 		{
@@ -232,7 +232,7 @@ public class InnerUpgradeLinesUIController : MonoBehaviour, IBeginDragHandler, I
 		}
 	}
 
-	public void OnPointerDown(PointerEventData _1)
+	public void OnPointerDown(PointerEventData p1)
 	{
 		if (EventOnClickScrollBackground != null)
 		{
@@ -240,11 +240,11 @@ public class InnerUpgradeLinesUIController : MonoBehaviour, IBeginDragHandler, I
 		}
 	}
 
-	private void OnItemClickCb(ENInnerPipeLineMaskType _1, object _1)
+	private void OnItemClickCb(ENInnerPipeLineMaskType p1, object p2)
 	{
 		if (EventOnItemClick != null)
 		{
-			EventOnItemClick(_1, _1);
+			EventOnItemClick(p1, p2);
 		}
 	}
 }

@@ -26,8 +26,8 @@ public class GamePlayerCompGuildBase : GamePlayerCompBase, IGamePlayerCompGuildB
 
 	protected IOperateLog m_operateLog;
 
-	protected GamePlayerCompGuildBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	protected GamePlayerCompGuildBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -37,40 +37,40 @@ public class GamePlayerCompGuildBase : GamePlayerCompBase, IGamePlayerCompGuildB
 		{
 			return false;
 		}
-		m_dcBase = _0024fQB()._0024jqd();
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compBagBase = _0024fQB()._0024ypD<IGamePlayerCompBagBase>("Bag");
-		m_compDelegateMissionBase = _0024fQB()._0024ypD<IGamePlayerCompDelegateMissionBase>("DelegateMission");
-		m_compDataStatisticsBase = _0024fQB()._0024ypD<IGamePlayerCompDataStatisticsBase>("DataStatistics");
-		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
-		m_compEventPipeBase = _0024fQB()._0024ypD<IGamePlayerCompEventPipeBase>("EventPipe");
-		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_operateLog = _0024fQB()._0024zpD().GetOperateLog();
+		m_dcBase = _0024NrB()._0024lrd();
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compBagBase = _0024NrB()._0024aQD<IGamePlayerCompBagBase>("Bag");
+		m_compDelegateMissionBase = _0024NrB()._0024aQD<IGamePlayerCompDelegateMissionBase>("DelegateMission");
+		m_compDataStatisticsBase = _0024NrB()._0024aQD<IGamePlayerCompDataStatisticsBase>("DataStatistics");
+		m_compCharacterBase = _0024NrB()._0024aQD<IGamePlayerCompCharacterBase>("Character");
+		m_compEventPipeBase = _0024NrB()._0024aQD<IGamePlayerCompEventPipeBase>("EventPipe");
+		m_compFuncOpenBase = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_operateLog = _0024NrB()._0024bQD().GetOperateLog();
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
-		if (m_dcBase._0024uaE())
+		if (m_dcBase._0024jBE())
 		{
-			m_dcBase._0024TaE();
-			GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.KickOutGuild);
-			m_compEventPipeBase._0024QsD(gameEventDefault);
+			m_dcBase._0024IBE();
+			GameEventDefault p = new GameEventDefault(GameEventIdDefine.KickOutGuild);
+			m_compEventPipeBase._0024StD(p);
 		}
 		return true;
 	}
 
-	public override void _0024DUd(uint _1)
+	public override void _0024FVd(uint p1)
 	{
 		List<ulong> list = null;
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		foreach (GuildInviteInfo item in _0024zyD())
+		DateTime p2 = m_compBasicCtxBase._0024PUd();
+		foreach (GuildInviteInfo item in _0024bZD())
 		{
-			if (item._0024bjb(dateTime))
+			if (item._0024hJb(p2))
 			{
 				if (list == null)
 				{
@@ -85,7 +85,7 @@ public class GamePlayerCompGuildBase : GamePlayerCompBase, IGamePlayerCompGuildB
 		}
 		foreach (ulong item2 in list)
 		{
-			m_dcBase._0024waE(item2);
+			m_dcBase._0024lBE(item2);
 		}
 	}
 
@@ -94,220 +94,220 @@ public class GamePlayerCompGuildBase : GamePlayerCompBase, IGamePlayerCompGuildB
 		return "Guild";
 	}
 
-	public bool _0024qyD()
+	public bool _0024szD()
 	{
-		return _0024QyD() != 0;
+		return _0024SzD() != 0;
 	}
 
-	public ulong _0024QyD()
+	public ulong _0024SzD()
 	{
-		return m_dcBase._0024raE();
+		return m_dcBase._0024gBE();
 	}
 
-	public void _0024ryD(ulong _1)
+	public void _0024tzD(ulong p1)
 	{
-		m_dcBase._0024RaE(_1);
-		m_dcBase._0024WaE();
-		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.JoinGuild));
-		_0024gQB("UserId={0} Join Guild, GuildId={1}", m_compBasicCtxBase._0024ojD(), _1);
+		m_dcBase._0024GBE(p1);
+		m_dcBase._0024LBE();
+		m_compEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.JoinGuild));
+		_0024OrB("UserId={0} Join Guild, GuildId={1}", m_compBasicCtxBase._0024qkD(), p1);
 	}
 
-	public void _0024RyD()
+	public void _0024TzD()
 	{
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		m_dcBase._0024RaE(0uL);
+		DateTime dateTime = m_compBasicCtxBase._0024PUd();
+		m_dcBase._0024GBE(0uL);
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildQuitCD);
-		m_dcBase._0024SaE(dateTime.AddHours(configDataConfigableConstInt));
-		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.QuitGuild);
-		m_compEventPipeBase._0024QsD(gameEventDefault);
+		m_dcBase._0024HBE(dateTime.AddHours(configDataConfigableConstInt));
+		GameEventDefault p = new GameEventDefault(GameEventIdDefine.QuitGuild);
+		m_compEventPipeBase._0024StD(p);
 	}
 
-	public void _0024syD()
+	public void _0024uzD()
 	{
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		m_dcBase._0024RaE(0uL);
+		DateTime dateTime = m_compBasicCtxBase._0024PUd();
+		m_dcBase._0024GBE(0uL);
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildQuitCD);
-		m_dcBase._0024SaE(dateTime.AddHours(configDataConfigableConstInt));
-		m_dcBase._0024taE();
-		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.KickOutGuild);
-		m_compEventPipeBase._0024QsD(gameEventDefault);
+		m_dcBase._0024HBE(dateTime.AddHours(configDataConfigableConstInt));
+		m_dcBase._0024iBE();
+		GameEventDefault p = new GameEventDefault(GameEventIdDefine.KickOutGuild);
+		m_compEventPipeBase._0024StD(p);
 	}
 
-	public bool _0024SyD(out int _1)
+	public bool _0024UzD(out int p1)
 	{
-		_1 = 0;
-		if (_0024QyD() != 0)
+		p1 = 0;
+		if (_0024SzD() != 0)
 		{
-			_1 = 6104;
+			p1 = 6104;
 			return false;
 		}
-		if (!_0024XXB())
+		if (!_0024jYB())
 		{
-			_1 = 6170;
+			p1 = 6170;
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024tyD()
+	public void _0024vzD()
 	{
-		_0024yXB();
+		_0024JYB();
 	}
 
-	public bool _0024TyD(out int _1)
+	public bool _0024VzD(out int p1)
 	{
-		_1 = 0;
-		if (_0024qyD())
+		p1 = 0;
+		if (_0024szD())
 		{
-			_1 = 6104;
+			p1 = 6104;
 			return false;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		if (_0024uyD() >= dateTime)
+		DateTime dateTime = m_compBasicCtxBase._0024PUd();
+		if (_0024wzD() >= dateTime)
 		{
-			_1 = 6117;
+			p1 = 6117;
 			return false;
 		}
 		return true;
 	}
 
-	public DateTime _0024uyD()
+	public DateTime _0024wzD()
 	{
-		return m_dcBase._0024saE();
+		return m_dcBase._0024hBE();
 	}
 
-	public bool _0024UyD(int _1, int _1, out int _1)
+	public bool _0024WzD(int p1, int p2, out int p3)
 	{
-		_1 = 0;
-		if (!_0024qyD())
+		p3 = 0;
+		if (!_0024szD())
 		{
-			_1 = 6105;
+			p3 = 6105;
 			return false;
 		}
-		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1);
+		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1);
 		if (configDataDelegateMissionInfo == null)
 		{
-			_1 = -33;
+			p3 = -33;
 			return false;
 		}
-		if (_1 <= 0)
+		if (p2 <= 0)
 		{
-			_1 = -33;
+			p3 = -33;
 			return false;
 		}
-		if (m_compCharacterBase._0024qmD(_1) == null)
+		if (m_compCharacterBase._0024snD(p2) == null)
 		{
-			_1 = 3200;
+			p3 = 3200;
 			return false;
 		}
-		int num = (int)m_compDataStatisticsBase._0024oPD(StatisticalDataType.AssistCooperateDelegateMission);
+		int num = (int)m_compDataStatisticsBase._0024qQD(StatisticalDataType.AssistCooperateDelegateMission);
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildAssistCooperateDelegateMissionCount);
 		if (num >= configDataConfigableConstInt)
 		{
-			_1 = 6137;
+			p3 = 6137;
 			return false;
 		}
-		List<int> list = new List<int> { _1 };
-		if (!m_compDelegateMissionBase._0024fqD(configDataDelegateMissionInfo.AssistCondList, list))
+		List<int> p4 = new List<int> { p2 };
+		if (!m_compDelegateMissionBase._0024hrD(configDataDelegateMissionInfo.AssistCondList, p4))
 		{
-			_1 = 6109;
+			p3 = 6109;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024vyD(int _1, List<int> _1, out int _1)
+	public bool _0024xzD(int p1, List<int> p2, out int p3)
 	{
-		_1 = 0;
-		if (!_0024qyD())
+		p3 = 0;
+		if (!_0024szD())
 		{
-			_1 = 6105;
+			p3 = 6105;
 			return false;
 		}
-		ConfigDataGuildExpeditionBossInfo configDataGuildExpeditionBossInfo = ConfigDataLoader.Instance.GetConfigDataGuildExpeditionBossInfo(_1);
+		ConfigDataGuildExpeditionBossInfo configDataGuildExpeditionBossInfo = ConfigDataLoader.Instance.GetConfigDataGuildExpeditionBossInfo(p1);
 		if (configDataGuildExpeditionBossInfo == null)
 		{
-			_1 = -33;
+			p3 = -33;
 			return false;
 		}
-		if (_1.Distinct().Count() != _1.Count)
+		if (p2.Distinct().Count() != p2.Count)
 		{
-			_1 = 1088;
+			p3 = 1088;
 			return false;
 		}
-		if (_1.Count != configDataGuildExpeditionBossInfo.CharacterCount)
+		if (p2.Count != configDataGuildExpeditionBossInfo.CharacterCount)
 		{
-			_1 = 6149;
+			p3 = 6149;
 			return false;
 		}
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			if (m_compCharacterBase._0024qmD(item) == null)
+			if (m_compCharacterBase._0024snD(item) == null)
 			{
-				_1 = 3200;
+				p3 = 3200;
 				return false;
 			}
 		}
 		return true;
 	}
 
-	public bool _0024VyD(int _1, List<int> _1, out int _1, out int _1)
+	public bool _0024XzD(int p1, List<int> p2, out int p3, out int p4)
 	{
-		_1 = 0;
-		_1 = 0;
-		if (!_0024vyD(_1, _1, out _1))
+		p3 = 0;
+		p4 = 0;
+		if (!_0024xzD(p1, p2, out p3))
 		{
 			return false;
 		}
-		_1 = _0024wyD(_1, _1);
-		if (_1 <= 0)
+		p4 = _0024yzD(p1, p2);
+		if (p4 <= 0)
 		{
-			_1 = 6133;
+			p3 = 6133;
 			return false;
 		}
 		return true;
 	}
 
-	public int _0024wyD(int _1, List<int> _1)
+	public int _0024yzD(int p1, List<int> p2)
 	{
-		ConfigDataGuildExpeditionBossInfo configDataGuildExpeditionBossInfo = ConfigDataLoader.Instance.GetConfigDataGuildExpeditionBossInfo(_1);
+		ConfigDataGuildExpeditionBossInfo configDataGuildExpeditionBossInfo = ConfigDataLoader.Instance.GetConfigDataGuildExpeditionBossInfo(p1);
 		if (configDataGuildExpeditionBossInfo == null)
 		{
 			return 0;
 		}
 		int num = 0;
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			IStaticActor staticActor = m_compCharacterBase._0024qmD(item);
-			num += staticActor._0024dJC();
+			IStaticActor staticActor = m_compCharacterBase._0024snD(item);
+			num += staticActor._0024AKC();
 		}
 		int num2 = 0;
-		List<IStaticActor> _2 = null;
+		List<IStaticActor> p3 = null;
 		foreach (ExpeditionCondInfo condInfo in configDataGuildExpeditionBossInfo.CondList)
 		{
 			GuildExpeditionConditionType condType = condInfo.CondType;
 			switch (condType)
 			{
 			case GuildExpeditionConditionType.GuildExpeditionConditionType_Sign:
-				if (m_compCharacterBase._0024RmD((IStaticActor staticActor2) => staticActor2._0024cFC() == (ActorSign)condInfo.P1, out _2, _1: true, _1))
+				if (m_compCharacterBase._0024TnD((IStaticActor staticActor2) => staticActor2._0024XgC() == (ActorSign)condInfo.P1, out p3, p3: true, p2))
 				{
 					num2 += ConfigDataLoader.Instance.GetGuildExpeditionFight(condType);
 				}
 				break;
 			case GuildExpeditionConditionType.GuildExpeditionConditionType_Career:
-				if (m_compCharacterBase._0024RmD((IStaticActor staticActor2) => staticActor2._0024eFC() == (CareerType)condInfo.P1, out _2, _1: true, _1))
+				if (m_compCharacterBase._0024TnD((IStaticActor staticActor2) => staticActor2._0024ZgC() == (CareerType)condInfo.P1, out p3, p3: true, p2))
 				{
 					num2 += ConfigDataLoader.Instance.GetGuildExpeditionFight(condType);
 				}
 				break;
 			case GuildExpeditionConditionType.GuildExpeditionConditionType_BattlePower:
-				if (m_compCharacterBase._0024RmD((IStaticActor staticActor2) => staticActor2._0024dJC() >= condInfo.P1, out _2, _1: true, _1))
+				if (m_compCharacterBase._0024TnD((IStaticActor staticActor2) => staticActor2._0024AKC() >= condInfo.P1, out p3, p3: true, p2))
 				{
 					num2 += ConfigDataLoader.Instance.GetGuildExpeditionFight(condType);
 				}
 				break;
 			case GuildExpeditionConditionType.GuildExpeditionConditionType_SpecifiedCharacter:
-				if (m_compCharacterBase._0024RmD((IStaticActor staticActor2) => staticActor2._0024MIC() == condInfo.P1, out _2, _1: true, _1))
+				if (m_compCharacterBase._0024TnD((IStaticActor staticActor2) => staticActor2._0024IJC() == condInfo.P1, out p3, p3: true, p2))
 				{
 					num2 += ConfigDataLoader.Instance.GetGuildExpeditionFight(condType);
 				}
@@ -317,205 +317,205 @@ public class GamePlayerCompGuildBase : GamePlayerCompBase, IGamePlayerCompGuildB
 		return num + (int)Math.Ceiling((double)configDataGuildExpeditionBossInfo.Fight / (double)configDataGuildExpeditionBossInfo.PlayerNumber * (double)num2 / 10000.0);
 	}
 
-	public bool _0024WyD(out int _1)
+	public bool _0024YzD(out int p1)
 	{
-		_1 = 0;
-		if (!_0024qyD())
+		p1 = 0;
+		if (!_0024szD())
 		{
-			_1 = 6105;
+			p1 = 6105;
 			return false;
 		}
-		int num = (int)m_compDataStatisticsBase._0024oPD(StatisticalDataType.AssistSharedDelegateMission);
+		int num = (int)m_compDataStatisticsBase._0024qQD(StatisticalDataType.AssistSharedDelegateMission);
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildAssistSharedDelegateMissionCount);
 		if (num >= configDataConfigableConstInt)
 		{
-			_1 = 6136;
+			p1 = 6136;
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024xyD()
+	public void _0024zzD()
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildAssistSharedDelegateMissionGuildGoldCount);
-		m_compBasicCtxBase._0024eID(CurrencyType.CurrencyType_OldWorldCoin2, configDataConfigableConstInt, GameFunctionType.GameFunctionType_GuildAssistShared);
-		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.AssistSharedDelegateMission));
+		m_compBasicCtxBase._0024gJD(CurrencyType.CurrencyType_OldWorldCoin2, configDataConfigableConstInt, GameFunctionType.GameFunctionType_GuildAssistShared);
+		m_compEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.AssistSharedDelegateMission));
 		m_operateLog.OutputWebActivityOperateLog("finishtask", WebActivityEventId.WebActivityEventId_GuildAssist);
 	}
 
-	public void _0024XyD()
+	public void _0024ZzD()
 	{
-		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.AssistCooperateDelegateMission));
+		m_compEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.AssistCooperateDelegateMission));
 	}
 
-	public void _0024yyD()
+	public void _0024aZD()
 	{
-		m_compEventPipeBase._0024QsD(new GameEventDefault(GameEventIdDefine.JoinGuildExpedition));
+		m_compEventPipeBase._0024StD(new GameEventDefault(GameEventIdDefine.JoinGuildExpedition));
 	}
 
-	public void _0024YyD()
+	public void _0024AZD()
 	{
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		m_dcBase._0024RaE(0uL);
-		m_dcBase._0024SaE(dateTime);
-		GameEventDefault gameEventDefault = new GameEventDefault(GameEventIdDefine.GuildDisband);
-		m_compEventPipeBase._0024QsD(gameEventDefault);
+		DateTime p = m_compBasicCtxBase._0024PUd();
+		m_dcBase._0024GBE(0uL);
+		m_dcBase._0024HBE(p);
+		GameEventDefault p2 = new GameEventDefault(GameEventIdDefine.GuildDisband);
+		m_compEventPipeBase._0024StD(p2);
 	}
 
-	public IEnumerable<GuildInviteInfo> _0024zyD()
+	public IEnumerable<GuildInviteInfo> _0024bZD()
 	{
-		return m_dcBase._0024UaE();
+		return m_dcBase._0024JBE();
 	}
 
-	public GuildInviteInfo _0024ZyD(ulong _1)
+	public GuildInviteInfo _0024BZD(ulong p1)
 	{
-		return m_dcBase._0024UaE().Find((GuildInviteInfo guildInviteInfo) => guildInviteInfo.GuildId == _1);
+		return m_dcBase._0024JBE().Find((GuildInviteInfo guildInviteInfo) => guildInviteInfo.GuildId == p1);
 	}
 
-	public bool _0024aYD(ulong _1, out int _1)
+	public bool _0024cZD(ulong p1, out int p2)
 	{
-		if (!_0024bYD(_1, out _1))
+		if (!_0024dZD(p1, out p2))
 		{
 			return false;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
+		DateTime dateTime = m_compBasicCtxBase._0024PUd();
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildInviteExpiredTime);
-		GuildInviteInfo guildInviteInfo = new GuildInviteInfo
+		GuildInviteInfo p3 = new GuildInviteInfo
 		{
-			GuildId = _1,
+			GuildId = p1,
 			ExpiredTime = dateTime.AddMinutes(configDataConfigableConstInt)
 		};
-		_0024AYD(guildInviteInfo);
-		_0024gQB("AddGuildInviteInfo,UserId={0} GuildId={1}", m_compBasicCtxBase._0024ojD(), _1);
+		_0024CZD(p3);
+		_0024OrB("AddGuildInviteInfo,UserId={0} GuildId={1}", m_compBasicCtxBase._0024qkD(), p1);
 		return true;
 	}
 
-	public bool _0024AYD(GuildInviteInfo _1)
+	public bool _0024CZD(GuildInviteInfo p1)
 	{
-		if (_0024ZyD(_1.GuildId) != null)
+		if (_0024BZD(p1.GuildId) != null)
 		{
 			return false;
 		}
-		m_dcBase._0024VaE(_1);
+		m_dcBase._0024KBE(p1);
 		return true;
 	}
 
-	public bool _0024bYD(ulong _1, out int _1)
+	public bool _0024dZD(ulong p1, out int p2)
 	{
-		_1 = 0;
-		if (!m_compFuncOpenBase._0024bUD(GameFunctionType.GameFunctionType_Guild, out var _))
+		p2 = 0;
+		if (!m_compFuncOpenBase._0024dVD(GameFunctionType.GameFunctionType_Guild, out var _))
 		{
-			_1 = 6175;
+			p2 = 6175;
 			return false;
 		}
-		if (_0024ZyD(_1) != null)
+		if (_0024BZD(p1) != null)
 		{
-			_1 = 6176;
+			p2 = 6176;
 			return false;
 		}
-		if (_0024qyD())
+		if (_0024szD())
 		{
-			_1 = 6177;
+			p2 = 6177;
 			return false;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		if (_0024uyD() >= dateTime)
+		DateTime dateTime = m_compBasicCtxBase._0024PUd();
+		if (_0024wzD() >= dateTime)
 		{
-			_1 = 6178;
-			return false;
-		}
-		return true;
-	}
-
-	public bool _0024BYD(out int _1)
-	{
-		_1 = 0;
-		if (!_0024qyD())
-		{
-			_1 = 6105;
+			p2 = 6178;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024cYD(ulong _1, out int _1)
+	public bool _0024DZD(out int p1)
 	{
-		_1 = 0;
-		if (_1 == 0)
+		p1 = 0;
+		if (!_0024szD())
 		{
-			_1 = 6166;
+			p1 = 6105;
 			return false;
 		}
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		if (_0024qyD())
+		return true;
+	}
+
+	public bool _0024eZD(ulong p1, out int p2)
+	{
+		p2 = 0;
+		if (p1 == 0)
 		{
-			_1 = 6104;
+			p2 = 6166;
 			return false;
 		}
-		if (_0024uyD() >= dateTime)
+		DateTime dateTime = m_compBasicCtxBase._0024PUd();
+		if (_0024szD())
 		{
-			_1 = 6117;
+			p2 = 6104;
 			return false;
 		}
-		GuildInviteInfo guildInviteInfo = _0024ZyD(_1);
+		if (_0024wzD() >= dateTime)
+		{
+			p2 = 6117;
+			return false;
+		}
+		GuildInviteInfo guildInviteInfo = _0024BZD(p1);
 		if (guildInviteInfo == null)
 		{
-			_1 = 6173;
+			p2 = 6173;
 			return false;
 		}
-		if (guildInviteInfo._0024bjb(dateTime))
+		if (guildInviteInfo._0024hJb(dateTime))
 		{
-			_1 = 6173;
+			p2 = 6173;
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024CYD(bool _1, ulong _1)
+	public void _0024EZD(bool p1, ulong p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_dcBase._0024WaE();
+			m_dcBase._0024LBE();
 		}
 		else
 		{
-			m_dcBase._0024waE(_1);
+			m_dcBase._0024lBE(p2);
 		}
 	}
 
-	public void _0024dYD(ulong _1)
+	public void _0024fZD(ulong p1)
 	{
-		if (_0024ZyD(_1) != null)
+		if (_0024BZD(p1) != null)
 		{
-			m_dcBase._0024waE(_1);
+			m_dcBase._0024lBE(p1);
 		}
 	}
 
-	public bool _0024DYD(out int _1)
+	public bool _0024FZD(out int p1)
 	{
-		_1 = 0;
+		p1 = 0;
 		return true;
 	}
 
-	public void _0024zFe(DateTime _1)
+	public void _0024Jhe(DateTime p1)
 	{
-		m_dcBase._0024SaE(_1);
+		m_dcBase._0024HBE(p1);
 	}
 
-	public virtual List<int> _0024nxd()
+	public virtual List<int> _0024pyd()
 	{
 		return EnumerableEmptyRefs.EmptyListInts;
 	}
 
-	private bool _0024XXB()
+	private bool _0024jYB()
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ItemOnCreateGuild);
-		return m_compBagBase._0024WhD(ItemType.ItemType_Item, configDataConfigableConstInt, 1);
+		return m_compBagBase._0024YiD(ItemType.ItemType_Item, configDataConfigableConstInt, 1);
 	}
 
-	private void _0024yXB()
+	private void _0024JYB()
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_ItemOnCreateGuild);
-		m_compBagBase._0024MhD(ItemType.ItemType_Item, configDataConfigableConstInt, 1, GameFunctionType.GameFunctionType_Guild);
+		m_compBagBase._0024OiD(ItemType.ItemType_Item, configDataConfigableConstInt, 1, GameFunctionType.GameFunctionType_Guild);
 	}
 }

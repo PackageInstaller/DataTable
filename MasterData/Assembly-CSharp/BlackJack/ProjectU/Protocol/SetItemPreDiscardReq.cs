@@ -54,12 +54,12 @@ public sealed class SetItemPreDiscardReq : IMessage<SetItemPreDiscardReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public SetItemPreDiscardReq(SetItemPreDiscardReq _1)
+	public SetItemPreDiscardReq(SetItemPreDiscardReq p1)
 		: this()
 	{
-		InstanceIds_ = _1.InstanceIds_.Clone();
-		PreDiscard_ = _1.PreDiscard_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InstanceIds_ = p1.InstanceIds_.Clone();
+		PreDiscard_ = p1.PreDiscard_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class SetItemPreDiscardReq : IMessage<SetItemPreDiscardReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SetItemPreDiscardReq);
+		return Equals(p1 as SetItemPreDiscardReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SetItemPreDiscardReq _1)
+	public bool Equals(SetItemPreDiscardReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!InstanceIds_.Equals(_1.InstanceIds_))
+		if (!InstanceIds_.Equals(p1.InstanceIds_))
 		{
 			return false;
 		}
-		if (PreDiscard != _1.PreDiscard)
+		if (PreDiscard != p1.PreDiscard)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class SetItemPreDiscardReq : IMessage<SetItemPreDiscardReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		InstanceIds_.WriteTo(_1, _repeated_InstanceIds_codec);
+		InstanceIds_.WriteTo(p1, _repeated_InstanceIds_codec);
 		if (PreDiscard)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(PreDiscard);
+			p1.WriteRawTag(16);
+			p1.WriteBool(PreDiscard);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,36 +150,36 @@ public sealed class SetItemPreDiscardReq : IMessage<SetItemPreDiscardReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SetItemPreDiscardReq _1)
+	public void MergeFrom(SetItemPreDiscardReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			InstanceIds_.Add(_1.InstanceIds_);
-			if (_1.PreDiscard)
+			InstanceIds_.Add(p1.InstanceIds_);
+			if (p1.PreDiscard)
 			{
-				PreDiscard = _1.PreDiscard;
+				PreDiscard = p1.PreDiscard;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
 			case 10u:
-				InstanceIds_.AddEntriesFrom(_1, _repeated_InstanceIds_codec);
+				InstanceIds_.AddEntriesFrom(p1, _repeated_InstanceIds_codec);
 				break;
 			case 16u:
-				PreDiscard = _1.ReadBool();
+				PreDiscard = p1.ReadBool();
 				break;
 			}
 		}

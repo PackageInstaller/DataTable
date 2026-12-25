@@ -48,16 +48,16 @@ public class GuildInviteUIController : UIControllerBase
 		m_scrollPool.CreatePools();
 	}
 
-	public void Show(List<GuildSimpleInfo> _1, bool _1)
+	public void Show(List<GuildSimpleInfo> p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
 			m_stateCtrl.SetToUIStateExtra("Show");
 		}
-		m_list = _1;
+		m_list = p1;
 		int num = ((m_list != null) ? m_list.Count : 0);
 		m_scroll.totalCount = num;
-		if (_1 || num <= 1)
+		if (p2 || num <= 1)
 		{
 			m_scroll.RefillCells();
 			return;
@@ -65,39 +65,39 @@ public class GuildInviteUIController : UIControllerBase
 		int startItemIndex = m_scroll.StartItemIndex;
 		Vector2 normalizedPosition = m_scroll.normalizedPosition;
 		startItemIndex = ((startItemIndex < num - 1) ? startItemIndex : 0);
-		m_scroll.RefillCells(startItemIndex, _1: false);
+		m_scroll.RefillCells(startItemIndex, p2: false);
 		m_scroll.normalizedPosition = normalizedPosition;
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		GuildInviteItemUIController component = _1.GetComponent<GuildInviteItemUIController>();
+		GuildInviteItemUIController component = p2.GetComponent<GuildInviteItemUIController>();
 		component.OnInit();
 		component.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnUIItemNeedFill));
 		component.EventOnRefuse += OnRefuseBtnClick;
 		component.EventOnAgree += OnAgreeBtnClick;
 	}
 
-	private void OnUIItemNeedFill(UIControllerBase _1)
+	private void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		GuildInviteItemUIController guildInviteItemUIController = _1 as GuildInviteItemUIController;
-		GuildSimpleInfo guildSimpleInfo = ((m_list != null && m_list.Count > guildInviteItemUIController.ItemIndex) ? m_list.get_Item(guildInviteItemUIController.ItemIndex) : null);
-		guildInviteItemUIController.UpdateInfo(guildSimpleInfo);
+		GuildInviteItemUIController guildInviteItemUIController = p1 as GuildInviteItemUIController;
+		GuildSimpleInfo p2 = ((m_list != null && m_list.Count > guildInviteItemUIController.ItemIndex) ? m_list.get_Item(guildInviteItemUIController.ItemIndex) : null);
+		guildInviteItemUIController.UpdateInfo(p2);
 	}
 
-	private void OnRefuseBtnClick(GuildSimpleInfo _1)
+	private void OnRefuseBtnClick(GuildSimpleInfo p1)
 	{
 		if (EventOnRefuse != null)
 		{
-			EventOnRefuse(_1);
+			EventOnRefuse(p1);
 		}
 	}
 
-	private void OnAgreeBtnClick(GuildSimpleInfo _1)
+	private void OnAgreeBtnClick(GuildSimpleInfo p1)
 	{
 		if (EventOnAgree != null)
 		{
-			EventOnAgree(_1);
+			EventOnAgree(p1);
 		}
 	}
 
@@ -109,8 +109,8 @@ public class GuildInviteUIController : UIControllerBase
 		}
 	}
 
-	public void Close(bool _1 = false)
+	public void Close(bool p1 = false)
 	{
-		m_stateCtrl.SetToUIStateExtra("Close", _1, !_1);
+		m_stateCtrl.SetToUIStateExtra("Close", p1, !p1);
 	}
 }

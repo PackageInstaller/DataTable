@@ -48,14 +48,14 @@ public class RotaryTableCellUIController : UIControllerBase
 		m_itemBtn.onClick.AddListener(OnItemClick);
 	}
 
-	public void Refresh(int _1)
+	public void Refresh(int p1)
 	{
-		Index = _1;
+		Index = p1;
 		List<ItemInfo> curActivityRewardList = RotaryTableUtils.GetCurActivityRewardList();
-		m_itemInfo = ((curActivityRewardList != null && curActivityRewardList.Count > 0) ? curActivityRewardList.get_Item(_1) : null);
+		m_itemInfo = ((curActivityRewardList != null && curActivityRewardList.Count > 0) ? curActivityRewardList.get_Item(p1) : null);
 		if (m_itemInfo != null)
 		{
-			m_icon.sprite = AssetUtility.GetSprite(BagItemHelper._0024kLB(m_itemInfo.ItemType, m_itemInfo.ItemId));
+			m_icon.sprite = AssetUtility.GetSprite(BagItemHelper._0024SmB(m_itemInfo.ItemType, m_itemInfo.ItemId));
 			if ((bool)m_numTxt)
 			{
 				m_numTxt.text = m_itemInfo.Count.ToString();
@@ -72,32 +72,32 @@ public class RotaryTableCellUIController : UIControllerBase
 		m_effectStateCtrl.SetToUIStateExtra("Close");
 	}
 
-	public void SetUIState(EState _1, bool _1)
+	public void SetUIState(EState p1, bool p2)
 	{
-		uiState = _1;
-		switch (_1)
+		uiState = p1;
+		switch (p1)
 		{
 		case EState.Up:
-			m_rootStateCtrl.SetToUIStateExtra("Up", true, false);
+			m_rootStateCtrl.SetToUIStateExtra("Up", p2: true, p3: false);
 			break;
 		case EState.UpAnim:
-			m_rootStateCtrl.SetToUIStateExtra("UpAnime", _1, false);
+			m_rootStateCtrl.SetToUIStateExtra("UpAnime", p2, p3: false);
 			break;
 		case EState.DownAnim:
-			m_rootStateCtrl.SetToUIStateExtra("Down", _1, false);
+			m_rootStateCtrl.SetToUIStateExtra("Down", p2, p3: false);
 			break;
 		case EState.StopAtAnim:
-			m_rootStateCtrl.SetToUIStateExtra("DownAnime", _1, false);
+			m_rootStateCtrl.SetToUIStateExtra("DownAnime", p2, p3: false);
 			break;
 		default:
-			m_rootStateCtrl.SetToUIStateExtra("Up", true, false);
+			m_rootStateCtrl.SetToUIStateExtra("Up", p2: true, p3: false);
 			break;
 		}
-		bool flag = _1 == EState.StopAtAnim;
-		m_effectStateCtrl.SetToUIStateExtra(flag ? "Show" : "Close", true, false);
-		bool flag2 = _1 != EState.DownAnim && _1 != EState.StopAtAnim;
-		m_icon.SetActiveSafely(flag2);
-		m_numTxt.SetActiveSafely(flag2);
+		bool flag = p1 == EState.StopAtAnim;
+		m_effectStateCtrl.SetToUIStateExtra(flag ? "Show" : "Close", p2: true, p3: false);
+		bool p3 = p1 != EState.DownAnim && p1 != EState.StopAtAnim;
+		m_icon.SetActiveSafely(p3);
+		m_numTxt.SetActiveSafely(p3);
 	}
 
 	private void OnItemClick()
@@ -108,10 +108,10 @@ public class RotaryTableCellUIController : UIControllerBase
 		}
 	}
 
-	private ItemInfo GetItemInfoByDropGroup(int _1)
+	private ItemInfo GetItemInfoByDropGroup(int p1)
 	{
 		m_tempItemInfoList.Clear();
-		UIUtility.AddItemInfoToListByDropGroup(_1, m_tempItemInfoList);
+		UIUtility.AddItemInfoToListByDropGroup(p1, m_tempItemInfoList);
 		ItemInfo result = ((m_tempItemInfoList.Count > 0) ? m_tempItemInfoList.get_Item(0) : null);
 		m_tempItemInfoList.Clear();
 		return result;

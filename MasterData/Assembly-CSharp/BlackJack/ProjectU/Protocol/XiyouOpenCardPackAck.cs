@@ -95,14 +95,14 @@ public sealed class XiyouOpenCardPackAck : IMessage<XiyouOpenCardPackAck>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public XiyouOpenCardPackAck(XiyouOpenCardPackAck _1)
+	public XiyouOpenCardPackAck(XiyouOpenCardPackAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		PackId_ = _1.PackId_;
-		OpenedPackInfo_ = ((_1.OpenedPackInfo_ != null) ? _1.OpenedPackInfo_.Clone() : null);
-		AddCardPackCount_ = _1.AddCardPackCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		PackId_ = p1.PackId_;
+		OpenedPackInfo_ = ((p1.OpenedPackInfo_ != null) ? p1.OpenedPackInfo_.Clone() : null);
+		AddCardPackCount_ = p1.AddCardPackCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class XiyouOpenCardPackAck : IMessage<XiyouOpenCardPackAck>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as XiyouOpenCardPackAck);
+		return Equals(p1 as XiyouOpenCardPackAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(XiyouOpenCardPackAck _1)
+	public bool Equals(XiyouOpenCardPackAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (PackId != _1.PackId)
+		if (PackId != p1.PackId)
 		{
 			return false;
 		}
-		if (!object.Equals(OpenedPackInfo, _1.OpenedPackInfo))
+		if (!object.Equals(OpenedPackInfo, p1.OpenedPackInfo))
 		{
 			return false;
 		}
-		if (AddCardPackCount != _1.AddCardPackCount)
+		if (AddCardPackCount != p1.AddCardPackCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class XiyouOpenCardPackAck : IMessage<XiyouOpenCardPackAck>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (PackId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(PackId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(PackId);
 		}
 		if (OpenedPackInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(OpenedPackInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(OpenedPackInfo);
 		}
 		if (AddCardPackCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(AddCardPackCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(AddCardPackCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,61 +237,61 @@ public sealed class XiyouOpenCardPackAck : IMessage<XiyouOpenCardPackAck>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(XiyouOpenCardPackAck _1)
+	public void MergeFrom(XiyouOpenCardPackAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.PackId != 0)
+		if (p1.PackId != 0)
 		{
-			PackId = _1.PackId;
+			PackId = p1.PackId;
 		}
-		if (_1.OpenedPackInfo_ != null)
+		if (p1.OpenedPackInfo_ != null)
 		{
 			if (OpenedPackInfo_ == null)
 			{
 				OpenedPackInfo_ = new ProXiyouOpenedCardPackInfo();
 			}
-			OpenedPackInfo.MergeFrom(_1.OpenedPackInfo);
+			OpenedPackInfo.MergeFrom(p1.OpenedPackInfo);
 		}
-		if (_1.AddCardPackCount != 0)
+		if (p1.AddCardPackCount != 0)
 		{
-			AddCardPackCount = _1.AddCardPackCount;
+			AddCardPackCount = p1.AddCardPackCount;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				PackId = _1.ReadInt32();
+				PackId = p1.ReadInt32();
 				break;
 			case 26u:
 				if (OpenedPackInfo_ == null)
 				{
 					OpenedPackInfo_ = new ProXiyouOpenedCardPackInfo();
 				}
-				_1.ReadMessage(OpenedPackInfo_);
+				p1.ReadMessage(OpenedPackInfo_);
 				break;
 			case 32u:
-				AddCardPackCount = _1.ReadInt32();
+				AddCardPackCount = p1.ReadInt32();
 				break;
 			}
 		}

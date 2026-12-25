@@ -7,9 +7,9 @@ public class NewBossChallengeStartNetTask : NetWorkTaskBase
 {
 	private int m_levelId;
 
-	public NewBossChallengeStartNetTask(int _1)
+	public NewBossChallengeStartNetTask(int p1)
 	{
-		m_levelId = _1;
+		m_levelId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -27,10 +27,10 @@ public class NewBossChallengeStartNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnOldRegionBattleStartAck(int _1, int _1)
+	protected void OnOldRegionBattleStartAck(int p1, int p2)
 	{
-		Result = _1;
-		m_levelId = _1;
+		Result = p1;
+		m_levelId = p2;
 		OnTransactionComplete();
 	}
 

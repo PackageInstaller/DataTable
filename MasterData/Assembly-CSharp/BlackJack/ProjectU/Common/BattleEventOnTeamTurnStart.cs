@@ -6,10 +6,10 @@ public class BattleEventOnTeamTurnStart : BattleEvent
 
 	public BattleTeamType Camp => (BattleTeamType)m_params[1];
 
-	public BattleEventOnTeamTurnStart(int _1, BattleTeamType _1)
+	public BattleEventOnTeamTurnStart(int p1, BattleTeamType p2)
 	{
 		m_type = BattleEventType.BattleEventType_OnTeamTurnStart;
-		m_params[0] = _1;
-		m_params[1] = _1;
+		m_params[0] = p1;
+		m_params[1] = p2;
 	}
 }

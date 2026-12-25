@@ -39,13 +39,13 @@ public class HuanShouCrystalEvolveDialogUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HuanShouCrystalEvolveDialogUITask Show(int[] _1, Action _1, Action _1)
+	public static HuanShouCrystalEvolveDialogUITask Show(int[] p1, Action p2, Action p3)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(HuanShouCrystalEvolveDialogUITask).Name);
-		uIIntentCustom.SetParam("confirm", _1);
-		uIIntentCustom.SetParam("cancel", _1);
-		uIIntentCustom.SetParam("ciTiaoIds", _1);
-		HuanShouCrystalEvolveDialogUITask huanShouCrystalEvolveDialogUITask = UIManager.Instance.StartUITask(uIIntentCustom, true) as HuanShouCrystalEvolveDialogUITask;
+		uIIntentCustom.SetParam("confirm", p2);
+		uIIntentCustom.SetParam("cancel", p3);
+		uIIntentCustom.SetParam("ciTiaoIds", p1);
+		HuanShouCrystalEvolveDialogUITask huanShouCrystalEvolveDialogUITask = UIManager.Instance.StartUITask(uIIntentCustom, p2: true) as HuanShouCrystalEvolveDialogUITask;
 		if (huanShouCrystalEvolveDialogUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(HuanShouCrystalEvolveDialogUITask).Name);
@@ -53,34 +53,34 @@ public class HuanShouCrystalEvolveDialogUITask : UITask
 		return huanShouCrystalEvolveDialogUITask;
 	}
 
-	public HuanShouCrystalEvolveDialogUITask(string _1)
-		: base(_1)
+	public HuanShouCrystalEvolveDialogUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_citiaoIds = uIIntentCustom.GetClassParam<int[]>("ciTiaoIds");
 			m_okCallback = uIIntentCustom.GetClassParam<Action>("confirm");
@@ -160,7 +160,7 @@ public class HuanShouCrystalEvolveDialogUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 			m_mainCtrl.RefreshView(m_citiaoIds);
 		}
 		else
@@ -169,9 +169,9 @@ public class HuanShouCrystalEvolveDialogUITask : UITask
 		}
 	}
 
-	private void OnCancelBtnClick(UIControllerBase _1)
+	private void OnCancelBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			if (m_cancelCallback != null)
@@ -181,9 +181,9 @@ public class HuanShouCrystalEvolveDialogUITask : UITask
 		});
 	}
 
-	private void OnOkBtnClick(UIControllerBase _1)
+	private void OnOkBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			if (m_okCallback != null)

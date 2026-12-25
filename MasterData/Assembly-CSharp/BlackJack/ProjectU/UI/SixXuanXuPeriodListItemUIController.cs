@@ -58,22 +58,22 @@ public class SixXuanXuPeriodListItemUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateView(ConfigDataSixXuanXuEntryInfo _1, int _1)
+	public void UpdateView(ConfigDataSixXuanXuEntryInfo p1, int p2)
 	{
-		m_entryConfig = _1;
-		if (_1 == null)
+		m_entryConfig = p1;
+		if (p1 == null)
 		{
 			m_stateCtrl.SetToUIStateExtra("Lock");
 			return;
 		}
-		m_upDownCtrl.SetToUIStateExtra((_1 % 2 == 0) ? "Up" : "Down");
-		m_stateCtrl.SetToUIStateExtra(SixXuanXuUtil.IsEntryOpen(_1) ? "Normal" : "Lock");
-		m_iconImage.SetSpriteSafely(AssetUtility.GetSprite(_1.Icon));
-		m_nameText.SetTextSafely(_1.Name);
-		m_timeLimitTag.SetActiveSafely(SixXuanXuUtil.HasLimitedMission(_1));
-		SixXuanXuCompletionInfo completionInfo = SixXuanXuUtil.GetCompletionInfo(_1.ID);
-		string text = $"{Mathf.FloorToInt(completionInfo.Percent * 100f)}%";
-		m_progressText.SetTextSafely(text);
+		m_upDownCtrl.SetToUIStateExtra((p2 % 2 == 0) ? "Up" : "Down");
+		m_stateCtrl.SetToUIStateExtra(SixXuanXuUtil.IsEntryOpen(p1) ? "Normal" : "Lock");
+		m_iconImage.SetSpriteSafely(AssetUtility.GetSprite(p1.Icon));
+		m_nameText.SetTextSafely(p1.Name);
+		m_timeLimitTag.SetActiveSafely(SixXuanXuUtil.HasLimitedMission(p1));
+		SixXuanXuCompletionInfo completionInfo = SixXuanXuUtil.GetCompletionInfo(p1.ID);
+		string p3 = $"{Mathf.FloorToInt(completionInfo.Percent * 100f)}%";
+		m_progressText.SetTextSafely(p3);
 		if (m_progressFillImage != null)
 		{
 			m_progressFillImage.fillAmount = completionInfo.Percent;

@@ -8,11 +8,11 @@ public class ArenaKnockoutBeNetTask : NetWorkTaskBase
 
 	private int m_count;
 
-	public ArenaKnockoutBeNetTask(int _1, string _1, int _1)
+	public ArenaKnockoutBeNetTask(int p1, string p2, int p3)
 	{
-		m_matchId = _1;
-		m_userId = _1;
-		m_count = _1;
+		m_matchId = p1;
+		m_userId = p2;
+		m_count = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,9 +33,9 @@ public class ArenaKnockoutBeNetTask : NetWorkTaskBase
 		return m_playerContext.SendPeakArenaBetReq(m_matchId, m_userId, m_count);
 	}
 
-	private void OnBetAck(int _1)
+	private void OnBetAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

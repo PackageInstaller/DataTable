@@ -23,9 +23,9 @@ public class WorldMapWayPointDes : MonoBehaviour
 		}
 	}
 
-	public void Initlize(int _1)
+	public void Initlize(int p1)
 	{
-		m_id = _1;
+		m_id = p1;
 		m_stayPoint = transform.Find("StayPoint");
 	}
 

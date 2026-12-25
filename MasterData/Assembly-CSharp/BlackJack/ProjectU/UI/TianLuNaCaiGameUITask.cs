@@ -90,10 +90,10 @@ public class TianLuNaCaiGameUITask : UITask
 	public void LoadInitData()
 	{
 		m_gameContext = TianLuNaCaiGameContext.InitGameContext();
-		ILBSpringFestivalMakeMoneyOperationalActivityBase iLBSpringFestivalMakeMoneyOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney) as ILBSpringFestivalMakeMoneyOperationalActivityBase;
-		m_gameContext.m_playerEnterGameLevel = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024oje();
-		m_gameContext.m_curPlayerLevel.Value = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024oje();
-		m_gameContext.m_curPlayerExp.Value = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024Oje();
+		ILBSpringFestivalMakeMoneyOperationalActivityBase iLBSpringFestivalMakeMoneyOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney) as ILBSpringFestivalMakeMoneyOperationalActivityBase;
+		m_gameContext.m_playerEnterGameLevel = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024dKe();
+		m_gameContext.m_curPlayerLevel.Value = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024dKe();
+		m_gameContext.m_curPlayerExp.Value = iLBSpringFestivalMakeMoneyOperationalActivityBase._0024DKe();
 		ResetScore();
 		UpdatePlayerAttack();
 		m_controller.SetPlayerLevelText(m_gameContext.m_playerEnterGameLevel);
@@ -112,7 +112,7 @@ public class TianLuNaCaiGameUITask : UITask
 	{
 		m_gameState = GameState.GameEnd;
 		m_controller.ClearEnemy();
-		m_gameContext.m_gameEndTimeStamp = GameStaticVar.gamePlayer._0024NTd();
+		m_gameContext.m_gameEndTimeStamp = GameStaticVar.gamePlayer._0024PUd();
 		double totalSeconds = (m_gameContext.m_gameEndTimeStamp - m_gameContext.m_gameStartTimeStamp).TotalSeconds;
 		Debug.LogErrorFormat("real time passed: {0}, unity time passed : {1}", totalSeconds, m_gameContext.m_gameCostUnitySeconds);
 		if (m_gameContext.m_curPlayerLevel.Value - m_gameContext.m_playerEnterGameLevel >= s_levelThresholdPerRound)
@@ -135,7 +135,7 @@ public class TianLuNaCaiGameUITask : UITask
 	{
 		bool flag = Input.touchCount > 0;
 		bool mouseButtonDown = Input.GetMouseButtonDown(0);
-		Vector2 vector;
+		Vector2 p;
 		if (flag)
 		{
 			Touch touch = Input.GetTouch(0);
@@ -143,7 +143,7 @@ public class TianLuNaCaiGameUITask : UITask
 			{
 				return;
 			}
-			vector = touch.position;
+			p = touch.position;
 		}
 		else
 		{
@@ -151,9 +151,9 @@ public class TianLuNaCaiGameUITask : UITask
 			{
 				return;
 			}
-			vector = Input.mousePosition;
+			p = Input.mousePosition;
 		}
-		m_controller.TryCollectMoneyByTouchPos(vector, m_gameContext.m_curPlayerAttack.Value);
+		m_controller.TryCollectMoneyByTouchPos(p, m_gameContext.m_curPlayerAttack.Value);
 	}
 
 	private void TickCountDown()
@@ -174,25 +174,25 @@ public class TianLuNaCaiGameUITask : UITask
 		}
 	}
 
-	private void TickPerSecond(int _1, int _1)
+	private void TickPerSecond(int p1, int p2)
 	{
 		TickGenerateDropItem();
-		m_controller.RefreshCDTimeUI(_1);
+		m_controller.RefreshCDTimeUI(p1);
 	}
 
 	private void TickGenerateDropItem()
 	{
 		int value = m_gameContext.m_costTimeSeconds.Value;
-		int num;
+		int p;
 		if (value <= 5)
 		{
-			num = TianLuNaCaiGameContext.m_rule.StageOneTotalHP;
+			p = TianLuNaCaiGameContext.m_rule.StageOneTotalHP;
 		}
 		else
 		{
-			num = ((value > 20) ? TianLuNaCaiGameContext.m_rule.StageThreeTotalHp : TianLuNaCaiGameContext.m_rule.StageTwoTotalHp);
+			p = ((value > 20) ? TianLuNaCaiGameContext.m_rule.StageThreeTotalHp : TianLuNaCaiGameContext.m_rule.StageTwoTotalHp);
 		}
-		m_corutineHelper.StartCorutine(GenerateCoinCoroutine(num));
+		m_corutineHelper.StartCorutine(GenerateCoinCoroutine(p));
 	}
 
 	private void UpdatePlayerAttack()
@@ -207,37 +207,37 @@ public class TianLuNaCaiGameUITask : UITask
 		PlayUIProcess(m_controller.CreateScoreIncreasedProcess());
 	}
 
-	private void AddScore(int _1, int _1)
+	private void AddScore(int p1, int p2)
 	{
-		RecordStatistics(m_gameContext.m_dropStatistics, _1, _1);
-		m_gameContext.m_curScore.Value = Mathf.Max(0, m_gameContext.m_curScore.Value + _1);
+		RecordStatistics(m_gameContext.m_dropStatistics, p1, p2);
+		m_gameContext.m_curScore.Value = Mathf.Max(0, m_gameContext.m_curScore.Value + p2);
 		m_controller.SetPlayerScore(m_gameContext.m_curScore.Value);
-		PlayCollectedSoundAndUIEffect(_1);
+		PlayCollectedSoundAndUIEffect(p1);
 	}
 
-	private void PlayCollectedSoundAndUIEffect(int _1)
+	private void PlayCollectedSoundAndUIEffect(int p1)
 	{
-		if (_1 != s_bombId)
+		if (p1 != s_bombId)
 		{
 			m_controller.PlayGetCoinUIAnimation();
 		}
-		AudioPlayUtility.PlaySoundIndependently(ConfigDataLoader.Instance.GetConfigDataTianLuNaCaiDropInfo(_1).SoundEffect);
+		AudioPlayUtility.PlaySoundIndependently(ConfigDataLoader.Instance.GetConfigDataTianLuNaCaiDropInfo(p1).SoundEffect);
 		PlayUIProcess(m_controller.CreateScoreIncreasedProcess());
 	}
 
-	private void RecordStatistics(Dictionary<int, int> _1, int _1, int _1)
+	private void RecordStatistics(Dictionary<int, int> p1, int p2, int p3)
 	{
-		if (_1 == s_bombId && m_gameContext.m_curScore.Value >= 0 && m_gameContext.m_curScore.Value < -_1)
+		if (p2 == s_bombId && m_gameContext.m_curScore.Value >= 0 && m_gameContext.m_curScore.Value < -p3)
 		{
-			m_gameContext.m_lossScore.Value += -_1 - m_gameContext.m_curScore.Value;
+			m_gameContext.m_lossScore.Value += -p3 - m_gameContext.m_curScore.Value;
 		}
-		if (_1.ContainsKey(_1))
+		if (p1.ContainsKey(p2))
 		{
-			_1.get_Item(_1)++;
+			p1.get_Item(p2)++;
 		}
 		else
 		{
-			_1.set_Item(_1, 1);
+			p1.set_Item(p2, 1);
 		}
 	}
 
@@ -245,7 +245,7 @@ public class TianLuNaCaiGameUITask : UITask
 	{
 		yield return PlayUIProcessCoroutine(m_controller.CreateBattleProcess());
 		m_gameState = GameState.Running;
-		m_gameContext.m_gameStartTimeStamp = GameStaticVar.gamePlayer._0024NTd();
+		m_gameContext.m_gameStartTimeStamp = GameStaticVar.gamePlayer._0024PUd();
 		m_gameContext.m_gameCostUnitySeconds = 0f;
 		m_gameContext.m_dropStatistics.Clear();
 		m_gameContext.m_lossScore.Value = 0;
@@ -253,7 +253,7 @@ public class TianLuNaCaiGameUITask : UITask
 		m_controller.RefreshCDTimeUI((int)m_gameContext.m_countDownSeconds.Value);
 	}
 
-	private IEnumerator GenerateCoinCoroutine(int _1)
+	private IEnumerator GenerateCoinCoroutine(int p1)
 	{
 		int curHpSum = 0;
 		while (true)
@@ -261,7 +261,7 @@ public class TianLuNaCaiGameUITask : UITask
 			ConfigDataTianLuNaCaiDropInfo randomDropItemInfo = GetRandomDropItemInfo();
 			int randomStartPosIndex = GetRandomStartPosIndex();
 			curHpSum += randomDropItemInfo.Hp;
-			if (curHpSum <= _1)
+			if (curHpSum <= p1)
 			{
 				Debug.LogError($"enemyId : {randomDropItemInfo.ID}, curHp: {curHpSum}");
 				m_controller.SpawnDropItem(randomStartPosIndex, randomDropItemInfo);
@@ -274,9 +274,9 @@ public class TianLuNaCaiGameUITask : UITask
 
 	private void EndGameResultViewCoroutine()
 	{
-		int num = (GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney) as ILBSpringFestivalMakeMoneyOperationalActivityBase)._0024Pje();
-		Debug.Log("tianlunacai game best score: " + num);
-		m_controller.UpdateGameResultUI(m_gameContext.m_curScore, num, m_gameContext.m_playerEnterGameLevel, m_gameContext.m_curPlayerLevel);
+		int p = (GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_SpringFestivalMakeMoney) as ILBSpringFestivalMakeMoneyOperationalActivityBase)._0024EKe();
+		Debug.Log("tianlunacai game best score: " + p);
+		m_controller.UpdateGameResultUI(m_gameContext.m_curScore, p, m_gameContext.m_playerEnterGameLevel, m_gameContext.m_curPlayerLevel);
 		PlayUIProcess(m_controller.CreateGameOverProcess());
 	}
 
@@ -290,55 +290,55 @@ public class TianLuNaCaiGameUITask : UITask
 		return m_gameContext.m_randomNumGenerator.GetRandomNumber(TianLuNaCaiGameContext.m_dropStartPos);
 	}
 
-	public void OnDropItemCollected(int _1)
+	public void OnDropItemCollected(int p1)
 	{
-		ConfigDataTianLuNaCaiDropInfo dropInfoDataById = TianLuNaCaiConfigDataLoaderAdapter.GetDropInfoDataById(_1);
-		AddScore(_1, dropInfoDataById.Score);
+		ConfigDataTianLuNaCaiDropInfo dropInfoDataById = TianLuNaCaiConfigDataLoaderAdapter.GetDropInfoDataById(p1);
+		AddScore(p1, dropInfoDataById.Score);
 		GainExp(dropInfoDataById.CollectedValue);
 	}
 
-	private void GainExp(int _1)
+	private void GainExp(int p1)
 	{
 		if (m_gameContext.m_curPlayerLevel.Value < TianLuNaCaiGameContext.m_maxLevel)
 		{
 			int value = m_gameContext.m_curPlayerLevel.Value;
-			m_gamePlayer._0024jAe(m_gameContext.m_curPlayerLevel.Value, m_gameContext.m_curPlayerExp.Value, _1, out var _2, out var _3);
-			m_gameContext.m_curPlayerExp.Value = _3;
-			if (_2 > m_gameContext.m_curPlayerLevel.Value)
+			m_gamePlayer._0024lBe(m_gameContext.m_curPlayerLevel.Value, m_gameContext.m_curPlayerExp.Value, p1, out var p2, out var p3);
+			m_gameContext.m_curPlayerExp.Value = p3;
+			if (p2 > m_gameContext.m_curPlayerLevel.Value)
 			{
-				m_gameContext.m_curPlayerLevel.Value = _2;
+				m_gameContext.m_curPlayerLevel.Value = p2;
 				UpdatePlayerLevelAndAttack(value, m_gameContext.m_curPlayerLevel.Value);
 			}
 		}
 	}
 
-	private void UpdatePlayerLevelAndAttack(int _1, int _1)
+	private void UpdatePlayerLevelAndAttack(int p1, int p2)
 	{
 		UpdatePlayerAttack();
-		m_controller.RefreshPlayerLevel(_1);
-		if (_1 - _1 >= s_levelThresholdPerLevelUp)
+		m_controller.RefreshPlayerLevel(p2);
+		if (p2 - p1 >= s_levelThresholdPerLevelUp)
 		{
 			Debug.LogError("You have cheated at number of level!");
 			ForceCloseGame();
 		}
 	}
 
-	private void PrintCoinStatisticInfo(Dictionary<int, int> _1)
+	private void PrintCoinStatisticInfo(Dictionary<int, int> p1)
 	{
-		foreach (KeyValuePair<int, int> item in _1)
+		foreach (KeyValuePair<int, int> item in p1)
 		{
 			Debug.Log("TianLuNaCaiGameLogic:: coinId: " + item.Key + " count: " + item.Value);
 		}
 	}
 
-	public TianLuNaCaiGameUITask(string _1)
+	public TianLuNaCaiGameUITask(string p1)
 		: base(typeof(TianLuNaCaiGameUITask).Name)
 	{
 	}
 
-	public static TianLuNaCaiGameUITask StartUITask(UIIntentReturnable _1)
+	public static TianLuNaCaiGameUITask StartUITask(UIIntentReturnable p1)
 	{
-		if (!(UIManager.Instance.StartUITask(_1, true) is TianLuNaCaiGameUITask result))
+		if (!(UIManager.Instance.StartUITask(p1, p2: true) is TianLuNaCaiGameUITask result))
 		{
 			Debug.LogError("Start MiniGameShiLiPoGameUITask Error!");
 			return null;
@@ -352,16 +352,16 @@ public class TianLuNaCaiGameUITask : UITask
 		base.OnTick();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_gameState = GameState.ReadyToStart;
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		m_gameState = GameState.ReadyToStart;
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -409,9 +409,9 @@ public class TianLuNaCaiGameUITask : UITask
 		PrintCoinStatisticInfo(m_gameContext.m_dropStatistics);
 		ValidateScoreCalculations();
 		TianLuNaCaiGameCompleteNetTask tianLuNaCaiGameCompleteNetTask = new TianLuNaCaiGameCompleteNetTask(m_gameContext.m_dropStatistics, m_gameContext.m_lossScore.Value, DateTime.Now.ToFileTime());
-		tianLuNaCaiGameCompleteNetTask.EventOnStop += (Task task) =>
+		tianLuNaCaiGameCompleteNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is TianLuNaCaiGameCompleteNetTask { IsNetworkError: false } tianLuNaCaiGameCompleteNetTask2)
+			if (p1 is TianLuNaCaiGameCompleteNetTask { IsNetworkError: false } tianLuNaCaiGameCompleteNetTask2)
 			{
 				Debug.Log("protocol has been received");
 				PrintCoinStatisticInfo(tianLuNaCaiGameCompleteNetTask2.m_dropCollectedStatistics);
@@ -455,13 +455,13 @@ public class TianLuNaCaiGameUITask : UITask
 		GameManager.Instance.PlayerContext.EventOnGameServerDisconnected -= OnNetDisconnect;
 	}
 
-	private void OnConfirmResultBtnClick(UIControllerBase _1)
+	private void OnConfirmResultBtnClick(UIControllerBase p1)
 	{
 		ShowRewardUITask.StartUITask(m_rewardList);
 		CloseGameUI();
 	}
 
-	private void OnCloseGameButtonClosed(UIControllerBase _1)
+	private void OnCloseGameButtonClosed(UIControllerBase p1)
 	{
 		m_gameState = GameState.Pause;
 		MessageBox.Show(StringTableId.StringTableId_SpringFestivalTip10, () =>
@@ -475,7 +475,7 @@ public class TianLuNaCaiGameUITask : UITask
 
 	private void ForceCloseGame()
 	{
-		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FalseData));
+		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_FalseData));
 		CloseGameUI();
 	}
 
@@ -491,7 +491,7 @@ public class TianLuNaCaiGameUITask : UITask
 	private void PlayPrepareCDTime()
 	{
 		AudioPlayUtility.PlayBackGroundMusic("BGM_None");
-		PlayUIProcess(m_controller.CreateRoundProcess(), _1: true, delegate
+		PlayUIProcess(m_controller.CreateRoundProcess(), p2: true, (UIProcess p1, bool p2) =>
 		{
 			StartGame();
 		});

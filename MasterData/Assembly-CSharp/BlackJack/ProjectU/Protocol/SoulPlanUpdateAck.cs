@@ -61,12 +61,12 @@ public sealed class SoulPlanUpdateAck : IMessage<SoulPlanUpdateAck>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public SoulPlanUpdateAck(SoulPlanUpdateAck _1)
+	public SoulPlanUpdateAck(SoulPlanUpdateAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		SoulPlanInfo_ = ((_1.SoulPlanInfo_ != null) ? _1.SoulPlanInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		SoulPlanInfo_ = ((p1.SoulPlanInfo_ != null) ? p1.SoulPlanInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class SoulPlanUpdateAck : IMessage<SoulPlanUpdateAck>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SoulPlanUpdateAck);
+		return Equals(p1 as SoulPlanUpdateAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SoulPlanUpdateAck _1)
+	public bool Equals(SoulPlanUpdateAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!object.Equals(SoulPlanInfo, _1.SoulPlanInfo))
+		if (!object.Equals(SoulPlanInfo, p1.SoulPlanInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class SoulPlanUpdateAck : IMessage<SoulPlanUpdateAck>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (SoulPlanInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(SoulPlanInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(SoulPlanInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,47 +167,47 @@ public sealed class SoulPlanUpdateAck : IMessage<SoulPlanUpdateAck>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SoulPlanUpdateAck _1)
+	public void MergeFrom(SoulPlanUpdateAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.SoulPlanInfo_ != null)
+		if (p1.SoulPlanInfo_ != null)
 		{
 			if (SoulPlanInfo_ == null)
 			{
 				SoulPlanInfo_ = new ProSoulPlanInfo();
 			}
-			SoulPlanInfo.MergeFrom(_1.SoulPlanInfo);
+			SoulPlanInfo.MergeFrom(p1.SoulPlanInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
 				if (SoulPlanInfo_ == null)
 				{
 					SoulPlanInfo_ = new ProSoulPlanInfo();
 				}
-				_1.ReadMessage(SoulPlanInfo_);
+				p1.ReadMessage(SoulPlanInfo_);
 				break;
 			}
 		}

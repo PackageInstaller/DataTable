@@ -36,31 +36,31 @@ public class CampDiaryMemoryItemUIController : UIControllerBase
 
 	public event Action<CampDiaryMemoryItemUIController> EventOnClickCb;
 
-	public void ShowView(ConfigDataOperationInCamp _1)
+	public void ShowView(ConfigDataOperationInCamp p1)
 	{
-		m_campConf = _1;
-		bool flag = m_playerContext.GamePlayer._0024ALD(_1.ID);
-		m_nameText.text = ConfigDataUtils._0024MGb(_1.Title2StrKey);
+		m_campConf = p1;
+		bool flag = m_playerContext.GamePlayer._0024CMD(p1.ID);
+		m_nameText.text = ConfigDataUtils._0024Shb(p1.Title2StrKey);
 		m_panelState.SetToUIStateExtra("Plot");
 		CommonUIStateController component = m_clickButton.GetComponent<CommonUIStateController>();
 		if (flag)
 		{
 			m_labelImage.SetToUIStateExtra("Chat");
 			component.SetToUIStateExtra("Replay2");
-			m_clickButton.SetActiveSafely(_1: true);
+			m_clickButton.SetActiveSafely(p2: true);
 			m_nameText.color = m_color1;
 			return;
 		}
-		m_clickButton.SetActiveSafely(_1: false);
+		m_clickButton.SetActiveSafely(p2: false);
 		m_nameText.text = "----------";
 		m_nameText.color = m_color2;
-		int _2 = 0;
-		bool flag2 = m_playerContext.GamePlayer._0024aPD(_1.DisappearCondition, out _2);
-		m_playerContext.GamePlayer._0024aPD(_1.AppearCondition, out _2);
+		int p2 = 0;
+		bool flag2 = m_playerContext.GamePlayer._0024cQD(p1.DisappearCondition, out p2);
+		m_playerContext.GamePlayer._0024cQD(p1.AppearCondition, out p2);
 		if (flag2)
 		{
 			m_labelImage.SetToUIStateExtra("MutuallyExclusive");
-			m_clickButton.SetActiveSafely(_1: true);
+			m_clickButton.SetActiveSafely(p2: true);
 			component.SetToUIStateExtra("Replay1");
 		}
 		else

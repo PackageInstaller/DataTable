@@ -15,7 +15,7 @@ public class SouShenMapActorChangeMaterialContainer : MonoBehaviour
 		foreach (BattleSceneActorChangeMaterial obj in array)
 		{
 			obj.Init(null);
-			obj.SetTransparentAlpha(1f, true);
+			obj.SetTransparentAlpha(1f, p2: true);
 		}
 		m_changeMaterials.AddRange(componentsInChildren);
 	}
@@ -29,11 +29,11 @@ public class SouShenMapActorChangeMaterialContainer : MonoBehaviour
 		m_changeMaterials.Clear();
 	}
 
-	public void SetActorAlpha(float _1)
+	public void SetActorAlpha(float p1)
 	{
 		foreach (BattleSceneActorChangeMaterial changeMaterial in m_changeMaterials)
 		{
-			changeMaterial.SetTransparentAlpha(_1);
+			changeMaterial.SetTransparentAlpha(p1);
 		}
 	}
 }

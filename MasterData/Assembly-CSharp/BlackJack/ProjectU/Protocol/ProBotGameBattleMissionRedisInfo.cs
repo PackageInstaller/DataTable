@@ -71,13 +71,13 @@ public sealed class ProBotGameBattleMissionRedisInfo : IMessage<ProBotGameBattle
 	}
 
 	[DebuggerNonUserCode]
-	public ProBotGameBattleMissionRedisInfo(ProBotGameBattleMissionRedisInfo _1)
+	public ProBotGameBattleMissionRedisInfo(ProBotGameBattleMissionRedisInfo p1)
 		: this()
 	{
-		UserIds_ = _1.UserIds_.Clone();
-		Id_ = _1.Id_;
-		IsComplete_ = _1.IsComplete_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserIds_ = p1.UserIds_.Clone();
+		Id_ = p1.Id_;
+		IsComplete_ = p1.IsComplete_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProBotGameBattleMissionRedisInfo : IMessage<ProBotGameBattle
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBotGameBattleMissionRedisInfo);
+		return Equals(p1 as ProBotGameBattleMissionRedisInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBotGameBattleMissionRedisInfo _1)
+	public bool Equals(ProBotGameBattleMissionRedisInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!UserIds_.Equals(_1.UserIds_))
+		if (!UserIds_.Equals(p1.UserIds_))
 		{
 			return false;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (IsComplete != _1.IsComplete)
+		if (IsComplete != p1.IsComplete)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProBotGameBattleMissionRedisInfo : IMessage<ProBotGameBattle
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		UserIds_.WriteTo(_1, _repeated_UserIds_codec);
+		UserIds_.WriteTo(p1, _repeated_UserIds_codec);
 		if (Id != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Id);
 		}
 		if (IsComplete)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsComplete);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsComplete);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProBotGameBattleMissionRedisInfo : IMessage<ProBotGameBattle
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBotGameBattleMissionRedisInfo _1)
+	public void MergeFrom(ProBotGameBattleMissionRedisInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			UserIds_.Add(_1.UserIds_);
-			if (_1.Id != 0)
+			UserIds_.Add(p1.UserIds_);
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.IsComplete)
+			if (p1.IsComplete)
 			{
-				IsComplete = _1.IsComplete;
+				IsComplete = p1.IsComplete;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserIds_.AddEntriesFrom(_1, _repeated_UserIds_codec);
+				UserIds_.AddEntriesFrom(p1, _repeated_UserIds_codec);
 				break;
 			case 16u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 24u:
-				IsComplete = _1.ReadBool();
+				IsComplete = p1.ReadBool();
 				break;
 			}
 		}

@@ -4853,4 +4853,56 @@ public static class ErrorCode
 	public const int ErrCodeTaiWuXiShuaiCricketSellListInvalid = 16190;
 
 	public const int ErrCodeTaiWuXiShuaiGetHandbookConditionNotSatisfied = 16191;
+
+	public const int ErrCodeMajorBattleFieldConfigInvalid = 16201;
+
+	public const int ErrCodeMajorBattleFieldEntryNotFound = 16202;
+
+	public const int ErrCodeMajorBattleFieldRunAlreadyExists = 16203;
+
+	public const int ErrCodeMajorBattleFieldRunNotFound = 16204;
+
+	public const int ErrCodeMajorBattleFieldRunFinished = 16205;
+
+	public const int ErrCodeMajorBattleFieldRosterInvalid = 16206;
+
+	public const int ErrCodeMajorBattleFieldTeamNotFound = 16207;
+
+	public const int ErrCodeMajorBattleFieldTeamDeployed = 16208;
+
+	public const int ErrCodeMajorBattleFieldTeamNotDeployed = 16209;
+
+	public const int ErrCodeMajorBattleFieldNoAction = 16210;
+
+	public const int ErrCodeMajorBattleFieldPathInvalid = 16211;
+
+	public const int ErrCodeMajorBattleFieldMoveLimit = 16212;
+
+	public const int ErrCodeMajorBattleFieldBattleRequired = 16213;
+
+	public const int ErrCodeMajorBattleFieldBattleNotRequired = 16214;
+
+	public const int ErrCodeMajorBattleFieldBattleInvalid = 16215;
+
+	public const int ErrCodeMajorBattleFieldDifficultyInvalid = 16216;
+
+	public const int ErrCodeMajorBattleFieldRewardLocked = 16217;
+
+	public const int ErrCodeMajorBattleFieldRewardClaimed = 16218;
+
+	public const int ErrCodeMajorBattleFieldStateInvalid = 16219;
+
+	public const int ErrCodeMajorBattleFieldValueOverflow = 16220;
+
+	public const int ErrCodeMajorBattleFieldEventConflict = 16221;
+
+	public const int ErrCodeMajorBattleFieldActivityClosed = 16222;
+
+	public const int ErrCodeMajorBattleFieldCharacterNotOwned = 16223;
+
+	public const int ErrCodeMajorBattleFieldSyncMismatch = 16224;
+
+	public const int ErrCodeMajorBattleFieldRewardInvalid = 16225;
+
+	public const int ErrCodeMajorBattleFieldTeamReturnedToday = 16226;
 }

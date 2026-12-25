@@ -6,14 +6,14 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class SelectWishJewelryDataSection : SelectWishJewelryDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		SelectWishJewelryDataSectionNtf selectWishJewelryDataSectionNtf = _1 as SelectWishJewelryDataSectionNtf;
-		_0024Kcb((ushort)selectWishJewelryDataSectionNtf.Version, (ushort)selectWishJewelryDataSectionNtf.Version);
+		SelectWishJewelryDataSectionNtf selectWishJewelryDataSectionNtf = p1 as SelectWishJewelryDataSectionNtf;
+		_0024PCb((ushort)selectWishJewelryDataSectionNtf.Version, (ushort)selectWishJewelryDataSectionNtf.Version);
 		foreach (ProWishJewelryPoolInfo poolInfo in selectWishJewelryDataSectionNtf.PoolInfos)
 		{
-			WishJewelryPoolInfo wishJewelryPoolInfo = PBTransformer._0024wDB(poolInfo);
+			WishJewelryPoolInfo wishJewelryPoolInfo = PBTransformer._0024DEB(poolInfo);
 			if (wishJewelryPoolInfo != null)
 			{
 				PoolInfos.set_Item(wishJewelryPoolInfo.Id, wishJewelryPoolInfo);

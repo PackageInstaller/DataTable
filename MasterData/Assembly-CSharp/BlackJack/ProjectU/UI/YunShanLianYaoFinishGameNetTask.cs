@@ -8,10 +8,10 @@ public class YunShanLianYaoFinishGameNetTask : YunShanNetTaskBase<YunShanLianYao
 
 	public int entryId { get; private set; }
 
-	public YunShanLianYaoFinishGameNetTask(int _1, YunShanRefineDemonSingleGameStatistic _1)
+	public YunShanLianYaoFinishGameNetTask(int p1, YunShanRefineDemonSingleGameStatistic p2)
 	{
-		entryId = _1;
-		m_gameStatistic = _1;
+		entryId = p1;
+		m_gameStatistic = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,9 +31,9 @@ public class YunShanLianYaoFinishGameNetTask : YunShanNetTaskBase<YunShanLianYao
 		m_playerContext.EventOnYunShanRefineDemonSingleFinish -= OnYunShanRefineDemonSingleFinishAck;
 	}
 
-	private void OnYunShanRefineDemonSingleFinishAck(int _1)
+	private void OnYunShanRefineDemonSingleFinishAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

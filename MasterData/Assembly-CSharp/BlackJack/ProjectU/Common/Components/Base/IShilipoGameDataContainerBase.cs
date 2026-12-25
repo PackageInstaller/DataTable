@@ -2,23 +2,23 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IShilipoGameDataContainerBase
 {
-	int _0024rGE();
+	int _0024HiE();
 
-	void _0024RGE(int _1);
+	void _0024iiE(int p1);
 
-	int _0024sGE();
+	int _0024IiE();
 
-	void _0024SGE(int _1);
+	void _0024jiE(int p1);
 
-	int _0024tGE();
+	int _0024JiE();
 
-	void _0024TGE(int _1);
+	void _0024kiE(int p1);
 
-	int _0024uGE();
+	int _0024KiE();
 
-	void _0024UGE(int _1);
+	void _0024liE(int p1);
 
-	int _0024vGE();
+	int _0024LiE();
 
-	void _0024VGE(int _1);
+	void _0024miE(int p1);
 }

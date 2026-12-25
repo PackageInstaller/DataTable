@@ -41,39 +41,39 @@ public class CatPickUpRewardItemUIController : UIControllerBase
 		m_flashTweenList = uIStateDescByName.TweenAnimationList;
 	}
 
-	public void UpdateItem(int _1, ItemInfo _1)
+	public void UpdateItem(int p1, ItemInfo p2)
 	{
 		m_button.OnClick.RemoveListener(OnButtonClick);
 		m_button.onClick.AddListener(OnButtonClick);
-		Index = _1;
-		ItemInfo = _1;
+		Index = p1;
+		ItemInfo = p2;
 		m_stateController.SetToUIStateExtra("Normal");
-		UIUtility.SetItemIcon(m_iconImage, _1.ItemId, _1.ItemType);
+		UIUtility.SetItemIcon(m_iconImage, p2.ItemId, p2.ItemType);
 	}
 
-	public void SetItemFlash(float _1 = 0.35f, Action<bool> _1 = null)
+	public void SetItemFlash(float p1 = 0.35f, Action<bool> p2 = null)
 	{
 		foreach (TweenMain flashTween in m_flashTweenList)
 		{
 			if (flashTween != null)
 			{
-				flashTween.duration = _1;
+				flashTween.duration = p1;
 			}
 		}
-		m_stateController.SetToUIStateExtra("Light", _1: false, _1: true, _1);
+		m_stateController.SetToUIStateExtra("Light", p2: false, p3: true, p2);
 	}
 
 	public void ShowEffect()
 	{
-		m_effectCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_effectCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 		{
-			m_effectCtrl.SetToUIStateExtra("Close", true);
+			m_effectCtrl.SetToUIStateExtra("Close", p2: true);
 		});
 	}
 
-	public void SetItemLight(bool _1, bool _1 = false)
+	public void SetItemLight(bool p1, bool p2 = false)
 	{
-		m_stateController.SetToUIStateExtra(_1 ? "SelectedAnime" : "Normal", _1);
+		m_stateController.SetToUIStateExtra(p1 ? "SelectedAnime" : "Normal", p2);
 	}
 
 	private void OnButtonClick()

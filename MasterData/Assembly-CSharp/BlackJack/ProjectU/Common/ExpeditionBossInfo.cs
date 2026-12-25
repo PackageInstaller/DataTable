@@ -7,13 +7,13 @@ namespace BlackJack.ProjectU.Common;
 public class ExpeditionBossInfo
 {
 	[CompilerGenerated]
-	private int _0024fiA;
+	private int _0024xiA;
 
 	[CompilerGenerated]
-	private int _0024FiA;
+	private int _0024XiA;
 
 	[CompilerGenerated]
-	private DateTime _0024giA;
+	private DateTime _0024yiA;
 
 	public List<string> FightMemebers = new List<string>();
 
@@ -26,12 +26,12 @@ public class ExpeditionBossInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fiA;
+			return _0024xiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fiA = value;
+			_0024xiA = value;
 		}
 	}
 
@@ -40,12 +40,12 @@ public class ExpeditionBossInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FiA;
+			return _0024XiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FiA = value;
+			_0024XiA = value;
 		}
 	}
 
@@ -54,12 +54,12 @@ public class ExpeditionBossInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024giA;
+			return _0024yiA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024giA = value;
+			_0024yiA = value;
 		}
 	}
 }

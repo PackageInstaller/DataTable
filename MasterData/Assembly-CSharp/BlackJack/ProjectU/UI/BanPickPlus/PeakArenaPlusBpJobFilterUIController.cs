@@ -33,7 +33,7 @@ public class PeakArenaPlusBpJobFilterUIController : UIControllerBase
 				continue;
 			}
 			CareerType careerType = (CareerType)Enum.Parse(typeof(CareerType), text + commonUIStateController.gameObject.name);
-			m_jobFilterRoot.SetActiveSafely(_1: true);
+			m_jobFilterRoot.SetActiveSafely(p2: true);
 			commonUIStateController.GetComponent<ButtonEx>().AddClickListener(() =>
 			{
 				OnJobFilterBtnClicked(careerType);
@@ -42,13 +42,13 @@ public class PeakArenaPlusBpJobFilterUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateFilters(bool _1, CareerType _1, HashSet<CareerType> _1)
+	public void UpdateFilters(bool p1, CareerType p2, HashSet<CareerType> p3)
 	{
-		m_currFilterToggleOn = _1;
-		m_currFilterCareer = _1;
+		m_currFilterToggleOn = p1;
+		m_currFilterCareer = p2;
 		foreach (KeyValuePair<CareerType, CommonUIStateController> jobFilter in m_jobFilters)
 		{
-			if (!_1.Contains(jobFilter.Key))
+			if (!p3.Contains(jobFilter.Key))
 			{
 				if ((bool)jobFilter.Value && jobFilter.Value.gameObject != null)
 				{
@@ -57,17 +57,17 @@ public class PeakArenaPlusBpJobFilterUIController : UIControllerBase
 			}
 			else if (!(jobFilter.Value == null) && !(jobFilter.Value.gameObject == null))
 			{
-				jobFilter.Value.SetToUIStateExtra((!_1 || jobFilter.Key == _1) ? "Normal" : "Gray");
+				jobFilter.Value.SetToUIStateExtra((!p1 || jobFilter.Key == p2) ? "Normal" : "Gray");
 			}
 		}
 	}
 
-	private void OnJobFilterBtnClicked(CareerType _1)
+	private void OnJobFilterBtnClicked(CareerType p1)
 	{
 		if (ActionOnJobFilter != null)
 		{
-			bool flag = m_currFilterCareer == _1 && m_currFilterToggleOn;
-			ActionOnJobFilter(!flag, _1);
+			bool flag = m_currFilterCareer == p1 && m_currFilterToggleOn;
+			ActionOnJobFilter(!flag, p1);
 		}
 	}
 }

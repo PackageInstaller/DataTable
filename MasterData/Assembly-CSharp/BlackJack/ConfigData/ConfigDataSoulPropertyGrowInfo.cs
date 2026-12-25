@@ -98,14 +98,14 @@ public sealed class ConfigDataSoulPropertyGrowInfo : IMessage<ConfigDataSoulProp
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSoulPropertyGrowInfo(ConfigDataSoulPropertyGrowInfo _1)
+	public ConfigDataSoulPropertyGrowInfo(ConfigDataSoulPropertyGrowInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupId_ = _1.GroupId_;
-		Level_ = _1.Level_;
-		GrowCoefficient_ = _1.GrowCoefficient_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupId_ = p1.GroupId_;
+		Level_ = p1.Level_;
+		GrowCoefficient_ = p1.GrowCoefficient_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,39 +115,39 @@ public sealed class ConfigDataSoulPropertyGrowInfo : IMessage<ConfigDataSoulProp
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSoulPropertyGrowInfo);
+		return Equals(p1 as ConfigDataSoulPropertyGrowInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSoulPropertyGrowInfo _1)
+	public bool Equals(ConfigDataSoulPropertyGrowInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (GrowCoefficient != _1.GrowCoefficient)
+		if (GrowCoefficient != p1.GrowCoefficient)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,31 +184,31 @@ public sealed class ConfigDataSoulPropertyGrowInfo : IMessage<ConfigDataSoulProp
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (GrowCoefficient != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(GrowCoefficient);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(GrowCoefficient);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -240,52 +240,52 @@ public sealed class ConfigDataSoulPropertyGrowInfo : IMessage<ConfigDataSoulProp
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSoulPropertyGrowInfo _1)
+	public void MergeFrom(ConfigDataSoulPropertyGrowInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.GroupId != 0)
+			if (p1.GroupId != 0)
 			{
-				GroupId = _1.GroupId;
+				GroupId = p1.GroupId;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.GrowCoefficient != 0)
+			if (p1.GrowCoefficient != 0)
 			{
-				GrowCoefficient = _1.GrowCoefficient;
+				GrowCoefficient = p1.GrowCoefficient;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
-				GrowCoefficient = _1.ReadInt32();
+				GrowCoefficient = p1.ReadInt32();
 				break;
 			}
 		}

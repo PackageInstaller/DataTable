@@ -29,9 +29,9 @@ public class GuildBattleFetterUIController : UIControllerBase
 		{
 			GuildFetterInfo = ConfigDataLoader.Instance.GetConfigDataGuildFetterInfo(m_fetterId);
 			ActiveFetterCount = 0;
-			m_fetterInfos.ForEach((ConfigDataGuildBattleFetterInfo configDataGuildBattleFetterInfo) =>
+			m_fetterInfos.ForEach((ConfigDataGuildBattleFetterInfo p1) =>
 			{
-				if (configDataGuildBattleFetterInfo.UnlockActorCount <= m_conditionActorCount)
+				if (p1.UnlockActorCount <= m_conditionActorCount)
 				{
 					ActiveFetterCount++;
 				}
@@ -85,33 +85,33 @@ public class GuildBattleFetterUIController : UIControllerBase
 
 		private event Action<FetterItemUIController, int, int> EventOnClick;
 
-		public void UpdateView(FetterItemInfo _1)
+		public void UpdateView(FetterItemInfo p1)
 		{
-			m_fetterItemInfo = _1;
+			m_fetterItemInfo = p1;
 			m_icon.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(m_fetterItemInfo.GuildFetterInfo.FetterIcon);
 			m_levelText.text = m_fetterItemInfo.m_conditionActorCount.ToString();
 			m_uiState.SetToUIStateExtra(m_isSelect ? "Select" : "Normal");
 			UpdateActorConditionInfo(m_itemText1, m_item1, 0);
 			UpdateActorConditionInfo(m_itemText2, m_item2, 1);
 			UpdateActorConditionInfo(m_itemText3, m_item3, 2);
-			SetSelectState(_1: false);
+			SetSelectState(p1: false);
 		}
 
-		private void UpdateActorConditionInfo(Text _1, CommonUIStateController _1, int _1)
+		private void UpdateActorConditionInfo(Text p1, CommonUIStateController p2, int p3)
 		{
-			if (m_fetterItemInfo.m_fetterInfos.Count <= _1 || m_fetterItemInfo.m_fetterInfos.get_Item(_1) == null)
+			if (m_fetterItemInfo.m_fetterInfos.Count <= p3 || m_fetterItemInfo.m_fetterInfos.get_Item(p3) == null)
 			{
-				_1.SetActiveSafely(_1: false);
+				p2.SetActiveSafely(p2: false);
 				return;
 			}
-			int unlockActorCount = m_fetterItemInfo.m_fetterInfos.get_Item(_1).UnlockActorCount;
-			_1.text = unlockActorCount.ToString();
-			_1.SetToUIStateExtra((m_fetterItemInfo.m_conditionActorCount >= unlockActorCount) ? "Light" : "Dark");
+			int unlockActorCount = m_fetterItemInfo.m_fetterInfos.get_Item(p3).UnlockActorCount;
+			p1.text = unlockActorCount.ToString();
+			p2.SetToUIStateExtra((m_fetterItemInfo.m_conditionActorCount >= unlockActorCount) ? "Light" : "Dark");
 		}
 
-		public void SetSelectState(bool _1)
+		public void SetSelectState(bool p1)
 		{
-			m_isSelect = _1;
+			m_isSelect = p1;
 			if (gameObject.activeInHierarchy)
 			{
 				m_uiState.SetToUIStateExtra(m_isSelect ? "Select" : "Normal");
@@ -126,14 +126,14 @@ public class GuildBattleFetterUIController : UIControllerBase
 			m_button.OnClick.AddListener(OnClick);
 		}
 
-		public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+		public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 		{
-			ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+			ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 		}
 
-		public void RegisterClickEvent(Action<FetterItemUIController, int, int> _1)
+		public void RegisterClickEvent(Action<FetterItemUIController, int, int> p1)
 		{
-			EventOnClick = _1;
+			EventOnClick = p1;
 		}
 
 		private void OnClick()
@@ -189,18 +189,18 @@ public class GuildBattleFetterUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_fetterItem);
 		GameObjectUtility.AddControllerToGameObject<FetterItemUIController>(m_fetterItem);
-		m_fetterItem.SetActiveSafely(_1: false);
+		m_fetterItem.SetActiveSafely(p2: false);
 		m_fetterEasyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_fetterEasyObjectPool.CreatePools();
-		SetButtonClickListener("m_fetterButton", delegate
+		SetButtonClickListener("m_fetterButton", (UIControllerBase p1) =>
 		{
 			Show();
 		});
-		SetButtonClickListener("m_closeArrow", delegate
+		SetButtonClickListener("m_closeArrow", (UIControllerBase p1) =>
 		{
 			Hide();
 		});
-		SetButtonClickListener("m_allFettersButton", delegate
+		SetButtonClickListener("m_allFettersButton", (UIControllerBase p1) =>
 		{
 			GuildFetterGroupUITask.StartUITask();
 		});
@@ -213,29 +213,29 @@ public class GuildBattleFetterUIController : UIControllerBase
 		m_fetterEasyObjectPool.EventOnPoolObjectCreated -= OnPoolObjectCreated;
 	}
 
-	public void Show(bool _1 = false)
+	public void Show(bool p1 = false)
 	{
-		m_root.SetToUIStateExtra("ShowContent", _1);
+		m_root.SetToUIStateExtra("ShowContent", p1);
 	}
 
-	public void Hide(bool _1 = false)
+	public void Hide(bool p1 = false)
 	{
-		m_root.SetToUIStateExtra("ShowButton", _1);
+		m_root.SetToUIStateExtra("ShowButton", p1);
 	}
 
-	public void UpdateFetterButtonUIState(bool _1)
+	public void UpdateFetterButtonUIState(bool p1)
 	{
-		m_fetterButtonUIState.SetToUIStateExtra(_1 ? "EnemyTeam" : "MyTeam");
+		m_fetterButtonUIState.SetToUIStateExtra(p1 ? "EnemyTeam" : "MyTeam");
 	}
 
-	public void UpdateTitleText(string _1)
+	public void UpdateTitleText(string p1)
 	{
-		m_titleText.text = _1;
+		m_titleText.text = p1;
 	}
 
-	public void UpdateView(List<int> _1)
+	public void UpdateView(List<int> p1)
 	{
-		CollectCurrentFetters(_1);
+		CollectCurrentFetters(p1);
 		m_tipsText.SetActiveSafely(m_guildFetterTypeList.Count == 0);
 		m_guildFetterTypeList.Sort((int key, int key2) =>
 		{
@@ -257,7 +257,7 @@ public class GuildBattleFetterUIController : UIControllerBase
 		m_fetterScrollRect.RefillCells();
 	}
 
-	private void CollectCurrentFetters(List<int> _1)
+	private void CollectCurrentFetters(List<int> p1)
 	{
 		foreach (KeyValuePair<int, FetterItemInfo> itemInfo in m_itemInfos)
 		{
@@ -265,7 +265,7 @@ public class GuildBattleFetterUIController : UIControllerBase
 		}
 		m_itemInfos.Clear();
 		m_guildFetterTypeList.Clear();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			ConfigDataGuildBattleActorFetterInfo configDataGuildBattleActorFetterInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleActorFetterInfo(item);
 			if (configDataGuildBattleActorFetterInfo == null)
@@ -302,18 +302,18 @@ public class GuildBattleFetterUIController : UIControllerBase
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		FetterItemUIController component = _1.gameObject.GetComponent<FetterItemUIController>();
+		FetterItemUIController component = p2.gameObject.GetComponent<FetterItemUIController>();
 		component.Init();
 		component.RegisterItemNeedFillEvent(OnItemNeedFill);
 		component.RegisterClickEvent(OnFetterItemClick);
 		m_itemCtrlList.Add(component);
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		FetterItemUIController fetterItemUIController = _1 as FetterItemUIController;
+		FetterItemUIController fetterItemUIController = p1 as FetterItemUIController;
 		if (!(fetterItemUIController == null))
 		{
 			int itemIndex = fetterItemUIController.ScrollItemCtrl.ItemIndex;
@@ -325,14 +325,14 @@ public class GuildBattleFetterUIController : UIControllerBase
 		}
 	}
 
-	private void OnFetterItemClick(FetterItemUIController _1, int _1, int _1)
+	private void OnFetterItemClick(FetterItemUIController p1, int p2, int p3)
 	{
-		Debug.LogError(_1);
+		Debug.LogError(p2);
 		m_itemCtrlList.ForEach((FetterItemUIController fetterItemUIController) =>
 		{
-			fetterItemUIController.SetSelectState(_1: false);
+			fetterItemUIController.SetSelectState(p1: false);
 		});
-		_1.SetSelectState(_1: true);
-		GuildFetterDetailUITask.StartUITask(_1, _1);
+		p1.SetSelectState(p1: true);
+		GuildFetterDetailUITask.StartUITask(p2, p3);
 	}
 }

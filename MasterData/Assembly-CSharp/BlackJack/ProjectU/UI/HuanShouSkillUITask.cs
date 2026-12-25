@@ -5,7 +5,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HuanShouSkillUITask(string _1) : SBSectSkillUITask(_1)
+public class HuanShouSkillUITask(string p1) : SBSectSkillUITask(p1)
 {
 	private static string ParamKey_IsTalent = "IsTalent";
 
@@ -38,13 +38,13 @@ public class HuanShouSkillUITask(string _1) : SBSectSkillUITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HuanShouSkillUITask StartUITask(UIIntent _1, int _1, SkillTypeEnum _1, bool _1 = false, int _1 = 0)
+	public static HuanShouSkillUITask StartUITask(UIIntent p1, int p2, SkillTypeEnum p3, bool p4 = false, int p5 = 0)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HuanShouSkillUITask).Name);
-		uIIntentReturnable.SetParam(SBSectSkillUITask.ParamKey_SkillId, _1);
-		uIIntentReturnable.SetParam(SBSectSkillUITask.ParamKey_SkillType, _1);
-		uIIntentReturnable.SetParam(SBSectSkillUITask.ParamKey_BuffId, _1);
-		uIIntentReturnable.SetParam(ParamKey_IsTalent, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(HuanShouSkillUITask).Name);
+		uIIntentReturnable.SetParam(SBSectSkillUITask.ParamKey_SkillId, p2);
+		uIIntentReturnable.SetParam(SBSectSkillUITask.ParamKey_SkillType, p3);
+		uIIntentReturnable.SetParam(SBSectSkillUITask.ParamKey_BuffId, p5);
+		uIIntentReturnable.SetParam(ParamKey_IsTalent, p4);
 		HuanShouSkillUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable) as HuanShouSkillUITask;
 		if (obj == null)
 		{
@@ -53,19 +53,19 @@ public class HuanShouSkillUITask(string _1) : SBSectSkillUITask(_1)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -97,10 +97,10 @@ public class HuanShouSkillUITask(string _1) : SBSectSkillUITask(_1)
 		m_mainCtrl.UpdateCostInfo(m_skillId, m_skillType, m_isTalent);
 	}
 
-	protected override void InitPipeLineCtx(UIIntent _1)
+	protected override void InitPipeLineCtx(UIIntent p1)
 	{
-		base.InitPipeLineCtx(_1);
-		if (_1 is UIIntentCustom uIIntentCustom)
+		base.InitPipeLineCtx(p1);
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_isTalent = uIIntentCustom.GetStructParam<bool>(ParamKey_IsTalent);
 		}

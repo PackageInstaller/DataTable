@@ -35,24 +35,24 @@ public class YunShanRepeatChallengeUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_levelItem.SetActiveSafely(_1: false);
+		m_levelItem.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<YunShanRepeatChallengeItemUIController>(m_levelItem);
 		m_levelItemPool.Setup(m_levelItem, m_scrollContent.gameObject);
 	}
 
-	private void OnBattleButtonClick(int _1)
+	private void OnBattleButtonClick(int p1)
 	{
 		if (EventOnBattleButtonClick != null)
 		{
-			EventOnBattleButtonClick(_1);
+			EventOnBattleButtonClick(p1);
 		}
 	}
 
-	private void OnSweepButtonClick(int _1)
+	private void OnSweepButtonClick(int p1)
 	{
 		if (EventOnSweepButtonClick != null)
 		{
-			EventOnSweepButtonClick(_1);
+			EventOnSweepButtonClick(p1);
 		}
 	}
 
@@ -60,20 +60,20 @@ public class YunShanRepeatChallengeUIController : UIControllerBase
 	{
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(List<int> _1)
+	public void UpdatePanel(List<int> p1)
 	{
-		m_levelIdList = _1;
+		m_levelIdList = p1;
 		m_levelItemPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			bool _2 = false;
-			YunShanRepeatChallengeItemUIController yunShanRepeatChallengeItemUIController = m_levelItemPool.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			YunShanRepeatChallengeItemUIController yunShanRepeatChallengeItemUIController = m_levelItemPool.Allocate(out p2);
+			if (p2)
 			{
 				yunShanRepeatChallengeItemUIController.Init();
 				yunShanRepeatChallengeItemUIController.EventOnBattleButtonClick += OnBattleButtonClick;

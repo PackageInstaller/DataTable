@@ -22,30 +22,30 @@ public abstract class CutSceneState : ProcessHandlerState
 		m_listener.RegisterListener<List<ActionProcess>>(EBattleEventID.ActorAction, OnActorAction);
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
-		base.OnTick(_1);
+		base.OnTick(p1);
 		if (m_battleInstance != null && isLoadingOrUnloading)
 		{
-			m_battleInstance._0024FCd(0u);
+			m_battleInstance._0024HDd(0u);
 		}
 	}
 
-	private void OnActorAction(List<ActionProcess> _1)
+	private void OnActorAction(List<ActionProcess> p1)
 	{
-		HandleProcessList(_1);
+		HandleProcessList(p1);
 	}
 
 	protected override void RegisterListener()
 	{
 		base.RegisterListener();
-		Singleton<EventManager>.Instance._0024qNb(EventID.Battle_SkipCutScene, OnSkipCutScene);
+		Singleton<EventManager>.Instance._0024wob(EventID.Battle_SkipCutScene, OnSkipCutScene);
 	}
 
 	protected override void UnregisterListener()
 	{
 		base.UnregisterListener();
-		Singleton<EventManager>.Instance._0024SNb(EventID.Battle_SkipCutScene, OnSkipCutScene);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Battle_SkipCutScene, OnSkipCutScene);
 	}
 
 	private void OnSkipCutScene()
@@ -62,20 +62,20 @@ public abstract class CutSceneState : ProcessHandlerState
 		TryClearClip();
 		Pause(EPauseId.Main);
 		m_isSkipped = true;
-		AudioPlayUtility.SetMuteState(false, false, false, false);
+		AudioPlayUtility.SetMuteState(p1: false, p2: false, p3: false, p4: false);
 		if (isSkipNeedLoading)
 		{
-			Action action = () =>
+			Action p = () =>
 			{
 				MonoSingleton<TimelineManager>.Instance.StopTimeline();
 				MonoSingleton<DramaManager>.Instance.StopAllTimeline();
-				battleCutScene._0024Wcd();
+				battleCutScene._0024Ydd();
 			};
-			LoadingUITask.StartLoadingUITask(LoadingType.Black, action);
+			LoadingUITask.StartLoadingUITask(LoadingType.Black, p);
 		}
 		else
 		{
-			battleCutScene._0024Wcd();
+			battleCutScene._0024Ydd();
 		}
 	}
 }

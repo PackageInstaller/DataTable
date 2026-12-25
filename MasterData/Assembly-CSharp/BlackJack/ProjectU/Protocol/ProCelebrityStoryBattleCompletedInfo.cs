@@ -122,16 +122,16 @@ public sealed class ProCelebrityStoryBattleCompletedInfo : IMessage<ProCelebrity
 	}
 
 	[DebuggerNonUserCode]
-	public ProCelebrityStoryBattleCompletedInfo(ProCelebrityStoryBattleCompletedInfo _1)
+	public ProCelebrityStoryBattleCompletedInfo(ProCelebrityStoryBattleCompletedInfo p1)
 		: this()
 	{
-		CelebrityProps_ = _1.CelebrityProps_.Clone();
-		EntryId_ = _1.EntryId_;
-		SubRank_ = _1.SubRank_;
-		BackgroupPic_ = _1.BackgroupPic_;
-		CurAge_ = _1.CurAge_;
-		SpineId_ = _1.SpineId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CelebrityProps_ = p1.CelebrityProps_.Clone();
+		EntryId_ = p1.EntryId_;
+		SubRank_ = p1.SubRank_;
+		BackgroupPic_ = p1.BackgroupPic_;
+		CurAge_ = p1.CurAge_;
+		SpineId_ = p1.SpineId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ProCelebrityStoryBattleCompletedInfo : IMessage<ProCelebrity
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCelebrityStoryBattleCompletedInfo);
+		return Equals(p1 as ProCelebrityStoryBattleCompletedInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCelebrityStoryBattleCompletedInfo _1)
+	public bool Equals(ProCelebrityStoryBattleCompletedInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!CelebrityProps.Equals(_1.CelebrityProps))
+		if (!CelebrityProps.Equals(p1.CelebrityProps))
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (SubRank != _1.SubRank)
+		if (SubRank != p1.SubRank)
 		{
 			return false;
 		}
-		if (BackgroupPic != _1.BackgroupPic)
+		if (BackgroupPic != p1.BackgroupPic)
 		{
 			return false;
 		}
-		if (CurAge != _1.CurAge)
+		if (CurAge != p1.CurAge)
 		{
 			return false;
 		}
-		if (SpineId != _1.SpineId)
+		if (SpineId != p1.SpineId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ProCelebrityStoryBattleCompletedInfo : IMessage<ProCelebrity
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		CelebrityProps_.WriteTo(_1, _map_CelebrityProps_codec);
+		CelebrityProps_.WriteTo(p1, _map_CelebrityProps_codec);
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EntryId);
 		}
 		if (SubRank != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SubRank);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SubRank);
 		}
 		if (BackgroupPic != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BackgroupPic);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BackgroupPic);
 		}
 		if (CurAge != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CurAge);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CurAge);
 		}
 		if (SpineId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SpineId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SpineId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,63 +290,63 @@ public sealed class ProCelebrityStoryBattleCompletedInfo : IMessage<ProCelebrity
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCelebrityStoryBattleCompletedInfo _1)
+	public void MergeFrom(ProCelebrityStoryBattleCompletedInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			CelebrityProps_.Add(_1.CelebrityProps_);
-			if (_1.EntryId != 0)
+			CelebrityProps_.Add(p1.CelebrityProps_);
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			if (_1.SubRank != 0)
+			if (p1.SubRank != 0)
 			{
-				SubRank = _1.SubRank;
+				SubRank = p1.SubRank;
 			}
-			if (_1.BackgroupPic != 0)
+			if (p1.BackgroupPic != 0)
 			{
-				BackgroupPic = _1.BackgroupPic;
+				BackgroupPic = p1.BackgroupPic;
 			}
-			if (_1.CurAge != 0)
+			if (p1.CurAge != 0)
 			{
-				CurAge = _1.CurAge;
+				CurAge = p1.CurAge;
 			}
-			if (_1.SpineId != 0)
+			if (p1.SpineId != 0)
 			{
-				SpineId = _1.SpineId;
+				SpineId = p1.SpineId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				CelebrityProps_.AddEntriesFrom(_1, _map_CelebrityProps_codec);
+				CelebrityProps_.AddEntriesFrom(p1, _map_CelebrityProps_codec);
 				break;
 			case 16u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 24u:
-				SubRank = _1.ReadInt32();
+				SubRank = p1.ReadInt32();
 				break;
 			case 32u:
-				BackgroupPic = _1.ReadInt32();
+				BackgroupPic = p1.ReadInt32();
 				break;
 			case 40u:
-				CurAge = _1.ReadInt32();
+				CurAge = p1.ReadInt32();
 				break;
 			case 48u:
-				SpineId = _1.ReadInt32();
+				SpineId = p1.ReadInt32();
 				break;
 			}
 		}

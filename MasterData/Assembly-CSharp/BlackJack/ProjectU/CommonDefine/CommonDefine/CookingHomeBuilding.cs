@@ -18,8 +18,8 @@ public sealed class CookingHomeBuilding : HomeBuilding, ICookingHomeBuilding, IH
 
 	public DateTime LastGameCookingTime { get; private set; }
 
-	public CookingHomeBuilding(int _1, int _1, DateTime _1)
-		: base(_1, _1, _1)
+	public CookingHomeBuilding(int p1, int p2, DateTime p3)
+		: base(p1, p2, p3)
 	{
 		FoodInfos = new List<FoodInfo>();
 		UnlockFoodIds = new List<int>();
@@ -34,36 +34,36 @@ public sealed class CookingHomeBuilding : HomeBuilding, ICookingHomeBuilding, IH
 		UnlockSeasoningTypes = new List<HomeCookingSeasoningType>();
 	}
 
-	public bool IsFoodUnlock(int _1)
+	public bool IsFoodUnlock(int p1)
 	{
-		return UnlockFoodIds.Contains(_1);
+		return UnlockFoodIds.Contains(p1);
 	}
 
-	public bool IsDeliciousFoodUnlock(int _1)
+	public bool IsDeliciousFoodUnlock(int p1)
 	{
-		if (!IsDeliciousFood(_1))
+		if (!IsDeliciousFood(p1))
 		{
 			return false;
 		}
-		int baseFoodId = GetBaseFoodId(_1);
+		int baseFoodId = GetBaseFoodId(p1);
 		return IsPreciousUnlockedDelicious(baseFoodId);
 	}
 
-	public bool CanAutoCookFood(int _1)
+	public bool CanAutoCookFood(int p1)
 	{
-		FoodInfo foodInfo = FoodInfos.Find((FoodInfo foodInfo2) => foodInfo2.Id == _1);
+		FoodInfo foodInfo = FoodInfos.Find((FoodInfo foodInfo2) => foodInfo2.Id == p1);
 		Debug.Assert(foodInfo != null);
-		int knackCount = ConfigDataLoader.Instance.GetConfigDataFoodInfo(_1).KnackCount;
+		int knackCount = ConfigDataLoader.Instance.GetConfigDataFoodInfo(p1).KnackCount;
 		return foodInfo.KnackCount >= knackCount;
 	}
 
-	public bool CanAutoCookDeliciousFood(int _1)
+	public bool CanAutoCookDeliciousFood(int p1)
 	{
-		if (!IsDeliciousFoodUnlock(_1))
+		if (!IsDeliciousFoodUnlock(p1))
 		{
 			return false;
 		}
-		int baseFoodId = GetBaseFoodId(_1);
+		int baseFoodId = GetBaseFoodId(p1);
 		FoodInfo foodInfo = GetFoodInfo(baseFoodId);
 		if (foodInfo.KnackCount < foodInfo.Conf.KnackCount)
 		{
@@ -72,9 +72,9 @@ public sealed class CookingHomeBuilding : HomeBuilding, ICookingHomeBuilding, IH
 		return true;
 	}
 
-	public int GetFoodKnackCount(int _1)
+	public int GetFoodKnackCount(int p1)
 	{
-		FoodInfo foodInfo = FoodInfos.Find((FoodInfo foodInfo2) => foodInfo2.Id == _1);
+		FoodInfo foodInfo = FoodInfos.Find((FoodInfo foodInfo2) => foodInfo2.Id == p1);
 		Debug.Assert(foodInfo != null);
 		return foodInfo.KnackCount;
 	}
@@ -84,13 +84,13 @@ public sealed class CookingHomeBuilding : HomeBuilding, ICookingHomeBuilding, IH
 		return UnlockFoodIds;
 	}
 
-	public int GetEnergyByChangeKnackVal(int _1, int _1)
+	public int GetEnergyByChangeKnackVal(int p1, int p2)
 	{
-		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(_1);
+		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(p1);
 		int result = 0;
 		foreach (Count2EnergyVal item in configDataFoodInfo.FoodQuality)
 		{
-			if (item.Count <= _1 && result <= item.Count)
+			if (item.Count <= p2 && result <= item.Count)
 			{
 				result = item.Count;
 			}
@@ -98,9 +98,9 @@ public sealed class CookingHomeBuilding : HomeBuilding, ICookingHomeBuilding, IH
 		return configDataFoodInfo.FoodQuality.Find((Count2EnergyVal count2EnergyVal) => count2EnergyVal.Count == result).EnergyVal;
 	}
 
-	public void AddUnlockSeasoning(HomeCookingSeasoningType _1)
+	public void AddUnlockSeasoning(HomeCookingSeasoningType p1)
 	{
-		UnlockSeasoningTypes.Add(_1);
+		UnlockSeasoningTypes.Add(p1);
 		SetDirty();
 	}
 
@@ -109,57 +109,57 @@ public sealed class CookingHomeBuilding : HomeBuilding, ICookingHomeBuilding, IH
 		return UnlockSeasoningTypes;
 	}
 
-	public bool IsSeasoningsUnlocked(List<HomeCookingSeasoningType> _1)
+	public bool IsSeasoningsUnlocked(List<HomeCookingSeasoningType> p1)
 	{
-		return _1.Intersect(UnlockSeasoningTypes).Count() == _1.Count;
+		return p1.Intersect(UnlockSeasoningTypes).Count() == p1.Count;
 	}
 
-	public void AddUnlockFood(int _1)
+	public void AddUnlockFood(int p1)
 	{
-		UnlockFoodIds.Add(_1);
+		UnlockFoodIds.Add(p1);
 		FoodInfos.Add(new FoodInfo
 		{
-			Id = _1
+			Id = p1
 		});
 		SetDirty();
 	}
 
-	public int GetResultFoodIdByMaterialFoodIdAndSeasonings(int _1, List<HomeCookingSeasoningType> _1 = null)
+	public int GetResultFoodIdByMaterialFoodIdAndSeasonings(int p1, List<HomeCookingSeasoningType> p2 = null)
 	{
-		if (IsDeliciousFood(_1))
+		if (IsDeliciousFood(p1))
 		{
-			return _1;
+			return p1;
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
-			return _1;
+			return p1;
 		}
-		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(_1);
+		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(p1);
 		Debug.Assert(configDataFoodInfo != null);
 		int deliciousFoodId = configDataFoodInfo.DeliciousFoodId;
-		if (!configDataFoodInfo.NeedSeasoningSequqnce.SequenceEqual(_1))
+		if (!configDataFoodInfo.NeedSeasoningSequqnce.SequenceEqual(p2))
 		{
-			return _1;
+			return p1;
 		}
 		return deliciousFoodId;
 	}
 
-	public bool IsPreciousUnlockedDelicious(int _1)
+	public bool IsPreciousUnlockedDelicious(int p1)
 	{
-		if (IsDeliciousFood(_1))
+		if (IsDeliciousFood(p1))
 		{
 			return true;
 		}
-		FoodInfo foodInfo = FoodInfos.Find((FoodInfo foodInfo2) => foodInfo2.Id == _1);
+		FoodInfo foodInfo = FoodInfos.Find((FoodInfo foodInfo2) => foodInfo2.Id == p1);
 		Debug.Assert(foodInfo != null);
 		return foodInfo.IsPreviousUnlockedDelicious;
 	}
 
-	public void SetUnlockedDeliciousStatus(int _1, bool _1)
+	public void SetUnlockedDeliciousStatus(int p1, bool p2)
 	{
-		FoodInfo foodInfo = FoodInfos.Find((FoodInfo foodInfo2) => foodInfo2.Id == _1);
+		FoodInfo foodInfo = FoodInfos.Find((FoodInfo foodInfo2) => foodInfo2.Id == p1);
 		Debug.Assert(foodInfo != null);
-		foodInfo.IsPreviousUnlockedDelicious = _1;
+		foodInfo.IsPreviousUnlockedDelicious = p2;
 		SetDirty();
 	}
 
@@ -168,9 +168,9 @@ public sealed class CookingHomeBuilding : HomeBuilding, ICookingHomeBuilding, IH
 		return DailyCookingDeliciousCount;
 	}
 
-	public bool CanCookDeliciousFood(int _1 = 1)
+	public bool CanCookDeliciousFood(int p1 = 1)
 	{
-		return GetCookDeliciousFoodCountDailyLimit() >= DailyCookingDeliciousCount + _1;
+		return GetCookDeliciousFoodCountDailyLimit() >= DailyCookingDeliciousCount + p1;
 	}
 
 	public int GetCookDeliciousFoodCountDailyLimit()
@@ -178,9 +178,9 @@ public sealed class CookingHomeBuilding : HomeBuilding, ICookingHomeBuilding, IH
 		return ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_HomeCookingDelicousDailyLimit);
 	}
 
-	public IEnumerable<HomeCookingSeasoningType> GetCorrectSelectSeasonings(int _1)
+	public IEnumerable<HomeCookingSeasoningType> GetCorrectSelectSeasonings(int p1)
 	{
-		FoodInfo foodInfo = FoodInfos.Find((FoodInfo foodInfo2) => foodInfo2.Id == _1);
+		FoodInfo foodInfo = FoodInfos.Find((FoodInfo foodInfo2) => foodInfo2.Id == p1);
 		if (foodInfo != null)
 		{
 			return foodInfo.CorrectSelectSeasonings;
@@ -188,25 +188,25 @@ public sealed class CookingHomeBuilding : HomeBuilding, ICookingHomeBuilding, IH
 		return Enumerable.Empty<HomeCookingSeasoningType>();
 	}
 
-	public bool IsFoodSeasoningsAllCorrectSelect(int _1)
+	public bool IsFoodSeasoningsAllCorrectSelect(int p1)
 	{
-		return FoodInfos.Find((FoodInfo foodInfo) => foodInfo.Id == _1)?.IsFoodSeasoningsAllCorrectSelect() ?? false;
+		return FoodInfos.Find((FoodInfo foodInfo) => foodInfo.Id == p1)?.IsFoodSeasoningsAllCorrectSelect() ?? false;
 	}
 
-	public void InitSelfData(IEnumerable<FoodInfo> _1, IEnumerable<int> _1, IEnumerable<HomeCookingSeasoningType> _1, int _1, DateTime _1)
+	public void InitSelfData(IEnumerable<FoodInfo> p1, IEnumerable<int> p2, IEnumerable<HomeCookingSeasoningType> p3, int p4, DateTime p5)
 	{
-		FoodInfos.AddRange(_1);
-		UnlockFoodIds.AddRange(_1);
-		UnlockSeasoningTypes.AddRange(_1);
-		DailyCookingDeliciousCount = _1;
-		LastGameCookingTime = _1;
+		FoodInfos.AddRange(p1);
+		UnlockFoodIds.AddRange(p2);
+		UnlockSeasoningTypes.AddRange(p3);
+		DailyCookingDeliciousCount = p4;
+		LastGameCookingTime = p5;
 	}
 
-	public void AddFoodKnack(int _1, int _1)
+	public void AddFoodKnack(int p1, int p2)
 	{
-		FoodInfo foodInfo = FoodInfos.Find((FoodInfo foodInfo2) => foodInfo2.Id == _1);
+		FoodInfo foodInfo = FoodInfos.Find((FoodInfo foodInfo2) => foodInfo2.Id == p1);
 		Debug.Assert(foodInfo != null);
-		foodInfo.KnackCount += _1;
+		foodInfo.KnackCount += p2;
 		SetDirty();
 	}
 
@@ -216,33 +216,33 @@ public sealed class CookingHomeBuilding : HomeBuilding, ICookingHomeBuilding, IH
 		SetDirty();
 	}
 
-	public void SetDailyCookingDeliciousCount(int _1)
+	public void SetDailyCookingDeliciousCount(int p1)
 	{
-		DailyCookingDeliciousCount = _1;
+		DailyCookingDeliciousCount = p1;
 		SetDirty();
 	}
 
-	public void TryUpdateCorrectSelectSeasonings(int _1, IList<HomeCookingSeasoningType> _1)
+	public void TryUpdateCorrectSelectSeasonings(int p1, IList<HomeCookingSeasoningType> p2)
 	{
-		FoodInfo foodInfo = FoodInfos.Find((FoodInfo foodInfo2) => foodInfo2.Id == _1);
-		if (foodInfo != null && foodInfo.TryUpdateCorrectSelectSeasonings(_1))
+		FoodInfo foodInfo = FoodInfos.Find((FoodInfo foodInfo2) => foodInfo2.Id == p1);
+		if (foodInfo != null && foodInfo.TryUpdateCorrectSelectSeasonings(p2))
 		{
 			SetDirty();
 		}
 	}
 
-	public void SetLastGameCookingCompletedTime(DateTime _1)
+	public void SetLastGameCookingCompletedTime(DateTime p1)
 	{
-		if (!(_1 == LastGameCookingTime))
+		if (!(p1 == LastGameCookingTime))
 		{
-			LastGameCookingTime = _1;
+			LastGameCookingTime = p1;
 			SetDirty();
 		}
 	}
 
-	public bool IsDeliciousFood(int _1)
+	public bool IsDeliciousFood(int p1)
 	{
-		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(_1);
+		ConfigDataFoodInfo configDataFoodInfo = ConfigDataLoader.Instance.GetConfigDataFoodInfo(p1);
 		if (configDataFoodInfo == null)
 		{
 			return false;
@@ -250,27 +250,27 @@ public sealed class CookingHomeBuilding : HomeBuilding, ICookingHomeBuilding, IH
 		return configDataFoodInfo.DeliciousFoodId == 0;
 	}
 
-	public FoodInfo GetFoodInfo(int _1)
+	public FoodInfo GetFoodInfo(int p1)
 	{
-		return FoodInfos.Find((FoodInfo foodInfo) => foodInfo.Id == _1);
+		return FoodInfos.Find((FoodInfo foodInfo) => foodInfo.Id == p1);
 	}
 
-	public int GetBaseFoodId(int _1)
+	public int GetBaseFoodId(int p1)
 	{
-		if (IsDeliciousFood(_1))
+		if (IsDeliciousFood(p1))
 		{
-			return ConfigDataLoader.Instance.GetConfigDataFoodInfo(_1).BaseFoodId;
+			return ConfigDataLoader.Instance.GetConfigDataFoodInfo(p1).BaseFoodId;
 		}
-		return _1;
+		return p1;
 	}
 
-	public override void InitFromConfig(HomeBuildingType _1, params object[] _1)
+	public override void InitFromConfig(HomeBuildingType p1, params object[] p2)
 	{
-		base.InitFromConfig(_1);
+		base.InitFromConfig(p1);
 		ConfigDataHomeBuildingLevelInfo configDataHomeBuildingLevelInfo = GetConfig().BuildingLevelInfos.Find((ConfigDataHomeBuildingLevelInfo configDataHomeBuildingLevelInfo2) => configDataHomeBuildingLevelInfo2.Level == Level);
 		if (configDataHomeBuildingLevelInfo == null)
 		{
-			DebugUtility._0024rdb("Cooking building init from config failed, config not found");
+			DebugUtility._0024WDb("Cooking building init from config failed, config not found");
 			Debug.Assert(configDataHomeBuildingLevelInfo != null);
 			return;
 		}
@@ -280,7 +280,7 @@ public sealed class CookingHomeBuilding : HomeBuilding, ICookingHomeBuilding, IH
 			{
 				if (!Enum.IsDefined(typeof(HomeCookingSeasoningType), function.P1))
 				{
-					DebugUtility._0024rdb("Cooking building init from config failed, config error, HomeCookingSeasoningType not defined, HomeCookingSeasoningType = " + function.P1);
+					DebugUtility._0024WDb("Cooking building init from config failed, config error, HomeCookingSeasoningType not defined, HomeCookingSeasoningType = " + function.P1);
 				}
 				else
 				{

@@ -51,17 +51,17 @@ public class HotSpringSpectrumUIController : UIControllerBase
 	[AutoBind("./DetailGroup/TitleGroup/Text", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_titleText;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(List<ShowRewardListInfo> _1)
+	public void UpdatePanel(List<ShowRewardListInfo> p1)
 	{
-		m_confs = _1;
-		m_maxPage = _1.Count / 5 - 1;
+		m_confs = p1;
+		m_maxPage = p1.Count / 5 - 1;
 		ILBSpringFestivalOperationalBase festivalInfo = FestivalUtility.GetFestivalInfo();
-		m_page = (festivalInfo._0024sje() - 1) / 5;
+		m_page = (festivalInfo._0024hKe() - 1) / 5;
 		ShowList();
 		ShowTitle();
 	}
@@ -70,7 +70,7 @@ public class HotSpringSpectrumUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_items.Setup(m_levelItem.gameObject, m_detailGroup);
-		m_levelItem.SetActiveSafely(_1: false);
+		m_levelItem.SetActiveSafely(p2: false);
 		m_pageButton1.onClick.AddListener(OnPreCb);
 		m_pageButton2.onClick.AddListener(OnNextCb);
 	}
@@ -80,12 +80,12 @@ public class HotSpringSpectrumUIController : UIControllerBase
 		m_items.Deactive();
 		for (int i = 0; i < 5; i++)
 		{
-			bool  = false;
-			int num = 5 * m_page + i;
-			ShowRewardListInfo valueSafely = m_confs.GetValueSafely(num);
-			HotSpringSpectrumItemUICtrl hotSpringSpectrumItemUICtrl = m_items.Allocate(out );
+			bool p = false;
+			int p2 = 5 * m_page + i;
+			ShowRewardListInfo valueSafely = m_confs.GetValueSafely(p2);
+			HotSpringSpectrumItemUICtrl hotSpringSpectrumItemUICtrl = m_items.Allocate(out p);
 			hotSpringSpectrumItemUICtrl.ShowItem(valueSafely);
-			if ()
+			if (p)
 			{
 				hotSpringSpectrumItemUICtrl.EventOnClick = OnItemClick;
 			}
@@ -97,15 +97,15 @@ public class HotSpringSpectrumUIController : UIControllerBase
 	private void ShowTitle()
 	{
 		ShowRewardListInfo valueSafely = m_confs.GetValueSafely(5 * m_page);
-		ConfigDataFestiveValueInfo config = ConfigDataFestiveValueInfo.GetConfig(FestivalUtility.GetFestivalInfo()._0024rje(), valueSafely.m_level);
+		ConfigDataFestiveValueInfo config = ConfigDataFestiveValueInfo.GetConfig(FestivalUtility.GetFestivalInfo()._0024gKe(), valueSafely.m_level);
 		m_titleText.text = config.PageTitle;
 	}
 
-	protected void OnItemClick(HotSpringSpectrumItemUICtrl _1)
+	protected void OnItemClick(HotSpringSpectrumItemUICtrl p1)
 	{
 		if (EventOnItemClick != null)
 		{
-			EventOnItemClick(_1);
+			EventOnItemClick(p1);
 		}
 	}
 

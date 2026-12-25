@@ -13,11 +13,11 @@ public class AbyssChallengeCompletedInfoQueryNetTask : ProjectUNetWorkTansaction
 
 	public AbysslChallengeLevelCompletedInfo CompletedInfo { get; private set; }
 
-	public AbyssChallengeCompletedInfoQueryNetTask(string _1, int _1, bool _1)
+	public AbyssChallengeCompletedInfoQueryNetTask(string p1, int p2, bool p3)
 	{
-		m_userId = _1;
-		m_levelId = _1;
-		m_isOldRank = _1;
+		m_userId = p1;
+		m_levelId = p2;
+		m_isOldRank = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -48,10 +48,10 @@ public class AbyssChallengeCompletedInfoQueryNetTask : ProjectUNetWorkTansaction
 		return result;
 	}
 
-	private void OnAbysslChallengeQueryTopDamageCompletedInfoAck(int _1, AbysslChallengeLevelCompletedInfo _1)
+	private void OnAbysslChallengeQueryTopDamageCompletedInfoAck(int p1, AbysslChallengeLevelCompletedInfo p2)
 	{
-		m_result = _1;
-		CompletedInfo = _1;
+		m_result = p1;
+		CompletedInfo = p2;
 		OnTransactionComplete();
 	}
 }

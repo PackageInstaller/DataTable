@@ -88,14 +88,14 @@ public sealed class ProCliqueChallengeEventInfo : IMessage<ProCliqueChallengeEve
 	}
 
 	[DebuggerNonUserCode]
-	public ProCliqueChallengeEventInfo(ProCliqueChallengeEventInfo _1)
+	public ProCliqueChallengeEventInfo(ProCliqueChallengeEventInfo p1)
 		: this()
 	{
-		CliqueType_ = _1.CliqueType_;
-		LevelId_ = _1.LevelId_;
-		CharIds_ = _1.CharIds_.Clone();
-		IsComplete_ = _1.IsComplete_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CliqueType_ = p1.CliqueType_;
+		LevelId_ = p1.LevelId_;
+		CharIds_ = p1.CharIds_.Clone();
+		IsComplete_ = p1.IsComplete_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProCliqueChallengeEventInfo : IMessage<ProCliqueChallengeEve
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCliqueChallengeEventInfo);
+		return Equals(p1 as ProCliqueChallengeEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCliqueChallengeEventInfo _1)
+	public bool Equals(ProCliqueChallengeEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CliqueType != _1.CliqueType)
+		if (CliqueType != p1.CliqueType)
 		{
 			return false;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (!CharIds_.Equals(_1.CharIds_))
+		if (!CharIds_.Equals(p1.CharIds_))
 		{
 			return false;
 		}
-		if (IsComplete != _1.IsComplete)
+		if (IsComplete != p1.IsComplete)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProCliqueChallengeEventInfo : IMessage<ProCliqueChallengeEve
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CliqueType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CliqueType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CliqueType);
 		}
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LevelId);
 		}
-		CharIds_.WriteTo(_1, _repeated_CharIds_codec);
+		CharIds_.WriteTo(p1, _repeated_CharIds_codec);
 		if (IsComplete)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsComplete);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsComplete);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,50 +220,50 @@ public sealed class ProCliqueChallengeEventInfo : IMessage<ProCliqueChallengeEve
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCliqueChallengeEventInfo _1)
+	public void MergeFrom(ProCliqueChallengeEventInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CliqueType != 0)
+			if (p1.CliqueType != 0)
 			{
-				CliqueType = _1.CliqueType;
+				CliqueType = p1.CliqueType;
 			}
-			if (_1.LevelId != 0)
+			if (p1.LevelId != 0)
 			{
-				LevelId = _1.LevelId;
+				LevelId = p1.LevelId;
 			}
-			CharIds_.Add(_1.CharIds_);
-			if (_1.IsComplete)
+			CharIds_.Add(p1.CharIds_);
+			if (p1.IsComplete)
 			{
-				IsComplete = _1.IsComplete;
+				IsComplete = p1.IsComplete;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CliqueType = _1.ReadInt32();
+				CliqueType = p1.ReadInt32();
 				break;
 			case 16u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				CharIds_.AddEntriesFrom(_1, _repeated_CharIds_codec);
+				CharIds_.AddEntriesFrom(p1, _repeated_CharIds_codec);
 				break;
 			case 32u:
-				IsComplete = _1.ReadBool();
+				IsComplete = p1.ReadBool();
 				break;
 			}
 		}

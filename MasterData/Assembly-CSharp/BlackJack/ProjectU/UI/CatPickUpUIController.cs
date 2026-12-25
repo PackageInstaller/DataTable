@@ -79,8 +79,8 @@ public class CatPickUpUIController : RotaryTableBaseUIController
 		m_tenBtnStateCtrl = m_tenBtn.GetComponent<CommonUIStateController>();
 		if (m_oneBtnCostValueTxt == null)
 		{
-			m_oneBtnCostValueTxt = UIUtility.FindChildComponent<Text>(gameObject, "Detail/OneTimeButton/ValueText", _1: false);
-			m_tenBtnCostValueTxt = UIUtility.FindChildComponent<Text>(gameObject, "Detail/TenTimesButton/ValueText", _1: false);
+			m_oneBtnCostValueTxt = UIUtility.FindChildComponent<Text>(gameObject, "Detail/OneTimeButton/ValueText", p3: false);
+			m_tenBtnCostValueTxt = UIUtility.FindChildComponent<Text>(gameObject, "Detail/TenTimesButton/ValueText", p3: false);
 		}
 	}
 
@@ -89,20 +89,20 @@ public class CatPickUpUIController : RotaryTableBaseUIController
 		m_isPlaying = false;
 	}
 
-	public void SetFinalRollItem(List<BagItem> _1, Action _1 = null)
+	public void SetFinalRollItem(List<BagItem> p1, Action p2 = null)
 	{
-		if (_1 != null && _1.Count > 0)
+		if (p1 != null && p1.Count > 0)
 		{
 			foreach (CatPickUpRewardItemUIController rewardItem in m_rewardItemList)
 			{
-				if (IsLightItem(_1, rewardItem.ItemInfo))
+				if (IsLightItem(p1, rewardItem.ItemInfo))
 				{
-					rewardItem.SetItemLight(true, false);
+					rewardItem.SetItemLight(p1: true);
 					rewardItem.ShowEffect();
 				}
 				else
 				{
-					rewardItem.SetItemLight(false, true);
+					rewardItem.SetItemLight(p1: false, p2: true);
 				}
 			}
 		}
@@ -110,36 +110,36 @@ public class CatPickUpUIController : RotaryTableBaseUIController
 		{
 			foreach (CatPickUpRewardItemUIController rewardItem2 in m_rewardItemList)
 			{
-				rewardItem2.SetItemLight(true, false);
+				rewardItem2.SetItemLight(p1: true);
 				rewardItem2.ShowEffect();
 			}
 		}
-		StartCoroutine(WaitLightEnd(m_winkParam.LightTime, _1));
+		StartCoroutine(WaitLightEnd(m_winkParam.LightTime, p2));
 	}
 
-	public void SetOverState(bool _1)
+	public void SetOverState(bool p1)
 	{
-		m_overStateCtrl.SetToUIStateExtra(_1 ? "Over" : "Empty", false, false);
-		m_oneBtn.SetActiveSafely(!_1);
-		m_tenBtn.SetActiveSafely(!_1);
+		m_overStateCtrl.SetToUIStateExtra(p1 ? "Over" : "Empty", p2: false, p3: false);
+		m_oneBtn.SetActiveSafely(!p1);
+		m_tenBtn.SetActiveSafely(!p1);
 	}
 
-	public void SetRollButtonIntractable(bool _1)
+	public void SetRollButtonIntractable(bool p1)
 	{
-		m_blockUIImage.SetActiveSafely(!_1);
-		m_oneButtonClickArea.SetActiveSafely(_1);
-		m_tenButtonClickArea.SetActiveSafely(_1);
+		m_blockUIImage.SetActiveSafely(!p1);
+		m_oneButtonClickArea.SetActiveSafely(p1);
+		m_tenButtonClickArea.SetActiveSafely(p1);
 	}
 
-	public void SetRollButtonUIState(bool _1, bool _1)
+	public void SetRollButtonUIState(bool p1, bool p2)
 	{
 		if (m_oneBtnStateCtrl == null || m_tenBtnStateCtrl == null)
 		{
 			return;
 		}
-		if (_1)
+		if (p1)
 		{
-			if (_1)
+			if (p2)
 			{
 				m_tenBtnStateCtrl.SetToUIStateExtra("OnClick");
 			}
@@ -150,16 +150,16 @@ public class CatPickUpUIController : RotaryTableBaseUIController
 		}
 		else
 		{
-			m_oneBtnStateCtrl.SetToUIStateExtra("Normal", true);
-			m_tenBtnStateCtrl.SetToUIStateExtra("Normal", true);
+			m_oneBtnStateCtrl.SetToUIStateExtra("Normal", p2: true);
+			m_tenBtnStateCtrl.SetToUIStateExtra("Normal", p2: true);
 		}
 	}
 
 	public void InitPanel()
 	{
 		m_isPlaying = false;
-		SetRollButtonIntractable(_1: true);
-		SetRollButtonUIState(false, false);
+		SetRollButtonIntractable(p1: true);
+		SetRollButtonUIState(p1: false, p2: false);
 	}
 
 	protected override void CreateTable()
@@ -210,7 +210,7 @@ public class CatPickUpUIController : RotaryTableBaseUIController
 			if (curActivityRewardList != null && i < curActivityRewardList.Count)
 			{
 				m_rewardItemList.get_Item(i).UpdateItem(i, curActivityRewardList.get_Item(i));
-				m_rewardItemList.get_Item(i).SetActiveSafely(_1: true);
+				m_rewardItemList.get_Item(i).SetActiveSafely(p2: true);
 			}
 		}
 		ItemInfo curDiceConsumeItem = RotaryTableUtils.GetCurDiceConsumeItem();
@@ -225,14 +225,14 @@ public class CatPickUpUIController : RotaryTableBaseUIController
 	{
 		base.RefreshView();
 		RefreshTable();
-		SetOverState(!RotaryTableUtils.IsActivityInOperation(_1: false));
+		SetOverState(!RotaryTableUtils.IsActivityInOperation(p1: false));
 		UpdateLeftTime();
 	}
 
 	public void UpdateLeftTime()
 	{
-		int num = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DiceDrawDailyCount) - GameStaticVar.gamePlayer._0024jQD();
-		m_leftDrawTimeText.SetTextSafely(num);
+		int p = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DiceDrawDailyCount) - GameStaticVar.gamePlayer._0024lRD();
+		m_leftDrawTimeText.SetTextSafely(p);
 	}
 
 	protected override void RefreshLuckyProgress()
@@ -250,12 +250,12 @@ public class CatPickUpUIController : RotaryTableBaseUIController
 	protected override void RefreshPlayBtn()
 	{
 		base.RefreshPlayBtn();
-		m_oneBtnOverObj.SetActiveSafely(_1: false);
+		m_oneBtnOverObj.SetActiveSafely(p2: false);
 		m_oneBtnTitleObj.SetActiveSafely(m_oneBtnTitleObj.activeSelf && !m_oneBtnFreeObj.activeSelf);
-		m_tenBtnOverObj.SetActiveSafely(_1: false);
+		m_tenBtnOverObj.SetActiveSafely(p2: false);
 	}
 
-	protected override IEnumerator PlayAnimCoroutine(int _1, bool _1, int _1, int _1, bool _1, Action _1)
+	protected override IEnumerator PlayAnimCoroutine(int p1, bool p2, int p3, int p4, bool p5, Action p6)
 	{
 		m_isPlaying = true;
 		System.Random random = new System.Random();
@@ -270,44 +270,44 @@ public class CatPickUpUIController : RotaryTableBaseUIController
 				isWinking = true;
 				int nextWinkIndex = random.Next(m_rewardItemList.Count);
 				float time = Mathf.Clamp01((float)winkCount * 1f / (float)winkFrequency);
-				float num = m_winkParam.Curve.Evaluate(time) * m_winkParam.MaxSingleWinkTime;
-				m_rewardItemList.get_Item(nextWinkIndex).SetItemFlash(num, delegate
+				float p7 = m_winkParam.Curve.Evaluate(time) * m_winkParam.MaxSingleWinkTime;
+				m_rewardItemList.get_Item(nextWinkIndex).SetItemFlash(p7, (bool flag) =>
 				{
-					int num2 = winkCount;
-					winkCount = num2 + 1;
-					m_rewardItemList.get_Item(nextWinkIndex).SetItemLight(false, true);
+					int num = winkCount;
+					winkCount = num + 1;
+					m_rewardItemList.get_Item(nextWinkIndex).SetItemLight(p1: false, p2: true);
 					isWinking = false;
 				});
 			}
 			yield return null;
 		}
 		m_isPlaying = false;
-		_1?.Invoke();
+		p6?.Invoke();
 	}
 
-	private IEnumerator WaitLightEnd(float _1 = 1f, Action _1 = null)
+	private IEnumerator WaitLightEnd(float p1 = 1f, Action p2 = null)
 	{
-		float endTime = Time.time + _1;
+		float endTime = Time.time + p1;
 		while (Time.time < endTime)
 		{
 			yield return null;
 		}
-		_1?.Invoke();
+		p2?.Invoke();
 	}
 
 	private void RefreshTable()
 	{
 		foreach (CatPickUpRewardItemUIController rewardItem in m_rewardItemList)
 		{
-			rewardItem.SetItemLight(false, false);
+			rewardItem.SetItemLight(p1: false);
 		}
 	}
 
-	private bool IsLightItem(List<BagItem> _1, ItemInfo _1)
+	private bool IsLightItem(List<BagItem> p1, ItemInfo p2)
 	{
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p1)
 		{
-			if (item.m_itemId == _1.ItemId)
+			if (item.m_itemId == p2.ItemId)
 			{
 				return true;
 			}

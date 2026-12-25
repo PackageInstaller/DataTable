@@ -114,16 +114,16 @@ public sealed class ConfigDataTearlessGateEffectInfo : IMessage<ConfigDataTearle
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateEffectInfo(ConfigDataTearlessGateEffectInfo _1)
+	public ConfigDataTearlessGateEffectInfo(ConfigDataTearlessGateEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		EffectType_ = _1.EffectType_;
-		P1_ = _1.P1_;
-		P2_ = _1.P2_;
-		P3_ = _1.P3_.Clone();
-		Conditions_ = _1.Conditions_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		EffectType_ = p1.EffectType_;
+		P1_ = p1.P1_;
+		P2_ = p1.P2_;
+		P3_ = p1.P3_.Clone();
+		Conditions_ = p1.Conditions_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,47 +133,47 @@ public sealed class ConfigDataTearlessGateEffectInfo : IMessage<ConfigDataTearle
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateEffectInfo);
+		return Equals(p1 as ConfigDataTearlessGateEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateEffectInfo _1)
+	public bool Equals(ConfigDataTearlessGateEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (EffectType != _1.EffectType)
+		if (EffectType != p1.EffectType)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (P2 != _1.P2)
+		if (P2 != p1.P2)
 		{
 			return false;
 		}
-		if (!P3_.Equals(_1.P3_))
+		if (!P3_.Equals(p1.P3_))
 		{
 			return false;
 		}
-		if (!Conditions_.Equals(_1.Conditions_))
+		if (!Conditions_.Equals(p1.Conditions_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,33 +212,33 @@ public sealed class ConfigDataTearlessGateEffectInfo : IMessage<ConfigDataTearle
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (EffectType != TearlessGateItemEffectType.TearlessGateItemEffectType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)EffectType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)EffectType);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(P1);
 		}
 		if (P2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(P2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(P2);
 		}
-		P3_.WriteTo(_1, _repeated_P3_codec);
-		Conditions_.WriteTo(_1, _repeated_Conditions_codec);
+		P3_.WriteTo(p1, _repeated_P3_codec);
+		Conditions_.WriteTo(p1, _repeated_Conditions_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,32 +272,32 @@ public sealed class ConfigDataTearlessGateEffectInfo : IMessage<ConfigDataTearle
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateEffectInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.EffectType != TearlessGateItemEffectType.TearlessGateItemEffectType_None)
+		if (p1.EffectType != TearlessGateItemEffectType.TearlessGateItemEffectType_None)
 		{
-			EffectType = _1.EffectType;
+			EffectType = p1.EffectType;
 		}
-		if (_1.P1 != 0)
+		if (p1.P1 != 0)
 		{
-			P1 = _1.P1;
+			P1 = p1.P1;
 		}
-		if (_1.P2 != 0)
+		if (p1.P2 != 0)
 		{
-			P2 = _1.P2;
+			P2 = p1.P2;
 		}
 		if (P3_ == CommonFields.DefaultInts)
 		{
 			P3_ = CommonFields.TempInts;
-			P3_.Add(_1.P3_);
+			P3_.Add(p1.P3_);
 			if (P3_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -309,12 +309,12 @@ public sealed class ConfigDataTearlessGateEffectInfo : IMessage<ConfigDataTearle
 		}
 		else
 		{
-			P3_.Add(_1.P3_);
+			P3_.Add(p1.P3_);
 		}
 		if (Conditions_ == CommonFields.DefaultInts)
 		{
 			Conditions_ = CommonFields.TempInts;
-			Conditions_.Add(_1.Conditions_);
+			Conditions_.Add(p1.Conditions_);
 			if (Conditions_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -326,40 +326,40 @@ public sealed class ConfigDataTearlessGateEffectInfo : IMessage<ConfigDataTearle
 		}
 		else
 		{
-			Conditions_.Add(_1.Conditions_);
+			Conditions_.Add(p1.Conditions_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				EffectType_ = (TearlessGateItemEffectType)_1.ReadEnum();
+				EffectType_ = (TearlessGateItemEffectType)p1.ReadEnum();
 				break;
 			case 32u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 40u:
-				P2 = _1.ReadInt32();
+				P2 = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
 				if (P3_ == CommonFields.DefaultInts)
 				{
 					P3_ = CommonFields.TempInts;
-					P3_.AddEntriesFrom(_1, _repeated_P3_codec);
+					P3_.AddEntriesFrom(p1, _repeated_P3_codec);
 					if (P3_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -371,7 +371,7 @@ public sealed class ConfigDataTearlessGateEffectInfo : IMessage<ConfigDataTearle
 				}
 				else
 				{
-					P3_.AddEntriesFrom(_1, _repeated_P3_codec);
+					P3_.AddEntriesFrom(p1, _repeated_P3_codec);
 				}
 				break;
 			case 56u:
@@ -379,7 +379,7 @@ public sealed class ConfigDataTearlessGateEffectInfo : IMessage<ConfigDataTearle
 				if (Conditions_ == CommonFields.DefaultInts)
 				{
 					Conditions_ = CommonFields.TempInts;
-					Conditions_.AddEntriesFrom(_1, _repeated_Conditions_codec);
+					Conditions_.AddEntriesFrom(p1, _repeated_Conditions_codec);
 					if (Conditions_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -391,7 +391,7 @@ public sealed class ConfigDataTearlessGateEffectInfo : IMessage<ConfigDataTearle
 				}
 				else
 				{
-					Conditions_.AddEntriesFrom(_1, _repeated_Conditions_codec);
+					Conditions_.AddEntriesFrom(p1, _repeated_Conditions_codec);
 				}
 				break;
 			}

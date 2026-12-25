@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Scene;
 
 public class GameObjectInventory : Inventory<GameObject>
 {
-	public T GetComponent<T>(int _1) where T : Component
+	public T GetComponent<T>(int p1) where T : Component
 	{
-		GameObject gameObject = Get(_1);
+		GameObject gameObject = Get(p1);
 		if (gameObject == null)
 		{
 			return null;
@@ -14,9 +14,9 @@ public class GameObjectInventory : Inventory<GameObject>
 		return gameObject.GetComponent<T>();
 	}
 
-	public T AddComponent<T>(int _1) where T : Component
+	public T AddComponent<T>(int p1) where T : Component
 	{
-		GameObject gameObject = Get(_1);
+		GameObject gameObject = Get(p1);
 		if (gameObject == null)
 		{
 			return null;

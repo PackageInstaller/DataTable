@@ -78,13 +78,13 @@ public sealed class BaoQingTianCourtBattleFinishReq : IMessage<BaoQingTianCourtB
 	}
 
 	[DebuggerNonUserCode]
-	public BaoQingTianCourtBattleFinishReq(BaoQingTianCourtBattleFinishReq _1)
+	public BaoQingTianCourtBattleFinishReq(BaoQingTianCourtBattleFinishReq p1)
 		: this()
 	{
-		CaseId_ = _1.CaseId_;
-		BattleReport_ = ((_1.BattleReport_ != null) ? _1.BattleReport_.Clone() : null);
-		StatisticsInfo_ = ((_1.StatisticsInfo_ != null) ? _1.StatisticsInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CaseId_ = p1.CaseId_;
+		BattleReport_ = ((p1.BattleReport_ != null) ? p1.BattleReport_.Clone() : null);
+		StatisticsInfo_ = ((p1.StatisticsInfo_ != null) ? p1.StatisticsInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class BaoQingTianCourtBattleFinishReq : IMessage<BaoQingTianCourtB
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BaoQingTianCourtBattleFinishReq);
+		return Equals(p1 as BaoQingTianCourtBattleFinishReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BaoQingTianCourtBattleFinishReq _1)
+	public bool Equals(BaoQingTianCourtBattleFinishReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CaseId != _1.CaseId)
+		if (CaseId != p1.CaseId)
 		{
 			return false;
 		}
-		if (!object.Equals(BattleReport, _1.BattleReport))
+		if (!object.Equals(BattleReport, p1.BattleReport))
 		{
 			return false;
 		}
-		if (!object.Equals(StatisticsInfo, _1.StatisticsInfo))
+		if (!object.Equals(StatisticsInfo, p1.StatisticsInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class BaoQingTianCourtBattleFinishReq : IMessage<BaoQingTianCourtB
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CaseId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CaseId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CaseId);
 		}
 		if (BattleReport_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(BattleReport);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(BattleReport);
 		}
 		if (StatisticsInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(StatisticsInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(StatisticsInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,62 +202,62 @@ public sealed class BaoQingTianCourtBattleFinishReq : IMessage<BaoQingTianCourtB
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BaoQingTianCourtBattleFinishReq _1)
+	public void MergeFrom(BaoQingTianCourtBattleFinishReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.CaseId != 0)
+		if (p1.CaseId != 0)
 		{
-			CaseId = _1.CaseId;
+			CaseId = p1.CaseId;
 		}
-		if (_1.BattleReport_ != null)
+		if (p1.BattleReport_ != null)
 		{
 			if (BattleReport_ == null)
 			{
 				BattleReport_ = new ProBattleRecord();
 			}
-			BattleReport.MergeFrom(_1.BattleReport);
+			BattleReport.MergeFrom(p1.BattleReport);
 		}
-		if (_1.StatisticsInfo_ != null)
+		if (p1.StatisticsInfo_ != null)
 		{
 			if (StatisticsInfo_ == null)
 			{
 				StatisticsInfo_ = new ProBattleStatisticsInfo();
 			}
-			StatisticsInfo.MergeFrom(_1.StatisticsInfo);
+			StatisticsInfo.MergeFrom(p1.StatisticsInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CaseId = _1.ReadInt32();
+				CaseId = p1.ReadInt32();
 				break;
 			case 18u:
 				if (BattleReport_ == null)
 				{
 					BattleReport_ = new ProBattleRecord();
 				}
-				_1.ReadMessage(BattleReport_);
+				p1.ReadMessage(BattleReport_);
 				break;
 			case 26u:
 				if (StatisticsInfo_ == null)
 				{
 					StatisticsInfo_ = new ProBattleStatisticsInfo();
 				}
-				_1.ReadMessage(StatisticsInfo_);
+				p1.ReadMessage(StatisticsInfo_);
 				break;
 			}
 		}

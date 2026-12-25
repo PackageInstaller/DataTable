@@ -47,12 +47,12 @@ public class DelegateShopPreviewUIController : UIControllerBase
 		m_toggleGroup.actionOnSelectionChanged = OnTabSelectionChanged;
 	}
 
-	public void UpdateView(Dictionary<int, DelegateDistrictInfo> _1)
+	public void UpdateView(Dictionary<int, DelegateDistrictInfo> p1)
 	{
 		m_tabPool.ReleaseAll();
 		m_districtInfoList.Clear();
 		m_tabCtrlList.Clear();
-		foreach (KeyValuePair<int, DelegateDistrictInfo> item in _1)
+		foreach (KeyValuePair<int, DelegateDistrictInfo> item in p1)
 		{
 			if (!item.Value.isLocked && item.Value.hasPrestige && item.Value.previewMap.Count != 0)
 			{
@@ -63,7 +63,7 @@ public class DelegateShopPreviewUIController : UIControllerBase
 			}
 		}
 		m_toggleGroup.UpdateToggleList(m_tabCtrlList);
-		m_toggleGroup.Select(0, _1: true);
+		m_toggleGroup.Select(0, p2: true);
 	}
 
 	public void PlayShow()
@@ -71,33 +71,33 @@ public class DelegateShopPreviewUIController : UIControllerBase
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void OnLevelItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnLevelItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		DelegateShopPreviewLevelItemUIController delegateShopPreviewLevelItemUIController = GameObjectUtility.AddControllerToGameObject<DelegateShopPreviewLevelItemUIController>(_1.obj);
-		_1.AddComponent(delegateShopPreviewLevelItemUIController);
+		DelegateShopPreviewLevelItemUIController p2 = GameObjectUtility.AddControllerToGameObject<DelegateShopPreviewLevelItemUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 
-	private void OnTabItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnTabItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		DelegateShopPreviewTabUIController delegateShopPreviewTabUIController = GameObjectUtility.AddControllerToGameObject<DelegateShopPreviewTabUIController>(_1.obj);
-		_1.AddComponent(delegateShopPreviewTabUIController);
+		DelegateShopPreviewTabUIController p2 = GameObjectUtility.AddControllerToGameObject<DelegateShopPreviewTabUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 
-	private void OnTabSelectionChanged(int _1)
+	private void OnTabSelectionChanged(int p1)
 	{
 		m_levelPool.ReleaseAll();
-		DelegateDistrictInfo delegateDistrictInfo = m_districtInfoList.get_Item(_1);
+		DelegateDistrictInfo delegateDistrictInfo = m_districtInfoList.get_Item(p1);
 		foreach (KeyValuePair<int, ConfigDataPrestigeLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataPrestigeLevelInfo())
 		{
 			if (delegateDistrictInfo.previewMap.TryGetValue((int)item.Value.PrestigeLevel, out var value))

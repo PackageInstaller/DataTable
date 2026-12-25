@@ -10,9 +10,9 @@ public class UnchartedResidentActivityOpenNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public UnchartedResidentActivityOpenNetTask(int _1)
+	public UnchartedResidentActivityOpenNetTask(int p1)
 	{
-		m_activityId = _1;
+		m_activityId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class UnchartedResidentActivityOpenNetTask : NetWorkTaskBase
 		m_playerContext.EventOnResidentActivityOpenAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1)
+	private void OnAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

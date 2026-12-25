@@ -31,25 +31,25 @@ public class DelegateActorSlotUIController : UIControllerBase
 
 	private event Action<int> m_iconImageBtnClickEvent;
 
-	public void SetCooperateSlot(bool _1)
+	public void SetCooperateSlot(bool p1)
 	{
-		m_isCooperate = _1;
+		m_isCooperate = p1;
 	}
 
-	public void SetActor(int _1)
+	public void SetActor(int p1)
 	{
-		m_actorId = _1;
+		m_actorId = p1;
 		m_mainStateCtrl.SetToUIStateExtra(m_isCooperate ? "CooperateNormal" : "Normal");
-		UIUtility.SetSmallHeadIcon(m_headIconImage, m_headFrameImage, _1);
+		UIUtility.SetSmallHeadIcon(m_headIconImage, m_headFrameImage, p1);
 		m_isEmpty = false;
 	}
 
-	public void SetActorNormal(int _1)
+	public void SetActorNormal(int p1)
 	{
-		m_actorId = _1;
+		m_actorId = p1;
 		m_mainStateCtrl = gameObject.GetComponent<CommonUIStateController>();
 		m_mainStateCtrl.SetToUIStateExtra("Normal");
-		UIUtility.SetSmallHeadIcon(m_headIconImage, m_headFrameImage, _1);
+		UIUtility.SetSmallHeadIcon(m_headIconImage, m_headFrameImage, p1);
 		m_isEmpty = false;
 	}
 
@@ -61,7 +61,7 @@ public class DelegateActorSlotUIController : UIControllerBase
 		m_actorId = 0;
 	}
 
-	public void AddClickCbToIcon(Action<int> _1)
+	public void AddClickCbToIcon(Action<int> p1)
 	{
 		Button button = ((null != m_headIconImage) ? m_headIconImage.gameObject.GetComponent<Button>() : null);
 		if (null == button && null != m_headIconImage)
@@ -74,8 +74,8 @@ public class DelegateActorSlotUIController : UIControllerBase
 			button.onClick.RemoveListener(OnIconImageBtnClick);
 			button.onClick.AddListener(OnIconImageBtnClick);
 		}
-		m_iconImageBtnClickEvent -= _1;
-		m_iconImageBtnClickEvent += _1;
+		m_iconImageBtnClickEvent -= p1;
+		m_iconImageBtnClickEvent += p1;
 	}
 
 	private void OnIconImageBtnClick()

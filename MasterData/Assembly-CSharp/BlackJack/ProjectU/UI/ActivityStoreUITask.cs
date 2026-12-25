@@ -12,7 +12,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ActivityStoreUITask(string _1) : UITask(_1)
+public sealed class ActivityStoreUITask(string p1) : UITask(p1)
 {
 	public StoreId m_curStoreId;
 
@@ -47,26 +47,26 @@ public sealed class ActivityStoreUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		(_1 as UIIntentCustom).TryGetParam(s_InitStoreType, out var _2);
-		m_curStoreId = (StoreId)_2;
-		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_StoreBGM));
+		(p1 as UIIntentCustom).TryGetParam(s_InitStoreType, out var p3);
+		m_curStoreId = (StoreId)p3;
+		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_StoreBGM));
 		RegisterEvent();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_StoreBGM));
+		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_StoreBGM));
 		RegisterEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_StoreBGM));
-		return base.OnNewIntent(_1, _1);
+		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_StoreBGM));
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -89,16 +89,16 @@ public sealed class ActivityStoreUITask(string _1) : UITask(_1)
 			{
 				continue;
 			}
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD((int)storeId);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024fvD((int)storeId);
 			if (fixedStore == null)
 			{
 				continue;
 			}
-			foreach (FixedStoreItem item in fixedStore._0024kib())
+			foreach (FixedStoreItem item in fixedStore._0024qIb())
 			{
-				if (item != null && item._0024MHb() != null)
+				if (item != null && item._0024Sib() != null)
 				{
-					ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item._0024MHb().ItemId);
+					ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(item._0024Sib().ItemId);
 					if (configDataItemInfo != null)
 					{
 						list.Add(configDataItemInfo.ItemIcon);
@@ -174,11 +174,11 @@ public sealed class ActivityStoreUITask(string _1) : UITask(_1)
 		PlayUIProcessSafe(m_mainCtrl.CreateShowUIProcess());
 	}
 
-	public void PlayUIProcessSafe(UIProcess _1, Action<UIProcess, bool> _1 = null)
+	public void PlayUIProcessSafe(UIProcess p1, Action<UIProcess, bool> p2 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			PlayUIProcess(_1, _1: true, _1);
+			PlayUIProcess(p1, p2: true, p2);
 		}
 	}
 
@@ -190,12 +190,12 @@ public sealed class ActivityStoreUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnPathCb(ItemType _1, int _1)
+	private void OnPathCb(ItemType p1, int p2)
 	{
-		ItemGetApproachUITask.StartUITask(_1, _1, m_currIntent);
+		ItemGetApproachUITask.StartUITask(p1, p2, m_currIntent);
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
 		Pause();
 		if (CampMapTask.IsActive)
@@ -209,10 +209,10 @@ public sealed class ActivityStoreUITask(string _1) : UITask(_1)
 		ReturnPrevUITask();
 	}
 
-	public static void StartUITask(StoreId _1, Action _1 = null, UIIntent _1 = null)
+	public static void StartUITask(StoreId p1, Action p2 = null, UIIntent p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ActivityStoreUITask).Name);
-		uIIntentReturnable.SetParam(s_InitStoreType, _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p3, typeof(ActivityStoreUITask).Name);
+		uIIntentReturnable.SetParam(s_InitStoreType, p1);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p2);
 	}
 }

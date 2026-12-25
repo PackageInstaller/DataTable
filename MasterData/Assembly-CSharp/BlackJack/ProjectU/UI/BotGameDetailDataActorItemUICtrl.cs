@@ -45,44 +45,44 @@ public class BotGameDetailDataActorItemUICtrl : UIControllerBase
 	[AutoBind("./ValueGroup/DamageTaken/ProgressBar", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_beDamagedProgress;
 
-	public void UpdateView(BotGameBattleResultRow _1, int _1, int _1, int _1)
+	public void UpdateView(BotGameBattleResultRow p1, int p2, int p3, int p4)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CharInfo.CharId);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.CharInfo.CharId);
 		if (configDataCharacterInfo == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		m_nameText.SetTextSafely(configDataCharacterInfo.Name);
 		m_levelText.SetTextSafely(ConfigDataCharacterLevelInfo.CharLevelMax);
-		m_headIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterShowInfo(_1.CharInfo.SkinId).EyesImage);
-		ActorSignCareerCtrl.SetInfo(_1.CharInfo.CharId, m_careerDummy);
-		m_rarityState.SetToUIStateExtra(UIUtility.GetRarityStateName(_1.CharInfo._0024cgb()));
-		SetStar(_1.CharInfo.Star);
-		m_damageText.SetTextSafely(_1.DisplayInfo.Damage);
-		m_beDamagedText.SetTextSafely(_1.DisplayInfo.BeDamaged);
-		m_healText.SetTextSafely(_1.DisplayInfo.Heal);
-		SetProgressBar(m_damageProgress, _1.DisplayInfo.Damage, _1);
-		SetProgressBar(m_beDamagedProgress, _1.DisplayInfo.BeDamaged, _1);
-		SetProgressBar(m_healProgress, _1.DisplayInfo.Heal, _1);
+		m_headIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterShowInfo(p1.CharInfo.SkinId).EyesImage);
+		ActorSignCareerCtrl.SetInfo(p1.CharInfo.CharId, m_careerDummy);
+		m_rarityState.SetToUIStateExtra(UIUtility.GetRarityStateName(p1.CharInfo._0024iGb()));
+		SetStar(p1.CharInfo.Star);
+		m_damageText.SetTextSafely(p1.DisplayInfo.Damage);
+		m_beDamagedText.SetTextSafely(p1.DisplayInfo.BeDamaged);
+		m_healText.SetTextSafely(p1.DisplayInfo.Heal);
+		SetProgressBar(m_damageProgress, p1.DisplayInfo.Damage, p2);
+		SetProgressBar(m_beDamagedProgress, p1.DisplayInfo.BeDamaged, p3);
+		SetProgressBar(m_healProgress, p1.DisplayInfo.Heal, p4);
 	}
 
-	private void SetStar(int _1)
+	private void SetStar(int p1)
 	{
 		for (int i = 0; i < m_starGroup.childCount; i++)
 		{
-			m_starGroup.GetChild(i).SetActiveSafely(i < _1);
+			m_starGroup.GetChild(i).SetActiveSafely(i < p1);
 		}
 	}
 
-	private static void SetProgressBar(Image _1, int _1, int _1)
+	private static void SetProgressBar(Image p1, int p2, int p3)
 	{
-		_1.fillAmount = ((_1 > 0) ? Mathf.Clamp01((float)_1 / (float)_1) : 0f);
+		p1.fillAmount = ((p3 > 0) ? Mathf.Clamp01((float)p2 / (float)p3) : 0f);
 	}
 }

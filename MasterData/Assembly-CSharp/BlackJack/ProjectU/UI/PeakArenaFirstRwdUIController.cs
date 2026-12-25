@@ -63,13 +63,13 @@ public class PeakArenaFirstRwdUIController : UIControllerBase
 
 	public UIProcess CreateShowUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateCloseUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -88,8 +88,8 @@ public class PeakArenaFirstRwdUIController : UIControllerBase
 		{
 			for (int i = 0; i < m_PRRwdItemListRoot.transform.childCount; i++)
 			{
-				GameObject gameObject = m_PRRwdItemListRoot.transform.GetChild(i).gameObject;
-				m_RwdItemList.Add(GameObjectUtility.AddControllerToGameObject<PeakArenaPRFirstRewardItem>(gameObject));
+				GameObject p = m_PRRwdItemListRoot.transform.GetChild(i).gameObject;
+				m_RwdItemList.Add(GameObjectUtility.AddControllerToGameObject<PeakArenaPRFirstRewardItem>(p));
 			}
 			List<KeyValuePair<int, ConfigDataPeakArenaDanInfo>> list = ConfigDataLoader.Instance.GetAllConfigDataPeakArenaDanInfo().ToList();
 			list.Sort((KeyValuePair<int, ConfigDataPeakArenaDanInfo> keyValuePair, KeyValuePair<int, ConfigDataPeakArenaDanInfo> keyValuePair2) => keyValuePair.Key - keyValuePair2.Key);
@@ -112,51 +112,51 @@ public class PeakArenaFirstRwdUIController : UIControllerBase
 		{
 			UpdateItemState(m_RwdItemList.get_Item(num2));
 		}
-		m_btnSkinPreview.gameObject.SetActiveSafely(_1: false);
+		m_btnSkinPreview.gameObject.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateItemState(PeakArenaPRFirstRewardItem _1)
+	public void UpdateItemState(PeakArenaPRFirstRewardItem p1)
 	{
-		_1.gameObject.SetActiveSafely(_1: true);
-		if (_1.m_cfg != null)
+		p1.gameObject.SetActiveSafely(p2: true);
+		if (p1.m_cfg != null)
 		{
-			_1.CreateItem();
+			p1.CreateItem();
 			ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-			PeakArenaPlayerInfo peakArenaPlayerInfo = obj.GamePlayer._0024AFD();
-			PeakArenaSeasonInfo peakArenaSeasonInfo = obj.GamePlayer._0024bFD();
-			bool flag = peakArenaSeasonInfo?.ReachGradeRewardAcquired.Contains(-_1.m_cfg.ID) ?? false;
+			PeakArenaPlayerInfo peakArenaPlayerInfo = obj.GamePlayer._0024CGD();
+			PeakArenaSeasonInfo peakArenaSeasonInfo = obj.GamePlayer._0024dGD();
+			bool flag = peakArenaSeasonInfo?.ReachGradeRewardAcquired.Contains(-p1.m_cfg.ID) ?? false;
 			bool flag2 = false;
 			bool normal = false;
-			if (peakArenaPlayerInfo != null && _1.m_cfg != null)
+			if (peakArenaPlayerInfo != null && p1.m_cfg != null)
 			{
-				normal = peakArenaPlayerInfo.Grade == _1.m_cfg.ID;
-				flag2 = !flag && peakArenaSeasonInfo.ReachGradeRewardAcquired.Contains(_1.m_cfg.ID) && _1.m_cfg.FirstDanRewardDropId > 0;
+				normal = peakArenaPlayerInfo.Grade == p1.m_cfg.ID;
+				flag2 = !flag && peakArenaSeasonInfo.ReachGradeRewardAcquired.Contains(p1.m_cfg.ID) && p1.m_cfg.FirstDanRewardDropId > 0;
 			}
 			if (flag)
 			{
-				_1.SetItemGetted();
+				p1.SetItemGetted();
 			}
 			else if (flag2)
 			{
-				_1.SetItemCanGet();
+				p1.SetItemCanGet();
 			}
 			else
 			{
-				_1.SetItemNormal();
+				p1.SetItemNormal();
 			}
-			_1.SetNormal(normal);
+			p1.SetNormal(normal);
 		}
 	}
 
-	public void OnGetRwd(PeakArenaPRFirstRewardItem _1)
+	public void OnGetRwd(PeakArenaPRFirstRewardItem p1)
 	{
 		if (!m_bGradeState || !PeakArenaUtils.CanGetDanRwd())
 		{
 			return;
 		}
-		if (_1.CanGet)
+		if (p1.CanGet)
 		{
-			PeakPVPGetDanReachRwdNetTask peakPVPGetDanReachRwdNetTask = new PeakPVPGetDanReachRwdNetTask(_1.m_cfg.ID);
+			PeakPVPGetDanReachRwdNetTask peakPVPGetDanReachRwdNetTask = new PeakPVPGetDanReachRwdNetTask(p1.m_cfg.ID);
 			peakPVPGetDanReachRwdNetTask.EventOnStop += (Task task) =>
 			{
 				if (task is PeakPVPGetDanReachRwdNetTask { IsNetworkError: false } peakPVPGetDanReachRwdNetTask2)
@@ -164,12 +164,12 @@ public class PeakArenaFirstRwdUIController : UIControllerBase
 					if (peakPVPGetDanReachRwdNetTask2.Result != 0)
 					{
 						TipWindowUITask.ShowTipWindow(peakPVPGetDanReachRwdNetTask2.Result, TipWindowUITask.TipType.Normal);
-						UpdateItemState(_1);
+						UpdateItemState(p1);
 					}
 					else if (peakPVPGetDanReachRwdNetTask2.m_rwdItems != null && peakPVPGetDanReachRwdNetTask2.m_rwdItems.Count > 0)
 					{
 						ShowRewardUITask.StartUITask(peakPVPGetDanReachRwdNetTask2.m_rwdItems);
-						UpdateItemState(_1);
+						UpdateItemState(p1);
 					}
 				}
 				else
@@ -181,18 +181,18 @@ public class PeakArenaFirstRwdUIController : UIControllerBase
 			return;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		PeakArenaSeasonInfo peakArenaSeasonInfo = projectUPlayerContext.GamePlayer._0024bFD();
+		PeakArenaSeasonInfo peakArenaSeasonInfo = projectUPlayerContext.GamePlayer._0024dGD();
 		if (peakArenaSeasonInfo == null)
 		{
 			Debug.LogWarning("NoSeasonInfo");
 			return;
 		}
-		PeakArenaPlayerInfo peakArenaPlayerInfo = projectUPlayerContext.GamePlayer._0024AFD();
+		PeakArenaPlayerInfo peakArenaPlayerInfo = projectUPlayerContext.GamePlayer._0024CGD();
 		if (peakArenaPlayerInfo == null)
 		{
 			Debug.LogWarning("NoPlayerSeasonInfo");
 		}
-		else if ((peakArenaSeasonInfo == null || !peakArenaSeasonInfo.ReachGradeRewardAcquired.Contains(-_1.m_cfg.ID)) && peakArenaPlayerInfo.Grade >= _1.m_cfg.ID && _1.m_cfg.FirstDanRewardDropId > 0)
+		else if ((peakArenaSeasonInfo == null || !peakArenaSeasonInfo.ReachGradeRewardAcquired.Contains(-p1.m_cfg.ID)) && peakArenaPlayerInfo.Grade >= p1.m_cfg.ID && p1.m_cfg.FirstDanRewardDropId > 0)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PeakArenaFirstRwdWarning1);
 		}

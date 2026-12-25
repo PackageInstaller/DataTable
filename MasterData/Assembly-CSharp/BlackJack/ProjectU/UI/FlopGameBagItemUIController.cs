@@ -38,10 +38,10 @@ public class FlopGameBagItemUIController : UIControllerBase
 
 	public BagItem BagItem { get; private set; }
 
-	public void ShowItem(BagItem _1)
+	public void ShowItem(BagItem p1)
 	{
-		BagItem = _1;
-		ConfGateItem = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1.m_itemId);
+		BagItem = p1;
+		ConfGateItem = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1.m_itemId);
 		ShowInternal();
 	}
 
@@ -49,10 +49,10 @@ public class FlopGameBagItemUIController : UIControllerBase
 	{
 		BagItem = null;
 		m_itemCtrl.SetNoItemInfo();
-		m_occupationGroup.SetActiveSafely(_1: false);
-		m_topTag.SetActiveSafely(_1: false);
-		m_itemCtrl.SetNoItemState(_1: true);
-		m_selectImage.SetActiveSafely(_1: false);
+		m_occupationGroup.SetActiveSafely(p2: false);
+		m_topTag.SetActiveSafely(p2: false);
+		m_itemCtrl.SetNoItemState(p1: true);
+		m_selectImage.SetActiveSafely(p2: false);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -73,7 +73,7 @@ public class FlopGameBagItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnClick(UIControllerBase _1)
+	private void OnClick(UIControllerBase p1)
 	{
 		if (EventOnClick != null)
 		{
@@ -83,13 +83,13 @@ public class FlopGameBagItemUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		m_selectImage.SetActiveSafely(_1: false);
+		m_selectImage.SetActiveSafely(p2: false);
 		m_itemCtrl.SetItemInfo(BagItem);
-		m_occupationGroup.SetActiveSafely(_1: false);
-		m_topTag.SetActiveSafely(_1: false);
+		m_occupationGroup.SetActiveSafely(p2: false);
+		m_topTag.SetActiveSafely(p2: false);
 		if (!string.IsNullOrEmpty(ConfGateItem.Functionicon))
 		{
-			m_occupationGroup.SetActiveSafely(_1: true);
+			m_occupationGroup.SetActiveSafely(p2: true);
 			m_occupationImage.sprite = AssetUtility.GetSprite(ConfGateItem.Functionicon);
 		}
 		if (!string.IsNullOrEmpty(ConfGateItem.Typeicon))
@@ -98,18 +98,18 @@ public class FlopGameBagItemUIController : UIControllerBase
 		}
 	}
 
-	public void ShowFrame(bool _1)
+	public void ShowFrame(bool p1)
 	{
-		m_itemCtrl.ShowFrame(_1);
+		m_itemCtrl.ShowFrame(p1);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemNeedFill = _1;
+		m_scrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
-	public void RegisterItemClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemClickEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemClick = _1;
+		m_scrollItemCtrl.EventOnUIItemClick = p1;
 	}
 }

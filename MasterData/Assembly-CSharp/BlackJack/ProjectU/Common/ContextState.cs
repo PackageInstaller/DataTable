@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class ContextState
 {
 	[CompilerGenerated]
-	private ActorSkillBase _0024sv;
+	private ActorSkillBase _0024DV;
 
 	[CompilerGenerated]
-	private AttackInfo _0024Sv;
+	private AttackInfo _0024eV;
 
 	[CompilerGenerated]
-	private ActorBufBase _0024tv;
+	private ActorBufBase _0024EV;
 
 	public ActorSkillBase TriggeredSkill
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024sv;
+			return _0024DV;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sv = value;
+			_0024DV = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class ContextState
 		[CompilerGenerated]
 		get
 		{
-			return _0024Sv;
+			return _0024eV;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Sv = value;
+			_0024eV = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class ContextState
 		[CompilerGenerated]
 		get
 		{
-			return _0024tv;
+			return _0024EV;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tv = value;
+			_0024EV = value;
 		}
 	}
 }

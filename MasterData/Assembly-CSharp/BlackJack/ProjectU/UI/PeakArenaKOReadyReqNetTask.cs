@@ -4,9 +4,9 @@ public class PeakArenaKOReadyReqNetTask : PeakArenaNetTaskBase<PeakArenaKOReadyR
 {
 	public bool mbReady;
 
-	public PeakArenaKOReadyReqNetTask(bool _1 = true)
+	public PeakArenaKOReadyReqNetTask(bool p1 = true)
 	{
-		mbReady = _1;
+		mbReady = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -26,9 +26,9 @@ public class PeakArenaKOReadyReqNetTask : PeakArenaNetTaskBase<PeakArenaKOReadyR
 		m_playerContext.EventOnPeakArenaPlayOffBattleSetReadyAck -= OnReadyAck;
 	}
 
-	private void OnReadyAck(int _1)
+	private void OnReadyAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

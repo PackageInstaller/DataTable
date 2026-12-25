@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using BlackJack.BJFramework.Runtime;
+using BlackJack.BJFramework.Runtime.TaskNs;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Common;
@@ -10,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(typeof(SoulAbyssNewHardCharacterSelectPanelUITask).Name)
+public class SoulAbyssNewHardCharacterSelectPanelUITask(string p1) : UITask(typeof(SoulAbyssNewHardCharacterSelectPanelUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -62,15 +63,15 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SoulAbyssNewHardCharacterSelectPanelUITask StartUITask(int _1, Action _1 = null)
+	public static SoulAbyssNewHardCharacterSelectPanelUITask StartUITask(int p1, Action p2 = null)
 	{
-		if (!SoulAbyssNewHardUtil.IsFuncOpen(_1: true))
+		if (!SoulAbyssNewHardUtil.IsFuncOpen(p1: true))
 		{
 			return null;
 		}
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(SoulAbyssNewHardCharacterSelectPanelUITask).Name);
-		uIIntentCustom.SetParam(ParamKey_SelectIndex, _1);
-		uIIntentCustom.SetParam(ParamKey_ActionOnClose, _1);
+		uIIntentCustom.SetParam(ParamKey_SelectIndex, p1);
+		uIIntentCustom.SetParam(ParamKey_ActionOnClose, p2);
 		SoulAbyssNewHardCharacterSelectPanelUITask obj = UIManager.Instance.StartUITask(uIIntentCustom) as SoulAbyssNewHardCharacterSelectPanelUITask;
 		if (obj == null)
 		{
@@ -79,22 +80,22 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -141,7 +142,7 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_roundInfo = GameStaticVar.gamePlayer._0024CgD();
+			m_roundInfo = GameStaticVar.gamePlayer._0024EhD();
 			List<AbyssChallengePosEffectInfo> secondPosEffects = m_roundInfo.SecondPosEffects;
 			if (m_selectIndex >= secondPosEffects.Count)
 			{
@@ -153,12 +154,12 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 			List<AbyssChallengePosEffectInfo> secondPosEffects2 = m_roundInfo.SecondPosEffects;
 			m_posInfo = secondPosEffects2.GetValueSafely(m_selectIndex);
 			m_charId.Clear();
-			foreach (IStaticActor item in GameStaticVar.gamePlayer._0024QmD())
+			foreach (IStaticActor item in GameStaticVar.gamePlayer._0024SnD())
 			{
-				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item._0024MIC());
-				if (configDataCharacterInfo != null && !UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterLock, configDataCharacterInfo.ID, false))
+				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item._0024IJC());
+				if (configDataCharacterInfo != null && !UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_CharacterLock, configDataCharacterInfo.ID, p3: false))
 				{
-					m_charId.Add(item._0024MIC());
+					m_charId.Add(item._0024IJC());
 				}
 			}
 			m_charId.Sort(SortCharId);
@@ -179,16 +180,16 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 		List<CharAssistUint> list2 = new List<CharAssistUint>(list.Count);
 		foreach (int secondFormationCharId2 in m_roundInfo.SecondFormationCharIds)
 		{
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(secondFormationCharId2);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(secondFormationCharId2);
 			if (staticActor == null)
 			{
 				continue;
 			}
-			foreach (int item2 in staticActor._0024wJC())
+			foreach (int item2 in staticActor._0024TKC())
 			{
 				list2.Clear();
 				list2.AddRange(list);
-				if (BattleAssistHelper._0024XDb(item2, list2, out var _))
+				if (BattleAssistHelper._0024dEb(item2, list2, out var _))
 				{
 					if (!m_activeAssistList.Contains(item2))
 					{
@@ -203,25 +204,25 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 		}
 	}
 
-	private int SortCharId(int _1, int _1)
+	private int SortCharId(int p1, int p2)
 	{
 		int num = 0;
 		int num2 = 0;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
-		IStaticActor staticActor2 = GameStaticVar.gamePlayer._0024qmD(_1);
-		if (staticActor._0024eFC() == m_posInfo.Career)
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1);
+		IStaticActor staticActor2 = GameStaticVar.gamePlayer._0024snD(p2);
+		if (staticActor._0024ZgC() == m_posInfo.Career)
 		{
 			num += 2;
 		}
-		if (staticActor._0024cFC() == m_posInfo.Sign)
+		if (staticActor._0024XgC() == m_posInfo.Sign)
 		{
 			num++;
 		}
-		if (staticActor2._0024eFC() == m_posInfo.Career)
+		if (staticActor2._0024ZgC() == m_posInfo.Career)
 		{
 			num2 += 2;
 		}
-		if (staticActor2._0024cFC() == m_posInfo.Sign)
+		if (staticActor2._0024XgC() == m_posInfo.Sign)
 		{
 			num2++;
 		}
@@ -229,11 +230,11 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 		{
 			return num2 - num;
 		}
-		if (staticActor._0024dJC() != staticActor2._0024dJC())
+		if (staticActor._0024AKC() != staticActor2._0024AKC())
 		{
-			return staticActor2._0024dJC() - staticActor._0024dJC();
+			return staticActor2._0024AKC() - staticActor._0024AKC();
 		}
-		return _1 - _1;
+		return p1 - p2;
 	}
 
 	protected override void UpdateView()
@@ -241,14 +242,14 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 		m_mainCtrl.UpdatePanel(m_roundInfo, m_selectIndex, m_charId, m_activeAssistList, m_inactiveAssistList, IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.RefreshCharacterList));
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SoulAbyssNewHardCharacterSelectPanelUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (m_actionOnClose != null)
 			{
@@ -260,21 +261,21 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 		});
 	}
 
-	private void OnBattleButtonClick(UIControllerBase _1)
+	private void OnBattleButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("SoulAbyssNewHardCharacterSelectPanelUITask.OnBattleButtonClick");
 		SoulAbyssNewHardUtil.StartBattle(m_roundInfo, m_roundInfo.SecondHalfConfId);
 	}
 
-	private void OnLastHalfFormationHeroItemClick(int _1)
+	private void OnLastHalfFormationHeroItemClick(int p1)
 	{
 		Debug.Log("SoulAbyssNewHardCharacterSelectPanelUITask.OnLastHalfFormationHeroItemClick");
-		if (m_selectIndex == _1)
+		if (m_selectIndex == p1)
 		{
 			if (m_roundInfo.SecondFormationCharIds.GetValueSafely(m_selectIndex, 0) != 0)
 			{
-				SoulAbyssNewHardSetCharOfPosNetTask soulAbyssNewHardSetCharOfPosNetTask = new SoulAbyssNewHardSetCharOfPosNetTask(m_roundInfo.Round, _1, 0);
-				soulAbyssNewHardSetCharOfPosNetTask.EventOnStop += delegate
+				SoulAbyssNewHardSetCharOfPosNetTask soulAbyssNewHardSetCharOfPosNetTask = new SoulAbyssNewHardSetCharOfPosNetTask(m_roundInfo.Round, p1, 0);
+				soulAbyssNewHardSetCharOfPosNetTask.EventOnStop += (Task task) =>
 				{
 					StartUpdatePipeLine();
 				};
@@ -283,37 +284,37 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 		}
 		else
 		{
-			m_selectIndex = _1;
+			m_selectIndex = p1;
 			EnablePipelineStateMask(PipeLineStateMaskType.RefreshCharacterList);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnHeroItemClick(int _1)
+	private void OnHeroItemClick(int p1)
 	{
 		Debug.Log("SoulAbyssNewHardCharacterSelectPanelUITask.OnHeroItemClick");
-		if (m_roundInfo.SecondFormationCharIds.Contains(_1))
+		if (m_roundInfo.SecondFormationCharIds.Contains(p1))
 		{
-			if (m_roundInfo.SecondFormationCharIds.GetValueSafely(m_selectIndex, 0) != _1)
+			if (m_roundInfo.SecondFormationCharIds.GetValueSafely(m_selectIndex, 0) != p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_AlreadyDeployHero);
 				return;
 			}
-			_1 = 0;
+			p1 = 0;
 		}
-		SoulAbyssNewHardSetCharOfPosNetTask soulAbyssNewHardSetCharOfPosNetTask = new SoulAbyssNewHardSetCharOfPosNetTask(m_roundInfo.Round, m_selectIndex, _1);
-		soulAbyssNewHardSetCharOfPosNetTask.EventOnStop += delegate
+		SoulAbyssNewHardSetCharOfPosNetTask soulAbyssNewHardSetCharOfPosNetTask = new SoulAbyssNewHardSetCharOfPosNetTask(m_roundInfo.Round, m_selectIndex, p1);
+		soulAbyssNewHardSetCharOfPosNetTask.EventOnStop += (Task task) =>
 		{
-			CheckSceneActorEquipAndWeaponStone(_1);
+			CheckSceneActorEquipAndWeaponStone(p1);
 			StartUpdatePipeLine();
 		};
 		soulAbyssNewHardSetCharOfPosNetTask.Start();
 	}
 
-	private void OnAssistItemClick(int _1, GameObject _1)
+	private void OnAssistItemClick(int p1, GameObject p2)
 	{
 		Debug.Log("SoulAbyssNewHardCharacterSelectPanelUITask.OnAssistItemClick");
-		m_mainCtrl.ShowOrHideAssistDetailPanel(_1: true, _1, _1);
+		m_mainCtrl.ShowOrHideAssistDetailPanel(p1: true, p1, p2);
 	}
 
 	private void OnFormationDescButtonClick()
@@ -322,17 +323,17 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_AbysslChallengeNewHardFormationDesc);
 	}
 
-	private void CheckSceneActorEquipAndWeaponStone(int _1)
+	private void CheckSceneActorEquipAndWeaponStone(int p1)
 	{
-		if (GameStaticVar.gamePlayer._0024GsD(EquipSeparatorType.EquipSeparatorType_AbysslChallengeNewHard, _1) is StaticActor staticActor)
+		if (GameStaticVar.gamePlayer._0024ItD(EquipSeparatorType.EquipSeparatorType_AbysslChallengeNewHard, p1) is StaticActor p2)
 		{
-			GodDemonUIUtil.ShowFormationTips(staticActor, m_roundInfo.SecondFormationCharIds, (int num) => GameStaticVar.gamePlayer._0024GsD(EquipSeparatorType.EquipSeparatorType_AbysslChallengeNewHard, num) as StaticActor);
+			GodDemonUIUtil.ShowFormationTips(p2, m_roundInfo.SecondFormationCharIds, (int p3) => GameStaticVar.gamePlayer._0024ItD(EquipSeparatorType.EquipSeparatorType_AbysslChallengeNewHard, p3) as StaticActor);
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_selectIndex = uIIntentCustom.GetStructParam<int>(ParamKey_SelectIndex);
 			m_actionOnClose = uIIntentCustom.GetClassParam<Action>(ParamKey_ActionOnClose);
@@ -348,13 +349,13 @@ public class SoulAbyssNewHardCharacterSelectPanelUITask(string _1) : UITask(type
 	{
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

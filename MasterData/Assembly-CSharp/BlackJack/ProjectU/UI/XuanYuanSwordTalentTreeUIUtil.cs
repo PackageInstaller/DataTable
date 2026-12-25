@@ -9,15 +9,15 @@ public static class XuanYuanSwordTalentTreeUIUtil
 {
 	private static ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public static bool CanEnterTalentTree(int _1)
+	public static bool CanEnterTalentTree(int p1)
 	{
-		bool result = !UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_XuanYuanSwordTalentTree, _1: false);
-		if (XuanYuanSwordMainUtil.IsClimbingTower(_1))
+		bool result = !UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_XuanYuanSwordTalentTree, p2: false);
+		if (XuanYuanSwordMainUtil.IsClimbingTower(p1))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_XuanYuanSwordCanNotEnterTalentTreeTip);
 			result = false;
 		}
-		if (!PlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_ClimbTowerTalent, out var _))
+		if (!PlayerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_ClimbTowerTalent, out var _))
 		{
 			result = false;
 		}
@@ -28,9 +28,9 @@ public static class XuanYuanSwordTalentTreeUIUtil
 		return result;
 	}
 
-	public static int GetTalentNodeLevel(int _1)
+	public static int GetTalentNodeLevel(int p1)
 	{
-		ConfigDataClimbTowerTalentTreeNodeInfo configDataClimbTowerTalentTreeNodeInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTalentTreeNodeInfo(_1);
+		ConfigDataClimbTowerTalentTreeNodeInfo configDataClimbTowerTalentTreeNodeInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTalentTreeNodeInfo(p1);
 		if (configDataClimbTowerTalentTreeNodeInfo != null)
 		{
 			int num = 0;
@@ -52,7 +52,7 @@ public static class XuanYuanSwordTalentTreeUIUtil
 					num = 0;
 					break;
 				}
-				if (PlayerContext.GamePlayer._0024RUd(num))
+				if (PlayerContext.GamePlayer._0024TVd(num))
 				{
 					break;
 				}

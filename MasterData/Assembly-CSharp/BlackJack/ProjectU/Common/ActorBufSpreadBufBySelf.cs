@@ -9,84 +9,84 @@ public class ActorBufSpreadBufBySelf : ActorBufTriggerable
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	public ActorBufSpreadBufBySelf(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufSpreadBufBySelf(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024Ks(), _0024ls(), _0024Ls());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024Ls(), _0024ms(), _0024Ms());
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		_0024ks();
+		m_bufEffectTargetsCollector._0024plC();
+		_0024ls();
 	}
 
-	protected void _0024ks()
+	protected void _0024ls()
 	{
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		return _0024JkC().Count > 0;
+		return _0024hlC().Count > 0;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		m_owner._0024Cab();
-		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024ms());
+		m_owner._0024hAb();
+		ConfigDataBufCategorySetInfo configDataBufCategorySetInfo = ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(_0024ns());
 		if (configDataBufCategorySetInfo == null)
 		{
-			DebugUtility._0024rdb("ActorBufSpreadBufBySelf::OnTriggerAction bufCategorySetInfo == null BufCategorySetId:{0}", _0024ms());
+			DebugUtility._0024WDb("ActorBufSpreadBufBySelf::OnTriggerAction bufCategorySetInfo == null BufCategorySetId:{0}", _0024ns());
 			return;
 		}
 		RepeatedField<BufCategory> categories = configDataBufCategorySetInfo.Categories;
 		int num = 0;
-		foreach (ActorBufBase item in m_owner._0024PgC().ToList())
+		foreach (ActorBufBase item in m_owner._0024LhC().ToList())
 		{
 			if (!item._0024kl() && item._0024Dl(categories) && item.Config.CanSpread)
 			{
-				BattleActorChar battleActorChar = ((item._0024bl() != null) ? item._0024bl() : m_owner);
-				ActorBufTriggerHelper._0024xu(_0024JkC(), item._0024wK(), item._0024xK(), item._0024Fl(), BufSrcType.BuffApply, battleActorChar, null, this);
-				if (++num >= _0024Ms() && _0024Ms() > 0)
+				BattleActorChar p = ((item._0024bl() != null) ? item._0024bl() : m_owner);
+				ActorBufTriggerHelper._0024Yu(_0024hlC(), item._0024wK(), item._0024xK(), item._0024Fl(), BufSrcType.BuffApply, p, null, this);
+				if (++num >= _0024Ns() && _0024Ns() > 0)
 				{
 					break;
 				}
 			}
 		}
-		m_owner._0024Cab();
-	}
-
-	private int _0024Ks()
-	{
-		return m_confInfo.FuncParams.get_Item(0);
-	}
-
-	private int _0024ls()
-	{
-		return m_confInfo.FuncParams.get_Item(1);
+		m_owner._0024hAb();
 	}
 
 	private int _0024Ls()
 	{
-		return m_confInfo.FuncParams.get_Item(2);
+		return m_confInfo.FuncParams.get_Item(0);
 	}
 
 	private int _0024ms()
 	{
-		return m_confInfo.FuncParams.get_Item(3);
+		return m_confInfo.FuncParams.get_Item(1);
 	}
 
 	private int _0024Ms()
+	{
+		return m_confInfo.FuncParams.get_Item(2);
+	}
+
+	private int _0024ns()
+	{
+		return m_confInfo.FuncParams.get_Item(3);
+	}
+
+	private int _0024Ns()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}

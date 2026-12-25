@@ -38,16 +38,16 @@ public class FlopGameCollectionTabUIController : UIControllerBase
 		EventOnTabClick = null;
 	}
 
-	public void Refresh(int _1, string _1, bool _1, bool _1)
+	public void Refresh(int p1, string p2, bool p3, bool p4)
 	{
-		tabId = _1;
-		isSelect = _1;
-		m_tabTxt.text = _1;
-		m_redPointObj.SetActiveSafely(_1);
-		m_rootStateCtrl.SetToUIStateExtra(_1 ? "Activate" : "Inactivate", false, false);
+		tabId = p1;
+		isSelect = p4;
+		m_tabTxt.text = p2;
+		m_redPointObj.SetActiveSafely(p3);
+		m_rootStateCtrl.SetToUIStateExtra(p4 ? "Activate" : "Inactivate", p2: false, p3: false);
 	}
 
-	private void OnTabClick(UIControllerBase _1)
+	private void OnTabClick(UIControllerBase p1)
 	{
 		if (EventOnTabClick != null)
 		{

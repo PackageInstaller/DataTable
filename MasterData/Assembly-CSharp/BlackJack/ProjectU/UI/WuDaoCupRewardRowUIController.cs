@@ -31,39 +31,39 @@ public class WuDaoCupRewardRowUIController : UIControllerBase
 		AddSlotController(m_item3Root);
 	}
 
-	public void UpdateRow(WuDaoCupRewardRowData _1)
+	public void UpdateRow(WuDaoCupRewardRowData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		SetProsperityState(_1.ProsperityConfig);
+		SetProsperityState(p1.ProsperityConfig);
 		for (int i = 0; i < m_slotCtrlList.Count; i++)
 		{
-			bool flag = i < _1.RewardSlots.Count;
+			bool flag = i < p1.RewardSlots.Count;
 			m_slotCtrlList.get_Item(i).SetActiveSafely(flag);
 			if (flag)
 			{
-				m_slotCtrlList.get_Item(i).UpdateSlot(_1.RewardSlots.get_Item(i));
+				m_slotCtrlList.get_Item(i).UpdateSlot(p1.RewardSlots.get_Item(i));
 			}
 		}
 	}
 
-	private void AddSlotController(GameObject _1)
+	private void AddSlotController(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			WuDaoCupRewardSlotUIController item = GameObjectUtility.AddControllerToGameObject<WuDaoCupRewardSlotUIController>(_1);
+			WuDaoCupRewardSlotUIController item = GameObjectUtility.AddControllerToGameObject<WuDaoCupRewardSlotUIController>(p1);
 			m_slotCtrlList.Add(item);
 		}
 	}
 
-	private void SetProsperityState(ConfigDataWuDaoCupProsperityInfo _1)
+	private void SetProsperityState(ConfigDataWuDaoCupProsperityInfo p1)
 	{
-		if (!(m_titleStateCtrl == null) && _1 != null)
+		if (!(m_titleStateCtrl == null) && p1 != null)
 		{
-			int num = _1.Level;
+			int num = p1.Level;
 			if (num <= 0)
 			{
 				num = 1;
@@ -72,7 +72,7 @@ public class WuDaoCupRewardRowUIController : UIControllerBase
 			{
 				num = 6;
 			}
-			m_titleStateCtrl.SetToUIStateExtra($"Title_{num:00}", true);
+			m_titleStateCtrl.SetToUIStateExtra($"Title_{num:00}", p2: true);
 		}
 	}
 }

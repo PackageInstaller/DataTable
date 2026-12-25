@@ -39,30 +39,30 @@ public class GuildDynamicUIController : UIControllerBase
 		m_scrollPool.GetPoolInfoByName(GuildDynamicItemManagerUIController.m_managerPool).prefab.GetOrAddComponent<GuildDynamicItemManagerUIController>();
 	}
 
-	public void ShowDynamic(List<GuildMomentInfo> _1, IEnumerable<GuildMomentInfo> _1, bool _1)
+	public void ShowDynamic(List<GuildMomentInfo> p1, IEnumerable<GuildMomentInfo> p2, bool p3)
 	{
-		int num = _1?.Count ?? 0;
-		_1?.Count();
-		m_serverList = _1;
-		m_momentList = _1;
+		int num = p1?.Count ?? 0;
+		p2?.Count();
+		m_serverList = p2;
+		m_momentList = p1;
 		m_noneTip.SetActiveSafely(num <= 0);
 		m_scrollView.totalCount = num;
-		if (!_1 && num > 0)
+		if (!p3 && num > 0)
 		{
 			Vector2 normalizedPosition = m_scrollView.normalizedPosition;
-			int num2 = ((m_scrollView.StartItemIndex < num - 1) ? m_scrollView.StartItemIndex : 0);
-			m_scrollView.RefillCells(num2, _1: false);
+			int p4 = ((m_scrollView.StartItemIndex < num - 1) ? m_scrollView.StartItemIndex : 0);
+			m_scrollView.RefillCells(p4, p2: false);
 			m_scrollView.normalizedPosition = normalizedPosition;
 		}
 		else
 		{
-			m_scrollView.RefillCellsFromEnd(_1: false);
+			m_scrollView.RefillCellsFromEnd(p1: false);
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		GuildDynamicItemManagerUIController component = _1.GetComponent<GuildDynamicItemManagerUIController>();
+		GuildDynamicItemManagerUIController component = p2.GetComponent<GuildDynamicItemManagerUIController>();
 		if (!(null == component))
 		{
 			component.InitPool(m_scrollPool);
@@ -72,36 +72,36 @@ public class GuildDynamicUIController : UIControllerBase
 		}
 	}
 
-	private void OnUIItemNeedFill(UIControllerBase _1)
+	private void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		GuildDynamicItemManagerUIController guildDynamicItemManagerUIController = _1 as GuildDynamicItemManagerUIController;
-		GuildMomentInfo guildMomentInfo = m_momentList.get_Item(guildDynamicItemManagerUIController.ItemIndex);
-		guildDynamicItemManagerUIController.UpdateInfo(guildMomentInfo, IsServerDel(guildMomentInfo));
+		GuildDynamicItemManagerUIController guildDynamicItemManagerUIController = p1 as GuildDynamicItemManagerUIController;
+		GuildMomentInfo p2 = m_momentList.get_Item(guildDynamicItemManagerUIController.ItemIndex);
+		guildDynamicItemManagerUIController.UpdateInfo(p2, IsServerDel(p2));
 	}
 
-	private bool IsServerDel(GuildMomentInfo _1)
+	private bool IsServerDel(GuildMomentInfo p1)
 	{
-		if (_1 == null || m_serverList == null || m_serverList.Count() < 1)
+		if (p1 == null || m_serverList == null || m_serverList.Count() < 1)
 		{
 			return true;
 		}
-		return !m_serverList.Contains(_1);
+		return !m_serverList.Contains(p1);
 	}
 
-	private void OnItemMomentClick(GuildMomentInfo _1)
+	private void OnItemMomentClick(GuildMomentInfo p1)
 	{
 		if (EventOnItemMomentClick != null)
 		{
-			EventOnItemMomentClick(_1);
+			EventOnItemMomentClick(p1);
 		}
 	}
 
-	private void OnItemHeadClick(GuildMomentInfo _1)
+	private void OnItemHeadClick(GuildMomentInfo p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024ojD()))
+		if (p1 != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && !(p1.UserId == projectUPlayerContext.GamePlayer._0024qkD()))
 		{
-			GuildMemberInfo guildMemeberInfoByUserId = GuildUIUtil.GetGuildMemeberInfoByUserId(_1.UserId);
+			GuildMemberInfo guildMemeberInfoByUserId = GuildUIUtil.GetGuildMemeberInfoByUserId(p1.UserId);
 			if (guildMemeberInfoByUserId != null && EventOnItemHeadClick != null)
 			{
 				EventOnItemHeadClick(guildMemeberInfoByUserId);

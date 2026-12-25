@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SpringMusicSelectUITask(string _1) : BaseMusicGameUITask(typeof(SpringMusicSelectUITask).Name)
+public class SpringMusicSelectUITask(string p1) : BaseMusicGameUITask(typeof(SpringMusicSelectUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -66,7 +66,7 @@ public class SpringMusicSelectUITask(string _1) : BaseMusicGameUITask(typeof(Spr
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool StartTask(UIIntent _1, Action _1 = null)
+	public static bool StartTask(UIIntent p1, Action p2 = null)
 	{
 		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SpringLionDance))
 		{
@@ -84,8 +84,8 @@ public class SpringMusicSelectUITask(string _1) : BaseMusicGameUITask(typeof(Spr
 			return false;
 		}
 		string name = typeof(SpringMusicSelectUITask).Name;
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is SpringMusicSelectUITask))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is SpringMusicSelectUITask))
 		{
 			Debug.LogError($"start {name} error");
 			return false;
@@ -93,9 +93,9 @@ public class SpringMusicSelectUITask(string _1) : BaseMusicGameUITask(typeof(Spr
 		return true;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -108,9 +108,9 @@ public class SpringMusicSelectUITask(string _1) : BaseMusicGameUITask(typeof(Spr
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override List<string> CollectAllDynamicResForLoad()
@@ -148,17 +148,17 @@ public class SpringMusicSelectUITask(string _1) : BaseMusicGameUITask(typeof(Spr
 		base.OnDevKeyUp();
 	}
 
-	public override void OnCardSelect(SpringMusicCardController _1, bool _1)
+	public override void OnCardSelect(SpringMusicCardController p1, bool p2)
 	{
-		base.OnCardSelect(_1, _1);
-		ConfigDataMusicalSongInfo songInfo = _1.m_songInfo;
-		if (_1)
+		base.OnCardSelect(p1, p2);
+		ConfigDataMusicalSongInfo songInfo = p1.m_songInfo;
+		if (p2)
 		{
 			string text = string.Empty;
 			ILBSpringFestivalLionDanceOperationalActivityBase lionDanceActivity = SpringMusicDataHelper.GetLionDanceActivity();
 			if (lionDanceActivity != null)
 			{
-				text = MusicGameUIUtils.GetSongUnlockTimeFormatText(lionDanceActivity._0024Mje(songInfo.ID));
+				text = MusicGameUIUtils.GetSongUnlockTimeFormatText(lionDanceActivity._0024BKe(songInfo.ID));
 			}
 			m_uiCtrl.m_txtTopUnlockTime.text = text;
 		}
@@ -167,7 +167,7 @@ public class SpringMusicSelectUITask(string _1) : BaseMusicGameUITask(typeof(Spr
 	public override void Quit()
 	{
 		base.Quit();
-		Singleton<EventManager>.Instance._0024vNb(EventID.SpringFestival_RedPointUpdate);
+		Singleton<EventManager>.Instance._0024bOb(EventID.SpringFestival_RedPointUpdate);
 	}
 
 	public override GameFunctionType GetGameFunctionType()
@@ -182,25 +182,25 @@ public class SpringMusicSelectUITask(string _1) : BaseMusicGameUITask(typeof(Spr
 
 	public override string GetTitleText()
 	{
-		return ConfigDataUtils._0024nGb(StringTableId.StringTableId_MusicGameTitle1);
+		return ConfigDataUtils._0024thb(StringTableId.StringTableId_MusicGameTitle1);
 	}
 
-	public override bool IsSongUnlock(int _1)
+	public override bool IsSongUnlock(int p1)
 	{
-		return SpringMusicDataHelper.IsUnlockSong(_1);
+		return SpringMusicDataHelper.IsUnlockSong(p1);
 	}
 
-	public override int GetEasySongHighestScore(MusicalSongType _1, out ConfigDataMusicalSongInfo _1)
+	public override int GetEasySongHighestScore(MusicalSongType p1, out ConfigDataMusicalSongInfo p2)
 	{
-		return SpringMusicDataHelper.GetEasySongHighestScore(_1, out _1);
+		return SpringMusicDataHelper.GetEasySongHighestScore(p1, out p2);
 	}
 
-	public override int GetHardSongHighestScore(MusicalSongType _1, out ConfigDataMusicalSongInfo _1)
+	public override int GetHardSongHighestScore(MusicalSongType p1, out ConfigDataMusicalSongInfo p2)
 	{
-		return SpringMusicDataHelper.GetHardSongHighestScore(_1, out _1);
+		return SpringMusicDataHelper.GetHardSongHighestScore(p1, out p2);
 	}
 
-	protected override bool CheckOnCardClick(SpringMusicCardController _1)
+	protected override bool CheckOnCardClick(SpringMusicCardController p1)
 	{
 		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SpringLionDance))
 		{
@@ -214,15 +214,15 @@ public class SpringMusicSelectUITask(string _1) : BaseMusicGameUITask(typeof(Spr
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			return false;
 		}
-		if (!SpringMusicDataHelper.IsUnlockSong(_1.m_songInfo.ID) || !_1.m_isUnlock)
+		if (!SpringMusicDataHelper.IsUnlockSong(p1.m_songInfo.ID) || !p1.m_isUnlock)
 		{
 			string text = string.Empty;
 			if (lionDanceActivity != null)
 			{
-				text = MusicGameUIUtils.GetSongUnlockTimeFormatText(lionDanceActivity._0024Mje(_1.m_songInfo.ID));
+				text = MusicGameUIUtils.GetSongUnlockTimeFormatText(lionDanceActivity._0024BKe(p1.m_songInfo.ID));
 				TipWindowUITask.ShowTipWindow(text);
 			}
-			BaseMusicGameUITask.Log($"曲目ID'{_1.m_songInfo.ID}'还未解锁 {text}");
+			BaseMusicGameUITask.Log($"曲目ID'{p1.m_songInfo.ID}'还未解锁 {text}");
 			return false;
 		}
 		return true;
@@ -236,17 +236,17 @@ public class SpringMusicSelectUITask(string _1) : BaseMusicGameUITask(typeof(Spr
 	public override void RefreshRedPoint()
 	{
 		bool flag = SpringMusicDataHelper.HasLionDanceAchievementRedPoint();
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SPRINGFESTIVAL_LIONDANCE_ACHIEVEMENT, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_SPRINGFESTIVAL_LIONDANCE_ACHIEVEMENT, flag ? 1 : 0);
 	}
 
-	public override void MarkRedPointsAsRead(List<int> _1)
+	public override void MarkRedPointsAsRead(List<int> p1)
 	{
-		SpringMusicDataHelper.MarkUnlockSongAsRead(_1);
+		SpringMusicDataHelper.MarkUnlockSongAsRead(p1);
 	}
 
-	public override void HandleCompleteNetTask(MusicalEvaluateType _1)
+	public override void HandleCompleteNetTask(MusicalEvaluateType p1)
 	{
-		SpringMusicCompleteNetTask springMusicCompleteNetTask = new SpringMusicCompleteNetTask(m_curGameSong.ID, m_scoreMgr.Score, m_scoreMgr.ComboSum, m_scoreMgr.HitSum, _1);
+		SpringMusicCompleteNetTask springMusicCompleteNetTask = new SpringMusicCompleteNetTask(m_curGameSong.ID, m_scoreMgr.Score, m_scoreMgr.ComboSum, m_scoreMgr.HitSum, p1);
 		springMusicCompleteNetTask.EventOnStop += (Task task) =>
 		{
 			SpringMusicCompleteNetTask springMusicCompleteNetTask2 = task as SpringMusicCompleteNetTask;
@@ -261,7 +261,7 @@ public class SpringMusicSelectUITask(string _1) : BaseMusicGameUITask(typeof(Spr
 				Debug.Log("SpringMusicCompleteNetTask resultCode " + result);
 				if (result == 0)
 				{
-					OpenResultUI(m_scoreMgr.Score, _1, springMusicCompleteNetTask2.ResponseBagItems);
+					OpenResultUI(m_scoreMgr.Score, p1, springMusicCompleteNetTask2.ResponseBagItems);
 				}
 				else
 				{
@@ -273,7 +273,7 @@ public class SpringMusicSelectUITask(string _1) : BaseMusicGameUITask(typeof(Spr
 		springMusicCompleteNetTask.Start();
 	}
 
-	public override void HandleGuideScript(GuideObjectBinder _1)
+	public override void HandleGuideScript(GuideObjectBinder p1)
 	{
 	}
 }

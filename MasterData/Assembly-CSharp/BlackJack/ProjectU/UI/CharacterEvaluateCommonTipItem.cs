@@ -15,10 +15,10 @@ public class CharacterEvaluateCommonTipItem : UIControllerBase
 	[AutoBind("./RecommendValueText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_txtNext;
 
-	public void Show(CharacterUtil.EvaluateLv _1, int _1, int _1)
+	public void Show(CharacterUtil.EvaluateLv p1, int p2, int p3)
 	{
-		CharacterEvaluateTipUIController.SetELvState(m_stateCur, _1);
-		m_txtCur.text = _1.ToString();
-		m_txtNext.text = _1.ToString();
+		CharacterEvaluateTipUIController.SetELvState(m_stateCur, p1);
+		m_txtCur.text = p2.ToString();
+		m_txtNext.text = p3.ToString();
 	}
 }

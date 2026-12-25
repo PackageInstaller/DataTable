@@ -44,16 +44,16 @@ public class CampMusicUIController : UIControllerBase
 		UpdateDiscIcon();
 	}
 
-	public void SetSelectedItem(int _1)
+	public void SetSelectedItem(int p1)
 	{
-		if (m_selectedMusicId == _1)
+		if (m_selectedMusicId == p1)
 		{
 			return;
 		}
-		m_selectedMusicId = _1;
+		m_selectedMusicId = p1;
 		foreach (CampMusicGroupUIController group in m_groupList)
 		{
-			group.SetSelectedMusic(_1);
+			group.SetSelectedMusic(p1);
 		}
 		UpdateDiscIcon();
 	}
@@ -95,7 +95,7 @@ public class CampMusicUIController : UIControllerBase
 		{
 			return;
 		}
-		if (m_selectedMusicId != GameStaticVar.gamePlayer._0024aLD() && CampMapTask.IsActive)
+		if (m_selectedMusicId != GameStaticVar.gamePlayer._0024cMD() && CampMapTask.IsActive)
 		{
 			CampMapTask.Instance.PlayCampMusic();
 		}
@@ -111,7 +111,7 @@ public class CampMusicUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_groupPool.Setup(m_musicGroupItem, m_content);
-		m_musicGroupItem.SetActiveSafely(_1: false);
+		m_musicGroupItem.SetActiveSafely(p2: false);
 	}
 
 	private void UpdateList()
@@ -143,9 +143,9 @@ public class CampMusicUIController : UIControllerBase
 		{
 			if (dictionary.TryGetValue((CampMusicType)item2.ID, out var value))
 			{
-				bool  = false;
-				CampMusicGroupUIController campMusicGroupUIController = m_groupPool.Allocate(out );
-				if ()
+				bool p = false;
+				CampMusicGroupUIController campMusicGroupUIController = m_groupPool.Allocate(out p);
+				if (p)
 				{
 					campMusicGroupUIController.EventOnItemClick += OnItemClick;
 				}
@@ -159,32 +159,32 @@ public class CampMusicUIController : UIControllerBase
 	{
 		if (m_selectedMusicId < 0)
 		{
-			m_discIcon.SetActiveSafely(_1: false);
+			m_discIcon.SetActiveSafely(p2: false);
 			return;
 		}
 		ConfigDataCampMusicInfo configDataCampMusicInfo = ConfigDataLoader.Instance.GetConfigDataCampMusicInfo(m_selectedMusicId);
 		if (configDataCampMusicInfo == null)
 		{
-			m_discIcon.SetActiveSafely(_1: false);
+			m_discIcon.SetActiveSafely(p2: false);
 			return;
 		}
-		m_discIcon.SetActiveSafely(_1: true);
+		m_discIcon.SetActiveSafely(p2: true);
 		m_discIcon.sprite = AssetUtility.GetSprite(configDataCampMusicInfo.MusicIconPath);
 	}
 
-	private void OnItemClick(CampMusicUIItemController _1)
+	private void OnItemClick(CampMusicUIItemController p1)
 	{
-		if (_1.m_config == null || m_selectedMusicId == _1.m_config.ID)
+		if (p1.m_config == null || m_selectedMusicId == p1.m_config.ID)
 		{
 			return;
 		}
-		m_selectedMusicId = _1.m_config.ID;
+		m_selectedMusicId = p1.m_config.ID;
 		foreach (CampMusicGroupUIController group in m_groupList)
 		{
 			group.SetSelectedMusic(m_selectedMusicId);
 		}
 		UpdateDiscIcon();
-		EventOnItemClick?.Invoke(_1);
+		EventOnItemClick?.Invoke(p1);
 	}
 
 	private void ScrollToSelectedMusic()

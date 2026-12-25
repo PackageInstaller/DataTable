@@ -48,9 +48,9 @@ public class CTriditionalStyleType2CharListItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		ConfigDataCTriditionalStyleExtCharsInfo configDataCTriditionalStyleExtCharsInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleExtCharsInfo(_1);
+		ConfigDataCTriditionalStyleExtCharsInfo configDataCTriditionalStyleExtCharsInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleExtCharsInfo(p1);
 		if (configDataCTriditionalStyleExtCharsInfo == null)
 		{
 			return;
@@ -70,18 +70,18 @@ public class CTriditionalStyleType2CharListItemUIController : UIControllerBase
 			if (i < configDataCTriditionalStyleExtCharsInfo.CharBufGroupList.Count)
 			{
 				ConfigDataCTriditionalStyleBufGroupInfo configDataCTriditionalStyleBufGroupInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleBufGroupInfo(configDataCTriditionalStyleExtCharsInfo.CharBufGroupList.get_Item(i));
-				int num = configDataCTriditionalStyleBufGroupInfo?.BufList.GetValueSafely(configDataCTriditionalStyleBufGroupInfo.BufList.Count - 1, 0) ?? 0;
-				m_bufItemList.get_Item(i).UpdateBuf(num, configDataCTriditionalStyleExtCharsInfo.BuffDesc);
-				m_bufItemList.get_Item(i).SetActiveSafely(_1: true);
+				int p2 = configDataCTriditionalStyleBufGroupInfo?.BufList.GetValueSafely(configDataCTriditionalStyleBufGroupInfo.BufList.Count - 1, 0) ?? 0;
+				m_bufItemList.get_Item(i).UpdateBuf(p2, configDataCTriditionalStyleExtCharsInfo.BuffDesc);
+				m_bufItemList.get_Item(i).SetActiveSafely(p2: true);
 			}
 			else if (i - configDataCTriditionalStyleExtCharsInfo.CharBufGroupList.Count < configDataCTriditionalStyleExtCharsInfo.CharAssistList.Count)
 			{
 				m_bufItemList.get_Item(i).UpdateBattleAssist(configDataCTriditionalStyleExtCharsInfo.CharAssistList.get_Item(i - configDataCTriditionalStyleExtCharsInfo.CharBufGroupList.Count).BattleAssistId);
-				m_bufItemList.get_Item(i).SetActiveSafely(_1: true);
+				m_bufItemList.get_Item(i).SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_bufItemList.get_Item(i).SetActiveSafely(_1: false);
+				m_bufItemList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 	}

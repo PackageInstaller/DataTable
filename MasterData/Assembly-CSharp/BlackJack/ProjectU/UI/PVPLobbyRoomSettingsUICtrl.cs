@@ -160,7 +160,7 @@ public class PVPLobbyRoomSettingsUICtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_mapItemObj.SetActiveSafely(_1: false);
+		m_mapItemObj.SetActiveSafely(p2: false);
 		m_mapPool.Setup(m_mapItemObj, m_mapContent);
 		m_mapIdList = ConfigDataPVPLobbySetupInfo.Default.BattleSceneIds;
 		m_quitBtn.onClick.AddListener(OnQuitBtnClick);
@@ -178,11 +178,11 @@ public class PVPLobbyRoomSettingsUICtrl : UIControllerBase
 		});
 		m_bpOpenBtn.onClick.AddListener(() =>
 		{
-			OnSetBanPick(_1: true);
+			OnSetBanPick(p1: true);
 		});
 		m_bpCloseBtn.onClick.AddListener(() =>
 		{
-			OnSetBanPick(_1: false);
+			OnSetBanPick(p1: false);
 		});
 		m_roomNameInput.characterLimit = PVPLobbyUtils.m_roomNameLength;
 		m_roomPwdInput.characterLimit = PVPLobbyUtils.m_roomPwdLength;
@@ -260,16 +260,16 @@ public class PVPLobbyRoomSettingsUICtrl : UIControllerBase
 		}
 	}
 
-	public UIProcess CreateShowUIProcess(bool _1)
+	public UIProcess CreateShowUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(PVPLobbyRoomInitInfo _1, PVPLobbyettingsType _1)
+	public void UpdateView(PVPLobbyRoomInitInfo p1, PVPLobbyettingsType p2)
 	{
-		m_roomInitInfo = _1;
-		m_panleType = _1;
+		m_roomInitInfo = p1;
+		m_panleType = p2;
 		if (m_panleType == PVPLobbyettingsType.Normal)
 		{
 			m_panleStateCtrl.SetToUIStateExtra("GuiZe");
@@ -334,7 +334,7 @@ public class PVPLobbyRoomSettingsUICtrl : UIControllerBase
 			}
 			m_rankSliderText.SetTextSafely(configDataPeakArenaDanInfo.Name);
 		}
-		PVPLobbyBattleModeType pVPLobbyBattleModeType = m_roomInitInfo._0024ikb();
+		PVPLobbyBattleModeType pVPLobbyBattleModeType = m_roomInitInfo._0024oKb();
 		SetBtnSel(m_zhuLuBtn, pVPLobbyBattleModeType == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPNormal || pVPLobbyBattleModeType == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPBanPic);
 		SetBtnSel(m_qunXiongBtn, pVPLobbyBattleModeType == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus);
 		bool flag = pVPLobbyBattleModeType == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPBanPic || pVPLobbyBattleModeType == PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus;
@@ -343,49 +343,49 @@ public class PVPLobbyRoomSettingsUICtrl : UIControllerBase
 		int num = m_roomInitInfo.GameInitParams.get_Item(GameInitParamType.PVPLobby_FormationCharNum);
 		for (int i = 0; i < m_pvpConf.FormationChars.Count && m_charNumBtnList.Count > i; i++)
 		{
-			Button button = m_charNumBtnList.get_Item(i);
-			SetBtnSel(button, num == m_pvpConf.FormationChars.get_Item(i));
+			Button p = m_charNumBtnList.get_Item(i);
+			SetBtnSel(p, num == m_pvpConf.FormationChars.get_Item(i));
 		}
 		int num2 = m_roomInitInfo.GameInitParams.get_Item(GameInitParamType.PVPLobby_RoundNumMax);
 		for (int j = 0; j < m_pvpConf.RoundTotals.Count && m_roundNumBtnList.Count > j; j++)
 		{
-			Button button2 = m_roundNumBtnList.get_Item(j);
-			SetBtnSel(button2, num2 == m_pvpConf.RoundTotals.get_Item(j));
+			Button p2 = m_roundNumBtnList.get_Item(j);
+			SetBtnSel(p2, num2 == m_pvpConf.RoundTotals.get_Item(j));
 		}
 		int num3 = m_roomInitInfo.GameInitParams.get_Item(GameInitParamType.PVPLobby_BackupTime);
 		for (int k = 0; k < m_pvpConf.BackupTimes.Count && m_backUpTimeBtnList.Count > k; k++)
 		{
-			Button button3 = m_backUpTimeBtnList.get_Item(k);
-			SetBtnSel(button3, num3 == m_pvpConf.BackupTimes.get_Item(k));
+			Button p3 = m_backUpTimeBtnList.get_Item(k);
+			SetBtnSel(p3, num3 == m_pvpConf.BackupTimes.get_Item(k));
 		}
 		int num4 = m_roomInitInfo.GameInitParams.get_Item(GameInitParamType.PVPLobby_RoundTime);
 		for (int l = 0; l < m_pvpConf.RoundTimes.Count && m_roundTimeBtnList.Count > l; l++)
 		{
-			Button button4 = m_roundTimeBtnList.get_Item(l);
-			SetBtnSel(button4, num4 == m_pvpConf.RoundTimes.get_Item(l));
+			Button p4 = m_roundTimeBtnList.get_Item(l);
+			SetBtnSel(p4, num4 == m_pvpConf.RoundTimes.get_Item(l));
 		}
 	}
 
-	private void SetBtnSel(Button _1, bool _1)
+	private void SetBtnSel(Button p1, bool p2)
 	{
-		CommonUIStateController componentInChildren = _1.GetComponentInChildren<CommonUIStateController>();
+		CommonUIStateController componentInChildren = p1.GetComponentInChildren<CommonUIStateController>();
 		if ((bool)componentInChildren)
 		{
-			componentInChildren.SetToUIStateExtra(_1 ? "Select" : "Unselect", true);
+			componentInChildren.SetToUIStateExtra(p2 ? "Select" : "Unselect", p2: true);
 		}
 	}
 
-	public void ClearInputFile(string _1, string _1)
+	public void ClearInputFile(string p1, string p2)
 	{
-		if (_1 == null || _1.Length == 0)
+		if (p1 == null || p1.Length == 0)
 		{
-			m_roomNameInput.text = string.Format(StringTableId.StringTableId_PVPLobbyRoomNameSetting.GetString(), GameStaticVar.gamePlayer._0024gyD().Name);
+			m_roomNameInput.text = string.Format(StringTableId.StringTableId_PVPLobbyRoomNameSetting.GetString(), GameStaticVar.gamePlayer._0024izD().Name);
 		}
 		else
 		{
-			m_roomNameInput.text = _1;
+			m_roomNameInput.text = p1;
 		}
-		m_roomPwdInput.text = _1;
+		m_roomPwdInput.text = p2;
 	}
 
 	private void OnQuitBtnClick()
@@ -420,69 +420,69 @@ public class PVPLobbyRoomSettingsUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnRankSliderChange(float _1)
+	private void OnRankSliderChange(float p1)
 	{
 		if (EventOnRankSliderChange != null)
 		{
-			EventOnRankSliderChange((int)_1);
+			EventOnRankSliderChange((int)p1);
 		}
 	}
 
-	private void OnMapSelectBtnClick(int _1)
+	private void OnMapSelectBtnClick(int p1)
 	{
 		if (EventOnMapSelectBtnClick != null)
 		{
-			EventOnMapSelectBtnClick(_1);
+			EventOnMapSelectBtnClick(p1);
 		}
 	}
 
-	private void OnSetBattleMode(PVPLobbyBattleModeType _1)
+	private void OnSetBattleMode(PVPLobbyBattleModeType p1)
 	{
 		if (EventOnSetBattleMode != null)
 		{
-			EventOnSetBattleMode(_1);
+			EventOnSetBattleMode(p1);
 		}
 	}
 
-	private void OnSetBanPick(bool _1)
+	private void OnSetBanPick(bool p1)
 	{
 		if (EventOnSetBanPick != null)
 		{
-			EventOnSetBanPick(_1);
+			EventOnSetBanPick(p1);
 		}
 	}
 
-	private void OnSetFormationCharNum(int _1)
+	private void OnSetFormationCharNum(int p1)
 	{
 		if (EventOnSetFormationCharNum != null)
 		{
-			EventOnSetFormationCharNum(_1);
+			EventOnSetFormationCharNum(p1);
 		}
 	}
 
-	private void OnSetOtherSetting(GameInitParamType _1, int _1)
+	private void OnSetOtherSetting(GameInitParamType p1, int p2)
 	{
 		if (EventOnSetOtherSetting != null)
 		{
-			EventOnSetOtherSetting(_1, _1);
+			EventOnSetOtherSetting(p1, p2);
 		}
 	}
 
-	private void OnSetDanAtLeast(int _1)
+	private void OnSetDanAtLeast(int p1)
 	{
 		if (EventOnSetDanAtLeast != null)
 		{
-			EventOnSetDanAtLeast(_1);
+			EventOnSetDanAtLeast(p1);
 		}
 	}
 
-	private void OnRoomNameValueChanged(string _1)
+	private void OnRoomNameValueChanged(string p1)
 	{
-		string text = CommonUtility.FilterEmoji(_1);
-		text = CommonUtility.FilterUnvalidChar(text);
-		if (text != _1)
+		string p2 = CommonUtility.FilterEmoji(p1);
+		p2 = CommonUtility.FilterUnvalidChar(p2);
+		if (p2 != p1)
 		{
-			m_roomNameInput.text = text;
+			m_roomNameInput.text = p2;
 			m_roomNameInput.MoveTextEnd(shift: false);
 		}
 	}

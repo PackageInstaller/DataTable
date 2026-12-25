@@ -25,9 +25,9 @@ public class PeakArenaSeasonDataMapUIController : UIControllerBase
 		m_mapCtrlPools.Setup(m_mapItemProto, m_mapRoot);
 	}
 
-	public void ShowUI(int _1)
+	public void ShowUI(int p1)
 	{
-		PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo = GameStaticVar.gamePlayer._0024hXD(_1);
+		PeakArenaPlayerSeasonInfo peakArenaPlayerSeasonInfo = GameStaticVar.gamePlayer._0024jYD(p1);
 		List<PeakArenaBattleMapInfo> list = new List<PeakArenaBattleMapInfo>();
 		foreach (int arenaBattleScene in ConfigDataLoader.Instance.GetArenaBattleScenes())
 		{

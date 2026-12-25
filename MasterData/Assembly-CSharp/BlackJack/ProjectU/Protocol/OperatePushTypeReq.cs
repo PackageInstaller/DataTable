@@ -61,12 +61,12 @@ public sealed class OperatePushTypeReq : IMessage<OperatePushTypeReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public OperatePushTypeReq(OperatePushTypeReq _1)
+	public OperatePushTypeReq(OperatePushTypeReq p1)
 		: this()
 	{
-		IsOpenOperate_ = _1.IsOpenOperate_;
-		PushType_ = _1.PushType_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		IsOpenOperate_ = p1.IsOpenOperate_;
+		PushType_ = p1.PushType_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class OperatePushTypeReq : IMessage<OperatePushTypeReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as OperatePushTypeReq);
+		return Equals(p1 as OperatePushTypeReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(OperatePushTypeReq _1)
+	public bool Equals(OperatePushTypeReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (IsOpenOperate != _1.IsOpenOperate)
+		if (IsOpenOperate != p1.IsOpenOperate)
 		{
 			return false;
 		}
-		if (PushType != _1.PushType)
+		if (PushType != p1.PushType)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class OperatePushTypeReq : IMessage<OperatePushTypeReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (IsOpenOperate)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteBool(IsOpenOperate);
+			p1.WriteRawTag(8);
+			p1.WriteBool(IsOpenOperate);
 		}
 		if (PushType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(PushType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(PushType);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class OperatePushTypeReq : IMessage<OperatePushTypeReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(OperatePushTypeReq _1)
+	public void MergeFrom(OperatePushTypeReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.IsOpenOperate)
+			if (p1.IsOpenOperate)
 			{
-				IsOpenOperate = _1.IsOpenOperate;
+				IsOpenOperate = p1.IsOpenOperate;
 			}
-			if (_1.PushType != 0)
+			if (p1.PushType != 0)
 			{
-				PushType = _1.PushType;
+				PushType = p1.PushType;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				IsOpenOperate = _1.ReadBool();
+				IsOpenOperate = p1.ReadBool();
 				break;
 			case 16u:
-				PushType = _1.ReadInt32();
+				PushType = p1.ReadInt32();
 				break;
 			}
 		}

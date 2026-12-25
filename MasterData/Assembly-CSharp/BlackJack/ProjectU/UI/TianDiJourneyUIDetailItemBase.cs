@@ -6,12 +6,12 @@ namespace BlackJack.ProjectU.UI;
 
 public class TianDiJourneyUIDetailItemBase : UIControllerBase
 {
-	public virtual void UpdateView(TianDiJourneyMilestoneItem _1)
+	public virtual void UpdateView(TianDiJourneyMilestoneItem p1)
 	{
 	}
 
-	protected void UpdateTimeText(TianDiJourneyMilestoneItem _1, Text _1)
+	protected void UpdateTimeText(TianDiJourneyMilestoneItem p1, Text p2)
 	{
-		_1.SetTextSafely($"{_1.ReachTime.Year}.{_1.ReachTime.Month}.{_1.ReachTime.Day}");
+		p2.SetTextSafely($"{p1.ReachTime.Year}.{p1.ReachTime.Month}.{p1.ReachTime.Day}");
 	}
 }

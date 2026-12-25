@@ -31,7 +31,7 @@ public class JianghuRankRaceUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_ranItemObj.SetActiveSafely(_1: false);
+		m_ranItemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_ranItemObj);
 		GameObjectUtility.AddControllerToGameObject<JianghuRankRaceItemUIController>(m_ranItemObj);
 		m_easyObjectPool.GetPoolInfoByName("RanItem").prefab = m_ranItemObj;
@@ -39,27 +39,27 @@ public class JianghuRankRaceUIController : UIControllerBase
 		m_easyObjectPool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("RanItem" != _1))
+		if (!("RanItem" != p1))
 		{
-			JianghuRankRaceItemUIController component = _1.GetComponent<JianghuRankRaceItemUIController>();
+			JianghuRankRaceItemUIController component = p2.GetComponent<JianghuRankRaceItemUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnRewardItemFill);
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
 	public void UpdatePanel()
 	{
 	}
 
-	private void OnRewardItemFill(UIControllerBase _1)
+	private void OnRewardItemFill(UIControllerBase p1)
 	{
-		_ = _1 as JianghuRankRaceItemUIController == null;
+		_ = p1 as JianghuRankRaceItemUIController == null;
 	}
 }

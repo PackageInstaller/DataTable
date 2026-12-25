@@ -1,5 +1,881 @@
 [
   {
+    "ID": 624060110,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill03",
+    "CastEffect": [
+      240601100,
+      240601101
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624060110
+  },
+  {
+    "ID": 624060120,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill04",
+    "CastEffect": [
+      240601200,
+      240601201
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624060120
+  },
+  {
+    "ID": 624060130,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "Combat_CastSkill01",
+    "CastEffect": [
+      240601300,
+      240601301
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624060130
+  },
+  {
+    "ID": 624070101,
+    "ReturnToIdle": true,
+    "Animation": "Combat_AttackRootMotion",
+    "CastEffect": [
+      240200010,
+      240200011
+    ],
+    "OnHitEffect": [
+      26800004,
+      26800004
+    ],
+    "BloodDamageShow": [
+      40,
+      60
+    ],
+    "SkillSound": 624020501,
+    "AttackWeapon": [
+      "WeaponType_Kick",
+      "WeaponType_Hammer"
+    ],
+    "AttackAngle": [
+      "AttackAngleType_None",
+      "AttackAngleType_None"
+    ],
+    "AttackStrength": [
+      "AttackStrengthType_Hvy",
+      "AttackStrengthType_Hvy"
+    ]
+  },
+  {
+    "ID": 624070102,
+    "ReturnToIdle": true,
+    "Animation": "Combat_FightBackRootMotion",
+    "CastEffect": [
+      240200020,
+      240200021
+    ],
+    "OnHitEffect": [
+      26800004,
+      26800004
+    ],
+    "BloodDamageShow": [
+      40,
+      60
+    ],
+    "SkillSound": 624020502,
+    "AttackWeapon": [
+      "WeaponType_Kick",
+      "WeaponType_Hammer"
+    ],
+    "AttackAngle": [
+      "AttackAngleType_None",
+      "AttackAngleType_None"
+    ],
+    "AttackStrength": [
+      "AttackStrengthType_Hvy",
+      "AttackStrengthType_Hvy"
+    ]
+  },
+  {
+    "ID": 624070110,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill09",
+    "CastEffect": [
+      240205100,
+      240205101
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624020510
+  },
+  {
+    "ID": 624070120,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill10",
+    "CastEffect": [
+      240701100,
+      240701101
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624020520
+  },
+  {
+    "ID": 624070121,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill10",
+    "CastEffect": [
+      222301300
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 622230150
+  },
+  {
+    "ID": 624070122,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill10",
+    "CastEffect": [
+      222301301
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 622230150
+  },
+  {
+    "ID": 624070123,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill14",
+    "SkillSound": 624020520
+  },
+  {
+    "ID": 624070130,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill11",
+    "CastEffect": [
+      240205300,
+      240205301
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624020530
+  },
+  {
+    "ID": 624070140,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill12",
+    "CastEffect": [
+      240701200,
+      240701201
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624020540
+  },
+  {
+    "ID": 624070141,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill12",
+    "CastEffect": [
+      222303300
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 622230350
+  },
+  {
+    "ID": 624070142,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill12",
+    "CastEffect": [
+      222303301
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 622230350
+  },
+  {
+    "ID": 624070143,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill14",
+    "SkillSound": 624020540
+  },
+  {
+    "ID": 624070150,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill13",
+    "CastEffect": [
+      240205500
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624020550
+  },
+  {
+    "ID": 624070151,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill13",
+    "CastEffect": [
+      222302300
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 622230250
+  },
+  {
+    "ID": 624070152,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill13",
+    "CastEffect": [
+      222302301
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 622230250
+  },
+  {
+    "ID": 624070201,
+    "ReturnToIdle": true,
+    "Animation": "Combat_AttackRootMotion",
+    "CastEffect": [
+      240702000
+    ],
+    "OnHitEffect": [
+      26800004,
+      26800004,
+      26800004
+    ],
+    "BloodDamageShow": [
+      30,
+      30,
+      40
+    ],
+    "SkillSound": 624070201,
+    "AttackWeapon": [
+      "WeaponType_Kick",
+      "WeaponType_Hammer"
+    ],
+    "AttackAngle": [
+      "AttackAngleType_None",
+      "AttackAngleType_None"
+    ],
+    "AttackStrength": [
+      "AttackStrengthType_Hvy",
+      "AttackStrengthType_Hvy"
+    ]
+  },
+  {
+    "ID": 624070202,
+    "ReturnToIdle": true,
+    "Animation": "Combat_FightBackRootMotion",
+    "CastEffect": [
+      240702000
+    ],
+    "OnHitEffect": [
+      26800004,
+      26800004,
+      26800004
+    ],
+    "BloodDamageShow": [
+      30,
+      30,
+      40
+    ],
+    "SkillSound": 624070202,
+    "AttackWeapon": [
+      "WeaponType_Kick",
+      "WeaponType_Hammer"
+    ],
+    "AttackAngle": [
+      "AttackAngleType_None",
+      "AttackAngleType_None"
+    ],
+    "AttackStrength": [
+      "AttackStrengthType_Hvy",
+      "AttackStrengthType_Hvy"
+    ]
+  },
+  {
+    "ID": 624070210,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill01",
+    "CastEffect": [
+      240702010
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624070210
+  },
+  {
+    "ID": 624070220,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill02",
+    "CastEffect": [
+      240702020,
+      240702021
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624070220
+  },
+  {
+    "ID": 624070230,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill03",
+    "CastEffect": [
+      240702030
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624070230
+  },
+  {
+    "ID": 624070240,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill04",
+    "CastEffect": [
+      240702040
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624070240
+  },
+  {
+    "ID": 624070250,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill05",
+    "CastEffect": [
+      240702040
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624070240
+  },
+  {
+    "ID": 624070401,
+    "ReturnToIdle": true,
+    "Animation": "Combat_AttackRootMotion",
+    "CastEffect": [
+      240704000,
+      240704001
+    ],
+    "OnHitEffect": [
+      26800004,
+      26800004
+    ],
+    "BloodDamageShow": [
+      40,
+      60
+    ],
+    "SkillSound": 624070401,
+    "AttackWeapon": [
+      "WeaponType_Kick",
+      "WeaponType_Hammer"
+    ],
+    "AttackAngle": [
+      "AttackAngleType_None",
+      "AttackAngleType_None"
+    ],
+    "AttackStrength": [
+      "AttackStrengthType_Hvy",
+      "AttackStrengthType_Hvy"
+    ]
+  },
+  {
+    "ID": 624070402,
+    "ReturnToIdle": true,
+    "Animation": "Combat_FightBackRootMotion",
+    "CastEffect": [
+      240704010,
+      240704011
+    ],
+    "OnHitEffect": [
+      26800004,
+      26800004
+    ],
+    "BloodDamageShow": [
+      40,
+      60
+    ],
+    "SkillSound": 624070402,
+    "AttackWeapon": [
+      "WeaponType_Kick",
+      "WeaponType_Hammer"
+    ],
+    "AttackAngle": [
+      "AttackAngleType_None",
+      "AttackAngleType_None"
+    ],
+    "AttackStrength": [
+      "AttackStrengthType_Hvy",
+      "AttackStrengthType_Hvy"
+    ]
+  },
+  {
+    "ID": 624070403,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "Combat_CastSkill01",
+    "CastEffect": [
+      240704020,
+      240704021
+    ],
+    "OnHitEffect": [
+      26800004,
+      26800004
+    ],
+    "BloodDamageShow": [
+      40,
+      60
+    ],
+    "SkillSound": 624070403,
+    "AttackWeapon": [
+      "WeaponType_Spear",
+      "WeaponType_Spear",
+      "WeaponType_Spear"
+    ],
+    "AttackAngle": [
+      "AttackAngleType_Slash",
+      "AttackAngleType_Slash",
+      "AttackAngleType_Slash"
+    ],
+    "AttackStrength": [
+      "AttackStrengthType_Med",
+      "AttackStrengthType_Med",
+      "AttackStrengthType_Hvy"
+    ]
+  },
+  {
+    "ID": 624070404,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill01",
+    "CastEffect": [
+      240704030,
+      240704031
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624070404
+  },
+  {
+    "ID": 624070405,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill02",
+    "CastEffect": [
+      240704040
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624070405
+  },
+  {
+    "ID": 624070411,
+    "ReturnToIdle": true,
+    "Animation": "Combat_CastSkill02",
+    "CastEffect": [
+      240704060,
+      240704061
+    ],
+    "OnHitEffect": [
+      26800004,
+      26800004
+    ],
+    "BloodDamageShow": [
+      40,
+      60
+    ],
+    "SkillSound": 624070411,
+    "AttackWeapon": [
+      "WeaponType_Kick",
+      "WeaponType_Hammer"
+    ],
+    "AttackAngle": [
+      "AttackAngleType_None",
+      "AttackAngleType_None"
+    ],
+    "AttackStrength": [
+      "AttackStrengthType_Hvy",
+      "AttackStrengthType_Hvy"
+    ]
+  },
+  {
+    "ID": 624070412,
+    "ReturnToIdle": true,
+    "Animation": "Combat_CastSkill03",
+    "CastEffect": [
+      240704060,
+      240704061
+    ],
+    "OnHitEffect": [
+      26800004,
+      26800004
+    ],
+    "BloodDamageShow": [
+      40,
+      60
+    ],
+    "SkillSound": 624070412,
+    "AttackWeapon": [
+      "WeaponType_Kick",
+      "WeaponType_Hammer"
+    ],
+    "AttackAngle": [
+      "AttackAngleType_None",
+      "AttackAngleType_None"
+    ],
+    "AttackStrength": [
+      "AttackStrengthType_Hvy",
+      "AttackStrengthType_Hvy"
+    ]
+  },
+  {
+    "ID": 624070413,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill03",
+    "CastEffect": [
+      240704062
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624070413
+  },
+  {
+    "ID": 624070421,
+    "ReturnToIdle": true,
+    "Animation": "Combat_CastSkill04",
+    "CastEffect": [
+      240704071,
+      240704072,
+      240704073
+    ],
+    "OnHitEffect": [
+      26800004,
+      26800004
+    ],
+    "BloodDamageShow": [
+      40,
+      60
+    ],
+    "SkillSound": 624070421,
+    "AttackWeapon": [
+      "WeaponType_Kick",
+      "WeaponType_Hammer"
+    ],
+    "AttackAngle": [
+      "AttackAngleType_None",
+      "AttackAngleType_None"
+    ],
+    "AttackStrength": [
+      "AttackStrengthType_Hvy",
+      "AttackStrengthType_Hvy"
+    ]
+  },
+  {
+    "ID": 624070422,
+    "ReturnToIdle": true,
+    "Animation": "Combat_CastSkill05",
+    "CastEffect": [
+      240704071,
+      240704072,
+      240704073
+    ],
+    "OnHitEffect": [
+      26800004,
+      26800004
+    ],
+    "BloodDamageShow": [
+      40,
+      60
+    ],
+    "SkillSound": 624070422,
+    "AttackWeapon": [
+      "WeaponType_Kick",
+      "WeaponType_Hammer"
+    ],
+    "AttackAngle": [
+      "AttackAngleType_None",
+      "AttackAngleType_None"
+    ],
+    "AttackStrength": [
+      "AttackStrengthType_Hvy",
+      "AttackStrengthType_Hvy"
+    ]
+  },
+  {
+    "ID": 624070423,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill04",
+    "CastEffect": [
+      240704073
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624070423
+  },
+  {
+    "ID": 624070501,
+    "ReturnToIdle": true,
+    "Animation": "Combat_AttackRootMotion",
+    "SkillSound": 624070501
+  },
+  {
+    "ID": 624070502,
+    "ReturnToIdle": true,
+    "Animation": "Combat_FightBackRootMotion",
+    "SkillSound": 624070502
+  },
+  {
+    "ID": 624070510,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "Combat_CastSkill01",
+    "SkillSound": 624070510
+  },
+  {
+    "ID": 624070520,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill01",
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624070520
+  },
+  {
+    "ID": 624070530,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill02",
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624070530
+  },
+  {
+    "ID": 624070540,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill03",
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624070540
+  },
+  {
+    "ID": 624070600,
+    "ReturnToIdle": true,
+    "Animation": "Combat_AttackRootMotion",
+    "CastEffect": [
+      240706010,
+      240706011,
+      240706012
+    ],
+    "OnHitEffect": [
+      26800004,
+      26800004
+    ],
+    "BloodDamageShow": [
+      40,
+      60
+    ],
+    "SkillSound": 624070600
+  },
+  {
+    "ID": 624070601,
+    "ReturnToIdle": true,
+    "Animation": "Combat_FightBackRootMotion",
+    "CastEffect": [
+      240706020,
+      240706021,
+      240706022
+    ],
+    "OnHitEffect": [
+      26800004,
+      26800004
+    ],
+    "BloodDamageShow": [
+      40,
+      60
+    ],
+    "SkillSound": 624070601
+  },
+  {
+    "ID": 624070602,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "Combat_CastSkill01",
+    "CastEffect": [
+      240706030,
+      240706032
+    ],
+    "OnHitEffect": [
+      240706031
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624070602
+  },
+  {
+    "ID": 624070603,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill01",
+    "CastEffect": [
+      240706050,
+      240706051
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624070603
+  },
+  {
+    "ID": 624070604,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill02",
+    "CastEffect": [
+      240706040,
+      240706041
+    ],
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 624070604
+  },
+  {
     "ID": 624070700,
     "ReturnToIdle": true,
     "Animation": "Combat_AttackRootMotion",
@@ -2686,409 +3562,5 @@
     "ShowFlash": true,
     "ReturnToIdle": true,
     "Animation": "CastSkill04"
-  },
-  {
-    "ID": 624150107,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "Combat_CastSkill01"
-  },
-  {
-    "ID": 624150108,
-    "ReturnToIdle": true,
-    "Path": "Assets/GameProject/RuntimeAssets/Characters/Common_ABS/SkillBounceDrama_01.prefab",
-    "FlyObjetId": [
-      2415010
-    ]
-  },
-  {
-    "ID": 624150201,
-    "ReturnToIdle": true,
-    "Animation": "Combat_AttackRootMotion",
-    "SkillSound": 624150201
-  },
-  {
-    "ID": 624150202,
-    "ReturnToIdle": true,
-    "Animation": "Combat_FightBackRootMotion",
-    "SkillSound": 624150202
-  },
-  {
-    "ID": 624150210,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill01",
-    "SkillSound": 624150210
-  },
-  {
-    "ID": 624150220,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill03",
-    "SkillSound": 624150220
-  },
-  {
-    "ID": 624150230,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill04",
-    "SkillSound": 624150230
-  },
-  {
-    "ID": 624160001,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "Combat_AttackRootMotion",
-    "SkillSound": 624160001
-  },
-  {
-    "ID": 624160002,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "Combat_FightBackRootMotion",
-    "SkillSound": 624160002
-  },
-  {
-    "ID": 624160010,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill01",
-    "SkillSound": 624160010
-  },
-  {
-    "ID": 624160011,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill01",
-    "CastEffect": [
-      241004030,
-      241004031
-    ],
-    "OnHitEffect": [
-      26800004
-    ],
-    "BloodDamageShow": [
-      100
-    ],
-    "SkillSound": 624100420
-  },
-  {
-    "ID": 624160012,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill01",
-    "CastEffect": [
-      241004040
-    ],
-    "SkillSound": 624100420
-  },
-  {
-    "ID": 624170001,
-    "ReturnToIdle": true,
-    "Animation": "Combat_AttackRootMotion",
-    "SkillSound": 624160001
-  },
-  {
-    "ID": 624170002,
-    "ReturnToIdle": true,
-    "Animation": "Combat_FightBackRootMotion",
-    "SkillSound": 624160002
-  },
-  {
-    "ID": 624170010,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "Combat_CastSkill01",
-    "SkillSound": 624160010
-  },
-  {
-    "ID": 624170020,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill01",
-    "SkillSound": 624160010
-  },
-  {
-    "ID": 624170030,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill02",
-    "SkillSound": 624160010
-  },
-  {
-    "ID": 624180001,
-    "ReturnToIdle": true,
-    "Animation": "Combat_AttackRootMotion",
-    "CastEffect": [
-      241800101,
-      241800102
-    ],
-    "OnHitEffect": [
-      26800004,
-      26800004
-    ],
-    "BloodDamageShow": [
-      40,
-      60
-    ],
-    "SkillSound": 624180001
-  },
-  {
-    "ID": 624180002,
-    "ReturnToIdle": true,
-    "Animation": "Combat_FightBackRootMotion",
-    "CastEffect": [
-      241800105,
-      241800106
-    ],
-    "OnHitEffect": [
-      26800004,
-      26800004
-    ],
-    "BloodDamageShow": [
-      40,
-      60
-    ],
-    "SkillSound": 624180002
-  },
-  {
-    "ID": 624180010,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "Combat_CastSkill02",
-    "CastEffect": [
-      241800111,
-      241800112
-    ],
-    "OnHitEffect": [
-      26800004
-    ],
-    "BloodDamageShow": [
-      100
-    ],
-    "SkillSound": 624180010
-  },
-  {
-    "ID": 624180020,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill03",
-    "CastEffect": [
-      241800121
-    ],
-    "OnHitEffect": [
-      26800004
-    ],
-    "BloodDamageShow": [
-      100
-    ],
-    "SkillSound": 624180020
-  },
-  {
-    "ID": 624180030,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill04",
-    "CastEffect": [
-      241800131,
-      241800132
-    ],
-    "OnHitEffect": [
-      26800004
-    ],
-    "BloodDamageShow": [
-      100
-    ],
-    "SkillSound": 624180030
-  },
-  {
-    "ID": 624190001,
-    "ReturnToIdle": true,
-    "Animation": "Combat_AttackRootMotion",
-    "SkillSound": 624190001
-  },
-  {
-    "ID": 624190002,
-    "ReturnToIdle": true,
-    "Animation": "Combat_FightBackRootMotion",
-    "SkillSound": 624190002
-  },
-  {
-    "ID": 624190010,
-    "ReturnToIdle": true,
-    "Animation": "Combat_CastSkill01",
-    "SkillSound": 624190010
-  },
-  {
-    "ID": 624190020,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill01",
-    "SkillSound": 624190020
-  },
-  {
-    "ID": 624190021,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill01",
-    "SkillSound": 624190020
-  },
-  {
-    "ID": 624190022,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill01",
-    "SkillSound": 624190020
-  },
-  {
-    "ID": 624190023,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill01",
-    "SkillSound": 624190020
-  },
-  {
-    "ID": 624190030,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill02",
-    "SkillSound": 624190030
-  },
-  {
-    "ID": 624190040,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill03",
-    "SkillSound": 624190040
-  },
-  {
-    "ID": 624200001,
-    "ReturnToIdle": true,
-    "Animation": "Combat_AttackRootMotion",
-    "SkillSound": 624200001
-  },
-  {
-    "ID": 624200002,
-    "ReturnToIdle": true,
-    "Animation": "Combat_FightBackRootMotion",
-    "SkillSound": 624200002
-  },
-  {
-    "ID": 624200010,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "Combat_CastSkill01",
-    "SkillSound": 624200010
-  },
-  {
-    "ID": 624200020,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "Combat_CastSkill02",
-    "SkillSound": 624200020
-  },
-  {
-    "ID": 624200030,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill01",
-    "SkillSound": 624200030
-  },
-  {
-    "ID": 624200040,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill02",
-    "SkillSound": 624200040
-  },
-  {
-    "ID": 624200050,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill03",
-    "SkillSound": 624200050
-  },
-  {
-    "ID": 624210001,
-    "ReturnToIdle": true,
-    "Animation": "Combat_AttackRootMotion",
-    "BloodDamageShow": [
-      40,
-      60
-    ],
-    "SkillSound": 624210001
-  },
-  {
-    "ID": 624210002,
-    "ReturnToIdle": true,
-    "Animation": "Combat_FightBackRootMotion",
-    "BloodDamageShow": [
-      40,
-      60
-    ],
-    "SkillSound": 624210002
-  },
-  {
-    "ID": 624210010,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "Combat_CastSkill01",
-    "BloodDamageShow": [
-      100
-    ],
-    "SkillSound": 624210010
-  },
-  {
-    "ID": 624210020,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill01",
-    "BloodDamageShow": [
-      100
-    ],
-    "SkillSound": 624210020
-  },
-  {
-    "ID": 624210030,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill02",
-    "BloodDamageShow": [
-      100
-    ],
-    "SkillSound": 624210030
-  },
-  {
-    "ID": 624220001,
-    "ReturnToIdle": true,
-    "Animation": "Combat_AttackRootMotion",
-    "BloodDamageShow": [
-      40,
-      60
-    ],
-    "SkillSound": 624220001
-  },
-  {
-    "ID": 624220002,
-    "ReturnToIdle": true,
-    "Animation": "Combat_FightBackRootMotion",
-    "BloodDamageShow": [
-      40,
-      60
-    ],
-    "SkillSound": 624220002
-  },
-  {
-    "ID": 624220010,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "Combat_CastSkill01",
-    "BloodDamageShow": [
-      100
-    ],
-    "SkillSound": 624220010
-  },
-  {
-    "ID": 624220020,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill01",
-    "BloodDamageShow": [
-      100
-    ],
-    "SkillSound": 624220020
   }
 ]

@@ -90,7 +90,7 @@ public class ShareChooseUICtrl : UIControllerBase
 		{
 			PDSDK.Instance.doSaveImageToPhotoLibrary(SDKHelper.ShareImagePath);
 			string arg = Application.dataPath + "/Screenshots";
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PCSaveSucceed), arg));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PCSaveSucceed), arg));
 		}
 		catch
 		{
@@ -100,19 +100,19 @@ public class ShareChooseUICtrl : UIControllerBase
 
 	public UIProcess CreateShowUIProcess()
 	{
-		m_shareprefabRoot.SetActiveSafely(_1: false);
-		m_buttonGroup.SetActiveSafely(_1: false);
-		m_btnBack.SetActiveSafely(_1: false);
+		m_shareprefabRoot.SetActiveSafely(p2: false);
+		m_buttonGroup.SetActiveSafely(p2: false);
+		m_btnBack.SetActiveSafely(p2: false);
 		m_shareTenCardUICtrl.Hide();
 		if (m_commonUIState != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 		}
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: true);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
@@ -120,32 +120,32 @@ public class ShareChooseUICtrl : UIControllerBase
 	{
 		if (m_commonUIState != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Close", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Close", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 		}
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: false);
-			action(obj: false);
+			p1(obj: false);
 		});
 	}
 
-	public void Show(Action _1, Action _1, List<ConfigDataCharacterInfo> _1 = null)
+	public void Show(Action p1, Action p2, List<ConfigDataCharacterInfo> p3 = null)
 	{
-		m_HeroList = _1;
+		m_HeroList = p3;
 		if (m_HeroList != null)
 		{
 			ShareType = 0;
 			m_shareTenCardUICtrl.Show(m_HeroList, () =>
 			{
-				StartCoroutine(BeginShare(_1, _1));
+				StartCoroutine(BeginShare(p1, p2));
 			});
 		}
 		else
 		{
 			ShareType = -1;
 			m_shareTenCardUICtrl.Hide();
-			StartCoroutine(BeginShare(_1, _1));
+			StartCoroutine(BeginShare(p1, p2));
 		}
 	}
 
@@ -155,55 +155,55 @@ public class ShareChooseUICtrl : UIControllerBase
 		ShareTex = null;
 	}
 
-	public void Show(Action _1, Action _1, ConfigDataCharacterInfo _1)
+	public void Show(Action p1, Action p2, ConfigDataCharacterInfo p3)
 	{
 		m_HeroList = null;
 		ShareType = 2;
 		m_shareTenCardUICtrl.Hide();
-		m_shareUICtrl.ShowHeroCfg(_1);
-		StartCoroutine(BeginShare(_1, _1));
+		m_shareUICtrl.ShowHeroCfg(p3);
+		StartCoroutine(BeginShare(p1, p2));
 	}
 
-	public void Show(Action _1, Action _1)
+	public void Show(Action p1, Action p2)
 	{
 		m_HeroList = null;
 		ShareType = -1;
 		m_shareTenCardUICtrl.Hide();
-		StartCoroutine(BeginShare(_1, _1));
+		StartCoroutine(BeginShare(p1, p2));
 	}
 
 	public void OnCaptureBefore()
 	{
-		m_btnBack.SetActiveSafely(_1: false);
-		m_shareprefabRoot.SetActiveSafely(_1: true);
+		m_btnBack.SetActiveSafely(p2: false);
+		m_shareprefabRoot.SetActiveSafely(p2: true);
 		m_shareUICtrl.Show(ShareType);
-		m_buttonGroup.SetActiveSafely(_1: false);
-		m_objCutScene.SetActiveSafely(_1: false);
-		m_imgBack.SetActiveSafely(_1: false);
-		Singleton<TouchEffectSystem>.Instance.SetActive(_1: false);
-		CommonUITask.Instance.m_mainCtrl.m_noticeGameObject.SetActiveSafely(_1: false);
+		m_buttonGroup.SetActiveSafely(p2: false);
+		m_objCutScene.SetActiveSafely(p2: false);
+		m_imgBack.SetActiveSafely(p2: false);
+		Singleton<TouchEffectSystem>.Instance.SetActive(p1: false);
+		CommonUITask.Instance.m_mainCtrl.m_noticeGameObject.SetActiveSafely(p2: false);
 	}
 
 	public void OnCaptureAfter()
 	{
-		Singleton<TouchEffectSystem>.Instance.SetActive(_1: true);
-		m_imgBack.SetActiveSafely(_1: true);
-		m_objCutScene.SetActiveSafely(_1: true);
+		Singleton<TouchEffectSystem>.Instance.SetActive(p1: true);
+		m_imgBack.SetActiveSafely(p2: true);
+		m_objCutScene.SetActiveSafely(p2: true);
 		if (!m_bAutoSaveMode)
 		{
-			m_buttonGroup.SetActiveSafely(_1: true);
+			m_buttonGroup.SetActiveSafely(p2: true);
 		}
-		m_shareprefabRoot.SetActiveSafely(_1: false);
-		m_btnBack.SetActiveSafely(_1: true);
+		m_shareprefabRoot.SetActiveSafely(p2: false);
+		m_btnBack.SetActiveSafely(p2: true);
 		if (m_HeroList != null)
 		{
 			m_shareTenCardUICtrl.Hide();
 		}
 	}
 
-	private IEnumerator BeginShare(Action _1, Action _1)
+	private IEnumerator BeginShare(Action p1, Action p2)
 	{
-		_1?.Invoke();
+		p1?.Invoke();
 		yield return 1;
 		if (m_HeroList != null)
 		{
@@ -229,7 +229,7 @@ public class ShareChooseUICtrl : UIControllerBase
 		ShareTex.SetPixels(pixels);
 		ShareTex.Apply();
 		OnCaptureAfter();
-		_1?.Invoke();
+		p2?.Invoke();
 		m_cutsceneImg.texture = ShareTex;
 		Texture2D texture2D2 = CommonUtility.ResizeTexture(ShareTex, CommonUtility.ImageFilterMode.Average, 150f / (float)ShareTex.width);
 		string shareImagePath = SDKHelper.ShareImagePath;

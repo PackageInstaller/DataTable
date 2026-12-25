@@ -112,15 +112,15 @@ public sealed class ProPeakArenaAchieveGradeDataInfo : IMessage<ProPeakArenaAchi
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaAchieveGradeDataInfo(ProPeakArenaAchieveGradeDataInfo _1)
+	public ProPeakArenaAchieveGradeDataInfo(ProPeakArenaAchieveGradeDataInfo p1)
 		: this()
 	{
-		Grade_ = _1.Grade_;
-		WinStreak_ = _1.WinStreak_;
-		WinStreakMax_ = _1.WinStreakMax_;
-		FailStreak_ = _1.FailStreak_;
-		FailStreakMax_ = _1.FailStreakMax_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Grade_ = p1.Grade_;
+		WinStreak_ = p1.WinStreak_;
+		WinStreakMax_ = p1.WinStreakMax_;
+		FailStreak_ = p1.FailStreak_;
+		FailStreakMax_ = p1.FailStreakMax_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProPeakArenaAchieveGradeDataInfo : IMessage<ProPeakArenaAchi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaAchieveGradeDataInfo);
+		return Equals(p1 as ProPeakArenaAchieveGradeDataInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaAchieveGradeDataInfo _1)
+	public bool Equals(ProPeakArenaAchieveGradeDataInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Grade != _1.Grade)
+		if (Grade != p1.Grade)
 		{
 			return false;
 		}
-		if (WinStreak != _1.WinStreak)
+		if (WinStreak != p1.WinStreak)
 		{
 			return false;
 		}
-		if (WinStreakMax != _1.WinStreakMax)
+		if (WinStreakMax != p1.WinStreakMax)
 		{
 			return false;
 		}
-		if (FailStreak != _1.FailStreak)
+		if (FailStreak != p1.FailStreak)
 		{
 			return false;
 		}
-		if (FailStreakMax != _1.FailStreakMax)
+		if (FailStreakMax != p1.FailStreakMax)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProPeakArenaAchieveGradeDataInfo : IMessage<ProPeakArenaAchi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Grade != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Grade);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Grade);
 		}
 		if (WinStreak != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(WinStreak);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(WinStreak);
 		}
 		if (WinStreakMax != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(WinStreakMax);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(WinStreakMax);
 		}
 		if (FailStreak != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(FailStreak);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(FailStreak);
 		}
 		if (FailStreakMax != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(FailStreakMax);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(FailStreakMax);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ProPeakArenaAchieveGradeDataInfo : IMessage<ProPeakArenaAchi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaAchieveGradeDataInfo _1)
+	public void MergeFrom(ProPeakArenaAchieveGradeDataInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Grade != 0)
+			if (p1.Grade != 0)
 			{
-				Grade = _1.Grade;
+				Grade = p1.Grade;
 			}
-			if (_1.WinStreak != 0)
+			if (p1.WinStreak != 0)
 			{
-				WinStreak = _1.WinStreak;
+				WinStreak = p1.WinStreak;
 			}
-			if (_1.WinStreakMax != 0)
+			if (p1.WinStreakMax != 0)
 			{
-				WinStreakMax = _1.WinStreakMax;
+				WinStreakMax = p1.WinStreakMax;
 			}
-			if (_1.FailStreak != 0)
+			if (p1.FailStreak != 0)
 			{
-				FailStreak = _1.FailStreak;
+				FailStreak = p1.FailStreak;
 			}
-			if (_1.FailStreakMax != 0)
+			if (p1.FailStreakMax != 0)
 			{
-				FailStreakMax = _1.FailStreakMax;
+				FailStreakMax = p1.FailStreakMax;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Grade = _1.ReadInt32();
+				Grade = p1.ReadInt32();
 				break;
 			case 16u:
-				WinStreak = _1.ReadInt32();
+				WinStreak = p1.ReadInt32();
 				break;
 			case 24u:
-				WinStreakMax = _1.ReadInt32();
+				WinStreakMax = p1.ReadInt32();
 				break;
 			case 32u:
-				FailStreak = _1.ReadInt32();
+				FailStreak = p1.ReadInt32();
 				break;
 			case 40u:
-				FailStreakMax = _1.ReadInt32();
+				FailStreakMax = p1.ReadInt32();
 				break;
 			}
 		}

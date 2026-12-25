@@ -26,9 +26,9 @@ public class FightCmd
 
 	public FightCmdExtraInfo m_extraInfo = new FightCmdExtraInfo();
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is FightCmd fightCmd))
+		if (!(p1 is FightCmd fightCmd))
 		{
 			return false;
 		}
@@ -36,7 +36,7 @@ public class FightCmd
 		{
 			return false;
 		}
-		if (Grid2D._0024Bfb(m_moveTo, fightCmd.m_moveTo))
+		if (Grid2D._0024HFb(m_moveTo, fightCmd.m_moveTo))
 		{
 			return false;
 		}
@@ -60,7 +60,7 @@ public class FightCmd
 		{
 			return false;
 		}
-		if (!m_paramList.Equal(fightCmd.m_paramList, _1: true))
+		if (!m_paramList.Equal(fightCmd.m_paramList, p3: true))
 		{
 			return false;
 		}

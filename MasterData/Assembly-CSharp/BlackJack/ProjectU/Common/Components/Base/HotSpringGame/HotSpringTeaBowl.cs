@@ -12,7 +12,7 @@ public class HotSpringTeaBowl
 	}
 
 	[CompilerGenerated]
-	private GameInstance _0024xTb;
+	private GameInstance _0024Tub;
 
 	public State m_state;
 
@@ -29,27 +29,27 @@ public class HotSpringTeaBowl
 		[CompilerGenerated]
 		get
 		{
-			return _0024xTb;
+			return _0024Tub;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024xTb = value;
+			_0024Tub = value;
 		}
 	}
 
 	public Fix64 m_teaBurnProgress => m_burningFrames / m_maxBurningFrames;
 
-	public void _0024XWc(GameInstance _1)
+	public void _0024SXc(GameInstance p1)
 	{
-		m_gameInstance = _1;
+		m_gameInstance = p1;
 		m_burningFrames = new Fix64(0);
-		Fix64 fix = new Fix64(_1.m_gameContext.m_gameConfig.TeaInfusionMillSeconds) / new Fix64(1000);
-		m_maxBurningFrames = fix * new Fix64(_1.m_gameContext.m_frameCountOneSecond);
+		Fix64 fix = new Fix64(p1.m_gameContext.m_gameConfig.TeaInfusionMillSeconds) / new Fix64(1000);
+		m_maxBurningFrames = fix * new Fix64(p1.m_gameContext.m_frameCountOneSecond);
 		m_state = State.Idle;
 	}
 
-	public void _0024yWc()
+	public void _0024tXc()
 	{
 		if (m_state == State.Burning)
 		{
@@ -60,14 +60,14 @@ public class HotSpringTeaBowl
 				m_finishTeaCup = m_burningTeaCup;
 				m_burningTeaCup = null;
 				m_finishTeaCup.m_state = TeaCup.State.Finished;
-				TeaBurnFinishEvent teaBurnFinishEvent = m_gameInstance._0024AWc<TeaBurnFinishEvent>();
+				TeaBurnFinishEvent teaBurnFinishEvent = m_gameInstance._0024Vxc<TeaBurnFinishEvent>();
 				teaBurnFinishEvent.m_finishTeaCup = m_finishTeaCup;
-				m_gameInstance._0024cWc(teaBurnFinishEvent);
+				m_gameInstance._0024xxc(teaBurnFinishEvent);
 			}
 		}
 	}
 
-	public TeaCup _0024YWc()
+	public TeaCup _0024TXc()
 	{
 		if (m_finishTeaCup == null || m_finishTeaCup.m_state != TeaCup.State.Finished)
 		{
@@ -78,13 +78,13 @@ public class HotSpringTeaBowl
 		return finishTeaCup;
 	}
 
-	public void _0024zWc(TeaCup _1)
+	public void _0024uXc(TeaCup p1)
 	{
-		if (_1 != null && _1.m_state == TeaCup.State.Init)
+		if (p1 != null && p1.m_state == TeaCup.State.Init)
 		{
-			m_burningTeaCup = _1;
+			m_burningTeaCup = p1;
 			m_state = State.Burning;
-			_1.m_state = TeaCup.State.Burning;
+			p1.m_state = TeaCup.State.Burning;
 			m_burningFrames = new Fix64(0);
 		}
 	}

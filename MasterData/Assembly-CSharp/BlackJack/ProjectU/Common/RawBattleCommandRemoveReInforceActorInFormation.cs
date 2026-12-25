@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandRemoveReInforceActorInFormation : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024bhA;
+	private int _0024thA;
 
 	[CompilerGenerated]
-	private int _0024BhA;
+	private int _0024ThA;
 
 	public int CharId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024bhA;
+			return _0024thA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024bhA = value;
+			_0024thA = value;
 		}
 	}
 
@@ -29,24 +29,24 @@ public class RawBattleCommandRemoveReInforceActorInFormation : AbstractRawBattle
 		[CompilerGenerated]
 		get
 		{
-			return _0024BhA;
+			return _0024ThA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024BhA = value;
+			_0024ThA = value;
 		}
 	}
 
-	public RawBattleCommandRemoveReInforceActorInFormation(ControllerId _1, int _1, int _1)
-		: base(_1, BattleCommandType.RemoveReInforceActorInFormation)
+	public RawBattleCommandRemoveReInforceActorInFormation(ControllerId p1, int p2, int p3)
+		: base(p1, BattleCommandType.RemoveReInforceActorInFormation)
 	{
-		CharId = _1;
-		SkillId = _1;
+		CharId = p2;
+		SkillId = p3;
 	}
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} CharId:{CharId} SkillId:{SkillId}";
+		return $"CommandType:{_0024rId()} ControllerId:{_0024QId()} CharId:{CharId} SkillId:{SkillId}";
 	}
 }

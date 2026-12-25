@@ -5,30 +5,30 @@ namespace BlackJack.ProjectU.Common;
 
 public class CommonActorCompCharacterCostFix : ActorCompPropertiesProvider
 {
-	private ICommonActorCompExtraProperties _0024jJ;
+	private ICommonActorCompExtraProperties _0024JJ;
 
-	public CommonActorCompCharacterCostFix(ICommonActorCompOwner _1)
-		: base(_1)
+	public CommonActorCompCharacterCostFix(ICommonActorCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		_0024jJ = m_owner._0024PfC();
+		_0024JJ = m_owner._0024lgC();
 		return true;
 	}
 
-	public void _0024ov(int _1)
+	public void _0024Pv(int p1)
 	{
-		if (_1 == ConfigDataSouShenConstInfo.ConstValue.CostFixNum)
+		if (p1 == ConfigDataSouShenConstInfo.ConstValue.CostFixNum)
 		{
 			return;
 		}
-		ConfigDataSouShenCharacterCardInfo characterCardByCharId = ConfigDataSouShenCharacterCardInfo.GetCharacterCardByCharId(m_owner._0024SGd()._0024MIC());
+		ConfigDataSouShenCharacterCardInfo characterCardByCharId = ConfigDataSouShenCharacterCardInfo.GetCharacterCardByCharId(m_owner._0024UHd()._0024IJC());
 		if (characterCardByCharId == null || characterCardByCharId.CostPropteriesFix == 0)
 		{
 			return;
@@ -38,12 +38,12 @@ public class CommonActorCompCharacterCostFix : ActorCompPropertiesProvider
 		{
 			return;
 		}
-		int num = (_1 - ConfigDataSouShenConstInfo.ConstValue.CostFixNum) * ConfigDataSouShenConstInfo.ConstValue.OneCostFixValue;
+		int num = (p1 - ConfigDataSouShenConstInfo.ConstValue.CostFixNum) * ConfigDataSouShenConstInfo.ConstValue.OneCostFixValue;
 		List<CommonPropertyInfo> list = new List<CommonPropertyInfo>();
 		foreach (CommonPropertyInfo properties in configDataSouShenCharCardPropertiesTemplate.PropertiesList)
 		{
 			list.Add(new CommonPropertyInfo(properties.Id, properties.Value * num));
 		}
-		_0024jJ._0024foC(list);
+		_0024JJ._0024DpC(list);
 	}
 }

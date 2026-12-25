@@ -31,37 +31,37 @@ public class LTBFMissionScoreItemUICtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_rewardNumber.SetActiveSafely(_1: false);
+		m_rewardNumber.SetActiveSafely(p2: false);
 		m_itemIconCtrl.Init();
 		m_itemIconCtrl.RegisterItemClickEvent(OnScoreItemClick);
 	}
 
-	public void SetItemInfo(int _1, int _1)
+	public void SetItemInfo(int p1, int p2)
 	{
-		m_currSrore = _1;
+		m_currSrore = p2;
 		m_rewardBagItems.Clear();
-		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(_1, m_rewardBagItems);
+		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(p1, m_rewardBagItems);
 		if (m_rewardBagItems.Count > 0)
 		{
 			m_itemIconCtrl.SetItemInfo(m_rewardBagItems.get_Item(0));
 		}
-		m_scoreText.SetTextSafely(_1);
-		bool flag = OperateBackFlowUtil.CanGetScoreReward(_1);
-		bool flag2 = OperateBackFlowUtil.HaveGotScoreReward(_1);
+		m_scoreText.SetTextSafely(p2);
+		bool flag = OperateBackFlowUtil.CanGetScoreReward(p2);
+		bool flag2 = OperateBackFlowUtil.HaveGotScoreReward(p2);
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
+		string p3;
 		if (flag2)
 		{
-			text = "Got";
+			p3 = "Got";
 		}
 		else
 		{
-			text = (flag ? "HighLight" : "Normal");
+			p3 = (flag ? "HighLight" : "Normal");
 		}
-		stateCtrl.SetToUIStateExtra(text);
+		stateCtrl.SetToUIStateExtra(p3);
 	}
 
-	public void OnScoreItemClick(UIControllerBase _1)
+	public void OnScoreItemClick(UIControllerBase p1)
 	{
 		if (OperateBackFlowUtil.CanGetScoreReward(m_currSrore))
 		{

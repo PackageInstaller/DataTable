@@ -75,25 +75,25 @@ public class StoreSkinWareItem : StoreItem<SkinWareItemData>
 		SetButtonClickListener("m_pickButton", OnClickBuyButton);
 	}
 
-	private void OnClickBuyButton(UIControllerBase _1)
+	private void OnClickBuyButton(UIControllerBase p1)
 	{
-		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(StoreUITask).Name, _1: false);
+		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(StoreUITask).Name, p2: false);
 		int storeItemId = m_data.GoldItemDt.storeitemId;
 		if (uITaskBase != null && uITaskBase.State == Task.TaskState.Running)
 		{
-			CharacterSkinUITask.StartTask(m_cfgSkin, uITaskBase.CurrentIntent, (ConfigDataCharacterSkinInfo configDataCharacterSkinInfo) => BuyRet(configDataCharacterSkinInfo, storeItemId));
+			CharacterSkinUITask.StartTask(m_cfgSkin, uITaskBase.CurrentIntent, (ConfigDataCharacterSkinInfo p2) => BuyRet(p2, storeItemId));
 		}
 		else
 		{
-			CharacterSkinUITask.StartTask(m_cfgSkin, null, (ConfigDataCharacterSkinInfo configDataCharacterSkinInfo) => BuyRet(configDataCharacterSkinInfo, storeItemId));
+			CharacterSkinUITask.StartTask(m_cfgSkin, null, (ConfigDataCharacterSkinInfo p2) => BuyRet(p2, storeItemId));
 		}
 		Debug.Log("OnClickPickButton");
 	}
 
-	private static bool BuyRet(ConfigDataCharacterSkinInfo _1, int _1)
+	private static bool BuyRet(ConfigDataCharacterSkinInfo p1, int p2)
 	{
-		int num = 5;
-		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(num);
+		int p3 = 5;
+		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(p3);
 		if (configDataStoreInfo == null)
 		{
 			Debug.Log("Miss Store: StoreId_SkinHero");
@@ -102,52 +102,52 @@ public class StoreSkinWareItem : StoreItem<SkinWareItemData>
 		if (configDataStoreInfo.Type == StoreType.StoreType_Fixed)
 		{
 			ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-			FixedStore fixedStore = projectUPlayerContext.GamePlayer._0024duD(num);
+			FixedStore fixedStore = projectUPlayerContext.GamePlayer._0024fvD(p3);
 			if (fixedStore == null)
 			{
-				Debug.Log("Miss FixedStore:" + num);
+				Debug.Log("Miss FixedStore:" + p3);
 				return false;
 			}
-			FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1);
+			FixedStoreItem fixedStoreItem = fixedStore._0024rIb(p2);
 			if (fixedStoreItem == null)
 			{
-				Debug.Log("Miss StoreItem:" + _1);
+				Debug.Log("Miss StoreItem:" + p2);
 				return false;
 			}
-			if (fixedStoreItem._0024wHb())
+			if (fixedStoreItem._0024cIb())
 			{
-				Debug.Log("SelOut StoreItem:" + _1);
+				Debug.Log("SelOut StoreItem:" + p2);
 				return false;
 			}
-			fixedStoreItem._0024MHb();
-			int _2 = int.MinValue;
-			if (projectUPlayerContext.GamePlayer._0024ywd(fixedStore, fixedStoreItem, 1, out _2))
+			fixedStoreItem._0024Sib();
+			int p4 = int.MinValue;
+			if (projectUPlayerContext.GamePlayer._0024aXd(fixedStore, fixedStoreItem, 1, out p4))
 			{
-				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask(num, _1, -1, 1);
+				StoreBuyFixItemNetTask storeBuyFixItemNetTask = new StoreBuyFixItemNetTask(p3, p2, -1, 1);
 				storeBuyFixItemNetTask.OnAck = OnSkinBuyAck;
 				storeBuyFixItemNetTask.Start();
 				return true;
 			}
-			StoreUICtrl.OnStoreError(_2, fixedStoreItem);
+			StoreUICtrl.OnStoreError(p4, fixedStoreItem);
 		}
 		return false;
 	}
 
-	public static void OnSkinBuyAck(int _1, int _1, int _1, List<BagItem> _1)
+	public static void OnSkinBuyAck(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			StoreUITask.HandleNetError(_1, _1, _1);
+			StoreUITask.HandleNetError(p2, p3, p1);
 			return;
 		}
-		Debug.Log("OnSkinBuyAck:" + _1);
-		if (UIManager.Instance.FindUITaskWithName(typeof(StoreUITask).Name, _1: false) is StoreUITask { State: Task.TaskState.Running } storeUITask && storeUITask.m_mainCtrl != null)
+		Debug.Log("OnSkinBuyAck:" + p1);
+		if (UIManager.Instance.FindUITaskWithName(typeof(StoreUITask).Name, p2: false) is StoreUITask { State: Task.TaskState.Running } storeUITask && storeUITask.m_mainCtrl != null)
 		{
 			storeUITask.m_mainCtrl.Refresh();
 		}
-		if (_1 != null && _1.Count > 0)
+		if (p4 != null && p4.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p4);
 		}
 		else
 		{
@@ -155,12 +155,12 @@ public class StoreSkinWareItem : StoreItem<SkinWareItemData>
 		}
 	}
 
-	public override void FillItem(SkinWareItemData _1)
+	public override void FillItem(SkinWareItemData p1)
 	{
-		base.FillItem(_1);
+		base.FillItem(p1);
 		m_bCanBuy = true;
 		_ = GameManager.Instance.PlayerContext;
-		m_cfgSkin = _1.ItemCfg;
+		m_cfgSkin = p1.ItemCfg;
 		if (m_skinIcon == null)
 		{
 			GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_characterSkinItemResPath));
@@ -172,99 +172,99 @@ public class StoreSkinWareItem : StoreItem<SkinWareItemData>
 		}
 		if ((bool)m_redComp)
 		{
-			m_redComp._0024hpb(0, m_cfgSkin.SubTabIndex, _1: false);
-			m_redComp._0024hpb(1, _1.GoldItemDt.info.ItemId);
-			m_redComp._0024Fpb();
-			if ((bool)m_redComp.mRedpoint && _1.IsNew)
+			m_redComp._0024OPb(0, m_cfgSkin.SubTabIndex, p3: false);
+			m_redComp._0024OPb(1, p1.GoldItemDt.info.ItemId);
+			m_redComp._0024nPb();
+			if ((bool)m_redComp.mRedpoint && p1.IsNew)
 			{
-				m_redComp.mRedpoint.SetActiveSafely(_1: true);
+				m_redComp.mRedpoint.SetActiveSafely(p2: true);
 			}
 		}
-		m_txtPrice.text = _1.GoldItemDt.price.ToString();
-		string text = BagItemHelper._0024kLB(ItemType.ItemType_Currency, (int)_1.GoldItemDt.currencyType);
-		m_imgCurrency.sprite = AssetUtility.GetSprite(text);
-		bool flag = _1.GoldItemDt.sellout || PlayerContext.GamePlayer._0024CMD(_1.ItemCfg.ID);
-		CharacterSkinUIController.CharacterSkinItemInfo characterSkinItemInfo = new CharacterSkinUIController.CharacterSkinItemInfo(null, _1.ItemCfg);
-		m_skinIcon.ShowItem(characterSkinItemInfo, flag, false, false, false, true);
+		m_txtPrice.text = p1.GoldItemDt.price.ToString();
+		string p2 = BagItemHelper._0024SmB(ItemType.ItemType_Currency, (int)p1.GoldItemDt.currencyType);
+		m_imgCurrency.sprite = AssetUtility.GetSprite(p2);
+		bool flag = p1.GoldItemDt.sellout || PlayerContext.GamePlayer._0024END(p1.ItemCfg.ID);
+		CharacterSkinUIController.CharacterSkinItemInfo p3 = new CharacterSkinUIController.CharacterSkinItemInfo(null, p1.ItemCfg);
+		m_skinIcon.ShowItem(p3, flag, p3: false, p4: false, p5: false, p6: true);
 		if (flag)
 		{
 			m_commonUIState.SetToUIStateExtra("Got");
 			m_bCanBuy = false;
 		}
-		else if (_1.GoldItemDt.hasdiscount && !string.IsNullOrEmpty(_1.GoldItemDt.itemfix.Cfg.DiscountEndTimeStr))
+		else if (p1.GoldItemDt.hasdiscount && !string.IsNullOrEmpty(p1.GoldItemDt.itemfix.Cfg.DiscountEndTimeStr))
 		{
 			m_commonUIState.SetToUIStateExtra("Surplus");
-			m_goRemainCount.SetActiveSafely(_1: true);
-			TimeSpan timeSpan = _1.GoldItemDt.itemfix.Cfg.DiscountEndTime - PlayerContext.GetCurrServerTime();
+			m_goRemainCount.SetActiveSafely(p2: true);
+			TimeSpan timeSpan = p1.GoldItemDt.itemfix.Cfg.DiscountEndTime - PlayerContext.GetCurrServerTime();
 			m_txtRemianCount.text = Math.Ceiling(timeSpan.TotalDays).ToString();
-			m_txtRemianTitle.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_DiscountTitle);
+			m_txtRemianTitle.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_DiscountTitle);
 		}
-		else if (_1.GoldItemDt.showrefresh && _1.GoldItemDt.refreshType != StoreItemRefreshType.StoreItemRefreshType_Forever)
+		else if (p1.GoldItemDt.showrefresh && p1.GoldItemDt.refreshType != StoreItemRefreshType.StoreItemRefreshType_Forever)
 		{
 			m_commonUIState.SetToUIStateExtra("Surplus");
-			m_goRemainCount.SetActiveSafely(_1: true);
-			TimeSpan timeSpan2 = _1.GoldItemDt.refreshTime - PlayerContext.GetCurrServerTime();
+			m_goRemainCount.SetActiveSafely(p2: true);
+			TimeSpan timeSpan2 = p1.GoldItemDt.refreshTime - PlayerContext.GetCurrServerTime();
 			m_txtRemianCount.text = Math.Ceiling(timeSpan2.TotalDays).ToString();
-			m_txtRemianTitle.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Common_Remain);
+			m_txtRemianTitle.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Common_Remain);
 		}
-		else if (string.IsNullOrEmpty(_1.GoldItemDt.itemfix.Cfg.ShowEndTimeStr))
+		else if (string.IsNullOrEmpty(p1.GoldItemDt.itemfix.Cfg.ShowEndTimeStr))
 		{
 			m_commonUIState.SetToUIStateExtra("Normal");
 		}
 		else
 		{
-			TimeSpan timeSpan3 = _1.EndShowTime - PlayerContext.GetCurrServerTime();
+			TimeSpan timeSpan3 = p1.EndShowTime - PlayerContext.GetCurrServerTime();
 			if (timeSpan3.Days <= 99)
 			{
 				m_commonUIState.SetToUIStateExtra("Surplus");
-				m_goRemainCount.SetActiveSafely(_1: true);
+				m_goRemainCount.SetActiveSafely(p2: true);
 				m_txtRemianCount.text = Math.Ceiling(timeSpan3.TotalDays).ToString();
-				m_txtRemianTitle.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Common_Remain);
+				m_txtRemianTitle.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Common_Remain);
 			}
 			else
 			{
 				m_commonUIState.SetToUIStateExtra("Normal");
 			}
 		}
-		if (_1.GoldItemDt.hasdiscount)
+		if (p1.GoldItemDt.hasdiscount)
 		{
-			m_discountState.SetToUIStateExtra("Discount", true);
-			m_txtOriPrice.text = _1.GoldItemDt.itemfix._0024tHb().ToString();
+			m_discountState.SetToUIStateExtra("Discount", p2: true);
+			m_txtOriPrice.text = p1.GoldItemDt.itemfix._0024zib().ToString();
 		}
 		else
 		{
-			m_discountState.SetToUIStateExtra("Normal", true);
+			m_discountState.SetToUIStateExtra("Normal", p2: true);
 		}
-		switch (_1.GoldItemDt.itemfix.Cfg.StoreItemLabelType)
+		switch (p1.GoldItemDt.itemfix.Cfg.StoreItemLabelType)
 		{
 		case StoreItemLabelType.StoreItemLabelType_LimitLabelSpec:
-			m_restrictGrp.SetActiveSafely(_1: true);
+			m_restrictGrp.SetActiveSafely(p2: true);
 			m_restrictState.SetToUIStateExtra("Restrict");
 			break;
 		case StoreItemLabelType.StoreItemLabelType_PeakArena:
 		{
-			m_restrictGrp.SetActiveSafely(_1: true);
+			m_restrictGrp.SetActiveSafely(p2: true);
 			m_restrictState.SetToUIStateExtra("FireLimited");
-			string text2 = ConfigDataUtils._0024MGb(m_data.ItemCfg.StoreLabelNameStrKey);
-			m_txtRestrict.SetTextSafely(text2);
+			string p4 = ConfigDataUtils._0024Shb(m_data.ItemCfg.StoreLabelNameStrKey);
+			m_txtRestrict.SetTextSafely(p4);
 			break;
 		}
 		default:
-			m_restrictGrp.SetActiveSafely(_1: false);
+			m_restrictGrp.SetActiveSafely(p2: false);
 			break;
 		}
 		if (m_changeClrState != null)
 		{
-			int frame = _1.ItemCfg.Frame;
+			int frame = p1.ItemCfg.Frame;
 			if (frame < m_changeClrState.UIStateDescList.Count)
 			{
-				m_changeClrState.SetToUIStateExtra(m_changeClrState.UIStateDescList.get_Item(frame).StateName, true);
+				m_changeClrState.SetToUIStateExtra(m_changeClrState.UIStateDescList.get_Item(frame).StateName, p2: true);
 			}
 		}
 	}
 
-	public void OnClick(UIControllerBase _1)
+	public void OnClick(UIControllerBase p1)
 	{
-		OnClickBuyButton(_1);
+		OnClickBuyButton(p1);
 	}
 }

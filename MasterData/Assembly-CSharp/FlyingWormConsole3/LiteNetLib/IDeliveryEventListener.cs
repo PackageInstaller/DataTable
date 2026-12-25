@@ -2,5 +2,5 @@ namespace FlyingWormConsole3.LiteNetLib;
 
 public interface IDeliveryEventListener
 {
-	void OnMessageDelivered(NetPeer _1, object _1);
+	void OnMessageDelivered(NetPeer p1, object p2);
 }

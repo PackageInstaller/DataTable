@@ -7,7 +7,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class MazeBoxUITask(string _1) : UITask(_1)
+public class MazeBoxUITask(string p1) : UITask(p1)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -38,11 +38,11 @@ public class MazeBoxUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static MazeBoxUITask ShowMazeBoxUITask(int _1)
+	public static MazeBoxUITask ShowMazeBoxUITask(int p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(MazeBoxUITask).Name);
-		uIIntentCustom.SetParam("WorldMapId", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is MazeBoxUITask result))
+		uIIntentCustom.SetParam("WorldMapId", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is MazeBoxUITask result))
 		{
 			Debug.LogError("start MazeBoxUITask error! ");
 			return null;
@@ -50,10 +50,10 @@ public class MazeBoxUITask(string _1) : UITask(_1)
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -66,15 +66,15 @@ public class MazeBoxUITask(string _1) : UITask(_1)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	private void InitDataFromIntent(UIIntent _1)
+	private void InitDataFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_worldMapId = uIIntentCustom.GetStructParam<int>("WorldMapId");
 		}
@@ -133,15 +133,15 @@ public class MazeBoxUITask(string _1) : UITask(_1)
 	{
 	}
 
-	private void SureCb(UIControllerBase _1)
+	private void SureCb(UIControllerBase p1)
 	{
 		Pause();
 		WorldMapTask.Instance().ChangeWorldMap(m_worldMapId, WorldMapPipeType.MazeAndMapChange);
 	}
 
-	private void CancelCb(UIControllerBase _1)
+	private void CancelCb(UIControllerBase p1)
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.WorldMap_OnMoveToPreWayPoint, _1: true);
+		Singleton<EventManager>.Instance._0024BOb(EventID.WorldMap_OnMoveToPreWayPoint, p2: true);
 		Pause();
 	}
 }

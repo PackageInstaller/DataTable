@@ -174,20 +174,20 @@ public sealed class ConfigDataMoziBossScore : IMessage<ConfigDataMoziBossScore>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMoziBossScore(ConfigDataMoziBossScore _1)
+	public ConfigDataMoziBossScore(ConfigDataMoziBossScore p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		KillScore_ = _1.KillScore_;
-		TurnScore_ = _1.TurnScore_.Clone();
-		SkillCountScore_ = _1.SkillCountScore_.Clone();
-		SurvivalCountScore_ = _1.SurvivalCountScore_.Clone();
-		RoundRatio_ = _1.RoundRatio_;
-		TurnRatio_ = _1.TurnRatio_;
-		TeamRatio_ = _1.TeamRatio_;
-		DeathRatio_ = _1.DeathRatio_;
-		EnlargeRatio_ = _1.EnlargeRatio_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		KillScore_ = p1.KillScore_;
+		TurnScore_ = p1.TurnScore_.Clone();
+		SkillCountScore_ = p1.SkillCountScore_.Clone();
+		SurvivalCountScore_ = p1.SurvivalCountScore_.Clone();
+		RoundRatio_ = p1.RoundRatio_;
+		TurnRatio_ = p1.TurnRatio_;
+		TeamRatio_ = p1.TeamRatio_;
+		DeathRatio_ = p1.DeathRatio_;
+		EnlargeRatio_ = p1.EnlargeRatio_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,63 +197,63 @@ public sealed class ConfigDataMoziBossScore : IMessage<ConfigDataMoziBossScore>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMoziBossScore);
+		return Equals(p1 as ConfigDataMoziBossScore);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMoziBossScore _1)
+	public bool Equals(ConfigDataMoziBossScore p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (KillScore != _1.KillScore)
+		if (KillScore != p1.KillScore)
 		{
 			return false;
 		}
-		if (!TurnScore_.Equals(_1.TurnScore_))
+		if (!TurnScore_.Equals(p1.TurnScore_))
 		{
 			return false;
 		}
-		if (!SkillCountScore_.Equals(_1.SkillCountScore_))
+		if (!SkillCountScore_.Equals(p1.SkillCountScore_))
 		{
 			return false;
 		}
-		if (!SurvivalCountScore_.Equals(_1.SurvivalCountScore_))
+		if (!SurvivalCountScore_.Equals(p1.SurvivalCountScore_))
 		{
 			return false;
 		}
-		if (RoundRatio != _1.RoundRatio)
+		if (RoundRatio != p1.RoundRatio)
 		{
 			return false;
 		}
-		if (TurnRatio != _1.TurnRatio)
+		if (TurnRatio != p1.TurnRatio)
 		{
 			return false;
 		}
-		if (TeamRatio != _1.TeamRatio)
+		if (TeamRatio != p1.TeamRatio)
 		{
 			return false;
 		}
-		if (DeathRatio != _1.DeathRatio)
+		if (DeathRatio != p1.DeathRatio)
 		{
 			return false;
 		}
-		if (EnlargeRatio != _1.EnlargeRatio)
+		if (EnlargeRatio != p1.EnlargeRatio)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -305,49 +305,49 @@ public sealed class ConfigDataMoziBossScore : IMessage<ConfigDataMoziBossScore>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (KillScore != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(KillScore);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(KillScore);
 		}
-		TurnScore_.WriteTo(_1, _repeated_TurnScore_codec);
-		SkillCountScore_.WriteTo(_1, _repeated_SkillCountScore_codec);
-		SurvivalCountScore_.WriteTo(_1, _repeated_SurvivalCountScore_codec);
+		TurnScore_.WriteTo(p1, _repeated_TurnScore_codec);
+		SkillCountScore_.WriteTo(p1, _repeated_SkillCountScore_codec);
+		SurvivalCountScore_.WriteTo(p1, _repeated_SurvivalCountScore_codec);
 		if (RoundRatio != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(RoundRatio);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(RoundRatio);
 		}
 		if (TurnRatio != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(TurnRatio);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(TurnRatio);
 		}
 		if (TeamRatio != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(TeamRatio);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(TeamRatio);
 		}
 		if (DeathRatio != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(DeathRatio);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(DeathRatio);
 		}
 		if (EnlargeRatio != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(EnlargeRatio);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(EnlargeRatio);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -394,24 +394,24 @@ public sealed class ConfigDataMoziBossScore : IMessage<ConfigDataMoziBossScore>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMoziBossScore _1)
+	public void MergeFrom(ConfigDataMoziBossScore p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.KillScore != 0)
+		if (p1.KillScore != 0)
 		{
-			KillScore = _1.KillScore;
+			KillScore = p1.KillScore;
 		}
 		if (TurnScore_ == CommonFields.DefaultTurnScores)
 		{
 			TurnScore_ = CommonFields.TempTurnScores;
-			TurnScore_.Add(_1.TurnScore_);
+			TurnScore_.Add(p1.TurnScore_);
 			if (TurnScore_.Count != 0)
 			{
 				CommonFields.TempTurnScores = new RepeatedField<TurnScore>();
@@ -423,12 +423,12 @@ public sealed class ConfigDataMoziBossScore : IMessage<ConfigDataMoziBossScore>,
 		}
 		else
 		{
-			TurnScore_.Add(_1.TurnScore_);
+			TurnScore_.Add(p1.TurnScore_);
 		}
 		if (SkillCountScore_ == CommonFields.DefaultSkillCountScores)
 		{
 			SkillCountScore_ = CommonFields.TempSkillCountScores;
-			SkillCountScore_.Add(_1.SkillCountScore_);
+			SkillCountScore_.Add(p1.SkillCountScore_);
 			if (SkillCountScore_.Count != 0)
 			{
 				CommonFields.TempSkillCountScores = new RepeatedField<SkillCountScore>();
@@ -440,12 +440,12 @@ public sealed class ConfigDataMoziBossScore : IMessage<ConfigDataMoziBossScore>,
 		}
 		else
 		{
-			SkillCountScore_.Add(_1.SkillCountScore_);
+			SkillCountScore_.Add(p1.SkillCountScore_);
 		}
 		if (SurvivalCountScore_ == CommonFields.DefaultSurvivalCountScores)
 		{
 			SurvivalCountScore_ = CommonFields.TempSurvivalCountScores;
-			SurvivalCountScore_.Add(_1.SurvivalCountScore_);
+			SurvivalCountScore_.Add(p1.SurvivalCountScore_);
 			if (SurvivalCountScore_.Count != 0)
 			{
 				CommonFields.TempSurvivalCountScores = new RepeatedField<SurvivalCountScore>();
@@ -457,53 +457,53 @@ public sealed class ConfigDataMoziBossScore : IMessage<ConfigDataMoziBossScore>,
 		}
 		else
 		{
-			SurvivalCountScore_.Add(_1.SurvivalCountScore_);
+			SurvivalCountScore_.Add(p1.SurvivalCountScore_);
 		}
-		if (_1.RoundRatio != 0)
+		if (p1.RoundRatio != 0)
 		{
-			RoundRatio = _1.RoundRatio;
+			RoundRatio = p1.RoundRatio;
 		}
-		if (_1.TurnRatio != 0)
+		if (p1.TurnRatio != 0)
 		{
-			TurnRatio = _1.TurnRatio;
+			TurnRatio = p1.TurnRatio;
 		}
-		if (_1.TeamRatio != 0)
+		if (p1.TeamRatio != 0)
 		{
-			TeamRatio = _1.TeamRatio;
+			TeamRatio = p1.TeamRatio;
 		}
-		if (_1.DeathRatio != 0)
+		if (p1.DeathRatio != 0)
 		{
-			DeathRatio = _1.DeathRatio;
+			DeathRatio = p1.DeathRatio;
 		}
-		if (_1.EnlargeRatio != 0)
+		if (p1.EnlargeRatio != 0)
 		{
-			EnlargeRatio = _1.EnlargeRatio;
+			EnlargeRatio = p1.EnlargeRatio;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				KillScore = _1.ReadInt32();
+				KillScore = p1.ReadInt32();
 				break;
 			case 34u:
 				if (TurnScore_ == CommonFields.DefaultTurnScores)
 				{
 					TurnScore_ = CommonFields.TempTurnScores;
-					TurnScore_.AddEntriesFrom(_1, _repeated_TurnScore_codec);
+					TurnScore_.AddEntriesFrom(p1, _repeated_TurnScore_codec);
 					if (TurnScore_.Count != 0)
 					{
 						CommonFields.TempTurnScores = new RepeatedField<TurnScore>();
@@ -515,14 +515,14 @@ public sealed class ConfigDataMoziBossScore : IMessage<ConfigDataMoziBossScore>,
 				}
 				else
 				{
-					TurnScore_.AddEntriesFrom(_1, _repeated_TurnScore_codec);
+					TurnScore_.AddEntriesFrom(p1, _repeated_TurnScore_codec);
 				}
 				break;
 			case 42u:
 				if (SkillCountScore_ == CommonFields.DefaultSkillCountScores)
 				{
 					SkillCountScore_ = CommonFields.TempSkillCountScores;
-					SkillCountScore_.AddEntriesFrom(_1, _repeated_SkillCountScore_codec);
+					SkillCountScore_.AddEntriesFrom(p1, _repeated_SkillCountScore_codec);
 					if (SkillCountScore_.Count != 0)
 					{
 						CommonFields.TempSkillCountScores = new RepeatedField<SkillCountScore>();
@@ -534,14 +534,14 @@ public sealed class ConfigDataMoziBossScore : IMessage<ConfigDataMoziBossScore>,
 				}
 				else
 				{
-					SkillCountScore_.AddEntriesFrom(_1, _repeated_SkillCountScore_codec);
+					SkillCountScore_.AddEntriesFrom(p1, _repeated_SkillCountScore_codec);
 				}
 				break;
 			case 50u:
 				if (SurvivalCountScore_ == CommonFields.DefaultSurvivalCountScores)
 				{
 					SurvivalCountScore_ = CommonFields.TempSurvivalCountScores;
-					SurvivalCountScore_.AddEntriesFrom(_1, _repeated_SurvivalCountScore_codec);
+					SurvivalCountScore_.AddEntriesFrom(p1, _repeated_SurvivalCountScore_codec);
 					if (SurvivalCountScore_.Count != 0)
 					{
 						CommonFields.TempSurvivalCountScores = new RepeatedField<SurvivalCountScore>();
@@ -553,23 +553,23 @@ public sealed class ConfigDataMoziBossScore : IMessage<ConfigDataMoziBossScore>,
 				}
 				else
 				{
-					SurvivalCountScore_.AddEntriesFrom(_1, _repeated_SurvivalCountScore_codec);
+					SurvivalCountScore_.AddEntriesFrom(p1, _repeated_SurvivalCountScore_codec);
 				}
 				break;
 			case 56u:
-				RoundRatio = _1.ReadInt32();
+				RoundRatio = p1.ReadInt32();
 				break;
 			case 64u:
-				TurnRatio = _1.ReadInt32();
+				TurnRatio = p1.ReadInt32();
 				break;
 			case 72u:
-				TeamRatio = _1.ReadInt32();
+				TeamRatio = p1.ReadInt32();
 				break;
 			case 80u:
-				DeathRatio = _1.ReadInt32();
+				DeathRatio = p1.ReadInt32();
 				break;
 			case 88u:
-				EnlargeRatio = _1.ReadInt32();
+				EnlargeRatio = p1.ReadInt32();
 				break;
 			}
 		}

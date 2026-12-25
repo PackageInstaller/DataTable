@@ -33,21 +33,21 @@ public class WithDrawSnapShotImgItemUI : UIControllerBase
 		m_defaultImageWidth = m_screenShotImage.GetComponent<RectTransform>().sizeDelta.x;
 	}
 
-	public void RefreshUI(WithDrawSnapShot _1)
+	public void RefreshUI(WithDrawSnapShot p1)
 	{
-		m_screenShotImage.sprite = Sprite.Create(_1.GetScreenShotTexture(), new Rect(0f, 0f, _1.ScreenShotWidth, _1.ScreenShotHeight), new Vector2(0.5f, 0.5f));
-		m_titleText.text = string.Format(StringTableId.StringTableId_BattleTurn.GetString(), _1.TurnData.TurnIndex);
-		SetImageSize(_1);
+		m_screenShotImage.sprite = Sprite.Create(p1.GetScreenShotTexture(), new Rect(0f, 0f, p1.ScreenShotWidth, p1.ScreenShotHeight), new Vector2(0.5f, 0.5f));
+		m_titleText.text = string.Format(StringTableId.StringTableId_BattleTurn.GetString(), p1.TurnData.TurnIndex);
+		SetImageSize(p1);
 	}
 
-	public void SetSelectUI(bool _1)
+	public void SetSelectUI(bool p1)
 	{
-		m_selectImage.SetActiveSafely(_1);
+		m_selectImage.SetActiveSafely(p1);
 	}
 
-	private void SetImageSize(WithDrawSnapShot _1)
+	private void SetImageSize(WithDrawSnapShot p1)
 	{
-		float num = (float)_1.ScreenShotHeight * 1f / (float)_1.ScreenShotWidth;
+		float num = (float)p1.ScreenShotHeight * 1f / (float)p1.ScreenShotWidth;
 		Vector2 sizeDelta = m_screenShotImage.GetComponent<RectTransform>().sizeDelta;
 		sizeDelta.y = sizeDelta.x * num;
 		m_screenShotImage.GetComponent<RectTransform>().sizeDelta = sizeDelta;

@@ -8,12 +8,12 @@ public class GuideTriggerYunShanEventFinished : GuideTrigger
 {
 	protected override void RegisterListener()
 	{
-		Singleton<EventManager>.Instance._0024qNb(EventID.YunShanEventEnd, OnCampEventEnd);
+		Singleton<EventManager>.Instance._0024wob(EventID.YunShanEventEnd, OnCampEventEnd);
 	}
 
 	protected override void UnregisterListener()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.YunShanEventEnd, OnCampEventEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.YunShanEventEnd, OnCampEventEnd);
 	}
 
 	private void OnCampEventEnd()

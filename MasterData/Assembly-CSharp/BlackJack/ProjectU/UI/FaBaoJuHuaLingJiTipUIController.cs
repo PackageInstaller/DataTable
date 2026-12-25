@@ -75,17 +75,17 @@ public class FaBaoJuHuaLingJiTipUIController : UIControllerBase
 		m_needMaterial = null;
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(FaBaoActor _1, ConfigDataFaBaoForgeSlotInfo _1)
+	public void RefreshView(FaBaoActor p1, ConfigDataFaBaoForgeSlotInfo p2)
 	{
-		m_fabaoActor = _1;
-		m_forgeSlotCfg = _1;
-		m_needMaterial = ((_1 != null && _1.ActiveNeedItems != null && _1.ActiveNeedItems.Count > 0) ? _1.ActiveNeedItems.get_Item(0) : null);
+		m_fabaoActor = p1;
+		m_forgeSlotCfg = p2;
+		m_needMaterial = ((p2 != null && p2.ActiveNeedItems != null && p2.ActiveNeedItems.Count > 0) ? p2.ActiveNeedItems.get_Item(0) : null);
 		RefreshInfo();
 		RefreshBtns();
 	}
@@ -102,30 +102,30 @@ public class FaBaoJuHuaLingJiTipUIController : UIControllerBase
 			if (configDataItemInfo != null)
 			{
 				m_iconImg.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-				m_titleTxt.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
+				m_titleTxt.text = ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey);
 			}
 			else
 			{
 				m_iconImg.sprite = null;
 				m_titleTxt.text = "";
 			}
-			if (m_fabaoActor._0024tNC(m_forgeSlotCfg.ID))
+			if (m_fabaoActor._0024ROC(m_forgeSlotCfg.ID))
 			{
-				m_iconStateCtrl.SetToUIStateExtra("Normal", true, false);
+				m_iconStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
 			}
 			else if (itemNum >= m_needMaterial.Count)
 			{
-				m_iconStateCtrl.SetToUIStateExtra("GreyWithAdd", true, false);
+				m_iconStateCtrl.SetToUIStateExtra("GreyWithAdd", p2: true, p3: false);
 			}
 			else
 			{
-				m_iconStateCtrl.SetToUIStateExtra("Grey", true, false);
+				m_iconStateCtrl.SetToUIStateExtra("Grey", p2: true, p3: false);
 			}
 		}
 		else
 		{
 			m_iconImg.sprite = null;
-			m_iconStateCtrl.SetToUIStateExtra("Grey", true, false);
+			m_iconStateCtrl.SetToUIStateExtra("Grey", p2: true, p3: false);
 			m_titleTxt.text = "";
 			m_hasNumTxt.text = "";
 			m_descTxt.text = "";
@@ -136,20 +136,20 @@ public class FaBaoJuHuaLingJiTipUIController : UIControllerBase
 	{
 		if (m_needMaterial != null && m_fabaoActor != null)
 		{
-			bool flag = m_fabaoActor._0024tNC(m_forgeSlotCfg.ID);
+			bool flag = m_fabaoActor._0024ROC(m_forgeSlotCfg.ID);
 			m_getBtn.SetActiveSafely(!flag);
 			m_equipBtn.SetActiveSafely(!flag);
 			m_equipedTip.SetActiveSafely(flag);
 		}
 		else
 		{
-			m_getBtn.SetActiveSafely(_1: false);
-			m_equipBtn.SetActiveSafely(_1: false);
-			m_equipedTip.SetActiveSafely(_1: false);
+			m_getBtn.SetActiveSafely(p2: false);
+			m_equipBtn.SetActiveSafely(p2: false);
+			m_equipedTip.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnGetBtnClick(UIControllerBase _1)
+	private void OnGetBtnClick(UIControllerBase p1)
 	{
 		if (EventOnOpenGetWay != null && m_forgeSlotCfg != null)
 		{
@@ -157,7 +157,7 @@ public class FaBaoJuHuaLingJiTipUIController : UIControllerBase
 		}
 	}
 
-	private void OnEquipBtnClick(UIControllerBase _1)
+	private void OnEquipBtnClick(UIControllerBase p1)
 	{
 		if (EventOnEquip != null)
 		{
@@ -182,7 +182,7 @@ public class FaBaoJuHuaLingJiTipUIController : UIControllerBase
 			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)commonPropertyInfo.Id);
 			if (configDataPropertiesInfo != null)
 			{
-				text += ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
+				text += ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
 				if (commonPropertyInfo.Value > 0 && configDataPropertiesInfo.ShowType != PropertyShowType.PropertyShowType_ShowMinusPercent)
 				{
 					text += "+";

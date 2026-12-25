@@ -111,7 +111,7 @@ public sealed class ConfigDataCollectionInfo : IMessage<ConfigDataCollectionInfo
 		}
 	}
 
-	public string ItemDesc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string ItemDesc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string GetPathStrKey
@@ -126,7 +126,7 @@ public sealed class ConfigDataCollectionInfo : IMessage<ConfigDataCollectionInfo
 		}
 	}
 
-	public string GetPathText => ConfigDataUtils._0024MGb(GetPathStrKey);
+	public string GetPathText => ConfigDataUtils._0024Shb(GetPathStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCollectionInfo()
@@ -134,16 +134,16 @@ public sealed class ConfigDataCollectionInfo : IMessage<ConfigDataCollectionInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCollectionInfo(ConfigDataCollectionInfo _1)
+	public ConfigDataCollectionInfo(ConfigDataCollectionInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityId_ = _1.ActivityId_;
-		ItemId_ = _1.ItemId_;
-		Reward_ = _1.Reward_;
-		DescStrKey_ = _1.DescStrKey_;
-		GetPathStrKey_ = _1.GetPathStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityId_ = p1.ActivityId_;
+		ItemId_ = p1.ItemId_;
+		Reward_ = p1.Reward_;
+		DescStrKey_ = p1.DescStrKey_;
+		GetPathStrKey_ = p1.GetPathStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -153,47 +153,47 @@ public sealed class ConfigDataCollectionInfo : IMessage<ConfigDataCollectionInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCollectionInfo);
+		return Equals(p1 as ConfigDataCollectionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCollectionInfo _1)
+	public bool Equals(ConfigDataCollectionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (ItemId != _1.ItemId)
+		if (ItemId != p1.ItemId)
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (GetPathStrKey != _1.GetPathStrKey)
+		if (GetPathStrKey != p1.GetPathStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,41 +238,41 @@ public sealed class ConfigDataCollectionInfo : IMessage<ConfigDataCollectionInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityId);
 		}
 		if (ItemId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ItemId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ItemId);
 		}
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Reward);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(DescStrKey);
 		}
 		if (GetPathStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(GetPathStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(GetPathStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -312,66 +312,66 @@ public sealed class ConfigDataCollectionInfo : IMessage<ConfigDataCollectionInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCollectionInfo _1)
+	public void MergeFrom(ConfigDataCollectionInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ActivityId != 0)
+			if (p1.ActivityId != 0)
 			{
-				ActivityId = _1.ActivityId;
+				ActivityId = p1.ActivityId;
 			}
-			if (_1.ItemId != 0)
+			if (p1.ItemId != 0)
 			{
-				ItemId = _1.ItemId;
+				ItemId = p1.ItemId;
 			}
-			if (_1.Reward != 0)
+			if (p1.Reward != 0)
 			{
-				Reward = _1.Reward;
+				Reward = p1.Reward;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			if (_1.GetPathStrKey.Length != 0)
+			if (p1.GetPathStrKey.Length != 0)
 			{
-				GetPathStrKey = _1.GetPathStrKey;
+				GetPathStrKey = p1.GetPathStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 32u:
-				ItemId = _1.ReadInt32();
+				ItemId = p1.ReadInt32();
 				break;
 			case 40u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 50u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				GetPathStrKey = string.Intern(_1.ReadString());
+				GetPathStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

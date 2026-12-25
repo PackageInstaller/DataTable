@@ -54,12 +54,12 @@ public sealed class ProClimbTowerBattleEventResult : IMessage<ProClimbTowerBattl
 	}
 
 	[DebuggerNonUserCode]
-	public ProClimbTowerBattleEventResult(ProClimbTowerBattleEventResult _1)
+	public ProClimbTowerBattleEventResult(ProClimbTowerBattleEventResult p1)
 		: this()
 	{
-		IsWin_ = _1.IsWin_;
-		CompletedRewards_ = _1.CompletedRewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		IsWin_ = p1.IsWin_;
+		CompletedRewards_ = p1.CompletedRewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProClimbTowerBattleEventResult : IMessage<ProClimbTowerBattl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProClimbTowerBattleEventResult);
+		return Equals(p1 as ProClimbTowerBattleEventResult);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProClimbTowerBattleEventResult _1)
+	public bool Equals(ProClimbTowerBattleEventResult p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		if (!CompletedRewards_.Equals(_1.CompletedRewards_))
+		if (!CompletedRewards_.Equals(p1.CompletedRewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProClimbTowerBattleEventResult : IMessage<ProClimbTowerBattl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (IsWin)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(8);
+			p1.WriteBool(IsWin);
 		}
-		CompletedRewards_.WriteTo(_1, _repeated_CompletedRewards_codec);
+		CompletedRewards_.WriteTo(p1, _repeated_CompletedRewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProClimbTowerBattleEventResult : IMessage<ProClimbTowerBattl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProClimbTowerBattleEventResult _1)
+	public void MergeFrom(ProClimbTowerBattleEventResult p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.IsWin)
+			if (p1.IsWin)
 			{
-				IsWin = _1.IsWin;
+				IsWin = p1.IsWin;
 			}
-			CompletedRewards_.Add(_1.CompletedRewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CompletedRewards_.Add(p1.CompletedRewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			case 34u:
-				CompletedRewards_.AddEntriesFrom(_1, _repeated_CompletedRewards_codec);
+				CompletedRewards_.AddEntriesFrom(p1, _repeated_CompletedRewards_codec);
 				break;
 			}
 		}

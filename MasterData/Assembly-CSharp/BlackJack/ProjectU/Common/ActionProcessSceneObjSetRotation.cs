@@ -13,8 +13,8 @@ public class ActionProcessSceneObjSetRotation : ActionProcess
 
 	public int m_z;
 
-	public ActionProcessSceneObjSetRotation(int _1)
-		: base(_1)
+	public ActionProcessSceneObjSetRotation(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_SceneObjSetRotation;
 	}

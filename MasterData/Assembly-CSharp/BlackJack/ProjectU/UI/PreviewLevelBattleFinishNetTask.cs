@@ -12,11 +12,11 @@ public class PreviewLevelBattleFinishNetTask : NetWorkTaskBase
 
 	public PreviewLevelBattleFinishInterfaceInfo FinishInfo { get; private set; }
 
-	public PreviewLevelBattleFinishNetTask(int _1, int _1, BattleRecord _1)
+	public PreviewLevelBattleFinishNetTask(int p1, int p2, BattleRecord p3)
 	{
-		m_cardPoolId = _1;
-		m_levelId = _1;
-		m_record = _1;
+		m_cardPoolId = p1;
+		m_levelId = p2;
+		m_record = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -36,12 +36,12 @@ public class PreviewLevelBattleFinishNetTask : NetWorkTaskBase
 		m_playerContext.EventOnPreviewLevelBattleFinishAck -= OnBattleFinishAck;
 	}
 
-	private void OnBattleFinishAck(int _1, int _1, int _1, PreviewLevelBattleFinishInterfaceInfo _1)
+	private void OnBattleFinishAck(int p1, int p2, int p3, PreviewLevelBattleFinishInterfaceInfo p4)
 	{
-		if (m_cardPoolId == _1 && m_levelId == _1)
+		if (m_cardPoolId == p2 && m_levelId == p3)
 		{
-			Result = _1;
-			FinishInfo = _1;
+			Result = p1;
+			FinishInfo = p4;
 			OnTransactionComplete();
 		}
 	}

@@ -45,30 +45,30 @@ public class GodDemonChangeJoinCharController : ScrollItemBaseUIController
 	{
 	}
 
-	public void UpdateView(StaticActor _1, CharacterDetailDataType _1)
+	public void UpdateView(StaticActor p1, CharacterDetailDataType p2)
 	{
-		Actor = _1;
-		string text = "Normal";
-		m_stateCtrl.SetToUIStateExtra(text);
-		m_propertyImage.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(_1._0024cFC()));
+		Actor = p1;
+		string p3 = "Normal";
+		m_stateCtrl.SetToUIStateExtra(p3);
+		m_propertyImage.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(p1._0024XgC()));
 		m_propertyWeak.ChangeSprite();
-		int num = _1._0024NIC();
-		m_heroImg.sprite = AssetUtility.GetSprite(_1._0024Old().GetCharacterCircleHeadIconPath(num));
-		UIUtility.SetCircleRarityImgByCharId(_1._0024MIC(), _1._0024EFC(), m_qualityImg);
-		GameObjectUtility.SetGameObjectChildrenActiveCount(m_starGroup, _1._0024BFC());
-		int charJoinedToGodDemonId = CustomizedCharacterUIUtility.GetCharJoinedToGodDemonId(_1, _1._0024MIC());
-		IStaticActor staticActorPreview = CustomizedCharacterUIUtility.GetStaticActorPreview(_1, charJoinedToGodDemonId);
+		int p4 = p1._0024JJC();
+		m_heroImg.sprite = AssetUtility.GetSprite(p1._0024Qmd().GetCharacterCircleHeadIconPath(p4));
+		UIUtility.SetCircleRarityImgByCharId(p1._0024IJC(), p1._0024aGC(), m_qualityImg);
+		GameObjectUtility.SetGameObjectChildrenActiveCount(m_starGroup, p1._0024xgC());
+		int charJoinedToGodDemonId = CustomizedCharacterUIUtility.GetCharJoinedToGodDemonId(p2, p1._0024IJC());
+		IStaticActor staticActorPreview = CustomizedCharacterUIUtility.GetStaticActorPreview(p2, charJoinedToGodDemonId);
 		m_equipCtrl.SetToUIStateExtra((staticActorPreview != null) ? "SoulEquiped" : "Normal");
 		if (staticActorPreview != null)
 		{
-			num = staticActorPreview._0024NIC();
-			m_slotToCharImage.sprite = AssetUtility.GetSprite(staticActorPreview._0024Old().GetCharacterCircleHeadIconPath(num));
-			UIUtility.SetCircleRarityImgByCharId(staticActorPreview._0024MIC(), staticActorPreview._0024EFC(), m_slotToCharQuality);
+			p4 = staticActorPreview._0024JJC();
+			m_slotToCharImage.sprite = AssetUtility.GetSprite(staticActorPreview._0024Qmd().GetCharacterCircleHeadIconPath(p4));
+			UIUtility.SetCircleRarityImgByCharId(staticActorPreview._0024IJC(), staticActorPreview._0024aGC(), m_slotToCharQuality);
 		}
 	}
 
-	public void Select(bool _1)
+	public void Select(bool p1)
 	{
-		m_selectCtrl.SetToUIStateExtra(_1 ? "Select" : "Normal");
+		m_selectCtrl.SetToUIStateExtra(p1 ? "Select" : "Normal");
 	}
 }

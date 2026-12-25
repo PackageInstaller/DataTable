@@ -51,33 +51,33 @@ public class XuanYuanSelectRestrictUIController : UIControllerBase
 		m_content.GetChild(0).gameObject.AddComponent<XuanYuanSelectRestrictItemUIController>();
 	}
 
-	public void UpdateView(IEnumerable<int> _1, int _1)
+	public void UpdateView(IEnumerable<int> p1, int p2)
 	{
-		m_selectAssistId = _1;
-		FillTotalAssistItems(_1);
+		m_selectAssistId = p2;
+		FillTotalAssistItems(p1);
 		UpdateRightPanel();
 		UpdateScrollContentAnchor();
 	}
 
-	public UIProcess CreateUIProcess(string _1)
+	public UIProcess CreateUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1, false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	private void FillTotalAssistItems(IEnumerable<int> _1)
+	private void FillTotalAssistItems(IEnumerable<int> p1)
 	{
-		int num = _1?.Count() ?? 0;
+		int num = p1?.Count() ?? 0;
 		if (m_content.childCount > num)
 		{
 			for (int i = num; i < m_content.childCount; i++)
 			{
-				m_content.GetChild(i).SetActiveSafely(_1: false);
+				m_content.GetChild(i).SetActiveSafely(p2: false);
 			}
 		}
 		for (int j = 0; j < m_content.childCount && j < num; j++)
 		{
-			m_content.GetChild(j).SetActiveSafely(_1: true);
+			m_content.GetChild(j).SetActiveSafely(p2: true);
 		}
 		Transform child = m_content.GetChild(0);
 		int num2 = num - m_content.childCount;
@@ -91,26 +91,26 @@ public class XuanYuanSelectRestrictUIController : UIControllerBase
 		}
 		for (int l = 0; l < num; l++)
 		{
-			m_content.GetChild(l).GetComponent<XuanYuanSelectRestrictItemUIController>().UpdateView(_1.ElementAt(l), m_selectAssistId, OnAssistClick);
+			m_content.GetChild(l).GetComponent<XuanYuanSelectRestrictItemUIController>().UpdateView(p1.ElementAt(l), m_selectAssistId, OnAssistClick);
 		}
 	}
 
-	private void OnAssistClick(XuanYuanSelectRestrictItemUIController _1)
+	private void OnAssistClick(XuanYuanSelectRestrictItemUIController p1)
 	{
-		if (!(null == _1))
+		if (!(null == p1))
 		{
 			RectTransform selectRect = GetSelectRect();
 			XuanYuanSelectRestrictItemUIController xuanYuanSelectRestrictItemUIController = ((null != selectRect) ? selectRect.GetComponent<XuanYuanSelectRestrictItemUIController>() : null);
-			if (!XuanYuanSwordTowerClimbData.Instance.ChangeRestrictId(_1.m_assistId))
+			if (!XuanYuanSwordTowerClimbData.Instance.ChangeRestrictId(p1.m_assistId))
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_XuanYuanSwordRestrictMaxHint);
 			}
-			_1.UpdateState(_1.m_assistId);
+			p1.UpdateState(p1.m_assistId);
 			if (null != xuanYuanSelectRestrictItemUIController)
 			{
-				xuanYuanSelectRestrictItemUIController.UpdateState(_1.m_assistId);
+				xuanYuanSelectRestrictItemUIController.UpdateState(p1.m_assistId);
 			}
-			m_selectAssistId = _1.m_assistId;
+			m_selectAssistId = p1.m_assistId;
 			UpdateRightPanel();
 		}
 	}
@@ -124,11 +124,11 @@ public class XuanYuanSelectRestrictUIController : UIControllerBase
 		if (configDataBattleAssistInfo != null)
 		{
 			m_selectImage.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);
-			string input = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
+			string input = ConfigDataUtils._0024Shb(configDataBattleAssistInfo.AssistDescStrKey);
 			string pattern = "[+-]?\\d+%?";
 			string text = Regex.Replace(input, pattern, "<color=#1F8128FF>$0</color>");
 			m_selectDescTxt.text = text;
-			m_selectTitleTxt.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.SceneNameStrKey);
+			m_selectTitleTxt.text = ConfigDataUtils._0024Shb(configDataBattleAssistInfo.SceneNameStrKey);
 		}
 	}
 

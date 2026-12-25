@@ -2,17 +2,17 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TearlessGateBufAttachBufToMonsterOnStage : TearlessGateBufTriggerable
 {
-	public TearlessGateBufAttachBufToMonsterOnStage(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1)
-		: base(_1, _1, _1)
+	public TearlessGateBufAttachBufToMonsterOnStage(int p1, IGamePlayerTearlessGateEnv p2, ITearlessGateBufOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	protected override void _0024cpe()
+	protected override void _0024rqe()
 	{
-		m_env._0024dOe(m_env._0024coe())?._0024Enc(_0024Ymc());
+		m_env._0024sPe(m_env._0024rpe())?._0024SNc(_0024Mnc());
 	}
 
-	private int _0024Ymc()
+	private int _0024Mnc()
 	{
 		return Config.P1;
 	}

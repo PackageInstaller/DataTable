@@ -41,7 +41,7 @@ public class OPATPanelWeekFundUIController : OPATPanelBaseUIController
 			{
 				return null;
 			}
-			return projectUPlayerContext.GamePlayer._0024dUD();
+			return projectUPlayerContext.GamePlayer._0024fVD();
 		}
 	}
 
@@ -81,21 +81,21 @@ public class OPATPanelWeekFundUIController : OPATPanelBaseUIController
 		}
 	}
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
+		base.UpdateInfo(p1);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
+		if (p1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
 		{
 			return;
 		}
 		if (null != m_timeText)
 		{
-			m_timeText.text = OperateActivityUIUtil.GetTimeStr(_1);
+			m_timeText.text = OperateActivityUIUtil.GetTimeStr(p1);
 		}
 		if (null != m_timeTextReward)
 		{
-			m_timeTextReward.text = OperateActivityUIUtil.GetRewardTimeStr(_1);
+			m_timeTextReward.text = OperateActivityUIUtil.GetRewardTimeStr(p1);
 		}
 		if (fundInfo == null || fundConfig == null)
 		{
@@ -135,9 +135,9 @@ public class OPATPanelWeekFundUIController : OPATPanelBaseUIController
 		}
 	}
 
-	private void OnDailyItemBtnClick(ConfigDataFundDailySignRewardInfo _1)
+	private void OnDailyItemBtnClick(ConfigDataFundDailySignRewardInfo p1)
 	{
-		int num = m_fundDayRewards.IndexOf(_1);
+		int num = m_fundDayRewards.IndexOf(p1);
 		if (num >= 0 && num < m_fundActivityParams.Count && m_onPanelItemClickCb != null)
 		{
 			m_onPanelItemClickCb(ActivityInfo, m_fundActivityParams.get_Item(num));
@@ -154,7 +154,7 @@ public class OPATPanelWeekFundUIController : OPATPanelBaseUIController
 
 	private void UpdatePrice()
 	{
-		m_disCountGo.SetActiveSafely(_1: false);
+		m_disCountGo.SetActiveSafely(p2: false);
 		if (fundConfig == null)
 		{
 			return;
@@ -165,7 +165,7 @@ public class OPATPanelWeekFundUIController : OPATPanelBaseUIController
 			double price = configDataGiftStoreItemInfo.Price;
 			if (configDataGiftStoreItemInfo.Discount > double.Epsilon)
 			{
-				m_disCountGo.SetActiveSafely(_1: true);
+				m_disCountGo.SetActiveSafely(p2: true);
 				double num = price * 10.0 / configDataGiftStoreItemInfo.Discount;
 				m_oriPriceText.SetTextSafely(Mathf.CeilToInt((float)num).ToString());
 				string format = StringTableId.StringTableId_DiscountInfo.GetString();

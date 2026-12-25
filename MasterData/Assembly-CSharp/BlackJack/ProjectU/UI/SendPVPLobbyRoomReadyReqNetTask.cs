@@ -6,11 +6,11 @@ public class SendPVPLobbyRoomReadyReqNetTask : NetWorkTaskBase<SendPVPLobbyRoomR
 
 	public bool IsReady { get; private set; }
 
-	public SendPVPLobbyRoomReadyReqNetTask(int _1, bool _1)
+	public SendPVPLobbyRoomReadyReqNetTask(int p1, bool p2)
 	{
 		m_autoRetry = false;
-		RoomId = _1;
-		IsReady = _1;
+		RoomId = p1;
+		IsReady = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -30,9 +30,9 @@ public class SendPVPLobbyRoomReadyReqNetTask : NetWorkTaskBase<SendPVPLobbyRoomR
 		m_playerContext.EventOnPVPLobbyRoomReadyAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

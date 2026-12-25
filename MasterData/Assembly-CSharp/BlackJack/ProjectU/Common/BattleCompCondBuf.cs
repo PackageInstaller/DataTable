@@ -5,35 +5,35 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompCondBuf : BattleCompBase, IBattleCompCondBuf, IBattleCompBase
 {
-	private ICondBufFilter _0024QV;
+	private ICondBufFilter _0024hw;
 
-	public BattleCompCondBuf(IBattleCompOwner _1)
-		: base(_1)
+	public BattleCompCondBuf(IBattleCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024iUC()
+	public override bool _0024IVC()
 	{
-		if (!base._0024iUC())
+		if (!base._0024IVC())
 		{
 			return false;
 		}
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = m_owner._0024pCd()._0024dDC();
-		_0024QV = CondBufFilterHelper._0024fzA(m_owner, configDataBattleSceneInfo.CondBufFilter, configDataBattleSceneInfo.CondBufList);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = m_owner._0024rDd()._0024yeC();
+		_0024hw = CondBufFilterHelper._0024JZA(m_owner, configDataBattleSceneInfo.CondBufFilter, configDataBattleSceneInfo.CondBufList);
 		return true;
 	}
 
-	public List<IBufProvider> _0024kFd(BattleActorChar _1)
+	public List<IBufProvider> _0024mGd(BattleActorChar p1)
 	{
-		if (_0024QV == null)
+		if (_0024hw == null)
 		{
 			return EnumerableEmptyRefs.EmptyBufProvidersList;
 		}
-		if (_1._0024kIC())
+		if (p1._0024gJC())
 		{
 			return EnumerableEmptyRefs.EmptyBufProvidersList;
 		}
-		List<int> list = _0024QV._0024KFd(_1);
+		List<int> list = _0024hw._0024MGd(p1);
 		if (list == null || list.Count == 0)
 		{
 			return EnumerableEmptyRefs.EmptyBufProvidersList;

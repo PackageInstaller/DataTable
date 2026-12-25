@@ -24,15 +24,15 @@ public class MoveToDestCatmuller
 
 	public bool isRunning => m_isRunning;
 
-	public MoveToDestCatmuller(BattleSceneActor _1, IList<Vector3> _1, float _1, Action _1)
+	public MoveToDestCatmuller(BattleSceneActor p1, IList<Vector3> p2, float p3, Action p4)
 	{
-		m_actionOnEnd = _1;
-		m_sceneActor = _1;
-		mfDuration = _1;
+		m_actionOnEnd = p4;
+		m_sceneActor = p1;
+		mfDuration = p3;
 		m_isRunning = false;
-		if (_1.Count > 1)
+		if (p2.Count > 1)
 		{
-			m_catmuller = CalcCatmuller(m_sceneActor.transform.position, _1);
+			m_catmuller = CalcCatmuller(m_sceneActor.transform.position, p2);
 			if (m_catmuller != null)
 			{
 				m_isRunning = true;
@@ -40,25 +40,25 @@ public class MoveToDestCatmuller
 		}
 	}
 
-	private Vector3[] CalcCatmuller(Vector3 _1, IList<Vector3> _1)
+	private Vector3[] CalcCatmuller(Vector3 p1, IList<Vector3> p2)
 	{
 		int num = 0;
 		int num2 = 0;
 		int num3 = 0;
 		num2 = num + 1;
 		num3 = num2 + 1;
-		if (num2 < _1.Count)
+		if (num2 < p2.Count)
 		{
 			Vector3 vector = default;
-			vector = ((num3 != _1.Count) ? _1.get_Item(num3) : (2f * _1.get_Item(num2) - _1.get_Item(num)));
-			Vector3 vector2 = Vector3.Lerp(0.5f * (_1.get_Item(num) + vector), _1.get_Item(num2), m_fMiddleRatio);
-			Vector3 vector3 = 0.5f * (_1.get_Item(num) + _1.get_Item(num2));
-			return new Vector3[3] { _1, vector3, vector2 };
+			vector = ((num3 != p2.Count) ? p2.get_Item(num3) : (2f * p2.get_Item(num2) - p2.get_Item(num)));
+			Vector3 vector2 = Vector3.Lerp(0.5f * (p2.get_Item(num) + vector), p2.get_Item(num2), m_fMiddleRatio);
+			Vector3 vector3 = 0.5f * (p2.get_Item(num) + p2.get_Item(num2));
+			return new Vector3[3] { p1, vector3, vector2 };
 		}
 		return null;
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (!m_isRunning)
 		{
@@ -69,16 +69,16 @@ public class MoveToDestCatmuller
 			StopRunning();
 			return;
 		}
-		mfTick += _1;
+		mfTick += p1;
 		bool flag = mfTick > mfDuration;
 		if (flag)
 		{
 			mfTick = mfDuration;
 		}
-		Vector3 vector = CatmullRom._0024Lqb(m_catmuller, mfTick / mfDuration);
-		Vector3 vector2 = vector - m_sceneActor.transform.position;
-		vector2.y = 0f;
-		m_sceneActor.UpdateActorPhysicalDir(vector2, 0, _1: true);
+		Vector3 vector = CatmullRom._0024tQb(m_catmuller, mfTick / mfDuration);
+		Vector3 p2 = vector - m_sceneActor.transform.position;
+		p2.y = 0f;
+		m_sceneActor.UpdateActorPhysicalDir(p2, 0, p3: true);
 		m_sceneActor.transform.position = vector;
 		m_sceneActor.AdjustActorPhysicsHeight();
 		if (flag)

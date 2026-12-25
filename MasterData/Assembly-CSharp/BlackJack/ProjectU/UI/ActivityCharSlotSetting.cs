@@ -14,8 +14,8 @@ public class ActivityCharSlotSetting : MonoBehaviour
 
 	public ConfigDataActivitySceneEntryCharInfo ConfCharInfo;
 
-	public void Init(ConfigDataActivitySceneEntryCharInfo _1)
+	public void Init(ConfigDataActivitySceneEntryCharInfo p1)
 	{
-		ConfCharInfo = _1;
+		ConfCharInfo = p1;
 	}
 }

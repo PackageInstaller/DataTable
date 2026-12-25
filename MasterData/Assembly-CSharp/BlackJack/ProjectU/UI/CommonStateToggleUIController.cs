@@ -26,11 +26,11 @@ public class CommonStateToggleUIController : ToggleUIController
 
 	public void Initlize()
 	{
-		base.Initlize(typeof(CommonStateToggleUIController).Name, _1: true);
+		base.Initlize(typeof(CommonStateToggleUIController).Name, p2: true);
 	}
 
-	protected override void OnToggleViewChanged(bool _1)
+	protected override void OnToggleViewChanged(bool p1)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? m_onStateName : m_offStateName);
+		m_stateCtrl.SetToUIStateExtra(p1 ? m_onStateName : m_offStateName);
 	}
 }

@@ -61,12 +61,12 @@ public sealed class ChatInWisperReq : IMessage<ChatInWisperReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public ChatInWisperReq(ChatInWisperReq _1)
+	public ChatInWisperReq(ChatInWisperReq p1)
 		: this()
 	{
-		ChatInfo_ = ((_1.ChatInfo_ != null) ? _1.ChatInfo_.Clone() : null);
-		DestGameUserId_ = _1.DestGameUserId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ChatInfo_ = ((p1.ChatInfo_ != null) ? p1.ChatInfo_.Clone() : null);
+		DestGameUserId_ = p1.DestGameUserId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ChatInWisperReq : IMessage<ChatInWisperReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ChatInWisperReq);
+		return Equals(p1 as ChatInWisperReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ChatInWisperReq _1)
+	public bool Equals(ChatInWisperReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(ChatInfo, _1.ChatInfo))
+		if (!object.Equals(ChatInfo, p1.ChatInfo))
 		{
 			return false;
 		}
-		if (DestGameUserId != _1.DestGameUserId)
+		if (DestGameUserId != p1.DestGameUserId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ChatInWisperReq : IMessage<ChatInWisperReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ChatInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(ChatInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(ChatInfo);
 		}
 		if (DestGameUserId.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(DestGameUserId);
+			p1.WriteRawTag(26);
+			p1.WriteString(DestGameUserId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,47 +167,47 @@ public sealed class ChatInWisperReq : IMessage<ChatInWisperReq>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ChatInWisperReq _1)
+	public void MergeFrom(ChatInWisperReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ChatInfo_ != null)
+		if (p1.ChatInfo_ != null)
 		{
 			if (ChatInfo_ == null)
 			{
 				ChatInfo_ = new ProChatInfo();
 			}
-			ChatInfo.MergeFrom(_1.ChatInfo);
+			ChatInfo.MergeFrom(p1.ChatInfo);
 		}
-		if (_1.DestGameUserId.Length != 0)
+		if (p1.DestGameUserId.Length != 0)
 		{
-			DestGameUserId = _1.DestGameUserId;
+			DestGameUserId = p1.DestGameUserId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (ChatInfo_ == null)
 				{
 					ChatInfo_ = new ProChatInfo();
 				}
-				_1.ReadMessage(ChatInfo_);
+				p1.ReadMessage(ChatInfo_);
 				break;
 			case 26u:
-				DestGameUserId = _1.ReadString();
+				DestGameUserId = p1.ReadString();
 				break;
 			}
 		}

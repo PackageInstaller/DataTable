@@ -25,9 +25,9 @@ public class CusGiftBuyButtonCtrl : UIControllerBase
 	[AutoBind("./BuyButton/ValueGroup/SymbolText1/Image", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_txtPriceName;
 
-	public void ShowItem(ConfigDataGiftStoreItemInfo _1, bool _1)
+	public void ShowItem(ConfigDataGiftStoreItemInfo p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
 			m_stateCtrl.SetToUIStateExtra("Normal");
 		}
@@ -35,15 +35,15 @@ public class CusGiftBuyButtonCtrl : UIControllerBase
 		{
 			m_stateCtrl.SetToUIStateExtra("Gray");
 		}
-		if (_1.Price - (double)(int)_1.Price != 0.0)
+		if (p1.Price - (double)(int)p1.Price != 0.0)
 		{
-			m_txtPrice.text = _1.Price.ToString("0.##");
+			m_txtPrice.text = p1.Price.ToString("0.##");
 		}
 		else
 		{
-			m_txtPrice.text = ((int)_1.Price).ToString();
+			m_txtPrice.text = ((int)p1.Price).ToString();
 		}
-		int num = GameDoPay.PDSDKGetGoods().FindIndex((GameDoPay.PDSDKGood pDSDKGood) => pDSDKGood.m_registerID == _1.GoodsRegisterId);
+		int num = GameDoPay.PDSDKGetGoods().FindIndex((GameDoPay.PDSDKGood pDSDKGood) => pDSDKGood.m_registerID == p1.GoodsRegisterId);
 		if (num >= 0)
 		{
 			GameDoPay.PDSDKGetGoods().get_Item(num);

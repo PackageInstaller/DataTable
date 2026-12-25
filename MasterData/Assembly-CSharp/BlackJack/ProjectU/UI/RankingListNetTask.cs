@@ -10,10 +10,10 @@ public class RankingListNetTask : NetWorkTaskBase
 
 	public RankingListType RankingListType { get; private set; }
 
-	public RankingListNetTask(RankingListType _1, int _1 = 0)
+	public RankingListNetTask(RankingListType p1, int p2 = 0)
 	{
-		RankingListType = _1;
-		P1 = _1;
+		RankingListType = p1;
+		P1 = p2;
 		m_autoRetry = false;
 	}
 
@@ -45,11 +45,11 @@ public class RankingListNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	private void OnRankingListAck(int _1, RankingListType _1, int _1)
+	private void OnRankingListAck(int p1, RankingListType p2, int p3)
 	{
-		if (_1 == RankingListType && _1 == P1)
+		if (p2 == RankingListType && p3 == P1)
 		{
-			Result = _1;
+			Result = p1;
 			Stop();
 		}
 	}

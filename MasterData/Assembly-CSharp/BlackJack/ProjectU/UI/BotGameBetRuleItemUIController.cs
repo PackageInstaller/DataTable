@@ -17,12 +17,12 @@ public class BotGameBetRuleItemUIController : UIControllerBase
 	[AutoBind("./Force/ForceNum", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_coefficient;
 
-	public void FillInfo(ConfigDataBotGameBotDistributeInfo _1)
+	public void FillInfo(ConfigDataBotGameBotDistributeInfo p1)
 	{
-		if (_1 != null && _1.RankRange.Count >= 2)
+		if (p1 != null && p1.RankRange.Count >= 2)
 		{
-			int num = _1.RankRange.get_Item(0);
-			int num2 = _1.RankRange.get_Item(1);
+			int num = p1.RankRange.get_Item(0);
+			int num2 = p1.RankRange.get_Item(1);
 			if (num == num2 && num < 4)
 			{
 				m_rankState.SetToUIStateExtra(num switch
@@ -37,9 +37,9 @@ public class BotGameBetRuleItemUIController : UIControllerBase
 			{
 				m_rankState.SetToUIStateExtra("Other");
 			}
-			string text = ((num == num2) ? num.ToString() : string.Format(StringTableId.StringTableId_RankRangeFromTo.GetString(), num, num2));
-			m_rankValue.SetTextSafely(text);
-			m_coefficient.SetTextSafely(_1.Rate);
+			string p2 = ((num == num2) ? num.ToString() : string.Format(StringTableId.StringTableId_RankRangeFromTo.GetString(), num, num2));
+			m_rankValue.SetTextSafely(p2);
+			m_coefficient.SetTextSafely(p1.Rate);
 		}
 	}
 }

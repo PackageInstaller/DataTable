@@ -132,18 +132,18 @@ public sealed class ProActorSignCultivateInfo : IMessage<ProActorSignCultivateIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProActorSignCultivateInfo(ProActorSignCultivateInfo _1)
+	public ProActorSignCultivateInfo(ProActorSignCultivateInfo p1)
 		: this()
 	{
-		ActorSign_ = _1.ActorSign_;
-		Level_ = _1.Level_;
-		WeaponLevel_ = _1.WeaponLevel_;
-		WeaponGrade_ = _1.WeaponGrade_;
-		InnerPowerInfos_ = _1.InnerPowerInfos_.Clone();
-		EquipInfos_ = _1.EquipInfos_.Clone();
-		StargazingInfos_ = _1.StargazingInfos_.Clone();
-		BigStarStepInfos_ = _1.BigStarStepInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ActorSign_ = p1.ActorSign_;
+		Level_ = p1.Level_;
+		WeaponLevel_ = p1.WeaponLevel_;
+		WeaponGrade_ = p1.WeaponGrade_;
+		InnerPowerInfos_ = p1.InnerPowerInfos_.Clone();
+		EquipInfos_ = p1.EquipInfos_.Clone();
+		StargazingInfos_ = p1.StargazingInfos_.Clone();
+		BigStarStepInfos_ = p1.BigStarStepInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -153,55 +153,55 @@ public sealed class ProActorSignCultivateInfo : IMessage<ProActorSignCultivateIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProActorSignCultivateInfo);
+		return Equals(p1 as ProActorSignCultivateInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProActorSignCultivateInfo _1)
+	public bool Equals(ProActorSignCultivateInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ActorSign != _1.ActorSign)
+		if (ActorSign != p1.ActorSign)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (WeaponLevel != _1.WeaponLevel)
+		if (WeaponLevel != p1.WeaponLevel)
 		{
 			return false;
 		}
-		if (WeaponGrade != _1.WeaponGrade)
+		if (WeaponGrade != p1.WeaponGrade)
 		{
 			return false;
 		}
-		if (!InnerPowerInfos.Equals(_1.InnerPowerInfos))
+		if (!InnerPowerInfos.Equals(p1.InnerPowerInfos))
 		{
 			return false;
 		}
-		if (!EquipInfos.Equals(_1.EquipInfos))
+		if (!EquipInfos.Equals(p1.EquipInfos))
 		{
 			return false;
 		}
-		if (!StargazingInfos_.Equals(_1.StargazingInfos_))
+		if (!StargazingInfos_.Equals(p1.StargazingInfos_))
 		{
 			return false;
 		}
-		if (!BigStarStepInfos_.Equals(_1.BigStarStepInfos_))
+		if (!BigStarStepInfos_.Equals(p1.BigStarStepInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -242,35 +242,35 @@ public sealed class ProActorSignCultivateInfo : IMessage<ProActorSignCultivateIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ActorSign != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ActorSign);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ActorSign);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Level);
 		}
 		if (WeaponLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(WeaponLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(WeaponLevel);
 		}
 		if (WeaponGrade != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(WeaponGrade);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(WeaponGrade);
 		}
-		InnerPowerInfos_.WriteTo(_1, _map_InnerPowerInfos_codec);
-		EquipInfos_.WriteTo(_1, _map_EquipInfos_codec);
-		StargazingInfos_.WriteTo(_1, _repeated_StargazingInfos_codec);
-		BigStarStepInfos_.WriteTo(_1, _repeated_BigStarStepInfos_codec);
+		InnerPowerInfos_.WriteTo(p1, _map_InnerPowerInfos_codec);
+		EquipInfos_.WriteTo(p1, _map_EquipInfos_codec);
+		StargazingInfos_.WriteTo(p1, _repeated_StargazingInfos_codec);
+		BigStarStepInfos_.WriteTo(p1, _repeated_BigStarStepInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -306,70 +306,70 @@ public sealed class ProActorSignCultivateInfo : IMessage<ProActorSignCultivateIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProActorSignCultivateInfo _1)
+	public void MergeFrom(ProActorSignCultivateInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ActorSign != 0)
+			if (p1.ActorSign != 0)
 			{
-				ActorSign = _1.ActorSign;
+				ActorSign = p1.ActorSign;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.WeaponLevel != 0)
+			if (p1.WeaponLevel != 0)
 			{
-				WeaponLevel = _1.WeaponLevel;
+				WeaponLevel = p1.WeaponLevel;
 			}
-			if (_1.WeaponGrade != 0)
+			if (p1.WeaponGrade != 0)
 			{
-				WeaponGrade = _1.WeaponGrade;
+				WeaponGrade = p1.WeaponGrade;
 			}
-			InnerPowerInfos_.Add(_1.InnerPowerInfos_);
-			EquipInfos_.Add(_1.EquipInfos_);
-			StargazingInfos_.Add(_1.StargazingInfos_);
-			BigStarStepInfos_.Add(_1.BigStarStepInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			InnerPowerInfos_.Add(p1.InnerPowerInfos_);
+			EquipInfos_.Add(p1.EquipInfos_);
+			StargazingInfos_.Add(p1.StargazingInfos_);
+			BigStarStepInfos_.Add(p1.BigStarStepInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ActorSign = _1.ReadInt32();
+				ActorSign = p1.ReadInt32();
 				break;
 			case 16u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 24u:
-				WeaponLevel = _1.ReadInt32();
+				WeaponLevel = p1.ReadInt32();
 				break;
 			case 32u:
-				WeaponGrade = _1.ReadInt32();
+				WeaponGrade = p1.ReadInt32();
 				break;
 			case 42u:
-				InnerPowerInfos_.AddEntriesFrom(_1, _map_InnerPowerInfos_codec);
+				InnerPowerInfos_.AddEntriesFrom(p1, _map_InnerPowerInfos_codec);
 				break;
 			case 50u:
-				EquipInfos_.AddEntriesFrom(_1, _map_EquipInfos_codec);
+				EquipInfos_.AddEntriesFrom(p1, _map_EquipInfos_codec);
 				break;
 			case 56u:
 			case 58u:
-				StargazingInfos_.AddEntriesFrom(_1, _repeated_StargazingInfos_codec);
+				StargazingInfos_.AddEntriesFrom(p1, _repeated_StargazingInfos_codec);
 				break;
 			case 64u:
 			case 66u:
-				BigStarStepInfos_.AddEntriesFrom(_1, _repeated_BigStarStepInfos_codec);
+				BigStarStepInfos_.AddEntriesFrom(p1, _repeated_BigStarStepInfos_codec);
 				break;
 			}
 		}

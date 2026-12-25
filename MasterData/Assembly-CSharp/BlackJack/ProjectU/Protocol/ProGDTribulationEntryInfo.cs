@@ -251,25 +251,25 @@ public sealed class ProGDTribulationEntryInfo : IMessage<ProGDTribulationEntryIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProGDTribulationEntryInfo(ProGDTribulationEntryInfo _1)
+	public ProGDTribulationEntryInfo(ProGDTribulationEntryInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		LevelInfos_ = _1.LevelInfos_.Clone();
-		BossBattleTotleScoreMax_ = _1.BossBattleTotleScoreMax_;
-		BossBattleGetCreditStage_ = _1.BossBattleGetCreditStage_;
-		SPCharInfos_ = _1.SPCharInfos_.Clone();
-		UnlockFaBaoSlotIds_ = _1.UnlockFaBaoSlotIds_.Clone();
-		FaBaoPointTotal_ = _1.FaBaoPointTotal_;
-		FaBaoPointUsed_ = _1.FaBaoPointUsed_;
-		FaBaoPointGiveTimes_ = _1.FaBaoPointGiveTimes_;
-		StartTime_ = _1.StartTime_;
-		FaBaoPointLastFreshTime_ = _1.FaBaoPointLastFreshTime_;
-		FaBaoLevel_ = _1.FaBaoLevel_;
-		StrengthLevelInfos_ = _1.StrengthLevelInfos_.Clone();
-		ResidentConverted_ = _1.ResidentConverted_;
-		LeaderCharId_ = _1.LeaderCharId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		LevelInfos_ = p1.LevelInfos_.Clone();
+		BossBattleTotleScoreMax_ = p1.BossBattleTotleScoreMax_;
+		BossBattleGetCreditStage_ = p1.BossBattleGetCreditStage_;
+		SPCharInfos_ = p1.SPCharInfos_.Clone();
+		UnlockFaBaoSlotIds_ = p1.UnlockFaBaoSlotIds_.Clone();
+		FaBaoPointTotal_ = p1.FaBaoPointTotal_;
+		FaBaoPointUsed_ = p1.FaBaoPointUsed_;
+		FaBaoPointGiveTimes_ = p1.FaBaoPointGiveTimes_;
+		StartTime_ = p1.StartTime_;
+		FaBaoPointLastFreshTime_ = p1.FaBaoPointLastFreshTime_;
+		FaBaoLevel_ = p1.FaBaoLevel_;
+		StrengthLevelInfos_ = p1.StrengthLevelInfos_.Clone();
+		ResidentConverted_ = p1.ResidentConverted_;
+		LeaderCharId_ = p1.LeaderCharId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -279,83 +279,83 @@ public sealed class ProGDTribulationEntryInfo : IMessage<ProGDTribulationEntryIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGDTribulationEntryInfo);
+		return Equals(p1 as ProGDTribulationEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGDTribulationEntryInfo _1)
+	public bool Equals(ProGDTribulationEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (!LevelInfos_.Equals(_1.LevelInfos_))
+		if (!LevelInfos_.Equals(p1.LevelInfos_))
 		{
 			return false;
 		}
-		if (BossBattleTotleScoreMax != _1.BossBattleTotleScoreMax)
+		if (BossBattleTotleScoreMax != p1.BossBattleTotleScoreMax)
 		{
 			return false;
 		}
-		if (BossBattleGetCreditStage != _1.BossBattleGetCreditStage)
+		if (BossBattleGetCreditStage != p1.BossBattleGetCreditStage)
 		{
 			return false;
 		}
-		if (!SPCharInfos_.Equals(_1.SPCharInfos_))
+		if (!SPCharInfos_.Equals(p1.SPCharInfos_))
 		{
 			return false;
 		}
-		if (!UnlockFaBaoSlotIds_.Equals(_1.UnlockFaBaoSlotIds_))
+		if (!UnlockFaBaoSlotIds_.Equals(p1.UnlockFaBaoSlotIds_))
 		{
 			return false;
 		}
-		if (FaBaoPointTotal != _1.FaBaoPointTotal)
+		if (FaBaoPointTotal != p1.FaBaoPointTotal)
 		{
 			return false;
 		}
-		if (FaBaoPointUsed != _1.FaBaoPointUsed)
+		if (FaBaoPointUsed != p1.FaBaoPointUsed)
 		{
 			return false;
 		}
-		if (FaBaoPointGiveTimes != _1.FaBaoPointGiveTimes)
+		if (FaBaoPointGiveTimes != p1.FaBaoPointGiveTimes)
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (FaBaoPointLastFreshTime != _1.FaBaoPointLastFreshTime)
+		if (FaBaoPointLastFreshTime != p1.FaBaoPointLastFreshTime)
 		{
 			return false;
 		}
-		if (FaBaoLevel != _1.FaBaoLevel)
+		if (FaBaoLevel != p1.FaBaoLevel)
 		{
 			return false;
 		}
-		if (!StrengthLevelInfos_.Equals(_1.StrengthLevelInfos_))
+		if (!StrengthLevelInfos_.Equals(p1.StrengthLevelInfos_))
 		{
 			return false;
 		}
-		if (ResidentConverted != _1.ResidentConverted)
+		if (ResidentConverted != p1.ResidentConverted)
 		{
 			return false;
 		}
-		if (LeaderCharId != _1.LeaderCharId)
+		if (LeaderCharId != p1.LeaderCharId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -424,70 +424,70 @@ public sealed class ProGDTribulationEntryInfo : IMessage<ProGDTribulationEntryIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
-		LevelInfos_.WriteTo(_1, _repeated_LevelInfos_codec);
+		LevelInfos_.WriteTo(p1, _repeated_LevelInfos_codec);
 		if (BossBattleTotleScoreMax != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BossBattleTotleScoreMax);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BossBattleTotleScoreMax);
 		}
 		if (BossBattleGetCreditStage != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BossBattleGetCreditStage);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BossBattleGetCreditStage);
 		}
-		SPCharInfos_.WriteTo(_1, _repeated_SPCharInfos_codec);
-		UnlockFaBaoSlotIds_.WriteTo(_1, _repeated_UnlockFaBaoSlotIds_codec);
+		SPCharInfos_.WriteTo(p1, _repeated_SPCharInfos_codec);
+		UnlockFaBaoSlotIds_.WriteTo(p1, _repeated_UnlockFaBaoSlotIds_codec);
 		if (FaBaoPointTotal != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(FaBaoPointTotal);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(FaBaoPointTotal);
 		}
 		if (FaBaoPointUsed != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(FaBaoPointUsed);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(FaBaoPointUsed);
 		}
 		if (FaBaoPointGiveTimes != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(FaBaoPointGiveTimes);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(FaBaoPointGiveTimes);
 		}
 		if (StartTime != 0L)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt64(StartTime);
+			p1.WriteRawTag(80);
+			p1.WriteInt64(StartTime);
 		}
 		if (FaBaoPointLastFreshTime != 0L)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt64(FaBaoPointLastFreshTime);
+			p1.WriteRawTag(88);
+			p1.WriteInt64(FaBaoPointLastFreshTime);
 		}
 		if (FaBaoLevel != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(FaBaoLevel);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(FaBaoLevel);
 		}
-		StrengthLevelInfos_.WriteTo(_1, _repeated_StrengthLevelInfos_codec);
+		StrengthLevelInfos_.WriteTo(p1, _repeated_StrengthLevelInfos_codec);
 		if (ResidentConverted)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteBool(ResidentConverted);
+			p1.WriteRawTag(112);
+			p1.WriteBool(ResidentConverted);
 		}
 		if (LeaderCharId != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(LeaderCharId);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(LeaderCharId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -551,118 +551,118 @@ public sealed class ProGDTribulationEntryInfo : IMessage<ProGDTribulationEntryIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGDTribulationEntryInfo _1)
+	public void MergeFrom(ProGDTribulationEntryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			LevelInfos_.Add(_1.LevelInfos_);
-			if (_1.BossBattleTotleScoreMax != 0)
+			LevelInfos_.Add(p1.LevelInfos_);
+			if (p1.BossBattleTotleScoreMax != 0)
 			{
-				BossBattleTotleScoreMax = _1.BossBattleTotleScoreMax;
+				BossBattleTotleScoreMax = p1.BossBattleTotleScoreMax;
 			}
-			if (_1.BossBattleGetCreditStage != 0)
+			if (p1.BossBattleGetCreditStage != 0)
 			{
-				BossBattleGetCreditStage = _1.BossBattleGetCreditStage;
+				BossBattleGetCreditStage = p1.BossBattleGetCreditStage;
 			}
-			SPCharInfos_.Add(_1.SPCharInfos_);
-			UnlockFaBaoSlotIds_.Add(_1.UnlockFaBaoSlotIds_);
-			if (_1.FaBaoPointTotal != 0)
+			SPCharInfos_.Add(p1.SPCharInfos_);
+			UnlockFaBaoSlotIds_.Add(p1.UnlockFaBaoSlotIds_);
+			if (p1.FaBaoPointTotal != 0)
 			{
-				FaBaoPointTotal = _1.FaBaoPointTotal;
+				FaBaoPointTotal = p1.FaBaoPointTotal;
 			}
-			if (_1.FaBaoPointUsed != 0)
+			if (p1.FaBaoPointUsed != 0)
 			{
-				FaBaoPointUsed = _1.FaBaoPointUsed;
+				FaBaoPointUsed = p1.FaBaoPointUsed;
 			}
-			if (_1.FaBaoPointGiveTimes != 0)
+			if (p1.FaBaoPointGiveTimes != 0)
 			{
-				FaBaoPointGiveTimes = _1.FaBaoPointGiveTimes;
+				FaBaoPointGiveTimes = p1.FaBaoPointGiveTimes;
 			}
-			if (_1.StartTime != 0L)
+			if (p1.StartTime != 0L)
 			{
-				StartTime = _1.StartTime;
+				StartTime = p1.StartTime;
 			}
-			if (_1.FaBaoPointLastFreshTime != 0L)
+			if (p1.FaBaoPointLastFreshTime != 0L)
 			{
-				FaBaoPointLastFreshTime = _1.FaBaoPointLastFreshTime;
+				FaBaoPointLastFreshTime = p1.FaBaoPointLastFreshTime;
 			}
-			if (_1.FaBaoLevel != 0)
+			if (p1.FaBaoLevel != 0)
 			{
-				FaBaoLevel = _1.FaBaoLevel;
+				FaBaoLevel = p1.FaBaoLevel;
 			}
-			StrengthLevelInfos_.Add(_1.StrengthLevelInfos_);
-			if (_1.ResidentConverted)
+			StrengthLevelInfos_.Add(p1.StrengthLevelInfos_);
+			if (p1.ResidentConverted)
 			{
-				ResidentConverted = _1.ResidentConverted;
+				ResidentConverted = p1.ResidentConverted;
 			}
-			if (_1.LeaderCharId != 0)
+			if (p1.LeaderCharId != 0)
 			{
-				LeaderCharId = _1.LeaderCharId;
+				LeaderCharId = p1.LeaderCharId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 18u:
-				LevelInfos_.AddEntriesFrom(_1, _repeated_LevelInfos_codec);
+				LevelInfos_.AddEntriesFrom(p1, _repeated_LevelInfos_codec);
 				break;
 			case 24u:
-				BossBattleTotleScoreMax = _1.ReadInt32();
+				BossBattleTotleScoreMax = p1.ReadInt32();
 				break;
 			case 32u:
-				BossBattleGetCreditStage = _1.ReadInt32();
+				BossBattleGetCreditStage = p1.ReadInt32();
 				break;
 			case 42u:
-				SPCharInfos_.AddEntriesFrom(_1, _repeated_SPCharInfos_codec);
+				SPCharInfos_.AddEntriesFrom(p1, _repeated_SPCharInfos_codec);
 				break;
 			case 48u:
 			case 50u:
-				UnlockFaBaoSlotIds_.AddEntriesFrom(_1, _repeated_UnlockFaBaoSlotIds_codec);
+				UnlockFaBaoSlotIds_.AddEntriesFrom(p1, _repeated_UnlockFaBaoSlotIds_codec);
 				break;
 			case 56u:
-				FaBaoPointTotal = _1.ReadInt32();
+				FaBaoPointTotal = p1.ReadInt32();
 				break;
 			case 64u:
-				FaBaoPointUsed = _1.ReadInt32();
+				FaBaoPointUsed = p1.ReadInt32();
 				break;
 			case 72u:
-				FaBaoPointGiveTimes = _1.ReadInt32();
+				FaBaoPointGiveTimes = p1.ReadInt32();
 				break;
 			case 80u:
-				StartTime = _1.ReadInt64();
+				StartTime = p1.ReadInt64();
 				break;
 			case 88u:
-				FaBaoPointLastFreshTime = _1.ReadInt64();
+				FaBaoPointLastFreshTime = p1.ReadInt64();
 				break;
 			case 96u:
-				FaBaoLevel = _1.ReadInt32();
+				FaBaoLevel = p1.ReadInt32();
 				break;
 			case 106u:
-				StrengthLevelInfos_.AddEntriesFrom(_1, _repeated_StrengthLevelInfos_codec);
+				StrengthLevelInfos_.AddEntriesFrom(p1, _repeated_StrengthLevelInfos_codec);
 				break;
 			case 112u:
-				ResidentConverted = _1.ReadBool();
+				ResidentConverted = p1.ReadBool();
 				break;
 			case 120u:
-				LeaderCharId = _1.ReadInt32();
+				LeaderCharId = p1.ReadInt32();
 				break;
 			}
 		}

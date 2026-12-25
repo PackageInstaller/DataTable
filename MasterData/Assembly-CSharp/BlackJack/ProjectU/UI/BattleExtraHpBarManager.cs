@@ -24,60 +24,60 @@ public class BattleExtraHpBarManager
 
 	private TweenColor m_backColor;
 
-	public static BattleExtraHpBarManager CreateMgr(int _1, GameObject _1, Transform _1, Image _1, Image _1, TweenColor _1)
+	public static BattleExtraHpBarManager CreateMgr(int p1, GameObject p2, Transform p3, Image p4, Image p5, TweenColor p6)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return null;
 		}
-		ConfigDataExtraHpBarCharacterInfo configDataExtraHpBarCharacterInfo = ConfigDataLoader.Instance.GetConfigDataExtraHpBarCharacterInfo(_1);
+		ConfigDataExtraHpBarCharacterInfo configDataExtraHpBarCharacterInfo = ConfigDataLoader.Instance.GetConfigDataExtraHpBarCharacterInfo(p1);
 		if (configDataExtraHpBarCharacterInfo == null)
 		{
 			return null;
 		}
 		BattleExtraHpBarManager battleExtraHpBarManager = new BattleExtraHpBarManager(configDataExtraHpBarCharacterInfo);
-		battleExtraHpBarManager.Init(_1, _1, _1, _1, _1);
+		battleExtraHpBarManager.Init(p2, p3, p4, p5, p6);
 		return battleExtraHpBarManager;
 	}
 
-	public BattleExtraHpBarManager(ConfigDataExtraHpBarCharacterInfo _1)
+	public BattleExtraHpBarManager(ConfigDataExtraHpBarCharacterInfo p1)
 	{
-		m_hpBarConfig = _1;
+		m_hpBarConfig = p1;
 	}
 
-	private void Init(GameObject _1, Transform _1, Image _1, Image _1, TweenColor _1)
+	private void Init(GameObject p1, Transform p2, Image p3, Image p4, TweenColor p5)
 	{
-		m_firstBlood = _1;
-		m_secondBlood = _1;
-		m_bloodPrefab = _1;
-		m_bloodParent = _1;
-		m_backColor = _1;
+		m_firstBlood = p3;
+		m_secondBlood = p4;
+		m_bloodPrefab = p1;
+		m_bloodParent = p2;
+		m_backColor = p5;
 	}
 
-	public bool UpdateConfigInfo(int _1)
+	public bool UpdateConfigInfo(int p1)
 	{
-		m_hpBarConfig = ConfigDataLoader.Instance.GetConfigDataExtraHpBarCharacterInfo(_1);
+		m_hpBarConfig = ConfigDataLoader.Instance.GetConfigDataExtraHpBarCharacterInfo(p1);
 		return m_hpBarConfig != null;
 	}
 
-	public void UpdateBloodInfo(BattleActorInfo _1, int _1 = -1, int _1 = -1, int _1 = -1)
+	public void UpdateBloodInfo(BattleActorInfo p1, int p2 = -1, int p3 = -1, int p4 = -1)
 	{
-		if (_1 != null && _1.BattleActor != null)
+		if (p1 != null && p1.BattleActor != null)
 		{
-			_1 = ((_1 == -1) ? _1 : _1);
-			UpdateBloodImageColor(_1, _1);
-			UpdateExtraHpInfo(_1, _1, _1);
+			p4 = ((p4 == -1) ? p3 : p4);
+			UpdateBloodImageColor(p1, p4);
+			UpdateExtraHpInfo(p1, p2, p3);
 		}
 	}
 
-	private void UpdateExtraHpInfo(BattleActorInfo _1, int _1, int _1 = -1)
+	private void UpdateExtraHpInfo(BattleActorInfo p1, int p2, int p3 = -1)
 	{
 		if (m_bloodPrefab == null)
 		{
 			return;
 		}
-		int num = _1.BattleActor._0024BkC();
-		int num2 = ((_1 >= 0) ? _1 : _1.BattleActor._0024ckC());
+		int num = p1.BattleActor._0024zKC();
+		int num2 = ((p3 >= 0) ? p3 : p1.BattleActor._0024ZKC());
 		if ((num == 0 || num2 < 0) && m_hpBarConfig != null)
 		{
 			num = ((num == 0) ? m_hpBarConfig.ExtraHpBarList.Count : num);
@@ -88,9 +88,9 @@ public class BattleExtraHpBarManager
 			return;
 		}
 		int num3 = -1;
-		if (_1 >= 0)
+		if (p2 >= 0)
 		{
-			num3 = num - 1 - _1;
+			num3 = num - 1 - p2;
 		}
 		if (m_ctrls == null)
 		{
@@ -115,27 +115,27 @@ public class BattleExtraHpBarManager
 		}
 		for (; i < m_ctrls.Count; i++)
 		{
-			m_ctrls.get_Item(i).SetActiveSafely(_1: false);
+			m_ctrls.get_Item(i).SetActiveSafely(p2: false);
 		}
 	}
 
-	private void UpdateBloodImageColor(BattleActorInfo _1, int _1 = -1)
+	private void UpdateBloodImageColor(BattleActorInfo p1, int p2 = -1)
 	{
 		if (m_firstBlood == null || m_secondBlood == null)
 		{
 			return;
 		}
-		int num = ((_1 >= 0) ? _1 : _1.BattleActor._0024ckC());
+		int num = ((p2 >= 0) ? p2 : p1.BattleActor._0024ZKC());
 		if (num >= 0 && num < m_hpBarConfig.ExtraHpBarList.Count)
 		{
-			int num2 = m_hpBarConfig.ExtraHpBarList.get_Item(num);
-			uint num3 = Convert.ToUInt32(ConfigDataLoader.Instance.GetConfigDataExtraHpBarInfo(num2).HpColor, 16);
-			m_firstBlood.color = UIUtility.HexToColor(num3);
+			int p3 = m_hpBarConfig.ExtraHpBarList.get_Item(num);
+			uint p4 = Convert.ToUInt32(ConfigDataLoader.Instance.GetConfigDataExtraHpBarInfo(p3).HpColor, 16);
+			m_firstBlood.color = UIUtility.HexToColor(p4);
 			Color color = Color.black;
 			if (num < m_hpBarConfig.ExtraHpBarList.Count - 1)
 			{
-				num3 = Convert.ToUInt32(ConfigDataLoader.Instance.GetConfigDataExtraHpBarInfo(m_hpBarConfig.ExtraHpBarList.get_Item(num + 1)).HpColor, 16);
-				color = UIUtility.HexToColor(num3);
+				p4 = Convert.ToUInt32(ConfigDataLoader.Instance.GetConfigDataExtraHpBarInfo(m_hpBarConfig.ExtraHpBarList.get_Item(num + 1)).HpColor, 16);
+				color = UIUtility.HexToColor(p4);
 			}
 			m_secondBlood.color = color;
 			if (m_backColor != null)

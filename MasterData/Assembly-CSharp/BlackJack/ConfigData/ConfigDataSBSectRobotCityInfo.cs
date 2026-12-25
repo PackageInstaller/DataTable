@@ -143,18 +143,18 @@ public sealed class ConfigDataSBSectRobotCityInfo : IMessage<ConfigDataSBSectRob
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSBSectRobotCityInfo(ConfigDataSBSectRobotCityInfo _1)
+	public ConfigDataSBSectRobotCityInfo(ConfigDataSBSectRobotCityInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CityID_ = _1.CityID_;
-		Level_ = _1.Level_;
-		Strategy_ = _1.Strategy_;
-		BattleAssistId_ = _1.BattleAssistId_;
-		RobotBattlePower_ = _1.RobotBattlePower_.Clone();
-		CharInfos_ = _1.CharInfos_.Clone();
-		OrganInfos_ = _1.OrganInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CityID_ = p1.CityID_;
+		Level_ = p1.Level_;
+		Strategy_ = p1.Strategy_;
+		BattleAssistId_ = p1.BattleAssistId_;
+		RobotBattlePower_ = p1.RobotBattlePower_.Clone();
+		CharInfos_ = p1.CharInfos_.Clone();
+		OrganInfos_ = p1.OrganInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -164,55 +164,55 @@ public sealed class ConfigDataSBSectRobotCityInfo : IMessage<ConfigDataSBSectRob
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSBSectRobotCityInfo);
+		return Equals(p1 as ConfigDataSBSectRobotCityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSBSectRobotCityInfo _1)
+	public bool Equals(ConfigDataSBSectRobotCityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CityID != _1.CityID)
+		if (CityID != p1.CityID)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Strategy != _1.Strategy)
+		if (Strategy != p1.Strategy)
 		{
 			return false;
 		}
-		if (BattleAssistId != _1.BattleAssistId)
+		if (BattleAssistId != p1.BattleAssistId)
 		{
 			return false;
 		}
-		if (!RobotBattlePower_.Equals(_1.RobotBattlePower_))
+		if (!RobotBattlePower_.Equals(p1.RobotBattlePower_))
 		{
 			return false;
 		}
-		if (!CharInfos_.Equals(_1.CharInfos_))
+		if (!CharInfos_.Equals(p1.CharInfos_))
 		{
 			return false;
 		}
-		if (!OrganInfos_.Equals(_1.OrganInfos_))
+		if (!OrganInfos_.Equals(p1.OrganInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -256,39 +256,39 @@ public sealed class ConfigDataSBSectRobotCityInfo : IMessage<ConfigDataSBSectRob
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CityID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CityID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CityID);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (Strategy != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Strategy);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Strategy);
 		}
 		if (BattleAssistId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BattleAssistId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BattleAssistId);
 		}
-		RobotBattlePower_.WriteTo(_1, _repeated_RobotBattlePower_codec);
-		CharInfos_.WriteTo(_1, _repeated_CharInfos_codec);
-		OrganInfos_.WriteTo(_1, _repeated_OrganInfos_codec);
+		RobotBattlePower_.WriteTo(p1, _repeated_RobotBattlePower_codec);
+		CharInfos_.WriteTo(p1, _repeated_CharInfos_codec);
+		OrganInfos_.WriteTo(p1, _repeated_OrganInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -327,36 +327,36 @@ public sealed class ConfigDataSBSectRobotCityInfo : IMessage<ConfigDataSBSectRob
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSBSectRobotCityInfo _1)
+	public void MergeFrom(ConfigDataSBSectRobotCityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CityID != 0)
+		if (p1.CityID != 0)
 		{
-			CityID = _1.CityID;
+			CityID = p1.CityID;
 		}
-		if (_1.Level != 0)
+		if (p1.Level != 0)
 		{
-			Level = _1.Level;
+			Level = p1.Level;
 		}
-		if (_1.Strategy != 0)
+		if (p1.Strategy != 0)
 		{
-			Strategy = _1.Strategy;
+			Strategy = p1.Strategy;
 		}
-		if (_1.BattleAssistId != 0)
+		if (p1.BattleAssistId != 0)
 		{
-			BattleAssistId = _1.BattleAssistId;
+			BattleAssistId = p1.BattleAssistId;
 		}
 		if (RobotBattlePower_ == CommonFields.DefaultLevelPowers)
 		{
 			RobotBattlePower_ = CommonFields.TempLevelPowers;
-			RobotBattlePower_.Add(_1.RobotBattlePower_);
+			RobotBattlePower_.Add(p1.RobotBattlePower_);
 			if (RobotBattlePower_.Count != 0)
 			{
 				CommonFields.TempLevelPowers = new RepeatedField<LevelPower>();
@@ -368,12 +368,12 @@ public sealed class ConfigDataSBSectRobotCityInfo : IMessage<ConfigDataSBSectRob
 		}
 		else
 		{
-			RobotBattlePower_.Add(_1.RobotBattlePower_);
+			RobotBattlePower_.Add(p1.RobotBattlePower_);
 		}
 		if (CharInfos_ == CommonFields.DefaultDefenceActorInfos)
 		{
 			CharInfos_ = CommonFields.TempDefenceActorInfos;
-			CharInfos_.Add(_1.CharInfos_);
+			CharInfos_.Add(p1.CharInfos_);
 			if (CharInfos_.Count != 0)
 			{
 				CommonFields.TempDefenceActorInfos = new RepeatedField<DefenceActorInfo>();
@@ -385,12 +385,12 @@ public sealed class ConfigDataSBSectRobotCityInfo : IMessage<ConfigDataSBSectRob
 		}
 		else
 		{
-			CharInfos_.Add(_1.CharInfos_);
+			CharInfos_.Add(p1.CharInfos_);
 		}
 		if (OrganInfos_ == CommonFields.DefaultDefenceOrganInfos)
 		{
 			OrganInfos_ = CommonFields.TempDefenceOrganInfos;
-			OrganInfos_.Add(_1.OrganInfos_);
+			OrganInfos_.Add(p1.OrganInfos_);
 			if (OrganInfos_.Count != 0)
 			{
 				CommonFields.TempDefenceOrganInfos = new RepeatedField<DefenceOrganInfo>();
@@ -402,42 +402,42 @@ public sealed class ConfigDataSBSectRobotCityInfo : IMessage<ConfigDataSBSectRob
 		}
 		else
 		{
-			OrganInfos_.Add(_1.OrganInfos_);
+			OrganInfos_.Add(p1.OrganInfos_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CityID = _1.ReadInt32();
+				CityID = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
-				Strategy = _1.ReadInt32();
+				Strategy = p1.ReadInt32();
 				break;
 			case 48u:
-				BattleAssistId = _1.ReadInt32();
+				BattleAssistId = p1.ReadInt32();
 				break;
 			case 58u:
 				if (RobotBattlePower_ == CommonFields.DefaultLevelPowers)
 				{
 					RobotBattlePower_ = CommonFields.TempLevelPowers;
-					RobotBattlePower_.AddEntriesFrom(_1, _repeated_RobotBattlePower_codec);
+					RobotBattlePower_.AddEntriesFrom(p1, _repeated_RobotBattlePower_codec);
 					if (RobotBattlePower_.Count != 0)
 					{
 						CommonFields.TempLevelPowers = new RepeatedField<LevelPower>();
@@ -449,14 +449,14 @@ public sealed class ConfigDataSBSectRobotCityInfo : IMessage<ConfigDataSBSectRob
 				}
 				else
 				{
-					RobotBattlePower_.AddEntriesFrom(_1, _repeated_RobotBattlePower_codec);
+					RobotBattlePower_.AddEntriesFrom(p1, _repeated_RobotBattlePower_codec);
 				}
 				break;
 			case 66u:
 				if (CharInfos_ == CommonFields.DefaultDefenceActorInfos)
 				{
 					CharInfos_ = CommonFields.TempDefenceActorInfos;
-					CharInfos_.AddEntriesFrom(_1, _repeated_CharInfos_codec);
+					CharInfos_.AddEntriesFrom(p1, _repeated_CharInfos_codec);
 					if (CharInfos_.Count != 0)
 					{
 						CommonFields.TempDefenceActorInfos = new RepeatedField<DefenceActorInfo>();
@@ -468,14 +468,14 @@ public sealed class ConfigDataSBSectRobotCityInfo : IMessage<ConfigDataSBSectRob
 				}
 				else
 				{
-					CharInfos_.AddEntriesFrom(_1, _repeated_CharInfos_codec);
+					CharInfos_.AddEntriesFrom(p1, _repeated_CharInfos_codec);
 				}
 				break;
 			case 74u:
 				if (OrganInfos_ == CommonFields.DefaultDefenceOrganInfos)
 				{
 					OrganInfos_ = CommonFields.TempDefenceOrganInfos;
-					OrganInfos_.AddEntriesFrom(_1, _repeated_OrganInfos_codec);
+					OrganInfos_.AddEntriesFrom(p1, _repeated_OrganInfos_codec);
 					if (OrganInfos_.Count != 0)
 					{
 						CommonFields.TempDefenceOrganInfos = new RepeatedField<DefenceOrganInfo>();
@@ -487,7 +487,7 @@ public sealed class ConfigDataSBSectRobotCityInfo : IMessage<ConfigDataSBSectRob
 				}
 				else
 				{
-					OrganInfos_.AddEntriesFrom(_1, _repeated_OrganInfos_codec);
+					OrganInfos_.AddEntriesFrom(p1, _repeated_OrganInfos_codec);
 				}
 				break;
 			}

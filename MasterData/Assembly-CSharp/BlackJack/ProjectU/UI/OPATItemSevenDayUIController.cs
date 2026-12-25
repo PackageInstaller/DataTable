@@ -33,7 +33,7 @@ public class OPATItemSevenDayUIController : MonoBehaviour
 			{
 				return null;
 			}
-			return projectUPlayerContext.GamePlayer._0024vYD(ActivityInstanceId);
+			return projectUPlayerContext.GamePlayer._0024xZD(ActivityInstanceId);
 		}
 	}
 
@@ -47,42 +47,42 @@ public class OPATItemSevenDayUIController : MonoBehaviour
 
 	public void PlayGetAni()
 	{
-		m_stateCtrl.SetToUIStateExtra("GetAni", _1: false, _1: true, delegate
+		m_stateCtrl.SetToUIStateExtra("GetAni", p2: false, p3: true, (bool p1) =>
 		{
 			UpdateUIState();
 		});
 	}
 
-	public void SetInfo(ILBOperationalActivityBase _1, ActivityParam _1)
+	public void SetInfo(ILBOperationalActivityBase p1, ActivityParam p2)
 	{
-		ItemMissionInfo = _1;
-		if (_1 != null && _1 != null)
+		ItemMissionInfo = p2;
+		if (p1 != null && p2 != null)
 		{
-			ActivityInstanceId = _1._0024PIe();
+			ActivityInstanceId = p1._0024Eke();
 			UpdateUIState();
 		}
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectImage.SetActiveSafely(_1);
+		m_selectImage.SetActiveSafely(p1);
 	}
 
 	private void UpdateUIState()
 	{
 		bool flag = OperateActivityUIUtil.CanMissionGetReward(ActivityInfo, ItemMissionInfo);
-		string text;
+		string p;
 		if (OperateActivityUIUtil.GetMissionStatus(ActivityInfo, ItemMissionInfo) == OperationalActivityMissionStatus.GetReward)
 		{
-			text = "Got";
+			p = "Got";
 		}
 		else
 		{
-			text = (flag ? "CanGet" : "Normal");
+			p = (flag ? "CanGet" : "Normal");
 		}
 		if (!m_stateCtrl.CheckCurrentUIStatePlaying("GetAni"))
 		{
-			m_stateCtrl.SetToUIStateExtra(text);
+			m_stateCtrl.SetToUIStateExtra(p);
 		}
 	}
 

@@ -54,12 +54,12 @@ public sealed class ProTurnDanmaku : IMessage<ProTurnDanmaku>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public ProTurnDanmaku(ProTurnDanmaku _1)
+	public ProTurnDanmaku(ProTurnDanmaku p1)
 		: this()
 	{
-		Turn_ = _1.Turn_;
-		Entries_ = _1.Entries_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Turn_ = p1.Turn_;
+		Entries_ = p1.Entries_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProTurnDanmaku : IMessage<ProTurnDanmaku>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTurnDanmaku);
+		return Equals(p1 as ProTurnDanmaku);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTurnDanmaku _1)
+	public bool Equals(ProTurnDanmaku p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Turn != _1.Turn)
+		if (Turn != p1.Turn)
 		{
 			return false;
 		}
-		if (!Entries_.Equals(_1.Entries_))
+		if (!Entries_.Equals(p1.Entries_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProTurnDanmaku : IMessage<ProTurnDanmaku>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Turn != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Turn);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Turn);
 		}
-		Entries_.WriteTo(_1, _repeated_Entries_codec);
+		Entries_.WriteTo(p1, _repeated_Entries_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProTurnDanmaku : IMessage<ProTurnDanmaku>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTurnDanmaku _1)
+	public void MergeFrom(ProTurnDanmaku p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Turn != 0)
+			if (p1.Turn != 0)
 			{
-				Turn = _1.Turn;
+				Turn = p1.Turn;
 			}
-			Entries_.Add(_1.Entries_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Entries_.Add(p1.Entries_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Turn = _1.ReadInt32();
+				Turn = p1.ReadInt32();
 				break;
 			case 26u:
-				Entries_.AddEntriesFrom(_1, _repeated_Entries_codec);
+				Entries_.AddEntriesFrom(p1, _repeated_Entries_codec);
 				break;
 			}
 		}

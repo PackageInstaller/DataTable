@@ -61,12 +61,12 @@ public sealed class ConfigDataWinCondAndGroupInfo : IMessage<ConfigDataWinCondAn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWinCondAndGroupInfo(ConfigDataWinCondAndGroupInfo _1)
+	public ConfigDataWinCondAndGroupInfo(ConfigDataWinCondAndGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CondList_ = _1.CondList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CondList_ = p1.CondList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ConfigDataWinCondAndGroupInfo : IMessage<ConfigDataWinCondAn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWinCondAndGroupInfo);
+		return Equals(p1 as ConfigDataWinCondAndGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWinCondAndGroupInfo _1)
+	public bool Equals(ConfigDataWinCondAndGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!CondList_.Equals(_1.CondList_))
+		if (!CondList_.Equals(p1.CondList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -126,17 +126,17 @@ public sealed class ConfigDataWinCondAndGroupInfo : IMessage<ConfigDataWinCondAn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		CondList_.WriteTo(_1, _repeated_CondList_codec);
+		CondList_.WriteTo(p1, _repeated_CondList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -157,20 +157,20 @@ public sealed class ConfigDataWinCondAndGroupInfo : IMessage<ConfigDataWinCondAn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWinCondAndGroupInfo _1)
+	public void MergeFrom(ConfigDataWinCondAndGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (CondList_ == CommonFields.DefaultInts)
 		{
 			CondList_ = CommonFields.TempInts;
-			CondList_.Add(_1.CondList_);
+			CondList_.Add(p1.CondList_);
 			if (CondList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -182,31 +182,31 @@ public sealed class ConfigDataWinCondAndGroupInfo : IMessage<ConfigDataWinCondAn
 		}
 		else
 		{
-			CondList_.Add(_1.CondList_);
+			CondList_.Add(p1.CondList_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (CondList_ == CommonFields.DefaultInts)
 				{
 					CondList_ = CommonFields.TempInts;
-					CondList_.AddEntriesFrom(_1, _repeated_CondList_codec);
+					CondList_.AddEntriesFrom(p1, _repeated_CondList_codec);
 					if (CondList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -218,7 +218,7 @@ public sealed class ConfigDataWinCondAndGroupInfo : IMessage<ConfigDataWinCondAn
 				}
 				else
 				{
-					CondList_.AddEntriesFrom(_1, _repeated_CondList_codec);
+					CondList_.AddEntriesFrom(p1, _repeated_CondList_codec);
 				}
 				break;
 			}

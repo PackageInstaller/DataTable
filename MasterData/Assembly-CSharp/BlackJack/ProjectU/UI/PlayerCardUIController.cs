@@ -203,36 +203,36 @@ public sealed class PlayerCardUIController : UIControllerBase
 
 	public event Action EventOnShowSelect;
 
-	public UIProcess CreateShowUIProcess(bool _1, bool _1 = true)
+	public UIProcess CreateShowUIProcess(bool p1, bool p2 = true)
 	{
-		m_badgeInfo.SetActiveSafely(_1);
-		m_info.SetActiveSafely(!_1);
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Show1", false, true);
+		m_badgeInfo.SetActiveSafely(p2);
+		m_info.SetActiveSafely(!p2);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p2 ? "Show" : "Show1", p3: false, p4: true);
 		CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
-		if (_1)
+		if (p1)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_headPanel2, "Show1", false, true);
-			CommonUIStateEffectProcess commonUIStateEffectProcess2 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo2);
-			commonUIStateEffectProcess.AddChild(commonUIStateEffectProcess2);
+			UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_headPanel2, "Show1", p3: false, p4: true);
+			CommonUIStateEffectProcess p3 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo2);
+			commonUIStateEffectProcess.AddChild(p3);
 		}
 		else
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo3 = new UIPlayingEffectInfo(m_headPanel2, "Close1", true, true);
-			CommonUIStateEffectProcess commonUIStateEffectProcess3 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo3);
-			commonUIStateEffectProcess.AddChild(commonUIStateEffectProcess3);
+			UIPlayingEffectInfo uIPlayingEffectInfo3 = new UIPlayingEffectInfo(m_headPanel2, "Close1", p3: true, p4: true);
+			CommonUIStateEffectProcess p4 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo3);
+			commonUIStateEffectProcess.AddChild(p4);
 		}
 		return commonUIStateEffectProcess;
 	}
 
-	public UIProcess CreateCloseUIProcess(bool _1)
+	public UIProcess CreateCloseUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Close", p3: false, p4: true);
 		CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
-		if (_1)
+		if (p1)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_headPanel2, "Close1", false, true);
-			CommonUIStateEffectProcess commonUIStateEffectProcess2 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo2);
-			commonUIStateEffectProcess.AddChild(commonUIStateEffectProcess2);
+			UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_headPanel2, "Close1", p3: false, p4: true);
+			CommonUIStateEffectProcess p2 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo2);
+			commonUIStateEffectProcess.AddChild(p2);
 		}
 		return commonUIStateEffectProcess;
 	}
@@ -242,22 +242,22 @@ public sealed class PlayerCardUIController : UIControllerBase
 		return m_headPanel2.CheckCurrentUIState("Show1");
 	}
 
-	public void ShowOrClosePeakPanel(bool _1, bool _1)
+	public void ShowOrClosePeakPanel(bool p1, bool p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_headPanel2.SetToUIStateExtra("Show1", _1, false);
+			m_headPanel2.SetToUIStateExtra("Show1", p2, p3: false);
 		}
 		else
 		{
-			m_headPanel2.SetToUIStateExtra("Close1", _1, false);
+			m_headPanel2.SetToUIStateExtra("Close1", p2, p3: false);
 		}
 	}
 
-	public void UpdateView(BusinessCard _1)
+	public void UpdateView(BusinessCard p1)
 	{
-		m_cardInfo = _1;
-		m_isMySelf = m_cardInfo.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024ojD());
+		m_cardInfo = p1;
+		m_isMySelf = m_cardInfo.Summary.UserId.Equals(GameStaticVar.gamePlayer._0024qkD());
 		UpdateInfo();
 		UpdateCharacterName();
 		UpdateCharacterHeadLst();
@@ -278,8 +278,8 @@ public sealed class PlayerCardUIController : UIControllerBase
 		m_riftText.text = m_cardInfo.CardInfo.RiftStars.ToString();
 		m_riftAchText.text = m_cardInfo.CardInfo.RiftAchievementCount.ToString();
 		m_playerSignText.text = m_cardInfo.CardInfo.CardInfoSet.Desc;
-		bool flag = m_playerContext.GamePlayer._0024ojD() == m_cardInfo.Summary.UserId;
-		m_changeNameButton.SetActiveSafely(flag);
+		bool p = m_playerContext.GamePlayer._0024qkD() == m_cardInfo.Summary.UserId;
+		m_changeNameButton.SetActiveSafely(p);
 		int num = 0;
 		foreach (CharSimplestInfo character in m_cardInfo.CardInfo.Characters)
 		{
@@ -287,9 +287,9 @@ public sealed class PlayerCardUIController : UIControllerBase
 		}
 		m_topFiveCombattNum.text = num.ToString();
 		PlayerSignUpdateEnd();
-		bool flag2 = !string.IsNullOrEmpty(m_cardInfo.Summary.GuildName);
-		m_unionNameBGImage.SetToUIStateExtra(flag2 ? "normal" : "gray");
-		if (flag2)
+		bool flag = !string.IsNullOrEmpty(m_cardInfo.Summary.GuildName);
+		m_unionNameBGImage.SetToUIStateExtra(flag ? "normal" : "gray");
+		if (flag)
 		{
 			m_unionText.text = m_cardInfo.Summary.GuildName;
 		}
@@ -303,8 +303,8 @@ public sealed class PlayerCardUIController : UIControllerBase
 		m_ssrPriceText.text = num5.ToString();
 		m_totalText.text = m_cardInfo.CardInfo.UnlockBadgeCount.ToString();
 		UpdateBadgePanel();
-		bool flag3 = m_cardInfo.Summary.UserId == GameStaticVar.gamePlayer._0024ojD();
-		m_battleButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(flag3 ? "SetUp" : "Normal");
+		bool flag2 = m_cardInfo.Summary.UserId == GameStaticVar.gamePlayer._0024qkD();
+		m_battleButton.GetComponent<CommonUIStateController>().SetToUIStateExtra(flag2 ? "SetUp" : "Normal");
 	}
 
 	public void UpdateBadgePanel()
@@ -322,7 +322,7 @@ public sealed class PlayerCardUIController : UIControllerBase
 
 	private void UpdateCharacterName()
 	{
-		bool flag = m_cardInfo.Summary.UserId.Equals(m_playerContext.GamePlayer._0024ojD());
+		bool p = m_cardInfo.Summary.UserId.Equals(m_playerContext.GamePlayer._0024qkD());
 		for (int i = 0; i < m_nameCtrl.Count; i++)
 		{
 			CharSimplestInfo simpleInfoByIndex = GetSimpleInfoByIndex(i);
@@ -331,14 +331,14 @@ public sealed class PlayerCardUIController : UIControllerBase
 		for (int j = 0; j < m_heroBtnCtrl.Count; j++)
 		{
 			CharSimplestInfo simpleInfoByIndex2 = GetSimpleInfoByIndex(j);
-			m_heroBtnCtrl.get_Item(j).UpdateView(simpleInfoByIndex2, j, flag);
+			m_heroBtnCtrl.get_Item(j).UpdateView(simpleInfoByIndex2, j, p);
 		}
 	}
 
-	private CharSimplestInfo GetSimpleInfoByIndex(int _1)
+	private CharSimplestInfo GetSimpleInfoByIndex(int p1)
 	{
 		CharSimplestInfo value = null;
-		if (m_cardInfo.CardInfo.DisplayCharacterDic.TryGetValue((BusinessCardDisPlayCharacterSite)_1, out value) && value.CharId != 0)
+		if (m_cardInfo.CardInfo.DisplayCharacterDic.TryGetValue((BusinessCardDisPlayCharacterSite)p1, out value) && value.CharId != 0)
 		{
 			return value;
 		}
@@ -357,7 +357,7 @@ public sealed class PlayerCardUIController : UIControllerBase
 			m_nameCtrl.Add(item);
 		}
 		m_changeNameButton.onClick.AddListener(ChangeSignCb);
-		m_contentInputField.onEndEdit.AddListener(delegate
+		m_contentInputField.onEndEdit.AddListener((string p1) =>
 		{
 			OnPlayerSignEditEnd(m_contentInputField);
 		});
@@ -389,11 +389,11 @@ public sealed class PlayerCardUIController : UIControllerBase
 	private void UpdateCharacterHeadLst()
 	{
 		List<CharSimplestInfo> characters = m_cardInfo.CardInfo.Characters;
-		bool flag = m_cardInfo.Summary.UserId.Equals(m_playerContext.GamePlayer._0024ojD());
+		bool p = m_cardInfo.Summary.UserId.Equals(m_playerContext.GamePlayer._0024qkD());
 		for (int i = 0; i < m_heroIconCtrl.Count; i++)
 		{
-			CharSimplestInfo charSimplestInfo = ((i < characters.Count) ? characters.get_Item(i) : null);
-			m_heroIconCtrl.get_Item(i).UpdateView(charSimplestInfo, flag);
+			CharSimplestInfo p2 = ((i < characters.Count) ? characters.get_Item(i) : null);
+			m_heroIconCtrl.get_Item(i).UpdateView(p2, p);
 		}
 	}
 
@@ -402,15 +402,15 @@ public sealed class PlayerCardUIController : UIControllerBase
 		PlayerBusinessCardInfo cardInfo = m_cardInfo.CardInfo;
 		int selectedPeakArenaIndex = cardInfo.SelectedPeakArenaIndex;
 		bool num = cardInfo.PeakArenaInfos.Count != 0 && selectedPeakArenaIndex >= 0 && cardInfo.PeakArenaInfos.get_Item(selectedPeakArenaIndex) != null;
-		bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_PeakArena, _1: false);
+		bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_PeakArena, p2: false);
 		if ((num & flag) && !m_badgePanelStateController.CheckCurrentUIState("Show"))
 		{
-			ShowOrClosePeakPanel(true, true);
+			ShowOrClosePeakPanel(p1: true, p2: true);
 			m_areaUIController.UpdateView(m_cardInfo);
 		}
 		else
 		{
-			ShowOrClosePeakPanel(false, true);
+			ShowOrClosePeakPanel(p1: false, p2: true);
 		}
 	}
 
@@ -418,8 +418,8 @@ public sealed class PlayerCardUIController : UIControllerBase
 	{
 		if (m_isMySelf)
 		{
-			bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_DiyMap, _1: false);
-			bool flag2 = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_TiandiJourneyMilestone, _1: false);
+			bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_DiyMap, p2: false);
+			bool flag2 = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_TiandiJourneyMilestone, p2: false);
 			m_rightBottomGroup.SetToUIStateExtra((flag | flag2) ? "BianGengYingDi" : "DianFengZhenRong");
 			m_liCheng.SetActiveSafely(flag2);
 			m_changeMapBtn.SetActiveSafely(flag);
@@ -430,30 +430,30 @@ public sealed class PlayerCardUIController : UIControllerBase
 		}
 	}
 
-	private void OnPlayerSignEditEnd(InputField _1)
+	private void OnPlayerSignEditEnd(InputField p1)
 	{
-		if (_1.IsActive() && _1.text.Length > 0 && EventOnChangeSign != null)
+		if (p1.IsActive() && p1.text.Length > 0 && EventOnChangeSign != null)
 		{
-			EventOnChangeSign(_1.text);
+			EventOnChangeSign(p1.text);
 		}
 	}
 
-	public void PlayerSignUpdateSuccess(string _1)
+	public void PlayerSignUpdateSuccess(string p1)
 	{
-		m_playerSignText.text = _1;
+		m_playerSignText.text = p1;
 		PlayerSignUpdateEnd();
 	}
 
 	public void PlayerSignUpdateEnd()
 	{
-		m_contentInputField.SetActiveSafely(_1: false);
-		m_playerSignText.SetActiveSafely(_1: true);
+		m_contentInputField.SetActiveSafely(p2: false);
+		m_playerSignText.SetActiveSafely(p2: true);
 	}
 
 	private void ChangeSignCb()
 	{
 		m_playerSignText.gameObject.SetActive(value: false);
-		m_contentInputField.SetActiveSafely(_1: true);
+		m_contentInputField.SetActiveSafely(p2: true);
 		m_contentInputField.ActivateInputField();
 	}
 
@@ -465,14 +465,14 @@ public sealed class PlayerCardUIController : UIControllerBase
 		}
 	}
 
-	private void OnClickActor(CharSimplestInfo _1, int _1)
+	private void OnClickActor(CharSimplestInfo p1, int p2)
 	{
-		OnHeroShowSimpleInfo(_1, _1: true);
+		OnHeroShowSimpleInfo(p1, p2: true);
 	}
 
-	private void OnHeroShowSimpleInfo(CharSimplestInfo _1, bool _1 = false)
+	private void OnHeroShowSimpleInfo(CharSimplestInfo p1, bool p2 = false)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			if (EventOnShowSelect != null)
 			{
@@ -481,7 +481,7 @@ public sealed class PlayerCardUIController : UIControllerBase
 		}
 		else if (EventInCharInfo != null)
 		{
-			EventInCharInfo(_1, _1);
+			EventInCharInfo(p1, p2);
 		}
 	}
 
@@ -495,9 +495,9 @@ public sealed class PlayerCardUIController : UIControllerBase
 		}
 	}
 
-	private void OnBadgeButtonClicked(UIControllerBase _1)
+	private void OnBadgeButtonClicked(UIControllerBase p1)
 	{
-		PlayerCardBadgeUIController playerCardBadgeUIController = _1 as PlayerCardBadgeUIController;
+		PlayerCardBadgeUIController playerCardBadgeUIController = p1 as PlayerCardBadgeUIController;
 		if (m_isMySelf)
 		{
 			if (EventOnBadgeClicked != null && playerCardBadgeUIController != null)

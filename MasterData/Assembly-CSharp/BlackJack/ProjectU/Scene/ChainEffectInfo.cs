@@ -14,12 +14,12 @@ public class ChainEffectInfo : ClassPoolObj
 
 	public BattleLineRender LineRender { get; private set; }
 
-	public void Initialize(int _1, Transform _1, Transform _1, BattleLineRender _1)
+	public void Initialize(int p1, Transform p2, Transform p3, BattleLineRender p4)
 	{
-		ActorId = _1;
-		FromTrans = _1;
-		ToTrans = _1;
-		LineRender = _1;
+		ActorId = p1;
+		FromTrans = p2;
+		ToTrans = p3;
+		LineRender = p4;
 	}
 
 	public bool IsValid()

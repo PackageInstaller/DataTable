@@ -16,11 +16,11 @@ public class StoreBuyRandomItemNetTask : NetWorkTaskBase
 
 	public Action<int, List<BagItem>> OnAck;
 
-	public StoreBuyRandomItemNetTask(int _1, int _1, int _1)
+	public StoreBuyRandomItemNetTask(int p1, int p2, int p3)
 	{
-		m_StoreId = _1;
-		m_ItemIdx = _1;
-		m_SelIdx = _1;
+		m_StoreId = p1;
+		m_ItemIdx = p2;
+		m_SelIdx = p3;
 		m_autoRetry = false;
 	}
 
@@ -39,13 +39,13 @@ public class StoreBuyRandomItemNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnRandStoreItemBuyAck(int _1, List<BagItem> _1)
+	private void OnRandStoreItemBuyAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 		if (OnAck != null)
 		{
-			OnAck(_1, _1);
+			OnAck(p1, p2);
 		}
 	}
 

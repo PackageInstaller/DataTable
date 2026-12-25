@@ -26,30 +26,30 @@ public class CharacterSkinUnLockUIController : UIControllerBase
 	[AutoBind("./Detail/ClickButton", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_unlockClickButton;
 
-	public UIProcess CreateShowPanelState(bool _1 = true)
+	public UIProcess CreateShowPanelState(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_unlockSuccessPanel, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_unlockSuccessPanel, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ShowSuccessPanel(ConfigDataCharacterSkinInfo _1)
+	public void ShowSuccessPanel(ConfigDataCharacterSkinInfo p1)
 	{
 		m_unlockSuccessPanel.SetToUIStateExtra("Show");
-		m_unlockText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+		m_unlockText.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
 		GameObject gameObject = ((m_skinIconUIPrefabDummy.transform.childCount > 0) ? m_skinIconUIPrefabDummy.transform.GetChild(0).gameObject : null);
 		if (null == gameObject)
 		{
 			gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_skinItemResPath), m_skinIconUIPrefabDummy.transform);
 		}
-		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(_1.ID);
+		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(p1.ID);
 		gameObject.transform.Find("SkinIconImage").GetComponent<Image>().sprite = AssetUtility.GetSprite(configDataCharacterShowInfo.CircleHead);
 	}
 
-	public void CloseSuccessPanel(Action _1)
+	public void CloseSuccessPanel(Action p1)
 	{
-		m_unlockSuccessPanel.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_unlockSuccessPanel.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			_1();
+			p1();
 		});
 	}
 }

@@ -27,13 +27,13 @@ public class LevelLongPressUIController : UIControllerBase, IPointerUpHandler, I
 		Delay = 0.5f;
 	}
 
-	public void OnPointerDown(PointerEventData _1)
+	public void OnPointerDown(PointerEventData p1)
 	{
 		m_isPointDown = true;
 		m_lastInvokeTime = Time.time;
 	}
 
-	public void OnPointerUp(PointerEventData _1)
+	public void OnPointerUp(PointerEventData p1)
 	{
 		m_isPointDown = false;
 		if (EventOnItemPointUp != null)

@@ -16,25 +16,25 @@ public class CharacterDivineWeaponEnhanceUnitInfo
 	{
 	}
 
-	public CharacterDivineWeaponEnhanceUnitInfo(int _1, int _1)
+	public CharacterDivineWeaponEnhanceUnitInfo(int p1, int p2)
 	{
-		UnitId = _1;
-		Level = _1;
-		Config = ConfigDataLoader.Instance.GetConfigDataDivineWeaponEnhanceUnitInfo(_1);
+		UnitId = p1;
+		Level = p2;
+		Config = ConfigDataLoader.Instance.GetConfigDataDivineWeaponEnhanceUnitInfo(p1);
 	}
 
-	public CharacterDivineWeaponEnhanceUnitInfo(ConfigDataDivineWeaponEnhanceUnitInfo _1)
+	public CharacterDivineWeaponEnhanceUnitInfo(ConfigDataDivineWeaponEnhanceUnitInfo p1)
 	{
-		UnitId = _1.ID;
+		UnitId = p1.ID;
 		Level = 0;
-		Config = _1;
+		Config = p1;
 	}
 
-	public ConfigDataDivineWeaponEnhanceUnitLevelInfo GetLevelConf(int _1)
+	public ConfigDataDivineWeaponEnhanceUnitLevelInfo GetLevelConf(int p1)
 	{
-		if (_1 > 0 && _1 <= Config.UnitLevelInfos.Count)
+		if (p1 > 0 && p1 <= Config.UnitLevelInfos.Count)
 		{
-			return Config.UnitLevelInfos.get_Item(_1 - 1);
+			return Config.UnitLevelInfos.get_Item(p1 - 1);
 		}
 		return null;
 	}

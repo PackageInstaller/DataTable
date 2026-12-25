@@ -5,15 +5,15 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCelebrityStoryBase
 {
-	bool _0024iLD(int _1, List<int> _1, Dictionary<int, int> _1, out int _1);
+	bool _0024kMD(int p1, List<int> p2, Dictionary<int, int> p3, out int p4);
 
-	bool _0024ILD(int _1, out int _1);
+	bool _0024KMD(int p1, out int p2);
 
-	List<ConfigDataCelebrifyStoryOriginInfo> _0024JLD(int _1);
+	List<ConfigDataCelebrifyStoryOriginInfo> _0024LMD(int p1);
 
-	int _0024kLD(int _1);
+	int _0024mMD(int p1);
 
-	int _0024KLD();
+	int _0024MMD();
 
-	CelebrityStoryEntryInfo _0024lLD();
+	CelebrityStoryEntryInfo _0024nMD();
 }

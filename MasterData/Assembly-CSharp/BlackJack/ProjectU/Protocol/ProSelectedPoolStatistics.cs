@@ -80,14 +80,14 @@ public sealed class ProSelectedPoolStatistics : IMessage<ProSelectedPoolStatisti
 	}
 
 	[DebuggerNonUserCode]
-	public ProSelectedPoolStatistics(ProSelectedPoolStatistics _1)
+	public ProSelectedPoolStatistics(ProSelectedPoolStatistics p1)
 		: this()
 	{
-		PoolId_ = _1.PoolId_;
-		TotalTimes_ = _1.TotalTimes_;
-		GroupId2Times_ = _1.GroupId2Times_.Clone();
-		CardItemsId2Times_ = _1.CardItemsId2Times_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PoolId_ = p1.PoolId_;
+		TotalTimes_ = p1.TotalTimes_;
+		GroupId2Times_ = p1.GroupId2Times_.Clone();
+		CardItemsId2Times_ = p1.CardItemsId2Times_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,39 +97,39 @@ public sealed class ProSelectedPoolStatistics : IMessage<ProSelectedPoolStatisti
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSelectedPoolStatistics);
+		return Equals(p1 as ProSelectedPoolStatistics);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSelectedPoolStatistics _1)
+	public bool Equals(ProSelectedPoolStatistics p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PoolId != _1.PoolId)
+		if (PoolId != p1.PoolId)
 		{
 			return false;
 		}
-		if (TotalTimes != _1.TotalTimes)
+		if (TotalTimes != p1.TotalTimes)
 		{
 			return false;
 		}
-		if (!GroupId2Times_.Equals(_1.GroupId2Times_))
+		if (!GroupId2Times_.Equals(p1.GroupId2Times_))
 		{
 			return false;
 		}
-		if (!CardItemsId2Times_.Equals(_1.CardItemsId2Times_))
+		if (!CardItemsId2Times_.Equals(p1.CardItemsId2Times_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -160,23 +160,23 @@ public sealed class ProSelectedPoolStatistics : IMessage<ProSelectedPoolStatisti
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PoolId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PoolId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PoolId);
 		}
 		if (TotalTimes != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(TotalTimes);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(TotalTimes);
 		}
-		GroupId2Times_.WriteTo(_1, _repeated_GroupId2Times_codec);
-		CardItemsId2Times_.WriteTo(_1, _repeated_CardItemsId2Times_codec);
+		GroupId2Times_.WriteTo(p1, _repeated_GroupId2Times_codec);
+		CardItemsId2Times_.WriteTo(p1, _repeated_CardItemsId2Times_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,48 +202,48 @@ public sealed class ProSelectedPoolStatistics : IMessage<ProSelectedPoolStatisti
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSelectedPoolStatistics _1)
+	public void MergeFrom(ProSelectedPoolStatistics p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PoolId != 0)
+			if (p1.PoolId != 0)
 			{
-				PoolId = _1.PoolId;
+				PoolId = p1.PoolId;
 			}
-			if (_1.TotalTimes != 0)
+			if (p1.TotalTimes != 0)
 			{
-				TotalTimes = _1.TotalTimes;
+				TotalTimes = p1.TotalTimes;
 			}
-			GroupId2Times_.Add(_1.GroupId2Times_);
-			CardItemsId2Times_.Add(_1.CardItemsId2Times_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			GroupId2Times_.Add(p1.GroupId2Times_);
+			CardItemsId2Times_.Add(p1.CardItemsId2Times_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				PoolId = _1.ReadInt32();
+				PoolId = p1.ReadInt32();
 				break;
 			case 16u:
-				TotalTimes = _1.ReadInt32();
+				TotalTimes = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				GroupId2Times_.AddEntriesFrom(_1, _repeated_GroupId2Times_codec);
+				GroupId2Times_.AddEntriesFrom(p1, _repeated_GroupId2Times_codec);
 				break;
 			case 32u:
 			case 34u:
-				CardItemsId2Times_.AddEntriesFrom(_1, _repeated_CardItemsId2Times_codec);
+				CardItemsId2Times_.AddEntriesFrom(p1, _repeated_CardItemsId2Times_codec);
 				break;
 			}
 		}

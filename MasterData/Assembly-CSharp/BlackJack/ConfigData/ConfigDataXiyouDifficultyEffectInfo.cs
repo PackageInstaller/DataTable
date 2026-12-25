@@ -166,7 +166,7 @@ public sealed class ConfigDataXiyouDifficultyEffectInfo : IMessage<ConfigDataXiy
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -181,7 +181,7 @@ public sealed class ConfigDataXiyouDifficultyEffectInfo : IMessage<ConfigDataXiy
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlcokDescStrKey
@@ -196,7 +196,7 @@ public sealed class ConfigDataXiyouDifficultyEffectInfo : IMessage<ConfigDataXiy
 		}
 	}
 
-	public string UnlcokDesc => ConfigDataUtils._0024MGb(UnlcokDescStrKey);
+	public string UnlcokDesc => ConfigDataUtils._0024Shb(UnlcokDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouDifficultyEffectInfo()
@@ -204,20 +204,20 @@ public sealed class ConfigDataXiyouDifficultyEffectInfo : IMessage<ConfigDataXiy
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXiyouDifficultyEffectInfo(ConfigDataXiyouDifficultyEffectInfo _1)
+	public ConfigDataXiyouDifficultyEffectInfo(ConfigDataXiyouDifficultyEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PreDifficulty_ = _1.PreDifficulty_;
-		Level_ = _1.Level_;
-		DifficultyEffectType_ = _1.DifficultyEffectType_;
-		P1_ = _1.P1_;
-		P2_ = _1.P2_;
-		BossDamageRate_ = _1.BossDamageRate_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		UnlcokDescStrKey_ = _1.UnlcokDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PreDifficulty_ = p1.PreDifficulty_;
+		Level_ = p1.Level_;
+		DifficultyEffectType_ = p1.DifficultyEffectType_;
+		P1_ = p1.P1_;
+		P2_ = p1.P2_;
+		BossDamageRate_ = p1.BossDamageRate_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		UnlcokDescStrKey_ = p1.UnlcokDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -227,63 +227,63 @@ public sealed class ConfigDataXiyouDifficultyEffectInfo : IMessage<ConfigDataXiy
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXiyouDifficultyEffectInfo);
+		return Equals(p1 as ConfigDataXiyouDifficultyEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXiyouDifficultyEffectInfo _1)
+	public bool Equals(ConfigDataXiyouDifficultyEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PreDifficulty != _1.PreDifficulty)
+		if (PreDifficulty != p1.PreDifficulty)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (DifficultyEffectType != _1.DifficultyEffectType)
+		if (DifficultyEffectType != p1.DifficultyEffectType)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (P2 != _1.P2)
+		if (P2 != p1.P2)
 		{
 			return false;
 		}
-		if (BossDamageRate != _1.BossDamageRate)
+		if (BossDamageRate != p1.BossDamageRate)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (UnlcokDescStrKey != _1.UnlcokDescStrKey)
+		if (UnlcokDescStrKey != p1.UnlcokDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -344,61 +344,61 @@ public sealed class ConfigDataXiyouDifficultyEffectInfo : IMessage<ConfigDataXiy
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PreDifficulty != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PreDifficulty);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PreDifficulty);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (DifficultyEffectType != XiyouDifficultyEffectType.XiyouDifficultyEffectType_None)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)DifficultyEffectType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)DifficultyEffectType);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(P1);
 		}
 		if (P2 != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(P2);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(P2);
 		}
 		if (BossDamageRate != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BossDamageRate);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BossDamageRate);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(DescStrKey);
 		}
 		if (UnlcokDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(UnlcokDescStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(UnlcokDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -454,94 +454,94 @@ public sealed class ConfigDataXiyouDifficultyEffectInfo : IMessage<ConfigDataXiy
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXiyouDifficultyEffectInfo _1)
+	public void MergeFrom(ConfigDataXiyouDifficultyEffectInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.PreDifficulty != 0)
+			if (p1.PreDifficulty != 0)
 			{
-				PreDifficulty = _1.PreDifficulty;
+				PreDifficulty = p1.PreDifficulty;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.DifficultyEffectType != XiyouDifficultyEffectType.XiyouDifficultyEffectType_None)
+			if (p1.DifficultyEffectType != XiyouDifficultyEffectType.XiyouDifficultyEffectType_None)
 			{
-				DifficultyEffectType = _1.DifficultyEffectType;
+				DifficultyEffectType = p1.DifficultyEffectType;
 			}
-			if (_1.P1 != 0)
+			if (p1.P1 != 0)
 			{
-				P1 = _1.P1;
+				P1 = p1.P1;
 			}
-			if (_1.P2 != 0)
+			if (p1.P2 != 0)
 			{
-				P2 = _1.P2;
+				P2 = p1.P2;
 			}
-			if (_1.BossDamageRate != 0)
+			if (p1.BossDamageRate != 0)
 			{
-				BossDamageRate = _1.BossDamageRate;
+				BossDamageRate = p1.BossDamageRate;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			if (_1.UnlcokDescStrKey.Length != 0)
+			if (p1.UnlcokDescStrKey.Length != 0)
 			{
-				UnlcokDescStrKey = _1.UnlcokDescStrKey;
+				UnlcokDescStrKey = p1.UnlcokDescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				PreDifficulty = _1.ReadInt32();
+				PreDifficulty = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
-				DifficultyEffectType_ = (XiyouDifficultyEffectType)_1.ReadEnum();
+				DifficultyEffectType_ = (XiyouDifficultyEffectType)p1.ReadEnum();
 				break;
 			case 48u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 56u:
-				P2 = _1.ReadInt32();
+				P2 = p1.ReadInt32();
 				break;
 			case 64u:
-				BossDamageRate = _1.ReadInt32();
+				BossDamageRate = p1.ReadInt32();
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				UnlcokDescStrKey = string.Intern(_1.ReadString());
+				UnlcokDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

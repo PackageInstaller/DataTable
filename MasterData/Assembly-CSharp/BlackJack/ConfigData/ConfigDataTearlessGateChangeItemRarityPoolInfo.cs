@@ -68,13 +68,13 @@ public sealed class ConfigDataTearlessGateChangeItemRarityPoolInfo : IMessage<Co
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateChangeItemRarityPoolInfo(ConfigDataTearlessGateChangeItemRarityPoolInfo _1)
+	public ConfigDataTearlessGateChangeItemRarityPoolInfo(ConfigDataTearlessGateChangeItemRarityPoolInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FromItemIdList_ = _1.FromItemIdList_.Clone();
-		ToItemIdList_ = _1.ToItemIdList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FromItemIdList_ = p1.FromItemIdList_.Clone();
+		ToItemIdList_ = p1.ToItemIdList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -84,35 +84,35 @@ public sealed class ConfigDataTearlessGateChangeItemRarityPoolInfo : IMessage<Co
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateChangeItemRarityPoolInfo);
+		return Equals(p1 as ConfigDataTearlessGateChangeItemRarityPoolInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateChangeItemRarityPoolInfo _1)
+	public bool Equals(ConfigDataTearlessGateChangeItemRarityPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!FromItemIdList_.Equals(_1.FromItemIdList_))
+		if (!FromItemIdList_.Equals(p1.FromItemIdList_))
 		{
 			return false;
 		}
-		if (!ToItemIdList_.Equals(_1.ToItemIdList_))
+		if (!ToItemIdList_.Equals(p1.ToItemIdList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -139,18 +139,18 @@ public sealed class ConfigDataTearlessGateChangeItemRarityPoolInfo : IMessage<Co
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		FromItemIdList_.WriteTo(_1, _repeated_FromItemIdList_codec);
-		ToItemIdList_.WriteTo(_1, _repeated_ToItemIdList_codec);
+		FromItemIdList_.WriteTo(p1, _repeated_FromItemIdList_codec);
+		ToItemIdList_.WriteTo(p1, _repeated_ToItemIdList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -172,20 +172,20 @@ public sealed class ConfigDataTearlessGateChangeItemRarityPoolInfo : IMessage<Co
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateChangeItemRarityPoolInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateChangeItemRarityPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (FromItemIdList_ == CommonFields.DefaultInts)
 		{
 			FromItemIdList_ = CommonFields.TempInts;
-			FromItemIdList_.Add(_1.FromItemIdList_);
+			FromItemIdList_.Add(p1.FromItemIdList_);
 			if (FromItemIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -197,12 +197,12 @@ public sealed class ConfigDataTearlessGateChangeItemRarityPoolInfo : IMessage<Co
 		}
 		else
 		{
-			FromItemIdList_.Add(_1.FromItemIdList_);
+			FromItemIdList_.Add(p1.FromItemIdList_);
 		}
 		if (ToItemIdList_ == CommonFields.DefaultInts)
 		{
 			ToItemIdList_ = CommonFields.TempInts;
-			ToItemIdList_.Add(_1.ToItemIdList_);
+			ToItemIdList_.Add(p1.ToItemIdList_);
 			if (ToItemIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -214,31 +214,31 @@ public sealed class ConfigDataTearlessGateChangeItemRarityPoolInfo : IMessage<Co
 		}
 		else
 		{
-			ToItemIdList_.Add(_1.ToItemIdList_);
+			ToItemIdList_.Add(p1.ToItemIdList_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (FromItemIdList_ == CommonFields.DefaultInts)
 				{
 					FromItemIdList_ = CommonFields.TempInts;
-					FromItemIdList_.AddEntriesFrom(_1, _repeated_FromItemIdList_codec);
+					FromItemIdList_.AddEntriesFrom(p1, _repeated_FromItemIdList_codec);
 					if (FromItemIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -250,7 +250,7 @@ public sealed class ConfigDataTearlessGateChangeItemRarityPoolInfo : IMessage<Co
 				}
 				else
 				{
-					FromItemIdList_.AddEntriesFrom(_1, _repeated_FromItemIdList_codec);
+					FromItemIdList_.AddEntriesFrom(p1, _repeated_FromItemIdList_codec);
 				}
 				break;
 			case 32u:
@@ -258,7 +258,7 @@ public sealed class ConfigDataTearlessGateChangeItemRarityPoolInfo : IMessage<Co
 				if (ToItemIdList_ == CommonFields.DefaultInts)
 				{
 					ToItemIdList_ = CommonFields.TempInts;
-					ToItemIdList_.AddEntriesFrom(_1, _repeated_ToItemIdList_codec);
+					ToItemIdList_.AddEntriesFrom(p1, _repeated_ToItemIdList_codec);
 					if (ToItemIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -270,7 +270,7 @@ public sealed class ConfigDataTearlessGateChangeItemRarityPoolInfo : IMessage<Co
 				}
 				else
 				{
-					ToItemIdList_.AddEntriesFrom(_1, _repeated_ToItemIdList_codec);
+					ToItemIdList_.AddEntriesFrom(p1, _repeated_ToItemIdList_codec);
 				}
 				break;
 			}

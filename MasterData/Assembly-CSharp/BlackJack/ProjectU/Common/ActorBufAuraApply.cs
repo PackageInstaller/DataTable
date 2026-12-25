@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufAuraApply : ActorBufBase
 {
-	public ActorBufAuraApply(int _1, ConfigDataActorBufInfo _1, int _1, int _1, BufSrcType _1, BattleActorChar _1, ActorSkillBase _1, ActorPassiveSkill _1, ActorBufBase _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufAuraApply(int p1, ConfigDataActorBufInfo p2, int p3, int p4, BufSrcType p5, BattleActorChar p6, ActorSkillBase p7, ActorPassiveSkill p8, ActorBufBase p9)
+		: base(p1, p2, p3, p4)
 	{
 	}
 }

@@ -15,12 +15,12 @@ public class SmoothChangeSceneLightHandler : SmoothChangeHandlerBase
 
 	public float m_toLightIntensity;
 
-	protected override void OnChangeProgress(float _1)
+	protected override void OnChangeProgress(float p1)
 	{
 		if (!(m_sceneOverlay == null))
 		{
-			m_sceneOverlay.mLightColor = Color.Lerp(m_fromLightColor, m_toLightColor, _1);
-			m_sceneOverlay.mLightIntensity = Mathf.Lerp(m_fromLightIntensity, m_toLightIntensity, _1);
+			m_sceneOverlay.mLightColor = Color.Lerp(m_fromLightColor, m_toLightColor, p1);
+			m_sceneOverlay.mLightIntensity = Mathf.Lerp(m_fromLightIntensity, m_toLightIntensity, p1);
 			m_sceneOverlay.UpdateSceneGlobalParam();
 		}
 	}

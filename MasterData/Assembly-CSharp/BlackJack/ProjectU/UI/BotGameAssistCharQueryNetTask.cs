@@ -10,10 +10,10 @@ public class BotGameAssistCharQueryNetTask : NetWorkTaskBase<BotGameAssistCharQu
 
 	public CharInstanceInfo CharInstanceInfo { get; private set; }
 
-	public BotGameAssistCharQueryNetTask(string _1, int _1)
+	public BotGameAssistCharQueryNetTask(string p1, int p2)
 	{
-		m_userId = _1;
-		m_charId = _1;
+		m_userId = p1;
+		m_charId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,10 +34,10 @@ public class BotGameAssistCharQueryNetTask : NetWorkTaskBase<BotGameAssistCharQu
 		return GameStaticVar.playerContext.SendBotGameAssistCharQueryReq($"{m_userId}_{m_charId}");
 	}
 
-	protected void OnNetWorkAck(int _1, CharInstanceInfo _1)
+	protected void OnNetWorkAck(int p1, CharInstanceInfo p2)
 	{
-		Result = _1;
-		CharInstanceInfo = _1;
+		Result = p1;
+		CharInstanceInfo = p2;
 		OnTransactionComplete();
 	}
 }

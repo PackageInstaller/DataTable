@@ -65,11 +65,11 @@ public class SeasonAchievementDataUIController : UIControllerBase
 	[AutoBind("./FrameAndHeadPanel/ChangeButton", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_saveBtnState;
 
-	public List<int> InitUnlockAchIds => GameStaticVar.gamePlayer._0024IXD()?.AchieveTagIds ?? new List<int>();
+	public List<int> InitUnlockAchIds => GameStaticVar.gamePlayer._0024KYD()?.AchieveTagIds ?? new List<int>();
 
-	public List<int> CurrentSelectedTagIds => (from seasonDataAchievementTagGroupUIController in m_tagGroupCtrls
-		where seasonDataAchievementTagGroupUIController.TagId >= 0
-		select seasonDataAchievementTagGroupUIController.TagId).ToList();
+	public List<int> CurrentSelectedTagIds => (from p1 in m_tagGroupCtrls
+		where p1.TagId >= 0
+		select p1.TagId).ToList();
 
 	public Action<List<int>> ActionOnCloseBtnClick { get; set; }
 
@@ -105,21 +105,21 @@ public class SeasonAchievementDataUIController : UIControllerBase
 		m_progressPool.Setup(m_achieveProgressProto, m_achieveProgressRoot);
 	}
 
-	public void ShowUI(bool _1 = false, bool _1 = false)
+	public void ShowUI(bool p1 = false, bool p2 = false)
 	{
-		m_mainState.SetToUIStateExtra("Show", _1);
-		m_isSettingMode = _1;
-		m_saveBtn.SetActiveSafely(_1: false);
+		m_mainState.SetToUIStateExtra("Show", p2);
+		m_isSettingMode = p1;
+		m_saveBtn.SetActiveSafely(p2: false);
 		UpdateTabContent();
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}
@@ -140,12 +140,12 @@ public class SeasonAchievementDataUIController : UIControllerBase
 	private void UpdateTabContent()
 	{
 		m_tabContentState.SetToUIStateExtra(m_isSettingMode ? "Common" : "List");
-		PeakArenaAchieveInfo peakArenaAchieveInfo = GameStaticVar.gamePlayer._0024IXD();
+		PeakArenaAchieveInfo peakArenaAchieveInfo = GameStaticVar.gamePlayer._0024KYD();
 		m_tagPool.Deactive();
 		m_progressPool.Deactive();
 		if (m_isSettingMode)
 		{
-			m_saveBtn.SetActiveSafely(_1: true);
+			m_saveBtn.SetActiveSafely(p2: true);
 			m_saveBtnState.SetToUIStateExtra("Grey");
 			m_defaultToggleBtnState.SetToUIStateExtra("Unselect");
 			m_settingToggleBtnState.SetToUIStateExtra("Select");
@@ -159,7 +159,7 @@ public class SeasonAchievementDataUIController : UIControllerBase
 			}
 			else
 			{
-				foreach (int item in peakArenaAchieveInfo.UnlockAchIds.OrderBy((int result) => result))
+				foreach (int item in peakArenaAchieveInfo.UnlockAchIds.OrderBy((int p1) => p1))
 				{
 					SeasonDataAchievementTagUIController seasonDataAchievementTagUIController = m_tagPool.Allocate();
 					seasonDataAchievementTagUIController.UpdateInfo(item, peakArenaAchieveInfo.AchieveTagIds.Contains(item));
@@ -169,10 +169,10 @@ public class SeasonAchievementDataUIController : UIControllerBase
 		}
 		else
 		{
-			m_saveBtn.SetActiveSafely(_1: false);
+			m_saveBtn.SetActiveSafely(p2: false);
 			m_defaultToggleBtnState.SetToUIStateExtra("Select");
 			m_settingToggleBtnState.SetToUIStateExtra("Unselect");
-			foreach (ConfigDataPeakArenaAchieveInfo item2 in ConfigDataLoader.Instance.GetAllConfigDataPeakArenaAchieveInfo().Values.OrderBy((ConfigDataPeakArenaAchieveInfo configDataPeakArenaAchieveInfo) => GameStaticVar.gamePlayer._0024RxD(configDataPeakArenaAchieveInfo.RelatedMissionId)).ToList())
+			foreach (ConfigDataPeakArenaAchieveInfo item2 in ConfigDataLoader.Instance.GetAllConfigDataPeakArenaAchieveInfo().Values.OrderBy((ConfigDataPeakArenaAchieveInfo p1) => GameStaticVar.gamePlayer._0024TyD(p1.RelatedMissionId)).ToList())
 			{
 				m_progressPool.Allocate().UpdateInfo(item2);
 			}
@@ -190,45 +190,45 @@ public class SeasonAchievementDataUIController : UIControllerBase
 		}
 	}
 
-	private void OnTagBtnClick(int _1)
+	private void OnTagBtnClick(int p1)
 	{
 		if (!m_isSettingMode)
 		{
 			return;
 		}
-		SeasonDataAchievementTagUIController seasonDataAchievementTagUIController = m_tagPool.GetList().FirstOrDefault((SeasonDataAchievementTagUIController seasonDataAchievementTagUIController2) => seasonDataAchievementTagUIController2.gameObject.activeSelf && seasonDataAchievementTagUIController2.TagId == _1);
+		SeasonDataAchievementTagUIController seasonDataAchievementTagUIController = m_tagPool.GetList().FirstOrDefault((SeasonDataAchievementTagUIController seasonDataAchievementTagUIController2) => seasonDataAchievementTagUIController2.gameObject.activeSelf && seasonDataAchievementTagUIController2.TagId == p1);
 		if (seasonDataAchievementTagUIController == null)
 		{
 			return;
 		}
-		SeasonDataAchievementTagGroupUIController seasonDataAchievementTagGroupUIController = m_tagGroupCtrls.FirstOrDefault((SeasonDataAchievementTagGroupUIController seasonDataAchievementTagGroupUIController3) => seasonDataAchievementTagGroupUIController3.TagId == _1);
+		SeasonDataAchievementTagGroupUIController seasonDataAchievementTagGroupUIController = m_tagGroupCtrls.FirstOrDefault((SeasonDataAchievementTagGroupUIController seasonDataAchievementTagGroupUIController3) => seasonDataAchievementTagGroupUIController3.TagId == p1);
 		if (seasonDataAchievementTagGroupUIController != null)
 		{
 			seasonDataAchievementTagGroupUIController.UpdateInfo(0, m_isSettingMode);
-			seasonDataAchievementTagUIController.UpdateInfo(_1, _1: false);
+			seasonDataAchievementTagUIController.UpdateInfo(p1, p2: false);
 			m_saveBtnState.SetToUIStateExtra("Normal");
 			return;
 		}
 		SeasonDataAchievementTagGroupUIController seasonDataAchievementTagGroupUIController2 = m_tagGroupCtrls.FirstOrDefault((SeasonDataAchievementTagGroupUIController seasonDataAchievementTagGroupUIController3) => seasonDataAchievementTagGroupUIController3.TagId <= 0);
 		if (seasonDataAchievementTagGroupUIController2 != null)
 		{
-			seasonDataAchievementTagGroupUIController2.UpdateInfo(_1, m_isSettingMode);
-			seasonDataAchievementTagUIController.UpdateInfo(_1, _1: true);
+			seasonDataAchievementTagGroupUIController2.UpdateInfo(p1, m_isSettingMode);
+			seasonDataAchievementTagUIController.UpdateInfo(p1, p2: true);
 			m_saveBtnState.SetToUIStateExtra("Normal");
 		}
 	}
 
-	private void OnRemoveBtnClick(int _1)
+	private void OnRemoveBtnClick(int p1)
 	{
 		foreach (SeasonDataAchievementTagGroupUIController tagGroupCtrl in m_tagGroupCtrls)
 		{
-			if (tagGroupCtrl.TagId == _1)
+			if (tagGroupCtrl.TagId == p1)
 			{
 				tagGroupCtrl.UpdateInfo(0, m_isSettingMode);
 			}
 		}
-		SeasonDataAchievementTagUIController seasonDataAchievementTagUIController = m_tagPool.GetList().FirstOrDefault((SeasonDataAchievementTagUIController seasonDataAchievementTagUIController2) => seasonDataAchievementTagUIController2.gameObject.activeSelf && seasonDataAchievementTagUIController2.TagId == _1);
-		seasonDataAchievementTagUIController?.UpdateInfo(seasonDataAchievementTagUIController.TagId, _1: false);
+		SeasonDataAchievementTagUIController seasonDataAchievementTagUIController = m_tagPool.GetList().FirstOrDefault((SeasonDataAchievementTagUIController seasonDataAchievementTagUIController2) => seasonDataAchievementTagUIController2.gameObject.activeSelf && seasonDataAchievementTagUIController2.TagId == p1);
+		seasonDataAchievementTagUIController?.UpdateInfo(seasonDataAchievementTagUIController.TagId, p2: false);
 		m_saveBtnState.SetToUIStateExtra("Normal");
 	}
 
@@ -240,9 +240,9 @@ public class SeasonAchievementDataUIController : UIControllerBase
 		{
 			MessageBox.Show(StringTableId.StringTableId_SeasonDataAchieveTagSaveTip, () =>
 			{
-				new PeakArenaAchieveTagSetReqNetTask(CurrentSelectedTagIds).Send((PeakArenaAchieveTagSetReqNetTask peakArenaAchieveTagSetReqNetTask) =>
+				new PeakArenaAchieveTagSetReqNetTask(CurrentSelectedTagIds).Send((PeakArenaAchieveTagSetReqNetTask p1) =>
 				{
-					if (peakArenaAchieveTagSetReqNetTask != null && peakArenaAchieveTagSetReqNetTask.Result == 0)
+					if (p1 != null && p1.Result == 0)
 					{
 						UpdateTabContent();
 					}

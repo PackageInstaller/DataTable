@@ -8,7 +8,7 @@ public class GuildExpeditionTeamDataSectionBase : GuildSelfDataSectionBase
 	{
 	}
 
-	public override GuildDataSectionId _0024WdC()
+	public override GuildDataSectionId _0024ReC()
 	{
 		return GuildDataSectionId.ExpeditionTeamDS;
 	}

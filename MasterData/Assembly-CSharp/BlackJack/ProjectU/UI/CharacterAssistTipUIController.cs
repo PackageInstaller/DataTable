@@ -40,68 +40,68 @@ public sealed class CharacterAssistTipUIController : UIControllerBase
 
 	public event Action EventOnBackButtonClick;
 
-	public UIProcess CreateTip1State(bool _1 = true)
+	public UIProcess CreateTip1State(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_descTip1.GetComponent<CommonUIStateController>(), _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_descTip1.GetComponent<CommonUIStateController>(), p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public UIProcess CreateTip2State(bool _1 = true)
+	public UIProcess CreateTip2State(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_descTip2.GetComponent<CommonUIStateController>(), _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_descTip2.GetComponent<CommonUIStateController>(), p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ShowInfo(GameObject _1, int _1, ConfigDataBattleAssistActiveCondInfo _1)
+	public void ShowInfo(GameObject p1, int p2, ConfigDataBattleAssistActiveCondInfo p3)
 	{
-		m_descTip1.SetActiveSafely(_1: false);
-		m_descTip2.SetActiveSafely(_1: false);
-		if (_1 != 0 && _1 == null)
+		m_descTip1.SetActiveSafely(p2: false);
+		m_descTip2.SetActiveSafely(p2: false);
+		if (p2 != 0 && p3 == null)
 		{
-			ShowHeroTip(_1, _1);
+			ShowHeroTip(p2, p1);
 		}
-		else if (_1 != 0 || _1.ActiveCondType == BattleAssistActiveCondType.BattleAssistActiveCondType_SpecifiedCharacter)
+		else if (p2 != 0 || p3.ActiveCondType == BattleAssistActiveCondType.BattleAssistActiveCondType_SpecifiedCharacter)
 		{
-			_1 = ((_1 != 0) ? _1 : _1.CondParam1);
-			ShowHeroTip(_1, _1);
+			p2 = ((p2 != 0) ? p2 : p3.CondParam1);
+			ShowHeroTip(p2, p1);
 		}
 		else
 		{
-			ShowLitTip(_1, _1);
+			ShowLitTip(p3, p1);
 		}
 	}
 
-	public void ShowHeroTip(int _1, GameObject _1)
+	public void ShowHeroTip(int p1, GameObject p2)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(configDataCharacterInfo.CharacterShowId);
-		m_descText.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.CharacterDescStrKey);
-		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-		m_nameText.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataCharacterInfo.CharacterDescStrKey);
+		ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
+		m_nameText.text = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
 		m_headImage.sprite = AssetUtility.GetSprite(configDataCharacterShowInfo.Head);
-		UpdatePanelPos(_1, m_descTip1);
+		UpdatePanelPos(p2, m_descTip1);
 	}
 
-	public void ShowLitTip(ConfigDataBattleAssistActiveCondInfo _1, GameObject _1)
+	public void ShowLitTip(ConfigDataBattleAssistActiveCondInfo p1, GameObject p2)
 	{
-		m_text2.text = ConfigDataUtils._0024MGb(_1.ConditionDescStrKey);
-		switch (_1.ActiveCondType)
+		m_text2.text = ConfigDataUtils._0024Shb(p1.ConditionDescStrKey);
+		switch (p1.ActiveCondType)
 		{
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_Career:
 		{
-			ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo(_1.CondParam1);
+			ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo(p1.CondParam1);
 			m_propertyImage2.sprite = AssetUtility.GetSprite(configDataCareerInfo.NormalIconPath);
 			break;
 		}
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_Gender:
 		{
-			ConfigDataActorGenderInfo configDataActorGenderInfo = ConfigDataLoader.Instance.GetConfigDataActorGenderInfo(_1.CondParam1);
+			ConfigDataActorGenderInfo configDataActorGenderInfo = ConfigDataLoader.Instance.GetConfigDataActorGenderInfo(p1.CondParam1);
 			m_propertyImage2.sprite = AssetUtility.GetSprite(configDataActorGenderInfo.IconPath);
 			break;
 		}
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_Sign:
 		{
-			ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo(_1.CondParam1);
+			ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo(p1.CondParam1);
 			m_propertyImage2.sprite = AssetUtility.GetSprite(configDataActorSignInfo.NormalSignIconPath);
 			break;
 		}
@@ -109,36 +109,36 @@ public sealed class CharacterAssistTipUIController : UIControllerBase
 			m_propertyImage2.sprite = AssetUtility.GetSprite("Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Property_ABS/EyeCharacter.png@EyeCharacter");
 			break;
 		case BattleAssistActiveCondType.BattleAssistActiveCondType_CombineOr:
-			m_propertyImage2.sprite = AssetUtility.GetSprite(_1.Icon);
+			m_propertyImage2.sprite = AssetUtility.GetSprite(p1.Icon);
 			break;
 		}
-		UpdatePanelPos(_1, m_descTip2);
+		UpdatePanelPos(p2, m_descTip2);
 	}
 
-	private void UpdatePanelPos(GameObject _1, RectTransform _1)
+	private void UpdatePanelPos(GameObject p1, RectTransform p2)
 	{
-		Vector3 position = _1.transform.position;
-		_1.transform.position = position;
-		RectTransform rectTransform = _1.transform as RectTransform;
+		Vector3 position = p1.transform.position;
+		p2.transform.position = position;
+		RectTransform rectTransform = p2.transform as RectTransform;
 		LayoutRebuilder.ForceRebuildLayoutImmediate(gameObject.transform as RectTransform);
-		float num = _1.GetComponent<RectTransform>().rect.height * 0.5f;
+		float num = p1.GetComponent<RectTransform>().rect.height * 0.5f;
 		float x = 0f;
 		float num2 = 0f;
-		RectTransform rectTransform2 = _1.transform.parent.transform as RectTransform;
+		RectTransform rectTransform2 = p2.transform.parent.transform as RectTransform;
 		int num3 = 960;
 		if (rectTransform2 != null)
 		{
 			num3 = (int)rectTransform2.rect.width / 2;
 		}
-		if (rectTransform.anchoredPosition.x < 0f && rectTransform.anchoredPosition.x - _1.rect.width * 0.5f < (float)(-num3))
+		if (rectTransform.anchoredPosition.x < 0f && rectTransform.anchoredPosition.x - p2.rect.width * 0.5f < (float)(-num3))
 		{
-			x = (float)(-num3) - (rectTransform.anchoredPosition.x - _1.rect.width * 0.5f);
+			x = (float)(-num3) - (rectTransform.anchoredPosition.x - p2.rect.width * 0.5f);
 		}
-		else if (rectTransform.anchoredPosition.x > 0f && rectTransform.anchoredPosition.x + _1.rect.width * 0.5f > (float)num3)
+		else if (rectTransform.anchoredPosition.x > 0f && rectTransform.anchoredPosition.x + p2.rect.width * 0.5f > (float)num3)
 		{
-			x = (float)num3 - (rectTransform.anchoredPosition.x + _1.rect.width * 0.5f);
+			x = (float)num3 - (rectTransform.anchoredPosition.x + p2.rect.width * 0.5f);
 		}
-		num2 = ((!(position.y > 0f)) ? (_1.rect.height * 0.4f + num) : (0f - num - _1.rect.height * 0.4f));
+		num2 = ((!(position.y > 0f)) ? (p2.rect.height * 0.4f + num) : (0f - num - p2.rect.height * 0.4f));
 		rectTransform.anchoredPosition += new Vector2(x, num2);
 	}
 

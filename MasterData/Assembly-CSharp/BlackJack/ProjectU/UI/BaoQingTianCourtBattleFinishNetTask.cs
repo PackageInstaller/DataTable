@@ -13,10 +13,10 @@ public class BaoQingTianCourtBattleFinishNetTask : NetWorkTaskBase
 
 	public List<BagItem> RewardList { get; private set; }
 
-	public BaoQingTianCourtBattleFinishNetTask(int _1, BattleRecord _1)
+	public BaoQingTianCourtBattleFinishNetTask(int p1, BattleRecord p2)
 	{
-		m_caseId = _1;
-		m_record = _1;
+		m_caseId = p1;
+		m_record = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -44,10 +44,10 @@ public class BaoQingTianCourtBattleFinishNetTask : NetWorkTaskBase
 		return GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().SendBaoQingTianCourtBattleFinishReq(m_caseId, m_record);
 	}
 
-	protected void OnCourtBattleFinishAck(int _1, List<BagItem> _1)
+	protected void OnCourtBattleFinishAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		RewardList = _1;
+		Result = p1;
+		RewardList = p2;
 		OnTransactionComplete();
 	}
 }

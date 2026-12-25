@@ -8,89 +8,89 @@ public class CommonActorCompPropertiesCalc : CommonActorCompBase, IActorCompProp
 {
 	protected PropertiesCalculater m_propertiesCalculater;
 
-	public CommonActorCompPropertiesCalc(ICommonActorCompOwner _1)
-		: base(_1)
+	public CommonActorCompPropertiesCalc(ICommonActorCompOwner p1)
+		: base(p1)
 	{
-		m_propertiesCalculater = _1._0024FfC()._0024ppC() as PropertiesCalculater;
+		m_propertiesCalculater = p1._0024bgC()._0024NqC() as PropertiesCalculater;
 	}
 
-	public Fix64 _0024qFC(PropertiesId _1, PropertieDependency _1 = null)
+	public Fix64 _0024LGC(PropertiesId p1, PropertieDependency p2 = null)
 	{
-		return m_propertiesCalculater._0024qFC(_1, _1);
+		return m_propertiesCalculater._0024LGC(p1, p2);
 	}
 
-	public void _0024VoC(IPropertiesProvider _1)
+	public void _0024upC(IPropertiesProvider p1)
 	{
-		m_propertiesCalculater._0024Lw(_1);
+		m_propertiesCalculater._0024nw(p1);
 	}
 
-	public void _0024woC(IPropertiesProvider _1)
+	public void _0024UpC(IPropertiesProvider p1)
 	{
-		m_propertiesCalculater._0024mw(_1);
+		m_propertiesCalculater._0024Nw(p1);
 	}
 
-	public void _0024Xv(int _1 = 0)
+	public void _0024zv(int p1 = 0)
 	{
-		m_propertiesCalculater._0024rpC(_1);
+		m_propertiesCalculater._0024PqC(p1);
 	}
 
-	public void _0024yv(Action<int> _1)
+	public void _0024Zv(Action<int> p1)
 	{
-		m_propertiesCalculater.EventOnPropertiesGroupDirty += _1;
+		m_propertiesCalculater.EventOnPropertiesGroupDirty += p1;
 	}
 
-	public bool _0024enC(int _1)
+	public bool _0024CoC(int p1)
 	{
-		return m_propertiesCalculater._0024enC(_1);
+		return m_propertiesCalculater._0024CoC(p1);
 	}
 
-	public bool _0024EnC(PropertiesId _1)
+	public bool _0024doC(PropertiesId p1)
 	{
-		return m_propertiesCalculater._0024EnC(_1);
+		return m_propertiesCalculater._0024doC(p1);
 	}
 
-	public int _0024fnC()
+	public int _0024DoC()
 	{
-		return m_propertiesCalculater._0024fnC();
+		return m_propertiesCalculater._0024DoC();
 	}
 
-	public bool _0024FnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024eoC(PropertiesId p1, out Fix64 p2)
 	{
-		return m_propertiesCalculater._0024FnC(_1, out _1);
+		return m_propertiesCalculater._0024eoC(p1, out p2);
 	}
 
-	public bool _0024gnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024EoC(PropertiesId p1, out Fix64 p2)
 	{
-		return m_propertiesCalculater._0024gnC(_1, out _1);
+		return m_propertiesCalculater._0024EoC(p1, out p2);
 	}
 
-	public bool _0024GnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024foC(PropertiesId p1, out Fix64 p2)
 	{
-		return m_propertiesCalculater._0024GnC(_1, out _1);
+		return m_propertiesCalculater._0024foC(p1, out p2);
 	}
 
-	public bool _0024hnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024FoC(PropertiesId p1, out Fix64 p2)
 	{
-		return m_propertiesCalculater._0024hnC(_1, out _1);
+		return m_propertiesCalculater._0024FoC(p1, out p2);
 	}
 
-	public bool _0024HnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024goC(PropertiesId p1, out Fix64 p2)
 	{
-		return m_propertiesCalculater._0024HnC(_1, out _1);
+		return m_propertiesCalculater._0024goC(p1, out p2);
 	}
 
-	public void _0024inC(Action<int> _1)
+	public void _0024GoC(Action<int> p1)
 	{
-		m_propertiesCalculater._0024inC(_1);
+		m_propertiesCalculater._0024GoC(p1);
 	}
 
-	public void _0024InC(Action<int> _1)
+	public void _0024hoC(Action<int> p1)
 	{
-		m_propertiesCalculater._0024InC(_1);
+		m_propertiesCalculater._0024hoC(p1);
 	}
 
-	public string _0024Yv(PropertiesId _1)
+	public string _0024aV(PropertiesId p1)
 	{
-		return m_propertiesCalculater._0024rw(_1);
+		return m_propertiesCalculater._0024Sw(p1);
 	}
 }

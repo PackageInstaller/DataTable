@@ -48,9 +48,9 @@ public class GuildBattleStageRemindUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess CreateUIProcess(string _1 = "Close")
+	public UIProcess CreateUIProcess(string p1 = "Close")
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1, false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -60,30 +60,30 @@ public class GuildBattleStageRemindUIController : UIControllerBase
 		m_imageFillTime = 0f;
 		m_radialImage.fillAmount = 0f;
 		GuildBattleStage stage = GuildBattleMainUIUtil.GetStage();
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleScoreRankName) + "·";
-		m_infoTxt1.SetActiveSafely(_1: false);
-		m_infoTxt2.SetActiveSafely(_1: false);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleScoreRankName) + "·";
+		m_infoTxt1.SetActiveSafely(p2: false);
+		m_infoTxt2.SetActiveSafely(p2: false);
 		if (GuildBattleMainUIUtil.isDeploy())
 		{
-			text += ConfigDataUtils._0024nGb(StringTableId.StringTableId_DefendSettingStage);
-			m_infoTxt2.SetActiveSafely(_1: true);
+			text += ConfigDataUtils._0024thb(StringTableId.StringTableId_DefendSettingStage);
+			m_infoTxt2.SetActiveSafely(p2: true);
 		}
 		else if (GuildBattleMainUIUtil.isBattle())
 		{
-			m_infoTxt1.SetActiveSafely(_1: true);
+			m_infoTxt1.SetActiveSafely(p2: true);
 			switch (stage)
 			{
 			case GuildBattleStage.Battle_1:
-				text = text + ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleStage) + UIUtility.GetSingleChineseNumber(1);
+				text = text + ConfigDataUtils._0024thb(StringTableId.StringTableId_BattleStage) + UIUtility.GetSingleChineseNumber(1);
 				break;
 			case GuildBattleStage.Battle_2:
-				text = text + ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleStage) + UIUtility.GetSingleChineseNumber(2);
+				text = text + ConfigDataUtils._0024thb(StringTableId.StringTableId_BattleStage) + UIUtility.GetSingleChineseNumber(2);
 				break;
 			case GuildBattleStage.Battle_3:
-				text = text + ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleStage) + UIUtility.GetSingleChineseNumber(3);
+				text = text + ConfigDataUtils._0024thb(StringTableId.StringTableId_BattleStage) + UIUtility.GetSingleChineseNumber(3);
 				break;
 			case GuildBattleStage.Battle_4:
-				text = text + ConfigDataUtils._0024nGb(StringTableId.StringTableId_BattleStage) + UIUtility.GetSingleChineseNumber(4);
+				text = text + ConfigDataUtils._0024thb(StringTableId.StringTableId_BattleStage) + UIUtility.GetSingleChineseNumber(4);
 				break;
 			}
 		}

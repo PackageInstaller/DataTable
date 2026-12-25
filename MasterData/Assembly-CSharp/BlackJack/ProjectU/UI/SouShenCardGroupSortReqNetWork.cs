@@ -8,9 +8,9 @@ internal class SouShenCardGroupSortReqNetWork : NetWorkTaskBase
 {
 	private List<int> m_groupIds;
 
-	public SouShenCardGroupSortReqNetWork(List<int> _1)
+	public SouShenCardGroupSortReqNetWork(List<int> p1)
 	{
-		m_groupIds = _1;
+		m_groupIds = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -41,9 +41,9 @@ internal class SouShenCardGroupSortReqNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

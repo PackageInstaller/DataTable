@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class ActionProcessExchangePosition : ActionProcess
 {
 	[CompilerGenerated]
-	private Grid2D _0024vw;
+	private Grid2D _0024LW;
 
 	[CompilerGenerated]
-	private BattleActorChar _0024Vw;
+	private BattleActorChar _0024mW;
 
 	[CompilerGenerated]
-	private Grid2D _0024ww;
+	private Grid2D _0024MW;
 
 	[CompilerGenerated]
-	private bool _0024Ww;
+	private bool _0024nW;
 
 	public Grid2D Location
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024vw;
+			return _0024LW;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vw = value;
+			_0024LW = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class ActionProcessExchangePosition : ActionProcess
 		[CompilerGenerated]
 		get
 		{
-			return _0024Vw;
+			return _0024mW;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Vw = value;
+			_0024mW = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class ActionProcessExchangePosition : ActionProcess
 		[CompilerGenerated]
 		get
 		{
-			return _0024ww;
+			return _0024MW;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ww = value;
+			_0024MW = value;
 		}
 	}
 
@@ -64,17 +64,17 @@ public class ActionProcessExchangePosition : ActionProcess
 		[CompilerGenerated]
 		get
 		{
-			return _0024Ww;
+			return _0024nW;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Ww = value;
+			_0024nW = value;
 		}
 	}
 
-	public ActionProcessExchangePosition(int _1)
-		: base(_1)
+	public ActionProcessExchangePosition(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ExchangePosition;
 	}

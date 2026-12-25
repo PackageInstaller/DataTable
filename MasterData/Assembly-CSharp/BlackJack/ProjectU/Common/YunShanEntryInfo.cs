@@ -6,16 +6,16 @@ namespace BlackJack.ProjectU.Common;
 public class YunShanEntryInfo
 {
 	[CompilerGenerated]
-	private int _0024xWA;
+	private int _0024SxA;
 
 	[CompilerGenerated]
-	private int _0024XWA;
+	private int _0024txA;
 
 	[CompilerGenerated]
-	private int _0024yWA;
+	private int _0024TxA;
 
 	[CompilerGenerated]
-	private int _0024YWA;
+	private int _0024uxA;
 
 	public HashSet<int> ReceivedRewardAreas = new HashSet<int>();
 
@@ -36,12 +36,12 @@ public class YunShanEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xWA;
+			return _0024SxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xWA = value;
+			_0024SxA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class YunShanEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XWA;
+			return _0024txA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XWA = value;
+			_0024txA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class YunShanEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yWA;
+			return _0024TxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yWA = value;
+			_0024TxA = value;
 		}
 	}
 
@@ -78,20 +78,20 @@ public class YunShanEntryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YWA;
+			return _0024uxA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YWA = value;
+			_0024uxA = value;
 		}
 	}
 
-	public void _0024unb()
+	public void _0024aob()
 	{
 		foreach (YunShanActorInfo value2 in Actors.Values)
 		{
-			foreach (int item in value2._0024Vnb())
+			foreach (int item in value2._0024Bob())
 			{
 				if (Guards.TryGetValue(item, out var value))
 				{
@@ -101,7 +101,7 @@ public class YunShanEntryInfo
 		}
 	}
 
-	public bool _0024Unb(int _1)
+	public bool _0024Aob(int p1)
 	{
 		if (Guards.Count >= 2000)
 		{
@@ -110,7 +110,7 @@ public class YunShanEntryInfo
 		InstanceGeneratorId++;
 		YunShanGuardInfo yunShanGuardInfo = new YunShanGuardInfo();
 		yunShanGuardInfo.InstanceId = InstanceGeneratorId;
-		yunShanGuardInfo.ItemId = _1;
+		yunShanGuardInfo.ItemId = p1;
 		Guards.Add(yunShanGuardInfo.InstanceId, yunShanGuardInfo);
 		return true;
 	}

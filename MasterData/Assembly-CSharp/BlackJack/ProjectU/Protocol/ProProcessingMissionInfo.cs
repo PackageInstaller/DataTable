@@ -95,14 +95,14 @@ public sealed class ProProcessingMissionInfo : IMessage<ProProcessingMissionInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProProcessingMissionInfo(ProProcessingMissionInfo _1)
+	public ProProcessingMissionInfo(ProProcessingMissionInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		CompletedWaitConfirm_ = _1.CompletedWaitConfirm_;
-		Progress_ = _1.Progress_;
-		RewardLockTime_ = _1.RewardLockTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		CompletedWaitConfirm_ = p1.CompletedWaitConfirm_;
+		Progress_ = p1.Progress_;
+		RewardLockTime_ = p1.RewardLockTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ProProcessingMissionInfo : IMessage<ProProcessingMissionInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProProcessingMissionInfo);
+		return Equals(p1 as ProProcessingMissionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProProcessingMissionInfo _1)
+	public bool Equals(ProProcessingMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (CompletedWaitConfirm != _1.CompletedWaitConfirm)
+		if (CompletedWaitConfirm != p1.CompletedWaitConfirm)
 		{
 			return false;
 		}
-		if (Progress != _1.Progress)
+		if (Progress != p1.Progress)
 		{
 			return false;
 		}
-		if (RewardLockTime != _1.RewardLockTime)
+		if (RewardLockTime != p1.RewardLockTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ProProcessingMissionInfo : IMessage<ProProcessingMissionInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (CompletedWaitConfirm)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(CompletedWaitConfirm);
+			p1.WriteRawTag(24);
+			p1.WriteBool(CompletedWaitConfirm);
 		}
 		if (Progress != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Progress);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Progress);
 		}
 		if (RewardLockTime != 0L)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt64(RewardLockTime);
+			p1.WriteRawTag(40);
+			p1.WriteInt64(RewardLockTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ProProcessingMissionInfo : IMessage<ProProcessingMissionInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProProcessingMissionInfo _1)
+	public void MergeFrom(ProProcessingMissionInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			if (_1.CompletedWaitConfirm)
+			if (p1.CompletedWaitConfirm)
 			{
-				CompletedWaitConfirm = _1.CompletedWaitConfirm;
+				CompletedWaitConfirm = p1.CompletedWaitConfirm;
 			}
-			if (_1.Progress != 0)
+			if (p1.Progress != 0)
 			{
-				Progress = _1.Progress;
+				Progress = p1.Progress;
 			}
-			if (_1.RewardLockTime != 0L)
+			if (p1.RewardLockTime != 0L)
 			{
-				RewardLockTime = _1.RewardLockTime;
+				RewardLockTime = p1.RewardLockTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 24u:
-				CompletedWaitConfirm = _1.ReadBool();
+				CompletedWaitConfirm = p1.ReadBool();
 				break;
 			case 32u:
-				Progress = _1.ReadInt32();
+				Progress = p1.ReadInt32();
 				break;
 			case 40u:
-				RewardLockTime = _1.ReadInt64();
+				RewardLockTime = p1.ReadInt64();
 				break;
 			}
 		}

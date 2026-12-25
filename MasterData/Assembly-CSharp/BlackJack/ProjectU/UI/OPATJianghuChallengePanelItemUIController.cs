@@ -77,7 +77,7 @@ public class OPATJianghuChallengePanelItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<OPATJianghuChallengePanelRewardItemUIController>(m_rewardItemObj);
 		m_itemPool.Setup(m_rewardItemObj, m_rewardRoot);
-		m_rewardItemObj.SetActiveSafely(_1: false);
+		m_rewardItemObj.SetActiveSafely(p2: false);
 		SetButtonClickListener("m_gotoButton", OnGotoButtonClick);
 		m_titleTextList.Clear();
 		foreach (GameObject child in m_titleRoot.GetChildren())
@@ -90,35 +90,35 @@ public class OPATJianghuChallengePanelItemUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateItem(int _1, ConfigDataCliqueChallengeSMatchChallengeInfo _1, ILBOperationalActivityBase _1)
+	public void UpdateItem(int p1, ConfigDataCliqueChallengeSMatchChallengeInfo p2, ILBOperationalActivityBase p3)
 	{
-		m_sMatchInfo = _1;
-		m_storyId = _1;
-		m_activityInfo = _1;
-		if (_1 == null)
+		m_sMatchInfo = p2;
+		m_storyId = p1;
+		m_activityInfo = p3;
+		if (p2 == null)
 		{
 			m_stateController.SetToUIStateExtra("Close");
 			return;
 		}
-		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(_1);
+		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo(p1);
 		m_titleText.SetTextSafely(configDataCliqueChallengeCliqueInfo.Name);
 		for (int i = 0; i < m_titleTextList.Count; i++)
 		{
 			if (i < configDataCliqueChallengeCliqueInfo.Name.Length)
 			{
 				m_titleTextList.get_Item(i).SetTextSafely(configDataCliqueChallengeCliqueInfo.Name.get_Chars(i).ToString());
-				m_titleTextList.get_Item(i).SetActiveSafely(_1: true);
+				m_titleTextList.get_Item(i).SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_titleTextList.get_Item(i).SetActiveSafely(_1: false);
+				m_titleTextList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 		m_bgImage.sprite = AssetUtility.GetSprite(m_sMatchInfo.BgImage);
 		int num = 0;
-		foreach (int challengeAchievementId in _1.ChallengeAchievementIds)
+		foreach (int challengeAchievementId in p2.ChallengeAchievementIds)
 		{
-			if (GameStaticVar.gamePlayer._0024wJd(challengeAchievementId))
+			if (GameStaticVar.gamePlayer._0024yKd(challengeAchievementId))
 			{
 				num++;
 			}
@@ -137,19 +137,19 @@ public class OPATJianghuChallengePanelItemUIController : UIControllerBase
 		{
 			if (m_sMatchInfo.StartHours > 0)
 			{
-				m_startTime = m_activityInfo._0024RIe().AddHours(m_sMatchInfo.StartHours);
+				m_startTime = m_activityInfo._0024Gke().AddHours(m_sMatchInfo.StartHours);
 			}
 			else
 			{
-				m_startTime = m_activityInfo._0024RIe();
+				m_startTime = m_activityInfo._0024Gke();
 			}
 			if (m_sMatchInfo.EndHours > 0)
 			{
-				m_endTime = m_activityInfo._0024RIe().AddHours(m_sMatchInfo.EndHours);
+				m_endTime = m_activityInfo._0024Gke().AddHours(m_sMatchInfo.EndHours);
 			}
 			else
 			{
-				m_endTime = m_activityInfo._0024RIe();
+				m_endTime = m_activityInfo._0024Gke();
 			}
 		}
 	}
@@ -161,9 +161,9 @@ public class OPATJianghuChallengePanelItemUIController : UIControllerBase
 		int num2 = 0;
 		foreach (ChallengeRewardItem challengeReward in m_sMatchInfo.ChallengeRewards)
 		{
-			bool  = false;
-			OPATJianghuChallengePanelRewardItemUIController oPATJianghuChallengePanelRewardItemUIController = m_itemPool.Allocate(out );
-			if ()
+			bool p = false;
+			OPATJianghuChallengePanelRewardItemUIController oPATJianghuChallengePanelRewardItemUIController = m_itemPool.Allocate(out p);
+			if (p)
 			{
 				oPATJianghuChallengePanelRewardItemUIController.Init();
 				oPATJianghuChallengePanelRewardItemUIController.EventOnButtonClick += OnRewardItemClick;
@@ -184,7 +184,7 @@ public class OPATJianghuChallengePanelItemUIController : UIControllerBase
 		if (m_activityInfo == null)
 		{
 			m_stateController.SetToUIStateExtra("Close");
-			m_rewardInfoGroup.SetActiveSafely(_1: false);
+			m_rewardInfoGroup.SetActiveSafely(p2: false);
 			return;
 		}
 		m_timeTicker = 1f;
@@ -192,20 +192,20 @@ public class OPATJianghuChallengePanelItemUIController : UIControllerBase
 		if (m_startTime != DateTime.MinValue && m_startTime > currServerTime)
 		{
 			m_stateController.SetToUIStateExtra("Open");
-			m_rewardInfoGroup.SetActiveSafely(_1: false);
-			m_unlockTipText.SetTextSafely(m_startTime.ToString(ConfigDataUtils._0024nGb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm)));
+			m_rewardInfoGroup.SetActiveSafely(p2: false);
+			m_unlockTipText.SetTextSafely(m_startTime.ToString(ConfigDataUtils._0024thb(StringTableId.StringTableId_DateFormat_MMMonthDDDay_HH_mm)));
 			return;
 		}
 		if (m_endTime != DateTime.MinValue && currServerTime > m_endTime)
 		{
 			m_stateController.SetToUIStateExtra("Close");
-			m_rewardInfoGroup.SetActiveSafely(_1: false);
+			m_rewardInfoGroup.SetActiveSafely(p2: false);
 			return;
 		}
 		m_stateController.SetToUIStateExtra("Normal");
-		m_rewardInfoGroup.SetActiveSafely(_1: true);
+		m_rewardInfoGroup.SetActiveSafely(p2: true);
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_RewardGetRemainTip));
+		stringBuilder.Append(ConfigDataUtils._0024thb(StringTableId.StringTableId_RewardGetRemainTip));
 		stringBuilder.Append(UIUtility.TimeSpanToString(m_endTime - currServerTime));
 		m_timeText.SetTextSafely(stringBuilder.ToString());
 	}
@@ -222,14 +222,14 @@ public class OPATJianghuChallengePanelItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnRewardItemClick(UIControllerBase _1)
+	private void OnRewardItemClick(UIControllerBase p1)
 	{
-		OPATJianghuChallengePanelRewardItemUIController oPATJianghuChallengePanelRewardItemUIController = _1 as OPATJianghuChallengePanelRewardItemUIController;
+		OPATJianghuChallengePanelRewardItemUIController oPATJianghuChallengePanelRewardItemUIController = p1 as OPATJianghuChallengePanelRewardItemUIController;
 		if (oPATJianghuChallengePanelRewardItemUIController == null)
 		{
 			return;
 		}
-		JianghuSMatchGetRewardTask jianghuSMatchGetRewardTask = new JianghuSMatchGetRewardTask(_1: true, m_sMatchInfo.ID, oPATJianghuChallengePanelRewardItemUIController.Index);
+		JianghuSMatchGetRewardTask jianghuSMatchGetRewardTask = new JianghuSMatchGetRewardTask(p1: true, m_sMatchInfo.ID, oPATJianghuChallengePanelRewardItemUIController.Index);
 		jianghuSMatchGetRewardTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is JianghuSMatchGetRewardTask jianghuSMatchGetRewardTask2))
@@ -249,7 +249,7 @@ public class OPATJianghuChallengePanelItemUIController : UIControllerBase
 		jianghuSMatchGetRewardTask.Start();
 	}
 
-	private void OnGotoButtonClick(UIControllerBase _1)
+	private void OnGotoButtonClick(UIControllerBase p1)
 	{
 		if (EventOnGotoButtonClick != null)
 		{

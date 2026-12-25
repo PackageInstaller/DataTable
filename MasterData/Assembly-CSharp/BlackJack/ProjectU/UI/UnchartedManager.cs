@@ -153,7 +153,7 @@ public class UnchartedManager : Singleton<UnchartedManager>
 	{
 		UpdateAllState();
 		m_openedEntrustList.Clear();
-		IEnumerable<int> enumerable = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Avd();
+		IEnumerable<int> enumerable = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Cwd();
 		if (enumerable == null)
 		{
 			return;
@@ -174,30 +174,30 @@ public class UnchartedManager : Singleton<UnchartedManager>
 		}
 	}
 
-	public void UpdateState(GameFunctionType _1)
+	public void UpdateState(GameFunctionType p1)
 	{
-		List<int> list = null;
-		SecretsCopyType secretsCopyType = UnchartedUIUtility.AdaptSecretsCopyType(_1);
+		List<int> p2 = null;
+		SecretsCopyType secretsCopyType = UnchartedUIUtility.AdaptSecretsCopyType(p1);
 		if (secretsCopyType != SecretsCopyType.SecretsCopyType_None)
 		{
-			list = GameStaticVar.gamePlayer._0024wXD(secretsCopyType);
+			p2 = GameStaticVar.gamePlayer._0024yYD(secretsCopyType);
 		}
-		List<UnchartedGroupInfo> groupList = GetGroupList(_1);
+		List<UnchartedGroupInfo> groupList = GetGroupList(p1);
 		if (groupList == null)
 		{
 			return;
 		}
 		foreach (UnchartedGroupInfo item in groupList)
 		{
-			item.UpdateState(list);
+			item.UpdateState(p2);
 		}
 	}
 
-	public List<UnchartedGroupInfo> GetGroupList(GameFunctionType _1)
+	public List<UnchartedGroupInfo> GetGroupList(GameFunctionType p1)
 	{
 		foreach (KeyValuePair<int, List<UnchartedGroupInfo>> item in m_groupInfoListMap)
 		{
-			if (item.Key == (int)_1)
+			if (item.Key == (int)p1)
 			{
 				return item.Value;
 			}
@@ -205,19 +205,19 @@ public class UnchartedManager : Singleton<UnchartedManager>
 		return null;
 	}
 
-	public UnchartedGroupInfo GetGroupInfo(GameFunctionType _1)
+	public UnchartedGroupInfo GetGroupInfo(GameFunctionType p1)
 	{
-		return GetGroupInfo(_1, 0);
+		return GetGroupInfo(p1, 0);
 	}
 
-	public UnchartedGroupInfo GetGroupInfo(GameFunctionType _1, int _1)
+	public UnchartedGroupInfo GetGroupInfo(GameFunctionType p1, int p2)
 	{
-		List<UnchartedGroupInfo> groupList = GetGroupList(_1);
+		List<UnchartedGroupInfo> groupList = GetGroupList(p1);
 		if (groupList != null)
 		{
 			foreach (UnchartedGroupInfo item in groupList)
 			{
-				if (item.id == _1)
+				if (item.id == p2)
 				{
 					return item;
 				}
@@ -226,14 +226,14 @@ public class UnchartedManager : Singleton<UnchartedManager>
 		return null;
 	}
 
-	public UnchartedGroupItemInfo GetGroupItem(GameFunctionType _1, int _1, int _1)
+	public UnchartedGroupItemInfo GetGroupItem(GameFunctionType p1, int p2, int p3)
 	{
-		UnchartedGroupInfo groupInfo = GetGroupInfo(_1, _1);
+		UnchartedGroupInfo groupInfo = GetGroupInfo(p1, p2);
 		if (groupInfo != null)
 		{
 			foreach (UnchartedGroupItemInfo itemInfo in groupInfo.itemInfoList)
 			{
-				if (itemInfo.id == _1)
+				if (itemInfo.id == p3)
 				{
 					return itemInfo;
 				}
@@ -242,13 +242,13 @@ public class UnchartedManager : Singleton<UnchartedManager>
 		return null;
 	}
 
-	public UnchartedGroupItemInfo GetGroupItem(GameFunctionType _1, int _1)
+	public UnchartedGroupItemInfo GetGroupItem(GameFunctionType p1, int p2)
 	{
-		foreach (UnchartedGroupInfo group in GetGroupList(_1))
+		foreach (UnchartedGroupInfo group in GetGroupList(p1))
 		{
 			foreach (UnchartedGroupItemInfo itemInfo in group.itemInfoList)
 			{
-				if (itemInfo.id == _1)
+				if (itemInfo.id == p2)
 				{
 					return itemInfo;
 				}
@@ -283,11 +283,11 @@ public class UnchartedManager : Singleton<UnchartedManager>
 		return unchartedGroupItemInfo;
 	}
 
-	public EntrustInfo GetEntrustInfoById(int _1)
+	public EntrustInfo GetEntrustInfoById(int p1)
 	{
 		foreach (EntrustInfo entrust in m_entrustList)
 		{
-			if (entrust.id == _1)
+			if (entrust.id == p1)
 			{
 				return entrust;
 			}
@@ -295,11 +295,11 @@ public class UnchartedManager : Singleton<UnchartedManager>
 		return null;
 	}
 
-	public EntrustInfo GetEntrustInfoByUnchartedItem(UnchartedGroupItemInfo _1)
+	public EntrustInfo GetEntrustInfoByUnchartedItem(UnchartedGroupItemInfo p1)
 	{
 		foreach (EntrustInfo entrust in m_entrustList)
 		{
-			if (entrust.groupItemInfo == _1)
+			if (entrust.groupItemInfo == p1)
 			{
 				return entrust;
 			}
@@ -307,11 +307,11 @@ public class UnchartedManager : Singleton<UnchartedManager>
 		return null;
 	}
 
-	public EntrustInfo GetOpenedEntrustInfoByUnchartedItem(UnchartedGroupItemInfo _1)
+	public EntrustInfo GetOpenedEntrustInfoByUnchartedItem(UnchartedGroupItemInfo p1)
 	{
 		foreach (EntrustInfo openedEntrust in m_openedEntrustList)
 		{
-			if (openedEntrust.groupItemInfo == _1)
+			if (openedEntrust.groupItemInfo == p1)
 			{
 				return openedEntrust;
 			}

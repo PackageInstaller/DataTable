@@ -37,22 +37,22 @@ public class HotSpringGameHeartUI : UIControllerBase
 		{
 			if (!m_hasClicked)
 			{
-				ClickLikeBubbleCommand clickLikeBubbleCommand = m_gameInstance._0024Zwc<ClickLikeBubbleCommand>();
+				ClickLikeBubbleCommand clickLikeBubbleCommand = m_gameInstance._0024Uxc<ClickLikeBubbleCommand>();
 				clickLikeBubbleCommand.m_bubbleId = m_instanceId;
-				m_gameInstance._0024BWc(clickLikeBubbleCommand);
+				m_gameInstance._0024Wxc(clickLikeBubbleCommand);
 			}
 		});
 	}
 
-	public void Init(int _1, GameInstance _1)
+	public void Init(int p1, GameInstance p2)
 	{
-		m_instanceId = _1;
-		m_gameInstance = _1;
+		m_instanceId = p1;
+		m_gameInstance = p2;
 		m_hasClicked = false;
-		LikeBubbleData likeBubbleData = m_gameInstance._0024OWc(_1);
+		LikeBubbleData likeBubbleData = m_gameInstance._0024JXc(p1);
 		if (likeBubbleData == null)
 		{
-			Debug.LogError($"HotSpringGameHeartUI Init error bubbleData==null instanceId:{_1}");
+			Debug.LogError($"HotSpringGameHeartUI Init error bubbleData==null instanceId:{p1}");
 		}
 		else
 		{
@@ -60,29 +60,29 @@ public class HotSpringGameHeartUI : UIControllerBase
 		}
 	}
 
-	public void RefreshUI(int _1)
+	public void RefreshUI(int p1)
 	{
-		m_likabilityNumText.text = _1.ToString();
-		m_mainUiState.SetToUIStateExtra("Normal", true);
-		m_alphaState.SetToUIStateExtra("NormalAlpha", true);
+		m_likabilityNumText.text = p1.ToString();
+		m_mainUiState.SetToUIStateExtra("Normal", p2: true);
+		m_alphaState.SetToUIStateExtra("NormalAlpha", p2: true);
 	}
 
-	public void ShowOnClickAnim(Action<bool> _1 = null)
+	public void ShowOnClickAnim(Action<bool> p1 = null)
 	{
 		m_mainUiState.SetToUIStateExtra("AfterClick");
 		m_hasClicked = true;
 		Singleton<TimerManager>.Instance.Start(1f, () =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1(obj: true);
+				p1(obj: true);
 			}
 		});
 	}
 
-	public void SwitchBigOrSmallHeart(bool _1)
+	public void SwitchBigOrSmallHeart(bool p1)
 	{
-		m_switchBigSmallUIState.SetToUIStateExtra(_1 ? "Big" : "Small", true);
+		m_switchBigSmallUIState.SetToUIStateExtra(p1 ? "Big" : "Small", p2: true);
 	}
 
 	public void ShowFadeOut()

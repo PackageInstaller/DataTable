@@ -55,33 +55,33 @@ public class JianghuPathPointDescUIController : UIControllerBase
 		}
 		Object.Destroy(gameObject);
 		CrosswordPointDescComponent crosswordPointDescComponent = GameObjectUtility.AddControllerToGameObject<CrosswordPointDescComponent>(base.gameObject);
-		crosswordPointDescComponent.SetGameObject(base.gameObject, _1: true, null, m_clickArea);
+		crosswordPointDescComponent.SetGameObject(base.gameObject, p2: true, null, m_clickArea);
 		crosswordPointDescComponent.EventOnClose += HideItem;
 	}
 
-	public void ShowItem(int _1, Vector3 _1)
+	public void ShowItem(int p1, Vector3 p2)
 	{
-		gameObject.transform.localPosition = _1;
+		gameObject.transform.localPosition = p2;
 		m_stateCtrl.SetToUIStateExtra("Show");
-		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(_1);
-		m_titleText.text = ConfigDataUtils._0024MGb(configDataCliqueChallengeLevelInfo.NameStrKey);
-		m_descText.text = ConfigDataUtils._0024MGb(configDataCliqueChallengeLevelInfo.DescStrKey);
+		ConfigDataCliqueChallengeLevelInfo configDataCliqueChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(p1);
+		m_titleText.text = ConfigDataUtils._0024Shb(configDataCliqueChallengeLevelInfo.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataCliqueChallengeLevelInfo.DescStrKey);
 		Sprite sprite = AssetUtility.GetSprite(configDataCliqueChallengeLevelInfo.BgResPath);
 		if (sprite != null)
 		{
 			m_imageRoot.sprite = sprite;
 		}
-		List<ItemInfo> list = DropHelper._0024vGb(configDataCliqueChallengeLevelInfo.FirstPassDropId);
+		List<ItemInfo> list = DropHelper._0024bHb(configDataCliqueChallengeLevelInfo.FirstPassDropId);
 		for (int i = 0; i < m_itemList.Count; i++)
 		{
 			if (i < list.Count)
 			{
-				m_itemList.get_Item(i).SetItemInfo(list.get_Item(i), _1: false);
-				m_itemList.get_Item(i).SetActiveSafely(_1: true);
+				m_itemList.get_Item(i).SetItemInfo(list.get_Item(i), p2: false);
+				m_itemList.get_Item(i).SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_itemList.get_Item(i).SetActiveSafely(_1: false);
+				m_itemList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataCliqueChallengeLevelInfo.BattleSceneId);
@@ -90,7 +90,7 @@ public class JianghuPathPointDescUIController : UIControllerBase
 			int num = 0;
 			foreach (int battleAchievementId in configDataBattleSceneInfo.BattleAchievementIds)
 			{
-				if (GameStaticVar.gamePlayer._0024wJd(battleAchievementId))
+				if (GameStaticVar.gamePlayer._0024yKd(battleAchievementId))
 				{
 					num++;
 				}
@@ -100,19 +100,19 @@ public class JianghuPathPointDescUIController : UIControllerBase
 		}
 		else
 		{
-			m_achievementButton.SetActiveSafely(_1: false);
+			m_achievementButton.SetActiveSafely(p2: false);
 		}
-		m_rewardRoot.SetActiveSafely(!JianghuPracticeUtil.IsLevelPass(_1) && configDataBattleSceneInfo != null);
+		m_rewardRoot.SetActiveSafely(!JianghuPracticeUtil.IsLevelPass(p1) && configDataBattleSceneInfo != null);
 	}
 
 	public void HideItem()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
-	public void SwitchItemState(int _1)
+	public void SwitchItemState(int p1)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataCliqueChallengeLevelInfo(p1) == null)
 		{
 			HideItem();
 		}
@@ -122,7 +122,7 @@ public class JianghuPathPointDescUIController : UIControllerBase
 		}
 		else
 		{
-			ShowItem(_1, gameObject.transform.localPosition);
+			ShowItem(p1, gameObject.transform.localPosition);
 		}
 	}
 }

@@ -76,27 +76,27 @@ public class GetPathItemUIController : UIControllerBase
 		}
 	}
 
-	public void SetGetPath(GetPathData _1, ItemGetApproachData _1)
+	public void SetGetPath(GetPathData p1, ItemGetApproachData p2)
 	{
-		m_itemGetApproachData = _1;
-		gameObject.SetActiveSafely(_1: true);
-		GetPathInfo = _1;
+		m_itemGetApproachData = p2;
+		gameObject.SetActiveSafely(p2: true);
+		GetPathInfo = p1;
 		TreasureBoxItemInfo = null;
 		bool flag = false;
 		bool flag2 = true;
 		bool flag3 = false;
 		string empty = string.Empty;
-		bool flag4 = ItemApproachExtension.IsApproachHaveEnter(_1);
-		flag2 = flag4 && ItemApproachExtension.IsJumpFunctionUnlock(GetPathInfo, _1: false);
-		flag3 = flag2 && ItemApproachExtension.IsApproachCanSweep(_1, _1: false, _1: false, _1);
-		if (!flag3 && _1.PathType == GetPathType.GetPathType_SpiritLight && _1.P1 > 0)
+		bool flag4 = ItemApproachExtension.IsApproachHaveEnter(p1);
+		flag2 = flag4 && ItemApproachExtension.IsJumpFunctionUnlock(GetPathInfo, p2: false);
+		flag3 = flag2 && ItemApproachExtension.IsApproachCanSweep(p1, p2: false, p3: false, p2);
+		if (!flag3 && p1.PathType == GetPathType.GetPathType_SpiritLight && p1.P1 > 0)
 		{
 			flag2 = false;
 		}
 		empty = (flag2 ? ItemApproachExtension.GetApproachChallengeNumStr(GetPathInfo) : string.Empty);
 		flag = flag2 && !string.IsNullOrEmpty(empty);
 		m_nameText.text = ItemApproachExtension.GetApproachName(GetPathInfo);
-		m_tagState.SetToUIStateExtra("None", true);
+		m_tagState.SetToUIStateExtra("None", p2: true);
 		m_textState.SetToUIStateExtra("Normal");
 		if (!flag4)
 		{
@@ -121,15 +121,15 @@ public class GetPathItemUIController : UIControllerBase
 		UIUtility.SetTextDefault(m_useBtn.gameObject);
 	}
 
-	public void SetCommonMat(GetPathData _1, int _1, ItemType _1, int _1)
+	public void SetCommonMat(GetPathData p1, int p2, ItemType p3, int p4)
 	{
-		int num = _1 - GameStaticVar.gamePlayer._0024rtd(_1, _1);
-		num = ((num > 0) ? num : _1);
-		GetPathInfo = _1;
-		int iD = _1.ID;
-		gameObject.SetActiveSafely(_1: true);
-		bool flag = ItemApproachExtension.IsCommonStoreOpen(_1);
-		m_stateCtrl.SetToUIStateExtra(flag ? "Use" : "TextOnly", true);
+		int num = p2 - GameStaticVar.gamePlayer._0024tud(p3, p4);
+		num = ((num > 0) ? num : p2);
+		GetPathInfo = p1;
+		int iD = p1.ID;
+		gameObject.SetActiveSafely(p2: true);
+		bool flag = ItemApproachExtension.IsCommonStoreOpen(p1);
+		m_stateCtrl.SetToUIStateExtra(flag ? "Use" : "TextOnly", p2: true);
 		m_textState.SetToUIStateExtra(flag ? "Text1" : "Text2");
 		m_tagState.SetToUIStateExtra("GetItem");
 		ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataExchangeStoreItemInfo(iD);
@@ -145,13 +145,13 @@ public class GetPathItemUIController : UIControllerBase
 			return;
 		}
 		UIUtility.SetItemIcon(m_iconImage, itemInfo.ItemId, itemInfo.ItemType);
-		int num2 = GameStaticVar.gamePlayer._0024rtd(itemInfo.ItemType, itemInfo.ItemId);
+		int num2 = GameStaticVar.gamePlayer._0024tud(itemInfo.ItemType, itemInfo.ItemId);
 		m_getItemValueText.text = num2.ToString();
 		m_nameText2.text = ItemApproachExtension.GetApproachName(GetPathInfo);
 		int num3 = num * itemInfo.Count;
 		string itemName = UIUtility.GetItemName(itemInfo.ItemId, itemInfo.ItemType);
-		m_nameText1.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTip6), num3, itemName);
-		m_timeText.SetActiveSafely(_1: false);
+		m_nameText1.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeTip6), num3, itemName);
+		m_timeText.SetActiveSafely(p2: false);
 		if (num2 >= num3)
 		{
 			UIUtility.SetImageDefault(m_useBtn.gameObject);
@@ -164,16 +164,16 @@ public class GetPathItemUIController : UIControllerBase
 		}
 	}
 
-	public void SetActivityStorePath(GetPathData _1)
+	public void SetActivityStorePath(GetPathData p1)
 	{
-		GetPathInfo = _1;
+		GetPathInfo = p1;
 		TreasureBoxItemInfo = null;
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		m_nameText.text = ItemApproachExtension.GetApproachName(GetPathInfo);
-		m_tagState.SetToUIStateExtra("TimeLimit", true);
+		m_tagState.SetToUIStateExtra("TimeLimit", p2: true);
 		m_textState.SetToUIStateExtra("Normal");
 		m_stateCtrl.SetToUIStateExtra("GoTo");
-		m_timeText.SetActiveSafely(_1: false);
+		m_timeText.SetActiveSafely(p2: false);
 	}
 
 	private void OnItemImgCb()
@@ -200,15 +200,15 @@ public class GetPathItemUIController : UIControllerBase
 		}
 	}
 
-	public void SetGetPathForTreasureBox(BagItem _1)
+	public void SetGetPathForTreasureBox(BagItem p1)
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		GetPathInfo = null;
-		TreasureBoxItemInfo = _1;
-		m_tagState.SetToUIStateExtra("Times", true);
-		m_timeText.SetActiveSafely(_1: false);
-		m_timeBg.SetActiveSafely(_1: false);
-		m_nameText.text = UIUtility.GetItemName(_1.m_itemId, _1.m_type);
+		TreasureBoxItemInfo = p1;
+		m_tagState.SetToUIStateExtra("Times", p2: true);
+		m_timeText.SetActiveSafely(p2: false);
+		m_timeBg.SetActiveSafely(p2: false);
+		m_nameText.text = UIUtility.GetItemName(p1.m_itemId, p1.m_type);
 		m_stateCtrl.SetToUIStateExtra("Use");
 		m_textState.SetToUIStateExtra("Normal");
 		UIUtility.SetImageDefault(m_useBtn.gameObject);
@@ -217,7 +217,7 @@ public class GetPathItemUIController : UIControllerBase
 
 	private void OnGotoButtonClick()
 	{
-		if (ItemApproachExtension.CanOpenJumpFunction(GetPathInfo, _1: true) && EventOnGotoButtonClick != null)
+		if (ItemApproachExtension.CanOpenJumpFunction(GetPathInfo, p2: true) && EventOnGotoButtonClick != null)
 		{
 			EventOnGotoButtonClick(GetPathInfo);
 		}
@@ -225,13 +225,13 @@ public class GetPathItemUIController : UIControllerBase
 
 	private void OnSweepButtonClick()
 	{
-		if (ItemApproachExtension.IsApproachCanSweep(GetPathInfo, _1: true, _1: true, m_itemGetApproachData) && EventOnSweepBtnClick != null)
+		if (ItemApproachExtension.IsApproachCanSweep(GetPathInfo, p2: true, p3: true, m_itemGetApproachData) && EventOnSweepBtnClick != null)
 		{
 			EventOnSweepBtnClick(GetPathInfo);
 		}
 	}
 
-	private void OnUseButtonClick(UIControllerBase _1)
+	private void OnUseButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("on OnUseButtonClick, GetPathInfo");
 		if (GetPathInfo != null && GetPathInfo.PathType == GetPathType.GetPathType_CommonMaterial)

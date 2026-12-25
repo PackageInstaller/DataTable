@@ -254,28 +254,28 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataClimbTowerGameInfo(ConfigDataClimbTowerGameInfo _1)
+	public ConfigDataClimbTowerGameInfo(ConfigDataClimbTowerGameInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		PlayType_ = _1.PlayType_;
-		Desc_ = _1.Desc_;
-		StartPoint_ = _1.StartPoint_.Clone();
-		EndPoint_ = _1.EndPoint_.Clone();
-		ActorPool_ = _1.ActorPool_;
-		ActorNumber_ = _1.ActorNumber_;
-		Currencies_ = _1.Currencies_.Clone();
-		UnlockInterfaceEventIds_ = _1.UnlockInterfaceEventIds_.Clone();
-		ReviveCharacterCost_ = _1.ReviveCharacterCost_.Clone();
-		DailyChallengeCout_ = _1.DailyChallengeCout_;
-		FreeCurrency_ = _1.FreeCurrency_.Clone();
-		Limitators_ = _1.Limitators_.Clone();
-		ActorUnlockCondition_ = _1.ActorUnlockCondition_.Clone();
-		TreasureCardDropFreeRefreshCount_ = _1.TreasureCardDropFreeRefreshCount_;
-		TreasureCardDropRefreshCost_ = _1.TreasureCardDropRefreshCost_.Clone();
-		DisplayItems_ = _1.DisplayItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		PlayType_ = p1.PlayType_;
+		Desc_ = p1.Desc_;
+		StartPoint_ = p1.StartPoint_.Clone();
+		EndPoint_ = p1.EndPoint_.Clone();
+		ActorPool_ = p1.ActorPool_;
+		ActorNumber_ = p1.ActorNumber_;
+		Currencies_ = p1.Currencies_.Clone();
+		UnlockInterfaceEventIds_ = p1.UnlockInterfaceEventIds_.Clone();
+		ReviveCharacterCost_ = p1.ReviveCharacterCost_.Clone();
+		DailyChallengeCout_ = p1.DailyChallengeCout_;
+		FreeCurrency_ = p1.FreeCurrency_.Clone();
+		Limitators_ = p1.Limitators_.Clone();
+		ActorUnlockCondition_ = p1.ActorUnlockCondition_.Clone();
+		TreasureCardDropFreeRefreshCount_ = p1.TreasureCardDropFreeRefreshCount_;
+		TreasureCardDropRefreshCost_ = p1.TreasureCardDropRefreshCost_.Clone();
+		DisplayItems_ = p1.DisplayItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,95 +285,95 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataClimbTowerGameInfo);
+		return Equals(p1 as ConfigDataClimbTowerGameInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataClimbTowerGameInfo _1)
+	public bool Equals(ConfigDataClimbTowerGameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (PlayType != _1.PlayType)
+		if (PlayType != p1.PlayType)
 		{
 			return false;
 		}
-		if (Desc != _1.Desc)
+		if (Desc != p1.Desc)
 		{
 			return false;
 		}
-		if (!StartPoint_.Equals(_1.StartPoint_))
+		if (!StartPoint_.Equals(p1.StartPoint_))
 		{
 			return false;
 		}
-		if (!EndPoint_.Equals(_1.EndPoint_))
+		if (!EndPoint_.Equals(p1.EndPoint_))
 		{
 			return false;
 		}
-		if (ActorPool != _1.ActorPool)
+		if (ActorPool != p1.ActorPool)
 		{
 			return false;
 		}
-		if (ActorNumber != _1.ActorNumber)
+		if (ActorNumber != p1.ActorNumber)
 		{
 			return false;
 		}
-		if (!Currencies_.Equals(_1.Currencies_))
+		if (!Currencies_.Equals(p1.Currencies_))
 		{
 			return false;
 		}
-		if (!UnlockInterfaceEventIds_.Equals(_1.UnlockInterfaceEventIds_))
+		if (!UnlockInterfaceEventIds_.Equals(p1.UnlockInterfaceEventIds_))
 		{
 			return false;
 		}
-		if (!ReviveCharacterCost_.Equals(_1.ReviveCharacterCost_))
+		if (!ReviveCharacterCost_.Equals(p1.ReviveCharacterCost_))
 		{
 			return false;
 		}
-		if (DailyChallengeCout != _1.DailyChallengeCout)
+		if (DailyChallengeCout != p1.DailyChallengeCout)
 		{
 			return false;
 		}
-		if (!FreeCurrency_.Equals(_1.FreeCurrency_))
+		if (!FreeCurrency_.Equals(p1.FreeCurrency_))
 		{
 			return false;
 		}
-		if (!Limitators_.Equals(_1.Limitators_))
+		if (!Limitators_.Equals(p1.Limitators_))
 		{
 			return false;
 		}
-		if (!ActorUnlockCondition_.Equals(_1.ActorUnlockCondition_))
+		if (!ActorUnlockCondition_.Equals(p1.ActorUnlockCondition_))
 		{
 			return false;
 		}
-		if (TreasureCardDropFreeRefreshCount != _1.TreasureCardDropFreeRefreshCount)
+		if (TreasureCardDropFreeRefreshCount != p1.TreasureCardDropFreeRefreshCount)
 		{
 			return false;
 		}
-		if (!TreasureCardDropRefreshCost_.Equals(_1.TreasureCardDropRefreshCost_))
+		if (!TreasureCardDropRefreshCost_.Equals(p1.TreasureCardDropRefreshCost_))
 		{
 			return false;
 		}
-		if (!DisplayItems_.Equals(_1.DisplayItems_))
+		if (!DisplayItems_.Equals(p1.DisplayItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -436,61 +436,61 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (PlayType != ClimbTowerPlayType.ClimbTowerPlayType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)PlayType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)PlayType);
 		}
 		if (Desc.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Desc);
+			p1.WriteRawTag(42);
+			p1.WriteString(Desc);
 		}
-		StartPoint_.WriteTo(_1, _repeated_StartPoint_codec);
-		EndPoint_.WriteTo(_1, _repeated_EndPoint_codec);
+		StartPoint_.WriteTo(p1, _repeated_StartPoint_codec);
+		EndPoint_.WriteTo(p1, _repeated_EndPoint_codec);
 		if (ActorPool != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(ActorPool);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(ActorPool);
 		}
 		if (ActorNumber != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(ActorNumber);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(ActorNumber);
 		}
-		Currencies_.WriteTo(_1, _repeated_Currencies_codec);
-		UnlockInterfaceEventIds_.WriteTo(_1, _repeated_UnlockInterfaceEventIds_codec);
-		ReviveCharacterCost_.WriteTo(_1, _repeated_ReviveCharacterCost_codec);
+		Currencies_.WriteTo(p1, _repeated_Currencies_codec);
+		UnlockInterfaceEventIds_.WriteTo(p1, _repeated_UnlockInterfaceEventIds_codec);
+		ReviveCharacterCost_.WriteTo(p1, _repeated_ReviveCharacterCost_codec);
 		if (DailyChallengeCout != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(DailyChallengeCout);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(DailyChallengeCout);
 		}
-		FreeCurrency_.WriteTo(_1, _repeated_FreeCurrency_codec);
-		Limitators_.WriteTo(_1, _repeated_Limitators_codec);
-		ActorUnlockCondition_.WriteTo(_1, _repeated_ActorUnlockCondition_codec);
+		FreeCurrency_.WriteTo(p1, _repeated_FreeCurrency_codec);
+		Limitators_.WriteTo(p1, _repeated_Limitators_codec);
+		ActorUnlockCondition_.WriteTo(p1, _repeated_ActorUnlockCondition_codec);
 		if (TreasureCardDropFreeRefreshCount != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(TreasureCardDropFreeRefreshCount);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(TreasureCardDropFreeRefreshCount);
 		}
-		TreasureCardDropRefreshCost_.WriteTo(_1, _repeated_TreasureCardDropRefreshCost_codec);
-		DisplayItems_.WriteTo(_1, _repeated_DisplayItems_codec);
+		TreasureCardDropRefreshCost_.WriteTo(p1, _repeated_TreasureCardDropRefreshCost_codec);
+		DisplayItems_.WriteTo(p1, _repeated_DisplayItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -548,32 +548,32 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataClimbTowerGameInfo _1)
+	public void MergeFrom(ConfigDataClimbTowerGameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Name.Length != 0)
+		if (p1.Name.Length != 0)
 		{
-			Name = _1.Name;
+			Name = p1.Name;
 		}
-		if (_1.PlayType != ClimbTowerPlayType.ClimbTowerPlayType_Unknow)
+		if (p1.PlayType != ClimbTowerPlayType.ClimbTowerPlayType_Unknow)
 		{
-			PlayType = _1.PlayType;
+			PlayType = p1.PlayType;
 		}
-		if (_1.Desc.Length != 0)
+		if (p1.Desc.Length != 0)
 		{
-			Desc = _1.Desc;
+			Desc = p1.Desc;
 		}
 		if (StartPoint_ == CommonFields.DefaultInts)
 		{
 			StartPoint_ = CommonFields.TempInts;
-			StartPoint_.Add(_1.StartPoint_);
+			StartPoint_.Add(p1.StartPoint_);
 			if (StartPoint_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -585,12 +585,12 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 		}
 		else
 		{
-			StartPoint_.Add(_1.StartPoint_);
+			StartPoint_.Add(p1.StartPoint_);
 		}
 		if (EndPoint_ == CommonFields.DefaultInts)
 		{
 			EndPoint_ = CommonFields.TempInts;
-			EndPoint_.Add(_1.EndPoint_);
+			EndPoint_.Add(p1.EndPoint_);
 			if (EndPoint_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -602,20 +602,20 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 		}
 		else
 		{
-			EndPoint_.Add(_1.EndPoint_);
+			EndPoint_.Add(p1.EndPoint_);
 		}
-		if (_1.ActorPool != 0)
+		if (p1.ActorPool != 0)
 		{
-			ActorPool = _1.ActorPool;
+			ActorPool = p1.ActorPool;
 		}
-		if (_1.ActorNumber != 0)
+		if (p1.ActorNumber != 0)
 		{
-			ActorNumber = _1.ActorNumber;
+			ActorNumber = p1.ActorNumber;
 		}
 		if (Currencies_ == CommonFields.DefaultInts)
 		{
 			Currencies_ = CommonFields.TempInts;
-			Currencies_.Add(_1.Currencies_);
+			Currencies_.Add(p1.Currencies_);
 			if (Currencies_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -627,12 +627,12 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 		}
 		else
 		{
-			Currencies_.Add(_1.Currencies_);
+			Currencies_.Add(p1.Currencies_);
 		}
 		if (UnlockInterfaceEventIds_ == CommonFields.DefaultInts)
 		{
 			UnlockInterfaceEventIds_ = CommonFields.TempInts;
-			UnlockInterfaceEventIds_.Add(_1.UnlockInterfaceEventIds_);
+			UnlockInterfaceEventIds_.Add(p1.UnlockInterfaceEventIds_);
 			if (UnlockInterfaceEventIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -644,12 +644,12 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 		}
 		else
 		{
-			UnlockInterfaceEventIds_.Add(_1.UnlockInterfaceEventIds_);
+			UnlockInterfaceEventIds_.Add(p1.UnlockInterfaceEventIds_);
 		}
 		if (ReviveCharacterCost_ == CommonFields.DefaultCurrencyCosts)
 		{
 			ReviveCharacterCost_ = CommonFields.TempCurrencyCosts;
-			ReviveCharacterCost_.Add(_1.ReviveCharacterCost_);
+			ReviveCharacterCost_.Add(p1.ReviveCharacterCost_);
 			if (ReviveCharacterCost_.Count != 0)
 			{
 				CommonFields.TempCurrencyCosts = new RepeatedField<CurrencyCost>();
@@ -661,16 +661,16 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 		}
 		else
 		{
-			ReviveCharacterCost_.Add(_1.ReviveCharacterCost_);
+			ReviveCharacterCost_.Add(p1.ReviveCharacterCost_);
 		}
-		if (_1.DailyChallengeCout != 0)
+		if (p1.DailyChallengeCout != 0)
 		{
-			DailyChallengeCout = _1.DailyChallengeCout;
+			DailyChallengeCout = p1.DailyChallengeCout;
 		}
 		if (FreeCurrency_ == CommonFields.DefaultClimbTowerInitCurrencys)
 		{
 			FreeCurrency_ = CommonFields.TempClimbTowerInitCurrencys;
-			FreeCurrency_.Add(_1.FreeCurrency_);
+			FreeCurrency_.Add(p1.FreeCurrency_);
 			if (FreeCurrency_.Count != 0)
 			{
 				CommonFields.TempClimbTowerInitCurrencys = new RepeatedField<ClimbTowerInitCurrency>();
@@ -682,12 +682,12 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 		}
 		else
 		{
-			FreeCurrency_.Add(_1.FreeCurrency_);
+			FreeCurrency_.Add(p1.FreeCurrency_);
 		}
 		if (Limitators_ == CommonFields.DefaultInts)
 		{
 			Limitators_ = CommonFields.TempInts;
-			Limitators_.Add(_1.Limitators_);
+			Limitators_.Add(p1.Limitators_);
 			if (Limitators_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -699,12 +699,12 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 		}
 		else
 		{
-			Limitators_.Add(_1.Limitators_);
+			Limitators_.Add(p1.Limitators_);
 		}
 		if (ActorUnlockCondition_ == CommonFields.DefaultClimbTowerActorUnlockConditions)
 		{
 			ActorUnlockCondition_ = CommonFields.TempClimbTowerActorUnlockConditions;
-			ActorUnlockCondition_.Add(_1.ActorUnlockCondition_);
+			ActorUnlockCondition_.Add(p1.ActorUnlockCondition_);
 			if (ActorUnlockCondition_.Count != 0)
 			{
 				CommonFields.TempClimbTowerActorUnlockConditions = new RepeatedField<ClimbTowerActorUnlockCondition>();
@@ -716,16 +716,16 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 		}
 		else
 		{
-			ActorUnlockCondition_.Add(_1.ActorUnlockCondition_);
+			ActorUnlockCondition_.Add(p1.ActorUnlockCondition_);
 		}
-		if (_1.TreasureCardDropFreeRefreshCount != 0)
+		if (p1.TreasureCardDropFreeRefreshCount != 0)
 		{
-			TreasureCardDropFreeRefreshCount = _1.TreasureCardDropFreeRefreshCount;
+			TreasureCardDropFreeRefreshCount = p1.TreasureCardDropFreeRefreshCount;
 		}
 		if (TreasureCardDropRefreshCost_ == CommonFields.DefaultCurrencyCosts)
 		{
 			TreasureCardDropRefreshCost_ = CommonFields.TempCurrencyCosts;
-			TreasureCardDropRefreshCost_.Add(_1.TreasureCardDropRefreshCost_);
+			TreasureCardDropRefreshCost_.Add(p1.TreasureCardDropRefreshCost_);
 			if (TreasureCardDropRefreshCost_.Count != 0)
 			{
 				CommonFields.TempCurrencyCosts = new RepeatedField<CurrencyCost>();
@@ -737,12 +737,12 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 		}
 		else
 		{
-			TreasureCardDropRefreshCost_.Add(_1.TreasureCardDropRefreshCost_);
+			TreasureCardDropRefreshCost_.Add(p1.TreasureCardDropRefreshCost_);
 		}
 		if (DisplayItems_ == CommonFields.DefaultInts)
 		{
 			DisplayItems_ = CommonFields.TempInts;
-			DisplayItems_.Add(_1.DisplayItems_);
+			DisplayItems_.Add(p1.DisplayItems_);
 			if (DisplayItems_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -754,40 +754,40 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 		}
 		else
 		{
-			DisplayItems_.Add(_1.DisplayItems_);
+			DisplayItems_.Add(p1.DisplayItems_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				PlayType_ = (ClimbTowerPlayType)_1.ReadEnum();
+				PlayType_ = (ClimbTowerPlayType)p1.ReadEnum();
 				break;
 			case 42u:
-				Desc = string.Intern(_1.ReadString());
+				Desc = string.Intern(p1.ReadString());
 				break;
 			case 48u:
 			case 50u:
 				if (StartPoint_ == CommonFields.DefaultInts)
 				{
 					StartPoint_ = CommonFields.TempInts;
-					StartPoint_.AddEntriesFrom(_1, _repeated_StartPoint_codec);
+					StartPoint_.AddEntriesFrom(p1, _repeated_StartPoint_codec);
 					if (StartPoint_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -799,7 +799,7 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 				}
 				else
 				{
-					StartPoint_.AddEntriesFrom(_1, _repeated_StartPoint_codec);
+					StartPoint_.AddEntriesFrom(p1, _repeated_StartPoint_codec);
 				}
 				break;
 			case 56u:
@@ -807,7 +807,7 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 				if (EndPoint_ == CommonFields.DefaultInts)
 				{
 					EndPoint_ = CommonFields.TempInts;
-					EndPoint_.AddEntriesFrom(_1, _repeated_EndPoint_codec);
+					EndPoint_.AddEntriesFrom(p1, _repeated_EndPoint_codec);
 					if (EndPoint_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -819,21 +819,21 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 				}
 				else
 				{
-					EndPoint_.AddEntriesFrom(_1, _repeated_EndPoint_codec);
+					EndPoint_.AddEntriesFrom(p1, _repeated_EndPoint_codec);
 				}
 				break;
 			case 64u:
-				ActorPool = _1.ReadInt32();
+				ActorPool = p1.ReadInt32();
 				break;
 			case 72u:
-				ActorNumber = _1.ReadInt32();
+				ActorNumber = p1.ReadInt32();
 				break;
 			case 80u:
 			case 82u:
 				if (Currencies_ == CommonFields.DefaultInts)
 				{
 					Currencies_ = CommonFields.TempInts;
-					Currencies_.AddEntriesFrom(_1, _repeated_Currencies_codec);
+					Currencies_.AddEntriesFrom(p1, _repeated_Currencies_codec);
 					if (Currencies_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -845,7 +845,7 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 				}
 				else
 				{
-					Currencies_.AddEntriesFrom(_1, _repeated_Currencies_codec);
+					Currencies_.AddEntriesFrom(p1, _repeated_Currencies_codec);
 				}
 				break;
 			case 88u:
@@ -853,7 +853,7 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 				if (UnlockInterfaceEventIds_ == CommonFields.DefaultInts)
 				{
 					UnlockInterfaceEventIds_ = CommonFields.TempInts;
-					UnlockInterfaceEventIds_.AddEntriesFrom(_1, _repeated_UnlockInterfaceEventIds_codec);
+					UnlockInterfaceEventIds_.AddEntriesFrom(p1, _repeated_UnlockInterfaceEventIds_codec);
 					if (UnlockInterfaceEventIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -865,14 +865,14 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 				}
 				else
 				{
-					UnlockInterfaceEventIds_.AddEntriesFrom(_1, _repeated_UnlockInterfaceEventIds_codec);
+					UnlockInterfaceEventIds_.AddEntriesFrom(p1, _repeated_UnlockInterfaceEventIds_codec);
 				}
 				break;
 			case 98u:
 				if (ReviveCharacterCost_ == CommonFields.DefaultCurrencyCosts)
 				{
 					ReviveCharacterCost_ = CommonFields.TempCurrencyCosts;
-					ReviveCharacterCost_.AddEntriesFrom(_1, _repeated_ReviveCharacterCost_codec);
+					ReviveCharacterCost_.AddEntriesFrom(p1, _repeated_ReviveCharacterCost_codec);
 					if (ReviveCharacterCost_.Count != 0)
 					{
 						CommonFields.TempCurrencyCosts = new RepeatedField<CurrencyCost>();
@@ -884,17 +884,17 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 				}
 				else
 				{
-					ReviveCharacterCost_.AddEntriesFrom(_1, _repeated_ReviveCharacterCost_codec);
+					ReviveCharacterCost_.AddEntriesFrom(p1, _repeated_ReviveCharacterCost_codec);
 				}
 				break;
 			case 104u:
-				DailyChallengeCout = _1.ReadInt32();
+				DailyChallengeCout = p1.ReadInt32();
 				break;
 			case 114u:
 				if (FreeCurrency_ == CommonFields.DefaultClimbTowerInitCurrencys)
 				{
 					FreeCurrency_ = CommonFields.TempClimbTowerInitCurrencys;
-					FreeCurrency_.AddEntriesFrom(_1, _repeated_FreeCurrency_codec);
+					FreeCurrency_.AddEntriesFrom(p1, _repeated_FreeCurrency_codec);
 					if (FreeCurrency_.Count != 0)
 					{
 						CommonFields.TempClimbTowerInitCurrencys = new RepeatedField<ClimbTowerInitCurrency>();
@@ -906,7 +906,7 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 				}
 				else
 				{
-					FreeCurrency_.AddEntriesFrom(_1, _repeated_FreeCurrency_codec);
+					FreeCurrency_.AddEntriesFrom(p1, _repeated_FreeCurrency_codec);
 				}
 				break;
 			case 120u:
@@ -914,7 +914,7 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 				if (Limitators_ == CommonFields.DefaultInts)
 				{
 					Limitators_ = CommonFields.TempInts;
-					Limitators_.AddEntriesFrom(_1, _repeated_Limitators_codec);
+					Limitators_.AddEntriesFrom(p1, _repeated_Limitators_codec);
 					if (Limitators_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -926,14 +926,14 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 				}
 				else
 				{
-					Limitators_.AddEntriesFrom(_1, _repeated_Limitators_codec);
+					Limitators_.AddEntriesFrom(p1, _repeated_Limitators_codec);
 				}
 				break;
 			case 130u:
 				if (ActorUnlockCondition_ == CommonFields.DefaultClimbTowerActorUnlockConditions)
 				{
 					ActorUnlockCondition_ = CommonFields.TempClimbTowerActorUnlockConditions;
-					ActorUnlockCondition_.AddEntriesFrom(_1, _repeated_ActorUnlockCondition_codec);
+					ActorUnlockCondition_.AddEntriesFrom(p1, _repeated_ActorUnlockCondition_codec);
 					if (ActorUnlockCondition_.Count != 0)
 					{
 						CommonFields.TempClimbTowerActorUnlockConditions = new RepeatedField<ClimbTowerActorUnlockCondition>();
@@ -945,17 +945,17 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 				}
 				else
 				{
-					ActorUnlockCondition_.AddEntriesFrom(_1, _repeated_ActorUnlockCondition_codec);
+					ActorUnlockCondition_.AddEntriesFrom(p1, _repeated_ActorUnlockCondition_codec);
 				}
 				break;
 			case 136u:
-				TreasureCardDropFreeRefreshCount = _1.ReadInt32();
+				TreasureCardDropFreeRefreshCount = p1.ReadInt32();
 				break;
 			case 146u:
 				if (TreasureCardDropRefreshCost_ == CommonFields.DefaultCurrencyCosts)
 				{
 					TreasureCardDropRefreshCost_ = CommonFields.TempCurrencyCosts;
-					TreasureCardDropRefreshCost_.AddEntriesFrom(_1, _repeated_TreasureCardDropRefreshCost_codec);
+					TreasureCardDropRefreshCost_.AddEntriesFrom(p1, _repeated_TreasureCardDropRefreshCost_codec);
 					if (TreasureCardDropRefreshCost_.Count != 0)
 					{
 						CommonFields.TempCurrencyCosts = new RepeatedField<CurrencyCost>();
@@ -967,7 +967,7 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 				}
 				else
 				{
-					TreasureCardDropRefreshCost_.AddEntriesFrom(_1, _repeated_TreasureCardDropRefreshCost_codec);
+					TreasureCardDropRefreshCost_.AddEntriesFrom(p1, _repeated_TreasureCardDropRefreshCost_codec);
 				}
 				break;
 			case 152u:
@@ -975,7 +975,7 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 				if (DisplayItems_ == CommonFields.DefaultInts)
 				{
 					DisplayItems_ = CommonFields.TempInts;
-					DisplayItems_.AddEntriesFrom(_1, _repeated_DisplayItems_codec);
+					DisplayItems_.AddEntriesFrom(p1, _repeated_DisplayItems_codec);
 					if (DisplayItems_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -987,7 +987,7 @@ public sealed class ConfigDataClimbTowerGameInfo : IMessage<ConfigDataClimbTower
 				}
 				else
 				{
-					DisplayItems_.AddEntriesFrom(_1, _repeated_DisplayItems_codec);
+					DisplayItems_.AddEntriesFrom(p1, _repeated_DisplayItems_codec);
 				}
 				break;
 			}

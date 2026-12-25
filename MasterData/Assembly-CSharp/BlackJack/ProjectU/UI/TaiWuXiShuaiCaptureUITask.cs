@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
+public sealed class TaiWuXiShuaiCaptureUITask(string p1) : UITask(p1)
 {
 	private enum CaptureState
 	{
@@ -105,45 +105,45 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(int _1, int _1, int _1, UIIntent _1)
+	public static void StartUITask(int p1, int p2, int p3, UIIntent p4)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(TaiWuXiShuaiCaptureUITask).Name);
-		uIIntentReturnable.SetParam("EntryId", _1);
-		uIIntentReturnable.SetParam("MapId", _1);
-		uIIntentReturnable.SetParam("CatchNodeId", _1);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, null, true);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p4, typeof(TaiWuXiShuaiCaptureUITask).Name);
+		uIIntentReturnable.SetParam("EntryId", p1);
+		uIIntentReturnable.SetParam("MapId", p2);
+		uIIntentReturnable.SetParam("CatchNodeId", p3);
+		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, null, p3: true);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		if (!(_1 is UIIntentCustom uIIntentCustom))
+		if (!(p1 is UIIntentCustom uIIntentCustom))
 		{
-			_1?.Invoke(obj: false);
+			p2?.Invoke(obj: false);
 			return;
 		}
 		m_entryId = uIIntentCustom.GetStructParam<int>("EntryId");
 		m_mapId = uIIntentCustom.GetStructParam<int>("MapId");
 		m_catchNodeId = uIIntentCustom.GetStructParam<int>("CatchNodeId");
-		TaiWuXiShuaiCaptureSessionInfo taiWuXiShuaiCaptureSessionInfo = GameStaticVar.gamePlayer._0024bfe(m_entryId);
+		TaiWuXiShuaiCaptureSessionInfo taiWuXiShuaiCaptureSessionInfo = GameStaticVar.gamePlayer._0024Jge(m_entryId);
 		if (taiWuXiShuaiCaptureSessionInfo != null && taiWuXiShuaiCaptureSessionInfo.State == TaiWuXiShuaiCaptureSessionState.Running)
 		{
-			new TaiWuXiShuaiCaptureLeaveNetTask(m_entryId, taiWuXiShuaiCaptureSessionInfo.SessionId).Send(delegate
+			new TaiWuXiShuaiCaptureLeaveNetTask(m_entryId, taiWuXiShuaiCaptureSessionInfo.SessionId).Send((TaiWuXiShuaiCaptureLeaveNetTask taiWuXiShuaiCaptureLeaveNetTask) =>
 			{
-				SendStartNetTask(_1);
+				SendStartNetTask(p2);
 			});
 		}
 		else
 		{
-			SendStartNetTask(_1);
+			SendStartNetTask(p2);
 		}
 	}
 
-	private void SendStartNetTask(Action<bool> _1)
+	private void SendStartNetTask(Action<bool> p1)
 	{
 		RefreshSession();
 		if (m_session != null)
 		{
-			_1?.Invoke(obj: true);
+			p1?.Invoke(obj: true);
 			return;
 		}
 		m_state = CaptureState.Starting;
@@ -151,12 +151,12 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 		{
 			if (taiWuXiShuaiCaptureStartNetTask.Result != 0)
 			{
-				_1?.Invoke(obj: false);
+				p1?.Invoke(obj: false);
 			}
 			else
 			{
 				RefreshSession();
-				_1?.Invoke(m_session != null);
+				p1?.Invoke(m_session != null);
 			}
 		});
 	}
@@ -188,7 +188,7 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 			m_catchNodeId = uIIntentCustom.GetStructParam<int>("CatchNodeId");
 			m_entryConfig = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(m_entryId);
 			m_nodeConfig = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCatchNodeInfo(m_catchNodeId);
-			m_entryInfo = GameStaticVar.gamePlayer._0024afe(m_entryId);
+			m_entryInfo = GameStaticVar.gamePlayer._0024Ige(m_entryId);
 		}
 	}
 
@@ -253,7 +253,7 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 			if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 			{
 				HandleUIAudio();
-				PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+				PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 			}
 		}
 	}
@@ -268,18 +268,18 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 			float num = m_session.EndTime - captureUnixTime;
 			float num2 = Math.Max(1, m_session.EndTime - m_session.StartTime);
 			float num3 = Mathf.Clamp(captureUnixTime - m_session.StartTime, 0f, num2);
-			float num4 = Mathf.Clamp01(num3 / num2);
-			m_mainCtrl.Tick(num, num3, num4);
+			float p = Mathf.Clamp01(num3 / num2);
+			m_mainCtrl.Tick(num, num3, p);
 			if (num <= 0f && !m_leaveRequested)
 			{
-				LeaveCapture(_1: true);
+				LeaveCapture(p1: true);
 			}
 		}
 	}
 
 	private long GetCaptureUnixTime()
 	{
-		long num = GameStaticVar.gamePlayer._0024cCD();
+		long num = GameStaticVar.gamePlayer._0024eDD();
 		if (m_captureTimeSessionId != m_session.SessionId || m_captureTimeBaseUtcTime == default(DateTime))
 		{
 			m_captureTimeSessionId = m_session.SessionId;
@@ -309,22 +309,22 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 		base.ClearAllContextAndRes();
 	}
 
-	private void OnToolClick(int _1)
+	private void OnToolClick(int p1)
 	{
 		if (m_state != CaptureState.Running || m_session == null)
 		{
 			return;
 		}
 		int value = 0;
-		m_entryInfo?.ToolInfos?.TryGetValue(_1, out value);
+		m_entryInfo?.ToolInfos?.TryGetValue(p1, out value);
 		if (value <= 0)
 		{
 			TipWindowUITask.ShowTipWindow(16182, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		m_state = CaptureState.ToolPending;
-		m_mainCtrl.SetInputEnabled(_1: false);
-		new TaiWuXiShuaiCaptureToolUseNetTask(m_entryId, m_session.SessionId, _1).Send(delegate
+		m_mainCtrl.SetInputEnabled(p1: false);
+		new TaiWuXiShuaiCaptureToolUseNetTask(m_entryId, m_session.SessionId, p1).Send((TaiWuXiShuaiCaptureToolUseNetTask taiWuXiShuaiCaptureToolUseNetTask) =>
 		{
 			if (!(m_mainCtrl == null))
 			{
@@ -338,21 +338,21 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 				{
 					m_state = CaptureState.Running;
 					m_mainCtrl.RefreshCaptureSession(m_session);
-					m_mainCtrl.SetInputEnabled(_1: true);
+					m_mainCtrl.SetInputEnabled(p1: true);
 				}
 			}
 		});
 	}
 
-	private void OnGridClick(int _1)
+	private void OnGridClick(int p1)
 	{
-		if (m_state != CaptureState.Running || m_session == null || m_session.GridInfos == null || !m_session.GridInfos.Exists((TaiWuXiShuaiCaptureGridInfo taiWuXiShuaiCaptureGridInfo) => taiWuXiShuaiCaptureGridInfo.GridIndex == _1))
+		if (m_state != CaptureState.Running || m_session == null || m_session.GridInfos == null || !m_session.GridInfos.Exists((TaiWuXiShuaiCaptureGridInfo taiWuXiShuaiCaptureGridInfo) => taiWuXiShuaiCaptureGridInfo.GridIndex == p1))
 		{
 			return;
 		}
 		m_state = CaptureState.CommitPending;
-		m_mainCtrl.SetInputEnabled(_1: false);
-		new TaiWuXiShuaiCaptureCommitNetTask(m_entryId, m_session.SessionId, _1).Send((TaiWuXiShuaiCaptureCommitNetTask taiWuXiShuaiCaptureCommitNetTask) =>
+		m_mainCtrl.SetInputEnabled(p1: false);
+		new TaiWuXiShuaiCaptureCommitNetTask(m_entryId, m_session.SessionId, p1).Send((TaiWuXiShuaiCaptureCommitNetTask taiWuXiShuaiCaptureCommitNetTask) =>
 		{
 			if (!(m_mainCtrl == null))
 			{
@@ -375,7 +375,7 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 					{
 						m_state = CaptureState.Running;
 						m_mainCtrl.RefreshCaptureSession(m_session);
-						m_mainCtrl.SetInputEnabled(_1: true);
+						m_mainCtrl.SetInputEnabled(p1: true);
 					}
 				}
 			}
@@ -396,7 +396,7 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 		long captureUnixTime = GetCaptureUnixTime();
 		if (m_session.EndTime <= captureUnixTime)
 		{
-			LeaveCapture(_1: true);
+			LeaveCapture(p1: true);
 		}
 		else if (m_exitMessageBoxId == 0)
 		{
@@ -409,7 +409,7 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 		m_exitMessageBoxId = 0;
 		if (m_state == CaptureState.Running && m_session != null)
 		{
-			LeaveCapture(_1: false);
+			LeaveCapture(p1: false);
 		}
 	}
 
@@ -418,25 +418,25 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 		m_exitMessageBoxId = 0;
 	}
 
-	private void LeaveCapture(bool _1)
+	private void LeaveCapture(bool p1)
 	{
 		if (m_session == null || m_leaveRequested)
 		{
 			return;
 		}
 		m_leaveRequested = true;
-		m_state = (_1 ? CaptureState.OverTime : CaptureState.Leaving);
+		m_state = (p1 ? CaptureState.OverTime : CaptureState.Leaving);
 		m_mainCtrl.StopAllSingPerformance();
-		m_mainCtrl.SetInputEnabled(_1: false);
+		m_mainCtrl.SetInputEnabled(p1: false);
 		long sessionId = m_session.SessionId;
-		if (_1)
+		if (p1)
 		{
 			m_session = null;
 			ShowOverTime();
 		}
 		new TaiWuXiShuaiCaptureLeaveNetTask(m_entryId, sessionId).Send((TaiWuXiShuaiCaptureLeaveNetTask taiWuXiShuaiCaptureLeaveNetTask) =>
 		{
-			if (_1)
+			if (p1)
 			{
 				m_leaveRequested = false;
 			}
@@ -450,7 +450,7 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 				else
 				{
 					m_state = CaptureState.Running;
-					m_mainCtrl.SetInputEnabled(_1: true);
+					m_mainCtrl.SetInputEnabled(p1: true);
 				}
 			}
 		});
@@ -468,8 +468,8 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 		{
 			SceneManager.Instance.PushLayer(m_layerArray[1]);
 		}
-		m_overTimeCtrl.SetInputEnabled(_1: true);
-		PlayUIProcess(m_overTimeCtrl.CreateUIProcess(_1: true));
+		m_overTimeCtrl.SetInputEnabled(p1: true);
+		PlayUIProcess(m_overTimeCtrl.CreateUIProcess(p1: true));
 	}
 
 	private void OnOverTimeClose()
@@ -477,8 +477,8 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 		if (m_state == CaptureState.OverTime)
 		{
 			m_state = CaptureState.Leaving;
-			m_overTimeCtrl.SetInputEnabled(_1: false);
-			PlayUIProcess(m_overTimeCtrl.CreateUIProcess(_1: false), _1: true, delegate
+			m_overTimeCtrl.SetInputEnabled(p1: false);
+			PlayUIProcess(m_overTimeCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 			{
 				CompleteReturnToPrevious();
 			});
@@ -497,7 +497,7 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 	private void ReturnToPrevious()
 	{
 		m_mainCtrl.StopAllSingPerformance();
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			CompleteReturnToPrevious();
 		});
@@ -505,37 +505,37 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 
 	private void CompleteReturnToPrevious()
 	{
-		ReturnPrevUITask((bool flag) =>
+		ReturnPrevUITask((bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				Pause();
 			}
 		});
 	}
 
-	private static void OnShowDetail(TaiWuXiShuaiCricketInfo _1, GameObject _1)
+	private static void OnShowDetail(TaiWuXiShuaiCricketInfo p1, GameObject p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			TaiWuXiShuaiDescUITask.StartUITask(_1, _1);
+			TaiWuXiShuaiDescUITask.StartUITask(p1, p2);
 		}
 	}
 
-	private void ShowCaptureSuccessEffect(TaiWuXiShuaiCaptureCommitResult _1)
+	private void ShowCaptureSuccessEffect(TaiWuXiShuaiCaptureCommitResult p1)
 	{
-		if (_1?.CricketInfo != null)
+		if (p1?.CricketInfo != null)
 		{
-			TaiWuXiShuaiIdentifyEffectUITask.StartUITask(_1.CricketInfo, CompleteReturnToPrevious, _1.CatchPointId, delegate
+			TaiWuXiShuaiIdentifyEffectUITask.StartUITask(p1.CricketInfo, CompleteReturnToPrevious, p1.CatchPointId, (bool flag) =>
 			{
-				m_mainCtrl.SetActiveSafely(_1: false);
+				m_mainCtrl.SetActiveSafely(p2: false);
 			});
 		}
 	}
 
 	private void RefreshSession()
 	{
-		m_session = GameStaticVar.gamePlayer._0024bfe(m_entryId);
+		m_session = GameStaticVar.gamePlayer._0024Jge(m_entryId);
 		if (m_session != null && (m_session.MapId != m_mapId || m_session.CatchNodeId != m_catchNodeId || m_session.State != TaiWuXiShuaiCaptureSessionState.Running))
 		{
 			m_session = null;
@@ -546,8 +546,8 @@ public sealed class TaiWuXiShuaiCaptureUITask(string _1) : UITask(_1)
 	{
 		if (m_session != null && m_singSessionId != m_session.SessionId)
 		{
-			ConfigDataTaiWuXiShuaiCaptureSingInfo configDataTaiWuXiShuaiCaptureSingInfo = ((m_entryConfig == null) ? null : ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCaptureSingInfo(m_entryConfig.CaptureSingConfigId));
-			m_singRuntime = new TaiWuXiShuaiCaptureSingRuntime(m_session, configDataTaiWuXiShuaiCaptureSingInfo);
+			ConfigDataTaiWuXiShuaiCaptureSingInfo p = ((m_entryConfig == null) ? null : ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCaptureSingInfo(m_entryConfig.CaptureSingConfigId));
+			m_singRuntime = new TaiWuXiShuaiCaptureSingRuntime(m_session, p);
 			m_singSessionId = m_session.SessionId;
 		}
 	}

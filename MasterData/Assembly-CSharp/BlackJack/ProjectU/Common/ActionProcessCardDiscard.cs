@@ -10,8 +10,8 @@ public class ActionProcessCardDiscard : ActionProcess
 
 	public ControllerId m_controllerId;
 
-	public ActionProcessCardDiscard(int _1)
-		: base(_1)
+	public ActionProcessCardDiscard(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_CardDiscard;
 	}

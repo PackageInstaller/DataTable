@@ -28,43 +28,43 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 
 	public const int SkillFormTypeTransformByAdditionalSkillSelectRangeFieldNumber = 5;
 
-	private static readonly FieldCodec<SkillFormType> _repeated_SkillFormTypeTransformByAdditionalSkillSelectRange_codec = FieldCodec.ForEnum(42u, (SkillFormType result) => (int)result, (int result) => (SkillFormType)result);
+	private static readonly FieldCodec<SkillFormType> _repeated_SkillFormTypeTransformByAdditionalSkillSelectRange_codec = FieldCodec.ForEnum(42u, (SkillFormType p1) => (int)p1, (int p1) => (SkillFormType)p1);
 
 	private RepeatedField<SkillFormType> SkillFormTypeTransformByAdditionalSkillSelectRange_ = CommonFields.DefaultSkillFormTypes;
 
 	public const int SkillFormTypeTransformByAdditionalSkillEffectRangeFieldNumber = 6;
 
-	private static readonly FieldCodec<SkillFormType> _repeated_SkillFormTypeTransformByAdditionalSkillEffectRange_codec = FieldCodec.ForEnum(50u, (SkillFormType result) => (int)result, (int result) => (SkillFormType)result);
+	private static readonly FieldCodec<SkillFormType> _repeated_SkillFormTypeTransformByAdditionalSkillEffectRange_codec = FieldCodec.ForEnum(50u, (SkillFormType p1) => (int)p1, (int p1) => (SkillFormType)p1);
 
 	private RepeatedField<SkillFormType> SkillFormTypeTransformByAdditionalSkillEffectRange_ = CommonFields.DefaultSkillFormTypes;
 
 	public const int SkillFormTypeTransformByAdditionalCommonSkillSelectRangeFieldNumber = 7;
 
-	private static readonly FieldCodec<SkillFormType> _repeated_SkillFormTypeTransformByAdditionalCommonSkillSelectRange_codec = FieldCodec.ForEnum(58u, (SkillFormType result) => (int)result, (int result) => (SkillFormType)result);
+	private static readonly FieldCodec<SkillFormType> _repeated_SkillFormTypeTransformByAdditionalCommonSkillSelectRange_codec = FieldCodec.ForEnum(58u, (SkillFormType p1) => (int)p1, (int p1) => (SkillFormType)p1);
 
 	private RepeatedField<SkillFormType> SkillFormTypeTransformByAdditionalCommonSkillSelectRange_ = CommonFields.DefaultSkillFormTypes;
 
 	public const int SkillFormTypeTransformByLessSkillSelectRangeFieldNumber = 8;
 
-	private static readonly FieldCodec<SkillFormType> _repeated_SkillFormTypeTransformByLessSkillSelectRange_codec = FieldCodec.ForEnum(66u, (SkillFormType result) => (int)result, (int result) => (SkillFormType)result);
+	private static readonly FieldCodec<SkillFormType> _repeated_SkillFormTypeTransformByLessSkillSelectRange_codec = FieldCodec.ForEnum(66u, (SkillFormType p1) => (int)p1, (int p1) => (SkillFormType)p1);
 
 	private RepeatedField<SkillFormType> SkillFormTypeTransformByLessSkillSelectRange_ = CommonFields.DefaultSkillFormTypes;
 
 	public const int SkillFormTypeTransformByLessSkillEffectRangeFieldNumber = 9;
 
-	private static readonly FieldCodec<SkillFormType> _repeated_SkillFormTypeTransformByLessSkillEffectRange_codec = FieldCodec.ForEnum(74u, (SkillFormType result) => (int)result, (int result) => (SkillFormType)result);
+	private static readonly FieldCodec<SkillFormType> _repeated_SkillFormTypeTransformByLessSkillEffectRange_codec = FieldCodec.ForEnum(74u, (SkillFormType p1) => (int)p1, (int p1) => (SkillFormType)p1);
 
 	private RepeatedField<SkillFormType> SkillFormTypeTransformByLessSkillEffectRange_ = CommonFields.DefaultSkillFormTypes;
 
 	public const int SkillFormTypeTransformByLessCommonSkillSelectRangeFieldNumber = 10;
 
-	private static readonly FieldCodec<SkillFormType> _repeated_SkillFormTypeTransformByLessCommonSkillSelectRange_codec = FieldCodec.ForEnum(82u, (SkillFormType result) => (int)result, (int result) => (SkillFormType)result);
+	private static readonly FieldCodec<SkillFormType> _repeated_SkillFormTypeTransformByLessCommonSkillSelectRange_codec = FieldCodec.ForEnum(82u, (SkillFormType p1) => (int)p1, (int p1) => (SkillFormType)p1);
 
 	private RepeatedField<SkillFormType> SkillFormTypeTransformByLessCommonSkillSelectRange_ = CommonFields.DefaultSkillFormTypes;
 
 	public const int SkillFormTypeTransformByFixedSelectRangeFieldNumber = 11;
 
-	private static readonly FieldCodec<SkillFormType> _repeated_SkillFormTypeTransformByFixedSelectRange_codec = FieldCodec.ForEnum(90u, (SkillFormType result) => (int)result, (int result) => (SkillFormType)result);
+	private static readonly FieldCodec<SkillFormType> _repeated_SkillFormTypeTransformByFixedSelectRange_codec = FieldCodec.ForEnum(90u, (SkillFormType p1) => (int)p1, (int p1) => (SkillFormType)p1);
 
 	private RepeatedField<SkillFormType> SkillFormTypeTransformByFixedSelectRange_ = CommonFields.DefaultSkillFormTypes;
 
@@ -174,7 +174,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 	}
 
-	public string CommonSkillSelectRange => ConfigDataUtils._0024MGb(CommonSkillSelectRangeStrKey);
+	public string CommonSkillSelectRange => ConfigDataUtils._0024Shb(CommonSkillSelectRangeStrKey);
 
 	[DebuggerNonUserCode]
 	public string AttackTypeNameStrKey
@@ -189,7 +189,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 	}
 
-	public string AttackTypeName => ConfigDataUtils._0024MGb(AttackTypeNameStrKey);
+	public string AttackTypeName => ConfigDataUtils._0024Shb(AttackTypeNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string SkillSelectRangeStrKey
@@ -204,7 +204,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 	}
 
-	public string SkillSelectRange => ConfigDataUtils._0024MGb(SkillSelectRangeStrKey);
+	public string SkillSelectRange => ConfigDataUtils._0024Shb(SkillSelectRangeStrKey);
 
 	[DebuggerNonUserCode]
 	public string SkillEffectRangeStrKey
@@ -219,7 +219,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 	}
 
-	public string SkillEffectRange => ConfigDataUtils._0024MGb(SkillEffectRangeStrKey);
+	public string SkillEffectRange => ConfigDataUtils._0024Shb(SkillEffectRangeStrKey);
 
 	[DebuggerNonUserCode]
 	public string BossSkillSelectRangeStrKey
@@ -234,7 +234,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 	}
 
-	public string BossSkillSelectRange => ConfigDataUtils._0024MGb(BossSkillSelectRangeStrKey);
+	public string BossSkillSelectRange => ConfigDataUtils._0024Shb(BossSkillSelectRangeStrKey);
 
 	[DebuggerNonUserCode]
 	public string BossSkillEffectRangeStrKey
@@ -249,7 +249,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 	}
 
-	public string BossSkillEffectRange => ConfigDataUtils._0024MGb(BossSkillEffectRangeStrKey);
+	public string BossSkillEffectRange => ConfigDataUtils._0024Shb(BossSkillEffectRangeStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSkillRangeInfo()
@@ -257,26 +257,26 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSkillRangeInfo(ConfigDataSkillRangeInfo _1)
+	public ConfigDataSkillRangeInfo(ConfigDataSkillRangeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SrcSkillFromType_ = _1.SrcSkillFromType_;
-		MaxSelectRange_ = _1.MaxSelectRange_;
-		SkillFormTypeTransformByAdditionalSkillSelectRange_ = _1.SkillFormTypeTransformByAdditionalSkillSelectRange_.Clone();
-		SkillFormTypeTransformByAdditionalSkillEffectRange_ = _1.SkillFormTypeTransformByAdditionalSkillEffectRange_.Clone();
-		SkillFormTypeTransformByAdditionalCommonSkillSelectRange_ = _1.SkillFormTypeTransformByAdditionalCommonSkillSelectRange_.Clone();
-		SkillFormTypeTransformByLessSkillSelectRange_ = _1.SkillFormTypeTransformByLessSkillSelectRange_.Clone();
-		SkillFormTypeTransformByLessSkillEffectRange_ = _1.SkillFormTypeTransformByLessSkillEffectRange_.Clone();
-		SkillFormTypeTransformByLessCommonSkillSelectRange_ = _1.SkillFormTypeTransformByLessCommonSkillSelectRange_.Clone();
-		SkillFormTypeTransformByFixedSelectRange_ = _1.SkillFormTypeTransformByFixedSelectRange_.Clone();
-		CommonSkillSelectRangeStrKey_ = _1.CommonSkillSelectRangeStrKey_;
-		AttackTypeNameStrKey_ = _1.AttackTypeNameStrKey_;
-		SkillSelectRangeStrKey_ = _1.SkillSelectRangeStrKey_;
-		SkillEffectRangeStrKey_ = _1.SkillEffectRangeStrKey_;
-		BossSkillSelectRangeStrKey_ = _1.BossSkillSelectRangeStrKey_;
-		BossSkillEffectRangeStrKey_ = _1.BossSkillEffectRangeStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SrcSkillFromType_ = p1.SrcSkillFromType_;
+		MaxSelectRange_ = p1.MaxSelectRange_;
+		SkillFormTypeTransformByAdditionalSkillSelectRange_ = p1.SkillFormTypeTransformByAdditionalSkillSelectRange_.Clone();
+		SkillFormTypeTransformByAdditionalSkillEffectRange_ = p1.SkillFormTypeTransformByAdditionalSkillEffectRange_.Clone();
+		SkillFormTypeTransformByAdditionalCommonSkillSelectRange_ = p1.SkillFormTypeTransformByAdditionalCommonSkillSelectRange_.Clone();
+		SkillFormTypeTransformByLessSkillSelectRange_ = p1.SkillFormTypeTransformByLessSkillSelectRange_.Clone();
+		SkillFormTypeTransformByLessSkillEffectRange_ = p1.SkillFormTypeTransformByLessSkillEffectRange_.Clone();
+		SkillFormTypeTransformByLessCommonSkillSelectRange_ = p1.SkillFormTypeTransformByLessCommonSkillSelectRange_.Clone();
+		SkillFormTypeTransformByFixedSelectRange_ = p1.SkillFormTypeTransformByFixedSelectRange_.Clone();
+		CommonSkillSelectRangeStrKey_ = p1.CommonSkillSelectRangeStrKey_;
+		AttackTypeNameStrKey_ = p1.AttackTypeNameStrKey_;
+		SkillSelectRangeStrKey_ = p1.SkillSelectRangeStrKey_;
+		SkillEffectRangeStrKey_ = p1.SkillEffectRangeStrKey_;
+		BossSkillSelectRangeStrKey_ = p1.BossSkillSelectRangeStrKey_;
+		BossSkillEffectRangeStrKey_ = p1.BossSkillEffectRangeStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -286,87 +286,87 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSkillRangeInfo);
+		return Equals(p1 as ConfigDataSkillRangeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSkillRangeInfo _1)
+	public bool Equals(ConfigDataSkillRangeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SrcSkillFromType != _1.SrcSkillFromType)
+		if (SrcSkillFromType != p1.SrcSkillFromType)
 		{
 			return false;
 		}
-		if (MaxSelectRange != _1.MaxSelectRange)
+		if (MaxSelectRange != p1.MaxSelectRange)
 		{
 			return false;
 		}
-		if (!SkillFormTypeTransformByAdditionalSkillSelectRange_.Equals(_1.SkillFormTypeTransformByAdditionalSkillSelectRange_))
+		if (!SkillFormTypeTransformByAdditionalSkillSelectRange_.Equals(p1.SkillFormTypeTransformByAdditionalSkillSelectRange_))
 		{
 			return false;
 		}
-		if (!SkillFormTypeTransformByAdditionalSkillEffectRange_.Equals(_1.SkillFormTypeTransformByAdditionalSkillEffectRange_))
+		if (!SkillFormTypeTransformByAdditionalSkillEffectRange_.Equals(p1.SkillFormTypeTransformByAdditionalSkillEffectRange_))
 		{
 			return false;
 		}
-		if (!SkillFormTypeTransformByAdditionalCommonSkillSelectRange_.Equals(_1.SkillFormTypeTransformByAdditionalCommonSkillSelectRange_))
+		if (!SkillFormTypeTransformByAdditionalCommonSkillSelectRange_.Equals(p1.SkillFormTypeTransformByAdditionalCommonSkillSelectRange_))
 		{
 			return false;
 		}
-		if (!SkillFormTypeTransformByLessSkillSelectRange_.Equals(_1.SkillFormTypeTransformByLessSkillSelectRange_))
+		if (!SkillFormTypeTransformByLessSkillSelectRange_.Equals(p1.SkillFormTypeTransformByLessSkillSelectRange_))
 		{
 			return false;
 		}
-		if (!SkillFormTypeTransformByLessSkillEffectRange_.Equals(_1.SkillFormTypeTransformByLessSkillEffectRange_))
+		if (!SkillFormTypeTransformByLessSkillEffectRange_.Equals(p1.SkillFormTypeTransformByLessSkillEffectRange_))
 		{
 			return false;
 		}
-		if (!SkillFormTypeTransformByLessCommonSkillSelectRange_.Equals(_1.SkillFormTypeTransformByLessCommonSkillSelectRange_))
+		if (!SkillFormTypeTransformByLessCommonSkillSelectRange_.Equals(p1.SkillFormTypeTransformByLessCommonSkillSelectRange_))
 		{
 			return false;
 		}
-		if (!SkillFormTypeTransformByFixedSelectRange_.Equals(_1.SkillFormTypeTransformByFixedSelectRange_))
+		if (!SkillFormTypeTransformByFixedSelectRange_.Equals(p1.SkillFormTypeTransformByFixedSelectRange_))
 		{
 			return false;
 		}
-		if (CommonSkillSelectRangeStrKey != _1.CommonSkillSelectRangeStrKey)
+		if (CommonSkillSelectRangeStrKey != p1.CommonSkillSelectRangeStrKey)
 		{
 			return false;
 		}
-		if (AttackTypeNameStrKey != _1.AttackTypeNameStrKey)
+		if (AttackTypeNameStrKey != p1.AttackTypeNameStrKey)
 		{
 			return false;
 		}
-		if (SkillSelectRangeStrKey != _1.SkillSelectRangeStrKey)
+		if (SkillSelectRangeStrKey != p1.SkillSelectRangeStrKey)
 		{
 			return false;
 		}
-		if (SkillEffectRangeStrKey != _1.SkillEffectRangeStrKey)
+		if (SkillEffectRangeStrKey != p1.SkillEffectRangeStrKey)
 		{
 			return false;
 		}
-		if (BossSkillSelectRangeStrKey != _1.BossSkillSelectRangeStrKey)
+		if (BossSkillSelectRangeStrKey != p1.BossSkillSelectRangeStrKey)
 		{
 			return false;
 		}
-		if (BossSkillEffectRangeStrKey != _1.BossSkillEffectRangeStrKey)
+		if (BossSkillEffectRangeStrKey != p1.BossSkillEffectRangeStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -430,63 +430,63 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SrcSkillFromType != SkillFormType.SkillFormType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)SrcSkillFromType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)SrcSkillFromType);
 		}
 		if (MaxSelectRange != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MaxSelectRange);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MaxSelectRange);
 		}
-		SkillFormTypeTransformByAdditionalSkillSelectRange_.WriteTo(_1, _repeated_SkillFormTypeTransformByAdditionalSkillSelectRange_codec);
-		SkillFormTypeTransformByAdditionalSkillEffectRange_.WriteTo(_1, _repeated_SkillFormTypeTransformByAdditionalSkillEffectRange_codec);
-		SkillFormTypeTransformByAdditionalCommonSkillSelectRange_.WriteTo(_1, _repeated_SkillFormTypeTransformByAdditionalCommonSkillSelectRange_codec);
-		SkillFormTypeTransformByLessSkillSelectRange_.WriteTo(_1, _repeated_SkillFormTypeTransformByLessSkillSelectRange_codec);
-		SkillFormTypeTransformByLessSkillEffectRange_.WriteTo(_1, _repeated_SkillFormTypeTransformByLessSkillEffectRange_codec);
-		SkillFormTypeTransformByLessCommonSkillSelectRange_.WriteTo(_1, _repeated_SkillFormTypeTransformByLessCommonSkillSelectRange_codec);
-		SkillFormTypeTransformByFixedSelectRange_.WriteTo(_1, _repeated_SkillFormTypeTransformByFixedSelectRange_codec);
+		SkillFormTypeTransformByAdditionalSkillSelectRange_.WriteTo(p1, _repeated_SkillFormTypeTransformByAdditionalSkillSelectRange_codec);
+		SkillFormTypeTransformByAdditionalSkillEffectRange_.WriteTo(p1, _repeated_SkillFormTypeTransformByAdditionalSkillEffectRange_codec);
+		SkillFormTypeTransformByAdditionalCommonSkillSelectRange_.WriteTo(p1, _repeated_SkillFormTypeTransformByAdditionalCommonSkillSelectRange_codec);
+		SkillFormTypeTransformByLessSkillSelectRange_.WriteTo(p1, _repeated_SkillFormTypeTransformByLessSkillSelectRange_codec);
+		SkillFormTypeTransformByLessSkillEffectRange_.WriteTo(p1, _repeated_SkillFormTypeTransformByLessSkillEffectRange_codec);
+		SkillFormTypeTransformByLessCommonSkillSelectRange_.WriteTo(p1, _repeated_SkillFormTypeTransformByLessCommonSkillSelectRange_codec);
+		SkillFormTypeTransformByFixedSelectRange_.WriteTo(p1, _repeated_SkillFormTypeTransformByFixedSelectRange_codec);
 		if (CommonSkillSelectRangeStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(CommonSkillSelectRangeStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(CommonSkillSelectRangeStrKey);
 		}
 		if (AttackTypeNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(AttackTypeNameStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(AttackTypeNameStrKey);
 		}
 		if (SkillSelectRangeStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(SkillSelectRangeStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(SkillSelectRangeStrKey);
 		}
 		if (SkillEffectRangeStrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(SkillEffectRangeStrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(SkillEffectRangeStrKey);
 		}
 		if (BossSkillSelectRangeStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(BossSkillSelectRangeStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(BossSkillSelectRangeStrKey);
 		}
 		if (BossSkillEffectRangeStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(BossSkillEffectRangeStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(BossSkillEffectRangeStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -545,28 +545,28 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSkillRangeInfo _1)
+	public void MergeFrom(ConfigDataSkillRangeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SrcSkillFromType != SkillFormType.SkillFormType_None)
+		if (p1.SrcSkillFromType != SkillFormType.SkillFormType_None)
 		{
-			SrcSkillFromType = _1.SrcSkillFromType;
+			SrcSkillFromType = p1.SrcSkillFromType;
 		}
-		if (_1.MaxSelectRange != 0)
+		if (p1.MaxSelectRange != 0)
 		{
-			MaxSelectRange = _1.MaxSelectRange;
+			MaxSelectRange = p1.MaxSelectRange;
 		}
 		if (SkillFormTypeTransformByAdditionalSkillSelectRange_ == CommonFields.DefaultSkillFormTypes)
 		{
 			SkillFormTypeTransformByAdditionalSkillSelectRange_ = CommonFields.TempSkillFormTypes;
-			SkillFormTypeTransformByAdditionalSkillSelectRange_.Add(_1.SkillFormTypeTransformByAdditionalSkillSelectRange_);
+			SkillFormTypeTransformByAdditionalSkillSelectRange_.Add(p1.SkillFormTypeTransformByAdditionalSkillSelectRange_);
 			if (SkillFormTypeTransformByAdditionalSkillSelectRange_.Count != 0)
 			{
 				CommonFields.TempSkillFormTypes = new RepeatedField<SkillFormType>();
@@ -578,12 +578,12 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 		else
 		{
-			SkillFormTypeTransformByAdditionalSkillSelectRange_.Add(_1.SkillFormTypeTransformByAdditionalSkillSelectRange_);
+			SkillFormTypeTransformByAdditionalSkillSelectRange_.Add(p1.SkillFormTypeTransformByAdditionalSkillSelectRange_);
 		}
 		if (SkillFormTypeTransformByAdditionalSkillEffectRange_ == CommonFields.DefaultSkillFormTypes)
 		{
 			SkillFormTypeTransformByAdditionalSkillEffectRange_ = CommonFields.TempSkillFormTypes;
-			SkillFormTypeTransformByAdditionalSkillEffectRange_.Add(_1.SkillFormTypeTransformByAdditionalSkillEffectRange_);
+			SkillFormTypeTransformByAdditionalSkillEffectRange_.Add(p1.SkillFormTypeTransformByAdditionalSkillEffectRange_);
 			if (SkillFormTypeTransformByAdditionalSkillEffectRange_.Count != 0)
 			{
 				CommonFields.TempSkillFormTypes = new RepeatedField<SkillFormType>();
@@ -595,12 +595,12 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 		else
 		{
-			SkillFormTypeTransformByAdditionalSkillEffectRange_.Add(_1.SkillFormTypeTransformByAdditionalSkillEffectRange_);
+			SkillFormTypeTransformByAdditionalSkillEffectRange_.Add(p1.SkillFormTypeTransformByAdditionalSkillEffectRange_);
 		}
 		if (SkillFormTypeTransformByAdditionalCommonSkillSelectRange_ == CommonFields.DefaultSkillFormTypes)
 		{
 			SkillFormTypeTransformByAdditionalCommonSkillSelectRange_ = CommonFields.TempSkillFormTypes;
-			SkillFormTypeTransformByAdditionalCommonSkillSelectRange_.Add(_1.SkillFormTypeTransformByAdditionalCommonSkillSelectRange_);
+			SkillFormTypeTransformByAdditionalCommonSkillSelectRange_.Add(p1.SkillFormTypeTransformByAdditionalCommonSkillSelectRange_);
 			if (SkillFormTypeTransformByAdditionalCommonSkillSelectRange_.Count != 0)
 			{
 				CommonFields.TempSkillFormTypes = new RepeatedField<SkillFormType>();
@@ -612,12 +612,12 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 		else
 		{
-			SkillFormTypeTransformByAdditionalCommonSkillSelectRange_.Add(_1.SkillFormTypeTransformByAdditionalCommonSkillSelectRange_);
+			SkillFormTypeTransformByAdditionalCommonSkillSelectRange_.Add(p1.SkillFormTypeTransformByAdditionalCommonSkillSelectRange_);
 		}
 		if (SkillFormTypeTransformByLessSkillSelectRange_ == CommonFields.DefaultSkillFormTypes)
 		{
 			SkillFormTypeTransformByLessSkillSelectRange_ = CommonFields.TempSkillFormTypes;
-			SkillFormTypeTransformByLessSkillSelectRange_.Add(_1.SkillFormTypeTransformByLessSkillSelectRange_);
+			SkillFormTypeTransformByLessSkillSelectRange_.Add(p1.SkillFormTypeTransformByLessSkillSelectRange_);
 			if (SkillFormTypeTransformByLessSkillSelectRange_.Count != 0)
 			{
 				CommonFields.TempSkillFormTypes = new RepeatedField<SkillFormType>();
@@ -629,12 +629,12 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 		else
 		{
-			SkillFormTypeTransformByLessSkillSelectRange_.Add(_1.SkillFormTypeTransformByLessSkillSelectRange_);
+			SkillFormTypeTransformByLessSkillSelectRange_.Add(p1.SkillFormTypeTransformByLessSkillSelectRange_);
 		}
 		if (SkillFormTypeTransformByLessSkillEffectRange_ == CommonFields.DefaultSkillFormTypes)
 		{
 			SkillFormTypeTransformByLessSkillEffectRange_ = CommonFields.TempSkillFormTypes;
-			SkillFormTypeTransformByLessSkillEffectRange_.Add(_1.SkillFormTypeTransformByLessSkillEffectRange_);
+			SkillFormTypeTransformByLessSkillEffectRange_.Add(p1.SkillFormTypeTransformByLessSkillEffectRange_);
 			if (SkillFormTypeTransformByLessSkillEffectRange_.Count != 0)
 			{
 				CommonFields.TempSkillFormTypes = new RepeatedField<SkillFormType>();
@@ -646,12 +646,12 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 		else
 		{
-			SkillFormTypeTransformByLessSkillEffectRange_.Add(_1.SkillFormTypeTransformByLessSkillEffectRange_);
+			SkillFormTypeTransformByLessSkillEffectRange_.Add(p1.SkillFormTypeTransformByLessSkillEffectRange_);
 		}
 		if (SkillFormTypeTransformByLessCommonSkillSelectRange_ == CommonFields.DefaultSkillFormTypes)
 		{
 			SkillFormTypeTransformByLessCommonSkillSelectRange_ = CommonFields.TempSkillFormTypes;
-			SkillFormTypeTransformByLessCommonSkillSelectRange_.Add(_1.SkillFormTypeTransformByLessCommonSkillSelectRange_);
+			SkillFormTypeTransformByLessCommonSkillSelectRange_.Add(p1.SkillFormTypeTransformByLessCommonSkillSelectRange_);
 			if (SkillFormTypeTransformByLessCommonSkillSelectRange_.Count != 0)
 			{
 				CommonFields.TempSkillFormTypes = new RepeatedField<SkillFormType>();
@@ -663,12 +663,12 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 		else
 		{
-			SkillFormTypeTransformByLessCommonSkillSelectRange_.Add(_1.SkillFormTypeTransformByLessCommonSkillSelectRange_);
+			SkillFormTypeTransformByLessCommonSkillSelectRange_.Add(p1.SkillFormTypeTransformByLessCommonSkillSelectRange_);
 		}
 		if (SkillFormTypeTransformByFixedSelectRange_ == CommonFields.DefaultSkillFormTypes)
 		{
 			SkillFormTypeTransformByFixedSelectRange_ = CommonFields.TempSkillFormTypes;
-			SkillFormTypeTransformByFixedSelectRange_.Add(_1.SkillFormTypeTransformByFixedSelectRange_);
+			SkillFormTypeTransformByFixedSelectRange_.Add(p1.SkillFormTypeTransformByFixedSelectRange_);
 			if (SkillFormTypeTransformByFixedSelectRange_.Count != 0)
 			{
 				CommonFields.TempSkillFormTypes = new RepeatedField<SkillFormType>();
@@ -680,61 +680,61 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 		}
 		else
 		{
-			SkillFormTypeTransformByFixedSelectRange_.Add(_1.SkillFormTypeTransformByFixedSelectRange_);
+			SkillFormTypeTransformByFixedSelectRange_.Add(p1.SkillFormTypeTransformByFixedSelectRange_);
 		}
-		if (_1.CommonSkillSelectRangeStrKey.Length != 0)
+		if (p1.CommonSkillSelectRangeStrKey.Length != 0)
 		{
-			CommonSkillSelectRangeStrKey = _1.CommonSkillSelectRangeStrKey;
+			CommonSkillSelectRangeStrKey = p1.CommonSkillSelectRangeStrKey;
 		}
-		if (_1.AttackTypeNameStrKey.Length != 0)
+		if (p1.AttackTypeNameStrKey.Length != 0)
 		{
-			AttackTypeNameStrKey = _1.AttackTypeNameStrKey;
+			AttackTypeNameStrKey = p1.AttackTypeNameStrKey;
 		}
-		if (_1.SkillSelectRangeStrKey.Length != 0)
+		if (p1.SkillSelectRangeStrKey.Length != 0)
 		{
-			SkillSelectRangeStrKey = _1.SkillSelectRangeStrKey;
+			SkillSelectRangeStrKey = p1.SkillSelectRangeStrKey;
 		}
-		if (_1.SkillEffectRangeStrKey.Length != 0)
+		if (p1.SkillEffectRangeStrKey.Length != 0)
 		{
-			SkillEffectRangeStrKey = _1.SkillEffectRangeStrKey;
+			SkillEffectRangeStrKey = p1.SkillEffectRangeStrKey;
 		}
-		if (_1.BossSkillSelectRangeStrKey.Length != 0)
+		if (p1.BossSkillSelectRangeStrKey.Length != 0)
 		{
-			BossSkillSelectRangeStrKey = _1.BossSkillSelectRangeStrKey;
+			BossSkillSelectRangeStrKey = p1.BossSkillSelectRangeStrKey;
 		}
-		if (_1.BossSkillEffectRangeStrKey.Length != 0)
+		if (p1.BossSkillEffectRangeStrKey.Length != 0)
 		{
-			BossSkillEffectRangeStrKey = _1.BossSkillEffectRangeStrKey;
+			BossSkillEffectRangeStrKey = p1.BossSkillEffectRangeStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SrcSkillFromType_ = (SkillFormType)_1.ReadEnum();
+				SrcSkillFromType_ = (SkillFormType)p1.ReadEnum();
 				break;
 			case 32u:
-				MaxSelectRange = _1.ReadInt32();
+				MaxSelectRange = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (SkillFormTypeTransformByAdditionalSkillSelectRange_ == CommonFields.DefaultSkillFormTypes)
 				{
 					SkillFormTypeTransformByAdditionalSkillSelectRange_ = CommonFields.TempSkillFormTypes;
-					SkillFormTypeTransformByAdditionalSkillSelectRange_.AddEntriesFrom(_1, _repeated_SkillFormTypeTransformByAdditionalSkillSelectRange_codec);
+					SkillFormTypeTransformByAdditionalSkillSelectRange_.AddEntriesFrom(p1, _repeated_SkillFormTypeTransformByAdditionalSkillSelectRange_codec);
 					if (SkillFormTypeTransformByAdditionalSkillSelectRange_.Count != 0)
 					{
 						CommonFields.TempSkillFormTypes = new RepeatedField<SkillFormType>();
@@ -746,7 +746,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 				}
 				else
 				{
-					SkillFormTypeTransformByAdditionalSkillSelectRange_.AddEntriesFrom(_1, _repeated_SkillFormTypeTransformByAdditionalSkillSelectRange_codec);
+					SkillFormTypeTransformByAdditionalSkillSelectRange_.AddEntriesFrom(p1, _repeated_SkillFormTypeTransformByAdditionalSkillSelectRange_codec);
 				}
 				break;
 			case 48u:
@@ -754,7 +754,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 				if (SkillFormTypeTransformByAdditionalSkillEffectRange_ == CommonFields.DefaultSkillFormTypes)
 				{
 					SkillFormTypeTransformByAdditionalSkillEffectRange_ = CommonFields.TempSkillFormTypes;
-					SkillFormTypeTransformByAdditionalSkillEffectRange_.AddEntriesFrom(_1, _repeated_SkillFormTypeTransformByAdditionalSkillEffectRange_codec);
+					SkillFormTypeTransformByAdditionalSkillEffectRange_.AddEntriesFrom(p1, _repeated_SkillFormTypeTransformByAdditionalSkillEffectRange_codec);
 					if (SkillFormTypeTransformByAdditionalSkillEffectRange_.Count != 0)
 					{
 						CommonFields.TempSkillFormTypes = new RepeatedField<SkillFormType>();
@@ -766,7 +766,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 				}
 				else
 				{
-					SkillFormTypeTransformByAdditionalSkillEffectRange_.AddEntriesFrom(_1, _repeated_SkillFormTypeTransformByAdditionalSkillEffectRange_codec);
+					SkillFormTypeTransformByAdditionalSkillEffectRange_.AddEntriesFrom(p1, _repeated_SkillFormTypeTransformByAdditionalSkillEffectRange_codec);
 				}
 				break;
 			case 56u:
@@ -774,7 +774,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 				if (SkillFormTypeTransformByAdditionalCommonSkillSelectRange_ == CommonFields.DefaultSkillFormTypes)
 				{
 					SkillFormTypeTransformByAdditionalCommonSkillSelectRange_ = CommonFields.TempSkillFormTypes;
-					SkillFormTypeTransformByAdditionalCommonSkillSelectRange_.AddEntriesFrom(_1, _repeated_SkillFormTypeTransformByAdditionalCommonSkillSelectRange_codec);
+					SkillFormTypeTransformByAdditionalCommonSkillSelectRange_.AddEntriesFrom(p1, _repeated_SkillFormTypeTransformByAdditionalCommonSkillSelectRange_codec);
 					if (SkillFormTypeTransformByAdditionalCommonSkillSelectRange_.Count != 0)
 					{
 						CommonFields.TempSkillFormTypes = new RepeatedField<SkillFormType>();
@@ -786,7 +786,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 				}
 				else
 				{
-					SkillFormTypeTransformByAdditionalCommonSkillSelectRange_.AddEntriesFrom(_1, _repeated_SkillFormTypeTransformByAdditionalCommonSkillSelectRange_codec);
+					SkillFormTypeTransformByAdditionalCommonSkillSelectRange_.AddEntriesFrom(p1, _repeated_SkillFormTypeTransformByAdditionalCommonSkillSelectRange_codec);
 				}
 				break;
 			case 64u:
@@ -794,7 +794,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 				if (SkillFormTypeTransformByLessSkillSelectRange_ == CommonFields.DefaultSkillFormTypes)
 				{
 					SkillFormTypeTransformByLessSkillSelectRange_ = CommonFields.TempSkillFormTypes;
-					SkillFormTypeTransformByLessSkillSelectRange_.AddEntriesFrom(_1, _repeated_SkillFormTypeTransformByLessSkillSelectRange_codec);
+					SkillFormTypeTransformByLessSkillSelectRange_.AddEntriesFrom(p1, _repeated_SkillFormTypeTransformByLessSkillSelectRange_codec);
 					if (SkillFormTypeTransformByLessSkillSelectRange_.Count != 0)
 					{
 						CommonFields.TempSkillFormTypes = new RepeatedField<SkillFormType>();
@@ -806,7 +806,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 				}
 				else
 				{
-					SkillFormTypeTransformByLessSkillSelectRange_.AddEntriesFrom(_1, _repeated_SkillFormTypeTransformByLessSkillSelectRange_codec);
+					SkillFormTypeTransformByLessSkillSelectRange_.AddEntriesFrom(p1, _repeated_SkillFormTypeTransformByLessSkillSelectRange_codec);
 				}
 				break;
 			case 72u:
@@ -814,7 +814,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 				if (SkillFormTypeTransformByLessSkillEffectRange_ == CommonFields.DefaultSkillFormTypes)
 				{
 					SkillFormTypeTransformByLessSkillEffectRange_ = CommonFields.TempSkillFormTypes;
-					SkillFormTypeTransformByLessSkillEffectRange_.AddEntriesFrom(_1, _repeated_SkillFormTypeTransformByLessSkillEffectRange_codec);
+					SkillFormTypeTransformByLessSkillEffectRange_.AddEntriesFrom(p1, _repeated_SkillFormTypeTransformByLessSkillEffectRange_codec);
 					if (SkillFormTypeTransformByLessSkillEffectRange_.Count != 0)
 					{
 						CommonFields.TempSkillFormTypes = new RepeatedField<SkillFormType>();
@@ -826,7 +826,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 				}
 				else
 				{
-					SkillFormTypeTransformByLessSkillEffectRange_.AddEntriesFrom(_1, _repeated_SkillFormTypeTransformByLessSkillEffectRange_codec);
+					SkillFormTypeTransformByLessSkillEffectRange_.AddEntriesFrom(p1, _repeated_SkillFormTypeTransformByLessSkillEffectRange_codec);
 				}
 				break;
 			case 80u:
@@ -834,7 +834,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 				if (SkillFormTypeTransformByLessCommonSkillSelectRange_ == CommonFields.DefaultSkillFormTypes)
 				{
 					SkillFormTypeTransformByLessCommonSkillSelectRange_ = CommonFields.TempSkillFormTypes;
-					SkillFormTypeTransformByLessCommonSkillSelectRange_.AddEntriesFrom(_1, _repeated_SkillFormTypeTransformByLessCommonSkillSelectRange_codec);
+					SkillFormTypeTransformByLessCommonSkillSelectRange_.AddEntriesFrom(p1, _repeated_SkillFormTypeTransformByLessCommonSkillSelectRange_codec);
 					if (SkillFormTypeTransformByLessCommonSkillSelectRange_.Count != 0)
 					{
 						CommonFields.TempSkillFormTypes = new RepeatedField<SkillFormType>();
@@ -846,7 +846,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 				}
 				else
 				{
-					SkillFormTypeTransformByLessCommonSkillSelectRange_.AddEntriesFrom(_1, _repeated_SkillFormTypeTransformByLessCommonSkillSelectRange_codec);
+					SkillFormTypeTransformByLessCommonSkillSelectRange_.AddEntriesFrom(p1, _repeated_SkillFormTypeTransformByLessCommonSkillSelectRange_codec);
 				}
 				break;
 			case 88u:
@@ -854,7 +854,7 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 				if (SkillFormTypeTransformByFixedSelectRange_ == CommonFields.DefaultSkillFormTypes)
 				{
 					SkillFormTypeTransformByFixedSelectRange_ = CommonFields.TempSkillFormTypes;
-					SkillFormTypeTransformByFixedSelectRange_.AddEntriesFrom(_1, _repeated_SkillFormTypeTransformByFixedSelectRange_codec);
+					SkillFormTypeTransformByFixedSelectRange_.AddEntriesFrom(p1, _repeated_SkillFormTypeTransformByFixedSelectRange_codec);
 					if (SkillFormTypeTransformByFixedSelectRange_.Count != 0)
 					{
 						CommonFields.TempSkillFormTypes = new RepeatedField<SkillFormType>();
@@ -866,26 +866,26 @@ public sealed class ConfigDataSkillRangeInfo : IMessage<ConfigDataSkillRangeInfo
 				}
 				else
 				{
-					SkillFormTypeTransformByFixedSelectRange_.AddEntriesFrom(_1, _repeated_SkillFormTypeTransformByFixedSelectRange_codec);
+					SkillFormTypeTransformByFixedSelectRange_.AddEntriesFrom(p1, _repeated_SkillFormTypeTransformByFixedSelectRange_codec);
 				}
 				break;
 			case 98u:
-				CommonSkillSelectRangeStrKey = string.Intern(_1.ReadString());
+				CommonSkillSelectRangeStrKey = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				AttackTypeNameStrKey = string.Intern(_1.ReadString());
+				AttackTypeNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				SkillSelectRangeStrKey = string.Intern(_1.ReadString());
+				SkillSelectRangeStrKey = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				SkillEffectRangeStrKey = string.Intern(_1.ReadString());
+				SkillEffectRangeStrKey = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				BossSkillSelectRangeStrKey = string.Intern(_1.ReadString());
+				BossSkillSelectRangeStrKey = string.Intern(p1.ReadString());
 				break;
 			case 138u:
-				BossSkillEffectRangeStrKey = string.Intern(_1.ReadString());
+				BossSkillEffectRangeStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

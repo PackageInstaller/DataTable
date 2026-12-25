@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class FlowerPoolUITask(string _1) : UITask(typeof(FlowerPoolUITask).Name)
+public sealed class FlowerPoolUITask(string p1) : UITask(typeof(FlowerPoolUITask).Name)
 {
 	private FlowerPoolUIController m_mainCtrl;
 
@@ -39,10 +39,10 @@ public sealed class FlowerPoolUITask(string _1) : UITask(typeof(FlowerPoolUITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FlowerPoolUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static FlowerPoolUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FlowerPoolUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is FlowerPoolUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(FlowerPoolUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is FlowerPoolUITask result))
 		{
 			Debug.LogError("start FlowerPoolUITask error! ");
 			return null;
@@ -50,9 +50,9 @@ public sealed class FlowerPoolUITask(string _1) : UITask(typeof(FlowerPoolUITask
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -65,9 +65,9 @@ public sealed class FlowerPoolUITask(string _1) : UITask(typeof(FlowerPoolUITask
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -109,13 +109,13 @@ public sealed class FlowerPoolUITask(string _1) : UITask(typeof(FlowerPoolUITask
 			m_mainCtrl.SetButtonClickListener("m_explainButton", OnExplainCb);
 		}
 		m_btnCtrl = HomeUpgradeBtnUIController.CreateItemIcon(m_mainCtrl.m_buttonDummy.transform, m_currIntent, HomeBuildingType.HomeBuildingType_FlowerPool, null);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.HomeFlower_NodeStateChg, OnNodeChg);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.HomeFlower_NodeStateChg, OnNodeChg);
 		m_playerContext.EventOnUnlockFlowerPoolNodeCompleteNtf += PlayerContextOnEventOnUnlockFlowerPoolNodeCompleteNtf;
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.HomeFlower_NodeStateChg, OnNodeChg);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.HomeFlower_NodeStateChg, OnNodeChg);
 		m_playerContext.EventOnUnlockFlowerPoolNodeCompleteNtf -= PlayerContextOnEventOnUnlockFlowerPoolNodeCompleteNtf;
 		base.ClearAllContextAndRes();
 	}
@@ -128,7 +128,7 @@ public sealed class FlowerPoolUITask(string _1) : UITask(typeof(FlowerPoolUITask
 		}
 	}
 
-	private void OnNodeChg(int _1)
+	private void OnNodeChg(int p1)
 	{
 		if (State == TaskState.Running)
 		{
@@ -160,14 +160,14 @@ public sealed class FlowerPoolUITask(string _1) : UITask(typeof(FlowerPoolUITask
 	{
 	}
 
-	private void OnBack(UIControllerBase _1)
+	private void OnBack(UIControllerBase p1)
 	{
 		m_mainCtrl.CleanCache();
 		Pause();
 		ReturnPrevUITask();
 	}
 
-	private void OnExplainCb(UIControllerBase _1)
+	private void OnExplainCb(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_HomeFlowerPool);
 	}

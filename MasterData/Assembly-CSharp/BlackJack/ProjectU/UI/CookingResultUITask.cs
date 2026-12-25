@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CookingResultUITask(string _1) : UITask(_1)
+public class CookingResultUITask(string p1) : UITask(p1)
 {
 	private static readonly string s_dishIdKey = "DishId";
 
@@ -62,30 +62,30 @@ public class CookingResultUITask(string _1) : UITask(_1)
 		}
 	};
 
-	public static void StartUITask(int _1, int _1, int _1, int _1, List<HomeCookingSeasoningType> _1)
+	public static void StartUITask(int p1, int p2, int p3, int p4, List<HomeCookingSeasoningType> p5)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(CookingResultUITask).Name);
-		uIIntentCustom.SetParam(s_dishIdKey, _1);
-		uIIntentCustom.SetParam(s_knackCountKey, _1);
-		uIIntentCustom.SetParam(s_enterGameKnackCountKey, _1);
-		uIIntentCustom.SetParam(s_energyValueBeforeGame, _1);
-		uIIntentCustom.SetParam(s_chosenSeasoning, _1);
+		uIIntentCustom.SetParam(s_dishIdKey, p1);
+		uIIntentCustom.SetParam(s_knackCountKey, p2);
+		uIIntentCustom.SetParam(s_enterGameKnackCountKey, p3);
+		uIIntentCustom.SetParam(s_energyValueBeforeGame, p4);
+		uIIntentCustom.SetParam(s_chosenSeasoning, p5);
 		if (UIManager.Instance.StartUITask(uIIntentCustom) == null)
 		{
 			Debug.Log("CookingResultUITask Start Failed");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		GetIntentParams(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		GetIntentParams(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		GetIntentParams(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		GetIntentParams(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -103,7 +103,7 @@ public class CookingResultUITask(string _1) : UITask(_1)
 
 	protected override void UpdateView()
 	{
-		m_cookingInterface = GameStaticVar.gamePlayer._0024zAe<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
+		m_cookingInterface = GameStaticVar.gamePlayer._0024bce<CookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook);
 		m_dishCfg = ConfigDataLoader.Instance.GetConfigDataFoodInfo(m_dishId);
 		m_status = E_CookingResultPageStatus.Normal;
 		bool flag = IsSecretDish();
@@ -122,19 +122,19 @@ public class CookingResultUITask(string _1) : UITask(_1)
 
 	protected override void PostUpdateView()
 	{
-		PlayUIProcess(m_controller.CreatePararellUIProcess("Show", m_controller.GetCenterStateName(m_status)), _1: false, delegate
+		PlayUIProcess(m_controller.CreatePararellUIProcess("Show", m_controller.GetCenterStateName(m_status)), p2: false, (UIProcess p1, bool p2) =>
 		{
 			OnEffectEnd();
 		});
 	}
 
-	private void GetIntentParams(UIIntentCustom _1)
+	private void GetIntentParams(UIIntentCustom p1)
 	{
-		m_dishId = _1.GetStructParam<int>(s_dishIdKey);
-		m_knackCount = _1.GetStructParam<int>(s_knackCountKey);
-		m_enterGameKnackCount = _1.GetStructParam<int>(s_enterGameKnackCountKey);
-		m_energyValueBeforeGame = _1.GetStructParam<int>(s_energyValueBeforeGame);
-		m_chosenSeasoning = _1.GetClassParam<List<HomeCookingSeasoningType>>(s_chosenSeasoning);
+		m_dishId = p1.GetStructParam<int>(s_dishIdKey);
+		m_knackCount = p1.GetStructParam<int>(s_knackCountKey);
+		m_enterGameKnackCount = p1.GetStructParam<int>(s_enterGameKnackCountKey);
+		m_energyValueBeforeGame = p1.GetStructParam<int>(s_energyValueBeforeGame);
+		m_chosenSeasoning = p1.GetClassParam<List<HomeCookingSeasoningType>>(s_chosenSeasoning);
 	}
 
 	private void RegisterListener()
@@ -146,13 +146,13 @@ public class CookingResultUITask(string _1) : UITask(_1)
 	{
 	}
 
-	private void OnBGButtonClicked(UIControllerBase _1)
+	private void OnBGButtonClicked(UIControllerBase p1)
 	{
 		Debug.Log(m_status);
 		if (m_isFirstClick)
 		{
 			m_isFirstClick = false;
-			m_controller.m_state.SetToUIStateExtra("Show", true);
+			m_controller.m_state.SetToUIStateExtra("Show", p2: true);
 		}
 		else
 		{
@@ -163,29 +163,29 @@ public class CookingResultUITask(string _1) : UITask(_1)
 
 	private void ChangeToUnlockAutoCook()
 	{
-		if (m_cookingInterface.CanAutoCookFood(m_dishId) && !PlayerPrefs.HasKey($"{GameStaticVar.gamePlayer._0024ojD()}_{m_dishId}_autoCook"))
+		if (m_cookingInterface.CanAutoCookFood(m_dishId) && !PlayerPrefs.HasKey($"{GameStaticVar.gamePlayer._0024qkD()}_{m_dishId}_autoCook"))
 		{
-			PlayerPrefs.SetInt($"{GameStaticVar.gamePlayer._0024ojD()}_{m_dishId}_autoCook", 1);
+			PlayerPrefs.SetInt($"{GameStaticVar.gamePlayer._0024qkD()}_{m_dishId}_autoCook", 1);
 			m_status = E_CookingResultPageStatus.UnlockAutoCook;
 		}
 	}
 
 	private void ChangeToUnlockSpecialFood()
 	{
-		if (IsSecretDish() && !PlayerPrefs.HasKey($"{GameStaticVar.gamePlayer._0024ojD()}_{m_dishId}_specialFood"))
+		if (IsSecretDish() && !PlayerPrefs.HasKey($"{GameStaticVar.gamePlayer._0024qkD()}_{m_dishId}_specialFood"))
 		{
-			PlayerPrefs.SetInt($"{GameStaticVar.gamePlayer._0024ojD()}_{m_dishId}_specialFood", 1);
+			PlayerPrefs.SetInt($"{GameStaticVar.gamePlayer._0024qkD()}_{m_dishId}_specialFood", 1);
 			m_status = E_CookingResultPageStatus.UnlockSpecialFood;
 		}
 	}
 
 	private void ReturnToParentPage()
 	{
-		PlayUIProcess(m_controller.CreateUIProcess("Close"), _1: true, delegate
+		PlayUIProcess(m_controller.CreateUIProcess("Close"), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
-			Singleton<EventManager>.Instance._0024vNb(EventID.HomeCooking_UpdateAchievementRedPoint);
-			Singleton<EventManager>.Instance._0024vNb(EventID.HomeCooking_ResultPopupCloses);
+			Singleton<EventManager>.Instance._0024bOb(EventID.HomeCooking_UpdateAchievementRedPoint);
+			Singleton<EventManager>.Instance._0024bOb(EventID.HomeCooking_ResultPopupCloses);
 		});
 	}
 

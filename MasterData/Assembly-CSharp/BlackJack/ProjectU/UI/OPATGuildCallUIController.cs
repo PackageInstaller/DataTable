@@ -46,35 +46,35 @@ public class OPATGuildCallUIController : OPATPanelBaseUIController
 		PlayerContext.EventOnPlayerInfoInitEnd -= PlayerContext_OnPlayerInfoInitEnd;
 	}
 
-	private void OnMissionCompletedConfirmAck(int _1, ILBGamePlayerProcessingMissionBase _1, List<BagItem> _1, List<BagItem> _1, int _1)
+	private void OnMissionCompletedConfirmAck(int p1, ILBGamePlayerProcessingMissionBase p2, List<BagItem> p3, List<BagItem> p4, int p5)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 			return;
 		}
-		if (_1.Count > 0)
+		if (p3.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p3);
 		}
 		if (mCtrl != null)
 		{
 			mCtrl.UpdateGuildInfo(ActivityInstanceId);
-			mCtrl.UpdateMissionState(_1);
+			mCtrl.UpdateMissionState(p2);
 		}
 		OperateActivityUITask.UpdateTask(ActivityInstanceId);
 	}
 
-	private void OnAccRewardGetAck(int _1, int _1, List<BagItem> _1)
+	private void OnAccRewardGetAck(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 			return;
 		}
-		if (_1 != null && _1.Count > 0)
+		if (p3 != null && p3.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p3);
 		}
 		if (mCtrl != null)
 		{
@@ -88,16 +88,16 @@ public class OPATGuildCallUIController : OPATPanelBaseUIController
 		mCtrl.UpdateView(ActivityInfo);
 	}
 
-	public override void OpenInfo(ILBOperationalActivityBase _1)
+	public override void OpenInfo(ILBOperationalActivityBase p1)
 	{
 		RegisterEvent();
-		base.OpenInfo(_1);
+		base.OpenInfo(p1);
 	}
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		mCtrl.UpdateView(_1);
+		base.UpdateInfo(p1);
+		mCtrl.UpdateView(p1);
 		GuildGetGuildInfoNetTask guildGetGuildInfoNetTask = new GuildGetGuildInfoNetTask(GuildDataSectionId.OperationalActivityDS);
 		guildGetGuildInfoNetTask.EventOnStop += (Task task) =>
 		{

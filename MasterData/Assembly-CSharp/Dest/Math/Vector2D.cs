@@ -10,11 +10,11 @@ public struct Vector2D
 
 	public double y;
 
-	public double this[int _1]
+	public double this[int p1]
 	{
 		get
 		{
-			return _1 switch
+			return p1 switch
 			{
 				0 => x, 
 				1 => y, 
@@ -23,7 +23,7 @@ public struct Vector2D
 		}
 		set
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case 0:
 				x = value;
@@ -59,101 +59,101 @@ public struct Vector2D
 
 	public static Vector2D right => new Vector2D(1.0, 0.0);
 
-	public Vector2D(double _1, double _1)
+	public Vector2D(double p1, double p2)
 	{
-		x = _1;
-		y = _1;
+		x = p1;
+		y = p2;
 	}
 
-	public static implicit operator Vector2D(Vector3D _1)
+	public static implicit operator Vector2D(Vector3D p1)
 	{
-		return new Vector2D(_1.x, _1.y);
+		return new Vector2D(p1.x, p1.y);
 	}
 
-	public static implicit operator Vector3D(Vector2D _1)
+	public static implicit operator Vector3D(Vector2D p1)
 	{
-		return new Vector3D(_1.x, _1.y, 0.0);
+		return new Vector3D(p1.x, p1.y, 0.0);
 	}
 
-	public static Vector2D operator +(Vector2D _1, Vector2D _1)
+	public static Vector2D operator +(Vector2D p1, Vector2D p2)
 	{
-		return new Vector2D(_1.x + _1.x, _1.y + _1.y);
+		return new Vector2D(p1.x + p2.x, p1.y + p2.y);
 	}
 
-	public static Vector2D operator -(Vector2D _1, Vector2D _1)
+	public static Vector2D operator -(Vector2D p1, Vector2D p2)
 	{
-		return new Vector2D(_1.x - _1.x, _1.y - _1.y);
+		return new Vector2D(p1.x - p2.x, p1.y - p2.y);
 	}
 
-	public static Vector2D operator -(Vector2D _1)
+	public static Vector2D operator -(Vector2D p1)
 	{
-		return new Vector2D(0.0 - _1.x, 0.0 - _1.y);
+		return new Vector2D(0.0 - p1.x, 0.0 - p1.y);
 	}
 
-	public static Vector2D operator *(Vector2D _1, double _1)
+	public static Vector2D operator *(Vector2D p1, double p2)
 	{
-		return new Vector2D(_1.x * _1, _1.y * _1);
+		return new Vector2D(p1.x * p2, p1.y * p2);
 	}
 
-	public static Vector2D operator *(double _1, Vector2D _1)
+	public static Vector2D operator *(double p1, Vector2D p2)
 	{
-		return new Vector2D(_1.x * _1, _1.y * _1);
+		return new Vector2D(p2.x * p1, p2.y * p1);
 	}
 
-	public static Vector2D operator /(Vector2D _1, double _1)
+	public static Vector2D operator /(Vector2D p1, double p2)
 	{
-		return new Vector2D(_1.x / _1, _1.y / _1);
+		return new Vector2D(p1.x / p2, p1.y / p2);
 	}
 
-	public static bool operator ==(Vector2D _1, Vector2D _1)
+	public static bool operator ==(Vector2D p1, Vector2D p2)
 	{
-		return SqrMagnitude(_1 - _1) < 1E-05;
+		return SqrMagnitude(p1 - p2) < 1E-05;
 	}
 
-	public static bool operator !=(Vector2D _1, Vector2D _1)
+	public static bool operator !=(Vector2D p1, Vector2D p2)
 	{
-		return SqrMagnitude(_1 - _1) >= 1E-05;
+		return SqrMagnitude(p1 - p2) >= 1E-05;
 	}
 
-	public void Set(double _1, double _1)
+	public void Set(double p1, double p2)
 	{
-		x = _1;
-		y = _1;
+		x = p1;
+		y = p2;
 	}
 
-	public static Vector2D Lerp(Vector2D _1, Vector2D _1, double _1)
+	public static Vector2D Lerp(Vector2D p1, Vector2D p2, double p3)
 	{
-		if (_1 < 0.0)
+		if (p3 < 0.0)
 		{
-			_1 = 0.0;
+			p3 = 0.0;
 		}
-		else if (_1 > 1.0)
+		else if (p3 > 1.0)
 		{
-			_1 = 1.0;
+			p3 = 1.0;
 		}
-		return new Vector2D(_1.x + (_1.x - _1.x) * _1, _1.y + (_1.y - _1.y) * _1);
+		return new Vector2D(p1.x + (p2.x - p1.x) * p3, p1.y + (p2.y - p1.y) * p3);
 	}
 
-	public static Vector2D MoveTowards(Vector2D _1, Vector2D _1, double _1)
+	public static Vector2D MoveTowards(Vector2D p1, Vector2D p2, double p3)
 	{
-		Vector2D vector2D = _1 - _1;
+		Vector2D vector2D = p2 - p1;
 		double num = vector2D.magnitude;
-		if (num <= _1 || num == 0.0)
+		if (num <= p3 || num == 0.0)
 		{
-			return _1;
+			return p2;
 		}
-		return _1 + vector2D / num * _1;
+		return p1 + vector2D / num * p3;
 	}
 
-	public static Vector2D Scale(Vector2D _1, Vector2D _1)
+	public static Vector2D Scale(Vector2D p1, Vector2D p2)
 	{
-		return new Vector2D(_1.x * _1.x, _1.y * _1.y);
+		return new Vector2D(p1.x * p2.x, p1.y * p2.y);
 	}
 
-	public void Scale(Vector2D _1)
+	public void Scale(Vector2D p1)
 	{
-		x *= _1.x;
-		y *= _1.y;
+		x *= p1.x;
+		y *= p1.y;
 	}
 
 	public void Normalize()
@@ -175,14 +175,14 @@ public struct Vector2D
 		return ToString(text);
 	}
 
-	public string ToString(string _1)
+	public string ToString(string p1)
 	{
 		object[] array = new object[2];
 		int num = 0;
-		string text = x.ToString(_1);
+		string text = x.ToString(p1);
 		array[num] = text;
 		int num2 = 1;
-		string text2 = y.ToString(_1);
+		string text2 = y.ToString(p1);
 		array[num2] = text2;
 		return string.Format("({0}, {1})", array);
 	}
@@ -192,9 +192,9 @@ public struct Vector2D
 		return x.GetHashCode() ^ (y.GetHashCode() << 2);
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is Vector2D vector2D))
+		if (!(p1 is Vector2D vector2D))
 		{
 			return false;
 		}
@@ -205,14 +205,14 @@ public struct Vector2D
 		return false;
 	}
 
-	public static double Dot(Vector2D _1, Vector2D _1)
+	public static double Dot(Vector2D p1, Vector2D p2)
 	{
-		return _1.x * _1.x + _1.y * _1.y;
+		return p1.x * p2.x + p1.y * p2.y;
 	}
 
-	public static double Angle(Vector2D _1, Vector2D _1)
+	public static double Angle(Vector2D p1, Vector2D p2)
 	{
-		double num = Dot(_1.normalized, _1.normalized);
+		double num = Dot(p1.normalized, p2.normalized);
 		if (num < -1.0)
 		{
 			num = -1.0;
@@ -224,28 +224,28 @@ public struct Vector2D
 		return System.Math.Acos(num) * 57.29578;
 	}
 
-	public static double Distance(Vector2D _1, Vector2D _1)
+	public static double Distance(Vector2D p1, Vector2D p2)
 	{
-		return (_1 - _1).magnitude;
+		return (p1 - p2).magnitude;
 	}
 
-	public static double DistancePow(Vector2D _1, Vector2D _1)
+	public static double DistancePow(Vector2D p1, Vector2D p2)
 	{
-		return (_1 - _1).SqrMagnitude();
+		return (p1 - p2).SqrMagnitude();
 	}
 
-	public static Vector2D ClampMagnitude(Vector2D _1, double _1)
+	public static Vector2D ClampMagnitude(Vector2D p1, double p2)
 	{
-		if (_1.sqrMagnitude > _1 * _1)
+		if (p1.sqrMagnitude > p2 * p2)
 		{
-			return _1.normalized * _1;
+			return p1.normalized * p2;
 		}
-		return _1;
+		return p1;
 	}
 
-	public static double SqrMagnitude(Vector2D _1)
+	public static double SqrMagnitude(Vector2D p1)
 	{
-		return _1.x * _1.x + _1.y * _1.y;
+		return p1.x * p1.x + p1.y * p1.y;
 	}
 
 	public double SqrMagnitude()
@@ -253,13 +253,13 @@ public struct Vector2D
 		return x * x + y * y;
 	}
 
-	public static Vector2D Min(Vector2D _1, Vector2D _1)
+	public static Vector2D Min(Vector2D p1, Vector2D p2)
 	{
-		return new Vector2D(System.Math.Min(_1.x, _1.x), System.Math.Min(_1.y, _1.y));
+		return new Vector2D(System.Math.Min(p1.x, p2.x), System.Math.Min(p1.y, p2.y));
 	}
 
-	public static Vector2D Max(Vector2D _1, Vector2D _1)
+	public static Vector2D Max(Vector2D p1, Vector2D p2)
 	{
-		return new Vector2D(System.Math.Max(_1.x, _1.x), System.Math.Max(_1.y, _1.y));
+		return new Vector2D(System.Math.Max(p1.x, p2.x), System.Math.Max(p1.y, p2.y));
 	}
 }

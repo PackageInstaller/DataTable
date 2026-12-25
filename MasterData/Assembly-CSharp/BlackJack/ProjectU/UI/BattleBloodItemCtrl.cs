@@ -11,22 +11,22 @@ public class BattleBloodItemCtrl : UIControllerBase
 	[AutoBind("./State", AutoBindAttribute.InitState.NotInit, false)]
 	private CommonUIStateController m_state;
 
-	public void Gray(bool _1)
+	public void Gray(bool p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Gray" : "Normal", true);
-		gameObject.SetActiveSafely(_1: true);
+		m_mainStateCtrl.SetToUIStateExtra(p1 ? "Gray" : "Normal", p2: true);
+		gameObject.SetActiveSafely(p2: true);
 	}
 
 	public void Show()
 	{
-		m_state.SetToUIStateExtra("Show", _1: false, _1: true, ShowEnd);
+		m_state.SetToUIStateExtra("Show", p2: false, p3: true, ShowEnd);
 	}
 
-	private void ShowEnd(bool _1)
+	private void ShowEnd(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			Gray(_1: true);
+			Gray(p1: true);
 		}
 	}
 }

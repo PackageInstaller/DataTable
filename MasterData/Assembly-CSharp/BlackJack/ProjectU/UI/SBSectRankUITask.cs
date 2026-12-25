@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SBSectRankUITask(string _1) : UITask(typeof(SBSectRankUITask).Name)
+public class SBSectRankUITask(string p1) : UITask(typeof(SBSectRankUITask).Name)
 {
 	private List<SBSectRankListUserSummaryInfo> m_rankList;
 
@@ -46,34 +46,34 @@ public class SBSectRankUITask(string _1) : UITask(typeof(SBSectRankUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectRankUITask).Name);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, (bool flag) =>
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(SBSectRankUITask).Name);
+		UIManager.Instance.StartUITaskWithPrepare(p3, (bool flag) =>
 		{
-			if (!flag && _1 != null)
+			if (!flag && p2 != null)
 			{
-				_1(obj: false);
+				p2(obj: false);
 			}
-		}, _1: true, _1);
+		}, p3: true, p2);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -93,7 +93,7 @@ public class SBSectRankUITask(string _1) : UITask(typeof(SBSectRankUITask).Name)
 		}
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
 		SBSectRankListReqTask sBSectRankListReqTask = new SBSectRankListReqTask();
 		sBSectRankListReqTask.EventOnStop += (Task task) =>
@@ -108,9 +108,9 @@ public class SBSectRankUITask(string _1) : UITask(typeof(SBSectRankUITask).Name)
 				m_curRank = sBSectRankListReqTask2.CurRank;
 				m_rankList = sBSectRankListReqTask2.Users;
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(sBSectRankListReqTask2.Result == 0);
+				p2(sBSectRankListReqTask2.Result == 0);
 			}
 		};
 		sBSectRankListReqTask.Start();
@@ -135,22 +135,22 @@ public class SBSectRankUITask(string _1) : UITask(typeof(SBSectRankUITask).Name)
 		m_mainCtrl.UpdatePanelInfo(flag, m_curRank, m_rankList);
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()
@@ -161,12 +161,12 @@ public class SBSectRankUITask(string _1) : UITask(typeof(SBSectRankUITask).Name)
 	{
 	}
 
-	protected void OnEventOnPlayerItemClickCb(int _1)
+	protected void OnEventOnPlayerItemClickCb(int p1)
 	{
-		UserSummary userSummary = ((m_rankList.Count > _1) ? m_rankList.get_Item(_1).UserSummary : null);
+		UserSummary userSummary = ((m_rankList.Count > p1) ? m_rankList.get_Item(p1).UserSummary : null);
 		if (userSummary == null)
 		{
-			Debug.LogWarning($"PlayerClick userSummary Error index={_1}");
+			Debug.LogWarning($"PlayerClick userSummary Error index={p1}");
 		}
 		else
 		{
@@ -174,11 +174,11 @@ public class SBSectRankUITask(string _1) : UITask(typeof(SBSectRankUITask).Name)
 		}
 	}
 
-	protected void OnEventOnShowPlayerSummary(UserSummary _1)
+	protected void OnEventOnShowPlayerSummary(UserSummary p1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && !(_1.UserId == projectUPlayerContext.GamePlayer._0024ojD()))
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && p1 != null && !(p1.UserId == projectUPlayerContext.GamePlayer._0024qkD()))
 		{
-			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(_1, Vector3.zero, PostionType.Left, m_currIntent);
+			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(p1, Vector3.zero, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)
 			{
 				playerSimpleInfoUITask.EventOnClose += PlayerSimpleInfoUITask_OnClose;
@@ -187,24 +187,24 @@ public class SBSectRankUITask(string _1) : UITask(typeof(SBSectRankUITask).Name)
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask _1)
+	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
-			_1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
+			p1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
+			p1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask _1, UserSummary _1)
+	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask p1, UserSummary p2)
 	{
-		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, _1.UserId);
+		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, p2.UserId);
 	}
 
 	private List<RankingListPlayerInfo> TestUIListData()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_AllChar);
-		return ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024Lzd(text) : null)?.PlayerList;
+		string p = RankingListHelper._0024Elb(RankingListType.RankingListType_AllChar);
+		return ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024NaD(p) : null)?.PlayerList;
 	}
 }

@@ -112,15 +112,15 @@ public sealed class LimitTreasureInfo : IMessage<LimitTreasureInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public LimitTreasureInfo(LimitTreasureInfo _1)
+	public LimitTreasureInfo(LimitTreasureInfo p1)
 		: this()
 	{
-		TId_ = _1.TId_;
-		StartWeeks_ = _1.StartWeeks_;
-		EndWeeks_ = _1.EndWeeks_;
-		PassRecordNum_ = _1.PassRecordNum_;
-		DropID_ = _1.DropID_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TId_ = p1.TId_;
+		StartWeeks_ = p1.StartWeeks_;
+		EndWeeks_ = p1.EndWeeks_;
+		PassRecordNum_ = p1.PassRecordNum_;
+		DropID_ = p1.DropID_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class LimitTreasureInfo : IMessage<LimitTreasureInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as LimitTreasureInfo);
+		return Equals(p1 as LimitTreasureInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(LimitTreasureInfo _1)
+	public bool Equals(LimitTreasureInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TId != _1.TId)
+		if (TId != p1.TId)
 		{
 			return false;
 		}
-		if (StartWeeks != _1.StartWeeks)
+		if (StartWeeks != p1.StartWeeks)
 		{
 			return false;
 		}
-		if (EndWeeks != _1.EndWeeks)
+		if (EndWeeks != p1.EndWeeks)
 		{
 			return false;
 		}
-		if (PassRecordNum != _1.PassRecordNum)
+		if (PassRecordNum != p1.PassRecordNum)
 		{
 			return false;
 		}
-		if (DropID != _1.DropID)
+		if (DropID != p1.DropID)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class LimitTreasureInfo : IMessage<LimitTreasureInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TId);
 		}
 		if (StartWeeks != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(StartWeeks);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(StartWeeks);
 		}
 		if (EndWeeks != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EndWeeks);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EndWeeks);
 		}
 		if (PassRecordNum != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PassRecordNum);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PassRecordNum);
 		}
 		if (DropID != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DropID);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DropID);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class LimitTreasureInfo : IMessage<LimitTreasureInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(LimitTreasureInfo _1)
+	public void MergeFrom(LimitTreasureInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TId != 0)
+			if (p1.TId != 0)
 			{
-				TId = _1.TId;
+				TId = p1.TId;
 			}
-			if (_1.StartWeeks != 0)
+			if (p1.StartWeeks != 0)
 			{
-				StartWeeks = _1.StartWeeks;
+				StartWeeks = p1.StartWeeks;
 			}
-			if (_1.EndWeeks != 0)
+			if (p1.EndWeeks != 0)
 			{
-				EndWeeks = _1.EndWeeks;
+				EndWeeks = p1.EndWeeks;
 			}
-			if (_1.PassRecordNum != 0)
+			if (p1.PassRecordNum != 0)
 			{
-				PassRecordNum = _1.PassRecordNum;
+				PassRecordNum = p1.PassRecordNum;
 			}
-			if (_1.DropID != 0)
+			if (p1.DropID != 0)
 			{
-				DropID = _1.DropID;
+				DropID = p1.DropID;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TId = _1.ReadInt32();
+				TId = p1.ReadInt32();
 				break;
 			case 16u:
-				StartWeeks = _1.ReadInt32();
+				StartWeeks = p1.ReadInt32();
 				break;
 			case 24u:
-				EndWeeks = _1.ReadInt32();
+				EndWeeks = p1.ReadInt32();
 				break;
 			case 32u:
-				PassRecordNum = _1.ReadInt32();
+				PassRecordNum = p1.ReadInt32();
 				break;
 			case 40u:
-				DropID = _1.ReadInt32();
+				DropID = p1.ReadInt32();
 				break;
 			}
 		}

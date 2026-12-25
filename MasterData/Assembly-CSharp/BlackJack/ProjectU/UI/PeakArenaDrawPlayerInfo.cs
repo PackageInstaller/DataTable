@@ -18,14 +18,14 @@ public class PeakArenaDrawPlayerInfo
 
 	public int damage;
 
-	public void Set(FormationPlayerInfo _1, BattleRecord _1, int _1)
+	public void Set(FormationPlayerInfo p1, BattleRecord p2, int p3)
 	{
-		userId = _1.UserId;
-		headIcon = _1.HeadIcon;
-		battleShowIcon = _1.BattleShowIcon;
-		level = _1.Level;
-		name = _1.Name;
-		isWin = _1._0024bEb(userId);
-		damage = _1;
+		userId = p1.UserId;
+		headIcon = p1.HeadIcon;
+		battleShowIcon = p1.BattleShowIcon;
+		level = p1.Level;
+		name = p1.Name;
+		isWin = p2._0024hfb(userId);
+		damage = p3;
 	}
 }

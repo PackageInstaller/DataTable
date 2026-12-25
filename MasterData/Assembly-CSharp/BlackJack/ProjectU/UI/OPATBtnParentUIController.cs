@@ -31,9 +31,9 @@ public class OPATBtnParentUIController : MonoBehaviour
 		m_btnToggleParent = transform.Find("ViewPort/ToggleGroup").GetComponent<RectTransform>();
 	}
 
-	public void UpdateInfo(ILBOperationalActivityBase _1)
+	public void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		ulong num = _1?._0024PIe() ?? 0;
+		ulong num = p1?._0024Eke() ?? 0;
 		int childCount = m_btnItemBGParent.childCount;
 		int num2 = -1;
 		for (int i = 0; i < childCount; i++)
@@ -46,14 +46,14 @@ public class OPATBtnParentUIController : MonoBehaviour
 		}
 		if (num2 >= 0)
 		{
-			m_btnItemBGParent.GetChild(num2).GetComponent<OPATNewBtnBGUIController>().UpdateInfo(_1);
-			m_btnItemParent.GetChild(num2).GetComponent<OPATNewBtnUIController>().UpdateInfo(_1);
+			m_btnItemBGParent.GetChild(num2).GetComponent<OPATNewBtnBGUIController>().UpdateInfo(p1);
+			m_btnItemParent.GetChild(num2).GetComponent<OPATNewBtnUIController>().UpdateInfo(p1);
 		}
 	}
 
-	public void UpdateAllInfos(List<ILBOperationalActivityBase> _1)
+	public void UpdateAllInfos(List<ILBOperationalActivityBase> p1)
 	{
-		int num = _1?.Count ?? 0;
+		int num = p1?.Count ?? 0;
 		GameObjectUtility.SetGameObjectChildrenActiveCount(m_btnItemBGParent.gameObject, num);
 		GameObjectUtility.SetGameObjectChildrenActiveCount(m_btnItemParent.gameObject, num);
 		m_btnToggleParent.anchoredPosition = Vector3.zero;
@@ -70,26 +70,26 @@ public class OPATBtnParentUIController : MonoBehaviour
 			OPATNewBtnBGUIController component = m_btnItemBGParent.GetChild(i).GetComponent<OPATNewBtnBGUIController>();
 			OPATNewBtnUIController component2 = m_btnItemParent.GetChild(i).GetComponent<OPATNewBtnUIController>();
 			component.m_onSelectActivity = OnItemBtnClick;
-			component.UpdateInfo(_1.get_Item(i));
-			component2.UpdateInfo(_1.get_Item(i));
+			component.UpdateInfo(p1.get_Item(i));
+			component2.UpdateInfo(p1.get_Item(i));
 		}
 	}
 
-	public void SetSelectState(ILBOperationalActivityBase _1)
+	public void SetSelectState(ILBOperationalActivityBase p1)
 	{
 		int childCount = m_btnItemParent.childCount;
-		_1?._0024PIe();
+		p1?._0024Eke();
 		for (int i = 0; i < childCount; i++)
 		{
-			m_btnItemParent.GetChild(i).GetComponent<OPATNewBtnUIController>().UpdateSelect(_1);
+			m_btnItemParent.GetChild(i).GetComponent<OPATNewBtnUIController>().UpdateSelect(p1);
 		}
 	}
 
-	private void OnItemBtnClick(ILBOperationalActivityBase _1)
+	private void OnItemBtnClick(ILBOperationalActivityBase p1)
 	{
 		if (EventToggleBtnClickCb != null)
 		{
-			EventToggleBtnClickCb(_1);
+			EventToggleBtnClickCb(p1);
 		}
 	}
 }

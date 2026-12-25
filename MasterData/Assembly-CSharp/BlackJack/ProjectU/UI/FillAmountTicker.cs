@@ -48,14 +48,14 @@ public class FillAmountTicker
 
 	public bool isStart => m_isStart;
 
-	public void Start(int _1, int _1, float _1)
+	public void Start(int p1, int p2, float p3)
 	{
-		StartInternal(_1, _1, null, _1);
+		StartInternal(p1, p2, null, p3);
 	}
 
-	public void Start(int _1, int _1, List<int> _1, float _1)
+	public void Start(int p1, int p2, List<int> p3, float p4)
 	{
-		StartInternal(_1, _1, _1, _1);
+		StartInternal(p1, p2, p3, p4);
 	}
 
 	public void Resume()
@@ -63,17 +63,17 @@ public class FillAmountTicker
 		m_isPaused = false;
 	}
 
-	private void StartInternal(int _1, int _1, List<int> _1, float _1)
+	private void StartInternal(int p1, int p2, List<int> p3, float p4)
 	{
 		m_stepValueList.Clear();
-		if (_1 != null && _1.Count > 0)
+		if (p3 != null && p3.Count > 0)
 		{
-			m_stepValueList.AddRange(_1);
+			m_stepValueList.AddRange(p3);
 		}
 		m_stepValueList.Sort();
-		m_totalTime = _1;
-		m_startValue = _1;
-		m_endValue = _1;
+		m_totalTime = p4;
+		m_startValue = p1;
+		m_endValue = p2;
 		m_curValue = m_startValue;
 		m_isPaused = false;
 		if (!((float)Math.Abs(m_startValue - m_endValue) < 0.0001f))
@@ -82,16 +82,16 @@ public class FillAmountTicker
 		}
 	}
 
-	public void Update(float _1)
+	public void Update(float p1)
 	{
 		if (!m_isStart || m_isPaused)
 		{
 			return;
 		}
-		float num = m_curTime + _1;
+		float num = m_curTime + p1;
 		bool flag = num >= m_totalTime;
-		float num2 = Mathf.Clamp01(num / m_totalTime);
-		m_curValue = (int)Mathf.Lerp(m_startValue, m_endValue, GetValue(num2));
+		float p2 = Mathf.Clamp01(num / m_totalTime);
+		m_curValue = (int)Mathf.Lerp(m_startValue, m_endValue, GetValue(p2));
 		if (flag)
 		{
 			m_curValue = m_endValue;
@@ -99,9 +99,9 @@ public class FillAmountTicker
 		bool flag2 = true;
 		if (m_stepValueList.Count > 1)
 		{
-			float num3 = m_stepValueList.get_Item(0);
-			float num4 = m_stepValueList.get_Item(1);
-			if ((float)m_curValue >= num4)
+			float num2 = m_stepValueList.get_Item(0);
+			float num3 = m_stepValueList.get_Item(1);
+			if ((float)m_curValue >= num3)
 			{
 				m_stepValueList.RemoveAt(0);
 				ChangeFillAmount(1f);
@@ -117,7 +117,7 @@ public class FillAmountTicker
 			}
 			else
 			{
-				ChangeFillAmount(((float)m_curValue - num3) / (num4 - num3));
+				ChangeFillAmount(((float)m_curValue - num2) / (num3 - num2));
 			}
 		}
 		if (!flag2)
@@ -135,47 +135,47 @@ public class FillAmountTicker
 		}
 	}
 
-	private void ChangeFillAmount(float _1)
+	private void ChangeFillAmount(float p1)
 	{
 		if (actionOnFillAmountChanged != null)
 		{
-			actionOnFillAmountChanged(_1);
+			actionOnFillAmountChanged(p1);
 		}
 	}
 
-	private float GetValue(float _1)
+	private float GetValue(float p1)
 	{
 		return curveType switch
 		{
-			ECurveType.Linear => Linear(_1), 
-			ECurveType.SinHalf => SinHalf(_1), 
-			ECurveType.SinQuarter => SinQuarter(_1), 
-			ECurveType.CustomCurve => CustomCurve(_1), 
+			ECurveType.Linear => Linear(p1), 
+			ECurveType.SinHalf => SinHalf(p1), 
+			ECurveType.SinQuarter => SinQuarter(p1), 
+			ECurveType.CustomCurve => CustomCurve(p1), 
 			_ => 0f, 
 		};
 	}
 
-	private float CustomCurve(float _1)
+	private float CustomCurve(float p1)
 	{
 		if (curtomCurve != null)
 		{
-			return curtomCurve.Evaluate(_1);
+			return curtomCurve.Evaluate(p1);
 		}
 		return 0f;
 	}
 
-	private float Linear(float _1)
+	private float Linear(float p1)
 	{
-		return _1;
+		return p1;
 	}
 
-	private float SinQuarter(float _1)
+	private float SinQuarter(float p1)
 	{
-		return Mathf.Sin(_1 * (float)Math.PI / 2f);
+		return Mathf.Sin(p1 * (float)Math.PI / 2f);
 	}
 
-	private float SinHalf(float _1)
+	private float SinHalf(float p1)
 	{
-		return Mathf.Cos(_1 * (float)Math.PI) / 2f + 0.5f;
+		return Mathf.Cos(p1 * (float)Math.PI) / 2f + 0.5f;
 	}
 }

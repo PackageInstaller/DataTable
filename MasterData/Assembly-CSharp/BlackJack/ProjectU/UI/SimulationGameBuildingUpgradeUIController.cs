@@ -36,47 +36,47 @@ public sealed class SimulationGameBuildingUpgradeUIController : UIControllerBase
 
 	public int CurUpgradeHallId { get; set; } = -1;
 
-	public UIProcess CreateShowPanelState(bool _1)
+	public UIProcess CreateShowPanelState(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(SimulationGameInfo _1, int _1)
+	public void UpdateView(SimulationGameInfo p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		m_itemPool.Deactive();
-		foreach (KeyValuePair<int, SimulationGameHallTechInfo> hallTech in _1.HallTechs)
+		foreach (KeyValuePair<int, SimulationGameHallTechInfo> hallTech in p1.HallTechs)
 		{
 			SimulationGameHallTechInfo value = hallTech.Value;
 			int techId = value.TechId;
 			int level = value.Level;
 			ConfigDataSimulationGameHallTechInfo conf = value.Conf;
 			ConfigDataSimulationGameHallTechInfo nextLevel = ConfigDataSimulationGameHallTechInfo.GetNextLevel(techId, level);
-			bool flag = GameStaticVar.gamePlayer._0024Dee(_1, techId, out var _);
-			bool flag2 = nextLevel != null && _1.CurInComes >= nextLevel.ConsumeInCome;
+			bool p3 = GameStaticVar.gamePlayer._0024mfe(p2, techId, out var _);
+			bool p5 = nextLevel != null && p1.CurInComes >= nextLevel.ConsumeInCome;
 			SimulationGameBuildingUpgradeItemUIController simulationGameBuildingUpgradeItemUIController = m_itemPool.Allocate(out var _);
 			if (simulationGameBuildingUpgradeItemUIController == null)
 			{
 				Debug.LogError("[SimulationGameBuildingUpgradeUIController] Allocate item failed");
 				continue;
 			}
-			simulationGameBuildingUpgradeItemUIController.UpdateItem(conf, nextLevel, level, flag2, flag, CurUpgradeHallId == techId);
+			simulationGameBuildingUpgradeItemUIController.UpdateItem(conf, nextLevel, level, p5, p3, CurUpgradeHallId == techId);
 			simulationGameBuildingUpgradeItemUIController.EventOnUpgradeClick = OnItemUpgradeClick;
 		}
 		if (m_moneyText != null)
 		{
-			m_moneyText.text = $"{_1.CurInComes}";
+			m_moneyText.text = $"{p1.CurInComes}";
 		}
 		CurUpgradeHallId = -1;
 	}
 
-	private void OnItemUpgradeClick(int _1)
+	private void OnItemUpgradeClick(int p1)
 	{
-		EventOnUpgradeClick?.Invoke(_1);
+		EventOnUpgradeClick?.Invoke(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()

@@ -35,18 +35,18 @@ public class SpecificItem4ExchangeUIController : UIControllerBase
 		m_itemBtn.AddClickListener(OnItemClick);
 	}
 
-	public void FillInfo(int _1, int _1, bool _1 = false)
+	public void FillInfo(int p1, int p2, bool p3 = false)
 	{
-		m_itemId = _1;
-		UIUtility.SetItemIcon(m_itemIcon, _1);
+		m_itemId = p1;
+		UIUtility.SetItemIcon(m_itemIcon, p1);
 		m_itemCount.SetTextSafely(1);
-		m_countInBag.SetTextSafely(_1);
-		m_timeLimitTag.SetActiveSafely(SpecificMaterialUtility.IsTimeLimitItem(_1, out var _, out var _3));
-		if (!string.IsNullOrEmpty(_3))
+		m_countInBag.SetTextSafely(p2);
+		m_timeLimitTag.SetActiveSafely(SpecificMaterialUtility.IsTimeLimitItem(p1, out var _, out var p5));
+		if (!string.IsNullOrEmpty(p5))
 		{
-			m_timeLimitTag.SetToUIStateExtra(_3);
+			m_timeLimitTag.SetToUIStateExtra(p5);
 		}
-		m_specificTag.SetActiveSafely(_1);
+		m_specificTag.SetActiveSafely(p3);
 	}
 
 	private void OnItemClick()

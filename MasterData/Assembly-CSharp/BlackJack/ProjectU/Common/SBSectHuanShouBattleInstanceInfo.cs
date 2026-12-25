@@ -18,9 +18,9 @@ public class SBSectHuanShouBattleInstanceInfo
 
 	public List<int> CrystalPlateBuffList = new List<int>();
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is SBSectHuanShouBattleInstanceInfo sBSectHuanShouBattleInstanceInfo))
+		if (!(p1 is SBSectHuanShouBattleInstanceInfo sBSectHuanShouBattleInstanceInfo))
 		{
 			return false;
 		}
@@ -32,24 +32,24 @@ public class SBSectHuanShouBattleInstanceInfo
 		{
 			return false;
 		}
-		if (!BattleHepler._0024oeb(CrystalTermBuffList, sBSectHuanShouBattleInstanceInfo.CrystalTermBuffList))
+		if (!BattleHepler._0024uEb(CrystalTermBuffList, sBSectHuanShouBattleInstanceInfo.CrystalTermBuffList))
 		{
-			DebugUtility._0024Qdb("SBSectHuanShouBattleInstanceInfo::Equals CheckListEqual(CrystalTermBuffList, destInfo.CrystalTermBuffList)");
+			DebugUtility._0024wDb("SBSectHuanShouBattleInstanceInfo::Equals CheckListEqual(CrystalTermBuffList, destInfo.CrystalTermBuffList)");
 			return false;
 		}
-		if (!BattleHepler._0024oeb(CrystalPlateBuffList, sBSectHuanShouBattleInstanceInfo.CrystalPlateBuffList))
+		if (!BattleHepler._0024uEb(CrystalPlateBuffList, sBSectHuanShouBattleInstanceInfo.CrystalPlateBuffList))
 		{
-			DebugUtility._0024Qdb("SBSectHuanShouBattleInstanceInfo::Equals CheckListEqual(CrystalPlateBuffList, destInfo.CrystalPlateBuffList)");
+			DebugUtility._0024wDb("SBSectHuanShouBattleInstanceInfo::Equals CheckListEqual(CrystalPlateBuffList, destInfo.CrystalPlateBuffList)");
 			return false;
 		}
-		if (!BattleHepler._0024reb(PropertyInfo, sBSectHuanShouBattleInstanceInfo.PropertyInfo))
+		if (!BattleHepler._0024xEb(PropertyInfo, sBSectHuanShouBattleInstanceInfo.PropertyInfo))
 		{
-			DebugUtility._0024Qdb("SBSectHuanShouBattleInstanceInfo::Equals CheckListEqual(PropertyInfo, destInfo.PropertyInfo)");
+			DebugUtility._0024wDb("SBSectHuanShouBattleInstanceInfo::Equals CheckListEqual(PropertyInfo, destInfo.PropertyInfo)");
 			return false;
 		}
-		if (!BattleHepler._0024reb(ElementInfo, sBSectHuanShouBattleInstanceInfo.ElementInfo))
+		if (!BattleHepler._0024xEb(ElementInfo, sBSectHuanShouBattleInstanceInfo.ElementInfo))
 		{
-			DebugUtility._0024Qdb("SBSectHuanShouBattleInstanceInfo::Equals CheckListEqual(ElementInfo, destInfo.ElementInfo)");
+			DebugUtility._0024wDb("SBSectHuanShouBattleInstanceInfo::Equals CheckListEqual(ElementInfo, destInfo.ElementInfo)");
 			return false;
 		}
 		return true;

@@ -68,20 +68,20 @@ public class ItemBuyInputCtrl : UIControllerBase
 		m_inputCount.onValueChanged.AddListener(OnInputChange);
 	}
 
-	public void Show(GoldWareItemData _1, ItemUIInfo _1, int _1)
+	public void Show(GoldWareItemData p1, ItemUIInfo p2, int p3)
 	{
-		m_curItemDt = _1.itemfix;
-		ShowDesc(_1);
-		mInputCount = MaxCount(_1);
+		m_curItemDt = p1.itemfix;
+		ShowDesc(p2);
+		mInputCount = MaxCount(p3);
 		m_inputCount.text = mInputCount.ToString();
 		UpdatePrice();
 	}
 
-	public void Show(GoldWareItemData _1, BagItem _1, ItemUIInfo _1, int _1)
+	public void Show(GoldWareItemData p1, BagItem p2, ItemUIInfo p3, int p4)
 	{
-		m_curItemDt = _1.itemfix;
-		ShowDesc(_1);
-		mInputCount = MaxCount(_1);
+		m_curItemDt = p1.itemfix;
+		ShowDesc(p3);
+		mInputCount = MaxCount(p4);
 		m_inputCount.text = mInputCount.ToString();
 		UpdatePrice();
 	}
@@ -94,9 +94,9 @@ public class ItemBuyInputCtrl : UIControllerBase
 		}
 	}
 
-	public void OnInputEnd(string _1)
+	public void OnInputEnd(string p1)
 	{
-		if (m_curItemDt != null && int.TryParse(_1, out var result))
+		if (m_curItemDt != null && int.TryParse(p1, out var result))
 		{
 			if (result <= 0)
 			{
@@ -111,7 +111,7 @@ public class ItemBuyInputCtrl : UIControllerBase
 		}
 	}
 
-	public void OnInputChange(string _1)
+	public void OnInputChange(string p1)
 	{
 	}
 
@@ -149,68 +149,68 @@ public class ItemBuyInputCtrl : UIControllerBase
 	{
 		if (m_remindGroup != null)
 		{
-			m_remindGroup.SetActiveSafely(_1: false);
+			m_remindGroup.SetActiveSafely(p2: false);
 		}
 		if (m_curItemDt.LockType == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel || m_curItemDt.LockType == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent || m_curItemDt.LockType == StoreItemUnlockType.StoreItemUnlockType_BuildingLevel)
 		{
-			m_btnBuy.SetActiveSafely(_1: false);
+			m_btnBuy.SetActiveSafely(p2: false);
 			return;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		int num = m_curItemDt._0024oHb(mInputCount, projectUPlayerContext.GetCurrServerTime());
-		m_buyState.ShowBuyPrice(m_curItemDt._0024nHb(), num);
+		int num = m_curItemDt._0024uib(mInputCount, projectUPlayerContext.GetCurrServerTime());
+		m_buyState.ShowBuyPrice(m_curItemDt._0024tib(), num);
 		UpdateNextPrice(m_curItemDt);
 	}
 
-	public int MaxCount(int _1)
+	public int MaxCount(int p1)
 	{
 		if (m_curItemDt == null)
 		{
 			return 0;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		int num = m_curItemDt._0024UHb();
-		int val = ((m_curItemDt._0024uHb() > 0) ? (m_curItemDt._0024uHb() - m_curItemDt._0024THb()) : int.MaxValue);
-		int num2 = m_curItemDt._0024oHb(1, projectUPlayerContext.GetCurrServerTime());
+		int num = m_curItemDt._0024AIb();
+		int val = ((m_curItemDt._0024aIb() > 0) ? (m_curItemDt._0024aIb() - m_curItemDt._0024Zib()) : int.MaxValue);
+		int num2 = m_curItemDt._0024uib(1, projectUPlayerContext.GetCurrServerTime());
 		if (num2 > 0)
 		{
-			num = (int)Math.Min(projectUPlayerContext.GamePlayer._0024ajD(m_curItemDt._0024nHb()) / num2, num);
+			num = (int)Math.Min(projectUPlayerContext.GamePlayer._0024ckD(m_curItemDt._0024tib()) / num2, num);
 		}
-		return Math.Min(val, Math.Max(1, Math.Min(num, _1)));
+		return Math.Min(val, Math.Max(1, Math.Min(num, p1)));
 	}
 
-	private void UpdateNextPrice(FixedStoreItem _1)
+	private void UpdateNextPrice(FixedStoreItem p1)
 	{
-		if (_1 != null && m_remindGroup != null && _1._0024OHb())
+		if (p1 != null && m_remindGroup != null && p1._0024Uib())
 		{
-			int num = _1._0024uHb();
-			if (num <= 0 || num - _1._0024THb() > 1)
+			int num = p1._0024aIb();
+			if (num <= 0 || num - p1._0024Zib() > 1)
 			{
-				m_remindGroup.SetActiveSafely(_1: true);
-				m_nextPrice.SetTextSafely(_1._0024pHb());
-				string text = BagItemHelper._0024kLB(ItemType.ItemType_Currency, (int)_1._0024nHb());
-				m_nextCurrency.SetSpriteSafely(AssetUtility.GetSprite(text));
+				m_remindGroup.SetActiveSafely(p2: true);
+				m_nextPrice.SetTextSafely(p1._0024vib());
+				string p2 = BagItemHelper._0024SmB(ItemType.ItemType_Currency, (int)p1._0024tib());
+				m_nextCurrency.SetSpriteSafely(AssetUtility.GetSprite(p2));
 			}
 		}
 	}
 
-	private void ShowDesc(ItemUIInfo _1)
+	private void ShowDesc(ItemUIInfo p1)
 	{
 		if (m_txtItemDes != null)
 		{
 			if (m_txtItemDes is UnderscoreLinkText)
 			{
-				((UnderscoreLinkText)m_txtItemDes).SetContentText(_1.m_desc);
+				((UnderscoreLinkText)m_txtItemDes).SetContentText(p1.m_desc);
 			}
 			else
 			{
-				m_txtItemDes.text = UnderscoreLinkText.ReplaceLink(_1.m_desc);
+				m_txtItemDes.text = UnderscoreLinkText.ReplaceLink(p1.m_desc);
 			}
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		UIUtility.OnContentLinkTextClick(_1, _1, m_txtItemDes.gameObject);
+		UIUtility.OnContentLinkTextClick(p1, p2, m_txtItemDes.gameObject);
 	}
 }

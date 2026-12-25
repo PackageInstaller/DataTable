@@ -12,10 +12,10 @@ public class AbyssChallengeFinishNetTask : BattleFinishedNetTask
 
 	public List<BagItem> CompletedRewards { get; private set; }
 
-	public AbyssChallengeFinishNetTask(int _1, BattleRecord _1)
+	public AbyssChallengeFinishNetTask(int p1, BattleRecord p2)
 	{
-		m_levelId = _1;
-		m_battleRecord = _1;
+		m_levelId = p1;
+		m_battleRecord = p2;
 		m_autoRetry = true;
 	}
 
@@ -47,10 +47,10 @@ public class AbyssChallengeFinishNetTask : BattleFinishedNetTask
 		return flag;
 	}
 
-	private void OnAbyssChallengeFinishedAck(int _1, List<BagItem> _1)
+	private void OnAbyssChallengeFinishedAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		CompletedRewards = _1;
+		Result = p1;
+		CompletedRewards = p2;
 		OnTransactionComplete();
 	}
 }

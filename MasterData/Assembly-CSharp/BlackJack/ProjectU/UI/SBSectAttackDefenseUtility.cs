@@ -21,29 +21,29 @@ public class SBSectAttackDefenseUtility
 
 	public static void UpdateCityDefenseRedPoint()
 	{
-		IEnumerable<SBSectCityInfo> enumerable = GameStaticVar.gamePlayer._0024saD();
-		SBSectDefenceInfo sBSectDefenceInfo = GameStaticVar.gamePlayer._0024TaD();
+		IEnumerable<SBSectCityInfo> enumerable = GameStaticVar.gamePlayer._0024ubD();
+		SBSectDefenceInfo sBSectDefenceInfo = GameStaticVar.gamePlayer._0024VbD();
 		foreach (SBSectCityInfo item in enumerable)
 		{
 			if (!SBSectHomeUIUtil.IsOnSeason() || SBSectHomeUIUtil.IsInReward())
 			{
-				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_SBSECT_DEFENSE_CITY, 0, item.Id);
+				Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_SBSECT_DEFENSE_CITY, 0, item.Id);
 			}
 			else if (sBSectDefenceInfo == null || sBSectDefenceInfo.CityDefenceInfos == null || !sBSectDefenceInfo.CityDefenceInfos.ContainsKey(item.Id) || sBSectDefenceInfo.CityDefenceInfos.get_Item(item.Id).CharInfos.Count == 0)
 			{
-				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_SBSECT_DEFENSE_CITY, 1, item.Id);
+				Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_SBSECT_DEFENSE_CITY, 1, item.Id);
 			}
 			else
 			{
-				Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_SBSECT_DEFENSE_CITY, 0, item.Id);
+				Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_SBSECT_DEFENSE_CITY, 0, item.Id);
 			}
 		}
 	}
 
 	public static DateTime GetSBSectSeasonEndTime()
 	{
-		int num = GameStaticVar.gamePlayer._0024QDe();
-		if (!DateTime.TryParse(ConfigDataLoader.Instance.GetConfigDataSelfBuildSectSeasonInfo(num).SeasonFinishTime, out var result))
+		int p = GameStaticVar.gamePlayer._0024zEe();
+		if (!DateTime.TryParse(ConfigDataLoader.Instance.GetConfigDataSelfBuildSectSeasonInfo(p).SeasonFinishTime, out var result))
 		{
 			return DateTime.MinValue;
 		}
@@ -60,11 +60,11 @@ public class SBSectAttackDefenseUtility
 		return TimeSpan.Zero;
 	}
 
-	public static ConfigDataSelfBuildSectCityLevelInfo GetCityLevelInfo(int _1, int _1)
+	public static ConfigDataSelfBuildSectCityLevelInfo GetCityLevelInfo(int p1, int p2)
 	{
 		foreach (KeyValuePair<int, ConfigDataSelfBuildSectCityLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSelfBuildSectCityLevelInfo())
 		{
-			if (item.Value.CityId == _1 && item.Value.Level == _1)
+			if (item.Value.CityId == p1 && item.Value.Level == p2)
 			{
 				return item.Value;
 			}
@@ -74,23 +74,23 @@ public class SBSectAttackDefenseUtility
 
 	public static BagItem GetSBSectDefenseRewardItem()
 	{
-		List<BagItem>  = null;
-		int num = GameStaticVar.gamePlayer._0024QDe();
-		ConfigDataSelfBuildSectSeasonInfo configDataSelfBuildSectSeasonInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectSeasonInfo(num);
+		List<BagItem> p = null;
+		int p2 = GameStaticVar.gamePlayer._0024zEe();
+		ConfigDataSelfBuildSectSeasonInfo configDataSelfBuildSectSeasonInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectSeasonInfo(p2);
 		if (configDataSelfBuildSectSeasonInfo != null)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataSelfBuildSectSeasonInfo.EmbattleDropId, out );
+			CommonLogicUtil.ConvertDropIdToBagItemBase(configDataSelfBuildSectSeasonInfo.EmbattleDropId, out p);
 		}
-		if ( == null || .Count <= 0)
+		if (p == null || p.Count <= 0)
 		{
 			return null;
 		}
-		return .get_Item(0);
+		return p.get_Item(0);
 	}
 
 	public static SBSectChallengeInfo GetMatchedValidChallenge()
 	{
-		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
+		SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ife();
 		if (sBSectChallengeInfo != null)
 		{
 			AttackResultData result = Singleton<SBSectAttackResultLocalDataManager>.Instance.GetResult();
@@ -106,7 +106,7 @@ public class SBSectAttackDefenseUtility
 		return null;
 	}
 
-	public static void StartSBSectPVPMatch(UIIntent _1, Action<bool, int> _1)
+	public static void StartSBSectPVPMatch(UIIntent p1, Action<bool, int> p2)
 	{
 		SBSectPVPMatchNetTask netTask = new SBSectPVPMatchNetTask();
 		netTask.EventOnStop += (Task task) =>
@@ -114,20 +114,20 @@ public class SBSectAttackDefenseUtility
 			SBSectPVPMatchNetTask sBSectPVPMatchNetTask = task as SBSectPVPMatchNetTask;
 			if (sBSectPVPMatchNetTask == null || sBSectPVPMatchNetTask.Result != 0)
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(arg1: false, sBSectPVPMatchNetTask?.Result ?? (-99));
+					p2(arg1: false, sBSectPVPMatchNetTask?.Result ?? (-99));
 				}
 			}
 			else
 			{
-				SBSectMatchUserSummary sBSectMatchUserSummary = new SBSectMatchUserSummary(sBSectPVPMatchNetTask.DefenseInfo.PlayerInfo, sBSectPVPMatchNetTask.DefenseSummaryInfo);
-				SBSectPVPMatchUITask.StartUITask(netTask.MatchInstanceId, sBSectPVPMatchNetTask.MatchEndTime, sBSectMatchUserSummary, _1, () =>
+				SBSectMatchUserSummary p3 = new SBSectMatchUserSummary(sBSectPVPMatchNetTask.DefenseInfo.PlayerInfo, sBSectPVPMatchNetTask.DefenseSummaryInfo);
+				SBSectPVPMatchUITask.StartUITask(netTask.MatchInstanceId, sBSectPVPMatchNetTask.MatchEndTime, p3, p1, () =>
 				{
 					UIManager.Instance.FindUITaskWithName(typeof(SBSectPVPMatchUITask).Name)?.ReturnFromRedirectPipLineOnLoadAllResCompleted();
-					if (_1 != null)
+					if (p2 != null)
 					{
-						_1(arg1: true, 0);
+						p2(arg1: true, 0);
 					}
 				});
 			}
@@ -135,57 +135,57 @@ public class SBSectAttackDefenseUtility
 		netTask.Start();
 	}
 
-	public static void RequestSBSectUserRank(string _1, Action<int> _1, Action<int> _1)
+	public static void RequestSBSectUserRank(string p1, Action<int> p2, Action<int> p3)
 	{
-		SBSectUserRankNetTask sBSectUserRankNetTask = new SBSectUserRankNetTask(_1);
+		SBSectUserRankNetTask sBSectUserRankNetTask = new SBSectUserRankNetTask(p1);
 		sBSectUserRankNetTask.EventOnStop += (Task task) =>
 		{
 			SBSectUserRankNetTask sBSectUserRankNetTask2 = task as SBSectUserRankNetTask;
 			if (sBSectUserRankNetTask2 != null && sBSectUserRankNetTask2.Result == 0)
 			{
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1(sBSectUserRankNetTask2.CurRank);
+					p2(sBSectUserRankNetTask2.CurRank);
 				}
 			}
-			else if (_1 != null)
+			else if (p3 != null)
 			{
-				_1(sBSectUserRankNetTask2?.Result ?? (-99));
+				p3(sBSectUserRankNetTask2?.Result ?? (-99));
 			}
 		};
 		sBSectUserRankNetTask.Start();
 	}
 
-	public static void StartSBSectAttackRevenge(ulong _1, UIIntent _1, Action<int> _1 = null)
+	public static void StartSBSectAttackRevenge(ulong p1, UIIntent p2, Action<int> p3 = null)
 	{
-		if (!GameStaticVar.gamePlayer._0024rDe(out var _2, out var _))
+		if (!GameStaticVar.gamePlayer._0024ZEe(out var p4, out var _))
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1(_2);
+				p3(p4);
 			}
 			return;
 		}
-		SBSectBattleRevengeNetTask netTask = new SBSectBattleRevengeNetTask(_1);
+		SBSectBattleRevengeNetTask netTask = new SBSectBattleRevengeNetTask(p1);
 		netTask.EventOnStop += (Task task) =>
 		{
 			SBSectBattleRevengeNetTask sBSectBattleRevengeNetTask = task as SBSectBattleRevengeNetTask;
 			if (sBSectBattleRevengeNetTask == null || sBSectBattleRevengeNetTask.Result != 0)
 			{
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1(sBSectBattleRevengeNetTask?.Result ?? (-99));
+					p3(sBSectBattleRevengeNetTask?.Result ?? (-99));
 				}
 			}
 			else
 			{
-				SBSectMatchUserSummary sBSectMatchUserSummary = new SBSectMatchUserSummary(sBSectBattleRevengeNetTask.DefenseInfo.PlayerInfo, sBSectBattleRevengeNetTask.DefenseSummaryInfo);
-				SBSectPVPMatchUITask.StartUITask(netTask.MatchInstanceId, sBSectBattleRevengeNetTask.MatchEndTime, sBSectMatchUserSummary, _1, () =>
+				SBSectMatchUserSummary p6 = new SBSectMatchUserSummary(sBSectBattleRevengeNetTask.DefenseInfo.PlayerInfo, sBSectBattleRevengeNetTask.DefenseSummaryInfo);
+				SBSectPVPMatchUITask.StartUITask(netTask.MatchInstanceId, sBSectBattleRevengeNetTask.MatchEndTime, p6, p2, () =>
 				{
 					UIManager.Instance.FindUITaskWithName(typeof(SBSectPVPMatchUITask).Name)?.ReturnFromRedirectPipLineOnLoadAllResCompleted();
-					if (_1 != null)
+					if (p3 != null)
 					{
-						_1(0);
+						p3(0);
 					}
 				});
 			}
@@ -196,7 +196,7 @@ public class SBSectAttackDefenseUtility
 	public static Dictionary<int, int> GetDefenseCityCharMapping()
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		SBSectDefenceInfo sBSectDefenceInfo = GameStaticVar.gamePlayer._0024TaD();
+		SBSectDefenceInfo sBSectDefenceInfo = GameStaticVar.gamePlayer._0024VbD();
 		if (sBSectDefenceInfo != null && sBSectDefenceInfo.CityDefenceInfos != null)
 		{
 			foreach (KeyValuePair<int, SBSectCityDefenceInfo> cityDefenceInfo in sBSectDefenceInfo.CityDefenceInfos)
@@ -217,31 +217,31 @@ public class SBSectAttackDefenseUtility
 		return dictionary;
 	}
 
-	public static SBSectOwnerCharOrganState GetMyCharState(int _1, SBSectDenfenseCharInfo4Export _1, Dictionary<int, int> _1)
+	public static SBSectOwnerCharOrganState GetMyCharState(int p1, SBSectDenfenseCharInfo4Export p2, Dictionary<int, int> p3)
 	{
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024yde(_1.CharId);
-		if (staticActor == null || staticActor._0024nLD() == null)
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024GEe(p2.CharId);
+		if (staticActor == null || staticActor._0024pMD() == null)
 		{
 			return SBSectOwnerCharOrganState.NotGet;
 		}
-		if (_1 == null)
+		if (p3 == null)
 		{
-			_1 = GetDefenseCityCharMapping();
+			p3 = GetDefenseCityCharMapping();
 		}
-		if (_1.ContainsKey(_1.CharId) && _1.get_Item(_1.CharId) != _1)
+		if (p3.ContainsKey(p2.CharId) && p3.get_Item(p2.CharId) != p1)
 		{
 			return SBSectOwnerCharOrganState.Occupy;
 		}
 		return SBSectOwnerCharOrganState.Ok;
 	}
 
-	public static string GetSBSectCityDefenseTarget(int _1)
+	public static string GetSBSectCityDefenseTarget(int p1)
 	{
 		string empty = string.Empty;
-		ConfigDataSelfBuildSectCityInfo configDataSelfBuildSectCityInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectCityInfo(_1);
+		ConfigDataSelfBuildSectCityInfo configDataSelfBuildSectCityInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectCityInfo(p1);
 		if (configDataSelfBuildSectCityInfo == null)
 		{
-			Debug.LogError("cityCfg == null:" + _1);
+			Debug.LogError("cityCfg == null:" + p1);
 			return empty;
 		}
 		ConfigDataSelfBuildSectBattleInfo configDataSelfBuildSectBattleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectBattleInfo(configDataSelfBuildSectCityInfo.BattleSceneId);
@@ -253,13 +253,13 @@ public class SBSectAttackDefenseUtility
 		return configDataSelfBuildSectBattleInfo.DefendWinDesc;
 	}
 
-	public static Dictionary<int, string> GetSBSectCityAchievement(int _1)
+	public static Dictionary<int, string> GetSBSectCityAchievement(int p1)
 	{
 		Dictionary<int, string> dictionary = new Dictionary<int, string>();
-		ConfigDataSelfBuildSectCityInfo configDataSelfBuildSectCityInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectCityInfo(_1);
+		ConfigDataSelfBuildSectCityInfo configDataSelfBuildSectCityInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectCityInfo(p1);
 		if (configDataSelfBuildSectCityInfo == null)
 		{
-			Debug.LogError("cityCfg == null:" + _1);
+			Debug.LogError("cityCfg == null:" + p1);
 			return dictionary;
 		}
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataSelfBuildSectCityInfo.BattleSceneId);
@@ -283,16 +283,16 @@ public class SBSectAttackDefenseUtility
 		return dictionary;
 	}
 
-	public static ConfigDataSBSectReputationInfo GetUnlockGateConfig(int _1)
+	public static ConfigDataSBSectReputationInfo GetUnlockGateConfig(int p1)
 	{
-		ConfigDataSBSectReputationSeasonInfo sBSectReputationSeasonInfo = ConfigDataSBSectReputationInfo.GetSBSectReputationSeasonInfo(GameStaticVar.gamePlayer._0024QDe());
+		ConfigDataSBSectReputationSeasonInfo sBSectReputationSeasonInfo = ConfigDataSBSectReputationInfo.GetSBSectReputationSeasonInfo(GameStaticVar.gamePlayer._0024zEe());
 		if (sBSectReputationSeasonInfo == null)
 		{
 			return null;
 		}
 		foreach (KeyValuePair<int, ConfigDataSBSectReputationInfo> item in sBSectReputationSeasonInfo.ReputationLevelInfoMap)
 		{
-			if (item.Value.UnlockFunction.Count > 0 && item.Value.UnlockFunction.get_Item(0).UnlockType == SBSReputationUnlockFuncType.SBSReputationUnlockFuncType_City && item.Value.UnlockFunction.get_Item(0).Param1 == _1)
+			if (item.Value.UnlockFunction.Count > 0 && item.Value.UnlockFunction.get_Item(0).UnlockType == SBSReputationUnlockFuncType.SBSReputationUnlockFuncType_City && item.Value.UnlockFunction.get_Item(0).Param1 == p1)
 			{
 				return item.Value;
 			}

@@ -45,45 +45,45 @@ public class TreasureBoxAutoDecomposeUIController : UIControllerBase
 		m_treasureBoxdeComposedItemPool.Setup(m_decomposedItemProto, m_decomposedItemRoot);
 		m_confirmBtn.AddClickListener(() =>
 		{
-			OnConfirmOrCancelBtnClick(_1: true);
+			OnConfirmOrCancelBtnClick(p1: true);
 		});
 		m_cancelBtn.AddClickListener(() =>
 		{
-			OnConfirmOrCancelBtnClick(_1: false);
+			OnConfirmOrCancelBtnClick(p1: false);
 		});
 	}
 
-	public void ShowUI(List<BagItem> _1, List<ItemInfo> _1)
+	public void ShowUI(List<BagItem> p1, List<ItemInfo> p2)
 	{
 		m_treasureBoxPool.Deactive();
-		foreach (BagItem item in _1)
+		foreach (BagItem item in p1)
 		{
 			m_treasureBoxPool.Allocate().FillInfo(item);
 		}
 		m_treasureBoxdeComposedItemPool.Deactive();
-		foreach (ItemInfo item2 in _1)
+		foreach (ItemInfo item2 in p2)
 		{
 			m_treasureBoxdeComposedItemPool.Allocate().FillInfo(item2);
 		}
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void OnConfirmOrCancelBtnClick(bool _1)
+	private void OnConfirmOrCancelBtnClick(bool p1)
 	{
 		if (ActionOnAutoDecomposeConfirm != null)
 		{
-			ActionOnAutoDecomposeConfirm(_1);
+			ActionOnAutoDecomposeConfirm(p1);
 		}
 	}
 }

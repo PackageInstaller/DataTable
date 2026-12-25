@@ -32,14 +32,14 @@ public sealed class TaiWuXiShuaiBattleTopProcessUICtrl : UIControllerBase
 		Refresh(0, 0, 0, 0, 0, 0, 0);
 	}
 
-	public void Refresh(int _1, int _1, int _1, int _1, int _1, int _1, int _1)
+	public void Refresh(int p1, int p2, int p3, int p4, int p5, int p6, int p7)
 	{
-		m_hpSlider.value = ((_1 <= 0) ? 0f : ((float)_1 / (float)_1));
-		m_spSlider.value = ((_1 <= 0) ? 0f : ((float)_1 / (float)_1));
-		m_hpText.SetTextSafely(_1);
-		m_spText.SetTextSafely(_1);
-		m_vigorText.text = _1.ToString();
-		m_strengthText.text = _1.ToString();
-		m_biteText.text = _1.ToString();
+		m_hpSlider.value = ((p2 <= 0) ? 0f : ((float)p1 / (float)p2));
+		m_spSlider.value = ((p4 <= 0) ? 0f : ((float)p3 / (float)p4));
+		m_hpText.SetTextSafely(p1);
+		m_spText.SetTextSafely(p3);
+		m_vigorText.text = p5.ToString();
+		m_strengthText.text = p6.ToString();
+		m_biteText.text = p7.ToString();
 	}
 }

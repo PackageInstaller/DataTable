@@ -72,25 +72,25 @@ public class TaiWuBattleChapterItemUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateItem(TaiWuUnrealSeaNodeViewData _1, bool _1)
+	public void UpdateItem(TaiWuUnrealSeaNodeViewData p1, bool p2)
 	{
-		m_nodeData = _1;
-		bool flag = _1 != null && _1.IsBattle && _1.IsVisible;
+		m_nodeData = p1;
+		bool flag = p1 != null && p1.IsBattle && p1.IsVisible;
 		gameObject.SetActiveSafely(flag);
 		if (flag)
 		{
 			UpdateNodeTypeState();
-			UpdateCompleteState(_1, _1);
-			UpdateProgressPoints(_1);
-			UpdateDisplayText(_1);
+			UpdateCompleteState(p1, p2);
+			UpdateProgressPoints(p1);
+			UpdateDisplayText(p1);
 		}
 	}
 
-	public void UpdateSelectedState(bool _1)
+	public void UpdateSelectedState(bool p1)
 	{
 		if (m_selectImage != null)
 		{
-			m_selectImage.SetActiveSafely(_1);
+			m_selectImage.SetActiveSafely(p1);
 		}
 	}
 
@@ -99,7 +99,7 @@ public class TaiWuBattleChapterItemUIController : UIControllerBase
 		return TaiWuUnrealSeaUIUtility.GetRectWorldCenter(InfoDummy);
 	}
 
-	private void OnRootButtonClick(UIControllerBase _1)
+	private void OnRootButtonClick(UIControllerBase p1)
 	{
 		if (m_nodeData != null && m_nodeData.IsBattle)
 		{
@@ -112,42 +112,42 @@ public class TaiWuBattleChapterItemUIController : UIControllerBase
 		TaiWuUnrealSeaUIUtility.SetState(m_typeGroupStateController, "Battle");
 	}
 
-	private void UpdateCompleteState(TaiWuUnrealSeaNodeViewData _1, bool _1)
+	private void UpdateCompleteState(TaiWuUnrealSeaNodeViewData p1, bool p2)
 	{
-		UpdateSelectedState(_1);
-		m_contentStateController.SetToUIStateExtra(_1.IsComplete ? "Complete" : "Normal", true);
+		UpdateSelectedState(p2);
+		m_contentStateController.SetToUIStateExtra(p1.IsComplete ? "Complete" : "Normal", p2: true);
 	}
 
-	private void UpdateProgressPoints(TaiWuUnrealSeaNodeViewData _1)
+	private void UpdateProgressPoints(TaiWuUnrealSeaNodeViewData p1)
 	{
-		bool flag = _1 != null && _1.IsBattle && _1.LevelIdList.Count > 1;
+		bool flag = p1 != null && p1.IsBattle && p1.LevelIdList.Count > 1;
 		m_pointObj.SetActiveSafely(flag);
 		if (flag)
 		{
-			UpdateProgressPoint(m_point1StateController, _1, 0);
-			UpdateProgressPoint(m_point2StateController, _1, 1);
+			UpdateProgressPoint(m_point1StateController, p1, 0);
+			UpdateProgressPoint(m_point2StateController, p1, 1);
 		}
 	}
 
-	private static void UpdateProgressPoint(CommonUIStateController _1, TaiWuUnrealSeaNodeViewData _1, int _1)
+	private static void UpdateProgressPoint(CommonUIStateController p1, TaiWuUnrealSeaNodeViewData p2, int p3)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
 			bool flag = false;
-			if (_1 != null && _1.IsBattle && _1 < _1.LevelIdList.Count)
+			if (p2 != null && p2.IsBattle && p3 < p2.LevelIdList.Count)
 			{
-				flag = GameStaticVar.gamePlayer != null && GameStaticVar.gamePlayer._0024ozD(_1.LevelIdList.get_Item(_1));
+				flag = GameStaticVar.gamePlayer != null && GameStaticVar.gamePlayer._0024qae(p2.LevelIdList.get_Item(p3));
 			}
-			TaiWuUnrealSeaUIUtility.SetState(_1, flag ? "Done" : "Undo");
+			TaiWuUnrealSeaUIUtility.SetState(p1, flag ? "Done" : "Undo");
 		}
 	}
 
-	private void UpdateDisplayText(TaiWuUnrealSeaNodeViewData _1)
+	private void UpdateDisplayText(TaiWuUnrealSeaNodeViewData p1)
 	{
 		if (m_nameText != null)
 		{
-			m_nameText.text = _1.DisplayName;
+			m_nameText.text = p1.DisplayName;
 		}
-		m_nameNumText.SetTextSafely(_1.UnrealSeaInfo.Name);
+		m_nameNumText.SetTextSafely(p1.UnrealSeaInfo.Name);
 	}
 }

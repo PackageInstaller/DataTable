@@ -61,12 +61,12 @@ public sealed class ProTianDiJourneyActivityParticipateRecord : IMessage<ProTian
 	}
 
 	[DebuggerNonUserCode]
-	public ProTianDiJourneyActivityParticipateRecord(ProTianDiJourneyActivityParticipateRecord _1)
+	public ProTianDiJourneyActivityParticipateRecord(ProTianDiJourneyActivityParticipateRecord p1)
 		: this()
 	{
-		ActivityId_ = _1.ActivityId_;
-		LastTime_ = _1.LastTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ActivityId_ = p1.ActivityId_;
+		LastTime_ = p1.LastTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProTianDiJourneyActivityParticipateRecord : IMessage<ProTian
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTianDiJourneyActivityParticipateRecord);
+		return Equals(p1 as ProTianDiJourneyActivityParticipateRecord);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTianDiJourneyActivityParticipateRecord _1)
+	public bool Equals(ProTianDiJourneyActivityParticipateRecord p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (LastTime != _1.LastTime)
+		if (LastTime != p1.LastTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProTianDiJourneyActivityParticipateRecord : IMessage<ProTian
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ActivityId);
 		}
 		if (LastTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(LastTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(LastTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProTianDiJourneyActivityParticipateRecord : IMessage<ProTian
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTianDiJourneyActivityParticipateRecord _1)
+	public void MergeFrom(ProTianDiJourneyActivityParticipateRecord p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ActivityId != 0)
+			if (p1.ActivityId != 0)
 			{
-				ActivityId = _1.ActivityId;
+				ActivityId = p1.ActivityId;
 			}
-			if (_1.LastTime != 0L)
+			if (p1.LastTime != 0L)
 			{
-				LastTime = _1.LastTime;
+				LastTime = p1.LastTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 16u:
-				LastTime = _1.ReadInt64();
+				LastTime = p1.ReadInt64();
 				break;
 			}
 		}

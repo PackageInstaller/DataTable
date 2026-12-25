@@ -33,20 +33,20 @@ public class XiYouChooseEventChooseItemUIController : UIControllerBase
 
 	public int ErrorCode { get; private set; }
 
-	public void UpdateView(ConfigDataXiyouChooseEffectInfo _1, bool _1, int _1)
+	public void UpdateView(ConfigDataXiyouChooseEffectInfo p1, bool p2, int p3)
 	{
-		EffectInfo = _1;
-		IsValid = _1;
-		ErrorCode = _1;
-		m_name.SetTextSafely(_1.Name);
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Normal" : "Grey", false, false);
+		EffectInfo = p1;
+		IsValid = p2;
+		ErrorCode = p3;
+		m_name.SetTextSafely(p1.Name);
+		m_stateCtrl.SetToUIStateExtra(p2 ? "Normal" : "Grey", p2: false, p3: false);
 		UpdateDesc();
 	}
 
-	public void SetSelected(bool _1, bool _1)
+	public void SetSelected(bool p1, bool p2)
 	{
-		IsSelected = _1;
-		m_selectStateCtrl.SetToUIStateExtra(_1 ? "Select" : "Unselect", _1);
+		IsSelected = p1;
+		m_selectStateCtrl.SetToUIStateExtra(p1 ? "Select" : "Unselect", p2);
 		UpdateDesc();
 	}
 

@@ -78,13 +78,13 @@ public sealed class ConfigDataDeviceSystemInfo : IMessage<ConfigDataDeviceSystem
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDeviceSystemInfo(ConfigDataDeviceSystemInfo _1)
+	public ConfigDataDeviceSystemInfo(ConfigDataDeviceSystemInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GpuNameMatchStr_ = _1.GpuNameMatchStr_;
-		DeviceRatingLevel_ = _1.DeviceRatingLevel_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GpuNameMatchStr_ = p1.GpuNameMatchStr_;
+		DeviceRatingLevel_ = p1.DeviceRatingLevel_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ConfigDataDeviceSystemInfo : IMessage<ConfigDataDeviceSystem
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDeviceSystemInfo);
+		return Equals(p1 as ConfigDataDeviceSystemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDeviceSystemInfo _1)
+	public bool Equals(ConfigDataDeviceSystemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GpuNameMatchStr != _1.GpuNameMatchStr)
+		if (GpuNameMatchStr != p1.GpuNameMatchStr)
 		{
 			return false;
 		}
-		if (DeviceRatingLevel != _1.DeviceRatingLevel)
+		if (DeviceRatingLevel != p1.DeviceRatingLevel)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ConfigDataDeviceSystemInfo : IMessage<ConfigDataDeviceSystem
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GpuNameMatchStr.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(GpuNameMatchStr);
+			p1.WriteRawTag(26);
+			p1.WriteString(GpuNameMatchStr);
 		}
 		if (DeviceRatingLevel != DeviceRatingLevel.DeviceRatingLevel_UnSupported)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)DeviceRatingLevel);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)DeviceRatingLevel);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ConfigDataDeviceSystemInfo : IMessage<ConfigDataDeviceSystem
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDeviceSystemInfo _1)
+	public void MergeFrom(ConfigDataDeviceSystemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.GpuNameMatchStr.Length != 0)
+			if (p1.GpuNameMatchStr.Length != 0)
 			{
-				GpuNameMatchStr = _1.GpuNameMatchStr;
+				GpuNameMatchStr = p1.GpuNameMatchStr;
 			}
-			if (_1.DeviceRatingLevel != DeviceRatingLevel.DeviceRatingLevel_UnSupported)
+			if (p1.DeviceRatingLevel != DeviceRatingLevel.DeviceRatingLevel_UnSupported)
 			{
-				DeviceRatingLevel = _1.DeviceRatingLevel;
+				DeviceRatingLevel = p1.DeviceRatingLevel;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				GpuNameMatchStr = string.Intern(_1.ReadString());
+				GpuNameMatchStr = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				DeviceRatingLevel_ = (DeviceRatingLevel)_1.ReadEnum();
+				DeviceRatingLevel_ = (DeviceRatingLevel)p1.ReadEnum();
 				break;
 			}
 		}

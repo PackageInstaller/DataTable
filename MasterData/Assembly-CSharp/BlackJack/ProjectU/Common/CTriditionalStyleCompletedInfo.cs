@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class CTriditionalStyleCompletedInfo
 {
 	[CompilerGenerated]
-	private int _0024JBA;
+	private int _0024BcA;
 
 	[CompilerGenerated]
-	private List<CharSimpleInfo> _0024kBA;
+	private List<CharSimpleInfo> _0024ccA;
 
 	public int EntryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024JBA;
+			return _0024BcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JBA = value;
+			_0024BcA = value;
 		}
 	}
 
@@ -30,18 +30,18 @@ public class CTriditionalStyleCompletedInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kBA;
+			return _0024ccA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kBA = value;
+			_0024ccA = value;
 		}
 	}
 
-	public CTriditionalStyleCompletedInfo(int _1)
+	public CTriditionalStyleCompletedInfo(int p1)
 	{
-		EntryId = _1;
+		EntryId = p1;
 		CharInfos = new List<CharSimpleInfo>();
 	}
 }

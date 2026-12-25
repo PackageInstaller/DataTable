@@ -23,18 +23,18 @@ public class FishGameFlyItemCtrl : UIControllerBase
 	[AutoBind("./Item/Image", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_image;
 
-	public void Show(Transform _1, ConfigDataFishInfo _1, Action _1)
+	public void Show(Transform p1, ConfigDataFishInfo p2, Action p3)
 	{
-		m_image.sprite = AssetUtility.GetSprite(_1.Icon);
+		m_image.sprite = AssetUtility.GetSprite(p2.Icon);
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
-		RectTransform rectTransform = gameObject.transform as RectTransform;
-		Vector2 vector = UIUtility.WorldToLocalPosition(_1.position, uiSceneGroup1Camera, rectTransform, uiSceneGroup1Camera);
+		RectTransform p4 = gameObject.transform as RectTransform;
+		Vector2 vector = UIUtility.WorldToLocalPosition(p1.position, uiSceneGroup1Camera, p4, uiSceneGroup1Camera);
 		m_item.from = vector;
-		m_ctrl.SetToUIStateExtra("FishFly", _1: false, _1: true, delegate
+		m_ctrl.SetToUIStateExtra("FishFly", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 		});
 	}

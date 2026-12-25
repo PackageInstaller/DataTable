@@ -13,11 +13,11 @@ public class SceneAddTest : MonoSingleton<SceneAddTest>
 
 	private bool bOpen = true;
 
-	public void StartLoad(string _1)
+	public void StartLoad(string p1)
 	{
 		roots.Clear();
 		additives.Clear();
-		msSceneName = _1;
+		msSceneName = p1;
 		GameObject[] rootGameObjects = SceneManager.GetActiveScene().GetRootGameObjects();
 		foreach (GameObject gameObject in rootGameObjects)
 		{
@@ -30,13 +30,13 @@ public class SceneAddTest : MonoSingleton<SceneAddTest>
 		SceneManager.LoadScene(msSceneName, LoadSceneMode.Additive);
 	}
 
-	private void OnFinishLoaded(Scene _1, LoadSceneMode _1)
+	private void OnFinishLoaded(Scene p1, LoadSceneMode p2)
 	{
-		if (!_1.isLoaded || !_1.name.Equals(msSceneName) || _1 != LoadSceneMode.Additive)
+		if (!p1.isLoaded || !p1.name.Equals(msSceneName) || p2 != LoadSceneMode.Additive)
 		{
 			return;
 		}
-		GameObject[] rootGameObjects = _1.GetRootGameObjects();
+		GameObject[] rootGameObjects = p1.GetRootGameObjects();
 		foreach (GameObject gameObject in rootGameObjects)
 		{
 			if (gameObject.activeSelf)
@@ -48,15 +48,15 @@ public class SceneAddTest : MonoSingleton<SceneAddTest>
 		SceneManager.sceneLoaded -= OnFinishLoaded;
 	}
 
-	public void Toggle(bool _1)
+	public void Toggle(bool p1)
 	{
 		foreach (GameObject root in roots)
 		{
-			root.SetActive(_1);
+			root.SetActive(p1);
 		}
 		foreach (GameObject additive in additives)
 		{
-			additive.SetActive(!_1);
+			additive.SetActive(!p1);
 		}
 	}
 

@@ -1,0 +1,45 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum TalismanBattleEffectConditionType
+{
+	[OriginalName("TalismanBattleEffectConditionType_Unknow")]
+	TalismanBattleEffectConditionType_Unknow,
+	[OriginalName("TalismanBattleEffectConditionType_Career")]
+	TalismanBattleEffectConditionType_Career,
+	[OriginalName("TalismanBattleEffectConditionType_ActionGreatAndEqual")]
+	TalismanBattleEffectConditionType_ActionGreatAndEqual,
+	[OriginalName("TalismanBattleEffectConditionType_BufIsActive")]
+	TalismanBattleEffectConditionType_BufIsActive,
+	[OriginalName("TalismanBattleEffectConditionType_LastAction")]
+	TalismanBattleEffectConditionType_LastAction,
+	[OriginalName("TalismanBattleEffectConditionType_PreActionCareer")]
+	TalismanBattleEffectConditionType_PreActionCareer,
+	[OriginalName("TalismanBattleEffectConditionType_DamageFlag")]
+	TalismanBattleEffectConditionType_DamageFlag,
+	[OriginalName("TalismanBattleEffectConditionType_MoveDistanceGreatAndEqual")]
+	TalismanBattleEffectConditionType_MoveDistanceGreatAndEqual,
+	[OriginalName("TalismanBattleEffectConditionType_FirstAction")]
+	TalismanBattleEffectConditionType_FirstAction,
+	[OriginalName("TalismanBattleEffectConditionType_IsAngerSkill")]
+	TalismanBattleEffectConditionType_IsAngerSkill,
+	[OriginalName("TalismanBattleEffectConditionType_OneActionKillCount")]
+	TalismanBattleEffectConditionType_OneActionKillCount,
+	[OriginalName("TalismanBattleEffectConditionType_OddAction")]
+	TalismanBattleEffectConditionType_OddAction,
+	[OriginalName("TalismanBattleEffectConditionType_EvenAction")]
+	TalismanBattleEffectConditionType_EvenAction,
+	[OriginalName("TalismanBattleEffectConditionType_NoDamage")]
+	TalismanBattleEffectConditionType_NoDamage,
+	[OriginalName("TalismanBattleEffectConditionType_ActionCompare")]
+	TalismanBattleEffectConditionType_ActionCompare,
+	[OriginalName("TalismanBattleEffectConditionType_IsSkillGroup")]
+	TalismanBattleEffectConditionType_IsSkillGroup,
+	[OriginalName("TalismanBattleEffectConditionType_BattleTurnCompare")]
+	TalismanBattleEffectConditionType_BattleTurnCompare,
+	[OriginalName("TalismanBattleEffectConditionType_Gender")]
+	TalismanBattleEffectConditionType_Gender,
+	[OriginalName("TalismanBattleEffectConditionType_SingleActionCompare")]
+	TalismanBattleEffectConditionType_SingleActionCompare
+}

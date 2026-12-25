@@ -8,286 +8,286 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompSkillEnv : BattleActorCompBase, IBattleActorCompSkillEnv, ISkillEnv, IBattleActorComp, ICommonActorComp
 {
-	private IBattleActorBufContainer _0024mL;
+	private IBattleActorBufContainer _0024ML;
 
-	private IBattleActorCompEventPipe _0024ML;
+	private IBattleActorCompEventPipe _0024nL;
 
-	private IPropertiesProvider _0024nL;
+	private IPropertiesProvider _0024NL;
 
-	private IBattleActorCompSkill _0024NL;
+	private IBattleActorCompSkill _0024oL;
 
-	public BattleActorCompSkillEnv(IBattleActorCompOwner _1)
-		: base(_1)
+	public BattleActorCompSkillEnv(IBattleActorCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
-		_0024NL = m_owner._0024UsC();
+		_0024oL = m_owner._0024ttC();
 		if (m_owner is BattleActorChar)
 		{
-			_0024mL = (m_owner as IBattleActorCharCompOwner)._0024TsC();
+			_0024ML = (m_owner as IBattleActorCharCompOwner)._0024stC();
 		}
-		_0024ML = m_owner._0024QsC();
-		_0024nL = m_owner._0024RsC();
+		_0024nL = m_owner._0024ptC();
+		_0024NL = m_owner._0024qtC();
 		return true;
 	}
 
-	public IBattleActorEnv _0024gQC()
+	public IBattleActorEnv _0024ERC()
 	{
-		return m_owner._0024qsC();
+		return m_owner._0024OtC();
 	}
 
-	private bool _0024GQC(BattleActorBase _1)
+	private bool _0024fRC(BattleActorBase p1)
 	{
-		return _0024XX(_1);
+		return _0024ay(p1);
 	}
 
-	bool ISkillEnv._0024VTC(BattleActorBase _1)
+	bool ISkillEnv._0024wUC(BattleActorBase p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $GQC
-		return this._0024GQC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $fRC
+		return this._0024fRC(p1);
 	}
 
-	private bool _0024XX(BattleActorBase _1)
+	private bool _0024ay(BattleActorBase p1)
 	{
-		BattleTeamType battleTeamType = m_compBasicCtx._0024gFC();
-		BattleTeamType battleTeamType2 = _1._0024gFC();
-		return BattleTeamTypeRelationship._0024HyA(battleTeamType, battleTeamType2);
+		BattleTeamType p2 = m_compBasicCtx._0024BGC();
+		BattleTeamType p3 = p1._0024BGC();
+		return BattleTeamTypeRelationship._0024BYA(p2, p3);
 	}
 
-	private bool _0024hQC(BattleActorBase _1)
+	private bool _0024FRC(BattleActorBase p1)
 	{
-		return _0024yX(_1);
+		return _0024Ay(p1);
 	}
 
-	bool ISkillEnv._0024wTC(BattleActorBase _1)
+	bool ISkillEnv._0024WUC(BattleActorBase p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $hQC
-		return this._0024hQC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $FRC
+		return this._0024FRC(p1);
 	}
 
-	private bool _0024yX(BattleActorBase _1)
+	private bool _0024Ay(BattleActorBase p1)
 	{
-		BattleTeamType battleTeamType = m_compBasicCtx._0024gFC();
-		BattleTeamType battleTeamType2 = _1._0024gFC();
-		return !BattleTeamTypeRelationship._0024HyA(battleTeamType, battleTeamType2);
+		BattleTeamType p2 = m_compBasicCtx._0024BGC();
+		BattleTeamType p3 = p1._0024BGC();
+		return !BattleTeamTypeRelationship._0024BYA(p2, p3);
 	}
 
-	private bool _0024HQC(BattleActorBase _1)
+	private bool _0024gRC(BattleActorBase p1)
 	{
-		return _1._0024aFC() != BattleActorType.Invalid;
+		return p1._0024VgC() != BattleActorType.Invalid;
 	}
 
-	bool ISkillEnv._0024WTC(BattleActorBase _1)
+	bool ISkillEnv._0024xUC(BattleActorBase p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $HQC
-		return this._0024HQC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $gRC
+		return this._0024gRC(p1);
 	}
 
-	private void _0024iQC(IEnumerator _1)
+	private void _0024GRC(IEnumerator p1)
 	{
-		m_owner._0024qsC()._0024pfd(_1);
+		m_owner._0024OtC()._0024rgd(p1);
 	}
 
-	void ISkillEnv._0024xTC(IEnumerator _1)
+	void ISkillEnv._0024XUC(IEnumerator p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $iQC
-		this._0024iQC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $GRC
+		this._0024GRC(p1);
 	}
 
-	private List<ActorBufBase> _0024IQC(BufFuncType _1)
+	private List<ActorBufBase> _0024hRC(BufFuncType p1)
 	{
-		if (_0024mL == null)
+		if (_0024ML == null)
 		{
 			return EnumerableEmptyRefs.EmptyBufLst;
 		}
-		return _0024mL._0024RgC(_1);
+		return _0024ML._0024NhC(p1);
 	}
 
-	List<ActorBufBase> ISkillEnv._0024XTC(BufFuncType _1)
+	List<ActorBufBase> ISkillEnv._0024yUC(BufFuncType p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $IQC
-		return this._0024IQC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $hRC
+		return this._0024hRC(p1);
 	}
 
-	private List<ActorBufBase> _0024jQC()
+	private List<ActorBufBase> _0024HRC()
 	{
-		if (_0024mL == null)
+		if (_0024ML == null)
 		{
 			return EnumerableEmptyRefs.EmptyBufLst;
 		}
-		return _0024mL._0024PgC();
+		return _0024ML._0024LhC();
 	}
 
-	List<ActorBufBase> ISkillEnv._0024yTC()
+	List<ActorBufBase> ISkillEnv._0024YUC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $jQC
-		return this._0024jQC();
+		//ILSpy generated this explicit interface implementation from .override directive in $HRC
+		return this._0024HRC();
 	}
 
-	private ActorSkillBase _0024JQC(int _1)
+	private ActorSkillBase _0024iRC(int p1)
 	{
-		return _0024NL._0024thC(_1);
+		return _0024oL._0024piC(p1);
 	}
 
-	ActorSkillBase ISkillEnv._0024YTC(int _1)
+	ActorSkillBase ISkillEnv._0024zUC(int p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $JQC
-		return this._0024JQC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $iRC
+		return this._0024iRC(p1);
 	}
 
-	private BattleGrid _0024kQC(Grid2D _1)
+	private BattleGrid _0024IRC(Grid2D p1)
 	{
-		return m_owner._0024qsC()._0024tEd(_1);
+		return m_owner._0024OtC()._0024vFd(p1);
 	}
 
-	BattleGrid ISkillEnv._0024zTC(Grid2D _1)
+	BattleGrid ISkillEnv._0024ZUC(Grid2D p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $kQC
-		return this._0024kQC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $IRC
+		return this._0024IRC(p1);
 	}
 
-	private BattleGrid _0024KQC(int _1, int _1)
+	private BattleGrid _0024jRC(int p1, int p2)
 	{
-		return m_owner._0024qsC()._0024jzc(_1, _1);
+		return m_owner._0024OtC()._0024eaC(p1, p2);
 	}
 
-	BattleGrid ISkillEnv._0024ZTC(int _1, int _1)
+	BattleGrid ISkillEnv._0024avC(int p1, int p2)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $KQC
-		return this._0024KQC(_1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $jRC
+		return this._0024jRC(p1, p2);
 	}
 
-	public BattleGrid[,] _0024lQC()
+	public BattleGrid[,] _0024JRC()
 	{
-		return m_compMap._0024ceC();
+		return m_compMap._0024XEC();
 	}
 
-	private BattleActorChar _0024LQC()
+	private BattleActorChar _0024kRC()
 	{
 		return m_owner as BattleActorChar;
 	}
 
-	BattleActorChar ISkillEnv._0024auC()
+	BattleActorChar ISkillEnv._0024AvC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $LQC
-		return this._0024LQC();
+		//ILSpy generated this explicit interface implementation from .override directive in $kRC
+		return this._0024kRC();
 	}
 
-	private BattleActorBase _0024mQC()
+	private BattleActorBase _0024KRC()
 	{
 		return m_owner as BattleActorBase;
 	}
 
-	BattleActorBase ISkillEnv._0024AuC()
+	BattleActorBase ISkillEnv._0024bvC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $mQC
-		return this._0024mQC();
+		//ILSpy generated this explicit interface implementation from .override directive in $KRC
+		return this._0024KRC();
 	}
 
-	private ListUsePool<BattleGrid> _0024MQC(BattleGrid _1, SkillFormType _1, BattleDir? _1, bool _1, bool _1, int _1)
+	private ListUsePool<BattleGrid> _0024lRC(BattleGrid p1, SkillFormType p2, BattleDir? p3, bool p4, bool p5, int p6)
 	{
-		IBattleActorEnv battleActorEnv = m_owner._0024qsC();
-		if (_1 && _0024YX(_1))
+		IBattleActorEnv p7 = m_owner._0024OtC();
+		if (p4 && _0024by(p2))
 		{
-			_1 = m_owner._0024ssC()._0024SFC();
-			_1 = true;
+			p1 = m_owner._0024QtC()._0024oGC();
+			p5 = true;
 		}
-		return SkillFormHelper._0024by(battleActorEnv, _1, _1, _1, _1, _1, _1);
+		return SkillFormHelper._0024Dy(p7, p1, p2, p3, p4, p5, p6);
 	}
 
-	ListUsePool<BattleGrid> ISkillEnv._0024buC(BattleGrid _1, SkillFormType _1, BattleDir? _1, bool _1, bool _1, int _1)
+	ListUsePool<BattleGrid> ISkillEnv._0024BvC(BattleGrid p1, SkillFormType p2, BattleDir? p3, bool p4, bool p5, int p6)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $MQC
-		return this._0024MQC(_1, _1, _1, _1, _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $lRC
+		return this._0024lRC(p1, p2, p3, p4, p5, p6);
 	}
 
-	private bool _0024YX(SkillFormType _1)
+	private bool _0024by(SkillFormType p1)
 	{
-		if (_1 != SkillFormType.SkillFormType_FanShaped1 && _1 != SkillFormType.SkillFormType_FanShaped2 && _1 != SkillFormType.SkillFormType_FanShaped3 && _1 != SkillFormType.SkillFormType_FanShaped4 && _1 != SkillFormType.SkillFormType_FanShaped5 && _1 != SkillFormType.SkillFormType_FanShaped6 && _1 != SkillFormType.SkillFormType_FanShaped7 && _1 != SkillFormType.SkillFormType_FanShaped8 && _1 != SkillFormType.SkillFormType_FanShaped9 && _1 != SkillFormType.SkillFormType_FanShaped10 && _1 != SkillFormType.SkillFormType_FanShaped11)
+		if (p1 != SkillFormType.SkillFormType_FanShaped1 && p1 != SkillFormType.SkillFormType_FanShaped2 && p1 != SkillFormType.SkillFormType_FanShaped3 && p1 != SkillFormType.SkillFormType_FanShaped4 && p1 != SkillFormType.SkillFormType_FanShaped5 && p1 != SkillFormType.SkillFormType_FanShaped6 && p1 != SkillFormType.SkillFormType_FanShaped7 && p1 != SkillFormType.SkillFormType_FanShaped8 && p1 != SkillFormType.SkillFormType_FanShaped9 && p1 != SkillFormType.SkillFormType_FanShaped10 && p1 != SkillFormType.SkillFormType_FanShaped11)
 		{
-			return _1 == SkillFormType.SkillFormType_FanShaped12;
+			return p1 == SkillFormType.SkillFormType_FanShaped12;
 		}
 		return true;
 	}
 
-	private ListUsePool<BattleGrid> _0024nQC(BattleGrid _1, SkillFormType _1, BattleDir? _1)
+	private ListUsePool<BattleGrid> _0024LRC(BattleGrid p1, SkillFormType p2, BattleDir? p3)
 	{
-		return SkillFormHelper._0024By(m_owner._0024qsC(), _1, _1, _1);
+		return SkillFormHelper._0024ey(m_owner._0024OtC(), p1, p2, p3);
 	}
 
-	ListUsePool<BattleGrid> ISkillEnv._0024BuC(BattleGrid _1, SkillFormType _1, BattleDir? _1)
+	ListUsePool<BattleGrid> ISkillEnv._0024cvC(BattleGrid p1, SkillFormType p2, BattleDir? p3)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $nQC
-		return this._0024nQC(_1, _1, _1);
+		//ILSpy generated this explicit interface implementation from .override directive in $LRC
+		return this._0024LRC(p1, p2, p3);
 	}
 
-	private void _0024NQC(ActionProcess _1)
+	private void _0024mRC(ActionProcess p1)
 	{
-		m_env._0024YDC(_1);
+		m_env._0024uEC(p1);
 	}
 
-	void ISkillEnv._0024cuC(ActionProcess _1)
+	void ISkillEnv._0024CvC(ActionProcess p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $NQC
-		this._0024NQC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $mRC
+		this._0024mRC(p1);
 	}
 
-	private void _0024oQC(IEnumerable<ActionProcess> _1)
+	private void _0024MRC(IEnumerable<ActionProcess> p1)
 	{
-		foreach (ActionProcess item in _1)
+		foreach (ActionProcess item in p1)
 		{
-			m_env._0024YDC(item);
+			m_env._0024uEC(item);
 		}
 	}
 
-	void ISkillEnv._0024CuC(IEnumerable<ActionProcess> _1)
+	void ISkillEnv._0024dvC(IEnumerable<ActionProcess> p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $oQC
-		this._0024oQC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $MRC
+		this._0024MRC(p1);
 	}
 
-	private void _0024OQC()
+	private void _0024nRC()
 	{
-		m_env._0024ked();
+		m_env._0024mfd();
 	}
 
-	void ISkillEnv._0024duC()
+	void ISkillEnv._0024DvC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $OQC
-		this._0024OQC();
+		//ILSpy generated this explicit interface implementation from .override directive in $nRC
+		this._0024nRC();
 	}
 
-	private void _0024pQC(LogicEvent _1)
+	private void _0024NRC(LogicEvent p1)
 	{
-		_0024ML._0024sFC(_1);
+		_0024nL._0024NGC(p1);
 	}
 
-	void ISkillEnv._0024DuC(LogicEvent _1)
+	void ISkillEnv._0024evC(LogicEvent p1)
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $pQC
-		this._0024pQC(_1);
+		//ILSpy generated this explicit interface implementation from .override directive in $NRC
+		this._0024NRC(p1);
 	}
 
-	public IPropertiesGet _0024PQC(ActorSkillBase _1)
+	public IPropertiesGet _0024oRC(ActorSkillBase p1)
 	{
-		PropertiesCalculater obj = m_owner._0024FfC()._0024ppC() as PropertiesCalculater;
-		obj._0024Lw(_0024nL);
-		obj._0024Lw(_1);
+		PropertiesCalculater obj = m_owner._0024bgC()._0024NqC() as PropertiesCalculater;
+		obj._0024nw(_0024NL);
+		obj._0024nw(p1);
 		return obj;
 	}
 
-	public bool _0024zX()
+	public bool _0024By()
 	{
 		throw new NotImplementedException();
 	}
 
-	public PropertiesCache _0024ZX()
+	public PropertiesCache _0024cy()
 	{
 		throw new NotImplementedException();
 	}

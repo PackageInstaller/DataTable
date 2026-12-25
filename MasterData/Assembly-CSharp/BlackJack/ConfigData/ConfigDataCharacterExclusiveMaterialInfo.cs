@@ -108,18 +108,18 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterExclusiveMaterialInfo(ConfigDataCharacterExclusiveMaterialInfo _1)
+	public ConfigDataCharacterExclusiveMaterialInfo(ConfigDataCharacterExclusiveMaterialInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		InnerPowerMaterialId_ = _1.InnerPowerMaterialId_.Clone();
-		DivineWeaponMaterialId_ = _1.DivineWeaponMaterialId_.Clone();
-		InnerForceMaterialId_ = _1.InnerForceMaterialId_.Clone();
-		ArcaneSkillMaterialId_ = _1.ArcaneSkillMaterialId_.Clone();
-		StarCrystalAttackSSR_ = _1.StarCrystalAttackSSR_.Clone();
-		StarCrystalDefendSSR_ = _1.StarCrystalDefendSSR_.Clone();
-		StarCrystalHpSSR_ = _1.StarCrystalHpSSR_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		InnerPowerMaterialId_ = p1.InnerPowerMaterialId_.Clone();
+		DivineWeaponMaterialId_ = p1.DivineWeaponMaterialId_.Clone();
+		InnerForceMaterialId_ = p1.InnerForceMaterialId_.Clone();
+		ArcaneSkillMaterialId_ = p1.ArcaneSkillMaterialId_.Clone();
+		StarCrystalAttackSSR_ = p1.StarCrystalAttackSSR_.Clone();
+		StarCrystalDefendSSR_ = p1.StarCrystalDefendSSR_.Clone();
+		StarCrystalHpSSR_ = p1.StarCrystalHpSSR_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,55 +129,55 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterExclusiveMaterialInfo);
+		return Equals(p1 as ConfigDataCharacterExclusiveMaterialInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterExclusiveMaterialInfo _1)
+	public bool Equals(ConfigDataCharacterExclusiveMaterialInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!InnerPowerMaterialId_.Equals(_1.InnerPowerMaterialId_))
+		if (!InnerPowerMaterialId_.Equals(p1.InnerPowerMaterialId_))
 		{
 			return false;
 		}
-		if (!DivineWeaponMaterialId_.Equals(_1.DivineWeaponMaterialId_))
+		if (!DivineWeaponMaterialId_.Equals(p1.DivineWeaponMaterialId_))
 		{
 			return false;
 		}
-		if (!InnerForceMaterialId_.Equals(_1.InnerForceMaterialId_))
+		if (!InnerForceMaterialId_.Equals(p1.InnerForceMaterialId_))
 		{
 			return false;
 		}
-		if (!ArcaneSkillMaterialId_.Equals(_1.ArcaneSkillMaterialId_))
+		if (!ArcaneSkillMaterialId_.Equals(p1.ArcaneSkillMaterialId_))
 		{
 			return false;
 		}
-		if (!StarCrystalAttackSSR_.Equals(_1.StarCrystalAttackSSR_))
+		if (!StarCrystalAttackSSR_.Equals(p1.StarCrystalAttackSSR_))
 		{
 			return false;
 		}
-		if (!StarCrystalDefendSSR_.Equals(_1.StarCrystalDefendSSR_))
+		if (!StarCrystalDefendSSR_.Equals(p1.StarCrystalDefendSSR_))
 		{
 			return false;
 		}
-		if (!StarCrystalHpSSR_.Equals(_1.StarCrystalHpSSR_))
+		if (!StarCrystalHpSSR_.Equals(p1.StarCrystalHpSSR_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -209,23 +209,23 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		InnerPowerMaterialId_.WriteTo(_1, _repeated_InnerPowerMaterialId_codec);
-		DivineWeaponMaterialId_.WriteTo(_1, _repeated_DivineWeaponMaterialId_codec);
-		InnerForceMaterialId_.WriteTo(_1, _repeated_InnerForceMaterialId_codec);
-		ArcaneSkillMaterialId_.WriteTo(_1, _repeated_ArcaneSkillMaterialId_codec);
-		StarCrystalAttackSSR_.WriteTo(_1, _repeated_StarCrystalAttackSSR_codec);
-		StarCrystalDefendSSR_.WriteTo(_1, _repeated_StarCrystalDefendSSR_codec);
-		StarCrystalHpSSR_.WriteTo(_1, _repeated_StarCrystalHpSSR_codec);
+		InnerPowerMaterialId_.WriteTo(p1, _repeated_InnerPowerMaterialId_codec);
+		DivineWeaponMaterialId_.WriteTo(p1, _repeated_DivineWeaponMaterialId_codec);
+		InnerForceMaterialId_.WriteTo(p1, _repeated_InnerForceMaterialId_codec);
+		ArcaneSkillMaterialId_.WriteTo(p1, _repeated_ArcaneSkillMaterialId_codec);
+		StarCrystalAttackSSR_.WriteTo(p1, _repeated_StarCrystalAttackSSR_codec);
+		StarCrystalDefendSSR_.WriteTo(p1, _repeated_StarCrystalDefendSSR_codec);
+		StarCrystalHpSSR_.WriteTo(p1, _repeated_StarCrystalHpSSR_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -252,20 +252,20 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterExclusiveMaterialInfo _1)
+	public void MergeFrom(ConfigDataCharacterExclusiveMaterialInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (InnerPowerMaterialId_ == CommonFields.DefaultInts)
 		{
 			InnerPowerMaterialId_ = CommonFields.TempInts;
-			InnerPowerMaterialId_.Add(_1.InnerPowerMaterialId_);
+			InnerPowerMaterialId_.Add(p1.InnerPowerMaterialId_);
 			if (InnerPowerMaterialId_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -277,12 +277,12 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			InnerPowerMaterialId_.Add(_1.InnerPowerMaterialId_);
+			InnerPowerMaterialId_.Add(p1.InnerPowerMaterialId_);
 		}
 		if (DivineWeaponMaterialId_ == CommonFields.DefaultInts)
 		{
 			DivineWeaponMaterialId_ = CommonFields.TempInts;
-			DivineWeaponMaterialId_.Add(_1.DivineWeaponMaterialId_);
+			DivineWeaponMaterialId_.Add(p1.DivineWeaponMaterialId_);
 			if (DivineWeaponMaterialId_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -294,12 +294,12 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			DivineWeaponMaterialId_.Add(_1.DivineWeaponMaterialId_);
+			DivineWeaponMaterialId_.Add(p1.DivineWeaponMaterialId_);
 		}
 		if (InnerForceMaterialId_ == CommonFields.DefaultInts)
 		{
 			InnerForceMaterialId_ = CommonFields.TempInts;
-			InnerForceMaterialId_.Add(_1.InnerForceMaterialId_);
+			InnerForceMaterialId_.Add(p1.InnerForceMaterialId_);
 			if (InnerForceMaterialId_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -311,12 +311,12 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			InnerForceMaterialId_.Add(_1.InnerForceMaterialId_);
+			InnerForceMaterialId_.Add(p1.InnerForceMaterialId_);
 		}
 		if (ArcaneSkillMaterialId_ == CommonFields.DefaultInts)
 		{
 			ArcaneSkillMaterialId_ = CommonFields.TempInts;
-			ArcaneSkillMaterialId_.Add(_1.ArcaneSkillMaterialId_);
+			ArcaneSkillMaterialId_.Add(p1.ArcaneSkillMaterialId_);
 			if (ArcaneSkillMaterialId_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -328,12 +328,12 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			ArcaneSkillMaterialId_.Add(_1.ArcaneSkillMaterialId_);
+			ArcaneSkillMaterialId_.Add(p1.ArcaneSkillMaterialId_);
 		}
 		if (StarCrystalAttackSSR_ == CommonFields.DefaultInts)
 		{
 			StarCrystalAttackSSR_ = CommonFields.TempInts;
-			StarCrystalAttackSSR_.Add(_1.StarCrystalAttackSSR_);
+			StarCrystalAttackSSR_.Add(p1.StarCrystalAttackSSR_);
 			if (StarCrystalAttackSSR_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -345,12 +345,12 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			StarCrystalAttackSSR_.Add(_1.StarCrystalAttackSSR_);
+			StarCrystalAttackSSR_.Add(p1.StarCrystalAttackSSR_);
 		}
 		if (StarCrystalDefendSSR_ == CommonFields.DefaultInts)
 		{
 			StarCrystalDefendSSR_ = CommonFields.TempInts;
-			StarCrystalDefendSSR_.Add(_1.StarCrystalDefendSSR_);
+			StarCrystalDefendSSR_.Add(p1.StarCrystalDefendSSR_);
 			if (StarCrystalDefendSSR_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -362,12 +362,12 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			StarCrystalDefendSSR_.Add(_1.StarCrystalDefendSSR_);
+			StarCrystalDefendSSR_.Add(p1.StarCrystalDefendSSR_);
 		}
 		if (StarCrystalHpSSR_ == CommonFields.DefaultInts)
 		{
 			StarCrystalHpSSR_ = CommonFields.TempInts;
-			StarCrystalHpSSR_.Add(_1.StarCrystalHpSSR_);
+			StarCrystalHpSSR_.Add(p1.StarCrystalHpSSR_);
 			if (StarCrystalHpSSR_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -379,31 +379,31 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 		}
 		else
 		{
-			StarCrystalHpSSR_.Add(_1.StarCrystalHpSSR_);
+			StarCrystalHpSSR_.Add(p1.StarCrystalHpSSR_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (InnerPowerMaterialId_ == CommonFields.DefaultInts)
 				{
 					InnerPowerMaterialId_ = CommonFields.TempInts;
-					InnerPowerMaterialId_.AddEntriesFrom(_1, _repeated_InnerPowerMaterialId_codec);
+					InnerPowerMaterialId_.AddEntriesFrom(p1, _repeated_InnerPowerMaterialId_codec);
 					if (InnerPowerMaterialId_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -415,7 +415,7 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					InnerPowerMaterialId_.AddEntriesFrom(_1, _repeated_InnerPowerMaterialId_codec);
+					InnerPowerMaterialId_.AddEntriesFrom(p1, _repeated_InnerPowerMaterialId_codec);
 				}
 				break;
 			case 32u:
@@ -423,7 +423,7 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 				if (DivineWeaponMaterialId_ == CommonFields.DefaultInts)
 				{
 					DivineWeaponMaterialId_ = CommonFields.TempInts;
-					DivineWeaponMaterialId_.AddEntriesFrom(_1, _repeated_DivineWeaponMaterialId_codec);
+					DivineWeaponMaterialId_.AddEntriesFrom(p1, _repeated_DivineWeaponMaterialId_codec);
 					if (DivineWeaponMaterialId_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -435,7 +435,7 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					DivineWeaponMaterialId_.AddEntriesFrom(_1, _repeated_DivineWeaponMaterialId_codec);
+					DivineWeaponMaterialId_.AddEntriesFrom(p1, _repeated_DivineWeaponMaterialId_codec);
 				}
 				break;
 			case 40u:
@@ -443,7 +443,7 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 				if (InnerForceMaterialId_ == CommonFields.DefaultInts)
 				{
 					InnerForceMaterialId_ = CommonFields.TempInts;
-					InnerForceMaterialId_.AddEntriesFrom(_1, _repeated_InnerForceMaterialId_codec);
+					InnerForceMaterialId_.AddEntriesFrom(p1, _repeated_InnerForceMaterialId_codec);
 					if (InnerForceMaterialId_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -455,7 +455,7 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					InnerForceMaterialId_.AddEntriesFrom(_1, _repeated_InnerForceMaterialId_codec);
+					InnerForceMaterialId_.AddEntriesFrom(p1, _repeated_InnerForceMaterialId_codec);
 				}
 				break;
 			case 48u:
@@ -463,7 +463,7 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 				if (ArcaneSkillMaterialId_ == CommonFields.DefaultInts)
 				{
 					ArcaneSkillMaterialId_ = CommonFields.TempInts;
-					ArcaneSkillMaterialId_.AddEntriesFrom(_1, _repeated_ArcaneSkillMaterialId_codec);
+					ArcaneSkillMaterialId_.AddEntriesFrom(p1, _repeated_ArcaneSkillMaterialId_codec);
 					if (ArcaneSkillMaterialId_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -475,7 +475,7 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					ArcaneSkillMaterialId_.AddEntriesFrom(_1, _repeated_ArcaneSkillMaterialId_codec);
+					ArcaneSkillMaterialId_.AddEntriesFrom(p1, _repeated_ArcaneSkillMaterialId_codec);
 				}
 				break;
 			case 56u:
@@ -483,7 +483,7 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 				if (StarCrystalAttackSSR_ == CommonFields.DefaultInts)
 				{
 					StarCrystalAttackSSR_ = CommonFields.TempInts;
-					StarCrystalAttackSSR_.AddEntriesFrom(_1, _repeated_StarCrystalAttackSSR_codec);
+					StarCrystalAttackSSR_.AddEntriesFrom(p1, _repeated_StarCrystalAttackSSR_codec);
 					if (StarCrystalAttackSSR_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -495,7 +495,7 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					StarCrystalAttackSSR_.AddEntriesFrom(_1, _repeated_StarCrystalAttackSSR_codec);
+					StarCrystalAttackSSR_.AddEntriesFrom(p1, _repeated_StarCrystalAttackSSR_codec);
 				}
 				break;
 			case 64u:
@@ -503,7 +503,7 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 				if (StarCrystalDefendSSR_ == CommonFields.DefaultInts)
 				{
 					StarCrystalDefendSSR_ = CommonFields.TempInts;
-					StarCrystalDefendSSR_.AddEntriesFrom(_1, _repeated_StarCrystalDefendSSR_codec);
+					StarCrystalDefendSSR_.AddEntriesFrom(p1, _repeated_StarCrystalDefendSSR_codec);
 					if (StarCrystalDefendSSR_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -515,7 +515,7 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					StarCrystalDefendSSR_.AddEntriesFrom(_1, _repeated_StarCrystalDefendSSR_codec);
+					StarCrystalDefendSSR_.AddEntriesFrom(p1, _repeated_StarCrystalDefendSSR_codec);
 				}
 				break;
 			case 72u:
@@ -523,7 +523,7 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 				if (StarCrystalHpSSR_ == CommonFields.DefaultInts)
 				{
 					StarCrystalHpSSR_ = CommonFields.TempInts;
-					StarCrystalHpSSR_.AddEntriesFrom(_1, _repeated_StarCrystalHpSSR_codec);
+					StarCrystalHpSSR_.AddEntriesFrom(p1, _repeated_StarCrystalHpSSR_codec);
 					if (StarCrystalHpSSR_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -535,7 +535,7 @@ public sealed class ConfigDataCharacterExclusiveMaterialInfo : IMessage<ConfigDa
 				}
 				else
 				{
-					StarCrystalHpSSR_.AddEntriesFrom(_1, _repeated_StarCrystalHpSSR_codec);
+					StarCrystalHpSSR_.AddEntriesFrom(p1, _repeated_StarCrystalHpSSR_codec);
 				}
 				break;
 			}

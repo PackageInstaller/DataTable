@@ -5,16 +5,16 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class WuDaoCupDataContainer : WuDaoCupDataContainerBase, IWuDaoCupDataContainer, IWuDaoCupDataContainerBase
 {
-	private WuDaoCupDataSection _0024Qgb;
+	private WuDaoCupDataSection _0024oGb;
 
-	public override void _0024RfD(WuDaoCupDataSectionBase _1)
+	public override void _0024TgD(WuDaoCupDataSectionBase p1)
 	{
-		base._0024RfD(_1);
-		_0024Qgb = _1 as WuDaoCupDataSection;
+		base._0024TgD(p1);
+		_0024oGb = p1 as WuDaoCupDataSection;
 	}
 
-	public IEnumerable<WuDaoCupEntryInfo> _0024rfD()
+	public IEnumerable<WuDaoCupEntryInfo> _0024tgD()
 	{
-		return _0024Qgb.m_entryInfos.Values;
+		return _0024oGb.m_entryInfos.Values;
 	}
 }

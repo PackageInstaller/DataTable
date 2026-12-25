@@ -22,10 +22,10 @@ public class BuddhaBattleFinishNetworkNetTask : ProjectUNetWorkTansactionTask
 
 	public int newHighestScore => m_newHighestScore;
 
-	public BuddhaBattleFinishNetworkNetTask(int _1, BattleRecord _1)
+	public BuddhaBattleFinishNetworkNetTask(int p1, BattleRecord p2)
 	{
-		m_levelId = _1;
-		m_record = _1;
+		m_levelId = p1;
+		m_record = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -56,12 +56,12 @@ public class BuddhaBattleFinishNetworkNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnBuddhaBattleFinish(BuddhaBattleResult _1, int _1, int _1)
+	private void OnBuddhaBattleFinish(BuddhaBattleResult p1, int p2, int p3)
 	{
-		m_battleResult = _1;
-		m_oldHighestScore = _1;
-		m_newHighestScore = _1;
-		m_result = _1.Result;
+		m_battleResult = p1;
+		m_oldHighestScore = p2;
+		m_newHighestScore = p3;
+		m_result = p1.Result;
 		OnTransactionComplete();
 	}
 }

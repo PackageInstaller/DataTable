@@ -213,7 +213,7 @@ public sealed class ConfigDataSixXuanXuLevelInfo : IMessage<ConfigDataSixXuanXuL
 		}
 	}
 
-	public string MutationDes => ConfigDataUtils._0024MGb(MutationDesStrKey);
+	public string MutationDes => ConfigDataUtils._0024Shb(MutationDesStrKey);
 
 	[DebuggerNonUserCode]
 	public string LayerNameStrKey
@@ -228,7 +228,7 @@ public sealed class ConfigDataSixXuanXuLevelInfo : IMessage<ConfigDataSixXuanXuL
 		}
 	}
 
-	public string LayerName => ConfigDataUtils._0024MGb(LayerNameStrKey);
+	public string LayerName => ConfigDataUtils._0024Shb(LayerNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSixXuanXuLevelInfo()
@@ -236,22 +236,22 @@ public sealed class ConfigDataSixXuanXuLevelInfo : IMessage<ConfigDataSixXuanXuL
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSixXuanXuLevelInfo(ConfigDataSixXuanXuLevelInfo _1)
+	public ConfigDataSixXuanXuLevelInfo(ConfigDataSixXuanXuLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LevelGroupId_ = _1.LevelGroupId_;
-		Layer_ = _1.Layer_;
-		LevelType_ = _1.LevelType_;
-		PreLevelId_ = _1.PreLevelId_;
-		UnlockDayAfterActiveStart_ = _1.UnlockDayAfterActiveStart_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		FirstReward_ = _1.FirstReward_;
-		MutationId_ = _1.MutationId_;
-		BossIcon_ = _1.BossIcon_;
-		MutationDesStrKey_ = _1.MutationDesStrKey_;
-		LayerNameStrKey_ = _1.LayerNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LevelGroupId_ = p1.LevelGroupId_;
+		Layer_ = p1.Layer_;
+		LevelType_ = p1.LevelType_;
+		PreLevelId_ = p1.PreLevelId_;
+		UnlockDayAfterActiveStart_ = p1.UnlockDayAfterActiveStart_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		FirstReward_ = p1.FirstReward_;
+		MutationId_ = p1.MutationId_;
+		BossIcon_ = p1.BossIcon_;
+		MutationDesStrKey_ = p1.MutationDesStrKey_;
+		LayerNameStrKey_ = p1.LayerNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -261,71 +261,71 @@ public sealed class ConfigDataSixXuanXuLevelInfo : IMessage<ConfigDataSixXuanXuL
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSixXuanXuLevelInfo);
+		return Equals(p1 as ConfigDataSixXuanXuLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSixXuanXuLevelInfo _1)
+	public bool Equals(ConfigDataSixXuanXuLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (LevelGroupId != _1.LevelGroupId)
+		if (LevelGroupId != p1.LevelGroupId)
 		{
 			return false;
 		}
-		if (Layer != _1.Layer)
+		if (Layer != p1.Layer)
 		{
 			return false;
 		}
-		if (LevelType != _1.LevelType)
+		if (LevelType != p1.LevelType)
 		{
 			return false;
 		}
-		if (PreLevelId != _1.PreLevelId)
+		if (PreLevelId != p1.PreLevelId)
 		{
 			return false;
 		}
-		if (UnlockDayAfterActiveStart != _1.UnlockDayAfterActiveStart)
+		if (UnlockDayAfterActiveStart != p1.UnlockDayAfterActiveStart)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (FirstReward != _1.FirstReward)
+		if (FirstReward != p1.FirstReward)
 		{
 			return false;
 		}
-		if (MutationId != _1.MutationId)
+		if (MutationId != p1.MutationId)
 		{
 			return false;
 		}
-		if (BossIcon != _1.BossIcon)
+		if (BossIcon != p1.BossIcon)
 		{
 			return false;
 		}
-		if (MutationDesStrKey != _1.MutationDesStrKey)
+		if (MutationDesStrKey != p1.MutationDesStrKey)
 		{
 			return false;
 		}
-		if (LayerNameStrKey != _1.LayerNameStrKey)
+		if (LayerNameStrKey != p1.LayerNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -394,71 +394,71 @@ public sealed class ConfigDataSixXuanXuLevelInfo : IMessage<ConfigDataSixXuanXuL
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (LevelGroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LevelGroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LevelGroupId);
 		}
 		if (Layer != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Layer);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Layer);
 		}
 		if (LevelType != SixXuanXuLevelType.SixXuanXuLevelType_Unknow)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)LevelType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)LevelType);
 		}
 		if (PreLevelId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(PreLevelId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(PreLevelId);
 		}
 		if (UnlockDayAfterActiveStart != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(UnlockDayAfterActiveStart);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(UnlockDayAfterActiveStart);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (FirstReward != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(FirstReward);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(FirstReward);
 		}
 		if (MutationId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(MutationId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(MutationId);
 		}
 		if (BossIcon.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(BossIcon);
+			p1.WriteRawTag(90);
+			p1.WriteString(BossIcon);
 		}
 		if (MutationDesStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(MutationDesStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(MutationDesStrKey);
 		}
 		if (LayerNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(LayerNameStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(LayerNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -522,108 +522,108 @@ public sealed class ConfigDataSixXuanXuLevelInfo : IMessage<ConfigDataSixXuanXuL
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSixXuanXuLevelInfo _1)
+	public void MergeFrom(ConfigDataSixXuanXuLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.LevelGroupId != 0)
+			if (p1.LevelGroupId != 0)
 			{
-				LevelGroupId = _1.LevelGroupId;
+				LevelGroupId = p1.LevelGroupId;
 			}
-			if (_1.Layer != 0)
+			if (p1.Layer != 0)
 			{
-				Layer = _1.Layer;
+				Layer = p1.Layer;
 			}
-			if (_1.LevelType != SixXuanXuLevelType.SixXuanXuLevelType_Unknow)
+			if (p1.LevelType != SixXuanXuLevelType.SixXuanXuLevelType_Unknow)
 			{
-				LevelType = _1.LevelType;
+				LevelType = p1.LevelType;
 			}
-			if (_1.PreLevelId != 0)
+			if (p1.PreLevelId != 0)
 			{
-				PreLevelId = _1.PreLevelId;
+				PreLevelId = p1.PreLevelId;
 			}
-			if (_1.UnlockDayAfterActiveStart != 0)
+			if (p1.UnlockDayAfterActiveStart != 0)
 			{
-				UnlockDayAfterActiveStart = _1.UnlockDayAfterActiveStart;
+				UnlockDayAfterActiveStart = p1.UnlockDayAfterActiveStart;
 			}
-			if (_1.BattleSceneId != 0)
+			if (p1.BattleSceneId != 0)
 			{
-				BattleSceneId = _1.BattleSceneId;
+				BattleSceneId = p1.BattleSceneId;
 			}
-			if (_1.FirstReward != 0)
+			if (p1.FirstReward != 0)
 			{
-				FirstReward = _1.FirstReward;
+				FirstReward = p1.FirstReward;
 			}
-			if (_1.MutationId != 0)
+			if (p1.MutationId != 0)
 			{
-				MutationId = _1.MutationId;
+				MutationId = p1.MutationId;
 			}
-			if (_1.BossIcon.Length != 0)
+			if (p1.BossIcon.Length != 0)
 			{
-				BossIcon = _1.BossIcon;
+				BossIcon = p1.BossIcon;
 			}
-			if (_1.MutationDesStrKey.Length != 0)
+			if (p1.MutationDesStrKey.Length != 0)
 			{
-				MutationDesStrKey = _1.MutationDesStrKey;
+				MutationDesStrKey = p1.MutationDesStrKey;
 			}
-			if (_1.LayerNameStrKey.Length != 0)
+			if (p1.LayerNameStrKey.Length != 0)
 			{
-				LayerNameStrKey = _1.LayerNameStrKey;
+				LayerNameStrKey = p1.LayerNameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				LevelGroupId = _1.ReadInt32();
+				LevelGroupId = p1.ReadInt32();
 				break;
 			case 32u:
-				Layer = _1.ReadInt32();
+				Layer = p1.ReadInt32();
 				break;
 			case 40u:
-				LevelType_ = (SixXuanXuLevelType)_1.ReadEnum();
+				LevelType_ = (SixXuanXuLevelType)p1.ReadEnum();
 				break;
 			case 48u:
-				PreLevelId = _1.ReadInt32();
+				PreLevelId = p1.ReadInt32();
 				break;
 			case 56u:
-				UnlockDayAfterActiveStart = _1.ReadInt32();
+				UnlockDayAfterActiveStart = p1.ReadInt32();
 				break;
 			case 64u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 72u:
-				FirstReward = _1.ReadInt32();
+				FirstReward = p1.ReadInt32();
 				break;
 			case 80u:
-				MutationId = _1.ReadInt32();
+				MutationId = p1.ReadInt32();
 				break;
 			case 90u:
-				BossIcon = string.Intern(_1.ReadString());
+				BossIcon = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				MutationDesStrKey = string.Intern(_1.ReadString());
+				MutationDesStrKey = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				LayerNameStrKey = string.Intern(_1.ReadString());
+				LayerNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

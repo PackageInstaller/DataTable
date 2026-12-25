@@ -14,13 +14,13 @@ public class BattleResultBaoQingTian : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_caseId = GameStaticVar.gamePlayer._0024IJd(0);
-		m_levelId = GameStaticVar.gamePlayer._0024IJd(1);
+		m_caseId = GameStaticVar.gamePlayer._0024KKd(0);
+		m_levelId = GameStaticVar.gamePlayer._0024KKd(1);
 	}
 
 	protected override bool IsLevelCompleted()
 	{
-		return GameStaticVar.gamePlayer._0024qiD(m_caseId);
+		return GameStaticVar.gamePlayer._0024sjD(m_caseId);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -41,9 +41,9 @@ public class BattleResultBaoQingTian : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		BaoQingTianCourtBattleStartNetTask baoQingTianCourtBattleStartNetTask = _1 as BaoQingTianCourtBattleStartNetTask;
+		BaoQingTianCourtBattleStartNetTask baoQingTianCourtBattleStartNetTask = p1 as BaoQingTianCourtBattleStartNetTask;
 		HandleRestartBattleNetTask(baoQingTianCourtBattleStartNetTask.IsNetworkError, baoQingTianCourtBattleStartNetTask.Result);
 	}
 

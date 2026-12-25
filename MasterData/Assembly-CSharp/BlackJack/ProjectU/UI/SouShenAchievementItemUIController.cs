@@ -43,31 +43,31 @@ public class SouShenAchievementItemUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodShortCardPrefab.prefab"), m_cardRoot.transform);
-		m_cardCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardSimpleShortItemUIController>(gameObject);
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodShortCardPrefab.prefab"), m_cardRoot.transform);
+		m_cardCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardSimpleShortItemUIController>(p);
 		m_cardCtrl.Init();
 		SouShenCardSimpleShortItemUIController cardCtrl = m_cardCtrl;
 		cardCtrl.EventOnDetailButtonClick = (Action<int>)Delegate.Combine(cardCtrl.EventOnDetailButtonClick, new Action<int>(OnCardDetailButtonClick));
 		SetButtonClickListener("m_getButton", OnGetButtonClick);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_achievementId = _1;
-		ConfigDataSouShenAchieveTypeRewardInfo configDataSouShenAchieveTypeRewardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenAchieveTypeRewardInfo(_1);
+		m_achievementId = p1;
+		ConfigDataSouShenAchieveTypeRewardInfo configDataSouShenAchieveTypeRewardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenAchieveTypeRewardInfo(p1);
 		int needPoint = configDataSouShenAchieveTypeRewardInfo.NeedPoint;
-		int num = GameStaticVar.gamePlayer._0024IEe((SouShenAchieveType)_1);
+		int num = GameStaticVar.gamePlayer._0024rFe((SouShenAchieveType)p1);
 		m_processText.text = $"<size=40><color=#EF924AFF>{num}</color></size>/{needPoint}";
 		m_processImage.fillAmount = (float)num * 1f / (float)needPoint;
 		m_nameText.text = configDataSouShenAchieveTypeRewardInfo.Name;
 		m_descText.text = configDataSouShenAchieveTypeRewardInfo.Desc;
 		m_cardCtrl.UpdateItem(configDataSouShenAchieveTypeRewardInfo.RewardCardID);
-		int _2;
-		if (GameStaticVar.gamePlayer._0024jEe((SouShenAchieveType)_1))
+		int p2;
+		if (GameStaticVar.gamePlayer._0024RFe((SouShenAchieveType)p1))
 		{
 			m_getButtonStateCtrl.SetToUIStateExtra("Reached");
 		}
-		else if (GameStaticVar.gamePlayer._0024iEe((SouShenAchieveType)_1, out _2))
+		else if (GameStaticVar.gamePlayer._0024QFe((SouShenAchieveType)p1, out p2))
 		{
 			m_getButtonStateCtrl.SetToUIStateExtra("Normal");
 		}
@@ -77,7 +77,7 @@ public class SouShenAchievementItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnGetButtonClick(UIControllerBase _1)
+	private void OnGetButtonClick(UIControllerBase p1)
 	{
 		if (EventOnGetButtonClick != null)
 		{
@@ -85,11 +85,11 @@ public class SouShenAchievementItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnCardDetailButtonClick(int _1)
+	private void OnCardDetailButtonClick(int p1)
 	{
 		if (EventOnCardDetailButtonClick != null)
 		{
-			EventOnCardDetailButtonClick(_1);
+			EventOnCardDetailButtonClick(p1);
 		}
 	}
 }

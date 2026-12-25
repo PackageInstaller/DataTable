@@ -1042,7 +1042,7 @@
   {
     "ID": 140,
     "PoolType": "StaticActorPoolType_EquipSeparator",
-    "Param1": 82
+    "Param1": 98
   },
   {
     "ID": 141,
@@ -1111,6 +1111,20 @@
     "ID": 150,
     "PoolType": "StaticActorPoolType_EquipSeparator",
     "Param1": 95
+  },
+  {
+    "ID": 151,
+    "PoolType": "StaticActorPoolType_EquipSeparator",
+    "Param1": 97
+  },
+  {
+    "ID": 152,
+    "PoolType": "StaticActorPoolType_MajorBattleField"
+  },
+  {
+    "ID": 153,
+    "PoolType": "StaticActorPoolType_EquipSeparator",
+    "Param1": 99
   },
   {
     "ID": 7101,
@@ -1187,5 +1201,10 @@
     "ID": 7403,
     "PoolType": "StaticActorPoolType_BotGameReward",
     "Param1": 103
+  },
+  {
+    "ID": 7501,
+    "PoolType": "StaticActorPoolType_BotGame",
+    "Param1": 9
   }
 ]

@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class ScoreRewardUITask(string _1) : UITask(_1)
+public class ScoreRewardUITask(string p1) : UITask(p1)
 {
 	protected IEnumerable<ScoreRewardItemData> m_infos;
 
@@ -68,8 +68,8 @@ public class ScoreRewardUITask(string _1) : UITask(_1)
 		m_assets.Clear();
 		foreach (ScoreRewardItemData info in m_infos)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(info.m_dropGroupId, out var );
-			foreach (BagItem item in )
+			CommonLogicUtil.ConvertDropIdToBagItemBase(info.m_dropGroupId, out var p);
+			foreach (BagItem item in p)
 			{
 				string itemIcon = item.ItemConfig.ItemIcon;
 				if (!m_assets.Contains(itemIcon))
@@ -117,9 +117,9 @@ public class ScoreRewardUITask(string _1) : UITask(_1)
 		m_mainCtrl.RefreshUI(m_maxScore, m_infos);
 	}
 
-	private void OnClickClose(UIControllerBase _1)
+	private void OnClickClose(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});

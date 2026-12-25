@@ -45,9 +45,9 @@ public class CloudGalleryExtraScoreActorListUI : UIControllerBase
 		m_actorPool.Setup(m_heroItemPrefab, m_scrollContent.gameObject);
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -58,7 +58,7 @@ public class CloudGalleryExtraScoreActorListUI : UIControllerBase
 		foreach (int scoreUpCharacterId in entryInfo.ScoreUpCharacterIdList)
 		{
 			CloudGalleryExtraScoreActorItemUI cloudGalleryExtraScoreActorItemUI = m_actorPool.Allocate();
-			bool flag = GameStaticVar.gamePlayer._0024qmD(scoreUpCharacterId) != null;
+			bool flag = GameStaticVar.gamePlayer._0024snD(scoreUpCharacterId) != null;
 			cloudGalleryExtraScoreActorItemUI.RefreshUI(scoreUpCharacterId, !flag);
 		}
 		m_scrollRect.ScrollToTop();

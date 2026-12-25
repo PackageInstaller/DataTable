@@ -12,25 +12,25 @@ namespace BlackJack.ProjectU.UI;
 
 public static class RelicBattleMainUtil
 {
-	public static bool IsFuncOpen(bool _1 = false)
+	public static bool IsFuncOpen(bool p1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_RelicBattle, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_RelicBattle, out var _))
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_RelicBattle);
 			}
 			result = false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_RelicBattle, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_RelicBattle, p1))
 		{
 			result = false;
 		}
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_RelicBattle);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_RelicBattle);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024kke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			}
@@ -45,7 +45,7 @@ public static class RelicBattleMainUtil
 
 	public static void InitHistoryInfo()
 	{
-		IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024fZd();
+		IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024hAD();
 		if (enumerable != null && enumerable.Any())
 		{
 			new RelicBattleHisEntryGetRankNetTask(enumerable.ToList()).Send(null);
@@ -57,29 +57,29 @@ public static class RelicBattleMainUtil
 		int curEntryId = GetCurEntryId();
 		if (curEntryId == 0)
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_RelicBattle, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_RelicBattle, 0);
 			return;
 		}
 		int num = 0;
-		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_RelicBattle))
+		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024nyD(MissionType.MissionType_RelicBattle))
 		{
-			if (item._0024tHe())
+			if (item._0024ije())
 			{
 				num++;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_RelicBattle_Mission, num);
-		List<int>  = null;
-		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_RelicBattle, curEntryId, out );
-		if ( == null)
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_RelicBattle_Mission, num);
+		List<int> p = null;
+		GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_RelicBattle, curEntryId, out p);
+		if (p == null)
 		{
-			 = new List<int>();
+			p = new List<int>();
 		}
 		foreach (int levelId in GetEntryIInfo(curEntryId).Config.LevelIds)
 		{
-			bool flag = IsLevelUnlock(curEntryId, levelId) && !.Contains(levelId);
-			string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_RelicBattle_Level_ID), levelId);
-			Singleton<RedPointSystem>.Instance._0024ppb(text, flag ? 1 : 0);
+			bool flag = IsLevelUnlock(curEntryId, levelId) && !p.Contains(levelId);
+			string p2 = string.Format(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_RelicBattle_Level_ID), levelId);
+			Singleton<RedPointSystem>.Instance._0024WPb(p2, flag ? 1 : 0);
 		}
 	}
 
@@ -98,13 +98,13 @@ public static class RelicBattleMainUtil
 				list.Add(levelId);
 			}
 		}
-		GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_RelicBattle, curEntryId);
-		GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_RelicBattle, curEntryId, list);
+		GameStaticVar.gamePlayer._0024dAD(GameFunctionType.GameFunctionType_RelicBattle, curEntryId);
+		GameStaticVar.gamePlayer._0024CAD(GameFunctionType.GameFunctionType_RelicBattle, curEntryId, list);
 	}
 
 	public static int GetCurEntryId()
 	{
-		return GameStaticVar.gamePlayer._0024yCe()?.ID ?? 0;
+		return GameStaticVar.gamePlayer._0024Gee()?.ID ?? 0;
 	}
 
 	public static int GetDifficulty()
@@ -119,7 +119,7 @@ public static class RelicBattleMainUtil
 		if (relicBattleDifficulty.Key != curEntryId || !configDataRelicBattleEntryInfo.Difficuties.Contains(relicBattleDifficulty.Value))
 		{
 			int num = 0;
-			int num2 = GameStaticVar.gamePlayer._0024uiD();
+			int num2 = GameStaticVar.gamePlayer._0024wjD();
 			num = configDataRelicBattleEntryInfo.Difficuties.get_Item(0);
 			foreach (int difficuty in configDataRelicBattleEntryInfo.Difficuties)
 			{
@@ -135,40 +135,40 @@ public static class RelicBattleMainUtil
 		return relicBattleDifficulty.Value;
 	}
 
-	public static void SetDifficulty(int _1)
+	public static void SetDifficulty(int p1)
 	{
 		int curEntryId = GetCurEntryId();
 		ConfigDataRelicBattleEntryInfo configDataRelicBattleEntryInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleEntryInfo(curEntryId);
-		if (configDataRelicBattleEntryInfo != null && configDataRelicBattleEntryInfo.Difficuties.Contains(_1))
+		if (configDataRelicBattleEntryInfo != null && configDataRelicBattleEntryInfo.Difficuties.Contains(p1))
 		{
-			LocalUserConfig.Instance.Data.RelicBattleDifficulty = new KeyValuePair<int, int>(curEntryId, _1);
+			LocalUserConfig.Instance.Data.RelicBattleDifficulty = new KeyValuePair<int, int>(curEntryId, p1);
 			LocalUserConfig.Instance.Save();
 		}
 	}
 
-	public static RelicBattleEntryInfo GetEntryIInfo(int _1)
+	public static RelicBattleEntryInfo GetEntryIInfo(int p1)
 	{
-		return GameStaticVar.gamePlayer._0024XCe(_1);
+		return GameStaticVar.gamePlayer._0024gee(p1);
 	}
 
-	public static RelicBattleLevelInfo GetLevelInfo(int _1, int _1)
+	public static RelicBattleLevelInfo GetLevelInfo(int p1, int p2)
 	{
-		RelicBattleEntryInfo entryIInfo = GetEntryIInfo(_1);
+		RelicBattleEntryInfo entryIInfo = GetEntryIInfo(p1);
 		if (entryIInfo == null)
 		{
 			return null;
 		}
-		if (!entryIInfo.LevelInfos.ContainsKey(_1))
+		if (!entryIInfo.LevelInfos.ContainsKey(p2))
 		{
-			return new RelicBattleLevelInfo(_1);
+			return new RelicBattleLevelInfo(p2);
 		}
-		return entryIInfo.LevelInfos.get_Item(_1);
+		return entryIInfo.LevelInfos.get_Item(p2);
 	}
 
-	public static bool IsLevelUnlock(int _1, int _1)
+	public static bool IsLevelUnlock(int p1, int p2)
 	{
-		ConfigDataRelicBattleLevelInfo configDataRelicBattleLevelInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleLevelInfo(_1);
-		RelicBattleLevelInfo levelInfo = GetLevelInfo(_1, configDataRelicBattleLevelInfo.PreLevelId);
+		ConfigDataRelicBattleLevelInfo configDataRelicBattleLevelInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleLevelInfo(p2);
+		RelicBattleLevelInfo levelInfo = GetLevelInfo(p1, configDataRelicBattleLevelInfo.PreLevelId);
 		if (configDataRelicBattleLevelInfo.PreLevelId != 0)
 		{
 			return levelInfo?.FirstPass ?? false;
@@ -176,73 +176,73 @@ public static class RelicBattleMainUtil
 		return true;
 	}
 
-	public static int GetRelicIdByDifficulty(int _1, int _1)
+	public static int GetRelicIdByDifficulty(int p1, int p2)
 	{
-		ConfigDataRelicBattleEntryInfo configDataRelicBattleEntryInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleEntryInfo(_1);
+		ConfigDataRelicBattleEntryInfo configDataRelicBattleEntryInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleEntryInfo(p1);
 		if (configDataRelicBattleEntryInfo == null)
 		{
 			return 0;
 		}
-		int num = configDataRelicBattleEntryInfo.Difficuties.IndexOf(_1);
-		int valueSafely = configDataRelicBattleEntryInfo.RelicIds.GetValueSafely(num, 0);
+		int p3 = configDataRelicBattleEntryInfo.Difficuties.IndexOf(p2);
+		int valueSafely = configDataRelicBattleEntryInfo.RelicIds.GetValueSafely(p3, 0);
 		return ConfigDataLoader.Instance.GetConfigDataRelicBattleRelicInfo(valueSafely)?.ID ?? 0;
 	}
 
-	public static string GetNumWithUnit(int _1, bool _1 = false, bool _1 = true)
+	public static string GetNumWithUnit(int p1, bool p2 = false, bool p3 = true)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
-		if (_1 < 10000)
+		if (p1 < 10000)
 		{
-			stringBuilder.Append(_1);
+			stringBuilder.Append(p1);
 		}
-		else if (_1 < 100000000)
+		else if (p1 < 100000000)
 		{
-			if (_1)
+			if (p2)
 			{
-				double num = Math.Floor((float)_1 / 100f) / 100.0;
+				double num = Math.Floor((float)p1 / 100f) / 100.0;
 				string value = $"{num:0.##}";
 				stringBuilder.Append(value);
 			}
 			else
 			{
-				double num2 = Math.Floor((float)_1 / 1000f) / 10.0;
+				double num2 = Math.Floor((float)p1 / 1000f) / 10.0;
 				string value2 = $"{num2:0.#}";
 				stringBuilder.Append(value2);
 			}
-			if (_1)
+			if (p3)
 			{
 				stringBuilder.Append("<size=36>");
-				stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulAbyssDamageUnit), string.Empty);
+				stringBuilder.AppendFormat(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulAbyssDamageUnit), string.Empty);
 				stringBuilder.Append("</size>");
 			}
 			else
 			{
-				stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulAbyssDamageUnit), string.Empty);
+				stringBuilder.AppendFormat(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulAbyssDamageUnit), string.Empty);
 			}
 		}
 		else
 		{
-			if (_1)
+			if (p2)
 			{
-				double num3 = Math.Floor((float)_1 / 1000000f) / 100.0;
+				double num3 = Math.Floor((float)p1 / 1000000f) / 100.0;
 				string value3 = $"{num3:0.##}";
 				stringBuilder.Append(value3);
 			}
 			else
 			{
-				double num4 = Math.Floor((float)_1 / 10000000f) / 10.0;
+				double num4 = Math.Floor((float)p1 / 10000000f) / 10.0;
 				string value4 = $"{num4:0.#}";
 				stringBuilder.Append(value4);
 			}
-			if (_1)
+			if (p3)
 			{
 				stringBuilder.Append("<size=36>");
-				stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulAbyssDamageUnit2), string.Empty);
+				stringBuilder.AppendFormat(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulAbyssDamageUnit2), string.Empty);
 				stringBuilder.Append("</size>");
 			}
 			else
 			{
-				stringBuilder.AppendFormat(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulAbyssDamageUnit2), string.Empty);
+				stringBuilder.AppendFormat(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulAbyssDamageUnit2), string.Empty);
 			}
 		}
 		return stringBuilder.ToString();

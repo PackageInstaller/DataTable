@@ -7,22 +7,22 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillAttachBufOnTwoPos : ActorSkillNonNormalAttackBase
 {
-	public ActorSkillAttachBufOnTwoPos(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillAttachBufOnTwoPos(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	protected override BattleGrid _0024hSC(BattleGrid _1)
+	protected override BattleGrid _0024FTC(BattleGrid p1)
 	{
-		return m_owner._0024SFC();
+		return m_owner._0024oGC();
 	}
 
-	public override List<BattleGridInfo4Attack> _0024HSC(BattleGrid _1, bool _1 = false, bool _1 = false, BattleGrid _1 = null, SkillFormType? _1 = null)
+	public override List<BattleGridInfo4Attack> _0024gTC(BattleGrid p1, bool p2 = false, bool p3 = false, BattleGrid p4 = null, SkillFormType? p5 = null)
 	{
-		List<BattleGridInfo4Attack> list = base._0024HSC(_1, _1, _1, _1, _1);
-		if (_1 != null)
+		List<BattleGridInfo4Attack> list = base._0024gTC(p1, p2, p3, p4, p5);
+		if (p4 != null)
 		{
-			List<BattleGridInfo4Attack> list2 = base._0024HSC(_1, _1, _1, null, _1);
+			List<BattleGridInfo4Attack> list2 = base._0024gTC(p4, p2, p3, null, p5);
 			if (list2.Count > 0)
 			{
 				list2.AddRange(list);
@@ -32,33 +32,33 @@ public class ActorSkillAttachBufOnTwoPos : ActorSkillNonNormalAttackBase
 		return list;
 	}
 
-	protected override bool _0024iSC(BattleGrid _1, BattleActorBase _1, BattleGrid _1 = null)
+	protected override bool _0024GTC(BattleGrid p1, BattleActorBase p2, BattleGrid p3 = null)
 	{
-		BattleActorChar battleActorChar = _1._0024JH();
+		BattleActorChar battleActorChar = p1._0024JH();
 		if (battleActorChar == null)
 		{
 			return false;
 		}
-		if (battleActorChar == _1)
+		if (battleActorChar == p2)
 		{
 			return false;
 		}
-		return _0024GSC(_1);
+		return _0024fTC(p1);
 	}
 
-	protected override bool _0024ISC(BattleGrid _1)
+	protected override bool _0024hTC(BattleGrid p1)
 	{
-		return _0024iSC(_1, null);
+		return _0024GTC(p1, null);
 	}
 
-	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024eTC(BattleGrid p1, bool p2 = false, List<int> p3 = null)
 	{
-		if (_0024LuC() == SkillDamageType.SkillDamageType_Heal && m_conf.PropertiesList.Count > 0)
+		if (_0024mvC() == SkillDamageType.SkillDamageType_Heal && m_conf.PropertiesList.Count > 0)
 		{
-			base._0024FSC(_1, _1, _1);
+			base._0024eTC(p1, p2, p3);
 		}
-		m_owner._0024Cab();
-		ActionProcessAttackBase actionProcessAttackBase = ((m_castProcess != null) ? m_castProcess : _0024TtC());
+		m_owner._0024hAb();
+		ActionProcessAttackBase actionProcessAttackBase = ((m_castProcess != null) ? m_castProcess : _0024TuC());
 		RepeatedField<int> funcParams = m_conf.FuncParams;
 		if (!funcParams.Any())
 		{
@@ -74,7 +74,7 @@ public class ActorSkillAttachBufOnTwoPos : ActorSkillNonNormalAttackBase
 		{
 			if (skillPipeTarget != null)
 			{
-				actionProcessAttackBase._0024mZA(skillPipeTarget._0024AFC());
+				actionProcessAttackBase._0024Qab(skillPipeTarget._0024wgC());
 			}
 		}
 		foreach (BattleActorBase skillPipeTarget2 in m_skillPipeTargetList)
@@ -85,9 +85,9 @@ public class ActorSkillAttachBufOnTwoPos : ActorSkillNonNormalAttackBase
 			}
 			foreach (int item in funcParams)
 			{
-				skillPipeTarget2._0024EGC(item, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
+				skillPipeTarget2._0024AHC(item, 1, -1, BufSrcType.SkillAttach, m_charOwner, this, null, null);
 			}
 		}
-		m_owner._0024Cab();
+		m_owner._0024hAb();
 	}
 }

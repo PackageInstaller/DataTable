@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public abstract class OperationalActivityInfoBase
 {
 	[CompilerGenerated]
-	private DateTime _0024tKA;
+	private DateTime _0024mlA;
 
 	[CompilerGenerated]
-	private DateTime _0024TKA;
+	private DateTime _0024MlA;
 
 	[CompilerGenerated]
-	private DateTime _0024uKA;
+	private DateTime _0024nlA;
 
 	[CompilerGenerated]
-	private DateTime _0024UKA;
+	private DateTime _0024NlA;
 
 	[CompilerGenerated]
-	private ulong _0024vKA;
+	private ulong _0024olA;
 
 	[CompilerGenerated]
-	private int _0024VKA;
+	private int _0024OlA;
 
 	[CompilerGenerated]
-	private bool _0024wKA;
+	private bool _0024plA;
 
 	[CompilerGenerated]
-	private bool _0024WKA;
+	private bool _0024PlA;
 
 	public OperationalActivityEventTriggerStatus TriggerStatus;
 
@@ -36,12 +36,12 @@ public abstract class OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024tKA;
+			return _0024mlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tKA = value;
+			_0024mlA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public abstract class OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024TKA;
+			return _0024MlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TKA = value;
+			_0024MlA = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public abstract class OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024uKA;
+			return _0024nlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uKA = value;
+			_0024nlA = value;
 		}
 	}
 
@@ -78,12 +78,12 @@ public abstract class OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024UKA;
+			return _0024NlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UKA = value;
+			_0024NlA = value;
 		}
 	}
 
@@ -92,12 +92,12 @@ public abstract class OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024vKA;
+			return _0024olA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vKA = value;
+			_0024olA = value;
 		}
 	}
 
@@ -106,12 +106,12 @@ public abstract class OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024VKA;
+			return _0024OlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VKA = value;
+			_0024OlA = value;
 		}
 	}
 
@@ -120,12 +120,12 @@ public abstract class OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024wKA;
+			return _0024plA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wKA = value;
+			_0024plA = value;
 		}
 	}
 
@@ -134,12 +134,12 @@ public abstract class OperationalActivityInfoBase
 		[CompilerGenerated]
 		get
 		{
-			return _0024WKA;
+			return _0024PlA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WKA = value;
+			_0024PlA = value;
 		}
 	}
 }

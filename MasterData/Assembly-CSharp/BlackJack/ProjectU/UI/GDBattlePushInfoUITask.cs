@@ -44,29 +44,29 @@ public class GDBattlePushInfoUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GDBattlePushInfoUITask StartTask(int _1, Action<bool> _1 = null)
+	public static GDBattlePushInfoUITask StartTask(int p1, Action<bool> p2 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(GDBattlePushInfoUITask).Name);
-		uIIntentCustom.SetParam(m_levelIdParam, _1);
-		return UIManager.Instance.StartUITask(uIIntentCustom, _1: false, _1: false, null, _1) as GDBattlePushInfoUITask;
+		uIIntentCustom.SetParam(m_levelIdParam, p1);
+		return UIManager.Instance.StartUITask(uIIntentCustom, p2: false, p3: false, null, p2) as GDBattlePushInfoUITask;
 	}
 
-	public GDBattlePushInfoUITask(string _1)
+	public GDBattlePushInfoUITask(string p1)
 		: base(typeof(GDBattlePushInfoUITask).Name)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -96,27 +96,27 @@ public class GDBattlePushInfoUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_levelInfo.NormalBattleInfo, m_battleSceneInfo);
 	}
 
 	private void RegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024qNb(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
+		Singleton<EventManager>.Instance._0024wob(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
 	}
 
 	private void UnRegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
+		Singleton<EventManager>.Instance._0024Yob(EventID.GDTribulation_CheckAchievement, OnEventCheckAchievement);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		int structParam = _1.GetStructParam<int>(m_levelIdParam);
+		int structParam = p1.GetStructParam<int>(m_levelIdParam);
 		m_levelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(structParam);
 		m_battleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(m_levelInfo.NormalBattleInfo.BattleSceneID);
-		_1.RemoveParam(m_levelIdParam);
+		p1.RemoveParam(m_levelIdParam);
 	}
 
 	private void OnEventCheckAchievement()
@@ -127,15 +127,15 @@ public class GDBattlePushInfoUITask : UITask
 		}
 	}
 
-	private void OnAchieveClick(UIControllerBase _1)
+	private void OnAchieveClick(UIControllerBase p1)
 	{
-		AchievementUITask.Show(m_battleSceneInfo, _1: true, BattleType.BattleType_GDTribulation);
+		AchievementUITask.Show(m_battleSceneInfo, p2: true, BattleType.BattleType_GDTribulation);
 	}
 
-	private void OnGotoClick(UIControllerBase _1)
+	private void OnGotoClick(UIControllerBase p1)
 	{
 		GDBattleStartNetTask gDBattleStartNetTask = new GDBattleStartNetTask(m_levelInfo.EntryId, m_levelInfo.ID);
-		Action<GDBattleStartNetTask> action = (GDBattleStartNetTask gDBattleStartNetTask2) =>
+		Action<GDBattleStartNetTask> p2 = (GDBattleStartNetTask gDBattleStartNetTask2) =>
 		{
 			if (gDBattleStartNetTask2 != null && gDBattleStartNetTask2.Result == 0)
 			{
@@ -144,17 +144,17 @@ public class GDBattlePushInfoUITask : UITask
 				BattleStaticVar.PreIntent = GDTribulationMainUtil.GetBattleReturnIntent(m_levelInfo.EntryId);
 			}
 		};
-		gDBattleStartNetTask.Send(action);
+		gDBattleStartNetTask.Send(p2);
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
 				Pause();
-				Singleton<EventManager>.Instance._0024wNb(EventID.CustomGameGuideTrigger, GameFunctionType.GameFunctionType_GDTribulation, 0);
+				Singleton<EventManager>.Instance._0024cOb(EventID.CustomGameGuideTrigger, GameFunctionType.GameFunctionType_GDTribulation, 0);
 			}
 		});
 	}

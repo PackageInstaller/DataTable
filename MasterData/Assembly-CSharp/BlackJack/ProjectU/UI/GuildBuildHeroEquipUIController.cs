@@ -148,9 +148,9 @@ public class GuildBuildHeroEquipUIController : UIControllerBase
 	[AutoBind("./RightPanel/EquipPart/ChangeButton", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_changeEquipButton;
 
-	public void RefreshView(List<StaticActor> _1, int _1 = 0)
+	public void RefreshView(List<StaticActor> p1, int p2 = 0)
 	{
-		RefreshSideHeroIconView(_1, _1);
+		RefreshSideHeroIconView(p1, p2);
 		RefreshHeroImage();
 		RefreshPower();
 		RefreshProfession();
@@ -160,22 +160,22 @@ public class GuildBuildHeroEquipUIController : UIControllerBase
 		RefreshEquipment();
 	}
 
-	public void RefreshSideHeroIconView(List<StaticActor> _1, int _1 = 0)
+	public void RefreshSideHeroIconView(List<StaticActor> p1, int p2 = 0)
 	{
 		for (int i = 0; i < m_leftPanelItemControllerList.Count; i++)
 		{
-			if (i == _1)
+			if (i == p2)
 			{
-				m_currSelectedActor = _1.get_Item(i);
-				m_leftPanelItemControllerList.get_Item(i).SetToSelected(_1: true);
+				m_currSelectedActor = p1.get_Item(i);
+				m_leftPanelItemControllerList.get_Item(i).SetToSelected(p1: true);
 			}
 			else
 			{
-				m_leftPanelItemControllerList.get_Item(i).SetToSelected(_1: false);
+				m_leftPanelItemControllerList.get_Item(i).SetToSelected(p1: false);
 			}
-			if (i < _1.Count)
+			if (i < p1.Count)
 			{
-				m_leftPanelItemControllerList.get_Item(i).UpdateItem(_1.get_Item(i));
+				m_leftPanelItemControllerList.get_Item(i).UpdateItem(p1.get_Item(i));
 			}
 			else
 			{
@@ -186,12 +186,12 @@ public class GuildBuildHeroEquipUIController : UIControllerBase
 
 	private void RefreshHeroImage()
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_currSelectedActor._0024MIC());
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_currSelectedActor._0024IJC());
 		if (m_currSelectedActor == null || configDataCharacterInfo == null)
 		{
 			return;
 		}
-		m_heroWrap.SetActor(m_currSelectedActor._0024NIC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow, EFlatActorType.Spine);
+		m_heroWrap.SetActor(m_currSelectedActor._0024JJC(), EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow, EFlatActorType.Spine);
 		m_heroWrap.SetNormalColor();
 		if (m_heroNameObj != null)
 		{
@@ -208,17 +208,17 @@ public class GuildBuildHeroEquipUIController : UIControllerBase
 				m_heroNameObj = GameObjectInstanteUtil.Instantiate(asset, m_heroNameDummy);
 			}
 		}
-		m_heroNameTxt.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.GetCharacterShowInfo().NamePingYingStrKey);
-		UIUtility.SetRareImg(m_heroQualityImg, m_currSelectedActor._0024EFC(), m_currSelectedActor._0024MIC());
-		UIUtility.SetGameObjectChildrenActive(m_heroStarRoot, m_currSelectedActor._0024BFC());
+		m_heroNameTxt.text = ConfigDataUtils._0024Shb(configDataCharacterInfo.GetCharacterShowInfo().NamePingYingStrKey);
+		UIUtility.SetRareImg(m_heroQualityImg, m_currSelectedActor._0024aGC(), m_currSelectedActor._0024IJC());
+		UIUtility.SetGameObjectChildrenActive(m_heroStarRoot, m_currSelectedActor._0024xgC());
 	}
 
-	private void RefreshPower(bool _1 = false)
+	private void RefreshPower(bool p1 = false)
 	{
 		if (m_currSelectedActor != null)
 		{
-			int num = m_currSelectedActor._0024dJC();
-			if (_1 && m_lastHeroPower != num)
+			int num = m_currSelectedActor._0024AKC();
+			if (p1 && m_lastHeroPower != num)
 			{
 				m_heroPowerTxt.PlayNumberChgByTimes(m_lastHeroPower, num);
 			}
@@ -232,22 +232,22 @@ public class GuildBuildHeroEquipUIController : UIControllerBase
 
 	private void RefreshProfession()
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_currSelectedActor._0024MIC());
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(m_currSelectedActor._0024IJC());
 		if (m_currSelectedActor != null && configDataCharacterInfo != null)
 		{
-			m_levelValueText.text = m_currSelectedActor._0024bFC().ToString();
+			m_levelValueText.text = m_currSelectedActor._0024WgC().ToString();
 			ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)configDataCharacterInfo.Career);
 			if (configDataCareerInfo != null)
 			{
-				m_jobText.text = ConfigDataUtils._0024MGb(configDataCareerInfo.NameStrKey);
+				m_jobText.text = ConfigDataUtils._0024Shb(configDataCareerInfo.NameStrKey);
 			}
 			ActorSignCareerCtrl.SetInfo(m_currSelectedActor, m_properyDummy);
-			ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_currSelectedActor._0024Smd();
+			ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_currSelectedActor._0024Und();
 			if (configDataSkillRangeInfo != null)
 			{
-				m_attackTypeText.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.AttackTypeNameStrKey);
-				m_rangeValueText.text = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
-				m_moveValueText.text = ((int)(long)m_currSelectedActor._0024WfC() / 1000).ToString();
+				m_attackTypeText.text = ConfigDataUtils._0024Shb(configDataSkillRangeInfo.AttackTypeNameStrKey);
+				m_rangeValueText.text = ConfigDataUtils._0024Shb(configDataSkillRangeInfo.CommonSkillSelectRangeStrKey);
+				m_moveValueText.text = ((int)(long)m_currSelectedActor._0024sgC() / 1000).ToString();
 			}
 		}
 	}
@@ -290,8 +290,8 @@ public class GuildBuildHeroEquipUIController : UIControllerBase
 	{
 		if (m_currSelectedActor != null)
 		{
-			int num = m_currSelectedActor._0024YoC();
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(num);
+			int p = m_currSelectedActor._0024xpC();
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataHelper.ConfigDataLoader.GetConfigDataPassiveSkillInfo(p);
 			if (configDataPassiveSkillInfo != null)
 			{
 				m_talentIcon.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
@@ -303,8 +303,8 @@ public class GuildBuildHeroEquipUIController : UIControllerBase
 	{
 		if (m_currSelectedActor != null)
 		{
-			m_weaponLevelText.text = m_currSelectedActor._0024QiC().ToString();
-			ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = m_currSelectedActor._0024siC();
+			m_weaponLevelText.text = m_currSelectedActor._0024MjC().ToString();
+			ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = m_currSelectedActor._0024ojC();
 			if (configDataWeaponGradeInfo != null)
 			{
 				m_weaponImage.sprite = AssetUtility.GetSprite(configDataWeaponGradeInfo.Image);
@@ -326,7 +326,7 @@ public class GuildBuildHeroEquipUIController : UIControllerBase
 		{
 			return;
 		}
-		IEnumerable<CharacterEquipInfo> enumerable = m_currSelectedActor._0024eLd();
+		IEnumerable<CharacterEquipInfo> enumerable = m_currSelectedActor._0024gMd();
 		if (enumerable == null)
 		{
 			Debug.LogError("PeakArenaHeroDetailsUIController, equiptInfos is null ! ");
@@ -370,30 +370,30 @@ public class GuildBuildHeroEquipUIController : UIControllerBase
 		m_equipPartControllerList.Add(InitEquipPartUIController(m_equipItem4));
 	}
 
-	private GuildBuildHeroEquipLeftPanelItemUIController InitSideHeroIconUIController(GameObject _1)
+	private GuildBuildHeroEquipLeftPanelItemUIController InitSideHeroIconUIController(GameObject p1)
 	{
-		GuildBuildHeroEquipLeftPanelItemUIController guildBuildHeroEquipLeftPanelItemUIController = GameObjectUtility.AddControllerToGameObject<GuildBuildHeroEquipLeftPanelItemUIController>(_1);
+		GuildBuildHeroEquipLeftPanelItemUIController guildBuildHeroEquipLeftPanelItemUIController = GameObjectUtility.AddControllerToGameObject<GuildBuildHeroEquipLeftPanelItemUIController>(p1);
 		guildBuildHeroEquipLeftPanelItemUIController.SetButtonClickListener("m_buttonEx", OnSideHeroIconClick);
 		return guildBuildHeroEquipLeftPanelItemUIController;
 	}
 
-	private GuildBuildHeroEquipPartUIController InitEquipPartUIController(GameObject _1)
+	private GuildBuildHeroEquipPartUIController InitEquipPartUIController(GameObject p1)
 	{
-		GuildBuildHeroEquipPartUIController guildBuildHeroEquipPartUIController = GameObjectUtility.AddControllerToGameObject<GuildBuildHeroEquipPartUIController>(_1);
+		GuildBuildHeroEquipPartUIController guildBuildHeroEquipPartUIController = GameObjectUtility.AddControllerToGameObject<GuildBuildHeroEquipPartUIController>(p1);
 		guildBuildHeroEquipPartUIController.SetButtonClickListener("m_buttonEx", OnEquipPartIconClick);
 		return guildBuildHeroEquipPartUIController;
 	}
 
-	private GuildBuildHeroEquipWeaponSouleUIController InitEquipWeaponUIController(GameObject _1)
+	private GuildBuildHeroEquipWeaponSouleUIController InitEquipWeaponUIController(GameObject p1)
 	{
-		GuildBuildHeroEquipWeaponSouleUIController guildBuildHeroEquipWeaponSouleUIController = GameObjectUtility.AddControllerToGameObject<GuildBuildHeroEquipWeaponSouleUIController>(_1);
+		GuildBuildHeroEquipWeaponSouleUIController guildBuildHeroEquipWeaponSouleUIController = GameObjectUtility.AddControllerToGameObject<GuildBuildHeroEquipWeaponSouleUIController>(p1);
 		guildBuildHeroEquipWeaponSouleUIController.EventOnSoulStoneClick = (Action<GuildBuildHeroEquipWeaponSouleUIController>)Delegate.Combine(guildBuildHeroEquipWeaponSouleUIController.EventOnSoulStoneClick, new Action<GuildBuildHeroEquipWeaponSouleUIController>(OnWeaponSouleIconClick));
 		return guildBuildHeroEquipWeaponSouleUIController;
 	}
 
-	private void OnSideHeroIconClick(UIControllerBase _1)
+	private void OnSideHeroIconClick(UIControllerBase p1)
 	{
-		GuildBuildHeroEquipLeftPanelItemUIController guildBuildHeroEquipLeftPanelItemUIController = _1 as GuildBuildHeroEquipLeftPanelItemUIController;
+		GuildBuildHeroEquipLeftPanelItemUIController guildBuildHeroEquipLeftPanelItemUIController = p1 as GuildBuildHeroEquipLeftPanelItemUIController;
 		if (!guildBuildHeroEquipLeftPanelItemUIController)
 		{
 			return;
@@ -402,11 +402,11 @@ public class GuildBuildHeroEquipUIController : UIControllerBase
 		{
 			if (leftPanelItemController == guildBuildHeroEquipLeftPanelItemUIController)
 			{
-				leftPanelItemController.SetToSelected(_1: true);
+				leftPanelItemController.SetToSelected(p1: true);
 			}
 			else
 			{
-				leftPanelItemController.SetToSelected(_1: false);
+				leftPanelItemController.SetToSelected(p1: false);
 			}
 		}
 		if (EventOnSideHeroIconClick != null)
@@ -415,11 +415,11 @@ public class GuildBuildHeroEquipUIController : UIControllerBase
 		}
 	}
 
-	private void OnEquipPartIconClick(UIControllerBase _1)
+	private void OnEquipPartIconClick(UIControllerBase p1)
 	{
 	}
 
-	private void OnWeaponSouleIconClick(GuildBuildHeroEquipWeaponSouleUIController _1)
+	private void OnWeaponSouleIconClick(GuildBuildHeroEquipWeaponSouleUIController p1)
 	{
 	}
 }

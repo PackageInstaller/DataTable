@@ -2,23 +2,23 @@ namespace BlackJack.ProjectU.Common;
 
 public class AbstractRawBattleCommand : IRawBattleCommand
 {
-	private readonly ControllerId _0024ygA;
+	private readonly ControllerId _0024qGA;
 
-	private readonly BattleCommandType _0024YgA;
+	private readonly BattleCommandType _0024QGA;
 
-	protected AbstractRawBattleCommand(ControllerId _1, BattleCommandType _1)
+	protected AbstractRawBattleCommand(ControllerId p1, BattleCommandType p2)
 	{
-		_0024ygA = _1;
-		_0024YgA = _1;
+		_0024qGA = p1;
+		_0024QGA = p2;
 	}
 
-	public ControllerId _0024OHd()
+	public ControllerId _0024QId()
 	{
-		return _0024ygA;
+		return _0024qGA;
 	}
 
-	public BattleCommandType _0024pHd()
+	public BattleCommandType _0024rId()
 	{
-		return _0024YgA;
+		return _0024QGA;
 	}
 }

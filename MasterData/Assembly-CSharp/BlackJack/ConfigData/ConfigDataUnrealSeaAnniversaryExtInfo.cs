@@ -108,16 +108,16 @@ public sealed class ConfigDataUnrealSeaAnniversaryExtInfo : IMessage<ConfigDataU
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUnrealSeaAnniversaryExtInfo(ConfigDataUnrealSeaAnniversaryExtInfo _1)
+	public ConfigDataUnrealSeaAnniversaryExtInfo(ConfigDataUnrealSeaAnniversaryExtInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VoiceIds_ = _1.VoiceIds_.Clone();
-		NewsIds_ = _1.NewsIds_.Clone();
-		ActionIds_ = _1.ActionIds_.Clone();
-		UnlockActionNewsId_ = _1.UnlockActionNewsId_;
-		UnlockActionDialogId_ = _1.UnlockActionDialogId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VoiceIds_ = p1.VoiceIds_.Clone();
+		NewsIds_ = p1.NewsIds_.Clone();
+		ActionIds_ = p1.ActionIds_.Clone();
+		UnlockActionNewsId_ = p1.UnlockActionNewsId_;
+		UnlockActionDialogId_ = p1.UnlockActionDialogId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -127,47 +127,47 @@ public sealed class ConfigDataUnrealSeaAnniversaryExtInfo : IMessage<ConfigDataU
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUnrealSeaAnniversaryExtInfo);
+		return Equals(p1 as ConfigDataUnrealSeaAnniversaryExtInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUnrealSeaAnniversaryExtInfo _1)
+	public bool Equals(ConfigDataUnrealSeaAnniversaryExtInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!VoiceIds_.Equals(_1.VoiceIds_))
+		if (!VoiceIds_.Equals(p1.VoiceIds_))
 		{
 			return false;
 		}
-		if (!NewsIds_.Equals(_1.NewsIds_))
+		if (!NewsIds_.Equals(p1.NewsIds_))
 		{
 			return false;
 		}
-		if (!ActionIds_.Equals(_1.ActionIds_))
+		if (!ActionIds_.Equals(p1.ActionIds_))
 		{
 			return false;
 		}
-		if (UnlockActionNewsId != _1.UnlockActionNewsId)
+		if (UnlockActionNewsId != p1.UnlockActionNewsId)
 		{
 			return false;
 		}
-		if (UnlockActionDialogId != _1.UnlockActionDialogId)
+		if (UnlockActionDialogId != p1.UnlockActionDialogId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -203,29 +203,29 @@ public sealed class ConfigDataUnrealSeaAnniversaryExtInfo : IMessage<ConfigDataU
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		VoiceIds_.WriteTo(_1, _repeated_VoiceIds_codec);
-		NewsIds_.WriteTo(_1, _repeated_NewsIds_codec);
-		ActionIds_.WriteTo(_1, _repeated_ActionIds_codec);
+		VoiceIds_.WriteTo(p1, _repeated_VoiceIds_codec);
+		NewsIds_.WriteTo(p1, _repeated_NewsIds_codec);
+		ActionIds_.WriteTo(p1, _repeated_ActionIds_codec);
 		if (UnlockActionNewsId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(UnlockActionNewsId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(UnlockActionNewsId);
 		}
 		if (UnlockActionDialogId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(UnlockActionDialogId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(UnlockActionDialogId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -256,20 +256,20 @@ public sealed class ConfigDataUnrealSeaAnniversaryExtInfo : IMessage<ConfigDataU
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUnrealSeaAnniversaryExtInfo _1)
+	public void MergeFrom(ConfigDataUnrealSeaAnniversaryExtInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (VoiceIds_ == CommonFields.DefaultInts)
 		{
 			VoiceIds_ = CommonFields.TempInts;
-			VoiceIds_.Add(_1.VoiceIds_);
+			VoiceIds_.Add(p1.VoiceIds_);
 			if (VoiceIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -281,12 +281,12 @@ public sealed class ConfigDataUnrealSeaAnniversaryExtInfo : IMessage<ConfigDataU
 		}
 		else
 		{
-			VoiceIds_.Add(_1.VoiceIds_);
+			VoiceIds_.Add(p1.VoiceIds_);
 		}
 		if (NewsIds_ == CommonFields.DefaultInts)
 		{
 			NewsIds_ = CommonFields.TempInts;
-			NewsIds_.Add(_1.NewsIds_);
+			NewsIds_.Add(p1.NewsIds_);
 			if (NewsIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -298,12 +298,12 @@ public sealed class ConfigDataUnrealSeaAnniversaryExtInfo : IMessage<ConfigDataU
 		}
 		else
 		{
-			NewsIds_.Add(_1.NewsIds_);
+			NewsIds_.Add(p1.NewsIds_);
 		}
 		if (ActionIds_ == CommonFields.DefaultInts)
 		{
 			ActionIds_ = CommonFields.TempInts;
-			ActionIds_.Add(_1.ActionIds_);
+			ActionIds_.Add(p1.ActionIds_);
 			if (ActionIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -315,39 +315,39 @@ public sealed class ConfigDataUnrealSeaAnniversaryExtInfo : IMessage<ConfigDataU
 		}
 		else
 		{
-			ActionIds_.Add(_1.ActionIds_);
+			ActionIds_.Add(p1.ActionIds_);
 		}
-		if (_1.UnlockActionNewsId != 0)
+		if (p1.UnlockActionNewsId != 0)
 		{
-			UnlockActionNewsId = _1.UnlockActionNewsId;
+			UnlockActionNewsId = p1.UnlockActionNewsId;
 		}
-		if (_1.UnlockActionDialogId != 0)
+		if (p1.UnlockActionDialogId != 0)
 		{
-			UnlockActionDialogId = _1.UnlockActionDialogId;
+			UnlockActionDialogId = p1.UnlockActionDialogId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (VoiceIds_ == CommonFields.DefaultInts)
 				{
 					VoiceIds_ = CommonFields.TempInts;
-					VoiceIds_.AddEntriesFrom(_1, _repeated_VoiceIds_codec);
+					VoiceIds_.AddEntriesFrom(p1, _repeated_VoiceIds_codec);
 					if (VoiceIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -359,7 +359,7 @@ public sealed class ConfigDataUnrealSeaAnniversaryExtInfo : IMessage<ConfigDataU
 				}
 				else
 				{
-					VoiceIds_.AddEntriesFrom(_1, _repeated_VoiceIds_codec);
+					VoiceIds_.AddEntriesFrom(p1, _repeated_VoiceIds_codec);
 				}
 				break;
 			case 32u:
@@ -367,7 +367,7 @@ public sealed class ConfigDataUnrealSeaAnniversaryExtInfo : IMessage<ConfigDataU
 				if (NewsIds_ == CommonFields.DefaultInts)
 				{
 					NewsIds_ = CommonFields.TempInts;
-					NewsIds_.AddEntriesFrom(_1, _repeated_NewsIds_codec);
+					NewsIds_.AddEntriesFrom(p1, _repeated_NewsIds_codec);
 					if (NewsIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -379,7 +379,7 @@ public sealed class ConfigDataUnrealSeaAnniversaryExtInfo : IMessage<ConfigDataU
 				}
 				else
 				{
-					NewsIds_.AddEntriesFrom(_1, _repeated_NewsIds_codec);
+					NewsIds_.AddEntriesFrom(p1, _repeated_NewsIds_codec);
 				}
 				break;
 			case 40u:
@@ -387,7 +387,7 @@ public sealed class ConfigDataUnrealSeaAnniversaryExtInfo : IMessage<ConfigDataU
 				if (ActionIds_ == CommonFields.DefaultInts)
 				{
 					ActionIds_ = CommonFields.TempInts;
-					ActionIds_.AddEntriesFrom(_1, _repeated_ActionIds_codec);
+					ActionIds_.AddEntriesFrom(p1, _repeated_ActionIds_codec);
 					if (ActionIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -399,14 +399,14 @@ public sealed class ConfigDataUnrealSeaAnniversaryExtInfo : IMessage<ConfigDataU
 				}
 				else
 				{
-					ActionIds_.AddEntriesFrom(_1, _repeated_ActionIds_codec);
+					ActionIds_.AddEntriesFrom(p1, _repeated_ActionIds_codec);
 				}
 				break;
 			case 48u:
-				UnlockActionNewsId = _1.ReadInt32();
+				UnlockActionNewsId = p1.ReadInt32();
 				break;
 			case 56u:
-				UnlockActionDialogId = _1.ReadInt32();
+				UnlockActionDialogId = p1.ReadInt32();
 				break;
 			}
 		}

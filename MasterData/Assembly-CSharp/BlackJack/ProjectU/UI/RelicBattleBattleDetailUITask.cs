@@ -48,29 +48,29 @@ public class RelicBattleBattleDetailUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static RelicBattleBattleDetailUITask StartTask(int _1, int _1)
+	public static RelicBattleBattleDetailUITask StartTask(int p1, int p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("RelicBattleBattleDetailUITask");
-		uIIntentCustom.SetParam(m_entryIdParamKey, _1);
-		uIIntentCustom.SetParam(m_LevelIdParamKey, _1);
+		uIIntentCustom.SetParam(m_entryIdParamKey, p1);
+		uIIntentCustom.SetParam(m_LevelIdParamKey, p2);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as RelicBattleBattleDetailUITask;
 	}
 
-	public RelicBattleBattleDetailUITask(string _1)
+	public RelicBattleBattleDetailUITask(string p1)
 		: base("RelicBattleBattleDetailUITask")
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -95,15 +95,15 @@ public class RelicBattleBattleDetailUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_relicLevelInfo, m_config);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_entryId = _1.GetStructParam<int>(m_entryIdParamKey);
-		m_levelId = _1.GetStructParam<int>(m_LevelIdParamKey);
+		m_entryId = p1.GetStructParam<int>(m_entryIdParamKey);
+		m_levelId = p1.GetStructParam<int>(m_LevelIdParamKey);
 		m_relicLevelInfo = RelicBattleMainUtil.GetLevelInfo(m_entryId, m_levelId);
 		if (m_relicLevelInfo == null)
 		{
@@ -112,16 +112,16 @@ public class RelicBattleBattleDetailUITask : UITask
 		m_config = ConfigDataLoader.Instance.GetConfigDataRelicBattleLevelInfo(m_levelId);
 	}
 
-	private void GoToBattle(UIControllerBase _1)
+	private void GoToBattle(UIControllerBase p1)
 	{
-		if (!m_relicLevelInfo.FirstPass && !m_playerContext.GamePlayer._0024ZiD(m_config.FirstPassEnergy))
+		if (!m_relicLevelInfo.FirstPass && !m_playerContext.GamePlayer._0024BJD(m_config.FirstPassEnergy))
 		{
 			TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 			BuyEnergyUITask.StartUITask();
 			return;
 		}
 		RelicBattleStartNetTask relicBattleStartNetTask = new RelicBattleStartNetTask(m_entryId, m_levelId);
-		Action<RelicBattleStartNetTask> action = (RelicBattleStartNetTask relicBattleStartNetTask2) =>
+		Action<RelicBattleStartNetTask> p2 = (RelicBattleStartNetTask relicBattleStartNetTask2) =>
 		{
 			if (relicBattleStartNetTask2.Result == 0)
 			{
@@ -129,15 +129,15 @@ public class RelicBattleBattleDetailUITask : UITask
 				BattleStaticVar.PreIntent = RelicBattleMainUtil.GetBattleReturnIntent();
 			}
 		};
-		relicBattleStartNetTask.Send(action);
+		relicBattleStartNetTask.Send(p2);
 	}
 
-	private void OnMissionClick(UIControllerBase _1)
+	private void OnMissionClick(UIControllerBase p1)
 	{
 		RelicBattleMissionUITask.StartTask(m_relicLevelInfo, m_config);
 	}
 
-	private void OnResetClick(UIControllerBase _1)
+	private void OnResetClick(UIControllerBase p1)
 	{
 		if (m_relicLevelInfo.BattleRecordInfo == null)
 		{
@@ -152,19 +152,19 @@ public class RelicBattleBattleDetailUITask : UITask
 	private void OnResetConfirm()
 	{
 		RelicBattleResetNetTask relicBattleResetNetTask = new RelicBattleResetNetTask(m_entryId, m_levelId);
-		Action<RelicBattleResetNetTask> action = (RelicBattleResetNetTask relicBattleResetNetTask2) =>
+		Action<RelicBattleResetNetTask> p = (RelicBattleResetNetTask relicBattleResetNetTask2) =>
 		{
 			if (relicBattleResetNetTask2.Result == 0)
 			{
 				StartUpdatePipeLine();
 			}
 		};
-		relicBattleResetNetTask.Send(action);
+		relicBattleResetNetTask.Send(p);
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

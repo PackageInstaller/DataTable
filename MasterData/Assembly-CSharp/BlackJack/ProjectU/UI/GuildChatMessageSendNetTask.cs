@@ -8,9 +8,9 @@ public class GuildChatMessageSendNetTask : NetWorkTaskBase
 {
 	private readonly ChatInfo m_chatInfo;
 
-	public GuildChatMessageSendNetTask(ChatInfo _1)
+	public GuildChatMessageSendNetTask(ChatInfo p1)
 	{
-		m_chatInfo = _1;
+		m_chatInfo = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -41,9 +41,9 @@ public class GuildChatMessageSendNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnChatMessageAck(int _1)
+	protected void OnChatMessageAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

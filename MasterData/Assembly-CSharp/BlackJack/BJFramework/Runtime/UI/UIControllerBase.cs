@@ -35,9 +35,9 @@ public class UIControllerBase : PrefabControllerBase
 
 	private static int m_lastButtonClickFrameCount = -1;
 
-	public override void Initlize(string _1, bool _1)
+	public override void Initlize(string p1, bool p2)
 	{
-		base.Initlize(_1, _1);
+		base.Initlize(p1, p2);
 	}
 
 	public override void BindFields()
@@ -50,31 +50,31 @@ public class UIControllerBase : PrefabControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	protected override UnityEngine.Object BindFieldImpl(Type _1, string _1, AutoBindAttribute.InitState _1, string _1, string _1 = null, bool _1 = false)
+	protected override UnityEngine.Object BindFieldImpl(Type p1, string p2, AutoBindAttribute.InitState p3, string p4, string p5 = null, bool p6 = false)
 	{
 		UnityEngine.Object result;
-		if (_1.IsSubclassOf(typeof(Selectable)))
+		if (p1.IsSubclassOf(typeof(Selectable)))
 		{
-			GameObject childByPath = GetChildByPath(_1);
+			GameObject childByPath = GetChildByPath(p2);
 			if (childByPath == null)
 			{
-				if (!_1)
+				if (!p6)
 				{
-					Debug.LogError($"BindFields fail can not found child {_1} uictrl:{m_ctrlName}", gameObject);
+					Debug.LogError($"BindFields fail can not found child {p2} uictrl:{m_ctrlName}", gameObject);
 				}
 				return null;
 			}
-			Component component = childByPath.GetComponent(_1);
+			Component component = childByPath.GetComponent(p1);
 			if (component == null)
 			{
-				if (!_1)
+				if (!p6)
 				{
-					Debug.LogError($"BindFields fail can not found comp in child path:{_1} compType:{_1.Name} ctrlName:{m_ctrlName}", gameObject);
+					Debug.LogError($"BindFields fail can not found comp in child path:{p2} compType:{p1.Name} ctrlName:{m_ctrlName}", gameObject);
 				}
 				return null;
 			}
 			result = component;
-			switch (_1)
+			switch (p3)
 			{
 			case AutoBindAttribute.InitState.Active:
 				childByPath.SetActive(value: true);
@@ -83,7 +83,7 @@ public class UIControllerBase : PrefabControllerBase
 				childByPath.SetActive(value: false);
 				break;
 			}
-			switch (_1.Name)
+			switch (p1.Name)
 			{
 			case "Button":
 			{
@@ -92,7 +92,7 @@ public class UIControllerBase : PrefabControllerBase
 				{
 					button.onClick.AddListener(() =>
 					{
-						OnButtonClick(button, _1);
+						OnButtonClick(button, p4);
 					});
 				}
 				break;
@@ -104,29 +104,29 @@ public class UIControllerBase : PrefabControllerBase
 				{
 					buttonEx.onClick.AddListener(() =>
 					{
-						OnButtonExClick(_1);
+						OnButtonExClick(p4);
 					});
 					buttonEx.onDoubleClick.AddListener(() =>
 					{
-						OnButtonExDoubleClick(_1);
+						OnButtonExDoubleClick(p4);
 					});
 					buttonEx.onLongPressStart.AddListener(() =>
 					{
-						OnButtonExLongPressStart(_1);
+						OnButtonExLongPressStart(p4);
 					});
 					buttonEx.onLongPressing.AddListener(() =>
 					{
-						OnButtonExLongPressing(_1);
+						OnButtonExLongPressing(p4);
 					});
 					buttonEx.onLongPressEnd.AddListener(() =>
 					{
-						OnButtonExLongPressEnd(_1);
+						OnButtonExLongPressEnd(p4);
 					});
 				}
-				if (!m_buttonExListenerDict.TryGetValue(_1, out var value))
+				if (!m_buttonExListenerDict.TryGetValue(p4, out var value))
 				{
 					value = new ButtonListenerInfo();
-					m_buttonExListenerDict.Add(_1, value);
+					m_buttonExListenerDict.Add(p4, value);
 				}
 				value.buttonEx = buttonEx;
 				break;
@@ -136,9 +136,9 @@ public class UIControllerBase : PrefabControllerBase
 				Toggle toggle2 = component as Toggle;
 				if (toggle2 != null)
 				{
-					toggle2.onValueChanged.AddListener((bool flag) =>
+					toggle2.onValueChanged.AddListener((bool p7) =>
 					{
-						OnToggleValueChanged(toggle2, _1, flag);
+						OnToggleValueChanged(toggle2, p4, p7);
 					});
 				}
 				break;
@@ -148,9 +148,9 @@ public class UIControllerBase : PrefabControllerBase
 				ToggleEx toggle = component as ToggleEx;
 				if (toggle != null)
 				{
-					toggle.onValueChanged.AddListener((bool flag) =>
+					toggle.onValueChanged.AddListener((bool p7) =>
 					{
-						OnToggleValueChanged(toggle, _1, flag);
+						OnToggleValueChanged(toggle, p4, p7);
 					});
 				}
 				break;
@@ -159,29 +159,29 @@ public class UIControllerBase : PrefabControllerBase
 		}
 		else
 		{
-			result = base.BindFieldImpl(_1, _1, _1, _1, _1, _1);
+			result = base.BindFieldImpl(p1, p2, p3, p4, p5, p6);
 		}
 		return result;
 	}
 
 	[Conditional("DEBUG_LOC")]
-	private void DebugDynamicLocalization(Type _1, string _1, bool _1)
+	private void DebugDynamicLocalization(Type p1, string p2, bool p3)
 	{
-		if (!(_1 == typeof(Text)))
+		if (!(p1 == typeof(Text)))
 		{
 			return;
 		}
-		GameObject childByPath = GetChildByPath(_1);
+		GameObject childByPath = GetChildByPath(p2);
 		if (childByPath == null)
 		{
-			if (!_1)
+			if (!p3)
 			{
-				Debug.LogError($"BindFields fail can not found child {_1}");
+				Debug.LogError($"BindFields fail can not found child {p2}");
 			}
 		}
 		else if (childByPath.GetComponent(typeof(UITextLocalizationHelper)) != null)
 		{
-			UnityEngine.Debug.LogError($"UITextLocalizationHelper cannot be used for dynamic text {_1} Root:{gameObject.name}", childByPath);
+			UnityEngine.Debug.LogError($"UITextLocalizationHelper cannot be used for dynamic text {p2} Root:{gameObject.name}", childByPath);
 		}
 	}
 
@@ -196,9 +196,9 @@ public class UIControllerBase : PrefabControllerBase
 		m_toggleValueChangedListenerDict = null;
 	}
 
-	protected void OnButtonClick(Button _1, string _1)
+	protected void OnButtonClick(Button p1, string p2)
 	{
-		if (m_buttonClickListenerDict != null && CheckAndUpdateCurrFrameButtonClickStateInfo() && m_buttonClickListenerDict.TryGetValue(_1, out var value))
+		if (m_buttonClickListenerDict != null && CheckAndUpdateCurrFrameButtonClickStateInfo() && m_buttonClickListenerDict.TryGetValue(p2, out var value))
 		{
 			value?.Invoke(this);
 		}
@@ -215,36 +215,36 @@ public class UIControllerBase : PrefabControllerBase
 		return true;
 	}
 
-	private void OnButtonExClick(string _1)
+	private void OnButtonExClick(string p1)
 	{
-		HandleButtonExEvent(_1, EButtonEventId.Click);
+		HandleButtonExEvent(p1, EButtonEventId.Click);
 	}
 
-	private void OnButtonExDoubleClick(string _1)
+	private void OnButtonExDoubleClick(string p1)
 	{
-		HandleButtonExEvent(_1, EButtonEventId.DoubleClick);
+		HandleButtonExEvent(p1, EButtonEventId.DoubleClick);
 	}
 
-	private void OnButtonExLongPressStart(string _1)
+	private void OnButtonExLongPressStart(string p1)
 	{
-		HandleButtonExEvent(_1, EButtonEventId.LongPressStart);
+		HandleButtonExEvent(p1, EButtonEventId.LongPressStart);
 	}
 
-	private void OnButtonExLongPressing(string _1)
+	private void OnButtonExLongPressing(string p1)
 	{
-		HandleButtonExEvent(_1, EButtonEventId.LongPressing);
+		HandleButtonExEvent(p1, EButtonEventId.LongPressing);
 	}
 
-	private void OnButtonExLongPressEnd(string _1)
+	private void OnButtonExLongPressEnd(string p1)
 	{
-		HandleButtonExEvent(_1, EButtonEventId.LongPressEnd);
+		HandleButtonExEvent(p1, EButtonEventId.LongPressEnd);
 	}
 
-	private bool HandleButtonExEvent(string _1, EButtonEventId _1)
+	private bool HandleButtonExEvent(string p1, EButtonEventId p2)
 	{
-		if (m_buttonExListenerDict.TryGetValue(_1, out var value) && value.actions != null)
+		if (m_buttonExListenerDict.TryGetValue(p1, out var value) && value.actions != null)
 		{
-			Action<UIControllerBase> action = value.actions[(int)_1];
+			Action<UIControllerBase> action = value.actions[(int)p2];
 			if (action != null)
 			{
 				action(this);
@@ -254,82 +254,82 @@ public class UIControllerBase : PrefabControllerBase
 		return false;
 	}
 
-	private bool SetButtonExEvent(string _1, EButtonEventId _1, Action<UIControllerBase> _1, bool _1 = false)
+	private bool SetButtonExEvent(string p1, EButtonEventId p2, Action<UIControllerBase> p3, bool p4 = false)
 	{
-		if (m_buttonExListenerDict.TryGetValue(_1, out var value))
+		if (m_buttonExListenerDict.TryGetValue(p1, out var value))
 		{
 			if (value.actions == null)
 			{
 				value.actions = new Action<UIControllerBase>[5];
 			}
-			value.actions[(int)_1] = _1;
-			if (_1)
+			value.actions[(int)p2] = p3;
+			if (p4)
 			{
-				value.buttonEx.SetCanTriggerLongPress(_1: true);
+				value.buttonEx.SetCanTriggerLongPress(p1: true);
 			}
 			return true;
 		}
 		return false;
 	}
 
-	public void SetButtonClickListener(string _1, Action<UIControllerBase> _1)
+	public void SetButtonClickListener(string p1, Action<UIControllerBase> p2)
 	{
-		if (!SetButtonExEvent(_1, EButtonEventId.Click, _1))
+		if (!SetButtonExEvent(p1, EButtonEventId.Click, p2))
 		{
 			if (m_buttonClickListenerDict == null)
 			{
 				m_buttonClickListenerDict = new Dictionary<string, Action<UIControllerBase>>();
 			}
-			m_buttonClickListenerDict.set_Item(_1, _1);
+			m_buttonClickListenerDict.set_Item(p1, p2);
 		}
 	}
 
-	public void SetButtonDoubleClickListener(string _1, Action<UIControllerBase> _1)
+	public void SetButtonDoubleClickListener(string p1, Action<UIControllerBase> p2)
 	{
-		SetButtonExEvent(_1, EButtonEventId.DoubleClick, _1);
+		SetButtonExEvent(p1, EButtonEventId.DoubleClick, p2);
 	}
 
-	public void SetButtonLongPressStartListener(string _1, Action<UIControllerBase> _1)
+	public void SetButtonLongPressStartListener(string p1, Action<UIControllerBase> p2)
 	{
-		SetButtonExEvent(_1, EButtonEventId.LongPressStart, _1, _1: true);
+		SetButtonExEvent(p1, EButtonEventId.LongPressStart, p2, p4: true);
 	}
 
-	public void SetButtonLongPressingListener(string _1, Action<UIControllerBase> _1)
+	public void SetButtonLongPressingListener(string p1, Action<UIControllerBase> p2)
 	{
-		SetButtonExEvent(_1, EButtonEventId.LongPressing, _1, _1: true);
+		SetButtonExEvent(p1, EButtonEventId.LongPressing, p2, p4: true);
 	}
 
-	public void SetButtonLongPressEndListener(string _1, Action<UIControllerBase> _1)
+	public void SetButtonLongPressEndListener(string p1, Action<UIControllerBase> p2)
 	{
-		SetButtonExEvent(_1, EButtonEventId.LongPressEnd, _1, _1: true);
+		SetButtonExEvent(p1, EButtonEventId.LongPressEnd, p2, p4: true);
 	}
 
-	private void OnToggleValueChanged(Toggle _1, string _1, bool _1)
+	private void OnToggleValueChanged(Toggle p1, string p2, bool p3)
 	{
-		if (m_toggleValueChangedListenerDict != null && m_toggleValueChangedListenerDict.TryGetValue(_1, out var value))
+		if (m_toggleValueChangedListenerDict != null && m_toggleValueChangedListenerDict.TryGetValue(p2, out var value))
 		{
-			value?.Invoke(this, _1);
+			value?.Invoke(this, p3);
 		}
 	}
 
-	public void SetToggleValueChangedListener(string _1, Action<UIControllerBase, bool> _1)
+	public void SetToggleValueChangedListener(string p1, Action<UIControllerBase, bool> p2)
 	{
 		if (m_toggleValueChangedListenerDict == null)
 		{
 			m_toggleValueChangedListenerDict = new Dictionary<string, Action<UIControllerBase, bool>>();
 		}
-		m_toggleValueChangedListenerDict.set_Item(_1, _1);
+		m_toggleValueChangedListenerDict.set_Item(p1, p2);
 	}
 
-	public void SetToggleValueChangedListener(string[] _1, Action<UIControllerBase, bool> _1)
+	public void SetToggleValueChangedListener(string[] p1, Action<UIControllerBase, bool> p2)
 	{
-		foreach (string key in _1)
+		foreach (string key in p1)
 		{
 			if (m_toggleValueChangedListenerDict == null)
 			{
 				m_toggleValueChangedListenerDict = new Dictionary<string, Action<UIControllerBase, bool>>();
 			}
-			m_toggleValueChangedListenerDict.set_Item(key, _1);
+			m_toggleValueChangedListenerDict.set_Item(key, p2);
 		}
 	}
 

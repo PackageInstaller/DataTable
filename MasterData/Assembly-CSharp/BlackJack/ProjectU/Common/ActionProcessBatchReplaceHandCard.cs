@@ -11,8 +11,8 @@ public class ActionProcessBatchReplaceHandCard : ActionProcess
 
 	public List<BattleSouShenCard> m_addedCards = new List<BattleSouShenCard>();
 
-	public ActionProcessBatchReplaceHandCard(int _1)
-		: base(_1)
+	public ActionProcessBatchReplaceHandCard(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_BatchReplaceHandCard;
 	}

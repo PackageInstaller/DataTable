@@ -10,10 +10,10 @@ public abstract class HotSpringDataSectionBase : DataSection
 	public Dictionary<int, HotSpringRoleInfo> m_roleInfos = new Dictionary<int, HotSpringRoleInfo>();
 
 	[CompilerGenerated]
-	private int _0024ptb;
+	private int _0024LTb;
 
 	[CompilerGenerated]
-	private int _0024Ptb;
+	private int _0024mTb;
 
 	public HashSet<int> m_randomRoles = new HashSet<int>();
 
@@ -22,12 +22,12 @@ public abstract class HotSpringDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024ptb;
+			return _0024LTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ptb = value;
+			_0024LTb = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public abstract class HotSpringDataSectionBase : DataSection
 		[CompilerGenerated]
 		get
 		{
-			return _0024Ptb;
+			return _0024mTb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Ptb = value;
+			_0024mTb = value;
 		}
 	}
 
@@ -52,18 +52,18 @@ public abstract class HotSpringDataSectionBase : DataSection
 		m_randomRoles.Clear();
 	}
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_HotSpring;
 	}
 
-	public void _0024zvc()
+	public void _0024uwc()
 	{
 		m_levelScores.Clear();
 		m_roleInfos.Clear();
 		StartLevelId = 0;
 		StartRandomSeed = 0;
 		m_randomRoles.Clear();
-		_0024uGd();
+		_0024wHd();
 	}
 }

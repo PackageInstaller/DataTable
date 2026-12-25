@@ -14,10 +14,10 @@ public sealed class HomeAutoDataUpdateNetTask : NetWorkTaskBase
 
 	private List<BagItem> m_items = new List<BagItem>();
 
-	public HomeAutoDataUpdateNetTask(int _1, List<HomeAutoTravelData> _1)
+	public HomeAutoDataUpdateNetTask(int p1, List<HomeAutoTravelData> p2)
 	{
-		m_foodId = _1;
-		m_travelDatas = _1;
+		m_foodId = p1;
+		m_travelDatas = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -44,10 +44,10 @@ public sealed class HomeAutoDataUpdateNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendHomeAutoDataUpdateReq(m_foodId, m_travelDatas);
 	}
 
-	private void OnHomeAutoDataUpdateAck(int _1, List<BagItem> _1)
+	private void OnHomeAutoDataUpdateAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		m_items.AddRange(_1);
+		Result = p1;
+		m_items.AddRange(p2);
 		OnTransactionComplete();
 	}
 }

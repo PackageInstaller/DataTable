@@ -120,20 +120,20 @@ public class CusGiftCtrl : UIControllerBase
 			giftStoreCollectionItemCustomParams.SelectIndexes.Add(item);
 		}
 		giftStoreCollectionItemCustomParams.chargeId = itemSel.ItemCfg.CommodityID;
-		string text = JsonConvert.SerializeObject(giftStoreCollectionItemCustomParams);
-		return GameDoPay.GiftStoreBuyReq(itemSel.ItemCfg, 1, text);
+		string p = JsonConvert.SerializeObject(giftStoreCollectionItemCustomParams);
+		return GameDoPay.GiftStoreBuyReq(itemSel.ItemCfg, 1, p);
 	}
 
-	public bool OnTaskBuy(int[] _1, bool _1, string _1)
+	public bool OnTaskBuy(int[] p1, bool p2, string p3)
 	{
 		m_canBuy = true;
-		Array.Copy(_1, mSelIdx, StoreCusGiftBuyUICtrl.sMaxCount);
-		mcommodityID = _1;
+		Array.Copy(p1, mSelIdx, StoreCusGiftBuyUICtrl.sMaxCount);
+		mcommodityID = p3;
 		ConfigDataCollectionParamInfo configDataCollectionParamInfo = ConfigDataLoader.Instance.GetConfigDataCollectionParamInfo(itemSel.ItemCfg.ID);
 		for (int i = 0; i < mSelIdx.Length; i++)
 		{
 			mChooseItemCtrls[i].ShowEmpty();
-			mChooseItemCtrls[i].SetActiveSafely(_1: false);
+			mChooseItemCtrls[i].SetActiveSafely(p2: false);
 			if (i >= configDataCollectionParamInfo.AllChoices.Count)
 			{
 				continue;
@@ -143,7 +143,7 @@ public class CusGiftCtrl : UIControllerBase
 			{
 				continue;
 			}
-			mChooseItemCtrls[i].SetActiveSafely(_1: true);
+			mChooseItemCtrls[i].SetActiveSafely(p2: true);
 			if (mSelIdx[i] < 0 && list.Count > 0)
 			{
 				m_canBuy = false;
@@ -163,16 +163,16 @@ public class CusGiftCtrl : UIControllerBase
 		{
 			m_stateBtnCtrl.SetToUIStateExtra("SelfSelected");
 		}
-		if (_1)
+		if (p2)
 		{
 			if (!m_canBuy)
 			{
 				return false;
 			}
-			(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LzD(itemSel.ItemCfg.ID, out var _2);
-			if (_2 != 0)
+			(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024Nae(itemSel.ItemCfg.ID, out var p4);
+			if (p4 != 0)
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_2);
+				CommonUtility.ShowErrorCodeStringInfo(p4);
 				return false;
 			}
 			return OnBuy();
@@ -180,7 +180,7 @@ public class CusGiftCtrl : UIControllerBase
 		return true;
 	}
 
-	public void OnClickCusItem(UIControllerBase _1)
+	public void OnClickCusItem(UIControllerBase p1)
 	{
 		OnSel();
 	}
@@ -197,12 +197,12 @@ public class CusGiftCtrl : UIControllerBase
 		}
 	}
 
-	public void ShowItem(int _1, int _1, int _1)
+	public void ShowItem(int p1, int p2, int p3)
 	{
-		itemSel.ItemCfg = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1);
+		itemSel.ItemCfg = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p1);
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		itemSel.StoreItem = projectUPlayerContext.GamePlayer._0024lzD(_1);
-		m_txtName.SetTextSafely(ConfigDataUtils._0024MGb(itemSel.ItemCfg.NameStrKey));
+		itemSel.StoreItem = projectUPlayerContext.GamePlayer._0024nae(p1);
+		m_txtName.SetTextSafely(ConfigDataUtils._0024Shb(itemSel.ItemCfg.NameStrKey));
 		m_txtLimit1.SetTextSafely(itemSel.BoughtCount.ToString());
 		m_txtLimit2.SetTextSafely(itemSel.MaxCount.ToString());
 		m_goDiscountLabel.SetActiveSafely(itemSel.ItemCfg.Lable == LabelType.LabelType_Discount);
@@ -217,17 +217,17 @@ public class CusGiftCtrl : UIControllerBase
 		for (int i = 0; i < StoreCusGiftBuyUICtrl.sMaxCount; i++)
 		{
 			mChooseItemCtrls[i].ShowEmpty();
-			if (i < _1)
+			if (i < p3)
 			{
-				mChooseItemCtrls[i].SetActiveSafely(_1: true);
+				mChooseItemCtrls[i].SetActiveSafely(p2: true);
 			}
 			else
 			{
-				mChooseItemCtrls[i].SetActiveSafely(_1: false);
+				mChooseItemCtrls[i].SetActiveSafely(p2: false);
 			}
 			mSelIdx[i] = -1;
 		}
-		switch (_1)
+		switch (p2)
 		{
 		case 1:
 			m_stateCtrlTitle.SetToUIStateExtra("TeHui");

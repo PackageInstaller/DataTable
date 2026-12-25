@@ -78,13 +78,13 @@ public sealed class ProHomeSceneCustsomizeObjectInfo : IMessage<ProHomeSceneCust
 	}
 
 	[DebuggerNonUserCode]
-	public ProHomeSceneCustsomizeObjectInfo(ProHomeSceneCustsomizeObjectInfo _1)
+	public ProHomeSceneCustsomizeObjectInfo(ProHomeSceneCustsomizeObjectInfo p1)
 		: this()
 	{
-		CustomizeObjectType_ = _1.CustomizeObjectType_;
-		CustomizeObjectId_ = _1.CustomizeObjectId_;
-		HasGift_ = _1.HasGift_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CustomizeObjectType_ = p1.CustomizeObjectType_;
+		CustomizeObjectId_ = p1.CustomizeObjectId_;
+		HasGift_ = p1.HasGift_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProHomeSceneCustsomizeObjectInfo : IMessage<ProHomeSceneCust
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProHomeSceneCustsomizeObjectInfo);
+		return Equals(p1 as ProHomeSceneCustsomizeObjectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProHomeSceneCustsomizeObjectInfo _1)
+	public bool Equals(ProHomeSceneCustsomizeObjectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CustomizeObjectType != _1.CustomizeObjectType)
+		if (CustomizeObjectType != p1.CustomizeObjectType)
 		{
 			return false;
 		}
-		if (CustomizeObjectId != _1.CustomizeObjectId)
+		if (CustomizeObjectId != p1.CustomizeObjectId)
 		{
 			return false;
 		}
-		if (HasGift != _1.HasGift)
+		if (HasGift != p1.HasGift)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProHomeSceneCustsomizeObjectInfo : IMessage<ProHomeSceneCust
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CustomizeObjectType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CustomizeObjectType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CustomizeObjectType);
 		}
 		if (CustomizeObjectId != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(CustomizeObjectId);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(CustomizeObjectId);
 		}
 		if (HasGift)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(HasGift);
+			p1.WriteRawTag(24);
+			p1.WriteBool(HasGift);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProHomeSceneCustsomizeObjectInfo : IMessage<ProHomeSceneCust
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProHomeSceneCustsomizeObjectInfo _1)
+	public void MergeFrom(ProHomeSceneCustsomizeObjectInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CustomizeObjectType != 0)
+			if (p1.CustomizeObjectType != 0)
 			{
-				CustomizeObjectType = _1.CustomizeObjectType;
+				CustomizeObjectType = p1.CustomizeObjectType;
 			}
-			if (_1.CustomizeObjectId != 0L)
+			if (p1.CustomizeObjectId != 0L)
 			{
-				CustomizeObjectId = _1.CustomizeObjectId;
+				CustomizeObjectId = p1.CustomizeObjectId;
 			}
-			if (_1.HasGift)
+			if (p1.HasGift)
 			{
-				HasGift = _1.HasGift;
+				HasGift = p1.HasGift;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CustomizeObjectType = _1.ReadInt32();
+				CustomizeObjectType = p1.ReadInt32();
 				break;
 			case 16u:
-				CustomizeObjectId = _1.ReadInt64();
+				CustomizeObjectId = p1.ReadInt64();
 				break;
 			case 24u:
-				HasGift = _1.ReadBool();
+				HasGift = p1.ReadBool();
 				break;
 			}
 		}

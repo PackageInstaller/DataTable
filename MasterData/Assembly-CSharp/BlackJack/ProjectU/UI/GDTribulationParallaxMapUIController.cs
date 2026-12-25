@@ -45,10 +45,10 @@ public class GDTribulationParallaxMapUIController : UIControllerBase
 
 	public event Action<int> EventOnPathPointClick;
 
-	public void InitMap(int _1, GDTribulationMainType4SceneType _1)
+	public void InitMap(int p1, GDTribulationMainType4SceneType p2)
 	{
-		EntryId = _1;
-		SceneType = _1;
+		EntryId = p1;
+		SceneType = p2;
 		CreateMap();
 	}
 
@@ -62,28 +62,28 @@ public class GDTribulationParallaxMapUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateMap(int _1, int _1, bool _1)
+	public void UpdateMap(int p1, int p2, bool p3)
 	{
-		SyncMapState(_1, _1);
-		if (_1)
+		SyncMapState(p1, p2);
+		if (p3)
 		{
-			LocateToLevel(_1);
+			LocateToLevel(p1);
 		}
 	}
 
-	public void PlayMapProcessState(Action _1)
+	public void PlayMapProcessState(Action p1)
 	{
 		int finishCount = 0;
-		Action action = () =>
+		Action p2 = () =>
 		{
 			finishCount++;
 			if (finishCount >= 2)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		};
-		PlayPathPointProcessState(action);
-		PlayFxProcessState(action);
+		PlayPathPointProcessState(p2);
+		PlayFxProcessState(p2);
 	}
 
 	public void FinishFxProcessStateByConfig()
@@ -94,20 +94,20 @@ public class GDTribulationParallaxMapUIController : UIControllerBase
 		}
 	}
 
-	private void SyncMapState(int _1, int _1)
+	private void SyncMapState(int p1, int p2)
 	{
-		m_curSelectLevelId = _1;
-		m_nextLevelId = _1;
+		m_curSelectLevelId = p1;
+		m_nextLevelId = p2;
 		SyncPathPointState();
-		RefreshEventPoint(_1);
+		RefreshEventPoint(p2);
 		SyncFxState(null);
 	}
 
-	private void RefreshEventPoint(int _1)
+	private void RefreshEventPoint(int p1)
 	{
 		foreach (GDTribulationParallaxMapPathPointUIController eventPointCtrl in m_eventPointCtrlList)
 		{
-			eventPointCtrl.UpdateItem(EntryId, _1, _1: false);
+			eventPointCtrl.UpdateItem(EntryId, p1, p3: false);
 		}
 	}
 
@@ -119,28 +119,28 @@ public class GDTribulationParallaxMapUIController : UIControllerBase
 		}
 	}
 
-	private void PlayPathPointProcessState(Action _1)
+	private void PlayPathPointProcessState(Action p1)
 	{
 		int processCount = GetPendingPathPointProcessCount();
 		if (processCount == 0)
 		{
-			_1?.Invoke();
+			p1?.Invoke();
 			return;
 		}
 		int finishCount = 0;
-		Action action = () =>
+		Action p2 = () =>
 		{
 			finishCount++;
 			if (finishCount >= processCount)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		};
 		foreach (GDTribulationParallaxMapPathPointUIController pathPointCtrl in m_pathPointCtrlList)
 		{
 			if (pathPointCtrl.HasPendingUnlockAni(EntryId, m_nextLevelId))
 			{
-				pathPointCtrl.PlayProcessState(EntryId, m_nextLevelId, action);
+				pathPointCtrl.PlayProcessState(EntryId, m_nextLevelId, p2);
 			}
 		}
 	}
@@ -158,9 +158,9 @@ public class GDTribulationParallaxMapUIController : UIControllerBase
 		return num;
 	}
 
-	public void LocateToLevel(int _1)
+	public void LocateToLevel(int p1)
 	{
-		GDTribulationParallaxMapPathPointUIController gDTribulationParallaxMapPathPointUIController = m_pathPointCtrlList.Find((GDTribulationParallaxMapPathPointUIController gDTribulationParallaxMapPathPointUIController2) => gDTribulationParallaxMapPathPointUIController2.ConfigId == _1);
+		GDTribulationParallaxMapPathPointUIController gDTribulationParallaxMapPathPointUIController = m_pathPointCtrlList.Find((GDTribulationParallaxMapPathPointUIController gDTribulationParallaxMapPathPointUIController2) => gDTribulationParallaxMapPathPointUIController2.ConfigId == p1);
 		if (gDTribulationParallaxMapPathPointUIController == null || m_farScrollRect == null || m_farScrollRect.content == null)
 		{
 			return;
@@ -186,30 +186,30 @@ public class GDTribulationParallaxMapUIController : UIControllerBase
 		SyncNearScrollToFar();
 	}
 
-	private void SyncFxState(Action _1)
+	private void SyncFxState(Action p1)
 	{
-		RefreshFxState(_1: true, _1: false, _1);
+		RefreshFxState(p1: true, p2: false, p1);
 	}
 
-	private void PlayFxProcessState(Action _1)
+	private void PlayFxProcessState(Action p1)
 	{
-		RefreshFxState(_1: false, _1: true, _1);
+		RefreshFxState(p1: false, p2: true, p1);
 	}
 
-	private void RefreshFxState(bool _1, bool _1, Action _1)
+	private void RefreshFxState(bool p1, bool p2, Action p3)
 	{
 		if (m_fxItemCtrlList.Count == 0)
 		{
-			_1?.Invoke();
+			p3?.Invoke();
 			return;
 		}
 		m_fxCount = 0;
-		m_fxStateEndAction = _1;
+		m_fxStateEndAction = p3;
 		foreach (GDTribulationMapFxItemUIController fxItemCtrl in m_fxItemCtrlList)
 		{
-			if (_1)
+			if (p2)
 			{
-				fxItemCtrl.PlayStateByConfig(_1, OnFxStateEnd);
+				fxItemCtrl.PlayStateByConfig(p1, OnFxStateEnd);
 			}
 			else
 			{
@@ -295,13 +295,13 @@ public class GDTribulationParallaxMapUIController : UIControllerBase
 		}
 	}
 
-	private GameObject FindDummy(string _1, GameObject _1)
+	private GameObject FindDummy(string p1, GameObject p2)
 	{
-		if (_1 == null || string.IsNullOrEmpty(_1))
+		if (p2 == null || string.IsNullOrEmpty(p1))
 		{
 			return null;
 		}
-		Transform transform = _1.transform.Find(_1);
+		Transform transform = p2.transform.Find(p1);
 		if (!(transform != null))
 		{
 			return null;
@@ -309,12 +309,12 @@ public class GDTribulationParallaxMapUIController : UIControllerBase
 		return transform.gameObject;
 	}
 
-	private void OnPathPointClick(int _1)
+	private void OnPathPointClick(int p1)
 	{
-		EventOnPathPointClick?.Invoke(_1);
+		EventOnPathPointClick?.Invoke(p1);
 	}
 
-	private void OnFarScrollValueChanged(Vector2 _1)
+	private void OnFarScrollValueChanged(Vector2 p1)
 	{
 		SyncNearScrollToFar();
 	}

@@ -10,7 +10,7 @@ using Sirenix.Utilities;
 
 namespace BlackJack.ProjectU.UI;
 
-public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask).Name)
+public class YunShanBigMapUITask(string p1) : UITask(typeof(YunShanBigMapUITask).Name)
 {
 	public enum PipeLineStateMaskType
 	{
@@ -57,11 +57,11 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static YunShanBigMapUITask StartUITask(UIIntent _1, bool _1 = false, Action<bool> _1 = null)
+	public static YunShanBigMapUITask StartUITask(UIIntent p1, bool p2 = false, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(YunShanBigMapUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_ShowTitle, _1);
-		YunShanBigMapUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as YunShanBigMapUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(YunShanBigMapUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_ShowTitle, p2);
+		YunShanBigMapUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3) as YunShanBigMapUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start YunShanBigMapUITask failed.");
@@ -69,34 +69,34 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
 		RegisterNetEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnPause()
 	{
 		base.OnPause();
 		UnRegisterNetEvent();
-		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.StandAreaIdRedPointParam);
-		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.StandAreaIdRedPointParam, m_standAreaId);
+		GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.StandAreaIdRedPointParam);
+		GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.StandAreaIdRedPointParam, m_standAreaId);
 	}
 
 	protected override void OnStop()
@@ -152,7 +152,7 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 			return;
 		}
 		m_isUIInputEnable = true;
-		m_storyAreaList = YunShanBigMapUIUtil.GetCurActivityAreaList(_1: true);
+		m_storyAreaList = YunShanBigMapUIUtil.GetCurActivityAreaList(p1: true);
 		if (m_storyAreaList.Count == 0)
 		{
 			Debug.LogError("YunShanBigMapUITask.UpdateDataCache No Explore Area");
@@ -166,7 +166,7 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		{
 			int num = (m_storyAreaList.IsIndexValid(i - 1) ? m_storyAreaList.get_Item(i - 1) : 0);
 			bool flag = YunShanBigMapUIUtil.IsAreaAllMainEventPass(num);
-			if ((GameStaticVar.gamePlayer._0024OFe(m_storyAreaList.get_Item(i)) && num != 0) & flag)
+			if ((GameStaticVar.gamePlayer._0024zGe(m_storyAreaList.get_Item(i)) && num != 0) & flag)
 			{
 				m_curProcessStoryAreaId = m_storyAreaList.get_Item(i);
 			}
@@ -183,10 +183,10 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		{
 			m_mapLastShowAreaId = 0;
 		}
-		int  = 0;
-		if (GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.StandAreaIdRedPointParam, out ) && m_storyAreaList.Contains() && GameStaticVar.gamePlayer._0024OFe())
+		int p = 0;
+		if (GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_YunShan, YunShanBigMapUIUtil.StandAreaIdRedPointParam, out p) && m_storyAreaList.Contains(p) && GameStaticVar.gamePlayer._0024zGe(p))
 		{
-			m_standAreaId = ;
+			m_standAreaId = p;
 		}
 		else
 		{
@@ -215,17 +215,17 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.InitPanel(m_standAreaId, m_mapLastShowAreaId, m_isAllMainEventClear);
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true, IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ShowTitle)), _1: true, (UIProcess uIProcess, bool flag) =>
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true, IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ShowTitle)), p2: true, (UIProcess p1, bool p2) =>
 			{
-				if (flag)
+				if (p2)
 				{
 					OnShowProcessEnd();
 				}
-				m_mainCtrl.m_titleStateCtrl.SetActiveSafely(_1: false);
+				m_mainCtrl.m_titleStateCtrl.SetActiveSafely(p2: false);
 			});
 		}
 		PlayBgMusic();
-		m_mainCtrl.SetGuideObj(_1: false);
+		m_mainCtrl.SetGuideObj(p1: false);
 		m_mainCtrl.UpdatePanel(m_standAreaId, m_mapLastShowAreaId);
 		YunShanBigMapUIUtil.RefreshRedPoint();
 	}
@@ -239,13 +239,13 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		base.OnTick();
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("YunShanBigMapUITask.OnBackButtonClick");
 		if (m_isUIInputEnable)
 		{
-			m_mainCtrl.SetGuideObj(_1: false);
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(false, false), _1: true, delegate
+			m_mainCtrl.SetGuideObj(p1: false);
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				ReturnPrevUITask();
 				Pause();
@@ -253,27 +253,27 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		}
 	}
 
-	private void OnAreaItemClick(YunShanMapItemUIController _1)
+	private void OnAreaItemClick(YunShanMapItemUIController p1)
 	{
 		Debug.Log("YunShanBigMapUITask.OnAreaItemClick");
 		if (!m_isUIInputEnable)
 		{
 			return;
 		}
-		m_mainCtrl.SetGuideObj(_1: false);
-		ConfigDataYunShanAreaInfo configDataYunShanAreaInfo = ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(_1.AreaId);
+		m_mainCtrl.SetGuideObj(p1: false);
+		ConfigDataYunShanAreaInfo configDataYunShanAreaInfo = ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(p1.AreaId);
 		if (configDataYunShanAreaInfo == null)
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024OFe(configDataYunShanAreaInfo.ID))
+		if (!GameStaticVar.gamePlayer._0024zGe(configDataYunShanAreaInfo.ID))
 		{
 			int num = m_storyAreaList.IndexOf(configDataYunShanAreaInfo.ID) - 1;
-			DateTime dateTime = YunShanBigMapUIUtil.GetActivityInfo()._0024RIe().AddDays(configDataYunShanAreaInfo.DelayDays);
-			dateTime = GameStaticVar.gamePlayer._0024DID(dateTime);
-			if (m_storyAreaList.IsIndexValid(num) && GameStaticVar.gamePlayer._0024OFe(m_storyAreaList.get_Item(num)) && dateTime > GameStaticVar.playerContext.GetCurrServerTime())
+			DateTime p2 = YunShanBigMapUIUtil.GetActivityInfo()._0024Gke().AddDays(configDataYunShanAreaInfo.DelayDays);
+			p2 = GameStaticVar.gamePlayer._0024FJD(p2);
+			if (m_storyAreaList.IsIndexValid(num) && GameStaticVar.gamePlayer._0024zGe(m_storyAreaList.get_Item(num)) && p2 > GameStaticVar.playerContext.GetCurrServerTime())
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmTimeUnlock), UIUtility.TimeSpanToString(dateTime - GameStaticVar.playerContext.GetCurrServerTime())));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ChasmTimeUnlock), UIUtility.TimeSpanToString(p2 - GameStaticVar.playerContext.GetCurrServerTime())));
 			}
 			else
 			{
@@ -282,35 +282,35 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		}
 		else if (configDataYunShanAreaInfo.Type == YunShanAreaType.YunShanAreaType_Repeat)
 		{
-			if (GameStaticVar.gamePlayer._0024OFe(_1.AreaId))
+			if (GameStaticVar.gamePlayer._0024zGe(p1.AreaId))
 			{
 				YunShanRepeatChallengeUITask.StartUITask(m_currIntent, configDataYunShanAreaInfo.ID);
 			}
 		}
-		else if (m_curProcessStoryAreaId == _1.AreaId && YunShanBigMapUIUtil.IsAreaNewUnlock(YunShanBigMapUIUtil.GetCurActivityEntryId(), m_curProcessStoryAreaId))
+		else if (m_curProcessStoryAreaId == p1.AreaId && YunShanBigMapUIUtil.IsAreaNewUnlock(YunShanBigMapUIUtil.GetCurActivityEntryId(), m_curProcessStoryAreaId))
 		{
 			PlayAreaUnlockEffect();
 		}
 		else
 		{
-			MoveStandPoint(_1.AreaId, () =>
+			MoveStandPoint(p1.AreaId, () =>
 			{
-				EnableUIInput(true, true);
-				m_standAreaId = _1.AreaId;
+				EnableUIInput(p1: true, p2: true);
+				m_standAreaId = p1.AreaId;
 				StartUpdatePipeLine();
 			});
 		}
 	}
 
-	private void OnGoButtonClick(UIControllerBase _1)
+	private void OnGoButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("YunShanBigMapUITask.OnGoButtonClick");
 		if (!m_isUIInputEnable)
 		{
 			return;
 		}
-		m_mainCtrl.SetGuideObj(_1: false);
-		if (!GameStaticVar.gamePlayer._0024OFe(m_standAreaId))
+		m_mainCtrl.SetGuideObj(p1: false);
+		if (!GameStaticVar.gamePlayer._0024zGe(m_standAreaId))
 		{
 			return;
 		}
@@ -340,13 +340,13 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		});
 	}
 
-	private void OnBossChallengeButtonClick(UIControllerBase _1)
+	private void OnBossChallengeButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("YunShanBigMapUITask.OnBossChallengeButtonClick");
 		if (m_isUIInputEnable)
 		{
-			m_mainCtrl.SetGuideObj(_1: false);
-			if (XianJianChallengeUtils.CheckXianJianChallenge(_1: true))
+			m_mainCtrl.SetGuideObj(p1: false);
+			if (XianJianChallengeUtils.CheckXianJianChallenge(p1: true))
 			{
 				Pause();
 				XianJianChallengeUITask.StartUITask(m_currIntent);
@@ -354,21 +354,21 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		}
 	}
 
-	private void OnStoreButtonClick(UIControllerBase _1)
+	private void OnStoreButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("YunShanBigMapUITask.OnStoreButtonClick");
 		if (!m_isUIInputEnable)
 		{
 			return;
 		}
-		m_mainCtrl.SetGuideObj(_1: false);
-		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(YunShanBigMapUIUtil.GetActivityInfo()._0024pIe());
+		m_mainCtrl.SetGuideObj(p1: false);
+		int? recycleStoreInstanceId = ConfigDataExchangeStoreHelper.GetRecycleStoreInstanceId(YunShanBigMapUIUtil.GetActivityInfo()._0024eke());
 		if (!recycleStoreInstanceId.HasValue)
 		{
 			Debug.LogError("ActivityCampUICtrl storeId is null !");
 			return;
 		}
-		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024YVd(recycleStoreInstanceId.Value);
+		ExchangeStore exchangeStore = GameStaticVar.gamePlayer._0024Axd(recycleStoreInstanceId.Value);
 		if (exchangeStore == null)
 		{
 			int? num = recycleStoreInstanceId;
@@ -380,14 +380,14 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		}
 	}
 
-	private void OnLianYaoButtonClick(UIControllerBase _1)
+	private void OnLianYaoButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("YunShanBigMapUITask.OnLianYaoButtonClick");
 		if (!m_isUIInputEnable)
 		{
 			return;
 		}
-		m_mainCtrl.SetGuideObj(_1: false);
+		m_mainCtrl.SetGuideObj(p1: false);
 		if (!LianYaoHelper.IsLianYaoOpen())
 		{
 			Debug.LogError("炼妖功能未开启 不可进入");
@@ -403,18 +403,18 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		});
 	}
 
-	private void OnAreaRewardButtonClick(int _1)
+	private void OnAreaRewardButtonClick(int p1)
 	{
 		Debug.Log("YunShanBigMapUITask.OnAreaRewardButtonClick");
 		if (!m_isUIInputEnable)
 		{
 			return;
 		}
-		m_mainCtrl.SetGuideObj(_1: false);
-		int _2 = 0;
-		if (ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(_1).GetEventInProgress().Any() && GameStaticVar.gamePlayer._0024pFe(_1, out _2))
+		m_mainCtrl.SetGuideObj(p1: false);
+		int p2 = 0;
+		if (ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(p1).GetEventInProgress().Any() && GameStaticVar.gamePlayer._0024ZGe(p1, out p2))
 		{
-			YunShanUIUtility.GetAreaReward(_1, (bool flag) =>
+			YunShanUIUtility.GetAreaReward(p1, (bool flag) =>
 			{
 				if (flag)
 				{
@@ -422,29 +422,29 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 				}
 			});
 		}
-		else if (_2 != 12896)
+		else if (p2 != 12896)
 		{
-			YunShanRewardPreviewUITask.StartUITask(m_currIntent, _1);
+			YunShanRewardPreviewUITask.StartUITask(m_currIntent, p1);
 		}
 	}
 
-	private void OnReviewButtonClick(UIControllerBase _1)
+	private void OnReviewButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("YunShanBigMapUITask.OnReviewButtonClick");
 		if (m_isUIInputEnable)
 		{
-			m_mainCtrl.SetGuideObj(_1: false);
+			m_mainCtrl.SetGuideObj(p1: false);
 			YunShanReviewUITask.StartUITask(m_currIntent);
 		}
 	}
 
-	private void OnLeftButtonClick(UIControllerBase _1)
+	private void OnLeftButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("YunShanBigMapUITask.OnLeftButtonClick");
 		m_mainCtrl.MoveFirstAreaPoint();
 	}
 
-	private void OnRightButtonClick(UIControllerBase _1)
+	private void OnRightButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("YunShanBigMapUITask.OnRightButtonClick");
 		m_mainCtrl.MoveLastAreaPoint();
@@ -456,7 +456,7 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		if (configDataYunShanEntryInfo != null)
 		{
 			string empty = string.Empty;
-			empty = ((!GameStaticVar.gamePlayer._0024DFD(configDataYunShanEntryInfo.ID, configDataYunShanEntryInfo.SpBGUnlockEventId)) ? ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(m_standAreaId).BackgroundMusic : configDataYunShanEntryInfo.SpBackgroundMusic);
+			empty = ((!GameStaticVar.gamePlayer._0024FGD(configDataYunShanEntryInfo.ID, configDataYunShanEntryInfo.SpBGUnlockEventId)) ? ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(m_standAreaId).BackgroundMusic : configDataYunShanEntryInfo.SpBackgroundMusic);
 			if (!empty.IsNullOrWhitespace())
 			{
 				AudioPlayUtility.PlayBackGroundMusic(empty);
@@ -464,13 +464,13 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		}
 	}
 
-	public void PlayBgMusicForTest(int _1)
+	public void PlayBgMusicForTest(int p1)
 	{
 		ConfigDataYunShanEntryInfo configDataYunShanEntryInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEntryInfo(YunShanBigMapUIUtil.GetCurActivityEntryId());
 		if (configDataYunShanEntryInfo != null)
 		{
 			string empty = string.Empty;
-			empty = ((_1 < configDataYunShanEntryInfo.SpBGUnlockEventId) ? ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(m_standAreaId).BackgroundMusic : configDataYunShanEntryInfo.SpBackgroundMusic);
+			empty = ((p1 < configDataYunShanEntryInfo.SpBGUnlockEventId) ? ConfigDataLoader.Instance.GetConfigDataYunShanAreaInfo(m_standAreaId).BackgroundMusic : configDataYunShanEntryInfo.SpBackgroundMusic);
 			if (!empty.IsNullOrWhitespace())
 			{
 				AudioPlayUtility.PlayBackGroundMusic(empty);
@@ -489,8 +489,8 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.HasAreaUnlock))
 		{
 			int num = m_storyAreaList.IndexOf(m_curProcessStoryAreaId);
-			int num2 = (m_storyAreaList.IsIndexValid(num - 1) ? m_storyAreaList.get_Item(num - 1) : m_curProcessStoryAreaId);
-			m_mainCtrl.MoveScreenToPointsCenter(m_curProcessStoryAreaId, num2, null);
+			int p = (m_storyAreaList.IsIndexValid(num - 1) ? m_storyAreaList.get_Item(num - 1) : m_curProcessStoryAreaId);
+			m_mainCtrl.MoveScreenToPointsCenter(m_curProcessStoryAreaId, p, null);
 		}
 	}
 
@@ -501,12 +501,12 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		YunShanBigMapUIUtil.SetMapListRedPoint(YunShanBigMapUIUtil.AreaUnlockRedPointParam, mapListRedPoint);
 		Action action = () =>
 		{
-			EnableUIInput(false, true);
+			EnableUIInput(p1: false, p2: true);
 			m_mainCtrl.PlayAreaUnlock(m_curProcessStoryAreaId, m_storyAreaList, () =>
 			{
 				m_standAreaId = m_curProcessStoryAreaId;
 				StartUpdatePipeLine();
-				EnableUIInput(true, true);
+				EnableUIInput(p1: true, p2: true);
 				OnGoButtonClick(null);
 			});
 		};
@@ -529,18 +529,18 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 		}
 	}
 
-	private void MoveStandPoint(int _1, Action _1, Action _1 = null)
+	private void MoveStandPoint(int p1, Action p2, Action p3 = null)
 	{
-		if (m_standAreaId != _1)
+		if (m_standAreaId != p1)
 		{
-			EnableUIInput(false, true);
-			m_mainCtrl.MoveStandPoint(_1, _1, _1);
+			EnableUIInput(p1: false, p2: true);
+			m_mainCtrl.MoveStandPoint(p1, p2, p3);
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom && uIIntentCustom.GetStructParam<bool>(ParamKey_ShowTitle))
+		if (p1 is UIIntentCustom uIIntentCustom && uIIntentCustom.GetStructParam<bool>(ParamKey_ShowTitle))
 		{
 			EnablePipelineStateMask(PipeLineStateMaskType.ShowTitle);
 			uIIntentCustom.SetParam(ParamKey_ShowTitle, false);
@@ -555,13 +555,13 @@ public class YunShanBigMapUITask(string _1) : UITask(typeof(YunShanBigMapUITask)
 	{
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

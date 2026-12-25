@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
+public class BuildingUpgradeDescUITask(string p1) : UITask(p1)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -53,16 +53,16 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, HomeBuildingType _1)
+	public static void StartUITask(UIIntent p1, HomeBuildingType p2)
 	{
-		if (_1 != null && _1.TargetTaskName == typeof(BuildingUpgradeDescUITask).Name)
+		if (p1 != null && p1.TargetTaskName == typeof(BuildingUpgradeDescUITask).Name)
 		{
 			Debug.Log("BuildingUpgradeDescUITask : Jump from the same task to same task");
 			return;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(BuildingUpgradeDescUITask).Name);
-		uIIntentReturnable.SetParam(s_typeKey, _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, true);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(BuildingUpgradeDescUITask).Name);
+		uIIntentReturnable.SetParam(s_typeKey, p2);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true);
 	}
 
 	protected override void OnTick()
@@ -71,7 +71,7 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 		if (Time.time > m_currTime)
 		{
 			m_currTime = Time.time + m_interval;
-			bool flag = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(m_buildingType).IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024NTd());
+			bool flag = GameStaticVar.gamePlayer._0024bce<HomeBuilding>(m_buildingType).IsLevelUpTimeEnd(GameStaticVar.gamePlayer._0024PUd());
 			if (m_controller != null && !flag)
 			{
 				m_controller.RefreshUpdateSection(m_buildingType);
@@ -83,16 +83,16 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		m_buildingType = (_1 as UIIntentCustom).GetStructParam<HomeBuildingType>(s_typeKey);
-		return base.OnStart(_1, _1);
+		m_buildingType = (p1 as UIIntentCustom).GetStructParam<HomeBuildingType>(s_typeKey);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1 = null)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2 = null)
 	{
-		m_buildingType = (_1 as UIIntentCustom).GetStructParam<HomeBuildingType>(s_typeKey);
-		return base.OnResume(_1, _1);
+		m_buildingType = (p1 as UIIntentCustom).GetStructParam<HomeBuildingType>(s_typeKey);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -113,7 +113,7 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 		}
 		m_cfgData = HomeUpgradeUtility.FindBuildingCfgByType(m_buildingType);
 		m_buildingId = m_cfgData.ID;
-		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(m_buildingType);
+		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024bce<HomeBuilding>(m_buildingType);
 		if (homeBuilding.IsBuildingLevelMax())
 		{
 			OnUpgradeToMaxLevel();
@@ -125,9 +125,9 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 		m_controller.UpdateView(m_buildingType, m_cfgData, m_cfgLevelData, levelConfInfo, m_currIntent);
 	}
 
-	public void OnCloseBtnClicked(UIControllerBase _1)
+	public void OnCloseBtnClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_controller.CreateUIProcess("Close"), _1: true, delegate
+		PlayUIProcess(m_controller.CreateUIProcess("Close"), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
@@ -136,18 +136,18 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 
 	public void OnUpgradeToMaxLevel()
 	{
-		PlayUIProcess(m_controller.CreateUIProcess("Close"), _1: true, delegate
+		PlayUIProcess(m_controller.CreateUIProcess("Close"), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 			BuildingMaxLevelReminderUITask.StartUITask(ReturnPrevUITask().CurrentIntent, m_buildingType);
 		});
 	}
 
-	public void OnUpgradeBtnClicked(UIControllerBase _1)
+	public void OnUpgradeBtnClicked(UIControllerBase p1)
 	{
-		if (!HomeUpgradeUtility.IsNeedMaterialSufficient(m_cfgLevelData.Materials, out var _2))
+		if (!HomeUpgradeUtility.IsNeedMaterialSufficient(m_cfgLevelData.Materials, out var p2))
 		{
-			ItemGetApproachUITask.StartUITask(_2.ItemType, _2.ItemId, m_currIntent, _2.Count);
+			ItemGetApproachUITask.StartUITask(p2.ItemType, p2.ItemId, m_currIntent, p2.Count);
 			return;
 		}
 		BuildingUpgradeNetTask buildingUpgradeNetTask = new BuildingUpgradeNetTask(m_buildingId);
@@ -164,8 +164,8 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 			}
 			else if (buildingUpgradeNetTask2.Result == 0)
 			{
-				Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_Upgrade, m_buildingType);
-				PlayUIProcess(m_controller.CreateUIProcess("Close"), _1: true, delegate
+				Singleton<EventManager>.Instance._0024BOb(EventID.HomeBuilding_Upgrade, m_buildingType);
+				PlayUIProcess(m_controller.CreateUIProcess("Close"), p2: true, (UIProcess uIProcess, bool flag) =>
 				{
 					Pause();
 					ReturnPrevUITask();
@@ -179,11 +179,11 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 		buildingUpgradeNetTask.Start();
 	}
 
-	public void OnUpgradeCancelBtnClicked(UIControllerBase _1)
+	public void OnUpgradeCancelBtnClicked(UIControllerBase p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024Bbe(m_buildingId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024Dce(m_buildingId, out var p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 		}
 		else if (HomeUpgradeUtility.IsMaterialOverLimitAfterCancelUpgrade(m_cfgLevelData.Materials))
 		{
@@ -201,7 +201,7 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 		}
 	}
 
-	public void OnCompleteBuildingUpgrade(UIControllerBase _1)
+	public void OnCompleteBuildingUpgrade(UIControllerBase p1)
 	{
 		BuildingUpgradeCompleteNetTask buildingUpgradeCompleteNetTask = new BuildingUpgradeCompleteNetTask(m_buildingId);
 		buildingUpgradeCompleteNetTask.EventOnStop += (Task task) =>
@@ -217,7 +217,7 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 			else if (buildingUpgradeCompleteNetTask2.Result == 0)
 			{
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_Upgrade, m_buildingType);
+				Singleton<EventManager>.Instance._0024BOb(EventID.HomeBuilding_Upgrade, m_buildingType);
 			}
 			else
 			{
@@ -227,9 +227,9 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 		buildingUpgradeCompleteNetTask.Start();
 	}
 
-	private BuildingUpgradeCancelNetTask ConstructCancelNetTask(int _1)
+	private BuildingUpgradeCancelNetTask ConstructCancelNetTask(int p1)
 	{
-		BuildingUpgradeCancelNetTask buildingUpgradeCancelNetTask = new BuildingUpgradeCancelNetTask(_1);
+		BuildingUpgradeCancelNetTask buildingUpgradeCancelNetTask = new BuildingUpgradeCancelNetTask(p1);
 		buildingUpgradeCancelNetTask.EventOnStop += (Task task) =>
 		{
 			BuildingUpgradeCancelNetTask buildingUpgradeCancelNetTask2 = task as BuildingUpgradeCancelNetTask;
@@ -244,7 +244,7 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 			else if (buildingUpgradeCancelNetTask2.Result == 0)
 			{
 				StartUpdatePipeLine();
-				Singleton<EventManager>.Instance._0024VNb(EventID.HomeBuilding_Upgrade, m_buildingType);
+				Singleton<EventManager>.Instance._0024BOb(EventID.HomeBuilding_Upgrade, m_buildingType);
 			}
 			else
 			{
@@ -256,7 +256,7 @@ public class BuildingUpgradeDescUITask(string _1) : UITask(_1)
 
 	private void ConfirmCallBack()
 	{
-		if (!GameStaticVar.gamePlayer._0024Bbe(m_buildingId, out var _))
+		if (!GameStaticVar.gamePlayer._0024Dce(m_buildingId, out var _))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeUpgradeHasCompleted);
 		}

@@ -5,10 +5,10 @@ namespace BlackJack.ProjectU.Common;
 public class SouShenPVPBattleReport
 {
 	[CompilerGenerated]
-	private SouShenPVPBattleReportInfo _0024XsA;
+	private SouShenPVPBattleReportInfo _0024QSA;
 
 	[CompilerGenerated]
-	private BattleRecord _0024ysA;
+	private BattleRecord _0024rSA;
 
 	public ulong InstanceId => ReportInfo.InstanceId;
 
@@ -17,12 +17,12 @@ public class SouShenPVPBattleReport
 		[CompilerGenerated]
 		get
 		{
-			return _0024XsA;
+			return _0024QSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XsA = value;
+			_0024QSA = value;
 		}
 	}
 
@@ -31,12 +31,12 @@ public class SouShenPVPBattleReport
 		[CompilerGenerated]
 		get
 		{
-			return _0024ysA;
+			return _0024rSA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ysA = value;
+			_0024rSA = value;
 		}
 	}
 }

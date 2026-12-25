@@ -44,12 +44,12 @@ public class SpecificResourceExchangeItemUIController : UIControllerBase
 		});
 	}
 
-	public void FillItem(int _1, int _1, int _1, int _1, int _1, bool _1 = false)
+	public void FillItem(int p1, int p2, int p3, int p4, int p5, bool p6 = false)
 	{
-		m_exchangeFromCtrl.FillInfo(_1, _1, _1: true);
-		m_exchangeToCtrl.FillInfo(_1, _1);
-		m_exchangeNumber.SetTextSafely($"{_1}/{_1}");
-		bool flag = _1 > 0 && _1 > 0;
+		m_exchangeFromCtrl.FillInfo(p1, p2, p3: true);
+		m_exchangeToCtrl.FillInfo(p3, p4);
+		m_exchangeNumber.SetTextSafely($"{p4}/{p5}");
+		bool flag = p5 > 0 && p4 > 0;
 		m_exchangeBtnState.SetToUIStateExtra(flag ? "Normal" : "Grey");
 	}
 }

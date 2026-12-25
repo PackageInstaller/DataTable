@@ -77,17 +77,17 @@ internal class SoulAbyssSweepSupplementPanelController : UIControllerBase
 		m_inputText.onEndEdit.AddListener(OnInputEnd);
 	}
 
-	public void Show(int _1, ItemType _1, int _1)
+	public void Show(int p1, ItemType p2, int p3)
 	{
 		m_state.SetToUIStateExtra("Show");
-		m_maxSupplementSweepTimes = _1;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
-		m_ticketCount = GameStaticVar.gamePlayer._0024Qtd(_1, _1);
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_AlreadyHaveCountTip);
-		m_itemCount.SetTextSafely(string.Format(format, ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey), m_ticketCount));
+		m_maxSupplementSweepTimes = p3;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
+		m_ticketCount = GameStaticVar.gamePlayer._0024Sud(p1, p2);
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_AlreadyHaveCountTip);
+		m_itemCount.SetTextSafely(string.Format(format, ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey), m_ticketCount));
 		Sprite sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		m_itemImg.SetSpriteSafely(sprite);
-		m_sweepTicketName = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
+		m_sweepTicketName = ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey);
 		InputCount = GetValidCount(1);
 		m_inputText.text = InputCount.ToString();
 	}
@@ -113,9 +113,9 @@ internal class SoulAbyssSweepSupplementPanelController : UIControllerBase
 		}
 	}
 
-	private void OnInputEnd(string _1)
+	private void OnInputEnd(string p1)
 	{
-		if (int.TryParse(_1, out var result))
+		if (int.TryParse(p1, out var result))
 		{
 			InputCount = ((result >= 0) ? GetValidCount(result) : 0);
 			m_inputText.text = InputCount.ToString();
@@ -146,9 +146,9 @@ internal class SoulAbyssSweepSupplementPanelController : UIControllerBase
 		}
 	}
 
-	private int GetValidCount(int _1)
+	private int GetValidCount(int p1)
 	{
-		return Math.Max(0, Math.Min(_1, Math.Min(m_ticketCount, m_maxSupplementSweepTimes)));
+		return Math.Max(0, Math.Min(p1, Math.Min(m_ticketCount, m_maxSupplementSweepTimes)));
 	}
 
 	private void UpdateBuyBtnState()
@@ -160,7 +160,7 @@ internal class SoulAbyssSweepSupplementPanelController : UIControllerBase
 	{
 		if (m_ticketCount < m_maxSupplementSweepTimes)
 		{
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ItemNotEnough), m_sweepTicketName));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ItemNotEnough), m_sweepTicketName));
 		}
 		else
 		{

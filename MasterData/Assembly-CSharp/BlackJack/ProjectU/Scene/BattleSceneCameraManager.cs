@@ -80,10 +80,10 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 		m_battleCameraB.Reset();
 	}
 
-	public bool Initialize(GameObject _1)
+	public bool Initialize(GameObject p1)
 	{
 		InitializeDefaultValue();
-		m_root = _1;
+		m_root = p1;
 		m_sceneMapCameraRoot = m_root.FindChild("SceneMapCameraRoot").transform;
 		m_battleCameraRootA = m_root.FindChild("BattleCameraRootA").transform;
 		m_battleCameraRootB = m_root.FindChild("BattleCameraRootB").transform;
@@ -104,19 +104,19 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 		SceneUtility.IgnoreCameraCullMask(MainCamera);
 		m_qualityPostProcess = MainCamera.gameObject.GetOrAddComponent<QualityPostProcess>();
 		EventOnSetCameraFar(MapType.E_MAIN);
-		Singleton<EventManager>.Instance._0024QNb<MapType>(EventID.Change_BattleScene, EventOnSetCameraFar);
-		Singleton<EventManager>.Instance._0024RNb<bool, Vector2, float>(EventID.Timeline_ScreenRadialBlur, EventOnSetScreenRadialBlurByTimeline);
-		Singleton<EventManager>.Instance._0024rNb<bool, bool>(EventID.Timeline_ScreenColorReverse, EventOnSetScreenColorReverseByTimeline);
+		Singleton<EventManager>.Instance._0024Wob<MapType>(EventID.Change_BattleScene, EventOnSetCameraFar);
+		Singleton<EventManager>.Instance._0024Xob<bool, Vector2, float>(EventID.Timeline_ScreenRadialBlur, EventOnSetScreenRadialBlurByTimeline);
+		Singleton<EventManager>.Instance._0024xob<bool, bool>(EventID.Timeline_ScreenColorReverse, EventOnSetScreenColorReverseByTimeline);
 		m_isInit = true;
 		RefreshDefaultValue();
 		return m_isInit;
 	}
 
-	public void Clear(bool _1 = true)
+	public void Clear(bool p1 = true)
 	{
-		Singleton<EventManager>.Instance._0024tNb<MapType>(EventID.Change_BattleScene, EventOnSetCameraFar);
-		Singleton<EventManager>.Instance._0024uNb<bool, Vector2, float>(EventID.Timeline_ScreenRadialBlur, EventOnSetScreenRadialBlurByTimeline);
-		Singleton<EventManager>.Instance._0024TNb<bool, bool>(EventID.Timeline_ScreenColorReverse, EventOnSetScreenColorReverseByTimeline);
+		Singleton<EventManager>.Instance._0024zob<MapType>(EventID.Change_BattleScene, EventOnSetCameraFar);
+		Singleton<EventManager>.Instance._0024aOb<bool, Vector2, float>(EventID.Timeline_ScreenRadialBlur, EventOnSetScreenRadialBlurByTimeline);
+		Singleton<EventManager>.Instance._0024Zob<bool, bool>(EventID.Timeline_ScreenColorReverse, EventOnSetScreenColorReverseByTimeline);
 		if (SceneMapCamera != null)
 		{
 			SceneMapCamera.EventOnTouchBegan -= EventOnTouchBegan;
@@ -144,7 +144,7 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 			m_root = null;
 		}
 		m_MainCamera = null;
-		if (_1)
+		if (p1)
 		{
 			MonoSingleton<BattleSceneCameraManager>.DestroyInstance();
 		}
@@ -172,82 +172,82 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 		}
 	}
 
-	protected void OnApplicationFocus(bool _1)
+	protected void OnApplicationFocus(bool p1)
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.SceneCameraFingerOnDragEnd, m_preScreenPosition);
+		Singleton<EventManager>.Instance._0024BOb(EventID.SceneCameraFingerOnDragEnd, m_preScreenPosition);
 	}
 
-	public bool GetGrid2DByScreenPosition(Vector2 _1, out Grid2D _1)
+	public bool GetGrid2DByScreenPosition(Vector2 p1, out Grid2D p2)
 	{
-		if (GetPositionByScreenPosition(_1, out var _2))
+		if (GetPositionByScreenPosition(p1, out var p3))
 		{
-			BattleGridInfo gridFollowPos = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetGridFollowPos(_2);
+			BattleGridInfo gridFollowPos = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetGridFollowPos(p3);
 			if (gridFollowPos == null)
 			{
-				_1 = default;
+				p2 = default;
 				return false;
 			}
-			_1 = new Grid2D(gridFollowPos.X, gridFollowPos.Y);
+			p2 = new Grid2D(gridFollowPos.X, gridFollowPos.Y);
 			return true;
 		}
-		_1 = default;
+		p2 = default;
 		return false;
 	}
 
-	public Vector3 GetScreenPositionByGrid2D(Grid2D _1)
+	public Vector3 GetScreenPositionByGrid2D(Grid2D p1)
 	{
-		Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(_1);
+		Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(p1);
 		return MainCamera.WorldToScreenPointByScreenSize(posFollowGrid2D);
 	}
 
-	public bool GetPositionByScreenPosition(Vector2 _1, out Vector3 _1)
+	public bool GetPositionByScreenPosition(Vector2 p1, out Vector3 p2)
 	{
-		Vector3 position = ScreenPosition2ViewPort(_1);
+		Vector3 position = ScreenPosition2ViewPort(p1);
 		position.z = MainCamera.nearClipPlane;
 		Vector3 normalized = (MainCamera.ViewportToWorldPoint(position) - MainCamera.transform.position).normalized;
 		Ray ray = new Ray(MainCamera.transform.position, normalized);
-		_1 = Vector3.zero;
+		p2 = Vector3.zero;
 		int num = LayerMask.NameToLayer("Terrain");
 		int num2 = LayerMask.NameToLayer("Character");
 		if (Physics.Raycast(ray, out var hitInfo, 1000f, (1 << num) | (1 << num2)))
 		{
-			_1 = ((hitInfo.transform.gameObject.layer == num2) ? hitInfo.transform.parent.position : hitInfo.point);
+			p2 = ((hitInfo.transform.gameObject.layer == num2) ? hitInfo.transform.parent.position : hitInfo.point);
 			return true;
 		}
-		_1 = Vector3.zero * 10000f;
+		p2 = Vector3.zero * 10000f;
 		return false;
 	}
 
-	public float SetCameraLookAtPos(Vector3 _1, bool _1 = false, Action _1 = null)
+	public float SetCameraLookAtPos(Vector3 p1, bool p2 = false, Action p3 = null)
 	{
 		SwitchCameraMode(CameraMode.SceneMapCamera);
-		return ((SceneMapCamera)m_camera).SetCameraPosition(_1, 0f, _1, _1);
+		return ((SceneMapCamera)m_camera).SetCameraPosition(p1, 0f, p2, p3);
 	}
 
-	public float SetCameraLookAtPos(Grid2D _1, bool _1, bool _1 = false, Action _1 = null)
+	public float SetCameraLookAtPos(Grid2D p1, bool p2, bool p3 = false, Action p4 = null)
 	{
 		if (!Singleton<BattleSceneManager>.HasInstance)
 		{
 			return 0f;
 		}
-		Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(_1);
+		Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(p1);
 		SwitchCameraMode(CameraMode.SceneMapCamera);
-		return ((SceneMapCamera)m_camera).SetCameraPosition(posFollowGrid2D, 0f, _1, _1);
+		return ((SceneMapCamera)m_camera).SetCameraPosition(posFollowGrid2D, 0f, p3, p4);
 	}
 
-	public float SetCameraLookAtPos(Vector3 _1, float _1, bool _1 = false, Action _1 = null)
+	public float SetCameraLookAtPos(Vector3 p1, float p2, bool p3 = false, Action p4 = null)
 	{
 		SwitchCameraMode(CameraMode.SceneMapCamera);
-		return ((SceneMapCamera)m_camera).SetCameraPosition(_1, _1, _1, _1);
+		return ((SceneMapCamera)m_camera).SetCameraPosition(p1, p2, p3, p4);
 	}
 
-	public float SetCameraLookAtPosByTime(Vector3 _1, float _1, Action _1 = null)
+	public float SetCameraLookAtPosByTime(Vector3 p1, float p2, Action p3 = null)
 	{
-		if (_1 > 0f)
+		if (p2 > 0f)
 		{
-			return ((SceneMapCamera)m_camera).SetCameraPositionByTime(_1, _1, _1);
+			return ((SceneMapCamera)m_camera).SetCameraPositionByTime(p1, p2, p3);
 		}
-		return ((SceneMapCamera)m_camera).SetCameraPosition(_1, 0f, _1: true, _1);
+		return ((SceneMapCamera)m_camera).SetCameraPosition(p1, 0f, p3: true, p3);
 	}
 
 	public void ResetCameraZoomValue()
@@ -258,48 +258,48 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 		}
 	}
 
-	public void SetCameraZoomValue(float _1)
+	public void SetCameraZoomValue(float p1)
 	{
 		if (SceneMapCamera != null)
 		{
-			SceneMapCamera.SetCameraZoomValue(_1);
+			SceneMapCamera.SetCameraZoomValue(p1);
 		}
 	}
 
-	public void SetFollowActor(Transform _1, CameraFollowMode _1 = CameraFollowMode.Default)
+	public void SetFollowActor(Transform p1, CameraFollowMode p2 = CameraFollowMode.Default)
 	{
 		if (SceneMapCamera != null)
 		{
-			SceneMapCamera.SetFollowActorMode(_1, _1);
+			SceneMapCamera.SetFollowActorMode(p1, p2);
 		}
 	}
 
-	public float Switch2BattleCamera(BattleSceneActor _1, BattleSceneActor _1, Action _1 = null)
+	public float Switch2BattleCamera(BattleSceneActor p1, BattleSceneActor p2, Action p3 = null)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			Debug.LogError("攻击者或者受击者为Null");
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 			return 0f;
 		}
-		UnitySceneRadialBlur(true);
+		UnitySceneRadialBlur(p1: true);
 		Action switchModeCallBack = () =>
 		{
-			UnitySceneRadialBlur(false);
-			if (_1 != null)
+			UnitySceneRadialBlur(p1: false);
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 		};
-		BattleSceneActor battleSceneActor = _1;
-		BattleSceneActor battleSceneActor2 = _1;
-		if (!TeamUtility.IsFriendTeamActorId(_1.ActorId))
+		BattleSceneActor battleSceneActor = p1;
+		BattleSceneActor battleSceneActor2 = p2;
+		if (!TeamUtility.IsFriendTeamActorId(p1.ActorId))
 		{
-			battleSceneActor = _1;
-			battleSceneActor2 = _1;
+			battleSceneActor = p2;
+			battleSceneActor2 = p1;
 		}
 		Transform lookAt = battleSceneActor.LookAt;
 		CharacterLookAtBinder component = battleSceneActor.GetComponent<CharacterLookAtBinder>();
@@ -308,32 +308,32 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 		float bestAngel = GetBestAngel(battleSceneActor.transform.position, battleSceneActor2.transform.position);
 		float targetRadius = battleSceneActor.BattleActorInfo.CharacterShowInfo.TargetRadius;
 		float targetRadius2 = battleSceneActor2.BattleActorInfo.CharacterShowInfo.TargetRadius;
-		float num;
+		float p4;
 		if (battleSceneActor2.BattleActorInfo.CharacterInfo.IsGiantism)
 		{
-			num = targetRadius2;
+			p4 = targetRadius2;
 		}
 		else
 		{
-			num = ((targetRadius2 > targetRadius) ? targetRadius : targetRadius2);
+			p4 = ((targetRadius2 > targetRadius) ? targetRadius : targetRadius2);
 		}
-		m_battleCameraA.InitBattleVirtualCamera(bestAngel + m_battleCamera1RotationY, lookAt, component, targetRadius, lookAt2, component2, num);
+		m_battleCameraA.InitBattleVirtualCamera(bestAngel + m_battleCamera1RotationY, lookAt, component, targetRadius, lookAt2, component2, p4);
 		m_battleCameraA.Disable();
 		if (battleSceneActor.BattleActorInfo.CharacterInfo.IsGiantism)
 		{
-			num = targetRadius;
+			p4 = targetRadius;
 		}
 		else
 		{
-			num = ((targetRadius > targetRadius2) ? targetRadius2 : targetRadius);
+			p4 = ((targetRadius > targetRadius2) ? targetRadius2 : targetRadius);
 		}
-		m_battleCameraB.InitBattleVirtualCamera(bestAngel + m_battleCamera2RotationY, lookAt2, component2, targetRadius2, lookAt, component, num);
+		m_battleCameraB.InitBattleVirtualCamera(bestAngel + m_battleCamera2RotationY, lookAt2, component2, targetRadius2, lookAt, component, p4);
 		m_battleCameraB.Disable();
 		m_switchModeCallBack = switchModeCallBack;
 		m_switchModeTime = GetFadeTime("BaseVCamera", "BattleVCamera");
-		if (TeamUtility.IsFriendTeamActorId(_1.ActorId))
+		if (TeamUtility.IsFriendTeamActorId(p1.ActorId))
 		{
-			if (_1.BattleActorInfo.CharacterInfo.IsGiantism)
+			if (p1.BattleActorInfo.CharacterInfo.IsGiantism)
 			{
 				SwitchCameraMode(CameraMode.BattleCameraB);
 			}
@@ -342,7 +342,7 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 				SwitchCameraMode(CameraMode.BattleCameraA);
 			}
 		}
-		else if (_1.BattleActorInfo.CharacterInfo.IsGiantism)
+		else if (p1.BattleActorInfo.CharacterInfo.IsGiantism)
 		{
 			SwitchCameraMode(CameraMode.BattleCameraA);
 		}
@@ -353,19 +353,19 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 		return m_switchModeTime;
 	}
 
-	public void SwitchBattleCamera(bool _1)
+	public void SwitchBattleCamera(bool p1)
 	{
-		SwitchCameraMode(_1 ? CameraMode.BattleCameraA : CameraMode.BattleCameraB);
+		SwitchCameraMode(p1 ? CameraMode.BattleCameraA : CameraMode.BattleCameraB);
 	}
 
-	public float Switch2SceneMapCamera(Action _1 = null)
+	public float Switch2SceneMapCamera(Action p1 = null)
 	{
 		m_switchModeTime = GetFadeTime("BattleVCamera", "BaseVCamera");
 		CameraFadeOut(m_switchModeTime, () =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 			SwitchCameraMode(CameraMode.SceneMapCamera);
 		});
@@ -384,36 +384,36 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 		}
 	}
 
-	public void EnableUnitySceneBlur(bool _1)
+	public void EnableUnitySceneBlur(bool p1)
 	{
 	}
 
-	public void UnitySceneRadialBlur(bool _1, float _1 = 0f)
+	public void UnitySceneRadialBlur(bool p1, float p2 = 0f)
 	{
-		m_postEffectHandler.UnitySceneRadialBlur(_1, Vector2.one * 0.5f, _1);
+		m_postEffectHandler.UnitySceneRadialBlur(p1, Vector2.one * 0.5f, p2);
 	}
 
-	public void UnitySceneColorReverse(float _1, bool _1)
+	public void UnitySceneColorReverse(float p1, bool p2)
 	{
-		m_postEffectHandler.UnitySceneColorReverse(_1, _1);
+		m_postEffectHandler.UnitySceneColorReverse(p1, p2);
 	}
 
-	public void SwitchSceneMapCamera(int _1, bool _1 = false)
+	public void SwitchSceneMapCamera(int p1, bool p2 = false)
 	{
-		if (SceneMapCamera.SwitchSceneMapCamera(_1, _1))
+		if (SceneMapCamera.SwitchSceneMapCamera(p1, p2))
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.BaseSceneCameraSwitch, _1 == 2);
+			Singleton<EventManager>.Instance._0024BOb(EventID.BaseSceneCameraSwitch, p1 == 2);
 		}
 	}
 
-	public void AddDistortionEffect(GameObject _1)
+	public void AddDistortionEffect(GameObject p1)
 	{
-		m_postEffectHandler.AddDistortionEffect(_1);
+		m_postEffectHandler.AddDistortionEffect(p1);
 	}
 
-	public void DelDistortionEffect(GameObject _1)
+	public void DelDistortionEffect(GameObject p1)
 	{
-		m_postEffectHandler.DelDistortionEffect(_1);
+		m_postEffectHandler.DelDistortionEffect(p1);
 	}
 
 	public bool IsTopCameraView()
@@ -432,33 +432,32 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 
 	public void ResetCameraToDefault()
 	{
-		RepeatedField<int> cameraVisions = Singleton<BattleManager>.Instance.mainBattle._0024gdd().CameraVisions;
-		SwitchSceneMapCamera(cameraVisions.get_Item(0), _1: true);
+		RepeatedField<int> cameraVisions = Singleton<BattleManager>.Instance.mainBattle._0024ied().CameraVisions;
+		SwitchSceneMapCamera(cameraVisions.get_Item(0), p2: true);
 		ResetCameraZoomValue();
 	}
 
-	public void ChangePostProfileByIndex(int _1)
+	public void ChangePostProfileByIndex(int p1)
 	{
 		if (!(m_qualityPostProcess == null))
 		{
-			m_qualityPostProcess._0024Cpb(_1);
+			m_qualityPostProcess._0024kPb(p1);
 		}
 	}
 
-	private Vector3 ScreenPosition2ViewPort(Vector2 _1)
+	private Vector3 ScreenPosition2ViewPort(Vector2 p1)
 	{
-		Vector3 vector = new Vector3(_1.x, _1.y, 0f);
-		return MainCamera.ScreenToViewportPointByScreenSize(vector);
+		return UnityExtension.ScreenToViewportPointByScreenSize(p2: new Vector3(p1.x, p1.y, 0f), p1: MainCamera);
 	}
 
-	private float GetFadeTime(string _1, string _1)
+	private float GetFadeTime(string p1, string p2)
 	{
 		CinamachineCameraSettingData.CameraSettingData settingData = CinamachineCameraSettingData.Instance.SettingData;
 		float result = 0f;
 		CinamachineCameraSettingData.CameraBlendSetting[] mainCameraBlendSettings = settingData.m_mainCameraBlendSettings;
 		foreach (CinamachineCameraSettingData.CameraBlendSetting cameraBlendSetting in mainCameraBlendSettings)
 		{
-			if (cameraBlendSetting.m_from == _1 && cameraBlendSetting.m_to == _1)
+			if (cameraBlendSetting.m_from == p1 && cameraBlendSetting.m_to == p2)
 			{
 				result = cameraBlendSetting.m_style.m_Time;
 				break;
@@ -502,10 +501,10 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 		}
 	}
 
-	private void SwitchCameraMode(CameraMode _1)
+	private void SwitchCameraMode(CameraMode p1)
 	{
 		ICamera camera;
-		switch (_1)
+		switch (p1)
 		{
 		case CameraMode.SceneMapCamera:
 			AudioPlayUtility.PlaySoundIndependently("CB_OurRound");
@@ -532,62 +531,62 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 			m_camera = camera;
 			m_camera.Enable();
 		}
-		m_postEffectHandler.EnableDepthOfFieldEffect(_1 == CameraMode.BattleCameraA || _1 == CameraMode.BattleCameraB);
+		m_postEffectHandler.EnableDepthOfFieldEffect(p1 == CameraMode.BattleCameraA || p1 == CameraMode.BattleCameraB);
 	}
 
-	private float GetBestAngel(Grid2D _1, Grid2D _1)
+	private float GetBestAngel(Grid2D p1, Grid2D p2)
 	{
-		Vector2 vector = new Vector2(_1.m_x - _1.m_x, _1.m_y - _1.m_y);
+		Vector2 vector = new Vector2(p1.m_x - p2.m_x, p1.m_y - p2.m_y);
 		vector.x *= -1f;
 		return Mathf.Atan2(vector.y, vector.x) * 57.29578f;
 	}
 
-	private float GetBestAngel(Vector3 _1, Vector3 _1)
+	private float GetBestAngel(Vector3 p1, Vector3 p2)
 	{
-		Vector2 vector = new Vector2(_1.x - _1.x, _1.z - _1.z);
+		Vector2 vector = new Vector2(p1.x - p2.x, p1.z - p2.z);
 		vector.x *= -1f;
 		return Mathf.Atan2(vector.y, vector.x) * 57.29578f;
 	}
 
-	private void CameraFadeOut(float _1, Action _1)
+	private void CameraFadeOut(float p1, Action p2)
 	{
 		m_postEffectHandler.ExecuteCaptureScreen(() =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
-			m_postEffectHandler.ExecuteCameraFadeOut(_1);
+			m_postEffectHandler.ExecuteCameraFadeOut(p1);
 		});
 	}
 
-	private void EventOnTouchBegan(Vector2 _1)
+	private void EventOnTouchBegan(Vector2 p1)
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.SceneCameraFingerOnDragBegin, _1);
-		m_preScreenPosition = _1;
+		Singleton<EventManager>.Instance._0024BOb(EventID.SceneCameraFingerOnDragBegin, p1);
+		m_preScreenPosition = p1;
 	}
 
-	private void EventOnTouchMoved(Vector2 _1)
+	private void EventOnTouchMoved(Vector2 p1)
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.SceneCameraFingerOnDrag, _1);
-		m_preScreenPosition = _1;
+		Singleton<EventManager>.Instance._0024BOb(EventID.SceneCameraFingerOnDrag, p1);
+		m_preScreenPosition = p1;
 	}
 
-	private void EventOnTouchEnded(Vector2 _1)
+	private void EventOnTouchEnded(Vector2 p1)
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.SceneCameraFingerOnDragEnd, _1);
+		Singleton<EventManager>.Instance._0024BOb(EventID.SceneCameraFingerOnDragEnd, p1);
 	}
 
-	private void EventOnTouchTap(Vector2 _1)
+	private void EventOnTouchTap(Vector2 p1)
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.SceneCameraFingerOnClick, _1);
-		if (GetGrid2DByScreenPosition(_1, out var _2))
+		Singleton<EventManager>.Instance._0024BOb(EventID.SceneCameraFingerOnClick, p1);
+		if (GetGrid2DByScreenPosition(p1, out var p2))
 		{
-			Debug.Log(string.Format("[EventOnTouchTap] ScreenPos: {1}, ClickGrid: <color=#00ff00ff>{0}</color>", _2, _1));
+			Debug.Log(string.Format("[EventOnTouchTap] ScreenPos: {1}, ClickGrid: <color=#00ff00ff>{0}</color>", p2, p1));
 		}
 		else
 		{
-			Debug.Log(string.Format("[EventOnTouchTap] ScreenPos: {1}, ClickGrid: EmptyGrid, {0}", GetNoClickGridInfo(), _1));
+			Debug.Log(string.Format("[EventOnTouchTap] ScreenPos: {1}, ClickGrid: EmptyGrid, {0}", GetNoClickGridInfo(), p1));
 		}
 	}
 
@@ -641,7 +640,7 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 		return stringBuilder.ToString();
 	}
 
-	private void EventOnMainCameraCut(CinemachineBrain _1)
+	private void EventOnMainCameraCut(CinemachineBrain p1)
 	{
 		if (EventOnChangeLightDir != null)
 		{
@@ -650,36 +649,36 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 		}
 	}
 
-	private void SetCameraFar(SingleCamera _1, float _1)
+	private void SetCameraFar(SingleCamera p1, float p2)
 	{
-		_1?.SetVirtualCameraFar(_1);
+		p1?.SetVirtualCameraFar(p2);
 	}
 
-	public void SetSceneCameraFar(float _1)
+	public void SetSceneCameraFar(float p1)
 	{
 		if (SceneMapCamera != null)
 		{
-			SetCameraFar(SceneMapCamera, _1);
+			SetCameraFar(SceneMapCamera, p1);
 		}
 	}
 
-	public void SetBattleCameraFar(float _1)
+	public void SetBattleCameraFar(float p1)
 	{
 		if (m_battleCameraA != null)
 		{
-			SetCameraFar(m_battleCameraA, _1);
+			SetCameraFar(m_battleCameraA, p1);
 		}
 		if (m_battleCameraB != null)
 		{
-			SetCameraFar(m_battleCameraB, _1);
+			SetCameraFar(m_battleCameraB, p1);
 		}
 	}
 
-	private void EventOnSetCameraFar(MapType _1)
+	private void EventOnSetCameraFar(MapType p1)
 	{
 		if (RenderSettings.fog)
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case MapType.E_MAIN:
 				SetSceneCameraFar(RenderSettings.fogEndDistance);
@@ -691,19 +690,19 @@ public class BattleSceneCameraManager : MonoSingleton<BattleSceneCameraManager>
 		}
 	}
 
-	private void EventOnSetScreenRadialBlurByTimeline(bool _1, Vector2 _1, float _1)
+	private void EventOnSetScreenRadialBlurByTimeline(bool p1, Vector2 p2, float p3)
 	{
 		if (!(m_postEffectHandler == null))
 		{
-			m_postEffectHandler.UnitySceneRadialBlur(_1, _1, _1);
+			m_postEffectHandler.UnitySceneRadialBlur(p1, p2, p3);
 		}
 	}
 
-	private void EventOnSetScreenColorReverseByTimeline(bool _1, bool _1)
+	private void EventOnSetScreenColorReverseByTimeline(bool p1, bool p2)
 	{
 		if (!(m_postEffectHandler == null))
 		{
-			m_postEffectHandler.UnitySceneColorReverse(_1, _1);
+			m_postEffectHandler.UnitySceneColorReverse(p1, p2);
 		}
 	}
 

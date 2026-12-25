@@ -40,32 +40,32 @@ public class BattleBuffInfoGroupUITask : UITaskBase
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void ShowBuffList(List<Buf> _1, bool _1 = true)
+	public static void ShowBuffList(List<Buf> p1, bool p2 = true)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BattleBuffInfoGroupUITask).Name);
-			uIIntentCustom.SetParam("BuffList", _1);
-			uIIntentCustom.SetParam("isDown", _1);
-			UIManager.Instance.StartUITask(uIIntentCustom, true);
+			uIIntentCustom.SetParam("BuffList", p1);
+			uIIntentCustom.SetParam("isDown", p2);
+			UIManager.Instance.StartUITask(uIIntentCustom, p2: true);
 		}
 	}
 
-	public BattleBuffInfoGroupUITask(string _1)
-		: base(_1)
+	public BattleBuffInfoGroupUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -97,9 +97,9 @@ public class BattleBuffInfoGroupUITask : UITaskBase
 		}
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_buffList = uIIntentCustom.GetClassParam<List<Buf>>("BuffList");
 			m_isDown = uIIntentCustom.GetStructParam<bool>("isDown");

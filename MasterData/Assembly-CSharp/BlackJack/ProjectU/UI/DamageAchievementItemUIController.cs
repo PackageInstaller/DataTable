@@ -29,47 +29,47 @@ public class DamageAchievementItemUIController : UIControllerBase
 			Debug.LogWarning("SixXuanXuDamageAchievementItemUIController icon asset is null.");
 			return;
 		}
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, m_rewardItemRoot.transform);
-		m_rewardItemCtrl = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
+		GameObject p = GameObjectInstanteUtil.Instantiate(asset, m_rewardItemRoot.transform);
+		m_rewardItemCtrl = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(p);
 	}
 
-	public void UpdateView(IDamageAchievementItemData _1)
+	public void UpdateView(IDamageAchievementItemData p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
-		m_achievementNumText.SetTextSafely(_1.DamageText);
-		UpdateLevelState(_1.LevelStateName);
-		UpdateRewardItem(_1);
+		gameObject.SetActiveSafely(p2: true);
+		m_achievementNumText.SetTextSafely(p1.DamageText);
+		UpdateLevelState(p1.LevelStateName);
+		UpdateRewardItem(p1);
 	}
 
-	private void UpdateLevelState(string _1)
+	private void UpdateLevelState(string p1)
 	{
-		bool flag = !string.IsNullOrEmpty(_1);
+		bool flag = !string.IsNullOrEmpty(p1);
 		m_levelGroup.SetActiveSafely(flag);
 		if (flag)
 		{
-			m_levelGroup.SetToUIStateExtra(_1);
+			m_levelGroup.SetToUIStateExtra(p1);
 		}
 	}
 
-	private void UpdateRewardItem(IDamageAchievementItemData _1)
+	private void UpdateRewardItem(IDamageAchievementItemData p1)
 	{
-		if (m_rewardItemCtrl == null || _1.RewardItem == null)
+		if (m_rewardItemCtrl == null || p1.RewardItem == null)
 		{
 			if (m_rewardItemCtrl != null)
 			{
-				m_rewardItemCtrl.gameObject.SetActiveSafely(_1: false);
+				m_rewardItemCtrl.gameObject.SetActiveSafely(p2: false);
 			}
 			return;
 		}
-		m_rewardItemCtrl.gameObject.SetActiveSafely(_1: true);
+		m_rewardItemCtrl.gameObject.SetActiveSafely(p2: true);
 		m_rewardItemCtrl.RegisterDefaultItemClick();
-		m_rewardItemCtrl.SetItemInfo(_1.RewardItem, _1.ShowRewardCount);
-		if (_1.IsComplete)
+		m_rewardItemCtrl.SetItemInfo(p1.RewardItem, p1.ShowRewardCount);
+		if (p1.IsComplete)
 		{
 			m_rewardItemCtrl.ShowCompleteState();
 		}

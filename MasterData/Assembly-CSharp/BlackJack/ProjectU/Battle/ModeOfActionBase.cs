@@ -23,7 +23,7 @@ public abstract class ModeOfActionBase : ModeBase
 			m_modeHandler.SetUIState2Default();
 			return;
 		}
-		if (!m_modeHandler.ActionActor._0024JTb(m_clickGrid))
+		if (!m_modeHandler.ActionActor._0024rub(m_clickGrid))
 		{
 			Debug.LogError("[Error] 普攻释放技能失败 CharacterId: " + m_modeHandler.ActionActor.CharacterId);
 			m_modeHandler.TryToClosePreBattleActorInfo();
@@ -31,8 +31,8 @@ public abstract class ModeOfActionBase : ModeBase
 			return;
 		}
 		Debug.Log(string.Format("[BattleAction] {0} ({3}_{4}) start cast NormalSkill, RawLocation {1}, TargetGrid: {2}", m_modeHandler.ActionActor.Name, m_modeHandler.ActionActor.RawLocation, m_clickGrid, m_modeHandler.ActionActor.CharacterId, m_modeHandler.ActionActor.ActorId));
-		BattlePerformUITask.Instance.ShowOrHideActorSignState(false);
-		m_modeHandler.ActionEnd(_1: false);
+		BattlePerformUITask.Instance.ShowOrHideActorSignState(p1: false);
+		m_modeHandler.ActionEnd(p1: false);
 		m_modeHandler.IsCanClickGridToMove = true;
 	}
 
@@ -45,13 +45,13 @@ public abstract class ModeOfActionBase : ModeBase
 		}
 	}
 
-	protected bool CanUseNormalSkill(BattleActorInfo _1)
+	protected bool CanUseNormalSkill(BattleActorInfo p1)
 	{
-		if (_1 == null || _1.NormalSkill == null)
+		if (p1 == null || p1.NormalSkill == null)
 		{
 			return false;
 		}
-		int _2;
-		return _1.NormalSkill._0024CSC(out _2);
+		int p2;
+		return p1.NormalSkill._0024bTC(out p2);
 	}
 }

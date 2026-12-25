@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IActorBufRecordDirection
 {
-	Grid2D _0024JmC();
+	Grid2D _0024hnC();
 }

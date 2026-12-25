@@ -5,7 +5,7 @@ using ProjectU.LogicBase.Utility;
 
 namespace BlackJack.ProjectU.Common;
 
-public abstract class ActorBufYinYangDivert(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufTriggerable(_1, _1, _1, _1), IActorBufWithSpecialTarget
+public abstract class ActorBufYinYangDivert(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufTriggerable(p1, p2, p3, p4), IActorBufWithSpecialTarget
 {
 	private class AddBufRecord
 	{
@@ -16,310 +16,310 @@ public abstract class ActorBufYinYangDivert(int _1, ConfigDataActorBufInfo _1, i
 		public BattleActorChar m_bufSrcActor;
 	}
 
-	private readonly List<BattleActorChar> _0024rj = new List<BattleActorChar>();
-
 	private readonly List<BattleActorChar> _0024Rj = new List<BattleActorChar>();
 
-	private BattleActorChar _0024sj;
+	private readonly List<BattleActorChar> _0024sj = new List<BattleActorChar>();
 
 	private BattleActorChar _0024Sj;
 
-	private readonly List<AddBufRecord> _0024tj = new List<AddBufRecord>();
+	private BattleActorChar _0024tj;
 
-	protected override void _0024HkC()
+	private readonly List<AddBufRecord> _0024Tj = new List<AddBufRecord>();
+
+	protected override void _0024flC()
 	{
-		base._0024HkC();
-		m_owner.EventOnActorRetreat += (BattleActorBase battleActorBase) =>
+		base._0024flC();
+		m_owner.EventOnActorRetreat += (BattleActorBase p1) =>
 		{
-			if (battleActorBase == m_owner)
+			if (p1 == m_owner)
 			{
-				_0024pU();
+				_0024QU();
 			}
 		};
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		_0024rj.Clear();
 		_0024Rj.Clear();
-		_0024sj = null;
+		_0024sj.Clear();
 		_0024Sj = null;
-		int num = _0024qU();
-		ConfigDataBufRangeToForm configDataBufRangeToForm = ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(num);
+		_0024tj = null;
+		int p = _0024RU();
+		ConfigDataBufRangeToForm configDataBufRangeToForm = ConfigDataLoader.Instance.GetConfigDataBufRangeToForm(p);
 		if (configDataBufRangeToForm == null)
 		{
 			return;
 		}
 		if (configDataBufRangeToForm.FormType == SkillFormType.SkillFormType_All)
 		{
-			foreach (BattleActorChar item in _0024LU())
+			foreach (BattleActorChar item in _0024nU())
 			{
-				_0024mU(item);
+				_0024NU(item);
 			}
 			return;
 		}
-		BattleGrid battleGrid = _0024al()._0024SFC();
-		ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)_0024al())._0024nsC()._0024buC(battleGrid, configDataBufRangeToForm.FormType, _0024al()._0024LFC());
+		BattleGrid p2 = _0024al()._0024oGC();
+		ListUsePool<BattleGrid> listUsePool = ((IBattleActorCharCompOwner)_0024al())._0024LtC()._0024BvC(p2, configDataBufRangeToForm.FormType, _0024al()._0024hGC());
 		foreach (BattleGrid item2 in listUsePool)
 		{
 			if (item2 != null)
 			{
-				_0024mU(item2._0024JH());
+				_0024NU(item2._0024JH());
 			}
 		}
 		listUsePool._0024if();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		if (_0024rj.Count > 0)
+		if (_0024Rj.Count > 0)
 		{
-			return _0024Rj.Count > 0;
+			return _0024sj.Count > 0;
 		}
 		return false;
 	}
 
-	protected override void _0024TMC()
+	protected override void _0024sNC()
 	{
-		m_owner._0024Cab();
-		base._0024TMC();
-		BattleActorChar battleActorChar = _0024MU();
-		BattleActorChar battleActorChar2 = _0024nU();
+		m_owner._0024hAb();
+		base._0024sNC();
+		BattleActorChar battleActorChar = _0024oU();
+		BattleActorChar battleActorChar2 = _0024OU();
 		if (battleActorChar == null || battleActorChar2 == null)
 		{
-			battleActorChar2._0024Cab();
+			battleActorChar2._0024hAb();
 			return;
 		}
-		float num = _0024vU();
-		battleActorChar._0024BAb(battleActorChar._0024AFC(), battleActorChar2._0024AFC(), _0024uU(), num);
-		battleActorChar2._0024BAb(battleActorChar2._0024AFC(), battleActorChar._0024AFC(), _0024UU(), num);
-		battleActorChar2._0024Cab();
+		float p = _0024WU();
+		battleActorChar._0024gbb(battleActorChar._0024wgC(), battleActorChar2._0024wgC(), _0024VU(), p);
+		battleActorChar2._0024gbb(battleActorChar2._0024wgC(), battleActorChar._0024wgC(), _0024wU(), p);
+		battleActorChar2._0024hAb();
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		BattleActorChar battleActorChar = _0024MU();
-		BattleActorChar battleActorChar2 = _0024nU();
+		BattleActorChar battleActorChar = _0024oU();
+		BattleActorChar battleActorChar2 = _0024OU();
 		if (battleActorChar == null || battleActorChar2 == null)
 		{
 			return;
 		}
-		_0024oU();
-		battleActorChar2._0024rGC(battleActorChar, _0024sU(), _0024SU());
-		battleActorChar._0024rGC(battleActorChar2, _0024tU(), _0024TU());
+		_0024PU();
+		battleActorChar2._0024nHC(battleActorChar, _0024TU(), _0024uU());
+		battleActorChar._0024nHC(battleActorChar2, _0024UU(), _0024vU());
 		BattleActorChar battleActorChar3 = _0024al();
-		ActorBufTriggerHelper._0024Xu(battleActorChar, _0024QU(), 1, -1, BufSrcType.BuffApply, battleActorChar3, null, this);
+		ActorBufTriggerHelper._0024zu(battleActorChar, _0024sU(), 1, -1, BufSrcType.BuffApply, battleActorChar3, null, this);
 		BattleActorChar battleActorChar4 = battleActorChar3;
-		ActorBufTriggerHelper._0024Xu(battleActorChar2, _0024rU(), 1, -1, BufSrcType.BuffApply, battleActorChar4, null, this);
+		ActorBufTriggerHelper._0024zu(battleActorChar2, _0024SU(), 1, -1, BufSrcType.BuffApply, battleActorChar4, null, this);
 		AddBufRecord item = new AddBufRecord
 		{
 			m_actor = battleActorChar,
-			m_bufId = _0024QU(),
+			m_bufId = _0024sU(),
 			m_bufSrcActor = battleActorChar3
 		};
-		_0024tj.Add(item);
+		_0024Tj.Add(item);
 		AddBufRecord item2 = new AddBufRecord
 		{
 			m_actor = battleActorChar2,
-			m_bufId = _0024rU(),
+			m_bufId = _0024SU(),
 			m_bufSrcActor = battleActorChar4
 		};
-		_0024tj.Add(item2);
-		battleActorChar.EventOnActorRetreat += (BattleActorBase battleActorBase) =>
+		_0024Tj.Add(item2);
+		battleActorChar.EventOnActorRetreat += (BattleActorBase p1) =>
 		{
-			if (_0024tj.Exists((AddBufRecord addBufRecord) => addBufRecord.m_actor == battleActorBase))
+			if (_0024Tj.Exists((AddBufRecord addBufRecord) => addBufRecord.m_actor == p1))
 			{
-				_0024oU();
+				_0024PU();
 			}
 		};
-		battleActorChar2.EventOnActorRetreat += (BattleActorBase battleActorBase) =>
+		battleActorChar2.EventOnActorRetreat += (BattleActorBase p1) =>
 		{
-			if (_0024tj.Exists((AddBufRecord addBufRecord) => addBufRecord.m_actor == battleActorBase))
+			if (_0024Tj.Exists((AddBufRecord addBufRecord) => addBufRecord.m_actor == p1))
 			{
-				_0024oU();
+				_0024PU();
 			}
 		};
 	}
 
-	public BattleActorChar _0024jlC()
+	public BattleActorChar _0024GmC()
 	{
-		if (_0024RU())
+		if (_0024tU())
 		{
-			return _0024MU();
+			return _0024oU();
 		}
 		return null;
 	}
 
-	private IEnumerable<BattleActorChar> _0024LU()
+	private IEnumerable<BattleActorChar> _0024nU()
 	{
-		return _0024El()._0024qUC();
+		return _0024El()._0024QVC();
 	}
 
-	private void _0024mU(BattleActorChar _1)
+	private void _0024NU(BattleActorChar p1)
 	{
 		BattleActorChar battleActorChar = _0024al();
-		if (_1 == null || _1 == battleActorChar)
+		if (p1 == null || p1 == battleActorChar)
 		{
 			return;
 		}
-		if (BattleTeamTypeRelationship._0024hyA(battleActorChar, _1))
+		if (BattleTeamTypeRelationship._0024bYA(battleActorChar, p1))
 		{
-			if (!_0024rj.Contains(_1))
+			if (!_0024Rj.Contains(p1))
 			{
-				_0024rj.Add(_1);
+				_0024Rj.Add(p1);
 			}
 		}
-		else if (!_0024Rj.Contains(_1))
+		else if (!_0024sj.Contains(p1))
 		{
-			_0024Rj.Add(_1);
+			_0024sj.Add(p1);
 		}
 	}
 
-	private BattleActorChar _0024MU()
-	{
-		if (_0024sj != null)
-		{
-			return _0024sj;
-		}
-		_0024sj = _0024NU(_0024rj);
-		return _0024sj;
-	}
-
-	private BattleActorChar _0024nU()
+	private BattleActorChar _0024oU()
 	{
 		if (_0024Sj != null)
 		{
 			return _0024Sj;
 		}
-		_0024Sj = _0024NU(_0024Rj);
+		_0024Sj = _0024pU(_0024Rj);
 		return _0024Sj;
 	}
 
-	private BattleActorChar _0024NU(List<BattleActorChar> _1)
+	private BattleActorChar _0024OU()
 	{
-		if (_1.Count == 0)
+		if (_0024tj != null)
+		{
+			return _0024tj;
+		}
+		_0024tj = _0024pU(_0024sj);
+		return _0024tj;
+	}
+
+	private BattleActorChar _0024pU(List<BattleActorChar> p1)
+	{
+		if (p1.Count == 0)
 		{
 			return null;
 		}
-		if (_1.Count == 1)
+		if (p1.Count == 1)
 		{
-			return _1.First();
+			return p1.First();
 		}
-		Grid2D basePos = _0024al()._0024lFC();
-		_1.Sort((BattleActorChar battleActorChar, BattleActorChar battleActorChar2) =>
+		Grid2D basePos = _0024al()._0024GGC();
+		p1.Sort((BattleActorChar battleActorChar, BattleActorChar battleActorChar2) =>
 		{
-			int num = Grid2D._0024afb(basePos, battleActorChar._0024lFC());
-			int num2 = Grid2D._0024afb(basePos, battleActorChar2._0024lFC());
-			return (num == num2) ? (battleActorChar._0024AFC() - battleActorChar2._0024AFC()) : (num - num2);
+			int num = Grid2D._0024gFb(basePos, battleActorChar._0024GGC());
+			int num2 = Grid2D._0024gFb(basePos, battleActorChar2._0024GGC());
+			return (num == num2) ? (battleActorChar._0024wgC() - battleActorChar2._0024wgC()) : (num - num2);
 		});
-		return _1.First();
+		return p1.First();
 	}
 
-	private void _0024oU()
+	private void _0024PU()
 	{
-		foreach (AddBufRecord item in _0024tj)
+		foreach (AddBufRecord item in _0024Tj)
 		{
-			ActorBufBase actorBufBase = item.m_actor._0024MgC(item.m_bufId, item.m_bufSrcActor);
+			ActorBufBase actorBufBase = item.m_actor._0024IhC(item.m_bufId, item.m_bufSrcActor);
 			if (actorBufBase != null)
 			{
-				item.m_actor._0024fGC(actorBufBase);
+				item.m_actor._0024bHC(actorBufBase);
 			}
-			item.m_actor.EventOnActorRetreat -= (BattleActorBase battleActorBase) =>
+			item.m_actor.EventOnActorRetreat -= (BattleActorBase p1) =>
 			{
-				if (_0024tj.Exists((AddBufRecord addBufRecord) => addBufRecord.m_actor == battleActorBase))
+				if (_0024Tj.Exists((AddBufRecord addBufRecord) => addBufRecord.m_actor == p1))
 				{
-					_0024oU();
+					_0024PU();
 				}
 			};
 		}
-		_0024tj.Clear();
+		_0024Tj.Clear();
 	}
 
-	private void _0024OU(BattleActorBase _1)
+	private void _0024qU(BattleActorBase p1)
 	{
-		if (_1 == m_owner)
+		if (p1 == m_owner)
 		{
-			_0024pU();
+			_0024QU();
 		}
 	}
 
-	private void _0024pU()
+	private void _0024QU()
 	{
-		_0024oU();
-		if (!m_owner._0024MFC())
+		_0024PU();
+		if (!m_owner._0024iGC())
 		{
 			return;
 		}
-		m_owner.EventOnActorRetreat -= (BattleActorBase battleActorBase) =>
+		m_owner.EventOnActorRetreat -= (BattleActorBase p1) =>
 		{
-			if (battleActorBase == m_owner)
+			if (p1 == m_owner)
 			{
-				_0024pU();
+				_0024QU();
 			}
 		};
 	}
 
-	private void _0024PU(BattleActorBase _1)
+	private void _0024rU(BattleActorBase p1)
 	{
-		if (_0024tj.Exists((AddBufRecord addBufRecord) => addBufRecord.m_actor == _1))
+		if (_0024Tj.Exists((AddBufRecord addBufRecord) => addBufRecord.m_actor == p1))
 		{
-			_0024oU();
+			_0024PU();
 		}
 	}
 
-	private int _0024qU()
+	private int _0024RU()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	private int _0024QU()
+	private int _0024sU()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	private int _0024rU()
+	private int _0024SU()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	private bool _0024RU()
+	private bool _0024tU()
 	{
 		return m_confInfo.FuncParams.get_Item(3) > 0;
 	}
 
-	private IEnumerable<BufCategory> _0024sU()
+	private IEnumerable<BufCategory> _0024TU()
 	{
-		int num = m_confInfo.FuncParams.get_Item(4);
-		return ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(num).Categories;
-	}
-
-	private int _0024SU()
-	{
-		return m_confInfo.FuncParams.get_Item(5);
-	}
-
-	private IEnumerable<BufCategory> _0024tU()
-	{
-		int num = m_confInfo.FuncParams.get_Item(6);
-		return ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(num).Categories;
-	}
-
-	private int _0024TU()
-	{
-		return m_confInfo.FuncParams.get_Item(7);
+		int p = m_confInfo.FuncParams.get_Item(4);
+		return ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(p).Categories;
 	}
 
 	private int _0024uU()
 	{
+		return m_confInfo.FuncParams.get_Item(5);
+	}
+
+	private IEnumerable<BufCategory> _0024UU()
+	{
+		int p = m_confInfo.FuncParams.get_Item(6);
+		return ConfigDataLoader.Instance.GetConfigDataBufCategorySetInfo(p).Categories;
+	}
+
+	private int _0024vU()
+	{
+		return m_confInfo.FuncParams.get_Item(7);
+	}
+
+	private int _0024VU()
+	{
 		return m_confInfo.FuncParams.get_Item(8);
 	}
 
-	private int _0024UU()
+	private int _0024wU()
 	{
 		return m_confInfo.FuncParams.get_Item(9);
 	}
 
-	private float _0024vU()
+	private float _0024WU()
 	{
 		return (float)m_confInfo.FuncParams.get_Item(10) / 10f;
 	}

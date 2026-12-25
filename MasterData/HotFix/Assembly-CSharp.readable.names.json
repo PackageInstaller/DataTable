@@ -1,0 +1,1117 @@
+{
+ "source": "MasterData/Assembly-CSharp",
+ "method": "thin wrapper delegation + exact signature match",
+ "count": 123,
+ "names": {
+  "$AAC": "GetTeamFollowActor",
+  "$AbC": "FilterSkillCastPreviewsByKillActor",
+  "$BAC": "GetDependentHealthPercentByTeam",
+  "$BbC": "FilterSkillCastPreviewsByActorExistsCoolDownSkill",
+  "$CAC": "GetNearestEnemyActor",
+  "$CbC": "FilterSkillCastPreviewsByActorExistsBuff",
+  "$DAC": "GetNearestActorByTeam",
+  "$DbC": "FilterSkillCastPreviewsByEffectableActorExistSkillInCDCountGreaterThan",
+  "$EAC": "ExistsTeammateActor",
+  "$EbC": "FilterSkillCastPreviewsByEffectableActorExistBuffCountGreaterThan",
+  "$FAC": "HasAttackActorInTeamNormalAttackRange",
+  "$FaC": "GetRandomBattleGridFromMaxCostBattleGrids",
+  "$FbC": "IsSkillGroup",
+  "$GAC": "FilterSkillCastPreviewsByHealthPercentHighest",
+  "$GaC": "UpdateTeamHatredActors",
+  "$GbC": "FilterSkillCastPreviewsByActorHealthPercentLess",
+  "$Gbd": "FilterSkillCastPreviewsByHealAndConvertSummonFriendlyTargets",
+  "$HAC": "FilterSkillCastPreviewsByEffectableActorsExistsBuffCountMax",
+  "$HaC": "GetSafeGrid",
+  "$IAC": "FilterSkillCastPreviewsByEffectableActorsHealthPercentLessCountMax",
+  "$IXe": "GetSelectedTimes",
+  "$IaC": "GetDependentBattleTeamTypeByTeamMember",
+  "$IbC": "FilterSkillCastPreviewsBySelectGrid2MostFriendlyActorNearestEnemy",
+  "$JAC": "FilterSkillCastPreviewsByEffectableActorsCountMin",
+  "$JaC": "GetNextSkillByExtra",
+  "$JbC": "GetTeamAIType",
+  "$KAC": "FilterSkillCastPreviewsByActorArmorHighest",
+  "$KaC": "GetTargetActors",
+  "$KbC": "GenerateSkillCastCmd",
+  "$LAC": "FilterSkillCastPreviewsByActorPhysicAttackHighest",
+  "$LaC": "GetDependentBufBattleTeamTypeByTeam",
+  "$LbC": "GetNextSkillFromNextTurnByAll",
+  "$MAC": "FilterSkillCastPreviewsByActorDistanceShortest",
+  "$MaC": "HasDependentBufByTeam",
+  "$MbC": "CanCastNextTurnSkill",
+  "$NAC": "FilterSkillCastPreviewsByActorDebuffCountMax",
+  "$OAC": "FilterSkillCastPreviewsByActorRestraint",
+  "$OaC": "GetEscapeHealthPercent",
+  "$PAC": "FilterSkillCastPreviewsByActorHpValueMax",
+  "$PaC": "IsAttackInEscape",
+  "$QAC": "FilterSkillCastPreviewsBySelectGridNearestThenNearestEnemyActor",
+  "$QaC": "GetCurrGrid",
+  "$RAC": "FilterSkillCastPreviewsBySelectGridMostFriendlyNearestEnemyActor",
+  "$RaC": "IsFreedomFireWhenRush",
+  "$SAC": "GetCurrentBtName",
+  "$SaC": "GetTeamMemberFollowActor",
+  "$SpC": "GetBranch2Level",
+  "$TAC": "FilterSkillCastPreviewsByStayGridMostFriendlyActorNearestEnemy",
+  "$TaC": "IsAttackFirst",
+  "$UAC": "FilterSkillCastPreviewsByStayGridExistsFacilitie",
+  "$UaC": "IsMoveFirst",
+  "$VAC": "FilterSkillCastPreviewsByStayGridNearestTheNearestEnemyActor",
+  "$VaC": "IsFreedomFire",
+  "$WAC": "FilterSkillCastPreviewsByStayGridNearestThenNearestFriendlyActor",
+  "$WaC": "Move2TeammateActor",
+  "$XAC": "FilterSkillCastPreviewsByStayGridFarthestTheNearestEnemyActor",
+  "$XaC": "Move2EnemyActor",
+  "$YAC": "FilterSkillCastPreviewsByNonActorRestraint",
+  "$YaC": "Move2MostFriendlyActor",
+  "$ZAC": "GetSkillId",
+  "$ZaC": "GetDestZoneGridsByTeamMember",
+  "$aAC": "CanCastSkill",
+  "$abC": "GetSkillAITargetFlag",
+  "$bAC": "GetDestZoneGridsByTeam",
+  "$bbC": "FilterSkillCastPreviewsByActorHealthPercentLowest",
+  "$cAC": "GetTeamFirstAttackActors",
+  "$cbC": "FilterSkillCastPreviewsByActorExistsDebuff",
+  "$dAC": "GetNearestFriendlyActor",
+  "$dbC": "FilterSkillCastPreviewsByEffectableActorCountGreaterThan",
+  "$eAC": "ExistsEnemyActor",
+  "$ebC": "FilterSkillCastPreviewsByEffectableActorExistDebuffCountGreaterThan",
+  "$fAC": "ExistsFriendlyActor",
+  "$fbC": "FilterSkillCastPreviewsByEffectableActorsCountLess",
+  "$gAC": "Get3By3Grid",
+  "$gaC": "FindNearestActor",
+  "$gbC": "FilterSkillCastPreviewsByEffectableActorHealthPercentLessThanCountGreaterThan",
+  "$hAC": "FilterSkillCastPreviewsByEffectableActorsExistsDebuffCountMax",
+  "$haC": "UpdateTargetActors",
+  "$hbC": "FilterSkillCastPreviewsByInEnemyNormalAttackRangeActorCountGreaterThan",
+  "$hbd": "FilterSkillCastPreviewsByConvertibleSummon",
+  "$iAC": "FilterSkillCastPreviewsByEffectableActorsCountMax",
+  "$iaC": "GetDependentHealthPercentByTeamMember",
+  "$ibC": "FilterSkillCastPreviewsNotSelf",
+  "$jAC": "FilterSkillCastPreviewsByEffectableActorsExceptSelfCountMax",
+  "$jaC": "GetNextSkillByAll",
+  "$jbC": "ResetSkillForEach",
+  "$kAC": "FilterSkillCastPreviewsByActorArmorLowest",
+  "$kaC": "GetTeamHatredActors",
+  "$kbC": "GetTeamMemberAIType",
+  "$lAC": "FilterSkillCastPreviewsByActorAttackHighest",
+  "$laC": "GetDependentBattleTeamTypeByTeam",
+  "$lbC": "GetBattleGrid",
+  "$mAC": "FilterSkillCastPreviewsByActorSpiritAttackHighest",
+  "$maC": "GetDependentBufIdByTeam",
+  "$mbC": "GenerateCastPredictSkillCmd",
+  "$nAC": "FilterSkillCastPreviewsByActorDistanceLongest",
+  "$naC": "GetDependentBufByTeamActor",
+  "$nbC": "IsPredictSkill",
+  "$oAC": "FilterSkillCastPreviewsByActorBuffCountMax",
+  "$oaC": "GetGuardGrid",
+  "$pAC": "FilterSkillCastPreviewsByActorHpValueMin",
+  "$paC": "IsExtraMove",
+  "$qAC": "FilterSkillCastPreviewsByExceptSelf",
+  "$qaC": "GenerateWaitCmd",
+  "$rAC": "FilterSkillCastPreviewsBySelectGridMostEnemyNearestFriendlyActor",
+  "$raC": "GetRushActor",
+  "$sAC": "FilterSkillCastPreviewsByCareerTypes",
+  "$saC": "IsEnterAlterRange",
+  "$spC": "GetInnerForceArcaneSkills",
+  "$tAC": "FilterSkillCastPreviewsBySpecialRestraint",
+  "$taC": "IsFollowFirst",
+  "$uAC": "FilterSkillCastPreviewsByStayGridMostFriendlyActorNearestFriendly",
+  "$uaC": "IsFreedomFireWhenFollow",
+  "$vAC": "FilterSkillCastPreviewsByStayGridMoveGridCountMax",
+  "$vaC": "IsFreedomFireWhenMove",
+  "$wAC": "FilterSkillCastPreviewsByStayGridNearestTheNearestTeammateActor",
+  "$waC": "Move2DestGrid",
+  "$xAC": "FilterSkillCastPreviewsByStayGridFarthestNormalAttack2EnemyActor",
+  "$xaC": "Move2FriendlyActor",
+  "$yAC": "FilterSkillCastPreviewsByNonFightBack",
+  "$yaC": "Move2DestZone",
+  "$zAC": "GetCurrHealthPercent",
+  "$zaC": "Move2DestActor"
+ },
+ "conflicts": {},
+ "evidence": {
+  "_0024AAC": [
+   {
+    "wrapper": "GetTeamFollowActor",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024AbC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByKillActor",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024BAC": [
+   {
+    "wrapper": "GetDependentHealthPercentByTeam",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024BbC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByActorExistsCoolDownSkill",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024CAC": [
+   {
+    "wrapper": "GetNearestEnemyActor",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024CbC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByActorExistsBuff",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024DAC": [
+   {
+    "wrapper": "GetNearestActorByTeam",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024DbC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByEffectableActorExistSkillInCDCountGreaterThan",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024EAC": [
+   {
+    "wrapper": "ExistsTeammateActor",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024EbC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByEffectableActorExistBuffCountGreaterThan",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024FAC": [
+   {
+    "wrapper": "HasAttackActorInTeamNormalAttackRange",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024FaC": [
+   {
+    "wrapper": "GetRandomBattleGridFromMaxCostBattleGrids",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024FbC": [
+   {
+    "wrapper": "IsSkillGroup",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024GAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByHealthPercentHighest",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024GaC": [
+   {
+    "wrapper": "UpdateTeamHatredActors",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024GbC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByActorHealthPercentLess",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024Gbd": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByHealAndConvertSummonFriendlyTargets",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024HAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByEffectableActorsExistsBuffCountMax",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024HaC": [
+   {
+    "wrapper": "GetSafeGrid",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024IAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByEffectableActorsHealthPercentLessCountMax",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024IXe": [
+   {
+    "wrapper": "GetSelectedTimes",
+    "file": "ProjectU/LogicComp/Comp/Base/GamePlayerCompComposeBase.cs",
+    "field_type": "IComposeDataContainerBase",
+    "declaring_interface": "IComposeDataContainerBase"
+   }
+  ],
+  "_0024IaC": [
+   {
+    "wrapper": "GetDependentBattleTeamTypeByTeamMember",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024IbC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsBySelectGrid2MostFriendlyActorNearestEnemy",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024JAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByEffectableActorsCountMin",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024JaC": [
+   {
+    "wrapper": "GetNextSkillByExtra",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024JbC": [
+   {
+    "wrapper": "GetTeamAIType",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024KAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByActorArmorHighest",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024KaC": [
+   {
+    "wrapper": "GetTargetActors",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024KbC": [
+   {
+    "wrapper": "GenerateSkillCastCmd",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024LAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByActorPhysicAttackHighest",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024LaC": [
+   {
+    "wrapper": "GetDependentBufBattleTeamTypeByTeam",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024LbC": [
+   {
+    "wrapper": "GetNextSkillFromNextTurnByAll",
+    "file": "ProjectU/BT/PredictSkillAIAgent.cs",
+    "field_type": "IPredictSkillAIAgent",
+    "declaring_interface": "IPredictSkillAIAgent"
+   }
+  ],
+  "_0024MAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByActorDistanceShortest",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024MaC": [
+   {
+    "wrapper": "HasDependentBufByTeam",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024MbC": [
+   {
+    "wrapper": "CanCastNextTurnSkill",
+    "file": "ProjectU/BT/PredictSkillAIAgent.cs",
+    "field_type": "IPredictSkillAIAgent",
+    "declaring_interface": "IPredictSkillAIAgent"
+   }
+  ],
+  "_0024NAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByActorDebuffCountMax",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024OAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByActorRestraint",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024OaC": [
+   {
+    "wrapper": "GetEscapeHealthPercent",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024PAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByActorHpValueMax",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024PaC": [
+   {
+    "wrapper": "IsAttackInEscape",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024QAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsBySelectGridNearestThenNearestEnemyActor",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024QaC": [
+   {
+    "wrapper": "GetCurrGrid",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024RAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsBySelectGridMostFriendlyNearestEnemyActor",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024RaC": [
+   {
+    "wrapper": "IsFreedomFireWhenRush",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024SAC": [
+   {
+    "wrapper": "GetCurrentBtName",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024SaC": [
+   {
+    "wrapper": "GetTeamMemberFollowActor",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024SpC": [
+   {
+    "wrapper": "GetBranch2Level",
+    "file": "BlackJack/ProjectU/Common/Components/Base/StaticActor.cs",
+    "field_type": "ICommonActorCompInnerPower",
+    "declaring_interface": "ICommonActorCompInnerPower"
+   }
+  ],
+  "_0024TAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByStayGridMostFriendlyActorNearestEnemy",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024TaC": [
+   {
+    "wrapper": "IsAttackFirst",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024UAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByStayGridExistsFacilitie",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024UaC": [
+   {
+    "wrapper": "IsMoveFirst",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024VAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByStayGridNearestTheNearestEnemyActor",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024VaC": [
+   {
+    "wrapper": "IsFreedomFire",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024WAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByStayGridNearestThenNearestFriendlyActor",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024WaC": [
+   {
+    "wrapper": "Move2TeammateActor",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024XAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByStayGridFarthestTheNearestEnemyActor",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024XaC": [
+   {
+    "wrapper": "Move2EnemyActor",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024YAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByNonActorRestraint",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024YaC": [
+   {
+    "wrapper": "Move2MostFriendlyActor",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024ZAC": [
+   {
+    "wrapper": "GetSkillId",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024ZaC": [
+   {
+    "wrapper": "GetDestZoneGridsByTeamMember",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024aAC": [
+   {
+    "wrapper": "CanCastSkill",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024abC": [
+   {
+    "wrapper": "GetSkillAITargetFlag",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024bAC": [
+   {
+    "wrapper": "GetDestZoneGridsByTeam",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024bbC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByActorHealthPercentLowest",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024cAC": [
+   {
+    "wrapper": "GetTeamFirstAttackActors",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024cbC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByActorExistsDebuff",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024dAC": [
+   {
+    "wrapper": "GetNearestFriendlyActor",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024dbC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByEffectableActorCountGreaterThan",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024eAC": [
+   {
+    "wrapper": "ExistsEnemyActor",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024ebC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByEffectableActorExistDebuffCountGreaterThan",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024fAC": [
+   {
+    "wrapper": "ExistsFriendlyActor",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024fbC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByEffectableActorsCountLess",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024gAC": [
+   {
+    "wrapper": "Get3By3Grid",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024gaC": [
+   {
+    "wrapper": "FindNearestActor",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024gbC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByEffectableActorHealthPercentLessThanCountGreaterThan",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024hAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByEffectableActorsExistsDebuffCountMax",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024haC": [
+   {
+    "wrapper": "UpdateTargetActors",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024hbC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByInEnemyNormalAttackRangeActorCountGreaterThan",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024hbd": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByConvertibleSummon",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024iAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByEffectableActorsCountMax",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024iaC": [
+   {
+    "wrapper": "GetDependentHealthPercentByTeamMember",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024ibC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsNotSelf",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024jAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByEffectableActorsExceptSelfCountMax",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024jaC": [
+   {
+    "wrapper": "GetNextSkillByAll",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024jbC": [
+   {
+    "wrapper": "ResetSkillForEach",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024kAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByActorArmorLowest",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024kaC": [
+   {
+    "wrapper": "GetTeamHatredActors",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024kbC": [
+   {
+    "wrapper": "GetTeamMemberAIType",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024lAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByActorAttackHighest",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024laC": [
+   {
+    "wrapper": "GetDependentBattleTeamTypeByTeam",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024lbC": [
+   {
+    "wrapper": "GetBattleGrid",
+    "file": "ProjectU/BT/PredictSkillAIAgent.cs",
+    "field_type": "IPredictSkillAIAgent",
+    "declaring_interface": "IPredictSkillAIAgent"
+   }
+  ],
+  "_0024mAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByActorSpiritAttackHighest",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024maC": [
+   {
+    "wrapper": "GetDependentBufIdByTeam",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024mbC": [
+   {
+    "wrapper": "GenerateCastPredictSkillCmd",
+    "file": "ProjectU/BT/PredictSkillAIAgent.cs",
+    "field_type": "IPredictSkillAIAgent",
+    "declaring_interface": "IPredictSkillAIAgent"
+   }
+  ],
+  "_0024nAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByActorDistanceLongest",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024naC": [
+   {
+    "wrapper": "GetDependentBufByTeamActor",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024nbC": [
+   {
+    "wrapper": "IsPredictSkill",
+    "file": "ProjectU/BT/PredictSkillAIAgent.cs",
+    "field_type": "IPredictSkillAIAgent",
+    "declaring_interface": "IPredictSkillAIAgent"
+   }
+  ],
+  "_0024oAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByActorBuffCountMax",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024oaC": [
+   {
+    "wrapper": "GetGuardGrid",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024pAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByActorHpValueMin",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024paC": [
+   {
+    "wrapper": "IsExtraMove",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024qAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByExceptSelf",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024qaC": [
+   {
+    "wrapper": "GenerateWaitCmd",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024rAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsBySelectGridMostEnemyNearestFriendlyActor",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024raC": [
+   {
+    "wrapper": "GetRushActor",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024sAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByCareerTypes",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024saC": [
+   {
+    "wrapper": "IsEnterAlterRange",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024spC": [
+   {
+    "wrapper": "GetInnerForceArcaneSkills",
+    "file": "BlackJack/ProjectU/Common/Components/Base/StaticActor.cs",
+    "field_type": "ICommonActorCompInnerPower",
+    "declaring_interface": "ICommonActorCompInnerPower"
+   }
+  ],
+  "_0024tAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsBySpecialRestraint",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024taC": [
+   {
+    "wrapper": "IsFollowFirst",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024uAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByStayGridMostFriendlyActorNearestFriendly",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024uaC": [
+   {
+    "wrapper": "IsFreedomFireWhenFollow",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024vAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByStayGridMoveGridCountMax",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024vaC": [
+   {
+    "wrapper": "IsFreedomFireWhenMove",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024wAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByStayGridNearestTheNearestTeammateActor",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024waC": [
+   {
+    "wrapper": "Move2DestGrid",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024xAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByStayGridFarthestNormalAttack2EnemyActor",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024xaC": [
+   {
+    "wrapper": "Move2FriendlyActor",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024yAC": [
+   {
+    "wrapper": "FilterSkillCastPreviewsByNonFightBack",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024yaC": [
+   {
+    "wrapper": "Move2DestZone",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ],
+  "_0024zAC": [
+   {
+    "wrapper": "GetCurrHealthPercent",
+    "file": "ProjectU/BT/CastSkillAIAgent.cs",
+    "field_type": "ICastSkillAIAgent",
+    "declaring_interface": "ICastSkillAIAgent"
+   }
+  ],
+  "_0024zaC": [
+   {
+    "wrapper": "Move2DestActor",
+    "file": "ProjectU/BT/AIAgent.cs",
+    "field_type": "IAIAgent",
+    "declaring_interface": "IAIAgent"
+   }
+  ]
+ }
+}

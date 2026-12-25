@@ -6230,7 +6230,7 @@
   {
     "ID": 1259,
     "StringTableId": "StringTableId_NoviceSpeedBuffDescText",
-    "ValueStrKey": "ST:169241"
+    "ValueStrKey": "ST:276645"
   },
   {
     "ID": 1260,
@@ -10710,27 +10710,27 @@
   {
     "ID": 2159,
     "StringTableId": "StringTableId_CrystalReforgeSuccessTip",
-    "ValueStrKey": "ST:273291"
+    "ValueStrKey": "ST:273212"
   },
   {
     "ID": 2160,
     "StringTableId": "StringTableId_TianYaoYiGeSpatialParadoxTip",
-    "ValueStrKey": "ST:273825"
+    "ValueStrKey": "ST:273821"
   },
   {
     "ID": 2161,
     "StringTableId": "StringTableId_TianYaoYiGeCompanionNextExp",
-    "ValueStrKey": "ST:273826"
+    "ValueStrKey": "ST:273822"
   },
   {
     "ID": 2162,
     "StringTableId": "StringTableId_TianYaoYiGeJourneyGiveUpConfirm",
-    "ValueStrKey": "ST:273827"
+    "ValueStrKey": "ST:273823"
   },
   {
     "ID": 2163,
     "StringTableId": "StringTableId_TianYaoYiGeNewJourney",
-    "ValueStrKey": "ST:273828"
+    "ValueStrKey": "ST:273824"
   },
   {
     "ID": 2164,
@@ -10740,52 +10740,52 @@
   {
     "ID": 2165,
     "StringTableId": "StringTableId_TianYaoYiGeRecruitGiveUpConfirm",
-    "ValueStrKey": "ST:273829"
+    "ValueStrKey": "ST:273825"
   },
   {
     "ID": 2166,
     "StringTableId": "StringTableId_TianYaoYiGeShopExitConfirm",
-    "ValueStrKey": "ST:273830"
+    "ValueStrKey": "ST:273826"
   },
   {
     "ID": 2167,
     "StringTableId": "StringTableId_TianYaoYiGeLearnSkillConfirm",
-    "ValueStrKey": "ST:273831"
+    "ValueStrKey": "ST:273827"
   },
   {
     "ID": 2168,
     "StringTableId": "StringTableId_TianYaoYiGeLearnAffixConfirm",
-    "ValueStrKey": "ST:273832"
+    "ValueStrKey": "ST:273828"
   },
   {
     "ID": 2169,
     "StringTableId": "StringTableId_TianYaoYiGeReplaceSkillEffectConfirm",
-    "ValueStrKey": "ST:273833"
+    "ValueStrKey": "ST:273829"
   },
   {
     "ID": 2170,
     "StringTableId": "StringTableId_TianYaoYiGeUnlockAtStar",
-    "ValueStrKey": "ST:273834"
+    "ValueStrKey": "ST:273830"
   },
   {
     "ID": 2171,
     "StringTableId": "StringTableId_TianYaoYiGeResetForgeConfirm",
-    "ValueStrKey": "ST:273835"
+    "ValueStrKey": "ST:273831"
   },
   {
     "ID": 2172,
     "StringTableId": "StringTableId_TianYaoYiGeMapExitConfirm",
-    "ValueStrKey": "ST:273836"
+    "ValueStrKey": "ST:273832"
   },
   {
     "ID": 2173,
     "StringTableId": "StringTableId_TianYaoYiGeBattleCancel",
-    "ValueStrKey": "ST:273837"
+    "ValueStrKey": "ST:273833"
   },
   {
     "ID": 2174,
     "StringTableId": "StringTableId_TianYaoYiGeRemainTime",
-    "ValueStrKey": "ST:273838"
+    "ValueStrKey": "ST:273834"
   },
   {
     "ID": 2175,
@@ -10795,17 +10795,17 @@
   {
     "ID": 2176,
     "StringTableId": "StringTableId_TianYaoYiGeAffixMechanism",
-    "ValueStrKey": "ST:273839"
+    "ValueStrKey": "ST:273835"
   },
   {
     "ID": 2177,
     "StringTableId": "StringTableId_TianYaoYiGeAffixBeforeBattle",
-    "ValueStrKey": "ST:273840"
+    "ValueStrKey": "ST:273836"
   },
   {
     "ID": 2178,
     "StringTableId": "StringTableId_TianYaoYiGeAffixAfterBattle",
-    "ValueStrKey": "ST:273841"
+    "ValueStrKey": "ST:273837"
   },
   {
     "ID": 2179,
@@ -10815,36 +10815,136 @@
   {
     "ID": 2180,
     "StringTableId": "StringTableId_TianYaoYiGeInheritanceEmptyTip",
-    "ValueStrKey": "ST:273842"
+    "ValueStrKey": "ST:273838"
   },
   {
     "ID": 2181,
     "StringTableId": "StringTableId_TianYaoYiGeEnterUrgentConfirm",
-    "ValueStrKey": "ST:273881"
+    "ValueStrKey": "ST:273964"
   },
   {
     "ID": 2182,
     "StringTableId": "StringTableId_TianYaoYiGeDifficultyTip",
-    "ValueStrKey": "ST:273882"
+    "ValueStrKey": "ST:273965"
   },
   {
     "ID": 2183,
     "StringTableId": "StringTableId_MajorBattleFieldPrepareCommanderCount",
-    "ValueStrKey": "ST:273885"
+    "ValueStrKey": "ST:273839"
   },
   {
     "ID": 2184,
     "StringTableId": "StringTableId_MajorBattleFieldPrepareDeputyCount",
-    "ValueStrKey": "ST:273886"
+    "ValueStrKey": "ST:273840"
   },
   {
     "ID": 2185,
     "StringTableId": "StringTableId_TianYaoYiGeCannotUpGradeTip",
-    "ValueStrKey": "ST:273903"
+    "ValueStrKey": "ST:274051"
   },
   {
     "ID": 2186,
     "StringTableId": "StringTableId_ReCrystalConfirmTip",
-    "ValueStrKey": "ST:273915"
+    "ValueStrKey": "ST:274133"
+  },
+  {
+    "ID": 2187,
+    "StringTableId": "StringTableId_MajorBattleFieldDifficultyConfirm",
+    "ValueStrKey": "ST:274381"
+  },
+  {
+    "ID": 2188,
+    "StringTableId": "StringTableId_MajorBattleFieldResetConfirm",
+    "ValueStrKey": "ST:274382"
+  },
+  {
+    "ID": 2189,
+    "StringTableId": "StringTableId_MajorBattleFieldDeployNotFullConfirm",
+    "ValueStrKey": "ST:274383"
+  },
+  {
+    "ID": 2190,
+    "StringTableId": "StringTableId_MajorBattleFieldTeamName",
+    "ValueStrKey": "ST:274384"
+  },
+  {
+    "ID": 2191,
+    "StringTableId": "StringTableId_MajorBattleFieldEndDayActionConfirm",
+    "ValueStrKey": "ST:274385"
+  },
+  {
+    "ID": 2192,
+    "StringTableId": "StringTableId_MajorBattleFieldEndDayDeployConfirm",
+    "ValueStrKey": "ST:274386"
+  },
+  {
+    "ID": 2193,
+    "StringTableId": "StringTableId_MajorBattleFieldEndDayBothConfirm",
+    "ValueStrKey": "ST:274387"
+  },
+  {
+    "ID": 2194,
+    "StringTableId": "StringTableId_MajorBattleFieldDoNotRemind",
+    "ValueStrKey": "ST:274388"
+  },
+  {
+    "ID": 2195,
+    "StringTableId": "StringTableId_ZhaoYunCardPoolUnlockTip",
+    "ValueStrKey": "ST:276039"
+  },
+  {
+    "ID": 2196,
+    "StringTableId": "StringTableId_MajorBattleFieldTeamDeploySuccess",
+    "ValueStrKey": "ST:276130"
+  },
+  {
+    "ID": 2197,
+    "StringTableId": "StringTableId_TianYaoYiGeTokenTip",
+    "ValueStrKey": "ST:276167"
+  },
+  {
+    "ID": 2198,
+    "StringTableId": "StringTableId_MajorBattleFieldTeamReturnConfirm",
+    "ValueStrKey": "ST:276439"
+  },
+  {
+    "ID": 2199,
+    "StringTableId": "StringTableId_AccessoryRecommendWearSuccess",
+    "ValueStrKey": "ST:276472"
+  },
+  {
+    "ID": 2200,
+    "StringTableId": "StringTableId_AccessoryRecommendWearEmpty",
+    "ValueStrKey": "ST:276473"
+  },
+  {
+    "ID": 2201,
+    "StringTableId": "StringTableId_SoulRecommendWearSuccess",
+    "ValueStrKey": "ST:276474"
+  },
+  {
+    "ID": 2202,
+    "StringTableId": "StringTableId_SoulRecommendWearEmpty",
+    "ValueStrKey": "ST:276475"
+  },
+  {
+    "ID": 2203,
+    "StringTableId": "StringTableId_AllHideTip",
+    "ValueStrKey": "ST:276520"
+  },
+  {
+    "ID": 2204,
+    "StringTableId": "StringTableId_AllShowTip",
+    "ValueStrKey": "ST:276525"
+  },
+  {
+    "ID": 2205,
+    "StringTableId": "StringTableId_BotGameBetRewardTip0",
+    "ValueStrKey": "ST:276528"
+  },
+  {
+    "ID": 2206,
+    "StringTableId": "StringTableId_BotGameBetRewardTip1",
+    "ValueStrKey": "ST:276529"
   }
 ]

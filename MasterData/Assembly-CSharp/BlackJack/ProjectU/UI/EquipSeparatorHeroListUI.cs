@@ -47,59 +47,59 @@ public class EquipSeparatorHeroListUI : UIControllerBase
 		m_heroObjectPool.CreatePools();
 	}
 
-	public void UpdateView(bool _1, IEnumerable<IStaticActor> _1 = null, int _1 = 0)
+	public void UpdateView(bool p1, IEnumerable<IStaticActor> p2 = null, int p3 = 0)
 	{
 		m_showInfoDic.Clear();
-		FillActorList(_1);
+		FillActorList(p2);
 		int count = m_actorList.Count;
 		m_scrollview.totalCount = count;
-		m_selectedCharId = _1;
-		if (_1 != 0)
+		m_selectedCharId = p3;
+		if (p3 != 0)
 		{
 			int num = 0;
 			for (int i = 0; i < m_actorList.Count; i++)
 			{
-				if (m_actorList.get_Item(i)._0024MIC() == _1)
+				if (m_actorList.get_Item(i)._0024IJC() == p3)
 				{
 					num = i;
 					break;
 				}
 			}
-			m_scrollview.RefillCells(num / 4 * 4, _1);
+			m_scrollview.RefillCells(num / 4 * 4, p1);
 		}
 		else
 		{
-			m_scrollview.RefillCells((!_1) ? m_scrollview.StartItemIndex : 0, _1);
+			m_scrollview.RefillCells((!p1) ? m_scrollview.StartItemIndex : 0, p1);
 		}
 	}
 
-	public void SetEquipSeparatorData(EquipSeparatorData _1)
+	public void SetEquipSeparatorData(EquipSeparatorData p1)
 	{
-		m_equipData = _1;
+		m_equipData = p1;
 	}
 
-	public void SetSelectUI(int _1)
+	public void SetSelectUI(int p1)
 	{
-		m_selectedCharId = _1;
+		m_selectedCharId = p1;
 		m_scrollview.GetActiveGameObjectListInContext(m_activeItemList);
 		foreach (GameObject activeItem in m_activeItemList)
 		{
 			CharacterListItemUIController component = activeItem.GetComponent<CharacterListItemUIController>();
 			if ((bool)component)
 			{
-				component.SetSelect(component.ShowInfo.m_info._0024MIC() == _1);
+				component.SetSelect(component.ShowInfo.m_info._0024IJC() == p1);
 			}
 		}
 	}
 
-	private void OnCreateActorObject(string _1, GameObject _1)
+	private void OnCreateActorObject(string p1, GameObject p2)
 	{
-		CharacterListItemUIController component = _1.transform.GetComponent<CharacterListItemUIController>();
+		CharacterListItemUIController component = p2.transform.GetComponent<CharacterListItemUIController>();
 		if ((bool)component)
 		{
 			UnityEngine.Object.Destroy(component);
 		}
-		component = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(_1);
+		component = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(p2);
 		component.Init();
 		component.RegisterItemClickEvent(OnClickActorItem);
 		component.RegisterItemNeedFillEvent(OnFillActorItem);
@@ -107,9 +107,9 @@ public class EquipSeparatorHeroListUI : UIControllerBase
 		component.transform.SetPositionZ(0f);
 	}
 
-	private void OnClickActorItem(UIControllerBase _1)
+	private void OnClickActorItem(UIControllerBase p1)
 	{
-		CharacterListItemUIController characterListItemUIController = _1 as CharacterListItemUIController;
+		CharacterListItemUIController characterListItemUIController = p1 as CharacterListItemUIController;
 		if (!(characterListItemUIController == null))
 		{
 			StaticActor info = characterListItemUIController.ShowInfo.m_info;
@@ -120,9 +120,9 @@ public class EquipSeparatorHeroListUI : UIControllerBase
 		}
 	}
 
-	private void OnFillActorItem(UIControllerBase _1)
+	private void OnFillActorItem(UIControllerBase p1)
 	{
-		CharacterListItemUIController characterListItemUIController = _1 as CharacterListItemUIController;
+		CharacterListItemUIController characterListItemUIController = p1 as CharacterListItemUIController;
 		if (characterListItemUIController == null)
 		{
 			return;
@@ -133,42 +133,42 @@ public class EquipSeparatorHeroListUI : UIControllerBase
 			StaticActor staticActor = m_actorList.get_Item(num);
 			CharacterShowInfo showInfo = GetShowInfo(staticActor);
 			characterListItemUIController.Initialize(showInfo, num, CharacterListItemUIController.CharacterListItemType.EquipSeparator);
-			characterListItemUIController.SetIsChuanGongActor(staticActor._0024oLD() == StaticActorSourceFromType.ESKongFu);
+			characterListItemUIController.SetIsChuanGongActor(staticActor._0024qMD() == StaticActorSourceFromType.ESKongFu);
 			characterListItemUIController.SetIsSpecialActor(EquipSeparatorWrapper.IsSpecialChar(staticActor));
-			characterListItemUIController.SetSelect(staticActor._0024MIC() == m_selectedCharId);
-			characterListItemUIController.SetIsInPvpTeam(m_equipData.IsShowTeamFlag(staticActor._0024MIC()));
-			characterListItemUIController.SetForbid(m_equipData.IsForbid(staticActor._0024MIC()));
+			characterListItemUIController.SetSelect(staticActor._0024IJC() == m_selectedCharId);
+			characterListItemUIController.SetIsInPvpTeam(m_equipData.IsShowTeamFlag(staticActor._0024IJC()));
+			characterListItemUIController.SetForbid(m_equipData.IsForbid(staticActor._0024IJC()));
 			if (m_equipData.PvpTeamData != null)
 			{
-				characterListItemUIController.SetIsInSparePvpTeam(m_equipData.PvpTeamData.m_spareTeamList.Contains(staticActor._0024MIC()));
+				characterListItemUIController.SetIsInSparePvpTeam(m_equipData.PvpTeamData.m_spareTeamList.Contains(staticActor._0024IJC()));
 				EquipSeparatorType equipSeparatorType = Singleton<EquipSeparatorDataManager>.Instance.GetEquipSeparatorType();
-				characterListItemUIController.SetIsLackEquipInPvpTeam(GameStaticVar.gamePlayer._0024qVd(equipSeparatorType, staticActor._0024MIC(), out var _, out var _, out var _));
+				characterListItemUIController.SetIsLackEquipInPvpTeam(GameStaticVar.gamePlayer._0024sWd(equipSeparatorType, staticActor._0024IJC(), out var _, out var _, out var _));
 			}
 			else
 			{
-				characterListItemUIController.SetIsInSparePvpTeam(_1: false);
+				characterListItemUIController.SetIsInSparePvpTeam(p1: false);
 			}
 		}
 	}
 
-	private CharacterShowInfo GetShowInfo(StaticActor _1)
+	private CharacterShowInfo GetShowInfo(StaticActor p1)
 	{
-		if (!m_showInfoDic.TryGetValue(_1._0024MIC(), out var value))
+		if (!m_showInfoDic.TryGetValue(p1._0024IJC(), out var value))
 		{
-			value = new CharacterShowInfo(_1, _1: true);
-			m_showInfoDic.Add(_1._0024MIC(), value);
+			value = new CharacterShowInfo(p1, p2: true);
+			m_showInfoDic.Add(p1._0024IJC(), value);
 		}
 		return value;
 	}
 
-	private void FillActorList(IEnumerable<IStaticActor> _1)
+	private void FillActorList(IEnumerable<IStaticActor> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		m_actorList.Clear();
-		foreach (IStaticActor item2 in _1)
+		foreach (IStaticActor item2 in p1)
 		{
 			if (item2 is StaticActor item)
 			{

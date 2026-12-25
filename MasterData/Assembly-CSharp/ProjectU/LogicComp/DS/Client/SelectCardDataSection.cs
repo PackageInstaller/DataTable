@@ -8,21 +8,21 @@ namespace ProjectU.LogicComp.DS.Client;
 
 public class SelectCardDataSection : SelectCardDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		SelectCardDataSectionNtf selectCardDataSectionNtf = _1 as SelectCardDataSectionNtf;
+		SelectCardDataSectionNtf selectCardDataSectionNtf = p1 as SelectCardDataSectionNtf;
 		selectCardDataSectionNtf.DailySelectedPoolIds.ForEach((int item) =>
 		{
 			m_dailySelectedPoolIds.Add(item);
 		});
 		selectCardDataSectionNtf.CardPools.ForEach((ProCardPoolInfo proCardPoolInfo) =>
 		{
-			m_cardPoolInfos.set_Item(proCardPoolInfo.PoolId, PBTransformer._0024QDB(proCardPoolInfo));
+			m_cardPoolInfos.set_Item(proCardPoolInfo.PoolId, PBTransformer._0024yeB(proCardPoolInfo));
 		});
 		selectCardDataSectionNtf.GuaranteedTimesInfo.ForEach((ProCardGuaranteeTimesInfo proCardGuaranteeTimesInfo) =>
 		{
-			m_guaranteeId2Times.set_Item(proCardGuaranteeTimesInfo.GuaranteeTimesId, PBTransformer._0024rDB(proCardGuaranteeTimesInfo));
+			m_guaranteeId2Times.set_Item(proCardGuaranteeTimesInfo.GuaranteeTimesId, PBTransformer._0024YeB(proCardGuaranteeTimesInfo));
 		});
 		selectCardDataSectionNtf.ExchangeTimes.ForEach((ProDictionary proDictionary) =>
 		{
@@ -30,7 +30,7 @@ public class SelectCardDataSection : SelectCardDataSectionBase, IClientDataSecti
 		});
 		foreach (KeyValuePair<int, ProCondCardPoolUnlockInfo> item in selectCardDataSectionNtf.PoolId2CondCardPoolUnlockInfo)
 		{
-			m_poolId2CondCardPoolUnlockInfo.Add(item.Key, PBTransformer._0024tDB(item.Value));
+			m_poolId2CondCardPoolUnlockInfo.Add(item.Key, PBTransformer._0024AEB(item.Value));
 		}
 		foreach (KeyValuePair<int, int> backFlowGiftId2UsedFreeTime in selectCardDataSectionNtf.BackFlowGiftId2UsedFreeTimes)
 		{

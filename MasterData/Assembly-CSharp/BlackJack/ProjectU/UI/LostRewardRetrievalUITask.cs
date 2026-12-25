@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class LostRewardRetrievalUITask(string _1) : UITask(typeof(LostRewardRetrievalUITask).Name)
+public class LostRewardRetrievalUITask(string p1) : UITask(typeof(LostRewardRetrievalUITask).Name)
 {
 	private LostRewardRetrievalUIController m_mainCtrl;
 
@@ -39,41 +39,41 @@ public class LostRewardRetrievalUITask(string _1) : UITask(typeof(LostRewardRetr
 
 	public event Action EventOnClose;
 
-	public static void StartUITask(UIIntent _1, Action _1 = null)
+	public static void StartUITask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(LostRewardRetrievalUITask).Name);
-		if (UIManager.Instance.StartUITask(uIIntentReturnable, true) is LostRewardRetrievalUITask lostRewardRetrievalUITask)
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(LostRewardRetrievalUITask).Name);
+		if (UIManager.Instance.StartUITask(p3, p2: true) is LostRewardRetrievalUITask lostRewardRetrievalUITask)
 		{
-			lostRewardRetrievalUITask.EventOnClose += _1;
+			lostRewardRetrievalUITask.EventOnClose += p2;
 		}
 		else
 		{
-			_1?.Invoke();
+			p2?.Invoke();
 		}
 	}
 
 	public static bool HaveRedPoint()
 	{
-		int ;
-		return GameStaticVar.gamePlayer._0024ZjD(_1: false, out );
+		int p;
+		return GameStaticVar.gamePlayer._0024BKD(p1: false, out p);
 	}
 
-	public static bool CanRetrieval(out int _1)
+	public static bool CanRetrieval(out int p1)
 	{
-		PlayerLostRewardRetrievalInfo playerLostRewardRetrievalInfo = GameStaticVar.gamePlayer._0024aJD();
+		PlayerLostRewardRetrievalInfo playerLostRewardRetrievalInfo = GameStaticVar.gamePlayer._0024cKD();
 		if (playerLostRewardRetrievalInfo == null || playerLostRewardRetrievalInfo.TriggerTime == DateTime.MinValue || (playerLostRewardRetrievalInfo.CommonRetrieval && playerLostRewardRetrievalInfo.PaidRetrieval))
 		{
-			_1 = 10563;
+			p1 = 10563;
 			return false;
 		}
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		int value = ConfigDataLoader.Instance.GetConfigDataConfigableConst(558).Value;
 		if (playerLostRewardRetrievalInfo.TriggerTime.AddHours(value) < currServerTime)
 		{
-			_1 = 10563;
+			p1 = 10563;
 			return false;
 		}
-		_1 = 0;
+		p1 = 0;
 		return true;
 	}
 
@@ -94,26 +94,26 @@ public class LostRewardRetrievalUITask(string _1) : UITask(typeof(LostRewardRetr
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnStart(_1, _1);
+		InitFromIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
-		return base.OnResume(_1, _1);
+		InitFromIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	private void InitFromIntent(UIIntent _1)
+	private void InitFromIntent(UIIntent p1)
 	{
-		_ = _1 is UIIntentReturnable;
+		_ = p1 is UIIntentReturnable;
 	}
 
 	private void OnNeedClose()
@@ -121,9 +121,9 @@ public class LostRewardRetrievalUITask(string _1) : UITask(typeof(LostRewardRetr
 		OnClickClose(null);
 	}
 
-	private void OnClickClose(UIControllerBase _1)
+	private void OnClickClose(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			ReturnPrevUITask();
@@ -134,29 +134,29 @@ public class LostRewardRetrievalUITask(string _1) : UITask(typeof(LostRewardRetr
 		});
 	}
 
-	private void OnClickFreeRetrieval(UIControllerBase _1)
+	private void OnClickFreeRetrieval(UIControllerBase p1)
 	{
-		LostRewardRetrieval(_1: false);
+		LostRewardRetrieval(p1: false);
 	}
 
-	private void OnClickPayRetrieval(UIControllerBase _1)
+	private void OnClickPayRetrieval(UIControllerBase p1)
 	{
-		LostRewardRetrieval(_1: true);
+		LostRewardRetrieval(p1: true);
 	}
 
-	private void LostRewardRetrieval(bool _1)
+	private void LostRewardRetrieval(bool p1)
 	{
-		PlayerLostRewardRetrievalInfo playerLostRewardRetrievalInfo = GameStaticVar.gamePlayer._0024aJD();
-		if (playerLostRewardRetrievalInfo == null || (_1 && playerLostRewardRetrievalInfo.PaidRetrieval) || (!_1 && playerLostRewardRetrievalInfo.CommonRetrieval))
+		PlayerLostRewardRetrievalInfo playerLostRewardRetrievalInfo = GameStaticVar.gamePlayer._0024cKD();
+		if (playerLostRewardRetrievalInfo == null || (p1 && playerLostRewardRetrievalInfo.PaidRetrieval) || (!p1 && playerLostRewardRetrievalInfo.CommonRetrieval))
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024ZjD(_1, out var _2))
+		if (!GameStaticVar.gamePlayer._0024BKD(p1, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		LostRewardRetrievalNetTask lostRewardRetrievalNetTask = new LostRewardRetrievalNetTask(_1);
+		LostRewardRetrievalNetTask lostRewardRetrievalNetTask = new LostRewardRetrievalNetTask(p1);
 		lostRewardRetrievalNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is LostRewardRetrievalNetTask { IsNetworkError: false } lostRewardRetrievalNetTask2)

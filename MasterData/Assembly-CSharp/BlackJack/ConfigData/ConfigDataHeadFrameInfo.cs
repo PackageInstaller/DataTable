@@ -166,7 +166,7 @@ public sealed class ConfigDataHeadFrameInfo : IMessage<ConfigDataHeadFrameInfo>,
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -181,7 +181,7 @@ public sealed class ConfigDataHeadFrameInfo : IMessage<ConfigDataHeadFrameInfo>,
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string SourceStrKey
@@ -196,7 +196,7 @@ public sealed class ConfigDataHeadFrameInfo : IMessage<ConfigDataHeadFrameInfo>,
 		}
 	}
 
-	public string Source => ConfigDataUtils._0024MGb(SourceStrKey);
+	public string Source => ConfigDataUtils._0024Shb(SourceStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHeadFrameInfo()
@@ -204,20 +204,20 @@ public sealed class ConfigDataHeadFrameInfo : IMessage<ConfigDataHeadFrameInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHeadFrameInfo(ConfigDataHeadFrameInfo _1)
+	public ConfigDataHeadFrameInfo(ConfigDataHeadFrameInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SortID_ = _1.SortID_;
-		ResourcePath_ = _1.ResourcePath_;
-		Rank_ = _1.Rank_;
-		IsHide_ = _1.IsHide_;
-		PeakArenaSeasonId_ = _1.PeakArenaSeasonId_;
-		GroupId_ = _1.GroupId_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		SourceStrKey_ = _1.SourceStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SortID_ = p1.SortID_;
+		ResourcePath_ = p1.ResourcePath_;
+		Rank_ = p1.Rank_;
+		IsHide_ = p1.IsHide_;
+		PeakArenaSeasonId_ = p1.PeakArenaSeasonId_;
+		GroupId_ = p1.GroupId_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		SourceStrKey_ = p1.SourceStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -227,63 +227,63 @@ public sealed class ConfigDataHeadFrameInfo : IMessage<ConfigDataHeadFrameInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHeadFrameInfo);
+		return Equals(p1 as ConfigDataHeadFrameInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHeadFrameInfo _1)
+	public bool Equals(ConfigDataHeadFrameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SortID != _1.SortID)
+		if (SortID != p1.SortID)
 		{
 			return false;
 		}
-		if (ResourcePath != _1.ResourcePath)
+		if (ResourcePath != p1.ResourcePath)
 		{
 			return false;
 		}
-		if (Rank != _1.Rank)
+		if (Rank != p1.Rank)
 		{
 			return false;
 		}
-		if (IsHide != _1.IsHide)
+		if (IsHide != p1.IsHide)
 		{
 			return false;
 		}
-		if (PeakArenaSeasonId != _1.PeakArenaSeasonId)
+		if (PeakArenaSeasonId != p1.PeakArenaSeasonId)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (SourceStrKey != _1.SourceStrKey)
+		if (SourceStrKey != p1.SourceStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -344,61 +344,61 @@ public sealed class ConfigDataHeadFrameInfo : IMessage<ConfigDataHeadFrameInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SortID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SortID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SortID);
 		}
 		if (ResourcePath.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(ResourcePath);
+			p1.WriteRawTag(34);
+			p1.WriteString(ResourcePath);
 		}
 		if (Rank != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Rank);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Rank);
 		}
 		if (IsHide)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsHide);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsHide);
 		}
 		if (PeakArenaSeasonId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(PeakArenaSeasonId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(PeakArenaSeasonId);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(GroupId);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(DescStrKey);
 		}
 		if (SourceStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(SourceStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(SourceStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -454,94 +454,94 @@ public sealed class ConfigDataHeadFrameInfo : IMessage<ConfigDataHeadFrameInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHeadFrameInfo _1)
+	public void MergeFrom(ConfigDataHeadFrameInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.SortID != 0)
+			if (p1.SortID != 0)
 			{
-				SortID = _1.SortID;
+				SortID = p1.SortID;
 			}
-			if (_1.ResourcePath.Length != 0)
+			if (p1.ResourcePath.Length != 0)
 			{
-				ResourcePath = _1.ResourcePath;
+				ResourcePath = p1.ResourcePath;
 			}
-			if (_1.Rank != 0)
+			if (p1.Rank != 0)
 			{
-				Rank = _1.Rank;
+				Rank = p1.Rank;
 			}
-			if (_1.IsHide)
+			if (p1.IsHide)
 			{
-				IsHide = _1.IsHide;
+				IsHide = p1.IsHide;
 			}
-			if (_1.PeakArenaSeasonId != 0)
+			if (p1.PeakArenaSeasonId != 0)
 			{
-				PeakArenaSeasonId = _1.PeakArenaSeasonId;
+				PeakArenaSeasonId = p1.PeakArenaSeasonId;
 			}
-			if (_1.GroupId != 0)
+			if (p1.GroupId != 0)
 			{
-				GroupId = _1.GroupId;
+				GroupId = p1.GroupId;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			if (_1.SourceStrKey.Length != 0)
+			if (p1.SourceStrKey.Length != 0)
 			{
-				SourceStrKey = _1.SourceStrKey;
+				SourceStrKey = p1.SourceStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SortID = _1.ReadInt32();
+				SortID = p1.ReadInt32();
 				break;
 			case 34u:
-				ResourcePath = string.Intern(_1.ReadString());
+				ResourcePath = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				Rank = _1.ReadInt32();
+				Rank = p1.ReadInt32();
 				break;
 			case 48u:
-				IsHide = _1.ReadBool();
+				IsHide = p1.ReadBool();
 				break;
 			case 56u:
-				PeakArenaSeasonId = _1.ReadInt32();
+				PeakArenaSeasonId = p1.ReadInt32();
 				break;
 			case 64u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				SourceStrKey = string.Intern(_1.ReadString());
+				SourceStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

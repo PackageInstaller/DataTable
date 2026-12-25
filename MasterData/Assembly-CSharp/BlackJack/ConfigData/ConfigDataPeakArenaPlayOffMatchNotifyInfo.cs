@@ -98,7 +98,7 @@ public sealed class ConfigDataPeakArenaPlayOffMatchNotifyInfo : IMessage<ConfigD
 		}
 	}
 
-	public string MarqueeTitle => ConfigDataUtils._0024MGb(MarqueeTitleStrKey);
+	public string MarqueeTitle => ConfigDataUtils._0024Shb(MarqueeTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string MarqueeContentStrKey
@@ -113,7 +113,7 @@ public sealed class ConfigDataPeakArenaPlayOffMatchNotifyInfo : IMessage<ConfigD
 		}
 	}
 
-	public string MarqueeContent => ConfigDataUtils._0024MGb(MarqueeContentStrKey);
+	public string MarqueeContent => ConfigDataUtils._0024Shb(MarqueeContentStrKey);
 
 	[DebuggerNonUserCode]
 	public string ContestantNotifyStrKey
@@ -128,7 +128,7 @@ public sealed class ConfigDataPeakArenaPlayOffMatchNotifyInfo : IMessage<ConfigD
 		}
 	}
 
-	public string ContestantNotify => ConfigDataUtils._0024MGb(ContestantNotifyStrKey);
+	public string ContestantNotify => ConfigDataUtils._0024Shb(ContestantNotifyStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPeakArenaPlayOffMatchNotifyInfo()
@@ -136,16 +136,16 @@ public sealed class ConfigDataPeakArenaPlayOffMatchNotifyInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPeakArenaPlayOffMatchNotifyInfo(ConfigDataPeakArenaPlayOffMatchNotifyInfo _1)
+	public ConfigDataPeakArenaPlayOffMatchNotifyInfo(ConfigDataPeakArenaPlayOffMatchNotifyInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MarqueeSendBeforeTime_ = _1.MarqueeSendBeforeTime_;
-		ContestantSendBeforeTime_ = _1.ContestantSendBeforeTime_;
-		MarqueeTitleStrKey_ = _1.MarqueeTitleStrKey_;
-		MarqueeContentStrKey_ = _1.MarqueeContentStrKey_;
-		ContestantNotifyStrKey_ = _1.ContestantNotifyStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MarqueeSendBeforeTime_ = p1.MarqueeSendBeforeTime_;
+		ContestantSendBeforeTime_ = p1.ContestantSendBeforeTime_;
+		MarqueeTitleStrKey_ = p1.MarqueeTitleStrKey_;
+		MarqueeContentStrKey_ = p1.MarqueeContentStrKey_;
+		ContestantNotifyStrKey_ = p1.ContestantNotifyStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,47 +155,47 @@ public sealed class ConfigDataPeakArenaPlayOffMatchNotifyInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPeakArenaPlayOffMatchNotifyInfo);
+		return Equals(p1 as ConfigDataPeakArenaPlayOffMatchNotifyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPeakArenaPlayOffMatchNotifyInfo _1)
+	public bool Equals(ConfigDataPeakArenaPlayOffMatchNotifyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MarqueeSendBeforeTime != _1.MarqueeSendBeforeTime)
+		if (MarqueeSendBeforeTime != p1.MarqueeSendBeforeTime)
 		{
 			return false;
 		}
-		if (ContestantSendBeforeTime != _1.ContestantSendBeforeTime)
+		if (ContestantSendBeforeTime != p1.ContestantSendBeforeTime)
 		{
 			return false;
 		}
-		if (MarqueeTitleStrKey != _1.MarqueeTitleStrKey)
+		if (MarqueeTitleStrKey != p1.MarqueeTitleStrKey)
 		{
 			return false;
 		}
-		if (MarqueeContentStrKey != _1.MarqueeContentStrKey)
+		if (MarqueeContentStrKey != p1.MarqueeContentStrKey)
 		{
 			return false;
 		}
-		if (ContestantNotifyStrKey != _1.ContestantNotifyStrKey)
+		if (ContestantNotifyStrKey != p1.ContestantNotifyStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -240,41 +240,41 @@ public sealed class ConfigDataPeakArenaPlayOffMatchNotifyInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MarqueeSendBeforeTime != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MarqueeSendBeforeTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MarqueeSendBeforeTime);
 		}
 		if (ContestantSendBeforeTime != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ContestantSendBeforeTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ContestantSendBeforeTime);
 		}
 		if (MarqueeTitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(MarqueeTitleStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(MarqueeTitleStrKey);
 		}
 		if (MarqueeContentStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(MarqueeContentStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(MarqueeContentStrKey);
 		}
 		if (ContestantNotifyStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(ContestantNotifyStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(ContestantNotifyStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -314,66 +314,66 @@ public sealed class ConfigDataPeakArenaPlayOffMatchNotifyInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPeakArenaPlayOffMatchNotifyInfo _1)
+	public void MergeFrom(ConfigDataPeakArenaPlayOffMatchNotifyInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.MarqueeSendBeforeTime != 0)
+			if (p1.MarqueeSendBeforeTime != 0)
 			{
-				MarqueeSendBeforeTime = _1.MarqueeSendBeforeTime;
+				MarqueeSendBeforeTime = p1.MarqueeSendBeforeTime;
 			}
-			if (_1.ContestantSendBeforeTime != 0)
+			if (p1.ContestantSendBeforeTime != 0)
 			{
-				ContestantSendBeforeTime = _1.ContestantSendBeforeTime;
+				ContestantSendBeforeTime = p1.ContestantSendBeforeTime;
 			}
-			if (_1.MarqueeTitleStrKey.Length != 0)
+			if (p1.MarqueeTitleStrKey.Length != 0)
 			{
-				MarqueeTitleStrKey = _1.MarqueeTitleStrKey;
+				MarqueeTitleStrKey = p1.MarqueeTitleStrKey;
 			}
-			if (_1.MarqueeContentStrKey.Length != 0)
+			if (p1.MarqueeContentStrKey.Length != 0)
 			{
-				MarqueeContentStrKey = _1.MarqueeContentStrKey;
+				MarqueeContentStrKey = p1.MarqueeContentStrKey;
 			}
-			if (_1.ContestantNotifyStrKey.Length != 0)
+			if (p1.ContestantNotifyStrKey.Length != 0)
 			{
-				ContestantNotifyStrKey = _1.ContestantNotifyStrKey;
+				ContestantNotifyStrKey = p1.ContestantNotifyStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				MarqueeSendBeforeTime = _1.ReadInt32();
+				MarqueeSendBeforeTime = p1.ReadInt32();
 				break;
 			case 32u:
-				ContestantSendBeforeTime = _1.ReadInt32();
+				ContestantSendBeforeTime = p1.ReadInt32();
 				break;
 			case 42u:
-				MarqueeTitleStrKey = string.Intern(_1.ReadString());
+				MarqueeTitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				MarqueeContentStrKey = string.Intern(_1.ReadString());
+				MarqueeContentStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				ContestantNotifyStrKey = string.Intern(_1.ReadString());
+				ContestantNotifyStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

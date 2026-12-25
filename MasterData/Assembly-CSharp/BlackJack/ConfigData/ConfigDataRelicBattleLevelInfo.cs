@@ -217,21 +217,21 @@ public sealed class ConfigDataRelicBattleLevelInfo : IMessage<ConfigDataRelicBat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRelicBattleLevelInfo(ConfigDataRelicBattleLevelInfo _1)
+	public ConfigDataRelicBattleLevelInfo(ConfigDataRelicBattleLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LevelType_ = _1.LevelType_;
-		PreLevelId_ = _1.PreLevelId_;
-		Difficulty_ = _1.Difficulty_;
-		FirstPassEnergy_ = _1.FirstPassEnergy_;
-		PlayerExp_ = _1.PlayerExp_;
-		CharacterExp_ = _1.CharacterExp_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		RelicPos_ = _1.RelicPos_;
-		FirstPassDropId_ = _1.FirstPassDropId_;
-		ShowCharId_ = _1.ShowCharId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LevelType_ = p1.LevelType_;
+		PreLevelId_ = p1.PreLevelId_;
+		Difficulty_ = p1.Difficulty_;
+		FirstPassEnergy_ = p1.FirstPassEnergy_;
+		PlayerExp_ = p1.PlayerExp_;
+		CharacterExp_ = p1.CharacterExp_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		RelicPos_ = p1.RelicPos_;
+		FirstPassDropId_ = p1.FirstPassDropId_;
+		ShowCharId_ = p1.ShowCharId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -241,67 +241,67 @@ public sealed class ConfigDataRelicBattleLevelInfo : IMessage<ConfigDataRelicBat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRelicBattleLevelInfo);
+		return Equals(p1 as ConfigDataRelicBattleLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRelicBattleLevelInfo _1)
+	public bool Equals(ConfigDataRelicBattleLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (LevelType != _1.LevelType)
+		if (LevelType != p1.LevelType)
 		{
 			return false;
 		}
-		if (PreLevelId != _1.PreLevelId)
+		if (PreLevelId != p1.PreLevelId)
 		{
 			return false;
 		}
-		if (Difficulty != _1.Difficulty)
+		if (Difficulty != p1.Difficulty)
 		{
 			return false;
 		}
-		if (FirstPassEnergy != _1.FirstPassEnergy)
+		if (FirstPassEnergy != p1.FirstPassEnergy)
 		{
 			return false;
 		}
-		if (PlayerExp != _1.PlayerExp)
+		if (PlayerExp != p1.PlayerExp)
 		{
 			return false;
 		}
-		if (CharacterExp != _1.CharacterExp)
+		if (CharacterExp != p1.CharacterExp)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (RelicPos != _1.RelicPos)
+		if (RelicPos != p1.RelicPos)
 		{
 			return false;
 		}
-		if (FirstPassDropId != _1.FirstPassDropId)
+		if (FirstPassDropId != p1.FirstPassDropId)
 		{
 			return false;
 		}
-		if (ShowCharId != _1.ShowCharId)
+		if (ShowCharId != p1.ShowCharId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -366,66 +366,66 @@ public sealed class ConfigDataRelicBattleLevelInfo : IMessage<ConfigDataRelicBat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (LevelType != RelicBattleLevelType.RelicBattleLevelType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)LevelType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)LevelType);
 		}
 		if (PreLevelId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(PreLevelId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(PreLevelId);
 		}
 		if (Difficulty != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Difficulty);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Difficulty);
 		}
 		if (FirstPassEnergy != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(FirstPassEnergy);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(FirstPassEnergy);
 		}
 		if (PlayerExp != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(PlayerExp);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(PlayerExp);
 		}
 		if (CharacterExp != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CharacterExp);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CharacterExp);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (RelicPos != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(RelicPos);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(RelicPos);
 		}
 		if (FirstPassDropId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(FirstPassDropId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(FirstPassDropId);
 		}
 		if (ShowCharId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(ShowCharId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(ShowCharId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -485,101 +485,101 @@ public sealed class ConfigDataRelicBattleLevelInfo : IMessage<ConfigDataRelicBat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRelicBattleLevelInfo _1)
+	public void MergeFrom(ConfigDataRelicBattleLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.LevelType != RelicBattleLevelType.RelicBattleLevelType_Unknow)
+			if (p1.LevelType != RelicBattleLevelType.RelicBattleLevelType_Unknow)
 			{
-				LevelType = _1.LevelType;
+				LevelType = p1.LevelType;
 			}
-			if (_1.PreLevelId != 0)
+			if (p1.PreLevelId != 0)
 			{
-				PreLevelId = _1.PreLevelId;
+				PreLevelId = p1.PreLevelId;
 			}
-			if (_1.Difficulty != 0)
+			if (p1.Difficulty != 0)
 			{
-				Difficulty = _1.Difficulty;
+				Difficulty = p1.Difficulty;
 			}
-			if (_1.FirstPassEnergy != 0)
+			if (p1.FirstPassEnergy != 0)
 			{
-				FirstPassEnergy = _1.FirstPassEnergy;
+				FirstPassEnergy = p1.FirstPassEnergy;
 			}
-			if (_1.PlayerExp != 0)
+			if (p1.PlayerExp != 0)
 			{
-				PlayerExp = _1.PlayerExp;
+				PlayerExp = p1.PlayerExp;
 			}
-			if (_1.CharacterExp != 0)
+			if (p1.CharacterExp != 0)
 			{
-				CharacterExp = _1.CharacterExp;
+				CharacterExp = p1.CharacterExp;
 			}
-			if (_1.BattleSceneId != 0)
+			if (p1.BattleSceneId != 0)
 			{
-				BattleSceneId = _1.BattleSceneId;
+				BattleSceneId = p1.BattleSceneId;
 			}
-			if (_1.RelicPos != 0)
+			if (p1.RelicPos != 0)
 			{
-				RelicPos = _1.RelicPos;
+				RelicPos = p1.RelicPos;
 			}
-			if (_1.FirstPassDropId != 0)
+			if (p1.FirstPassDropId != 0)
 			{
-				FirstPassDropId = _1.FirstPassDropId;
+				FirstPassDropId = p1.FirstPassDropId;
 			}
-			if (_1.ShowCharId != 0)
+			if (p1.ShowCharId != 0)
 			{
-				ShowCharId = _1.ShowCharId;
+				ShowCharId = p1.ShowCharId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				LevelType_ = (RelicBattleLevelType)_1.ReadEnum();
+				LevelType_ = (RelicBattleLevelType)p1.ReadEnum();
 				break;
 			case 32u:
-				PreLevelId = _1.ReadInt32();
+				PreLevelId = p1.ReadInt32();
 				break;
 			case 40u:
-				Difficulty = _1.ReadInt32();
+				Difficulty = p1.ReadInt32();
 				break;
 			case 48u:
-				FirstPassEnergy = _1.ReadInt32();
+				FirstPassEnergy = p1.ReadInt32();
 				break;
 			case 56u:
-				PlayerExp = _1.ReadInt32();
+				PlayerExp = p1.ReadInt32();
 				break;
 			case 64u:
-				CharacterExp = _1.ReadInt32();
+				CharacterExp = p1.ReadInt32();
 				break;
 			case 72u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 80u:
-				RelicPos = _1.ReadInt32();
+				RelicPos = p1.ReadInt32();
 				break;
 			case 88u:
-				FirstPassDropId = _1.ReadInt32();
+				FirstPassDropId = p1.ReadInt32();
 				break;
 			case 96u:
-				ShowCharId = _1.ReadInt32();
+				ShowCharId = p1.ReadInt32();
 				break;
 			}
 		}

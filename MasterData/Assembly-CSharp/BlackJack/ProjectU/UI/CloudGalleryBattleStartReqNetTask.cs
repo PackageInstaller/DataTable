@@ -6,9 +6,9 @@ public class CloudGalleryBattleStartReqNetTask : NetWorkTaskBase<CloudGalleryBat
 {
 	public int m_levelId;
 
-	public CloudGalleryBattleStartReqNetTask(int _1)
+	public CloudGalleryBattleStartReqNetTask(int p1)
 	{
-		m_levelId = _1;
+		m_levelId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -29,9 +29,9 @@ public class CloudGalleryBattleStartReqNetTask : NetWorkTaskBase<CloudGalleryBat
 		return GameStaticVar.playerContext.SendCloudGalleryBattleStartReq(m_levelId);
 	}
 
-	protected void OnNetWorkAck(int _1, int _1)
+	protected void OnNetWorkAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

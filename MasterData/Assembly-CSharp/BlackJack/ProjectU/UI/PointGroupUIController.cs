@@ -12,22 +12,22 @@ public class PointGroupUIController : UIControllerBase
 	[AutoBind("./PointItem", AutoBindAttribute.InitState.Inactive, false)]
 	protected GameObject m_pointItem;
 
-	public void Initialize(int _1, int _1)
+	public void Initialize(int p1, int p2)
 	{
-		if (m_points.Count != _1)
+		if (m_points.Count != p1)
 		{
-			while (_1-- > 0)
+			while (p1-- > 0)
 			{
 				GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_pointItem, transform);
 				if (gameObject != null)
 				{
-					gameObject.SetActiveSafely(_1: true);
+					gameObject.SetActiveSafely(p2: true);
 					CommonUIStateController component = gameObject.GetComponent<CommonUIStateController>();
 					m_points.Add(component);
 				}
 			}
 		}
-		UpdatePointGroup(m_points.Count, _1);
+		UpdatePointGroup(m_points.Count, p2);
 	}
 
 	public override void Clear()
@@ -36,14 +36,14 @@ public class PointGroupUIController : UIControllerBase
 		m_points.Clear();
 	}
 
-	public void UpdatePointGroup(int _1, int _1)
+	public void UpdatePointGroup(int p1, int p2)
 	{
-		for (int i = 0; i < _1; i++)
+		for (int i = 0; i < p1; i++)
 		{
 			if (m_points.Count > i)
 			{
-				string text = ((i == _1) ? "Normal" : "Grey");
-				m_points.get_Item(i).SetToUIStateExtra(text);
+				string p3 = ((i == p2) ? "Normal" : "Grey");
+				m_points.get_Item(i).SetToUIStateExtra(p3);
 			}
 		}
 	}

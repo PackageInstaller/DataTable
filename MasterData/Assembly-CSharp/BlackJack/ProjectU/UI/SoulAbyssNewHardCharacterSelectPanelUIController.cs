@@ -79,66 +79,66 @@ public class SoulAbyssNewHardCharacterSelectPanelUIController : UIControllerBase
 		m_easyObjectPool.GetPoolInfoByName(ItemPoolName).prefab = m_heroIconItemObj;
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
-		m_heroIconItemObj.SetActiveSafely(_1: false);
+		m_heroIconItemObj.SetActiveSafely(p2: false);
 		m_assistDetailCtrl = GameObjectUtility.AddControllerToGameObject<BattleAssistDetailInfoUIController>(m_assistDetailRoot);
 		m_assistDetailRoot.AddComponent<PopWindowPositionAdjustComponent>().Init(new Vector2(0.5f, 1.1f), gameObject);
 		CrosswordPointDescComponent crosswordPointDescComponent = GameObjectUtility.AddControllerToGameObject<CrosswordPointDescComponent>(m_assistDetailRoot);
-		crosswordPointDescComponent.SetGameObject(m_assistDetailRoot, _1: true, null, m_assistDetailRoot);
+		crosswordPointDescComponent.SetGameObject(m_assistDetailRoot, p2: true, null, m_assistDetailRoot);
 		crosswordPointDescComponent.EventOnClose += () =>
 		{
-			ShowOrHideAssistDetailPanel(_1: false, 0);
+			ShowOrHideAssistDetailPanel(p1: false, 0);
 		};
-		ShowOrHideAssistDetailPanel(_1: false, 0, null, _1: true);
+		ShowOrHideAssistDetailPanel(p1: false, 0, null, p4: true);
 		GameObjectUtility.AddControllerToGameObject<SoulAbyssNewHardCharacterSelectPanelAssistItemUIController>(m_assistItemObj);
 		m_assistItemPool.Setup(m_assistItemObj, m_assistRoot);
-		m_assistItemObj.SetActiveSafely(_1: false);
+		m_assistItemObj.SetActiveSafely(p2: false);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!(ItemPoolName != _1))
+		if (!(ItemPoolName != p1))
 		{
-			SoulAbyssNewHardCharacterSelectPanelHeroItemUIController component = _1.GetComponent<SoulAbyssNewHardCharacterSelectPanelHeroItemUIController>();
+			SoulAbyssNewHardCharacterSelectPanelHeroItemUIController component = p2.GetComponent<SoulAbyssNewHardCharacterSelectPanelHeroItemUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnRewardItemFill);
 			component.EventOnButtonClick += OnHeroItemClick;
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(AbyssChallengeRoundInfo _1, int _1, List<int> _1, List<int> _1, List<int> _1, bool _1)
+	public void UpdatePanel(AbyssChallengeRoundInfo p1, int p2, List<int> p3, List<int> p4, List<int> p5, bool p6)
 	{
-		m_roundInfo = _1;
-		m_charIdList = _1;
-		UpdateFormationList(_1);
-		if (_1)
+		m_roundInfo = p1;
+		m_charIdList = p3;
+		UpdateFormationList(p2);
+		if (p6)
 		{
 			UpdateCharacterList();
 		}
 		RefreshCharacterList();
 		m_assistItemPool.Deactive();
-		for (int i = 0; i < _1.Count + _1.Count; i++)
+		for (int i = 0; i < p4.Count + p5.Count; i++)
 		{
-			int num = ((i < _1.Count) ? _1.get_Item(i) : _1.get_Item(i - _1.Count));
-			bool _2 = false;
-			SoulAbyssNewHardCharacterSelectPanelAssistItemUIController soulAbyssNewHardCharacterSelectPanelAssistItemUIController = m_assistItemPool.Allocate(out _2);
-			if (_2)
+			int p7 = ((i < p4.Count) ? p4.get_Item(i) : p5.get_Item(i - p4.Count));
+			bool p8 = false;
+			SoulAbyssNewHardCharacterSelectPanelAssistItemUIController soulAbyssNewHardCharacterSelectPanelAssistItemUIController = m_assistItemPool.Allocate(out p8);
+			if (p8)
 			{
 				soulAbyssNewHardCharacterSelectPanelAssistItemUIController.Init(OnAssistItemClick);
 			}
-			soulAbyssNewHardCharacterSelectPanelAssistItemUIController.UpdateItem(num, i < _1.Count);
+			soulAbyssNewHardCharacterSelectPanelAssistItemUIController.UpdateItem(p7, i < p4.Count);
 		}
 	}
 
-	public void ShowOrHideAssistDetailPanel(bool _1, int _1, GameObject _1 = null, bool _1 = false)
+	public void ShowOrHideAssistDetailPanel(bool p1, int p2, GameObject p3 = null, bool p4 = false)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_assistDetailRoot.GetComponent<PopWindowPositionAdjustComponent>().AdjustPosition(_1);
+			m_assistDetailRoot.GetComponent<PopWindowPositionAdjustComponent>().AdjustPosition(p3);
 			List<int> list = new List<int>();
 			foreach (int secondFormationCharId in m_roundInfo.SecondFormationCharIds)
 			{
@@ -147,13 +147,13 @@ public class SoulAbyssNewHardCharacterSelectPanelUIController : UIControllerBase
 					list.Add(secondFormationCharId);
 				}
 			}
-			m_assistDetailCtrl.UpdateInfo(_1, _1: false, list);
+			m_assistDetailCtrl.UpdateInfo(p2, p2: false, list);
 		}
-		m_assistDetailStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1, _1: true, delegate
+		m_assistDetailStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p4, p3: true, (bool flag) =>
 		{
-			if (!_1)
+			if (!p1)
 			{
-				m_assistDetailStateCtrl.gameObject.SetActiveSafely(_1: false);
+				m_assistDetailStateCtrl.gameObject.SetActiveSafely(p2: false);
 			}
 		});
 	}
@@ -176,14 +176,14 @@ public class SoulAbyssNewHardCharacterSelectPanelUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateFormationList(int _1)
+	private void UpdateFormationList(int p1)
 	{
-		m_formationListCtrl.RefreshFormationInfo(m_roundInfo, _1);
+		m_formationListCtrl.RefreshFormationInfo(m_roundInfo, p1);
 	}
 
-	private void OnRewardItemFill(UIControllerBase _1)
+	private void OnRewardItemFill(UIControllerBase p1)
 	{
-		SoulAbyssNewHardCharacterSelectPanelHeroItemUIController soulAbyssNewHardCharacterSelectPanelHeroItemUIController = _1 as SoulAbyssNewHardCharacterSelectPanelHeroItemUIController;
+		SoulAbyssNewHardCharacterSelectPanelHeroItemUIController soulAbyssNewHardCharacterSelectPanelHeroItemUIController = p1 as SoulAbyssNewHardCharacterSelectPanelHeroItemUIController;
 		if (!(soulAbyssNewHardCharacterSelectPanelHeroItemUIController == null))
 		{
 			int num = m_charIdList.get_Item(soulAbyssNewHardCharacterSelectPanelHeroItemUIController.GetIndex());
@@ -192,27 +192,27 @@ public class SoulAbyssNewHardCharacterSelectPanelUIController : UIControllerBase
 		}
 	}
 
-	private void OnHeroItemClick(int _1)
+	private void OnHeroItemClick(int p1)
 	{
 		if (EventOnHeroItemClick != null)
 		{
-			EventOnHeroItemClick(_1);
+			EventOnHeroItemClick(p1);
 		}
 	}
 
-	private void OnFormationHeroItemClick(int _1)
+	private void OnFormationHeroItemClick(int p1)
 	{
 		if (EventOnFormationHeroItemClick != null)
 		{
-			EventOnFormationHeroItemClick(_1);
+			EventOnFormationHeroItemClick(p1);
 		}
 	}
 
-	private void OnAssistItemClick(int _1, GameObject _1)
+	private void OnAssistItemClick(int p1, GameObject p2)
 	{
 		if (EventOnAssistItemClick != null)
 		{
-			EventOnAssistItemClick(_1, _1);
+			EventOnAssistItemClick(p1, p2);
 		}
 	}
 

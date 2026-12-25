@@ -17,4 +17,6 @@ public static class BattleRecordExtraInfoType
 	public const int GDTribulation = 7;
 
 	public const int SixXuanXu = 8;
+
+	public const int MajorBattleField = 9;
 }

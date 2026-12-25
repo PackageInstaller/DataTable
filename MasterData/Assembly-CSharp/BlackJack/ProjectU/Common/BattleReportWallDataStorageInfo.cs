@@ -10,12 +10,12 @@ public class BattleReportWallDataStorageInfo : CacheObject
 	public Dictionary<string, int> UserIdToLikeNum = new Dictionary<string, int>();
 
 	[CompilerGenerated]
-	private long _0024OaA;
+	private long _0024GAA;
 
 	public LevelDanmaku LevelDanmaku = new LevelDanmaku();
 
 	[CompilerGenerated]
-	private long _0024paA;
+	private long _0024hAA;
 
 	public ulong Id => BattleReportInfo.PeakArenaReport.ReportInfo.InstanceId;
 
@@ -24,12 +24,12 @@ public class BattleReportWallDataStorageInfo : CacheObject
 		[CompilerGenerated]
 		get
 		{
-			return _0024OaA;
+			return _0024GAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OaA = value;
+			_0024GAA = value;
 		}
 	}
 
@@ -38,17 +38,17 @@ public class BattleReportWallDataStorageInfo : CacheObject
 		[CompilerGenerated]
 		get
 		{
-			return _0024paA;
+			return _0024hAA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024paA = value;
+			_0024hAA = value;
 		}
 	}
 
-	public long _0024jfb(int _1, int _1, int _1)
+	public long _0024pFb(int p1, int p2, int p3)
 	{
-		return (LikeCount * _1 + WatchCount * _1) * _1;
+		return (LikeCount * p1 + WatchCount * p2) * p3;
 	}
 }

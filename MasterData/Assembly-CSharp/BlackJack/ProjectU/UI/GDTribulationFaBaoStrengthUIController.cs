@@ -63,9 +63,9 @@ public class GDTribulationFaBaoStrengthUIController : UIControllerBase
 		m_bgBtn.AddClickListener(OnBgBtnClick);
 	}
 
-	public void ShowUI(int _1, int _1, int _1, int _1, bool _1 = true)
+	public void ShowUI(int p1, int p2, int p3, int p4, bool p5 = true)
 	{
-		if (_1)
+		if (p5)
 		{
 			m_mainStateCtrl.SetToUIStateExtra("Show");
 		}
@@ -73,48 +73,48 @@ public class GDTribulationFaBaoStrengthUIController : UIControllerBase
 		{
 			m_upgradeStateCtrl.SetToUIStateExtra("UpGrade");
 		}
-		m_fabaoStrengthConf = ConfigDataLoader.Instance.GetConfigDataGDTribulationFabaoStrengthInfo(_1);
+		m_fabaoStrengthConf = ConfigDataLoader.Instance.GetConfigDataGDTribulationFabaoStrengthInfo(p2);
 		if (m_fabaoStrengthConf == null)
 		{
 			return;
 		}
 		m_titleText.SetTextSafely(m_fabaoStrengthConf.Name);
 		RepeatedField<FaBaoStrengthLevelInfo> levelInfos = m_fabaoStrengthConf.LevelInfos;
-		if (_1 + 1 < levelInfos.Count)
+		if (p3 + 1 < levelInfos.Count)
 		{
-			m_levelBeforeText.SetTextSafely(levelInfos.get_Item(_1).Level);
-			m_levelAfterText.SetTextSafely(levelInfos.get_Item(_1 + 1).Level);
-			int num = ((_1 < m_fabaoStrengthConf.DescEffects.Count) ? m_fabaoStrengthConf.DescEffects.get_Item(_1) : 0);
-			int num2 = ((_1 + 1 < m_fabaoStrengthConf.DescEffects.Count) ? m_fabaoStrengthConf.DescEffects.get_Item(_1 + 1) : 0);
+			m_levelBeforeText.SetTextSafely(levelInfos.get_Item(p3).Level);
+			m_levelAfterText.SetTextSafely(levelInfos.get_Item(p3 + 1).Level);
+			int num = ((p3 < m_fabaoStrengthConf.DescEffects.Count) ? m_fabaoStrengthConf.DescEffects.get_Item(p3) : 0);
+			int num2 = ((p3 + 1 < m_fabaoStrengthConf.DescEffects.Count) ? m_fabaoStrengthConf.DescEffects.get_Item(p3 + 1) : 0);
 			m_descText.SetTextSafely(string.Format(m_fabaoStrengthConf.Desc, num, num2));
-			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p4);
 			if (configDataItemInfo != null && !string.IsNullOrEmpty(configDataItemInfo.ItemIcon))
 			{
 				m_costIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
 			}
-			int needPoints = levelInfos.get_Item(_1 + 1).NeedPoints;
-			bool flag = needPoints <= GDTribulationMainUtil.GetRemainStrengthPointCount(_1);
+			int needPoints = levelInfos.get_Item(p3 + 1).NeedPoints;
+			bool flag = needPoints <= GDTribulationMainUtil.GetRemainStrengthPointCount(p1);
 			m_costText.SetTextSafely(needPoints);
-			m_costGo.SetActiveSafely(_1: true);
+			m_costGo.SetActiveSafely(p2: true);
 			m_upgradeBtnState.SetToUIStateExtra(flag ? "Common" : "Grey");
 		}
 		else
 		{
-			m_levelFullText.SetTextSafely(levelInfos.get_Item(_1).Level);
-			int num3 = ((_1 < m_fabaoStrengthConf.DescEffects.Count) ? m_fabaoStrengthConf.DescEffects.get_Item(_1) : 0);
+			m_levelFullText.SetTextSafely(levelInfos.get_Item(p3).Level);
+			int num3 = ((p3 < m_fabaoStrengthConf.DescEffects.Count) ? m_fabaoStrengthConf.DescEffects.get_Item(p3) : 0);
 			m_descText.SetTextSafely(string.Format(m_fabaoStrengthConf.DescFull, num3));
-			m_costGo.SetActiveSafely(_1: false);
+			m_costGo.SetActiveSafely(p2: false);
 			m_upgradeBtnState.SetToUIStateExtra("Full");
 		}
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

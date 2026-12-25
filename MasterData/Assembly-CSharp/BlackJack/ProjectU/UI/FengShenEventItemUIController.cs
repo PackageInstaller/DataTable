@@ -13,16 +13,16 @@ public class FengShenEventItemUIController : UIControllerBase
 	[AutoBind("./DescriptionGroup/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_descText;
 
-	public void UpdateEffectItem(int _1)
+	public void UpdateEffectItem(int p1)
 	{
-		ConfigDataFengShenEffectInfo configDataFengShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(_1);
+		ConfigDataFengShenEffectInfo configDataFengShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(p1);
 		m_titleText.text = configDataFengShenEffectInfo.EffectName;
 		m_descText.text = configDataFengShenEffectInfo.EffectDesc;
 	}
 
-	public void UpdateEffectGroupItem(int _1)
+	public void UpdateEffectGroupItem(int p1)
 	{
-		ConfigDataFengShenEffectGroupInfo configDataFengShenEffectGroupInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectGroupInfo(_1);
+		ConfigDataFengShenEffectGroupInfo configDataFengShenEffectGroupInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectGroupInfo(p1);
 		m_titleText.text = configDataFengShenEffectGroupInfo.EffectName;
 		m_descText.text = configDataFengShenEffectGroupInfo.EffectDesc;
 	}

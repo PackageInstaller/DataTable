@@ -163,18 +163,18 @@ public sealed class ProCharacterExclusiveMaterialExchangeInfo : IMessage<ProChar
 	}
 
 	[DebuggerNonUserCode]
-	public ProCharacterExclusiveMaterialExchangeInfo(ProCharacterExclusiveMaterialExchangeInfo _1)
+	public ProCharacterExclusiveMaterialExchangeInfo(ProCharacterExclusiveMaterialExchangeInfo p1)
 		: this()
 	{
-		CharId_ = _1.CharId_;
-		InnerPowerMaterialExchangeCount_ = _1.InnerPowerMaterialExchangeCount_;
-		DivineWeaponMaterialExchangeCount_ = _1.DivineWeaponMaterialExchangeCount_;
-		InnerForceMaterialExchangeCount_ = _1.InnerForceMaterialExchangeCount_;
-		ArcaneSkillMaterialExchangeCount_ = _1.ArcaneSkillMaterialExchangeCount_;
-		StarCrystalAttackExchangeCount_ = _1.StarCrystalAttackExchangeCount_;
-		StarCrystalDefendExchangeCount_ = _1.StarCrystalDefendExchangeCount_;
-		StarCrystalHpExchangeCount_ = _1.StarCrystalHpExchangeCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharId_ = p1.CharId_;
+		InnerPowerMaterialExchangeCount_ = p1.InnerPowerMaterialExchangeCount_;
+		DivineWeaponMaterialExchangeCount_ = p1.DivineWeaponMaterialExchangeCount_;
+		InnerForceMaterialExchangeCount_ = p1.InnerForceMaterialExchangeCount_;
+		ArcaneSkillMaterialExchangeCount_ = p1.ArcaneSkillMaterialExchangeCount_;
+		StarCrystalAttackExchangeCount_ = p1.StarCrystalAttackExchangeCount_;
+		StarCrystalDefendExchangeCount_ = p1.StarCrystalDefendExchangeCount_;
+		StarCrystalHpExchangeCount_ = p1.StarCrystalHpExchangeCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class ProCharacterExclusiveMaterialExchangeInfo : IMessage<ProChar
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCharacterExclusiveMaterialExchangeInfo);
+		return Equals(p1 as ProCharacterExclusiveMaterialExchangeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCharacterExclusiveMaterialExchangeInfo _1)
+	public bool Equals(ProCharacterExclusiveMaterialExchangeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (InnerPowerMaterialExchangeCount != _1.InnerPowerMaterialExchangeCount)
+		if (InnerPowerMaterialExchangeCount != p1.InnerPowerMaterialExchangeCount)
 		{
 			return false;
 		}
-		if (DivineWeaponMaterialExchangeCount != _1.DivineWeaponMaterialExchangeCount)
+		if (DivineWeaponMaterialExchangeCount != p1.DivineWeaponMaterialExchangeCount)
 		{
 			return false;
 		}
-		if (InnerForceMaterialExchangeCount != _1.InnerForceMaterialExchangeCount)
+		if (InnerForceMaterialExchangeCount != p1.InnerForceMaterialExchangeCount)
 		{
 			return false;
 		}
-		if (ArcaneSkillMaterialExchangeCount != _1.ArcaneSkillMaterialExchangeCount)
+		if (ArcaneSkillMaterialExchangeCount != p1.ArcaneSkillMaterialExchangeCount)
 		{
 			return false;
 		}
-		if (StarCrystalAttackExchangeCount != _1.StarCrystalAttackExchangeCount)
+		if (StarCrystalAttackExchangeCount != p1.StarCrystalAttackExchangeCount)
 		{
 			return false;
 		}
-		if (StarCrystalDefendExchangeCount != _1.StarCrystalDefendExchangeCount)
+		if (StarCrystalDefendExchangeCount != p1.StarCrystalDefendExchangeCount)
 		{
 			return false;
 		}
-		if (StarCrystalHpExchangeCount != _1.StarCrystalHpExchangeCount)
+		if (StarCrystalHpExchangeCount != p1.StarCrystalHpExchangeCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,51 +285,51 @@ public sealed class ProCharacterExclusiveMaterialExchangeInfo : IMessage<ProChar
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharId);
 		}
 		if (InnerPowerMaterialExchangeCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(InnerPowerMaterialExchangeCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(InnerPowerMaterialExchangeCount);
 		}
 		if (DivineWeaponMaterialExchangeCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(DivineWeaponMaterialExchangeCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(DivineWeaponMaterialExchangeCount);
 		}
 		if (InnerForceMaterialExchangeCount != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(InnerForceMaterialExchangeCount);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(InnerForceMaterialExchangeCount);
 		}
 		if (ArcaneSkillMaterialExchangeCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ArcaneSkillMaterialExchangeCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ArcaneSkillMaterialExchangeCount);
 		}
 		if (StarCrystalAttackExchangeCount != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(StarCrystalAttackExchangeCount);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(StarCrystalAttackExchangeCount);
 		}
 		if (StarCrystalDefendExchangeCount != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(StarCrystalDefendExchangeCount);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(StarCrystalDefendExchangeCount);
 		}
 		if (StarCrystalHpExchangeCount != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(StarCrystalHpExchangeCount);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(StarCrystalHpExchangeCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,80 +377,80 @@ public sealed class ProCharacterExclusiveMaterialExchangeInfo : IMessage<ProChar
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCharacterExclusiveMaterialExchangeInfo _1)
+	public void MergeFrom(ProCharacterExclusiveMaterialExchangeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.InnerPowerMaterialExchangeCount != 0)
+			if (p1.InnerPowerMaterialExchangeCount != 0)
 			{
-				InnerPowerMaterialExchangeCount = _1.InnerPowerMaterialExchangeCount;
+				InnerPowerMaterialExchangeCount = p1.InnerPowerMaterialExchangeCount;
 			}
-			if (_1.DivineWeaponMaterialExchangeCount != 0)
+			if (p1.DivineWeaponMaterialExchangeCount != 0)
 			{
-				DivineWeaponMaterialExchangeCount = _1.DivineWeaponMaterialExchangeCount;
+				DivineWeaponMaterialExchangeCount = p1.DivineWeaponMaterialExchangeCount;
 			}
-			if (_1.InnerForceMaterialExchangeCount != 0)
+			if (p1.InnerForceMaterialExchangeCount != 0)
 			{
-				InnerForceMaterialExchangeCount = _1.InnerForceMaterialExchangeCount;
+				InnerForceMaterialExchangeCount = p1.InnerForceMaterialExchangeCount;
 			}
-			if (_1.ArcaneSkillMaterialExchangeCount != 0)
+			if (p1.ArcaneSkillMaterialExchangeCount != 0)
 			{
-				ArcaneSkillMaterialExchangeCount = _1.ArcaneSkillMaterialExchangeCount;
+				ArcaneSkillMaterialExchangeCount = p1.ArcaneSkillMaterialExchangeCount;
 			}
-			if (_1.StarCrystalAttackExchangeCount != 0)
+			if (p1.StarCrystalAttackExchangeCount != 0)
 			{
-				StarCrystalAttackExchangeCount = _1.StarCrystalAttackExchangeCount;
+				StarCrystalAttackExchangeCount = p1.StarCrystalAttackExchangeCount;
 			}
-			if (_1.StarCrystalDefendExchangeCount != 0)
+			if (p1.StarCrystalDefendExchangeCount != 0)
 			{
-				StarCrystalDefendExchangeCount = _1.StarCrystalDefendExchangeCount;
+				StarCrystalDefendExchangeCount = p1.StarCrystalDefendExchangeCount;
 			}
-			if (_1.StarCrystalHpExchangeCount != 0)
+			if (p1.StarCrystalHpExchangeCount != 0)
 			{
-				StarCrystalHpExchangeCount = _1.StarCrystalHpExchangeCount;
+				StarCrystalHpExchangeCount = p1.StarCrystalHpExchangeCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 16u:
-				InnerPowerMaterialExchangeCount = _1.ReadInt32();
+				InnerPowerMaterialExchangeCount = p1.ReadInt32();
 				break;
 			case 24u:
-				DivineWeaponMaterialExchangeCount = _1.ReadInt32();
+				DivineWeaponMaterialExchangeCount = p1.ReadInt32();
 				break;
 			case 32u:
-				InnerForceMaterialExchangeCount = _1.ReadInt32();
+				InnerForceMaterialExchangeCount = p1.ReadInt32();
 				break;
 			case 40u:
-				ArcaneSkillMaterialExchangeCount = _1.ReadInt32();
+				ArcaneSkillMaterialExchangeCount = p1.ReadInt32();
 				break;
 			case 48u:
-				StarCrystalAttackExchangeCount = _1.ReadInt32();
+				StarCrystalAttackExchangeCount = p1.ReadInt32();
 				break;
 			case 56u:
-				StarCrystalDefendExchangeCount = _1.ReadInt32();
+				StarCrystalDefendExchangeCount = p1.ReadInt32();
 				break;
 			case 64u:
-				StarCrystalHpExchangeCount = _1.ReadInt32();
+				StarCrystalHpExchangeCount = p1.ReadInt32();
 				break;
 			}
 		}

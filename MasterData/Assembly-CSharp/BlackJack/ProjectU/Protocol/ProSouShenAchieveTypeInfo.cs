@@ -78,13 +78,13 @@ public sealed class ProSouShenAchieveTypeInfo : IMessage<ProSouShenAchieveTypeIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProSouShenAchieveTypeInfo(ProSouShenAchieveTypeInfo _1)
+	public ProSouShenAchieveTypeInfo(ProSouShenAchieveTypeInfo p1)
 		: this()
 	{
-		AchieveType_ = _1.AchieveType_;
-		AchievementPoint_ = _1.AchievementPoint_;
-		IsRewardGained_ = _1.IsRewardGained_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		AchieveType_ = p1.AchieveType_;
+		AchievementPoint_ = p1.AchievementPoint_;
+		IsRewardGained_ = p1.IsRewardGained_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProSouShenAchieveTypeInfo : IMessage<ProSouShenAchieveTypeIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSouShenAchieveTypeInfo);
+		return Equals(p1 as ProSouShenAchieveTypeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSouShenAchieveTypeInfo _1)
+	public bool Equals(ProSouShenAchieveTypeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (AchieveType != _1.AchieveType)
+		if (AchieveType != p1.AchieveType)
 		{
 			return false;
 		}
-		if (AchievementPoint != _1.AchievementPoint)
+		if (AchievementPoint != p1.AchievementPoint)
 		{
 			return false;
 		}
-		if (IsRewardGained != _1.IsRewardGained)
+		if (IsRewardGained != p1.IsRewardGained)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProSouShenAchieveTypeInfo : IMessage<ProSouShenAchieveTypeIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (AchieveType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(AchieveType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(AchieveType);
 		}
 		if (AchievementPoint != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(AchievementPoint);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(AchievementPoint);
 		}
 		if (IsRewardGained)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsRewardGained);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsRewardGained);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProSouShenAchieveTypeInfo : IMessage<ProSouShenAchieveTypeIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSouShenAchieveTypeInfo _1)
+	public void MergeFrom(ProSouShenAchieveTypeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.AchieveType != 0)
+			if (p1.AchieveType != 0)
 			{
-				AchieveType = _1.AchieveType;
+				AchieveType = p1.AchieveType;
 			}
-			if (_1.AchievementPoint != 0)
+			if (p1.AchievementPoint != 0)
 			{
-				AchievementPoint = _1.AchievementPoint;
+				AchievementPoint = p1.AchievementPoint;
 			}
-			if (_1.IsRewardGained)
+			if (p1.IsRewardGained)
 			{
-				IsRewardGained = _1.IsRewardGained;
+				IsRewardGained = p1.IsRewardGained;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				AchieveType = _1.ReadInt32();
+				AchieveType = p1.ReadInt32();
 				break;
 			case 16u:
-				AchievementPoint = _1.ReadInt32();
+				AchievementPoint = p1.ReadInt32();
 				break;
 			case 24u:
-				IsRewardGained = _1.ReadBool();
+				IsRewardGained = p1.ReadBool();
 				break;
 			}
 		}

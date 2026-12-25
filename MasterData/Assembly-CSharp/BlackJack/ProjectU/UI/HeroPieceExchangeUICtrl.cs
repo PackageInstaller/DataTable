@@ -100,13 +100,13 @@ public class HeroPieceExchangeUICtrl : UIControllerBase
 	{
 		if (m_commonUIState != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 		}
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: true);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
@@ -114,13 +114,13 @@ public class HeroPieceExchangeUICtrl : UIControllerBase
 	{
 		if (m_commonUIState != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Close", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Close", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 		}
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: false);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
@@ -128,11 +128,11 @@ public class HeroPieceExchangeUICtrl : UIControllerBase
 	{
 		mListPiecesType.Clear();
 		mListExchange.Clear();
-		IEnumerable<int> enumerable = PlayerContext.GamePlayer._0024ttd();
-		HashSet<int> hashSet = new HashSet<int>(PlayerContext.GamePlayer._0024aTd());
+		IEnumerable<int> enumerable = PlayerContext.GamePlayer._0024vud();
+		HashSet<int> hashSet = new HashSet<int>(PlayerContext.GamePlayer._0024cUd());
 		foreach (int item in enumerable)
 		{
-			BagItem bagItem = PlayerContext.GamePlayer._0024jhD<BagItem>(ItemType.ItemType_CharacterFragment, item);
+			BagItem bagItem = PlayerContext.GamePlayer._0024liD<BagItem>(ItemType.ItemType_CharacterFragment, item);
 			if (bagItem != null)
 			{
 				mListPiecesType.Add(new HeroPieceExchangeInfo
@@ -143,11 +143,11 @@ public class HeroPieceExchangeUICtrl : UIControllerBase
 				});
 			}
 		}
-		mListPiecesType = mListPiecesType.OrderByDescending((HeroPieceExchangeInfo heroPieceExchangeInfo) =>
+		mListPiecesType = mListPiecesType.OrderByDescending((HeroPieceExchangeInfo p1) =>
 		{
-			int num = ConfigDataBagInfo.CharFragmentID2CharID.get_Item(heroPieceExchangeInfo.m_iPieceID);
-			return ConfigDataLoader.Instance.GetConfigDataCharacterStarGrowInfo(num).ClipExchange;
-		}).ThenByDescending((HeroPieceExchangeInfo heroPieceExchangeInfo) => heroPieceExchangeInfo.m_bagIt.m_count).ThenBy((HeroPieceExchangeInfo heroPieceExchangeInfo) => heroPieceExchangeInfo.m_iPieceID)
+			int p2 = ConfigDataBagInfo.CharFragmentID2CharID.get_Item(p1.m_iPieceID);
+			return ConfigDataLoader.Instance.GetConfigDataCharacterStarGrowInfo(p2).ClipExchange;
+		}).ThenByDescending((HeroPieceExchangeInfo p1) => p1.m_bagIt.m_count).ThenBy((HeroPieceExchangeInfo p1) => p1.m_iPieceID)
 			.ToList();
 		if (mListPiecesType.Count > 0)
 		{
@@ -160,51 +160,51 @@ public class HeroPieceExchangeUICtrl : UIControllerBase
 		}
 		UpdateExhcangeCount();
 		m_goemptyTip.SetActiveSafely(enumerable.Count() <= 0);
-		m_modState.SetToUIStateExtra("Normal", true);
+		m_modState.SetToUIStateExtra("Normal", p2: true);
 		m_commonUIState.SetToUIStateExtra("Show");
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_commonUIState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_commonUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}
 
-	public void UpdatePieceLockState(int _1, bool _1, HeroPieceItemUICtrl _1)
+	public void UpdatePieceLockState(int p1, bool p2, HeroPieceItemUICtrl p3)
 	{
-		int num = mListPiecesType.FindIndex((HeroPieceExchangeInfo heroPieceExchangeInfo) => heroPieceExchangeInfo.m_iPieceID == _1);
+		int num = mListPiecesType.FindIndex((HeroPieceExchangeInfo heroPieceExchangeInfo) => heroPieceExchangeInfo.m_iPieceID == p1);
 		if (num >= 0)
 		{
 			mListPiecesType.set_Item(num, new HeroPieceExchangeInfo
 			{
 				m_bagIt = mListPiecesType.get_Item(num).m_bagIt,
 				m_iPieceID = mListPiecesType.get_Item(num).m_iPieceID,
-				m_isLock = _1
+				m_isLock = p2
 			});
 		}
-		mListExchange.Remove(_1);
-		_1.SetLock(_1);
+		mListExchange.Remove(p1);
+		p3.SetLock(p2);
 		UpdateExhcangeCount();
 	}
 
-	private void OnItemClick(UIControllerBase _1)
+	private void OnItemClick(UIControllerBase p1)
 	{
-		HeroPieceItemUICtrl heroPieceItemUICtrl = _1 as HeroPieceItemUICtrl;
+		HeroPieceItemUICtrl heroPieceItemUICtrl = p1 as HeroPieceItemUICtrl;
 		if (heroPieceItemUICtrl.miPieceID >= 0)
 		{
 			if (mListExchange.Contains(heroPieceItemUICtrl.miPieceID))
 			{
-				heroPieceItemUICtrl.SetSelect(_1: false);
+				heroPieceItemUICtrl.SetSelect(p1: false);
 				mListExchange.Remove(heroPieceItemUICtrl.miPieceID);
 			}
 			else if (!heroPieceItemUICtrl.mIsLocked)
 			{
-				heroPieceItemUICtrl.SetSelect(_1: true);
+				heroPieceItemUICtrl.SetSelect(p1: true);
 				mListExchange.Add(heroPieceItemUICtrl.miPieceID);
 			}
 			else
@@ -217,9 +217,9 @@ public class HeroPieceExchangeUICtrl : UIControllerBase
 
 	private void UpdateExhcangeCount()
 	{
-		if (PlayerContext.GamePlayer._0024yhD(mListExchange, out mBagItemToExchange, out var , out var _))
+		if (PlayerContext.GamePlayer._0024aID(mListExchange, out mBagItemToExchange, out var p, out var _))
 		{
-			m_txtCount.text = .ToString();
+			m_txtCount.text = p.ToString();
 			m_stateBtnDescompose.SetToUIStateExtra("Normal");
 		}
 		else
@@ -229,9 +229,9 @@ public class HeroPieceExchangeUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		HeroPieceItemUICtrl heroPieceItemUICtrl = _1 as HeroPieceItemUICtrl;
+		HeroPieceItemUICtrl heroPieceItemUICtrl = p1 as HeroPieceItemUICtrl;
 		bool flag = heroPieceItemUICtrl.ItemIndex % eachrowcount == eachrowcount - 1;
 		if (heroPieceItemUICtrl.ItemIndex < mListPiecesType.Count)
 		{
@@ -241,16 +241,16 @@ public class HeroPieceExchangeUICtrl : UIControllerBase
 				if (mListPiecesType.get_Item(heroPieceItemUICtrl.ItemIndex).m_isLock)
 				{
 					mListExchange.Remove(mListPiecesType.get_Item(heroPieceItemUICtrl.ItemIndex).m_iPieceID);
-					heroPieceItemUICtrl.SetSelect(_1: false);
+					heroPieceItemUICtrl.SetSelect(p1: false);
 				}
 				else
 				{
-					heroPieceItemUICtrl.SetSelect(_1: true);
+					heroPieceItemUICtrl.SetSelect(p1: true);
 				}
 			}
 			else
 			{
-				heroPieceItemUICtrl.SetSelect(_1: false);
+				heroPieceItemUICtrl.SetSelect(p1: false);
 			}
 			heroPieceItemUICtrl.ShowDot(!flag);
 		}
@@ -273,15 +273,15 @@ public class HeroPieceExchangeUICtrl : UIControllerBase
 	private void OnExchange()
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DustOfTimeItemID);
-		bool flag = GameStaticVar.gamePlayer._0024Qtd(configDataConfigableConstInt, ItemType.ItemType_Item) > 0;
-		bool flag2 = GameStaticVar.gamePlayer._0024AZD(4);
-		if (mListExchange.Any((int num) => UIUtility.GetItemRarity(num, ItemType.ItemType_CharacterFragment) == Rarity.Rarity_SSR) && (flag | flag2) && MessageBox.NeedConfirm(ENMessageBoxConfirmMask.HeroPieceExchange))
+		bool flag = GameStaticVar.gamePlayer._0024Sud(configDataConfigableConstInt, ItemType.ItemType_Item) > 0;
+		bool flag2 = GameStaticVar.gamePlayer._0024CAe(4);
+		if (mListExchange.Any((int p1) => UIUtility.GetItemRarity(p1, ItemType.ItemType_CharacterFragment) == Rarity.Rarity_SSR) && (flag | flag2) && MessageBox.NeedConfirm(ENMessageBoxConfirmMask.HeroPieceExchange))
 		{
 			MessageBox.Show(StringTableId.StringTableId_HeroPieceExchangeTip.GetString(), SendExchangeReq, () =>
 			{
-			}, (bool flag3) =>
+			}, (bool p1) =>
 			{
-				MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.HeroPieceExchange, !flag3);
+				MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.HeroPieceExchange, !p1);
 			});
 		}
 		else
@@ -292,7 +292,7 @@ public class HeroPieceExchangeUICtrl : UIControllerBase
 
 	private void SendExchangeReq()
 	{
-		if (PlayerContext.GamePlayer._0024yhD(mListExchange, out mBagItemToExchange, out var _, out var _2))
+		if (PlayerContext.GamePlayer._0024aID(mListExchange, out mBagItemToExchange, out var _, out var p2))
 		{
 			HeroPieceExchangeReqNetTask heroPieceExchangeReqNetTask = new HeroPieceExchangeReqNetTask(mListExchange);
 			heroPieceExchangeReqNetTask.EventOnExchangeAck = OnExchangeAck;
@@ -300,7 +300,7 @@ public class HeroPieceExchangeUICtrl : UIControllerBase
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 		}
 	}
 
@@ -318,30 +318,30 @@ public class HeroPieceExchangeUICtrl : UIControllerBase
 		UpdateExhcangeCount();
 	}
 
-	private void OnExchangeAck(int _1, long _1)
+	private void OnExchangeAck(int p1, long p2)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		if (_1 > 0)
+		if (p2 > 0)
 		{
 			mBagItemRwd.Clear();
 			mBagItemRwd.Add(new BagItem
 			{
 				m_type = ItemType.ItemType_Currency,
 				m_itemId = 8,
-				m_count = (int)_1
+				m_count = (int)p2
 			});
 			ShowRewardUITask.StartUITask(mBagItemRwd);
 		}
 		ShowUI();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		HeroPieceItemUICtrl heroPieceItemUICtrl = GameObjectUtility.AddControllerToGameObject<HeroPieceItemUICtrl>(_1);
+		HeroPieceItemUICtrl heroPieceItemUICtrl = GameObjectUtility.AddControllerToGameObject<HeroPieceItemUICtrl>(p2);
 		heroPieceItemUICtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(heroPieceItemUICtrl.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnItemNeedFill));
 		heroPieceItemUICtrl.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(heroPieceItemUICtrl.EventOnUIItemClick, new Action<UIControllerBase>(OnItemClick));
 		heroPieceItemUICtrl.EventOnUIItemLongStartClick = (Action<UIControllerBase>)Delegate.Remove(heroPieceItemUICtrl.EventOnUIItemLongStartClick, new Action<UIControllerBase>(OnItemLongClick));
@@ -350,9 +350,9 @@ public class HeroPieceExchangeUICtrl : UIControllerBase
 		heroPieceItemUICtrl.EnableLongClick();
 	}
 
-	private void OnItemLongClick(UIControllerBase _1)
+	private void OnItemLongClick(UIControllerBase p1)
 	{
-		HeroPieceItemUICtrl heroPieceItemUICtrl = _1 as HeroPieceItemUICtrl;
+		HeroPieceItemUICtrl heroPieceItemUICtrl = p1 as HeroPieceItemUICtrl;
 		if (!(heroPieceItemUICtrl == null) && ActionOnItemLongClick != null)
 		{
 			ActionOnItemLongClick(heroPieceItemUICtrl);

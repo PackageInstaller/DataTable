@@ -9,9 +9,9 @@ public class BotGameSpendWealthRankItemUIController : BotGameBetRankItemUIContro
 	[AutoBind("./Force/ForceNum", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_scrollText;
 
-	public void UpdateItem(int _1, RankingListPlayerInfo _1)
+	public void UpdateItem(int p1, RankingListPlayerInfo p2)
 	{
-		UpdateBaseInfo(_1, _1);
-		m_scrollText.SetTextSafely(_1.Score);
+		UpdateBaseInfo(p1, p2);
+		m_scrollText.SetTextSafely(p2.Score);
 	}
 }

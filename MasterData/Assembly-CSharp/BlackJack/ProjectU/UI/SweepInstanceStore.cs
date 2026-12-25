@@ -10,19 +10,19 @@ public class SweepInstanceStore : SweepInstanceBase
 {
 	private int m_storeId;
 
-	public SweepInstanceStore(int _1, ItemGetApproachData _1)
-		: base(_1)
+	public SweepInstanceStore(int p1, ItemGetApproachData p2)
+		: base(p2)
 	{
-		m_storeId = _1;
+		m_storeId = p1;
 	}
 
-	protected override void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
+	protected override void SendSingleSweepNetTask(BattleResultDataCollection p1, Action<int> p2)
 	{
-		if (!GameStaticVar.gamePlayer._0024TsD(m_storeId, out var _2))
+		if (!GameStaticVar.gamePlayer._0024VtD(m_storeId, out var p3))
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(_2);
+				p2(p3);
 			}
 			return;
 		}
@@ -32,18 +32,18 @@ public class SweepInstanceStore : SweepInstanceBase
 			StoreSweepNetTask storeSweepNetTask2 = task as StoreSweepNetTask;
 			if (storeSweepNetTask2 != null)
 			{
-				_1.CollectFromTaskAfterReceive(storeSweepNetTask2);
-				_1.AddGoldItem();
+				p1.CollectFromTaskAfterReceive(storeSweepNetTask2);
+				p1.AddGoldItem();
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(storeSweepNetTask2?.Result ?? (-99));
+				p2(storeSweepNetTask2?.Result ?? (-99));
 			}
 		};
 		storeSweepNetTask.Start();
 	}
 
-	public override int GetTotalEnergyNeeded(int _1)
+	public override int GetTotalEnergyNeeded(int p1)
 	{
 		ConfigDataStoreInfo configDataStoreInfo = ConfigDataLoader.Instance.GetConfigDataStoreInfo(m_storeId);
 		ConfigDataStoreSweepInfo configDataStoreSweepInfo = ConfigDataLoader.Instance.GetConfigDataStoreSweepInfo(configDataStoreInfo.SweepId);
@@ -51,6 +51,6 @@ public class SweepInstanceStore : SweepInstanceBase
 		{
 			return int.MaxValue;
 		}
-		return configDataStoreSweepInfo.UseEnergy * _1;
+		return configDataStoreSweepInfo.UseEnergy * p1;
 	}
 }

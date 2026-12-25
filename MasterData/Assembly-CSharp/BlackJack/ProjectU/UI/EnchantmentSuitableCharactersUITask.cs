@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class EnchantmentSuitableCharactersUITask(string _1) : UITask(typeof(EnchantmentSuitableCharactersUITask).Name)
+public class EnchantmentSuitableCharactersUITask(string p1) : UITask(typeof(EnchantmentSuitableCharactersUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -44,24 +44,24 @@ public class EnchantmentSuitableCharactersUITask(string _1) : UITask(typeof(Ench
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static EnchantmentSuitableCharactersUITask StartTask(UIIntent _1, int _1)
+	public static EnchantmentSuitableCharactersUITask StartTask(UIIntent p1, int p2)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
-		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
+		ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(p2);
 		if (configDataItemInfo == null || configDataEnchantmentScrollInfo == null)
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(EnchantmentSuitableCharactersUITask).Name);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(EnchantmentSuitableCharactersUITask).Name);
 		uIIntentReturnable.SetParam("ItemInfo", configDataItemInfo);
 		uIIntentReturnable.SetParam("EnchInfo", configDataEnchantmentScrollInfo);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as EnchantmentSuitableCharactersUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -74,10 +74,10 @@ public class EnchantmentSuitableCharactersUITask(string _1) : UITask(typeof(Ench
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -133,7 +133,7 @@ public class EnchantmentSuitableCharactersUITask(string _1) : UITask(typeof(Ench
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainController.UpdateUIController(m_itemInfo, m_enchInfo);
-			PlayUIProcess(m_mainController.CreateShowPanelState(_1: true), _1: true, delegate
+			PlayUIProcess(m_mainController.CreateShowPanelState(p1: true), p2: true, (UIProcess p1, bool p2) =>
 			{
 				m_mainController.UpdateView();
 			});
@@ -151,9 +151,9 @@ public class EnchantmentSuitableCharactersUITask(string _1) : UITask(typeof(Ench
 		ReturnPrevUITask();
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_itemInfo = uIIntentCustom.GetClassParam<ConfigDataItemInfo>("ItemInfo");
 			m_enchInfo = uIIntentCustom.GetClassParam<ConfigDataEnchantmentScrollInfo>("EnchInfo");

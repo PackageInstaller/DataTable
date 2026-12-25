@@ -50,16 +50,16 @@ public class YunShanMap2DNavAgentController : YunShanMapNavAgentController
 
 	public Animator m_actorAnimator;
 
-	public static YunShanMap2DNavAgentController CreateActorController(NavMeshAgent _1)
+	public static YunShanMap2DNavAgentController CreateActorController(NavMeshAgent p1)
 	{
-		YunShanMap2DNavAgentController orAddComponent = _1.gameObject.GetOrAddComponent<YunShanMap2DNavAgentController>();
-		orAddComponent.Init(_1);
+		YunShanMap2DNavAgentController orAddComponent = p1.gameObject.GetOrAddComponent<YunShanMap2DNavAgentController>();
+		orAddComponent.Init(p1);
 		return orAddComponent;
 	}
 
-	public void SetActorAnimator(Animator _1)
+	public void SetActorAnimator(Animator p1)
 	{
-		m_actorAnimator = _1;
+		m_actorAnimator = p1;
 	}
 
 	protected override void OnInit()

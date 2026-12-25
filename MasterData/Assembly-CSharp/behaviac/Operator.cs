@@ -6,47 +6,47 @@ namespace behaviac;
 
 public static class Operator<T>
 {
-	public static T _0024Kc(T _1, T _1)
+	public static T _0024Kc(T p1, T p2)
 	{
 		IComputeValue<T> computeValue = ComputerRegister._0024kc<T>();
 		if (computeValue != null)
 		{
-			return computeValue._0024dYc(_1, _1);
+			return computeValue._0024yzc(p1, p2);
 		}
 		return default;
 	}
 
-	public static T _0024lc(T _1, T _1)
+	public static T _0024lc(T p1, T p2)
 	{
 		IComputeValue<T> computeValue = ComputerRegister._0024kc<T>();
 		if (computeValue != null)
 		{
-			return computeValue._0024DYc(_1, _1);
+			return computeValue._0024Yzc(p1, p2);
 		}
 		return default;
 	}
 
-	public static T _0024Lc(T _1, T _1)
+	public static T _0024Lc(T p1, T p2)
 	{
 		IComputeValue<T> computeValue = ComputerRegister._0024kc<T>();
 		if (computeValue != null)
 		{
-			return computeValue._0024eYc(_1, _1);
+			return computeValue._0024zzc(p1, p2);
 		}
 		return default;
 	}
 
-	public static T _0024mc(T _1, T _1)
+	public static T _0024mc(T p1, T p2)
 	{
 		IComputeValue<T> computeValue = ComputerRegister._0024kc<T>();
 		if (computeValue != null)
 		{
-			return computeValue._0024EYc(_1, _1);
+			return computeValue._0024Zzc(p1, p2);
 		}
 		return default;
 	}
 
-	private static bool _0024Mc(T _1, T _1)
+	private static bool _0024Mc(T p1, T p2)
 	{
 		Type typeFromHandle = typeof(T);
 		BindingFlags bindingAttr = BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic;
@@ -60,14 +60,14 @@ public static class Operator<T>
 			ICompareValue compareValue = ComparerRegister._0024ic(fieldInfo.FieldType);
 			if (compareValue != null)
 			{
-				if (!compareValue._0024CYc(_1, _1, fieldInfo))
+				if (!compareValue._0024Xzc(p1, p2, fieldInfo))
 				{
 					return false;
 				}
 				continue;
 			}
-			object value = fieldInfo.GetValue(_1);
-			object value2 = fieldInfo.GetValue(_1);
+			object value = fieldInfo.GetValue(p1);
+			object value2 = fieldInfo.GetValue(p2);
 			if (value != null || value2 != null)
 			{
 				if (value == null || value2 == null)
@@ -83,16 +83,16 @@ public static class Operator<T>
 		return true;
 	}
 
-	public static bool _0024nc(T _1, T _1)
+	public static bool _0024nc(T p1, T p2)
 	{
-		return ComparerRegister._0024Hc<T>()?._0024Dyc(_1, _1) ?? _0024Mc(_1, _1);
+		return ComparerRegister._0024Hc<T>()?._0024YYc(p1, p2) ?? _0024Mc(p1, p2);
 	}
 
-	public static bool _0024Nc(T _1, T _1)
+	public static bool _0024Nc(T p1, T p2)
 	{
-		if (_1 is IList list)
+		if (p1 is IList list)
 		{
-			IList list2 = _1 as IList;
+			IList list2 = p2 as IList;
 			if (list.Count != list2.Count)
 			{
 				return false;
@@ -102,7 +102,7 @@ public static class Operator<T>
 			{
 				for (int i = 0; i < list.Count; i++)
 				{
-					if (!compareValue._0024cYc(list, list2, i))
+					if (!compareValue._0024xzc(list, list2, i))
 					{
 						return false;
 					}
@@ -112,59 +112,59 @@ public static class Operator<T>
 		return true;
 	}
 
-	public static bool _0024oc(T _1, T _1)
+	public static bool _0024oc(T p1, T p2)
 	{
 		ICompareValue<T> compareValue = ComparerRegister._0024Hc<T>();
 		if (compareValue == null)
 		{
 			if (typeof(T).IsValueType)
 			{
-				return _1.Equals(_1);
+				return p1.Equals(p2);
 			}
 			ICompareValue<object> compareValue2 = ComparerRegister._0024Hc<object>();
 			if (compareValue2 != null)
 			{
-				return compareValue2._0024Dyc(_1, _1);
+				return compareValue2._0024YYc(p1, p2);
 			}
 		}
-		return compareValue?._0024Dyc(_1, _1) ?? false;
+		return compareValue?._0024YYc(p1, p2) ?? false;
 	}
 
-	public static bool _0024Oc(T _1, T _1)
+	public static bool _0024Oc(T p1, T p2)
 	{
 		ICompareValue<T> compareValue = ComparerRegister._0024Hc<T>();
 		if (compareValue == null)
 		{
 			if (typeof(T).IsValueType)
 			{
-				return !_1.Equals(_1);
+				return !p1.Equals(p2);
 			}
 			ICompareValue<object> compareValue2 = ComparerRegister._0024Hc<object>();
 			if (compareValue2 != null)
 			{
-				return compareValue2._0024eyc(_1, _1);
+				return compareValue2._0024zYc(p1, p2);
 			}
 		}
-		return compareValue?._0024eyc(_1, _1) ?? false;
+		return compareValue?._0024zYc(p1, p2) ?? false;
 	}
 
-	public static bool _0024pc(T _1, T _1)
+	public static bool _0024pc(T p1, T p2)
 	{
-		return ComparerRegister._0024Hc<T>()?._0024Eyc(_1, _1) ?? false;
+		return ComparerRegister._0024Hc<T>()?._0024ZYc(p1, p2) ?? false;
 	}
 
-	public static bool _0024Pc(T _1, T _1)
+	public static bool _0024Pc(T p1, T p2)
 	{
-		return ComparerRegister._0024Hc<T>()?._0024fyc(_1, _1) ?? false;
+		return ComparerRegister._0024Hc<T>()?._0024azc(p1, p2) ?? false;
 	}
 
-	public static bool _0024qc(T _1, T _1)
+	public static bool _0024qc(T p1, T p2)
 	{
-		return ComparerRegister._0024Hc<T>()?._0024Fyc(_1, _1) ?? false;
+		return ComparerRegister._0024Hc<T>()?._0024Azc(p1, p2) ?? false;
 	}
 
-	public static bool _0024Qc(T _1, T _1)
+	public static bool _0024Qc(T p1, T p2)
 	{
-		return ComparerRegister._0024Hc<T>()?._0024gyc(_1, _1) ?? false;
+		return ComparerRegister._0024Hc<T>()?._0024bzc(p1, p2) ?? false;
 	}
 }

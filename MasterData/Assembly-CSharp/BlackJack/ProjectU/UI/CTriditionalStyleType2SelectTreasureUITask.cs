@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CTriditionalStyleType2SelectTreasureUITask(string _1) : UITask(typeof(CTriditionalStyleType2SelectTreasureUITask).Name)
+public class CTriditionalStyleType2SelectTreasureUITask(string p1) : UITask(typeof(CTriditionalStyleType2SelectTreasureUITask).Name)
 {
 	private static string ParamKey_EntryId = "EntryId";
 
@@ -47,11 +47,11 @@ public class CTriditionalStyleType2SelectTreasureUITask(string _1) : UITask(type
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CTriditionalStyleType2SelectTreasureUITask StartUITask(UIIntent _1, int _1)
+	public static CTriditionalStyleType2SelectTreasureUITask StartUITask(UIIntent p1, int p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CTriditionalStyleType2SelectTreasureUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
-		CTriditionalStyleType2SelectTreasureUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as CTriditionalStyleType2SelectTreasureUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CTriditionalStyleType2SelectTreasureUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_EntryId, p2);
+		CTriditionalStyleType2SelectTreasureUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as CTriditionalStyleType2SelectTreasureUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start CTriditionalStyleType2SelectTreasureUITask failed.");
@@ -59,22 +59,22 @@ public class CTriditionalStyleType2SelectTreasureUITask(string _1) : UITask(type
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -149,20 +149,20 @@ public class CTriditionalStyleType2SelectTreasureUITask(string _1) : UITask(type
 		m_bufIdList.AddRange(randomElementsFisherYates.GetRange(0, configDataCTriditionalStyleEntryExtInfo.InitBufCount));
 	}
 
-	public static List<T> GetRandomElementsFisherYates<T>(List<T> _1, int _1)
+	public static List<T> GetRandomElementsFisherYates<T>(List<T> p1, int p2)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return new List<T>();
 		}
-		if (_1 >= _1.Count)
+		if (p2 >= p1.Count)
 		{
-			return new List<T>(_1);
+			return new List<T>(p1);
 		}
 		Random random = new Random();
-		List<T> list = new List<T>(_1);
-		List<T> list2 = new List<T>(_1);
-		for (int i = 0; i < _1; i++)
+		List<T> list = new List<T>(p1);
+		List<T> list2 = new List<T>(p2);
+		for (int i = 0; i < p2; i++)
 		{
 			int index = random.Next(i, list.Count);
 			T value = list.get_Item(i);
@@ -182,27 +182,27 @@ public class CTriditionalStyleType2SelectTreasureUITask(string _1) : UITask(type
 		m_mainCtrl.UpdateSelectState(m_selectBufId);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CTriditionalStyleType2SelectTreasureUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnFightButtonClick(UIControllerBase _1)
+	private void OnFightButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CTriditionalStyleType2SelectTreasureUITask.OnFightButtonClick");
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024dlD(m_entryId, m_levelId, m_selectBufId, out _2))
+		int p2 = 0;
+		if (!GameStaticVar.gamePlayer._0024fmD(m_entryId, m_levelId, m_selectBufId, out p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		new CTriditionalStyleStartBattleNetTask(m_entryId, m_levelId, m_selectBufId).Send((CTriditionalStyleStartBattleNetTask cTriditionalStyleStartBattleNetTask) =>
@@ -217,28 +217,28 @@ public class CTriditionalStyleType2SelectTreasureUITask(string _1) : UITask(type
 		});
 	}
 
-	private void OnHeroDetailButtonClick(UIControllerBase _1)
+	private void OnHeroDetailButtonClick(UIControllerBase p1)
 	{
 		CTriditionalStyleType2CharListUITask.StartUITask(m_entryId);
 	}
 
-	private void OnTreasureExplainButtonClick(UIControllerBase _1)
+	private void OnTreasureExplainButtonClick(UIControllerBase p1)
 	{
 		CTriditionalStyleType2BufExplainUITask.StartUITask(m_entryId);
 	}
 
-	private void OnTreasureItemClick(int _1)
+	private void OnTreasureItemClick(int p1)
 	{
-		if (m_selectBufId != _1)
+		if (m_selectBufId != p1)
 		{
-			m_selectBufId = _1;
+			m_selectBufId = p1;
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 		}

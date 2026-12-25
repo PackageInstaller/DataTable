@@ -6,40 +6,40 @@ public class DecoratorWeight : DecoratorNode
 {
 	public class DecoratorWeightTask : DecoratorTask
 	{
-		public int _0024Se(Agent _1)
+		public int _0024Se(Agent p1)
 		{
-			return ((DecoratorWeight)_0024rD())?._0024gzc(_1) ?? 0;
+			return ((DecoratorWeight)_0024rD())?._0024baC(p1) ?? 0;
 		}
 
-		public override void _0024TYc(BehaviorTask _1)
+		public override void _0024OZc(BehaviorTask p1)
 		{
-			base._0024TYc(_1);
+			base._0024OZc(p1);
 		}
 
-		public override void _0024uYc(ISerializableNode _1)
+		public override void _0024pZc(ISerializableNode p1)
 		{
-			base._0024uYc(_1);
+			base._0024pZc(p1);
 		}
 
-		public override void _0024UYc(ISerializableNode _1)
+		public override void _0024PZc(ISerializableNode p1)
 		{
-			base._0024UYc(_1);
+			base._0024PZc(p1);
 		}
 
-		protected override EBTStatus _0024bzc(EBTStatus _1)
+		protected override EBTStatus _0024wZc(EBTStatus p1)
 		{
-			return _1;
+			return p1;
 		}
 	}
 
 	protected IInstanceMember m_weight;
 
-	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
+	protected override void _0024gZc(int p1, string p2, List<property_t> p3)
 	{
-		base._0024lYc(_1, _1, _1);
-		for (int i = 0; i < _1.Count; i++)
+		base._0024gZc(p1, p2, p3);
+		for (int i = 0; i < p3.Count; i++)
 		{
-			property_t property_t2 = _1.get_Item(i);
+			property_t property_t2 = p3.get_Item(i);
 			if (property_t2.name == "Weight")
 			{
 				m_weight = AgentMeta._0024vB(property_t2.value);
@@ -47,21 +47,21 @@ public class DecoratorWeight : DecoratorNode
 		}
 	}
 
-	protected virtual int _0024gzc(Agent _1)
+	protected virtual int _0024baC(Agent p1)
 	{
 		if (m_weight != null)
 		{
-			return ((CInstanceMember<int>)m_weight)._0024Tyc(_1);
+			return ((CInstanceMember<int>)m_weight)._0024Ozc(p1);
 		}
 		return 0;
 	}
 
-	public override bool _0024oYc()
+	public override bool _0024jZc()
 	{
 		return false;
 	}
 
-	protected override BehaviorTask _0024MYc()
+	protected override BehaviorTask _0024HZc()
 	{
 		return new DecoratorWeightTask();
 	}

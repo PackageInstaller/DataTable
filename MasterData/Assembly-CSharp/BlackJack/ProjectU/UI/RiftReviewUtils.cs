@@ -20,7 +20,7 @@ public static class RiftReviewUtils
 			Debug.LogError("in RiftReviewUtils, get activityInfo error ~~~");
 			return null;
 		}
-		int num = activityInfo._0024pIe();
+		int num = activityInfo._0024eke();
 		foreach (KeyValuePair<int, ConfigDataRiftReviewInfo> item in ConfigDataLoader.Instance.GetAllConfigDataRiftReviewInfo())
 		{
 			if (item.Value.ActivityId == num)
@@ -31,24 +31,24 @@ public static class RiftReviewUtils
 		return null;
 	}
 
-	public static bool IsActivityOpen(bool _1 = false)
+	public static bool IsActivityOpen(bool p1 = false)
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_RiftReview, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_RiftReview, p1))
 		{
 			return false;
 		}
 		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_RiftReview);
 		if (activityInfo == null)
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
 			return false;
 		}
-		if (!activityInfo._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (!activityInfo._0024ike(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
@@ -57,9 +57,9 @@ public static class RiftReviewUtils
 		return true;
 	}
 
-	public static bool IsActivityOpen(int _1)
+	public static bool IsActivityOpen(int p1)
 	{
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1);
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(p1);
 		if (configDataOperationalActivityInfo == null)
 		{
 			return false;
@@ -69,35 +69,35 @@ public static class RiftReviewUtils
 		{
 			return false;
 		}
-		if (!activityInfo._0024XIe())
+		if (!activityInfo._0024Mke())
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static TimeSpan GetLeftOpenTime(ConfigDataRiftReviewSectionInfo _1)
+	public static TimeSpan GetLeftOpenTime(ConfigDataRiftReviewSectionInfo p1)
 	{
-		if (_1.OpenDay == 0)
+		if (p1.OpenDay == 0)
 		{
 			return TimeSpan.Zero;
 		}
-		DateTime dateTime = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_RiftReview)._0024RIe();
-		DateTime dateTime2 = GameStaticVar.gamePlayer._0024NTd();
-		DateTime dateTime3 = dateTime.AddDays(_1.OpenDay);
-		DateTime dateTime4 = GameStaticVar.gamePlayer._0024DID(dateTime3);
-		if (dateTime2 < dateTime4)
+		DateTime dateTime = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_RiftReview)._0024Gke();
+		DateTime dateTime2 = GameStaticVar.gamePlayer._0024PUd();
+		DateTime p2 = dateTime.AddDays(p1.OpenDay);
+		DateTime dateTime3 = GameStaticVar.gamePlayer._0024FJD(p2);
+		if (dateTime2 < dateTime3)
 		{
-			return dateTime4 - dateTime2;
+			return dateTime3 - dateTime2;
 		}
 		return TimeSpan.Zero;
 	}
 
-	public static ConfigDataRiftReviewDifficultyInfo GetDifficultConf(RiftChapterDifficult _1)
+	public static ConfigDataRiftReviewDifficultyInfo GetDifficultConf(RiftChapterDifficult p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataRiftReviewDifficultyInfo> item in ConfigDataLoader.Instance.GetAllConfigDataRiftReviewDifficultyInfo())
 		{
-			if (item.Value.Difficulty == _1)
+			if (item.Value.Difficulty == p1)
 			{
 				return item.Value;
 			}
@@ -105,12 +105,12 @@ public static class RiftReviewUtils
 		return null;
 	}
 
-	public static OperationalActivityType GetActivityTypeByRiftReviewSectionID(int _1)
+	public static OperationalActivityType GetActivityTypeByRiftReviewSectionID(int p1)
 	{
 		foreach (ConfigDataRiftReviewInfo value in ConfigDataLoader.Instance.GetAllConfigDataRiftReviewInfo().Values)
 		{
 			int activityId = value.ActivityId;
-			if (IsActivityOpen(activityId) && (value.HardSectionIds.Contains(_1) || value.RealSectionIds.Contains(_1)))
+			if (IsActivityOpen(activityId) && (value.HardSectionIds.Contains(p1) || value.RealSectionIds.Contains(p1)))
 			{
 				return ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(activityId).ActivityType;
 			}
@@ -118,11 +118,11 @@ public static class RiftReviewUtils
 		return OperationalActivityType.OperationalActivityType_None;
 	}
 
-	public static OperationalActivityType GetActivityTypeByBattleSceneID(int _1)
+	public static OperationalActivityType GetActivityTypeByBattleSceneID(int p1)
 	{
 		foreach (ConfigDataRiftReviewAchievementDialogue value in ConfigDataLoader.Instance.GetAllConfigDataRiftReviewAchievementDialogue().Values)
 		{
-			if (value.BattleSceneId == _1)
+			if (value.BattleSceneId == p1)
 			{
 				int activityId = ConfigDataLoader.Instance.GetConfigDataRiftReviewInfo(value.InfoId).ActivityId;
 				return ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(activityId).ActivityType;
@@ -131,11 +131,11 @@ public static class RiftReviewUtils
 		return OperationalActivityType.OperationalActivityType_None;
 	}
 
-	public static bool IsAchievementDialogueBattle(int _1)
+	public static bool IsAchievementDialogueBattle(int p1)
 	{
 		foreach (ConfigDataRiftReviewAchievementDialogue value in ConfigDataLoader.Instance.GetAllConfigDataRiftReviewAchievementDialogue().Values)
 		{
-			if (value.BattleSceneId == _1)
+			if (value.BattleSceneId == p1)
 			{
 				return true;
 			}
@@ -143,11 +143,11 @@ public static class RiftReviewUtils
 		return false;
 	}
 
-	public static ConfigDataRiftReviewAchievementDialogue GetAchievementDialogueConfigByBattleSceneID(int _1)
+	public static ConfigDataRiftReviewAchievementDialogue GetAchievementDialogueConfigByBattleSceneID(int p1)
 	{
 		foreach (ConfigDataRiftReviewAchievementDialogue value in ConfigDataLoader.Instance.GetAllConfigDataRiftReviewAchievementDialogue().Values)
 		{
-			if (value.BattleSceneId == _1)
+			if (value.BattleSceneId == p1)
 			{
 				return value;
 			}
@@ -162,7 +162,7 @@ public static class RiftReviewUtils
 			return;
 		}
 		ConfigDataRiftReviewInfo reviewInfo = GetReviewInfo();
-		int  = 0;
+		int p = 0;
 		List<int> list = new List<int>();
 		RepeatedField<int> hardSectionIds = reviewInfo.HardSectionIds;
 		RepeatedField<int> realSectionIds = reviewInfo.RealSectionIds;
@@ -171,21 +171,21 @@ public static class RiftReviewUtils
 		list.AddRange(realSectionIds);
 		foreach (int item in list)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024Nce(item, out );
-			bool flag2 = GameStaticVar.gamePlayer._0024oce(item);
+			bool flag = GameStaticVar.gamePlayer._0024Pde(item, out p);
+			bool flag2 = GameStaticVar.gamePlayer._0024qde(item);
 			if (flag && !flag2 && !IsRiftLevelInRecord(item))
 			{
 				num++;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_RiftReview_Level, num);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_RiftReview_Level, num);
 		UpdateMission();
 	}
 
 	public static void RecordAllLevelId()
 	{
 		ConfigDataRiftReviewInfo reviewInfo = GetReviewInfo();
-		int  = 0;
+		int p = 0;
 		List<int> list = new List<int>();
 		RepeatedField<int> hardSectionIds = reviewInfo.HardSectionIds;
 		RepeatedField<int> realSectionIds = reviewInfo.RealSectionIds;
@@ -194,12 +194,12 @@ public static class RiftReviewUtils
 		int num = 0;
 		foreach (int item in list)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024Nce(item, out );
-			bool flag2 = GameStaticVar.gamePlayer._0024oce(item);
+			bool flag = GameStaticVar.gamePlayer._0024Pde(item, out p);
+			bool flag2 = GameStaticVar.gamePlayer._0024qde(item);
 			if (flag && !flag2)
 			{
 				num++;
-				PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024ojD() + "RiftReview" + item, 1);
+				PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024qkD() + "RiftReview" + item, 1);
 			}
 		}
 		if (num > 0)
@@ -208,38 +208,38 @@ public static class RiftReviewUtils
 		}
 	}
 
-	public static bool IsRiftLevelInRecord(int _1)
+	public static bool IsRiftLevelInRecord(int p1)
 	{
-		return PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024ojD() + "RiftReview" + _1) > 0;
+		return PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024qkD() + "RiftReview" + p1) > 0;
 	}
 
 	private static void UpdateMission()
 	{
 		int num = 0;
-		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024lxD(MissionType.MissionType_RiftReview))
+		foreach (ILBGamePlayerProcessingMissionBase item in GameStaticVar.gamePlayer._0024nyD(MissionType.MissionType_RiftReview))
 		{
-			if (item._0024tHe())
+			if (item._0024ije())
 			{
 				num++;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_RiftReview_Mission, num);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_RiftReview_Mission, num);
 	}
 
 	public static bool HaveAnyRedPoint()
 	{
 		ConfigDataRiftReviewInfo reviewInfo = GetReviewInfo();
-		return reviewInfo?.HardSectionIds.Concat(reviewInfo.RealSectionIds).Any((int num) => GameStaticVar.gamePlayer._0024Nce(num, out var _) && !GameStaticVar.gamePlayer._0024oce(num) && !IsRiftLevelInRecord(num)) ?? false;
+		return reviewInfo?.HardSectionIds.Concat(reviewInfo.RealSectionIds).Any((int p1) => GameStaticVar.gamePlayer._0024Pde(p1, out var _) && !GameStaticVar.gamePlayer._0024qde(p1) && !IsRiftLevelInRecord(p1)) ?? false;
 	}
 
-	public static void SetRiftDifficult(int _1)
+	public static void SetRiftDifficult(int p1)
 	{
-		PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024ojD() + "RiftDifficult", _1);
+		PlayerPrefs.SetInt(GameStaticVar.gamePlayer._0024qkD() + "RiftDifficult", p1);
 		PlayerPrefs.Save();
 	}
 
 	public static int GetRiftDifficult()
 	{
-		return PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024ojD() + "RiftDifficult");
+		return PlayerPrefs.GetInt(GameStaticVar.gamePlayer._0024qkD() + "RiftDifficult");
 	}
 }

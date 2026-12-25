@@ -28,7 +28,7 @@ public sealed class ShenMoActorInfo : IMessage<ShenMoActorInfo>, IMessage, IEqua
 	public static MessageParser<ShenMoActorInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(187);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(190);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -78,13 +78,13 @@ public sealed class ShenMoActorInfo : IMessage<ShenMoActorInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public ShenMoActorInfo(ShenMoActorInfo _1)
+	public ShenMoActorInfo(ShenMoActorInfo p1)
 		: this()
 	{
-		ActorId_ = _1.ActorId_;
-		Animation_ = _1.Animation_;
-		PosName_ = _1.PosName_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ActorId_ = p1.ActorId_;
+		Animation_ = p1.Animation_;
+		PosName_ = p1.PosName_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ShenMoActorInfo : IMessage<ShenMoActorInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ShenMoActorInfo);
+		return Equals(p1 as ShenMoActorInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ShenMoActorInfo _1)
+	public bool Equals(ShenMoActorInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ActorId != _1.ActorId)
+		if (ActorId != p1.ActorId)
 		{
 			return false;
 		}
-		if (Animation != _1.Animation)
+		if (Animation != p1.Animation)
 		{
 			return false;
 		}
-		if (PosName != _1.PosName)
+		if (PosName != p1.PosName)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ShenMoActorInfo : IMessage<ShenMoActorInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ActorId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ActorId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ActorId);
 		}
 		if (Animation.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(Animation);
+			p1.WriteRawTag(18);
+			p1.WriteString(Animation);
 		}
 		if (PosName.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(PosName);
+			p1.WriteRawTag(26);
+			p1.WriteString(PosName);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ShenMoActorInfo : IMessage<ShenMoActorInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ShenMoActorInfo _1)
+	public void MergeFrom(ShenMoActorInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ActorId != 0)
+			if (p1.ActorId != 0)
 			{
-				ActorId = _1.ActorId;
+				ActorId = p1.ActorId;
 			}
-			if (_1.Animation.Length != 0)
+			if (p1.Animation.Length != 0)
 			{
-				Animation = _1.Animation;
+				Animation = p1.Animation;
 			}
-			if (_1.PosName.Length != 0)
+			if (p1.PosName.Length != 0)
 			{
-				PosName = _1.PosName;
+				PosName = p1.PosName;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ActorId = _1.ReadInt32();
+				ActorId = p1.ReadInt32();
 				break;
 			case 18u:
-				Animation = string.Intern(_1.ReadString());
+				Animation = string.Intern(p1.ReadString());
 				break;
 			case 26u:
-				PosName = string.Intern(_1.ReadString());
+				PosName = string.Intern(p1.ReadString());
 				break;
 			}
 		}

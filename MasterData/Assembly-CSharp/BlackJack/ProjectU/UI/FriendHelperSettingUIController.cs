@@ -50,7 +50,7 @@ public class FriendHelperSettingUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		SetButtonClickListener("m_bgBtn", delegate
+		SetButtonClickListener("m_bgBtn", (UIControllerBase p1) =>
 		{
 			ClosePanel();
 		});
@@ -62,10 +62,10 @@ public class FriendHelperSettingUIController : UIControllerBase
 	private void ShowCharList()
 	{
 		m_charList.Clear();
-		List<int> list = GameStaticVar.gamePlayer._0024wuD();
-		foreach (IStaticActor item2 in GameStaticVar.gamePlayer._0024QmD())
+		List<int> list = GameStaticVar.gamePlayer._0024yvD();
+		foreach (IStaticActor item2 in GameStaticVar.gamePlayer._0024SnD())
 		{
-			if (!list.Contains(item2._0024MIC()) && item2._0024bFC() > 1)
+			if (!list.Contains(item2._0024IJC()) && item2._0024WgC() > 1)
 			{
 				CharacterShowInfo item = new CharacterShowInfo(item2 as StaticActor);
 				m_charList.Add(item);
@@ -76,32 +76,32 @@ public class FriendHelperSettingUIController : UIControllerBase
 		m_scrollView.RefillCells();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		CharacterListItemUIController characterListItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(_1);
+		CharacterListItemUIController characterListItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(p2);
 		characterListItemUIController.Init();
 		characterListItemUIController.RegisterItemClickEvent(OnCharClick);
 		characterListItemUIController.RegisterItemNeedFillEvent(OnItemNeedFill);
 		m_charPool.Add(characterListItemUIController);
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		CharacterListItemUIController characterListItemUIController = _1 as CharacterListItemUIController;
+		CharacterListItemUIController characterListItemUIController = p1 as CharacterListItemUIController;
 		if (!(characterListItemUIController == null))
 		{
 			int itemIndex = characterListItemUIController.ScrollItemCtrl.ItemIndex;
 			if (itemIndex < m_charList.Count)
 			{
-				CharacterShowInfo characterShowInfo = m_charList.get_Item(itemIndex);
-				characterListItemUIController.Initialize(characterShowInfo, itemIndex, CharacterListItemUIController.CharacterListItemType.FriendAid);
+				CharacterShowInfo p2 = m_charList.get_Item(itemIndex);
+				characterListItemUIController.Initialize(p2, itemIndex, CharacterListItemUIController.CharacterListItemType.FriendAid);
 			}
 		}
 	}
 
-	private void OnCharClick(UIControllerBase _1)
+	private void OnCharClick(UIControllerBase p1)
 	{
-		CharacterListItemUIController characterListItemUIController = _1 as CharacterListItemUIController;
+		CharacterListItemUIController characterListItemUIController = p1 as CharacterListItemUIController;
 		if (!(characterListItemUIController == null) && EventOnCharClick != null)
 		{
 			CharacterShowInfo showInfo = characterListItemUIController.ShowInfo;
@@ -109,15 +109,15 @@ public class FriendHelperSettingUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetClosePanelProcess(bool _1)
+	public UIProcess GetClosePanelProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, "Close", _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, "Close", p1));
 	}
 
 	private void ClosePanel()
 	{
 		LockUITask.ShowLockUI(LockUIType.GameLock);
-		m_stateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_stateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			LockUITask.HideLockUI();
 		});

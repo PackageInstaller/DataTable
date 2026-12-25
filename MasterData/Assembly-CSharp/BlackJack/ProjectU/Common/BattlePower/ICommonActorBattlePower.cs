@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common.BattlePower;
 
 public interface ICommonActorBattlePower
 {
-	int _0024dJC();
+	int _0024AKC();
 
-	void _0024DJC();
+	void _0024bKC();
 }

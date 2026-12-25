@@ -37,7 +37,7 @@ public class UnRealSea3DBLZCSceneItemController : UIControllerBase
 		TagRootPosition = m_tagRoot.position;
 	}
 
-	private void OnClick(GameObject _1)
+	private void OnClick(GameObject p1)
 	{
 		if (EventOnClick != null)
 		{
@@ -45,10 +45,10 @@ public class UnRealSea3DBLZCSceneItemController : UIControllerBase
 		}
 	}
 
-	public void SetSceneItemInfo(Camera _1, UnRealSea3DBLZCSceneItemInfo _1)
+	public void SetSceneItemInfo(Camera p1, UnRealSea3DBLZCSceneItemInfo p2)
 	{
-		SceneItemInfo = _1;
-		LayerCamera = _1;
+		SceneItemInfo = p2;
+		LayerCamera = p1;
 	}
 
 	public void UpdateSceneItemState()
@@ -65,44 +65,44 @@ public class UnRealSea3DBLZCSceneItemController : UIControllerBase
 		}
 	}
 
-	public void Interaction(Action _1)
+	public void Interaction(Action p1)
 	{
-		m_sceneRoot.SetActiveSafely(_1: false);
-		m_tagStateCtrl.SetToUIStateExtra("interaction", _1: false, _1: true, delegate
+		m_sceneRoot.SetActiveSafely(p2: false);
+		m_tagStateCtrl.SetToUIStateExtra("interaction", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	public void UnlockOpen(Action _1)
+	public void UnlockOpen(Action p1)
 	{
 		if (null != m_rootCtrl && m_rootCtrl.GetUIStateDescByName("unlockOpen") != null)
 		{
-			m_rootCtrl.SetToUIStateExtra("unlockOpen", _1: false, _1: true, delegate
+			m_rootCtrl.SetToUIStateExtra("unlockOpen", p2: false, p3: true, (bool flag) =>
 			{
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1();
+					p1();
 				}
 			});
 		}
-		else if (_1 != null)
+		else if (p1 != null)
 		{
-			_1();
+			p1();
 		}
 	}
 
-	public void TestForArt(string _1)
+	public void TestForArt(string p1)
 	{
-		if (_1 == "interaction")
+		if (p1 == "interaction")
 		{
 			Interaction(null);
 			return;
 		}
-		m_sceneRoot.SetActiveSafely(_1: true);
-		m_tagStateCtrl.SetToUIStateExtra(_1);
+		m_sceneRoot.SetActiveSafely(p2: true);
+		m_tagStateCtrl.SetToUIStateExtra(p1);
 	}
 }

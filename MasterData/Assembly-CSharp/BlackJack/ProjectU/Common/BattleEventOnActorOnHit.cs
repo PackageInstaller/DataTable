@@ -8,11 +8,11 @@ public class BattleEventOnActorOnHit : BattleEvent
 
 	public int Turn => (int)m_params[2];
 
-	public BattleEventOnActorOnHit(BattleActorChar _1, DamageInfo _1, int _1)
+	public BattleEventOnActorOnHit(BattleActorChar p1, DamageInfo p2, int p3)
 	{
 		m_type = BattleEventType.BattleEventType_OnActorOnHit;
-		m_params[0] = _1;
-		m_params[1] = _1?._0024JyA();
-		m_params[2] = _1;
+		m_params[0] = p1;
+		m_params[1] = p2?._0024DYA();
+		m_params[2] = p3;
 	}
 }

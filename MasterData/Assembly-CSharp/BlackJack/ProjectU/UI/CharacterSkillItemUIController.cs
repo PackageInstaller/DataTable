@@ -60,86 +60,86 @@ public sealed class CharacterSkillItemUIController : UIControllerBase
 
 	public event Action<CharacterSkillItemUIController, IStaticActor> EventOnSkillItemClick;
 
-	public void ShowSkillItemInfo(int _1, SkillTypeEnum _1, SkillStatus _1 = SkillStatus.Learned, bool _1 = true, bool _1 = false, UISkillStatus _1 = UISkillStatus.Unknow, IStaticActor _1 = null)
+	public void ShowSkillItemInfo(int p1, SkillTypeEnum p2, SkillStatus p3 = SkillStatus.Learned, bool p4 = true, bool p5 = false, UISkillStatus p6 = UISkillStatus.Unknow, IStaticActor p7 = null)
 	{
-		m_isShowUnLock = _1;
-		m_skillId = _1;
-		m_skillType = _1;
-		SkillStatus = _1;
-		m_staticActor = _1;
-		uiSkillStatus = ((_1 == UISkillStatus.Unknow) ? ((UISkillStatus)_1) : _1);
-		m_passiveTag.SetActiveSafely(_1: false);
-		SetCheckImgActive(_1: false);
-		if (_1 <= 0)
+		m_isShowUnLock = p5;
+		m_skillId = p1;
+		m_skillType = p2;
+		SkillStatus = p3;
+		m_staticActor = p7;
+		uiSkillStatus = ((p6 == UISkillStatus.Unknow) ? ((UISkillStatus)p3) : p6);
+		m_passiveTag.SetActiveSafely(p2: false);
+		SetCheckImgActive(p1: false);
+		if (p1 <= 0)
 		{
-			m_panelState.SetToUIStateExtra(_1 ? "None" : "None1", true);
+			m_panelState.SetToUIStateExtra(p4 ? "None" : "None1", p2: true);
 			UIUtility.SetImageDefault(m_panelState.gameObject);
 			return;
 		}
-		SkillUIInfo skillUIInfo = new SkillUIInfo(_1, _1);
+		SkillUIInfo skillUIInfo = new SkillUIInfo(p1, p2);
 		m_skillCost = skillUIInfo.m_skillCost;
-		m_skillButtonEx.gameObject.SetActiveSafely(_1: true);
+		m_skillButtonEx.gameObject.SetActiveSafely(p2: true);
 		if (!string.IsNullOrEmpty(skillUIInfo.m_icon))
 		{
-			m_skillIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetEffectSkinSkillIcon(_1, skillUIInfo.m_icon));
+			m_skillIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetEffectSkinSkillIcon(p7, skillUIInfo.m_icon));
 		}
 		UIUtility.SetGameObjectChildrenActive(m_skillCostGroup, skillUIInfo.m_skillCost);
 		if (SkillStatus != SkillStatus.Locked)
 		{
-			m_passiveTag.SetActiveSafely(_1 == SkillTypeEnum.PassiveSkill);
+			m_passiveTag.SetActiveSafely(p2 == SkillTypeEnum.PassiveSkill);
 		}
-		SetSelectActive(_1: false);
+		SetSelectActive(p1: false);
 	}
 
-	public void SetSelectActive(bool _1)
+	public void SetSelectActive(bool p1)
 	{
 		if (uiSkillStatus == UISkillStatus.Unlocked)
 		{
-			m_panelState.SetToUIStateExtra(_1 ? "GreySelect" : "Grey", true);
+			m_panelState.SetToUIStateExtra(p1 ? "GreySelect" : "Grey", p2: true);
 			UIUtility.SetImageGray(m_panelState.gameObject);
 		}
 		else if (uiSkillStatus == UISkillStatus.Locked)
 		{
 			if (!m_isShowUnLock)
 			{
-				m_panelState.SetToUIStateExtra(_1 ? "LockSelect" : "Lock", true);
+				m_panelState.SetToUIStateExtra(p1 ? "LockSelect" : "Lock", p2: true);
 				UIUtility.SetImageDefault(m_panelState.gameObject);
 			}
 			else
 			{
-				m_panelState.SetToUIStateExtra(_1 ? "GreySelect" : "Grey", true);
+				m_panelState.SetToUIStateExtra(p1 ? "GreySelect" : "Grey", p2: true);
 				UIUtility.SetImageGray(m_panelState.gameObject);
 			}
 		}
 		else if (uiSkillStatus == UISkillStatus.LockCondition)
 		{
-			m_panelState.SetToUIStateExtra("LockCondition", true);
+			m_panelState.SetToUIStateExtra("LockCondition", p2: true);
 		}
 		else
 		{
-			m_panelState.SetToUIStateExtra(_1 ? "Select" : "Normal", true);
+			m_panelState.SetToUIStateExtra(p1 ? "Select" : "Normal", p2: true);
 			UIUtility.SetImageDefault(m_panelState.gameObject);
 		}
 	}
 
-	public void SetUnlockCondtion(string _1)
+	public void SetUnlockCondtion(string p1)
 	{
-		m_unlockConditionTxt.SetTextSafely(_1);
+		m_unlockConditionTxt.SetTextSafely(p1);
 	}
 
-	public void SetSkillNoneState(bool _1 = true)
+	public void SetSkillNoneState(bool p1 = true)
 	{
-		m_panelState.SetToUIStateExtra(_1 ? "None" : "None1", true);
+		m_panelState.SetToUIStateExtra(p1 ? "None" : "None1", p2: true);
 	}
 
-	public void SetCostGroupActive(bool _1)
+	public void SetCostGroupActive(bool p1)
 	{
-		m_skillCostGroup.SetActiveSafely(_1);
+		m_skillCostGroup.SetActiveSafely(p1);
 	}
 
-	public void SetCheckImgActive(bool _1)
+	public void SetCheckImgActive(bool p1)
 	{
-		m_checkImage.SetActiveSafely(_1);
+		m_checkImage.SetActiveSafely(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -148,9 +148,9 @@ public sealed class CharacterSkillItemUIController : UIControllerBase
 		SetButtonClickListener("m_skillButtonEx", OnSkillItemCb);
 	}
 
-	private void OnSkillItemCb(UIControllerBase _1)
+	private void OnSkillItemCb(UIControllerBase p1)
 	{
-		CharacterSkillItemUIController characterSkillItemUIController = _1 as CharacterSkillItemUIController;
+		CharacterSkillItemUIController characterSkillItemUIController = p1 as CharacterSkillItemUIController;
 		if ((bool)characterSkillItemUIController && EventOnSkillItemClick != null)
 		{
 			EventOnSkillItemClick(characterSkillItemUIController, m_staticActor);

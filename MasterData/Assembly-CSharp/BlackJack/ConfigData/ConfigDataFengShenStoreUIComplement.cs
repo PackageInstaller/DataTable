@@ -78,7 +78,7 @@ public sealed class ConfigDataFengShenStoreUIComplement : IMessage<ConfigDataFen
 		}
 	}
 
-	public string ChapterDesc => ConfigDataUtils._0024MGb(ChapterDescStrKey);
+	public string ChapterDesc => ConfigDataUtils._0024Shb(ChapterDescStrKey);
 
 	[DebuggerNonUserCode]
 	public string TipsStrKey
@@ -93,7 +93,7 @@ public sealed class ConfigDataFengShenStoreUIComplement : IMessage<ConfigDataFen
 		}
 	}
 
-	public string Tips => ConfigDataUtils._0024MGb(TipsStrKey);
+	public string Tips => ConfigDataUtils._0024Shb(TipsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFengShenStoreUIComplement()
@@ -101,14 +101,14 @@ public sealed class ConfigDataFengShenStoreUIComplement : IMessage<ConfigDataFen
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFengShenStoreUIComplement(ConfigDataFengShenStoreUIComplement _1)
+	public ConfigDataFengShenStoreUIComplement(ConfigDataFengShenStoreUIComplement p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ShowTime_ = _1.ShowTime_;
-		ChapterDescStrKey_ = _1.ChapterDescStrKey_;
-		TipsStrKey_ = _1.TipsStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ShowTime_ = p1.ShowTime_;
+		ChapterDescStrKey_ = p1.ChapterDescStrKey_;
+		TipsStrKey_ = p1.TipsStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -118,39 +118,39 @@ public sealed class ConfigDataFengShenStoreUIComplement : IMessage<ConfigDataFen
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFengShenStoreUIComplement);
+		return Equals(p1 as ConfigDataFengShenStoreUIComplement);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFengShenStoreUIComplement _1)
+	public bool Equals(ConfigDataFengShenStoreUIComplement p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(ShowTime, _1.ShowTime))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(ShowTime, p1.ShowTime))
 		{
 			return false;
 		}
-		if (ChapterDescStrKey != _1.ChapterDescStrKey)
+		if (ChapterDescStrKey != p1.ChapterDescStrKey)
 		{
 			return false;
 		}
-		if (TipsStrKey != _1.TipsStrKey)
+		if (TipsStrKey != p1.TipsStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -187,31 +187,31 @@ public sealed class ConfigDataFengShenStoreUIComplement : IMessage<ConfigDataFen
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ShowTime != 0f)
 		{
-			_1.WriteRawTag(29);
-			_1.WriteFloat(ShowTime);
+			p1.WriteRawTag(29);
+			p1.WriteFloat(ShowTime);
 		}
 		if (ChapterDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(ChapterDescStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(ChapterDescStrKey);
 		}
 		if (TipsStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(TipsStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(TipsStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -243,52 +243,52 @@ public sealed class ConfigDataFengShenStoreUIComplement : IMessage<ConfigDataFen
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFengShenStoreUIComplement _1)
+	public void MergeFrom(ConfigDataFengShenStoreUIComplement p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ShowTime != 0f)
+			if (p1.ShowTime != 0f)
 			{
-				ShowTime = _1.ShowTime;
+				ShowTime = p1.ShowTime;
 			}
-			if (_1.ChapterDescStrKey.Length != 0)
+			if (p1.ChapterDescStrKey.Length != 0)
 			{
-				ChapterDescStrKey = _1.ChapterDescStrKey;
+				ChapterDescStrKey = p1.ChapterDescStrKey;
 			}
-			if (_1.TipsStrKey.Length != 0)
+			if (p1.TipsStrKey.Length != 0)
 			{
-				TipsStrKey = _1.TipsStrKey;
+				TipsStrKey = p1.TipsStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 29u:
-				ShowTime = _1.ReadFloat();
+				ShowTime = p1.ReadFloat();
 				break;
 			case 34u:
-				ChapterDescStrKey = string.Intern(_1.ReadString());
+				ChapterDescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				TipsStrKey = string.Intern(_1.ReadString());
+				TipsStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

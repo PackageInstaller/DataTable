@@ -1,5 +1,24 @@
 [
   {
+    "ID": 724060122,
+    "LifeTime": -1,
+    "PropertiesList": [
+      {
+        "Id": "PropertiesId_TotalDamageSub_D",
+        "Value": 2500
+      }
+    ],
+    "ReplaceRule": "ReplaceRule_Refresh",
+    "LevelMax": 1,
+    "LevelPropertiesMulti": 10000,
+    "Categories": [
+      "BufCategory_None"
+    ],
+    "CanBePreventDisperse": true,
+    "DetachPeriod": "BufDetachPeriod_AfterCastSkill",
+    "TriggerBehaviorType": "TriggerBehaviorType_None"
+  },
+  {
     "ID": 724060123,
     "LifeTime": -1,
     "PropertiesList": [
@@ -2920,7 +2939,7 @@
     "FuncParams": [
       1,
       2,
-      0,
+      700000120,
       1,
       2,
       0
@@ -4477,23 +4496,6 @@
     "FuncParams": [
       101,
       33
-    ],
-    "ReplaceRule": "ReplaceRule_Refresh",
-    "LevelMax": 1,
-    "LevelPropertiesMulti": 10000,
-    "Categories": [
-      "BufCategory_None"
-    ],
-    "CanBePreventDisperse": true,
-    "TriggerBehaviorType": "TriggerBehaviorType_None"
-  },
-  {
-    "ID": 724060323,
-    "LifeTime": -1,
-    "FuncType": "BufFuncType_Zoc",
-    "FuncParams": [
-      101,
-      34
     ],
     "ReplaceRule": "ReplaceRule_Refresh",
     "LevelMax": 1,

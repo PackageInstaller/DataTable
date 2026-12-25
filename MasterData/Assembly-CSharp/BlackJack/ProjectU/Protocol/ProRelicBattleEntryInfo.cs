@@ -200,22 +200,22 @@ public sealed class ProRelicBattleEntryInfo : IMessage<ProRelicBattleEntryInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ProRelicBattleEntryInfo(ProRelicBattleEntryInfo _1)
+	public ProRelicBattleEntryInfo(ProRelicBattleEntryInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		LevelInfos_ = _1.LevelInfos_.Clone();
-		HisTotalDamage_ = _1.HisTotalDamage_.Clone();
-		HisTotalDamageRank_ = _1.HisTotalDamageRank_;
-		HisDamage_ = _1.HisDamage_.Clone();
-		HisDamageRank_ = _1.HisDamageRank_;
-		HisDamageRankCharId_ = _1.HisDamageRankCharId_;
-		HisSkillDamage_ = _1.HisSkillDamage_.Clone();
-		HisSkillRank_ = _1.HisSkillRank_;
-		HisSkillRankCharId_ = _1.HisSkillRankCharId_;
-		StartTime_ = _1.StartTime_;
-		EndTime_ = _1.EndTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		LevelInfos_ = p1.LevelInfos_.Clone();
+		HisTotalDamage_ = p1.HisTotalDamage_.Clone();
+		HisTotalDamageRank_ = p1.HisTotalDamageRank_;
+		HisDamage_ = p1.HisDamage_.Clone();
+		HisDamageRank_ = p1.HisDamageRank_;
+		HisDamageRankCharId_ = p1.HisDamageRankCharId_;
+		HisSkillDamage_ = p1.HisSkillDamage_.Clone();
+		HisSkillRank_ = p1.HisSkillRank_;
+		HisSkillRankCharId_ = p1.HisSkillRankCharId_;
+		StartTime_ = p1.StartTime_;
+		EndTime_ = p1.EndTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -225,71 +225,71 @@ public sealed class ProRelicBattleEntryInfo : IMessage<ProRelicBattleEntryInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRelicBattleEntryInfo);
+		return Equals(p1 as ProRelicBattleEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRelicBattleEntryInfo _1)
+	public bool Equals(ProRelicBattleEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (!LevelInfos_.Equals(_1.LevelInfos_))
+		if (!LevelInfos_.Equals(p1.LevelInfos_))
 		{
 			return false;
 		}
-		if (!HisTotalDamage_.Equals(_1.HisTotalDamage_))
+		if (!HisTotalDamage_.Equals(p1.HisTotalDamage_))
 		{
 			return false;
 		}
-		if (HisTotalDamageRank != _1.HisTotalDamageRank)
+		if (HisTotalDamageRank != p1.HisTotalDamageRank)
 		{
 			return false;
 		}
-		if (!HisDamage_.Equals(_1.HisDamage_))
+		if (!HisDamage_.Equals(p1.HisDamage_))
 		{
 			return false;
 		}
-		if (HisDamageRank != _1.HisDamageRank)
+		if (HisDamageRank != p1.HisDamageRank)
 		{
 			return false;
 		}
-		if (HisDamageRankCharId != _1.HisDamageRankCharId)
+		if (HisDamageRankCharId != p1.HisDamageRankCharId)
 		{
 			return false;
 		}
-		if (!HisSkillDamage_.Equals(_1.HisSkillDamage_))
+		if (!HisSkillDamage_.Equals(p1.HisSkillDamage_))
 		{
 			return false;
 		}
-		if (HisSkillRank != _1.HisSkillRank)
+		if (HisSkillRank != p1.HisSkillRank)
 		{
 			return false;
 		}
-		if (HisSkillRankCharId != _1.HisSkillRankCharId)
+		if (HisSkillRankCharId != p1.HisSkillRankCharId)
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -346,55 +346,55 @@ public sealed class ProRelicBattleEntryInfo : IMessage<ProRelicBattleEntryInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
-		LevelInfos_.WriteTo(_1, _repeated_LevelInfos_codec);
-		HisTotalDamage_.WriteTo(_1, _repeated_HisTotalDamage_codec);
+		LevelInfos_.WriteTo(p1, _repeated_LevelInfos_codec);
+		HisTotalDamage_.WriteTo(p1, _repeated_HisTotalDamage_codec);
 		if (HisTotalDamageRank != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(HisTotalDamageRank);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(HisTotalDamageRank);
 		}
-		HisDamage_.WriteTo(_1, _repeated_HisDamage_codec);
+		HisDamage_.WriteTo(p1, _repeated_HisDamage_codec);
 		if (HisDamageRank != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(HisDamageRank);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(HisDamageRank);
 		}
 		if (HisDamageRankCharId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(HisDamageRankCharId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(HisDamageRankCharId);
 		}
-		HisSkillDamage_.WriteTo(_1, _repeated_HisSkillDamage_codec);
+		HisSkillDamage_.WriteTo(p1, _repeated_HisSkillDamage_codec);
 		if (HisSkillRank != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(HisSkillRank);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(HisSkillRank);
 		}
 		if (HisSkillRankCharId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(HisSkillRankCharId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(HisSkillRankCharId);
 		}
 		if (StartTime != 0L)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt64(StartTime);
+			p1.WriteRawTag(88);
+			p1.WriteInt64(StartTime);
 		}
 		if (EndTime != 0L)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt64(EndTime);
+			p1.WriteRawTag(96);
+			p1.WriteInt64(EndTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -446,96 +446,96 @@ public sealed class ProRelicBattleEntryInfo : IMessage<ProRelicBattleEntryInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRelicBattleEntryInfo _1)
+	public void MergeFrom(ProRelicBattleEntryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Id != 0)
+			if (p1.Id != 0)
 			{
-				Id = _1.Id;
+				Id = p1.Id;
 			}
-			LevelInfos_.Add(_1.LevelInfos_);
-			HisTotalDamage_.Add(_1.HisTotalDamage_);
-			if (_1.HisTotalDamageRank != 0)
+			LevelInfos_.Add(p1.LevelInfos_);
+			HisTotalDamage_.Add(p1.HisTotalDamage_);
+			if (p1.HisTotalDamageRank != 0)
 			{
-				HisTotalDamageRank = _1.HisTotalDamageRank;
+				HisTotalDamageRank = p1.HisTotalDamageRank;
 			}
-			HisDamage_.Add(_1.HisDamage_);
-			if (_1.HisDamageRank != 0)
+			HisDamage_.Add(p1.HisDamage_);
+			if (p1.HisDamageRank != 0)
 			{
-				HisDamageRank = _1.HisDamageRank;
+				HisDamageRank = p1.HisDamageRank;
 			}
-			if (_1.HisDamageRankCharId != 0)
+			if (p1.HisDamageRankCharId != 0)
 			{
-				HisDamageRankCharId = _1.HisDamageRankCharId;
+				HisDamageRankCharId = p1.HisDamageRankCharId;
 			}
-			HisSkillDamage_.Add(_1.HisSkillDamage_);
-			if (_1.HisSkillRank != 0)
+			HisSkillDamage_.Add(p1.HisSkillDamage_);
+			if (p1.HisSkillRank != 0)
 			{
-				HisSkillRank = _1.HisSkillRank;
+				HisSkillRank = p1.HisSkillRank;
 			}
-			if (_1.HisSkillRankCharId != 0)
+			if (p1.HisSkillRankCharId != 0)
 			{
-				HisSkillRankCharId = _1.HisSkillRankCharId;
+				HisSkillRankCharId = p1.HisSkillRankCharId;
 			}
-			if (_1.StartTime != 0L)
+			if (p1.StartTime != 0L)
 			{
-				StartTime = _1.StartTime;
+				StartTime = p1.StartTime;
 			}
-			if (_1.EndTime != 0L)
+			if (p1.EndTime != 0L)
 			{
-				EndTime = _1.EndTime;
+				EndTime = p1.EndTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 18u:
-				LevelInfos_.AddEntriesFrom(_1, _repeated_LevelInfos_codec);
+				LevelInfos_.AddEntriesFrom(p1, _repeated_LevelInfos_codec);
 				break;
 			case 26u:
-				HisTotalDamage_.AddEntriesFrom(_1, _repeated_HisTotalDamage_codec);
+				HisTotalDamage_.AddEntriesFrom(p1, _repeated_HisTotalDamage_codec);
 				break;
 			case 32u:
-				HisTotalDamageRank = _1.ReadInt32();
+				HisTotalDamageRank = p1.ReadInt32();
 				break;
 			case 42u:
-				HisDamage_.AddEntriesFrom(_1, _repeated_HisDamage_codec);
+				HisDamage_.AddEntriesFrom(p1, _repeated_HisDamage_codec);
 				break;
 			case 48u:
-				HisDamageRank = _1.ReadInt32();
+				HisDamageRank = p1.ReadInt32();
 				break;
 			case 56u:
-				HisDamageRankCharId = _1.ReadInt32();
+				HisDamageRankCharId = p1.ReadInt32();
 				break;
 			case 66u:
-				HisSkillDamage_.AddEntriesFrom(_1, _repeated_HisSkillDamage_codec);
+				HisSkillDamage_.AddEntriesFrom(p1, _repeated_HisSkillDamage_codec);
 				break;
 			case 72u:
-				HisSkillRank = _1.ReadInt32();
+				HisSkillRank = p1.ReadInt32();
 				break;
 			case 80u:
-				HisSkillRankCharId = _1.ReadInt32();
+				HisSkillRankCharId = p1.ReadInt32();
 				break;
 			case 88u:
-				StartTime = _1.ReadInt64();
+				StartTime = p1.ReadInt64();
 				break;
 			case 96u:
-				EndTime = _1.ReadInt64();
+				EndTime = p1.ReadInt64();
 				break;
 			}
 		}

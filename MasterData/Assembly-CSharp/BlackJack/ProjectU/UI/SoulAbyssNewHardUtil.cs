@@ -11,12 +11,12 @@ namespace BlackJack.ProjectU.UI;
 
 public static class SoulAbyssNewHardUtil
 {
-	public static bool IsFuncOpen(bool _1 = false)
+	public static bool IsFuncOpen(bool p1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_AbysslChallengeNewHard, out var _2))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_AbysslChallengeNewHard, out var p2))
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_AbysslChallengeNewHard);
 			}
@@ -24,47 +24,47 @@ public static class SoulAbyssNewHardUtil
 		}
 		if (ConfigDataAbysslChallengeExtInfo.Default == null)
 		{
-			_2 = 3101;
-			if (_1)
+			p2 = 3101;
+			if (p1)
 			{
-				TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+				TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			}
 			result = false;
 		}
 		if (ConfigDataAbysslChallengeExtInfo.Default.DT_NewHardStartTime > GameStaticVar.playerContext.GetCurrServerTime())
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_AbyssChallengeNewHardTimeUnlockTip);
 			}
 			result = false;
 		}
-		if (!GameStaticVar.gamePlayer._0024aPD(ConfigDataAbysslChallengeExtInfo.Default.NewHardOpenConds, out _2))
+		if (!GameStaticVar.gamePlayer._0024cQD(ConfigDataAbysslChallengeExtInfo.Default.NewHardOpenConds, out p2))
 		{
-			if (_1)
+			if (p1)
 			{
-				TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+				TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			}
 			result = false;
 		}
 		return result;
 	}
 
-	public static void StartBattle(AbyssChallengeRoundInfo _1, int _1)
+	public static void StartBattle(AbyssChallengeRoundInfo p1, int p2)
 	{
-		ConfigDataAbysslChallengeHalfPartInfo configDataAbysslChallengeHalfPartInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeHalfPartInfo(_1);
+		ConfigDataAbysslChallengeHalfPartInfo configDataAbysslChallengeHalfPartInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeHalfPartInfo(p2);
 		string text = null;
 		if (configDataAbysslChallengeHalfPartInfo.IsFirstHalf)
 		{
-			if (_1.FirstHalfPass)
+			if (p1.FirstHalfPass)
 			{
-				text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulAbyssNewHardFirstHalfRepeatBattleTip);
+				text = ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulAbyssNewHardFirstHalfRepeatBattleTip);
 			}
 		}
 		else
 		{
 			bool flag = true;
-			foreach (int secondFormationCharId in _1.SecondFormationCharIds)
+			foreach (int secondFormationCharId in p1.SecondFormationCharIds)
 			{
 				if (secondFormationCharId == 0)
 				{
@@ -74,28 +74,28 @@ public static class SoulAbyssNewHardUtil
 			}
 			if (!flag)
 			{
-				text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulAbyssNewHardSecondHalfNotSetFormationTip);
+				text = ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulAbyssNewHardSecondHalfNotSetFormationTip);
 			}
 		}
 		if (text != null)
 		{
 			MessageBox.Show(text, () =>
 			{
-				DoStartBattle(_1);
+				DoStartBattle(p2);
 			}, () =>
 			{
 			});
 		}
 		else
 		{
-			DoStartBattle(_1);
+			DoStartBattle(p2);
 		}
 	}
 
-	public static void DoStartBattle(int _1)
+	public static void DoStartBattle(int p1)
 	{
-		ConfigDataAbysslChallengeHalfPartInfo halfPartInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeHalfPartInfo(_1);
-		AbyssChallengeRoundInfo roundInfo = GameStaticVar.gamePlayer._0024CgD();
+		ConfigDataAbysslChallengeHalfPartInfo halfPartInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeHalfPartInfo(p1);
+		AbyssChallengeRoundInfo roundInfo = GameStaticVar.gamePlayer._0024EhD();
 		SoulAbyssNewHardBattleStartNetTask soulAbyssNewHardBattleStartNetTask = new SoulAbyssNewHardBattleStartNetTask(roundInfo.Round, halfPartInfo.IsFirstHalf);
 		soulAbyssNewHardBattleStartNetTask.EventOnStop += (Task task) =>
 		{
@@ -117,11 +117,11 @@ public static class SoulAbyssNewHardUtil
 		soulAbyssNewHardBattleStartNetTask.Start();
 	}
 
-	public static int GetRankIndex(RankingListType _1)
+	public static int GetRankIndex(RankingListType p1)
 	{
 		foreach (ConfigDataAbysslChallengeRankInfo value in ConfigDataLoader.Instance.GetAllConfigDataAbysslChallengeRankInfo().Values)
 		{
-			if (value.NewRankType == _1)
+			if (value.NewRankType == p1)
 			{
 				return value.ID;
 			}
@@ -129,9 +129,9 @@ public static class SoulAbyssNewHardUtil
 		return -1;
 	}
 
-	public static bool IsAchievementComp(int _1)
+	public static bool IsAchievementComp(int p1)
 	{
-		return GameStaticVar.gamePlayer._0024CgD()?.FirstHalfAchievementIds.Contains(_1) ?? false;
+		return GameStaticVar.gamePlayer._0024EhD()?.FirstHalfAchievementIds.Contains(p1) ?? false;
 	}
 
 	public static string GetDropSoulPreviewStr()
@@ -140,7 +140,7 @@ public static class SoulAbyssNewHardUtil
 		{
 			return null;
 		}
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024EhD();
 		if (abyssChallengeRoundInfo == null)
 		{
 			return null;
@@ -152,7 +152,7 @@ public static class SoulAbyssNewHardUtil
 			if (currServerTime < dateTime)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(dropSoalPreview.SoalItemId);
-				return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanHaiYuanJiDropTip), configDataItemInfo.ItemName);
+				return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_HuanHaiYuanJiDropTip), configDataItemInfo.ItemName);
 			}
 		}
 		return null;
@@ -165,7 +165,7 @@ public static class SoulAbyssNewHardUtil
 		{
 			return result;
 		}
-		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024CgD();
+		AbyssChallengeRoundInfo abyssChallengeRoundInfo = GameStaticVar.gamePlayer._0024EhD();
 		if (abyssChallengeRoundInfo == null)
 		{
 			return result;
@@ -178,25 +178,25 @@ public static class SoulAbyssNewHardUtil
 		return result;
 	}
 
-	private static string TimeSpanToString(TimeSpan _1)
+	private static string TimeSpanToString(TimeSpan p1)
 	{
-		string value = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
-		string value2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour);
-		string value3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Minute);
+		string value = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
+		string value2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Hour);
+		string value3 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Minute);
 		StringBuilder stringBuilder = new StringBuilder();
-		if (_1.Days > 0)
+		if (p1.Days > 0)
 		{
-			stringBuilder.Append(_1.Days.ToString());
+			stringBuilder.Append(p1.Days.ToString());
 			stringBuilder.Append(value);
 		}
-		else if (_1.Hours > 0)
+		else if (p1.Hours > 0)
 		{
-			stringBuilder.Append(_1.Hours.ToString());
+			stringBuilder.Append(p1.Hours.ToString());
 			stringBuilder.Append(value2);
 		}
 		else
 		{
-			stringBuilder.Append(Mathf.Max(_1.Minutes, 1));
+			stringBuilder.Append(Mathf.Max(p1.Minutes, 1));
 			stringBuilder.Append(value3);
 		}
 		return stringBuilder.ToString();

@@ -6,37 +6,37 @@ namespace BlackJack.ProjectU.Common;
 public class ClimbTowerCompletedWayPointEventResult
 {
 	[CompilerGenerated]
-	private int _0024QDA;
+	private int _0024IeA;
 
 	[CompilerGenerated]
-	private ClimbTowerEventInfo _0024rDA;
+	private ClimbTowerEventInfo _0024jeA;
 
 	[CompilerGenerated]
-	private ClimbTowerBattleEventResult _0024RDA;
+	private ClimbTowerBattleEventResult _0024JeA;
 
 	[CompilerGenerated]
-	private ClimbTowerTreaureBoxEventResult _0024sDA;
+	private ClimbTowerTreaureBoxEventResult _0024keA;
 
 	[CompilerGenerated]
-	private ClimbTowerTreasureCardDropEventResult _0024SDA;
+	private ClimbTowerTreasureCardDropEventResult _0024KeA;
 
 	[CompilerGenerated]
-	private ClimbTowerChooseEventResult _0024tDA;
+	private ClimbTowerChooseEventResult _0024leA;
 
 	[CompilerGenerated]
-	private List<ClimbTowerWayPointInitInfo> _0024TDA;
+	private List<ClimbTowerWayPointInitInfo> _0024LeA;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024QDA;
+			return _0024IeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QDA = value;
+			_0024IeA = value;
 		}
 	}
 
@@ -45,12 +45,12 @@ public class ClimbTowerCompletedWayPointEventResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024rDA;
+			return _0024jeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rDA = value;
+			_0024jeA = value;
 		}
 	}
 
@@ -59,12 +59,12 @@ public class ClimbTowerCompletedWayPointEventResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024RDA;
+			return _0024JeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RDA = value;
+			_0024JeA = value;
 		}
 	}
 
@@ -73,12 +73,12 @@ public class ClimbTowerCompletedWayPointEventResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024sDA;
+			return _0024keA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sDA = value;
+			_0024keA = value;
 		}
 	}
 
@@ -87,12 +87,12 @@ public class ClimbTowerCompletedWayPointEventResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024SDA;
+			return _0024KeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SDA = value;
+			_0024KeA = value;
 		}
 	}
 
@@ -101,12 +101,12 @@ public class ClimbTowerCompletedWayPointEventResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024tDA;
+			return _0024leA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tDA = value;
+			_0024leA = value;
 		}
 	}
 
@@ -115,12 +115,12 @@ public class ClimbTowerCompletedWayPointEventResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024TDA;
+			return _0024LeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TDA = value;
+			_0024LeA = value;
 		}
 	}
 }

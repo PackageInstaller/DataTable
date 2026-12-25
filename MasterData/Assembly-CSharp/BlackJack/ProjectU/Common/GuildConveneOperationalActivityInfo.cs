@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class GuildConveneOperationalActivityInfo
 {
 	[CompilerGenerated]
-	private int _0024ajA;
+	private int _0024sjA;
 
 	[CompilerGenerated]
-	private ulong _0024AjA;
+	private ulong _0024SjA;
 
 	[CompilerGenerated]
-	private int _0024bjA;
+	private int _0024tjA;
 
 	public int ActivityId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ajA;
+			return _0024sjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ajA = value;
+			_0024sjA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class GuildConveneOperationalActivityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AjA;
+			return _0024SjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AjA = value;
+			_0024SjA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class GuildConveneOperationalActivityInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bjA;
+			return _0024tjA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bjA = value;
+			_0024tjA = value;
 		}
 	}
 }

@@ -63,22 +63,22 @@ public class GuideActionDragCardToGrid : GuideAction
 			m_vertexList.get_Item(i) += m_gridItem.BattleGridDecal.Position;
 		}
 		BattleCardGameHelper.SetEventOnCanDragCardOrRefinerSkill(OnDragCardEnd);
-		Singleton<EventManager>.Instance._0024rNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardDragEnd, OnPlayerPlayedCard);
-		Singleton<EventManager>.Instance._0024wNb(EventID.GuideDragActorToGrid, handCardItemUIByCardId.gameObject, m_vertexList);
+		Singleton<EventManager>.Instance._0024xob<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardDragEnd, OnPlayerPlayedCard);
+		Singleton<EventManager>.Instance._0024cOb(EventID.GuideDragActorToGrid, handCardItemUIByCardId.gameObject, m_vertexList);
 	}
 
-	private void OnPlayerPlayedCard(BattleSouShenHandItemRootUI _1, Vector2 _1)
+	private void OnPlayerPlayedCard(BattleSouShenHandItemRootUI p1, Vector2 p2)
 	{
-		if (_1.m_cardInstanceInfo.CardConfigId == m_cardId && m_canEnd)
+		if (p1.m_cardInstanceInfo.CardConfigId == m_cardId && m_canEnd)
 		{
 			End();
 		}
 	}
 
-	private bool OnDragCardEnd(Grid2D _1)
+	private bool OnDragCardEnd(Grid2D p1)
 	{
 		m_canEnd = false;
-		if (m_grid.X == _1.X && m_grid.Y == _1.Y)
+		if (m_grid.X == p1.X && m_grid.Y == p1.Y)
 		{
 			m_canEnd = true;
 			return true;
@@ -90,13 +90,13 @@ public class GuideActionDragCardToGrid : GuideAction
 	{
 		base.OnEnd();
 		BattleCardGameHelper.SetEventOnCanDragCardOrRefinerSkill(null);
-		Singleton<EventManager>.Instance._0024vNb(EventID.GuideDragActorToGridEnd);
-		Singleton<EventManager>.Instance._0024TNb<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardDragEnd, OnPlayerPlayedCard);
+		Singleton<EventManager>.Instance._0024bOb(EventID.GuideDragActorToGridEnd);
+		Singleton<EventManager>.Instance._0024Zob<BattleSouShenHandItemRootUI, Vector2>(EventID.SouShenBattleHandCardDragEnd, OnPlayerPlayedCard);
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
-		base.OnTick(_1);
+		base.OnTick(p1);
 		if (m_cardItem.transform.position != m_preCardPos || m_gridCardPos != m_gridItem.BattleGridDecal.Position)
 		{
 			m_preCardPos = m_cardItem.transform.position;
@@ -107,7 +107,7 @@ public class GuideActionDragCardToGrid : GuideAction
 			{
 				m_vertexList.get_Item(i) += m_gridItem.BattleGridDecal.Position;
 			}
-			Singleton<EventManager>.Instance._0024wNb(EventID.GuideDragActorToGrid, m_cardItem, m_vertexList);
+			Singleton<EventManager>.Instance._0024cOb(EventID.GuideDragActorToGrid, m_cardItem, m_vertexList);
 		}
 	}
 }

@@ -133,42 +133,42 @@ public class CampCharacterHud : UIControllerBase, IPointerClickHandler, IEventSy
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_imgMaster.SetActiveSafely(_1: true);
-		m_imgBranch.SetActiveSafely(_1: true);
-		m_imgChat.SetActiveSafely(_1: true);
-		m_imgAsk.SetActiveSafely(_1: true);
-		m_imgThink.SetActiveSafely(_1: true);
-		m_imgFood.SetActiveSafely(_1: true);
-		m_imgFood1.SetActiveSafely(_1: true);
-		m_imgShrine.SetActiveSafely(_1: true);
-		m_imgShrineBonus.SetActiveSafely(_1: true);
-		m_imgShrineWait.SetActiveSafely(_1: true);
-		m_imgDreamSeal.SetActiveSafely(_1: true);
-		m_imgQuestion.SetActiveSafely(_1: true);
-		m_imgShrineAccBonus.SetActiveSafely(_1: true);
+		m_imgMaster.SetActiveSafely(p2: true);
+		m_imgBranch.SetActiveSafely(p2: true);
+		m_imgChat.SetActiveSafely(p2: true);
+		m_imgAsk.SetActiveSafely(p2: true);
+		m_imgThink.SetActiveSafely(p2: true);
+		m_imgFood.SetActiveSafely(p2: true);
+		m_imgFood1.SetActiveSafely(p2: true);
+		m_imgShrine.SetActiveSafely(p2: true);
+		m_imgShrineBonus.SetActiveSafely(p2: true);
+		m_imgShrineWait.SetActiveSafely(p2: true);
+		m_imgDreamSeal.SetActiveSafely(p2: true);
+		m_imgQuestion.SetActiveSafely(p2: true);
+		m_imgShrineAccBonus.SetActiveSafely(p2: true);
 		if (m_focusObj != null)
 		{
-			m_focusObj.SetActiveSafely(_1: true);
+			m_focusObj.SetActiveSafely(p2: true);
 		}
 	}
 
-	public void ShowChr(CampCharacter _1)
+	public void ShowChr(CampCharacter p1)
 	{
-		m_owner = _1;
+		m_owner = p1;
 		m_owner.Hud = this;
 		m_bShow = false;
 		UpdateDialogHud();
 	}
 
-	public void StartShow(bool _1)
+	public void StartShow(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_showstarttimer = UnityEngine.Random.Range(0f, 1f) + 0.5f;
-			m_mainRoot.SetActiveSafely(_1: true);
+			m_mainRoot.SetActiveSafely(p2: true);
 			if (m_CurShowHudObj != null)
 			{
-				m_CurShowHudObj.SetActiveSafely(_1: false);
+				m_CurShowHudObj.SetActiveSafely(p2: false);
 			}
 		}
 		else
@@ -176,16 +176,16 @@ public class CampCharacterHud : UIControllerBase, IPointerClickHandler, IEventSy
 			m_showstarttimer = 0f;
 			if (!m_mainRoot.activeSelf)
 			{
-				m_mainRoot.SetActiveSafely(_1: true);
+				m_mainRoot.SetActiveSafely(p2: true);
 				if (m_CurShowHudObj != null)
 				{
-					m_CurShowHudObj.SetActiveSafely(_1: false);
+					m_CurShowHudObj.SetActiveSafely(p2: false);
 				}
 				m_showstarttimer = UnityEngine.Random.Range(0f, 0.6f) + 0.3f;
 			}
 			else if (m_CurShowHudObj != null)
 			{
-				m_CurShowHudObj.SetActiveSafely(_1: true);
+				m_CurShowHudObj.SetActiveSafely(p2: true);
 				CommonUIStateController component = m_CurShowHudObj.GetComponent<CommonUIStateController>();
 				if (component != null && component.GetUIStateDescByName("Standby") != null)
 				{
@@ -257,37 +257,37 @@ public class CampCharacterHud : UIControllerBase, IPointerClickHandler, IEventSy
 		}
 		else
 		{
-			m_objChatPopMsg.SetActiveSafely(_1: false);
+			m_objChatPopMsg.SetActiveSafely(p2: false);
 		}
 		UpdateDialogHud();
-		StartShow(_1: false);
+		StartShow(p1: false);
 		m_refreshPopMsgTimer = 0f;
 	}
 
-	public void Show(bool _1)
+	public void Show(bool p1)
 	{
-		m_bShow = _1;
-		m_mainRoot.SetActiveSafely(_1);
+		m_bShow = p1;
+		m_mainRoot.SetActiveSafely(p1);
 	}
 
 	public void UpdateDialogHud()
 	{
-		m_imgMaster.SetActiveSafely(_1: false);
-		m_imgBranch.SetActiveSafely(_1: false);
-		m_imgChat.SetActiveSafely(_1: false);
-		m_imgAsk.SetActiveSafely(_1: false);
-		m_imgThink.SetActiveSafely(_1: false);
-		m_imgFood.SetActiveSafely(_1: false);
-		m_imgFood1.SetActiveSafely(_1: false);
-		m_imgShrine.SetActiveSafely(_1: false);
-		m_imgShrineBonus.SetActiveSafely(_1: false);
-		m_imgShrineWait.SetActiveSafely(_1: false);
-		m_imgDreamSeal.SetActiveSafely(_1: false);
-		m_imgQuestion.SetActiveSafely(_1: false);
-		m_imgShrineAccBonus.SetActiveSafely(_1: false);
+		m_imgMaster.SetActiveSafely(p2: false);
+		m_imgBranch.SetActiveSafely(p2: false);
+		m_imgChat.SetActiveSafely(p2: false);
+		m_imgAsk.SetActiveSafely(p2: false);
+		m_imgThink.SetActiveSafely(p2: false);
+		m_imgFood.SetActiveSafely(p2: false);
+		m_imgFood1.SetActiveSafely(p2: false);
+		m_imgShrine.SetActiveSafely(p2: false);
+		m_imgShrineBonus.SetActiveSafely(p2: false);
+		m_imgShrineWait.SetActiveSafely(p2: false);
+		m_imgDreamSeal.SetActiveSafely(p2: false);
+		m_imgQuestion.SetActiveSafely(p2: false);
+		m_imgShrineAccBonus.SetActiveSafely(p2: false);
 		if (m_focusObj != null)
 		{
-			m_focusObj.SetActiveSafely(_1: false);
+			m_focusObj.SetActiveSafely(p2: false);
 		}
 		m_CurShowHudObj = null;
 		if (m_owner is CampCharacterFood)
@@ -350,11 +350,11 @@ public class CampCharacterHud : UIControllerBase, IPointerClickHandler, IEventSy
 		CommonUIStateController component = m_objChatPopMsg.GetComponent<CommonUIStateController>();
 		if (component != null)
 		{
-			component.SetToUIStateExtra("Close", true);
+			component.SetToUIStateExtra("Close", p2: true);
 		}
 		else
 		{
-			m_objChatPopMsg.SetActiveSafely(_1: false);
+			m_objChatPopMsg.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -376,34 +376,34 @@ public class CampCharacterHud : UIControllerBase, IPointerClickHandler, IEventSy
 		}
 		else
 		{
-			if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Appoint, _1: false))
+			if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Appoint, p2: false))
 			{
 				return;
 			}
 			m_CurShowHudObj = m_imgFood;
-			if (GameStaticVar.gamePlayer._0024Atd() == null || GameStaticVar.gamePlayer._0024Atd().AppointInfoId == 0)
+			if (GameStaticVar.gamePlayer._0024Cud() == null || GameStaticVar.gamePlayer._0024Cud().AppointInfoId == 0)
 			{
 				component.SetToUIStateExtra("HintGroup");
 				return;
 			}
 			component.SetToUIStateExtra("WaitGroup");
-			AppointUtils.GetAppointImage(out var );
-			AppointUtils.GetAppointPercent(out var _2);
-			m_foodItemProgress.fillAmount = _2;
-			if (!string.IsNullOrEmpty())
+			AppointUtils.GetAppointImage(out var p);
+			AppointUtils.GetAppointPercent(out var p2);
+			m_foodItemProgress.fillAmount = p2;
+			if (!string.IsNullOrEmpty(p))
 			{
-				m_foodItemImage.sprite = AssetUtility.GetSprite();
+				m_foodItemImage.sprite = AssetUtility.GetSprite(p);
 			}
-			bool flag = GameStaticVar.gamePlayer._0024Atd().State == AppointState.Complete && _2 < 1f;
+			bool flag = GameStaticVar.gamePlayer._0024Cud().State == AppointState.Complete && p2 < 1f;
 			component.SetToUIStateExtra(flag ? "Full" : "WaitGroup");
 		}
 	}
 
-	private void UpdateRectTransform(float _1)
+	private void UpdateRectTransform(float p1)
 	{
 		if (CampMapTask.Instance == null || CampMapTask.Instance.CampCamera == null)
 		{
-			if (_1 == 0f)
+			if (p1 == 0f)
 			{
 				bUpdateImm = true;
 			}
@@ -415,7 +415,7 @@ public class CampCharacterHud : UIControllerBase, IPointerClickHandler, IEventSy
 				return;
 			}
 			Vector3 vector;
-			if (_1 != 0f && !bUpdateImm)
+			if (p1 != 0f && !bUpdateImm)
 			{
 				float num = 0.02f;
 				float num2 = 0.001f;
@@ -429,7 +429,7 @@ public class CampCharacterHud : UIControllerBase, IPointerClickHandler, IEventSy
 							m_lerptimer = 0.2f;
 						}
 						vector = Vector3.Lerp(m_lastposition, m_owner.HudRoot.position, 0.2f);
-						m_lerptimer -= _1;
+						m_lerptimer -= p1;
 					}
 					else
 					{
@@ -487,9 +487,9 @@ public class CampCharacterHud : UIControllerBase, IPointerClickHandler, IEventSy
 		}
 	}
 
-	private void ShowPopMsg(int _1, Dictionary<string, string> _1 = null)
+	private void ShowPopMsg(int p1, Dictionary<string, string> p2 = null)
 	{
-		ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(_1);
+		ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(p1);
 		if (configDataDialogueInfo == null)
 		{
 			return;
@@ -501,16 +501,16 @@ public class CampCharacterHud : UIControllerBase, IPointerClickHandler, IEventSy
 		}
 		else
 		{
-			m_objChatPopMsg.SetActiveSafely(_1: true);
+			m_objChatPopMsg.SetActiveSafely(p2: true);
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
-			m_txtChatPopMsg.text = ConfigDataUtils._0024MGb(configDataDialogueInfo.WordsStrKey);
+			m_txtChatPopMsg.text = ConfigDataUtils._0024Shb(configDataDialogueInfo.WordsStrKey);
 		}
 		else
 		{
-			string text = ConfigDataUtils._0024MGb(configDataDialogueInfo.WordsStrKey);
-			foreach (KeyValuePair<string, string> item in _1)
+			string text = ConfigDataUtils._0024Shb(configDataDialogueInfo.WordsStrKey);
+			foreach (KeyValuePair<string, string> item in p2)
 			{
 				text = text.Replace(item.Key, item.Value);
 			}
@@ -520,10 +520,10 @@ public class CampCharacterHud : UIControllerBase, IPointerClickHandler, IEventSy
 		{
 			AudioPlayUtility.PlaySpeechSound(configDataDialogueInfo.Voice);
 		}
-		m_mainRoot.SetActiveSafely(_1: false);
+		m_mainRoot.SetActiveSafely(p2: false);
 	}
 
-	private void ShowPopMsg(string _1, Dictionary<string, string> _1 = null)
+	private void ShowPopMsg(string p1, Dictionary<string, string> p2 = null)
 	{
 		CommonUIStateController component = m_objChatPopMsg.GetComponent<CommonUIStateController>();
 		if (component != null)
@@ -532,40 +532,40 @@ public class CampCharacterHud : UIControllerBase, IPointerClickHandler, IEventSy
 		}
 		else
 		{
-			m_objChatPopMsg.SetActiveSafely(_1: true);
+			m_objChatPopMsg.SetActiveSafely(p2: true);
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
-			m_txtChatPopMsg.text = _1;
+			m_txtChatPopMsg.text = p1;
 		}
 		else
 		{
-			foreach (KeyValuePair<string, string> item in _1)
+			foreach (KeyValuePair<string, string> item in p2)
 			{
-				_1 = _1.Replace(item.Key, item.Value);
+				p1 = p1.Replace(item.Key, item.Value);
 			}
-			m_txtChatPopMsg.text = _1;
+			m_txtChatPopMsg.text = p1;
 		}
-		m_mainRoot.SetActiveSafely(_1: false);
+		m_mainRoot.SetActiveSafely(p2: false);
 	}
 
-	public void ShowCustomPopMsg(int _1, Dictionary<string, string> _1)
+	public void ShowCustomPopMsg(int p1, Dictionary<string, string> p2)
 	{
 		m_refreshPopMsgTimer = 0f;
-		ShowPopMsg(_1, _1);
+		ShowPopMsg(p1, p2);
 	}
 
-	public void ShowCustomPopMsg(string _1, Dictionary<string, string> _1)
+	public void ShowCustomPopMsg(string p1, Dictionary<string, string> p2)
 	{
 		m_refreshPopMsgTimer = 0f;
-		ShowPopMsg(_1, _1);
+		ShowPopMsg(p1, p2);
 	}
 
-	public void ShowFocusState(bool _1)
+	public void ShowFocusState(bool p1)
 	{
 		if (m_focusObj != null)
 		{
-			m_focusObj.SetActiveSafely(_1);
+			m_focusObj.SetActiveSafely(p1);
 		}
 	}
 
@@ -591,13 +591,13 @@ public class CampCharacterHud : UIControllerBase, IPointerClickHandler, IEventSy
 			CommonUIStateController uistate = m_CurShowHudObj.GetComponent<CommonUIStateController>();
 			if (uistate != null && uistate.GetUIStateDescByName("Show") != null)
 			{
-				uistate.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+				uistate.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 				{
 					uistate.SetToUIStateExtra("Standby");
 				});
-				m_CurShowHudObj.SetActiveSafely(_1: true);
+				m_CurShowHudObj.SetActiveSafely(p2: true);
 			}
-			m_CurShowHudObj.SetActiveSafely(_1: true);
+			m_CurShowHudObj.SetActiveSafely(p2: true);
 		}
 		else if (m_objChatPopMsg.activeSelf)
 		{
@@ -614,7 +614,7 @@ public class CampCharacterHud : UIControllerBase, IPointerClickHandler, IEventSy
 		base.OnDestroy();
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		Debug.Log("OnClickHud");
 		if (m_owner != null)

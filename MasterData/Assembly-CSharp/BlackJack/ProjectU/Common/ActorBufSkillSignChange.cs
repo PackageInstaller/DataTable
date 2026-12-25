@@ -4,43 +4,43 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufSkillSignChange : ActorBufBase
 {
-	private readonly ActorSign _0024gj;
+	private readonly ActorSign _0024Gj;
 
-	public ActorSign ChangedSign => _0024gj;
+	public ActorSign ChangedSign => _0024Gj;
 
-	public ActorBufSkillSignChange(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufSkillSignChange(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
-		_0024gj = (ActorSign)_1.FuncParams.get_Item(0);
+		_0024Gj = (ActorSign)p2.FuncParams.get_Item(0);
 	}
 
-	public override void _0024IkC(BattleActorChar _1)
+	public override void _0024glC(BattleActorChar p1)
 	{
-		base._0024IkC(_1);
-		if (!_0024es())
+		base._0024glC(p1);
+		if (!_0024fs())
 		{
 			return;
 		}
-		foreach (ActorSkillBase item in m_owner._0024fhC())
+		foreach (ActorSkillBase item in m_owner._0024biC())
 		{
-			item._0024gdA(_0024gj);
+			item._0024ldA(_0024Gj);
 		}
 	}
 
-	public override void _0024LkC()
+	public override void _0024jlC()
 	{
-		base._0024LkC();
-		if (!_0024es())
+		base._0024jlC();
+		if (!_0024fs())
 		{
 			return;
 		}
-		foreach (ActorSkillBase item in m_owner._0024fhC())
+		foreach (ActorSkillBase item in m_owner._0024biC())
 		{
-			item._0024gdA(null);
+			item._0024ldA(null);
 		}
 	}
 
-	protected bool _0024es()
+	protected bool _0024fs()
 	{
 		if (m_confInfo.FuncParams.Count > 1)
 		{
@@ -49,7 +49,7 @@ public class ActorBufSkillSignChange : ActorBufBase
 		return false;
 	}
 
-	public bool _0024Es()
+	public bool _0024Fs()
 	{
 		if (m_confInfo.FuncParams.Count > 2)
 		{

@@ -23,14 +23,14 @@ public class RiftYongBingPanelUIController : UIControllerBase
 		m_adjustComponent = m_detailRoot.AddComponent<PopWindowPositionAdjustComponent>();
 	}
 
-	public void InitPanel(Vector2 _1, GameObject _1)
+	public void InitPanel(Vector2 p1, GameObject p2)
 	{
-		m_adjustComponent.Init(_1);
-		m_adjustComponent.AdjustPosition(_1);
+		m_adjustComponent.Init(p1);
+		m_adjustComponent.AdjustPosition(p2);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 }

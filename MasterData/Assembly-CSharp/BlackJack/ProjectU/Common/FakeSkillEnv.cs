@@ -7,127 +7,127 @@ namespace BlackJack.ProjectU.Common;
 
 public class FakeSkillEnv : ISkillEnv
 {
-	private readonly IBattleActorEnv _0024gP;
+	private readonly IBattleActorEnv _0024qP;
 
-	private readonly BattleActorChar _0024GP;
+	private readonly BattleActorChar _0024QP;
 
-	private IPropertiesGet _0024hP;
+	private IPropertiesGet _0024rP;
 
-	public FakeSkillEnv(BattleActorChar _1, PropertiesCache _1, bool _1)
+	public FakeSkillEnv(BattleActorChar p1, PropertiesCache p2, bool p3)
 	{
-		_0024GP = _1;
-		_0024gP = ((IBattleActorCompOwner)_0024GP)._0024qsC();
-		if (_1)
+		_0024QP = p1;
+		_0024qP = ((IBattleActorCompOwner)_0024QP)._0024OtC();
+		if (p3)
 		{
-			_0024hP = _1;
+			_0024rP = p2;
 		}
 		else
 		{
-			_0024hP = ((IBattleActorCompOwner)_0024GP)._0024RsC();
+			_0024rP = ((IBattleActorCompOwner)_0024QP)._0024qtC();
 		}
 	}
 
-	public IBattleActorEnv _0024gQC()
+	public IBattleActorEnv _0024ERC()
 	{
-		return _0024gP;
+		return _0024qP;
 	}
 
-	public bool _0024VTC(BattleActorBase _1)
+	public bool _0024wUC(BattleActorBase p1)
 	{
-		BattleTeamType battleTeamType = _0024GP._0024gFC();
-		BattleTeamType battleTeamType2 = _1._0024gFC();
-		return BattleTeamTypeRelationship._0024HyA(battleTeamType, battleTeamType2);
+		BattleTeamType p2 = _0024QP._0024BGC();
+		BattleTeamType p3 = p1._0024BGC();
+		return BattleTeamTypeRelationship._0024BYA(p2, p3);
 	}
 
-	public bool _0024wTC(BattleActorBase _1)
+	public bool _0024WUC(BattleActorBase p1)
 	{
-		BattleTeamType battleTeamType = _0024GP._0024gFC();
-		BattleTeamType battleTeamType2 = _1._0024gFC();
-		return !BattleTeamTypeRelationship._0024HyA(battleTeamType, battleTeamType2);
+		BattleTeamType p2 = _0024QP._0024BGC();
+		BattleTeamType p3 = p1._0024BGC();
+		return !BattleTeamTypeRelationship._0024BYA(p2, p3);
 	}
 
-	public bool _0024WTC(BattleActorBase _1)
+	public bool _0024xUC(BattleActorBase p1)
 	{
-		return _1._0024aFC() != BattleActorType.Invalid;
+		return p1._0024VgC() != BattleActorType.Invalid;
 	}
 
-	public void _0024xTC(IEnumerator _1)
+	public void _0024XUC(IEnumerator p1)
 	{
-		_0024gQC()._0024pfd(_1);
+		_0024ERC()._0024rgd(p1);
 	}
 
-	public List<ActorBufBase> _0024XTC(BufFuncType _1)
+	public List<ActorBufBase> _0024yUC(BufFuncType p1)
 	{
-		return _0024GP._0024RgC(_1);
+		return _0024QP._0024NhC(p1);
 	}
 
-	public List<ActorBufBase> _0024yTC()
+	public List<ActorBufBase> _0024YUC()
 	{
-		return _0024GP._0024PgC();
+		return _0024QP._0024LhC();
 	}
 
-	public ActorSkillBase _0024YTC(int _1)
+	public ActorSkillBase _0024zUC(int p1)
 	{
-		return ActorSkillFactory._0024xfA(_1, this);
+		return ActorSkillFactory._0024CFA(p1, this);
 	}
 
-	public BattleGrid _0024zTC(Grid2D _1)
+	public BattleGrid _0024ZUC(Grid2D p1)
 	{
-		return ((IBattleActorCompOwner)_0024GP)._0024qsC()._0024tEd(_1);
+		return ((IBattleActorCompOwner)_0024QP)._0024OtC()._0024vFd(p1);
 	}
 
-	public BattleGrid _0024ZTC(int _1, int _1)
+	public BattleGrid _0024avC(int p1, int p2)
 	{
-		return ((IBattleActorCompOwner)_0024GP)._0024qsC()._0024jzc(_1, _1);
+		return ((IBattleActorCompOwner)_0024QP)._0024OtC()._0024eaC(p1, p2);
 	}
 
-	public BattleGrid[,] _0024lQC()
+	public BattleGrid[,] _0024JRC()
 	{
-		return ((IBattleActorCompOwner)_0024GP)._0024qsC()._0024idd();
+		return ((IBattleActorCompOwner)_0024QP)._0024OtC()._0024ked();
 	}
 
-	public BattleActorChar _0024auC()
+	public BattleActorChar _0024AvC()
 	{
-		return _0024GP;
+		return _0024QP;
 	}
 
-	public BattleActorBase _0024AuC()
+	public BattleActorBase _0024bvC()
 	{
-		return _0024GP;
+		return _0024QP;
 	}
 
-	public ListUsePool<BattleGrid> _0024buC(BattleGrid _1, SkillFormType _1, BattleDir? _1, bool _1 = false, bool _1 = false, int _1 = 0)
+	public ListUsePool<BattleGrid> _0024BvC(BattleGrid p1, SkillFormType p2, BattleDir? p3, bool p4 = false, bool p5 = false, int p6 = 0)
 	{
-		return SkillFormHelper._0024by(((IBattleActorCompOwner)_0024GP)._0024qsC(), _1, _1, _1, _1, _1, _1);
+		return SkillFormHelper._0024Dy(((IBattleActorCompOwner)_0024QP)._0024OtC(), p1, p2, p3, p4, p5, p6);
 	}
 
-	public ListUsePool<BattleGrid> _0024BuC(BattleGrid _1, SkillFormType _1, BattleDir? _1)
+	public ListUsePool<BattleGrid> _0024cvC(BattleGrid p1, SkillFormType p2, BattleDir? p3)
 	{
-		return SkillFormHelper._0024By(((IBattleActorCompOwner)_0024GP)._0024qsC(), _1, _1, _1);
+		return SkillFormHelper._0024ey(((IBattleActorCompOwner)_0024QP)._0024OtC(), p1, p2, p3);
 	}
 
-	public void _0024cuC(ActionProcess _1)
+	public void _0024CvC(ActionProcess p1)
 	{
-		((IBattleActorCompOwner)_0024GP)._0024usC()._0024cuC(_1);
+		((IBattleActorCompOwner)_0024QP)._0024StC()._0024CvC(p1);
 	}
 
-	public void _0024CuC(IEnumerable<ActionProcess> _1)
+	public void _0024dvC(IEnumerable<ActionProcess> p1)
 	{
-		((IBattleActorCompOwner)_0024GP)._0024usC()._0024CuC(_1);
+		((IBattleActorCompOwner)_0024QP)._0024StC()._0024dvC(p1);
 	}
 
-	public void _0024duC()
+	public void _0024DvC()
 	{
-		_0024gP._0024ked();
+		_0024qP._0024mfd();
 	}
 
-	public void _0024DuC(LogicEvent _1)
+	public void _0024evC(LogicEvent p1)
 	{
-		_0024GP._0024sFC(_1);
+		_0024QP._0024NGC(p1);
 	}
 
-	public IPropertiesGet _0024PQC(ActorSkillBase _1)
+	public IPropertiesGet _0024oRC(ActorSkillBase p1)
 	{
-		return _0024hP;
+		return _0024rP;
 	}
 }

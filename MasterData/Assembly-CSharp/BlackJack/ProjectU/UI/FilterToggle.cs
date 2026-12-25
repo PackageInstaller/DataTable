@@ -42,7 +42,7 @@ public class FilterToggle : UIToggleItemBase
 		m_toggle.onValueChanged.AddListener(OnToggleChange);
 	}
 
-	public void OnToggleChange(bool _1)
+	public void OnToggleChange(bool p1)
 	{
 		if (!m_isToggleLocked)
 		{
@@ -50,12 +50,12 @@ public class FilterToggle : UIToggleItemBase
 		}
 	}
 
-	public override void SetSelected(bool _1, bool _1 = true)
+	public override void SetSelected(bool p1, bool p2 = true)
 	{
 		m_isToggleLocked = true;
-		m_toggle.isOn = _1;
-		m_toggle.SetIsOn(_1);
+		m_toggle.isOn = p1;
+		m_toggle.SetIsOn(p1);
 		m_isToggleLocked = false;
-		base.SetSelected(_1, _1);
+		base.SetSelected(p1, p2);
 	}
 }

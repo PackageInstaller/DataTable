@@ -69,46 +69,46 @@ public class CommandLineModuleScene : CommandLineModule
 		CommandLineCore.Print(stringBuilder.ToString());
 	}
 
-	public void ReloadScene(string[] _1)
+	public void ReloadScene(string[] p1)
 	{
 		UnityEngine.SceneManagement.SceneManager.LoadScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex);
 	}
 
-	public void LoadScene(string[] _1)
+	public void LoadScene(string[] p1)
 	{
 		try
 		{
-			UnityEngine.SceneManagement.SceneManager.LoadScene(int.Parse(_1[2]));
+			UnityEngine.SceneManagement.SceneManager.LoadScene(int.Parse(p1[2]));
 		}
 		catch (Exception)
 		{
-			UnityEngine.SceneManagement.SceneManager.LoadScene(_1[2]);
+			UnityEngine.SceneManagement.SceneManager.LoadScene(p1[2]);
 		}
 	}
 
-	public void LoadNextScene(string[] _1)
+	public void LoadNextScene(string[] p1)
 	{
 		UnityEngine.SceneManagement.SceneManager.LoadScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex + 1);
 	}
 
-	public void LoadPreviousScene(string[] _1)
+	public void LoadPreviousScene(string[] p1)
 	{
 		UnityEngine.SceneManagement.SceneManager.LoadScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex - 1);
 	}
 
-	public void SceneIndex(string[] _1)
+	public void SceneIndex(string[] p1)
 	{
 		CommandLineCore.Print("Current scene index: " + UnityEngine.SceneManagement.SceneManager.GetActiveScene().buildIndex);
 	}
 
-	public void EnterBattle(string[] _1)
+	public void EnterBattle(string[] p1)
 	{
 		try
 		{
-			int num = int.Parse(_1[2]);
-			if (ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(num) != null)
+			int p2 = int.Parse(p1[2]);
+			if (ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p2) != null)
 			{
-				Singleton<BattleManager>.Instance.StartBattle(num);
+				Singleton<BattleManager>.Instance.StartBattle(p2);
 			}
 		}
 		catch (Exception ex)
@@ -117,11 +117,11 @@ public class CommandLineModuleScene : CommandLineModule
 		}
 	}
 
-	public void EnterDialog(string[] _1)
+	public void EnterDialog(string[] p1)
 	{
 		try
 		{
-			DialogUITask.StartDialogUITask(int.Parse(_1[2]));
+			DialogUITask.StartDialogUITask(int.Parse(p1[2]));
 		}
 		catch (Exception ex)
 		{
@@ -129,7 +129,7 @@ public class CommandLineModuleScene : CommandLineModule
 		}
 	}
 
-	public void ResetWithdrawTimes(string[] _1)
+	public void ResetWithdrawTimes(string[] p1)
 	{
 		try
 		{
@@ -144,11 +144,11 @@ public class CommandLineModuleScene : CommandLineModule
 		}
 	}
 
-	public void CollectInstantiate(string[] _1)
+	public void CollectInstantiate(string[] p1)
 	{
 		try
 		{
-			GameObjectInstanteUtil.DumpGameObjectInfo(int.Parse(_1[2]));
+			GameObjectInstanteUtil.DumpGameObjectInfo(int.Parse(p1[2]));
 		}
 		catch (Exception ex)
 		{
@@ -156,11 +156,11 @@ public class CommandLineModuleScene : CommandLineModule
 		}
 	}
 
-	public void DebugClimbTower(string[] _1)
+	public void DebugClimbTower(string[] p1)
 	{
 		try
 		{
-			XuanYuanSwordTowerEvents.m_showDebugInfo = int.Parse(_1[2]);
+			XuanYuanSwordTowerEvents.m_showDebugInfo = int.Parse(p1[2]);
 		}
 		catch (Exception ex)
 		{
@@ -168,11 +168,11 @@ public class CommandLineModuleScene : CommandLineModule
 		}
 	}
 
-	public void DebugGuildBattleStageInfo(string[] _1)
+	public void DebugGuildBattleStageInfo(string[] p1)
 	{
 		try
 		{
-			GuildBattleMainUIUtil.m_showDebugInfo = int.Parse(_1[2]);
+			GuildBattleMainUIUtil.m_showDebugInfo = int.Parse(p1[2]);
 		}
 		catch (Exception ex)
 		{
@@ -180,12 +180,12 @@ public class CommandLineModuleScene : CommandLineModule
 		}
 	}
 
-	public void DebugFogInfo(string[] _1)
+	public void DebugFogInfo(string[] p1)
 	{
 		try
 		{
-			int uSEInstacing = int.Parse(_1[2]);
-			int dRAWEveryFrame = int.Parse(_1[3]);
+			int uSEInstacing = int.Parse(p1[2]);
+			int dRAWEveryFrame = int.Parse(p1[3]);
 			FogOfWarPass.USEInstacing = uSEInstacing;
 			FogOfWarPass.DRAWEveryFrame = dRAWEveryFrame;
 		}
@@ -195,7 +195,7 @@ public class CommandLineModuleScene : CommandLineModule
 		}
 	}
 
-	public void OpenGmConfigDataUI(string[] _1)
+	public void OpenGmConfigDataUI(string[] p1)
 	{
 		try
 		{
@@ -207,7 +207,7 @@ public class CommandLineModuleScene : CommandLineModule
 		}
 	}
 
-	private void PrintCharacterLog(string[] _1)
+	private void PrintCharacterLog(string[] p1)
 	{
 		try
 		{
@@ -220,25 +220,25 @@ public class CommandLineModuleScene : CommandLineModule
 		}
 	}
 
-	private void ShowCharacterRefreshInCamp(string[] _1)
+	private void ShowCharacterRefreshInCamp(string[] p1)
 	{
 		if (!CampMapTask.IsActive)
 		{
 			CommandLineCore.PrintError("请在营地地图中使用该gm命令");
 			return;
 		}
-		if (_1.Length <= 2)
+		if (p1.Length <= 2)
 		{
 			CommandLineCore.PrintError("命令参数不对，ps: showheroincamp 1355");
 			return;
 		}
-		if (_1[2] == "reset")
+		if (p1[2] == "reset")
 		{
-			CampMapTask.Instance.GMShowRefreshCharacterInCamp(null, _1: true);
+			CampMapTask.Instance.GMShowRefreshCharacterInCamp(null, p2: true);
 			return;
 		}
-		int num = int.Parse(_1[2]);
-		ConfigDataCharacterRefreshInCamp configDataCharacterRefreshInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterRefreshInCamp(num);
+		int p2 = int.Parse(p1[2]);
+		ConfigDataCharacterRefreshInCamp configDataCharacterRefreshInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterRefreshInCamp(p2);
 		if (configDataCharacterRefreshInCamp == null)
 		{
 			CommandLineCore.PrintError("找不到配置，请输入 ‘角色刷新规则 - 营地_普通营地.xlsx’ 表中的配置id");
@@ -249,72 +249,72 @@ public class CommandLineModuleScene : CommandLineModule
 		}
 	}
 
-	private void EnableCharacterOutline(string[] _1)
+	private void EnableCharacterOutline(string[] p1)
 	{
-		if (_1.Length <= 2)
+		if (p1.Length <= 2)
 		{
 			CommandLineCore.PrintError("命令参数不对，ps: setcharacteroutline 1");
 		}
-		else if (_1[2] == "1")
+		else if (p1[2] == "1")
 		{
-			NewCharacterManager.TestCharacterOutline(_1: true);
+			NewCharacterManager.TestCharacterOutline(p1: true);
 			CommandLineCore.Print("启用3D角色outline");
 		}
 		else
 		{
-			NewCharacterManager.TestCharacterOutline(_1: false);
+			NewCharacterManager.TestCharacterOutline(p1: false);
 			CommandLineCore.Print("禁用3D角色outline");
 		}
 	}
 
-	private void EnablePostOutline(string[] _1)
+	private void EnablePostOutline(string[] p1)
 	{
-		if (_1.Length <= 2)
+		if (p1.Length <= 2)
 		{
 			CommandLineCore.PrintError("命令参数不对，ps: setpostoutline 1");
 		}
-		else if (_1[2] == "1")
+		else if (p1[2] == "1")
 		{
-			NewCharacterManager.TestPostOutline(_1: true);
+			NewCharacterManager.TestPostOutline(p1: true);
 			CommandLineCore.Print("启用后处理outline");
 		}
 		else
 		{
-			NewCharacterManager.TestPostOutline(_1: false);
+			NewCharacterManager.TestPostOutline(p1: false);
 			CommandLineCore.Print("禁用后处理outline");
 		}
 	}
 
-	private void EnableBirghtenEffect(string[] _1)
+	private void EnableBirghtenEffect(string[] p1)
 	{
-		if (_1.Length <= 2)
+		if (p1.Length <= 2)
 		{
 			CommandLineCore.PrintError("命令参数不对，ps: setbrighteneffect 1");
 		}
-		else if (_1[2] == "1")
+		else if (p1[2] == "1")
 		{
-			NewCharacterManager.TestBirghtenEffect(_1: true);
+			NewCharacterManager.TestBirghtenEffect(p1: true);
 			CommandLineCore.Print("启用角色变亮效果");
 		}
 		else
 		{
-			NewCharacterManager.TestBirghtenEffect(_1: false);
+			NewCharacterManager.TestBirghtenEffect(p1: false);
 			CommandLineCore.Print("禁用角色变亮效果");
 		}
 	}
 
-	private void SetBirghtenEffectQualityMode(string[] _1)
+	private void SetBirghtenEffectQualityMode(string[] p1)
 	{
-		if (_1.Length <= 2)
+		if (p1.Length <= 2)
 		{
 			CommandLineCore.PrintError("命令参数不对，ps: setbrighteneffectmode 1");
 		}
-		else if (_1[2] == "0")
+		else if (p1[2] == "0")
 		{
 			NewCharacterManager.TestBirghtenEffectQualityMode(0);
 			CommandLineCore.Print("角色变亮效果设为高质量");
 		}
-		else if (_1[2] == "1")
+		else if (p1[2] == "1")
 		{
 			NewCharacterManager.TestBirghtenEffectQualityMode(1);
 			CommandLineCore.Print("角色变亮效果设为中质量");
@@ -325,28 +325,28 @@ public class CommandLineModuleScene : CommandLineModule
 		}
 	}
 
-	private void SetActorState(string[] _1)
+	private void SetActorState(string[] p1)
 	{
-		if (_1.Length <= 2)
+		if (p1.Length <= 2)
 		{
 			CommandLineCore.PrintError("命令参数不对，ps: setactorstate 1");
 		}
 		else if (BattleSceneActorManager.Instance != null)
 		{
-			if (_1[2] == "1")
+			if (p1[2] == "1")
 			{
-				BattleSceneActorManager.Instance.ShowBattleSceneActorExcept(null, _1: true);
+				BattleSceneActorManager.Instance.ShowBattleSceneActorExcept(null, p2: true);
 				CommandLineCore.Print("显示角色");
 			}
 			else
 			{
-				BattleSceneActorManager.Instance.HideBattleSceneActorExcept(null, _1: true);
+				BattleSceneActorManager.Instance.HideBattleSceneActorExcept(null, p2: true);
 				CommandLineCore.Print("隐藏角色");
 			}
 		}
 	}
 
-	private void LoadSceneTest(string[] _1)
+	private void LoadSceneTest(string[] p1)
 	{
 		try
 		{
@@ -362,16 +362,16 @@ public class CommandLineModuleScene : CommandLineModule
 			}
 			Scene activieScene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
 			m_loadCompIndex = 0;
-			m_sceneIndex = int.Parse(_1[2]);
+			m_sceneIndex = int.Parse(p1[2]);
 			m_sceneIndex %= 3;
 			string arg = m_scenePaths[m_sceneIndex];
 			int num = m_sceneId[m_sceneIndex];
-			string text = string.Format("Assets/GameProject/RuntimeAssets/Scenes/{0}{1}{2}.unity", arg, num, "");
+			string p2 = string.Format("Assets/GameProject/RuntimeAssets/Scenes/{0}{1}{2}.unity", arg, num, "");
 			string layerName = $"BattleMap_{num}";
-			string text2 = string.Format("Assets/GameProject/RuntimeAssets/Scenes/{0}{1}{2}.unity", arg, num, "_Battle01");
+			string p3 = string.Format("Assets/GameProject/RuntimeAssets/Scenes/{0}{1}{2}.unity", arg, num, "_Battle01");
 			string layerName2 = $"BattleMap_{num}_Battle01";
 			m_isLoading = true;
-			BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.CreateLayer(typeof(UnitySceneLayer), layerName, text, (SceneLayerBase sceneLayerBase) =>
+			BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.CreateLayer(typeof(UnitySceneLayer), layerName, p2, (SceneLayerBase sceneLayerBase) =>
 			{
 				if (sceneLayerBase == null)
 				{
@@ -379,12 +379,12 @@ public class CommandLineModuleScene : CommandLineModule
 				}
 				foreach (GameObject unitySceneRootObj in (sceneLayerBase as UnitySceneLayer).UnitySceneRootObjs)
 				{
-					unitySceneRootObj.SetActiveSafely(_1: false);
+					unitySceneRootObj.SetActiveSafely(p2: false);
 				}
 				UnityEngine.SceneManagement.SceneManager.SetActiveScene(activieScene);
 				LoadComplete();
 			});
-			BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.CreateLayer(typeof(UnitySceneLayer), layerName2, text2, (SceneLayerBase sceneLayerBase) =>
+			BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.CreateLayer(typeof(UnitySceneLayer), layerName2, p3, (SceneLayerBase sceneLayerBase) =>
 			{
 				if (sceneLayerBase == null)
 				{
@@ -392,7 +392,7 @@ public class CommandLineModuleScene : CommandLineModule
 				}
 				foreach (GameObject unitySceneRootObj2 in (sceneLayerBase as UnitySceneLayer).UnitySceneRootObjs)
 				{
-					unitySceneRootObj2.SetActiveSafely(_1: false);
+					unitySceneRootObj2.SetActiveSafely(p2: false);
 				}
 				UnityEngine.SceneManagement.SceneManager.SetActiveScene(activieScene);
 				LoadComplete();
@@ -414,16 +414,16 @@ public class CommandLineModuleScene : CommandLineModule
 		}
 	}
 
-	private void LoadAllSceneTest(string[] _1)
+	private void LoadAllSceneTest(string[] p1)
 	{
 		if (m_isLoading)
 		{
 			TipWindowUITask.ShowTipWindow("场景加载中。。。");
 			return;
 		}
-		if (_1.Length >= 3)
+		if (p1.Length >= 3)
 		{
-			m_ignoreSceneIdList = _1[2].Split('|').ToList();
+			m_ignoreSceneIdList = p1[2].Split('|').ToList();
 		}
 		m_battleSceneInfos = null;
 		m_sceneIndex = 0;
@@ -462,34 +462,34 @@ public class CommandLineModuleScene : CommandLineModule
 			return;
 		}
 		Debug.Log($"loadAllScene begin load scene id = {configDataBattleSceneInfo.BattleMapId}");
-		string text = string.Format("Assets/GameProject/RuntimeAssets/Scenes/{0}{1}{2}.unity", configDataBattleSceneInfo.BattleMapResPath, configDataBattleSceneInfo.BattleMapId, "");
+		string p = string.Format("Assets/GameProject/RuntimeAssets/Scenes/{0}{1}{2}.unity", configDataBattleSceneInfo.BattleMapResPath, configDataBattleSceneInfo.BattleMapId, "");
 		string layerName = $"BattleMap_{configDataBattleSceneInfo.BattleMapId}";
-		string text2 = string.Format("Assets/GameProject/RuntimeAssets/Scenes/{0}{1}{2}.unity", configDataBattleSceneInfo.BattleMapResPath, configDataBattleSceneInfo.BattleMapId, "_Battle01");
+		string p2 = string.Format("Assets/GameProject/RuntimeAssets/Scenes/{0}{1}{2}.unity", configDataBattleSceneInfo.BattleMapResPath, configDataBattleSceneInfo.BattleMapId, "_Battle01");
 		string layerName2 = $"BattleMap_{configDataBattleSceneInfo.BattleMapId}_Battle01";
-		BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.CreateLayer(typeof(UnitySceneLayer), layerName, text, (SceneLayerBase sceneLayerBase) =>
+		BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.CreateLayer(typeof(UnitySceneLayer), layerName, p, (SceneLayerBase sceneLayerBase) =>
 		{
 			if (sceneLayerBase == null)
 			{
 				Debug.LogError($"Load Layer fail task={ToString()} layer={layerName}");
 			}
-			UnitySceneLayer unitySceneLayer = sceneLayerBase as UnitySceneLayer;
-			LoadComplete(unitySceneLayer);
+			UnitySceneLayer p3 = sceneLayerBase as UnitySceneLayer;
+			LoadComplete(p3);
 		});
-		BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.CreateLayer(typeof(UnitySceneLayer), layerName2, text2, (SceneLayerBase sceneLayerBase) =>
+		BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.CreateLayer(typeof(UnitySceneLayer), layerName2, p2, (SceneLayerBase sceneLayerBase) =>
 		{
 			if (sceneLayerBase == null)
 			{
 				Debug.LogError($"Load Layer fail task={ToString()} layer={layerName2}");
 			}
-			UnitySceneLayer unitySceneLayer = sceneLayerBase as UnitySceneLayer;
-			LoadComplete(unitySceneLayer);
+			UnitySceneLayer p3 = sceneLayerBase as UnitySceneLayer;
+			LoadComplete(p3);
 		});
 	}
 
-	private void LoadComplete(SceneLayerBase _1)
+	private void LoadComplete(SceneLayerBase p1)
 	{
 		m_loadCompIndex++;
-		m_sceneLayers.Add(_1);
+		m_sceneLayers.Add(p1);
 		if (m_loadCompIndex != 2)
 		{
 			return;

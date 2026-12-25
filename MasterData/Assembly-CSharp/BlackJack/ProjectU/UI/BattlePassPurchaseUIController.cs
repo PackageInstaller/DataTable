@@ -79,40 +79,40 @@ public class BattlePassPurchaseUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public UIProcess GetShowOrHideUIProcess(bool _1, ConfigDataBattlePassInfo _1)
+	public UIProcess GetShowOrHideUIProcess(bool p1, ConfigDataBattlePassInfo p2)
 	{
 		string text = (BattlePassUtil.HasAdvanceActivation() ? "ShowTwoItem" : "ShowSingleItem");
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? text : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? text : "Close"));
 	}
 
-	public void UpdatePanel(int _1, ConfigDataBattlePassInfo _1, int _1, int _1, ConfigDataBattlePassActivationShowInfo _1, ConfigDataBattlePassActivationShowInfo _1)
+	public void UpdatePanel(int p1, ConfigDataBattlePassInfo p2, int p3, int p4, ConfigDataBattlePassActivationShowInfo p5, ConfigDataBattlePassActivationShowInfo p6)
 	{
-		bool flag = !BattlePassUtil.IsNormalActivationBought(_1);
-		UpdateMiddlePanel(_1);
-		m_normalBattlePassItemCtrl.UpdateItem(_1, _1, _1: false, _1);
+		bool p7 = !BattlePassUtil.IsNormalActivationBought(p1);
+		UpdateMiddlePanel(p2);
+		m_normalBattlePassItemCtrl.UpdateItem(p3, p5, p3: false, p1);
 		if (BattlePassUtil.HasAdvanceActivation())
 		{
-			m_premiumBattlePassItemCtrl.gameObject.SetActiveSafely(_1: true);
-			m_premiumBattlePassItemCtrl.UpdateItem(_1, _1, flag, _1);
+			m_premiumBattlePassItemCtrl.gameObject.SetActiveSafely(p2: true);
+			m_premiumBattlePassItemCtrl.UpdateItem(p4, p6, p7, p1);
 		}
 		else
 		{
-			m_premiumBattlePassItemCtrl.gameObject.SetActiveSafely(_1: false);
+			m_premiumBattlePassItemCtrl.gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void UpdateMiddlePanel(ConfigDataBattlePassInfo _1)
+	private void UpdateMiddlePanel(ConfigDataBattlePassInfo p1)
 	{
-		ConfigDataUtils._0024MGb(_1.RewardNameStrKey);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.RewardItemId);
+		ConfigDataUtils._0024Shb(p1.RewardNameStrKey);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.RewardItemId);
 		m_noSkinItemCtrl.SetItemInfo(configDataItemInfo);
-		m_noSkinItemCount.SetTextSafely("X" + _1.RewardQuantShow);
+		m_noSkinItemCount.SetTextSafely("X" + p1.RewardQuantShow);
 		m_skinItemIds.Clear();
-		m_skinItemIds.AddRange(_1.RewardSkinItemIds);
-		SetSpineSwitchStop(true, false);
+		m_skinItemIds.AddRange(p1.RewardSkinItemIds);
+		SetSpineSwitchStop(p1: true);
 		if (m_skinItemIds.Count > 0)
 		{
-			SetSpineSwitchStop(false, false);
+			SetSpineSwitchStop(p1: false);
 		}
 	}
 
@@ -125,7 +125,7 @@ public class BattlePassPurchaseUIController : UIControllerBase
 			{
 				yield return null;
 			}
-			m_heroWrapState.SetToUIStateExtra("Out", _1: false, _1: true, delegate
+			m_heroWrapState.SetToUIStateExtra("Out", p2: false, p3: true, (bool p1) =>
 			{
 				m_heroWrapState.SetToUIStateExtra("In");
 				UpdateActorSpine();
@@ -143,14 +143,14 @@ public class BattlePassPurchaseUIController : UIControllerBase
 		m_curSkinItemIndex %= m_skinItemIds.Count;
 		int num = m_skinItemIds.get_Item(m_curSkinItemIndex);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(num);
-		int num2 = ((configDataItemInfo != null && configDataItemInfo.FunParams.Count > 0) ? configDataItemInfo.FunParams.get_Item(0) : 0);
-		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(num2);
+		int p = ((configDataItemInfo != null && configDataItemInfo.FunParams.Count > 0) ? configDataItemInfo.FunParams.get_Item(0) : 0);
+		ConfigDataCharacterShowInfo configDataCharacterShowInfo = ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(p);
 		if (configDataCharacterShowInfo == null)
 		{
 			Debug.LogErrorFormat("can not find character show config for skinItemId {0}", num);
 			return;
 		}
-		m_heroWrap.SetActor(num2, EFlatActorRootType.ActorSkin, EFlatActorResourceType.CharacterShow, EFlatActorType.Spine);
+		m_heroWrap.SetActor(p, EFlatActorRootType.ActorSkin, EFlatActorResourceType.CharacterShow, EFlatActorType.Spine);
 		m_heroWrap.SetNormalColor();
 		ConfigDataPerformanceInfo configDataPerformanceInfo = ConfigDataLoader.Instance.GetConfigDataPerformanceInfo(configDataCharacterShowInfo.VoicePerfermanceId);
 		if (configDataPerformanceInfo == null || configDataPerformanceInfo.CharacterPerformances_ID.Count < 1)
@@ -189,9 +189,9 @@ public class BattlePassPurchaseUIController : UIControllerBase
 		AudioPlayUtility.StopAudio(BlackJack.BJFramework.Runtime.AudioType.NpcSpeech);
 	}
 
-	public void SetSpineSwitchStop(bool _1, bool _1 = false)
+	public void SetSpineSwitchStop(bool p1, bool p2 = false)
 	{
-		if (_1)
+		if (p1)
 		{
 			if (m_spineCorutine != null)
 			{
@@ -200,9 +200,9 @@ public class BattlePassPurchaseUIController : UIControllerBase
 			}
 			return;
 		}
-		if (_1)
+		if (p2)
 		{
-			m_heroWrapState.SetToUIStateExtra("Out", _1: false, _1: true, delegate
+			m_heroWrapState.SetToUIStateExtra("Out", p2: false, p3: true, (bool flag) =>
 			{
 				m_heroWrapState.SetToUIStateExtra("In");
 				UpdateActorSpine();
@@ -225,11 +225,11 @@ public class BattlePassPurchaseUIController : UIControllerBase
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_activeShowCtrl, "Show"));
 	}
 
-	private void OnBattlePassItemPurchaseButtonClick(UIControllerBase _1)
+	private void OnBattlePassItemPurchaseButtonClick(UIControllerBase p1)
 	{
 		if (EventOnBattlePassItemPurchaseButtonClick != null)
 		{
-			EventOnBattlePassItemPurchaseButtonClick(_1);
+			EventOnBattlePassItemPurchaseButtonClick(p1);
 		}
 	}
 }

@@ -13,11 +13,11 @@ public class DelegateAcceptMissionNetTask : ProjectUNetWorkTansactionTask
 
 	public int missionConfigId => m_missionConfigId;
 
-	public DelegateAcceptMissionNetTask(int _1, List<int> _1, bool _1)
+	public DelegateAcceptMissionNetTask(int p1, List<int> p2, bool p3)
 	{
-		m_missionConfigId = _1;
-		m_actorList = _1;
-		m_isShare = _1;
+		m_missionConfigId = p1;
+		m_actorList = p2;
+		m_isShare = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -48,9 +48,9 @@ public class DelegateAcceptMissionNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnAcceptDelegateMissionAck(int _1)
+	private void OnAcceptDelegateMissionAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

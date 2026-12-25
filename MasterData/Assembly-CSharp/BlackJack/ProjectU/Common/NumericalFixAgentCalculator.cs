@@ -6,30 +6,30 @@ namespace BlackJack.ProjectU.Common;
 
 public class NumericalFixAgentCalculator<T> : INumericalFixAgentCalculator where T : class
 {
-	private readonly List<INumericalFixAgent<T>> _0024BR = new List<INumericalFixAgent<T>>();
+	private readonly List<INumericalFixAgent<T>> _0024LR = new List<INumericalFixAgent<T>>();
 
-	public void _0024ImA(INumericalFixAgent<T> _1)
+	public void _0024YmA(INumericalFixAgent<T> p1)
 	{
-		if (!_0024BR.Contains(_1))
+		if (!_0024LR.Contains(p1))
 		{
-			_0024BR.Add(_1);
+			_0024LR.Add(p1);
 		}
 	}
 
-	public void _0024bxC(NumericalId _1, Fix64 _1, out Fix64 _1, NumericalCalcParam _1)
+	public void _0024ByC(NumericalId p1, Fix64 p2, out Fix64 p3, NumericalCalcParam p4)
 	{
-		Fix64 _2 = _1;
+		Fix64 p5 = p2;
 		List<T> list = null;
-		foreach (INumericalFixAgent<T> item in _0024BR)
+		foreach (INumericalFixAgent<T> item in _0024LR)
 		{
-			foreach (T item2 in item._0024MWC())
+			foreach (T item2 in item._0024nXC())
 			{
 				if (!(item2 is INumericalCalcUnit))
 				{
 					continue;
 				}
 				INumericalCalcUnit numericalCalcUnit = item2 as INumericalCalcUnit;
-				NumericalALG numericalALG = numericalCalcUnit._0024yvC();
+				NumericalALG numericalALG = numericalCalcUnit._0024YwC();
 				if (numericalALG == NumericalALG.NumericalALG_Set)
 				{
 					if (list == null)
@@ -40,7 +40,7 @@ public class NumericalFixAgentCalculator<T> : INumericalFixAgentCalculator where
 				}
 				else
 				{
-					_0024jmA(item2, _1, _2, numericalALG, numericalCalcUnit._0024YvC(), out _2, _1);
+					_0024zmA(item2, p1, p5, numericalALG, numericalCalcUnit._0024zwC(), out p5, p4);
 				}
 			}
 		}
@@ -49,21 +49,21 @@ public class NumericalFixAgentCalculator<T> : INumericalFixAgentCalculator where
 			foreach (T item3 in list)
 			{
 				INumericalCalcUnit numericalCalcUnit2 = item3 as INumericalCalcUnit;
-				_0024jmA(item3, _1, _2, numericalCalcUnit2._0024yvC(), numericalCalcUnit2._0024YvC(), out _2, _1);
+				_0024zmA(item3, p1, p5, numericalCalcUnit2._0024YwC(), numericalCalcUnit2._0024zwC(), out p5, p4);
 			}
 		}
-		_1 = Fix64.Max(_2, Fix64.Zero);
+		p3 = Fix64.Max(p5, Fix64.Zero);
 	}
 
-	private void _0024jmA(T _1, NumericalId _1, Fix64 _1, NumericalALG _1, Fix64 _1, out Fix64 _1, NumericalCalcParam _1)
+	private void _0024zmA(T p1, NumericalId p2, Fix64 p3, NumericalALG p4, Fix64 p5, out Fix64 p6, NumericalCalcParam p7)
 	{
-		_1 = _1;
-		if (_1 is INumericalCalcUnit)
+		p6 = p3;
+		if (p1 is INumericalCalcUnit)
 		{
-			INumericalCalcUnit numericalCalcUnit = _1 as INumericalCalcUnit;
-			if (numericalCalcUnit._0024xvC() == _1 && numericalCalcUnit._0024XvC(_1) && numericalCalcUnit._0024zvC() != NumericalCalcUnitLifetime.Success)
+			INumericalCalcUnit numericalCalcUnit = p1 as INumericalCalcUnit;
+			if (numericalCalcUnit._0024XwC() == p2 && numericalCalcUnit._0024ywC(p7) && numericalCalcUnit._0024ZwC() != NumericalCalcUnitLifetime.Success)
 			{
-				NumericalCalcTool._0024HmA(_1, numericalCalcUnit._0024yvC(), numericalCalcUnit._0024YvC(), out _1);
+				NumericalCalcTool._0024XmA(p3, numericalCalcUnit._0024YwC(), numericalCalcUnit._0024zwC(), out p6);
 			}
 		}
 	}

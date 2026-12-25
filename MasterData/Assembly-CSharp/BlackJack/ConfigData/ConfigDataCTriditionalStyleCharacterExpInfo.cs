@@ -88,14 +88,14 @@ public sealed class ConfigDataCTriditionalStyleCharacterExpInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCTriditionalStyleCharacterExpInfo(ConfigDataCTriditionalStyleCharacterExpInfo _1)
+	public ConfigDataCTriditionalStyleCharacterExpInfo(ConfigDataCTriditionalStyleCharacterExpInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		KillExp_ = _1.KillExp_;
-		KillScore_ = _1.KillScore_;
-		KillBufGroupList_ = _1.KillBufGroupList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		KillExp_ = p1.KillExp_;
+		KillScore_ = p1.KillScore_;
+		KillBufGroupList_ = p1.KillBufGroupList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataCTriditionalStyleCharacterExpInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCTriditionalStyleCharacterExpInfo);
+		return Equals(p1 as ConfigDataCTriditionalStyleCharacterExpInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCTriditionalStyleCharacterExpInfo _1)
+	public bool Equals(ConfigDataCTriditionalStyleCharacterExpInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (KillExp != _1.KillExp)
+		if (KillExp != p1.KillExp)
 		{
 			return false;
 		}
-		if (KillScore != _1.KillScore)
+		if (KillScore != p1.KillScore)
 		{
 			return false;
 		}
-		if (!KillBufGroupList_.Equals(_1.KillBufGroupList_))
+		if (!KillBufGroupList_.Equals(p1.KillBufGroupList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataCTriditionalStyleCharacterExpInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (KillExp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(KillExp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(KillExp);
 		}
 		if (KillScore != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(KillScore);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(KillScore);
 		}
-		KillBufGroupList_.WriteTo(_1, _repeated_KillBufGroupList_codec);
+		KillBufGroupList_.WriteTo(p1, _repeated_KillBufGroupList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,28 +220,28 @@ public sealed class ConfigDataCTriditionalStyleCharacterExpInfo : IMessage<Confi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCTriditionalStyleCharacterExpInfo _1)
+	public void MergeFrom(ConfigDataCTriditionalStyleCharacterExpInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.KillExp != 0)
+		if (p1.KillExp != 0)
 		{
-			KillExp = _1.KillExp;
+			KillExp = p1.KillExp;
 		}
-		if (_1.KillScore != 0)
+		if (p1.KillScore != 0)
 		{
-			KillScore = _1.KillScore;
+			KillScore = p1.KillScore;
 		}
 		if (KillBufGroupList_ == CommonFields.DefaultInts)
 		{
 			KillBufGroupList_ = CommonFields.TempInts;
-			KillBufGroupList_.Add(_1.KillBufGroupList_);
+			KillBufGroupList_.Add(p1.KillBufGroupList_);
 			if (KillBufGroupList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -253,37 +253,37 @@ public sealed class ConfigDataCTriditionalStyleCharacterExpInfo : IMessage<Confi
 		}
 		else
 		{
-			KillBufGroupList_.Add(_1.KillBufGroupList_);
+			KillBufGroupList_.Add(p1.KillBufGroupList_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				KillExp = _1.ReadInt32();
+				KillExp = p1.ReadInt32();
 				break;
 			case 32u:
-				KillScore = _1.ReadInt32();
+				KillScore = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (KillBufGroupList_ == CommonFields.DefaultInts)
 				{
 					KillBufGroupList_ = CommonFields.TempInts;
-					KillBufGroupList_.AddEntriesFrom(_1, _repeated_KillBufGroupList_codec);
+					KillBufGroupList_.AddEntriesFrom(p1, _repeated_KillBufGroupList_codec);
 					if (KillBufGroupList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -295,7 +295,7 @@ public sealed class ConfigDataCTriditionalStyleCharacterExpInfo : IMessage<Confi
 				}
 				else
 				{
-					KillBufGroupList_.AddEntriesFrom(_1, _repeated_KillBufGroupList_codec);
+					KillBufGroupList_.AddEntriesFrom(p1, _repeated_KillBufGroupList_codec);
 				}
 				break;
 			}

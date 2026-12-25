@@ -333,28 +333,28 @@ public sealed class ProGuildBasicInfo : IMessage<ProGuildBasicInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBasicInfo(ProGuildBasicInfo _1)
+	public ProGuildBasicInfo(ProGuildBasicInfo p1)
 		: this()
 	{
-		GuildId_ = _1.GuildId_;
-		GuildName_ = _1.GuildName_;
-		Announcement_ = _1.Announcement_;
-		AutoJoin_ = _1.AutoJoin_;
-		Version_ = _1.Version_;
-		IsInDemiseProcess_ = _1.IsInDemiseProcess_;
-		DemiseTargetUserId_ = _1.DemiseTargetUserId_;
-		NextDemiseTime_ = _1.NextDemiseTime_;
-		ApplyDemiseTime_ = _1.ApplyDemiseTime_;
-		IsInImpeachProcess_ = _1.IsInImpeachProcess_;
-		NextImpeachTime_ = _1.NextImpeachTime_;
-		ApplyImpeachTime_ = _1.ApplyImpeachTime_;
-		TotalActivityPoint_ = _1.TotalActivityPoint_;
-		RecruitCount_ = _1.RecruitCount_;
-		NextRecruitTime_ = _1.NextRecruitTime_;
-		ChangeNameEndTime_ = _1.ChangeNameEndTime_;
-		LastWeekMemberActivity_ = _1.LastWeekMemberActivity_;
-		LastRecruitTime_ = _1.LastRecruitTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GuildId_ = p1.GuildId_;
+		GuildName_ = p1.GuildName_;
+		Announcement_ = p1.Announcement_;
+		AutoJoin_ = p1.AutoJoin_;
+		Version_ = p1.Version_;
+		IsInDemiseProcess_ = p1.IsInDemiseProcess_;
+		DemiseTargetUserId_ = p1.DemiseTargetUserId_;
+		NextDemiseTime_ = p1.NextDemiseTime_;
+		ApplyDemiseTime_ = p1.ApplyDemiseTime_;
+		IsInImpeachProcess_ = p1.IsInImpeachProcess_;
+		NextImpeachTime_ = p1.NextImpeachTime_;
+		ApplyImpeachTime_ = p1.ApplyImpeachTime_;
+		TotalActivityPoint_ = p1.TotalActivityPoint_;
+		RecruitCount_ = p1.RecruitCount_;
+		NextRecruitTime_ = p1.NextRecruitTime_;
+		ChangeNameEndTime_ = p1.ChangeNameEndTime_;
+		LastWeekMemberActivity_ = p1.LastWeekMemberActivity_;
+		LastRecruitTime_ = p1.LastRecruitTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -364,95 +364,95 @@ public sealed class ProGuildBasicInfo : IMessage<ProGuildBasicInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBasicInfo);
+		return Equals(p1 as ProGuildBasicInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBasicInfo _1)
+	public bool Equals(ProGuildBasicInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GuildId != _1.GuildId)
+		if (GuildId != p1.GuildId)
 		{
 			return false;
 		}
-		if (GuildName != _1.GuildName)
+		if (GuildName != p1.GuildName)
 		{
 			return false;
 		}
-		if (Announcement != _1.Announcement)
+		if (Announcement != p1.Announcement)
 		{
 			return false;
 		}
-		if (AutoJoin != _1.AutoJoin)
+		if (AutoJoin != p1.AutoJoin)
 		{
 			return false;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (IsInDemiseProcess != _1.IsInDemiseProcess)
+		if (IsInDemiseProcess != p1.IsInDemiseProcess)
 		{
 			return false;
 		}
-		if (DemiseTargetUserId != _1.DemiseTargetUserId)
+		if (DemiseTargetUserId != p1.DemiseTargetUserId)
 		{
 			return false;
 		}
-		if (NextDemiseTime != _1.NextDemiseTime)
+		if (NextDemiseTime != p1.NextDemiseTime)
 		{
 			return false;
 		}
-		if (ApplyDemiseTime != _1.ApplyDemiseTime)
+		if (ApplyDemiseTime != p1.ApplyDemiseTime)
 		{
 			return false;
 		}
-		if (IsInImpeachProcess != _1.IsInImpeachProcess)
+		if (IsInImpeachProcess != p1.IsInImpeachProcess)
 		{
 			return false;
 		}
-		if (NextImpeachTime != _1.NextImpeachTime)
+		if (NextImpeachTime != p1.NextImpeachTime)
 		{
 			return false;
 		}
-		if (ApplyImpeachTime != _1.ApplyImpeachTime)
+		if (ApplyImpeachTime != p1.ApplyImpeachTime)
 		{
 			return false;
 		}
-		if (TotalActivityPoint != _1.TotalActivityPoint)
+		if (TotalActivityPoint != p1.TotalActivityPoint)
 		{
 			return false;
 		}
-		if (RecruitCount != _1.RecruitCount)
+		if (RecruitCount != p1.RecruitCount)
 		{
 			return false;
 		}
-		if (NextRecruitTime != _1.NextRecruitTime)
+		if (NextRecruitTime != p1.NextRecruitTime)
 		{
 			return false;
 		}
-		if (ChangeNameEndTime != _1.ChangeNameEndTime)
+		if (ChangeNameEndTime != p1.ChangeNameEndTime)
 		{
 			return false;
 		}
-		if (LastWeekMemberActivity != _1.LastWeekMemberActivity)
+		if (LastWeekMemberActivity != p1.LastWeekMemberActivity)
 		{
 			return false;
 		}
-		if (LastRecruitTime != _1.LastRecruitTime)
+		if (LastRecruitTime != p1.LastRecruitTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -545,101 +545,101 @@ public sealed class ProGuildBasicInfo : IMessage<ProGuildBasicInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GuildId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(GuildId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(GuildId);
 		}
 		if (GuildName.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(GuildName);
+			p1.WriteRawTag(18);
+			p1.WriteString(GuildName);
 		}
 		if (Announcement.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Announcement);
+			p1.WriteRawTag(26);
+			p1.WriteString(Announcement);
 		}
 		if (AutoJoin)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(AutoJoin);
+			p1.WriteRawTag(32);
+			p1.WriteBool(AutoJoin);
 		}
 		if (Version != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Version);
 		}
 		if (IsInDemiseProcess)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsInDemiseProcess);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsInDemiseProcess);
 		}
 		if (DemiseTargetUserId.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(DemiseTargetUserId);
+			p1.WriteRawTag(58);
+			p1.WriteString(DemiseTargetUserId);
 		}
 		if (NextDemiseTime != 0L)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt64(NextDemiseTime);
+			p1.WriteRawTag(64);
+			p1.WriteInt64(NextDemiseTime);
 		}
 		if (ApplyDemiseTime != 0L)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt64(ApplyDemiseTime);
+			p1.WriteRawTag(72);
+			p1.WriteInt64(ApplyDemiseTime);
 		}
 		if (IsInImpeachProcess)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteBool(IsInImpeachProcess);
+			p1.WriteRawTag(80);
+			p1.WriteBool(IsInImpeachProcess);
 		}
 		if (NextImpeachTime != 0L)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt64(NextImpeachTime);
+			p1.WriteRawTag(88);
+			p1.WriteInt64(NextImpeachTime);
 		}
 		if (ApplyImpeachTime != 0L)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt64(ApplyImpeachTime);
+			p1.WriteRawTag(96);
+			p1.WriteInt64(ApplyImpeachTime);
 		}
 		if (TotalActivityPoint != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(TotalActivityPoint);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(TotalActivityPoint);
 		}
 		if (RecruitCount != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(RecruitCount);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(RecruitCount);
 		}
 		if (NextRecruitTime != 0L)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt64(NextRecruitTime);
+			p1.WriteRawTag(120);
+			p1.WriteInt64(NextRecruitTime);
 		}
 		if (ChangeNameEndTime != 0L)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt64(ChangeNameEndTime);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt64(ChangeNameEndTime);
 		}
 		if (LastWeekMemberActivity != 0L)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt64(LastWeekMemberActivity);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt64(LastWeekMemberActivity);
 		}
 		if (LastRecruitTime != 0L)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt64(LastRecruitTime);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt64(LastRecruitTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -727,150 +727,150 @@ public sealed class ProGuildBasicInfo : IMessage<ProGuildBasicInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBasicInfo _1)
+	public void MergeFrom(ProGuildBasicInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.GuildId != 0L)
+			if (p1.GuildId != 0L)
 			{
-				GuildId = _1.GuildId;
+				GuildId = p1.GuildId;
 			}
-			if (_1.GuildName.Length != 0)
+			if (p1.GuildName.Length != 0)
 			{
-				GuildName = _1.GuildName;
+				GuildName = p1.GuildName;
 			}
-			if (_1.Announcement.Length != 0)
+			if (p1.Announcement.Length != 0)
 			{
-				Announcement = _1.Announcement;
+				Announcement = p1.Announcement;
 			}
-			if (_1.AutoJoin)
+			if (p1.AutoJoin)
 			{
-				AutoJoin = _1.AutoJoin;
+				AutoJoin = p1.AutoJoin;
 			}
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.IsInDemiseProcess)
+			if (p1.IsInDemiseProcess)
 			{
-				IsInDemiseProcess = _1.IsInDemiseProcess;
+				IsInDemiseProcess = p1.IsInDemiseProcess;
 			}
-			if (_1.DemiseTargetUserId.Length != 0)
+			if (p1.DemiseTargetUserId.Length != 0)
 			{
-				DemiseTargetUserId = _1.DemiseTargetUserId;
+				DemiseTargetUserId = p1.DemiseTargetUserId;
 			}
-			if (_1.NextDemiseTime != 0L)
+			if (p1.NextDemiseTime != 0L)
 			{
-				NextDemiseTime = _1.NextDemiseTime;
+				NextDemiseTime = p1.NextDemiseTime;
 			}
-			if (_1.ApplyDemiseTime != 0L)
+			if (p1.ApplyDemiseTime != 0L)
 			{
-				ApplyDemiseTime = _1.ApplyDemiseTime;
+				ApplyDemiseTime = p1.ApplyDemiseTime;
 			}
-			if (_1.IsInImpeachProcess)
+			if (p1.IsInImpeachProcess)
 			{
-				IsInImpeachProcess = _1.IsInImpeachProcess;
+				IsInImpeachProcess = p1.IsInImpeachProcess;
 			}
-			if (_1.NextImpeachTime != 0L)
+			if (p1.NextImpeachTime != 0L)
 			{
-				NextImpeachTime = _1.NextImpeachTime;
+				NextImpeachTime = p1.NextImpeachTime;
 			}
-			if (_1.ApplyImpeachTime != 0L)
+			if (p1.ApplyImpeachTime != 0L)
 			{
-				ApplyImpeachTime = _1.ApplyImpeachTime;
+				ApplyImpeachTime = p1.ApplyImpeachTime;
 			}
-			if (_1.TotalActivityPoint != 0)
+			if (p1.TotalActivityPoint != 0)
 			{
-				TotalActivityPoint = _1.TotalActivityPoint;
+				TotalActivityPoint = p1.TotalActivityPoint;
 			}
-			if (_1.RecruitCount != 0)
+			if (p1.RecruitCount != 0)
 			{
-				RecruitCount = _1.RecruitCount;
+				RecruitCount = p1.RecruitCount;
 			}
-			if (_1.NextRecruitTime != 0L)
+			if (p1.NextRecruitTime != 0L)
 			{
-				NextRecruitTime = _1.NextRecruitTime;
+				NextRecruitTime = p1.NextRecruitTime;
 			}
-			if (_1.ChangeNameEndTime != 0L)
+			if (p1.ChangeNameEndTime != 0L)
 			{
-				ChangeNameEndTime = _1.ChangeNameEndTime;
+				ChangeNameEndTime = p1.ChangeNameEndTime;
 			}
-			if (_1.LastWeekMemberActivity != 0L)
+			if (p1.LastWeekMemberActivity != 0L)
 			{
-				LastWeekMemberActivity = _1.LastWeekMemberActivity;
+				LastWeekMemberActivity = p1.LastWeekMemberActivity;
 			}
-			if (_1.LastRecruitTime != 0L)
+			if (p1.LastRecruitTime != 0L)
 			{
-				LastRecruitTime = _1.LastRecruitTime;
+				LastRecruitTime = p1.LastRecruitTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GuildId = _1.ReadUInt64();
+				GuildId = p1.ReadUInt64();
 				break;
 			case 18u:
-				GuildName = _1.ReadString();
+				GuildName = p1.ReadString();
 				break;
 			case 26u:
-				Announcement = _1.ReadString();
+				Announcement = p1.ReadString();
 				break;
 			case 32u:
-				AutoJoin = _1.ReadBool();
+				AutoJoin = p1.ReadBool();
 				break;
 			case 40u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			case 48u:
-				IsInDemiseProcess = _1.ReadBool();
+				IsInDemiseProcess = p1.ReadBool();
 				break;
 			case 58u:
-				DemiseTargetUserId = _1.ReadString();
+				DemiseTargetUserId = p1.ReadString();
 				break;
 			case 64u:
-				NextDemiseTime = _1.ReadInt64();
+				NextDemiseTime = p1.ReadInt64();
 				break;
 			case 72u:
-				ApplyDemiseTime = _1.ReadInt64();
+				ApplyDemiseTime = p1.ReadInt64();
 				break;
 			case 80u:
-				IsInImpeachProcess = _1.ReadBool();
+				IsInImpeachProcess = p1.ReadBool();
 				break;
 			case 88u:
-				NextImpeachTime = _1.ReadInt64();
+				NextImpeachTime = p1.ReadInt64();
 				break;
 			case 96u:
-				ApplyImpeachTime = _1.ReadInt64();
+				ApplyImpeachTime = p1.ReadInt64();
 				break;
 			case 104u:
-				TotalActivityPoint = _1.ReadInt32();
+				TotalActivityPoint = p1.ReadInt32();
 				break;
 			case 112u:
-				RecruitCount = _1.ReadInt32();
+				RecruitCount = p1.ReadInt32();
 				break;
 			case 120u:
-				NextRecruitTime = _1.ReadInt64();
+				NextRecruitTime = p1.ReadInt64();
 				break;
 			case 128u:
-				ChangeNameEndTime = _1.ReadInt64();
+				ChangeNameEndTime = p1.ReadInt64();
 				break;
 			case 136u:
-				LastWeekMemberActivity = _1.ReadInt64();
+				LastWeekMemberActivity = p1.ReadInt64();
 				break;
 			case 144u:
-				LastRecruitTime = _1.ReadInt64();
+				LastRecruitTime = p1.ReadInt64();
 				break;
 			}
 		}

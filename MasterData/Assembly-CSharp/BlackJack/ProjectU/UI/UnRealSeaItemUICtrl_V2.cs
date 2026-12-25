@@ -50,23 +50,23 @@ public sealed class UnRealSeaItemUICtrl_V2 : UIControllerBase
 		m_btnReview.onClick.AddListener(OnClick);
 	}
 
-	public void SetCollapse(bool _1)
+	public void SetCollapse(bool p1)
 	{
 		_ = m_bIsLock;
 	}
 
-	public void Show(ConfigDataUnrealSeaInfo _1, bool _1 = false, int _1 = 0, int _1 = 0, bool _1 = false)
+	public void Show(ConfigDataUnrealSeaInfo p1, bool p2 = false, int p3 = 0, int p4 = 0, bool p5 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			m_uiShowState.SetToUIStateExtra("Locked", true);
-			if (_1 > 0)
+			m_uiShowState.SetToUIStateExtra("Locked", p2: true);
+			if (p3 > 0)
 			{
-				m_txtlocktime.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossUnlock2), _1 + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day)));
+				m_txtlocktime.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ChasmBossUnlock2), p3 + ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day)));
 			}
-			else if (_1 > 0)
+			else if (p4 > 0)
 			{
-				m_txtlocktime.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ChasmBossUnlock2), _1 + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour)));
+				m_txtlocktime.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ChasmBossUnlock2), p4 + ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Hour)));
 			}
 			else
 			{
@@ -75,20 +75,20 @@ public sealed class UnRealSeaItemUICtrl_V2 : UIControllerBase
 		}
 		else
 		{
-			if (_1)
+			if (p5)
 			{
-				m_uiShowState.SetToUIStateExtra("Normal", true);
+				m_uiShowState.SetToUIStateExtra("Normal", p2: true);
 			}
 			else
 			{
-				m_uiShowState.SetToUIStateExtra("BG", true);
+				m_uiShowState.SetToUIStateExtra("BG", p2: true);
 			}
 			m_txtlocktime.SetTextSafely("");
 		}
-		m_Cfg = _1;
-		m_bIsLock = _1;
-		m_goRwd.SetActiveSafely(_1: false);
-		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.BattleSectionId);
+		m_Cfg = p1;
+		m_bIsLock = p2;
+		m_goRwd.SetActiveSafely(p2: false);
+		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(p1.BattleSectionId);
 		if (configDataUnrealSeaBattleSectionInfo == null)
 		{
 			return;
@@ -98,7 +98,7 @@ public sealed class UnRealSeaItemUICtrl_V2 : UIControllerBase
 		{
 			return;
 		}
-		if (_1)
+		if (p5)
 		{
 			m_energyCost = configDataUnrealSeaLevelInfo.EnergySuccess;
 			m_txtCostEnergy.text = m_energyCost.ToString();
@@ -106,15 +106,15 @@ public sealed class UnRealSeaItemUICtrl_V2 : UIControllerBase
 		}
 		m_energyCost = configDataUnrealSeaLevelInfo.FirstEnergySuccess;
 		m_txtCostEnergy.text = m_energyCost.ToString();
-		CommonLogicUtil.ConvertDropIdToBagItemBase(configDataUnrealSeaLevelInfo.FirstRewardDropId, out var _2);
-		if (_2.Count == 0)
+		CommonLogicUtil.ConvertDropIdToBagItemBase(configDataUnrealSeaLevelInfo.FirstRewardDropId, out var p6);
+		if (p6.Count == 0)
 		{
-			m_goRwd.SetActiveSafely(_1: false);
+			m_goRwd.SetActiveSafely(p2: false);
 			return;
 		}
-		m_goRwd.SetActiveSafely(_1: true);
-		m_txtgRwdCount.text = _2.get_Item(0).m_count.ToString();
-		m_imgRwd.SetSpriteSafely(AssetUtility.GetSprite(_2.get_Item(0).ItemConfig.ItemIcon));
+		m_goRwd.SetActiveSafely(p2: true);
+		m_txtgRwdCount.text = p6.get_Item(0).m_count.ToString();
+		m_imgRwd.SetSpriteSafely(AssetUtility.GetSprite(p6.get_Item(0).ItemConfig.ItemIcon));
 	}
 
 	private void OnDisable()

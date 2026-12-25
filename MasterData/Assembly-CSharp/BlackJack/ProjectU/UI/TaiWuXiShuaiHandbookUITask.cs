@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class TaiWuXiShuaiHandbookUITask(string _1) : UITask(_1)
+public sealed class TaiWuXiShuaiHandbookUITask(string p1) : UITask(p1)
 {
 	private const string ParamEntryId = "EntryId";
 
@@ -50,10 +50,10 @@ public sealed class TaiWuXiShuaiHandbookUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static TaiWuXiShuaiHandbookUITask StartUITask(int _1, UIIntent _1)
+	public static TaiWuXiShuaiHandbookUITask StartUITask(int p1, UIIntent p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(TaiWuXiShuaiHandbookUITask).Name);
-		uIIntentReturnable.SetParam("EntryId", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(TaiWuXiShuaiHandbookUITask).Name);
+		uIIntentReturnable.SetParam("EntryId", p1);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as TaiWuXiShuaiHandbookUITask;
 	}
 
@@ -106,7 +106,7 @@ public sealed class TaiWuXiShuaiHandbookUITask(string _1) : UITask(_1)
 		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
 		if (flag)
 		{
-			UIProcess uIProcess = m_mainCtrl.CreateShowPanelState(_1: true);
+			UIProcess uIProcess = m_mainCtrl.CreateShowPanelState(p1: true);
 			if (uIProcess != null)
 			{
 				PlayUIProcess(uIProcess);
@@ -130,36 +130,36 @@ public sealed class TaiWuXiShuaiHandbookUITask(string _1) : UITask(_1)
 		m_mainCtrl = null;
 	}
 
-	private void OnBackClick(UIControllerBase _1)
+	private void OnBackClick(UIControllerBase p1)
 	{
-		UIProcess uIProcess = ((m_mainCtrl == null) ? null : m_mainCtrl.CreateShowPanelState(_1: false));
+		UIProcess uIProcess = ((m_mainCtrl == null) ? null : m_mainCtrl.CreateShowPanelState(p1: false));
 		if (uIProcess == null)
 		{
 			ReturnPrevUITask();
 			Pause();
 			return;
 		}
-		PlayUIProcess(uIProcess, _1: true, delegate
+		PlayUIProcess(uIProcess, p2: true, (UIProcess uIProcess2, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnExplainClick(UIControllerBase _1)
+	private void OnExplainClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_TaiWuXiShuai);
 	}
 
-	private void OnGmSwitchClick(UIControllerBase _1)
+	private void OnGmSwitchClick(UIControllerBase p1)
 	{
 		m_showGmAllItems = !m_showGmAllItems;
 		RefreshRuntimeData();
 		EnsureSelection();
-		RefreshController(_1: true);
+		RefreshController(p1: true);
 	}
 
-	private void OnGmAddClick(UIControllerBase _1)
+	private void OnGmAddClick(UIControllerBase p1)
 	{
 		TaiWuXiShuaiHandbookDisplayItem selectedItem = GetSelectedItem();
 		if (selectedItem == null)
@@ -176,70 +176,70 @@ public sealed class TaiWuXiShuaiHandbookUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnHandbookItemClick(TaiWuXiShuaiHandbookDisplayItem _1, GameObject _1)
+	private void OnHandbookItemClick(TaiWuXiShuaiHandbookDisplayItem p1, GameObject p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_selectedKey = _1.Key;
-			RefreshController(_1: false);
+			m_selectedKey = p1.Key;
+			RefreshController(p1: false);
 		}
 	}
 
-	private void OnRewardItemClick(TaiWuXSHandBookInfo _1, GameObject _1)
+	private void OnRewardItemClick(TaiWuXSHandBookInfo p1, GameObject p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (TaiWuXiShuaiViewDataUtility.GetHandbookRewardState(m_entryId, _1) == TaiWuXiShuaiHandbookRewardState.CanReceive)
+			if (TaiWuXiShuaiViewDataUtility.GetHandbookRewardState(m_entryId, p1) == TaiWuXiShuaiHandbookRewardState.CanReceive)
 			{
-				ReceiveReward(_1);
+				ReceiveReward(p1);
 			}
 			else
 			{
-				ShowRewardItemDesc(_1);
+				ShowRewardItemDesc(p1);
 			}
 		}
 	}
 
-	private void ReceiveReward(TaiWuXSHandBookInfo _1)
+	private void ReceiveReward(TaiWuXSHandBookInfo p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024XEe(m_entryId, _1.XiShuaiNum, out var _2))
+		if (!GameStaticVar.gamePlayer._0024gge(m_entryId, p1.XiShuaiNum, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			RefreshRuntimeData();
 			EnsureSelection();
-			RefreshController(_1: false);
+			RefreshController(p1: false);
 		}
 		else
 		{
-			new TaiWuXiShuaiHandbookRewardReceiveNetTask(m_entryId, _1.XiShuaiNum).Send(OnRewardReceiveFinished);
+			new TaiWuXiShuaiHandbookRewardReceiveNetTask(m_entryId, p1.XiShuaiNum).Send(OnRewardReceiveFinished);
 		}
 	}
 
-	private void OnRewardReceiveFinished(TaiWuXiShuaiHandbookRewardReceiveNetTask _1)
+	private void OnRewardReceiveFinished(TaiWuXiShuaiHandbookRewardReceiveNetTask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				TipWindowUITask.ShowTipWindow(_1.Result, TipWindowUITask.TipType.Normal);
+				TipWindowUITask.ShowTipWindow(p1.Result, TipWindowUITask.TipType.Normal);
 			}
 			EnsureSelection();
-			RefreshController(_1: false);
-			if (_1.Result == 0 && _1.Rewards != null && _1.Rewards.Count > 0)
+			RefreshController(p1: false);
+			if (p1.Result == 0 && p1.Rewards != null && p1.Rewards.Count > 0)
 			{
-				ShowRewardUITask.StartUITask(_1.Rewards);
+				ShowRewardUITask.StartUITask(p1.Rewards);
 			}
 		}
 	}
 
-	private static void ShowRewardItemDesc(TaiWuXSHandBookInfo _1)
+	private static void ShowRewardItemDesc(TaiWuXSHandBookInfo p1)
 	{
-		if (_1.DropId > 0)
+		if (p1.DropId > 0)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(_1.DropId, out var _2);
-			if (_2 != null && _2.Count > 0 && _2.get_Item(0) != null)
+			CommonLogicUtil.ConvertDropIdToBagItemBase(p1.DropId, out var p2);
+			if (p2 != null && p2.Count > 0 && p2.get_Item(0) != null)
 			{
-				PreviewRewardUITask.StartUITask(null, _2);
+				PreviewRewardUITask.StartUITask(null, p2);
 			}
 		}
 	}
@@ -252,9 +252,9 @@ public sealed class TaiWuXiShuaiHandbookUITask(string _1) : UITask(_1)
 		m_rewardInfos.AddRange(GetRewardInfos());
 	}
 
-	private void RefreshController(bool _1)
+	private void RefreshController(bool p1)
 	{
-		m_mainCtrl?.UpdatePanel(m_entryId, m_allItems, m_rewardInfos, m_selectedKey, _1);
+		m_mainCtrl?.UpdatePanel(m_entryId, m_allItems, m_rewardInfos, m_selectedKey, p1);
 	}
 
 	private void EnsureSelection()
@@ -263,7 +263,7 @@ public sealed class TaiWuXiShuaiHandbookUITask(string _1) : UITask(_1)
 		{
 			m_selectedKey = default;
 		}
-		else if (!m_allItems.Any((TaiWuXiShuaiHandbookDisplayItem taiWuXiShuaiHandbookDisplayItem) => taiWuXiShuaiHandbookDisplayItem.Key.Equals(m_selectedKey)))
+		else if (!m_allItems.Any((TaiWuXiShuaiHandbookDisplayItem p1) => p1.Key.Equals(m_selectedKey)))
 		{
 			m_selectedKey = m_allItems.get_Item(0).Key;
 		}
@@ -285,17 +285,17 @@ public sealed class TaiWuXiShuaiHandbookUITask(string _1) : UITask(_1)
 		return m_allItems.get_Item(0);
 	}
 
-	private void OnGmAddFinished(int _1)
+	private void OnGmAddFinished(int p1)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		TipWindowUITask.ShowTipWindow("GM添加促织成功");
 		RefreshRuntimeData();
 		EnsureSelection();
-		RefreshController(_1: false);
+		RefreshController(p1: false);
 	}
 
 	private List<TaiWuXSHandBookInfo> GetRewardInfos()
@@ -303,7 +303,7 @@ public sealed class TaiWuXiShuaiHandbookUITask(string _1) : UITask(_1)
 		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(m_entryId);
 		if (configDataTaiWuXiShuaiEntryInfo?.HandbookRewards != null)
 		{
-			return configDataTaiWuXiShuaiEntryInfo.HandbookRewards.OrderBy((TaiWuXSHandBookInfo taiWuXSHandBookInfo) => taiWuXSHandBookInfo.XiShuaiNum).ToList();
+			return configDataTaiWuXiShuaiEntryInfo.HandbookRewards.OrderBy((TaiWuXSHandBookInfo p1) => p1.XiShuaiNum).ToList();
 		}
 		return new List<TaiWuXSHandBookInfo>();
 	}

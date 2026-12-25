@@ -13,13 +13,13 @@ public class BattleLocal
 
 	public BattlePVE4ArenaLocalParams m_arenaLocalParams;
 
-	public static BattleLocal _0024Deb(BattleType _1, BattleRecord _1)
+	public static BattleLocal _0024jEb(BattleType p1, BattleRecord p2)
 	{
 		return new BattleLocal
 		{
 			m_saveDateTime = DateTime.Now,
-			m_battleType = _1,
-			m_battleRecord = _1
+			m_battleType = p1,
+			m_battleRecord = p2
 		};
 	}
 }

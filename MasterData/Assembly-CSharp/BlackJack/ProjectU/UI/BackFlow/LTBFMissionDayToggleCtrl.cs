@@ -34,30 +34,30 @@ public class LTBFMissionDayToggleCtrl : UIControllerBase
 		m_dayBtn.AddClickListener(OnDayBtnClick);
 	}
 
-	public void InitInfo(ConfigDataBackFlowActivity _1, int _1)
+	public void InitInfo(ConfigDataBackFlowActivity p1, int p2)
 	{
-		Day = _1;
-		m_dayText.SetTextSafely(string.Format(StringTableId.StringTableId_TheDayth.GetString(), UIUtility.GetChineseNumbers(_1)));
-		m_dayRedComp._0024Gpb(0, _1.ID.ToString(), _1: false);
-		m_dayRedComp._0024Gpb(1, _1.ToString());
-		m_dayRedComp._0024Fpb();
+		Day = p2;
+		m_dayText.SetTextSafely(string.Format(StringTableId.StringTableId_TheDayth.GetString(), UIUtility.GetChineseNumbers(p2)));
+		m_dayRedComp._0024oPb(0, p1.ID.ToString(), p3: false);
+		m_dayRedComp._0024oPb(1, p2.ToString());
+		m_dayRedComp._0024nPb();
 	}
 
-	public void UpdateInfo(bool _1)
+	public void UpdateInfo(bool p1)
 	{
 		int missionDay = OperateBackFlowUtil.GetMissionDay();
 		IsUnlock = missionDay >= Day;
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
-		if (_1)
+		string p2;
+		if (p1)
 		{
-			text = "Activate";
+			p2 = "Activate";
 		}
 		else
 		{
-			text = (IsUnlock ? "Inactivate" : "Lock");
+			p2 = (IsUnlock ? "Inactivate" : "Lock");
 		}
-		stateCtrl.SetToUIStateExtra(text, true, false);
+		stateCtrl.SetToUIStateExtra(p2, p2: true, p3: false);
 	}
 
 	private void OnDayBtnClick()

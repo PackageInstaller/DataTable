@@ -106,16 +106,16 @@ public sealed class XiyouDataSectionNtf : IMessage<XiyouDataSectionNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public XiyouDataSectionNtf(XiyouDataSectionNtf _1)
+	public XiyouDataSectionNtf(XiyouDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		GameRecordInfos_ = _1.GameRecordInfos_.Clone();
-		BossInfo_ = ((_1.BossInfo_ != null) ? _1.BossInfo_.Clone() : null);
-		FacultyIds_ = _1.FacultyIds_.Clone();
-		GameConfId2GlobalInfo_ = _1.GameConfId2GlobalInfo_.Clone();
-		GameInfo_ = ((_1.GameInfo_ != null) ? _1.GameInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		GameRecordInfos_ = p1.GameRecordInfos_.Clone();
+		BossInfo_ = ((p1.BossInfo_ != null) ? p1.BossInfo_.Clone() : null);
+		FacultyIds_ = p1.FacultyIds_.Clone();
+		GameConfId2GlobalInfo_ = p1.GameConfId2GlobalInfo_.Clone();
+		GameInfo_ = ((p1.GameInfo_ != null) ? p1.GameInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -125,47 +125,47 @@ public sealed class XiyouDataSectionNtf : IMessage<XiyouDataSectionNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as XiyouDataSectionNtf);
+		return Equals(p1 as XiyouDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(XiyouDataSectionNtf _1)
+	public bool Equals(XiyouDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!GameRecordInfos_.Equals(_1.GameRecordInfos_))
+		if (!GameRecordInfos_.Equals(p1.GameRecordInfos_))
 		{
 			return false;
 		}
-		if (!object.Equals(BossInfo, _1.BossInfo))
+		if (!object.Equals(BossInfo, p1.BossInfo))
 		{
 			return false;
 		}
-		if (!FacultyIds_.Equals(_1.FacultyIds_))
+		if (!FacultyIds_.Equals(p1.FacultyIds_))
 		{
 			return false;
 		}
-		if (!GameConfId2GlobalInfo.Equals(_1.GameConfId2GlobalInfo))
+		if (!GameConfId2GlobalInfo.Equals(p1.GameConfId2GlobalInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(GameInfo, _1.GameInfo))
+		if (!object.Equals(GameInfo, p1.GameInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -201,29 +201,29 @@ public sealed class XiyouDataSectionNtf : IMessage<XiyouDataSectionNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		GameRecordInfos_.WriteTo(_1, _repeated_GameRecordInfos_codec);
+		GameRecordInfos_.WriteTo(p1, _repeated_GameRecordInfos_codec);
 		if (BossInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(BossInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(BossInfo);
 		}
-		FacultyIds_.WriteTo(_1, _repeated_FacultyIds_codec);
-		GameConfId2GlobalInfo_.WriteTo(_1, _map_GameConfId2GlobalInfo_codec);
+		FacultyIds_.WriteTo(p1, _repeated_FacultyIds_codec);
+		GameConfId2GlobalInfo_.WriteTo(p1, _map_GameConfId2GlobalInfo_codec);
 		if (GameInfo_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(GameInfo);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(GameInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -254,75 +254,75 @@ public sealed class XiyouDataSectionNtf : IMessage<XiyouDataSectionNtf>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(XiyouDataSectionNtf _1)
+	public void MergeFrom(XiyouDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		GameRecordInfos_.Add(_1.GameRecordInfos_);
-		if (_1.BossInfo_ != null)
+		GameRecordInfos_.Add(p1.GameRecordInfos_);
+		if (p1.BossInfo_ != null)
 		{
 			if (BossInfo_ == null)
 			{
 				BossInfo_ = new ProXiyouBossInfo();
 			}
-			BossInfo.MergeFrom(_1.BossInfo);
+			BossInfo.MergeFrom(p1.BossInfo);
 		}
-		FacultyIds_.Add(_1.FacultyIds_);
-		GameConfId2GlobalInfo_.Add(_1.GameConfId2GlobalInfo_);
-		if (_1.GameInfo_ != null)
+		FacultyIds_.Add(p1.FacultyIds_);
+		GameConfId2GlobalInfo_.Add(p1.GameConfId2GlobalInfo_);
+		if (p1.GameInfo_ != null)
 		{
 			if (GameInfo_ == null)
 			{
 				GameInfo_ = new ProXiyouGameInfo();
 			}
-			GameInfo.MergeFrom(_1.GameInfo);
+			GameInfo.MergeFrom(p1.GameInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				GameRecordInfos_.AddEntriesFrom(_1, _repeated_GameRecordInfos_codec);
+				GameRecordInfos_.AddEntriesFrom(p1, _repeated_GameRecordInfos_codec);
 				break;
 			case 26u:
 				if (BossInfo_ == null)
 				{
 					BossInfo_ = new ProXiyouBossInfo();
 				}
-				_1.ReadMessage(BossInfo_);
+				p1.ReadMessage(BossInfo_);
 				break;
 			case 32u:
 			case 34u:
-				FacultyIds_.AddEntriesFrom(_1, _repeated_FacultyIds_codec);
+				FacultyIds_.AddEntriesFrom(p1, _repeated_FacultyIds_codec);
 				break;
 			case 42u:
-				GameConfId2GlobalInfo_.AddEntriesFrom(_1, _map_GameConfId2GlobalInfo_codec);
+				GameConfId2GlobalInfo_.AddEntriesFrom(p1, _map_GameConfId2GlobalInfo_codec);
 				break;
 			case 50u:
 				if (GameInfo_ == null)
 				{
 					GameInfo_ = new ProXiyouGameInfo();
 				}
-				_1.ReadMessage(GameInfo_);
+				p1.ReadMessage(GameInfo_);
 				break;
 			}
 		}

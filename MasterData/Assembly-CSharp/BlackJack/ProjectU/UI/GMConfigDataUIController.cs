@@ -73,11 +73,11 @@ public class GMConfigDataUIController : UIControllerBase
 		m_compareCaptureListUI = GameObjectUtility.AddControllerToGameObject<GMCompareCaptureScrollView>(m_captureCompareScrollView);
 	}
 
-	public void UpdateConfigInfoUI(Dictionary<string, ConfigDataLoadInfo> _1, ConfigDataSortType _1 = ConfigDataSortType.LoadedConfig)
+	public void UpdateConfigInfoUI(Dictionary<string, ConfigDataLoadInfo> p1, ConfigDataSortType p2 = ConfigDataSortType.LoadedConfig)
 	{
 		Debug.Log("GMConfigDataUIController UpdateConfigInfoUI");
-		m_configDataLoadInfoList = _1.Values.ToList();
-		Sort(_1);
+		m_configDataLoadInfoList = p1.Values.ToList();
+		Sort(p2);
 		m_configDataListUI.ShowItemList(m_configDataLoadInfoList);
 	}
 
@@ -88,11 +88,11 @@ public class GMConfigDataUIController : UIControllerBase
 		m_captureListUI.ShowItemList(captureFileInfoList);
 	}
 
-	public void UpdateCompareCaptureUI(List<GMCaptureFileInfo> _1, ConfigDataSortType _1 = ConfigDataSortType.LoadedConfig)
+	public void UpdateCompareCaptureUI(List<GMCaptureFileInfo> p1, ConfigDataSortType p2 = ConfigDataSortType.LoadedConfig)
 	{
 		Debug.Log("GMConfigDataUIController UpdateCompareCaptureUI");
-		List<GMCompareConfigInfo> compareConfigInfoList = GMConfigDataHelper.GetCompareConfigInfoList(_1);
-		compareConfigInfoList.Sort((GMCompareConfigInfo gMCompareConfigInfo2, GMCompareConfigInfo gMCompareConfigInfo) => _1 switch
+		List<GMCompareConfigInfo> compareConfigInfoList = GMConfigDataHelper.GetCompareConfigInfoList(p1);
+		compareConfigInfoList.Sort((GMCompareConfigInfo gMCompareConfigInfo2, GMCompareConfigInfo gMCompareConfigInfo) => p2 switch
 		{
 			ConfigDataSortType.LoadedAsset => Mathf.Clamp(gMCompareConfigInfo.NewInfo.LoadedAssetNum - gMCompareConfigInfo2.NewInfo.LoadedAssetNum, -1, 1), 
 			ConfigDataSortType.UsedConfig => Mathf.Clamp(gMCompareConfigInfo.NewInfo.UsedConfigNum - gMCompareConfigInfo2.NewInfo.UsedConfigNum, -1, 1), 
@@ -103,9 +103,9 @@ public class GMConfigDataUIController : UIControllerBase
 		m_compareCaptureListUI.ShowItemList(compareConfigInfoList);
 	}
 
-	private void Sort(ConfigDataSortType _1)
+	private void Sort(ConfigDataSortType p1)
 	{
-		m_configDataLoadInfoList.Sort((ConfigDataLoadInfo configDataLoadInfo2, ConfigDataLoadInfo configDataLoadInfo) => _1 switch
+		m_configDataLoadInfoList.Sort((ConfigDataLoadInfo configDataLoadInfo2, ConfigDataLoadInfo configDataLoadInfo) => p1 switch
 		{
 			ConfigDataSortType.LoadedAsset => Mathf.Clamp(configDataLoadInfo.LoadedAssetNum - configDataLoadInfo2.LoadedAssetNum, -1, 1), 
 			ConfigDataSortType.UsedConfig => Mathf.Clamp(configDataLoadInfo.UsedConfigNum - configDataLoadInfo2.UsedConfigNum, -1, 1), 
@@ -115,10 +115,10 @@ public class GMConfigDataUIController : UIControllerBase
 		});
 	}
 
-	private void OnSearchEnd(string _1)
+	private void OnSearchEnd(string p1)
 	{
-		Debug.Log("OnSearchEnd text: " + _1);
-		IEnumerable<ConfigDataLoadInfo> source = m_configDataLoadInfoList.Where((ConfigDataLoadInfo configDataLoadInfo) => configDataLoadInfo.ConfigName.IndexOf(_1, StringComparison.CurrentCultureIgnoreCase) >= 0);
+		Debug.Log("OnSearchEnd text: " + p1);
+		IEnumerable<ConfigDataLoadInfo> source = m_configDataLoadInfoList.Where((ConfigDataLoadInfo configDataLoadInfo) => configDataLoadInfo.ConfigName.IndexOf(p1, StringComparison.CurrentCultureIgnoreCase) >= 0);
 		if (!source.Any())
 		{
 			m_configDataListUI.ShowItemList(m_configDataLoadInfoList);

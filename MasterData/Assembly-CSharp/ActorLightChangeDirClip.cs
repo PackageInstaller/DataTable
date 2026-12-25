@@ -13,9 +13,9 @@ public class ActorLightChangeDirClip : TimelineClipEx<ActorLightChangeDirBehavio
 
 	public Transform Owner { get; private set; }
 
-	public override Playable CreatePlayable(PlayableGraph _1, GameObject _1)
+	public override Playable CreatePlayable(PlayableGraph p1, GameObject p2)
 	{
-		Owner = _1.transform;
-		return base.CreatePlayable(_1, _1);
+		Owner = p2.transform;
+		return base.CreatePlayable(p1, p2);
 	}
 }

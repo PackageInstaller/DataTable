@@ -25,10 +25,10 @@ public class SouShenActiveTaskGetRewardNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSouShenActiveGetRewardAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, List<BagItem> _1)
+	private void OnNetAck(int p1, List<BagItem> p2)
 	{
-		Rewards = _1;
-		Result = _1;
+		Rewards = p2;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

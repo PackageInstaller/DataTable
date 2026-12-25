@@ -11,7 +11,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FlopGameHeroUITask(string _1) : UITask(typeof(FlopGameHeroUITask).Name)
+public class FlopGameHeroUITask(string p1) : UITask(typeof(FlopGameHeroUITask).Name)
 {
 	private FlopGameHeroUIController m_mainCtrl;
 
@@ -61,22 +61,22 @@ public class FlopGameHeroUITask(string _1) : UITask(typeof(FlopGameHeroUITask).N
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FlopGameHeroUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static FlopGameHeroUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FlopGameHeroUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as FlopGameHeroUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(FlopGameHeroUITask).Name);
+		return UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) as FlopGameHeroUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -125,9 +125,9 @@ public class FlopGameHeroUITask(string _1) : UITask(typeof(FlopGameHeroUITask).N
 		m_mainCtrl.UpdateView(m_unlockedList, m_clickCharId);
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateCloseProcess(), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateCloseProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			m_mainCtrl.CleanCache();
 			Pause();
@@ -135,12 +135,12 @@ public class FlopGameHeroUITask(string _1) : UITask(typeof(FlopGameHeroUITask).N
 		});
 	}
 
-	private void OnEventHeroDetailsChangeSkill(StaticActor _1)
+	private void OnEventHeroDetailsChangeSkill(StaticActor p1)
 	{
-		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ChangeSkillInUI) && _1 != null)
+		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ChangeSkillInUI) && p1 != null)
 		{
 			SceneManager.Instance.PushLayer(m_layerArray[1]);
-			m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(_1, _1: true));
+			m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(p1, p2: true));
 		}
 	}
 
@@ -149,35 +149,35 @@ public class FlopGameHeroUITask(string _1) : UITask(typeof(FlopGameHeroUITask).N
 		SceneManager.Instance.PopLayer(m_layerArray[1]);
 	}
 
-	private void OnEventCharacterSkillSelect(int _1, int _1, bool _1, bool _1, string _1)
+	private void OnEventCharacterSkillSelect(int p1, int p2, bool p3, bool p4, string p5)
 	{
 		m_mainCtrl.m_detailCtrl.RefreshView();
-		if (m_playerContext.GamePlayer._0024qmD(_1) is StaticActor staticActor)
+		if (m_playerContext.GamePlayer._0024snD(p1) is StaticActor p6)
 		{
-			m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor, _1: true));
+			m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(p6, p2: true));
 		}
 	}
 
-	private void OnEventHeroDetailsChangeWeapon(StaticActor _1)
+	private void OnEventHeroDetailsChangeWeapon(StaticActor p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			SaveIntent();
 			Pause();
-			SoulInsertUITask.StartTask(_1._0024HMd(), 0, m_currIntent, false);
+			SoulInsertUITask.StartTask(p1._0024JNd(), 0, m_currIntent, p4: false);
 		}
 	}
 
-	private void OnEventHeroDetailsChangeEquipment(StaticActor _1)
+	private void OnEventHeroDetailsChangeEquipment(StaticActor p1)
 	{
 		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhance) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhantment))
 		{
-			CharacterEquipInfo characterEquipInfo = _1._0024DLd(CharacterEquipType.CharacterEquipType_Cuirass);
+			CharacterEquipInfo characterEquipInfo = p1._0024FMd(CharacterEquipType.CharacterEquipType_Cuirass);
 			if (characterEquipInfo != null)
 			{
 				SaveIntent();
 				Pause();
-				CharacterEquipForgeUITask.StartTask(_1._0024MIC(), characterEquipInfo, m_currIntent, CharacterEquipForgeUITask.ForgePanelMode.Enchante, false);
+				CharacterEquipForgeUITask.StartTask(p1._0024IJC(), characterEquipInfo, m_currIntent, CharacterEquipForgeUITask.ForgePanelMode.Enchante, p5: false);
 			}
 		}
 	}
@@ -190,9 +190,9 @@ public class FlopGameHeroUITask(string _1) : UITask(typeof(FlopGameHeroUITask).N
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_clickCharId = uIIntentCustom.GetStructParam<int>("ParamCharacterCharId");
 		}
@@ -201,9 +201,9 @@ public class FlopGameHeroUITask(string _1) : UITask(typeof(FlopGameHeroUITask).N
 	private void InitHeroListInfo()
 	{
 		m_unlockedList.Clear();
-		foreach (IStaticActor item2 in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024QmD())
+		foreach (IStaticActor item2 in (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024SnD())
 		{
-			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item2._0024MIC()) != null)
+			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item2._0024IJC()) != null)
 			{
 				CharacterShowInfo item = new CharacterShowInfo(item2 as StaticActor);
 				m_unlockedList.Add(item);

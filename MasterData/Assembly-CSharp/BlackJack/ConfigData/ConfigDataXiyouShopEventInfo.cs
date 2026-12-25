@@ -148,7 +148,7 @@ public sealed class ConfigDataXiyouShopEventInfo : IMessage<ConfigDataXiyouShopE
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouShopEventInfo()
@@ -156,18 +156,18 @@ public sealed class ConfigDataXiyouShopEventInfo : IMessage<ConfigDataXiyouShopE
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXiyouShopEventInfo(ConfigDataXiyouShopEventInfo _1)
+	public ConfigDataXiyouShopEventInfo(ConfigDataXiyouShopEventInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CardPackCount_ = _1.CardPackCount_;
-		CardPackItemWeightInfoList_ = _1.CardPackItemWeightInfoList_.Clone();
-		RelicCount_ = _1.RelicCount_;
-		RelicShopItemWeightInfoList_ = _1.RelicShopItemWeightInfoList_.Clone();
-		CustomizeCardShopItemId_ = _1.CustomizeCardShopItemId_;
-		RemoveCardShopItemId_ = _1.RemoveCardShopItemId_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CardPackCount_ = p1.CardPackCount_;
+		CardPackItemWeightInfoList_ = p1.CardPackItemWeightInfoList_.Clone();
+		RelicCount_ = p1.RelicCount_;
+		RelicShopItemWeightInfoList_ = p1.RelicShopItemWeightInfoList_.Clone();
+		CustomizeCardShopItemId_ = p1.CustomizeCardShopItemId_;
+		RemoveCardShopItemId_ = p1.RemoveCardShopItemId_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -177,55 +177,55 @@ public sealed class ConfigDataXiyouShopEventInfo : IMessage<ConfigDataXiyouShopE
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXiyouShopEventInfo);
+		return Equals(p1 as ConfigDataXiyouShopEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXiyouShopEventInfo _1)
+	public bool Equals(ConfigDataXiyouShopEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CardPackCount != _1.CardPackCount)
+		if (CardPackCount != p1.CardPackCount)
 		{
 			return false;
 		}
-		if (!CardPackItemWeightInfoList_.Equals(_1.CardPackItemWeightInfoList_))
+		if (!CardPackItemWeightInfoList_.Equals(p1.CardPackItemWeightInfoList_))
 		{
 			return false;
 		}
-		if (RelicCount != _1.RelicCount)
+		if (RelicCount != p1.RelicCount)
 		{
 			return false;
 		}
-		if (!RelicShopItemWeightInfoList_.Equals(_1.RelicShopItemWeightInfoList_))
+		if (!RelicShopItemWeightInfoList_.Equals(p1.RelicShopItemWeightInfoList_))
 		{
 			return false;
 		}
-		if (CustomizeCardShopItemId != _1.CustomizeCardShopItemId)
+		if (CustomizeCardShopItemId != p1.CustomizeCardShopItemId)
 		{
 			return false;
 		}
-		if (RemoveCardShopItemId != _1.RemoveCardShopItemId)
+		if (RemoveCardShopItemId != p1.RemoveCardShopItemId)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -272,43 +272,43 @@ public sealed class ConfigDataXiyouShopEventInfo : IMessage<ConfigDataXiyouShopE
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CardPackCount != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CardPackCount);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CardPackCount);
 		}
-		CardPackItemWeightInfoList_.WriteTo(_1, _repeated_CardPackItemWeightInfoList_codec);
+		CardPackItemWeightInfoList_.WriteTo(p1, _repeated_CardPackItemWeightInfoList_codec);
 		if (RelicCount != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(RelicCount);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(RelicCount);
 		}
-		RelicShopItemWeightInfoList_.WriteTo(_1, _repeated_RelicShopItemWeightInfoList_codec);
+		RelicShopItemWeightInfoList_.WriteTo(p1, _repeated_RelicShopItemWeightInfoList_codec);
 		if (CustomizeCardShopItemId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CustomizeCardShopItemId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CustomizeCardShopItemId);
 		}
 		if (RemoveCardShopItemId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(RemoveCardShopItemId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(RemoveCardShopItemId);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -350,24 +350,24 @@ public sealed class ConfigDataXiyouShopEventInfo : IMessage<ConfigDataXiyouShopE
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXiyouShopEventInfo _1)
+	public void MergeFrom(ConfigDataXiyouShopEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CardPackCount != 0)
+		if (p1.CardPackCount != 0)
 		{
-			CardPackCount = _1.CardPackCount;
+			CardPackCount = p1.CardPackCount;
 		}
 		if (CardPackItemWeightInfoList_ == CommonFields.DefaultXiyouWeightItems)
 		{
 			CardPackItemWeightInfoList_ = CommonFields.TempXiyouWeightItems;
-			CardPackItemWeightInfoList_.Add(_1.CardPackItemWeightInfoList_);
+			CardPackItemWeightInfoList_.Add(p1.CardPackItemWeightInfoList_);
 			if (CardPackItemWeightInfoList_.Count != 0)
 			{
 				CommonFields.TempXiyouWeightItems = new RepeatedField<XiyouWeightItem>();
@@ -379,16 +379,16 @@ public sealed class ConfigDataXiyouShopEventInfo : IMessage<ConfigDataXiyouShopE
 		}
 		else
 		{
-			CardPackItemWeightInfoList_.Add(_1.CardPackItemWeightInfoList_);
+			CardPackItemWeightInfoList_.Add(p1.CardPackItemWeightInfoList_);
 		}
-		if (_1.RelicCount != 0)
+		if (p1.RelicCount != 0)
 		{
-			RelicCount = _1.RelicCount;
+			RelicCount = p1.RelicCount;
 		}
 		if (RelicShopItemWeightInfoList_ == CommonFields.DefaultXiyouWeightItems)
 		{
 			RelicShopItemWeightInfoList_ = CommonFields.TempXiyouWeightItems;
-			RelicShopItemWeightInfoList_.Add(_1.RelicShopItemWeightInfoList_);
+			RelicShopItemWeightInfoList_.Add(p1.RelicShopItemWeightInfoList_);
 			if (RelicShopItemWeightInfoList_.Count != 0)
 			{
 				CommonFields.TempXiyouWeightItems = new RepeatedField<XiyouWeightItem>();
@@ -400,45 +400,45 @@ public sealed class ConfigDataXiyouShopEventInfo : IMessage<ConfigDataXiyouShopE
 		}
 		else
 		{
-			RelicShopItemWeightInfoList_.Add(_1.RelicShopItemWeightInfoList_);
+			RelicShopItemWeightInfoList_.Add(p1.RelicShopItemWeightInfoList_);
 		}
-		if (_1.CustomizeCardShopItemId != 0)
+		if (p1.CustomizeCardShopItemId != 0)
 		{
-			CustomizeCardShopItemId = _1.CustomizeCardShopItemId;
+			CustomizeCardShopItemId = p1.CustomizeCardShopItemId;
 		}
-		if (_1.RemoveCardShopItemId != 0)
+		if (p1.RemoveCardShopItemId != 0)
 		{
-			RemoveCardShopItemId = _1.RemoveCardShopItemId;
+			RemoveCardShopItemId = p1.RemoveCardShopItemId;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CardPackCount = _1.ReadInt32();
+				CardPackCount = p1.ReadInt32();
 				break;
 			case 34u:
 				if (CardPackItemWeightInfoList_ == CommonFields.DefaultXiyouWeightItems)
 				{
 					CardPackItemWeightInfoList_ = CommonFields.TempXiyouWeightItems;
-					CardPackItemWeightInfoList_.AddEntriesFrom(_1, _repeated_CardPackItemWeightInfoList_codec);
+					CardPackItemWeightInfoList_.AddEntriesFrom(p1, _repeated_CardPackItemWeightInfoList_codec);
 					if (CardPackItemWeightInfoList_.Count != 0)
 					{
 						CommonFields.TempXiyouWeightItems = new RepeatedField<XiyouWeightItem>();
@@ -450,17 +450,17 @@ public sealed class ConfigDataXiyouShopEventInfo : IMessage<ConfigDataXiyouShopE
 				}
 				else
 				{
-					CardPackItemWeightInfoList_.AddEntriesFrom(_1, _repeated_CardPackItemWeightInfoList_codec);
+					CardPackItemWeightInfoList_.AddEntriesFrom(p1, _repeated_CardPackItemWeightInfoList_codec);
 				}
 				break;
 			case 40u:
-				RelicCount = _1.ReadInt32();
+				RelicCount = p1.ReadInt32();
 				break;
 			case 50u:
 				if (RelicShopItemWeightInfoList_ == CommonFields.DefaultXiyouWeightItems)
 				{
 					RelicShopItemWeightInfoList_ = CommonFields.TempXiyouWeightItems;
-					RelicShopItemWeightInfoList_.AddEntriesFrom(_1, _repeated_RelicShopItemWeightInfoList_codec);
+					RelicShopItemWeightInfoList_.AddEntriesFrom(p1, _repeated_RelicShopItemWeightInfoList_codec);
 					if (RelicShopItemWeightInfoList_.Count != 0)
 					{
 						CommonFields.TempXiyouWeightItems = new RepeatedField<XiyouWeightItem>();
@@ -472,17 +472,17 @@ public sealed class ConfigDataXiyouShopEventInfo : IMessage<ConfigDataXiyouShopE
 				}
 				else
 				{
-					RelicShopItemWeightInfoList_.AddEntriesFrom(_1, _repeated_RelicShopItemWeightInfoList_codec);
+					RelicShopItemWeightInfoList_.AddEntriesFrom(p1, _repeated_RelicShopItemWeightInfoList_codec);
 				}
 				break;
 			case 56u:
-				CustomizeCardShopItemId = _1.ReadInt32();
+				CustomizeCardShopItemId = p1.ReadInt32();
 				break;
 			case 64u:
-				RemoveCardShopItemId = _1.ReadInt32();
+				RemoveCardShopItemId = p1.ReadInt32();
 				break;
 			case 74u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

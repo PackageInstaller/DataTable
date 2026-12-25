@@ -6,8 +6,8 @@ public abstract class GuildCompEventPipeBase : GuildCompBase, IGuildCompEventPip
 {
 	protected GameEventPipe m_pipe;
 
-	protected GuildCompEventPipeBase(IGuildCompOwner _1)
-		: base(_1)
+	protected GuildCompEventPipeBase(IGuildCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -30,18 +30,18 @@ public abstract class GuildCompEventPipeBase : GuildCompBase, IGuildCompEventPip
 		return true;
 	}
 
-	public void _0024qbC(IGameEventPipeListener _1)
+	public void _0024lcC(IGameEventPipeListener p1)
 	{
-		m_pipe._0024IHd(_1);
+		m_pipe._0024KId(p1);
 	}
 
-	public void _0024QbC(IGameEventPipeListener _1)
+	public void _0024LcC(IGameEventPipeListener p1)
 	{
-		m_pipe._0024jHd(_1);
+		m_pipe._0024lId(p1);
 	}
 
-	public void _0024rbC(GameEvent _1)
+	public void _0024mcC(GameEvent p1)
 	{
-		m_pipe._0024JHd(_1);
+		m_pipe._0024LId(p1);
 	}
 }

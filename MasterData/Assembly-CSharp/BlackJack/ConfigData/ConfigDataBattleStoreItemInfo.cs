@@ -189,7 +189,7 @@ public sealed class ConfigDataBattleStoreItemInfo : IMessage<ConfigDataBattleSto
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -204,7 +204,7 @@ public sealed class ConfigDataBattleStoreItemInfo : IMessage<ConfigDataBattleSto
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBattleStoreItemInfo()
@@ -212,21 +212,21 @@ public sealed class ConfigDataBattleStoreItemInfo : IMessage<ConfigDataBattleSto
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleStoreItemInfo(ConfigDataBattleStoreItemInfo _1)
+	public ConfigDataBattleStoreItemInfo(ConfigDataBattleStoreItemInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SellNumMax_ = _1.SellNumMax_;
-		GetSceneActionGroup_ = _1.GetSceneActionGroup_;
-		NeedBufId_ = _1.NeedBufId_;
-		NeedBufLevel_ = _1.NeedBufLevel_;
-		Icon_ = _1.Icon_;
-		Rarity_ = _1.Rarity_;
-		UnlockType_ = _1.UnlockType_;
-		UnlockParamList_ = _1.UnlockParamList_.Clone();
-		DescStrKey_ = _1.DescStrKey_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SellNumMax_ = p1.SellNumMax_;
+		GetSceneActionGroup_ = p1.GetSceneActionGroup_;
+		NeedBufId_ = p1.NeedBufId_;
+		NeedBufLevel_ = p1.NeedBufLevel_;
+		Icon_ = p1.Icon_;
+		Rarity_ = p1.Rarity_;
+		UnlockType_ = p1.UnlockType_;
+		UnlockParamList_ = p1.UnlockParamList_.Clone();
+		DescStrKey_ = p1.DescStrKey_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -236,67 +236,67 @@ public sealed class ConfigDataBattleStoreItemInfo : IMessage<ConfigDataBattleSto
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleStoreItemInfo);
+		return Equals(p1 as ConfigDataBattleStoreItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleStoreItemInfo _1)
+	public bool Equals(ConfigDataBattleStoreItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SellNumMax != _1.SellNumMax)
+		if (SellNumMax != p1.SellNumMax)
 		{
 			return false;
 		}
-		if (GetSceneActionGroup != _1.GetSceneActionGroup)
+		if (GetSceneActionGroup != p1.GetSceneActionGroup)
 		{
 			return false;
 		}
-		if (NeedBufId != _1.NeedBufId)
+		if (NeedBufId != p1.NeedBufId)
 		{
 			return false;
 		}
-		if (NeedBufLevel != _1.NeedBufLevel)
+		if (NeedBufLevel != p1.NeedBufLevel)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (UnlockType != _1.UnlockType)
+		if (UnlockType != p1.UnlockType)
 		{
 			return false;
 		}
-		if (!UnlockParamList_.Equals(_1.UnlockParamList_))
+		if (!UnlockParamList_.Equals(p1.UnlockParamList_))
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -358,62 +358,62 @@ public sealed class ConfigDataBattleStoreItemInfo : IMessage<ConfigDataBattleSto
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SellNumMax != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SellNumMax);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SellNumMax);
 		}
 		if (GetSceneActionGroup != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(GetSceneActionGroup);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(GetSceneActionGroup);
 		}
 		if (NeedBufId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(NeedBufId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(NeedBufId);
 		}
 		if (NeedBufLevel != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(NeedBufLevel);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(NeedBufLevel);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(58);
+			p1.WriteString(Icon);
 		}
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)Rarity);
 		}
 		if (UnlockType != BattleStoreItemUnlockType.BattleStoreItemUnlockType_None)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteEnum((int)UnlockType);
+			p1.WriteRawTag(72);
+			p1.WriteEnum((int)UnlockType);
 		}
-		UnlockParamList_.WriteTo(_1, _repeated_UnlockParamList_codec);
+		UnlockParamList_.WriteTo(p1, _repeated_UnlockParamList_codec);
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(DescStrKey);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -470,48 +470,48 @@ public sealed class ConfigDataBattleStoreItemInfo : IMessage<ConfigDataBattleSto
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleStoreItemInfo _1)
+	public void MergeFrom(ConfigDataBattleStoreItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SellNumMax != 0)
+		if (p1.SellNumMax != 0)
 		{
-			SellNumMax = _1.SellNumMax;
+			SellNumMax = p1.SellNumMax;
 		}
-		if (_1.GetSceneActionGroup != 0)
+		if (p1.GetSceneActionGroup != 0)
 		{
-			GetSceneActionGroup = _1.GetSceneActionGroup;
+			GetSceneActionGroup = p1.GetSceneActionGroup;
 		}
-		if (_1.NeedBufId != 0)
+		if (p1.NeedBufId != 0)
 		{
-			NeedBufId = _1.NeedBufId;
+			NeedBufId = p1.NeedBufId;
 		}
-		if (_1.NeedBufLevel != 0)
+		if (p1.NeedBufLevel != 0)
 		{
-			NeedBufLevel = _1.NeedBufLevel;
+			NeedBufLevel = p1.NeedBufLevel;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.Rarity != Rarity.Rarity_None)
+		if (p1.Rarity != Rarity.Rarity_None)
 		{
-			Rarity = _1.Rarity;
+			Rarity = p1.Rarity;
 		}
-		if (_1.UnlockType != BattleStoreItemUnlockType.BattleStoreItemUnlockType_None)
+		if (p1.UnlockType != BattleStoreItemUnlockType.BattleStoreItemUnlockType_None)
 		{
-			UnlockType = _1.UnlockType;
+			UnlockType = p1.UnlockType;
 		}
 		if (UnlockParamList_ == CommonFields.DefaultInts)
 		{
 			UnlockParamList_ = CommonFields.TempInts;
-			UnlockParamList_.Add(_1.UnlockParamList_);
+			UnlockParamList_.Add(p1.UnlockParamList_);
 			if (UnlockParamList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -523,60 +523,60 @@ public sealed class ConfigDataBattleStoreItemInfo : IMessage<ConfigDataBattleSto
 		}
 		else
 		{
-			UnlockParamList_.Add(_1.UnlockParamList_);
+			UnlockParamList_.Add(p1.UnlockParamList_);
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SellNumMax = _1.ReadInt32();
+				SellNumMax = p1.ReadInt32();
 				break;
 			case 32u:
-				GetSceneActionGroup = _1.ReadInt32();
+				GetSceneActionGroup = p1.ReadInt32();
 				break;
 			case 40u:
-				NeedBufId = _1.ReadInt32();
+				NeedBufId = p1.ReadInt32();
 				break;
 			case 48u:
-				NeedBufLevel = _1.ReadInt32();
+				NeedBufLevel = p1.ReadInt32();
 				break;
 			case 58u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 64u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 72u:
-				UnlockType_ = (BattleStoreItemUnlockType)_1.ReadEnum();
+				UnlockType_ = (BattleStoreItemUnlockType)p1.ReadEnum();
 				break;
 			case 80u:
 			case 82u:
 				if (UnlockParamList_ == CommonFields.DefaultInts)
 				{
 					UnlockParamList_ = CommonFields.TempInts;
-					UnlockParamList_.AddEntriesFrom(_1, _repeated_UnlockParamList_codec);
+					UnlockParamList_.AddEntriesFrom(p1, _repeated_UnlockParamList_codec);
 					if (UnlockParamList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -588,14 +588,14 @@ public sealed class ConfigDataBattleStoreItemInfo : IMessage<ConfigDataBattleSto
 				}
 				else
 				{
-					UnlockParamList_.AddEntriesFrom(_1, _repeated_UnlockParamList_codec);
+					UnlockParamList_.AddEntriesFrom(p1, _repeated_UnlockParamList_codec);
 				}
 				break;
 			case 90u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

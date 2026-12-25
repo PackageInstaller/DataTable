@@ -6,12 +6,12 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class SurveyDataSection : SurveyDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
-		SurveyDataSectionNtf surveyDataSectionNtf = _1 as SurveyDataSectionNtf;
+		SurveyDataSectionNtf surveyDataSectionNtf = p1 as SurveyDataSectionNtf;
 		foreach (ProSurvey currentSurvey in surveyDataSectionNtf.CurrentSurveys)
 		{
-			Survey survey = PBTransformer._0024jfB(currentSurvey);
+			Survey survey = PBTransformer._0024QFB(currentSurvey);
 			if (survey != null)
 			{
 				CurrentSurveys.Add(survey);
@@ -21,6 +21,6 @@ public class SurveyDataSection : SurveyDataSectionBase, IClientDataSection, IDat
 		{
 			FinishedSurveyIds.Add(finishedSurveyId);
 		}
-		_0024Kcb((ushort)surveyDataSectionNtf.Version, (ushort)surveyDataSectionNtf.Version);
+		_0024PCb((ushort)surveyDataSectionNtf.Version, (ushort)surveyDataSectionNtf.Version);
 	}
 }

@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FlopGameTalentTreeUITask(string _1) : UITask(typeof(FlopGameTalentTreeUITask).Name)
+public class FlopGameTalentTreeUITask(string p1) : UITask(typeof(FlopGameTalentTreeUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -49,11 +49,11 @@ public class FlopGameTalentTreeUITask(string _1) : UITask(typeof(FlopGameTalentT
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool StartUITask(UIIntent _1, Action _1 = null)
+	public static bool StartUITask(UIIntent p1, Action p2 = null)
 	{
 		string name = typeof(FlopGameTalentTreeUITask).Name;
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is FlopGameTalentTreeUITask))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is FlopGameTalentTreeUITask))
 		{
 			Debug.LogError($"start {name} error!");
 			return false;
@@ -61,40 +61,40 @@ public class FlopGameTalentTreeUITask(string _1) : UITask(typeof(FlopGameTalentT
 		return true;
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[FlopGameTalentTreeUITask] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[FlopGameTalentTreeUITask] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[FlopGameTalentTreeUITask] {_1}");
+			Debug.Log($"[FlopGameTalentTreeUITask] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[FlopGameTalentTreeUITask] {_1}");
+		Debug.LogWarning($"[FlopGameTalentTreeUITask] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[FlopGameTalentTreeUITask] {_1}");
+		Debug.LogError($"[FlopGameTalentTreeUITask] {p1}");
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1, _1: true);
+		InitData(p1, p2: true);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1, _1: false);
+		InitData(p1, p2: false);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -142,8 +142,8 @@ public class FlopGameTalentTreeUITask(string _1) : UITask(typeof(FlopGameTalentT
 		m_detailUICtrl = m_uiCtrlArray[1] as FlopGameTalentTreeDetailUICtrl;
 		m_detailUICtrl.SetButtonClickListener("m_btnBg", OnDetailUICloseBtnClick);
 		m_detailUICtrl.SetButtonClickListener("m_btnStudy", OnStudyBtnClick);
-		m_playerContext.GamePlayer._0024kOd(OnEventGetBagItem, ItemType.ItemType_Item, 0);
-		m_playerContext.GamePlayer._0024kOd(OnEventGetBagItem, ItemType.ItemType_Currency, 0);
+		m_playerContext.GamePlayer._0024mPd(OnEventGetBagItem, ItemType.ItemType_Item, 0);
+		m_playerContext.GamePlayer._0024mPd(OnEventGetBagItem, ItemType.ItemType_Currency, 0);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -152,8 +152,8 @@ public class FlopGameTalentTreeUITask(string _1) : UITask(typeof(FlopGameTalentT
 		{
 			m_uiCtrl.EventOnNodeViewClick -= OnNodeViewClickEvent;
 		}
-		m_playerContext.GamePlayer._0024KOd(OnEventGetBagItem, ItemType.ItemType_Item, 0);
-		m_playerContext.GamePlayer._0024KOd(OnEventGetBagItem, ItemType.ItemType_Currency, 0);
+		m_playerContext.GamePlayer._0024MPd(OnEventGetBagItem, ItemType.ItemType_Item, 0);
+		m_playerContext.GamePlayer._0024MPd(OnEventGetBagItem, ItemType.ItemType_Currency, 0);
 		base.ClearAllContextAndRes();
 	}
 
@@ -161,22 +161,22 @@ public class FlopGameTalentTreeUITask(string _1) : UITask(typeof(FlopGameTalentT
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: true));
 		}
 		RefreshViews();
 	}
 
-	public void OnCloseBtnClick(UIControllerBase _1)
+	public void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Quit();
 	}
 
-	public void OnExplainBtnClick(UIControllerBase _1)
+	public void OnExplainBtnClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_TearlessGateTalentTree);
 	}
 
-	public void OnEventGetBagItem(BagItem _1)
+	public void OnEventGetBagItem(BagItem p1)
 	{
 		RefreshViews();
 		if ((bool)m_detailUICtrl && m_detailUICtrl.gameObject.activeSelf)
@@ -185,26 +185,26 @@ public class FlopGameTalentTreeUITask(string _1) : UITask(typeof(FlopGameTalentT
 		}
 	}
 
-	public void OnNodeViewClickEvent(FlopGameTalentTreeNodeView _1)
+	public void OnNodeViewClickEvent(FlopGameTalentTreeNodeView p1)
 	{
-		OpenDetailPanel(_1.FacultyCfg);
+		OpenDetailPanel(p1.FacultyCfg);
 	}
 
-	public void OnDetailUICloseBtnClick(UIControllerBase _1)
+	public void OnDetailUICloseBtnClick(UIControllerBase p1)
 	{
 		CloseDetailPanel();
 	}
 
-	public void OnStudyBtnClick(UIControllerBase _1)
+	public void OnStudyBtnClick(UIControllerBase p1)
 	{
 		if (m_selectedFacultyCfg != null)
 		{
 			int iD = m_selectedFacultyCfg.ID;
-			bool flag = m_playerContext.GamePlayer._0024jdD(iD, out var _2);
-			Log($"Click study FacultyId {iD}, canStudy code {_2}");
+			bool flag = m_playerContext.GamePlayer._0024leD(iD, out var p2);
+			Log($"Click study FacultyId {iD}, canStudy code {p2}");
 			if (!flag)
 			{
-				CommonUtility.ShowErroCodesStringInfoAndSpecial(_2);
+				CommonUtility.ShowErroCodesStringInfoAndSpecial(p2);
 				return;
 			}
 			TearlessGateFacultyStudyNetTask tearlessGateFacultyStudyNetTask = new TearlessGateFacultyStudyNetTask(iD);
@@ -213,9 +213,9 @@ public class FlopGameTalentTreeUITask(string _1) : UITask(typeof(FlopGameTalentT
 		}
 	}
 
-	public void OnFacultyStudyNetTaskStopEvent(Task _1)
+	public void OnFacultyStudyNetTaskStopEvent(Task p1)
 	{
-		if (_1 is TearlessGateFacultyStudyNetTask { IsNetworkError: false, Result: var result } tearlessGateFacultyStudyNetTask)
+		if (p1 is TearlessGateFacultyStudyNetTask { IsNetworkError: false, Result: var result } tearlessGateFacultyStudyNetTask)
 		{
 			if (result == 0)
 			{
@@ -246,40 +246,40 @@ public class FlopGameTalentTreeUITask(string _1) : UITask(typeof(FlopGameTalentT
 	{
 		base.OnReconnectInitEnd();
 		Log("OnReconnect");
-		m_playerContext.GamePlayer._0024KOd(OnEventGetBagItem, ItemType.ItemType_Item, 0);
-		m_playerContext.GamePlayer._0024kOd(OnEventGetBagItem, ItemType.ItemType_Item, 0);
-		m_playerContext.GamePlayer._0024KOd(OnEventGetBagItem, ItemType.ItemType_Currency, 0);
-		m_playerContext.GamePlayer._0024kOd(OnEventGetBagItem, ItemType.ItemType_Currency, 0);
+		m_playerContext.GamePlayer._0024MPd(OnEventGetBagItem, ItemType.ItemType_Item, 0);
+		m_playerContext.GamePlayer._0024mPd(OnEventGetBagItem, ItemType.ItemType_Item, 0);
+		m_playerContext.GamePlayer._0024MPd(OnEventGetBagItem, ItemType.ItemType_Currency, 0);
+		m_playerContext.GamePlayer._0024mPd(OnEventGetBagItem, ItemType.ItemType_Currency, 0);
 	}
 
-	public void InitData(UIIntent _1, bool _1)
+	public void InitData(UIIntent p1, bool p2)
 	{
 		m_selectedFacultyCfg = null;
 	}
 
 	public void Quit()
 	{
-		UIProcess uIProcess = m_uiCtrl.CreateUIProcess(_1: false);
-		PlayUIProcess(uIProcess, _1: true, delegate
+		UIProcess p = m_uiCtrl.CreateUIProcess(p1: false);
+		PlayUIProcess(p, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			ReturnPrevUITask();
 		});
 	}
 
-	public void OpenDetailPanel(ConfigDataTearlessGateFacultyInfo _1, bool _1 = true)
+	public void OpenDetailPanel(ConfigDataTearlessGateFacultyInfo p1, bool p2 = true)
 	{
-		m_selectedFacultyCfg = _1;
+		m_selectedFacultyCfg = p1;
 		RefreshNodeViews();
-		m_detailUICtrl.SetActive(_1: true, _1);
-		m_detailUICtrl.Refresh(_1);
+		m_detailUICtrl.SetActive(p1: true, p2);
+		m_detailUICtrl.Refresh(p1);
 	}
 
-	public void CloseDetailPanel(bool _1 = true)
+	public void CloseDetailPanel(bool p1 = true)
 	{
 		m_selectedFacultyCfg = null;
 		RefreshNodeViews();
-		m_detailUICtrl.SetActive(_1: false, _1);
+		m_detailUICtrl.SetActive(p1: false, p1);
 	}
 
 	public void RefreshViews()
@@ -301,9 +301,9 @@ public class FlopGameTalentTreeUITask(string _1) : UITask(typeof(FlopGameTalentT
 	{
 		if ((bool)m_uiCtrl)
 		{
-			int num = m_playerContext.GamePlayer._0024ice();
-			m_uiCtrl.RefreshLevelLine(num);
-			m_uiCtrl.SetLevelText(num.ToString());
+			int p = m_playerContext.GamePlayer._0024kde();
+			m_uiCtrl.RefreshLevelLine(p);
+			m_uiCtrl.SetLevelText(p.ToString());
 		}
 	}
 

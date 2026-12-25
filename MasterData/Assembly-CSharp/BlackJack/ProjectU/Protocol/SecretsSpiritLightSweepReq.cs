@@ -61,12 +61,12 @@ public sealed class SecretsSpiritLightSweepReq : IMessage<SecretsSpiritLightSwee
 	}
 
 	[DebuggerNonUserCode]
-	public SecretsSpiritLightSweepReq(SecretsSpiritLightSweepReq _1)
+	public SecretsSpiritLightSweepReq(SecretsSpiritLightSweepReq p1)
 		: this()
 	{
-		SpiritLightId_ = _1.SpiritLightId_;
-		Num_ = _1.Num_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SpiritLightId_ = p1.SpiritLightId_;
+		Num_ = p1.Num_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class SecretsSpiritLightSweepReq : IMessage<SecretsSpiritLightSwee
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SecretsSpiritLightSweepReq);
+		return Equals(p1 as SecretsSpiritLightSweepReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SecretsSpiritLightSweepReq _1)
+	public bool Equals(SecretsSpiritLightSweepReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SpiritLightId != _1.SpiritLightId)
+		if (SpiritLightId != p1.SpiritLightId)
 		{
 			return false;
 		}
-		if (Num != _1.Num)
+		if (Num != p1.Num)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class SecretsSpiritLightSweepReq : IMessage<SecretsSpiritLightSwee
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SpiritLightId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SpiritLightId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SpiritLightId);
 		}
 		if (Num != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Num);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Num);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class SecretsSpiritLightSweepReq : IMessage<SecretsSpiritLightSwee
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SecretsSpiritLightSweepReq _1)
+	public void MergeFrom(SecretsSpiritLightSweepReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SpiritLightId != 0)
+			if (p1.SpiritLightId != 0)
 			{
-				SpiritLightId = _1.SpiritLightId;
+				SpiritLightId = p1.SpiritLightId;
 			}
-			if (_1.Num != 0)
+			if (p1.Num != 0)
 			{
-				Num = _1.Num;
+				Num = p1.Num;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				SpiritLightId = _1.ReadInt32();
+				SpiritLightId = p1.ReadInt32();
 				break;
 			case 24u:
-				Num = _1.ReadInt32();
+				Num = p1.ReadInt32();
 				break;
 			}
 		}

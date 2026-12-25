@@ -44,11 +44,11 @@ public sealed class ProClimbTowerTreasureCardDropEventResult : IMessage<ProClimb
 	}
 
 	[DebuggerNonUserCode]
-	public ProClimbTowerTreasureCardDropEventResult(ProClimbTowerTreasureCardDropEventResult _1)
+	public ProClimbTowerTreasureCardDropEventResult(ProClimbTowerTreasureCardDropEventResult p1)
 		: this()
 	{
-		TreasureCardId_ = _1.TreasureCardId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TreasureCardId_ = p1.TreasureCardId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class ProClimbTowerTreasureCardDropEventResult : IMessage<ProClimb
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProClimbTowerTreasureCardDropEventResult);
+		return Equals(p1 as ProClimbTowerTreasureCardDropEventResult);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProClimbTowerTreasureCardDropEventResult _1)
+	public bool Equals(ProClimbTowerTreasureCardDropEventResult p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TreasureCardId != _1.TreasureCardId)
+		if (TreasureCardId != p1.TreasureCardId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class ProClimbTowerTreasureCardDropEventResult : IMessage<ProClimb
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TreasureCardId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TreasureCardId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TreasureCardId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class ProClimbTowerTreasureCardDropEventResult : IMessage<ProClimb
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProClimbTowerTreasureCardDropEventResult _1)
+	public void MergeFrom(ProClimbTowerTreasureCardDropEventResult p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TreasureCardId != 0)
+			if (p1.TreasureCardId != 0)
 			{
-				TreasureCardId = _1.TreasureCardId;
+				TreasureCardId = p1.TreasureCardId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				TreasureCardId = _1.ReadInt32();
+				TreasureCardId = p1.ReadInt32();
 			}
 		}
 	}

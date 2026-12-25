@@ -10,7 +10,7 @@ public class GuildBattleSeasonStageReqNetTask : NetWorkTaskBase
 	public List<GuildBattleStageRecordInfo> m_stageRecords;
 
 	public GuildBattleSeasonStageReqNetTask()
-		: base(10f, true, false)
+		: base(10f, p2: true, p3: false)
 	{
 	}
 
@@ -42,10 +42,10 @@ public class GuildBattleSeasonStageReqNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnGuildBattleGetStageRecordAck(int _1, List<GuildBattleStageRecordInfo> _1)
+	private void OnGuildBattleGetStageRecordAck(int p1, List<GuildBattleStageRecordInfo> p2)
 	{
-		Result = _1;
-		m_stageRecords = _1;
+		Result = p1;
+		m_stageRecords = p2;
 		OnTransactionComplete();
 	}
 }

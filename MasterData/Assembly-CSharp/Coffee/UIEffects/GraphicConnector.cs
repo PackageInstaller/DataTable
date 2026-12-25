@@ -23,19 +23,19 @@ public class GraphicConnector
 		AddConnector(new GraphicConnector());
 	}
 
-	protected static void AddConnector(GraphicConnector _1)
+	protected static void AddConnector(GraphicConnector p1)
 	{
-		s_Connectors.Add(_1);
+		s_Connectors.Add(p1);
 		s_Connectors.Sort((GraphicConnector graphicConnector2, GraphicConnector graphicConnector) => graphicConnector.priority - graphicConnector2.priority);
 	}
 
-	public static GraphicConnector FindConnector(Graphic _1)
+	public static GraphicConnector FindConnector(Graphic p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			return s_EmptyConnector;
 		}
-		Type type = _1.GetType();
+		Type type = p1.GetType();
 		GraphicConnector value = null;
 		if (s_ConnectorMap.TryGetValue(type, out value))
 		{
@@ -43,7 +43,7 @@ public class GraphicConnector
 		}
 		foreach (GraphicConnector s_Connector in s_Connectors)
 		{
-			if (s_Connector.IsValid(_1))
+			if (s_Connector.IsValid(p1))
 			{
 				s_ConnectorMap.Add(type, s_Connector);
 				return s_Connector;
@@ -52,70 +52,70 @@ public class GraphicConnector
 		return s_EmptyConnector;
 	}
 
-	protected virtual bool IsValid(Graphic _1)
+	protected virtual bool IsValid(Graphic p1)
 	{
 		return true;
 	}
 
-	public virtual Shader FindShader(string _1)
+	public virtual Shader FindShader(string p1)
 	{
-		return Shader.Find("Hidden/" + _1);
+		return Shader.Find("Hidden/" + p1);
 	}
 
-	public virtual void OnEnable(Graphic _1)
-	{
-	}
-
-	public virtual void OnDisable(Graphic _1)
+	public virtual void OnEnable(Graphic p1)
 	{
 	}
 
-	public virtual void SetVerticesDirty(Graphic _1)
+	public virtual void OnDisable(Graphic p1)
 	{
-		if ((bool)_1)
+	}
+
+	public virtual void SetVerticesDirty(Graphic p1)
+	{
+		if ((bool)p1)
 		{
-			_1.SetVerticesDirty();
+			p1.SetVerticesDirty();
 		}
 	}
 
-	public virtual void SetMaterialDirty(Graphic _1)
+	public virtual void SetMaterialDirty(Graphic p1)
 	{
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			_1.SetMaterialDirty();
+			p1.SetMaterialDirty();
 		}
 	}
 
-	public virtual void GetPositionFactor(EffectArea _1, int _1, Rect _1, Vector2 _1, out float _1, out float _1)
+	public virtual void GetPositionFactor(EffectArea p1, int p2, Rect p3, Vector2 p4, out float p5, out float p6)
 	{
-		if (_1 == EffectArea.Fit)
+		if (p1 == EffectArea.Fit)
 		{
-			_1 = Mathf.Clamp01((_1.x - _1.xMin) / _1.width);
-			_1 = Mathf.Clamp01((_1.y - _1.yMin) / _1.height);
+			p5 = Mathf.Clamp01((p4.x - p3.xMin) / p3.width);
+			p6 = Mathf.Clamp01((p4.y - p3.yMin) / p3.height);
 		}
 		else
 		{
-			_1 = Mathf.Clamp01(_1.x / _1.width + 0.5f);
-			_1 = Mathf.Clamp01(_1.y / _1.height + 0.5f);
+			p5 = Mathf.Clamp01(p4.x / p3.width + 0.5f);
+			p6 = Mathf.Clamp01(p4.y / p3.height + 0.5f);
 		}
 	}
 
-	public virtual bool IsText(Graphic _1)
+	public virtual bool IsText(Graphic p1)
 	{
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			return _1 is Text;
+			return p1 is Text;
 		}
 		return false;
 	}
 
-	public virtual void SetExtraChannel(ref UIVertex _1, Vector2 _1)
+	public virtual void SetExtraChannel(ref UIVertex p1, Vector2 p2)
 	{
-		_1.uv1 = _1;
+		p1.uv1 = p2;
 	}
 
-	public virtual void GetNormalizedFactor(EffectArea _1, int _1, Matrix2x3 _1, Vector2 _1, out Vector2 _1)
+	public virtual void GetNormalizedFactor(EffectArea p1, int p2, Matrix2x3 p3, Vector2 p4, out Vector2 p5)
 	{
-		_1 *= _1;
+		p5 = p3 * p4;
 	}
 }

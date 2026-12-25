@@ -77,7 +77,7 @@ public class SelectSoulStonePackUIController : UIControllerBase
 			m_soulStoneUICtrls[i] = GameObjectUtility.AddControllerToGameObject<SoulStoneUIController>(child.gameObject);
 			m_soulStoneUICtrls[i].Init();
 			int idx = i;
-			m_soulStoneUICtrls[i].RegisterItemClickEvent(delegate
+			m_soulStoneUICtrls[i].RegisterItemClickEvent((UIControllerBase p1) =>
 			{
 				OnSoulStoneClick(m_soulStoneUICtrls[idx]);
 			});
@@ -87,75 +87,75 @@ public class SelectSoulStonePackUIController : UIControllerBase
 		m_substituteBtn.onClick.AddListener(OnSubstituteBtnClick);
 	}
 
-	public void UpdateSelectSoulStonePackPanel(int _1, SoulItemInfo[] _1, SoulStonePackViewInfo[] _1, CharacterSelectChgType _1 = CharacterSelectChgType.Change)
+	public void UpdateSelectSoulStonePackPanel(int p1, SoulItemInfo[] p2, SoulStonePackViewInfo[] p3, CharacterSelectChgType p4 = CharacterSelectChgType.Change)
 	{
-		m_charSelectChangeType = _1;
-		m_charId = _1;
+		m_charSelectChangeType = p4;
+		m_charId = p1;
 		if (!m_isPanelShow)
 		{
-			m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: false, delegate
+			m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: false, (bool flag) =>
 			{
 				m_isPanelShow = true;
 			});
 		}
-		UpdateInlaidSoulStones(_1);
-		if (_1.Length != 0)
+		UpdateInlaidSoulStones(p2);
+		if (p3.Length != 0)
 		{
-			Array.Sort(_1, (SoulStonePackViewInfo soulStonePackViewInfo, SoulStonePackViewInfo soulStonePackViewInfo2) => soulStonePackViewInfo.m_soulStonePackInsId - soulStonePackViewInfo2.m_soulStonePackInsId);
+			Array.Sort(p3, (SoulStonePackViewInfo soulStonePackViewInfo, SoulStonePackViewInfo soulStonePackViewInfo2) => soulStonePackViewInfo.m_soulStonePackInsId - soulStonePackViewInfo2.m_soulStonePackInsId);
 		}
-		m_selectedPackInsId = ((m_selectedPackInsId == -1 && _1.Length != 0) ? _1[0].m_soulStonePackInsId : (-1));
-		UpdateSoulStonePacks(_1, m_selectedPackInsId);
+		m_selectedPackInsId = ((m_selectedPackInsId == -1 && p3.Length != 0) ? p3[0].m_soulStonePackInsId : (-1));
+		UpdateSoulStonePacks(p3, m_selectedPackInsId);
 		SetSubstituteButton();
 	}
 
-	private void UpdateInlaidSoulStones(SoulItemInfo[] _1)
+	private void UpdateInlaidSoulStones(SoulItemInfo[] p1)
 	{
 		for (int i = 0; i < 3; i++)
 		{
-			m_soulStoneUICtrls[i].UpdateSoulStoneInfo(_1[i]);
+			m_soulStoneUICtrls[i].UpdateSoulStoneInfo(p1[i]);
 		}
 	}
 
-	private void UpdateSoulStonePacks(SoulStonePackViewInfo[] _1, int _1)
+	private void UpdateSoulStonePacks(SoulStonePackViewInfo[] p1, int p2)
 	{
-		m_soulStonePacks = _1;
+		m_soulStonePacks = p1;
 		m_soulStonePackPool.Deactive();
-		if (_1 == null || _1.Length == 0)
+		if (p1 == null || p1.Length == 0)
 		{
 			m_emptyStateCtrl.SetToUIStateExtra("Empty");
 			return;
 		}
 		m_emptyStateCtrl.SetToUIStateExtra("Normal");
-		for (int i = 0; i < _1.Length; i++)
+		for (int i = 0; i < p1.Length; i++)
 		{
-			SoulStonePackUIController soulStonePackUIController = m_soulStonePackPool.Allocate(out var _2);
-			if (_2)
+			SoulStonePackUIController soulStonePackUIController = m_soulStonePackPool.Allocate(out var p3);
+			if (p3)
 			{
 				soulStonePackUIController.EventOnSoulStonePackClick += OnSoulStonePackSelected;
 				soulStonePackUIController.EventOnInspectSoulStonePack += OnInspectSoulStonePack;
 				soulStonePackUIController.EventOnSoulStoneClick += OnSoulStoneClick;
 			}
-			bool flag = _1 == _1[i].m_soulStonePackInsId;
-			soulStonePackUIController.UpdateSoulStonePackInfo(_1[i], flag);
+			bool p4 = p2 == p1[i].m_soulStonePackInsId;
+			soulStonePackUIController.UpdateSoulStonePackInfo(p1[i], p4);
 		}
 	}
 
 	private void SetSubstituteButton()
 	{
-		SoulStonePackViewInfo soulStonePackViewInfo = Array.Find(m_soulStonePacks, (SoulStonePackViewInfo soulStonePackViewInfo2) => soulStonePackViewInfo2.m_soulStonePackInsId == m_selectedPackInsId);
+		SoulStonePackViewInfo soulStonePackViewInfo = Array.Find(m_soulStonePacks, (SoulStonePackViewInfo p1) => p1.m_soulStonePackInsId == m_selectedPackInsId);
 		if (soulStonePackViewInfo != null)
 		{
 			m_substituteBtn.SetActiveSafely(!soulStonePackViewInfo.m_isInUse);
 		}
 		else
 		{
-			m_substituteBtn.SetActiveSafely(_1: false);
+			m_substituteBtn.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnSoulStonePackSelected(int _1)
+	private void OnSoulStonePackSelected(int p1)
 	{
-		m_selectedPackInsId = _1;
+		m_selectedPackInsId = p1;
 		SetSubstituteButton();
 		foreach (SoulStonePackUIController item in m_soulStonePackPool.GetList())
 		{
@@ -163,30 +163,30 @@ public class SelectSoulStonePackUIController : UIControllerBase
 		}
 	}
 
-	private void OnInspectSoulStonePack(int _1)
+	private void OnInspectSoulStonePack(int p1)
 	{
 		if (m_growthUICtrl == null)
 		{
 			m_growthUICtrl = GameObjectUtility.AddControllerToGameObject<SoulStonePackGrowthUIController>(m_soulStonePackGrowthRoot);
-			m_growthUICtrl.SetActiveSafely(_1: false);
+			m_growthUICtrl.SetActiveSafely(p2: false);
 		}
-		SoulStonePackViewInfo soulStonePackViewInfo = Array.Find(m_soulStonePacks, (SoulStonePackViewInfo soulStonePackViewInfo2) => soulStonePackViewInfo2.m_soulStonePackInsId == _1);
+		SoulStonePackViewInfo soulStonePackViewInfo = Array.Find(m_soulStonePacks, (SoulStonePackViewInfo soulStonePackViewInfo2) => soulStonePackViewInfo2.m_soulStonePackInsId == p1);
 		m_growthUICtrl.ShowSoulStonePackGrowth(soulStonePackViewInfo.m_soulStonePackName, soulStonePackViewInfo.m_soulStones);
 	}
 
-	private void OnSoulStoneClick(SoulStoneUIController _1)
+	private void OnSoulStoneClick(SoulStoneUIController p1)
 	{
-		SoulItemInfo soulStoneInfo = _1.SoulStoneInfo;
+		SoulItemInfo soulStoneInfo = p1.SoulStoneInfo;
 		if (soulStoneInfo != null)
 		{
-			SoulStoneDesTask.StartTask(soulStoneInfo, _1.gameObject, SoulStoneDesTask.ItemForgeMode.SoulTipRwdMode);
+			SoulStoneDesTask.StartTask(soulStoneInfo, p1.gameObject, SoulStoneDesTask.ItemForgeMode.SoulTipRwdMode);
 		}
 	}
 
 	private void OnPanelClose()
 	{
 		m_selectedPackInsId = -1;
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			m_isPanelShow = false;
 			if (EventOnPanelClose != null)
@@ -205,15 +205,15 @@ public class SelectSoulStonePackUIController : UIControllerBase
 			{
 				if (m_reaffirmPanelUICtrl == null)
 				{
-					GameObject gameObject = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("SoulInsetTipUIPrefab"), m_fullScreenRoot, _1: false);
-					m_reaffirmPanelUICtrl = GameObjectUtility.AddControllerToGameObject<SoulPackSetConfirmPanel>(gameObject);
-					m_reaffirmPanelUICtrl.SetActiveSafely(_1: false);
+					GameObject p = GameObjectInstanteUtil.Instantiate(GetAssetInContainer<GameObject>("SoulInsetTipUIPrefab"), m_fullScreenRoot, p3: false);
+					m_reaffirmPanelUICtrl = GameObjectUtility.AddControllerToGameObject<SoulPackSetConfirmPanel>(p);
+					m_reaffirmPanelUICtrl.SetActiveSafely(p2: false);
 				}
 				m_reaffirmPanelUICtrl.Show(m_charId, soulStonePackViewInfo, OnSelectSoulStonePackPackConfirm);
 			}
 			else
 			{
-				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip5), OnSelectSoulStonePackPackConfirm, null);
+				MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulSetTip5), OnSelectSoulStonePackPackConfirm, null);
 			}
 		}
 		else
@@ -224,7 +224,7 @@ public class SelectSoulStonePackUIController : UIControllerBase
 
 	private void OnSelectSoulStonePackPackConfirm()
 	{
-		SoulStonePackViewInfo soulStonePackViewInfo = Array.Find(m_soulStonePacks, (SoulStonePackViewInfo soulStonePackViewInfo2) => soulStonePackViewInfo2.m_soulStonePackInsId == m_selectedPackInsId);
+		SoulStonePackViewInfo soulStonePackViewInfo = Array.Find(m_soulStonePacks, (SoulStonePackViewInfo p1) => p1.m_soulStonePackInsId == m_selectedPackInsId);
 		if (m_charSelectChangeType == CharacterSelectChgType.ByYourSelf)
 		{
 			if (EventOnSelectSoulStonePackConfirm != null)
@@ -233,13 +233,13 @@ public class SelectSoulStonePackUIController : UIControllerBase
 			}
 			return;
 		}
-		EquipSeparatorType equipSeparatorType = BattleHelper._0024xUb();
+		EquipSeparatorType equipSeparatorType = BattleHelper._0024EVb();
 		if (equipSeparatorType == EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
 			SoulStonePlanEquipNetTask soulStonePlanEquipNetTask = new SoulStonePlanEquipNetTask(soulStonePackViewInfo.m_soulStonePackInsId, m_charId);
-			soulStonePlanEquipNetTask.EventOnStop += (Task task) =>
+			soulStonePlanEquipNetTask.EventOnStop += (Task p1) =>
 			{
-				SoulStonePlanEquipNetTask soulStonePlanEquipNetTask2 = task as SoulStonePlanEquipNetTask;
+				SoulStonePlanEquipNetTask soulStonePlanEquipNetTask2 = p1 as SoulStonePlanEquipNetTask;
 				if (soulStonePlanEquipNetTask2.Result != 0)
 				{
 					CommonUtility.ShowErrorCodeStringInfo(soulStonePlanEquipNetTask2.Result);
@@ -252,17 +252,17 @@ public class SelectSoulStonePackUIController : UIControllerBase
 			soulStonePlanEquipNetTask.Start();
 			return;
 		}
-		new EquipSeparatorSoulPlanApplyReqNetTask(equipSeparatorType, m_charId, soulStonePackViewInfo.m_soulStonePackInsId).Send((EquipSeparatorSoulPlanApplyReqNetTask equipSeparatorSoulPlanApplyReqNetTask) =>
+		new EquipSeparatorSoulPlanApplyReqNetTask(equipSeparatorType, m_charId, soulStonePackViewInfo.m_soulStonePackInsId).Send((EquipSeparatorSoulPlanApplyReqNetTask p1) =>
 		{
-			if (equipSeparatorSoulPlanApplyReqNetTask.Result == 0)
+			if (p1.Result == 0)
 			{
-				foreach (int effectCharId in equipSeparatorSoulPlanApplyReqNetTask.m_effectCharIds)
+				foreach (int effectCharId in p1.m_effectCharIds)
 				{
-					Singleton<EventManager>.Instance._0024VNb(EventID.EquipSeparatorFormationUpdateActorData, effectCharId);
+					Singleton<EventManager>.Instance._0024BOb(EventID.EquipSeparatorFormationUpdateActorData, effectCharId);
 				}
 				if (EventOnSelectSoulStonePackConfirm != null)
 				{
-					EventOnSelectSoulStonePackConfirm(m_charId, equipSeparatorSoulPlanApplyReqNetTask.m_planId);
+					EventOnSelectSoulStonePackConfirm(m_charId, p1.m_planId);
 				}
 			}
 		});

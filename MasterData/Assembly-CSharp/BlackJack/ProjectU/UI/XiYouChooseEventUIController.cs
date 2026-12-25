@@ -50,9 +50,9 @@ public class XiYouChooseEventUIController : UIControllerBase
 
 	public event Action<int> EventOnConfirm;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -64,14 +64,14 @@ public class XiYouChooseEventUIController : UIControllerBase
 		m_currencyCtrl2 = GameObjectUtility.AddControllerToGameObject<CurrencyItemUIController>(m_currency2Group);
 	}
 
-	public void UpdateView(XiyouChooseEventInfo _1)
+	public void UpdateView(XiyouChooseEventInfo p1)
 	{
-		UpdateCurrencyInfo(GameStaticVar.gamePlayer._0024lae());
-		if (_1 == null || _1.EventType != XiyouEventType.XiyouEventType_Choose)
+		UpdateCurrencyInfo(GameStaticVar.gamePlayer._0024nbe());
+		if (p1 == null || p1.EventType != XiyouEventType.XiyouEventType_Choose)
 		{
 			return;
 		}
-		ConfigDataXiyouChooseEventInfo configDataXiyouChooseEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEventInfo(_1.EventId);
+		ConfigDataXiyouChooseEventInfo configDataXiyouChooseEventInfo = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEventInfo(p1.EventId);
 		if (configDataXiyouChooseEventInfo == null)
 		{
 			return;
@@ -93,11 +93,11 @@ public class XiYouChooseEventUIController : UIControllerBase
 			ConfigDataXiyouChooseEffectInfo configDataXiyouChooseEffectInfo = ConfigDataLoader.Instance.GetConfigDataXiyouChooseEffectInfo(num);
 			if (configDataXiyouChooseEffectInfo != null)
 			{
-				XiYouChooseEventChooseItemUIController xiYouChooseEventChooseItemUIController = m_chooseItemPool.Allocate(out var _2);
-				bool flag = GameStaticVar.gamePlayer._0024jeD(_1.EventId, i, out var _3);
-				xiYouChooseEventChooseItemUIController.UpdateView(configDataXiyouChooseEffectInfo, flag, _3);
-				xiYouChooseEventChooseItemUIController.SetSelected(m_currentSelectedId == num, _1: true);
-				if (_2)
+				XiYouChooseEventChooseItemUIController xiYouChooseEventChooseItemUIController = m_chooseItemPool.Allocate(out var p2);
+				bool p3 = GameStaticVar.gamePlayer._0024lfD(p1.EventId, i, out var p4);
+				xiYouChooseEventChooseItemUIController.UpdateView(configDataXiyouChooseEffectInfo, p3, p4);
+				xiYouChooseEventChooseItemUIController.SetSelected(m_currentSelectedId == num, p2: true);
+				if (p2)
 				{
 					xiYouChooseEventChooseItemUIController.SetButtonClickListener("m_button", OnClickPackItem);
 					xiYouChooseEventChooseItemUIController.SetButtonClickListener("m_confirmButton", OnClickConfirm);
@@ -106,33 +106,33 @@ public class XiYouChooseEventUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateCurrencyInfo(XiyouGameInfo _1)
+	private void UpdateCurrencyInfo(XiyouGameInfo p1)
 	{
-		if (_1 == null || _1.CardShopInfo == null)
+		if (p1 == null || p1.CardShopInfo == null)
 		{
 			return;
 		}
-		ConfigDataXiyouConstInfo configDataXiyouConstInfo = ConfigDataLoader.Instance.GetConfigDataXiyouConstInfo(_1.GameConfId);
+		ConfigDataXiyouConstInfo configDataXiyouConstInfo = ConfigDataLoader.Instance.GetConfigDataXiyouConstInfo(p1.GameConfId);
 		if (configDataXiyouConstInfo != null)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataXiyouConstInfo.GoldItemId);
 			m_currency1Group.SetActiveSafely(configDataItemInfo != null);
 			if (configDataItemInfo != null)
 			{
-				m_currencyCtrl1.ShowItem(configDataItemInfo.ID, _1.Gold);
+				m_currencyCtrl1.ShowItem(configDataItemInfo.ID, p1.Gold);
 			}
 			configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataXiyouConstInfo.PackCoinItemId);
 			m_currency2Group.SetActiveSafely(configDataItemInfo != null);
 			if (configDataItemInfo != null)
 			{
-				m_currencyCtrl2.ShowItem(configDataItemInfo.ID, _1.CardShopInfo.PackCoinCount);
+				m_currencyCtrl2.ShowItem(configDataItemInfo.ID, p1.CardShopInfo.PackCoinCount);
 			}
 		}
 	}
 
-	private void OnClickPackItem(UIControllerBase _1)
+	private void OnClickPackItem(UIControllerBase p1)
 	{
-		XiYouChooseEventChooseItemUIController xiYouChooseEventChooseItemUIController = _1 as XiYouChooseEventChooseItemUIController;
+		XiYouChooseEventChooseItemUIController xiYouChooseEventChooseItemUIController = p1 as XiYouChooseEventChooseItemUIController;
 		if (xiYouChooseEventChooseItemUIController == null || xiYouChooseEventChooseItemUIController.EffectInfo == null)
 		{
 			return;
@@ -144,16 +144,16 @@ public class XiYouChooseEventUIController : UIControllerBase
 		}
 		if (m_curSelectedChooseCtrl != null && m_curSelectedChooseCtrl.gameObject.activeSelf)
 		{
-			m_curSelectedChooseCtrl.SetSelected(false, false);
+			m_curSelectedChooseCtrl.SetSelected(p1: false, p2: false);
 		}
 		m_curSelectedChooseCtrl = xiYouChooseEventChooseItemUIController;
-		m_curSelectedChooseCtrl.SetSelected(true, false);
+		m_curSelectedChooseCtrl.SetSelected(p1: true, p2: false);
 		m_currentSelectedId = m_curSelectedChooseCtrl.EffectInfo.ID;
 	}
 
-	private void OnClickConfirm(UIControllerBase _1)
+	private void OnClickConfirm(UIControllerBase p1)
 	{
-		XiYouChooseEventChooseItemUIController xiYouChooseEventChooseItemUIController = _1 as XiYouChooseEventChooseItemUIController;
+		XiYouChooseEventChooseItemUIController xiYouChooseEventChooseItemUIController = p1 as XiYouChooseEventChooseItemUIController;
 		if (!(xiYouChooseEventChooseItemUIController == null) && EventOnConfirm != null)
 		{
 			EventOnConfirm(xiYouChooseEventChooseItemUIController.EffectInfo.ID);

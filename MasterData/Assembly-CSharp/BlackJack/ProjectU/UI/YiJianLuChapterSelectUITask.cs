@@ -6,7 +6,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public class YiJianLuChapterSelectUITask(string _1) : UITask(typeof(YiJianLuChapterSelectUITask).Name)
+public class YiJianLuChapterSelectUITask(string p1) : UITask(typeof(YiJianLuChapterSelectUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -39,12 +39,12 @@ public class YiJianLuChapterSelectUITask(string _1) : UITask(typeof(YiJianLuChap
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool StartTask(YiJianLuChapterSelectUIParam _1, Action _1 = null)
+	public static bool StartTask(YiJianLuChapterSelectUIParam p1, Action p2 = null)
 	{
 		string name = typeof(YiJianLuChapterSelectUITask).Name;
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(name);
-		uIIntentCustom.SetParam("data", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, _1: true, _1: false, _1) is YiJianLuChapterSelectUITask))
+		uIIntentCustom.SetParam("data", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true, p3: false, p2) is YiJianLuChapterSelectUITask))
 		{
 			Debug.LogError($"start {name} error!");
 			return false;
@@ -52,27 +52,27 @@ public class YiJianLuChapterSelectUITask(string _1) : UITask(typeof(YiJianLuChap
 		return true;
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[YiJianLuChapterSelectUITask] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[YiJianLuChapterSelectUITask] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[YiJianLuChapterSelectUITask] {_1}");
+			Debug.Log($"[YiJianLuChapterSelectUITask] {p1}");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1);
-		return base.OnStart(_1, _1);
+		InitData(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -124,19 +124,19 @@ public class YiJianLuChapterSelectUITask(string _1) : UITask(typeof(YiJianLuChap
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: true));
 		}
 		RefreshViews();
 	}
 
-	public void OnCloseBtnClick(UIControllerBase _1)
+	public void OnCloseBtnClick(UIControllerBase p1)
 	{
 		Quit();
 	}
 
-	public void OnCardClick(UIControllerBase _1)
+	public void OnCardClick(UIControllerBase p1)
 	{
-		ConfigDataSwordCompetitionChapterInfo data = (_1 as YiJianLuChapterCard).Data;
+		ConfigDataSwordCompetitionChapterInfo data = (p1 as YiJianLuChapterCard).Data;
 		Debug.Log($"Click chapter {data.ID} {data.Name}");
 		if (YiJianLuHelper.IsChapterUnlock(data) && m_uiParam.OnChapterSelect != null)
 		{
@@ -145,15 +145,15 @@ public class YiJianLuChapterSelectUITask(string _1) : UITask(typeof(YiJianLuChap
 		}
 	}
 
-	public void InitData(UIIntent _1)
+	public void InitData(UIIntent p1)
 	{
-		m_uiParam = (_1 as UIIntentCustom).GetClassParam<YiJianLuChapterSelectUIParam>("data");
+		m_uiParam = (p1 as UIIntentCustom).GetClassParam<YiJianLuChapterSelectUIParam>("data");
 		m_chapterDataList = YiJianLuHelper.GetDisplayChapterInfos();
 	}
 
 	public void Quit()
 	{
-		PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 			ReturnPrevUITask();

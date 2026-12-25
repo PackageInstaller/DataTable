@@ -12,12 +12,12 @@ public static class PeakArenaDataUtils
 
 	public static PeakArenaSeasonInfo GetPeakArenaSeasonInfo()
 	{
-		return GameStaticVar.gamePlayer._0024bFD();
+		return GameStaticVar.gamePlayer._0024dGD();
 	}
 
 	public static int GetPeakArenaCurrentSeasonId()
 	{
-		return GameStaticVar.gamePlayer._0024OZD();
+		return GameStaticVar.gamePlayer._0024QAe();
 	}
 
 	public static DateTime GetCurrServerTime()
@@ -25,13 +25,13 @@ public static class PeakArenaDataUtils
 		return GameStaticVar.playerContext.GetCurrServerTime();
 	}
 
-	public static List<PeakArenaPlayOffMatchupInfo> GetPlayOffMatchupInfosByRound(int _1)
+	public static List<PeakArenaPlayOffMatchupInfo> GetPlayOffMatchupInfosByRound(int p1)
 	{
-		return GameStaticVar.gamePlayer._0024JYd(_1);
+		return GameStaticVar.gamePlayer._0024LZd(p1);
 	}
 
-	public static ArenaKnockoutsMatchState GetMatchupInfoState(int _1)
+	public static ArenaKnockoutsMatchState GetMatchupInfoState(int p1)
 	{
-		return GameStaticVar.gamePlayer._0024kYd(_1);
+		return GameStaticVar.gamePlayer._0024mZd(p1);
 	}
 }

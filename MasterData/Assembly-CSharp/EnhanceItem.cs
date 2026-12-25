@@ -61,23 +61,23 @@ public class EnhanceItem : UIControllerBase
 		OnStart();
 	}
 
-	public void UpdateScrollViewItems(float _1, float _1, int _1, float _1, float _1, float _1)
+	public void UpdateScrollViewItems(float p1, float p2, int p3, float p4, float p5, float p6)
 	{
 		Vector3 one = Vector3.one;
 		Vector3 one2 = Vector3.one;
-		one.x = _1;
-		one.y = _1;
+		one.x = p1;
+		one.y = p5;
 		mTrs.localPosition = one;
-		SetItemDepth(_1, _1, _1);
-		one2.x = (one2.y = _1);
+		SetItemDepth(p2, p3, p4);
+		one2.x = (one2.y = p6);
 		mTrs.localScale = one2;
 	}
 
-	public void SetAlpha(float _1)
+	public void SetAlpha(float p1)
 	{
 		if (mCanvasGroup != null)
 		{
-			mCanvasGroup.alpha = _1;
+			mCanvasGroup.alpha = p1;
 		}
 	}
 
@@ -104,13 +104,13 @@ public class EnhanceItem : UIControllerBase
 	{
 	}
 
-	protected virtual void SetItemDepth(float _1, int _1, float _1)
+	protected virtual void SetItemDepth(float p1, int p2, float p3)
 	{
-		int siblingIndex = (int)(_1 * _1);
+		int siblingIndex = (int)(p1 * p3);
 		transform.SetSiblingIndex(siblingIndex);
 	}
 
-	public virtual void SetSelectState(bool _1)
+	public virtual void SetSelectState(bool p1)
 	{
 	}
 }

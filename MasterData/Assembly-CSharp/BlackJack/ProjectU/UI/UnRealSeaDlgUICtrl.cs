@@ -29,18 +29,18 @@ public sealed class UnRealSeaDlgUICtrl : UIControllerBase
 
 	public ProjectUPlayerContext PlayerContext => GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 
-	public void Show(ConfigDataUnrealSeaInfo _1)
+	public void Show(ConfigDataUnrealSeaInfo p1)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		m_Cfg = _1;
+		gameObject.SetActiveSafely(p2: true);
+		m_Cfg = p1;
 		m_DlgCfg = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(m_Cfg.DialogSectionId);
-		m_txtDesc.text = ConfigDataUtils._0024MGb(_1.ScenarioStrKey);
-		m_goRedMark.SetActiveSafely(!PlayerContext.GamePlayer._0024OzD(m_Cfg.ID));
+		m_txtDesc.text = ConfigDataUtils._0024Shb(p1.ScenarioStrKey);
+		m_goRedMark.SetActiveSafely(!PlayerContext.GamePlayer._0024Qae(m_Cfg.ID));
 	}
 
 	public void Hide()
 	{
-		gameObject.SetActiveSafely(_1: false);
+		gameObject.SetActiveSafely(p2: false);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -57,18 +57,18 @@ public sealed class UnRealSeaDlgUICtrl : UIControllerBase
 		}
 	}
 
-	public void OnDlgEnd(int _1)
+	public void OnDlgEnd(int p1)
 	{
 		UnRealSeaDialogueFinishNetTask unRealSeaDialogueFinishNetTask = new UnRealSeaDialogueFinishNetTask(rootCtrl.m_belongtask.m_Cfg.ActivityID, m_DlgCfg.ID);
 		unRealSeaDialogueFinishNetTask.EventOnUnrealSeaDlgRecRewardAck = OnGetRwdAck;
 		unRealSeaDialogueFinishNetTask.Start();
 	}
 
-	public void OnGetRwdAck(int _1, int _1, List<BagItem> _1)
+	public void OnGetRwdAck(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			TipWindowUITask.ShowTipWindow(_1, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p1, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		ConfigDataCutInVideo configDataCutInVideo = null;
@@ -80,15 +80,15 @@ public sealed class UnRealSeaDlgUICtrl : UIControllerBase
 		{
 			CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, () =>
 			{
-				if (_1.Count > 0)
+				if (p3.Count > 0)
 				{
-					ShowRewardUITask.StartUITask(_1);
+					ShowRewardUITask.StartUITask(p3);
 				}
 			});
 		}
-		else if (_1.Count > 0)
+		else if (p3.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p3);
 		}
 		rootCtrl.Refresh();
 	}

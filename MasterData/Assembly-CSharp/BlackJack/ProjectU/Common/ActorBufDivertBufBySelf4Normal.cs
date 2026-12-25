@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorBufDivertBufBySelf4Normal : ActorBufDivertBuf
 {
-	protected ActorBufDivertBufBySelf4Normal(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufDivertBufBySelf4Normal(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 		m_bufFlow = m_confInfo.FuncParams.get_Item(5);
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024ko(), _0024MlC(), _0024nlC());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024ko(), _0024kmC(), _0024KmC());
 	}
 
 	private int _0024ko()
@@ -20,27 +20,27 @@ public abstract class ActorBufDivertBufBySelf4Normal : ActorBufDivertBuf
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int _0024MlC()
+	protected override int _0024kmC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override int _0024nlC()
+	protected override int _0024KmC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int _0024NlC()
+	protected override int _0024lmC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int _0024olC()
+	protected override int _0024LmC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	protected override int _0024OlC()
+	protected override int _0024mmC()
 	{
 		if (m_confInfo.FuncParams.Count > 6)
 		{
@@ -49,7 +49,7 @@ public abstract class ActorBufDivertBufBySelf4Normal : ActorBufDivertBuf
 		return -1;
 	}
 
-	protected override int _0024plC()
+	protected override int _0024MmC()
 	{
 		if (m_confInfo.FuncParams.Count > 7)
 		{
@@ -58,7 +58,7 @@ public abstract class ActorBufDivertBufBySelf4Normal : ActorBufDivertBuf
 		return -1;
 	}
 
-	protected override int _0024PlC()
+	protected override int _0024nmC()
 	{
 		if (m_confInfo.FuncParams.Count > 8)
 		{

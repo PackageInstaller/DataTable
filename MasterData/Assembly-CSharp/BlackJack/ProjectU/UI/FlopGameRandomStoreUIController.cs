@@ -96,9 +96,9 @@ public class FlopGameRandomStoreUIController : UIControllerBase
 		m_storeItemPool.Setup(m_shopItem, m_content);
 		m_currencyPool.Setup(m_currency, m_playerCurrency);
 		m_barPool.Setup(m_borderImage, m_borderGroup);
-		m_shopItem.SetActiveSafely(_1: false);
-		m_currency.SetActiveSafely(_1: false);
-		m_borderImage.SetActiveSafely(_1: false);
+		m_shopItem.SetActiveSafely(p2: false);
+		m_currency.SetActiveSafely(p2: false);
+		m_borderImage.SetActiveSafely(p2: false);
 		m_titleList = new List<Text> { m_titleText0, m_titleText1, m_titleText2, m_titleText3 };
 	}
 
@@ -109,17 +109,17 @@ public class FlopGameRandomStoreUIController : UIControllerBase
 		m_barPool.Destroy();
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1, bool _1 = false)
+	public UIProcess GetShowOrCloseUIProcess(bool p1, bool p2 = false)
 	{
-		m_refreshButton.SetActiveSafely(_1);
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		m_refreshButton.SetActiveSafely(p2);
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void InitView(TearlessGateRandomShopGridInfo _1, List<FlopGameRandomStoreUITask.RandomStoreItemData> _1, HashSet<int> _1)
+	public void InitView(TearlessGateRandomShopGridInfo p1, List<FlopGameRandomStoreUITask.RandomStoreItemData> p2, HashSet<int> p3)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(_1.EventId);
+			ConfigDataTearlessGateEventInfo configDataTearlessGateEventInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateEventInfo(p1.EventId);
 			ConfigDataTearlessGateRandomStoreInitRuleInfo configDataTearlessGateRandomStoreInitRuleInfo = ((configDataTearlessGateEventInfo != null) ? ConfigDataLoader.Instance.GetConfigDataTearlessGateRandomStoreInitRuleInfo(configDataTearlessGateEventInfo.Param1) : null);
 			if (configDataTearlessGateRandomStoreInitRuleInfo != null)
 			{
@@ -131,37 +131,37 @@ public class FlopGameRandomStoreUIController : UIControllerBase
 					{
 						break;
 					}
-					m_titleList.get_Item(num).SetActiveSafely(_1: true);
+					m_titleList.get_Item(num).SetActiveSafely(p2: true);
 					m_titleList.get_Item(num).text = c.ToString();
 					num++;
 				}
 				for (int j = configDataTearlessGateRandomStoreInitRuleInfo.TITLE.Length; j < m_titleList.Count; j++)
 				{
-					m_titleList.get_Item(j).SetActiveSafely(_1: false);
+					m_titleList.get_Item(j).SetActiveSafely(p2: false);
 				}
 			}
 			else
 			{
 				foreach (Text title in m_titleList)
 				{
-					title.SetActiveSafely(_1: false);
+					title.SetActiveSafely(p2: false);
 				}
 			}
 		}
-		if (_1 == null || _1.Count == 0)
+		if (p2 == null || p2.Count == 0)
 		{
-			m_none.SetActiveSafely(_1: true);
-			m_noneCat.SetActiveSafely(_1: true);
+			m_none.SetActiveSafely(p2: true);
+			m_noneCat.SetActiveSafely(p2: true);
 			return;
 		}
-		m_none.SetActiveSafely(_1: false);
-		m_noneCat.SetActiveSafely(_1: false);
+		m_none.SetActiveSafely(p2: false);
+		m_noneCat.SetActiveSafely(p2: false);
 		m_storeItemPool.Deactive();
-		foreach (FlopGameRandomStoreUITask.RandomStoreItemData item in _1)
+		foreach (FlopGameRandomStoreUITask.RandomStoreItemData item in p2)
 		{
-			bool _2 = false;
-			FlopGameRandomStoreItemUIController flopGameRandomStoreItemUIController = m_storeItemPool.Allocate(out _2);
-			if (_2)
+			bool p4 = false;
+			FlopGameRandomStoreItemUIController flopGameRandomStoreItemUIController = m_storeItemPool.Allocate(out p4);
+			if (p4)
 			{
 				flopGameRandomStoreItemUIController.SetButtonClickListener("m_buttonEx", OnItemClicked);
 			}
@@ -172,15 +172,15 @@ public class FlopGameRandomStoreUIController : UIControllerBase
 		m_barPool.Deactive();
 		for (int k = 0; k < num3; k++)
 		{
-			bool _3 = false;
-			m_barPool.Allocate(out _3);
+			bool p5 = false;
+			m_barPool.Allocate(out p5);
 		}
 		m_currencyPool.Deactive();
-		foreach (int item2 in _1)
+		foreach (int item2 in p3)
 		{
-			bool _4 = false;
-			FlopGameRandomStoreCurrencyUIController flopGameRandomStoreCurrencyUIController = m_currencyPool.Allocate(out _4);
-			if (_4)
+			bool p6 = false;
+			FlopGameRandomStoreCurrencyUIController flopGameRandomStoreCurrencyUIController = m_currencyPool.Allocate(out p6);
+			if (p6)
 			{
 				flopGameRandomStoreCurrencyUIController.SetButtonClickListener("m_clickAreaButton", OnCurrencyClicked);
 			}
@@ -198,8 +198,8 @@ public class FlopGameRandomStoreUIController : UIControllerBase
 
 	public void UpdateRefreshButton()
 	{
-		int  = 0;
-		if (GameStaticVar.gamePlayer._0024gce(out ))
+		int p = 0;
+		if (GameStaticVar.gamePlayer._0024ide(out p))
 		{
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TearlessGateFishCoin);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataConfigableConstInt);
@@ -207,16 +207,16 @@ public class FlopGameRandomStoreUIController : UIControllerBase
 			{
 				UIUtility.SetItemIcon(m_refreshImageIcon, configDataItemInfo.ID, configDataItemInfo.ItemType);
 			}
-			m_refreshTextNum.text = .ToString();
-			m_refreshButtonUIState.SetToUIStateExtra(( > 0) ? "Normal" : "Free");
+			m_refreshTextNum.text = p.ToString();
+			m_refreshButtonUIState.SetToUIStateExtra((p > 0) ? "Normal" : "Free");
 		}
 	}
 
-	private void OnItemClicked(UIControllerBase _1)
+	private void OnItemClicked(UIControllerBase p1)
 	{
 		if (Event_OnItemClicked != null)
 		{
-			FlopGameRandomStoreItemUIController flopGameRandomStoreItemUIController = _1 as FlopGameRandomStoreItemUIController;
+			FlopGameRandomStoreItemUIController flopGameRandomStoreItemUIController = p1 as FlopGameRandomStoreItemUIController;
 			if (flopGameRandomStoreItemUIController != null)
 			{
 				Event_OnItemClicked(flopGameRandomStoreItemUIController);
@@ -224,11 +224,11 @@ public class FlopGameRandomStoreUIController : UIControllerBase
 		}
 	}
 
-	private void OnCurrencyClicked(UIControllerBase _1)
+	private void OnCurrencyClicked(UIControllerBase p1)
 	{
 		if (Event_OnCurrencyClicked != null)
 		{
-			FlopGameRandomStoreCurrencyUIController flopGameRandomStoreCurrencyUIController = _1 as FlopGameRandomStoreCurrencyUIController;
+			FlopGameRandomStoreCurrencyUIController flopGameRandomStoreCurrencyUIController = p1 as FlopGameRandomStoreCurrencyUIController;
 			if (flopGameRandomStoreCurrencyUIController != null)
 			{
 				Event_OnCurrencyClicked(flopGameRandomStoreCurrencyUIController);

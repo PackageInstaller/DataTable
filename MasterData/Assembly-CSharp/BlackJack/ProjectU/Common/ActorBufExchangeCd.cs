@@ -7,41 +7,41 @@ public class ActorBufExchangeCd : ActorBufTriggerable
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	public ActorBufExchangeCd(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufExchangeCd(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024HO(), _0024iO(), _0024IO());
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
 		if (m_srcSkill != null)
 		{
-			return _0024JkC().Count > 0;
+			return _0024hlC().Count > 0;
 		}
 		return false;
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 		int num = 0;
 		bool flag = _0024JO();
-		foreach (BattleActorBase item in _0024JkC())
+		foreach (BattleActorBase item in _0024hlC())
 		{
 			ActorSkillBase actorSkillBase = _0024hO(item);
 			if (actorSkillBase == null)
@@ -50,34 +50,34 @@ public class ActorBufExchangeCd : ActorBufTriggerable
 			}
 			if (num == 0)
 			{
-				num = actorSkillBase._0024YsC();
+				num = actorSkillBase._0024xtC();
 			}
 			else if (flag)
 			{
-				if (actorSkillBase._0024YsC() > num)
+				if (actorSkillBase._0024xtC() > num)
 				{
-					num = actorSkillBase._0024YsC();
+					num = actorSkillBase._0024xtC();
 				}
 			}
-			else if (actorSkillBase._0024YsC() < num)
+			else if (actorSkillBase._0024xtC() < num)
 			{
-				num = actorSkillBase._0024YsC();
+				num = actorSkillBase._0024xtC();
 			}
-			actorSkillBase._0024CCA(0, _1: true);
+			actorSkillBase._0024HCA(0, p2: true);
 		}
 		if (num > 0)
 		{
-			m_srcSkill._0024zsC(num);
+			m_srcSkill._0024XtC(num);
 		}
 	}
 
-	protected ActorSkillBase _0024hO(BattleActorBase _1)
+	protected ActorSkillBase _0024hO(BattleActorBase p1)
 	{
 		ActorSkillBase actorSkillBase = null;
 		bool flag = _0024jO();
-		foreach (ActorSkillBase item in _1._0024fhC())
+		foreach (ActorSkillBase item in p1._0024biC())
 		{
-			if (!item._0024zcA())
+			if (!item._0024eCA())
 			{
 				continue;
 			}
@@ -87,12 +87,12 @@ public class ActorBufExchangeCd : ActorBufTriggerable
 			}
 			else if (flag)
 			{
-				if (item._0024YsC() > actorSkillBase._0024YsC())
+				if (item._0024xtC() > actorSkillBase._0024xtC())
 				{
 					actorSkillBase = item;
 				}
 			}
-			else if (item._0024YsC() < actorSkillBase._0024YsC())
+			else if (item._0024xtC() < actorSkillBase._0024xtC())
 			{
 				actorSkillBase = item;
 			}

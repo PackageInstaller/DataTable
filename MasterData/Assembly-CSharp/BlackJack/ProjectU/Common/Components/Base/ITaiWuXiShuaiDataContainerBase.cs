@@ -4,71 +4,71 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ITaiWuXiShuaiDataContainerBase
 {
-	TaiWuXiShuaiEntryInfo _0024bIE(int _1);
+	TaiWuXiShuaiEntryInfo _0024RJE(int p1);
 
-	bool _0024BIE(int _1);
+	bool _0024sJE(int p1);
 
-	bool _0024cIE(int _1);
+	bool _0024SJE(int p1);
 
-	IEnumerable<TaiWuXiShuaiEntryInfo> _0024CIE();
+	IEnumerable<TaiWuXiShuaiEntryInfo> _0024tJE();
 
-	bool _0024dIE(int _1);
+	bool _0024TJE(int p1);
 
-	void _0024DIE(int _1);
+	void _0024uJE(int p1);
 
-	void _0024eIE(int _1, int _1);
+	void _0024UJE(int p1, int p2);
 
-	TaiWuXiShuaiCatchNodeState _0024EIE(int _1, int _1);
+	TaiWuXiShuaiCatchNodeState _0024vJE(int p1, int p2);
 
-	TaiWuXiShuaiCatchNodeState _0024fIE(int _1, int _1, int _1, int _1);
+	TaiWuXiShuaiCatchNodeState _0024VJE(int p1, int p2, int p3, int p4);
 
-	void _0024FIE(int _1, TaiWuXiShuaiCatchNodeState _1);
+	void _0024wJE(int p1, TaiWuXiShuaiCatchNodeState p2);
 
-	TaiWuXiShuaiCricketInfo _0024gIE(int _1, long _1);
+	TaiWuXiShuaiCricketInfo _0024WJE(int p1, long p2);
 
-	IEnumerable<TaiWuXiShuaiCricketInfo> _0024GIE(int _1);
+	IEnumerable<TaiWuXiShuaiCricketInfo> _0024xJE(int p1);
 
-	int _0024hIE(int _1);
+	int _0024XJE(int p1);
 
-	IReadOnlyList<long> _0024HIE(int _1);
+	IReadOnlyList<long> _0024yJE(int p1);
 
-	void _0024iIE(int _1, IEnumerable<long> _1);
+	void _0024YJE(int p1, IEnumerable<long> p2);
 
-	int _0024IIE(int _1, int _1);
+	int _0024zJE(int p1, int p2);
 
-	void _0024jIE(int _1, int _1, int _1);
+	void _0024ZJE(int p1, int p2, int p3);
 
-	void _0024JIE(int _1, int _1, int _1);
+	void _0024akE(int p1, int p2, int p3);
 
-	bool _0024kIE(int _1, int _1, int _1);
+	bool _0024AkE(int p1, int p2, int p3);
 
-	long _0024KIE(int _1);
+	long _0024bkE(int p1);
 
-	void _0024lIE(int _1, TaiWuXiShuaiCricketInfo _1);
+	void _0024BkE(int p1, TaiWuXiShuaiCricketInfo p2);
 
-	void _0024LIE(int _1, TaiWuXiShuaiCricketInfo _1);
+	void _0024ckE(int p1, TaiWuXiShuaiCricketInfo p2);
 
-	bool _0024mIE(int _1, long _1);
+	bool _0024CkE(int p1, long p2);
 
-	bool _0024MIE(int _1, TaiWuXiShuaiCricketInfo _1, int _1);
+	bool _0024dkE(int p1, TaiWuXiShuaiCricketInfo p2, int p3);
 
-	int _0024nIE(int _1);
+	int _0024DkE(int p1);
 
-	bool _0024NIE(int _1, int _1);
+	bool _0024ekE(int p1, int p2);
 
-	void _0024oIE(int _1, int _1);
+	void _0024EkE(int p1, int p2);
 
-	bool _0024OIE(int _1, int _1);
+	bool _0024fkE(int p1, int p2);
 
-	void _0024pIE(int _1, int _1);
+	void _0024FkE(int p1, int p2);
 
-	bool _0024PIE(int _1, int _1);
+	bool _0024gkE(int p1, int p2);
 
-	void _0024qIE(int _1, int _1);
+	void _0024GkE(int p1, int p2);
 
-	void _0024QIE(int _1, TaiWuXiShuaiCaptureSessionInfo _1);
+	void _0024hkE(int p1, TaiWuXiShuaiCaptureSessionInfo p2);
 
-	TaiWuXiShuaiCaptureSessionInfo _0024rIE(int _1);
+	TaiWuXiShuaiCaptureSessionInfo _0024HkE(int p1);
 
-	void _0024RIE(int _1);
+	void _0024ikE(int p1);
 }

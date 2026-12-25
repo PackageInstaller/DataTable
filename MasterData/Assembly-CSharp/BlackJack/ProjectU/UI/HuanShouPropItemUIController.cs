@@ -25,10 +25,10 @@ public class HuanShouPropItemUIController : UIControllerBase
 	[AutoBind("./InfoGroup/IconGroup/NumText1", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_numText1;
 
-	public void ShowProp(PropertiesId _1, SBSectHuanShouPrefabInstance _1)
+	public void ShowProp(PropertiesId p1, SBSectHuanShouPrefabInstance p2)
 	{
-		m_propId = _1;
-		m_info = _1;
+		m_propId = p1;
+		m_info = p2;
 		ShowInternal();
 	}
 
@@ -43,33 +43,33 @@ public class HuanShouPropItemUIController : UIControllerBase
 		int num = 0;
 		if (m_propId == PropertiesId.PropertiesId_HpMax_F)
 		{
-			text = ((int)(long)m_info._0024Ume()).ToString();
-			num = (int)(long)(m_info._0024vme() - m_info._0024Ume());
+			text = ((int)(long)m_info._0024JNe()).ToString();
+			num = (int)(long)(m_info._0024kNe() - m_info._0024JNe());
 		}
 		else if (m_propId == PropertiesId.PropertiesId_Attack_F)
 		{
-			text = ((int)(long)m_info._0024Vme()).ToString();
-			num = (int)(long)(m_info._0024wme() - m_info._0024Vme());
+			text = ((int)(long)m_info._0024KNe()).ToString();
+			num = (int)(long)(m_info._0024lNe() - m_info._0024KNe());
 		}
 		else if (m_propId == PropertiesId.PropertiesId_PhysicDefend_F)
 		{
-			text = ((int)(long)m_info._0024Wme()).ToString();
-			num = (int)(long)(m_info._0024xme() - m_info._0024Wme());
+			text = ((int)(long)m_info._0024LNe()).ToString();
+			num = (int)(long)(m_info._0024mNe() - m_info._0024LNe());
 		}
 		else if (m_propId == PropertiesId.PropertiesId_Spirit_F)
 		{
-			text = ((int)(long)m_info._0024Xme()).ToString();
-			num = (int)(long)(m_info._0024yme() - m_info._0024Xme());
+			text = ((int)(long)m_info._0024MNe()).ToString();
+			num = (int)(long)(m_info._0024nNe() - m_info._0024MNe());
 		}
 		else if (m_propId == PropertiesId.PropertiesId_MagicDefend_F)
 		{
-			text = ((int)(long)m_info._0024Yme()).ToString();
-			num = (int)(long)(m_info._0024zme() - m_info._0024Yme());
+			text = ((int)(long)m_info._0024NNe()).ToString();
+			num = (int)(long)(m_info._0024oNe() - m_info._0024NNe());
 		}
 		else if (m_propId == PropertiesId.PropertiesId_CriticalRate_F)
 		{
-			int num2 = Mathf.RoundToInt((float)m_info._0024Zme() / 10f);
-			int num3 = Mathf.RoundToInt((float)(m_info._0024aMe() - m_info._0024Zme()) / 10f);
+			int num2 = Mathf.RoundToInt((float)m_info._0024ONe() / 10f);
+			int num3 = Mathf.RoundToInt((float)(m_info._0024pNe() - m_info._0024ONe()) / 10f);
 			text = $"{num2}";
 			num = num3;
 		}

@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BotGameRecordFormationUITask(string _1) : UITask("BotGameRecordFormationUITask")
+public class BotGameRecordFormationUITask(string p1) : UITask("BotGameRecordFormationUITask")
 {
 	public enum UIMode
 	{
@@ -104,18 +104,18 @@ public class BotGameRecordFormationUITask(string _1) : UITask("BotGameRecordForm
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, UserSummary _1, Action<bool> _1 = null, Action<bool> _1 = null, Action _1 = null, UIMode _1 = UIMode.Normal, BotGameChampionRedisInfo _1 = null)
+	public static void StartUITask(UIIntent p1, UserSummary p2, Action<bool> p3 = null, Action<bool> p4 = null, Action p5 = null, UIMode p6 = UIMode.Normal, BotGameChampionRedisInfo p7 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "BotGameRecordFormationUITask");
-		uIIntentReturnable.SetParam(ParamKey_UserSummary, _1);
-		uIIntentReturnable.SetParam(ParamKey_ChampionRedisInfo, _1);
-		uIIntentReturnable.SetParam(ParamKey_Mode, _1);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "BotGameRecordFormationUITask");
+		uIIntentReturnable.SetParam(ParamKey_UserSummary, p2);
+		uIIntentReturnable.SetParam(ParamKey_ChampionRedisInfo, p7);
+		uIIntentReturnable.SetParam(ParamKey_Mode, p6);
+		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, p3, p3: true, p4, p5);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		UIIntentCustom customIntent = _1 as UIIntentCustom;
+		UIIntentCustom customIntent = p1 as UIIntentCustom;
 		if (customIntent == null)
 		{
 			return;
@@ -126,10 +126,10 @@ public class BotGameRecordFormationUITask(string _1) : UITask("BotGameRecordForm
 			if (classParam == null)
 			{
 				Debug.LogError("BotGameRecordFormationUITask No BotGameChampionRedisInfo data");
-				_1(obj: false);
+				p2(obj: false);
 				return;
 			}
-			UserSummary userSummary = new UserSummary
+			UserSummary p3 = new UserSummary
 			{
 				UserId = classParam.UserId,
 				Name = classParam.Name,
@@ -142,65 +142,65 @@ public class BotGameRecordFormationUITask(string _1) : UITask("BotGameRecordForm
 			{
 				dictionary.set_Item(joinModeInfo.Id, joinModeInfo);
 			}
-			BotGameDisplayInfo botGameDisplayInfo = new BotGameDisplayInfo
+			BotGameDisplayInfo p4 = new BotGameDisplayInfo
 			{
 				JoinModeInfos = dictionary,
 				FormationPosInfos = classParam.FormationPosInfos
 			};
-			customIntent.SetParam(ParamKey_UserSummary, userSummary);
-			customIntent.SetParam(ParamKey_DisplayInfo, botGameDisplayInfo);
-			customIntent.SetParam(ParamKey_BattleResultContext, BotGameBattleResultContext.Create(classParam.EntryId, userSummary, classParam.FormationPosInfos, classParam.BattleDisplayInfo, null));
+			customIntent.SetParam(ParamKey_UserSummary, p3);
+			customIntent.SetParam(ParamKey_DisplayInfo, p4);
+			customIntent.SetParam(ParamKey_BattleResultContext, BotGameBattleResultContext.Create(classParam.EntryId, p3, classParam.FormationPosInfos, classParam.BattleDisplayInfo, null));
 			CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_BotGameTotalScore, classParam.EntryId, (bool obj) =>
 			{
-				_1?.Invoke(obj);
+				p2?.Invoke(obj);
 			});
 			return;
 		}
-		UserSummary userSummary2 = customIntent.GetClassParam<UserSummary>(ParamKey_UserSummary);
-		BotGameGetPlayerInfoNetTask getPlayerInfoNetTask = new BotGameGetPlayerInfoNetTask(new List<string> { userSummary2.UserId });
+		UserSummary userSummary = customIntent.GetClassParam<UserSummary>(ParamKey_UserSummary);
+		BotGameGetPlayerInfoNetTask getPlayerInfoNetTask = new BotGameGetPlayerInfoNetTask(new List<string> { userSummary.UserId });
 		getPlayerInfoNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is BotGameGetPlayerInfoNetTask { IsNetworkError: false, Result: 0 })
 			{
 				BotGameDisplayInfo displayInfo = getPlayerInfoNetTask.DisplayInfos.GetValueSafely(0);
 				ulong value = 0uL;
-				getPlayerInfoNetTask.UserReportIds.TryGetValue(userSummary2.UserId, out value);
+				getPlayerInfoNetTask.UserReportIds.TryGetValue(userSummary.UserId, out value);
 				customIntent.SetParam(ParamKey_DisplayInfo, displayInfo);
 				customIntent.SetParam(ParamKey_RecordId, value);
-				CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_BotGameTotalScore, GameStaticVar.gamePlayer._0024RkD(), (bool flag) =>
+				CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_BotGameTotalScore, GameStaticVar.gamePlayer._0024TlD(), (bool flag) =>
 				{
-					if (_1 != null)
+					if (p2 != null)
 					{
-						_1(flag && displayInfo != null);
+						p2(flag && displayInfo != null);
 					}
 				});
 			}
-			else if (_1 != null)
+			else if (p2 != null)
 			{
-				_1(obj: false);
+				p2(obj: false);
 			}
 		};
 		getPlayerInfoNetTask.Start();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(null);
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(null);
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -250,7 +250,7 @@ public class BotGameRecordFormationUITask(string _1) : UITask("BotGameRecordForm
 		UnitySceneLayer unitySceneLayer = m_layerArray[2] as UnitySceneLayer;
 		if (!(unitySceneLayer == null))
 		{
-			GameObject gameObject = unitySceneLayer.UnitySceneRootObjs.Find((GameObject gameObject2) => gameObject2.name == "CampConfig");
+			GameObject gameObject = unitySceneLayer.UnitySceneRootObjs.Find((GameObject p1) => p1.name == "CampConfig");
 			if (!(gameObject == null))
 			{
 				m_sceneCtrl = GameObjectUtility.AddControllerToGameObject<BotGameFormationSceneController>(gameObject);
@@ -276,21 +276,21 @@ public class BotGameRecordFormationUITask(string _1) : UITask("BotGameRecordForm
 					m_joinModeIdList.Add(new KeyValuePair<int, int>(botGameDisPlayJoinModeSortId, botGameJoinModeInfoRankKey));
 				}
 			}
-			int num = GameStaticVar.gamePlayer._0024RkD();
+			int p = GameStaticVar.gamePlayer._0024TlD();
 			if (m_uiMode == UIMode.History && CurrentIntent is UIIntentCustom uIIntentCustom)
 			{
 				BotGameChampionRedisInfo classParam = uIIntentCustom.GetClassParam<BotGameChampionRedisInfo>(ParamKey_ChampionRedisInfo);
 				if (classParam != null)
 				{
-					num = classParam.EntryId;
+					p = classParam.EntryId;
 				}
 			}
-			string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_BotGameTotalScore, num);
-			RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+			string p2 = RankingListHelper._0024Elb(RankingListType.RankingListType_BotGameTotalScore, p);
+			RankingListInfo rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p2);
 			m_rankInfo = rankingListInfo?.PlayerList.Find((RankingListPlayerInfo rankingListPlayerInfo) => rankingListPlayerInfo.UserSummary.UserId == m_userSummary.UserId);
 			m_rank = ((m_rankInfo != null) ? rankingListInfo.PlayerList.IndexOf(m_rankInfo) : (-1));
-			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
-			m_seasonStage = botGameGSEntryInfo._0024tfb(GameStaticVar.playerContext.GetCurrServerTime());
+			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
+			m_seasonStage = botGameGSEntryInfo._0024zFb(GameStaticVar.playerContext.GetCurrServerTime());
 		}
 		Dictionary<string, int> myBotUserInfos = BotGameUtility.GetMyBotUserInfos();
 		m_botCount = (myBotUserInfos.ContainsKey(m_userSummary.UserId) ? myBotUserInfos.get_Item(m_userSummary.UserId) : 0);
@@ -305,7 +305,7 @@ public class BotGameRecordFormationUITask(string _1) : UITask("BotGameRecordForm
 		bool flag2 = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
 		if (flag)
 		{
-			ShowDataPage(_1: false, flag2);
+			ShowDataPage(p1: false, flag2);
 		}
 		else
 		{
@@ -313,11 +313,11 @@ public class BotGameRecordFormationUITask(string _1) : UITask("BotGameRecordForm
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameRecordFormationUITask.OnBackButtonClick");
-		UIProcess uIProcess = (m_isDataPage ? m_dataCtrl.CreateUIProcess(_1: false) : m_mainCtrl.GetShowOrCloseUIProcess(_1: false));
-		PlayUIProcess(uIProcess, _1: true, delegate
+		UIProcess p2 = (m_isDataPage ? m_dataCtrl.CreateUIProcess(p1: false) : m_mainCtrl.GetShowOrCloseUIProcess(p1: false));
+		PlayUIProcess(p2, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
@@ -331,53 +331,53 @@ public class BotGameRecordFormationUITask(string _1) : UITask("BotGameRecordForm
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameRecordFormationUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_BotGameRecordFormation);
 	}
 
-	private void OnDataButtonClick(UIControllerBase _1)
+	private void OnDataButtonClick(UIControllerBase p1)
 	{
-		ShowDataPage(false, true);
+		ShowDataPage(p1: false, p2: true);
 	}
 
-	private void OnHonourButtonClick(UIControllerBase _1)
+	private void OnHonourButtonClick(UIControllerBase p1)
 	{
-		ShowHonourPage(_1: false);
+		ShowHonourPage(p1: false);
 	}
 
-	private void OnDetailButtonClick(UIControllerBase _1)
+	private void OnDetailButtonClick(UIControllerBase p1)
 	{
 		BotGameDetailDataUITask.StartTask(m_battleResultContext);
 	}
 
-	private void OnRecordViewButtonClick(UIControllerBase _1)
+	private void OnRecordViewButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("BotGameRecordFormationUITask.OnRecordViewButtonClick");
 		if (m_seasonStage < BotGameSeasonStage.RewardStage)
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BotGameRecordLockTip), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_BotGameRecordLockTip), () =>
 			{
 			});
 			return;
 		}
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildArenaBattleShared), () =>
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildArenaBattleShared), () =>
 		{
 			new BotGameBattleRecordReqNetTask(m_reportId).Send((BotGameBattleRecordReqNetTask botGameBattleRecordReqNetTask) =>
 			{
 				if (botGameBattleRecordReqNetTask.Result == 0)
 				{
-					BotGameUtility.PlayBackReport(botGameBattleRecordReqNetTask.Record, false);
+					BotGameUtility.PlayBackReport(botGameBattleRecordReqNetTask.Record, p2: false);
 					BattleStaticVar.PreIntent = CurrentIntent;
 				}
 			});
 		}, null);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_userSummary = uIIntentCustom.GetClassParam<UserSummary>(ParamKey_UserSummary);
 			m_displayInfo = uIIntentCustom.GetClassParam<BotGameDisplayInfo>(ParamKey_DisplayInfo);
@@ -387,7 +387,7 @@ public class BotGameRecordFormationUITask(string _1) : UITask("BotGameRecordForm
 		}
 	}
 
-	private void ShowDataPage(bool _1, bool _1)
+	private void ShowDataPage(bool p1, bool p2)
 	{
 		if (m_battleResultContext != null && m_battleResultContext.IsValid && !(m_dataCtrl == null))
 		{
@@ -397,31 +397,31 @@ public class BotGameRecordFormationUITask(string _1) : UITask("BotGameRecordForm
 				SceneManager.Instance.PushLayer(sceneLayerBase);
 			}
 			m_isDataPage = true;
-			m_mainCtrl.SetActiveSafely(_1: false);
-			m_dataCtrl.SetPageVisible(_1: true);
-			m_dataCtrl.UpdateView(m_battleResultContext, m_sceneCtrl, _1: true, _1, _1, () =>
+			m_mainCtrl.SetActiveSafely(p2: false);
+			m_dataCtrl.SetPageVisible(p1: true);
+			m_dataCtrl.UpdateView(m_battleResultContext, m_sceneCtrl, p3: true, p1, p2, () =>
 			{
-				PlayUIProcess(m_dataCtrl.CreateUIProcess(_1: true));
+				PlayUIProcess(m_dataCtrl.CreateUIProcess(p1: true));
 			});
 		}
 	}
 
-	private void ShowHonourPage(bool _1)
+	private void ShowHonourPage(bool p1)
 	{
 		m_isDataPage = false;
 		if (m_dataCtrl != null)
 		{
-			m_dataCtrl.SetPageVisible(_1: false);
+			m_dataCtrl.SetPageVisible(p1: false);
 		}
-		m_mainCtrl.SetActiveSafely(_1: true);
+		m_mainCtrl.SetActiveSafely(p2: true);
 		m_sceneCtrl.UpdateCharacters(m_displayInfo.FormationPosInfos);
-		if (_1)
+		if (p1)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		else
 		{
-			m_mainCtrl.m_mainStateCtrl.SetToUIStateExtra("Show", true);
+			m_mainCtrl.m_mainStateCtrl.SetToUIStateExtra("Show", p2: true);
 		}
 	}
 

@@ -10,8 +10,8 @@ public class ActionProcessMorphAnimation : ActionProcess
 
 	public string m_res;
 
-	public ActionProcessMorphAnimation(int _1)
-		: base(_1)
+	public ActionProcessMorphAnimation(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_MorphAnimation;
 	}

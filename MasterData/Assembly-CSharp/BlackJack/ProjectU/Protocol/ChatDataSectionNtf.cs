@@ -114,16 +114,16 @@ public sealed class ChatDataSectionNtf : IMessage<ChatDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ChatDataSectionNtf(ChatDataSectionNtf _1)
+	public ChatDataSectionNtf(ChatDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		BannedTime_ = _1.BannedTime_;
-		BannedReason_ = _1.BannedReason_;
-		BannedType_ = _1.BannedType_;
-		ChatReportEntries_ = _1.ChatReportEntries_.Clone();
-		RecentChatPlayerList_ = _1.RecentChatPlayerList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		BannedTime_ = p1.BannedTime_;
+		BannedReason_ = p1.BannedReason_;
+		BannedType_ = p1.BannedType_;
+		ChatReportEntries_ = p1.ChatReportEntries_.Clone();
+		RecentChatPlayerList_ = p1.RecentChatPlayerList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,47 +133,47 @@ public sealed class ChatDataSectionNtf : IMessage<ChatDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ChatDataSectionNtf);
+		return Equals(p1 as ChatDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ChatDataSectionNtf _1)
+	public bool Equals(ChatDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (BannedTime != _1.BannedTime)
+		if (BannedTime != p1.BannedTime)
 		{
 			return false;
 		}
-		if (BannedReason != _1.BannedReason)
+		if (BannedReason != p1.BannedReason)
 		{
 			return false;
 		}
-		if (BannedType != _1.BannedType)
+		if (BannedType != p1.BannedType)
 		{
 			return false;
 		}
-		if (!ChatReportEntries_.Equals(_1.ChatReportEntries_))
+		if (!ChatReportEntries_.Equals(p1.ChatReportEntries_))
 		{
 			return false;
 		}
-		if (!RecentChatPlayerList_.Equals(_1.RecentChatPlayerList_))
+		if (!RecentChatPlayerList_.Equals(p1.RecentChatPlayerList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,33 +212,33 @@ public sealed class ChatDataSectionNtf : IMessage<ChatDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (BannedTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(BannedTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(BannedTime);
 		}
 		if (BannedReason.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(BannedReason);
+			p1.WriteRawTag(26);
+			p1.WriteString(BannedReason);
 		}
 		if (BannedType != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BannedType);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BannedType);
 		}
-		ChatReportEntries_.WriteTo(_1, _repeated_ChatReportEntries_codec);
-		RecentChatPlayerList_.WriteTo(_1, _repeated_RecentChatPlayerList_codec);
+		ChatReportEntries_.WriteTo(p1, _repeated_ChatReportEntries_codec);
+		RecentChatPlayerList_.WriteTo(p1, _repeated_RecentChatPlayerList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,60 +272,60 @@ public sealed class ChatDataSectionNtf : IMessage<ChatDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ChatDataSectionNtf _1)
+	public void MergeFrom(ChatDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.BannedTime != 0L)
+			if (p1.BannedTime != 0L)
 			{
-				BannedTime = _1.BannedTime;
+				BannedTime = p1.BannedTime;
 			}
-			if (_1.BannedReason.Length != 0)
+			if (p1.BannedReason.Length != 0)
 			{
-				BannedReason = _1.BannedReason;
+				BannedReason = p1.BannedReason;
 			}
-			if (_1.BannedType != 0)
+			if (p1.BannedType != 0)
 			{
-				BannedType = _1.BannedType;
+				BannedType = p1.BannedType;
 			}
-			ChatReportEntries_.Add(_1.ChatReportEntries_);
-			RecentChatPlayerList_.Add(_1.RecentChatPlayerList_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ChatReportEntries_.Add(p1.ChatReportEntries_);
+			RecentChatPlayerList_.Add(p1.RecentChatPlayerList_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 16u:
-				BannedTime = _1.ReadInt64();
+				BannedTime = p1.ReadInt64();
 				break;
 			case 26u:
-				BannedReason = _1.ReadString();
+				BannedReason = p1.ReadString();
 				break;
 			case 32u:
-				BannedType = _1.ReadInt32();
+				BannedType = p1.ReadInt32();
 				break;
 			case 42u:
-				ChatReportEntries_.AddEntriesFrom(_1, _repeated_ChatReportEntries_codec);
+				ChatReportEntries_.AddEntriesFrom(p1, _repeated_ChatReportEntries_codec);
 				break;
 			case 50u:
-				RecentChatPlayerList_.AddEntriesFrom(_1, _repeated_RecentChatPlayerList_codec);
+				RecentChatPlayerList_.AddEntriesFrom(p1, _repeated_RecentChatPlayerList_codec);
 				break;
 			}
 		}

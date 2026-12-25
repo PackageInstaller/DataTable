@@ -29,10 +29,10 @@ public class EnScrollDrawOnceNetTask : NetWorkTaskBase
 		m_playerContext.EventOnEnchantmentScrollSelectAck -= OnReceiveAck;
 	}
 
-	private void OnReceiveAck(int _1, List<BagItem> _1)
+	private void OnReceiveAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		rewardItems = _1;
+		Result = p1;
+		rewardItems = p2;
 		OnTransactionComplete();
 	}
 }

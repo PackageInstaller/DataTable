@@ -95,14 +95,14 @@ public sealed class TaiWuXiShuaiCaptureStartAck : IMessage<TaiWuXiShuaiCaptureSt
 	}
 
 	[DebuggerNonUserCode]
-	public TaiWuXiShuaiCaptureStartAck(TaiWuXiShuaiCaptureStartAck _1)
+	public TaiWuXiShuaiCaptureStartAck(TaiWuXiShuaiCaptureStartAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		EntryId_ = _1.EntryId_;
-		CatchNodeState_ = ((_1.CatchNodeState_ != null) ? _1.CatchNodeState_.Clone() : null);
-		CaptureSession_ = ((_1.CaptureSession_ != null) ? _1.CaptureSession_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		EntryId_ = p1.EntryId_;
+		CatchNodeState_ = ((p1.CatchNodeState_ != null) ? p1.CatchNodeState_.Clone() : null);
+		CaptureSession_ = ((p1.CaptureSession_ != null) ? p1.CaptureSession_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class TaiWuXiShuaiCaptureStartAck : IMessage<TaiWuXiShuaiCaptureSt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TaiWuXiShuaiCaptureStartAck);
+		return Equals(p1 as TaiWuXiShuaiCaptureStartAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TaiWuXiShuaiCaptureStartAck _1)
+	public bool Equals(TaiWuXiShuaiCaptureStartAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (!object.Equals(CatchNodeState, _1.CatchNodeState))
+		if (!object.Equals(CatchNodeState, p1.CatchNodeState))
 		{
 			return false;
 		}
-		if (!object.Equals(CaptureSession, _1.CaptureSession))
+		if (!object.Equals(CaptureSession, p1.CaptureSession))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class TaiWuXiShuaiCaptureStartAck : IMessage<TaiWuXiShuaiCaptureSt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EntryId);
 		}
 		if (CatchNodeState_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(CatchNodeState);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(CatchNodeState);
 		}
 		if (CaptureSession_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(CaptureSession);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(CaptureSession);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,69 +237,69 @@ public sealed class TaiWuXiShuaiCaptureStartAck : IMessage<TaiWuXiShuaiCaptureSt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TaiWuXiShuaiCaptureStartAck _1)
+	public void MergeFrom(TaiWuXiShuaiCaptureStartAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.EntryId != 0)
+		if (p1.EntryId != 0)
 		{
-			EntryId = _1.EntryId;
+			EntryId = p1.EntryId;
 		}
-		if (_1.CatchNodeState_ != null)
+		if (p1.CatchNodeState_ != null)
 		{
 			if (CatchNodeState_ == null)
 			{
 				CatchNodeState_ = new ProTaiWuXiShuaiCatchNodeState();
 			}
-			CatchNodeState.MergeFrom(_1.CatchNodeState);
+			CatchNodeState.MergeFrom(p1.CatchNodeState);
 		}
-		if (_1.CaptureSession_ != null)
+		if (p1.CaptureSession_ != null)
 		{
 			if (CaptureSession_ == null)
 			{
 				CaptureSession_ = new ProTaiWuXiShuaiCaptureSessionInfo();
 			}
-			CaptureSession.MergeFrom(_1.CaptureSession);
+			CaptureSession.MergeFrom(p1.CaptureSession);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 26u:
 				if (CatchNodeState_ == null)
 				{
 					CatchNodeState_ = new ProTaiWuXiShuaiCatchNodeState();
 				}
-				_1.ReadMessage(CatchNodeState_);
+				p1.ReadMessage(CatchNodeState_);
 				break;
 			case 34u:
 				if (CaptureSession_ == null)
 				{
 					CaptureSession_ = new ProTaiWuXiShuaiCaptureSessionInfo();
 				}
-				_1.ReadMessage(CaptureSession_);
+				p1.ReadMessage(CaptureSession_);
 				break;
 			}
 		}

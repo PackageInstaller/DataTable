@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JiuRuTowerBuffDescUITask(string _1) : UITask(_1)
+public class JiuRuTowerBuffDescUITask(string p1) : UITask(p1)
 {
 	private JiuRuTowerBuffDescUIController m_mainCtrl;
 
@@ -45,7 +45,7 @@ public class JiuRuTowerBuffDescUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(int _1, GameObject _1)
+	public static void StartUITask(int p1, GameObject p2)
 	{
 		if (!JiuRuTowerUtil.IsJiuRuTowerOpen())
 		{
@@ -53,24 +53,24 @@ public class JiuRuTowerBuffDescUITask(string _1) : UITask(_1)
 			return;
 		}
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, TaskName);
-		uIIntentReturnable.SetParam("AffixIdList", new List<int> { _1 });
-		uIIntentReturnable.SetParam("PositionObj", _1);
+		uIIntentReturnable.SetParam("AffixIdList", new List<int> { p1 });
+		uIIntentReturnable.SetParam("PositionObj", p2);
 		if (!(UIManager.Instance.StartUITask(uIIntentReturnable) is JiuRuTowerBuffDescUITask))
 		{
 			Debug.LogError("JiuRuTowerBuffDescUITask.StartUITask start fail");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -109,22 +109,22 @@ public class JiuRuTowerBuffDescUITask(string _1) : UITask(_1)
 		m_mainCtrl.UpdatePanel(m_buffList, m_positionObj);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("JiuRuTowerBuffDescUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	protected void InitPipeLineCtx(UIIntent _1)
+	protected void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_buffList = uIIntentCustom.GetClassParam<List<int>>("AffixIdList");
 			m_positionObj = uIIntentCustom.GetClassParam<GameObject>("PositionObj");

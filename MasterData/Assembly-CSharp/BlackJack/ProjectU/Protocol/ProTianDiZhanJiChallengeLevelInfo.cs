@@ -105,15 +105,15 @@ public sealed class ProTianDiZhanJiChallengeLevelInfo : IMessage<ProTianDiZhanJi
 	}
 
 	[DebuggerNonUserCode]
-	public ProTianDiZhanJiChallengeLevelInfo(ProTianDiZhanJiChallengeLevelInfo _1)
+	public ProTianDiZhanJiChallengeLevelInfo(ProTianDiZhanJiChallengeLevelInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		Score_ = _1.Score_;
-		PickAffixIds_ = _1.PickAffixIds_.Clone();
-		BattleSceneLevel_ = _1.BattleSceneLevel_;
-		DetailScoreInfo_ = ((_1.DetailScoreInfo_ != null) ? _1.DetailScoreInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		Score_ = p1.Score_;
+		PickAffixIds_ = p1.PickAffixIds_.Clone();
+		BattleSceneLevel_ = p1.BattleSceneLevel_;
+		DetailScoreInfo_ = ((p1.DetailScoreInfo_ != null) ? p1.DetailScoreInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ProTianDiZhanJiChallengeLevelInfo : IMessage<ProTianDiZhanJi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTianDiZhanJiChallengeLevelInfo);
+		return Equals(p1 as ProTianDiZhanJiChallengeLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTianDiZhanJiChallengeLevelInfo _1)
+	public bool Equals(ProTianDiZhanJiChallengeLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (!PickAffixIds_.Equals(_1.PickAffixIds_))
+		if (!PickAffixIds_.Equals(p1.PickAffixIds_))
 		{
 			return false;
 		}
-		if (BattleSceneLevel != _1.BattleSceneLevel)
+		if (BattleSceneLevel != p1.BattleSceneLevel)
 		{
 			return false;
 		}
-		if (!object.Equals(DetailScoreInfo, _1.DetailScoreInfo))
+		if (!object.Equals(DetailScoreInfo, p1.DetailScoreInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ProTianDiZhanJiChallengeLevelInfo : IMessage<ProTianDiZhanJi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Score);
 		}
-		PickAffixIds_.WriteTo(_1, _repeated_PickAffixIds_codec);
+		PickAffixIds_.WriteTo(p1, _repeated_PickAffixIds_codec);
 		if (BattleSceneLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BattleSceneLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BattleSceneLevel);
 		}
 		if (DetailScoreInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(DetailScoreInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(DetailScoreInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,66 +255,66 @@ public sealed class ProTianDiZhanJiChallengeLevelInfo : IMessage<ProTianDiZhanJi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTianDiZhanJiChallengeLevelInfo _1)
+	public void MergeFrom(ProTianDiZhanJiChallengeLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Id != 0)
+		if (p1.Id != 0)
 		{
-			Id = _1.Id;
+			Id = p1.Id;
 		}
-		if (_1.Score != 0)
+		if (p1.Score != 0)
 		{
-			Score = _1.Score;
+			Score = p1.Score;
 		}
-		PickAffixIds_.Add(_1.PickAffixIds_);
-		if (_1.BattleSceneLevel != 0)
+		PickAffixIds_.Add(p1.PickAffixIds_);
+		if (p1.BattleSceneLevel != 0)
 		{
-			BattleSceneLevel = _1.BattleSceneLevel;
+			BattleSceneLevel = p1.BattleSceneLevel;
 		}
-		if (_1.DetailScoreInfo_ != null)
+		if (p1.DetailScoreInfo_ != null)
 		{
 			if (DetailScoreInfo_ == null)
 			{
 				DetailScoreInfo_ = new ProTianDiZhanJiChallengeLevelDetailScoreInfo();
 			}
-			DetailScoreInfo.MergeFrom(_1.DetailScoreInfo);
+			DetailScoreInfo.MergeFrom(p1.DetailScoreInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				PickAffixIds_.AddEntriesFrom(_1, _repeated_PickAffixIds_codec);
+				PickAffixIds_.AddEntriesFrom(p1, _repeated_PickAffixIds_codec);
 				break;
 			case 32u:
-				BattleSceneLevel = _1.ReadInt32();
+				BattleSceneLevel = p1.ReadInt32();
 				break;
 			case 42u:
 				if (DetailScoreInfo_ == null)
 				{
 					DetailScoreInfo_ = new ProTianDiZhanJiChallengeLevelDetailScoreInfo();
 				}
-				_1.ReadMessage(DetailScoreInfo_);
+				p1.ReadMessage(DetailScoreInfo_);
 				break;
 			}
 		}

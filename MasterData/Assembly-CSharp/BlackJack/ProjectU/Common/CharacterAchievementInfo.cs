@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterAchievementInfo
 {
 	[CompilerGenerated]
-	private int _0024oCA;
+	private int _0024gdA;
 
 	[CompilerGenerated]
-	private bool _0024OCA;
+	private bool _0024GdA;
 
 	[CompilerGenerated]
-	private bool _0024pCA;
+	private bool _0024hdA;
 
 	[CompilerGenerated]
-	private int _0024PCA;
+	private int _0024HdA;
 
 	[CompilerGenerated]
-	private int _0024qCA;
+	private int _0024idA;
 
 	public int AchievementId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024oCA;
+			return _0024gdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oCA = value;
+			_0024gdA = value;
 		}
 	}
 
@@ -38,12 +38,12 @@ public class CharacterAchievementInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OCA;
+			return _0024GdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OCA = value;
+			_0024GdA = value;
 		}
 	}
 
@@ -52,12 +52,12 @@ public class CharacterAchievementInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pCA;
+			return _0024hdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pCA = value;
+			_0024hdA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class CharacterAchievementInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PCA;
+			return _0024HdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PCA = value;
+			_0024HdA = value;
 		}
 	}
 
@@ -80,16 +80,16 @@ public class CharacterAchievementInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qCA;
+			return _0024idA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qCA = value;
+			_0024idA = value;
 		}
 	}
 
-	public CharacterAchievementInfo _0024sgb()
+	public CharacterAchievementInfo _0024yGb()
 	{
 		return new CharacterAchievementInfo
 		{

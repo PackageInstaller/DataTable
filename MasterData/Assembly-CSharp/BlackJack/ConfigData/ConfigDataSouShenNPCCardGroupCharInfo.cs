@@ -112,15 +112,15 @@ public sealed class ConfigDataSouShenNPCCardGroupCharInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenNPCCardGroupCharInfo(ConfigDataSouShenNPCCardGroupCharInfo _1)
+	public ConfigDataSouShenNPCCardGroupCharInfo(ConfigDataSouShenNPCCardGroupCharInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CardId_ = _1.CardId_;
-		SkillId1_ = _1.SkillId1_;
-		SkillId2_ = _1.SkillId2_;
-		SkillId3_ = _1.SkillId3_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CardId_ = p1.CardId_;
+		SkillId1_ = p1.SkillId1_;
+		SkillId2_ = p1.SkillId2_;
+		SkillId3_ = p1.SkillId3_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ConfigDataSouShenNPCCardGroupCharInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenNPCCardGroupCharInfo);
+		return Equals(p1 as ConfigDataSouShenNPCCardGroupCharInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenNPCCardGroupCharInfo _1)
+	public bool Equals(ConfigDataSouShenNPCCardGroupCharInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CardId != _1.CardId)
+		if (CardId != p1.CardId)
 		{
 			return false;
 		}
-		if (SkillId1 != _1.SkillId1)
+		if (SkillId1 != p1.SkillId1)
 		{
 			return false;
 		}
-		if (SkillId2 != _1.SkillId2)
+		if (SkillId2 != p1.SkillId2)
 		{
 			return false;
 		}
-		if (SkillId3 != _1.SkillId3)
+		if (SkillId3 != p1.SkillId3)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ConfigDataSouShenNPCCardGroupCharInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CardId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CardId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CardId);
 		}
 		if (SkillId1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SkillId1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SkillId1);
 		}
 		if (SkillId2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SkillId2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SkillId2);
 		}
 		if (SkillId3 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SkillId3);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SkillId3);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ConfigDataSouShenNPCCardGroupCharInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenNPCCardGroupCharInfo _1)
+	public void MergeFrom(ConfigDataSouShenNPCCardGroupCharInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.CardId != 0)
+			if (p1.CardId != 0)
 			{
-				CardId = _1.CardId;
+				CardId = p1.CardId;
 			}
-			if (_1.SkillId1 != 0)
+			if (p1.SkillId1 != 0)
 			{
-				SkillId1 = _1.SkillId1;
+				SkillId1 = p1.SkillId1;
 			}
-			if (_1.SkillId2 != 0)
+			if (p1.SkillId2 != 0)
 			{
-				SkillId2 = _1.SkillId2;
+				SkillId2 = p1.SkillId2;
 			}
-			if (_1.SkillId3 != 0)
+			if (p1.SkillId3 != 0)
 			{
-				SkillId3 = _1.SkillId3;
+				SkillId3 = p1.SkillId3;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CardId = _1.ReadInt32();
+				CardId = p1.ReadInt32();
 				break;
 			case 32u:
-				SkillId1 = _1.ReadInt32();
+				SkillId1 = p1.ReadInt32();
 				break;
 			case 40u:
-				SkillId2 = _1.ReadInt32();
+				SkillId2 = p1.ReadInt32();
 				break;
 			case 48u:
-				SkillId3 = _1.ReadInt32();
+				SkillId3 = p1.ReadInt32();
 				break;
 			}
 		}

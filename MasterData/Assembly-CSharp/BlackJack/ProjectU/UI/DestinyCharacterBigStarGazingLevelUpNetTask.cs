@@ -13,10 +13,10 @@ public class DestinyCharacterBigStarGazingLevelUpNetTask : NetWorkTaskBase
 
 	private int m_StepID;
 
-	public DestinyCharacterBigStarGazingLevelUpNetTask(int _1, int _1)
+	public DestinyCharacterBigStarGazingLevelUpNetTask(int p1, int p2)
 	{
-		m_ChrID = _1;
-		m_StepID = _1;
+		m_ChrID = p1;
+		m_StepID = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,13 +34,13 @@ public class DestinyCharacterBigStarGazingLevelUpNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnLevelUpAck(int _1)
+	private void OnLevelUpAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 		}
 	}
 

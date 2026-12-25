@@ -7,44 +7,47 @@ namespace BlackJack.ProjectU.Common;
 public class BotGameCSSSeasonInfo
 {
 	[CompilerGenerated]
-	private int _0024ebA;
+	private int _0024wbA;
 
 	[CompilerGenerated]
-	private BotGameSeasonStage _0024EbA;
+	private BotGameSeasonStage _0024WbA;
 
 	[CompilerGenerated]
-	private DateTime _0024fbA;
+	private DateTime _0024xbA;
 
 	[CompilerGenerated]
-	private DateTime _0024FbA;
+	private DateTime _0024XbA;
 
 	[CompilerGenerated]
-	private int _0024gbA;
+	private int _0024ybA;
 
 	[CompilerGenerated]
-	private int _0024GbA;
+	private int _0024YbA;
 
 	public Dictionary<int, BotGameCSSMissionInfo> GlobalMissionInfos = new Dictionary<int, BotGameCSSMissionInfo>();
 
 	public Dictionary<int, BotGameCSSBattleMissionInfo> BattleMissionInfos = new Dictionary<int, BotGameCSSBattleMissionInfo>();
 
 	[CompilerGenerated]
-	private bool _0024hbA;
+	private bool _0024zbA;
 
 	[CompilerGenerated]
-	private BotGameChampionPlayerInfo _0024HbA;
+	private BotGameChampionPlayerInfo _0024ZbA;
+
+	[CompilerGenerated]
+	private BotGamePopularityWinnerInfo _0024nCb;
 
 	public int EntryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ebA;
+			return _0024wbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ebA = value;
+			_0024wbA = value;
 		}
 	}
 
@@ -53,12 +56,12 @@ public class BotGameCSSSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EbA;
+			return _0024WbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EbA = value;
+			_0024WbA = value;
 		}
 	}
 
@@ -67,12 +70,12 @@ public class BotGameCSSSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fbA;
+			return _0024xbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fbA = value;
+			_0024xbA = value;
 		}
 	}
 
@@ -81,12 +84,12 @@ public class BotGameCSSSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024FbA;
+			return _0024XbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024FbA = value;
+			_0024XbA = value;
 		}
 	}
 
@@ -95,12 +98,12 @@ public class BotGameCSSSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024gbA;
+			return _0024ybA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gbA = value;
+			_0024ybA = value;
 		}
 	}
 
@@ -109,12 +112,12 @@ public class BotGameCSSSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024GbA;
+			return _0024YbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GbA = value;
+			_0024YbA = value;
 		}
 	}
 
@@ -123,12 +126,12 @@ public class BotGameCSSSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hbA;
+			return _0024zbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hbA = value;
+			_0024zbA = value;
 		}
 	}
 
@@ -137,42 +140,56 @@ public class BotGameCSSSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HbA;
+			return _0024ZbA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HbA = value;
+			_0024ZbA = value;
 		}
 	}
 
-	public BotGameCSSSeasonInfo(int _1)
+	public BotGamePopularityWinnerInfo PopularityWinner
 	{
-		EntryId = _1;
+		[CompilerGenerated]
+		get
+		{
+			return _0024nCb;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024nCb = value;
+		}
+	}
+
+	public BotGameCSSSeasonInfo(int p1)
+	{
+		EntryId = p1;
 		TotalBotPoints = 0;
 		SeasonReward = false;
 		CurStage = BotGameSeasonStage.WaitingStage;
 	}
 
-	public BotGameSeasonRedisInfo _0024wfb()
+	public BotGameSeasonRedisInfo _0024cgb()
 	{
 		BotGameSeasonRedisInfo botGameSeasonRedisInfo = new BotGameSeasonRedisInfo();
 		botGameSeasonRedisInfo.EntryId = EntryId;
 		botGameSeasonRedisInfo.TotalBotPoints = TotalBotPoints;
 		foreach (KeyValuePair<int, BotGameCSSMissionInfo> globalMissionInfo in GlobalMissionInfos)
 		{
-			BotGameMissionRedisInfo botGameMissionRedisInfo = globalMissionInfo.Value._0024vfb();
+			BotGameMissionRedisInfo botGameMissionRedisInfo = globalMissionInfo.Value._0024bgb();
 			botGameSeasonRedisInfo.GlobalMissionInfs.set_Item(botGameMissionRedisInfo.Id, botGameMissionRedisInfo);
 		}
 		foreach (KeyValuePair<int, BotGameCSSBattleMissionInfo> battleMissionInfo in BattleMissionInfos)
 		{
-			BotGameBattleMissionRedisInfo botGameBattleMissionRedisInfo = battleMissionInfo.Value._0024Vfb();
+			BotGameBattleMissionRedisInfo botGameBattleMissionRedisInfo = battleMissionInfo.Value._0024Bgb();
 			botGameSeasonRedisInfo.BattleMissionInfos.set_Item(botGameBattleMissionRedisInfo.Id, botGameBattleMissionRedisInfo);
 		}
 		return botGameSeasonRedisInfo;
 	}
 
-	public BotGameChampionRedisInfo _0024Wfb()
+	public BotGameChampionRedisInfo _0024Cgb()
 	{
 		return new BotGameChampionRedisInfo
 		{
@@ -183,7 +200,7 @@ public class BotGameCSSSeasonInfo
 			Level = ChampionPlayerInfo.Level,
 			HeadIcon = ChampionPlayerInfo.HeadIcon,
 			Score = ChampionPlayerInfo.Score,
-			BattleDisplayInfo = ((ChampionPlayerInfo.BattleDisplayInfo == null) ? null : ChampionPlayerInfo.BattleDisplayInfo._0024Rfb())
+			BattleDisplayInfo = ((ChampionPlayerInfo.BattleDisplayInfo == null) ? null : ChampionPlayerInfo.BattleDisplayInfo._0024XFb())
 		};
 	}
 }

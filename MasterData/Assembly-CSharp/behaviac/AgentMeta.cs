@@ -13,17 +13,17 @@ public class AgentMeta
 {
 	private class TypeCreator
 	{
-		public delegate ICustomizedProperty PropertyCreator(uint _1, string _1, string _1);
+		public delegate ICustomizedProperty PropertyCreator(uint p1, string p2, string p3);
 
-		public delegate ICustomizedProperty ArrayItemPropertyCreator(uint _1, string _1);
+		public delegate ICustomizedProperty ArrayItemPropertyCreator(uint p1, string p2);
 
-		public delegate IInstanceMember InstancePropertyCreator(string _1, IInstanceMember _1, uint _1);
+		public delegate IInstanceMember InstancePropertyCreator(string p1, IInstanceMember p2, uint p3);
 
-		public delegate IInstanceMember InstanceConstCreator(string _1, string _1);
+		public delegate IInstanceMember InstanceConstCreator(string p1, string p2);
 
-		public delegate ICustomizedProperty CustomizedPropertyCreator(uint _1, string _1, string _1);
+		public delegate ICustomizedProperty CustomizedPropertyCreator(uint p1, string p2, string p3);
 
-		public delegate ICustomizedProperty CustomizedArrayItemPropertyCreator(uint _1, string _1);
+		public delegate ICustomizedProperty CustomizedArrayItemPropertyCreator(uint p1, string p2);
 
 		private PropertyCreator _0024fe;
 
@@ -37,44 +37,44 @@ public class AgentMeta
 
 		private CustomizedArrayItemPropertyCreator _0024He;
 
-		public TypeCreator(PropertyCreator _1, ArrayItemPropertyCreator _1, InstancePropertyCreator _1, InstanceConstCreator _1, CustomizedPropertyCreator _1, CustomizedArrayItemPropertyCreator _1)
+		public TypeCreator(PropertyCreator p1, ArrayItemPropertyCreator p2, InstancePropertyCreator p3, InstanceConstCreator p4, CustomizedPropertyCreator p5, CustomizedArrayItemPropertyCreator p6)
 		{
-			_0024fe = _1;
-			_0024Fe = _1;
-			_0024ge = _1;
-			_0024Ge = _1;
-			_0024he = _1;
-			_0024He = _1;
+			_0024fe = p1;
+			_0024Fe = p2;
+			_0024ge = p3;
+			_0024Ge = p4;
+			_0024he = p5;
+			_0024He = p6;
 		}
 
-		public ICustomizedProperty _0024bc(uint _1, string _1, string _1)
+		public ICustomizedProperty _0024bc(uint p1, string p2, string p3)
 		{
-			return _0024fe(_1, _1, _1);
+			return _0024fe(p1, p2, p3);
 		}
 
-		public ICustomizedProperty _0024Bc(uint _1, string _1)
+		public ICustomizedProperty _0024Bc(uint p1, string p2)
 		{
-			return _0024Fe(_1, _1);
+			return _0024Fe(p1, p2);
 		}
 
-		public IInstanceMember _0024cc(string _1, IInstanceMember _1, uint _1)
+		public IInstanceMember _0024cc(string p1, IInstanceMember p2, uint p3)
 		{
-			return _0024ge(_1, _1, _1);
+			return _0024ge(p1, p2, p3);
 		}
 
-		public IInstanceMember _0024Cc(string _1, string _1)
+		public IInstanceMember _0024Cc(string p1, string p2)
 		{
-			return _0024Ge(_1, _1);
+			return _0024Ge(p1, p2);
 		}
 
-		public ICustomizedProperty _0024dc(uint _1, string _1, string _1)
+		public ICustomizedProperty _0024dc(uint p1, string p2, string p3)
 		{
-			return _0024he(_1, _1, _1);
+			return _0024he(p1, p2, p3);
 		}
 
-		public ICustomizedProperty _0024Dc(uint _1, string _1)
+		public ICustomizedProperty _0024Dc(uint p1, string p2)
 		{
-			return _0024He(_1, _1);
+			return _0024He(p1, p2);
 		}
 	}
 
@@ -124,9 +124,9 @@ public class AgentMeta
 		}
 	}
 
-	public AgentMeta(uint _1 = 0u)
+	public AgentMeta(uint p1 = 0u)
 	{
-		_0024ee = _1;
+		_0024ee = p1;
 	}
 
 	public static void _0024EB()
@@ -148,7 +148,7 @@ public class AgentMeta
 		if (type != null)
 		{
 			_0024Ee = (BehaviorLoader)Activator.CreateInstance(type);
-			_0024Ee._0024Gyc();
+			_0024Ee._0024Bzc();
 		}
 		_0024XB();
 	}
@@ -158,26 +158,26 @@ public class AgentMeta
 		_0024uB();
 		if (_0024Ee != null)
 		{
-			_0024Ee._0024hyc();
+			_0024Ee._0024czc();
 		}
 		_0024ce.Clear();
 		_0024Ce.Clear();
 	}
 
-	public static Type _0024FB(string _1)
+	public static Type _0024FB(string p1)
 	{
-		if (_0024de.ContainsKey(_1))
+		if (_0024de.ContainsKey(p1))
 		{
-			return _0024de.get_Item(_1);
+			return _0024de.get_Item(p1);
 		}
 		return null;
 	}
 
-	public static AgentMeta _0024gB(uint _1)
+	public static AgentMeta _0024gB(uint p1)
 	{
-		if (_0024ce.ContainsKey(_1))
+		if (_0024ce.ContainsKey(p1))
 		{
-			return _0024ce.get_Item(_1);
+			return _0024ce.get_Item(p1);
 		}
 		return null;
 	}
@@ -190,7 +190,7 @@ public class AgentMeta
 		{
 			uint current = enumerator.Current;
 			ICustomizedProperty customizedProperty = _0024ae.get_Item(current);
-			dictionary.set_Item(current, customizedProperty._0024Vyc());
+			dictionary.set_Item(current, customizedProperty._0024Qzc());
 		}
 		if (_0024be == null)
 		{
@@ -200,7 +200,7 @@ public class AgentMeta
 			{
 				uint current2 = enumerator2.Current;
 				ICustomizedProperty customizedProperty2 = _0024Ae.get_Item(current2);
-				_0024be.set_Item(current2, customizedProperty2._0024Vyc());
+				_0024be.set_Item(current2, customizedProperty2._0024Qzc());
 			}
 		}
 		Dictionary<uint, IInstantiatedVariable>.KeyCollection.Enumerator enumerator3 = _0024be.Keys.GetEnumerator();
@@ -213,48 +213,48 @@ public class AgentMeta
 		return dictionary;
 	}
 
-	public void _0024hB(uint _1, IProperty _1)
+	public void _0024hB(uint p1, IProperty p2)
 	{
-		_0024ZD.set_Item(_1, _1);
+		_0024ZD.set_Item(p1, p2);
 	}
 
-	public void _0024HB(uint _1, ICustomizedProperty _1)
+	public void _0024HB(uint p1, ICustomizedProperty p2)
 	{
-		_0024ae.set_Item(_1, _1);
+		_0024ae.set_Item(p1, p2);
 	}
 
-	public void _0024iB(uint _1, ICustomizedProperty _1)
+	public void _0024iB(uint p1, ICustomizedProperty p2)
 	{
-		_0024Ae.set_Item(_1, _1);
+		_0024Ae.set_Item(p1, p2);
 	}
 
-	public void _0024IB(uint _1, IMethod _1)
+	public void _0024IB(uint p1, IMethod p2)
 	{
-		_0024Be.set_Item(_1, _1);
+		_0024Be.set_Item(p1, p2);
 	}
 
-	public IProperty _0024jB(uint _1)
+	public IProperty _0024jB(uint p1)
 	{
-		if (_0024Ae.ContainsKey(_1))
+		if (_0024Ae.ContainsKey(p1))
 		{
-			return _0024Ae.get_Item(_1);
+			return _0024Ae.get_Item(p1);
 		}
-		if (_0024ae.ContainsKey(_1))
+		if (_0024ae.ContainsKey(p1))
 		{
-			return _0024ae.get_Item(_1);
+			return _0024ae.get_Item(p1);
 		}
-		if (_0024ZD.ContainsKey(_1))
+		if (_0024ZD.ContainsKey(p1))
 		{
-			return _0024ZD.get_Item(_1);
+			return _0024ZD.get_Item(p1);
 		}
 		return null;
 	}
 
-	public IProperty _0024JB(uint _1)
+	public IProperty _0024JB(uint p1)
 	{
-		if (_0024ZD.ContainsKey(_1))
+		if (_0024ZD.ContainsKey(p1))
 		{
-			return _0024ZD.get_Item(_1);
+			return _0024ZD.get_Item(p1);
 		}
 		return null;
 	}
@@ -264,90 +264,90 @@ public class AgentMeta
 		return _0024ZD;
 	}
 
-	public IMethod _0024KB(uint _1)
+	public IMethod _0024KB(uint p1)
 	{
-		if (_0024Be.ContainsKey(_1))
+		if (_0024Be.ContainsKey(p1))
 		{
-			return _0024Be.get_Item(_1);
+			return _0024Be.get_Item(p1);
 		}
 		return null;
 	}
 
-	public static string _0024lB(string _1)
+	public static string _0024lB(string p1)
 	{
-		_1 = _1.Replace("*", "");
-		return _1;
+		p1 = p1.Replace("*", "");
+		return p1;
 	}
 
-	public static ICustomizedProperty _0024LB(string _1, uint _1, string _1, string _1)
+	public static ICustomizedProperty _0024LB(string p1, uint p2, string p3, string p4)
 	{
-		_1 = _0024lB(_1);
-		if (_0024Ce.ContainsKey(_1))
+		p1 = _0024lB(p1);
+		if (_0024Ce.ContainsKey(p1))
 		{
-			return _0024Ce.get_Item(_1)._0024bc(_1, _1, _1);
+			return _0024Ce.get_Item(p1)._0024bc(p2, p3, p4);
 		}
 		return null;
 	}
 
-	public static ICustomizedProperty _0024mB(string _1, uint _1, string _1)
+	public static ICustomizedProperty _0024mB(string p1, uint p2, string p3)
 	{
-		_1 = _0024lB(_1);
-		if (_0024Ce.ContainsKey(_1))
+		p1 = _0024lB(p1);
+		if (_0024Ce.ContainsKey(p1))
 		{
-			return _0024Ce.get_Item(_1)._0024Bc(_1, _1);
+			return _0024Ce.get_Item(p1)._0024Bc(p2, p3);
 		}
 		return null;
 	}
 
-	public static IInstanceMember _0024MB(string _1, string _1, IInstanceMember _1, uint _1)
+	public static IInstanceMember _0024MB(string p1, string p2, IInstanceMember p3, uint p4)
 	{
-		_1 = _0024lB(_1);
-		if (_0024Ce.ContainsKey(_1))
+		p1 = _0024lB(p1);
+		if (_0024Ce.ContainsKey(p1))
 		{
-			return _0024Ce.get_Item(_1)._0024cc(_1, _1, _1);
+			return _0024Ce.get_Item(p1)._0024cc(p2, p3, p4);
 		}
 		return null;
 	}
 
-	public static IInstanceMember _0024nB(string _1, string _1)
+	public static IInstanceMember _0024nB(string p1, string p2)
 	{
-		_1 = _0024lB(_1);
-		if (_0024Ce.ContainsKey(_1))
+		p1 = _0024lB(p1);
+		if (_0024Ce.ContainsKey(p1))
 		{
-			return _0024Ce.get_Item(_1)._0024Cc(_1, _1);
+			return _0024Ce.get_Item(p1)._0024Cc(p1, p2);
 		}
 		return null;
 	}
 
-	public static ICustomizedProperty _0024NB(string _1, uint _1, string _1, string _1)
+	public static ICustomizedProperty _0024NB(string p1, uint p2, string p3, string p4)
 	{
-		_1 = _0024lB(_1);
-		if (_0024Ce.ContainsKey(_1))
+		p1 = _0024lB(p1);
+		if (_0024Ce.ContainsKey(p1))
 		{
-			return _0024Ce.get_Item(_1)._0024dc(_1, _1, _1);
+			return _0024Ce.get_Item(p1)._0024dc(p2, p3, p4);
 		}
 		return null;
 	}
 
-	public static ICustomizedProperty _0024oB(string _1, uint _1, string _1)
+	public static ICustomizedProperty _0024oB(string p1, uint p2, string p3)
 	{
-		_1 = _0024lB(_1);
-		if (_0024Ce.ContainsKey(_1))
+		p1 = _0024lB(p1);
+		if (_0024Ce.ContainsKey(p1))
 		{
-			return _0024Ce.get_Item(_1)._0024Dc(_1, _1);
+			return _0024Ce.get_Item(p1)._0024Dc(p2, p3);
 		}
 		return null;
 	}
 
-	public static object _0024OB(string _1, string _1)
+	public static object _0024OB(string p1, string p2)
 	{
-		bool _2 = false;
-		Type type = Utils._0024kC(_1, ref _2);
-		if (_2 || !Utils._0024pC(type))
+		bool p3 = false;
+		Type type = Utils._0024kC(p1, ref p3);
+		if (p3 || !Utils._0024pC(type))
 		{
-			if (!string.IsNullOrEmpty(_1))
+			if (!string.IsNullOrEmpty(p2))
 			{
-				return StringUtils._0024yC(type, _1, _2);
+				return StringUtils._0024yC(type, p2, p3);
 			}
 			if (type == typeof(string))
 			{
@@ -357,70 +357,70 @@ public class AgentMeta
 		return null;
 	}
 
-	public static string _0024pB(string _1, ref string _1, ref string _1)
+	public static string _0024pB(string p1, ref string p2, ref string p3)
 	{
-		int num = _1.IndexOf('.');
+		int num = p1.IndexOf('.');
 		if (num != -1)
 		{
-			_1 = _1.Substring(0, num).Replace("::", ".");
-			string text = _1.Substring(num + 1);
+			p2 = p1.Substring(0, num).Replace("::", ".");
+			string text = p1.Substring(num + 1);
 			int num2 = text.LastIndexOf(':');
-			_1 = text.Substring(0, num2 - 1).Replace("::", ".");
+			p3 = text.Substring(0, num2 - 1).Replace("::", ".");
 			return text.Substring(num2 + 1);
 		}
-		return _1;
+		return p1;
 	}
 
-	public static ICustomizedProperty _0024PB<T>(uint _1, string _1, string _1)
+	public static ICustomizedProperty _0024PB<T>(uint p1, string p2, string p3)
 	{
-		return new CCustomizedProperty<T>(_1, _1, _1);
+		return new CCustomizedProperty<T>(p1, p2, p3);
 	}
 
-	public static ICustomizedProperty _0024qB<T>(uint _1, string _1)
+	public static ICustomizedProperty _0024qB<T>(uint p1, string p2)
 	{
-		return new CCustomizedArrayItemProperty<T>(_1, _1);
+		return new CCustomizedArrayItemProperty<T>(p1, p2);
 	}
 
-	public static IInstanceMember _0024QB<T>(string _1, IInstanceMember _1, uint _1)
+	public static IInstanceMember _0024QB<T>(string p1, IInstanceMember p2, uint p3)
 	{
-		return new CInstanceCustomizedProperty<T>(_1, _1, _1);
+		return new CInstanceCustomizedProperty<T>(p1, p2, p3);
 	}
 
-	public static IInstanceMember _0024rB<T>(string _1, string _1)
+	public static IInstanceMember _0024rB<T>(string p1, string p2)
 	{
-		return new CInstanceConst<T>(_1, _1);
+		return new CInstanceConst<T>(p1, p2);
 	}
 
-	public static ICustomizedProperty _0024RB<T>(uint _1, string _1, string _1)
+	public static ICustomizedProperty _0024RB<T>(uint p1, string p2, string p3)
 	{
-		return new CCustomizedProperty<T>(_1, _1, _1);
+		return new CCustomizedProperty<T>(p1, p2, p3);
 	}
 
-	public static ICustomizedProperty _0024sB<T>(uint _1, string _1)
+	public static ICustomizedProperty _0024sB<T>(uint p1, string p2)
 	{
-		return new CCustomizedArrayItemProperty<T>(_1, _1);
+		return new CCustomizedArrayItemProperty<T>(p1, p2);
 	}
 
-	public static bool _0024SB<T>(string _1)
+	public static bool _0024SB<T>(string p1)
 	{
-		_1 = _1.Replace("::", ".");
-		TypeCreator value = new TypeCreator((uint num, string text, string text2) => new CCustomizedProperty<T>(num, text, text2), (uint num, string text) => new CCustomizedArrayItemProperty<T>(num, text), (string text, IInstanceMember instanceMember, uint num) => new CInstanceCustomizedProperty<T>(text, instanceMember, num), (string text, string text2) => new CInstanceConst<T>(text, text2), (uint num, string text, string text2) => new CCustomizedProperty<T>(num, text, text2), (uint num, string text) => new CCustomizedArrayItemProperty<T>(num, text));
-		_0024Ce.set_Item(_1, value);
-		string key = $"vector<{_1}>";
+		p1 = p1.Replace("::", ".");
+		TypeCreator value = new TypeCreator((uint p2, string p3, string p4) => new CCustomizedProperty<T>(p2, p3, p4), (uint p2, string p3) => new CCustomizedArrayItemProperty<T>(p2, p3), (string p2, IInstanceMember p3, uint p4) => new CInstanceCustomizedProperty<T>(p2, p3, p4), (string p2, string p3) => new CInstanceConst<T>(p2, p3), (uint p2, string p3, string p4) => new CCustomizedProperty<T>(p2, p3, p4), (uint p2, string p3) => new CCustomizedArrayItemProperty<T>(p2, p3));
+		_0024Ce.set_Item(p1, value);
+		string key = $"vector<{p1}>";
 		TypeCreator value2 = new TypeCreator(_0024PB<List<T>>, _0024qB<List<T>>, _0024QB<List<T>>, _0024rB<List<T>>, _0024RB<List<T>>, _0024sB<List<T>>);
 		_0024Ce.set_Item(key, value2);
-		_0024de.set_Item(_1, typeof(T));
+		_0024de.set_Item(p1, typeof(T));
 		_0024de.set_Item(key, typeof(List<T>));
 		return true;
 	}
 
-	public static void _0024tB<T>(string _1)
+	public static void _0024tB<T>(string p1)
 	{
-		_1 = _1.Replace("::", ".");
-		string key = $"vector<{_1}>";
-		_0024de.Remove(_1);
+		p1 = p1.Replace("::", ".");
+		string key = $"vector<{p1}>";
+		_0024de.Remove(p1);
 		_0024de.Remove(key);
-		_0024Ce.Remove(_1);
+		_0024Ce.Remove(p1);
 		_0024Ce.Remove(key);
 	}
 
@@ -508,20 +508,20 @@ public class AgentMeta
 		_0024tB<EBTStatus>("behaviac.EBTStatus");
 	}
 
-	public static IInstanceMember _0024UB<T>(string _1)
+	public static IInstanceMember _0024UB<T>(string p1)
 	{
 		try
 		{
-			if (string.IsNullOrEmpty(_1))
+			if (string.IsNullOrEmpty(p1))
 			{
 				return null;
 			}
-			List<string> list = StringUtils._0024Ad(ref _1);
+			List<string> list = StringUtils._0024Ad(ref p1);
 			if (list.Count == 1)
 			{
 				return _0024nB(Utils._0024lC(typeof(T)), list.get_Item(0));
 			}
-			return _0024vB(_1);
+			return _0024vB(p1);
 		}
 		catch (Exception)
 		{
@@ -529,75 +529,75 @@ public class AgentMeta
 		return null;
 	}
 
-	public static IInstanceMember _0024vB(string _1, List<string> _1 = null)
+	public static IInstanceMember _0024vB(string p1, List<string> p2 = null)
 	{
 		try
 		{
-			if (string.IsNullOrEmpty(_1))
+			if (string.IsNullOrEmpty(p1))
 			{
 				return null;
 			}
-			if (_1 == null)
+			if (p2 == null)
 			{
-				_1 = StringUtils._0024Ad(ref _1);
+				p2 = StringUtils._0024Ad(ref p1);
 			}
-			string _2 = "";
-			if (_1.get_Item(0) == "const")
+			string p3 = "";
+			if (p2.get_Item(0) == "const")
 			{
-				string text = _1.Substring(6);
-				int num = StringUtils._0024ZC(text, ' ', ref _2);
-				_2 = _2.Replace("::", ".");
-				string text2 = text.Substring(num + 1);
-				return _0024nB(_2, text2);
+				string text = p1.Substring(6);
+				int num = StringUtils._0024ZC(text, ' ', ref p3);
+				p3 = p3.Replace("::", ".");
+				string p4 = text.Substring(num + 1);
+				return _0024nB(p3, p4);
 			}
+			string text2 = "";
 			string text3 = "";
-			string text4 = "";
-			if (_1.get_Item(0) == "static")
+			if (p2.get_Item(0) == "static")
 			{
-				_2 = _1.get_Item(1);
-				text3 = _1.get_Item(2);
-				if (_1.Count == 4)
+				p3 = p2.get_Item(1);
+				text2 = p2.get_Item(2);
+				if (p2.Count == 4)
 				{
-					text4 = _1.get_Item(3);
+					text3 = p2.get_Item(3);
 				}
 			}
 			else
 			{
-				_2 = _1.get_Item(0);
-				text3 = _1.get_Item(1);
-				if (_1.Count == 3)
+				p3 = p2.get_Item(0);
+				text2 = p2.get_Item(1);
+				if (p2.Count == 3)
 				{
-					text4 = _1.get_Item(2);
+					text3 = p2.get_Item(2);
 				}
 			}
-			string text5 = "";
+			string text4 = "";
 			IInstanceMember instanceMember = null;
-			if (!string.IsNullOrEmpty(text4))
+			if (!string.IsNullOrEmpty(text3))
 			{
-				text5 = "[]";
-				instanceMember = _0024UB<int>(text4);
+				text4 = "[]";
+				instanceMember = _0024UB<int>(text3);
 			}
-			_2 = _2.Replace("::", ".");
-			text3 = text3.Replace("::", ".");
-			string[] array = text3.Split('.');
-			string text6 = array[0];
-			string text7 = array[array.Length - 1];
-			string text8 = array[1];
+			p3 = p3.Replace("::", ".");
+			text2 = text2.Replace("::", ".");
+			string[] array = text2.Split('.');
+			string text5 = array[0];
+			string text6 = array[array.Length - 1];
+			string text7 = array[1];
 			for (int i = 2; i < array.Length - 1; i++)
 			{
-				text8 = text8 + "." + array[i];
+				text7 = text7 + "." + array[i];
 			}
-			AgentMeta agentMeta = _0024gB(Utils._0024fC(text8));
-			uint num2 = Utils._0024fC(text7 + text5);
+			AgentMeta agentMeta = _0024gB(Utils._0024fC(text7));
+			uint num2 = Utils._0024fC(text6 + text4);
 			if (agentMeta != null)
 			{
 				IProperty property = agentMeta._0024jB(num2);
 				if (property != null)
 				{
-					return property._0024Syc(text6, instanceMember);
+					return property._0024Nzc(text5, instanceMember);
 				}
 			}
-			return _0024MB(_2, text6, instanceMember, num2);
+			return _0024MB(p3, text5, instanceMember, num2);
 		}
 		catch (Exception)
 		{
@@ -605,67 +605,67 @@ public class AgentMeta
 		return null;
 	}
 
-	public static IMethod _0024VB(string _1, ref string _1)
+	public static IMethod _0024VB(string p1, ref string p2)
 	{
-		if (string.IsNullOrEmpty(_1) || (_1.get_Chars(0) == '"' && _1.get_Chars(1) == '"'))
+		if (string.IsNullOrEmpty(p1) || (p1.get_Chars(0) == '"' && p1.get_Chars(1) == '"'))
 		{
 			return null;
 		}
-		string _2 = null;
-		string _3 = null;
-		int startIndex = _0024WB(_1, ref _2, ref _3, ref _1);
-		uint num = Utils._0024fC(_3);
-		uint num2 = Utils._0024fC(_1);
-		AgentMeta agentMeta = _0024gB(num);
+		string p3 = null;
+		string p4 = null;
+		int startIndex = _0024WB(p1, ref p3, ref p4, ref p2);
+		uint p5 = Utils._0024fC(p4);
+		uint p6 = Utils._0024fC(p2);
+		AgentMeta agentMeta = _0024gB(p5);
 		if (agentMeta != null)
 		{
-			IMethod method = agentMeta._0024KB(num2);
+			IMethod method = agentMeta._0024KB(p6);
 			if (method != null)
 			{
-				method = method._0024Hyc();
-				string text = _1.Substring(startIndex);
+				method = method._0024Czc();
+				string text = p1.Substring(startIndex);
 				List<string> list = new List<string>();
 				int length = text.Length;
 				list = _0024xB(text.Substring(1, length - 2));
-				method._0024iyc(_2, list.ToArray());
+				method._0024dzc(p3, list.ToArray());
 			}
 			return method;
 		}
 		return null;
 	}
 
-	public static IMethod _0024wB(string _1)
+	public static IMethod _0024wB(string p1)
 	{
-		string _2 = "";
-		return _0024VB(_1, ref _2);
+		string p2 = "";
+		return _0024VB(p1, ref p2);
 	}
 
-	private static int _0024WB(string _1, ref string _1, ref string _1, ref string _1)
+	private static int _0024WB(string p1, ref string p2, ref string p3, ref string p4)
 	{
-		int num = _1.IndexOf('.');
-		_1 = _1.Substring(0, num);
+		int num = p1.IndexOf('.');
+		p2 = p1.Substring(0, num);
 		int num2 = num + 1;
-		int num3 = _1.IndexOf('(', num2);
-		int num4 = _1.LastIndexOf(':', num3);
+		int num3 = p1.IndexOf('(', num2);
+		int num4 = p1.LastIndexOf(':', num3);
 		num4++;
 		int length = num3 - num4;
-		_1 = _1.Substring(num4, length);
+		p4 = p1.Substring(num4, length);
 		int length2 = num4 - 2 - num2;
-		_1 = _1.Substring(num2, length2).Replace("::", ".");
+		p3 = p1.Substring(num2, length2).Replace("::", ".");
 		return num3;
 	}
 
-	private static List<string> _0024xB(string _1)
+	private static List<string> _0024xB(string p1)
 	{
-		_1 = StringUtils._0024ad(_1);
-		int length = _1.Length;
+		p1 = StringUtils._0024ad(p1);
+		int length = p1.Length;
 		int num = 0;
 		int i = 0;
 		int num2 = 0;
 		List<string> list = new List<string>();
 		for (; i < length; i++)
 		{
-			if (_1.get_Chars(i) == '"')
+			if (p1.get_Chars(i) == '"')
 			{
 				num2++;
 				if ((num2 & 1) == 0)
@@ -673,10 +673,10 @@ public class AgentMeta
 					num2 -= 2;
 				}
 			}
-			else if (num2 == 0 && _1.get_Chars(i) == ',')
+			else if (num2 == 0 && p1.get_Chars(i) == ',')
 			{
 				int length2 = i - num;
-				string item = _1.Substring(num, length2);
+				string item = p1.Substring(num, length2);
 				list.Add(item);
 				num = i + 1;
 			}
@@ -684,7 +684,7 @@ public class AgentMeta
 		int num3 = i - num;
 		if (num3 > 0)
 		{
-			string item2 = _1.Substring(num, num3);
+			string item2 = p1.Substring(num, num3);
 			list.Add(item2);
 		}
 		return list;
@@ -696,7 +696,7 @@ public class AgentMeta
 		List<byte[]> list = null;
 		try
 		{
-			string text2 = ((Workspace.Instance.FileFormat == Workspace.EFileFormat.EFF_bson) ? ".bson" : ".xml");
+			string p = ((Workspace.Instance.FileFormat == Workspace.EFileFormat.EFF_bson) ? ".bson" : ".xml");
 			text = Path.Combine(Workspace.Instance.FilePath, "meta");
 			text = text.Replace('\\', '/');
 			if (!string.IsNullOrEmpty(Workspace.Instance.MetaFile))
@@ -704,18 +704,18 @@ public class AgentMeta
 				string path = Path.Combine(text, Workspace.Instance.MetaFile);
 				path = Path.ChangeExtension(path, ".meta");
 				path = path.Replace('\\', '/');
-				byte[] array = FileManager.Instance._0024Jyc(path, text2);
+				byte[] p2 = FileManager.Instance._0024Ezc(path, p);
 				if (Workspace.Instance.FileFormat == Workspace.EFileFormat.EFF_bson)
 				{
-					_0024ZB(array);
+					_0024ZB(p2);
 				}
 				else
 				{
-					_0024zB(array);
+					_0024zB(p2);
 				}
 				return;
 			}
-			list = FileManager.Instance._0024Kyc(text, text2);
+			list = FileManager.Instance._0024Fzc(text, p);
 			foreach (byte[] item in list)
 			{
 				if (Workspace.Instance.FileFormat == Workspace.EFileFormat.EFF_bson)
@@ -735,50 +735,50 @@ public class AgentMeta
 		}
 	}
 
-	private static void _0024yB(AgentMeta _1, string _1, string _1, string _1, bool _1)
+	private static void _0024yB(AgentMeta p1, string p2, string p3, string p4, bool p5)
 	{
-		_1 = _1.Replace("::", ".");
-		uint num = Utils._0024fC(_1);
-		IProperty property = _1._0024jB(num);
-		ICustomizedProperty customizedProperty = _0024NB(_1, num, _1, _1);
+		p3 = p3.Replace("::", ".");
+		uint num = Utils._0024fC(p2);
+		IProperty property = p1._0024jB(num);
+		ICustomizedProperty customizedProperty = _0024NB(p3, num, p2, p4);
 		if (property != null && customizedProperty != null)
 		{
-			object obj = customizedProperty._0024Ryc(null);
-			object obj2 = property._0024Ryc(null);
+			object obj = customizedProperty._0024Mzc(null);
+			object obj2 = property._0024Mzc(null);
 			if (obj != null && obj2 != null && obj.GetType() == obj2.GetType())
 			{
 				return;
 			}
-			Debug._0024tC($"The type of '{_1}' has been modified to {_1}, which would bring the unpredictable consequences.");
+			Debug._0024tC($"The type of '{p2}' has been modified to {p3}, which would bring the unpredictable consequences.");
 		}
-		if (_1)
+		if (p5)
 		{
-			_1._0024iB(num, customizedProperty);
+			p1._0024iB(num, customizedProperty);
 		}
 		else
 		{
-			_1._0024HB(num, customizedProperty);
+			p1._0024HB(num, customizedProperty);
 		}
-		if (Utils._0024MC(_0024FB(_1)))
+		if (Utils._0024MC(_0024FB(p3)))
 		{
 			int length = "vector<".Length;
-			_1 = _1.Substring(length, _1.Length - length - 1);
-			ICustomizedProperty customizedProperty2 = _0024oB(_1, num, _1);
-			num = Utils._0024fC(_1 + "[]");
-			if (_1)
+			p3 = p3.Substring(length, p3.Length - length - 1);
+			ICustomizedProperty p6 = _0024oB(p3, num, p2);
+			num = Utils._0024fC(p2 + "[]");
+			if (p5)
 			{
-				_1._0024iB(num, customizedProperty2);
+				p1._0024iB(num, p6);
 			}
 			else
 			{
-				_1._0024HB(num, customizedProperty2);
+				p1._0024HB(num, p6);
 			}
 		}
 	}
 
-	private static bool _0024YB(string _1)
+	private static bool _0024YB(string p1)
 	{
-		if (_1 != TotalSignature.ToString())
+		if (p1 != TotalSignature.ToString())
 		{
 			Debug._0024tC("[meta] The types/AgentProperties.cs should be exported from the behaviac designer, and then integrated into your project!\n");
 			return false;
@@ -786,13 +786,13 @@ public class AgentMeta
 		return true;
 	}
 
-	private static bool _0024zB(byte[] _1)
+	private static bool _0024zB(byte[] p1)
 	{
 		try
 		{
-			string text = Encoding.UTF8.GetString(_1);
+			string p2 = Encoding.UTF8.GetString(p1);
 			SecurityParser securityParser = new SecurityParser();
-			securityParser.LoadXml(text);
+			securityParser.LoadXml(p2);
 			SecurityElement securityElement = securityParser.ToXml();
 			if (securityElement.Children == null || (securityElement.Tag != "agents" && securityElement.Children.Count != 1))
 			{
@@ -827,15 +827,15 @@ public class AgentMeta
 					{
 						if (child3.Tag == "property")
 						{
-							string text2 = child3.Attribute("member");
-							if (string.IsNullOrEmpty(text2) || !(text2 == "true"))
+							string text = child3.Attribute("member");
+							if (string.IsNullOrEmpty(text) || !(text == "true"))
 							{
-								string text3 = child3.Attribute("name");
-								string text4 = child3.Attribute("type").Replace("::", ".");
-								string text5 = child3.Attribute("defaultvalue");
-								string text6 = child3.Attribute("static");
-								bool flag = !string.IsNullOrEmpty(text6) && text6 == "true";
-								_0024yB(agentMeta, text3, text4, text5, flag);
+								string p3 = child3.Attribute("name");
+								string p4 = child3.Attribute("type").Replace("::", ".");
+								string p5 = child3.Attribute("defaultvalue");
+								string text2 = child3.Attribute("static");
+								bool p6 = !string.IsNullOrEmpty(text2) && text2 == "true";
+								_0024yB(agentMeta, p3, p4, p5, p6);
 							}
 						}
 					}
@@ -849,18 +849,18 @@ public class AgentMeta
 		return false;
 	}
 
-	private static bool _0024ZB(byte[] _1)
+	private static bool _0024ZB(byte[] p1)
 	{
 		try
 		{
 			BsonDeserizer bsonDeserizer = new BsonDeserizer();
-			if (bsonDeserizer._0024Jd(_1))
+			if (bsonDeserizer._0024Jd(p1))
 			{
 				BsonDeserizer.BsonTypes bsonTypes = bsonDeserizer._0024Ld();
 				if (bsonTypes == BsonDeserizer.BsonTypes.BT_AgentsElement)
 				{
 					bsonDeserizer._0024Kd();
-					int num = int.Parse(bsonDeserizer._0024od());
+					int p2 = int.Parse(bsonDeserizer._0024od());
 					_0024YB(bsonDeserizer._0024od());
 					bsonTypes = bsonDeserizer._0024Ld();
 					while (true)
@@ -868,10 +868,10 @@ public class AgentMeta
 						switch (bsonTypes)
 						{
 						case BsonDeserizer.BsonTypes.BT_AgentElement:
-							_0024ac(num, bsonDeserizer);
+							_0024ac(p2, bsonDeserizer);
 							break;
 						case BsonDeserizer.BsonTypes.BT_None:
-							bsonDeserizer._0024ld(_1: false);
+							bsonDeserizer._0024ld(p1: false);
 							return true;
 						}
 						bsonTypes = bsonDeserizer._0024Ld();
@@ -885,13 +885,13 @@ public class AgentMeta
 		return false;
 	}
 
-	private static bool _0024ac(int _1, BsonDeserizer _1)
+	private static bool _0024ac(int p1, BsonDeserizer p2)
 	{
 		try
 		{
-			_1._0024Kd();
-			string text = _1._0024od().Replace("::", ".");
-			_1._0024od();
+			p2._0024Kd();
+			string text = p2._0024od().Replace("::", ".");
+			p2._0024od();
 			uint num = Utils._0024fC(text);
 			AgentMeta agentMeta = _0024gB(num);
 			if (agentMeta == null)
@@ -900,44 +900,44 @@ public class AgentMeta
 				_0024ce.set_Item(num, agentMeta);
 			}
 			bool flag = false;
-			if (_1._0024od() != agentMeta.Signature.ToString())
+			if (p2._0024od() != agentMeta.Signature.ToString())
 			{
 				flag = true;
 			}
-			BsonDeserizer.BsonTypes bsonTypes = _1._0024Ld();
+			BsonDeserizer.BsonTypes bsonTypes = p2._0024Ld();
 			while (true)
 			{
 				switch (bsonTypes)
 				{
 				case BsonDeserizer.BsonTypes.BT_PropertiesElement:
-					_1._0024Kd();
-					bsonTypes = _1._0024Ld();
+					p2._0024Kd();
+					bsonTypes = p2._0024Ld();
 					while (true)
 					{
 						switch (bsonTypes)
 						{
 						case BsonDeserizer.BsonTypes.BT_PropertyElement:
 						{
-							_1._0024Kd();
-							string text2 = _1._0024od();
-							string text3 = _1._0024od();
-							string text4 = _1._0024od();
-							bool num2 = !string.IsNullOrEmpty(text4) && text4 == "true";
-							string text5 = _1._0024od();
-							bool flag2 = !string.IsNullOrEmpty(text5) && text5 == "true";
+							p2._0024Kd();
+							string p3 = p2._0024od();
+							string p4 = p2._0024od();
+							string text2 = p2._0024od();
+							bool num2 = !string.IsNullOrEmpty(text2) && text2 == "true";
+							string text3 = p2._0024od();
+							bool p5 = !string.IsNullOrEmpty(text3) && text3 == "true";
 							if (!num2)
 							{
-								string text6 = _1._0024od();
+								string p6 = p2._0024od();
 								if (flag)
 								{
-									_0024yB(agentMeta, text2, text3, text6, flag2);
+									_0024yB(agentMeta, p3, p4, p6, p5);
 								}
 							}
 							else
 							{
-								_1._0024od();
+								p2._0024od();
 							}
-							_1._0024ld(_1: true);
+							p2._0024ld(p1: true);
 							goto IL_011f;
 						}
 						default:
@@ -947,18 +947,18 @@ public class AgentMeta
 						}
 						break;
 						IL_011f:
-						bsonTypes = _1._0024Ld();
+						bsonTypes = p2._0024Ld();
 					}
-					_1._0024ld(_1: false);
+					p2._0024ld(p1: false);
 					break;
 				case BsonDeserizer.BsonTypes.BT_MethodsElement:
-					_0024Ac(_1, text, bsonTypes);
+					_0024Ac(p2, text, bsonTypes);
 					break;
 				case BsonDeserizer.BsonTypes.BT_None:
-					_1._0024ld(_1: false);
+					p2._0024ld(p1: false);
 					return true;
 				}
-				bsonTypes = _1._0024Ld();
+				bsonTypes = p2._0024Ld();
 			}
 		}
 		catch (Exception)
@@ -967,23 +967,23 @@ public class AgentMeta
 		return false;
 	}
 
-	private static void _0024Ac(BsonDeserizer _1, string _1, BsonDeserizer.BsonTypes _1)
+	private static void _0024Ac(BsonDeserizer p1, string p2, BsonDeserizer.BsonTypes p3)
 	{
-		_1._0024Kd();
-		for (_1 = _1._0024Ld(); _1 == BsonDeserizer.BsonTypes.BT_MethodElement; _1 = _1._0024Ld())
+		p1._0024Kd();
+		for (p3 = p1._0024Ld(); p3 == BsonDeserizer.BsonTypes.BT_MethodElement; p3 = p1._0024Ld())
 		{
-			_1._0024Kd();
-			_1._0024od();
-			_1._0024od();
-			for (_1 = _1._0024Ld(); _1 == BsonDeserizer.BsonTypes.BT_ParameterElement; _1 = _1._0024Ld())
+			p1._0024Kd();
+			p1._0024od();
+			p1._0024od();
+			for (p3 = p1._0024Ld(); p3 == BsonDeserizer.BsonTypes.BT_ParameterElement; p3 = p1._0024Ld())
 			{
-				_1._0024Kd();
-				_1._0024od();
-				_1._0024od();
-				_1._0024ld(_1: true);
+				p1._0024Kd();
+				p1._0024od();
+				p1._0024od();
+				p1._0024ld(p1: true);
 			}
-			_1._0024ld(_1: false);
+			p1._0024ld(p1: false);
 		}
-		_1._0024ld(_1: false);
+		p1._0024ld(p1: false);
 	}
 }

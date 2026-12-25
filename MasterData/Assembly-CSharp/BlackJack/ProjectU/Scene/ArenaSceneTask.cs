@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.Scene;
 
-public class ArenaSceneTask(string _1) : MapSceneBase(_1)
+public class ArenaSceneTask(string p1) : MapSceneBase(p1)
 {
 	private SceneType m_sceneType;
 
@@ -25,26 +25,26 @@ public class ArenaSceneTask(string _1) : MapSceneBase(_1)
 
 	public static ArenaSceneTask Instance { get; private set; }
 
-	public static void StartArenaSceneTask(int _1, SceneType _1, Action _1 = null)
+	public static void StartArenaSceneTask(int p1, SceneType p2, Action p3 = null)
 	{
 		string name = typeof(ArenaSceneTask).Name;
 		Instance = new ArenaSceneTask(name)
 		{
 			m_pipeCtxDefault = 
 			{
-				m_updateViewAction = _1
+				m_updateViewAction = p3
 			}
 		};
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(name);
-		uIIntentCustom.SetParam(BattleSceneIdString, _1);
-		uIIntentCustom.SetParam(BattleTypeString, _1);
+		uIIntentCustom.SetParam(BattleSceneIdString, p1);
+		uIIntentCustom.SetParam(BattleTypeString, p2);
 		Instance.Start(uIIntentCustom);
 	}
 
-	protected override void AnalyzeIntent(object _1)
+	protected override void AnalyzeIntent(object p1)
 	{
-		UIIntentCustom uIIntentCustom = (UIIntentCustom)_1;
-		if (_1 != null)
+		UIIntentCustom uIIntentCustom = (UIIntentCustom)p1;
+		if (p1 != null)
 		{
 			m_sceneType = uIIntentCustom.GetStructParam<SceneType>(BattleTypeString);
 			int structParam = uIIntentCustom.GetStructParam<int>(BattleSceneIdString);
@@ -57,18 +57,18 @@ public class ArenaSceneTask(string _1) : MapSceneBase(_1)
 		}
 	}
 
-	protected override void StartLoadStaticRes(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void StartLoadStaticRes(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		m_layerDescs = new LayerDesc[1];
 		m_layerDescs[0].m_layerResPath = string.Format("Assets/GameProject/RuntimeAssets/Scenes/{0}{1}{2}.unity", BattleSceneInfo.BattleMapResPath, BattleSceneInfo.BattleMapId, "");
 		m_layerDescs[0].m_layerName = $"BattleMap_{BattleSceneInfo.BattleMapId}";
-		base.StartLoadStaticRes(_1);
+		base.StartLoadStaticRes(p1);
 	}
 
-	protected override void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		CollectSceneObject(MapType.E_MAIN);
-		base.OnLoadStaticResCompleted(_1);
+		base.OnLoadStaticResCompleted(p1);
 	}
 
 	protected override void PreloadSceneResource()
@@ -144,7 +144,7 @@ public class ArenaSceneTask(string _1) : MapSceneBase(_1)
 			{
 				OnLoadAllResCompleted(m_pipeCtxDefault);
 			}
-		}, _1: true);
+		}, p2: true);
 	}
 
 	protected override void InitializeVirtualCameraComponent()
@@ -154,10 +154,10 @@ public class ArenaSceneTask(string _1) : MapSceneBase(_1)
 		{
 		case SceneType.Arena:
 		{
-			int curDefensiveBattleMapId = m_playerContext.GamePlayer._0024jGD().CurDefensiveBattleMapId;
+			int curDefensiveBattleMapId = m_playerContext.GamePlayer._0024lHD().CurDefensiveBattleMapId;
 			ConfigDataArenaBattleInfo configDataArenaBattleInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattleInfo(curDefensiveBattleMapId);
-			Grid2D grid2D = new Grid2D(configDataArenaBattleInfo.DefendCameraX, configDataArenaBattleInfo.DefendCameraY);
-			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(grid2D, true);
+			Grid2D p = new Grid2D(configDataArenaBattleInfo.DefendCameraX, configDataArenaBattleInfo.DefendCameraY);
+			MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(p, p2: true);
 			break;
 		}
 		case SceneType.Guild:
@@ -165,8 +165,8 @@ public class ArenaSceneTask(string _1) : MapSceneBase(_1)
 			ConfigDataGuildDefendBattleInfo configDataGuildDefendBattleInfo = ConfigDataLoader.Instance.GetConfigDataGuildDefendBattleInfo(BattleSceneInfo.ID);
 			if (configDataGuildDefendBattleInfo != null)
 			{
-				Grid2D grid2D2 = new Grid2D(configDataGuildDefendBattleInfo.DefendCameraX, configDataGuildDefendBattleInfo.DefendCameraY);
-				MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(grid2D2, true);
+				Grid2D p2 = new Grid2D(configDataGuildDefendBattleInfo.DefendCameraX, configDataGuildDefendBattleInfo.DefendCameraY);
+				MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(p2, p2: true);
 			}
 			break;
 		}
@@ -175,7 +175,7 @@ public class ArenaSceneTask(string _1) : MapSceneBase(_1)
 			ConfigDataSelfBuildSectBattleInfo configDataSelfBuildSectBattleInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectBattleInfo(BattleSceneInfo.ID);
 			if (configDataSelfBuildSectBattleInfo != null)
 			{
-				MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(new Grid2D(configDataSelfBuildSectBattleInfo.DefendCameraX, configDataSelfBuildSectBattleInfo.DefendCameraY), true);
+				MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(new Grid2D(configDataSelfBuildSectBattleInfo.DefendCameraX, configDataSelfBuildSectBattleInfo.DefendCameraY), p2: true);
 				MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraZoomValue((float)configDataSelfBuildSectBattleInfo.DefendCameraZoomValue / 100f + 1f);
 			}
 			break;
@@ -187,9 +187,9 @@ public class ArenaSceneTask(string _1) : MapSceneBase(_1)
 		}
 	}
 
-	protected override void UpdateView(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void UpdateView(MapSceneUpdatePipeLineCtxBase p1)
 	{
-		base.UpdateView(_1);
+		base.UpdateView(p1);
 		InitFacilityObject();
 	}
 

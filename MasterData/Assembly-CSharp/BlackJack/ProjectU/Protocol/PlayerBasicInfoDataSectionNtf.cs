@@ -112,15 +112,15 @@ public sealed class PlayerBasicInfoDataSectionNtf : IMessage<PlayerBasicInfoData
 	}
 
 	[DebuggerNonUserCode]
-	public PlayerBasicInfoDataSectionNtf(PlayerBasicInfoDataSectionNtf _1)
+	public PlayerBasicInfoDataSectionNtf(PlayerBasicInfoDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		PlayerBasicInfo_ = ((_1.PlayerBasicInfo_ != null) ? _1.PlayerBasicInfo_.Clone() : null);
-		FuncProgressPoint_ = _1.FuncProgressPoint_;
-		SkinShowProgressPoint_ = _1.SkinShowProgressPoint_;
-		RedPointInfo_ = ((_1.RedPointInfo_ != null) ? _1.RedPointInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		PlayerBasicInfo_ = ((p1.PlayerBasicInfo_ != null) ? p1.PlayerBasicInfo_.Clone() : null);
+		FuncProgressPoint_ = p1.FuncProgressPoint_;
+		SkinShowProgressPoint_ = p1.SkinShowProgressPoint_;
+		RedPointInfo_ = ((p1.RedPointInfo_ != null) ? p1.RedPointInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class PlayerBasicInfoDataSectionNtf : IMessage<PlayerBasicInfoData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PlayerBasicInfoDataSectionNtf);
+		return Equals(p1 as PlayerBasicInfoDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PlayerBasicInfoDataSectionNtf _1)
+	public bool Equals(PlayerBasicInfoDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!object.Equals(PlayerBasicInfo, _1.PlayerBasicInfo))
+		if (!object.Equals(PlayerBasicInfo, p1.PlayerBasicInfo))
 		{
 			return false;
 		}
-		if (FuncProgressPoint != _1.FuncProgressPoint)
+		if (FuncProgressPoint != p1.FuncProgressPoint)
 		{
 			return false;
 		}
-		if (SkinShowProgressPoint != _1.SkinShowProgressPoint)
+		if (SkinShowProgressPoint != p1.SkinShowProgressPoint)
 		{
 			return false;
 		}
-		if (!object.Equals(RedPointInfo, _1.RedPointInfo))
+		if (!object.Equals(RedPointInfo, p1.RedPointInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class PlayerBasicInfoDataSectionNtf : IMessage<PlayerBasicInfoData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (PlayerBasicInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(PlayerBasicInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(PlayerBasicInfo);
 		}
 		if (FuncProgressPoint != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(FuncProgressPoint);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(FuncProgressPoint);
 		}
 		if (SkinShowProgressPoint != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(SkinShowProgressPoint);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(SkinShowProgressPoint);
 		}
 		if (RedPointInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(RedPointInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(RedPointInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,76 +272,76 @@ public sealed class PlayerBasicInfoDataSectionNtf : IMessage<PlayerBasicInfoData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PlayerBasicInfoDataSectionNtf _1)
+	public void MergeFrom(PlayerBasicInfoDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Version != 0)
+		if (p1.Version != 0)
 		{
-			Version = _1.Version;
+			Version = p1.Version;
 		}
-		if (_1.PlayerBasicInfo_ != null)
+		if (p1.PlayerBasicInfo_ != null)
 		{
 			if (PlayerBasicInfo_ == null)
 			{
 				PlayerBasicInfo_ = new ProPlayerBasicInfo();
 			}
-			PlayerBasicInfo.MergeFrom(_1.PlayerBasicInfo);
+			PlayerBasicInfo.MergeFrom(p1.PlayerBasicInfo);
 		}
-		if (_1.FuncProgressPoint != 0L)
+		if (p1.FuncProgressPoint != 0L)
 		{
-			FuncProgressPoint = _1.FuncProgressPoint;
+			FuncProgressPoint = p1.FuncProgressPoint;
 		}
-		if (_1.SkinShowProgressPoint != 0L)
+		if (p1.SkinShowProgressPoint != 0L)
 		{
-			SkinShowProgressPoint = _1.SkinShowProgressPoint;
+			SkinShowProgressPoint = p1.SkinShowProgressPoint;
 		}
-		if (_1.RedPointInfo_ != null)
+		if (p1.RedPointInfo_ != null)
 		{
 			if (RedPointInfo_ == null)
 			{
 				RedPointInfo_ = new ProPlayerRedPointInfo();
 			}
-			RedPointInfo.MergeFrom(_1.RedPointInfo);
+			RedPointInfo.MergeFrom(p1.RedPointInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
 				if (PlayerBasicInfo_ == null)
 				{
 					PlayerBasicInfo_ = new ProPlayerBasicInfo();
 				}
-				_1.ReadMessage(PlayerBasicInfo_);
+				p1.ReadMessage(PlayerBasicInfo_);
 				break;
 			case 24u:
-				FuncProgressPoint = _1.ReadInt64();
+				FuncProgressPoint = p1.ReadInt64();
 				break;
 			case 32u:
-				SkinShowProgressPoint = _1.ReadInt64();
+				SkinShowProgressPoint = p1.ReadInt64();
 				break;
 			case 42u:
 				if (RedPointInfo_ == null)
 				{
 					RedPointInfo_ = new ProPlayerRedPointInfo();
 				}
-				_1.ReadMessage(RedPointInfo_);
+				p1.ReadMessage(RedPointInfo_);
 				break;
 			}
 		}

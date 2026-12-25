@@ -69,9 +69,9 @@ public sealed class CampShrineUIController : UIControllerBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		if (m_lockUI && !_1)
+		if (m_lockUI && !p1)
 		{
 			return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
 			{
@@ -79,7 +79,7 @@ public sealed class CampShrineUIController : UIControllerBase
 				action(obj: true);
 			});
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -130,10 +130,10 @@ public sealed class CampShrineUIController : UIControllerBase
 	private void ReqSend()
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		int  = 0;
-		if (!playerContext.GamePlayer._0024MYD(out ))
+		int p = 0;
+		if (!playerContext.GamePlayer._0024OZD(out p))
 		{
-			CommonUtility.ShowErrorCodeStringInfo();
+			CommonUtility.ShowErrorCodeStringInfo(p);
 		}
 		else
 		{
@@ -187,13 +187,13 @@ public sealed class CampShrineUIController : UIControllerBase
 		ShrineState currentShrineState = CurrentShrineState;
 		m_lockUI = false;
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		int num = CurrentRwdCount();
-		ConfigDataShrineReward configDataShrineReward = ConfigDataLoader.Instance.GetConfigDataShrineReward(num);
+		int p = CurrentRwdCount();
+		ConfigDataShrineReward configDataShrineReward = ConfigDataLoader.Instance.GetConfigDataShrineReward(p);
 		m_cfgShrineWords = null;
 		if (configDataShrineReward != null && configDataShrineReward.Words.Count > 0)
 		{
-			int num2 = configDataShrineReward.Words.get_Item(Time.frameCount % configDataShrineReward.Words.Count);
-			m_cfgShrineWords = ConfigDataLoader.Instance.GetConfigDataShrineWords(num2);
+			int p2 = configDataShrineReward.Words.get_Item(Time.frameCount % configDataShrineReward.Words.Count);
+			m_cfgShrineWords = ConfigDataLoader.Instance.GetConfigDataShrineWords(p2);
 		}
 		switch (currentShrineState)
 		{
@@ -214,36 +214,36 @@ public sealed class CampShrineUIController : UIControllerBase
 			break;
 		}
 		m_curShowState = currentShrineState;
-		m_RemainTimeTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShrineRemainTimes), playerContext.GamePlayer._0024vAD());
-		int num3 = playerContext.GamePlayer._0024mYD();
+		m_RemainTimeTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ShrineRemainTimes), playerContext.GamePlayer._0024xBD());
+		int num = playerContext.GamePlayer._0024oZD();
 		Dictionary<int, ConfigDataShrineAccumulateReward> allConfigDataShrineAccumulateReward = ConfigDataLoader.Instance.GetAllConfigDataShrineAccumulateReward();
-		int num4 = -1;
-		int num5 = 0;
+		int num2 = -1;
+		int num3 = 0;
 		foreach (KeyValuePair<int, ConfigDataShrineAccumulateReward> item in allConfigDataShrineAccumulateReward)
 		{
 			if (currentShrineState == ShrineState.Demand)
 			{
-				if (item.Value.Count > num3)
+				if (item.Value.Count > num)
 				{
-					num4 = item.Value.Count;
+					num2 = item.Value.Count;
 					break;
 				}
 			}
-			else if (item.Value.Count >= num3)
+			else if (item.Value.Count >= num)
 			{
-				num4 = item.Value.Count;
+				num2 = item.Value.Count;
 				break;
 			}
-			num5 = item.Value.Count;
+			num3 = item.Value.Count;
 		}
-		if (num4 > 0)
+		if (num2 > 0)
 		{
-			m_accTimeTxt.SetActiveSafely(_1: true);
-			m_accTimeTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ShrineAccTimes), num4 - num5, num3 - num5, num4 - num5);
+			m_accTimeTxt.SetActiveSafely(p2: true);
+			m_accTimeTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ShrineAccTimes), num2 - num3, num - num3, num2 - num3);
 		}
 		else
 		{
-			m_accTimeTxt.SetActiveSafely(_1: false);
+			m_accTimeTxt.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -256,21 +256,21 @@ public sealed class CampShrineUIController : UIControllerBase
 		if (m_cfgShrineWords != null)
 		{
 			ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-			string text = ConfigDataUtils._0024MGb(m_cfgShrineWords.StartTitleWordStrKey);
-			text = text.Replace("#username#", playerContext.GamePlayer._0024tiD());
-			string text2 = ConfigDataUtils._0024MGb(m_cfgShrineWords.StartOption1WordStrKey);
-			string text3 = ConfigDataUtils._0024MGb(m_cfgShrineWords.StartOption2WordStrKey);
+			string text = ConfigDataUtils._0024Shb(m_cfgShrineWords.StartTitleWordStrKey);
+			text = text.Replace("#username#", playerContext.GamePlayer._0024vjD());
+			string text2 = ConfigDataUtils._0024Shb(m_cfgShrineWords.StartOption1WordStrKey);
+			string text3 = ConfigDataUtils._0024Shb(m_cfgShrineWords.StartOption2WordStrKey);
 			m_TitleTxt.text = text;
 			m_StartOptionTxt1.text = text2;
 			m_StartOptionTxt2.text = text3;
 		}
-		m_StartOptionBtn1.SetActiveSafely(_1: true);
-		m_StartOptionBtn2.SetActiveSafely(_1: true);
+		m_StartOptionBtn1.SetActiveSafely(p2: true);
+		m_StartOptionBtn2.SetActiveSafely(p2: true);
 	}
 
 	public int CurrentRwdCount()
 	{
-		int num = PlayerContext.GamePlayer._0024UAD();
+		int num = PlayerContext.GamePlayer._0024WBD();
 		if (CurrentShrineState == ShrineState.Demand)
 		{
 			num++;
@@ -282,60 +282,60 @@ public sealed class CampShrineUIController : UIControllerBase
 	{
 		if (m_cfgShrineWords != null)
 		{
-			string text = ConfigDataUtils._0024MGb(m_cfgShrineWords.StartEndTitleWordWordStrKey);
+			string text = ConfigDataUtils._0024Shb(m_cfgShrineWords.StartEndTitleWordWordStrKey);
 			ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-			int num = playerContext.GamePlayer._0024uAD() - playerContext.GamePlayer._0024LYD();
+			int num = playerContext.GamePlayer._0024wBD() - playerContext.GamePlayer._0024NZD();
 			text = text.Replace("#onlinetime#", UIUtility.TimeSpanToStringDay2(TimeSpan.FromSeconds(num / 1000)));
-			text = text.Replace("#username#", playerContext.GamePlayer._0024tiD());
-			string text2 = ConfigDataUtils._0024MGb(m_cfgShrineWords.StartEndConfirmWordWordStrKey);
+			text = text.Replace("#username#", playerContext.GamePlayer._0024vjD());
+			string text2 = ConfigDataUtils._0024Shb(m_cfgShrineWords.StartEndConfirmWordWordStrKey);
 			m_TitleTxt.text = text;
 			m_StartOptionTxt1.text = text2;
 		}
-		m_StartOptionBtn1.SetActiveSafely(_1: true);
-		m_StartOptionBtn2.SetActiveSafely(_1: false);
+		m_StartOptionBtn1.SetActiveSafely(p2: true);
+		m_StartOptionBtn2.SetActiveSafely(p2: false);
 	}
 
 	public void ShowGetRewardState()
 	{
 		if (m_cfgShrineWords != null)
 		{
-			string text = ConfigDataUtils._0024MGb(m_cfgShrineWords.GetRewardTitleWordWordStrKey);
+			string text = ConfigDataUtils._0024Shb(m_cfgShrineWords.GetRewardTitleWordWordStrKey);
 			m_TitleTxt.text = text;
 		}
-		m_StartOptionTxt1.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Confirm);
-		m_StartOptionBtn1.SetActiveSafely(_1: true);
-		m_StartOptionBtn2.SetActiveSafely(_1: false);
+		m_StartOptionTxt1.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Confirm);
+		m_StartOptionBtn1.SetActiveSafely(p2: true);
+		m_StartOptionBtn2.SetActiveSafely(p2: false);
 	}
 
-	private IEnumerator ShowBonusCoroutine(bool _1, float _1)
+	private IEnumerator ShowBonusCoroutine(bool p1, float p2)
 	{
-		yield return new WaitForSeconds(_1);
+		yield return new WaitForSeconds(p2);
 		if (CampCharacterShrine.s_Instance != null)
 		{
-			CampCharacterShrine.s_Instance.OnGetRwdShowEnd(_1);
+			CampCharacterShrine.s_Instance.OnGetRwdShowEnd(p1);
 		}
 		yield return new WaitForSeconds(0.5f);
 		yield return new WaitForEndOfFrame();
 		if (m_rwdshowitem.Count > 0)
 		{
-			if (_1)
+			if (p1)
 			{
 				CampRewardUITask.StartTask("Show", m_rwdshowitem, () =>
 				{
-					OnGetRwdEnd(_1);
+					OnGetRwdEnd(p1);
 				});
 			}
 			else
 			{
-				ShowRewardUITask.StartUITask(m_rwdshowitem, _1: false, () =>
+				ShowRewardUITask.StartUITask(m_rwdshowitem, p2: false, () =>
 				{
-					OnGetRwdEnd(_1);
+					OnGetRwdEnd(p1);
 				});
 			}
 		}
 		else
 		{
-			OnGetRwdEnd(_1);
+			OnGetRwdEnd(p1);
 		}
 	}
 
@@ -350,7 +350,7 @@ public sealed class CampShrineUIController : UIControllerBase
 	public void HideUI()
 	{
 		m_lockUI = true;
-		m_uiState.SetToUIStateExtra("Close", true);
+		m_uiState.SetToUIStateExtra("Close", p2: true);
 	}
 
 	public void ShowUI()
@@ -364,11 +364,11 @@ public sealed class CampShrineUIController : UIControllerBase
 		UpdateState();
 	}
 
-	private void OnGetRwdEnd(bool _1)
+	private void OnGetRwdEnd(bool p1)
 	{
 		if (CampCharacterShrine.s_Instance != null)
 		{
-			CampCharacterShrine.s_Instance.OnGetRwdEnd(_1);
+			CampCharacterShrine.s_Instance.OnGetRwdEnd(p1);
 		}
 		StartCoroutine(ShowStateCoroutine());
 	}
@@ -386,29 +386,29 @@ public sealed class CampShrineUIController : UIControllerBase
 		}
 	}
 
-	public void OnPickRwdAck(List<BagItem> _1, List<BagItem> _1)
+	public void OnPickRwdAck(List<BagItem> p1, List<BagItem> p2)
 	{
-		float num = 0f;
+		float p3 = 0f;
 		if (CampCharacterShrine.s_Instance != null)
 		{
-			num = CampCharacterShrine.s_Instance.OnGetRwd(_1.Count > 0);
+			p3 = CampCharacterShrine.s_Instance.OnGetRwd(p2.Count > 0);
 		}
 		m_rwdshowitem.Clear();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			m_rwdshowitem.Add(UIUtility.ConvertBagItemToRewardItem(_1.get_Item(i), RewardItemWithTagUIController.ERewardState.None));
+			m_rwdshowitem.Add(UIUtility.ConvertBagItemToRewardItem(p1.get_Item(i), RewardItemWithTagUIController.ERewardState.None));
 		}
-		for (int j = 0; j < _1.Count; j++)
+		for (int j = 0; j < p2.Count; j++)
 		{
-			m_rwdshowitem.Add(UIUtility.ConvertBagItemToRewardItem(_1.get_Item(j), RewardItemWithTagUIController.ERewardState.Plus));
+			m_rwdshowitem.Add(UIUtility.ConvertBagItemToRewardItem(p2.get_Item(j), RewardItemWithTagUIController.ERewardState.Plus));
 		}
 		HideUI();
-		StartCoroutine(ShowBonusCoroutine(_1.Count > 0, num));
+		StartCoroutine(ShowBonusCoroutine(p2.Count > 0, p3));
 	}
 
-	public void OnPickAccRwdAck(List<BagItem> _1)
+	public void OnPickAccRwdAck(List<BagItem> p1)
 	{
-		ShowRewardUITask.StartUITask(_1);
+		ShowRewardUITask.StartUITask(p1);
 		if (CurrentShrineState == ShrineState.None || CurrentShrineState == ShrineState.Concealment)
 		{
 			CloseUI();
@@ -422,27 +422,27 @@ public sealed class CampShrineUIController : UIControllerBase
 	public void ShowAccRewardState()
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		m_accCount = playerContext.GamePlayer._0024mYD();
-		ConfigDataShrineAccumulateReward configDataShrineAccumulateReward = ConfigDataLoader.Instance.GetAllConfigDataShrineAccumulateReward().Values.FirstOrDefault((ConfigDataShrineAccumulateReward configDataShrineAccumulateReward2) => configDataShrineAccumulateReward2.Count == m_accCount);
+		m_accCount = playerContext.GamePlayer._0024oZD();
+		ConfigDataShrineAccumulateReward configDataShrineAccumulateReward = ConfigDataLoader.Instance.GetAllConfigDataShrineAccumulateReward().Values.FirstOrDefault((ConfigDataShrineAccumulateReward p1) => p1.Count == m_accCount);
 		if (configDataShrineAccumulateReward != null)
 		{
-			m_TitleTxt.text = ConfigDataUtils._0024MGb(configDataShrineAccumulateReward.WordsStrKey);
+			m_TitleTxt.text = ConfigDataUtils._0024Shb(configDataShrineAccumulateReward.WordsStrKey);
 		}
-		m_StartOptionTxt1.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Confirm);
-		m_StartOptionBtn1.SetActiveSafely(_1: true);
-		m_StartOptionBtn2.SetActiveSafely(_1: false);
+		m_StartOptionTxt1.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Confirm);
+		m_StartOptionBtn1.SetActiveSafely(p2: true);
+		m_StartOptionBtn2.SetActiveSafely(p2: false);
 	}
 
 	private void ShowNoneState()
 	{
 		m_TitleTxt.text = StringTableId.StringTableId_ShrineFullInfo0.GetString();
 		m_StartOptionTxt1.text = StringTableId.StringTableId_ShrineFullInfo1.GetString();
-		m_StartOptionBtn1.SetActiveSafely(_1: true);
-		m_StartOptionBtn2.SetActiveSafely(_1: false);
+		m_StartOptionBtn1.SetActiveSafely(p2: true);
+		m_StartOptionBtn2.SetActiveSafely(p2: false);
 	}
 
-	public void DisplayAccReward(List<BagItem> _1)
+	public void DisplayAccReward(List<BagItem> p1)
 	{
-		ShowRewardUITask.StartUITask(_1);
+		ShowRewardUITask.StartUITask(p1);
 	}
 }

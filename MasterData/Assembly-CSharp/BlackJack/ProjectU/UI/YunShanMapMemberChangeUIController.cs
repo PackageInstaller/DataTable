@@ -21,19 +21,19 @@ public class YunShanMapMemberChangeUIController : UIControllerBase
 	[AutoBind("./BlackBGButton", AutoBindAttribute.InitState.NotInit, false)]
 	public Button m_closeButton;
 
-	public static YunShanMapMemberChangeUIController Create(Transform _1)
+	public static YunShanMapMemberChangeUIController Create(Transform p1)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/XuanYuanJianPrefab_ABS/XYJJoinAndLeave.prefab"), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/XuanYuanJianPrefab_ABS/XYJJoinAndLeave.prefab"), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		YunShanMapMemberChangeUIController yunShanMapMemberChangeUIController = GameObjectUtility.AddControllerToGameObject<YunShanMapMemberChangeUIController>(gameObject);
-		yunShanMapMemberChangeUIController.m_panelStateCtrl.SetToUIStateExtra("Close", true);
+		yunShanMapMemberChangeUIController.m_panelStateCtrl.SetToUIStateExtra("Close", p2: true);
 		return yunShanMapMemberChangeUIController;
 	}
 
-	public void UpdateView(int _1, bool _1)
+	public void UpdateView(int p1, bool p2)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
-		m_teamChangeText.text = string.Format(ConfigDataUtils._0024nGb(_1 ? StringTableId.StringTableId_YunShanJoinTeam : StringTableId.StringTableId_YunShanLeaveTeam), configDataCharacterInfo?.Name);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
+		m_teamChangeText.text = string.Format(ConfigDataUtils._0024thb(p2 ? StringTableId.StringTableId_YunShanJoinTeam : StringTableId.StringTableId_YunShanLeaveTeam), configDataCharacterInfo?.Name);
 	}
 }

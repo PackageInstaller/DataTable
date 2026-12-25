@@ -8,8 +8,8 @@ public class FestivalUIItemCharNameController : ActivityEntrySceneItemBaseContro
 	[AutoBind("./NameText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_nameText;
 
-	public void ShowName(string _1)
+	public void ShowName(string p1)
 	{
-		m_nameText.text = _1;
+		m_nameText.text = p1;
 	}
 }

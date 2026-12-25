@@ -27,31 +27,31 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 
 	public const int GenderFieldNumber = 5;
 
-	private static readonly FieldCodec<ActorGender> _repeated_Gender_codec = FieldCodec.ForEnum(42u, (ActorGender result) => (int)result, (int result) => (ActorGender)result);
+	private static readonly FieldCodec<ActorGender> _repeated_Gender_codec = FieldCodec.ForEnum(42u, (ActorGender p1) => (int)p1, (int p1) => (ActorGender)p1);
 
 	private RepeatedField<ActorGender> Gender_ = CommonFields.DefaultActorGenders;
 
 	public const int ActorSignFieldNumber = 6;
 
-	private static readonly FieldCodec<ActorSign> _repeated_ActorSign_codec = FieldCodec.ForEnum(50u, (ActorSign result) => (int)result, (int result) => (ActorSign)result);
+	private static readonly FieldCodec<ActorSign> _repeated_ActorSign_codec = FieldCodec.ForEnum(50u, (ActorSign p1) => (int)p1, (int p1) => (ActorSign)p1);
 
 	private RepeatedField<ActorSign> ActorSign_ = CommonFields.DefaultActorSigns;
 
 	public const int EthnicFieldNumber = 7;
 
-	private static readonly FieldCodec<EthnicType> _repeated_Ethnic_codec = FieldCodec.ForEnum(58u, (EthnicType result) => (int)result, (int result) => (EthnicType)result);
+	private static readonly FieldCodec<EthnicType> _repeated_Ethnic_codec = FieldCodec.ForEnum(58u, (EthnicType p1) => (int)p1, (int p1) => (EthnicType)p1);
 
 	private RepeatedField<EthnicType> Ethnic_ = CommonFields.DefaultEthnicTypes;
 
 	public const int CareerFieldNumber = 8;
 
-	private static readonly FieldCodec<CareerType> _repeated_Career_codec = FieldCodec.ForEnum(66u, (CareerType result) => (int)result, (int result) => (CareerType)result);
+	private static readonly FieldCodec<CareerType> _repeated_Career_codec = FieldCodec.ForEnum(66u, (CareerType p1) => (int)p1, (int p1) => (CareerType)p1);
 
 	private RepeatedField<CareerType> Career_ = CommonFields.DefaultCareerTypes;
 
 	public const int CliqueFieldNumber = 9;
 
-	private static readonly FieldCodec<CliqueType> _repeated_Clique_codec = FieldCodec.ForEnum(74u, (CliqueType result) => (int)result, (int result) => (CliqueType)result);
+	private static readonly FieldCodec<CliqueType> _repeated_Clique_codec = FieldCodec.ForEnum(74u, (CliqueType p1) => (int)p1, (int p1) => (CliqueType)p1);
 
 	private RepeatedField<CliqueType> Clique_ = CommonFields.DefaultCliqueTypes;
 
@@ -141,19 +141,19 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAIPriorityTargetInfo(ConfigDataAIPriorityTargetInfo _1)
+	public ConfigDataAIPriorityTargetInfo(ConfigDataAIPriorityTargetInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		AITargetFlag_ = _1.AITargetFlag_;
-		FightLogicFlag_ = _1.FightLogicFlag_;
-		Gender_ = _1.Gender_.Clone();
-		ActorSign_ = _1.ActorSign_.Clone();
-		Ethnic_ = _1.Ethnic_.Clone();
-		Career_ = _1.Career_.Clone();
-		Clique_ = _1.Clique_.Clone();
-		MoveType_ = _1.MoveType_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		AITargetFlag_ = p1.AITargetFlag_;
+		FightLogicFlag_ = p1.FightLogicFlag_;
+		Gender_ = p1.Gender_.Clone();
+		ActorSign_ = p1.ActorSign_.Clone();
+		Ethnic_ = p1.Ethnic_.Clone();
+		Career_ = p1.Career_.Clone();
+		Clique_ = p1.Clique_.Clone();
+		MoveType_ = p1.MoveType_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -163,59 +163,59 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAIPriorityTargetInfo);
+		return Equals(p1 as ConfigDataAIPriorityTargetInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAIPriorityTargetInfo _1)
+	public bool Equals(ConfigDataAIPriorityTargetInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (AITargetFlag != _1.AITargetFlag)
+		if (AITargetFlag != p1.AITargetFlag)
 		{
 			return false;
 		}
-		if (FightLogicFlag != _1.FightLogicFlag)
+		if (FightLogicFlag != p1.FightLogicFlag)
 		{
 			return false;
 		}
-		if (!Gender_.Equals(_1.Gender_))
+		if (!Gender_.Equals(p1.Gender_))
 		{
 			return false;
 		}
-		if (!ActorSign_.Equals(_1.ActorSign_))
+		if (!ActorSign_.Equals(p1.ActorSign_))
 		{
 			return false;
 		}
-		if (!Ethnic_.Equals(_1.Ethnic_))
+		if (!Ethnic_.Equals(p1.Ethnic_))
 		{
 			return false;
 		}
-		if (!Career_.Equals(_1.Career_))
+		if (!Career_.Equals(p1.Career_))
 		{
 			return false;
 		}
-		if (!Clique_.Equals(_1.Clique_))
+		if (!Clique_.Equals(p1.Clique_))
 		{
 			return false;
 		}
-		if (MoveType != _1.MoveType)
+		if (MoveType != p1.MoveType)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -257,36 +257,36 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (AITargetFlag != AITargetFlag.AITargetFlag_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)AITargetFlag);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)AITargetFlag);
 		}
 		if (FightLogicFlag != FightLogicFlag.FightLogicFlag_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)FightLogicFlag);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)FightLogicFlag);
 		}
-		Gender_.WriteTo(_1, _repeated_Gender_codec);
-		ActorSign_.WriteTo(_1, _repeated_ActorSign_codec);
-		Ethnic_.WriteTo(_1, _repeated_Ethnic_codec);
-		Career_.WriteTo(_1, _repeated_Career_codec);
-		Clique_.WriteTo(_1, _repeated_Clique_codec);
+		Gender_.WriteTo(p1, _repeated_Gender_codec);
+		ActorSign_.WriteTo(p1, _repeated_ActorSign_codec);
+		Ethnic_.WriteTo(p1, _repeated_Ethnic_codec);
+		Career_.WriteTo(p1, _repeated_Career_codec);
+		Clique_.WriteTo(p1, _repeated_Clique_codec);
 		if (MoveType != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(MoveType);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(MoveType);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -323,28 +323,28 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAIPriorityTargetInfo _1)
+	public void MergeFrom(ConfigDataAIPriorityTargetInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.AITargetFlag != AITargetFlag.AITargetFlag_None)
+		if (p1.AITargetFlag != AITargetFlag.AITargetFlag_None)
 		{
-			AITargetFlag = _1.AITargetFlag;
+			AITargetFlag = p1.AITargetFlag;
 		}
-		if (_1.FightLogicFlag != FightLogicFlag.FightLogicFlag_Unknow)
+		if (p1.FightLogicFlag != FightLogicFlag.FightLogicFlag_Unknow)
 		{
-			FightLogicFlag = _1.FightLogicFlag;
+			FightLogicFlag = p1.FightLogicFlag;
 		}
 		if (Gender_ == CommonFields.DefaultActorGenders)
 		{
 			Gender_ = CommonFields.TempActorGenders;
-			Gender_.Add(_1.Gender_);
+			Gender_.Add(p1.Gender_);
 			if (Gender_.Count != 0)
 			{
 				CommonFields.TempActorGenders = new RepeatedField<ActorGender>();
@@ -356,12 +356,12 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 		}
 		else
 		{
-			Gender_.Add(_1.Gender_);
+			Gender_.Add(p1.Gender_);
 		}
 		if (ActorSign_ == CommonFields.DefaultActorSigns)
 		{
 			ActorSign_ = CommonFields.TempActorSigns;
-			ActorSign_.Add(_1.ActorSign_);
+			ActorSign_.Add(p1.ActorSign_);
 			if (ActorSign_.Count != 0)
 			{
 				CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -373,12 +373,12 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 		}
 		else
 		{
-			ActorSign_.Add(_1.ActorSign_);
+			ActorSign_.Add(p1.ActorSign_);
 		}
 		if (Ethnic_ == CommonFields.DefaultEthnicTypes)
 		{
 			Ethnic_ = CommonFields.TempEthnicTypes;
-			Ethnic_.Add(_1.Ethnic_);
+			Ethnic_.Add(p1.Ethnic_);
 			if (Ethnic_.Count != 0)
 			{
 				CommonFields.TempEthnicTypes = new RepeatedField<EthnicType>();
@@ -390,12 +390,12 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 		}
 		else
 		{
-			Ethnic_.Add(_1.Ethnic_);
+			Ethnic_.Add(p1.Ethnic_);
 		}
 		if (Career_ == CommonFields.DefaultCareerTypes)
 		{
 			Career_ = CommonFields.TempCareerTypes;
-			Career_.Add(_1.Career_);
+			Career_.Add(p1.Career_);
 			if (Career_.Count != 0)
 			{
 				CommonFields.TempCareerTypes = new RepeatedField<CareerType>();
@@ -407,12 +407,12 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 		}
 		else
 		{
-			Career_.Add(_1.Career_);
+			Career_.Add(p1.Career_);
 		}
 		if (Clique_ == CommonFields.DefaultCliqueTypes)
 		{
 			Clique_ = CommonFields.TempCliqueTypes;
-			Clique_.Add(_1.Clique_);
+			Clique_.Add(p1.Clique_);
 			if (Clique_.Count != 0)
 			{
 				CommonFields.TempCliqueTypes = new RepeatedField<CliqueType>();
@@ -424,41 +424,41 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 		}
 		else
 		{
-			Clique_.Add(_1.Clique_);
+			Clique_.Add(p1.Clique_);
 		}
-		if (_1.MoveType != 0)
+		if (p1.MoveType != 0)
 		{
-			MoveType = _1.MoveType;
+			MoveType = p1.MoveType;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				AITargetFlag_ = (AITargetFlag)_1.ReadEnum();
+				AITargetFlag_ = (AITargetFlag)p1.ReadEnum();
 				break;
 			case 32u:
-				FightLogicFlag_ = (FightLogicFlag)_1.ReadEnum();
+				FightLogicFlag_ = (FightLogicFlag)p1.ReadEnum();
 				break;
 			case 40u:
 			case 42u:
 				if (Gender_ == CommonFields.DefaultActorGenders)
 				{
 					Gender_ = CommonFields.TempActorGenders;
-					Gender_.AddEntriesFrom(_1, _repeated_Gender_codec);
+					Gender_.AddEntriesFrom(p1, _repeated_Gender_codec);
 					if (Gender_.Count != 0)
 					{
 						CommonFields.TempActorGenders = new RepeatedField<ActorGender>();
@@ -470,7 +470,7 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 				}
 				else
 				{
-					Gender_.AddEntriesFrom(_1, _repeated_Gender_codec);
+					Gender_.AddEntriesFrom(p1, _repeated_Gender_codec);
 				}
 				break;
 			case 48u:
@@ -478,7 +478,7 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 				if (ActorSign_ == CommonFields.DefaultActorSigns)
 				{
 					ActorSign_ = CommonFields.TempActorSigns;
-					ActorSign_.AddEntriesFrom(_1, _repeated_ActorSign_codec);
+					ActorSign_.AddEntriesFrom(p1, _repeated_ActorSign_codec);
 					if (ActorSign_.Count != 0)
 					{
 						CommonFields.TempActorSigns = new RepeatedField<ActorSign>();
@@ -490,7 +490,7 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 				}
 				else
 				{
-					ActorSign_.AddEntriesFrom(_1, _repeated_ActorSign_codec);
+					ActorSign_.AddEntriesFrom(p1, _repeated_ActorSign_codec);
 				}
 				break;
 			case 56u:
@@ -498,7 +498,7 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 				if (Ethnic_ == CommonFields.DefaultEthnicTypes)
 				{
 					Ethnic_ = CommonFields.TempEthnicTypes;
-					Ethnic_.AddEntriesFrom(_1, _repeated_Ethnic_codec);
+					Ethnic_.AddEntriesFrom(p1, _repeated_Ethnic_codec);
 					if (Ethnic_.Count != 0)
 					{
 						CommonFields.TempEthnicTypes = new RepeatedField<EthnicType>();
@@ -510,7 +510,7 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 				}
 				else
 				{
-					Ethnic_.AddEntriesFrom(_1, _repeated_Ethnic_codec);
+					Ethnic_.AddEntriesFrom(p1, _repeated_Ethnic_codec);
 				}
 				break;
 			case 64u:
@@ -518,7 +518,7 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 				if (Career_ == CommonFields.DefaultCareerTypes)
 				{
 					Career_ = CommonFields.TempCareerTypes;
-					Career_.AddEntriesFrom(_1, _repeated_Career_codec);
+					Career_.AddEntriesFrom(p1, _repeated_Career_codec);
 					if (Career_.Count != 0)
 					{
 						CommonFields.TempCareerTypes = new RepeatedField<CareerType>();
@@ -530,7 +530,7 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 				}
 				else
 				{
-					Career_.AddEntriesFrom(_1, _repeated_Career_codec);
+					Career_.AddEntriesFrom(p1, _repeated_Career_codec);
 				}
 				break;
 			case 72u:
@@ -538,7 +538,7 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 				if (Clique_ == CommonFields.DefaultCliqueTypes)
 				{
 					Clique_ = CommonFields.TempCliqueTypes;
-					Clique_.AddEntriesFrom(_1, _repeated_Clique_codec);
+					Clique_.AddEntriesFrom(p1, _repeated_Clique_codec);
 					if (Clique_.Count != 0)
 					{
 						CommonFields.TempCliqueTypes = new RepeatedField<CliqueType>();
@@ -550,11 +550,11 @@ public sealed class ConfigDataAIPriorityTargetInfo : IMessage<ConfigDataAIPriori
 				}
 				else
 				{
-					Clique_.AddEntriesFrom(_1, _repeated_Clique_codec);
+					Clique_.AddEntriesFrom(p1, _repeated_Clique_codec);
 				}
 				break;
 			case 80u:
-				MoveType = _1.ReadInt32();
+				MoveType = p1.ReadInt32();
 				break;
 			}
 		}

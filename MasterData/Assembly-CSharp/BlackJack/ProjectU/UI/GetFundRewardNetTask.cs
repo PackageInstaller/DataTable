@@ -13,10 +13,10 @@ public class GetFundRewardNetTask : NetWorkTaskBase
 
 	public int m_rewardId { get; private set; }
 
-	public GetFundRewardNetTask(ulong _1, int _1)
+	public GetFundRewardNetTask(ulong p1, int p2)
 	{
-		m_instanceId = _1;
-		m_rewardId = _1;
+		m_instanceId = p1;
+		m_rewardId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -47,11 +47,11 @@ public class GetFundRewardNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGetFundRewardAck(int _1, int _1, List<BagItem> _1)
+	private void OnGetFundRewardAck(int p1, int p2, List<BagItem> p3)
 	{
-		m_rewardList = _1;
-		m_rewardId = _1;
-		Result = _1;
+		m_rewardList = p3;
+		m_rewardId = p2;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

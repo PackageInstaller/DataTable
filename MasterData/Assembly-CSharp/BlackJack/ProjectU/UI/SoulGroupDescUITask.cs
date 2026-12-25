@@ -40,12 +40,12 @@ public class SoulGroupDescUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SoulGroupDescUITask StartTask(int _1, RectTransform _1)
+	public static SoulGroupDescUITask StartTask(int p1, RectTransform p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(SoulGroupDescUITask).Name);
-		uIIntentCustom.SetParam("id", _1);
-		uIIntentCustom.SetParam("rectTrans", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is SoulGroupDescUITask result))
+		uIIntentCustom.SetParam("id", p1);
+		uIIntentCustom.SetParam("rectTrans", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is SoulGroupDescUITask result))
 		{
 			Debug.LogError("start SoulGroupDescUITask error! ");
 			return null;
@@ -53,28 +53,28 @@ public class SoulGroupDescUITask : UITask
 		return result;
 	}
 
-	public SoulGroupDescUITask(string _1)
-		: base(_1)
+	public SoulGroupDescUITask(string p1)
+		: base(p1)
 	{
 		RegisterListener();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_rectTrans = _1.GetClassParam<RectTransform>("rectTrans");
-		m_id = _1.GetStructParam<int>("id");
+		m_rectTrans = p1.GetClassParam<RectTransform>("rectTrans");
+		m_id = p1.GetStructParam<int>("id");
 	}
 
 	protected override void InitAllUIControllers()

@@ -61,12 +61,12 @@ public sealed class AbysslChallengeNewHardTopDamageCompletedInfoReq : IMessage<A
 	}
 
 	[DebuggerNonUserCode]
-	public AbysslChallengeNewHardTopDamageCompletedInfoReq(AbysslChallengeNewHardTopDamageCompletedInfoReq _1)
+	public AbysslChallengeNewHardTopDamageCompletedInfoReq(AbysslChallengeNewHardTopDamageCompletedInfoReq p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		RankTypeP1_ = _1.RankTypeP1_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		RankTypeP1_ = p1.RankTypeP1_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class AbysslChallengeNewHardTopDamageCompletedInfoReq : IMessage<A
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as AbysslChallengeNewHardTopDamageCompletedInfoReq);
+		return Equals(p1 as AbysslChallengeNewHardTopDamageCompletedInfoReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(AbysslChallengeNewHardTopDamageCompletedInfoReq _1)
+	public bool Equals(AbysslChallengeNewHardTopDamageCompletedInfoReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (RankTypeP1 != _1.RankTypeP1)
+		if (RankTypeP1 != p1.RankTypeP1)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class AbysslChallengeNewHardTopDamageCompletedInfoReq : IMessage<A
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (RankTypeP1 != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(RankTypeP1);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(RankTypeP1);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class AbysslChallengeNewHardTopDamageCompletedInfoReq : IMessage<A
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(AbysslChallengeNewHardTopDamageCompletedInfoReq _1)
+	public void MergeFrom(AbysslChallengeNewHardTopDamageCompletedInfoReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.UserId.Length != 0)
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.RankTypeP1 != 0)
+			if (p1.RankTypeP1 != 0)
 			{
-				RankTypeP1 = _1.RankTypeP1;
+				RankTypeP1 = p1.RankTypeP1;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 16u:
-				RankTypeP1 = _1.ReadInt32();
+				RankTypeP1 = p1.ReadInt32();
 				break;
 			}
 		}

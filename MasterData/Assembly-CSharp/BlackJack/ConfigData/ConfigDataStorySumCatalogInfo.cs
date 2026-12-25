@@ -106,16 +106,16 @@ public sealed class ConfigDataStorySumCatalogInfo : IMessage<ConfigDataStorySumC
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataStorySumCatalogInfo(ConfigDataStorySumCatalogInfo _1)
+	public ConfigDataStorySumCatalogInfo(ConfigDataStorySumCatalogInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ChildIds_ = _1.ChildIds_.Clone();
-		ItemIds_ = _1.ItemIds_.Clone();
-		CataLogRewards_ = _1.CataLogRewards_.Clone();
-		TitleState_ = _1.TitleState_;
-		IsNewCollection_ = _1.IsNewCollection_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ChildIds_ = p1.ChildIds_.Clone();
+		ItemIds_ = p1.ItemIds_.Clone();
+		CataLogRewards_ = p1.CataLogRewards_.Clone();
+		TitleState_ = p1.TitleState_;
+		IsNewCollection_ = p1.IsNewCollection_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -125,47 +125,47 @@ public sealed class ConfigDataStorySumCatalogInfo : IMessage<ConfigDataStorySumC
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataStorySumCatalogInfo);
+		return Equals(p1 as ConfigDataStorySumCatalogInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataStorySumCatalogInfo _1)
+	public bool Equals(ConfigDataStorySumCatalogInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ChildIds_.Equals(_1.ChildIds_))
+		if (!ChildIds_.Equals(p1.ChildIds_))
 		{
 			return false;
 		}
-		if (!ItemIds_.Equals(_1.ItemIds_))
+		if (!ItemIds_.Equals(p1.ItemIds_))
 		{
 			return false;
 		}
-		if (!CataLogRewards_.Equals(_1.CataLogRewards_))
+		if (!CataLogRewards_.Equals(p1.CataLogRewards_))
 		{
 			return false;
 		}
-		if (TitleState != _1.TitleState)
+		if (TitleState != p1.TitleState)
 		{
 			return false;
 		}
-		if (IsNewCollection != _1.IsNewCollection)
+		if (IsNewCollection != p1.IsNewCollection)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -201,29 +201,29 @@ public sealed class ConfigDataStorySumCatalogInfo : IMessage<ConfigDataStorySumC
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ChildIds_.WriteTo(_1, _repeated_ChildIds_codec);
-		ItemIds_.WriteTo(_1, _repeated_ItemIds_codec);
-		CataLogRewards_.WriteTo(_1, _repeated_CataLogRewards_codec);
+		ChildIds_.WriteTo(p1, _repeated_ChildIds_codec);
+		ItemIds_.WriteTo(p1, _repeated_ItemIds_codec);
+		CataLogRewards_.WriteTo(p1, _repeated_CataLogRewards_codec);
 		if (TitleState.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(TitleState);
+			p1.WriteRawTag(50);
+			p1.WriteString(TitleState);
 		}
 		if (IsNewCollection)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsNewCollection);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsNewCollection);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -254,20 +254,20 @@ public sealed class ConfigDataStorySumCatalogInfo : IMessage<ConfigDataStorySumC
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataStorySumCatalogInfo _1)
+	public void MergeFrom(ConfigDataStorySumCatalogInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ChildIds_ == CommonFields.DefaultInts)
 		{
 			ChildIds_ = CommonFields.TempInts;
-			ChildIds_.Add(_1.ChildIds_);
+			ChildIds_.Add(p1.ChildIds_);
 			if (ChildIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -279,12 +279,12 @@ public sealed class ConfigDataStorySumCatalogInfo : IMessage<ConfigDataStorySumC
 		}
 		else
 		{
-			ChildIds_.Add(_1.ChildIds_);
+			ChildIds_.Add(p1.ChildIds_);
 		}
 		if (ItemIds_ == CommonFields.DefaultInts)
 		{
 			ItemIds_ = CommonFields.TempInts;
-			ItemIds_.Add(_1.ItemIds_);
+			ItemIds_.Add(p1.ItemIds_);
 			if (ItemIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -296,12 +296,12 @@ public sealed class ConfigDataStorySumCatalogInfo : IMessage<ConfigDataStorySumC
 		}
 		else
 		{
-			ItemIds_.Add(_1.ItemIds_);
+			ItemIds_.Add(p1.ItemIds_);
 		}
 		if (CataLogRewards_ == CommonFields.DefaultCatalogRewardInfos)
 		{
 			CataLogRewards_ = CommonFields.TempCatalogRewardInfos;
-			CataLogRewards_.Add(_1.CataLogRewards_);
+			CataLogRewards_.Add(p1.CataLogRewards_);
 			if (CataLogRewards_.Count != 0)
 			{
 				CommonFields.TempCatalogRewardInfos = new RepeatedField<CatalogRewardInfo>();
@@ -313,39 +313,39 @@ public sealed class ConfigDataStorySumCatalogInfo : IMessage<ConfigDataStorySumC
 		}
 		else
 		{
-			CataLogRewards_.Add(_1.CataLogRewards_);
+			CataLogRewards_.Add(p1.CataLogRewards_);
 		}
-		if (_1.TitleState.Length != 0)
+		if (p1.TitleState.Length != 0)
 		{
-			TitleState = _1.TitleState;
+			TitleState = p1.TitleState;
 		}
-		if (_1.IsNewCollection)
+		if (p1.IsNewCollection)
 		{
-			IsNewCollection = _1.IsNewCollection;
+			IsNewCollection = p1.IsNewCollection;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (ChildIds_ == CommonFields.DefaultInts)
 				{
 					ChildIds_ = CommonFields.TempInts;
-					ChildIds_.AddEntriesFrom(_1, _repeated_ChildIds_codec);
+					ChildIds_.AddEntriesFrom(p1, _repeated_ChildIds_codec);
 					if (ChildIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -357,7 +357,7 @@ public sealed class ConfigDataStorySumCatalogInfo : IMessage<ConfigDataStorySumC
 				}
 				else
 				{
-					ChildIds_.AddEntriesFrom(_1, _repeated_ChildIds_codec);
+					ChildIds_.AddEntriesFrom(p1, _repeated_ChildIds_codec);
 				}
 				break;
 			case 32u:
@@ -365,7 +365,7 @@ public sealed class ConfigDataStorySumCatalogInfo : IMessage<ConfigDataStorySumC
 				if (ItemIds_ == CommonFields.DefaultInts)
 				{
 					ItemIds_ = CommonFields.TempInts;
-					ItemIds_.AddEntriesFrom(_1, _repeated_ItemIds_codec);
+					ItemIds_.AddEntriesFrom(p1, _repeated_ItemIds_codec);
 					if (ItemIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -377,14 +377,14 @@ public sealed class ConfigDataStorySumCatalogInfo : IMessage<ConfigDataStorySumC
 				}
 				else
 				{
-					ItemIds_.AddEntriesFrom(_1, _repeated_ItemIds_codec);
+					ItemIds_.AddEntriesFrom(p1, _repeated_ItemIds_codec);
 				}
 				break;
 			case 42u:
 				if (CataLogRewards_ == CommonFields.DefaultCatalogRewardInfos)
 				{
 					CataLogRewards_ = CommonFields.TempCatalogRewardInfos;
-					CataLogRewards_.AddEntriesFrom(_1, _repeated_CataLogRewards_codec);
+					CataLogRewards_.AddEntriesFrom(p1, _repeated_CataLogRewards_codec);
 					if (CataLogRewards_.Count != 0)
 					{
 						CommonFields.TempCatalogRewardInfos = new RepeatedField<CatalogRewardInfo>();
@@ -396,14 +396,14 @@ public sealed class ConfigDataStorySumCatalogInfo : IMessage<ConfigDataStorySumC
 				}
 				else
 				{
-					CataLogRewards_.AddEntriesFrom(_1, _repeated_CataLogRewards_codec);
+					CataLogRewards_.AddEntriesFrom(p1, _repeated_CataLogRewards_codec);
 				}
 				break;
 			case 50u:
-				TitleState = string.Intern(_1.ReadString());
+				TitleState = string.Intern(p1.ReadString());
 				break;
 			case 56u:
-				IsNewCollection = _1.ReadBool();
+				IsNewCollection = p1.ReadBool();
 				break;
 			}
 		}

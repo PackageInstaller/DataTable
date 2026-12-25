@@ -97,14 +97,14 @@ public class ULRCollectLevelItemUICtrl : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_rewardRoot.transform);
-		PrefabControllerCreater.CreateAllControllers(gameObject);
-		gameObject.SetActiveSafely(_1: false);
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_rewardRoot.transform);
+		PrefabControllerCreater.CreateAllControllers(p);
+		p.SetActiveSafely(p2: false);
 	}
 
-	public void Init(bool _1)
+	public void Init(bool p1)
 	{
-		m_isActivity = _1;
+		m_isActivity = p1;
 		m_fightButton.OnClick.RemoveListener(OnClick);
 		m_fightButton.OnClick.AddListener(OnClick);
 		m_achievementButton.OnClick.RemoveListener(ShowAchievementUITask);
@@ -126,79 +126,79 @@ public class ULRCollectLevelItemUICtrl : UIControllerBase
 		m_gotTipList.AddRange(m_gotTipRoot.GetChildren());
 	}
 
-	public void UpdateDialogSectionItem(int _1, int _1, int _1, int _1)
+	public void UpdateDialogSectionItem(int p1, int p2, int p3, int p4)
 	{
-		m_boxId = _1;
-		m_activityId = _1;
-		m_unrealSeaId = _1;
-		m_sectionId = _1;
+		m_boxId = p1;
+		m_activityId = p2;
+		m_unrealSeaId = p3;
+		m_sectionId = p4;
 		m_levelId = 0;
 		m_isDialogSection = true;
-		m_isComp = GameStaticVar.gamePlayer._0024OzD(_1);
+		m_isComp = GameStaticVar.gamePlayer._0024Qae(p3);
 		m_itemPool.Deactive();
 		foreach (GameObject gotTip in m_gotTipList)
 		{
-			gotTip.SetActiveSafely(_1: false);
+			gotTip.SetActiveSafely(p2: false);
 		}
 		ConfigDataUnrealSeaDialogSectionInfo configDataUnrealSeaDialogSectionInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaDialogSectionInfo(m_sectionId);
-		m_achievementRoot.SetActiveSafely(_1: false);
-		m_buffRoot.SetActiveSafely(_1: false);
-		m_energyRoot.SetActiveSafely(_1: false);
-		m_levelText.SetActiveSafely(_1: false);
+		m_achievementRoot.SetActiveSafely(p2: false);
+		m_buffRoot.SetActiveSafely(p2: false);
+		m_energyRoot.SetActiveSafely(p2: false);
+		m_levelText.SetActiveSafely(p2: false);
 		m_nameText.SetTextSafely(configDataUnrealSeaDialogSectionInfo.Name);
-		bool flag = (m_isActivity ? GameStaticVar.gamePlayer._0024PzD(m_activityId, m_unrealSeaId, out var _2) : GameStaticVar.gamePlayer._0024qzD(m_activityId, m_unrealSeaId, out _2));
+		bool flag = (m_isActivity ? GameStaticVar.gamePlayer._0024Rae(m_activityId, m_unrealSeaId, out var p5) : GameStaticVar.gamePlayer._0024sae(m_activityId, m_unrealSeaId, out p5));
 		m_lockStateCtrl.SetToUIStateExtra(flag ? "Normal" : "Lock");
 	}
 
-	public void UpdateBattleSectionLevelItem(int _1, int _1, int _1, int _1, int _1, bool _1 = false)
+	public void UpdateBattleSectionLevelItem(int p1, int p2, int p3, int p4, int p5, bool p6 = false)
 	{
-		m_boxId = _1;
-		m_activityId = _1;
-		m_unrealSeaId = _1;
-		m_sectionId = _1;
-		m_levelId = _1;
+		m_boxId = p1;
+		m_activityId = p2;
+		m_unrealSeaId = p3;
+		m_sectionId = p4;
+		m_levelId = p5;
 		m_isDialogSection = false;
-		m_isComp = GameStaticVar.gamePlayer._0024ozD(m_levelId);
-		m_buffRoot.SetActiveSafely(_1: false);
-		m_achievementRoot.SetActiveSafely(_1: false);
-		m_energyRoot.SetActiveSafely(_1: true);
-		m_levelText.SetActiveSafely(_1: true);
-		m_passObj.SetActiveSafely(_1: false);
-		m_perfectOBj.SetActiveSafely(_1: false);
+		m_isComp = GameStaticVar.gamePlayer._0024qae(m_levelId);
+		m_buffRoot.SetActiveSafely(p2: false);
+		m_achievementRoot.SetActiveSafely(p2: false);
+		m_energyRoot.SetActiveSafely(p2: true);
+		m_levelText.SetActiveSafely(p2: true);
+		m_passObj.SetActiveSafely(p2: false);
+		m_perfectOBj.SetActiveSafely(p2: false);
 		m_itemPool.Deactive();
 		foreach (GameObject gotTip in m_gotTipList)
 		{
-			gotTip.SetActiveSafely(_1: false);
+			gotTip.SetActiveSafely(p2: false);
 		}
-		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(_1);
+		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(p5);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataUnrealSeaLevelInfo.BattleSceneId);
-		int _2 = 0;
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(_1);
+		int p7 = 0;
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(p2);
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		bool flag = iLBOperationalActivityBase?._0024vIe(currServerTime) ?? false;
-		bool flag2 = (m_isActivity ? GameStaticVar.gamePlayer._0024PzD(m_activityId, m_unrealSeaId, out _2) : GameStaticVar.gamePlayer._0024qzD(m_activityId, m_unrealSeaId, out _2)) && (configDataUnrealSeaLevelInfo.PreLevel == null || GameStaticVar.gamePlayer._0024ozD(configDataUnrealSeaLevelInfo.PreLevel.ID));
+		bool flag = iLBOperationalActivityBase?._0024kke(currServerTime) ?? false;
+		bool flag2 = (m_isActivity ? GameStaticVar.gamePlayer._0024Rae(m_activityId, m_unrealSeaId, out p7) : GameStaticVar.gamePlayer._0024sae(m_activityId, m_unrealSeaId, out p7)) && (configDataUnrealSeaLevelInfo.PreLevel == null || GameStaticVar.gamePlayer._0024qae(configDataUnrealSeaLevelInfo.PreLevel.ID));
 		List<ItemInfo> list = new List<ItemInfo>();
 		UIUtility.AddItemInfoToListByDropGroup(flag ? configDataUnrealSeaLevelInfo.FirstRewardDropId : configDataUnrealSeaLevelInfo.CommonFirstRewardDropId, list);
 		m_lockStateCtrl.SetToUIStateExtra(flag2 ? "Normal" : "Lock");
-		if (flag2 | _1)
+		if (flag2 | p6)
 		{
 			m_buffRoot.SetActiveSafely(configDataUnrealSeaLevelInfo.Buff != null && configDataUnrealSeaLevelInfo.Buff.Count > 0);
 			m_nameText.SetTextSafely(configDataUnrealSeaLevelInfo.Desc);
-			m_levelText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelFormat), configDataBattleSceneInfo.DefaultNpcLevel));
+			m_levelText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelFormat), configDataBattleSceneInfo.DefaultNpcLevel));
 			m_energyText.SetTextSafely(m_isComp ? configDataUnrealSeaLevelInfo.EnergySuccess : configDataUnrealSeaLevelInfo.FirstEnergySuccess);
 			if (m_typeStateCtrl != null)
 			{
 				CommonUIStateController typeStateCtrl = m_typeStateCtrl;
-				string text;
+				string p8;
 				if (configDataUnrealSeaLevelInfo.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario || configDataUnrealSeaLevelInfo.ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_ULRBox)
 				{
-					text = "Story";
+					p8 = "Story";
 				}
 				else
 				{
-					text = (configDataUnrealSeaLevelInfo.LoopStage ? "Repeat" : "Challenge");
+					p8 = (configDataUnrealSeaLevelInfo.LoopStage ? "Repeat" : "Challenge");
 				}
-				typeStateCtrl.SetToUIStateExtra(text);
+				typeStateCtrl.SetToUIStateExtra(p8);
 			}
 			int num = 0;
 			foreach (ItemInfo item in list)
@@ -206,36 +206,36 @@ public class ULRCollectLevelItemUICtrl : UIControllerBase
 				GameObject gameObject = (m_rewardDummyList.IsIndexValid(num) ? m_rewardDummyList.get_Item(num) : null);
 				if (gameObject != null)
 				{
-					bool _3 = false;
-					CommonItemIconUIController commonItemIconUIController = m_itemPool.Allocate(out _3, gameObject);
-					if (_3)
+					bool p9 = false;
+					CommonItemIconUIController commonItemIconUIController = m_itemPool.Allocate(out p9, gameObject);
+					if (p9)
 					{
 						commonItemIconUIController.RegisterDefaultItemClick();
 					}
 					commonItemIconUIController.SetItemInfo(item);
 					if (m_isComp)
 					{
-						(m_gotTipList.IsIndexValid(num) ? m_gotTipList.get_Item(num) : null).SetActiveSafely(_1: true);
+						(m_gotTipList.IsIndexValid(num) ? m_gotTipList.get_Item(num) : null).SetActiveSafely(p2: true);
 					}
 				}
 				num++;
 			}
 			int count = configDataBattleSceneInfo.BattleAchievementIds.Count;
-			int num2 = GameStaticVar.gamePlayer._0024rzD(m_levelId).Count();
+			int num2 = GameStaticVar.gamePlayer._0024tae(m_levelId).Count();
 			if (count > 0)
 			{
-				m_achievementRoot.SetActiveSafely(_1: true);
+				m_achievementRoot.SetActiveSafely(p2: true);
 				m_achievementCountText.SetTextSafely($"{num2}/{count}");
 			}
 			if (m_isComp)
 			{
 				if (count == 0 || count > num2)
 				{
-					m_passObj.SetActiveSafely(_1: true);
+					m_passObj.SetActiveSafely(p2: true);
 				}
 				else
 				{
-					m_perfectOBj.SetActiveSafely(_1: true);
+					m_perfectOBj.SetActiveSafely(p2: true);
 				}
 			}
 		}
@@ -243,10 +243,10 @@ public class ULRCollectLevelItemUICtrl : UIControllerBase
 		{
 			return;
 		}
-		string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelLockTip);
-		if (flag && _2 == 7310)
+		string p10 = ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelLockTip);
+		if (flag && p7 == 7310)
 		{
-			DateTime dateTime = iLBOperationalActivityBase._0024RIe();
+			DateTime dateTime = iLBOperationalActivityBase._0024Gke();
 			if (configDataUnrealSeaLevelInfo.Belong.Belong.DaysSinceFuncOpen > 0)
 			{
 				DateTime dateTime2 = dateTime.AddDays(configDataUnrealSeaLevelInfo.Belong.Belong.DaysSinceFuncOpen);
@@ -255,12 +255,12 @@ public class ULRCollectLevelItemUICtrl : UIControllerBase
 					int days = (dateTime2.Date - currServerTime.Date).Days;
 					if (days > 0)
 					{
-						text2 = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityUnLockAfterDays), days);
+						p10 = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityUnLockAfterDays), days);
 					}
 				}
 			}
 		}
-		m_lockText.SetTextSafely(text2);
+		m_lockText.SetTextSafely(p10);
 	}
 
 	public void ShowAchievementUITask()
@@ -273,17 +273,17 @@ public class ULRCollectLevelItemUICtrl : UIControllerBase
 		}
 	}
 
-	public bool UpdateRedPoint(bool _1)
+	public bool UpdateRedPoint(bool p1)
 	{
-		m_redMark.SetActiveSafely(_1: false);
+		m_redMark.SetActiveSafely(p2: false);
 		if (m_isDialogSection && !m_isComp)
 		{
-			m_redMark.SetActiveSafely(_1: true);
+			m_redMark.SetActiveSafely(p2: true);
 			return true;
 		}
-		if (!m_isDialogSection && ((ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(m_levelId).ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario && !m_isComp) || (_1 && !m_isComp)))
+		if (!m_isDialogSection && ((ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(m_levelId).ShowType == UnrealSeaLevelInfotShowType.UnrealSeaLevelInfotShowType_Scenario && !m_isComp) || (p1 && !m_isComp)))
 		{
-			m_redMark.SetActiveSafely(_1: true);
+			m_redMark.SetActiveSafely(p2: true);
 			return true;
 		}
 		return false;

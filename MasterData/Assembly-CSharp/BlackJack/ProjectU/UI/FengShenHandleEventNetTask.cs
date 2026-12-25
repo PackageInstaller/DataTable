@@ -10,11 +10,11 @@ public class FengShenHandleEventNetTask : NetWorkTaskBase<FengShenHandleEventNet
 
 	private int m_location;
 
-	public FengShenHandleEventNetTask(int _1, int _1, int _1)
+	public FengShenHandleEventNetTask(int p1, int p2, int p3)
 	{
-		m_eventId = _1;
-		m_chooseIndex = _1;
-		m_location = _1;
+		m_eventId = p1;
+		m_chooseIndex = p3;
+		m_location = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -35,9 +35,9 @@ public class FengShenHandleEventNetTask : NetWorkTaskBase<FengShenHandleEventNet
 		return GameStaticVar.playerContext.SendFengShenHandleEventReq(m_eventId, m_location, m_chooseIndex);
 	}
 
-	protected void OnEquipSkillAck(int _1, int _1, int _1, int _1)
+	protected void OnEquipSkillAck(int p1, int p2, int p3, int p4)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

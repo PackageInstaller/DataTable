@@ -23,9 +23,9 @@ public class TimelineEventBehaviour : PlayableBehaviour
 
 	private EventInvocationInfo invocationInfo;
 
-	public override void OnBehaviourPlay(Playable _1, FrameData _1)
+	public override void OnBehaviourPlay(Playable p1, FrameData p2)
 	{
-		if (_1.frameId == 0L || _1.deltaTime > 0f || m_hasPaused)
+		if (p2.frameId == 0L || p2.deltaTime > 0f || m_hasPaused)
 		{
 			m_hasPaused = false;
 			UpdateDelegates();
@@ -36,65 +36,65 @@ public class TimelineEventBehaviour : PlayableBehaviour
 		}
 	}
 
-	public override void OnBehaviourPause(Playable _1, FrameData _1)
+	public override void OnBehaviourPause(Playable p1, FrameData p2)
 	{
 		m_hasPaused = true;
 	}
 
 	private void UpdateDelegates()
 	{
-		bool flag = Application.isPlaying || InvokeEventsInEditMode;
-		invocationInfo = GetInvocationInfo(flag, HandlerKey, invocationInfo, IsMethodWithParam);
+		bool p = Application.isPlaying || InvokeEventsInEditMode;
+		invocationInfo = GetInvocationInfo(p, HandlerKey, invocationInfo, IsMethodWithParam);
 	}
 
-	private EventInvocationInfo GetInvocationInfo(bool _1, string _1, EventInvocationInfo _1, bool _1)
+	private EventInvocationInfo GetInvocationInfo(bool p1, string p2, EventInvocationInfo p3, bool p4)
 	{
-		if (_1 != null && _1.Key == _1 && !string.IsNullOrEmpty(_1) && !(_1.ToLower() == "none"))
+		if (p3 != null && p3.Key == p2 && !string.IsNullOrEmpty(p2) && !(p2.ToLower() == "none"))
 		{
-			return _1;
+			return p3;
 		}
-		Behaviour _2 = null;
+		Behaviour p5 = null;
 		string methodName = null;
-		GetBehaviourAndMethod(_1, _1, ref _2, ref methodName);
-		if (_2 != null)
+		GetBehaviourAndMethod(p1, p2, ref p5, ref methodName);
+		if (p5 != null)
 		{
-			MethodInfo methodInfo = _2.GetType().GetMethods(BindingFlags.Instance | BindingFlags.Public).FirstOrDefault((MethodInfo methodInfo2) => methodInfo2.Name == methodName && methodInfo2.ReturnType == typeof(void) && methodInfo2.GetParameters().Length == (_1 ? 1 : 0));
-			return new EventInvocationInfo(_1, _2, methodInfo);
+			MethodInfo p6 = p5.GetType().GetMethods(BindingFlags.Instance | BindingFlags.Public).FirstOrDefault((MethodInfo methodInfo) => methodInfo.Name == methodName && methodInfo.ReturnType == typeof(void) && methodInfo.GetParameters().Length == (p4 ? 1 : 0));
+			return new EventInvocationInfo(p2, p5, p6);
 		}
 		return null;
 	}
 
-	private void GetBehaviourAndMethod(bool _1, string _1, ref Behaviour _1, ref string _1)
+	private void GetBehaviourAndMethod(bool p1, string p2, ref Behaviour p3, ref string p4)
 	{
-		if (!_1 || string.IsNullOrEmpty(_1) || _1.ToLower() == "none" || string.IsNullOrEmpty(_1))
+		if (!p1 || string.IsNullOrEmpty(p2) || p2.ToLower() == "none" || string.IsNullOrEmpty(p2))
 		{
 			return;
 		}
-		int num = _1.LastIndexOf('.');
-		string text = _1.Substring(0, num);
-		_1 = _1.Substring(num + 1, _1.Length - (num + 1));
-		if (string.IsNullOrEmpty(text) || string.IsNullOrEmpty(_1))
+		int num = p2.LastIndexOf('.');
+		string text = p2.Substring(0, num);
+		p4 = p2.Substring(num + 1, p2.Length - (num + 1));
+		if (string.IsNullOrEmpty(text) || string.IsNullOrEmpty(p4))
 		{
-			throw new Exception("Unable to parse callback method: " + _1);
+			throw new Exception("Unable to parse callback method: " + p2);
 		}
-		_1 = null;
+		p3 = null;
 		if (TargetObject == null)
 		{
-			throw new Exception("No target set for key " + _1);
+			throw new Exception("No target set for key " + p2);
 		}
 		Behaviour[] components = TargetObject.GetComponents<Behaviour>();
 		foreach (Behaviour behaviour in components)
 		{
 			if (text == behaviour.GetType().ToString())
 			{
-				_1 = behaviour;
+				p3 = behaviour;
 				break;
 			}
 		}
-		if (!(_1 == null))
+		if (!(p3 == null))
 		{
 			return;
 		}
-		throw new Exception("Unable to find target behaviour: key " + _1 + " typename " + text);
+		throw new Exception("Unable to find target behaviour: key " + p2 + " typename " + text);
 	}
 }

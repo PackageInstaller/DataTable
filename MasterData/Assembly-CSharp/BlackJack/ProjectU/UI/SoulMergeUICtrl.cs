@@ -253,24 +253,24 @@ public class SoulMergeUICtrl : UIControllerBase
 
 	public UIProcess CreateShowPanelState()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateStartMergeShowProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mergeShowState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mergeShowState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ShowSoulMatSlot(int _1, SoulItemInfo _1)
+	public void ShowSoulMatSlot(int p1, SoulItemInfo p2)
 	{
-		m_soulMatIcon[_1].ShowInfo(_1, _1, Rarity.Rarity_None);
-		m_soulMatProp[_1].ShowSoulItem(_1);
+		m_soulMatIcon[p1].ShowInfo(p2, p1, Rarity.Rarity_None);
+		m_soulMatProp[p1].ShowSoulItem(p2);
 		RefreshLockState();
-		if (_1 != null)
+		if (p2 != null)
 		{
-			int num = (_1 + 1) % 2;
+			int num = (p1 + 1) % 2;
 			if (m_soulMatIcon[num].SlotItem == null)
 			{
 				SetCurrentSlot(num);
@@ -278,17 +278,17 @@ public class SoulMergeUICtrl : UIControllerBase
 		}
 	}
 
-	public void UpdateResultInfo(long _1)
+	public void UpdateResultInfo(long p1)
 	{
 		bool flag = ShowCost();
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			m_btnMergeState.SetToUIStateExtra("Grey", true);
-			SoulItemInfo soulItemInfo = m_playerContext.GamePlayer._0024JhD<SoulItemInfo>(_1);
+			m_btnMergeState.SetToUIStateExtra("Grey", p2: true);
+			SoulItemInfo soulItemInfo = m_playerContext.GamePlayer._0024LiD<SoulItemInfo>(p1);
 			if (soulItemInfo != null)
 			{
 				m_soulRes.ShowInfo(soulItemInfo, 0, Rarity.Rarity_None);
-				m_btnMergeState.SetToUIStateExtra("Again", true);
+				m_btnMergeState.SetToUIStateExtra("Again", p2: true);
 				return;
 			}
 		}
@@ -313,12 +313,12 @@ public class SoulMergeUICtrl : UIControllerBase
 		}
 	}
 
-	public void SetCurrentSlot(int _1)
+	public void SetCurrentSlot(int p1)
 	{
-		m_slotIndex = _1;
+		m_slotIndex = p1;
 		for (int i = 0; i < m_soulMatIcon.Length; i++)
 		{
-			m_soulMatIcon[i].ShowFrame(i == _1);
+			m_soulMatIcon[i].ShowFrame(i == p1);
 		}
 	}
 
@@ -330,7 +330,7 @@ public class SoulMergeUICtrl : UIControllerBase
 			m_txtMergeMatCost.text = "0";
 			return true;
 		}
-		int num = m_playerContext.GamePlayer._0024Qtd(keyValuePair.Value.MaterialList.get_Item(0).ItemId, keyValuePair.Value.MaterialList.get_Item(0).ItemType);
+		int num = m_playerContext.GamePlayer._0024Sud(keyValuePair.Value.MaterialList.get_Item(0).ItemId, keyValuePair.Value.MaterialList.get_Item(0).ItemType);
 		int count = keyValuePair.Value.MaterialList.get_Item(0).Count;
 		if (count > num)
 		{
@@ -344,20 +344,20 @@ public class SoulMergeUICtrl : UIControllerBase
 		return count <= num;
 	}
 
-	public void UpdateView(long _1, bool _1)
+	public void UpdateView(long p1, bool p2)
 	{
-		SaveSuhunLocalData(!IsMergeUI, _1: false);
-		ChangeToggleState(_1: true);
+		SaveSuhunLocalData(!IsMergeUI, p2: false);
+		ChangeToggleState(p1: true);
 		m_lockPropertieID = -1;
 		ShowSoulMatSlot(0, null);
 		ShowSoulMatSlot(1, null);
-		UpdateResultInfo(_1);
+		UpdateResultInfo(p1);
 		SetCurrentSlot(0);
-		if (_1)
+		if (p2)
 		{
 			ClearSelection();
 		}
-		UpdateLeftPanel(_1: true);
+		UpdateLeftPanel(p1: true);
 	}
 
 	public void RefreshFilterContent()
@@ -369,43 +369,43 @@ public class SoulMergeUICtrl : UIControllerBase
 		}
 	}
 
-	public void UpdateSuHun(bool _1, bool _1)
+	public void UpdateSuHun(bool p1, bool p2)
 	{
-		ChangeToggleState(_1: false);
-		if (_1)
+		ChangeToggleState(p1: false);
+		if (p1)
 		{
 			LoadSuhunLocalData();
 			m_filterCtrl.SetSelectIds(m_suhunLocalFilterData.SoulTypeIds);
 			m_sortAndFilterCtrl.SetFilterData(m_suhunLocalFilterData.DicFilterValues);
 		}
 		m_suhunData.UpdateMaterial();
-		UpdateLeftPanel(_1);
+		UpdateLeftPanel(p2);
 		UpdateSuHunRightPanel();
 	}
 
-	public void UpdateSuHunResult(SoulItemInfo _1)
+	public void UpdateSuHunResult(SoulItemInfo p1)
 	{
 		m_curListSoulItem = null;
 		m_suhunData.Init();
-		m_suhunData.m_resultInstanceID = _1.InstanceId;
-		UpdateSuHun(true, true);
+		m_suhunData.m_resultInstanceID = p1.InstanceId;
+		UpdateSuHun(p1: true, p2: true);
 	}
 
 	public void CleanCache()
 	{
-		m_returnSortBtn.SetActiveSafely(_1: false);
+		m_returnSortBtn.SetActiveSafely(p2: false);
 		m_slotIndex = 0;
 		m_isAscend = 1;
 		m_curListSoulItem = null;
 	}
 
-	public SoulTipController BindTipToObj(CommonItemIconUIController _1)
+	public SoulTipController BindTipToObj(CommonItemIconUIController p1)
 	{
-		Transform transform = _1.transform.Find("ItemDummy");
+		Transform transform = p1.transform.Find("ItemDummy");
 		if (transform == null)
 		{
 			SoulTipController component = m_listItemPool.GetObjectFromPool(m_soulTipItemPool).GetComponent<SoulTipController>();
-			component.transform.SetParent(_1.transform);
+			component.transform.SetParent(p1.transform);
 			component.transform.localScale = Vector3.one;
 			RectTransform obj = component.gameObject.transform as RectTransform;
 			obj.anchorMin = new Vector2(0.5f, 0.5f);
@@ -418,9 +418,9 @@ public class SoulMergeUICtrl : UIControllerBase
 		return transform.GetComponent<SoulTipController>();
 	}
 
-	public SoulTipController GetTipFromObj(CommonItemIconUIController _1)
+	public SoulTipController GetTipFromObj(CommonItemIconUIController p1)
 	{
-		Transform transform = _1.transform.Find("ItemDummy");
+		Transform transform = p1.transform.Find("ItemDummy");
 		if (transform != null)
 		{
 			return transform.GetComponent<SoulTipController>();
@@ -454,8 +454,8 @@ public class SoulMergeUICtrl : UIControllerBase
 		m_sortAndFilterCtrl = SoulFilterPanel_V2.CreateCtrl(base.gameObject.transform);
 		m_sortAndFilterCtrl.OnClose = OnFilterItemClose;
 		m_sortAndFilterCtrl.SetButtonClickListener("m_closeBtn", OnCloseSortItemfilter);
-		m_filterCtrl.SetActiveSafely(_1: false);
-		m_sortAndFilterCtrl.SetActiveSafely(_1: false);
+		m_filterCtrl.SetActiveSafely(p2: false);
+		m_sortAndFilterCtrl.SetActiveSafely(p2: false);
 		m_soulMatIcon[0] = GameObjectUtility.AddControllerToGameObject<InsertSoulIconUIController>(m_slot1Obj);
 		m_soulMatIcon[1] = GameObjectUtility.AddControllerToGameObject<InsertSoulIconUIController>(m_slot2Obj);
 		m_soulMatIcon[0].OnEventShowOpenSlot += OnSoulItemCb;
@@ -481,9 +481,9 @@ public class SoulMergeUICtrl : UIControllerBase
 		m_itemTipCtrlList.Clear();
 	}
 
-	private void ShowSoullist(bool _1 = false)
+	private void ShowSoullist(bool p1 = false)
 	{
-		IEnumerable<SoulItemInfo> enumerable = m_playerContext.GamePlayer._0024Rtd<SoulItemInfo>(ItemType.ItemType_Soul);
+		IEnumerable<SoulItemInfo> enumerable = m_playerContext.GamePlayer._0024Tud<SoulItemInfo>(ItemType.ItemType_Soul);
 		m_iTotalSoulCount = enumerable.Count();
 		m_bagItems.Clear();
 		ClearSoulTip();
@@ -491,7 +491,7 @@ public class SoulMergeUICtrl : UIControllerBase
 		m_nofilterbagItems.Clear();
 		foreach (SoulItemInfo item in enumerable)
 		{
-			m_playerContext.GamePlayer._0024XHD(item.InstanceId);
+			m_playerContext.GamePlayer._0024ZID(item.InstanceId);
 			if (item.ItemConfig == null || item.Config == null)
 			{
 				continue;
@@ -513,16 +513,16 @@ public class SoulMergeUICtrl : UIControllerBase
 		}
 		if (m_bagItems.Count > 0)
 		{
-			m_emptyDescText.SetActiveSafely(_1: false);
-			m_bagItems.Sort((SoulItemInfo soulItemInfo2, SoulItemInfo soulItemInfo3) =>
+			m_emptyDescText.SetActiveSafely(p2: false);
+			m_bagItems.Sort((SoulItemInfo p2, SoulItemInfo soulItemInfo2) =>
 			{
-				int num2 = CompareBool(IsCurrenOperateType(soulItemInfo2), IsCurrenOperateType(soulItemInfo3));
-				return (num2 != 0) ? (m_isAscend * num2) : SoulFilterPlanFilterUIUtil.SoulListItemCompare(soulItemInfo2, soulItemInfo3, SoulFilterPlanFilterUIUtil.GetSortType(m_sortAndFilterCtrl.FilterPlanData), m_isAscend);
+				int num2 = CompareBool(IsCurrenOperateType(p2), IsCurrenOperateType(soulItemInfo2));
+				return (num2 != 0) ? (m_isAscend * num2) : SoulFilterPlanFilterUIUtil.SoulListItemCompare(p2, soulItemInfo2, SoulFilterPlanFilterUIUtil.GetSortType(m_sortAndFilterCtrl.FilterPlanData), m_isAscend);
 			});
 		}
 		else
 		{
-			m_emptyDescText.SetActiveSafely(_1: true);
+			m_emptyDescText.SetActiveSafely(p2: true);
 		}
 		if (!m_bagItems.Contains(m_curListSoulItem))
 		{
@@ -532,38 +532,38 @@ public class SoulMergeUICtrl : UIControllerBase
 		int count = m_bagItems.Count;
 		int totalCount = ((count > num) ? count : num);
 		m_loopScrollView.totalCount = totalCount;
-		if (_1)
+		if (p1)
 		{
 			m_loopScrollView.RefillCells();
 		}
 		else
 		{
 			Vector2 normalizedPosition = m_loopScrollView.normalizedPosition;
-			m_loopScrollView.RefillCells(m_loopScrollView.StartItemIndex, _1: false);
+			m_loopScrollView.RefillCells(m_loopScrollView.StartItemIndex, p2: false);
 			m_loopScrollView.normalizedPosition = normalizedPosition;
 		}
 		UpdateSortInfo();
 	}
 
-	private bool CanAddToShowListOfMerge(SoulItemInfo _1)
+	private bool CanAddToShowListOfMerge(SoulItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1.ItemConfig.Rarity != Rarity.Rarity_SSR)
+		if (p1.ItemConfig.Rarity != Rarity.Rarity_SSR)
 		{
 			return false;
 		}
-		if (_1.Level > 1)
+		if (p1.Level > 1)
 		{
 			return false;
 		}
-		if (m_soulMatIcon[0].SlotItem == _1)
+		if (m_soulMatIcon[0].SlotItem == p1)
 		{
 			return false;
 		}
-		if (m_soulMatIcon[1].SlotItem == _1)
+		if (m_soulMatIcon[1].SlotItem == p1)
 		{
 			return false;
 		}
@@ -575,19 +575,19 @@ public class SoulMergeUICtrl : UIControllerBase
 		m_loopScrollView.normalizedPosition = Vector2.one;
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (_1 == "bagItem")
+		if (p1 == "bagItem")
 		{
-			CommonItemIconUIController component = _1.gameObject.GetComponent<CommonItemIconUIController>();
+			CommonItemIconUIController component = p2.gameObject.GetComponent<CommonItemIconUIController>();
 			component.Init();
 			component.RegisterItemClickEvent(OnBagItemClick);
 			component.RegisterItemNeedFillEvent(OnBagItemNeedFill);
 			m_itemCtrlList.Add(component);
 		}
-		else if (_1 == m_soulTipItemPool && _1.gameObject.GetComponent<SoulTipController>() == null)
+		else if (p1 == m_soulTipItemPool && p2.gameObject.GetComponent<SoulTipController>() == null)
 		{
-			GameObjectUtility.AddControllerToGameObject<SoulTipController>(_1);
+			GameObjectUtility.AddControllerToGameObject<SoulTipController>(p2);
 		}
 	}
 
@@ -596,7 +596,7 @@ public class SoulMergeUICtrl : UIControllerBase
 		UpdateItemCtrlLockState();
 	}
 
-	public void OnResConfirm(UIControllerBase _1)
+	public void OnResConfirm(UIControllerBase p1)
 	{
 		SoulStoneMergeMakeResNetTask soulStoneMergeMakeResNetTask = new SoulStoneMergeMakeResNetTask(m_resCtrl.m_SoulInstanceID);
 		soulStoneMergeMakeResNetTask.EventOnStop += (Task task) =>
@@ -607,13 +607,13 @@ public class SoulMergeUICtrl : UIControllerBase
 				m_resCtrl.Close();
 				if (soulStoneMergeMakeResNetTask2.m_resItems.Count > 0)
 				{
-					ShowRewardUITask.StartUITask(soulStoneMergeMakeResNetTask2.m_resItems, _1: false, () =>
+					ShowRewardUITask.StartUITask(soulStoneMergeMakeResNetTask2.m_resItems, p2: false, () =>
 					{
 						BagUtilty.TryShowBagSoulFullWarning(BelongTask.CurrentIntent);
 					});
 				}
 				m_resInstanceID = soulStoneMergeMakeResNetTask2.m_selinstanceId;
-				UpdateView(soulStoneMergeMakeResNetTask2.m_selinstanceId, _1: false);
+				UpdateView(soulStoneMergeMakeResNetTask2.m_selinstanceId, p2: false);
 			}
 			else
 			{
@@ -623,22 +623,22 @@ public class SoulMergeUICtrl : UIControllerBase
 		soulStoneMergeMakeResNetTask.Start();
 	}
 
-	public void ShowResSouls(List<SoulItemInfo> _1, SoulItemInfo _1)
+	public void ShowResSouls(List<SoulItemInfo> p1, SoulItemInfo p2)
 	{
-		m_resCtrl.ShowResult(_1, _1);
+		m_resCtrl.ShowResult(p1, p2);
 	}
 
-	public bool CanSetToCurrentSlot(SoulItemInfo _1)
+	public bool CanSetToCurrentSlot(SoulItemInfo p1)
 	{
 		for (int i = 0; i < m_soulMatIcon.Length; i++)
 		{
 			if (i != m_slotIndex && m_soulMatIcon[i].SlotItem != null)
 			{
-				if (m_soulMatIcon[i].SlotItem.Config.SuitGroupId != _1.Config.SuitGroupId)
+				if (m_soulMatIcon[i].SlotItem.Config.SuitGroupId != p1.Config.SuitGroupId)
 				{
 					return false;
 				}
-				if (m_soulMatIcon[i].SlotItem.Config.SoulType != _1.Config.SoulType)
+				if (m_soulMatIcon[i].SlotItem.Config.SoulType != p1.Config.SoulType)
 				{
 					return false;
 				}
@@ -647,9 +647,9 @@ public class SoulMergeUICtrl : UIControllerBase
 		return true;
 	}
 
-	private void OnBagItemNeedFill(UIControllerBase _1)
+	private void OnBagItemNeedFill(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (commonItemIconUIController == null)
 		{
 			return;
@@ -657,7 +657,7 @@ public class SoulMergeUICtrl : UIControllerBase
 		int itemIndex = commonItemIconUIController.ScrollItemCtrl.ItemIndex;
 		if (itemIndex < m_bagItems.Count)
 		{
-			commonItemIconUIController.SetItemInfo(m_bagItems.get_Item(itemIndex), false);
+			commonItemIconUIController.SetItemInfo(m_bagItems.get_Item(itemIndex), p2: false);
 			commonItemIconUIController.ShowFrame(m_curListSoulItem == m_bagItems.get_Item(itemIndex));
 			commonItemIconUIController.SetDark(IsDark(m_bagItems.get_Item(itemIndex)));
 			if (!m_itemCtrlList.Contains(commonItemIconUIController))
@@ -692,7 +692,7 @@ public class SoulMergeUICtrl : UIControllerBase
 		else
 		{
 			commonItemIconUIController.SetNoItemInfo();
-			commonItemIconUIController.SetNoItemState(_1: true);
+			commonItemIconUIController.SetNoItemState(p1: true);
 			SoulTipController tipFromObj2 = GetTipFromObj(commonItemIconUIController);
 			if (tipFromObj2 != null)
 			{
@@ -701,9 +701,9 @@ public class SoulMergeUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnBagItemClick(UIControllerBase _1)
+	private void OnBagItemClick(UIControllerBase p1)
 	{
-		CommonItemIconUIController commonItemIconUIController = _1 as CommonItemIconUIController;
+		CommonItemIconUIController commonItemIconUIController = p1 as CommonItemIconUIController;
 		if (commonItemIconUIController == null || commonItemIconUIController.BagItem == null)
 		{
 			return;
@@ -717,9 +717,9 @@ public class SoulMergeUICtrl : UIControllerBase
 		{
 			foreach (CommonItemIconUIController itemCtrl in m_itemCtrlList)
 			{
-				itemCtrl.ShowFrame(_1: false);
+				itemCtrl.ShowFrame(p1: false);
 			}
-			commonItemIconUIController.ShowFrame(_1: true);
+			commonItemIconUIController.ShowFrame(p1: true);
 			m_curListSoulItem = commonItemIconUIController.BagItem as SoulItemInfo;
 		}
 		if (m_curListSoulItem != null && IsGenerateInstance(m_curListSoulItem.InstanceId))
@@ -734,16 +734,16 @@ public class SoulMergeUICtrl : UIControllerBase
 		OnLeftSoulItemClick(commonItemIconUIController);
 	}
 
-	public static int CompareBool(bool _1, bool _1)
+	public static int CompareBool(bool p1, bool p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			if (!_1)
+			if (!p2)
 			{
 				return -1;
 			}
 		}
-		else if (_1 && !_1)
+		else if (p2 && !p1)
 		{
 			return 1;
 		}
@@ -760,25 +760,25 @@ public class SoulMergeUICtrl : UIControllerBase
 	private void OnFilterBtnCb()
 	{
 		m_sortAndFilterCtrl.Show();
-		m_returnSortBtn.SetActiveSafely(_1: true);
+		m_returnSortBtn.SetActiveSafely(p2: true);
 	}
 
 	private void OnFilterSuitBtnCb()
 	{
 		AudioPlayUtility.PlaySoundIndependently("UI_Characteri_TongHun_Show");
 		m_filterCtrl.Show(null, m_nofilterbagItems);
-		m_returnSortBtn.SetActiveSafely(_1: true);
+		m_returnSortBtn.SetActiveSafely(p2: true);
 	}
 
 	private void OnSortBtnCb()
 	{
 		if (m_sortAndFilterCtrl.mbShow)
 		{
-			m_sortAndFilterCtrl.Close(_1: false);
+			m_sortAndFilterCtrl.Close(p1: false);
 			return;
 		}
 		m_sortAndFilterCtrl.Show();
-		m_returnSortBtn.SetActiveSafely(_1: true);
+		m_returnSortBtn.SetActiveSafely(p2: true);
 	}
 
 	private void OnSortBtnOrderCb()
@@ -792,26 +792,26 @@ public class SoulMergeUICtrl : UIControllerBase
 		{
 			m_uiSortOrderState.SetToUIStateExtra("Down");
 		}
-		ShowSoullist(_1: true);
+		ShowSoullist(p1: true);
 		UpdateSortInfo();
 	}
 
-	private void OnCloseSortItemfilter(UIControllerBase _1)
+	private void OnCloseSortItemfilter(UIControllerBase p1)
 	{
 		CloseHelperPanel();
 	}
 
-	private void CloseHelperPanel(bool _1 = false)
+	private void CloseHelperPanel(bool p1 = false)
 	{
 		if (m_sortAndFilterCtrl.mbShow)
 		{
-			m_sortAndFilterCtrl.Close(_1);
+			m_sortAndFilterCtrl.Close(p1);
 		}
 		if (m_filterCtrl.mbShow)
 		{
-			m_filterCtrl.Close(_1);
+			m_filterCtrl.Close(p1);
 		}
-		m_returnSortBtn.SetActiveSafely(_1: false);
+		m_returnSortBtn.SetActiveSafely(p2: false);
 	}
 
 	public void OnShowMat()
@@ -819,7 +819,7 @@ public class SoulMergeUICtrl : UIControllerBase
 		KeyValuePair<int, ConfigDataSoulRemakeMaterialInfo> keyValuePair = ConfigDataHelper.ConfigDataLoader.GetAllConfigDataSoulRemakeMaterialInfo().FirstOrDefault();
 		if (keyValuePair.Value != null || keyValuePair.Value.MaterialList.Count > 0)
 		{
-			int num = m_playerContext.GamePlayer._0024Qtd(keyValuePair.Value.MaterialList.get_Item(0).ItemId, keyValuePair.Value.MaterialList.get_Item(0).ItemType);
+			int num = m_playerContext.GamePlayer._0024Sud(keyValuePair.Value.MaterialList.get_Item(0).ItemId, keyValuePair.Value.MaterialList.get_Item(0).ItemType);
 			int count = keyValuePair.Value.MaterialList.get_Item(0).Count;
 			ItemGetApproachUITask.StartUITask(keyValuePair.Value.MaterialList.get_Item(0).ItemType, keyValuePair.Value.MaterialList.get_Item(0).ItemId, BelongTask.CurrentIntent, count - num);
 		}
@@ -859,46 +859,46 @@ public class SoulMergeUICtrl : UIControllerBase
 		}
 	}
 
-	public void OnSoulItemCb(InsertSoulIconUIController _1)
+	public void OnSoulItemCb(InsertSoulIconUIController p1)
 	{
-		if (_1 == m_soulRes)
+		if (p1 == m_soulRes)
 		{
-			if (_1.SlotItem != null)
+			if (p1.SlotItem != null)
 			{
-				SoulStoneDesTask soulStoneDesTask = SoulStoneDesTask.StartTask(_1.SlotItem, _1.gameObject);
-				if (_1.SlotItem.InstanceId > 0)
+				SoulStoneDesTask soulStoneDesTask = SoulStoneDesTask.StartTask(p1.SlotItem, p1.gameObject);
+				if (p1.SlotItem.InstanceId > 0)
 				{
 					soulStoneDesTask.OnCloseUI = OnSoulDesClose;
 				}
 			}
 			return;
 		}
-		SetCurrentSlot(_1.SlotIndex);
+		SetCurrentSlot(p1.SlotIndex);
 		AudioPlayUtility.PlaySoundIndependently("UI_Character_BingRen_JingHunSlot_Click");
-		if (_1.SlotItem != null)
+		if (p1.SlotItem != null)
 		{
-			SoulStoneDesTask soulStoneDesTask2 = SoulStoneDesTask.StartTask(null, _1.SlotItem, BelongTask.CurrentIntent, SoulStoneDesTask.ItemForgeMode.SoulMergeMode);
+			SoulStoneDesTask soulStoneDesTask2 = SoulStoneDesTask.StartTask(null, p1.SlotItem, BelongTask.CurrentIntent, SoulStoneDesTask.ItemForgeMode.SoulMergeMode);
 			soulStoneDesTask2.OnUnLoad = OnUninstallBtnCb;
 			soulStoneDesTask2.OnCloseUI = OnSoulDesClose;
 			soulStoneDesTask2.OnDragStep = OnDesDrag;
 		}
 	}
 
-	public void OnLockPropAction(PropertiesId _1)
+	public void OnLockPropAction(PropertiesId p1)
 	{
 		if (m_lockPropertieID < 0)
 		{
-			m_lockPropertieID = (int)_1;
-			m_soulMatProp[0].SetLockProp(_1);
-			m_soulMatProp[1].SetLockProp(_1);
+			m_lockPropertieID = (int)p1;
+			m_soulMatProp[0].SetLockProp(p1);
+			m_soulMatProp[1].SetLockProp(p1);
 		}
-		else if (_1 == (PropertiesId)m_lockPropertieID)
+		else if (p1 == (PropertiesId)m_lockPropertieID)
 		{
 			RefreshLockState();
 		}
 		else
 		{
-			Debug.LogWarning("InValid OnLockPropAction " + _1);
+			Debug.LogWarning("InValid OnLockPropAction " + p1);
 			RefreshLockState();
 		}
 	}
@@ -925,9 +925,9 @@ public class SoulMergeUICtrl : UIControllerBase
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_Soul_insert_tip2);
 		}
-		else if (m_playerContext.GamePlayer._0024XHD(m_curListSoulItem.InstanceId))
+		else if (m_playerContext.GamePlayer._0024ZID(m_curListSoulItem.InstanceId))
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulMergeTip1), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulMergeTip1), () =>
 			{
 				EquipSoulItem();
 			}, null);
@@ -943,7 +943,7 @@ public class SoulMergeUICtrl : UIControllerBase
 		ShowSoulMatSlot(m_slotIndex, m_curListSoulItem);
 		SetCurrentSlot(m_slotIndex);
 		m_curListSoulItem = null;
-		ShowSoullist(_1: true);
+		ShowSoullist(p1: true);
 		UpdateResultInfo(0L);
 	}
 
@@ -952,69 +952,69 @@ public class SoulMergeUICtrl : UIControllerBase
 		AudioPlayUtility.PlaySoundIndependently("UI_Character_BingRen_ZhuHun_Uninstall");
 		ShowSoulMatSlot(m_slotIndex, null);
 		UpdateResultInfo(0L);
-		ShowSoullist(_1: true);
+		ShowSoullist(p1: true);
 	}
 
-	private void OnSoulDesClose(PointerEventData _1)
+	private void OnSoulDesClose(PointerEventData p1)
 	{
 		UpdateItemCtrlLockState();
-		if (_1 != null && _1.pointerCurrentRaycast.gameObject != null)
+		if (p1 != null && p1.pointerCurrentRaycast.gameObject != null)
 		{
-			StartCoroutine(DelayAutoClick(_1));
+			StartCoroutine(DelayAutoClick(p1));
 		}
 	}
 
-	private IEnumerator DelayAutoClick(PointerEventData _1)
+	private IEnumerator DelayAutoClick(PointerEventData p1)
 	{
 		yield return 1;
-		if (_1 == null || !(_1.pointerCurrentRaycast.gameObject != null))
+		if (p1 == null || !(p1.pointerCurrentRaycast.gameObject != null))
 		{
 			yield break;
 		}
 		mRCastResults.Clear();
-		EventSystem.current.RaycastAll(_1, mRCastResults);
+		EventSystem.current.RaycastAll(p1, mRCastResults);
 		for (int i = 0; i < mRCastResults.Count; i++)
 		{
 			if (mRCastResults.get_Item(i).gameObject != null)
 			{
-				AutoClickComponent.Click(mRCastResults.get_Item(i).gameObject, _1);
+				AutoClickComponent.Click(mRCastResults.get_Item(i).gameObject, p1);
 				break;
 			}
 		}
 	}
 
-	private void OnDesDrag(PointerEventData _1, int _1)
+	private void OnDesDrag(PointerEventData p1, int p2)
 	{
-		if (_1 == null || !(_1.pointerCurrentRaycast.gameObject != null))
+		if (p1 == null || !(p1.pointerCurrentRaycast.gameObject != null))
 		{
 			return;
 		}
 		mRCastResults.Clear();
 		if (EventSystem.current != null)
 		{
-			EventSystem.current.RaycastAll(_1, mRCastResults);
+			EventSystem.current.RaycastAll(p1, mRCastResults);
 			for (int i = 0; i < mRCastResults.Count; i++)
 			{
 				if (mRCastResults.get_Item(i).gameObject == m_loopScrollView.gameObject)
 				{
-					switch (_1)
+					switch (p2)
 					{
 					case -1:
-						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, _1, ExecuteEvents.beginDragHandler);
+						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, p1, ExecuteEvents.beginDragHandler);
 						break;
 					case 0:
-						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, _1, ExecuteEvents.dragHandler);
+						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, p1, ExecuteEvents.dragHandler);
 						break;
 					case 1:
-						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, _1, ExecuteEvents.endDragHandler);
+						ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, p1, ExecuteEvents.endDragHandler);
 						break;
 					}
 				}
 			}
 		}
-		else if (_1 == 1)
+		else if (p2 == 1)
 		{
-			ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, _1, ExecuteEvents.endDragHandler);
+			ExecuteEvents.ExecuteHierarchy(m_loopScrollView.gameObject, p1, ExecuteEvents.endDragHandler);
 		}
 	}
 
@@ -1038,64 +1038,64 @@ public class SoulMergeUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnFilterClose(bool _1)
+	private void OnFilterClose(bool p1)
 	{
 		m_txtfilterBtn.text = (m_filterCtrl.IsSelectionEmpty() ? m_originFilterText : m_filterCtrl.GetShowNameString());
-		m_returnSortBtn.SetActiveSafely(_1: false);
-		if (_1)
+		m_returnSortBtn.SetActiveSafely(p2: false);
+		if (p1)
 		{
-			ShowSoullist(_1: true);
-			SaveSuhunLocalData(!IsMergeUI, _1: false);
+			ShowSoullist(p1: true);
+			SaveSuhunLocalData(!IsMergeUI, p2: false);
 		}
 	}
 
-	private void OnFilterItemWatch(ConfigDataSoulSuitInfo _1, List<SoulItemInfo> _1)
+	private void OnFilterItemWatch(ConfigDataSoulSuitInfo p1, List<SoulItemInfo> p2)
 	{
 		if (EventOnWatchSoulGetApproach != null)
 		{
-			EventOnWatchSoulGetApproach(_1, _1);
+			EventOnWatchSoulGetApproach(p1, p2);
 		}
 	}
 
 	private void OnFilterItemClose()
 	{
-		m_returnSortBtn.SetActiveSafely(_1: false);
-		ShowSoullist(_1: true);
+		m_returnSortBtn.SetActiveSafely(p2: false);
+		ShowSoullist(p1: true);
 		if (m_mergeUIType == SoulMergeUITask.SoulMergeUIType.Su)
 		{
 			m_suHunCtrl.UpdateMaterialState(m_suhunData, m_suhunLocalFilterData);
-			SaveSuhunLocalData(!IsMergeUI, _1: false);
+			SaveSuhunLocalData(!IsMergeUI, p2: false);
 		}
 	}
 
 	private void OnSortSel()
 	{
 		CloseHelperPanel();
-		ShowSoullist(_1: true);
+		ShowSoullist(p1: true);
 		UpdateSortInfo();
 	}
 
-	public static bool CanAddToShowListOfSuHun(SoulItemInfo _1)
+	public static bool CanAddToShowListOfSuHun(SoulItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1.ItemConfig.Rarity != Rarity.Rarity_SSR)
+		if (p1.ItemConfig.Rarity != Rarity.Rarity_SSR)
 		{
 			return false;
 		}
-		if (_1.Level > 1)
+		if (p1.Level > 1)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private void UpdateLeftPanel(bool _1)
+	private void UpdateLeftPanel(bool p1)
 	{
-		CloseHelperPanel(_1: true);
-		m_returnSortBtn.SetActiveSafely(_1: false);
+		CloseHelperPanel(p1: true);
+		m_returnSortBtn.SetActiveSafely(p2: false);
 		if (m_isAscend == -1)
 		{
 			m_uiSortOrderState.SetToUIStateExtra("Up");
@@ -1104,7 +1104,7 @@ public class SoulMergeUICtrl : UIControllerBase
 		{
 			m_uiSortOrderState.SetToUIStateExtra("Down");
 		}
-		ShowSoullist(_1);
+		ShowSoullist(p1);
 	}
 
 	private void UpdateSuHunRightPanel()
@@ -1132,10 +1132,10 @@ public class SoulMergeUICtrl : UIControllerBase
 		m_suHunStateBtn.onClick.AddListener(OnSuHunLableAllBtnClick);
 	}
 
-	private void OnLeftSoulItemClick(CommonItemIconUIController _1)
+	private void OnLeftSoulItemClick(CommonItemIconUIController p1)
 	{
-		SoulItemInfo soulItemInfo = _1.BagItem as SoulItemInfo;
-		bool num = IsMergeUI && CanSetToCurrentSlot(soulItemInfo);
+		SoulItemInfo p2 = p1.BagItem as SoulItemInfo;
+		bool num = IsMergeUI && CanSetToCurrentSlot(p2);
 		bool flag = !IsMergeUI && m_suhunData.MaterialCount() == 0;
 		bool flag2 = !IsMergeUI && m_suhunData.MaterialCount() > 0;
 		if (num)
@@ -1154,7 +1154,7 @@ public class SoulMergeUICtrl : UIControllerBase
 		}
 		else
 		{
-			SoulStoneDesTask.StartTask(m_curListSoulItem, _1.gameObject).OnCloseUI = OnSoulDesClose;
+			SoulStoneDesTask.StartTask(m_curListSoulItem, p1.gameObject).OnCloseUI = OnSoulDesClose;
 		}
 		if (flag2)
 		{
@@ -1162,22 +1162,22 @@ public class SoulMergeUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnSuhunRightItemTipClick(CommonItemIconUIController _1)
+	private void OnSuhunRightItemTipClick(CommonItemIconUIController p1)
 	{
-		SoulStoneDesTask.StartTask(_1.BagItem as SoulItemInfo, _1.gameObject, SoulStoneDesTask.ItemForgeMode.SoulTipRwdMode).OnCloseUI = OnSoulDesClose;
+		SoulStoneDesTask.StartTask(p1.BagItem as SoulItemInfo, p1.gameObject, SoulStoneDesTask.ItemForgeMode.SoulTipRwdMode).OnCloseUI = OnSoulDesClose;
 	}
 
-	private void SuHunLeftItemFillOtherInfo(CommonItemIconUIController _1)
+	private void SuHunLeftItemFillOtherInfo(CommonItemIconUIController p1)
 	{
-		if (_1.BagItem is SoulItemInfo soulItemInfo)
+		if (p1.BagItem is SoulItemInfo soulItemInfo)
 		{
 			bool num = m_suhunData.MaterialCount() > 0 && IsCurrenOperateType(soulItemInfo);
 			SoulFilterPlanFilterUIUtil.GetFilterKeepPropIds(m_sortAndFilterCtrl.FilterPlanData.DicFilterValues, ref m_keepPropIdList);
 			bool flag = num || m_keepPropIdList.Count > 0;
-			_1.m_suHunDummy.SetActiveSafely(flag);
+			p1.m_suHunDummy.SetActiveSafely(flag);
 			if (flag)
 			{
-				PropertySuHunCtrl.SuHunItemFillPropGroup(_1, m_suhunData.MarkPropList, m_keepPropIdList, m_suhunData.HaveMaterial(soulItemInfo.InstanceId));
+				PropertySuHunCtrl.SuHunItemFillPropGroup(p1, m_suhunData.MarkPropList, m_keepPropIdList, m_suhunData.HaveMaterial(soulItemInfo.InstanceId));
 			}
 		}
 	}
@@ -1195,12 +1195,12 @@ public class SoulMergeUICtrl : UIControllerBase
 				return;
 			}
 			bool flag = !m_suhunData.HaveMaterial(m_curListSoulItem.InstanceId);
-			bool flag2 = m_playerContext.GamePlayer._0024XHD(m_curListSoulItem.InstanceId);
+			bool flag2 = m_playerContext.GamePlayer._0024ZID(m_curListSoulItem.InstanceId);
 			bool flag3 = false;
 			List<SoulPlanInfo> list = null;
 			if (!flag2 & flag)
 			{
-				list = m_playerContext.GamePlayer._0024Sae(m_curListSoulItem.InstanceId);
+				list = m_playerContext.GamePlayer._0024Ube(m_curListSoulItem.InstanceId);
 				if (list != null && list.Count > 0)
 				{
 					flag3 = true;
@@ -1210,14 +1210,14 @@ public class SoulMergeUICtrl : UIControllerBase
 			{
 				if (flag2)
 				{
-					MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulDuanHunTip1), () =>
+					MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulDuanHunTip1), () =>
 					{
 						ChangeSuHunItem(m_curListSoulItem);
 					}, null);
 				}
 				else if (flag3)
 				{
-					MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name), () =>
+					MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulSetTip8), list.get_Item(0).m_name), () =>
 					{
 						ChangeSuHunItem(m_curListSoulItem);
 					}, null);
@@ -1230,16 +1230,16 @@ public class SoulMergeUICtrl : UIControllerBase
 		}
 	}
 
-	private void ChangeSuHunItem(SoulItemInfo _1)
+	private void ChangeSuHunItem(SoulItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		bool flag = false;
-		if (m_suhunData.HaveMaterial(_1.InstanceId))
+		bool p2 = false;
+		if (m_suhunData.HaveMaterial(p1.InstanceId))
 		{
-			DelSuHunItem(_1);
+			DelSuHunItem(p1);
 		}
 		else
 		{
@@ -1248,19 +1248,19 @@ public class SoulMergeUICtrl : UIControllerBase
 				return;
 			}
 			AudioPlayUtility.PlaySoundIndependently("UI_Character_BingRen_ZhuHun_Install");
-			flag = m_suhunData.MaterialCount() == 0;
-			m_suhunData.AddMaterial(_1.InstanceId);
+			p2 = m_suhunData.MaterialCount() == 0;
+			m_suhunData.AddMaterial(p1.InstanceId);
 		}
-		UpdateSuHun(_1: false, flag);
+		UpdateSuHun(p1: false, p2);
 	}
 
-	private void DelSuHunItem(SoulItemInfo _1)
+	private void DelSuHunItem(SoulItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			AudioPlayUtility.PlaySoundIndependently("UI_Character_BingRen_ZhuHun_Install");
-			m_suhunData.DelMaterial(_1.InstanceId);
-			UpdateSuHun(false, false);
+			m_suhunData.DelMaterial(p1.InstanceId);
+			UpdateSuHun(p1: false, p2: false);
 		}
 	}
 
@@ -1296,18 +1296,18 @@ public class SoulMergeUICtrl : UIControllerBase
 	private void OnModeChangeButtonClick()
 	{
 		m_suhunData.ChangMode(!m_suhunData.IsSlimMode);
-		UpdateSuHun(false, false);
+		UpdateSuHun(p1: false, p2: false);
 	}
 
-	private void OnLockPropButtonClick(PropertiesId _1)
+	private void OnLockPropButtonClick(PropertiesId p1)
 	{
-		bool flag = m_suhunData.IsPropLock(_1);
+		bool flag = m_suhunData.IsPropLock(p1);
 		if (!flag && m_suhunData.IsPropLockFull())
 		{
 			TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_SoulSuHunMaxPropCount.GetString(), m_suhunData.GetMaxLockCount()));
 			return;
 		}
-		if (!flag && !m_suhunData.CanPropLock(_1))
+		if (!flag && !m_suhunData.CanPropLock(p1))
 		{
 			if (m_suhunData.IsPropLockFull())
 			{
@@ -1320,10 +1320,10 @@ public class SoulMergeUICtrl : UIControllerBase
 			return;
 		}
 		bool flag2 = false;
-		if ((!flag) ? m_suhunData.AddLockProp(_1) : m_suhunData.DelLockProp(_1))
+		if ((!flag) ? m_suhunData.AddLockProp(p1) : m_suhunData.DelLockProp(p1))
 		{
 			AudioPlayUtility.PlaySoundIndependently("UI_Character_BingRen_ZhuHun_Install");
-			UpdateSuHun(false, false);
+			UpdateSuHun(p1: false, p2: false);
 		}
 	}
 
@@ -1338,7 +1338,7 @@ public class SoulMergeUICtrl : UIControllerBase
 	private void OnClearSuhunSelectBtnClick()
 	{
 		m_suhunData.Init();
-		UpdateSuHun(false, false);
+		UpdateSuHun(p1: false, p2: false);
 	}
 
 	private void OnSuHunLableAllBtnClick()
@@ -1364,9 +1364,9 @@ public class SoulMergeUICtrl : UIControllerBase
 			return;
 		}
 		ItemLabelNetTask itemLabelNetTask = new ItemLabelNetTask(list, label);
-		itemLabelNetTask.EventOnStop += (Task task) =>
+		itemLabelNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is ItemLabelNetTask { IsNetworkError: false } itemLabelNetTask2)
+			if (p1 is ItemLabelNetTask { IsNetworkError: false } itemLabelNetTask2)
 			{
 				if (itemLabelNetTask2.Result == 0)
 				{
@@ -1386,22 +1386,22 @@ public class SoulMergeUICtrl : UIControllerBase
 		itemLabelNetTask.Start();
 	}
 
-	private void OnItemGetApproach(int _1, int _1)
+	private void OnItemGetApproach(int p1, int p2)
 	{
 		if (EventOnItemGetApproach != null)
 		{
-			EventOnItemGetApproach(_1, _1);
+			EventOnItemGetApproach(p1, p2);
 		}
 	}
 
-	private void OnQuickInputConfirm(List<SoulItemInfo> _1, List<PropertiesId> _1)
+	private void OnQuickInputConfirm(List<SoulItemInfo> p1, List<PropertiesId> p2)
 	{
-		m_suhunData.QuickInputMaterialAndProp(_1, _1);
-		int num = _1?.Count ?? 0;
+		m_suhunData.QuickInputMaterialAndProp(p1, p2);
+		int num = p2?.Count ?? 0;
 		bool flag = false;
 		for (int i = 0; i < num; i++)
 		{
-			if (!m_suhunData.LockPropList().Contains((int)_1.get_Item(i)))
+			if (!m_suhunData.LockPropList().Contains((int)p2.get_Item(i)))
 			{
 				flag = true;
 				break;
@@ -1412,59 +1412,59 @@ public class SoulMergeUICtrl : UIControllerBase
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SoulDuanHunTip2);
 		}
 		m_curListSoulItem = null;
-		UpdateSuHun(false, true);
+		UpdateSuHun(p1: false, p2: true);
 	}
 
-	private void ChangeToggleState(bool _1)
+	private void ChangeToggleState(bool p1)
 	{
-		bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Suhun, _1: false);
+		bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Suhun, p2: false);
 		m_suHunButton.SetActiveSafely(flag);
-		if (!_1 && !flag)
+		if (!p1 && !flag)
 		{
-			_1 = true;
+			p1 = true;
 		}
-		m_mergeUIType = ((!_1) ? SoulMergeUITask.SoulMergeUIType.Su : SoulMergeUITask.SoulMergeUIType.Merge);
-		m_filterCtrl.IsShowSuhunGroup = !_1;
-		m_toggleCtrl.SetToUIStateExtra(_1 ? "HeHun" : "SuHun", true, false);
+		m_mergeUIType = ((!p1) ? SoulMergeUITask.SoulMergeUIType.Su : SoulMergeUITask.SoulMergeUIType.Merge);
+		m_filterCtrl.IsShowSuhunGroup = !p1;
+		m_toggleCtrl.SetToUIStateExtra(p1 ? "HeHun" : "SuHun", p2: true, p3: false);
 	}
 
-	private bool IsGenerateInstance(long _1)
+	private bool IsGenerateInstance(long p1)
 	{
-		if (_1 != m_resInstanceID)
+		if (p1 != m_resInstanceID)
 		{
-			return _1 == m_suhunData.m_resultInstanceID;
+			return p1 == m_suhunData.m_resultInstanceID;
 		}
 		return true;
 	}
 
-	private void ClearGenerateInstance(long _1)
+	private void ClearGenerateInstance(long p1)
 	{
-		if (m_resInstanceID == _1)
+		if (m_resInstanceID == p1)
 		{
 			m_resInstanceID = 0L;
 		}
-		if (m_suhunData.m_resultInstanceID == _1)
+		if (m_suhunData.m_resultInstanceID == p1)
 		{
 			m_suhunData.m_resultInstanceID = 0L;
 		}
 	}
 
-	private bool IsDark(SoulItemInfo _1)
+	private bool IsDark(SoulItemInfo p1)
 	{
 		if (IsMergeUI)
 		{
-			if (IsCurrenOperateType(_1))
+			if (IsCurrenOperateType(p1))
 			{
-				return GameStaticVar.gamePlayer._0024XHD(_1.InstanceId);
+				return GameStaticVar.gamePlayer._0024ZID(p1.InstanceId);
 			}
 			return true;
 		}
-		return !IsCurrenOperateType(_1);
+		return !IsCurrenOperateType(p1);
 	}
 
-	private bool IsCurrenOperateType(SoulItemInfo _1)
+	private bool IsCurrenOperateType(SoulItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
@@ -1474,11 +1474,11 @@ public class SoulMergeUICtrl : UIControllerBase
 			{
 				if (m_soulMatIcon[i].SlotItem != null)
 				{
-					if (m_soulMatIcon[i].SlotItem.Config.SuitGroupId != _1.Config.SuitGroupId)
+					if (m_soulMatIcon[i].SlotItem.Config.SuitGroupId != p1.Config.SuitGroupId)
 					{
 						return false;
 					}
-					if (m_soulMatIcon[i].SlotItem.Config.SoulType != _1.Config.SoulType)
+					if (m_soulMatIcon[i].SlotItem.Config.SoulType != p1.Config.SoulType)
 					{
 						return false;
 					}
@@ -1487,32 +1487,32 @@ public class SoulMergeUICtrl : UIControllerBase
 		}
 		else if (m_suhunData.MaterialCount() > 0)
 		{
-			long num = m_suhunData.MaterialList.get_Item(0);
-			SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024JhD<SoulItemInfo>(num);
+			long p2 = m_suhunData.MaterialList.get_Item(0);
+			SoulItemInfo soulItemInfo = GameStaticVar.gamePlayer._0024LiD<SoulItemInfo>(p2);
 			if (soulItemInfo == null)
 			{
-				Debug.LogError("ERROR: suhun material insid= not in itembag " + num);
+				Debug.LogError("ERROR: suhun material insid= not in itembag " + p2);
 				return false;
 			}
-			if (soulItemInfo.Config.SuitGroupId == _1.Config.SuitGroupId)
+			if (soulItemInfo.Config.SuitGroupId == p1.Config.SuitGroupId)
 			{
-				return soulItemInfo.Config.SoulType == _1.Config.SoulType;
+				return soulItemInfo.Config.SoulType == p1.Config.SoulType;
 			}
 			return false;
 		}
 		return true;
 	}
 
-	public void SaveSuhunLocalData(bool _1, bool _1)
+	public void SaveSuhunLocalData(bool p1, bool p2)
 	{
 		if (m_suhunLocalFilterData != null)
 		{
-			if (_1)
+			if (p1)
 			{
 				m_suhunLocalFilterData.SetFilterValues(m_sortAndFilterCtrl.FilterPlanData.DicFilterValues);
 				m_suhunLocalFilterData.SetSoulTypeIds(m_filterCtrl.GetSelectIds());
 			}
-			if (_1)
+			if (p2)
 			{
 				LocalUserConfig.Instance.SaveSuHunData(m_suhunData, m_suhunLocalFilterData, m_suhunLocalFilterData.SoulTypeIds);
 				m_suhunLocalFilterData = null;

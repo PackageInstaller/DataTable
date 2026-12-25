@@ -163,18 +163,18 @@ public sealed class ProWeaponInstanceInfo : IMessage<ProWeaponInstanceInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ProWeaponInstanceInfo(ProWeaponInstanceInfo _1)
+	public ProWeaponInstanceInfo(ProWeaponInstanceInfo p1)
 		: this()
 	{
-		Charid_ = _1.Charid_;
-		EnhanceLevel_ = _1.EnhanceLevel_;
-		Grade_ = _1.Grade_;
-		Soul1_ = ((_1.Soul1_ != null) ? _1.Soul1_.Clone() : null);
-		Soul2_ = ((_1.Soul2_ != null) ? _1.Soul2_.Clone() : null);
-		Soul3_ = ((_1.Soul3_ != null) ? _1.Soul3_.Clone() : null);
-		WeaponId_ = _1.WeaponId_;
-		OutSideEnhanceInfo_ = ((_1.OutSideEnhanceInfo_ != null) ? _1.OutSideEnhanceInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Charid_ = p1.Charid_;
+		EnhanceLevel_ = p1.EnhanceLevel_;
+		Grade_ = p1.Grade_;
+		Soul1_ = ((p1.Soul1_ != null) ? p1.Soul1_.Clone() : null);
+		Soul2_ = ((p1.Soul2_ != null) ? p1.Soul2_.Clone() : null);
+		Soul3_ = ((p1.Soul3_ != null) ? p1.Soul3_.Clone() : null);
+		WeaponId_ = p1.WeaponId_;
+		OutSideEnhanceInfo_ = ((p1.OutSideEnhanceInfo_ != null) ? p1.OutSideEnhanceInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class ProWeaponInstanceInfo : IMessage<ProWeaponInstanceInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProWeaponInstanceInfo);
+		return Equals(p1 as ProWeaponInstanceInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProWeaponInstanceInfo _1)
+	public bool Equals(ProWeaponInstanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Charid != _1.Charid)
+		if (Charid != p1.Charid)
 		{
 			return false;
 		}
-		if (EnhanceLevel != _1.EnhanceLevel)
+		if (EnhanceLevel != p1.EnhanceLevel)
 		{
 			return false;
 		}
-		if (Grade != _1.Grade)
+		if (Grade != p1.Grade)
 		{
 			return false;
 		}
-		if (!object.Equals(Soul1, _1.Soul1))
+		if (!object.Equals(Soul1, p1.Soul1))
 		{
 			return false;
 		}
-		if (!object.Equals(Soul2, _1.Soul2))
+		if (!object.Equals(Soul2, p1.Soul2))
 		{
 			return false;
 		}
-		if (!object.Equals(Soul3, _1.Soul3))
+		if (!object.Equals(Soul3, p1.Soul3))
 		{
 			return false;
 		}
-		if (WeaponId != _1.WeaponId)
+		if (WeaponId != p1.WeaponId)
 		{
 			return false;
 		}
-		if (!object.Equals(OutSideEnhanceInfo, _1.OutSideEnhanceInfo))
+		if (!object.Equals(OutSideEnhanceInfo, p1.OutSideEnhanceInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,51 +285,51 @@ public sealed class ProWeaponInstanceInfo : IMessage<ProWeaponInstanceInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Charid != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Charid);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Charid);
 		}
 		if (EnhanceLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EnhanceLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EnhanceLevel);
 		}
 		if (Grade != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Grade);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Grade);
 		}
 		if (Soul1_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(Soul1);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(Soul1);
 		}
 		if (Soul2_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(Soul2);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(Soul2);
 		}
 		if (Soul3_ != null)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteMessage(Soul3);
+			p1.WriteRawTag(58);
+			p1.WriteMessage(Soul3);
 		}
 		if (WeaponId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(WeaponId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(WeaponId);
 		}
 		if (OutSideEnhanceInfo_ != null)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteMessage(OutSideEnhanceInfo);
+			p1.WriteRawTag(74);
+			p1.WriteMessage(OutSideEnhanceInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,113 +377,113 @@ public sealed class ProWeaponInstanceInfo : IMessage<ProWeaponInstanceInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProWeaponInstanceInfo _1)
+	public void MergeFrom(ProWeaponInstanceInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Charid != 0)
+		if (p1.Charid != 0)
 		{
-			Charid = _1.Charid;
+			Charid = p1.Charid;
 		}
-		if (_1.EnhanceLevel != 0)
+		if (p1.EnhanceLevel != 0)
 		{
-			EnhanceLevel = _1.EnhanceLevel;
+			EnhanceLevel = p1.EnhanceLevel;
 		}
-		if (_1.Grade != 0)
+		if (p1.Grade != 0)
 		{
-			Grade = _1.Grade;
+			Grade = p1.Grade;
 		}
-		if (_1.Soul1_ != null)
+		if (p1.Soul1_ != null)
 		{
 			if (Soul1_ == null)
 			{
 				Soul1_ = new ProBagItemInfo();
 			}
-			Soul1.MergeFrom(_1.Soul1);
+			Soul1.MergeFrom(p1.Soul1);
 		}
-		if (_1.Soul2_ != null)
+		if (p1.Soul2_ != null)
 		{
 			if (Soul2_ == null)
 			{
 				Soul2_ = new ProBagItemInfo();
 			}
-			Soul2.MergeFrom(_1.Soul2);
+			Soul2.MergeFrom(p1.Soul2);
 		}
-		if (_1.Soul3_ != null)
+		if (p1.Soul3_ != null)
 		{
 			if (Soul3_ == null)
 			{
 				Soul3_ = new ProBagItemInfo();
 			}
-			Soul3.MergeFrom(_1.Soul3);
+			Soul3.MergeFrom(p1.Soul3);
 		}
-		if (_1.WeaponId != 0)
+		if (p1.WeaponId != 0)
 		{
-			WeaponId = _1.WeaponId;
+			WeaponId = p1.WeaponId;
 		}
-		if (_1.OutSideEnhanceInfo_ != null)
+		if (p1.OutSideEnhanceInfo_ != null)
 		{
 			if (OutSideEnhanceInfo_ == null)
 			{
 				OutSideEnhanceInfo_ = new ProWeaponOutSideEnhanceInfo();
 			}
-			OutSideEnhanceInfo.MergeFrom(_1.OutSideEnhanceInfo);
+			OutSideEnhanceInfo.MergeFrom(p1.OutSideEnhanceInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Charid = _1.ReadInt32();
+				Charid = p1.ReadInt32();
 				break;
 			case 24u:
-				EnhanceLevel = _1.ReadInt32();
+				EnhanceLevel = p1.ReadInt32();
 				break;
 			case 32u:
-				Grade = _1.ReadInt32();
+				Grade = p1.ReadInt32();
 				break;
 			case 42u:
 				if (Soul1_ == null)
 				{
 					Soul1_ = new ProBagItemInfo();
 				}
-				_1.ReadMessage(Soul1_);
+				p1.ReadMessage(Soul1_);
 				break;
 			case 50u:
 				if (Soul2_ == null)
 				{
 					Soul2_ = new ProBagItemInfo();
 				}
-				_1.ReadMessage(Soul2_);
+				p1.ReadMessage(Soul2_);
 				break;
 			case 58u:
 				if (Soul3_ == null)
 				{
 					Soul3_ = new ProBagItemInfo();
 				}
-				_1.ReadMessage(Soul3_);
+				p1.ReadMessage(Soul3_);
 				break;
 			case 64u:
-				WeaponId = _1.ReadInt32();
+				WeaponId = p1.ReadInt32();
 				break;
 			case 74u:
 				if (OutSideEnhanceInfo_ == null)
 				{
 					OutSideEnhanceInfo_ = new ProWeaponOutSideEnhanceInfo();
 				}
-				_1.ReadMessage(OutSideEnhanceInfo_);
+				p1.ReadMessage(OutSideEnhanceInfo_);
 				break;
 			}
 		}

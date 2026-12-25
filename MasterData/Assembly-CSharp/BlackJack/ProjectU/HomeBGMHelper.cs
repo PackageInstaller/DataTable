@@ -10,31 +10,31 @@ public static class HomeBGMHelper
 {
 	public static bool PlayHomeBGM()
 	{
-		int num = GameStaticVar.gamePlayer._0024ibe();
-		Debug.Log("PlayHomeBGM: id " + num);
-		return PlayBGM(num);
+		int p = GameStaticVar.gamePlayer._0024kce();
+		Debug.Log("PlayHomeBGM: id " + p);
+		return PlayBGM(p);
 	}
 
-	public static bool PlayBGM(int _1)
+	public static bool PlayBGM(int p1)
 	{
-		return PlayBGM(ConfigDataLoader.Instance.GetConfigDataBgmSongInfo(_1));
+		return PlayBGM(ConfigDataLoader.Instance.GetConfigDataBgmSongInfo(p1));
 	}
 
-	public static bool PlayBGM(ConfigDataBgmSongInfo _1)
+	public static bool PlayBGM(ConfigDataBgmSongInfo p1)
 	{
-		if (_1 != null && !string.IsNullOrEmpty(_1.MusicRes))
+		if (p1 != null && !string.IsNullOrEmpty(p1.MusicRes))
 		{
-			AudioPlayUtility.PlayBackGroundMusic(_1.MusicRes);
+			AudioPlayUtility.PlayBackGroundMusic(p1.MusicRes);
 			return true;
 		}
 		return false;
 	}
 
-	public static bool IsBGMUnlock(ConfigDataBgmSongInfo _1)
+	public static bool IsBGMUnlock(ConfigDataBgmSongInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			return GameStaticVar.gamePlayer._0024Gbe().Contains(_1.ID);
+			return GameStaticVar.gamePlayer._0024Ice().Contains(p1.ID);
 		}
 		return false;
 	}
@@ -44,38 +44,38 @@ public static class HomeBGMHelper
 		TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HomeBGMLoc01);
 	}
 
-	public static string GetLocName(this ConfigDataBgmSongInfo _1)
+	public static string GetLocName(this ConfigDataBgmSongInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			return ConfigDataUtils._0024MGb(_1.NameLocKey);
+			return ConfigDataUtils._0024Shb(p1.NameLocKey);
 		}
 		return string.Empty;
 	}
 
-	public static string GetLocSinger(this ConfigDataBgmSongInfo _1)
+	public static string GetLocSinger(this ConfigDataBgmSongInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			return ConfigDataUtils._0024MGb(_1.DetailSingerLoc);
+			return ConfigDataUtils._0024Shb(p1.DetailSingerLoc);
 		}
 		return string.Empty;
 	}
 
-	public static string GetLocCompose(this ConfigDataBgmSongInfo _1)
+	public static string GetLocCompose(this ConfigDataBgmSongInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			return ConfigDataUtils._0024MGb(_1.DetailComposeLoc);
+			return ConfigDataUtils._0024Shb(p1.DetailComposeLoc);
 		}
 		return string.Empty;
 	}
 
-	public static string GetLocHero(this ConfigDataBgmSongInfo _1)
+	public static string GetLocHero(this ConfigDataBgmSongInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			return ConfigDataUtils._0024MGb(_1.DetailHeroLoc);
+			return ConfigDataUtils._0024Shb(p1.DetailHeroLoc);
 		}
 		return string.Empty;
 	}

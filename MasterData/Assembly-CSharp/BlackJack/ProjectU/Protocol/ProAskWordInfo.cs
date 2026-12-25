@@ -78,13 +78,13 @@ public sealed class ProAskWordInfo : IMessage<ProAskWordInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public ProAskWordInfo(ProAskWordInfo _1)
+	public ProAskWordInfo(ProAskWordInfo p1)
 		: this()
 	{
-		PlayerUserId_ = _1.PlayerUserId_;
-		UserSummary_ = ((_1.UserSummary_ != null) ? _1.UserSummary_.Clone() : null);
-		AskWordId_ = _1.AskWordId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PlayerUserId_ = p1.PlayerUserId_;
+		UserSummary_ = ((p1.UserSummary_ != null) ? p1.UserSummary_.Clone() : null);
+		AskWordId_ = p1.AskWordId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProAskWordInfo : IMessage<ProAskWordInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProAskWordInfo);
+		return Equals(p1 as ProAskWordInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProAskWordInfo _1)
+	public bool Equals(ProAskWordInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PlayerUserId != _1.PlayerUserId)
+		if (PlayerUserId != p1.PlayerUserId)
 		{
 			return false;
 		}
-		if (!object.Equals(UserSummary, _1.UserSummary))
+		if (!object.Equals(UserSummary, p1.UserSummary))
 		{
 			return false;
 		}
-		if (AskWordId != _1.AskWordId)
+		if (AskWordId != p1.AskWordId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProAskWordInfo : IMessage<ProAskWordInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PlayerUserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(PlayerUserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(PlayerUserId);
 		}
 		if (UserSummary_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(UserSummary);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(UserSummary);
 		}
 		if (AskWordId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(AskWordId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(AskWordId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class ProAskWordInfo : IMessage<ProAskWordInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProAskWordInfo _1)
+	public void MergeFrom(ProAskWordInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.PlayerUserId.Length != 0)
+		if (p1.PlayerUserId.Length != 0)
 		{
-			PlayerUserId = _1.PlayerUserId;
+			PlayerUserId = p1.PlayerUserId;
 		}
-		if (_1.UserSummary_ != null)
+		if (p1.UserSummary_ != null)
 		{
 			if (UserSummary_ == null)
 			{
 				UserSummary_ = new ProUserSummary();
 			}
-			UserSummary.MergeFrom(_1.UserSummary);
+			UserSummary.MergeFrom(p1.UserSummary);
 		}
-		if (_1.AskWordId != 0)
+		if (p1.AskWordId != 0)
 		{
-			AskWordId = _1.AskWordId;
+			AskWordId = p1.AskWordId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				PlayerUserId = _1.ReadString();
+				PlayerUserId = p1.ReadString();
 				break;
 			case 18u:
 				if (UserSummary_ == null)
 				{
 					UserSummary_ = new ProUserSummary();
 				}
-				_1.ReadMessage(UserSummary_);
+				p1.ReadMessage(UserSummary_);
 				break;
 			case 24u:
-				AskWordId = _1.ReadInt32();
+				AskWordId = p1.ReadInt32();
 				break;
 			}
 		}

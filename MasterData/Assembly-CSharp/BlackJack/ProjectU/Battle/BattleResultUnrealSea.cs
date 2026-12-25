@@ -20,9 +20,9 @@ public class BattleResultUnrealSea : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelId = GameStaticVar.gamePlayer._0024IJd(0);
-		m_activityId = GameStaticVar.gamePlayer._0024IJd(1);
-		m_enterParam = GameStaticVar.gamePlayer._0024IJd(3);
+		m_levelId = GameStaticVar.gamePlayer._0024KKd(0);
+		m_activityId = GameStaticVar.gamePlayer._0024KKd(1);
+		m_enterParam = GameStaticVar.gamePlayer._0024KKd(3);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -84,18 +84,18 @@ public class BattleResultUnrealSea : BattleResultLocal
 		return true;
 	}
 
-	protected virtual void OnNetTaskEnd(Task _1)
+	protected virtual void OnNetTaskEnd(Task p1)
 	{
-		int[] array = GameStaticVar.gamePlayer._0024jJd();
+		int[] array = GameStaticVar.gamePlayer._0024lKd();
 		array[3] = m_enterParam;
-		GameStaticVar.gamePlayer._0024JJd(BattleType.BattleType_UnrealSea, array);
-		UnrealSeaBattleStartNetTask unrealSeaBattleStartNetTask = _1 as UnrealSeaBattleStartNetTask;
+		GameStaticVar.gamePlayer._0024LKd(BattleType.BattleType_UnrealSea, array);
+		UnrealSeaBattleStartNetTask unrealSeaBattleStartNetTask = p1 as UnrealSeaBattleStartNetTask;
 		HandleRestartBattleNetTask(unrealSeaBattleStartNetTask.IsNetworkError, unrealSeaBattleStartNetTask.Result);
 	}
 
 	protected override bool IsLevelCompleted()
 	{
-		return GameStaticVar.gamePlayer._0024ozD(m_levelId);
+		return GameStaticVar.gamePlayer._0024qae(m_levelId);
 	}
 
 	private bool IsSectionCompleted()
@@ -104,7 +104,7 @@ public class BattleResultUnrealSea : BattleResultLocal
 		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ((configDataUnrealSeaLevelInfo != null && configDataUnrealSeaLevelInfo.Belong != null) ? configDataUnrealSeaLevelInfo.Belong.Belong : null);
 		if (configDataUnrealSeaInfo != null && GameStaticVar.gamePlayer != null)
 		{
-			return GameStaticVar.gamePlayer._0024OzD(configDataUnrealSeaInfo.ID);
+			return GameStaticVar.gamePlayer._0024Qae(configDataUnrealSeaInfo.ID);
 		}
 		return false;
 	}

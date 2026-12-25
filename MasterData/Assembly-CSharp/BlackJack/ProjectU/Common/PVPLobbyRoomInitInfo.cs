@@ -7,19 +7,19 @@ namespace BlackJack.ProjectU.Common;
 public class PVPLobbyRoomInitInfo
 {
 	[CompilerGenerated]
-	private string _0024NnA;
+	private string _0024GNA;
 
 	[CompilerGenerated]
-	private PVPLobbyRoomType _0024onA;
+	private PVPLobbyRoomType _0024hNA;
 
 	[CompilerGenerated]
-	private string _0024OnA;
+	private string _0024HNA;
 
 	[CompilerGenerated]
-	private int _0024pnA;
+	private int _0024iNA;
 
 	[CompilerGenerated]
-	private int _0024PnA;
+	private int _0024INA;
 
 	public Dictionary<GameInitParamType, int> GameInitParams = new Dictionary<GameInitParamType, int>();
 
@@ -30,12 +30,12 @@ public class PVPLobbyRoomInitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NnA;
+			return _0024GNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NnA = value;
+			_0024GNA = value;
 		}
 	}
 
@@ -44,12 +44,12 @@ public class PVPLobbyRoomInitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024onA;
+			return _0024hNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024onA = value;
+			_0024hNA = value;
 		}
 	}
 
@@ -58,12 +58,12 @@ public class PVPLobbyRoomInitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OnA;
+			return _0024HNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OnA = value;
+			_0024HNA = value;
 		}
 	}
 
@@ -72,12 +72,12 @@ public class PVPLobbyRoomInitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pnA;
+			return _0024iNA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pnA = value;
+			_0024iNA = value;
 		}
 	}
 
@@ -86,16 +86,16 @@ public class PVPLobbyRoomInitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PnA;
+			return _0024INA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PnA = value;
+			_0024INA = value;
 		}
 	}
 
-	public PVPLobbyBattleModeType _0024ikb()
+	public PVPLobbyBattleModeType _0024oKb()
 	{
 		if (!GameInitParams.TryGetValue(GameInitParamType.PVPLobby_BattleMode, out var value))
 		{
@@ -104,7 +104,7 @@ public class PVPLobbyRoomInitInfo
 		return (PVPLobbyBattleModeType)value;
 	}
 
-	public PVPLobbyRoomInitInfo _0024Ikb()
+	public PVPLobbyRoomInitInfo _0024OKb()
 	{
 		return new PVPLobbyRoomInitInfo
 		{

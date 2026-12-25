@@ -2,26 +2,26 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class LBXiyouRelicTriggerEffectOnOpenCardPack : LBXiyouRelic, IEventListener<XiyouEvent>
 {
-	public LBXiyouRelicTriggerEffectOnOpenCardPack(XiyouRelicInfo _1, IXiyouGameEnv _1)
-		: base(_1, _1)
+	public LBXiyouRelicTriggerEffectOnOpenCardPack(XiyouRelicInfo p1, IXiyouGameEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	public void _0024lHd(XiyouEvent _1)
+	public void _0024nId(XiyouEvent p1)
 	{
-		if (_1 is XiyouEventOpenCardPackage)
+		if (p1 is XiyouEventOpenCardPackage)
 		{
-			_0024Rrc();
+			_0024Lsc();
 		}
 	}
 
-	private void _0024Rrc()
+	private void _0024Lsc()
 	{
-		m_env._0024kQe(_0024src());
+		m_env._0024zRe(_0024msc());
 	}
 
-	private int _0024src()
+	private int _0024msc()
 	{
-		return _0024Irc().P1;
+		return _0024Csc().P1;
 	}
 }

@@ -35,7 +35,7 @@ public class GuildBattleTeamSelectUIController : UIControllerBase
 	[AutoBind("./PresetTeamButton4", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_teamItem3;
 
-	private IGuild Guild => PlayerContext.GamePlayer._0024mxd();
+	private IGuild Guild => PlayerContext.GamePlayer._0024oyd();
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
@@ -60,10 +60,10 @@ public class GuildBattleTeamSelectUIController : UIControllerBase
 		}
 	}
 
-	public void UpdatePanel(int _1 = -1)
+	public void UpdatePanel(int p1 = -1)
 	{
 		m_teamInfoList = GetTeamList();
-		if (_1 < 0 || _1 >= m_teamInfoList.Count)
+		if (p1 < 0 || p1 >= m_teamInfoList.Count)
 		{
 			int num = -1;
 			int num2 = -1;
@@ -82,7 +82,7 @@ public class GuildBattleTeamSelectUIController : UIControllerBase
 		}
 		else
 		{
-			m_selectIndex = _1;
+			m_selectIndex = p1;
 		}
 		RefreshList(m_selectIndex);
 	}
@@ -96,16 +96,16 @@ public class GuildBattleTeamSelectUIController : UIControllerBase
 		return null;
 	}
 
-	private void RefreshList(int _1 = 0)
+	private void RefreshList(int p1 = 0)
 	{
 		for (int i = 0; i < m_selectItemCtrlList.Count; i++)
 		{
-			m_selectItemCtrlList.get_Item(i).UpdateItem(_1, i, m_teamInfoList.get_Item(i), m_maxTeamCount);
+			m_selectItemCtrlList.get_Item(i).UpdateItem(p1, i, m_teamInfoList.get_Item(i), m_maxTeamCount);
 		}
-		m_editItemCtrl.UpdateItem((_1 < m_teamInfoList.Count && _1 >= 0) ? m_teamInfoList.get_Item(_1) : null);
+		m_editItemCtrl.UpdateItem((p1 < m_teamInfoList.Count && p1 >= 0) ? m_teamInfoList.get_Item(p1) : null);
 	}
 
-	private void OnEditButtonClick(UIControllerBase _1)
+	private void OnEditButtonClick(UIControllerBase p1)
 	{
 		if (m_selectIndex >= 0 && m_selectIndex < m_teamInfoList.Count && EventOnEditButtonClick != null)
 		{
@@ -113,20 +113,20 @@ public class GuildBattleTeamSelectUIController : UIControllerBase
 		}
 	}
 
-	private void OnSelectItemClick(int _1)
+	private void OnSelectItemClick(int p1)
 	{
-		m_selectIndex = _1;
-		RefreshList(_1);
+		m_selectIndex = p1;
+		RefreshList(p1);
 		if (EventOnSelectItemClick != null)
 		{
-			EventOnSelectItemClick(_1);
+			EventOnSelectItemClick(p1);
 		}
 	}
 
 	private List<GuildExpeditionTeamInfo> GetTeamList()
 	{
 		List<GuildExpeditionTeamInfo> list = new List<GuildExpeditionTeamInfo>();
-		for (int i = 0; i < Guild._0024RbC(); i++)
+		for (int i = 0; i < Guild._0024McC(); i++)
 		{
 			list.Add(Guild.GetExpeditionTeam(i));
 		}

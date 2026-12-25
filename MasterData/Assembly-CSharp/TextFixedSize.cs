@@ -8,7 +8,7 @@ public class TextFixedSize : Text
 
 	public new float pixelsPerUnit => (float)font.fontSize / (float)fontSize;
 
-	protected override void OnPopulateMesh(VertexHelper _1)
+	protected override void OnPopulateMesh(VertexHelper p1)
 	{
 		if (font == null)
 		{
@@ -23,12 +23,12 @@ public class TextFixedSize : Text
 		int count = verts.Count;
 		if (count <= 0)
 		{
-			_1.Clear();
+			p1.Clear();
 			return;
 		}
 		Vector2 vector = new Vector2(verts.get_Item(0).position.x, verts.get_Item(0).position.y) * num;
 		vector = PixelAdjustPoint(vector) - vector;
-		_1.Clear();
+		p1.Clear();
 		if (vector != Vector2.zero)
 		{
 			for (int i = 0; i < count; i++)
@@ -40,7 +40,7 @@ public class TextFixedSize : Text
 				m_TempVerts[num2].position.y += vector.y;
 				if (num2 == 3)
 				{
-					_1.AddUIVertexQuad(m_TempVerts);
+					p1.AddUIVertexQuad(m_TempVerts);
 				}
 			}
 		}
@@ -53,18 +53,18 @@ public class TextFixedSize : Text
 				m_TempVerts[num3].position *= num;
 				if (num3 == 3)
 				{
-					_1.AddUIVertexQuad(m_TempVerts);
+					p1.AddUIVertexQuad(m_TempVerts);
 				}
 			}
 		}
 		m_DisableFontTextureRebuiltCallback = false;
 	}
 
-	public new TextGenerationSettings GetGenerationSettings(Vector2 _1)
+	public new TextGenerationSettings GetGenerationSettings(Vector2 p1)
 	{
 		TextGenerationSettings result = new TextGenerationSettings
 		{
-			generationExtents = _1
+			generationExtents = p1
 		};
 		if (font != null && font.dynamic)
 		{

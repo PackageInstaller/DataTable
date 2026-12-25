@@ -1,502 +1,523 @@
 [
   {
-    "ID": 870000031,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1025_SKin01/Prefab/FX_CombatUI1025_SKin01.prefab",
+    "ID": 800010390,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2034/Prefab/PlayEFx_5_Hero2035_Combat_AttackRootMotion.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000032,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1102_Skin03/Prefab/FX_CombatUI_1102_Skin03.prefab",
+    "ID": 800010391,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2016/Prefab/PlayEFx_1_Hero2016_CastSkill04_75.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000033,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI2010_Skin01/Prefab/FX_CombatUI2010_Skin01.prefab",
+    "ID": 800010392,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX59_ABS/PlotFX/Prefab/FX_2034_mox_star_75.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000034,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI2009_Skin01/Prefab/FX_CombatUI2009_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 800010393,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX59_ABS/PlotFX/Prefab/FX_2034_mox_loop_75.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLoop": true
   },
   {
-    "ID": 870000035,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1026_Skin01/Prefab/FX_CombatUI_1026_Skin01.prefab",
+    "ID": 800010394,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX59_ABS/PlotFX/Prefab/FX_2034_mox_end_75.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000036,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1027_Skin01/Prefab/FX_CombatUI_1207_Skin01.prefab",
+    "ID": 800010395,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX2_ABS/PlotFX/GuangzhuEFX02/Prefab/GuangzhuEFX02.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000037,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1028_Skin01/Prefab/FX_CombatUI1028_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 800010396,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss242500/prefab/playEFx_Boss242500_Line.prefab",
+    "CharacterSocketType": "CharacterSocketType_Special02",
+    "IsFollow": true,
+    "IsLoop": true
   },
   {
-    "ID": 870000038,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1314_Skin01/Prefab/FX_CombatUI1314_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 800010397,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss242500/prefab/playEFx_Boss242500_Line.prefab",
+    "CharacterSocketType": "CharacterSocketType_Special03",
+    "IsFollow": true,
+    "IsLoop": true
   },
   {
-    "ID": 870000039,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1105_Skin03/Prefab/FX_CombatUI1105_Skin03.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 800010398,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss242500/prefab/playEFx_Boss242500_Line.prefab",
+    "CharacterSocketType": "CharacterSocketType_Special04",
+    "IsFollow": true,
+    "IsLoop": true
   },
   {
-    "ID": 870000040,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1030_Skin01/Prefab/FX_CombatUI1030_Skin01.prefab",
+    "ID": 800010399,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2034/Prefab/PlayEFx_0_Hero2034_Combat_AttackRootMotion.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000041,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1031_Skin01/Prefab/FX_CombatUI1031_Skin01.prefab",
+    "ID": 800010400,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2034/Prefab/PlayEFx_1_Hero2034_Combat_AttackRootMotion.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000042,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1147_Skin01/Prefab/FX_CombatUI1147_Skin01.prefab",
+    "ID": 800010401,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2034/Prefab/PlayEFx_2_Hero2034_Combat_AttackRootMotion.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000043,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1148_Skin01/Prefab/FX_CombatUI1148_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 800010402,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss242500/prefab/playEFx_Boss242500_Line.prefab",
+    "CharacterSocketType": "CharacterSocketType_Special01",
+    "IsFollow": true,
+    "IsLoop": true
   },
   {
-    "ID": 870000044,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1033_Skin01/Prefab/FX_CombatUI1033_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 800010403,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX56_ABS/PlotFX/Prefab/Fx_shouling_touding_01.prefab",
+    "CharacterSocketType": "CharacterSocketType_HudRoot",
+    "IsFollow": true,
+    "IsLoop": true,
+    "IsLockRotation": true
   },
   {
-    "ID": 870000045,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1032_Skin01/Prefab/FX_CombatUI1032_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 800010404,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Boss242500/prefab_1/playEFx_Monster311266_Line.prefab",
+    "CharacterSocketType": "CharacterSocketType_Special02",
+    "IsFollow": true,
+    "IsLoop": true
   },
   {
-    "ID": 870000046,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1037_Skin01/Prefab/FX_CombatUI1037_Skin01.prefab",
+    "ID": 800010405,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX27_ABS/PlotFX/Prefab/Xuehong27FX.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000047,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1038_Skin01/Prefab/FX_CombatUI1038_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 800010406,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX_ABS/PlotFX/Prefab/FX_YaoHua.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsFollow": true,
+    "IsLoop": true
   },
   {
-    "ID": 870000048,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1144_Skin01/Prefab/FX_CombatUI1144_Skin01.prefab",
+    "ID": 800010407,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX2_ABS/PlotFX/GuangzhuEFX02/Prefab/GuangzhuEFX02.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000049,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI2012_Skin01/Prefab/FX_CombatUI2012_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 800010408,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX_ABS/BuffFX/Prefab/CorrosionGasFX_Continue_.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsFollow": true,
+    "IsLoop": true
   },
   {
-    "ID": 870000050,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI2013_Skin01/Prefab/FX_CombatUI2013_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 800019180,
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Facilitie_ABS/Facilitie100150/Prefabs/Facilitie100150_7x7_72.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLoop": true
   },
   {
-    "ID": 870000051,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1036_Skin01/Prefab/FX_CombatUI1036_Skin01.prefab",
+    "ID": 810000110,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX_ABS/GuardFX/Prefab/GuardFX.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000052,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1149_Skin01/Prefab/FX_CombatUI1149_Skin01.prefab",
+    "ID": 810100180,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill1001/Prefab/CommonSkill1001.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000053,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1210_Skin01/Prefab/FX_CombatUI1210_Skin01.prefab",
+    "ID": 810100280,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill1002/Prefab/CommonSkill1002.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000054,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1041_Skin01/Prefab/FX_CombatUI1041_Skin01.prefab",
+    "ID": 810100380,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill1003/Prefab/CommonSkill1003.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000055,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1224_Skin02/Prefab/FX_CombatUI1224_Skin02.prefab",
+    "ID": 810100480,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill1004/Prefab/CommonSkill1004.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000056,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1042_Skin01/Prefab/FX_CombatUI1042_Skin01.prefab",
+    "ID": 810100580,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill1005/Prefab/CommonSkill1005.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000057,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1034_Skin01/Prefab/FX_CombatUI1034_Skin01.prefab",
+    "ID": 810100680,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill1006/Prefab/CommonSkill1006.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000058,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1044_Skin01/Prefab/FX_CombatUI1044_Skin01.prefab",
+    "ID": 810100780,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill1007/Prefab/CommonSkill1007.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000059,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1043_Skin01/Prefab/FX_CombatUI1043_Skin01.prefab",
+    "ID": 810200180,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill2001/Prefab/CommonSkill2001.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000060,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI2014_Skin01/Prefab/FX_CombatUI2014_Skin01.prefab",
+    "ID": 810200280,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill2002/Prefab/CommonSkill2002.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000061,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI2015_Skin01/Prefab/FX_CombatUI2015_Skin01.prefab",
+    "ID": 810200380,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill2003/Prefab/CommonSkill2003.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000062,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1014_Skin03/Prefab/FX_CombatUI1014_Skin03.prefab",
+    "ID": 810200480,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill2004/Prefab/CommonSkill2004.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000063,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1050_Skin01/Prefab/FX_CombatUI1050_Skin01.prefab",
+    "ID": 810200580,
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000064,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1046_Skin01/Prefab/FX_CombatUI1046_Skin01.prefab",
+    "ID": 810200680,
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000065,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1047_Skin01/Prefab/FX_CombatUI1047_Skin01.prefab",
+    "ID": 810200780,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill2007/Prefab/CommonSkill2007.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000066,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1049_Skin01/Prefab/FX_CombatUI1049_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 810300180,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill3001/Prefab/CommonSkill3001.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "HoldTime": 2.0
   },
   {
-    "ID": 870000067,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1302_Skin01/Prefab/FX_CombatUI1302_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 810300280,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill3002/Prefab/CommonSkill3002.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLockRotation": true
   },
   {
-    "ID": 870000068,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1319_Skin01/Prefab/FX_CombatUI1319_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 810300380,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill3003/Prefab/CommonSkill3003.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "HoldTime": 2.0
   },
   {
-    "ID": 870000069,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1146_Skin03/Prefab/FX_CombatUI1146_Skin03.prefab",
+    "ID": 810300480,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill3004/Prefab/CommonSkill3004.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000070,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1039_Skin01/Prefab/FX_CombatUI1039_Skin01.prefab",
+    "ID": 810300580,
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000071,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1052_Skin01/Prefab/FX_CombatUI1052_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 810300680,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill3006/Prefab/CommonSkill3006.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "HoldTime": 2.0
   },
   {
-    "ID": 870000072,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1060_Skin01/Prefab/FX_CombatUI1060_Skin01.prefab",
+    "ID": 810300700,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill3007/Prefab/CommonSkill3007.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000073,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1061_Skin01/Prefab/FX_CombatUI1061_Skin01.prefab",
+    "ID": 810300780,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill3007/Prefab/CommonSkill3007_hit.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000074,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1056_Skin01/Prefab/FX_CombatUI1056_Skin01.prefab",
+    "ID": 810400180,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill4001/Prefab/CommonSkill4001.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000075,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1055_Skin01/Prefab/FX_CombatUI1055_Skin01.prefab",
+    "ID": 810400280,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill4002/Prefab/CommonSkill4002.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000076,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1046_Skin03/Prefab/FX_CombatUI1046_Skin03.prefab",
+    "ID": 810400300,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill4003/Prefab/CommonSkill4003.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000077,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1057_Skin01/Prefab/FX_CombatUI1057_Skin01.prefab",
+    "ID": 810400301,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill4003/Prefab/CommonSkill4003_hit.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000078,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1048_Skin01/Prefab/FX_CombatUI1048_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 810400370,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill4003/Prefab/CommonSkill4003_Ammo.prefab",
+    "IsLoop": true
   },
   {
-    "ID": 870000079,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1064_Skin01/Prefab/FX_CombatUI1064_Skin01.prefab",
+    "ID": 810400480,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill4004/Prefab/CommonSkill4004_hit.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000080,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1063_Skin01/Prefab/FX_CombatUI1063_Skin01.prefab",
+    "ID": 810400580,
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000081,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1321_Skin01/Prefab/FX_CombatUI1321_Skin01.prefab",
+    "ID": 810400600,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill4006/Prefab/CommonSkill4006.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000082,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1320_Skin01/Prefab/FX_CombatUI1320_Skin01.prefab",
+    "ID": 810400780,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill4007/Prefab/CommonSkill4007.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000083,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1019_Skin04/Prefab/FX_CombatUI_1019_Skin04.prefab",
+    "ID": 810400880,
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000084,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1067_Skin01/Prefab/FX_CombatUI1067_Skin01.prefab",
+    "ID": 810400980,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill4009/Prefab/CommonSkill4009.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000085,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1059_Skin01/Prefab/FX_CombatUI1059_Skin01.prefab",
+    "ID": 810401080,
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000087,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1040_Skin01/Prefab/FX_CombatUI1040_Skin01.prefab",
+    "ID": 810401180,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill4011/Prefab/CommonSkill4011.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000088,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1070_Skin01/Prefab/FX_CombatUI1070_Skin01.prefab",
+    "ID": 810500180,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill5001/Prefab/CommonSkill5001.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000089,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1072_Skin01/Prefab/FX_CombatUI1072_Skin01.prefab",
+    "ID": 810500280,
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000090,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1071_Skin01/Prefab/FX_CombatUI1071_Skin01.prefab",
+    "ID": 810500300,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill5003/Prefab/CommonSkill5003.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000091,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1149_Skin03/Prefab/FX_CombatUI1149_Skin03.prefab",
+    "ID": 810500480,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill5004/Prefab/CommonSkill5004.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000092,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI2018_Skin01/Prefab/FX_CombatUI2018_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 810500580,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill5005/Prefab/CommonSkill5005.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "HoldTime": 2.0
   },
   {
-    "ID": 870000093,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI2017_Skin01/Prefab/FX_CombatUI2017_Skin01.prefab",
+    "ID": 810500680,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill5006/Prefab/CommonSkill5006.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000094,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1150_Skin01/Prefab/FX_CombatUI1150_Skin01.prefab",
+    "ID": 810500780,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill5007/Prefab/CommonSkill5007.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000095,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1048_Skin03/Prefab/FX_CombatUI1048_Skin03.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 810500880,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill5008/Prefab/CommonSkill5008.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "HoldTime": 2.0
   },
   {
-    "ID": 870000096,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1054_Skin03/Prefab/FX_CombatUI1054_Skin03.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 810500980,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill5009/Prefab/CommonSkill5009.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "HoldTime": 2.0
   },
   {
-    "ID": 870000097,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1076_Skin01/Prefab/FX_CombatUI1076_Skin01.prefab",
+    "ID": 810600100,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill6001/Prefab/CommonSkill6001.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000098,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1075_Skin01/Prefab/FX_CombatUI1075_Skin01.prefab",
+    "ID": 810600280,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill6002/Prefab/CommonSkill6002.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000099,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1336_Skin01/Prefab/FX_CombatUI1336_Skin01.prefab",
+    "ID": 810600380,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill6005/Prefab/CommonSkill6003.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000100,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1077_Skin01/Prefab/FX_CombatUI1077_Skin01.prefab",
+    "ID": 810600480,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill6004/Prefab/CommonSkill6004.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000101,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1152_Skin01/Prefab/FX_CombatUI1152_Skin01.prefab",
+    "ID": 810600580,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill6003/Prefab/CommonSkill6005.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000102,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1066_Skin01/Prefab/FX_CombatUI1066_Skin01.prefab",
+    "ID": 810600680,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill6006/Prefab/CommonSkill6006.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000103,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1151_Skin01/Prefab/FX_CombatUI1151_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 810600700,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill6007/Prefab/CommonSkill6007.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "HoldTime": 2.0
   },
   {
-    "ID": 870000104,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1079_Skin01/Prefab/FX_CombatUI1079_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 810600790,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill6007/Prefab/CommonSkill6007_hit.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "HoldTime": 2.0
   },
   {
-    "ID": 870000105,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1051_Skin03/Prefab/FX_CombatUI1051_Skin03.prefab",
+    "ID": 810600880,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill6008/Prefab/CommonSkill6008.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000106,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1080_Skin01/Prefab/FX_CombatUI1080_Skin01.prefab",
+    "ID": 810600980,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill6009/Prefab/CommonSkill6009.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000107,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1081_Skin01/Prefab/FX_CombatUI1081_Skin01.prefab",
+    "ID": 810601080,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill6010/Prefab/CommonSkill6010.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000108,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1083_Skin01/Prefab/FX_CombatUI1083_Skin01.prefab",
+    "ID": 810601180,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill6011/Prefab/CommonSkill6011.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000109,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1153_Skin01/Prefab/FX_CombatUI1153_Skin01.prefab",
+    "ID": 810601280,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill6012/Prefab/CommonSkill6012.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000110,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI2022_Skin01/Prefab/FX_CombatUI2022_Skin01.prefab",
+    "ID": 810601380,
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000111,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI2021_Skin01/Prefab/FX_CombatUI2021_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 810601480,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill6014/Prefab/CommonSkill6014.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "HoldTime": 2.0
   },
   {
-    "ID": 870000112,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1054_Skin05/Prefab/FX_CombatUIHero1054_Skin05.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 810601580,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill6015/Prefab/CommonSkill6015.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "HoldTime": 2.0
   },
   {
-    "ID": 870000113,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1084_Skin01/Prefab/FX_CombatUI1084_Skin01.prefab",
+    "ID": 810700100,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill7001/Prefab/CommonSkill7001.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000114,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1085_Skin01/Prefab/FX_CombatUI1085_Skin01.prefab",
+    "ID": 810700280,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill7002/Prefab/CommonSkill7002.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000115,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1086_Skin01/Prefab/FX_CombatUI1086_Skin01.prefab",
+    "ID": 810700380,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill7003/Prefab/CommonSkill7003.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000116,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1154_Skin01/Prefab/FX_CombatUI1154_Skin01.prefab",
+    "ID": 810700480,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill7004/Prefab/CommonSkill7004.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000118,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1075_Skin02/Prefab/FX_CombatUI1075_Skin02.prefab",
+    "ID": 810700481,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill7004/Prefab/CommonSkill7004_Fire.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000119,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI2500_Skin01/Prefab/FX_CombatUIHero2500_Skin01.prefab",
+    "ID": 810700680,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill7006/Prefab/CommonSkill7006.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000120,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1088_Skin01/Prefab/FX_CombatUI1088_Skin01.prefab",
+    "ID": 810700782,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill7007/Prefab/CommonSkill7007_ICE.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000121,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1087_Skin01/Prefab/FX_CombatUI1087_Skin01.prefab",
+    "ID": 810700783,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill7007/Prefab/CommonSkill7007_Lightning.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000122,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI2025_Skin01/Prefab/FX_CombatUI2025_Skin01.prefab",
+    "ID": 810700880,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill7008/Prefab/CommonSkill7008.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000123,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI2026_Skin01/Prefab/FX_CombatUI2026_Skin01.prefab",
+    "ID": 810700900,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill7009/Prefab/CommonSkill7009.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000125,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1073_Skin02/Prefab/FX_CombatUI1073_Skin02.prefab",
+    "ID": 810701080,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill7010/Prefab/CommonSkill7010.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000126,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI2503_Skin01/Prefab/FX_CombatUI2503_Skin01.prefab",
+    "ID": 810701090,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1144/Timeline/PlayEFx_0_Hero1144_Combat_CastSkill03.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000127,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1090_Skin01/Prefab/FX_CombatUI1090_Skin01.prefab",
+    "ID": 810701100,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill2005/Prefab/CommonSkill2005.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000128,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1089_Skin01/Prefab/FX_CombatUI1089_Skin01.prefab",
+    "ID": 810701110,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill2008/Prefab/CommonSkill2008.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000129,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1500_Skin01/Prefab/FX_CombatUI1500_Skin01.prefab",
+    "ID": 810701120,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill3005/Prefab/CommonSkill3005.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000130,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1400_Skin01/Prefab/FX_CombatUI1400_Skin01.prefab",
+    "ID": 810701130,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1116/Timeline/PlayEFx_0_Hero1116_Combat_CastSkill02.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000131,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI2504_Skin01/Prefab/FX_CombatUI2504_Skin01.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
+    "ID": 810701131,
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Facilitie_ABS/Facilitie100150/Prefabs/Facilitie100150_5x6.prefab"
   },
   {
-    "ID": 870000132,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1152_Skin04/Prefab/FX_CombatUI1152_Skin04.prefab",
+    "ID": 810701132,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX10_ABS/PlotFX/Prefab/PlotFX_Heidaoguang.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   },
   {
-    "ID": 870000133,
-    "ResPath": "Assets/GameProject/RuntimeAssets/UI/3DUIEffect/FX_CombatUI1091_Skin01/Prefab/FX_CombatUI1091_Skin01.prefab",
+    "ID": 810701133,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonFX/CommonFX10_ABS/PlotFX/Prefab/PlotFX_Hudiebaozha.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   }
 ]

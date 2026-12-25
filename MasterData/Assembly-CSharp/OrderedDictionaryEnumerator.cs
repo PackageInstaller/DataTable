@@ -20,9 +20,9 @@ internal class OrderedDictionaryEnumerator : IDictionaryEnumerator, IEnumerator
 
 	public object Value => list_enumerator.Current.Value;
 
-	public OrderedDictionaryEnumerator(IEnumerator<KeyValuePair<string, JsonData>> _1)
+	public OrderedDictionaryEnumerator(IEnumerator<KeyValuePair<string, JsonData>> p1)
 	{
-		list_enumerator = _1;
+		list_enumerator = p1;
 	}
 
 	public bool MoveNext()

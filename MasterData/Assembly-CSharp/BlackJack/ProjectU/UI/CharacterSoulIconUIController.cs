@@ -65,50 +65,50 @@ public sealed class CharacterSoulIconUIController : UIControllerBase
 
 	public event Action<CharacterSoulIconUIController> OnEventShowOpenSlot;
 
-	public void ShowInfo(WeaponInfo _1, int _1, StaticActor _1)
+	public void ShowInfo(WeaponInfo p1, int p2, StaticActor p3)
 	{
-		WeaponInfo = _1;
-		SlotIndex = _1;
+		WeaponInfo = p1;
+		SlotIndex = p2;
 		ConfigDataCharacterWeaponInfo config = WeaponInfo.Config;
 		int num = 0;
-		if (config.OpenSlotEnhanceLevels.Count <= _1)
+		if (config.OpenSlotEnhanceLevels.Count <= p2)
 		{
 			Debug.LogError("武器槽位超过了总的槽位数");
 			return;
 		}
-		num = config.OpenSlotEnhanceLevels.get_Item(_1);
+		num = config.OpenSlotEnhanceLevels.get_Item(p2);
 		m_levelTxt.text = num.ToString();
-		_ = _1.EnhanceLevel;
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = _1._0024gMd()[_1];
+		_ = p1.EnhanceLevel;
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = p3._0024iNd()[p2];
 		WeaponSlotStatus key = keyValuePair.Key;
 		SoulItemInfo value = keyValuePair.Value;
-		m_propstateCtrl.SetActiveSafely(_1: false);
-		m_soulImage.SetActiveSafely(_1: false);
-		m_arrowImage.SetActiveSafely(_1: false);
-		ShowFrame(_1: false);
+		m_propstateCtrl.SetActiveSafely(p2: false);
+		m_soulImage.SetActiveSafely(p2: false);
+		m_arrowImage.SetActiveSafely(p2: false);
+		ShowFrame(p1: false);
 		m_tagBgImage.SetSpriteSafely(SoulUIUtil.GetSoulTagBg(value?.ItemConfig.ID ?? 0));
 		m_circleBgImage.SetSpriteSafely(SoulUIUtil.GetSoulCircleBg(value?.ItemConfig.ID ?? 0));
 		switch (key)
 		{
 		case WeaponSlotStatus.CantUnlock:
-			m_stateCtrl.SetToUIStateExtra("Lock", true);
+			m_stateCtrl.SetToUIStateExtra("Lock", p2: true);
 			return;
 		case WeaponSlotStatus.CanUnlock:
-			m_stateCtrl.SetToUIStateExtra("CanOpen", true);
+			m_stateCtrl.SetToUIStateExtra("CanOpen", p2: true);
 			return;
 		case WeaponSlotStatus.Unlocked:
-			m_stateCtrl.SetToUIStateExtra("Opened", true);
+			m_stateCtrl.SetToUIStateExtra("Opened", p2: true);
 			return;
 		}
-		m_stateCtrl.SetToUIStateExtra("Insetted", true);
+		m_stateCtrl.SetToUIStateExtra("Insetted", p2: true);
 		if (value == null)
 		{
 			Debug.LogError("CharacterSoulIconUIController error !");
 			return;
 		}
 		m_soulImage.sprite = AssetUtility.GetSprite(value.ItemConfig.ItemIcon);
-		m_soulImage.SetActiveSafely(_1: true);
-		m_propstateCtrl.SetActiveSafely(_1: true);
+		m_soulImage.SetActiveSafely(p2: true);
+		m_propstateCtrl.SetActiveSafely(p2: true);
 		m_levelText.text = value.Level.ToString();
 		switch (value.Config.SoulType)
 		{
@@ -125,28 +125,28 @@ public sealed class CharacterSoulIconUIController : UIControllerBase
 		m_arrowImage.SetActiveSafely(SoulIntensifyUITask.IsShowUpgrade(value));
 	}
 
-	public void SetSuitFlag(Rarity _1)
+	public void SetSuitFlag(Rarity p1)
 	{
-		m_suitflag.SetActiveSafely(_1: false);
-		m_fXTH_Loop.SetActiveSafely(_1 != Rarity.Rarity_None);
+		m_suitflag.SetActiveSafely(p2: false);
+		m_fXTH_Loop.SetActiveSafely(p1 != Rarity.Rarity_None);
 	}
 
 	public void UpdateRedPoint()
 	{
-		m_redPointComponent._0024hpb(0, WeaponInfo.CharacterId, _1: false);
-		m_redPointComponent._0024hpb(1, SlotIndex);
-		m_redPointComponent._0024Fpb();
+		m_redPointComponent._0024OPb(0, WeaponInfo.CharacterId, p3: false);
+		m_redPointComponent._0024OPb(1, SlotIndex);
+		m_redPointComponent._0024nPb();
 	}
 
 	public void ShowSlotOpening()
 	{
 		m_stateCtrl.SetToUIStateExtra("Opening");
-		m_soulImage.SetActiveSafely(_1: false);
+		m_soulImage.SetActiveSafely(p2: false);
 	}
 
 	public UIProcess CreateSlotOpeningProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, "Opening", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, "Opening", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
@@ -155,17 +155,17 @@ public sealed class CharacterSoulIconUIController : UIControllerBase
 		return m_stateCtrl.GetCurrentUIState().StateName;
 	}
 
-	public void ShowFrame(bool _1)
+	public void ShowFrame(bool p1)
 	{
-		m_selectImage.SetActiveSafely(_1);
+		m_selectImage.SetActiveSafely(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
 		m_button.onClick.AddListener(OnClickCb);
-		m_fXTH_start.SetActiveSafely(_1: false);
-		m_fXTH_Loop.SetActiveSafely(_1: false);
+		m_fXTH_start.SetActiveSafely(p2: false);
+		m_fXTH_Loop.SetActiveSafely(p2: false);
 	}
 
 	private void OnClickCb()

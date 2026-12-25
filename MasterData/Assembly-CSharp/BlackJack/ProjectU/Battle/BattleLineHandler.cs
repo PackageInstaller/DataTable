@@ -16,15 +16,15 @@ public class BattleLineHandler : Singleton<BattleLineHandler>
 		base.UnInit();
 	}
 
-	public void Init(GameObject _1)
+	public void Init(GameObject p1)
 	{
-		m_linePrefab = _1;
+		m_linePrefab = p1;
 	}
 
-	public void ShowBattleLine(List<BattleLineData> _1)
+	public void ShowBattleLine(List<BattleLineData> p1)
 	{
 		HideAllBattleLine();
-		foreach (BattleLineData item in _1)
+		foreach (BattleLineData item in p1)
 		{
 			BattleLineRender orAddComponent = EZ_PoolManager.Spawn(m_linePrefab.transform).gameObject.GetOrAddComponent<BattleLineRender>();
 			orAddComponent.m_fromId = item.m_fromId;
@@ -37,14 +37,14 @@ public class BattleLineHandler : Singleton<BattleLineHandler>
 
 	public void HideAllBattleLine()
 	{
-		m_displayLines.ForEach((BattleLineRender battleLineRender) =>
+		m_displayLines.ForEach((BattleLineRender p1) =>
 		{
-			EZ_PoolManager.Despawn(battleLineRender.transform);
+			EZ_PoolManager.Despawn(p1.transform);
 		});
 		m_displayLines.Clear();
 	}
 
-	public void UpdateLinePos(int _1, Vector3 _1)
+	public void UpdateLinePos(int p1, Vector3 p2)
 	{
 		if (m_displayLines.IsNullOrEmpty())
 		{
@@ -52,14 +52,14 @@ public class BattleLineHandler : Singleton<BattleLineHandler>
 		}
 		foreach (BattleLineRender displayLine in m_displayLines)
 		{
-			if (displayLine.m_fromId == _1)
+			if (displayLine.m_fromId == p1)
 			{
-				displayLine.SetLinePosition(_1, displayLine.m_posData.m_end, displayLine.m_posData.m_height);
+				displayLine.SetLinePosition(p2, displayLine.m_posData.m_end, displayLine.m_posData.m_height);
 				displayLine.SetLineRenderer();
 			}
-			else if (displayLine.m_toId == _1)
+			else if (displayLine.m_toId == p1)
 			{
-				displayLine.SetLinePosition(displayLine.m_posData.m_start, _1, displayLine.m_posData.m_height);
+				displayLine.SetLinePosition(displayLine.m_posData.m_start, p2, displayLine.m_posData.m_height);
 				displayLine.SetLineRenderer();
 			}
 		}

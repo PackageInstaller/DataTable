@@ -21,16 +21,16 @@ public class FillColorMuralAreaUI : UIControllerBase
 
 	public Coroutine m_fillColorAnimCoroutine;
 
-	public void InitMuralAreaUI(int _1, Dictionary<int, List<ConfigDataDunHuangMuralRegionInfo>> _1, FillColorWallPaintingUIController.MuralMode _1, Transform _1)
+	public void InitMuralAreaUI(int p1, Dictionary<int, List<ConfigDataDunHuangMuralRegionInfo>> p2, FillColorWallPaintingUIController.MuralMode p3, Transform p4)
 	{
-		m_muralAreaId = _1;
-		m_muralMode = _1;
-		m_lineUIState = _1.GetComponent<CommonUIStateController>();
+		m_muralAreaId = p1;
+		m_muralMode = p3;
+		m_lineUIState = p4.GetComponent<CommonUIStateController>();
 		Transform transform = base.transform;
 		List<ConfigDataDunHuangMuralRegionInfo> value = null;
-		if (!_1.TryGetValue(_1, out value))
+		if (!p2.TryGetValue(p1, out value))
 		{
-			Debug.LogError("muralRegionDic 不存在 AreaId:" + _1);
+			Debug.LogError("muralRegionDic 不存在 AreaId:" + p1);
 			return;
 		}
 		foreach (ConfigDataDunHuangMuralRegionInfo item in value)
@@ -41,20 +41,20 @@ public class FillColorMuralAreaUI : UIControllerBase
 		}
 	}
 
-	public void AllRegionComplete(bool _1)
+	public void AllRegionComplete(bool p1)
 	{
 		foreach (FillColorMuralRegionUI value in m_muralRegionUIs.Values)
 		{
-			value.ShowCompleteUI(_1);
+			value.ShowCompleteUI(p1);
 		}
 	}
 
-	public void ShowFillColorAnim(List<DunHuangMuralRegionInfo> _1)
+	public void ShowFillColorAnim(List<DunHuangMuralRegionInfo> p1)
 	{
-		m_fillColorAnimCoroutine = StartCoroutine(FillColorAnimCoroutine(_1));
+		m_fillColorAnimCoroutine = StartCoroutine(FillColorAnimCoroutine(p1));
 	}
 
-	private IEnumerator FillColorAnimCoroutine(List<DunHuangMuralRegionInfo> _1)
+	private IEnumerator FillColorAnimCoroutine(List<DunHuangMuralRegionInfo> p1)
 	{
 		int totalMs = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DunHuangStageListBGDrawTimeLimit);
 		int onceMs = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_DunHuangStageListBGDrawTimeOnce);
@@ -63,7 +63,7 @@ public class FillColorMuralAreaUI : UIControllerBase
 		{
 			yield return new WaitSeconds((float)onceMs / 1000f);
 			float num = Mathf.Clamp01((float)((DateTime.Now - startTime).TotalMilliseconds / (double)totalMs));
-			foreach (DunHuangMuralRegionInfo item in _1)
+			foreach (DunHuangMuralRegionInfo item in p1)
 			{
 				if (!m_muralRegionUIs.TryGetValue(item.RegionId, out var value))
 				{
@@ -93,8 +93,8 @@ public class FillColorMuralAreaUI : UIControllerBase
 
 	public void RefreshColor()
 	{
-		List<DunHuangMuralRegionInfo>  = null;
-		DunHuangHelper.HasFillColorHistory(m_muralAreaId, out );
+		List<DunHuangMuralRegionInfo> p = null;
+		DunHuangHelper.HasFillColorHistory(m_muralAreaId, out p);
 		switch (m_muralMode)
 		{
 		case FillColorWallPaintingUIController.MuralMode.ChapterPreview:
@@ -116,12 +116,12 @@ public class FillColorMuralAreaUI : UIControllerBase
 		}
 	}
 
-	public void SetSelectRegion(int _1)
+	public void SetSelectRegion(int p1)
 	{
 		FillColorMuralRegionUI value = null;
-		if (!m_muralRegionUIs.TryGetValue(_1, out value))
+		if (!m_muralRegionUIs.TryGetValue(p1, out value))
 		{
-			Debug.LogError($"muralRegionUI 不存在 muralRegionId：{_1}");
+			Debug.LogError($"muralRegionUI 不存在 muralRegionId：{p1}");
 			return;
 		}
 		foreach (FillColorMuralRegionUI value2 in m_muralRegionUIs.Values)
@@ -132,15 +132,15 @@ public class FillColorMuralAreaUI : UIControllerBase
 			}
 			else
 			{
-				value2.ShowNoneUI(_1: true);
+				value2.ShowNoneUI(p1: true);
 			}
 		}
 	}
 
-	public FillColorMuralRegionUI GetMuralRegionUI(int _1)
+	public FillColorMuralRegionUI GetMuralRegionUI(int p1)
 	{
 		FillColorMuralRegionUI value = null;
-		m_muralRegionUIs.TryGetValue(_1, out value);
+		m_muralRegionUIs.TryGetValue(p1, out value);
 		return value;
 	}
 
@@ -197,12 +197,12 @@ public class FillColorMuralAreaUI : UIControllerBase
 
 	public bool HasDiffColorCompareHistory()
 	{
-		List<DunHuangMuralRegionInfo>  = null;
-		if (!DunHuangHelper.HasFillColorHistory(m_muralAreaId, out ))
+		List<DunHuangMuralRegionInfo> p = null;
+		if (!DunHuangHelper.HasFillColorHistory(m_muralAreaId, out p))
 		{
 			return AnyRegionHasColor();
 		}
-		foreach (DunHuangMuralRegionInfo item in )
+		foreach (DunHuangMuralRegionInfo item in p)
 		{
 			FillColorMuralRegionUI value = null;
 			if (!m_muralRegionUIs.TryGetValue(item.RegionId, out value))
@@ -245,8 +245,8 @@ public class FillColorMuralAreaUI : UIControllerBase
 		}
 	}
 
-	private void ShowLineUI(bool _1)
+	private void ShowLineUI(bool p1)
 	{
-		m_lineUIState.SetToUIStateExtra(_1 ? "Normal" : "Dodge", true, false);
+		m_lineUIState.SetToUIStateExtra(p1 ? "Normal" : "Dodge", p2: true, p3: false);
 	}
 }

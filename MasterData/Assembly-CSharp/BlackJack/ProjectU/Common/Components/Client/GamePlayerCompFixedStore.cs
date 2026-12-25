@@ -7,14 +7,14 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class GamePlayerCompFixedStore : GamePlayerCompFixedStoreBase, IGamePlayerCompFixedStore, IGamePlayerCompFixedStoreBase, IGamePlayerComp, IGamePlayerFixedStoreBase, IGamePlayerFixedStore
 {
-	private IGamePlayerCompBasicCtx _0024aDb;
+	private IGamePlayerCompBasicCtx _0024XDb;
 
-	private IGamePlayerCompBag _0024ADb;
+	private IGamePlayerCompBag _0024yDb;
 
-	private IFixedStoresDataContainer _0024bDb;
+	private IFixedStoresDataContainer _0024YDb;
 
-	public GamePlayerCompFixedStore(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompFixedStore(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -24,45 +24,45 @@ public class GamePlayerCompFixedStore : GamePlayerCompFixedStoreBase, IGamePlaye
 		{
 			return false;
 		}
-		_0024bDb = m_fixedStoresDcBase as IFixedStoresDataContainer;
-		_0024aDb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtx>("BasicCtx");
-		_0024ADb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
+		_0024YDb = m_fixedStoresDcBase as IFixedStoresDataContainer;
+		_0024XDb = _0024NrB()._0024aQD<IGamePlayerCompBasicCtx>("BasicCtx");
+		_0024yDb = _0024NrB()._0024aQD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public bool _0024ywd(FixedStore _1, FixedStoreItem _1, int _1, out int _1)
+	public bool _0024aXd(FixedStore p1, FixedStoreItem p2, int p3, out int p4)
 	{
-		return _0024DuD(_1, _1, _1, _0024aDb._0024NTd(), out _1);
+		return _0024FvD(p1, p2, p3, _0024XDb._0024PUd(), out p4);
 	}
 
-	public bool _0024Ywd(int _1, int _1, int _1, DateTime _1, out int _1)
+	public bool _0024AXd(int p1, int p2, int p3, DateTime p4, out int p5)
 	{
-		FixedStore fixedStore = _0024duD(_1);
+		FixedStore fixedStore = _0024fvD(p1);
 		if (fixedStore == null)
 		{
-			_1 = 5000;
+			p5 = 5000;
 			return false;
 		}
-		FixedStoreItem fixedStoreItem = fixedStore._0024lib(_1);
+		FixedStoreItem fixedStoreItem = fixedStore._0024rIb(p2);
 		if (fixedStoreItem == null)
 		{
-			_1 = 5001;
+			p5 = 5001;
 			return false;
 		}
-		fixedStore._0024nib(fixedStoreItem, _1);
-		if (fixedStoreItem._0024sHb().Any())
+		fixedStore._0024tIb(fixedStoreItem, p4);
+		if (fixedStoreItem._0024yib().Any())
 		{
-			_0024ADb._0024PhD(fixedStoreItem._0024SHb(_1), GameFunctionType.GameFunctionType_FixedStore, _1.ToString());
+			_0024yDb._0024RiD(fixedStoreItem._0024Yib(p3), GameFunctionType.GameFunctionType_FixedStore, p1.ToString());
 		}
 		else
 		{
-			int num = fixedStoreItem._0024oHb(_1, _1);
-			_0024ADb._0024MhD(ItemType.ItemType_Currency, (int)fixedStoreItem._0024nHb(), num, GameFunctionType.GameFunctionType_FixedStore);
+			int p6 = fixedStoreItem._0024uib(p3, p4);
+			_0024yDb._0024OiD(ItemType.ItemType_Currency, (int)fixedStoreItem._0024tib(), p6, GameFunctionType.GameFunctionType_FixedStore);
 		}
-		fixedStore._0024Lib(fixedStoreItem, _1);
-		fixedStore._0024nib(fixedStoreItem, _1);
-		m_compEventPipe._0024QsD(new GameEventDefault(GameEventIdDefine.BuyItemFromFixedStore, _1, _1, _1));
-		_1 = 0;
+		fixedStore._0024RIb(fixedStoreItem, p3);
+		fixedStore._0024tIb(fixedStoreItem, p4);
+		m_compEventPipe._0024StD(new GameEventDefault(GameEventIdDefine.BuyItemFromFixedStore, p1, p2, p3));
+		p5 = 0;
 		return true;
 	}
 }

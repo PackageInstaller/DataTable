@@ -243,24 +243,24 @@ public sealed class ConfigDataAbysslChallengeInfo : IMessage<ConfigDataAbysslCha
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAbysslChallengeInfo(ConfigDataAbysslChallengeInfo _1)
+	public ConfigDataAbysslChallengeInfo(ConfigDataAbysslChallengeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		StartTime_ = _1.StartTime_;
-		EndTime_ = _1.EndTime_;
-		HardClosed_ = _1.HardClosed_;
-		RankLS_ = _1.RankLS_.Clone();
-		NormalOpenInfo_ = _1.NormalOpenInfo_.Clone();
-		HardStartTime_ = _1.HardStartTime_;
-		HardOpenList_ = _1.HardOpenList_.Clone();
-		HardOpenPeriond_ = _1.HardOpenPeriond_;
-		HardRandomAffixList1_ = _1.HardRandomAffixList1_.Clone();
-		HardRandomAffixList2_ = _1.HardRandomAffixList2_.Clone();
-		SweepLimitNum_ = _1.SweepLimitNum_;
-		SweepInitialNum_ = _1.SweepInitialNum_;
-		SweepAddNum_ = _1.SweepAddNum_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		StartTime_ = p1.StartTime_;
+		EndTime_ = p1.EndTime_;
+		HardClosed_ = p1.HardClosed_;
+		RankLS_ = p1.RankLS_.Clone();
+		NormalOpenInfo_ = p1.NormalOpenInfo_.Clone();
+		HardStartTime_ = p1.HardStartTime_;
+		HardOpenList_ = p1.HardOpenList_.Clone();
+		HardOpenPeriond_ = p1.HardOpenPeriond_;
+		HardRandomAffixList1_ = p1.HardRandomAffixList1_.Clone();
+		HardRandomAffixList2_ = p1.HardRandomAffixList2_.Clone();
+		SweepLimitNum_ = p1.SweepLimitNum_;
+		SweepInitialNum_ = p1.SweepInitialNum_;
+		SweepAddNum_ = p1.SweepAddNum_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -270,79 +270,79 @@ public sealed class ConfigDataAbysslChallengeInfo : IMessage<ConfigDataAbysslCha
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAbysslChallengeInfo);
+		return Equals(p1 as ConfigDataAbysslChallengeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAbysslChallengeInfo _1)
+	public bool Equals(ConfigDataAbysslChallengeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		if (HardClosed != _1.HardClosed)
+		if (HardClosed != p1.HardClosed)
 		{
 			return false;
 		}
-		if (!RankLS_.Equals(_1.RankLS_))
+		if (!RankLS_.Equals(p1.RankLS_))
 		{
 			return false;
 		}
-		if (!NormalOpenInfo_.Equals(_1.NormalOpenInfo_))
+		if (!NormalOpenInfo_.Equals(p1.NormalOpenInfo_))
 		{
 			return false;
 		}
-		if (HardStartTime != _1.HardStartTime)
+		if (HardStartTime != p1.HardStartTime)
 		{
 			return false;
 		}
-		if (!HardOpenList_.Equals(_1.HardOpenList_))
+		if (!HardOpenList_.Equals(p1.HardOpenList_))
 		{
 			return false;
 		}
-		if (HardOpenPeriond != _1.HardOpenPeriond)
+		if (HardOpenPeriond != p1.HardOpenPeriond)
 		{
 			return false;
 		}
-		if (!HardRandomAffixList1_.Equals(_1.HardRandomAffixList1_))
+		if (!HardRandomAffixList1_.Equals(p1.HardRandomAffixList1_))
 		{
 			return false;
 		}
-		if (!HardRandomAffixList2_.Equals(_1.HardRandomAffixList2_))
+		if (!HardRandomAffixList2_.Equals(p1.HardRandomAffixList2_))
 		{
 			return false;
 		}
-		if (SweepLimitNum != _1.SweepLimitNum)
+		if (SweepLimitNum != p1.SweepLimitNum)
 		{
 			return false;
 		}
-		if (SweepInitialNum != _1.SweepInitialNum)
+		if (SweepInitialNum != p1.SweepInitialNum)
 		{
 			return false;
 		}
-		if (SweepAddNum != _1.SweepAddNum)
+		if (SweepAddNum != p1.SweepAddNum)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -404,61 +404,61 @@ public sealed class ConfigDataAbysslChallengeInfo : IMessage<ConfigDataAbysslCha
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (StartTime.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(StartTime);
+			p1.WriteRawTag(26);
+			p1.WriteString(StartTime);
 		}
 		if (EndTime.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(EndTime);
+			p1.WriteRawTag(34);
+			p1.WriteString(EndTime);
 		}
 		if (HardClosed)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(HardClosed);
+			p1.WriteRawTag(40);
+			p1.WriteBool(HardClosed);
 		}
-		RankLS_.WriteTo(_1, _repeated_RankLS_codec);
-		NormalOpenInfo_.WriteTo(_1, _repeated_NormalOpenInfo_codec);
+		RankLS_.WriteTo(p1, _repeated_RankLS_codec);
+		NormalOpenInfo_.WriteTo(p1, _repeated_NormalOpenInfo_codec);
 		if (HardStartTime.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(HardStartTime);
+			p1.WriteRawTag(66);
+			p1.WriteString(HardStartTime);
 		}
-		HardOpenList_.WriteTo(_1, _repeated_HardOpenList_codec);
+		HardOpenList_.WriteTo(p1, _repeated_HardOpenList_codec);
 		if (HardOpenPeriond != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(HardOpenPeriond);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(HardOpenPeriond);
 		}
-		HardRandomAffixList1_.WriteTo(_1, _repeated_HardRandomAffixList1_codec);
-		HardRandomAffixList2_.WriteTo(_1, _repeated_HardRandomAffixList2_codec);
+		HardRandomAffixList1_.WriteTo(p1, _repeated_HardRandomAffixList1_codec);
+		HardRandomAffixList2_.WriteTo(p1, _repeated_HardRandomAffixList2_codec);
 		if (SweepLimitNum != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(SweepLimitNum);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(SweepLimitNum);
 		}
 		if (SweepInitialNum != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(SweepInitialNum);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(SweepInitialNum);
 		}
 		if (SweepAddNum != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(SweepAddNum);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(SweepAddNum);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -515,32 +515,32 @@ public sealed class ConfigDataAbysslChallengeInfo : IMessage<ConfigDataAbysslCha
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAbysslChallengeInfo _1)
+	public void MergeFrom(ConfigDataAbysslChallengeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.StartTime.Length != 0)
+		if (p1.StartTime.Length != 0)
 		{
-			StartTime = _1.StartTime;
+			StartTime = p1.StartTime;
 		}
-		if (_1.EndTime.Length != 0)
+		if (p1.EndTime.Length != 0)
 		{
-			EndTime = _1.EndTime;
+			EndTime = p1.EndTime;
 		}
-		if (_1.HardClosed)
+		if (p1.HardClosed)
 		{
-			HardClosed = _1.HardClosed;
+			HardClosed = p1.HardClosed;
 		}
 		if (RankLS_ == CommonFields.DefaultInts)
 		{
 			RankLS_ = CommonFields.TempInts;
-			RankLS_.Add(_1.RankLS_);
+			RankLS_.Add(p1.RankLS_);
 			if (RankLS_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -552,12 +552,12 @@ public sealed class ConfigDataAbysslChallengeInfo : IMessage<ConfigDataAbysslCha
 		}
 		else
 		{
-			RankLS_.Add(_1.RankLS_);
+			RankLS_.Add(p1.RankLS_);
 		}
 		if (NormalOpenInfo_ == CommonFields.DefaultAbysslLevelOpenInfos)
 		{
 			NormalOpenInfo_ = CommonFields.TempAbysslLevelOpenInfos;
-			NormalOpenInfo_.Add(_1.NormalOpenInfo_);
+			NormalOpenInfo_.Add(p1.NormalOpenInfo_);
 			if (NormalOpenInfo_.Count != 0)
 			{
 				CommonFields.TempAbysslLevelOpenInfos = new RepeatedField<AbysslLevelOpenInfo>();
@@ -569,16 +569,16 @@ public sealed class ConfigDataAbysslChallengeInfo : IMessage<ConfigDataAbysslCha
 		}
 		else
 		{
-			NormalOpenInfo_.Add(_1.NormalOpenInfo_);
+			NormalOpenInfo_.Add(p1.NormalOpenInfo_);
 		}
-		if (_1.HardStartTime.Length != 0)
+		if (p1.HardStartTime.Length != 0)
 		{
-			HardStartTime = _1.HardStartTime;
+			HardStartTime = p1.HardStartTime;
 		}
 		if (HardOpenList_ == CommonFields.DefaultInts)
 		{
 			HardOpenList_ = CommonFields.TempInts;
-			HardOpenList_.Add(_1.HardOpenList_);
+			HardOpenList_.Add(p1.HardOpenList_);
 			if (HardOpenList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -590,16 +590,16 @@ public sealed class ConfigDataAbysslChallengeInfo : IMessage<ConfigDataAbysslCha
 		}
 		else
 		{
-			HardOpenList_.Add(_1.HardOpenList_);
+			HardOpenList_.Add(p1.HardOpenList_);
 		}
-		if (_1.HardOpenPeriond != 0)
+		if (p1.HardOpenPeriond != 0)
 		{
-			HardOpenPeriond = _1.HardOpenPeriond;
+			HardOpenPeriond = p1.HardOpenPeriond;
 		}
 		if (HardRandomAffixList1_ == CommonFields.DefaultInts)
 		{
 			HardRandomAffixList1_ = CommonFields.TempInts;
-			HardRandomAffixList1_.Add(_1.HardRandomAffixList1_);
+			HardRandomAffixList1_.Add(p1.HardRandomAffixList1_);
 			if (HardRandomAffixList1_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -611,12 +611,12 @@ public sealed class ConfigDataAbysslChallengeInfo : IMessage<ConfigDataAbysslCha
 		}
 		else
 		{
-			HardRandomAffixList1_.Add(_1.HardRandomAffixList1_);
+			HardRandomAffixList1_.Add(p1.HardRandomAffixList1_);
 		}
 		if (HardRandomAffixList2_ == CommonFields.DefaultInts)
 		{
 			HardRandomAffixList2_ = CommonFields.TempInts;
-			HardRandomAffixList2_.Add(_1.HardRandomAffixList2_);
+			HardRandomAffixList2_.Add(p1.HardRandomAffixList2_);
 			if (HardRandomAffixList2_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -628,52 +628,52 @@ public sealed class ConfigDataAbysslChallengeInfo : IMessage<ConfigDataAbysslCha
 		}
 		else
 		{
-			HardRandomAffixList2_.Add(_1.HardRandomAffixList2_);
+			HardRandomAffixList2_.Add(p1.HardRandomAffixList2_);
 		}
-		if (_1.SweepLimitNum != 0)
+		if (p1.SweepLimitNum != 0)
 		{
-			SweepLimitNum = _1.SweepLimitNum;
+			SweepLimitNum = p1.SweepLimitNum;
 		}
-		if (_1.SweepInitialNum != 0)
+		if (p1.SweepInitialNum != 0)
 		{
-			SweepInitialNum = _1.SweepInitialNum;
+			SweepInitialNum = p1.SweepInitialNum;
 		}
-		if (_1.SweepAddNum != 0)
+		if (p1.SweepAddNum != 0)
 		{
-			SweepAddNum = _1.SweepAddNum;
+			SweepAddNum = p1.SweepAddNum;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				StartTime = string.Intern(_1.ReadString());
+				StartTime = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				EndTime = string.Intern(_1.ReadString());
+				EndTime = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				HardClosed = _1.ReadBool();
+				HardClosed = p1.ReadBool();
 				break;
 			case 48u:
 			case 50u:
 				if (RankLS_ == CommonFields.DefaultInts)
 				{
 					RankLS_ = CommonFields.TempInts;
-					RankLS_.AddEntriesFrom(_1, _repeated_RankLS_codec);
+					RankLS_.AddEntriesFrom(p1, _repeated_RankLS_codec);
 					if (RankLS_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -685,14 +685,14 @@ public sealed class ConfigDataAbysslChallengeInfo : IMessage<ConfigDataAbysslCha
 				}
 				else
 				{
-					RankLS_.AddEntriesFrom(_1, _repeated_RankLS_codec);
+					RankLS_.AddEntriesFrom(p1, _repeated_RankLS_codec);
 				}
 				break;
 			case 58u:
 				if (NormalOpenInfo_ == CommonFields.DefaultAbysslLevelOpenInfos)
 				{
 					NormalOpenInfo_ = CommonFields.TempAbysslLevelOpenInfos;
-					NormalOpenInfo_.AddEntriesFrom(_1, _repeated_NormalOpenInfo_codec);
+					NormalOpenInfo_.AddEntriesFrom(p1, _repeated_NormalOpenInfo_codec);
 					if (NormalOpenInfo_.Count != 0)
 					{
 						CommonFields.TempAbysslLevelOpenInfos = new RepeatedField<AbysslLevelOpenInfo>();
@@ -704,18 +704,18 @@ public sealed class ConfigDataAbysslChallengeInfo : IMessage<ConfigDataAbysslCha
 				}
 				else
 				{
-					NormalOpenInfo_.AddEntriesFrom(_1, _repeated_NormalOpenInfo_codec);
+					NormalOpenInfo_.AddEntriesFrom(p1, _repeated_NormalOpenInfo_codec);
 				}
 				break;
 			case 66u:
-				HardStartTime = string.Intern(_1.ReadString());
+				HardStartTime = string.Intern(p1.ReadString());
 				break;
 			case 72u:
 			case 74u:
 				if (HardOpenList_ == CommonFields.DefaultInts)
 				{
 					HardOpenList_ = CommonFields.TempInts;
-					HardOpenList_.AddEntriesFrom(_1, _repeated_HardOpenList_codec);
+					HardOpenList_.AddEntriesFrom(p1, _repeated_HardOpenList_codec);
 					if (HardOpenList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -727,18 +727,18 @@ public sealed class ConfigDataAbysslChallengeInfo : IMessage<ConfigDataAbysslCha
 				}
 				else
 				{
-					HardOpenList_.AddEntriesFrom(_1, _repeated_HardOpenList_codec);
+					HardOpenList_.AddEntriesFrom(p1, _repeated_HardOpenList_codec);
 				}
 				break;
 			case 80u:
-				HardOpenPeriond = _1.ReadInt32();
+				HardOpenPeriond = p1.ReadInt32();
 				break;
 			case 88u:
 			case 90u:
 				if (HardRandomAffixList1_ == CommonFields.DefaultInts)
 				{
 					HardRandomAffixList1_ = CommonFields.TempInts;
-					HardRandomAffixList1_.AddEntriesFrom(_1, _repeated_HardRandomAffixList1_codec);
+					HardRandomAffixList1_.AddEntriesFrom(p1, _repeated_HardRandomAffixList1_codec);
 					if (HardRandomAffixList1_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -750,7 +750,7 @@ public sealed class ConfigDataAbysslChallengeInfo : IMessage<ConfigDataAbysslCha
 				}
 				else
 				{
-					HardRandomAffixList1_.AddEntriesFrom(_1, _repeated_HardRandomAffixList1_codec);
+					HardRandomAffixList1_.AddEntriesFrom(p1, _repeated_HardRandomAffixList1_codec);
 				}
 				break;
 			case 96u:
@@ -758,7 +758,7 @@ public sealed class ConfigDataAbysslChallengeInfo : IMessage<ConfigDataAbysslCha
 				if (HardRandomAffixList2_ == CommonFields.DefaultInts)
 				{
 					HardRandomAffixList2_ = CommonFields.TempInts;
-					HardRandomAffixList2_.AddEntriesFrom(_1, _repeated_HardRandomAffixList2_codec);
+					HardRandomAffixList2_.AddEntriesFrom(p1, _repeated_HardRandomAffixList2_codec);
 					if (HardRandomAffixList2_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -770,17 +770,17 @@ public sealed class ConfigDataAbysslChallengeInfo : IMessage<ConfigDataAbysslCha
 				}
 				else
 				{
-					HardRandomAffixList2_.AddEntriesFrom(_1, _repeated_HardRandomAffixList2_codec);
+					HardRandomAffixList2_.AddEntriesFrom(p1, _repeated_HardRandomAffixList2_codec);
 				}
 				break;
 			case 104u:
-				SweepLimitNum = _1.ReadInt32();
+				SweepLimitNum = p1.ReadInt32();
 				break;
 			case 112u:
-				SweepInitialNum = _1.ReadInt32();
+				SweepInitialNum = p1.ReadInt32();
 				break;
 			case 120u:
-				SweepAddNum = _1.ReadInt32();
+				SweepAddNum = p1.ReadInt32();
 				break;
 			}
 		}

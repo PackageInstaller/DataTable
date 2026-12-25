@@ -14,10 +14,10 @@ public class ComposeSoulNetTask : NetWorkTaskBase
 
 	public List<BagItem> BagItem { get; protected set; }
 
-	public ComposeSoulNetTask(ConfigDataSoulRarityInfo _1, int _1)
+	public ComposeSoulNetTask(ConfigDataSoulRarityInfo p1, int p2)
 	{
-		m_soulRarityInfo = _1;
-		m_soulCount = _1;
+		m_soulRarityInfo = p1;
+		m_soulCount = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -38,12 +38,12 @@ public class ComposeSoulNetTask : NetWorkTaskBase
 		return m_playerContext.SendComposeSoulReq(m_soulRarityInfo.Rarity, m_soulCount);
 	}
 
-	private void OnComposeSouAck(int _1, int _1, int _1, List<BagItem> _1)
+	private void OnComposeSouAck(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		Result = _1;
-		m_soulId = _1;
-		m_soulCount = _1;
-		BagItem = _1;
+		Result = p1;
+		m_soulId = p2;
+		m_soulCount = p3;
+		BagItem = p4;
 		OnTransactionComplete();
 	}
 }

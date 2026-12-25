@@ -17,28 +17,28 @@ public class UnchartedActivityButtonConfig : UnchartedButtonConfig
 
 	public override GameFunctionType gameFuncType => UnchartedUIUtility.AdaptGameFunctionType(activityType);
 
-	public void SetActivityButtonId(int _1)
+	public void SetActivityButtonId(int p1)
 	{
-		m_activityButtonId = _1;
+		m_activityButtonId = p1;
 	}
 
 	protected override void OnRefresh()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(activityId);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(activityId);
 		if (iLBOperationalActivityBase != null && !OperateActivityUIUtil.IsPastActivity(activityId))
 		{
 			DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-			if (currServerTime < iLBOperationalActivityBase._0024rIe())
+			if (currServerTime < iLBOperationalActivityBase._0024gke())
 			{
 				RefreshByState(EState.Prepare);
 			}
-			else if (currServerTime < iLBOperationalActivityBase._0024sIe())
+			else if (currServerTime < iLBOperationalActivityBase._0024hke())
 			{
-				RefreshByState(EState.During, iLBOperationalActivityBase._0024RIe(), iLBOperationalActivityBase._0024sIe());
+				RefreshByState(EState.During, iLBOperationalActivityBase._0024Gke(), iLBOperationalActivityBase._0024hke());
 			}
-			else if (currServerTime < iLBOperationalActivityBase._0024SIe())
+			else if (currServerTime < iLBOperationalActivityBase._0024Hke())
 			{
-				RefreshByState(EState.Reward, iLBOperationalActivityBase._0024SIe());
+				RefreshByState(EState.Reward, iLBOperationalActivityBase._0024Hke());
 			}
 			else
 			{

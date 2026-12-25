@@ -34,22 +34,22 @@ public class RewindTimelineController : MonoBehaviour
 		}
 	}
 
-	public static RewindTimelineController CreateController(Transform _1)
+	public static RewindTimelineController CreateController(Transform p1)
 	{
-		RewindTimelineController rewindTimelineController = _1.GetComponent<RewindTimelineController>();
+		RewindTimelineController rewindTimelineController = p1.GetComponent<RewindTimelineController>();
 		if (rewindTimelineController == null)
 		{
-			rewindTimelineController = _1.gameObject.AddComponent<RewindTimelineController>();
+			rewindTimelineController = p1.gameObject.AddComponent<RewindTimelineController>();
 		}
 		return rewindTimelineController;
 	}
 
 	public void ResetMuteAsset()
 	{
-		ChangeNeedMuteAssetTo(false, true);
+		ChangeNeedMuteAssetTo(p1: false, p2: true);
 	}
 
-	public void InitTimelineController(string _1, string _1)
+	public void InitTimelineController(string p1, string p2)
 	{
 		if (null == m_playableDirector)
 		{
@@ -59,17 +59,17 @@ public class RewindTimelineController : MonoBehaviour
 		{
 			m_playableDirector.playOnAwake = false;
 			m_playableDirector.Pause();
-			InitLogicClipInfo(_1);
-			InitNeedMuteTracks(_1);
+			InitLogicClipInfo(p2);
+			InitNeedMuteTracks(p1);
 		}
 	}
 
-	public void SetTimelineToLogicClipIndex(int _1, string _1)
+	public void SetTimelineToLogicClipIndex(int p1, string p2)
 	{
-		TimelineClip logicClipByIndex = GetLogicClipByIndex(_1, _1);
+		TimelineClip logicClipByIndex = GetLogicClipByIndex(p1, p2);
 		if (logicClipByIndex == null)
 		{
-			Debug.LogErrorFormat("RewindTimelineController SetTimelineToLogicClipIndex error: {0} {1}", _1, _1);
+			Debug.LogErrorFormat("RewindTimelineController SetTimelineToLogicClipIndex error: {0} {1}", p1, p2);
 		}
 		else
 		{
@@ -77,36 +77,36 @@ public class RewindTimelineController : MonoBehaviour
 		}
 	}
 
-	public bool PlayTimelineBetweenClip(int _1, string _1, int _1, string _1, Action _1)
+	public bool PlayTimelineBetweenClip(int p1, string p2, int p3, string p4, Action p5)
 	{
-		TimelineClip logicClipByIndex = GetLogicClipByIndex(_1, _1);
-		TimelineClip logicClipByIndex2 = GetLogicClipByIndex(_1, _1);
+		TimelineClip logicClipByIndex = GetLogicClipByIndex(p1, p2);
+		TimelineClip logicClipByIndex2 = GetLogicClipByIndex(p3, p4);
 		if (logicClipByIndex == null || logicClipByIndex2 == null)
 		{
-			Debug.LogErrorFormat("RewindTimelineController PlayTimelineBetweenScene error: {0} {1} -> {2} {3}", _1, _1, _1, _1);
-			_1?.Invoke();
+			Debug.LogErrorFormat("RewindTimelineController PlayTimelineBetweenScene error: {0} {1} -> {2} {3}", p1, p2, p3, p4);
+			p5?.Invoke();
 			return false;
 		}
 		if (logicClipByIndex.LogicEndTime() >= logicClipByIndex2.LogicEndTime() || m_playableDirector.time >= logicClipByIndex2.LogicEndTime())
 		{
 			PauseTimelineToTimeImm(logicClipByIndex2);
-			_1?.Invoke();
+			p5?.Invoke();
 			return false;
 		}
-		ChangeNeedMuteAssetTo(false, false);
+		ChangeNeedMuteAssetTo(p1: false);
 		if (m_playableDirector.time < logicClipByIndex.LogicEndTime())
 		{
 			ForceEvaluateTimelineToTime(logicClipByIndex.LogicEndTime());
 		}
-		m_playEndCallBack = _1;
+		m_playEndCallBack = p5;
 		m_targetTime = logicClipByIndex2.LogicEndTime();
 		m_playableDirector.Play();
 		return true;
 	}
 
-	public TimelineClip GetLogicClipByIndex(int _1, string _1)
+	public TimelineClip GetLogicClipByIndex(int p1, string p2)
 	{
-		if (_1 < 0 || _1 >= m_logicClips.Count)
+		if (p1 < 0 || p1 >= m_logicClips.Count)
 		{
 			return null;
 		}
@@ -114,13 +114,13 @@ public class RewindTimelineController : MonoBehaviour
 		for (int i = 0; i < m_logicClips.Count; i++)
 		{
 			TimelineClip timelineClip = m_logicClips.get_Item(i);
-			if (string.IsNullOrEmpty(_1) && i == _1)
+			if (string.IsNullOrEmpty(p2) && i == p1)
 			{
 				return timelineClip;
 			}
-			if (string.Equals(timelineClip.displayName, _1, StringComparison.OrdinalIgnoreCase))
+			if (string.Equals(timelineClip.displayName, p2, StringComparison.OrdinalIgnoreCase))
 			{
-				if (num == _1)
+				if (num == p1)
 				{
 					return timelineClip;
 				}
@@ -130,7 +130,7 @@ public class RewindTimelineController : MonoBehaviour
 		return null;
 	}
 
-	private void InitNeedMuteTracks(string _1)
+	private void InitNeedMuteTracks(string p1)
 	{
 		m_needMuteTracks.Clear();
 		bool flag = false;
@@ -139,7 +139,7 @@ public class RewindTimelineController : MonoBehaviour
 			if (!outputTrack.muted)
 			{
 				GroupTrack groupTrack = outputTrack.GetGroup();
-				bool flag2 = null != groupTrack && string.Equals(groupTrack.name, _1, StringComparison.OrdinalIgnoreCase);
+				bool flag2 = null != groupTrack && string.Equals(groupTrack.name, p1, StringComparison.OrdinalIgnoreCase);
 				flag |= flag2;
 				if (!flag2)
 				{
@@ -153,13 +153,13 @@ public class RewindTimelineController : MonoBehaviour
 		}
 	}
 
-	private void InitLogicClipInfo(string _1)
+	private void InitLogicClipInfo(string p1)
 	{
 		m_logicClips.Clear();
 		foreach (TrackAsset outputTrack in (m_playableDirector.playableAsset as TimelineAsset).GetOutputTracks())
 		{
 			GroupTrack groupTrack = outputTrack.GetGroup();
-			if (null != groupTrack && string.Equals(groupTrack.name, _1, StringComparison.OrdinalIgnoreCase) && outputTrack is TimelineEventTrack)
+			if (null != groupTrack && string.Equals(groupTrack.name, p1, StringComparison.OrdinalIgnoreCase) && outputTrack is TimelineEventTrack)
 			{
 				TimelineEventTrack timelineEventTrack = outputTrack as TimelineEventTrack;
 				m_logicClips.AddRange(timelineEventTrack.GetClips());
@@ -169,39 +169,39 @@ public class RewindTimelineController : MonoBehaviour
 		}
 	}
 
-	private void PauseTimelineToTimeImm(TimelineClip _1)
+	private void PauseTimelineToTimeImm(TimelineClip p1)
 	{
-		double num = _1.LogicEndTime();
+		double num = p1.LogicEndTime();
 		float num2 = Mathf.Max((float)m_longestTime, (float)m_playableDirector.time);
 		bool flag = Mathf.Abs(num2 - (float)num) < 0.1f;
-		bool flag2 = (double)num2 > num + 0.10000000149011612;
+		bool p2 = (double)num2 > num + 0.10000000149011612;
 		if (!flag)
 		{
-			ChangeNeedMuteAssetTo(flag2);
+			ChangeNeedMuteAssetTo(p2);
 		}
 		ForceEvaluateTimelineToTime(num);
 		m_longestTime = Mathf.Max((float)m_longestTime, (float)num);
 	}
 
-	private void ForceEvaluateTimelineToTime(double _1)
+	private void ForceEvaluateTimelineToTime(double p1)
 	{
-		m_playableDirector.time = _1;
+		m_playableDirector.time = p1;
 		m_playableDirector.Evaluate();
 		m_playableDirector.Pause();
 	}
 
-	private void ChangeNeedMuteAssetTo(bool _1, bool _1 = false)
+	private void ChangeNeedMuteAssetTo(bool p1, bool p2 = false)
 	{
 		bool flag = false;
 		foreach (TrackAsset needMuteTrack in m_needMuteTracks)
 		{
-			if (needMuteTrack.muted != _1)
+			if (needMuteTrack.muted != p1)
 			{
 				flag = true;
 			}
-			needMuteTrack.muted = _1;
+			needMuteTrack.muted = p1;
 		}
-		if (flag && !_1)
+		if (flag && !p2)
 		{
 			m_playableDirector.RebuildGraph();
 		}

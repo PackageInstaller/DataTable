@@ -116,18 +116,18 @@ public sealed class WorldMapInfoDataSectionNtf : IMessage<WorldMapInfoDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public WorldMapInfoDataSectionNtf(WorldMapInfoDataSectionNtf _1)
+	public WorldMapInfoDataSectionNtf(WorldMapInfoDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		CurWorldId_ = _1.CurWorldId_;
-		CompletedEventIds_ = _1.CompletedEventIds_.Clone();
-		RandomEvents_ = _1.RandomEvents_.Clone();
-		WorldInfos_ = _1.WorldInfos_.Clone();
-		ChapterInfos_ = _1.ChapterInfos_.Clone();
-		EventInfos_ = _1.EventInfos_.Clone();
-		WorldGroupInfos_ = _1.WorldGroupInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		CurWorldId_ = p1.CurWorldId_;
+		CompletedEventIds_ = p1.CompletedEventIds_.Clone();
+		RandomEvents_ = p1.RandomEvents_.Clone();
+		WorldInfos_ = p1.WorldInfos_.Clone();
+		ChapterInfos_ = p1.ChapterInfos_.Clone();
+		EventInfos_ = p1.EventInfos_.Clone();
+		WorldGroupInfos_ = p1.WorldGroupInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -137,55 +137,55 @@ public sealed class WorldMapInfoDataSectionNtf : IMessage<WorldMapInfoDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as WorldMapInfoDataSectionNtf);
+		return Equals(p1 as WorldMapInfoDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(WorldMapInfoDataSectionNtf _1)
+	public bool Equals(WorldMapInfoDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (CurWorldId != _1.CurWorldId)
+		if (CurWorldId != p1.CurWorldId)
 		{
 			return false;
 		}
-		if (!CompletedEventIds_.Equals(_1.CompletedEventIds_))
+		if (!CompletedEventIds_.Equals(p1.CompletedEventIds_))
 		{
 			return false;
 		}
-		if (!RandomEvents_.Equals(_1.RandomEvents_))
+		if (!RandomEvents_.Equals(p1.RandomEvents_))
 		{
 			return false;
 		}
-		if (!WorldInfos_.Equals(_1.WorldInfos_))
+		if (!WorldInfos_.Equals(p1.WorldInfos_))
 		{
 			return false;
 		}
-		if (!ChapterInfos_.Equals(_1.ChapterInfos_))
+		if (!ChapterInfos_.Equals(p1.ChapterInfos_))
 		{
 			return false;
 		}
-		if (!EventInfos_.Equals(_1.EventInfos_))
+		if (!EventInfos_.Equals(p1.EventInfos_))
 		{
 			return false;
 		}
-		if (!WorldGroupInfos_.Equals(_1.WorldGroupInfos_))
+		if (!WorldGroupInfos_.Equals(p1.WorldGroupInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -220,27 +220,27 @@ public sealed class WorldMapInfoDataSectionNtf : IMessage<WorldMapInfoDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (CurWorldId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteUInt32(CurWorldId);
+			p1.WriteRawTag(16);
+			p1.WriteUInt32(CurWorldId);
 		}
-		CompletedEventIds_.WriteTo(_1, _repeated_CompletedEventIds_codec);
-		RandomEvents_.WriteTo(_1, _repeated_RandomEvents_codec);
-		WorldInfos_.WriteTo(_1, _repeated_WorldInfos_codec);
-		ChapterInfos_.WriteTo(_1, _repeated_ChapterInfos_codec);
-		EventInfos_.WriteTo(_1, _repeated_EventInfos_codec);
-		WorldGroupInfos_.WriteTo(_1, _repeated_WorldGroupInfos_codec);
+		CompletedEventIds_.WriteTo(p1, _repeated_CompletedEventIds_codec);
+		RandomEvents_.WriteTo(p1, _repeated_RandomEvents_codec);
+		WorldInfos_.WriteTo(p1, _repeated_WorldInfos_codec);
+		ChapterInfos_.WriteTo(p1, _repeated_ChapterInfos_codec);
+		EventInfos_.WriteTo(p1, _repeated_EventInfos_codec);
+		WorldGroupInfos_.WriteTo(p1, _repeated_WorldGroupInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -270,63 +270,63 @@ public sealed class WorldMapInfoDataSectionNtf : IMessage<WorldMapInfoDataSectio
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(WorldMapInfoDataSectionNtf _1)
+	public void MergeFrom(WorldMapInfoDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.CurWorldId != 0)
+			if (p1.CurWorldId != 0)
 			{
-				CurWorldId = _1.CurWorldId;
+				CurWorldId = p1.CurWorldId;
 			}
-			CompletedEventIds_.Add(_1.CompletedEventIds_);
-			RandomEvents_.Add(_1.RandomEvents_);
-			WorldInfos_.Add(_1.WorldInfos_);
-			ChapterInfos_.Add(_1.ChapterInfos_);
-			EventInfos_.Add(_1.EventInfos_);
-			WorldGroupInfos_.Add(_1.WorldGroupInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CompletedEventIds_.Add(p1.CompletedEventIds_);
+			RandomEvents_.Add(p1.RandomEvents_);
+			WorldInfos_.Add(p1.WorldInfos_);
+			ChapterInfos_.Add(p1.ChapterInfos_);
+			EventInfos_.Add(p1.EventInfos_);
+			WorldGroupInfos_.Add(p1.WorldGroupInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 16u:
-				CurWorldId = _1.ReadUInt32();
+				CurWorldId = p1.ReadUInt32();
 				break;
 			case 24u:
 			case 26u:
-				CompletedEventIds_.AddEntriesFrom(_1, _repeated_CompletedEventIds_codec);
+				CompletedEventIds_.AddEntriesFrom(p1, _repeated_CompletedEventIds_codec);
 				break;
 			case 34u:
-				RandomEvents_.AddEntriesFrom(_1, _repeated_RandomEvents_codec);
+				RandomEvents_.AddEntriesFrom(p1, _repeated_RandomEvents_codec);
 				break;
 			case 42u:
-				WorldInfos_.AddEntriesFrom(_1, _repeated_WorldInfos_codec);
+				WorldInfos_.AddEntriesFrom(p1, _repeated_WorldInfos_codec);
 				break;
 			case 50u:
-				ChapterInfos_.AddEntriesFrom(_1, _repeated_ChapterInfos_codec);
+				ChapterInfos_.AddEntriesFrom(p1, _repeated_ChapterInfos_codec);
 				break;
 			case 58u:
-				EventInfos_.AddEntriesFrom(_1, _repeated_EventInfos_codec);
+				EventInfos_.AddEntriesFrom(p1, _repeated_EventInfos_codec);
 				break;
 			case 66u:
-				WorldGroupInfos_.AddEntriesFrom(_1, _repeated_WorldGroupInfos_codec);
+				WorldGroupInfos_.AddEntriesFrom(p1, _repeated_WorldGroupInfos_codec);
 				break;
 			}
 		}

@@ -7,10 +7,10 @@ public class BattleSceneActorManagerHideActorsExceptProcessClip : ProcessClip
 {
 	public IList<int> actors;
 
-	public static BattleSceneActorManagerHideActorsExceptProcessClip Create(IList<int> _1)
+	public static BattleSceneActorManagerHideActorsExceptProcessClip Create(IList<int> p1)
 	{
 		BattleSceneActorManagerHideActorsExceptProcessClip battleSceneActorManagerHideActorsExceptProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<BattleSceneActorManagerHideActorsExceptProcessClip>();
-		battleSceneActorManagerHideActorsExceptProcessClip.actors = _1;
+		battleSceneActorManagerHideActorsExceptProcessClip.actors = p1;
 		return battleSceneActorManagerHideActorsExceptProcessClip;
 	}
 

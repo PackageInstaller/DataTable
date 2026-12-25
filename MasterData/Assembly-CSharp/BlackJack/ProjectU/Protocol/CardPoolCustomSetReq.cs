@@ -54,12 +54,12 @@ public sealed class CardPoolCustomSetReq : IMessage<CardPoolCustomSetReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public CardPoolCustomSetReq(CardPoolCustomSetReq _1)
+	public CardPoolCustomSetReq(CardPoolCustomSetReq p1)
 		: this()
 	{
-		PoolId_ = _1.PoolId_;
-		CustomCardIds_ = _1.CustomCardIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PoolId_ = p1.PoolId_;
+		CustomCardIds_ = p1.CustomCardIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class CardPoolCustomSetReq : IMessage<CardPoolCustomSetReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CardPoolCustomSetReq);
+		return Equals(p1 as CardPoolCustomSetReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CardPoolCustomSetReq _1)
+	public bool Equals(CardPoolCustomSetReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (PoolId != _1.PoolId)
+		if (PoolId != p1.PoolId)
 		{
 			return false;
 		}
-		if (!CustomCardIds_.Equals(_1.CustomCardIds_))
+		if (!CustomCardIds_.Equals(p1.CustomCardIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class CardPoolCustomSetReq : IMessage<CardPoolCustomSetReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (PoolId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(PoolId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(PoolId);
 		}
-		CustomCardIds_.WriteTo(_1, _repeated_CustomCardIds_codec);
+		CustomCardIds_.WriteTo(p1, _repeated_CustomCardIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,36 +150,36 @@ public sealed class CardPoolCustomSetReq : IMessage<CardPoolCustomSetReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CardPoolCustomSetReq _1)
+	public void MergeFrom(CardPoolCustomSetReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.PoolId != 0)
+			if (p1.PoolId != 0)
 			{
-				PoolId = _1.PoolId;
+				PoolId = p1.PoolId;
 			}
-			CustomCardIds_.Add(_1.CustomCardIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CustomCardIds_.Add(p1.CustomCardIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				PoolId = _1.ReadInt32();
+				PoolId = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
-				CustomCardIds_.AddEntriesFrom(_1, _repeated_CustomCardIds_codec);
+				CustomCardIds_.AddEntriesFrom(p1, _repeated_CustomCardIds_codec);
 				break;
 			}
 		}

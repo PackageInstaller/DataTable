@@ -20,37 +20,37 @@ public static class GuildBattleMainUIUtil
 
 	public static int m_showDebugInfo;
 
-	public static bool IsGuildBattleValid(bool _1 = true)
+	public static bool IsGuildBattleValid(bool p1 = true)
 	{
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_GuildBattle, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_GuildBattle, p1))
 		{
 			return false;
 		}
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_GuildBattle, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_GuildBattle, p1))
 		{
 			return false;
 		}
-		return IsInGuild(_1);
+		return IsInGuild(p1);
 	}
 
-	public static bool IsGuildResearchValid(bool _1 = true)
+	public static bool IsGuildResearchValid(bool p1 = true)
 	{
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_GuildTalentDonate, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_GuildTalentDonate, p1))
 		{
 			return false;
 		}
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_GuildTalentDonate, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_GuildTalentDonate, p1))
 		{
 			return false;
 		}
-		return IsInGuild(_1);
+		return IsInGuild(p1);
 	}
 
-	public static bool IsInGuild(bool _1 = true)
+	public static bool IsInGuild(bool p1 = true)
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024oyd() == null)
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ChatOfNoGuide);
 			}
@@ -59,7 +59,7 @@ public static class GuildBattleMainUIUtil
 		return true;
 	}
 
-	public static void SendGetGuildBattleInfoReq(Action<bool> _1)
+	public static void SendGetGuildBattleInfoReq(Action<bool> p1)
 	{
 		GuildBattleInfoGetReqNetTask guildBattleInfoGetReqNetTask = new GuildBattleInfoGetReqNetTask();
 		guildBattleInfoGetReqNetTask.EventOnStop += (Task task) =>
@@ -68,42 +68,42 @@ public static class GuildBattleMainUIUtil
 			if (guildBattleInfoGetReqNetTask2.Result != 0)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(guildBattleInfoGetReqNetTask2.Result);
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1(obj: false);
+					p1(obj: false);
 				}
 			}
 			else
 			{
-				GuildNetworkUtil.UpdateGuildInfo(null, _1);
+				GuildNetworkUtil.UpdateGuildInfo(null, p1);
 			}
 		};
 		guildBattleInfoGetReqNetTask.Start();
 	}
 
-	public static void GetInfoAndUpdateGuildBattleUI(Action<bool> _1 = null, string _1 = "BattleTimer")
+	public static void GetInfoAndUpdateGuildBattleUI(Action<bool> p1 = null, string p2 = "BattleTimer")
 	{
-		Debug.Log($"GuildBattle M GetInfoAndUpdateGuildBattleUI {_1}");
+		Debug.Log($"GuildBattle M GetInfoAndUpdateGuildBattleUI {p2}");
 		SendGetGuildBattleInfoReq((bool flag) =>
 		{
 			if (flag && UIManager.Instance.FindUITaskWithName(GuildBattleMainUITask.m_taskName) is GuildBattleMainUITask { State: Task.TaskState.Running } guildBattleMainUITask)
 			{
 				guildBattleMainUITask.UpdateUIFromPipelineStart();
 			}
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1(flag);
+				p1(flag);
 			}
 		});
 	}
 
 	public static bool isMeChairOrViceChair()
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024oyd() == null)
 		{
 			return false;
 		}
-		GuildTitle titleByUserId = GuildUIUtil.GetTitleByUserId(projectUPlayerContext.GamePlayer._0024ojD());
+		GuildTitle titleByUserId = GuildUIUtil.GetTitleByUserId(projectUPlayerContext.GamePlayer._0024qkD());
 		if (titleByUserId != GuildTitle.Chairman)
 		{
 			return titleByUserId == GuildTitle.ViceChairman;
@@ -114,17 +114,17 @@ public static class GuildBattleMainUIUtil
 	public static ConfigDataGuildBattleInfo GetGuildBattleConfig()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		ConfigDataGuildBattleInfo configDataGuildBattleInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024mxd() : null)?.GetGuildBattleConfig();
+		ConfigDataGuildBattleInfo configDataGuildBattleInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024oyd() : null)?.GetGuildBattleConfig();
 		if (configDataGuildBattleInfo == null && projectUPlayerContext != null)
 		{
-			return GuildBattleHelper._0024TIb(projectUPlayerContext.GetCurrServerTime());
+			return GuildBattleHelper._0024Zjb(projectUPlayerContext.GetCurrServerTime());
 		}
 		return configDataGuildBattleInfo;
 	}
 
 	public static bool HaveCloseNextSeason()
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024oyd() == null)
 		{
 			return true;
 		}
@@ -154,11 +154,11 @@ public static class GuildBattleMainUIUtil
 		{
 			return battleMainUITest.m_isApply;
 		}
-		if (!IsInGuild(_1: false))
+		if (!IsInGuild(p1: false))
 		{
 			return false;
 		}
-		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024mxd().GetGuildBattleEntityStaticInfo().ApplyInfo.IsApply;
+		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024oyd().GetGuildBattleEntityStaticInfo().ApplyInfo.IsApply;
 	}
 
 	public static GuildBattleStage GetStage()
@@ -168,11 +168,11 @@ public static class GuildBattleMainUIUtil
 		{
 			return battleMainUITest.m_stage;
 		}
-		if (!IsInGuild(_1: false))
+		if (!IsInGuild(p1: false))
 		{
 			return GuildBattleStage.None;
 		}
-		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().SeasonInfo.Stage;
+		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo().SeasonInfo.Stage;
 	}
 
 	public static bool isMatch()
@@ -265,7 +265,7 @@ public static class GuildBattleMainUIUtil
 
 	public static bool isInvalidStage()
 	{
-		if (!IsInGuild(_1: false))
+		if (!IsInGuild(p1: false))
 		{
 			return true;
 		}
@@ -319,11 +319,11 @@ public static class GuildBattleMainUIUtil
 		{
 			return battleMainUITest.m_guildScores.Length;
 		}
-		if (!IsInGuild(_1: false))
+		if (!IsInGuild(p1: false))
 		{
 			return 0;
 		}
-		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList.Count + 1;
+		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList.Count + 1;
 	}
 
 	public static int GetBattleRandomHalf()
@@ -362,23 +362,23 @@ public static class GuildBattleMainUIUtil
 		return battleMainUITest.m_overlapDistance;
 	}
 
-	public static GuildBattleEntityGroupInfo.EntitySummary GetOtherGuildSummaryByIdx(int _1)
+	public static GuildBattleEntityGroupInfo.EntitySummary GetOtherGuildSummaryByIdx(int p1)
 	{
-		if (!IsInGuild(_1: false))
+		if (!IsInGuild(p1: false))
 		{
 			return null;
 		}
-		List<GuildBattleEntityGroupInfo.EntitySummary> clientEntityList = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList;
-		if (_1 < clientEntityList.Count)
+		List<GuildBattleEntityGroupInfo.EntitySummary> clientEntityList = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList;
+		if (p1 < clientEntityList.Count)
 		{
-			return clientEntityList.get_Item(_1);
+			return clientEntityList.get_Item(p1);
 		}
 		return null;
 	}
 
-	public static int GetGuildAttackInstruction(ulong _1)
+	public static int GetGuildAttackInstruction(ulong p1)
 	{
-		IGuild guild = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null);
+		IGuild guild = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024oyd() : null);
 		if (guild == null)
 		{
 			return -1;
@@ -391,7 +391,7 @@ public static class GuildBattleMainUIUtil
 		int result = -1;
 		foreach (KeyValuePair<ulong, int> item in instructions)
 		{
-			if (item.Key == _1)
+			if (item.Key == p1)
 			{
 				result = item.Value;
 				break;
@@ -400,9 +400,9 @@ public static class GuildBattleMainUIUtil
 		return result;
 	}
 
-	public static string GetGuildAttackInstructionStateName(int _1)
+	public static string GetGuildAttackInstructionStateName(int p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			1 => "Priority", 
 			2 => "Free", 
@@ -412,15 +412,15 @@ public static class GuildBattleMainUIUtil
 		};
 	}
 
-	public static int GetGuildDefentRank(ulong _1)
+	public static int GetGuildDefentRank(ulong p1)
 	{
-		IGuild guild = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null);
+		IGuild guild = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024oyd() : null);
 		if (guild == null || isBeforeBattle())
 		{
 			return 0;
 		}
 		int num = 0;
-		if (_1 == guild._0024wAC())
+		if (p1 == guild._0024rBC())
 		{
 			num = guild.GetGuildBattleEntityDynamicInfo().AttackInfo.AttackIndexInfo.AttackIdx;
 		}
@@ -428,7 +428,7 @@ public static class GuildBattleMainUIUtil
 		{
 			foreach (GuildBattleEntityGroupInfo.EntitySummary clientEntity in guild.GetGuildBattleEntityDynamicInfo().GroupInfo.ClientEntityList)
 			{
-				if (clientEntity.GuildId == _1)
+				if (clientEntity.GuildId == p1)
 				{
 					num = clientEntity.DefFormationIndexBreakCount;
 					break;
@@ -455,16 +455,16 @@ public static class GuildBattleMainUIUtil
 		return 3;
 	}
 
-	public static ConfigDataGuildBattlePveLevelInfo GetPVEBattleLevelByLibraryId(int _1)
+	public static ConfigDataGuildBattlePveLevelInfo GetPVEBattleLevelByLibraryId(int p1)
 	{
-		if (!IsInGuild(_1: false))
+		if (!IsInGuild(p1: false))
 		{
 			return null;
 		}
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		int curPveLevelGroupId = projectUPlayerContext.GamePlayer._0024mxd().GetCurPveLevelGroupId(_1);
-		int num = ((curPveLevelGroupId > 0) ? projectUPlayerContext.GamePlayer._0024XAe(curPveLevelGroupId) : 0);
-		return ConfigDataLoader.Instance.GetConfigDataGuildBattlePveLevelInfo(num);
+		int curPveLevelGroupId = projectUPlayerContext.GamePlayer._0024oyd().GetCurPveLevelGroupId(p1);
+		int p2 = ((curPveLevelGroupId > 0) ? projectUPlayerContext.GamePlayer._0024ZBe(curPveLevelGroupId) : 0);
+		return ConfigDataLoader.Instance.GetConfigDataGuildBattlePveLevelInfo(p2);
 	}
 
 	public static int GetServerDayOfYear()
@@ -481,13 +481,13 @@ public static class GuildBattleMainUIUtil
 		return currServerTime.DayOfYear;
 	}
 
-	public static int GetServerDayOfYear(DateTime _1)
+	public static int GetServerDayOfYear(DateTime p1)
 	{
-		if (_1.Hour < 5)
+		if (p1.Hour < 5)
 		{
-			return _1.DayOfYear - 1;
+			return p1.DayOfYear - 1;
 		}
-		return _1.DayOfYear;
+		return p1.DayOfYear;
 	}
 
 	public static int GetLastGuildBattleOpenUIDayOfYear()
@@ -496,9 +496,9 @@ public static class GuildBattleMainUIUtil
 		{
 			return 0;
 		}
-		int  = 0;
-		projectUPlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_GuildBattle, 1000, out );
-		return ;
+		int p = 0;
+		projectUPlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_GuildBattle, 1000, out p);
+		return p;
 	}
 
 	public static int GetLastGuildBattleRedPointOpenUIDayOfYear()
@@ -507,12 +507,12 @@ public static class GuildBattleMainUIUtil
 		{
 			return 0;
 		}
-		int  = 0;
-		if (!projectUPlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_GuildBattle, 1008, out ))
+		int p = 0;
+		if (!projectUPlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_GuildBattle, 1008, out p))
 		{
 			return -2;
 		}
-		return ;
+		return p;
 	}
 
 	public static int GetLastGuildBattleStageRemindSeasonId()
@@ -521,12 +521,12 @@ public static class GuildBattleMainUIUtil
 		{
 			return 0;
 		}
-		int  = 0;
-		if (!projectUPlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_GuildBattle, 1009, out ))
+		int p = 0;
+		if (!projectUPlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_GuildBattle, 1009, out p))
 		{
 			return 0;
 		}
-		return ;
+		return p;
 	}
 
 	public static int GetLastGuildBattleStageRemindStage()
@@ -535,21 +535,21 @@ public static class GuildBattleMainUIUtil
 		{
 			return 0;
 		}
-		int  = 0;
-		if (!projectUPlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_GuildBattle, 1010, out ))
+		int p = 0;
+		if (!projectUPlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_GuildBattle, 1010, out p))
 		{
 			return 0;
 		}
-		return ;
+		return p;
 	}
 
 	public static int GetSeverSeasonId()
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !IsInGuild(_1: false))
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !IsInGuild(p1: false))
 		{
 			return 0;
 		}
-		GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo();
+		GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = projectUPlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo();
 		if (guildBattleEntityDynamicInfo == null || guildBattleEntityDynamicInfo.SeasonInfo == null)
 		{
 			return 0;
@@ -568,11 +568,11 @@ public static class GuildBattleMainUIUtil
 		{
 			return -1;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_GuildBattle, 1003, out var ))
+		if (!projectUPlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_GuildBattle, 1003, out var p))
 		{
 			return -1;
 		}
-		return ;
+		return p;
 	}
 
 	public static int GetLastApplyHintSeasonId()
@@ -581,11 +581,11 @@ public static class GuildBattleMainUIUtil
 		{
 			return -1;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_GuildBattle, 1001, out var ))
+		if (!projectUPlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_GuildBattle, 1001, out var p))
 		{
 			return -1;
 		}
-		return ;
+		return p;
 	}
 
 	public static int GetLastInstructionSeasonId()
@@ -594,11 +594,11 @@ public static class GuildBattleMainUIUtil
 		{
 			return -1;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_GuildBattle, 1011, out var ))
+		if (!projectUPlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_GuildBattle, 1011, out var p))
 		{
 			return -1;
 		}
-		return ;
+		return p;
 	}
 
 	public static GuildBattleStage GetLastStage()
@@ -607,110 +607,110 @@ public static class GuildBattleMainUIUtil
 		{
 			return GuildBattleStage.None;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_GuildBattle, 1005, out var ))
+		if (!projectUPlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_GuildBattle, 1005, out var p))
 		{
 			return GuildBattleStage.None;
 		}
-		return (GuildBattleStage);
+		return (GuildBattleStage)p;
 	}
 
-	public static void UpdateLastGuildBattleOpenUIDayOfYear(int _1)
+	public static void UpdateLastGuildBattleOpenUIDayOfYear(int p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
 			int lastGuildBattleOpenUIDayOfYear = GetLastGuildBattleOpenUIDayOfYear();
-			if (_1 != lastGuildBattleOpenUIDayOfYear)
+			if (p1 != lastGuildBattleOpenUIDayOfYear)
 			{
-				projectUPlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_GuildBattle, 1000);
-				projectUPlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_GuildBattle, 1000, _1);
+				projectUPlayerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_GuildBattle, 1000);
+				projectUPlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_GuildBattle, 1000, p1);
 			}
 		}
 	}
 
-	public static void UpdateLastGuildBattleStageRemindSeasonId(int _1)
+	public static void UpdateLastGuildBattleStageRemindSeasonId(int p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
 			int lastGuildBattleStageRemindSeasonId = GetLastGuildBattleStageRemindSeasonId();
-			if (_1 != lastGuildBattleStageRemindSeasonId)
+			if (p1 != lastGuildBattleStageRemindSeasonId)
 			{
-				projectUPlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_GuildBattle, 1009);
-				projectUPlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_GuildBattle, 1009, _1);
+				projectUPlayerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_GuildBattle, 1009);
+				projectUPlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_GuildBattle, 1009, p1);
 			}
 		}
 	}
 
-	public static void UpdateLastGuildBattleStageRemindStage(int _1)
+	public static void UpdateLastGuildBattleStageRemindStage(int p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
 			int lastGuildBattleStageRemindStage = GetLastGuildBattleStageRemindStage();
-			if (_1 != lastGuildBattleStageRemindStage)
+			if (p1 != lastGuildBattleStageRemindStage)
 			{
-				projectUPlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_GuildBattle, 1010);
-				projectUPlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_GuildBattle, 1010, _1);
+				projectUPlayerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_GuildBattle, 1010);
+				projectUPlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_GuildBattle, 1010, p1);
 			}
 		}
 	}
 
-	public static void UpdateLastGuildBattleRedPointOpenUIDayOfYear(int _1)
+	public static void UpdateLastGuildBattleRedPointOpenUIDayOfYear(int p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
 			int lastGuildBattleRedPointOpenUIDayOfYear = GetLastGuildBattleRedPointOpenUIDayOfYear();
-			if (_1 != lastGuildBattleRedPointOpenUIDayOfYear)
+			if (p1 != lastGuildBattleRedPointOpenUIDayOfYear)
 			{
-				projectUPlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_GuildBattle, 1008);
-				projectUPlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_GuildBattle, 1008, _1);
+				projectUPlayerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_GuildBattle, 1008);
+				projectUPlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_GuildBattle, 1008, p1);
 			}
 		}
 	}
 
-	public static void UpdateLastApplyHintSeasonId(int _1)
+	public static void UpdateLastApplyHintSeasonId(int p1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && IsInGuild(_1: false))
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && IsInGuild(p1: false))
 		{
 			int lastApplyHintSeasonId = GetLastApplyHintSeasonId();
-			if (_1 != lastApplyHintSeasonId)
+			if (p1 != lastApplyHintSeasonId)
 			{
-				projectUPlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_GuildBattle, 1001);
-				projectUPlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_GuildBattle, 1001, _1);
+				projectUPlayerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_GuildBattle, 1001);
+				projectUPlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_GuildBattle, 1001, p1);
 			}
 		}
 	}
 
-	public static void UpdateLastInstructionSeasonId(int _1)
+	public static void UpdateLastInstructionSeasonId(int p1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && IsInGuild(_1: false))
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && IsInGuild(p1: false))
 		{
 			int lastInstructionSeasonId = GetLastInstructionSeasonId();
-			if (_1 != lastInstructionSeasonId)
+			if (p1 != lastInstructionSeasonId)
 			{
-				projectUPlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_GuildBattle, 1011);
-				projectUPlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_GuildBattle, 1011, _1);
+				projectUPlayerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_GuildBattle, 1011);
+				projectUPlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_GuildBattle, 1011, p1);
 			}
 		}
 	}
 
-	public static void UpdateLastSeasonId(int _1)
+	public static void UpdateLastSeasonId(int p1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && IsInGuild(_1: false))
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && IsInGuild(p1: false))
 		{
 			int lastSeasonId = GetLastSeasonId();
-			if (_1 != lastSeasonId)
+			if (p1 != lastSeasonId)
 			{
-				projectUPlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_GuildBattle, 1003);
-				projectUPlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_GuildBattle, 1003, _1);
+				projectUPlayerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_GuildBattle, 1003);
+				projectUPlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_GuildBattle, 1003, p1);
 			}
 		}
 	}
 
-	public static void UpdateLastStage(GuildBattleStage _1)
+	public static void UpdateLastStage(GuildBattleStage p1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && IsInGuild(_1: false) && GetLastStage() != _1)
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && IsInGuild(p1: false) && GetLastStage() != p1)
 		{
-			projectUPlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_GuildBattle, 1005);
-			projectUPlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_GuildBattle, 1005, (int)_1);
+			projectUPlayerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_GuildBattle, 1005);
+			projectUPlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_GuildBattle, 1005, (int)p1);
 		}
 	}
 
@@ -720,45 +720,45 @@ public static class GuildBattleMainUIUtil
 		{
 			return null;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024BZd(GameFunctionType.GameFunctionType_GuildBattle, 1004, out var ))
+		if (!projectUPlayerContext.GamePlayer._0024DAD(GameFunctionType.GameFunctionType_GuildBattle, 1004, out var p))
 		{
 			return null;
 		}
-		return ;
+		return p;
 	}
 
-	public static void UpdateLastStagePVERandomStates(List<int> _1)
+	public static void UpdateLastStagePVERandomStates(List<int> p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
 			List<int> lastStagePVERandomStates = GetLastStagePVERandomStates();
-			if (lastStagePVERandomStates != null || _1 != null)
+			if (lastStagePVERandomStates != null || p1 != null)
 			{
-				projectUPlayerContext.GamePlayer._0024bZd(GameFunctionType.GameFunctionType_GuildBattle, 1004);
-				projectUPlayerContext.GamePlayer._0024AZd(GameFunctionType.GameFunctionType_GuildBattle, 1004, _1);
+				projectUPlayerContext.GamePlayer._0024dAD(GameFunctionType.GameFunctionType_GuildBattle, 1004);
+				projectUPlayerContext.GamePlayer._0024CAD(GameFunctionType.GameFunctionType_GuildBattle, 1004, p1);
 			}
 		}
 	}
 
 	public static List<int> GetLastDistances()
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !IsInGuild(_1: false))
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !IsInGuild(p1: false))
 		{
 			return null;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024BZd(GameFunctionType.GameFunctionType_GuildBattle, 1002, out var ))
+		if (!projectUPlayerContext.GamePlayer._0024DAD(GameFunctionType.GameFunctionType_GuildBattle, 1002, out var p))
 		{
 			return null;
 		}
-		return ;
+		return p;
 	}
 
-	public static void UpdateLastDistances(List<int> _1)
+	public static void UpdateLastDistances(List<int> p1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && IsInGuild(_1: false))
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && IsInGuild(p1: false))
 		{
-			projectUPlayerContext.GamePlayer._0024bZd(GameFunctionType.GameFunctionType_GuildBattle, 1002);
-			projectUPlayerContext.GamePlayer._0024AZd(GameFunctionType.GameFunctionType_GuildBattle, 1002, _1);
+			projectUPlayerContext.GamePlayer._0024dAD(GameFunctionType.GameFunctionType_GuildBattle, 1002);
+			projectUPlayerContext.GamePlayer._0024CAD(GameFunctionType.GameFunctionType_GuildBattle, 1002, p1);
 		}
 	}
 
@@ -768,96 +768,96 @@ public static class GuildBattleMainUIUtil
 		{
 			return 0;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_GuildBattle, 1007, out var ))
+		if (!projectUPlayerContext.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_GuildBattle, 1007, out var p))
 		{
 			return 0;
 		}
-		return ;
+		return p;
 	}
 
-	public static void UpdateLastBattleReplayIndex(int _1)
+	public static void UpdateLastBattleReplayIndex(int p1)
 	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && GetLastBattleReplayIndex() != _1)
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && GetLastBattleReplayIndex() != p1)
 		{
-			projectUPlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_GuildBattle, 1007);
-			projectUPlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_GuildBattle, 1007, _1);
+			projectUPlayerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_GuildBattle, 1007);
+			projectUPlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_GuildBattle, 1007, p1);
 		}
 	}
 
-	public static void ShowGuildBattleGrade(GameObject _1, GameObject _1, Image _1, Text _1)
+	public static void ShowGuildBattleGrade(GameObject p1, GameObject p2, Image p3, Text p4)
 	{
-		if (IsInGuild(_1: false))
+		if (IsInGuild(p1: false))
 		{
-			GuildBattleUtil.ParseGradeScore((GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024mxd().GetGuildBattleEntityStaticInfo().BasicInfo.GradeScore, out var _2, out var _3);
-			ConfigDataGuildBattleGradeInfo configDataGuildBattleGradeInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int)_2);
-			GameObjectUtility.SetGameObjectChildrenActiveCount(_1, _3);
-			GameObjectUtility.SetGameObjectChildrenActiveCount(_1, configDataGuildBattleGradeInfo?.StarLimit ?? 0);
-			if (null != _1 && configDataGuildBattleGradeInfo != null)
+			GuildBattleUtil.ParseGradeScore((GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024oyd().GetGuildBattleEntityStaticInfo().BasicInfo.GradeScore, out var p5, out var p6);
+			ConfigDataGuildBattleGradeInfo configDataGuildBattleGradeInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int)p5);
+			GameObjectUtility.SetGameObjectChildrenActiveCount(p1, p6);
+			GameObjectUtility.SetGameObjectChildrenActiveCount(p2, configDataGuildBattleGradeInfo?.StarLimit ?? 0);
+			if (null != p3 && configDataGuildBattleGradeInfo != null)
 			{
-				_1.sprite = AssetUtility.GetSprite(configDataGuildBattleGradeInfo.ResPath);
+				p3.sprite = AssetUtility.GetSprite(configDataGuildBattleGradeInfo.ResPath);
 			}
-			if (null != _1 && configDataGuildBattleGradeInfo != null)
+			if (null != p4 && configDataGuildBattleGradeInfo != null)
 			{
-				_1.text = ConfigDataUtils._0024MGb(configDataGuildBattleGradeInfo.NameStrKey);
+				p4.text = ConfigDataUtils._0024Shb(configDataGuildBattleGradeInfo.NameStrKey);
 			}
 		}
 	}
 
-	public static void ShowGuildBattleGrade(GameObject _1, Image _1, Text _1)
+	public static void ShowGuildBattleGrade(GameObject p1, Image p2, Text p3)
 	{
-		if (IsInGuild(_1: false))
+		if (IsInGuild(p1: false))
 		{
-			int gradeScore = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024mxd().GetGuildBattleEntityStaticInfo().BasicInfo.GradeScore;
-			ShowGuildBattleGrade(_1, _1, _1, gradeScore);
+			int gradeScore = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024oyd().GetGuildBattleEntityStaticInfo().BasicInfo.GradeScore;
+			ShowGuildBattleGrade(p1, p2, p3, gradeScore);
 		}
 	}
 
-	public static void ShowGuildBattleGrade(GameObject _1, Image _1, Text _1, int _1)
+	public static void ShowGuildBattleGrade(GameObject p1, Image p2, Text p3, int p4)
 	{
-		GuildBattleUtil.ParseGradeScore(_1, out var _2, out var _3);
-		ConfigDataGuildBattleGradeInfo configDataGuildBattleGradeInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int)_2);
+		GuildBattleUtil.ParseGradeScore(p4, out var p5, out var p6);
+		ConfigDataGuildBattleGradeInfo configDataGuildBattleGradeInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int)p5);
 		int num = configDataGuildBattleGradeInfo?.StarLimit ?? 0;
-		GameObjectUtility.SetGameObjectChildrenActiveCount(_1, 0);
-		Transform transform = ((num <= _1.transform.childCount && num > 0) ? _1.transform.GetChild(num - 1) : null);
+		GameObjectUtility.SetGameObjectChildrenActiveCount(p1, 0);
+		Transform transform = ((num <= p1.transform.childCount && num > 0) ? p1.transform.GetChild(num - 1) : null);
 		if (null != transform)
 		{
-			transform.SetActiveSafely(_1: true);
-			GameObject gameObject;
+			transform.SetActiveSafely(p2: true);
+			GameObject p7;
 			if (transform.childCount > 1)
 			{
-				gameObject = transform.GetChild(1).gameObject;
+				p7 = transform.GetChild(1).gameObject;
 			}
 			else
 			{
-				gameObject = ((transform.childCount > 0) ? transform.GetChild(0).gameObject : null);
+				p7 = ((transform.childCount > 0) ? transform.GetChild(0).gameObject : null);
 			}
-			GameObject obj = ((transform.childCount > 1) ? transform.GetChild(0).gameObject : null);
-			GameObjectUtility.SetGameObjectChildrenActiveCount(gameObject, _3);
-			GameObjectUtility.SetGameObjectChildrenActiveCount(obj, num);
+			GameObject p8 = ((transform.childCount > 1) ? transform.GetChild(0).gameObject : null);
+			GameObjectUtility.SetGameObjectChildrenActiveCount(p7, p6);
+			GameObjectUtility.SetGameObjectChildrenActiveCount(p8, num);
 		}
-		if (null != _1 && configDataGuildBattleGradeInfo != null)
+		if (null != p2 && configDataGuildBattleGradeInfo != null)
 		{
-			_1.sprite = AssetUtility.GetSprite(configDataGuildBattleGradeInfo.ResPath);
+			p2.sprite = AssetUtility.GetSprite(configDataGuildBattleGradeInfo.ResPath);
 		}
-		if (null != _1 && configDataGuildBattleGradeInfo != null)
+		if (null != p3 && configDataGuildBattleGradeInfo != null)
 		{
-			_1.text = ConfigDataUtils._0024MGb(configDataGuildBattleGradeInfo.NameStrKey);
-		}
-	}
-
-	public static void ShowPlayerSimpleInfoUITask(string _1)
-	{
-		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && !(_1 == projectUPlayerContext.GamePlayer._0024ojD()))
-		{
-			GuildNetworkUtil.GetUserSummaryList(_1, OnGetUserSummaryBack);
+			p3.text = ConfigDataUtils._0024Shb(configDataGuildBattleGradeInfo.NameStrKey);
 		}
 	}
 
-	private static void OnGetUserSummaryBack(bool _1, List<UserSummary> _1)
+	public static void ShowPlayerSimpleInfoUITask(string p1)
 	{
-		if (_1 != null && _1.Count >= 1)
+		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && !(p1 == projectUPlayerContext.GamePlayer._0024qkD()))
 		{
-			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(_1.get_Item(0), Vector3.zero, PostionType.Left);
+			GuildNetworkUtil.GetUserSummaryList(p1, OnGetUserSummaryBack);
+		}
+	}
+
+	private static void OnGetUserSummaryBack(bool p1, List<UserSummary> p2)
+	{
+		if (p2 != null && p2.Count >= 1)
+		{
+			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(p2.get_Item(0), Vector3.zero, PostionType.Left);
 			if (playerSimpleInfoUITask != null)
 			{
 				playerSimpleInfoUITask.EventOnClose += PlayerSimpleInfoUITask_OnClose;
@@ -866,35 +866,35 @@ public static class GuildBattleMainUIUtil
 		}
 	}
 
-	private static void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask _1)
+	private static void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
-			_1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
+			p1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
+			p1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
 		}
 	}
 
-	private static void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask _1, UserSummary _1)
+	private static void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask p1, UserSummary p2)
 	{
-		PlayerCardUITask.GetBussinessCardAndStartUITask(null, _1.UserId);
+		PlayerCardUITask.GetBussinessCardAndStartUITask(null, p2.UserId);
 	}
 
 	public static int GetTeamMaxNum()
 	{
-		return ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null)?._0024RbC() ?? 0;
+		return ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024oyd() : null)?._0024McC() ?? 0;
 	}
 
-	public static void UpdateTeamInfoList(List<GuildExpeditionTeamInfo> _1)
+	public static void UpdateTeamInfoList(List<GuildExpeditionTeamInfo> p1)
 	{
-		IGuild guild = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null);
+		IGuild guild = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024oyd() : null);
 		int teamMaxNum = GetTeamMaxNum();
-		if (teamMaxNum >= 1 && guild != null && _1 != null)
+		if (teamMaxNum >= 1 && guild != null && p1 != null)
 		{
-			_1.Clear();
+			p1.Clear();
 			for (int i = 0; i < teamMaxNum; i++)
 			{
-				_1.Add(guild.GetExpeditionTeam(i));
+				p1.Add(guild.GetExpeditionTeam(i));
 			}
 		}
 	}

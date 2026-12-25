@@ -37,11 +37,11 @@ public class PlatformAppraiseUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PlatformAppraiseUITask StartTask(Action _1)
+	public static PlatformAppraiseUITask StartTask(Action p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(PlatformAppraiseUITask).Name);
-		uIIntentCustom.SetParam("actionOnEnd", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is PlatformAppraiseUITask result))
+		uIIntentCustom.SetParam("actionOnEnd", p1);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is PlatformAppraiseUITask result))
 		{
 			Debug.LogError("start PlatformAppraiseUITask error! ");
 			return null;
@@ -49,27 +49,27 @@ public class PlatformAppraiseUITask : UITask
 		return result;
 	}
 
-	public PlatformAppraiseUITask(string _1)
-		: base(_1)
+	public PlatformAppraiseUITask(string p1)
+		: base(p1)
 	{
 		RegisterListener();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_actionOnEnd = _1.GetClassParam<Action>("actionOnEnd");
+		m_actionOnEnd = p1.GetClassParam<Action>("actionOnEnd");
 	}
 
 	protected override void InitAllUIControllers()

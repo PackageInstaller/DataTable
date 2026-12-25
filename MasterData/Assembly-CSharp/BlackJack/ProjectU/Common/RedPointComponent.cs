@@ -10,35 +10,35 @@ public class RedPointComponent : MonoBehaviour
 	[Serializable]
 	public class EUIEnumClass : SerializableEnum<RedPointSystem.E_UIList>
 	{
-		private bool _0024EyA;
+		private bool _0024cYA;
 
 		public new RedPointSystem.E_UIList Value
 		{
 			get
 			{
-				if (!_0024EyA)
+				if (!_0024cYA)
 				{
-					_0024ipb();
-					_0024EyA = true;
+					_0024PPb();
+					_0024cYA = true;
 				}
 				return m_EnumValue;
 			}
 		}
 
-		private void _0024ipb()
+		private void _0024PPb()
 		{
 			m_EnumValue = (RedPointSystem.E_UIList)Enum.Parse(typeof(RedPointSystem.E_UIList), m_EnumValueAsString, ignoreCase: true);
 		}
 
-		public bool _0024Ipb(RedPointSystem.E_UIList _1)
+		public bool _0024qPb(RedPointSystem.E_UIList p1)
 		{
-			if (_0024EyA && m_EnumValue == _1)
+			if (_0024cYA && m_EnumValue == p1)
 			{
 				return false;
 			}
-			m_EnumValue = _1;
-			m_EnumValueAsString = _1.ToString();
-			_0024EyA = true;
+			m_EnumValue = p1;
+			m_EnumValueAsString = p1.ToString();
+			_0024cYA = true;
 			return true;
 		}
 	}
@@ -53,9 +53,9 @@ public class RedPointComponent : MonoBehaviour
 
 	public List<string> mDynamicParams = new List<string>();
 
-	private int _0024DyA = int.MinValue;
+	private int _0024bYA = int.MinValue;
 
-	private int _0024eyA = int.MinValue;
+	private int _0024BYA = int.MinValue;
 
 	public Image mRedpoint;
 
@@ -65,7 +65,7 @@ public class RedPointComponent : MonoBehaviour
 
 	public Text mRedpointNumText;
 
-	public bool Activated => Singleton<RedPointSystem>.Instance._0024Ppb(msTreeNodeName) > 0;
+	public bool Activated => Singleton<RedPointSystem>.Instance._0024xPb(msTreeNodeName) > 0;
 
 	protected void Awake()
 	{
@@ -95,64 +95,64 @@ public class RedPointComponent : MonoBehaviour
 		}
 		if (!string.IsNullOrEmpty(msTreeNodeName))
 		{
-			Singleton<RedPointSystem>.Instance._0024Npb(msTreeNodeName, OnNotifyChangeNum);
+			Singleton<RedPointSystem>.Instance._0024vPb(msTreeNodeName, OnNotifyChangeNum);
 		}
 		msTreeNodeName = "";
 		if (mbRefreshOnStart)
 		{
-			_0024Fpb();
+			_0024nPb();
 		}
 	}
 
 	private void OnDestroy()
 	{
-		Singleton<RedPointSystem>.Instance._0024Npb(msTreeNodeName, OnNotifyChangeNum);
+		Singleton<RedPointSystem>.Instance._0024vPb(msTreeNodeName, OnNotifyChangeNum);
 	}
 
-	protected virtual void OnNotifyChangeNum(RedPointNode _1)
+	protected virtual void OnNotifyChangeNum(RedPointNode p1)
 	{
 		if (mRedpoint != null)
 		{
-			mRedpoint.SetActiveSafely(_1.PointNum > 0);
+			mRedpoint.SetActiveSafely(p1.PointNum > 0);
 		}
 		if (mRedpointNumText != null && mShowRedpointNum)
 		{
-			mRedpointNumText.text = _1.PointNum.ToString();
+			mRedpointNumText.text = p1.PointNum.ToString();
 		}
 		if (mRedPointNode != null)
 		{
-			mRedPointNode.SetActiveSafely(_1.PointNum > 0);
+			mRedPointNode.SetActiveSafely(p1.PointNum > 0);
 		}
 	}
 
-	public void _0024Fpb()
+	public void _0024nPb()
 	{
-		_0024Hpb();
+		_0024pPb();
 		RefreshUI();
 	}
 
-	public void _0024gpb(RedPointSystem.E_UIList _1)
+	public void _0024NPb(RedPointSystem.E_UIList p1)
 	{
 		if (CEUI == null)
 		{
 			CEUI = new EUIEnumClass();
 		}
-		if (CEUI._0024Ipb(_1))
+		if (CEUI._0024qPb(p1))
 		{
 			if (!string.IsNullOrEmpty(msTreeNodeName))
 			{
-				Singleton<RedPointSystem>.Instance._0024Npb(msTreeNodeName, OnNotifyChangeNum);
+				Singleton<RedPointSystem>.Instance._0024vPb(msTreeNodeName, OnNotifyChangeNum);
 			}
 			msTreeNodeName = "";
 			mDynamicParams.Clear();
-			_0024DyA = int.MinValue;
-			_0024eyA = int.MinValue;
+			_0024bYA = int.MinValue;
+			_0024BYA = int.MinValue;
 		}
 	}
 
 	protected virtual void RefreshUI()
 	{
-		int num = Singleton<RedPointSystem>.Instance._0024Ppb(msTreeNodeName);
+		int num = Singleton<RedPointSystem>.Instance._0024xPb(msTreeNodeName);
 		if (mRedpoint != null)
 		{
 			mRedpoint.SetActiveSafely(num > 0);
@@ -168,76 +168,76 @@ public class RedPointComponent : MonoBehaviour
 	}
 
 	[Obsolete("use SetParam(int idx, int param, bool updatecallback = true) if idx<=1")]
-	public void _0024Gpb(int _1, string _1, bool _1 = true)
+	public void _0024oPb(int p1, string p2, bool p3 = true)
 	{
-		if (_1 >= mDynamicParams.Count)
+		if (p1 >= mDynamicParams.Count)
 		{
-			for (int num = _1 + 1 - mDynamicParams.Count; num > 0; num--)
+			for (int num = p1 + 1 - mDynamicParams.Count; num > 0; num--)
 			{
 				mDynamicParams.Add("");
 			}
 		}
-		mDynamicParams.set_Item(_1, _1);
-		if (_1)
+		mDynamicParams.set_Item(p1, p2);
+		if (p3)
 		{
-			_0024Hpb();
+			_0024pPb();
 		}
 	}
 
-	public void _0024hpb(int _1, int _1, bool _1 = true)
+	public void _0024OPb(int p1, int p2, bool p3 = true)
 	{
-		if (_1 >= 2)
+		if (p1 >= 2)
 		{
 			Debug.LogError("RedPointComponent just surpport max 2");
 			return;
 		}
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			_0024DyA = _1;
+			_0024bYA = p2;
 		}
 		else
 		{
-			_0024eyA = _1;
+			_0024BYA = p2;
 		}
-		if (_1)
+		if (p3)
 		{
-			_0024Hpb();
+			_0024pPb();
 		}
 	}
 
-	private bool _0024Hpb()
+	private bool _0024pPb()
 	{
 		string text = msTreeNodeName;
-		if (Singleton<RedPointSystem>.Instance._0024upb(CEUI.Value))
+		if (Singleton<RedPointSystem>.Instance._0024Bqb(CEUI.Value))
 		{
 			if (mDynamicParams.Count > 0)
 			{
-				string format = Singleton<RedPointSystem>.Instance._0024Rpb(CEUI.Value);
+				string format = Singleton<RedPointSystem>.Instance._0024zPb(CEUI.Value);
 				object[] args = mDynamicParams.ToArray();
 				text = string.Format(format, args);
 			}
-			else if (_0024DyA != int.MinValue && _0024eyA == int.MinValue)
+			else if (_0024bYA != int.MinValue && _0024BYA == int.MinValue)
 			{
-				text = Singleton<RedPointSystem>.Instance._0024spb(CEUI.Value, _0024DyA);
+				text = Singleton<RedPointSystem>.Instance._0024ZPb(CEUI.Value, _0024bYA);
 			}
-			else if (_0024DyA != int.MinValue && _0024eyA != int.MinValue)
+			else if (_0024bYA != int.MinValue && _0024BYA != int.MinValue)
 			{
-				text = Singleton<RedPointSystem>.Instance._0024Spb(CEUI.Value, _0024DyA, _0024eyA);
+				text = Singleton<RedPointSystem>.Instance._0024aqb(CEUI.Value, _0024bYA, _0024BYA);
 			}
 		}
 		else
 		{
-			text = Singleton<RedPointSystem>.Instance._0024Rpb(CEUI.Value);
+			text = Singleton<RedPointSystem>.Instance._0024zPb(CEUI.Value);
 		}
 		bool flag = text != msTreeNodeName;
 		if (flag)
 		{
-			Singleton<RedPointSystem>.Instance._0024Npb(msTreeNodeName, OnNotifyChangeNum);
-			if (Singleton<RedPointSystem>.Instance._0024upb(CEUI.Value))
+			Singleton<RedPointSystem>.Instance._0024vPb(msTreeNodeName, OnNotifyChangeNum);
+			if (Singleton<RedPointSystem>.Instance._0024Bqb(CEUI.Value))
 			{
-				Singleton<RedPointSystem>.Instance._0024vpb(text);
+				Singleton<RedPointSystem>.Instance._0024Cqb(text);
 			}
-			Singleton<RedPointSystem>.Instance._0024npb(text, OnNotifyChangeNum);
+			Singleton<RedPointSystem>.Instance._0024UPb(text, OnNotifyChangeNum);
 		}
 		msTreeNodeName = text;
 		return flag;

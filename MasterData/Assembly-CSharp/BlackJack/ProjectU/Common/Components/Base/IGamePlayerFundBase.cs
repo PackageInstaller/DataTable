@@ -2,7 +2,7 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerFundBase
 {
-	FundInfo _0024dUD();
+	FundInfo _0024fVD();
 
-	bool _0024cUD(int _1, out int _1);
+	bool _0024eVD(int p1, out int p2);
 }

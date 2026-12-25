@@ -8,8 +8,8 @@ public class ActionProcessDialog : ActionProcess
 
 	public int m_dialogType;
 
-	public ActionProcessDialog(int _1)
-		: base(_1)
+	public ActionProcessDialog(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_Dialog;
 	}

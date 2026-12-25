@@ -11,12 +11,12 @@ public class CameraStartSceneOverlayProcessClip : ProcessClip
 
 	public SceneOverlayType overlayType;
 
-	public static CameraStartSceneOverlayProcessClip Create(float _1, float _1, SceneOverlayType _1)
+	public static CameraStartSceneOverlayProcessClip Create(float p1, float p2, SceneOverlayType p3)
 	{
 		CameraStartSceneOverlayProcessClip cameraStartSceneOverlayProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<CameraStartSceneOverlayProcessClip>();
-		cameraStartSceneOverlayProcessClip.intensity = _1;
-		cameraStartSceneOverlayProcessClip.inTime = _1;
-		cameraStartSceneOverlayProcessClip.overlayType = _1;
+		cameraStartSceneOverlayProcessClip.intensity = p1;
+		cameraStartSceneOverlayProcessClip.inTime = p2;
+		cameraStartSceneOverlayProcessClip.overlayType = p3;
 		return cameraStartSceneOverlayProcessClip;
 	}
 

@@ -126,13 +126,13 @@ public class XianJianChallengeUIController : UIControllerBase
 
 	public event Action<ConfigDataBossChallengeLevelInfo> EventOnEnter;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(XianJianChallengeUITask.ChallengeUIMode _1 = XianJianChallengeUITask.ChallengeUIMode.Infos, int _1 = 0)
+	public void UpdateView(XianJianChallengeUITask.ChallengeUIMode p1 = XianJianChallengeUITask.ChallengeUIMode.Infos, int p2 = 0)
 	{
 		ChallengeEntryInfo = XianJianChallengeUtils.GetBossChallengeEntryInfo();
 		if (ChallengeEntryInfo == null)
@@ -140,8 +140,8 @@ public class XianJianChallengeUIController : UIControllerBase
 			Debug.LogError("in XianJianChallengeUIController, get GetBossChallengeEntryInfo error !");
 			return;
 		}
-		m_curMode = _1;
-		ShowViewByModel(_1);
+		m_curMode = p1;
+		ShowViewByModel(p2);
 		EquipSeparatorType curEntryEquipSeparatorType = XianJianChallengeUtils.GetCurEntryEquipSeparatorType();
 		ConfigDataEquipSeparatorTypeInfo configDataEquipSeparatorTypeInfo = ConfigDataLoader.Instance.GetConfigDataEquipSeparatorTypeInfo((int)curEntryEquipSeparatorType);
 		m_equipSeparatorChuanGongObj.SetActiveSafely(configDataEquipSeparatorTypeInfo != null && configDataEquipSeparatorTypeInfo.CharKongFu > 0);
@@ -149,7 +149,7 @@ public class XianJianChallengeUIController : UIControllerBase
 		m_achievementRedMark.SetActiveSafely(XianJianChallengeUtils.IsBossChanllengeRedMark());
 	}
 
-	protected virtual void ShowViewByModel(int _1)
+	protected virtual void ShowViewByModel(int p1)
 	{
 		m_switchState.SetToUIStateExtra((m_curMode == XianJianChallengeUITask.ChallengeUIMode.Infos) ? "Level" : "Nature");
 		ShowList();
@@ -159,11 +159,11 @@ public class XianJianChallengeUIController : UIControllerBase
 			ShowScores("#D8C6A0", "#FFF9CD");
 			return;
 		}
-		if (_1 != 0 || m_curBossItemCtrl == null)
+		if (p1 != 0 || m_curBossItemCtrl == null)
 		{
 			foreach (XianJianChallengeItemUIController item in m_itemPool.GetList())
 			{
-				if (item.ChallengeInfoConf != null && item.ChallengeInfoConf.ID == _1)
+				if (item.ChallengeInfoConf != null && item.ChallengeInfoConf.ID == p1)
 				{
 					m_curBossItemCtrl = item;
 				}
@@ -182,11 +182,11 @@ public class XianJianChallengeUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_stageItem.SetActiveSafely(_1: false);
+		m_stageItem.SetActiveSafely(p2: false);
 		m_itemPool.Setup(m_stageItem.gameObject, m_natureContents);
-		m_levelItem.SetActiveSafely(_1: false);
+		m_levelItem.SetActiveSafely(p2: false);
 		m_levelItemPool.Setup(m_levelItem.gameObject, m_levelItemContents);
-		m_detailHeroItem.SetActiveSafely(_1: false);
+		m_detailHeroItem.SetActiveSafely(p2: false);
 		m_levelHeroPool.Setup(m_detailHeroItem, m_detailHeroGroup);
 		m_scoreTextList.Add(m_scoreText1);
 		m_scoreTextList.Add(m_scoreText2);
@@ -201,7 +201,7 @@ public class XianJianChallengeUIController : UIControllerBase
 		ConfigDataBossChallengeEntryInfo configDataBossChallengeEntryInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeEntryInfo(ChallengeEntryInfo.EntryId);
 		DateTime dateTime = DateTime.Parse(configDataBossChallengeEntryInfo.StartTimeStr);
 		DateTime dateTime2 = DateTime.Parse(configDataBossChallengeEntryInfo.EndTimeStr);
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_BOSSChallengePeriod);
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_BOSSChallengePeriod);
 		string text = $"{dateTime.Minute:D2}";
 		string text2 = $"{dateTime2.Minute:D2}";
 		m_timeText.text = string.Format(format, dateTime.Month, dateTime.Day, dateTime.Hour + ":" + text, dateTime2.Month, dateTime2.Day, dateTime2.Hour + ":" + text2);
@@ -212,9 +212,9 @@ public class XianJianChallengeUIController : UIControllerBase
 		m_itemPool.Deactive();
 		foreach (KeyValuePair<int, BossChallengeNodeInfo> challengeInfo in ChallengeInfos)
 		{
-			bool  = false;
-			XianJianChallengeItemUIController xianJianChallengeItemUIController = m_itemPool.Allocate(out );
-			if ()
+			bool p = false;
+			XianJianChallengeItemUIController xianJianChallengeItemUIController = m_itemPool.Allocate(out p);
+			if (p)
 			{
 				xianJianChallengeItemUIController.EventOnSelect += OnSelectCb;
 				xianJianChallengeItemUIController.EventOnReset += OnResetCb;
@@ -223,23 +223,23 @@ public class XianJianChallengeUIController : UIControllerBase
 		}
 	}
 
-	protected void ShowScores(string _1, string _1)
+	protected void ShowScores(string p1, string p2)
 	{
 		int historyMaxScore = ChallengeEntryInfo.HistoryMaxScore;
 		m_scoreValueText.text = historyMaxScore.ToString();
-		List<ConfigDataBossChallengeRewardInfo> _2 = new List<ConfigDataBossChallengeRewardInfo>();
-		XianJianChallengeUtils.GetRewardInfos(ref _2);
-		if (_2.Count > 0)
+		List<ConfigDataBossChallengeRewardInfo> p3 = new List<ConfigDataBossChallengeRewardInfo>();
+		XianJianChallengeUtils.GetRewardInfos(ref p3);
+		if (p3.Count > 0)
 		{
-			int score = _2.get_Item(0).Score;
+			int score = p3.get_Item(0).Score;
 			int num = score / 4;
 			m_scroreSlider.value = (((float)historyMaxScore / (float)score > 1f) ? 1f : ((float)historyMaxScore / (float)score));
 			for (int i = 0; i < m_scoreTextList.Count; i++)
 			{
-				Text text = m_scoreTextList.get_Item(i);
+				Text p4 = m_scoreTextList.get_Item(i);
 				int num2 = ((i < m_scoreTextList.Count - 1) ? (num * i) : score);
-				string text2 = UIUtility.AddColorTag(num2.ToString(), (historyMaxScore >= num2) ? _1 : _1);
-				text.SetTextSafely(text2);
+				string p5 = UIUtility.AddColorTag(num2.ToString(), (historyMaxScore >= num2) ? p2 : p1);
+				p4.SetTextSafely(p5);
 			}
 		}
 	}
@@ -254,15 +254,15 @@ public class XianJianChallengeUIController : UIControllerBase
 		m_detailImage.sprite = AssetUtility.GetSprite(m_curBossItemCtrl.ChallengeInfoConf.BgImageStr);
 		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)m_curBossItemCtrl.ChallengeInfoConf.ActorSignId);
 		m_detailNature.sprite = AssetUtility.GetSprite(configDataActorSignInfo.NormalSignIconPath);
-		m_detailBossName.text = ConfigDataUtils._0024MGb(m_curBossItemCtrl.ChallengeInfoConf.NameStrKey);
+		m_detailBossName.text = ConfigDataUtils._0024Shb(m_curBossItemCtrl.ChallengeInfoConf.NameStrKey);
 		m_detailSoreNum.text = m_curBossItemCtrl.ChallengeNodeInfo.NodeScore.ToString();
 		m_levelHeroPool.Deactive();
 		List<int> list = m_curBossItemCtrl.ChallengeNodeInfo.UsedCharIds.ToList();
 		for (int i = 0; i < 5; i++)
 		{
-			bool  = false;
-			GameObject gameObject = m_levelHeroPool.Allocate(out );
-			XianJianChallengeUtils.ShowInternalChar((list.Count > i) ? list.get_Item(i) : 0, gameObject);
+			bool p = false;
+			GameObject p2 = m_levelHeroPool.Allocate(out p);
+			XianJianChallengeUtils.ShowInternalChar((list.Count > i) ? list.get_Item(i) : 0, p2);
 		}
 	}
 
@@ -276,9 +276,9 @@ public class XianJianChallengeUIController : UIControllerBase
 		m_levelItemPool.Deactive();
 		foreach (ConfigDataBossChallengeLevelInfo bossLevelInfo in m_curBossItemCtrl.ChallengeInfoConf.BossLevelInfos)
 		{
-			bool  = false;
-			XianJianChallengeLevelItemUIController xianJianChallengeLevelItemUIController = m_levelItemPool.Allocate(out );
-			if ()
+			bool p = false;
+			XianJianChallengeLevelItemUIController xianJianChallengeLevelItemUIController = m_levelItemPool.Allocate(out p);
+			if (p)
 			{
 				xianJianChallengeLevelItemUIController.EventOnEnter += OnEnterCb;
 			}
@@ -286,26 +286,26 @@ public class XianJianChallengeUIController : UIControllerBase
 		}
 	}
 
-	protected void OnEnterCb(ConfigDataBossChallengeLevelInfo _1)
+	protected void OnEnterCb(ConfigDataBossChallengeLevelInfo p1)
 	{
 		if (EventOnEnter != null)
 		{
-			EventOnEnter(_1);
+			EventOnEnter(p1);
 		}
 	}
 
-	private void OnSelectCb(XianJianChallengeItemUIController _1)
+	private void OnSelectCb(XianJianChallengeItemUIController p1)
 	{
-		m_curBossItemCtrl = _1;
+		m_curBossItemCtrl = p1;
 		m_curMode = XianJianChallengeUITask.ChallengeUIMode.Detail;
 		ShowViewByModel(0);
 	}
 
-	private void OnResetCb(XianJianChallengeItemUIController _1)
+	private void OnResetCb(XianJianChallengeItemUIController p1)
 	{
 		if (EventOnReset != null)
 		{
-			EventOnReset(_1.ChallengeInfoConf);
+			EventOnReset(p1.ChallengeInfoConf);
 		}
 	}
 }

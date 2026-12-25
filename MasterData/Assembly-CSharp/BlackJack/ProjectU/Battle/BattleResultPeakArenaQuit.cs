@@ -16,7 +16,7 @@ public class BattleResultPeakArenaQuit : BattleResultBase
 		m_isStartResult = true;
 		GameStaticVar.playerContext.m_replay = null;
 		GameStaticVar.playerContext.SetGameSessionOperateProxy(null);
-		GameStaticVar.playerContext.GamePlayer._0024RTd();
+		GameStaticVar.playerContext.GamePlayer._0024TUd();
 		CommonUtility.SetReconnectBattleId(0);
 		HandleResult();
 	}

@@ -2,11 +2,11 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface IGuildCompMembersBase : IGuildCompBase, IGuildMembersBase
 {
-	void _0024nBC(string _1, bool _1);
+	void _0024iCC(string p1, bool p2);
 
-	void _0024NBC(string _1);
+	void _0024ICC(string p1);
 
-	void _0024oBC();
+	void _0024jCC();
 
-	void _0024OBC(string _1);
+	void _0024JCC(string p1);
 }

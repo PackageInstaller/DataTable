@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class OperateBackFlowUITask(string _1) : UITask(typeof(OperateBackFlowUITask).Name)
+public class OperateBackFlowUITask(string p1) : UITask(typeof(OperateBackFlowUITask).Name)
 {
 	private enum ENPipelineMask
 	{
@@ -54,30 +54,30 @@ public class OperateBackFlowUITask(string _1) : UITask(typeof(OperateBackFlowUIT
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrlDess;
 
-	public static void StartTask(UIIntent _1 = null, Action _1 = null)
+	public static void StartTask(UIIntent p1 = null, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(OperateBackFlowUITask).Name);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1);
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(OperateBackFlowUITask).Name);
+		UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeline(_1);
+		InitPipeline(p1);
 		UIUtility.RefreshUISound();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeline(_1);
+		InitPipeline(p1);
 		UIUtility.RefreshUISound();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		UIUtility.RefreshUISound();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -86,7 +86,7 @@ public class OperateBackFlowUITask(string _1) : UITask(typeof(OperateBackFlowUIT
 		{
 			projectUPlayerContext.EventOnGiftStoreBuyItemNtf -= PlayerContex_OnGiftStoreBuyNtf;
 		}
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		base.OnPause();
 	}
 
@@ -96,7 +96,7 @@ public class OperateBackFlowUITask(string _1) : UITask(typeof(OperateBackFlowUIT
 		{
 			projectUPlayerContext.EventOnGiftStoreBuyItemNtf -= PlayerContex_OnGiftStoreBuyNtf;
 		}
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		base.OnStop();
 	}
 
@@ -124,7 +124,7 @@ public class OperateBackFlowUITask(string _1) : UITask(typeof(OperateBackFlowUIT
 		{
 			m_activityList.Clear();
 			OperateBackFlowUtil.GetValidActivity(ref m_activityList);
-			m_activityList.Sort((ConfigDataBackFlowActivity configDataBackFlowActivity4, ConfigDataBackFlowActivity configDataBackFlowActivity3) => (configDataBackFlowActivity3.Order != configDataBackFlowActivity4.Order) ? (configDataBackFlowActivity3.Order - configDataBackFlowActivity4.Order) : (configDataBackFlowActivity3.ID - configDataBackFlowActivity4.ID));
+			m_activityList.Sort((ConfigDataBackFlowActivity configDataBackFlowActivity3, ConfigDataBackFlowActivity configDataBackFlowActivity2) => (configDataBackFlowActivity2.Order != configDataBackFlowActivity3.Order) ? (configDataBackFlowActivity2.Order - configDataBackFlowActivity3.Order) : (configDataBackFlowActivity2.ID - configDataBackFlowActivity3.ID));
 			m_activityUICtrl.UpdateAllInfos(m_activityList);
 		}
 		if (m_currPipeLineCtx.IsNeedUpdate(2))
@@ -135,16 +135,16 @@ public class OperateBackFlowUITask(string _1) : UITask(typeof(OperateBackFlowUIT
 		}
 		if (m_currPipeLineCtx.IsNeedUpdate(1))
 		{
-			ConfigDataBackFlowActivity configDataBackFlowActivity2 = uIIntentCustom?.GetClassParam<ConfigDataBackFlowActivity>(m_clickActivityInfoKey);
-			m_activityUICtrl.UpdateInfo(configDataBackFlowActivity2);
+			ConfigDataBackFlowActivity p = uIIntentCustom?.GetClassParam<ConfigDataBackFlowActivity>(m_clickActivityInfoKey);
+			m_activityUICtrl.UpdateInfo(p);
 		}
 	}
 
-	private void InitPipeline(UIIntent _1)
+	private void InitPipeline(UIIntent p1)
 	{
 		UITaskPipeLineCtx pipeLineCtx = GetPipeLineCtx();
-		ConfigDataBackFlowActivity configDataBackFlowActivity = ((_1 is UIIntentCustom uIIntentCustom) ? uIIntentCustom.GetClassParam<ConfigDataBackFlowActivity>(m_clickActivityInfoKey) : null);
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		ConfigDataBackFlowActivity configDataBackFlowActivity = ((p1 is UIIntentCustom uIIntentCustom) ? uIIntentCustom.GetClassParam<ConfigDataBackFlowActivity>(m_clickActivityInfoKey) : null);
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		GameDoPay.PDSDKRequestGoodsEX();
 		OperateBackFlowUtil.CheckActvityValid();
 		if (configDataBackFlowActivity == null)
@@ -161,22 +161,22 @@ public class OperateBackFlowUITask(string _1) : UITask(typeof(OperateBackFlowUIT
 		}
 	}
 
-	private void OnClickActivityBtn(ConfigDataBackFlowActivity _1)
+	private void OnClickActivityBtn(ConfigDataBackFlowActivity p1)
 	{
 		if (!OperateBackFlowUtil.CheckActvityValid())
 		{
 			ClosePanel(null);
 			return;
 		}
-		if (m_currIntent is UIIntentCustom uIIntentCustom && _1 != null)
+		if (m_currIntent is UIIntentCustom uIIntentCustom && p1 != null)
 		{
-			uIIntentCustom.SetParam(m_clickActivityInfoKey, _1);
+			uIIntentCustom.SetParam(m_clickActivityInfoKey, p1);
 		}
 		m_currPipeLineCtx.SetUpdateMask(2);
 		StartUpdatePipeLine();
 	}
 
-	private void OnClickPanelExplainBtn(ConfigDataBackFlowActivity _1)
+	private void OnClickPanelExplainBtn(ConfigDataBackFlowActivity p1)
 	{
 		if (!OperateBackFlowUtil.CheckActvityValid())
 		{
@@ -184,31 +184,31 @@ public class OperateBackFlowUITask(string _1) : UITask(typeof(OperateBackFlowUIT
 		}
 	}
 
-	private void ClosePanel(UIControllerBase _1)
+	private void ClosePanel(UIControllerBase p1)
 	{
-		PlayUIProcess(m_activityUICtrl.CreateUIProcess(), _1: true, delegate
+		PlayUIProcess(m_activityUICtrl.CreateUIProcess(), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void UpdateAll(int _1 = 6908)
+	private void UpdateAll(int p1 = 6908)
 	{
 		if (!OperateBackFlowUtil.CheckActvityValid())
 		{
 			ClosePanel(null);
 			return;
 		}
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 		}
 		m_currPipeLineCtx.SetUpdateMask(new int[1]);
 		StartUpdatePipeLine();
 	}
 
-	private void UpdateSingle(ConfigDataBackFlowActivity _1)
+	private void UpdateSingle(ConfigDataBackFlowActivity p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null }))
 		{
@@ -219,54 +219,54 @@ public class OperateBackFlowUITask(string _1) : UITask(typeof(OperateBackFlowUIT
 			ClosePanel(null);
 			return;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			UpdateAll();
 			return;
 		}
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
-			uIIntentCustom.SetParam(m_clickActivityInfoKey, _1);
+			uIIntentCustom.SetParam(m_clickActivityInfoKey, p1);
 		}
 		m_currPipeLineCtx.SetUpdateMask(1);
 		StartUpdatePipeLine();
 	}
 
-	private void OnUITaskStopOrPause(string _1)
+	private void OnUITaskStopOrPause(string p1)
 	{
-		if (!m_currPipeLineCtx.m_isInitPipeLine && !m_currPipeLineCtx.m_isTaskResume && State == TaskState.Running && OperateBackFlowUtil.CheckActvityValid(_1: false))
+		if (!m_currPipeLineCtx.m_isInitPipeLine && !m_currPipeLineCtx.m_isTaskResume && State == TaskState.Running && OperateBackFlowUtil.CheckActvityValid(p1: false))
 		{
 			m_currPipeLineCtx.SetUpdateMask(1);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnClickActivityItem(ConfigDataBackFlowActivity _1, ActivityParam _1)
+	private void OnClickActivityItem(ConfigDataBackFlowActivity p1, ActivityParam p2)
 	{
 		if (!OperateBackFlowUtil.CheckActvityValid())
 		{
 			ClosePanel(null);
 			return;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			UpdateAll();
 			return;
 		}
-		switch (_1.ActivityClientType)
+		switch (p1.ActivityClientType)
 		{
 		case BackFlowClientType.BackFlowClientType_Sign:
-			GetDailySignReward(_1, _1);
+			GetDailySignReward(p1, p2);
 			break;
 		case BackFlowClientType.BackFlowClientType_Gift:
-			m_giftConfig = _1;
+			m_giftConfig = p1;
 			break;
 		}
 	}
 
-	private void GetDailySignReward(ConfigDataBackFlowActivity _1, ActivityParam _1)
+	private void GetDailySignReward(ConfigDataBackFlowActivity p1, ActivityParam p2)
 	{
-		BackFlowActivityDailySignGetRewardNetTask backFlowActivityDailySignGetRewardNetTask = new BackFlowActivityDailySignGetRewardNetTask(_1, _1);
+		BackFlowActivityDailySignGetRewardNetTask backFlowActivityDailySignGetRewardNetTask = new BackFlowActivityDailySignGetRewardNetTask(p1, p2);
 		backFlowActivityDailySignGetRewardNetTask.EventOnStop += (Task task) =>
 		{
 			BackFlowActivityDailySignGetRewardNetTask backFlowActivityDailySignGetRewardNetTask2 = task as BackFlowActivityDailySignGetRewardNetTask;
@@ -274,12 +274,12 @@ public class OperateBackFlowUITask(string _1) : UITask(typeof(OperateBackFlowUIT
 			{
 				ShowRewardUITask.StartUITask(backFlowActivityDailySignGetRewardNetTask2.RewardItems);
 			}
-			ProcessNetResult(backFlowActivityDailySignGetRewardNetTask2?.Result ?? 0, _1);
+			ProcessNetResult(backFlowActivityDailySignGetRewardNetTask2?.Result ?? 0, p1);
 		};
 		backFlowActivityDailySignGetRewardNetTask.Start();
 	}
 
-	private void PlayerContex_OnGiftStoreBuyNtf(string _1)
+	private void PlayerContex_OnGiftStoreBuyNtf(string p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext)
 		{
@@ -291,22 +291,22 @@ public class OperateBackFlowUITask(string _1) : UITask(typeof(OperateBackFlowUIT
 		}
 	}
 
-	private void OnTaskMissionClick(ConfigDataBackFlowActivity _1, int _1)
+	private void OnTaskMissionClick(ConfigDataBackFlowActivity p1, int p2)
 	{
-		if (OperateBackFlowUtil.IsMissionComplete(_1))
+		if (OperateBackFlowUtil.IsMissionComplete(p2))
 		{
 			return;
 		}
-		if (!OperateBackFlowUtil.CanGetMissionReward(_1))
+		if (!OperateBackFlowUtil.CanGetMissionReward(p2))
 		{
-			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
+			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p2);
 			if (configDataMissionInfo.CompleteCondList.Count >= 1 && WindowJump.CanJumpToMission(configDataMissionInfo.CompleteCondList.get_Item(0)))
 			{
 				WindowJump.JumpToMission(configDataMissionInfo.CompleteCondList.get_Item(0), m_currIntent);
 			}
 			return;
 		}
-		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(_1);
+		MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask = new MissionCompletedConfirmReqNetTask(p2);
 		missionCompletedConfirmReqNetTask.EventOnStop += (Task task) =>
 		{
 			MissionCompletedConfirmReqNetTask missionCompletedConfirmReqNetTask2 = task as MissionCompletedConfirmReqNetTask;
@@ -314,26 +314,26 @@ public class OperateBackFlowUITask(string _1) : UITask(typeof(OperateBackFlowUIT
 			{
 				ShowRewardUITask.StartUITask(missionCompletedConfirmReqNetTask2.Rewards);
 			}
-			ProcessNetResult(missionCompletedConfirmReqNetTask2?.Result ?? 0, _1);
+			ProcessNetResult(missionCompletedConfirmReqNetTask2?.Result ?? 0, p1);
 		};
 		missionCompletedConfirmReqNetTask.Start();
 	}
 
-	private void OnOnTaskScoreItemClick(ConfigDataBackFlowActivity _1, int _1)
+	private void OnOnTaskScoreItemClick(ConfigDataBackFlowActivity p1, int p2)
 	{
-		if (!OperateBackFlowUtil.CanGetScoreReward(_1))
+		if (!OperateBackFlowUtil.CanGetScoreReward(p2))
 		{
 			return;
 		}
-		ConfigDataBackFlowMissionRewardInfo rewardInfo = OperateBackFlowUtil.GetRewardInfo(_1.BackFlowID);
+		ConfigDataBackFlowMissionRewardInfo rewardInfo = OperateBackFlowUtil.GetRewardInfo(p1.BackFlowID);
 		if (rewardInfo == null)
 		{
 			return;
 		}
-		int num = rewardInfo.BackFlowPoints.IndexOf(_1);
+		int num = rewardInfo.BackFlowPoints.IndexOf(p2);
 		if (num < 0)
 		{
-			Debug.LogError($"backflow OnOnTaskScoreItemClick score={_1},rewardid={rewardInfo.ID}");
+			Debug.LogError($"backflow OnOnTaskScoreItemClick score={p2},rewardid={rewardInfo.ID}");
 			return;
 		}
 		BackFlowActivityMissionScoreGetRewardNetTask backFlowActivityMissionScoreGetRewardNetTask = new BackFlowActivityMissionScoreGetRewardNetTask(num + 1);
@@ -344,26 +344,26 @@ public class OperateBackFlowUITask(string _1) : UITask(typeof(OperateBackFlowUIT
 			{
 				ShowRewardUITask.StartUITask(backFlowActivityMissionScoreGetRewardNetTask2.RewardItems);
 			}
-			ProcessNetResult(backFlowActivityMissionScoreGetRewardNetTask2?.Result ?? 0, _1);
+			ProcessNetResult(backFlowActivityMissionScoreGetRewardNetTask2?.Result ?? 0, p1);
 		};
 		backFlowActivityMissionScoreGetRewardNetTask.Start();
 	}
 
-	private void ProcessNetResult(int _1, ConfigDataBackFlowActivity _1, bool _1 = true)
+	private void ProcessNetResult(int p1, ConfigDataBackFlowActivity p2, bool p3 = true)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null }) || State != TaskState.Running)
 		{
 			return;
 		}
-		if (_1 == 6906)
+		if (p1 == 6906)
 		{
-			UpdateAll(_1 ? 6908 : 0);
+			UpdateAll(p3 ? 6908 : 0);
 			return;
 		}
-		if ((_1 != 0) & _1)
+		if ((p1 != 0) & p3)
 		{
-			CommonUtility.ShowErroCodesStringInfoAndSpecial(_1);
+			CommonUtility.ShowErroCodesStringInfoAndSpecial(p1);
 		}
-		UpdateSingle(_1);
+		UpdateSingle(p2);
 	}
 }

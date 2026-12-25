@@ -13,56 +13,56 @@ public class XorEncryptLayer : PacketLayerBase
 	{
 	}
 
-	public XorEncryptLayer(byte[] _1)
+	public XorEncryptLayer(byte[] p1)
 		: this()
 	{
-		SetKey(_1);
+		SetKey(p1);
 	}
 
-	public XorEncryptLayer(string _1)
+	public XorEncryptLayer(string p1)
 		: this()
 	{
-		SetKey(_1);
+		SetKey(p1);
 	}
 
-	public void SetKey(string _1)
+	public void SetKey(string p1)
 	{
-		_byteKey = Encoding.UTF8.GetBytes(_1);
+		_byteKey = Encoding.UTF8.GetBytes(p1);
 	}
 
-	public void SetKey(byte[] _1)
+	public void SetKey(byte[] p1)
 	{
-		if (_byteKey == null || _byteKey.Length != _1.Length)
+		if (_byteKey == null || _byteKey.Length != p1.Length)
 		{
-			_byteKey = new byte[_1.Length];
+			_byteKey = new byte[p1.Length];
 		}
-		Buffer.BlockCopy(_1, 0, _byteKey, 0, _1.Length);
+		Buffer.BlockCopy(p1, 0, _byteKey, 0, p1.Length);
 	}
 
-	public override void ProcessInboundPacket(IPEndPoint _1, ref byte[] _1, ref int _1, ref int _1)
+	public override void ProcessInboundPacket(IPEndPoint p1, ref byte[] p2, ref int p3, ref int p4)
 	{
 		if (_byteKey != null)
 		{
-			int num = _1;
+			int num = p3;
 			int num2 = 0;
-			while (num2 < _1)
+			while (num2 < p4)
 			{
-				_1[num] ^= _byteKey[num2 % _byteKey.Length];
+				p2[num] ^= _byteKey[num2 % _byteKey.Length];
 				num2++;
 				num++;
 			}
 		}
 	}
 
-	public override void ProcessOutBoundPacket(IPEndPoint _1, ref byte[] _1, ref int _1, ref int _1)
+	public override void ProcessOutBoundPacket(IPEndPoint p1, ref byte[] p2, ref int p3, ref int p4)
 	{
 		if (_byteKey != null)
 		{
-			int num = _1;
+			int num = p3;
 			int num2 = 0;
-			while (num2 < _1)
+			while (num2 < p4)
 			{
-				_1[num] ^= _byteKey[num2 % _byteKey.Length];
+				p2[num] ^= _byteKey[num2 % _byteKey.Length];
 				num2++;
 				num++;
 			}

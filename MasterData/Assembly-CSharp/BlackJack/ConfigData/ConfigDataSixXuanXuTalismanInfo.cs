@@ -236,7 +236,7 @@ public sealed class ConfigDataSixXuanXuTalismanInfo : IMessage<ConfigDataSixXuan
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -251,7 +251,7 @@ public sealed class ConfigDataSixXuanXuTalismanInfo : IMessage<ConfigDataSixXuan
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockDescStrKey
@@ -266,7 +266,7 @@ public sealed class ConfigDataSixXuanXuTalismanInfo : IMessage<ConfigDataSixXuan
 		}
 	}
 
-	public string UnlockDesc => ConfigDataUtils._0024MGb(UnlockDescStrKey);
+	public string UnlockDesc => ConfigDataUtils._0024Shb(UnlockDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSixXuanXuTalismanInfo()
@@ -274,25 +274,25 @@ public sealed class ConfigDataSixXuanXuTalismanInfo : IMessage<ConfigDataSixXuan
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSixXuanXuTalismanInfo(ConfigDataSixXuanXuTalismanInfo _1)
+	public ConfigDataSixXuanXuTalismanInfo(ConfigDataSixXuanXuTalismanInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupId_ = _1.GroupId_;
-		UnlockConditions_ = _1.UnlockConditions_.Clone();
-		BattleEffectIdList_ = _1.BattleEffectIdList_.Clone();
-		TaskId_ = _1.TaskId_;
-		IsDeriveTalisman_ = _1.IsDeriveTalisman_;
-		DeriveTalisman_ = _1.DeriveTalisman_;
-		DisableOthers_ = _1.DisableOthers_;
-		Weight_ = _1.Weight_;
-		Rarity_ = _1.Rarity_;
-		Icon_ = _1.Icon_;
-		ShowCount_ = _1.ShowCount_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		UnlockDescStrKey_ = _1.UnlockDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupId_ = p1.GroupId_;
+		UnlockConditions_ = p1.UnlockConditions_.Clone();
+		BattleEffectIdList_ = p1.BattleEffectIdList_.Clone();
+		TaskId_ = p1.TaskId_;
+		IsDeriveTalisman_ = p1.IsDeriveTalisman_;
+		DeriveTalisman_ = p1.DeriveTalisman_;
+		DisableOthers_ = p1.DisableOthers_;
+		Weight_ = p1.Weight_;
+		Rarity_ = p1.Rarity_;
+		Icon_ = p1.Icon_;
+		ShowCount_ = p1.ShowCount_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		UnlockDescStrKey_ = p1.UnlockDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -302,83 +302,83 @@ public sealed class ConfigDataSixXuanXuTalismanInfo : IMessage<ConfigDataSixXuan
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSixXuanXuTalismanInfo);
+		return Equals(p1 as ConfigDataSixXuanXuTalismanInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSixXuanXuTalismanInfo _1)
+	public bool Equals(ConfigDataSixXuanXuTalismanInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (!UnlockConditions_.Equals(_1.UnlockConditions_))
+		if (!UnlockConditions_.Equals(p1.UnlockConditions_))
 		{
 			return false;
 		}
-		if (!BattleEffectIdList_.Equals(_1.BattleEffectIdList_))
+		if (!BattleEffectIdList_.Equals(p1.BattleEffectIdList_))
 		{
 			return false;
 		}
-		if (TaskId != _1.TaskId)
+		if (TaskId != p1.TaskId)
 		{
 			return false;
 		}
-		if (IsDeriveTalisman != _1.IsDeriveTalisman)
+		if (IsDeriveTalisman != p1.IsDeriveTalisman)
 		{
 			return false;
 		}
-		if (DeriveTalisman != _1.DeriveTalisman)
+		if (DeriveTalisman != p1.DeriveTalisman)
 		{
 			return false;
 		}
-		if (DisableOthers != _1.DisableOthers)
+		if (DisableOthers != p1.DisableOthers)
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (ShowCount != _1.ShowCount)
+		if (ShowCount != p1.ShowCount)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (UnlockDescStrKey != _1.UnlockDescStrKey)
+		if (UnlockDescStrKey != p1.UnlockDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -453,78 +453,78 @@ public sealed class ConfigDataSixXuanXuTalismanInfo : IMessage<ConfigDataSixXuan
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupId);
 		}
-		UnlockConditions_.WriteTo(_1, _repeated_UnlockConditions_codec);
-		BattleEffectIdList_.WriteTo(_1, _repeated_BattleEffectIdList_codec);
+		UnlockConditions_.WriteTo(p1, _repeated_UnlockConditions_codec);
+		BattleEffectIdList_.WriteTo(p1, _repeated_BattleEffectIdList_codec);
 		if (TaskId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TaskId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TaskId);
 		}
 		if (IsDeriveTalisman)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsDeriveTalisman);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsDeriveTalisman);
 		}
 		if (DeriveTalisman != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(DeriveTalisman);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(DeriveTalisman);
 		}
 		if (DisableOthers)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(DisableOthers);
+			p1.WriteRawTag(72);
+			p1.WriteBool(DisableOthers);
 		}
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Weight);
 		}
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(88);
+			p1.WriteEnum((int)Rarity);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(98);
+			p1.WriteString(Icon);
 		}
 		if (ShowCount)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteBool(ShowCount);
+			p1.WriteRawTag(104);
+			p1.WriteBool(ShowCount);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(DescStrKey);
 		}
 		if (UnlockDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(UnlockDescStrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(UnlockDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -594,24 +594,24 @@ public sealed class ConfigDataSixXuanXuTalismanInfo : IMessage<ConfigDataSixXuan
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSixXuanXuTalismanInfo _1)
+	public void MergeFrom(ConfigDataSixXuanXuTalismanInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.GroupId != 0)
+		if (p1.GroupId != 0)
 		{
-			GroupId = _1.GroupId;
+			GroupId = p1.GroupId;
 		}
 		if (UnlockConditions_ == CommonFields.DefaultSixXuanXuConditions)
 		{
 			UnlockConditions_ = CommonFields.TempSixXuanXuConditions;
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 			if (UnlockConditions_.Count != 0)
 			{
 				CommonFields.TempSixXuanXuConditions = new RepeatedField<SixXuanXuCondition>();
@@ -623,12 +623,12 @@ public sealed class ConfigDataSixXuanXuTalismanInfo : IMessage<ConfigDataSixXuan
 		}
 		else
 		{
-			UnlockConditions_.Add(_1.UnlockConditions_);
+			UnlockConditions_.Add(p1.UnlockConditions_);
 		}
 		if (BattleEffectIdList_ == CommonFields.DefaultInts)
 		{
 			BattleEffectIdList_ = CommonFields.TempInts;
-			BattleEffectIdList_.Add(_1.BattleEffectIdList_);
+			BattleEffectIdList_.Add(p1.BattleEffectIdList_);
 			if (BattleEffectIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -640,77 +640,77 @@ public sealed class ConfigDataSixXuanXuTalismanInfo : IMessage<ConfigDataSixXuan
 		}
 		else
 		{
-			BattleEffectIdList_.Add(_1.BattleEffectIdList_);
+			BattleEffectIdList_.Add(p1.BattleEffectIdList_);
 		}
-		if (_1.TaskId != 0)
+		if (p1.TaskId != 0)
 		{
-			TaskId = _1.TaskId;
+			TaskId = p1.TaskId;
 		}
-		if (_1.IsDeriveTalisman)
+		if (p1.IsDeriveTalisman)
 		{
-			IsDeriveTalisman = _1.IsDeriveTalisman;
+			IsDeriveTalisman = p1.IsDeriveTalisman;
 		}
-		if (_1.DeriveTalisman != 0)
+		if (p1.DeriveTalisman != 0)
 		{
-			DeriveTalisman = _1.DeriveTalisman;
+			DeriveTalisman = p1.DeriveTalisman;
 		}
-		if (_1.DisableOthers)
+		if (p1.DisableOthers)
 		{
-			DisableOthers = _1.DisableOthers;
+			DisableOthers = p1.DisableOthers;
 		}
-		if (_1.Weight != 0)
+		if (p1.Weight != 0)
 		{
-			Weight = _1.Weight;
+			Weight = p1.Weight;
 		}
-		if (_1.Rarity != Rarity.Rarity_None)
+		if (p1.Rarity != Rarity.Rarity_None)
 		{
-			Rarity = _1.Rarity;
+			Rarity = p1.Rarity;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.ShowCount)
+		if (p1.ShowCount)
 		{
-			ShowCount = _1.ShowCount;
+			ShowCount = p1.ShowCount;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.UnlockDescStrKey.Length != 0)
+		if (p1.UnlockDescStrKey.Length != 0)
 		{
-			UnlockDescStrKey = _1.UnlockDescStrKey;
+			UnlockDescStrKey = p1.UnlockDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (UnlockConditions_ == CommonFields.DefaultSixXuanXuConditions)
 				{
 					UnlockConditions_ = CommonFields.TempSixXuanXuConditions;
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 					if (UnlockConditions_.Count != 0)
 					{
 						CommonFields.TempSixXuanXuConditions = new RepeatedField<SixXuanXuCondition>();
@@ -722,7 +722,7 @@ public sealed class ConfigDataSixXuanXuTalismanInfo : IMessage<ConfigDataSixXuan
 				}
 				else
 				{
-					UnlockConditions_.AddEntriesFrom(_1, _repeated_UnlockConditions_codec);
+					UnlockConditions_.AddEntriesFrom(p1, _repeated_UnlockConditions_codec);
 				}
 				break;
 			case 40u:
@@ -730,7 +730,7 @@ public sealed class ConfigDataSixXuanXuTalismanInfo : IMessage<ConfigDataSixXuan
 				if (BattleEffectIdList_ == CommonFields.DefaultInts)
 				{
 					BattleEffectIdList_ = CommonFields.TempInts;
-					BattleEffectIdList_.AddEntriesFrom(_1, _repeated_BattleEffectIdList_codec);
+					BattleEffectIdList_.AddEntriesFrom(p1, _repeated_BattleEffectIdList_codec);
 					if (BattleEffectIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -742,41 +742,41 @@ public sealed class ConfigDataSixXuanXuTalismanInfo : IMessage<ConfigDataSixXuan
 				}
 				else
 				{
-					BattleEffectIdList_.AddEntriesFrom(_1, _repeated_BattleEffectIdList_codec);
+					BattleEffectIdList_.AddEntriesFrom(p1, _repeated_BattleEffectIdList_codec);
 				}
 				break;
 			case 48u:
-				TaskId = _1.ReadInt32();
+				TaskId = p1.ReadInt32();
 				break;
 			case 56u:
-				IsDeriveTalisman = _1.ReadBool();
+				IsDeriveTalisman = p1.ReadBool();
 				break;
 			case 64u:
-				DeriveTalisman = _1.ReadInt32();
+				DeriveTalisman = p1.ReadInt32();
 				break;
 			case 72u:
-				DisableOthers = _1.ReadBool();
+				DisableOthers = p1.ReadBool();
 				break;
 			case 80u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			case 88u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 98u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 104u:
-				ShowCount = _1.ReadBool();
+				ShowCount = p1.ReadBool();
 				break;
 			case 114u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				UnlockDescStrKey = string.Intern(_1.ReadString());
+				UnlockDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

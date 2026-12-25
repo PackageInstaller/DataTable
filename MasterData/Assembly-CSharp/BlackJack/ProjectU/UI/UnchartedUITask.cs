@@ -64,11 +64,11 @@ public class UnchartedUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static UnchartedUITask StartTask(UIIntent _1, SecretsTopType _1 = SecretsTopType.SecretsTopType_Unknow, Action _1 = null)
+	public static UnchartedUITask StartTask(UIIntent p1, SecretsTopType p2 = SecretsTopType.SecretsTopType_Unknow, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(UnchartedUITask).Name);
-		uIIntentReturnable.SetParam("topType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is UnchartedUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(UnchartedUITask).Name);
+		uIIntentReturnable.SetParam("topType", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) is UnchartedUITask result))
 		{
 			Debug.LogError("start UnchartedRootUITask error! ");
 			return null;
@@ -76,14 +76,14 @@ public class UnchartedUITask : UITask
 		return result;
 	}
 
-	public UnchartedUITask(string _1)
-		: base(_1)
+	public UnchartedUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
+		AnalyzeIntent(p1 as UIIntentCustom);
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		if (CampMapTask.IsActive)
@@ -94,12 +94,12 @@ public class UnchartedUITask : UITask
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
+		AnalyzeIntent(p1 as UIIntentCustom);
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 		if (CampMapTask.IsActive)
@@ -110,10 +110,10 @@ public class UnchartedUITask : UITask
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
@@ -125,12 +125,12 @@ public class UnchartedUITask : UITask
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_selectedTopType = _1.GetStructParam<SecretsTopType>("topType");
+		m_selectedTopType = p1.GetStructParam<SecretsTopType>("topType");
 	}
 
 	protected override void InitAllUIControllers()
@@ -228,8 +228,8 @@ public class UnchartedUITask : UITask
 		GameStaticVar.playerContext.EventOnDailyRefreshNtf += OnDailyRefreshNtf;
 		GameStaticVar.playerContext.EventOnAddNewOperationalActivityNtf += OnAddNewOperationalActivity;
 		GameStaticVar.playerContext.EventOnOperationalActivityUpdateNtf += OnUpdateOperationalActivity;
-		GameStaticVar.gamePlayer._0024qOd(OnRemoveOperationalActivity);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.UnchartedSweepComplete, OnUnchartedSweepComplete);
+		GameStaticVar.gamePlayer._0024sPd(OnRemoveOperationalActivity);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.UnchartedSweepComplete, OnUnchartedSweepComplete);
 	}
 
 	private void UnregisterListener()
@@ -237,8 +237,8 @@ public class UnchartedUITask : UITask
 		GameStaticVar.playerContext.EventOnDailyRefreshNtf -= OnDailyRefreshNtf;
 		GameStaticVar.playerContext.EventOnAddNewOperationalActivityNtf -= OnAddNewOperationalActivity;
 		GameStaticVar.playerContext.EventOnOperationalActivityUpdateNtf -= OnUpdateOperationalActivity;
-		GameStaticVar.gamePlayer._0024QOd(OnRemoveOperationalActivity);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.UnchartedSweepComplete, OnUnchartedSweepComplete);
+		GameStaticVar.gamePlayer._0024SPd(OnRemoveOperationalActivity);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.UnchartedSweepComplete, OnUnchartedSweepComplete);
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -256,7 +256,7 @@ public class UnchartedUITask : UITask
 		return list;
 	}
 
-	private void OnUnchartedSweepComplete(int _1)
+	private void OnUnchartedSweepComplete(int p1)
 	{
 		m_listCtrl.UpdateRewardCountText();
 	}
@@ -271,29 +271,29 @@ public class UnchartedUITask : UITask
 		}
 	}
 
-	private void OnAddNewOperationalActivity(ILBOperationalActivityBase _1)
+	private void OnAddNewOperationalActivity(ILBOperationalActivityBase p1)
 	{
-		if (_1 != null && _1._0024QIe() != null && _1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (p1 != null && p1._0024Fke() != null && p1._0024fke() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"UnchartedUITask.OnAddNewOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
+			Debug.Log($"UnchartedUITask.OnAddNewOperationalActivity, id: {p1._0024eke()}, type: MultiDrop");
 			UpdateMultiDropMark();
 		}
 	}
 
-	private void OnUpdateOperationalActivity(ILBOperationalActivityBase _1)
+	private void OnUpdateOperationalActivity(ILBOperationalActivityBase p1)
 	{
-		if (_1 != null && _1._0024QIe() != null && _1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (p1 != null && p1._0024Fke() != null && p1._0024fke() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"UnchartedUITask.OnUpdateOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
+			Debug.Log($"UnchartedUITask.OnUpdateOperationalActivity, id: {p1._0024eke()}, type: MultiDrop");
 			UpdateMultiDropMark();
 		}
 	}
 
-	private void OnRemoveOperationalActivity(ILBOperationalActivityBase _1)
+	private void OnRemoveOperationalActivity(ILBOperationalActivityBase p1)
 	{
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_MultiDrop)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_MultiDrop)
 		{
-			Debug.Log($"UnchartedUITask.OnRemoveOperationalActivity, id: {_1._0024pIe()}, type: MultiDrop");
+			Debug.Log($"UnchartedUITask.OnRemoveOperationalActivity, id: {p1._0024eke()}, type: MultiDrop");
 			UpdateMultiDropMark();
 		}
 	}
@@ -311,53 +311,53 @@ public class UnchartedUITask : UITask
 		}
 	}
 
-	private void OnEntrustSelectItemClicked(EntrustInfo _1)
+	private void OnEntrustSelectItemClicked(EntrustInfo p1)
 	{
-		if (_1.needShowDialog)
+		if (p1.needShowDialog)
 		{
-			DialogUITask.StartDialogUITask(_1.dialogId, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(p1.dialogId, DialogCallType.Normal, (int num) =>
 			{
-				EntrustReadyUITask.StartTask(_1);
+				EntrustReadyUITask.StartTask(p1);
 			});
 		}
 		else
 		{
-			EntrustReadyUITask.StartTask(_1);
+			EntrustReadyUITask.StartTask(p1);
 		}
 	}
 
 	private void OnEntrustBtnClicked()
 	{
-		m_entrustSelectCtrl.SetActiveSafely(_1: true);
+		m_entrustSelectCtrl.SetActiveSafely(p2: true);
 		m_entrustSelectCtrl.UpdateView();
 	}
 
-	private bool OnCheckTopActive(SecretsTopType _1)
+	private bool OnCheckTopActive(SecretsTopType p1)
 	{
-		if (_1 == SecretsTopType.SecretsTopType_Past && !GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_PreviousActivity, out var _))
+		if (p1 == SecretsTopType.SecretsTopType_Past && !GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_PreviousActivity, out var _))
 		{
 			return false;
 		}
-		return m_listCtrl.CheckActive(_1);
+		return m_listCtrl.CheckActive(p1);
 	}
 
-	private bool OnCheckTopRedMark(SecretsTopType _1)
+	private bool OnCheckTopRedMark(SecretsTopType p1)
 	{
 		if (m_listCtrl != null)
 		{
-			return m_listCtrl.CheckRedMark(_1);
+			return m_listCtrl.CheckRedMark(p1);
 		}
 		return false;
 	}
 
-	private void OnQuickCb(UIControllerBase _1)
+	private void OnQuickCb(UIControllerBase p1)
 	{
 		QuickEnterUITask.SetBelongUITask(this);
 	}
 
-	private void OnPastActivityCurrencyItemClick(int _1, ItemType _1)
+	private void OnPastActivityCurrencyItemClick(int p1, ItemType p2)
 	{
-		ItemGetApproachUITask.StartUITask(_1, _1, m_currIntent);
+		ItemGetApproachUITask.StartUITask(p2, p1, m_currIntent);
 	}
 
 	private void OnReturnBtnClicked()
@@ -368,9 +368,9 @@ public class UnchartedUITask : UITask
 		CommonUtility.FireWorldMapEnterEnd(m_currIntent);
 	}
 
-	private void OnSecretsBtnClicked(SecretsCopyType _1, List<int> _1)
+	private void OnSecretsBtnClicked(SecretsCopyType p1, List<int> p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case SecretsCopyType.SecretsCopyType_CreateLife:
 			CreateLifeUITask.StartTask(m_currIntent);
@@ -409,7 +409,7 @@ public class UnchartedUITask : UITask
 			Pause();
 			break;
 		case SecretsCopyType.SecretsCopyType_GDTribulation:
-			GDTribulationMainUtil.StartMainUITaskCheckDialog(m_currIntent, _1.GetValueSafely(0, 0));
+			GDTribulationMainUtil.StartMainUITaskCheckDialog(m_currIntent, p2.GetValueSafely(0, 0));
 			Pause();
 			break;
 		case SecretsCopyType.SecretsCopyType_SixXuanXu:
@@ -419,16 +419,16 @@ public class UnchartedUITask : UITask
 		}
 	}
 
-	private void OnPastActivityUnlock(int _1)
+	private void OnPastActivityUnlock(int p1)
 	{
 		Debug.Log("UnchartedUITask.OnPastActivityUnlock");
-		if (!OperateActivityUIUtil.IsPastActivity(_1) || OperateActivityUIUtil.IsPastActivityUnlocked(_1))
+		if (!OperateActivityUIUtil.IsPastActivity(p1) || OperateActivityUIUtil.IsPastActivityUnlocked(p1))
 		{
 			return;
 		}
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnChartedPastActivityConfirmTip), () =>
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_UnChartedPastActivityConfirmTip), () =>
 		{
-			UnchartedResidentActivityOpenNetTask unchartedResidentActivityOpenNetTask = new UnchartedResidentActivityOpenNetTask(_1);
+			UnchartedResidentActivityOpenNetTask unchartedResidentActivityOpenNetTask = new UnchartedResidentActivityOpenNetTask(p1);
 			unchartedResidentActivityOpenNetTask.EventOnStop += (Task task) =>
 			{
 				if (task is UnchartedResidentActivityOpenNetTask unchartedResidentActivityOpenNetTask2)
@@ -444,22 +444,22 @@ public class UnchartedUITask : UITask
 				}
 			};
 			unchartedResidentActivityOpenNetTask.Start();
-		}, null, MessageBoxType.Normal, _1: true);
+		}, null, MessageBoxType.Normal, p5: true);
 	}
 
-	private void OnActivityBtnClicked(int _1)
+	private void OnActivityBtnClicked(int p1)
 	{
-		switch (UnchartedUIUtility.AdaptGameFunctionType(ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1).ActivityType))
+		switch (UnchartedUIUtility.AdaptGameFunctionType(ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(p1).ActivityType))
 		{
 		case GameFunctionType.GameFunctionType_UnrealSea:
-			if (!CheckActivityOpen(_1))
+			if (!CheckActivityOpen(p1))
 			{
 				break;
 			}
 			{
 				foreach (KeyValuePair<int, ConfigDataUnrealSeaSetting> item in ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaSetting())
 				{
-					if (item.Value.ActivityID != _1)
+					if (item.Value.ActivityID != p1)
 					{
 						continue;
 					}
@@ -467,23 +467,32 @@ public class UnchartedUITask : UITask
 					switch (item.Value.UI)
 					{
 					case UnrealSeaUI.UnrealSeaUI_Default:
-						UnRealSeaManualUITask.StartUITask(_1, 0, m_currIntent);
+						UnRealSeaManualUITask.StartUITask(p1, 0, m_currIntent);
 						break;
 					case UnrealSeaUI.UnrealSeaUI_Simple:
-						UnRealSeaManualUITask_V2.StartUITask(_1, m_currIntent);
+						UnRealSeaManualUITask_V2.StartUITask(p1, m_currIntent);
 						break;
 					case UnrealSeaUI.UnrealSeaUI_ActivityCamp:
-						flag = CommonUITask.Instance.EnterActivityCamp(_1);
+						flag = CommonUITask.Instance.EnterActivityCamp(p1);
 						break;
 					case UnrealSeaUI.UnrealSeaUI_ZhongQiu:
-						MidAutumnActivityUtils.EnterMidAutomn(MidAutumnActivityVersion.OB33, _1, m_currIntent);
+						MidAutumnActivityUtils.EnterMidAutomn(MidAutumnActivityVersion.OB33, p1, m_currIntent);
 						break;
 					case UnrealSeaUI.UnrealSeaUI_OB39:
-						GaoHuangJunMainUITask.StartUITask(m_currIntent, _1);
+						GaoHuangJunMainUITask.StartUITask(m_currIntent, p1);
 						break;
 					case UnrealSeaUI.UnrealSeaUI_FengShenStore:
 						flag = false;
-						FengShenYanYiPlotMainUITask.StartUITask(m_currIntent, 0, _1: false, _1: false, null, (bool flag2) =>
+						FengShenYanYiPlotMainUITask.StartUITask(m_currIntent, 0, p3: false, p4: false, null, (bool flag2) =>
+						{
+							if (flag2)
+							{
+								Pause();
+							}
+						});
+						break;
+					case UnrealSeaUI.UnrealSeaUI_CTriditionalStyle:
+						CTriditionalStyleStoryUITask.StartUITaskByActivityId(m_currIntent, p1, 0, null, (bool flag2) =>
 						{
 							if (flag2)
 							{
@@ -492,7 +501,7 @@ public class UnchartedUITask : UITask
 						});
 						break;
 					default:
-						CommonUITask.Instance.EnterMLScene(_1, m_currIntent);
+						CommonUITask.Instance.EnterMLScene(p1, m_currIntent);
 						break;
 					}
 					if (flag)
@@ -504,61 +513,61 @@ public class UnchartedUITask : UITask
 				break;
 			}
 		case GameFunctionType.GameFunctionType_NewYear:
-			if (CheckActivityOpen(_1))
+			if (CheckActivityOpen(p1))
 			{
 				CommonUITask.Instance.EnterMazeMap();
 				Pause();
 			}
 			break;
 		case GameFunctionType.GameFunctionType_Mozi:
-			if (CheckActivityOpen(_1) && MoziRoadUtils.IsActivityOpen(_1, _1: false))
+			if (CheckActivityOpen(p1) && MoziRoadUtils.IsActivityOpen(p1, p2: false))
 			{
-				MoziRoadUITask.EnterMoziRoad(m_currIntent, Pause, MoziRoadUITask.StartUIType.Default, _1);
+				MoziRoadUITask.EnterMoziRoad(m_currIntent, Pause, MoziRoadUITask.StartUIType.Default, p1);
 			}
 			break;
 		case GameFunctionType.GameFunctionType_Buddha:
-			if (CheckActivityOpen(_1) && BuddhaUIUtil.CanOpen())
+			if (CheckActivityOpen(p1) && BuddhaUIUtil.CanOpen())
 			{
 				CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 				{
 					CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-					BuddhaUITask.StartTaskFromActivity(_1, m_currIntent);
+					BuddhaUITask.StartTaskFromActivity(p1, m_currIntent);
 					Pause();
 				});
 			}
 			break;
 		case GameFunctionType.GameFunctionType_XianJian:
-			if (CheckActivityOpen(_1) && CommonUITask.Instance.FirstEnterXianJianCamp())
+			if (CheckActivityOpen(p1) && CommonUITask.Instance.FirstEnterXianJianCamp())
 			{
 				Pause();
 			}
 			break;
 		case GameFunctionType.GameFunctionType_ClimbTower:
-			if (CheckActivityOpen(_1) && XuanYuanSwordMainUtil.IsXuanYuanSwordOpen())
+			if (CheckActivityOpen(p1) && XuanYuanSwordMainUtil.IsXuanYuanSwordOpen())
 			{
 				CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 				{
 					CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-					XuanYuanSwordMainUITask.StartUITask(m_currIntent, _1: true);
+					XuanYuanSwordMainUITask.StartUITask(m_currIntent, p2: true);
 					Pause();
 				});
 			}
 			break;
 		case GameFunctionType.GameFunctionType_QianNv:
-			if (CheckActivityOpen(_1) && CommonUITask.Instance.EnterActivityCamp(_1))
+			if (CheckActivityOpen(p1) && CommonUITask.Instance.EnterActivityCamp(p1))
 			{
 				Pause();
 			}
 			break;
 		case GameFunctionType.GameFunctionType_BaoQingTian:
-			if (CheckActivityOpen(_1))
+			if (CheckActivityOpen(p1))
 			{
 				CommonUITask.Instance.EnterBaoQT(m_currIntent);
 				Pause();
 			}
 			break;
 		case GameFunctionType.GameFunctionType_BossChallengeExBattle:
-			if (!NewBossChallengeUtils.IsNewBossChallengeOpen(_1: true))
+			if (!NewBossChallengeUtils.IsNewBossChallengeOpen(p1: true))
 			{
 				break;
 			}
@@ -574,7 +583,7 @@ public class UnchartedUITask : UITask
 			});
 			break;
 		case GameFunctionType.GameFunctionType_GreenSnake:
-			if (!CheckActivityOpen(_1))
+			if (!CheckActivityOpen(p1))
 			{
 				break;
 			}
@@ -604,7 +613,7 @@ public class UnchartedUITask : UITask
 			});
 			break;
 		case GameFunctionType.GameFunctionType_DunHuang:
-			if (!CheckActivityOpen(_1))
+			if (!CheckActivityOpen(p1))
 			{
 				break;
 			}
@@ -618,7 +627,7 @@ public class UnchartedUITask : UITask
 			});
 			break;
 		case GameFunctionType.GameFunctionType_YunShan:
-			if (CheckActivityOpen(_1) && YunShanBigMapUIUtil.IsYunShanOpen(_1: true))
+			if (CheckActivityOpen(p1) && YunShanBigMapUIUtil.IsYunShanOpen(p1: true))
 			{
 				CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 				{
@@ -629,7 +638,7 @@ public class UnchartedUITask : UITask
 			}
 			break;
 		case GameFunctionType.GameFunctionType_Xiyou:
-			if (!XiYouUtils.IsActivityEnd(_1: true))
+			if (!XiYouUtils.IsActivityEnd(p1: true))
 			{
 				XiYouUtils.EnterXiYouEntry(m_currIntent, () =>
 				{
@@ -639,7 +648,7 @@ public class UnchartedUITask : UITask
 			}
 			break;
 		case GameFunctionType.GameFunctionType_RiftReview:
-			if (RiftReviewUtils.IsActivityOpen(_1: true))
+			if (RiftReviewUtils.IsActivityOpen(p1: true))
 			{
 				CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 				{
@@ -650,7 +659,7 @@ public class UnchartedUITask : UITask
 			}
 			break;
 		case GameFunctionType.GameFunctionType_JiuruCompanion:
-			if (JiuRuCompanionUtils.IsOpen(_1: true))
+			if (JiuRuCompanionUtils.IsOpen(p1: true))
 			{
 				JiuRuCompanionUITask.StartUITask(m_currIntent);
 				Pause();
@@ -659,7 +668,7 @@ public class UnchartedUITask : UITask
 		case GameFunctionType.GameFunctionType_GDTribulation:
 		{
 			int curEntryId = GDTribulationMainUtil.GetCurEntryId();
-			if (GDTribulationMainUtil.IsFuncOpen(curEntryId, _1: true))
+			if (GDTribulationMainUtil.IsFuncOpen(curEntryId, p2: true))
 			{
 				GDTribulationMainUtil.StartMainUITaskCheckDialog(m_currIntent, curEntryId);
 				Pause();
@@ -669,22 +678,22 @@ public class UnchartedUITask : UITask
 		}
 	}
 
-	private void OnOtherActivityBtnClicked(GameFunctionType _1)
+	private void OnOtherActivityBtnClicked(GameFunctionType p1)
 	{
-		if (_1 == GameFunctionType.GameFunctionType_OldRegionBattle && OldRegionUITask.StartUITask(m_currIntent) != null)
+		if (p1 == GameFunctionType.GameFunctionType_OldRegionBattle && OldRegionUITask.StartUITask(m_currIntent) != null)
 		{
 			Pause();
 		}
 	}
 
-	private void OnTabSelected(SecretsTopType _1, bool _1)
+	private void OnTabSelected(SecretsTopType p1, bool p2)
 	{
-		if (_1 == SecretsTopType.SecretsTopType_Past)
+		if (p1 == SecretsTopType.SecretsTopType_Past)
 		{
 			UnchartedUIUtility.SetPastActivityReadRedPoint();
 		}
-		SetTopType(_1);
-		m_listCtrl.UpdateView(_1, _1);
+		SetTopType(p1);
+		m_listCtrl.UpdateView(p1, p2);
 		UpdateRedMark();
 	}
 
@@ -699,7 +708,7 @@ public class UnchartedUITask : UITask
 		{
 			SetTopType(SecretsTopType.SecretsTopType_Daily);
 		}
-		m_mainCtrl.Select(m_selectedTopType, _1: true, flag);
+		m_mainCtrl.Select(m_selectedTopType, p2: true, flag);
 		m_mainCtrl.RefreshTabs(flag);
 		UpdateRedMark();
 		UpdateMultiDropMark();
@@ -750,18 +759,18 @@ public class UnchartedUITask : UITask
 		}
 	}
 
-	private void SetTopType(SecretsTopType _1)
+	private void SetTopType(SecretsTopType p1)
 	{
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
-			uIIntentCustom.SetParam("topType", _1);
+			uIIntentCustom.SetParam("topType", p1);
 		}
-		m_selectedTopType = _1;
+		m_selectedTopType = p1;
 	}
 
-	private bool CheckActivityOpen(int _1)
+	private bool CheckActivityOpen(int p1)
 	{
-		if (UnchartedUIUtility.NeedShowUnchartedItemByActivity(_1))
+		if (UnchartedUIUtility.NeedShowUnchartedItemByActivity(p1))
 		{
 			return true;
 		}

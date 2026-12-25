@@ -95,14 +95,14 @@ public sealed class ConfigDataProtocolHandleCDInfo : IMessage<ConfigDataProtocol
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataProtocolHandleCDInfo(ConfigDataProtocolHandleCDInfo _1)
+	public ConfigDataProtocolHandleCDInfo(ConfigDataProtocolHandleCDInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Req_ = _1.Req_;
-		Ack_ = _1.Ack_;
-		CD_ = _1.CD_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Req_ = p1.Req_;
+		Ack_ = p1.Ack_;
+		CD_ = p1.CD_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataProtocolHandleCDInfo : IMessage<ConfigDataProtocol
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataProtocolHandleCDInfo);
+		return Equals(p1 as ConfigDataProtocolHandleCDInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataProtocolHandleCDInfo _1)
+	public bool Equals(ConfigDataProtocolHandleCDInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Req != _1.Req)
+		if (Req != p1.Req)
 		{
 			return false;
 		}
-		if (Ack != _1.Ack)
+		if (Ack != p1.Ack)
 		{
 			return false;
 		}
-		if (CD != _1.CD)
+		if (CD != p1.CD)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataProtocolHandleCDInfo : IMessage<ConfigDataProtocol
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Req.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Req);
+			p1.WriteRawTag(26);
+			p1.WriteString(Req);
 		}
 		if (Ack.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Ack);
+			p1.WriteRawTag(34);
+			p1.WriteString(Ack);
 		}
 		if (CD != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CD);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CD);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataProtocolHandleCDInfo : IMessage<ConfigDataProtocol
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataProtocolHandleCDInfo _1)
+	public void MergeFrom(ConfigDataProtocolHandleCDInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Req.Length != 0)
+			if (p1.Req.Length != 0)
 			{
-				Req = _1.Req;
+				Req = p1.Req;
 			}
-			if (_1.Ack.Length != 0)
+			if (p1.Ack.Length != 0)
 			{
-				Ack = _1.Ack;
+				Ack = p1.Ack;
 			}
-			if (_1.CD != 0)
+			if (p1.CD != 0)
 			{
-				CD = _1.CD;
+				CD = p1.CD;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Req = string.Intern(_1.ReadString());
+				Req = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				Ack = string.Intern(_1.ReadString());
+				Ack = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				CD = _1.ReadInt32();
+				CD = p1.ReadInt32();
 				break;
 			}
 		}

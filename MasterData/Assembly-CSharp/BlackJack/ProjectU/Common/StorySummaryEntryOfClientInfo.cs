@@ -6,17 +6,17 @@ namespace BlackJack.ProjectU.Common;
 public class StorySummaryEntryOfClientInfo
 {
 	[CompilerGenerated]
-	private readonly Dictionary<int, StorySummaryCataLogOfClientInfo> _0024oSA;
+	private readonly Dictionary<int, StorySummaryCataLogOfClientInfo> _0024htA;
 
 	[CompilerGenerated]
-	private readonly Dictionary<int, StorySummaryItemOfClientInfo> _0024OSA;
+	private readonly Dictionary<int, StorySummaryItemOfClientInfo> _0024HtA;
 
 	public Dictionary<int, StorySummaryCataLogOfClientInfo> FlatCataLogs
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024oSA;
+			return _0024htA;
 		}
 	}
 
@@ -25,13 +25,13 @@ public class StorySummaryEntryOfClientInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OSA;
+			return _0024HtA;
 		}
 	}
 
 	public StorySummaryEntryOfClientInfo()
 	{
-		_0024oSA = new Dictionary<int, StorySummaryCataLogOfClientInfo>();
-		_0024OSA = new Dictionary<int, StorySummaryItemOfClientInfo>();
+		_0024htA = new Dictionary<int, StorySummaryCataLogOfClientInfo>();
+		_0024HtA = new Dictionary<int, StorySummaryItemOfClientInfo>();
 	}
 }

@@ -64,22 +64,22 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	protected GDTribulationMainType4UITaskBase(string _1, GDTribulationMainType4SceneType _1, string _1, string _1, string _1)
-		: base(_1)
+	protected GDTribulationMainType4UITaskBase(string p1, GDTribulationMainType4SceneType p2, string p3, string p4, string p5)
+		: base(p1)
 	{
-		TaskName = _1;
-		SceneType = _1;
+		TaskName = p1;
+		SceneType = p2;
 		m_layerDescArray = new LayerDesc[2]
 		{
 			new LayerDesc
 			{
-				m_layerName = _1,
-				m_layerResPath = _1,
+				m_layerName = p3,
+				m_layerResPath = p5,
 				m_isUILayer = true
 			},
 			new LayerDesc
 			{
-				m_layerName = _1,
+				m_layerName = p4,
 				m_layerResPath = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/ShenMoJieQiPrefab_ABS/S5/S5Hero3DPrefab.prefab",
 				m_isUILayer = false
 			}
@@ -88,14 +88,14 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 		{
 			new UIControllerDesc
 			{
-				m_attachLayerName = _1,
+				m_attachLayerName = p3,
 				m_attachPath = "./",
 				m_ctrlTypeDNName = new TypeDNName("BlackJack.ProjectU.UI.GDTribulationMainType4UIController"),
 				m_ctrlName = "GDTribulationMainType4UIController"
 			},
 			new UIControllerDesc
 			{
-				m_attachLayerName = _1,
+				m_attachLayerName = p4,
 				m_attachPath = "./",
 				m_ctrlTypeDNName = new TypeDNName("BlackJack.ProjectU.UI.GDTribulationMainType4SceneController"),
 				m_ctrlName = "GDTribulationMainType4SceneController"
@@ -103,30 +103,30 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 		};
 	}
 
-	protected static T StartSceneUITask<T>(UIIntent _1, int _1, int _1 = 0, Action<bool> _1 = null, Action _1 = null) where T : GDTribulationMainType4UITaskBase
+	protected static T StartSceneUITask<T>(UIIntent p1, int p2, int p3 = 0, Action<bool> p4 = null, Action p5 = null) where T : GDTribulationMainType4UITaskBase
 	{
-		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
+		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p2);
 		if (configDataGDTribulationEntryInfo == null)
 		{
-			Debug.Log($"[GDTribulationMainType4UITask] Start scene failed: entry config missing, entryId={_1}");
+			Debug.Log($"[GDTribulationMainType4UITask] Start scene failed: entry config missing, entryId={p2}");
 			return null;
 		}
-		if (!GDTribulationMainUtil.IsFuncOpen(_1, _1: true))
+		if (!GDTribulationMainUtil.IsFuncOpen(p2, p2: true))
 		{
 			return null;
 		}
 		string name = typeof(T).Name;
-		if (UIManager.Instance.FindUITaskWithName(name) is GDTribulationMainType4UITaskBase gDTribulationMainType4UITaskBase && gDTribulationMainType4UITaskBase.EntryId != _1)
+		if (UIManager.Instance.FindUITaskWithName(name) is GDTribulationMainType4UITaskBase gDTribulationMainType4UITaskBase && gDTribulationMainType4UITaskBase.EntryId != p2)
 		{
-			Debug.Log($"[GDTribulationMainType4UITask] Stop stale task taskName={name}, oldEntryId={gDTribulationMainType4UITaskBase.EntryId}, newEntryId={_1}");
+			Debug.Log($"[GDTribulationMainType4UITask] Stop stale task taskName={name}, oldEntryId={gDTribulationMainType4UITaskBase.EntryId}, newEntryId={p2}");
 			gDTribulationMainType4UITaskBase.Stop();
 		}
-		Debug.Log($"[GDTribulationMainType4UITask] Start scene task taskName={name}, entryId={_1}, levelFromBattle={_1}");
+		Debug.Log($"[GDTribulationMainType4UITask] Start scene task taskName={name}, entryId={p2}, levelFromBattle={p3}");
 		EquipSeparatorWrapper.SendEnterEquipSeparator(configDataGDTribulationEntryInfo.ESType);
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, name);
-		uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
-		uIIntentReturnable.SetParam(ParamKey_LevelFromBattle, _1);
-		T val = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1, _1) as T;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, name);
+		uIIntentReturnable.SetParam(ParamKey_EntryId, p2);
+		uIIntentReturnable.SetParam(ParamKey_LevelFromBattle, p3);
+		T val = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p5, p4) as T;
 		if (val == null)
 		{
 			Debug.LogError($"start {name} failed.");
@@ -134,10 +134,10 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 		return val;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		LogFlow($"OnStart entryId={m_entryId}, levelFromBattle={m_levelFromBattleId}, sceneType={SceneType}");
 		if (!GDTribulationMainUtil.IsFuncOpen(m_entryId))
 		{
@@ -150,12 +150,12 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 			return false;
 		}
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		LogFlow($"OnResume entryId={m_entryId}, levelFromBattle={m_levelFromBattleId}, sceneType={SceneType}");
 		if (!GDTribulationMainUtil.IsFuncOpen(m_entryId))
 		{
@@ -168,7 +168,7 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 			return false;
 		}
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -195,47 +195,47 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 		}
 		if (!(m_mainCtrl == null))
 		{
-			m_mainCtrl.SetButtonClickListener("m_backButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_backButton", (UIControllerBase p1) =>
 			{
 				OnBackButtonClick();
 			});
-			m_mainCtrl.SetButtonClickListener("m_descButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_descButton", (UIControllerBase p1) =>
 			{
 				OnDescButtonClick();
 			});
-			m_mainCtrl.SetButtonClickListener("m_setOutButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_setOutButton", (UIControllerBase p1) =>
 			{
 				OnSetOutButtonClick();
 			});
-			m_mainCtrl.SetButtonClickListener("m_equipSeparatorButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_equipSeparatorButton", (UIControllerBase p1) =>
 			{
 				OnEquipSeparatorButtonClick();
 			});
-			m_mainCtrl.SetButtonClickListener("m_faBaoButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_faBaoButton", (UIControllerBase p1) =>
 			{
 				OnFaBaoButtonClick();
 			});
-			m_mainCtrl.SetButtonClickListener("m_jump2ActivityBtn", delegate
+			m_mainCtrl.SetButtonClickListener("m_jump2ActivityBtn", (UIControllerBase p1) =>
 			{
 				OnJump2ActivityButtonClick();
 			});
-			m_mainCtrl.SetButtonClickListener("m_residentRewardBtn", delegate
+			m_mainCtrl.SetButtonClickListener("m_residentRewardBtn", (UIControllerBase p1) =>
 			{
 				OnResidentRewardButtonClick();
 			});
-			m_mainCtrl.SetButtonClickListener("m_heroButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_heroButton", (UIControllerBase p1) =>
 			{
 				OnHeroButtonClick();
 			});
-			m_mainCtrl.SetButtonClickListener("m_leaderButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_leaderButton", (UIControllerBase p1) =>
 			{
 				OnLeaderButtonClick();
 			});
-			m_mainCtrl.SetButtonClickListener("m_houShanButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_houShanButton", (UIControllerBase p1) =>
 			{
 				OnSceneSwitchButtonClick();
 			});
-			m_mainCtrl.SetButtonClickListener("m_bossButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_bossButton", (UIControllerBase p1) =>
 			{
 				OnBossButtonClick();
 			});
@@ -271,11 +271,11 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 			GDTribulationMainType4Util.GetProgressLevelIds(m_entryId, out m_curLevelId, out m_nextLevelId);
 			m_curSelectLevelId = ((m_levelFromBattleId != 0) ? m_levelFromBattleId : GDTribulationMainType4Util.GetDefaultSelectLevelIdOfScene(m_entryId, SceneType));
 			LogFlow($"UpdateDataCache progress entryId={m_entryId}, curLevelId={m_curLevelId}, nextLevelId={m_nextLevelId}, selectLevelId={m_curSelectLevelId}, levelFromBattle={m_levelFromBattleId}");
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
-			if (iLBOperationalActivityBase != null && ConfigDataGDTribulationChallengeInfo.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024pIe(), out var value))
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
+			if (iLBOperationalActivityBase != null && ConfigDataGDTribulationChallengeInfo.ActivityId2ContentDict.TryGetValue(iLBOperationalActivityBase._0024eke(), out var value))
 			{
-				string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_GDTribulationChallengeLS2, value.JoinLevelId);
-				m_rankInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+				string p = RankingListHelper._0024Elb(RankingListType.RankingListType_GDTribulationChallengeLS2, value.JoinLevelId);
+				m_rankInfo = GameStaticVar.gamePlayer._0024NaD(p);
 			}
 		}
 		m_tickCounter = 1f;
@@ -310,11 +310,11 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 		}
 		if (flag)
 		{
-			EnableUIInput(_1: false);
-			UIProcess uIProcess = m_mainCtrl.CreateShowPanelState(_1: true);
+			EnableUIInput(p1: false);
+			UIProcess uIProcess = m_mainCtrl.CreateShowPanelState(p1: true);
 			if (uIProcess != null)
 			{
-				PlayUIProcess(uIProcess, _1: true, delegate
+				PlayUIProcess(uIProcess, p2: true, (UIProcess p1, bool p2) =>
 				{
 					OnShowProcessFinished();
 				});
@@ -338,9 +338,9 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(m_entryId);
 		if (configDataGDTribulationEntryInfo != null && !configDataGDTribulationEntryInfo.IsResident)
 		{
-			CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_GDTribulationLS, m_entryId, delegate
+			CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_GDTribulationLS, m_entryId, (bool p1) =>
 			{
-			}, _1: false);
+			}, p4: false);
 		}
 	}
 
@@ -361,40 +361,40 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 	private void OnShowProcessFinished()
 	{
 		LogFlow("Show process finished");
-		EnableUIInput(_1: true);
-		Singleton<EventManager>.Instance._0024wNb(EventID.CustomGameGuideTrigger, GameFunctionType.GameFunctionType_GDTribulation, 0);
+		EnableUIInput(p1: true);
+		Singleton<EventManager>.Instance._0024cOb(EventID.CustomGameGuideTrigger, GameFunctionType.GameFunctionType_GDTribulation, 0);
 		TryPlayMapProcessState();
 	}
 
-	private void OnPathPointClick(int _1)
+	private void OnPathPointClick(int p1)
 	{
-		OnPathPointClick(_1, _1: false);
+		OnPathPointClick(p1, p2: false);
 	}
 
-	private void OnPathPointClick(int _1, bool _1)
+	private void OnPathPointClick(int p1, bool p2)
 	{
-		LogFlow($"OnPathPointClick levelId={_1}, strictSameLevel={_1}, selectLevelId={m_curSelectLevelId}, curLevelId={m_curLevelId}, nextLevelId={m_nextLevelId}");
-		if (!GDTribulationMainUtil.IsFuncOpen(m_entryId, _1: true))
+		LogFlow($"OnPathPointClick levelId={p1}, strictSameLevel={p2}, selectLevelId={m_curSelectLevelId}, curLevelId={m_curLevelId}, nextLevelId={m_nextLevelId}");
+		if (!GDTribulationMainUtil.IsFuncOpen(m_entryId, p2: true))
 		{
 			return;
 		}
-		if (_1 == m_curSelectLevelId)
+		if (p1 == m_curSelectLevelId)
 		{
 			OpenLevelDesc();
 			return;
 		}
-		if (_1 && !GDTribulationMainUtil.IsLevelTimeUnlock(m_entryId, _1))
+		if (p2 && !GDTribulationMainUtil.IsLevelTimeUnlock(m_entryId, p1))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_GDTLevelTimeLockTIp);
 			return;
 		}
 		ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(m_curLevelId);
-		GDTribulationMainUtil.GetGDTribulationLevelInfo(_1);
-		if (ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(_1).LevelType == GDTribulationLevelType.GDTribulationLevelType_Dialog)
+		GDTribulationMainUtil.GetGDTribulationLevelInfo(p1);
+		if (ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(p1).LevelType == GDTribulationLevelType.GDTribulationLevelType_Dialog)
 		{
-			OpenDialogLevel(_1);
+			OpenDialogLevel(p1);
 		}
-		else if (_1 == m_nextLevelId && !GDTribulationMainUtil.IsLevelTimeUnlock(m_entryId, _1))
+		else if (p1 == m_nextLevelId && !GDTribulationMainUtil.IsLevelTimeUnlock(m_entryId, p1))
 		{
 			LogFlow("OnPathPointClick next level time locked");
 			if (GDTribulationMainType4Util.IsChallengeLevelNotCompleted(m_curLevelId))
@@ -408,7 +408,7 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 		}
 		else
 		{
-			m_curSelectLevelId = _1;
+			m_curSelectLevelId = p1;
 			OpenSelectedLevel();
 		}
 	}
@@ -451,7 +451,7 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 
 	private void OnFaBaoButtonClick()
 	{
-		if (GDTribulationMainUtil.IsFuncOpen(m_entryId, _1: true))
+		if (GDTribulationMainUtil.IsFuncOpen(m_entryId, p2: true))
 		{
 			GDTribulationFaBaoDevelopUITask.StartUITask(m_entryId, m_currIntent);
 			Pause();
@@ -461,13 +461,13 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 	private void OnEquipSeparatorButtonClick()
 	{
 		ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(m_entryId);
-		if (configDataGDTribulationEntryInfo == null || !GDTribulationMainUtil.IsFuncOpen(m_entryId, _1: true))
+		if (configDataGDTribulationEntryInfo == null || !GDTribulationMainUtil.IsFuncOpen(m_entryId, p2: true))
 		{
 			return;
 		}
-		EquipSeparatorMainUITask.StartUITask(configDataGDTribulationEntryInfo.ESType, m_currIntent, (bool flag) =>
+		EquipSeparatorMainUITask.StartUITask(configDataGDTribulationEntryInfo.ESType, m_currIntent, (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				Pause();
 			}
@@ -481,8 +481,8 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 
 	private void OnBackButtonClick()
 	{
-		UIProcess uIProcess = m_mainCtrl?.CreateShowPanelState(_1: false);
-		PlayUIProcess(uIProcess, _1: true, delegate
+		UIProcess p = m_mainCtrl?.CreateShowPanelState(p1: false);
+		PlayUIProcess(p, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevAndStop();
 		});
@@ -490,9 +490,9 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 
 	private void ReturnPrevAndStop()
 	{
-		ReturnPrevUITask((bool flag) =>
+		ReturnPrevUITask((bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				Stop();
 			}
@@ -506,8 +506,8 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 
 	private void OnJump2ActivityButtonClick()
 	{
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
-		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_GDTribulationChallenge);
+		if (iLBOperationalActivityBase == null || !iLBOperationalActivityBase._0024kke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			return;
@@ -521,7 +521,7 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 
 	private void OnLeaderButtonClick()
 	{
-		if (GDTribulationMainUtil.IsFuncOpen(m_entryId, _1: true))
+		if (GDTribulationMainUtil.IsFuncOpen(m_entryId, p2: true))
 		{
 			GDTribulationLeaderUITask.StartUITask(m_currIntent, m_entryId);
 		}
@@ -529,7 +529,7 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 
 	private void OnHeroButtonClick()
 	{
-		if (GDTribulationMainUtil.IsFuncOpen(m_entryId, _1: true))
+		if (GDTribulationMainUtil.IsFuncOpen(m_entryId, p2: true))
 		{
 			GDTribulationSpListUITask.StartUITask(m_entryId, m_currIntent);
 		}
@@ -581,22 +581,22 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 		}
 	}
 
-	private void OnEventMoveToLevel(int _1)
+	private void OnEventMoveToLevel(int p1)
 	{
-		LogFlow($"OnEventMoveToLevel levelId={_1}");
-		OnPathPointClick(_1);
+		LogFlow($"OnEventMoveToLevel levelId={p1}");
+		OnPathPointClick(p1);
 	}
 
-	private void OnEventMoveToLevelAndCheckAchievement(int _1)
+	private void OnEventMoveToLevelAndCheckAchievement(int p1)
 	{
-		LogFlow($"OnEventMoveToLevelAndCheckAchievement levelId={_1}");
+		LogFlow($"OnEventMoveToLevelAndCheckAchievement levelId={p1}");
 		EnablePipelineStateMask(PipeLineStateMaskType.ShowLevelAchievement);
-		OnPathPointClick(_1, _1: true);
+		OnPathPointClick(p1, p2: true);
 	}
 
-	private void OnLeaderHudRootReady(Camera _1, Transform _1)
+	private void OnLeaderHudRootReady(Camera p1, Transform p2)
 	{
-		m_mainCtrl?.UpdateLeaderButtonHudPosition(_1, _1);
+		m_mainCtrl?.UpdateLeaderButtonHudPosition(p1, p2);
 	}
 
 	private void OpenLevelDesc()
@@ -610,23 +610,23 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 		bool openAchievement = IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.ShowLevelAchievement);
 		LogFlow($"OpenLevelDesc selectLevelId={m_curSelectLevelId}, levelType={configDataGDTribulationLevelInfo.LevelType}, openAchievement={openAchievement}");
 		m_mainCtrl?.LocateToLevel(m_curSelectLevelId);
-		Action<bool> action = (bool flag) =>
+		Action<bool> action = (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
-				Singleton<EventManager>.Instance._0024vNb(EventID.GDTribulation_CheckAchievement);
+				Singleton<EventManager>.Instance._0024bOb(EventID.GDTribulation_CheckAchievement);
 			}
 		};
 		if (configDataGDTribulationLevelInfo.LevelType == GDTribulationLevelType.GDTribulationLevelType_NormalBattle)
 		{
-			m_mainCtrl.PlayDetailState(_1: false);
-			GDTribulationLevelDetailUITask.StartUITask(m_currIntent, m_entryId, m_curSelectLevelId, (bool flag) =>
+			m_mainCtrl.PlayDetailState(p1: false);
+			GDTribulationLevelDetailUITask.StartUITask(m_currIntent, m_entryId, m_curSelectLevelId, (bool p1) =>
 			{
 				if (openAchievement)
 				{
-					action(flag);
+					action(p1);
 				}
-				m_mainCtrl.PlayDetailState(!flag);
+				m_mainCtrl.PlayDetailState(!p1);
 			});
 		}
 		else if (configDataGDTribulationLevelInfo.LevelType == GDTribulationLevelType.GDTribulationLevelType_ChallengeBattle)
@@ -641,10 +641,10 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 		ClearPipelineStateMask(PipeLineStateMaskType.ShowLevelDesc);
 	}
 
-	private void OpenDialogLevel(int _1)
+	private void OpenDialogLevel(int p1)
 	{
-		LogFlow($"OpenDialogLevel start net levelId={_1}");
-		GDBattleStartNetTask gDBattleStartNetTask = new GDBattleStartNetTask(m_entryId, _1);
+		LogFlow($"OpenDialogLevel start net levelId={p1}");
+		GDBattleStartNetTask gDBattleStartNetTask = new GDBattleStartNetTask(m_entryId, p1);
 		gDBattleStartNetTask.EventOnStop += (Task task) =>
 		{
 			GDBattleStartNetTask startNet = task as GDBattleStartNetTask;
@@ -656,10 +656,10 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 				}
 				else
 				{
-					ConfigDataGDTribulationDialogInfo configDataGDTribulationDialogInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationDialogInfo(_1);
+					ConfigDataGDTribulationDialogInfo configDataGDTribulationDialogInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationDialogInfo(p1);
 					if (configDataGDTribulationDialogInfo != null)
 					{
-						DialogUITask.StartDialogUITask(configDataGDTribulationDialogInfo.DialogId, DialogCallType.Normal, delegate
+						DialogUITask.StartDialogUITask(configDataGDTribulationDialogInfo.DialogId, DialogCallType.Normal, (int num) =>
 						{
 							if (startNet.Rewards != null && startNet.Rewards.Count > 0)
 							{
@@ -674,15 +674,15 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 		gDBattleStartNetTask.Start();
 	}
 
-	private void OpenBossChallenge(int _1)
+	private void OpenBossChallenge(int p1)
 	{
 		if (m_isSwitchingScene)
 		{
-			LogFlow($"OpenBossChallenge ignored: switching levelId={_1}");
+			LogFlow($"OpenBossChallenge ignored: switching levelId={p1}");
 		}
 		else if (GDTribulationMainUtil.CanEnterBossBattle(m_entryId))
 		{
-			LogFlow($"OpenBossChallenge start levelId={_1}");
+			LogFlow($"OpenBossChallenge start levelId={p1}");
 			UIIntent currentIntent = m_currIntent;
 			int entryId = m_entryId;
 			m_isSwitchingScene = true;
@@ -690,40 +690,40 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 			{
 				Pause();
 				m_isSwitchingScene = false;
-			}, (Action action) =>
+			}, (Action p2) =>
 			{
-				LogFlow($"OpenBossChallenge target load completed levelId={_1}");
-				return GDTribulationBossChallengeMainUITask.StartUITask(currentIntent, entryId, -1, action);
+				LogFlow($"OpenBossChallenge target load completed levelId={p1}");
+				return GDTribulationBossChallengeMainUITask.StartUITask(currentIntent, entryId, -1, p2);
 			}, () =>
 			{
-				LogFlow($"OpenBossChallenge failed levelId={_1}");
+				LogFlow($"OpenBossChallenge failed levelId={p1}");
 				m_isSwitchingScene = false;
 			});
 		}
 	}
 
-	private void SwitchToScene(GDTribulationMainType4SceneType _1, int _1)
+	private void SwitchToScene(GDTribulationMainType4SceneType p1, int p2)
 	{
 		if (m_isSwitchingScene)
 		{
-			LogFlow($"SwitchToScene ignored: switching targetScene={_1}, levelId={_1}");
+			LogFlow($"SwitchToScene ignored: switching targetScene={p1}, levelId={p2}");
 			return;
 		}
-		if (_1 == SceneType)
+		if (p1 == SceneType)
 		{
-			LogFlow($"SwitchToScene same scene targetScene={_1}, levelId={_1}");
-			if (_1 > 0)
+			LogFlow($"SwitchToScene same scene targetScene={p1}, levelId={p2}");
+			if (p2 > 0)
 			{
-				m_curSelectLevelId = _1;
+				m_curSelectLevelId = p2;
 			}
 			StartUpdatePipeLine();
 			return;
 		}
-		LogFlow($"SwitchToScene start currentScene={SceneType}, targetScene={_1}, levelId={_1}");
-		Type sceneTaskType = GetSceneTaskType(_1);
+		LogFlow($"SwitchToScene start currentScene={SceneType}, targetScene={p1}, levelId={p2}");
+		Type sceneTaskType = GetSceneTaskType(p1);
 		if (sceneTaskType == null)
 		{
-			LogFlow($"SwitchToScene unsupported targetScene={_1}");
+			LogFlow($"SwitchToScene unsupported targetScene={p1}");
 			return;
 		}
 		UIIntent returnIntent = GetReturnIntentForSceneSwitch();
@@ -733,26 +733,26 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 		{
 			m_isSwitchingScene = false;
 			Stop();
-		}, (Action action) => StartTargetSceneUITask(_1, returnIntent, entryId, _1, action), () =>
+		}, (Action p3) => StartTargetSceneUITask(p1, returnIntent, entryId, p2, p3), () =>
 		{
-			LogFlow($"SwitchToScene failed targetScene={_1}, levelId={_1}");
+			LogFlow($"SwitchToScene failed targetScene={p1}, levelId={p2}");
 			m_isSwitchingScene = false;
 		});
 	}
 
-	private static GDTribulationMainType4UITaskBase StartTargetSceneUITask(GDTribulationMainType4SceneType _1, UIIntent _1, int _1, int _1, Action _1)
+	private static GDTribulationMainType4UITaskBase StartTargetSceneUITask(GDTribulationMainType4SceneType p1, UIIntent p2, int p3, int p4, Action p5)
 	{
-		return _1 switch
+		return p1 switch
 		{
-			GDTribulationMainType4SceneType.HouShan => (GDTribulationMainType4UITaskBase)GDTribulationMainType4HouShanUITask.StartUITask(_1, _1, _1, null, _1), 
-			GDTribulationMainType4SceneType.QianShan => GDTribulationMainType4UITask.StartQianShanUITask(_1, _1, _1, null, _1), 
+			GDTribulationMainType4SceneType.HouShan => (GDTribulationMainType4UITaskBase)GDTribulationMainType4HouShanUITask.StartUITask(p2, p3, p4, null, p5), 
+			GDTribulationMainType4SceneType.QianShan => GDTribulationMainType4UITask.StartQianShanUITask(p2, p3, p4, null, p5), 
 			_ => null, 
 		};
 	}
 
-	private static Type GetSceneTaskType(GDTribulationMainType4SceneType _1)
+	private static Type GetSceneTaskType(GDTribulationMainType4SceneType p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			GDTribulationMainType4SceneType.HouShan => typeof(GDTribulationMainType4HouShanUITask), 
 			GDTribulationMainType4SceneType.QianShan => typeof(GDTribulationMainType4UITask), 
@@ -769,14 +769,14 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 		return uIIntentReturnable.PrevTaskIntent;
 	}
 
-	private int GetCurrentLeaderId(ConfigDataGDTribulationEntryInfo _1)
+	private int GetCurrentLeaderId(ConfigDataGDTribulationEntryInfo p1)
 	{
-		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024xWd(m_entryId);
+		GDTribulationEntryInfo gDTribulationEntryInfo = GameStaticVar.gamePlayer._0024zXd(m_entryId);
 		if (gDTribulationEntryInfo != null && gDTribulationEntryInfo.LeaderCharId > 0)
 		{
 			return gDTribulationEntryInfo.LeaderCharId;
 		}
-		return _1.DefaultLeaderId;
+		return p1.DefaultLeaderId;
 	}
 
 	private void TryPlayMapProcessState()
@@ -785,8 +785,8 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 		{
 			m_mainCtrl?.FinishMapFxProcessStateByConfig();
 			m_isWaitingGuideForMapState = true;
-			Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
-			Singleton<EventManager>.Instance._0024QNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+			Singleton<EventManager>.Instance._0024zob<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+			Singleton<EventManager>.Instance._0024Wob<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
 		}
 		else
 		{
@@ -826,31 +826,31 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 	private void PlayMapProcessState()
 	{
 		m_isWaitingGuideForMapState = false;
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
 		if (!(m_mainCtrl == null))
 		{
-			EnableUIInput(false, true);
+			EnableUIInput(p1: false, p2: true);
 			m_mainCtrl.PlayMapProcessState(OnMapProcessStateEnd);
 		}
 	}
 
 	private void OnMapProcessStateEnd()
 	{
-		EnableUIInput(true, true);
+		EnableUIInput(p1: true, p2: true);
 	}
 
-	private void OnGuideStepGroupFinished(int _1)
+	private void OnGuideStepGroupFinished(int p1)
 	{
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
 		if (m_isWaitingGuideForMapState)
 		{
 			TryPlayMapProcessState();
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 			m_levelFromBattleId = uIIntentCustom.GetStructParam<int>(ParamKey_LevelFromBattle);
@@ -858,39 +858,39 @@ public abstract class GDTribulationMainType4UITaskBase : UITask
 		}
 	}
 
-	private void LogFlow(string _1)
+	private void LogFlow(string p1)
 	{
-		Debug.Log($"[GDTribulationMainType4UITask] task={TaskName}, scene={SceneType}, {_1}");
+		Debug.Log($"[GDTribulationMainType4UITask] task={TaskName}, scene={SceneType}, {p1}");
 	}
 
 	private void RegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.GDTribulation_MoveToLevel, OnEventMoveToLevel);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.GDTribulation_MoveToLevelAndCheckAchievement, OnEventMoveToLevelAndCheckAchievement);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.GDTribulation_MoveToLevel, OnEventMoveToLevel);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.GDTribulation_MoveToLevelAndCheckAchievement, OnEventMoveToLevelAndCheckAchievement);
 	}
 
 	private void UnRegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GDTribulation_MoveToLevel, OnEventMoveToLevel);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GDTribulation_MoveToLevelAndCheckAchievement, OnEventMoveToLevelAndCheckAchievement);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.GDTribulation_MoveToLevel, OnEventMoveToLevel);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.GDTribulation_MoveToLevelAndCheckAchievement, OnEventMoveToLevelAndCheckAchievement);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
 		m_isWaitingGuideForMapState = false;
 		m_isWaitingCommonVisibleGateForMapState = false;
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 
-	protected void ClearPipelineStateMask(PipeLineStateMaskType _1)
+	protected void ClearPipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().ClearUpdateMask((int)_1);
+		GetPipeLineCtx().ClearUpdateMask((int)p1);
 	}
 
 	private void HandleUIAudio()

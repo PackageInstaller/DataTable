@@ -1,0 +1,23 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum BattleReportWallFilterAdvancedRuleType
+{
+	[OriginalName("BattleReportWallFilterAdvancedRuleType_Unknow")]
+	BattleReportWallFilterAdvancedRuleType_Unknow,
+	[OriginalName("BattleReportWallFilterAdvancedRuleType_WinAndNonOpenBattleAssist")]
+	BattleReportWallFilterAdvancedRuleType_WinAndNonOpenBattleAssist,
+	[OriginalName("BattleReportWallFilterAdvancedRuleType_WinAndWeaker")]
+	BattleReportWallFilterAdvancedRuleType_WinAndWeaker,
+	[OriginalName("BattleReportWallFilterAdvancedRuleType_HighRank")]
+	BattleReportWallFilterAdvancedRuleType_HighRank,
+	[OriginalName("BattleReportWallFilterAdvancedRuleType_WinAndMultiKillOneTurn")]
+	BattleReportWallFilterAdvancedRuleType_WinAndMultiKillOneTurn,
+	[OriginalName("BattleReportWallFilterAdvancedRuleType_WinAndNoPosition")]
+	BattleReportWallFilterAdvancedRuleType_WinAndNoPosition,
+	[OriginalName("BattleReportWallFilterAdvancedRuleType_WinAndPureAttribute")]
+	BattleReportWallFilterAdvancedRuleType_WinAndPureAttribute,
+	[OriginalName("BattleReportWallFilterAdvancedRuleType_WinAndNoDeath")]
+	BattleReportWallFilterAdvancedRuleType_WinAndNoDeath
+}

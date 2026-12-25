@@ -30,11 +30,11 @@ public class RewardToastView : BaseToastView<RewardToastData>
 		m_imgIcon.SetSpriteSafely(null);
 	}
 
-	public override void Inflate(IToastData _1)
+	public override void Inflate(IToastData p1)
 	{
-		base.Inflate(_1);
+		base.Inflate(p1);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_data.ItemId);
-		string text = ((configDataItemInfo != null) ? ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey) : "???");
+		string text = ((configDataItemInfo != null) ? ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey) : "???");
 		if (m_data.ItemCount > 0)
 		{
 			m_txtInfo.SetTextSafely($"{text}×{m_data.ItemCount}");
@@ -43,23 +43,23 @@ public class RewardToastView : BaseToastView<RewardToastData>
 		{
 			m_txtInfo.SetTextSafely(text);
 		}
-		Sprite sprite = ((configDataItemInfo != null) ? AssetUtility.GetSprite(configDataItemInfo.ItemIcon) : null);
-		m_imgIcon.SetSpriteSafely(sprite);
+		Sprite p2 = ((configDataItemInfo != null) ? AssetUtility.GetSprite(configDataItemInfo.ItemIcon) : null);
+		m_imgIcon.SetSpriteSafely(p2);
 	}
 
-	public override void Play(Action _1)
+	public override void Play(Action p1)
 	{
-		base.Play(_1);
+		base.Play(p1);
 		if (!(m_animStateCtrl != null))
 		{
 			return;
 		}
-		m_animStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_animStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			SetActive(_1: false);
-			if (_1 != null)
+			SetActive(p1: false);
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

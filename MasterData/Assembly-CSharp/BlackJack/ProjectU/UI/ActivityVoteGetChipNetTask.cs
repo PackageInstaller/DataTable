@@ -4,9 +4,9 @@ public class ActivityVoteGetChipNetTask : NetWorkTaskBase<ActivityVoteGetChipNet
 {
 	private int m_id;
 
-	public ActivityVoteGetChipNetTask(int _1)
+	public ActivityVoteGetChipNetTask(int p1)
 	{
-		m_id = _1;
+		m_id = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -26,9 +26,9 @@ public class ActivityVoteGetChipNetTask : NetWorkTaskBase<ActivityVoteGetChipNet
 		m_playerContext.EventOnVoteGetTicketAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

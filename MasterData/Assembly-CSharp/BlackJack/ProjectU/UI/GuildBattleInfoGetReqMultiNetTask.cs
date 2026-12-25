@@ -8,10 +8,10 @@ public class GuildBattleInfoGetReqMultiNetTask : NetWorkTaskBase
 {
 	private GuildBattleEntityInfoType[] m_types;
 
-	public GuildBattleInfoGetReqMultiNetTask(params GuildBattleEntityInfoType[] _1)
-		: base(10f, true, false)
+	public GuildBattleInfoGetReqMultiNetTask(params GuildBattleEntityInfoType[] p1)
+		: base(10f, p2: true, p3: false)
 	{
-		m_types = _1;
+		m_types = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -42,9 +42,9 @@ public class GuildBattleInfoGetReqMultiNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnGuildBattleInfoGetAck(int _1)
+	private void OnGuildBattleInfoGetAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

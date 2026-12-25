@@ -32,22 +32,22 @@ public class TeamSelectTeamPlayerItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateView(TeamPlayerContext _1)
+	public void UpdateView(TeamPlayerContext p1)
 	{
-		m_context = _1;
-		m_levelText.text = _1.level.ToString();
-		UIUtility.SetPlayerHeadIcon(_1.headIconId, m_iconImage, m_bgImage, m_frameRoot.transform, _1: false, !_1.isHeadFrameSet);
-		SetEmptyInternal(_1: false);
+		m_context = p1;
+		m_levelText.text = p1.level.ToString();
+		UIUtility.SetPlayerHeadIcon(p1.headIconId, m_iconImage, m_bgImage, m_frameRoot.transform, p5: false, !p1.isHeadFrameSet);
+		SetEmptyInternal(p1: false);
 	}
 
 	public void SetEmpty()
 	{
-		SetEmptyInternal(_1: true);
+		SetEmptyInternal(p1: true);
 	}
 
-	private void SetEmptyInternal(bool _1)
+	private void SetEmptyInternal(bool p1)
 	{
-		m_isEmpty = _1;
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Empty" : "Hero");
+		m_isEmpty = p1;
+		m_mainStateCtrl.SetToUIStateExtra(p1 ? "Empty" : "Hero");
 	}
 }

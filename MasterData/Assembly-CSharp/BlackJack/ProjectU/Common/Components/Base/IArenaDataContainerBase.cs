@@ -7,171 +7,171 @@ public interface IArenaDataContainerBase
 {
 	byte NextBattleReportIndex { get; set; }
 
-	ArenaPlayerInfo _0024ose();
+	ArenaPlayerInfo _0024dTe();
 
-	void _0024Ose(ArenaDataSectionBase _1);
+	void _0024DTe(ArenaDataSectionBase p1);
 
-	bool _0024pse();
+	bool _0024eTe();
 
-	bool _0024Pse();
+	bool _0024ETe();
 
-	void _0024qse(bool _1);
+	void _0024fTe(bool p1);
 
-	void _0024Qse(bool _1);
+	void _0024FTe(bool p1);
 
-	void _0024rse(ArenaDefensiveInfo _1);
+	void _0024gTe(ArenaDefensiveInfo p1);
 
-	void _0024Rse(int _1);
+	void _0024GTe(int p1);
 
-	int _0024sse();
+	int _0024hTe();
 
-	void _0024Sse();
+	void _0024HTe();
 
-	void _0024tse();
+	void _0024iTe();
 
-	bool _0024Tse(int _1);
+	bool _0024ITe(int p1);
 
-	void _0024use(bool _1);
+	void _0024jTe(bool p1);
 
-	bool _0024Use();
+	bool _0024JTe();
 
-	void _0024vse(List<ArenaPlayerSimpleInfo> _1);
+	void _0024kTe(List<ArenaPlayerSimpleInfo> p1);
 
-	void _0024Vse(ArenaBattleInfo _1);
+	void _0024KTe(ArenaBattleInfo p1);
 
-	ArenaBattleInfo _0024wse();
+	ArenaBattleInfo _0024lTe();
 
-	void _0024Wse(int _1);
+	void _0024LTe(int p1);
 
-	int _0024xse();
+	int _0024mTe();
 
-	void _0024Xse(int _1);
+	void _0024MTe(int p1);
 
-	void _0024yse(ushort _1);
+	void _0024nTe(ushort p1);
 
-	int _0024Yse();
+	int _0024NTe();
 
-	void _0024zse();
+	void _0024oTe();
 
-	void _0024Zse();
+	void _0024OTe();
 
-	int _0024aSe();
+	int _0024pTe();
 
-	void _0024ASe();
+	void _0024PTe();
 
-	void _0024bSe();
+	void _0024qTe();
 
-	void _0024BSe();
+	void _0024QTe();
 
-	int _0024cSe();
+	int _0024rTe();
 
-	void _0024CSe(DateTime _1);
+	void _0024RTe(DateTime p1);
 
-	DateTime _0024dSe();
+	DateTime _0024sTe();
 
-	void _0024DSe(int _1);
+	void _0024STe(int p1);
 
-	int _0024eSe();
+	int _0024tTe();
 
-	int _0024ESe();
+	int _0024TTe();
 
-	ArenaBattleReportInfo _0024fSe(ulong _1);
+	ArenaBattleReportInfo _0024uTe(ulong p1);
 
-	void _0024FSe();
+	void _0024UTe();
 
-	void _0024gSe(int _1, ArenaBattleReportInfo _1);
+	void _0024vTe(int p1, ArenaBattleReportInfo p2);
 
-	void _0024GSe(ArenaBattleReportInfo _1);
+	void _0024VTe(ArenaBattleReportInfo p1);
 
-	void _0024hSe(ulong _1);
+	void _0024wTe(ulong p1);
 
-	List<ArenaBattleReportInfo> _0024HSe();
+	List<ArenaBattleReportInfo> _0024WTe();
 
-	void _0024iSe(int _1);
+	void _0024xTe(int p1);
 
-	int _0024ISe();
+	int _0024XTe();
 
-	void _0024jSe(ulong _1);
+	void _0024yTe(ulong p1);
 
-	ulong _0024JSe();
+	ulong _0024YTe();
 
-	void _0024kSe(ArenaPlayerSimpleInfo _1);
+	void _0024zTe(ArenaPlayerSimpleInfo p1);
 
-	ArenaPlayerSimpleInfo _0024KSe();
+	ArenaPlayerSimpleInfo _0024ZTe();
 
-	List<ArenaPlayerCharActionInfo> _0024lSe();
+	List<ArenaPlayerCharActionInfo> _0024aue();
 
-	int _0024LSe();
+	int _0024Aue();
 
-	void _0024mSe(int _1);
+	void _0024bue(int p1);
 
-	void _0024MSe(int _1);
+	void _0024Bue(int p1);
 
-	int _0024nSe();
+	int _0024cue();
 
-	void _0024NSe(int _1);
+	void _0024Cue(int p1);
 
-	ArenaPlayerSimpleInfo _0024oSe(int _1);
+	ArenaPlayerSimpleInfo _0024due(int p1);
 
-	void _0024OSe(ulong _1);
+	void _0024Due(ulong p1);
 
-	int _0024pSe();
+	int _0024eue();
 
-	void _0024PSe(int _1);
+	void _0024Eue(int p1);
 
-	List<int> _0024qSe();
+	List<int> _0024fue();
 
-	void _0024QSe(int _1);
+	void _0024Fue(int p1);
 
-	void _0024rSe();
+	void _0024gue();
 
-	int _0024RSe();
+	int _0024Gue();
 
-	void _0024sSe(int _1, bool _1, int _1);
+	void _0024hue(int p1, bool p2, int p3);
 
-	bool _0024SSe();
+	bool _0024Hue();
 
-	int _0024tSe();
+	int _0024iue();
 
-	int _0024TSe();
+	int _0024Iue();
 
-	void _0024uSe(int _1);
+	void _0024jue(int p1);
 
-	int _0024USe();
+	int _0024Jue();
 
-	void _0024vSe(int _1);
+	void _0024kue(int p1);
 
-	List<int> _0024VSe();
+	List<int> _0024Kue();
 
-	void _0024wSe(int _1);
+	void _0024lue(int p1);
 
-	List<int> _0024WSe();
+	List<int> _0024Lue();
 
-	void _0024xSe(List<int> _1);
+	void _0024mue(List<int> p1);
 
-	Dictionary<int, int> _0024XSe();
+	Dictionary<int, int> _0024Mue();
 
-	int _0024ySe(int _1);
+	int _0024nue(int p1);
 
-	void _0024YSe(int _1, int _1);
+	void _0024Nue(int p1, int p2);
 
-	void _0024zSe();
+	void _0024oue();
 
-	bool _0024ZSe(int _1);
+	bool _0024Oue(int p1);
 
-	void _0024ate(int _1);
+	void _0024pue(int p1);
 
-	int _0024Ate();
+	int _0024Pue();
 
-	void _0024bte(int _1);
+	void _0024que(int p1);
 
-	ArenaDefensiveInfo _0024Bte(int _1);
+	ArenaDefensiveInfo _0024Que(int p1);
 
-	int _0024cte();
+	int _0024rue();
 
-	void _0024Cte(int _1);
+	void _0024Rue(int p1);
 
-	int _0024dte();
+	int _0024sue();
 
-	void _0024Dte(int _1);
+	void _0024Sue(int p1);
 }

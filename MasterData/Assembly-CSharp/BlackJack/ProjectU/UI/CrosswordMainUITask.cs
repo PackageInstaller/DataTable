@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CrosswordMainUITask(string _1) : UITask(typeof(CrosswordMainUITask).Name)
+public class CrosswordMainUITask(string p1) : UITask(typeof(CrosswordMainUITask).Name)
 {
 	private CrosswordMainUIController m_mainCtrl;
 
@@ -39,14 +39,14 @@ public class CrosswordMainUITask(string _1) : UITask(typeof(CrosswordMainUITask)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CrosswordMainUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static CrosswordMainUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
-		if (!CrosswordUtil.IsCrosswordOpen(_1: true))
+		if (!CrosswordUtil.IsCrosswordOpen(p1: true))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CrosswordMainUITask).Name);
-		CrosswordMainUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as CrosswordMainUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(CrosswordMainUITask).Name);
+		CrosswordMainUITask obj = UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) as CrosswordMainUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start CrosswordMainUITask failed.");
@@ -54,25 +54,25 @@ public class CrosswordMainUITask(string _1) : UITask(typeof(CrosswordMainUITask)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -128,53 +128,53 @@ public class CrosswordMainUITask(string _1) : UITask(typeof(CrosswordMainUITask)
 		CrosswordUtil.UpdateRedPoint();
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CrosswordMainUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CrosswordMainUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Crossword);
 	}
 
-	private void OnRewardPanelButtonClick(UIControllerBase _1)
+	private void OnRewardPanelButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CrosswordMainUITask.OnRewardPanelButtonClick");
-		if (CrosswordUtil.IsRewardPanelOpen(_1: true))
+		if (CrosswordUtil.IsRewardPanelOpen(p1: true))
 		{
 			CrosswordRewardUITask.StartUITask(m_currIntent, null);
 		}
 	}
 
-	private void OnLevelPanelButtonClick(UIControllerBase _1)
+	private void OnLevelPanelButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CrosswordMainUITask.OnLevelPanelButtonClick");
 		CrosswordLevelUITask.StartUITask(m_currIntent, m_mapId);
 	}
 
-	private void OnMapPanelButtonClick(UIControllerBase _1)
+	private void OnMapPanelButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CrosswordMainUITask.OnMapPanelButtonClick");
-		if (CrosswordUtil.IsMapPanelOpen(_1: true))
+		if (CrosswordUtil.IsMapPanelOpen(p1: true))
 		{
 			CrosswordMapUITask.StartUITask(m_currIntent, m_activityId, m_mapId, null);
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()

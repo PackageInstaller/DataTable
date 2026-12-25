@@ -9,23 +9,23 @@ public class Battle4PeakArenaReplay : Battle4MultiPlayer
 
 	protected PeakArenaBattleReportInfo m_reportInfo;
 
-	public Battle4PeakArenaReplay(BattleType _1, PeakArenaBattleReport _1, IPropertiesCalculaterPool _1 = null)
-		: base(_1, _1)
+	public Battle4PeakArenaReplay(BattleType p1, PeakArenaBattleReport p2, IPropertiesCalculaterPool p3 = null)
+		: base(p1, p3)
 	{
-		if (_1 != null)
+		if (p2 != null)
 		{
-			m_battleRecord = _1.BattleRecord;
-			m_reportInfo = _1.ReportInfo;
+			m_battleRecord = p2.BattleRecord;
+			m_reportInfo = p2.ReportInfo;
 		}
 	}
 
-	protected override bool _0024cCd()
+	protected override bool _0024eDd()
 	{
-		bool result = base._0024cCd();
+		bool result = base._0024eDd();
 		if (m_battleRecord != null)
 		{
 			BattleRecordExtraInfo extraInfo = m_battleRecord.m_extraInfo;
-			if (extraInfo != null && extraInfo._0024Ehd() == 1 && extraInfo is BattleRecordBanPickExtraInfo battleRecordBanPickExtraInfo)
+			if (extraInfo != null && extraInfo._0024Gid() == 1 && extraInfo is BattleRecordBanPickExtraInfo battleRecordBanPickExtraInfo)
 			{
 				foreach (BanPickCmd banPickCmd in battleRecordBanPickExtraInfo.m_banPickCmdList)
 				{
@@ -34,9 +34,9 @@ public class Battle4PeakArenaReplay : Battle4MultiPlayer
 						if (banPickCmd.m_paramList.Count != 0)
 						{
 							bool flag = banPickCmd.m_paramList.get_Item(0) > 0;
-							IBattleCompRule battleCompRule = _0024uCd();
-							BattleCamp battleCamp = ((!flag) ? BattleCamp.Defend : BattleCamp.Attack);
-							battleCompRule._0024uad(battleCamp);
+							IBattleCompRule battleCompRule = _0024wDd();
+							BattleCamp p = ((!flag) ? BattleCamp.Defend : BattleCamp.Attack);
+							battleCompRule._0024vbd(p);
 						}
 						break;
 					}
@@ -46,16 +46,16 @@ public class Battle4PeakArenaReplay : Battle4MultiPlayer
 		return result;
 	}
 
-	protected override IBattleCompBanPick _0024OCd(BattleInitInfo _1)
+	protected override IBattleCompBanPick _0024QDd(BattleInitInfo p1)
 	{
-		if (_0024EFd(_1))
+		if (_0024GGd(p1))
 		{
 			return new BattleCompBanPick4Replay(this, m_battleRecord);
 		}
 		return null;
 	}
 
-	public override int _0024Sed()
+	public override int _0024Ufd()
 	{
 		if (m_reportInfo == null)
 		{
@@ -64,7 +64,7 @@ public class Battle4PeakArenaReplay : Battle4MultiPlayer
 		return m_reportInfo.BattleMode;
 	}
 
-	public int _0024BzA()
+	public int _0024gZA()
 	{
 		if (m_reportInfo == null)
 		{
@@ -73,53 +73,53 @@ public class Battle4PeakArenaReplay : Battle4MultiPlayer
 		return m_reportInfo.BattleIndex;
 	}
 
-	public override long _0024ted()
+	public override long _0024vfd()
 	{
 		if (m_compBanPick != null)
 		{
-			return m_compBanPick._0024JxC();
+			return m_compBanPick._0024kyC();
 		}
-		return base._0024ted();
+		return base._0024vfd();
 	}
 
-	public PeakArenaBattleReportInfo _0024czA()
+	public PeakArenaBattleReportInfo _0024GZA()
 	{
 		return m_reportInfo;
 	}
 
-	public int _0024CzA(string _1)
+	public int _0024hZA(string p1)
 	{
 		if (m_reportInfo == null)
 		{
 			return 0;
 		}
-		if (m_reportInfo.AttackerInfo != null && _1 == m_reportInfo.AttackerInfo.UserId)
+		if (m_reportInfo.AttackerInfo != null && p1 == m_reportInfo.AttackerInfo.UserId)
 		{
-			return _0024dzA(ControllerId.ControllerId_AttackPlayer0);
+			return _0024HZA(ControllerId.ControllerId_AttackPlayer0);
 		}
-		if (m_reportInfo.DefenderInfo != null && _1 == m_reportInfo.DefenderInfo.UserId)
+		if (m_reportInfo.DefenderInfo != null && p1 == m_reportInfo.DefenderInfo.UserId)
 		{
-			return _0024dzA(ControllerId.ControllerId_DefendPlayer0);
+			return _0024HZA(ControllerId.ControllerId_DefendPlayer0);
 		}
 		return 0;
 	}
 
-	public int _0024dzA(ControllerId _1)
+	public int _0024HZA(ControllerId p1)
 	{
-		int num = _0024DzA(_1);
+		int num = _0024iZA(p1);
 		if (num > 0)
 		{
-			num -= (_0024ezA(_1) ? 1 : 0);
+			num -= (_0024IZA(p1) ? 1 : 0);
 		}
 		return num;
 	}
 
-	public int _0024DzA(ControllerId _1)
+	public int _0024iZA(ControllerId p1)
 	{
 		int result = 0;
 		if (m_reportInfo != null)
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case ControllerId.ControllerId_AttackPlayer0:
 				if (m_reportInfo.AttackerInfo != null)
@@ -138,17 +138,17 @@ public class Battle4PeakArenaReplay : Battle4MultiPlayer
 		return result;
 	}
 
-	public bool _0024ezA(ControllerId _1)
+	public bool _0024IZA(ControllerId p1)
 	{
 		if (m_battleRecord == null)
 		{
 			return false;
 		}
-		BattleTeamType battleTeamType = ControllerIdHelper._0024ceb(_1);
-		return m_battleRecord._0024AEb(battleTeamType);
+		BattleTeamType p2 = ControllerIdHelper._0024HEb(p1);
+		return m_battleRecord._0024Gfb(p2);
 	}
 
-	protected virtual bool _0024EFd(BattleInitInfo _1)
+	protected virtual bool _0024GGd(BattleInitInfo p1)
 	{
 		if (BattleLocalManager.Instance.needSkipPerform)
 		{
@@ -158,7 +158,7 @@ public class Battle4PeakArenaReplay : Battle4MultiPlayer
 		{
 			return false;
 		}
-		if (m_battleRecord.m_extraInfo == null || m_battleRecord.m_extraInfo._0024Ehd() != 1)
+		if (m_battleRecord.m_extraInfo == null || m_battleRecord.m_extraInfo._0024Gid() != 1)
 		{
 			return false;
 		}

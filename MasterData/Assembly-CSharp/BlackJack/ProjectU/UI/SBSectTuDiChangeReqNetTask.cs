@@ -6,10 +6,10 @@ public class SBSectTuDiChangeReqNetTask : PeakArenaNetTaskBase<SBSectTuDiChangeR
 
 	public int charId { get; private set; }
 
-	public SBSectTuDiChangeReqNetTask(int _1, int _1)
+	public SBSectTuDiChangeReqNetTask(int p1, int p2)
 	{
-		slotId = _1;
-		charId = _1;
+		slotId = p1;
+		charId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,11 +29,11 @@ public class SBSectTuDiChangeReqNetTask : PeakArenaNetTaskBase<SBSectTuDiChangeR
 		m_playerContext.EventOnSBSectTuDiChangeAck -= OnReqSBSectTuDiChangeAck;
 	}
 
-	private void OnReqSBSectTuDiChangeAck(int _1, int _1, int _1)
+	private void OnReqSBSectTuDiChangeAck(int p1, int p2, int p3)
 	{
-		if (slotId == _1 && charId == _1)
+		if (slotId == p2 && charId == p3)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

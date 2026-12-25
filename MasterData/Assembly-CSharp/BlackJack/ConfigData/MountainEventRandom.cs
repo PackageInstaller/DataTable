@@ -28,7 +28,7 @@ public sealed class MountainEventRandom : IMessage<MountainEventRandom>, IMessag
 	public static MessageParser<MountainEventRandom> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(155);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(158);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -78,13 +78,13 @@ public sealed class MountainEventRandom : IMessage<MountainEventRandom>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public MountainEventRandom(MountainEventRandom _1)
+	public MountainEventRandom(MountainEventRandom p1)
 		: this()
 	{
-		EventType_ = _1.EventType_;
-		Weight_ = _1.Weight_;
-		Group_ = _1.Group_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EventType_ = p1.EventType_;
+		Weight_ = p1.Weight_;
+		Group_ = p1.Group_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class MountainEventRandom : IMessage<MountainEventRandom>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as MountainEventRandom);
+		return Equals(p1 as MountainEventRandom);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(MountainEventRandom _1)
+	public bool Equals(MountainEventRandom p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EventType != _1.EventType)
+		if (EventType != p1.EventType)
 		{
 			return false;
 		}
-		if (Weight != _1.Weight)
+		if (Weight != p1.Weight)
 		{
 			return false;
 		}
-		if (Group != _1.Group)
+		if (Group != p1.Group)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class MountainEventRandom : IMessage<MountainEventRandom>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EventType != MountainEventNodeType.MountainEventNodeType_Unknow)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)EventType);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)EventType);
 		}
 		if (Weight != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Weight);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Weight);
 		}
 		if (Group != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Group);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Group);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class MountainEventRandom : IMessage<MountainEventRandom>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(MountainEventRandom _1)
+	public void MergeFrom(MountainEventRandom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EventType != MountainEventNodeType.MountainEventNodeType_Unknow)
+			if (p1.EventType != MountainEventNodeType.MountainEventNodeType_Unknow)
 			{
-				EventType = _1.EventType;
+				EventType = p1.EventType;
 			}
-			if (_1.Weight != 0)
+			if (p1.Weight != 0)
 			{
-				Weight = _1.Weight;
+				Weight = p1.Weight;
 			}
-			if (_1.Group != 0)
+			if (p1.Group != 0)
 			{
-				Group = _1.Group;
+				Group = p1.Group;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EventType_ = (MountainEventNodeType)_1.ReadEnum();
+				EventType_ = (MountainEventNodeType)p1.ReadEnum();
 				break;
 			case 16u:
-				Weight = _1.ReadInt32();
+				Weight = p1.ReadInt32();
 				break;
 			case 24u:
-				Group = _1.ReadInt32();
+				Group = p1.ReadInt32();
 				break;
 			}
 		}

@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HuanShouJieJinUITask(string _1) : UITask(typeof(HuanShouJieJinUITask).Name)
+public class HuanShouJieJinUITask(string p1) : UITask(typeof(HuanShouJieJinUITask).Name)
 {
 	public enum E_JieJinUIType
 	{
@@ -67,26 +67,26 @@ public class HuanShouJieJinUITask(string _1) : UITask(typeof(HuanShouJieJinUITas
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HuanShouJieJinUITask StartUITask(UIIntent _1, E_JieJinUIType _1 = E_JieJinUIType.JinPan, int _1 = 0, HuanShouListUITask.E_HuanShouType _1 = HuanShouListUITask.E_HuanShouType.List, int _1 = -1, Action _1 = null)
+	public static HuanShouJieJinUITask StartUITask(UIIntent p1, E_JieJinUIType p2 = E_JieJinUIType.JinPan, int p3 = 0, HuanShouListUITask.E_HuanShouType p4 = HuanShouListUITask.E_HuanShouType.List, int p5 = -1, Action p6 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(HuanShouJieJinUITask).Name);
-		uIIntentReturnable.SetParam("E_JieJinUIType", _1);
-		uIIntentReturnable.SetParam("PlatIdx", _1);
-		uIIntentReturnable.SetParam("E_HuanShouType", _1);
-		uIIntentReturnable.SetParam("PrefabIdx", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as HuanShouJieJinUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(HuanShouJieJinUITask).Name);
+		uIIntentReturnable.SetParam("E_JieJinUIType", p2);
+		uIIntentReturnable.SetParam("PlatIdx", p3);
+		uIIntentReturnable.SetParam("E_HuanShouType", p4);
+		uIIntentReturnable.SetParam("PrefabIdx", p5);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p6) as HuanShouJieJinUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -114,13 +114,13 @@ public class HuanShouJieJinUITask(string _1) : UITask(typeof(HuanShouJieJinUITas
 			m_mainCtrl.m_jieJinCenterCtrl.SetBelongTask(this);
 			m_mainCtrl.SetButtonClickListener("m_turnButton", OnPlanChg);
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.HuanShou_ChgPlate, OnCommonChg);
-		Singleton<EventManager>.Instance._0024qNb(EventID.HuanShou_Crystal_Equip, OnCryChg);
-		Singleton<EventManager>.Instance._0024qNb(EventID.HuanShou_Crystal_Unequip, OnCryChg);
-		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.HuanShou_PlateChooseChg, OnPlateChg);
+		Singleton<EventManager>.Instance._0024wob(EventID.HuanShou_ChgPlate, OnCommonChg);
+		Singleton<EventManager>.Instance._0024wob(EventID.HuanShou_Crystal_Equip, OnCryChg);
+		Singleton<EventManager>.Instance._0024wob(EventID.HuanShou_Crystal_Unequip, OnCryChg);
+		Singleton<EventManager>.Instance._0024xob<int, int>(EventID.HuanShou_PlateChooseChg, OnPlateChg);
 	}
 
-	private void OnPlanChg(UIControllerBase _1)
+	private void OnPlanChg(UIControllerBase p1)
 	{
 		SBSectHuanShouPrefabChangeCrystalPlanNetTask sBSectHuanShouPrefabChangeCrystalPlanNetTask = new SBSectHuanShouPrefabChangeCrystalPlanNetTask(m_prefabIdx, m_mainCtrl.CurHuanShouPlanInfo.PlanIdx);
 		sBSectHuanShouPrefabChangeCrystalPlanNetTask.EventOnStop += (Task task) =>
@@ -147,10 +147,10 @@ public class HuanShouJieJinUITask(string _1) : UITask(typeof(HuanShouJieJinUITas
 			m_mainCtrl.m_leftCtrl.EventOnToggleClick -= LeftCtrlOnEventOnToggleClick;
 			m_mainCtrl.m_jieJinCenterCtrl.EventOnPlateIndexClick -= JieJinCenterCtrlOnEventOnPlateIndexClick;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.HuanShou_ChgPlate, OnCommonChg);
-		Singleton<EventManager>.Instance._0024SNb(EventID.HuanShou_Crystal_Equip, OnCryChg);
-		Singleton<EventManager>.Instance._0024SNb(EventID.HuanShou_Crystal_Unequip, OnCryChg);
-		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.HuanShou_PlateChooseChg, OnPlateChg);
+		Singleton<EventManager>.Instance._0024Yob(EventID.HuanShou_ChgPlate, OnCommonChg);
+		Singleton<EventManager>.Instance._0024Yob(EventID.HuanShou_Crystal_Equip, OnCryChg);
+		Singleton<EventManager>.Instance._0024Yob(EventID.HuanShou_Crystal_Unequip, OnCryChg);
+		Singleton<EventManager>.Instance._0024Zob<int, int>(EventID.HuanShou_PlateChooseChg, OnPlateChg);
 		base.ClearAllContextAndRes();
 	}
 
@@ -167,7 +167,7 @@ public class HuanShouJieJinUITask(string _1) : UITask(typeof(HuanShouJieJinUITas
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdatePanel(m_uiType, m_plateIdx, m_huanShouType, m_prefabIdx);
 		if (IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.CryChg))
@@ -178,29 +178,29 @@ public class HuanShouJieJinUITask(string _1) : UITask(typeof(HuanShouJieJinUITas
 		ResetPipeLineCtx();
 	}
 
-	private void OnConfirmButtonClick(UIControllerBase _1)
+	private void OnConfirmButtonClick(UIControllerBase p1)
 	{
 		Stop();
 		ReturnPrevUITask();
 	}
 
-	private void JieJinCenterCtrlOnEventOnPlateIndexClick(SBSectHuanShouCrystalPlanInfo _1, int _1)
+	private void JieJinCenterCtrlOnEventOnPlateIndexClick(SBSectHuanShouCrystalPlanInfo p1, int p2)
 	{
 		m_uiType = E_JieJinUIType.Bag;
 		StartUpdatePipeLine();
 	}
 
-	private void OnChangeNameCb(UIControllerBase _1)
+	private void OnChangeNameCb(UIControllerBase p1)
 	{
 		HuanShouChgNameUITask.StartUITask(m_currIntent, m_mainCtrl.CurHuanShouPlanInfo);
 	}
 
-	private void OnRegroupCb(UIControllerBase _1)
+	private void OnRegroupCb(UIControllerBase p1)
 	{
 		MessageBox.Show(StringTableId.StringTableId_HuanShouTip1, OnResetConfirm, null);
 	}
 
-	private void OnSwitchCb(UIControllerBase _1)
+	private void OnSwitchCb(UIControllerBase p1)
 	{
 		HuanShouJieJinPanChooseUITask.StartTask(m_currIntent, m_mainCtrl.CurHuanShouPlanInfo.PlanIdx);
 	}
@@ -210,17 +210,17 @@ public class HuanShouJieJinUITask(string _1) : UITask(typeof(HuanShouJieJinUITas
 		SBSectHuanShouCrystalPlanInfo curHuanShouPlanInfo = m_mainCtrl.CurHuanShouPlanInfo;
 		int planIdx = curHuanShouPlanInfo.PlanIdx;
 		SBSectHuanShouCrystalPlanClearNetTask sBSectHuanShouCrystalPlanClearNetTask = new SBSectHuanShouCrystalPlanClearNetTask(curHuanShouPlanInfo.PlanIdx);
-		sBSectHuanShouCrystalPlanClearNetTask.EventOnStop += (Task task) =>
+		sBSectHuanShouCrystalPlanClearNetTask.EventOnStop += (Task p1) =>
 		{
-			SBSectHuanShouCrystalPlanClearNetTask sBSectHuanShouCrystalPlanClearNetTask2 = task as SBSectHuanShouCrystalPlanClearNetTask;
+			SBSectHuanShouCrystalPlanClearNetTask sBSectHuanShouCrystalPlanClearNetTask2 = p1 as SBSectHuanShouCrystalPlanClearNetTask;
 			if (sBSectHuanShouCrystalPlanClearNetTask2.Result == 0)
 			{
 				int plateIdx = 0;
-				List<SBSectHuanShouCrystalPlanInfo> list = GameStaticVar.gamePlayer._0024ude();
+				List<SBSectHuanShouCrystalPlanInfo> list = GameStaticVar.gamePlayer._0024CEe();
 				for (int num = list.Count - 1; num >= 0; num--)
 				{
 					SBSectHuanShouCrystalPlanInfo sBSectHuanShouCrystalPlanInfo = list.get_Item(num);
-					if (sBSectHuanShouCrystalPlanInfo != null && sBSectHuanShouCrystalPlanInfo._0024Ylb())
+					if (sBSectHuanShouCrystalPlanInfo != null && sBSectHuanShouCrystalPlanInfo._0024Emb())
 					{
 						plateIdx = sBSectHuanShouCrystalPlanInfo.PlanIdx;
 						if (sBSectHuanShouCrystalPlanInfo.PlanIdx < planIdx)
@@ -257,23 +257,23 @@ public class HuanShouJieJinUITask(string _1) : UITask(typeof(HuanShouJieJinUITas
 		}
 	}
 
-	private void OnPlateChg(int _1, int _1)
+	private void OnPlateChg(int p1, int p2)
 	{
 		if (State == TaskState.Running)
 		{
-			m_plateIdx = _1;
+			m_plateIdx = p1;
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void LeftCtrlOnEventOnToggleClick(E_JieJinUIType _1)
+	private void LeftCtrlOnEventOnToggleClick(E_JieJinUIType p1)
 	{
-		m_uiType = _1;
+		m_uiType = p1;
 	}
 
-	private void LeftCtrlOnEventOnItemClick(HuanShouJieJinLeftCrtItemCtrl _1)
+	private void LeftCtrlOnEventOnItemClick(HuanShouJieJinLeftCrtItemCtrl p1)
 	{
-		if (_1.m_huanShouCryStalInfo == null)
+		if (p1.m_huanShouCryStalInfo == null)
 		{
 			ItemGetApproachUITask.StartUITask(ItemType.ItemType_HuanShouCrystal, HuanShouUtils.HuanShouTipIConId, m_currIntent, 0, () =>
 			{
@@ -283,30 +283,30 @@ public class HuanShouJieJinUITask(string _1) : UITask(typeof(HuanShouJieJinUITas
 		}
 		SBSectHuanShouCrystalPlanInfo curHuanShouPlanInfo = m_mainCtrl.CurHuanShouPlanInfo;
 		int planIdx = curHuanShouPlanInfo.PlanIdx;
-		SBSectHuanShouCrystalInstance huanShouCryStalInfo = _1.m_huanShouCryStalInfo;
+		SBSectHuanShouCrystalInstance huanShouCryStalInfo = p1.m_huanShouCryStalInfo;
 		int index = m_mainCtrl.m_jieJinCenterCtrl.Index;
 		long valueSafely = curHuanShouPlanInfo.SlotCrystalIdList.GetValueSafely(index, 0L);
-		SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance = GameStaticVar.gamePlayer._0024Pde(valueSafely);
-		E_HuanShouCrystalTip e_HuanShouCrystalTip = E_HuanShouCrystalTip.FromTo;
-		GameObject gameObject = _1.gameObject;
+		SBSectHuanShouCrystalInstance p2 = GameStaticVar.gamePlayer._0024yee(valueSafely);
+		E_HuanShouCrystalTip p3 = E_HuanShouCrystalTip.FromTo;
+		GameObject gameObject = p1.gameObject;
 		gameObject = m_mainCtrl.m_leftCtrl.m_pattern2.gameObject;
-		HuanShouCrystalTipUITask.StartUITask(m_currIntent, planIdx, index, huanShouCryStalInfo, sBSectHuanShouCrystalInstance, e_HuanShouCrystalTip, gameObject);
+		HuanShouCrystalTipUITask.StartUITask(m_currIntent, planIdx, index, huanShouCryStalInfo, p2, p3, gameObject);
 	}
 
-	private void LeftCtrlOnEventOnJieJinItemClick(HuanShouJieJinItemUIController _1)
+	private void LeftCtrlOnEventOnJieJinItemClick(HuanShouJieJinItemUIController p1)
 	{
-		if (_1.m_planInfo == null || _1.m_planInfo.PlateId == 0)
+		if (p1.m_planInfo == null || p1.m_planInfo.PlateId == 0)
 		{
-			HuanShouJieJinPanChooseUITask.StartTask(m_currIntent, _1.Index);
+			HuanShouJieJinPanChooseUITask.StartTask(m_currIntent, p1.Index);
 			return;
 		}
-		m_plateIdx = _1.Index;
+		m_plateIdx = p1.Index;
 		StartUpdatePipeLine();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_uiType = uIIntentCustom.GetStructParam<E_JieJinUIType>("E_JieJinUIType");
 			m_plateIdx = uIIntentCustom.GetStructParam<int>("PlatIdx");
@@ -324,13 +324,13 @@ public class HuanShouJieJinUITask(string _1) : UITask(typeof(HuanShouJieJinUITas
 		}
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 }

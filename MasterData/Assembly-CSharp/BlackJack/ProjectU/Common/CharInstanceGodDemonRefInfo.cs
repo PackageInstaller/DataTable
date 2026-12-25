@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class CharInstanceGodDemonRefInfo
 {
 	[CompilerGenerated]
-	private Dictionary<int, CharInstanceGodDemonSlotInfo> _0024YBA;
+	private Dictionary<int, CharInstanceGodDemonSlotInfo> _0024QcA;
 
 	[CompilerGenerated]
-	private Dictionary<int, CharInstanceGodDemonSlotInfo> _0024zBA;
+	private Dictionary<int, CharInstanceGodDemonSlotInfo> _0024rcA;
 
 	public Dictionary<int, CharInstanceGodDemonSlotInfo> GodDemonAttackLinks
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024YBA;
+			return _0024QcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YBA = value;
+			_0024QcA = value;
 		}
 	}
 
@@ -30,16 +30,16 @@ public class CharInstanceGodDemonRefInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zBA;
+			return _0024rcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zBA = value;
+			_0024rcA = value;
 		}
 	}
 
-	public CharInstanceGodDemonRefInfo _0024zFb()
+	public CharInstanceGodDemonRefInfo _0024fGb()
 	{
 		CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo = new CharInstanceGodDemonRefInfo();
 		if (GodDemonAttackLinks != null)
@@ -47,7 +47,7 @@ public class CharInstanceGodDemonRefInfo
 			charInstanceGodDemonRefInfo.GodDemonAttackLinks = new Dictionary<int, CharInstanceGodDemonSlotInfo>();
 			foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> godDemonAttackLink in GodDemonAttackLinks)
 			{
-				charInstanceGodDemonRefInfo.GodDemonAttackLinks.set_Item(godDemonAttackLink.Key, godDemonAttackLink.Value._0024Agb());
+				charInstanceGodDemonRefInfo.GodDemonAttackLinks.set_Item(godDemonAttackLink.Key, godDemonAttackLink.Value._0024GGb());
 			}
 		}
 		if (GodDemonDefendLinks != null)
@@ -55,13 +55,13 @@ public class CharInstanceGodDemonRefInfo
 			charInstanceGodDemonRefInfo.GodDemonDefendLinks = new Dictionary<int, CharInstanceGodDemonSlotInfo>();
 			foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> godDemonDefendLink in GodDemonDefendLinks)
 			{
-				charInstanceGodDemonRefInfo.GodDemonDefendLinks.set_Item(godDemonDefendLink.Key, godDemonDefendLink.Value._0024Agb());
+				charInstanceGodDemonRefInfo.GodDemonDefendLinks.set_Item(godDemonDefendLink.Key, godDemonDefendLink.Value._0024GGb());
 			}
 		}
 		return charInstanceGodDemonRefInfo;
 	}
 
-	public bool _0024ZFb()
+	public bool _0024FGb()
 	{
 		if (GodDemonAttackLinks != null && GodDemonAttackLinks.Count > 0)
 		{
@@ -74,22 +74,22 @@ public class CharInstanceGodDemonRefInfo
 		return true;
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo))
+		if (!(p1 is CharInstanceGodDemonRefInfo charInstanceGodDemonRefInfo))
 		{
-			if (!_0024ZFb())
+			if (!_0024FGb())
 			{
 				return false;
 			}
 		}
 		else
 		{
-			if (!_0024agb(GodDemonAttackLinks, charInstanceGodDemonRefInfo.GodDemonAttackLinks))
+			if (!_0024gGb(GodDemonAttackLinks, charInstanceGodDemonRefInfo.GodDemonAttackLinks))
 			{
 				return false;
 			}
-			if (!_0024agb(GodDemonDefendLinks, charInstanceGodDemonRefInfo.GodDemonDefendLinks))
+			if (!_0024gGb(GodDemonDefendLinks, charInstanceGodDemonRefInfo.GodDemonDefendLinks))
 			{
 				return false;
 			}
@@ -102,36 +102,36 @@ public class CharInstanceGodDemonRefInfo
 		return base.GetHashCode();
 	}
 
-	private bool _0024agb(Dictionary<int, CharInstanceGodDemonSlotInfo> _1, Dictionary<int, CharInstanceGodDemonSlotInfo> _1)
+	private bool _0024gGb(Dictionary<int, CharInstanceGodDemonSlotInfo> p1, Dictionary<int, CharInstanceGodDemonSlotInfo> p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			if (_1 != null && _1.Count > 0)
+			if (p2 != null && p2.Count > 0)
 			{
 				return false;
 			}
 		}
-		else if (_1 == null)
+		else if (p2 == null)
 		{
-			if (_1.Count > 0)
+			if (p1.Count > 0)
 			{
 				return false;
 			}
 		}
 		else
 		{
-			if (_1.Count != _1.Count)
+			if (p1.Count != p2.Count)
 			{
 				return false;
 			}
-			foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> item in _1)
+			foreach (KeyValuePair<int, CharInstanceGodDemonSlotInfo> item in p1)
 			{
 				CharInstanceGodDemonSlotInfo value = item.Value;
 				if (value == null)
 				{
 					return false;
 				}
-				if (!_1.TryGetValue(item.Key, out var value2))
+				if (!p2.TryGetValue(item.Key, out var value2))
 				{
 					return false;
 				}

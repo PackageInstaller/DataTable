@@ -31,10 +31,10 @@ public class PVPLobbyRoomTagItemUICtrl : UIControllerBase
 		m_descBtn.onClick.AddListener(OnTagDescBtnClick);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_tagId = _1;
-		m_tagConf = ConfigDataLoader.Instance.GetConfigDataPVPLobbyRoomTagInfo(_1);
+		m_tagId = p1;
+		m_tagConf = ConfigDataLoader.Instance.GetConfigDataPVPLobbyRoomTagInfo(p1);
 		if (m_tagConf == null)
 		{
 			Debug.LogError("PVPLobbyRoomTagInfo Erro Id:" + m_tagId);

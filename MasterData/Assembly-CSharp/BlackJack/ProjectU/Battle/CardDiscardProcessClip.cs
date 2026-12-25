@@ -24,7 +24,7 @@ public class CardDiscardProcessClip : ActionProcessClip
 			End();
 			return;
 		}
-		BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024bVC(actionProcessCardDiscard.m_controllerId, actionProcessCardDiscard.m_cardInstanceId);
+		BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024BWC(actionProcessCardDiscard.m_controllerId, actionProcessCardDiscard.m_cardInstanceId);
 		if (battleSouShenCard == null)
 		{
 			Debug.LogError("CardDiscardProcessClip cardInstance is null");
@@ -33,7 +33,7 @@ public class CardDiscardProcessClip : ActionProcessClip
 		else
 		{
 			Debug.Log("CardDiscardProcessClip start");
-			Singleton<EventManager>.Instance._0024wNb<BattleSouShenCard, Action>(EventID.SouShenBattleCardDiscard, battleSouShenCard, OnPlayEnd);
+			Singleton<EventManager>.Instance._0024cOb<BattleSouShenCard, Action>(EventID.SouShenBattleCardDiscard, battleSouShenCard, OnPlayEnd);
 		}
 	}
 

@@ -12,11 +12,11 @@ public class GuildBattleAttackStartNetTask : NetWorkTaskBase
 
 	private int m_attackIndex;
 
-	public GuildBattleAttackStartNetTask(ulong _1, int _1, int _1)
+	public GuildBattleAttackStartNetTask(ulong p1, int p2, int p3)
 	{
-		m_teamId = _1;
-		m_targetGuildId = _1;
-		m_attackIndex = _1;
+		m_teamId = p2;
+		m_targetGuildId = p1;
+		m_attackIndex = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -42,15 +42,15 @@ public class GuildBattleAttackStartNetTask : NetWorkTaskBase
 		base.StartNetWorking();
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext)
 		{
-			GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo();
+			GuildBattleEntityDynamicInfo guildBattleEntityDynamicInfo = projectUPlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo();
 			return projectUPlayerContext.SendGuildBattleAttackFormationStartReq(m_targetGuildId, m_teamId, guildBattleEntityDynamicInfo.SeasonInfo.ConfigId, guildBattleEntityDynamicInfo.SeasonInfo.Stage, m_attackIndex);
 		}
 		return true;
 	}
 
-	private void OnGetInfoAck(int _1, ulong _1, int _1)
+	private void OnGetInfoAck(int p1, ulong p2, int p3)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 }

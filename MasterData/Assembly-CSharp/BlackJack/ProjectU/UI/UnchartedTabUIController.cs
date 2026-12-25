@@ -32,14 +32,14 @@ public class UnchartedTabUIController : UIControllerBase
 		}
 	}
 
-	public void SetState(bool _1, bool _1 = false)
+	public void SetState(bool p1, bool p2 = false)
 	{
-		string text = (_1 ? "On" : "Off");
-		m_mainStateCtrl.SetToUIStateExtra(text, _1, false);
+		string p3 = (p1 ? "On" : "Off");
+		m_mainStateCtrl.SetToUIStateExtra(p3, p2, p3: false);
 	}
 
-	public void UpdateRedMark(bool _1)
+	public void UpdateRedMark(bool p1)
 	{
-		m_redMark.SetActiveSafely(_1);
+		m_redMark.SetActiveSafely(p1);
 	}
 }

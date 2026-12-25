@@ -61,12 +61,12 @@ public sealed class ProFengShenDailyExtraAddGoldEffectInfo : IMessage<ProFengShe
 	}
 
 	[DebuggerNonUserCode]
-	public ProFengShenDailyExtraAddGoldEffectInfo(ProFengShenDailyExtraAddGoldEffectInfo _1)
+	public ProFengShenDailyExtraAddGoldEffectInfo(ProFengShenDailyExtraAddGoldEffectInfo p1)
 		: this()
 	{
-		Value_ = _1.Value_;
-		LeftTime_ = _1.LeftTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Value_ = p1.Value_;
+		LeftTime_ = p1.LeftTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProFengShenDailyExtraAddGoldEffectInfo : IMessage<ProFengShe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProFengShenDailyExtraAddGoldEffectInfo);
+		return Equals(p1 as ProFengShenDailyExtraAddGoldEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProFengShenDailyExtraAddGoldEffectInfo _1)
+	public bool Equals(ProFengShenDailyExtraAddGoldEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Value != _1.Value)
+		if (Value != p1.Value)
 		{
 			return false;
 		}
-		if (LeftTime != _1.LeftTime)
+		if (LeftTime != p1.LeftTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProFengShenDailyExtraAddGoldEffectInfo : IMessage<ProFengShe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Value != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Value);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Value);
 		}
 		if (LeftTime != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LeftTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LeftTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProFengShenDailyExtraAddGoldEffectInfo : IMessage<ProFengShe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProFengShenDailyExtraAddGoldEffectInfo _1)
+	public void MergeFrom(ProFengShenDailyExtraAddGoldEffectInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Value != 0)
+			if (p1.Value != 0)
 			{
-				Value = _1.Value;
+				Value = p1.Value;
 			}
-			if (_1.LeftTime != 0)
+			if (p1.LeftTime != 0)
 			{
-				LeftTime = _1.LeftTime;
+				LeftTime = p1.LeftTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Value = _1.ReadInt32();
+				Value = p1.ReadInt32();
 				break;
 			case 16u:
-				LeftTime = _1.ReadInt32();
+				LeftTime = p1.ReadInt32();
 				break;
 			}
 		}

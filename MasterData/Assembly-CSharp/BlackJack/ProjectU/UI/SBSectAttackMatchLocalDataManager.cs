@@ -9,27 +9,27 @@ public class SBSectAttackMatchLocalDataManager : SingletonLocalDataManager<SBSec
 
 	protected override string GetRealPrefKey()
 	{
-		string arg = GameStaticVar.gamePlayer._0024ojD();
+		string arg = GameStaticVar.gamePlayer._0024qkD();
 		return $"{arg}_SBSectAttackMatch";
 	}
 
-	public void Save(ulong _1, long _1)
+	public void Save(ulong p1, long p2)
 	{
 		m_localData = new AttackMatchData
 		{
-			ChallengeInstanceId = _1,
-			MatchEndTime = _1
+			ChallengeInstanceId = p1,
+			MatchEndTime = p2
 		};
-		Save(_1: true);
+		Save(p1: true);
 	}
 
-	public AttackMatchData GetResult(bool _1 = false)
+	public AttackMatchData GetResult(bool p1 = false)
 	{
 		AttackMatchData localData = m_localData;
-		if (_1 && localData != null)
+		if (p1 && localData != null)
 		{
 			m_localData = null;
-			Save(_1: true);
+			Save(p1: true);
 		}
 		return localData;
 	}
@@ -37,6 +37,6 @@ public class SBSectAttackMatchLocalDataManager : SingletonLocalDataManager<SBSec
 	public void Clear()
 	{
 		m_localData = null;
-		Save(_1: true);
+		Save(p1: true);
 	}
 }

@@ -518,7 +518,7 @@ public sealed class ConfigDataDialogueInfo : IMessage<ConfigDataDialogueInfo>, I
 		}
 	}
 
-	public string Words => ConfigDataUtils._0024MGb(WordsStrKey);
+	public string Words => ConfigDataUtils._0024Shb(WordsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataDialogueInfo()
@@ -526,40 +526,40 @@ public sealed class ConfigDataDialogueInfo : IMessage<ConfigDataDialogueInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDialogueInfo(ConfigDataDialogueInfo _1)
+	public ConfigDataDialogueInfo(ConfigDataDialogueInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		NextID_ = _1.NextID_;
-		FrameType_ = _1.FrameType_;
-		SceneActorId_ = _1.SceneActorId_;
-		BeginEvents_ = _1.BeginEvents_.Clone();
-		EndEvents_ = _1.EndEvents_.Clone();
-		BeginAudio_ = _1.BeginAudio_;
-		EndAudio_ = _1.EndAudio_;
-		LeftCharImageId_ = _1.LeftCharImageId_;
-		CenterCharImageId_ = _1.CenterCharImageId_;
-		RightCharImageId_ = _1.RightCharImageId_;
-		Position_ = _1.Position_;
-		BackgroundBlur_ = _1.BackgroundBlur_;
-		MotionName_ = _1.MotionName_;
-		EmotionName_ = _1.EmotionName_;
-		SpineType_ = _1.SpineType_;
-		ChooseItemList_ = _1.ChooseItemList_.Clone();
-		BaoMu_ = _1.BaoMu_;
-		Background_ = _1.Background_;
-		Voice_ = _1.Voice_;
-		ExtraVoice_ = _1.ExtraVoice_;
-		DialogEffect_ = _1.DialogEffect_;
-		WordFrameShake_ = _1.WordFrameShake_;
-		NextStillDialog_ = _1.NextStillDialog_;
-		ForbidSkip_ = _1.ForbidSkip_;
-		SkipMessageID_ = _1.SkipMessageID_;
-		PlayMode_ = _1.PlayMode_;
-		AutoPlayDelayTime_ = _1.AutoPlayDelayTime_;
-		WordsStrKey_ = _1.WordsStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		NextID_ = p1.NextID_;
+		FrameType_ = p1.FrameType_;
+		SceneActorId_ = p1.SceneActorId_;
+		BeginEvents_ = p1.BeginEvents_.Clone();
+		EndEvents_ = p1.EndEvents_.Clone();
+		BeginAudio_ = p1.BeginAudio_;
+		EndAudio_ = p1.EndAudio_;
+		LeftCharImageId_ = p1.LeftCharImageId_;
+		CenterCharImageId_ = p1.CenterCharImageId_;
+		RightCharImageId_ = p1.RightCharImageId_;
+		Position_ = p1.Position_;
+		BackgroundBlur_ = p1.BackgroundBlur_;
+		MotionName_ = p1.MotionName_;
+		EmotionName_ = p1.EmotionName_;
+		SpineType_ = p1.SpineType_;
+		ChooseItemList_ = p1.ChooseItemList_.Clone();
+		BaoMu_ = p1.BaoMu_;
+		Background_ = p1.Background_;
+		Voice_ = p1.Voice_;
+		ExtraVoice_ = p1.ExtraVoice_;
+		DialogEffect_ = p1.DialogEffect_;
+		WordFrameShake_ = p1.WordFrameShake_;
+		NextStillDialog_ = p1.NextStillDialog_;
+		ForbidSkip_ = p1.ForbidSkip_;
+		SkipMessageID_ = p1.SkipMessageID_;
+		PlayMode_ = p1.PlayMode_;
+		AutoPlayDelayTime_ = p1.AutoPlayDelayTime_;
+		WordsStrKey_ = p1.WordsStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -569,143 +569,143 @@ public sealed class ConfigDataDialogueInfo : IMessage<ConfigDataDialogueInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDialogueInfo);
+		return Equals(p1 as ConfigDataDialogueInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDialogueInfo _1)
+	public bool Equals(ConfigDataDialogueInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (NextID != _1.NextID)
+		if (NextID != p1.NextID)
 		{
 			return false;
 		}
-		if (FrameType != _1.FrameType)
+		if (FrameType != p1.FrameType)
 		{
 			return false;
 		}
-		if (SceneActorId != _1.SceneActorId)
+		if (SceneActorId != p1.SceneActorId)
 		{
 			return false;
 		}
-		if (!BeginEvents_.Equals(_1.BeginEvents_))
+		if (!BeginEvents_.Equals(p1.BeginEvents_))
 		{
 			return false;
 		}
-		if (!EndEvents_.Equals(_1.EndEvents_))
+		if (!EndEvents_.Equals(p1.EndEvents_))
 		{
 			return false;
 		}
-		if (BeginAudio != _1.BeginAudio)
+		if (BeginAudio != p1.BeginAudio)
 		{
 			return false;
 		}
-		if (EndAudio != _1.EndAudio)
+		if (EndAudio != p1.EndAudio)
 		{
 			return false;
 		}
-		if (LeftCharImageId != _1.LeftCharImageId)
+		if (LeftCharImageId != p1.LeftCharImageId)
 		{
 			return false;
 		}
-		if (CenterCharImageId != _1.CenterCharImageId)
+		if (CenterCharImageId != p1.CenterCharImageId)
 		{
 			return false;
 		}
-		if (RightCharImageId != _1.RightCharImageId)
+		if (RightCharImageId != p1.RightCharImageId)
 		{
 			return false;
 		}
-		if (Position != _1.Position)
+		if (Position != p1.Position)
 		{
 			return false;
 		}
-		if (BackgroundBlur != _1.BackgroundBlur)
+		if (BackgroundBlur != p1.BackgroundBlur)
 		{
 			return false;
 		}
-		if (MotionName != _1.MotionName)
+		if (MotionName != p1.MotionName)
 		{
 			return false;
 		}
-		if (EmotionName != _1.EmotionName)
+		if (EmotionName != p1.EmotionName)
 		{
 			return false;
 		}
-		if (SpineType != _1.SpineType)
+		if (SpineType != p1.SpineType)
 		{
 			return false;
 		}
-		if (!ChooseItemList_.Equals(_1.ChooseItemList_))
+		if (!ChooseItemList_.Equals(p1.ChooseItemList_))
 		{
 			return false;
 		}
-		if (BaoMu != _1.BaoMu)
+		if (BaoMu != p1.BaoMu)
 		{
 			return false;
 		}
-		if (Background != _1.Background)
+		if (Background != p1.Background)
 		{
 			return false;
 		}
-		if (Voice != _1.Voice)
+		if (Voice != p1.Voice)
 		{
 			return false;
 		}
-		if (ExtraVoice != _1.ExtraVoice)
+		if (ExtraVoice != p1.ExtraVoice)
 		{
 			return false;
 		}
-		if (DialogEffect != _1.DialogEffect)
+		if (DialogEffect != p1.DialogEffect)
 		{
 			return false;
 		}
-		if (WordFrameShake != _1.WordFrameShake)
+		if (WordFrameShake != p1.WordFrameShake)
 		{
 			return false;
 		}
-		if (NextStillDialog != _1.NextStillDialog)
+		if (NextStillDialog != p1.NextStillDialog)
 		{
 			return false;
 		}
-		if (ForbidSkip != _1.ForbidSkip)
+		if (ForbidSkip != p1.ForbidSkip)
 		{
 			return false;
 		}
-		if (SkipMessageID != _1.SkipMessageID)
+		if (SkipMessageID != p1.SkipMessageID)
 		{
 			return false;
 		}
-		if (PlayMode != _1.PlayMode)
+		if (PlayMode != p1.PlayMode)
 		{
 			return false;
 		}
-		if (AutoPlayDelayTime != _1.AutoPlayDelayTime)
+		if (AutoPlayDelayTime != p1.AutoPlayDelayTime)
 		{
 			return false;
 		}
-		if (WordsStrKey != _1.WordsStrKey)
+		if (WordsStrKey != p1.WordsStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -837,149 +837,149 @@ public sealed class ConfigDataDialogueInfo : IMessage<ConfigDataDialogueInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (NextID != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(NextID);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(NextID);
 		}
 		if (FrameType != FrameType.FrameType_Common)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)FrameType);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)FrameType);
 		}
 		if (SceneActorId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SceneActorId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SceneActorId);
 		}
-		BeginEvents_.WriteTo(_1, _repeated_BeginEvents_codec);
-		EndEvents_.WriteTo(_1, _repeated_EndEvents_codec);
+		BeginEvents_.WriteTo(p1, _repeated_BeginEvents_codec);
+		EndEvents_.WriteTo(p1, _repeated_EndEvents_codec);
 		if (BeginAudio.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(BeginAudio);
+			p1.WriteRawTag(74);
+			p1.WriteString(BeginAudio);
 		}
 		if (EndAudio.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(EndAudio);
+			p1.WriteRawTag(82);
+			p1.WriteString(EndAudio);
 		}
 		if (LeftCharImageId != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(LeftCharImageId);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(LeftCharImageId);
 		}
 		if (CenterCharImageId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(CenterCharImageId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(CenterCharImageId);
 		}
 		if (RightCharImageId != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(RightCharImageId);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(RightCharImageId);
 		}
 		if (Position != PositionType.PositionType_vacancy)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteEnum((int)Position);
+			p1.WriteRawTag(112);
+			p1.WriteEnum((int)Position);
 		}
 		if (BackgroundBlur)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteBool(BackgroundBlur);
+			p1.WriteRawTag(120);
+			p1.WriteBool(BackgroundBlur);
 		}
 		if (MotionName.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(MotionName);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(MotionName);
 		}
 		if (EmotionName.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(EmotionName);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(EmotionName);
 		}
 		if (SpineType != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(SpineType);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(SpineType);
 		}
-		ChooseItemList_.WriteTo(_1, _repeated_ChooseItemList_codec);
+		ChooseItemList_.WriteTo(p1, _repeated_ChooseItemList_codec);
 		if (BaoMu != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(BaoMu);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(BaoMu);
 		}
 		if (Background != 0)
 		{
-			_1.WriteRawTag(168, 1);
-			_1.WriteInt32(Background);
+			p1.WriteRawTag(168, 1);
+			p1.WriteInt32(Background);
 		}
 		if (Voice.Length != 0)
 		{
-			_1.WriteRawTag(178, 1);
-			_1.WriteString(Voice);
+			p1.WriteRawTag(178, 1);
+			p1.WriteString(Voice);
 		}
 		if (ExtraVoice.Length != 0)
 		{
-			_1.WriteRawTag(186, 1);
-			_1.WriteString(ExtraVoice);
+			p1.WriteRawTag(186, 1);
+			p1.WriteString(ExtraVoice);
 		}
 		if (DialogEffect != 0)
 		{
-			_1.WriteRawTag(192, 1);
-			_1.WriteInt32(DialogEffect);
+			p1.WriteRawTag(192, 1);
+			p1.WriteInt32(DialogEffect);
 		}
 		if (WordFrameShake)
 		{
-			_1.WriteRawTag(200, 1);
-			_1.WriteBool(WordFrameShake);
+			p1.WriteRawTag(200, 1);
+			p1.WriteBool(WordFrameShake);
 		}
 		if (NextStillDialog)
 		{
-			_1.WriteRawTag(208, 1);
-			_1.WriteBool(NextStillDialog);
+			p1.WriteRawTag(208, 1);
+			p1.WriteBool(NextStillDialog);
 		}
 		if (ForbidSkip)
 		{
-			_1.WriteRawTag(216, 1);
-			_1.WriteBool(ForbidSkip);
+			p1.WriteRawTag(216, 1);
+			p1.WriteBool(ForbidSkip);
 		}
 		if (SkipMessageID != 0)
 		{
-			_1.WriteRawTag(224, 1);
-			_1.WriteInt32(SkipMessageID);
+			p1.WriteRawTag(224, 1);
+			p1.WriteInt32(SkipMessageID);
 		}
 		if (PlayMode != DialogPlayMode.DialogPlayMode_Unknow)
 		{
-			_1.WriteRawTag(232, 1);
-			_1.WriteEnum((int)PlayMode);
+			p1.WriteRawTag(232, 1);
+			p1.WriteEnum((int)PlayMode);
 		}
 		if (AutoPlayDelayTime != 0)
 		{
-			_1.WriteRawTag(240, 1);
-			_1.WriteInt32(AutoPlayDelayTime);
+			p1.WriteRawTag(240, 1);
+			p1.WriteInt32(AutoPlayDelayTime);
 		}
 		if (WordsStrKey.Length != 0)
 		{
-			_1.WriteRawTag(250, 1);
-			_1.WriteString(WordsStrKey);
+			p1.WriteRawTag(250, 1);
+			p1.WriteString(WordsStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -1106,36 +1106,36 @@ public sealed class ConfigDataDialogueInfo : IMessage<ConfigDataDialogueInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDialogueInfo _1)
+	public void MergeFrom(ConfigDataDialogueInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.NextID != 0)
+		if (p1.NextID != 0)
 		{
-			NextID = _1.NextID;
+			NextID = p1.NextID;
 		}
-		if (_1.FrameType != FrameType.FrameType_Common)
+		if (p1.FrameType != FrameType.FrameType_Common)
 		{
-			FrameType = _1.FrameType;
+			FrameType = p1.FrameType;
 		}
-		if (_1.SceneActorId != 0)
+		if (p1.SceneActorId != 0)
 		{
-			SceneActorId = _1.SceneActorId;
+			SceneActorId = p1.SceneActorId;
 		}
 		if (BeginEvents_ == CommonFields.DefaultInts)
 		{
 			BeginEvents_ = CommonFields.TempInts;
-			BeginEvents_.Add(_1.BeginEvents_);
+			BeginEvents_.Add(p1.BeginEvents_);
 			if (BeginEvents_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1147,12 +1147,12 @@ public sealed class ConfigDataDialogueInfo : IMessage<ConfigDataDialogueInfo>, I
 		}
 		else
 		{
-			BeginEvents_.Add(_1.BeginEvents_);
+			BeginEvents_.Add(p1.BeginEvents_);
 		}
 		if (EndEvents_ == CommonFields.DefaultInts)
 		{
 			EndEvents_ = CommonFields.TempInts;
-			EndEvents_.Add(_1.EndEvents_);
+			EndEvents_.Add(p1.EndEvents_);
 			if (EndEvents_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1164,52 +1164,52 @@ public sealed class ConfigDataDialogueInfo : IMessage<ConfigDataDialogueInfo>, I
 		}
 		else
 		{
-			EndEvents_.Add(_1.EndEvents_);
+			EndEvents_.Add(p1.EndEvents_);
 		}
-		if (_1.BeginAudio.Length != 0)
+		if (p1.BeginAudio.Length != 0)
 		{
-			BeginAudio = _1.BeginAudio;
+			BeginAudio = p1.BeginAudio;
 		}
-		if (_1.EndAudio.Length != 0)
+		if (p1.EndAudio.Length != 0)
 		{
-			EndAudio = _1.EndAudio;
+			EndAudio = p1.EndAudio;
 		}
-		if (_1.LeftCharImageId != 0)
+		if (p1.LeftCharImageId != 0)
 		{
-			LeftCharImageId = _1.LeftCharImageId;
+			LeftCharImageId = p1.LeftCharImageId;
 		}
-		if (_1.CenterCharImageId != 0)
+		if (p1.CenterCharImageId != 0)
 		{
-			CenterCharImageId = _1.CenterCharImageId;
+			CenterCharImageId = p1.CenterCharImageId;
 		}
-		if (_1.RightCharImageId != 0)
+		if (p1.RightCharImageId != 0)
 		{
-			RightCharImageId = _1.RightCharImageId;
+			RightCharImageId = p1.RightCharImageId;
 		}
-		if (_1.Position != PositionType.PositionType_vacancy)
+		if (p1.Position != PositionType.PositionType_vacancy)
 		{
-			Position = _1.Position;
+			Position = p1.Position;
 		}
-		if (_1.BackgroundBlur)
+		if (p1.BackgroundBlur)
 		{
-			BackgroundBlur = _1.BackgroundBlur;
+			BackgroundBlur = p1.BackgroundBlur;
 		}
-		if (_1.MotionName.Length != 0)
+		if (p1.MotionName.Length != 0)
 		{
-			MotionName = _1.MotionName;
+			MotionName = p1.MotionName;
 		}
-		if (_1.EmotionName.Length != 0)
+		if (p1.EmotionName.Length != 0)
 		{
-			EmotionName = _1.EmotionName;
+			EmotionName = p1.EmotionName;
 		}
-		if (_1.SpineType != 0)
+		if (p1.SpineType != 0)
 		{
-			SpineType = _1.SpineType;
+			SpineType = p1.SpineType;
 		}
 		if (ChooseItemList_ == CommonFields.DefaultInts)
 		{
 			ChooseItemList_ = CommonFields.TempInts;
-			ChooseItemList_.Add(_1.ChooseItemList_);
+			ChooseItemList_.Add(p1.ChooseItemList_);
 			if (ChooseItemList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -1221,91 +1221,91 @@ public sealed class ConfigDataDialogueInfo : IMessage<ConfigDataDialogueInfo>, I
 		}
 		else
 		{
-			ChooseItemList_.Add(_1.ChooseItemList_);
+			ChooseItemList_.Add(p1.ChooseItemList_);
 		}
-		if (_1.BaoMu != 0)
+		if (p1.BaoMu != 0)
 		{
-			BaoMu = _1.BaoMu;
+			BaoMu = p1.BaoMu;
 		}
-		if (_1.Background != 0)
+		if (p1.Background != 0)
 		{
-			Background = _1.Background;
+			Background = p1.Background;
 		}
-		if (_1.Voice.Length != 0)
+		if (p1.Voice.Length != 0)
 		{
-			Voice = _1.Voice;
+			Voice = p1.Voice;
 		}
-		if (_1.ExtraVoice.Length != 0)
+		if (p1.ExtraVoice.Length != 0)
 		{
-			ExtraVoice = _1.ExtraVoice;
+			ExtraVoice = p1.ExtraVoice;
 		}
-		if (_1.DialogEffect != 0)
+		if (p1.DialogEffect != 0)
 		{
-			DialogEffect = _1.DialogEffect;
+			DialogEffect = p1.DialogEffect;
 		}
-		if (_1.WordFrameShake)
+		if (p1.WordFrameShake)
 		{
-			WordFrameShake = _1.WordFrameShake;
+			WordFrameShake = p1.WordFrameShake;
 		}
-		if (_1.NextStillDialog)
+		if (p1.NextStillDialog)
 		{
-			NextStillDialog = _1.NextStillDialog;
+			NextStillDialog = p1.NextStillDialog;
 		}
-		if (_1.ForbidSkip)
+		if (p1.ForbidSkip)
 		{
-			ForbidSkip = _1.ForbidSkip;
+			ForbidSkip = p1.ForbidSkip;
 		}
-		if (_1.SkipMessageID != 0)
+		if (p1.SkipMessageID != 0)
 		{
-			SkipMessageID = _1.SkipMessageID;
+			SkipMessageID = p1.SkipMessageID;
 		}
-		if (_1.PlayMode != DialogPlayMode.DialogPlayMode_Unknow)
+		if (p1.PlayMode != DialogPlayMode.DialogPlayMode_Unknow)
 		{
-			PlayMode = _1.PlayMode;
+			PlayMode = p1.PlayMode;
 		}
-		if (_1.AutoPlayDelayTime != 0)
+		if (p1.AutoPlayDelayTime != 0)
 		{
-			AutoPlayDelayTime = _1.AutoPlayDelayTime;
+			AutoPlayDelayTime = p1.AutoPlayDelayTime;
 		}
-		if (_1.WordsStrKey.Length != 0)
+		if (p1.WordsStrKey.Length != 0)
 		{
-			WordsStrKey = _1.WordsStrKey;
+			WordsStrKey = p1.WordsStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				NextID = _1.ReadInt32();
+				NextID = p1.ReadInt32();
 				break;
 			case 40u:
-				FrameType_ = (FrameType)_1.ReadEnum();
+				FrameType_ = (FrameType)p1.ReadEnum();
 				break;
 			case 48u:
-				SceneActorId = _1.ReadInt32();
+				SceneActorId = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (BeginEvents_ == CommonFields.DefaultInts)
 				{
 					BeginEvents_ = CommonFields.TempInts;
-					BeginEvents_.AddEntriesFrom(_1, _repeated_BeginEvents_codec);
+					BeginEvents_.AddEntriesFrom(p1, _repeated_BeginEvents_codec);
 					if (BeginEvents_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1317,7 +1317,7 @@ public sealed class ConfigDataDialogueInfo : IMessage<ConfigDataDialogueInfo>, I
 				}
 				else
 				{
-					BeginEvents_.AddEntriesFrom(_1, _repeated_BeginEvents_codec);
+					BeginEvents_.AddEntriesFrom(p1, _repeated_BeginEvents_codec);
 				}
 				break;
 			case 64u:
@@ -1325,7 +1325,7 @@ public sealed class ConfigDataDialogueInfo : IMessage<ConfigDataDialogueInfo>, I
 				if (EndEvents_ == CommonFields.DefaultInts)
 				{
 					EndEvents_ = CommonFields.TempInts;
-					EndEvents_.AddEntriesFrom(_1, _repeated_EndEvents_codec);
+					EndEvents_.AddEntriesFrom(p1, _repeated_EndEvents_codec);
 					if (EndEvents_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1337,45 +1337,45 @@ public sealed class ConfigDataDialogueInfo : IMessage<ConfigDataDialogueInfo>, I
 				}
 				else
 				{
-					EndEvents_.AddEntriesFrom(_1, _repeated_EndEvents_codec);
+					EndEvents_.AddEntriesFrom(p1, _repeated_EndEvents_codec);
 				}
 				break;
 			case 74u:
-				BeginAudio = string.Intern(_1.ReadString());
+				BeginAudio = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				EndAudio = string.Intern(_1.ReadString());
+				EndAudio = string.Intern(p1.ReadString());
 				break;
 			case 88u:
-				LeftCharImageId = _1.ReadInt32();
+				LeftCharImageId = p1.ReadInt32();
 				break;
 			case 96u:
-				CenterCharImageId = _1.ReadInt32();
+				CenterCharImageId = p1.ReadInt32();
 				break;
 			case 104u:
-				RightCharImageId = _1.ReadInt32();
+				RightCharImageId = p1.ReadInt32();
 				break;
 			case 112u:
-				Position_ = (PositionType)_1.ReadEnum();
+				Position_ = (PositionType)p1.ReadEnum();
 				break;
 			case 120u:
-				BackgroundBlur = _1.ReadBool();
+				BackgroundBlur = p1.ReadBool();
 				break;
 			case 130u:
-				MotionName = string.Intern(_1.ReadString());
+				MotionName = string.Intern(p1.ReadString());
 				break;
 			case 138u:
-				EmotionName = string.Intern(_1.ReadString());
+				EmotionName = string.Intern(p1.ReadString());
 				break;
 			case 144u:
-				SpineType = _1.ReadInt32();
+				SpineType = p1.ReadInt32();
 				break;
 			case 152u:
 			case 154u:
 				if (ChooseItemList_ == CommonFields.DefaultInts)
 				{
 					ChooseItemList_ = CommonFields.TempInts;
-					ChooseItemList_.AddEntriesFrom(_1, _repeated_ChooseItemList_codec);
+					ChooseItemList_.AddEntriesFrom(p1, _repeated_ChooseItemList_codec);
 					if (ChooseItemList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -1387,44 +1387,44 @@ public sealed class ConfigDataDialogueInfo : IMessage<ConfigDataDialogueInfo>, I
 				}
 				else
 				{
-					ChooseItemList_.AddEntriesFrom(_1, _repeated_ChooseItemList_codec);
+					ChooseItemList_.AddEntriesFrom(p1, _repeated_ChooseItemList_codec);
 				}
 				break;
 			case 160u:
-				BaoMu = _1.ReadInt32();
+				BaoMu = p1.ReadInt32();
 				break;
 			case 168u:
-				Background = _1.ReadInt32();
+				Background = p1.ReadInt32();
 				break;
 			case 178u:
-				Voice = string.Intern(_1.ReadString());
+				Voice = string.Intern(p1.ReadString());
 				break;
 			case 186u:
-				ExtraVoice = string.Intern(_1.ReadString());
+				ExtraVoice = string.Intern(p1.ReadString());
 				break;
 			case 192u:
-				DialogEffect = _1.ReadInt32();
+				DialogEffect = p1.ReadInt32();
 				break;
 			case 200u:
-				WordFrameShake = _1.ReadBool();
+				WordFrameShake = p1.ReadBool();
 				break;
 			case 208u:
-				NextStillDialog = _1.ReadBool();
+				NextStillDialog = p1.ReadBool();
 				break;
 			case 216u:
-				ForbidSkip = _1.ReadBool();
+				ForbidSkip = p1.ReadBool();
 				break;
 			case 224u:
-				SkipMessageID = _1.ReadInt32();
+				SkipMessageID = p1.ReadInt32();
 				break;
 			case 232u:
-				PlayMode_ = (DialogPlayMode)_1.ReadEnum();
+				PlayMode_ = (DialogPlayMode)p1.ReadEnum();
 				break;
 			case 240u:
-				AutoPlayDelayTime = _1.ReadInt32();
+				AutoPlayDelayTime = p1.ReadInt32();
 				break;
 			case 250u:
-				WordsStrKey = string.Intern(_1.ReadString());
+				WordsStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

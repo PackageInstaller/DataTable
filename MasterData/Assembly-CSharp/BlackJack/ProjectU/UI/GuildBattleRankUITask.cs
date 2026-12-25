@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GuildBattleRankUITask(string _1) : UITask(_1)
+public class GuildBattleRankUITask(string p1) : UITask(p1)
 {
 	private enum GuildBattleRankTab
 	{
@@ -54,24 +54,24 @@ public class GuildBattleRankUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, TaskName);
-		UIManager.Instance.StartUITaskWithPrepare(uIIntentReturnable, _1, _1: true, _1);
+		UIIntentReturnable p4 = new UIIntentReturnable(p1, TaskName);
+		UIManager.Instance.StartUITaskWithPrepare(p4, p2, p3: true, p3);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		if (_1 is UIIntentCustom && _1 != null)
+		if (p1 is UIIntentCustom && p2 != null)
 		{
-			GuildNetworkUtil.UpdateGuildInfo(null, _1);
+			GuildNetworkUtil.UpdateGuildInfo(null, p2);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -90,10 +90,10 @@ public class GuildBattleRankUITask(string _1) : UITask(_1)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -119,7 +119,7 @@ public class GuildBattleRankUITask(string _1) : UITask(_1)
 	protected override List<string> CollectAllDynamicResForLoad()
 	{
 		List<string> list = new List<string>();
-		CollectHeadIconRes(m_playerContext.GamePlayer._0024wiD(), list);
+		CollectHeadIconRes(m_playerContext.GamePlayer._0024yjD(), list);
 		foreach (UserSummary userSummary in m_userSummaryList)
 		{
 			CollectHeadIconRes(userSummary.HeadIcon, list);
@@ -136,14 +136,14 @@ public class GuildBattleRankUITask(string _1) : UITask(_1)
 	{
 		m_userSummaryList.Clear();
 		m_scoreList.Clear();
-		List<GuildMemberInfo> list = new List<GuildMemberInfo>(m_playerContext.GamePlayer._0024mxd()._0024BBC());
+		List<GuildMemberInfo> list = new List<GuildMemberInfo>(m_playerContext.GamePlayer._0024oyd()._0024WcC());
 		switch (m_curRankTab)
 		{
 		case GuildBattleRankTab.GuildActivity:
-			list.Sort((GuildMemberInfo guildMemberInfo2, GuildMemberInfo guildMemberInfo) => guildMemberInfo.ActivityPoint - guildMemberInfo2.ActivityPoint);
+			list.Sort((GuildMemberInfo p1, GuildMemberInfo p2) => p2.ActivityPoint - p1.ActivityPoint);
 			break;
 		case GuildBattleRankTab.GuildBattleScore:
-			list.Sort((GuildMemberInfo guildMemberInfo2, GuildMemberInfo guildMemberInfo) => guildMemberInfo.GuildBattleSeasonScore - guildMemberInfo2.GuildBattleSeasonScore);
+			list.Sort((GuildMemberInfo p1, GuildMemberInfo p2) => p2.GuildBattleSeasonScore - p1.GuildBattleSeasonScore);
 			break;
 		}
 		foreach (GuildMemberInfo item in list)
@@ -170,21 +170,21 @@ public class GuildBattleRankUITask(string _1) : UITask(_1)
 		{
 			m_mainCtrl.UpdateTabToggle(new List<string>
 			{
-				ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleScoreRankName),
-				ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleActivityRankName)
+				ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleScoreRankName),
+				ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleActivityRankName)
 			});
 		}
 		m_mainCtrl.UpdateRankingList(m_userSummaryList, m_scoreList);
 		m_mainCtrl.UpdateTitle((m_curRankTab == GuildBattleRankTab.GuildActivity) ? StringTableId.StringTableId_GuildBattleActivityRanScorekName : StringTableId.StringTableId_GuildBattleScoreRankScoreName);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -194,11 +194,11 @@ public class GuildBattleRankUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnRankingListItemClick(int _1)
+	private void OnRankingListItemClick(int p1)
 	{
 		Debug.Log("GuildBattleRankUITask.OnRankingListItemClick");
-		UserSummary userSummary = ((m_userSummaryList.Count > _1) ? m_userSummaryList.get_Item(_1) : null);
-		if (userSummary != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && userSummary != null && !(userSummary.UserId == projectUPlayerContext.GamePlayer._0024ojD()))
+		UserSummary userSummary = ((m_userSummaryList.Count > p1) ? m_userSummaryList.get_Item(p1) : null);
+		if (userSummary != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && userSummary != null && !(userSummary.UserId == projectUPlayerContext.GamePlayer._0024qkD()))
 		{
 			PlayerSimpleInfoUITask playerSimpleInfoUITask = PlayerSimpleInfoUITask.ShowPlayerSimpleInfoPanel(userSummary, Vector3.zero, PostionType.Left, m_currIntent);
 			if (playerSimpleInfoUITask != null)
@@ -209,35 +209,35 @@ public class GuildBattleRankUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnTabToggleClick(int _1)
+	private void OnTabToggleClick(int p1)
 	{
 		Debug.Log("GuildBattleRankUITask.OnTabToggleClick");
-		m_curRankTab = (GuildBattleRankTab)_1;
+		m_curRankTab = (GuildBattleRankTab)p1;
 		StartUpdatePipeLine();
 	}
 
-	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask _1)
+	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
-			_1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
+			p1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
+			p1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask _1, UserSummary _1)
+	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask p1, UserSummary p2)
 	{
-		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, _1.UserId);
+		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, p2.UserId);
 	}
 
-	private void CollectHeadIconRes(long _1, List<string> _1)
+	private void CollectHeadIconRes(long p1, List<string> p2)
 	{
-		_1.Add(UIUtility.GetHeadSmallIconNameByHeadIcon(_1));
-		_1.Add(UIUtility.GetHeadRarityPathByHeadIcon(_1));
-		_1.Add(UIUtility.GetPlayerHeadFrameName(HeadIconTools.GetHeadFrame(_1)));
+		p2.Add(UIUtility.GetHeadSmallIconNameByHeadIcon(p1));
+		p2.Add(UIUtility.GetHeadRarityPathByHeadIcon(p1));
+		p2.Add(UIUtility.GetPlayerHeadFrameName(HeadIconTools.GetHeadFrame(p1)));
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
 		m_curRankTab = GuildBattleRankTab.GuildBattleScore;
 	}

@@ -88,14 +88,14 @@ public sealed class AbysslChallengeNewHardSweepRewardAck : IMessage<AbysslChalle
 	}
 
 	[DebuggerNonUserCode]
-	public AbysslChallengeNewHardSweepRewardAck(AbysslChallengeNewHardSweepRewardAck _1)
+	public AbysslChallengeNewHardSweepRewardAck(AbysslChallengeNewHardSweepRewardAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		Round_ = _1.Round_;
-		SweepNum_ = _1.SweepNum_;
-		Rewards_ = _1.Rewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		Round_ = p1.Round_;
+		SweepNum_ = p1.SweepNum_;
+		Rewards_ = p1.Rewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class AbysslChallengeNewHardSweepRewardAck : IMessage<AbysslChalle
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as AbysslChallengeNewHardSweepRewardAck);
+		return Equals(p1 as AbysslChallengeNewHardSweepRewardAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(AbysslChallengeNewHardSweepRewardAck _1)
+	public bool Equals(AbysslChallengeNewHardSweepRewardAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (Round != _1.Round)
+		if (Round != p1.Round)
 		{
 			return false;
 		}
-		if (SweepNum != _1.SweepNum)
+		if (SweepNum != p1.SweepNum)
 		{
 			return false;
 		}
-		if (!Rewards_.Equals(_1.Rewards_))
+		if (!Rewards_.Equals(p1.Rewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class AbysslChallengeNewHardSweepRewardAck : IMessage<AbysslChalle
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (Round != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Round);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Round);
 		}
 		if (SweepNum != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SweepNum);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SweepNum);
 		}
-		Rewards_.WriteTo(_1, _repeated_Rewards_codec);
+		Rewards_.WriteTo(p1, _repeated_Rewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,49 +220,49 @@ public sealed class AbysslChallengeNewHardSweepRewardAck : IMessage<AbysslChalle
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(AbysslChallengeNewHardSweepRewardAck _1)
+	public void MergeFrom(AbysslChallengeNewHardSweepRewardAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.Round != 0)
+			if (p1.Round != 0)
 			{
-				Round = _1.Round;
+				Round = p1.Round;
 			}
-			if (_1.SweepNum != 0)
+			if (p1.SweepNum != 0)
 			{
-				SweepNum = _1.SweepNum;
+				SweepNum = p1.SweepNum;
 			}
-			Rewards_.Add(_1.Rewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Rewards_.Add(p1.Rewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				Round = _1.ReadInt32();
+				Round = p1.ReadInt32();
 				break;
 			case 24u:
-				SweepNum = _1.ReadInt32();
+				SweepNum = p1.ReadInt32();
 				break;
 			case 34u:
-				Rewards_.AddEntriesFrom(_1, _repeated_Rewards_codec);
+				Rewards_.AddEntriesFrom(p1, _repeated_Rewards_codec);
 				break;
 			}
 		}

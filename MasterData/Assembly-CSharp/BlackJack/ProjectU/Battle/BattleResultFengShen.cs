@@ -38,9 +38,9 @@ public class BattleResultFengShen : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		FengShenStartBattleNetWork fengShenStartBattleNetWork = _1 as FengShenStartBattleNetWork;
+		FengShenStartBattleNetWork fengShenStartBattleNetWork = p1 as FengShenStartBattleNetWork;
 		HandleRestartBattleNetTask(fengShenStartBattleNetWork.IsNetworkError, fengShenStartBattleNetWork.Result);
 	}
 
@@ -49,10 +49,10 @@ public class BattleResultFengShen : BattleResultLocal
 		m_battleEndStepParamMap.Add("BattleFinishNetResult", m_collection.result);
 	}
 
-	protected override void OnBattleFinishNetTaskStop(Task _1)
+	protected override void OnBattleFinishNetTaskStop(Task p1)
 	{
-		base.OnBattleFinishNetTaskStop(_1);
-		if (_1 is FengShenFinishBattleNetWork fengShenFinishBattleNetWork)
+		base.OnBattleFinishNetTaskStop(p1);
+		if (p1 is FengShenFinishBattleNetWork fengShenFinishBattleNetWork)
 		{
 			m_battleEndStepParamMap.Add("info", fengShenFinishBattleNetWork.StaticInfo);
 		}

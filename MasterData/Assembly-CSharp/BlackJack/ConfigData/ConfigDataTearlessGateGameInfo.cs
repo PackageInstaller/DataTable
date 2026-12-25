@@ -208,22 +208,22 @@ public sealed class ConfigDataTearlessGateGameInfo : IMessage<ConfigDataTearless
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateGameInfo(ConfigDataTearlessGateGameInfo _1)
+	public ConfigDataTearlessGateGameInfo(ConfigDataTearlessGateGameInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		InitGroupInfoId_ = _1.InitGroupInfoId_;
-		FatigueRuleGroup_ = _1.FatigueRuleGroup_;
-		FatigueCostRuleGroup_ = _1.FatigueCostRuleGroup_;
-		MaxFatigueValue_ = _1.MaxFatigueValue_;
-		BattleGridHpRuleGroup_ = _1.BattleGridHpRuleGroup_;
-		WeeklyRewardRuleGroup_ = _1.WeeklyRewardRuleGroup_;
-		OpenLevelShop_ = _1.OpenLevelShop_;
-		EnergyCostList_ = _1.EnergyCostList_.Clone();
-		MissionList_ = _1.MissionList_.Clone();
-		VersionType_ = _1.VersionType_;
-		UnlockCondList_ = _1.UnlockCondList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		InitGroupInfoId_ = p1.InitGroupInfoId_;
+		FatigueRuleGroup_ = p1.FatigueRuleGroup_;
+		FatigueCostRuleGroup_ = p1.FatigueCostRuleGroup_;
+		MaxFatigueValue_ = p1.MaxFatigueValue_;
+		BattleGridHpRuleGroup_ = p1.BattleGridHpRuleGroup_;
+		WeeklyRewardRuleGroup_ = p1.WeeklyRewardRuleGroup_;
+		OpenLevelShop_ = p1.OpenLevelShop_;
+		EnergyCostList_ = p1.EnergyCostList_.Clone();
+		MissionList_ = p1.MissionList_.Clone();
+		VersionType_ = p1.VersionType_;
+		UnlockCondList_ = p1.UnlockCondList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,71 +233,71 @@ public sealed class ConfigDataTearlessGateGameInfo : IMessage<ConfigDataTearless
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateGameInfo);
+		return Equals(p1 as ConfigDataTearlessGateGameInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateGameInfo _1)
+	public bool Equals(ConfigDataTearlessGateGameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (InitGroupInfoId != _1.InitGroupInfoId)
+		if (InitGroupInfoId != p1.InitGroupInfoId)
 		{
 			return false;
 		}
-		if (FatigueRuleGroup != _1.FatigueRuleGroup)
+		if (FatigueRuleGroup != p1.FatigueRuleGroup)
 		{
 			return false;
 		}
-		if (FatigueCostRuleGroup != _1.FatigueCostRuleGroup)
+		if (FatigueCostRuleGroup != p1.FatigueCostRuleGroup)
 		{
 			return false;
 		}
-		if (MaxFatigueValue != _1.MaxFatigueValue)
+		if (MaxFatigueValue != p1.MaxFatigueValue)
 		{
 			return false;
 		}
-		if (BattleGridHpRuleGroup != _1.BattleGridHpRuleGroup)
+		if (BattleGridHpRuleGroup != p1.BattleGridHpRuleGroup)
 		{
 			return false;
 		}
-		if (WeeklyRewardRuleGroup != _1.WeeklyRewardRuleGroup)
+		if (WeeklyRewardRuleGroup != p1.WeeklyRewardRuleGroup)
 		{
 			return false;
 		}
-		if (OpenLevelShop != _1.OpenLevelShop)
+		if (OpenLevelShop != p1.OpenLevelShop)
 		{
 			return false;
 		}
-		if (!EnergyCostList_.Equals(_1.EnergyCostList_))
+		if (!EnergyCostList_.Equals(p1.EnergyCostList_))
 		{
 			return false;
 		}
-		if (!MissionList_.Equals(_1.MissionList_))
+		if (!MissionList_.Equals(p1.MissionList_))
 		{
 			return false;
 		}
-		if (VersionType != _1.VersionType)
+		if (VersionType != p1.VersionType)
 		{
 			return false;
 		}
-		if (!UnlockCondList_.Equals(_1.UnlockCondList_))
+		if (!UnlockCondList_.Equals(p1.UnlockCondList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -357,59 +357,59 @@ public sealed class ConfigDataTearlessGateGameInfo : IMessage<ConfigDataTearless
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (InitGroupInfoId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(InitGroupInfoId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(InitGroupInfoId);
 		}
 		if (FatigueRuleGroup != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(FatigueRuleGroup);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(FatigueRuleGroup);
 		}
 		if (FatigueCostRuleGroup != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(FatigueCostRuleGroup);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(FatigueCostRuleGroup);
 		}
 		if (MaxFatigueValue != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MaxFatigueValue);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MaxFatigueValue);
 		}
 		if (BattleGridHpRuleGroup != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(BattleGridHpRuleGroup);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(BattleGridHpRuleGroup);
 		}
 		if (WeeklyRewardRuleGroup != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(WeeklyRewardRuleGroup);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(WeeklyRewardRuleGroup);
 		}
 		if (OpenLevelShop)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(OpenLevelShop);
+			p1.WriteRawTag(72);
+			p1.WriteBool(OpenLevelShop);
 		}
-		EnergyCostList_.WriteTo(_1, _repeated_EnergyCostList_codec);
-		MissionList_.WriteTo(_1, _repeated_MissionList_codec);
+		EnergyCostList_.WriteTo(p1, _repeated_EnergyCostList_codec);
+		MissionList_.WriteTo(p1, _repeated_MissionList_codec);
 		if (VersionType != TearlessGateGameVersionType.TearlessGateGameVersionType_None)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteEnum((int)VersionType);
+			p1.WriteRawTag(96);
+			p1.WriteEnum((int)VersionType);
 		}
-		UnlockCondList_.WriteTo(_1, _repeated_UnlockCondList_codec);
+		UnlockCondList_.WriteTo(p1, _repeated_UnlockCondList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -464,48 +464,48 @@ public sealed class ConfigDataTearlessGateGameInfo : IMessage<ConfigDataTearless
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateGameInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateGameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.InitGroupInfoId != 0)
+		if (p1.InitGroupInfoId != 0)
 		{
-			InitGroupInfoId = _1.InitGroupInfoId;
+			InitGroupInfoId = p1.InitGroupInfoId;
 		}
-		if (_1.FatigueRuleGroup != 0)
+		if (p1.FatigueRuleGroup != 0)
 		{
-			FatigueRuleGroup = _1.FatigueRuleGroup;
+			FatigueRuleGroup = p1.FatigueRuleGroup;
 		}
-		if (_1.FatigueCostRuleGroup != 0)
+		if (p1.FatigueCostRuleGroup != 0)
 		{
-			FatigueCostRuleGroup = _1.FatigueCostRuleGroup;
+			FatigueCostRuleGroup = p1.FatigueCostRuleGroup;
 		}
-		if (_1.MaxFatigueValue != 0)
+		if (p1.MaxFatigueValue != 0)
 		{
-			MaxFatigueValue = _1.MaxFatigueValue;
+			MaxFatigueValue = p1.MaxFatigueValue;
 		}
-		if (_1.BattleGridHpRuleGroup != 0)
+		if (p1.BattleGridHpRuleGroup != 0)
 		{
-			BattleGridHpRuleGroup = _1.BattleGridHpRuleGroup;
+			BattleGridHpRuleGroup = p1.BattleGridHpRuleGroup;
 		}
-		if (_1.WeeklyRewardRuleGroup != 0)
+		if (p1.WeeklyRewardRuleGroup != 0)
 		{
-			WeeklyRewardRuleGroup = _1.WeeklyRewardRuleGroup;
+			WeeklyRewardRuleGroup = p1.WeeklyRewardRuleGroup;
 		}
-		if (_1.OpenLevelShop)
+		if (p1.OpenLevelShop)
 		{
-			OpenLevelShop = _1.OpenLevelShop;
+			OpenLevelShop = p1.OpenLevelShop;
 		}
 		if (EnergyCostList_ == CommonFields.DefaultInts)
 		{
 			EnergyCostList_ = CommonFields.TempInts;
-			EnergyCostList_.Add(_1.EnergyCostList_);
+			EnergyCostList_.Add(p1.EnergyCostList_);
 			if (EnergyCostList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -517,12 +517,12 @@ public sealed class ConfigDataTearlessGateGameInfo : IMessage<ConfigDataTearless
 		}
 		else
 		{
-			EnergyCostList_.Add(_1.EnergyCostList_);
+			EnergyCostList_.Add(p1.EnergyCostList_);
 		}
 		if (MissionList_ == CommonFields.DefaultInts)
 		{
 			MissionList_ = CommonFields.TempInts;
-			MissionList_.Add(_1.MissionList_);
+			MissionList_.Add(p1.MissionList_);
 			if (MissionList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -534,16 +534,16 @@ public sealed class ConfigDataTearlessGateGameInfo : IMessage<ConfigDataTearless
 		}
 		else
 		{
-			MissionList_.Add(_1.MissionList_);
+			MissionList_.Add(p1.MissionList_);
 		}
-		if (_1.VersionType != TearlessGateGameVersionType.TearlessGateGameVersionType_None)
+		if (p1.VersionType != TearlessGateGameVersionType.TearlessGateGameVersionType_None)
 		{
-			VersionType = _1.VersionType;
+			VersionType = p1.VersionType;
 		}
 		if (UnlockCondList_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockCondList_ = CommonFields.TempConditionInfos;
-			UnlockCondList_.Add(_1.UnlockCondList_);
+			UnlockCondList_.Add(p1.UnlockCondList_);
 			if (UnlockCondList_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -555,52 +555,52 @@ public sealed class ConfigDataTearlessGateGameInfo : IMessage<ConfigDataTearless
 		}
 		else
 		{
-			UnlockCondList_.Add(_1.UnlockCondList_);
+			UnlockCondList_.Add(p1.UnlockCondList_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				InitGroupInfoId = _1.ReadInt32();
+				InitGroupInfoId = p1.ReadInt32();
 				break;
 			case 32u:
-				FatigueRuleGroup = _1.ReadInt32();
+				FatigueRuleGroup = p1.ReadInt32();
 				break;
 			case 40u:
-				FatigueCostRuleGroup = _1.ReadInt32();
+				FatigueCostRuleGroup = p1.ReadInt32();
 				break;
 			case 48u:
-				MaxFatigueValue = _1.ReadInt32();
+				MaxFatigueValue = p1.ReadInt32();
 				break;
 			case 56u:
-				BattleGridHpRuleGroup = _1.ReadInt32();
+				BattleGridHpRuleGroup = p1.ReadInt32();
 				break;
 			case 64u:
-				WeeklyRewardRuleGroup = _1.ReadInt32();
+				WeeklyRewardRuleGroup = p1.ReadInt32();
 				break;
 			case 72u:
-				OpenLevelShop = _1.ReadBool();
+				OpenLevelShop = p1.ReadBool();
 				break;
 			case 80u:
 			case 82u:
 				if (EnergyCostList_ == CommonFields.DefaultInts)
 				{
 					EnergyCostList_ = CommonFields.TempInts;
-					EnergyCostList_.AddEntriesFrom(_1, _repeated_EnergyCostList_codec);
+					EnergyCostList_.AddEntriesFrom(p1, _repeated_EnergyCostList_codec);
 					if (EnergyCostList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -612,7 +612,7 @@ public sealed class ConfigDataTearlessGateGameInfo : IMessage<ConfigDataTearless
 				}
 				else
 				{
-					EnergyCostList_.AddEntriesFrom(_1, _repeated_EnergyCostList_codec);
+					EnergyCostList_.AddEntriesFrom(p1, _repeated_EnergyCostList_codec);
 				}
 				break;
 			case 88u:
@@ -620,7 +620,7 @@ public sealed class ConfigDataTearlessGateGameInfo : IMessage<ConfigDataTearless
 				if (MissionList_ == CommonFields.DefaultInts)
 				{
 					MissionList_ = CommonFields.TempInts;
-					MissionList_.AddEntriesFrom(_1, _repeated_MissionList_codec);
+					MissionList_.AddEntriesFrom(p1, _repeated_MissionList_codec);
 					if (MissionList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -632,17 +632,17 @@ public sealed class ConfigDataTearlessGateGameInfo : IMessage<ConfigDataTearless
 				}
 				else
 				{
-					MissionList_.AddEntriesFrom(_1, _repeated_MissionList_codec);
+					MissionList_.AddEntriesFrom(p1, _repeated_MissionList_codec);
 				}
 				break;
 			case 96u:
-				VersionType_ = (TearlessGateGameVersionType)_1.ReadEnum();
+				VersionType_ = (TearlessGateGameVersionType)p1.ReadEnum();
 				break;
 			case 106u:
 				if (UnlockCondList_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockCondList_ = CommonFields.TempConditionInfos;
-					UnlockCondList_.AddEntriesFrom(_1, _repeated_UnlockCondList_codec);
+					UnlockCondList_.AddEntriesFrom(p1, _repeated_UnlockCondList_codec);
 					if (UnlockCondList_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -654,7 +654,7 @@ public sealed class ConfigDataTearlessGateGameInfo : IMessage<ConfigDataTearless
 				}
 				else
 				{
-					UnlockCondList_.AddEntriesFrom(_1, _repeated_UnlockCondList_codec);
+					UnlockCondList_.AddEntriesFrom(p1, _repeated_UnlockCondList_codec);
 				}
 				break;
 			}

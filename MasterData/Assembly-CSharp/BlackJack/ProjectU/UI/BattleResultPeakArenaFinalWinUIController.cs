@@ -31,24 +31,24 @@ public class BattleResultPeakArenaFinalWinUIController : BattleResultProcessUICo
 
 	protected override void OnStartProcess()
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 		{
 			m_canClick = true;
 		});
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		int num = _1.peakArenaResultFeatureData.curPeakArenaRank / 2;
+		int num = p1.peakArenaResultFeatureData.curPeakArenaRank / 2;
 		if (num == 1)
 		{
-			m_rankText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOChampion);
-			m_descText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaRankWinCongrate_1);
+			m_rankText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaKOChampion);
+			m_descText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaRankWinCongrate_1);
 		}
 		else
 		{
-			m_rankText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaKOGrade), num);
-			m_descText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaRankWinCongrate);
+			m_rankText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaKOGrade), num);
+			m_descText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaRankWinCongrate);
 		}
 	}
 
@@ -57,7 +57,7 @@ public class BattleResultPeakArenaFinalWinUIController : BattleResultProcessUICo
 		if (m_canClick)
 		{
 			m_canClick = false;
-			m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 			{
 				End();
 			});

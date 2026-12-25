@@ -15,10 +15,10 @@ public class DialogRecordItemUIController : UIControllerBase
 
 	public ScrollItemBaseUIController ScrollItemCtrl { get; private set; }
 
-	public void UpdateInfo(DialogRecordInfo _1)
+	public void UpdateInfo(DialogRecordInfo p1)
 	{
-		m_name.text = _1.Name;
-		string text = _1.Content;
+		m_name.text = p1.Name;
+		string text = p1.Content;
 		if (text.Contains("\\n"))
 		{
 			text = text.Replace("\\n", "\n");
@@ -32,8 +32,8 @@ public class DialogRecordItemUIController : UIControllerBase
 		ScrollItemCtrl.Init(this);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+		ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 }

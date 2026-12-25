@@ -1,0 +1,209 @@
+using System;
+using System.Collections.Generic;
+using BlackJack.BJFramework.Runtime;
+using BlackJack.BJFramework.Runtime.UI;
+using BlackJack.ProjectU.Common;
+
+namespace BlackJack.ProjectU.UI;
+
+public sealed class BotGameMyBonusUITask(string p1) : UITask(typeof(BotGameMyBonusUITask).Name)
+{
+	private BotGameGSEntryInfo m_entryInfo;
+
+	private int m_curIndex;
+
+	private string m_userId;
+
+	private List<BotGamePreviewBotItemInfo> m_playerBottedInfos;
+
+	private Dictionary<string, UserSummary> m_playerBaseInfos;
+
+	private BotGameMyBonusUIController m_mainCtrl;
+
+	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
+	{
+		new LayerDesc
+		{
+			m_layerName = "BotGameMyBonusUILayer",
+			m_layerResPath = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/XiaZhuPrefab_ABS/XiaZhuExpectedBonusUIPrefab.prefab",
+			m_isUILayer = true
+		}
+	};
+
+	private readonly UIControllerDesc[] m_uiCtrlDescArray = new UIControllerDesc[1]
+	{
+		new UIControllerDesc
+		{
+			m_attachLayerName = "BotGameMyBonusUILayer",
+			m_attachPath = "./",
+			m_ctrlTypeDNName = new TypeDNName("BlackJack.ProjectU.UI.BotGameMyBonusUIController"),
+			m_ctrlName = "BotGameMyBonusUIController"
+		}
+	};
+
+	protected override LayerDesc[] LayerDescArray => m_layerDescArray;
+
+	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
+
+	public static void StartUITask(Action<bool> p1 = null, Action<bool> p2 = null)
+	{
+		UIIntentCustom p3 = new UIIntentCustom("BotGameMyBonusUITask");
+		UIManager.Instance.StartUITaskWithPrepare(p3, p1, p3: true, p2);
+	}
+
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
+	{
+		if (!(p1 is UIIntentCustom))
+		{
+			return;
+		}
+		m_curIndex = 0;
+		m_entryInfo = GameStaticVar.gamePlayer._0024WlD();
+		BotGamePreviewBotNetTask botGamePreviewBotNetTask = new BotGamePreviewBotNetTask();
+		Action<BotGamePreviewBotNetTask> p3 = (BotGamePreviewBotNetTask botGamePreviewBotNetTask2) =>
+		{
+			if (botGamePreviewBotNetTask2 == null || botGamePreviewBotNetTask2.Result != 0)
+			{
+				if (p2 != null)
+				{
+					p2(obj: false);
+				}
+			}
+			else if (botGamePreviewBotNetTask2.PreviewInfos != null && botGamePreviewBotNetTask2.PreviewInfos.Count > 0 && botGamePreviewBotNetTask2.UsersSummary != null && botGamePreviewBotNetTask2.UsersSummary.Count > 0)
+			{
+				m_playerBottedInfos = botGamePreviewBotNetTask2.PreviewInfos;
+				m_playerBaseInfos = botGamePreviewBotNetTask2.UsersSummary;
+				p2(obj: true);
+			}
+			else
+			{
+				p2(obj: false);
+			}
+		};
+		botGamePreviewBotNetTask.Send(p3);
+	}
+
+	private void ExtractIntentParam(UIIntentCustom p1)
+	{
+	}
+
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
+	{
+		return base.OnStart(p1, p2);
+	}
+
+	protected override void OnStop()
+	{
+		base.OnStop();
+	}
+
+	protected override void OnPause()
+	{
+		base.OnPause();
+	}
+
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
+	{
+		return base.OnResume(p1, p2);
+	}
+
+	protected override bool IsNeedUpdateDataCache()
+	{
+		return true;
+	}
+
+	protected override void UpdateDataCache()
+	{
+		base.UpdateDataCache();
+	}
+
+	protected override bool IsNeedLoadDynamicRes()
+	{
+		return false;
+	}
+
+	protected override List<string> CollectAllDynamicResForLoad()
+	{
+		return null;
+	}
+
+	protected override void InitLayerStateOnLoadAllResCompleted()
+	{
+		base.InitLayerStateOnLoadAllResCompleted();
+	}
+
+	protected override void InitAllUIControllers()
+	{
+		base.InitAllUIControllers();
+		AutomationInitUIControllers();
+	}
+
+	private void AutomationInitUIControllers()
+	{
+		m_mainCtrl = m_uiCtrlArray[0] as BotGameMyBonusUIController;
+		if (m_mainCtrl != null)
+		{
+			m_mainCtrl.SetButtonClickListener("m_blackBGButton", OnCloseClick);
+			m_mainCtrl.SetButtonClickListener("m_detailButton", OnDetailBtnClick);
+			m_mainCtrl.SetButtonClickListener("m_leftButton", OnLeftClick);
+			m_mainCtrl.SetButtonClickListener("m_rightButton", OnRightClick);
+			m_mainCtrl.SetButtonClickListener("m_betRuleBtn", OnBetRuleBtnClick);
+		}
+	}
+
+	protected override void UpdateView()
+	{
+		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
+		{
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
+		}
+		if (m_playerBaseInfos.Count <= 1)
+		{
+			m_mainCtrl.HideLRButton();
+		}
+		m_userId = m_playerBottedInfos.get_Item(m_curIndex).DisplayInfo.UserId;
+		m_mainCtrl.UpdateView(m_entryInfo, m_playerBottedInfos.get_Item(m_curIndex), m_playerBaseInfos.get_Item(m_userId));
+	}
+
+	protected override void PostUpdateView()
+	{
+		base.PostUpdateView();
+	}
+
+	private void OnCloseClick(UIControllerBase p1)
+	{
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
+		{
+			if (flag)
+			{
+				Pause();
+			}
+		});
+	}
+
+	private void OnDetailBtnClick(UIControllerBase p1)
+	{
+		m_userId = m_playerBottedInfos.get_Item(m_curIndex).DisplayInfo.UserId;
+		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(BotGamePrizePoolUITask).Name);
+		BotGameRecordFormationUITask.StartUITask(uITaskBase.CurrentIntent, m_playerBaseInfos.get_Item(m_userId));
+		Stop();
+		uITaskBase.Pause();
+	}
+
+	private void OnLeftClick(UIControllerBase p1)
+	{
+		m_curIndex = (m_curIndex - 1 + m_playerBottedInfos.Count) % m_playerBottedInfos.Count;
+		UpdateView();
+	}
+
+	private void OnRightClick(UIControllerBase p1)
+	{
+		m_curIndex = (m_curIndex + 1 + m_playerBottedInfos.Count) % m_playerBottedInfos.Count;
+		UpdateView();
+	}
+
+	private void OnBetRuleBtnClick(UIControllerBase p1)
+	{
+		BotGameBetRuleUITask.StartUITask();
+	}
+}

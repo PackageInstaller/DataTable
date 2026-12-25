@@ -34,17 +34,17 @@ public class DanmakuItemUIController : UIControllerBase
 		ScrollItemCtrl.Init(this);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+		ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
-	public void UpdateDanmakuItemInfo(int _1, string _1, int _1)
+	public void UpdateDanmakuItemInfo(int p1, string p2, int p3)
 	{
 		ResetContentText();
-		m_background.SetActiveSafely(_1 % 2 != 0);
-		m_turnText.text = _1.ToString();
-		m_contentText.text = _1;
+		m_background.SetActiveSafely(p1 % 2 != 0);
+		m_turnText.text = p3.ToString();
+		m_contentText.text = p2;
 		LayoutRebuilder.ForceRebuildLayoutImmediate(m_contentText.rectTransform);
 	}
 
@@ -54,13 +54,13 @@ public class DanmakuItemUIController : UIControllerBase
 		{
 			m_contentTextTweenPos.from = Vector3.zero;
 			m_contentTextTweenPos.to = new Vector3(m_contentMaskRectTransform.rect.width - m_contentText.rectTransform.rect.width - 20f, 0f, 0f);
-			SetToUIStateExtra(_1: true);
+			SetToUIStateExtra(p1: true);
 		}
 	}
 
-	private void SetToUIStateExtra(bool _1)
+	private void SetToUIStateExtra(bool p1)
 	{
-		if (_1 && !(m_contentText == null) && !(m_contentMaskRectTransform == null))
+		if (p1 && !(m_contentText == null) && !(m_contentMaskRectTransform == null))
 		{
 			if (m_contentText.rectTransform.rect.width <= m_contentMaskRectTransform.rect.width)
 			{
@@ -68,14 +68,14 @@ public class DanmakuItemUIController : UIControllerBase
 			}
 			else
 			{
-				m_contentUIState.SetToUIStateExtra("Play", _1: false, _1: true, SetToUIStateExtra);
+				m_contentUIState.SetToUIStateExtra("Play", p2: false, p3: true, SetToUIStateExtra);
 			}
 		}
 	}
 
 	private void ResetContentText()
 	{
-		m_contentUIState.StopStateChanging(true, true);
+		m_contentUIState.StopStateChanging(p1: true);
 		m_contentText.rectTransform.anchoredPosition = Vector2.zero;
 		m_contentTextTweenPos.from = Vector3.zero;
 		m_contentTextTweenPos.to = Vector3.zero;

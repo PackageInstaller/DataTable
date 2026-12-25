@@ -199,7 +199,7 @@ public sealed class ConfigDataBackFlowHeadlinesItemInfo : IMessage<ConfigDataBac
 		}
 	}
 
-	public string PlayTitle => ConfigDataUtils._0024MGb(PlayTitleKey);
+	public string PlayTitle => ConfigDataUtils._0024Shb(PlayTitleKey);
 
 	[DebuggerNonUserCode]
 	public string PlayDescKey
@@ -214,7 +214,7 @@ public sealed class ConfigDataBackFlowHeadlinesItemInfo : IMessage<ConfigDataBac
 		}
 	}
 
-	public string PlayDesc => ConfigDataUtils._0024MGb(PlayDescKey);
+	public string PlayDesc => ConfigDataUtils._0024Shb(PlayDescKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBackFlowHeadlinesItemInfo()
@@ -222,23 +222,23 @@ public sealed class ConfigDataBackFlowHeadlinesItemInfo : IMessage<ConfigDataBac
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBackFlowHeadlinesItemInfo(ConfigDataBackFlowHeadlinesItemInfo _1)
+	public ConfigDataBackFlowHeadlinesItemInfo(ConfigDataBackFlowHeadlinesItemInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Disable_ = _1.Disable_;
-		IsMain_ = _1.IsMain_;
-		Priority_ = _1.Priority_;
-		GameFunctionType_ = _1.GameFunctionType_;
-		OperationalActivityParms_ = _1.OperationalActivityParms_.Clone();
-		ConditionsForRecommend_ = _1.ConditionsForRecommend_.Clone();
-		ConditionsForOpen_ = _1.ConditionsForOpen_.Clone();
-		Reward_ = _1.Reward_;
-		BGImage_ = _1.BGImage_;
-		DropItems_ = _1.DropItems_.Clone();
-		PlayTitleKey_ = _1.PlayTitleKey_;
-		PlayDescKey_ = _1.PlayDescKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Disable_ = p1.Disable_;
+		IsMain_ = p1.IsMain_;
+		Priority_ = p1.Priority_;
+		GameFunctionType_ = p1.GameFunctionType_;
+		OperationalActivityParms_ = p1.OperationalActivityParms_.Clone();
+		ConditionsForRecommend_ = p1.ConditionsForRecommend_.Clone();
+		ConditionsForOpen_ = p1.ConditionsForOpen_.Clone();
+		Reward_ = p1.Reward_;
+		BGImage_ = p1.BGImage_;
+		DropItems_ = p1.DropItems_.Clone();
+		PlayTitleKey_ = p1.PlayTitleKey_;
+		PlayDescKey_ = p1.PlayDescKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -248,75 +248,75 @@ public sealed class ConfigDataBackFlowHeadlinesItemInfo : IMessage<ConfigDataBac
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBackFlowHeadlinesItemInfo);
+		return Equals(p1 as ConfigDataBackFlowHeadlinesItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBackFlowHeadlinesItemInfo _1)
+	public bool Equals(ConfigDataBackFlowHeadlinesItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Disable != _1.Disable)
+		if (Disable != p1.Disable)
 		{
 			return false;
 		}
-		if (IsMain != _1.IsMain)
+		if (IsMain != p1.IsMain)
 		{
 			return false;
 		}
-		if (Priority != _1.Priority)
+		if (Priority != p1.Priority)
 		{
 			return false;
 		}
-		if (GameFunctionType != _1.GameFunctionType)
+		if (GameFunctionType != p1.GameFunctionType)
 		{
 			return false;
 		}
-		if (!OperationalActivityParms_.Equals(_1.OperationalActivityParms_))
+		if (!OperationalActivityParms_.Equals(p1.OperationalActivityParms_))
 		{
 			return false;
 		}
-		if (!ConditionsForRecommend_.Equals(_1.ConditionsForRecommend_))
+		if (!ConditionsForRecommend_.Equals(p1.ConditionsForRecommend_))
 		{
 			return false;
 		}
-		if (!ConditionsForOpen_.Equals(_1.ConditionsForOpen_))
+		if (!ConditionsForOpen_.Equals(p1.ConditionsForOpen_))
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (BGImage != _1.BGImage)
+		if (BGImage != p1.BGImage)
 		{
 			return false;
 		}
-		if (!DropItems_.Equals(_1.DropItems_))
+		if (!DropItems_.Equals(p1.DropItems_))
 		{
 			return false;
 		}
-		if (PlayTitleKey != _1.PlayTitleKey)
+		if (PlayTitleKey != p1.PlayTitleKey)
 		{
 			return false;
 		}
-		if (PlayDescKey != _1.PlayDescKey)
+		if (PlayDescKey != p1.PlayDescKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -377,60 +377,60 @@ public sealed class ConfigDataBackFlowHeadlinesItemInfo : IMessage<ConfigDataBac
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Disable)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(Disable);
+			p1.WriteRawTag(24);
+			p1.WriteBool(Disable);
 		}
 		if (IsMain)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsMain);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsMain);
 		}
 		if (Priority != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Priority);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Priority);
 		}
 		if (GameFunctionType != GameFunctionType.GameFunctionType_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)GameFunctionType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)GameFunctionType);
 		}
-		OperationalActivityParms_.WriteTo(_1, _repeated_OperationalActivityParms_codec);
-		ConditionsForRecommend_.WriteTo(_1, _repeated_ConditionsForRecommend_codec);
-		ConditionsForOpen_.WriteTo(_1, _repeated_ConditionsForOpen_codec);
+		OperationalActivityParms_.WriteTo(p1, _repeated_OperationalActivityParms_codec);
+		ConditionsForRecommend_.WriteTo(p1, _repeated_ConditionsForRecommend_codec);
+		ConditionsForOpen_.WriteTo(p1, _repeated_ConditionsForOpen_codec);
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Reward);
 		}
 		if (BGImage.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(BGImage);
+			p1.WriteRawTag(90);
+			p1.WriteString(BGImage);
 		}
-		DropItems_.WriteTo(_1, _repeated_DropItems_codec);
+		DropItems_.WriteTo(p1, _repeated_DropItems_codec);
 		if (PlayTitleKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(PlayTitleKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(PlayTitleKey);
 		}
 		if (PlayDescKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(PlayDescKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(PlayDescKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -486,36 +486,36 @@ public sealed class ConfigDataBackFlowHeadlinesItemInfo : IMessage<ConfigDataBac
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBackFlowHeadlinesItemInfo _1)
+	public void MergeFrom(ConfigDataBackFlowHeadlinesItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Disable)
+		if (p1.Disable)
 		{
-			Disable = _1.Disable;
+			Disable = p1.Disable;
 		}
-		if (_1.IsMain)
+		if (p1.IsMain)
 		{
-			IsMain = _1.IsMain;
+			IsMain = p1.IsMain;
 		}
-		if (_1.Priority != 0)
+		if (p1.Priority != 0)
 		{
-			Priority = _1.Priority;
+			Priority = p1.Priority;
 		}
-		if (_1.GameFunctionType != GameFunctionType.GameFunctionType_None)
+		if (p1.GameFunctionType != GameFunctionType.GameFunctionType_None)
 		{
-			GameFunctionType = _1.GameFunctionType;
+			GameFunctionType = p1.GameFunctionType;
 		}
 		if (OperationalActivityParms_ == CommonFields.DefaultActivityParams)
 		{
 			OperationalActivityParms_ = CommonFields.TempActivityParams;
-			OperationalActivityParms_.Add(_1.OperationalActivityParms_);
+			OperationalActivityParms_.Add(p1.OperationalActivityParms_);
 			if (OperationalActivityParms_.Count != 0)
 			{
 				CommonFields.TempActivityParams = new RepeatedField<ActivityParam>();
@@ -527,12 +527,12 @@ public sealed class ConfigDataBackFlowHeadlinesItemInfo : IMessage<ConfigDataBac
 		}
 		else
 		{
-			OperationalActivityParms_.Add(_1.OperationalActivityParms_);
+			OperationalActivityParms_.Add(p1.OperationalActivityParms_);
 		}
 		if (ConditionsForRecommend_ == CommonFields.DefaultConditionInfos)
 		{
 			ConditionsForRecommend_ = CommonFields.TempConditionInfos;
-			ConditionsForRecommend_.Add(_1.ConditionsForRecommend_);
+			ConditionsForRecommend_.Add(p1.ConditionsForRecommend_);
 			if (ConditionsForRecommend_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -544,12 +544,12 @@ public sealed class ConfigDataBackFlowHeadlinesItemInfo : IMessage<ConfigDataBac
 		}
 		else
 		{
-			ConditionsForRecommend_.Add(_1.ConditionsForRecommend_);
+			ConditionsForRecommend_.Add(p1.ConditionsForRecommend_);
 		}
 		if (ConditionsForOpen_ == CommonFields.DefaultConditionInfos)
 		{
 			ConditionsForOpen_ = CommonFields.TempConditionInfos;
-			ConditionsForOpen_.Add(_1.ConditionsForOpen_);
+			ConditionsForOpen_.Add(p1.ConditionsForOpen_);
 			if (ConditionsForOpen_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -561,20 +561,20 @@ public sealed class ConfigDataBackFlowHeadlinesItemInfo : IMessage<ConfigDataBac
 		}
 		else
 		{
-			ConditionsForOpen_.Add(_1.ConditionsForOpen_);
+			ConditionsForOpen_.Add(p1.ConditionsForOpen_);
 		}
-		if (_1.Reward != 0)
+		if (p1.Reward != 0)
 		{
-			Reward = _1.Reward;
+			Reward = p1.Reward;
 		}
-		if (_1.BGImage.Length != 0)
+		if (p1.BGImage.Length != 0)
 		{
-			BGImage = _1.BGImage;
+			BGImage = p1.BGImage;
 		}
 		if (DropItems_ == CommonFields.DefaultInts)
 		{
 			DropItems_ = CommonFields.TempInts;
-			DropItems_.Add(_1.DropItems_);
+			DropItems_.Add(p1.DropItems_);
 			if (DropItems_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -586,50 +586,50 @@ public sealed class ConfigDataBackFlowHeadlinesItemInfo : IMessage<ConfigDataBac
 		}
 		else
 		{
-			DropItems_.Add(_1.DropItems_);
+			DropItems_.Add(p1.DropItems_);
 		}
-		if (_1.PlayTitleKey.Length != 0)
+		if (p1.PlayTitleKey.Length != 0)
 		{
-			PlayTitleKey = _1.PlayTitleKey;
+			PlayTitleKey = p1.PlayTitleKey;
 		}
-		if (_1.PlayDescKey.Length != 0)
+		if (p1.PlayDescKey.Length != 0)
 		{
-			PlayDescKey = _1.PlayDescKey;
+			PlayDescKey = p1.PlayDescKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Disable = _1.ReadBool();
+				Disable = p1.ReadBool();
 				break;
 			case 32u:
-				IsMain = _1.ReadBool();
+				IsMain = p1.ReadBool();
 				break;
 			case 40u:
-				Priority = _1.ReadInt32();
+				Priority = p1.ReadInt32();
 				break;
 			case 48u:
-				GameFunctionType_ = (GameFunctionType)_1.ReadEnum();
+				GameFunctionType_ = (GameFunctionType)p1.ReadEnum();
 				break;
 			case 58u:
 				if (OperationalActivityParms_ == CommonFields.DefaultActivityParams)
 				{
 					OperationalActivityParms_ = CommonFields.TempActivityParams;
-					OperationalActivityParms_.AddEntriesFrom(_1, _repeated_OperationalActivityParms_codec);
+					OperationalActivityParms_.AddEntriesFrom(p1, _repeated_OperationalActivityParms_codec);
 					if (OperationalActivityParms_.Count != 0)
 					{
 						CommonFields.TempActivityParams = new RepeatedField<ActivityParam>();
@@ -641,14 +641,14 @@ public sealed class ConfigDataBackFlowHeadlinesItemInfo : IMessage<ConfigDataBac
 				}
 				else
 				{
-					OperationalActivityParms_.AddEntriesFrom(_1, _repeated_OperationalActivityParms_codec);
+					OperationalActivityParms_.AddEntriesFrom(p1, _repeated_OperationalActivityParms_codec);
 				}
 				break;
 			case 66u:
 				if (ConditionsForRecommend_ == CommonFields.DefaultConditionInfos)
 				{
 					ConditionsForRecommend_ = CommonFields.TempConditionInfos;
-					ConditionsForRecommend_.AddEntriesFrom(_1, _repeated_ConditionsForRecommend_codec);
+					ConditionsForRecommend_.AddEntriesFrom(p1, _repeated_ConditionsForRecommend_codec);
 					if (ConditionsForRecommend_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -660,14 +660,14 @@ public sealed class ConfigDataBackFlowHeadlinesItemInfo : IMessage<ConfigDataBac
 				}
 				else
 				{
-					ConditionsForRecommend_.AddEntriesFrom(_1, _repeated_ConditionsForRecommend_codec);
+					ConditionsForRecommend_.AddEntriesFrom(p1, _repeated_ConditionsForRecommend_codec);
 				}
 				break;
 			case 74u:
 				if (ConditionsForOpen_ == CommonFields.DefaultConditionInfos)
 				{
 					ConditionsForOpen_ = CommonFields.TempConditionInfos;
-					ConditionsForOpen_.AddEntriesFrom(_1, _repeated_ConditionsForOpen_codec);
+					ConditionsForOpen_.AddEntriesFrom(p1, _repeated_ConditionsForOpen_codec);
 					if (ConditionsForOpen_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -679,21 +679,21 @@ public sealed class ConfigDataBackFlowHeadlinesItemInfo : IMessage<ConfigDataBac
 				}
 				else
 				{
-					ConditionsForOpen_.AddEntriesFrom(_1, _repeated_ConditionsForOpen_codec);
+					ConditionsForOpen_.AddEntriesFrom(p1, _repeated_ConditionsForOpen_codec);
 				}
 				break;
 			case 80u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 90u:
-				BGImage = string.Intern(_1.ReadString());
+				BGImage = string.Intern(p1.ReadString());
 				break;
 			case 96u:
 			case 98u:
 				if (DropItems_ == CommonFields.DefaultInts)
 				{
 					DropItems_ = CommonFields.TempInts;
-					DropItems_.AddEntriesFrom(_1, _repeated_DropItems_codec);
+					DropItems_.AddEntriesFrom(p1, _repeated_DropItems_codec);
 					if (DropItems_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -705,14 +705,14 @@ public sealed class ConfigDataBackFlowHeadlinesItemInfo : IMessage<ConfigDataBac
 				}
 				else
 				{
-					DropItems_.AddEntriesFrom(_1, _repeated_DropItems_codec);
+					DropItems_.AddEntriesFrom(p1, _repeated_DropItems_codec);
 				}
 				break;
 			case 106u:
-				PlayTitleKey = string.Intern(_1.ReadString());
+				PlayTitleKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				PlayDescKey = string.Intern(_1.ReadString());
+				PlayDescKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

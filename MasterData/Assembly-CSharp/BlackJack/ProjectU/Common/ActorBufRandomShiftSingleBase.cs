@@ -8,43 +8,43 @@ public abstract class ActorBufRandomShiftSingleBase : ActorBufTriggerable
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	protected ActorBufRandomShiftSingleBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufRandomShiftSingleBase(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		return _0024JkC().Count > 0;
+		return _0024hlC().Count > 0;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		List<BattleActorBase> list = _0024JkC();
+		List<BattleActorBase> list = _0024hlC();
 		if (list != null && list.Count != 0)
 		{
 			BattleActorBase battleActorBase = list.First();
-			BattlePassiveMoveHelper._0024aCb(_0024El(), battleActorBase._0024SFC(), battleActorBase._0024LFC(), new List<BattleActorBase> { battleActorBase }, _0024TQ(), 0, 0, m_owner);
+			BattlePassiveMoveHelper._0024fdb(_0024El(), battleActorBase._0024oGC(), battleActorBase._0024hGC(), new List<BattleActorBase> { battleActorBase }, _0024UQ(), 0, 0, m_owner);
 		}
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected int _0024tQ()
+	protected int _0024uQ()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	private int _0024TQ()
+	private int _0024UQ()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}

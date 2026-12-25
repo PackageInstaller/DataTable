@@ -56,34 +56,34 @@ public class OPATJiangHuFastRankPanelItemUIController : UIControllerBase
 
 	public void Init()
 	{
-		m_scrollCtrl.Init(this, _1: false);
+		m_scrollCtrl.Init(this, p2: false);
 		EventOnStrongCharBtnClick = null;
 		m_strongCharBtn.onClick.RemoveListener(OnPlayerStrongCharClickCb);
 		m_strongCharBtn.onClick.AddListener(OnPlayerStrongCharClickCb);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollCtrl = m_scrollCtrl;
-		scrollCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollCtrl.EventOnUIItemNeedFill, _1);
+		scrollCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollCtrl.EventOnUIItemNeedFill, p1);
 	}
 
-	public void UpdatePanel(RankingListPlayerInfo _1, int _1)
+	public void UpdatePanel(RankingListPlayerInfo p1, int p2)
 	{
-		m_playerInfo = _1;
-		m_switchState.SetToUIStateExtra((_1 % 2 == 0) ? "State01" : "State02");
-		m_numState.SetToUIStateExtra(_1 switch
+		m_playerInfo = p1;
+		m_switchState.SetToUIStateExtra((p2 % 2 == 0) ? "State01" : "State02");
+		m_numState.SetToUIStateExtra(p2 switch
 		{
 			2 => "three", 
 			1 => "two", 
 			0 => "one", 
 			_ => "Num", 
 		});
-		m_numText.text = (_1 + 1).ToString();
-		UIUtility.SetPlayerHead(_1.UserSummary, m_charImage, m_rarityImage, m_frameImage, _1: false);
-		m_levelText.text = _1.UserSummary.Level.ToString();
-		m_nameText.text = _1.UserSummary.Name;
-		int currChannelIdFromUserId = CommonUtility.GetCurrChannelIdFromUserId(_1.UserSummary.UserId);
+		m_numText.text = (p2 + 1).ToString();
+		UIUtility.SetPlayerHead(p1.UserSummary, m_charImage, m_rarityImage, m_frameImage, p5: false);
+		m_levelText.text = p1.UserSummary.Level.ToString();
+		m_nameText.text = p1.UserSummary.Name;
+		int currChannelIdFromUserId = CommonUtility.GetCurrChannelIdFromUserId(p1.UserSummary.UserId);
 		foreach (LoginUIServerInfo.ServerInfo server in LoginUITask.ServerList)
 		{
 			if (server.m_bornChannelId == currChannelIdFromUserId)
@@ -93,8 +93,8 @@ public class OPATJiangHuFastRankPanelItemUIController : UIControllerBase
 			}
 		}
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.Append(99999 - _1.Score);
-		stringBuilder.Append(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip));
+		stringBuilder.Append(99999 - p1.Score);
+		stringBuilder.Append(ConfigDataUtils._0024thb(StringTableId.StringTableId_TurnTip));
 		m_scoreText.SetTextSafely(stringBuilder.ToString());
 	}
 

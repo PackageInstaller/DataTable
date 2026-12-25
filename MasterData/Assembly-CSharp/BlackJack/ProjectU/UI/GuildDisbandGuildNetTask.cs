@@ -33,9 +33,9 @@ public class GuildDisbandGuildNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGuildDisbandAck(int _1)
+	private void OnGuildDisbandAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -9,18 +9,18 @@ public class SeasonIconManager
 
 	public int m_index;
 
-	public SeasonIconManager(List<SeasoningItemUIController> _1)
+	public SeasonIconManager(List<SeasoningItemUIController> p1)
 	{
-		m_icons = _1;
+		m_icons = p1;
 		m_index = 0;
 	}
 
-	public void SetNextSeasonIcon(int _1, int _1)
+	public void SetNextSeasonIcon(int p1, int p2)
 	{
-		ConfigDataCookingSeasoningInfo configDataCookingSeasoningInfo = ConfigDataLoader.Instance.GetConfigDataCookingSeasoningInfo(_1);
+		ConfigDataCookingSeasoningInfo configDataCookingSeasoningInfo = ConfigDataLoader.Instance.GetConfigDataCookingSeasoningInfo(p1);
 		if (configDataCookingSeasoningInfo != null && m_index != m_icons.Count)
 		{
-			m_icons.get_Item(m_index).UpdateSeasoning(configDataCookingSeasoningInfo, _1 == _1);
+			m_icons.get_Item(m_index).UpdateSeasoning(configDataCookingSeasoningInfo, p1 == p2);
 			if (m_index < m_icons.Count)
 			{
 				m_index++;

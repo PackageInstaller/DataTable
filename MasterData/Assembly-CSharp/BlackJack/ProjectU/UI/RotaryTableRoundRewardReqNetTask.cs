@@ -11,10 +11,10 @@ public class RotaryTableRoundRewardReqNetTask : RotaryTableNetTaskBase<RotaryTab
 
 	public List<BagItem> rewardItems { get; private set; }
 
-	public RotaryTableRoundRewardReqNetTask(int _1, int _1)
+	public RotaryTableRoundRewardReqNetTask(int p1, int p2)
 	{
-		m_activityId = _1;
-		m_round = _1;
+		m_activityId = p1;
+		m_round = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -34,10 +34,10 @@ public class RotaryTableRoundRewardReqNetTask : RotaryTableNetTaskBase<RotaryTab
 		m_playerContext.EventOnReceiveDiceRoundRewardAck -= OnReceiveRoundRewardAck;
 	}
 
-	private void OnReceiveRoundRewardAck(int _1, List<BagItem> _1)
+	private void OnReceiveRoundRewardAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		rewardItems = _1;
+		Result = p1;
+		rewardItems = p2;
 		OnTransactionComplete();
 	}
 }

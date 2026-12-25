@@ -24,33 +24,33 @@ public static class GuildUIUtil
 
 	private static List<GuildMemberInfo> guildMemberList = new List<GuildMemberInfo>();
 
-	public static GuildTitle GetTitleByUserId(string _1)
+	public static GuildTitle GetTitleByUserId(string p1)
 	{
-		return GetGuildMemeberInfoByUserId(_1)?.Title ?? GuildTitle.Oridinary;
+		return GetGuildMemeberInfoByUserId(p1)?.Title ?? GuildTitle.Oridinary;
 	}
 
-	public static string GetTitleName(GuildTitle _1)
+	public static string GetTitleName(GuildTitle p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
-			GuildTitle.Chairman => ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildTitleChairman), 
-			GuildTitle.ViceChairman => ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildTitleViceChairman), 
-			GuildTitle.Elite => ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildTitleElite), 
-			GuildTitle.Oridinary => ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildTitleOrdinary), 
-			_ => ConfigDataUtils._0024nGb(StringTableId.StringTableId_WhoIsIt), 
+			GuildTitle.Chairman => ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildTitleChairman), 
+			GuildTitle.ViceChairman => ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildTitleViceChairman), 
+			GuildTitle.Elite => ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildTitleElite), 
+			GuildTitle.Oridinary => ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildTitleOrdinary), 
+			_ => ConfigDataUtils._0024thb(StringTableId.StringTableId_WhoIsIt), 
 		};
 	}
 
-	public static GuildMemberInfo GetGuildMemeberInfoByUserId(string _1)
+	public static GuildMemberInfo GetGuildMemeberInfoByUserId(string p1)
 	{
-		IGuild guild = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null);
+		IGuild guild = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024oyd() : null);
 		if (guild == null)
 		{
 			return null;
 		}
-		foreach (GuildMemberInfo item in guild._0024BBC())
+		foreach (GuildMemberInfo item in guild._0024WcC())
 		{
-			if (item != null && item.UserId == _1)
+			if (item != null && item.UserId == p1)
 			{
 				return item;
 			}
@@ -60,7 +60,7 @@ public static class GuildUIUtil
 
 	public static bool IsMeChairOrVice()
 	{
-		GuildTitle guildTitle = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? GetTitleByUserId(projectUPlayerContext.GamePlayer._0024ojD()) : GuildTitle.Oridinary);
+		GuildTitle guildTitle = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? GetTitleByUserId(projectUPlayerContext.GamePlayer._0024qkD()) : GuildTitle.Oridinary);
 		if (guildTitle != GuildTitle.Chairman)
 		{
 			return guildTitle == GuildTitle.ViceChairman;
@@ -70,7 +70,7 @@ public static class GuildUIUtil
 
 	public static UserSummary GetChairmanSummaryInfo()
 	{
-		return (((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null)?._0024DBC())?.Summary;
+		return (((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024oyd() : null)?._0024YcC())?.Summary;
 	}
 
 	public static GuildMemberInfo GetMyGuildMemberInfo()
@@ -79,35 +79,35 @@ public static class GuildUIUtil
 		{
 			return null;
 		}
-		return projectUPlayerContext.GamePlayer._0024mxd()._0024FBC(projectUPlayerContext.GamePlayer._0024ojD());
+		return projectUPlayerContext.GamePlayer._0024oyd()._0024ACC(projectUPlayerContext.GamePlayer._0024qkD());
 	}
 
 	public static string GetDemiseTargetId()
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024oyd() == null)
 		{
 			return string.Empty;
 		}
-		IGuild guild = projectUPlayerContext.GamePlayer._0024mxd();
-		if (!guild._0024yAC())
+		IGuild guild = projectUPlayerContext.GamePlayer._0024oyd();
+		if (!guild._0024tBC())
 		{
 			return string.Empty;
 		}
-		return guild._0024XAC();
+		return guild._0024SBC();
 	}
 
 	public static bool GetIsInDemise()
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024mxd() == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || projectUPlayerContext.GamePlayer._0024oyd() == null)
 		{
 			return false;
 		}
-		return projectUPlayerContext.GamePlayer._0024mxd()._0024yAC();
+		return projectUPlayerContext.GamePlayer._0024oyd()._0024tBC();
 	}
 
-	public static int GetAssistActorid(int _1)
+	public static int GetAssistActorid(int p1)
 	{
-		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1);
+		ConfigDataDelegateMissionInfo configDataDelegateMissionInfo = ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p1);
 		if (configDataDelegateMissionInfo == null || configDataDelegateMissionInfo.AssistCondList == null)
 		{
 			return 0;
@@ -122,47 +122,47 @@ public static class GuildUIUtil
 		return 0;
 	}
 
-	public static bool TryGetAssistActorId(int _1, out int _1, out int _1)
+	public static bool TryGetAssistActorId(int p1, out int p2, out int p3)
 	{
-		_1 = GetAssistActorid(_1);
-		_1 = -33;
+		p2 = GetAssistActorid(p1);
+		p3 = -33;
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		if (_1 > 0)
+		if (p2 > 0)
 		{
-			return projectUPlayerContext.GamePlayer._0024UyD(_1, _1, out _1);
+			return projectUPlayerContext.GamePlayer._0024WzD(p1, p2, out p3);
 		}
-		_1 = 6109;
-		foreach (IStaticActor item in projectUPlayerContext.GamePlayer._0024QmD())
+		p3 = 6109;
+		foreach (IStaticActor item in projectUPlayerContext.GamePlayer._0024SnD())
 		{
-			if (projectUPlayerContext.GamePlayer._0024UyD(_1, item._0024MIC(), out _1))
+			if (projectUPlayerContext.GamePlayer._0024WzD(p1, item._0024IJC(), out p3))
 			{
-				_1 = item._0024MIC();
+				p2 = item._0024IJC();
 				return true;
 			}
 		}
 		return false;
 	}
 
-	public static string GetTaskTimeCountdown(DateTime _1)
+	public static string GetTaskTimeCountdown(DateTime p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext))
 		{
 			return string.Empty;
 		}
 		DateTime currServerTime = projectUPlayerContext.GetCurrServerTime();
-		if (currServerTime > _1)
+		if (currServerTime > p1)
 		{
 			return string.Empty;
 		}
-		return UIUtility.TimeSpanToString(_1 - currServerTime);
+		return UIUtility.TimeSpanToString(p1 - currServerTime);
 	}
 
-	public static string GetCircleHeadPath(int _1)
+	public static string GetCircleHeadPath(int p1)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo == null)
 		{
 			return "";
@@ -172,38 +172,38 @@ public static class GuildUIUtil
 
 	public static int NameCharacterLimit()
 	{
-		return UIUtility.GetInputFieldCharacterLimit(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildNameMaxLength));
+		return UIUtility.GetInputFieldCharacterLimit(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_GuildNameMaxLength));
 	}
 
 	public static int AnnounceCharacterLimit()
 	{
-		return UIUtility.GetInputFieldCharacterLimit(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildAnnounceMaxLength));
+		return UIUtility.GetInputFieldCharacterLimit(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_GuildAnnounceMaxLength));
 	}
 
-	public static void SetCanvasGroupState(CanvasGroup _1, bool _1, bool _1 = true)
+	public static void SetCanvasGroupState(CanvasGroup p1, bool p2, bool p3 = true)
 	{
-		_1.alpha = (_1 ? 1 : 0);
-		_1.blocksRaycasts = _1 & _1;
+		p1.alpha = (p2 ? 1 : 0);
+		p1.blocksRaycasts = p2 & p3;
 	}
 
-	public static string GetGuildMemberStr(int _1)
+	public static string GetGuildMemberStr(int p1)
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildMemeberMax);
-		if (_1 < configDataConfigableConstInt)
+		if (p1 < configDataConfigableConstInt)
 		{
-			return $"{_1.ToString()}/{configDataConfigableConstInt.ToString()}";
+			return $"{p1.ToString()}/{configDataConfigableConstInt.ToString()}";
 		}
-		return UIUtility.AddColorTag(_1.ToString(), Color.red) + "/" + configDataConfigableConstInt;
+		return UIUtility.AddColorTag(p1.ToString(), Color.red) + "/" + configDataConfigableConstInt;
 	}
 
-	public static List<GuildMemberInfo> GetSortGuildMemberList(MemberListSortType _1, bool _1 = false)
+	public static List<GuildMemberInfo> GetSortGuildMemberList(MemberListSortType p1, bool p2 = false)
 	{
-		IEnumerable<GuildMemberInfo> enumerable = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && projectUPlayerContext.GamePlayer._0024mxd() != null) ? projectUPlayerContext.GamePlayer._0024mxd() : null)?._0024BBC();
+		IEnumerable<GuildMemberInfo> enumerable = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext && projectUPlayerContext.GamePlayer._0024oyd() != null) ? projectUPlayerContext.GamePlayer._0024oyd() : null)?._0024WcC();
 		if (enumerable == null)
 		{
 			return null;
 		}
-		List<GuildMemberInfo> list = (_1 ? new List<GuildMemberInfo>(enumerable) : guildMemberList);
+		List<GuildMemberInfo> list = (p2 ? new List<GuildMemberInfo>(enumerable) : guildMemberList);
 		if (list == null)
 		{
 			list = new List<GuildMemberInfo>(enumerable);
@@ -214,7 +214,7 @@ public static class GuildUIUtil
 			list.AddRange(enumerable);
 		}
 		Comparison<GuildMemberInfo> comparison = null;
-		switch (_1)
+		switch (p1)
 		{
 		case MemberListSortType.Normal:
 			comparison = SortGuildListNormal;
@@ -236,115 +236,115 @@ public static class GuildUIUtil
 		return list;
 	}
 
-	private static int SortGuildListNormal(GuildMemberInfo _1, GuildMemberInfo _1)
+	private static int SortGuildListNormal(GuildMemberInfo p1, GuildMemberInfo p2)
 	{
-		if (_1 == null || _1 == null || _1 == _1 || _1.Summary == null || _1.Summary == null)
+		if (p1 == null || p2 == null || p1 == p2 || p1.Summary == null || p2.Summary == null)
 		{
 			return 0;
 		}
-		int num = ((!_1.Summary.Online) ? 1 : 0);
-		int num2 = ((!_1.Summary.Online) ? 1 : 0);
+		int num = ((!p1.Summary.Online) ? 1 : 0);
+		int num2 = ((!p2.Summary.Online) ? 1 : 0);
 		if (num != num2)
 		{
 			return num - num2;
 		}
-		if (_1.ActivityPoint != _1.ActivityPoint)
+		if (p1.ActivityPoint != p2.ActivityPoint)
 		{
-			return _1.ActivityPoint - _1.ActivityPoint;
+			return p2.ActivityPoint - p1.ActivityPoint;
 		}
-		if (_1.Title != _1.Title)
+		if (p1.Title != p2.Title)
 		{
-			return _1.Title - _1.Title;
+			return p2.Title - p1.Title;
 		}
-		return _1.Summary.AllCharBattlePower - _1.Summary.AllCharBattlePower;
+		return p2.Summary.AllCharBattlePower - p1.Summary.AllCharBattlePower;
 	}
 
-	private static int SortGuildListBattle(GuildMemberInfo _1, GuildMemberInfo _1)
+	private static int SortGuildListBattle(GuildMemberInfo p1, GuildMemberInfo p2)
 	{
-		if (_1 == null || _1 == null || _1 == _1 || _1.Summary == null || _1.Summary == null)
+		if (p1 == null || p2 == null || p1 == p2 || p1.Summary == null || p2.Summary == null)
 		{
 			return 0;
 		}
-		if (_1.Summary.AllCharBattlePower != _1.Summary.AllCharBattlePower)
+		if (p2.Summary.AllCharBattlePower != p1.Summary.AllCharBattlePower)
 		{
-			return _1.Summary.AllCharBattlePower - _1.Summary.AllCharBattlePower;
+			return p2.Summary.AllCharBattlePower - p1.Summary.AllCharBattlePower;
 		}
-		int num = ((!_1.Summary.Online) ? 1 : 0);
-		int num2 = ((!_1.Summary.Online) ? 1 : 0);
+		int num = ((!p1.Summary.Online) ? 1 : 0);
+		int num2 = ((!p2.Summary.Online) ? 1 : 0);
 		if (num != num2)
 		{
 			return num - num2;
 		}
-		if (_1.Title != _1.Title)
+		if (p1.Title != p2.Title)
 		{
-			return _1.Title - _1.Title;
+			return p2.Title - p1.Title;
 		}
-		return _1.ActivityPoint - _1.ActivityPoint;
+		return p2.ActivityPoint - p1.ActivityPoint;
 	}
 
-	private static int SortGuildListActivePoint(GuildMemberInfo _1, GuildMemberInfo _1)
+	private static int SortGuildListActivePoint(GuildMemberInfo p1, GuildMemberInfo p2)
 	{
-		if (_1 == null || _1 == null || _1 == _1 || _1.Summary == null || _1.Summary == null)
+		if (p1 == null || p2 == null || p1 == p2 || p1.Summary == null || p2.Summary == null)
 		{
 			return 0;
 		}
-		if (_1.ActivityPoint != _1.ActivityPoint)
+		if (p1.ActivityPoint != p2.ActivityPoint)
 		{
-			return _1.ActivityPoint - _1.ActivityPoint;
+			return p2.ActivityPoint - p1.ActivityPoint;
 		}
-		int num = ((!_1.Summary.Online) ? 1 : 0);
-		int num2 = ((!_1.Summary.Online) ? 1 : 0);
+		int num = ((!p1.Summary.Online) ? 1 : 0);
+		int num2 = ((!p2.Summary.Online) ? 1 : 0);
 		if (num != num2)
 		{
 			return num - num2;
 		}
-		if (_1.Title != _1.Title)
+		if (p1.Title != p2.Title)
 		{
-			return _1.Title - _1.Title;
+			return p2.Title - p1.Title;
 		}
-		return _1.Summary.AllCharBattlePower - _1.Summary.AllCharBattlePower;
+		return p2.Summary.AllCharBattlePower - p1.Summary.AllCharBattlePower;
 	}
 
-	private static int SortGuildListExpidt(GuildMemberInfo _1, GuildMemberInfo _1)
+	private static int SortGuildListExpidt(GuildMemberInfo p1, GuildMemberInfo p2)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 == null || _1 == null || _1 == _1 || _1.Summary == null || _1.Summary == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
+		if (p1 == null || p2 == null || p1 == p2 || p1.Summary == null || p2.Summary == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
 		{
 			return 0;
 		}
-		int num = ((!GuildUIUtilExpedit.HaveFightLatestBoss(_1.UserId)) ? 1 : 0);
-		int num2 = ((!GuildUIUtilExpedit.HaveFightLatestBoss(_1.UserId)) ? 1 : 0);
+		int num = ((!GuildUIUtilExpedit.HaveFightLatestBoss(p1.UserId)) ? 1 : 0);
+		int num2 = ((!GuildUIUtilExpedit.HaveFightLatestBoss(p2.UserId)) ? 1 : 0);
 		if (num != num2)
 		{
 			return num - num2;
 		}
 		if (num == 0)
 		{
-			if (_1.Summary.Level != _1.Summary.Level)
+			if (p1.Summary.Level != p2.Summary.Level)
 			{
-				return _1.Summary.Level - _1.Summary.Level;
+				return p2.Summary.Level - p1.Summary.Level;
 			}
-			return GuildUIUtilExpedit.GetFightLatestBossValue(_1.Summary.UserId) - GuildUIUtilExpedit.GetFightLatestBossValue(_1.Summary.UserId);
+			return GuildUIUtilExpedit.GetFightLatestBossValue(p2.Summary.UserId) - GuildUIUtilExpedit.GetFightLatestBossValue(p1.Summary.UserId);
 		}
-		int num3 = ((!_1.Summary.Online && !(_1.UserId == projectUPlayerContext.GamePlayer._0024ojD())) ? 1 : 0);
-		int num4 = ((!_1.Summary.Online && !(_1.UserId == projectUPlayerContext.GamePlayer._0024ojD())) ? 1 : 0);
+		int num3 = ((!p1.Summary.Online && !(p1.UserId == projectUPlayerContext.GamePlayer._0024qkD())) ? 1 : 0);
+		int num4 = ((!p2.Summary.Online && !(p2.UserId == projectUPlayerContext.GamePlayer._0024qkD())) ? 1 : 0);
 		if (num3 != num4)
 		{
 			return num3 - num4;
 		}
-		if (_1.Summary.Level != _1.Summary.Level)
+		if (p1.Summary.Level != p2.Summary.Level)
 		{
-			return _1.Summary.Level - _1.Summary.Level;
+			return p2.Summary.Level - p1.Summary.Level;
 		}
-		return _1.Summary.AllCharBattlePower - _1.Summary.AllCharBattlePower;
+		return p2.Summary.AllCharBattlePower - p1.Summary.AllCharBattlePower;
 	}
 
-	public static int SortRecommondGuildByMember(GuildSummaryInfo _1, GuildSummaryInfo _1)
+	public static int SortRecommondGuildByMember(GuildSummaryInfo p1, GuildSummaryInfo p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return 0;
 		}
-		return _1.MemberCount - _1.MemberCount;
+		return p2.MemberCount - p1.MemberCount;
 	}
 }

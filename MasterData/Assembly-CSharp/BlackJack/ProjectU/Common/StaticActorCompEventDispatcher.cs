@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common;
 
 public class StaticActorCompEventDispatcher : StaticActorCompBase, IStaticActorCompEventDispatcher, IStaticActorEventDispatcher
 {
-	private CommonActorCompBattlePower _0024nzA;
+	private CommonActorCompBattlePower _0024KZA;
 
 	protected StaticActorCompAchievement m_compAchievement;
 
@@ -17,129 +17,129 @@ public class StaticActorCompEventDispatcher : StaticActorCompBase, IStaticActorC
 
 	protected StaticActorCompDivineWeapon m_compDivineWeapon;
 
-	private StaticActorCompBasic _0024NzA;
+	private StaticActorCompBasic _0024lZA;
 
-	public StaticActorCompEventDispatcher(IStaticActorCompOwner _1)
-		: base(_1)
+	public StaticActorCompEventDispatcher(IStaticActorCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		base._0024dnC();
-		_0024nzA = m_owner._0024efC() as CommonActorCompBattlePower;
-		m_compStargazing = m_owner._0024PNd() as StaticActorCompStargazing;
-		m_compAchievement = m_owner._0024pNd() as StaticActorCompAchievement;
-		m_compStarCrystal = m_owner._0024qNd() as StaticActorCompStarCrystal;
-		m_compWeapon = m_owner._0024SNd() as StaticActorCompWeapon;
-		m_compDivineWeapon = m_owner._0024tNd() as StaticActorCompDivineWeapon;
-		_0024NzA = m_owner._0024rNd() as StaticActorCompBasic;
+		base._0024BoC();
+		_0024KZA = m_owner._0024ZFC() as CommonActorCompBattlePower;
+		m_compStargazing = m_owner._0024ROd() as StaticActorCompStargazing;
+		m_compAchievement = m_owner._0024rOd() as StaticActorCompAchievement;
+		m_compStarCrystal = m_owner._0024sOd() as StaticActorCompStarCrystal;
+		m_compWeapon = m_owner._0024UOd() as StaticActorCompWeapon;
+		m_compDivineWeapon = m_owner._0024vOd() as StaticActorCompDivineWeapon;
+		_0024lZA = m_owner._0024tOd() as StaticActorCompBasic;
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		base._0024DnC();
+		base._0024coC();
 		return true;
 	}
 
-	public void _0024KLd(Action _1)
+	public void _0024MMd(Action p1)
 	{
-		m_owner._0024SGd()._0024xMC(_1);
+		m_owner._0024UHd()._0024VNC(p1);
 	}
 
-	public void _0024lLd(Action _1)
+	public void _0024nMd(Action p1)
 	{
-		m_owner._0024SGd()._0024XMC(_1);
+		m_owner._0024UHd()._0024wNC(p1);
 	}
 
-	public void _0024LLd(Action<int, int, int> _1)
+	public void _0024NMd(Action<int, int, int> p1)
 	{
-		m_compStargazing.EventOnStargazingStepLevelUp += _1;
+		m_compStargazing.EventOnStargazingStepLevelUp += p1;
 	}
 
-	public void _0024mLd(Action<int, int, int> _1)
+	public void _0024oMd(Action<int, int, int> p1)
 	{
-		m_compStargazing.EventOnStargazingStepLevelUp -= _1;
+		m_compStargazing.EventOnStargazingStepLevelUp -= p1;
 	}
 
-	public void _0024MLd(Action<int, int> _1)
+	public void _0024OMd(Action<int, int> p1)
 	{
-		m_compStargazing.EventOnStargazingStepUnlock += _1;
+		m_compStargazing.EventOnStargazingStepUnlock += p1;
 	}
 
-	public void _0024nLd(Action<int, int> _1)
+	public void _0024pMd(Action<int, int> p1)
 	{
-		m_compStargazing.EventOnStargazingStepUnlock -= _1;
+		m_compStargazing.EventOnStargazingStepUnlock -= p1;
 	}
 
-	public void _0024NLd(Action<int, int> _1)
+	public void _0024PMd(Action<int, int> p1)
 	{
-		m_compAchievement.EventOnAchievementCompleted += _1;
+		m_compAchievement.EventOnAchievementCompleted += p1;
 	}
 
-	public void _0024oLd(Action<int, int> _1)
+	public void _0024qMd(Action<int, int> p1)
 	{
-		m_compAchievement.EventOnAchievementCompleted -= _1;
+		m_compAchievement.EventOnAchievementCompleted -= p1;
 	}
 
-	public void _0024OLd(Action<int, int> _1)
+	public void _0024QMd(Action<int, int> p1)
 	{
-		m_compAchievement.EventOnAchievementGetReward += _1;
+		m_compAchievement.EventOnAchievementGetReward += p1;
 	}
 
-	public void _0024pLd(Action<int, int> _1)
+	public void _0024rMd(Action<int, int> p1)
 	{
-		m_compAchievement.EventOnAchievementGetReward -= _1;
+		m_compAchievement.EventOnAchievementGetReward -= p1;
 	}
 
-	public void _0024PLd(Action<int> _1)
+	public void _0024RMd(Action<int> p1)
 	{
-		_0024nzA.EventOnBattlePowerChanged += _1;
+		_0024KZA.EventOnBattlePowerChanged += p1;
 	}
 
-	public void _0024qLd(Action<int> _1)
+	public void _0024sMd(Action<int> p1)
 	{
-		_0024nzA.EventOnBattlePowerChanged -= _1;
+		_0024KZA.EventOnBattlePowerChanged -= p1;
 	}
 
-	public void _0024QLd(Action<int> _1)
+	public void _0024SMd(Action<int> p1)
 	{
-		m_compWeapon.EventOnWeaponEnhance += _1;
+		m_compWeapon.EventOnWeaponEnhance += p1;
 	}
 
-	public void _0024rLd(Action<int> _1)
+	public void _0024tMd(Action<int> p1)
 	{
-		m_compWeapon.EventOnWeaponEnhance -= _1;
+		m_compWeapon.EventOnWeaponEnhance -= p1;
 	}
 
-	public void _0024RLd(Action<int, int, int> _1)
+	public void _0024TMd(Action<int, int, int> p1)
 	{
-		m_compStarCrystal.EventOnStarCrystalReplace += _1;
+		m_compStarCrystal.EventOnStarCrystalReplace += p1;
 	}
 
-	public void _0024sLd(Action<int, int, int> _1)
+	public void _0024uMd(Action<int, int, int> p1)
 	{
-		m_compStarCrystal.EventOnStarCrystalReplace -= _1;
+		m_compStarCrystal.EventOnStarCrystalReplace -= p1;
 	}
 
-	public void _0024SLd(Action<int, int, int> _1)
+	public void _0024UMd(Action<int, int, int> p1)
 	{
-		m_compDivineWeapon.EventOnDivineWeaponSkillLevelChange += _1;
+		m_compDivineWeapon.EventOnDivineWeaponSkillLevelChange += p1;
 	}
 
-	public void _0024tLd(Action<int, int, int> _1)
+	public void _0024vMd(Action<int, int, int> p1)
 	{
-		m_compDivineWeapon.EventOnDivineWeaponSkillLevelChange -= _1;
+		m_compDivineWeapon.EventOnDivineWeaponSkillLevelChange -= p1;
 	}
 
-	public void _0024TLd(Action<int, int> _1)
+	public void _0024VMd(Action<int, int> p1)
 	{
-		_0024NzA.EventOnAddSkin += _1;
+		_0024lZA.EventOnAddSkin += p1;
 	}
 
-	public void _0024uLd(Action<int, int> _1)
+	public void _0024wMd(Action<int, int> p1)
 	{
-		_0024NzA.EventOnAddSkin -= _1;
+		_0024lZA.EventOnAddSkin -= p1;
 	}
 }

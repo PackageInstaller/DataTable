@@ -6,22 +6,22 @@ public class DecoratorLoop : DecoratorCount
 {
 	private class DecoratorLoopTask : DecoratorCountTask
 	{
-		public override void _0024TYc(BehaviorTask _1)
+		public override void _0024OZc(BehaviorTask p1)
 		{
-			base._0024TYc(_1);
+			base._0024OZc(p1);
 		}
 
-		public override void _0024uYc(ISerializableNode _1)
+		public override void _0024pZc(ISerializableNode p1)
 		{
-			base._0024uYc(_1);
+			base._0024pZc(p1);
 		}
 
-		public override void _0024UYc(ISerializableNode _1)
+		public override void _0024PZc(ISerializableNode p1)
 		{
-			base._0024UYc(_1);
+			base._0024PZc(p1);
 		}
 
-		protected override EBTStatus _0024bzc(EBTStatus _1)
+		protected override EBTStatus _0024wZc(EBTStatus p1)
 		{
 			if (m_n > 0)
 			{
@@ -39,7 +39,7 @@ public class DecoratorLoop : DecoratorCount
 			return EBTStatus.BT_SUCCESS;
 		}
 
-		protected override EBTStatus _0024yYc(Agent _1, EBTStatus _1)
+		protected override EBTStatus _0024tZc(Agent p1, EBTStatus p2)
 		{
 			DecoratorLoop decoratorLoop = (DecoratorLoop)m_node;
 			if (decoratorLoop.m_bDoneWithinFrame)
@@ -47,12 +47,12 @@ public class DecoratorLoop : DecoratorCount
 				EBTStatus eBTStatus = EBTStatus.BT_INVALID;
 				for (int i = 0; i < m_n; i++)
 				{
-					eBTStatus = m_root._0024lD(_1, _1);
+					eBTStatus = m_root._0024lD(p1, p2);
 					if (decoratorLoop.m_bDecorateWhenChildEnds)
 					{
 						while (eBTStatus == EBTStatus.BT_RUNNING)
 						{
-							eBTStatus = base._0024yYc(_1, _1);
+							eBTStatus = base._0024tZc(p1, p2);
 						}
 					}
 					if (eBTStatus == EBTStatus.BT_FAILURE)
@@ -62,18 +62,18 @@ public class DecoratorLoop : DecoratorCount
 				}
 				return EBTStatus.BT_SUCCESS;
 			}
-			return base._0024yYc(_1, _1);
+			return base._0024tZc(p1, p2);
 		}
 	}
 
 	protected bool m_bDoneWithinFrame;
 
-	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
+	protected override void _0024gZc(int p1, string p2, List<property_t> p3)
 	{
-		base._0024lYc(_1, _1, _1);
-		for (int i = 0; i < _1.Count; i++)
+		base._0024gZc(p1, p2, p3);
+		for (int i = 0; i < p3.Count; i++)
 		{
-			property_t property_t2 = _1.get_Item(i);
+			property_t property_t2 = p3.get_Item(i);
 			if (property_t2.name == "DoneWithinFrame" && property_t2.value == "true")
 			{
 				m_bDoneWithinFrame = true;
@@ -81,21 +81,21 @@ public class DecoratorLoop : DecoratorCount
 		}
 	}
 
-	public int _0024Qe(Agent _1)
+	public int _0024Qe(Agent p1)
 	{
-		return base._0024ezc(_1);
+		return base._0024zZc(p1);
 	}
 
-	public override bool _0024NYc(Agent _1, BehaviorTask _1)
+	public override bool _0024IZc(Agent p1, BehaviorTask p2)
 	{
-		if (!(_1._0024rD() is DecoratorLoop))
+		if (!(p2._0024rD() is DecoratorLoop))
 		{
 			return false;
 		}
-		return base._0024NYc(_1, _1);
+		return base._0024IZc(p1, p2);
 	}
 
-	protected override BehaviorTask _0024MYc()
+	protected override BehaviorTask _0024HZc()
 	{
 		return new DecoratorLoopTask();
 	}

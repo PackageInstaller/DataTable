@@ -97,33 +97,33 @@ public class SoulAbyssNewHardUIController : UIControllerBase
 		m_currencyCtrl.Init(0, null);
 		m_buffDescPanelPosAdjust = m_buffDescPanelStateCtrl.gameObject.AddComponent<PopWindowPositionAdjustComponent>();
 		m_buffDescPanelPosAdjust.Init(new Vector2(0f, 1.2f));
-		ShowOrHideBuffDescPanel(false, true);
+		ShowOrHideBuffDescPanel(p1: false, p2: true);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(AbyssChallengeRoundInfo _1, int _1, bool _1)
+	public void UpdatePanel(AbyssChallengeRoundInfo p1, int p2, bool p3)
 	{
 		m_currencyCtrl.Refresh();
-		ConfigDataAbysslChallengeHalfPartInfo configDataAbysslChallengeHalfPartInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeHalfPartInfo(_1);
-		m_firstHalfButtonStateCtrl.SetToUIStateExtra(configDataAbysslChallengeHalfPartInfo.IsFirstHalf ? "Selected" : "Unselected", _1: false, _1);
-		m_lastHalfButtonStateCtrl.SetToUIStateExtra(configDataAbysslChallengeHalfPartInfo.IsFirstHalf ? "Unselected" : "Selected", _1: false, _1);
+		ConfigDataAbysslChallengeHalfPartInfo configDataAbysslChallengeHalfPartInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeHalfPartInfo(p2);
+		m_firstHalfButtonStateCtrl.SetToUIStateExtra(configDataAbysslChallengeHalfPartInfo.IsFirstHalf ? "Selected" : "Unselected", p2: false, p3);
+		m_lastHalfButtonStateCtrl.SetToUIStateExtra(configDataAbysslChallengeHalfPartInfo.IsFirstHalf ? "Unselected" : "Selected", p2: false, p3);
 		ConfigDataAbysslChallengeBattleSceneInfo configDataAbysslChallengeBattleSceneInfo = null;
 		if (configDataAbysslChallengeHalfPartInfo.IsFirstHalf)
 		{
-			m_panelStateCtrl.SetToUIStateExtra("FirstHalf", _1: false, _1);
-			m_firstHalfPanelCtrl.UpdatePanel(_1);
-			ConfigDataAbysslChallengeBattlePoolInfo configDataAbysslChallengeBattlePoolInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattlePoolInfo(_1.FirstBattlePoolId);
+			m_panelStateCtrl.SetToUIStateExtra("FirstHalf", p2: false, p3);
+			m_firstHalfPanelCtrl.UpdatePanel(p1);
+			ConfigDataAbysslChallengeBattlePoolInfo configDataAbysslChallengeBattlePoolInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattlePoolInfo(p1.FirstBattlePoolId);
 			configDataAbysslChallengeBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattleSceneInfo(configDataAbysslChallengeBattlePoolInfo.BattleSceneId);
 		}
 		else
 		{
-			m_panelStateCtrl.SetToUIStateExtra("SecondHalf", _1: false, _1);
-			m_lastHalfPanelCtrl.UpdatePanel(_1);
-			configDataAbysslChallengeBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattleSceneInfo(_1.SecondBattleSceneId);
+			m_panelStateCtrl.SetToUIStateExtra("SecondHalf", p2: false, p3);
+			m_lastHalfPanelCtrl.UpdatePanel(p1);
+			configDataAbysslChallengeBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeBattleSceneInfo(p1.SecondBattleSceneId);
 		}
 		if (configDataAbysslChallengeBattleSceneInfo != null)
 		{
@@ -131,28 +131,28 @@ public class SoulAbyssNewHardUIController : UIControllerBase
 			ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)configDataAbysslChallengeBattleSceneInfo.MonsterSignActor.GetValueSafely(0, ActorSign.ActorSign_Unknow));
 			m_bossActorSignImage.sprite = AssetUtility.GetSprite(configDataActorSignInfo.NormalSignIconPath);
 		}
-		UpdateTime(_1);
+		UpdateTime(p1);
 	}
 
-	private void UpdateTime(AbyssChallengeRoundInfo _1)
+	private void UpdateTime(AbyssChallengeRoundInfo p1)
 	{
-		m_refreshTimeText.SetTextSafely(UIUtility.TimeSpanToString2(_1.EndTime - GameStaticVar.playerContext.GetCurrServerTime()) + ConfigDataUtils._0024nGb(StringTableId.StringTableId_RefreshAfterwards));
+		m_refreshTimeText.SetTextSafely(UIUtility.TimeSpanToString2(p1.EndTime - GameStaticVar.playerContext.GetCurrServerTime()) + ConfigDataUtils._0024thb(StringTableId.StringTableId_RefreshAfterwards));
 	}
 
-	public void UpdateBuffDescPanel(int _1, GameObject _1)
+	public void UpdateBuffDescPanel(int p1, GameObject p2)
 	{
-		ConfigDataAbysslChallengeAchieveAssistInfo configDataAbysslChallengeAchieveAssistInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeAchieveAssistInfo(_1);
+		ConfigDataAbysslChallengeAchieveAssistInfo configDataAbysslChallengeAchieveAssistInfo = ConfigDataLoader.Instance.GetConfigDataAbysslChallengeAchieveAssistInfo(p1);
 		if (configDataAbysslChallengeAchieveAssistInfo != null)
 		{
 			m_buffDescImage.sprite = AssetUtility.GetSprite(configDataAbysslChallengeAchieveAssistInfo.Icon);
 			m_buffDescText.SetTextSafely($"「{configDataAbysslChallengeAchieveAssistInfo.AssistName}」{configDataAbysslChallengeAchieveAssistInfo.AssistDesc}");
 		}
-		m_buffDescPanelPosAdjust.AdjustPosition(_1);
-		ShowOrHideBuffDescPanel(true, false);
+		m_buffDescPanelPosAdjust.AdjustPosition(p2);
+		ShowOrHideBuffDescPanel(p1: true, p2: false);
 	}
 
-	public void ShowOrHideBuffDescPanel(bool _1, bool _1)
+	public void ShowOrHideBuffDescPanel(bool p1, bool p2)
 	{
-		m_buffDescPanelStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1);
+		m_buffDescPanelStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2);
 	}
 }

@@ -55,13 +55,13 @@ public sealed class ProBattleRecordBanPickExtraInfo : IMessage<ProBattleRecordBa
 	}
 
 	[DebuggerNonUserCode]
-	public ProBattleRecordBanPickExtraInfo(ProBattleRecordBanPickExtraInfo _1)
+	public ProBattleRecordBanPickExtraInfo(ProBattleRecordBanPickExtraInfo p1)
 		: this()
 	{
-		PlayerCharInfoList_ = _1.PlayerCharInfoList_.Clone();
-		BanPickCmdList_ = _1.BanPickCmdList_.Clone();
-		GradeInfos_ = _1.GradeInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PlayerCharInfoList_ = p1.PlayerCharInfoList_.Clone();
+		BanPickCmdList_ = p1.BanPickCmdList_.Clone();
+		GradeInfos_ = p1.GradeInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -71,35 +71,35 @@ public sealed class ProBattleRecordBanPickExtraInfo : IMessage<ProBattleRecordBa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBattleRecordBanPickExtraInfo);
+		return Equals(p1 as ProBattleRecordBanPickExtraInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBattleRecordBanPickExtraInfo _1)
+	public bool Equals(ProBattleRecordBanPickExtraInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!PlayerCharInfoList_.Equals(_1.PlayerCharInfoList_))
+		if (!PlayerCharInfoList_.Equals(p1.PlayerCharInfoList_))
 		{
 			return false;
 		}
-		if (!BanPickCmdList_.Equals(_1.BanPickCmdList_))
+		if (!BanPickCmdList_.Equals(p1.BanPickCmdList_))
 		{
 			return false;
 		}
-		if (!GradeInfos_.Equals(_1.GradeInfos_))
+		if (!GradeInfos_.Equals(p1.GradeInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,14 +123,14 @@ public sealed class ProBattleRecordBanPickExtraInfo : IMessage<ProBattleRecordBa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		PlayerCharInfoList_.WriteTo(_1, _repeated_PlayerCharInfoList_codec);
-		BanPickCmdList_.WriteTo(_1, _repeated_BanPickCmdList_codec);
-		GradeInfos_.WriteTo(_1, _repeated_GradeInfos_codec);
+		PlayerCharInfoList_.WriteTo(p1, _repeated_PlayerCharInfoList_codec);
+		BanPickCmdList_.WriteTo(p1, _repeated_BanPickCmdList_codec);
+		GradeInfos_.WriteTo(p1, _repeated_GradeInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -149,36 +149,36 @@ public sealed class ProBattleRecordBanPickExtraInfo : IMessage<ProBattleRecordBa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBattleRecordBanPickExtraInfo _1)
+	public void MergeFrom(ProBattleRecordBanPickExtraInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			PlayerCharInfoList_.Add(_1.PlayerCharInfoList_);
-			BanPickCmdList_.Add(_1.BanPickCmdList_);
-			GradeInfos_.Add(_1.GradeInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			PlayerCharInfoList_.Add(p1.PlayerCharInfoList_);
+			BanPickCmdList_.Add(p1.BanPickCmdList_);
+			GradeInfos_.Add(p1.GradeInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				PlayerCharInfoList_.AddEntriesFrom(_1, _repeated_PlayerCharInfoList_codec);
+				PlayerCharInfoList_.AddEntriesFrom(p1, _repeated_PlayerCharInfoList_codec);
 				break;
 			case 18u:
-				BanPickCmdList_.AddEntriesFrom(_1, _repeated_BanPickCmdList_codec);
+				BanPickCmdList_.AddEntriesFrom(p1, _repeated_BanPickCmdList_codec);
 				break;
 			case 26u:
-				GradeInfos_.AddEntriesFrom(_1, _repeated_GradeInfos_codec);
+				GradeInfos_.AddEntriesFrom(p1, _repeated_GradeInfos_codec);
 				break;
 			}
 		}

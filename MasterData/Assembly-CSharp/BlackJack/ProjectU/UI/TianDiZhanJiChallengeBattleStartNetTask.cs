@@ -10,11 +10,11 @@ public class TianDiZhanJiChallengeBattleStartNetTask : TianDiZhanJiNetTaskBase<T
 
 	private IEnumerable<int> m_affixIds;
 
-	public TianDiZhanJiChallengeBattleStartNetTask(int _1, int _1, IEnumerable<int> _1)
+	public TianDiZhanJiChallengeBattleStartNetTask(int p1, int p2, IEnumerable<int> p3)
 	{
-		m_levelId = _1;
-		m_battleSceneLevel = _1;
-		m_affixIds = _1;
+		m_levelId = p1;
+		m_battleSceneLevel = p2;
+		m_affixIds = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -45,9 +45,9 @@ public class TianDiZhanJiChallengeBattleStartNetTask : TianDiZhanJiNetTaskBase<T
 		return result;
 	}
 
-	private void OnTianDiZhanJiChallengeBattleStart(int _1, int _1, int _1)
+	private void OnTianDiZhanJiChallengeBattleStart(int p1, int p2, int p3)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

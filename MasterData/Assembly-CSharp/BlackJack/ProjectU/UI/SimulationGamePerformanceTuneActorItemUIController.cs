@@ -29,12 +29,12 @@ public sealed class SimulationGamePerformanceTuneActorItemUIController : UIContr
 
 	public SimulationGameTuneTitleInfo TuneInfo { get; private set; }
 
-	public void UpdateItem(SimulationGameTuneTitleInfo _1, int _1)
+	public void UpdateItem(SimulationGameTuneTitleInfo p1, int p2)
 	{
-		TuneInfo = _1;
-		m_actorId = _1;
-		ConfigDataSimulationGameActorInfo configDataSimulationGameActorInfo = ConfigDataLoader.Instance.GetConfigDataSimulationGameActorInfo(_1);
-		isEmpty = configDataSimulationGameActorInfo == null || _1 == 0;
+		TuneInfo = p1;
+		m_actorId = p2;
+		ConfigDataSimulationGameActorInfo configDataSimulationGameActorInfo = ConfigDataLoader.Instance.GetConfigDataSimulationGameActorInfo(p2);
+		isEmpty = configDataSimulationGameActorInfo == null || p2 == 0;
 		m_stateCtrl.SetToUIStateExtra(isEmpty ? "Empty" : "Normal");
 		if (!isEmpty)
 		{
@@ -61,8 +61,8 @@ public sealed class SimulationGamePerformanceTuneActorItemUIController : UIContr
 		EventOnActorSlotClick?.Invoke(TuneInfo, m_actorId);
 	}
 
-	public void SetSlotIndex(int _1)
+	public void SetSlotIndex(int p1)
 	{
-		m_slotIndex = _1;
+		m_slotIndex = p1;
 	}
 }

@@ -105,15 +105,15 @@ public sealed class ConfigDataSixXuanXuTalismanTaskInfo : IMessage<ConfigDataSix
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSixXuanXuTalismanTaskInfo(ConfigDataSixXuanXuTalismanTaskInfo _1)
+	public ConfigDataSixXuanXuTalismanTaskInfo(ConfigDataSixXuanXuTalismanTaskInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TaskType_ = _1.TaskType_;
-		Params_ = _1.Params_.Clone();
-		ProgressScope_ = _1.ProgressScope_;
-		RestoreTiming_ = _1.RestoreTiming_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TaskType_ = p1.TaskType_;
+		Params_ = p1.Params_.Clone();
+		ProgressScope_ = p1.ProgressScope_;
+		RestoreTiming_ = p1.RestoreTiming_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,43 +123,43 @@ public sealed class ConfigDataSixXuanXuTalismanTaskInfo : IMessage<ConfigDataSix
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSixXuanXuTalismanTaskInfo);
+		return Equals(p1 as ConfigDataSixXuanXuTalismanTaskInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSixXuanXuTalismanTaskInfo _1)
+	public bool Equals(ConfigDataSixXuanXuTalismanTaskInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TaskType != _1.TaskType)
+		if (TaskType != p1.TaskType)
 		{
 			return false;
 		}
-		if (!Params_.Equals(_1.Params_))
+		if (!Params_.Equals(p1.Params_))
 		{
 			return false;
 		}
-		if (ProgressScope != _1.ProgressScope)
+		if (ProgressScope != p1.ProgressScope)
 		{
 			return false;
 		}
-		if (RestoreTiming != _1.RestoreTiming)
+		if (RestoreTiming != p1.RestoreTiming)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -197,32 +197,32 @@ public sealed class ConfigDataSixXuanXuTalismanTaskInfo : IMessage<ConfigDataSix
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TaskType != TalismanTaskType.TalismanTaskType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)TaskType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)TaskType);
 		}
-		Params_.WriteTo(_1, _repeated_Params_codec);
+		Params_.WriteTo(p1, _repeated_Params_codec);
 		if (ProgressScope != TalismanTaskProgressScope.TalismanTaskProgressScope_Unknow)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)ProgressScope);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)ProgressScope);
 		}
 		if (RestoreTiming != TalismanTaskRestoreTiming.TalismanTaskRestoreTiming_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)RestoreTiming);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)RestoreTiming);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -255,24 +255,24 @@ public sealed class ConfigDataSixXuanXuTalismanTaskInfo : IMessage<ConfigDataSix
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSixXuanXuTalismanTaskInfo _1)
+	public void MergeFrom(ConfigDataSixXuanXuTalismanTaskInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.TaskType != TalismanTaskType.TalismanTaskType_Unknow)
+		if (p1.TaskType != TalismanTaskType.TalismanTaskType_Unknow)
 		{
-			TaskType = _1.TaskType;
+			TaskType = p1.TaskType;
 		}
 		if (Params_ == CommonFields.DefaultInts)
 		{
 			Params_ = CommonFields.TempInts;
-			Params_.Add(_1.Params_);
+			Params_.Add(p1.Params_);
 			if (Params_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -284,42 +284,42 @@ public sealed class ConfigDataSixXuanXuTalismanTaskInfo : IMessage<ConfigDataSix
 		}
 		else
 		{
-			Params_.Add(_1.Params_);
+			Params_.Add(p1.Params_);
 		}
-		if (_1.ProgressScope != TalismanTaskProgressScope.TalismanTaskProgressScope_Unknow)
+		if (p1.ProgressScope != TalismanTaskProgressScope.TalismanTaskProgressScope_Unknow)
 		{
-			ProgressScope = _1.ProgressScope;
+			ProgressScope = p1.ProgressScope;
 		}
-		if (_1.RestoreTiming != TalismanTaskRestoreTiming.TalismanTaskRestoreTiming_None)
+		if (p1.RestoreTiming != TalismanTaskRestoreTiming.TalismanTaskRestoreTiming_None)
 		{
-			RestoreTiming = _1.RestoreTiming;
+			RestoreTiming = p1.RestoreTiming;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				TaskType_ = (TalismanTaskType)_1.ReadEnum();
+				TaskType_ = (TalismanTaskType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (Params_ == CommonFields.DefaultInts)
 				{
 					Params_ = CommonFields.TempInts;
-					Params_.AddEntriesFrom(_1, _repeated_Params_codec);
+					Params_.AddEntriesFrom(p1, _repeated_Params_codec);
 					if (Params_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -331,14 +331,14 @@ public sealed class ConfigDataSixXuanXuTalismanTaskInfo : IMessage<ConfigDataSix
 				}
 				else
 				{
-					Params_.AddEntriesFrom(_1, _repeated_Params_codec);
+					Params_.AddEntriesFrom(p1, _repeated_Params_codec);
 				}
 				break;
 			case 40u:
-				ProgressScope_ = (TalismanTaskProgressScope)_1.ReadEnum();
+				ProgressScope_ = (TalismanTaskProgressScope)p1.ReadEnum();
 				break;
 			case 48u:
-				RestoreTiming_ = (TalismanTaskRestoreTiming)_1.ReadEnum();
+				RestoreTiming_ = (TalismanTaskRestoreTiming)p1.ReadEnum();
 				break;
 			}
 		}

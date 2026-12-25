@@ -279,7 +279,7 @@ public sealed class ConfigDataFaBaoChallengeLevelInfo : IMessage<ConfigDataFaBao
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFaBaoChallengeLevelInfo()
@@ -287,26 +287,26 @@ public sealed class ConfigDataFaBaoChallengeLevelInfo : IMessage<ConfigDataFaBao
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFaBaoChallengeLevelInfo(ConfigDataFaBaoChallengeLevelInfo _1)
+	public ConfigDataFaBaoChallengeLevelInfo(ConfigDataFaBaoChallengeLevelInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LevelDifficulty_ = _1.LevelDifficulty_;
-		LevelNumber_ = _1.LevelNumber_;
-		UnlockDay_ = _1.UnlockDay_;
-		FaBaoId_ = _1.FaBaoId_;
-		FaBaoLevel_ = _1.FaBaoLevel_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		FirstEnergySuccess_ = _1.FirstEnergySuccess_;
-		EnergySuccess_ = _1.EnergySuccess_;
-		FirstCharacterExpReward_ = _1.FirstCharacterExpReward_;
-		CharacterExpReward_ = _1.CharacterExpReward_;
-		FirstPlayerExp_ = _1.FirstPlayerExp_;
-		PlayerExp_ = _1.PlayerExp_;
-		Monsters_ = _1.Monsters_.Clone();
-		MonsterSkills_ = _1.MonsterSkills_.Clone();
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LevelDifficulty_ = p1.LevelDifficulty_;
+		LevelNumber_ = p1.LevelNumber_;
+		UnlockDay_ = p1.UnlockDay_;
+		FaBaoId_ = p1.FaBaoId_;
+		FaBaoLevel_ = p1.FaBaoLevel_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		FirstEnergySuccess_ = p1.FirstEnergySuccess_;
+		EnergySuccess_ = p1.EnergySuccess_;
+		FirstCharacterExpReward_ = p1.FirstCharacterExpReward_;
+		CharacterExpReward_ = p1.CharacterExpReward_;
+		FirstPlayerExp_ = p1.FirstPlayerExp_;
+		PlayerExp_ = p1.PlayerExp_;
+		Monsters_ = p1.Monsters_.Clone();
+		MonsterSkills_ = p1.MonsterSkills_.Clone();
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -316,87 +316,87 @@ public sealed class ConfigDataFaBaoChallengeLevelInfo : IMessage<ConfigDataFaBao
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFaBaoChallengeLevelInfo);
+		return Equals(p1 as ConfigDataFaBaoChallengeLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFaBaoChallengeLevelInfo _1)
+	public bool Equals(ConfigDataFaBaoChallengeLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (LevelDifficulty != _1.LevelDifficulty)
+		if (LevelDifficulty != p1.LevelDifficulty)
 		{
 			return false;
 		}
-		if (LevelNumber != _1.LevelNumber)
+		if (LevelNumber != p1.LevelNumber)
 		{
 			return false;
 		}
-		if (UnlockDay != _1.UnlockDay)
+		if (UnlockDay != p1.UnlockDay)
 		{
 			return false;
 		}
-		if (FaBaoId != _1.FaBaoId)
+		if (FaBaoId != p1.FaBaoId)
 		{
 			return false;
 		}
-		if (FaBaoLevel != _1.FaBaoLevel)
+		if (FaBaoLevel != p1.FaBaoLevel)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (FirstEnergySuccess != _1.FirstEnergySuccess)
+		if (FirstEnergySuccess != p1.FirstEnergySuccess)
 		{
 			return false;
 		}
-		if (EnergySuccess != _1.EnergySuccess)
+		if (EnergySuccess != p1.EnergySuccess)
 		{
 			return false;
 		}
-		if (FirstCharacterExpReward != _1.FirstCharacterExpReward)
+		if (FirstCharacterExpReward != p1.FirstCharacterExpReward)
 		{
 			return false;
 		}
-		if (CharacterExpReward != _1.CharacterExpReward)
+		if (CharacterExpReward != p1.CharacterExpReward)
 		{
 			return false;
 		}
-		if (FirstPlayerExp != _1.FirstPlayerExp)
+		if (FirstPlayerExp != p1.FirstPlayerExp)
 		{
 			return false;
 		}
-		if (PlayerExp != _1.PlayerExp)
+		if (PlayerExp != p1.PlayerExp)
 		{
 			return false;
 		}
-		if (!Monsters_.Equals(_1.Monsters_))
+		if (!Monsters_.Equals(p1.Monsters_))
 		{
 			return false;
 		}
-		if (!MonsterSkills_.Equals(_1.MonsterSkills_))
+		if (!MonsterSkills_.Equals(p1.MonsterSkills_))
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -475,83 +475,83 @@ public sealed class ConfigDataFaBaoChallengeLevelInfo : IMessage<ConfigDataFaBao
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (LevelDifficulty != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LevelDifficulty);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LevelDifficulty);
 		}
 		if (LevelNumber != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(LevelNumber);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(LevelNumber);
 		}
 		if (UnlockDay != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(UnlockDay);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(UnlockDay);
 		}
 		if (FaBaoId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(FaBaoId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(FaBaoId);
 		}
 		if (FaBaoLevel != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(FaBaoLevel);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(FaBaoLevel);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (FirstEnergySuccess != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(FirstEnergySuccess);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(FirstEnergySuccess);
 		}
 		if (EnergySuccess != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(EnergySuccess);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(EnergySuccess);
 		}
 		if (FirstCharacterExpReward != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(FirstCharacterExpReward);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(FirstCharacterExpReward);
 		}
 		if (CharacterExpReward != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(CharacterExpReward);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(CharacterExpReward);
 		}
 		if (FirstPlayerExp != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(FirstPlayerExp);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(FirstPlayerExp);
 		}
 		if (PlayerExp != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(PlayerExp);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(PlayerExp);
 		}
-		Monsters_.WriteTo(_1, _repeated_Monsters_codec);
-		MonsterSkills_.WriteTo(_1, _repeated_MonsterSkills_codec);
+		Monsters_.WriteTo(p1, _repeated_Monsters_codec);
+		MonsterSkills_.WriteTo(p1, _repeated_MonsterSkills_codec);
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(138, 1);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(138, 1);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -625,68 +625,68 @@ public sealed class ConfigDataFaBaoChallengeLevelInfo : IMessage<ConfigDataFaBao
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFaBaoChallengeLevelInfo _1)
+	public void MergeFrom(ConfigDataFaBaoChallengeLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.LevelDifficulty != 0)
+		if (p1.LevelDifficulty != 0)
 		{
-			LevelDifficulty = _1.LevelDifficulty;
+			LevelDifficulty = p1.LevelDifficulty;
 		}
-		if (_1.LevelNumber != 0)
+		if (p1.LevelNumber != 0)
 		{
-			LevelNumber = _1.LevelNumber;
+			LevelNumber = p1.LevelNumber;
 		}
-		if (_1.UnlockDay != 0)
+		if (p1.UnlockDay != 0)
 		{
-			UnlockDay = _1.UnlockDay;
+			UnlockDay = p1.UnlockDay;
 		}
-		if (_1.FaBaoId != 0)
+		if (p1.FaBaoId != 0)
 		{
-			FaBaoId = _1.FaBaoId;
+			FaBaoId = p1.FaBaoId;
 		}
-		if (_1.FaBaoLevel != 0)
+		if (p1.FaBaoLevel != 0)
 		{
-			FaBaoLevel = _1.FaBaoLevel;
+			FaBaoLevel = p1.FaBaoLevel;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.FirstEnergySuccess != 0)
+		if (p1.FirstEnergySuccess != 0)
 		{
-			FirstEnergySuccess = _1.FirstEnergySuccess;
+			FirstEnergySuccess = p1.FirstEnergySuccess;
 		}
-		if (_1.EnergySuccess != 0)
+		if (p1.EnergySuccess != 0)
 		{
-			EnergySuccess = _1.EnergySuccess;
+			EnergySuccess = p1.EnergySuccess;
 		}
-		if (_1.FirstCharacterExpReward != 0)
+		if (p1.FirstCharacterExpReward != 0)
 		{
-			FirstCharacterExpReward = _1.FirstCharacterExpReward;
+			FirstCharacterExpReward = p1.FirstCharacterExpReward;
 		}
-		if (_1.CharacterExpReward != 0)
+		if (p1.CharacterExpReward != 0)
 		{
-			CharacterExpReward = _1.CharacterExpReward;
+			CharacterExpReward = p1.CharacterExpReward;
 		}
-		if (_1.FirstPlayerExp != 0)
+		if (p1.FirstPlayerExp != 0)
 		{
-			FirstPlayerExp = _1.FirstPlayerExp;
+			FirstPlayerExp = p1.FirstPlayerExp;
 		}
-		if (_1.PlayerExp != 0)
+		if (p1.PlayerExp != 0)
 		{
-			PlayerExp = _1.PlayerExp;
+			PlayerExp = p1.PlayerExp;
 		}
 		if (Monsters_ == CommonFields.DefaultInts)
 		{
 			Monsters_ = CommonFields.TempInts;
-			Monsters_.Add(_1.Monsters_);
+			Monsters_.Add(p1.Monsters_);
 			if (Monsters_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -698,12 +698,12 @@ public sealed class ConfigDataFaBaoChallengeLevelInfo : IMessage<ConfigDataFaBao
 		}
 		else
 		{
-			Monsters_.Add(_1.Monsters_);
+			Monsters_.Add(p1.Monsters_);
 		}
 		if (MonsterSkills_ == CommonFields.DefaultInts)
 		{
 			MonsterSkills_ = CommonFields.TempInts;
-			MonsterSkills_.Add(_1.MonsterSkills_);
+			MonsterSkills_.Add(p1.MonsterSkills_);
 			if (MonsterSkills_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -715,71 +715,71 @@ public sealed class ConfigDataFaBaoChallengeLevelInfo : IMessage<ConfigDataFaBao
 		}
 		else
 		{
-			MonsterSkills_.Add(_1.MonsterSkills_);
+			MonsterSkills_.Add(p1.MonsterSkills_);
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				LevelDifficulty = _1.ReadInt32();
+				LevelDifficulty = p1.ReadInt32();
 				break;
 			case 32u:
-				LevelNumber = _1.ReadInt32();
+				LevelNumber = p1.ReadInt32();
 				break;
 			case 40u:
-				UnlockDay = _1.ReadInt32();
+				UnlockDay = p1.ReadInt32();
 				break;
 			case 48u:
-				FaBaoId = _1.ReadInt32();
+				FaBaoId = p1.ReadInt32();
 				break;
 			case 56u:
-				FaBaoLevel = _1.ReadInt32();
+				FaBaoLevel = p1.ReadInt32();
 				break;
 			case 64u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 72u:
-				FirstEnergySuccess = _1.ReadInt32();
+				FirstEnergySuccess = p1.ReadInt32();
 				break;
 			case 80u:
-				EnergySuccess = _1.ReadInt32();
+				EnergySuccess = p1.ReadInt32();
 				break;
 			case 88u:
-				FirstCharacterExpReward = _1.ReadInt32();
+				FirstCharacterExpReward = p1.ReadInt32();
 				break;
 			case 96u:
-				CharacterExpReward = _1.ReadInt32();
+				CharacterExpReward = p1.ReadInt32();
 				break;
 			case 104u:
-				FirstPlayerExp = _1.ReadInt32();
+				FirstPlayerExp = p1.ReadInt32();
 				break;
 			case 112u:
-				PlayerExp = _1.ReadInt32();
+				PlayerExp = p1.ReadInt32();
 				break;
 			case 120u:
 			case 122u:
 				if (Monsters_ == CommonFields.DefaultInts)
 				{
 					Monsters_ = CommonFields.TempInts;
-					Monsters_.AddEntriesFrom(_1, _repeated_Monsters_codec);
+					Monsters_.AddEntriesFrom(p1, _repeated_Monsters_codec);
 					if (Monsters_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -791,7 +791,7 @@ public sealed class ConfigDataFaBaoChallengeLevelInfo : IMessage<ConfigDataFaBao
 				}
 				else
 				{
-					Monsters_.AddEntriesFrom(_1, _repeated_Monsters_codec);
+					Monsters_.AddEntriesFrom(p1, _repeated_Monsters_codec);
 				}
 				break;
 			case 128u:
@@ -799,7 +799,7 @@ public sealed class ConfigDataFaBaoChallengeLevelInfo : IMessage<ConfigDataFaBao
 				if (MonsterSkills_ == CommonFields.DefaultInts)
 				{
 					MonsterSkills_ = CommonFields.TempInts;
-					MonsterSkills_.AddEntriesFrom(_1, _repeated_MonsterSkills_codec);
+					MonsterSkills_.AddEntriesFrom(p1, _repeated_MonsterSkills_codec);
 					if (MonsterSkills_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -811,11 +811,11 @@ public sealed class ConfigDataFaBaoChallengeLevelInfo : IMessage<ConfigDataFaBao
 				}
 				else
 				{
-					MonsterSkills_.AddEntriesFrom(_1, _repeated_MonsterSkills_codec);
+					MonsterSkills_.AddEntriesFrom(p1, _repeated_MonsterSkills_codec);
 				}
 				break;
 			case 138u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -40,21 +40,21 @@ public class GDTribulationGroupLevelsUIUIController : UIControllerBase
 		m_itemPool.Setup(m_levelItemPrefab, m_levelItemRoot);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1, int _1)
+	public void UpdatePanel(int p1, int p2)
 	{
-		ConfigDataGDTribulation3DSceneItemInfo configDataGDTribulation3DSceneItemInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulation3DSceneItemInfo(_1);
+		ConfigDataGDTribulation3DSceneItemInfo configDataGDTribulation3DSceneItemInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulation3DSceneItemInfo(p2);
 		if (configDataGDTribulation3DSceneItemInfo == null)
 		{
 			return;
 		}
 		m_titleText.SetTextSafely(configDataGDTribulation3DSceneItemInfo.Name);
 		m_descText.SetTextSafely(configDataGDTribulation3DSceneItemInfo.Desc1);
-		int num = 0;
+		int p3 = 0;
 		foreach (int levelId in configDataGDTribulation3DSceneItemInfo.LevelIds)
 		{
 			ConfigDataGDTribulationLevelInfo configDataGDTribulationLevelInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationLevelInfo(levelId);
@@ -62,8 +62,8 @@ public class GDTribulationGroupLevelsUIUIController : UIControllerBase
 			{
 				continue;
 			}
-			GDTribulationGroupLevelItemUIUIController gDTribulationGroupLevelItemUIUIController = m_itemPool.Refresh(num++, out var _2);
-			if (_2)
+			GDTribulationGroupLevelItemUIUIController gDTribulationGroupLevelItemUIUIController = m_itemPool.Refresh(p3++, out var p4);
+			if (p4)
 			{
 				gDTribulationGroupLevelItemUIUIController.SetButtonClickListener("m_battleButton", (UIControllerBase uIControllerBase) =>
 				{
@@ -76,22 +76,22 @@ public class GDTribulationGroupLevelsUIUIController : UIControllerBase
 			}
 			gDTribulationGroupLevelItemUIUIController.UpdateView(configDataGDTribulationLevelInfo);
 		}
-		m_itemPool.DeactiveFrom(num);
+		m_itemPool.DeactiveFrom(p3);
 	}
 
-	private void OnBattleButtonClick(GDTribulationGroupLevelItemUIUIController _1)
+	private void OnBattleButtonClick(GDTribulationGroupLevelItemUIUIController p1)
 	{
 		if (OnBattleClick != null)
 		{
-			OnBattleClick(_1.LevelInfo);
+			OnBattleClick(p1.LevelInfo);
 		}
 	}
 
-	private void OnAchieveButtonClick(GDTribulationGroupLevelItemUIUIController _1)
+	private void OnAchieveButtonClick(GDTribulationGroupLevelItemUIUIController p1)
 	{
 		if (OnAchieveClick != null)
 		{
-			OnAchieveClick(_1.LevelInfo);
+			OnAchieveClick(p1.LevelInfo);
 		}
 	}
 }

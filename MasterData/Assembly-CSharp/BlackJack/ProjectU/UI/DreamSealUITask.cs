@@ -10,7 +10,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class DreamSealUITask(string _1) : UITask(typeof(DreamSealUITask).Name)
+public sealed class DreamSealUITask(string p1) : UITask(typeof(DreamSealUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -43,15 +43,15 @@ public sealed class DreamSealUITask(string _1) : UITask(typeof(DreamSealUITask).
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static DreamSealUITask StartUITask(UIIntent _1, Action _1, Action _1 = null)
+	public static DreamSealUITask StartUITask(UIIntent p1, Action p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(DreamSealUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is DreamSealUITask dreamSealUITask))
+		UIIntentReturnable p4 = new UIIntentReturnable(p1, typeof(DreamSealUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p4, p2: true, p3: false, p3) is DreamSealUITask dreamSealUITask))
 		{
 			Debug.LogError("start DreamSealUITask error! ");
 			return null;
 		}
-		dreamSealUITask.m_onClose = _1;
+		dreamSealUITask.m_onClose = p2;
 		return dreamSealUITask;
 	}
 
@@ -79,14 +79,14 @@ public sealed class DreamSealUITask(string _1) : UITask(typeof(DreamSealUITask).
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.ShowOverview();
 	}
 
-	private void OnClose(UIControllerBase _1)
+	private void OnClose(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
@@ -97,36 +97,36 @@ public sealed class DreamSealUITask(string _1) : UITask(typeof(DreamSealUITask).
 		});
 	}
 
-	private void OnExplain(UIControllerBase _1)
+	private void OnExplain(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Halloween);
 	}
 
-	private void OnRecGroupReward(int _1, int _1, List<BagItem> _1)
+	private void OnRecGroupReward(int p1, int p2, List<BagItem> p3)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 			return;
 		}
-		if (_1.Count > 0)
+		if (p3.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p3);
 		}
 		if (m_mainCtrl != null && m_mainCtrl.isActiveAndEnabled)
 		{
-			m_mainCtrl.UpdateGroupState(_1);
+			m_mainCtrl.UpdateGroupState(p2);
 		}
 	}
 
-	private void OnRecBattleStart(int _1, int _1)
+	private void OnRecBattleStart(int p1, int p2)
 	{
-		ConfigDataHalloweenLevel configDataHalloweenLevel = ConfigDataLoader.Instance.GetConfigDataHalloweenLevel(_1);
+		ConfigDataHalloweenLevel configDataHalloweenLevel = ConfigDataLoader.Instance.GetConfigDataHalloweenLevel(p2);
 		if (configDataHalloweenLevel != null && !UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SectionLock, configDataHalloweenLevel.BattleSceneId))
 		{
-			if (_1 != 0)
+			if (p1 != 0)
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_1);
+				CommonUtility.ShowErrorCodeStringInfo(p1);
 			}
 			else
 			{

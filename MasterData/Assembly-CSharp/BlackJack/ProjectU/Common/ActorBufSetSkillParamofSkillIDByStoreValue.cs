@@ -5,72 +5,72 @@ using ProjectU.LogicBase.Common;
 
 namespace BlackJack.ProjectU.Common;
 
-public class ActorBufSetSkillParamofSkillIDByStoreValue(int _1, ConfigDataActorBufInfo _1, int _1, int _1) : ActorBufTriggerable(_1, _1, _1, _1), IActorBufStoreValue
+public class ActorBufSetSkillParamofSkillIDByStoreValue(int p1, ConfigDataActorBufInfo p2, int p3, int p4) : ActorBufTriggerable(p1, p2, p3, p4), IActorBufStoreValue
 {
 	protected readonly ActorBufStoreValue m_bufStoreValue = new ActorBufStoreValue();
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		if (!(m_owner._0024RgC(BufFuncType.BufFuncType_StoreValueofSpecialActorSkillParamImm).FirstOrDefault() is ActorBufStoreValueofSpecialActorSkillParamImm actorBufStoreValueofSpecialActorSkillParamImm) || actorBufStoreValueofSpecialActorSkillParamImm._0024PS() != _0024wK())
+		if (!(m_owner._0024NhC(BufFuncType.BufFuncType_StoreValueofSpecialActorSkillParamImm).FirstOrDefault() is ActorBufStoreValueofSpecialActorSkillParamImm actorBufStoreValueofSpecialActorSkillParamImm) || actorBufStoreValueofSpecialActorSkillParamImm._0024QS() != _0024wK())
 		{
 			return;
 		}
-		ActorSkillBase actorSkillBase = _0024tR();
+		ActorSkillBase actorSkillBase = _0024uR();
 		if (actorSkillBase != null)
 		{
-			int num = actorBufStoreValueofSpecialActorSkillParamImm._0024QS();
+			int num = actorBufStoreValueofSpecialActorSkillParamImm._0024RS();
 			if (num == 0)
-			{
-				num = _0024TR();
-			}
-			else if (num < _0024uR())
-			{
-				num = _0024uR();
-			}
-			else if (num > _0024UR())
 			{
 				num = _0024UR();
 			}
+			else if (num < _0024vR())
+			{
+				num = _0024vR();
+			}
+			else if (num > _0024VR())
+			{
+				num = _0024VR();
+			}
 			Fix64 fix = new Fix64(num) / Formula.Fix64_10000;
 			m_bufStoreValue.m_storeValue5 = (float)fix;
-			actorSkillBase._0024TeA(_0024wR(), num);
+			actorSkillBase._0024yeA(_0024xR(), num);
 		}
 	}
 
-	public override void _0024IkC(BattleActorChar _1)
+	public override void _0024glC(BattleActorChar p1)
 	{
-		base._0024IkC(_1);
-		_0024tkC();
+		base._0024glC(p1);
+		_0024QlC();
 	}
 
-	public override void _0024CKC(BattleActorChar _1)
+	public override void _0024aLC(BattleActorChar p1)
 	{
-		_0024sR();
+		_0024tR();
 	}
 
-	public void _0024sR()
+	public void _0024tR()
 	{
-		ActorBufBase actorBufBase = m_owner._0024mgC(_0024vR());
+		ActorBufBase actorBufBase = m_owner._0024ihC(_0024wR());
 		if (actorBufBase != null)
 		{
-			m_owner._0024rab(m_owner, actorBufBase, _0024NmC());
+			m_owner._0024VAb(m_owner, actorBufBase, _0024lnC());
 		}
 	}
 
-	private int _0024SR()
+	private int _0024TR()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	private ActorSkillBase _0024tR()
+	private ActorSkillBase _0024uR()
 	{
-		int num = _0024SR();
-		ActorSkillBase actorSkillBase = m_owner._0024thC(num);
+		int p = _0024TR();
+		ActorSkillBase actorSkillBase = m_owner._0024piC(p);
 		if (actorSkillBase != null)
 		{
 			return actorSkillBase;
 		}
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(num);
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p);
 		if (configDataSkillInfo != null)
 		{
 			if (configDataSkillInfo.SkillSwap > 0)
@@ -78,8 +78,8 @@ public class ActorBufSetSkillParamofSkillIDByStoreValue(int _1, ConfigDataActorB
 				ConfigDataSkillSwapInfo configDataSkillSwapInfo = ConfigDataLoader.Instance.GetConfigDataSkillSwapInfo(configDataSkillInfo.SkillSwap);
 				if (configDataSkillSwapInfo != null)
 				{
-					actorSkillBase = m_owner._0024thC(configDataSkillSwapInfo.SwapSkill);
-					DebugUtility._0024qdb("ActorBufSetSkillParamofSkillIDByStoreValue use swap skill:{0}", configDataSkillSwapInfo.SwapSkill);
+					actorSkillBase = m_owner._0024piC(configDataSkillSwapInfo.SwapSkill);
+					DebugUtility._0024VDb("ActorBufSetSkillParamofSkillIDByStoreValue use swap skill:{0}", configDataSkillSwapInfo.SwapSkill);
 				}
 			}
 			else if (configDataSkillInfo.SkillSwapList.Count > 0)
@@ -89,10 +89,10 @@ public class ActorBufSetSkillParamofSkillIDByStoreValue(int _1, ConfigDataActorB
 					ConfigDataSkillSwapInfo configDataSkillSwapInfo2 = ConfigDataLoader.Instance.GetConfigDataSkillSwapInfo(skillSwap);
 					if (configDataSkillSwapInfo2 != null)
 					{
-						actorSkillBase = m_owner._0024thC(configDataSkillSwapInfo2.SwapSkill);
+						actorSkillBase = m_owner._0024piC(configDataSkillSwapInfo2.SwapSkill);
 						if (actorSkillBase != null)
 						{
-							DebugUtility._0024qdb("ActorBufSetSkillParamofSkillIDByStoreValue use swap skill list:{0}", skillSwap);
+							DebugUtility._0024VDb("ActorBufSetSkillParamofSkillIDByStoreValue use swap skill list:{0}", skillSwap);
 							break;
 						}
 					}
@@ -102,27 +102,27 @@ public class ActorBufSetSkillParamofSkillIDByStoreValue(int _1, ConfigDataActorB
 		return actorSkillBase;
 	}
 
-	private int _0024TR()
+	private int _0024UR()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	private int _0024uR()
+	private int _0024vR()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	private int _0024UR()
+	private int _0024VR()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	private int _0024vR()
+	private int _0024wR()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	private int _0024VR()
+	private int _0024WR()
 	{
 		if (m_confInfo.FuncParams.Count >= 6)
 		{
@@ -131,9 +131,9 @@ public class ActorBufSetSkillParamofSkillIDByStoreValue(int _1, ConfigDataActorB
 		return 0;
 	}
 
-	private PropertiesId _0024wR()
+	private PropertiesId _0024xR()
 	{
-		return _0024VR() switch
+		return _0024WR() switch
 		{
 			1 => PropertiesId.PropertiesId_SkillDamagePropAddParam1, 
 			3 => PropertiesId.PropertiesId_SkillDamagePropAddParam3, 
@@ -142,19 +142,19 @@ public class ActorBufSetSkillParamofSkillIDByStoreValue(int _1, ConfigDataActorB
 		};
 	}
 
-	public ActorBufStoreValue _0024NmC()
+	public ActorBufStoreValue _0024lnC()
 	{
 		return m_bufStoreValue;
 	}
 
-	public override void _0024SkC(ActorBufBase _1)
+	public override void _0024qlC(ActorBufBase p1)
 	{
-		base._0024SkC(_1);
-		if (_1 is ActorBufSetSkillParamofSkillIDByStoreValue actorBufSetSkillParamofSkillIDByStoreValue)
+		base._0024qlC(p1);
+		if (p1 is ActorBufSetSkillParamofSkillIDByStoreValue actorBufSetSkillParamofSkillIDByStoreValue)
 		{
-			m_bufStoreValue._0024Ys(actorBufSetSkillParamofSkillIDByStoreValue.m_bufStoreValue);
+			m_bufStoreValue._0024Zs(actorBufSetSkillParamofSkillIDByStoreValue.m_bufStoreValue);
 		}
-		int num = _0024vR();
-		this._0024hU(num);
+		int p2 = _0024wR();
+		this._0024IU(p2);
 	}
 }

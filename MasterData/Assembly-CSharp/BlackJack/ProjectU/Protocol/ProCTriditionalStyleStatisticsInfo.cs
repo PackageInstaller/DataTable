@@ -129,16 +129,16 @@ public sealed class ProCTriditionalStyleStatisticsInfo : IMessage<ProCTriditiona
 	}
 
 	[DebuggerNonUserCode]
-	public ProCTriditionalStyleStatisticsInfo(ProCTriditionalStyleStatisticsInfo _1)
+	public ProCTriditionalStyleStatisticsInfo(ProCTriditionalStyleStatisticsInfo p1)
 		: this()
 	{
-		TotalWave_ = _1.TotalWave_;
-		ExploreLevel_ = _1.ExploreLevel_;
-		WeaponBufNum_ = _1.WeaponBufNum_;
-		SecretItemBufNum_ = _1.SecretItemBufNum_;
-		HighLevelBufNum_ = _1.HighLevelBufNum_;
-		TotalScore_ = _1.TotalScore_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TotalWave_ = p1.TotalWave_;
+		ExploreLevel_ = p1.ExploreLevel_;
+		WeaponBufNum_ = p1.WeaponBufNum_;
+		SecretItemBufNum_ = p1.SecretItemBufNum_;
+		HighLevelBufNum_ = p1.HighLevelBufNum_;
+		TotalScore_ = p1.TotalScore_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ProCTriditionalStyleStatisticsInfo : IMessage<ProCTriditiona
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCTriditionalStyleStatisticsInfo);
+		return Equals(p1 as ProCTriditionalStyleStatisticsInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCTriditionalStyleStatisticsInfo _1)
+	public bool Equals(ProCTriditionalStyleStatisticsInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TotalWave != _1.TotalWave)
+		if (TotalWave != p1.TotalWave)
 		{
 			return false;
 		}
-		if (ExploreLevel != _1.ExploreLevel)
+		if (ExploreLevel != p1.ExploreLevel)
 		{
 			return false;
 		}
-		if (WeaponBufNum != _1.WeaponBufNum)
+		if (WeaponBufNum != p1.WeaponBufNum)
 		{
 			return false;
 		}
-		if (SecretItemBufNum != _1.SecretItemBufNum)
+		if (SecretItemBufNum != p1.SecretItemBufNum)
 		{
 			return false;
 		}
-		if (HighLevelBufNum != _1.HighLevelBufNum)
+		if (HighLevelBufNum != p1.HighLevelBufNum)
 		{
 			return false;
 		}
-		if (TotalScore != _1.TotalScore)
+		if (TotalScore != p1.TotalScore)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ProCTriditionalStyleStatisticsInfo : IMessage<ProCTriditiona
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TotalWave != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(TotalWave);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(TotalWave);
 		}
 		if (ExploreLevel != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ExploreLevel);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ExploreLevel);
 		}
 		if (WeaponBufNum != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(WeaponBufNum);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(WeaponBufNum);
 		}
 		if (SecretItemBufNum != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(SecretItemBufNum);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(SecretItemBufNum);
 		}
 		if (HighLevelBufNum != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(HighLevelBufNum);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(HighLevelBufNum);
 		}
 		if (TotalScore != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(TotalScore);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(TotalScore);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ProCTriditionalStyleStatisticsInfo : IMessage<ProCTriditiona
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCTriditionalStyleStatisticsInfo _1)
+	public void MergeFrom(ProCTriditionalStyleStatisticsInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TotalWave != 0)
+			if (p1.TotalWave != 0)
 			{
-				TotalWave = _1.TotalWave;
+				TotalWave = p1.TotalWave;
 			}
-			if (_1.ExploreLevel != 0)
+			if (p1.ExploreLevel != 0)
 			{
-				ExploreLevel = _1.ExploreLevel;
+				ExploreLevel = p1.ExploreLevel;
 			}
-			if (_1.WeaponBufNum != 0)
+			if (p1.WeaponBufNum != 0)
 			{
-				WeaponBufNum = _1.WeaponBufNum;
+				WeaponBufNum = p1.WeaponBufNum;
 			}
-			if (_1.SecretItemBufNum != 0)
+			if (p1.SecretItemBufNum != 0)
 			{
-				SecretItemBufNum = _1.SecretItemBufNum;
+				SecretItemBufNum = p1.SecretItemBufNum;
 			}
-			if (_1.HighLevelBufNum != 0)
+			if (p1.HighLevelBufNum != 0)
 			{
-				HighLevelBufNum = _1.HighLevelBufNum;
+				HighLevelBufNum = p1.HighLevelBufNum;
 			}
-			if (_1.TotalScore != 0)
+			if (p1.TotalScore != 0)
 			{
-				TotalScore = _1.TotalScore;
+				TotalScore = p1.TotalScore;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				TotalWave = _1.ReadInt32();
+				TotalWave = p1.ReadInt32();
 				break;
 			case 16u:
-				ExploreLevel = _1.ReadInt32();
+				ExploreLevel = p1.ReadInt32();
 				break;
 			case 24u:
-				WeaponBufNum = _1.ReadInt32();
+				WeaponBufNum = p1.ReadInt32();
 				break;
 			case 32u:
-				SecretItemBufNum = _1.ReadInt32();
+				SecretItemBufNum = p1.ReadInt32();
 				break;
 			case 40u:
-				HighLevelBufNum = _1.ReadInt32();
+				HighLevelBufNum = p1.ReadInt32();
 				break;
 			case 48u:
-				TotalScore = _1.ReadInt32();
+				TotalScore = p1.ReadInt32();
 				break;
 			}
 		}

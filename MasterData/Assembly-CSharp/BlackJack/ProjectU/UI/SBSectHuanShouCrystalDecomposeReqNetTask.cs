@@ -9,9 +9,9 @@ public class SBSectHuanShouCrystalDecomposeReqNetTask : PeakArenaNetTaskBase<SBS
 
 	public List<BagItem> productItems { get; private set; }
 
-	public SBSectHuanShouCrystalDecomposeReqNetTask(List<long> _1)
+	public SBSectHuanShouCrystalDecomposeReqNetTask(List<long> p1)
 	{
-		decomposeCrystalInsIds = _1;
+		decomposeCrystalInsIds = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,10 +31,10 @@ public class SBSectHuanShouCrystalDecomposeReqNetTask : PeakArenaNetTaskBase<SBS
 		m_playerContext.EventOnSBSectHuanShouCrystalDecomposeAck -= OnDecomposeAck;
 	}
 
-	private void OnDecomposeAck(int _1, List<long> _1, List<BagItem> _1)
+	private void OnDecomposeAck(int p1, List<long> p2, List<BagItem> p3)
 	{
-		Result = _1;
-		productItems = _1;
+		Result = p1;
+		productItems = p3;
 		OnTransactionComplete();
 	}
 }

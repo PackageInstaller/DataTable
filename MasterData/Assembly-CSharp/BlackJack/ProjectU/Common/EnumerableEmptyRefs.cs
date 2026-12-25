@@ -38,6 +38,8 @@ public static class EnumerableEmptyRefs
 
 	public static readonly List<BattleGrid> EmptyGrids = new List<BattleGrid>();
 
+	public static readonly Dictionary<BattleActorChar, BattleGrid> EmptyActorLandingDestinations = new Dictionary<BattleActorChar, BattleGrid>();
+
 	public static readonly CliqueType[] EmptyCliques = new CliqueType[0];
 
 	public static readonly CharacterEquipInstanceInfo[] EmptyEquips = new CharacterEquipInstanceInfo[0];

@@ -5,196 +5,196 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class RelicBattleDataContainerBase : IRelicBattleDataContainerBase
 {
-	private RelicBattleDataSectionBase _0024cSb;
+	private RelicBattleDataSectionBase _0024YSb;
 
-	public virtual void _0024vED(RelicBattleDataSectionBase _1)
+	public virtual void _0024xFD(RelicBattleDataSectionBase p1)
 	{
-		_0024cSb = _1;
+		_0024YSb = p1;
 	}
 
-	public IEnumerable<RelicBattleEntryInfo> _0024PEE()
+	public IEnumerable<RelicBattleEntryInfo> _0024ggE()
 	{
-		foreach (KeyValuePair<int, RelicBattleEntryInfo> entryInfo in _0024cSb.m_entryInfos)
+		foreach (KeyValuePair<int, RelicBattleEntryInfo> entryInfo in _0024YSb.m_entryInfos)
 		{
 			yield return entryInfo.Value;
 		}
 	}
 
-	public RelicBattleEntryInfo _0024qEE(int _1)
+	public RelicBattleEntryInfo _0024GgE(int p1)
 	{
-		if (_0024cSb.m_entryInfos.TryGetValue(_1, out var value))
+		if (_0024YSb.m_entryInfos.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
 		return null;
 	}
 
-	public void _0024QEE(int _1)
+	public void _0024hgE(int p1)
 	{
-		if (_0024cSb.m_entryInfos.Remove(_1))
+		if (_0024YSb.m_entryInfos.Remove(p1))
 		{
-			_0024cSb._0024uGd();
+			_0024YSb._0024wHd();
 		}
 	}
 
-	public RelicBattleEntryInfo _0024rEE(int _1, DateTime _1, DateTime _1)
+	public RelicBattleEntryInfo _0024HgE(int p1, DateTime p2, DateTime p3)
 	{
-		RelicBattleEntryInfo relicBattleEntryInfo = _0024qEE(_1);
+		RelicBattleEntryInfo relicBattleEntryInfo = _0024GgE(p1);
 		if (relicBattleEntryInfo != null)
 		{
 			return relicBattleEntryInfo;
 		}
-		relicBattleEntryInfo = new RelicBattleEntryInfo(_1);
-		relicBattleEntryInfo.StartTime = _1;
-		relicBattleEntryInfo.EndTime = _1;
-		_0024cSb.m_entryInfos.set_Item(_1, relicBattleEntryInfo);
-		_0024cSb._0024uGd();
+		relicBattleEntryInfo = new RelicBattleEntryInfo(p1);
+		relicBattleEntryInfo.StartTime = p2;
+		relicBattleEntryInfo.EndTime = p3;
+		_0024YSb.m_entryInfos.set_Item(p1, relicBattleEntryInfo);
+		_0024YSb._0024wHd();
 		return relicBattleEntryInfo;
 	}
 
-	public RelicBattleEntryInfo _0024REE(int _1, DateTime _1, DateTime _1)
+	public RelicBattleEntryInfo _0024igE(int p1, DateTime p2, DateTime p3)
 	{
-		RelicBattleEntryInfo relicBattleEntryInfo = _0024qEE(_1);
+		RelicBattleEntryInfo relicBattleEntryInfo = _0024GgE(p1);
 		if (relicBattleEntryInfo != null)
 		{
 			return relicBattleEntryInfo;
 		}
-		relicBattleEntryInfo = new RelicBattleEntryInfo(_1);
-		relicBattleEntryInfo.StartTime = _1;
-		relicBattleEntryInfo.EndTime = _1;
+		relicBattleEntryInfo = new RelicBattleEntryInfo(p1);
+		relicBattleEntryInfo.StartTime = p2;
+		relicBattleEntryInfo.EndTime = p3;
 		relicBattleEntryInfo.HisTotalDamageRank = 0;
 		relicBattleEntryInfo.HisDamageRank = 0;
 		relicBattleEntryInfo.HisSkillRank = 0;
-		_0024cSb.m_entryInfos.set_Item(_1, relicBattleEntryInfo);
-		_0024cSb._0024uGd();
+		_0024YSb.m_entryInfos.set_Item(p1, relicBattleEntryInfo);
+		_0024YSb._0024wHd();
 		return relicBattleEntryInfo;
 	}
 
-	public RelicBattleLevelInfo _0024sEE(int _1, int _1, bool _1 = true)
+	public RelicBattleLevelInfo _0024IgE(int p1, int p2, bool p3 = true)
 	{
-		RelicBattleEntryInfo relicBattleEntryInfo = _0024qEE(_1);
+		RelicBattleEntryInfo relicBattleEntryInfo = _0024GgE(p1);
 		if (relicBattleEntryInfo == null)
 		{
 			return null;
 		}
 		RelicBattleLevelInfo value = null;
-		if (!relicBattleEntryInfo.LevelInfos.TryGetValue(_1, out value) && _1)
+		if (!relicBattleEntryInfo.LevelInfos.TryGetValue(p2, out value) && p3)
 		{
-			value = new RelicBattleLevelInfo(_1);
+			value = new RelicBattleLevelInfo(p2);
 			relicBattleEntryInfo.LevelInfos.set_Item(value.LevelId, value);
-			_0024cSb._0024uGd();
+			_0024YSb._0024wHd();
 		}
 		return value;
 	}
 
-	public void _0024SEE(int _1, RelicBattleLevelRecordInfo _1)
+	public void _0024jgE(int p1, RelicBattleLevelRecordInfo p2)
 	{
-		if (_1 != null)
+		if (p2 != null)
 		{
-			RelicBattleLevelInfo relicBattleLevelInfo = _0024sEE(_1, _1.LevelId);
+			RelicBattleLevelInfo relicBattleLevelInfo = _0024IgE(p1, p2.LevelId);
 			if (!relicBattleLevelInfo.FirstPass)
 			{
 				relicBattleLevelInfo.FirstPass = true;
 			}
-			relicBattleLevelInfo.BattleRecordInfo = _1;
-			_0024cSb._0024uGd();
+			relicBattleLevelInfo.BattleRecordInfo = p2;
+			_0024YSb._0024wHd();
 		}
 	}
 
-	public void _0024tEE(int _1, int _1)
+	public void _0024JgE(int p1, int p2)
 	{
-		RelicBattleLevelInfo relicBattleLevelInfo = _0024sEE(_1, _1);
+		RelicBattleLevelInfo relicBattleLevelInfo = _0024IgE(p1, p2);
 		if (!relicBattleLevelInfo.FirstPass)
 		{
 			relicBattleLevelInfo.FirstPass = true;
-			_0024cSb._0024uGd();
+			_0024YSb._0024wHd();
 		}
 	}
 
-	public void _0024TEE(int _1, int _1)
+	public void _0024kgE(int p1, int p2)
 	{
-		RelicBattleLevelInfo relicBattleLevelInfo = _0024sEE(_1, _1, _1: false);
+		RelicBattleLevelInfo relicBattleLevelInfo = _0024IgE(p1, p2, p3: false);
 		if (relicBattleLevelInfo != null && relicBattleLevelInfo.BattleRecordInfo != null)
 		{
 			relicBattleLevelInfo.BattleRecordInfo = null;
-			_0024cSb._0024uGd();
+			_0024YSb._0024wHd();
 		}
 	}
 
-	public void _0024uEE(int _1, int _1, int _1)
+	public void _0024KgE(int p1, int p2, int p3)
 	{
-		if (_1 > 0)
+		if (p3 > 0)
 		{
-			RelicBattleEntryInfo relicBattleEntryInfo = _0024qEE(_1);
+			RelicBattleEntryInfo relicBattleEntryInfo = _0024GgE(p1);
 			if (relicBattleEntryInfo != null)
 			{
-				relicBattleEntryInfo.HisTotalDamage.set_Item(_1, _1);
-				_0024cSb._0024uGd();
+				relicBattleEntryInfo.HisTotalDamage.set_Item(p2, p3);
+				_0024YSb._0024wHd();
 			}
 		}
 	}
 
-	public void _0024UEE(int _1, int _1, int _1)
+	public void _0024lgE(int p1, int p2, int p3)
 	{
-		if (_1 > 0)
+		if (p3 > 0)
 		{
-			RelicBattleEntryInfo relicBattleEntryInfo = _0024qEE(_1);
+			RelicBattleEntryInfo relicBattleEntryInfo = _0024GgE(p1);
 			if (relicBattleEntryInfo != null)
 			{
-				relicBattleEntryInfo.HisDamage.set_Item(_1, _1);
-				_0024cSb._0024uGd();
+				relicBattleEntryInfo.HisDamage.set_Item(p2, p3);
+				_0024YSb._0024wHd();
 			}
 		}
 	}
 
-	public void _0024vEE(int _1, int _1)
+	public void _0024LgE(int p1, int p2)
 	{
-		if (_1 > 0)
+		if (p2 > 0)
 		{
-			RelicBattleEntryInfo relicBattleEntryInfo = _0024qEE(_1);
+			RelicBattleEntryInfo relicBattleEntryInfo = _0024GgE(p1);
 			if (relicBattleEntryInfo != null)
 			{
-				relicBattleEntryInfo.HisDamageRankCharId = _1;
-				_0024cSb._0024uGd();
+				relicBattleEntryInfo.HisDamageRankCharId = p2;
+				_0024YSb._0024wHd();
 			}
 		}
 	}
 
-	public void _0024VEE(int _1, int _1, int _1)
+	public void _0024mgE(int p1, int p2, int p3)
 	{
-		if (_1 > 0)
+		if (p3 > 0)
 		{
-			RelicBattleEntryInfo relicBattleEntryInfo = _0024qEE(_1);
+			RelicBattleEntryInfo relicBattleEntryInfo = _0024GgE(p1);
 			if (relicBattleEntryInfo != null)
 			{
-				relicBattleEntryInfo.HisSkillDamage.set_Item(_1, _1);
-				_0024cSb._0024uGd();
+				relicBattleEntryInfo.HisSkillDamage.set_Item(p2, p3);
+				_0024YSb._0024wHd();
 			}
 		}
 	}
 
-	public void _0024wEE(int _1, int _1)
+	public void _0024MgE(int p1, int p2)
 	{
-		if (_1 > 0)
+		if (p2 > 0)
 		{
-			RelicBattleEntryInfo relicBattleEntryInfo = _0024qEE(_1);
+			RelicBattleEntryInfo relicBattleEntryInfo = _0024GgE(p1);
 			if (relicBattleEntryInfo != null)
 			{
-				relicBattleEntryInfo.HisSkillRankCharId = _1;
-				_0024cSb._0024uGd();
+				relicBattleEntryInfo.HisSkillRankCharId = p2;
+				_0024YSb._0024wHd();
 			}
 		}
 	}
 
-	public void _0024WEE(List<RelicBattleEntryRankInfo> _1)
+	public void _0024ngE(List<RelicBattleEntryRankInfo> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (RelicBattleEntryRankInfo item in _1)
+		foreach (RelicBattleEntryRankInfo item in p1)
 		{
-			RelicBattleEntryInfo relicBattleEntryInfo = _0024qEE(item.EntryId);
+			RelicBattleEntryInfo relicBattleEntryInfo = _0024GgE(item.EntryId);
 			if (relicBattleEntryInfo != null)
 			{
 				relicBattleEntryInfo.HisTotalDamageRank = item.HisTotalDamageRank;
@@ -202,6 +202,6 @@ public class RelicBattleDataContainerBase : IRelicBattleDataContainerBase
 				relicBattleEntryInfo.HisSkillRank = item.HisSkillRank;
 			}
 		}
-		_0024cSb._0024uGd();
+		_0024YSb._0024wHd();
 	}
 }

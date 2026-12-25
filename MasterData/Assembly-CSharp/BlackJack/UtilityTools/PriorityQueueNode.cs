@@ -13,18 +13,18 @@ public class PriorityQueueNode<TKey, TPriority> : IComparable<PriorityQueueNode<
 	{
 	}
 
-	public PriorityQueueNode(TKey _1, TPriority _1)
+	public PriorityQueueNode(TKey p1, TPriority p2)
 	{
-		Key = _1;
-		Priority = _1;
+		Key = p1;
+		Priority = p2;
 	}
 
-	public int CompareTo(PriorityQueueNode<TKey, TPriority> _1)
+	public int CompareTo(PriorityQueueNode<TKey, TPriority> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return -1;
 		}
-		return Priority.CompareTo(_1.Priority);
+		return Priority.CompareTo(p1.Priority);
 	}
 }

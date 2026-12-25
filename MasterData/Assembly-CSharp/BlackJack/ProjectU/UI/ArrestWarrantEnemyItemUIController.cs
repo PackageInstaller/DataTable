@@ -24,13 +24,13 @@ public class ArrestWarrantEnemyItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void SetInfo(BattleResultDataCollection.EnemyResultInfo _1)
+	public void SetInfo(BattleResultDataCollection.EnemyResultInfo p1)
 	{
-		Sprite sprite = AssetUtility.GetSprite(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.charId).GetCharacterHeadIconPath());
+		Sprite sprite = AssetUtility.GetSprite(ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.charId).GetCharacterHeadIconPath());
 		m_headGreyImage.sprite = sprite;
 		m_headNormalImage.sprite = sprite;
 		m_headGreyImage.enabled = false;
 		m_headNormalImage.enabled = true;
-		m_countText.text = _1.count.ToString();
+		m_countText.text = p1.count.ToString();
 	}
 }

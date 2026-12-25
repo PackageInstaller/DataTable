@@ -71,13 +71,13 @@ public sealed class ProCliqueChallengeSparringMatchInfo : IMessage<ProCliqueChal
 	}
 
 	[DebuggerNonUserCode]
-	public ProCliqueChallengeSparringMatchInfo(ProCliqueChallengeSparringMatchInfo _1)
+	public ProCliqueChallengeSparringMatchInfo(ProCliqueChallengeSparringMatchInfo p1)
 		: this()
 	{
-		RacingRewardIndex_ = _1.RacingRewardIndex_;
-		RacingPassTime_ = _1.RacingPassTime_;
-		RacingFastPassInfo_ = _1.RacingFastPassInfo_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		RacingRewardIndex_ = p1.RacingRewardIndex_;
+		RacingPassTime_ = p1.RacingPassTime_;
+		RacingFastPassInfo_ = p1.RacingFastPassInfo_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProCliqueChallengeSparringMatchInfo : IMessage<ProCliqueChal
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCliqueChallengeSparringMatchInfo);
+		return Equals(p1 as ProCliqueChallengeSparringMatchInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCliqueChallengeSparringMatchInfo _1)
+	public bool Equals(ProCliqueChallengeSparringMatchInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (RacingRewardIndex != _1.RacingRewardIndex)
+		if (RacingRewardIndex != p1.RacingRewardIndex)
 		{
 			return false;
 		}
-		if (RacingPassTime != _1.RacingPassTime)
+		if (RacingPassTime != p1.RacingPassTime)
 		{
 			return false;
 		}
-		if (!RacingFastPassInfo.Equals(_1.RacingFastPassInfo))
+		if (!RacingFastPassInfo.Equals(p1.RacingFastPassInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProCliqueChallengeSparringMatchInfo : IMessage<ProCliqueChal
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (RacingRewardIndex != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(RacingRewardIndex);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(RacingRewardIndex);
 		}
 		if (RacingPassTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(RacingPassTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(RacingPassTime);
 		}
-		RacingFastPassInfo_.WriteTo(_1, _map_RacingFastPassInfo_codec);
+		RacingFastPassInfo_.WriteTo(p1, _map_RacingFastPassInfo_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProCliqueChallengeSparringMatchInfo : IMessage<ProCliqueChal
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCliqueChallengeSparringMatchInfo _1)
+	public void MergeFrom(ProCliqueChallengeSparringMatchInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.RacingRewardIndex != 0)
+			if (p1.RacingRewardIndex != 0)
 			{
-				RacingRewardIndex = _1.RacingRewardIndex;
+				RacingRewardIndex = p1.RacingRewardIndex;
 			}
-			if (_1.RacingPassTime != 0L)
+			if (p1.RacingPassTime != 0L)
 			{
-				RacingPassTime = _1.RacingPassTime;
+				RacingPassTime = p1.RacingPassTime;
 			}
-			RacingFastPassInfo_.Add(_1.RacingFastPassInfo_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			RacingFastPassInfo_.Add(p1.RacingFastPassInfo_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				RacingRewardIndex = _1.ReadInt32();
+				RacingRewardIndex = p1.ReadInt32();
 				break;
 			case 16u:
-				RacingPassTime = _1.ReadInt64();
+				RacingPassTime = p1.ReadInt64();
 				break;
 			case 26u:
-				RacingFastPassInfo_.AddEntriesFrom(_1, _map_RacingFastPassInfo_codec);
+				RacingFastPassInfo_.AddEntriesFrom(p1, _map_RacingFastPassInfo_codec);
 				break;
 			}
 		}

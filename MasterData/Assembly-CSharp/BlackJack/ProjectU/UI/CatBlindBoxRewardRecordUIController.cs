@@ -39,7 +39,7 @@ public class CatBlindBoxRewardRecordUIController : UIControllerBase
 		m_itemPool.EventOnPoolObjectCreated -= OnRecordItemCreate;
 		m_itemPool.EventOnPoolObjectCreated += OnRecordItemCreate;
 		m_itemPool.CreatePools();
-		m_itemPrefabObj.SetActiveSafely(_1: false);
+		m_itemPrefabObj.SetActiveSafely(p2: false);
 		m_closeBtn.AddClickListener(OnClose);
 		m_blackBGBtn.AddClickListener(OnClose);
 	}
@@ -50,57 +50,57 @@ public class CatBlindBoxRewardRecordUIController : UIControllerBase
 		m_recordList.Clear();
 	}
 
-	public void Show(PrizePoolInfo _1)
+	public void Show(PrizePoolInfo p1)
 	{
-		FillContent(_1);
+		FillContent(p1);
 		m_rootStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void Switch(PrizePoolInfo _1)
+	public void Switch(PrizePoolInfo p1)
 	{
-		FillContent(_1);
+		FillContent(p1);
 	}
 
-	public void Close(Action _1)
+	public void Close(Action p1)
 	{
-		m_rootStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_rootStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void FillContent(PrizePoolInfo _1)
+	private void FillContent(PrizePoolInfo p1)
 	{
 		m_recordList.Clear();
-		m_recordList.AddRange(_1.PoolRewardRecords);
+		m_recordList.AddRange(p1.PoolRewardRecords);
 		m_recordList.Sort(recordSortor);
 		m_scrollView.totalCount = m_recordList.Count;
 		m_scrollView.RefillCells();
 	}
 
-	private void OnRecordItemCreate(string _1, GameObject _1)
+	private void OnRecordItemCreate(string p1, GameObject p2)
 	{
-		GameObjectUtility.AddControllerToGameObject<CatBlindBoxRewardRecordItemController>(_1).EventOnUIItemUpdate = OnRecordItemUpdate;
+		GameObjectUtility.AddControllerToGameObject<CatBlindBoxRewardRecordItemController>(p2).EventOnUIItemUpdate = OnRecordItemUpdate;
 	}
 
-	private void OnRecordItemUpdate(CatBlindBoxRewardRecordItemController _1)
+	private void OnRecordItemUpdate(CatBlindBoxRewardRecordItemController p1)
 	{
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			_1.UpdateView(m_recordList.GetValueSafely(_1.ItemIndex));
+			p1.UpdateView(m_recordList.GetValueSafely(p1.ItemIndex));
 		}
 	}
 
-	private int recordSortor(PrizeHistoryInfo _1, PrizeHistoryInfo _1)
+	private int recordSortor(PrizeHistoryInfo p1, PrizeHistoryInfo p2)
 	{
-		if (_1.RewardTime > _1.RewardTime)
+		if (p1.RewardTime > p2.RewardTime)
 		{
 			return -1;
 		}
-		if (_1.RewardTime == _1.RewardTime)
+		if (p1.RewardTime == p2.RewardTime)
 		{
 			return 0;
 		}

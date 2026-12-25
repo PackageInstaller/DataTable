@@ -20,9 +20,9 @@ public class MountainBattleBeforeSelectNetTask : ProjectUNetWorkTansactionTask
 
 	public List<BagItem> rewardList => m_rewardList;
 
-	public MountainBattleBeforeSelectNetTask(MountainBattleBeforeChoice _1)
+	public MountainBattleBeforeSelectNetTask(MountainBattleBeforeChoice p1)
 	{
-		m_choice = _1;
+		m_choice = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -53,12 +53,12 @@ public class MountainBattleBeforeSelectNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnMountainBattleBeforeSelect(int _1, bool _1, MountainBattleBeforeChoice _1, List<BagItem> _1)
+	private void OnMountainBattleBeforeSelect(int p1, bool p2, MountainBattleBeforeChoice p3, List<BagItem> p4)
 	{
-		m_result = _1;
-		m_isAngry = _1;
-		m_choice = _1;
-		m_rewardList = _1;
+		m_result = p1;
+		m_isAngry = p2;
+		m_choice = p3;
+		m_rewardList = p4;
 		OnTransactionComplete();
 	}
 }

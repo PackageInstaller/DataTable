@@ -28,9 +28,9 @@ public static class HuanShouUtils
 
 	private static List<SBSectHuanShouCrystalInstance> m_equipCrystals = new List<SBSectHuanShouCrystalInstance>();
 
-	public static string GetIconBgStr(int _1)
+	public static string GetIconBgStr(int p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			1 => HuanShouIconBgEvolve1, 
 			2 => HuanShouIconBgEvolve2, 
@@ -42,32 +42,32 @@ public static class HuanShouUtils
 
 	public static List<SBSectHuanShouPrefabInstance> GetValidPrefabLst()
 	{
-		List<SBSectHuanShouPrefabInstance> list = GameStaticVar.gamePlayer._0024Ude();
+		List<SBSectHuanShouPrefabInstance> list = GameStaticVar.gamePlayer._0024dEe();
 		List<SBSectHuanShouPrefabInstance> result = new List<SBSectHuanShouPrefabInstance>();
 		if (list != null && list.Count != 0)
 		{
-			result = list.FindAll((SBSectHuanShouPrefabInstance sBSectHuanShouPrefabInstance) => sBSectHuanShouPrefabInstance?._0024Yhc() ?? false);
+			result = list.FindAll((SBSectHuanShouPrefabInstance p1) => p1?._0024Mic() ?? false);
 		}
 		return result;
 	}
 
 	public static int GetEmptyPlateNum()
 	{
-		List<SBSectHuanShouPrefabInstance> list = GameStaticVar.gamePlayer._0024Ude();
+		List<SBSectHuanShouPrefabInstance> list = GameStaticVar.gamePlayer._0024dEe();
 		if (list != null && list.Count != 0)
 		{
-			list = list.FindAll((SBSectHuanShouPrefabInstance sBSectHuanShouPrefabInstance) => sBSectHuanShouPrefabInstance != null && sBSectHuanShouPrefabInstance._0024rme() == 0);
+			list = list.FindAll((SBSectHuanShouPrefabInstance p1) => p1 != null && p1._0024gNe() == 0);
 			return list.Count;
 		}
 		return 0;
 	}
 
-	public static bool CanSave(out int _1)
+	public static bool CanSave(out int p1)
 	{
-		_1 = 0;
+		p1 = 0;
 		for (int i = 0; i < 3; i++)
 		{
-			if (!GameStaticVar.gamePlayer._0024wde(i, out _1))
+			if (!GameStaticVar.gamePlayer._0024EEe(i, out p1))
 			{
 				return false;
 			}
@@ -75,10 +75,10 @@ public static class HuanShouUtils
 		return true;
 	}
 
-	public static bool CheckJieJinCanIn(bool _1 = false)
+	public static bool CheckJieJinCanIn(bool p1 = false)
 	{
 		bool flag = false;
-		foreach (SBSectHuanShouCrystalPlanInfo item in GameStaticVar.gamePlayer._0024ude())
+		foreach (SBSectHuanShouCrystalPlanInfo item in GameStaticVar.gamePlayer._0024CEe())
 		{
 			if (item != null && item.PlateId != 0)
 			{
@@ -86,16 +86,16 @@ public static class HuanShouUtils
 				break;
 			}
 		}
-		if (!flag & _1)
+		if (!flag & p1)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_HuanShouTip4);
 		}
 		return flag;
 	}
 
-	public static void SetRareImg(Image _1, SBSectHuanShouCrystalTermRarity _1)
+	public static void SetRareImg(Image p1, SBSectHuanShouCrystalTermRarity p2)
 	{
-		_1.sprite = AssetUtility.GetSprite(_1 switch
+		p1.sprite = AssetUtility.GetSprite(p2 switch
 		{
 			SBSectHuanShouCrystalTermRarity.SBSectHuanShouCrystalTermRarity_Tier1 => "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_N.png@Font_N", 
 			SBSectHuanShouCrystalTermRarity.SBSectHuanShouCrystalTermRarity_Tier2 => "Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Font/Font_R.png@Font_R", 
@@ -106,21 +106,21 @@ public static class HuanShouUtils
 		});
 	}
 
-	public static bool IsCrystalEquip(SBSectHuanShouCrystalInstance _1)
+	public static bool IsCrystalEquip(SBSectHuanShouCrystalInstance p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		foreach (SBSectHuanShouPrefabInstance item in GameStaticVar.gamePlayer._0024Ude())
+		foreach (SBSectHuanShouPrefabInstance item in GameStaticVar.gamePlayer._0024dEe())
 		{
 			if (item != null)
 			{
-				if (item._0024Rme().Contains(_1))
+				if (item._0024GNe().Contains(p1))
 				{
 					return true;
 				}
-				if (item._0024Rme().Find((SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance) => sBSectHuanShouCrystalInstance != null && sBSectHuanShouCrystalInstance._0024gme() == _1._0024gme()) != null)
+				if (item._0024GNe().Find((SBSectHuanShouCrystalInstance sBSectHuanShouCrystalInstance) => sBSectHuanShouCrystalInstance != null && sBSectHuanShouCrystalInstance._0024vne() == p1._0024vne()) != null)
 				{
 					return true;
 				}
@@ -129,22 +129,22 @@ public static class HuanShouUtils
 		return false;
 	}
 
-	public static string GetPrefabName(string _1, int _1)
+	public static string GetPrefabName(string p1, int p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
-			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouTip5), UIUtility.GetChineseNumbers(_1 + 1));
+			return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_HuanShouTip5), UIUtility.GetChineseNumbers(p2 + 1));
 		}
-		return _1;
+		return p1;
 	}
 
-	public static string GetPlanName(string _1, int _1)
+	public static string GetPlanName(string p1, int p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
-			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HuanShouTip7), UIUtility.GetChineseNumbers(_1 + 1));
+			return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_HuanShouTip7), UIUtility.GetChineseNumbers(p2 + 1));
 		}
-		return _1;
+		return p1;
 	}
 
 	public static int GetValidPlanIdx()
@@ -152,47 +152,47 @@ public static class HuanShouUtils
 		return 0;
 	}
 
-	public static bool CheckPlayerNameValid(string _1, out int _1)
+	public static bool CheckPlayerNameValid(string p1, out int p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
-			_1 = -9;
+			p2 = -9;
 			return false;
 		}
-		if (_1.IndexOf(" ") > -1)
+		if (p1.IndexOf(" ") > -1)
 		{
-			_1 = 2001;
+			p2 = 2001;
 			return false;
 		}
-		_1 = _1.Trim();
+		p1 = p1.Trim();
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_SBSectHuanShouNameMinLength);
-		if (_1.Length < configDataConfigableConstInt)
+		if (p1.Length < configDataConfigableConstInt)
 		{
-			_1 = 13626;
+			p2 = 13626;
 			return false;
 		}
 		int configDataConfigableConstInt2 = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_UpperLimitOfPlayerNameLength);
-		if (_1.Length > configDataConfigableConstInt2)
+		if (p1.Length > configDataConfigableConstInt2)
 		{
-			_1 = 13593;
+			p2 = 13593;
 			return false;
 		}
-		if (Singleton<SensitiveWordManager>.Default._0024ldb("", _1))
+		if (Singleton<SensitiveWordManager>.Default._0024QDb("", p1))
 		{
-			_1 = 13592;
+			p2 = 13592;
 			return false;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
-	public static ConfigDataSBSectHuanShouCrystalEvolutionInfo GetEvolveInfoCfg(ISBSectHuanShouCrystalInstance _1)
+	public static ConfigDataSBSectHuanShouCrystalEvolutionInfo GetEvolveInfoCfg(ISBSectHuanShouCrystalInstance p1)
 	{
-		if (_1 == null || _1._0024Fme() == null)
+		if (p1 == null || p1._0024Une() == null)
 		{
 			return null;
 		}
-		int valueSafely = _1._0024Fme().EvolutionData.GetValueSafely(_1._0024hme(), 0);
+		int valueSafely = p1._0024Une().EvolutionData.GetValueSafely(p1._0024wne(), 0);
 		if (valueSafely <= 0)
 		{
 			return null;
@@ -200,15 +200,15 @@ public static class HuanShouUtils
 		return ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalEvolutionInfo(valueSafely);
 	}
 
-	public static string GetCrystalCiTiaoDesc(SBSectHuanShouCrystalTermInfo _1)
+	public static string GetCrystalCiTiaoDesc(SBSectHuanShouCrystalTermInfo p1)
 	{
 		ConfigDataSBSectHuanShouCrystalTermEffectInfo configDataSBSectHuanShouCrystalTermEffectInfo = null;
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ConfigDataSBSectHuanShouCrystalTermInfo configDataSBSectHuanShouCrystalTermInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermInfo(_1.TermType);
+			ConfigDataSBSectHuanShouCrystalTermInfo configDataSBSectHuanShouCrystalTermInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermInfo(p1.TermType);
 			if (configDataSBSectHuanShouCrystalTermInfo != null)
 			{
-				configDataSBSectHuanShouCrystalTermEffectInfo = configDataSBSectHuanShouCrystalTermInfo.GetEffectInfoByRarity(_1.Rarity);
+				configDataSBSectHuanShouCrystalTermEffectInfo = configDataSBSectHuanShouCrystalTermInfo.GetEffectInfoByRarity(p1.Rarity);
 			}
 		}
 		if (configDataSBSectHuanShouCrystalTermEffectInfo == null)
@@ -218,9 +218,9 @@ public static class HuanShouUtils
 		return configDataSBSectHuanShouCrystalTermEffectInfo.Desc;
 	}
 
-	public static int GetCrystalCiTiaoSlotUnlockNeedStage(int _1)
+	public static int GetCrystalCiTiaoSlotUnlockNeedStage(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return 1;
 		}
@@ -228,7 +228,7 @@ public static class HuanShouUtils
 		for (int i = 1; i <= count; i++)
 		{
 			ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo configDataSBSectHuanShouCrystalEvolutionCommonInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalEvolutionCommonInfo(i);
-			if (configDataSBSectHuanShouCrystalEvolutionCommonInfo != null && configDataSBSectHuanShouCrystalEvolutionCommonInfo.UnLockAbilityIndex > _1)
+			if (configDataSBSectHuanShouCrystalEvolutionCommonInfo != null && configDataSBSectHuanShouCrystalEvolutionCommonInfo.UnLockAbilityIndex > p1)
 			{
 				return i + 1;
 			}
@@ -236,14 +236,14 @@ public static class HuanShouUtils
 		return int.MaxValue;
 	}
 
-	public static bool IsSnapSet(List<SBSectHuanShouSnapshotInfo> _1)
+	public static bool IsSnapSet(List<SBSectHuanShouSnapshotInfo> p1)
 	{
 		bool result = false;
-		_1.Clear();
+		p1.Clear();
 		for (int i = 0; i < 3; i++)
 		{
-			SBSectHuanShouSnapshotInfo sBSectHuanShouSnapshotInfo = GameStaticVar.gamePlayer._0024ede(i);
-			_1.Add(sBSectHuanShouSnapshotInfo);
+			SBSectHuanShouSnapshotInfo sBSectHuanShouSnapshotInfo = GameStaticVar.gamePlayer._0024Mee(i);
+			p1.Add(sBSectHuanShouSnapshotInfo);
 			if (sBSectHuanShouSnapshotInfo != null)
 			{
 				result = true;
@@ -256,27 +256,27 @@ public static class HuanShouUtils
 	{
 		bool flag = false;
 		flag = HuanShouHangUpUtil.CanTakeResourcePoint();
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_HuanShou_HangUp, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_HuanShou_HangUp, flag ? 1 : 0);
 		if (SBSectHomeUIUtil.IsInReward())
 		{
 			bool flag2 = false;
 			List<SBSectHuanShouSnapshotInfo> list = new List<SBSectHuanShouSnapshotInfo>();
 			for (int i = 0; i < 3; i++)
 			{
-				SBSectHuanShouSnapshotInfo sBSectHuanShouSnapshotInfo = GameStaticVar.gamePlayer._0024ede(i);
+				SBSectHuanShouSnapshotInfo sBSectHuanShouSnapshotInfo = GameStaticVar.gamePlayer._0024Mee(i);
 				list.Add(sBSectHuanShouSnapshotInfo);
 				if (sBSectHuanShouSnapshotInfo != null)
 				{
 					flag2 = true;
 				}
 			}
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_HuanShou_Save, (!flag2) ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_HuanShou_Save, (!flag2) ? 1 : 0);
 		}
 		else
 		{
-			Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_HuanShou_Save, 0);
+			Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_HuanShou_Save, 0);
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_Main_HuanShou_StarCry, IsCrystalGrowShowRedPoint() ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_Main_HuanShou_StarCry, IsCrystalGrowShowRedPoint() ? 1 : 0);
 	}
 
 	public static bool IsCrystalGrowShowRedPoint()
@@ -287,9 +287,9 @@ public static class HuanShouUtils
 		}
 		try
 		{
-			foreach (SBSectHuanShouCrystalInstance item in GameStaticVar.gamePlayer._0024MAD())
+			foreach (SBSectHuanShouCrystalInstance item in GameStaticVar.gamePlayer._0024OBD())
 			{
-				if (item != null && GameStaticVar.gamePlayer._0024Rde(item._0024gme(), out var _))
+				if (item != null && GameStaticVar.gamePlayer._0024aEe(item._0024vne(), out var _))
 				{
 					return true;
 				}
@@ -303,53 +303,53 @@ public static class HuanShouUtils
 		}
 	}
 
-	public static string GetSeasonLvName(int _1)
+	public static string GetSeasonLvName(int p1)
 	{
 		ConfigDataSelfBuildSectSeasonInfo curSeasonConfig = SBSectHomeUIUtil.GetCurSeasonConfig();
 		if (curSeasonConfig == null)
 		{
-			return _1.ToString();
+			return p1.ToString();
 		}
 		ConfigDataSBSectReputationSeasonInfo sBSectReputationSeasonInfo = ConfigDataSBSectReputationInfo.GetSBSectReputationSeasonInfo(curSeasonConfig.ID);
 		if (sBSectReputationSeasonInfo == null)
 		{
-			return _1.ToString();
+			return p1.ToString();
 		}
 		ConfigDataSBSectReputationInfo value = null;
-		if (!sBSectReputationSeasonInfo.ReputationLevelInfoMap.TryGetValue(_1, out value))
+		if (!sBSectReputationSeasonInfo.ReputationLevelInfoMap.TryGetValue(p1, out value))
 		{
-			return _1.ToString();
+			return p1.ToString();
 		}
-		return $"{ConfigDataUtils._0024MGb(value.NameStrKey)}·{ConfigDataUtils._0024MGb(value.LevelNameStrKey)}";
+		return $"{ConfigDataUtils._0024Shb(value.NameStrKey)}·{ConfigDataUtils._0024Shb(value.LevelNameStrKey)}";
 	}
 
-	public static bool IsActiveCondMatch(ActiveCondition _1, SBSectHuanShouCrystalPlanInfo _1)
+	public static bool IsActiveCondMatch(ActiveCondition p1, SBSectHuanShouCrystalPlanInfo p2)
 	{
-		if (ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(_1.PlateId) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(p2.PlateId) == null)
 		{
 			return false;
 		}
 		m_equipCrystals.Clear();
-		for (int i = 0; i < _1.SlotCrystalIdList.Count; i++)
+		for (int i = 0; i < p2.SlotCrystalIdList.Count; i++)
 		{
-			m_equipCrystals.Add(GameStaticVar.gamePlayer._0024Pde(_1.SlotCrystalIdList.get_Item(i)));
+			m_equipCrystals.Add(GameStaticVar.gamePlayer._0024yee(p2.SlotCrystalIdList.get_Item(i)));
 		}
-		switch (_1.Type)
+		switch (p1.Type)
 		{
 		case SBSectHuanShouCrystalPlateActiveConditionType.SBSectHuanShouCrystalPlateActiveConditionType_CrystalTypeAmount:
 		{
-			int p4 = _1.P1;
-			int p5 = _1.P2;
-			int p6 = _1.P3;
+			int p6 = p1.P1;
+			int p7 = p1.P2;
+			int p8 = p1.P3;
 			int num2 = 0;
 			for (int k = 0; k < m_equipCrystals.Count; k++)
 			{
-				if (m_equipCrystals.get_Item(k) != null && m_equipCrystals.get_Item(k)._0024Fme().Type == (SBSectHuanShouCrystalType)p4 && (p6 != 1 || k == 0) && (p6 != 2 || k != 0))
+				if (m_equipCrystals.get_Item(k) != null && m_equipCrystals.get_Item(k)._0024Une().Type == (SBSectHuanShouCrystalType)p6 && (p8 != 1 || k == 0) && (p8 != 2 || k != 0))
 				{
 					num2++;
 				}
 			}
-			if (num2 < p5)
+			if (num2 < p7)
 			{
 				return false;
 			}
@@ -357,18 +357,18 @@ public static class HuanShouUtils
 		}
 		case SBSectHuanShouCrystalPlateActiveConditionType.SBSectHuanShouCrystalPlateActiveConditionType_TotalElementAmount:
 		{
-			int p = _1.P1;
-			int p2 = _1.P2;
-			int p3 = _1.P3;
+			int p3 = p1.P1;
+			int p4 = p1.P2;
+			int p5 = p1.P3;
 			int num = 0;
 			for (int j = 0; j < m_equipCrystals.Count; j++)
 			{
-				if (m_equipCrystals.get_Item(j) != null && (p3 != 1 || j == 0) && (p3 != 2 || j != 0))
+				if (m_equipCrystals.get_Item(j) != null && (p5 != 1 || j == 0) && (p5 != 2 || j != 0))
 				{
-					num += m_equipCrystals.get_Item(j)._0024Ome((ActorSign)p);
+					num += m_equipCrystals.get_Item(j)._0024DNe((ActorSign)p3);
 				}
 			}
-			if (num < p2)
+			if (num < p4)
 			{
 				return false;
 			}
@@ -379,17 +379,17 @@ public static class HuanShouUtils
 		}
 	}
 
-	public static bool IsCrystalPlateActive(SBSectHuanShouCrystalPlanInfo _1)
+	public static bool IsCrystalPlateActive(SBSectHuanShouCrystalPlanInfo p1)
 	{
-		ConfigDataSBSectHuanShouCrystalPlateInfo configDataSBSectHuanShouCrystalPlateInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(_1.PlateId);
+		ConfigDataSBSectHuanShouCrystalPlateInfo configDataSBSectHuanShouCrystalPlateInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalPlateInfo(p1.PlateId);
 		if (configDataSBSectHuanShouCrystalPlateInfo == null)
 		{
 			return false;
 		}
 		m_equipCrystals.Clear();
-		for (int i = 0; i < _1.SlotCrystalIdList.Count; i++)
+		for (int i = 0; i < p1.SlotCrystalIdList.Count; i++)
 		{
-			m_equipCrystals.Add(GameStaticVar.gamePlayer._0024Pde(_1.SlotCrystalIdList.get_Item(i)));
+			m_equipCrystals.Add(GameStaticVar.gamePlayer._0024yee(p1.SlotCrystalIdList.get_Item(i)));
 		}
 		for (int j = 0; j < configDataSBSectHuanShouCrystalPlateInfo.FeatureActiveConditions.Count; j++)
 		{
@@ -397,18 +397,18 @@ public static class HuanShouUtils
 			{
 			case SBSectHuanShouCrystalPlateActiveConditionType.SBSectHuanShouCrystalPlateActiveConditionType_CrystalTypeAmount:
 			{
-				int p4 = configDataSBSectHuanShouCrystalPlateInfo.FeatureActiveConditions.get_Item(j).P1;
-				int p5 = configDataSBSectHuanShouCrystalPlateInfo.FeatureActiveConditions.get_Item(j).P2;
-				int p6 = configDataSBSectHuanShouCrystalPlateInfo.FeatureActiveConditions.get_Item(j).P3;
+				int p5 = configDataSBSectHuanShouCrystalPlateInfo.FeatureActiveConditions.get_Item(j).P1;
+				int p6 = configDataSBSectHuanShouCrystalPlateInfo.FeatureActiveConditions.get_Item(j).P2;
+				int p7 = configDataSBSectHuanShouCrystalPlateInfo.FeatureActiveConditions.get_Item(j).P3;
 				int num2 = 0;
 				for (int l = 0; l < m_equipCrystals.Count; l++)
 				{
-					if (m_equipCrystals.get_Item(l) != null && m_equipCrystals.get_Item(l)._0024Fme().Type == (SBSectHuanShouCrystalType)p4 && (p6 != 1 || l == 0) && (p6 != 2 || l != 0))
+					if (m_equipCrystals.get_Item(l) != null && m_equipCrystals.get_Item(l)._0024Une().Type == (SBSectHuanShouCrystalType)p5 && (p7 != 1 || l == 0) && (p7 != 2 || l != 0))
 					{
 						num2++;
 					}
 				}
-				if (num2 < p5)
+				if (num2 < p6)
 				{
 					return false;
 				}
@@ -416,18 +416,18 @@ public static class HuanShouUtils
 			}
 			case SBSectHuanShouCrystalPlateActiveConditionType.SBSectHuanShouCrystalPlateActiveConditionType_TotalElementAmount:
 			{
-				int p = configDataSBSectHuanShouCrystalPlateInfo.FeatureActiveConditions.get_Item(j).P1;
-				int p2 = configDataSBSectHuanShouCrystalPlateInfo.FeatureActiveConditions.get_Item(j).P2;
-				int p3 = configDataSBSectHuanShouCrystalPlateInfo.FeatureActiveConditions.get_Item(j).P3;
+				int p2 = configDataSBSectHuanShouCrystalPlateInfo.FeatureActiveConditions.get_Item(j).P1;
+				int p3 = configDataSBSectHuanShouCrystalPlateInfo.FeatureActiveConditions.get_Item(j).P2;
+				int p4 = configDataSBSectHuanShouCrystalPlateInfo.FeatureActiveConditions.get_Item(j).P3;
 				int num = 0;
 				for (int k = 0; k < m_equipCrystals.Count; k++)
 				{
-					if (m_equipCrystals.get_Item(k) != null && (p3 != 1 || k == 0) && (p3 != 2 || k != 0))
+					if (m_equipCrystals.get_Item(k) != null && (p4 != 1 || k == 0) && (p4 != 2 || k != 0))
 					{
-						num += m_equipCrystals.get_Item(k)._0024Ome((ActorSign)p);
+						num += m_equipCrystals.get_Item(k)._0024DNe((ActorSign)p2);
 					}
 				}
-				if (num < p2)
+				if (num < p3)
 				{
 					return false;
 				}
@@ -438,13 +438,13 @@ public static class HuanShouUtils
 		return true;
 	}
 
-	public static SBSectHuanShouCrystalTermRarity GetSBPlanRarity(SBSectHuanShouCrystalPlanInfo _1, int _1)
+	public static SBSectHuanShouCrystalTermRarity GetSBPlanRarity(SBSectHuanShouCrystalPlanInfo p1, int p2)
 	{
 		SBSectHuanShouCrystalTermRarity result = SBSectHuanShouCrystalTermRarity.SBSectHuanShouCrystalTermRarity_Tier1;
 		m_equipCrystals.Clear();
-		for (int i = 0; i < _1.SlotCrystalIdList.Count; i++)
+		for (int i = 0; i < p1.SlotCrystalIdList.Count; i++)
 		{
-			m_equipCrystals.Add(GameStaticVar.gamePlayer._0024Pde(_1.SlotCrystalIdList.get_Item(i)));
+			m_equipCrystals.Add(GameStaticVar.gamePlayer._0024yee(p1.SlotCrystalIdList.get_Item(i)));
 		}
 		foreach (SBSectHuanShouCrystalInstance equipCrystal in m_equipCrystals)
 		{
@@ -452,9 +452,9 @@ public static class HuanShouUtils
 			{
 				continue;
 			}
-			foreach (SBSectHuanShouCrystalTermInfo item in equipCrystal._0024Jme())
+			foreach (SBSectHuanShouCrystalTermInfo item in equipCrystal._0024Yne())
 			{
-				if (item != null && item.TermType == _1)
+				if (item != null && item.TermType == p2)
 				{
 					result = item.Rarity;
 					break;
@@ -464,115 +464,115 @@ public static class HuanShouUtils
 		return result;
 	}
 
-	public static void GetCombineTerms(List<KeyValuePair<int, int>> _1, ref List<Turple<int, int, int>> _1)
+	public static void GetCombineTerms(List<KeyValuePair<int, int>> p1, ref List<Turple<int, int, int>> p2)
 	{
-		_1.Clear();
-		foreach (KeyValuePair<int, int> item in _1)
+		p2.Clear();
+		foreach (KeyValuePair<int, int> item in p1)
 		{
 			ConfigDataSBSectHuanShouCrystalTermInfo conf = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermInfo(item.Key);
 			if (conf.TermFuncType == SBSectHuanShouCrystalTermFuncType.SBSectHuanShouCrystalTermFuncType_AddBuff)
 			{
-				_1.Add(new Turple<int, int, int>((int)conf.TermFuncType, item.Key, item.Value));
+				p2.Add(new Turple<int, int, int>((int)conf.TermFuncType, item.Key, item.Value));
 				continue;
 			}
-			Turple<int, int, int> turple = _1.Find((Turple<int, int, int> turple2) => turple2.Elem1 == (int)conf.TermFuncType);
+			Turple<int, int, int> turple = p2.Find((Turple<int, int, int> turple2) => turple2.Elem1 == (int)conf.TermFuncType);
 			if (turple != null)
 			{
 				turple.Elem3 += item.Value;
 			}
 			else
 			{
-				_1.Add(new Turple<int, int, int>((int)conf.TermFuncType, item.Key, item.Value));
+				p2.Add(new Turple<int, int, int>((int)conf.TermFuncType, item.Key, item.Value));
 			}
 		}
 	}
 
-	public static int GetElementValue(ActorSign _1, List<SBSectHuanShouCrystalInstance> _1)
+	public static int GetElementValue(ActorSign p1, List<SBSectHuanShouCrystalInstance> p2)
 	{
 		int num = 0;
-		foreach (SBSectHuanShouCrystalInstance item in _1)
+		foreach (SBSectHuanShouCrystalInstance item in p2)
 		{
 			if (item != null)
 			{
-				num += item._0024Ome(_1);
+				num += item._0024DNe(p1);
 			}
 		}
 		return num;
 	}
 
-	public static Fix64 GetBaseHp(List<SBSectHuanShouCrystalInstance> _1)
+	public static Fix64 GetBaseHp(List<SBSectHuanShouCrystalInstance> p1)
 	{
 		Fix64 zero = Fix64.Zero;
-		foreach (SBSectHuanShouCrystalInstance item in _1)
+		foreach (SBSectHuanShouCrystalInstance item in p1)
 		{
 			if (item != null)
 			{
-				zero += item._0024Lme();
+				zero += item._0024ANe();
 			}
 		}
 		return zero;
 	}
 
-	public static Fix64 GetBasePhyAtk(List<SBSectHuanShouCrystalInstance> _1)
+	public static Fix64 GetBasePhyAtk(List<SBSectHuanShouCrystalInstance> p1)
 	{
 		Fix64 zero = Fix64.Zero;
-		foreach (SBSectHuanShouCrystalInstance item in _1)
+		foreach (SBSectHuanShouCrystalInstance item in p1)
 		{
 			if (item != null)
 			{
-				zero += item._0024mme();
+				zero += item._0024bNe();
 			}
 		}
 		return zero;
 	}
 
-	public static Fix64 GetBasePhyDef(List<SBSectHuanShouCrystalInstance> _1)
+	public static Fix64 GetBasePhyDef(List<SBSectHuanShouCrystalInstance> p1)
 	{
 		Fix64 zero = Fix64.Zero;
-		foreach (SBSectHuanShouCrystalInstance item in _1)
+		foreach (SBSectHuanShouCrystalInstance item in p1)
 		{
 			if (item != null)
 			{
-				zero += item._0024Mme();
+				zero += item._0024BNe();
 			}
 		}
 		return zero;
 	}
 
-	public static Fix64 GetBaseMagAtk(List<SBSectHuanShouCrystalInstance> _1)
+	public static Fix64 GetBaseMagAtk(List<SBSectHuanShouCrystalInstance> p1)
 	{
 		Fix64 zero = Fix64.Zero;
-		foreach (SBSectHuanShouCrystalInstance item in _1)
+		foreach (SBSectHuanShouCrystalInstance item in p1)
 		{
 			if (item != null)
 			{
-				zero += item._0024nme();
+				zero += item._0024cNe();
 			}
 		}
 		return zero;
 	}
 
-	public static Fix64 GetBaseMagDef(List<SBSectHuanShouCrystalInstance> _1)
+	public static Fix64 GetBaseMagDef(List<SBSectHuanShouCrystalInstance> p1)
 	{
 		Fix64 zero = Fix64.Zero;
-		foreach (SBSectHuanShouCrystalInstance item in _1)
+		foreach (SBSectHuanShouCrystalInstance item in p1)
 		{
 			if (item != null)
 			{
-				zero += item._0024Nme();
+				zero += item._0024CNe();
 			}
 		}
 		return zero;
 	}
 
-	public static Fix64 GetBaseCrit(List<SBSectHuanShouCrystalInstance> _1)
+	public static Fix64 GetBaseCrit(List<SBSectHuanShouCrystalInstance> p1)
 	{
 		Fix64 zero = Fix64.Zero;
-		foreach (SBSectHuanShouCrystalInstance item in _1)
+		foreach (SBSectHuanShouCrystalInstance item in p1)
 		{
 			if (item != null)
 			{
-				zero += item._0024ome();
+				zero += item._0024dNe();
 			}
 		}
 		return zero;

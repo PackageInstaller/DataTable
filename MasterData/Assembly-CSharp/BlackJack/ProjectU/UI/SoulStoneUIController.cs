@@ -17,19 +17,19 @@ public class SoulStoneUIController : CommonItemIconUIController
 	{
 		base.OnBindFiledsCompleted();
 		m_itemOrSoulStateCtrl.SetToUIStateExtra("Soul");
-		m_stateCtrl.SetToUIStateExtra("SoulEquiped", true);
+		m_stateCtrl.SetToUIStateExtra("SoulEquiped", p2: true);
 	}
 
-	public void UpdateSoulStoneInfo(SoulItemInfo _1)
+	public void UpdateSoulStoneInfo(SoulItemInfo p1)
 	{
-		m_soulLevelGroup.SetActiveSafely(_1: true);
-		m_soulStoneInfo = _1;
-		if (_1 == null)
+		m_soulLevelGroup.SetActiveSafely(p2: true);
+		m_soulStoneInfo = p1;
+		if (p1 == null)
 		{
 			m_slotStateCtrl.SetToUIStateExtra("Pattern");
 			return;
 		}
 		m_slotStateCtrl.SetToUIStateExtra("Slot");
-		SetItemInfo(_1, BattleHelper._0024xUb(), _1: false);
+		SetItemInfo(p1, BattleHelper._0024EVb(), p3: false);
 	}
 }

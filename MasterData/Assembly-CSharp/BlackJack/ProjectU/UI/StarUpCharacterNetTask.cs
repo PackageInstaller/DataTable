@@ -7,10 +7,10 @@ public class StarUpCharacterNetTask : NetWorkTaskBase
 {
 	private int m_charId;
 
-	public StarUpCharacterNetTask(int _1)
-		: base(10f, true, false)
+	public StarUpCharacterNetTask(int p1)
+		: base(10f, p2: true, p3: false)
 	{
-		m_charId = _1;
+		m_charId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -31,10 +31,10 @@ public class StarUpCharacterNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnStarUpCharacter(int _1, int _1)
+	private void OnStarUpCharacter(int p1, int p2)
 	{
-		Result = _1;
-		m_charId = _1;
+		Result = p1;
+		m_charId = p2;
 		Stop();
 	}
 

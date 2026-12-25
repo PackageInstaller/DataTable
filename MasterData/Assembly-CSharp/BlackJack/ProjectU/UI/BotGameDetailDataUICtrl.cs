@@ -72,46 +72,46 @@ public class BotGameDetailDataUICtrl : UIControllerBase
 		Transform parent = m_itemTemplate.transform.parent;
 		for (int i = 0; i < 7; i++)
 		{
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_itemTemplate, parent);
-			m_itemCtrls.Add(gameObject.AddPrefabController<BotGameDetailDataActorItemUICtrl>());
+			GameObject p = GameObjectInstanteUtil.Instantiate(m_itemTemplate, parent);
+			m_itemCtrls.Add(p.AddPrefabController<BotGameDetailDataActorItemUICtrl>());
 		}
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(BotGameBattleResultContext _1)
+	public void UpdateView(BotGameBattleResultContext p1)
 	{
-		if (_1 != null && _1.IsValid)
+		if (p1 != null && p1.IsValid)
 		{
-			UpdateActorList(_1);
-			UpdatePlayerInfo(_1);
-			UpdateBossInfo(_1.EntryId);
+			UpdateActorList(p1);
+			UpdatePlayerInfo(p1);
+			UpdateBossInfo(p1.EntryId);
 			string format = StringTableId.StringTableId_PeakArenaSeasonNumber.GetString();
-			ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(_1.EntryId);
-			int num = ((configDataBotGameEntryInfo != null && configDataBotGameEntryInfo.DisplaySeasonId > 0) ? configDataBotGameEntryInfo.DisplaySeasonId : _1.EntryId);
-			m_seasonText.SetTextSafely(string.Format(format, UIUtility.GetChineseNumbers(num)));
-			if (_1.HasBattleResult)
+			ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(p1.EntryId);
+			int p2 = ((configDataBotGameEntryInfo != null && configDataBotGameEntryInfo.DisplaySeasonId > 0) ? configDataBotGameEntryInfo.DisplaySeasonId : p1.EntryId);
+			m_seasonText.SetTextSafely(string.Format(format, UIUtility.GetChineseNumbers(p2)));
+			if (p1.HasBattleResult)
 			{
-				m_detailStateCtrl.SetToUIStateExtra(_1.IsWin ? "Win" : "Lose", true);
+				m_detailStateCtrl.SetToUIStateExtra(p1.IsWin ? "Win" : "Lose", p2: true);
 				return;
 			}
-			m_winIcon.SetActiveSafely(_1: false);
-			m_loseIcon.SetActiveSafely(_1: false);
-			m_winImage.SetActiveSafely(_1: false);
-			m_loseImage.SetActiveSafely(_1: false);
+			m_winIcon.SetActiveSafely(p2: false);
+			m_loseIcon.SetActiveSafely(p2: false);
+			m_winImage.SetActiveSafely(p2: false);
+			m_loseImage.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void UpdateActorList(BotGameBattleResultContext _1)
+	private void UpdateActorList(BotGameBattleResultContext p1)
 	{
 		int num = 0;
 		int num2 = 0;
 		int num3 = 0;
-		foreach (BotGameBattleResultRow sortedRow in _1.SortedRows)
+		foreach (BotGameBattleResultRow sortedRow in p1.SortedRows)
 		{
 			num = Mathf.Max(num, sortedRow.DisplayInfo.Damage);
 			num2 = Mathf.Max(num2, sortedRow.DisplayInfo.BeDamaged);
@@ -119,22 +119,22 @@ public class BotGameDetailDataUICtrl : UIControllerBase
 		}
 		for (int i = 0; i < m_itemCtrls.Count; i++)
 		{
-			m_itemCtrls.get_Item(i).UpdateView((i < _1.SortedRows.Count) ? _1.SortedRows.get_Item(i) : null, num, num2, num3);
+			m_itemCtrls.get_Item(i).UpdateView((i < p1.SortedRows.Count) ? p1.SortedRows.get_Item(i) : null, num, num2, num3);
 		}
 	}
 
-	private void UpdatePlayerInfo(BotGameBattleResultContext _1)
+	private void UpdatePlayerInfo(BotGameBattleResultContext p1)
 	{
-		UserSummary userSummary = _1.UserSummary;
-		UIUtility.SetPlayerHead(userSummary, m_playerCharImage, m_playerRarityImage, m_playerHeadFrameDummy, _1: false);
+		UserSummary userSummary = p1.UserSummary;
+		UIUtility.SetPlayerHead(userSummary, m_playerCharImage, m_playerRarityImage, m_playerHeadFrameDummy, p5: false);
 		UIUtility.SetPlayerNameplate(m_namePlateDummy, userSummary.EquipTitleId);
 		m_playerLevelText.SetTextSafely(userSummary.Level);
 		m_playerNameText.SetTextSafely(userSummary.Name);
 	}
 
-	private void UpdateBossInfo(int _1)
+	private void UpdateBossInfo(int p1)
 	{
-		ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(_1);
+		ConfigDataBotGameEntryInfo configDataBotGameEntryInfo = ConfigDataLoader.Instance.GetConfigDataBotGameEntryInfo(p1);
 		if (configDataBotGameEntryInfo != null)
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataBotGameEntryInfo.BossId);

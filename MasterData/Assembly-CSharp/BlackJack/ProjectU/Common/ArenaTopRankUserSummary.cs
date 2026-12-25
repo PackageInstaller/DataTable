@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class ArenaTopRankUserSummary
 {
 	[CompilerGenerated]
-	private UserSummary _0024OY;
+	private UserSummary _0024fz;
 
 	[CompilerGenerated]
-	private ushort _0024pY;
+	private ushort _0024Fz;
 
 	[CompilerGenerated]
-	private byte _0024PY;
+	private byte _0024gz;
 
 	public UserSummary UserSummary
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024OY;
+			return _0024fz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OY = value;
+			_0024fz = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class ArenaTopRankUserSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024pY;
+			return _0024Fz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pY = value;
+			_0024Fz = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class ArenaTopRankUserSummary
 		[CompilerGenerated]
 		get
 		{
-			return _0024PY;
+			return _0024gz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PY = value;
+			_0024gz = value;
 		}
 	}
 }

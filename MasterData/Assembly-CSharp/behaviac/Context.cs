@@ -11,13 +11,13 @@ public class Context
 
 		public Dictionary<int, Agent> agents;
 
-		public int CompareTo(HeapItem_t _1)
+		public int CompareTo(HeapItem_t p1)
 		{
-			if (priority < _1.priority)
+			if (priority < p1.priority)
 			{
 				return -1;
 			}
-			if (priority > _1.priority)
+			if (priority > p1.priority)
 			{
 				return 1;
 			}
@@ -55,9 +55,9 @@ public class Context
 		}
 	}
 
-	private Context(int _1)
+	private Context(int p1)
 	{
-		_0024bb = _1;
+		_0024bb = p1;
 		_0024Bb = false;
 	}
 
@@ -66,68 +66,68 @@ public class Context
 		return _0024bb;
 	}
 
-	public static Context _0024Hb(int _1)
+	public static Context _0024Hb(int p1)
 	{
-		if (_0024ZA.ContainsKey(_1))
+		if (_0024ZA.ContainsKey(p1))
 		{
-			return _0024ZA.get_Item(_1);
+			return _0024ZA.get_Item(p1);
 		}
-		Context context = new Context(_1);
-		_0024ZA.set_Item(_1, context);
+		Context context = new Context(p1);
+		_0024ZA.set_Item(p1, context);
 		return context;
 	}
 
-	public static void _0024ib(int _1)
+	public static void _0024ib(int p1)
 	{
 		if (_0024ZA != null)
 		{
-			if (_1 == -1)
+			if (p1 == -1)
 			{
 				_0024ZA.Clear();
 			}
-			else if (_0024ZA.ContainsKey(_1))
+			else if (_0024ZA.ContainsKey(p1))
 			{
-				_0024ZA.Remove(_1);
+				_0024ZA.Remove(p1);
 			}
 		}
 	}
 
-	public static void _0024Ib(Agent _1)
+	public static void _0024Ib(Agent p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		Context context = _0024Hb(_1.GetContextId());
+		Context context = _0024Hb(p1.GetContextId());
 		if (context != null)
 		{
 			if (context._0024Bb)
 			{
-				context._0024cb.Add(_1);
+				context._0024cb.Add(p1);
 			}
 			else
 			{
-				context._0024kb(_1);
+				context._0024kb(p1);
 			}
 		}
 	}
 
-	public static void _0024jb(Agent _1)
+	public static void _0024jb(Agent p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		Context context = _0024Hb(_1.GetContextId());
+		Context context = _0024Hb(p1.GetContextId());
 		if (context != null)
 		{
 			if (context._0024Bb)
 			{
-				context._0024Cb.Add(_1);
+				context._0024Cb.Add(p1);
 			}
 			else
 			{
-				context._0024Kb(_1);
+				context._0024Kb(p1);
 			}
 		}
 	}
@@ -152,29 +152,29 @@ public class Context
 		}
 	}
 
-	private void _0024kb(Agent _1)
+	private void _0024kb(Agent p1)
 	{
-		int id = _1.GetId();
-		int priority = _1.GetPriority();
+		int id = p1.GetId();
+		int priority = p1.GetPriority();
 		int num = Agents.FindIndex((HeapItem_t heapItem_t) => heapItem_t.priority == priority);
 		if (num == -1)
 		{
 			HeapItem_t item = default;
 			item.agents = new Dictionary<int, Agent>();
 			item.priority = priority;
-			item.agents.set_Item(id, _1);
+			item.agents.set_Item(id, p1);
 			Agents.Add(item);
 		}
 		else
 		{
-			Agents.get_Item(num).agents.set_Item(id, _1);
+			Agents.get_Item(num).agents.set_Item(id, p1);
 		}
 	}
 
-	private void _0024Kb(Agent _1)
+	private void _0024Kb(Agent p1)
 	{
-		int id = _1.GetId();
-		int priority = _1.GetPriority();
+		int id = p1.GetId();
+		int priority = p1.GetPriority();
 		int num = Agents.FindIndex((HeapItem_t heapItem_t) => heapItem_t.priority == priority);
 		if (num != -1 && Agents.get_Item(num).agents.ContainsKey(id))
 		{
@@ -182,11 +182,11 @@ public class Context
 		}
 	}
 
-	public static void _0024lb(int _1)
+	public static void _0024lb(int p1)
 	{
-		if (_1 >= 0)
+		if (p1 >= 0)
 		{
-			_0024Hb(_1)?._0024Lb();
+			_0024Hb(p1)?._0024Lb();
 			return;
 		}
 		Dictionary<int, Context>.Enumerator enumerator = _0024ZA.GetEnumerator();
@@ -234,18 +234,18 @@ public class Context
 			{
 				if (enumerator.Current.IsMasked())
 				{
-					enumerator.Current.LogVariables(_1: true);
+					enumerator.Current.LogVariables(p1: true);
 					enumerator.Current.LogRunningNodes();
 				}
 			}
 		}
 	}
 
-	public static void _0024Mb(int _1)
+	public static void _0024Mb(int p1)
 	{
-		if (_1 >= 0)
+		if (p1 >= 0)
 		{
-			_0024Hb(_1)?._0024mb();
+			_0024Hb(p1)?._0024mb();
 			return;
 		}
 		Dictionary<int, Context>.ValueCollection.Enumerator enumerator = _0024ZA.Values.GetEnumerator();
@@ -260,46 +260,46 @@ public class Context
 		_0024ab.Clear();
 	}
 
-	private static bool _0024Nb(string _1, ref string _1)
+	private static bool _0024Nb(string p1, ref string p2)
 	{
-		int num = _1.LastIndexOf(':');
+		int num = p1.LastIndexOf(':');
 		if (num > 0)
 		{
-			_1 = _1.Substring(0, num - 1);
+			p2 = p1.Substring(0, num - 1);
 			return true;
 		}
-		_1 = _1;
+		p2 = p1;
 		return true;
 	}
 
-	public bool _0024ob(Agent _1, string _1)
+	public bool _0024ob(Agent p1, string p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p2))
 		{
-			_1 = _1.GetType().FullName;
+			p2 = p1.GetType().FullName;
 		}
-		if (Agent.IsNameRegistered(_1))
+		if (Agent.IsNameRegistered(p2))
 		{
-			string registeredClassName = Agent.GetRegisteredClassName(_1);
-			if (Agent.IsDerived(_1, registeredClassName))
+			string registeredClassName = Agent.GetRegisteredClassName(p2);
+			if (Agent.IsDerived(p1, registeredClassName))
 			{
-				_0024ab.set_Item(_1, _1);
+				_0024ab.set_Item(p2, p1);
 				return true;
 			}
 		}
 		return false;
 	}
 
-	public bool _0024Ob(Agent _1)
+	public bool _0024Ob(Agent p1)
 	{
-		return _0024ob(_1, null);
+		return _0024ob(p1, null);
 	}
 
-	public bool _0024pb(string _1)
+	public bool _0024pb(string p1)
 	{
-		if (Agent.IsNameRegistered(_1) && _0024ab.ContainsKey(_1))
+		if (Agent.IsNameRegistered(p1) && _0024ab.ContainsKey(p1))
 		{
-			_0024ab.Remove(_1);
+			_0024ab.Remove(p1);
 			return true;
 		}
 		return false;
@@ -311,15 +311,15 @@ public class Context
 		return _0024pb(fullName);
 	}
 
-	public Agent _0024qb(string _1)
+	public Agent _0024qb(string p1)
 	{
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p1))
 		{
-			string _2 = null;
-			_0024Nb(_1, ref _2);
-			if (_0024ab.ContainsKey(_2))
+			string p2 = null;
+			_0024Nb(p1, ref p2);
+			if (_0024ab.ContainsKey(p2))
 			{
-				return _0024ab.get_Item(_2);
+				return _0024ab.get_Item(p2);
 			}
 			return null;
 		}

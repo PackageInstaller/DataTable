@@ -5,10 +5,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompOldWorldClassic : GamePlayerCompOldWorldClassicBase, IGamePlayerCompOldWorldClassic, IGamePlayerCompOldWorldClassicBase, IGamePlayerComp, IGamePlayerOldWorldClassicBase, IGamePlayerOldWorldClassic
 {
-	private IOldWorldClassicDataContainer _0024xDb;
+	private IOldWorldClassicDataContainer _0024Ueb;
 
-	public GamePlayerCompOldWorldClassic(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompOldWorldClassic(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -18,20 +18,20 @@ public sealed class GamePlayerCompOldWorldClassic : GamePlayerCompOldWorldClassi
 		{
 			return false;
 		}
-		_0024xDb = _0024fQB()._0024TQd() as IOldWorldClassicDataContainer;
+		_0024Ueb = _0024NrB()._0024VRd() as IOldWorldClassicDataContainer;
 		return true;
 	}
 
-	public void _0024ryd(GameFunctionType _1)
+	public void _0024tzd(GameFunctionType p1)
 	{
-		_0024Idc(_1);
+		_0024WDc(p1);
 	}
 
-	public void _0024Ryd()
+	public void _0024Tzd()
 	{
-		int  = 0;
-		int _2 = 0;
-		_0024kCe(out var _, out , out _2);
-		_0024jdc(, _2);
+		int p = 0;
+		int p2 = 0;
+		_0024SDe(out var _, out p, out p2);
+		_0024xDc(p, p2);
 	}
 }

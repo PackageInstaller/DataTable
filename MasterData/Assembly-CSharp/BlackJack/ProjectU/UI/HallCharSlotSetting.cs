@@ -22,9 +22,9 @@ public class HallCharSlotSetting : MonoBehaviour, IPointerClickHandler, IEventSy
 
 	public HallCharActorBase HallChrActor { get; private set; }
 
-	public void Init(HallCharActorBase _1)
+	public void Init(HallCharActorBase p1)
 	{
-		HallChrActor = _1;
+		HallChrActor = p1;
 		Refresh();
 	}
 
@@ -37,18 +37,18 @@ public class HallCharSlotSetting : MonoBehaviour, IPointerClickHandler, IEventSy
 		}
 		else if (SlotType == E_HallCharPosType.DrawCard)
 		{
-			bool flag = HallUtils.IsDrawCardOpen(_1: false);
-			UIUtility.FindChildGameObject(gameObject, "Camp_HuiGuanChouka_FX").SetActiveSafely(flag);
+			bool p = HallUtils.IsDrawCardOpen(p1: false);
+			UIUtility.FindChildGameObject(gameObject, "Camp_HuiGuanChouka_FX").SetActiveSafely(p);
 		}
 	}
 
 	private void UpdateFunOpenStatus()
 	{
 		m_isFunOpen = true;
-		int  = 0;
+		int p = 0;
 		if (SlotType == E_HallCharPosType.Rest)
 		{
-			m_isFunOpen = GameStaticVar.gamePlayer._0024tee(out );
+			m_isFunOpen = GameStaticVar.gamePlayer._0024BFe(out p);
 		}
 	}
 
@@ -69,11 +69,11 @@ public class HallCharSlotSetting : MonoBehaviour, IPointerClickHandler, IEventSy
 		return base.gameObject;
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		if (SlotType == E_HallCharPosType.Rest || SlotType == E_HallCharPosType.DrawCard)
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.Hall_MonsterCharClick, this);
+			Singleton<EventManager>.Instance._0024BOb(EventID.Hall_MonsterCharClick, this);
 		}
 	}
 }

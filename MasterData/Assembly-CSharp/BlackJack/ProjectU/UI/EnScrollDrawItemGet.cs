@@ -34,13 +34,13 @@ public class EnScrollDrawItemGet : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	private void OnGet(UIControllerBase _1)
+	private void OnGet(UIControllerBase p1)
 	{
 		if (miGetState == 2)
 		{
 			if (m_ItemCtrl != null)
 			{
-				m_ItemCtrl.OnDefaultItemIconClickEvent(_1);
+				m_ItemCtrl.OnDefaultItemIconClickEvent(p1);
 			}
 		}
 		else if (OnGetAction != null)
@@ -49,12 +49,12 @@ public class EnScrollDrawItemGet : UIControllerBase
 		}
 	}
 
-	public void Show(int _1, int _1)
+	public void Show(int p1, int p2)
 	{
-		miGetState = _1;
-		List<BagItem> _2 = new List<BagItem>(3);
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out _2);
-		if (_2.Count > 0)
+		miGetState = p2;
+		List<BagItem> p3 = new List<BagItem>(3);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1, out p3);
+		if (p3.Count > 0)
 		{
 			if (m_ItemCtrl == null)
 			{
@@ -65,12 +65,12 @@ public class EnScrollDrawItemGet : UIControllerBase
 			}
 			if (m_ItemCtrl != null)
 			{
-				m_ItemCtrl.SetItemInfo(_2.get_Item(0), _2.Count > 0);
+				m_ItemCtrl.SetItemInfo(p3.get_Item(0), p3.Count > 0);
 				m_ItemCtrl.Init();
 				m_ItemCtrl.RegisterItemClickEvent(OnGet);
 			}
 		}
-		switch (_1)
+		switch (p2)
 		{
 		case 0:
 			m_uiStateCtrl.SetToUIStateExtra("CanGet");

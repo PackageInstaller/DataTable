@@ -14,10 +14,10 @@ public class BuddhaMonsterPropertyItemUIController : UIControllerBase
 	[AutoBind("./IconImage2", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_jobIcon;
 
-	public void UpdateMonsterProperty(CharActorList _1)
+	public void UpdateMonsterProperty(CharActorList p1)
 	{
-		ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)_1.CareerId);
-		m_propertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertyPath(_1.SignId));
+		ConfigDataCareerInfo configDataCareerInfo = ConfigDataLoader.Instance.GetConfigDataCareerInfo((int)p1.CareerId);
+		m_propertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertyPath(p1.SignId));
 		if (configDataCareerInfo != null && !string.IsNullOrEmpty(configDataCareerInfo.BattleIconPath))
 		{
 			m_jobIcon.sprite = AssetUtility.GetSprite(configDataCareerInfo.BattleIconPath);

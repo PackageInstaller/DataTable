@@ -31,17 +31,17 @@ public class JiuRuProAffixDescUIController : UIControllerBase
 		m_adjustComponent = m_detailRoot.gameObject.AddComponent<PopWindowPositionAdjustComponent>();
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1, GameObject _1)
+	public void UpdatePanel(int p1, GameObject p2)
 	{
-		ConfigDataJiuRuProAffixInfo configDataJiuRuProAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuRuProAffixInfo(_1);
+		ConfigDataJiuRuProAffixInfo configDataJiuRuProAffixInfo = ConfigDataLoader.Instance.GetConfigDataJiuRuProAffixInfo(p1);
 		m_nameText.SetTextSafely(configDataJiuRuProAffixInfo.Name);
 		m_descText.SetTextSafely(configDataJiuRuProAffixInfo.Desc);
 		m_adjustComponent.Init(m_detailRoot.pivot);
-		m_adjustComponent.AdjustPosition(_1);
+		m_adjustComponent.AdjustPosition(p2);
 	}
 }

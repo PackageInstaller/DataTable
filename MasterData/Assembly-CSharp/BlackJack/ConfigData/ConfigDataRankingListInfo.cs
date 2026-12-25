@@ -85,7 +85,7 @@ public sealed class ConfigDataRankingListInfo : IMessage<ConfigDataRankingListIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string RankCharImageStrKey
@@ -100,7 +100,7 @@ public sealed class ConfigDataRankingListInfo : IMessage<ConfigDataRankingListIn
 		}
 	}
 
-	public string RankCharImageTxt => ConfigDataUtils._0024MGb(RankCharImageStrKey);
+	public string RankCharImageTxt => ConfigDataUtils._0024Shb(RankCharImageStrKey);
 
 	[DebuggerNonUserCode]
 	public string RankCharNameStrKey
@@ -115,7 +115,7 @@ public sealed class ConfigDataRankingListInfo : IMessage<ConfigDataRankingListIn
 		}
 	}
 
-	public string RankCharNameTxt => ConfigDataUtils._0024MGb(RankCharNameStrKey);
+	public string RankCharNameTxt => ConfigDataUtils._0024Shb(RankCharNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string LeadboardStrKey
@@ -130,7 +130,7 @@ public sealed class ConfigDataRankingListInfo : IMessage<ConfigDataRankingListIn
 		}
 	}
 
-	public string LeadboardName => ConfigDataUtils._0024MGb(LeadboardStrKey);
+	public string LeadboardName => ConfigDataUtils._0024Shb(LeadboardStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataRankingListInfo()
@@ -138,16 +138,16 @@ public sealed class ConfigDataRankingListInfo : IMessage<ConfigDataRankingListIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataRankingListInfo(ConfigDataRankingListInfo _1)
+	public ConfigDataRankingListInfo(ConfigDataRankingListInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GlobalRankingList_ = _1.GlobalRankingList_;
-		NameStrKey_ = _1.NameStrKey_;
-		RankCharImageStrKey_ = _1.RankCharImageStrKey_;
-		RankCharNameStrKey_ = _1.RankCharNameStrKey_;
-		LeadboardStrKey_ = _1.LeadboardStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GlobalRankingList_ = p1.GlobalRankingList_;
+		NameStrKey_ = p1.NameStrKey_;
+		RankCharImageStrKey_ = p1.RankCharImageStrKey_;
+		RankCharNameStrKey_ = p1.RankCharNameStrKey_;
+		LeadboardStrKey_ = p1.LeadboardStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -157,47 +157,47 @@ public sealed class ConfigDataRankingListInfo : IMessage<ConfigDataRankingListIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataRankingListInfo);
+		return Equals(p1 as ConfigDataRankingListInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataRankingListInfo _1)
+	public bool Equals(ConfigDataRankingListInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GlobalRankingList != _1.GlobalRankingList)
+		if (GlobalRankingList != p1.GlobalRankingList)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (RankCharImageStrKey != _1.RankCharImageStrKey)
+		if (RankCharImageStrKey != p1.RankCharImageStrKey)
 		{
 			return false;
 		}
-		if (RankCharNameStrKey != _1.RankCharNameStrKey)
+		if (RankCharNameStrKey != p1.RankCharNameStrKey)
 		{
 			return false;
 		}
-		if (LeadboardStrKey != _1.LeadboardStrKey)
+		if (LeadboardStrKey != p1.LeadboardStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -242,41 +242,41 @@ public sealed class ConfigDataRankingListInfo : IMessage<ConfigDataRankingListIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GlobalRankingList)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(GlobalRankingList);
+			p1.WriteRawTag(24);
+			p1.WriteBool(GlobalRankingList);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(NameStrKey);
 		}
 		if (RankCharImageStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(RankCharImageStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(RankCharImageStrKey);
 		}
 		if (RankCharNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(RankCharNameStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(RankCharNameStrKey);
 		}
 		if (LeadboardStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(LeadboardStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(LeadboardStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -316,66 +316,66 @@ public sealed class ConfigDataRankingListInfo : IMessage<ConfigDataRankingListIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataRankingListInfo _1)
+	public void MergeFrom(ConfigDataRankingListInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.GlobalRankingList)
+			if (p1.GlobalRankingList)
 			{
-				GlobalRankingList = _1.GlobalRankingList;
+				GlobalRankingList = p1.GlobalRankingList;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.RankCharImageStrKey.Length != 0)
+			if (p1.RankCharImageStrKey.Length != 0)
 			{
-				RankCharImageStrKey = _1.RankCharImageStrKey;
+				RankCharImageStrKey = p1.RankCharImageStrKey;
 			}
-			if (_1.RankCharNameStrKey.Length != 0)
+			if (p1.RankCharNameStrKey.Length != 0)
 			{
-				RankCharNameStrKey = _1.RankCharNameStrKey;
+				RankCharNameStrKey = p1.RankCharNameStrKey;
 			}
-			if (_1.LeadboardStrKey.Length != 0)
+			if (p1.LeadboardStrKey.Length != 0)
 			{
-				LeadboardStrKey = _1.LeadboardStrKey;
+				LeadboardStrKey = p1.LeadboardStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GlobalRankingList = _1.ReadBool();
+				GlobalRankingList = p1.ReadBool();
 				break;
 			case 34u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				RankCharImageStrKey = string.Intern(_1.ReadString());
+				RankCharImageStrKey = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				RankCharNameStrKey = string.Intern(_1.ReadString());
+				RankCharNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				LeadboardStrKey = string.Intern(_1.ReadString());
+				LeadboardStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

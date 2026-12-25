@@ -101,18 +101,18 @@ public class SelfBuildHelper4HuanShou
 
 	public static int s_HuanShouCrystalStrengthenMaxUseItemCount = 10000;
 
-	public static SBSectHuanShouCrystalTermInfo _0024THc(Random _1, SBSectHuanShouCrystalType _1, int _1, List<int> _1)
+	public static SBSectHuanShouCrystalTermInfo _0024HIc(Random p1, SBSectHuanShouCrystalType p2, int p3, List<int> p4)
 	{
 		Dictionary<int, ConfigDataSBSectHuanShouCrystalTermInfo> allConfigDataSBSectHuanShouCrystalTermInfo = ConfigDataLoader.Instance.GetAllConfigDataSBSectHuanShouCrystalTermInfo();
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
-		ConfigDataSBSectHuanShouCrystalTermSlotInfo configDataSBSectHuanShouCrystalTermSlotInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermSlotInfo(_1);
+		ConfigDataSBSectHuanShouCrystalTermSlotInfo configDataSBSectHuanShouCrystalTermSlotInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermSlotInfo(p3);
 		if (configDataSBSectHuanShouCrystalTermSlotInfo == null)
 		{
 			return null;
 		}
 		foreach (KeyValuePair<int, ConfigDataSBSectHuanShouCrystalTermInfo> item in allConfigDataSBSectHuanShouCrystalTermInfo)
 		{
-			if (configDataSBSectHuanShouCrystalTermSlotInfo.TermGroupList.Contains(item.Value.TermGroup) && (_1 == null || !_1.Contains(item.Key)) && (item.Value.SpecificCrystalType == SBSectHuanShouCrystalType.SBSectHuanShouCrystalType_None || item.Value.SpecificCrystalType == _1))
+			if (configDataSBSectHuanShouCrystalTermSlotInfo.TermGroupList.Contains(item.Value.TermGroup) && (p4 == null || !p4.Contains(item.Key)) && (item.Value.SpecificCrystalType == SBSectHuanShouCrystalType.SBSectHuanShouCrystalType_None || item.Value.SpecificCrystalType == p2))
 			{
 				dictionary.set_Item(item.Key, item.Value.RandomWeight);
 			}
@@ -121,16 +121,16 @@ public class SelfBuildHelper4HuanShou
 		{
 			return null;
 		}
-		int randomBumberByAccumulateWeight = _1.GetRandomBumberByAccumulateWeight(dictionary);
+		int randomBumberByAccumulateWeight = p1.GetRandomBumberByAccumulateWeight(dictionary);
 		ConfigDataSBSectHuanShouCrystalTermRandInfo configDataSBSectHuanShouCrystalTermRandInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermRandInfo(randomBumberByAccumulateWeight);
 		if (configDataSBSectHuanShouCrystalTermRandInfo == null)
 		{
 			return null;
 		}
-		int randomBumberByAccumulateWeight2 = _1.GetRandomBumberByAccumulateWeight(configDataSBSectHuanShouCrystalTermRandInfo.m_rarityweightDict);
+		int randomBumberByAccumulateWeight2 = p1.GetRandomBumberByAccumulateWeight(configDataSBSectHuanShouCrystalTermRandInfo.m_rarityweightDict);
 		return new SBSectHuanShouCrystalTermInfo
 		{
-			SlotIdx = _1,
+			SlotIdx = p3,
 			Rarity = (SBSectHuanShouCrystalTermRarity)randomBumberByAccumulateWeight2,
 			TermType = randomBumberByAccumulateWeight
 		};

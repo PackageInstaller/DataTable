@@ -17,23 +17,23 @@ public class CommandLineModuleCookingGame : CommandLineModule
 		CommandLineCore.Print(stringBuilder.ToString());
 	}
 
-	private void CompleteCookinGame(string[] _1)
+	private void CompleteCookinGame(string[] p1)
 	{
-		if (_1.Length != 4)
+		if (p1.Length != 4)
 		{
 			CommandLineCore.PrintWarning("这个命令需要两个参数：1.菜品id 2.获得的熟练度");
 			return;
 		}
-		for (int i = 2; i < _1.Length; i++)
+		for (int i = 2; i < p1.Length; i++)
 		{
-			if (!int.TryParse(_1[i], out var _))
+			if (!int.TryParse(p1[i], out var _))
 			{
 				CommandLineCore.PrintWarning("指令的参数包括非数字字符");
 				return;
 			}
 		}
-		int.TryParse(_1[2], out var result2);
-		int.TryParse(_1[3], out var result3);
+		int.TryParse(p1[2], out var result2);
+		int.TryParse(p1[3], out var result3);
 		CompleteCookingGameNetTask completeCookingGameNetTask = new CompleteCookingGameNetTask(result2, result3);
 		completeCookingGameNetTask.EventOnStop += (Task task) =>
 		{

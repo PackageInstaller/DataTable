@@ -38,9 +38,9 @@ public class TravelMissionActiveItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_id = _1;
+		m_id = p1;
 		ConfigDataSouShenActiveTaskRewardInfo configDataSouShenActiveTaskRewardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenActiveTaskRewardInfo(m_id);
 		ActiveRewardInfo activeRewardInfo = ((configDataSouShenActiveTaskRewardInfo.Rewards.Count > 0) ? configDataSouShenActiveTaskRewardInfo.Rewards.get_Item(0) : null);
 		if (activeRewardInfo != null)
@@ -52,25 +52,25 @@ public class TravelMissionActiveItemUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshItem(int _1, int _1)
+	public void RefreshItem(int p1, int p2)
 	{
 		ConfigDataSouShenActiveTaskRewardInfo configDataSouShenActiveTaskRewardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenActiveTaskRewardInfo(m_id);
-		string text = "Normal";
-		if (_1 >= configDataSouShenActiveTaskRewardInfo.ActiveNum)
+		string p3 = "Normal";
+		if (p1 >= configDataSouShenActiveTaskRewardInfo.ActiveNum)
 		{
-			text = "Acquire";
+			p3 = "Acquire";
 		}
-		else if (_1 >= configDataSouShenActiveTaskRewardInfo.ActiveNum)
+		else if (p2 >= configDataSouShenActiveTaskRewardInfo.ActiveNum)
 		{
-			text = "Tip";
+			p3 = "Tip";
 		}
-		m_stateCtrl.SetToUIStateExtra(text);
+		m_stateCtrl.SetToUIStateExtra(p3);
 	}
 
-	public void UpdatePos(int _1)
+	public void UpdatePos(int p1)
 	{
 		ConfigDataSouShenActiveTaskRewardInfo configDataSouShenActiveTaskRewardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenActiveTaskRewardInfo(m_id);
-		float x = (gameObject.transform.parent as RectTransform).rect.width * ((float)configDataSouShenActiveTaskRewardInfo.ActiveNum * 1f) / (float)_1;
+		float x = (gameObject.transform.parent as RectTransform).rect.width * ((float)configDataSouShenActiveTaskRewardInfo.ActiveNum * 1f) / (float)p1;
 		RectTransform obj = gameObject.transform as RectTransform;
 		Vector2 anchoredPosition = obj.anchoredPosition;
 		anchoredPosition.x = x;

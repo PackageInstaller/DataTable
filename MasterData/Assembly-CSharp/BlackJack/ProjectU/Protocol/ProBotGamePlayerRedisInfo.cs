@@ -78,13 +78,13 @@ public sealed class ProBotGamePlayerRedisInfo : IMessage<ProBotGamePlayerRedisIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProBotGamePlayerRedisInfo(ProBotGamePlayerRedisInfo _1)
+	public ProBotGamePlayerRedisInfo(ProBotGamePlayerRedisInfo p1)
 		: this()
 	{
-		DisplayInfo_ = ((_1.DisplayInfo_ != null) ? _1.DisplayInfo_.Clone() : null);
-		UserId_ = _1.UserId_;
-		BottedInfo_ = ((_1.BottedInfo_ != null) ? _1.BottedInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		DisplayInfo_ = ((p1.DisplayInfo_ != null) ? p1.DisplayInfo_.Clone() : null);
+		UserId_ = p1.UserId_;
+		BottedInfo_ = ((p1.BottedInfo_ != null) ? p1.BottedInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProBotGamePlayerRedisInfo : IMessage<ProBotGamePlayerRedisIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBotGamePlayerRedisInfo);
+		return Equals(p1 as ProBotGamePlayerRedisInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBotGamePlayerRedisInfo _1)
+	public bool Equals(ProBotGamePlayerRedisInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(DisplayInfo, _1.DisplayInfo))
+		if (!object.Equals(DisplayInfo, p1.DisplayInfo))
 		{
 			return false;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (!object.Equals(BottedInfo, _1.BottedInfo))
+		if (!object.Equals(BottedInfo, p1.BottedInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProBotGamePlayerRedisInfo : IMessage<ProBotGamePlayerRedisIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (DisplayInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(DisplayInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(DisplayInfo);
 		}
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(18);
+			p1.WriteString(UserId);
 		}
 		if (BottedInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(BottedInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(BottedInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,62 +202,62 @@ public sealed class ProBotGamePlayerRedisInfo : IMessage<ProBotGamePlayerRedisIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBotGamePlayerRedisInfo _1)
+	public void MergeFrom(ProBotGamePlayerRedisInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.DisplayInfo_ != null)
+		if (p1.DisplayInfo_ != null)
 		{
 			if (DisplayInfo_ == null)
 			{
 				DisplayInfo_ = new ProBotGameDisplayInfo();
 			}
-			DisplayInfo.MergeFrom(_1.DisplayInfo);
+			DisplayInfo.MergeFrom(p1.DisplayInfo);
 		}
-		if (_1.UserId.Length != 0)
+		if (p1.UserId.Length != 0)
 		{
-			UserId = _1.UserId;
+			UserId = p1.UserId;
 		}
-		if (_1.BottedInfo_ != null)
+		if (p1.BottedInfo_ != null)
 		{
 			if (BottedInfo_ == null)
 			{
 				BottedInfo_ = new ProBotGameBottedInfo();
 			}
-			BottedInfo.MergeFrom(_1.BottedInfo);
+			BottedInfo.MergeFrom(p1.BottedInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (DisplayInfo_ == null)
 				{
 					DisplayInfo_ = new ProBotGameDisplayInfo();
 				}
-				_1.ReadMessage(DisplayInfo_);
+				p1.ReadMessage(DisplayInfo_);
 				break;
 			case 18u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 26u:
 				if (BottedInfo_ == null)
 				{
 					BottedInfo_ = new ProBotGameBottedInfo();
 				}
-				_1.ReadMessage(BottedInfo_);
+				p1.ReadMessage(BottedInfo_);
 				break;
 			}
 		}

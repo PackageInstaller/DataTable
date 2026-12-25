@@ -19,11 +19,11 @@ public class FestivalSubEntryParam : MonoBehaviour, IFestivalSubEntryParam, IEqu
 
 	public int Version => m_version;
 
-	public bool Equals(IFestivalSubEntryParam _1)
+	public bool Equals(IFestivalSubEntryParam p1)
 	{
-		if (GameFunc.Value == _1.FuncType && Activity.Value == _1.ActivityType)
+		if (GameFunc.Value == p1.FuncType && Activity.Value == p1.ActivityType)
 		{
-			return m_version == _1.Version;
+			return m_version == p1.Version;
 		}
 		return false;
 	}

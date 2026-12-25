@@ -7,7 +7,7 @@ using BlackJack.ProjectU.CommonDefine.CommonDefine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BuildingMaxLevelReminderUITask(string _1) : UITask(_1)
+public class BuildingMaxLevelReminderUITask(string p1) : UITask(p1)
 {
 	private static readonly string s_buildingTypeKey = "type";
 
@@ -40,26 +40,26 @@ public class BuildingMaxLevelReminderUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, HomeBuildingType _1)
+	public static void StartUITask(UIIntent p1, HomeBuildingType p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(BuildingMaxLevelReminderUITask).Name);
-		uIIntentReturnable.SetParam(s_buildingTypeKey, _1);
-		if (UIManager.Instance.StartUITask(uIIntentReturnable, true) == null)
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(BuildingMaxLevelReminderUITask).Name);
+		uIIntentReturnable.SetParam(s_buildingTypeKey, p2);
+		if (UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) == null)
 		{
 			Debug.LogError("BuildignMaxLevelReminderUITask StartUITask failed");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		GetParam(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		GetParam(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		GetParam(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		GetParam(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -75,23 +75,23 @@ public class BuildingMaxLevelReminderUITask(string _1) : UITask(_1)
 		{
 			PlayUIProcess(m_controller.CreateUIProcess("Show"));
 		}
-		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(m_buildingType);
+		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024bce<HomeBuilding>(m_buildingType);
 		ConfigDataHomeBuildingInfo configDataHomeBuildingInfo = ConfigDataLoader.Instance.GetConfigDataHomeBuildingInfo(homeBuilding.Id);
 		ConfigDataHomeBuildingLevelInfo levelConfInfo = configDataHomeBuildingInfo.GetLevelConfInfo(homeBuilding.GetLevel());
 		m_controller.UpdateView(configDataHomeBuildingInfo, levelConfInfo);
 	}
 
-	private void GetParam(UIIntentCustom _1)
+	private void GetParam(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_buildingType = _1.GetStructParam<HomeBuildingType>(s_buildingTypeKey);
+			m_buildingType = p1.GetStructParam<HomeBuildingType>(s_buildingTypeKey);
 		}
 	}
 
-	private void OnCloseButtonClicked(UIControllerBase _1)
+	private void OnCloseButtonClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_controller.CreateUIProcess("Close"), _1: true, delegate
+		PlayUIProcess(m_controller.CreateUIProcess("Close"), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			ReturnPrevUITask();

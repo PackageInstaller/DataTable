@@ -16,10 +16,10 @@ public class FaBaoLingBaoExtractNetTask : PeakArenaNetTaskBase<FaBaoLingBaoExtra
 
 	public BagItem decomposeGetMaterial { get; private set; }
 
-	public FaBaoLingBaoExtractNetTask(int _1)
+	public FaBaoLingBaoExtractNetTask(int p1)
 	{
 		m_autoRetry = false;
-		extractCount = _1;
+		extractCount = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,25 +34,25 @@ public class FaBaoLingBaoExtractNetTask : PeakArenaNetTaskBase<FaBaoLingBaoExtra
 		m_playerContext.EventOnFaBaoLinbaoExtractAck -= OnExtractAck;
 	}
 
-	protected void OnExtractAck(int _1, int _1, int _1, List<BagItem> _1, Dictionary<int, int> _1, int _1)
+	protected void OnExtractAck(int p1, int p2, int p3, List<BagItem> p4, Dictionary<int, int> p5, int p6)
 	{
-		Result = _1;
-		perNum = _1;
-		rewards = _1;
-		if (_1 > 0)
+		Result = p1;
+		perNum = p3;
+		rewards = p4;
+		if (p6 > 0)
 		{
 			ConfigDataItemInfo configDataFabaoLinbaoDecomposeItem = ConfigDataLoader.Instance.GetConfigDataFabaoLinbaoDecomposeItem();
 			if (configDataFabaoLinbaoDecomposeItem != null)
 			{
-				decomposeGetMaterial = new BagItem(configDataFabaoLinbaoDecomposeItem.ItemType, configDataFabaoLinbaoDecomposeItem.ID, _1);
+				decomposeGetMaterial = new BagItem(configDataFabaoLinbaoDecomposeItem.ItemType, configDataFabaoLinbaoDecomposeItem.ID, p6);
 				decomposeItems = new List<BagItem>();
-				foreach (KeyValuePair<int, int> item in _1)
+				foreach (KeyValuePair<int, int> item in p5)
 				{
-					for (int i = 0; i < _1.Count; i++)
+					for (int i = 0; i < p4.Count; i++)
 					{
-						if (item.Key == _1.get_Item(i).m_itemId)
+						if (item.Key == p4.get_Item(i).m_itemId)
 						{
-							decomposeItems.Add(new BagItem(_1.get_Item(i).m_type, item.Key, item.Value));
+							decomposeItems.Add(new BagItem(p4.get_Item(i).m_type, item.Key, item.Value));
 							break;
 						}
 					}

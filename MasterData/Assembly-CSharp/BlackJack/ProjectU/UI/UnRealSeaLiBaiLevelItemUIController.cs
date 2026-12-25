@@ -56,28 +56,28 @@ public class UnRealSeaLiBaiLevelItemUIController : UIControllerBase
 		m_rewardItemStateCtrls.Add(m_levelReward3);
 	}
 
-	public void UpdateLevel(int _1, ConfigDataUnrealSeaInfo _1)
+	public void UpdateLevel(int p1, ConfigDataUnrealSeaInfo p2)
 	{
-		SeaInfoCnf = _1;
-		m_title.text = _1.Name;
-		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
-		bool flag = GameStaticVar.gamePlayer._0024OzD(_1.ID);
-		bool flag2 = GameStaticVar.gamePlayer._0024PzD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _);
+		SeaInfoCnf = p2;
+		m_title.text = p2.Name;
+		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(p1);
+		bool flag = GameStaticVar.gamePlayer._0024Qae(p2.ID);
+		bool flag2 = GameStaticVar.gamePlayer._0024Rae(configDataUnrealSeaSetting.ActivityID, p2.ID, out var _);
 		bool flag3 = transform.GetSiblingIndex() % 2 == 0;
 		CommonUIStateController mainStateController = m_mainStateController;
-		string text;
+		string p4;
 		if (flag)
 		{
-			text = "Complete";
+			p4 = "Complete";
 		}
 		else
 		{
-			text = (flag2 ? "Normal" : "Lock");
+			p4 = (flag2 ? "Normal" : "Lock");
 		}
-		mainStateController.SetToUIStateExtra(text);
-		m_posStateCtrl.SetToUIStateExtra(flag3 ? "Up" : "Down", false, false);
-		m_selectStateCtrl.SetToUIStateExtra("Normal", true);
-		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ((_1.BattleSectionId > 0) ? ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.BattleSectionId) : null);
+		mainStateController.SetToUIStateExtra(p4);
+		m_posStateCtrl.SetToUIStateExtra(flag3 ? "Up" : "Down", p2: false, p3: false);
+		m_selectStateCtrl.SetToUIStateExtra("Normal", p2: true);
+		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ((p2.BattleSectionId > 0) ? ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(p2.BattleSectionId) : null);
 		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ((configDataUnrealSeaBattleSectionInfo != null && configDataUnrealSeaBattleSectionInfo.StartLevel > 0) ? ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel) : null);
 		if (configDataUnrealSeaLevelInfo == null || configDataUnrealSeaLevelInfo.FirstRewardDropId <= 0)
 		{
@@ -89,16 +89,16 @@ public class UnRealSeaLiBaiLevelItemUIController : UIControllerBase
 			return;
 		}
 		m_dropId = firstRewardDropId;
-		CommonLogicUtil.ConvertDropIdToBagItemBase(firstRewardDropId, out var _3);
-		int num = Mathf.Min(m_rewardItemStateCtrls.Count, _3.Count);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(firstRewardDropId, out var p5);
+		int num = Mathf.Min(m_rewardItemStateCtrls.Count, p5.Count);
 		for (int i = 0; i < num; i++)
 		{
-			BagItem bagItem = _3.get_Item(i);
+			BagItem bagItem = p5.get_Item(i);
 			CommonUIStateController commonUIStateController = m_rewardItemStateCtrls.get_Item(i);
 			CommonItemIconUIController componentInChildren = commonUIStateController.gameObject.GetComponentInChildren<CommonItemIconUIController>();
 			if (null == componentInChildren)
 			{
-				componentInChildren = CommonItemIconUIController.CreateItemIcon(commonUIStateController.transform, bagItem, true, true);
+				componentInChildren = CommonItemIconUIController.CreateItemIcon(commonUIStateController.transform, bagItem, p3: true, p4: true);
 			}
 			else
 			{
@@ -108,14 +108,14 @@ public class UnRealSeaLiBaiLevelItemUIController : UIControllerBase
 		}
 	}
 
-	public void SetSelected(bool _1)
+	public void SetSelected(bool p1)
 	{
-		bool flag = _1 || transform.GetSiblingIndex() % 2 == 0;
-		m_selectStateCtrl.SetToUIStateExtra(_1 ? "Select" : "Normal", false, false);
-		m_posStateCtrl.SetToUIStateExtra(flag ? "Up" : "Down", false, false);
-		m_levelDetail.SetToUIStateExtra(_1 ? "Show" : "Close", _1: false, _1: true, delegate
+		bool flag = p1 || transform.GetSiblingIndex() % 2 == 0;
+		m_selectStateCtrl.SetToUIStateExtra(p1 ? "Select" : "Normal", p2: false, p3: false);
+		m_posStateCtrl.SetToUIStateExtra(flag ? "Up" : "Down", p2: false, p3: false);
+		m_levelDetail.SetToUIStateExtra(p1 ? "Show" : "Close", p2: false, p3: true, (bool flag2) =>
 		{
-			m_levelDetail.SetActiveSafely(_1);
+			m_levelDetail.SetActiveSafely(p1);
 		});
 	}
 

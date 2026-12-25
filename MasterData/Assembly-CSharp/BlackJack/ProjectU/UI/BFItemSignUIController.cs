@@ -35,31 +35,31 @@ public class BFItemSignUIController : MonoBehaviour, IBFItemMissionUIController
 		m_button.onClick.AddListener(OnGetBtnClick);
 	}
 
-	public void SetInfo(ConfigDataBackFlowActivity _1, ActivityParam _1, Action<ConfigDataBackFlowActivity, ActivityParam> _1)
+	public void SetInfo(ConfigDataBackFlowActivity p1, ActivityParam p2, Action<ConfigDataBackFlowActivity, ActivityParam> p3)
 	{
-		if (_1 != null && _1 != null)
+		if (p1 != null && p2 != null)
 		{
-			m_itemMissionInfo = _1;
-			m_onPanelItemClickCb = _1;
-			ActivityInfo = _1;
-			OperateActivityUIUtil.SetItemGroup(m_itemGroup, OperateBackFlowUtil.GetRewardItems(_1, _1));
-			bool flag = OperateBackFlowUtil.CanSignGetReward(_1, _1);
-			string text;
-			if (OperateBackFlowUtil.HaveSignGotReward(_1, _1))
+			m_itemMissionInfo = p2;
+			m_onPanelItemClickCb = p3;
+			ActivityInfo = p1;
+			OperateActivityUIUtil.SetItemGroup(m_itemGroup, OperateBackFlowUtil.GetRewardItems(p1, p2));
+			bool flag = OperateBackFlowUtil.CanSignGetReward(p1, p2);
+			string p4;
+			if (OperateBackFlowUtil.HaveSignGotReward(p1, p2))
 			{
-				text = "Got";
+				p4 = "Got";
 			}
 			else
 			{
-				text = (flag ? "Normal" : "CountText");
+				p4 = (flag ? "Normal" : "CountText");
 			}
 			m_button.GetComponent<Button>().interactable = flag;
-			m_buttonCtrl.SetToUIStateExtra(text);
-			float num = OperateBackFlowUtil.GetSignProgress(_1, _1);
-			float num2 = _1.P1;
+			m_buttonCtrl.SetToUIStateExtra(p4);
+			float num = OperateBackFlowUtil.GetSignProgress(p1, p2);
+			float num2 = p2.P1;
 			m_contentText.text = $"(<color=#FF0000FF>{num}</color>/{num2})";
-			string arg = $": <color=#3BF88BFF><size=38>{OperateBackFlowUtil.GetMissionIndex(_1, _1) + 1}</size></color> ";
-			m_titleLText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OperationalAccumulateDaysLoginItem), arg);
+			string arg = $": <color=#3BF88BFF><size=38>{OperateBackFlowUtil.GetMissionIndex(p1, p2) + 1}</size></color> ";
+			m_titleLText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OperationalAccumulateDaysLoginItem), arg);
 		}
 	}
 

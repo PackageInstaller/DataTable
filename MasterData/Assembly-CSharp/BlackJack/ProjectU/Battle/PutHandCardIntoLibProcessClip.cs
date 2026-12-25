@@ -26,7 +26,7 @@ public class PutHandCardIntoLibProcessClip : ActionProcessClip
 		else
 		{
 			Debug.Log("PutHandCardIntoLibProcessClip Start");
-			Singleton<EventManager>.Instance._0024wNb<List<int>, Action>(EventID.SouShenBattlePutHandCardIntoLib, actionProcessPutHandCardIntoLib.m_cardInsIds, End);
+			Singleton<EventManager>.Instance._0024cOb<List<int>, Action>(EventID.SouShenBattlePutHandCardIntoLib, actionProcessPutHandCardIntoLib.m_cardInsIds, End);
 		}
 	}
 }

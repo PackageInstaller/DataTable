@@ -46,7 +46,7 @@ public class HuanShouHangUpRewardPreviewItemUIController : UIControllerBase
 
 	public void Init()
 	{
-		m_scrollItemCtrl.Init(this, _1: false);
+		m_scrollItemCtrl.Init(this, p2: false);
 		m_rewardItemList.Clear();
 		foreach (GameObject child in m_itemRoot.GetChildren())
 		{
@@ -59,10 +59,10 @@ public class HuanShouHangUpRewardPreviewItemUIController : UIControllerBase
 		}
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollItemCtrl = m_scrollItemCtrl;
-		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, _1);
+		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, p1);
 	}
 
 	public int GetIndex()
@@ -70,16 +70,16 @@ public class HuanShouHangUpRewardPreviewItemUIController : UIControllerBase
 		return m_scrollItemCtrl.ItemIndex;
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		ConfigDataSBSectHuanShouResourcePointRewardInfo configDataSBSectHuanShouResourcePointRewardInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouResourcePointRewardInfo(_1);
-		ConfigDataSBSectReputationSeasonInfo sBSectReputationSeasonInfo = ConfigDataSBSectReputationInfo.GetSBSectReputationSeasonInfo(_1);
+		ConfigDataSBSectHuanShouResourcePointRewardInfo configDataSBSectHuanShouResourcePointRewardInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouResourcePointRewardInfo(p2);
+		ConfigDataSBSectReputationSeasonInfo sBSectReputationSeasonInfo = ConfigDataSBSectReputationInfo.GetSBSectReputationSeasonInfo(p1);
 		if (sBSectReputationSeasonInfo != null && sBSectReputationSeasonInfo.ReputationLevelInfoMap != null && sBSectReputationSeasonInfo.ReputationLevelInfoMap.ContainsKey(configDataSBSectHuanShouResourcePointRewardInfo.SectLevel))
 		{
 			ConfigDataSBSectReputationInfo configDataSBSectReputationInfo = sBSectReputationSeasonInfo.ReputationLevelInfoMap.get_Item(configDataSBSectHuanShouResourcePointRewardInfo.SectLevel);
 			m_titleStateCtrl.SetToUIStateExtra(configDataSBSectReputationInfo.Quality.IsNullOrWhitespace() ? "N" : configDataSBSectReputationInfo.Quality);
-			m_levelNumText.text = ConfigDataUtils._0024MGb(configDataSBSectReputationInfo.LevelNameStrKey);
-			m_levelNameText.text = ConfigDataUtils._0024MGb(configDataSBSectReputationInfo.NameStrKey);
+			m_levelNumText.text = ConfigDataUtils._0024Shb(configDataSBSectReputationInfo.LevelNameStrKey);
+			m_levelNameText.text = ConfigDataUtils._0024Shb(configDataSBSectReputationInfo.NameStrKey);
 		}
 		List<ItemInfo> list = new List<ItemInfo>();
 		UIUtility.AddItemInfoToListByDropGroup(configDataSBSectHuanShouResourcePointRewardInfo.OnceProduction, list);
@@ -88,40 +88,40 @@ public class HuanShouHangUpRewardPreviewItemUIController : UIControllerBase
 		{
 			if (num < list.Count)
 			{
-				GetRootTrans(m_rewardItemList.get_Item(num).gameObject).SetActiveSafely(_1: true);
-				m_rewardItemList.get_Item(num).SetItemInfo(list.get_Item(num), _1: false);
+				GetRootTrans(m_rewardItemList.get_Item(num).gameObject).SetActiveSafely(p2: true);
+				m_rewardItemList.get_Item(num).SetItemInfo(list.get_Item(num), p2: false);
 				Text countText = GetCountText(m_rewardItemList.get_Item(num).gameObject);
 				if (countText != null)
 				{
 					if (list.get_Item(num).Count > 0)
 					{
-						countText.SetActiveSafely(_1: true);
+						countText.SetActiveSafely(p2: true);
 						countText.text = list.get_Item(num).Count.ToString();
 					}
 					else
 					{
-						countText.SetActiveSafely(_1: false);
+						countText.SetActiveSafely(p2: false);
 					}
 				}
 			}
 			else
 			{
-				GetRootTrans(m_rewardItemList.get_Item(num).gameObject).SetActiveSafely(_1: false);
+				GetRootTrans(m_rewardItemList.get_Item(num).gameObject).SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	private GameObject GetRootTrans(GameObject _1)
+	private GameObject GetRootTrans(GameObject p1)
 	{
-		return _1.transform.parent.parent.gameObject;
+		return p1.transform.parent.parent.gameObject;
 	}
 
-	private Text GetCountText(GameObject _1)
+	private Text GetCountText(GameObject p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		return _1.transform.parent.parent.Find("Text").GetComponent<Text>();
+		return p1.transform.parent.parent.Find("Text").GetComponent<Text>();
 	}
 }

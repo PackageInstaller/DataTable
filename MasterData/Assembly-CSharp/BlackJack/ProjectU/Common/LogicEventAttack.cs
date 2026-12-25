@@ -5,26 +5,12 @@ namespace BlackJack.ProjectU.Common;
 public class LogicEventAttack : LogicEvent
 {
 	[CompilerGenerated]
-	private AttackStage _0024HK;
+	private AttackStage _0024iK;
 
 	[CompilerGenerated]
-	private BattleActorChar _0024iK;
+	private BattleActorChar _0024IK;
 
 	public AttackStage AttackStage
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024HK;
-		}
-		[CompilerGenerated]
-		private set
-		{
-			_0024HK = value;
-		}
-	}
-
-	public BattleActorChar TargetActor
 	{
 		[CompilerGenerated]
 		get
@@ -38,11 +24,25 @@ public class LogicEventAttack : LogicEvent
 		}
 	}
 
-	public LogicEventAttack(AttackStage _1, BattleActorChar _1)
+	public BattleActorChar TargetActor
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024IK;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			_0024IK = value;
+		}
+	}
+
+	public LogicEventAttack(AttackStage p1, BattleActorChar p2)
 	{
 		m_eventCategory = LogicEventCategory.LogicEventCategory_Skill;
 		m_eventId = LogicEventIDDefine.LogicEventIDDefine_Attack;
-		AttackStage = _1;
-		TargetActor = _1;
+		AttackStage = p1;
+		TargetActor = p2;
 	}
 }

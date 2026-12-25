@@ -13,12 +13,12 @@ public class CombatFlowCombatEndProcessClip : ProcessClip
 
 	public bool isLastSkillInPipeLine;
 
-	public static CombatFlowCombatEndProcessClip Create(List<int> _1, bool _1, bool _1)
+	public static CombatFlowCombatEndProcessClip Create(List<int> p1, bool p2, bool p3)
 	{
 		CombatFlowCombatEndProcessClip combatFlowCombatEndProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<CombatFlowCombatEndProcessClip>();
-		combatFlowCombatEndProcessClip.actorList = _1;
-		combatFlowCombatEndProcessClip.isScenePerform = _1;
-		combatFlowCombatEndProcessClip.isLastSkillInPipeLine = _1;
+		combatFlowCombatEndProcessClip.actorList = p1;
+		combatFlowCombatEndProcessClip.isScenePerform = p2;
+		combatFlowCombatEndProcessClip.isLastSkillInPipeLine = p3;
 		return combatFlowCombatEndProcessClip;
 	}
 
@@ -35,7 +35,7 @@ public class CombatFlowCombatEndProcessClip : ProcessClip
 				}
 			}
 		}
-		Singleton<EventManager>.Instance._0024wNb(EventID.CombatFlow_OnCombatEnd, actorList, isLastSkillInPipeLine);
+		Singleton<EventManager>.Instance._0024cOb(EventID.CombatFlow_OnCombatEnd, actorList, isLastSkillInPipeLine);
 		End();
 	}
 }

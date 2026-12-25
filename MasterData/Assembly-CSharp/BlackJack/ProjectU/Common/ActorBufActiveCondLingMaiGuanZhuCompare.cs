@@ -9,25 +9,25 @@ public class ActorBufActiveCondLingMaiGuanZhuCompare : ActorBufActiveCondBase
 
 	private readonly int _0024QG;
 
-	public ActorBufActiveCondLingMaiGuanZhuCompare(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondLingMaiGuanZhuCompare(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024qG = _1.CondParam1;
-		_0024QG = _1.CondParam2;
+		_0024qG = p1.CondParam1;
+		_0024QG = p1.CondParam2;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		BattleActorChar battleActorChar = _1._0024al();
+		BattleActorChar battleActorChar = p1._0024al();
 		if (battleActorChar == null)
 		{
 			return false;
 		}
-		int num = _1._0024El()._0024lYC(battleActorChar);
-		return PropertyCompare._0024mf(_0024qG, num, _0024QG);
+		int p2 = p1._0024El()._0024mZC(battleActorChar);
+		return PropertyCompare._0024mf(_0024qG, p2, _0024QG);
 	}
 }

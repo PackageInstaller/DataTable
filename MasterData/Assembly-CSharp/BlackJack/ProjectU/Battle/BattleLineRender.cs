@@ -29,48 +29,48 @@ public class BattleLineRender : MonoBehaviour
 		InitLineRender();
 	}
 
-	public void SetLinePosition(Vector3 _1, Vector3 _1, float _1 = 3f)
+	public void SetLinePosition(Vector3 p1, Vector3 p2, float p3 = 3f)
 	{
 		m_posData = new PosData
 		{
-			m_start = _1,
-			m_end = _1,
-			m_height = _1
+			m_start = p1,
+			m_end = p2,
+			m_height = p3
 		};
-		Vector3 normalized = (_1 - _1).normalized;
+		Vector3 normalized = (p2 - p1).normalized;
 		Vector3 normalized2 = Vector3.Cross(Vector3.Cross(normalized, Vector3.up), normalized).normalized;
-		Vector3 vector = 0.5f * (_1 + _1);
-		m_Vectors[0] = _1;
-		m_Vectors[1] = _1;
-		m_Vectors[2] = 0.5f * (_1 + vector) + normalized2 * _1 * 0.8f;
-		m_Vectors[3] = vector + normalized2 * _1;
-		m_Vectors[4] = 0.5f * (vector + _1) + normalized2 * _1 * 0.8f;
-		m_Vectors[5] = _1;
-		m_Vectors[6] = _1;
+		Vector3 vector = 0.5f * (p2 + p1);
+		m_Vectors[0] = p1;
+		m_Vectors[1] = p1;
+		m_Vectors[2] = 0.5f * (p1 + vector) + normalized2 * p3 * 0.8f;
+		m_Vectors[3] = vector + normalized2 * p3;
+		m_Vectors[4] = 0.5f * (vector + p2) + normalized2 * p3 * 0.8f;
+		m_Vectors[5] = p2;
+		m_Vectors[6] = p2;
 	}
 
-	public void SetLineRenderer(int _1 = 20)
+	public void SetLineRenderer(int p1 = 20)
 	{
 		InitLineRender();
 		if (m_lineRenderer != null)
 		{
-			Vector3[] array = new Vector3[_1];
-			for (int i = 0; i < _1; i++)
+			Vector3[] array = new Vector3[p1];
+			for (int i = 0; i < p1; i++)
 			{
-				array[i] = CatmullRom._0024Mqb(m_Vectors, (float)i / (float)_1);
+				array[i] = CatmullRom._0024uQb(m_Vectors, (float)i / (float)p1);
 			}
-			m_lineRenderer.positionCount = _1;
+			m_lineRenderer.positionCount = p1;
 			m_lineRenderer.SetPositions(array);
 		}
 	}
 
-	public void SetLinePositionDirect(Vector3[] _1)
+	public void SetLinePositionDirect(Vector3[] p1)
 	{
 		InitLineRender();
 		if (!(m_lineRenderer == null))
 		{
-			m_lineRenderer.positionCount = _1.Length;
-			m_lineRenderer.SetPositions(_1);
+			m_lineRenderer.positionCount = p1.Length;
+			m_lineRenderer.SetPositions(p1);
 		}
 	}
 

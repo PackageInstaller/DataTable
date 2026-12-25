@@ -4,9 +4,9 @@ public class BuildingUpgradeCompleteNetTask : NetWorkTaskBase
 {
 	public int m_buildingId;
 
-	public BuildingUpgradeCompleteNetTask(int _1)
+	public BuildingUpgradeCompleteNetTask(int p1)
 	{
-		m_buildingId = _1;
+		m_buildingId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -21,10 +21,10 @@ public class BuildingUpgradeCompleteNetTask : NetWorkTaskBase
 		m_playerContext.EventOnHomeBuildingUpgradeCompleteAck -= OnUpgradeCompleteAck;
 	}
 
-	private void OnUpgradeCompleteAck(int _1, int _1)
+	private void OnUpgradeCompleteAck(int p1, int p2)
 	{
-		Result = _1;
-		m_buildingId = _1;
+		Result = p1;
+		m_buildingId = p2;
 		OnTransactionComplete();
 	}
 

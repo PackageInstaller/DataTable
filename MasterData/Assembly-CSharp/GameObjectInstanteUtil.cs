@@ -6,54 +6,54 @@ using UnityEngine.Profiling;
 
 public static class GameObjectInstanteUtil
 {
-	public static T Instantiate<T>(T _1, Vector3 _1, Quaternion _1) where T : UnityEngine.Object
+	public static T Instantiate<T>(T p1, Vector3 p2, Quaternion p3) where T : UnityEngine.Object
 	{
-		T val = UnityEngine.Object.Instantiate(_1, _1, _1);
+		T val = UnityEngine.Object.Instantiate(p1, p2, p3);
 		AddGameObjectToCache(val);
 		return val;
 	}
 
-	public static T Instantiate<T>(T _1, Transform _1, bool _1) where T : UnityEngine.Object
+	public static T Instantiate<T>(T p1, Transform p2, bool p3) where T : UnityEngine.Object
 	{
-		T val = UnityEngine.Object.Instantiate(_1, _1, _1);
+		T val = UnityEngine.Object.Instantiate(p1, p2, p3);
 		AddGameObjectToCache(val);
 		return val;
 	}
 
-	public static T Instantiate<T>(T _1, Transform _1) where T : UnityEngine.Object
+	public static T Instantiate<T>(T p1, Transform p2) where T : UnityEngine.Object
 	{
-		T val = UnityEngine.Object.Instantiate(_1, _1);
+		T val = UnityEngine.Object.Instantiate(p1, p2);
 		AddGameObjectToCache(val);
 		return val;
 	}
 
-	public static T Instantiate<T>(T _1, Vector3 _1, Quaternion _1, Transform _1) where T : UnityEngine.Object
+	public static T Instantiate<T>(T p1, Vector3 p2, Quaternion p3, Transform p4) where T : UnityEngine.Object
 	{
-		T val = UnityEngine.Object.Instantiate(_1, _1, _1, _1);
+		T val = UnityEngine.Object.Instantiate(p1, p2, p3, p4);
 		AddGameObjectToCache(val);
 		return val;
 	}
 
-	public static T Instantiate<T>(T _1) where T : UnityEngine.Object
+	public static T Instantiate<T>(T p1) where T : UnityEngine.Object
 	{
-		T val = UnityEngine.Object.Instantiate(_1);
+		T val = UnityEngine.Object.Instantiate(p1);
 		AddGameObjectToCache(val);
 		return val;
 	}
 
-	public static void AddGameObjectToCache(object _1)
+	public static void AddGameObjectToCache(object p1)
 	{
 	}
 
-	public static void DumpGameObjectInfo(int _1)
+	public static void DumpGameObjectInfo(int p1)
 	{
 	}
 
-	public static void DumpSystemMemoryInfo(string _1 = "", bool _1 = true)
+	public static void DumpSystemMemoryInfo(string p1 = "", bool p2 = true)
 	{
 		float num = 1E-06f;
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.AppendLine($"@@@@    MemUseage Check Start {_1}:");
+		stringBuilder.AppendLine($"@@@@    MemUseage Check Start {p1}:");
 		stringBuilder.AppendFormat("TotalAllocMemroyFormation: {0}M ", (float)Profiler.GetTotalAllocatedMemoryLong() * num);
 		stringBuilder.AppendFormat("TotalReservedMemoryFormation: {0}M ", (float)Profiler.GetTotalReservedMemoryLong() * num);
 		stringBuilder.AppendFormat("TotalUnuseReservedMemoryFormation: {0}M ", (float)Profiler.GetTotalUnusedReservedMemoryLong() * num);
@@ -73,7 +73,7 @@ public static class GameObjectInstanteUtil
 		{
 			num3 = Profiler.GetRuntimeMemorySizeLong(texture2D);
 			num2 += num3;
-			if (_1)
+			if (p2)
 			{
 				if (dictionary.ContainsKey(texture2D.name))
 				{
@@ -85,7 +85,7 @@ public static class GameObjectInstanteUtil
 				}
 			}
 		}
-		if (_1)
+		if (p2)
 		{
 			foreach (KeyValuePair<string, int> item in dictionary)
 			{
@@ -108,7 +108,7 @@ public static class GameObjectInstanteUtil
 		{
 			num5 = Profiler.GetRuntimeMemorySizeLong(gameObject);
 			num4 += num5;
-			if (_1)
+			if (p2)
 			{
 				if (dictionary.ContainsKey(gameObject.name))
 				{
@@ -120,7 +120,7 @@ public static class GameObjectInstanteUtil
 				}
 			}
 		}
-		if (_1)
+		if (p2)
 		{
 			foreach (KeyValuePair<string, int> item2 in dictionary)
 			{
@@ -163,28 +163,28 @@ public static class GameObjectInstanteUtil
 		Debug.LogWarning(stringBuilder.ToString());
 	}
 
-	public static T InstantiateEx<T>(this UnityEngine.Object _1, T _1, Vector3 _1, Quaternion _1) where T : UnityEngine.Object
+	public static T InstantiateEx<T>(this UnityEngine.Object p1, T p2, Vector3 p3, Quaternion p4) where T : UnityEngine.Object
 	{
-		return Instantiate(_1, _1, _1);
+		return Instantiate(p2, p3, p4);
 	}
 
-	public static T InstantiateEx<T>(this UnityEngine.Object _1, T _1, Transform _1, bool _1) where T : UnityEngine.Object
+	public static T InstantiateEx<T>(this UnityEngine.Object p1, T p2, Transform p3, bool p4) where T : UnityEngine.Object
 	{
-		return Instantiate(_1, _1, _1);
+		return Instantiate(p2, p3, p4);
 	}
 
-	public static T InstantiateEx<T>(this UnityEngine.Object _1, T _1, Transform _1) where T : UnityEngine.Object
+	public static T InstantiateEx<T>(this UnityEngine.Object p1, T p2, Transform p3) where T : UnityEngine.Object
 	{
-		return Instantiate(_1, _1);
+		return Instantiate(p2, p3);
 	}
 
-	public static T InstantiateEx<T>(this UnityEngine.Object _1, T _1, Vector3 _1, Quaternion _1, Transform _1) where T : UnityEngine.Object
+	public static T InstantiateEx<T>(this UnityEngine.Object p1, T p2, Vector3 p3, Quaternion p4, Transform p5) where T : UnityEngine.Object
 	{
-		return Instantiate(_1, _1, _1, _1);
+		return Instantiate(p2, p3, p4, p5);
 	}
 
-	public static T InstantiateEx<T>(this UnityEngine.Object _1, T _1) where T : UnityEngine.Object
+	public static T InstantiateEx<T>(this UnityEngine.Object p1, T p2) where T : UnityEngine.Object
 	{
-		return Instantiate(_1);
+		return Instantiate(p2);
 	}
 }

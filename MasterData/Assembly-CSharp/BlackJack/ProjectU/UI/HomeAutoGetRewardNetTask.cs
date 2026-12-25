@@ -33,10 +33,10 @@ public sealed class HomeAutoGetRewardNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendHomeAutoGetRewardReq();
 	}
 
-	private void OnHomeAutoGetRewardAck(int _1, List<BagItem> _1)
+	private void OnHomeAutoGetRewardAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		m_items.AddRange(_1);
+		Result = p1;
+		m_items.AddRange(p2);
 		OnTransactionComplete();
 	}
 }

@@ -26,10 +26,10 @@ public class CaveRaidInfo : UnchartedGroupItemInfo
 
 	public override int energyCost => 0;
 
-	public void Init(ConfigDataMountainInfo _1)
+	public void Init(ConfigDataMountainInfo p1)
 	{
-		config = _1;
-		int num = _1.StartChapterId;
+		config = p1;
+		int num = p1.StartChapterId;
 		int num2 = 0;
 		while (true)
 		{
@@ -63,70 +63,70 @@ public class CaveRaidInfo : UnchartedGroupItemInfo
 		}
 	}
 
-	public override void UpdateState(List<int> _1)
+	public override void UpdateState(List<int> p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = PlayerContextBase.GetInstance() as ProjectUPlayerContext;
 		isOpened = true;
-		isUnlocked = projectUPlayerContext.GamePlayer._0024uiD() >= config.Level;
+		isUnlocked = projectUPlayerContext.GamePlayer._0024wjD() >= config.Level;
 		isCompleted = true;
 	}
 
-	public void UpdateState(List<MountainNodeInfo> _1)
+	public void UpdateState(List<MountainNodeInfo> p1)
 	{
 		int num = 0;
 		foreach (CaveRaidChapterInfo chapter in chapterList)
 		{
 			foreach (CaveRaidNodeInfo nodeInfo in chapter.nodeInfoList)
 			{
-				if (num < _1.Count)
+				if (num < p1.Count)
 				{
-					nodeInfo.SetInfo(_1.get_Item(num));
+					nodeInfo.SetInfo(p1.get_Item(num));
 					num++;
 				}
 			}
 		}
 	}
 
-	public bool TryGetChapterByIndex(int _1, bool _1, out CaveRaidChapterInfo _1, out int _1, out bool _1)
+	public bool TryGetChapterByIndex(int p1, bool p2, out CaveRaidChapterInfo p3, out int p4, out bool p5)
 	{
-		_1 = false;
+		p5 = false;
 		for (int i = 0; i < chapterList.Count; i++)
 		{
 			CaveRaidChapterInfo caveRaidChapterInfo = chapterList.get_Item(i);
-			if (_1 < caveRaidChapterInfo.nodeInfoList.Count)
+			if (p1 < caveRaidChapterInfo.nodeInfoList.Count)
 			{
-				if (_1 && caveRaidChapterInfo.nodeInfoList.get_Item(_1).nodeType != MountainNodeType.MountainNodeType_Battle)
+				if (p2 && caveRaidChapterInfo.nodeInfoList.get_Item(p1).nodeType != MountainNodeType.MountainNodeType_Battle)
 				{
-					_1--;
-					_1 = true;
-					if (_1 < 0)
+					p4 = p1 - 1;
+					p5 = true;
+					if (p4 < 0)
 					{
-						_1 = chapterList.get_Item(i - 1);
-						_1 = _1.nodeInfoList.Count - 1;
+						p3 = chapterList.get_Item(i - 1);
+						p4 = p3.nodeInfoList.Count - 1;
 					}
 					else
 					{
-						_1 = caveRaidChapterInfo;
+						p3 = caveRaidChapterInfo;
 					}
 				}
 				else
 				{
-					_1 = _1;
-					_1 = caveRaidChapterInfo;
+					p4 = p1;
+					p3 = caveRaidChapterInfo;
 				}
 				return true;
 			}
-			_1 -= caveRaidChapterInfo.nodeInfoList.Count;
+			p1 -= caveRaidChapterInfo.nodeInfoList.Count;
 		}
-		if (_1)
+		if (p2)
 		{
-			_1 = chapterList.get_Item(chapterList.Count - 1);
-			_1 = _1.nodeInfoList.Count - 1;
-			_1 = true;
+			p3 = chapterList.get_Item(chapterList.Count - 1);
+			p4 = p3.nodeInfoList.Count - 1;
+			p5 = true;
 			return true;
 		}
-		_1 = null;
-		_1 = 0;
+		p3 = null;
+		p4 = 0;
 		return false;
 	}
 }

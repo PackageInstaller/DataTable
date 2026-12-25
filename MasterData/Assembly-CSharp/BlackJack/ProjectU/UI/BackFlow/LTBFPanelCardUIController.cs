@@ -18,16 +18,16 @@ public class LTBFPanelCardUIController : LTBFPanelBaseUIController
 	[AutoBind("./ScrollView/Viewport/Content/ActivityRecommendItem/BGGroup/RulePanel/WishButton", AutoBindAttribute.InitState.NotInit, false)]
 	public ButtonEx m_gotoBtn;
 
-	public static void UpdateRedPoint(ConfigDataBackFlowActivity _1, bool _1 = false)
+	public static void UpdateRedPoint(ConfigDataBackFlowActivity p1, bool p2 = false)
 	{
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(_1.OperationalActivityParms.get_Item(0).P1);
-		if (cardPoolInfo._0024pKb() && !cardPoolInfo._0024QKb().Any())
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024cyD(p1.OperationalActivityParms.get_Item(0).P1);
+		if (cardPoolInfo._0024vlb() && !cardPoolInfo._0024Wlb().Any())
 		{
-			Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 1, _1.ID);
+			Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 1, p1.ID);
 		}
 		else
 		{
-			Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 0, _1.ID);
+			Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 0, p1.ID);
 		}
 	}
 
@@ -37,11 +37,11 @@ public class LTBFPanelCardUIController : LTBFPanelBaseUIController
 		m_gotoBtn.AddClickListener(OnGoToBtnClick);
 	}
 
-	public override void UpdatePanel(ConfigDataBackFlowActivity _1, bool _1)
+	public override void UpdatePanel(ConfigDataBackFlowActivity p1, bool p2)
 	{
-		base.UpdatePanel(_1, _1);
-		UpdateRedPoint(_1);
-		ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(_1.BackFlowID);
+		base.UpdatePanel(p1, p2);
+		UpdateRedPoint(p1);
+		ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(p1.BackFlowID);
 		m_descText.SetTextSafely(configDataOperationalActivityDescription?.Desc1);
 	}
 

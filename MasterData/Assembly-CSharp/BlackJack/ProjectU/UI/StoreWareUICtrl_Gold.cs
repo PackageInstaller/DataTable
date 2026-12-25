@@ -77,39 +77,39 @@ public class StoreWareUICtrl_Gold : UIControllerBase, IPointerClickHandler, IEve
 		SetButtonClickListener("m_pickButton", OnClickBuyButton);
 	}
 
-	public void ShowData(GoldWareItemData _1)
+	public void ShowData(GoldWareItemData p1)
 	{
-		m_StoreItemId = _1.storeitemId;
-		m_StoreItemIdx = _1.storeitemIdx;
-		bool flag = SetUnlockState(_1.sellout, _1.lockedType, _1.lockParam1, _1.lockLevel);
-		SetItemInfo(_1.info);
-		SetLimitTime(_1.maxtimes, _1.limittimes, flag, _1.refreshType);
-		SetOtherInfo(_1.price, _1.currencyType, _1.sellout, flag, _1.showrefresh, _1.refreshTime);
+		m_StoreItemId = p1.storeitemId;
+		m_StoreItemIdx = p1.storeitemIdx;
+		bool flag = SetUnlockState(p1.sellout, p1.lockedType, p1.lockParam1, p1.lockLevel);
+		SetItemInfo(p1.info);
+		SetLimitTime(p1.maxtimes, p1.limittimes, flag, p1.refreshType);
+		SetOtherInfo(p1.price, p1.currencyType, p1.sellout, flag, p1.showrefresh, p1.refreshTime);
 	}
 
-	public void ShowData(FixedStoreItem _1)
+	public void ShowData(FixedStoreItem p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			DateTime dateTime = PlayerContext.GamePlayer._0024NTd();
-			m_StoreItemId = _1._0024mHb();
-			bool flag = SetUnlockState(_1._0024wHb(), _1.LockType, _1._0024dib(), _1._0024Dib());
-			SetItemInfo(_1._0024MHb());
-			SetLimitTime(_1._0024uHb(), _1._0024THb(), flag, _1.RefreshType);
-			SetOtherInfo(_1._0024NHb(dateTime), _1._0024nHb(), _1._0024wHb(), flag, _1: true, _1._0024yHb());
+			DateTime p2 = PlayerContext.GamePlayer._0024PUd();
+			m_StoreItemId = p1._0024sib();
+			bool flag = SetUnlockState(p1._0024cIb(), p1.LockType, p1._0024jIb(), p1._0024JIb());
+			SetItemInfo(p1._0024Sib());
+			SetLimitTime(p1._0024aIb(), p1._0024Zib(), flag, p1.RefreshType);
+			SetOtherInfo(p1._0024Tib(p2), p1._0024tib(), p1._0024cIb(), flag, p5: true, p1._0024eIb());
 		}
 	}
 
-	private bool SetUnlockState(bool _1, StoreItemUnlockType _1, int _1, int _1)
+	private bool SetUnlockState(bool p1, StoreItemUnlockType p2, int p3, int p4)
 	{
 		bool result = false;
-		if (_1)
+		if (p1)
 		{
 			m_commonUIState.SetToUIStateExtra("Sellout");
 		}
 		else
 		{
-			switch (_1)
+			switch (p2)
 			{
 			case StoreItemUnlockType.StoreItemUnlockType_None:
 				m_commonUIState.SetToUIStateExtra("Normal");
@@ -117,11 +117,11 @@ public class StoreWareUICtrl_Gold : UIControllerBase, IPointerClickHandler, IEve
 			case StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel:
 			{
 				m_commonUIState.SetToUIStateExtra("PrestigeLocked");
-				ConfigDataPrestigeLevelInfo configDataPrestigeLevelInfo = ConfigDataLoader.Instance.GetConfigDataPrestigeLevelInfo(_1);
+				ConfigDataPrestigeLevelInfo configDataPrestigeLevelInfo = ConfigDataLoader.Instance.GetConfigDataPrestigeLevelInfo(p4);
 				if (configDataPrestigeLevelInfo != null)
 				{
-					m_txtunlockLvName.text = ConfigDataUtils._0024MGb(configDataPrestigeLevelInfo.NameStrKey);
-					ConfigDataDistrictInfo configDataDistrictInfo = ConfigDataLoader.Instance.GetConfigDataDistrictInfo(_1);
+					m_txtunlockLvName.text = ConfigDataUtils._0024Shb(configDataPrestigeLevelInfo.NameStrKey);
+					ConfigDataDistrictInfo configDataDistrictInfo = ConfigDataLoader.Instance.GetConfigDataDistrictInfo(p3);
 					if (configDataDistrictInfo != null)
 					{
 						m_txtunlockType.text = configDataDistrictInfo.Name;
@@ -143,9 +143,9 @@ public class StoreWareUICtrl_Gold : UIControllerBase, IPointerClickHandler, IEve
 		return result;
 	}
 
-	private void SetItemInfo(ItemInfo _1)
+	private void SetItemInfo(ItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
@@ -165,7 +165,7 @@ public class StoreWareUICtrl_Gold : UIControllerBase, IPointerClickHandler, IEve
 			}
 			if (commonItemIconUIController != null)
 			{
-				commonItemIconUIController.SetItemInfo(_1.ItemType, _1.ItemId, _1.Count.ToString());
+				commonItemIconUIController.SetItemInfo(p1.ItemType, p1.ItemId, p1.Count.ToString());
 				Button component = commonItemIconUIController.GetComponent<Button>();
 				if (component != null)
 				{
@@ -173,62 +173,62 @@ public class StoreWareUICtrl_Gold : UIControllerBase, IPointerClickHandler, IEve
 				}
 			}
 		}
-		m_nameTxt.text = UIUtility.GetItemName(_1.ItemId, _1.ItemType);
+		m_nameTxt.text = UIUtility.GetItemName(p1.ItemId, p1.ItemType);
 	}
 
-	private void SetLimitTime(int _1, int _1, bool _1, StoreItemRefreshType _1)
+	private void SetLimitTime(int p1, int p2, bool p3, StoreItemRefreshType p4)
 	{
-		if (_1 > 0 && !_1)
+		if (p1 > 0 && !p3)
 		{
-			m_limitRoot.SetActiveSafely(_1: true);
-			m_limitValueTxt.text = _1.ToString();
-			m_limitValueTxt2.text = _1.ToString();
-			switch (_1)
+			m_limitRoot.SetActiveSafely(p2: true);
+			m_limitValueTxt.text = p2.ToString();
+			m_limitValueTxt2.text = p1.ToString();
+			switch (p4)
 			{
 			case StoreItemRefreshType.StoreItemRefreshType_WeekTime:
-				m_limitNameTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_WeekBuyLimit);
+				m_limitNameTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_WeekBuyLimit);
 				break;
 			case StoreItemRefreshType.StoreItemRefreshType_MonthTime:
-				m_limitNameTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_MonthBuyLimit);
+				m_limitNameTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_MonthBuyLimit);
 				break;
 			default:
-				m_limitNameTxt.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_BuyLimit);
+				m_limitNameTxt.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_BuyLimit);
 				break;
 			}
 		}
 		else
 		{
-			m_limitRoot.SetActiveSafely(_1: false);
+			m_limitRoot.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void SetOtherInfo(int _1, CurrencyType _1, bool _1, bool _1, bool _1, DateTime _1)
+	private void SetOtherInfo(int p1, CurrencyType p2, bool p3, bool p4, bool p5, DateTime p6)
 	{
-		m_valueTxt.text = _1.ToString();
-		string text = BagItemHelper._0024kLB(ItemType.ItemType_Currency, (int)_1);
-		m_currencyicon.sprite = AssetUtility.GetSprite(text);
-		string text2 = BagItemHelper._0024kLB(ItemType.ItemType_Currency, (int)_1);
-		if (!string.IsNullOrEmpty(text2))
+		m_valueTxt.text = p1.ToString();
+		string p7 = BagItemHelper._0024SmB(ItemType.ItemType_Currency, (int)p2);
+		m_currencyicon.sprite = AssetUtility.GetSprite(p7);
+		string text = BagItemHelper._0024SmB(ItemType.ItemType_Currency, (int)p2);
+		if (!string.IsNullOrEmpty(text))
 		{
-			m_currencyicon.sprite = AssetUtility.GetSprite(text2);
+			m_currencyicon.sprite = AssetUtility.GetSprite(text);
 		}
-		m_sellOut.SetActiveSafely(_1 && !_1);
+		m_sellOut.SetActiveSafely(p3 && !p4);
 		if (m_sellOut.gameObject.activeSelf)
 		{
-			m_sellOutrefreshTxt.SetActiveSafely(_1);
+			m_sellOutrefreshTxt.SetActiveSafely(p5);
 		}
 		else
 		{
-			m_sellOutrefreshTxt.SetActiveSafely(_1: false);
+			m_sellOutrefreshTxt.SetActiveSafely(p2: false);
 		}
 		if (m_sellOutrefreshTxt.gameObject.activeSelf)
 		{
-			string text3 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_RefreshAfterwards);
-			m_sellOutrefreshTxt.text = UIUtility.TimeSpanToString3(_1 - PlayerContext.GetCurrServerTime(), "00:00:00") + text3;
+			string text2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_RefreshAfterwards);
+			m_sellOutrefreshTxt.text = UIUtility.TimeSpanToString3(p6 - PlayerContext.GetCurrServerTime(), "00:00:00") + text2;
 		}
 	}
 
-	private void OnClickBuyButton(UIControllerBase _1)
+	private void OnClickBuyButton(UIControllerBase p1)
 	{
 		Debug.Log("OnClickPickButton");
 		if (BuyOperation != null)
@@ -237,7 +237,7 @@ public class StoreWareUICtrl_Gold : UIControllerBase, IPointerClickHandler, IEve
 		}
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		Debug.Log("OnPointerClick");
 		if (BuyOperation != null)

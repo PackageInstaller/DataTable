@@ -61,12 +61,12 @@ public sealed class CharacterCollectReq : IMessage<CharacterCollectReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public CharacterCollectReq(CharacterCollectReq _1)
+	public CharacterCollectReq(CharacterCollectReq p1)
 		: this()
 	{
-		CharacterId_ = _1.CharacterId_;
-		IsCancel_ = _1.IsCancel_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharacterId_ = p1.CharacterId_;
+		IsCancel_ = p1.IsCancel_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class CharacterCollectReq : IMessage<CharacterCollectReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CharacterCollectReq);
+		return Equals(p1 as CharacterCollectReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CharacterCollectReq _1)
+	public bool Equals(CharacterCollectReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (IsCancel != _1.IsCancel)
+		if (IsCancel != p1.IsCancel)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class CharacterCollectReq : IMessage<CharacterCollectReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharacterId);
 		}
 		if (IsCancel)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsCancel);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsCancel);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class CharacterCollectReq : IMessage<CharacterCollectReq>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CharacterCollectReq _1)
+	public void MergeFrom(CharacterCollectReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharacterId != 0)
+			if (p1.CharacterId != 0)
 			{
-				CharacterId = _1.CharacterId;
+				CharacterId = p1.CharacterId;
 			}
-			if (_1.IsCancel)
+			if (p1.IsCancel)
 			{
-				IsCancel = _1.IsCancel;
+				IsCancel = p1.IsCancel;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 16u:
-				IsCancel = _1.ReadBool();
+				IsCancel = p1.ReadBool();
 				break;
 			}
 		}

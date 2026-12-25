@@ -65,46 +65,46 @@ public class GDTribulationFaBaoLevelUpUIController : UIControllerBase
 		m_quitBtn.AddClickListener(OnBgBtnClick);
 	}
 
-	public void ShowUI(int _1, IFaBaoActor _1)
+	public void ShowUI(int p1, IFaBaoActor p2)
 	{
-		int num = _1._0024sNC();
+		int num = p2._0024QOC();
 		m_levelBeforeText.SetTextSafely(num - 1);
 		m_levelAfterText.SetTextSafely(num);
-		ShowProps(_1);
-		string text = $"<color=#E31414>{(float)GDTribulationMainUtil.GetFabaoCharExtSlotRatio(_1) / 10000f:p0}</color>";
+		ShowProps(p2);
+		string text = $"<color=#E31414>{(float)GDTribulationMainUtil.GetFabaoCharExtSlotRatio(p1) / 10000f:p0}</color>";
 		m_levelUpDesc.SetTextSafely(StringTableId.StringTableId_GDFabaoLevelUpDesc.GetString() + text);
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	private void ShowProps(IFaBaoActor _1)
+	private void ShowProps(IFaBaoActor p1)
 	{
 		for (int i = 0; i < m_propIds.Length; i++)
 		{
-			PropertiesId propertiesId = m_propIds[i];
-			Fix64 fix = _1._0024qFC(propertiesId);
-			string propertyValueById = CharacterUtil.GetPropertyValueById((int)propertiesId, (int)(long)fix);
+			PropertiesId p2 = m_propIds[i];
+			Fix64 fix = p1._0024LGC(p2);
+			string propertyValueById = CharacterUtil.GetPropertyValueById((int)p2, (int)(long)fix);
 			m_propValuesText[i].SetTextSafely(propertyValueById);
 		}
 	}
 
-	public void CloseUI(Action<bool> _1 = null)
+	public void CloseUI(Action<bool> p1 = null)
 	{
 		if (m_mainState.CheckCurrentUIStatePlaying("Show"))
 		{
-			m_mainState.SetToUIStateExtra("ShowEnd", _1: false, _1: true, (bool flag) =>
+			m_mainState.SetToUIStateExtra("ShowEnd", p2: false, p3: true, (bool flag) =>
 			{
 				if (flag)
 				{
-					_1?.Invoke(obj: false);
+					p1?.Invoke(obj: false);
 				}
 			});
 			return;
 		}
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke(obj: true);
+				p1?.Invoke(obj: true);
 			}
 		});
 	}

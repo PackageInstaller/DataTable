@@ -24,7 +24,7 @@ public sealed class RefreshInfo : IMessage<RefreshInfo>, IMessage, IEquatable<Re
 	public static MessageParser<RefreshInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(171);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(174);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class RefreshInfo : IMessage<RefreshInfo>, IMessage, IEquatable<Re
 	}
 
 	[DebuggerNonUserCode]
-	public RefreshInfo(RefreshInfo _1)
+	public RefreshInfo(RefreshInfo p1)
 		: this()
 	{
-		CharacterType_ = _1.CharacterType_;
-		Count_ = _1.Count_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharacterType_ = p1.CharacterType_;
+		Count_ = p1.Count_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class RefreshInfo : IMessage<RefreshInfo>, IMessage, IEquatable<Re
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as RefreshInfo);
+		return Equals(p1 as RefreshInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(RefreshInfo _1)
+	public bool Equals(RefreshInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharacterType != _1.CharacterType)
+		if (CharacterType != p1.CharacterType)
 		{
 			return false;
 		}
-		if (Count != _1.Count)
+		if (Count != p1.Count)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class RefreshInfo : IMessage<RefreshInfo>, IMessage, IEquatable<Re
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharacterType != JiuRuProCharacterGroupType.JiuRuProCharacterGroupType_Normal)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)CharacterType);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)CharacterType);
 		}
 		if (Count != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Count);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Count);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class RefreshInfo : IMessage<RefreshInfo>, IMessage, IEquatable<Re
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(RefreshInfo _1)
+	public void MergeFrom(RefreshInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharacterType != JiuRuProCharacterGroupType.JiuRuProCharacterGroupType_Normal)
+			if (p1.CharacterType != JiuRuProCharacterGroupType.JiuRuProCharacterGroupType_Normal)
 			{
-				CharacterType = _1.CharacterType;
+				CharacterType = p1.CharacterType;
 			}
-			if (_1.Count != 0)
+			if (p1.Count != 0)
 			{
-				Count = _1.Count;
+				Count = p1.Count;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharacterType_ = (JiuRuProCharacterGroupType)_1.ReadEnum();
+				CharacterType_ = (JiuRuProCharacterGroupType)p1.ReadEnum();
 				break;
 			case 16u:
-				Count = _1.ReadInt32();
+				Count = p1.ReadInt32();
 				break;
 			}
 		}

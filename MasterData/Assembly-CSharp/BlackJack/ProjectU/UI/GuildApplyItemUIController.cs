@@ -50,17 +50,17 @@ public class GuildApplyItemUIController : ScrollItemBaseUIController
 		m_delBtn.OnClick.AddListener(OnCancelBtnClick);
 	}
 
-	public void UpdateInfo(UserSummary _1)
+	public void UpdateInfo(UserSummary p1)
 	{
-		memeberInfo = _1;
+		memeberInfo = p1;
 		if (memeberInfo != null)
 		{
 			onlineCtrl.SetToUIStateExtra(memeberInfo.Online ? "Online" : "Offline");
 			m_head.sprite = AssetUtility.GetSprite(UIUtility.GetHeadSmallIconNameByHeadIcon(memeberInfo.HeadIcon));
 			m_level.text = memeberInfo.Level.ToString();
 			m_name.text = memeberInfo.Name;
-			TimeSpan timeSpan = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext) ? projectUPlayerContext.GetCurrServerTime() : DateTime.Now) - memeberInfo.LogoutTime;
-			m_offlineText.text = (memeberInfo.Online ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildOnline) : UIUtility.TimeSpanToString5(timeSpan));
+			TimeSpan p2 = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext) ? projectUPlayerContext.GetCurrServerTime() : DateTime.Now) - memeberInfo.LogoutTime;
+			m_offlineText.text = (memeberInfo.Online ? ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildOnline) : UIUtility.TimeSpanToString5(p2));
 		}
 	}
 

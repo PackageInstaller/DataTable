@@ -13,8 +13,8 @@ public class ActionProcessClickPos : ActionProcess
 
 	public readonly List<BattleGridInfo4Attack> m_skillAttackableGrid = new List<BattleGridInfo4Attack>();
 
-	public ActionProcessClickPos(int _1)
-		: base(_1)
+	public ActionProcessClickPos(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ClickPos;
 	}

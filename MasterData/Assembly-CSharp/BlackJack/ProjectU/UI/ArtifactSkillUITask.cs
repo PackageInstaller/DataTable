@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class ArtifactSkillUITask(string _1) : UITask(typeof(ArtifactSkillUITask).Name)
+public sealed class ArtifactSkillUITask(string p1) : UITask(typeof(ArtifactSkillUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -52,14 +52,14 @@ public sealed class ArtifactSkillUITask(string _1) : UITask(typeof(ArtifactSkill
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ArtifactSkillUITask StartUITask(UIIntent _1, int _1, ConfigDataDivineWeaponEnhanceUnitInfo _1, CharSimpleInfo _1 = null, ArtifactShowType _1 = ArtifactShowType.My)
+	public static ArtifactSkillUITask StartUITask(UIIntent p1, int p2, ConfigDataDivineWeaponEnhanceUnitInfo p3, CharSimpleInfo p4 = null, ArtifactShowType p5 = ArtifactShowType.My)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ArtifactSkillUITask).Name);
-		uIIntentReturnable.SetParam("CharId", _1);
-		uIIntentReturnable.SetParam("ConfigDataDivineWeaponEnhanceUnitInfo", _1);
-		uIIntentReturnable.SetParam("CharSimpleInfo", _1);
-		uIIntentReturnable.SetParam("ArtifactShowType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is ArtifactSkillUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(ArtifactSkillUITask).Name);
+		uIIntentReturnable.SetParam("CharId", p2);
+		uIIntentReturnable.SetParam("ConfigDataDivineWeaponEnhanceUnitInfo", p3);
+		uIIntentReturnable.SetParam("CharSimpleInfo", p4);
+		uIIntentReturnable.SetParam("ArtifactShowType", p5);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is ArtifactSkillUITask result))
 		{
 			Debug.LogError("start ArtifactSkillUITask error! ");
 			return null;
@@ -67,15 +67,15 @@ public sealed class ArtifactSkillUITask(string _1) : UITask(typeof(ArtifactSkill
 		return result;
 	}
 
-	public static ArtifactSkillUITask StartUITask(UIIntent _1, int _1, ConfigDataDivineWeaponEnhanceUnitInfo _1, CharDivineWeaponSimpleInfo _1, CharInstanceStarCrystalInfo _1)
+	public static ArtifactSkillUITask StartUITask(UIIntent p1, int p2, ConfigDataDivineWeaponEnhanceUnitInfo p3, CharDivineWeaponSimpleInfo p4, CharInstanceStarCrystalInfo p5)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ArtifactSkillUITask).Name);
-		uIIntentReturnable.SetParam("CharId", _1);
-		uIIntentReturnable.SetParam("ConfigDataDivineWeaponEnhanceUnitInfo", _1);
-		uIIntentReturnable.SetParam("CharDivineWeaponSimpleInfo", _1);
-		uIIntentReturnable.SetParam("CharInstanceStarCrystalInfo", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(ArtifactSkillUITask).Name);
+		uIIntentReturnable.SetParam("CharId", p2);
+		uIIntentReturnable.SetParam("ConfigDataDivineWeaponEnhanceUnitInfo", p3);
+		uIIntentReturnable.SetParam("CharDivineWeaponSimpleInfo", p4);
+		uIIntentReturnable.SetParam("CharInstanceStarCrystalInfo", p5);
 		uIIntentReturnable.SetParam("ArtifactShowType", ArtifactShowType.Other);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is ArtifactSkillUITask result))
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is ArtifactSkillUITask result))
 		{
 			Debug.LogError("start ArtifactSkillUITask error! ");
 			return null;
@@ -83,13 +83,13 @@ public sealed class ArtifactSkillUITask(string _1) : UITask(typeof(ArtifactSkill
 		return result;
 	}
 
-	public static ArtifactSkillUITask StartShowOtherUITask(UIIntent _1, StaticActor _1, ConfigDataDivineWeaponEnhanceUnitInfo _1)
+	public static ArtifactSkillUITask StartShowOtherUITask(UIIntent p1, StaticActor p2, ConfigDataDivineWeaponEnhanceUnitInfo p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ArtifactSkillUITask).Name);
-		uIIntentReturnable.SetParam("StaticActor", _1);
-		uIIntentReturnable.SetParam("ConfigDataDivineWeaponEnhanceUnitInfo", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(ArtifactSkillUITask).Name);
+		uIIntentReturnable.SetParam("StaticActor", p2);
+		uIIntentReturnable.SetParam("ConfigDataDivineWeaponEnhanceUnitInfo", p3);
 		uIIntentReturnable.SetParam("ArtifactShowType", ArtifactShowType.ShowOther);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is ArtifactSkillUITask result))
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is ArtifactSkillUITask result))
 		{
 			Debug.LogError("start ArtifactSkillUITask error! ");
 			return null;
@@ -97,11 +97,11 @@ public sealed class ArtifactSkillUITask(string _1) : UITask(typeof(ArtifactSkill
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_currPipeLineCtx = GetPipeLineCtx();
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -114,10 +114,10 @@ public sealed class ArtifactSkillUITask(string _1) : UITask(typeof(ArtifactSkill
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -195,25 +195,25 @@ public sealed class ArtifactSkillUITask(string _1) : UITask(typeof(ArtifactSkill
 	{
 	}
 
-	private void OnBackCb(UIControllerBase _1)
+	private void OnBackCb(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_charId = _1.GetStructParam<int>("CharId");
-			m_unitInfo = _1.GetClassParam<ConfigDataDivineWeaponEnhanceUnitInfo>("ConfigDataDivineWeaponEnhanceUnitInfo");
-			m_charSimpleInfo = _1.GetClassParam<CharSimpleInfo>("CharSimpleInfo");
-			m_artifactShowType = _1.GetStructParam<ArtifactShowType>("ArtifactShowType");
-			m_divineWeaponSimpleInfo = _1.GetClassParam<CharDivineWeaponSimpleInfo>("CharDivineWeaponSimpleInfo");
-			m_charInstanceStarCrystalInfo = _1.GetClassParam<CharInstanceStarCrystalInfo>("CharInstanceStarCrystalInfo");
-			m_actor = _1.GetClassParam<StaticActor>("StaticActor");
+			m_charId = p1.GetStructParam<int>("CharId");
+			m_unitInfo = p1.GetClassParam<ConfigDataDivineWeaponEnhanceUnitInfo>("ConfigDataDivineWeaponEnhanceUnitInfo");
+			m_charSimpleInfo = p1.GetClassParam<CharSimpleInfo>("CharSimpleInfo");
+			m_artifactShowType = p1.GetStructParam<ArtifactShowType>("ArtifactShowType");
+			m_divineWeaponSimpleInfo = p1.GetClassParam<CharDivineWeaponSimpleInfo>("CharDivineWeaponSimpleInfo");
+			m_charInstanceStarCrystalInfo = p1.GetClassParam<CharInstanceStarCrystalInfo>("CharInstanceStarCrystalInfo");
+			m_actor = p1.GetClassParam<StaticActor>("StaticActor");
 		}
 	}
 }

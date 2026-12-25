@@ -20,18 +20,18 @@ public class SoulAbyssNewHardFirstHalfRandomEffectItemUIController : UIControlle
 
 	private event Action<int, GameObject> EventOnButtonClick;
 
-	public void Init(Action<int, GameObject> _1)
+	public void Init(Action<int, GameObject> p1)
 	{
 		m_button.onClick.RemoveListener(OnButtonClick);
 		m_button.onClick.AddListener(OnButtonClick);
 		EventOnButtonClick = null;
-		EventOnButtonClick = _1;
+		EventOnButtonClick = p1;
 	}
 
-	public void UpdateItem(int _1, ActorSign _1)
+	public void UpdateItem(int p1, ActorSign p2)
 	{
-		m_assistId = _1;
-		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)_1);
+		m_assistId = p1;
+		ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)p2);
 		m_icon.sprite = AssetUtility.GetSprite(configDataActorSignInfo.NormalSignIconPath);
 	}
 

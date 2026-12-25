@@ -55,11 +55,11 @@ public class BaseBannerUICtrl : UIControllerBase
 		}
 	}
 
-	public void SetChance(float _1)
+	public void SetChance(float p1)
 	{
 		if (mtxtChanceAdd != null)
 		{
-			mtxtChanceAdd.text = $"+{_1:N1}%";
+			mtxtChanceAdd.text = $"+{p1:N1}%";
 		}
 	}
 
@@ -75,7 +75,7 @@ public class BaseBannerUICtrl : UIControllerBase
 		}
 	}
 
-	public void SetAnimationFactor(float _1, bool _1 = false)
+	public void SetAnimationFactor(float p1, bool p2 = false)
 	{
 		if (m_factorAnimation == null)
 		{
@@ -84,9 +84,9 @@ public class BaseBannerUICtrl : UIControllerBase
 		AnimationClip[] animationClips = m_factorAnimation.runtimeAnimatorController.animationClips;
 		if (animationClips != null && animationClips.Length != 0)
 		{
-			float nextAnimationFactor = Mathf.Clamp01(_1);
+			float nextAnimationFactor = Mathf.Clamp01(p1);
 			NextAnimationFactor = nextAnimationFactor;
-			if (_1)
+			if (p2)
 			{
 				CurAnimationFactor = NextAnimationFactor;
 				animationClips[0].SampleAnimation(gameObject, animationClips[0].length * CurAnimationFactor);
@@ -94,15 +94,15 @@ public class BaseBannerUICtrl : UIControllerBase
 		}
 	}
 
-	public virtual void Init(int _1)
+	public virtual void Init(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			SetAnimationFactor(0.5f, _1: true);
+			SetAnimationFactor(0.5f, p2: true);
 		}
 		else
 		{
-			SetAnimationFactor(1.5f, _1: true);
+			SetAnimationFactor(1.5f, p2: true);
 		}
 	}
 
@@ -126,14 +126,14 @@ public class BaseBannerUICtrl : UIControllerBase
 		}
 	}
 
-	public virtual void OnAdd(RectTransform _1)
+	public virtual void OnAdd(RectTransform p1)
 	{
 		LayoutElement layoutElement = GetComponent<LayoutElement>();
 		if (layoutElement == null)
 		{
 			layoutElement = gameObject.AddComponent<LayoutElement>();
 		}
-		layoutElement.preferredWidth = _1.rect.width;
+		layoutElement.preferredWidth = p1.rect.width;
 	}
 
 	public virtual void OnPreFocus()
@@ -167,7 +167,7 @@ public class BaseBannerUICtrl : UIControllerBase
 		return false;
 	}
 
-	public virtual void EnableWatch(bool _1)
+	public virtual void EnableWatch(bool p1)
 	{
 	}
 }

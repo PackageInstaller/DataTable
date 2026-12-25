@@ -23,17 +23,18 @@ public class StoreGiftAndPrivilegePanel
 
 	public Transform tabBtnsLayout;
 
-	public StoreId[] storeType = new StoreId[6]
+	public StoreId[] storeType = new StoreId[7]
 	{
 		StoreId.StoreId_NewPlayerLimitGift,
 		StoreId.StoreId_SpGift,
+		StoreId.StoreId_EveryStore,
 		StoreId.StoreId_Gift,
 		StoreId.StoreId_Privilege,
 		StoreId.StoreId_BackGift,
 		StoreId.StoreId_LevelGift
 	};
 
-	public ButtonEx[] storeTab = new ButtonEx[6];
+	public ButtonEx[] storeTab;
 
 	public StoreId m_showStoreId;
 
@@ -47,9 +48,9 @@ public class StoreGiftAndPrivilegePanel
 		RefreshTabFilterBubble(null);
 	}
 
-	public int CountGiftStoreItem(StoreId _1)
+	public int CountGiftStoreItem(StoreId p1)
 	{
-		if (!StoreUITask.IsStoreUnlock(_1))
+		if (!StoreUITask.IsStoreUnlock(p1))
 		{
 			return 0;
 		}
@@ -60,22 +61,22 @@ public class StoreGiftAndPrivilegePanel
 		{
 			ConfigDataGiftStoreItemInfo value = item.Value;
 			bool flag = value.GiftType == GiftType.GiftType_Item || value.GiftType == GiftType.GiftType_BackFlow || value.GiftType == GiftType.GiftType_Collection;
-			if (((value.StoreId == _1) & flag) && GameDoPay.CheckGoods(value.CommodityID))
+			if (((value.StoreId == p1) & flag) && GameDoPay.CheckGoods(value.CommodityID))
 			{
-				GiftStoreItem giftStoreItem = PlayerContext.GamePlayer._0024lzD(value.ID);
-				if (StoreGiftPanel.IsValidGiftGood(value, giftStoreItem, currServerTime))
+				GiftStoreItem p2 = PlayerContext.GamePlayer._0024nae(value.ID);
+				if (StoreGiftPanel.IsValidGiftGood(value, p2, currServerTime))
 				{
 					num++;
 				}
 			}
 		}
-		StoreId fixedStoreIdByGift = StoreGiftUtility.GetFixedStoreIdByGift(_1);
+		StoreId fixedStoreIdByGift = StoreGiftUtility.GetFixedStoreIdByGift(p1);
 		if (fixedStoreIdByGift != StoreId.StoreId_None)
 		{
-			FixedStore fixedStore = PlayerContext.GamePlayer._0024duD((int)fixedStoreIdByGift);
+			FixedStore fixedStore = PlayerContext.GamePlayer._0024fvD((int)fixedStoreIdByGift);
 			if (fixedStore != null)
 			{
-				IEnumerable<FixedStoreItem> enumerable = fixedStore._0024kib();
+				IEnumerable<FixedStoreItem> enumerable = fixedStore._0024qIb();
 				if (enumerable != null)
 				{
 					foreach (FixedStoreItem item2 in enumerable)
@@ -93,49 +94,59 @@ public class StoreGiftAndPrivilegePanel
 
 	public void Refresh()
 	{
+		if (rootPanel.activeInHierarchy && m_showStoreId == StoreId.StoreId_SpGift)
+		{
+			RefreshTab();
+			if (m_showStoreId != StoreId.StoreId_SpGift)
+			{
+				UpdateView(p1: false);
+				return;
+			}
+		}
 		giftPanel.Refresh();
 		privilegePanel.Refresh();
 	}
 
-	public void RefreshGiftPanelWithFilter(HashSet<int> _1)
+	public void RefreshGiftPanelWithFilter(HashSet<int> p1)
 	{
-		giftPanel.ResetFilter(_1, StoreGiftUtility.ShowFilterStoreIds.Contains(m_showStoreId));
-		RefreshTabFilterBubble(_1);
+		giftPanel.ResetFilter(p1, StoreGiftUtility.ShowFilterStoreIds.Contains(m_showStoreId));
+		RefreshTabFilterBubble(p1);
 	}
 
-	public void UpdateContent(StoreId _1)
+	public void UpdateContent(StoreId p1)
 	{
-		m_showStoreId = _1;
+		m_showStoreId = p1;
 		RefreshTab();
-		UpdateView(_1: true);
+		UpdateView(p1: true);
 	}
 
-	public void UpdateView(bool _1)
+	public void UpdateView(bool p1)
 	{
 		StoreUITask.UpdateRedPoint();
 		if (m_showStoreId != StoreId.StoreId_Privilege)
 		{
-			if (!_1)
+			if (!p1)
 			{
-				m_commonUIState.SetToUIStateExtra("Package", true);
-				giftFilterUICtrl.UpdateFilter(true);
+				m_commonUIState.SetToUIStateExtra("Package", p2: true);
+				giftFilterUICtrl.UpdateFilter(StoreGiftUtility.ShowFilterStoreIds.Contains(m_showStoreId));
 			}
 			giftPanel.UpdateContent(m_showStoreId);
 		}
 		else
 		{
-			if (!_1)
+			if (!p1)
 			{
-				m_commonUIState.SetToUIStateExtra("MonthCard", true);
+				m_commonUIState.SetToUIStateExtra("MonthCard", p2: true);
 			}
 			privilegePanel.UpdateContent();
-			giftFilterUICtrl.UpdateFilter(false);
+			giftFilterUICtrl.UpdateFilter(p1: false);
 		}
 	}
 
 	public void CreateTabBtn()
 	{
 		Transform transform = tabBtnsLayout.transform;
+		storeTab = new ButtonEx[storeType.Length];
 		for (int i = 0; i < transform.childCount; i++)
 		{
 			if (i < storeType.Length)
@@ -148,31 +159,32 @@ public class StoreGiftAndPrivilegePanel
 				});
 				GiftStoreTabBtnController giftStoreTabBtnController = GameObjectUtility.AddControllerToGameObject<GiftStoreTabBtnController>(storeTab[i].gameObject);
 				giftStoreTabBtnController.SubStoreId = storeTp;
-				giftStoreTabBtnController.UpdateFilterBubble(false);
+				giftStoreTabBtnController.UpdateFilterBubble(p1: false);
 				continue;
 			}
 			break;
 		}
 	}
 
-	public void OnSelectStore(StoreId _1)
+	public void OnSelectStore(StoreId p1)
 	{
-		m_showStoreId = _1;
+		m_showStoreId = p1;
 		RefreshTab();
-		UpdateView(_1: false);
+		UpdateView(p1: false);
 	}
 
 	public void RefreshTab()
 	{
 		int num = CountGiftStoreItem(StoreId.StoreId_SpGift);
-		int num2 = CountGiftStoreItem(StoreId.StoreId_Gift);
-		int num3 = CountGiftStoreItem(StoreId.StoreId_BackGift);
-		int num4 = CountGiftStoreItem(StoreId.StoreId_LevelGift);
-		int num5 = CountGiftStoreItem(StoreId.StoreId_NewPlayerLimitGift);
-		Debug.Log($"[StoreGiftAndPrivilegePanel] RefreshTab {m_showStoreId.ToString()}, spGiftCount {num}, giftCount {num2}, backGiftCount {num3}, levelGiftCount {num4}, newPlayerLimitGiftCount {num5}");
+		int num2 = CountGiftStoreItem(StoreId.StoreId_EveryStore);
+		int num3 = CountGiftStoreItem(StoreId.StoreId_Gift);
+		int num4 = CountGiftStoreItem(StoreId.StoreId_BackGift);
+		int num5 = CountGiftStoreItem(StoreId.StoreId_LevelGift);
+		int num6 = CountGiftStoreItem(StoreId.StoreId_NewPlayerLimitGift);
+		Debug.Log($"[StoreGiftAndPrivilegePanel] RefreshTab {m_showStoreId}, spGiftCount {num}, giftCount {num3}, backGiftCount {num4}, levelGiftCount {num5}, newPlayerLimitGiftCount {num6} everyDayCnt {num2}");
 		if (m_showStoreId == StoreId.StoreId_BackGift)
 		{
-			if (num3 <= 0)
+			if (num4 <= 0)
 			{
 				m_showStoreId = StoreId.StoreId_None;
 			}
@@ -184,27 +196,34 @@ public class StoreGiftAndPrivilegePanel
 				m_showStoreId = StoreId.StoreId_None;
 			}
 		}
-		else if (m_showStoreId == StoreId.StoreId_Gift)
+		else if (m_showStoreId == StoreId.StoreId_EveryStore)
 		{
 			if (num2 <= 0)
 			{
 				m_showStoreId = StoreId.StoreId_None;
 			}
 		}
-		else if (m_showStoreId == StoreId.StoreId_LevelGift)
+		else if (m_showStoreId == StoreId.StoreId_Gift)
 		{
-			if (num4 <= 0)
+			if (num3 <= 0)
 			{
 				m_showStoreId = StoreId.StoreId_None;
 			}
 		}
-		else if (m_showStoreId == StoreId.StoreId_NewPlayerLimitGift && num5 <= 0)
+		else if (m_showStoreId == StoreId.StoreId_LevelGift)
+		{
+			if (num5 <= 0)
+			{
+				m_showStoreId = StoreId.StoreId_None;
+			}
+		}
+		else if (m_showStoreId == StoreId.StoreId_NewPlayerLimitGift && num6 <= 0)
 		{
 			m_showStoreId = StoreId.StoreId_None;
 		}
 		if (m_showStoreId == StoreId.StoreId_None)
 		{
-			if (num5 > 0)
+			if (num6 > 0)
 			{
 				m_showStoreId = StoreId.StoreId_NewPlayerLimitGift;
 			}
@@ -214,13 +233,17 @@ public class StoreGiftAndPrivilegePanel
 			}
 			else if (num2 > 0)
 			{
-				m_showStoreId = StoreId.StoreId_Gift;
+				m_showStoreId = StoreId.StoreId_EveryStore;
 			}
 			else if (num3 > 0)
 			{
-				m_showStoreId = StoreId.StoreId_BackGift;
+				m_showStoreId = StoreId.StoreId_Gift;
 			}
 			else if (num4 > 0)
+			{
+				m_showStoreId = StoreId.StoreId_BackGift;
+			}
+			else if (num5 > 0)
 			{
 				m_showStoreId = StoreId.StoreId_LevelGift;
 			}
@@ -236,23 +259,26 @@ public class StoreGiftAndPrivilegePanel
 			case StoreId.StoreId_SpGift:
 				storeTab[i].SetActiveSafely(num > 0);
 				break;
-			case StoreId.StoreId_Gift:
+			case StoreId.StoreId_EveryStore:
 				storeTab[i].SetActiveSafely(num2 > 0);
 				break;
-			case StoreId.StoreId_BackGift:
+			case StoreId.StoreId_Gift:
 				storeTab[i].SetActiveSafely(num3 > 0);
+				break;
+			case StoreId.StoreId_BackGift:
+				storeTab[i].SetActiveSafely(num4 > 0);
 				break;
 			case StoreId.StoreId_Privilege:
 				if (Singleton<SDKProxy>.Instance.iOSReview)
 				{
-					storeTab[i].SetActiveSafely(_1: false);
+					storeTab[i].SetActiveSafely(p2: false);
 				}
 				break;
 			case StoreId.StoreId_LevelGift:
-				storeTab[i].SetActiveSafely(num4 > 0);
+				storeTab[i].SetActiveSafely(num5 > 0);
 				break;
 			case StoreId.StoreId_NewPlayerLimitGift:
-				storeTab[i].SetActiveSafely(num5 > 0);
+				storeTab[i].SetActiveSafely(num6 > 0);
 				break;
 			}
 		}
@@ -265,9 +291,9 @@ public class StoreGiftAndPrivilegePanel
 		}
 	}
 
-	private void RefreshTabFilterBubble(HashSet<int> _1)
+	private void RefreshTabFilterBubble(HashSet<int> p1)
 	{
-		bool flag = _1 != null;
+		bool flag = p1 != null;
 		ButtonEx[] array = storeTab;
 		for (int i = 0; i < array.Length; i++)
 		{
@@ -276,12 +302,12 @@ public class StoreGiftAndPrivilegePanel
 			{
 				if (flag)
 				{
-					int validGiftWareItems = StoreGiftUtility.GetValidGiftWareItems(component.SubStoreId, out var _, _1, _1: true);
-					component.UpdateFilterBubble(_1: true, validGiftWareItems);
+					int validGiftWareItems = StoreGiftUtility.GetValidGiftWareItems(component.SubStoreId, out var _, p1, p4: true);
+					component.UpdateFilterBubble(p1: true, validGiftWareItems);
 				}
 				else
 				{
-					component.UpdateFilterBubble(false);
+					component.UpdateFilterBubble(p1: false);
 				}
 			}
 		}

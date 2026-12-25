@@ -43,28 +43,28 @@ public class ActivityVoteResultUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ActivityVoteResultUITask StartTask(int _1)
+	public static ActivityVoteResultUITask StartTask(int p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("ActivityVoteResultUITask");
-		uIIntentCustom.SetParam("0", _1);
+		uIIntentCustom.SetParam("0", p1);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as ActivityVoteResultUITask;
 	}
 
-	public ActivityVoteResultUITask(string _1)
+	public ActivityVoteResultUITask(string p1)
 		: base("ActivityVoteResultUITask")
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -82,10 +82,10 @@ public class ActivityVoteResultUITask : UITask
 
 	protected override void UpdateView()
 	{
-		if ((GameStaticVar.gamePlayer._0024NTd() - m_curGetDateTime).TotalMinutes > 5.0)
+		if ((GameStaticVar.gamePlayer._0024PUd() - m_curGetDateTime).TotalMinutes > 5.0)
 		{
 			new ActivityVoteResultNetTask(m_voteId).Send(GetVoteResultEnd);
-			m_mainCtrl.SetActiveSafely(_1: false);
+			m_mainCtrl.SetActiveSafely(p2: false);
 		}
 		else
 		{
@@ -93,32 +93,32 @@ public class ActivityVoteResultUITask : UITask
 		}
 	}
 
-	private void GetVoteResultEnd(ActivityVoteResultNetTask _1)
+	private void GetVoteResultEnd(ActivityVoteResultNetTask p1)
 	{
-		DateTime curGetDateTime = GameStaticVar.gamePlayer._0024NTd();
-		m_voteInfo = _1.VoteInfo;
+		DateTime curGetDateTime = GameStaticVar.gamePlayer._0024PUd();
+		m_voteInfo = p1.VoteInfo;
 		m_curGetDateTime = curGetDateTime;
-		m_mainCtrl.SetActiveSafely(_1: true);
-		UpdateViewImp(_1: true);
+		m_mainCtrl.SetActiveSafely(p2: true);
+		UpdateViewImp(p1: true);
 	}
 
-	private void UpdateViewImp(bool _1)
+	private void UpdateViewImp(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_voteId, m_voteInfo);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_voteId = _1.GetStructParam<int>("0");
+		m_voteId = p1.GetStructParam<int>("0");
 	}
 
-	private void OnCloseClick(UIControllerBase _1)
+	private void OnCloseClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

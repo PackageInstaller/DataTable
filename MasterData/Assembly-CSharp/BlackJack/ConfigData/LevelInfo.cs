@@ -61,12 +61,12 @@ public sealed class LevelInfo : IMessage<LevelInfo>, IMessage, IEquatable<LevelI
 	}
 
 	[DebuggerNonUserCode]
-	public LevelInfo(LevelInfo _1)
+	public LevelInfo(LevelInfo p1)
 		: this()
 	{
-		Level_ = _1.Level_;
-		LevelConfigId_ = _1.LevelConfigId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Level_ = p1.Level_;
+		LevelConfigId_ = p1.LevelConfigId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class LevelInfo : IMessage<LevelInfo>, IMessage, IEquatable<LevelI
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as LevelInfo);
+		return Equals(p1 as LevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(LevelInfo _1)
+	public bool Equals(LevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (LevelConfigId != _1.LevelConfigId)
+		if (LevelConfigId != p1.LevelConfigId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class LevelInfo : IMessage<LevelInfo>, IMessage, IEquatable<LevelI
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Level != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Level);
 		}
 		if (LevelConfigId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LevelConfigId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LevelConfigId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class LevelInfo : IMessage<LevelInfo>, IMessage, IEquatable<LevelI
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(LevelInfo _1)
+	public void MergeFrom(LevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.LevelConfigId != 0)
+			if (p1.LevelConfigId != 0)
 			{
-				LevelConfigId = _1.LevelConfigId;
+				LevelConfigId = p1.LevelConfigId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 16u:
-				LevelConfigId = _1.ReadInt32();
+				LevelConfigId = p1.ReadInt32();
 				break;
 			}
 		}

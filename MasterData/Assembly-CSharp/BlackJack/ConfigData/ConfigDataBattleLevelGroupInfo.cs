@@ -107,7 +107,7 @@ public sealed class ConfigDataBattleLevelGroupInfo : IMessage<ConfigDataBattleLe
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBattleLevelGroupInfo()
@@ -115,15 +115,15 @@ public sealed class ConfigDataBattleLevelGroupInfo : IMessage<ConfigDataBattleLe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleLevelGroupInfo(ConfigDataBattleLevelGroupInfo _1)
+	public ConfigDataBattleLevelGroupInfo(ConfigDataBattleLevelGroupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupType_ = _1.GroupType_;
-		Icon_ = _1.Icon_;
-		Unlock_ = _1.Unlock_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupType_ = p1.GroupType_;
+		Icon_ = p1.Icon_;
+		Unlock_ = p1.Unlock_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,43 +133,43 @@ public sealed class ConfigDataBattleLevelGroupInfo : IMessage<ConfigDataBattleLe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleLevelGroupInfo);
+		return Equals(p1 as ConfigDataBattleLevelGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleLevelGroupInfo _1)
+	public bool Equals(ConfigDataBattleLevelGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupType != _1.GroupType)
+		if (GroupType != p1.GroupType)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (Unlock != _1.Unlock)
+		if (Unlock != p1.Unlock)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -210,36 +210,36 @@ public sealed class ConfigDataBattleLevelGroupInfo : IMessage<ConfigDataBattleLe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupType != GroupType.GroupType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)GroupType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)GroupType);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(34);
+			p1.WriteString(Icon);
 		}
 		if (Unlock.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(Unlock);
+			p1.WriteRawTag(42);
+			p1.WriteString(Unlock);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -275,59 +275,59 @@ public sealed class ConfigDataBattleLevelGroupInfo : IMessage<ConfigDataBattleLe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleLevelGroupInfo _1)
+	public void MergeFrom(ConfigDataBattleLevelGroupInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.GroupType != GroupType.GroupType_Unknow)
+			if (p1.GroupType != GroupType.GroupType_Unknow)
 			{
-				GroupType = _1.GroupType;
+				GroupType = p1.GroupType;
 			}
-			if (_1.Icon.Length != 0)
+			if (p1.Icon.Length != 0)
 			{
-				Icon = _1.Icon;
+				Icon = p1.Icon;
 			}
-			if (_1.Unlock.Length != 0)
+			if (p1.Unlock.Length != 0)
 			{
-				Unlock = _1.Unlock;
+				Unlock = p1.Unlock;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupType_ = (GroupType)_1.ReadEnum();
+				GroupType_ = (GroupType)p1.ReadEnum();
 				break;
 			case 34u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				Unlock = string.Intern(_1.ReadString());
+				Unlock = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -4,12 +4,12 @@ namespace BlackJack.ProjectU.Common;
 
 public static class ActorSignRestraintHelper
 {
-	public static int _0024Ocb(ActorSign _1, BattleActorChar _1)
+	public static int _0024TCb(ActorSign p1, BattleActorChar p2)
 	{
-		if (_1._0024bGC(FightLogicFlag.FightLogicFlag_IngoreRestrainedAsTarget))
+		if (p2._0024xhC(FightLogicFlag.FightLogicFlag_IngoreRestrainedAsTarget))
 		{
 			return 0;
 		}
-		return ActorSignMultHelper.GetActorSignRestraint(_1, _1._0024cFC());
+		return ActorSignMultHelper.GetActorSignRestraint(p1, p2._0024XgC());
 	}
 }

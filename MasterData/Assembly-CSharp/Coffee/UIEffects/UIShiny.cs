@@ -181,9 +181,9 @@ public class UIShiny : BaseMaterialEffect
 	protected override void OnEnable()
 	{
 		base.OnEnable();
-		effectPlayer.OnEnable((float num) =>
+		effectPlayer.OnEnable((float p1) =>
 		{
-			effectFactor = num;
+			effectFactor = p1;
 		});
 	}
 
@@ -193,53 +193,53 @@ public class UIShiny : BaseMaterialEffect
 		effectPlayer.OnDisable();
 	}
 
-	public override Hash128 GetMaterialHash(Material _1)
+	public override Hash128 GetMaterialHash(Material p1)
 	{
-		if (!isActiveAndEnabled || !_1 || !_1.shader)
+		if (!isActiveAndEnabled || !p1 || !p1.shader)
 		{
 			return BaseMaterialEffect.k_InvalidHash;
 		}
-		return new Hash128((uint)_1.GetInstanceID(), 8u, 0u, 0u);
+		return new Hash128((uint)p1.GetInstanceID(), 8u, 0u, 0u);
 	}
 
-	public override void ModifyMaterial(Material _1, Graphic _1)
+	public override void ModifyMaterial(Material p1, Graphic p2)
 	{
-		GraphicConnector.FindConnector(_1);
-		string text = "UIShiny.shader";
-		_1.shader = GetShader(text);
-		paramTex.RegisterMaterial(_1);
+		GraphicConnector.FindConnector(p2);
+		string p3 = "UIShiny.shader";
+		p1.shader = GetShader(p3);
+		paramTex.RegisterMaterial(p1);
 	}
 
-	public override void ModifyMesh(VertexHelper _1, Graphic _1)
+	public override void ModifyMesh(VertexHelper p1, Graphic p2)
 	{
 		if (isActiveAndEnabled)
 		{
 			float normalizedIndex = paramTex.GetNormalizedIndex(this);
-			Rect rect = m_EffectArea.GetEffectArea(_1, rectTransform.rect);
+			Rect p3 = m_EffectArea.GetEffectArea(p1, rectTransform.rect);
 			float f = m_Rotation * ((float)Math.PI / 180f);
 			Vector2 vector = new Vector2(Mathf.Cos(f), Mathf.Sin(f));
-			vector.x *= rect.height / rect.width;
+			vector.x *= p3.height / p3.width;
 			vector = vector.normalized;
 			UIVertex vertex = default;
-			Matrix2x3 matrix2x = new Matrix2x3(rect, vector.x, vector.y);
-			for (int i = 0; i < _1.currentVertCount; i++)
+			Matrix2x3 p4 = new Matrix2x3(p3, vector.x, vector.y);
+			for (int i = 0; i < p1.currentVertCount; i++)
 			{
-				_1.PopulateUIVertex(ref vertex, i);
-				connector.GetNormalizedFactor(m_EffectArea, i, matrix2x, vertex.position, out var _2);
-				vertex.uv0 = new Vector2(UIEffectPacker.ToFloat(vertex.uv0.x, vertex.uv0.y), UIEffectPacker.ToFloat(_2.y, normalizedIndex));
-				_1.SetUIVertex(vertex, i);
+				p1.PopulateUIVertex(ref vertex, i);
+				connector.GetNormalizedFactor(m_EffectArea, i, p4, vertex.position, out var p5);
+				vertex.uv0 = new Vector2(UIEffectPacker.ToFloat(vertex.uv0.x, vertex.uv0.y), UIEffectPacker.ToFloat(p5.y, normalizedIndex));
+				p1.SetUIVertex(vertex, i);
 			}
 		}
 	}
 
-	public void Play(bool _1 = true)
+	public void Play(bool p1 = true)
 	{
-		effectPlayer.Play(_1);
+		effectPlayer.Play(p1);
 	}
 
-	public void Stop(bool _1 = true)
+	public void Stop(bool p1 = true)
 	{
-		effectPlayer.Stop(_1);
+		effectPlayer.Stop(p1);
 	}
 
 	protected override void SetEffectParamsDirty()

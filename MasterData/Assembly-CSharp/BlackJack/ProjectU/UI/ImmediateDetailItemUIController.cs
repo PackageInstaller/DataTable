@@ -21,13 +21,13 @@ public class ImmediateDetailItemUIController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_curText;
 
-	public void ShowItem(ItemInfo _1, int _1 = 0)
+	public void ShowItem(ItemInfo p1, int p2 = 0)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.ItemId);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.ItemId);
 		m_icon.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		m_preText.text = _1.Count.ToString();
-		m_curText.text = _1.ToString();
-		int num = _1.Count.ToString().Length * 16;
+		m_preText.text = p1.Count.ToString();
+		m_curText.text = p2.ToString();
+		int num = p1.Count.ToString().Length * 16;
 		m_image.offsetMin = new Vector2(-num, m_image.offsetMin.y);
 		m_image.offsetMax = new Vector2(num, m_image.offsetMax.y);
 	}

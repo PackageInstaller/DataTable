@@ -38,34 +38,34 @@ public class YiJianLuChapterSelectUICtrl : UIControllerBase
 		HideAllCards();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public YiJianLuChapterCard CreateCard()
 	{
 		YiJianLuChapterCard yiJianLuChapterCard = GameObjectUtility.AddControllerToGameObject<YiJianLuChapterCard>(GameObjectInstanteUtil.Instantiate(m_prefabCard, m_layout.transform));
-		yiJianLuChapterCard.Initlize("YiJianLuChapterCard", _1: true);
+		yiJianLuChapterCard.Initlize("YiJianLuChapterCard", p2: true);
 		m_cards.Add(yiJianLuChapterCard);
 		return yiJianLuChapterCard;
 	}
 
-	public void ShowCards(List<ConfigDataSwordCompetitionChapterInfo> _1, Action<UIControllerBase> _1)
+	public void ShowCards(List<ConfigDataSwordCompetitionChapterInfo> p1, Action<UIControllerBase> p2)
 	{
-		int num = _1?.Count ?? 0;
+		int num = p1?.Count ?? 0;
 		for (int i = 0; i < num; i++)
 		{
-			ConfigDataSwordCompetitionChapterInfo configDataSwordCompetitionChapterInfo = _1.get_Item(i);
+			ConfigDataSwordCompetitionChapterInfo p3 = p1.get_Item(i);
 			YiJianLuChapterCard yiJianLuChapterCard = (m_cards.IsIndexValid(i) ? m_cards.get_Item(i) : CreateCard());
 			yiJianLuChapterCard.name = $"{m_prefabName}_{i}";
-			yiJianLuChapterCard.Inflate(configDataSwordCompetitionChapterInfo, _1);
-			yiJianLuChapterCard.SetActive(_1: true);
+			yiJianLuChapterCard.Inflate(p3, p2);
+			yiJianLuChapterCard.SetActive(p1: true);
 		}
 		for (int j = num; j < m_cards.Count; j++)
 		{
-			m_cards.get_Item(j).SetActive(_1: false);
+			m_cards.get_Item(j).SetActive(p1: false);
 		}
 	}
 
@@ -73,7 +73,7 @@ public class YiJianLuChapterSelectUICtrl : UIControllerBase
 	{
 		foreach (YiJianLuChapterCard card in m_cards)
 		{
-			card.SetActive(_1: false);
+			card.SetActive(p1: false);
 		}
 	}
 }

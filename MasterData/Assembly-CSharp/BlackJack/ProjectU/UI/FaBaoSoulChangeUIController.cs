@@ -62,17 +62,17 @@ public class FaBaoSoulChangeUIController : UIControllerBase
 	[AutoBind("./Root/Detail/LeftPart/StateChange", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_stateChange;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(List<FaBaoLinbaoHandBookInfo> _1, FaBaoActor _1, FaBaoSoulSlotInfo _1)
+	public void UpdatePanel(List<FaBaoLinbaoHandBookInfo> p1, FaBaoActor p2, FaBaoSoulSlotInfo p3)
 	{
 		m_bagItems.Clear();
-		m_bagItems.AddRange(_1);
-		m_faBaoActor = _1;
-		m_soulSlotInfo = _1;
+		m_bagItems.AddRange(p1);
+		m_faBaoActor = p2;
+		m_soulSlotInfo = p3;
 		ShowList();
 		UpdateLeftInfo();
 	}
@@ -90,7 +90,7 @@ public class FaBaoSoulChangeUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	private void ShowList(bool _1 = false)
+	private void ShowList(bool p1 = false)
 	{
 		if (m_bagItems.Count > 0 && m_curBagItem == null)
 		{
@@ -101,13 +101,13 @@ public class FaBaoSoulChangeUIController : UIControllerBase
 		if (m_curBagItem != null && m_curBagItem != m_bagItems.get_Item(0) && m_bagItems.Count != 0)
 		{
 			_ = m_loopScrollView.normalizedPosition;
-			m_loopScrollView.RefillCells((!_1) ? m_loopScrollView.StartItemIndex : 0, _1);
+			m_loopScrollView.RefillCells((!p1) ? m_loopScrollView.StartItemIndex : 0, p1);
 		}
 		else
 		{
 			m_loopScrollView.RefillCells();
 		}
-		if ((m_curBagItem == null) | _1)
+		if ((m_curBagItem == null) | p1)
 		{
 			ResetScrollViewToTop();
 		}
@@ -120,18 +120,18 @@ public class FaBaoSoulChangeUIController : UIControllerBase
 		m_listItemPool.CreatePools();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		FaBaoSlotIconUIController faBaoSlotIconUIController = GameObjectUtility.AddControllerToGameObject<FaBaoSlotIconUIController>(_1);
+		FaBaoSlotIconUIController faBaoSlotIconUIController = GameObjectUtility.AddControllerToGameObject<FaBaoSlotIconUIController>(p2);
 		faBaoSlotIconUIController.Init();
 		faBaoSlotIconUIController.RegisterItemClickEvent(OnBagItemClick);
 		faBaoSlotIconUIController.RegisterItemNeedFillEvent(OnBagItemNeedFill);
 		m_itemCtrlList.Add(faBaoSlotIconUIController);
 	}
 
-	private void OnBagItemNeedFill(UIControllerBase _1)
+	private void OnBagItemNeedFill(UIControllerBase p1)
 	{
-		FaBaoSlotIconUIController faBaoSlotIconUIController = _1 as FaBaoSlotIconUIController;
+		FaBaoSlotIconUIController faBaoSlotIconUIController = p1 as FaBaoSlotIconUIController;
 		if (!(faBaoSlotIconUIController == null))
 		{
 			int itemIndex = faBaoSlotIconUIController.ScrollItemCtrl.ItemIndex;
@@ -140,7 +140,7 @@ public class FaBaoSoulChangeUIController : UIControllerBase
 				FaBaoLinbaoHandBookInfo faBaoLinbaoHandBookInfo = m_bagItems.get_Item(itemIndex);
 				ConfigDataFaBaoLinbaoInfo configDataFaBaoLinbaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoLinbaoInfo(faBaoLinbaoHandBookInfo.LinbaoId);
 				faBaoSlotIconUIController.ShowItem(faBaoLinbaoHandBookInfo, configDataFaBaoLinbaoInfo);
-				faBaoSlotIconUIController.SetActiveSafely(_1: true);
+				faBaoSlotIconUIController.SetActiveSafely(p2: true);
 				faBaoSlotIconUIController.ShowFrame(m_curBagItem == m_bagItems.get_Item(itemIndex));
 			}
 			else
@@ -155,16 +155,16 @@ public class FaBaoSoulChangeUIController : UIControllerBase
 		m_loopScrollView.normalizedPosition = Vector2.one;
 	}
 
-	private void OnBagItemClick(UIControllerBase _1)
+	private void OnBagItemClick(UIControllerBase p1)
 	{
-		FaBaoSlotIconUIController faBaoSlotIconUIController = _1 as FaBaoSlotIconUIController;
+		FaBaoSlotIconUIController faBaoSlotIconUIController = p1 as FaBaoSlotIconUIController;
 		if (faBaoSlotIconUIController == null)
 		{
 			return;
 		}
 		foreach (FaBaoSlotIconUIController itemCtrl in m_itemCtrlList)
 		{
-			itemCtrl.ShowFrame(_1: false);
+			itemCtrl.ShowFrame(p1: false);
 		}
 		int itemIndex = faBaoSlotIconUIController.ScrollItemCtrl.ItemIndex;
 		if (m_bagItems.get_Item(itemIndex).Equals(m_curBagItem))
@@ -174,7 +174,7 @@ public class FaBaoSoulChangeUIController : UIControllerBase
 		else
 		{
 			m_curBagItem = m_bagItems.get_Item(itemIndex);
-			faBaoSlotIconUIController.ShowFrame(_1: true);
+			faBaoSlotIconUIController.ShowFrame(p1: true);
 		}
 		UpdateLeftInfo();
 	}

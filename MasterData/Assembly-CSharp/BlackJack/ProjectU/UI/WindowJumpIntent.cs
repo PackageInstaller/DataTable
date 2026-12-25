@@ -18,43 +18,43 @@ public class WindowJumpIntent
 		m_params = null;
 	}
 
-	public WindowJumpIntent PushParam<T>(T _1)
+	public WindowJumpIntent PushParam<T>(T p1)
 	{
 		if (m_params == null)
 		{
 			m_params = new List<object>();
 		}
-		m_params.Add(_1);
+		m_params.Add(p1);
 		return this;
 	}
 
-	public WindowJumpIntent PushParam<T>(T _1, int _1)
+	public WindowJumpIntent PushParam<T>(T p1, int p2)
 	{
 		if (m_params == null)
 		{
 			m_params = new List<object>();
 		}
-		if (m_params.Count > _1)
+		if (m_params.Count > p2)
 		{
-			m_params.set_Item(_1, (object)_1);
+			m_params.set_Item(p2, (object)p1);
 		}
-		for (int i = 0; i < _1 - m_params.Count; i++)
+		for (int i = 0; i < p2 - m_params.Count; i++)
 		{
 			m_params.Add(null);
 		}
-		m_params.Add(_1);
+		m_params.Add(p1);
 		return this;
 	}
 
-	public T GetStructParam<T>(int _1) where T : struct
+	public T GetStructParam<T>(int p1) where T : struct
 	{
-		if (m_params == null || m_params.Count <= _1)
+		if (m_params == null || m_params.Count <= p1)
 		{
 			return default;
 		}
 		try
 		{
-			return (T)m_params.get_Item(_1);
+			return (T)m_params.get_Item(p1);
 		}
 		catch
 		{
@@ -62,15 +62,15 @@ public class WindowJumpIntent
 		}
 	}
 
-	public T GetClassParam<T>(int _1) where T : class
+	public T GetClassParam<T>(int p1) where T : class
 	{
-		if (m_params == null || m_params.Count <= _1)
+		if (m_params == null || m_params.Count <= p1)
 		{
 			return null;
 		}
 		try
 		{
-			return m_params.get_Item(_1) as T;
+			return m_params.get_Item(p1) as T;
 		}
 		catch
 		{

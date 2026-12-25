@@ -64,12 +64,12 @@ public class CTriditionalStyleRankType2UIController : RankingListUIController
 		cTriditionalStyleRankingListItemController.EventOnPlayerStrongCharClick = OnSelfDetailBtnClick;
 		cTriditionalStyleRankingListItemController.EventOnFormationButtonClick += OnFormationButtonClick;
 		m_selfItemCtrl = cTriditionalStyleRankingListItemController;
-		ScrollPool.poolInfo[0].prefab.SetActiveSafely(_1: false);
+		ScrollPool.poolInfo[0].prefab.SetActiveSafely(p2: false);
 	}
 
-	protected override void OnPoolObjectCreated(string _1, GameObject _1)
+	protected override void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		CTriditionalStyleRankingListItemController component = _1.GetComponent<CTriditionalStyleRankingListItemController>();
+		CTriditionalStyleRankingListItemController component = p2.GetComponent<CTriditionalStyleRankingListItemController>();
 		component.Init(component);
 		component.EventOnUIItemNeedFill = OnUIItemNeedFill;
 		component.EventOnUIItemClick = OnUIItemClick;
@@ -77,11 +77,11 @@ public class CTriditionalStyleRankType2UIController : RankingListUIController
 		component.EventOnFormationButtonClick += OnFormationButtonClick;
 	}
 
-	public void ShowRankingList(RankingListInfo _1, RankingListType _1, int _1)
+	public void ShowRankingList(RankingListInfo p1, RankingListType p2, int p3)
 	{
-		ShowRankingList(_1, _1);
-		UpdateRankTabState(_1);
-		if (_1 == null)
+		ShowRankingList(p1, p2);
+		UpdateRankTabState(p3);
+		if (p1 == null)
 		{
 			CTriditionalStyleRankingListItemController cTriditionalStyleRankingListItemController = m_selfItemCtrl as CTriditionalStyleRankingListItemController;
 			if (cTriditionalStyleRankingListItemController != null)
@@ -91,46 +91,46 @@ public class CTriditionalStyleRankType2UIController : RankingListUIController
 		}
 	}
 
-	public virtual void BuildToggles(int _1, List<int> _1)
+	public virtual void BuildToggles(int p1, List<int> p2)
 	{
 		m_toggleList.Clear();
 		m_ToggleBtnPool.Deactive();
-		for (int i = 0; i < _1.Count && i < _1.Count; i++)
+		for (int i = 0; i < p2.Count && i < p2.Count; i++)
 		{
-			bool _2 = false;
-			CTriditionalStyleRankLevelToggleCtrl cTriditionalStyleRankLevelToggleCtrl = m_ToggleBtnPool.Allocate(out _2);
-			if (_2)
+			bool p3 = false;
+			CTriditionalStyleRankLevelToggleCtrl cTriditionalStyleRankLevelToggleCtrl = m_ToggleBtnPool.Allocate(out p3);
+			if (p3)
 			{
 				cTriditionalStyleRankLevelToggleCtrl.Init(OnToggleChange);
 			}
-			string extRankTab = CTriditionalStyleUtil.GetExtRankTab(_1, _1.get_Item(i));
-			cTriditionalStyleRankLevelToggleCtrl.UpdateToggle(i, _1.get_Item(i), extRankTab);
+			string extRankTab = CTriditionalStyleUtil.GetExtRankTab(p1, p2.get_Item(i));
+			cTriditionalStyleRankLevelToggleCtrl.UpdateToggle(i, p2.get_Item(i), extRankTab);
 			m_toggleList.Add(cTriditionalStyleRankLevelToggleCtrl);
 		}
 	}
 
-	public void ShowLevelPass(UserSummary _1, List<CharSimpleInfo> _1, GameObject _1)
+	public void ShowLevelPass(UserSummary p1, List<CharSimpleInfo> p2, GameObject p3)
 	{
-		m_levelPassInfoCtrl.Show(_1, _1, _1);
+		m_levelPassInfoCtrl.Show(p1, p2, p3);
 	}
 
-	public void Close(Action _1)
+	public void Close(Action p1)
 	{
 		m_levelPassInfoCtrl.Hide();
-		StateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		StateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void UpdateRankTabState(int _1)
+	private void UpdateRankTabState(int p1)
 	{
 		foreach (CTriditionalStyleRankLevelToggleCtrl toggle in m_toggleList)
 		{
-			toggle.RefreshToggle(_1);
+			toggle.RefreshToggle(p1);
 		}
 		m_levelPassInfoCtrl.Hide();
 	}
@@ -143,17 +143,17 @@ public class CTriditionalStyleRankType2UIController : RankingListUIController
 		}
 	}
 
-	protected void OnToggleChange(int _1)
+	protected void OnToggleChange(int p1)
 	{
 		if (EventOnRankLevelChange != null)
 		{
-			EventOnRankLevelChange(_1);
+			EventOnRankLevelChange(p1);
 		}
 	}
 
-	private void OnPlayerStrongCharClick(UIControllerBase _1)
+	private void OnPlayerStrongCharClick(UIControllerBase p1)
 	{
-		RankingListItemController rankingListItemController = _1 as RankingListItemController;
+		RankingListItemController rankingListItemController = p1 as RankingListItemController;
 		RankingListPlayerInfo rankingListPlayerInfo = ((m_rankingListInfo != null && m_rankingListInfo.PlayerList.Count > rankingListItemController.ItemIndex) ? m_rankingListInfo.PlayerList.get_Item(rankingListItemController.ItemIndex) : null);
 		if (rankingListPlayerInfo != null && EventOnPlayerStrongCharClick != null)
 		{
@@ -161,27 +161,27 @@ public class CTriditionalStyleRankType2UIController : RankingListUIController
 		}
 	}
 
-	private void OnSelfDetailBtnClick(UIControllerBase _1)
+	private void OnSelfDetailBtnClick(UIControllerBase p1)
 	{
 		if (EventOnPlayerStrongCharClick != null)
 		{
-			EventOnPlayerStrongCharClick(GameStaticVar.gamePlayer._0024gyD(), m_selfItemCtrl.CharImage.gameObject);
+			EventOnPlayerStrongCharClick(GameStaticVar.gamePlayer._0024izD(), m_selfItemCtrl.CharImage.gameObject);
 		}
 	}
 
-	private void OnFormationButtonClick(UserSummary _1, GameObject _1)
+	private void OnFormationButtonClick(UserSummary p1, GameObject p2)
 	{
 		if (EventOnFormationButtonClick != null)
 		{
-			EventOnFormationButtonClick(_1, _1);
+			EventOnFormationButtonClick(p1, p2);
 		}
 	}
 
-	private void OnPassHeroIconClick(UserSummary _1, CharSimpleInfo _1)
+	private void OnPassHeroIconClick(UserSummary p1, CharSimpleInfo p2)
 	{
 		if (EventOnPassHeroIconClick != null)
 		{
-			EventOnPassHeroIconClick(_1, _1);
+			EventOnPassHeroIconClick(p1, p2);
 		}
 	}
 }

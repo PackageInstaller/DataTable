@@ -95,14 +95,14 @@ public sealed class ArenaOpponentAttackAck : IMessage<ArenaOpponentAttackAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ArenaOpponentAttackAck(ArenaOpponentAttackAck _1)
+	public ArenaOpponentAttackAck(ArenaOpponentAttackAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		AutoBattle_ = _1.AutoBattle_;
-		OpponentDefensiveBattleInfo_ = ((_1.OpponentDefensiveBattleInfo_ != null) ? _1.OpponentDefensiveBattleInfo_.Clone() : null);
-		BattleBeginInfo_ = ((_1.BattleBeginInfo_ != null) ? _1.BattleBeginInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		AutoBattle_ = p1.AutoBattle_;
+		OpponentDefensiveBattleInfo_ = ((p1.OpponentDefensiveBattleInfo_ != null) ? p1.OpponentDefensiveBattleInfo_.Clone() : null);
+		BattleBeginInfo_ = ((p1.BattleBeginInfo_ != null) ? p1.BattleBeginInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ArenaOpponentAttackAck : IMessage<ArenaOpponentAttackAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ArenaOpponentAttackAck);
+		return Equals(p1 as ArenaOpponentAttackAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ArenaOpponentAttackAck _1)
+	public bool Equals(ArenaOpponentAttackAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (AutoBattle != _1.AutoBattle)
+		if (AutoBattle != p1.AutoBattle)
 		{
 			return false;
 		}
-		if (!object.Equals(OpponentDefensiveBattleInfo, _1.OpponentDefensiveBattleInfo))
+		if (!object.Equals(OpponentDefensiveBattleInfo, p1.OpponentDefensiveBattleInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(BattleBeginInfo, _1.BattleBeginInfo))
+		if (!object.Equals(BattleBeginInfo, p1.BattleBeginInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ArenaOpponentAttackAck : IMessage<ArenaOpponentAttackAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (AutoBattle)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(AutoBattle);
+			p1.WriteRawTag(16);
+			p1.WriteBool(AutoBattle);
 		}
 		if (OpponentDefensiveBattleInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(OpponentDefensiveBattleInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(OpponentDefensiveBattleInfo);
 		}
 		if (BattleBeginInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(BattleBeginInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(BattleBeginInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,69 +237,69 @@ public sealed class ArenaOpponentAttackAck : IMessage<ArenaOpponentAttackAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ArenaOpponentAttackAck _1)
+	public void MergeFrom(ArenaOpponentAttackAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.AutoBattle)
+		if (p1.AutoBattle)
 		{
-			AutoBattle = _1.AutoBattle;
+			AutoBattle = p1.AutoBattle;
 		}
-		if (_1.OpponentDefensiveBattleInfo_ != null)
+		if (p1.OpponentDefensiveBattleInfo_ != null)
 		{
 			if (OpponentDefensiveBattleInfo_ == null)
 			{
 				OpponentDefensiveBattleInfo_ = new ProArenaBattleInfo();
 			}
-			OpponentDefensiveBattleInfo.MergeFrom(_1.OpponentDefensiveBattleInfo);
+			OpponentDefensiveBattleInfo.MergeFrom(p1.OpponentDefensiveBattleInfo);
 		}
-		if (_1.BattleBeginInfo_ != null)
+		if (p1.BattleBeginInfo_ != null)
 		{
 			if (BattleBeginInfo_ == null)
 			{
 				BattleBeginInfo_ = new ProBattleBeginInfo();
 			}
-			BattleBeginInfo.MergeFrom(_1.BattleBeginInfo);
+			BattleBeginInfo.MergeFrom(p1.BattleBeginInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				AutoBattle = _1.ReadBool();
+				AutoBattle = p1.ReadBool();
 				break;
 			case 26u:
 				if (OpponentDefensiveBattleInfo_ == null)
 				{
 					OpponentDefensiveBattleInfo_ = new ProArenaBattleInfo();
 				}
-				_1.ReadMessage(OpponentDefensiveBattleInfo_);
+				p1.ReadMessage(OpponentDefensiveBattleInfo_);
 				break;
 			case 34u:
 				if (BattleBeginInfo_ == null)
 				{
 					BattleBeginInfo_ = new ProBattleBeginInfo();
 				}
-				_1.ReadMessage(BattleBeginInfo_);
+				p1.ReadMessage(BattleBeginInfo_);
 				break;
 			}
 		}

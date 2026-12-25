@@ -88,14 +88,14 @@ public sealed class XiyouWayPointCompleteEventAck : IMessage<XiyouWayPointComple
 	}
 
 	[DebuggerNonUserCode]
-	public XiyouWayPointCompleteEventAck(XiyouWayPointCompleteEventAck _1)
+	public XiyouWayPointCompleteEventAck(XiyouWayPointCompleteEventAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		ChooseIndex_ = _1.ChooseIndex_;
-		Params_ = _1.Params_.Clone();
-		NextEventInfo_ = ((_1.NextEventInfo_ != null) ? _1.NextEventInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		ChooseIndex_ = p1.ChooseIndex_;
+		Params_ = p1.Params_.Clone();
+		NextEventInfo_ = ((p1.NextEventInfo_ != null) ? p1.NextEventInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class XiyouWayPointCompleteEventAck : IMessage<XiyouWayPointComple
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as XiyouWayPointCompleteEventAck);
+		return Equals(p1 as XiyouWayPointCompleteEventAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(XiyouWayPointCompleteEventAck _1)
+	public bool Equals(XiyouWayPointCompleteEventAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (ChooseIndex != _1.ChooseIndex)
+		if (ChooseIndex != p1.ChooseIndex)
 		{
 			return false;
 		}
-		if (!Params_.Equals(_1.Params_))
+		if (!Params_.Equals(p1.Params_))
 		{
 			return false;
 		}
-		if (!object.Equals(NextEventInfo, _1.NextEventInfo))
+		if (!object.Equals(NextEventInfo, p1.NextEventInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class XiyouWayPointCompleteEventAck : IMessage<XiyouWayPointComple
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (ChooseIndex != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ChooseIndex);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ChooseIndex);
 		}
-		Params_.WriteTo(_1, _repeated_Params_codec);
+		Params_.WriteTo(p1, _repeated_Params_codec);
 		if (NextEventInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(NextEventInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(NextEventInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,59 +220,59 @@ public sealed class XiyouWayPointCompleteEventAck : IMessage<XiyouWayPointComple
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(XiyouWayPointCompleteEventAck _1)
+	public void MergeFrom(XiyouWayPointCompleteEventAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.ChooseIndex != 0)
+		if (p1.ChooseIndex != 0)
 		{
-			ChooseIndex = _1.ChooseIndex;
+			ChooseIndex = p1.ChooseIndex;
 		}
-		Params_.Add(_1.Params_);
-		if (_1.NextEventInfo_ != null)
+		Params_.Add(p1.Params_);
+		if (p1.NextEventInfo_ != null)
 		{
 			if (NextEventInfo_ == null)
 			{
 				NextEventInfo_ = new ProXiyouCommonEventInfo();
 			}
-			NextEventInfo.MergeFrom(_1.NextEventInfo);
+			NextEventInfo.MergeFrom(p1.NextEventInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				ChooseIndex = _1.ReadInt32();
+				ChooseIndex = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
-				Params_.AddEntriesFrom(_1, _repeated_Params_codec);
+				Params_.AddEntriesFrom(p1, _repeated_Params_codec);
 				break;
 			case 34u:
 				if (NextEventInfo_ == null)
 				{
 					NextEventInfo_ = new ProXiyouCommonEventInfo();
 				}
-				_1.ReadMessage(NextEventInfo_);
+				p1.ReadMessage(NextEventInfo_);
 				break;
 			}
 		}

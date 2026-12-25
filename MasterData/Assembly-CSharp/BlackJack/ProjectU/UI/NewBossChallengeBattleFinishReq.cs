@@ -23,11 +23,11 @@ public class NewBossChallengeBattleFinishReq : NetWorkTaskBase
 
 	public List<BagItem> TreasureBoxRewardItems { get; private set; }
 
-	public NewBossChallengeBattleFinishReq(int _1, bool _1, BattleRecord _1)
+	public NewBossChallengeBattleFinishReq(int p1, bool p2, BattleRecord p3)
 	{
-		m_levelId = _1;
-		m_battleRecord = _1;
-		m_isOverwrite = _1;
+		m_levelId = p1;
+		m_battleRecord = p3;
+		m_isOverwrite = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -45,15 +45,15 @@ public class NewBossChallengeBattleFinishReq : NetWorkTaskBase
 		}
 	}
 
-	protected void OnBossChallengeBattleFinishAck(int _1, int _1, bool _1, bool _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1)
+	protected void OnBossChallengeBattleFinishAck(int p1, int p2, bool p3, bool p4, List<BagItem> p5, List<BagItem> p6, List<BagItem> p7)
 	{
-		Result = _1;
-		m_levelId = _1;
-		m_isOverwrite = _1;
-		IsWin = _1;
-		RewardItems = _1;
-		AchievementRewardItems = _1;
-		TreasureBoxRewardItems = _1;
+		Result = p1;
+		m_levelId = p2;
+		m_isOverwrite = p4;
+		IsWin = p3;
+		RewardItems = p5;
+		AchievementRewardItems = p6;
+		TreasureBoxRewardItems = p7;
 		OnTransactionComplete();
 	}
 

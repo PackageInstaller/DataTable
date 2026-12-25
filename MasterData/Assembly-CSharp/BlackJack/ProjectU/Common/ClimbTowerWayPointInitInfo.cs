@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class ClimbTowerWayPointInitInfo
 {
 	[CompilerGenerated]
-	private int _0024aDA;
+	private int _0024sDA;
 
 	[CompilerGenerated]
-	private int _0024ADA;
+	private int _0024SDA;
 
 	public int WayPointId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024aDA;
+			return _0024sDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aDA = value;
+			_0024sDA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class ClimbTowerWayPointInitInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ADA;
+			return _0024SDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ADA = value;
+			_0024SDA = value;
 		}
 	}
 }

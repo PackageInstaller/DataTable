@@ -20,18 +20,18 @@ public class WorldMapStageMonsterActorController : WorldMapStageActorBaseControl
 
 	private List<ParticleSystem> m_particleList;
 
-	public static WorldMapStageMonsterActorController CreateStageActor(ConfigDataWayPointEventInfo _1, Transform _1)
+	public static WorldMapStageMonsterActorController CreateStageActor(ConfigDataWayPointEventInfo p1, Transform p2)
 	{
 		WorldMapStageMonsterActorController worldMapStageMonsterActorController = null;
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			worldMapStageMonsterActorController = GameObjectUtility.AddControllerToGameObject<WorldMapStageMonsterActorController>(SceneActorUtility.CreateNormalSceneActorGameObject(_1.CharId, 0, _1, _1: false).gameObject);
-			worldMapStageMonsterActorController.m_eventInfo = _1;
+			worldMapStageMonsterActorController = GameObjectUtility.AddControllerToGameObject<WorldMapStageMonsterActorController>(SceneActorUtility.CreateNormalSceneActorGameObject(p1.CharId, 0, p2, p4: false).gameObject);
+			worldMapStageMonsterActorController.m_eventInfo = p1;
 			worldMapStageMonsterActorController.Initialize();
 		}
 		else
 		{
-			worldMapStageMonsterActorController = CreateCtrlByModel(_1, _1);
+			worldMapStageMonsterActorController = CreateCtrlByModel(p1, p2);
 			if (worldMapStageMonsterActorController == null)
 			{
 				return null;
@@ -41,17 +41,17 @@ public class WorldMapStageMonsterActorController : WorldMapStageActorBaseControl
 		return worldMapStageMonsterActorController;
 	}
 
-	private static WorldMapStageMonsterActorController CreateCtrlByModel(ConfigDataWayPointEventInfo _1, Transform _1)
+	private static WorldMapStageMonsterActorController CreateCtrlByModel(ConfigDataWayPointEventInfo p1, Transform p2)
 	{
-		string model = _1.Model;
+		string model = p1.Model;
 		GameObject resource = Singleton<LoaderManager>.Instance.GetResource<GameObject>(model);
 		if (resource == null)
 		{
 			return null;
 		}
 		WorldMapStageMonsterActorController worldMapStageMonsterActorController = GameObjectUtility.AddControllerToGameObject<WorldMapStageMonsterActorController>(GameObjectInstanteUtil.Instantiate(resource));
-		worldMapStageMonsterActorController.transform.SetParent(_1, worldPositionStays: false);
-		worldMapStageMonsterActorController.m_eventInfo = _1;
+		worldMapStageMonsterActorController.transform.SetParent(p2, worldPositionStays: false);
+		worldMapStageMonsterActorController.m_eventInfo = p1;
 		return worldMapStageMonsterActorController;
 	}
 
@@ -72,7 +72,7 @@ public class WorldMapStageMonsterActorController : WorldMapStageActorBaseControl
 		m_particleList = gameObject.GetComponentsInChildren<ParticleSystem>().ToList();
 		if (m_eventInfo.FuncType == WayPointEventFuncType.WayPointEventFuncType_TreasureBox)
 		{
-			ShowEff(_1: false);
+			ShowEff(p1: false);
 		}
 		InitModelPos();
 	}
@@ -121,11 +121,11 @@ public class WorldMapStageMonsterActorController : WorldMapStageActorBaseControl
 			{
 				m_animator.SetTrigger("Open");
 			}
-			ShowEff(_1: true);
+			ShowEff(p1: true);
 		}
 	}
 
-	public void ShowEff(bool _1)
+	public void ShowEff(bool p1)
 	{
 		if (m_particleList == null)
 		{
@@ -133,8 +133,8 @@ public class WorldMapStageMonsterActorController : WorldMapStageActorBaseControl
 		}
 		foreach (ParticleSystem particle in m_particleList)
 		{
-			particle.SetActiveSafely(_1);
-			if (_1)
+			particle.SetActiveSafely(p1);
+			if (p1)
 			{
 				particle.Play();
 			}

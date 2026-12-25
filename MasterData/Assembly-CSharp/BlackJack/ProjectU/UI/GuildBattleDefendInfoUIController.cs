@@ -73,7 +73,7 @@ public class GuildBattleDefendInfoUIController : UIControllerBase
 
 	public void Init()
 	{
-		m_scrollItemCtrl.Init(this, _1: false);
+		m_scrollItemCtrl.Init(this, p2: false);
 		m_unlockItemCtrl.Init();
 		m_unlockItemCtrl.EventOnPlayBackButtonClick += OnPlayButtonClick;
 		m_fetterPreviewCtrl.Init();
@@ -81,33 +81,33 @@ public class GuildBattleDefendInfoUIController : UIControllerBase
 		EventOnPlayBackButtonClick = null;
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollItemCtrl = m_scrollItemCtrl;
-		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, _1);
+		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, p1);
 	}
 
-	public void UpdateItem(int _1, ulong _1, GuildBattleDefFormationSimpleInfo _1, bool _1 = false)
+	public void UpdateItem(int p1, ulong p2, GuildBattleDefFormationSimpleInfo p3, bool p4 = false)
 	{
-		GuildBattleAttackIndexInfo guildBattleAttackIndexInfo = GuildBattleUtil.GetGuildBattleAttackIndexInfo(_1);
-		m_guildId = _1;
-		m_isLock = guildBattleAttackIndexInfo == null || guildBattleAttackIndexInfo.AttackIdx < _1;
-		m_isBreak = guildBattleAttackIndexInfo != null && guildBattleAttackIndexInfo.AttackIdx > _1;
+		GuildBattleAttackIndexInfo guildBattleAttackIndexInfo = GuildBattleUtil.GetGuildBattleAttackIndexInfo(p2);
+		m_guildId = p2;
+		m_isLock = guildBattleAttackIndexInfo == null || guildBattleAttackIndexInfo.AttackIdx < p1;
+		m_isBreak = guildBattleAttackIndexInfo != null && guildBattleAttackIndexInfo.AttackIdx > p1;
 		m_stateCtrl.SetToUIStateExtra(m_isLock ? "Lock" : "Unlock");
 		if (m_isLock)
 		{
-			m_lockItemCtrl.UpdateItem(_1);
+			m_lockItemCtrl.UpdateItem(p1);
 		}
 		else
 		{
-			m_unlockItemCtrl.UpdateItem(_1, m_guildId, _1, _1);
+			m_unlockItemCtrl.UpdateItem(p1, m_guildId, p3, p4);
 			if (m_unlockItemCtrl.CanCheckFormation)
 			{
-				m_fetterPreviewCtrl.UpdateItem((_1 != null) ? _1.CharacterIds : new List<int>());
+				m_fetterPreviewCtrl.UpdateItem((p3 != null) ? p3.CharacterIds : new List<int>());
 			}
 			else
 			{
-				m_fetterPreviewCtrl.ShowOrHideItem(_1: false);
+				m_fetterPreviewCtrl.ShowOrHideItem(p1: false);
 			}
 		}
 		Vector2 sizeDelta = m_selfObj.sizeDelta;

@@ -35,16 +35,16 @@ public class TestFillAmountCtrl : MonoBehaviour
 		fillAmountController2.actionOnIdChanged = (Action<bool>)Delegate.Combine(fillAmountController2.actionOnIdChanged, new Action<bool>(OnIdChanged));
 	}
 
-	private int OnGetMaxValue(int _1)
+	private int OnGetMaxValue(int p1)
 	{
-		if (isMaxZero && _1 == int.Parse(maxl.text))
+		if (isMaxZero && p1 == int.Parse(maxl.text))
 		{
 			return 0;
 		}
-		return _1 * 10;
+		return p1 * 10;
 	}
 
-	private void OnIdChanged(bool _1)
+	private void OnIdChanged(bool p1)
 	{
 		time = 1f;
 		lvupObj.SetActive(value: true);

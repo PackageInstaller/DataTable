@@ -27,15 +27,15 @@ public class WuDaoCupAffixItemUIController : UIControllerBase
 		SetButtonClickListener("m_button", OnButtonClick);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_affixId = _1;
-		ConfigDataWuDaoCupAffixInfo configDataWuDaoCupAffixInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupAffixInfo(_1);
+		m_affixId = p1;
+		ConfigDataWuDaoCupAffixInfo configDataWuDaoCupAffixInfo = ConfigDataLoader.Instance.GetConfigDataWuDaoCupAffixInfo(p1);
 		m_nameText.SetTextSafely((configDataWuDaoCupAffixInfo != null) ? configDataWuDaoCupAffixInfo.Name : string.Empty);
 		m_stateCtrl.SetToUIStateExtra("Common");
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
 		if (EventOnClick != null)
 		{

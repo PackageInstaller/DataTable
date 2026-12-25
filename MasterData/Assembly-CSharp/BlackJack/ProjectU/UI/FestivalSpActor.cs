@@ -43,13 +43,13 @@ public class FestivalSpActor : HomeActorBase
 
 	public ConfigDataFestiveHotSpringWayPoint CurWayPointConf => m_movePoints.GetValueSafelyByLast(m_moveIndex);
 
-	public void InitData(ConfigDataFestiveHotSpringCharId _1, ConfigDataFestiveHotSpringWayPoint _1, GameObject _1, bool _1, Action<FestivalSpActor> _1)
+	public void InitData(ConfigDataFestiveHotSpringCharId p1, ConfigDataFestiveHotSpringWayPoint p2, GameObject p3, bool p4, Action<FestivalSpActor> p5)
 	{
-		m_charConf = _1;
-		m_wayPointDummy = _1;
-		m_originWayPoint = _1;
-		EventOnReachEnd = _1;
-		m_isSwim = _1;
+		m_charConf = p1;
+		m_wayPointDummy = p3;
+		m_originWayPoint = p2;
+		EventOnReachEnd = p5;
+		m_isSwim = p4;
 		OnInit();
 	}
 
@@ -71,28 +71,28 @@ public class FestivalSpActor : HomeActorBase
 		}
 	}
 
-	private void ChangeState(E_ActorState _1, bool _1 = false)
+	private void ChangeState(E_ActorState p1, bool p2 = false)
 	{
-		if (m_actorState != _1 || _1)
+		if (m_actorState != p1 || p2)
 		{
-			m_actorState = _1;
+			m_actorState = p1;
 			PlayDefaultAni();
 		}
 	}
 
-	public void PlayDefaultAni(float _1 = 0f)
+	public void PlayDefaultAni(float p1 = 0f)
 	{
 		switch (m_actorState)
 		{
 		case E_ActorState.E_Idle:
 			m_animator.ResetTrigger("WalkTrigger");
 			m_animator.SetTrigger("NormalIdleTrigger");
-			PlayAnimation("NormalIdle", _1: false, _1);
+			PlayAnimation("NormalIdle", p2: false, p1);
 			break;
 		case E_ActorState.E_Runing:
 			m_animator.ResetTrigger("NormalIdleTrigger");
 			m_animator.SetTrigger("WalkTrigger");
-			PlayAnimation("WalkAndRun", _1: false, _1);
+			PlayAnimation("WalkAndRun", p2: false, p1);
 			break;
 		case E_ActorState.E_Swim:
 			if (CurWayPointConf != null && !string.IsNullOrEmpty(CurWayPointConf.DefaultAnimation))
@@ -101,7 +101,7 @@ public class FestivalSpActor : HomeActorBase
 			}
 			else
 			{
-				PlayAnimation("Story_Sit02", _1: false, _1);
+				PlayAnimation("Story_Sit02", p2: false, p1);
 			}
 			break;
 		case E_ActorState.E_Dialogue:
@@ -134,15 +134,15 @@ public class FestivalSpActor : HomeActorBase
 		SceneActorUtility.RemoveNormalSceneActor(m_chrObj);
 	}
 
-	private void RotateNextPos(float _1)
+	private void RotateNextPos(float p1)
 	{
 		if (m_moveIndex < m_destTransforms.Count)
 		{
-			RotateChar(m_destTransforms.get_Item(m_moveIndex), _1);
+			RotateChar(m_destTransforms.get_Item(m_moveIndex), p1);
 		}
 	}
 
-	private void CharacterMove(float _1)
+	private void CharacterMove(float p1)
 	{
 		if (m_moveIndex >= m_destTransforms.Count)
 		{
@@ -151,11 +151,11 @@ public class FestivalSpActor : HomeActorBase
 		Vector3 vector = m_destTransforms.get_Item(m_moveIndex);
 		ConfigDataFestiveHotSpringWayPoint configDataFestiveHotSpringWayPoint = m_movePoints.get_Item(m_moveIndex);
 		Vector3 vector2 = vector - transform.position;
-		float num = _1 * m_speed;
+		float num = p1 * m_speed;
 		Vector3 vector3 = vector2.normalized * num;
 		Vector3 position = transform.position + vector3;
 		transform.position = position;
-		RotateChar(vector, _1);
+		RotateChar(vector, p1);
 		if (!(vector2.sqrMagnitude <= num * num))
 		{
 			return;
@@ -176,10 +176,10 @@ public class FestivalSpActor : HomeActorBase
 		}
 	}
 
-	private void RotateChar(Vector3 _1, float _1)
+	private void RotateChar(Vector3 p1, float p2)
 	{
-		Quaternion b = Quaternion.LookRotation(_1 - transform.position);
-		transform.rotation = Quaternion.Lerp(transform.rotation, b, 1f * _1);
+		Quaternion b = Quaternion.LookRotation(p1 - transform.position);
+		transform.rotation = Quaternion.Lerp(transform.rotation, b, 1f * p2);
 	}
 
 	private void OnReachEnd()

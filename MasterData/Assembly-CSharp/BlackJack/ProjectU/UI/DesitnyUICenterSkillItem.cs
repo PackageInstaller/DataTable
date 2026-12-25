@@ -41,29 +41,29 @@ public class DesitnyUICenterSkillItem : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Show(int _1, CharacterStargazingStepInfo _1)
+	public void Show(int p1, CharacterStargazingStepInfo p2)
 	{
-		m_stepInfo = _1;
-		m_btnCarry.SetActiveSafely(_1: false);
-		m_txtLv.SetTextSafely(_1.Level.ToString());
-		ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(_1.StepId);
+		m_stepInfo = p2;
+		m_btnCarry.SetActiveSafely(p2: false);
+		m_txtLv.SetTextSafely(p2.Level.ToString());
+		ConfigDataCharacterStargazingStepInfo configDataCharacterStargazingStepInfo = ConfigDataLoader.Instance.GetConfigDataCharacterStargazingStepInfo(p2.StepId);
 		if (configDataCharacterStargazingStepInfo != null)
 		{
 			m_imgIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataCharacterStargazingStepInfo.Icon));
 		}
 	}
 
-	public void Select(bool _1, bool _1 = false)
+	public void Select(bool p1, bool p2 = false)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_commonUIState.SetToUIStateExtra("Selected");
-			m_btnCarry.SetActiveSafely(_1);
+			m_btnCarry.SetActiveSafely(p2);
 		}
 		else
 		{
 			m_commonUIState.SetToUIStateExtra("Unselected");
-			m_btnCarry.SetActiveSafely(_1: false);
+			m_btnCarry.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -85,7 +85,7 @@ public class DesitnyUICenterSkillItem : UIControllerBase
 
 	public void OnUpgrade()
 	{
-		m_fxUIState.SetActiveSafely(_1: false);
+		m_fxUIState.SetActiveSafely(p2: false);
 		m_fxUIState.SetToUIStateExtra("Show");
 	}
 }

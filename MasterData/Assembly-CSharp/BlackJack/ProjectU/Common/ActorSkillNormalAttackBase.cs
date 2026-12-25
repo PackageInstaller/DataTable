@@ -9,7 +9,7 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillNormalAttackBase : ActorSkillBase
 {
-	private static readonly List<BufFuncType> _0024iP = new List<BufFuncType>
+	private static readonly List<BufFuncType> _0024sP = new List<BufFuncType>
 	{
 		BufFuncType.BufFuncType_SkillCanBeATrigerSrcFinalDamageMult,
 		BufFuncType.BufFuncType_DamageShareByOtherAfterCastSkill
@@ -21,74 +21,74 @@ public class ActorSkillNormalAttackBase : ActorSkillBase
 
 	protected bool m_skillPipeChasingStrikeFast;
 
-	private static List<BufFuncType> _0024IP = new List<BufFuncType>
+	private static List<BufFuncType> _0024SP = new List<BufFuncType>
 	{
 		BufFuncType.BufFuncType_StoreValueBySkillCanBeATrigerOverHealPercent,
 		BufFuncType.BufFuncType_ShieldHeal4SelfOnOverHeal
 	};
 
-	public ActorSkillNormalAttackBase(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillNormalAttackBase(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	public override bool _0024LSC()
+	public override bool _0024kTC()
 	{
-		return m_charOwner._0024QIC() == this;
+		return m_charOwner._0024MJC() == this;
 	}
 
-	protected override void _0024RSC()
+	protected override void _0024rTC()
 	{
 		foreach (BattleActorChar skillPipeTarget in m_skillPipeTargetList)
 		{
-			if (skillPipeTarget._0024lIC())
+			if (skillPipeTarget._0024hJC())
 			{
-				_0024cDA(skillPipeTarget);
+				_0024hDA(skillPipeTarget);
 				break;
 			}
 		}
-		_0024cDA(m_charOwner);
+		_0024hDA(m_charOwner);
 	}
 
-	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024eTC(BattleGrid p1, bool p2 = false, List<int> p3 = null)
 	{
-		_0024yGA(_1, _1, _1);
+		_0024MhA(p1, p2, p3);
 	}
 
-	protected void _0024yGA(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected void _0024MhA(BattleGrid p1, bool p2 = false, List<int> p3 = null)
 	{
 		if (m_skillPipeTargetList.Count == 0)
 		{
 			return;
 		}
-		BattleActorChar battleActorChar = (BattleActorChar)_0024meA();
+		BattleActorChar battleActorChar = (BattleActorChar)_0024QeA();
 		if (battleActorChar != null)
 		{
-			if (battleActorChar._0024MFC())
+			if (battleActorChar._0024iGC())
 			{
 				return;
 			}
-			m_skillPipeAttackFast = _0024YGA();
+			m_skillPipeAttackFast = _0024nhA();
 		}
 		if (m_skillPipeAttackFast)
 		{
 			m_processSkillHead.m_isTriggerAttackFast = true;
-			_0024bhA(_0024LeA());
-			if (!_0024FCA())
+			_0024PhA(_0024qeA());
+			if (!_0024KCA())
 			{
-				_0024oDA();
+				_0024SDA();
 				m_processSkillHead.m_isTriggerFightBack = true;
-				_0024huC(_0024LeA(), _1: true);
+				_0024HvC(_0024qeA(), p2: true);
 			}
 		}
 		else
 		{
-			_0024nDA();
-			_0024NDA(_1: true);
-			_0024oDA();
-			if (!_0024FCA())
+			_0024RDA();
+			_0024sDA(p1: true);
+			_0024SDA();
+			if (!_0024KCA())
 			{
-				m_skillPipeChasingStrikeFast = _0024ZGA();
+				m_skillPipeChasingStrikeFast = _0024ohA();
 				if (m_skillPipeChasingStrikeFast)
 				{
 					m_skillPipeDoubleHit = false;
@@ -96,173 +96,169 @@ public class ActorSkillNormalAttackBase : ActorSkillBase
 				}
 				else
 				{
-					m_skillPipeDoubleHit = _0024zGA();
+					m_skillPipeDoubleHit = _0024NhA();
 					if (m_skillPipeDoubleHit)
 					{
 						m_processSkillHead.m_isTriggerDoubleHit = true;
 					}
 				}
-				_0024IuC(_0024meA(), AttackStage.NormalAttackStage_First, m_skillPipeDoubleHit);
+				_0024jvC(_0024QeA(), AttackStage.NormalAttackStage_First, m_skillPipeDoubleHit);
 				if (m_skillPipeDoubleHit)
 				{
-					_0024IuC(_0024meA(), AttackStage.NormalAttackStage_Double);
+					_0024jvC(_0024QeA(), AttackStage.NormalAttackStage_Double);
 				}
 				if (m_skillPipeChasingStrikeFast)
 				{
-					_0024HuC(_0024meA());
+					_0024ivC(_0024QeA());
 				}
-				if (!_0024FCA() && !_0024LeA()._0024MFC())
+				if (!_0024KCA() && !_0024qeA()._0024iGC())
 				{
-					if (!m_skillPipeAttackFast && _0024ahA())
+					if (!m_skillPipeAttackFast && _0024OhA())
 					{
 						m_processSkillHead.m_isTriggerFightBack = true;
-						_0024BhA(_0024LeA());
-						if (_0024FCA() || _0024LeA()._0024MFC())
+						_0024qhA(_0024qeA());
+						if (_0024KCA() || _0024qeA()._0024iGC())
 						{
 							goto IL_01a0;
 						}
 					}
-					if (!m_skillPipeChasingStrikeFast && _0024AhA())
+					if (!m_skillPipeChasingStrikeFast && _0024phA())
 					{
 						m_processSkillHead.m_isTriggerChasingStrike = true;
-						_0024iuC(_0024meA());
+						_0024IvC(_0024QeA());
 					}
 				}
 			}
 		}
 		goto IL_01a0;
 		IL_01a0:
-		if (!_0024FCA() && !_0024LeA()._0024MFC())
+		if (!_0024KCA() && !_0024qeA()._0024iGC())
 		{
-			_0024NDA(_1: false);
+			_0024sDA(p1: false);
 		}
 	}
 
-	protected override void _0024kSC(bool _1 = false)
+	protected override void _0024ITC(bool p1 = false)
 	{
-		base._0024kSC(_1);
+		base._0024ITC(p1);
 		m_skillPipeAttackFast = false;
 		m_skillPipeDoubleHit = false;
 		m_skillPipeChasingStrikeFast = false;
 	}
 
-	protected bool _0024YGA()
+	protected bool _0024nhA()
 	{
-		BattleActorChar battleActorChar = (BattleActorChar)_0024meA();
+		BattleActorChar battleActorChar = (BattleActorChar)_0024QeA();
 		if (battleActorChar == null)
 		{
 			return false;
 		}
-		_0024kDA(battleActorChar, m_owner, battleActorChar._0024QIC());
+		_0024ODA(battleActorChar, m_owner, battleActorChar._0024MJC());
 		bool flag = true;
-		if (!_0024ahA())
+		if (!_0024OhA())
 		{
 			flag = false;
 		}
-		else if (m_charOwner._0024bGC(FightLogicFlag.FightLogicFlag_FightBackDisableTarget))
+		else if (m_charOwner._0024xhC(FightLogicFlag.FightLogicFlag_FightBackDisableTarget))
 		{
 			flag = false;
 		}
 		else
 		{
-			BattleActorChar battleActorChar2 = _0024LeA();
+			BattleActorChar battleActorChar2 = _0024qeA();
 			if (!m_owner._0024Hi() && !battleActorChar2._0024Hi())
 			{
-				ConfigDataCareerShowInfo careerShowInfo = ConfigDataLoader.Instance.GetCareerShowInfo(m_owner._0024eFC());
+				ConfigDataCareerShowInfo careerShowInfo = ConfigDataLoader.Instance.GetCareerShowInfo(m_owner._0024ZgC());
 				bool num = careerShowInfo != null && !careerShowInfo.IsMelee;
-				bool flag2 = ConfigDataLoader.Instance.GetCareerShowInfo(battleActorChar2._0024eFC())?.IsMelee ?? false;
-				if (num & flag2)
+				bool flag2 = ConfigDataLoader.Instance.GetCareerShowInfo(battleActorChar2._0024ZgC())?.IsMelee ?? false;
+				if ((num & flag2) && Grid2D._0024gFb(p2: (battleActorChar2 != m_cooperateDefender) ? battleActorChar2._0024GGC() : m_cooperateDefenderTarget._0024GGC(), p1: m_owner._0024GGC()) == 1)
 				{
-					Grid2D grid2D = ((battleActorChar2 != m_cooperateDefender) ? battleActorChar2._0024lFC() : m_cooperateDefenderTarget._0024lFC());
-					if (Grid2D._0024afb(m_owner._0024lFC(), grid2D) == 1)
-					{
-						flag = true;
-						goto IL_0104;
-					}
+					flag = true;
+					goto IL_0104;
 				}
 			}
-			flag = (battleActorChar2._0024bGC(FightLogicFlag.FightLogicFlag_FightBackFast) ? true : false);
+			flag = (battleActorChar2._0024xhC(FightLogicFlag.FightLogicFlag_FightBackFast) ? true : false);
 		}
 		goto IL_0104;
 		IL_0104:
-		_0024KDA(battleActorChar, m_owner);
+		_0024pDA(battleActorChar, m_owner);
 		return flag;
 	}
 
-	protected bool _0024zGA()
+	protected bool _0024NhA()
 	{
-		_0024kDA(m_owner, _0024meA(), this);
+		_0024ODA(m_owner, _0024QeA(), this);
 		bool result = false;
-		if (m_charOwner._0024bGC(FightLogicFlag.FightLogicFlag_DoubleHitDisableSelf))
+		if (m_charOwner._0024xhC(FightLogicFlag.FightLogicFlag_DoubleHitDisableSelf))
 		{
 			result = false;
 		}
 		else
 		{
-			BattleActorChar battleActorChar = _0024LeA();
-			if (battleActorChar != null && battleActorChar._0024bGC(FightLogicFlag.FightLogicFlag_DoubleHitDisableTarget))
+			BattleActorChar battleActorChar = _0024qeA();
+			if (battleActorChar != null && battleActorChar._0024xhC(FightLogicFlag.FightLogicFlag_DoubleHitDisableTarget))
 			{
 				result = false;
 			}
-			else if (_0024fCA(SkillFlag.SkillFlag_DoubleHitInevitable))
+			else if (_0024kCA(SkillFlag.SkillFlag_DoubleHitInevitable))
 			{
 				result = true;
 			}
-			else if (m_charOwner._0024bGC(FightLogicFlag.FightLogicFlag_DoubleHit))
+			else if (m_charOwner._0024xhC(FightLogicFlag.FightLogicFlag_DoubleHit))
 			{
 				result = true;
 			}
 		}
-		_0024KDA(m_owner, _0024meA());
+		_0024pDA(m_owner, _0024QeA());
 		return result;
 	}
 
-	protected bool _0024ZGA()
+	protected bool _0024ohA()
 	{
-		_0024kDA(m_owner, _0024LeA(), this);
+		_0024ODA(m_owner, _0024qeA(), this);
 		bool result = false;
-		BattleActorChar battleActorChar = _0024LeA();
-		if (battleActorChar._0024bGC(FightLogicFlag.FightLogicFlag_ChasingStrikeDisableTarget))
+		BattleActorChar battleActorChar = _0024qeA();
+		if (battleActorChar._0024xhC(FightLogicFlag.FightLogicFlag_ChasingStrikeDisableTarget))
 		{
 			result = false;
 		}
 		else
 		{
 			BattleActorChar charOwner = m_charOwner;
-			if (charOwner._0024bGC(FightLogicFlag.FightLogicFlag_ChasingStrikeDisableSelf))
+			if (charOwner._0024xhC(FightLogicFlag.FightLogicFlag_ChasingStrikeDisableSelf))
 			{
 				result = false;
 			}
-			else if (charOwner._0024bGC(FightLogicFlag.FightLogicFlag_ChasingStrikeFast))
+			else if (charOwner._0024xhC(FightLogicFlag.FightLogicFlag_ChasingStrikeFast))
 			{
 				result = true;
 			}
 			else
 			{
-				Fix64 fix = _0024ndA();
-				Fix64 fix2 = battleActorChar._0024RfC();
-				if (fix - fix2 > _0024QhA())
+				Fix64 fix = _0024sdA();
+				Fix64 fix2 = battleActorChar._0024ngC();
+				if (fix - fix2 > _0024fHA())
 				{
 					result = true;
 				}
 			}
 		}
-		_0024KDA(m_owner, _0024meA());
+		_0024pDA(m_owner, _0024QeA());
 		return result;
 	}
 
-	protected bool _0024ahA()
+	protected bool _0024OhA()
 	{
-		BattleActorChar battleActorChar = _0024LeA();
-		ActorSkillBase actorSkillBase = battleActorChar._0024QIC();
+		BattleActorChar battleActorChar = _0024qeA();
+		ActorSkillBase actorSkillBase = battleActorChar._0024MJC();
 		if (actorSkillBase == null)
 		{
 			return false;
 		}
 		List<BattleGridInfo4Select> list = null;
-		list = ((m_cooperateDefender == null) ? actorSkillBase._0024jtC(battleActorChar._0024SFC(), _1: true) : actorSkillBase._0024jtC(m_cooperateDefenderTarget._0024SFC(), _1: true));
+		list = ((m_cooperateDefender == null) ? actorSkillBase._0024juC(battleActorChar._0024oGC(), p2: true) : actorSkillBase._0024juC(m_cooperateDefenderTarget._0024oGC(), p2: true));
 		bool flag = false;
-		_0024kDA(battleActorChar, m_owner, battleActorChar._0024QIC());
+		_0024ODA(battleActorChar, m_owner, battleActorChar._0024MJC());
 		bool flag2 = false;
 		foreach (BattleGridInfo4Select item in list)
 		{
@@ -276,330 +272,345 @@ public class ActorSkillNormalAttackBase : ActorSkillBase
 		{
 			flag2 = false;
 		}
-		else if (_0024fCA(SkillFlag.SkillFlag_FightBackDisableTarget))
+		else if (_0024kCA(SkillFlag.SkillFlag_FightBackDisableTarget))
 		{
 			flag2 = false;
 		}
 		else
 		{
 			BattleActorChar charOwner = m_charOwner;
-			flag2 = !charOwner._0024bGC(FightLogicFlag.FightLogicFlag_FightBackDisableTarget) && !battleActorChar._0024BGC(false, true) && !battleActorChar._0024bGC(FightLogicFlag.FightLogicFlag_NearDeath) && !battleActorChar._0024bGC(FightLogicFlag.FightLogicFlag_FightBackDisableSelf) && ((charOwner != m_env._0024gQC()._0024Ifd()) ? true : false);
+			flag2 = !charOwner._0024xhC(FightLogicFlag.FightLogicFlag_FightBackDisableTarget) && !battleActorChar._0024XhC(p1: false) && !battleActorChar._0024xhC(FightLogicFlag.FightLogicFlag_NearDeath) && !battleActorChar._0024xhC(FightLogicFlag.FightLogicFlag_FightBackDisableSelf) && ((charOwner != m_env._0024ERC()._0024Kgd()) ? true : false);
 		}
-		_0024KDA(battleActorChar, m_owner);
+		_0024pDA(battleActorChar, m_owner);
 		return flag2;
 	}
 
-	protected bool _0024AhA()
+	protected bool _0024phA()
 	{
-		_0024kDA(m_owner, _0024meA(), this);
+		_0024ODA(m_owner, _0024QeA(), this);
 		bool result = false;
-		BattleActorChar battleActorChar = _0024LeA();
-		if (battleActorChar._0024bGC(FightLogicFlag.FightLogicFlag_ChasingStrikeDisableTarget))
+		BattleActorChar battleActorChar = _0024qeA();
+		if (battleActorChar._0024xhC(FightLogicFlag.FightLogicFlag_ChasingStrikeDisableTarget))
 		{
 			result = false;
 		}
 		else
 		{
 			BattleActorChar charOwner = m_charOwner;
-			if (charOwner._0024bGC(FightLogicFlag.FightLogicFlag_ChasingStrikeDisableSelf))
+			if (charOwner._0024xhC(FightLogicFlag.FightLogicFlag_ChasingStrikeDisableSelf))
 			{
 				result = false;
 			}
-			else if (_0024fCA(SkillFlag.SkillFlag_ChasingStrikeInevitable))
+			else if (_0024kCA(SkillFlag.SkillFlag_ChasingStrikeInevitable))
 			{
 				result = true;
 			}
-			else if (charOwner._0024bGC(FightLogicFlag.FightLogicFlag_ChasingStrikeInevitable))
+			else if (charOwner._0024xhC(FightLogicFlag.FightLogicFlag_ChasingStrikeInevitable))
 			{
 				result = true;
 			}
 			else
 			{
-				Fix64 fix = _0024ndA();
-				Fix64 fix2 = battleActorChar._0024RfC();
-				if (fix - fix2 > _0024qhA())
+				Fix64 fix = _0024sdA();
+				Fix64 fix2 = battleActorChar._0024ngC();
+				if (fix - fix2 > _0024EHA())
 				{
 					result = true;
 				}
 			}
 		}
-		_0024KDA(m_owner, _0024meA());
+		_0024pDA(m_owner, _0024QeA());
 		return result;
 	}
 
-	protected void _0024bhA(BattleActorChar _1)
+	protected void _0024PhA(BattleActorChar p1)
 	{
-		if (_0024DCA())
+		if (_0024ICA())
 		{
-			m_env._0024gQC()._0024Udd().AttackStage = AttackStage.NormalAttackStage_AttackFast;
+			m_env._0024ERC()._0024Wed().AttackStage = AttackStage.NormalAttackStage_AttackFast;
 		}
-		_0024kDA(_1, m_owner, _1._0024QIC());
-		_1._0024QIC()._0024GuC(m_charOwner);
-		_0024KDA(_1, m_owner);
+		_0024ODA(p1, m_owner, p1._0024MJC());
+		p1._0024MJC()._0024hvC(m_charOwner);
+		_0024pDA(p1, m_owner);
 	}
 
-	protected void _0024BhA(BattleActorChar _1)
+	protected void _0024qhA(BattleActorChar p1)
 	{
-		_0024kDA(_1, m_owner, _1._0024QIC());
-		_1._0024QIC()._0024huC(m_charOwner, _1: false);
-		_0024KDA(_1, m_owner);
-		_0024KeA();
+		_0024ODA(p1, m_owner, p1._0024MJC());
+		p1._0024MJC()._0024HvC(m_charOwner, p2: false);
+		_0024pDA(p1, m_owner);
+		_0024peA();
 	}
 
-	protected virtual void _0024GuC(BattleActorBase _1)
+	protected virtual void _0024hvC(BattleActorBase p1)
 	{
-		_0024IuC(_1, AttackStage.NormalAttackStage_AttackFast);
-	}
-
-	protected virtual void _0024huC(BattleActorBase _1, bool _1)
-	{
-		if (_1)
+		Dictionary<int, bool> skillAttackCountImmuneResults = m_skillAttackCountImmuneResults;
+		m_skillAttackCountImmuneResults = null;
+		try
 		{
-			_0024keA(AttackStage.NormalAttackStage_First);
+			_0024jvC(p1, AttackStage.NormalAttackStage_AttackFast);
+		}
+		finally
+		{
+			m_skillAttackCountImmuneResults = skillAttackCountImmuneResults;
+		}
+	}
+
+	protected virtual void _0024HvC(BattleActorBase p1, bool p2)
+	{
+		if (p2)
+		{
+			_0024OeA(AttackStage.NormalAttackStage_First);
 		}
 		else
 		{
-			_0024keA(AttackStage.NormalAttackStage_AttackFast);
+			_0024OeA(AttackStage.NormalAttackStage_AttackFast);
 		}
 		m_skillPipeTargetList.Clear();
 		m_actorIdsDodgeOnActiveSkill.Clear();
-		m_skillPipeTargetList.Add(_1);
-		_0024IuC(_1, AttackStage.NormalAttackStage_Fightback);
+		m_skillPipeTargetList.Add(p1);
+		_0024jvC(p1, AttackStage.NormalAttackStage_Fightback);
 	}
 
-	protected virtual void _0024HuC(BattleActorBase _1)
+	protected virtual void _0024ivC(BattleActorBase p1)
 	{
-		_0024IuC(_1, AttackStage.NormalAttackStage_ChasingStrikeFast);
+		_0024jvC(p1, AttackStage.NormalAttackStage_ChasingStrikeFast);
 	}
 
-	protected virtual void _0024iuC(BattleActorBase _1)
+	protected virtual void _0024IvC(BattleActorBase p1)
 	{
-		_0024IuC(_1, AttackStage.NormalAttackStage_ChasingStrike);
+		_0024jvC(p1, AttackStage.NormalAttackStage_ChasingStrike);
 	}
 
-	protected virtual void _0024IuC(BattleActorBase _1, AttackStage _1, bool _1 = false)
+	protected virtual void _0024jvC(BattleActorBase p1, AttackStage p2, bool p3 = false)
 	{
-		m_owner._0024iab(m_owner);
-		_0024KhA(_1, _1 as BattleActorChar);
-		_0024keA(_1);
-		_0024juC();
-		ActionProcessAttackBase actionProcessAttackBase = _0024GhA(_1);
+		m_owner._0024MAb(m_owner);
+		_0024zhA(p2, p1 as BattleActorChar);
+		_0024OeA(p2);
+		_0024JvC();
+		ActionProcessAttackBase actionProcessAttackBase = _0024vhA(p2);
 		actionProcessAttackBase.m_owner = m_owner;
-		actionProcessAttackBase.m_skillId = _0024XsC();
+		actionProcessAttackBase.m_skillId = _0024wtC();
 		actionProcessAttackBase.m_changeedSign = m_changeedSkillSign;
-		actionProcessAttackBase._0024mZA(_1._0024AFC());
-		m_env._0024cuC(actionProcessAttackBase);
+		actionProcessAttackBase._0024Qab(p1._0024wgC());
+		m_env._0024CvC(actionProcessAttackBase);
 		int id = actionProcessAttackBase.m_id;
-		int num = 0;
-		_0024JuC(_1, 0, 0, out var _2, out var _3, _1, id, num);
-		if (_2 != null && (_2.m_damageFlag & 2) != 0 && _0024DCA() && _1 != AttackStage.NormalAttackStage_AttackFast && _1 != AttackStage.NormalAttackStage_Fightback)
+		int p4 = 0;
+		_0024kvC(p1, 0, 0, out var p5, out var p6, p2, id, p4);
+		if (p5 != null && (p5.m_damageFlag & 2) != 0 && _0024ICA() && p2 != AttackStage.NormalAttackStage_AttackFast && p2 != AttackStage.NormalAttackStage_Fightback)
 		{
-			m_actorIdsDodgeOnActiveSkill.Add(_1._0024AFC());
+			m_actorIdsDodgeOnActiveSkill.Add(p1._0024wgC());
 		}
 		AttackInfo attackInfo = new AttackInfo();
-		BattleActorBase battleActorBase = (attackInfo.m_srcActor = ((SrcBufActor != null) ? SrcBufActor : m_owner));
+		BattleActorBase p7 = (attackInfo.m_srcActor = ((SrcBufActor != null) ? SrcBufActor : m_owner));
 		attackInfo.m_srcSkill = this;
-		attackInfo._0024VyA(_1, _2, _3);
-		m_owner._0024kgC()._0024RyA(_2);
-		if (_0024chA(battleActorBase))
+		attackInfo._0024PYA(p1, p5, p6);
+		m_owner._0024ghC()._0024LYA(p5);
+		if (_0024QhA(p7))
 		{
-			_0024sDA(attackInfo);
-			m_owner._0024kgC()._0024syA(attackInfo);
+			_0024WDA(attackInfo);
+			m_owner._0024ghC()._0024mYA(attackInfo);
 		}
 		else
 		{
-			m_owner._0024kgC()._0024OyA(attackInfo);
-			m_owner._0024kgC()._0024SyA(attackInfo);
+			m_owner._0024ghC()._0024IYA(attackInfo);
+			m_owner._0024ghC()._0024MYA(attackInfo);
 		}
-		_0024kuC();
-		_0024ySC(0, 0);
-		_0024RDA();
-		_0024KeA();
-		m_owner._0024Iab(m_owner);
-		m_owner._0024Cab();
-		_0024EeA();
+		_0024KvC();
+		_0024yTC(0, 0);
+		_0024wDA();
+		_0024peA();
+		m_owner._0024nAb(m_owner);
+		m_owner._0024hAb();
+		_0024jeA();
 	}
 
-	protected bool _0024chA(BattleActorBase _1)
+	protected bool _0024QhA(BattleActorBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		FightCtx fightCtx = m_env._0024gQC()._0024Udd();
-		if (fightCtx != null && fightCtx.ActiveSkill != null && fightCtx.ActiveSkill._0024ysC() == _1)
+		FightCtx fightCtx = m_env._0024ERC()._0024Wed();
+		if (fightCtx != null && fightCtx.ActiveSkill != null && fightCtx.ActiveSkill._0024WtC() == p1)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	protected virtual void _0024juC()
+	protected virtual void _0024JvC()
 	{
-		if (_0024DCA())
+		if (_0024ICA())
 		{
-			m_env._0024gQC()._0024Udd().CurStage = BattleActionStage.BeforeAttack;
+			m_env._0024ERC()._0024Wed().CurStage = BattleActionStage.BeforeAttack;
 		}
-		m_owner._0024gab(m_owner);
-		m_owner._0024Cab();
-		foreach (ActorBufTriggerable item in m_owner._0024RgC<ActorBufTriggerable>(BufFuncType.BufFuncType_AttachBuf4SelfBeforeAttack))
+		m_owner._0024KAb(m_owner);
+		m_owner._0024hAb();
+		foreach (ActorBufTriggerable item in m_owner._0024NhC<ActorBufTriggerable>(BufFuncType.BufFuncType_AttachBuf4SelfBeforeAttack))
 		{
-			item._0024tkC();
+			item._0024QlC();
 		}
 		foreach (BattleActorBase skillPipeTarget in m_skillPipeTargetList)
 		{
-			foreach (ActorBufTriggerable item2 in skillPipeTarget._0024RgC<ActorBufTriggerable>(BufFuncType.BufFuncType_AttachBuf4SelfBeforeAttack))
+			foreach (ActorBufTriggerable item2 in skillPipeTarget._0024NhC<ActorBufTriggerable>(BufFuncType.BufFuncType_AttachBuf4SelfBeforeAttack))
 			{
-				item2._0024tkC();
+				item2._0024QlC();
 			}
 		}
-		m_owner._0024Cab();
-		m_owner._0024Gab(m_owner);
-		_0024BDA(4);
+		m_owner._0024hAb();
+		m_owner._0024lAb(m_owner);
+		_0024GDA(4);
 	}
 
-	protected virtual void _0024JuC(BattleActorBase _1, int _1, int _1, out DamageInfo _1, out HealInfo _1, AttackStage _1, int _1, int _1)
+	protected virtual void _0024kvC(BattleActorBase p1, int p2, int p3, out DamageInfo p4, out HealInfo p5, AttackStage p6, int p7, int p8)
 	{
-		bool flag = _1 == AttackStage.NormalAttackStage_Fightback;
-		bool flag2 = _1 == AttackStage.NormalAttackStage_Double;
-		bool flag3 = _1 == AttackStage.NormalAttackStage_ChasingStrike || _1 == AttackStage.NormalAttackStage_ChasingStrikeFast;
-		bool flag4 = _1 == AttackStage.NormalAttackStage_Double;
-		_0024KuC(_1, out _1, out _1, _1, flag, flag2, flag3, flag4, _1, _1);
-		if (_1 != null && !_1._0024kyA())
+		bool p9 = p6 == AttackStage.NormalAttackStage_Fightback;
+		bool p10 = p6 == AttackStage.NormalAttackStage_Double;
+		bool p11 = p6 == AttackStage.NormalAttackStage_ChasingStrike || p6 == AttackStage.NormalAttackStage_ChasingStrikeFast;
+		bool p12 = p6 == AttackStage.NormalAttackStage_Double;
+		_0024lvC(p1, out p4, out p5, p6, p9, p10, p11, p12, p7, p8);
+		if (p4 != null && !p4._0024eYA())
 		{
-			if ((_1.m_damageFlag & 0x10) != 0)
+			if ((p4.m_damageFlag & 0x10) != 0)
 			{
-				_0024khA();
+				_0024YhA();
 			}
-			if ((_1.m_damageFlag & 2) == 0)
+			if ((p4.m_damageFlag & 2) == 0)
 			{
-				_0024lhA(_1);
+				_0024ZhA(p4);
 			}
 		}
 	}
 
-	protected virtual void _0024kuC()
+	protected virtual void _0024KvC()
 	{
-		if (_0024DCA())
+		if (_0024ICA())
 		{
-			m_env._0024gQC()._0024Udd().CurStage = BattleActionStage.AfterAttack;
+			m_env._0024ERC()._0024Wed().CurStage = BattleActionStage.AfterAttack;
 		}
-		m_owner._0024gab(m_owner);
-		m_owner._0024Cab();
-		foreach (ActorBufTriggerable item in m_owner._0024RgC<ActorBufTriggerable>(BufFuncType.BufFuncType_AttachBuf4SelfAfterAttack))
+		m_owner._0024KAb(m_owner);
+		m_owner._0024hAb();
+		foreach (ActorBufTriggerable item in m_owner._0024NhC<ActorBufTriggerable>(BufFuncType.BufFuncType_AttachBuf4SelfAfterAttack))
 		{
-			item._0024tkC();
+			item._0024QlC();
 		}
 		foreach (BattleActorBase skillPipeTarget in m_skillPipeTargetList)
 		{
-			foreach (ActorBufTriggerable item2 in skillPipeTarget._0024RgC<ActorBufTriggerable>(BufFuncType.BufFuncType_AttachBuf4SelfAfterAttack))
+			foreach (ActorBufTriggerable item2 in skillPipeTarget._0024NhC<ActorBufTriggerable>(BufFuncType.BufFuncType_AttachBuf4SelfAfterAttack))
 			{
-				item2._0024tkC();
+				item2._0024QlC();
 			}
 		}
-		m_owner._0024Cab();
-		m_owner._0024Gab(m_owner);
+		m_owner._0024hAb();
+		m_owner._0024lAb(m_owner);
 	}
 
-	protected virtual void _0024KuC(BattleActorBase _1, out DamageInfo _1, out HealInfo _1, AttackStage _1, bool _1, bool _1, bool _1, bool _1, int _1, int _1)
+	protected virtual void _0024lvC(BattleActorBase p1, out DamageInfo p2, out HealInfo p3, AttackStage p4, bool p5, bool p6, bool p7, bool p8, int p9, int p10)
 	{
-		m_owner._0024igC(this, _1);
-		_1._0024IgC(this, m_owner);
-		_1 = null;
-		_1 = null;
-		_0024CTC(_1, _1, _1, _1, _1: false, out _1, out _1);
-		_0024OhA(_1, _1);
-		_0024ohA(_1, _1);
-		_0024nhA(_1, _1);
-		m_owner._0024jgC();
-		_1._0024JgC();
-		if (_1 != null)
+		m_owner._0024ehC(this, p1);
+		p1._0024EhC(this, m_owner);
+		p2 = null;
+		p3 = null;
+		_0024CUC(p1, p5, p6, p7, p5: false, out p2, out p3);
+		bool flag = (!p5 || _0024QhA(m_charOwner)) && _0024dqA(p2);
+		_0024dHA(p1, p3);
+		_0024CHA(p1, p2);
+		_0024BHA(p1, p2);
+		m_owner._0024fhC();
+		p1._0024FhC();
+		if (p3 != null)
 		{
-			if (_1.m_shieldHeal == 0)
+			if (p3.m_shieldHeal == 0)
 			{
-				_0024ChA(_1, _0024ICA(), _1, _1, _1);
+				_0024rhA(p3, _0024NCA(), p8, p9, p10);
 			}
 			else
 			{
-				_0024ehA(_1, _1, _1);
+				_0024ShA(p3, p9, p10);
 			}
-			_0024phA(_1, _1);
+			_0024DHA(p1, p3);
 		}
 		else
 		{
-			if (_1 == null)
+			if (p2 == null)
 			{
 				return;
 			}
-			switch (_1)
+			switch (p4)
 			{
 			case AttackStage.NormalAttackStage_AttackFast:
-				_1.m_damageFlag |= 64;
+				p2.m_damageFlag |= 64;
 				break;
 			case AttackStage.NormalAttackStage_ChasingStrike:
 			case AttackStage.NormalAttackStage_ChasingStrikeFast:
-				_1.m_damageFlag |= 256;
+				p2.m_damageFlag |= 256;
 				break;
 			case AttackStage.NormalAttackStage_Double:
-				_1.m_damageFlag |= 128;
+				p2.m_damageFlag |= 128;
 				break;
 			case AttackStage.NormalAttackStage_Fightback:
-				_1.m_damageFlag |= 512;
+				p2.m_damageFlag |= 512;
 				break;
 			}
-			_0024NhA(_1, _0024chA(m_charOwner), _1: false);
-			_1._0024DgC(_1);
-			if (_1._0024kyA())
+			_0024cHA(p2, _0024QhA(m_charOwner), p3: false);
+			if (flag)
+			{
+				p2.m_damage = 0;
+				p2.m_damageFlag |= 4;
+			}
+			p1._0024zGC(p2);
+			if (p2._0024eYA())
 			{
 				return;
 			}
-			ActionProcess actionProcess = _1._0024TZA(_1, _1, _1, _1);
-			if (_1._0024MFC() && actionProcess != null)
+			ActionProcess actionProcess = p1._0024yab(p1, p2, p9, p10);
+			if (p1._0024iGC() && actionProcess != null)
 			{
-				BattleActorChar battleActorChar = ((IBattleActorCharCompOwner)_1)._0024rsC()._0024ROC() as BattleActorChar;
-				int num = 0;
-				int num2 = 0;
+				BattleActorChar battleActorChar = ((IBattleActorCharCompOwner)p1)._0024PtC()._0024qPC() as BattleActorChar;
+				int p11 = 0;
+				int p12 = 0;
 				if (battleActorChar != null)
 				{
-					num = battleActorChar._0024AFC();
-					num2 = battleActorChar._0024oIC();
+					p11 = battleActorChar._0024wgC();
+					p12 = battleActorChar._0024kJC();
 				}
-				m_owner._0024SZA(_1, _0024ICA(), _1: false, actionProcess.m_id, 0, num, num2);
-				_1._0024qi(battleActorChar, _1.m_sourceInfo);
+				m_owner._0024xab(p1, _0024NCA(), p4: false, actionProcess.m_id, 0, p11, p12);
+				p1._0024qi(battleActorChar, p2.m_sourceInfo);
 			}
 		}
 	}
 
-	public static void _0024ChA(HealInfo _1, DeadType _1, bool _1 = false, int _1 = 0, int _1 = 0, bool _1 = true)
+	public static void _0024rhA(HealInfo p1, DeadType p2, bool p3 = false, int p4 = 0, int p5 = 0, bool p6 = true)
 	{
-		if (_1.m_destActor == null || _1.m_srcActor == null || _1.m_destActor._0024di())
+		if (p1.m_destActor == null || p1.m_srcActor == null || p1.m_destActor._0024di())
 		{
 			return;
 		}
 		bool flag = false;
-		_1.m_reverseHealInfo.Clear();
+		p1.m_reverseHealInfo.Clear();
 		List<UTuple<Fix64, BattleActorBase, int>> list = new List<UTuple<Fix64, BattleActorBase, int>>();
-		foreach (ActorBufHeal2Damage item in _1.m_destActor._0024sgC<ActorBufHeal2Damage>(BufFuncType.BufFuncType_Heal2Damage))
+		foreach (ActorBufHeal2Damage item in p1.m_destActor._0024ohC<ActorBufHeal2Damage>(BufFuncType.BufFuncType_Heal2Damage))
 		{
-			if (item._0024zkC())
+			if (item._0024WlC())
 			{
 				flag = true;
-				Fix64 fix = (Fix64)_1.m_heal * ((Fix64)item._0024gp() / Formula.Fix64_10000);
-				BattleActorBase battleActorBase = item._0024bl();
-				list.Add(new UTuple<Fix64, BattleActorBase, int>(fix, battleActorBase, item._0024wK()));
+				Fix64 p7 = (Fix64)p1.m_heal * ((Fix64)item._0024gp() / Formula.Fix64_10000);
+				BattleActorBase p8 = item._0024bl();
+				list.Add(new UTuple<Fix64, BattleActorBase, int>(p7, p8, item._0024wK()));
 			}
 		}
-		foreach (ActorBufHealSource2Damage item2 in _1.m_srcActor._0024sgC<ActorBufHealSource2Damage>(BufFuncType.BufFuncType_HealSource2Damage))
+		foreach (ActorBufHealSource2Damage item2 in p1.m_srcActor._0024ohC<ActorBufHealSource2Damage>(BufFuncType.BufFuncType_HealSource2Damage))
 		{
-			if (item2._0024zkC())
+			if (item2._0024WlC())
 			{
 				flag = true;
-				Fix64 fix2 = (Fix64)_1.m_heal * ((Fix64)item2._0024op() / Formula.Fix64_10000);
-				BattleActorBase battleActorBase2 = item2._0024bl();
-				list.Add(new UTuple<Fix64, BattleActorBase, int>(fix2, battleActorBase2, item2._0024wK()));
+				Fix64 p9 = (Fix64)p1.m_heal * ((Fix64)item2._0024op() / Formula.Fix64_10000);
+				BattleActorBase p10 = item2._0024bl();
+				list.Add(new UTuple<Fix64, BattleActorBase, int>(p9, p10, item2._0024wK()));
 			}
 		}
-		IEnumerable<ActorBufDamage2Heal> enumerable = (_1 ? _1.m_destActor._0024sgC<ActorBufDamage2Heal>(BufFuncType.BufFuncType_Damage2Heal) : null);
+		IEnumerable<ActorBufDamage2Heal> enumerable = (p6 ? p1.m_destActor._0024ohC<ActorBufDamage2Heal>(BufFuncType.BufFuncType_Damage2Heal) : null);
 		foreach (UTuple<Fix64, BattleActorBase, int> item3 in list)
 		{
 			DamageInfo damageInfo = new DamageInfo();
@@ -607,9 +618,9 @@ public class ActorSkillNormalAttackBase : ActorSkillBase
 			damageInfo.m_srcActor = item3.Item2;
 			damageInfo.m_damageSign = ActorSign.ActorSign_None;
 			damageInfo.m_damgeType = DamageInfo.DamageType.Absolute;
-			damageInfo.m_destActor = _1.m_destActor;
+			damageInfo.m_destActor = p1.m_destActor;
 			damageInfo.m_sourceInfo = new DamageSourceInfo(DamageSourceType.Buff, item3.Item3);
-			if (_1)
+			if (p6)
 			{
 				List<ActorBufDamage2Heal> list2 = new List<ActorBufDamage2Heal>();
 				foreach (ActorBufDamage2Heal item4 in enumerable)
@@ -621,304 +632,304 @@ public class ActorSkillNormalAttackBase : ActorSkillBase
 				}
 				if (list2.Count > 0)
 				{
-					_1.m_destActor._0024eI(damageInfo, list2, _1: true);
+					p1.m_destActor._0024eI(damageInfo, list2, p3: true);
 					continue;
 				}
 			}
-			_1.m_destActor._0024ni(damageInfo);
-			ActionProcess actionProcess = _1.m_destActor._0024TZA(_1.m_destActor, damageInfo, _1, _1);
-			if (_1.m_destActor._0024MFC() && actionProcess != null)
+			p1.m_destActor._0024ni(damageInfo);
+			ActionProcess actionProcess = p1.m_destActor._0024yab(p1.m_destActor, damageInfo, p4, p5);
+			if (p1.m_destActor._0024iGC() && actionProcess != null)
 			{
 				BattleActorChar battleActorChar = item3.Item2 as BattleActorChar;
-				int num = 0;
-				int num2 = 0;
+				int p11 = 0;
+				int p12 = 0;
 				if (battleActorChar != null)
 				{
-					num = battleActorChar._0024AFC();
-					num2 = battleActorChar._0024oIC();
+					p11 = battleActorChar._0024wgC();
+					p12 = battleActorChar._0024kJC();
 				}
-				_1.m_srcActor._0024SZA(_1.m_destActor, _1, _1: false, actionProcess.m_id, 0, num, num2);
+				p1.m_srcActor._0024xab(p1.m_destActor, p2, p4: false, actionProcess.m_id, 0, p11, p12);
 				BattleActorBase srcActor = damageInfo.m_srcActor;
-				_1.m_destActor._0024qi(srcActor, damageInfo.m_sourceInfo);
+				p1.m_destActor._0024qi(srcActor, damageInfo.m_sourceInfo);
 			}
-			_1.m_reverseHealInfo.Add(damageInfo);
-			if (_1.m_destActor._0024MFC())
+			p1.m_reverseHealInfo.Add(damageInfo);
+			if (p1.m_destActor._0024iGC())
 			{
 				return;
 			}
 		}
 		if (!flag)
 		{
-			_0024dhA(_1, _1, _1);
+			_0024RhA(p1, p4, p5);
 		}
 	}
 
-	public static void _0024dhA(HealInfo _1, int _1 = 0, int _1 = 0)
+	public static void _0024RhA(HealInfo p1, int p2 = 0, int p3 = 0)
 	{
-		_0024DhA(_1, _1.m_destActor.GetCurrHp(), _1.m_destActor._0024zFC());
-		_1.m_destActor._0024egC(_1);
-		_1.m_destActor._0024xZA(_1.m_destActor, _1, _1, _1);
+		_0024shA(p1, p1.m_destActor.GetCurrHp(), p1.m_destActor._0024UGC());
+		p1.m_destActor._0024ahC(p1);
+		p1.m_destActor._0024BAb(p1.m_destActor, p1, p2, p3);
 	}
 
-	protected static void _0024DhA(HealInfo _1, int _1, int _1)
+	protected static void _0024shA(HealInfo p1, int p2, int p3)
 	{
-		int num = (_1.m_showHeal = _1.m_heal);
-		if (num + _1 > _1)
+		int num = (p1.m_showHeal = p1.m_heal);
+		if (num + p2 > p3)
 		{
-			if (_1.m_overHeal == 0)
+			if (p1.m_overHeal == 0)
 			{
-				_1.m_overHeal = num - (_1 - _1);
+				p1.m_overHeal = num - (p3 - p2);
 			}
-			_1.m_heal = _1 - _1;
+			p1.m_heal = p3 - p2;
 		}
 	}
 
-	public static void _0024ehA(HealInfo _1, int _1 = 0, int _1 = 0)
+	public static void _0024ShA(HealInfo p1, int p2 = 0, int p3 = 0)
 	{
-		if (_1.m_destActor != null && _1.m_srcActor != null)
+		if (p1.m_destActor != null && p1.m_srcActor != null)
 		{
-			_0024EhA(_1, _1.m_destActor._0024XjC(), _1.m_destActor._0024zjC());
-			_1.m_destActor._0024EgC(_1);
-			_1.m_destActor._0024xZA(_1.m_destActor, _1, _1, _1);
+			_0024thA(p1, p1.m_destActor._0024VkC(), p1.m_destActor._0024xkC());
+			p1.m_destActor._0024AhC(p1);
+			p1.m_destActor._0024BAb(p1.m_destActor, p1, p2, p3);
 		}
 	}
 
-	protected static void _0024EhA(HealInfo _1, int _1, int _1)
+	protected static void _0024thA(HealInfo p1, int p2, int p3)
 	{
-		if ((_1.m_showShieldHeal = _1.m_shieldHeal) + _1 > _1)
+		if ((p1.m_showShieldHeal = p1.m_shieldHeal) + p2 > p3)
 		{
-			_1.m_shieldHeal = _1 - _1;
+			p1.m_shieldHeal = p3 - p2;
 		}
 	}
 
-	protected ActionProcessNormalAttack _0024fhA()
+	protected ActionProcessNormalAttack _0024ThA()
 	{
-		return ProcessFactory._0024QZA<ActionProcessNormalAttack>(ProcessType.ProcessType_NormalAttack);
+		return ProcessFactory._0024vab<ActionProcessNormalAttack>(ProcessType.ProcessType_NormalAttack);
 	}
 
-	protected ActionProcessNormalAttackFast _0024FhA()
+	protected ActionProcessNormalAttackFast _0024uhA()
 	{
-		return ProcessFactory._0024QZA<ActionProcessNormalAttackFast>(ProcessType.ProcessType_NormalAttackFast);
+		return ProcessFactory._0024vab<ActionProcessNormalAttackFast>(ProcessType.ProcessType_NormalAttackFast);
 	}
 
-	protected ActionProcessNormalDoubleHit _0024ghA()
+	protected ActionProcessNormalDoubleHit _0024UhA()
 	{
-		return ProcessFactory._0024QZA<ActionProcessNormalDoubleHit>(ProcessType.ProcessType_NormalDoubleHit);
+		return ProcessFactory._0024vab<ActionProcessNormalDoubleHit>(ProcessType.ProcessType_NormalDoubleHit);
 	}
 
-	protected virtual void _0024luC(int _1, int _1, BattleActorBase _1, DamageInfo _1, HealInfo _1, bool _1 = false)
+	protected virtual void _0024LvC(int p1, int p2, BattleActorBase p3, DamageInfo p4, HealInfo p5, bool p6 = false)
 	{
 	}
 
-	protected ActionProcessAttackBase _0024GhA(AttackStage _1)
+	protected ActionProcessAttackBase _0024vhA(AttackStage p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
-			AttackStage.NormalAttackStage_First => (ActionProcessAttackBase)_0024fhA(), 
-			AttackStage.NormalAttackStage_Double => _0024ghA(), 
-			AttackStage.NormalAttackStage_Fightback => _0024ihA(), 
-			AttackStage.NormalAttackStage_ChasingStrike => _0024hhA(), 
-			AttackStage.NormalAttackStage_ChasingStrikeFast => _0024HhA(), 
-			AttackStage.NormalAttackStage_AttackFast => _0024FhA(), 
-			_ => throw new ArgumentOutOfRangeException("attackStage", _1, null), 
+			AttackStage.NormalAttackStage_First => (ActionProcessAttackBase)_0024ThA(), 
+			AttackStage.NormalAttackStage_Double => _0024UhA(), 
+			AttackStage.NormalAttackStage_Fightback => _0024WhA(), 
+			AttackStage.NormalAttackStage_ChasingStrike => _0024VhA(), 
+			AttackStage.NormalAttackStage_ChasingStrikeFast => _0024whA(), 
+			AttackStage.NormalAttackStage_AttackFast => _0024uhA(), 
+			_ => throw new ArgumentOutOfRangeException("attackStage", p1, null), 
 		};
 	}
 
-	protected ActionProcessNormalChasingStrike _0024hhA()
+	protected ActionProcessNormalChasingStrike _0024VhA()
 	{
-		return ProcessFactory._0024QZA<ActionProcessNormalChasingStrike>(ProcessType.ProcessType_NormalChasingStrike);
+		return ProcessFactory._0024vab<ActionProcessNormalChasingStrike>(ProcessType.ProcessType_NormalChasingStrike);
 	}
 
-	protected ActionProcessNormalChasingStrikeFast _0024HhA()
+	protected ActionProcessNormalChasingStrikeFast _0024whA()
 	{
-		return ProcessFactory._0024QZA<ActionProcessNormalChasingStrikeFast>(ProcessType.ProcessType_NormalChasingStrikeFast);
+		return ProcessFactory._0024vab<ActionProcessNormalChasingStrikeFast>(ProcessType.ProcessType_NormalChasingStrikeFast);
 	}
 
-	protected ActionProcessNormalFightBack _0024ihA()
+	protected ActionProcessNormalFightBack _0024WhA()
 	{
-		return ProcessFactory._0024QZA<ActionProcessNormalFightBack>(ProcessType.ProcessType_NormalFightBack);
+		return ProcessFactory._0024vab<ActionProcessNormalFightBack>(ProcessType.ProcessType_NormalFightBack);
 	}
 
-	protected ActionProcessCooperateProcess _0024IhA()
+	protected ActionProcessCooperateProcess _0024xhA()
 	{
-		return ProcessFactory._0024QZA<ActionProcessCooperateProcess>(ProcessType.ProcessType_CooperateAttack);
+		return ProcessFactory._0024vab<ActionProcessCooperateProcess>(ProcessType.ProcessType_CooperateAttack);
 	}
 
-	protected void _0024jhA(BattleActorBase _1, SkillFuncType _1, AttackStage _1, int _1, bool _1, bool _1)
+	protected void _0024XhA(BattleActorBase p1, SkillFuncType p2, AttackStage p3, int p4, bool p5, bool p6)
 	{
-		LogicEventDefault logicEventDefault = new LogicEventDefault(LogicEventCategory.LogicEventCategory_Skill, LogicEventIDDefine.LogicEventIDDefine_NoramalAttack, (int)_1, (int)_1, _1, _1 ? 1 : 0, _1 ? 1 : 0);
-		_1._0024sFC(logicEventDefault);
+		LogicEventDefault p7 = new LogicEventDefault(LogicEventCategory.LogicEventCategory_Skill, LogicEventIDDefine.LogicEventIDDefine_NoramalAttack, (int)p2, (int)p3, p4, p5 ? 1 : 0, p6 ? 1 : 0);
+		p1._0024NGC(p7);
 	}
 
-	protected void _0024JhA(SkillFuncType _1, AttackStage _1, int _1, bool _1, bool _1)
+	protected void _0024yhA(SkillFuncType p1, AttackStage p2, int p3, bool p4, bool p5)
 	{
-		LogicEventDefault logicEventDefault = new LogicEventDefault(LogicEventCategory.LogicEventCategory_Skill, LogicEventIDDefine.LogicEventIDDefine_NoramalAttack, (int)_1, (int)_1, _1, _1 ? 1 : 0, _1 ? 1 : 0);
-		m_env._0024DuC(logicEventDefault);
+		LogicEventDefault p6 = new LogicEventDefault(LogicEventCategory.LogicEventCategory_Skill, LogicEventIDDefine.LogicEventIDDefine_NoramalAttack, (int)p1, (int)p2, p3, p4 ? 1 : 0, p5 ? 1 : 0);
+		m_env._0024evC(p6);
 	}
 
-	protected void _0024khA()
+	protected void _0024YhA()
 	{
-		LogicEventDefault logicEventDefault = new LogicEventDefault(LogicEventCategory.LogicEventCategory_Skill, LogicEventIDDefine.LogicEventIDDefine_KillTarget);
-		m_env._0024DuC(logicEventDefault);
+		LogicEventDefault p = new LogicEventDefault(LogicEventCategory.LogicEventCategory_Skill, LogicEventIDDefine.LogicEventIDDefine_KillTarget);
+		m_env._0024evC(p);
 	}
 
-	protected void _0024KhA(AttackStage _1, BattleActorChar _1)
+	protected void _0024zhA(AttackStage p1, BattleActorChar p2)
 	{
-		LogicEventAttack logicEventAttack = new LogicEventAttack(_1, _1);
-		m_env._0024DuC(logicEventAttack);
+		LogicEventAttack p3 = new LogicEventAttack(p1, p2);
+		m_env._0024evC(p3);
 	}
 
-	protected void _0024lhA(DamageInfo _1)
+	protected void _0024ZhA(DamageInfo p1)
 	{
-		LogicEventDamage logicEventDamage = new LogicEventDamage(_1);
-		m_env._0024DuC(logicEventDamage);
+		LogicEventDamage p2 = new LogicEventDamage(p1);
+		m_env._0024evC(p2);
 	}
 
-	protected void _0024LhA(HealInfo _1)
+	protected void _0024aHA(HealInfo p1)
 	{
-		LogicEventHeal logicEventHeal = new LogicEventHeal(_1);
-		m_env._0024DuC(logicEventHeal);
+		LogicEventHeal p2 = new LogicEventHeal(p1);
+		m_env._0024evC(p2);
 	}
 
-	public void _0024mhA(BattleActorBase _1, out int _1, out int _1, out int _1, out int _1, out bool _1, out bool _1, out bool _1, out bool _1, out bool _1, out bool _1, out bool _1)
+	public void _0024AHA(BattleActorBase p1, out int p2, out int p3, out int p4, out int p5, out bool p6, out bool p7, out bool p8, out bool p9, out bool p10, out bool p11, out bool p12)
 	{
-		m_env._0024gQC()._0024qfd(_1: true);
+		m_env._0024ERC()._0024sgd(p1: true);
 		try
 		{
-			_1 = 0;
-			_1 = 0;
-			_1 = 0;
-			_1 = 0;
-			_1 = false;
-			_1 = false;
-			_1 = false;
-			_1 = false;
-			_1 = false;
-			_1 = false;
+			p2 = 0;
+			p3 = 0;
+			p4 = 0;
+			p5 = 0;
+			p6 = false;
+			p7 = false;
+			p8 = false;
+			p9 = false;
+			p11 = false;
+			p12 = false;
 			m_skillPipeTargetList.Clear();
-			m_skillPipeTargetList.Add(_1);
-			_1 = _1._0024sfC() >= Formula.Fix64_10000;
+			m_skillPipeTargetList.Add(p1);
+			p10 = p1._0024NgC() >= Formula.Fix64_10000;
 			int num = m_owner.GetCurrHp();
-			int num2 = _1.GetCurrHp();
-			_1 = _0024YGA();
-			DamageInfo _2;
-			HealInfo _3;
-			DamageInfo _4;
-			HealInfo _5;
-			if (_1)
+			int num2 = p1.GetCurrHp();
+			p6 = _0024nhA();
+			DamageInfo p13;
+			HealInfo p14;
+			DamageInfo p15;
+			HealInfo p16;
+			if (p6)
 			{
-				if (_1._0024thC(_1._0024jhC()) is ActorSkillNormalAttackBase actorSkillNormalAttackBase)
+				if (p1._0024piC(p1._0024fiC()) is ActorSkillNormalAttackBase actorSkillNormalAttackBase)
 				{
-					actorSkillNormalAttackBase._0024MhA(m_owner, _1: false, _1: false, _1: false, _1: false, _1: true, out _2, out _3);
-					if (_2 != null)
+					actorSkillNormalAttackBase._0024bHA(m_owner, p2: false, p3: false, p4: false, p5: false, p6: true, out p13, out p14);
+					if (p13 != null)
 					{
-						_1 += _2.m_damage;
-						num -= _2.m_damage;
-						_1 = _2.m_signRestraint > 0;
+						p4 += p13.m_damage;
+						num -= p13.m_damage;
+						p12 = p13.m_signRestraint > 0;
 					}
-					if (_3 != null)
+					if (p14 != null)
 					{
-						_1 += _3.m_heal;
-						num += _3.m_heal;
+						p5 += p14.m_heal;
+						num += p14.m_heal;
 					}
 					if (num > 0)
 					{
-						_0024MhA(_1, _1: true, _1: true, _1: false, _1: false, _1: true, out _4, out _5);
-						if (_4 != null)
+						_0024bHA(p1, p2: true, p3: true, p4: false, p5: false, p6: true, out p15, out p16);
+						if (p15 != null)
 						{
-							_1 += _4.m_damage;
-							num2 -= _4.m_damage;
-							_1 = _4.m_signRestraint > 0;
+							p2 += p15.m_damage;
+							num2 -= p15.m_damage;
+							p11 = p15.m_signRestraint > 0;
 						}
-						if (_5 != null)
+						if (p16 != null)
 						{
-							_1 += _5.m_heal;
-							num2 += _5.m_heal;
+							p3 += p16.m_heal;
+							num2 += p16.m_heal;
 						}
 					}
 				}
 			}
 			else
 			{
-				_0024MhA(_1, _1: false, _1: true, _1: false, _1: false, _1: true, out _4, out _5);
-				if (_4 != null)
+				_0024bHA(p1, p2: false, p3: true, p4: false, p5: false, p6: true, out p15, out p16);
+				if (p15 != null)
 				{
-					_1 += _4.m_damage;
-					num2 -= _4.m_damage;
-					_1 = _4.m_signRestraint > 0;
+					p2 += p15.m_damage;
+					num2 -= p15.m_damage;
+					p11 = p15.m_signRestraint > 0;
 				}
-				if (_5 != null)
+				if (p16 != null)
 				{
-					_1 += _5.m_heal;
-					num2 += _5.m_heal;
+					p3 += p16.m_heal;
+					num2 += p16.m_heal;
 				}
-				_1 = _0024zGA();
-				if (_1)
+				p7 = _0024NhA();
+				if (p7)
 				{
-					_0024MhA(_1, _1: false, _1: true, _1: true, _1: false, _1: true, out _4, out _5);
-					if (_4 != null)
+					_0024bHA(p1, p2: false, p3: true, p4: true, p5: false, p6: true, out p15, out p16);
+					if (p15 != null)
 					{
-						_1 += _4.m_damage;
-						num2 -= _4.m_damage;
-						_1 = _4.m_signRestraint > 0;
+						p2 += p15.m_damage;
+						num2 -= p15.m_damage;
+						p11 = p15.m_signRestraint > 0;
 					}
-					if (_5 != null)
+					if (p16 != null)
 					{
-						_1 += _5.m_heal;
-						num2 += _5.m_heal;
+						p3 += p16.m_heal;
+						num2 += p16.m_heal;
 					}
 				}
 				if (num2 > 0)
 				{
-					bool flag = _0024ZGA();
+					bool flag = _0024ohA();
 					if (flag)
 					{
-						_1 = true;
-						_0024MhA(_1, _1: false, _1: true, _1: false, _1: true, _1: true, out _4, out _5);
-						if (_4 != null)
+						p9 = true;
+						_0024bHA(p1, p2: false, p3: true, p4: false, p5: true, p6: true, out p15, out p16);
+						if (p15 != null)
 						{
-							_1 += _4.m_damage;
-							num2 -= _4.m_damage;
-							_1 = _4.m_signRestraint > 0;
+							p2 += p15.m_damage;
+							num2 -= p15.m_damage;
+							p11 = p15.m_signRestraint > 0;
 						}
-						if (_5 != null)
+						if (p16 != null)
 						{
-							_1 += _5.m_heal;
-							num2 += _5.m_heal;
+							p3 += p16.m_heal;
+							num2 += p16.m_heal;
 						}
 					}
 					if (num2 > 0)
 					{
-						_1 = _0024ahA();
-						if (_1 && _1._0024thC(_1._0024jhC()) is ActorSkillNormalAttackBase actorSkillNormalAttackBase2)
+						p8 = _0024OhA();
+						if (p8 && p1._0024piC(p1._0024fiC()) is ActorSkillNormalAttackBase actorSkillNormalAttackBase2)
 						{
-							actorSkillNormalAttackBase2._0024MhA(m_owner, _1: true, _1: false, _1: false, _1: false, _1: true, out _2, out _3);
-							if (_2 != null)
+							actorSkillNormalAttackBase2._0024bHA(m_owner, p2: true, p3: false, p4: false, p5: false, p6: true, out p13, out p14);
+							if (p13 != null)
 							{
-								_1 += _2.m_damage;
-								num -= _2.m_damage;
-								_1 = _2.m_signRestraint > 0;
+								p4 += p13.m_damage;
+								num -= p13.m_damage;
+								p12 = p13.m_signRestraint > 0;
 							}
-							if (_3 != null)
+							if (p14 != null)
 							{
-								_1 += _3.m_heal;
-								num += _3.m_heal;
+								p5 += p14.m_heal;
+								num += p14.m_heal;
 							}
 						}
 						if (!((num <= 0) | flag))
 						{
-							_1 = _0024AhA() || _0024ZGA();
-							if (_1)
+							p9 = _0024phA() || _0024ohA();
+							if (p9)
 							{
-								_0024MhA(_1, _1: false, _1: true, _1: false, _1: true, _1: true, out _4, out _5);
-								if (_4 != null)
+								_0024bHA(p1, p2: false, p3: true, p4: false, p5: true, p6: true, out p15, out p16);
+								if (p15 != null)
 								{
-									_1 += _4.m_damage;
-									_1 = _4.m_signRestraint > 0;
+									p2 += p15.m_damage;
+									p11 = p15.m_signRestraint > 0;
 								}
-								if (_5 != null)
+								if (p16 != null)
 								{
-									_1 += _5.m_heal;
+									p3 += p16.m_heal;
 								}
 							}
 						}
@@ -929,54 +940,54 @@ public class ActorSkillNormalAttackBase : ActorSkillBase
 		}
 		finally
 		{
-			m_env._0024gQC()._0024qfd(_1: false);
+			m_env._0024ERC()._0024sgd(p1: false);
 		}
 	}
 
-	public virtual void _0024CTC(BattleActorBase _1, bool _1, bool _1, bool _1, bool _1, out DamageInfo _1, out HealInfo _1)
+	public virtual void _0024CUC(BattleActorBase p1, bool p2, bool p3, bool p4, bool p5, out DamageInfo p6, out HealInfo p7)
 	{
-		_1 = null;
-		_1 = null;
+		p6 = null;
+		p7 = null;
 		BattleActorBase currentCalcAttackTarget = m_currentCalcAttackTarget;
-		m_currentCalcAttackTarget = _1;
+		m_currentCalcAttackTarget = p1;
 		try
 		{
-			switch (_0024LuC())
+			switch (_0024mvC())
 			{
 			case SkillDamageType.SkillDamageType_None:
 			case SkillDamageType.SkillDamageType_Physic:
-				_1 = _0024wCA(_1, _1, _1, _1, _1);
+				p6 = _0024bdA(p1, p2, p3, p4, p5);
 				break;
 			case SkillDamageType.SkillDamageType_Magic:
-				_1 = _0024WCA(_1, _1, _1, _1, _1);
+				p6 = _0024BdA(p1, p2, p3, p4, p5);
 				break;
 			case SkillDamageType.SkillDamageType_Absolute:
-				_1 = _0024xCA(_1, _1, _1, _1, _1);
+				p6 = _0024cdA(p1, p2, p3, p4, p5);
 				break;
 			case SkillDamageType.SkillDamageType_Heal:
-				_1 = _0024ZCA(_1);
+				p7 = _0024EdA(p1);
 				break;
 			case SkillDamageType.SkillDamageType_ShieldHeal:
-				_1 = _0024adA(_1);
+				p7 = _0024fdA(p1);
 				break;
 			case SkillDamageType.SkillDamageType_KillMe:
-				_1 = _0024yCA(_1);
+				p6 = _0024ddA(p1);
 				break;
 			case SkillDamageType.SkillDamageType_SpecialAbsolute:
-				_1 = _0024XCA(_1);
+				p6 = _0024CdA(p1);
 				break;
 			default:
 				throw new ArgumentOutOfRangeException();
 			}
-			if (_1 != null && DirectSrcBuf != null && DirectSrcBuf._0024Ul(FightLogicFlag.FightLogicFlag_DamageIgnoreShield))
+			if (p6 != null && DirectSrcBuf != null && DirectSrcBuf._0024Ul(FightLogicFlag.FightLogicFlag_DamageIgnoreShield))
 			{
-				_1.m_isIgnoreShield = true;
+				p6.m_isIgnoreShield = true;
 			}
-			_0024PhA(_1);
+			_0024eHA(p6);
 			m_changeedDamageType = null;
 			if (m_skillProxy != null)
 			{
-				m_skillProxy._0024fuC(_1, _1, _1, _1, _1, _1, _1);
+				m_skillProxy._0024FvC(p1, p2, p3, p4, p5, p6, p7);
 			}
 		}
 		finally
@@ -985,96 +996,137 @@ public class ActorSkillNormalAttackBase : ActorSkillBase
 		}
 	}
 
-	public void _0024MhA(BattleActorBase _1, bool _1, bool _1, bool _1, bool _1, bool _1, out DamageInfo _1, out HealInfo _1)
+	public void _0024bHA(BattleActorBase p1, bool p2, bool p3, bool p4, bool p5, bool p6, out DamageInfo p7, out HealInfo p8)
 	{
-		_0024CTC(_1, _1, _1, _1, _1, out _1, out _1);
-		_0024NhA(_1, _1, _1: true);
-		if (_1 != null && _1.m_damage > 0 && _1 is BattleActorChar battleActorChar && battleActorChar._0024VjC() && !battleActorChar._0024wjC())
+		_0024CUC(p1, p2, p4, p5, p6, out p7, out p8);
+		_0024cHA(p7, p3, p3: true);
+		if (!p2 | p3)
 		{
-			battleActorChar._0024JJC()._0024RrC(_1);
+			_0024dqA(p7, p2: true);
+		}
+		if (p7 != null && p7.m_damage > 0 && p1 is BattleActorChar battleActorChar && battleActorChar._0024TkC() && !battleActorChar._0024ukC())
+		{
+			battleActorChar._0024hKC()._0024qsC(p7);
 		}
 	}
 
-	public void _0024nhA(BattleActorBase _1, DamageInfo _1)
+	public void _0024BHA(BattleActorBase p1, DamageInfo p2)
 	{
-		if (_1 == null || !_0024DCA())
+		if (p2 == null || !_0024ICA())
 		{
 			return;
 		}
-		foreach (ActorBufBase item in _1._0024ugC(_0024iP))
+		foreach (ActorBufBase item in p1._0024qhC(_0024sP))
 		{
-			if (item._0024zkC() && item is IActorBufModifyDamageValueBySkillCanBeATriggerSrc actorBufModifyDamageValueBySkillCanBeATriggerSrc)
+			if (item._0024WlC() && item is IActorBufModifyDamageValueBySkillCanBeATriggerSrc actorBufModifyDamageValueBySkillCanBeATriggerSrc)
 			{
-				_1.m_damage = actorBufModifyDamageValueBySkillCanBeATriggerSrc._0024JlC(_1.m_damage);
+				p2.m_damage = actorBufModifyDamageValueBySkillCanBeATriggerSrc._0024hmC(p2.m_damage);
 			}
 		}
 	}
 
-	protected void _0024NhA(DamageInfo _1, bool _1, bool _1)
+	protected void _0024cHA(DamageInfo p1, bool p2, bool p3)
 	{
-		if (_1 != null && m_env != null)
+		if (p1 != null && m_env != null)
 		{
-			m_env._0024gQC()._0024Gdd(m_charOwner, this, _1, _1, _1);
+			m_env._0024ERC()._0024Ied(m_charOwner, this, p1, p2, p3);
 		}
 	}
 
-	public void _0024ohA(BattleActorBase _1, DamageInfo _1)
+	public void _0024CHA(BattleActorBase p1, DamageInfo p2)
 	{
-		if (_1 == null || !_0024DCA())
+		if (p2 == null || !_0024ICA())
 		{
 			return;
 		}
-		foreach (ActorBufBase item in _1._0024sgC<ActorBufBase>(BufFuncType.BufFuncType_StoreValueBySkillCanBeATrigerSrcFinalDamagePercent))
+		foreach (ActorBufBase item in p1._0024ohC<ActorBufBase>(BufFuncType.BufFuncType_StoreValueBySkillCanBeATrigerSrcFinalDamagePercent))
 		{
-			if (item._0024zkC())
+			if (item._0024WlC())
 			{
-				((ActorBufStoreValueBySkillCanBeATrigerSrcFinalDamagePercent)item)._0024gS(_1.m_damage);
+				((ActorBufStoreValueBySkillCanBeATrigerSrcFinalDamagePercent)item)._0024hS(p2.m_damage);
 			}
 		}
 	}
 
-	protected void _0024OhA(BattleActorBase _1, HealInfo _1)
+	protected void _0024dHA(BattleActorBase p1, HealInfo p2)
 	{
-		if (_1 != null && _0024DCA())
+		if (p2 != null && _0024ICA())
 		{
-			_1.m_overHeal = 0;
-			if (_1.m_heal + _1.GetCurrHp() > _1._0024zFC())
+			p2.m_overHeal = 0;
+			if (p2.m_heal + p1.GetCurrHp() > p1._0024UGC())
 			{
-				_1.m_overHeal = _1.m_heal - (_1._0024zFC() - _1.GetCurrHp());
+				p2.m_overHeal = p2.m_heal - (p1._0024UGC() - p1.GetCurrHp());
 			}
 		}
 	}
 
-	protected void _0024phA(BattleActorBase _1, HealInfo _1)
+	protected void _0024DHA(BattleActorBase p1, HealInfo p2)
 	{
-		if (_1 == null || !_1._0024lyA() || !_0024DCA())
+		if (p2 == null || !p2._0024fYA() || !_0024ICA())
 		{
 			return;
 		}
-		foreach (ActorBufBase item in _1._0024TgC(_0024IP))
+		foreach (ActorBufBase item in p1._0024PhC(_0024SP))
 		{
-			if (item._0024zkC() && item is IActorBufTriggerOnOverHeal actorBufTriggerOnOverHeal)
+			if (item._0024WlC() && item is IActorBufTriggerOnOverHeal actorBufTriggerOnOverHeal)
 			{
-				actorBufTriggerOnOverHeal._0024smC(_1.m_overHeal);
+				actorBufTriggerOnOverHeal._0024PnC(p2.m_overHeal);
 			}
 		}
 	}
 
-	private void _0024PhA(DamageInfo _1)
+	private void _0024eHA(DamageInfo p1)
 	{
-		if (_1 != null && DirectSrcBuf != null && DirectSrcBuf._0024Ul(FightLogicFlag.FightLogicFlag_IsGuardAttack))
+		if (p1 != null && DirectSrcBuf != null && DirectSrcBuf._0024Ul(FightLogicFlag.FightLogicFlag_IsGuardAttack))
 		{
-			_1.m_isFromGuardAttack = true;
+			p1.m_isFromGuardAttack = true;
 		}
 	}
 
-	public virtual SkillDamageType _0024LuC()
+	protected bool _0024dqA(DamageInfo p1, bool p2 = false)
+	{
+		if (p1 == null || m_isCooperateSkillAttack || p1.m_isFromCooperate || m_srcBufId.HasValue || p1.m_sourceInfo == null || p1.m_sourceInfo.m_srcType != DamageSourceType.Skill)
+		{
+			return false;
+		}
+		int key = p1.m_destActor._0024wgC();
+		if (p2 || m_skillAttackCountImmuneResults == null || !m_skillAttackCountImmuneResults.TryGetValue(key, out var value))
+		{
+			BattleActorBase currentCalcAttackTarget = m_currentCalcAttackTarget;
+			m_currentCalcAttackTarget = p1.m_destActor;
+			bool p3;
+			try
+			{
+				value = p1.m_destActor._0024gj(m_charOwner._0024wgC(), !p2, out p3);
+			}
+			finally
+			{
+				m_currentCalcAttackTarget = currentCalcAttackTarget;
+			}
+			if (!p2 & p3)
+			{
+				if (m_skillAttackCountImmuneResults == null)
+				{
+					m_skillAttackCountImmuneResults = new Dictionary<int, bool>();
+				}
+				m_skillAttackCountImmuneResults.set_Item(key, value);
+			}
+		}
+		if (value)
+		{
+			p1.m_damage = 0;
+			p1.m_damageFlag |= 4;
+		}
+		return value;
+	}
+
+	public virtual SkillDamageType _0024mvC()
 	{
 		if (m_damageType.HasValue)
 		{
 			return m_damageType.Value;
 		}
-		using (IEnumerator<ActorBufAttackTypeExchange> enumerator = m_owner._0024sgC<ActorBufAttackTypeExchange>(BufFuncType.BufFuncType_AttackTypeExchange).GetEnumerator())
+		using (IEnumerator<ActorBufAttackTypeExchange> enumerator = m_owner._0024ohC<ActorBufAttackTypeExchange>(BufFuncType.BufFuncType_AttackTypeExchange).GetEnumerator())
 		{
 			if (enumerator.MoveNext())
 			{
@@ -1090,17 +1142,17 @@ public class ActorSkillNormalAttackBase : ActorSkillBase
 		return result;
 	}
 
-	protected Fix64 _0024qhA()
+	protected Fix64 _0024EHA()
 	{
 		return new Fix64(ConfigDataLoader.Instance.GetConfigDataConfigableConst(1).Value);
 	}
 
-	protected Fix64 _0024QhA()
+	protected Fix64 _0024fHA()
 	{
 		return new Fix64(ConfigDataLoader.Instance.GetConfigDataConfigableConst(2).Value);
 	}
 
-	public bool _0024rhA()
+	public bool _0024FHA()
 	{
 		return m_skillPipeAttackFast;
 	}

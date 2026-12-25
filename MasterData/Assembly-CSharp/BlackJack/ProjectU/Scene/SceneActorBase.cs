@@ -97,18 +97,18 @@ public class SceneActorBase : ActorBase
 
 	public virtual bool playDead => true;
 
-	public virtual void Initialize(BattleActorInfo _1, bool _1 = true)
+	public virtual void Initialize(BattleActorInfo p1, bool p2 = true)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("battleActorInfo");
 		}
-		BattleActorInfo = _1;
+		BattleActorInfo = p1;
 		ActorId = BattleActorInfo.ActorId;
-		Initialize(_1.CharacterId, BattleActorInfo.BattleActor._0024RiC(), BattleActorInfo.BattleActor._0024NIC(), _1.CharacterShowId);
+		Initialize(p1.CharacterId, BattleActorInfo.BattleActor._0024NjC(), BattleActorInfo.BattleActor._0024JJC(), p1.CharacterShowId);
 		InitCharacterMotions();
 		InitDramaContainer();
-		SetActorPosition(BattleActorInfo.Location, _1: true);
+		SetActorPosition(BattleActorInfo.Location, p2: true);
 		UpdateActorPhysicalDir(BattleActorInfo.Dir);
 	}
 
@@ -141,16 +141,16 @@ public class SceneActorBase : ActorBase
 	{
 		if (DramaContainer != null)
 		{
-			DramaContainer._0024Nub();
+			DramaContainer._0024vUb();
 			DramaContainer = null;
 		}
 	}
 
-	protected DramaContainer InitDramaContainer(GameObject _1, GameObject _1)
+	protected DramaContainer InitDramaContainer(GameObject p1, GameObject p2)
 	{
-		DramaContainer orAddComponent = _1.GetOrAddComponent<DramaContainer>();
-		DramaSequenceAnimationWrap[] componentsInChildren = _1.GetComponentsInChildren<DramaSequenceAnimationWrap>();
-		orAddComponent._0024nub(componentsInChildren);
+		DramaContainer orAddComponent = p1.GetOrAddComponent<DramaContainer>();
+		DramaSequenceAnimationWrap[] componentsInChildren = p2.GetComponentsInChildren<DramaSequenceAnimationWrap>();
+		orAddComponent._0024UUb(componentsInChildren);
 		return orAddComponent;
 	}
 
@@ -161,8 +161,8 @@ public class SceneActorBase : ActorBase
 		{
 			if (CharacterMotionsSetting.LowMemory)
 			{
-				CharacterMotionsSettingWithClipName characterMotionsSettingWithClipName = ResourceManager.Instance.LoadAssetSync<CharacterMotionsSettingWithClipName>(CharacterMotionsSettingWithClipName._0024ctb(motionSettingPath));
-				CharacterMotionsSetting characterMotionParams = characterMotionsSettingWithClipName._0024Ctb();
+				CharacterMotionsSettingWithClipName characterMotionsSettingWithClipName = ResourceManager.Instance.LoadAssetSync<CharacterMotionsSettingWithClipName>(CharacterMotionsSettingWithClipName._0024JTb(motionSettingPath));
+				CharacterMotionsSetting characterMotionParams = characterMotionsSettingWithClipName._0024kTb();
 				CharacterMotionParams = characterMotionParams;
 				ResourceManager.Instance.UnloadAsset(characterMotionsSettingWithClipName);
 			}
@@ -179,11 +179,11 @@ public class SceneActorBase : ActorBase
 		CharacterMotionParams = null;
 	}
 
-	protected void InitAnimationClipList(AnimController _1, CharacterMotionsSetting _1, bool _1)
+	protected void InitAnimationClipList(AnimController p1, CharacterMotionsSetting p2, bool p3)
 	{
-		if (_1 != null && _1 != null)
+		if (p1 != null && p2 != null)
 		{
-			_1.InitAnimationClipList(_1.m_animationClips, _1, _1.m_clipsPathList);
+			p1.InitAnimationClipList(p2.m_animationClips, p3, p2.m_clipsPathList);
 		}
 	}
 
@@ -199,30 +199,30 @@ public class SceneActorBase : ActorBase
 		}
 	}
 
-	public float LookAtGrid2D(Grid2D _1, int _1 = 0, bool _1 = false)
+	public float LookAtGrid2D(Grid2D p1, int p2 = 0, bool p3 = false)
 	{
-		if (Grid2D._0024bfb(BattleActorInfo.RawLocation, _1))
+		if (Grid2D._0024hFb(BattleActorInfo.RawLocation, p1))
 		{
 			return 0f;
 		}
-		Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(_1);
-		return UpdateActorPhysicalDir(posFollowGrid2D - transform.position, _1, _1);
+		Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(p1);
+		return UpdateActorPhysicalDir(posFollowGrid2D - transform.position, p2, p3);
 	}
 
-	public float UpdateActorPhysicalDir(Vector3 _1, int _1 = 0, bool _1 = false, bool _1 = false, Action _1 = null, bool _1 = false)
+	public float UpdateActorPhysicalDir(Vector3 p1, int p2 = 0, bool p3 = false, bool p4 = false, Action p5 = null, bool p6 = false)
 	{
 		float num = 0f;
 		if (m_lockActorLookAtGrid.HasValue)
 		{
-			Grid2D grid2D = Grid2D._0024Efb(m_lockActorLookAtGrid.Value, BattleActorInfo.RawLocation);
-			_1.x = grid2D.m_x;
-			_1.z = grid2D.m_y;
+			Grid2D grid2D = Grid2D._0024KFb(m_lockActorLookAtGrid.Value, BattleActorInfo.RawLocation);
+			p1.x = grid2D.m_x;
+			p1.z = grid2D.m_y;
 		}
-		_1.y = 0f;
-		if (_1 > 0)
+		p1.y = 0f;
+		if (p2 > 0)
 		{
 			Vector3 curEular = transform.eulerAngles;
-			Vector3 eulerAngles = Quaternion.LookRotation(_1.normalized).eulerAngles;
+			Vector3 eulerAngles = Quaternion.LookRotation(p1.normalized).eulerAngles;
 			if (curEular.y - eulerAngles.y > 180f)
 			{
 				eulerAngles.y += 360f;
@@ -231,8 +231,8 @@ public class SceneActorBase : ActorBase
 			{
 				curEular.y += 360f;
 			}
-			num = (float)_1 / 1000f;
-			if (_1)
+			num = (float)p2 / 1000f;
+			if (p4)
 			{
 				string text = ((curEular.y > eulerAngles.y) ? "Story_TurnLeft" : "Story_TurnRight");
 				if (AnimCtrl.CanReplaceClip(ConstDefine.m_dummyStateName, text))
@@ -241,45 +241,45 @@ public class SceneActorBase : ActorBase
 				}
 				else
 				{
-					_1 = false;
+					p4 = false;
 				}
 			}
-			if (_1 && _1 != null)
+			if (p6 && p5 != null)
 			{
-				_1();
+				p5();
 			}
 			DOTween.To(() => curEular, (Vector3 eulerAngles2) =>
 			{
 				transform.eulerAngles = eulerAngles2;
 			}, eulerAngles, num).OnComplete(() =>
 			{
-				if (_1)
+				if (p4)
 				{
-					PlayAnimation("Idle.NormalIdle", _1: false, 0.2f);
+					PlayAnimation("Idle.NormalIdle", p2: false, 0.2f);
 				}
-				if (_1)
+				if (p3)
 				{
 					SaveActorCurrentDir();
 				}
-				if (!_1 && _1 != null)
+				if (!p6 && p5 != null)
 				{
-					_1();
+					p5();
 				}
 			});
 		}
 		else
 		{
-			if (_1 != Vector3.zero)
+			if (p1 != Vector3.zero)
 			{
-				transform.forward = _1;
+				transform.forward = p1;
 			}
-			if (_1)
+			if (p3)
 			{
 				SaveActorCurrentDir();
 			}
-			if (_1 != null)
+			if (p5 != null)
 			{
-				_1();
+				p5();
 			}
 		}
 		return num;
@@ -290,20 +290,20 @@ public class SceneActorBase : ActorBase
 		BattleActorInfo.Dir = transform.forward;
 	}
 
-	public void SetActorPosition(Grid2D _1, bool _1 = false)
+	public void SetActorPosition(Grid2D p1, bool p2 = false)
 	{
 		if (Singleton<BattleSceneManager>.Instance.BattleMapInfo != null)
 		{
-			Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(_1);
-			SetActorPosition(posFollowGrid2D, _1: true, _1);
+			Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(p1);
+			SetActorPosition(posFollowGrid2D, p2: true, p2);
 			AdjustActorPhysicsHeight();
 			UpdateBattleLine();
 		}
 	}
 
-	public void ResumeActorNormalPosition(bool _1 = false)
+	public void ResumeActorNormalPosition(bool p1 = false)
 	{
-		SetActorPosition(BattleActorInfo.RawLocation, _1);
+		SetActorPosition(BattleActorInfo.RawLocation, p1);
 		UpdateActorPhysicalDir(BattleActorInfo.Dir);
 		ResetScale();
 		UpdateBattleLine();
@@ -315,17 +315,17 @@ public class SceneActorBase : ActorBase
 		UpdateBattleLine();
 	}
 
-	public void UpdateBattleLine(float _1)
+	public void UpdateBattleLine(float p1)
 	{
 		CancelInvoke("UpdateBattleLine");
-		Invoke("UpdateBattleLine", _1);
+		Invoke("UpdateBattleLine", p1);
 	}
 
 	private void UpdateBattleLine()
 	{
 		if (Singleton<BattleLineHandler>.HasInstance && BoneBinder != null)
 		{
-			Vector3 position = BoneBinder._0024Jub(CharacterSocketType.CharacterSocketType_Head).position;
+			Vector3 position = BoneBinder._0024rUb(CharacterSocketType.CharacterSocketType_Head).position;
 			Singleton<BattleLineHandler>.Instance.UpdateLinePos(ActorId, position);
 		}
 	}
@@ -335,35 +335,35 @@ public class SceneActorBase : ActorBase
 		return false;
 	}
 
-	public virtual void ShowOrHideActor(bool _1, bool _1 = false)
+	public virtual void ShowOrHideActor(bool p1, bool p2 = false)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
-	public virtual void AttachBuf(int _1, int _1 = 0)
-	{
-	}
-
-	public virtual void DetachBuf(int _1, int _1)
+	public virtual void AttachBuf(int p1, int p2 = 0)
 	{
 	}
 
-	public virtual void UpdateActorBufLevel(int _1)
+	public virtual void DetachBuf(int p1, int p2)
 	{
 	}
 
-	public virtual void ShowOrHideActorEffect(bool _1)
+	public virtual void UpdateActorBufLevel(int p1)
 	{
 	}
 
-	public void SetHorizontalMotionRootRatio(float _1)
+	public virtual void ShowOrHideActorEffect(bool p1)
 	{
-		AnimCtrl.rootMotionRatioXZ = _1;
 	}
 
-	public void SetVerticalMotionRootRatio(float _1)
+	public void SetHorizontalMotionRootRatio(float p1)
 	{
-		AnimCtrl.rootMotionRatioY = _1;
+		AnimCtrl.rootMotionRatioXZ = p1;
+	}
+
+	public void SetVerticalMotionRootRatio(float p1)
+	{
+		AnimCtrl.rootMotionRatioY = p1;
 	}
 
 	public void PlayAddFormationVoice()
@@ -395,7 +395,7 @@ public class SceneActorBase : ActorBase
 		}
 	}
 
-	public CharacterMotion GetCharacterMotion(string _1)
+	public CharacterMotion GetCharacterMotion(string p1)
 	{
 		if (CharacterMotionParams == null)
 		{
@@ -403,7 +403,7 @@ public class SceneActorBase : ActorBase
 		}
 		foreach (CharacterMotion motion in CharacterMotionParams.m_motions)
 		{
-			if (motion.m_animationClipName == _1)
+			if (motion.m_animationClipName == p1)
 			{
 				return motion;
 			}
@@ -415,24 +415,24 @@ public class SceneActorBase : ActorBase
 	{
 	}
 
-	public virtual float PlayDummyAnimation(string _1, bool _1 = false, float _1 = 0f, EDummyReturnType _1 = EDummyReturnType.None)
+	public virtual float PlayDummyAnimation(string p1, bool p2 = false, float p3 = 0f, EDummyReturnType p4 = EDummyReturnType.None)
 	{
-		return AnimCtrl.PlayDummyClip(_1, _1, _1, _1);
+		return AnimCtrl.PlayDummyClip(p1, p2, p3, p4);
 	}
 
-	public void SetClipOverrideName(string _1, EIdleOverridePriority _1, string _1)
+	public void SetClipOverrideName(string p1, EIdleOverridePriority p2, string p3)
 	{
-		AnimCtrl.SetClipOverrideName(_1, _1, _1);
+		AnimCtrl.SetClipOverrideName(p1, p2, p3);
 	}
 
-	public void ResetClipOverrideName(string _1, EIdleOverridePriority _1)
+	public void ResetClipOverrideName(string p1, EIdleOverridePriority p2)
 	{
-		AnimCtrl.ResetClipOverrideName(_1, _1);
+		AnimCtrl.ResetClipOverrideName(p1, p2);
 	}
 
-	public void SetMoveSpeedRate(float _1)
+	public void SetMoveSpeedRate(float p1)
 	{
-		m_moveSpeedRate = _1;
+		m_moveSpeedRate = p1;
 	}
 
 	public void ResetMoveSpeedRate()
@@ -440,19 +440,19 @@ public class SceneActorBase : ActorBase
 		m_moveSpeedRate = 1f;
 	}
 
-	public bool ReplaceOverClipToInit(string _1)
+	public bool ReplaceOverClipToInit(string p1)
 	{
-		return AnimCtrl.ReplaceOverClipToInit(_1);
+		return AnimCtrl.ReplaceOverClipToInit(p1);
 	}
 
-	public void SetAnimatorTrigger(string _1)
+	public void SetAnimatorTrigger(string p1)
 	{
-		AnimCtrl.SetTrigger(_1);
+		AnimCtrl.SetTrigger(p1);
 	}
 
-	public void ResetAnimatorTrigger(string _1)
+	public void ResetAnimatorTrigger(string p1)
 	{
-		AnimCtrl.ResetTrigger(_1);
+		AnimCtrl.ResetTrigger(p1);
 	}
 
 	public void ResetRootMotionRatio()
@@ -470,52 +470,52 @@ public class SceneActorBase : ActorBase
 		AnimCtrl.rootMotionEnabled = true;
 	}
 
-	public void SetAnimatorParam(string _1, bool _1)
+	public void SetAnimatorParam(string p1, bool p2)
 	{
-		AnimCtrl.SetParam(_1, _1);
+		AnimCtrl.SetParam(p1, p2);
 	}
 
-	public bool GetAnimatorParam(string _1)
+	public bool GetAnimatorParam(string p1)
 	{
-		return AnimCtrl.GetParam(_1);
+		return AnimCtrl.GetParam(p1);
 	}
 
-	public void SetAnimatorParam(string _1, float _1)
+	public void SetAnimatorParam(string p1, float p2)
 	{
-		AnimCtrl.SetParam(_1, _1);
+		AnimCtrl.SetParam(p1, p2);
 	}
 
-	public void RegisterAnimChanged(Action _1)
+	public void RegisterAnimChanged(Action p1)
 	{
-		AnimCtrl.RegisterAnimChanged(_1);
+		AnimCtrl.RegisterAnimChanged(p1);
 	}
 
-	public void UnRegisterAnimChanged(Action _1)
+	public void UnRegisterAnimChanged(Action p1)
 	{
-		AnimCtrl.UnRegisterAnimChanged(_1);
+		AnimCtrl.UnRegisterAnimChanged(p1);
 	}
 
-	public bool IsCurAnimatorStateName(string _1, int _1)
+	public bool IsCurAnimatorStateName(string p1, int p2)
 	{
-		return AnimCtrl.IsCurAnimatorStateName(_1, _1);
+		return AnimCtrl.IsCurAnimatorStateName(p1, p2);
 	}
 
-	public void SetAnimatorSpeed(EActorAnimSpeedPriority _1, float _1)
+	public void SetAnimatorSpeed(EActorAnimSpeedPriority p1, float p2)
 	{
-		AnimCtrl.SetSpeed(_1, _1);
+		AnimCtrl.SetSpeed(p1, p2);
 	}
 
-	public void ResetAnimatorSpeed(EActorAnimSpeedPriority _1)
+	public void ResetAnimatorSpeed(EActorAnimSpeedPriority p1)
 	{
-		if (_1 == EActorAnimSpeedPriority.Stone)
+		if (p1 == EActorAnimSpeedPriority.Stone)
 		{
-			AnimCtrl.SetSpeed(_1, 1f);
+			AnimCtrl.SetSpeed(p1, 1f);
 		}
-		AnimCtrl.ResetSpeed(_1);
+		AnimCtrl.ResetSpeed(p1);
 	}
 
-	public void SetDramaAnimationSpeed(float _1, float _1)
+	public void SetDramaAnimationSpeed(float p1, float p2)
 	{
-		AnimCtrl.SetDramaAnimationSpeed(_1, _1);
+		AnimCtrl.SetDramaAnimationSpeed(p1, p2);
 	}
 }

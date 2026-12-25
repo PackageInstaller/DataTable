@@ -28,21 +28,21 @@ public class RelicBattleRankUICharTipController : UIControllerBase
 		m_charGroupCtrl = GameObjectUtility.AddControllerToGameObject<RelicBattleRankUICharGroupTipController>(m_charRoot);
 		m_backButton.onClick.AddListener(() =>
 		{
-			ShowOrHidePanel(false, false);
+			ShowOrHidePanel(p1: false, p2: false);
 		});
 	}
 
-	public void ShowOrHidePanel(bool _1, bool _1)
+	public void ShowOrHidePanel(bool p1, bool p2)
 	{
-		m_stateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1);
+		m_stateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2);
 	}
 
-	public void UpdatePanel(RelicBattleCompletedInfo _1, int _1)
+	public void UpdatePanel(RelicBattleCompletedInfo p1, int p2)
 	{
-		RelicBattleLevelRecordInfo relicBattleLevelRecordInfo = ((_1 != null && _1.RecordInfos.Count > 0) ? _1.RecordInfos.get_Item(0) : null);
+		RelicBattleLevelRecordInfo relicBattleLevelRecordInfo = ((p1 != null && p1.RecordInfos.Count > 0) ? p1.RecordInfos.get_Item(0) : null);
 		if (relicBattleLevelRecordInfo != null)
 		{
-			m_charGroupCtrl.UpdatePanel(relicBattleLevelRecordInfo, _1, relicBattleLevelRecordInfo.Damage);
+			m_charGroupCtrl.UpdatePanel(relicBattleLevelRecordInfo, p2, relicBattleLevelRecordInfo.Damage);
 		}
 	}
 }

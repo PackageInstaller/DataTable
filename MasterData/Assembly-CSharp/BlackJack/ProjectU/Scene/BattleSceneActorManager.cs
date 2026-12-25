@@ -33,18 +33,18 @@ public class BattleSceneActorManager
 
 	private GameObject SceneActorPoolParent { get; set; }
 
-	public static BattleSceneActorManager CreateBattleSceneManager(GameObject _1)
+	public static BattleSceneActorManager CreateBattleSceneManager(GameObject p1)
 	{
 		if (Instance == null)
 		{
-			Instance = new BattleSceneActorManager(_1);
+			Instance = new BattleSceneActorManager(p1);
 		}
 		return Instance;
 	}
 
-	private BattleSceneActorManager(GameObject _1)
+	private BattleSceneActorManager(GameObject p1)
 	{
-		SceneActorParent = _1.transform;
+		SceneActorParent = p1.transform;
 		SceneActorPoolParent = new GameObject("SceneActorPool");
 		SceneActorPoolParent.SetParent(SceneActorParent.gameObject);
 		EventOnQualityChange((int)Singleton<QualityManager>.Instance.CurrentQuality);
@@ -61,39 +61,39 @@ public class BattleSceneActorManager
 
 	private void RegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024RNb<int, int, int>(EventID.SceneAttachActorBuf, EventOnAttachBuff);
-		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.SceneUpdateActorBufLevel, EventOnUpdateActorBufLevel);
-		Singleton<EventManager>.Instance._0024RNb<int, int, int>(EventID.SceneDetachActorBuf, EventOnDetachBuff);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.Quality_Change, EventOnQualityChange);
-		Singleton<EventManager>.Instance._0024QNb<bool>(EventID.BattleSceneFogOfWarUpdate, EventOnBattleSceneFogOfWarUpdate);
-		Singleton<EventManager>.Instance._0024QNb<BattleActorInfo>(EventID.BattleFocusActor, EventOnFocusActor);
-		Singleton<EventManager>.Instance._0024rNb<int, List<int>>(EventID.SceneActorBufDisableByNoSensation, EventOnBufDisabledByNoSensation);
+		Singleton<EventManager>.Instance._0024Xob<int, int, int>(EventID.SceneAttachActorBuf, EventOnAttachBuff);
+		Singleton<EventManager>.Instance._0024xob<int, int>(EventID.SceneUpdateActorBufLevel, EventOnUpdateActorBufLevel);
+		Singleton<EventManager>.Instance._0024Xob<int, int, int>(EventID.SceneDetachActorBuf, EventOnDetachBuff);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.Quality_Change, EventOnQualityChange);
+		Singleton<EventManager>.Instance._0024Wob<bool>(EventID.BattleSceneFogOfWarUpdate, EventOnBattleSceneFogOfWarUpdate);
+		Singleton<EventManager>.Instance._0024Wob<BattleActorInfo>(EventID.BattleFocusActor, EventOnFocusActor);
+		Singleton<EventManager>.Instance._0024xob<int, List<int>>(EventID.SceneActorBufDisableByNoSensation, EventOnBufDisabledByNoSensation);
 	}
 
 	private void UnRegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024uNb<int, int, int>(EventID.SceneAttachActorBuf, EventOnAttachBuff);
-		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.SceneUpdateActorBufLevel, EventOnUpdateActorBufLevel);
-		Singleton<EventManager>.Instance._0024uNb<int, int, int>(EventID.SceneDetachActorBuf, EventOnDetachBuff);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.Quality_Change, EventOnQualityChange);
-		Singleton<EventManager>.Instance._0024tNb<bool>(EventID.BattleSceneFogOfWarUpdate, EventOnBattleSceneFogOfWarUpdate);
-		Singleton<EventManager>.Instance._0024TNb<int, List<int>>(EventID.SceneActorBufDisableByNoSensation, EventOnBufDisabledByNoSensation);
+		Singleton<EventManager>.Instance._0024aOb<int, int, int>(EventID.SceneAttachActorBuf, EventOnAttachBuff);
+		Singleton<EventManager>.Instance._0024Zob<int, int>(EventID.SceneUpdateActorBufLevel, EventOnUpdateActorBufLevel);
+		Singleton<EventManager>.Instance._0024aOb<int, int, int>(EventID.SceneDetachActorBuf, EventOnDetachBuff);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.Quality_Change, EventOnQualityChange);
+		Singleton<EventManager>.Instance._0024zob<bool>(EventID.BattleSceneFogOfWarUpdate, EventOnBattleSceneFogOfWarUpdate);
+		Singleton<EventManager>.Instance._0024Zob<int, List<int>>(EventID.SceneActorBufDisableByNoSensation, EventOnBufDisabledByNoSensation);
 	}
 
-	public void Initialize(BattleBase _1, BattleCamp _1 = BattleCamp.Invalid)
+	public void Initialize(BattleBase p1, BattleCamp p2 = BattleCamp.Invalid)
 	{
-		List<BattleTeamBase> list = _1._0024JUC();
+		List<BattleTeamBase> list = p1._0024kVC();
 		List<BattleActorInfo> list2 = new List<BattleActorInfo>();
 		foreach (BattleTeamBase item in list)
 		{
-			if (item._0024NHA() == _1)
+			if (item._0024ciA() == p2)
 			{
 				continue;
 			}
-			foreach (BattleActorBase item2 in item._0024JHA(_1: true))
+			foreach (BattleActorBase item2 in item._0024yHA(p1: true))
 			{
-				int num = item2._0024AFC();
-				BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(num);
+				int p3 = item2._0024wgC();
+				BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(p3);
 				if (actor != null)
 				{
 					list2.Add(actor);
@@ -103,20 +103,20 @@ public class BattleSceneActorManager
 		InitBattleSceneActor(list2);
 	}
 
-	public void InitializeBattleSceneActorWithBattleCamp(BattleBase _1, BattleCamp _1)
+	public void InitializeBattleSceneActorWithBattleCamp(BattleBase p1, BattleCamp p2)
 	{
-		List<BattleTeamBase> list = _1._0024JUC();
+		List<BattleTeamBase> list = p1._0024kVC();
 		List<BattleActorInfo> list2 = new List<BattleActorInfo>();
 		foreach (BattleTeamBase item in list)
 		{
-			if (item._0024NHA() != _1)
+			if (item._0024ciA() != p2)
 			{
 				continue;
 			}
-			foreach (BattleActorBase item2 in item._0024JHA(_1: true))
+			foreach (BattleActorBase item2 in item._0024yHA(p1: true))
 			{
-				int num = item2._0024AFC();
-				BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(num);
+				int p3 = item2._0024wgC();
+				BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(p3);
 				if (actor != null)
 				{
 					list2.Add(actor);
@@ -126,27 +126,27 @@ public class BattleSceneActorManager
 		InitBattleSceneActor(list2);
 	}
 
-	private void InitBattleSceneActor(List<BattleActorInfo> _1)
+	private void InitBattleSceneActor(List<BattleActorInfo> p1)
 	{
-		foreach (BattleActorInfo item in _1)
+		foreach (BattleActorInfo item in p1)
 		{
 			int characterId = item.CharacterId;
-			int num = item.BattleActor._0024RiC();
+			int p2 = item.BattleActor._0024NjC();
 			int characterShowId = item.CharacterShowId;
-			LoaderCombatCharacter loaderCombatCharacter = new LoaderCombatCharacter(characterId, num, characterShowId);
-			Singleton<LoaderManager>.Instance.AddLoader(loaderCombatCharacter);
-			SceneActorBase sceneActorBase = AddSceneActor(item, item._0024ytb() == SceneActorType.Character);
-			sceneActorBase.SetActorPosition(item.Location, _1: true);
+			LoaderCombatCharacter p3 = new LoaderCombatCharacter(characterId, p2, characterShowId);
+			Singleton<LoaderManager>.Instance.AddLoader(p3);
+			SceneActorBase sceneActorBase = AddSceneActor(item, item._0024Fub() == SceneActorType.Character);
+			sceneActorBase.SetActorPosition(item.Location, p2: true);
 			UpdateSceneActorPhysicalDir(sceneActorBase);
 		}
 		Singleton<LoaderManager>.Instance.StartLoad(null);
 	}
 
-	public SceneActorBase GetSceneActorByType(int _1, ActorType _1)
+	public SceneActorBase GetSceneActorByType(int p1, ActorType p2)
 	{
 		foreach (SceneActorBase value in m_sceneActors.Values)
 		{
-			if (value.ActorId == _1 && value.ActorType == _1)
+			if (value.ActorId == p1 && value.ActorType == p2)
 			{
 				return value;
 			}
@@ -154,18 +154,18 @@ public class BattleSceneActorManager
 		return null;
 	}
 
-	public SceneActorBase GetSceneActor(int _1)
+	public SceneActorBase GetSceneActor(int p1)
 	{
 		SceneActorBase value = null;
-		m_sceneActors.TryGetValue(_1, out value);
+		m_sceneActors.TryGetValue(p1, out value);
 		return value;
 	}
 
-	public T GetSceneActor<T>(int _1) where T : SceneActorBase
+	public T GetSceneActor<T>(int p1) where T : SceneActorBase
 	{
 		foreach (SceneActorBase value in m_sceneActors.Values)
 		{
-			if (value.ActorId == _1)
+			if (value.ActorId == p1)
 			{
 				return value as T;
 			}
@@ -173,21 +173,21 @@ public class BattleSceneActorManager
 		return null;
 	}
 
-	public SceneActorBase GetSceneActor(Grid2D _1, ActorType _1, bool _1 = true)
+	public SceneActorBase GetSceneActor(Grid2D p1, ActorType p2, bool p3 = true)
 	{
 		if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.curBattle != null)
 		{
-			BattleGrid battleGrid = Singleton<BattleManager>.Instance.curBattle._0024YwA(_1);
+			BattleGrid battleGrid = Singleton<BattleManager>.Instance.curBattle._0024SWA(p1);
 			if (battleGrid != null && battleGrid._0024kH())
 			{
 				battleGrid = battleGrid._0024KH();
-				_1 = battleGrid._0024DH();
+				p1 = battleGrid._0024DH();
 			}
 		}
 		foreach (KeyValuePair<int, SceneActorBase> sceneActor in m_sceneActors)
 		{
 			BattleSceneFacilitie battleSceneFacilitie = sceneActor.Value as BattleSceneFacilitie;
-			if ((!(battleSceneFacilitie != null) || !battleSceneFacilitie.IsPendingSummon) && sceneActor.Value.ActorType == _1 && Grid2D._0024bfb(_1 ? sceneActor.Value.BattleActorInfo.RawLocation : sceneActor.Value.BattleActorInfo.Location, _1))
+			if ((!(battleSceneFacilitie != null) || !battleSceneFacilitie.IsPendingSummon) && sceneActor.Value.ActorType == p2 && Grid2D._0024hFb(p3 ? sceneActor.Value.BattleActorInfo.RawLocation : sceneActor.Value.BattleActorInfo.Location, p1))
 			{
 				return sceneActor.Value;
 			}
@@ -195,26 +195,26 @@ public class BattleSceneActorManager
 		return null;
 	}
 
-	public void GetSceneActors(Grid2D _1, ActorType _1, List<SceneActorBase> _1)
+	public void GetSceneActors(Grid2D p1, ActorType p2, List<SceneActorBase> p3)
 	{
-		_1.Clear();
+		p3.Clear();
 		foreach (KeyValuePair<int, SceneActorBase> sceneActor in m_sceneActors)
 		{
 			SceneActorBase value = sceneActor.Value;
 			BattleSceneFacilitie battleSceneFacilitie = value as BattleSceneFacilitie;
-			if ((!(battleSceneFacilitie != null) || !battleSceneFacilitie.IsPendingSummon) && Grid2D._0024bfb(value.BattleActorInfo.RawLocation, _1) && value.ActorType == _1)
+			if ((!(battleSceneFacilitie != null) || !battleSceneFacilitie.IsPendingSummon) && Grid2D._0024hFb(value.BattleActorInfo.RawLocation, p1) && value.ActorType == p2)
 			{
-				_1.Add(value);
+				p3.Add(value);
 			}
 		}
 	}
 
-	public List<SceneActorBase> GetSceneActors(ActorType _1)
+	public List<SceneActorBase> GetSceneActors(ActorType p1)
 	{
 		List<SceneActorBase> list = new List<SceneActorBase>();
 		foreach (KeyValuePair<int, SceneActorBase> sceneActor in m_sceneActors)
 		{
-			if (sceneActor.Value.ActorType == _1)
+			if (sceneActor.Value.ActorType == p1)
 			{
 				list.Add(sceneActor.Value);
 			}
@@ -222,104 +222,104 @@ public class BattleSceneActorManager
 		return list;
 	}
 
-	public SceneActorBase GetSceneActorNearGrid(Grid2D _1)
+	public SceneActorBase GetSceneActorNearGrid(Grid2D p1)
 	{
-		SceneActorBase _2 = null;
-		if (!TryGetSceneActor(_1.m_x + 1, _1.m_y, out _2) && !TryGetSceneActor(_1.m_x - 1, _1.m_y, out _2) && !TryGetSceneActor(_1.m_x, _1.m_y + 1, out _2) && !TryGetSceneActor(_1.m_x, _1.m_y - 1, out _2) && !TryGetSceneActor(_1.m_x + 1, _1.m_y - 1, out _2) && !TryGetSceneActor(_1.m_x + 1, _1.m_y + 1, out _2) && !TryGetSceneActor(_1.m_x - 1, _1.m_y - 1, out _2))
+		SceneActorBase p2 = null;
+		if (!TryGetSceneActor(p1.m_x + 1, p1.m_y, out p2) && !TryGetSceneActor(p1.m_x - 1, p1.m_y, out p2) && !TryGetSceneActor(p1.m_x, p1.m_y + 1, out p2) && !TryGetSceneActor(p1.m_x, p1.m_y - 1, out p2) && !TryGetSceneActor(p1.m_x + 1, p1.m_y - 1, out p2) && !TryGetSceneActor(p1.m_x + 1, p1.m_y + 1, out p2) && !TryGetSceneActor(p1.m_x - 1, p1.m_y - 1, out p2))
 		{
-			TryGetSceneActor(_1.m_x - 1, _1.m_y + 1, out _2);
+			TryGetSceneActor(p1.m_x - 1, p1.m_y + 1, out p2);
 		}
-		return _2;
+		return p2;
 	}
 
-	private bool TryGetSceneActor(int _1, int _1, out SceneActorBase _1)
+	private bool TryGetSceneActor(int p1, int p2, out SceneActorBase p3)
 	{
-		_1 = GetSceneActor(new Grid2D(_1, _1), ActorType.Actor);
-		return _1 != null;
+		p3 = GetSceneActor(new Grid2D(p1, p2), ActorType.Actor);
+		return p3 != null;
 	}
 
-	public void ShowOrHideSceneActors(bool _1, List<int> _1, bool _1 = false)
+	public void ShowOrHideSceneActors(bool p1, List<int> p2, bool p3 = false)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
 			SceneActorBase sceneActor = GetSceneActor(item);
 			if (sceneActor != null)
 			{
-				sceneActor.ShowOrHideActor(_1, _1);
+				sceneActor.ShowOrHideActor(p1, p3);
 			}
 		}
 	}
 
-	public void ShowBattleSceneActorExcept(IList<int> _1, bool _1 = false)
+	public void ShowBattleSceneActorExcept(IList<int> p1, bool p2 = false)
 	{
 		List<int> list = new List<int>();
 		foreach (KeyValuePair<int, SceneActorBase> sceneActor in m_sceneActors)
 		{
-			if (_1 == null || !_1.Contains(sceneActor.Value.ActorId))
+			if (p1 == null || !p1.Contains(sceneActor.Value.ActorId))
 			{
 				list.Add(sceneActor.Key);
 			}
 		}
-		ShowOrHideSceneActors(_1: true, list, _1);
+		ShowOrHideSceneActors(p1: true, list, p2);
 	}
 
-	public void HideBattleSceneActorExcept(IList<int> _1, bool _1 = false)
+	public void HideBattleSceneActorExcept(IList<int> p1, bool p2 = false)
 	{
 		List<int> list = new List<int>();
 		foreach (KeyValuePair<int, SceneActorBase> sceneActor in m_sceneActors)
 		{
-			if (_1 == null || !_1.Contains(sceneActor.Value.ActorId))
+			if (p1 == null || !p1.Contains(sceneActor.Value.ActorId))
 			{
 				list.Add(sceneActor.Key);
 			}
 		}
-		ShowOrHideSceneActors(_1: false, list, _1);
+		ShowOrHideSceneActors(p1: false, list, p2);
 	}
 
-	public void SetBattleSceneActorGrayStateExcept(IList<int> _1, bool _1)
+	public void SetBattleSceneActorGrayStateExcept(IList<int> p1, bool p2)
 	{
 		foreach (KeyValuePair<int, SceneActorBase> sceneActor in m_sceneActors)
 		{
-			if (!(sceneActor.Value == null) && (_1 == null || !_1.Contains(sceneActor.Value.ActorId)))
+			if (!(sceneActor.Value == null) && (p1 == null || !p1.Contains(sceneActor.Value.ActorId)))
 			{
 				if (sceneActor.Value == null)
 				{
 					break;
 				}
-				sceneActor.Value.SceneActorMaterialHandle.IsGray = _1;
+				sceneActor.Value.SceneActorMaterialHandle.IsGray = p2;
 			}
 		}
 	}
 
-	public SceneActorBase AddSceneActor(BattleActorInfo _1, bool _1 = true, bool _1 = true)
+	public SceneActorBase AddSceneActor(BattleActorInfo p1, bool p2 = true, bool p3 = true)
 	{
-		if (m_sceneActors.ContainsKey(_1.ActorId))
+		if (m_sceneActors.ContainsKey(p1.ActorId))
 		{
-			return m_sceneActors.get_Item(_1.ActorId);
+			return m_sceneActors.get_Item(p1.ActorId);
 		}
-		GameObject gameObject = SpawnSceneActor(_1.CharacterShowId);
+		GameObject gameObject = SpawnSceneActor(p1.CharacterShowId);
 		if (gameObject == null)
 		{
-			gameObject = SceneActorUtility.CreateBattleSceneActorObject(_1.CharacterId, _1.CharacterShowId, SceneActorParent).gameObject;
+			gameObject = SceneActorUtility.CreateBattleSceneActorObject(p1.CharacterId, p1.CharacterShowId, SceneActorParent).gameObject;
 		}
-		SceneActorBase sceneActorBase = CreateBattleActor(gameObject.transform, _1);
-		m_sceneActors.Add(_1.ActorId, sceneActorBase);
-		sceneActorBase.Initialize(_1, _1);
+		SceneActorBase sceneActorBase = CreateBattleActor(gameObject.transform, p1);
+		m_sceneActors.Add(p1.ActorId, sceneActorBase);
+		sceneActorBase.Initialize(p1, p3);
 		if (sceneActorBase.AnimCtrl != null && sceneActorBase.AnimCtrl.HasParam("RandomCycleOffset"))
 		{
 			sceneActorBase.AnimCtrl.SetParam("RandomCycleOffset", Random.Range(0f, 1f));
 		}
-		if (_1)
+		if (p2)
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.AddSceneActorBlood, _1.ActorId);
+			Singleton<EventManager>.Instance._0024BOb(EventID.AddSceneActorBlood, p1.ActorId);
 		}
 		if (BattleSceneTask.Instance != null)
 		{
-			BattleSceneTask.Instance.NewCharacterManager.AddActor(_1.ActorId, sceneActorBase);
+			BattleSceneTask.Instance.NewCharacterManager.AddActor(p1.ActorId, sceneActorBase);
 		}
 		return sceneActorBase;
 	}
@@ -338,29 +338,29 @@ public class BattleSceneActorManager
 		m_sceneActors.Clear();
 	}
 
-	public void RemoveSceneActor(int _1)
+	public void RemoveSceneActor(int p1)
 	{
-		if (m_sceneActors.TryGetValue(_1, out var value))
+		if (m_sceneActors.TryGetValue(p1, out var value))
 		{
-			m_sceneActors.Remove(_1);
-			TryRemovePredictEffectByActor(_1);
-			Singleton<EventManager>.Instance._0024VNb(EventID.RemoveSceneActorBlood, _1);
+			m_sceneActors.Remove(p1);
+			TryRemovePredictEffectByActor(p1);
+			Singleton<EventManager>.Instance._0024BOb(EventID.RemoveSceneActorBlood, p1);
 			int iD = value.CharacterShowInfo.ID;
 			value.UnInitialize();
 			DeSpawnSceneActor(iD, value.gameObject);
 			if (BattleSceneTask.Instance != null)
 			{
-				BattleSceneTask.Instance.NewCharacterManager.RemoveActor(_1);
+				BattleSceneTask.Instance.NewCharacterManager.RemoveActor(p1);
 			}
 		}
 	}
 
-	private bool ExistOtherSameShowId(SceneActorBase _1)
+	private bool ExistOtherSameShowId(SceneActorBase p1)
 	{
-		int iD = _1.CharacterShowInfo.ID;
+		int iD = p1.CharacterShowInfo.ID;
 		foreach (SceneActorBase value in m_sceneActors.Values)
 		{
-			if (value.ActorId != _1.ActorId && value.CharacterShowInfo.ID == iD)
+			if (value.ActorId != p1.ActorId && value.CharacterShowInfo.ID == iD)
 			{
 				return true;
 			}
@@ -383,15 +383,15 @@ public class BattleSceneActorManager
 		}
 	}
 
-	public void SetActorsBattlePosition(BattleSceneActor _1, BattleSceneActor _1)
+	public void SetActorsBattlePosition(BattleSceneActor p1, BattleSceneActor p2)
 	{
-		Vector3 position = _1.transform.position;
+		Vector3 position = p1.transform.position;
 		position.y = 0f;
-		_1.transform.position = position;
-		Vector3 position2 = _1.transform.position;
+		p1.transform.position = position;
+		Vector3 position2 = p2.transform.position;
 		position2.y = 0f;
-		_1.transform.position = position2;
-		_1.UpdateActorPhysicalDir(position - position2);
+		p2.transform.position = position2;
+		p2.UpdateActorPhysicalDir(position - position2);
 	}
 
 	public void RevertAllActorNormalPosition()
@@ -422,16 +422,16 @@ public class BattleSceneActorManager
 		}
 	}
 
-	public void RevertAllActorActionState(BattleCamp _1)
+	public void RevertAllActorActionState(BattleCamp p1)
 	{
 		foreach (KeyValuePair<int, SceneActorBase> sceneActor in m_sceneActors)
 		{
 			SceneActorBase value = sceneActor.Value;
 			value.SceneActorMaterialHandle.IsActionEnd = false;
-			if (_1 != BattleCamp.Invalid && value.BattleActorInfo != null)
+			if (p1 != BattleCamp.Invalid && value.BattleActorInfo != null)
 			{
 				BattleActorChar battleActor = value.BattleActorInfo.BattleActor;
-				if (battleActor != null && battleActor._0024GFC()._0024NHA() == _1 && !battleActor._0024HFC())
+				if (battleActor != null && battleActor._0024cGC()._0024ciA() == p1 && !battleActor._0024dGC())
 				{
 					value.SceneActorMaterialHandle.IsActionEnd = true;
 				}
@@ -439,25 +439,25 @@ public class BattleSceneActorManager
 		}
 	}
 
-	public void AppendToDeathList(DeadActorEffectData _1)
+	public void AppendToDeathList(DeadActorEffectData p1)
 	{
-		if (!m_executeDeadActorList.Contains(_1))
+		if (!m_executeDeadActorList.Contains(p1))
 		{
-			m_executeDeadActorList.Add(_1);
+			m_executeDeadActorList.Add(p1);
 		}
 	}
 
-	public bool ExecuteDeadList(bool _1, out float _1)
+	public bool ExecuteDeadList(bool p1, out float p2)
 	{
-		_1 = 0f;
+		p2 = 0f;
 		if (m_executeDeadActorList.Count > 0)
 		{
 			for (int num = m_executeDeadActorList.Count - 1; num >= 0; num--)
 			{
 				if (GetSceneActor(m_executeDeadActorList.get_Item(num).DeadActorId) != null)
 				{
-					float b = RemoveDeadActor(m_executeDeadActorList.get_Item(num), _1);
-					_1 = Mathf.Max(_1, b);
+					float b = RemoveDeadActor(m_executeDeadActorList.get_Item(num), p1);
+					p2 = Mathf.Max(p2, b);
 					m_executeDeadActorList.RemoveAt(num);
 				}
 				else
@@ -465,16 +465,16 @@ public class BattleSceneActorManager
 					m_executeDeadActorList.RemoveAt(num);
 				}
 			}
-			Singleton<EventManager>.Instance._0024vNb(EventID.BattleSceneActorDead);
+			Singleton<EventManager>.Instance._0024bOb(EventID.BattleSceneActorDead);
 			return true;
 		}
 		return false;
 	}
 
-	public void ClearDeadList(bool _1 = true)
+	public void ClearDeadList(bool p1 = true)
 	{
 		m_executeDeadActorList.Clear();
-		if (_1)
+		if (p1)
 		{
 			StopDeadActorTimer();
 		}
@@ -491,30 +491,30 @@ public class BattleSceneActorManager
 		{
 			if (sceneActor.AnimCtrl != null)
 			{
-				sceneActor.AnimCtrl.SetParam("Move", _1: false);
+				sceneActor.AnimCtrl.SetParam("Move", p2: false);
 			}
 		}
 	}
 
-	public void ShowOrHideAllSceneBlood(bool _1)
+	public void ShowOrHideAllSceneBlood(bool p1)
 	{
 		foreach (SceneActorBase sceneActor in GetSceneActors(ActorType.Actor))
 		{
-			Singleton<EventManager>.Instance._0024VNb(_1 ? EventID.ShowSceneActorBlood : EventID.HideSceneActorBlood, sceneActor.ActorId);
+			Singleton<EventManager>.Instance._0024BOb(p1 ? EventID.ShowSceneActorBlood : EventID.HideSceneActorBlood, sceneActor.ActorId);
 		}
 	}
 
-	public void AttachToSceneActorRoot(SceneActorBase _1)
+	public void AttachToSceneActorRoot(SceneActorBase p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			_1.transform.SetParent(SceneActorParent);
+			p1.transform.SetParent(SceneActorParent);
 		}
 	}
 
-	public void UpdateSceneActorInFogState(int _1)
+	public void UpdateSceneActorInFogState(int p1)
 	{
-		if (!Singleton<BattleManager>.HasInstance || !Singleton<BattleManager>.Instance.curBattle._0024jdd() || !m_sceneActors.TryGetValue(_1, out var value))
+		if (!Singleton<BattleManager>.HasInstance || !Singleton<BattleManager>.Instance.curBattle._0024led() || !m_sceneActors.TryGetValue(p1, out var value))
 		{
 			return;
 		}
@@ -524,20 +524,20 @@ public class BattleSceneActorManager
 		{
 			foreach (Grid2D item in visualFieldGridList)
 			{
-				if (Grid2D._0024bfb(item, value.BattleActorInfo.RawLocation))
+				if (Grid2D._0024hFb(item, value.BattleActorInfo.RawLocation))
 				{
 					flag = false;
 					break;
 				}
 			}
 		}
-		value.BattleActorInfo._0024YTb(!flag);
+		value.BattleActorInfo._0024gUb(!flag);
 		value.SceneActorMaterialHandle.InFogState = (flag ? SceneActorMaterialHandle.FogState.ImmediatelyInFog : SceneActorMaterialHandle.FogState.ImmediatelyOutFog);
 	}
 
-	public void UpdateOtherActorPhysicsHeight(Grid2D _1)
+	public void UpdateOtherActorPhysicsHeight(Grid2D p1)
 	{
-		SceneActorBase sceneActor = GetSceneActor(_1, ActorType.Actor);
+		SceneActorBase sceneActor = GetSceneActor(p1, ActorType.Actor);
 		if (!(sceneActor == null))
 		{
 			sceneActor.AdjustActorPhysicsHeight();
@@ -546,7 +546,7 @@ public class BattleSceneActorManager
 
 	public void ClearUnusedActorResLowMemory()
 	{
-		if (DeviceInfoRatingHelper._0024mNb())
+		if (DeviceInfoRatingHelper._0024sob())
 		{
 			Debug.Log("低内存时 角色死亡后卸载无用资源");
 			ClearUnusedActorPool();
@@ -554,21 +554,21 @@ public class BattleSceneActorManager
 		}
 	}
 
-	private float RemoveDeadActor(DeadActorEffectData _1, bool _1)
+	private float RemoveDeadActor(DeadActorEffectData p1, bool p2)
 	{
-		int actorId = _1.DeadActorId;
+		int actorId = p1.DeadActorId;
 		SceneActorBase sceneActor = GetSceneActor(actorId);
 		if (sceneActor == null)
 		{
 			return 0f;
 		}
 		BattleSceneActorOverride battleSceneActorOverride = sceneActor as BattleSceneActorOverride;
-		if (_1)
+		if (p2)
 		{
 			sceneActor.IsDead = true;
 			if (battleSceneActorOverride != null)
 			{
-				battleSceneActorOverride.PlayDeadPerformance(_1: true, null);
+				battleSceneActorOverride.PlayDeadPerformance(p1: true, null);
 			}
 			RemoveSceneActor(actorId);
 			BattleActorInfoManager.Instance.RemoveBattleActorInfo(actorId);
@@ -599,7 +599,7 @@ public class BattleSceneActorManager
 		sceneActor.IsDead = true;
 		if (battleSceneActorOverride != null)
 		{
-			battleSceneActorOverride.PlayDeadPerformance(_1: false, () =>
+			battleSceneActorOverride.PlayDeadPerformance(p1: false, () =>
 			{
 				RemoveSceneActor(actorId);
 				BattleActorInfoManager.Instance.RemoveBattleActorInfo(actorId);
@@ -608,19 +608,19 @@ public class BattleSceneActorManager
 		}
 		else
 		{
-			PlayActorKilledEffect(_1);
+			PlayActorKilledEffect(p1);
 		}
 		return BattlePipelineTimeSetting.Instance.m_waitTimeSceneDeadOver;
 	}
 
-	private void PlayActorKilledEffect(DeadActorEffectData _1)
+	private void PlayActorKilledEffect(DeadActorEffectData p1)
 	{
-		int actorId = _1.DeadActorId;
+		int actorId = p1.DeadActorId;
 		float num = 0f;
 		float num2 = 0f;
 		float killEfxPlayDuration = -1f;
 		int SceneActorDeadEffectId = 0;
-		if (_1.KillEffectId == 0)
+		if (p1.KillEffectId == 0)
 		{
 			num = BattlePipelineTimeSetting.Instance.m_waitTimeBeforeSceneDeadEffect;
 			num2 = BattlePipelineTimeSetting.Instance.m_waitTimeBeforeSceneDeadActorRemove;
@@ -628,10 +628,10 @@ public class BattleSceneActorManager
 		}
 		else
 		{
-			ConfigDataCharacterKillEffectInfo configDataCharacterKillEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterKillEffectInfo(_1.KillEffectId);
+			ConfigDataCharacterKillEffectInfo configDataCharacterKillEffectInfo = ConfigDataLoader.Instance.GetConfigDataCharacterKillEffectInfo(p1.KillEffectId);
 			if (configDataCharacterKillEffectInfo == null)
 			{
-				Debug.LogError($"killEffectInfo 为空 KillEffectId:{_1.KillEffectId}");
+				Debug.LogError($"killEffectInfo 为空 KillEffectId:{p1.KillEffectId}");
 				RemoveSceneActor(actorId);
 				BattleActorInfoManager.Instance.RemoveBattleActorInfo(actorId);
 				SetDeadActorDelayRemoveTimerId(actorId, -1);
@@ -644,51 +644,51 @@ public class BattleSceneActorManager
 		}
 		if (num > 0f)
 		{
-			int num3 = Singleton<TimerManager>.Instance.Start(num, () =>
+			int p2 = Singleton<TimerManager>.Instance.Start(num, () =>
 			{
 				PlayKillEfx(SceneActorDeadEffectId, actorId, killEfxPlayDuration);
 				SetDeadActorDelayEfxTimerId(actorId, -1);
 			});
-			SetDeadActorDelayEfxTimerId(actorId, num3);
+			SetDeadActorDelayEfxTimerId(actorId, p2);
 		}
 		else
 		{
 			PlayKillEfx(SceneActorDeadEffectId, actorId, killEfxPlayDuration);
 		}
-		int num4 = Singleton<TimerManager>.Instance.Start(num2, () =>
+		int p3 = Singleton<TimerManager>.Instance.Start(num2, () =>
 		{
 			RemoveSceneActor(actorId);
 			BattleActorInfoManager.Instance.RemoveBattleActorInfo(actorId);
 			SetDeadActorDelayRemoveTimerId(actorId, -1);
 		});
-		SetDeadActorDelayRemoveTimerId(actorId, num4);
+		SetDeadActorDelayRemoveTimerId(actorId, p3);
 	}
 
-	private void PlayKillEfx(int _1, int _1, float _1)
+	private void PlayKillEfx(int p1, int p2, float p3)
 	{
-		long num = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
+		long p4 = Singleton<BattleSceneEffectManager>.Instance.PlayEfx(new EfxOptions
 		{
-			EfxId = _1,
-			ActorId = _1,
+			EfxId = p1,
+			ActorId = p2,
 			Offset = Vector3.zero,
 			AddActorContainer = true
 		});
-		if (!(_1 < 0f) && (bool)Singleton<BattleSceneEffectManager>.Instance.GetEffect(num))
+		if (!(p3 < 0f) && (bool)Singleton<BattleSceneEffectManager>.Instance.GetEffect(p4))
 		{
-			int num2 = Singleton<TimerManager>.Instance.Start(_1, () =>
+			int p5 = Singleton<TimerManager>.Instance.Start(p3, () =>
 			{
-				SetDeadActorEfxPlayEndTimerId(_1, -1);
+				SetDeadActorEfxPlayEndTimerId(p2, -1);
 			});
-			SetDeadActorEfxPlayEndTimerId(_1, num2);
+			SetDeadActorEfxPlayEndTimerId(p2, p5);
 		}
 	}
 
-	private void SetDeadActorDelayEfxTimerId(int _1, int _1)
+	private void SetDeadActorDelayEfxTimerId(int p1, int p2)
 	{
 		int num = -1;
 		for (int i = 0; i < m_deadActorInfoList.Count; i++)
 		{
-			if (m_deadActorInfoList.get_Item(i).actorId == _1)
+			if (m_deadActorInfoList.get_Item(i).actorId == p1)
 			{
 				num = i;
 				break;
@@ -697,32 +697,32 @@ public class BattleSceneActorManager
 		if (num >= 0)
 		{
 			DeadActorInfo value = m_deadActorInfoList.get_Item(num);
-			value.efxDelayTimerId = _1;
+			value.efxDelayTimerId = p2;
 			m_deadActorInfoList.set_Item(num, value);
 			if (value.IsEmpty())
 			{
 				m_deadActorInfoList.RemoveAt(num);
 			}
 		}
-		else if (_1 >= 0)
+		else if (p2 >= 0)
 		{
 			DeadActorInfo item = new DeadActorInfo
 			{
-				actorId = _1,
+				actorId = p1,
 				removeDelayTimerId = -1,
 				efxPlayEndTimerId = -1,
-				efxDelayTimerId = _1
+				efxDelayTimerId = p2
 			};
 			m_deadActorInfoList.Add(item);
 		}
 	}
 
-	private void SetDeadActorDelayRemoveTimerId(int _1, int _1)
+	private void SetDeadActorDelayRemoveTimerId(int p1, int p2)
 	{
 		int num = -1;
 		for (int i = 0; i < m_deadActorInfoList.Count; i++)
 		{
-			if (m_deadActorInfoList.get_Item(i).actorId == _1)
+			if (m_deadActorInfoList.get_Item(i).actorId == p1)
 			{
 				num = i;
 				break;
@@ -731,32 +731,32 @@ public class BattleSceneActorManager
 		if (num >= 0)
 		{
 			DeadActorInfo value = m_deadActorInfoList.get_Item(num);
-			value.removeDelayTimerId = _1;
+			value.removeDelayTimerId = p2;
 			m_deadActorInfoList.set_Item(num, value);
 			if (value.IsEmpty())
 			{
 				m_deadActorInfoList.RemoveAt(num);
 			}
 		}
-		else if (_1 >= 0)
+		else if (p2 >= 0)
 		{
 			DeadActorInfo item = new DeadActorInfo
 			{
-				actorId = _1,
+				actorId = p1,
 				efxDelayTimerId = -1,
 				efxPlayEndTimerId = -1,
-				removeDelayTimerId = _1
+				removeDelayTimerId = p2
 			};
 			m_deadActorInfoList.Add(item);
 		}
 	}
 
-	private void SetDeadActorEfxPlayEndTimerId(int _1, int _1)
+	private void SetDeadActorEfxPlayEndTimerId(int p1, int p2)
 	{
 		int num = -1;
 		for (int i = 0; i < m_deadActorInfoList.Count; i++)
 		{
-			if (m_deadActorInfoList.get_Item(i).actorId == _1)
+			if (m_deadActorInfoList.get_Item(i).actorId == p1)
 			{
 				num = i;
 				break;
@@ -765,21 +765,21 @@ public class BattleSceneActorManager
 		if (num >= 0)
 		{
 			DeadActorInfo value = m_deadActorInfoList.get_Item(num);
-			value.efxPlayEndTimerId = _1;
+			value.efxPlayEndTimerId = p2;
 			m_deadActorInfoList.set_Item(num, value);
 			if (value.IsEmpty())
 			{
 				m_deadActorInfoList.RemoveAt(num);
 			}
 		}
-		else if (_1 >= 0)
+		else if (p2 >= 0)
 		{
 			DeadActorInfo item = new DeadActorInfo
 			{
-				actorId = _1,
+				actorId = p1,
 				efxDelayTimerId = -1,
 				removeDelayTimerId = -1,
-				efxPlayEndTimerId = _1
+				efxPlayEndTimerId = p2
 			};
 			m_deadActorInfoList.Add(item);
 		}
@@ -796,93 +796,93 @@ public class BattleSceneActorManager
 		m_deadActorInfoList.Clear();
 	}
 
-	private SceneActorBase CreateBattleActor(Transform _1, BattleActorInfo _1)
+	private SceneActorBase CreateBattleActor(Transform p1, BattleActorInfo p2)
 	{
-		SceneActorType sceneActorType = _1._0024ytb();
+		SceneActorType sceneActorType = p2._0024Fub();
 		SceneActorBase sceneActorBase = null;
 		switch (sceneActorType)
 		{
 		case SceneActorType.Facility:
-			return _1.gameObject.GetOrAddComponent<BattleSceneFacilitie>();
+			return p1.gameObject.GetOrAddComponent<BattleSceneFacilitie>();
 		case SceneActorType.GroundBuff:
-			return _1.gameObject.GetOrAddComponent<BattleSceneGBuf>();
+			return p1.gameObject.GetOrAddComponent<BattleSceneGBuf>();
 		case SceneActorType.Character:
-			if (_1.GetComponent<BattleSceneActorOverrideConfig>() != null)
+			if (p1.GetComponent<BattleSceneActorOverrideConfig>() != null)
 			{
-				return _1.gameObject.GetOrAddComponent<BattleSceneActorOverride>();
+				return p1.gameObject.GetOrAddComponent<BattleSceneActorOverride>();
 			}
-			if (_1.GetComponent<BattleSceneActorMultiFormConfig>() != null)
+			if (p1.GetComponent<BattleSceneActorMultiFormConfig>() != null)
 			{
-				return _1.gameObject.GetOrAddComponent<BattleSceneActorMultiForm>();
+				return p1.gameObject.GetOrAddComponent<BattleSceneActorMultiForm>();
 			}
-			return _1.gameObject.GetOrAddComponent<BattleSceneActor>();
+			return p1.gameObject.GetOrAddComponent<BattleSceneActor>();
 		case SceneActorType.FaBaoActor:
-			return _1.gameObject.GetOrAddComponent<BattleSceneFaBaoActor>();
+			return p1.gameObject.GetOrAddComponent<BattleSceneFaBaoActor>();
 		default:
-			return _1.gameObject.GetOrAddComponent<BattleSceneActor>();
+			return p1.gameObject.GetOrAddComponent<BattleSceneActor>();
 		}
 	}
 
-	private void EventOnAttachBuff(int _1, int _1, int _1)
+	private void EventOnAttachBuff(int p1, int p2, int p3)
 	{
-		SceneActorBase sceneActor = GetSceneActor(_1);
+		SceneActorBase sceneActor = GetSceneActor(p1);
 		if (sceneActor != null)
 		{
-			sceneActor.AttachBuf(_1, _1);
+			sceneActor.AttachBuf(p2, p3);
 		}
 		else
 		{
-			Debug.LogError("[Buff] 删除buff的角色不存在 id: " + _1);
+			Debug.LogError("[Buff] 删除buff的角色不存在 id: " + p1);
 		}
 	}
 
-	private void EventOnDetachBuff(int _1, int _1, int _1)
+	private void EventOnDetachBuff(int p1, int p2, int p3)
 	{
-		SceneActorBase sceneActor = GetSceneActor(_1);
+		SceneActorBase sceneActor = GetSceneActor(p1);
 		if (sceneActor != null)
 		{
-			sceneActor.DetachBuf(_1, _1);
+			sceneActor.DetachBuf(p2, p3);
 		}
 		else
 		{
-			Debug.LogError("[Buff] 删除buff的角色不存在 id: " + _1);
+			Debug.LogError("[Buff] 删除buff的角色不存在 id: " + p1);
 		}
 	}
 
-	private void EventOnBufDisabledByNoSensation(int _1, List<int> _1)
+	private void EventOnBufDisabledByNoSensation(int p1, List<int> p2)
 	{
-		BattleSceneActor battleSceneActor = GetSceneActor(_1) as BattleSceneActor;
+		BattleSceneActor battleSceneActor = GetSceneActor(p1) as BattleSceneActor;
 		if (battleSceneActor != null)
 		{
-			battleSceneActor.TryUpdateBuffLoopEffect(_1);
+			battleSceneActor.TryUpdateBuffLoopEffect(p2);
 		}
 		else
 		{
-			Debug.Log("[Buff] BufDisabledByNoSensation角色不存在 id: " + _1);
+			Debug.Log("[Buff] BufDisabledByNoSensation角色不存在 id: " + p1);
 		}
 	}
 
-	private void EventOnUpdateActorBufLevel(int _1, int _1)
+	private void EventOnUpdateActorBufLevel(int p1, int p2)
 	{
-		SceneActorBase sceneActor = GetSceneActor(_1);
+		SceneActorBase sceneActor = GetSceneActor(p1);
 		if (sceneActor != null)
 		{
-			sceneActor.UpdateActorBufLevel(_1);
+			sceneActor.UpdateActorBufLevel(p2);
 		}
 		else
 		{
-			Debug.LogError("[Buff] 刷新buff的角色不存在 id: " + _1);
+			Debug.LogError("[Buff] 刷新buff的角色不存在 id: " + p1);
 		}
 	}
 
-	private void TryRemovePredictEffectByActor(int _1)
+	private void TryRemovePredictEffectByActor(int p1)
 	{
-		Singleton<BattlePredictManager>.Instance.RemovePredictEffectByActor(_1);
+		Singleton<BattlePredictManager>.Instance.RemovePredictEffectByActor(p1);
 	}
 
-	private void EventOnQualityChange(int _1)
+	private void EventOnQualityChange(int p1)
 	{
-		switch ((QualityManager.EQuality)_1)
+		switch ((QualityManager.EQuality)p1)
 		{
 		case QualityManager.EQuality.EHigh:
 			m_poolMinSize = 16;
@@ -901,7 +901,7 @@ public class BattleSceneActorManager
 			m_poolMaxSize = 21;
 			break;
 		}
-		if (DeviceInfoRatingHelper._0024mNb())
+		if (DeviceInfoRatingHelper._0024sob())
 		{
 			m_poolMinSize = 14;
 			m_poolMaxSize = 18;
@@ -910,22 +910,22 @@ public class BattleSceneActorManager
 		m_poolMaxSize = 18;
 	}
 
-	private void EventOnBattleSceneFogOfWarUpdate(bool _1)
+	private void EventOnBattleSceneFogOfWarUpdate(bool p1)
 	{
 		foreach (KeyValuePair<int, SceneActorBase> sceneActor in m_sceneActors)
 		{
 			if (sceneActor.Value.BattleActorInfo.IsVisible)
 			{
-				sceneActor.Value.SceneActorMaterialHandle.InFogState = (_1 ? SceneActorMaterialHandle.FogState.ImmediatelyOutFog : SceneActorMaterialHandle.FogState.GraduallyOutFog);
+				sceneActor.Value.SceneActorMaterialHandle.InFogState = (p1 ? SceneActorMaterialHandle.FogState.ImmediatelyOutFog : SceneActorMaterialHandle.FogState.GraduallyOutFog);
 			}
 			else
 			{
-				sceneActor.Value.SceneActorMaterialHandle.InFogState = (_1 ? SceneActorMaterialHandle.FogState.ImmediatelyInFog : SceneActorMaterialHandle.FogState.GraduallyInFog);
+				sceneActor.Value.SceneActorMaterialHandle.InFogState = (p1 ? SceneActorMaterialHandle.FogState.ImmediatelyInFog : SceneActorMaterialHandle.FogState.GraduallyInFog);
 			}
 		}
 	}
 
-	private void EventOnFocusActor(BattleActorInfo _1)
+	private void EventOnFocusActor(BattleActorInfo p1)
 	{
 		if (Singleton<BattleWithdrawManager>.Instance.isWithdrawing)
 		{
@@ -936,7 +936,7 @@ public class BattleSceneActorManager
 			BattleSceneActor battleSceneActor = value as BattleSceneActor;
 			if ((bool)battleSceneActor)
 			{
-				BattlePoZhanHelper.UpdatePoZhanEffect(battleSceneActor, _1);
+				BattlePoZhanHelper.UpdatePoZhanEffect(battleSceneActor, p1);
 			}
 		}
 	}
@@ -959,17 +959,17 @@ public class BattleSceneActorManager
 			m_sceneActorPool.Remove(item2);
 			MonoSingleton<CharacterResourceManager>.Instance.RemoveCharacter(item2.CharacterShowId);
 		}
-		Singleton<ClassPoolManager>.Instance.Release(list, _1: true);
+		Singleton<ClassPoolManager>.Instance.Release(list, p2: true);
 	}
 
-	private GameObject SpawnSceneActor(int _1)
+	private GameObject SpawnSceneActor(int p1)
 	{
-		bool characterPoolItem = GetCharacterPoolItem(_1, out var _2);
-		GameObject prefab = _2.GetPrefab();
+		bool characterPoolItem = GetCharacterPoolItem(p1, out var p2);
+		GameObject prefab = p2.GetPrefab();
 		if (prefab != null)
 		{
 			prefab.SetParent(SceneActorParent.gameObject);
-			prefab.SetActiveSafely(_1: true);
+			prefab.SetActiveSafely(p2: true);
 		}
 		if (characterPoolItem)
 		{
@@ -978,43 +978,43 @@ public class BattleSceneActorManager
 		return prefab;
 	}
 
-	private void DeSpawnSceneActor(int _1, GameObject _1)
+	private void DeSpawnSceneActor(int p1, GameObject p2)
 	{
-		_1.SetParent(SceneActorPoolParent);
-		_1.SetActiveSafely(_1: false);
-		GetCharacterPoolItem(_1, out var _2);
-		_2.AddPrefab(_1);
+		p2.SetParent(SceneActorPoolParent);
+		p2.SetActiveSafely(p2: false);
+		GetCharacterPoolItem(p1, out var p3);
+		p3.AddPrefab(p2);
 	}
 
-	private bool GetCharacterPoolItem(int _1, out CharacterPoolItem _1)
+	private bool GetCharacterPoolItem(int p1, out CharacterPoolItem p2)
 	{
 		bool result = false;
-		_1 = null;
+		p2 = null;
 		foreach (CharacterPoolItem item in m_sceneActorPool)
 		{
-			if (item.CharacterShowId == _1)
+			if (item.CharacterShowId == p1)
 			{
-				_1 = item;
+				p2 = item;
 				break;
 			}
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
-			_1 = new CharacterPoolItem(_1);
-			m_sceneActorPool.Add(_1);
+			p2 = new CharacterPoolItem(p1);
+			m_sceneActorPool.Add(p2);
 			result = true;
 		}
 		if (m_sceneActorPool.Count > 1)
 		{
-			m_sceneActorPool.Remove(_1);
-			m_sceneActorPool.Add(_1);
+			m_sceneActorPool.Remove(p2);
+			m_sceneActorPool.Add(p2);
 		}
 		return result;
 	}
 
 	public void TryDeleteCharacterPool()
 	{
-		if (!Singleton<BattleWithdrawManager>.Instance.IsInWithDrawChangeTurn || DeviceInfoRatingHelper._0024mNb())
+		if (!Singleton<BattleWithdrawManager>.Instance.IsInWithDrawChangeTurn || DeviceInfoRatingHelper._0024sob())
 		{
 			bool flag = false;
 			Debug.Log($"sceneActorPool count = {m_sceneActorPool.Count} max={m_poolMaxSize}");
@@ -1052,7 +1052,7 @@ public class BattleSceneActorManager
 					MonoSingleton<CharacterResourceManager>.Instance.RemoveCharacter(characterShowId);
 					foreach (string item in list)
 					{
-						ResourceManager.Instance.UnloadBundleByAsset(item, _1: true);
+						ResourceManager.Instance.UnloadBundleByAsset(item, p2: true);
 					}
 				}
 				result = true;
@@ -1066,12 +1066,12 @@ public class BattleSceneActorManager
 		return result;
 	}
 
-	private bool IsUnusedPoolItem(int _1)
+	private bool IsUnusedPoolItem(int p1)
 	{
 		bool result = true;
 		foreach (KeyValuePair<int, SceneActorBase> sceneActor in m_sceneActors)
 		{
-			if (sceneActor.Value.CharacterShowInfo.ID == _1)
+			if (sceneActor.Value.CharacterShowInfo.ID == p1)
 			{
 				result = false;
 				break;
@@ -1080,9 +1080,9 @@ public class BattleSceneActorManager
 		return result;
 	}
 
-	private void UpdateSceneActorPhysicalDir(SceneActorBase _1)
+	private void UpdateSceneActorPhysicalDir(SceneActorBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
@@ -1091,15 +1091,15 @@ public class BattleSceneActorManager
 		{
 			return;
 		}
-		BattleActorInfo actorInfo = _1.BattleActorInfo;
+		BattleActorInfo actorInfo = p1.BattleActorInfo;
 		if (actorInfo == null)
 		{
 			return;
 		}
-		int actorId = _1.ActorId;
+		int actorId = p1.ActorId;
 		Vector3 vector = Vector3.forward;
-		RepeatedField<BattleSceneActorSetupInfo> charActorSetups = battleInstance._0024gdd().CharActorSetups;
-		RepeatedField<BattleSceneFaciliteActorSetupInfo> faciliteActorSetups = battleInstance._0024gdd().FaciliteActorSetups;
+		RepeatedField<BattleSceneActorSetupInfo> charActorSetups = battleInstance._0024ied().CharActorSetups;
+		RepeatedField<BattleSceneFaciliteActorSetupInfo> faciliteActorSetups = battleInstance._0024ied().FaciliteActorSetups;
 		BattleSceneActorSetupInfo battleSceneActorSetupInfo = charActorSetups.Find((BattleSceneActorSetupInfo battleSceneActorSetupInfo2) => battleSceneActorSetupInfo2.ActorId == actorId);
 		if (battleSceneActorSetupInfo != null)
 		{
@@ -1114,10 +1114,10 @@ public class BattleSceneActorManager
 			}
 			else
 			{
-				ConfActorPose confActorPose = battleInstance._0024gdd().AttackTeamFormationGrids.Find((ConfActorPose confActorPose2) => confActorPose2.X == actorInfo.RawLocation.m_x && confActorPose2.Y == actorInfo.RawLocation.m_y);
+				ConfActorPose confActorPose = battleInstance._0024ied().AttackTeamFormationGrids.Find((ConfActorPose confActorPose2) => confActorPose2.X == actorInfo.RawLocation.m_x && confActorPose2.Y == actorInfo.RawLocation.m_y);
 				if (confActorPose == null)
 				{
-					confActorPose = battleInstance._0024gdd().DefendTeamFormationGrids.Find((ConfActorPose confActorPose2) => confActorPose2.X == actorInfo.RawLocation.m_x && confActorPose2.Y == actorInfo.RawLocation.m_y);
+					confActorPose = battleInstance._0024ied().DefendTeamFormationGrids.Find((ConfActorPose confActorPose2) => confActorPose2.X == actorInfo.RawLocation.m_x && confActorPose2.Y == actorInfo.RawLocation.m_y);
 				}
 				if (confActorPose != null)
 				{
@@ -1125,6 +1125,10 @@ public class BattleSceneActorManager
 				}
 			}
 		}
-		_1.UpdateActorPhysicalDir(vector, 0, _1: true);
+		if (vector == Vector3.zero)
+		{
+			vector = Vector3.forward;
+		}
+		p1.UpdateActorPhysicalDir(vector, 0, p3: true);
 	}
 }

@@ -134,9 +134,9 @@ public class NankeDreamMainUIController : UIControllerBase
 		Initialize();
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -151,10 +151,10 @@ public class NankeDreamMainUIController : UIControllerBase
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataRiftReviewInfo _1, RiftChapterDifficult _1)
+	public void UpdateView(ConfigDataRiftReviewInfo p1, RiftChapterDifficult p2)
 	{
-		m_confRiftInfo = _1;
-		m_difficult = _1;
+		m_confRiftInfo = p1;
+		m_difficult = p2;
 		m_difficultyStateController.SetToUIStateExtra((m_difficult == RiftChapterDifficult.RiftChapterDifficult_Hard) ? "Hard" : "Challenge");
 		UpdateSectionInfo();
 		UpdateAchievePoints();
@@ -189,10 +189,10 @@ public class NankeDreamMainUIController : UIControllerBase
 	private void InitLimitedHeroItemPool()
 	{
 		m_limitedHeroCtrlPool.Setup(m_limitedHeroButton.gameObject, m_itemGroup);
-		m_limitedHeroButton.SetActiveSafely(_1: false);
-		m_limitedHeroClickImage.SetActiveSafely(_1: false);
+		m_limitedHeroButton.SetActiveSafely(p2: false);
+		m_limitedHeroClickImage.SetActiveSafely(p2: false);
 		m_mercenaryCtrl = GameObjectUtility.AddControllerToGameObject<RiftReviewMercenaryUIController>(m_yongBingUIStateController.gameObject);
-		m_mercenaryCtrl.SetActiveSafely(_1: false);
+		m_mercenaryCtrl.SetActiveSafely(p2: false);
 	}
 
 	private void InitLevelItemList()
@@ -205,7 +205,7 @@ public class NankeDreamMainUIController : UIControllerBase
 			m_sectionItemCtrlList.Add(nankeDreamSectionItemUIController);
 		}
 		m_levelUIController = GameObjectUtility.AddControllerToGameObject<NankeDreamLevelUIController>(m_stageInfoPanel.gameObject);
-		m_levelUIController.SetActiveSafely(_1: false);
+		m_levelUIController.SetActiveSafely(p2: false);
 	}
 
 	private void InitAchievementPoints()
@@ -214,7 +214,7 @@ public class NankeDreamMainUIController : UIControllerBase
 		m_achievementPontUIStateControllerList.AddRange(collection);
 		foreach (CommonUIStateController achievementPontUIStateController in m_achievementPontUIStateControllerList)
 		{
-			achievementPontUIStateController.SetActiveSafely(_1: false);
+			achievementPontUIStateController.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -235,19 +235,19 @@ public class NankeDreamMainUIController : UIControllerBase
 	private void UpdateLimitedHero()
 	{
 		m_limitedHeroCtrlPool.Deactive();
-		bool ;
+		bool p;
 		foreach (int limitHeroId in m_confRiftInfo.LimitHeroIds)
 		{
-			NankeDreamLimitedHeroItemController nankeDreamLimitedHeroItemController = m_limitedHeroCtrlPool.Allocate(out );
+			NankeDreamLimitedHeroItemController nankeDreamLimitedHeroItemController = m_limitedHeroCtrlPool.Allocate(out p);
 			nankeDreamLimitedHeroItemController.ShowInfo(limitHeroId);
-			if ()
+			if (p)
 			{
 				nankeDreamLimitedHeroItemController.EventOnLimitedHeroBtnClick += OnLimitedHeroBtnClick;
 			}
 		}
-		NankeDreamLimitedHeroItemController nankeDreamLimitedHeroItemController2 = m_limitedHeroCtrlPool.Allocate(out );
+		NankeDreamLimitedHeroItemController nankeDreamLimitedHeroItemController2 = m_limitedHeroCtrlPool.Allocate(out p);
 		nankeDreamLimitedHeroItemController2.ShowInfo(0);
-		if ()
+		if (p)
 		{
 			nankeDreamLimitedHeroItemController2.EventOnLimitedHeroBtnClick += OnLimitedHeroBtnClick;
 		}
@@ -277,11 +277,11 @@ public class NankeDreamMainUIController : UIControllerBase
 
 	private void UpdateDialogBubble()
 	{
-		m_dialogBubbleButtonUIStateController.SetActiveSafely(_1: false);
+		m_dialogBubbleButtonUIStateController.SetActiveSafely(p2: false);
 		foreach (ConfigDataRiftReviewAchievementDialogue nankeDreamAchievementDialogueInfo in NankeDreamUtils.GetNankeDreamAchievementDialogueInfos())
 		{
 			int iD = nankeDreamAchievementDialogueInfo.ID;
-			if (GameStaticVar.gamePlayer._0024Rce(iD, out var ) &&  == 0)
+			if (GameStaticVar.gamePlayer._0024Tde(iD, out var p) && p == 0)
 			{
 				m_achievementDialogueConfig = nankeDreamAchievementDialogueInfo;
 				m_dialogBubbleButtonUIStateController.SetToUIStateExtra("Show");
@@ -299,7 +299,7 @@ public class NankeDreamMainUIController : UIControllerBase
 	{
 		for (int i = 0; i < NankeDreamUtils.s_achievementCompleteCount; i++)
 		{
-			m_achievementPontUIStateControllerList.get_Item(i).SetToUIStateExtra("Normal", true);
+			m_achievementPontUIStateControllerList.get_Item(i).SetToUIStateExtra("Normal", p2: true);
 		}
 	}
 
@@ -311,19 +311,19 @@ public class NankeDreamMainUIController : UIControllerBase
 		}
 	}
 
-	private void OnSectionItemButtonClick(bool _1, string _1, ConfigDataRiftReviewSectionInfo _1)
+	private void OnSectionItemButtonClick(bool p1, string p2, ConfigDataRiftReviewSectionInfo p3)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_levelUIController.UpdateView(_1, m_difficult);
+			m_levelUIController.UpdateView(p3, m_difficult);
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(_1);
+			TipWindowUITask.ShowTipWindow(p2);
 		}
 	}
 
-	private void OnDialogBubbleButtonClick(UIControllerBase _1)
+	private void OnDialogBubbleButtonClick(UIControllerBase p1)
 	{
 		m_dialogBubbleButtonUIStateController.SetToUIStateExtra("Close");
 		if (m_achievementDialogueConfig.StartDialogId > 0)

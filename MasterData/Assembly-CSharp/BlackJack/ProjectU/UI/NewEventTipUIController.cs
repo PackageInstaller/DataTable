@@ -18,39 +18,39 @@ public class NewEventTipUIController : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_panelStateCtrl;
 
-	public void ShowEvent(int _1, Action _1 = null)
+	public void ShowEvent(int p1, Action p2 = null)
 	{
-		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(_1);
+		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p1);
 		if (configDataWayPointEventInfo == null)
 		{
 			return;
 		}
-		m_titleText.text = ConfigDataUtils._0024MGb(configDataWayPointEventInfo.NameStrKey);
-		m_panelStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_titleText.text = ConfigDataUtils._0024Shb(configDataWayPointEventInfo.NameStrKey);
+		m_panelStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
-			m_panelStateCtrl.SetActiveSafely(_1: false);
+			m_panelStateCtrl.SetActiveSafely(p2: false);
 		});
 	}
 
-	public void ShowUnlockCampOpeSubTask(int _1, Action _1 = null)
+	public void ShowUnlockCampOpeSubTask(int p1, Action p2 = null)
 	{
-		ConfigDataOperationInCamp configDataOperationInCamp = ConfigDataLoader.Instance.GetConfigDataOperationInCamp(_1);
+		ConfigDataOperationInCamp configDataOperationInCamp = ConfigDataLoader.Instance.GetConfigDataOperationInCamp(p1);
 		if (configDataOperationInCamp == null)
 		{
 			return;
 		}
-		m_titleText2.text = ConfigDataUtils._0024MGb(configDataOperationInCamp.Title2StrKey);
-		m_panelStateCtrl.SetToUIStateExtra("Show1", _1: false, _1: true, delegate
+		m_titleText2.text = ConfigDataUtils._0024Shb(configDataOperationInCamp.Title2StrKey);
+		m_panelStateCtrl.SetToUIStateExtra("Show1", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
-			m_panelStateCtrl.SetActiveSafely(_1: false);
+			m_panelStateCtrl.SetActiveSafely(p2: false);
 		});
 	}
 }

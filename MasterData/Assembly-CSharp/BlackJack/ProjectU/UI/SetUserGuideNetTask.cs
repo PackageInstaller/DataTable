@@ -34,9 +34,9 @@ public class SetUserGuideNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnUserGuideSetAck(int _1)
+	private void OnUserGuideSetAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

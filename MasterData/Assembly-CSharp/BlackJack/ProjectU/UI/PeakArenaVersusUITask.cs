@@ -44,14 +44,14 @@ public class PeakArenaVersusUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PeakArenaVersusUITask StartTask(PeakArenaPlayerSimpleInfo _1, PeakArenaPlayerSimpleInfo _1, string _1, Action _1)
+	public static PeakArenaVersusUITask StartTask(PeakArenaPlayerSimpleInfo p1, PeakArenaPlayerSimpleInfo p2, string p3, Action p4)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(PeakArenaVersusUITask).Name);
-		uIIntentCustom.SetParam("Player_1", _1);
-		uIIntentCustom.SetParam("Player_2", _1);
-		uIIntentCustom.SetParam("FirstHandUserId", _1);
-		uIIntentCustom.SetParam("FinishCallback", _1);
-		PeakArenaVersusUITask peakArenaVersusUITask = UIManager.Instance.StartUITask(uIIntentCustom, true) as PeakArenaVersusUITask;
+		uIIntentCustom.SetParam("Player_1", p1);
+		uIIntentCustom.SetParam("Player_2", p2);
+		uIIntentCustom.SetParam("FirstHandUserId", p3);
+		uIIntentCustom.SetParam("FinishCallback", p4);
+		PeakArenaVersusUITask peakArenaVersusUITask = UIManager.Instance.StartUITask(uIIntentCustom, p2: true) as PeakArenaVersusUITask;
 		if (peakArenaVersusUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(PeakArenaVersusUITask).Name);
@@ -59,35 +59,35 @@ public class PeakArenaVersusUITask : UITask
 		return peakArenaVersusUITask;
 	}
 
-	public PeakArenaVersusUITask(string _1)
-		: base(_1)
+	public PeakArenaVersusUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_player1 = uIIntentCustom.GetClassParam<PeakArenaPlayerSimpleInfo>("Player_1");
 			m_player2 = uIIntentCustom.GetClassParam<PeakArenaPlayerSimpleInfo>("Player_2");
@@ -177,13 +177,13 @@ public class PeakArenaVersusUITask : UITask
 
 	protected override void UpdateView()
 	{
-		m_mainCtrl.ShowView(m_player1, m_player2, m_firstHandUserId, delegate
+		m_mainCtrl.ShowView(m_player1, m_player2, m_firstHandUserId, (bool p1) =>
 		{
 			m_mainCtrl.CloseView(OnShowFinish);
 		});
 	}
 
-	private void OnShowFinish(bool _1)
+	private void OnShowFinish(bool p1)
 	{
 		Pause();
 		if (m_finishCallback != null)

@@ -41,25 +41,25 @@ public class BFPanelMissionThreeItemController : MonoBehaviour
 		m_stateCtrl = GetComponent<CommonUIStateController>();
 	}
 
-	public void UpdateInfo(int _1, Action<int> _1)
+	public void UpdateInfo(int p1, Action<int> p2)
 	{
-		m_eventOnClick = _1;
-		m_curMission = ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1);
-		bool flag = OperateBackFlowUtil.CanGetMissionReward(_1);
-		bool flag2 = OperateBackFlowUtil.IsMissionComplete(_1);
+		m_eventOnClick = p2;
+		m_curMission = ConfigDataLoader.Instance.GetConfigDataMissionInfo(p1);
+		bool flag = OperateBackFlowUtil.CanGetMissionReward(p1);
+		bool flag2 = OperateBackFlowUtil.IsMissionComplete(p1);
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || m_curMission == null)
 		{
 			return;
 		}
 		m_btnStateCtrl.SetToUIStateExtra(flag ? "Normal" : "Grey");
 		m_stateCtrl.SetToUIStateExtra(flag2 ? "Taken" : "Complete");
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(_1);
-		int num = m_curMission._0024tjb(0);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024oyD(p1);
+		int num = m_curMission._0024zJb(0);
 		m_btnGet.SetActiveSafely(!flag2);
 		string text;
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			text = iLBGamePlayerProcessingMissionBase._0024THe().ToString();
+			text = iLBGamePlayerProcessingMissionBase._0024Ije().ToString();
 		}
 		else
 		{
@@ -78,14 +78,14 @@ public class BFPanelMissionThreeItemController : MonoBehaviour
 			gameObject.transform.SetParent(m_itemshow.transform, worldPositionStays: false);
 			commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
 		}
-		commonItemIconUIController.SetActiveSafely(_1: false);
+		commonItemIconUIController.SetActiveSafely(p2: false);
 		if (m_curMission != null)
 		{
 			m_temBagItems.Clear();
 			CommonLogicUtil.ConvertDropIdToBagItemBaseImp(m_curMission.DropReward, m_temBagItems);
 			if (m_temBagItems.Count > 0)
 			{
-				commonItemIconUIController.SetActiveSafely(_1: true);
+				commonItemIconUIController.SetActiveSafely(p2: true);
 				commonItemIconUIController.SetItemInfo(m_temBagItems.get_Item(0));
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}

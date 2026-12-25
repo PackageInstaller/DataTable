@@ -34,12 +34,12 @@ public class BFMissionBottomScoreItemUIController : MonoBehaviour
 		m_uiStateCanGet = transform.Find("EffectGroup").GetComponent<CommonUIStateController>();
 	}
 
-	public void UpdateInfo(int _1, int _1, Action<int> _1)
+	public void UpdateInfo(int p1, int p2, Action<int> p3)
 	{
-		m_score = _1;
-		m_eventOnClick = _1;
+		m_score = p1;
+		m_eventOnClick = p3;
 		m_temBagItems.Clear();
-		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(_1, m_temBagItems);
+		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(p2, m_temBagItems);
 		if (m_temBagItems.Count > 0)
 		{
 			Transform transform = null;
@@ -68,7 +68,7 @@ public class BFMissionBottomScoreItemUIController : MonoBehaviour
 		m_uiStateCanGet.SetToUIStateExtra(flag ? "Show" : "Close");
 	}
 
-	private void OnGetReward(UIControllerBase _1)
+	private void OnGetReward(UIControllerBase p1)
 	{
 		if (OperateBackFlowUtil.CanGetScoreReward(m_score))
 		{

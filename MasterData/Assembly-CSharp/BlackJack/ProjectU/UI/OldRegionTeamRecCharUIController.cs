@@ -17,10 +17,10 @@ public class OldRegionTeamRecCharUIController : UIControllerBase
 	[AutoBind("./IconImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_iconImage;
 
-	public void UpdateCharInfo(ConfigDataCharacterInfo _1)
+	public void UpdateCharInfo(ConfigDataCharacterInfo p1)
 	{
-		Rarity rarity = _1.Rarity;
-		m_iconImage.sprite = AssetUtility.GetSprite(_1.GetCharacterCircleHeadIconPath());
+		Rarity rarity = p1.Rarity;
+		m_iconImage.sprite = AssetUtility.GetSprite(p1.GetCharacterCircleHeadIconPath());
 		ConfigDataRarityInfo configDataRarityInfo = ConfigDataLoader.Instance.GetConfigDataRarityInfo((int)rarity);
 		if (configDataRarityInfo != null)
 		{

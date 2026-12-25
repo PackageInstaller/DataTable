@@ -129,16 +129,16 @@ public sealed class ProBiPVPRoudInfo : IMessage<ProBiPVPRoudInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public ProBiPVPRoudInfo(ProBiPVPRoudInfo _1)
+	public ProBiPVPRoudInfo(ProBiPVPRoudInfo p1)
 		: this()
 	{
-		Round_ = _1.Round_;
-		RoundTime_ = _1.RoundTime_;
-		RoundHurt_ = _1.RoundHurt_;
-		RoundDamage_ = _1.RoundDamage_;
-		AutoFight_ = _1.AutoFight_;
-		AutoTime_ = _1.AutoTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Round_ = p1.Round_;
+		RoundTime_ = p1.RoundTime_;
+		RoundHurt_ = p1.RoundHurt_;
+		RoundDamage_ = p1.RoundDamage_;
+		AutoFight_ = p1.AutoFight_;
+		AutoTime_ = p1.AutoTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ProBiPVPRoudInfo : IMessage<ProBiPVPRoudInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBiPVPRoudInfo);
+		return Equals(p1 as ProBiPVPRoudInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBiPVPRoudInfo _1)
+	public bool Equals(ProBiPVPRoudInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Round != _1.Round)
+		if (Round != p1.Round)
 		{
 			return false;
 		}
-		if (RoundTime != _1.RoundTime)
+		if (RoundTime != p1.RoundTime)
 		{
 			return false;
 		}
-		if (RoundHurt != _1.RoundHurt)
+		if (RoundHurt != p1.RoundHurt)
 		{
 			return false;
 		}
-		if (RoundDamage != _1.RoundDamage)
+		if (RoundDamage != p1.RoundDamage)
 		{
 			return false;
 		}
-		if (AutoFight != _1.AutoFight)
+		if (AutoFight != p1.AutoFight)
 		{
 			return false;
 		}
-		if (AutoTime != _1.AutoTime)
+		if (AutoTime != p1.AutoTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ProBiPVPRoudInfo : IMessage<ProBiPVPRoudInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Round != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Round);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Round);
 		}
 		if (RoundTime != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(RoundTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(RoundTime);
 		}
 		if (RoundHurt != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RoundHurt);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RoundHurt);
 		}
 		if (RoundDamage != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RoundDamage);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RoundDamage);
 		}
 		if (AutoFight)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(AutoFight);
+			p1.WriteRawTag(40);
+			p1.WriteBool(AutoFight);
 		}
 		if (AutoTime != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(AutoTime);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(AutoTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ProBiPVPRoudInfo : IMessage<ProBiPVPRoudInfo>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBiPVPRoudInfo _1)
+	public void MergeFrom(ProBiPVPRoudInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Round != 0)
+			if (p1.Round != 0)
 			{
-				Round = _1.Round;
+				Round = p1.Round;
 			}
-			if (_1.RoundTime != 0)
+			if (p1.RoundTime != 0)
 			{
-				RoundTime = _1.RoundTime;
+				RoundTime = p1.RoundTime;
 			}
-			if (_1.RoundHurt != 0)
+			if (p1.RoundHurt != 0)
 			{
-				RoundHurt = _1.RoundHurt;
+				RoundHurt = p1.RoundHurt;
 			}
-			if (_1.RoundDamage != 0)
+			if (p1.RoundDamage != 0)
 			{
-				RoundDamage = _1.RoundDamage;
+				RoundDamage = p1.RoundDamage;
 			}
-			if (_1.AutoFight)
+			if (p1.AutoFight)
 			{
-				AutoFight = _1.AutoFight;
+				AutoFight = p1.AutoFight;
 			}
-			if (_1.AutoTime != 0)
+			if (p1.AutoTime != 0)
 			{
-				AutoTime = _1.AutoTime;
+				AutoTime = p1.AutoTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Round = _1.ReadInt32();
+				Round = p1.ReadInt32();
 				break;
 			case 16u:
-				RoundTime = _1.ReadInt32();
+				RoundTime = p1.ReadInt32();
 				break;
 			case 24u:
-				RoundHurt = _1.ReadInt32();
+				RoundHurt = p1.ReadInt32();
 				break;
 			case 32u:
-				RoundDamage = _1.ReadInt32();
+				RoundDamage = p1.ReadInt32();
 				break;
 			case 40u:
-				AutoFight = _1.ReadBool();
+				AutoFight = p1.ReadBool();
 				break;
 			case 48u:
-				AutoTime = _1.ReadInt32();
+				AutoTime = p1.ReadInt32();
 				break;
 			}
 		}

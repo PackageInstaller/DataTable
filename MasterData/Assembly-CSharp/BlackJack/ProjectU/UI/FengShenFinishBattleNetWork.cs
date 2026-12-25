@@ -11,15 +11,15 @@ public class FengShenFinishBattleNetWork : NetWorkTaskBase
 
 	public FengShenFinalStatisticsInfo StaticInfo { get; private set; }
 
-	public FengShenFinishBattleNetWork(BattleRecord _1)
-		: base(10f, true, false)
+	public FengShenFinishBattleNetWork(BattleRecord p1)
+		: base(10f, p2: true, p3: false)
 	{
-		m_record = _1;
+		m_record = p1;
 	}
 
-	public void Send(Action<FengShenFinishBattleNetWork> _1)
+	public void Send(Action<FengShenFinishBattleNetWork> p1)
 	{
-		m_actionOnEnd = _1;
+		m_actionOnEnd = p1;
 		Start();
 	}
 
@@ -51,10 +51,10 @@ public class FengShenFinishBattleNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnFengShenFinishBattleAck(int _1, FengShenFinalStatisticsInfo _1)
+	private void OnFengShenFinishBattleAck(int p1, FengShenFinalStatisticsInfo p2)
 	{
-		m_result = _1;
-		StaticInfo = _1;
+		m_result = p1;
+		StaticInfo = p2;
 		OnTransactionComplete();
 		if (m_actionOnEnd != null)
 		{

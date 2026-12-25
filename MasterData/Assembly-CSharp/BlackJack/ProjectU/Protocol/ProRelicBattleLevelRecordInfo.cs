@@ -148,18 +148,18 @@ public sealed class ProRelicBattleLevelRecordInfo : IMessage<ProRelicBattleLevel
 	}
 
 	[DebuggerNonUserCode]
-	public ProRelicBattleLevelRecordInfo(ProRelicBattleLevelRecordInfo _1)
+	public ProRelicBattleLevelRecordInfo(ProRelicBattleLevelRecordInfo p1)
 		: this()
 	{
-		LevelId_ = _1.LevelId_;
-		CharInfos_ = _1.CharInfos_.Clone();
-		RelicId_ = _1.RelicId_;
-		RelicCharId_ = _1.RelicCharId_;
-		Damage_ = _1.Damage_;
-		SkillId_ = _1.SkillId_;
-		SkillDamage_ = _1.SkillDamage_;
-		CompleteAchIds_ = _1.CompleteAchIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LevelId_ = p1.LevelId_;
+		CharInfos_ = p1.CharInfos_.Clone();
+		RelicId_ = p1.RelicId_;
+		RelicCharId_ = p1.RelicCharId_;
+		Damage_ = p1.Damage_;
+		SkillId_ = p1.SkillId_;
+		SkillDamage_ = p1.SkillDamage_;
+		CompleteAchIds_ = p1.CompleteAchIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -169,55 +169,55 @@ public sealed class ProRelicBattleLevelRecordInfo : IMessage<ProRelicBattleLevel
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRelicBattleLevelRecordInfo);
+		return Equals(p1 as ProRelicBattleLevelRecordInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRelicBattleLevelRecordInfo _1)
+	public bool Equals(ProRelicBattleLevelRecordInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (!CharInfos_.Equals(_1.CharInfos_))
+		if (!CharInfos_.Equals(p1.CharInfos_))
 		{
 			return false;
 		}
-		if (RelicId != _1.RelicId)
+		if (RelicId != p1.RelicId)
 		{
 			return false;
 		}
-		if (RelicCharId != _1.RelicCharId)
+		if (RelicCharId != p1.RelicCharId)
 		{
 			return false;
 		}
-		if (Damage != _1.Damage)
+		if (Damage != p1.Damage)
 		{
 			return false;
 		}
-		if (SkillId != _1.SkillId)
+		if (SkillId != p1.SkillId)
 		{
 			return false;
 		}
-		if (SkillDamage != _1.SkillDamage)
+		if (SkillDamage != p1.SkillDamage)
 		{
 			return false;
 		}
-		if (!CompleteAchIds_.Equals(_1.CompleteAchIds_))
+		if (!CompleteAchIds_.Equals(p1.CompleteAchIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -264,43 +264,43 @@ public sealed class ProRelicBattleLevelRecordInfo : IMessage<ProRelicBattleLevel
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(LevelId);
 		}
-		CharInfos_.WriteTo(_1, _repeated_CharInfos_codec);
+		CharInfos_.WriteTo(p1, _repeated_CharInfos_codec);
 		if (RelicId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(RelicId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(RelicId);
 		}
 		if (RelicCharId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RelicCharId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RelicCharId);
 		}
 		if (Damage != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Damage);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Damage);
 		}
 		if (SkillId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SkillId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SkillId);
 		}
 		if (SkillDamage != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(SkillDamage);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(SkillDamage);
 		}
-		CompleteAchIds_.WriteTo(_1, _repeated_CompleteAchIds_codec);
+		CompleteAchIds_.WriteTo(p1, _repeated_CompleteAchIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,75 +342,75 @@ public sealed class ProRelicBattleLevelRecordInfo : IMessage<ProRelicBattleLevel
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRelicBattleLevelRecordInfo _1)
+	public void MergeFrom(ProRelicBattleLevelRecordInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.LevelId != 0)
+			if (p1.LevelId != 0)
 			{
-				LevelId = _1.LevelId;
+				LevelId = p1.LevelId;
 			}
-			CharInfos_.Add(_1.CharInfos_);
-			if (_1.RelicId != 0)
+			CharInfos_.Add(p1.CharInfos_);
+			if (p1.RelicId != 0)
 			{
-				RelicId = _1.RelicId;
+				RelicId = p1.RelicId;
 			}
-			if (_1.RelicCharId != 0)
+			if (p1.RelicCharId != 0)
 			{
-				RelicCharId = _1.RelicCharId;
+				RelicCharId = p1.RelicCharId;
 			}
-			if (_1.Damage != 0)
+			if (p1.Damage != 0)
 			{
-				Damage = _1.Damage;
+				Damage = p1.Damage;
 			}
-			if (_1.SkillId != 0)
+			if (p1.SkillId != 0)
 			{
-				SkillId = _1.SkillId;
+				SkillId = p1.SkillId;
 			}
-			if (_1.SkillDamage != 0)
+			if (p1.SkillDamage != 0)
 			{
-				SkillDamage = _1.SkillDamage;
+				SkillDamage = p1.SkillDamage;
 			}
-			CompleteAchIds_.Add(_1.CompleteAchIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CompleteAchIds_.Add(p1.CompleteAchIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 18u:
-				CharInfos_.AddEntriesFrom(_1, _repeated_CharInfos_codec);
+				CharInfos_.AddEntriesFrom(p1, _repeated_CharInfos_codec);
 				break;
 			case 24u:
-				RelicId = _1.ReadInt32();
+				RelicId = p1.ReadInt32();
 				break;
 			case 32u:
-				RelicCharId = _1.ReadInt32();
+				RelicCharId = p1.ReadInt32();
 				break;
 			case 40u:
-				Damage = _1.ReadInt32();
+				Damage = p1.ReadInt32();
 				break;
 			case 48u:
-				SkillId = _1.ReadInt32();
+				SkillId = p1.ReadInt32();
 				break;
 			case 56u:
-				SkillDamage = _1.ReadInt32();
+				SkillDamage = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
-				CompleteAchIds_.AddEntriesFrom(_1, _repeated_CompleteAchIds_codec);
+				CompleteAchIds_.AddEntriesFrom(p1, _repeated_CompleteAchIds_codec);
 				break;
 			}
 		}

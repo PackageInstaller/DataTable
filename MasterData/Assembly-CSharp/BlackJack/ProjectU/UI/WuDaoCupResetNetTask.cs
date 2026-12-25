@@ -4,9 +4,9 @@ public class WuDaoCupResetNetTask : NetWorkTaskBase<WuDaoCupResetNetTask>
 {
 	private readonly int m_entryId;
 
-	public WuDaoCupResetNetTask(int _1)
+	public WuDaoCupResetNetTask(int p1)
 	{
-		m_entryId = _1;
+		m_entryId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -26,9 +26,9 @@ public class WuDaoCupResetNetTask : NetWorkTaskBase<WuDaoCupResetNetTask>
 		m_playerContext.EventOnWuDaoCupResetAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

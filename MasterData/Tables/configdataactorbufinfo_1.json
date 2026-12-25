@@ -1,5 +1,28 @@
 [
   {
+    "ID": 700000301,
+    "LifeTime": 2,
+    "FuncType": "BufFuncType_CooperateDefend",
+    "FuncParams": [
+      2,
+      8
+    ],
+    "ReplaceRule": "ReplaceRule_TimeRemain",
+    "SubType": 1212,
+    "LevelMax": 1,
+    "LevelPropertiesMulti": 10000,
+    "Categories": [
+      "BufCategory_AdvancedGuard"
+    ],
+    "CanBePreventDisperse": true,
+    "TriggerBehaviorType": "TriggerBehaviorType_None",
+    "Visible": "BuffShowType_Normal",
+    "IconBackgroundType": "IconBackgroundType_Other",
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Buf_ABS/Buff_1028.png@Buff_1028",
+    "NameDescStrKey": "ST:241",
+    "BuffDescStrKey": "ST:64258"
+  },
+  {
     "ID": 700000302,
     "LifeTime": -1,
     "FuncType": "BufFuncType_CooperateDefend",
@@ -6035,31 +6058,6 @@
   {
     "ID": 700000821,
     "LifeTime": 2,
-    "FuncType": "BufFuncType_Immune",
-    "FuncParams": [
-      6
-    ],
-    "ReplaceRule": "ReplaceRule_TimeRemain",
-    "SubType": 82,
-    "LevelMax": 1,
-    "LevelPropertiesMulti": 10000,
-    "Categories": [
-      "BufCategory_Enhance"
-    ],
-    "CanBeDispersed": true,
-    "CanSteal": true,
-    "CanSpread": true,
-    "CanBeDisableByNoSensation": true,
-    "CanBePreventDisperse": true,
-    "TriggerBehaviorType": "TriggerBehaviorType_None",
-    "Visible": "BuffShowType_Normal",
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Buf_ABS/Buff_1011.png@Buff_1011",
-    "NameDescStrKey": "ST:3587",
-    "BuffDescStrKey": "ST:4939"
-  },
-  {
-    "ID": 700000822,
-    "LifeTime": 3,
     "FuncType": "BufFuncType_Immune",
     "FuncParams": [
       6

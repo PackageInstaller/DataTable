@@ -112,15 +112,15 @@ public sealed class ConfigDataDeviceSetting : IMessage<ConfigDataDeviceSetting>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataDeviceSetting(ConfigDataDeviceSetting _1)
+	public ConfigDataDeviceSetting(ConfigDataDeviceSetting p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		DeviceModel_ = _1.DeviceModel_;
-		MarginFixHorizontal_ = _1.MarginFixHorizontal_;
-		MarginFixVertical_ = _1.MarginFixVertical_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		DeviceModel_ = p1.DeviceModel_;
+		MarginFixHorizontal_ = p1.MarginFixHorizontal_;
+		MarginFixVertical_ = p1.MarginFixVertical_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ConfigDataDeviceSetting : IMessage<ConfigDataDeviceSetting>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataDeviceSetting);
+		return Equals(p1 as ConfigDataDeviceSetting);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataDeviceSetting _1)
+	public bool Equals(ConfigDataDeviceSetting p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (DeviceModel != _1.DeviceModel)
+		if (DeviceModel != p1.DeviceModel)
 		{
 			return false;
 		}
-		if (MarginFixHorizontal != _1.MarginFixHorizontal)
+		if (MarginFixHorizontal != p1.MarginFixHorizontal)
 		{
 			return false;
 		}
-		if (MarginFixVertical != _1.MarginFixVertical)
+		if (MarginFixVertical != p1.MarginFixVertical)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ConfigDataDeviceSetting : IMessage<ConfigDataDeviceSetting>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (DeviceModel.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(DeviceModel);
+			p1.WriteRawTag(34);
+			p1.WriteString(DeviceModel);
 		}
 		if (MarginFixHorizontal)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(MarginFixHorizontal);
+			p1.WriteRawTag(40);
+			p1.WriteBool(MarginFixHorizontal);
 		}
 		if (MarginFixVertical)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(MarginFixVertical);
+			p1.WriteRawTag(48);
+			p1.WriteBool(MarginFixVertical);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ConfigDataDeviceSetting : IMessage<ConfigDataDeviceSetting>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataDeviceSetting _1)
+	public void MergeFrom(ConfigDataDeviceSetting p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			if (_1.DeviceModel.Length != 0)
+			if (p1.DeviceModel.Length != 0)
 			{
-				DeviceModel = _1.DeviceModel;
+				DeviceModel = p1.DeviceModel;
 			}
-			if (_1.MarginFixHorizontal)
+			if (p1.MarginFixHorizontal)
 			{
-				MarginFixHorizontal = _1.MarginFixHorizontal;
+				MarginFixHorizontal = p1.MarginFixHorizontal;
 			}
-			if (_1.MarginFixVertical)
+			if (p1.MarginFixVertical)
 			{
-				MarginFixVertical = _1.MarginFixVertical;
+				MarginFixVertical = p1.MarginFixVertical;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				DeviceModel = string.Intern(_1.ReadString());
+				DeviceModel = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				MarginFixHorizontal = _1.ReadBool();
+				MarginFixHorizontal = p1.ReadBool();
 				break;
 			case 48u:
-				MarginFixVertical = _1.ReadBool();
+				MarginFixVertical = p1.ReadBool();
 				break;
 			}
 		}

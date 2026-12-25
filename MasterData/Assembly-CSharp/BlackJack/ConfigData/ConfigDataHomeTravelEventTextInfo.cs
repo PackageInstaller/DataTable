@@ -141,7 +141,7 @@ public sealed class ConfigDataHomeTravelEventTextInfo : IMessage<ConfigDataHomeT
 		}
 	}
 
-	public string Text => ConfigDataUtils._0024MGb(TextLoc);
+	public string Text => ConfigDataUtils._0024Shb(TextLoc);
 
 	[DebuggerNonUserCode]
 	public ConfigDataHomeTravelEventTextInfo()
@@ -149,17 +149,17 @@ public sealed class ConfigDataHomeTravelEventTextInfo : IMessage<ConfigDataHomeT
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHomeTravelEventTextInfo(ConfigDataHomeTravelEventTextInfo _1)
+	public ConfigDataHomeTravelEventTextInfo(ConfigDataHomeTravelEventTextInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		IconID_ = _1.IconID_;
-		Drop_ = _1.Drop_;
-		Drop1_ = _1.Drop1_;
-		Drop2_ = _1.Drop2_;
-		Drop3_ = _1.Drop3_;
-		TextLoc_ = _1.TextLoc_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		IconID_ = p1.IconID_;
+		Drop_ = p1.Drop_;
+		Drop1_ = p1.Drop1_;
+		Drop2_ = p1.Drop2_;
+		Drop3_ = p1.Drop3_;
+		TextLoc_ = p1.TextLoc_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -169,51 +169,51 @@ public sealed class ConfigDataHomeTravelEventTextInfo : IMessage<ConfigDataHomeT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHomeTravelEventTextInfo);
+		return Equals(p1 as ConfigDataHomeTravelEventTextInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHomeTravelEventTextInfo _1)
+	public bool Equals(ConfigDataHomeTravelEventTextInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (IconID != _1.IconID)
+		if (IconID != p1.IconID)
 		{
 			return false;
 		}
-		if (Drop != _1.Drop)
+		if (Drop != p1.Drop)
 		{
 			return false;
 		}
-		if (Drop1 != _1.Drop1)
+		if (Drop1 != p1.Drop1)
 		{
 			return false;
 		}
-		if (Drop2 != _1.Drop2)
+		if (Drop2 != p1.Drop2)
 		{
 			return false;
 		}
-		if (Drop3 != _1.Drop3)
+		if (Drop3 != p1.Drop3)
 		{
 			return false;
 		}
-		if (TextLoc != _1.TextLoc)
+		if (TextLoc != p1.TextLoc)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -262,46 +262,46 @@ public sealed class ConfigDataHomeTravelEventTextInfo : IMessage<ConfigDataHomeT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (IconID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(IconID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(IconID);
 		}
 		if (Drop != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Drop);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Drop);
 		}
 		if (Drop1 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Drop1);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Drop1);
 		}
 		if (Drop2 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Drop2);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Drop2);
 		}
 		if (Drop3 != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Drop3);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Drop3);
 		}
 		if (TextLoc.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(TextLoc);
+			p1.WriteRawTag(66);
+			p1.WriteString(TextLoc);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -345,73 +345,73 @@ public sealed class ConfigDataHomeTravelEventTextInfo : IMessage<ConfigDataHomeT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHomeTravelEventTextInfo _1)
+	public void MergeFrom(ConfigDataHomeTravelEventTextInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.IconID != 0)
+			if (p1.IconID != 0)
 			{
-				IconID = _1.IconID;
+				IconID = p1.IconID;
 			}
-			if (_1.Drop != 0)
+			if (p1.Drop != 0)
 			{
-				Drop = _1.Drop;
+				Drop = p1.Drop;
 			}
-			if (_1.Drop1 != 0)
+			if (p1.Drop1 != 0)
 			{
-				Drop1 = _1.Drop1;
+				Drop1 = p1.Drop1;
 			}
-			if (_1.Drop2 != 0)
+			if (p1.Drop2 != 0)
 			{
-				Drop2 = _1.Drop2;
+				Drop2 = p1.Drop2;
 			}
-			if (_1.Drop3 != 0)
+			if (p1.Drop3 != 0)
 			{
-				Drop3 = _1.Drop3;
+				Drop3 = p1.Drop3;
 			}
-			if (_1.TextLoc.Length != 0)
+			if (p1.TextLoc.Length != 0)
 			{
-				TextLoc = _1.TextLoc;
+				TextLoc = p1.TextLoc;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				IconID = _1.ReadInt32();
+				IconID = p1.ReadInt32();
 				break;
 			case 32u:
-				Drop = _1.ReadInt32();
+				Drop = p1.ReadInt32();
 				break;
 			case 40u:
-				Drop1 = _1.ReadInt32();
+				Drop1 = p1.ReadInt32();
 				break;
 			case 48u:
-				Drop2 = _1.ReadInt32();
+				Drop2 = p1.ReadInt32();
 				break;
 			case 56u:
-				Drop3 = _1.ReadInt32();
+				Drop3 = p1.ReadInt32();
 				break;
 			case 66u:
-				TextLoc = string.Intern(_1.ReadString());
+				TextLoc = string.Intern(p1.ReadString());
 				break;
 			}
 		}

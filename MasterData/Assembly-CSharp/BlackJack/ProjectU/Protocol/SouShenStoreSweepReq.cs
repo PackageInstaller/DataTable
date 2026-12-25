@@ -44,11 +44,11 @@ public sealed class SouShenStoreSweepReq : IMessage<SouShenStoreSweepReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public SouShenStoreSweepReq(SouShenStoreSweepReq _1)
+	public SouShenStoreSweepReq(SouShenStoreSweepReq p1)
 		: this()
 	{
-		SweepId_ = _1.SweepId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		SweepId_ = p1.SweepId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class SouShenStoreSweepReq : IMessage<SouShenStoreSweepReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SouShenStoreSweepReq);
+		return Equals(p1 as SouShenStoreSweepReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SouShenStoreSweepReq _1)
+	public bool Equals(SouShenStoreSweepReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (SweepId != _1.SweepId)
+		if (SweepId != p1.SweepId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class SouShenStoreSweepReq : IMessage<SouShenStoreSweepReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (SweepId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(SweepId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(SweepId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class SouShenStoreSweepReq : IMessage<SouShenStoreSweepReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SouShenStoreSweepReq _1)
+	public void MergeFrom(SouShenStoreSweepReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.SweepId != 0)
+			if (p1.SweepId != 0)
 			{
-				SweepId = _1.SweepId;
+				SweepId = p1.SweepId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				SweepId = _1.ReadInt32();
+				SweepId = p1.ReadInt32();
 			}
 		}
 	}

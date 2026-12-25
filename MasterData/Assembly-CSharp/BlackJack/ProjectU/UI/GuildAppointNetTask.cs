@@ -7,9 +7,9 @@ public class GuildAppointNetTask : NetWorkTaskBase
 {
 	private string m_targetUserId;
 
-	public GuildAppointNetTask(string _1)
+	public GuildAppointNetTask(string p1)
 	{
-		m_targetUserId = _1;
+		m_targetUserId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,9 +40,9 @@ public class GuildAppointNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGuildAppointAck(int _1, string _1)
+	private void OnGuildAppointAck(int p1, string p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

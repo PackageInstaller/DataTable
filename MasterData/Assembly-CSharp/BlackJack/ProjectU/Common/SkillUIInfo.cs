@@ -25,21 +25,21 @@ public class SkillUIInfo
 
 	public string m_rangeValue;
 
-	public SkillUIInfo(int _1, SkillTypeEnum _1)
+	public SkillUIInfo(int p1, SkillTypeEnum p2)
 	{
-		_0024ZSb(_1, _1);
+		_0024hTb(p1, p2);
 	}
 
-	public void _0024ZSb(int _1, SkillTypeEnum _1)
+	public void _0024hTb(int p1, SkillTypeEnum p2)
 	{
-		m_skillId = _1;
-		m_skillType = _1;
+		m_skillId = p1;
+		m_skillType = p2;
 		if (m_skillType == SkillTypeEnum.PositiveSkill)
 		{
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(m_skillId);
 			if (configDataSkillInfo != null)
 			{
-				m_name = ConfigDataUtils._0024MGb(configDataSkillInfo.NameStrKey);
+				m_name = ConfigDataUtils._0024Shb(configDataSkillInfo.NameStrKey);
 				m_icon = configDataSkillInfo.Icon;
 				m_skillCost = configDataSkillInfo.SkillPointsCost;
 			}
@@ -47,9 +47,9 @@ public class SkillUIInfo
 			{
 				return;
 			}
-			m_desc = ConfigDataUtils._0024MGb(configDataSkillInfo.SkillDescStrKey);
-			m_typeValue = ConfigDataUtils._0024MGb(configDataSkillInfo.SkillTypeDescStrKey);
-			m_cdValue = ((configDataSkillInfo.SkillCD != 0) ? (configDataSkillInfo.SkillCD + ConfigDataUtils._0024nGb(StringTableId.StringTableId_TurnTip)) : "-");
+			m_desc = ConfigDataUtils._0024Shb(configDataSkillInfo.SkillDescStrKey);
+			m_typeValue = ConfigDataUtils._0024Shb(configDataSkillInfo.SkillTypeDescStrKey);
+			m_cdValue = ((configDataSkillInfo.SkillCD != 0) ? (configDataSkillInfo.SkillCD + ConfigDataUtils._0024thb(StringTableId.StringTableId_TurnTip)) : "-");
 			ConfigDataSkillRangeInfo configDataSkillRangeInfo = null;
 			foreach (KeyValuePair<int, ConfigDataSkillRangeInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSkillRangeInfo())
 			{
@@ -61,7 +61,7 @@ public class SkillUIInfo
 			}
 			if (configDataSkillRangeInfo != null)
 			{
-				m_selectRangleValue = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.SkillSelectRangeStrKey);
+				m_selectRangleValue = ConfigDataUtils._0024Shb(configDataSkillRangeInfo.SkillSelectRangeStrKey);
 			}
 			foreach (KeyValuePair<int, ConfigDataSkillRangeInfo> item2 in ConfigDataLoader.Instance.GetAllConfigDataSkillRangeInfo())
 			{
@@ -73,7 +73,7 @@ public class SkillUIInfo
 			}
 			if (configDataSkillRangeInfo != null)
 			{
-				m_rangeValue = ConfigDataUtils._0024MGb(configDataSkillRangeInfo.SkillEffectRangeStrKey);
+				m_rangeValue = ConfigDataUtils._0024Shb(configDataSkillRangeInfo.SkillEffectRangeStrKey);
 			}
 		}
 		else if (m_skillType == SkillTypeEnum.PassiveSkill)
@@ -82,10 +82,10 @@ public class SkillUIInfo
 			if (configDataPassiveSkillInfo != null)
 			{
 				m_skillCost = configDataPassiveSkillInfo.SkillPointsCost;
-				m_name = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.NameStrKey);
+				m_name = ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.NameStrKey);
 				m_icon = configDataPassiveSkillInfo.Icon;
-				m_desc = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.DescStrKey);
-				m_typeValue = ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.SkillTypeDescStrKey);
+				m_desc = ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.DescStrKey);
+				m_typeValue = ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.SkillTypeDescStrKey);
 				m_cdValue = "-";
 				m_selectRangleValue = "-";
 				m_rangeValue = "-";
@@ -93,13 +93,13 @@ public class SkillUIInfo
 		}
 	}
 
-	public static string _0024atb(int _1, SkillTypeEnum _1)
+	public static string _0024HTb(int p1, SkillTypeEnum p2)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case SkillTypeEnum.PositiveSkill:
 		{
-			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1);
 			if (configDataSkillInfo == null)
 			{
 				return string.Empty;
@@ -108,7 +108,7 @@ public class SkillUIInfo
 		}
 		case SkillTypeEnum.PassiveSkill:
 		{
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p1);
 			if (configDataPassiveSkillInfo == null)
 			{
 				return string.Empty;

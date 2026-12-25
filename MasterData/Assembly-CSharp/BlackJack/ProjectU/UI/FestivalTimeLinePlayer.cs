@@ -47,19 +47,19 @@ public class FestivalTimeLinePlayer
 		}
 	}
 
-	private void BindCamera(GameObject _1)
+	private void BindCamera(GameObject p1)
 	{
-		Transform transform = _1.transform.Find("CameraPos");
+		Transform transform = p1.transform.Find("CameraPos");
 		if (transform != null && transform.childCount > 0)
 		{
 			mCameraPosition = transform.GetChild(0);
 		}
 	}
 
-	private void BindCameraBrain(GameObject _1, CinemachineBrain _1)
+	private void BindCameraBrain(GameObject p1, CinemachineBrain p2)
 	{
-		mDirector = _1.GetComponent<PlayableDirector>();
-		mCameraBrain = _1;
+		mDirector = p1.GetComponent<PlayableDirector>();
+		mCameraBrain = p2;
 		foreach (PlayableBinding output in mDirector.playableAsset.outputs)
 		{
 			if (output.outputTargetType != null && output.outputTargetType == typeof(CinemachineBrain))
@@ -69,10 +69,10 @@ public class FestivalTimeLinePlayer
 		}
 	}
 
-	public void PlayTimeLine(GameObject _1, bool _1, FestivalUITask _1, Action _1, Action _1)
+	public void PlayTimeLine(GameObject p1, bool p2, FestivalUITask p3, Action p4, Action p5)
 	{
-		BindCamera(_1);
-		BindCameraBrain(_1, _1.GetCampCamera().GetComponent<CinemachineBrain>());
+		BindCamera(p1);
+		BindCameraBrain(p1, p3.GetCampCamera().GetComponent<CinemachineBrain>());
 		mHasStarted = true;
 		mDirector.Play();
 	}
@@ -104,7 +104,7 @@ public class FestivalTimeLinePlayer
 		if (mRoot != null)
 		{
 			mDirector.Stop();
-			mRoot.SetActiveSafely(_1: false);
+			mRoot.SetActiveSafely(p2: false);
 			mDirector = null;
 			if (onTimeLineDestroy != null)
 			{

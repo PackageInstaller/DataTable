@@ -41,11 +41,11 @@ public class CameraFadeOut : MonoBehaviour
 		}
 	}
 
-	public void ExecuteCaptureScreen(Action _1 = null)
+	public void ExecuteCaptureScreen(Action p1 = null)
 	{
 		IsCapture = true;
 		enabled = true;
-		m_captureScreenEnd = _1;
+		m_captureScreenEnd = p1;
 		if (m_renderTexture == null)
 		{
 			m_renderTexture = RenderTexture.GetTemporary(Screen.width >> 1, Screen.height >> 1);
@@ -71,10 +71,10 @@ public class CameraFadeOut : MonoBehaviour
 		}
 	}
 
-	public void ExecuteCameraFadeOut(float _1, Action _1 = null)
+	public void ExecuteCameraFadeOut(float p1, Action p2 = null)
 	{
-		m_cameraFadeOutEnd = _1;
-		m_totalFadeTime = _1;
+		m_cameraFadeOutEnd = p2;
+		m_totalFadeTime = p1;
 		m_currentFadeTime = 0f;
 		IsFading = true;
 		enabled = true;

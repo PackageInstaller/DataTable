@@ -54,12 +54,12 @@ public sealed class ProSwordCompetitionChapterInfo : IMessage<ProSwordCompetitio
 	}
 
 	[DebuggerNonUserCode]
-	public ProSwordCompetitionChapterInfo(ProSwordCompetitionChapterInfo _1)
+	public ProSwordCompetitionChapterInfo(ProSwordCompetitionChapterInfo p1)
 		: this()
 	{
-		ChapterId_ = _1.ChapterId_;
-		FinishedPointIds_ = _1.FinishedPointIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ChapterId_ = p1.ChapterId_;
+		FinishedPointIds_ = p1.FinishedPointIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProSwordCompetitionChapterInfo : IMessage<ProSwordCompetitio
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSwordCompetitionChapterInfo);
+		return Equals(p1 as ProSwordCompetitionChapterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSwordCompetitionChapterInfo _1)
+	public bool Equals(ProSwordCompetitionChapterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ChapterId != _1.ChapterId)
+		if (ChapterId != p1.ChapterId)
 		{
 			return false;
 		}
-		if (!FinishedPointIds_.Equals(_1.FinishedPointIds_))
+		if (!FinishedPointIds_.Equals(p1.FinishedPointIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProSwordCompetitionChapterInfo : IMessage<ProSwordCompetitio
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ChapterId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(ChapterId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(ChapterId);
 		}
-		FinishedPointIds_.WriteTo(_1, _repeated_FinishedPointIds_codec);
+		FinishedPointIds_.WriteTo(p1, _repeated_FinishedPointIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,36 +150,36 @@ public sealed class ProSwordCompetitionChapterInfo : IMessage<ProSwordCompetitio
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSwordCompetitionChapterInfo _1)
+	public void MergeFrom(ProSwordCompetitionChapterInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ChapterId != 0)
+			if (p1.ChapterId != 0)
 			{
-				ChapterId = _1.ChapterId;
+				ChapterId = p1.ChapterId;
 			}
-			FinishedPointIds_.Add(_1.FinishedPointIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			FinishedPointIds_.Add(p1.FinishedPointIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ChapterId = _1.ReadInt32();
+				ChapterId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				FinishedPointIds_.AddEntriesFrom(_1, _repeated_FinishedPointIds_codec);
+				FinishedPointIds_.AddEntriesFrom(p1, _repeated_FinishedPointIds_codec);
 				break;
 			}
 		}

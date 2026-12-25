@@ -5,58 +5,58 @@ namespace BlackJack.UtilityTools;
 
 public static class LinkedListExtensions
 {
-	public static LinkedListNode<T> Find<T>(this LinkedList<T> _1, Predicate<T> _1)
+	public static LinkedListNode<T> Find<T>(this LinkedList<T> p1, Predicate<T> p2)
 	{
-		LinkedListNode<T> linkedListNode = _1.First;
-		while (linkedListNode != null && !_1(linkedListNode.Value))
+		LinkedListNode<T> linkedListNode = p1.First;
+		while (linkedListNode != null && !p2(linkedListNode.Value))
 		{
 			linkedListNode = linkedListNode.Next;
 		}
 		return linkedListNode;
 	}
 
-	public static LinkedListNode<T> AddAfterFromLast<T>(this LinkedList<T> _1, T _1, Predicate<T> _1)
+	public static LinkedListNode<T> AddAfterFromLast<T>(this LinkedList<T> p1, T p2, Predicate<T> p3)
 	{
-		return _1?.AddAfterFromSpecific(_1, _1.Last, _1);
+		return p1?.AddAfterFromSpecific(p2, p1.Last, p3);
 	}
 
-	public static LinkedListNode<T> AddAfterFromSpecific<T>(this LinkedList<T> _1, T _1, LinkedListNode<T> _1, Predicate<T> _1)
+	public static LinkedListNode<T> AddAfterFromSpecific<T>(this LinkedList<T> p1, T p2, LinkedListNode<T> p3, Predicate<T> p4)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		for (LinkedListNode<T> linkedListNode = _1; linkedListNode != null; linkedListNode = linkedListNode.Previous)
+		for (LinkedListNode<T> linkedListNode = p3; linkedListNode != null; linkedListNode = linkedListNode.Previous)
 		{
-			if (_1(linkedListNode.Value))
+			if (p4(linkedListNode.Value))
 			{
-				return _1.AddAfter(linkedListNode, _1);
+				return p1.AddAfter(linkedListNode, p2);
 			}
 		}
-		return _1.AddFirst(_1);
+		return p1.AddFirst(p2);
 	}
 
-	public static void CorrectNode<T>(this LinkedList<T> _1, LinkedListNode<T> _1, Predicate<T> _1)
+	public static void CorrectNode<T>(this LinkedList<T> p1, LinkedListNode<T> p2, Predicate<T> p3)
 	{
-		LinkedListNode<T> previous = _1.Previous;
+		LinkedListNode<T> previous = p2.Previous;
 		if (previous == null)
 		{
 			return;
 		}
 		while (previous != null)
 		{
-			if (_1(previous.Value))
+			if (p3(previous.Value))
 			{
-				if (_1.Previous != previous)
+				if (p2.Previous != previous)
 				{
-					_1.Remove(_1);
-					_1.AddAfter(previous, _1);
+					p1.Remove(p2);
+					p1.AddAfter(previous, p2);
 				}
 				return;
 			}
 			previous = previous.Previous;
 		}
-		_1.Remove(_1);
-		_1.AddFirst(_1);
+		p1.Remove(p2);
+		p1.AddFirst(p2);
 	}
 }

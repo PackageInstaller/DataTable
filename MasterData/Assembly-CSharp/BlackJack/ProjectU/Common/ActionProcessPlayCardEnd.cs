@@ -8,14 +8,14 @@ public class ActionProcessPlayCardEnd : ActionProcess
 
 	public BattleSouShenCard m_card;
 
-	public ActionProcessPlayCardEnd(int _1)
-		: base(_1)
+	public ActionProcessPlayCardEnd(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_PlayCardEnd;
 	}
 
 	public override string ToString()
 	{
-		return $"{base.ToString()}, instanceId:{m_card._0024sLA()}, cardId:{m_card._0024rLA()}";
+		return $"{base.ToString()}, instanceId:{m_card._0024imA()}, cardId:{m_card._0024hmA()}";
 	}
 }

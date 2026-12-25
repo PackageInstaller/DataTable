@@ -128,7 +128,7 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleMapPointInfo : IMessage<
 		}
 	}
 
-	public string MapPointName => ConfigDataUtils._0024MGb(MapPointNameStrKey);
+	public string MapPointName => ConfigDataUtils._0024Shb(MapPointNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string GroupNameStrKey
@@ -143,7 +143,7 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleMapPointInfo : IMessage<
 		}
 	}
 
-	public string GroupName => ConfigDataUtils._0024MGb(GroupNameStrKey);
+	public string GroupName => ConfigDataUtils._0024Shb(GroupNameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaCTriditionalStyleMapPointInfo()
@@ -151,17 +151,17 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleMapPointInfo : IMessage<
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUnrealSeaCTriditionalStyleMapPointInfo(ConfigDataUnrealSeaCTriditionalStyleMapPointInfo _1)
+	public ConfigDataUnrealSeaCTriditionalStyleMapPointInfo(ConfigDataUnrealSeaCTriditionalStyleMapPointInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		DummyName_ = _1.DummyName_;
-		CameraPointName_ = _1.CameraPointName_;
-		SelectFxName_ = _1.SelectFxName_;
-		AttentionFxName_ = _1.AttentionFxName_;
-		MapPointNameStrKey_ = _1.MapPointNameStrKey_;
-		GroupNameStrKey_ = _1.GroupNameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		DummyName_ = p1.DummyName_;
+		CameraPointName_ = p1.CameraPointName_;
+		SelectFxName_ = p1.SelectFxName_;
+		AttentionFxName_ = p1.AttentionFxName_;
+		MapPointNameStrKey_ = p1.MapPointNameStrKey_;
+		GroupNameStrKey_ = p1.GroupNameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,51 +171,51 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleMapPointInfo : IMessage<
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUnrealSeaCTriditionalStyleMapPointInfo);
+		return Equals(p1 as ConfigDataUnrealSeaCTriditionalStyleMapPointInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUnrealSeaCTriditionalStyleMapPointInfo _1)
+	public bool Equals(ConfigDataUnrealSeaCTriditionalStyleMapPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (DummyName != _1.DummyName)
+		if (DummyName != p1.DummyName)
 		{
 			return false;
 		}
-		if (CameraPointName != _1.CameraPointName)
+		if (CameraPointName != p1.CameraPointName)
 		{
 			return false;
 		}
-		if (SelectFxName != _1.SelectFxName)
+		if (SelectFxName != p1.SelectFxName)
 		{
 			return false;
 		}
-		if (AttentionFxName != _1.AttentionFxName)
+		if (AttentionFxName != p1.AttentionFxName)
 		{
 			return false;
 		}
-		if (MapPointNameStrKey != _1.MapPointNameStrKey)
+		if (MapPointNameStrKey != p1.MapPointNameStrKey)
 		{
 			return false;
 		}
-		if (GroupNameStrKey != _1.GroupNameStrKey)
+		if (GroupNameStrKey != p1.GroupNameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -264,46 +264,46 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleMapPointInfo : IMessage<
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (DummyName.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(DummyName);
+			p1.WriteRawTag(26);
+			p1.WriteString(DummyName);
 		}
 		if (CameraPointName.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(CameraPointName);
+			p1.WriteRawTag(34);
+			p1.WriteString(CameraPointName);
 		}
 		if (SelectFxName.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(SelectFxName);
+			p1.WriteRawTag(42);
+			p1.WriteString(SelectFxName);
 		}
 		if (AttentionFxName.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(AttentionFxName);
+			p1.WriteRawTag(50);
+			p1.WriteString(AttentionFxName);
 		}
 		if (MapPointNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(MapPointNameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(MapPointNameStrKey);
 		}
 		if (GroupNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(GroupNameStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(GroupNameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -347,73 +347,73 @@ public sealed class ConfigDataUnrealSeaCTriditionalStyleMapPointInfo : IMessage<
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUnrealSeaCTriditionalStyleMapPointInfo _1)
+	public void MergeFrom(ConfigDataUnrealSeaCTriditionalStyleMapPointInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.DummyName.Length != 0)
+			if (p1.DummyName.Length != 0)
 			{
-				DummyName = _1.DummyName;
+				DummyName = p1.DummyName;
 			}
-			if (_1.CameraPointName.Length != 0)
+			if (p1.CameraPointName.Length != 0)
 			{
-				CameraPointName = _1.CameraPointName;
+				CameraPointName = p1.CameraPointName;
 			}
-			if (_1.SelectFxName.Length != 0)
+			if (p1.SelectFxName.Length != 0)
 			{
-				SelectFxName = _1.SelectFxName;
+				SelectFxName = p1.SelectFxName;
 			}
-			if (_1.AttentionFxName.Length != 0)
+			if (p1.AttentionFxName.Length != 0)
 			{
-				AttentionFxName = _1.AttentionFxName;
+				AttentionFxName = p1.AttentionFxName;
 			}
-			if (_1.MapPointNameStrKey.Length != 0)
+			if (p1.MapPointNameStrKey.Length != 0)
 			{
-				MapPointNameStrKey = _1.MapPointNameStrKey;
+				MapPointNameStrKey = p1.MapPointNameStrKey;
 			}
-			if (_1.GroupNameStrKey.Length != 0)
+			if (p1.GroupNameStrKey.Length != 0)
 			{
-				GroupNameStrKey = _1.GroupNameStrKey;
+				GroupNameStrKey = p1.GroupNameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				DummyName = string.Intern(_1.ReadString());
+				DummyName = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				CameraPointName = string.Intern(_1.ReadString());
+				CameraPointName = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				SelectFxName = string.Intern(_1.ReadString());
+				SelectFxName = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				AttentionFxName = string.Intern(_1.ReadString());
+				AttentionFxName = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				MapPointNameStrKey = string.Intern(_1.ReadString());
+				MapPointNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				GroupNameStrKey = string.Intern(_1.ReadString());
+				GroupNameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

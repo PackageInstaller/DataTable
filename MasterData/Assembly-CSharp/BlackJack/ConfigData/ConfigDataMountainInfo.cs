@@ -183,19 +183,19 @@ public sealed class ConfigDataMountainInfo : IMessage<ConfigDataMountainInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMountainInfo(ConfigDataMountainInfo _1)
+	public ConfigDataMountainInfo(ConfigDataMountainInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Name_ = _1.Name_;
-		Desc_ = _1.Desc_;
-		Level_ = _1.Level_;
-		MaxLevel_ = _1.MaxLevel_;
-		DangerLevel_ = _1.DangerLevel_;
-		StartChapterId_ = _1.StartChapterId_;
-		Exchange_ = _1.Exchange_;
-		Preview_ = _1.Preview_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Name_ = p1.Name_;
+		Desc_ = p1.Desc_;
+		Level_ = p1.Level_;
+		MaxLevel_ = p1.MaxLevel_;
+		DangerLevel_ = p1.DangerLevel_;
+		StartChapterId_ = p1.StartChapterId_;
+		Exchange_ = p1.Exchange_;
+		Preview_ = p1.Preview_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -205,59 +205,59 @@ public sealed class ConfigDataMountainInfo : IMessage<ConfigDataMountainInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMountainInfo);
+		return Equals(p1 as ConfigDataMountainInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMountainInfo _1)
+	public bool Equals(ConfigDataMountainInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Name != _1.Name)
+		if (Name != p1.Name)
 		{
 			return false;
 		}
-		if (Desc != _1.Desc)
+		if (Desc != p1.Desc)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (MaxLevel != _1.MaxLevel)
+		if (MaxLevel != p1.MaxLevel)
 		{
 			return false;
 		}
-		if (DangerLevel != _1.DangerLevel)
+		if (DangerLevel != p1.DangerLevel)
 		{
 			return false;
 		}
-		if (StartChapterId != _1.StartChapterId)
+		if (StartChapterId != p1.StartChapterId)
 		{
 			return false;
 		}
-		if (Exchange != _1.Exchange)
+		if (Exchange != p1.Exchange)
 		{
 			return false;
 		}
-		if (Preview != _1.Preview)
+		if (Preview != p1.Preview)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -314,56 +314,56 @@ public sealed class ConfigDataMountainInfo : IMessage<ConfigDataMountainInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Name.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Name);
+			p1.WriteRawTag(26);
+			p1.WriteString(Name);
 		}
 		if (Desc.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Desc);
+			p1.WriteRawTag(34);
+			p1.WriteString(Desc);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Level);
 		}
 		if (MaxLevel != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MaxLevel);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MaxLevel);
 		}
 		if (DangerLevel != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(DangerLevel);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(DangerLevel);
 		}
 		if (StartChapterId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(StartChapterId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(StartChapterId);
 		}
 		if (Exchange != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(Exchange);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(Exchange);
 		}
 		if (Preview != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Preview);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Preview);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -415,87 +415,87 @@ public sealed class ConfigDataMountainInfo : IMessage<ConfigDataMountainInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMountainInfo _1)
+	public void MergeFrom(ConfigDataMountainInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Name.Length != 0)
+			if (p1.Name.Length != 0)
 			{
-				Name = _1.Name;
+				Name = p1.Name;
 			}
-			if (_1.Desc.Length != 0)
+			if (p1.Desc.Length != 0)
 			{
-				Desc = _1.Desc;
+				Desc = p1.Desc;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.MaxLevel != 0)
+			if (p1.MaxLevel != 0)
 			{
-				MaxLevel = _1.MaxLevel;
+				MaxLevel = p1.MaxLevel;
 			}
-			if (_1.DangerLevel != 0)
+			if (p1.DangerLevel != 0)
 			{
-				DangerLevel = _1.DangerLevel;
+				DangerLevel = p1.DangerLevel;
 			}
-			if (_1.StartChapterId != 0)
+			if (p1.StartChapterId != 0)
 			{
-				StartChapterId = _1.StartChapterId;
+				StartChapterId = p1.StartChapterId;
 			}
-			if (_1.Exchange != 0)
+			if (p1.Exchange != 0)
 			{
-				Exchange = _1.Exchange;
+				Exchange = p1.Exchange;
 			}
-			if (_1.Preview != 0)
+			if (p1.Preview != 0)
 			{
-				Preview = _1.Preview;
+				Preview = p1.Preview;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Name = string.Intern(_1.ReadString());
+				Name = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				Desc = string.Intern(_1.ReadString());
+				Desc = string.Intern(p1.ReadString());
 				break;
 			case 40u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 48u:
-				MaxLevel = _1.ReadInt32();
+				MaxLevel = p1.ReadInt32();
 				break;
 			case 56u:
-				DangerLevel = _1.ReadInt32();
+				DangerLevel = p1.ReadInt32();
 				break;
 			case 64u:
-				StartChapterId = _1.ReadInt32();
+				StartChapterId = p1.ReadInt32();
 				break;
 			case 72u:
-				Exchange = _1.ReadInt32();
+				Exchange = p1.ReadInt32();
 				break;
 			case 80u:
-				Preview = _1.ReadInt32();
+				Preview = p1.ReadInt32();
 				break;
 			}
 		}

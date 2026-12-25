@@ -13,14 +13,14 @@ public class TianDiZhanJiNetTaskBase<T> : NetWorkTaskBase where T : TianDiZhanJi
 
 	protected ProjectUPlayerContext playerContext => m_playerContext;
 
-	public void Send(Action<T> _1)
+	public void Send(Action<T> p1)
 	{
-		m_actionOnEnd = _1;
+		m_actionOnEnd = p1;
 		EventOnStop += StopCallback;
 		Start();
 	}
 
-	private void StopCallback(Task _1)
+	private void StopCallback(Task p1)
 	{
 		if (IsNetworkError)
 		{

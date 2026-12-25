@@ -54,17 +54,17 @@ public class GuildCharacterEffectUIController : UIControllerBase
 			}
 		}
 
-		public void UpdateView(ConfigDataGuildBattleActorFetterInfo _1)
+		public void UpdateView(ConfigDataGuildBattleActorFetterInfo p1)
 		{
 			foreach (CharacterPropertyItemUIController propertyItem in m_propertyItemList)
 			{
-				propertyItem.SetActiveSafely(_1: false);
+				propertyItem.SetActiveSafely(p2: false);
 			}
-			if (_1 == null)
+			if (p1 == null)
 			{
 				return;
 			}
-			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.ID);
+			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.ID);
 			if (configDataCharacterInfo != null)
 			{
 				m_rarityImage.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(configDataCharacterInfo.GetSmallHeadRarityPath());
@@ -74,9 +74,9 @@ public class GuildCharacterEffectUIController : UIControllerBase
 					m_icon.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(configDataCharacterShowInfo.CircleHead);
 				}
 			}
-			for (int i = 0; i < m_propertyItemList.Count && i < _1.FetterAttrList.Count; i++)
+			for (int i = 0; i < m_propertyItemList.Count && i < p1.FetterAttrList.Count; i++)
 			{
-				ConfigDataGuildFetterInfo configDataGuildFetterInfo = ConfigDataLoader.Instance.GetConfigDataGuildFetterInfo((int)_1.FetterAttrList.get_Item(i));
+				ConfigDataGuildFetterInfo configDataGuildFetterInfo = ConfigDataLoader.Instance.GetConfigDataGuildFetterInfo((int)p1.FetterAttrList.get_Item(i));
 				if (configDataGuildFetterInfo != null)
 				{
 					m_propertyItemList.get_Item(i).UpdateView(configDataGuildFetterInfo.FetterPropertyName, configDataGuildFetterInfo.FetterPropertyIcon);
@@ -91,9 +91,9 @@ public class GuildCharacterEffectUIController : UIControllerBase
 			InitItem();
 		}
 
-		public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+		public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 		{
-			ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+			ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 		}
 	}
 
@@ -105,11 +105,11 @@ public class GuildCharacterEffectUIController : UIControllerBase
 		[AutoBind("./Icon", AutoBindAttribute.InitState.NotInit, false)]
 		public Image m_image;
 
-		public void UpdateView(string _1, string _1)
+		public void UpdateView(string p1, string p2)
 		{
-			gameObject.SetActiveSafely(_1: true);
-			m_text.text = _1;
-			m_image.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(_1);
+			gameObject.SetActiveSafely(p2: true);
+			m_text.text = p1;
+			m_image.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(p2);
 		}
 	}
 
@@ -129,7 +129,7 @@ public class GuildCharacterEffectUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_characterFetterItem);
 		GameObjectUtility.AddControllerToGameObject<CharacterEffectItemUIController>(m_characterFetterItem);
-		m_characterFetterItem.SetActiveSafely(_1: false);
+		m_characterFetterItem.SetActiveSafely(p2: false);
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
 	}
@@ -154,16 +154,16 @@ public class GuildCharacterEffectUIController : UIControllerBase
 		m_loopVerticalScrollRect.RefillCells();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		CharacterEffectItemUIController component = _1.gameObject.GetComponent<CharacterEffectItemUIController>();
+		CharacterEffectItemUIController component = p2.gameObject.GetComponent<CharacterEffectItemUIController>();
 		component.Init();
 		component.RegisterItemNeedFillEvent(OnItemNeedFill);
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		CharacterEffectItemUIController characterEffectItemUIController = _1 as CharacterEffectItemUIController;
+		CharacterEffectItemUIController characterEffectItemUIController = p1 as CharacterEffectItemUIController;
 		if (!(characterEffectItemUIController == null))
 		{
 			int itemIndex = characterEffectItemUIController.ScrollItemCtrl.ItemIndex;
@@ -171,8 +171,8 @@ public class GuildCharacterEffectUIController : UIControllerBase
 			{
 				throw new IndexOutOfRangeException("列表下标溢出！");
 			}
-			ConfigDataGuildBattleActorFetterInfo configDataGuildBattleActorFetterInfo = m_characterFetters.get_Item(itemIndex);
-			characterEffectItemUIController.UpdateView(configDataGuildBattleActorFetterInfo);
+			ConfigDataGuildBattleActorFetterInfo p2 = m_characterFetters.get_Item(itemIndex);
+			characterEffectItemUIController.UpdateView(p2);
 		}
 	}
 }

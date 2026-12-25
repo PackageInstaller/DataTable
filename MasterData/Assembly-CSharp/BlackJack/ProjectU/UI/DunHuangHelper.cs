@@ -21,11 +21,11 @@ public static class DunHuangHelper
 
 	private static List<ConfigDataUnrealSeaInfo> m_unrealSeaInfos;
 
-	public static int BelongBigMuralId(this ConfigDataDunHuangMuralPaintInfo _1)
+	public static int BelongBigMuralId(this ConfigDataDunHuangMuralPaintInfo p1)
 	{
 		foreach (ConfigDataDunHuangMuralInfo value in ConfigDataLoader.Instance.GetAllConfigDataDunHuangMuralInfo().Values)
 		{
-			if (value.PaintList.Contains(_1.ID))
+			if (value.PaintList.Contains(p1.ID))
 			{
 				return value.ID;
 			}
@@ -33,16 +33,16 @@ public static class DunHuangHelper
 		return 0;
 	}
 
-	public static int IndexInActivity(this ConfigDataDunHuangMuralPaintInfo _1, int _1)
+	public static int IndexInActivity(this ConfigDataDunHuangMuralPaintInfo p1, int p2)
 	{
 		int num = 0;
 		foreach (ConfigDataDunHuangMuralInfo value in ConfigDataLoader.Instance.GetAllConfigDataDunHuangMuralInfo().Values)
 		{
-			if (value.ActivityId == _1)
+			if (value.ActivityId == p2)
 			{
-				if (value.PaintList.Contains(_1.ID))
+				if (value.PaintList.Contains(p1.ID))
 				{
-					num += value.PaintList.IndexOf(_1.ID);
+					num += value.PaintList.IndexOf(p1.ID);
 					break;
 				}
 				num += value.PaintList.Count;
@@ -51,9 +51,9 @@ public static class DunHuangHelper
 		return num;
 	}
 
-	public static FillColorWallPaintingUIController.MuralAreaPos GetMuralState(this ConfigDataDunHuangMuralPaintInfo _1)
+	public static FillColorWallPaintingUIController.MuralAreaPos GetMuralState(this ConfigDataDunHuangMuralPaintInfo p1)
 	{
-		return _1.PrefabLabel switch
+		return p1.PrefabLabel switch
 		{
 			"BlockUp" => FillColorWallPaintingUIController.MuralAreaPos.Up, 
 			"BlockD" => FillColorWallPaintingUIController.MuralAreaPos.Down, 
@@ -87,14 +87,14 @@ public static class DunHuangHelper
 		return dictionary;
 	}
 
-	public static bool HasFillColorHistory(int _1, out List<DunHuangMuralRegionInfo> _1)
+	public static bool HasFillColorHistory(int p1, out List<DunHuangMuralRegionInfo> p2)
 	{
-		_1 = GameStaticVar.gamePlayer._0024LQD(_1);
-		if (_1.Count == 0)
+		p2 = GameStaticVar.gamePlayer._0024NRD(p1);
+		if (p2.Count == 0)
 		{
 			return false;
 		}
-		foreach (DunHuangMuralRegionInfo item in _1)
+		foreach (DunHuangMuralRegionInfo item in p2)
 		{
 			DunHuangPaintColorRGBInfo currentColor = item.CurrentColor;
 			if (currentColor.P1 != 255 || currentColor.P2 != 255 || currentColor.P3 != 255 || currentColor.P4 != 0)
@@ -105,15 +105,15 @@ public static class DunHuangHelper
 		return false;
 	}
 
-	public static DunHuangMuralRegionInfo GetMuralRegionInfo(int _1, int _1)
+	public static DunHuangMuralRegionInfo GetMuralRegionInfo(int p1, int p2)
 	{
-		if (!HasFillColorHistory(_1, out var _2))
+		if (!HasFillColorHistory(p1, out var p3))
 		{
 			return null;
 		}
-		foreach (DunHuangMuralRegionInfo item in _2)
+		foreach (DunHuangMuralRegionInfo item in p3)
 		{
-			if (item.RegionId == _1)
+			if (item.RegionId == p2)
 			{
 				return item;
 			}
@@ -121,11 +121,11 @@ public static class DunHuangHelper
 		return null;
 	}
 
-	public static bool CanPaintMuralArea(int _1)
+	public static bool CanPaintMuralArea(int p1)
 	{
-		Debug.Log($"CanPaintMuralArea muralAreaId:{_1}");
-		int _2;
-		return GameStaticVar.gamePlayer._0024lQD(_1, _1: true, out _2);
+		Debug.Log($"CanPaintMuralArea muralAreaId:{p1}");
+		int p2;
+		return GameStaticVar.gamePlayer._0024nRD(p1, p2: true, out p2);
 	}
 
 	public static int MaxColorCountInFillColorGame()
@@ -139,9 +139,9 @@ public static class DunHuangHelper
 		return num;
 	}
 
-	public static bool IsColorUnlock(int _1)
+	public static bool IsColorUnlock(int p1)
 	{
-		return GameStaticVar.gamePlayer._0024KQD(_1);
+		return GameStaticVar.gamePlayer._0024MRD(p1);
 	}
 
 	public static bool IsButtonDown()
@@ -160,7 +160,7 @@ public static class DunHuangHelper
 		return false;
 	}
 
-	public static bool IsClickTargetRegion(out Vector2 _1, string _1)
+	public static bool IsClickTargetRegion(out Vector2 p1, string p2)
 	{
 		EventSystem current = EventSystem.current;
 		PointerEventData pointerEventData = new PointerEventData(current);
@@ -172,7 +172,7 @@ public static class DunHuangHelper
 		{
 			pointerEventData.position = Input.mousePosition;
 		}
-		_1 = pointerEventData.position;
+		p1 = pointerEventData.position;
 		List<RaycastResult> list = new List<RaycastResult>();
 		current.RaycastAll(pointerEventData, list);
 		if (list.Count == 0)
@@ -185,7 +185,7 @@ public static class DunHuangHelper
 		}
 		foreach (RaycastResult item in list)
 		{
-			if (item.gameObject.name == _1)
+			if (item.gameObject.name == p2)
 			{
 				return true;
 			}
@@ -223,20 +223,20 @@ public static class DunHuangHelper
 		return OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_DunHuang);
 	}
 
-	public static bool IsActivityOpen(bool _1 = false)
+	public static bool IsActivityOpen(bool p1 = false)
 	{
 		ILBOperationalActivityBase activityInfo = GetActivityInfo();
 		if (activityInfo == null)
 		{
 			return false;
 		}
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_DunHuang, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_DunHuang, p1))
 		{
 			return false;
 		}
-		if (!activityInfo._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (!activityInfo._0024ike(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
@@ -245,7 +245,7 @@ public static class DunHuangHelper
 		return true;
 	}
 
-	public static List<ConfigDataUnrealSeaInfo> GetConfList(ref ConfigDataUnrealSeaSetting _1)
+	public static List<ConfigDataUnrealSeaInfo> GetConfList(ref ConfigDataUnrealSeaSetting p1)
 	{
 		ILBOperationalActivityBase activityInfo = GetActivityInfo();
 		if (activityInfo == null)
@@ -257,10 +257,10 @@ public static class DunHuangHelper
 			m_unrealSeaInfos = new List<ConfigDataUnrealSeaInfo>();
 		}
 		m_unrealSeaInfos.Clear();
-		if (ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(activityInfo._0024pIe(), out _1))
+		if (ConfigDataUnrealSeaSetting.Activity2Setting.TryGetValue(activityInfo._0024eke(), out p1))
 		{
-			int startID = _1.StartID;
-			int endID = _1.EndID;
+			int startID = p1.StartID;
+			int endID = p1.EndID;
 			for (int i = startID; i <= endID; i++)
 			{
 				ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(i);
@@ -286,14 +286,14 @@ public static class DunHuangHelper
 
 	private static void UpdateDunHuangMissionRedPoint()
 	{
-		ConfigDataUnrealSeaSetting  = null;
-		if (GetConfList(ref ) == null)
+		ConfigDataUnrealSeaSetting p = null;
+		if (GetConfList(ref p) == null)
 		{
 			Debug.LogError("UpdateRedPoint confAll==null");
 		}
 		else
 		{
-			Singleton<RedPointSystem>.Instance._0024ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_DUNHUANG_MISSION), HasChapterListRedPoint() ? 1 : 0);
+			Singleton<RedPointSystem>.Instance._0024WPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_DUNHUANG_MISSION), HasChapterListRedPoint() ? 1 : 0);
 		}
 	}
 
@@ -301,13 +301,13 @@ public static class DunHuangHelper
 	{
 		bool flag = false;
 		ILBOperationalActivityBase activityInfo = GetActivityInfo();
-		if (activityInfo != null && activityInfo._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (activityInfo != null && activityInfo._0024ike(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = activityInfo._0024QIe();
-			int num = ((configDataOperationalActivityInfo.OperationalActivityParms.Count > 0) ? configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P2 : 0);
-			flag = GameStaticVar.gamePlayer._0024dxD(num, out var _);
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = activityInfo._0024Fke();
+			int p = ((configDataOperationalActivityInfo.OperationalActivityParms.Count > 0) ? configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P2 : 0);
+			flag = GameStaticVar.gamePlayer._0024fyD(p, out var _);
 		}
-		Singleton<RedPointSystem>.Instance._0024ppb(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_DUNHUANG_CARD), flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024WPb(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_DUNHUANG_CARD), flag ? 1 : 0);
 	}
 
 	public static void UpdateDunHuangPaintMuralRedPoint()
@@ -320,37 +320,37 @@ public static class DunHuangHelper
 			if (dunHuangMuralIdsByActivity.Contains(value.BelongBigMuralId()))
 			{
 				int num = value.IndexInActivity(dunHuangActivityId);
-				bool flag = GameStaticVar.gamePlayer._0024lQD(value.ID, _1: false, out var _) && (LocalUserConfig.Instance.Data.DunHuangEnteredMuralAreaIds == null || !Enumerable.Contains(LocalUserConfig.Instance.Data.DunHuangEnteredMuralAreaIds, value.ID));
-				string text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_DUNHUANG_PAINTMURAL_ID), num + 1);
+				bool flag = GameStaticVar.gamePlayer._0024nRD(value.ID, p2: false, out var _) && (LocalUserConfig.Instance.Data.DunHuangEnteredMuralAreaIds == null || !Enumerable.Contains(LocalUserConfig.Instance.Data.DunHuangEnteredMuralAreaIds, value.ID));
+				string text = string.Format(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_DUNHUANG_PAINTMURAL_ID), num + 1);
 				Debug.Log($"UpdateDunHuangPaintMuralRedPoint needRedPoint:{flag} redPointName:{text}");
-				Singleton<RedPointSystem>.Instance._0024ppb(text, flag ? 1 : 0);
+				Singleton<RedPointSystem>.Instance._0024WPb(text, flag ? 1 : 0);
 			}
 		}
 	}
 
-	public static void OnDunHuangMuralAreaBtnClick(int _1)
+	public static void OnDunHuangMuralAreaBtnClick(int p1)
 	{
-		if (GameStaticVar.gamePlayer._0024lQD(_1, _1: false, out var _))
+		if (GameStaticVar.gamePlayer._0024nRD(p1, p2: false, out var _))
 		{
-			Debug.Log($"OnDunHuangMuralAreaBtnClick muralAreaId:{_1}");
-			LocalUserConfig.Instance.AddEnteredDunHuangMuralArea(_1);
+			Debug.Log($"OnDunHuangMuralAreaBtnClick muralAreaId:{p1}");
+			LocalUserConfig.Instance.AddEnteredDunHuangMuralArea(p1);
 			UpdateDunHuangPaintMuralRedPoint();
 		}
 	}
 
 	public static bool HasChapterListRedPoint()
 	{
-		int  = 0;
-		int _2 = 0;
-		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_DunHuang, 10001, out _2);
-		GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_DunHuang, 1002, out );
-		if (ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo() == null)
+		int p = 0;
+		int p2 = 0;
+		GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_DunHuang, 10001, out p2);
+		GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_DunHuang, 1002, out p);
+		if (ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p) == null)
 		{
 			return false;
 		}
-		ConfigDataUnrealSeaSetting _3 = null;
-		List<ConfigDataUnrealSeaInfo> confList = GetConfList(ref _3);
-		int _4 = 0;
+		ConfigDataUnrealSeaSetting p3 = null;
+		List<ConfigDataUnrealSeaInfo> confList = GetConfList(ref p3);
+		int p4 = 0;
 		if (confList == null)
 		{
 			Debug.LogError("SetChapterListCheckedToday confAll==null");
@@ -362,12 +362,12 @@ public static class DunHuangHelper
 			{
 				continue;
 			}
-			bool flag = GameStaticVar.gamePlayer._0024PzD(GetActivityInfo()._0024pIe(), item.ID, out _4);
-			if (!GameStaticVar.gamePlayer._0024OzD(item.ID) & flag)
+			bool flag = GameStaticVar.gamePlayer._0024Rae(GetActivityInfo()._0024eke(), item.ID, out p4);
+			if (!GameStaticVar.gamePlayer._0024Qae(item.ID) & flag)
 			{
-				if ( == item.ID)
+				if (p == item.ID)
 				{
-					return _2 != GameStaticVar.playerContext.GetCurrServerTime().DayOfYear;
+					return p2 != GameStaticVar.playerContext.GetCurrServerTime().DayOfYear;
 				}
 				return true;
 			}
@@ -377,11 +377,11 @@ public static class DunHuangHelper
 
 	public static void SetChapterListRedPoint()
 	{
-		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_DunHuang, 10001);
-		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_DunHuang, 10001, GameStaticVar.playerContext.GetCurrServerTime().DayOfYear);
-		ConfigDataUnrealSeaSetting  = null;
-		List<ConfigDataUnrealSeaInfo> confList = GetConfList(ref );
-		int _2 = 0;
+		GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_DunHuang, 10001);
+		GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_DunHuang, 10001, GameStaticVar.playerContext.GetCurrServerTime().DayOfYear);
+		ConfigDataUnrealSeaSetting p = null;
+		List<ConfigDataUnrealSeaInfo> confList = GetConfList(ref p);
+		int p2 = 0;
 		if (confList == null)
 		{
 			Debug.LogError("SetChapterListCheckedToday confAll==null");
@@ -391,29 +391,29 @@ public static class DunHuangHelper
 		{
 			if (item.DaysSinceFuncOpen > 0)
 			{
-				bool flag = GameStaticVar.gamePlayer._0024PzD(GetActivityInfo()._0024pIe(), item.ID, out _2);
-				if (!GameStaticVar.gamePlayer._0024OzD(item.ID) & flag)
+				bool flag = GameStaticVar.gamePlayer._0024Rae(GetActivityInfo()._0024eke(), item.ID, out p2);
+				if (!GameStaticVar.gamePlayer._0024Qae(item.ID) & flag)
 				{
-					GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_DunHuang, 1002);
-					GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_DunHuang, 1002, item.ID);
+					GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_DunHuang, 1002);
+					GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_DunHuang, 1002, item.ID);
 					return;
 				}
 			}
 		}
-		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_DunHuang, 1002, .EndID);
+		GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_DunHuang, 1002, p.EndID);
 	}
 
 	public static int GetFirstUnlockedLevel()
 	{
-		ConfigDataUnrealSeaSetting  = null;
-		List<ConfigDataUnrealSeaInfo> confList = GetConfList(ref );
-		if ( != null && confList != null && confList.Count > 0)
+		ConfigDataUnrealSeaSetting p = null;
+		List<ConfigDataUnrealSeaInfo> confList = GetConfList(ref p);
+		if (p != null && confList != null && confList.Count > 0)
 		{
 			ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = confList.get_Item(0);
-			int _2 = 0;
+			int p2 = 0;
 			foreach (ConfigDataUnrealSeaInfo item in confList)
 			{
-				if (!GameStaticVar.gamePlayer._0024PzD(GetActivityInfo()._0024pIe(), item.ID, out _2))
+				if (!GameStaticVar.gamePlayer._0024Rae(GetActivityInfo()._0024eke(), item.ID, out p2))
 				{
 					break;
 				}
@@ -424,19 +424,19 @@ public static class DunHuangHelper
 		return 0;
 	}
 
-	public static ConfigDataUnrealSeaInfo GetUnrealSeaInfo(int _1, int _1)
+	public static ConfigDataUnrealSeaInfo GetUnrealSeaInfo(int p1, int p2)
 	{
-		ConfigDataUnrealSeaSetting _2 = null;
-		GetConfList(ref _2);
-		if (_2 == null)
+		ConfigDataUnrealSeaSetting p3 = null;
+		GetConfList(ref p3);
+		if (p3 == null)
 		{
 			Debug.LogError("confSeaSetting=null");
 			return null;
 		}
-		int num = _2.StartID + (_1 - 1);
+		int p4 = p3.StartID + (p2 - 1);
 		try
 		{
-			return ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(num);
+			return ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p4);
 		}
 		catch (Exception ex)
 		{
@@ -445,37 +445,37 @@ public static class DunHuangHelper
 		}
 	}
 
-	public static bool GetIndexByUnrealSeaInfoId(int _1, out int _1, out int _1)
+	public static bool GetIndexByUnrealSeaInfoId(int p1, out int p2, out int p3)
 	{
-		_1 = 1;
-		_1 = 1;
-		ConfigDataUnrealSeaSetting _2 = null;
-		GetConfList(ref _2);
-		if (_2 == null)
+		p2 = 1;
+		p3 = 1;
+		ConfigDataUnrealSeaSetting p4 = null;
+		GetConfList(ref p4);
+		if (p4 == null)
 		{
 			Debug.LogError("confSeaSetting=null");
 			return false;
 		}
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
-		ConfigDataDunHuangUIComplement configDataDunHuangUIComplement = ConfigDataLoader.Instance.GetConfigDataDunHuangUIComplement(_1);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p1);
+		ConfigDataDunHuangUIComplement configDataDunHuangUIComplement = ConfigDataLoader.Instance.GetConfigDataDunHuangUIComplement(p1);
 		if (configDataUnrealSeaInfo == null)
 		{
-			Debug.LogError($"GetConfigDataUnrealSeaInfo = null {_1}");
+			Debug.LogError($"GetConfigDataUnrealSeaInfo = null {p1}");
 			return false;
 		}
 		if (configDataDunHuangUIComplement == null)
 		{
-			Debug.LogError($"GetConfigDataDunHuangUIComplement = null {_1}");
+			Debug.LogError($"GetConfigDataDunHuangUIComplement = null {p1}");
 			return false;
 		}
-		_1 = _1 - _2.StartID + 1;
-		_1 = configDataDunHuangUIComplement.ChpaterIndex;
+		p3 = p1 - p4.StartID + 1;
+		p2 = configDataDunHuangUIComplement.ChpaterIndex;
 		return true;
 	}
 
-	public static ConfigDataDunHuangUIComplement GetDunHuangUIConfig(int _1, int _1)
+	public static ConfigDataDunHuangUIComplement GetDunHuangUIConfig(int p1, int p2)
 	{
-		ConfigDataUnrealSeaInfo unrealSeaInfo = GetUnrealSeaInfo(_1, _1);
+		ConfigDataUnrealSeaInfo unrealSeaInfo = GetUnrealSeaInfo(p1, p2);
 		if (unrealSeaInfo == null)
 		{
 			Debug.LogError("unrealSeaConfig==null");
@@ -490,18 +490,18 @@ public static class DunHuangHelper
 		return configDataDunHuangUIComplement;
 	}
 
-	public static int GetFirstStageIndexByChapterIndex(int _1, out int _1)
+	public static int GetFirstStageIndexByChapterIndex(int p1, out int p2)
 	{
-		_1 = 0;
-		ConfigDataUnrealSeaSetting _2 = null;
-		List<ConfigDataUnrealSeaInfo> confList = GetConfList(ref _2);
+		p2 = 0;
+		ConfigDataUnrealSeaSetting p3 = null;
+		List<ConfigDataUnrealSeaInfo> confList = GetConfList(ref p3);
 		for (int i = 0; i < confList.Count; i++)
 		{
 			int iD = confList.get_Item(i).ID;
 			ConfigDataDunHuangUIComplement configDataDunHuangUIComplement = ConfigDataLoader.Instance.GetConfigDataDunHuangUIComplement(iD);
-			if (configDataDunHuangUIComplement.ChpaterIndex == _1)
+			if (configDataDunHuangUIComplement.ChpaterIndex == p1)
 			{
-				_1 = configDataDunHuangUIComplement.ID;
+				p2 = configDataDunHuangUIComplement.ID;
 				return i + 1;
 			}
 		}
@@ -523,17 +523,17 @@ public static class DunHuangHelper
 		return false;
 	}
 
-	public static bool HasMuralAreaFillColor(int _1)
+	public static bool HasMuralAreaFillColor(int p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024lQD(_1, _1: false, out var _))
+		if (!GameStaticVar.gamePlayer._0024nRD(p1, p2: false, out var _))
 		{
 			return false;
 		}
-		if (!HasFillColorHistory(_1, out var _3))
+		if (!HasFillColorHistory(p1, out var p3))
 		{
 			return false;
 		}
-		foreach (DunHuangMuralRegionInfo item in _3)
+		foreach (DunHuangMuralRegionInfo item in p3)
 		{
 			if (item.CurrentColor.P1 != 255 || item.CurrentColor.P2 != 255 || item.CurrentColor.P3 != 255)
 			{
@@ -543,26 +543,26 @@ public static class DunHuangHelper
 		return false;
 	}
 
-	public static bool HasBigMuralUnlocked(int _1)
+	public static bool HasBigMuralUnlocked(int p1)
 	{
-		foreach (int paint in ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(_1).PaintList)
+		foreach (int paint in ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(p1).PaintList)
 		{
-			if (!GameStaticVar.gamePlayer._0024lQD(paint, _1: false, out var _2))
+			if (!GameStaticVar.gamePlayer._0024nRD(paint, p2: false, out var p2))
 			{
-				DebugUtility._0024qdb("HasBigMuralUnlocked, errCode:{0}", _2);
+				DebugUtility._0024VDb("HasBigMuralUnlocked, errCode:{0}", p2);
 				return false;
 			}
 		}
 		return true;
 	}
 
-	public static bool HasBigMuralUnlockedAndFillColor(int _1)
+	public static bool HasBigMuralUnlockedAndFillColor(int p1)
 	{
-		if (!HasBigMuralUnlocked(_1))
+		if (!HasBigMuralUnlocked(p1))
 		{
 			return false;
 		}
-		foreach (int paint in ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(_1).PaintList)
+		foreach (int paint in ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(p1).PaintList)
 		{
 			if (HasMuralAreaFillColor(paint))
 			{
@@ -572,25 +572,25 @@ public static class DunHuangHelper
 		return false;
 	}
 
-	public static int GetFirstColorId(int _1)
+	public static int GetFirstColorId(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(_1)?.NeedColorInfos.get_Item(0) ?? 0;
+		return ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(p1)?.NeedColorInfos.get_Item(0) ?? 0;
 	}
 
 	public static bool IsAllDunHuangStagesComplete()
 	{
-		ConfigDataUnrealSeaSetting  = null;
-		GetConfList(ref );
-		if ( != null && GameStaticVar.gamePlayer._0024OzD(.EndID))
+		ConfigDataUnrealSeaSetting p = null;
+		GetConfList(ref p);
+		if (p != null && GameStaticVar.gamePlayer._0024Qae(p.EndID))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public static bool HasAnyMuralShared(int _1 = 0)
+	public static bool HasAnyMuralShared(int p1 = 0)
 	{
-		return GameStaticVar.gamePlayer._0024nQD(_1);
+		return GameStaticVar.gamePlayer._0024pRD(p1);
 	}
 
 	public static ConfigDataMailInfo GetDunHuangShareMailInfo()
@@ -601,40 +601,40 @@ public static class DunHuangHelper
 
 	public static int GetDunHuangActivityId()
 	{
-		return GetActivityInfo()?._0024pIe() ?? 0;
+		return GetActivityInfo()?._0024eke() ?? 0;
 	}
 
-	public static List<int> GetMuralInfoIdsByActivity(int _1)
+	public static List<int> GetMuralInfoIdsByActivity(int p1)
 	{
-		if (!(ConfigDataLoader.Instance.GetDunHuangMuralIdsByActivity(_1) is List<int> result))
+		if (!(ConfigDataLoader.Instance.GetDunHuangMuralIdsByActivity(p1) is List<int> result))
 		{
 			return new List<int>();
 		}
 		return result;
 	}
 
-	public static ConfigDataDunHuangMuralPaintInfo GetPaintInfoByAreaIndex(int _1, int _1)
+	public static ConfigDataDunHuangMuralPaintInfo GetPaintInfoByAreaIndex(int p1, int p2)
 	{
-		List<int> muralInfoIdsByActivity = GetMuralInfoIdsByActivity(_1);
-		int num = 0;
-		switch (_1)
+		List<int> muralInfoIdsByActivity = GetMuralInfoIdsByActivity(p1);
+		int p3 = 0;
+		switch (p2)
 		{
 		case 1:
-			num = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(muralInfoIdsByActivity.get_Item(0)).PaintList.get_Item(0);
+			p3 = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(muralInfoIdsByActivity.get_Item(0)).PaintList.get_Item(0);
 			break;
 		case 2:
-			num = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(muralInfoIdsByActivity.get_Item(0)).PaintList.get_Item(1);
+			p3 = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(muralInfoIdsByActivity.get_Item(0)).PaintList.get_Item(1);
 			break;
 		case 3:
-			num = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(muralInfoIdsByActivity.get_Item(1)).PaintList.get_Item(0);
+			p3 = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(muralInfoIdsByActivity.get_Item(1)).PaintList.get_Item(0);
 			break;
 		case 4:
-			num = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(muralInfoIdsByActivity.get_Item(1)).PaintList.get_Item(1);
+			p3 = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(muralInfoIdsByActivity.get_Item(1)).PaintList.get_Item(1);
 			break;
 		case 5:
-			num = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(muralInfoIdsByActivity.get_Item(2)).PaintList.get_Item(0);
+			p3 = ConfigDataLoader.Instance.GetConfigDataDunHuangMuralInfo(muralInfoIdsByActivity.get_Item(2)).PaintList.get_Item(0);
 			break;
 		}
-		return ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(num);
+		return ConfigDataLoader.Instance.GetConfigDataDunHuangMuralPaintInfo(p3);
 	}
 }

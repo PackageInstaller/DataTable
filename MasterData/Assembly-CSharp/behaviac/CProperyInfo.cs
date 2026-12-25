@@ -9,30 +9,30 @@ public class CProperyInfo : CMemberBase
 
 	public override Type MemberType => _0024Re.PropertyType;
 
-	private static MethodInfo _0024aC(PropertyInfo _1)
+	private static MethodInfo _0024aC(PropertyInfo p1)
 	{
-		return _1.GetGetMethod();
+		return p1.GetGetMethod();
 	}
 
-	private static MethodInfo _0024AC(PropertyInfo _1)
+	private static MethodInfo _0024AC(PropertyInfo p1)
 	{
-		return _1.GetSetMethod();
+		return p1.GetSetMethod();
 	}
 
-	public CProperyInfo(PropertyInfo _1, MemberMetaInfoAttribute _1)
-		: base(_1.Name, _1)
+	public CProperyInfo(PropertyInfo p1, MemberMetaInfoAttribute p2)
+		: base(p1.Name, p2)
 	{
-		_0024Re = _1;
+		_0024Re = p1;
 	}
 
-	public override string _0024iYc()
+	public override string _0024dZc()
 	{
 		return _0024Re.DeclaringType.FullName;
 	}
 
-	public override object _0024kYc(object _1)
+	public override object _0024fZc(object p1)
 	{
-		if (_0024HYc())
+		if (_0024CZc())
 		{
 			MethodInfo methodInfo = _0024aC(_0024Re);
 			if (methodInfo != null)
@@ -45,18 +45,18 @@ public class CProperyInfo : CMemberBase
 			MethodInfo methodInfo2 = _0024aC(_0024Re);
 			if (methodInfo2 != null)
 			{
-				return methodInfo2.Invoke(_1, null);
+				return methodInfo2.Invoke(p1, null);
 			}
 		}
 		return null;
 	}
 
-	public override void _0024KYc(object _1, object _1)
+	public override void _0024FZc(object p1, object p2)
 	{
 		MethodInfo methodInfo = _0024AC(_0024Re);
 		if (!(methodInfo == null))
 		{
-			methodInfo.Invoke(_1, new object[1] { _1 });
+			methodInfo.Invoke(p1, new object[1] { p2 });
 		}
 	}
 }

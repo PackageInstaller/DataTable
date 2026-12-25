@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IProgressRewardDataContainerBase
 {
-	List<int> _0024eEE(int _1);
+	List<int> _0024UFE(int p1);
 
-	void _0024EEE(int _1, int _1);
+	void _0024vFE(int p1, int p2);
 
-	Dictionary<int, ProgressRewardInfo> _0024fEE();
+	Dictionary<int, ProgressRewardInfo> _0024VFE();
 
-	void _0024FEE(int _1);
+	void _0024wFE(int p1);
 }

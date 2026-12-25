@@ -4,66 +4,66 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class FaBaoChallengeDataContainerBase : IFaBaoChallengeDataContainerBase
 {
-	private FaBaoChallengeDataSectionBase _0024Bsb;
+	private FaBaoChallengeDataSectionBase _0024ysb;
 
-	public virtual void _0024iED(FaBaoChallengeDataSectionBase _1)
+	public virtual void _0024kFD(FaBaoChallengeDataSectionBase p1)
 	{
-		_0024Bsb = _1;
+		_0024ysb = p1;
 	}
 
-	public List<FaBaoChallengeDifficultyInfo> _0024sXe()
+	public List<FaBaoChallengeDifficultyInfo> _0024hze()
 	{
-		return _0024Bsb.DifficultyInfos;
+		return _0024ysb.DifficultyInfos;
 	}
 
-	public FaBaoChallengeDifficultyInfo _0024SXe(int _1)
+	public FaBaoChallengeDifficultyInfo _0024Hze(int p1)
 	{
-		if (_0024Bsb.DifficultyInfos == null || _0024Bsb.DifficultyInfos.Count == 0)
+		if (_0024ysb.DifficultyInfos == null || _0024ysb.DifficultyInfos.Count == 0)
 		{
 			return null;
 		}
-		return _0024Bsb.DifficultyInfos.Find((FaBaoChallengeDifficultyInfo faBaoChallengeDifficultyInfo) => faBaoChallengeDifficultyInfo.LevelDifficulty == _1);
+		return _0024ysb.DifficultyInfos.Find((FaBaoChallengeDifficultyInfo faBaoChallengeDifficultyInfo) => faBaoChallengeDifficultyInfo.LevelDifficulty == p1);
 	}
 
-	public void _0024tXe(FaBaoChallengeDifficultyInfo _1)
+	public void _0024ize(FaBaoChallengeDifficultyInfo p1)
 	{
-		_0024Bsb.DifficultyInfos.Add(_1);
-		_0024Bsb._0024uGd();
+		_0024ysb.DifficultyInfos.Add(p1);
+		_0024ysb._0024wHd();
 	}
 
-	public void _0024TXe()
+	public void _0024Ize()
 	{
-		_0024Bsb.DifficultyInfos.Clear();
-		_0024Bsb._0024uGd();
+		_0024ysb.DifficultyInfos.Clear();
+		_0024ysb._0024wHd();
 	}
 
-	public int _0024uXe(int _1)
+	public int _0024jze(int p1)
 	{
-		return _0024SXe(_1)?.HighestNumber ?? 0;
+		return _0024Hze(p1)?.HighestNumber ?? 0;
 	}
 
-	public void _0024UXe(int _1, int _1)
+	public void _0024Jze(int p1, int p2)
 	{
-		FaBaoChallengeDifficultyInfo faBaoChallengeDifficultyInfo = _0024SXe(_1);
+		FaBaoChallengeDifficultyInfo faBaoChallengeDifficultyInfo = _0024Hze(p1);
 		if (faBaoChallengeDifficultyInfo != null)
 		{
-			faBaoChallengeDifficultyInfo.HighestNumber = _1;
-			_0024Bsb._0024uGd();
+			faBaoChallengeDifficultyInfo.HighestNumber = p2;
+			_0024ysb._0024wHd();
 		}
 	}
 
-	public int _0024vXe(int _1)
+	public int _0024kze(int p1)
 	{
-		return _0024SXe(_1)?.FaBaoLevel ?? 0;
+		return _0024Hze(p1)?.FaBaoLevel ?? 0;
 	}
 
-	public void _0024VXe(int _1, int _1)
+	public void _0024Kze(int p1, int p2)
 	{
-		FaBaoChallengeDifficultyInfo faBaoChallengeDifficultyInfo = _0024SXe(_1);
+		FaBaoChallengeDifficultyInfo faBaoChallengeDifficultyInfo = _0024Hze(p1);
 		if (faBaoChallengeDifficultyInfo != null)
 		{
-			faBaoChallengeDifficultyInfo.FaBaoLevel = _1;
-			_0024Bsb._0024uGd();
+			faBaoChallengeDifficultyInfo.FaBaoLevel = p2;
+			_0024ysb._0024wHd();
 		}
 	}
 }

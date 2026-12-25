@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 public class FishScoreInfo
 {
 	[CompilerGenerated]
-	private string _0024CFA;
+	private string _0024UFA;
 
 	[CompilerGenerated]
-	private string _0024dFA;
+	private string _0024vFA;
 
 	[CompilerGenerated]
-	private int _0024DFA;
+	private int _0024VFA;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024CFA;
+			return _0024UFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024CFA = value;
+			_0024UFA = value;
 		}
 	}
 
@@ -32,12 +32,12 @@ public class FishScoreInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024dFA;
+			return _0024vFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dFA = value;
+			_0024vFA = value;
 		}
 	}
 
@@ -46,12 +46,12 @@ public class FishScoreInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024DFA;
+			return _0024VFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DFA = value;
+			_0024VFA = value;
 		}
 	}
 }

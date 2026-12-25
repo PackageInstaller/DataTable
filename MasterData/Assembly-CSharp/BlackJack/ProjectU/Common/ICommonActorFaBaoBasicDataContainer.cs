@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorFaBaoBasicDataContainer
 {
-	ConfigDataFaBaoInfo _0024esC();
+	ConfigDataFaBaoInfo _0024CtC();
 
-	int _0024EsC();
+	int _0024dtC();
 
-	bool _0024fsC();
+	bool _0024DtC();
 }

@@ -21,57 +21,57 @@ public class TaiWuMapRoleMoveLineComponent : TaiWuMapComponentBase
 
 	private readonly List<Vector3> m_pathLinePositions = new List<Vector3>();
 
-	public override void Init(TaiWuMapLayerBase _1)
+	public override void Init(TaiWuMapLayerBase p1)
 	{
-		base.Init(_1);
-		m_roleRoot = ((_1 != null) ? _1.RolesRoot : null);
+		base.Init(p1);
+		m_roleRoot = ((p1 != null) ? p1.RolesRoot : null);
 		RectTransform rectTransform = TaiWuUnrealSeaUIUtility.FindRectTransform(TaiWuUnrealSeaUIUtility.FindRectTransform(m_roleRoot, "Lines"), "Line");
 		m_lineGraphic = ((rectTransform != null) ? rectTransform.GetComponent<TaiWuMapMoveLineBodyGraphic>() : null);
 		if (m_lineGraphic != null)
 		{
 			m_lineGraphic.ClearPath();
-			m_lineGraphic.gameObject.SetActiveSafely(_1: false);
+			m_lineGraphic.gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
-	public bool ShowPath(IList<Vector2Int> _1, TaiWuRoleGridMover.TryGetGridPositionDelegate _1)
+	public bool ShowPath(IList<Vector2Int> p1, TaiWuRoleGridMover.TryGetGridPositionDelegate p2)
 	{
 		ClearPath();
-		if (m_roleRoot == null || m_lineGraphic == null || _1 == null || _1.Count <= 1 || _1 == null)
+		if (m_roleRoot == null || m_lineGraphic == null || p1 == null || p1.Count <= 1 || p2 == null)
 		{
 			return false;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			if (!_1(_1.get_Item(i), out var _2))
+			if (!p2(p1.get_Item(i), out var p3))
 			{
 				ClearPath();
 				return false;
 			}
-			m_pathLinePositions.Add(RoleLocalToLineLocal(_2));
-			m_pathGrids.Add(_1.get_Item(i));
+			m_pathLinePositions.Add(RoleLocalToLineLocal(p3));
+			m_pathGrids.Add(p1.get_Item(i));
 		}
 		m_activePointIndex = 0;
 		m_hasPath = m_pathLinePositions.Count > 1;
 		if (m_hasPath)
 		{
-			m_lineGraphic.gameObject.SetActiveSafely(_1: true);
+			m_lineGraphic.gameObject.SetActiveSafely(p2: true);
 			m_lineGraphic.SetPath(m_pathLinePositions, m_activePointIndex, m_pathLinePositions.get_Item(m_activePointIndex));
 		}
 		return m_hasPath;
 	}
 
-	public void UpdateLineHead(Vector3 _1)
+	public void UpdateLineHead(Vector3 p1)
 	{
 		if (m_hasPath && !(m_lineGraphic == null) && m_activePointIndex >= 0 && m_activePointIndex + 1 < m_pathLinePositions.Count)
 		{
-			m_lineGraphic.SetLineHead(RoleLocalToLineLocal(_1));
+			m_lineGraphic.SetLineHead(RoleLocalToLineLocal(p1));
 		}
 	}
 
-	public void ConsumeReachedGrid(Vector2Int _1, Vector3 _1)
+	public void ConsumeReachedGrid(Vector2Int p1, Vector3 p2)
 	{
-		if (m_hasPath && !(m_lineGraphic == null) && m_activePointIndex >= 0 && m_activePointIndex + 1 < m_pathGrids.Count && !(m_pathGrids.get_Item(m_activePointIndex + 1) != _1))
+		if (m_hasPath && !(m_lineGraphic == null) && m_activePointIndex >= 0 && m_activePointIndex + 1 < m_pathGrids.Count && !(m_pathGrids.get_Item(m_activePointIndex + 1) != p1))
 		{
 			m_activePointIndex++;
 			if (m_activePointIndex >= m_pathLinePositions.Count - 1)
@@ -80,7 +80,7 @@ public class TaiWuMapRoleMoveLineComponent : TaiWuMapComponentBase
 			}
 			else
 			{
-				m_lineGraphic.SetPath(m_pathLinePositions, m_activePointIndex, RoleLocalToLineLocal(_1));
+				m_lineGraphic.SetPath(m_pathLinePositions, m_activePointIndex, RoleLocalToLineLocal(p2));
 			}
 		}
 	}
@@ -90,7 +90,7 @@ public class TaiWuMapRoleMoveLineComponent : TaiWuMapComponentBase
 		if (m_lineGraphic != null)
 		{
 			m_lineGraphic.ClearPath();
-			m_lineGraphic.gameObject.SetActiveSafely(_1: false);
+			m_lineGraphic.gameObject.SetActiveSafely(p2: false);
 		}
 		m_pathGrids.Clear();
 		m_pathLinePositions.Clear();
@@ -103,8 +103,8 @@ public class TaiWuMapRoleMoveLineComponent : TaiWuMapComponentBase
 		ClearPath();
 	}
 
-	private Vector3 RoleLocalToLineLocal(Vector3 _1)
+	private Vector3 RoleLocalToLineLocal(Vector3 p1)
 	{
-		return _1;
+		return p1;
 	}
 }

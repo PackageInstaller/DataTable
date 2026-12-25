@@ -31,20 +31,20 @@ public class FaBaoSkillIconUIController : UIControllerBase
 	[AutoBind("./NumberGroup/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_text;
 
-	public static FaBaoSkillIconUIController CreateIcon(Transform _1)
+	public static FaBaoSkillIconUIController CreateIcon(Transform p1)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_faBaoSkillIconPrefab), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_faBaoSkillIconPrefab), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		return GameObjectUtility.AddControllerToGameObject<FaBaoSkillIconUIController>(gameObject);
 	}
 
-	public void ShowIcon(IFaBaoActor _1)
+	public void ShowIcon(IFaBaoActor p1)
 	{
-		m_faBaoActor = _1;
-		ConfigDataFaBaoInfo configDataFaBaoInfo = _1._0024Dpd();
-		int num = ((_1._0024sNC() <= 0) ? 1 : _1._0024sNC());
-		ConfigDataFaBaoLevelInfo levelInfo = configDataFaBaoInfo.GetLevelInfo(num);
+		m_faBaoActor = p1;
+		ConfigDataFaBaoInfo configDataFaBaoInfo = p1._0024Fqd();
+		int p2 = ((p1._0024QOC() <= 0) ? 1 : p1._0024QOC());
+		ConfigDataFaBaoLevelInfo levelInfo = configDataFaBaoInfo.GetLevelInfo(p2);
 		m_skillInfo = levelInfo.SkillInfo;
 		m_faBaoSkillExt = levelInfo.FaBaoSkillExt;
 		ShowInternal();
@@ -67,7 +67,7 @@ public class FaBaoSkillIconUIController : UIControllerBase
 	{
 		if (EventOnClick != null)
 		{
-			EventOnClick(m_faBaoActor._0024Dpd());
+			EventOnClick(m_faBaoActor._0024Fqd());
 		}
 	}
 }

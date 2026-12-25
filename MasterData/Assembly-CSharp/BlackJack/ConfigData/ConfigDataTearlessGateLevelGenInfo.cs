@@ -73,13 +73,13 @@ public sealed class ConfigDataTearlessGateLevelGenInfo : IMessage<ConfigDataTear
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateLevelGenInfo(ConfigDataTearlessGateLevelGenInfo _1)
+	public ConfigDataTearlessGateLevelGenInfo(ConfigDataTearlessGateLevelGenInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroundId_ = _1.GroundId_;
-		GridMaterial_ = _1.GridMaterial_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroundId_ = p1.GroundId_;
+		GridMaterial_ = p1.GridMaterial_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -89,35 +89,35 @@ public sealed class ConfigDataTearlessGateLevelGenInfo : IMessage<ConfigDataTear
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateLevelGenInfo);
+		return Equals(p1 as ConfigDataTearlessGateLevelGenInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateLevelGenInfo _1)
+	public bool Equals(ConfigDataTearlessGateLevelGenInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroundId != _1.GroundId)
+		if (GroundId != p1.GroundId)
 		{
 			return false;
 		}
-		if (!GridMaterial_.Equals(_1.GridMaterial_))
+		if (!GridMaterial_.Equals(p1.GridMaterial_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -147,22 +147,22 @@ public sealed class ConfigDataTearlessGateLevelGenInfo : IMessage<ConfigDataTear
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroundId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroundId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroundId);
 		}
-		GridMaterial_.WriteTo(_1, _repeated_GridMaterial_codec);
+		GridMaterial_.WriteTo(p1, _repeated_GridMaterial_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -187,24 +187,24 @@ public sealed class ConfigDataTearlessGateLevelGenInfo : IMessage<ConfigDataTear
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateLevelGenInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateLevelGenInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.GroundId != 0)
+		if (p1.GroundId != 0)
 		{
-			GroundId = _1.GroundId;
+			GroundId = p1.GroundId;
 		}
 		if (GridMaterial_ == CommonFields.DefaultGridMatInfos)
 		{
 			GridMaterial_ = CommonFields.TempGridMatInfos;
-			GridMaterial_.Add(_1.GridMaterial_);
+			GridMaterial_.Add(p1.GridMaterial_);
 			if (GridMaterial_.Count != 0)
 			{
 				CommonFields.TempGridMatInfos = new RepeatedField<GridMatInfo>();
@@ -216,33 +216,33 @@ public sealed class ConfigDataTearlessGateLevelGenInfo : IMessage<ConfigDataTear
 		}
 		else
 		{
-			GridMaterial_.Add(_1.GridMaterial_);
+			GridMaterial_.Add(p1.GridMaterial_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroundId = _1.ReadInt32();
+				GroundId = p1.ReadInt32();
 				break;
 			case 34u:
 				if (GridMaterial_ == CommonFields.DefaultGridMatInfos)
 				{
 					GridMaterial_ = CommonFields.TempGridMatInfos;
-					GridMaterial_.AddEntriesFrom(_1, _repeated_GridMaterial_codec);
+					GridMaterial_.AddEntriesFrom(p1, _repeated_GridMaterial_codec);
 					if (GridMaterial_.Count != 0)
 					{
 						CommonFields.TempGridMatInfos = new RepeatedField<GridMatInfo>();
@@ -254,7 +254,7 @@ public sealed class ConfigDataTearlessGateLevelGenInfo : IMessage<ConfigDataTear
 				}
 				else
 				{
-					GridMaterial_.AddEntriesFrom(_1, _repeated_GridMaterial_codec);
+					GridMaterial_.AddEntriesFrom(p1, _repeated_GridMaterial_codec);
 				}
 				break;
 			}

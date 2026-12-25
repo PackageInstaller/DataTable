@@ -54,12 +54,12 @@ public sealed class ExchangeStoreDataSectionNtf : IMessage<ExchangeStoreDataSect
 	}
 
 	[DebuggerNonUserCode]
-	public ExchangeStoreDataSectionNtf(ExchangeStoreDataSectionNtf _1)
+	public ExchangeStoreDataSectionNtf(ExchangeStoreDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		ExchangeStores_ = _1.ExchangeStores_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		ExchangeStores_ = p1.ExchangeStores_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ExchangeStoreDataSectionNtf : IMessage<ExchangeStoreDataSect
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ExchangeStoreDataSectionNtf);
+		return Equals(p1 as ExchangeStoreDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ExchangeStoreDataSectionNtf _1)
+	public bool Equals(ExchangeStoreDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!ExchangeStores_.Equals(_1.ExchangeStores_))
+		if (!ExchangeStores_.Equals(p1.ExchangeStores_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ExchangeStoreDataSectionNtf : IMessage<ExchangeStoreDataSect
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		ExchangeStores_.WriteTo(_1, _repeated_ExchangeStores_codec);
+		ExchangeStores_.WriteTo(p1, _repeated_ExchangeStores_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ExchangeStoreDataSectionNtf : IMessage<ExchangeStoreDataSect
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ExchangeStoreDataSectionNtf _1)
+	public void MergeFrom(ExchangeStoreDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			ExchangeStores_.Add(_1.ExchangeStores_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ExchangeStores_.Add(p1.ExchangeStores_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				ExchangeStores_.AddEntriesFrom(_1, _repeated_ExchangeStores_codec);
+				ExchangeStores_.AddEntriesFrom(p1, _repeated_ExchangeStores_codec);
 				break;
 			}
 		}

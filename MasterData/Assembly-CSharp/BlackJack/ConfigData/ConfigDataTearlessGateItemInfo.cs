@@ -308,7 +308,7 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public string FieldStrKey
@@ -323,7 +323,7 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 		}
 	}
 
-	public string Field => ConfigDataUtils._0024MGb(FieldStrKey);
+	public string Field => ConfigDataUtils._0024Shb(FieldStrKey);
 
 	[DebuggerNonUserCode]
 	public string FieldTipStrKey
@@ -338,7 +338,7 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 		}
 	}
 
-	public string FieldTip => ConfigDataUtils._0024MGb(FieldTipStrKey);
+	public string FieldTip => ConfigDataUtils._0024Shb(FieldTipStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTearlessGateItemInfo()
@@ -346,30 +346,30 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTearlessGateItemInfo(ConfigDataTearlessGateItemInfo _1)
+	public ConfigDataTearlessGateItemInfo(ConfigDataTearlessGateItemInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ItemType_ = _1.ItemType_;
-		Sign_ = _1.Sign_;
-		IsRepeat_ = _1.IsRepeat_;
-		Effects_ = _1.Effects_.Clone();
-		Reward_ = _1.Reward_;
-		IsMustHit_ = _1.IsMustHit_;
-		Efxld_ = _1.Efxld_;
-		MaxCount_ = _1.MaxCount_;
-		RecycleExchangeItems_ = _1.RecycleExchangeItems_.Clone();
-		ShowEffectBufs_ = _1.ShowEffectBufs_.Clone();
-		IsMultiple_ = _1.IsMultiple_;
-		Functionicon_ = _1.Functionicon_;
-		Typeicon_ = _1.Typeicon_;
-		ShowPropertiesList_ = _1.ShowPropertiesList_.Clone();
-		Score_ = _1.Score_;
-		Sound_ = _1.Sound_;
-		DescStrKey_ = _1.DescStrKey_;
-		FieldStrKey_ = _1.FieldStrKey_;
-		FieldTipStrKey_ = _1.FieldTipStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ItemType_ = p1.ItemType_;
+		Sign_ = p1.Sign_;
+		IsRepeat_ = p1.IsRepeat_;
+		Effects_ = p1.Effects_.Clone();
+		Reward_ = p1.Reward_;
+		IsMustHit_ = p1.IsMustHit_;
+		Efxld_ = p1.Efxld_;
+		MaxCount_ = p1.MaxCount_;
+		RecycleExchangeItems_ = p1.RecycleExchangeItems_.Clone();
+		ShowEffectBufs_ = p1.ShowEffectBufs_.Clone();
+		IsMultiple_ = p1.IsMultiple_;
+		Functionicon_ = p1.Functionicon_;
+		Typeicon_ = p1.Typeicon_;
+		ShowPropertiesList_ = p1.ShowPropertiesList_.Clone();
+		Score_ = p1.Score_;
+		Sound_ = p1.Sound_;
+		DescStrKey_ = p1.DescStrKey_;
+		FieldStrKey_ = p1.FieldStrKey_;
+		FieldTipStrKey_ = p1.FieldTipStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -379,103 +379,103 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTearlessGateItemInfo);
+		return Equals(p1 as ConfigDataTearlessGateItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTearlessGateItemInfo _1)
+	public bool Equals(ConfigDataTearlessGateItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ItemType != _1.ItemType)
+		if (ItemType != p1.ItemType)
 		{
 			return false;
 		}
-		if (Sign != _1.Sign)
+		if (Sign != p1.Sign)
 		{
 			return false;
 		}
-		if (IsRepeat != _1.IsRepeat)
+		if (IsRepeat != p1.IsRepeat)
 		{
 			return false;
 		}
-		if (!Effects_.Equals(_1.Effects_))
+		if (!Effects_.Equals(p1.Effects_))
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (IsMustHit != _1.IsMustHit)
+		if (IsMustHit != p1.IsMustHit)
 		{
 			return false;
 		}
-		if (Efxld != _1.Efxld)
+		if (Efxld != p1.Efxld)
 		{
 			return false;
 		}
-		if (MaxCount != _1.MaxCount)
+		if (MaxCount != p1.MaxCount)
 		{
 			return false;
 		}
-		if (!RecycleExchangeItems_.Equals(_1.RecycleExchangeItems_))
+		if (!RecycleExchangeItems_.Equals(p1.RecycleExchangeItems_))
 		{
 			return false;
 		}
-		if (!ShowEffectBufs_.Equals(_1.ShowEffectBufs_))
+		if (!ShowEffectBufs_.Equals(p1.ShowEffectBufs_))
 		{
 			return false;
 		}
-		if (IsMultiple != _1.IsMultiple)
+		if (IsMultiple != p1.IsMultiple)
 		{
 			return false;
 		}
-		if (Functionicon != _1.Functionicon)
+		if (Functionicon != p1.Functionicon)
 		{
 			return false;
 		}
-		if (Typeicon != _1.Typeicon)
+		if (Typeicon != p1.Typeicon)
 		{
 			return false;
 		}
-		if (!ShowPropertiesList_.Equals(_1.ShowPropertiesList_))
+		if (!ShowPropertiesList_.Equals(p1.ShowPropertiesList_))
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (Sound != _1.Sound)
+		if (Sound != p1.Sound)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		if (FieldStrKey != _1.FieldStrKey)
+		if (FieldStrKey != p1.FieldStrKey)
 		{
 			return false;
 		}
-		if (FieldTipStrKey != _1.FieldTipStrKey)
+		if (FieldTipStrKey != p1.FieldTipStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -564,95 +564,95 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ItemType != TearlessGateItemType.TearlessGateItemType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)ItemType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)ItemType);
 		}
 		if (Sign != ActorSign.ActorSign_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)Sign);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)Sign);
 		}
 		if (IsRepeat)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsRepeat);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsRepeat);
 		}
-		Effects_.WriteTo(_1, _repeated_Effects_codec);
+		Effects_.WriteTo(p1, _repeated_Effects_codec);
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Reward);
 		}
 		if (IsMustHit)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(IsMustHit);
+			p1.WriteRawTag(64);
+			p1.WriteBool(IsMustHit);
 		}
 		if (Efxld != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(Efxld);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(Efxld);
 		}
 		if (MaxCount != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(MaxCount);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(MaxCount);
 		}
-		RecycleExchangeItems_.WriteTo(_1, _repeated_RecycleExchangeItems_codec);
-		ShowEffectBufs_.WriteTo(_1, _repeated_ShowEffectBufs_codec);
+		RecycleExchangeItems_.WriteTo(p1, _repeated_RecycleExchangeItems_codec);
+		ShowEffectBufs_.WriteTo(p1, _repeated_ShowEffectBufs_codec);
 		if (IsMultiple)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteBool(IsMultiple);
+			p1.WriteRawTag(104);
+			p1.WriteBool(IsMultiple);
 		}
 		if (Functionicon.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(Functionicon);
+			p1.WriteRawTag(114);
+			p1.WriteString(Functionicon);
 		}
 		if (Typeicon.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(Typeicon);
+			p1.WriteRawTag(122);
+			p1.WriteString(Typeicon);
 		}
-		ShowPropertiesList_.WriteTo(_1, _repeated_ShowPropertiesList_codec);
+		ShowPropertiesList_.WriteTo(p1, _repeated_ShowPropertiesList_codec);
 		if (Score != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(Score);
 		}
 		if (Sound.Length != 0)
 		{
-			_1.WriteRawTag(146, 1);
-			_1.WriteString(Sound);
+			p1.WriteRawTag(146, 1);
+			p1.WriteString(Sound);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(154, 1);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(154, 1);
+			p1.WriteString(DescStrKey);
 		}
 		if (FieldStrKey.Length != 0)
 		{
-			_1.WriteRawTag(162, 1);
-			_1.WriteString(FieldStrKey);
+			p1.WriteRawTag(162, 1);
+			p1.WriteString(FieldStrKey);
 		}
 		if (FieldTipStrKey.Length != 0)
 		{
-			_1.WriteRawTag(170, 1);
-			_1.WriteString(FieldTipStrKey);
+			p1.WriteRawTag(170, 1);
+			p1.WriteString(FieldTipStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -736,32 +736,32 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTearlessGateItemInfo _1)
+	public void MergeFrom(ConfigDataTearlessGateItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ItemType != TearlessGateItemType.TearlessGateItemType_None)
+		if (p1.ItemType != TearlessGateItemType.TearlessGateItemType_None)
 		{
-			ItemType = _1.ItemType;
+			ItemType = p1.ItemType;
 		}
-		if (_1.Sign != ActorSign.ActorSign_Unknow)
+		if (p1.Sign != ActorSign.ActorSign_Unknow)
 		{
-			Sign = _1.Sign;
+			Sign = p1.Sign;
 		}
-		if (_1.IsRepeat)
+		if (p1.IsRepeat)
 		{
-			IsRepeat = _1.IsRepeat;
+			IsRepeat = p1.IsRepeat;
 		}
 		if (Effects_ == CommonFields.DefaultInts)
 		{
 			Effects_ = CommonFields.TempInts;
-			Effects_.Add(_1.Effects_);
+			Effects_.Add(p1.Effects_);
 			if (Effects_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -773,28 +773,28 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 		}
 		else
 		{
-			Effects_.Add(_1.Effects_);
+			Effects_.Add(p1.Effects_);
 		}
-		if (_1.Reward != 0)
+		if (p1.Reward != 0)
 		{
-			Reward = _1.Reward;
+			Reward = p1.Reward;
 		}
-		if (_1.IsMustHit)
+		if (p1.IsMustHit)
 		{
-			IsMustHit = _1.IsMustHit;
+			IsMustHit = p1.IsMustHit;
 		}
-		if (_1.Efxld != 0)
+		if (p1.Efxld != 0)
 		{
-			Efxld = _1.Efxld;
+			Efxld = p1.Efxld;
 		}
-		if (_1.MaxCount != 0)
+		if (p1.MaxCount != 0)
 		{
-			MaxCount = _1.MaxCount;
+			MaxCount = p1.MaxCount;
 		}
 		if (RecycleExchangeItems_ == CommonFields.DefaultItemInfos)
 		{
 			RecycleExchangeItems_ = CommonFields.TempItemInfos;
-			RecycleExchangeItems_.Add(_1.RecycleExchangeItems_);
+			RecycleExchangeItems_.Add(p1.RecycleExchangeItems_);
 			if (RecycleExchangeItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -806,12 +806,12 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 		}
 		else
 		{
-			RecycleExchangeItems_.Add(_1.RecycleExchangeItems_);
+			RecycleExchangeItems_.Add(p1.RecycleExchangeItems_);
 		}
 		if (ShowEffectBufs_ == CommonFields.DefaultInts)
 		{
 			ShowEffectBufs_ = CommonFields.TempInts;
-			ShowEffectBufs_.Add(_1.ShowEffectBufs_);
+			ShowEffectBufs_.Add(p1.ShowEffectBufs_);
 			if (ShowEffectBufs_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -823,24 +823,24 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 		}
 		else
 		{
-			ShowEffectBufs_.Add(_1.ShowEffectBufs_);
+			ShowEffectBufs_.Add(p1.ShowEffectBufs_);
 		}
-		if (_1.IsMultiple)
+		if (p1.IsMultiple)
 		{
-			IsMultiple = _1.IsMultiple;
+			IsMultiple = p1.IsMultiple;
 		}
-		if (_1.Functionicon.Length != 0)
+		if (p1.Functionicon.Length != 0)
 		{
-			Functionicon = _1.Functionicon;
+			Functionicon = p1.Functionicon;
 		}
-		if (_1.Typeicon.Length != 0)
+		if (p1.Typeicon.Length != 0)
 		{
-			Typeicon = _1.Typeicon;
+			Typeicon = p1.Typeicon;
 		}
 		if (ShowPropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 		{
 			ShowPropertiesList_ = CommonFields.TempCommonPropertyInfos;
-			ShowPropertiesList_.Add(_1.ShowPropertiesList_);
+			ShowPropertiesList_.Add(p1.ShowPropertiesList_);
 			if (ShowPropertiesList_.Count != 0)
 			{
 				CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -852,60 +852,60 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 		}
 		else
 		{
-			ShowPropertiesList_.Add(_1.ShowPropertiesList_);
+			ShowPropertiesList_.Add(p1.ShowPropertiesList_);
 		}
-		if (_1.Score != 0)
+		if (p1.Score != 0)
 		{
-			Score = _1.Score;
+			Score = p1.Score;
 		}
-		if (_1.Sound.Length != 0)
+		if (p1.Sound.Length != 0)
 		{
-			Sound = _1.Sound;
+			Sound = p1.Sound;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		if (_1.FieldStrKey.Length != 0)
+		if (p1.FieldStrKey.Length != 0)
 		{
-			FieldStrKey = _1.FieldStrKey;
+			FieldStrKey = p1.FieldStrKey;
 		}
-		if (_1.FieldTipStrKey.Length != 0)
+		if (p1.FieldTipStrKey.Length != 0)
 		{
-			FieldTipStrKey = _1.FieldTipStrKey;
+			FieldTipStrKey = p1.FieldTipStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ItemType_ = (TearlessGateItemType)_1.ReadEnum();
+				ItemType_ = (TearlessGateItemType)p1.ReadEnum();
 				break;
 			case 32u:
-				Sign_ = (ActorSign)_1.ReadEnum();
+				Sign_ = (ActorSign)p1.ReadEnum();
 				break;
 			case 40u:
-				IsRepeat = _1.ReadBool();
+				IsRepeat = p1.ReadBool();
 				break;
 			case 48u:
 			case 50u:
 				if (Effects_ == CommonFields.DefaultInts)
 				{
 					Effects_ = CommonFields.TempInts;
-					Effects_.AddEntriesFrom(_1, _repeated_Effects_codec);
+					Effects_.AddEntriesFrom(p1, _repeated_Effects_codec);
 					if (Effects_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -917,26 +917,26 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 				}
 				else
 				{
-					Effects_.AddEntriesFrom(_1, _repeated_Effects_codec);
+					Effects_.AddEntriesFrom(p1, _repeated_Effects_codec);
 				}
 				break;
 			case 56u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 64u:
-				IsMustHit = _1.ReadBool();
+				IsMustHit = p1.ReadBool();
 				break;
 			case 72u:
-				Efxld = _1.ReadInt32();
+				Efxld = p1.ReadInt32();
 				break;
 			case 80u:
-				MaxCount = _1.ReadInt32();
+				MaxCount = p1.ReadInt32();
 				break;
 			case 90u:
 				if (RecycleExchangeItems_ == CommonFields.DefaultItemInfos)
 				{
 					RecycleExchangeItems_ = CommonFields.TempItemInfos;
-					RecycleExchangeItems_.AddEntriesFrom(_1, _repeated_RecycleExchangeItems_codec);
+					RecycleExchangeItems_.AddEntriesFrom(p1, _repeated_RecycleExchangeItems_codec);
 					if (RecycleExchangeItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -948,7 +948,7 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 				}
 				else
 				{
-					RecycleExchangeItems_.AddEntriesFrom(_1, _repeated_RecycleExchangeItems_codec);
+					RecycleExchangeItems_.AddEntriesFrom(p1, _repeated_RecycleExchangeItems_codec);
 				}
 				break;
 			case 96u:
@@ -956,7 +956,7 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 				if (ShowEffectBufs_ == CommonFields.DefaultInts)
 				{
 					ShowEffectBufs_ = CommonFields.TempInts;
-					ShowEffectBufs_.AddEntriesFrom(_1, _repeated_ShowEffectBufs_codec);
+					ShowEffectBufs_.AddEntriesFrom(p1, _repeated_ShowEffectBufs_codec);
 					if (ShowEffectBufs_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -968,23 +968,23 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 				}
 				else
 				{
-					ShowEffectBufs_.AddEntriesFrom(_1, _repeated_ShowEffectBufs_codec);
+					ShowEffectBufs_.AddEntriesFrom(p1, _repeated_ShowEffectBufs_codec);
 				}
 				break;
 			case 104u:
-				IsMultiple = _1.ReadBool();
+				IsMultiple = p1.ReadBool();
 				break;
 			case 114u:
-				Functionicon = string.Intern(_1.ReadString());
+				Functionicon = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				Typeicon = string.Intern(_1.ReadString());
+				Typeicon = string.Intern(p1.ReadString());
 				break;
 			case 130u:
 				if (ShowPropertiesList_ == CommonFields.DefaultCommonPropertyInfos)
 				{
 					ShowPropertiesList_ = CommonFields.TempCommonPropertyInfos;
-					ShowPropertiesList_.AddEntriesFrom(_1, _repeated_ShowPropertiesList_codec);
+					ShowPropertiesList_.AddEntriesFrom(p1, _repeated_ShowPropertiesList_codec);
 					if (ShowPropertiesList_.Count != 0)
 					{
 						CommonFields.TempCommonPropertyInfos = new RepeatedField<CommonPropertyInfo>();
@@ -996,23 +996,23 @@ public sealed class ConfigDataTearlessGateItemInfo : IMessage<ConfigDataTearless
 				}
 				else
 				{
-					ShowPropertiesList_.AddEntriesFrom(_1, _repeated_ShowPropertiesList_codec);
+					ShowPropertiesList_.AddEntriesFrom(p1, _repeated_ShowPropertiesList_codec);
 				}
 				break;
 			case 136u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 146u:
-				Sound = string.Intern(_1.ReadString());
+				Sound = string.Intern(p1.ReadString());
 				break;
 			case 154u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			case 162u:
-				FieldStrKey = string.Intern(_1.ReadString());
+				FieldStrKey = string.Intern(p1.ReadString());
 				break;
 			case 170u:
-				FieldTipStrKey = string.Intern(_1.ReadString());
+				FieldTipStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -43,34 +43,34 @@ public class GDTribulationSceneItemData
 		IsLocalUnlock = IsUnlock;
 	}
 
-	public bool ContainsLevel(int _1)
+	public bool ContainsLevel(int p1)
 	{
 		if (SceneItemConfig != null)
 		{
-			return SceneItemConfig.LevelIds.Contains(_1);
+			return SceneItemConfig.LevelIds.Contains(p1);
 		}
 		return false;
 	}
 
-	public static GDTribulationSceneItemData Create(int _1, ConfigDataGDTribulation3DSceneItemInfo _1)
+	public static GDTribulationSceneItemData Create(int p1, ConfigDataGDTribulation3DSceneItemInfo p2)
 	{
 		GDTribulationSceneItemData gDTribulationSceneItemData = new GDTribulationSceneItemData
 		{
-			EntryId = _1,
-			RootName = _1.RootName,
-			SceneItemConfig = _1
+			EntryId = p1,
+			RootName = p2.RootName,
+			SceneItemConfig = p2
 		};
-		gDTribulationSceneItemData.IsUnlock = GameStaticVar.gamePlayer._0024aPD(_1.UnlockCond, out var _2);
-		gDTribulationSceneItemData.IsComplete = gDTribulationSceneItemData.IsUnlock && GameStaticVar.gamePlayer._0024aPD(_1.CompleteCond, out _2);
-		bool flag = GameStaticVar.gamePlayer._0024aPD(_1.NextLevelCompeletCond, out _2);
-		bool _3 = gDTribulationSceneItemData.IsUnlock;
-		bool _4 = gDTribulationSceneItemData.IsComplete;
+		gDTribulationSceneItemData.IsUnlock = GameStaticVar.gamePlayer._0024cQD(p2.UnlockCond, out var p3);
+		gDTribulationSceneItemData.IsComplete = gDTribulationSceneItemData.IsUnlock && GameStaticVar.gamePlayer._0024cQD(p2.CompleteCond, out p3);
+		bool flag = GameStaticVar.gamePlayer._0024cQD(p2.NextLevelCompeletCond, out p3);
+		bool p4 = gDTribulationSceneItemData.IsUnlock;
+		bool p5 = gDTribulationSceneItemData.IsComplete;
 		if (!flag)
 		{
-			GDTribulationMainUtil.Get3DSceneItemLocalState(_1.GroupId, _1.ID, out _3, out _4);
+			GDTribulationMainUtil.Get3DSceneItemLocalState(p2.GroupId, p2.ID, out p4, out p5);
 		}
-		gDTribulationSceneItemData.IsLocalUnlock = _3;
-		gDTribulationSceneItemData.IsLocalComplete = _4;
+		gDTribulationSceneItemData.IsLocalUnlock = p4;
+		gDTribulationSceneItemData.IsLocalComplete = p5;
 		return gDTribulationSceneItemData;
 	}
 }

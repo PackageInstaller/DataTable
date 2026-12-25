@@ -1,5 +1,11 @@
 [
   {
+    "ID": 103200130,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1032/Prefab/PlayEFx_0_Hero1032_Fear_Add.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot",
+    "IsLockRotation": true
+  },
+  {
     "ID": 103200131,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1032/Prefab/PlayEFx_0_Hero1032_Fear_Keep.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot",
@@ -515,12 +521,5 @@
     "ID": 103600080,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1036/Prefab/PlayEFx_0_Hero1036_CastSkill05.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 103600081,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1036/Prefab/PlayEFx_0_Hero1036_CastSkill05_BUFF.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot",
-    "IsFollow": true,
-    "IsLoop": true
   }
 ]

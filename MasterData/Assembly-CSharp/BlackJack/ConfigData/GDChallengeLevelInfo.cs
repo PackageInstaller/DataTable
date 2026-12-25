@@ -61,12 +61,12 @@ public sealed class GDChallengeLevelInfo : IMessage<GDChallengeLevelInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public GDChallengeLevelInfo(GDChallengeLevelInfo _1)
+	public GDChallengeLevelInfo(GDChallengeLevelInfo p1)
 		: this()
 	{
-		Diff_ = _1.Diff_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Diff_ = p1.Diff_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class GDChallengeLevelInfo : IMessage<GDChallengeLevelInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GDChallengeLevelInfo);
+		return Equals(p1 as GDChallengeLevelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GDChallengeLevelInfo _1)
+	public bool Equals(GDChallengeLevelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Diff != _1.Diff)
+		if (Diff != p1.Diff)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class GDChallengeLevelInfo : IMessage<GDChallengeLevelInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Diff != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Diff);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Diff);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class GDChallengeLevelInfo : IMessage<GDChallengeLevelInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GDChallengeLevelInfo _1)
+	public void MergeFrom(GDChallengeLevelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Diff != 0)
+			if (p1.Diff != 0)
 			{
-				Diff = _1.Diff;
+				Diff = p1.Diff;
 			}
-			if (_1.BattleSceneId != 0)
+			if (p1.BattleSceneId != 0)
 			{
-				BattleSceneId = _1.BattleSceneId;
+				BattleSceneId = p1.BattleSceneId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Diff = _1.ReadInt32();
+				Diff = p1.ReadInt32();
 				break;
 			case 16u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			}
 		}

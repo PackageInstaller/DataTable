@@ -4,12 +4,12 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompRuleFake : BattleCompRuleBase
 {
-	public BattleCompRuleFake(IBattleCompOwner _1)
-		: base(_1)
+	public BattleCompRuleFake(IBattleCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override IEnumerator _0024Sad()
+	public override IEnumerator _0024Tbd()
 	{
 		yield return null;
 	}

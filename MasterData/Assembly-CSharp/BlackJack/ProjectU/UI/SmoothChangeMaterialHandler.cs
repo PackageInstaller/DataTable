@@ -24,13 +24,13 @@ public class SmoothChangeMaterialHandler : SmoothChangeHandlerBase
 		}
 	}
 
-	public void AddRendererFromObj(GameObject _1)
+	public void AddRendererFromObj(GameObject p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		Renderer[] componentsInChildren = _1.GetComponentsInChildren<Renderer>(includeInactive: true);
+		Renderer[] componentsInChildren = p1.GetComponentsInChildren<Renderer>(includeInactive: true);
 		foreach (Renderer renderer in componentsInChildren)
 		{
 			if (!(renderer.sharedMaterial == null) && renderer.sharedMaterial.HasProperty(SmoothChangeIntensityShaderNameId))
@@ -48,13 +48,13 @@ public class SmoothChangeMaterialHandler : SmoothChangeHandlerBase
 		}
 	}
 
-	public void RemoveRendererFromObj(GameObject _1)
+	public void RemoveRendererFromObj(GameObject p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		Renderer[] componentsInChildren = _1.GetComponentsInChildren<Renderer>(includeInactive: true);
+		Renderer[] componentsInChildren = p1.GetComponentsInChildren<Renderer>(includeInactive: true);
 		foreach (Renderer renderer in componentsInChildren)
 		{
 			if (!(renderer.sharedMaterial == null) && renderer.sharedMaterial.HasProperty(SmoothChangeIntensityShaderNameId))
@@ -64,16 +64,16 @@ public class SmoothChangeMaterialHandler : SmoothChangeHandlerBase
 		}
 	}
 
-	protected override void OnChangeProgress(float _1)
+	protected override void OnChangeProgress(float p1)
 	{
-		m_factor = _1;
+		m_factor = p1;
 		foreach (Renderer renderer in m_rendererList)
 		{
 			if (!(renderer == null) && !(renderer.material == null))
 			{
 				if (!Application.isPlaying)
 				{
-					renderer.material.SetFloat(SmoothChangeIntensityShaderNameId, _1);
+					renderer.material.SetFloat(SmoothChangeIntensityShaderNameId, p1);
 				}
 				else
 				{

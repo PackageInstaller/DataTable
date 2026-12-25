@@ -129,16 +129,16 @@ public sealed class PeakArenaBattleLiveRoomBattleFinishNtf : IMessage<PeakArenaB
 	}
 
 	[DebuggerNonUserCode]
-	public PeakArenaBattleLiveRoomBattleFinishNtf(PeakArenaBattleLiveRoomBattleFinishNtf _1)
+	public PeakArenaBattleLiveRoomBattleFinishNtf(PeakArenaBattleLiveRoomBattleFinishNtf p1)
 		: this()
 	{
-		GameSessionId_ = _1.GameSessionId_;
-		WinUserId_ = _1.WinUserId_;
-		AttackerInfo_ = ((_1.AttackerInfo_ != null) ? _1.AttackerInfo_.Clone() : null);
-		DefenderInfo_ = ((_1.DefenderInfo_ != null) ? _1.DefenderInfo_.Clone() : null);
-		IsGiveUp_ = _1.IsGiveUp_;
-		IsForceFinish_ = _1.IsForceFinish_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GameSessionId_ = p1.GameSessionId_;
+		WinUserId_ = p1.WinUserId_;
+		AttackerInfo_ = ((p1.AttackerInfo_ != null) ? p1.AttackerInfo_.Clone() : null);
+		DefenderInfo_ = ((p1.DefenderInfo_ != null) ? p1.DefenderInfo_.Clone() : null);
+		IsGiveUp_ = p1.IsGiveUp_;
+		IsForceFinish_ = p1.IsForceFinish_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class PeakArenaBattleLiveRoomBattleFinishNtf : IMessage<PeakArenaB
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PeakArenaBattleLiveRoomBattleFinishNtf);
+		return Equals(p1 as PeakArenaBattleLiveRoomBattleFinishNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PeakArenaBattleLiveRoomBattleFinishNtf _1)
+	public bool Equals(PeakArenaBattleLiveRoomBattleFinishNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (GameSessionId != _1.GameSessionId)
+		if (GameSessionId != p1.GameSessionId)
 		{
 			return false;
 		}
-		if (WinUserId != _1.WinUserId)
+		if (WinUserId != p1.WinUserId)
 		{
 			return false;
 		}
-		if (!object.Equals(AttackerInfo, _1.AttackerInfo))
+		if (!object.Equals(AttackerInfo, p1.AttackerInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(DefenderInfo, _1.DefenderInfo))
+		if (!object.Equals(DefenderInfo, p1.DefenderInfo))
 		{
 			return false;
 		}
-		if (IsGiveUp != _1.IsGiveUp)
+		if (IsGiveUp != p1.IsGiveUp)
 		{
 			return false;
 		}
-		if (IsForceFinish != _1.IsForceFinish)
+		if (IsForceFinish != p1.IsForceFinish)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class PeakArenaBattleLiveRoomBattleFinishNtf : IMessage<PeakArenaB
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GameSessionId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(GameSessionId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(GameSessionId);
 		}
 		if (WinUserId.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(WinUserId);
+			p1.WriteRawTag(18);
+			p1.WriteString(WinUserId);
 		}
 		if (AttackerInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(AttackerInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(AttackerInfo);
 		}
 		if (DefenderInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(DefenderInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(DefenderInfo);
 		}
 		if (IsGiveUp)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsGiveUp);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsGiveUp);
 		}
 		if (IsForceFinish)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsForceFinish);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsForceFinish);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,83 +307,83 @@ public sealed class PeakArenaBattleLiveRoomBattleFinishNtf : IMessage<PeakArenaB
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PeakArenaBattleLiveRoomBattleFinishNtf _1)
+	public void MergeFrom(PeakArenaBattleLiveRoomBattleFinishNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.GameSessionId != 0L)
+		if (p1.GameSessionId != 0L)
 		{
-			GameSessionId = _1.GameSessionId;
+			GameSessionId = p1.GameSessionId;
 		}
-		if (_1.WinUserId.Length != 0)
+		if (p1.WinUserId.Length != 0)
 		{
-			WinUserId = _1.WinUserId;
+			WinUserId = p1.WinUserId;
 		}
-		if (_1.AttackerInfo_ != null)
+		if (p1.AttackerInfo_ != null)
 		{
 			if (AttackerInfo_ == null)
 			{
 				AttackerInfo_ = new ProPeakArenaReportPlayerSimpleInfo();
 			}
-			AttackerInfo.MergeFrom(_1.AttackerInfo);
+			AttackerInfo.MergeFrom(p1.AttackerInfo);
 		}
-		if (_1.DefenderInfo_ != null)
+		if (p1.DefenderInfo_ != null)
 		{
 			if (DefenderInfo_ == null)
 			{
 				DefenderInfo_ = new ProPeakArenaReportPlayerSimpleInfo();
 			}
-			DefenderInfo.MergeFrom(_1.DefenderInfo);
+			DefenderInfo.MergeFrom(p1.DefenderInfo);
 		}
-		if (_1.IsGiveUp)
+		if (p1.IsGiveUp)
 		{
-			IsGiveUp = _1.IsGiveUp;
+			IsGiveUp = p1.IsGiveUp;
 		}
-		if (_1.IsForceFinish)
+		if (p1.IsForceFinish)
 		{
-			IsForceFinish = _1.IsForceFinish;
+			IsForceFinish = p1.IsForceFinish;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				GameSessionId = _1.ReadUInt64();
+				GameSessionId = p1.ReadUInt64();
 				break;
 			case 18u:
-				WinUserId = _1.ReadString();
+				WinUserId = p1.ReadString();
 				break;
 			case 26u:
 				if (AttackerInfo_ == null)
 				{
 					AttackerInfo_ = new ProPeakArenaReportPlayerSimpleInfo();
 				}
-				_1.ReadMessage(AttackerInfo_);
+				p1.ReadMessage(AttackerInfo_);
 				break;
 			case 34u:
 				if (DefenderInfo_ == null)
 				{
 					DefenderInfo_ = new ProPeakArenaReportPlayerSimpleInfo();
 				}
-				_1.ReadMessage(DefenderInfo_);
+				p1.ReadMessage(DefenderInfo_);
 				break;
 			case 40u:
-				IsGiveUp = _1.ReadBool();
+				IsGiveUp = p1.ReadBool();
 				break;
 			case 48u:
-				IsForceFinish = _1.ReadBool();
+				IsForceFinish = p1.ReadBool();
 				break;
 			}
 		}

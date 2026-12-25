@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class MiniFishMainUITask(string _1) : UITask(typeof(MiniFishMainUITask).Name)
+public class MiniFishMainUITask(string p1) : UITask(typeof(MiniFishMainUITask).Name)
 {
 	private MiniFishMainUIController m_mainCtrl;
 
@@ -44,34 +44,34 @@ public class MiniFishMainUITask(string _1) : UITask(typeof(MiniFishMainUITask).N
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static MiniFishMainUITask StartUITask(int _1, UIIntent _1, Action<bool> _1 = null)
+	public static MiniFishMainUITask StartUITask(int p1, UIIntent p2, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(MiniFishMainUITask).Name);
-		uIIntentReturnable.SetParam("LevelId", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as MiniFishMainUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(MiniFishMainUITask).Name);
+		uIIntentReturnable.SetParam("LevelId", p1);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p3) as MiniFishMainUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Emotion_Pleasure_1");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		AudioPlayUtility.PlayBackGroundMusic("BGM_Emotion_Pleasure_1");
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
 	{
 		if (Singleton<FishGameContext>.Instance.m_finishGameState != E_FishGameState.End)
 		{
-			Singleton<FishGameContext>.Instance.EndGame(_1: false);
+			Singleton<FishGameContext>.Instance.EndGame(p1: false);
 		}
 		base.OnStop();
 	}
@@ -121,28 +121,28 @@ public class MiniFishMainUITask(string _1) : UITask(typeof(MiniFishMainUITask).N
 		{
 			m_mainCtrl.SetButtonClickListener("m_backButton", OnCoveredButtonClick);
 		}
-		Singleton<EventManager>.Instance._0024RNb<ConfigDataFishInfo, ConfigDataFishPointInfo, Transform>(EventID.Fish_FishPoint_Click, OnFishPointCb);
-		Singleton<EventManager>.Instance._0024RNb<ConfigDataFishInfo, ConfigDataFishPointInfo, Transform>(EventID.Fish_FishPoint_Start_Click, OnFishPointStartClick);
-		Singleton<EventManager>.Instance._0024QNb<FishStatus>(EventID.Fish_GetState_Chg, OnFishGetChg);
-		Singleton<EventManager>.Instance._0024QNb<E_FishGameState>(EventID.Fish_State_Change, OnStateChg);
-		Singleton<EventManager>.Instance._0024QNb<ConfigDataFishInfo>(EventID.Fish_GetA_Fish, OnGetFish);
+		Singleton<EventManager>.Instance._0024Xob<ConfigDataFishInfo, ConfigDataFishPointInfo, Transform>(EventID.Fish_FishPoint_Click, OnFishPointCb);
+		Singleton<EventManager>.Instance._0024Xob<ConfigDataFishInfo, ConfigDataFishPointInfo, Transform>(EventID.Fish_FishPoint_Start_Click, OnFishPointStartClick);
+		Singleton<EventManager>.Instance._0024Wob<FishStatus>(EventID.Fish_GetState_Chg, OnFishGetChg);
+		Singleton<EventManager>.Instance._0024Wob<E_FishGameState>(EventID.Fish_State_Change, OnStateChg);
+		Singleton<EventManager>.Instance._0024Wob<ConfigDataFishInfo>(EventID.Fish_GetA_Fish, OnGetFish);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
-		Singleton<EventManager>.Instance._0024uNb<ConfigDataFishInfo, ConfigDataFishPointInfo, Transform>(EventID.Fish_FishPoint_Click, OnFishPointCb);
-		Singleton<EventManager>.Instance._0024uNb<ConfigDataFishInfo, ConfigDataFishPointInfo, Transform>(EventID.Fish_FishPoint_Start_Click, OnFishPointStartClick);
-		Singleton<EventManager>.Instance._0024tNb<FishStatus>(EventID.Fish_GetState_Chg, OnFishGetChg);
-		Singleton<EventManager>.Instance._0024tNb<E_FishGameState>(EventID.Fish_State_Change, OnStateChg);
-		Singleton<EventManager>.Instance._0024tNb<ConfigDataFishInfo>(EventID.Fish_GetA_Fish, OnGetFish);
+		Singleton<EventManager>.Instance._0024aOb<ConfigDataFishInfo, ConfigDataFishPointInfo, Transform>(EventID.Fish_FishPoint_Click, OnFishPointCb);
+		Singleton<EventManager>.Instance._0024aOb<ConfigDataFishInfo, ConfigDataFishPointInfo, Transform>(EventID.Fish_FishPoint_Start_Click, OnFishPointStartClick);
+		Singleton<EventManager>.Instance._0024zob<FishStatus>(EventID.Fish_GetState_Chg, OnFishGetChg);
+		Singleton<EventManager>.Instance._0024zob<E_FishGameState>(EventID.Fish_State_Change, OnStateChg);
+		Singleton<EventManager>.Instance._0024zob<ConfigDataFishInfo>(EventID.Fish_GetA_Fish, OnGetFish);
 	}
 
-	private void OnFishPointStartClick(ConfigDataFishInfo _1, ConfigDataFishPointInfo _1, Transform _1)
+	private void OnFishPointStartClick(ConfigDataFishInfo p1, ConfigDataFishPointInfo p2, Transform p3)
 	{
 		if (Singleton<FishGameContext>.Instance.GetFishStatus == FishStatus.Normal)
 		{
-			RectTransform rectTransform = _1.parent as RectTransform;
+			RectTransform rectTransform = p3.parent as RectTransform;
 			if (rectTransform != null)
 			{
 				m_mainCtrl.ShowFishRod(rectTransform.anchoredPosition);
@@ -163,7 +163,7 @@ public class MiniFishMainUITask(string _1) : UITask(typeof(MiniFishMainUITask).N
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 			Singleton<FishGameContext>.Instance.StartGame(m_fishLevelConf.ID);
 			m_mainCtrl.ShowReady();
 			m_mainCtrl.ShowState();
@@ -173,59 +173,59 @@ public class MiniFishMainUITask(string _1) : UITask(typeof(MiniFishMainUITask).N
 		FishGameUtils.UpdateRedPoint();
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FishGameQuit), () =>
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_FishGameQuit), () =>
 		{
-			Singleton<FishGameContext>.Instance.EndGame(_1: true);
+			Singleton<FishGameContext>.Instance.EndGame(p1: true);
 		}, null);
 	}
 
-	private void OnFishPointCb(ConfigDataFishInfo _1, ConfigDataFishPointInfo _1, Transform _1)
+	private void OnFishPointCb(ConfigDataFishInfo p1, ConfigDataFishPointInfo p2, Transform p3)
 	{
 		if (Singleton<FishGameContext>.Instance.GetFishStatus == FishStatus.FishPower)
 		{
 			Debug.LogWarning(" FishStatus.FishPower, get fhis ");
-			Singleton<FishGameContext>.Instance.AddFish(_1);
-			m_mainCtrl.ShowFishFly(_1, _1, () =>
+			Singleton<FishGameContext>.Instance.AddFish(p1);
+			m_mainCtrl.ShowFishFly(p3, p1, () =>
 			{
 				UpdateView();
-				OnGetFish(_1);
+				OnGetFish(p1);
 			});
 			m_mainCtrl.m_item2Ctrl.SetToUIStateExtra("Show");
 		}
 		else
 		{
-			MiniFishGameUITask.StartITask(_1, _1, m_currIntent);
+			MiniFishGameUITask.StartITask(p1, p2, m_currIntent);
 		}
 	}
 
-	private void OnFishGetChg(FishStatus _1)
+	private void OnFishGetChg(FishStatus p1)
 	{
 		Debug.LogWarning("FishState change");
 		m_mainCtrl.ShowState();
 		m_mainCtrl.UpdateGridInfo();
 	}
 
-	private void OnStateChg(E_FishGameState _1)
+	private void OnStateChg(E_FishGameState p1)
 	{
-		if (_1 == E_FishGameState.Running)
+		if (p1 == E_FishGameState.Running)
 		{
 			m_mainCtrl.RunGame();
 		}
 	}
 
-	private void OnGetFish(ConfigDataFishInfo _1)
+	private void OnGetFish(ConfigDataFishInfo p1)
 	{
 		if (State == TaskState.Running)
 		{
-			m_mainCtrl.ShowGetFishAni(_1);
+			m_mainCtrl.ShowGetFishAni(p1);
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			int structParam = uIIntentCustom.GetStructParam<int>("LevelId");
 			m_fishLevelConf = ConfigDataLoader.Instance.GetConfigDataFishLevelInfo(structParam);

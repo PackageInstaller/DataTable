@@ -98,28 +98,28 @@ public class UnderscoreLinkText : Text, IPointerClickHandler, IEventSystemHandle
 
 	public event Action EventOnClickNoLickText;
 
-	protected override void OnPopulateMesh(VertexHelper _1)
+	protected override void OnPopulateMesh(VertexHelper p1)
 	{
 		string text = m_Text;
 		m_Text = m_outputText;
-		base.OnPopulateMesh(_1);
+		base.OnPopulateMesh(p1);
 		m_Text = text;
-		UpdateLinkVertexIndex(_1.currentVertCount);
+		UpdateLinkVertexIndex(p1.currentVertCount);
 		UIVertex vertex = default;
 		foreach (LinkInfo linkInfo in m_linkInfos)
 		{
 			linkInfo.m_boxes.Clear();
-			if (linkInfo.m_startIndex < 0 || linkInfo.m_startIndex >= _1.currentVertCount)
+			if (linkInfo.m_startIndex < 0 || linkInfo.m_startIndex >= p1.currentVertCount)
 			{
 				continue;
 			}
-			_1.PopulateUIVertex(ref vertex, linkInfo.m_startIndex);
+			p1.PopulateUIVertex(ref vertex, linkInfo.m_startIndex);
 			Vector3 position = vertex.position;
 			Bounds bounds = new Bounds(position, Vector3.zero);
 			int i = linkInfo.m_startIndex;
-			for (int endIndex = linkInfo.m_endIndex; i <= endIndex && i < _1.currentVertCount; i++)
+			for (int endIndex = linkInfo.m_endIndex; i <= endIndex && i < p1.currentVertCount; i++)
 			{
-				_1.PopulateUIVertex(ref vertex, i);
+				p1.PopulateUIVertex(ref vertex, i);
 				vertex.color = linkInfo.m_bgImageColor;
 				position = vertex.position;
 				float num = Mathf.Round(position.x * m_precision);
@@ -133,14 +133,14 @@ public class UnderscoreLinkText : Text, IPointerClickHandler, IEventSystemHandle
 				{
 					bounds.Encapsulate(position);
 				}
-				_1.SetUIVertex(vertex, i);
+				p1.SetUIVertex(vertex, i);
 			}
 			linkInfo.m_boxes.Add(new Rect(bounds.min, bounds.size));
 			foreach (Rect box in linkInfo.m_boxes)
 			{
 				Vector2 min = box.min;
-				Vector2 vector = new Vector2(box.xMin + box.width, box.yMin);
-				AddUnderline(_1, min, vector, linkInfo.m_bgImageColor);
+				Vector2 p2 = new Vector2(box.xMin + box.width, box.yMin);
+				AddUnderline(p1, min, p2, linkInfo.m_bgImageColor);
 			}
 		}
 	}
@@ -151,41 +151,41 @@ public class UnderscoreLinkText : Text, IPointerClickHandler, IEventSystemHandle
 		UpdateOutputText();
 	}
 
-	public void SetContentText(string _1)
+	public void SetContentText(string p1)
 	{
-		text = _1;
+		text = p1;
 		SetVerticesDirty();
 	}
 
-	public void SetContentText(string _1, LinkClickAutoShowData _1)
+	public void SetContentText(string p1, LinkClickAutoShowData p2)
 	{
-		m_autoShowData = _1;
-		SetContentText(_1);
+		m_autoShowData = p2;
+		SetContentText(p1);
 	}
 
-	public void SetContentAutoData(LinkClickAutoShowData _1)
+	public void SetContentAutoData(LinkClickAutoShowData p1)
 	{
-		m_autoShowData = _1;
+		m_autoShowData = p1;
 	}
 
-	public static string ReplaceLink(string _1)
+	public static string ReplaceLink(string p1)
 	{
 		m_textBuilder.Length = 0;
 		int num = 0;
-		foreach (Match item in m_linkRegex.Matches(_1))
+		foreach (Match item in m_linkRegex.Matches(p1))
 		{
 			if (m_linkRegexDetail.Matches(item.Groups.get_Item("DETAIL").Value).Count != 0)
 			{
-				m_textBuilder.Append(_1.Substring(num, item.Index - num));
+				m_textBuilder.Append(p1.Substring(num, item.Index - num));
 				m_textBuilder.Append(item.Groups.get_Item("CONTENT").Value);
 				num = item.Index + item.Length;
 			}
 		}
-		m_textBuilder.Append(_1.Substring(num, _1.Length - num));
+		m_textBuilder.Append(p1.Substring(num, p1.Length - num));
 		return m_textBuilder.ToString();
 	}
 
-	public virtual void OnPointerClick(PointerEventData _1)
+	public virtual void OnPointerClick(PointerEventData p1)
 	{
 		if (!IsActive())
 		{
@@ -196,7 +196,7 @@ public class UnderscoreLinkText : Text, IPointerClickHandler, IEventSystemHandle
 			EventOnClickNoLickText();
 		}
 		bool flag = false;
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(rectTransform, _1.position, _1.pressEventCamera, out var localPoint);
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(rectTransform, p1.position, p1.pressEventCamera, out var localPoint);
 		foreach (LinkInfo linkInfo in m_linkInfos)
 		{
 			if (!linkInfo.m_isCareClick)
@@ -218,19 +218,19 @@ public class UnderscoreLinkText : Text, IPointerClickHandler, IEventSystemHandle
 		}
 		if (!flag)
 		{
-			PassClickEvent(_1);
+			PassClickEvent(p1);
 		}
 	}
 
-	public virtual void OnPointerUp(PointerEventData _1)
+	public virtual void OnPointerUp(PointerEventData p1)
 	{
 	}
 
-	public void OnPointerDown(PointerEventData _1)
+	public void OnPointerDown(PointerEventData p1)
 	{
 	}
 
-	private void AddUnderline(VertexHelper _1, Vector2 _1, Vector2 _1, Color32 _1)
+	private void AddUnderline(VertexHelper p1, Vector2 p2, Vector2 p3, Color32 p4)
 	{
 		Vector2 size = rectTransform.rect.size;
 		TextGenerationSettings generationSettings = GetGenerationSettings(size);
@@ -238,18 +238,18 @@ public class UnderscoreLinkText : Text, IPointerClickHandler, IEventSystemHandle
 		textGenerator.Populate("_", generationSettings);
 		IList<UIVertex> verts = textGenerator.verts;
 		Vector3[] array = new Vector3[4];
-		if (Mathf.Abs(_1.x - _1.x) > 0f)
+		if (Mathf.Abs(p3.x - p2.x) > 0f)
 		{
-			array[0] = _1 + new Vector2(0f, 0f);
-			array[1] = _1 + new Vector2(0f, 0f);
-			array[2] = _1 + new Vector2(0f, (float)(-fontSize) * 0.1f);
-			array[3] = _1 + new Vector2(0f, (float)(-fontSize) * 0.1f);
+			array[0] = p2 + new Vector2(0f, 0f);
+			array[1] = p3 + new Vector2(0f, 0f);
+			array[2] = p3 + new Vector2(0f, (float)(-fontSize) * 0.1f);
+			array[3] = p2 + new Vector2(0f, (float)(-fontSize) * 0.1f);
 			UIVertex[] array2 = new UIVertex[4];
 			Vector2 zero = Vector2.zero;
 			for (int i = 0; i < 4; i++)
 			{
 				array2[i] = verts.get_Item(i);
-				array2[i].color = _1;
+				array2[i].color = p4;
 				array2[i].position = array[i];
 				zero += (Vector2)array2[i].uv0;
 			}
@@ -257,7 +257,7 @@ public class UnderscoreLinkText : Text, IPointerClickHandler, IEventSystemHandle
 			{
 				array2[j].uv0 = zero / 4f;
 			}
-			_1.AddUIVertexQuad(array2);
+			p1.AddUIVertexQuad(array2);
 		}
 	}
 
@@ -266,19 +266,19 @@ public class UnderscoreLinkText : Text, IPointerClickHandler, IEventSystemHandle
 		m_outputText = GetOutputText(text);
 	}
 
-	protected virtual string GetOutputText(string _1)
+	protected virtual string GetOutputText(string p1)
 	{
 		m_textBuilder.Length = 0;
 		m_linkInfos.Clear();
 		int num = 0;
-		foreach (Match item in m_linkRegex.Matches(_1))
+		foreach (Match item in m_linkRegex.Matches(p1))
 		{
 			MatchCollection matchCollection = m_linkRegexDetail.Matches(item.Groups.get_Item("DETAIL").Value);
 			if (matchCollection.Count == 0)
 			{
 				continue;
 			}
-			m_textBuilder.Append(_1.Substring(num, item.Index - num));
+			m_textBuilder.Append(p1.Substring(num, item.Index - num));
 			LinkInfo linkInfo = new LinkInfo();
 			linkInfo.m_startOutputIndex = m_textBuilder.Length;
 			linkInfo.m_endOutputIndex = m_textBuilder.Length + item.Groups.get_Item("CONTENT").Length;
@@ -305,11 +305,11 @@ public class UnderscoreLinkText : Text, IPointerClickHandler, IEventSystemHandle
 			m_textBuilder.Append(item.Groups.get_Item("CONTENT").Value);
 			num = item.Index + item.Length;
 		}
-		m_textBuilder.Append(_1.Substring(num, _1.Length - num));
+		m_textBuilder.Append(p1.Substring(num, p1.Length - num));
 		return m_textBuilder.ToString();
 	}
 
-	private void UpdateLinkVertexIndex(int _1)
+	private void UpdateLinkVertexIndex(int p1)
 	{
 		Vector2 size = rectTransform.rect.size;
 		TextGenerationSettings generationSettings = GetGenerationSettings(size);
@@ -324,58 +324,58 @@ public class UnderscoreLinkText : Text, IPointerClickHandler, IEventSystemHandle
 			}
 			linkInfo.m_startIndex = GetGeneratedVertexCount(linkInfo.m_startOutputIndex, generationSettings);
 			linkInfo.m_endIndex = GetGeneratedVertexCount(linkInfo.m_endOutputIndex, generationSettings) - 1;
-			if (linkInfo.m_startIndex >= _1 || linkInfo.m_endIndex < linkInfo.m_startIndex)
+			if (linkInfo.m_startIndex >= p1 || linkInfo.m_endIndex < linkInfo.m_startIndex)
 			{
 				linkInfo.m_startIndex = -1;
 				linkInfo.m_endIndex = -1;
 			}
-			else if (linkInfo.m_endIndex >= _1)
+			else if (linkInfo.m_endIndex >= p1)
 			{
-				linkInfo.m_endIndex = _1 - 1;
+				linkInfo.m_endIndex = p1 - 1;
 			}
 		}
 	}
 
-	private int GetGeneratedVertexCount(int _1, TextGenerationSettings _1)
+	private int GetGeneratedVertexCount(int p1, TextGenerationSettings p2)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return 0;
 		}
-		string str = m_outputText.Substring(0, _1);
-		m_vertexCountGenerator.Populate(str, _1);
+		string str = m_outputText.Substring(0, p1);
+		m_vertexCountGenerator.Populate(str, p2);
 		return m_vertexCountGenerator.verts.Count;
 	}
 
-	private void PassClickEvent(PointerEventData _1)
+	private void PassClickEvent(PointerEventData p1)
 	{
 		if (!NeedPassClickEvent || EventSystem.current == null)
 		{
 			return;
 		}
 		List<RaycastResult> list = new List<RaycastResult>();
-		EventSystem.current.RaycastAll(_1, list);
-		GameObject gameObject = _1.pointerCurrentRaycast.gameObject;
+		EventSystem.current.RaycastAll(p1, list);
+		GameObject gameObject = p1.pointerCurrentRaycast.gameObject;
 		for (int i = 0; i < list.Count; i++)
 		{
 			if (gameObject != list.get_Item(i).gameObject && !list.get_Item(i).gameObject.transform.IsChildOf(base.gameObject.transform))
 			{
-				ExecuteEvents.ExecuteHierarchy(list.get_Item(i).gameObject, _1, ExecuteEvents.pointerClickHandler);
+				ExecuteEvents.ExecuteHierarchy(list.get_Item(i).gameObject, p1, ExecuteEvents.pointerClickHandler);
 				break;
 			}
 		}
 	}
 
-	private void TryAutoShowLinkCommonDesc(string _1, string _1)
+	private void TryAutoShowLinkCommonDesc(string p1, string p2)
 	{
 		if (!m_autoShowData.IsAuto || CommonUITask.Instance == null)
 		{
 			return;
 		}
-		RectTransform rectTransform = ((m_autoShowData.AnchorTran == null) ? base.rectTransform : m_autoShowData.AnchorTran);
-		if (_1.Equals("skill"))
+		RectTransform p3 = ((m_autoShowData.AnchorTran == null) ? rectTransform : m_autoShowData.AnchorTran);
+		if (p1.Equals("skill"))
 		{
-			if (!int.TryParse(_1, out var result))
+			if (!int.TryParse(p2, out var result))
 			{
 				return;
 			}
@@ -384,27 +384,27 @@ public class UnderscoreLinkText : Text, IPointerClickHandler, IEventSystemHandle
 			{
 				if (m_autoShowData.IsAnchorByPos)
 				{
-					CommonUITask.Instance.GetBattleSkillDescCtrl(m_autoShowData.AnchorPos).UpdateSkillInfoWithId(result, skillType, _1: false);
+					CommonUITask.Instance.GetBattleSkillDescCtrl(m_autoShowData.AnchorPos).UpdateSkillInfoWithId(result, skillType, p3: false);
 				}
 				else
 				{
-					CommonUITask.Instance.GetBattleSkillDescCtrl(rectTransform).UpdateSkillInfoWithId(result, skillType, _1: false);
+					CommonUITask.Instance.GetBattleSkillDescCtrl(p3).UpdateSkillInfoWithId(result, skillType, p3: false);
 				}
 				return;
 			}
-			CommonUITask.Instance.GetCommonSkillDescCtrl().ShowSkillDesc(result, skillType, _1: false);
+			CommonUITask.Instance.GetCommonSkillDescCtrl().ShowSkillDesc(result, skillType, p3: false);
 			if (m_autoShowData.IsAnchorByPos)
 			{
 				CommonUITask.Instance.AlignCommonSkillDescCtrl(m_autoShowData.AnchorPos);
 			}
 			else
 			{
-				CommonUITask.Instance.AlignCommonSkillDescCtrl(rectTransform);
+				CommonUITask.Instance.AlignCommonSkillDescCtrl(p3);
 			}
 		}
 		else
 		{
-			if (!_1.Equals("buff") || !int.TryParse(_1, out var result2))
+			if (!p1.Equals("buff") || !int.TryParse(p2, out var result2))
 			{
 				return;
 			}
@@ -416,7 +416,7 @@ public class UnderscoreLinkText : Text, IPointerClickHandler, IEventSystemHandle
 				}
 				else
 				{
-					CommonUITask.Instance.GetBattleBufDescCtrl(rectTransform).UpdateAndShow(result2);
+					CommonUITask.Instance.GetBattleBufDescCtrl(p3).UpdateAndShow(result2);
 				}
 				return;
 			}
@@ -427,7 +427,7 @@ public class UnderscoreLinkText : Text, IPointerClickHandler, IEventSystemHandle
 			}
 			else
 			{
-				CommonUITask.Instance.AlignCommonSkillDescCtrl(rectTransform);
+				CommonUITask.Instance.AlignCommonSkillDescCtrl(p3);
 			}
 		}
 	}

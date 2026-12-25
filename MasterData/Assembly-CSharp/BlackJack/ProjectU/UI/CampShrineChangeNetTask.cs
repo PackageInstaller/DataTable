@@ -6,9 +6,9 @@ public class CampShrineChangeNetTask : NetWorkTaskBase<CampShrineChangeNetTask>
 {
 	private readonly int m_shrineId;
 
-	public CampShrineChangeNetTask(int _1)
+	public CampShrineChangeNetTask(int p1)
 	{
-		m_shrineId = _1;
+		m_shrineId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -23,9 +23,9 @@ public class CampShrineChangeNetTask : NetWorkTaskBase<CampShrineChangeNetTask>
 		GameStaticVar.playerContext.EventOnShrineShowChangeAck -= OnReceiveTribute;
 	}
 
-	private void OnReceiveTribute(int _1)
+	private void OnReceiveTribute(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

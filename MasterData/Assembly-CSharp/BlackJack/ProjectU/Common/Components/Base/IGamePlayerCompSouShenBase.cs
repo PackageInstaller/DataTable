@@ -2,21 +2,21 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompSouShenBase : IGamePlayerComp, IGamePlayerSouShenBase
 {
-	bool _0024Tne(int _1, out int _1);
+	bool _0024IOe(int p1, out int p2);
 
-	bool _0024une(int _1, bool _1, out int _1);
+	bool _0024jOe(int p1, bool p2, out int p3);
 
-	bool _0024Une(int _1, out int _1);
+	bool _0024JOe(int p1, out int p2);
 
-	bool _0024vne(int _1, out int _1);
+	bool _0024kOe(int p1, out int p2);
 
-	bool _0024Vne(int _1, int _1, out int _1);
+	bool _0024KOe(int p1, int p2, out int p3);
 
-	bool _0024wne(int _1, out int _1);
+	bool _0024lOe(int p1, out int p2);
 
-	void _0024Wne();
+	void _0024LOe();
 
-	bool _0024xne(int _1, out int _1);
+	bool _0024mOe(int p1, out int p2);
 
-	bool _0024Xne(int _1, out int _1);
+	bool _0024MOe(int p1, out int p2);
 }

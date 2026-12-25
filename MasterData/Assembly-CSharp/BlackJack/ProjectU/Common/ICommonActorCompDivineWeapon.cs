@@ -5,13 +5,13 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorCompDivineWeapon : ICommonActorComp, ICommonActorDivineWeapon
 {
-	void _0024CoC(CharacterDivineWeaponEnhanceUnitInfo _1);
+	void _0024bpC(CharacterDivineWeaponEnhanceUnitInfo p1);
 
-	int _0024doC();
+	int _0024BpC();
 
-	void _0024DoC(Action _1);
+	void _0024cpC(Action p1);
 
-	void _0024eoC(Action _1);
+	void _0024CpC(Action p1);
 
-	void _0024EoC();
+	void _0024dpC();
 }

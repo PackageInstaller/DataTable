@@ -27,22 +27,22 @@ public class WearingAccessoryUIController : UIControllerBase
 		m_equipCtrl.m_stateBtn.onClick.AddListener(OnSlotClick);
 	}
 
-	public void UpdateWearingAccessory(int _1, InstanceBagItem _1)
+	public void UpdateWearingAccessory(int p1, InstanceBagItem p2)
 	{
-		m_equipType = (CharacterEquipType)_1;
-		if (_1 == null)
+		m_equipType = (CharacterEquipType)p1;
+		if (p2 == null)
 		{
 			m_equipCtrl.ShowAccessoryInfo(0L);
 		}
 		else
 		{
-			m_equipCtrl.ShowAccessoryInfo(_1.InstanceId);
+			m_equipCtrl.ShowAccessoryInfo(p2.InstanceId);
 		}
 	}
 
-	public void SelectStateSet(bool _1)
+	public void SelectStateSet(bool p1)
 	{
-		m_equipCtrl.ShowFrame(_1);
+		m_equipCtrl.ShowFrame(p1);
 	}
 
 	private void OnSlotClick()

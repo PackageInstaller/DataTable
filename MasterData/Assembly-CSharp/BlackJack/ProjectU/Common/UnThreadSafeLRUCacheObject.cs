@@ -4,36 +4,36 @@ namespace BlackJack.ProjectU.Common;
 
 public class UnThreadSafeLRUCacheObject : CacheObject, ILRUCacheObject
 {
-	private long _0024PVA;
+	private long _0024lwA;
 
-	private long _0024qVA;
+	private long _0024LwA;
 
-	public void _0024Sid()
+	public void _0024Ujd()
 	{
-		_0024qVA = DateTime.Now.Ticks;
+		_0024LwA = DateTime.Now.Ticks;
 	}
 
-	public long _0024tid()
+	public long _0024vjd()
 	{
-		return _0024qVA;
+		return _0024LwA;
 	}
 
-	public void _0024Tid()
+	public void _0024Vjd()
 	{
-		_0024PVA = DateTime.Now.Ticks;
+		_0024lwA = DateTime.Now.Ticks;
 	}
 
-	public long _0024uid()
+	public long _0024wjd()
 	{
-		return _0024PVA;
+		return _0024lwA;
 	}
 
-	public long _0024Uid()
+	public long _0024Wjd()
 	{
-		if (_0024PVA < _0024qVA)
+		if (_0024lwA < _0024LwA)
 		{
-			return _0024qVA;
+			return _0024LwA;
 		}
-		return _0024PVA;
+		return _0024lwA;
 	}
 }

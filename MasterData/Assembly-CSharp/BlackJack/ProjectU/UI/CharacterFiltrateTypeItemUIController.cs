@@ -26,9 +26,9 @@ public class CharacterFiltrateTypeItemUIController : UIControllerBase
 
 	public event Action<Type> EventOnClearButtonClick;
 
-	public void InitItem(Type _1)
+	public void InitItem(Type p1)
 	{
-		m_filtrateType = _1;
+		m_filtrateType = p1;
 		EventOnEnumButtonClick = null;
 		EventOnClearButtonClick = null;
 		if (null != m_clearButton)
@@ -48,27 +48,27 @@ public class CharacterFiltrateTypeItemUIController : UIControllerBase
 			if (Enum.IsDefined(FiltrateType, num2))
 			{
 				CharacterFiltrateTypeEnumItemUIController characterFiltrateTypeEnumItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterFiltrateTypeEnumItemUIController>(child);
-				characterFiltrateTypeEnumItemUIController.InitItem(_1, num2);
+				characterFiltrateTypeEnumItemUIController.InitItem(p1, num2);
 				characterFiltrateTypeEnumItemUIController.EventOnButtonClick += OnEnumButtonClick;
 				m_enumItemList.Add(characterFiltrateTypeEnumItemUIController);
 			}
 			else
 			{
-				child.SetActiveSafely(_1: false);
+				child.SetActiveSafely(p2: false);
 			}
 			num++;
 		}
 	}
 
-	public void UpdateItem(CharFiltrateInfo _1, bool _1)
+	public void UpdateItem(CharFiltrateInfo p1, bool p2)
 	{
-		bool flag = CharFiltrateInfo.IsFiltrateTypeUnlock(m_filtrateType) && _1.ContainsType(m_filtrateType);
-		gameObject.SetActiveSafely(flag & _1);
-		if (!(flag & _1))
+		bool flag = CharFiltrateInfo.IsFiltrateTypeUnlock(m_filtrateType) && p1.ContainsType(m_filtrateType);
+		gameObject.SetActiveSafely(flag & p2);
+		if (!(flag & p2))
 		{
 			return;
 		}
-		List<int> value = _1.GetValue(m_filtrateType);
+		List<int> value = p1.GetValue(m_filtrateType);
 		m_clearButton.SetActiveSafely(value != null && value.Count > 0);
 		foreach (CharacterFiltrateTypeEnumItemUIController enumItem in m_enumItemList)
 		{
@@ -76,11 +76,11 @@ public class CharacterFiltrateTypeItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnEnumButtonClick(Type _1, int _1)
+	private void OnEnumButtonClick(Type p1, int p2)
 	{
 		if (CharFiltrateInfo.IsFiltrateTypeUnlock(m_filtrateType) && EventOnEnumButtonClick != null)
 		{
-			EventOnEnumButtonClick(_1, _1);
+			EventOnEnumButtonClick(p1, p2);
 		}
 	}
 

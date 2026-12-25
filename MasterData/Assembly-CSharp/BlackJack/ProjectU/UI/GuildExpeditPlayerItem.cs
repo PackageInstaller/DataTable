@@ -53,9 +53,9 @@ public class GuildExpeditPlayerItem : MonoBehaviour
 		transform.GetComponent<ButtonEx>().onClick.AddListener(OnPlayerBtnClick);
 	}
 
-	private void OnScrollCellIndex(int _1)
+	private void OnScrollCellIndex(int p1)
 	{
-		ItemIndex = _1;
+		ItemIndex = p1;
 		if (EventOnScrollCellIndex != null)
 		{
 			EventOnScrollCellIndex(this);
@@ -70,30 +70,30 @@ public class GuildExpeditPlayerItem : MonoBehaviour
 		}
 	}
 
-	public void ShowPlayerInfo(GuildMemberInfo _1)
+	public void ShowPlayerInfo(GuildMemberInfo p1)
 	{
-		m_info = _1;
+		m_info = p1;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		if (m_info != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && m_info.Summary != null)
 		{
 			bool flag = GuildUIUtilExpedit.HaveFightLatestBoss(m_info.UserId);
-			bool flag2 = m_info.Summary.Online || projectUPlayerContext.GamePlayer._0024ojD() == m_info.UserId;
+			bool flag2 = m_info.Summary.Online || projectUPlayerContext.GamePlayer._0024qkD() == m_info.UserId;
 			m_power.text = GuildUIUtilExpedit.GetFightLatestBossValue(m_info.UserId).ToString();
 			m_level.text = m_info.Summary.Level.ToString();
 			m_name.text = m_info.Summary.Name;
 			m_dotText.SetActiveSafely(m_name.preferredWidth > m_name.rectTransform.sizeDelta.x);
 			UIUtility.SetPlayerHead(m_info.Summary, m_head, m_rarity, m_headFrame, !flag && !flag2);
 			CommonUIStateController stateCtrl = m_stateCtrl;
-			string text;
+			string p2;
 			if (flag)
 			{
-				text = "Normal";
+				p2 = "Normal";
 			}
 			else
 			{
-				text = ((!flag2) ? "Offline" : "Normal");
+				p2 = ((!flag2) ? "Offline" : "Normal");
 			}
-			stateCtrl.SetToUIStateExtra(text);
+			stateCtrl.SetToUIStateExtra(p2);
 			m_power.gameObject.SetActiveSafely(flag);
 			m_selectImage.SetActiveSafely(flag);
 		}

@@ -4,19 +4,19 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufEffectTargetsCollectorByMovePassThrough : ActorBufEffectTargetsCollector
 {
-	private readonly int _0024mi;
+	private readonly int _0024Mi;
 
-	public ActorBufEffectTargetsCollectorByMovePassThrough(ActorBufBase _1, int _1, int _1 = 0, int _1 = 0)
-		: base(_1, _1, _1)
+	public ActorBufEffectTargetsCollectorByMovePassThrough(ActorBufBase p1, int p2, int p3 = 0, int p4 = 0)
+		: base(p1, p3, p4)
 	{
-		_0024mi = _1;
+		_0024Mi = p2;
 	}
 
-	public override void _0024RkC()
+	public override void _0024plC()
 	{
-		MovePassThroughInfo movePassThroughInfo = m_buf._0024El()._0024vdd();
+		MovePassThroughInfo movePassThroughInfo = m_buf._0024El()._0024xed();
 		List<BattleActorBase> list = new List<BattleActorBase>();
-		if (_0024mi == 0)
+		if (_0024Mi == 0)
 		{
 			list = movePassThroughInfo.m_passThroughActors;
 		}
@@ -28,11 +28,11 @@ public class ActorBufEffectTargetsCollectorByMovePassThrough : ActorBufEffectTar
 				{
 					break;
 				}
-				if (_0024mi == 2 && BattleTeamTypeRelationship._0024hyA(m_buf._0024al(), passThroughActor))
+				if (_0024Mi == 2 && BattleTeamTypeRelationship._0024bYA(m_buf._0024al(), passThroughActor))
 				{
 					list.Add(passThroughActor);
 				}
-				if (_0024mi == 1 && !BattleTeamTypeRelationship._0024hyA(m_buf._0024al(), passThroughActor))
+				if (_0024Mi == 1 && !BattleTeamTypeRelationship._0024bYA(m_buf._0024al(), passThroughActor))
 				{
 					list.Add(passThroughActor);
 				}

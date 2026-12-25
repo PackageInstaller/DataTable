@@ -22,19 +22,19 @@ public class PropertyItemMergeCtrlWithLock : PropertyItemMergeCtrl
 		m_btnLock.AddClickListener(OnLockSwitch);
 	}
 
-	public void SetLock(bool _1)
+	public void SetLock(bool p1)
 	{
-		mbLock = _1;
-		m_locstate.SetToUIStateExtra(_1 ? "Lock" : "Unlock");
+		mbLock = p1;
+		m_locstate.SetToUIStateExtra(p1 ? "Lock" : "Unlock");
 	}
 
-	public void ShowLock(bool _1)
+	public void ShowLock(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
-			SetLock(_1: false);
+			SetLock(p1: false);
 		}
-		m_btnLock.gameObject.SetActiveSafely(_1);
+		m_btnLock.gameObject.SetActiveSafely(p1);
 	}
 
 	public void OnLockSwitch()

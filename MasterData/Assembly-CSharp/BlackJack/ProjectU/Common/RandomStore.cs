@@ -9,29 +9,29 @@ namespace BlackJack.ProjectU.Common;
 public class RandomStore
 {
 	[CompilerGenerated]
-	private int _0024hoA;
+	private int _0024aOA;
 
 	[CompilerGenerated]
-	private DateTime _0024HoA;
+	private DateTime _0024AOA;
 
 	[CompilerGenerated]
-	private int _0024ioA;
+	private int _0024bOA;
 
 	public List<RandomStoreItem> Items = new List<RandomStoreItem>();
 
-	private ConfigDataRandomStoreInfo _0024IoA;
+	private ConfigDataRandomStoreInfo _0024BOA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024hoA;
+			return _0024aOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hoA = value;
+			_0024aOA = value;
 		}
 	}
 
@@ -40,12 +40,12 @@ public class RandomStore
 		[CompilerGenerated]
 		get
 		{
-			return _0024HoA;
+			return _0024AOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HoA = value;
+			_0024AOA = value;
 		}
 	}
 
@@ -54,60 +54,60 @@ public class RandomStore
 		[CompilerGenerated]
 		get
 		{
-			return _0024ioA;
+			return _0024bOA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ioA = value;
+			_0024bOA = value;
 		}
 	}
 
-	public CurrencyType _0024Skb()
+	public CurrencyType _0024YKb()
 	{
-		return _0024vkb().CurrencyType;
+		return _0024blb().CurrencyType;
 	}
 
-	public int _0024tkb()
+	public int _0024zKb()
 	{
-		return _0024vkb().Price;
+		return _0024blb().Price;
 	}
 
-	public RandomStoreItem _0024Tkb(int _1)
+	public RandomStoreItem _0024ZKb(int p1)
 	{
-		if (Items.Count > _1 && _1 >= 0)
+		if (Items.Count > p1 && p1 >= 0)
 		{
-			return Items.get_Item(_1);
+			return Items.get_Item(p1);
 		}
 		return null;
 	}
 
-	public int _0024ukb(int _1)
+	public int _0024alb(int p1)
 	{
-		return Items.FindIndex((RandomStoreItem randomStoreItem) => randomStoreItem.Id == _1);
+		return Items.FindIndex((RandomStoreItem randomStoreItem) => randomStoreItem.Id == p1);
 	}
 
-	public RandomStoreRefreshType _0024Ukb()
+	public RandomStoreRefreshType _0024Alb()
 	{
-		return _0024vkb().RefreshType;
+		return _0024blb().RefreshType;
 	}
 
-	public ConfigDataRandomStoreInfo _0024vkb()
+	public ConfigDataRandomStoreInfo _0024blb()
 	{
-		if (_0024IoA == null)
+		if (_0024BOA == null)
 		{
-			_0024IoA = ConfigDataLoader.Instance.GetConfigDataRandomStoreInfo(Id);
+			_0024BOA = ConfigDataLoader.Instance.GetConfigDataRandomStoreInfo(Id);
 		}
-		return _0024IoA;
+		return _0024BOA;
 	}
 
-	public void _0024Vkb(int _1, Random _1)
+	public void _0024Blb(int p1, Random p2)
 	{
 		Items.Clear();
-		RandomStoreItemDataKey key = new RandomStoreItemDataKey(Id, _1);
+		RandomStoreItemDataKey key = new RandomStoreItemDataKey(Id, p1);
 		if (!RandomStoreDataHelper.Stores.TryGetValue(key, out var value))
 		{
-			DebugUtility._0024rdb("RandomStore::GenerateItems key not found storeId={0}, levelZoneId={1}", Id, _1);
+			DebugUtility._0024WDb("RandomStore::GenerateItems key not found storeId={0}, levelZoneId={1}", Id, p1);
 			return;
 		}
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
@@ -125,7 +125,7 @@ public class RandomStore
 		List<RandomStoreItem> list = new List<RandomStoreItem>();
 		for (int j = 0; j < configDataRandomStoreInfo.ItemCount; j++)
 		{
-			int randomNumberByWeight = _1.GetRandomNumberByWeight(dictionary, num);
+			int randomNumberByWeight = p2.GetRandomNumberByWeight(dictionary, num);
 			RandomStoreItem item = new RandomStoreItem
 			{
 				Id = value.get_Item(randomNumberByWeight).Id

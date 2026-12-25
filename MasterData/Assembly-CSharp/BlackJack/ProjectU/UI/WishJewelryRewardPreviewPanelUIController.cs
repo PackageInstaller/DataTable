@@ -38,25 +38,25 @@ public class WishJewelryRewardPreviewPanelUIController : UIControllerBase
 		GameObjectUtility.AddControllerToGameObject<WishJewelrySelectItemUIController>(m_rewardItemObj);
 		GameObjectUtility.AddControllerToGameObject<WishJewelryRewardPreviewGroupUIController>(m_groupItemObj);
 		m_itemPool.Setup(m_groupItemObj, m_groupRoot);
-		m_groupItemObj.SetActiveSafely(_1: false);
-		m_rewardItemObj.SetActiveSafely(_1: false);
+		m_groupItemObj.SetActiveSafely(p2: false);
+		m_rewardItemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
-		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024ade(_1);
+		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024Iee(p1);
 		m_itemPool.Deactive();
 		int num = 0;
 		foreach (int poolId in configDataWishJewelryOperationalInfo.PoolIds)
 		{
-			bool _2 = false;
-			WishJewelryRewardPreviewGroupUIController wishJewelryRewardPreviewGroupUIController = m_itemPool.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			WishJewelryRewardPreviewGroupUIController wishJewelryRewardPreviewGroupUIController = m_itemPool.Allocate(out p2);
+			if (p2)
 			{
 				wishJewelryRewardPreviewGroupUIController.Init(m_rewardItemObj);
 				wishJewelryRewardPreviewGroupUIController.EventOnRewardItemClick += OnRewardItemClick;
@@ -66,11 +66,11 @@ public class WishJewelryRewardPreviewPanelUIController : UIControllerBase
 		}
 	}
 
-	private void OnRewardItemClick(GameObject _1, int _1)
+	private void OnRewardItemClick(GameObject p1, int p2)
 	{
 		if (EventOnRewardItemClick != null)
 		{
-			EventOnRewardItemClick(_1, _1);
+			EventOnRewardItemClick(p1, p2);
 		}
 	}
 }

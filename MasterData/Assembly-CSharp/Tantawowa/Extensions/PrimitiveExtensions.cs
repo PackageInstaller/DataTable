@@ -5,119 +5,119 @@ namespace Tantawowa.Extensions;
 
 public static class PrimitiveExtensions
 {
-	public static int ClampIndex(this int _1, int _1, int _1)
+	public static int ClampIndex(this int p1, int p2, int p3)
 	{
-		if (_1 > _1)
+		if (p1 > p3)
 		{
 			return 0;
 		}
-		if (_1 < _1)
+		if (p1 < p2)
 		{
-			return _1;
+			return p3;
 		}
-		return _1;
+		return p1;
 	}
 
-	public static bool IsValidAsType(this string _1, Type _1)
+	public static bool IsValidAsType(this string p1, Type p2)
 	{
 		bool result = false;
-		if (_1 == typeof(string))
+		if (p2 == typeof(string))
 		{
 			result = true;
 		}
-		else if (_1 == typeof(float))
+		else if (p2 == typeof(float))
 		{
-			result = float.TryParse(_1, out var _);
+			result = float.TryParse(p1, out var _);
 		}
-		else if (_1 == typeof(int))
+		else if (p2 == typeof(int))
 		{
-			result = int.TryParse(_1, out var _);
+			result = int.TryParse(p1, out var _);
 		}
-		else if (_1 == typeof(bool))
+		else if (p2 == typeof(bool))
 		{
-			result = bool.TryParse(_1, out var _);
+			result = bool.TryParse(p1, out var _);
 		}
 		return result;
 	}
 
-	public static T ConvertToType<T>(this string _1)
+	public static T ConvertToType<T>(this string p1)
 	{
 		Type typeFromHandle = typeof(T);
 		if (typeFromHandle == typeof(string))
 		{
-			return (T)(object)_1;
+			return (T)(object)p1;
 		}
 		bool result3;
 		if (typeFromHandle == typeof(float))
 		{
-			if (float.TryParse(_1, out var result))
+			if (float.TryParse(p1, out var result))
 			{
 				return (T)(object)result;
 			}
 		}
 		else if (typeFromHandle == typeof(int))
 		{
-			if (int.TryParse(_1, out var result2))
+			if (int.TryParse(p1, out var result2))
 			{
 				return (T)(object)result2;
 			}
 		}
-		else if (typeFromHandle == typeof(bool) && bool.TryParse(_1, out result3))
+		else if (typeFromHandle == typeof(bool) && bool.TryParse(p1, out result3))
 		{
 			return (T)(object)result3;
 		}
 		return default;
 	}
 
-	public static double RoundUpToNearest(this double _1, double _1)
+	public static double RoundUpToNearest(this double p1, double p2)
 	{
-		if (_1 != 0.0)
+		if (p2 != 0.0)
 		{
-			return Math.Ceiling(_1 / _1) * _1;
+			return Math.Ceiling(p1 / p2) * p2;
 		}
-		return _1;
+		return p1;
 	}
 
-	public static double RoundDownToNearest(this double _1, double _1)
+	public static double RoundDownToNearest(this double p1, double p2)
 	{
-		if (_1 != 0.0)
+		if (p2 != 0.0)
 		{
-			return Math.Floor(_1 / _1) * _1;
+			return Math.Floor(p1 / p2) * p2;
 		}
-		return _1;
+		return p1;
 	}
 
-	public static float RoundUpToNearest(this float _1, float _1)
+	public static float RoundUpToNearest(this float p1, float p2)
 	{
-		if (_1 != 0f)
+		if (p2 != 0f)
 		{
-			return Mathf.Ceil(_1 / _1) * _1;
+			return Mathf.Ceil(p1 / p2) * p2;
 		}
-		return _1;
+		return p1;
 	}
 
-	public static float RoundDownToNearest(this float _1, float _1)
+	public static float RoundDownToNearest(this float p1, float p2)
 	{
-		if (_1 != 0f)
+		if (p2 != 0f)
 		{
-			return Mathf.Floor(_1 / _1) * _1;
+			return Mathf.Floor(p1 / p2) * p2;
 		}
-		return _1;
+		return p1;
 	}
 
-	public static int RoundUpToNearest(this int _1, int _1)
+	public static int RoundUpToNearest(this int p1, int p2)
 	{
-		return (int)((_1 == 0) ? ((float)_1) : (Mathf.Ceil(_1 / _1) * (float)_1));
+		return (int)((p2 == 0) ? ((float)p1) : (Mathf.Ceil(p1 / p2) * (float)p2));
 	}
 
-	public static int RoundDownToNearest(this int _1, int _1)
+	public static int RoundDownToNearest(this int p1, int p2)
 	{
-		return (int)((_1 == 0) ? ((float)_1) : (Mathf.Floor(_1 / _1) * (float)_1));
+		return (int)((p2 == 0) ? ((float)p1) : (Mathf.Floor(p1 / p2) * (float)p2));
 	}
 
-	public static int Flip(this int _1)
+	public static int Flip(this int p1)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
 			return 0;
 		}

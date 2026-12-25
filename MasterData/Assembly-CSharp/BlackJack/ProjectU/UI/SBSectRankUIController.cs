@@ -93,26 +93,26 @@ public class SBSectRankUIController : UIControllerBase
 		m_reputationRewardBtn.OnClick.AddListener(OnReputationBtnClick);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanelInfo(bool _1, int _1, List<SBSectRankListUserSummaryInfo> _1)
+	public void UpdatePanelInfo(bool p1, int p2, List<SBSectRankListUserSummaryInfo> p3)
 	{
-		m_rankList = _1;
+		m_rankList = p3;
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			int num = _1;
-			m_forceTxt.text = projectUPlayerContext.GamePlayer._0024PDe().ToString();
-			m_rankTxt.text = ((num != int.MaxValue && num != 0) ? num.ToString() : ConfigDataUtils._0024nGb(StringTableId.StringTableId_NotInRank));
+			int num = p2;
+			m_forceTxt.text = projectUPlayerContext.GamePlayer._0024yEe().ToString();
+			m_rankTxt.text = ((num != int.MaxValue && num != 0) ? num.ToString() : ConfigDataUtils._0024thb(StringTableId.StringTableId_NotInRank));
 			SBSectHomeUIUtil.AttachHallPrefab(m_hallDummy);
 			SBSectHomeUIUtil.AttachPlaquePrefab(m_plaqueDummy);
-			if (_1)
+			if (p1)
 			{
 				UpdataData();
 				m_rankScroll.totalCount = ((m_rankList != null) ? m_rankList.Count : 0);
-				ChangeViewTo(0, _1: true);
+				ChangeViewTo(0, p2: true);
 			}
 			else
 			{
@@ -121,63 +121,63 @@ public class SBSectRankUIController : UIControllerBase
 		}
 	}
 
-	private void ChangeViewTo(int _1, bool _1 = false)
+	private void ChangeViewTo(int p1, bool p2 = false)
 	{
-		m_curViewType = _1;
-		m_switchCtrl.SetToUIStateExtra(_1 switch
+		m_curViewType = p1;
+		m_switchCtrl.SetToUIStateExtra(p1 switch
 		{
 			1 => "RankReward", 
 			0 => "PowerRank", 
 			_ => "PowerReward", 
 		});
-		m_rankBtnCtrl.SetToUIStateExtra((_1 == 0) ? "Normal" : "Gray");
-		m_rankRewardBtnCtrl.SetToUIStateExtra((_1 == 1) ? "Normal" : "Gray");
-		m_reputationRewardBtnCtrl.SetToUIStateExtra((_1 == 2) ? "Normal" : "Gray");
-		if (_1 == 0)
+		m_rankBtnCtrl.SetToUIStateExtra((p1 == 0) ? "Normal" : "Gray");
+		m_rankRewardBtnCtrl.SetToUIStateExtra((p1 == 1) ? "Normal" : "Gray");
+		m_reputationRewardBtnCtrl.SetToUIStateExtra((p1 == 2) ? "Normal" : "Gray");
+		if (p1 == 0)
 		{
 			float verticalNormalizedPosition = m_rankScroll.verticalNormalizedPosition;
-			m_rankScroll.RefillCells((!_1) ? m_rankScroll.StartItemIndex : 0, _1);
-			if (!_1)
+			m_rankScroll.RefillCells((!p2) ? m_rankScroll.StartItemIndex : 0, p2);
+			if (!p2)
 			{
 				m_rankScroll.verticalNormalizedPosition = verticalNormalizedPosition;
 			}
 			return;
 		}
 		m_rewardPool.Deactive();
-		bool _2 = false;
-		if (_1 == 1)
+		bool p3 = false;
+		if (p1 == 1)
 		{
 			for (int i = 0; i < m_rankRewardLst.Count; i++)
 			{
-				m_rewardPool.Allocate(out _2).UpdateView(m_rankRewardLst.get_Item(i), i);
+				m_rewardPool.Allocate(out p3).UpdateView(m_rankRewardLst.get_Item(i), i);
 			}
 		}
 		else
 		{
 			for (int j = 0; j < m_reputationRewardLst.Count; j++)
 			{
-				m_rewardPool.Allocate(out _2).UpdateView(m_reputationRewardLst.get_Item(j), j);
+				m_rewardPool.Allocate(out p3).UpdateView(m_reputationRewardLst.get_Item(j), j);
 			}
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		SBSectRankItemUIController sBSectRankItemUIController = GameObjectUtility.AddControllerToGameObject<SBSectRankItemUIController>(_1);
+		SBSectRankItemUIController sBSectRankItemUIController = GameObjectUtility.AddControllerToGameObject<SBSectRankItemUIController>(p2);
 		sBSectRankItemUIController.Init(sBSectRankItemUIController);
 		sBSectRankItemUIController.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(sBSectRankItemUIController.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnUIItemNeedFill));
 		sBSectRankItemUIController.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(sBSectRankItemUIController.EventOnUIItemClick, new Action<UIControllerBase>(OnUIItemClick));
 	}
 
-	private void OnUIItemNeedFill(UIControllerBase _1)
+	private void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		SBSectRankItemUIController sBSectRankItemUIController = _1 as SBSectRankItemUIController;
+		SBSectRankItemUIController sBSectRankItemUIController = p1 as SBSectRankItemUIController;
 		sBSectRankItemUIController.UpdateView(m_rankList.get_Item(sBSectRankItemUIController.ItemIndex));
 	}
 
-	private void OnUIItemClick(UIControllerBase _1)
+	private void OnUIItemClick(UIControllerBase p1)
 	{
-		SBSectRankItemUIController sBSectRankItemUIController = _1 as SBSectRankItemUIController;
+		SBSectRankItemUIController sBSectRankItemUIController = p1 as SBSectRankItemUIController;
 		if (EventOnPlayerItemClick != null)
 		{
 			EventOnPlayerItemClick(sBSectRankItemUIController.ItemIndex);
@@ -217,7 +217,7 @@ public class SBSectRankUIController : UIControllerBase
 		{
 			m_reputationRewardLst.Add(item.Value);
 		}
-		m_reputationRewardLst.Sort((ConfigDataSelfBuildSectWeekRankRewardInfo configDataSelfBuildSectWeekRankRewardInfo2, ConfigDataSelfBuildSectWeekRankRewardInfo configDataSelfBuildSectWeekRankRewardInfo) => configDataSelfBuildSectWeekRankRewardInfo.ForceRange - configDataSelfBuildSectWeekRankRewardInfo2.ForceRange);
+		m_reputationRewardLst.Sort((ConfigDataSelfBuildSectWeekRankRewardInfo p1, ConfigDataSelfBuildSectWeekRankRewardInfo p2) => p2.ForceRange - p1.ForceRange);
 		foreach (KeyValuePair<int, ConfigDataSelfBuildSectSeasonRankRewardInfo> item2 in allConfigDataSelfBuildSectSeasonRankRewardInfo)
 		{
 			if (item2.Value.RewardMailTemplateId >= 1)
@@ -225,6 +225,6 @@ public class SBSectRankUIController : UIControllerBase
 				m_rankRewardLst.Add(item2.Value);
 			}
 		}
-		m_rankRewardLst.Sort((ConfigDataSelfBuildSectSeasonRankRewardInfo configDataSelfBuildSectSeasonRankRewardInfo, ConfigDataSelfBuildSectSeasonRankRewardInfo configDataSelfBuildSectSeasonRankRewardInfo2) => configDataSelfBuildSectSeasonRankRewardInfo.ID - configDataSelfBuildSectSeasonRankRewardInfo2.ID);
+		m_rankRewardLst.Sort((ConfigDataSelfBuildSectSeasonRankRewardInfo p1, ConfigDataSelfBuildSectSeasonRankRewardInfo p2) => p1.ID - p2.ID);
 	}
 }

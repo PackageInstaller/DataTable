@@ -130,7 +130,7 @@ public sealed class ConfigDataBattlePassActivationShowInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TextShowStrKey
@@ -145,7 +145,7 @@ public sealed class ConfigDataBattlePassActivationShowInfo : IMessage<ConfigData
 		}
 	}
 
-	public string TextShow => ConfigDataUtils._0024MGb(TextShowStrKey);
+	public string TextShow => ConfigDataUtils._0024Shb(TextShowStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBattlePassActivationShowInfo()
@@ -153,18 +153,18 @@ public sealed class ConfigDataBattlePassActivationShowInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattlePassActivationShowInfo(ConfigDataBattlePassActivationShowInfo _1)
+	public ConfigDataBattlePassActivationShowInfo(ConfigDataBattlePassActivationShowInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Icon_ = _1.Icon_;
-		ItemShow_ = _1.ItemShow_.Clone();
-		AdvanceActivitionReward_ = _1.AdvanceActivitionReward_.Clone();
-		OrginalPrice_ = _1.OrginalPrice_;
-		LevelUpTo_ = _1.LevelUpTo_;
-		NameStrKey_ = _1.NameStrKey_;
-		TextShowStrKey_ = _1.TextShowStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Icon_ = p1.Icon_;
+		ItemShow_ = p1.ItemShow_.Clone();
+		AdvanceActivitionReward_ = p1.AdvanceActivitionReward_.Clone();
+		OrginalPrice_ = p1.OrginalPrice_;
+		LevelUpTo_ = p1.LevelUpTo_;
+		NameStrKey_ = p1.NameStrKey_;
+		TextShowStrKey_ = p1.TextShowStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -174,55 +174,55 @@ public sealed class ConfigDataBattlePassActivationShowInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattlePassActivationShowInfo);
+		return Equals(p1 as ConfigDataBattlePassActivationShowInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattlePassActivationShowInfo _1)
+	public bool Equals(ConfigDataBattlePassActivationShowInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (!ItemShow_.Equals(_1.ItemShow_))
+		if (!ItemShow_.Equals(p1.ItemShow_))
 		{
 			return false;
 		}
-		if (!AdvanceActivitionReward_.Equals(_1.AdvanceActivitionReward_))
+		if (!AdvanceActivitionReward_.Equals(p1.AdvanceActivitionReward_))
 		{
 			return false;
 		}
-		if (OrginalPrice != _1.OrginalPrice)
+		if (OrginalPrice != p1.OrginalPrice)
 		{
 			return false;
 		}
-		if (LevelUpTo != _1.LevelUpTo)
+		if (LevelUpTo != p1.LevelUpTo)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (TextShowStrKey != _1.TextShowStrKey)
+		if (TextShowStrKey != p1.TextShowStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -269,43 +269,43 @@ public sealed class ConfigDataBattlePassActivationShowInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(26);
+			p1.WriteString(Icon);
 		}
-		ItemShow_.WriteTo(_1, _repeated_ItemShow_codec);
-		AdvanceActivitionReward_.WriteTo(_1, _repeated_AdvanceActivitionReward_codec);
+		ItemShow_.WriteTo(p1, _repeated_ItemShow_codec);
+		AdvanceActivitionReward_.WriteTo(p1, _repeated_AdvanceActivitionReward_codec);
 		if (OrginalPrice != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(OrginalPrice);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(OrginalPrice);
 		}
 		if (LevelUpTo != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(LevelUpTo);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(LevelUpTo);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(NameStrKey);
 		}
 		if (TextShowStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(TextShowStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(TextShowStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -347,24 +347,24 @@ public sealed class ConfigDataBattlePassActivationShowInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattlePassActivationShowInfo _1)
+	public void MergeFrom(ConfigDataBattlePassActivationShowInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
 		if (ItemShow_ == CommonFields.DefaultInts)
 		{
 			ItemShow_ = CommonFields.TempInts;
-			ItemShow_.Add(_1.ItemShow_);
+			ItemShow_.Add(p1.ItemShow_);
 			if (ItemShow_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -376,12 +376,12 @@ public sealed class ConfigDataBattlePassActivationShowInfo : IMessage<ConfigData
 		}
 		else
 		{
-			ItemShow_.Add(_1.ItemShow_);
+			ItemShow_.Add(p1.ItemShow_);
 		}
 		if (AdvanceActivitionReward_ == CommonFields.DefaultItemInfos)
 		{
 			AdvanceActivitionReward_ = CommonFields.TempItemInfos;
-			AdvanceActivitionReward_.Add(_1.AdvanceActivitionReward_);
+			AdvanceActivitionReward_.Add(p1.AdvanceActivitionReward_);
 			if (AdvanceActivitionReward_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -393,50 +393,50 @@ public sealed class ConfigDataBattlePassActivationShowInfo : IMessage<ConfigData
 		}
 		else
 		{
-			AdvanceActivitionReward_.Add(_1.AdvanceActivitionReward_);
+			AdvanceActivitionReward_.Add(p1.AdvanceActivitionReward_);
 		}
-		if (_1.OrginalPrice != 0)
+		if (p1.OrginalPrice != 0)
 		{
-			OrginalPrice = _1.OrginalPrice;
+			OrginalPrice = p1.OrginalPrice;
 		}
-		if (_1.LevelUpTo != 0)
+		if (p1.LevelUpTo != 0)
 		{
-			LevelUpTo = _1.LevelUpTo;
+			LevelUpTo = p1.LevelUpTo;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.TextShowStrKey.Length != 0)
+		if (p1.TextShowStrKey.Length != 0)
 		{
-			TextShowStrKey = _1.TextShowStrKey;
+			TextShowStrKey = p1.TextShowStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 32u:
 			case 34u:
 				if (ItemShow_ == CommonFields.DefaultInts)
 				{
 					ItemShow_ = CommonFields.TempInts;
-					ItemShow_.AddEntriesFrom(_1, _repeated_ItemShow_codec);
+					ItemShow_.AddEntriesFrom(p1, _repeated_ItemShow_codec);
 					if (ItemShow_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -448,14 +448,14 @@ public sealed class ConfigDataBattlePassActivationShowInfo : IMessage<ConfigData
 				}
 				else
 				{
-					ItemShow_.AddEntriesFrom(_1, _repeated_ItemShow_codec);
+					ItemShow_.AddEntriesFrom(p1, _repeated_ItemShow_codec);
 				}
 				break;
 			case 42u:
 				if (AdvanceActivitionReward_ == CommonFields.DefaultItemInfos)
 				{
 					AdvanceActivitionReward_ = CommonFields.TempItemInfos;
-					AdvanceActivitionReward_.AddEntriesFrom(_1, _repeated_AdvanceActivitionReward_codec);
+					AdvanceActivitionReward_.AddEntriesFrom(p1, _repeated_AdvanceActivitionReward_codec);
 					if (AdvanceActivitionReward_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -467,20 +467,20 @@ public sealed class ConfigDataBattlePassActivationShowInfo : IMessage<ConfigData
 				}
 				else
 				{
-					AdvanceActivitionReward_.AddEntriesFrom(_1, _repeated_AdvanceActivitionReward_codec);
+					AdvanceActivitionReward_.AddEntriesFrom(p1, _repeated_AdvanceActivitionReward_codec);
 				}
 				break;
 			case 48u:
-				OrginalPrice = _1.ReadInt32();
+				OrginalPrice = p1.ReadInt32();
 				break;
 			case 56u:
-				LevelUpTo = _1.ReadInt32();
+				LevelUpTo = p1.ReadInt32();
 				break;
 			case 66u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				TextShowStrKey = string.Intern(_1.ReadString());
+				TextShowStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

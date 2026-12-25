@@ -30,8 +30,8 @@ public class ExpInstanceInfo : UnchartedDailyGroupItemInfo
 
 	public override int openedLevel => config.OpenPlayerLevel;
 
-	public void Init(ConfigDataExpInstanceLevelInfo _1)
+	public void Init(ConfigDataExpInstanceLevelInfo p1)
 	{
-		config = _1;
+		config = p1;
 	}
 }

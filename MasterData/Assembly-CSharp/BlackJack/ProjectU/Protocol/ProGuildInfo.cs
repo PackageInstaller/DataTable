@@ -197,20 +197,20 @@ public sealed class ProGuildInfo : IMessage<ProGuildInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildInfo(ProGuildInfo _1)
+	public ProGuildInfo(ProGuildInfo p1)
 		: this()
 	{
-		BasicInfo_ = ((_1.BasicInfo_ != null) ? _1.BasicInfo_.Clone() : null);
-		MembersInfo_ = ((_1.MembersInfo_ != null) ? _1.MembersInfo_.Clone() : null);
-		MomentDSInfo_ = ((_1.MomentDSInfo_ != null) ? _1.MomentDSInfo_.Clone() : null);
-		MissionDSInfo_ = ((_1.MissionDSInfo_ != null) ? _1.MissionDSInfo_.Clone() : null);
-		LogDSInfo_ = ((_1.LogDSInfo_ != null) ? _1.LogDSInfo_.Clone() : null);
-		ActivityDSInfo_ = ((_1.ActivityDSInfo_ != null) ? _1.ActivityDSInfo_.Clone() : null);
-		OperationalActivityDSInfo_ = ((_1.OperationalActivityDSInfo_ != null) ? _1.OperationalActivityDSInfo_.Clone() : null);
-		GuildTalentDSInfo_ = ((_1.GuildTalentDSInfo_ != null) ? _1.GuildTalentDSInfo_.Clone() : null);
-		ExpeditionTeamDSInfo_ = ((_1.ExpeditionTeamDSInfo_ != null) ? _1.ExpeditionTeamDSInfo_.Clone() : null);
-		BattleDSInfo_ = ((_1.BattleDSInfo_ != null) ? _1.BattleDSInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BasicInfo_ = ((p1.BasicInfo_ != null) ? p1.BasicInfo_.Clone() : null);
+		MembersInfo_ = ((p1.MembersInfo_ != null) ? p1.MembersInfo_.Clone() : null);
+		MomentDSInfo_ = ((p1.MomentDSInfo_ != null) ? p1.MomentDSInfo_.Clone() : null);
+		MissionDSInfo_ = ((p1.MissionDSInfo_ != null) ? p1.MissionDSInfo_.Clone() : null);
+		LogDSInfo_ = ((p1.LogDSInfo_ != null) ? p1.LogDSInfo_.Clone() : null);
+		ActivityDSInfo_ = ((p1.ActivityDSInfo_ != null) ? p1.ActivityDSInfo_.Clone() : null);
+		OperationalActivityDSInfo_ = ((p1.OperationalActivityDSInfo_ != null) ? p1.OperationalActivityDSInfo_.Clone() : null);
+		GuildTalentDSInfo_ = ((p1.GuildTalentDSInfo_ != null) ? p1.GuildTalentDSInfo_.Clone() : null);
+		ExpeditionTeamDSInfo_ = ((p1.ExpeditionTeamDSInfo_ != null) ? p1.ExpeditionTeamDSInfo_.Clone() : null);
+		BattleDSInfo_ = ((p1.BattleDSInfo_ != null) ? p1.BattleDSInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -220,63 +220,63 @@ public sealed class ProGuildInfo : IMessage<ProGuildInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildInfo);
+		return Equals(p1 as ProGuildInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildInfo _1)
+	public bool Equals(ProGuildInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(BasicInfo, _1.BasicInfo))
+		if (!object.Equals(BasicInfo, p1.BasicInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(MembersInfo, _1.MembersInfo))
+		if (!object.Equals(MembersInfo, p1.MembersInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(MomentDSInfo, _1.MomentDSInfo))
+		if (!object.Equals(MomentDSInfo, p1.MomentDSInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(MissionDSInfo, _1.MissionDSInfo))
+		if (!object.Equals(MissionDSInfo, p1.MissionDSInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(LogDSInfo, _1.LogDSInfo))
+		if (!object.Equals(LogDSInfo, p1.LogDSInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(ActivityDSInfo, _1.ActivityDSInfo))
+		if (!object.Equals(ActivityDSInfo, p1.ActivityDSInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(OperationalActivityDSInfo, _1.OperationalActivityDSInfo))
+		if (!object.Equals(OperationalActivityDSInfo, p1.OperationalActivityDSInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(GuildTalentDSInfo, _1.GuildTalentDSInfo))
+		if (!object.Equals(GuildTalentDSInfo, p1.GuildTalentDSInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(ExpeditionTeamDSInfo, _1.ExpeditionTeamDSInfo))
+		if (!object.Equals(ExpeditionTeamDSInfo, p1.ExpeditionTeamDSInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(BattleDSInfo, _1.BattleDSInfo))
+		if (!object.Equals(BattleDSInfo, p1.BattleDSInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -337,61 +337,61 @@ public sealed class ProGuildInfo : IMessage<ProGuildInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BasicInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(BasicInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(BasicInfo);
 		}
 		if (MembersInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(MembersInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(MembersInfo);
 		}
 		if (MomentDSInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(MomentDSInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(MomentDSInfo);
 		}
 		if (MissionDSInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(MissionDSInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(MissionDSInfo);
 		}
 		if (LogDSInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(LogDSInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(LogDSInfo);
 		}
 		if (ActivityDSInfo_ != null)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteMessage(ActivityDSInfo);
+			p1.WriteRawTag(50);
+			p1.WriteMessage(ActivityDSInfo);
 		}
 		if (OperationalActivityDSInfo_ != null)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteMessage(OperationalActivityDSInfo);
+			p1.WriteRawTag(58);
+			p1.WriteMessage(OperationalActivityDSInfo);
 		}
 		if (GuildTalentDSInfo_ != null)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteMessage(GuildTalentDSInfo);
+			p1.WriteRawTag(66);
+			p1.WriteMessage(GuildTalentDSInfo);
 		}
 		if (ExpeditionTeamDSInfo_ != null)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteMessage(ExpeditionTeamDSInfo);
+			p1.WriteRawTag(74);
+			p1.WriteMessage(ExpeditionTeamDSInfo);
 		}
 		if (BattleDSInfo_ != null)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteMessage(BattleDSInfo);
+			p1.WriteRawTag(82);
+			p1.WriteMessage(BattleDSInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -447,175 +447,175 @@ public sealed class ProGuildInfo : IMessage<ProGuildInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildInfo _1)
+	public void MergeFrom(ProGuildInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.BasicInfo_ != null)
+		if (p1.BasicInfo_ != null)
 		{
 			if (BasicInfo_ == null)
 			{
 				BasicInfo_ = new ProGuildBasicInfo();
 			}
-			BasicInfo.MergeFrom(_1.BasicInfo);
+			BasicInfo.MergeFrom(p1.BasicInfo);
 		}
-		if (_1.MembersInfo_ != null)
+		if (p1.MembersInfo_ != null)
 		{
 			if (MembersInfo_ == null)
 			{
 				MembersInfo_ = new ProGuildMemberDSInfo();
 			}
-			MembersInfo.MergeFrom(_1.MembersInfo);
+			MembersInfo.MergeFrom(p1.MembersInfo);
 		}
-		if (_1.MomentDSInfo_ != null)
+		if (p1.MomentDSInfo_ != null)
 		{
 			if (MomentDSInfo_ == null)
 			{
 				MomentDSInfo_ = new ProGuildMomentDSInfo();
 			}
-			MomentDSInfo.MergeFrom(_1.MomentDSInfo);
+			MomentDSInfo.MergeFrom(p1.MomentDSInfo);
 		}
-		if (_1.MissionDSInfo_ != null)
+		if (p1.MissionDSInfo_ != null)
 		{
 			if (MissionDSInfo_ == null)
 			{
 				MissionDSInfo_ = new ProGuildMissionDSInfo();
 			}
-			MissionDSInfo.MergeFrom(_1.MissionDSInfo);
+			MissionDSInfo.MergeFrom(p1.MissionDSInfo);
 		}
-		if (_1.LogDSInfo_ != null)
+		if (p1.LogDSInfo_ != null)
 		{
 			if (LogDSInfo_ == null)
 			{
 				LogDSInfo_ = new ProGuildLogDSInfo();
 			}
-			LogDSInfo.MergeFrom(_1.LogDSInfo);
+			LogDSInfo.MergeFrom(p1.LogDSInfo);
 		}
-		if (_1.ActivityDSInfo_ != null)
+		if (p1.ActivityDSInfo_ != null)
 		{
 			if (ActivityDSInfo_ == null)
 			{
 				ActivityDSInfo_ = new ProGuildActivityDSInfo();
 			}
-			ActivityDSInfo.MergeFrom(_1.ActivityDSInfo);
+			ActivityDSInfo.MergeFrom(p1.ActivityDSInfo);
 		}
-		if (_1.OperationalActivityDSInfo_ != null)
+		if (p1.OperationalActivityDSInfo_ != null)
 		{
 			if (OperationalActivityDSInfo_ == null)
 			{
 				OperationalActivityDSInfo_ = new ProGuildOperationalActivityDSInfo();
 			}
-			OperationalActivityDSInfo.MergeFrom(_1.OperationalActivityDSInfo);
+			OperationalActivityDSInfo.MergeFrom(p1.OperationalActivityDSInfo);
 		}
-		if (_1.GuildTalentDSInfo_ != null)
+		if (p1.GuildTalentDSInfo_ != null)
 		{
 			if (GuildTalentDSInfo_ == null)
 			{
 				GuildTalentDSInfo_ = new ProGuildTalentDSInfo();
 			}
-			GuildTalentDSInfo.MergeFrom(_1.GuildTalentDSInfo);
+			GuildTalentDSInfo.MergeFrom(p1.GuildTalentDSInfo);
 		}
-		if (_1.ExpeditionTeamDSInfo_ != null)
+		if (p1.ExpeditionTeamDSInfo_ != null)
 		{
 			if (ExpeditionTeamDSInfo_ == null)
 			{
 				ExpeditionTeamDSInfo_ = new ProGuildExpeditionTeamDSInfo();
 			}
-			ExpeditionTeamDSInfo.MergeFrom(_1.ExpeditionTeamDSInfo);
+			ExpeditionTeamDSInfo.MergeFrom(p1.ExpeditionTeamDSInfo);
 		}
-		if (_1.BattleDSInfo_ != null)
+		if (p1.BattleDSInfo_ != null)
 		{
 			if (BattleDSInfo_ == null)
 			{
 				BattleDSInfo_ = new ProGuildBattleDSInfo();
 			}
-			BattleDSInfo.MergeFrom(_1.BattleDSInfo);
+			BattleDSInfo.MergeFrom(p1.BattleDSInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (BasicInfo_ == null)
 				{
 					BasicInfo_ = new ProGuildBasicInfo();
 				}
-				_1.ReadMessage(BasicInfo_);
+				p1.ReadMessage(BasicInfo_);
 				break;
 			case 18u:
 				if (MembersInfo_ == null)
 				{
 					MembersInfo_ = new ProGuildMemberDSInfo();
 				}
-				_1.ReadMessage(MembersInfo_);
+				p1.ReadMessage(MembersInfo_);
 				break;
 			case 26u:
 				if (MomentDSInfo_ == null)
 				{
 					MomentDSInfo_ = new ProGuildMomentDSInfo();
 				}
-				_1.ReadMessage(MomentDSInfo_);
+				p1.ReadMessage(MomentDSInfo_);
 				break;
 			case 34u:
 				if (MissionDSInfo_ == null)
 				{
 					MissionDSInfo_ = new ProGuildMissionDSInfo();
 				}
-				_1.ReadMessage(MissionDSInfo_);
+				p1.ReadMessage(MissionDSInfo_);
 				break;
 			case 42u:
 				if (LogDSInfo_ == null)
 				{
 					LogDSInfo_ = new ProGuildLogDSInfo();
 				}
-				_1.ReadMessage(LogDSInfo_);
+				p1.ReadMessage(LogDSInfo_);
 				break;
 			case 50u:
 				if (ActivityDSInfo_ == null)
 				{
 					ActivityDSInfo_ = new ProGuildActivityDSInfo();
 				}
-				_1.ReadMessage(ActivityDSInfo_);
+				p1.ReadMessage(ActivityDSInfo_);
 				break;
 			case 58u:
 				if (OperationalActivityDSInfo_ == null)
 				{
 					OperationalActivityDSInfo_ = new ProGuildOperationalActivityDSInfo();
 				}
-				_1.ReadMessage(OperationalActivityDSInfo_);
+				p1.ReadMessage(OperationalActivityDSInfo_);
 				break;
 			case 66u:
 				if (GuildTalentDSInfo_ == null)
 				{
 					GuildTalentDSInfo_ = new ProGuildTalentDSInfo();
 				}
-				_1.ReadMessage(GuildTalentDSInfo_);
+				p1.ReadMessage(GuildTalentDSInfo_);
 				break;
 			case 74u:
 				if (ExpeditionTeamDSInfo_ == null)
 				{
 					ExpeditionTeamDSInfo_ = new ProGuildExpeditionTeamDSInfo();
 				}
-				_1.ReadMessage(ExpeditionTeamDSInfo_);
+				p1.ReadMessage(ExpeditionTeamDSInfo_);
 				break;
 			case 82u:
 				if (BattleDSInfo_ == null)
 				{
 					BattleDSInfo_ = new ProGuildBattleDSInfo();
 				}
-				_1.ReadMessage(BattleDSInfo_);
+				p1.ReadMessage(BattleDSInfo_);
 				break;
 			}
 		}

@@ -27,42 +27,42 @@ public class ClassLoader
 		return m_instance;
 	}
 
-	public object CreateInstance(TypeDNName _1, params object[] _1)
+	public object CreateInstance(TypeDNName p1, params object[] p2)
 	{
-		Type type = LoadType(_1);
+		Type type = LoadType(p1);
 		if (type == null)
 		{
 			return null;
 		}
-		return Activator.CreateInstance(type, _1);
+		return Activator.CreateInstance(type, p2);
 	}
 
-	public Type LoadType(TypeDNName _1)
+	public Type LoadType(TypeDNName p1)
 	{
-		if (!m_typeDict.TryGetValue(_1.m_typeFullName, out var value))
+		if (!m_typeDict.TryGetValue(p1.m_typeFullName, out var value))
 		{
 			Assembly value2;
-			if (string.IsNullOrEmpty(_1.m_assemblyName))
+			if (string.IsNullOrEmpty(p1.m_assemblyName))
 			{
 				value2 = m_assembleDict.get_Item("Assembly-CSharp");
 			}
-			else if (!m_assembleDict.TryGetValue(_1.m_assemblyName, out value2))
+			else if (!m_assembleDict.TryGetValue(p1.m_assemblyName, out value2))
 			{
 				return null;
 			}
-			value = value2.GetType(_1.m_typeFullName);
+			value = value2.GetType(p1.m_typeFullName);
 			if (value == null)
 			{
-				Debug.LogError($"Can not find type {_1.m_typeFullName}");
+				Debug.LogError($"Can not find type {p1.m_typeFullName}");
 				return null;
 			}
-			m_typeDict.set_Item(_1.m_typeFullName, value);
+			m_typeDict.set_Item(p1.m_typeFullName, value);
 		}
 		return value;
 	}
 
-	public void AddAssembly(Assembly _1)
+	public void AddAssembly(Assembly p1)
 	{
-		m_assembleDict.set_Item(_1.GetName().Name, _1);
+		m_assembleDict.set_Item(p1.GetName().Name, p1);
 	}
 }

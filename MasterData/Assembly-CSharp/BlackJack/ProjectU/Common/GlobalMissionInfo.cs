@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class GlobalMissionInfo : CacheObject
 {
 	[CompilerGenerated]
-	private int _0024bKA;
+	private int _0024uKA;
 
 	[CompilerGenerated]
-	private int _0024BKA;
+	private int _0024UKA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024bKA;
+			return _0024uKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bKA = value;
+			_0024uKA = value;
 		}
 	}
 
@@ -29,16 +29,16 @@ public class GlobalMissionInfo : CacheObject
 		[CompilerGenerated]
 		get
 		{
-			return _0024BKA;
+			return _0024UKA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024BKA = value;
+			_0024UKA = value;
 		}
 	}
 
-	public GlobalMissionInfo _0024ujb()
+	public GlobalMissionInfo _0024akb()
 	{
 		return new GlobalMissionInfo
 		{

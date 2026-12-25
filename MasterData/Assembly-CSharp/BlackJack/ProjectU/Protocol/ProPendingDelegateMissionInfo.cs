@@ -88,14 +88,14 @@ public sealed class ProPendingDelegateMissionInfo : IMessage<ProPendingDelegateM
 	}
 
 	[DebuggerNonUserCode]
-	public ProPendingDelegateMissionInfo(ProPendingDelegateMissionInfo _1)
+	public ProPendingDelegateMissionInfo(ProPendingDelegateMissionInfo p1)
 		: this()
 	{
-		Id_ = _1.Id_;
-		Characters_ = _1.Characters_.Clone();
-		GuildSharedInfo_ = ((_1.GuildSharedInfo_ != null) ? _1.GuildSharedInfo_.Clone() : null);
-		ReduceTimeSecond_ = _1.ReduceTimeSecond_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Id_ = p1.Id_;
+		Characters_ = p1.Characters_.Clone();
+		GuildSharedInfo_ = ((p1.GuildSharedInfo_ != null) ? p1.GuildSharedInfo_.Clone() : null);
+		ReduceTimeSecond_ = p1.ReduceTimeSecond_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ProPendingDelegateMissionInfo : IMessage<ProPendingDelegateM
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPendingDelegateMissionInfo);
+		return Equals(p1 as ProPendingDelegateMissionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPendingDelegateMissionInfo _1)
+	public bool Equals(ProPendingDelegateMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Id != _1.Id)
+		if (Id != p1.Id)
 		{
 			return false;
 		}
-		if (!Characters_.Equals(_1.Characters_))
+		if (!Characters_.Equals(p1.Characters_))
 		{
 			return false;
 		}
-		if (!object.Equals(GuildSharedInfo, _1.GuildSharedInfo))
+		if (!object.Equals(GuildSharedInfo, p1.GuildSharedInfo))
 		{
 			return false;
 		}
-		if (ReduceTimeSecond != _1.ReduceTimeSecond)
+		if (ReduceTimeSecond != p1.ReduceTimeSecond)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ProPendingDelegateMissionInfo : IMessage<ProPendingDelegateM
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Id);
 		}
-		Characters_.WriteTo(_1, _repeated_Characters_codec);
+		Characters_.WriteTo(p1, _repeated_Characters_codec);
 		if (GuildSharedInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(GuildSharedInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(GuildSharedInfo);
 		}
 		if (ReduceTimeSecond != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ReduceTimeSecond);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ReduceTimeSecond);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,59 +220,59 @@ public sealed class ProPendingDelegateMissionInfo : IMessage<ProPendingDelegateM
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPendingDelegateMissionInfo _1)
+	public void MergeFrom(ProPendingDelegateMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Id != 0)
+		if (p1.Id != 0)
 		{
-			Id = _1.Id;
+			Id = p1.Id;
 		}
-		Characters_.Add(_1.Characters_);
-		if (_1.GuildSharedInfo_ != null)
+		Characters_.Add(p1.Characters_);
+		if (p1.GuildSharedInfo_ != null)
 		{
 			if (GuildSharedInfo_ == null)
 			{
 				GuildSharedInfo_ = new ProDelegateMissionGuildSharedInfo();
 			}
-			GuildSharedInfo.MergeFrom(_1.GuildSharedInfo);
+			GuildSharedInfo.MergeFrom(p1.GuildSharedInfo);
 		}
-		if (_1.ReduceTimeSecond != 0)
+		if (p1.ReduceTimeSecond != 0)
 		{
-			ReduceTimeSecond = _1.ReduceTimeSecond;
+			ReduceTimeSecond = p1.ReduceTimeSecond;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Id = _1.ReadInt32();
+				Id = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				Characters_.AddEntriesFrom(_1, _repeated_Characters_codec);
+				Characters_.AddEntriesFrom(p1, _repeated_Characters_codec);
 				break;
 			case 26u:
 				if (GuildSharedInfo_ == null)
 				{
 					GuildSharedInfo_ = new ProDelegateMissionGuildSharedInfo();
 				}
-				_1.ReadMessage(GuildSharedInfo_);
+				p1.ReadMessage(GuildSharedInfo_);
 				break;
 			case 32u:
-				ReduceTimeSecond = _1.ReadInt32();
+				ReduceTimeSecond = p1.ReadInt32();
 				break;
 			}
 		}

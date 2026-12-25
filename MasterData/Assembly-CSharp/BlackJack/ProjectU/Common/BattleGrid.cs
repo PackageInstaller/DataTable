@@ -15,11 +15,11 @@ public class BattleGrid : DJNode, IEquatable<BattleGrid>, IGrid
 
 		public BattleTeamType m_teamType = BattleTeamType.Env;
 
-		public void _0024XH(GridType _1, BattleTeamType _1 = BattleTeamType.Env)
+		public void _0024XH(GridType p1, BattleTeamType p2 = BattleTeamType.Env)
 		{
-			m_gridType = _1;
+			m_gridType = p1;
 			m_gridTypeInfo = ConfigDataLoader.Instance.GetConfigDataBattleGridTypeInfo((int)m_gridType);
-			m_teamType = _1;
+			m_teamType = p2;
 		}
 	}
 
@@ -29,11 +29,11 @@ public class BattleGrid : DJNode, IEquatable<BattleGrid>, IGrid
 
 		public BattleGrid m_to;
 
-		public GridLink(int _1, int _1, BattleDir _1, BattleGrid _1)
-			: base(_1, _1, 1)
+		public GridLink(int p1, int p2, BattleDir p3, BattleGrid p4)
+			: base(p1, p2, 1)
 		{
-			m_battleDir = _1;
-			m_to = _1;
+			m_battleDir = p3;
+			m_to = p4;
 		}
 	}
 
@@ -67,23 +67,23 @@ public class BattleGrid : DJNode, IEquatable<BattleGrid>, IGrid
 
 	private List<BattleGrid> _0024ag;
 
-	public BattleGrid(BattleGridInfo _1, int _1)
-		: base(_1)
+	public BattleGrid(BattleGridInfo p1, int p2)
+		: base(p2)
 	{
-		_0024tF = _1;
+		_0024tF = p1;
 		_0024uF = new GridOverwriteableInfo();
-		_0024uF._0024XH(_1.GridType);
-		_0024TF = new Grid2D(_1.X, _1.Y);
+		_0024uF._0024XH(p1.GridType);
+		_0024TF = new Grid2D(p1.X, p1.Y);
 		_0024UF = _0024uF;
 	}
 
-	public bool Equals(BattleGrid _1)
+	public bool Equals(BattleGrid p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		return Grid2D._0024bfb(_0024TF, _1._0024TF);
+		return Grid2D._0024hFb(_0024TF, p1._0024TF);
 	}
 
 	public override int GetHashCode()
@@ -125,16 +125,16 @@ public class BattleGrid : DJNode, IEquatable<BattleGrid>, IGrid
 		return _0024TF;
 	}
 
-	public void _0024eH(GridType _1, bool _1 = false, BattleTeamType _1 = BattleTeamType.Env, BattleActorFacilitie _1 = null)
+	public void _0024eH(GridType p1, bool p2 = false, BattleTeamType p3 = BattleTeamType.Env, BattleActorFacilitie p4 = null)
 	{
-		if (_1)
+		if (p2)
 		{
 			_0024uF = new GridOverwriteableInfo();
-			_0024uF._0024XH(_1, _1);
+			_0024uF._0024XH(p1, p3);
 		}
 		_0024UF = new GridOverwriteableInfo();
-		_0024UF._0024XH(_1, _1);
-		_0024vF = _1;
+		_0024UF._0024XH(p1, p3);
+		_0024vF = p4;
 	}
 
 	public void _0024EH()
@@ -148,28 +148,28 @@ public class BattleGrid : DJNode, IEquatable<BattleGrid>, IGrid
 		return _0024vF;
 	}
 
-	public bool _0024FH(BattleActorChar _1)
+	public bool _0024FH(BattleActorChar p1)
 	{
-		if (_1._0024kIC())
+		if (p1._0024gJC())
 		{
 			return true;
 		}
 		BattleActorChar battleActorChar = _0024JH();
-		if (battleActorChar != null && battleActorChar != _1 && !BattlePassiveMoveHelper._0024HCb(battleActorChar) && !battleActorChar._0024ojC())
+		if (battleActorChar != null && battleActorChar != p1 && !BattlePassiveMoveHelper._0024Mdb(battleActorChar) && !battleActorChar._0024kkC())
 		{
 			return false;
 		}
-		if (!_1._0024kjC(this))
+		if (!p1._0024gkC(this))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024gH(MoveType _1, bool _1 = false)
+	public bool _0024gH(MoveType p1, bool p2 = false)
 	{
-		ConfigDataBattleGridTypeInfo configDataBattleGridTypeInfo = (_1 ? _0024uF.m_gridTypeInfo : _0024dH());
-		switch (_1)
+		ConfigDataBattleGridTypeInfo configDataBattleGridTypeInfo = (p2 ? _0024uF.m_gridTypeInfo : _0024dH());
+		switch (p1)
 		{
 		case MoveType.MoveType_Fly:
 		case MoveType.MoveType_FlyJump:
@@ -190,61 +190,61 @@ public class BattleGrid : DJNode, IEquatable<BattleGrid>, IGrid
 		return false;
 	}
 
-	public void _0024GH(BattleActorBase _1, BattleDir _1 = BattleDir.BattleDir_Up)
+	public void _0024GH(BattleActorBase p1, BattleDir p2 = BattleDir.BattleDir_Up)
 	{
-		switch (_1._0024aFC())
+		switch (p1._0024VgC())
 		{
 		case BattleActorType.Player:
 		case BattleActorType.Npc:
 		case BattleActorType.HuanShou:
-			_0024YF = (BattleActorChar)_1;
-			_1._0024kFC(_0024TF);
-			_1._0024KFC(_1);
-			_1._0024VFC(this);
+			_0024YF = (BattleActorChar)p1;
+			p1._0024FGC(_0024TF);
+			p1._0024gGC(p2);
+			p1._0024rGC(this);
 			break;
 		case BattleActorType.Facilitie:
 		case BattleActorType.FaBao:
-			_1._0024kFC(_0024TF);
-			_1._0024KFC(_1);
-			_1._0024VFC(this);
+			p1._0024FGC(_0024TF);
+			p1._0024gGC(p2);
+			p1._0024rGC(this);
 			break;
 		}
 	}
 
-	public void _0024hH(BattleActorBase _1)
+	public void _0024hH(BattleActorBase p1)
 	{
-		switch (_1._0024aFC())
+		switch (p1._0024VgC())
 		{
 		case BattleActorType.Player:
 		case BattleActorType.Npc:
 		case BattleActorType.HuanShou:
-			if (_0024YF == _1)
+			if (_0024YF == p1)
 			{
 				_0024YF = null;
-				_1._0024wFC(this);
+				p1._0024RGC(this);
 			}
 			break;
 		case BattleActorType.Facilitie:
-			if (_0024VF == _1)
+			if (_0024VF == p1)
 			{
 				_0024VF = null;
 				_0024UF = null;
-				_1._0024wFC(this);
+				p1._0024RGC(this);
 			}
-			else if (_0024xF == _1)
+			else if (_0024xF == p1)
 			{
 				_0024xF = null;
-				_1._0024wFC(this);
+				p1._0024RGC(this);
 			}
-			else if (_0024XF == _1)
+			else if (_0024XF == p1)
 			{
 				_0024XF = null;
-				_1._0024wFC(this);
+				p1._0024RGC(this);
 			}
-			else if (_0024yF == _1)
+			else if (_0024yF == p1)
 			{
 				_0024yF = null;
-				_1._0024wFC(this);
+				p1._0024RGC(this);
 			}
 			break;
 		case BattleActorType.FaBao:
@@ -252,57 +252,57 @@ public class BattleGrid : DJNode, IEquatable<BattleGrid>, IGrid
 		}
 	}
 
-	public void _0024HH(BattleActorFacilitie _1)
+	public void _0024HH(BattleActorFacilitie p1)
 	{
-		_0024wF.Remove(_1);
+		_0024wF.Remove(p1);
 	}
 
-	public void _0024iH(BattleActorFacilitie _1)
+	public void _0024iH(BattleActorFacilitie p1)
 	{
-		if (!_0024wF.Contains(_1))
+		if (!_0024wF.Contains(p1))
 		{
-			_0024wF.Add(_1);
+			_0024wF.Add(p1);
 		}
 	}
 
-	public void _0024IH(BattleActorBase _1, bool _1)
+	public void _0024IH(BattleActorBase p1, bool p2)
 	{
-		_1._0024WFC(this);
-		if (_1._0024aFC() != BattleActorType.Facilitie && _1 is BattleActorChar battleActorChar)
+		p1._0024sGC(this);
+		if (p1._0024VgC() != BattleActorType.Facilitie && p1 is BattleActorChar battleActorChar)
 		{
-			IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)_1)._0024qsC();
-			battleActorEnv._0024vEd(_1, this);
-			if (battleActorEnv._0024VEd())
+			IBattleActorEnv battleActorEnv = ((IBattleActorCompOwner)p1)._0024OtC();
+			battleActorEnv._0024xFd(p1, this);
+			if (battleActorEnv._0024XFd())
 			{
-				_0024jH(battleActorChar, _1);
+				_0024jH(battleActorChar, p2);
 			}
 			else
 			{
-				battleActorEnv._0024WEd(this, battleActorChar, _1);
+				battleActorEnv._0024YFd(this, battleActorChar, p2);
 			}
 		}
 	}
 
-	public void _0024jH(BattleActorChar _1, bool _1)
+	public void _0024jH(BattleActorChar p1, bool p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		if (_0024VF != null)
 		{
-			_0024VF._0024sBA(_1, _1);
+			_0024VF._0024xBA(p1, p2);
 		}
 		if (_0024xF != null)
 		{
-			_0024xF._0024ecA(_1, _1);
+			_0024xF._0024jcA(p1, p2);
 		}
 		BattleActorFacilitie[] array = _0024wF.ToArray();
 		for (int i = 0; i < array.Length; i++)
 		{
 			if (array[i] != _0024VF)
 			{
-				array[i]._0024SBA(_1, _1);
+				array[i]._0024XBA(p1, p2);
 			}
 		}
 	}
@@ -340,22 +340,22 @@ public class BattleGrid : DJNode, IEquatable<BattleGrid>, IGrid
 		return EnumerableEmptyRefs.EmptyGridLst;
 	}
 
-	public void _0024mH(BattleGrid _1)
+	public void _0024mH(BattleGrid p1)
 	{
 		if (_0024ag == null)
 		{
 			_0024ag = new List<BattleGrid>();
 		}
-		if (_1 != null && !_0024ag.Contains(_1))
+		if (p1 != null && !_0024ag.Contains(p1))
 		{
-			_0024ag.Add(_1);
+			_0024ag.Add(p1);
 		}
 	}
 
-	public void _0024MH(BattleGrid _1)
+	public void _0024MH(BattleGrid p1)
 	{
-		_0024ZF = _1;
-		_1._0024mH(this);
+		_0024ZF = p1;
+		p1._0024mH(this);
 	}
 
 	public void _0024nH()
@@ -394,73 +394,73 @@ public class BattleGrid : DJNode, IEquatable<BattleGrid>, IGrid
 		return _0024yF;
 	}
 
-	public void _0024qH(BattleActorEnclosureBuf _1)
+	public void _0024qH(BattleActorEnclosureBuf p1)
 	{
-		_0024yF = _1;
+		_0024yF = p1;
 	}
 
-	public void _0024QH(BattleActorFacilitie _1)
+	public void _0024QH(BattleActorFacilitie p1)
 	{
-		if (_0024VF != null && _0024VF != _1)
+		if (_0024VF != null && _0024VF != p1)
 		{
 			BattleActorFacilitie battleActorFacilitie = _0024VF;
-			_0024VF._0024OjC();
-			battleActorFacilitie._0024Pab(battleActorFacilitie, false);
+			_0024VF._0024KkC();
+			battleActorFacilitie._0024uAb(battleActorFacilitie, p3: false);
 		}
-		_0024VF = _1;
+		_0024VF = p1;
 	}
 
-	public void _0024rH(BattleActorGroundBuf _1)
+	public void _0024rH(BattleActorGroundBuf p1)
 	{
-		if (_0024xF != null && _0024xF != _1)
+		if (_0024xF != null && _0024xF != p1)
 		{
 			BattleActorGroundBuf battleActorGroundBuf = _0024xF;
-			_0024xF._0024OjC();
-			battleActorGroundBuf._0024Pab(battleActorGroundBuf, false);
+			_0024xF._0024KkC();
+			battleActorGroundBuf._0024uAb(battleActorGroundBuf, p3: false);
 		}
-		_0024xF = _1;
+		_0024xF = p1;
 		if (_0024xF != null)
 		{
 			_0024sH(_0024xF.Config);
 		}
 	}
 
-	public void _0024RH(BattleActorWeatherBuf _1)
+	public void _0024RH(BattleActorWeatherBuf p1)
 	{
-		if (_0024XF != null && _0024XF != _1)
+		if (_0024XF != null && _0024XF != p1)
 		{
 			BattleActorWeatherBuf battleActorWeatherBuf = _0024XF;
-			_0024XF._0024OjC();
-			battleActorWeatherBuf._0024Pab(battleActorWeatherBuf, false);
+			_0024XF._0024KkC();
+			battleActorWeatherBuf._0024uAb(battleActorWeatherBuf, p3: false);
 		}
-		_0024XF = _1;
+		_0024XF = p1;
 	}
 
-	public void _0024sH(ConfigDataGroundBufInfo _1)
+	public void _0024sH(ConfigDataGroundBufInfo p1)
 	{
-		if (_0024VF != null && _0024SH(_1.Category, _0024VF.Config.Category))
+		if (_0024VF != null && _0024SH(p1.Category, _0024VF.Config.Category))
 		{
 			BattleActorFacilitie battleActorFacilitie = _0024VF;
-			_0024VF._0024OjC();
-			battleActorFacilitie._0024Pab(battleActorFacilitie, false);
+			_0024VF._0024KkC();
+			battleActorFacilitie._0024uAb(battleActorFacilitie, p3: false);
 		}
 	}
 
-	public static bool _0024SH(int _1, int _1)
+	public static bool _0024SH(int p1, int p2)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataFacilitieSuppressRule(_1)?.SuppressCategorys.Contains(_1) ?? false;
+		return ConfigDataLoader.Instance.GetConfigDataFacilitieSuppressRule(p1)?.SuppressCategorys.Contains(p2) ?? false;
 	}
 
-	public BattleActorBase _0024tH(int _1 = 0)
+	public BattleActorBase _0024tH(int p1 = 0)
 	{
 		if (_0024kH())
 		{
-			return _0024ZF._0024tH(_1);
+			return _0024ZF._0024tH(p1);
 		}
-		if (_1 > 0)
+		if (p1 > 0)
 		{
 			BattleActorFacilitie battleActorFacilitie = _0024oH();
-			if (battleActorFacilitie != null && battleActorFacilitie.CurrentState != null && (battleActorFacilitie.CurrentState.Config.CanBeSkillTarget & _1) != 0)
+			if (battleActorFacilitie != null && battleActorFacilitie.CurrentState != null && (battleActorFacilitie.CurrentState.Config.CanBeSkillTarget & p1) != 0)
 			{
 				return battleActorFacilitie;
 			}
@@ -477,16 +477,16 @@ public class BattleGrid : DJNode, IEquatable<BattleGrid>, IGrid
 	{
 		foreach (ZocInfo item in _0024WF)
 		{
-			if (item.m_zocSrcActor is BattleActorChar battleActorChar && !battleActorChar._0024MFC() && !battleActorChar._0024ojC())
+			if (item.m_zocSrcActor is BattleActorChar battleActorChar && !battleActorChar._0024iGC() && !battleActorChar._0024kkC())
 			{
 				yield return item;
 			}
 		}
 	}
 
-	public void _0024UH(ZocInfo _1)
+	public void _0024UH(ZocInfo p1)
 	{
-		_0024WF.Remove(_1);
+		_0024WF.Remove(p1);
 	}
 
 	public void _0024vH()
@@ -494,14 +494,14 @@ public class BattleGrid : DJNode, IEquatable<BattleGrid>, IGrid
 		_0024WF.Clear();
 	}
 
-	public void _0024VH(ZocInfo _1)
+	public void _0024VH(ZocInfo p1)
 	{
-		_0024WF.Add(_1);
+		_0024WF.Add(p1);
 	}
 
-	public bool _0024wH(int _1, BattleActorSourceType _1, BattleActorBase _1)
+	public bool _0024wH(int p1, BattleActorSourceType p2, BattleActorBase p3)
 	{
-		if (_1 != BattleActorSourceType.Summon)
+		if (p2 != BattleActorSourceType.Summon)
 		{
 			return true;
 		}
@@ -513,13 +513,13 @@ public class BattleGrid : DJNode, IEquatable<BattleGrid>, IGrid
 				continue;
 			}
 			int num = configDataZocInfo.Params.get_Item(0);
-			if (num == 0 || num == _1)
+			if (num == 0 || num == p1)
 			{
 				if (configDataZocInfo.ValidTargetFilterId == 0)
 				{
 					return false;
 				}
-				if (_1 != null && ActorBufTargetFilter._0024vT(item.m_zocSrcActor, _1, configDataZocInfo.ValidTargetFilterId, item.m_zocSrcBuf))
+				if (p3 != null && ActorBufTargetFilter._0024vx(item.m_zocSrcActor, p3, configDataZocInfo.ValidTargetFilterId, item.m_zocSrcBuf))
 				{
 					return false;
 				}
@@ -528,19 +528,19 @@ public class BattleGrid : DJNode, IEquatable<BattleGrid>, IGrid
 		return true;
 	}
 
-	public bool _0024WH(BattleActorBase _1)
+	public bool _0024WH(BattleActorBase p1)
 	{
 		GridOverwriteableInfo gridOverwriteableInfo = _0024BH();
-		if (BattleTeamTypeRelationship._0024HyA(_1._0024gFC(), gridOverwriteableInfo.m_teamType))
+		if (BattleTeamTypeRelationship._0024BYA(p1._0024BGC(), gridOverwriteableInfo.m_teamType))
 		{
 			return true;
 		}
 		return (gridOverwriteableInfo.m_gridTypeInfo.GridStayFlags & 4) == 0;
 	}
 
-	public static BattleDir _0024xH(BattleDir _1)
+	public static BattleDir _0024xH(BattleDir p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			BattleDir.BattleDir_Up => BattleDir.BattleDir_Down, 
 			BattleDir.BattleDir_Right => BattleDir.BattleDir_Left, 
@@ -550,12 +550,12 @@ public class BattleGrid : DJNode, IEquatable<BattleGrid>, IGrid
 		};
 	}
 
-	public int _0024ueC()
+	public int _0024PfC()
 	{
 		return _0024TF.X;
 	}
 
-	public int _0024UeC()
+	public int _0024qfC()
 	{
 		return _0024TF.Y;
 	}

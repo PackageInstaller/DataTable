@@ -62,24 +62,24 @@ public class RelicBattleRelicDetailUIController : UIControllerBase
 		}
 		GameObjectUtility.AddControllerToGameObject<RelicBattleRelicDetailBuffItemUIController>(m_buffItemObj);
 		m_bufItemPool.Setup(m_buffItemObj, m_buffItemRoot);
-		m_buffItemObj.SetActiveSafely(_1: false);
+		m_buffItemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
-		m_relicId = _1;
+		m_relicId = p1;
 		UpdateRelicInfo();
 		UpdateBuffList();
 	}
 
-	public void SetScrollRectEnable(bool _1)
+	public void SetScrollRectEnable(bool p1)
 	{
-		m_buffItemScrollRect.enabled = _1;
+		m_buffItemScrollRect.enabled = p1;
 	}
 
 	public void ResetScrollPos()
@@ -94,10 +94,10 @@ public class RelicBattleRelicDetailUIController : UIControllerBase
 	private void UpdateRelicInfo()
 	{
 		ConfigDataRelicBattleRelicInfo configDataRelicBattleRelicInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleRelicInfo(m_relicId);
-		SkillUIInfo skillUIInfo = new SkillUIInfo(configDataRelicBattleRelicInfo.ShowSkillId, SBSectMechanismUIUtil.GetSkillType(configDataRelicBattleRelicInfo.ShowSkillId));
+		SkillUIInfo p = new SkillUIInfo(configDataRelicBattleRelicInfo.ShowSkillId, SBSectMechanismUIUtil.GetSkillType(configDataRelicBattleRelicInfo.ShowSkillId));
 		m_nameText.SetTextSafely(configDataRelicBattleRelicInfo.Name);
-		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, null, null, m_skillDesc);
-		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(skillUIInfo, m_cdText, m_typeText, m_skillRangeText, m_skillSelectRangeText);
+		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(p, null, null, m_skillDesc);
+		CommonSkillDescUIControllder.ShowSkillDescByInfoTool(p, m_cdText, m_typeText, m_skillRangeText, m_skillSelectRangeText);
 		m_skillDescRoot.localPosition = Vector3.zero;
 	}
 
@@ -108,9 +108,9 @@ public class RelicBattleRelicDetailUIController : UIControllerBase
 		ConfigDataRelicBattleRelicInfo configDataRelicBattleRelicInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleRelicInfo(m_relicId);
 		foreach (int showBuff in configDataRelicBattleRelicInfo.ShowBuffList)
 		{
-			bool  = false;
-			RelicBattleRelicDetailBuffItemUIController relicBattleRelicDetailBuffItemUIController = m_bufItemPool.Allocate(out );
-			if ()
+			bool p = false;
+			RelicBattleRelicDetailBuffItemUIController relicBattleRelicDetailBuffItemUIController = m_bufItemPool.Allocate(out p);
+			if (p)
 			{
 				relicBattleRelicDetailBuffItemUIController.Init();
 			}
@@ -119,9 +119,9 @@ public class RelicBattleRelicDetailUIController : UIControllerBase
 		}
 		foreach (int showBattleAssist in configDataRelicBattleRelicInfo.ShowBattleAssistList)
 		{
-			bool _2 = false;
-			RelicBattleRelicDetailBuffItemUIController relicBattleRelicDetailBuffItemUIController2 = m_bufItemPool.Allocate(out _2);
-			if (_2)
+			bool p2 = false;
+			RelicBattleRelicDetailBuffItemUIController relicBattleRelicDetailBuffItemUIController2 = m_bufItemPool.Allocate(out p2);
+			if (p2)
 			{
 				relicBattleRelicDetailBuffItemUIController2.Init();
 			}
@@ -130,8 +130,8 @@ public class RelicBattleRelicDetailUIController : UIControllerBase
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		UIUtility.OnContentLinkTextClick(_1, _1, m_skillDesc.gameObject);
+		UIUtility.OnContentLinkTextClick(p1, p2, m_skillDesc.gameObject);
 	}
 }

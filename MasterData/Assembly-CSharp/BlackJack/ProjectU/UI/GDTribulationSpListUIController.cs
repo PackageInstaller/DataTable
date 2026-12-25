@@ -52,7 +52,7 @@ public class GDTribulationSpListUIController : UIControllerBase
 		SetButtonClickListener("m_currencyBtn", OnCurrencyBtnClick);
 	}
 
-	public UIProcess GetShowUIProcess(bool _1)
+	public UIProcess GetShowUIProcess(bool p1)
 	{
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Show"));
 	}
@@ -62,13 +62,13 @@ public class GDTribulationSpListUIController : UIControllerBase
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close"));
 	}
 
-	public void UpdatePanel(int _1, bool _1)
+	public void UpdatePanel(int p1, bool p2)
 	{
-		m_entryId = _1;
-		if (_1)
+		m_entryId = p1;
+		if (p2)
 		{
 			m_characterIds.Clear();
-			ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(_1);
+			ConfigDataGDTribulationEntryInfo configDataGDTribulationEntryInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(p1);
 			m_itemCnf = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataGDTribulationEntryInfo.SPItemID);
 			SetCurrencyImage(m_currencyIcon);
 			int showCharacterCount = GDTribulationSpUtil.GetShowCharacterCount(m_entryId);
@@ -83,7 +83,7 @@ public class GDTribulationSpListUIController : UIControllerBase
 				m_characterIds.Add(0);
 			}
 		}
-		BagItem bagItem = GameStaticVar.gamePlayer._0024jhD<BagItem>(m_itemCnf.ItemType, m_itemCnf.ID);
+		BagItem bagItem = GameStaticVar.gamePlayer._0024liD<BagItem>(m_itemCnf.ItemType, m_itemCnf.ID);
 		m_currencyTxt.SetTextSafely((bagItem != null) ? bagItem.m_count.ToString() : "0");
 		HorizontalLayoutGroup component = m_scroll.content.GetComponent<HorizontalLayoutGroup>();
 		float num = 0f;
@@ -128,9 +128,9 @@ public class GDTribulationSpListUIController : UIControllerBase
 		}
 	}
 
-	private void OnCharItemClick(UIControllerBase _1)
+	private void OnCharItemClick(UIControllerBase p1)
 	{
-		GDTribulationSpListItemUIController gDTribulationSpListItemUIController = _1 as GDTribulationSpListItemUIController;
+		GDTribulationSpListItemUIController gDTribulationSpListItemUIController = p1 as GDTribulationSpListItemUIController;
 		GDTribulationSpUtil.SetCharRedMap(m_entryId, gDTribulationSpListItemUIController.CharId);
 		gDTribulationSpListItemUIController.UpdateNew();
 		if (EventOnCharClick != null)
@@ -139,7 +139,7 @@ public class GDTribulationSpListUIController : UIControllerBase
 		}
 	}
 
-	private void OnCurrencyBtnClick(UIControllerBase _1)
+	private void OnCurrencyBtnClick(UIControllerBase p1)
 	{
 		if (EventOnOpenItemGetPathTask != null && m_itemCnf != null)
 		{
@@ -147,11 +147,11 @@ public class GDTribulationSpListUIController : UIControllerBase
 		}
 	}
 
-	private void SetCurrencyImage(Image _1)
+	private void SetCurrencyImage(Image p1)
 	{
-		if (m_itemCnf != null && null != _1)
+		if (m_itemCnf != null && null != p1)
 		{
-			_1.sprite = AssetUtility.GetSprite(m_itemCnf.ItemIcon);
+			p1.sprite = AssetUtility.GetSprite(m_itemCnf.ItemIcon);
 		}
 	}
 }

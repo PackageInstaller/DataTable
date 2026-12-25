@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class AbyssReappearLevelInfo
 {
 	[CompilerGenerated]
-	private int _0024DX;
+	private int _0024uX;
 
 	[CompilerGenerated]
-	private int _0024eX;
+	private int _0024UX;
 
 	[CompilerGenerated]
-	private int _0024EX;
+	private int _0024vX;
 
 	[CompilerGenerated]
-	private int _0024fX;
+	private int _0024VX;
 
 	public int LevelId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024DX;
+			return _0024uX;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DX = value;
+			_0024uX = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class AbyssReappearLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024eX;
+			return _0024UX;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024eX = value;
+			_0024UX = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class AbyssReappearLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024EX;
+			return _0024vX;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024EX = value;
+			_0024vX = value;
 		}
 	}
 
@@ -63,18 +63,18 @@ public class AbyssReappearLevelInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024fX;
+			return _0024VX;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fX = value;
+			_0024VX = value;
 		}
 	}
 
-	public AbyssReappearLevelInfo(int _1)
+	public AbyssReappearLevelInfo(int p1)
 	{
-		LevelId = _1;
+		LevelId = p1;
 		ClaimedTopRewardIndex = -1;
 	}
 }

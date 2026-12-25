@@ -39,29 +39,29 @@ public class XiYouRogueRemoveCardItem : ScrollItemBaseUIController
 		base.OnBindFiledsCompleted();
 		m_cardCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardSimpleShortItemUIController>(m_cardPrefab);
 		m_cardCtrl.Init();
-		m_cardCtrl.EventOnDetailButtonClick = (int obj) =>
+		m_cardCtrl.EventOnDetailButtonClick = (int p1) =>
 		{
 			if (ActionOnCardDetailBtnClick != null)
 			{
-				ActionOnCardDetailBtnClick(obj);
+				ActionOnCardDetailBtnClick(p1);
 			}
 		};
 		m_cardBtn.AddClickListener(OnCardBtnClick);
 	}
 
-	public void FillInfo(int _1, int _1, int _1 = 1, bool _1 = false)
+	public void FillInfo(int p1, int p2, int p3 = 1, bool p4 = false)
 	{
-		CardId = _1;
-		m_cardCtrl.UpdateItem(_1, false, true, true, true);
-		m_cardCtrl.SetCostText(_1);
-		m_cardCount.SetTextSafely(_1);
-		m_cardCountGo.SetActiveSafely(_1 > 1);
-		m_selectState.SetActiveSafely(_1);
+		CardId = p1;
+		m_cardCtrl.UpdateItem(p1, p2: false, p3: true, p4: true, p5: true);
+		m_cardCtrl.SetCostText(p2);
+		m_cardCount.SetTextSafely(p3);
+		m_cardCountGo.SetActiveSafely(p3 > 1);
+		m_selectState.SetActiveSafely(p4);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectState.SetActive(_1);
+		m_selectState.SetActive(p1);
 	}
 
 	private void OnCardBtnClick()

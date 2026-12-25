@@ -9,9 +9,9 @@ public class GuildGetGuildInfoNetTask : NetWorkTaskBase
 {
 	private GuildDataSectionId? m_dsId;
 
-	public GuildGetGuildInfoNetTask(GuildDataSectionId? _1)
+	public GuildGetGuildInfoNetTask(GuildDataSectionId? p1)
 	{
-		m_dsId = _1;
+		m_dsId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -42,11 +42,11 @@ public class GuildGetGuildInfoNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGuildInfoGetResult(int _1, List<GuildDataSectionId> _1)
+	private void OnGuildInfoGetResult(int p1, List<GuildDataSectionId> p2)
 	{
-		if ((!m_dsId.HasValue || _1.Contains(m_dsId.Value)) && (m_dsId.HasValue || _1.Count >= 1))
+		if ((!m_dsId.HasValue || p2.Contains(m_dsId.Value)) && (m_dsId.HasValue || p2.Count >= 1))
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

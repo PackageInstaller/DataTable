@@ -33,25 +33,25 @@ public class GDTribulationMapEventPathPointUIController : GDTribulationMapPathPo
 	{
 		if (CanShow())
 		{
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 			m_pathStateCtrl.SetToUIStateExtra("None");
-			m_signStateCtrl.SetActiveSafely(_1: true);
+			m_signStateCtrl.SetActiveSafely(p2: true);
 			CommonUIStateController signStateCtrl = m_signStateCtrl;
-			string text;
+			string p;
 			if (IsUnlock)
 			{
-				text = (IsPathPointPass() ? "EventFinish" : "Event");
+				p = (IsPathPointPass() ? "EventFinish" : "Event");
 			}
 			else
 			{
-				text = "None";
+				p = "None";
 			}
-			signStateCtrl.SetToUIStateExtra(text);
+			signStateCtrl.SetToUIStateExtra(p);
 		}
 		else
 		{
-			gameObject.SetActiveSafely(_1: false);
-			m_signStateCtrl.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
+			m_signStateCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -62,12 +62,12 @@ public class GDTribulationMapEventPathPointUIController : GDTribulationMapPathPo
 		{
 			return false;
 		}
-		int  = 0;
-		if (IsUnlock && GameStaticVar.gamePlayer._0024aPD(configDataGDTribulationDialogInfo.ShowCond, out ))
+		int p = 0;
+		if (IsUnlock && GameStaticVar.gamePlayer._0024cQD(configDataGDTribulationDialogInfo.ShowCond, out p))
 		{
 			if (configDataGDTribulationDialogInfo.HideCond != null && configDataGDTribulationDialogInfo.HideCond.Count != 0)
 			{
-				return !GameStaticVar.gamePlayer._0024aPD(configDataGDTribulationDialogInfo.HideCond, out );
+				return !GameStaticVar.gamePlayer._0024cQD(configDataGDTribulationDialogInfo.HideCond, out p);
 			}
 			return true;
 		}

@@ -5,26 +5,26 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillNonNormalExtraActive : ActorSkillNonNormalAttackBase
 {
-	public ActorSkillNonNormalExtraActive(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillNonNormalExtraActive(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	protected override void _0024FSC(BattleGrid _1, bool _1 = false, List<int> _1 = null)
+	protected override void _0024eTC(BattleGrid p1, bool p2 = false, List<int> p3 = null)
 	{
-		base._0024FSC(_1, _1, _1);
-		BattleActorChar battleActorChar = _0024LeA();
-		if (battleActorChar._0024bGC(FightLogicFlag.FightLogicFlag_BanBeExtraActive))
+		base._0024eTC(p1, p2, p3);
+		BattleActorChar battleActorChar = _0024qeA();
+		if (battleActorChar._0024xhC(FightLogicFlag.FightLogicFlag_BanBeExtraActive))
 		{
-			_0024rdA()._0024Jab(battleActorChar, ProcessImmuneType.ExtraActive);
+			_0024wdA()._0024oAb(battleActorChar, ProcessImmuneType.ExtraActive);
 			return;
 		}
-		battleActorChar._0024qI(_1: false, m_owner);
-		_0024LFA(battleActorChar, (m_castProcess != null) ? m_castProcess.m_id : 0);
+		battleActorChar._0024qI(p1: false, m_owner);
+		_0024uFA(battleActorChar, (m_castProcess != null) ? m_castProcess.m_id : 0);
 	}
 
-	private void _0024LFA(BattleActorChar _1, int _1)
+	private void _0024uFA(BattleActorChar p1, int p2)
 	{
-		m_owner._0024zZA(m_owner, _1, _1, 0);
+		m_owner._0024DAb(m_owner, p1, p2, 0);
 	}
 }

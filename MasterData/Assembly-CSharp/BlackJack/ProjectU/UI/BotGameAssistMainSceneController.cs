@@ -33,14 +33,14 @@ public class BotGameAssistMainSceneController : MonoBehaviour
 
 	private const string m_showAnimName = "Camp_Idle_Show";
 
-	public void Init(List<GameObject> _1, GameObject _1)
+	public void Init(List<GameObject> p1, GameObject p2)
 	{
 		m_camera = null;
 		m_sceneOverlay = null;
-		m_uiPosObj = _1;
+		m_uiPosObj = p2;
 		m_newCharacterManager = new NewCharacterManager();
 		m_newCharacterManager.Init(null, m_camera);
-		foreach (GameObject item in _1)
+		foreach (GameObject item in p1)
 		{
 			if (m_camera == null)
 			{
@@ -68,10 +68,10 @@ public class BotGameAssistMainSceneController : MonoBehaviour
 		{
 			foreach (GameObject child in m_charDummy.GetChildren())
 			{
-				child.SetActiveSafely(_1: false);
+				child.SetActiveSafely(p2: false);
 			}
 		}
-		InitPos(_1);
+		InitPos(p2);
 	}
 
 	public void UpdateSceneOverlay()
@@ -82,14 +82,14 @@ public class BotGameAssistMainSceneController : MonoBehaviour
 		}
 	}
 
-	public void InitPos(GameObject _1)
+	public void InitPos(GameObject p1)
 	{
-		if (!(_1 == null) && !(m_charRoot == null) && !(m_camera == null))
+		if (!(p1 == null) && !(m_charRoot == null) && !(m_camera == null))
 		{
-			Camera componentInParent = _1.GetComponentInParent<Camera>();
+			Camera componentInParent = p1.GetComponentInParent<Camera>();
 			if (!(componentInParent == null))
 			{
-				Vector3 position = componentInParent.WorldToScreenPointByScreenSize(_1.transform.position);
+				Vector3 position = componentInParent.WorldToScreenPointByScreenSize(p1.transform.position);
 				position.z = m_camera.WorldToScreenPointByScreenSize(m_charRoot.transform.position).z;
 				Vector3 position2 = m_camera.ScreenToWorldPoint(position);
 				m_charRoot.transform.position = position2;
@@ -99,12 +99,12 @@ public class BotGameAssistMainSceneController : MonoBehaviour
 		}
 	}
 
-	public void ChangeCharacter(CharSimplestInfo _1)
+	public void ChangeCharacter(CharSimplestInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			DespawnChar();
-			m_charActor = AddActor(_1.CharId, _1.SkinId, _1.WeaponGrade, m_charDummy.transform);
+			m_charActor = AddActor(p1.CharId, p1.SkinId, p1.WeaponGrade, m_charDummy.transform);
 			StopAllCoroutines();
 			StartCoroutine(ResetDynamicBone());
 		}
@@ -118,16 +118,16 @@ public class BotGameAssistMainSceneController : MonoBehaviour
 		}
 	}
 
-	private NormalSceneActor AddActor(int _1, int _1, int _1, Transform _1)
+	private NormalSceneActor AddActor(int p1, int p2, int p3, Transform p4)
 	{
-		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(_1, _1, _1, _1: false);
+		Transform transform = SceneActorUtility.CreateNormalSceneActorGameObject(p1, p2, p4, p4: false);
 		NormalSceneActor orAddComponent = transform.gameObject.GetOrAddComponent<NormalSceneActor>();
-		orAddComponent.Initialize(_1, _1, _1);
+		orAddComponent.Initialize(p1, p3, p2);
 		transform.localPosition = Vector3.zero;
 		transform.localRotation = Quaternion.Euler(Vector3.zero);
-		UIUtility.SetColliderEnable(orAddComponent.gameObject, _1: false);
+		UIUtility.SetColliderEnable(orAddComponent.gameObject, p2: false);
 		orAddComponent.gameObject.SetLayer(LayerMask.NameToLayer("3DUI"));
-		m_newCharacterManager.AddActor(_1, orAddComponent);
+		m_newCharacterManager.AddActor(p1, orAddComponent);
 		Animator animator = ((orAddComponent != null) ? orAddComponent.GetComponent<Animator>() : null);
 		if (animator != null && animator.runtimeAnimatorController != null)
 		{
@@ -191,9 +191,9 @@ public class BotGameAssistMainSceneController : MonoBehaviour
 		}
 	}
 
-	public void UpdateRaoation(Vector3 _1)
+	public void UpdateRaoation(Vector3 p1)
 	{
-		Quaternion localRotation = Quaternion.Euler(0f, m_charActor.transform.localEulerAngles.y - _1.x * m_deltRotation, 0f);
+		Quaternion localRotation = Quaternion.Euler(0f, m_charActor.transform.localEulerAngles.y - p1.x * m_deltRotation, 0f);
 		m_charActor.transform.localRotation = localRotation;
 	}
 }

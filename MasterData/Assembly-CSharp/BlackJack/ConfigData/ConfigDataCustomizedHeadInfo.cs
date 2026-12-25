@@ -107,7 +107,7 @@ public sealed class ConfigDataCustomizedHeadInfo : IMessage<ConfigDataCustomized
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataCustomizedHeadInfo()
@@ -115,15 +115,15 @@ public sealed class ConfigDataCustomizedHeadInfo : IMessage<ConfigDataCustomized
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCustomizedHeadInfo(ConfigDataCustomizedHeadInfo _1)
+	public ConfigDataCustomizedHeadInfo(ConfigDataCustomizedHeadInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		HeadType_ = _1.HeadType_;
-		Rarity_ = _1.Rarity_;
-		ResourcePath_ = _1.ResourcePath_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		HeadType_ = p1.HeadType_;
+		Rarity_ = p1.Rarity_;
+		ResourcePath_ = p1.ResourcePath_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,43 +133,43 @@ public sealed class ConfigDataCustomizedHeadInfo : IMessage<ConfigDataCustomized
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCustomizedHeadInfo);
+		return Equals(p1 as ConfigDataCustomizedHeadInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCustomizedHeadInfo _1)
+	public bool Equals(ConfigDataCustomizedHeadInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (HeadType != _1.HeadType)
+		if (HeadType != p1.HeadType)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (ResourcePath != _1.ResourcePath)
+		if (ResourcePath != p1.ResourcePath)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -210,36 +210,36 @@ public sealed class ConfigDataCustomizedHeadInfo : IMessage<ConfigDataCustomized
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (HeadType != HeadIconType.HeadIconType_Unknow)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)HeadType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)HeadType);
 		}
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)Rarity);
 		}
 		if (ResourcePath.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(ResourcePath);
+			p1.WriteRawTag(42);
+			p1.WriteString(ResourcePath);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -275,59 +275,59 @@ public sealed class ConfigDataCustomizedHeadInfo : IMessage<ConfigDataCustomized
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCustomizedHeadInfo _1)
+	public void MergeFrom(ConfigDataCustomizedHeadInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.HeadType != HeadIconType.HeadIconType_Unknow)
+			if (p1.HeadType != HeadIconType.HeadIconType_Unknow)
 			{
-				HeadType = _1.HeadType;
+				HeadType = p1.HeadType;
 			}
-			if (_1.Rarity != Rarity.Rarity_None)
+			if (p1.Rarity != Rarity.Rarity_None)
 			{
-				Rarity = _1.Rarity;
+				Rarity = p1.Rarity;
 			}
-			if (_1.ResourcePath.Length != 0)
+			if (p1.ResourcePath.Length != 0)
 			{
-				ResourcePath = _1.ResourcePath;
+				ResourcePath = p1.ResourcePath;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				HeadType_ = (HeadIconType)_1.ReadEnum();
+				HeadType_ = (HeadIconType)p1.ReadEnum();
 				break;
 			case 32u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 42u:
-				ResourcePath = string.Intern(_1.ReadString());
+				ResourcePath = string.Intern(p1.ReadString());
 				break;
 			case 50u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -12,11 +12,11 @@ public class WuDaoCupSetChampionNetTask : NetWorkTaskBase<WuDaoCupSetChampionNet
 
 	public int CharId { get; private set; }
 
-	public WuDaoCupSetChampionNetTask(int _1, int _1, int _1)
+	public WuDaoCupSetChampionNetTask(int p1, int p2, int p3)
 	{
-		m_entryId = _1;
-		m_sectId = _1;
-		m_charId = _1;
+		m_entryId = p1;
+		m_sectId = p2;
+		m_charId = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -36,11 +36,11 @@ public class WuDaoCupSetChampionNetTask : NetWorkTaskBase<WuDaoCupSetChampionNet
 		m_playerContext.EventOnWuDaoCupSetChampionAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1, int _1)
+	private void OnAck(int p1, int p2, int p3)
 	{
-		Result = _1;
-		SectId = _1;
-		CharId = _1;
+		Result = p1;
+		SectId = p2;
+		CharId = p3;
 		OnTransactionComplete();
 	}
 }

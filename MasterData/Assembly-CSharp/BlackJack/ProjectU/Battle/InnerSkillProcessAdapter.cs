@@ -24,7 +24,7 @@ public class InnerSkillProcessAdapter : WrapProcessAdapter
 		{
 			castSkillProcessAdapter.overrideCastBuffId = actionProcessInnerSkillHead.m_srcBufId.GetValueOrDefault();
 		}
-		if (openProcess.m_owner != null && !BattleHelper._0024qUb(openProcess.m_owner._0024AFC()))
+		if (openProcess.m_owner != null && !BattleHelper._0024Xvb(openProcess.m_owner._0024wgC()))
 		{
 			needForceInstant = true;
 		}

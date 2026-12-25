@@ -25,17 +25,17 @@ public class RiftReviewMercenaryHeroUICtrl : UIControllerBase
 	[AutoBind("./YongBing", AutoBindAttribute.InitState.NotInit, false)]
 	private GameObject m_yongBing;
 
-	public void ShowItem(int _1)
+	public void ShowItem(int p1)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		Rarity rarity = configDataCharacterInfo.Rarity;
 		m_headIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(configDataCharacterInfo.CharacterShowId));
-		UIUtility.SetCircleRarityImgByCharId(_1, rarity, m_headBgIcon);
+		UIUtility.SetCircleRarityImgByCharId(p1, rarity, m_headBgIcon);
 		int valueSafely = configDataCharacterInfo.PropertiesTemplateGroupIds.GetValueSafely(0, 0);
-		int startLevel = CharPropertiesTemplateHelper.GetPropertiesTemplate(ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(valueSafely).Group, GameStaticVar.gamePlayer._0024uiD()).StartLevel;
-		startLevel = ((startLevel > 0) ? startLevel : GameStaticVar.gamePlayer._0024uiD());
+		int startLevel = CharPropertiesTemplateHelper.GetPropertiesTemplate(ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(valueSafely).Group, GameStaticVar.gamePlayer._0024wjD()).StartLevel;
+		startLevel = ((startLevel > 0) ? startLevel : GameStaticVar.gamePlayer._0024wjD());
 		m_levelText.text = startLevel.ToString();
-		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-		m_yongBing.SetActiveSafely(_1: true);
+		ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
+		m_yongBing.SetActiveSafely(p2: true);
 	}
 }

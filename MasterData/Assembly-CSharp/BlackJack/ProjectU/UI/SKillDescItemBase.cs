@@ -15,40 +15,40 @@ public class SKillDescItemBase : UIControllerBase
 
 	public event Action<string, int> EventOnLinkTextClick;
 
-	protected void EventOnClickLinkText(string _1, string _1)
+	protected void EventOnClickLinkText(string p1, string p2)
 	{
-		if (int.TryParse(_1, out var result) && EventOnLinkTextClick != null)
+		if (int.TryParse(p2, out var result) && EventOnLinkTextClick != null)
 		{
-			EventOnLinkTextClick(_1, result);
+			EventOnLinkTextClick(p1, result);
 		}
 	}
 
-	public void UpdateSkillName(Text _1, string _1)
+	public void UpdateSkillName(Text p1, string p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.text = _1;
+			p1.text = p2;
 		}
 	}
 
-	public void UpdateSkillDesc(UnderscoreLinkText _1, string _1)
+	public void UpdateSkillDesc(UnderscoreLinkText p1, string p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.SetContentText(_1);
+			p1.SetContentText(p2);
 		}
 	}
 
-	public void UpdateSkillIcon(Image _1, string _1, BattleActorInfo _1 = null)
+	public void UpdateSkillIcon(Image p1, string p2, BattleActorInfo p3 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1 = CommonUtility.GetEffectSkinSkillIcon(_1.BattleActor, _1);
+				p2 = CommonUtility.GetEffectSkinSkillIcon(p3.BattleActor, p2);
 			}
-			Sprite resource = Singleton<LoaderManager>.Instance.GetResource<Sprite>(_1);
-			_1.sprite = ((resource == null) ? AssetUtility.GetSprite(_1) : resource);
+			Sprite resource = Singleton<LoaderManager>.Instance.GetResource<Sprite>(p2);
+			p1.sprite = ((resource == null) ? AssetUtility.GetSprite(p2) : resource);
 		}
 	}
 }

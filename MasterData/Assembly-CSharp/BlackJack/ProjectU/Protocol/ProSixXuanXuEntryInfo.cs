@@ -107,17 +107,17 @@ public sealed class ProSixXuanXuEntryInfo : IMessage<ProSixXuanXuEntryInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ProSixXuanXuEntryInfo(ProSixXuanXuEntryInfo _1)
+	public ProSixXuanXuEntryInfo(ProSixXuanXuEntryInfo p1)
 		: this()
 	{
-		EntryId_ = _1.EntryId_;
-		CompletedLevelIds_ = _1.CompletedLevelIds_.Clone();
-		LevelRecords_ = _1.LevelRecords_.Clone();
-		UnlockedTalismanIds_ = _1.UnlockedTalismanIds_.Clone();
-		EquippedTalismanIds_ = _1.EquippedTalismanIds_.Clone();
-		ClaimedDamageRewardStageIds_ = _1.ClaimedDamageRewardStageIds_.Clone();
-		LastRankScore_ = _1.LastRankScore_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EntryId_ = p1.EntryId_;
+		CompletedLevelIds_ = p1.CompletedLevelIds_.Clone();
+		LevelRecords_ = p1.LevelRecords_.Clone();
+		UnlockedTalismanIds_ = p1.UnlockedTalismanIds_.Clone();
+		EquippedTalismanIds_ = p1.EquippedTalismanIds_.Clone();
+		ClaimedDamageRewardStageIds_ = p1.ClaimedDamageRewardStageIds_.Clone();
+		LastRankScore_ = p1.LastRankScore_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -127,51 +127,51 @@ public sealed class ProSixXuanXuEntryInfo : IMessage<ProSixXuanXuEntryInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSixXuanXuEntryInfo);
+		return Equals(p1 as ProSixXuanXuEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSixXuanXuEntryInfo _1)
+	public bool Equals(ProSixXuanXuEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EntryId != _1.EntryId)
+		if (EntryId != p1.EntryId)
 		{
 			return false;
 		}
-		if (!CompletedLevelIds_.Equals(_1.CompletedLevelIds_))
+		if (!CompletedLevelIds_.Equals(p1.CompletedLevelIds_))
 		{
 			return false;
 		}
-		if (!LevelRecords_.Equals(_1.LevelRecords_))
+		if (!LevelRecords_.Equals(p1.LevelRecords_))
 		{
 			return false;
 		}
-		if (!UnlockedTalismanIds_.Equals(_1.UnlockedTalismanIds_))
+		if (!UnlockedTalismanIds_.Equals(p1.UnlockedTalismanIds_))
 		{
 			return false;
 		}
-		if (!EquippedTalismanIds_.Equals(_1.EquippedTalismanIds_))
+		if (!EquippedTalismanIds_.Equals(p1.EquippedTalismanIds_))
 		{
 			return false;
 		}
-		if (!ClaimedDamageRewardStageIds_.Equals(_1.ClaimedDamageRewardStageIds_))
+		if (!ClaimedDamageRewardStageIds_.Equals(p1.ClaimedDamageRewardStageIds_))
 		{
 			return false;
 		}
-		if (LastRankScore != _1.LastRankScore)
+		if (LastRankScore != p1.LastRankScore)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -205,26 +205,26 @@ public sealed class ProSixXuanXuEntryInfo : IMessage<ProSixXuanXuEntryInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EntryId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EntryId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EntryId);
 		}
-		CompletedLevelIds_.WriteTo(_1, _repeated_CompletedLevelIds_codec);
-		LevelRecords_.WriteTo(_1, _repeated_LevelRecords_codec);
-		UnlockedTalismanIds_.WriteTo(_1, _repeated_UnlockedTalismanIds_codec);
-		EquippedTalismanIds_.WriteTo(_1, _repeated_EquippedTalismanIds_codec);
-		ClaimedDamageRewardStageIds_.WriteTo(_1, _repeated_ClaimedDamageRewardStageIds_codec);
+		CompletedLevelIds_.WriteTo(p1, _repeated_CompletedLevelIds_codec);
+		LevelRecords_.WriteTo(p1, _repeated_LevelRecords_codec);
+		UnlockedTalismanIds_.WriteTo(p1, _repeated_UnlockedTalismanIds_codec);
+		EquippedTalismanIds_.WriteTo(p1, _repeated_EquippedTalismanIds_codec);
+		ClaimedDamageRewardStageIds_.WriteTo(p1, _repeated_ClaimedDamageRewardStageIds_codec);
 		if (LastRankScore != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(LastRankScore);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(LastRankScore);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -253,62 +253,62 @@ public sealed class ProSixXuanXuEntryInfo : IMessage<ProSixXuanXuEntryInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSixXuanXuEntryInfo _1)
+	public void MergeFrom(ProSixXuanXuEntryInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EntryId != 0)
+			if (p1.EntryId != 0)
 			{
-				EntryId = _1.EntryId;
+				EntryId = p1.EntryId;
 			}
-			CompletedLevelIds_.Add(_1.CompletedLevelIds_);
-			LevelRecords_.Add(_1.LevelRecords_);
-			UnlockedTalismanIds_.Add(_1.UnlockedTalismanIds_);
-			EquippedTalismanIds_.Add(_1.EquippedTalismanIds_);
-			ClaimedDamageRewardStageIds_.Add(_1.ClaimedDamageRewardStageIds_);
-			if (_1.LastRankScore != 0)
+			CompletedLevelIds_.Add(p1.CompletedLevelIds_);
+			LevelRecords_.Add(p1.LevelRecords_);
+			UnlockedTalismanIds_.Add(p1.UnlockedTalismanIds_);
+			EquippedTalismanIds_.Add(p1.EquippedTalismanIds_);
+			ClaimedDamageRewardStageIds_.Add(p1.ClaimedDamageRewardStageIds_);
+			if (p1.LastRankScore != 0)
 			{
-				LastRankScore = _1.LastRankScore;
+				LastRankScore = p1.LastRankScore;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EntryId = _1.ReadInt32();
+				EntryId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				CompletedLevelIds_.AddEntriesFrom(_1, _repeated_CompletedLevelIds_codec);
+				CompletedLevelIds_.AddEntriesFrom(p1, _repeated_CompletedLevelIds_codec);
 				break;
 			case 26u:
-				LevelRecords_.AddEntriesFrom(_1, _repeated_LevelRecords_codec);
+				LevelRecords_.AddEntriesFrom(p1, _repeated_LevelRecords_codec);
 				break;
 			case 32u:
 			case 34u:
-				UnlockedTalismanIds_.AddEntriesFrom(_1, _repeated_UnlockedTalismanIds_codec);
+				UnlockedTalismanIds_.AddEntriesFrom(p1, _repeated_UnlockedTalismanIds_codec);
 				break;
 			case 40u:
 			case 42u:
-				EquippedTalismanIds_.AddEntriesFrom(_1, _repeated_EquippedTalismanIds_codec);
+				EquippedTalismanIds_.AddEntriesFrom(p1, _repeated_EquippedTalismanIds_codec);
 				break;
 			case 48u:
 			case 50u:
-				ClaimedDamageRewardStageIds_.AddEntriesFrom(_1, _repeated_ClaimedDamageRewardStageIds_codec);
+				ClaimedDamageRewardStageIds_.AddEntriesFrom(p1, _repeated_ClaimedDamageRewardStageIds_codec);
 				break;
 			case 56u:
-				LastRankScore = _1.ReadInt32();
+				LastRankScore = p1.ReadInt32();
 				break;
 			}
 		}

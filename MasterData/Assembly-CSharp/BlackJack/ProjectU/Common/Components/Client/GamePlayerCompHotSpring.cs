@@ -4,15 +4,15 @@ using BlackJack.ProjectU.Common.Components.Base;
 
 namespace BlackJack.ProjectU.Common.Components.Client;
 
-public sealed class GamePlayerCompHotSpring(IGamePlayerCompOwner _1) : GamePlayerCompHotSpringBase(_1), IGamePlayerCompHotSpring, IGamePlayerCompHotSpringBase, IGamePlayerComp, IGamePlayerHotSpringBase, IGamePlayerHotSpring
+public sealed class GamePlayerCompHotSpring(IGamePlayerCompOwner p1) : GamePlayerCompHotSpringBase(p1), IGamePlayerCompHotSpring, IGamePlayerCompHotSpringBase, IGamePlayerComp, IGamePlayerHotSpringBase, IGamePlayerHotSpring
 {
-	private IHotSpringDataContainer _0024MDb;
+	private IHotSpringDataContainer _0024keb;
 
-	private IGamePlayerCompBasicCtx _0024nDb;
+	private IGamePlayerCompBasicCtx _0024Keb;
 
-	private IGamePlayerCompBag _0024NDb;
+	private IGamePlayerCompBag _0024leb;
 
-	private LinkedList<HotSpringBroadcastInfo> _0024oDb = new LinkedList<HotSpringBroadcastInfo>();
+	private LinkedList<HotSpringBroadcastInfo> _0024Leb = new LinkedList<HotSpringBroadcastInfo>();
 
 	public override bool Init()
 	{
@@ -20,102 +20,102 @@ public sealed class GamePlayerCompHotSpring(IGamePlayerCompOwner _1) : GamePlaye
 		{
 			return false;
 		}
-		_0024MDb = _0024fQB()._0024OQd() as IHotSpringDataContainer;
-		_0024nDb = _0024fQB()._0024ypD<IGamePlayerCompBasicCtx>("BasicCtx");
-		_0024NDb = _0024fQB()._0024ypD<IGamePlayerCompBag>("Bag");
+		_0024keb = _0024NrB()._0024QRd() as IHotSpringDataContainer;
+		_0024Keb = _0024NrB()._0024aQD<IGamePlayerCompBasicCtx>("BasicCtx");
+		_0024leb = _0024NrB()._0024aQD<IGamePlayerCompBag>("Bag");
 		return true;
 	}
 
-	public int _0024DXd(int _1)
+	public int _0024FYd(int p1)
 	{
-		return _0024MDb._0024OAE(_1);
+		return _0024keb._0024DcE(p1);
 	}
 
-	public HotSpringRoleInfo _0024eXd(int _1)
+	public HotSpringRoleInfo _0024gYd(int p1)
 	{
-		return _0024MDb._0024qAE(_1);
+		return _0024keb._0024fcE(p1);
 	}
 
-	public int _0024EXd()
+	public int _0024GYd()
 	{
-		return _0024MDb._0024SAE();
+		return _0024keb._0024HcE();
 	}
 
-	public int _0024fXd()
+	public int _0024hYd()
 	{
-		return _0024MDb._0024tAE();
+		return _0024keb._0024icE();
 	}
 
-	public IEnumerable<int> _0024FXd()
+	public IEnumerable<int> _0024HYd()
 	{
-		return _0024MDb._0024nED();
+		return _0024keb._0024pFD();
 	}
 
-	public void _0024gXd(int _1, int _1, List<int> _1)
+	public void _0024iYd(int p1, int p2, List<int> p3)
 	{
-		_0024HYB(_1, _1, _1);
+		_0024tzB(p1, p2, p3);
 	}
 
-	public void _0024GXd(int _1, HotSpringGameStatisticInfo _1)
+	public void _0024IYd(int p1, HotSpringGameStatisticInfo p2)
 	{
-		_0024iYB(_1, _1);
-		if (_1 == null)
+		_0024TzB(p1, p2);
+		if (p2 == null)
 		{
 			return;
 		}
-		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = _0024tce();
-		if (configDataHotSpringGameInfo != null && _1 == configDataHotSpringGameInfo.ShowLevelId)
+		ConfigDataHotSpringGameInfo configDataHotSpringGameInfo = _0024vde();
+		if (configDataHotSpringGameInfo != null && p1 == configDataHotSpringGameInfo.ShowLevelId)
 		{
-			int score = _1.Score;
+			int score = p2.Score;
 			if (score >= configDataHotSpringGameInfo.ShowMinScore && score <= configDataHotSpringGameInfo.ShowMaxScore)
 			{
 				HotSpringBroadcastInfo value = new HotSpringBroadcastInfo
 				{
-					UserId = _0024nDb._0024ojD(),
-					Name = _0024nDb.GetName(),
+					UserId = _0024Keb._0024qkD(),
+					Name = _0024Keb.GetName(),
 					Score = score
 				};
-				_0024oDb.AddLast(value);
+				_0024Leb.AddLast(value);
 			}
 		}
 	}
 
-	public void _0024hXd()
+	public void _0024jYd()
 	{
-		_0024IYB();
+		_0024uzB();
 	}
 
-	public void _0024HXd(int _1, int _1, List<BagItem> _1)
+	public void _0024JYd(int p1, int p2, List<BagItem> p3)
 	{
-		_0024NDb._0024Ptd(_1);
-		_0024jYB(_1, _1);
+		_0024leb._0024Rud(p3);
+		_0024UzB(p1, p2);
 	}
 
-	public void _0024iXd(List<HotSpringBroadcastInfo> _1)
+	public void _0024kYd(List<HotSpringBroadcastInfo> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (HotSpringBroadcastInfo item in _1)
+		foreach (HotSpringBroadcastInfo item in p1)
 		{
-			_0024oDb.AddLast(item);
+			_0024Leb.AddLast(item);
 		}
 	}
 
-	public bool _0024IXd()
+	public bool _0024KYd()
 	{
-		return _0024oDb.Count > 0;
+		return _0024Leb.Count > 0;
 	}
 
-	public HotSpringBroadcastInfo _0024jXd()
+	public HotSpringBroadcastInfo _0024lYd()
 	{
-		if (_0024oDb.Count == 0)
+		if (_0024Leb.Count == 0)
 		{
 			return null;
 		}
-		HotSpringBroadcastInfo value = _0024oDb.First.Value;
-		_0024oDb.RemoveFirst();
+		HotSpringBroadcastInfo value = _0024Leb.First.Value;
+		_0024Leb.RemoveFirst();
 		return value;
 	}
 }

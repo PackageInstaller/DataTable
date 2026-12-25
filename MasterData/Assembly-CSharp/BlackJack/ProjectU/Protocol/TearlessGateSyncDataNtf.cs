@@ -44,11 +44,11 @@ public sealed class TearlessGateSyncDataNtf : IMessage<TearlessGateSyncDataNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public TearlessGateSyncDataNtf(TearlessGateSyncDataNtf _1)
+	public TearlessGateSyncDataNtf(TearlessGateSyncDataNtf p1)
 		: this()
 	{
-		GameInfo_ = ((_1.GameInfo_ != null) ? _1.GameInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		GameInfo_ = ((p1.GameInfo_ != null) ? p1.GameInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class TearlessGateSyncDataNtf : IMessage<TearlessGateSyncDataNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TearlessGateSyncDataNtf);
+		return Equals(p1 as TearlessGateSyncDataNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TearlessGateSyncDataNtf _1)
+	public bool Equals(TearlessGateSyncDataNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(GameInfo, _1.GameInfo))
+		if (!object.Equals(GameInfo, p1.GameInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class TearlessGateSyncDataNtf : IMessage<TearlessGateSyncDataNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (GameInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(GameInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(GameInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class TearlessGateSyncDataNtf : IMessage<TearlessGateSyncDataNtf>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TearlessGateSyncDataNtf _1)
+	public void MergeFrom(TearlessGateSyncDataNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.GameInfo_ != null)
+		if (p1.GameInfo_ != null)
 		{
 			if (GameInfo_ == null)
 			{
 				GameInfo_ = new ProTearlessGateGameInfo();
 			}
-			GameInfo.MergeFrom(_1.GameInfo);
+			GameInfo.MergeFrom(p1.GameInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (GameInfo_ == null)
 			{
 				GameInfo_ = new ProTearlessGateGameInfo();
 			}
-			_1.ReadMessage(GameInfo_);
+			p1.ReadMessage(GameInfo_);
 		}
 	}
 }

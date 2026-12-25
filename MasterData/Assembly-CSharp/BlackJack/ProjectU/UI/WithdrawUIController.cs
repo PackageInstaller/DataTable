@@ -63,16 +63,16 @@ public class WithdrawUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_withdrawSnapShotUI = WithDrawSnapShotUIController.Create(transform);
-		m_withdrawSnapShotUI.SetActiveSafely(_1: false);
+		m_withdrawSnapShotUI.SetActiveSafely(p2: false);
 	}
 
-	public void StartWithdraw(bool _1)
+	public void StartWithdraw(bool p1)
 	{
-		m_canClickCancelButton = _1;
+		m_canClickCancelButton = p1;
 		m_mainUIState.SetToUIStateExtra("Show");
 		Singleton<BattleWithdrawManager>.Instance.StartWithdraw(m_canClickCancelButton);
 		m_cancelButton.SetActiveSafely(m_canClickCancelButton);
-		m_mainUIState.SetActiveSafely(_1: true);
+		m_mainUIState.SetActiveSafely(p2: true);
 		UpdateActionNumText();
 		UpdateBtnState();
 		m_isFabaoUIShow = BattleUITask.GetUITask().IsShowFaBaoUI();
@@ -90,34 +90,34 @@ public class WithdrawUIController : UIControllerBase
 		m_preStepButtonStateCtrl.SetToUIStateExtra(Singleton<BattleWithdrawManager>.Instance.canPreStep ? "Normal" : "Grey");
 		m_nextStepButtonStateCtrl.SetToUIStateExtra(Singleton<BattleWithdrawManager>.Instance.canNextStep ? "Normal" : "Grey");
 		m_confirmButtonStateCtrl.SetToUIStateExtra(Singleton<BattleWithdrawManager>.Instance.canWithDrawToCur ? "Normal" : "Grey");
-		m_chooseTurnButton.SetActiveSafely(BattleHelper._0024WUb());
+		m_chooseTurnButton.SetActiveSafely(BattleHelper._0024eVb());
 	}
 
 	public void PlayClose()
 	{
 		m_withdrawSnapShotUI.m_hasLoadSnapShotData = false;
-		m_mainUIState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
-			m_mainUIState.SetActiveSafely(_1: false);
+			m_mainUIState.SetActiveSafely(p2: false);
 		});
 	}
 
 	public void PlayComplete()
 	{
 		m_withdrawSnapShotUI.m_hasLoadSnapShotData = false;
-		m_mainUIState.SetToUIStateExtra("Complete", _1: false, _1: true, delegate
+		m_mainUIState.SetToUIStateExtra("Complete", p2: false, p3: true, (bool p1) =>
 		{
-			m_mainUIState.SetActiveSafely(_1: false);
+			m_mainUIState.SetActiveSafely(p2: false);
 		});
 	}
 
-	public UIProcess ShowSnapShotUI(bool _1)
+	public UIProcess ShowSnapShotUI(bool p1)
 	{
 		if (m_isFabaoUIShow)
 		{
-			BattleUITask.GetUITask().ShowOrHideFaBaoUI(!_1);
+			BattleUITask.GetUITask().ShowOrHideFaBaoUI(!p1);
 		}
-		m_withDrawState.SetToUIStateExtra(_1 ? "RegretChess" : "Normal");
-		return m_withdrawSnapShotUI.ShowMainUI(_1);
+		m_withDrawState.SetToUIStateExtra(p1 ? "RegretChess" : "Normal");
+		return m_withdrawSnapShotUI.ShowMainUI(p1);
 	}
 }

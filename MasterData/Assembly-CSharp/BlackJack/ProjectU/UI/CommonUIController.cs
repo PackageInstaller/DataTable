@@ -72,14 +72,14 @@ public sealed class CommonUIController : UIControllerBase
 
 	public bool IsOpenDebugGUI { get; private set; }
 
-	private void FadeIn(float _1, Color _1, Action _1 = null)
+	private void FadeIn(float p1, Color p2, Action p3 = null)
 	{
-		m_screenFade.FadeIn(_1, _1, _1);
+		m_screenFade.FadeIn(p1, p2, p3);
 	}
 
-	private void FadeOut(float _1, Color _1, Action _1 = null)
+	private void FadeOut(float p1, Color p2, Action p3 = null)
 	{
-		m_screenFade.FadeOut(_1, _1, _1);
+		m_screenFade.FadeOut(p1, p2, p3);
 	}
 
 	public bool IsFading()
@@ -87,44 +87,44 @@ public sealed class CommonUIController : UIControllerBase
 		return m_fadeImage.gameObject.activeSelf;
 	}
 
-	public void ShowFade(bool _1)
+	public void ShowFade(bool p1)
 	{
-		m_fadeImage.gameObject.SetActiveSafely(_1);
+		m_fadeImage.gameObject.SetActiveSafely(p1);
 		m_fadeImage.color = Color.black;
 	}
 
-	public IEnumerator ShowFadeOutLoadingFadeIn(Action _1, FadeStyle _1, float _1, float _1)
+	public IEnumerator ShowFadeOutLoadingFadeIn(Action p1, FadeStyle p2, float p3, float p4)
 	{
 		m_hideFadeOutLoadingFadeIn = false;
-		m_hideFadeStye = _1;
-		if (_1 < 0f)
+		m_hideFadeStye = p2;
+		if (p3 < 0f)
 		{
-			_1 = m_defaultFadeOutTime;
+			p3 = m_defaultFadeOutTime;
 		}
-		m_fadeInTime = _1;
+		m_fadeInTime = p4;
 		if (m_fadeInTime < 0f)
 		{
 			m_fadeInTime = m_defaultFadeInTime;
 		}
 		Color fadeColor = Color.black;
-		if (_1 == FadeStyle.White)
+		if (p2 == FadeStyle.White)
 		{
 			fadeColor = Color.white;
 		}
 		bool isEnd = false;
-		FadeOut(_1, fadeColor, () =>
+		FadeOut(p3, fadeColor, () =>
 		{
 			isEnd = true;
 		});
 		yield return new WaitUntil(() => isEnd);
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1();
-			_1 = null;
+			p1();
+			p1 = null;
 		}
 		if (!m_hideFadeOutLoadingFadeIn)
 		{
-			ShowFadeLoading(_1);
+			ShowFadeLoading(p2);
 			yield return new WaitUntil(() => m_hideFadeOutLoadingFadeIn);
 		}
 		HideFadeLoading();
@@ -150,32 +150,32 @@ public sealed class CommonUIController : UIControllerBase
 		return true;
 	}
 
-	public IEnumerator WaitFadingOver(Action _1)
+	public IEnumerator WaitFadingOver(Action p1)
 	{
 		if (!m_hideFadeOutLoadingFadeIn)
 		{
 			yield return new WaitUntil(() => m_hideFadeOutLoadingFadeIn);
 			yield return null;
 		}
-		_1?.Invoke();
+		p1?.Invoke();
 	}
 
-	private void ShowFadeLoading(FadeStyle _1)
+	private void ShowFadeLoading(FadeStyle p1)
 	{
-		m_loadingStateCtrl.SetActiveSafely(_1: true);
-		m_loadingStateCtrl.SetToUIStateExtra((_1 == FadeStyle.Black) ? "Black" : "White");
+		m_loadingStateCtrl.SetActiveSafely(p2: true);
+		m_loadingStateCtrl.SetToUIStateExtra((p1 == FadeStyle.Black) ? "Black" : "White");
 	}
 
 	private void HideFadeLoading()
 	{
-		m_loadingStateCtrl.SetActiveSafely(_1: false);
+		m_loadingStateCtrl.SetActiveSafely(p2: false);
 	}
 
-	public void ShowLevelUp(Action _1)
+	public void ShowLevelUp(Action p1)
 	{
 		if (m_levelUpCtrl != null)
 		{
-			m_levelUpCtrl.UpdateView(_1);
+			m_levelUpCtrl.UpdateView(p1);
 		}
 	}
 
@@ -187,7 +187,7 @@ public sealed class CommonUIController : UIControllerBase
 			GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset);
 			gameObject.transform.SetParent(transform, worldPositionStays: false);
 			m_levelUpCtrl = GameObjectUtility.AddControllerToGameObject<TeamLevelUpUIController>(gameObject);
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -197,7 +197,7 @@ public sealed class CommonUIController : UIControllerBase
 		m_noticeCtrl = GameObjectUtility.AddControllerToGameObject<NoticeUIController>(m_noticeGameObject);
 		m_screenRecorder = GameObjectUtility.AddControllerToGameObject<ScreenRecorderUI>(m_screenRecorderGameObject);
 		m_debugTouchMaskPool.Init();
-		m_screenRecorder.Init(_1: false);
+		m_screenRecorder.Init(p1: false);
 		if (LocalConfig.Instance.Data.ScreenRecordOn)
 		{
 			bool flag = Application.platform == RuntimePlatform.IPhonePlayer || Application.platform == RuntimePlatform.WindowsEditor;
@@ -205,15 +205,15 @@ public sealed class CommonUIController : UIControllerBase
 		}
 		else
 		{
-			EnableScreenRecordFunction(_1: false);
+			EnableScreenRecordFunction(p1: false);
 		}
 		OnLevelBinder();
 		m_screenFade.Setup(m_fadeImage);
 	}
 
-	public void OpenDebugGUI(bool _1)
+	public void OpenDebugGUI(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			if (m_debugGui == null)
 			{
@@ -232,9 +232,9 @@ public sealed class CommonUIController : UIControllerBase
 		IsOpenDebugGUI = false;
 	}
 
-	public void OnApplicationPause(bool _1)
+	public void OnApplicationPause(bool p1)
 	{
-		if (_1 && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
+		if (p1 && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
 			projectUPlayerContext.FlushPlayerContextPersistenceData();
 		}
@@ -282,19 +282,19 @@ public sealed class CommonUIController : UIControllerBase
 		}
 	}
 
-	public void ShowMarquee(string _1, bool _1 = false)
+	public void ShowMarquee(string p1, bool p2 = false)
 	{
 		if (m_noticeCtrl != null)
 		{
-			m_noticeCtrl.ShowMarquee(_1, _1);
+			m_noticeCtrl.ShowMarquee(p1, p2);
 		}
 	}
 
-	public void ShowChatNotice(string _1)
+	public void ShowChatNotice(string p1)
 	{
 		if (m_noticeCtrl != null)
 		{
-			m_noticeCtrl.ShowChatNotice(_1);
+			m_noticeCtrl.ShowChatNotice(p1);
 		}
 	}
 
@@ -376,13 +376,13 @@ public sealed class CommonUIController : UIControllerBase
 			}
 		}
 		Debug.Log("[MessageBoxAndQuitApp] PDSDK quit finish");
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_QConfirmToQuitGame), Application.Quit, null);
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_QConfirmToQuitGame), Application.Quit, null);
 		Debug.Log("[MessageBoxAndQuitApp] QuitAppFunction End");
 		m_isRunningMessageBoxAndQuitApp = false;
 	}
 
-	public void EnableScreenRecordFunction(bool _1)
+	public void EnableScreenRecordFunction(bool p1)
 	{
-		m_screenRecorderGameObject.SetActiveSafely(_1);
+		m_screenRecorderGameObject.SetActiveSafely(p1);
 	}
 }

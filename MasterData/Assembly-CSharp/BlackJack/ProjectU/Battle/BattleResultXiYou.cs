@@ -23,11 +23,11 @@ public class BattleResultXiYou : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_sectionId = GameStaticVar.gamePlayer._0024IJd(0);
-		m_gameRecordId = GameStaticVar.gamePlayer._0024geD();
-		m_bossId = GameStaticVar.gamePlayer._0024FeD();
-		m_wayPointId = GameStaticVar.gamePlayer._0024feD();
-		m_difficultId = GameStaticVar.gamePlayer._0024GeD()?.DifficultyConfId ?? 0;
+		m_sectionId = GameStaticVar.gamePlayer._0024KKd(0);
+		m_gameRecordId = GameStaticVar.gamePlayer._0024ifD();
+		m_bossId = GameStaticVar.gamePlayer._0024HfD();
+		m_wayPointId = GameStaticVar.gamePlayer._0024hfD();
+		m_difficultId = GameStaticVar.gamePlayer._0024IfD()?.DifficultyConfId ?? 0;
 	}
 
 	protected override void OnStartResult()
@@ -55,9 +55,9 @@ public class BattleResultXiYou : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(Task _1)
+	protected void OnNetTaskEnd(Task p1)
 	{
-		NetWorkTaskBase netWorkTaskBase = _1 as NetWorkTaskBase;
+		NetWorkTaskBase netWorkTaskBase = p1 as NetWorkTaskBase;
 		HandleRestartBattleNetTask(netWorkTaskBase.IsNetworkError, netWorkTaskBase.Result);
 	}
 
@@ -70,20 +70,20 @@ public class BattleResultXiYou : BattleResultLocal
 		return new XiYouRogueFinishBattleNetTask(m_record);
 	}
 
-	protected override void OnBattleFinishNetTaskStop(Task _1)
+	protected override void OnBattleFinishNetTaskStop(Task p1)
 	{
-		if (_1 is NetWorkTaskBase netWorkTaskBase)
+		if (p1 is NetWorkTaskBase netWorkTaskBase)
 		{
 			m_battleEndStepParamMap.set_Item("BattleFinishNetResult", (object)netWorkTaskBase.Result);
 		}
-		base.OnBattleFinishNetTaskStop(_1);
+		base.OnBattleFinishNetTaskStop(p1);
 	}
 
 	protected override void OnHandleWin()
 	{
 		if (!m_bossChallengeBattle)
 		{
-			new XiYouWayPointEventCompleteNetTask().Send(delegate
+			new XiYouWayPointEventCompleteNetTask().Send((XiYouWayPointEventCompleteNetTask p1) =>
 			{
 				base.OnHandleWin();
 			});

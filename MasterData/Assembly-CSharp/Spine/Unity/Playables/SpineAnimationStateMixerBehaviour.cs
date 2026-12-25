@@ -11,12 +11,12 @@ public class SpineAnimationStateMixerBehaviour : PlayableBehaviour
 
 	private AnimationState dummyAnimationState;
 
-	public override void ProcessFrame(Playable _1, FrameData _1, object _1)
+	public override void ProcessFrame(Playable p1, FrameData p2, object p3)
 	{
-		SkeletonAnimation skeletonAnimation = _1 as SkeletonAnimation;
-		SkeletonGraphic skeletonGraphic = _1 as SkeletonGraphic;
-		IAnimationStateComponent animationStateComponent = _1 as IAnimationStateComponent;
-		ISkeletonComponent skeletonComponent = _1 as ISkeletonComponent;
+		SkeletonAnimation skeletonAnimation = p3 as SkeletonAnimation;
+		SkeletonGraphic skeletonGraphic = p3 as SkeletonGraphic;
+		IAnimationStateComponent animationStateComponent = p3 as IAnimationStateComponent;
+		ISkeletonComponent skeletonComponent = p3 as ISkeletonComponent;
 		if (animationStateComponent == null || skeletonComponent == null)
 		{
 			return;
@@ -25,10 +25,10 @@ public class SpineAnimationStateMixerBehaviour : PlayableBehaviour
 		AnimationState animationState = animationStateComponent.AnimationState;
 		if (!Application.isPlaying)
 		{
-			PreviewEditModePose(_1, skeletonComponent, animationStateComponent, skeletonAnimation, skeletonGraphic);
+			PreviewEditModePose(p1, skeletonComponent, animationStateComponent, skeletonAnimation, skeletonGraphic);
 			return;
 		}
-		int inputCount = _1.GetInputCount();
+		int inputCount = p1.GetInputCount();
 		if (lastInputWeights == null || lastInputWeights.Length < inputCount)
 		{
 			lastInputWeights = new float[inputCount];
@@ -41,14 +41,14 @@ public class SpineAnimationStateMixerBehaviour : PlayableBehaviour
 		for (int j = 0; j < inputCount; j++)
 		{
 			float num = array[j];
-			float inputWeight = _1.GetInputWeight(j);
+			float inputWeight = p1.GetInputWeight(j);
 			bool num2 = num == 0f && inputWeight > 0f;
 			array[j] = inputWeight;
 			if (!num2)
 			{
 				continue;
 			}
-			ScriptPlayable<SpineAnimationStateBehaviour> playable = (ScriptPlayable<SpineAnimationStateBehaviour>)_1.GetInput(j);
+			ScriptPlayable<SpineAnimationStateBehaviour> playable = (ScriptPlayable<SpineAnimationStateBehaviour>)p1.GetInput(j);
 			SpineAnimationStateBehaviour behaviour = playable.GetBehaviour();
 			if (behaviour.animationReference == null)
 			{
@@ -82,17 +82,17 @@ public class SpineAnimationStateMixerBehaviour : PlayableBehaviour
 		}
 	}
 
-	public void PreviewEditModePose(Playable _1, ISkeletonComponent _1, IAnimationStateComponent _1, SkeletonAnimation _1, SkeletonGraphic _1)
+	public void PreviewEditModePose(Playable p1, ISkeletonComponent p2, IAnimationStateComponent p3, SkeletonAnimation p4, SkeletonGraphic p5)
 	{
-		if (Application.isPlaying || _1 == null || _1 == null)
+		if (Application.isPlaying || p2 == null || p3 == null)
 		{
 			return;
 		}
-		int inputCount = _1.GetInputCount();
+		int inputCount = p1.GetInputCount();
 		int num = -1;
 		for (int i = 0; i < inputCount; i++)
 		{
-			if (_1.GetInputWeight(i) > 0f)
+			if (p1.GetInputWeight(i) > 0f)
 			{
 				num = i;
 			}
@@ -101,19 +101,19 @@ public class SpineAnimationStateMixerBehaviour : PlayableBehaviour
 		{
 			return;
 		}
-		ScriptPlayable<SpineAnimationStateBehaviour> playable = (ScriptPlayable<SpineAnimationStateBehaviour>)_1.GetInput(num);
+		ScriptPlayable<SpineAnimationStateBehaviour> playable = (ScriptPlayable<SpineAnimationStateBehaviour>)p1.GetInput(num);
 		SpineAnimationStateBehaviour behaviour = playable.GetBehaviour();
-		Skeleton skeleton = _1.Skeleton;
-		if (behaviour.animationReference != null && (bool)behaviour.animationReference.SkeletonDataAsset && _1.SkeletonDataAsset.GetSkeletonData(quiet: true) != behaviour.animationReference.SkeletonDataAsset.GetSkeletonData(quiet: true))
+		Skeleton skeleton = p2.Skeleton;
+		if (behaviour.animationReference != null && (bool)behaviour.animationReference.SkeletonDataAsset && p2.SkeletonDataAsset.GetSkeletonData(quiet: true) != behaviour.animationReference.SkeletonDataAsset.GetSkeletonData(quiet: true))
 		{
-			Debug.LogWarningFormat("SpineAnimationStateMixerBehaviour tried to apply an animation for the wrong skeleton. Expected {0}. Was {1}", _1.SkeletonDataAsset, behaviour.animationReference.SkeletonDataAsset);
+			Debug.LogWarningFormat("SpineAnimationStateMixerBehaviour tried to apply an animation for the wrong skeleton. Expected {0}. Was {1}", p2.SkeletonDataAsset, behaviour.animationReference.SkeletonDataAsset);
 		}
 		Animation animation = null;
 		float trackTime = 0f;
 		bool loop = false;
 		if (num != 0 && inputCount > 1)
 		{
-			ScriptPlayable<SpineAnimationStateBehaviour> playable2 = (ScriptPlayable<SpineAnimationStateBehaviour>)_1.GetInput(num - 1);
+			ScriptPlayable<SpineAnimationStateBehaviour> playable2 = (ScriptPlayable<SpineAnimationStateBehaviour>)p1.GetInput(num - 1);
 			SpineAnimationStateBehaviour behaviour2 = playable2.GetBehaviour();
 			animation = ((behaviour2.animationReference != null) ? behaviour2.animationReference.Animation : null);
 			trackTime = (float)playable2.GetTime() * (float)playable2.GetSpeed();
@@ -124,7 +124,7 @@ public class SpineAnimationStateMixerBehaviour : PlayableBehaviour
 		float num3 = behaviour.mixDuration;
 		if (!behaviour.customDuration && animation != null && animation2 != null)
 		{
-			num3 = _1.AnimationState.Data.GetMix(animation, animation2);
+			num3 = p3.AnimationState.Data.GetMix(animation, animation2);
 		}
 		if (trackIndex == 0)
 		{
@@ -132,7 +132,7 @@ public class SpineAnimationStateMixerBehaviour : PlayableBehaviour
 		}
 		if (animation != null && num3 > 0f && num2 < num3)
 		{
-			dummyAnimationState = dummyAnimationState ?? new AnimationState(_1.SkeletonDataAsset.GetAnimationStateData());
+			dummyAnimationState = dummyAnimationState ?? new AnimationState(p2.SkeletonDataAsset.GetAnimationStateData());
 			TrackEntry trackEntry = dummyAnimationState.GetCurrent(0);
 			TrackEntry trackEntry2 = trackEntry?.MixingFrom;
 			if (trackEntry == null || trackEntry.Animation != animation2 || trackEntry2 == null || trackEntry2.Animation != animation)
@@ -160,13 +160,13 @@ public class SpineAnimationStateMixerBehaviour : PlayableBehaviour
 			animation2?.Apply(skeleton, 0f, num2, behaviour.loop, null, 1f, MixBlend.Setup, MixDirection.In);
 		}
 		skeleton.UpdateWorldTransform();
-		if ((bool)_1)
+		if ((bool)p4)
 		{
-			_1.LateUpdate();
+			p4.LateUpdate();
 		}
-		else if ((bool)_1)
+		else if ((bool)p5)
 		{
-			_1.LateUpdate();
+			p5.LateUpdate();
 		}
 	}
 }

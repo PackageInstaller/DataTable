@@ -151,11 +151,11 @@ public class LoginUIServerInfo
 
 	public Dictionary<int, List<ExistCharInfo>> mExistCharaMap = new Dictionary<int, List<ExistCharInfo>>();
 
-	public void ParseServerList(string _1)
+	public void ParseServerList(string p1)
 	{
 		try
 		{
-			mServerList = JsonConvert.DeserializeObject<ServerInfoList>(_1);
+			mServerList = JsonConvert.DeserializeObject<ServerInfoList>(p1);
 			mbServerListInit = true;
 		}
 		catch (Exception ex)
@@ -165,20 +165,20 @@ public class LoginUIServerInfo
 		}
 	}
 
-	public void ParseRoleList(int _1, string _1)
+	public void ParseRoleList(int p1, string p2)
 	{
 		try
 		{
-			RoleListAck roleListAck = JsonConvert.DeserializeObject<RoleListAck>(_1);
+			RoleListAck roleListAck = JsonConvert.DeserializeObject<RoleListAck>(p2);
 			if (roleListAck.status.Equals("ok"))
 			{
-				if (!mExistCharaMap.ContainsKey(_1))
+				if (!mExistCharaMap.ContainsKey(p1))
 				{
-					mExistCharaMap.Add(_1, roleListAck.roleList);
+					mExistCharaMap.Add(p1, roleListAck.roleList);
 				}
 				else
 				{
-					mExistCharaMap.set_Item(_1, roleListAck.roleList);
+					mExistCharaMap.set_Item(p1, roleListAck.roleList);
 				}
 			}
 			else
@@ -252,14 +252,14 @@ public class LoginUIServerInfo
 		return null;
 	}
 
-	public AreaInfo GetAreaInfo(int _1)
+	public AreaInfo GetAreaInfo(int p1)
 	{
 		List<AreaInfo> areaInfoList = GetAreaInfoList();
 		if (areaInfoList != null)
 		{
 			foreach (AreaInfo item in areaInfoList)
 			{
-				if (item.m_areaId == _1)
+				if (item.m_areaId == p1)
 				{
 					return item;
 				}
@@ -269,9 +269,9 @@ public class LoginUIServerInfo
 		return null;
 	}
 
-	public AreaInfo GetAreaInfo(ServerInfo _1)
+	public AreaInfo GetAreaInfo(ServerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("GetAreaInfo: Server Info is NULL!!");
 			return null;
@@ -283,7 +283,7 @@ public class LoginUIServerInfo
 			{
 				foreach (ServerInfo serverInfo in item.m_serverInfoList)
 				{
-					if (serverInfo.m_serverId == _1.m_serverId)
+					if (serverInfo.m_serverId == p1.m_serverId)
 					{
 						return item;
 					}
@@ -294,19 +294,19 @@ public class LoginUIServerInfo
 		return null;
 	}
 
-	public List<ServerInfo> GetServerInfoList(int _1)
+	public List<ServerInfo> GetServerInfoList(int p1)
 	{
-		return GetAreaInfo(_1)?.m_serverInfoList;
+		return GetAreaInfo(p1)?.m_serverInfoList;
 	}
 
-	public ServerInfo GetServerInfo(int _1, string _1)
+	public ServerInfo GetServerInfo(int p1, string p2)
 	{
-		List<ServerInfo> serverInfoList = GetServerInfoList(_1);
+		List<ServerInfo> serverInfoList = GetServerInfoList(p1);
 		if (serverInfoList != null)
 		{
 			foreach (ServerInfo item in serverInfoList)
 			{
-				if (item.m_serverId == _1)
+				if (item.m_serverId == p2)
 				{
 					return item;
 				}
@@ -315,7 +315,7 @@ public class LoginUIServerInfo
 		return null;
 	}
 
-	public ServerInfo GetServerInfo(int _1)
+	public ServerInfo GetServerInfo(int p1)
 	{
 		List<AreaInfo> areaInfoList = GetAreaInfoList();
 		if (areaInfoList != null)
@@ -324,7 +324,7 @@ public class LoginUIServerInfo
 			{
 				foreach (ServerInfo serverInfo in item.m_serverInfoList)
 				{
-					if (serverInfo.GetServerId() == _1)
+					if (serverInfo.GetServerId() == p1)
 					{
 						return serverInfo;
 					}

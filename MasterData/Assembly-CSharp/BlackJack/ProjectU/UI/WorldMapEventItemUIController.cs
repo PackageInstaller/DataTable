@@ -72,13 +72,13 @@ public sealed class WorldMapEventItemUIController : UIControllerBase
 
 	public event Action<GameObject, ConfigDataWayPointEventInfo> EventOnBless;
 
-	public void ShowItem(IPointEvent _1)
+	public void ShowItem(IPointEvent p1)
 	{
-		PointEvent = _1;
-		WorldWayPointEventInfo worldWayPointEventInfo = _1._0024LME();
-		ConfigDataWayPointEventInfo config = _1._0024LME().Config;
+		PointEvent = p1;
+		WorldWayPointEventInfo worldWayPointEventInfo = p1._0024doE();
+		ConfigDataWayPointEventInfo config = p1._0024doE().Config;
 		ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(config.ID);
-		m_titleText.text = ConfigDataUtils._0024MGb(worldWayPointEventInfo.Config.NameStrKey);
+		m_titleText.text = ConfigDataUtils._0024Shb(worldWayPointEventInfo.Config.NameStrKey);
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(config.FuncTypeParam);
 		if (configDataBattleSceneInfo == null)
 		{
@@ -86,9 +86,9 @@ public sealed class WorldMapEventItemUIController : UIControllerBase
 		}
 		else
 		{
-			m_levelText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip1), configDataBattleSceneInfo.DefaultNpcLevel);
+			m_levelText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelTip1), configDataBattleSceneInfo.DefaultNpcLevel);
 		}
-		bool flag = _1._0024kME(0);
+		bool flag = p1._0024BoE(0);
 		m_tipImage.SetToUIStateExtra((config.EventShowType == WayPointEventShowType.WayPointEventShowType_Challlenge) ? "Purple" : "Green");
 		UpdateDropReward();
 		int num = (flag ? config.EnergySuccess : config.FirstEnergySuccess);
@@ -118,25 +118,25 @@ public sealed class WorldMapEventItemUIController : UIControllerBase
 
 	private void UpdateDropReward()
 	{
-		ConfigDataWayPointEventInfo config = PointEvent._0024LME().Config;
-		int num = (PointEvent._0024kME(0) ? config.RewardDropId : config.FirstRewardDropId);
+		ConfigDataWayPointEventInfo config = PointEvent._0024doE().Config;
+		int p = (PointEvent._0024BoE(0) ? config.RewardDropId : config.FirstRewardDropId);
 		if (config.EventType == WayPointEventType.WayPointEventType_Fortuitous)
 		{
-			num = config.RewardDropId;
+			p = config.RewardDropId;
 		}
-		CommonLogicUtil.ConvertDropIdToBagItemBase(num, out var );
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p, out var p2);
 		for (int i = 0; i < m_itemCtrls.Count; i++)
 		{
 			CommonItemIconUIController commonItemIconUIController = m_itemCtrls.get_Item(i);
-			if (i < .Count)
+			if (i < p2.Count)
 			{
-				commonItemIconUIController.SetActiveSafely(_1: true);
-				commonItemIconUIController.SetItemInfo(.get_Item(i), .get_Item(i).m_count > 0);
+				commonItemIconUIController.SetActiveSafely(p2: true);
+				commonItemIconUIController.SetItemInfo(p2.get_Item(i), p2.get_Item(i).m_count > 0);
 				commonItemIconUIController.RegisterDefaultItemClick();
 			}
 			else
 			{
-				commonItemIconUIController.SetActiveSafely(_1: false);
+				commonItemIconUIController.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -153,7 +153,7 @@ public sealed class WorldMapEventItemUIController : UIControllerBase
 	{
 		if (EventOnBless != null)
 		{
-			EventOnBless(m_blessingBtn.gameObject, PointEvent._0024mME());
+			EventOnBless(m_blessingBtn.gameObject, PointEvent._0024DoE());
 		}
 	}
 

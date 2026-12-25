@@ -142,8 +142,8 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 		{
 			if (null == m_peakDetailUICtrl)
 			{
-				GameObject gameObject = GameObjectUtility.CloneGameObject(AssetUtility.GetAsset<GameObject>(ConstDefine.m_peakArenaHeroDetailsResPath), transform);
-				m_peakDetailUICtrl = GameObjectUtility.AddControllerToGameObject<PeakArenaHeroDetailsUIController>(gameObject);
+				GameObject p = GameObjectUtility.CloneGameObject(AssetUtility.GetAsset<GameObject>(ConstDefine.m_peakArenaHeroDetailsResPath), transform);
+				m_peakDetailUICtrl = GameObjectUtility.AddControllerToGameObject<PeakArenaHeroDetailsUIController>(p);
 				m_peakDetailUICtrl.SetButtonClickListener("m_closeBtn", OnHeroDetailsCloseBtnClick);
 				m_peakDetailUICtrl.EventOnHunLianSlotClick = OnGodDemonSlotClick;
 			}
@@ -192,53 +192,53 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 		SetButtonClickListener("m_sortBtn", OnSortDireButtonClick);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdateView(bool _1, BossChallengeExEntryInfo _1, int _1)
+	public void UpdateView(bool p1, BossChallengeExEntryInfo p2, int p3)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_selectLevelId = _1;
+			m_selectLevelId = p3;
 			m_selectCharId = 0;
 		}
-		m_challengeEntryInfo = _1;
+		m_challengeEntryInfo = p2;
 		m_cfg = ConfigDataLoader.Instance.GetConfigDataBossChallengeExEntryInfo(m_challengeEntryInfo.Id);
-		UpdateLevelTeamList(_1, _1);
-		UpdateLevelHeroList(_1);
-		UpdateLevelTeamMember(_1);
+		UpdateLevelTeamList(p1, p3);
+		UpdateLevelHeroList(p1);
+		UpdateLevelTeamMember(p3);
 	}
 
-	public void TryUpdateHeroDetail(int _1, bool _1 = false)
+	public void TryUpdateHeroDetail(int p1, bool p2 = false)
 	{
-		if (_1 && !(null == m_peakDetailUICtrl) && m_peakDetailUICtrl.gameObject.activeInHierarchy)
+		if (p2 && !(null == m_peakDetailUICtrl) && m_peakDetailUICtrl.gameObject.activeInHierarchy)
 		{
-			UpdateHeroDetailPanel(_1);
-			HeroDetailCtrl.m_rootStateCtrl.SetToUIStateExtra("Show", false, false);
+			UpdateHeroDetailPanel(p1);
+			HeroDetailCtrl.m_rootStateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
 		}
 	}
 
-	private void UpdateLevelTeamList(bool _1, int _1)
+	private void UpdateLevelTeamList(bool p1, int p2)
 	{
 		int count = m_cfg.LevelList.Count;
 		if (count >= 1)
 		{
 			int num = 0;
-			if (_1)
+			if (p1)
 			{
-				num = (m_cfg.LevelList.Contains(_1) ? m_cfg.LevelList.IndexOf(_1) : 0);
+				num = (m_cfg.LevelList.Contains(p2) ? m_cfg.LevelList.IndexOf(p2) : 0);
 				m_teamScroll.ClearCells();
 			}
 			else
 			{
 				num = m_teamScroll.totalCount - m_teamScroll.StartItemIndex;
 			}
-			float verticalNormalizedPosition = (_1 ? 0f : m_teamScroll.verticalNormalizedPosition);
+			float verticalNormalizedPosition = (p1 ? 0f : m_teamScroll.verticalNormalizedPosition);
 			m_teamScroll.totalCount = m_challengeEntryInfo.LevelInfos.Count;
 			num = Mathf.Clamp(num, 0, count - 1);
-			m_teamScroll.RefillCells(num, _1);
+			m_teamScroll.RefillCells(num, p1);
 			for (int i = 0; i < 3; i++)
 			{
 				m_teamScroll.verticalNormalizedPosition = verticalNormalizedPosition;
@@ -246,15 +246,15 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateLevelHeroList(bool _1)
+	private void UpdateLevelHeroList(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_heroList.Clear();
 			foreach (IStaticActor item in CustomizedCharacterUIUtility.GetStaticActorsPreview(CharDetailType))
 			{
 				StaticActor staticActor = item as StaticActor;
-				if (m_heroFiltrateInfo.FiltrateChar(staticActor._0024MIC()))
+				if (m_heroFiltrateInfo.FiltrateChar(staticActor._0024IJC()))
 				{
 					m_heroList.Add(staticActor);
 				}
@@ -267,21 +267,21 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 		}
 		m_levelButtonText.text = CharacterUtil.GetSortTypeName(m_currentSortType);
 		m_sortStateCtrl.SetToUIStateExtra((m_currentSortDirType == 0) ? "Down" : "Up");
-		int num = ((!_1) ? m_heroScroll.StartItemIndex : 0);
+		int p2 = ((!p1) ? m_heroScroll.StartItemIndex : 0);
 		float verticalNormalizedPosition = m_heroScroll.verticalNormalizedPosition;
 		m_heroScroll.totalCount = m_heroList.Count;
-		m_heroScroll.RefillCells(num, _1);
-		if (!_1)
+		m_heroScroll.RefillCells(p2, p1);
+		if (!p1)
 		{
 			m_heroScroll.verticalNormalizedPosition = verticalNormalizedPosition;
 		}
 	}
 
-	private void UpdateLevelTeamMember(int _1)
+	private void UpdateLevelTeamMember(int p1)
 	{
-		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1);
+		ConfigDataBossChallengeExLevelInfo configDataBossChallengeExLevelInfo = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p1);
 		m_curDifficultyTxt.SetTextSafely(configDataBossChallengeExLevelInfo.LevelDifficulty.ToString());
-		IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024hkD(_1);
+		IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024jlD(p1);
 		int num = enumerable?.Count() ?? 0;
 		foreach (CharAssistUint temAssistUint in m_temAssistUints)
 		{
@@ -292,19 +292,19 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 		for (int i = 0; i < num; i++)
 		{
 			StaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(CharDetailType, enumerable.ElementAt(i)) as StaticActor;
-			m_temAssistUints.get_Item(i).m_charId = staticActor._0024MIC();
+			m_temAssistUints.get_Item(i).m_charId = staticActor._0024IJC();
 		}
 		for (int j = 0; j < m_teamMemberCtrlLst.Count; j++)
 		{
 			NewBossChallengeTeamMemeberItemUIController newBossChallengeTeamMemeberItemUIController = m_teamMemberCtrlLst.get_Item(j);
 			StaticActor staticActor2 = ((j >= num) ? null : (CustomizedCharacterUIUtility.GetStaticActor(CharDetailType, enumerable.ElementAt(j)) as StaticActor));
 			newBossChallengeTeamMemeberItemUIController.UpdateView(staticActor2);
-			if (staticActor2 != null && staticActor2._0024WJC())
+			if (staticActor2 != null && staticActor2._0024uKC())
 			{
 				m_temAssistUints2.Clear();
 				m_temAssistUints2.AddRange(m_temAssistUints);
 				int battleAssistId = FormationHelper.GetBattleAssistId(staticActor2);
-				if (BattleAssistHelper._0024XDb(battleAssistId, m_temAssistUints2, out var _))
+				if (BattleAssistHelper._0024dEb(battleAssistId, m_temAssistUints2, out var _))
 				{
 					m_assistActiveIdList.Add(battleAssistId);
 				}
@@ -314,72 +314,72 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 				}
 			}
 		}
-		bool _3;
+		bool p4;
 		for (int k = 0; k < m_assistActiveIdList.Count; k++)
 		{
-			int num2 = m_assistActiveIdList.get_Item(k);
-			GuildBuildTeamBattleAssistItemUIController guildBuildTeamBattleAssistItemUIController = m_battleAssistPool.Refresh(k, out _3);
-			if (_3)
+			int p3 = m_assistActiveIdList.get_Item(k);
+			GuildBuildTeamBattleAssistItemUIController guildBuildTeamBattleAssistItemUIController = m_battleAssistPool.Refresh(k, out p4);
+			if (p4)
 			{
 				guildBuildTeamBattleAssistItemUIController.EventOnButtonClick = OnBattleAssistItemClick;
 			}
-			guildBuildTeamBattleAssistItemUIController.UpdateInfo(ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(num2));
+			guildBuildTeamBattleAssistItemUIController.UpdateInfo(ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p3));
 		}
 		for (int l = 0; l < m_assistInActiveIdList.Count; l++)
 		{
-			int num3 = m_assistInActiveIdList.get_Item(l);
-			GuildBuildTeamBattleAssistItemUIController guildBuildTeamBattleAssistItemUIController2 = m_battleAssistPool.Refresh(l + m_assistActiveIdList.Count, out _3);
-			if (_3)
+			int p5 = m_assistInActiveIdList.get_Item(l);
+			GuildBuildTeamBattleAssistItemUIController guildBuildTeamBattleAssistItemUIController2 = m_battleAssistPool.Refresh(l + m_assistActiveIdList.Count, out p4);
+			if (p4)
 			{
 				guildBuildTeamBattleAssistItemUIController2.EventOnButtonClick = OnBattleAssistItemClick;
 			}
-			guildBuildTeamBattleAssistItemUIController2.UpdateGrayInfo(ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(num3));
+			guildBuildTeamBattleAssistItemUIController2.UpdateGrayInfo(ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p5));
 		}
 		m_battleAssistPool.DeactiveFrom(m_assistActiveIdList.Count + m_assistInActiveIdList.Count);
 	}
 
-	private void OnLevelTeamHeroClick(StaticActor _1)
+	private void OnLevelTeamHeroClick(StaticActor p1)
 	{
-		if (_1 != null && EventOnHeroClick != null)
+		if (p1 != null && EventOnHeroClick != null)
 		{
-			EventOnHeroClick(_1._0024MIC());
+			EventOnHeroClick(p1._0024IJC());
 		}
 	}
 
-	private void OnLevelTeamHeroDetailClick(StaticActor _1)
+	private void OnLevelTeamHeroDetailClick(StaticActor p1)
 	{
-		if (_1 != null && EventOnHeroDetailClick != null)
+		if (p1 != null && EventOnHeroDetailClick != null)
 		{
-			EventOnHeroDetailClick(_1._0024MIC());
+			EventOnHeroDetailClick(p1._0024IJC());
 		}
 	}
 
-	private void UpdateHeroDetailPanel(int _1)
+	private void UpdateHeroDetailPanel(int p1)
 	{
-		List<int> list = null;
-		if (GodDemonUIUtil.IsGodDemon(_1))
+		List<int> p2 = null;
+		if (GodDemonUIUtil.IsGodDemon(p1))
 		{
-			list = GameStaticVar.gamePlayer._0024hkD(m_selectLevelId).ToList();
+			p2 = GameStaticVar.gamePlayer._0024jlD(m_selectLevelId).ToList();
 		}
-		HeroDetailCtrl.RefreshView(_1, _1: false, CharDetailType, list, _1: true);
+		HeroDetailCtrl.RefreshView(p1, p2: false, CharDetailType, p2, p5: true);
 	}
 
-	private void OnHeroDetailsCloseBtnClick(UIControllerBase _1)
+	private void OnHeroDetailsCloseBtnClick(UIControllerBase p1)
 	{
 		HeroDetailCtrl.m_rootStateCtrl.SetToUIStateExtra("Close");
 	}
 
-	private void OnTeamItemPoolObjectCreated(string _1, GameObject _1)
+	private void OnTeamItemPoolObjectCreated(string p1, GameObject p2)
 	{
-		NewBossChallengeTeamLevelItemUIController component = _1.GetComponent<NewBossChallengeTeamLevelItemUIController>();
+		NewBossChallengeTeamLevelItemUIController component = p2.GetComponent<NewBossChallengeTeamLevelItemUIController>();
 		component.Init(component);
 		component.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemClick, new Action<UIControllerBase>(OnTeamItemClick));
 		component.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnTeamItemFill));
 	}
 
-	private void OnTeamItemClick(UIControllerBase _1)
+	private void OnTeamItemClick(UIControllerBase p1)
 	{
-		NewBossChallengeTeamLevelItemUIController newBossChallengeTeamLevelItemUIController = _1 as NewBossChallengeTeamLevelItemUIController;
+		NewBossChallengeTeamLevelItemUIController newBossChallengeTeamLevelItemUIController = p1 as NewBossChallengeTeamLevelItemUIController;
 		if (m_selectLevelId != newBossChallengeTeamLevelItemUIController.LevelId)
 		{
 			m_selectLevelId = newBossChallengeTeamLevelItemUIController.LevelId;
@@ -395,70 +395,70 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 		}
 	}
 
-	private void OnTeamItemFill(UIControllerBase _1)
+	private void OnTeamItemFill(UIControllerBase p1)
 	{
-		NewBossChallengeTeamLevelItemUIController newBossChallengeTeamLevelItemUIController = _1 as NewBossChallengeTeamLevelItemUIController;
+		NewBossChallengeTeamLevelItemUIController newBossChallengeTeamLevelItemUIController = p1 as NewBossChallengeTeamLevelItemUIController;
 		int count = m_cfg.LevelList.Count;
 		if (newBossChallengeTeamLevelItemUIController.ItemIndex < count)
 		{
 			int num = m_cfg.LevelList.get_Item(count - 1 - newBossChallengeTeamLevelItemUIController.ItemIndex);
-			IEnumerable<int> source = GameStaticVar.gamePlayer._0024hkD(num);
-			BossChallengeExLevelInfo bossChallengeExLevelInfo = (m_challengeEntryInfo.LevelInfos.ContainsKey(num) ? m_challengeEntryInfo.LevelInfos.get_Item(num) : null);
+			IEnumerable<int> source = GameStaticVar.gamePlayer._0024jlD(num);
+			BossChallengeExLevelInfo p2 = (m_challengeEntryInfo.LevelInfos.ContainsKey(num) ? m_challengeEntryInfo.LevelInfos.get_Item(num) : null);
 			IStaticActor staticActor = ((source.Count() <= 0) ? null : CustomizedCharacterUIUtility.GetStaticActorPreview(CharDetailType, source.ElementAt(0)));
-			newBossChallengeTeamLevelItemUIController.UpdateView(num, bossChallengeExLevelInfo, staticActor as StaticActor);
+			newBossChallengeTeamLevelItemUIController.UpdateView(num, p2, staticActor as StaticActor);
 			newBossChallengeTeamLevelItemUIController.UpdateSelect(m_selectLevelId);
 		}
 	}
 
-	private void OnHeroItemPoolObjectCreated(string _1, GameObject _1)
+	private void OnHeroItemPoolObjectCreated(string p1, GameObject p2)
 	{
-		NewBossChallengeTeamHeroItemUIController component = _1.GetComponent<NewBossChallengeTeamHeroItemUIController>();
+		NewBossChallengeTeamHeroItemUIController component = p2.GetComponent<NewBossChallengeTeamHeroItemUIController>();
 		component.Init(component);
 		component.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemClick, new Action<UIControllerBase>(OnHeroClick));
 		component.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnHeroFill));
 	}
 
-	private void OnHeroClick(UIControllerBase _1)
+	private void OnHeroClick(UIControllerBase p1)
 	{
-		NewBossChallengeTeamHeroItemUIController newBossChallengeTeamHeroItemUIController = _1 as NewBossChallengeTeamHeroItemUIController;
+		NewBossChallengeTeamHeroItemUIController newBossChallengeTeamHeroItemUIController = p1 as NewBossChallengeTeamHeroItemUIController;
 		if (EventOnHeroClick != null)
 		{
-			EventOnHeroClick(newBossChallengeTeamHeroItemUIController.Actor._0024MIC());
+			EventOnHeroClick(newBossChallengeTeamHeroItemUIController.Actor._0024IJC());
 		}
 	}
 
-	private void OnHeroFill(UIControllerBase _1)
+	private void OnHeroFill(UIControllerBase p1)
 	{
-		NewBossChallengeTeamHeroItemUIController newBossChallengeTeamHeroItemUIController = _1 as NewBossChallengeTeamHeroItemUIController;
+		NewBossChallengeTeamHeroItemUIController newBossChallengeTeamHeroItemUIController = p1 as NewBossChallengeTeamHeroItemUIController;
 		if (newBossChallengeTeamHeroItemUIController.ItemIndex < m_heroList.Count)
 		{
 			StaticActor staticActor = m_heroList.get_Item(newBossChallengeTeamHeroItemUIController.ItemIndex);
-			newBossChallengeTeamHeroItemUIController.UpdateView(staticActor, GetHeroBelongLevelInfo(staticActor._0024MIC()));
+			newBossChallengeTeamHeroItemUIController.UpdateView(staticActor, GetHeroBelongLevelInfo(staticActor._0024IJC()));
 			newBossChallengeTeamHeroItemUIController.UpdateSelect(m_selectCharId);
 		}
 	}
 
-	private void OnBattleAssistItemClick(GuildBuildTeamBattleAssistItemUIController _1)
+	private void OnBattleAssistItemClick(GuildBuildTeamBattleAssistItemUIController p1)
 	{
 		if (null == m_assistDetailUICtrl)
 		{
-			GameObject gameObject = GameObjectUtility.CloneGameObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BattleAssistDetailUIPrefab.prefab"), m_battleAssistDummy);
-			m_assistDetailUICtrl = GameObjectUtility.AddControllerToGameObject<BattleAssistDetailInfoUIController>(gameObject);
+			GameObject p2 = GameObjectUtility.CloneGameObject(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BattleAssistDetailUIPrefab.prefab"), m_battleAssistDummy);
+			m_assistDetailUICtrl = GameObjectUtility.AddControllerToGameObject<BattleAssistDetailInfoUIController>(p2);
 			m_assistDetailUICtrl.AddPointDescComponent();
 		}
-		IEnumerable<int> source = GameStaticVar.gamePlayer._0024hkD(m_selectLevelId);
-		m_assistDetailUICtrl.UpdateInfo(_1.m_assistInfo.ID, _1: false, source.ToList());
+		IEnumerable<int> source = GameStaticVar.gamePlayer._0024jlD(m_selectLevelId);
+		m_assistDetailUICtrl.UpdateInfo(p1.m_assistInfo.ID, p2: false, source.ToList());
 	}
 
-	private void OnGodDemonSlotClick(int _1, int _1)
+	private void OnGodDemonSlotClick(int p1, int p2)
 	{
 		if (EventOnGodDemonSlotClick != null)
 		{
-			EventOnGodDemonSlotClick(_1, _1);
+			EventOnGodDemonSlotClick(p1, p2);
 		}
 	}
 
-	private void OnFilterBtnClick(UIControllerBase _1)
+	private void OnFilterBtnClick(UIControllerBase p1)
 	{
 		CharFiltrateInfo filtrateInfo = new CharFiltrateInfo();
 		filtrateInfo.Copy(m_heroFiltrateInfo);
@@ -469,7 +469,7 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 			foreach (IStaticActor item in staticActorsPreview)
 			{
 				StaticActor staticActor = item as StaticActor;
-				if (filtrateInfo.FiltrateChar(staticActor._0024MIC()))
+				if (filtrateInfo.FiltrateChar(staticActor._0024IJC()))
 				{
 					flag = true;
 					break;
@@ -482,29 +482,29 @@ public class NewBossChallengeTeamEditUIController : UIControllerBase
 			else
 			{
 				m_heroFiltrateInfo.Copy(filtrateInfo);
-				UpdateLevelHeroList(_1: true);
+				UpdateLevelHeroList(p1: true);
 			}
 		});
 	}
 
-	private void OnSortTypeButtonClick(UIControllerBase _1)
+	private void OnSortTypeButtonClick(UIControllerBase p1)
 	{
 		m_currentSortType = (CharacterSortType)((int)(m_currentSortType + 1) % 6);
-		UpdateLevelHeroList(_1: true);
+		UpdateLevelHeroList(p1: true);
 	}
 
-	private void OnSortDireButtonClick(UIControllerBase _1)
+	private void OnSortDireButtonClick(UIControllerBase p1)
 	{
 		m_currentSortDirType = ((m_currentSortDirType == 0) ? 1 : 0);
-		UpdateLevelHeroList(_1: true);
+		UpdateLevelHeroList(p1: true);
 	}
 
-	private BossChallengeExLevelInfo GetHeroBelongLevelInfo(int _1)
+	private BossChallengeExLevelInfo GetHeroBelongLevelInfo(int p1)
 	{
 		foreach (KeyValuePair<int, BossChallengeExLevelInfo> levelInfo in m_challengeEntryInfo.LevelInfos)
 		{
-			IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024hkD(levelInfo.Key);
-			if (enumerable != null && enumerable.Contains(_1))
+			IEnumerable<int> enumerable = GameStaticVar.gamePlayer._0024jlD(levelInfo.Key);
+			if (enumerable != null && enumerable.Contains(p1))
 			{
 				return levelInfo.Value;
 			}

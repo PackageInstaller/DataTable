@@ -7,10 +7,10 @@ public class SharingActivityReward : NetWorkTaskBase
 {
 	private ulong m_instanceId;
 
-	public SharingActivityReward(ulong _1)
-		: base(10f, false, false)
+	public SharingActivityReward(ulong p1)
+		: base(10f, p2: false, p3: false)
 	{
-		m_instanceId = _1;
+		m_instanceId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -41,9 +41,12 @@ public class SharingActivityReward : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnSharingActivityAck(int _1, ulong _1)
+	private void OnSharingActivityAck(int p1, ulong p2)
 	{
-		Result = _1;
-		OnTransactionComplete();
+		if (p2 == m_instanceId)
+		{
+			Result = p1;
+			OnTransactionComplete();
+		}
 	}
 }

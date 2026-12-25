@@ -89,22 +89,22 @@ public sealed class TravelUIController : UIControllerBase
 			{
 				continue;
 			}
-			child.GetComponent<Image>().SetEnableSafely(_1: false);
+			child.GetComponent<Image>().SetEnableSafely(p2: false);
 			if (child.name == "City_Home")
 			{
 				m_homeWayPointView = GameObjectUtility.AddControllerToGameObject<TitleWayPointView>(child.Find("TitleWayPointItem").gameObject);
 				continue;
 			}
-			TravelWayPointView travelWayPointView = GameObjectUtility.AddControllerToGameObject<TravelWayPointView>(GameObjectInstanteUtil.Instantiate(m_prefabWayPointItem, child, _1: false));
+			TravelWayPointView travelWayPointView = GameObjectUtility.AddControllerToGameObject<TravelWayPointView>(GameObjectInstanteUtil.Instantiate(m_prefabWayPointItem, child, p3: false));
 			travelWayPointView.transform.localPosition = Vector3.zero;
-			travelWayPointView.SetActive(_1: true);
+			travelWayPointView.SetActive(p1: true);
 			m_wayPointViews.Add(travelWayPointView);
 			if (travelWayPointView.m_cityIdScript != null)
 			{
 				CreateHeroMoveableView(travelWayPointView.m_cityIdScript.m_cityId);
 			}
 		}
-		m_wayPointViews = m_wayPointViews.OrderBy((TravelWayPointView travelWayPointView2) => travelWayPointView2.m_cityIdScript.m_cityId).ToList();
+		m_wayPointViews = m_wayPointViews.OrderBy((TravelWayPointView p1) => p1.m_cityIdScript.m_cityId).ToList();
 		HideAllHeroMoveableViews();
 		m_pathwayRoot.GetComponent<CanvasGroup>().SetAlpha(0f);
 		m_paths.Clear();
@@ -118,43 +118,43 @@ public sealed class TravelUIController : UIControllerBase
 		m_currencyFood.SetIcon(ConfigDataLoader.Instance.GetConfigDataItemInfo(402081001));
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
 		if (m_panelStateCtrl == null)
 		{
 			return null;
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "show" : "close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "show" : "close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void SetPeopleNumText(int _1, int _1)
+	public void SetPeopleNumText(int p1, int p2)
 	{
-		m_txtPeopleNum.text = $"<size=75>{_1}</size>/{_1}";
+		m_txtPeopleNum.text = $"<size=75>{p1}</size>/{p2}";
 	}
 
-	public TravelWayPointView FindWayPointView(int _1)
+	public TravelWayPointView FindWayPointView(int p1)
 	{
-		return m_wayPointViews.Find((TravelWayPointView travelWayPointView) => travelWayPointView.m_cityIdScript != null && travelWayPointView.m_cityIdScript.m_cityId == _1);
+		return m_wayPointViews.Find((TravelWayPointView travelWayPointView) => travelWayPointView.m_cityIdScript != null && travelWayPointView.m_cityIdScript.m_cityId == p1);
 	}
 
-	private HeroWayPointView CreateHeroMoveableView(int _1)
+	private HeroWayPointView CreateHeroMoveableView(int p1)
 	{
 		HeroWayPointView heroWayPointView = GameObjectUtility.AddControllerToGameObject<HeroWayPointView>(GameObjectInstanteUtil.Instantiate(m_prefabHeroWayPointItem, m_pathMoveablesRoot));
-		heroWayPointView.Initlize("HeroWayPointView", _1: true);
-		heroWayPointView.name = $"HeroWayPointView(city{_1})";
-		m_heroMoveableViews.set_Item(_1, heroWayPointView);
+		heroWayPointView.Initlize("HeroWayPointView", p2: true);
+		heroWayPointView.name = $"HeroWayPointView(city{p1})";
+		m_heroMoveableViews.set_Item(p1, heroWayPointView);
 		SortHeroMoveableViewsSibling();
 		return heroWayPointView;
 	}
 
-	public HeroWayPointView GetOrCreateHeroMoveableView(int _1)
+	public HeroWayPointView GetOrCreateHeroMoveableView(int p1)
 	{
-		if (m_heroMoveableViews.ContainsKey(_1) && m_heroMoveableViews.get_Item(_1) != null)
+		if (m_heroMoveableViews.ContainsKey(p1) && m_heroMoveableViews.get_Item(p1) != null)
 		{
-			return m_heroMoveableViews.get_Item(_1);
+			return m_heroMoveableViews.get_Item(p1);
 		}
-		return CreateHeroMoveableView(_1);
+		return CreateHeroMoveableView(p1);
 	}
 
 	public void HideAllHeroMoveableViews()
@@ -168,17 +168,17 @@ public sealed class TravelUIController : UIControllerBase
 		}
 	}
 
-	public void HideHeroMoveableViewsByCity(int _1)
+	public void HideHeroMoveableViewsByCity(int p1)
 	{
-		if (m_heroMoveableViews.ContainsKey(_1) && m_heroMoveableViews.get_Item(_1) != null)
+		if (m_heroMoveableViews.ContainsKey(p1) && m_heroMoveableViews.get_Item(p1) != null)
 		{
-			m_heroMoveableViews.get_Item(_1).Hide();
+			m_heroMoveableViews.get_Item(p1).Hide();
 		}
 	}
 
 	public void SortHeroMoveableViewsSibling()
 	{
-		TravelWayPointView[] array = m_wayPointViews.OrderBy((TravelWayPointView travelWayPointView2) => (travelWayPointView2.transform.parent as RectTransform).anchoredPosition.y).ToArray();
+		TravelWayPointView[] array = m_wayPointViews.OrderBy((TravelWayPointView p1) => (p1.transform.parent as RectTransform).anchoredPosition.y).ToArray();
 		foreach (TravelWayPointView travelWayPointView in array)
 		{
 			if (!(travelWayPointView.m_cityIdScript == null))
@@ -192,10 +192,10 @@ public sealed class TravelUIController : UIControllerBase
 		}
 	}
 
-	public UILineRenderer GetPath(int _1)
+	public UILineRenderer GetPath(int p1)
 	{
 		UILineRenderer value = null;
-		m_paths.TryGetValue(_1, out value);
+		m_paths.TryGetValue(p1, out value);
 		return value;
 	}
 }

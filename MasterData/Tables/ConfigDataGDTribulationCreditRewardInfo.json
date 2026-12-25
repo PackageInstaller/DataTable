@@ -540,21 +540,36 @@
     "GroupId": 5,
     "StageIndex": 1,
     "StageCredit": 2000,
-    "DropId": 351724201
+    "DropId": 351724201,
+    "ResidentCompensation": [
+      18,
+      0,
+      0
+    ]
   },
   {
     "ID": 70,
     "GroupId": 5,
     "StageIndex": 2,
     "StageCredit": 2500,
-    "DropId": 351724202
+    "DropId": 351724202,
+    "ResidentCompensation": [
+      18,
+      0,
+      0
+    ]
   },
   {
     "ID": 71,
     "GroupId": 5,
     "StageIndex": 3,
     "StageCredit": 3000,
-    "DropId": 351724203
+    "DropId": 351724203,
+    "ResidentCompensation": [
+      0,
+      0,
+      150
+    ]
   },
   {
     "ID": 72,

@@ -168,7 +168,7 @@ public sealed class ConfigDataUserGuideGroup : IMessage<ConfigDataUserGuideGroup
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUserGuideGroup()
@@ -176,19 +176,19 @@ public sealed class ConfigDataUserGuideGroup : IMessage<ConfigDataUserGuideGroup
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUserGuideGroup(ConfigDataUserGuideGroup _1)
+	public ConfigDataUserGuideGroup(ConfigDataUserGuideGroup p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		StartStepId_ = _1.StartStepId_;
-		EndStepId_ = _1.EndStepId_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		Enabled_ = _1.Enabled_;
-		CanSkip_ = _1.CanSkip_;
-		SortCharIds_ = _1.SortCharIds_.Clone();
-		FuncType_ = _1.FuncType_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		StartStepId_ = p1.StartStepId_;
+		EndStepId_ = p1.EndStepId_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		Enabled_ = p1.Enabled_;
+		CanSkip_ = p1.CanSkip_;
+		SortCharIds_ = p1.SortCharIds_.Clone();
+		FuncType_ = p1.FuncType_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -198,59 +198,59 @@ public sealed class ConfigDataUserGuideGroup : IMessage<ConfigDataUserGuideGroup
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUserGuideGroup);
+		return Equals(p1 as ConfigDataUserGuideGroup);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUserGuideGroup _1)
+	public bool Equals(ConfigDataUserGuideGroup p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (StartStepId != _1.StartStepId)
+		if (StartStepId != p1.StartStepId)
 		{
 			return false;
 		}
-		if (EndStepId != _1.EndStepId)
+		if (EndStepId != p1.EndStepId)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (Enabled != _1.Enabled)
+		if (Enabled != p1.Enabled)
 		{
 			return false;
 		}
-		if (CanSkip != _1.CanSkip)
+		if (CanSkip != p1.CanSkip)
 		{
 			return false;
 		}
-		if (!SortCharIds_.Equals(_1.SortCharIds_))
+		if (!SortCharIds_.Equals(p1.SortCharIds_))
 		{
 			return false;
 		}
-		if (FuncType != _1.FuncType)
+		if (FuncType != p1.FuncType)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -304,52 +304,52 @@ public sealed class ConfigDataUserGuideGroup : IMessage<ConfigDataUserGuideGroup
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (StartStepId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(StartStepId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(StartStepId);
 		}
 		if (EndStepId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(EndStepId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(EndStepId);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (Enabled)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(Enabled);
+			p1.WriteRawTag(48);
+			p1.WriteBool(Enabled);
 		}
 		if (CanSkip)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(CanSkip);
+			p1.WriteRawTag(56);
+			p1.WriteBool(CanSkip);
 		}
-		SortCharIds_.WriteTo(_1, _repeated_SortCharIds_codec);
+		SortCharIds_.WriteTo(p1, _repeated_SortCharIds_codec);
 		if (FuncType != UserGuideGroupFuncType.UserGuideGroupFuncType_Normal)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteEnum((int)FuncType);
+			p1.WriteRawTag(72);
+			p1.WriteEnum((int)FuncType);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -398,40 +398,40 @@ public sealed class ConfigDataUserGuideGroup : IMessage<ConfigDataUserGuideGroup
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUserGuideGroup _1)
+	public void MergeFrom(ConfigDataUserGuideGroup p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.StartStepId != 0)
+		if (p1.StartStepId != 0)
 		{
-			StartStepId = _1.StartStepId;
+			StartStepId = p1.StartStepId;
 		}
-		if (_1.EndStepId != 0)
+		if (p1.EndStepId != 0)
 		{
-			EndStepId = _1.EndStepId;
+			EndStepId = p1.EndStepId;
 		}
-		if (_1.BattleSceneId != 0)
+		if (p1.BattleSceneId != 0)
 		{
-			BattleSceneId = _1.BattleSceneId;
+			BattleSceneId = p1.BattleSceneId;
 		}
-		if (_1.Enabled)
+		if (p1.Enabled)
 		{
-			Enabled = _1.Enabled;
+			Enabled = p1.Enabled;
 		}
-		if (_1.CanSkip)
+		if (p1.CanSkip)
 		{
-			CanSkip = _1.CanSkip;
+			CanSkip = p1.CanSkip;
 		}
 		if (SortCharIds_ == CommonFields.DefaultInts)
 		{
 			SortCharIds_ = CommonFields.TempInts;
-			SortCharIds_.Add(_1.SortCharIds_);
+			SortCharIds_.Add(p1.SortCharIds_);
 			if (SortCharIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -443,54 +443,54 @@ public sealed class ConfigDataUserGuideGroup : IMessage<ConfigDataUserGuideGroup
 		}
 		else
 		{
-			SortCharIds_.Add(_1.SortCharIds_);
+			SortCharIds_.Add(p1.SortCharIds_);
 		}
-		if (_1.FuncType != UserGuideGroupFuncType.UserGuideGroupFuncType_Normal)
+		if (p1.FuncType != UserGuideGroupFuncType.UserGuideGroupFuncType_Normal)
 		{
-			FuncType = _1.FuncType;
+			FuncType = p1.FuncType;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				StartStepId = _1.ReadInt32();
+				StartStepId = p1.ReadInt32();
 				break;
 			case 32u:
-				EndStepId = _1.ReadInt32();
+				EndStepId = p1.ReadInt32();
 				break;
 			case 40u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 48u:
-				Enabled = _1.ReadBool();
+				Enabled = p1.ReadBool();
 				break;
 			case 56u:
-				CanSkip = _1.ReadBool();
+				CanSkip = p1.ReadBool();
 				break;
 			case 64u:
 			case 66u:
 				if (SortCharIds_ == CommonFields.DefaultInts)
 				{
 					SortCharIds_ = CommonFields.TempInts;
-					SortCharIds_.AddEntriesFrom(_1, _repeated_SortCharIds_codec);
+					SortCharIds_.AddEntriesFrom(p1, _repeated_SortCharIds_codec);
 					if (SortCharIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -502,14 +502,14 @@ public sealed class ConfigDataUserGuideGroup : IMessage<ConfigDataUserGuideGroup
 				}
 				else
 				{
-					SortCharIds_.AddEntriesFrom(_1, _repeated_SortCharIds_codec);
+					SortCharIds_.AddEntriesFrom(p1, _repeated_SortCharIds_codec);
 				}
 				break;
 			case 72u:
-				FuncType_ = (UserGuideGroupFuncType)_1.ReadEnum();
+				FuncType_ = (UserGuideGroupFuncType)p1.ReadEnum();
 				break;
 			case 82u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

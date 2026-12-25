@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SBSectMemberListUITask(string _1) : UITask(typeof(SBSectMemberListUITask).Name)
+public class SBSectMemberListUITask(string p1) : UITask(typeof(SBSectMemberListUITask).Name)
 {
 	private SBSectMemberListUIController m_mainCtrl;
 
@@ -52,10 +52,10 @@ public class SBSectMemberListUITask(string _1) : UITask(typeof(SBSectMemberListU
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static void StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectMemberListUITask).Name);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(SBSectMemberListUITask).Name);
+		UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -88,7 +88,7 @@ public class SBSectMemberListUITask(string _1) : UITask(typeof(SBSectMemberListU
 
 	protected override void UpdateDataCache()
 	{
-		GameStaticVar.gamePlayer._0024Yde();
+		GameStaticVar.gamePlayer._0024hEe();
 	}
 
 	protected override void UpdateView()
@@ -96,39 +96,39 @@ public class SBSectMemberListUITask(string _1) : UITask(typeof(SBSectMemberListU
 		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(flag);
 	}
 
-	private void OnShowCharacterDetail(int _1)
+	private void OnShowCharacterDetail(int p1)
 	{
-		SBSectHeroDetailUITask.StartUITask(_1, m_currIntent);
+		SBSectHeroDetailUITask.StartUITask(p1, m_currIntent);
 	}
 
 	private void OnClickClose()
 	{
 		SBSectHomeUIUtil.ClearMemberListRedMark();
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void OnClickShowOtherMember(UIControllerBase _1)
+	private void OnClickShowOtherMember(UIControllerBase p1)
 	{
 		if (m_otherMemberListLayer != null && m_otherMemberListLayer.State != SceneLayerBase.LayerState.InStack)
 		{
 			SceneManager.Instance.PushLayer(m_otherMemberListLayer);
 		}
-		m_otherMemberListCtrl.UpdateView(_1: true);
-		PlayUIProcess(m_otherMemberListCtrl.CreateUIProcess(_1: true));
+		m_otherMemberListCtrl.UpdateView(p1: true);
+		PlayUIProcess(m_otherMemberListCtrl.CreateUIProcess(p1: true));
 	}
 
-	private void OnClickCloseOtherMember(UIControllerBase _1)
+	private void OnClickCloseOtherMember(UIControllerBase p1)
 	{
-		PlayUIProcess(m_otherMemberListCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_otherMemberListCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (m_otherMemberListLayer != null && m_otherMemberListLayer.State == SceneLayerBase.LayerState.InStack)
 			{

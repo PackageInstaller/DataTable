@@ -176,29 +176,29 @@ public class ChatUIController : UIControllerBase
 		m_wisperBoxUIController.EventOnChangePrivateChatPlayer += OnChangeWisperChatPlayer;
 		m_listItemPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_listItemPool.CreatePools();
-		m_systemToggle.onValueChanged.AddListener((bool flag) =>
+		m_systemToggle.onValueChanged.AddListener((bool p1) =>
 		{
-			OnChatChannelToggleValueChange(ChatChannelType.System, flag);
+			OnChatChannelToggleValueChange(ChatChannelType.System, p1);
 		});
-		m_recruitToggle.onValueChanged.AddListener((bool flag) =>
+		m_recruitToggle.onValueChanged.AddListener((bool p1) =>
 		{
-			OnChatChannelToggleValueChange(ChatChannelType.Recruit, flag);
+			OnChatChannelToggleValueChange(ChatChannelType.Recruit, p1);
 		});
-		m_worldToggle.onValueChanged.AddListener((bool flag) =>
+		m_worldToggle.onValueChanged.AddListener((bool p1) =>
 		{
-			OnChatChannelToggleValueChange(ChatChannelType.World, flag);
+			OnChatChannelToggleValueChange(ChatChannelType.World, p1);
 		});
-		m_wisperToggle.onValueChanged.AddListener((bool flag) =>
+		m_wisperToggle.onValueChanged.AddListener((bool p1) =>
 		{
-			OnChatChannelToggleValueChange(ChatChannelType.Wisper, flag);
+			OnChatChannelToggleValueChange(ChatChannelType.Wisper, p1);
 		});
-		m_guideToggle.onValueChanged.AddListener((bool flag) =>
+		m_guideToggle.onValueChanged.AddListener((bool p1) =>
 		{
-			OnChatChannelToggleValueChange(ChatChannelType.Guild, flag);
+			OnChatChannelToggleValueChange(ChatChannelType.Guild, p1);
 		});
-		m_teamToggle.onValueChanged.AddListener((bool flag) =>
+		m_teamToggle.onValueChanged.AddListener((bool p1) =>
 		{
-			OnChatChannelToggleValueChange(ChatChannelType.Team, flag);
+			OnChatChannelToggleValueChange(ChatChannelType.Team, p1);
 		});
 		SetButtonClickListener("m_newMessageButton", OnNewMessageButtonClick);
 		SetButtonClickListener("m_emotionButton", OnEmotionButtonClick);
@@ -235,30 +235,30 @@ public class ChatUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess CreateShowUIProcess(bool _1)
+	public UIProcess CreateShowUIProcess(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
-			m_wisperBoxUIController.ShowOrHideWisperBox(_1: false);
+			m_wisperBoxUIController.ShowOrHideWisperBox(p1: false);
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateInfo(List<ChatInfo> _1, int _1, bool _1 = false)
+	public void UpdateInfo(List<ChatInfo> p1, int p2, bool p3 = false)
 	{
-		bool num = _1 || IsScrollViewInEnd();
+		bool num = p3 || IsScrollViewInEnd();
 		m_chatItemInfos.Clear();
-		m_chatItemInfos.AddRange(_1);
+		m_chatItemInfos.AddRange(p1);
 		m_loopScrollView.totalCount = m_chatItemInfos.Count;
 		if (num)
 		{
-			m_loopScrollView.RefillCellsFromEnd(_1: false);
+			m_loopScrollView.RefillCellsFromEnd(p1: false);
 			NewMessageNotice(0);
 		}
 		else
 		{
-			NewMessageNotice(_1);
+			NewMessageNotice(p2);
 		}
 		m_noneTip.SetActiveSafely(m_chatItemInfos.Count == 0);
 	}
@@ -271,27 +271,27 @@ public class ChatUIController : UIControllerBase
 	public void ClearAndFocusInputField()
 	{
 		m_inputField.text = "";
-		m_emotionGroupUIController.ShowOrHideExpressionPanel(_1: false);
+		m_emotionGroupUIController.ShowOrHideExpressionPanel(p1: false);
 	}
 
-	public void UpdateChatChannel(ChatChannelType _1, UserSummary _1 = null)
+	public void UpdateChatChannel(ChatChannelType p1, UserSummary p2 = null)
 	{
 		Vector2 offsetMax = new Vector2(0f, 0f);
-		bool flag = false;
-		ManualUpdateToggle(_1, m_channelType == _1);
-		m_channelType = _1;
-		UpdateSafetyWarningTip(_1);
+		bool p3 = false;
+		ManualUpdateToggle(p1, m_channelType == p1);
+		m_channelType = p1;
+		UpdateSafetyWarningTip(p1);
 		if (m_channelType == ChatChannelType.Wisper)
 		{
 			offsetMax.y = -120f;
-			flag = true;
+			p3 = true;
 		}
 		m_viewportTransform.offsetMax = offsetMax;
-		ShowOrHideWisperHelpBox(flag, _1);
+		ShowOrHideWisperHelpBox(p3, p2);
 		m_inputFieldGameObject.SetActiveSafely(m_channelType != ChatChannelType.System && m_channelType != ChatChannelType.Recruit);
 		m_cannotChatTip.SetActiveSafely(m_channelType == ChatChannelType.System || m_channelType == ChatChannelType.Recruit);
-		bool flag2 = GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && _1 != null && projectUPlayerContext.GamePlayer._0024EWd(_1.UserId);
-		m_offlineChatGroup.SetActiveSafely((m_channelType == ChatChannelType.Wisper && _1 != null && !_1.Online) & flag2);
+		bool flag = GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && p2 != null && projectUPlayerContext.GamePlayer._0024GXd(p2.UserId);
+		m_offlineChatGroup.SetActiveSafely((m_channelType == ChatChannelType.Wisper && p2 != null && !p2.Online) & flag);
 	}
 
 	public bool IsScrollViewInEnd()
@@ -312,90 +312,90 @@ public class ChatUIController : UIControllerBase
 		return false;
 	}
 
-	public void ManualUpdateToggle(ChatChannelType _1, bool _1)
+	public void ManualUpdateToggle(ChatChannelType p1, bool p2)
 	{
 		m_isRaiseToggleEvent = false;
-		m_worldToggle.isOn = _1 == ChatChannelType.World;
-		m_systemToggle.isOn = _1 == ChatChannelType.System;
-		m_teamToggle.isOn = _1 == ChatChannelType.Team;
-		m_wisperToggle.isOn = _1 == ChatChannelType.Wisper;
-		m_guideToggle.isOn = _1 == ChatChannelType.Guild;
+		m_worldToggle.isOn = p1 == ChatChannelType.World;
+		m_systemToggle.isOn = p1 == ChatChannelType.System;
+		m_teamToggle.isOn = p1 == ChatChannelType.Team;
+		m_wisperToggle.isOn = p1 == ChatChannelType.Wisper;
+		m_guideToggle.isOn = p1 == ChatChannelType.Guild;
 		m_isRaiseToggleEvent = true;
 	}
 
-	public void SetTalkGroupVisible(bool _1)
+	public void SetTalkGroupVisible(bool p1)
 	{
-		m_talkButton.SetActiveSafely(_1);
+		m_talkButton.SetActiveSafely(p1);
 	}
 
-	public void SetTalkGroupState(ChatTalkGroupTipType _1)
+	public void SetTalkGroupState(ChatTalkGroupTipType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case ChatTalkGroupTipType.StartRecord:
-			m_talkGroupUIState.SetToUIStateExtra("Show", false, false);
-			m_talkDetailUIState.SetToUIStateExtra("Mic", true, false);
+			m_talkGroupUIState.SetToUIStateExtra("Show", p2: false, p3: false);
+			m_talkDetailUIState.SetToUIStateExtra("Mic", p2: true, p3: false);
 			m_talkButton.SetToUIStateExtra("On");
 			break;
 		case ChatTalkGroupTipType.StopRecord:
-			m_talkGroupUIState.SetToUIStateExtra("Close", false, false);
-			m_talkButton.SetToUIStateExtra("Off", false, false);
+			m_talkGroupUIState.SetToUIStateExtra("Close", p2: false, p3: false);
+			m_talkButton.SetToUIStateExtra("Off", p2: false, p3: false);
 			break;
 		case ChatTalkGroupTipType.TryCancel:
-			m_talkDetailUIState.SetToUIStateExtra("Return", true, false);
+			m_talkDetailUIState.SetToUIStateExtra("Return", p2: true, p3: false);
 			break;
 		case ChatTalkGroupTipType.TryResume:
-			m_talkDetailUIState.SetToUIStateExtra("Mic", true, false);
+			m_talkDetailUIState.SetToUIStateExtra("Mic", p2: true, p3: false);
 			break;
 		case ChatTalkGroupTipType.Cancel:
-			m_talkGroupUIState.SetToUIStateExtra("Close", false, false);
+			m_talkGroupUIState.SetToUIStateExtra("Close", p2: false, p3: false);
 			m_talkButton.SetToUIStateExtra("Off");
 			break;
 		case ChatTalkGroupTipType.TimeOut:
-			m_talkGroupUIState.SetToUIStateExtra("Close", false, false);
+			m_talkGroupUIState.SetToUIStateExtra("Close", p2: false, p3: false);
 			m_talkButton.SetToUIStateExtra("Off");
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_VoiceMessageTimeOutTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_VoiceMessageTimeOutTip));
 			break;
 		case ChatTalkGroupTipType.TimeShort:
-			m_talkGroupUIState.SetToUIStateExtra("Close", false, false);
+			m_talkGroupUIState.SetToUIStateExtra("Close", p2: false, p3: false);
 			m_talkButton.SetToUIStateExtra("Off");
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_VoiceMessageTimeShortTip));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_VoiceMessageTimeShortTip));
 			break;
 		default:
-			m_talkGroupUIState.SetToUIStateExtra("Close", false, false);
+			m_talkGroupUIState.SetToUIStateExtra("Close", p2: false, p3: false);
 			m_talkButton.SetToUIStateExtra("Off");
 			break;
 		}
 	}
 
-	public void TickMic(float _1, float _1)
+	public void TickMic(float p1, float p2)
 	{
-		m_talkTimeProgressImage.fillAmount = (_1 - _1) / _1;
-		m_talkTimeText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_VoiceMessageTimeFormatStr), Mathf.CeilToInt(_1 - _1));
+		m_talkTimeProgressImage.fillAmount = (p2 - p1) / p2;
+		m_talkTimeText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_VoiceMessageTimeFormatStr), Mathf.CeilToInt(p2 - p1));
 	}
 
-	public void UpdateRedPointState(int _1)
+	public void UpdateRedPointState(int p1)
 	{
 		if (m_wisperBoxUIController != null)
 		{
-			m_wisperBoxUIController.UpdateRedPointState(_1);
+			m_wisperBoxUIController.UpdateRedPointState(p1);
 		}
 	}
 
-	private void ShowOrHideWisperHelpBox(bool _1, UserSummary _1 = null)
+	private void ShowOrHideWisperHelpBox(bool p1, UserSummary p2 = null)
 	{
 		List<UserSummary> list = new List<UserSummary>();
-		foreach (UserSummary item in m_playerContext.GamePlayer._0024hUd())
+		foreach (UserSummary item in m_playerContext.GamePlayer._0024jVd())
 		{
 			list.Add(item);
 		}
-		m_wisperBoxUIController.ShowOrHideWisperBox(_1 && list.Count != 0);
-		m_wisperBoxUIController.UpdateCurWisperBoxInfo(_1, list);
+		m_wisperBoxUIController.ShowOrHideWisperBox(p1 && list.Count != 0);
+		m_wisperBoxUIController.UpdateCurWisperBoxInfo(p2, list);
 	}
 
-	private void OnChatItemNeedFill(UIControllerBase _1)
+	private void OnChatItemNeedFill(UIControllerBase p1)
 	{
-		ScrollItemBaseUIController scrollItemBaseUIController = _1 as ScrollItemBaseUIController;
+		ScrollItemBaseUIController scrollItemBaseUIController = p1 as ScrollItemBaseUIController;
 		if (scrollItemBaseUIController == null)
 		{
 			return;
@@ -414,17 +414,17 @@ public class ChatUIController : UIControllerBase
 			return;
 		}
 		ChatInfo chatInfo = m_chatItemInfos.get_Item(scrollItemBaseUIController.ItemIndex);
-		bool flag = false;
+		bool p2 = false;
 		if (scrollItemBaseUIController.ItemIndex > 0)
 		{
 			if (m_chatItemInfos.get_Item(scrollItemBaseUIController.ItemIndex - 1) is ChatContentText chatContentText)
 			{
-				flag = chatInfo.m_sendTime.Subtract(chatContentText.m_sendTime).TotalMinutes >= 2.0;
+				p2 = chatInfo.m_sendTime.Subtract(chatContentText.m_sendTime).TotalMinutes >= 2.0;
 			}
 		}
 		else
 		{
-			flag = true;
+			p2 = true;
 		}
 		string showChatItemPoolName4Info = GetShowChatItemPoolName4Info(chatInfo);
 		if (!component.IsHasNeedChatItemPrefab(showChatItemPoolName4Info))
@@ -450,18 +450,18 @@ public class ChatUIController : UIControllerBase
 			}
 			chatItemUIController.EventOnShowPlayerDetailInfo = OnShowPlayerDetailInfo;
 			chatItemUIController.EventOnLinkTextClick = OnLinkTextClick;
-			chatItemUIController.UpdateView(chatInfo, flag, m_channelType);
-			UserSummary userSummary = m_playerContext.GamePlayer._0024iUd();
+			chatItemUIController.UpdateView(chatInfo, p2, m_channelType);
+			UserSummary userSummary = m_playerContext.GamePlayer._0024kVd();
 			if (m_channelType == ChatChannelType.Wisper && chatInfo.m_playerInfo.UserId == userSummary.UserId && chatInfo.m_playerInfo.HeadIcon != userSummary.HeadIcon)
 			{
 				chatItemUIController.UpdateHeadIcon(userSummary);
 			}
-			component.SetActiveSafely(_1: true);
+			component.SetActiveSafely(p2: true);
 			LayoutRebuilder.ForceRebuildLayoutImmediate(m_loopScrollView.content);
 		}
 	}
 
-	private string GetShowChatItemPoolName4Info(ChatInfo _1)
+	private string GetShowChatItemPoolName4Info(ChatInfo p1)
 	{
 		switch (m_channelType)
 		{
@@ -470,9 +470,9 @@ public class ChatUIController : UIControllerBase
 		case ChatChannelType.Guild:
 		case ChatChannelType.World:
 		case ChatChannelType.Recruit:
-			if (_1.m_srcType != ChatSrcType.ChannelLocalSys)
+			if (p1.m_srcType != ChatSrcType.ChannelLocalSys)
 			{
-				if (!(_1.m_playerInfo.UserId == m_playerContext.GamePlayer._0024ojD()))
+				if (!(p1.m_playerInfo.UserId == m_playerContext.GamePlayer._0024qkD()))
 				{
 					return "LeftChatItem";
 				}
@@ -486,65 +486,65 @@ public class ChatUIController : UIControllerBase
 		}
 	}
 
-	private void OnShowPlayerDetailInfo(UserSummary _1)
+	private void OnShowPlayerDetailInfo(UserSummary p1)
 	{
 		if (EventOnShowPlayerDetail != null)
 		{
-			EventOnShowPlayerDetail(_1);
+			EventOnShowPlayerDetail(p1);
 		}
 	}
 
-	private void OnLinkTextClick(LinkTextType _1, object _1)
+	private void OnLinkTextClick(LinkTextType p1, object p2)
 	{
 		if (EventOnLinkTextClick != null)
 		{
-			EventOnLinkTextClick(_1, _1);
+			EventOnLinkTextClick(p1, p2);
 		}
 	}
 
-	private void NewMessageNotice(int _1)
+	private void NewMessageNotice(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			m_newMessageCount = 0;
-			m_newMessageButton.SetActiveSafely(_1: false);
+			m_newMessageButton.SetActiveSafely(p2: false);
 			return;
 		}
-		m_newMessageCount += _1;
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnreadXCountMsg);
+		m_newMessageCount += p1;
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_UnreadXCountMsg);
 		m_newMessageText.text = string.Format(format, m_newMessageCount);
-		m_newMessageButton.SetActiveSafely(_1: true);
+		m_newMessageButton.SetActiveSafely(p2: true);
 	}
 
-	private void UpdateSafetyWarningTip(ChatChannelType _1)
+	private void UpdateSafetyWarningTip(ChatChannelType p1)
 	{
 		DateTime chatSafetyWarningTime = LocalUserConfig.Instance.Data.ChatSafetyWarningTime;
 		DateTime currServerTime = m_playerContext.GetCurrServerTime();
 		if (chatSafetyWarningTime.DayOfYear != currServerTime.DayOfYear)
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case ChatChannelType.Guild:
 				m_safetyWarningTip.SetToUIStateExtra("Normal");
 				break;
 			case ChatChannelType.Wisper:
 			{
-				IEnumerable<UserSummary> source = m_playerContext.GamePlayer._0024hUd();
+				IEnumerable<UserSummary> source = m_playerContext.GamePlayer._0024jVd();
 				m_safetyWarningTip.SetToUIStateExtra((source.Count() != 0) ? "WisperChat" : "Normal");
 				break;
 			}
 			default:
-				m_safetyWarningTip.SetActiveSafely(_1: false);
+				m_safetyWarningTip.SetActiveSafely(p2: false);
 				break;
 			}
 		}
 		else
 		{
-			m_safetyWarningTip.SetActiveSafely(_1: false);
+			m_safetyWarningTip.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void OnTalkButtonClickDown(GameObject _1)
+	private void OnTalkButtonClickDown(GameObject p1)
 	{
 		if (EventOnTalkButtonClickDown != null)
 		{
@@ -552,7 +552,7 @@ public class ChatUIController : UIControllerBase
 		}
 	}
 
-	private void OnTalkButtonClickUp(GameObject _1)
+	private void OnTalkButtonClickUp(GameObject p1)
 	{
 		if (EventOnTalkButtonClickUp != null)
 		{
@@ -560,7 +560,7 @@ public class ChatUIController : UIControllerBase
 		}
 	}
 
-	private void OnExitTalkButton(GameObject _1)
+	private void OnExitTalkButton(GameObject p1)
 	{
 		if (EventOnExitTalkButtonClick != null)
 		{
@@ -568,7 +568,7 @@ public class ChatUIController : UIControllerBase
 		}
 	}
 
-	private void OnEnterTalkButton(GameObject _1)
+	private void OnEnterTalkButton(GameObject p1)
 	{
 		if (EventOnEnterTalkButtonClick != null)
 		{
@@ -576,12 +576,12 @@ public class ChatUIController : UIControllerBase
 		}
 	}
 
-	private void OnEditEnd(string _1)
+	private void OnEditEnd(string p1)
 	{
-		m_inputField.text = CommonUtility.FilterEmoji(_1);
+		m_inputField.text = CommonUtility.FilterEmoji(p1);
 	}
 
-	private void OnInputFieldBtnClick(GameObject _1)
+	private void OnInputFieldBtnClick(GameObject p1)
 	{
 		if (!m_inputFieldIsFocused)
 		{
@@ -590,56 +590,56 @@ public class ChatUIController : UIControllerBase
 		}
 	}
 
-	private void OnNewMessageButtonClick(UIControllerBase _1)
+	private void OnNewMessageButtonClick(UIControllerBase p1)
 	{
 		m_loopScrollView.RefillCellsFromEnd();
 		NewMessageNotice(0);
 	}
 
-	private void OnEmotionButtonClick(UIControllerBase _1)
+	private void OnEmotionButtonClick(UIControllerBase p1)
 	{
 		m_emotionGroupUIController.SwitchExpressionPanel();
 	}
 
-	private void OnSafetyTipCloseButtonClick(UIControllerBase _1)
+	private void OnSafetyTipCloseButtonClick(UIControllerBase p1)
 	{
 		LocalUserConfig.Instance.Data.ChatSafetyWarningTime = m_playerContext.GetCurrServerTime();
 		LocalUserConfig.Instance.Save();
 		UpdateSafetyWarningTip(m_channelType);
 	}
 
-	private void OnChangeWisperChatPlayer(UserSummary _1)
+	private void OnChangeWisperChatPlayer(UserSummary p1)
 	{
 		if (EventOnChangeWisperChatPlayer != null)
 		{
-			EventOnChangeWisperChatPlayer(_1);
+			EventOnChangeWisperChatPlayer(p1);
 		}
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (_1 == "ChatItemManager")
+		if (p1 == "ChatItemManager")
 		{
-			ScrollItemBaseUIController component = _1.gameObject.GetComponent<ScrollItemBaseUIController>();
-			component.Init(component, _1: false);
+			ScrollItemBaseUIController component = p2.gameObject.GetComponent<ScrollItemBaseUIController>();
+			component.Init(component, p2: false);
 			component.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(component.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnChatItemNeedFill));
 		}
 	}
 
-	private void OnChatChannelToggleValueChange(ChatChannelType _1, bool _1)
+	private void OnChatChannelToggleValueChange(ChatChannelType p1, bool p2)
 	{
-		if (m_isRaiseToggleEvent && _1)
+		if (m_isRaiseToggleEvent && p2)
 		{
 			if (EventOnChatChannelChange != null)
 			{
-				EventOnChatChannelChange(_1);
+				EventOnChatChannelChange(p1);
 			}
-			m_emotionGroupUIController.ShowOrHideExpressionPanel(_1: false);
+			m_emotionGroupUIController.ShowOrHideExpressionPanel(p1: false);
 		}
 	}
 
-	private void EventOnExpressionSelect(int _1)
+	private void EventOnExpressionSelect(int p1)
 	{
-		m_inputField.text += $"#{_1}";
+		m_inputField.text += $"#{p1}";
 	}
 }

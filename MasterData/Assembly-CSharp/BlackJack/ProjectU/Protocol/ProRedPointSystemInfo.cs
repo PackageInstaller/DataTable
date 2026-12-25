@@ -61,12 +61,12 @@ public sealed class ProRedPointSystemInfo : IMessage<ProRedPointSystemInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ProRedPointSystemInfo(ProRedPointSystemInfo _1)
+	public ProRedPointSystemInfo(ProRedPointSystemInfo p1)
 		: this()
 	{
-		CharsSetUpInfo_ = ((_1.CharsSetUpInfo_ != null) ? _1.CharsSetUpInfo_.Clone() : null);
-		CharSetupInited_ = _1.CharSetupInited_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharsSetUpInfo_ = ((p1.CharsSetUpInfo_ != null) ? p1.CharsSetUpInfo_.Clone() : null);
+		CharSetupInited_ = p1.CharSetupInited_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProRedPointSystemInfo : IMessage<ProRedPointSystemInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProRedPointSystemInfo);
+		return Equals(p1 as ProRedPointSystemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProRedPointSystemInfo _1)
+	public bool Equals(ProRedPointSystemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(CharsSetUpInfo, _1.CharsSetUpInfo))
+		if (!object.Equals(CharsSetUpInfo, p1.CharsSetUpInfo))
 		{
 			return false;
 		}
-		if (CharSetupInited != _1.CharSetupInited)
+		if (CharSetupInited != p1.CharSetupInited)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProRedPointSystemInfo : IMessage<ProRedPointSystemInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharsSetUpInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(CharsSetUpInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(CharsSetUpInfo);
 		}
 		if (CharSetupInited)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(CharSetupInited);
+			p1.WriteRawTag(16);
+			p1.WriteBool(CharSetupInited);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,47 +167,47 @@ public sealed class ProRedPointSystemInfo : IMessage<ProRedPointSystemInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProRedPointSystemInfo _1)
+	public void MergeFrom(ProRedPointSystemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.CharsSetUpInfo_ != null)
+		if (p1.CharsSetUpInfo_ != null)
 		{
 			if (CharsSetUpInfo_ == null)
 			{
 				CharsSetUpInfo_ = new ProRedPointCharSetUpInfo();
 			}
-			CharsSetUpInfo.MergeFrom(_1.CharsSetUpInfo);
+			CharsSetUpInfo.MergeFrom(p1.CharsSetUpInfo);
 		}
-		if (_1.CharSetupInited)
+		if (p1.CharSetupInited)
 		{
-			CharSetupInited = _1.CharSetupInited;
+			CharSetupInited = p1.CharSetupInited;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (CharsSetUpInfo_ == null)
 				{
 					CharsSetUpInfo_ = new ProRedPointCharSetUpInfo();
 				}
-				_1.ReadMessage(CharsSetUpInfo_);
+				p1.ReadMessage(CharsSetUpInfo_);
 				break;
 			case 16u:
-				CharSetupInited = _1.ReadBool();
+				CharSetupInited = p1.ReadBool();
 				break;
 			}
 		}

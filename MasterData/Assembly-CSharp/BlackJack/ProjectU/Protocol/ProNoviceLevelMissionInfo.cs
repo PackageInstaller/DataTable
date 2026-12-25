@@ -114,16 +114,16 @@ public sealed class ProNoviceLevelMissionInfo : IMessage<ProNoviceLevelMissionIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProNoviceLevelMissionInfo(ProNoviceLevelMissionInfo _1)
+	public ProNoviceLevelMissionInfo(ProNoviceLevelMissionInfo p1)
 		: this()
 	{
-		Status_ = _1.Status_;
-		OpenTime_ = _1.OpenTime_;
-		IsCharged_ = _1.IsCharged_;
-		Score_ = _1.Score_;
-		FreeRewards_ = _1.FreeRewards_.Clone();
-		ChargeRewards_ = _1.ChargeRewards_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Status_ = p1.Status_;
+		OpenTime_ = p1.OpenTime_;
+		IsCharged_ = p1.IsCharged_;
+		Score_ = p1.Score_;
+		FreeRewards_ = p1.FreeRewards_.Clone();
+		ChargeRewards_ = p1.ChargeRewards_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,47 +133,47 @@ public sealed class ProNoviceLevelMissionInfo : IMessage<ProNoviceLevelMissionIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProNoviceLevelMissionInfo);
+		return Equals(p1 as ProNoviceLevelMissionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProNoviceLevelMissionInfo _1)
+	public bool Equals(ProNoviceLevelMissionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Status != _1.Status)
+		if (Status != p1.Status)
 		{
 			return false;
 		}
-		if (OpenTime != _1.OpenTime)
+		if (OpenTime != p1.OpenTime)
 		{
 			return false;
 		}
-		if (IsCharged != _1.IsCharged)
+		if (IsCharged != p1.IsCharged)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (!FreeRewards_.Equals(_1.FreeRewards_))
+		if (!FreeRewards_.Equals(p1.FreeRewards_))
 		{
 			return false;
 		}
-		if (!ChargeRewards_.Equals(_1.ChargeRewards_))
+		if (!ChargeRewards_.Equals(p1.ChargeRewards_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,33 +212,33 @@ public sealed class ProNoviceLevelMissionInfo : IMessage<ProNoviceLevelMissionIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Status != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Status);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Status);
 		}
 		if (OpenTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(OpenTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(OpenTime);
 		}
 		if (IsCharged)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsCharged);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsCharged);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Score);
 		}
-		FreeRewards_.WriteTo(_1, _repeated_FreeRewards_codec);
-		ChargeRewards_.WriteTo(_1, _repeated_ChargeRewards_codec);
+		FreeRewards_.WriteTo(p1, _repeated_FreeRewards_codec);
+		ChargeRewards_.WriteTo(p1, _repeated_ChargeRewards_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,62 +272,62 @@ public sealed class ProNoviceLevelMissionInfo : IMessage<ProNoviceLevelMissionIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProNoviceLevelMissionInfo _1)
+	public void MergeFrom(ProNoviceLevelMissionInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Status != 0)
+			if (p1.Status != 0)
 			{
-				Status = _1.Status;
+				Status = p1.Status;
 			}
-			if (_1.OpenTime != 0L)
+			if (p1.OpenTime != 0L)
 			{
-				OpenTime = _1.OpenTime;
+				OpenTime = p1.OpenTime;
 			}
-			if (_1.IsCharged)
+			if (p1.IsCharged)
 			{
-				IsCharged = _1.IsCharged;
+				IsCharged = p1.IsCharged;
 			}
-			if (_1.Score != 0)
+			if (p1.Score != 0)
 			{
-				Score = _1.Score;
+				Score = p1.Score;
 			}
-			FreeRewards_.Add(_1.FreeRewards_);
-			ChargeRewards_.Add(_1.ChargeRewards_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			FreeRewards_.Add(p1.FreeRewards_);
+			ChargeRewards_.Add(p1.ChargeRewards_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Status = _1.ReadInt32();
+				Status = p1.ReadInt32();
 				break;
 			case 16u:
-				OpenTime = _1.ReadInt64();
+				OpenTime = p1.ReadInt64();
 				break;
 			case 24u:
-				IsCharged = _1.ReadBool();
+				IsCharged = p1.ReadBool();
 				break;
 			case 32u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
-				FreeRewards_.AddEntriesFrom(_1, _repeated_FreeRewards_codec);
+				FreeRewards_.AddEntriesFrom(p1, _repeated_FreeRewards_codec);
 				break;
 			case 48u:
 			case 50u:
-				ChargeRewards_.AddEntriesFrom(_1, _repeated_ChargeRewards_codec);
+				ChargeRewards_.AddEntriesFrom(p1, _repeated_ChargeRewards_codec);
 				break;
 			}
 		}

@@ -14,20 +14,20 @@ public class CMethodBase
 
 	public string Name => m_variableName;
 
-	public CMethodBase(MethodBase _1, MethodMetaInfoAttribute _1, string _1)
+	public CMethodBase(MethodBase p1, MethodMetaInfoAttribute p2, string p3)
 	{
-		_0024pe = _1;
-		_0024Oe = _1;
-		m_variableName = ((!string.IsNullOrEmpty(_1)) ? _1 : _0024pe.Name);
+		_0024pe = p1;
+		_0024Oe = p2;
+		m_variableName = ((!string.IsNullOrEmpty(p3)) ? p3 : _0024pe.Name);
 		_0024Pe._0024wc(m_variableName);
 	}
 
-	protected CMethodBase(CMethodBase _1)
+	protected CMethodBase(CMethodBase p1)
 	{
-		m_variableName = _1.m_variableName;
-		_0024pe = _1._0024pe;
-		_0024Oe = _1._0024Oe;
-		_0024Pe = _1._0024Pe;
+		m_variableName = p1.m_variableName;
+		_0024pe = p1._0024pe;
+		_0024Oe = p1._0024Oe;
+		_0024Pe = p1._0024Pe;
 	}
 
 	public CStringID _0024Yc()
@@ -35,12 +35,12 @@ public class CMethodBase
 		return _0024Pe;
 	}
 
-	public virtual bool _0024GYc()
+	public virtual bool _0024BZc()
 	{
 		return false;
 	}
 
-	public virtual CMethodBase _0024hYc()
+	public virtual CMethodBase _0024cZc()
 	{
 		return new CMethodBase(this);
 	}

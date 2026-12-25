@@ -6,28 +6,28 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiJourneyMilestoneItem_BotGameSeason : TianDiJourneyMilestoneItem
 {
 	[CompilerGenerated]
-	private int _0024uuA;
+	private int _0024nUA;
 
 	[CompilerGenerated]
-	private int _0024UuA;
+	private int _0024NUA;
 
 	[CompilerGenerated]
-	private DateTime _0024vuA;
+	private DateTime _0024oUA;
 
 	[CompilerGenerated]
-	private DateTime _0024VuA;
+	private DateTime _0024OUA;
 
 	public int Rank
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024uuA;
+			return _0024nUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uuA = value;
+			_0024nUA = value;
 		}
 	}
 
@@ -36,12 +36,12 @@ public class TianDiJourneyMilestoneItem_BotGameSeason : TianDiJourneyMilestoneIt
 		[CompilerGenerated]
 		get
 		{
-			return _0024UuA;
+			return _0024NUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024UuA = value;
+			_0024NUA = value;
 		}
 	}
 
@@ -50,12 +50,12 @@ public class TianDiJourneyMilestoneItem_BotGameSeason : TianDiJourneyMilestoneIt
 		[CompilerGenerated]
 		get
 		{
-			return _0024vuA;
+			return _0024oUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vuA = value;
+			_0024oUA = value;
 		}
 	}
 
@@ -64,19 +64,19 @@ public class TianDiJourneyMilestoneItem_BotGameSeason : TianDiJourneyMilestoneIt
 		[CompilerGenerated]
 		get
 		{
-			return _0024VuA;
+			return _0024OUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VuA = value;
+			_0024OUA = value;
 		}
 	}
 
-	public override void _0024rid(TianDiJourneyMilestoneItem _1)
+	public override void _0024tjd(TianDiJourneyMilestoneItem p1)
 	{
-		base._0024rid(_1);
-		if (_1 is TianDiJourneyMilestoneItem_BotGameSeason tianDiJourneyMilestoneItem_BotGameSeason)
+		base._0024tjd(p1);
+		if (p1 is TianDiJourneyMilestoneItem_BotGameSeason tianDiJourneyMilestoneItem_BotGameSeason)
 		{
 			Rank = tianDiJourneyMilestoneItem_BotGameSeason.Rank;
 			Score = tianDiJourneyMilestoneItem_BotGameSeason.Score;

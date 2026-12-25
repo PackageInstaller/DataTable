@@ -92,10 +92,10 @@ public sealed class CharacterAddExpUIController : UIControllerBase
 
 	public event Action<ItemType, int, int> EventOnShowItem;
 
-	public void UpdateAddExpView(CharacterShowInfo _1)
+	public void UpdateAddExpView(CharacterShowInfo p1)
 	{
-		m_characterShowInfo = _1;
-		if (_1 == null)
+		m_characterShowInfo = p1;
+		if (p1 == null)
 		{
 			Debug.LogError("in UpdateAddExpView, the info is null");
 			return;
@@ -106,57 +106,58 @@ public sealed class CharacterAddExpUIController : UIControllerBase
 		}
 		m_isShow = true;
 		UpdateBasicInfo();
-		m_heroLastLevel = m_characterShowInfo.m_info._0024bFC();
-		int num = m_playerContext.GamePlayer._0024kud(m_characterShowInfo.m_info._0024MIC());
-		m_heroLastPercent = ((num != 0) ? ((float)m_characterShowInfo.m_info._0024Dld() / (float)num) : 0f);
+		m_heroLastLevel = m_characterShowInfo.m_info._0024WgC();
+		int num = m_playerContext.GamePlayer._0024mvd(m_characterShowInfo.m_info._0024IJC());
+		m_heroLastPercent = ((num > 0) ? Mathf.Clamp01((float)m_characterShowInfo.m_info._0024Fmd() / (float)num) : 0f);
 		m_expBarImage.fillAmount = m_heroLastPercent;
-		m_lvUpStateCtrl.SetActiveSafely(_1: false);
+		m_lvUpStateCtrl.SetActiveSafely(p2: false);
 		ShowItemList();
 	}
 
-	public void UpdateAftExpAdd(CharacterShowInfo _1, bool _1 = true)
+	public void UpdateAftExpAdd(CharacterShowInfo p1, bool p2 = true)
 	{
-		m_characterShowInfo = _1;
-		if (_1 == null)
+		m_characterShowInfo = p1;
+		if (p1 == null)
 		{
 			Debug.LogError("in UpdateAddExpView, the info is null");
 			return;
 		}
-		if (m_characterShowInfo.m_info._0024bFC() - m_heroLastLevel > 0)
+		if (m_characterShowInfo.m_info._0024WgC() - m_heroLastLevel > 0)
 		{
-			AudioPlayUtility.PlaySoundIndependently(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_UseHeroExpItemSound));
+			AudioPlayUtility.PlaySoundIndependently(ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_UseHeroExpItemSound));
 		}
 		UpdateBasicInfo();
-		int num = m_playerContext.GamePlayer._0024kud(m_characterShowInfo.m_info._0024MIC());
-		float num2 = ((num != 0) ? ((float)m_characterShowInfo.m_info._0024Dld() / (float)num) : 0f);
-		if (gameObject.activeSelf & _1)
+		int num = m_playerContext.GamePlayer._0024mvd(m_characterShowInfo.m_info._0024IJC());
+		float num2 = ((num > 0) ? Mathf.Clamp01((float)m_characterShowInfo.m_info._0024Fmd() / (float)num) : 0f);
+		if (gameObject.activeSelf & p2)
 		{
 			if (m_coroutine != null)
 			{
 				StopCoroutine(m_coroutine);
 			}
-			int num3 = m_characterShowInfo.m_info._0024bFC() - m_heroLastLevel;
+			int num3 = m_characterShowInfo.m_info._0024WgC() - m_heroLastLevel;
 			num3 = ((num3 < 5) ? num3 : 5);
 			m_coroutine = StartCoroutine(UIUtility.AddProgressBar(m_expBarImage, m_heroLastPercent, num2, num3, 0.15f, ShowLevelUpEff));
 		}
 		else
 		{
-			m_expBarImage.fillAmount = m_heroLastPercent;
+			m_expBarImage.fillAmount = num2;
 		}
 		CheckIsFirstAddToLevelMa();
-		m_heroLastLevel = m_characterShowInfo.m_info._0024bFC();
+		m_heroLastLevel = m_characterShowInfo.m_info._0024WgC();
 		m_heroLastPercent = num2;
 		ShowItemList();
 	}
 
 	private void UpdateBasicInfo()
 	{
-		m_nameText.text = ConfigDataUtils._0024MGb(m_characterShowInfo.m_confInfo.NameStrKey);
-		m_lvNumText.text = $"<size=75>{m_characterShowInfo.m_info._0024bFC()}</size>/{m_playerContext.GamePlayer._0024lud(m_characterShowInfo.m_info._0024MIC())}";
-		m_expNumText.text = m_characterShowInfo.m_info._0024Dld() + "/" + m_playerContext.GamePlayer._0024kud(m_characterShowInfo.m_info._0024MIC());
+		m_nameText.text = ConfigDataUtils._0024Shb(m_characterShowInfo.m_confInfo.NameStrKey);
+		m_lvNumText.text = $"<size=75>{m_characterShowInfo.m_info._0024WgC()}</size>/{m_playerContext.GamePlayer._0024nvd(m_characterShowInfo.m_info._0024IJC())}";
+		int max = Math.Max(0, m_playerContext.GamePlayer._0024mvd(m_characterShowInfo.m_info._0024IJC()));
+		m_expNumText.SetTextSafely(Mathf.Clamp(m_characterShowInfo.m_info._0024Fmd(), 0, max) + "/" + max);
 		m_headIcon.sprite = AssetUtility.GetSprite(m_characterShowInfo.m_confInfo.GetCharacterHeadIconPath());
-		m_oneLevelUpButton.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterAddExpLevelUP, _1: false));
-		m_oneTimeUpButton.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterAddExpLevelUPMax, _1: false));
+		m_oneLevelUpButton.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterAddExpLevelUP, p2: false));
+		m_oneTimeUpButton.SetActiveSafely(UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_CharacterAddExpLevelUPMax, p2: false));
 	}
 
 	private void ShowItemList()
@@ -175,10 +176,10 @@ public sealed class CharacterAddExpUIController : UIControllerBase
 		GameObject[] array = new GameObject[4] { m_itemIcon1, m_itemIcon2, m_itemIcon3, m_itemIcon4 };
 		for (int num = 0; num < array.Length; num++)
 		{
-			GameObject gameObject = array[num];
+			GameObject p = array[num];
 			if (num < list.Count)
 			{
-				gameObject.SetActiveSafely(_1: true);
+				p.SetActiveSafely(p2: true);
 				HeroExpItemUIController heroExpItemUIController = null;
 				if (num < m_itemLst.Count)
 				{
@@ -186,14 +187,14 @@ public sealed class CharacterAddExpUIController : UIControllerBase
 				}
 				else
 				{
-					heroExpItemUIController = GameObjectUtility.AddControllerToGameObject<HeroExpItemUIController>(gameObject);
+					heroExpItemUIController = GameObjectUtility.AddControllerToGameObject<HeroExpItemUIController>(p);
 					heroExpItemUIController.OnItemPointDown += OnExpItemDown;
 					heroExpItemUIController.OnItemPointUp += ItemPointUp;
 					heroExpItemUIController.EventOnLongPress += LongAddExpTick;
 					m_itemLst.Add(heroExpItemUIController);
 				}
 				ConfigDataItemInfo configDataItemInfo = list.get_Item(num);
-				BagItem bagItem = m_playerContext.GamePlayer._0024jhD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID);
+				BagItem bagItem = m_playerContext.GamePlayer._0024liD<BagItem>(configDataItemInfo.ItemType, configDataItemInfo.ID);
 				heroExpItemUIController.InitItem(configDataItemInfo.ID, configDataItemInfo.ItemType, bagItem);
 				if (bagItem != null)
 				{
@@ -202,7 +203,7 @@ public sealed class CharacterAddExpUIController : UIControllerBase
 			}
 			else
 			{
-				gameObject.SetActiveSafely(_1: false);
+				p.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -223,51 +224,51 @@ public sealed class CharacterAddExpUIController : UIControllerBase
 	private void CheckIsFirstAddToLevelMa()
 	{
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		int num = m_characterShowInfo.m_info._0024bFC();
-		int num2 = obj.GamePlayer._0024lud(m_characterShowInfo.m_info._0024MIC());
+		int num = m_characterShowInfo.m_info._0024WgC();
+		int num2 = obj.GamePlayer._0024nvd(m_characterShowInfo.m_info._0024IJC());
 		if (num2 == num && m_heroLastLevel < num2)
 		{
 			m_isFirstAddToLevelMax = true;
 		}
 	}
 
-	private void ItemPointUp(HeroExpItemUIController _1, int _1)
+	private void ItemPointUp(HeroExpItemUIController p1, int p2)
 	{
-		if (!(m_curExpBagItemCtrl != _1))
+		if (!(m_curExpBagItemCtrl != p1))
 		{
-			OnAddExpFinishedSendReq(_1);
+			OnAddExpFinishedSendReq(p2);
 		}
 	}
 
-	private void LongAddExpTick(HeroExpItemUIController _1, int _1)
+	private void LongAddExpTick(HeroExpItemUIController p1, int p2)
 	{
 		if (!Singleton<GuideManager>.Instance.isGuiding)
 		{
 			if (m_isFirstAddToLevelMax)
 			{
-				_1.SetDelayTime(1.5f);
+				p1.SetDelayTime(1.5f);
 				m_isFirstAddToLevelMax = false;
 			}
 			else
 			{
-				OnAddExpFinishedSendReq(_1, _1: true);
+				OnAddExpFinishedSendReq(p2, p2: true);
 			}
 		}
 	}
 
-	private void OnExpItemDown(HeroExpItemUIController _1)
+	private void OnExpItemDown(HeroExpItemUIController p1)
 	{
 		m_isFirstAddToLevelMax = false;
 		m_preUsedCount = 0;
-		if (!(m_curExpBagItemCtrl != null) || !m_curExpBagItemCtrl.m_isPointDown || !(m_curExpBagItemCtrl != _1))
+		if (!(m_curExpBagItemCtrl != null) || !m_curExpBagItemCtrl.m_isPointDown || !(m_curExpBagItemCtrl != p1))
 		{
-			m_curExpBagItemCtrl = _1;
+			m_curExpBagItemCtrl = p1;
 		}
 	}
 
-	private void OnAddExpFinishedSendReq(int _1, bool _1 = false)
+	private void OnAddExpFinishedSendReq(int p1, bool p2 = false)
 	{
-		m_totalUseExpItemCount = _1;
+		m_totalUseExpItemCount = p1;
 		if (m_curExpBagItemCtrl == null)
 		{
 			SetCurBagItemCtrlUp();
@@ -285,7 +286,7 @@ public sealed class CharacterAddExpUIController : UIControllerBase
 		{
 			CheckItemUse();
 			m_preUsedCount = m_totalUseExpItemCount;
-			if (!CanExpItemUse(m_characterShowInfo.m_info._0024bFC(), m_characterShowInfo.m_info._0024Dld()))
+			if (!CanExpItemUse(m_characterShowInfo.m_info._0024WgC(), m_characterShowInfo.m_info._0024Fmd()))
 			{
 				SetCurBagItemCtrlUp();
 			}
@@ -302,11 +303,11 @@ public sealed class CharacterAddExpUIController : UIControllerBase
 		{
 			return;
 		}
-		IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(m_characterShowInfo.m_info._0024MIC());
-		int  = 0;
-		if (staticActor._0024kld(out ))
+		IStaticActor staticActor = m_playerContext.GamePlayer._0024snD(m_characterShowInfo.m_info._0024IJC());
+		int p = 0;
+		if (staticActor._0024mmd(out p))
 		{
-			while (m_totalUseExpItemCount > 1 && staticActor._0024jld(m_curExpBagItemCtrl.BagItem.m_type, m_curExpBagItemCtrl.BagItem.m_itemId, m_totalUseExpItemCount))
+			while (m_totalUseExpItemCount > 1 && staticActor._0024lmd(m_curExpBagItemCtrl.BagItem.m_type, m_curExpBagItemCtrl.BagItem.m_itemId, m_totalUseExpItemCount))
 			{
 				m_totalUseExpItemCount--;
 			}
@@ -317,7 +318,7 @@ public sealed class CharacterAddExpUIController : UIControllerBase
 	{
 		if (EventOnHeroAddExp != null)
 		{
-			EventOnHeroAddExp(m_characterShowInfo.m_info._0024MIC(), m_curExpBagItemCtrl.BagItem, m_totalUseExpItemCount, () =>
+			EventOnHeroAddExp(m_characterShowInfo.m_info._0024IJC(), m_curExpBagItemCtrl.BagItem, m_totalUseExpItemCount, () =>
 			{
 			});
 		}
@@ -339,7 +340,7 @@ public sealed class CharacterAddExpUIController : UIControllerBase
 			{
 				EventOnReturn();
 			}
-		}, _1: true);
+		}, p4: true);
 		if (m_coroutine != null)
 		{
 			StopCoroutine(m_coroutine);
@@ -349,48 +350,48 @@ public sealed class CharacterAddExpUIController : UIControllerBase
 		m_isFirstAddToLevelMax = false;
 	}
 
-	private bool CanExpItemUse(int _1, int _1)
+	private bool CanExpItemUse(int p1, int p2)
 	{
-		IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(m_characterShowInfo.m_info._0024MIC());
+		IStaticActor staticActor = m_playerContext.GamePlayer._0024snD(m_characterShowInfo.m_info._0024IJC());
 		if (CanAddExp())
 		{
-			if (staticActor._0024jld(m_curExpBagItemCtrl.BagItem.m_type, m_curExpBagItemCtrl.BagItem.m_itemId, m_totalUseExpItemCount))
+			if (staticActor._0024lmd(m_curExpBagItemCtrl.BagItem.m_type, m_curExpBagItemCtrl.BagItem.m_itemId, m_totalUseExpItemCount))
 			{
-				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_AddExp_tip1), OnHerAddExp, null);
+				MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_Character_AddExp_tip1), OnHerAddExp, null);
 				return false;
 			}
 			return true;
 		}
 		m_totalUseExpItemCount = 1;
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterAddExpTip1), OnHerAddExp, null);
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterAddExpTip1), OnHerAddExp, null);
 		return false;
 	}
 
-	private bool CanAddExp(bool _1 = false)
+	private bool CanAddExp(bool p1 = false)
 	{
-		IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(m_characterShowInfo.m_info._0024MIC());
-		int _2 = 0;
-		bool flag = staticActor._0024kld(out _2);
-		if (!flag & _1)
+		IStaticActor staticActor = m_playerContext.GamePlayer._0024snD(m_characterShowInfo.m_info._0024IJC());
+		int p2 = 0;
+		bool flag = staticActor._0024mmd(out p2);
+		if (!flag & p1)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CharacterFullLevel));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_CharacterFullLevel));
 		}
 		return flag;
 	}
 
 	private void OnOneLevelUpCb()
 	{
-		if (CanAddExp(_1: true))
+		if (CanAddExp(p1: true))
 		{
-			int num = m_playerContext.GamePlayer._0024kud(m_characterShowInfo.m_info._0024MIC()) - m_characterShowInfo.m_info._0024Dld();
-			GetLevelUpExp(num, ref m_oneConsumeItems);
+			int p = m_playerContext.GamePlayer._0024mvd(m_characterShowInfo.m_info._0024IJC()) - m_characterShowInfo.m_info._0024Fmd();
+			GetLevelUpExp(p, ref m_oneConsumeItems);
 			BatchHeroExp();
 		}
 	}
 
 	private void OnOneTimeUCb()
 	{
-		if (CanAddExp(_1: true))
+		if (CanAddExp(p1: true))
 		{
 			int fullLevelExp = GetFullLevelExp();
 			GetLevelUpExp(fullLevelExp, ref m_oneConsumeItems);
@@ -400,7 +401,7 @@ public sealed class CharacterAddExpUIController : UIControllerBase
 
 	private void BatchHeroExp()
 	{
-		if (m_characterShowInfo.m_info._0024Jld() == m_characterShowInfo.m_info._0024bFC())
+		if (m_characterShowInfo.m_info._0024Lmd() == m_characterShowInfo.m_info._0024WgC())
 		{
 			CommonUtility.ShowErrorCodeStringInfo(3234);
 			return;
@@ -408,24 +409,24 @@ public sealed class CharacterAddExpUIController : UIControllerBase
 		List<BagItem> list = new List<BagItem>();
 		foreach (KeyValuePair<BagItem, int> oneConsumeItem in m_oneConsumeItems)
 		{
-			BagItem bagItem = oneConsumeItem.Key._0024dhd();
+			BagItem bagItem = oneConsumeItem.Key._0024fid();
 			bagItem.m_count = oneConsumeItem.Value;
 			list.Add(bagItem);
 		}
 		if (EventOnHeroBatchAddExp != null)
 		{
-			EventOnHeroBatchAddExp(m_characterShowInfo.m_info._0024MIC(), list, null);
+			EventOnHeroBatchAddExp(m_characterShowInfo.m_info._0024IJC(), list, null);
 		}
 	}
 
 	private int GetFullLevelExp()
 	{
-		int num = m_characterShowInfo.m_info._0024Jld();
-		int num2 = m_playerContext.GamePlayer._0024kud(m_characterShowInfo.m_info._0024MIC()) - m_characterShowInfo.m_info._0024Dld();
-		m_playerContext.GamePlayer._0024lud(m_characterShowInfo.m_info._0024MIC());
+		int num = m_characterShowInfo.m_info._0024Lmd();
+		int num2 = m_playerContext.GamePlayer._0024mvd(m_characterShowInfo.m_info._0024IJC()) - m_characterShowInfo.m_info._0024Fmd();
+		m_playerContext.GamePlayer._0024nvd(m_characterShowInfo.m_info._0024IJC());
 		foreach (KeyValuePair<int, ConfigDataCharacterLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataCharacterLevelInfo())
 		{
-			if (item.Value.ID > m_characterShowInfo.m_info._0024bFC() && item.Value.ID < num)
+			if (item.Value.ID > m_characterShowInfo.m_info._0024WgC() && item.Value.ID < num)
 			{
 				num2 += item.Value.Exp;
 			}
@@ -433,30 +434,30 @@ public sealed class CharacterAddExpUIController : UIControllerBase
 		return num2;
 	}
 
-	private void GetLevelUpExp(int _1, ref Dictionary<BagItem, int> _1)
+	private void GetLevelUpExp(int p1, ref Dictionary<BagItem, int> p2)
 	{
-		_1.Clear();
+		p2.Clear();
 		foreach (BagItem curBagItem in m_curBagItems)
 		{
 			int oneItemExp = GetOneItemExp(curBagItem.ItemConfig, curBagItem.m_count);
-			if (_1 < oneItemExp)
+			if (p1 < oneItemExp)
 			{
 				int oneItemExp2 = GetOneItemExp(curBagItem.ItemConfig);
-				int value = _1 / oneItemExp2 + 1;
-				_1.Add(curBagItem, value);
+				int value = p1 / oneItemExp2 + 1;
+				p2.Add(curBagItem, value);
 				break;
 			}
-			_1.Add(curBagItem, curBagItem.m_count);
-			_1 -= oneItemExp;
+			p2.Add(curBagItem, curBagItem.m_count);
+			p1 -= oneItemExp;
 		}
 	}
 
-	private int GetOneItemExp(ConfigDataItemInfo _1, int _1 = 1)
+	private int GetOneItemExp(ConfigDataItemInfo p1, int p2 = 1)
 	{
-		if (_1.FunParams.Count == 0)
+		if (p1.FunParams.Count == 0)
 		{
 			return 0;
 		}
-		return _1.FunParams.get_Item(0) * _1;
+		return p1.FunParams.get_Item(0) * p2;
 	}
 }

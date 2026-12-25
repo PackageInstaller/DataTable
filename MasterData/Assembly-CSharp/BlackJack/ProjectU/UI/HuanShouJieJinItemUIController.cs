@@ -37,16 +37,16 @@ public class HuanShouJieJinItemUIController : UIControllerBase
 
 	public event Action<HuanShouJieJinItemUIController> EventOnClick;
 
-	public void ShowItem(SBSectHuanShouCrystalPlanInfo _1, int _1)
+	public void ShowItem(SBSectHuanShouCrystalPlanInfo p1, int p2)
 	{
-		m_planInfo = _1;
-		m_index = _1;
+		m_planInfo = p1;
+		m_index = p2;
 		ShowInternal();
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectImage.SetActiveSafely(_1);
+		m_selectImage.SetActiveSafely(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -65,7 +65,7 @@ public class HuanShouJieJinItemUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		SetSelect(_1: false);
+		SetSelect(p1: false);
 		if (m_planInfo == null || m_planInfo.PlateId == 0)
 		{
 			m_ctrl.SetToUIStateExtra("Available");

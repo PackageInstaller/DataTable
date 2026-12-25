@@ -129,16 +129,16 @@ public sealed class ConfigDataPeakArenaBloodTitleInfo : IMessage<ConfigDataPeakA
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPeakArenaBloodTitleInfo(ConfigDataPeakArenaBloodTitleInfo _1)
+	public ConfigDataPeakArenaBloodTitleInfo(ConfigDataPeakArenaBloodTitleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupID_ = _1.GroupID_;
-		Level_ = _1.Level_;
-		NeedElitePoints_ = _1.NeedElitePoints_;
-		Icon_ = _1.Icon_;
-		ItemId_ = _1.ItemId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupID_ = p1.GroupID_;
+		Level_ = p1.Level_;
+		NeedElitePoints_ = p1.NeedElitePoints_;
+		Icon_ = p1.Icon_;
+		ItemId_ = p1.ItemId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ConfigDataPeakArenaBloodTitleInfo : IMessage<ConfigDataPeakA
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPeakArenaBloodTitleInfo);
+		return Equals(p1 as ConfigDataPeakArenaBloodTitleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPeakArenaBloodTitleInfo _1)
+	public bool Equals(ConfigDataPeakArenaBloodTitleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupID != _1.GroupID)
+		if (GroupID != p1.GroupID)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (NeedElitePoints != _1.NeedElitePoints)
+		if (NeedElitePoints != p1.NeedElitePoints)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (ItemId != _1.ItemId)
+		if (ItemId != p1.ItemId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ConfigDataPeakArenaBloodTitleInfo : IMessage<ConfigDataPeakA
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupID);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Level);
 		}
 		if (NeedElitePoints != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(NeedElitePoints);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(NeedElitePoints);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(50);
+			p1.WriteString(Icon);
 		}
 		if (ItemId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(ItemId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(ItemId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ConfigDataPeakArenaBloodTitleInfo : IMessage<ConfigDataPeakA
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPeakArenaBloodTitleInfo _1)
+	public void MergeFrom(ConfigDataPeakArenaBloodTitleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.GroupID != 0)
+			if (p1.GroupID != 0)
 			{
-				GroupID = _1.GroupID;
+				GroupID = p1.GroupID;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.NeedElitePoints != 0)
+			if (p1.NeedElitePoints != 0)
 			{
-				NeedElitePoints = _1.NeedElitePoints;
+				NeedElitePoints = p1.NeedElitePoints;
 			}
-			if (_1.Icon.Length != 0)
+			if (p1.Icon.Length != 0)
 			{
-				Icon = _1.Icon;
+				Icon = p1.Icon;
 			}
-			if (_1.ItemId != 0)
+			if (p1.ItemId != 0)
 			{
-				ItemId = _1.ItemId;
+				ItemId = p1.ItemId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupID = _1.ReadInt32();
+				GroupID = p1.ReadInt32();
 				break;
 			case 32u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 40u:
-				NeedElitePoints = _1.ReadInt32();
+				NeedElitePoints = p1.ReadInt32();
 				break;
 			case 50u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 56u:
-				ItemId = _1.ReadInt32();
+				ItemId = p1.ReadInt32();
 				break;
 			}
 		}

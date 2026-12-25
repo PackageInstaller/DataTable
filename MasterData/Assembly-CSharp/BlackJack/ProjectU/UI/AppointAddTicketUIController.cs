@@ -36,34 +36,34 @@ public class AppointAddTicketUIController : UIControllerBase
 		m_rightCtrl = GameObjectUtility.AddControllerToGameObject<AppointAddTicketInternalUIController>(m_typeStateCtrl2.gameObject);
 	}
 
-	public void UpdateView(List<AddTicketContext> _1)
+	public void UpdateView(List<AddTicketContext> p1)
 	{
-		if (_1.Count > 0)
+		if (p1.Count > 0)
 		{
-			m_leftCtrl.UpdateView(_1.get_Item(0));
+			m_leftCtrl.UpdateView(p1.get_Item(0));
 		}
-		if (_1.Count > 1)
+		if (p1.Count > 1)
 		{
-			m_rightCtrl.UpdateView(_1.get_Item(1));
+			m_rightCtrl.UpdateView(p1.get_Item(1));
 		}
 	}
 
 	public void PlayShow()
 	{
 		LockUITask.ShowLockUI(LockUIType.GameLock);
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool p1) =>
 		{
 			LockUITask.HideLockUI();
 		});
 	}
 
-	public void PlayClose(Action _1)
+	public void PlayClose(Action p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}

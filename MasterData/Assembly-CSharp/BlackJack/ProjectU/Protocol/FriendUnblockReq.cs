@@ -44,11 +44,11 @@ public sealed class FriendUnblockReq : IMessage<FriendUnblockReq>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public FriendUnblockReq(FriendUnblockReq _1)
+	public FriendUnblockReq(FriendUnblockReq p1)
 		: this()
 	{
-		TargetUserId_ = _1.TargetUserId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		TargetUserId_ = p1.TargetUserId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class FriendUnblockReq : IMessage<FriendUnblockReq>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as FriendUnblockReq);
+		return Equals(p1 as FriendUnblockReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(FriendUnblockReq _1)
+	public bool Equals(FriendUnblockReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (TargetUserId != _1.TargetUserId)
+		if (TargetUserId != p1.TargetUserId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class FriendUnblockReq : IMessage<FriendUnblockReq>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (TargetUserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(TargetUserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(TargetUserId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class FriendUnblockReq : IMessage<FriendUnblockReq>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(FriendUnblockReq _1)
+	public void MergeFrom(FriendUnblockReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.TargetUserId.Length != 0)
+			if (p1.TargetUserId.Length != 0)
 			{
-				TargetUserId = _1.TargetUserId;
+				TargetUserId = p1.TargetUserId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				TargetUserId = _1.ReadString();
+				TargetUserId = p1.ReadString();
 			}
 		}
 	}

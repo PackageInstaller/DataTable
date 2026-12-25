@@ -73,7 +73,7 @@ public class UnRealSea3DBLZCMainUIController : UIControllerBase
 		m_currencyCtrl.InitCurrencyInfo(ShowCurrencyType.Energy);
 		if (GameStaticVar.gamePlayer != null)
 		{
-			GameStaticVar.gamePlayer._0024lod(PlayerContext_OnEnergyChange);
+			GameStaticVar.gamePlayer._0024npd(PlayerContext_OnEnergyChange);
 		}
 	}
 
@@ -81,60 +81,60 @@ public class UnRealSea3DBLZCMainUIController : UIControllerBase
 	{
 		if (GameStaticVar.gamePlayer != null)
 		{
-			GameStaticVar.gamePlayer._0024Lod(PlayerContext_OnEnergyChange);
+			GameStaticVar.gamePlayer._0024Npd(PlayerContext_OnEnergyChange);
 		}
 		base.Clear();
 	}
 
-	private void PlayerContext_OnEnergyChange(int _1, int _1)
+	private void PlayerContext_OnEnergyChange(int p1, int p2)
 	{
 		m_currencyCtrl.UpdatePlayerResource();
 	}
 
-	public UIProcess GetShowUIProcess(bool _1)
+	public UIProcess GetShowUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Show", _1: false, _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Show", p3: false, p1));
 	}
 
-	public UIProcess GetCloseUIProcess(bool _1 = false)
+	public UIProcess GetCloseUIProcess(bool p1 = false)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close", _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close", p1));
 	}
 
-	public UIProcess GetLevelPanelShowUIProcess(bool _1)
+	public UIProcess GetLevelPanelShowUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_levelPanelCtrl.m_mainStateController, "Show", _1: false, _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_levelPanelCtrl.m_mainStateController, "Show", p3: false, p1));
 	}
 
-	public UIProcess GetLevelPanelCloseUIProcess(bool _1 = false)
+	public UIProcess GetLevelPanelCloseUIProcess(bool p1 = false)
 	{
 		if (!m_levelPanelCtrl.gameObject.activeSelf)
 		{
 			return null;
 		}
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_levelPanelCtrl.m_mainStateController, "Close", _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_levelPanelCtrl.m_mainStateController, "Close", p1));
 	}
 
-	public void UpdateBattleLevelPanel(int _1, int _1)
+	public void UpdateBattleLevelPanel(int p1, int p2)
 	{
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p2);
 		if (configDataUnrealSeaInfo == null)
 		{
-			Debug.LogError($"UnRealSea3DBLZCMainUIController UpdateBattleLevelPanel seaInfoCnfId:{_1} not found");
+			Debug.LogError($"UnRealSea3DBLZCMainUIController UpdateBattleLevelPanel seaInfoCnfId:{p2} not found");
 		}
-		m_levelPanelCtrl.UpdateLevel(_1, configDataUnrealSeaInfo);
+		m_levelPanelCtrl.UpdateLevel(p1, configDataUnrealSeaInfo);
 	}
 
-	public void UpdateInfo(int _1)
+	public void UpdateInfo(int p1)
 	{
-		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
-		ConfigDataUnrealSeaAnniversaryExtInfo configDataUnrealSeaAnniversaryExtInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaAnniversaryExtInfo(_1);
+		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(p1);
+		ConfigDataUnrealSeaAnniversaryExtInfo configDataUnrealSeaAnniversaryExtInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaAnniversaryExtInfo(p1);
 		if (configDataUnrealSeaAnniversaryExtInfo != null && configDataUnrealSeaSetting != null)
 		{
-			bool flag = GameStaticVar.gamePlayer._0024OzD(configDataUnrealSeaAnniversaryExtInfo.UnlockActionNewsId);
-			m_newsButton.SetActiveSafely(flag);
-			bool flag2 = GameStaticVar.gamePlayer._0024OzD(configDataUnrealSeaAnniversaryExtInfo.UnlockActionDialogId);
-			m_voiceButton.SetActiveSafely(flag2);
+			bool p2 = GameStaticVar.gamePlayer._0024Qae(configDataUnrealSeaAnniversaryExtInfo.UnlockActionNewsId);
+			m_newsButton.SetActiveSafely(p2);
+			bool p3 = GameStaticVar.gamePlayer._0024Qae(configDataUnrealSeaAnniversaryExtInfo.UnlockActionDialogId);
+			m_voiceButton.SetActiveSafely(p3);
 			m_newsRedMark.SetActiveSafely(UnRealSea3DBLZCUtil.HaveNewsRedMark(configDataUnrealSeaSetting.ActivityID));
 			m_voiceRedMark.SetActiveSafely(UnRealSea3DBLZCUtil.HaveVoiceRedMark(configDataUnrealSeaSetting.ActivityID));
 			m_shopRedMark.SetActiveSafely(UnRealSea3DBLZCUtil.HaveStoreRedPoint(configDataUnrealSeaSetting.ActivityID));
@@ -142,20 +142,20 @@ public class UnRealSea3DBLZCMainUIController : UIControllerBase
 		}
 	}
 
-	public void ShowGainPanel(int _1, bool _1)
+	public void ShowGainPanel(int p1, bool p2)
 	{
-		m_gainPanelCtrl.ShowGainPanel(_1, _1);
+		m_gainPanelCtrl.ShowGainPanel(p1, p2);
 	}
 
-	public void BindTags(List<UnRealSea3DBLZCSceneItemController> _1)
+	public void BindTags(List<UnRealSea3DBLZCSceneItemController> p1)
 	{
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
 			UnRealSea3DBLZCTagItemUIController unRealSea3DBLZCTagItemUIController = m_tagPool.Refresh(i, out var _);
-			unRealSea3DBLZCTagItemUIController.SetBindSceneItem(_1.get_Item(i));
+			unRealSea3DBLZCTagItemUIController.SetBindSceneItem(p1.get_Item(i));
 			unRealSea3DBLZCTagItemUIController.UpdatePosition();
 		}
-		m_tagPool.DeactiveFrom(_1.Count);
+		m_tagPool.DeactiveFrom(p1.Count);
 	}
 
 	public void UpdateTagsPosition()

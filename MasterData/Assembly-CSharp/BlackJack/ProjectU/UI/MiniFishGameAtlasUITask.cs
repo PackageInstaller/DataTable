@@ -4,7 +4,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class MiniFishGameAtlasUITask(string _1) : UITask(typeof(MiniFishGameAtlasUITask).Name)
+public class MiniFishGameAtlasUITask(string p1) : UITask(typeof(MiniFishGameAtlasUITask).Name)
 {
 	private MiniFishGameAtlasUIController m_mainCtrl;
 
@@ -33,10 +33,10 @@ public class MiniFishGameAtlasUITask(string _1) : UITask(typeof(MiniFishGameAtla
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static MiniFishGameAtlasUITask StartUITask(UIIntent _1)
+	public static MiniFishGameAtlasUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(MiniFishGameAtlasUITask).Name);
-		MiniFishGameAtlasUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable) as MiniFishGameAtlasUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(MiniFishGameAtlasUITask).Name);
+		MiniFishGameAtlasUITask obj = UIManager.Instance.StartUITask(p2) as MiniFishGameAtlasUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start MiniFishGameAtlasUITask failed.");
@@ -44,21 +44,21 @@ public class MiniFishGameAtlasUITask(string _1) : UITask(typeof(MiniFishGameAtla
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -86,9 +86,9 @@ public class MiniFishGameAtlasUITask(string _1) : UITask(typeof(MiniFishGameAtla
 		}
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateProcess("Close"), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainCtrl.CreateProcess("Close"), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -98,20 +98,20 @@ public class MiniFishGameAtlasUITask(string _1) : UITask(typeof(MiniFishGameAtla
 		});
 	}
 
-	private void OnAtlasBtnClick(UIControllerBase _1)
+	private void OnAtlasBtnClick(UIControllerBase p1)
 	{
 		PlayUIProcess(m_mainCtrl.CreateProcess(1));
 		m_mainCtrl.UpdateView(1);
 	}
 
-	private void OnRecordBtnClick(UIControllerBase _1)
+	private void OnRecordBtnClick(UIControllerBase p1)
 	{
 		PlayUIProcess(m_mainCtrl.CreateProcess(2));
 		m_mainCtrl.UpdateView(2);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 }

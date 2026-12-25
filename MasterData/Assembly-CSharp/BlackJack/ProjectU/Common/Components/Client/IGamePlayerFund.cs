@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerFund : IGamePlayerFundBase
 {
-	void _0024PWd(int _1);
+	void _0024RXd(int p1);
 }

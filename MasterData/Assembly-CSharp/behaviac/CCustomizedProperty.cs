@@ -6,31 +6,31 @@ public class CCustomizedProperty<T> : CProperty<T>, ICustomizedProperty, IProper
 
 	private T _0024ob;
 
-	public CCustomizedProperty(uint _1, string _1, string _1)
-		: base(_1)
+	public CCustomizedProperty(uint p1, string p2, string p3)
+		: base(p2)
 	{
-		_0024Nb = _1;
-		ValueConverter<T>._0024Sc(_1, out _0024ob);
+		_0024Nb = p1;
+		ValueConverter<T>._0024Sc(p3, out _0024ob);
 	}
 
-	public override T _0024Uyc(Agent _1)
+	public override T _0024Pzc(Agent p1)
 	{
-		if (_1 != null && _1.GetVarValue<T>(_0024Nb, out var _2))
+		if (p1 != null && p1.GetVarValue<T>(_0024Nb, out var p2))
 		{
-			return _2;
+			return p2;
 		}
 		return _0024ob;
 	}
 
-	public override void _0024Qyc(Agent _1, T _1)
+	public override void _0024Lzc(Agent p1, T p2)
 	{
-		_1.SetVarValue(_0024Nb, _1);
+		p1.SetVarValue(_0024Nb, p2);
 	}
 
-	public IInstantiatedVariable _0024Vyc()
+	public IInstantiatedVariable _0024Qzc()
 	{
-		T  = default;
-		Utils._0024qC(ref , _0024ob);
-		return new CVariable<T>(Name, );
+		T p = default;
+		Utils._0024qC(ref p, _0024ob);
+		return new CVariable<T>(Name, p);
 	}
 }

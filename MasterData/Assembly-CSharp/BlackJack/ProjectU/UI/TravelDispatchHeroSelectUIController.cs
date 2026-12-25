@@ -86,7 +86,7 @@ public class TravelDispatchHeroSelectUIController : UIControllerBase
 	[AutoBind("./SortGroupPanel/Detail/ScrollRect/ViewPort/ToggleGroup/Toggle", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_prefabFilterTagCard;
 
-	public List<TravelDispatchHeroCard> HeroCards => m_scrollRect.GetActiveGameObjectListInContext(m_tempHeroCardsGoList).ConvertAll((GameObject gameObject) => gameObject.GetComponent<TravelDispatchHeroCard>());
+	public List<TravelDispatchHeroCard> HeroCards => m_scrollRect.GetActiveGameObjectListInContext(m_tempHeroCardsGoList).ConvertAll((GameObject p1) => p1.GetComponent<TravelDispatchHeroCard>());
 
 	public List<TravelFilterTagCard> FilterTagCards { get; private set; }
 
@@ -98,7 +98,7 @@ public class TravelDispatchHeroSelectUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_prefabCard = transform.parent.Find("Prefab/HeroDispatchItem").gameObject;
-		m_prefabCard.SetActiveSafely(_1: false);
+		m_prefabCard.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_prefabCard);
 		GameObjectUtility.AddControllerToGameObject<TravelDispatchHeroCard>(m_prefabCard);
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
@@ -107,28 +107,28 @@ public class TravelDispatchHeroSelectUIController : UIControllerBase
 		FilterTagCards = new List<TravelFilterTagCard> { item };
 		SetButtonClickListener("m_btnOpenFilter", OnOpenFilterBtnClicked);
 		SetButtonClickListener("m_btnCloseFilter", OnCloseFilterBtnClicked);
-		SetSelectHeroPanelActive(false, false);
-		SetFilterPanelActive(false, false);
+		SetSelectHeroPanelActive(p1: false, p2: false);
+		SetFilterPanelActive(p1: false, p2: false);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (_1 == "HeroCardPool")
+		if (p1 == "HeroCardPool")
 		{
-			TravelDispatchHeroCard component = _1.GetComponent<TravelDispatchHeroCard>();
-			ScrollItemBaseUIController component2 = _1.GetComponent<ScrollItemBaseUIController>();
+			TravelDispatchHeroCard component = p2.GetComponent<TravelDispatchHeroCard>();
+			ScrollItemBaseUIController component2 = p2.GetComponent<ScrollItemBaseUIController>();
 			component2.Init(component);
 			component2.EventOnUIItemClick = OnHeroCardClick;
 			component2.EventOnUIItemNeedFill = OnHeroCardNeedFill;
 		}
 	}
 
-	public void InitData(ConfigDataHomeTravelCityInfo _1, TravelHomeBuilding _1, Func<List<int>> _1)
+	public void InitData(ConfigDataHomeTravelCityInfo p1, TravelHomeBuilding p2, Func<List<int>> p3)
 	{
 		m_curFilterTag = HomeTravelCharacterTagType.HomeTravelCharacterTagType_None;
-		m_cityId = _1.ID;
-		m_travelBuilding = _1;
-		m_getAllSelectedHeroIds = _1;
+		m_cityId = p1.ID;
+		m_travelBuilding = p2;
+		m_getAllSelectedHeroIds = p3;
 	}
 
 	public void CleanUp()
@@ -150,10 +150,10 @@ public class TravelDispatchHeroSelectUIController : UIControllerBase
 		}
 	}
 
-	public void SetSelectHeroPanelActive(bool _1, bool _1)
+	public void SetSelectHeroPanelActive(bool p1, bool p2)
 	{
-		SelectHeroState selectHeroState = (_1 ? SelectHeroState.Show : SelectHeroState.Close);
-		if (_1)
+		SelectHeroState selectHeroState = (p1 ? SelectHeroState.Show : SelectHeroState.Close);
+		if (p2)
 		{
 			if (selectHeroState == SelectHeroState.Close && m_selectHeroPanelState != SelectHeroState.Show)
 			{
@@ -165,10 +165,10 @@ public class TravelDispatchHeroSelectUIController : UIControllerBase
 		else
 		{
 			m_selectHeroPanelState = selectHeroState;
-			m_selectHeroStateCtrl.SetToUIStateExtra(m_selectHeroPanelState.ToString(), true);
-			m_selectHeroStateCtrl.gameObject.SetActiveSafely(_1);
+			m_selectHeroStateCtrl.SetToUIStateExtra(m_selectHeroPanelState.ToString(), p2: true);
+			m_selectHeroStateCtrl.gameObject.SetActiveSafely(p1);
 		}
-		if (_1)
+		if (p1)
 		{
 			RefreshCards();
 			TravelUIUtility.SetFilterTagNameText(m_txtFilterTagName, m_curFilterTag);
@@ -177,65 +177,65 @@ public class TravelDispatchHeroSelectUIController : UIControllerBase
 
 	public void RefreshCards()
 	{
-		m_actors = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024QmD().ToList() : new List<IStaticActor>());
+		m_actors = ((GameStaticVar.gamePlayer != null) ? GameStaticVar.gamePlayer._0024SnD().ToList() : new List<IStaticActor>());
 		m_actors = FilterHeros(m_actors, m_curFilterTag);
 		m_actors.Sort(SortHeros);
 		m_scrollRect.totalCount = m_actors.Count;
 		m_scrollRect.RefillCells();
 	}
 
-	private void OnHeroCardClick(UIControllerBase _1)
+	private void OnHeroCardClick(UIControllerBase p1)
 	{
 		if (EventOnHeroCardSelect != null)
 		{
-			EventOnHeroCardSelect(_1);
+			EventOnHeroCardSelect(p1);
 		}
 	}
 
-	private void OnHeroCardNeedFill(UIControllerBase _1)
+	private void OnHeroCardNeedFill(UIControllerBase p1)
 	{
-		TravelDispatchHeroCard obj = _1 as TravelDispatchHeroCard;
-		int itemIndex = _1.gameObject.GetComponent<ScrollItemBaseUIController>().ItemIndex;
-		int num = m_actors.get_Item(itemIndex)._0024MIC();
+		TravelDispatchHeroCard obj = p1 as TravelDispatchHeroCard;
+		int itemIndex = p1.gameObject.GetComponent<ScrollItemBaseUIController>().ItemIndex;
+		int num = m_actors.get_Item(itemIndex)._0024IJC();
 		obj.Inflate(m_travelBuilding, num, m_cityId);
-		TravelDispatchHeroCard.CardState cardState = TravelDispatchHeroCard.CardState.Unselect;
+		TravelDispatchHeroCard.CardState p2 = TravelDispatchHeroCard.CardState.Unselect;
 		if (m_getAllSelectedHeroIds != null && m_getAllSelectedHeroIds().Contains(num))
 		{
-			cardState = TravelDispatchHeroCard.CardState.Select;
+			p2 = TravelDispatchHeroCard.CardState.Select;
 		}
 		if (m_travelBuilding.IsCharacterInTravel(num))
 		{
-			cardState = TravelDispatchHeroCard.CardState.Gray;
+			p2 = TravelDispatchHeroCard.CardState.Gray;
 		}
-		obj.SetCardState(cardState, _1: false);
+		obj.SetCardState(p2, p2: false);
 	}
 
-	public List<IStaticActor> FilterHeros(List<IStaticActor> _1, HomeTravelCharacterTagType _1)
+	public List<IStaticActor> FilterHeros(List<IStaticActor> p1, HomeTravelCharacterTagType p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return new List<IStaticActor>();
 		}
-		if (_1 == HomeTravelCharacterTagType.HomeTravelCharacterTagType_None)
+		if (p2 == HomeTravelCharacterTagType.HomeTravelCharacterTagType_None)
 		{
-			return _1;
+			return p1;
 		}
-		ConfigDataHomeTravelCharacterTagTextInfo configDataHomeTravelCharacterTagTextInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelCharacterTagTextInfo((int)_1);
+		ConfigDataHomeTravelCharacterTagTextInfo configDataHomeTravelCharacterTagTextInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelCharacterTagTextInfo((int)p2);
 		if (configDataHomeTravelCharacterTagTextInfo == null || !configDataHomeTravelCharacterTagTextInfo.Visibility)
 		{
-			return _1;
+			return p1;
 		}
-		return _1.FindAll((IStaticActor staticActor) =>
+		return p1.FindAll((IStaticActor staticActor) =>
 		{
-			ConfigDataHomeTravelCharacterInfo configDataHomeTravelCharacterInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelCharacterInfo(staticActor._0024MIC());
-			return configDataHomeTravelCharacterInfo != null && !configDataHomeTravelCharacterInfo.Tags.IsNullOrEmpty() && configDataHomeTravelCharacterInfo.Tags.Contains(_1);
+			ConfigDataHomeTravelCharacterInfo configDataHomeTravelCharacterInfo = ConfigDataLoader.Instance.GetConfigDataHomeTravelCharacterInfo(staticActor._0024IJC());
+			return configDataHomeTravelCharacterInfo != null && !configDataHomeTravelCharacterInfo.Tags.IsNullOrEmpty() && configDataHomeTravelCharacterInfo.Tags.Contains(p2);
 		});
 	}
 
-	public int SortHeros(IStaticActor _1, IStaticActor _1)
+	public int SortHeros(IStaticActor p1, IStaticActor p2)
 	{
-		int num = _1._0024MIC();
-		int num2 = _1._0024MIC();
+		int num = p1._0024IJC();
+		int num2 = p2._0024IJC();
 		HomeTravelCharacterInfo characterInfo = m_travelBuilding.GetCharacterInfo(num);
 		if (characterInfo == null)
 		{
@@ -266,8 +266,8 @@ public class TravelDispatchHeroSelectUIController : UIControllerBase
 		{
 			return -exp.CompareTo(exp2);
 		}
-		Rarity rarity = _1._0024EFC();
-		Rarity rarity2 = _1._0024EFC();
+		Rarity rarity = p1._0024aGC();
+		Rarity rarity2 = p2._0024aGC();
 		if (rarity != rarity2)
 		{
 			return -rarity.CompareTo(rarity2);
@@ -275,32 +275,32 @@ public class TravelDispatchHeroSelectUIController : UIControllerBase
 		return num.CompareTo(num2);
 	}
 
-	public TravelDispatchHeroCard FindHeroCard(int _1)
+	public TravelDispatchHeroCard FindHeroCard(int p1)
 	{
-		return HeroCards.Find((TravelDispatchHeroCard travelDispatchHeroCard) => (bool)travelDispatchHeroCard && travelDispatchHeroCard.CharId == _1);
+		return HeroCards.Find((TravelDispatchHeroCard travelDispatchHeroCard) => (bool)travelDispatchHeroCard && travelDispatchHeroCard.CharId == p1);
 	}
 
-	public void OnOpenFilterBtnClicked(UIControllerBase _1)
+	public void OnOpenFilterBtnClicked(UIControllerBase p1)
 	{
 		if (m_filterPanelState == FilterPanelState.Close || m_filterPanelState == FilterPanelState.None)
 		{
-			SetFilterPanelActive(true, true);
+			SetFilterPanelActive(p1: true, p2: true);
 		}
 		else if (m_filterPanelState == FilterPanelState.Show)
 		{
-			SetFilterPanelActive(false, true);
+			SetFilterPanelActive(p1: false, p2: true);
 		}
 	}
 
-	public void OnCloseFilterBtnClicked(UIControllerBase _1)
+	public void OnCloseFilterBtnClicked(UIControllerBase p1)
 	{
-		SetFilterPanelActive(false, true);
+		SetFilterPanelActive(p1: false, p2: true);
 	}
 
-	public void OnTagBtnClicked(UIControllerBase _1, bool _1)
+	public void OnTagBtnClicked(UIControllerBase p1, bool p2)
 	{
-		TravelFilterTagCard travelFilterTagCard = _1 as TravelFilterTagCard;
-		if (!(travelFilterTagCard == null) && _1)
+		TravelFilterTagCard travelFilterTagCard = p1 as TravelFilterTagCard;
+		if (!(travelFilterTagCard == null) && p2)
 		{
 			if (m_curFilterTag != travelFilterTagCard.Tag)
 			{
@@ -308,14 +308,14 @@ public class TravelDispatchHeroSelectUIController : UIControllerBase
 				TravelUIUtility.SetFilterTagNameText(m_txtFilterTagName, m_curFilterTag);
 				RefreshCards();
 			}
-			SetFilterPanelActive(false, true);
+			SetFilterPanelActive(p1: false, p2: true);
 		}
 	}
 
-	public void SetFilterPanelActive(bool _1, bool _1)
+	public void SetFilterPanelActive(bool p1, bool p2)
 	{
-		FilterPanelState filterPanelState = (_1 ? FilterPanelState.Show : FilterPanelState.Close);
-		if (_1)
+		FilterPanelState filterPanelState = (p1 ? FilterPanelState.Show : FilterPanelState.Close);
+		if (p2)
 		{
 			if (filterPanelState == FilterPanelState.Close && m_filterPanelState != FilterPanelState.Show)
 			{
@@ -327,10 +327,10 @@ public class TravelDispatchHeroSelectUIController : UIControllerBase
 		else
 		{
 			m_filterPanelState = filterPanelState;
-			m_filterPanelStateCtrl.SetToUIStateExtra(m_filterPanelState.ToString(), true);
-			m_filterPanelStateCtrl.gameObject.SetActiveSafely(_1);
+			m_filterPanelStateCtrl.SetToUIStateExtra(m_filterPanelState.ToString(), p2: true);
+			m_filterPanelStateCtrl.gameObject.SetActiveSafely(p1);
 		}
-		if (_1)
+		if (p1)
 		{
 			RefreshFilterTagCards();
 		}
@@ -339,7 +339,7 @@ public class TravelDispatchHeroSelectUIController : UIControllerBase
 	public TravelFilterTagCard CreateFilterTagCard()
 	{
 		TravelFilterTagCard travelFilterTagCard = GameObjectUtility.AddControllerToGameObject<TravelFilterTagCard>(GameObjectInstanteUtil.Instantiate(m_prefabFilterTagCard, m_filterLayout.transform));
-		travelFilterTagCard.Initlize("TravelFilterTagCard", _1: true);
+		travelFilterTagCard.Initlize("TravelFilterTagCard", p2: true);
 		FilterTagCards.Add(travelFilterTagCard);
 		return travelFilterTagCard;
 	}
@@ -365,14 +365,14 @@ public class TravelDispatchHeroSelectUIController : UIControllerBase
 		for (int i = 0; i < count; i++)
 		{
 			HomeTravelCharacterTagType homeTravelCharacterTagType2 = list.get_Item(i);
-			bool flag = homeTravelCharacterTagType2 == m_curFilterTag;
+			bool p = homeTravelCharacterTagType2 == m_curFilterTag;
 			TravelFilterTagCard travelFilterTagCard = (FilterTagCards.IsIndexValid(i) ? FilterTagCards.get_Item(i) : CreateFilterTagCard());
-			travelFilterTagCard.SetActive(_1: true);
-			travelFilterTagCard.Inflate(homeTravelCharacterTagType2, flag, OnTagBtnClicked, m_filterToggleGroup);
+			travelFilterTagCard.SetActive(p1: true);
+			travelFilterTagCard.Inflate(homeTravelCharacterTagType2, p, OnTagBtnClicked, m_filterToggleGroup);
 		}
 		for (int j = count; j < FilterTagCards.Count; j++)
 		{
-			FilterTagCards.get_Item(j).SetActive(_1: false);
+			FilterTagCards.get_Item(j).SetActive(p1: false);
 		}
 	}
 }

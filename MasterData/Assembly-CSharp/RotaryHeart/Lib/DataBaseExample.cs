@@ -54,34 +54,34 @@ public class DataBaseExample : ScriptableObject
 		[Range(0f, 100f)]
 		public float value;
 
-		public bool Equals(AdvancedGenericClass _1)
+		public bool Equals(AdvancedGenericClass p1)
 		{
-			if (_1 == null)
+			if (p1 == null)
 			{
 				return false;
 			}
-			if (this == _1)
+			if (this == p1)
 			{
 				return true;
 			}
-			return _1.value == value;
+			return p1.value == value;
 		}
 
-		public override bool Equals(object _1)
+		public override bool Equals(object p1)
 		{
-			if (_1 == null)
+			if (p1 == null)
 			{
 				return false;
 			}
-			if (this == _1)
+			if (this == p1)
 			{
 				return true;
 			}
-			if (_1.GetType() != typeof(AdvancedGenericClass))
+			if (p1.GetType() != typeof(AdvancedGenericClass))
 			{
 				return false;
 			}
-			return Equals((AdvancedGenericClass)_1);
+			return Equals((AdvancedGenericClass)p1);
 		}
 
 		public override int GetHashCode()

@@ -6589,6 +6589,68 @@
     "WishCardSpineScale": 100
   },
   {
+    "ID": 10679,
+    "OwnerCharId": 101115,
+    "SkinId": 625,
+    "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Monster999998_MountainsAndRivers.png@Monster999998_MountainsAndRivers",
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2034/Facilitie203401/Facilitie203401.prefab",
+    "MotionSettingPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2034/Facilitie203401/motions_Facilitie203401.asset",
+    "TargetRadius": 0.8,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "BodyType": "CharBodyType_Medium",
+    "WishCardSpineScale": 100
+  },
+  {
+    "ID": 10680,
+    "OwnerCharId": 101116,
+    "SkinId": 626,
+    "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Monster999998_MountainsAndRivers.png@Monster999998_MountainsAndRivers",
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2034/Facilitie203402/Facilitie203402.prefab",
+    "MotionSettingPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero2034/Facilitie203402/motions_Facilitie203402.asset",
+    "TargetRadius": 0.8,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "BodyType": "CharBodyType_Medium",
+    "WishCardSpineScale": 100
+  },
+  {
+    "ID": 10681,
+    "OwnerCharId": 100528,
+    "SkinId": 627,
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Monster999998_MountainsAndRivers.png@Monster999998_MountainsAndRivers",
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Facilitie25_ABS/Facilitie581067/Prefabs/Facilitie581067.prefab",
+    "TargetRadius": 0.8,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "BodyType": "CharBodyType_Medium",
+    "WishCardSpineScale": 100
+  },
+  {
+    "ID": 10682,
+    "OwnerCharId": 100529,
+    "SkinId": 628,
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Monster999998_MountainsAndRivers.png@Monster999998_MountainsAndRivers",
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Facilitie25_ABS/Facilitie581067/Prefabs/Facilitie581068.prefab",
+    "TargetRadius": 0.8,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "BodyType": "CharBodyType_Medium",
+    "WishCardSpineScale": 100
+  },
+  {
+    "ID": 10683,
+    "OwnerCharId": 100530,
+    "SkinId": 629,
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Monster999998_MountainsAndRivers.png@Monster999998_MountainsAndRivers",
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Facilitie5_ABS/Facilitie100244/Prefabs/Facilitie581071.prefab",
+    "TargetRadius": 0.8,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "BodyType": "CharBodyType_Medium",
+    "WishCardSpineScale": 100
+  },
+  {
     "ID": 10801,
     "OwnerCharId": 100801,
     "SkinId": 231,
@@ -24418,9 +24480,9 @@
       910000003
     ],
     "WishCardSpineScale": 72,
-    "NamePingYingStrKey": "ST:272542",
+    "NamePingYingStrKey": "ST:272533",
     "CVNameStrKey": "ST:72933",
-    "HeroPoetryStrKey": "ST:272543"
+    "HeroPoetryStrKey": "ST:272534"
   },
   {
     "ID": 109501,
@@ -24521,9 +24583,9 @@
       910000003
     ],
     "WishCardSpineScale": 100,
-    "NamePingYingStrKey": "ST:272542",
+    "NamePingYingStrKey": "ST:272533",
     "CVNameStrKey": "ST:72933",
-    "HeroPoetryStrKey": "ST:272543"
+    "HeroPoetryStrKey": "ST:272534"
   },
   {
     "ID": 109502,
@@ -24624,9 +24686,9 @@
       910000003
     ],
     "WishCardSpineScale": 100,
-    "NamePingYingStrKey": "ST:272542",
+    "NamePingYingStrKey": "ST:272533",
     "CVNameStrKey": "ST:72933",
-    "HeroPoetryStrKey": "ST:272543"
+    "HeroPoetryStrKey": "ST:272534"
   },
   {
     "ID": 110000,
@@ -41368,6 +41430,76 @@
     "HeroPoetryStrKey": "ST:238518"
   },
   {
+    "ID": 140102,
+    "OwnerCharId": 100140100,
+    "SkinId": 2704,
+    "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Card01_ABS/Hero1401_HeadIcon_Skin02.png@Hero1401_HeadIcon_Skin02",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero1401_Skin02_MountainsAndRivers.png@Hero1401_Skin02_MountainsAndRivers",
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero1401_Skin02_ABS/Hero1401_Skin02_Graphic_Prefab.prefab",
+    "EyesImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroEye01_ABS/Hero1401_Skin02_Eye.png@Hero1401_Skin02_Eye",
+    "NameImgPrefab": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroNamePrefab_ABS/Hero1401_Name.prefab",
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero1401_Skin02_ABS/Hero1401_Skin02.prefab",
+    "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero1401_Skin02_ABS/motions.asset",
+    "QuickFightAttkEffect": 870000001,
+    "WeaponShowType": 1,
+    "TargetRadius": 0.7,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "BodyType": "CharBodyType_Medium",
+    "PerfermanceId": 140100201,
+    "BreakPerfermanceId": 140104,
+    "ResultPerfermanceId": 140100202,
+    "GachaPerfermanceId": 140103,
+    "VoicePerfermanceId": 140105,
+    "SelectAnnounceVoice": "HO_1401_Voice_Line_Combat_Select",
+    "DefaultSkillVoice": "HO_1401_Voice_Line_Combat_Skill",
+    "SpecifySkillVoiceList": [
+      {
+        "SkillId": 61140101,
+        "Voice": "HO_1401_Voice_Line_Combat_Skill_2"
+      },
+      {
+        "SkillId": 61140111,
+        "Voice": "HO_1401_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61140112,
+        "Voice": "HO_1401_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61140121,
+        "Voice": "HO_1401_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61140122,
+        "Voice": "HO_1401_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61140140,
+        "Voice": "HO_1401_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61140141,
+        "Voice": "HO_1401_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61140142,
+        "Voice": "HO_1401_Voice_Line_Combat_CastSkill"
+      }
+    ],
+    "DodgeVoice": "HO_1401_Voice_Line_Combat_Dodge",
+    "DoubleAttackVoice": "HO_1401_Voice_Line_Combat_DoubleHit",
+    "FastAttackVoice": "HO_1401_Voice_Line_Combat_FirstHit",
+    "DefaultFormationVoice": "HO_1401_Voice_Line_Combat_Active",
+    "DivineWeaponEffectList": [
+      910000005
+    ],
+    "WishCardSpineScale": 100,
+    "NamePingYingStrKey": "ST:238515",
+    "CVNameStrKey": "ST:238516",
+    "HeroPoetryStrKey": "ST:238518"
+  },
+  {
     "ID": 140200,
     "OwnerCharId": 100140200,
     "SkinId": 2608,
@@ -48656,6 +48788,459 @@
     "HeroPoetryStrKey": "ST:269133"
   },
   {
+    "ID": 203400,
+    "OwnerCharId": 100203400,
+    "SkinId": 2698,
+    "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Card01_ABS/Hero2034_HeadIcon_Basic.png@Hero2034_HeadIcon_Basic",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero2034_MountainsAndRivers.png@Hero2034_MountainsAndRivers",
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2034_ABS/Hero2034_Graphic_Prefab.prefab",
+    "EyesImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroEye01_ABS/Hero2034_Eye.png@Hero2034_Eye",
+    "NameImgPrefab": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroNamePrefab_ABS/Hero2034_Name.prefab",
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2034_ABS/Hero2034.prefab",
+    "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2034_ABS/motions.asset",
+    "QuickFightAttkEffect": 870000001,
+    "WeaponShowType": 1,
+    "TargetRadius": 0.7,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "BodyType": "CharBodyType_Medium",
+    "PerfermanceId": 203401,
+    "BreakPerfermanceId": 203404,
+    "ResultPerfermanceId": 203402,
+    "GachaPerfermanceId": 203403,
+    "VoicePerfermanceId": 203405,
+    "HeroPainting": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroPaintingPrefab_ABS/SSR/Hero2034.prefab",
+    "SelectAnnounceVoice": "HO_2034_Voice_Line_Combat_Select",
+    "DefaultSkillVoice": "HO_2034_Voice_Line_Combat_Skill",
+    "SpecifySkillVoiceList": [
+      {
+        "SkillId": 61203490,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill_2"
+      },
+      {
+        "SkillId": 61203530,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill_3"
+      },
+      {
+        "SkillId": 61203411,
+        "Voice": "HO_2034_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203412,
+        "Voice": "HO_2034_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203431,
+        "Voice": "HO_2034_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203432,
+        "Voice": "HO_2034_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203445,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61203448,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61203454,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill"
+      }
+    ],
+    "DodgeVoice": "HO_2034_Voice_Line_Combat_Dodge",
+    "ChaseAttackVoice": "HO_2034_Voice_Line_Combat_ChaseHit",
+    "FastAttackVoice": "HO_2034_Voice_Line_Combat_FirstHit",
+    "DefaultFormationVoice": "HO_2034_Voice_Line_Combat_Active",
+    "DivineWeaponEffectList": [
+      910000003
+    ],
+    "WishCardSpineScale": 72,
+    "CharacterIDInDoor": 203500,
+    "NamePingYingStrKey": "ST:273698",
+    "CVNameStrKey": "ST:149033",
+    "HeroPoetryStrKey": "ST:274794"
+  },
+  {
+    "ID": 203401,
+    "OwnerCharId": 100203400,
+    "SkinId": 2700,
+    "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Card01_ABS/Hero2034_HeadIcon_Skin01.png@Hero2034_HeadIcon_Skin01",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero2034_Skin01_MountainsAndRivers.png@Hero2034_Skin01_MountainsAndRivers",
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2034_Skin01_ABS/Hero2034_Skin01_Graphic_Prefab.prefab",
+    "EyesImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroEye01_ABS/Hero2034_Skin01_Eye.png@Hero2034_Skin01_Eye",
+    "NameImgPrefab": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroNamePrefab_ABS/Hero2034_Name.prefab",
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2034_Skin01_ABS/Hero2034_Skin01.prefab",
+    "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2034_Skin01_ABS/motions.asset",
+    "QuickFightAttkEffect": 870000175,
+    "WeaponShowType": 1,
+    "TargetRadius": 0.7,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "BodyType": "CharBodyType_Medium",
+    "PerfermanceId": 203400101,
+    "BreakPerfermanceId": 203404,
+    "ResultPerfermanceId": 203400102,
+    "GachaPerfermanceId": 203403,
+    "VoicePerfermanceId": 203405,
+    "HeroPainting": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroPaintingPrefab_ABS/SSR/Hero2034.prefab",
+    "SelectAnnounceVoice": "HO_2034_Voice_Line_Combat_Select_2",
+    "DefaultSkillVoice": "HO_2034_Voice_Line_Combat_Skill",
+    "SpecifySkillVoiceList": [
+      {
+        "SkillId": 61203490,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill_2"
+      },
+      {
+        "SkillId": 61203530,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill_3"
+      },
+      {
+        "SkillId": 61203411,
+        "Voice": "HO_2034_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203412,
+        "Voice": "HO_2034_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203431,
+        "Voice": "HO_2034_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203432,
+        "Voice": "HO_2034_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203445,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61203448,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61203454,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill"
+      }
+    ],
+    "DodgeVoice": "HO_2034_Voice_Line_Combat_Dodge",
+    "ChaseAttackVoice": "HO_2034_Voice_Line_Combat_ChaseHit",
+    "FastAttackVoice": "HO_2034_Voice_Line_Combat_FirstHit",
+    "DefaultFormationVoice": "HO_2034_Voice_Line_Combat_Active_2",
+    "DivineWeaponEffectList": [
+      910000003
+    ],
+    "WishCardSpineScale": 72,
+    "CharacterIDInDoor": 203501,
+    "NamePingYingStrKey": "ST:273698",
+    "CVNameStrKey": "ST:149033",
+    "HeroPoetryStrKey": "ST:274794"
+  },
+  {
+    "ID": 203500,
+    "OwnerCharId": 100203500,
+    "SkinId": 2699,
+    "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Card01_ABS/Hero2034_HeadIcon_Basic.png@Hero2034_HeadIcon_Basic",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero2034_MountainsAndRivers.png@Hero2034_MountainsAndRivers",
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2034_ABS/Hero2034_Graphic_Prefab.prefab",
+    "EyesImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroEye01_ABS/Hero2034_Eye.png@Hero2034_Eye",
+    "NameImgPrefab": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroNamePrefab_ABS/Hero2034_Name.prefab",
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2035_ABS/Hero2035.prefab",
+    "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2035_ABS/motions.asset",
+    "QuickFightAttkEffect": 870000001,
+    "TargetRadius": 0.7,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "BodyType": "CharBodyType_Medium",
+    "PerfermanceId": 203401,
+    "BreakPerfermanceId": 203404,
+    "ResultPerfermanceId": 203402,
+    "GachaPerfermanceId": 203403,
+    "VoicePerfermanceId": 203405,
+    "HeroPainting": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroPaintingPrefab_ABS/SSR/Hero2034.prefab",
+    "SelectAnnounceVoice": "HO_2034_Voice_Line_Combat_Select",
+    "DefaultSkillVoice": "HO_2034_Voice_Line_Combat_Skill",
+    "SpecifySkillVoiceList": [
+      {
+        "SkillId": 61203490,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill_2"
+      },
+      {
+        "SkillId": 61203530,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill_3"
+      },
+      {
+        "SkillId": 61203411,
+        "Voice": "HO_2034_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203412,
+        "Voice": "HO_2034_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203431,
+        "Voice": "HO_2034_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203432,
+        "Voice": "HO_2034_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203445,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61203448,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61203454,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill"
+      }
+    ],
+    "DodgeVoice": "HO_2034_Voice_Line_Combat_Dodge",
+    "ChaseAttackVoice": "HO_2034_Voice_Line_Combat_ChaseHit",
+    "FastAttackVoice": "HO_2034_Voice_Line_Combat_FirstHit",
+    "DefaultFormationVoice": "HO_2034_Voice_Line_Combat_Active",
+    "DivineWeaponEffectList": [
+      910000003
+    ],
+    "WishCardSpineScale": 72,
+    "NamePingYingStrKey": "ST:273698",
+    "CVNameStrKey": "ST:149033",
+    "HeroPoetryStrKey": "ST:274794"
+  },
+  {
+    "ID": 203501,
+    "SkinId": 2701,
+    "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Card01_ABS/Hero2034_HeadIcon_Skin01.png@Hero2034_HeadIcon_Skin01",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero2034_Skin01_MountainsAndRivers.png@Hero2034_Skin01_MountainsAndRivers",
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2034_Skin01_ABS/Hero2034_Skin01_Graphic_Prefab.prefab",
+    "EyesImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroEye01_ABS/Hero2034_Skin01_Eye.png@Hero2034_Skin01_Eye",
+    "NameImgPrefab": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroNamePrefab_ABS/Hero2034_Name.prefab",
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2035_Skin01_ABS/Hero2035_Skin01.prefab",
+    "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2035_Skin01_ABS/motions.asset",
+    "QuickFightAttkEffect": 870000175,
+    "TargetRadius": 0.7,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "BodyType": "CharBodyType_Medium",
+    "PerfermanceId": 203400101,
+    "BreakPerfermanceId": 203404,
+    "ResultPerfermanceId": 203400102,
+    "GachaPerfermanceId": 203403,
+    "VoicePerfermanceId": 203405,
+    "HeroPainting": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroPaintingPrefab_ABS/SSR/Hero2034.prefab",
+    "SelectAnnounceVoice": "HO_2034_Voice_Line_Combat_Select_2",
+    "DefaultSkillVoice": "HO_2034_Voice_Line_Combat_Skill",
+    "SpecifySkillVoiceList": [
+      {
+        "SkillId": 61203490,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill_2"
+      },
+      {
+        "SkillId": 61203530,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill_3"
+      },
+      {
+        "SkillId": 61203411,
+        "Voice": "HO_2034_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203412,
+        "Voice": "HO_2034_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203431,
+        "Voice": "HO_2034_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203432,
+        "Voice": "HO_2034_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203445,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61203448,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61203454,
+        "Voice": "HO_2034_Voice_Line_Combat_CastSkill"
+      }
+    ],
+    "DodgeVoice": "HO_2034_Voice_Line_Combat_Dodge",
+    "ChaseAttackVoice": "HO_2034_Voice_Line_Combat_ChaseHit",
+    "FastAttackVoice": "HO_2034_Voice_Line_Combat_FirstHit",
+    "DefaultFormationVoice": "HO_2034_Voice_Line_Combat_Active_2",
+    "DivineWeaponEffectList": [
+      910000003
+    ],
+    "WishCardSpineScale": 72,
+    "NamePingYingStrKey": "ST:273698",
+    "CVNameStrKey": "ST:149033",
+    "HeroPoetryStrKey": "ST:274794"
+  },
+  {
+    "ID": 203600,
+    "OwnerCharId": 100203600,
+    "SkinId": 2702,
+    "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Card01_ABS/Hero2036_HeadIcon_Basic.png@Hero2036_HeadIcon_Basic",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero2036_MountainsAndRivers.png@Hero2036_MountainsAndRivers",
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2036_ABS/Hero2036_Graphic_Prefab.prefab",
+    "EyesImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroEye01_ABS/Hero2036_Eye.png@Hero2036_Eye",
+    "NameImgPrefab": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroNamePrefab_ABS/Hero2036_Name.prefab",
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2036_ABS/Hero2036.prefab",
+    "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2036_ABS/motions.asset",
+    "QuickFightAttkEffect": 870000001,
+    "WeaponShowType": 1,
+    "TargetRadius": 0.7,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "BodyType": "CharBodyType_Medium",
+    "PerfermanceId": 203601,
+    "BreakPerfermanceId": 203604,
+    "ResultPerfermanceId": 203602,
+    "GachaPerfermanceId": 203603,
+    "VoicePerfermanceId": 203605,
+    "HeroPainting": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroPaintingPrefab_ABS/SSR/Hero2036.prefab",
+    "SelectAnnounceVoice": "HO_2036_Voice_Line_Combat_Select",
+    "DefaultSkillVoice": "HO_2036_Voice_Line_Combat_Skill",
+    "SpecifySkillVoiceList": [
+      {
+        "SkillId": 61203640,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61203641,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61203642,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61203621,
+        "Voice": "HO_2036_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203622,
+        "Voice": "HO_2036_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203631,
+        "Voice": "HO_2036_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203632,
+        "Voice": "HO_2036_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203691,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill_3"
+      },
+      {
+        "SkillId": 61203692,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill_5"
+      },
+      {
+        "SkillId": 61203693,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill_6"
+      }
+    ],
+    "FastAttackVoice": "HO_2036_Voice_Line_Combat_FirstHit",
+    "DefaultFormationVoice": "HO_2036_Voice_Line_Combat_Active",
+    "DivineWeaponEffectList": [
+      900100001
+    ],
+    "WishCardSpineScale": 72,
+    "NamePingYingStrKey": "ST:274792",
+    "CVNameStrKey": "ST:274793",
+    "HeroPoetryStrKey": "ST:274795"
+  },
+  {
+    "ID": 203601,
+    "OwnerCharId": 100203600,
+    "SkinId": 2703,
+    "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Card01_ABS/Hero2036_HeadIcon_Skin01.png@Hero2036_HeadIcon_Skin01",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero2036_Skin01_MountainsAndRivers.png@Hero2036_Skin01_MountainsAndRivers",
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2036_Skin01_ABS/Hero2036_Skin01_Graphic_Prefab.prefab",
+    "EyesImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroEye01_ABS/Hero2036_Skin01_Eye.png@Hero2036_Skin01_Eye",
+    "NameImgPrefab": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroNamePrefab_ABS/Hero2036_Name.prefab",
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2036_Skin01_ABS/Hero2036_Skin01.prefab",
+    "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2036_Skin01_ABS/motions.asset",
+    "QuickFightAttkEffect": 870000176,
+    "WeaponShowType": 1,
+    "TargetRadius": 0.7,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "BodyType": "CharBodyType_Medium",
+    "PerfermanceId": 203600101,
+    "BreakPerfermanceId": 203604,
+    "ResultPerfermanceId": 203600102,
+    "GachaPerfermanceId": 203603,
+    "VoicePerfermanceId": 203605,
+    "HeroPainting": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroPaintingPrefab_ABS/SSR/Hero2036.prefab",
+    "SelectAnnounceVoice": "HO_2036_Voice_Line_Combat_Select_2",
+    "DefaultSkillVoice": "HO_2036_Voice_Line_Combat_Skill",
+    "SpecifySkillVoiceList": [
+      {
+        "SkillId": 61203640,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61203641,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61203642,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61203621,
+        "Voice": "HO_2036_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203622,
+        "Voice": "HO_2036_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203631,
+        "Voice": "HO_2036_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203632,
+        "Voice": "HO_2036_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203691,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill_3"
+      },
+      {
+        "SkillId": 61203692,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill_5"
+      },
+      {
+        "SkillId": 61203693,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill_6"
+      }
+    ],
+    "FastAttackVoice": "HO_2036_Voice_Line_Combat_FirstHit",
+    "DefaultFormationVoice": "HO_2036_Voice_Line_Combat_Active_2",
+    "DivineWeaponEffectList": [
+      900100002
+    ],
+    "WishCardSpineScale": 100,
+    "NamePingYingStrKey": "ST:274792",
+    "CVNameStrKey": "ST:274793",
+    "HeroPoetryStrKey": "ST:274795"
+  },
+  {
     "ID": 250000,
     "OwnerCharId": 100250000,
     "SkinId": 5994,
@@ -52675,6 +53260,39 @@
     "WishCardSpineScale": 100
   },
   {
+    "ID": 2215501,
+    "OwnerCharId": 100203490,
+    "SkinId": 5628,
+    "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Card01_ABS/Monster221550_HeadIcon_Basic.png@Monster221550_HeadIcon_Basic",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Head_ABS/Monster221550_MountainsAndRivers.png@Monster221550_MountainsAndRivers",
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
+    "EyesImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroEye01_ABS/Monster221550_Eye.png@Monster221550_Eye",
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2034_ABS/Monster221550.prefab",
+    "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2034_ABS/motions_221550.asset",
+    "QuickFightAttkEffect": 870000001,
+    "TargetRadius": 0.8,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "BodyType": "CharBodyType_Medium",
+    "WishCardSpineScale": 100
+  },
+  {
+    "ID": 2215502,
+    "SkinId": 5629,
+    "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Card01_ABS/Monster221550_HeadIcon_Basic.png@Monster221550_HeadIcon_Basic",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Head_ABS/Monster221550_MountainsAndRivers.png@Monster221550_MountainsAndRivers",
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
+    "EyesImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroEye01_ABS/Monster221550_Eye.png@Monster221550_Eye",
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2034_Skin01_ABS/Monster221550_Skin01.prefab",
+    "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2034_Skin01_ABS/motions_221550_Skin01.asset",
+    "QuickFightAttkEffect": 870000001,
+    "TargetRadius": 0.8,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "BodyType": "CharBodyType_Medium",
+    "WishCardSpineScale": 100
+  },
+  {
     "ID": 2220000,
     "OwnerCharId": 122200001,
     "SkinId": 5085,
@@ -55902,6 +56520,23 @@
     "WishCardSpineScale": 100
   },
   {
+    "ID": 2425000,
+    "OwnerCharId": 100122343,
+    "SkinId": 6091,
+    "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Card01_ABS/Boss241700_HeadIcon_Basic.png@Boss241700_HeadIcon_Basic",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Head_ABS/MonsterCommon_MountainsAndRivers.png@MonsterCommon_MountainsAndRivers",
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Boss/Boss241700_ABS/Boss241700_Graphic_Prefab.prefab",
+    "EyesImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroEye01_ABS/Boss241700_Eye.png@Boss241700_Eye",
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Boss/Boss241700_ABS/Boss242500.prefab",
+    "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Boss/Boss241700_ABS/motions.asset",
+    "QuickFightAttkEffect": 870000000,
+    "TargetRadius": 0.8,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.5,
+    "BodyType": "CharBodyType_Medium",
+    "WishCardSpineScale": 100
+  },
+  {
     "ID": 2499999,
     "OwnerCharId": 124020051,
     "SkinId": 5143,
@@ -56507,7 +57142,7 @@
     "OwnerCharId": 131010021,
     "SkinId": 5165,
     "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Card_ABS/Monster310100_HeadIcon_Basic.png@Monster310100_HeadIcon_Basic",
-    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Head_ABS/MonsterCommon_MountainsAndRivers.png@MonsterCommon_MountainsAndRivers",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Monster310100_MountainsAndRivers.png@Monster310100_MountainsAndRivers",
     "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster310100_ABS/Monster310100_Graphic_Prefab.prefab",
     "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Monster/Monster310100_ABS/Monster310100.prefab",
     "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Monster/Monster310100_ABS/motions.asset",
@@ -56527,7 +57162,7 @@
     "OwnerCharId": 131010031,
     "SkinId": 5166,
     "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Card_ABS/Monster310100_HeadIcon_Basic.png@Monster310100_HeadIcon_Basic",
-    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Head_ABS/MonsterCommon_MountainsAndRivers.png@MonsterCommon_MountainsAndRivers",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Monster310100_MountainsAndRivers.png@Monster310100_MountainsAndRivers",
     "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster310100_ABS/Monster310100_Graphic_Prefab.prefab",
     "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Monster/Monster310100_ABS/Monster310100.prefab",
     "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Monster/Monster310100_ABS/motions.asset",
@@ -59672,7 +60307,7 @@
     "OwnerCharId": 131080551,
     "SkinId": 5305,
     "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Card_ABS/Monster310802_HeadIcon_Basic.png@Monster310802_HeadIcon_Basic",
-    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Head_ABS/MonsterCommon_MountainsAndRivers.png@MonsterCommon_MountainsAndRivers",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Head_ABS/Monster310802_MountainsAndRivers.png@Monster310802_MountainsAndRivers",
     "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster310802_ABS/Monster310802_Graphic_Prefab.prefab",
     "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Monster/Monster310804_ABS/Monster310805.prefab",
     "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Monster/Monster310804_ABS/motions.asset",
@@ -59692,7 +60327,7 @@
     "OwnerCharId": 131080601,
     "SkinId": 5306,
     "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Card_ABS/Monster310802_HeadIcon_Basic.png@Monster310802_HeadIcon_Basic",
-    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Head_ABS/MonsterCommon_MountainsAndRivers.png@MonsterCommon_MountainsAndRivers",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Head_ABS/Monster310802_MountainsAndRivers.png@Monster310802_MountainsAndRivers",
     "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster310802_ABS/Monster310802_Graphic_Prefab.prefab",
     "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Monster/Monster310806_ABS/Monster310806.prefab",
     "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Monster/Monster310806_ABS/motions.asset",
@@ -62254,7 +62889,7 @@
     "OwnerCharId": 131115000,
     "SkinId": 5551,
     "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Card01_ABS/Monster311150_HeadIcon_Basic.png@Monster311150_HeadIcon_Basic",
-    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Head_ABS/MonsterCommon_MountainsAndRivers.png@MonsterCommon_MountainsAndRivers",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Monster311150_MountainsAndRivers.png@Monster311150_MountainsAndRivers",
     "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster311150_ABS/Monster311150_Graphic_Prefab.prefab",
     "EyesImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroEye01_ABS/Monster311150_Eye.png@Monster311150_Eye",
     "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Npc/Monster311150_ABS/Monster311150.prefab",
@@ -63274,6 +63909,135 @@
     "TargetRadius": 0.8,
     "MoveSpeedRatio": 1.0,
     "EfxScale": 1.0,
+    "WishCardSpineScale": 100
+  },
+  {
+    "ID": 3112650,
+    "WorldMapAngle": -40,
+    "OwnerCharId": 131126500,
+    "SkinId": 5627,
+    "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Card01_ABS/Monster311265_HeadIcon_Basic.png@Monster311265_HeadIcon_Basic",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Monster311265_MountainsAndRivers.png@Monster311265_MountainsAndRivers",
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster311265_ABS/Monster311265_Graphic_Prefab.prefab",
+    "EyesImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroEye01_ABS/Monster311265_Eye.png@Monster311265_Eye",
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Npc/Monster311265_ABS/Monster311265.prefab",
+    "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Npc/Monster311265_ABS/motions.asset",
+    "QuickFightAttkEffect": 870000001,
+    "TargetRadius": 0.8,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "WishCardSpineScale": 100
+  },
+  {
+    "ID": 3112660,
+    "OwnerCharId": 131126600,
+    "SkinId": 6093,
+    "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Card01_ABS/Boss241700_HeadIcon_Basic.png@Boss241700_HeadIcon_Basic",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Head_ABS/MonsterCommon_MountainsAndRivers.png@MonsterCommon_MountainsAndRivers",
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
+    "EyesImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/HeroEye_ABS/Monster999999_Eye.png@Monster999999_Eye",
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Monster/Monster311240_ABS/Monster311266.prefab",
+    "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Monster/Monster311240_ABS/motions.asset",
+    "QuickFightAttkEffect": 870000004,
+    "TargetRadius": 0.8,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "BodyType": "CharBodyType_Medium",
+    "ExtraTargetDistance": 1,
+    "WishCardSpineScale": 100
+  },
+  {
+    "ID": 3112671,
+    "SkinId": 6092,
+    "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Card01_ABS/Hero2036_HeadIcon_Basic.png@Hero2036_HeadIcon_Basic",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Head01_ABS/Hero2036_MountainsAndRivers.png@Hero2036_MountainsAndRivers",
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Hero/Hero2036_ABS/Hero2036_Graphic_Prefab.prefab",
+    "EyesImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroEye01_ABS/Hero2036_Eye.png@Hero2036_Eye",
+    "NameImgPrefab": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroNamePrefab_ABS/Hero2036_Name.prefab",
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2036_ABS/Monster311267.prefab",
+    "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Hero/Hero2036_ABS/motions.asset",
+    "QuickFightAttkEffect": 870000001,
+    "WeaponShowType": 1,
+    "TargetRadius": 0.7,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "BodyType": "CharBodyType_Medium",
+    "PerfermanceId": 203601,
+    "BreakPerfermanceId": 203604,
+    "ResultPerfermanceId": 203602,
+    "GachaPerfermanceId": 203603,
+    "VoicePerfermanceId": 203605,
+    "HeroPainting": "Assets/GameProject/RuntimeAssets/UI/UIPrefab/HeroPaintingPrefab_ABS/SSR/Hero2036.prefab",
+    "SelectAnnounceVoice": "HO_2036_Voice_Line_Combat_Select",
+    "DefaultSkillVoice": "HO_2036_Voice_Line_Combat_Skill",
+    "SpecifySkillVoiceList": [
+      {
+        "SkillId": 61203640,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61203641,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61203642,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill"
+      },
+      {
+        "SkillId": 61203621,
+        "Voice": "HO_2036_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203622,
+        "Voice": "HO_2036_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203631,
+        "Voice": "HO_2036_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203632,
+        "Voice": "HO_2036_Voice_Line_Combat_Skill_3C"
+      },
+      {
+        "SkillId": 61203691,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill_3"
+      },
+      {
+        "SkillId": 61203692,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill_5"
+      },
+      {
+        "SkillId": 61203693,
+        "Voice": "HO_2036_Voice_Line_Combat_CastSkill_6"
+      }
+    ],
+    "FastAttackVoice": "HO_2036_Voice_Line_Combat_FirstHit",
+    "DefaultFormationVoice": "HO_2036_Voice_Line_Combat_Active",
+    "DivineWeaponEffectList": [
+      900100001
+    ],
+    "WishCardSpineScale": 72,
+    "NamePingYingStrKey": "ST:274792",
+    "CVNameStrKey": "ST:274793",
+    "HeroPoetryStrKey": "ST:274795"
+  },
+  {
+    "ID": 3112720,
+    "OwnerCharId": 131127200,
+    "SkinId": 6094,
+    "Head": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Card01_ABS/Boss241700_HeadIcon_Basic.png@Boss241700_HeadIcon_Basic",
+    "CircleHead": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Head_ABS/MonsterCommon_MountainsAndRivers.png@MonsterCommon_MountainsAndRivers",
+    "Spine": "Assets/GameProject/RuntimeAssets/Spine/Monster/Monster999999_ABS/Monster999999_Graphic_Prefab.prefab",
+    "EyesImage": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/HeroEye_ABS/Monster999999_Eye.png@Monster999999_Eye",
+    "ResPath": "Assets/GameProject/RuntimeAssets/Characters/Monster/Monster311240_ABS/Monster311272.prefab",
+    "MotionSettingPath": "Assets/GameProject/RuntimeAssets/Characters/Monster/Monster311240_ABS/motions.asset",
+    "QuickFightAttkEffect": 870000004,
+    "TargetRadius": 0.8,
+    "MoveSpeedRatio": 1.0,
+    "EfxScale": 1.0,
+    "BodyType": "CharBodyType_Medium",
+    "ExtraTargetDistance": 1,
     "WishCardSpineScale": 100
   },
   {

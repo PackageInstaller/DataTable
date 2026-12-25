@@ -11,19 +11,19 @@ public class ActorBufActiveCondBufCategoryCountCompare : ActorBufActiveCondBase
 
 	private readonly int _0024xg;
 
-	public ActorBufActiveCondBufCategoryCountCompare(ConfigDataActorBufActiveCondInfo _1)
-		: base(_1)
+	public ActorBufActiveCondBufCategoryCountCompare(ConfigDataActorBufActiveCondInfo p1)
+		: base(p1)
 	{
-		_0024wg = _1.CondParam1;
-		_0024Wg = _1.CondParam2;
-		_0024xg = _1.CondParam3;
+		_0024wg = p1.CondParam1;
+		_0024Wg = p1.CondParam2;
+		_0024xg = p1.CondParam3;
 	}
 
-	public override bool _0024EkC(ActorBufBase _1)
+	public override bool _0024clC(ActorBufBase p1)
 	{
-		BattleActorChar battleActorChar = _1._0024al();
-		int num = battleActorChar._0024DGC(_0024wg);
-		int num2 = battleActorChar._0024DGC(_0024Wg);
-		return PropertyCompare._0024mf(_0024xg, num, num2);
+		BattleActorChar battleActorChar = p1._0024al();
+		int p2 = battleActorChar._0024ZhC(_0024wg);
+		int p3 = battleActorChar._0024ZhC(_0024Wg);
+		return PropertyCompare._0024mf(_0024xg, p2, p3);
 	}
 }

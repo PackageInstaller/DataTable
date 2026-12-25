@@ -1,0 +1,37 @@
+using BlackJack.BJFramework.Runtime;
+using BlackJack.ProjectU.PlayerContext;
+using BlackJack.ProjectU.Utility;
+
+namespace BlackJack.ProjectU.UI;
+
+public class SouShenPvpStartCancelMatchNetTask : NetWorkTaskBase
+{
+	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
+
+	protected override bool StartNetWorking()
+	{
+		return m_playerContext.SendSouShenPVPCancelMatchingReq();
+	}
+
+	protected override void RegisterNetworkEvent()
+	{
+		base.RegisterNetworkEvent();
+		m_playerContext.EventOnSouShenPvPCancelMatchingAck += OnAck;
+	}
+
+	protected override void UnregisterNetworkEvent()
+	{
+		base.UnregisterNetworkEvent();
+		m_playerContext.EventOnSouShenPvPCancelMatchingAck -= OnAck;
+	}
+
+	private void OnAck(int p1)
+	{
+		Result = p1;
+		if (Result != 0)
+		{
+			CommonUtility.ShowErrorCodeStringInfo(Result);
+		}
+		OnTransactionComplete();
+	}
+}

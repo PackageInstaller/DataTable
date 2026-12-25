@@ -54,12 +54,12 @@ public sealed class ProShareBookPictureAlbumInfo : IMessage<ProShareBookPictureA
 	}
 
 	[DebuggerNonUserCode]
-	public ProShareBookPictureAlbumInfo(ProShareBookPictureAlbumInfo _1)
+	public ProShareBookPictureAlbumInfo(ProShareBookPictureAlbumInfo p1)
 		: this()
 	{
-		id_ = _1.id_;
-		UnlockedActivitys_ = _1.UnlockedActivitys_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		id_ = p1.id_;
+		UnlockedActivitys_ = p1.UnlockedActivitys_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProShareBookPictureAlbumInfo : IMessage<ProShareBookPictureA
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProShareBookPictureAlbumInfo);
+		return Equals(p1 as ProShareBookPictureAlbumInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProShareBookPictureAlbumInfo _1)
+	public bool Equals(ProShareBookPictureAlbumInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (id != _1.id)
+		if (id != p1.id)
 		{
 			return false;
 		}
-		if (!UnlockedActivitys.Equals(_1.UnlockedActivitys))
+		if (!UnlockedActivitys.Equals(p1.UnlockedActivitys))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProShareBookPictureAlbumInfo : IMessage<ProShareBookPictureA
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (id != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(id);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(id);
 		}
-		UnlockedActivitys_.WriteTo(_1, _map_UnlockedActivitys_codec);
+		UnlockedActivitys_.WriteTo(p1, _map_UnlockedActivitys_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProShareBookPictureAlbumInfo : IMessage<ProShareBookPictureA
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProShareBookPictureAlbumInfo _1)
+	public void MergeFrom(ProShareBookPictureAlbumInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.id != 0)
+			if (p1.id != 0)
 			{
-				id = _1.id;
+				id = p1.id;
 			}
-			UnlockedActivitys_.Add(_1.UnlockedActivitys_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			UnlockedActivitys_.Add(p1.UnlockedActivitys_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				id = _1.ReadInt32();
+				id = p1.ReadInt32();
 				break;
 			case 18u:
-				UnlockedActivitys_.AddEntriesFrom(_1, _map_UnlockedActivitys_codec);
+				UnlockedActivitys_.AddEntriesFrom(p1, _map_UnlockedActivitys_codec);
 				break;
 			}
 		}

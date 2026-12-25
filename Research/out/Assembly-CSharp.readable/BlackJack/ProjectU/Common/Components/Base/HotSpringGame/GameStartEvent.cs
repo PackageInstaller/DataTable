@@ -1,0 +1,5 @@
+namespace BlackJack.ProjectU.Common.Components.Base.HotSpringGame;
+
+public class GameStartEvent : Event
+{
+}

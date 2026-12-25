@@ -46,7 +46,7 @@ public class LTBFPanelGiftUIController : LTBFPanelBaseUIController
 	{
 		base.OnBindFiledsCompleted();
 		m_itemPool.Setup(m_giftItemProto, m_giftItemsRoot);
-		m_giftItemProto.SetActiveSafely(_1: false);
+		m_giftItemProto.SetActiveSafely(p2: false);
 		m_dotPool.Setup(m_dotProto.gameObject, m_dotRoot);
 		m_leftBtn.AddClickListener(() =>
 		{
@@ -58,37 +58,37 @@ public class LTBFPanelGiftUIController : LTBFPanelBaseUIController
 		});
 	}
 
-	public static void UpdateRedPoint(ConfigDataBackFlowActivity _1, bool _1 = false)
+	public static void UpdateRedPoint(ConfigDataBackFlowActivity p1, bool p2 = false)
 	{
-		int _2;
-		if (_1)
+		int p3;
+		if (p2)
 		{
-			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, _1.ID);
-			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, _1.ID, _1.BackFlowID);
-			Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 0, _1.ID);
+			GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, p1.ID);
+			GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, p1.ID, p1.BackFlowID);
+			Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 0, p1.ID);
 		}
-		else if (!GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, _1.ID, out _2) || _2 != _1.BackFlowID)
+		else if (!GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_LongTimeBackFlowActivity, p1.ID, out p3) || p3 != p1.BackFlowID)
 		{
-			Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 1, _1.ID);
+			Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 1, p1.ID);
 		}
 		else
 		{
-			Singleton<RedPointSystem>.Instance._0024rpb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 0, _1.ID);
+			Singleton<RedPointSystem>.Instance._0024YPb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, 0, p1.ID);
 		}
 	}
 
-	public override void UpdatePanel(ConfigDataBackFlowActivity _1, bool _1)
+	public override void UpdatePanel(ConfigDataBackFlowActivity p1, bool p2)
 	{
-		base.UpdatePanel(_1, _1);
-		UpdateRedPoint(_1, _1: true);
+		base.UpdatePanel(p1, p2);
+		UpdateRedPoint(p1, p2: true);
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		m_itemdts.Clear();
-		foreach (ActivityParam operationalActivityParm in _1.OperationalActivityParms)
+		foreach (ActivityParam operationalActivityParm in p1.OperationalActivityParms)
 		{
 			ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(operationalActivityParm.P1);
-			if (GameStaticVar.gamePlayer._0024lxd(configDataGiftStoreItemInfo) && GameDoPay.CheckGoods(configDataGiftStoreItemInfo.CommodityID))
+			if (GameStaticVar.gamePlayer._0024nyd(configDataGiftStoreItemInfo) && GameDoPay.CheckGoods(configDataGiftStoreItemInfo.CommodityID))
 			{
-				GiftStoreItem giftStoreItem = GameStaticVar.gamePlayer._0024lzD(configDataGiftStoreItemInfo.ID);
+				GiftStoreItem giftStoreItem = GameStaticVar.gamePlayer._0024nae(configDataGiftStoreItemInfo.ID);
 				if (StoreGiftPanel.IsValidGiftGood(configDataGiftStoreItemInfo, giftStoreItem, currServerTime))
 				{
 					m_itemdts.Add(new GiftWareItemData
@@ -100,7 +100,7 @@ public class LTBFPanelGiftUIController : LTBFPanelBaseUIController
 			}
 		}
 		m_itemdts = m_itemdts.OrderBy((GiftWareItemData giftWareItemData) => giftWareItemData.SellOut).ToList();
-		if (_1)
+		if (p2)
 		{
 			m_currentPage = 0;
 		}
@@ -108,15 +108,15 @@ public class LTBFPanelGiftUIController : LTBFPanelBaseUIController
 		FillContent(m_itemdts, m_currentPage);
 	}
 
-	private void FillContent(List<GiftWareItemData> _1, int _1 = 0)
+	private void FillContent(List<GiftWareItemData> p1, int p2 = 0)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("itemDataList is null!");
 			return;
 		}
 		m_itemPool.Deactive();
-		foreach (GiftWareItemData item in _1.Skip(_1 * m_giftContPerPage).Take(m_giftContPerPage))
+		foreach (GiftWareItemData item in p1.Skip(p2 * m_giftContPerPage).Take(m_giftContPerPage))
 		{
 			LongTimeBackFlowStoreGiftWareItem longTimeBackFlowStoreGiftWareItem = m_itemPool.Allocate();
 			longTimeBackFlowStoreGiftWareItem.BuyOperation = OnBuyGiftGoods;
@@ -124,29 +124,29 @@ public class LTBFPanelGiftUIController : LTBFPanelBaseUIController
 		}
 	}
 
-	private void FillNavigate(int _1 = 0)
+	private void FillNavigate(int p1 = 0)
 	{
 		int num = (int)Math.Ceiling(1f * (float)m_itemdts.Count / (float)m_giftContPerPage);
 		m_dotPool.Deactive();
 		for (int i = 0; i < num; i++)
 		{
-			m_dotPool.Allocate().SetToUIStateExtra((i == _1) ? "Light" : "Dark");
+			m_dotPool.Allocate().SetToUIStateExtra((i == p1) ? "Light" : "Dark");
 		}
 	}
 
-	private void OnPageChange(int _1)
+	private void OnPageChange(int p1)
 	{
 		int num = (int)Math.Ceiling(1f * (float)m_itemdts.Count / (float)m_giftContPerPage);
-		m_currentPage = Math.Max(0, Math.Min(m_currentPage + _1, num - 1));
+		m_currentPage = Math.Max(0, Math.Min(m_currentPage + p1, num - 1));
 		FillContent(m_itemdts, m_currentPage);
 		FillNavigate(m_currentPage);
 	}
 
-	private void OnBuyGiftGoods(StoreGiftWareItem _1)
+	private void OnBuyGiftGoods(StoreGiftWareItem p1)
 	{
 		if (ActionOnGiftItemClick != null)
 		{
-			ActionOnGiftItemClick(_1);
+			ActionOnGiftItemClick(p1);
 		}
 	}
 }

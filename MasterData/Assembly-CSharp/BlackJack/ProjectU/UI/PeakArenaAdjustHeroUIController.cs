@@ -43,13 +43,13 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_heroPrefab.SetActiveSafely(_1: false);
+		m_heroPrefab.SetActiveSafely(p2: false);
 	}
 
 	public void AutoActionOnAdjustHeroTimeOut()
 	{
 		Debug.Log("在这里处理队伍调整超时");
-		if (!CanAction(_1: false))
+		if (!CanAction(p1: false))
 		{
 			return;
 		}
@@ -86,7 +86,7 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 			RefreshTeamList();
 			RefreshSpareList();
 			ShowDialogIfSpareTeamEmpty();
-			m_rootStateCtrl.SetToUIStateExtra("Show", false, false);
+			m_rootStateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
 		}
 		else if (m_msgBoxId != 0)
 		{
@@ -95,9 +95,9 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 		}
 	}
 
-	public void RefreshOnActionDone(PeakArenaStage _1)
+	public void RefreshOnActionDone(PeakArenaStage p1)
 	{
-		if (_1 == PeakArenaStage.AdjustHero)
+		if (p1 == PeakArenaStage.AdjustHero)
 		{
 			bool flag = m_tempSelectTeamHeroId > 0;
 			bool flag2 = m_tempSelectSpareHeroId > 0;
@@ -133,13 +133,13 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 			{
 				PeakArenaHeroUIData peakArenaHeroUIData = m_teamHeros.get_Item(i);
 				peakArenaHeroUIData.isUIShowPickSelect = peakArenaHeroUIData.heroData.heroId == m_tempSelectTeamHeroId;
-				m_teamHeroUIList.get_Item(i).SetActiveSafely(_1: true);
+				m_teamHeroUIList.get_Item(i).SetActiveSafely(p2: true);
 				m_teamHeroUIList.get_Item(i).EventOnHeroClick = OnTeamHeroClick;
 				m_teamHeroUIList.get_Item(i).RefreshHero(peakArenaHeroUIData);
 			}
 			else
 			{
-				m_teamHeroUIList.get_Item(i).SetActiveSafely(_1: false);
+				m_teamHeroUIList.get_Item(i).SetActiveSafely(p2: false);
 				m_teamHeroUIList.get_Item(i).EventOnHeroClick = null;
 			}
 		}
@@ -160,13 +160,13 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 			{
 				PeakArenaHeroUIData peakArenaHeroUIData = m_spareHeros.get_Item(j);
 				peakArenaHeroUIData.isUIShowPickSelect = peakArenaHeroUIData.heroData.heroId == m_tempSelectSpareHeroId;
-				m_spareHeroUIList.get_Item(j).SetActiveSafely(_1: true);
+				m_spareHeroUIList.get_Item(j).SetActiveSafely(p2: true);
 				m_spareHeroUIList.get_Item(j).RefreshSpare(peakArenaHeroUIData);
 				m_spareHeroUIList.get_Item(j).EventOnHeroClick = OnSpareHeroClick;
 			}
 			else
 			{
-				m_spareHeroUIList.get_Item(j).SetActiveSafely(_1: true);
+				m_spareHeroUIList.get_Item(j).SetActiveSafely(p2: true);
 				m_spareHeroUIList.get_Item(j).EventOnHeroClick = null;
 				m_spareHeroUIList.get_Item(j).RefreshSpare(null);
 			}
@@ -183,9 +183,9 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 
 	private void ShowDialogIfSpareTeamEmpty()
 	{
-		if (CanAction(_1: false) && m_spareHeros.Count == 0)
+		if (CanAction(p1: false) && m_spareHeros.Count == 0)
 		{
-			m_msgBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_NoNeedAdjustHero), OnDialogEmptySpareTeamOkCallback);
+			m_msgBoxId = MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_NoNeedAdjustHero), OnDialogEmptySpareTeamOkCallback);
 		}
 	}
 
@@ -195,7 +195,7 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 		{
 			return;
 		}
-		m_msgBoxId = MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_StringTable_ConfirmAdjustHero), () =>
+		m_msgBoxId = MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_StringTable_ConfirmAdjustHero), () =>
 		{
 			m_msgBoxId = 0;
 			if (Singleton<PeakArenaManager>.HasInstance)
@@ -223,7 +223,7 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 	private void OnDialogEmptySpareTeamOkCallback()
 	{
 		m_msgBoxId = 0;
-		if (Singleton<PeakArenaManager>.HasInstance && CanAction(_1: false))
+		if (Singleton<PeakArenaManager>.HasInstance && CanAction(p1: false))
 		{
 			PeakArenaPlayerType arg = ((Singleton<PeakArenaManager>.Instance.currentProcess.myRole != PeakArenaRoleType.Blue) ? PeakArenaPlayerType.Red : PeakArenaPlayerType.Blue);
 			if (EventOnAdjustHeroOk != null)
@@ -233,7 +233,7 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 		}
 	}
 
-	private void OnTeamHeroClick(int _1)
+	private void OnTeamHeroClick(int p1)
 	{
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		if (currentProcess.myRole == PeakArenaRoleType.Audience)
@@ -252,7 +252,7 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 				int num2 = -1;
 				for (int i = 0; i < m_teamHeros.Count; i++)
 				{
-					if (m_teamHeros.get_Item(i).heroData.heroId == _1)
+					if (m_teamHeros.get_Item(i).heroData.heroId == p1)
 					{
 						num = i;
 					}
@@ -288,7 +288,7 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 					}
 					else
 					{
-						m_tempSelectTeamHeroId = _1;
+						m_tempSelectTeamHeroId = p1;
 					}
 					if (num2 == -1)
 					{
@@ -299,20 +299,20 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 				RefreshSpareList();
 				RefreshAssistInfo();
 			}
-			else if (m_tempSelectTeamHeroId == _1)
+			else if (m_tempSelectTeamHeroId == p1)
 			{
 				m_tempSelectTeamHeroId = -1;
 				RefreshTeamList();
 			}
 			else
 			{
-				m_tempSelectTeamHeroId = _1;
+				m_tempSelectTeamHeroId = p1;
 				RefreshTeamList();
 			}
 		}
 	}
 
-	private void OnSpareHeroClick(int _1)
+	private void OnSpareHeroClick(int p1)
 	{
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		if (currentProcess.myRole == PeakArenaRoleType.Audience)
@@ -335,7 +335,7 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 					{
 						num = i;
 					}
-					if (m_teamHeros.get_Item(i).heroData.heroId == _1 && i != num)
+					if (m_teamHeros.get_Item(i).heroData.heroId == p1 && i != num)
 					{
 						m_tempSelectSpareHeroId = -1;
 						RefreshSpareList();
@@ -345,7 +345,7 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 				}
 				for (int j = 0; j < m_spareHeros.Count; j++)
 				{
-					if (m_spareHeros.get_Item(j).heroData.heroId == _1)
+					if (m_spareHeros.get_Item(j).heroData.heroId == p1)
 					{
 						num2 = j;
 						break;
@@ -367,7 +367,7 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 					}
 					else
 					{
-						m_tempSelectSpareHeroId = _1;
+						m_tempSelectSpareHeroId = p1;
 					}
 					if (num == -1)
 					{
@@ -378,14 +378,14 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 				RefreshSpareList();
 				RefreshAssistInfo();
 			}
-			else if (m_tempSelectSpareHeroId == _1)
+			else if (m_tempSelectSpareHeroId == p1)
 			{
 				m_tempSelectSpareHeroId = -1;
 				RefreshSpareList();
 			}
 			else
 			{
-				m_tempSelectSpareHeroId = _1;
+				m_tempSelectSpareHeroId = p1;
 				RefreshSpareList();
 			}
 		}
@@ -425,20 +425,20 @@ public class PeakArenaAdjustHeroUIController : UIControllerBase
 		m_spareHeros.Sort(HeroDataSortor);
 	}
 
-	private int HeroDataSortor(PeakArenaHeroUIData _1, PeakArenaHeroUIData _1)
+	private int HeroDataSortor(PeakArenaHeroUIData p1, PeakArenaHeroUIData p2)
 	{
-		if (_1.heroData == null)
+		if (p2.heroData == null)
 		{
 			return -1;
 		}
-		if (_1.heroData == null)
+		if (p1.heroData == null)
 		{
 			return 1;
 		}
-		return _1.heroData.heroId - _1.heroData.heroId;
+		return p1.heroData.heroId - p2.heroData.heroId;
 	}
 
-	private bool CanAction(bool _1 = true)
+	private bool CanAction(bool p1 = true)
 	{
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
 		if (currentProcess.myRole == PeakArenaRoleType.Audience)

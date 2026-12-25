@@ -44,11 +44,11 @@ public sealed class GlobalEventOfChasmInfoNtf : IMessage<GlobalEventOfChasmInfoN
 	}
 
 	[DebuggerNonUserCode]
-	public GlobalEventOfChasmInfoNtf(GlobalEventOfChasmInfoNtf _1)
+	public GlobalEventOfChasmInfoNtf(GlobalEventOfChasmInfoNtf p1)
 		: this()
 	{
-		ChasmInfo_ = ((_1.ChasmInfo_ != null) ? _1.ChasmInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ChasmInfo_ = ((p1.ChasmInfo_ != null) ? p1.ChasmInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class GlobalEventOfChasmInfoNtf : IMessage<GlobalEventOfChasmInfoN
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as GlobalEventOfChasmInfoNtf);
+		return Equals(p1 as GlobalEventOfChasmInfoNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(GlobalEventOfChasmInfoNtf _1)
+	public bool Equals(GlobalEventOfChasmInfoNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(ChasmInfo, _1.ChasmInfo))
+		if (!object.Equals(ChasmInfo, p1.ChasmInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class GlobalEventOfChasmInfoNtf : IMessage<GlobalEventOfChasmInfoN
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ChasmInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(ChasmInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(ChasmInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,39 +132,39 @@ public sealed class GlobalEventOfChasmInfoNtf : IMessage<GlobalEventOfChasmInfoN
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(GlobalEventOfChasmInfoNtf _1)
+	public void MergeFrom(GlobalEventOfChasmInfoNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ChasmInfo_ != null)
+		if (p1.ChasmInfo_ != null)
 		{
 			if (ChasmInfo_ == null)
 			{
 				ChasmInfo_ = new ProChasmInfo();
 			}
-			ChasmInfo.MergeFrom(_1.ChasmInfo);
+			ChasmInfo.MergeFrom(p1.ChasmInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 18)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				continue;
 			}
 			if (ChasmInfo_ == null)
 			{
 				ChasmInfo_ = new ProChasmInfo();
 			}
-			_1.ReadMessage(ChasmInfo_);
+			p1.ReadMessage(ChasmInfo_);
 		}
 	}
 }

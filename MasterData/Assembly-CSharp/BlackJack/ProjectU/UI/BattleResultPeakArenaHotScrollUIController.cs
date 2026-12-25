@@ -30,11 +30,11 @@ public class BattleResultPeakArenaHotScrollUIController : UIControllerBase
 		m_fillCtrl.actionOnEnd = OnFillEnd;
 	}
 
-	public void Ready(int _1, int _1, int _1, int _1, bool _1)
+	public void Ready(int p1, int p2, int p3, int p4, bool p5)
 	{
-		m_preGrade = _1;
-		m_addExp.text = _1.ToString();
-		m_fillCtrl.Ready(0, _1, _1 ? 1 : 0, _1, (!_1) ? 1 : 2);
+		m_preGrade = p1;
+		m_addExp.text = p4.ToString();
+		m_fillCtrl.Ready(0, p2, p5 ? 1 : 0, p3, (!p5) ? 1 : 2);
 	}
 
 	public void Play()
@@ -47,7 +47,7 @@ public class BattleResultPeakArenaHotScrollUIController : UIControllerBase
 		m_fillCtrl.Resume();
 	}
 
-	private void OnLevelChanged(bool _1)
+	private void OnLevelChanged(bool p1)
 	{
 		m_isLevelUp = true;
 		if (actionOnLevelUp != null)
@@ -56,7 +56,7 @@ public class BattleResultPeakArenaHotScrollUIController : UIControllerBase
 		}
 	}
 
-	private int OnGetMaxValue(int _1)
+	private int OnGetMaxValue(int p1)
 	{
 		int num = m_preGrade;
 		if (m_isLevelUp)

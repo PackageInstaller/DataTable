@@ -8,10 +8,10 @@ public class BattleCommandCommitReqNetTask : BattleNetTaskBase
 
 	private IRawBattleCommand m_rawBattleCommand;
 
-	public BattleCommandCommitReqNetTask(ulong _1, IRawBattleCommand _1)
+	public BattleCommandCommitReqNetTask(ulong p1, IRawBattleCommand p2)
 	{
-		m_gameSessionId = _1;
-		m_rawBattleCommand = _1;
+		m_gameSessionId = p1;
+		m_rawBattleCommand = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,12 +32,12 @@ public class BattleCommandCommitReqNetTask : BattleNetTaskBase
 		m_playerContext.EventOnBattleCommandCommitAck -= OnCommandCommitFail;
 	}
 
-	private void OnCommandCommitFail(IRawBattleCommand _1, int _1)
+	private void OnCommandCommitFail(IRawBattleCommand p1, int p2)
 	{
-		if (_1 != 0)
+		if (p2 != 0)
 		{
-			DebugUtility._0024rdb("BattleCommandCommitReqNetTask::OnCommandCommit result:{0}", _1);
+			DebugUtility._0024WDb("BattleCommandCommitReqNetTask::OnCommandCommit result:{0}", p2);
 		}
-		OnMessageAck(_1);
+		OnMessageAck(p2);
 	}
 }

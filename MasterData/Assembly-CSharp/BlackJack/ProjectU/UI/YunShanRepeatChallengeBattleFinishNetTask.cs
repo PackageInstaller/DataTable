@@ -19,10 +19,10 @@ public class YunShanRepeatChallengeBattleFinishNetTask : NetWorkTaskBase
 
 	public List<BagItem> CompletedRewards { get; set; }
 
-	public YunShanRepeatChallengeBattleFinishNetTask(int _1, BattleRecord _1)
+	public YunShanRepeatChallengeBattleFinishNetTask(int p1, BattleRecord p2)
 	{
-		m_levelId = _1;
-		m_record = _1;
+		m_levelId = p1;
+		m_record = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -42,14 +42,14 @@ public class YunShanRepeatChallengeBattleFinishNetTask : NetWorkTaskBase
 		m_playerContext.EventOnYunShanRepeatBattleFinishAck -= OnBattleFinishAck;
 	}
 
-	private void OnBattleFinishAck(int _1, int _1, List<BagItem> _1)
+	private void OnBattleFinishAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);
 		}
-		CompletedRewards = _1;
+		CompletedRewards = p3;
 		OnTransactionComplete();
 	}
 }

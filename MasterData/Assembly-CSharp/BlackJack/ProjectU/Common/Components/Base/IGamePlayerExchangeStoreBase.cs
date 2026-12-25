@@ -5,9 +5,9 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerExchangeStoreBase
 {
-	bool _0024SsD(int _1, int _1, int _1, out ExchangeStoreItem _1, out int _1);
+	bool _0024UtD(int p1, int p2, int p3, out ExchangeStoreItem p4, out int p5);
 
-	bool _0024tsD(int _1, Dictionary<int, int> _1, out Dictionary<int, ItemInfo> _1, out Dictionary<int, ItemInfo> _1, out int _1);
+	bool _0024vtD(int p1, Dictionary<int, int> p2, out Dictionary<int, ItemInfo> p3, out Dictionary<int, ItemInfo> p4, out int p5);
 
-	bool _0024TsD(int _1, out int _1);
+	bool _0024VtD(int p1, out int p2);
 }

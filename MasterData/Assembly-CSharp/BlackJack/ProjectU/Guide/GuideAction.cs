@@ -35,15 +35,15 @@ public abstract class GuideAction : ClassPoolObj
 		m_timer.Reset();
 	}
 
-	public void Handle(int _1, int _1, List<string> _1, Action<int> _1)
+	public void Handle(int p1, int p2, List<string> p3, Action<int> p4)
 	{
-		m_groupId = _1;
-		m_id = _1;
-		m_actionOnEnd = _1;
+		m_groupId = p1;
+		m_id = p2;
+		m_actionOnEnd = p4;
 		m_enableInputList = CreateEnableInputList();
 		m_paramList.Clear();
-		m_paramList.AddRange(_1);
-		SetInputState(_1: true);
+		m_paramList.AddRange(p3);
+		SetInputState(p1: true);
 		m_isHandling = true;
 		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(typeof(GuideUITask).Name);
 		if (uITaskBase == null || uITaskBase.State == Task.TaskState.Stopped)
@@ -67,16 +67,16 @@ public abstract class GuideAction : ClassPoolObj
 		}
 	}
 
-	protected void StartTimer(float _1, Action _1)
+	protected void StartTimer(float p1, Action p2)
 	{
-		m_timer.Start(_1, _1);
+		m_timer.Start(p1, p2);
 	}
 
-	protected T GetParam<T>(int _1)
+	protected T GetParam<T>(int p1)
 	{
-		if (_1 >= 0 && _1 < m_paramList.Count && BasicTypeMethodUtility.TryParse<T>(m_paramList.get_Item(_1), out var _2))
+		if (p1 >= 0 && p1 < m_paramList.Count && BasicTypeMethodUtility.TryParse<T>(m_paramList.get_Item(p1), out var p2))
 		{
-			return _2;
+			return p2;
 		}
 		return default;
 	}
@@ -92,7 +92,7 @@ public abstract class GuideAction : ClassPoolObj
 		{
 			return;
 		}
-		SetInputState(_1: false);
+		SetInputState(p1: false);
 		OnEnd();
 		if (m_actionOnEnd == null)
 		{
@@ -108,15 +108,15 @@ public abstract class GuideAction : ClassPoolObj
 		}
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (isHandling)
 		{
-			OnTick(_1);
+			OnTick(p1);
 		}
 		if (m_timer.isActive)
 		{
-			m_timer.Tick(_1);
+			m_timer.Tick(p1);
 		}
 	}
 
@@ -130,13 +130,13 @@ public abstract class GuideAction : ClassPoolObj
 		}
 	}
 
-	private void SetInputState(bool _1)
+	private void SetInputState(bool p1)
 	{
 		if (m_enableInputList != null)
 		{
 			for (int i = 0; i < m_enableInputList.Count; i++)
 			{
-				Singleton<GuideManager>.Instance.SetEnableInput((EGuideEnableInputType)i, _1);
+				Singleton<GuideManager>.Instance.SetEnableInput((EGuideEnableInputType)i, p1);
 			}
 		}
 	}
@@ -146,7 +146,7 @@ public abstract class GuideAction : ClassPoolObj
 		return null;
 	}
 
-	protected virtual void OnTick(float _1)
+	protected virtual void OnTick(float p1)
 	{
 	}
 

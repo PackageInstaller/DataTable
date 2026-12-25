@@ -225,7 +225,7 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string CDTitle1StrKey
@@ -240,7 +240,7 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 		}
 	}
 
-	public string CDTitle1 => ConfigDataUtils._0024MGb(CDTitle1StrKey);
+	public string CDTitle1 => ConfigDataUtils._0024Shb(CDTitle1StrKey);
 
 	[DebuggerNonUserCode]
 	public string CDTitle2StrKey
@@ -255,29 +255,29 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 		}
 	}
 
-	public string CDTitle2 => ConfigDataUtils._0024MGb(CDTitle2StrKey);
+	public string CDTitle2 => ConfigDataUtils._0024Shb(CDTitle2StrKey);
 
 	public bool NeedListenEvent()
 	{
 		return NormalUnlockConds.Count > 0;
 	}
 
-	public bool CanUseItemUnlockNormalVersion(int _1)
+	public bool CanUseItemUnlockNormalVersion(int p1)
 	{
 		if (NormalUnlockItem <= 0)
 		{
 			return false;
 		}
-		return NormalUnlockItem == _1;
+		return NormalUnlockItem == p1;
 	}
 
-	public bool CanUseItemUnlockULRVersion(int _1)
+	public bool CanUseItemUnlockULRVersion(int p1)
 	{
 		if (ULRUnlockItem <= 0)
 		{
 			return false;
 		}
-		return ULRUnlockItem == _1;
+		return ULRUnlockItem == p1;
 	}
 
 	public int GetRelatedUnrealSeaSetting()
@@ -289,14 +289,14 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 		return BoxStory.CharStoryId;
 	}
 
-	public static void RegistULRBox(int _1, ConfigDataULRBoxInfo _1)
+	public static void RegistULRBox(int p1, ConfigDataULRBoxInfo p2)
 	{
-		s_activity2ULRBox.set_Item(_1, _1);
+		s_activity2ULRBox.set_Item(p1, p2);
 	}
 
-	public static ConfigDataULRBoxInfo GetULRBoxOfActivityId(int _1)
+	public static ConfigDataULRBoxInfo GetULRBoxOfActivityId(int p1)
 	{
-		if (!s_activity2ULRBox.TryGetValue(_1, out var value))
+		if (!s_activity2ULRBox.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
@@ -309,25 +309,25 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataULRBoxInfo(ConfigDataULRBoxInfo _1)
+	public ConfigDataULRBoxInfo(ConfigDataULRBoxInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NormalUnlockConds_ = _1.NormalUnlockConds_.Clone();
-		NormalUnlockItem_ = _1.NormalUnlockItem_;
-		ULRUnlockItem_ = _1.ULRUnlockItem_;
-		BoxStoryId_ = _1.BoxStoryId_;
-		BoxCardId_ = _1.BoxCardId_.Clone();
-		CDPackResPath_ = _1.CDPackResPath_;
-		DiscResPath_ = _1.DiscResPath_;
-		CDContents_ = _1.CDContents_.Clone();
-		OtherIds_ = _1.OtherIds_.Clone();
-		PreviewCDId_ = _1.PreviewCDId_;
-		ShowUnlockTip_ = _1.ShowUnlockTip_;
-		NameStrKey_ = _1.NameStrKey_;
-		CDTitle1StrKey_ = _1.CDTitle1StrKey_;
-		CDTitle2StrKey_ = _1.CDTitle2StrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NormalUnlockConds_ = p1.NormalUnlockConds_.Clone();
+		NormalUnlockItem_ = p1.NormalUnlockItem_;
+		ULRUnlockItem_ = p1.ULRUnlockItem_;
+		BoxStoryId_ = p1.BoxStoryId_;
+		BoxCardId_ = p1.BoxCardId_.Clone();
+		CDPackResPath_ = p1.CDPackResPath_;
+		DiscResPath_ = p1.DiscResPath_;
+		CDContents_ = p1.CDContents_.Clone();
+		OtherIds_ = p1.OtherIds_.Clone();
+		PreviewCDId_ = p1.PreviewCDId_;
+		ShowUnlockTip_ = p1.ShowUnlockTip_;
+		NameStrKey_ = p1.NameStrKey_;
+		CDTitle1StrKey_ = p1.CDTitle1StrKey_;
+		CDTitle2StrKey_ = p1.CDTitle2StrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -337,83 +337,83 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataULRBoxInfo);
+		return Equals(p1 as ConfigDataULRBoxInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataULRBoxInfo _1)
+	public bool Equals(ConfigDataULRBoxInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!NormalUnlockConds_.Equals(_1.NormalUnlockConds_))
+		if (!NormalUnlockConds_.Equals(p1.NormalUnlockConds_))
 		{
 			return false;
 		}
-		if (NormalUnlockItem != _1.NormalUnlockItem)
+		if (NormalUnlockItem != p1.NormalUnlockItem)
 		{
 			return false;
 		}
-		if (ULRUnlockItem != _1.ULRUnlockItem)
+		if (ULRUnlockItem != p1.ULRUnlockItem)
 		{
 			return false;
 		}
-		if (BoxStoryId != _1.BoxStoryId)
+		if (BoxStoryId != p1.BoxStoryId)
 		{
 			return false;
 		}
-		if (!BoxCardId_.Equals(_1.BoxCardId_))
+		if (!BoxCardId_.Equals(p1.BoxCardId_))
 		{
 			return false;
 		}
-		if (CDPackResPath != _1.CDPackResPath)
+		if (CDPackResPath != p1.CDPackResPath)
 		{
 			return false;
 		}
-		if (DiscResPath != _1.DiscResPath)
+		if (DiscResPath != p1.DiscResPath)
 		{
 			return false;
 		}
-		if (!CDContents_.Equals(_1.CDContents_))
+		if (!CDContents_.Equals(p1.CDContents_))
 		{
 			return false;
 		}
-		if (!OtherIds_.Equals(_1.OtherIds_))
+		if (!OtherIds_.Equals(p1.OtherIds_))
 		{
 			return false;
 		}
-		if (PreviewCDId != _1.PreviewCDId)
+		if (PreviewCDId != p1.PreviewCDId)
 		{
 			return false;
 		}
-		if (ShowUnlockTip != _1.ShowUnlockTip)
+		if (ShowUnlockTip != p1.ShowUnlockTip)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (CDTitle1StrKey != _1.CDTitle1StrKey)
+		if (CDTitle1StrKey != p1.CDTitle1StrKey)
 		{
 			return false;
 		}
-		if (CDTitle2StrKey != _1.CDTitle2StrKey)
+		if (CDTitle2StrKey != p1.CDTitle2StrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -482,70 +482,70 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		NormalUnlockConds_.WriteTo(_1, _repeated_NormalUnlockConds_codec);
+		NormalUnlockConds_.WriteTo(p1, _repeated_NormalUnlockConds_codec);
 		if (NormalUnlockItem != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(NormalUnlockItem);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(NormalUnlockItem);
 		}
 		if (ULRUnlockItem != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ULRUnlockItem);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ULRUnlockItem);
 		}
 		if (BoxStoryId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BoxStoryId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BoxStoryId);
 		}
-		BoxCardId_.WriteTo(_1, _repeated_BoxCardId_codec);
+		BoxCardId_.WriteTo(p1, _repeated_BoxCardId_codec);
 		if (CDPackResPath.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(CDPackResPath);
+			p1.WriteRawTag(66);
+			p1.WriteString(CDPackResPath);
 		}
 		if (DiscResPath.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(DiscResPath);
+			p1.WriteRawTag(74);
+			p1.WriteString(DiscResPath);
 		}
-		CDContents_.WriteTo(_1, _repeated_CDContents_codec);
-		OtherIds_.WriteTo(_1, _repeated_OtherIds_codec);
+		CDContents_.WriteTo(p1, _repeated_CDContents_codec);
+		OtherIds_.WriteTo(p1, _repeated_OtherIds_codec);
 		if (PreviewCDId != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(PreviewCDId);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(PreviewCDId);
 		}
 		if (ShowUnlockTip != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(ShowUnlockTip);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(ShowUnlockTip);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(NameStrKey);
 		}
 		if (CDTitle1StrKey.Length != 0)
 		{
-			_1.WriteRawTag(122);
-			_1.WriteString(CDTitle1StrKey);
+			p1.WriteRawTag(122);
+			p1.WriteString(CDTitle1StrKey);
 		}
 		if (CDTitle2StrKey.Length != 0)
 		{
-			_1.WriteRawTag(130, 1);
-			_1.WriteString(CDTitle2StrKey);
+			p1.WriteRawTag(130, 1);
+			p1.WriteString(CDTitle2StrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -609,20 +609,20 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataULRBoxInfo _1)
+	public void MergeFrom(ConfigDataULRBoxInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (NormalUnlockConds_ == CommonFields.DefaultConditionInfos)
 		{
 			NormalUnlockConds_ = CommonFields.TempConditionInfos;
-			NormalUnlockConds_.Add(_1.NormalUnlockConds_);
+			NormalUnlockConds_.Add(p1.NormalUnlockConds_);
 			if (NormalUnlockConds_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -634,24 +634,24 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 		}
 		else
 		{
-			NormalUnlockConds_.Add(_1.NormalUnlockConds_);
+			NormalUnlockConds_.Add(p1.NormalUnlockConds_);
 		}
-		if (_1.NormalUnlockItem != 0)
+		if (p1.NormalUnlockItem != 0)
 		{
-			NormalUnlockItem = _1.NormalUnlockItem;
+			NormalUnlockItem = p1.NormalUnlockItem;
 		}
-		if (_1.ULRUnlockItem != 0)
+		if (p1.ULRUnlockItem != 0)
 		{
-			ULRUnlockItem = _1.ULRUnlockItem;
+			ULRUnlockItem = p1.ULRUnlockItem;
 		}
-		if (_1.BoxStoryId != 0)
+		if (p1.BoxStoryId != 0)
 		{
-			BoxStoryId = _1.BoxStoryId;
+			BoxStoryId = p1.BoxStoryId;
 		}
 		if (BoxCardId_ == CommonFields.DefaultInts)
 		{
 			BoxCardId_ = CommonFields.TempInts;
-			BoxCardId_.Add(_1.BoxCardId_);
+			BoxCardId_.Add(p1.BoxCardId_);
 			if (BoxCardId_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -663,20 +663,20 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 		}
 		else
 		{
-			BoxCardId_.Add(_1.BoxCardId_);
+			BoxCardId_.Add(p1.BoxCardId_);
 		}
-		if (_1.CDPackResPath.Length != 0)
+		if (p1.CDPackResPath.Length != 0)
 		{
-			CDPackResPath = _1.CDPackResPath;
+			CDPackResPath = p1.CDPackResPath;
 		}
-		if (_1.DiscResPath.Length != 0)
+		if (p1.DiscResPath.Length != 0)
 		{
-			DiscResPath = _1.DiscResPath;
+			DiscResPath = p1.DiscResPath;
 		}
 		if (CDContents_ == CommonFields.DefaultInts)
 		{
 			CDContents_ = CommonFields.TempInts;
-			CDContents_.Add(_1.CDContents_);
+			CDContents_.Add(p1.CDContents_);
 			if (CDContents_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -688,12 +688,12 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 		}
 		else
 		{
-			CDContents_.Add(_1.CDContents_);
+			CDContents_.Add(p1.CDContents_);
 		}
 		if (OtherIds_ == CommonFields.DefaultInts)
 		{
 			OtherIds_ = CommonFields.TempInts;
-			OtherIds_.Add(_1.OtherIds_);
+			OtherIds_.Add(p1.OtherIds_);
 			if (OtherIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -705,50 +705,50 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 		}
 		else
 		{
-			OtherIds_.Add(_1.OtherIds_);
+			OtherIds_.Add(p1.OtherIds_);
 		}
-		if (_1.PreviewCDId != 0)
+		if (p1.PreviewCDId != 0)
 		{
-			PreviewCDId = _1.PreviewCDId;
+			PreviewCDId = p1.PreviewCDId;
 		}
-		if (_1.ShowUnlockTip != 0)
+		if (p1.ShowUnlockTip != 0)
 		{
-			ShowUnlockTip = _1.ShowUnlockTip;
+			ShowUnlockTip = p1.ShowUnlockTip;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.CDTitle1StrKey.Length != 0)
+		if (p1.CDTitle1StrKey.Length != 0)
 		{
-			CDTitle1StrKey = _1.CDTitle1StrKey;
+			CDTitle1StrKey = p1.CDTitle1StrKey;
 		}
-		if (_1.CDTitle2StrKey.Length != 0)
+		if (p1.CDTitle2StrKey.Length != 0)
 		{
-			CDTitle2StrKey = _1.CDTitle2StrKey;
+			CDTitle2StrKey = p1.CDTitle2StrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (NormalUnlockConds_ == CommonFields.DefaultConditionInfos)
 				{
 					NormalUnlockConds_ = CommonFields.TempConditionInfos;
-					NormalUnlockConds_.AddEntriesFrom(_1, _repeated_NormalUnlockConds_codec);
+					NormalUnlockConds_.AddEntriesFrom(p1, _repeated_NormalUnlockConds_codec);
 					if (NormalUnlockConds_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -760,24 +760,24 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 				}
 				else
 				{
-					NormalUnlockConds_.AddEntriesFrom(_1, _repeated_NormalUnlockConds_codec);
+					NormalUnlockConds_.AddEntriesFrom(p1, _repeated_NormalUnlockConds_codec);
 				}
 				break;
 			case 32u:
-				NormalUnlockItem = _1.ReadInt32();
+				NormalUnlockItem = p1.ReadInt32();
 				break;
 			case 40u:
-				ULRUnlockItem = _1.ReadInt32();
+				ULRUnlockItem = p1.ReadInt32();
 				break;
 			case 48u:
-				BoxStoryId = _1.ReadInt32();
+				BoxStoryId = p1.ReadInt32();
 				break;
 			case 56u:
 			case 58u:
 				if (BoxCardId_ == CommonFields.DefaultInts)
 				{
 					BoxCardId_ = CommonFields.TempInts;
-					BoxCardId_.AddEntriesFrom(_1, _repeated_BoxCardId_codec);
+					BoxCardId_.AddEntriesFrom(p1, _repeated_BoxCardId_codec);
 					if (BoxCardId_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -789,21 +789,21 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 				}
 				else
 				{
-					BoxCardId_.AddEntriesFrom(_1, _repeated_BoxCardId_codec);
+					BoxCardId_.AddEntriesFrom(p1, _repeated_BoxCardId_codec);
 				}
 				break;
 			case 66u:
-				CDPackResPath = string.Intern(_1.ReadString());
+				CDPackResPath = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				DiscResPath = string.Intern(_1.ReadString());
+				DiscResPath = string.Intern(p1.ReadString());
 				break;
 			case 80u:
 			case 82u:
 				if (CDContents_ == CommonFields.DefaultInts)
 				{
 					CDContents_ = CommonFields.TempInts;
-					CDContents_.AddEntriesFrom(_1, _repeated_CDContents_codec);
+					CDContents_.AddEntriesFrom(p1, _repeated_CDContents_codec);
 					if (CDContents_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -815,7 +815,7 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 				}
 				else
 				{
-					CDContents_.AddEntriesFrom(_1, _repeated_CDContents_codec);
+					CDContents_.AddEntriesFrom(p1, _repeated_CDContents_codec);
 				}
 				break;
 			case 88u:
@@ -823,7 +823,7 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 				if (OtherIds_ == CommonFields.DefaultInts)
 				{
 					OtherIds_ = CommonFields.TempInts;
-					OtherIds_.AddEntriesFrom(_1, _repeated_OtherIds_codec);
+					OtherIds_.AddEntriesFrom(p1, _repeated_OtherIds_codec);
 					if (OtherIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -835,23 +835,23 @@ public sealed class ConfigDataULRBoxInfo : IMessage<ConfigDataULRBoxInfo>, IMess
 				}
 				else
 				{
-					OtherIds_.AddEntriesFrom(_1, _repeated_OtherIds_codec);
+					OtherIds_.AddEntriesFrom(p1, _repeated_OtherIds_codec);
 				}
 				break;
 			case 96u:
-				PreviewCDId = _1.ReadInt32();
+				PreviewCDId = p1.ReadInt32();
 				break;
 			case 104u:
-				ShowUnlockTip = _1.ReadInt32();
+				ShowUnlockTip = p1.ReadInt32();
 				break;
 			case 114u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 122u:
-				CDTitle1StrKey = string.Intern(_1.ReadString());
+				CDTitle1StrKey = string.Intern(p1.ReadString());
 				break;
 			case 130u:
-				CDTitle2StrKey = string.Intern(_1.ReadString());
+				CDTitle2StrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

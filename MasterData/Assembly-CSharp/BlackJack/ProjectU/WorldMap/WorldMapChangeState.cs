@@ -46,8 +46,8 @@ public class WorldMapChangeState : WorldMapHappenStateBase
 		{
 			Singleton<TimerManager>.Instance.Start(1f, () =>
 			{
-				WayPointInfo wayPointInfo = m_playerContext.GamePlayer._0024cWD(m_wayPointId);
-				Singleton<EventManager>.Instance._0024VNb(EventID.WolrdMap_OnRoadPointClick, wayPointInfo);
+				WayPointInfo p = m_playerContext.GamePlayer._0024eXD(m_wayPointId);
+				Singleton<EventManager>.Instance._0024BOb(EventID.WolrdMap_OnRoadPointClick, p);
 			});
 		}
 		else if (m_mapChangeType == WorldMapPipeType.MapChange || m_mapChangeType == WorldMapPipeType.WorldMapTime)
@@ -56,17 +56,17 @@ public class WorldMapChangeState : WorldMapHappenStateBase
 		}
 	}
 
-	public void SetChangeMapParam(int _1, WorldMapPipeType _1 = WorldMapPipeType.MapChange, int _1 = 0, Action _1 = null)
+	public void SetChangeMapParam(int p1, WorldMapPipeType p2 = WorldMapPipeType.MapChange, int p3 = 0, Action p4 = null)
 	{
-		m_changeMapId = _1;
-		m_mapChangeType = _1;
-		m_wayPointId = _1;
-		m_endAction = _1;
+		m_changeMapId = p1;
+		m_mapChangeType = p2;
+		m_wayPointId = p3;
+		m_endAction = p4;
 	}
 
-	private void ChangeWorldMap(int _1, WorldMapPipeType _1 = WorldMapPipeType.MapChange)
+	private void ChangeWorldMap(int p1, WorldMapPipeType p2 = WorldMapPipeType.MapChange)
 	{
-		ChangeWorldMapNetTask changeWorldMapNetTask = new ChangeWorldMapNetTask(_1);
+		ChangeWorldMapNetTask changeWorldMapNetTask = new ChangeWorldMapNetTask(p1);
 		changeWorldMapNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is ChangeWorldMapNetTask { IsNetworkError: false } changeWorldMapNetTask2)
@@ -75,7 +75,7 @@ public class WorldMapChangeState : WorldMapHappenStateBase
 				{
 					CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 					{
-						WorldMapTask.HandleChangeWorldMap(_1);
+						WorldMapTask.HandleChangeWorldMap(p2);
 					});
 				}
 				else

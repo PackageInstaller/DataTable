@@ -7,156 +7,156 @@ namespace BlackJack.ProjectU.CommonDefine.CommonDefine;
 
 public static class CharacterHelper
 {
-	public static IEnumerable<int> GetSkillIds(this ICharacterSkillHelper _1, bool _1, bool _1)
+	public static IEnumerable<int> GetSkillIds(this ICharacterSkillHelper p1, bool p2, bool p3)
 	{
-		GetSkillIds(_1, _1, out var _2, out var _3);
-		if (!_1)
+		GetSkillIds(p1, p3, out var p4, out var p5);
+		if (!p2)
 		{
-			return _3;
+			return p5;
 		}
-		return _2;
+		return p4;
 	}
 
-	public static bool CanSelectSkills(this ICharacterSkillHelper _1, List<int> _1, List<int> _1, bool _1, out int _1)
+	public static bool CanSelectSkills(this ICharacterSkillHelper p1, List<int> p2, List<int> p3, bool p4, out int p5)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
-			_1 = new List<int>();
+			p2 = new List<int>();
 		}
-		if (_1 == null)
+		if (p3 == null)
 		{
-			_1 = new List<int>();
+			p3 = new List<int>();
 		}
-		if (_1.Distinct().Count() != _1.Count || _1.Distinct().Count() != _1.Count)
+		if (p2.Distinct().Count() != p2.Count || p3.Distinct().Count() != p3.Count)
 		{
-			_1 = 3206;
+			p5 = 3206;
 			return false;
 		}
-		List<int> _2 = null;
-		List<int> _3 = null;
-		GetSkillIds(_1, _1, out _2, out _3);
-		foreach (int item in _1)
+		List<int> p6 = null;
+		List<int> p7 = null;
+		GetSkillIds(p1, p4, out p6, out p7);
+		foreach (int item in p2)
 		{
-			if (!_2.Contains(item))
+			if (!p6.Contains(item))
 			{
-				_1 = 3218;
+				p5 = 3218;
 				return false;
 			}
 		}
-		foreach (int item2 in _1)
+		foreach (int item2 in p3)
 		{
-			if (!_3.Contains(item2))
+			if (!p7.Contains(item2))
 			{
-				_1 = 3218;
+				p5 = 3218;
 				return false;
 			}
 		}
-		if (IsSkillCountOverflow(_1, _1))
+		if (IsSkillCountOverflow(p2, p3))
 		{
-			_1 = 3210;
+			p5 = 3210;
 			return false;
 		}
-		if (IsSkillPointCostOverflow(_1, _1, _1.IsInnerForcePointReachMax()))
+		if (IsSkillPointCostOverflow(p2, p3, p1.IsInnerForcePointReachMax()))
 		{
-			_1 = 3208;
+			p5 = 3208;
 			return false;
 		}
-		if (CheckSkillConflict(_1.GetCharacterId(), _1, _1, out _1))
+		if (CheckSkillConflict(p1.GetCharacterId(), p2, p3, out p5))
 		{
 			return false;
 		}
-		_1 = 0;
+		p5 = 0;
 		return true;
 	}
 
-	public static bool CheckSkillConflict(int _1, int _1, List<int> _1, out int _1)
+	public static bool CheckSkillConflict(int p1, int p2, List<int> p3, out int p4)
 	{
-		_1 = 0;
-		if (_1.Count == 0)
+		p4 = 0;
+		if (p3.Count == 0)
 		{
 			return false;
 		}
-		_1 = 0;
-		ConfigDataInnerForceArcaneSkillInfo innerForceArcaneSkillConf = ConfigDataLoader.Instance.GetInnerForceArcaneSkillConf(_1, _1);
+		p4 = 0;
+		ConfigDataInnerForceArcaneSkillInfo innerForceArcaneSkillConf = ConfigDataLoader.Instance.GetInnerForceArcaneSkillConf(p1, p2);
 		if (innerForceArcaneSkillConf == null)
 		{
 			return false;
 		}
-		if (ConfigDataLoader.Instance.IsInnerForceArcaneSkill(_1))
+		if (ConfigDataLoader.Instance.IsInnerForceArcaneSkill(p2))
 		{
-			if (_1.Contains(innerForceArcaneSkillConf.OriginalSkillId))
+			if (p3.Contains(innerForceArcaneSkillConf.OriginalSkillId))
 			{
-				_1 = 11114;
+				p4 = 11114;
 				return true;
 			}
-			foreach (int item in _1)
+			foreach (int item in p3)
 			{
 				if (ConfigDataLoader.Instance.IsInnerForceArcaneSkill(item))
 				{
-					_1 = 11115;
+					p4 = 11115;
 					return true;
 				}
 			}
 		}
-		else if (_1.Contains(innerForceArcaneSkillConf.Skill1) || _1.Contains(innerForceArcaneSkillConf.Skill2))
+		else if (p3.Contains(innerForceArcaneSkillConf.Skill1) || p3.Contains(innerForceArcaneSkillConf.Skill2))
 		{
-			_1 = 11116;
+			p4 = 11116;
 			return true;
 		}
 		return false;
 	}
 
-	public static Rarity GetRarity(int _1, int _1)
+	public static Rarity GetRarity(int p1, int p2)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1)?.GetRarity(_1) ?? Rarity.Rarity_None;
+		return ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1)?.GetRarity(p2) ?? Rarity.Rarity_None;
 	}
 
-	public static int GetRelationalBasicCharacterId(int _1)
+	public static int GetRelationalBasicCharacterId(int p1)
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo == null)
 		{
-			return _1;
+			return p1;
 		}
 		if (configDataCharacterInfo.RelationalBasicCharacterId != 0)
 		{
 			return configDataCharacterInfo.RelationalBasicCharacterId;
 		}
-		return _1;
+		return p1;
 	}
 
-	private static void GetSkillIds(ICharacterSkillHelper _1, bool _1, out List<int> _1, out List<int> _1)
+	private static void GetSkillIds(ICharacterSkillHelper p1, bool p2, out List<int> p3, out List<int> p4)
 	{
-		int characterId = _1.GetCharacterId();
+		int characterId = p1.GetCharacterId();
 		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(characterId);
 		if (configDataInnerPowerInfo == null)
 		{
-			DebugUtility._0024rdb("CharacterHelper::GetSkillIds no innerPowerConfig for char:{0}", characterId);
-			_1 = new List<int>();
-			_1 = new List<int>();
+			DebugUtility._0024WDb("CharacterHelper::GetSkillIds no innerPowerConfig for char:{0}", characterId);
+			p3 = new List<int>();
+			p4 = new List<int>();
 			return;
 		}
-		_1 = new List<int>(20);
-		_1 = new List<int>(20);
-		Dictionary<InnerPowerBranch, int> branch2Level = _1.GetBranch2Level();
+		p3 = new List<int>(20);
+		p4 = new List<int>(20);
+		Dictionary<InnerPowerBranch, int> branch2Level = p1.GetBranch2Level();
 		foreach (InnerPowerSkillInfo skill in configDataInnerPowerInfo.Skills)
 		{
 			if (skill.Main <= branch2Level.get_Item(InnerPowerBranch.InnerPowerBranch_Main) && skill.S1 <= branch2Level.get_Item(InnerPowerBranch.InnerPowerBranch_Support1) && skill.S2 <= branch2Level.get_Item(InnerPowerBranch.InnerPowerBranch_Support2))
 			{
 				if (skill.IsActive)
 				{
-					_1.Add(skill.Id);
+					p3.Add(skill.Id);
 				}
 				else
 				{
-					_1.Add(skill.Id);
+					p4.Add(skill.Id);
 				}
 			}
 		}
-		ConfigDataCharacterWeaponInfo configDataCharacterWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterWeaponInfo(_1.GetWeaponId());
+		ConfigDataCharacterWeaponInfo configDataCharacterWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterWeaponInfo(p1.GetWeaponId());
 		if (configDataCharacterWeaponInfo != null)
 		{
-			for (int num = _1.GetWeaponCurGrade(); num >= 0; num--)
+			for (int num = p1.GetWeaponCurGrade(); num >= 0; num--)
 			{
 				bool flag = false;
 				if (num < configDataCharacterWeaponInfo.GradeInfos.Count)
@@ -164,48 +164,48 @@ public static class CharacterHelper
 					ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = configDataCharacterWeaponInfo.GradeInfos.get_Item(num);
 					if (configDataWeaponGradeInfo != null)
 					{
-						if (configDataWeaponGradeInfo.BeReplaceIsActive && _1.Contains(configDataWeaponGradeInfo.BeReplaceSkillId))
+						if (configDataWeaponGradeInfo.BeReplaceIsActive && p3.Contains(configDataWeaponGradeInfo.BeReplaceSkillId))
 						{
-							_1.Remove(configDataWeaponGradeInfo.BeReplaceSkillId);
+							p3.Remove(configDataWeaponGradeInfo.BeReplaceSkillId);
 							flag = true;
 						}
-						if (!configDataWeaponGradeInfo.BeReplaceIsActive && _1.Contains(configDataWeaponGradeInfo.BeReplaceSkillId))
+						if (!configDataWeaponGradeInfo.BeReplaceIsActive && p4.Contains(configDataWeaponGradeInfo.BeReplaceSkillId))
 						{
-							_1.Remove(configDataWeaponGradeInfo.BeReplaceSkillId);
+							p4.Remove(configDataWeaponGradeInfo.BeReplaceSkillId);
 							flag = true;
 						}
 						if (flag)
 						{
 							if (configDataWeaponGradeInfo.ReplaceIsActive)
 							{
-								_1.Add(configDataWeaponGradeInfo.ReplaceSkillId);
+								p3.Add(configDataWeaponGradeInfo.ReplaceSkillId);
 							}
 							else
 							{
-								_1.Add(configDataWeaponGradeInfo.ReplaceSkillId);
+								p4.Add(configDataWeaponGradeInfo.ReplaceSkillId);
 							}
 						}
 					}
 				}
 			}
 		}
-		_1.AddRange(GetHighestInnerForceArcaneSkills(_1, _1: true, _1));
-		_1.AddRange(GetHighestInnerForceArcaneSkills(_1, _1: false, _1));
+		p3.AddRange(GetHighestInnerForceArcaneSkills(p1, p2: true, p2));
+		p4.AddRange(GetHighestInnerForceArcaneSkills(p1, p2: false, p2));
 	}
 
-	public static int CalcSkillPointCostCount(List<int> _1, List<int> _1)
+	public static int CalcSkillPointCostCount(List<int> p1, List<int> p2)
 	{
 		int num = 0;
-		if (_1 != null && _1.Count > 0)
+		if (p1 != null && p1.Count > 0)
 		{
-			foreach (int item in _1)
+			foreach (int item in p1)
 			{
 				num += ConfigDataLoader.Instance.GetConfigDataSkillInfo(item)?.SkillPointsCost ?? 0;
 			}
 		}
-		if (_1 != null && _1.Count > 0)
+		if (p2 != null && p2.Count > 0)
 		{
-			foreach (int item2 in _1)
+			foreach (int item2 in p2)
 			{
 				num += ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(item2)?.SkillPointsCost ?? 0;
 			}
@@ -213,34 +213,34 @@ public static class CharacterHelper
 		return num;
 	}
 
-	private static int GetTotalEquipSkillPointCount(bool _1)
+	private static int GetTotalEquipSkillPointCount(bool p1)
 	{
-		ConfigableConstId configableConstId = ConfigableConstId.ConfigableConstId_TotalEquipSkillPointCount;
-		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(configableConstId);
-		if (!_1)
+		ConfigableConstId p2 = ConfigableConstId.ConfigableConstId_TotalEquipSkillPointCount;
+		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(p2);
+		if (!p1)
 		{
 			return configDataConfigableConstInt;
 		}
 		return configDataConfigableConstInt + 1;
 	}
 
-	private static bool IsSkillPointCostOverflow(List<int> _1, List<int> _1, bool _1)
+	private static bool IsSkillPointCostOverflow(List<int> p1, List<int> p2, bool p3)
 	{
-		int totalEquipSkillPointCount = GetTotalEquipSkillPointCount(_1);
-		return CalcSkillPointCostCount(_1, _1) > totalEquipSkillPointCount;
+		int totalEquipSkillPointCount = GetTotalEquipSkillPointCount(p3);
+		return CalcSkillPointCostCount(p1, p2) > totalEquipSkillPointCount;
 	}
 
-	private static bool IsSkillCountOverflow(List<int> _1, List<int> _1)
+	private static bool IsSkillCountOverflow(List<int> p1, List<int> p2)
 	{
-		int num = _1.Count + _1.Count;
+		int num = p1.Count + p2.Count;
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CanEquipSkillCountMax);
 		return num > configDataConfigableConstInt;
 	}
 
-	private static IEnumerable<int> GetHighestInnerForceArcaneSkills(ICharacterSkillHelper _1, bool _1, bool _1)
+	private static IEnumerable<int> GetHighestInnerForceArcaneSkills(ICharacterSkillHelper p1, bool p2, bool p3)
 	{
-		List<int> list = new List<int>(_1.GetInnerForceArcaneSkills(_1));
-		if (_1)
+		List<int> list = new List<int>(p1.GetInnerForceArcaneSkills(p2));
+		if (p3)
 		{
 			return list;
 		}
@@ -255,26 +255,26 @@ public static class CharacterHelper
 		return list;
 	}
 
-	private static bool CheckSkillConflict(int _1, List<int> _1, List<int> _1, out int _1)
+	private static bool CheckSkillConflict(int p1, List<int> p2, List<int> p3, out int p4)
 	{
 		List<int> list = new List<int>();
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			if (CheckSkillConflict(_1, item, list, out _1))
+			if (CheckSkillConflict(p1, item, list, out p4))
 			{
 				return true;
 			}
 			list.Add(item);
 		}
-		foreach (int item2 in _1)
+		foreach (int item2 in p3)
 		{
-			if (CheckSkillConflict(_1, item2, list, out _1))
+			if (CheckSkillConflict(p1, item2, list, out p4))
 			{
 				return true;
 			}
 			list.Add(item2);
 		}
-		_1 = 0;
+		p4 = 0;
 		return false;
 	}
 }

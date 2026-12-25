@@ -6,37 +6,37 @@ namespace BlackJack.ProjectU.Common;
 public class Survey
 {
 	[CompilerGenerated]
-	private int _0024TSA;
+	private int _0024MtA;
 
 	[CompilerGenerated]
-	private SurveyStatus _0024uSA;
+	private SurveyStatus _0024ntA;
 
 	[CompilerGenerated]
-	private DateTime _0024USA;
+	private DateTime _0024NtA;
 
 	[CompilerGenerated]
-	private DateTime _0024vSA;
+	private DateTime _0024otA;
 
 	[CompilerGenerated]
-	private int _0024VSA;
+	private int _0024OtA;
 
 	[CompilerGenerated]
-	private int _0024wSA;
+	private int _0024ptA;
 
 	[CompilerGenerated]
-	private bool _0024WSA;
+	private bool _0024PtA;
 
 	public int Id
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024TSA;
+			return _0024MtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TSA = value;
+			_0024MtA = value;
 		}
 	}
 
@@ -45,12 +45,12 @@ public class Survey
 		[CompilerGenerated]
 		get
 		{
-			return _0024uSA;
+			return _0024ntA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uSA = value;
+			_0024ntA = value;
 		}
 	}
 
@@ -59,12 +59,12 @@ public class Survey
 		[CompilerGenerated]
 		get
 		{
-			return _0024USA;
+			return _0024NtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024USA = value;
+			_0024NtA = value;
 		}
 	}
 
@@ -73,12 +73,12 @@ public class Survey
 		[CompilerGenerated]
 		get
 		{
-			return _0024vSA;
+			return _0024otA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vSA = value;
+			_0024otA = value;
 		}
 	}
 
@@ -87,12 +87,12 @@ public class Survey
 		[CompilerGenerated]
 		get
 		{
-			return _0024VSA;
+			return _0024OtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VSA = value;
+			_0024OtA = value;
 		}
 	}
 
@@ -101,12 +101,12 @@ public class Survey
 		[CompilerGenerated]
 		get
 		{
-			return _0024wSA;
+			return _0024ptA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wSA = value;
+			_0024ptA = value;
 		}
 	}
 
@@ -115,12 +115,12 @@ public class Survey
 		[CompilerGenerated]
 		get
 		{
-			return _0024WSA;
+			return _0024PtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WSA = value;
+			_0024PtA = value;
 		}
 	}
 

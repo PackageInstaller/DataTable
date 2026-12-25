@@ -95,14 +95,14 @@ public sealed class CSPropCondInfo : IMessage<CSPropCondInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public CSPropCondInfo(CSPropCondInfo _1)
+	public CSPropCondInfo(CSPropCondInfo p1)
 		: this()
 	{
-		Prop_ = _1.Prop_;
-		MinVal_ = _1.MinVal_;
-		MaxVal_ = _1.MaxVal_;
-		IsOr_ = _1.IsOr_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Prop_ = p1.Prop_;
+		MinVal_ = p1.MinVal_;
+		MaxVal_ = p1.MaxVal_;
+		IsOr_ = p1.IsOr_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class CSPropCondInfo : IMessage<CSPropCondInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CSPropCondInfo);
+		return Equals(p1 as CSPropCondInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CSPropCondInfo _1)
+	public bool Equals(CSPropCondInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Prop != _1.Prop)
+		if (Prop != p1.Prop)
 		{
 			return false;
 		}
-		if (MinVal != _1.MinVal)
+		if (MinVal != p1.MinVal)
 		{
 			return false;
 		}
-		if (MaxVal != _1.MaxVal)
+		if (MaxVal != p1.MaxVal)
 		{
 			return false;
 		}
-		if (IsOr != _1.IsOr)
+		if (IsOr != p1.IsOr)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class CSPropCondInfo : IMessage<CSPropCondInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Prop != CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_Unknow)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)Prop);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)Prop);
 		}
 		if (MinVal != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(MinVal);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(MinVal);
 		}
 		if (MaxVal != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(MaxVal);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(MaxVal);
 		}
 		if (IsOr)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsOr);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsOr);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class CSPropCondInfo : IMessage<CSPropCondInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CSPropCondInfo _1)
+	public void MergeFrom(CSPropCondInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Prop != CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_Unknow)
+			if (p1.Prop != CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_Unknow)
 			{
-				Prop = _1.Prop;
+				Prop = p1.Prop;
 			}
-			if (_1.MinVal != 0)
+			if (p1.MinVal != 0)
 			{
-				MinVal = _1.MinVal;
+				MinVal = p1.MinVal;
 			}
-			if (_1.MaxVal != 0)
+			if (p1.MaxVal != 0)
 			{
-				MaxVal = _1.MaxVal;
+				MaxVal = p1.MaxVal;
 			}
-			if (_1.IsOr)
+			if (p1.IsOr)
 			{
-				IsOr = _1.IsOr;
+				IsOr = p1.IsOr;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Prop_ = (CelebrifyStoryOriginPropType)_1.ReadEnum();
+				Prop_ = (CelebrifyStoryOriginPropType)p1.ReadEnum();
 				break;
 			case 16u:
-				MinVal = _1.ReadInt32();
+				MinVal = p1.ReadInt32();
 				break;
 			case 24u:
-				MaxVal = _1.ReadInt32();
+				MaxVal = p1.ReadInt32();
 				break;
 			case 32u:
-				IsOr = _1.ReadBool();
+				IsOr = p1.ReadBool();
 				break;
 			}
 		}

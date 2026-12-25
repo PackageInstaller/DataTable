@@ -8,9 +8,9 @@ public class HallRestItemController : HallSceneBaseItemController
 	[AutoBind(".", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_ctrl;
 
-	public void ShowItem(HallCharSlotSetting _1)
+	public void ShowItem(HallCharSlotSetting p1)
 	{
-		m_slot = _1;
+		m_slot = p1;
 		ShowInternal();
 	}
 

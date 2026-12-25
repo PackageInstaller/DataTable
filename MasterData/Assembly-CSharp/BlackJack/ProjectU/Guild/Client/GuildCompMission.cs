@@ -8,10 +8,10 @@ public class GuildCompMission : GuildCompMissionBase, IGuildCompMission, IGuildC
 
 	protected IGuildContextEnv m_contextEnv;
 
-	public GuildCompMission(IGuildCompOwner _1, IGuildMissionDataContainer _1, IGuildContextEnv _1)
-		: base(_1, _1, _1)
+	public GuildCompMission(IGuildCompOwner p1, IGuildMissionDataContainer p2, IGuildContextEnv p3)
+		: base(p1, p2, p3)
 	{
-		m_contextEnv = _1;
+		m_contextEnv = p3;
 	}
 
 	public override bool Init()
@@ -20,7 +20,7 @@ public class GuildCompMission : GuildCompMissionBase, IGuildCompMission, IGuildC
 		{
 			return false;
 		}
-		m_compBasic = m_owner._0024hcC() as IGuildCompBasic;
+		m_compBasic = m_owner._0024cdC() as IGuildCompBasic;
 		return true;
 	}
 

@@ -45,15 +45,15 @@ public class DustGoodsItem : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Show(ConfigDataSelectTimesExchangeInfo _1, int _1)
+	public void Show(ConfigDataSelectTimesExchangeInfo p1, int p2)
 	{
-		int num = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024caD(_1.ID);
-		m_txtChangeTimes.text = $"{num}/{_1.ExchangeTimes}";
-		m_txtValue.text = _1.NeedSelectTimes.ToString();
-		CommonLogicUtil.ConvertDropIdToBagItemBase(_1.Reward, out var _2);
-		if (_2.Count > 0)
+		int num = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024ebD(p1.ID);
+		m_txtChangeTimes.text = $"{num}/{p1.ExchangeTimes}";
+		m_txtValue.text = p1.NeedSelectTimes.ToString();
+		CommonLogicUtil.ConvertDropIdToBagItemBase(p1.Reward, out var p3);
+		if (p3.Count > 0)
 		{
-			m_itemRwdCtrl.SetItemInfo(_2.get_Item(0), _2.get_Item(0).m_count > 0);
+			m_itemRwdCtrl.SetItemInfo(p3.get_Item(0), p3.get_Item(0).m_count > 0);
 			m_itemRwdCtrl.Init();
 			m_itemRwdCtrl.RegisterDefaultItemClick();
 		}
@@ -61,7 +61,7 @@ public class DustGoodsItem : UIControllerBase
 		{
 			m_itemRwdCtrl.SetNoItemInfo();
 		}
-		if (_1.ExchangeTimes > num && _1.NeedSelectTimes <= _1)
+		if (p1.ExchangeTimes > num && p1.NeedSelectTimes <= p2)
 		{
 			m_btnExchange.interactable = true;
 			m_btnState.SetToUIStateExtra("Normal");
@@ -71,7 +71,7 @@ public class DustGoodsItem : UIControllerBase
 			m_btnExchange.interactable = false;
 			m_btnState.SetToUIStateExtra("Gray");
 		}
-		m_cfg = _1;
+		m_cfg = p1;
 	}
 
 	private void OnExchange()
@@ -81,11 +81,11 @@ public class DustGoodsItem : UIControllerBase
 		selectCardGetAccRewardNetTask.Start();
 	}
 
-	private void OnGetRwd(int _1, List<BagItem> _1)
+	private void OnGetRwd(int p1, List<BagItem> p2)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
-			ShowRewardUITask.StartUITask(_1);
+			ShowRewardUITask.StartUITask(p2);
 			if (onExchange != null)
 			{
 				onExchange();
@@ -93,7 +93,7 @@ public class DustGoodsItem : UIControllerBase
 		}
 		else
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 		}
 	}
 }

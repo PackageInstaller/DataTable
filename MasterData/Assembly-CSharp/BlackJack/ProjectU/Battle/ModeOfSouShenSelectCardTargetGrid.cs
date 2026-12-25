@@ -5,38 +5,38 @@ namespace BlackJack.ProjectU.Battle;
 
 public class ModeOfSouShenSelectCardTargetGrid : ModeBase
 {
-	public override void Process(BattleModeHandler _1, Grid2D _1)
+	public override void Process(BattleModeHandler p1, Grid2D p2)
 	{
-		if (_1.SouShenCardTargetData == null)
+		if (p1.SouShenCardTargetData == null)
 		{
 			Debug.LogError("modeHandler.SouShenCardTargetData==null");
-			_1.SetUIState2Default(BattleUILayoutEnum.SouShenHandCard);
+			p1.SetUIState2Default(BattleUILayoutEnum.SouShenHandCard);
 			return;
 		}
-		int cardInstanceId = _1.SouShenCardTargetData.CardInstanceId;
+		int cardInstanceId = p1.SouShenCardTargetData.CardInstanceId;
 		if (BattleCardGameHelper.IsSingleTargetCard(BattleStaticVar.hostTeamControllerId, cardInstanceId))
 		{
 			Debug.LogError("卡牌目标为单目标，不应该进入此模式");
-			_1.SetUIState2Default(BattleUILayoutEnum.SouShenHandCard);
+			p1.SetUIState2Default(BattleUILayoutEnum.SouShenHandCard);
 			return;
 		}
-		Grid2D firstTarget = _1.SouShenCardTargetData.FirstTarget;
-		if (!BattleStaticVar.mainBattle._0024uYC(BattleStaticVar.hostTeamControllerId, cardInstanceId, firstTarget, out var _, out var _3))
+		Grid2D firstTarget = p1.SouShenCardTargetData.FirstTarget;
+		if (!BattleStaticVar.mainBattle._0024vZC(BattleStaticVar.hostTeamControllerId, cardInstanceId, firstTarget, out var _, out var p4))
 		{
 			Debug.LogError("GetSouShenCardPlaceableGrids error");
-			_1.SetUIState2Default(BattleUILayoutEnum.SouShenHandCard);
+			p1.SetUIState2Default(BattleUILayoutEnum.SouShenHandCard);
 		}
-		else if (!_3.Contains(_1))
+		else if (!p4.Contains(p2))
 		{
-			Debug.Log($"点击到有效格子外 clickGrid:{_1}");
+			Debug.Log($"点击到有效格子外 clickGrid:{p2}");
 		}
-		else if (Grid2D._0024bfb(firstTarget, _1))
+		else if (Grid2D._0024hFb(firstTarget, p2))
 		{
-			Debug.Log($"点击到已选择的第一目标格子 clickGrid:{_1}");
+			Debug.Log($"点击到已选择的第一目标格子 clickGrid:{p2}");
 		}
 		else
 		{
-			_1.SetUIState2SouShenCardTargetConfirm(BattleStaticVar.hostTeamControllerId, _1, cardInstanceId, _1: false);
+			p1.SetUIState2SouShenCardTargetConfirm(BattleStaticVar.hostTeamControllerId, p2, cardInstanceId, p4: false);
 		}
 	}
 }

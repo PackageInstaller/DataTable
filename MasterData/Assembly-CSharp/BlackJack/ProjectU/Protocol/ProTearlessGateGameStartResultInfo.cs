@@ -61,12 +61,12 @@ public sealed class ProTearlessGateGameStartResultInfo : IMessage<ProTearlessGat
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateGameStartResultInfo(ProTearlessGateGameStartResultInfo _1)
+	public ProTearlessGateGameStartResultInfo(ProTearlessGateGameStartResultInfo p1)
 		: this()
 	{
-		BasicResultInfo_ = ((_1.BasicResultInfo_ != null) ? _1.BasicResultInfo_.Clone() : null);
-		GameInfo_ = ((_1.GameInfo_ != null) ? _1.GameInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		BasicResultInfo_ = ((p1.BasicResultInfo_ != null) ? p1.BasicResultInfo_.Clone() : null);
+		GameInfo_ = ((p1.GameInfo_ != null) ? p1.GameInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProTearlessGateGameStartResultInfo : IMessage<ProTearlessGat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateGameStartResultInfo);
+		return Equals(p1 as ProTearlessGateGameStartResultInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateGameStartResultInfo _1)
+	public bool Equals(ProTearlessGateGameStartResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(BasicResultInfo, _1.BasicResultInfo))
+		if (!object.Equals(BasicResultInfo, p1.BasicResultInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(GameInfo, _1.GameInfo))
+		if (!object.Equals(GameInfo, p1.GameInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProTearlessGateGameStartResultInfo : IMessage<ProTearlessGat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (BasicResultInfo_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(BasicResultInfo);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(BasicResultInfo);
 		}
 		if (GameInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(GameInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(GameInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,55 +167,55 @@ public sealed class ProTearlessGateGameStartResultInfo : IMessage<ProTearlessGat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateGameStartResultInfo _1)
+	public void MergeFrom(ProTearlessGateGameStartResultInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.BasicResultInfo_ != null)
+		if (p1.BasicResultInfo_ != null)
 		{
 			if (BasicResultInfo_ == null)
 			{
 				BasicResultInfo_ = new ProTearlessGateResultInfo();
 			}
-			BasicResultInfo.MergeFrom(_1.BasicResultInfo);
+			BasicResultInfo.MergeFrom(p1.BasicResultInfo);
 		}
-		if (_1.GameInfo_ != null)
+		if (p1.GameInfo_ != null)
 		{
 			if (GameInfo_ == null)
 			{
 				GameInfo_ = new ProTearlessGateGameInfo();
 			}
-			GameInfo.MergeFrom(_1.GameInfo);
+			GameInfo.MergeFrom(p1.GameInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (BasicResultInfo_ == null)
 				{
 					BasicResultInfo_ = new ProTearlessGateResultInfo();
 				}
-				_1.ReadMessage(BasicResultInfo_);
+				p1.ReadMessage(BasicResultInfo_);
 				break;
 			case 18u:
 				if (GameInfo_ == null)
 				{
 					GameInfo_ = new ProTearlessGateGameInfo();
 				}
-				_1.ReadMessage(GameInfo_);
+				p1.ReadMessage(GameInfo_);
 				break;
 			}
 		}

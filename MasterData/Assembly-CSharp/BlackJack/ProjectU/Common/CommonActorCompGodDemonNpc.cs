@@ -10,32 +10,30 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 	private class OverrideNPCGodDemonLinkSlotInfo
 	{
 		[CompilerGenerated]
-		private ActorSign? _0024vJ;
+		private ActorSign? _0024VJ;
 
 		[CompilerGenerated]
-		private int? _0024VJ;
+		private int? _0024wJ;
 
 		[CompilerGenerated]
-		private ActorSign? _0024wJ;
+		private ActorSign? _0024WJ;
 
 		[CompilerGenerated]
-		private int? _0024WJ;
+		private int? _0024xJ;
+
+		[CompilerGenerated]
+		private Dictionary<ActorSign, int> _0024jnb;
+
+		[CompilerGenerated]
+		private Dictionary<ActorSign, int> _0024Jnb;
+
+		[CompilerGenerated]
+		private int? _0024knb;
+
+		[CompilerGenerated]
+		private int? _0024Knb;
 
 		public ActorSign? AttackSign
-		{
-			[CompilerGenerated]
-			get
-			{
-				return _0024vJ;
-			}
-			[CompilerGenerated]
-			set
-			{
-				_0024vJ = value;
-			}
-		}
-
-		public int? AttackLinkCount
 		{
 			[CompilerGenerated]
 			get
@@ -49,7 +47,7 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 			}
 		}
 
-		public ActorSign? DefendSign
+		public int? AttackLinkCount
 		{
 			[CompilerGenerated]
 			get
@@ -63,7 +61,7 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 			}
 		}
 
-		public int? DefendLinkCount
+		public ActorSign? DefendSign
 		{
 			[CompilerGenerated]
 			get
@@ -76,34 +74,90 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 				_0024WJ = value;
 			}
 		}
+
+		public int? DefendLinkCount
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _0024xJ;
+			}
+			[CompilerGenerated]
+			set
+			{
+				_0024xJ = value;
+			}
+		}
+
+		public Dictionary<ActorSign, int> AttackRatios
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _0024jnb;
+			}
+			[CompilerGenerated]
+			set
+			{
+				_0024jnb = value;
+			}
+		}
+
+		public Dictionary<ActorSign, int> DefendRatios
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _0024Jnb;
+			}
+			[CompilerGenerated]
+			set
+			{
+				_0024Jnb = value;
+			}
+		}
+
+		public int? AttackExtraRatio
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _0024knb;
+			}
+			[CompilerGenerated]
+			set
+			{
+				_0024knb = value;
+			}
+		}
+
+		public int? DefendExtraRatio
+		{
+			[CompilerGenerated]
+			get
+			{
+				return _0024Knb;
+			}
+			[CompilerGenerated]
+			set
+			{
+				_0024Knb = value;
+			}
+		}
 	}
 
-	private ICommonActorCompBasic _0024tJ;
+	private ICommonActorCompBasic _0024TJ;
 
 	[CompilerGenerated]
-	private ConfigDataCharacterBaseGodDemonInfo _0024TJ;
+	private ConfigDataCharacterBaseGodDemonInfo _0024uJ;
 
 	[CompilerGenerated]
-	private ConfigDataNPCCharacterGodDemonLinkSlotInfo _0024uJ;
+	private ConfigDataNPCCharacterGodDemonLinkSlotInfo _0024UJ;
 
 	[CompilerGenerated]
-	private OverrideNPCGodDemonLinkSlotInfo _0024UJ;
+	private OverrideNPCGodDemonLinkSlotInfo _0024vJ;
 
 	private ConfigDataCharacterBaseGodDemonInfo _0024a
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024TJ;
-		}
-		[CompilerGenerated]
-		set
-		{
-			_0024TJ = value;
-		}
-	}
-
-	private ConfigDataNPCCharacterGodDemonLinkSlotInfo _0024A
 	{
 		[CompilerGenerated]
 		get
@@ -117,7 +171,7 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 		}
 	}
 
-	private OverrideNPCGodDemonLinkSlotInfo _0024b
+	private ConfigDataNPCCharacterGodDemonLinkSlotInfo _0024A
 	{
 		[CompilerGenerated]
 		get
@@ -131,25 +185,39 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 		}
 	}
 
-	public CommonActorCompGodDemonNpc(ICommonActorCompOwner _1)
-		: base(_1)
+	private OverrideNPCGodDemonLinkSlotInfo _0024b
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024vJ;
+		}
+		[CompilerGenerated]
+		set
+		{
+			_0024vJ = value;
+		}
+	}
+
+	public CommonActorCompGodDemonNpc(ICommonActorCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		_0024tJ = m_owner._0024SGd();
-		_0024A = ConfigDataLoader.Instance.GetConfigDataNPCCharacterGodDemonLinkSlotInfo(_0024tJ._0024ZMC().GodDemonSlotInfoID);
+		_0024TJ = m_owner._0024UHd();
+		_0024A = ConfigDataLoader.Instance.GetConfigDataNPCCharacterGodDemonLinkSlotInfo(_0024TJ._0024yNC().GodDemonSlotInfoID);
 		return true;
 	}
 
-	public bool _0024UiC()
+	public bool _0024QjC()
 	{
-		ActorSign actorSign = _0024tJ._0024cFC();
+		ActorSign actorSign = _0024TJ._0024XgC();
 		if (actorSign != ActorSign.ActorSign_God)
 		{
 			return actorSign == ActorSign.ActorSign_Demon;
@@ -157,71 +225,76 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 		return true;
 	}
 
-	public CharInstanceGodDemonRefInfo _0024GoC()
+	public CharInstanceGodDemonRefInfo _0024fpC()
 	{
 		return null;
 	}
 
-	public ConfigDataCharacterBaseGodDemonInfo _0024viC()
+	public ConfigDataCharacterBaseGodDemonInfo _0024rjC()
 	{
-		if (!_0024UiC())
+		if (!_0024QjC())
 		{
 			return null;
 		}
 		if (_0024a == null)
 		{
-			_0024a = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)_0024tJ._0024cFC());
+			_0024a = ConfigDataLoader.Instance.GetConfigDataCharacterBaseGodDemonInfo((int)_0024TJ._0024XgC());
 		}
 		return _0024a;
 	}
 
-	public bool _0024ViC(bool _1, int _1, out int _1)
+	public bool _0024RjC(bool p1, int p2, out int p3)
 	{
-		_1 = 0;
-		if (!_0024UiC() || !_0024tv())
+		p3 = 0;
+		if (!_0024QjC() || !_0024Uv())
 		{
-			_1 = 15151;
+			p3 = 15151;
 			return false;
 		}
-		int num = _0024Sv(_1);
-		if (_1 > 0 && _1 <= num)
+		int num = _0024uv(p1);
+		if (p2 > 0 && p2 <= num)
 		{
 			return true;
 		}
-		_1 = 15152;
+		p3 = 15152;
 		return false;
 	}
 
-	public int _0024wiC(bool _1, int _1)
+	public int _0024sjC(bool p1, int p2)
 	{
 		return 0;
 	}
 
-	public int _0024WiC(bool _1, int _1)
+	public int _0024SjC(bool p1, int p2)
 	{
 		return 0;
 	}
 
-	public Dictionary<ActorSign, int> _0024hoC(bool _1, List<int> _1)
+	public Dictionary<ActorSign, int> _0024FpC(bool p1, List<int> p2)
 	{
 		Dictionary<ActorSign, int> dictionary = new Dictionary<ActorSign, int>(EqualityComparer.s_actorSignComparer);
-		if (!_0024UiC() || !_0024tv())
+		if (!_0024QjC() || !_0024Uv())
 		{
 			return dictionary;
 		}
-		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024viC();
+		Dictionary<ActorSign, int> dictionary2 = _0024egA(p1);
+		if (dictionary2 != null)
+		{
+			return new Dictionary<ActorSign, int>(dictionary2, EqualityComparer.s_actorSignComparer);
+		}
+		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024rjC();
 		if (configDataCharacterBaseGodDemonInfo == null)
 		{
 			return dictionary;
 		}
-		ActorSign actorSign = _0024sv(_1);
+		ActorSign actorSign = _0024Tv(p1);
 		if (actorSign == ActorSign.ActorSign_None)
 		{
 			return dictionary;
 		}
-		int num = _0024Sv(_1);
+		int num = _0024uv(p1);
 		RepeatedField<int> repeatedField = configDataCharacterBaseGodDemonInfo.DefendLinkSlotIds;
-		if (_1)
+		if (p1)
 		{
 			repeatedField = configDataCharacterBaseGodDemonInfo.AttackLinkSlotIds;
 		}
@@ -243,58 +316,64 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 		return dictionary;
 	}
 
-	public bool _0024xiC(bool _1, out ActorSign _1)
+	public bool _0024tjC(bool p1, out ActorSign p2)
 	{
-		_1 = ActorSign.ActorSign_Fire;
-		if (!_0024UiC() || !_0024tv())
+		p2 = ActorSign.ActorSign_Fire;
+		if (!_0024QjC() || !_0024Uv())
 		{
 			return false;
 		}
-		_1 = _0024sv(_1);
-		if (_1 != ActorSign.ActorSign_None)
+		p2 = _0024Tv(p1);
+		if (p2 != ActorSign.ActorSign_None)
 		{
-			return _1 != ActorSign.ActorSign_Unknow;
+			return p2 != ActorSign.ActorSign_Unknow;
 		}
 		return false;
 	}
 
-	public int _0024XiC(bool _1, List<int> _1 = null)
+	public int _0024TjC(bool p1, List<int> p2 = null)
 	{
-		if (!_0024UiC() || !_0024tv())
+		if (!_0024QjC() || !_0024Uv())
 		{
 			return 0;
 		}
-		return _0024Sv(_1);
+		return _0024uv(p1);
 	}
 
-	public bool _0024HoC(bool _1, List<int> _1, out int _1)
+	public bool _0024gpC(bool p1, List<int> p2, out int p3)
 	{
-		_1 = 0;
-		if (!_0024UiC() || !_0024tv())
+		p3 = 0;
+		if (!_0024QjC() || !_0024Uv())
 		{
 			return false;
 		}
-		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024viC();
+		if (_0024egA(p1) != null)
+		{
+			int? num = (p1 ? _0024b.AttackExtraRatio : _0024b.DefendExtraRatio);
+			p3 = num.GetValueOrDefault();
+			return num.HasValue;
+		}
+		ConfigDataCharacterBaseGodDemonInfo configDataCharacterBaseGodDemonInfo = _0024rjC();
 		if (configDataCharacterBaseGodDemonInfo == null)
 		{
 			return false;
 		}
 		List<int> list = configDataCharacterBaseGodDemonInfo.DefendLinkSlotIds;
-		if (_1)
+		if (p1)
 		{
 			list = configDataCharacterBaseGodDemonInfo.AttackLinkSlotIds;
 		}
-		if (_0024Sv(_1) < list.Count)
+		if (_0024uv(p1) < list.Count)
 		{
 			return false;
 		}
-		ActorSign actorSign = _0024sv(_1);
+		ActorSign actorSign = _0024Tv(p1);
 		if (actorSign == ActorSign.ActorSign_None)
 		{
 			return false;
 		}
 		List<LinkExtInfo> list2 = configDataCharacterBaseGodDemonInfo.DefendLinkExtRatioes;
-		if (_1)
+		if (p1)
 		{
 			list2 = configDataCharacterBaseGodDemonInfo.AttackLinkExtRatioes;
 		}
@@ -306,96 +385,114 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 		{
 			if (item.Sign == actorSign)
 			{
-				_1 = item.Ratio;
+				p3 = item.Ratio;
 				return true;
 			}
 		}
 		return false;
 	}
 
-	public int _0024yiC(bool _1, List<int> _1, ActorSign _1)
+	public int _0024ujC(bool p1, List<int> p2, ActorSign p3)
 	{
-		if (!_0024UiC() || !_0024tv())
+		if (!_0024QjC() || !_0024Uv())
 		{
 			return 0;
 		}
-		if (!_0024xiC(_1, out var _2))
+		if (!_0024tjC(p1, out var p4))
 		{
 			return 0;
 		}
-		if (ActorSignMultHelper.GetActorSignRestraint(_2, _1) <= 0)
+		if (ActorSignMultHelper.GetActorSignRestraint(p4, p3) <= 0)
 		{
 			return 0;
 		}
 		int num = 0;
-		foreach (KeyValuePair<ActorSign, int> item in _0024hoC(_1, _1))
+		foreach (KeyValuePair<ActorSign, int> item in _0024FpC(p1, p2))
 		{
 			num += item.Value;
 		}
-		if (num > 0 && _0024HoC(_1, _1, out var _3))
+		if (num > 0 && _0024gpC(p1, p2, out var p5))
 		{
-			num += _3;
+			num += p5;
 		}
 		return num;
 	}
 
-	public bool _0024aIC(bool _1, int _1, int _1, int _1, out int _1)
+	public bool _0024wjC(bool p1, int p2, int p3, int p4, out int p5)
 	{
-		_1 = 15151;
+		p5 = 15151;
 		return false;
 	}
 
-	public int _0024AIC(bool _1, int _1, int _1, int _1)
+	public int _0024WjC(bool p1, int p2, int p3, int p4)
 	{
 		return 0;
 	}
 
-	public void _0024bIC(int _1)
+	public void _0024xjC(int p1)
 	{
 	}
 
-	public IEnumerable<int> _0024BIC()
+	public IEnumerable<int> _0024XjC()
 	{
 		yield break;
 	}
 
-	public int _0024cIC(int _1, int _1, out int _1)
+	public int _0024yjC(int p1, int p2, out int p3)
 	{
-		_1 = 15151;
+		p3 = 15151;
 		return 0;
 	}
 
-	public List<int> _0024YiC(bool _1)
+	public List<int> _0024UjC(bool p1)
 	{
 		return new List<int>();
 	}
 
-	public List<int> _0024ziC(bool _1)
+	public List<int> _0024vjC(bool p1)
 	{
 		return new List<int>();
 	}
 
-	public void _0024ZiC(bool _1, ActorSign? _1, int? _1)
+	public void _0024CIe(bool p1, ActorSign? p2, int? p3, Dictionary<ActorSign, int> p4 = null, int? p5 = null)
 	{
 		if (_0024b == null)
 		{
 			_0024b = new OverrideNPCGodDemonLinkSlotInfo();
 		}
-		if (_1)
+		Dictionary<ActorSign, int> dictionary = ((p4 == null) ? null : new Dictionary<ActorSign, int>(p4, EqualityComparer.s_actorSignComparer));
+		if (p1)
 		{
-			_0024b.AttackSign = _1;
-			_0024b.AttackLinkCount = _1;
+			_0024b.AttackSign = p2;
+			_0024b.AttackLinkCount = p3;
+			_0024b.AttackRatios = dictionary;
+			_0024b.AttackExtraRatio = p5;
 		}
 		else
 		{
-			_0024b.DefendSign = _1;
-			_0024b.DefendLinkCount = _1;
+			_0024b.DefendSign = p2;
+			_0024b.DefendLinkCount = p3;
+			_0024b.DefendRatios = dictionary;
+			_0024b.DefendExtraRatio = p5;
 		}
 	}
 
-	private ActorSign _0024sv(bool _1)
+	private Dictionary<ActorSign, int> _0024egA(bool p1)
 	{
-		if (_1)
+		if (_0024b == null)
+		{
+			return null;
+		}
+		if (!p1)
+		{
+			return _0024b.DefendRatios;
+		}
+		return _0024b.AttackRatios;
+	}
+
+	private ActorSign _0024Tv(bool p1)
+	{
+		if (p1)
 		{
 			if (_0024b != null && _0024b.AttackSign.HasValue)
 			{
@@ -420,9 +517,9 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 		return ActorSign.ActorSign_None;
 	}
 
-	private int _0024Sv(bool _1)
+	private int _0024uv(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			if (_0024b != null && _0024b.AttackLinkCount.HasValue)
 			{
@@ -447,7 +544,7 @@ public class CommonActorCompGodDemonNpc : CommonActorCompBase, ICommonActorCompG
 		return 0;
 	}
 
-	private bool _0024tv()
+	private bool _0024Uv()
 	{
 		if (_0024A == null)
 		{

@@ -31,10 +31,10 @@ public class ScrollRectPageBase : MonoBehaviour, IBeginDragHandler, IEventSystem
 
 	public event Action<int, int> EventOnPageChanged;
 
-	public void Initialize(int _1)
+	public void Initialize(int p1)
 	{
 		m_scrollRect = transform.GetComponent<ScrollRect>();
-		PageCount = Mathf.CeilToInt((float)_1 * 1f / (float)m_itemCountOnePage);
+		PageCount = Mathf.CeilToInt((float)p1 * 1f / (float)m_itemCountOnePage);
 		if (PageCount != 0)
 		{
 			m_pageNormalizedPositionList.Clear();
@@ -72,23 +72,23 @@ public class ScrollRectPageBase : MonoBehaviour, IBeginDragHandler, IEventSystem
 		return true;
 	}
 
-	private void UpdateScrollRectNormalizedPosition(float _1)
+	private void UpdateScrollRectNormalizedPosition(float p1)
 	{
-		float normalizedPosition = Mathf.Lerp(NormalizedPosition, m_pageNormalizedPositionList.get_Item(m_currentPageIndex), _1);
+		float normalizedPosition = Mathf.Lerp(NormalizedPosition, m_pageNormalizedPositionList.get_Item(m_currentPageIndex), p1);
 		NormalizedPosition = normalizedPosition;
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
 		m_isDragging = true;
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
-		m_isSlip2Back = _1.delta.x < 0f;
+		m_isSlip2Back = p1.delta.x < 0f;
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		m_isDragging = false;
 		int num = Mathf.Clamp(m_currentPageIndex, 0, m_pageNormalizedPositionList.Count - 1);

@@ -48,7 +48,7 @@ public class ArenaDefendMapUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		SetButtonClickListener("m_closeButton", OnCloseButtonClick);
 		SetButtonClickListener("m_blackBGButton", OnCloseButtonClick);
-		m_commonUIState.SetActiveSafely(_1: false);
+		m_commonUIState.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -61,12 +61,12 @@ public class ArenaDefendMapUIController : UIControllerBase
 		m_defendMapCtrlList.Clear();
 	}
 
-	public void UpdateDefendMapItemList(ArenaPlayerInfo _1, bool _1)
+	public void UpdateDefendMapItemList(ArenaPlayerInfo p1, bool p2)
 	{
-		m_commonUIState.SetToUIStateExtra("Show", !_1, false);
-		CurrentSelectMapId = _1.CurDefensiveBattleMapId;
+		m_commonUIState.SetToUIStateExtra("Show", !p2, p3: false);
+		CurrentSelectMapId = p1.CurDefensiveBattleMapId;
 		int num = 0;
-		foreach (KeyValuePair<int, ArenaDefensiveInfo> item in _1.BattleMap2Defensive)
+		foreach (KeyValuePair<int, ArenaDefensiveInfo> item in p1.BattleMap2Defensive)
 		{
 			ArenaDefendMapItemUIController arenaDefendMapItemUIController;
 			if (num >= m_defendMapCtrlList.Count)
@@ -82,7 +82,7 @@ public class ArenaDefendMapUIController : UIControllerBase
 			{
 				arenaDefendMapItemUIController = m_defendMapCtrlList.get_Item(num);
 			}
-			arenaDefendMapItemUIController.UpdateInfo(_1, item.Value, item.Key == CurrentSelectMapId, _1);
+			arenaDefendMapItemUIController.UpdateInfo(p1, item.Value, item.Key == CurrentSelectMapId, p2);
 			num++;
 		}
 		while (num < m_defendMapCtrlList.Count)
@@ -91,42 +91,42 @@ public class ArenaDefendMapUIController : UIControllerBase
 		}
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
-		m_commonUIState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_commonUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			m_commonUIState.SetActiveSafely(_1: false);
+			m_commonUIState.SetActiveSafely(p2: false);
 		});
 	}
 
-	private void OnDefendFormation(int _1)
+	private void OnDefendFormation(int p1)
 	{
-		OnClickDefendMapItem(_1);
+		OnClickDefendMapItem(p1);
 		if (EventOnDefendFormation != null)
 		{
-			EventOnDefendFormation(_1);
+			EventOnDefendFormation(p1);
 		}
 	}
 
-	private void OnDefendMapSelectCallBack(int _1)
+	private void OnDefendMapSelectCallBack(int p1)
 	{
-		CurrentSelectMapId = _1;
-		OnClickDefendMapItem(_1);
+		CurrentSelectMapId = p1;
+		OnClickDefendMapItem(p1);
 	}
 
-	private void OnClickDefendMapItem(int _1)
+	private void OnClickDefendMapItem(int p1)
 	{
 		if (EventOnClickDefendMapItem != null)
 		{
-			EventOnClickDefendMapItem(_1);
+			EventOnClickDefendMapItem(p1);
 		}
 	}
 
-	private void OnGetDefendAchievementRewardClickCallBack(int _1, int _1)
+	private void OnGetDefendAchievementRewardClickCallBack(int p1, int p2)
 	{
 		if (EventOnGetDefendAchievementRewardClickCallBack != null)
 		{
-			EventOnGetDefendAchievementRewardClickCallBack(_1, _1);
+			EventOnGetDefendAchievementRewardClickCallBack(p1, p2);
 		}
 	}
 }

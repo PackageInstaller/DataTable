@@ -42,19 +42,19 @@ public sealed class GuildCallAccRwdItemUIController : UIControllerBase
 
 	public ItemInfo curItemInfo => m_curItemInfo;
 
-	public void ShowItemInfo(BagItem _1, int _1, int _1, int _1, int _1)
+	public void ShowItemInfo(BagItem p1, int p2, int p3, int p4, int p5)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			m_curItemInfo = new ItemInfo();
-			m_curItemInfo.ItemId = _1.m_itemId;
-			m_curItemInfo.ItemType = _1.m_type;
-			m_curItemInfo.Count = _1.m_count;
-			m_curStage = _1;
-			m_curState = _1;
-			m_txtDay.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_TheDayth), _1);
-			m_txtValue.text = _1.ToString();
-			switch (_1)
+			m_curItemInfo.ItemId = p1.m_itemId;
+			m_curItemInfo.ItemType = p1.m_type;
+			m_curItemInfo.Count = p1.m_count;
+			m_curStage = p3;
+			m_curState = p2;
+			m_txtDay.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_TheDayth), p4);
+			m_txtValue.text = p5.ToString();
+			switch (p2)
 			{
 			case 2:
 				m_commonUIState.SetToUIStateExtra("Gotten");
@@ -66,10 +66,10 @@ public sealed class GuildCallAccRwdItemUIController : UIControllerBase
 				m_commonUIState.SetToUIStateExtra("Normal");
 				break;
 			}
-			m_goItemIcon.SetActiveSafely(_1: false);
+			m_goItemIcon.SetActiveSafely(p2: false);
 			if (mItemCtrl != null)
 			{
-				mItemCtrl.SetActiveSafely(_1: true);
+				mItemCtrl.SetActiveSafely(p2: true);
 				mItemCtrl.SetItemInfo(m_curItemInfo);
 				mItemCtrl.Init();
 				mItemCtrl.RegisterItemClickEvent(OnClickItem);
@@ -84,7 +84,7 @@ public sealed class GuildCallAccRwdItemUIController : UIControllerBase
 		m_btn.AddClickListener(OnGetReward);
 	}
 
-	private void OnClickItem(UIControllerBase _1)
+	private void OnClickItem(UIControllerBase p1)
 	{
 		OnGetReward();
 	}

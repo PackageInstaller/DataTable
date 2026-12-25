@@ -34,14 +34,14 @@ public class CommonSkillSimpleDescUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		PointDescComponent pointDescComponent = GameObjectUtility.AddControllerToGameObject<PointDescComponent>(gameObject);
-		pointDescComponent.SetGameObject(gameObject, _1: false, null, m_skillDescItem);
+		pointDescComponent.SetGameObject(gameObject, p2: false, null, m_skillDescItem);
 		pointDescComponent.EventOnClose += () =>
 		{
 			gameObject.SetActive(value: false);
 		};
-		m_skillDescPanelLeft.SetActiveSafely(_1: false);
-		m_skillDescPanelRight.SetActiveSafely(_1: true);
-		m_buffDescPanel.SetActiveSafely(_1: false);
+		m_skillDescPanelLeft.SetActiveSafely(p2: false);
+		m_skillDescPanelRight.SetActiveSafely(p2: true);
+		m_buffDescPanel.SetActiveSafely(p2: false);
 		m_rightSkillDescCtrl = GameObjectUtility.AddControllerToGameObject<SkillDescInternalUIControllder>(m_skillDescPanelRight);
 		m_buffDescCtrl = GameObjectUtility.AddControllerToGameObject<BufDescInternalUIController>(m_buffDescPanel);
 	}
@@ -55,62 +55,62 @@ public class CommonSkillSimpleDescUIController : UIControllerBase
 		}
 	}
 
-	public static void ShowSkillDesc(int _1, SkillTypeEnum _1, Transform _1, Vector2 _1 = default(Vector2))
+	public static void ShowSkillDesc(int p1, SkillTypeEnum p2, Transform p3, Vector2 p4 = default(Vector2))
 	{
 		CommonSkillSimpleDescUIController instance = GetInstance();
-		if (null != _1)
+		if (null != p3)
 		{
-			instance.transform.SetParent(_1, worldPositionStays: false);
-			if (_1 != default(Vector2))
+			instance.transform.SetParent(p3, worldPositionStays: false);
+			if (p4 != default(Vector2))
 			{
-				instance.GetComponent<RectTransform>().anchoredPosition = _1;
+				instance.GetComponent<RectTransform>().anchoredPosition = p4;
 			}
 		}
-		instance.SetActiveSafely(_1: true);
-		instance.ShowDesc(_1, _1);
+		instance.SetActiveSafely(p2: true);
+		instance.ShowDesc(p1, p2);
 	}
 
-	public static void ShowSkillDesc(string _1, Transform _1, Vector2 _1 = default(Vector2))
+	public static void ShowSkillDesc(string p1, Transform p2, Vector2 p3 = default(Vector2))
 	{
 		CommonSkillSimpleDescUIController instance = GetInstance();
-		if (null != _1)
+		if (null != p2)
 		{
-			instance.transform.SetParent(_1, worldPositionStays: false);
-			if (_1 != default(Vector2))
+			instance.transform.SetParent(p2, worldPositionStays: false);
+			if (p3 != default(Vector2))
 			{
-				instance.GetComponent<RectTransform>().anchoredPosition = _1;
+				instance.GetComponent<RectTransform>().anchoredPosition = p3;
 			}
 		}
-		instance.SetActiveSafely(_1: true);
-		instance.ShowDesc(_1);
+		instance.SetActiveSafely(p2: true);
+		instance.ShowDesc(p1);
 	}
 
-	public static void ShowBuffDesc(string _1, Transform _1, Vector2 _1 = default(Vector2))
+	public static void ShowBuffDesc(string p1, Transform p2, Vector2 p3 = default(Vector2))
 	{
 		CommonSkillSimpleDescUIController instance = GetInstance();
-		if (null != _1)
+		if (null != p2)
 		{
-			instance.transform.SetParent(_1, worldPositionStays: false);
-			if (_1 != default(Vector2))
+			instance.transform.SetParent(p2, worldPositionStays: false);
+			if (p3 != default(Vector2))
 			{
-				instance.GetComponent<RectTransform>().anchoredPosition = _1;
+				instance.GetComponent<RectTransform>().anchoredPosition = p3;
 			}
 		}
-		instance.SetActiveSafely(_1: true);
-		instance.ShowBuff(_1);
+		instance.SetActiveSafely(p2: true);
+		instance.ShowBuff(p1);
 	}
 
-	public void ShowDesc(int _1, SkillTypeEnum _1)
+	public void ShowDesc(int p1, SkillTypeEnum p2)
 	{
-		m_skillDescPanelRight.SetActiveSafely(_1: true);
-		m_skillDescPanelLeft.SetActiveSafely(_1: false);
-		m_buffDescPanel.SetActiveSafely(_1: false);
-		m_rightSkillDescCtrl.ShowSkillDesc(_1, _1);
+		m_skillDescPanelRight.SetActiveSafely(p2: true);
+		m_skillDescPanelLeft.SetActiveSafely(p2: false);
+		m_buffDescPanel.SetActiveSafely(p2: false);
+		m_rightSkillDescCtrl.ShowSkillDesc(p1, p2);
 	}
 
-	public void ShowDesc(string _1)
+	public void ShowDesc(string p1)
 	{
-		if (int.TryParse(_1, out var result))
+		if (int.TryParse(p1, out var result))
 		{
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(result);
 			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(result);
@@ -125,13 +125,13 @@ public class CommonSkillSimpleDescUIController : UIControllerBase
 		}
 	}
 
-	public void ShowBuff(string _1)
+	public void ShowBuff(string p1)
 	{
-		if (int.TryParse(_1, out var result))
+		if (int.TryParse(p1, out var result))
 		{
-			m_buffDescPanel.SetActiveSafely(_1: true);
-			m_skillDescPanelRight.SetActiveSafely(_1: false);
-			m_skillDescPanelLeft.SetActiveSafely(_1: false);
+			m_buffDescPanel.SetActiveSafely(p2: true);
+			m_skillDescPanelRight.SetActiveSafely(p2: false);
+			m_skillDescPanelLeft.SetActiveSafely(p2: false);
 			m_buffDescCtrl.ShowView(result);
 		}
 	}

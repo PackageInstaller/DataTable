@@ -5,31 +5,31 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ICustomizedCharacterDataContainerBase
 {
-	bool _0024ywe();
+	bool _0024nXe();
 
-	void _0024Ywe();
+	void _0024NXe();
 
-	void _0024zwe();
+	void _0024oXe();
 
-	int _0024Zwe();
+	int _0024OXe();
 
-	IEnumerable<CustomizedCharacterInfo> _0024aWe();
+	IEnumerable<CustomizedCharacterInfo> _0024pXe();
 
-	bool _0024AWe(int _1);
+	bool _0024PXe(int p1);
 
-	void _0024bWe(CustomizedCharacterInfo _1);
+	void _0024qXe(CustomizedCharacterInfo p1);
 
-	CustomizedCharacterInfo _0024BWe(int _1);
+	CustomizedCharacterInfo _0024QXe(int p1);
 
-	void _0024cWe(CustomizedCharacterInfo _1);
+	void _0024rXe(CustomizedCharacterInfo p1);
 
-	void _0024CWe(int _1, long _1);
+	void _0024RXe(int p1, long p2);
 
-	void _0024dWe(int _1, long _1);
+	void _0024sXe(int p1, long p2);
 
-	void _0024DWe(int _1, long _1, int _1);
+	void _0024SXe(int p1, long p2, int p3);
 
-	void _0024eWe(int _1, CharacterEquipType _1, long _1);
+	void _0024tXe(int p1, CharacterEquipType p2, long p3);
 
-	void _0024EWe();
+	void _0024TXe();
 }

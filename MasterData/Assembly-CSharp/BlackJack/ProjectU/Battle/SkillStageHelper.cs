@@ -9,67 +9,67 @@ namespace BlackJack.ProjectU.Battle;
 
 public static class SkillStageHelper
 {
-	public static bool PlaySkillStageOnStartOrEndDrama(bool _1, ActionProcessClip _1, ActionProcess _1, Action<int, int> _1)
+	public static bool PlaySkillStageOnStartOrEndDrama(bool p1, ActionProcessClip p2, ActionProcess p3, Action<int, int> p4)
 	{
 		int totalStage = 0;
 		int currentStage = 0;
 		try
 		{
-			if (_1 == null)
+			if (p2 == null)
 			{
 				return false;
 			}
 			ConfigDataSkillInfo configDataSkillInfo = null;
 			int skillId;
-			int num;
-			if (_1)
+			int p5;
+			if (p1)
 			{
-				if (!(_1 is ActionProcessSkillStageBegin actionProcessSkillStageBegin))
+				if (!(p3 is ActionProcessSkillStageBegin actionProcessSkillStageBegin))
 				{
 					return false;
 				}
 				skillId = actionProcessSkillStageBegin.m_skillId;
 				currentStage = actionProcessSkillStageBegin.m_stage;
-				num = actionProcessSkillStageBegin.m_owner._0024AFC();
+				p5 = actionProcessSkillStageBegin.m_owner._0024wgC();
 			}
 			else
 			{
-				if (!(_1 is ActionProcessSkillStageEnd actionProcessSkillStageEnd))
+				if (!(p3 is ActionProcessSkillStageEnd actionProcessSkillStageEnd))
 				{
 					return false;
 				}
 				skillId = actionProcessSkillStageEnd.m_skillId;
 				currentStage = actionProcessSkillStageEnd.m_stage;
-				num = actionProcessSkillStageEnd.m_owner._0024AFC();
+				p5 = actionProcessSkillStageEnd.m_owner._0024wgC();
 			}
 			configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(skillId);
 			if (configDataSkillInfo == null || configDataSkillInfo.CastSkillBehaviorIds.Count == 0)
 			{
 				return false;
 			}
-			int num2 = configDataSkillInfo.CastSkillBehaviorIds.get_Item(0);
-			ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(num2);
+			int p6 = configDataSkillInfo.CastSkillBehaviorIds.get_Item(0);
+			ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(p6);
 			if (configDataDramaBehavior == null || currentStage < 0 || configDataDramaBehavior.MultiPerformDramaBehaviorList.Count < currentStage)
 			{
 				return false;
 			}
 			totalStage = configDataDramaBehavior.MultiPerformDramaBehaviorList.Count;
-			int num3 = configDataDramaBehavior.MultiPerformDramaBehaviorList.get_Item(currentStage - 1);
-			ConfigDataDramaBehavior configDataDramaBehavior2 = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(num3);
+			int p7 = configDataDramaBehavior.MultiPerformDramaBehaviorList.get_Item(currentStage - 1);
+			ConfigDataDramaBehavior configDataDramaBehavior2 = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(p7);
 			if (configDataDramaBehavior2 == null)
 			{
 				return false;
 			}
-			string text = (_1 ? configDataDramaBehavior2.DramaOnSkillStageStart : configDataDramaBehavior2.DramaOnSkillStageEnd);
+			string text = (p1 ? configDataDramaBehavior2.DramaOnSkillStageStart : configDataDramaBehavior2.DramaOnSkillStageEnd);
 			if (string.IsNullOrEmpty(text))
 			{
 				return false;
 			}
-			return PlayDrama(num, text, _1.isScenePerformance, () =>
+			return PlayDrama(p5, text, p2.isScenePerformance, () =>
 			{
-				if (_1 != null)
+				if (p4 != null)
 				{
-					_1(totalStage, currentStage);
+					p4(totalStage, currentStage);
 				}
 			});
 		}
@@ -80,13 +80,13 @@ public static class SkillStageHelper
 		}
 	}
 
-	private static bool PlayDrama(int _1, string _1, bool _1, Action _1)
+	private static bool PlayDrama(int p1, string p2, bool p3, Action p4)
 	{
 		try
 		{
-			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(_1);
+			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p1);
 			DramaTimeline dramaTimeline = null;
-			DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024oub(_1);
+			DramaSequenceAnimationWrap dramaSequenceAnimationWrap = sceneActor.DramaContainer._0024VUb(p2);
 			if (dramaSequenceAnimationWrap != null)
 			{
 				dramaTimeline = dramaSequenceAnimationWrap.Register(sceneActor);
@@ -106,22 +106,22 @@ public static class SkillStageHelper
 			for (int i = 0; i < list.Count; i++)
 			{
 				DramaPlayEfx dramaPlayEfx = list.get_Item(i);
-				dramaPlayEfx.isScenePerformance = _1;
-				DramaAttachType _2 = DramaAttachType.Self;
-				dramaPlayEfx.TryGet("attachType", ref _2);
-				if (_2 == DramaAttachType.Self)
+				dramaPlayEfx.isScenePerformance = p3;
+				DramaAttachType p5 = DramaAttachType.Self;
+				dramaPlayEfx.TryGet("attachType", ref p5);
+				if (p5 == DramaAttachType.Self)
 				{
 					dramaPlayEfx.AddActorId(sceneActor.ActorId);
 				}
 				else
 				{
-					dramaPlayEfx.Set("mute", _1: true);
+					dramaPlayEfx.Set("mute", p2: true);
 				}
 				dramaPlayEfx.ParseData();
 			}
 			dramaPlayAnimation.actor = sceneActor;
 			dramaPlayAnimation.path = ConstDefine.m_dummyStateName;
-			dramaTimeline.Start(_1);
+			dramaTimeline.Start(p4);
 			return true;
 		}
 		catch (Exception ex)
@@ -131,23 +131,23 @@ public static class SkillStageHelper
 		}
 	}
 
-	public static ConfigDataDramaBehavior GetSkillStageDrama(int _1, int _1)
+	public static ConfigDataDramaBehavior GetSkillStageDrama(int p1, int p2)
 	{
 		try
 		{
-			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1);
 			if (configDataSkillInfo == null || configDataSkillInfo.CastSkillBehaviorIds.Count == 0)
 			{
 				return null;
 			}
-			int num = configDataSkillInfo.CastSkillBehaviorIds.get_Item(0);
-			ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(num);
-			if (configDataDramaBehavior == null || _1 < 0 || configDataDramaBehavior.MultiPerformDramaBehaviorList.Count < _1)
+			int p3 = configDataSkillInfo.CastSkillBehaviorIds.get_Item(0);
+			ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(p3);
+			if (configDataDramaBehavior == null || p2 < 0 || configDataDramaBehavior.MultiPerformDramaBehaviorList.Count < p2)
 			{
 				return null;
 			}
-			int num2 = configDataDramaBehavior.MultiPerformDramaBehaviorList.get_Item(_1 - 1);
-			return ConfigDataLoader.Instance.GetConfigDataDramaBehavior(num2);
+			int p4 = configDataDramaBehavior.MultiPerformDramaBehaviorList.get_Item(p2 - 1);
+			return ConfigDataLoader.Instance.GetConfigDataDramaBehavior(p4);
 		}
 		catch (Exception ex)
 		{

@@ -13,20 +13,20 @@ public class SweepInstanceWayPoint : SweepInstanceBase
 
 	private int m_wayPointEventId;
 
-	public SweepInstanceWayPoint(int _1, int _1, ItemGetApproachData _1)
-		: base(_1)
+	public SweepInstanceWayPoint(int p1, int p2, ItemGetApproachData p3)
+		: base(p3)
 	{
-		m_wayPointId = _1;
-		m_wayPointEventId = _1;
+		m_wayPointId = p1;
+		m_wayPointEventId = p2;
 	}
 
-	protected override void SendSingleSweepNetTask(BattleResultDataCollection _1, Action<int> _1)
+	protected override void SendSingleSweepNetTask(BattleResultDataCollection p1, Action<int> p2)
 	{
-		if (!GameStaticVar.gamePlayer._0024lWD(m_wayPointId, m_wayPointEventId, 0, out var _2))
+		if (!GameStaticVar.gamePlayer._0024nXD(m_wayPointId, m_wayPointEventId, 0, out var p3))
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(_2);
+				p2(p3);
 			}
 			return;
 		}
@@ -34,14 +34,14 @@ public class SweepInstanceWayPoint : SweepInstanceBase
 		wayPointEventSweepNetTask.EventOnStop += (Task task) =>
 		{
 			WayPointEventSweepNetTask wayPointEventSweepNetTask2 = task as WayPointEventSweepNetTask;
-			if (wayPointEventSweepNetTask2.Result == 0 && _1 != null)
+			if (wayPointEventSweepNetTask2.Result == 0 && p1 != null)
 			{
-				_1.CollectFromTaskAfterReceive(wayPointEventSweepNetTask2);
-				_1.AddGoldItem();
+				p1.CollectFromTaskAfterReceive(wayPointEventSweepNetTask2);
+				p1.AddGoldItem();
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(wayPointEventSweepNetTask2.Result);
+				p2(wayPointEventSweepNetTask2.Result);
 			}
 		};
 		wayPointEventSweepNetTask.Start();
@@ -54,33 +54,33 @@ public class SweepInstanceWayPoint : SweepInstanceBase
 		{
 			return base.GetSweepDailyLimitLeft();
 		}
-		return GameStaticVar.gamePlayer._0024Qtd(configDataWayPointEventLogicFuncInfo.ItemId, ItemType.ItemType_Item);
+		return GameStaticVar.gamePlayer._0024Sud(configDataWayPointEventLogicFuncInfo.ItemId, ItemType.ItemType_Item);
 	}
 
-	protected override bool CanSweepSpecifiedTimes(int _1, out int _1, out string _1)
+	protected override bool CanSweepSpecifiedTimes(int p1, out int p2, out string p3)
 	{
 		ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(m_wayPointEventId);
 		if (configDataWayPointEventLogicFuncInfo == null)
 		{
-			return base.CanSweepSpecifiedTimes(_1, out _1, out _1);
+			return base.CanSweepSpecifiedTimes(p1, out p2, out p3);
 		}
-		_1 = 0;
-		_1 = string.Empty;
-		if (_1 > GameStaticVar.gamePlayer._0024Qtd(configDataWayPointEventLogicFuncInfo.ItemId, ItemType.ItemType_Item))
+		p2 = 0;
+		p3 = string.Empty;
+		if (p1 > GameStaticVar.gamePlayer._0024Sud(configDataWayPointEventLogicFuncInfo.ItemId, ItemType.ItemType_Item))
 		{
-			_1 = string.Format(StringTableId.StringTableId_ContinuousSweepNoSweepItem.GetString(), GetSweepTicketName());
+			p3 = string.Format(StringTableId.StringTableId_ContinuousSweepNoSweepItem.GetString(), GetSweepTicketName());
 			return false;
 		}
 		return true;
 	}
 
-	public override int GetTotalEnergyNeeded(int _1)
+	public override int GetTotalEnergyNeeded(int p1)
 	{
 		ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(m_wayPointEventId);
 		if (configDataWayPointEventInfo == null)
 		{
 			return int.MaxValue;
 		}
-		return configDataWayPointEventInfo.EnergySuccess * _1;
+		return configDataWayPointEventInfo.EnergySuccess * p1;
 	}
 }

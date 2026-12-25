@@ -35,14 +35,14 @@ public class CampNetTask
 		}
 	}
 
-	public void SetStageSendResult(Action<int, int> _1)
+	public void SetStageSendResult(Action<int, int> p1)
 	{
-		StageResultProc = _1;
+		StageResultProc = p1;
 	}
 
-	public void SetOpeSendResult(Action<int, int, int, int, int, List<BagItem>> _1)
+	public void SetOpeSendResult(Action<int, int, int, int, int, List<BagItem>> p1)
 	{
-		OpeSendResultProc = _1;
+		OpeSendResultProc = p1;
 	}
 
 	public void ClearResultProc()
@@ -51,24 +51,24 @@ public class CampNetTask
 		OpeSendResultProc = null;
 	}
 
-	public bool SendOpe(int _1, int _1, int _1, int _1 = -1)
+	public bool SendOpe(int p1, int p2, int p3, int p4 = -1)
 	{
 		if (IsBlocking)
 		{
 			return false;
 		}
-		m_TaskOpesend = new CampOpeSendTransactionTask(_1, _1, _1, _1);
+		m_TaskOpesend = new CampOpeSendTransactionTask(p1, p2, p3, p4);
 		m_TaskOpesend.ProcessResult = OpeSendResultProc;
 		return m_TaskOpesend.Start();
 	}
 
-	public bool SendStage(int _1)
+	public bool SendStage(int p1)
 	{
 		if (IsBlocking)
 		{
 			return false;
 		}
-		m_TaskStagesend = new CampPlayStageSendTransactionTask(_1);
+		m_TaskStagesend = new CampPlayStageSendTransactionTask(p1);
 		m_TaskStagesend.ProcessResult = StageResultProc;
 		return m_TaskStagesend.Start();
 	}

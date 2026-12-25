@@ -10,12 +10,12 @@ public class PVPLobbyRoomJoinReqNetTask : NetWorkTaskBase<PVPLobbyRoomJoinReqNet
 
 	private readonly string Pwd;
 
-	public PVPLobbyRoomJoinReqNetTask(int _1, PVPLobbyBattleModeType _1, string _1 = "")
+	public PVPLobbyRoomJoinReqNetTask(int p1, PVPLobbyBattleModeType p2, string p3 = "")
 	{
 		m_autoRetry = false;
-		RoomId = _1;
-		BattleMode = _1;
-		Pwd = _1;
+		RoomId = p1;
+		BattleMode = p2;
+		Pwd = p3;
 	}
 
 	protected override bool StartNetWorking()
@@ -35,9 +35,9 @@ public class PVPLobbyRoomJoinReqNetTask : NetWorkTaskBase<PVPLobbyRoomJoinReqNet
 		m_playerContext.EventOnPVPLobbyRoomJoinAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -4,7 +4,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CommonSelectItemCountUITask(string _1) : UITask(_1)
+public class CommonSelectItemCountUITask(string p1) : UITask(p1)
 {
 	private CommonSelectItemCountUIController m_mainCtrl;
 
@@ -47,13 +47,13 @@ public class CommonSelectItemCountUITask(string _1) : UITask(_1)
 
 	private event Action<int> EventOnUseReturn;
 
-	public static CommonSelectItemCountUITask StartUITask(int _1, Action<int> _1, int _1 = 1)
+	public static CommonSelectItemCountUITask StartUITask(int p1, Action<int> p2, int p3 = 1)
 	{
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, TaskName);
-		uIIntentReturnable.SetParam("MaxCount", _1);
-		uIIntentReturnable.SetParam("EventOnUseReturn", _1);
-		uIIntentReturnable.SetParam("SelectCount", _1);
-		CommonSelectItemCountUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as CommonSelectItemCountUITask;
+		uIIntentReturnable.SetParam("MaxCount", p1);
+		uIIntentReturnable.SetParam("EventOnUseReturn", p2);
+		uIIntentReturnable.SetParam("SelectCount", p3);
+		CommonSelectItemCountUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as CommonSelectItemCountUITask;
 		if (obj == null)
 		{
 			Debug.LogError("CommonSelectItemCountUITask.StartUITask start fail");
@@ -61,16 +61,16 @@ public class CommonSelectItemCountUITask(string _1) : UITask(_1)
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -132,41 +132,41 @@ public class CommonSelectItemCountUITask(string _1) : UITask(_1)
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.UpdateCountText(m_curCount, m_maxCount);
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnAddButtonClick(UIControllerBase _1)
+	private void OnAddButtonClick(UIControllerBase p1)
 	{
 		m_curCount++;
 		EnsureCount();
 		m_mainCtrl.UpdateCountText(m_curCount, m_maxCount);
 	}
 
-	private void OnReduceButtonClick(UIControllerBase _1)
+	private void OnReduceButtonClick(UIControllerBase p1)
 	{
 		m_curCount--;
 		EnsureCount();
 		m_mainCtrl.UpdateCountText(m_curCount, m_maxCount);
 	}
 
-	private void OnMaxButtonClick(UIControllerBase _1)
+	private void OnMaxButtonClick(UIControllerBase p1)
 	{
 		m_curCount = m_maxCount;
 		m_mainCtrl.UpdateCountText(m_maxCount, m_maxCount);
 	}
 
-	private void OnUseButtonClick(UIControllerBase _1)
+	private void OnUseButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			EnsureCount();
@@ -177,9 +177,9 @@ public class CommonSelectItemCountUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnFieldTextChanged(int _1)
+	private void OnFieldTextChanged(int p1)
 	{
-		m_curCount = _1;
+		m_curCount = p1;
 		EnsureCount();
 		m_mainCtrl.UpdateCountText(m_curCount, m_maxCount);
 	}
@@ -196,9 +196,9 @@ public class CommonSelectItemCountUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_maxCount = uIIntentCustom.GetStructParam<int>("MaxCount");
 			m_curCount = uIIntentCustom.GetStructParam<int>("SelectCount");

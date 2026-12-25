@@ -18,10 +18,10 @@ public class GuildBattleDefendLockItemUIController : UIControllerBase
 	[AutoBind("./ScoreSwitchState", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_scoreStateCtrl;
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		ConfigDataGuildBattleDefFormationIndexInfo configDataGuildBattleDefFormationIndexInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleDefFormationIndexInfo(_1);
-		bool flag = configDataGuildBattleDefFormationIndexInfo != null && configDataGuildBattleDefFormationIndexInfo.Distance >= ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_GuildBattleDefendHighScore);
+		ConfigDataGuildBattleDefFormationIndexInfo configDataGuildBattleDefFormationIndexInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleDefFormationIndexInfo(p1);
+		bool flag = configDataGuildBattleDefFormationIndexInfo != null && configDataGuildBattleDefFormationIndexInfo.Distance >= ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_GuildBattleDefendHighScore);
 		m_scoreStateCtrl.SetToUIStateExtra(flag ? "HighScore" : "LowScore");
 		m_scoreText.text = ((configDataGuildBattleDefFormationIndexInfo != null) ? configDataGuildBattleDefFormationIndexInfo.Distance.ToString() : "0");
 	}

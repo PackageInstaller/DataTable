@@ -15,10 +15,10 @@ public class HomeTravelAchievementRewardNetTask : NetWorkTaskBase
 
 	public List<BagItem> RespBagItems { get; private set; }
 
-	public HomeTravelAchievementRewardNetTask(int _1, int _1)
+	public HomeTravelAchievementRewardNetTask(int p1, int p2)
 	{
-		m_noteId = _1;
-		m_achievementId = _1;
+		m_noteId = p1;
+		m_achievementId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,11 +36,11 @@ public class HomeTravelAchievementRewardNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnAck(int _1, int _1, List<BagItem> _1)
+	protected void OnAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		RespAchievementId = _1;
-		RespBagItems = _1;
+		Result = p1;
+		RespAchievementId = p2;
+		RespBagItems = p3;
 		OnTransactionComplete();
 	}
 

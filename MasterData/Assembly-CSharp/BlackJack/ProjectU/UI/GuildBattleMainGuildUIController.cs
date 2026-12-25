@@ -41,7 +41,7 @@ public class GuildBattleMainGuildUIController : MonoBehaviour
 			GuildBattleMainUITest battleMainUITest = GuildBattleMainUIUtil.GetBattleMainUITest();
 			if (!GuildBattleMainUIUtil.IsClientGM())
 			{
-				if (!GuildBattleMainUIUtil.IsInGuild(_1: false))
+				if (!GuildBattleMainUIUtil.IsInGuild(p1: false))
 				{
 					return 0;
 				}
@@ -52,7 +52,7 @@ public class GuildBattleMainGuildUIController : MonoBehaviour
 				ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 				if (isMy)
 				{
-					int distance = projectUPlayerContext.GamePlayer._0024mxd().GetGuildBattleEntityDynamicInfo().ScoreInfo.Distance;
+					int distance = projectUPlayerContext.GamePlayer._0024oyd().GetGuildBattleEntityDynamicInfo().ScoreInfo.Distance;
 					return Mathf.Min(GuildBattleMainUIUtil.GetBattleGroupMaxScore(), distance);
 				}
 				GuildBattleEntityGroupInfo.EntitySummary otherGuildSummaryByIdx = GuildBattleMainUIUtil.GetOtherGuildSummaryByIdx(otherGuildIdx);
@@ -78,14 +78,14 @@ public class GuildBattleMainGuildUIController : MonoBehaviour
 			GuildBattleMainUIUtil.GetBattleMainUITest();
 			if (!GuildBattleMainUIUtil.IsClientGM())
 			{
-				if (!GuildBattleMainUIUtil.IsInGuild(_1: false))
+				if (!GuildBattleMainUIUtil.IsInGuild(p1: false))
 				{
 					return string.Empty;
 				}
 				ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 				if (isMy)
 				{
-					return projectUPlayerContext.GamePlayer._0024mxd()._0024WAC();
+					return projectUPlayerContext.GamePlayer._0024oyd()._0024RBC();
 				}
 				GuildBattleEntityGroupInfo.EntitySummary otherGuildSummaryByIdx = GuildBattleMainUIUtil.GetOtherGuildSummaryByIdx(otherGuildIdx);
 				string text = ((otherGuildSummaryByIdx != null && otherGuildSummaryByIdx.GuildInfo != null) ? otherGuildSummaryByIdx.GuildInfo.GuildName : string.Empty);
@@ -102,7 +102,7 @@ public class GuildBattleMainGuildUIController : MonoBehaviour
 			ulong num = 0uL;
 			if (isMy)
 			{
-				return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024mxd()._0024EcC().GuildId;
+				return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024oyd()._0024ZCC().GuildId;
 			}
 			return GuildBattleMainUIUtil.GetOtherGuildSummaryByIdx(otherGuildIdx)?.GuildInfo.GuildId ?? 0;
 		}
@@ -129,29 +129,29 @@ public class GuildBattleMainGuildUIController : MonoBehaviour
 		}
 	}
 
-	public void UpdateView(GuildBattleStage _1, bool _1, Action<bool, GuildBattleStage, int> _1)
+	public void UpdateView(GuildBattleStage p1, bool p2, Action<bool, GuildBattleStage, int> p3)
 	{
-		m_stage = _1;
-		isMy = _1;
-		m_nameTxt.SetActiveSafely(_1: true);
+		m_stage = p1;
+		isMy = p2;
+		m_nameTxt.SetActiveSafely(p2: true);
 		m_scoreTxt.text = guildScore.ToString();
 		m_nameTxt.text = guildName;
-		m_itemClickCb = _1;
+		m_itemClickCb = p3;
 	}
 
-	public void UpdateState(int _1)
+	public void UpdateState(int p1)
 	{
 		if (GuildBattleMainUIUtil.isBeforeBattle())
 		{
-			_1 = 0;
+			p1 = 0;
 		}
-		m_defendRank = _1;
+		m_defendRank = p1;
 		PlayIdleAnimation();
 		PlayRankState();
 		RectTransform component = m_nameTxt.GetComponent<RectTransform>();
 		if (guildScore <= 0)
 		{
-			m_scoreTxt.transform.parent.SetActiveSafely(_1: false);
+			m_scoreTxt.transform.parent.SetActiveSafely(p2: false);
 			if (component.anchoredPosition.y + 42f != float.Epsilon)
 			{
 				component.anchoredPosition = new Vector2(-1.5f, -42f);
@@ -159,7 +159,7 @@ public class GuildBattleMainGuildUIController : MonoBehaviour
 		}
 		else
 		{
-			m_scoreTxt.transform.parent.SetActiveSafely(_1: true);
+			m_scoreTxt.transform.parent.SetActiveSafely(p2: true);
 			if (component.anchoredPosition.y + 82f != float.Epsilon)
 			{
 				component.anchoredPosition = new Vector2(-1.5f, -82f);
@@ -167,34 +167,34 @@ public class GuildBattleMainGuildUIController : MonoBehaviour
 		}
 	}
 
-	public void UpdateRankState(GuildBattleStage _1, int _1, int _1)
+	public void UpdateRankState(GuildBattleStage p1, int p2, int p3)
 	{
-		bool num = _1 > GuildBattleStage.Battle_4 || _1 >= GuildBattleMainUIUtil.GetBattleGroupMaxScore();
-		string text = "Normal";
+		bool num = p1 > GuildBattleStage.Battle_4 || p3 >= GuildBattleMainUIUtil.GetBattleGroupMaxScore();
+		string p4 = "Normal";
 		if (num)
 		{
-			if (_1 == 0)
+			if (p2 == 0)
 			{
-				text = "Rank1";
+				p4 = "Rank1";
 			}
-			if (_1 == 1)
+			if (p2 == 1)
 			{
-				text = "Rank2";
+				p4 = "Rank2";
 			}
-			if (_1 == 2)
+			if (p2 == 2)
 			{
-				text = "Rank3";
+				p4 = "Rank3";
 			}
-			if (_1 == 3)
+			if (p2 == 3)
 			{
-				text = "Rank4";
+				p4 = "Rank4";
 			}
-			if (_1 == 4)
+			if (p2 == 4)
 			{
-				text = "Rank5";
+				p4 = "Rank5";
 			}
 		}
-		m_rankCtrl.SetToUIStateExtra(text, false, false);
+		m_rankCtrl.SetToUIStateExtra(p4, p2: false, p3: false);
 	}
 
 	public void PlayFirstReachTargetFx()
@@ -218,7 +218,7 @@ public class GuildBattleMainGuildUIController : MonoBehaviour
 		}
 		Color color = ((GuildBattleMainUIUtil.isDeploy() && !isMy) ? new Color(0.639216f, 0.639216f, 0.639216f) : Color.white);
 		m_animatorCtrl.SetColor(color);
-		m_animatorCtrl.PlayInternal(text, true, 0, 0f, true);
+		m_animatorCtrl.PlayInternal(text, p2: true, 0, 0f, p5: true);
 	}
 
 	public void PlayWalkAnimation()
@@ -233,22 +233,22 @@ public class GuildBattleMainGuildUIController : MonoBehaviour
 			text = ((!isMy) ? "bad_red_walk" : "bad_blue_walk");
 		}
 		m_animatorCtrl.SetColor(Color.white);
-		m_animatorCtrl.PlayInternal(text, true, 0, 0f, true);
+		m_animatorCtrl.PlayInternal(text, p2: true, 0, 0f, p5: true);
 	}
 
 	private void PlayRankState()
 	{
 		if (m_defendRank > 1 && m_defendRank < 4)
 		{
-			m_stateCtrl.SetToUIStateExtra(m_stateStr.get_Item(m_defendRank), false, false);
+			m_stateCtrl.SetToUIStateExtra(m_stateStr.get_Item(m_defendRank), p2: false, p3: false);
 		}
 		else if (GuildBattleMainUIUtil.isDeploy() && isMy)
 		{
-			m_stateCtrl.SetToUIStateExtra("Construction", false, false);
+			m_stateCtrl.SetToUIStateExtra("Construction", p2: false, p3: false);
 		}
 		else
 		{
-			m_stateCtrl.SetToUIStateExtra(m_stateStr.get_Item(0), false, false);
+			m_stateCtrl.SetToUIStateExtra(m_stateStr.get_Item(0), p2: false, p3: false);
 		}
 	}
 

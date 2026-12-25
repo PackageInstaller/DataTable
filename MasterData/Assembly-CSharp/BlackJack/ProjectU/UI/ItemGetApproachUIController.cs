@@ -62,22 +62,22 @@ public sealed class ItemGetApproachUIController : UIControllerBase
 		m_commonUIStateController.SetToUIStateExtra("Show");
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIStateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateInfoView(ItemGetApproachData _1, List<BagItem> _1 = null, bool _1 = false)
+	public void UpdateInfoView(ItemGetApproachData p1, List<BagItem> p2 = null, bool p3 = false)
 	{
-		m_itemGetApproachData = _1;
-		ItemType needItemType = _1.NeedItemType;
-		int needItemId = _1.NeedItemId;
-		m_itemCtrl.SetItemInfo(needItemType, needItemId, "", _1: false);
+		m_itemGetApproachData = p1;
+		ItemType needItemType = p1.NeedItemType;
+		int needItemId = p1.NeedItemId;
+		m_itemCtrl.SetItemInfo(needItemType, needItemId, "", p4: false);
 		m_nameText.text = UIUtility.GetItemName(needItemId, needItemType);
 		m_descText.text = UnderscoreLinkText.ReplaceLink(UIUtility.GetItemDesc(needItemId, needItemType));
 		m_descText.transform.parent.GetComponent<RectTransform>().anchoredPosition = Vector2.zero;
-		CreatePathList(needItemType, needItemId, _1, _1, _1.NeedCount);
+		CreatePathList(needItemType, needItemId, p2, p3, p1.NeedCount);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -92,15 +92,15 @@ public sealed class ItemGetApproachUIController : UIControllerBase
 		m_itemPool.Setup(m_itemPrefab, m_contentObj);
 	}
 
-	private void CreatePathList(ItemType _1, int _1, List<BagItem> _1, bool _1 = false, int _1 = 1)
+	private void CreatePathList(ItemType p1, int p2, List<BagItem> p3, bool p4 = false, int p5 = 1)
 	{
 		m_getPathList.Clear();
-		List<GetPathData> itemPathDataList = UIUtility.GetItemPathDataList(_1, _1);
+		List<GetPathData> itemPathDataList = UIUtility.GetItemPathDataList(p2, p1);
 		if (itemPathDataList != null)
 		{
 			foreach (GetPathData item in itemPathDataList)
 			{
-				GetPathData getPathData = ItemApproachExtension.ProcessGetPathData(item, _1);
+				GetPathData getPathData = ItemApproachExtension.ProcessGetPathData(item, p2);
 				if (getPathData != null && ItemApproachExtension.IsApproachShow(getPathData))
 				{
 					m_getPathList.Add(getPathData);
@@ -108,10 +108,10 @@ public sealed class ItemGetApproachUIController : UIControllerBase
 			}
 		}
 		m_itemPrefab.SetActive(value: false);
-		m_tipsText.SetActiveSafely(_1: false);
+		m_tipsText.SetActiveSafely(p2: false);
 		m_itemPool.Deactive();
 		float verticalNormalizedPosition = m_scroll.verticalNormalizedPosition;
-		if (_1)
+		if (p4)
 		{
 			m_scroll.verticalNormalizedPosition = 1f;
 		}
@@ -119,13 +119,13 @@ public sealed class ItemGetApproachUIController : UIControllerBase
 		{
 			m_scroll.verticalNormalizedPosition = verticalNormalizedPosition;
 		}
-		if (_1 != null && _1.Count != 0)
+		if (p3 != null && p3.Count != 0)
 		{
-			foreach (BagItem item2 in _1)
+			foreach (BagItem item2 in p3)
 			{
-				GetPathItemUIController getPathItemUIController = m_itemPool.Allocate(out var _2);
+				GetPathItemUIController getPathItemUIController = m_itemPool.Allocate(out var p6);
 				getPathItemUIController.SetGetPathForTreasureBox(item2);
-				if (_2)
+				if (p6)
 				{
 					getPathItemUIController.EventOnGotoButtonClick += OnGetPathItemCb;
 					getPathItemUIController.EventOnSweepBtnClick += OnSweepButtonCb;
@@ -134,18 +134,18 @@ public sealed class ItemGetApproachUIController : UIControllerBase
 				}
 			}
 		}
-		if ((m_getPathList == null || m_getPathList.Count == 0) && (_1 == null || _1.Count == 0))
+		if ((m_getPathList == null || m_getPathList.Count == 0) && (p3 == null || p3.Count == 0))
 		{
-			m_tipsText.SetActiveSafely(_1: true);
+			m_tipsText.SetActiveSafely(p2: true);
 			return;
 		}
 		m_getPathList.Sort(SortGetPathList);
 		foreach (GetPathData getPath in m_getPathList)
 		{
-			GetPathItemUIController getPathItemUIController2 = m_itemPool.Allocate(out var _3);
+			GetPathItemUIController getPathItemUIController2 = m_itemPool.Allocate(out var p7);
 			if (getPath.PathType == GetPathType.GetPathType_CommonMaterial)
 			{
-				getPathItemUIController2.SetCommonMat(getPath, _1, _1, _1);
+				getPathItemUIController2.SetCommonMat(getPath, p5, p1, p2);
 			}
 			else if (getPath.PathType == GetPathType.GetPathType_ActivityStore)
 			{
@@ -155,7 +155,7 @@ public sealed class ItemGetApproachUIController : UIControllerBase
 			{
 				getPathItemUIController2.SetGetPath(getPath, m_itemGetApproachData);
 			}
-			if (_3)
+			if (p7)
 			{
 				getPathItemUIController2.EventOnGotoButtonClick += OnGetPathItemCb;
 				getPathItemUIController2.EventOnSweepBtnClick += OnSweepButtonCb;
@@ -165,30 +165,30 @@ public sealed class ItemGetApproachUIController : UIControllerBase
 		}
 	}
 
-	private int SortGetPathList(GetPathData _1, GetPathData _1)
+	private int SortGetPathList(GetPathData p1, GetPathData p2)
 	{
-		if (_1.Equals(_1))
+		if (p1.Equals(p2))
 		{
 			return 0;
 		}
 		List<GetPathData> itemPathDataList = UIUtility.GetItemPathDataList(m_itemGetApproachData.NeedItemId, m_itemGetApproachData.NeedItemType);
-		int num = ((!ItemApproachExtension.IsJumpFunctionUnlock(_1, _1: false)) ? 1 : (-1));
-		int num2 = ((!ItemApproachExtension.IsJumpFunctionUnlock(_1, _1: false)) ? 1 : (-1));
+		int num = ((!ItemApproachExtension.IsJumpFunctionUnlock(p1, p2: false)) ? 1 : (-1));
+		int num2 = ((!ItemApproachExtension.IsJumpFunctionUnlock(p2, p2: false)) ? 1 : (-1));
 		if (num != num2)
 		{
 			return num;
 		}
-		if (_1.PathType == GetPathType.GetPathType_CommonMaterial || _1.PathType == GetPathType.GetPathType_CommonMaterial)
+		if (p1.PathType == GetPathType.GetPathType_CommonMaterial || p2.PathType == GetPathType.GetPathType_CommonMaterial)
 		{
-			if (_1.PathType != GetPathType.GetPathType_CommonMaterial)
+			if (p1.PathType != GetPathType.GetPathType_CommonMaterial)
 			{
 				return 1;
 			}
 			return -1;
 		}
-		if (_1.PathType == GetPathType.GetPathType_Appoint || _1.PathType == GetPathType.GetPathType_Appoint)
+		if (p1.PathType == GetPathType.GetPathType_Appoint || p2.PathType == GetPathType.GetPathType_Appoint)
 		{
-			if (_1.PathType == GetPathType.GetPathType_Appoint)
+			if (p1.PathType == GetPathType.GetPathType_Appoint)
 			{
 				if (num != -1)
 				{
@@ -206,7 +206,7 @@ public sealed class ItemGetApproachUIController : UIControllerBase
 		{
 			return num;
 		}
-		return itemPathDataList.IndexOf(_1) - itemPathDataList.IndexOf(_1);
+		return itemPathDataList.IndexOf(p1) - itemPathDataList.IndexOf(p2);
 	}
 
 	private void OnReturnImgCb()
@@ -217,35 +217,35 @@ public sealed class ItemGetApproachUIController : UIControllerBase
 		}
 	}
 
-	private void OnGetPathItemCb(GetPathData _1)
+	private void OnGetPathItemCb(GetPathData p1)
 	{
 		if (EventOnGotoButtonClick != null)
 		{
-			EventOnGotoButtonClick(_1);
+			EventOnGotoButtonClick(p1);
 		}
 	}
 
-	private void OnSweepButtonCb(GetPathData _1)
+	private void OnSweepButtonCb(GetPathData p1)
 	{
 		if (EventOnSweepButtonClick != null)
 		{
-			EventOnSweepButtonClick(_1);
+			EventOnSweepButtonClick(p1);
 		}
 	}
 
-	private void OnUseButtonCb(BagItem _1)
+	private void OnUseButtonCb(BagItem p1)
 	{
 		if (EventOnUseButtonClick != null)
 		{
-			EventOnUseButtonClick(_1);
+			EventOnUseButtonClick(p1);
 		}
 	}
 
-	private void OnUseCommonMatCb(GetPathData _1)
+	private void OnUseCommonMatCb(GetPathData p1)
 	{
 		if (EventOnUseCommonMatClick != null)
 		{
-			EventOnUseCommonMatClick(_1);
+			EventOnUseCommonMatClick(p1);
 		}
 	}
 }

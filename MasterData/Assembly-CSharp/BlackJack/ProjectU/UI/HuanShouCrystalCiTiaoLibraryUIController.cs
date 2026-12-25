@@ -119,7 +119,7 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 		m_basicObjectPool.CreatePools();
 		m_peakObjectPool.EventOnPoolObjectCreated += OnEventPeakItemCreate;
 		m_peakObjectPool.CreatePools();
-		m_prefabs.SetActiveSafely(_1: false);
+		m_prefabs.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -127,37 +127,37 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(HuanShouCiTiaoLibraryUIType _1, SBSectHuanShouCrystalTermGroupType _1, long _1)
+	public void RefreshView(HuanShouCiTiaoLibraryUIType p1, SBSectHuanShouCrystalTermGroupType p2, long p3)
 	{
-		m_uiType = _1;
-		m_group = _1;
-		m_forCrystal = GameStaticVar.gamePlayer._0024Pde(_1);
+		m_uiType = p1;
+		m_group = p2;
+		m_forCrystal = GameStaticVar.gamePlayer._0024yee(p3);
 		m_evolveCfg = HuanShouUtils.GetEvolveInfoCfg(m_forCrystal);
 		m_removeList.Clear();
 		UpdateShowCitiaos();
-		RefreshUI(_1: true);
+		RefreshUI(p1: true);
 	}
 
-	private void RefreshUI(bool _1)
+	private void RefreshUI(bool p1)
 	{
 		RefreshTabs();
-		RefreshListView(_1);
+		RefreshListView(p1);
 		RefreshBtnGroup();
 	}
 
 	private void RefreshTabs()
 	{
 		m_titleTip1.SetActiveSafely(m_uiType == HuanShouCiTiaoLibraryUIType.Optional);
-		m_basicTabBtnStateCtrl.SetToUIStateExtra((m_group == SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Basic) ? "Select" : "Unselect", true);
-		m_betterTabBtnStateCtrl.SetToUIStateExtra((m_group == SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Better) ? "Select" : "Unselect", true);
-		m_advanceTabBtnStateCtrl.SetToUIStateExtra((m_group == SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Advanced) ? "Select" : "Unselect", true);
-		m_peakTabBtnStateCtrl.SetToUIStateExtra((m_group == SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Top) ? "Select" : "Unselect", true);
+		m_basicTabBtnStateCtrl.SetToUIStateExtra((m_group == SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Basic) ? "Select" : "Unselect", p2: true);
+		m_betterTabBtnStateCtrl.SetToUIStateExtra((m_group == SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Better) ? "Select" : "Unselect", p2: true);
+		m_advanceTabBtnStateCtrl.SetToUIStateExtra((m_group == SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Advanced) ? "Select" : "Unselect", p2: true);
+		m_peakTabBtnStateCtrl.SetToUIStateExtra((m_group == SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Top) ? "Select" : "Unselect", p2: true);
 		if (m_uiType == HuanShouCiTiaoLibraryUIType.Optional)
 		{
 			m_basicTabRadPoint.SetActiveSafely(GetRemoveCount(SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Basic) < GetNeedRemoveCount(SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Basic));
@@ -167,26 +167,26 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 		}
 		else
 		{
-			m_basicTabRadPoint.SetActiveSafely(_1: false);
-			m_betterTabRadPoint.SetActiveSafely(_1: false);
-			m_advanceTabRadPoint.SetActiveSafely(_1: false);
-			m_peakTabRadPoint.SetActiveSafely(_1: false);
+			m_basicTabRadPoint.SetActiveSafely(p2: false);
+			m_betterTabRadPoint.SetActiveSafely(p2: false);
+			m_advanceTabRadPoint.SetActiveSafely(p2: false);
+			m_peakTabRadPoint.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void RefreshListView(bool _1)
+	private void RefreshListView(bool p1)
 	{
 		if (m_group == SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Top)
 		{
-			m_middleGroupStateCtrl.SetToUIStateExtra("Peak", true);
+			m_middleGroupStateCtrl.SetToUIStateExtra("Peak", p2: true);
 			m_peakScrollView.totalCount = m_showCiTiaos.Count;
-			m_peakScrollView.RefillCells((!_1) ? m_peakScrollView.StartItemIndex : 0, _1);
+			m_peakScrollView.RefillCells((!p1) ? m_peakScrollView.StartItemIndex : 0, p1);
 		}
 		else
 		{
-			m_middleGroupStateCtrl.SetToUIStateExtra("Basis", true);
+			m_middleGroupStateCtrl.SetToUIStateExtra("Basis", p2: true);
 			m_basicScrollView.totalCount = m_showCiTiaos.Count;
-			m_basicScrollView.RefillCells((!_1) ? m_basicScrollView.StartItemIndex : 0, _1);
+			m_basicScrollView.RefillCells((!p1) ? m_basicScrollView.StartItemIndex : 0, p1);
 		}
 	}
 
@@ -194,13 +194,13 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 	{
 		if (m_uiType == HuanShouCiTiaoLibraryUIType.OnlyView)
 		{
-			m_btnGroupStateCtrl.SetActiveSafely(_1: false);
+			m_btnGroupStateCtrl.SetActiveSafely(p2: false);
 		}
 		else if (m_uiType == HuanShouCiTiaoLibraryUIType.Optional)
 		{
 			int num = ((m_removeList != null) ? m_removeList.Count : 0);
-			m_btnGroupStateCtrl.SetActiveSafely(_1: true);
-			m_btnGroupStateCtrl.SetToUIStateExtra((num >= GetNeedRemoveTotalCount()) ? "Select" : "Unselect", true);
+			m_btnGroupStateCtrl.SetActiveSafely(p2: true);
+			m_btnGroupStateCtrl.SetToUIStateExtra((num >= GetNeedRemoveTotalCount()) ? "Select" : "Unselect", p2: true);
 			int needRemoveCount = GetNeedRemoveCount(m_group);
 			m_removeRoot.SetActiveSafely(needRemoveCount > 0);
 			if (needRemoveCount > 0)
@@ -210,7 +210,7 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 		}
 	}
 
-	private void OnEvolveBtnClick(UIControllerBase _1)
+	private void OnEvolveBtnClick(UIControllerBase p1)
 	{
 		if (GetNeedRemoveTotalCount() <= m_removeList.Count && EventOnEvolve != null)
 		{
@@ -218,80 +218,80 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 		}
 	}
 
-	private void OnBasicTabClick(UIControllerBase _1)
+	private void OnBasicTabClick(UIControllerBase p1)
 	{
 		m_group = SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Basic;
 		UpdateShowCitiaos();
-		RefreshUI(_1: true);
+		RefreshUI(p1: true);
 	}
 
-	private void OnBetterTabClick(UIControllerBase _1)
+	private void OnBetterTabClick(UIControllerBase p1)
 	{
 		m_group = SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Better;
 		UpdateShowCitiaos();
-		RefreshUI(_1: true);
+		RefreshUI(p1: true);
 	}
 
-	private void OnAdvanceTabClick(UIControllerBase _1)
+	private void OnAdvanceTabClick(UIControllerBase p1)
 	{
 		m_group = SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Advanced;
 		UpdateShowCitiaos();
-		RefreshUI(_1: true);
+		RefreshUI(p1: true);
 	}
 
-	private void OnPeakTabClick(UIControllerBase _1)
+	private void OnPeakTabClick(UIControllerBase p1)
 	{
 		m_group = SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Top;
 		UpdateShowCitiaos();
-		RefreshUI(_1: true);
+		RefreshUI(p1: true);
 	}
 
-	private void OnEventBasicItemCreate(string _1, GameObject _1)
+	private void OnEventBasicItemCreate(string p1, GameObject p2)
 	{
-		HuanShouCrystalCiTiaoLibraryBasicItemUIController huanShouCrystalCiTiaoLibraryBasicItemUIController = GameObjectUtility.AddControllerToGameObject<HuanShouCrystalCiTiaoLibraryBasicItemUIController>(_1);
+		HuanShouCrystalCiTiaoLibraryBasicItemUIController huanShouCrystalCiTiaoLibraryBasicItemUIController = GameObjectUtility.AddControllerToGameObject<HuanShouCrystalCiTiaoLibraryBasicItemUIController>(p2);
 		huanShouCrystalCiTiaoLibraryBasicItemUIController.EventOnItemUpdate += OnBasicItemUpdate;
 		huanShouCrystalCiTiaoLibraryBasicItemUIController.EventOnItemClick += OnBasicItemClick;
 	}
 
-	private void OnBasicItemUpdate(HuanShouCrystalCiTiaoLibraryBasicItemUIController _1)
+	private void OnBasicItemUpdate(HuanShouCrystalCiTiaoLibraryBasicItemUIController p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			ConfigDataSBSectHuanShouCrystalTermInfo valueSafely = m_showCiTiaos.GetValueSafely(_1.ItemIndex);
-			bool flag = valueSafely != null && m_removeList.Contains(valueSafely);
-			bool flag2 = HasGot(valueSafely.ID);
-			bool flag3 = HasDelete(valueSafely.ID);
-			bool flag4 = GetNeedRemoveCount(m_group) > 0;
-			ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024hme() + 1);
-			bool flag5 = false;
+			ConfigDataSBSectHuanShouCrystalTermInfo valueSafely = m_showCiTiaos.GetValueSafely(p1.ItemIndex);
+			bool p2 = valueSafely != null && m_removeList.Contains(valueSafely);
+			bool p3 = HasGot(valueSafely.ID);
+			bool p4 = HasDelete(valueSafely.ID);
+			bool p5 = GetNeedRemoveCount(m_group) > 0;
+			ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024wne() + 1);
+			bool p6 = false;
 			if (commonConfByEvolveTimes != null)
 			{
-				flag5 = m_forCrystal._0024Jme().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
+				p6 = m_forCrystal._0024Yne().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
 			}
-			_1.RefreshView(m_uiType, valueSafely, flag, flag2, flag3, flag4, flag5);
+			p1.RefreshView(m_uiType, valueSafely, p2, p3, p4, p5, p6);
 		}
 	}
 
-	private void OnBasicItemClick(HuanShouCrystalCiTiaoLibraryBasicItemUIController _1)
+	private void OnBasicItemClick(HuanShouCrystalCiTiaoLibraryBasicItemUIController p1)
 	{
-		if (_1 == null || m_uiType != HuanShouCiTiaoLibraryUIType.Optional)
+		if (p1 == null || m_uiType != HuanShouCiTiaoLibraryUIType.Optional)
 		{
 			return;
 		}
-		ConfigDataSBSectHuanShouCrystalTermInfo valueSafely = m_showCiTiaos.GetValueSafely(_1.ItemIndex);
+		ConfigDataSBSectHuanShouCrystalTermInfo valueSafely = m_showCiTiaos.GetValueSafely(p1.ItemIndex);
 		if (valueSafely == null)
 		{
 			return;
 		}
-		ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024hme() + 1);
+		ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024wne() + 1);
 		bool flag = false;
 		if (commonConfByEvolveTimes != null)
 		{
-			flag = m_forCrystal._0024Jme().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
+			flag = m_forCrystal._0024Yne().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
 		}
 		if (!flag)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg12));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectMsg12));
 			return;
 		}
 		if (m_removeList.Contains(valueSafely))
@@ -304,61 +304,61 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 			{
 				if (GetNeedRemoveTotalCount() > m_removeList.Count)
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg12));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectMsg12));
 				}
 				return;
 			}
 			m_removeList.Add(valueSafely);
 		}
-		RefreshUI(_1: false);
+		RefreshUI(p1: false);
 	}
 
-	private void OnEventPeakItemCreate(string _1, GameObject _1)
+	private void OnEventPeakItemCreate(string p1, GameObject p2)
 	{
-		HuanShouCrystalCiTiaoLibraryPeakItemUIController huanShouCrystalCiTiaoLibraryPeakItemUIController = GameObjectUtility.AddControllerToGameObject<HuanShouCrystalCiTiaoLibraryPeakItemUIController>(_1);
+		HuanShouCrystalCiTiaoLibraryPeakItemUIController huanShouCrystalCiTiaoLibraryPeakItemUIController = GameObjectUtility.AddControllerToGameObject<HuanShouCrystalCiTiaoLibraryPeakItemUIController>(p2);
 		huanShouCrystalCiTiaoLibraryPeakItemUIController.EventOnItemUpdate += OnPeakItemUpdate;
 		huanShouCrystalCiTiaoLibraryPeakItemUIController.EventOnItemClick += OnPeakItemClick;
 	}
 
-	private void OnPeakItemUpdate(HuanShouCrystalCiTiaoLibraryPeakItemUIController _1)
+	private void OnPeakItemUpdate(HuanShouCrystalCiTiaoLibraryPeakItemUIController p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			ConfigDataSBSectHuanShouCrystalTermInfo valueSafely = m_showCiTiaos.GetValueSafely(_1.ItemIndex);
-			bool flag = valueSafely != null && m_removeList.Contains(valueSafely);
-			bool flag2 = HasGot(valueSafely.ID);
-			bool flag3 = HasDelete(valueSafely.ID);
-			bool flag4 = GetNeedRemoveCount(m_group) > 0;
-			ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024hme() + 1);
-			bool flag5 = false;
+			ConfigDataSBSectHuanShouCrystalTermInfo valueSafely = m_showCiTiaos.GetValueSafely(p1.ItemIndex);
+			bool p2 = valueSafely != null && m_removeList.Contains(valueSafely);
+			bool p3 = HasGot(valueSafely.ID);
+			bool p4 = HasDelete(valueSafely.ID);
+			bool p5 = GetNeedRemoveCount(m_group) > 0;
+			ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024wne() + 1);
+			bool p6 = false;
 			if (commonConfByEvolveTimes != null)
 			{
-				flag5 = m_forCrystal._0024Jme().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
+				p6 = m_forCrystal._0024Yne().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
 			}
-			_1.RefreshView(m_uiType, valueSafely, flag, flag2, flag3, flag4, flag5);
+			p1.RefreshView(m_uiType, valueSafely, p2, p3, p4, p5, p6);
 		}
 	}
 
-	private void OnPeakItemClick(HuanShouCrystalCiTiaoLibraryPeakItemUIController _1)
+	private void OnPeakItemClick(HuanShouCrystalCiTiaoLibraryPeakItemUIController p1)
 	{
-		if (_1 == null || m_uiType != HuanShouCiTiaoLibraryUIType.Optional)
+		if (p1 == null || m_uiType != HuanShouCiTiaoLibraryUIType.Optional)
 		{
 			return;
 		}
-		ConfigDataSBSectHuanShouCrystalTermInfo valueSafely = m_showCiTiaos.GetValueSafely(_1.ItemIndex);
+		ConfigDataSBSectHuanShouCrystalTermInfo valueSafely = m_showCiTiaos.GetValueSafely(p1.ItemIndex);
 		if (valueSafely == null)
 		{
 			return;
 		}
-		ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024hme() + 1);
+		ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024wne() + 1);
 		bool flag = false;
 		if (commonConfByEvolveTimes != null)
 		{
-			flag = m_forCrystal._0024Jme().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
+			flag = m_forCrystal._0024Yne().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
 		}
 		if (!flag)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg12));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectMsg12));
 			return;
 		}
 		if (m_removeList.Contains(valueSafely))
@@ -371,21 +371,21 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 			{
 				if (GetNeedRemoveTotalCount() > m_removeList.Count)
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SBSectMsg12));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_SBSectMsg12));
 				}
 				return;
 			}
 			m_removeList.Add(valueSafely);
 		}
-		RefreshUI(_1: false);
+		RefreshUI(p1: false);
 	}
 
 	private void UpdateShowCitiaos()
 	{
 		SBSectHuanShouCrystalType sBSectHuanShouCrystalType = SBSectHuanShouCrystalType.SBSectHuanShouCrystalType_None;
-		if (m_forCrystal != null && m_forCrystal._0024Fme() != null)
+		if (m_forCrystal != null && m_forCrystal._0024Une() != null)
 		{
-			sBSectHuanShouCrystalType = m_forCrystal._0024Fme().Type;
+			sBSectHuanShouCrystalType = m_forCrystal._0024Une().Type;
 		}
 		m_showCiTiaos.Clear();
 		foreach (KeyValuePair<int, ConfigDataSBSectHuanShouCrystalTermInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSBSectHuanShouCrystalTermInfo())
@@ -403,11 +403,11 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 		{
 			return 0;
 		}
-		ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024hme() + 1);
+		ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024wne() + 1);
 		bool flag = false;
 		if (commonConfByEvolveTimes != null)
 		{
-			flag = m_forCrystal._0024Jme().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
+			flag = m_forCrystal._0024Yne().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
 		}
 		if (!flag)
 		{
@@ -421,17 +421,17 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 		return num;
 	}
 
-	private int GetNeedRemoveCount(SBSectHuanShouCrystalTermGroupType _1)
+	private int GetNeedRemoveCount(SBSectHuanShouCrystalTermGroupType p1)
 	{
 		if (m_evolveCfg == null)
 		{
 			return 0;
 		}
 		bool flag = false;
-		ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024hme() + 1);
+		ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo commonConfByEvolveTimes = ConfigDataSBSectHuanShouCrystalEvolutionCommonInfo.GetCommonConfByEvolveTimes(m_forCrystal._0024wne() + 1);
 		if (commonConfByEvolveTimes != null)
 		{
-			flag = m_forCrystal._0024Jme().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
+			flag = m_forCrystal._0024Yne().Count < commonConfByEvolveTimes.UnLockAbilityIndex;
 		}
 		if (!flag)
 		{
@@ -439,7 +439,7 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 		}
 		for (int i = 0; i < m_evolveCfg.RemoveAbility.Count; i++)
 		{
-			if (_1 == m_evolveCfg.RemoveAbility.get_Item(i).TermGroup)
+			if (p1 == m_evolveCfg.RemoveAbility.get_Item(i).TermGroup)
 			{
 				return m_evolveCfg.RemoveAbility.get_Item(i).Count;
 			}
@@ -447,12 +447,12 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 		return 0;
 	}
 
-	private int GetRemoveCount(SBSectHuanShouCrystalTermGroupType _1)
+	private int GetRemoveCount(SBSectHuanShouCrystalTermGroupType p1)
 	{
 		int num = 0;
 		for (int i = 0; i < m_removeList.Count; i++)
 		{
-			if (m_removeList.get_Item(i).TermGroup == _1)
+			if (m_removeList.get_Item(i).TermGroup == p1)
 			{
 				num++;
 			}
@@ -460,20 +460,20 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 		return num;
 	}
 
-	private bool HasGot(int _1)
+	private bool HasGot(int p1)
 	{
 		if (m_forCrystal == null)
 		{
 			return false;
 		}
-		List<SBSectHuanShouCrystalTermInfo> list = m_forCrystal._0024Jme();
+		List<SBSectHuanShouCrystalTermInfo> list = m_forCrystal._0024Yne();
 		if (list == null || list.Count < 1)
 		{
 			return false;
 		}
 		for (int i = 0; i < list.Count; i++)
 		{
-			if (list.get_Item(i).TermType == _1)
+			if (list.get_Item(i).TermType == p1)
 			{
 				return true;
 			}
@@ -481,17 +481,17 @@ public class HuanShouCrystalCiTiaoLibraryUIController : UIControllerBase
 		return false;
 	}
 
-	private bool HasDelete(int _1)
+	private bool HasDelete(int p1)
 	{
 		if (m_forCrystal == null)
 		{
 			return false;
 		}
-		List<int> list = m_forCrystal._0024Ime();
+		List<int> list = m_forCrystal._0024Xne();
 		if (list == null || list.Count < 1)
 		{
 			return false;
 		}
-		return list.Contains(_1);
+		return list.Contains(p1);
 	}
 }

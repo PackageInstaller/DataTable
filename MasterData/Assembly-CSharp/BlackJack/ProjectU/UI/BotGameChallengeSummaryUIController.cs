@@ -85,7 +85,7 @@ public class BotGameChallengeSummaryUIController : UIControllerBase
 		m_rankItemPool.Setup(m_rankItemProto, m_rankItemParent);
 		m_recorderBtn.AddClickListener(() =>
 		{
-			OnRecorderItemClick(GameStaticVar.gamePlayer._0024ojD());
+			OnRecorderItemClick(GameStaticVar.gamePlayer._0024qkD());
 		});
 		m_explainBtn.AddClickListener(OnExplainBtnClick);
 		m_reBattleBtn.AddClickListener(() =>
@@ -95,24 +95,24 @@ public class BotGameChallengeSummaryUIController : UIControllerBase
 		m_nameGroupCtrl = BotGameFormationNameGroupUIController.CreatePrefab(m_nameRoot.transform);
 	}
 
-	public void ShowUI(BotGameCompeteInfo _1, List<int> _1)
+	public void ShowUI(BotGameCompeteInfo p1, List<int> p2)
 	{
 		m_mainState.SetToUIStateExtra("Show");
-		FillInfo(_1, _1);
+		FillInfo(p1, p2);
 	}
 
-	public void FillInfo(BotGameCompeteInfo _1, List<int> _1)
+	public void FillInfo(BotGameCompeteInfo p1, List<int> p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		UserSummary userSummary = GameStaticVar.gamePlayer._0024gyD();
-		UIUtility.SetPlayerHead(userSummary, m_selfHeadImg, null, m_selfFrameDummy, _1: false);
+		UserSummary userSummary = GameStaticVar.gamePlayer._0024izD();
+		UIUtility.SetPlayerHead(userSummary, m_selfHeadImg, null, m_selfFrameDummy, p5: false);
 		m_selfLevel.SetTextSafely(userSummary.Level);
 		UIUtility.SetPlayerNameplate(m_selfNameTag.transform, userSummary.EquipTitleId);
 		m_selfName.SetTextSafely(userSummary.Name);
-		_1.UserRanks.TryGetValue(userSummary.UserId, out var value);
+		p1.UserRanks.TryGetValue(userSummary.UserId, out var value);
 		m_selfRankText.SetTextSafely(value);
 		m_rankState.SetToUIStateExtra(value switch
 		{
@@ -122,35 +122,35 @@ public class BotGameChallengeSummaryUIController : UIControllerBase
 			1 => "one", 
 			_ => "NumSelf", 
 		});
-		_1.UserScores.TryGetValue(userSummary.UserId, out var value2);
+		p1.UserScores.TryGetValue(userSummary.UserId, out var value2);
 		m_selfScoreText.SetTextSafely(SoulAbyssUtility.FormatDamage(value2));
 		m_rankItemPool.Deactive();
-		foreach (KeyValuePair<string, UserSummary> userSummary2 in _1.UserSummaries)
+		foreach (KeyValuePair<string, UserSummary> userSummary2 in p1.UserSummaries)
 		{
-			_1.UserRanks.TryGetValue(userSummary2.Key, out var value3);
-			_1.UserScores.TryGetValue(userSummary2.Key, out var value4);
+			p1.UserRanks.TryGetValue(userSummary2.Key, out var value3);
+			p1.UserScores.TryGetValue(userSummary2.Key, out var value4);
 			BotGameChallengeSummaryRankItemUICtrl botGameChallengeSummaryRankItemUICtrl = m_rankItemPool.Allocate();
 			botGameChallengeSummaryRankItemUICtrl.FillInfo(value3, value4, userSummary2.Value);
 			botGameChallengeSummaryRankItemUICtrl.ActionOnItemClick = OnRankItemClick;
 			botGameChallengeSummaryRankItemUICtrl.ActionOnRecorderClick = OnRecorderItemClick;
 		}
-		m_nameGroupCtrl.UpdatePanel(_1);
+		m_nameGroupCtrl.UpdatePanel(p2);
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}
 
 	public void UpdateTime()
 	{
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		if (botGameGSEntryInfo != null && botGameGSEntryInfo.SeasonEndTime > currServerTime)
 		{
@@ -158,18 +158,18 @@ public class BotGameChallengeSummaryUIController : UIControllerBase
 		}
 		else
 		{
-			m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageEndTip));
+			m_timeText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleStageEndTip));
 		}
 	}
 
-	private void OnRankItemClick(UserSummary _1)
+	private void OnRankItemClick(UserSummary p1)
 	{
-		ActionOnRankItemClick?.Invoke(_1);
+		ActionOnRankItemClick?.Invoke(p1);
 	}
 
-	private void OnRecorderItemClick(string _1)
+	private void OnRecorderItemClick(string p1)
 	{
-		ActionOnRecorderBtnClick?.Invoke(_1);
+		ActionOnRecorderBtnClick?.Invoke(p1);
 	}
 
 	private void OnExplainBtnClick()

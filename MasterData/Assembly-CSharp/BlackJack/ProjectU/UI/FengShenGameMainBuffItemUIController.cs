@@ -25,23 +25,23 @@ public class FengShenGameMainBuffItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnBtnClick);
 	}
 
-	public void UpdateItem(FengShenEffectGroupInfo _1)
+	public void UpdateItem(FengShenEffectGroupInfo p1)
 	{
-		m_effectInfo = _1;
+		m_effectInfo = p1;
 		m_groupEffectId = ((m_effectInfo != null) ? m_effectInfo.GroupId : 0);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
 		m_effectInfo = null;
-		m_groupEffectId = _1;
+		m_groupEffectId = p1;
 	}
 
-	public void UpdateSelect(int _1)
+	public void UpdateSelect(int p1)
 	{
 		if (gameObject.activeSelf)
 		{
-			m_stateCtrl.SetToUIStateExtra((m_groupEffectId == _1) ? "Select" : "Normal");
+			m_stateCtrl.SetToUIStateExtra((m_groupEffectId == p1) ? "Select" : "Normal");
 		}
 	}
 

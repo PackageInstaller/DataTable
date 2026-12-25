@@ -886,5 +886,42 @@
         "Sign": "ActorSign_Demon"
       }
     ]
+  },
+  {
+    "ID": 25,
+    "FirstHalfSigns": [
+      "ActorSign_Shadow",
+      "ActorSign_Demon"
+    ],
+    "SecondHalfFormationMax": 7,
+    "SecondHalfPos": [
+      {
+        "Sign": "ActorSign_Shadow",
+        "Career": "CareerType_Guard"
+      },
+      {
+        "Sign": "ActorSign_Demon",
+        "Career": "CareerType_Rider"
+      },
+      {
+        "Sign": "ActorSign_God",
+        "Career": "CareerType_Physician"
+      },
+      {
+        "Sign": "ActorSign_Fire",
+        "Career": "CareerType_Warlock"
+      },
+      {
+        "Sign": "ActorSign_Light",
+        "Career": "CareerType_Assassin"
+      },
+      {
+        "Sign": "ActorSign_Dusk"
+      },
+      {
+        "Sign": "ActorSign_Ice",
+        "Career": "CareerType_Rogue"
+      }
+    ]
   }
 ]

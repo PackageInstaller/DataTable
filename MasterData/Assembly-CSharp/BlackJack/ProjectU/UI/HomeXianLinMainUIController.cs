@@ -128,15 +128,15 @@ public class HomeXianLinMainUIController : UIControllerBase
 	[AutoBind("./Detaill/PlayerCurrencyPanel/MaterialGroup6", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_materialGroup6;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(HomeAutoData _1)
+	public void UpdateView(HomeAutoData p1)
 	{
-		m_autoData = _1;
+		m_autoData = p1;
 		if (m_autoData == null)
 		{
 			Debug.LogError("In HomeXianLinMainUIController, data is null ~~~");
@@ -170,14 +170,14 @@ public class HomeXianLinMainUIController : UIControllerBase
 			m_funcPool.Add(homeXianLinFunItemCtrl);
 		}
 		m_actorPool.Setup(m_heroItem.gameObject, m_content);
-		m_heroItem.SetActiveSafely(_1: false);
+		m_heroItem.SetActiveSafely(p2: false);
 		m_tipStr = m_titleText2.text;
 	}
 
-	private void AddItemCtrl(GameObject _1, bool _1 = false)
+	private void AddItemCtrl(GameObject p1, bool p2 = false)
 	{
 		HomeXianLinItemBaseCtrl homeXianLinItemBaseCtrl = null;
-		homeXianLinItemBaseCtrl = GameObjectUtility.AddControllerToGameObject<HomeXianLinItemCtrl>(_1);
+		homeXianLinItemBaseCtrl = GameObjectUtility.AddControllerToGameObject<HomeXianLinItemCtrl>(p1);
 		homeXianLinItemBaseCtrl.EventOnClick = OnItemClick;
 		m_itemCtrls.Add(homeXianLinItemBaseCtrl);
 	}
@@ -186,7 +186,7 @@ public class HomeXianLinMainUIController : UIControllerBase
 	{
 		if (m_autoData.IsAuto)
 		{
-			GameStaticVar.gamePlayer._0024lbe().IsAutoDataFull();
+			GameStaticVar.gamePlayer._0024nce().IsAutoDataFull();
 			bool flag = HomeUtility.IsAutoTravalEnd();
 			m_xianlingMoveState.SetToUIStateExtra((m_autoData.TravelDatas.Count > 0 && !flag) ? "1to3" : "1to2");
 		}
@@ -198,7 +198,7 @@ public class HomeXianLinMainUIController : UIControllerBase
 
 	private void ShowTravelActors()
 	{
-		TravelHomeBuilding travelHomeBuilding = GameStaticVar.gamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		TravelHomeBuilding p = GameStaticVar.gamePlayer._0024bce<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 		m_actorPool.Deactive();
 		List<HomeAutoTravelData> travelDatas = m_autoData.TravelDatas;
 		int num = 0;
@@ -206,25 +206,25 @@ public class HomeXianLinMainUIController : UIControllerBase
 		{
 			foreach (int characterId in item.CharacterIds)
 			{
-				bool  = false;
-				HomeXianLInTravelItemCtrl homeXianLInTravelItemCtrl = m_actorPool.Allocate(out );
-				if ()
+				bool p2 = false;
+				HomeXianLInTravelItemCtrl homeXianLInTravelItemCtrl = m_actorPool.Allocate(out p2);
+				if (p2)
 				{
 					homeXianLInTravelItemCtrl.EventOnClick = OnHeroClick;
 				}
-				homeXianLInTravelItemCtrl.ShowItem(characterId, travelHomeBuilding);
+				homeXianLInTravelItemCtrl.ShowItem(characterId, p);
 				num++;
 			}
 		}
 		int num2 = 9;
-		int num3 = GameStaticVar.gamePlayer._0024lBe();
+		int num3 = GameStaticVar.gamePlayer._0024nCe();
 		if (num <= num2)
 		{
 			for (int i = num; i < num2; i++)
 			{
-				bool _2 = false;
-				HomeXianLInTravelItemCtrl homeXianLInTravelItemCtrl2 = m_actorPool.Allocate(out _2);
-				if (_2)
+				bool p3 = false;
+				HomeXianLInTravelItemCtrl homeXianLInTravelItemCtrl2 = m_actorPool.Allocate(out p3);
+				if (p3)
 				{
 					homeXianLInTravelItemCtrl2.EventOnClick = OnHeroClick;
 				}
@@ -238,9 +238,9 @@ public class HomeXianLinMainUIController : UIControllerBase
 		string autoTravelTip = HomeUtility.GetAutoTravelTip();
 		if (!string.IsNullOrEmpty(autoTravelTip))
 		{
-			m_titleText1.SetActiveSafely(_1: true);
-			m_titleText2.SetActiveSafely(_1: true);
-			m_image.SetActiveSafely(_1: true);
+			m_titleText1.SetActiveSafely(p2: true);
+			m_titleText2.SetActiveSafely(p2: true);
+			m_image.SetActiveSafely(p2: true);
 			m_titleText2.text = autoTravelTip;
 		}
 	}
@@ -256,8 +256,8 @@ public class HomeXianLinMainUIController : UIControllerBase
 		for (int i = 0; i < array.Length; i++)
 		{
 			HomeXianLinItemBaseCtrl homeXianLinItemBaseCtrl = m_itemCtrls.get_Item(i);
-			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(array[i]);
-			homeXianLinItemBaseCtrl.ShowItem(homeBuilding);
+			HomeBuilding p = GameStaticVar.gamePlayer._0024bce<HomeBuilding>(array[i]);
+			homeXianLinItemBaseCtrl.ShowItem(p);
 		}
 		m_xianLinStoreCtrl.ShowItem(m_autoData);
 	}
@@ -267,7 +267,7 @@ public class HomeXianLinMainUIController : UIControllerBase
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataHomeBuildingInfo> item in ConfigDataLoader.Instance.GetAllConfigDataHomeBuildingInfo())
 		{
-			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024ZAe<HomeBuilding>(item.Key);
+			HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024Bce<HomeBuilding>(item.Key);
 			if (homeBuilding != null && homeBuilding.GetConfig().GetLevelConfInfo(homeBuilding.GetLevel()) != null)
 			{
 				HomeXianLinFunItemCtrl valueSafely = m_funcPool.GetValueSafely(num);
@@ -282,7 +282,7 @@ public class HomeXianLinMainUIController : UIControllerBase
 
 	private void UpdateButtom()
 	{
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit) - GameStaticVar.gamePlayer._0024nbe();
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_HomeDailyMissionCountLimit) - GameStaticVar.gamePlayer._0024pce();
 		m_levelText.text = UIUtility.GetComplexChineseNumber(num);
 		m_levelText.SetActiveSafely(num != 0);
 		m_level.SetActiveSafely(num != 0);
@@ -291,11 +291,11 @@ public class HomeXianLinMainUIController : UIControllerBase
 		{
 			component.SetToUIStateExtra(m_autoData.IsAuto ? "Stop" : "Continue");
 		}
-		IEnumerable<KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo>> source = GameStaticVar.gamePlayer._0024dbe();
+		IEnumerable<KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo>> source = GameStaticVar.gamePlayer._0024fce();
 		int count = 0;
-		source.ForEach((KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> keyValuePair) =>
+		source.ForEach((KeyValuePair<HomeSceneCustsomizePosType, HomeSceneCustsomizeObjectInfo> p1) =>
 		{
-			if (keyValuePair.Value.HasGift)
+			if (p1.Value.HasGift)
 			{
 				count++;
 			}
@@ -305,27 +305,27 @@ public class HomeXianLinMainUIController : UIControllerBase
 		m_bubbleText.SetActiveSafely(count > 0);
 	}
 
-	private void OnFuncClick(HomeBuilding _1)
+	private void OnFuncClick(HomeBuilding p1)
 	{
 		if (EventFuncClick != null)
 		{
-			EventFuncClick(_1);
+			EventFuncClick(p1);
 		}
 	}
 
-	private void OnHeroClick(StaticActor _1)
+	private void OnHeroClick(StaticActor p1)
 	{
 		if (EventHeroItemClick != null)
 		{
-			EventHeroItemClick(_1);
+			EventHeroItemClick(p1);
 		}
 	}
 
-	private void OnItemClick(HomeBuilding _1)
+	private void OnItemClick(HomeBuilding p1)
 	{
 		if (EventItemClick != null)
 		{
-			EventItemClick(_1);
+			EventItemClick(p1);
 		}
 	}
 }

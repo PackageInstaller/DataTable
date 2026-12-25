@@ -13,9 +13,9 @@ public class ArenaOpponentViewNetTask : ArenaNetTask
 
 	public int m_arenaBattleMapId;
 
-	public ArenaOpponentViewNetTask(int _1)
+	public ArenaOpponentViewNetTask(int p1)
 	{
-		m_opponentIndex = _1;
+		m_opponentIndex = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -36,11 +36,11 @@ public class ArenaOpponentViewNetTask : ArenaNetTask
 		m_playerContext.EventOnArenaOpponentViewAck -= ArenaOpponentViewOnMessageAck;
 	}
 
-	private void ArenaOpponentViewOnMessageAck(int _1, List<CharInstanceInfo> _1, int _1, int _1)
+	private void ArenaOpponentViewOnMessageAck(int p1, List<CharInstanceInfo> p2, int p3, int p4)
 	{
-		m_charInsInfos = _1;
-		m_battlePower = _1;
-		m_arenaBattleMapId = _1;
-		OnMessageAck(_1);
+		m_charInsInfos = p2;
+		m_battlePower = p3;
+		m_arenaBattleMapId = p4;
+		OnMessageAck(p1);
 	}
 }

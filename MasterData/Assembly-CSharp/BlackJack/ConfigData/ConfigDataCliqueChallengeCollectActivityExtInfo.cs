@@ -19,7 +19,7 @@ public sealed class ConfigDataCliqueChallengeCollectActivityExtInfo : IMessage<C
 
 	public const int ChallengeIdsFieldNumber = 3;
 
-	private static readonly FieldCodec<CliqueChallengeCliqueType> _repeated_ChallengeIds_codec = FieldCodec.ForEnum(26u, (CliqueChallengeCliqueType result) => (int)result, (int result) => (CliqueChallengeCliqueType)result);
+	private static readonly FieldCodec<CliqueChallengeCliqueType> _repeated_ChallengeIds_codec = FieldCodec.ForEnum(26u, (CliqueChallengeCliqueType p1) => (int)p1, (int p1) => (CliqueChallengeCliqueType)p1);
 
 	private RepeatedField<CliqueChallengeCliqueType> ChallengeIds_ = CommonFields.DefaultCliqueChallengeCliqueTypes;
 
@@ -88,14 +88,14 @@ public sealed class ConfigDataCliqueChallengeCollectActivityExtInfo : IMessage<C
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCliqueChallengeCollectActivityExtInfo(ConfigDataCliqueChallengeCollectActivityExtInfo _1)
+	public ConfigDataCliqueChallengeCollectActivityExtInfo(ConfigDataCliqueChallengeCollectActivityExtInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ChallengeIds_ = _1.ChallengeIds_.Clone();
-		IncCollectNum_ = _1.IncCollectNum_;
-		ShowCollectNum_ = _1.ShowCollectNum_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ChallengeIds_ = p1.ChallengeIds_.Clone();
+		IncCollectNum_ = p1.IncCollectNum_;
+		ShowCollectNum_ = p1.ShowCollectNum_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -105,39 +105,39 @@ public sealed class ConfigDataCliqueChallengeCollectActivityExtInfo : IMessage<C
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCliqueChallengeCollectActivityExtInfo);
+		return Equals(p1 as ConfigDataCliqueChallengeCollectActivityExtInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCliqueChallengeCollectActivityExtInfo _1)
+	public bool Equals(ConfigDataCliqueChallengeCollectActivityExtInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ChallengeIds_.Equals(_1.ChallengeIds_))
+		if (!ChallengeIds_.Equals(p1.ChallengeIds_))
 		{
 			return false;
 		}
-		if (IncCollectNum != _1.IncCollectNum)
+		if (IncCollectNum != p1.IncCollectNum)
 		{
 			return false;
 		}
-		if (ShowCollectNum != _1.ShowCollectNum)
+		if (ShowCollectNum != p1.ShowCollectNum)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,27 +171,27 @@ public sealed class ConfigDataCliqueChallengeCollectActivityExtInfo : IMessage<C
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ChallengeIds_.WriteTo(_1, _repeated_ChallengeIds_codec);
+		ChallengeIds_.WriteTo(p1, _repeated_ChallengeIds_codec);
 		if (IncCollectNum != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(IncCollectNum);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(IncCollectNum);
 		}
 		if (ShowCollectNum != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ShowCollectNum);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ShowCollectNum);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,20 +220,20 @@ public sealed class ConfigDataCliqueChallengeCollectActivityExtInfo : IMessage<C
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCliqueChallengeCollectActivityExtInfo _1)
+	public void MergeFrom(ConfigDataCliqueChallengeCollectActivityExtInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ChallengeIds_ == CommonFields.DefaultCliqueChallengeCliqueTypes)
 		{
 			ChallengeIds_ = CommonFields.TempCliqueChallengeCliqueTypes;
-			ChallengeIds_.Add(_1.ChallengeIds_);
+			ChallengeIds_.Add(p1.ChallengeIds_);
 			if (ChallengeIds_.Count != 0)
 			{
 				CommonFields.TempCliqueChallengeCliqueTypes = new RepeatedField<CliqueChallengeCliqueType>();
@@ -245,39 +245,39 @@ public sealed class ConfigDataCliqueChallengeCollectActivityExtInfo : IMessage<C
 		}
 		else
 		{
-			ChallengeIds_.Add(_1.ChallengeIds_);
+			ChallengeIds_.Add(p1.ChallengeIds_);
 		}
-		if (_1.IncCollectNum != 0)
+		if (p1.IncCollectNum != 0)
 		{
-			IncCollectNum = _1.IncCollectNum;
+			IncCollectNum = p1.IncCollectNum;
 		}
-		if (_1.ShowCollectNum != 0)
+		if (p1.ShowCollectNum != 0)
 		{
-			ShowCollectNum = _1.ShowCollectNum;
+			ShowCollectNum = p1.ShowCollectNum;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (ChallengeIds_ == CommonFields.DefaultCliqueChallengeCliqueTypes)
 				{
 					ChallengeIds_ = CommonFields.TempCliqueChallengeCliqueTypes;
-					ChallengeIds_.AddEntriesFrom(_1, _repeated_ChallengeIds_codec);
+					ChallengeIds_.AddEntriesFrom(p1, _repeated_ChallengeIds_codec);
 					if (ChallengeIds_.Count != 0)
 					{
 						CommonFields.TempCliqueChallengeCliqueTypes = new RepeatedField<CliqueChallengeCliqueType>();
@@ -289,14 +289,14 @@ public sealed class ConfigDataCliqueChallengeCollectActivityExtInfo : IMessage<C
 				}
 				else
 				{
-					ChallengeIds_.AddEntriesFrom(_1, _repeated_ChallengeIds_codec);
+					ChallengeIds_.AddEntriesFrom(p1, _repeated_ChallengeIds_codec);
 				}
 				break;
 			case 32u:
-				IncCollectNum = _1.ReadInt32();
+				IncCollectNum = p1.ReadInt32();
 				break;
 			case 40u:
-				ShowCollectNum = _1.ReadInt32();
+				ShowCollectNum = p1.ReadInt32();
 				break;
 			}
 		}

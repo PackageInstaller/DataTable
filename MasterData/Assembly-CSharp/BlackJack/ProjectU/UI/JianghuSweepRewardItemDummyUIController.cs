@@ -39,23 +39,23 @@ public class JianghuSweepRewardItemDummyUIController : MonoBehaviour
 		}
 	}
 
-	public void Init(GameObject _1, GameObject _1, Action<UIControllerBase> _1)
+	public void Init(GameObject p1, GameObject p2, Action<UIControllerBase> p3)
 	{
-		m_blueCtrl = GameObjectUtility.AddControllerToGameObject<JianghuSweepRewardItemUIController>(GameObjectInstanteUtil.Instantiate(_1, gameObject.transform));
-		m_goldCtrl = GameObjectUtility.AddControllerToGameObject<JianghuSweepRewardItemUIController>(GameObjectInstanteUtil.Instantiate(_1, gameObject.transform));
-		m_blueCtrl.Init(_1);
-		m_goldCtrl.Init(_1);
+		m_blueCtrl = GameObjectUtility.AddControllerToGameObject<JianghuSweepRewardItemUIController>(GameObjectInstanteUtil.Instantiate(p1, gameObject.transform));
+		m_goldCtrl = GameObjectUtility.AddControllerToGameObject<JianghuSweepRewardItemUIController>(GameObjectInstanteUtil.Instantiate(p2, gameObject.transform));
+		m_blueCtrl.Init(p3);
+		m_goldCtrl.Init(p3);
 	}
 
-	public void UpdateItem(int _1, int _1, int _1, bool _1)
+	public void UpdateItem(int p1, int p2, int p3, bool p4)
 	{
-		m_isRare = _1;
+		m_isRare = p4;
 		m_blueCtrl.gameObject.SetActiveSafely(!m_isRare);
 		m_goldCtrl.gameObject.SetActiveSafely(m_isRare);
-		(m_isRare ? m_goldCtrl : m_blueCtrl).UpdateItem(_1, _1, _1);
+		(m_isRare ? m_goldCtrl : m_blueCtrl).UpdateItem(p1, p2, p3);
 	}
 
-	public void AddSweepInfo(int _1, int _1, int _1)
+	public void AddSweepInfo(int p1, int p2, int p3)
 	{
 	}
 
@@ -64,8 +64,8 @@ public class JianghuSweepRewardItemDummyUIController : MonoBehaviour
 		(m_isRare ? m_goldCtrl : m_blueCtrl).RefreshItem();
 	}
 
-	public void SetItemSelected(int _1)
+	public void SetItemSelected(int p1)
 	{
-		(m_isRare ? m_goldCtrl : m_blueCtrl).SetItemSelected(_1);
+		(m_isRare ? m_goldCtrl : m_blueCtrl).SetItemSelected(p1);
 	}
 }

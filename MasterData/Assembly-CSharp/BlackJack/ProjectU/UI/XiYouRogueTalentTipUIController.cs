@@ -46,35 +46,35 @@ public class XiYouRogueTalentTipUIController : UIControllerBase
 	[AutoBind("./PopUpGroup/UpGroup/LineImage1/TitleText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_titleText;
 
-	public void ShowOrCloseTip(bool _1, bool _1)
+	public void ShowOrCloseTip(bool p1, bool p2)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1);
+		m_mainStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2);
 	}
 
-	public void UpdateTip(int _1)
+	public void UpdateTip(int p1)
 	{
-		ConfigDataXiyouFacultyInfo configDataXiyouFacultyInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyInfo(_1);
+		ConfigDataXiyouFacultyInfo configDataXiyouFacultyInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyInfo(p1);
 		ConfigDataXiyouFacultyGroupInfo configDataXiyouFacultyGroupInfo = ConfigDataLoader.Instance.GetConfigDataXiyouFacultyGroupInfo(configDataXiyouFacultyInfo.GroupId);
 		m_image.sprite = AssetUtility.GetSprite(configDataXiyouFacultyInfo.Icon);
 		m_nameText.text = configDataXiyouFacultyInfo.Name;
 		m_descText.text = configDataXiyouFacultyInfo.Desc;
 		ItemInfo itemInfo = ((configDataXiyouFacultyInfo.NeedItems.Count > 0) ? configDataXiyouFacultyInfo.NeedItems.get_Item(0) : null);
 		m_titleText.SetTextSafely(configDataXiyouFacultyGroupInfo.Name);
-		int _2 = 0;
-		GameStaticVar.gamePlayer._0024MFe(_1, out _2);
-		bool flag = _2 == 14580;
+		int p2 = 0;
+		GameStaticVar.gamePlayer._0024xGe(p1, out p2);
+		bool flag = p2 == 14580;
 		if (itemInfo != null && !flag)
 		{
-			m_valueRoot.SetActiveSafely(_1: true);
+			m_valueRoot.SetActiveSafely(p2: true);
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);
 			m_currencyImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			long num = ((configDataItemInfo.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ajD((CurrencyType)configDataItemInfo.ID) : GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType));
+			long num = ((configDataItemInfo.ItemType == ItemType.ItemType_Currency) ? GameStaticVar.gamePlayer._0024ckD((CurrencyType)configDataItemInfo.ID) : GameStaticVar.gamePlayer._0024Sud(configDataItemInfo.ID, configDataItemInfo.ItemType));
 			m_currencyText.text = $"{num}/{itemInfo.Count.ToString()}";
 			m_activeButtonStateCtrl.SetToUIStateExtra((num >= itemInfo.Count) ? "Normal" : "Gray");
 		}
 		else
 		{
-			m_valueRoot.SetActiveSafely(_1: false);
+			m_valueRoot.SetActiveSafely(p2: false);
 			m_activeButtonStateCtrl.SetToUIStateExtra("Normal");
 		}
 		m_activeButton.SetActiveSafely(!flag);

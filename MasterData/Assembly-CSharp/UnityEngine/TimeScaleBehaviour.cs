@@ -14,26 +14,26 @@ public class TimeScaleBehaviour : PlayableBehaviour
 
 	private float curTime;
 
-	public override void PrepareFrame(Playable _1, FrameData _1)
+	public override void PrepareFrame(Playable p1, FrameData p2)
 	{
-		curTime += _1.deltaTime;
+		curTime += p2.deltaTime;
 		Singleton<TimeScaleManager>.Instance.SetOverrideTimeScale(EOverrideTimeScaleStackId.UnityTimeLine_TimeScaleBehaviour, mCurve.Evaluate(curTime / maxTime));
 	}
 
-	public override void OnPlayableDestroy(Playable _1)
+	public override void OnPlayableDestroy(Playable p1)
 	{
-		base.OnPlayableDestroy(_1);
+		base.OnPlayableDestroy(p1);
 		Singleton<TimeScaleManager>.Instance.ClearOverrideTimeScale();
 	}
 
-	public override void OnGraphStop(Playable _1)
+	public override void OnGraphStop(Playable p1)
 	{
 		Singleton<TimeScaleManager>.Instance.ResetOverrideTimeScale(EOverrideTimeScaleStackId.UnityTimeLine_TimeScaleBehaviour);
 	}
 
-	public override void OnBehaviourPlay(Playable _1, FrameData _1)
+	public override void OnBehaviourPlay(Playable p1, FrameData p2)
 	{
-		maxTime = (float)_1.GetDuration();
+		maxTime = (float)p1.GetDuration();
 		curTime = 0f;
 	}
 }

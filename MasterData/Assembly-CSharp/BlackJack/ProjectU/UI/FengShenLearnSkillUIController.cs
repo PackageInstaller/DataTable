@@ -68,16 +68,16 @@ public class FengShenLearnSkillUIController : UIControllerBase
 		m_skillDetail.Init(m_itemPrefab);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(FengShenRoundInfo _1, bool _1)
+	public void UpdatePanel(FengShenRoundInfo p1, bool p2)
 	{
-		UpdateTeamLevelUI(_1.TeamLevel, _1.Exp);
+		UpdateTeamLevelUI(p1.TeamLevel, p1.Exp);
 		UpdateLeftTree();
-		if (_1)
+		if (p2)
 		{
 			SelectNodeAndScroll();
 			OnNodeClick(CurSelectNodeId, m_treeId);
@@ -89,16 +89,16 @@ public class FengShenLearnSkillUIController : UIControllerBase
 		m_skillDetail.UpdateDetail(CurSelectNodeId, m_treeId);
 	}
 
-	public void PlayActiveState(int _1)
+	public void PlayActiveState(int p1)
 	{
 		GameObject treeParent = GetTreeParent();
 		if (!(null == treeParent))
 		{
 			for (int i = 0; i < treeParent.transform.childCount; i++)
 			{
-				treeParent.transform.GetChild(i).GetComponent<FengShenLearnSkillBigItemUIController>().PlayActiveState(_1);
+				treeParent.transform.GetChild(i).GetComponent<FengShenLearnSkillBigItemUIController>().PlayActiveState(p1);
 			}
-			m_skillDetail.m_itemCtrl.PlayActiveState(_1);
+			m_skillDetail.m_itemCtrl.PlayActiveState(p1);
 			FengShenRoundInfo roundInfo = FengShenGameUtil.GetRoundInfo();
 			if (roundInfo.TeamLevel != m_teamLevel)
 			{
@@ -147,13 +147,13 @@ public class FengShenLearnSkillUIController : UIControllerBase
 		return m_treeParent12;
 	}
 
-	private void UpdateTeamLevelUI(int _1, int _1)
+	private void UpdateTeamLevelUI(int p1, int p2)
 	{
-		int exp = ConfigDataLoader.Instance.GetConfigDataFengShenLevelInfo(_1).Exp;
-		m_teamLevel = _1;
-		m_levelTxt.text = _1.ToString();
-		m_expValueTxt.text = $"{_1}/{exp}";
-		m_expSlider.fillAmount = (float)_1 / (float)exp;
+		int exp = ConfigDataLoader.Instance.GetConfigDataFengShenLevelInfo(p1).Exp;
+		m_teamLevel = p1;
+		m_levelTxt.text = p1.ToString();
+		m_expValueTxt.text = $"{p2}/{exp}";
+		m_expSlider.fillAmount = (float)p2 / (float)exp;
 	}
 
 	private void SelectNodeAndScroll()
@@ -213,54 +213,54 @@ public class FengShenLearnSkillUIController : UIControllerBase
 		m_bigItemScroll.verticalNormalizedPosition = 1f - num7;
 	}
 
-	private int GetLayerNodeId(int _1, Predicate<int> _1)
+	private int GetLayerNodeId(int p1, Predicate<int> p2)
 	{
 		ConfigDataFengShenPracticeTree configDataFengShenPracticeTree = ConfigDataLoader.Instance.GetConfigDataFengShenPracticeTree(m_treeId);
 		for (int i = 0; i < configDataFengShenPracticeTree.Line1Nodes.Count; i++)
 		{
-			if (configDataFengShenPracticeTree.Line1Nodes.get_Item(i).Layer == _1 && _1(configDataFengShenPracticeTree.Line1Nodes.get_Item(i).NodeId))
+			if (configDataFengShenPracticeTree.Line1Nodes.get_Item(i).Layer == p1 && p2(configDataFengShenPracticeTree.Line1Nodes.get_Item(i).NodeId))
 			{
 				return configDataFengShenPracticeTree.Line1Nodes.get_Item(i).NodeId;
 			}
 		}
 		for (int j = 0; j < configDataFengShenPracticeTree.Line2Nodes.Count; j++)
 		{
-			if (configDataFengShenPracticeTree.Line2Nodes.get_Item(j).Layer == _1 && _1(configDataFengShenPracticeTree.Line2Nodes.get_Item(j).NodeId))
+			if (configDataFengShenPracticeTree.Line2Nodes.get_Item(j).Layer == p1 && p2(configDataFengShenPracticeTree.Line2Nodes.get_Item(j).NodeId))
 			{
 				return configDataFengShenPracticeTree.Line2Nodes.get_Item(j).NodeId;
 			}
 		}
 		for (int k = 0; k < configDataFengShenPracticeTree.Line3Nodes.Count; k++)
 		{
-			if (configDataFengShenPracticeTree.Line3Nodes.get_Item(k).Layer == _1 && _1(configDataFengShenPracticeTree.Line3Nodes.get_Item(k).NodeId))
+			if (configDataFengShenPracticeTree.Line3Nodes.get_Item(k).Layer == p1 && p2(configDataFengShenPracticeTree.Line3Nodes.get_Item(k).NodeId))
 			{
 				return configDataFengShenPracticeTree.Line3Nodes.get_Item(k).NodeId;
 			}
 		}
 		for (int l = 0; l < configDataFengShenPracticeTree.Line4Nodes.Count; l++)
 		{
-			if (configDataFengShenPracticeTree.Line4Nodes.get_Item(l).Layer == _1 && _1(configDataFengShenPracticeTree.Line4Nodes.get_Item(l).NodeId))
+			if (configDataFengShenPracticeTree.Line4Nodes.get_Item(l).Layer == p1 && p2(configDataFengShenPracticeTree.Line4Nodes.get_Item(l).NodeId))
 			{
 				return configDataFengShenPracticeTree.Line4Nodes.get_Item(l).NodeId;
 			}
 		}
 		for (int m = 0; m < configDataFengShenPracticeTree.Line12Nodes.Count; m++)
 		{
-			if (configDataFengShenPracticeTree.Line12Nodes.get_Item(m).Layer == _1 && _1(configDataFengShenPracticeTree.Line12Nodes.get_Item(m).NodeId))
+			if (configDataFengShenPracticeTree.Line12Nodes.get_Item(m).Layer == p1 && p2(configDataFengShenPracticeTree.Line12Nodes.get_Item(m).NodeId))
 			{
 				return configDataFengShenPracticeTree.Line12Nodes.get_Item(m).NodeId;
 			}
 		}
 		for (int n = 0; n < configDataFengShenPracticeTree.Line34Nodes.Count; n++)
 		{
-			if (configDataFengShenPracticeTree.Line34Nodes.get_Item(n).Layer == _1 && _1(configDataFengShenPracticeTree.Line34Nodes.get_Item(n).NodeId))
+			if (configDataFengShenPracticeTree.Line34Nodes.get_Item(n).Layer == p1 && p2(configDataFengShenPracticeTree.Line34Nodes.get_Item(n).NodeId))
 			{
 				return configDataFengShenPracticeTree.Line34Nodes.get_Item(n).NodeId;
 			}
 		}
 		for (int num = 0; num < configDataFengShenPracticeTree.Line1234Nodes.Count; num++)
 		{
-			if (configDataFengShenPracticeTree.Line1234Nodes.get_Item(num).Layer == _1 && _1(configDataFengShenPracticeTree.Line1234Nodes.get_Item(num).NodeId))
+			if (configDataFengShenPracticeTree.Line1234Nodes.get_Item(num).Layer == p1 && p2(configDataFengShenPracticeTree.Line1234Nodes.get_Item(num).NodeId))
 			{
 				return configDataFengShenPracticeTree.Line1234Nodes.get_Item(num).NodeId;
 			}
@@ -268,31 +268,31 @@ public class FengShenLearnSkillUIController : UIControllerBase
 		return 0;
 	}
 
-	private bool CanLearnNode(int _1)
+	private bool CanLearnNode(int p1)
 	{
-		return FengShenGameUtil.CanPracticeTargetNode(_1);
+		return FengShenGameUtil.CanPracticeTargetNode(p1);
 	}
 
-	private bool HaveLearnNode(int _1)
+	private bool HaveLearnNode(int p1)
 	{
-		return FengShenGameUtil.IsLearnedPracticeNode(_1);
+		return FengShenGameUtil.IsLearnedPracticeNode(p1);
 	}
 
-	private void OnNodeClick(int _1, int _1)
+	private void OnNodeClick(int p1, int p2)
 	{
-		CurSelectNodeId = _1;
+		CurSelectNodeId = p1;
 		UpdateDetailPanel();
-		UpdateItemSelectState(_1);
+		UpdateItemSelectState(p1);
 	}
 
-	private void UpdateItemSelectState(int _1)
+	private void UpdateItemSelectState(int p1)
 	{
 		GameObject treeParent = GetTreeParent();
 		if (!(null == treeParent))
 		{
 			for (int i = 0; i < treeParent.transform.childCount; i++)
 			{
-				treeParent.transform.GetChild(i).GetComponent<FengShenLearnSkillBigItemUIController>().UpdateItemSelectState(_1);
+				treeParent.transform.GetChild(i).GetComponent<FengShenLearnSkillBigItemUIController>().UpdateItemSelectState(p1);
 			}
 		}
 	}

@@ -4,59 +4,59 @@ using Google.Protobuf.Collections;
 
 namespace BlackJack.ProjectU.Common;
 
-public class BattleCompFaBao(IBattleCompOwner _1) : BattleCompBase(_1), IBattleCompFaBao, IBattleCompBase, IBattleFaBao, IBattleEventProcessor
+public class BattleCompFaBao(IBattleCompOwner p1) : BattleCompBase(p1), IBattleCompFaBao, IBattleCompBase, IBattleFaBao, IBattleEventProcessor
 {
-	private ConfigDataFaBaoAttachEnergyInfo _0024UV;
+	private ConfigDataFaBaoAttachEnergyInfo _0024lw;
 
-	private int _0024vV;
+	private int _0024Lw;
 
-	private List<int> _0024VV = new List<int>();
+	private List<int> _0024mw = new List<int>();
 
-	private IBattleCompFormationSetupBase _0024wV;
+	private IBattleCompFormationSetupBase _0024Mw;
 
-	private IBattleCompActorContainer _0024WV;
+	private IBattleCompActorContainer _0024nw;
 
 	protected IBattleCompFightBase m_compFight;
 
-	public override bool _0024BDC()
+	public override bool _0024WeC()
 	{
-		if (!base._0024BDC())
+		if (!base._0024WeC())
 		{
 			return false;
 		}
-		_0024wV = m_owner._0024RCd();
-		_0024WV = m_owner._0024rCd();
-		m_compFight = m_owner._0024TCd();
-		_0024hzA();
+		_0024Mw = m_owner._0024TDd();
+		_0024nw = m_owner._0024tDd();
+		m_compFight = m_owner._0024VDd();
+		_0024LZA();
 		return true;
 	}
 
-	public override bool _0024iUC()
+	public override bool _0024IVC()
 	{
-		if (!base._0024iUC())
+		if (!base._0024IVC())
 		{
 			return false;
 		}
-		_0024HzA();
+		_0024mZA();
 		return true;
 	}
 
-	private void _0024hzA()
+	private void _0024LZA()
 	{
-		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = _0024wV._0024vXC(ControllerId.ControllerId_AttackPlayer0);
-		_0024vV = playerTeamBattleFormationInfo.m_fabaoRuleId;
+		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = _0024Mw._0024VYC(ControllerId.ControllerId_AttackPlayer0);
+		_0024Lw = playerTeamBattleFormationInfo.m_fabaoRuleId;
 		if (playerTeamBattleFormationInfo.m_fabaoAttachEnergyId > 0)
 		{
-			_0024UV = ConfigDataLoader.Instance.GetConfigDataFaBaoAttachEnergyInfo(playerTeamBattleFormationInfo.m_fabaoAttachEnergyId);
-			if (_0024UV != null && _0024UV.RuleInfo != null)
+			_0024lw = ConfigDataLoader.Instance.GetConfigDataFaBaoAttachEnergyInfo(playerTeamBattleFormationInfo.m_fabaoAttachEnergyId);
+			if (_0024lw != null && _0024lw.RuleInfo != null)
 			{
-				_0024vV = _0024UV.RuleId;
+				_0024Lw = _0024lw.RuleId;
 			}
 		}
-		ConfigDataFaBaoRuleInfo configDataFaBaoRuleInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoRuleInfo(_0024vV);
+		ConfigDataFaBaoRuleInfo configDataFaBaoRuleInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoRuleInfo(_0024Lw);
 		if (configDataFaBaoRuleInfo != null)
 		{
-			_0024VV.AddRange(configDataFaBaoRuleInfo.EnergyRecoverRuleIds);
+			_0024mw.AddRange(configDataFaBaoRuleInfo.EnergyRecoverRuleIds);
 		}
 		if (playerTeamBattleFormationInfo.m_fabaoItems.Count <= 0)
 		{
@@ -70,162 +70,162 @@ public class BattleCompFaBao(IBattleCompOwner _1) : BattleCompBase(_1), IBattleC
 				ConfigDataFaBaoLevelInfo levelInfo = configDataFaBaoInfo.GetLevelInfo(fabaoItem.m_faBaoInstanceInfo.CurLevel.Level);
 				if (levelInfo != null)
 				{
-					_0024VV.AddRange(levelInfo.EnergyRecoverRuleIds);
+					_0024mw.AddRange(levelInfo.EnergyRecoverRuleIds);
 				}
 			}
 		}
 	}
 
-	private void _0024HzA()
+	private void _0024mZA()
 	{
-		BattleTeamBase battleTeamBase = _0024QzA();
+		BattleTeamBase battleTeamBase = _0024vZA();
 		if (battleTeamBase == null)
 		{
 			return;
 		}
-		ConfigDataFaBaoRuleInfo configDataFaBaoRuleInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoRuleInfo(_0024vV);
-		if (configDataFaBaoRuleInfo != null || _0024VV.Count > 0)
+		ConfigDataFaBaoRuleInfo configDataFaBaoRuleInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoRuleInfo(_0024Lw);
+		if (configDataFaBaoRuleInfo != null || _0024mw.Count > 0)
 		{
 			if (configDataFaBaoRuleInfo != null)
 			{
-				battleTeamBase._0024RiA(configDataFaBaoRuleInfo.FaBaoEnergyPoolInit);
-				battleTeamBase._0024siA(configDataFaBaoRuleInfo.FaBaoEnergyPoolMax);
+				battleTeamBase._0024GIA(configDataFaBaoRuleInfo.FaBaoEnergyPoolInit);
+				battleTeamBase._0024hIA(configDataFaBaoRuleInfo.FaBaoEnergyPoolMax);
 			}
-			battleTeamBase._0024SiA(_1: true);
+			battleTeamBase._0024HIA(p1: true);
 		}
 		else
 		{
-			battleTeamBase._0024RiA(ConfigDataLoader.Instance.GetConfigDataFaBaoEnergyPoolInitBase());
-			battleTeamBase._0024siA(ConfigDataLoader.Instance.GetConfigDataFaBaoEnergyPoolMax());
+			battleTeamBase._0024GIA(ConfigDataLoader.Instance.GetConfigDataFaBaoEnergyPoolInitBase());
+			battleTeamBase._0024hIA(ConfigDataLoader.Instance.GetConfigDataFaBaoEnergyPoolMax());
 		}
-		battleTeamBase.FabaoAttachEnergeConf = _0024UV;
+		battleTeamBase.FabaoAttachEnergeConf = _0024lw;
 	}
 
-	public void _0024KUC(BattleEvent _1)
+	public void _0024lVC(BattleEvent p1)
 	{
-		BattleTeamBase battleTeamBase = _0024QzA();
-		if (battleTeamBase == null || !battleTeamBase._0024riA())
+		BattleTeamBase battleTeamBase = _0024vZA();
+		if (battleTeamBase == null || !battleTeamBase._0024gIA())
 		{
 			return;
 		}
-		foreach (int item in _0024VV)
+		foreach (int item in _0024mw)
 		{
 			ConfigDataFaBaoEnergyRecoverRuleInfo configDataFaBaoEnergyRecoverRuleInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoEnergyRecoverRuleInfo(item);
 			if (configDataFaBaoEnergyRecoverRuleInfo == null)
 			{
 				continue;
 			}
-			int _2 = 1;
-			if (_0024izA(_1, configDataFaBaoEnergyRecoverRuleInfo, ref _2))
+			int p2 = 1;
+			if (_0024MZA(p1, configDataFaBaoEnergyRecoverRuleInfo, ref p2))
 			{
-				battleTeamBase._0024TuC();
+				battleTeamBase._0024uvC();
 				if (configDataFaBaoEnergyRecoverRuleInfo.Type == FaBaoEnergyRecoverType.FaBaoEnergyRecoverType_BattleTurnStartCustomize)
 				{
-					battleTeamBase._0024MiA();
+					battleTeamBase._0024BIA();
 				}
 				else
 				{
-					battleTeamBase._0024vuC(configDataFaBaoEnergyRecoverRuleInfo.Point * _2);
+					battleTeamBase._0024VvC(configDataFaBaoEnergyRecoverRuleInfo.Point * p2);
 				}
 			}
 		}
 	}
 
-	private bool _0024izA(BattleEvent _1, ConfigDataFaBaoEnergyRecoverRuleInfo _1, ref int _1)
+	private bool _0024MZA(BattleEvent p1, ConfigDataFaBaoEnergyRecoverRuleInfo p2, ref int p3)
 	{
-		switch (_1.Type)
+		switch (p2.Type)
 		{
 		case FaBaoEnergyRecoverType.FaBaoEnergyRecoverType_BattleTurnStart:
 		case FaBaoEnergyRecoverType.FaBaoEnergyRecoverType_BattleTurnStartCustomize:
-			return _0024jzA(_1, _1);
+			return _0024NZA(p1, p2);
 		case FaBaoEnergyRecoverType.FaBaoEnergyRecoverType_UseSkill:
-			return _0024JzA(_1, _1);
+			return _0024oZA(p1, p2);
 		case FaBaoEnergyRecoverType.FaBaoEnergyRecoverType_Kill:
-			return _0024kzA(_1, _1);
+			return _0024OZA(p1, p2);
 		case FaBaoEnergyRecoverType.FaBaoEnergyRecoverType_Hit:
-			return _0024KzA(_1, _1);
+			return _0024pZA(p1, p2);
 		case FaBaoEnergyRecoverType.FaBaoEnergyRecoverType_ChaseAttack:
-			return _0024lzA(_1, _1);
+			return _0024PZA(p1, p2);
 		case FaBaoEnergyRecoverType.FaBaoEnergyRecoverType_DoubleAttack:
-			return _0024LzA(_1, _1);
+			return _0024qZA(p1, p2);
 		case FaBaoEnergyRecoverType.FaBaoEnergyRecoverType_Fightback:
-			return _0024mzA(_1, _1);
+			return _0024QZA(p1, p2);
 		case FaBaoEnergyRecoverType.FaBaoEnergyRecoverType_AttachBuf:
-			return _0024nzA(_1, _1);
+			return _0024RZA(p1, p2);
 		case FaBaoEnergyRecoverType.FaBaoEnergyRecoverType_MoveDistance:
-			return _0024NzA(_1, _1, ref _1);
+			return _0024sZA(p1, p2, ref p3);
 		case FaBaoEnergyRecoverType.FaBaoEnergyRecoverType_PassThroughEnemy:
-			return _0024pzA(_1, _1, ref _1);
+			return _0024TZA(p1, p2, ref p3);
 		default:
 			return false;
 		}
 	}
 
-	private bool _0024IzA(BattleActorChar _1, ConfigDataFaBaoEnergyRecoverRuleInfo _1)
+	private bool _0024nZA(BattleActorChar p1, ConfigDataFaBaoEnergyRecoverRuleInfo p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1._0024kIC() || _1._0024JIC())
+		if (p1._0024gJC() || p1._0024FJC())
 		{
 			return false;
 		}
-		if (_1._0024gFC() != BattleTeamType.TeamA)
+		if (p1._0024BGC() != BattleTeamType.TeamA)
 		{
 			return false;
 		}
 		bool result = true;
-		if (_1.Career != -1 && _1.Career != (int)_1._0024eFC())
+		if (p2.Career != -1 && p2.Career != (int)p1._0024ZgC())
 		{
 			result = false;
 		}
 		return result;
 	}
 
-	private bool _0024jzA(BattleEvent _1, ConfigDataFaBaoEnergyRecoverRuleInfo _1)
+	private bool _0024NZA(BattleEvent p1, ConfigDataFaBaoEnergyRecoverRuleInfo p2)
 	{
-		if (!(_1 is BattleEventOnBattleTurnStart))
+		if (!(p1 is BattleEventOnBattleTurnStart))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private bool _0024JzA(BattleEvent _1, ConfigDataFaBaoEnergyRecoverRuleInfo _1)
+	private bool _0024oZA(BattleEvent p1, ConfigDataFaBaoEnergyRecoverRuleInfo p2)
 	{
-		if (!(_1 is BattleEventOnActorUseSkill battleEventOnActorUseSkill))
+		if (!(p1 is BattleEventOnActorUseSkill battleEventOnActorUseSkill))
 		{
 			return false;
 		}
-		if (!_0024IzA(battleEventOnActorUseSkill.Actor, _1))
+		if (!_0024nZA(battleEventOnActorUseSkill.Actor, p2))
 		{
 			return false;
 		}
 		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(battleEventOnActorUseSkill.SkillId);
 		RepeatedField<SkillGroup> skillGroupList = ConfigDataLoader.Instance.GetConfigDataSkillGroupSet(configDataSkillInfo.SkillGroupSet).SkillGroupList;
-		if (_1.P1 >= 0 && !skillGroupList.ContainsForSkillGroup((SkillGroup)_1.P1))
+		if (p2.P1 >= 0 && !skillGroupList.ContainsForSkillGroup((SkillGroup)p2.P1))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private bool _0024kzA(BattleEvent _1, ConfigDataFaBaoEnergyRecoverRuleInfo _1)
+	private bool _0024OZA(BattleEvent p1, ConfigDataFaBaoEnergyRecoverRuleInfo p2)
 	{
-		if (!(_1 is BattleEventOnActorDie battleEventOnActorDie))
+		if (!(p1 is BattleEventOnActorDie battleEventOnActorDie))
 		{
 			return false;
 		}
-		if (!_0024IzA(battleEventOnActorDie.AttackActor, _1))
+		if (!_0024nZA(battleEventOnActorDie.AttackActor, p2))
 		{
 			return false;
 		}
-		if (_1.P2.Count > 0)
+		if (p2.P2.Count > 0)
 		{
-			foreach (int item in _1.P2)
+			foreach (int item in p2.P2)
 			{
-				if (battleEventOnActorDie.AttackActor._0024mgC(item) == null)
+				if (battleEventOnActorDie.AttackActor._0024ihC(item) == null)
 				{
 					return false;
 				}
@@ -234,9 +234,9 @@ public class BattleCompFaBao(IBattleCompOwner _1) : BattleCompBase(_1), IBattleC
 		return true;
 	}
 
-	private bool _0024KzA(BattleEvent _1, ConfigDataFaBaoEnergyRecoverRuleInfo _1)
+	private bool _0024pZA(BattleEvent p1, ConfigDataFaBaoEnergyRecoverRuleInfo p2)
 	{
-		if (!(_1 is BattleEventOnActorOnHit battleEventOnActorOnHit))
+		if (!(p1 is BattleEventOnActorOnHit battleEventOnActorOnHit))
 		{
 			return false;
 		}
@@ -244,31 +244,31 @@ public class BattleCompFaBao(IBattleCompOwner _1) : BattleCompBase(_1), IBattleC
 		{
 			return false;
 		}
-		if (!_0024IzA((BattleActorChar)battleEventOnActorOnHit.DamageInfo.m_srcActor, _1))
+		if (!_0024nZA((BattleActorChar)battleEventOnActorOnHit.DamageInfo.m_srcActor, p2))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private bool _0024lzA(BattleEvent _1, ConfigDataFaBaoEnergyRecoverRuleInfo _1)
+	private bool _0024PZA(BattleEvent p1, ConfigDataFaBaoEnergyRecoverRuleInfo p2)
 	{
-		return _0024MzA(_1, _1, DamageFlag.DamageFlag_ChaseAttack);
+		return _0024rZA(p1, p2, DamageFlag.DamageFlag_ChaseAttack);
 	}
 
-	private bool _0024LzA(BattleEvent _1, ConfigDataFaBaoEnergyRecoverRuleInfo _1)
+	private bool _0024qZA(BattleEvent p1, ConfigDataFaBaoEnergyRecoverRuleInfo p2)
 	{
-		return _0024MzA(_1, _1, DamageFlag.DamageFlag_DoubleAttack);
+		return _0024rZA(p1, p2, DamageFlag.DamageFlag_DoubleAttack);
 	}
 
-	private bool _0024mzA(BattleEvent _1, ConfigDataFaBaoEnergyRecoverRuleInfo _1)
+	private bool _0024QZA(BattleEvent p1, ConfigDataFaBaoEnergyRecoverRuleInfo p2)
 	{
-		return _0024MzA(_1, _1, DamageFlag.DamageFlag_Fightback);
+		return _0024rZA(p1, p2, DamageFlag.DamageFlag_Fightback);
 	}
 
-	private bool _0024MzA(BattleEvent _1, ConfigDataFaBaoEnergyRecoverRuleInfo _1, DamageFlag _1)
+	private bool _0024rZA(BattleEvent p1, ConfigDataFaBaoEnergyRecoverRuleInfo p2, DamageFlag p3)
 	{
-		if (!(_1 is BattleEventOnActorOnHit battleEventOnActorOnHit))
+		if (!(p1 is BattleEventOnActorOnHit battleEventOnActorOnHit))
 		{
 			return false;
 		}
@@ -276,51 +276,51 @@ public class BattleCompFaBao(IBattleCompOwner _1) : BattleCompBase(_1), IBattleC
 		{
 			return false;
 		}
-		if (!_0024IzA((BattleActorChar)battleEventOnActorOnHit.DamageInfo.m_srcActor, _1))
+		if (!_0024nZA((BattleActorChar)battleEventOnActorOnHit.DamageInfo.m_srcActor, p2))
 		{
 			return false;
 		}
-		if (((uint)battleEventOnActorOnHit.DamageInfo.m_damageFlag & (uint)_1) == 0)
+		if (((uint)battleEventOnActorOnHit.DamageInfo.m_damageFlag & (uint)p3) == 0)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private bool _0024nzA(BattleEvent _1, ConfigDataFaBaoEnergyRecoverRuleInfo _1)
+	private bool _0024RZA(BattleEvent p1, ConfigDataFaBaoEnergyRecoverRuleInfo p2)
 	{
-		if (!(_1 is BattleEventBufAttach battleEventBufAttach))
+		if (!(p1 is BattleEventBufAttach battleEventBufAttach))
 		{
 			return false;
 		}
-		BattleActorChar battleActorChar = _0024WV._0024OUC(battleEventBufAttach.ActorId);
+		BattleActorChar battleActorChar = _0024nw._0024pVC(battleEventBufAttach.ActorId);
 		if (battleActorChar == null)
 		{
 			return false;
 		}
-		if (!_0024IzA(battleActorChar, _1))
+		if (!_0024nZA(battleActorChar, p2))
 		{
 			return false;
 		}
-		return battleEventBufAttach.BufId == _1.P1;
+		return battleEventBufAttach.BufId == p2.P1;
 	}
 
-	private bool _0024NzA(BattleEvent _1, ConfigDataFaBaoEnergyRecoverRuleInfo _1, ref int _1)
+	private bool _0024sZA(BattleEvent p1, ConfigDataFaBaoEnergyRecoverRuleInfo p2, ref int p3)
 	{
-		if (_0024ozA(_1, _1, ref _1))
+		if (_0024SZA(p1, p2, ref p3))
 		{
 			return true;
 		}
-		if (_0024OzA(_1, _1, ref _1))
+		if (_0024tZA(p1, p2, ref p3))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	private bool _0024ozA(BattleEvent _1, ConfigDataFaBaoEnergyRecoverRuleInfo _1, ref int _1)
+	private bool _0024SZA(BattleEvent p1, ConfigDataFaBaoEnergyRecoverRuleInfo p2, ref int p3)
 	{
-		if (!(_1 is BattleEventOnActorActionExec { Actor: var actor }))
+		if (!(p1 is BattleEventOnActorActionExec { Actor: var actor }))
 		{
 			return false;
 		}
@@ -328,17 +328,17 @@ public class BattleCompFaBao(IBattleCompOwner _1) : BattleCompBase(_1), IBattleC
 		{
 			return false;
 		}
-		if (!_0024IzA(actor, _1))
+		if (!_0024nZA(actor, p2))
 		{
 			return false;
 		}
-		_1 = actor._0024CjC();
+		p3 = actor._0024YJC();
 		return true;
 	}
 
-	private bool _0024OzA(BattleEvent _1, ConfigDataFaBaoEnergyRecoverRuleInfo _1, ref int _1)
+	private bool _0024tZA(BattleEvent p1, ConfigDataFaBaoEnergyRecoverRuleInfo p2, ref int p3)
 	{
-		if (!(_1 is BattleEventTeleportToFar { Actor: var actor } battleEventTeleportToFar))
+		if (!(p1 is BattleEventTeleportToFar { Actor: var actor } battleEventTeleportToFar))
 		{
 			return false;
 		}
@@ -346,38 +346,38 @@ public class BattleCompFaBao(IBattleCompOwner _1) : BattleCompBase(_1), IBattleC
 		{
 			return false;
 		}
-		if (!_0024IzA(actor, _1))
+		if (!_0024nZA(actor, p2))
 		{
 			return false;
 		}
 		int count = battleEventTeleportToFar.TeleportToFarInfo.m_path.Count;
 		if (count == 0)
 		{
-			_1 = 0;
+			p3 = 0;
 		}
 		else
 		{
-			_1 = count - 1;
+			p3 = count - 1;
 		}
 		return true;
 	}
 
-	private bool _0024pzA(BattleEvent _1, ConfigDataFaBaoEnergyRecoverRuleInfo _1, ref int _1)
+	private bool _0024TZA(BattleEvent p1, ConfigDataFaBaoEnergyRecoverRuleInfo p2, ref int p3)
 	{
-		if (_0024PzA(_1, _1, ref _1))
+		if (_0024uZA(p1, p2, ref p3))
 		{
 			return true;
 		}
-		if (_0024qzA(_1, _1, ref _1))
+		if (_0024UZA(p1, p2, ref p3))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	private bool _0024PzA(BattleEvent _1, ConfigDataFaBaoEnergyRecoverRuleInfo _1, ref int _1)
+	private bool _0024uZA(BattleEvent p1, ConfigDataFaBaoEnergyRecoverRuleInfo p2, ref int p3)
 	{
-		if (!(_1 is BattleEventOnActorActionExec { Actor: var actor }))
+		if (!(p1 is BattleEventOnActorActionExec { Actor: var actor }))
 		{
 			return false;
 		}
@@ -385,22 +385,22 @@ public class BattleCompFaBao(IBattleCompOwner _1) : BattleCompBase(_1), IBattleC
 		{
 			return false;
 		}
-		if (!_0024IzA(actor, _1))
+		if (!_0024nZA(actor, p2))
 		{
 			return false;
 		}
-		MovePassThroughInfo movePassThroughInfo = m_compFight._0024QzC();
-		if (movePassThroughInfo == null || movePassThroughInfo.m_actorId != actor._0024AFC())
+		MovePassThroughInfo movePassThroughInfo = m_compFight._0024Rad();
+		if (movePassThroughInfo == null || movePassThroughInfo.m_actorId != actor._0024wgC())
 		{
 			return false;
 		}
-		_1 = movePassThroughInfo.m_passThroughEnemyCount;
+		p3 = movePassThroughInfo.m_passThroughEnemyCount;
 		return true;
 	}
 
-	private bool _0024qzA(BattleEvent _1, ConfigDataFaBaoEnergyRecoverRuleInfo _1, ref int _1)
+	private bool _0024UZA(BattleEvent p1, ConfigDataFaBaoEnergyRecoverRuleInfo p2, ref int p3)
 	{
-		if (!(_1 is BattleEventTeleportToFar { Actor: var actor } battleEventTeleportToFar))
+		if (!(p1 is BattleEventTeleportToFar { Actor: var actor } battleEventTeleportToFar))
 		{
 			return false;
 		}
@@ -408,16 +408,16 @@ public class BattleCompFaBao(IBattleCompOwner _1) : BattleCompBase(_1), IBattleC
 		{
 			return false;
 		}
-		if (!_0024IzA(actor, _1))
+		if (!_0024nZA(actor, p2))
 		{
 			return false;
 		}
-		_1 = battleEventTeleportToFar.TeleportToFarInfo.m_passThroughEnemyCount;
+		p3 = battleEventTeleportToFar.TeleportToFarInfo.m_passThroughEnemyCount;
 		return true;
 	}
 
-	private BattleTeamBase _0024QzA()
+	private BattleTeamBase _0024vZA()
 	{
-		return _0024WV._0024lUC(ControllerId.ControllerId_AttackPlayer0);
+		return _0024nw._0024LVC(ControllerId.ControllerId_AttackPlayer0);
 	}
 }

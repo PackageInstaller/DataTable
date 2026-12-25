@@ -90,30 +90,30 @@ public class GuildBattleAttackUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), transform);
-		PrefabControllerCreater.CreateAllControllers(gameObject);
-		gameObject.SetActiveSafely(_1: false);
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), transform);
+		PrefabControllerCreater.CreateAllControllers(p);
+		p.SetActiveSafely(p2: false);
 		foreach (GameObject child in m_rewardRoot.GetChildren())
 		{
-			CommonItemIconUIController component = GameObjectInstanteUtil.Instantiate(gameObject, child.transform).GetComponent<CommonItemIconUIController>();
+			CommonItemIconUIController component = GameObjectInstanteUtil.Instantiate(p, child.transform).GetComponent<CommonItemIconUIController>();
 			component.RegisterDefaultItemClick();
 			m_rewardList.Add(component);
 		}
-		m_defendItem.SetActiveSafely(_1: false);
+		m_defendItem.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_defendItem);
 		GameObjectUtility.AddControllerToGameObject<GuildBattleDefendInfoUIController>(m_defendItem);
 		m_easyObjectPool.GetPoolInfoByName("GuildBattleAttackItem").prefab = m_defendItem;
 		m_easyObjectPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 		m_easyObjectPool.CreatePools();
-		m_totalDistanceDescText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleAttackDistanceDescTip);
-		m_distanceDescPanelCtrl.SetToUIStateExtra("Close", true);
+		m_totalDistanceDescText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleAttackDistanceDescTip);
+		m_distanceDescPanelCtrl.SetToUIStateExtra("Close", p2: true);
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		if (!("GuildBattleAttackItem" != _1))
+		if (!("GuildBattleAttackItem" != p1))
 		{
-			GuildBattleDefendInfoUIController component = _1.GetComponent<GuildBattleDefendInfoUIController>();
+			GuildBattleDefendInfoUIController component = p2.GetComponent<GuildBattleDefendInfoUIController>();
 			component.Init();
 			component.RegisterItemNeedFillEvent(OnRewardItemFill);
 			component.EventOnClick += OnDefendItemClick;
@@ -121,9 +121,9 @@ public class GuildBattleAttackUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
 	public void ShowOrHideDistanceDescPanel()
@@ -131,35 +131,35 @@ public class GuildBattleAttackUIController : UIControllerBase
 		m_distanceDescPanelCtrl.SetToUIStateExtra((!m_totalDistanceDescCloseButton.gameObject.activeSelf) ? "Show" : "Close");
 	}
 
-	public void UpdatePanel(int _1, ulong _1, List<GuildBattleDefFormationSimpleInfo> _1, List<ItemInfo> _1, int _1 = -1, bool _1 = false, bool _1 = false)
+	public void UpdatePanel(int p1, ulong p2, List<GuildBattleDefFormationSimpleInfo> p3, List<ItemInfo> p4, int p5 = -1, bool p6 = false, bool p7 = false)
 	{
-		m_guildId = _1;
-		m_breakDefIndexFromBattle = _1;
-		m_formationInfoList = _1;
-		SelectedIndex = _1;
-		GuildBattleEntityGroupInfo.EntitySummary guildBattleEntitySummaryInfo = GuildBattleUtil.GetGuildBattleEntitySummaryInfo(_1);
-		ConfigDataGuildBattleDefFormationIndexInfo configDataGuildBattleDefFormationIndexInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleDefFormationIndexInfo(_1);
-		m_titleText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleAttackTitle), guildBattleEntitySummaryInfo.GuildInfo.GuildName);
+		m_guildId = p2;
+		m_breakDefIndexFromBattle = p5;
+		m_formationInfoList = p3;
+		SelectedIndex = p1;
+		GuildBattleEntityGroupInfo.EntitySummary guildBattleEntitySummaryInfo = GuildBattleUtil.GetGuildBattleEntitySummaryInfo(p2);
+		ConfigDataGuildBattleDefFormationIndexInfo configDataGuildBattleDefFormationIndexInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleDefFormationIndexInfo(p1);
+		m_titleText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleAttackTitle), guildBattleEntitySummaryInfo.GuildInfo.GuildName);
 		m_scoreText.text = ((configDataGuildBattleDefFormationIndexInfo != null) ? configDataGuildBattleDefFormationIndexInfo.SuccessScore.ToString() : "0");
 		m_sweepCoinTxt.text = ((configDataGuildBattleDefFormationIndexInfo != null) ? configDataGuildBattleDefFormationIndexInfo.SuccessAddSweepCount.ToString() : "0");
 		m_sweepCoinImage.sprite = AssetUtility.GetSprite(GuildBattleUtil.GetSweepCoinIconPath());
-		m_leftDefendCountText.text = $"{GuildBattleUtil.GetLeftDefCount(_1)}/{m_formationInfoList.Count}";
+		m_leftDefendCountText.text = $"{GuildBattleUtil.GetLeftDefCount(p2)}/{m_formationInfoList.Count}";
 		m_totalDistanceText.text = GetLeftTotalDistance().ToString();
 		for (int i = 0; i < m_rewardList.Count; i++)
 		{
-			if (i < _1.Count)
+			if (i < p4.Count)
 			{
-				m_rewardList.get_Item(i).SetActiveSafely(_1: true);
-				m_rewardList.get_Item(i).SetItemInfo(_1.get_Item(i));
+				m_rewardList.get_Item(i).SetActiveSafely(p2: true);
+				m_rewardList.get_Item(i).SetItemInfo(p4.get_Item(i));
 			}
 			else
 			{
-				m_rewardList.get_Item(i).SetActiveSafely(_1: false);
+				m_rewardList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
-		if (_1 | _1)
+		if (p6 | p7)
 		{
-			RefreshScrollView(_1);
+			RefreshScrollView(p6);
 		}
 	}
 
@@ -177,18 +177,18 @@ public class GuildBattleAttackUIController : UIControllerBase
 		return num;
 	}
 
-	private void RefreshScrollView(bool _1)
+	private void RefreshScrollView(bool p1)
 	{
 		m_scrollRect.totalCount = m_formationInfoList.Count;
-		m_scrollRect.RefillCells(_1 ? GetStartIndex() : m_scrollRect.StartItemIndex, _1);
+		m_scrollRect.RefillCells(p1 ? GetStartIndex() : m_scrollRect.StartItemIndex, p1);
 	}
 
-	public void ShowItemBreakAni(int _1)
+	public void ShowItemBreakAni(int p1)
 	{
 		GuildBattleDefendInfoUIController[] componentsInChildren = m_scrollRect.content.GetComponentsInChildren<GuildBattleDefendInfoUIController>();
 		foreach (GuildBattleDefendInfoUIController guildBattleDefendInfoUIController in componentsInChildren)
 		{
-			if (guildBattleDefendInfoUIController.Index == _1)
+			if (guildBattleDefendInfoUIController.Index == p1)
 			{
 				guildBattleDefendInfoUIController.ShowBreakAni();
 			}
@@ -209,9 +209,9 @@ public class GuildBattleAttackUIController : UIControllerBase
 		return attackIdx;
 	}
 
-	private void OnRewardItemFill(UIControllerBase _1)
+	private void OnRewardItemFill(UIControllerBase p1)
 	{
-		GuildBattleDefendInfoUIController guildBattleDefendInfoUIController = _1 as GuildBattleDefendInfoUIController;
+		GuildBattleDefendInfoUIController guildBattleDefendInfoUIController = p1 as GuildBattleDefendInfoUIController;
 		if (!(guildBattleDefendInfoUIController == null))
 		{
 			guildBattleDefendInfoUIController.UpdateItem(guildBattleDefendInfoUIController.Index, m_guildId, m_formationInfoList.get_Item(guildBattleDefendInfoUIController.Index), m_breakDefIndexFromBattle == guildBattleDefendInfoUIController.Index);
@@ -222,11 +222,11 @@ public class GuildBattleAttackUIController : UIControllerBase
 		}
 	}
 
-	private void OnDefendItemClick(int _1)
+	private void OnDefendItemClick(int p1)
 	{
 		if (EventOnDefendItemClick != null)
 		{
-			EventOnDefendItemClick(_1);
+			EventOnDefendItemClick(p1);
 		}
 	}
 

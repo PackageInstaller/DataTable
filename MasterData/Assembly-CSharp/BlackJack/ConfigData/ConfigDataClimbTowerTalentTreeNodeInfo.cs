@@ -117,7 +117,7 @@ public sealed class ConfigDataClimbTowerTalentTreeNodeInfo : IMessage<ConfigData
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataClimbTowerTalentTreeNodeInfo()
@@ -125,16 +125,16 @@ public sealed class ConfigDataClimbTowerTalentTreeNodeInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataClimbTowerTalentTreeNodeInfo(ConfigDataClimbTowerTalentTreeNodeInfo _1)
+	public ConfigDataClimbTowerTalentTreeNodeInfo(ConfigDataClimbTowerTalentTreeNodeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UsedTalentPoints_ = _1.UsedTalentPoints_;
-		EffectType_ = _1.EffectType_;
-		TalentIDList_ = _1.TalentIDList_.Clone();
-		ImagePath_ = _1.ImagePath_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UsedTalentPoints_ = p1.UsedTalentPoints_;
+		EffectType_ = p1.EffectType_;
+		TalentIDList_ = p1.TalentIDList_.Clone();
+		ImagePath_ = p1.ImagePath_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -144,47 +144,47 @@ public sealed class ConfigDataClimbTowerTalentTreeNodeInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataClimbTowerTalentTreeNodeInfo);
+		return Equals(p1 as ConfigDataClimbTowerTalentTreeNodeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataClimbTowerTalentTreeNodeInfo _1)
+	public bool Equals(ConfigDataClimbTowerTalentTreeNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UsedTalentPoints != _1.UsedTalentPoints)
+		if (UsedTalentPoints != p1.UsedTalentPoints)
 		{
 			return false;
 		}
-		if (EffectType != _1.EffectType)
+		if (EffectType != p1.EffectType)
 		{
 			return false;
 		}
-		if (!TalentIDList_.Equals(_1.TalentIDList_))
+		if (!TalentIDList_.Equals(p1.TalentIDList_))
 		{
 			return false;
 		}
-		if (ImagePath != _1.ImagePath)
+		if (ImagePath != p1.ImagePath)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -226,37 +226,37 @@ public sealed class ConfigDataClimbTowerTalentTreeNodeInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UsedTalentPoints != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(UsedTalentPoints);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(UsedTalentPoints);
 		}
 		if (EffectType != ClimbTowerTalentType.ClimbTowerTalentType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)EffectType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)EffectType);
 		}
-		TalentIDList_.WriteTo(_1, _repeated_TalentIDList_codec);
+		TalentIDList_.WriteTo(p1, _repeated_TalentIDList_codec);
 		if (ImagePath.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(ImagePath);
+			p1.WriteRawTag(50);
+			p1.WriteString(ImagePath);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -293,28 +293,28 @@ public sealed class ConfigDataClimbTowerTalentTreeNodeInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataClimbTowerTalentTreeNodeInfo _1)
+	public void MergeFrom(ConfigDataClimbTowerTalentTreeNodeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.UsedTalentPoints != 0)
+		if (p1.UsedTalentPoints != 0)
 		{
-			UsedTalentPoints = _1.UsedTalentPoints;
+			UsedTalentPoints = p1.UsedTalentPoints;
 		}
-		if (_1.EffectType != ClimbTowerTalentType.ClimbTowerTalentType_Unknow)
+		if (p1.EffectType != ClimbTowerTalentType.ClimbTowerTalentType_Unknow)
 		{
-			EffectType = _1.EffectType;
+			EffectType = p1.EffectType;
 		}
 		if (TalentIDList_ == CommonFields.DefaultInts)
 		{
 			TalentIDList_ = CommonFields.TempInts;
-			TalentIDList_.Add(_1.TalentIDList_);
+			TalentIDList_.Add(p1.TalentIDList_);
 			if (TalentIDList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -326,45 +326,45 @@ public sealed class ConfigDataClimbTowerTalentTreeNodeInfo : IMessage<ConfigData
 		}
 		else
 		{
-			TalentIDList_.Add(_1.TalentIDList_);
+			TalentIDList_.Add(p1.TalentIDList_);
 		}
-		if (_1.ImagePath.Length != 0)
+		if (p1.ImagePath.Length != 0)
 		{
-			ImagePath = _1.ImagePath;
+			ImagePath = p1.ImagePath;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				UsedTalentPoints = _1.ReadInt32();
+				UsedTalentPoints = p1.ReadInt32();
 				break;
 			case 32u:
-				EffectType_ = (ClimbTowerTalentType)_1.ReadEnum();
+				EffectType_ = (ClimbTowerTalentType)p1.ReadEnum();
 				break;
 			case 40u:
 			case 42u:
 				if (TalentIDList_ == CommonFields.DefaultInts)
 				{
 					TalentIDList_ = CommonFields.TempInts;
-					TalentIDList_.AddEntriesFrom(_1, _repeated_TalentIDList_codec);
+					TalentIDList_.AddEntriesFrom(p1, _repeated_TalentIDList_codec);
 					if (TalentIDList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -376,14 +376,14 @@ public sealed class ConfigDataClimbTowerTalentTreeNodeInfo : IMessage<ConfigData
 				}
 				else
 				{
-					TalentIDList_.AddEntriesFrom(_1, _repeated_TalentIDList_codec);
+					TalentIDList_.AddEntriesFrom(p1, _repeated_TalentIDList_codec);
 				}
 				break;
 			case 50u:
-				ImagePath = string.Intern(_1.ReadString());
+				ImagePath = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

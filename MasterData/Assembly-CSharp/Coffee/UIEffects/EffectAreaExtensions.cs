@@ -15,13 +15,13 @@ public static class EffectAreaExtensions
 		Vector2.zero
 	};
 
-	public static Rect GetEffectArea(this EffectArea _1, VertexHelper _1, Rect _1, float _1 = -1f)
+	public static Rect GetEffectArea(this EffectArea p1, VertexHelper p2, Rect p3, float p4 = -1f)
 	{
 		Rect result = default;
-		switch (_1)
+		switch (p1)
 		{
 		case EffectArea.RectTransform:
-			result = _1;
+			result = p3;
 			break;
 		case EffectArea.Character:
 			result = rectForCharacter;
@@ -33,9 +33,9 @@ public static class EffectAreaExtensions
 			float num2 = float.MaxValue;
 			float num3 = float.MinValue;
 			float num4 = float.MinValue;
-			for (int i = 0; i < _1.currentVertCount; i++)
+			for (int i = 0; i < p2.currentVertCount; i++)
 			{
-				_1.PopulateUIVertex(ref vertex, i);
+				p2.PopulateUIVertex(ref vertex, i);
 				float x = vertex.position.x;
 				float y = vertex.position.y;
 				num = Mathf.Min(num, x);
@@ -47,52 +47,52 @@ public static class EffectAreaExtensions
 			break;
 		}
 		default:
-			result = _1;
+			result = p3;
 			break;
 		}
-		if (0f < _1)
+		if (0f < p4)
 		{
 			if (result.width < result.height)
 			{
-				result.width = result.height * _1;
+				result.width = result.height * p4;
 			}
 			else
 			{
-				result.height = result.width / _1;
+				result.height = result.width / p4;
 			}
 		}
 		return result;
 	}
 
-	public static void GetPositionFactor(this EffectArea _1, int _1, Rect _1, Vector2 _1, bool _1, bool _1, out float _1, out float _1)
+	public static void GetPositionFactor(this EffectArea p1, int p2, Rect p3, Vector2 p4, bool p5, bool p6, out float p7, out float p8)
 	{
-		if (_1 && _1 == EffectArea.Character)
+		if (p5 && p1 == EffectArea.Character)
 		{
-			_1 = (_1 ? ((_1 + 3) % 4) : (_1 % 4));
-			_1 = splitedCharacterPosition[_1].x;
-			_1 = splitedCharacterPosition[_1].y;
+			p2 = (p6 ? ((p2 + 3) % 4) : (p2 % 4));
+			p7 = splitedCharacterPosition[p2].x;
+			p8 = splitedCharacterPosition[p2].y;
 		}
-		else if (_1 == EffectArea.Fit)
+		else if (p1 == EffectArea.Fit)
 		{
-			_1 = Mathf.Clamp01((_1.x - _1.xMin) / _1.width);
-			_1 = Mathf.Clamp01((_1.y - _1.yMin) / _1.height);
+			p7 = Mathf.Clamp01((p4.x - p3.xMin) / p3.width);
+			p8 = Mathf.Clamp01((p4.y - p3.yMin) / p3.height);
 		}
 		else
 		{
-			_1 = Mathf.Clamp01(_1.x / _1.width + 0.5f);
-			_1 = Mathf.Clamp01(_1.y / _1.height + 0.5f);
+			p7 = Mathf.Clamp01(p4.x / p3.width + 0.5f);
+			p8 = Mathf.Clamp01(p4.y / p3.height + 0.5f);
 		}
 	}
 
-	public static void GetNormalizedFactor(this EffectArea _1, int _1, Matrix2x3 _1, Vector2 _1, bool _1, out Vector2 _1)
+	public static void GetNormalizedFactor(this EffectArea p1, int p2, Matrix2x3 p3, Vector2 p4, bool p5, out Vector2 p6)
 	{
-		if (_1 && _1 == EffectArea.Character)
+		if (p5 && p1 == EffectArea.Character)
 		{
-			_1 *= splitedCharacterPosition[(_1 + 3) % 4];
+			p6 = p3 * splitedCharacterPosition[(p2 + 3) % 4];
 		}
 		else
 		{
-			_1 *= _1;
+			p6 = p3 * p4;
 		}
 	}
 }

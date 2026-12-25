@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class ActivityCampHelper
 {
-	public static int _0024XKB(int _1)
+	public static int _0024gLB(int p1)
 	{
-		ConfigDataActivityOperationInCamp configDataActivityOperationInCamp = ConfigDataLoader.Instance.GetConfigDataActivityOperationInCamp(_1);
+		ConfigDataActivityOperationInCamp configDataActivityOperationInCamp = ConfigDataLoader.Instance.GetConfigDataActivityOperationInCamp(p1);
 		if (configDataActivityOperationInCamp == null)
 		{
 			return 0;

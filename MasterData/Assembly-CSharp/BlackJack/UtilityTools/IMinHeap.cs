@@ -9,9 +9,9 @@ public interface IMinHeap<T> where T : IComparable<T>
 
 	bool IsEmpty { get; }
 
-	void Initialize(IList<T> _1);
+	void Initialize(IList<T> p1);
 
-	void Add(T _1);
+	void Add(T p1);
 
 	T Peek();
 

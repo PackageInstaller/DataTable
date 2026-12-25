@@ -126,12 +126,12 @@ public sealed class ConfigDataGDTribulationSPCharSetupInfo : IMessage<ConfigData
 		}
 	}
 
-	public int GetNeedSPPoints(int _1)
+	public int GetNeedSPPoints(int p1)
 	{
 		int sPNum = SkillPointUpConsumes.get_Item(SkillPointUpConsumes.Count - 1).SPNum;
 		foreach (SkillPointUpInfo skillPointUpConsume in SkillPointUpConsumes)
 		{
-			if (skillPointUpConsume.Cost == _1)
+			if (skillPointUpConsume.Cost == p1)
 			{
 				sPNum = skillPointUpConsume.SPNum;
 			}
@@ -145,18 +145,18 @@ public sealed class ConfigDataGDTribulationSPCharSetupInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGDTribulationSPCharSetupInfo(ConfigDataGDTribulationSPCharSetupInfo _1)
+	public ConfigDataGDTribulationSPCharSetupInfo(ConfigDataGDTribulationSPCharSetupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SPCharIds_ = _1.SPCharIds_.Clone();
-		SPNewCharIds_ = _1.SPNewCharIds_.Clone();
-		SPEmptyCount_ = _1.SPEmptyCount_.Clone();
-		SkillPointMax_ = _1.SkillPointMax_;
-		SkillPointUpConsumes_ = _1.SkillPointUpConsumes_.Clone();
-		Study3CNeedSp_ = _1.Study3CNeedSp_;
-		SPBuffId_ = _1.SPBuffId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SPCharIds_ = p1.SPCharIds_.Clone();
+		SPNewCharIds_ = p1.SPNewCharIds_.Clone();
+		SPEmptyCount_ = p1.SPEmptyCount_.Clone();
+		SkillPointMax_ = p1.SkillPointMax_;
+		SkillPointUpConsumes_ = p1.SkillPointUpConsumes_.Clone();
+		Study3CNeedSp_ = p1.Study3CNeedSp_;
+		SPBuffId_ = p1.SPBuffId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,55 +166,55 @@ public sealed class ConfigDataGDTribulationSPCharSetupInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGDTribulationSPCharSetupInfo);
+		return Equals(p1 as ConfigDataGDTribulationSPCharSetupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGDTribulationSPCharSetupInfo _1)
+	public bool Equals(ConfigDataGDTribulationSPCharSetupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!SPCharIds_.Equals(_1.SPCharIds_))
+		if (!SPCharIds_.Equals(p1.SPCharIds_))
 		{
 			return false;
 		}
-		if (!SPNewCharIds_.Equals(_1.SPNewCharIds_))
+		if (!SPNewCharIds_.Equals(p1.SPNewCharIds_))
 		{
 			return false;
 		}
-		if (!SPEmptyCount_.Equals(_1.SPEmptyCount_))
+		if (!SPEmptyCount_.Equals(p1.SPEmptyCount_))
 		{
 			return false;
 		}
-		if (SkillPointMax != _1.SkillPointMax)
+		if (SkillPointMax != p1.SkillPointMax)
 		{
 			return false;
 		}
-		if (!SkillPointUpConsumes_.Equals(_1.SkillPointUpConsumes_))
+		if (!SkillPointUpConsumes_.Equals(p1.SkillPointUpConsumes_))
 		{
 			return false;
 		}
-		if (Study3CNeedSp != _1.Study3CNeedSp)
+		if (Study3CNeedSp != p1.Study3CNeedSp)
 		{
 			return false;
 		}
-		if (SPBuffId != _1.SPBuffId)
+		if (SPBuffId != p1.SPBuffId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -255,35 +255,35 @@ public sealed class ConfigDataGDTribulationSPCharSetupInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		SPCharIds_.WriteTo(_1, _repeated_SPCharIds_codec);
-		SPNewCharIds_.WriteTo(_1, _repeated_SPNewCharIds_codec);
-		SPEmptyCount_.WriteTo(_1, _repeated_SPEmptyCount_codec);
+		SPCharIds_.WriteTo(p1, _repeated_SPCharIds_codec);
+		SPNewCharIds_.WriteTo(p1, _repeated_SPNewCharIds_codec);
+		SPEmptyCount_.WriteTo(p1, _repeated_SPEmptyCount_codec);
 		if (SkillPointMax != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SkillPointMax);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SkillPointMax);
 		}
-		SkillPointUpConsumes_.WriteTo(_1, _repeated_SkillPointUpConsumes_codec);
+		SkillPointUpConsumes_.WriteTo(p1, _repeated_SkillPointUpConsumes_codec);
 		if (Study3CNeedSp != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(Study3CNeedSp);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(Study3CNeedSp);
 		}
 		if (SPBuffId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SPBuffId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SPBuffId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -319,20 +319,20 @@ public sealed class ConfigDataGDTribulationSPCharSetupInfo : IMessage<ConfigData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGDTribulationSPCharSetupInfo _1)
+	public void MergeFrom(ConfigDataGDTribulationSPCharSetupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (SPCharIds_ == CommonFields.DefaultInts)
 		{
 			SPCharIds_ = CommonFields.TempInts;
-			SPCharIds_.Add(_1.SPCharIds_);
+			SPCharIds_.Add(p1.SPCharIds_);
 			if (SPCharIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -344,12 +344,12 @@ public sealed class ConfigDataGDTribulationSPCharSetupInfo : IMessage<ConfigData
 		}
 		else
 		{
-			SPCharIds_.Add(_1.SPCharIds_);
+			SPCharIds_.Add(p1.SPCharIds_);
 		}
 		if (SPNewCharIds_ == CommonFields.DefaultInts)
 		{
 			SPNewCharIds_ = CommonFields.TempInts;
-			SPNewCharIds_.Add(_1.SPNewCharIds_);
+			SPNewCharIds_.Add(p1.SPNewCharIds_);
 			if (SPNewCharIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -361,12 +361,12 @@ public sealed class ConfigDataGDTribulationSPCharSetupInfo : IMessage<ConfigData
 		}
 		else
 		{
-			SPNewCharIds_.Add(_1.SPNewCharIds_);
+			SPNewCharIds_.Add(p1.SPNewCharIds_);
 		}
 		if (SPEmptyCount_ == CommonFields.DefaultSPEmptyVersionInfos)
 		{
 			SPEmptyCount_ = CommonFields.TempSPEmptyVersionInfos;
-			SPEmptyCount_.Add(_1.SPEmptyCount_);
+			SPEmptyCount_.Add(p1.SPEmptyCount_);
 			if (SPEmptyCount_.Count != 0)
 			{
 				CommonFields.TempSPEmptyVersionInfos = new RepeatedField<SPEmptyVersionInfo>();
@@ -378,16 +378,16 @@ public sealed class ConfigDataGDTribulationSPCharSetupInfo : IMessage<ConfigData
 		}
 		else
 		{
-			SPEmptyCount_.Add(_1.SPEmptyCount_);
+			SPEmptyCount_.Add(p1.SPEmptyCount_);
 		}
-		if (_1.SkillPointMax != 0)
+		if (p1.SkillPointMax != 0)
 		{
-			SkillPointMax = _1.SkillPointMax;
+			SkillPointMax = p1.SkillPointMax;
 		}
 		if (SkillPointUpConsumes_ == CommonFields.DefaultSkillPointUpInfos)
 		{
 			SkillPointUpConsumes_ = CommonFields.TempSkillPointUpInfos;
-			SkillPointUpConsumes_.Add(_1.SkillPointUpConsumes_);
+			SkillPointUpConsumes_.Add(p1.SkillPointUpConsumes_);
 			if (SkillPointUpConsumes_.Count != 0)
 			{
 				CommonFields.TempSkillPointUpInfos = new RepeatedField<SkillPointUpInfo>();
@@ -399,39 +399,39 @@ public sealed class ConfigDataGDTribulationSPCharSetupInfo : IMessage<ConfigData
 		}
 		else
 		{
-			SkillPointUpConsumes_.Add(_1.SkillPointUpConsumes_);
+			SkillPointUpConsumes_.Add(p1.SkillPointUpConsumes_);
 		}
-		if (_1.Study3CNeedSp != 0)
+		if (p1.Study3CNeedSp != 0)
 		{
-			Study3CNeedSp = _1.Study3CNeedSp;
+			Study3CNeedSp = p1.Study3CNeedSp;
 		}
-		if (_1.SPBuffId != 0)
+		if (p1.SPBuffId != 0)
 		{
-			SPBuffId = _1.SPBuffId;
+			SPBuffId = p1.SPBuffId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (SPCharIds_ == CommonFields.DefaultInts)
 				{
 					SPCharIds_ = CommonFields.TempInts;
-					SPCharIds_.AddEntriesFrom(_1, _repeated_SPCharIds_codec);
+					SPCharIds_.AddEntriesFrom(p1, _repeated_SPCharIds_codec);
 					if (SPCharIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -443,7 +443,7 @@ public sealed class ConfigDataGDTribulationSPCharSetupInfo : IMessage<ConfigData
 				}
 				else
 				{
-					SPCharIds_.AddEntriesFrom(_1, _repeated_SPCharIds_codec);
+					SPCharIds_.AddEntriesFrom(p1, _repeated_SPCharIds_codec);
 				}
 				break;
 			case 32u:
@@ -451,7 +451,7 @@ public sealed class ConfigDataGDTribulationSPCharSetupInfo : IMessage<ConfigData
 				if (SPNewCharIds_ == CommonFields.DefaultInts)
 				{
 					SPNewCharIds_ = CommonFields.TempInts;
-					SPNewCharIds_.AddEntriesFrom(_1, _repeated_SPNewCharIds_codec);
+					SPNewCharIds_.AddEntriesFrom(p1, _repeated_SPNewCharIds_codec);
 					if (SPNewCharIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -463,14 +463,14 @@ public sealed class ConfigDataGDTribulationSPCharSetupInfo : IMessage<ConfigData
 				}
 				else
 				{
-					SPNewCharIds_.AddEntriesFrom(_1, _repeated_SPNewCharIds_codec);
+					SPNewCharIds_.AddEntriesFrom(p1, _repeated_SPNewCharIds_codec);
 				}
 				break;
 			case 42u:
 				if (SPEmptyCount_ == CommonFields.DefaultSPEmptyVersionInfos)
 				{
 					SPEmptyCount_ = CommonFields.TempSPEmptyVersionInfos;
-					SPEmptyCount_.AddEntriesFrom(_1, _repeated_SPEmptyCount_codec);
+					SPEmptyCount_.AddEntriesFrom(p1, _repeated_SPEmptyCount_codec);
 					if (SPEmptyCount_.Count != 0)
 					{
 						CommonFields.TempSPEmptyVersionInfos = new RepeatedField<SPEmptyVersionInfo>();
@@ -482,17 +482,17 @@ public sealed class ConfigDataGDTribulationSPCharSetupInfo : IMessage<ConfigData
 				}
 				else
 				{
-					SPEmptyCount_.AddEntriesFrom(_1, _repeated_SPEmptyCount_codec);
+					SPEmptyCount_.AddEntriesFrom(p1, _repeated_SPEmptyCount_codec);
 				}
 				break;
 			case 48u:
-				SkillPointMax = _1.ReadInt32();
+				SkillPointMax = p1.ReadInt32();
 				break;
 			case 58u:
 				if (SkillPointUpConsumes_ == CommonFields.DefaultSkillPointUpInfos)
 				{
 					SkillPointUpConsumes_ = CommonFields.TempSkillPointUpInfos;
-					SkillPointUpConsumes_.AddEntriesFrom(_1, _repeated_SkillPointUpConsumes_codec);
+					SkillPointUpConsumes_.AddEntriesFrom(p1, _repeated_SkillPointUpConsumes_codec);
 					if (SkillPointUpConsumes_.Count != 0)
 					{
 						CommonFields.TempSkillPointUpInfos = new RepeatedField<SkillPointUpInfo>();
@@ -504,14 +504,14 @@ public sealed class ConfigDataGDTribulationSPCharSetupInfo : IMessage<ConfigData
 				}
 				else
 				{
-					SkillPointUpConsumes_.AddEntriesFrom(_1, _repeated_SkillPointUpConsumes_codec);
+					SkillPointUpConsumes_.AddEntriesFrom(p1, _repeated_SkillPointUpConsumes_codec);
 				}
 				break;
 			case 64u:
-				Study3CNeedSp = _1.ReadInt32();
+				Study3CNeedSp = p1.ReadInt32();
 				break;
 			case 72u:
-				SPBuffId = _1.ReadInt32();
+				SPBuffId = p1.ReadInt32();
 				break;
 			}
 		}

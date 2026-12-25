@@ -35,16 +35,16 @@ public class NewBossChallengeTeamMemeberItemUIController : UIControllerBase
 		{
 			if (null == m_charItemUIController)
 			{
-				GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_characterItemResPath), m_heroItemGameObject.transform);
-				m_charItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(gameObject);
-				m_charItemUIController.EventOnHeroItemClick = delegate
+				GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_characterItemResPath), m_heroItemGameObject.transform);
+				m_charItemUIController = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(p);
+				m_charItemUIController.EventOnHeroItemClick = (CharacterListItemUIController characterListItemUIController) =>
 				{
 					if (EventOnHeroClick != null && m_actor != null)
 					{
 						EventOnHeroClick(m_actor);
 					}
 				};
-				m_charItemUIController.SetCheckBtnActive(_1: false);
+				m_charItemUIController.SetCheckBtnActive(p1: false);
 			}
 			return m_charItemUIController;
 		}
@@ -62,13 +62,13 @@ public class NewBossChallengeTeamMemeberItemUIController : UIControllerBase
 		});
 	}
 
-	public void UpdateView(StaticActor _1)
+	public void UpdateView(StaticActor p1)
 	{
-		m_actor = _1;
-		m_stateCtrl.SetToUIStateExtra((_1 != null) ? "Normal" : "Add");
-		if (_1 != null)
+		m_actor = p1;
+		m_stateCtrl.SetToUIStateExtra((p1 != null) ? "Normal" : "Add");
+		if (p1 != null)
 		{
-			m_showInfo._0024YSb(_1);
+			m_showInfo._0024gTb(p1);
 			charItemUIController.Initialize(m_showInfo, 0, CharacterListItemUIController.CharacterListItemType.MonterRiver);
 		}
 	}

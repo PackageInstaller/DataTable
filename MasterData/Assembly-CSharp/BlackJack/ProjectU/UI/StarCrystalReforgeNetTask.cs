@@ -8,12 +8,12 @@ public sealed class StarCrystalReforgeNetTask : NetWorkTaskBase
 
 	private readonly int m_crystalId;
 
-	public StarCrystalReforgeNetTask(int _1, int _1, int _1)
-		: base(10f, true, false)
+	public StarCrystalReforgeNetTask(int p1, int p2, int p3)
+		: base(10f, p2: true, p3: false)
 	{
-		m_charId = _1;
-		m_slotId = _1;
-		m_crystalId = _1;
+		m_charId = p1;
+		m_slotId = p2;
+		m_crystalId = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -33,11 +33,11 @@ public sealed class StarCrystalReforgeNetTask : NetWorkTaskBase
 		return m_playerContext.SendCharacterStarCrystalReforgeReq(m_charId, m_slotId, m_crystalId);
 	}
 
-	private void OnReforgeAck(int _1, int _1, int _1, int _1)
+	private void OnReforgeAck(int p1, int p2, int p3, int p4)
 	{
-		if (_1 == m_charId && _1 == m_slotId)
+		if (p2 == m_charId && p3 == m_slotId)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

@@ -4,9 +4,9 @@ public class WangZhiYuanBattleStartNetTask : NetWorkTaskBase<WangZhiYuanBattleSt
 {
 	public int LevelId { get; private set; }
 
-	public WangZhiYuanBattleStartNetTask(int _1)
+	public WangZhiYuanBattleStartNetTask(int p1)
 	{
-		LevelId = _1;
+		LevelId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -26,9 +26,9 @@ public class WangZhiYuanBattleStartNetTask : NetWorkTaskBase<WangZhiYuanBattleSt
 		m_playerContext.EventOnAbyssReappearBattleStartAck -= OnAck;
 	}
 
-	private void OnAck(int _1, int _1)
+	private void OnAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

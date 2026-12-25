@@ -7,9 +7,9 @@ public class GuildSettingModifyNetTask : NetWorkTaskBase
 {
 	private bool m_bAutoJoin;
 
-	public GuildSettingModifyNetTask(bool _1)
+	public GuildSettingModifyNetTask(bool p1)
 	{
-		m_bAutoJoin = _1;
+		m_bAutoJoin = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -40,9 +40,9 @@ public class GuildSettingModifyNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGuildSettingModifyAck(int _1)
+	private void OnGuildSettingModifyAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

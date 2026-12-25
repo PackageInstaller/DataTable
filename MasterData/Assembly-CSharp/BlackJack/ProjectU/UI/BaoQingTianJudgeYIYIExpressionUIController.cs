@@ -9,32 +9,32 @@ public class BaoQingTianJudgeYIYIExpressionUIController : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	private CommonUIStateController m_commonUIStateController;
 
-	public void SetPosition(Vector2 _1)
+	public void SetPosition(Vector2 p1)
 	{
 		Camera componentInParent = GetComponentInParent<Camera>();
 		if ((bool)componentInParent)
 		{
-			Vector3 vector = componentInParent.ScreenToWorldPoint(_1);
+			Vector3 vector = componentInParent.ScreenToWorldPoint(p1);
 			gameObject.transform.position = new Vector3(vector.x, vector.y, 3f);
 		}
 	}
 
-	public void SetYIYIExpression(BaoQingTianJudgeUIController.YIYIPlayState _1)
+	public void SetYIYIExpression(BaoQingTianJudgeUIController.YIYIPlayState p1)
 	{
-		string text;
-		switch (_1)
+		string p2;
+		switch (p1)
 		{
 		case BaoQingTianJudgeUIController.YIYIPlayState.Failed:
-			text = "Defeat";
+			p2 = "Defeat";
 			break;
 		case BaoQingTianJudgeUIController.YIYIPlayState.Filled:
-			text = " Filled";
+			p2 = " Filled";
 			break;
 		default:
 			gameObject.SetActive(value: false);
 			return;
 		}
 		gameObject.SetActive(value: true);
-		m_commonUIStateController.SetToUIStateExtra(text);
+		m_commonUIStateController.SetToUIStateExtra(p2);
 	}
 }

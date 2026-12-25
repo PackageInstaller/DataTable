@@ -6,45 +6,45 @@ public class ChasmNodeOfBossBase : ChasmNodeBase, IChasmNodeOfBossBase, IChasmNo
 {
 	protected string m_killerUserId;
 
-	public ChasmNodeOfBossBase(IGlobalEventOfChasmBase _1, int _1, bool _1, DateTime _1, string _1)
-		: base(_1, _1, _1, _1)
+	public ChasmNodeOfBossBase(IGlobalEventOfChasmBase p1, int p2, bool p3, DateTime p4, string p5)
+		: base(p1, p2, p3, p4)
 	{
-		m_killerUserId = _1;
+		m_killerUserId = p5;
 	}
 
-	public string _0024Whd()
+	public string _0024Yid()
 	{
 		return m_killerUserId;
 	}
 
-	public override bool _0024uhd()
+	public override bool _0024wid()
 	{
-		if (!base._0024uhd())
+		if (!base._0024wid())
 		{
 			return false;
 		}
-		if (string.IsNullOrEmpty(_0024Whd()))
+		if (string.IsNullOrEmpty(_0024Yid()))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public void _0024xhd(string _1)
+	public void _0024zid(string p1)
 	{
-		m_killerUserId = _1;
+		m_killerUserId = p1;
 	}
 
-	public bool _0024Xhd()
+	public bool _0024Zid()
 	{
 		return !string.IsNullOrEmpty(m_killerUserId);
 	}
 
-	public int _0024yhd()
+	public int _0024aId()
 	{
-		if (_0024rhd().NodeParam.Count >= 1)
+		if (_0024tid().NodeParam.Count >= 1)
 		{
-			return _0024rhd().NodeParam.get_Item(0);
+			return _0024tid().NodeParam.get_Item(0);
 		}
 		return 0;
 	}

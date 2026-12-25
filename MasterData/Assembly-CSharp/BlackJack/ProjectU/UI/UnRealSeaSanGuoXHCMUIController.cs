@@ -73,7 +73,7 @@ public class UnRealSeaSanGuoXHCMUIController : UIControllerBase
 		m_currencyCtrl.InitCurrencyInfo(ShowCurrencyType.Energy);
 		if (GameStaticVar.gamePlayer != null)
 		{
-			GameStaticVar.gamePlayer._0024lod(PlayerContext_OnEnergyChange);
+			GameStaticVar.gamePlayer._0024npd(PlayerContext_OnEnergyChange);
 		}
 		m_bonusCtrl = GameObjectUtility.AddControllerToGameObject<UnRealSeaStarBonusUICtrl>(m_bonusObj);
 		for (int num = m_sectionParent.transform.childCount - 1; num >= 0; num--)
@@ -102,29 +102,29 @@ public class UnRealSeaSanGuoXHCMUIController : UIControllerBase
 	{
 		if (GameStaticVar.gamePlayer != null)
 		{
-			GameStaticVar.gamePlayer._0024Lod(PlayerContext_OnEnergyChange);
+			GameStaticVar.gamePlayer._0024Npd(PlayerContext_OnEnergyChange);
 		}
 		base.Clear();
 	}
 
-	private void PlayerContext_OnEnergyChange(int _1, int _1)
+	private void PlayerContext_OnEnergyChange(int p1, int p2)
 	{
 		m_currencyCtrl.UpdatePlayerResource();
 	}
 
-	public UIProcess GetShowUIProcess(bool _1)
+	public UIProcess GetShowUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Show", _1: false, _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Show", p3: false, p1));
 	}
 
-	public UIProcess GetCloseUIProcess(bool _1 = false)
+	public UIProcess GetCloseUIProcess(bool p1 = false)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close", _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close", p1));
 	}
 
-	public void UpdateInfo(int _1, int _1, List<UnRealSeaSanGuoXHCMChapterInfo> _1)
+	public void UpdateInfo(int p1, int p2, List<UnRealSeaSanGuoXHCMChapterInfo> p3)
 	{
-		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
+		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(p1);
 		if (configDataUnrealSeaSetting == null)
 		{
 			return;
@@ -133,30 +133,30 @@ public class UnRealSeaSanGuoXHCMUIController : UIControllerBase
 		for (int i = 0; i < m_sectionCtrlList.Count; i++)
 		{
 			UnRealSeaSanGuoXHCMLevelPanelUIController unRealSeaSanGuoXHCMLevelPanelUIController = m_sectionCtrlList.get_Item(i);
-			if (i < _1.Count)
+			if (i < p3.Count)
 			{
-				unRealSeaSanGuoXHCMLevelPanelUIController.gameObject.SetActiveSafely(_1: true);
-				unRealSeaSanGuoXHCMLevelPanelUIController.UpdateLevel(_1, i + 1, _1.get_Item(i));
+				unRealSeaSanGuoXHCMLevelPanelUIController.gameObject.SetActiveSafely(p2: true);
+				unRealSeaSanGuoXHCMLevelPanelUIController.UpdateLevel(p1, i + 1, p3.get_Item(i));
 				if (i < m_lineCtrlList.Count)
 				{
-					m_lineCtrlList.get_Item(i).SetToUIStateExtra(_1.get_Item(i).IsCompletedEx ? "Light" : "Dark");
+					m_lineCtrlList.get_Item(i).SetToUIStateExtra(p3.get_Item(i).IsCompletedEx ? "Light" : "Dark");
 				}
 			}
 			else
 			{
-				unRealSeaSanGuoXHCMLevelPanelUIController.gameObject.SetActiveSafely(_1: false);
+				unRealSeaSanGuoXHCMLevelPanelUIController.gameObject.SetActiveSafely(p2: false);
 			}
 		}
 		for (int j = 0; j < m_lineCtrlList.Count; j++)
 		{
-			if (j >= _1.Count)
+			if (j >= p3.Count)
 			{
-				m_lineCtrlList.get_Item(j).SetActiveSafely(_1: false);
+				m_lineCtrlList.get_Item(j).SetActiveSafely(p2: false);
 			}
 		}
-		CloseDetailPanel(_1: true);
-		OnSectionBtnClick(_1);
-		UnRealSeaSanGuoXHCMLevelPanelUIController sectionCtrlBySeaInfoId = GetSectionCtrlBySeaInfoId(_1);
+		CloseDetailPanel(p1: true);
+		OnSectionBtnClick(p2);
+		UnRealSeaSanGuoXHCMLevelPanelUIController sectionCtrlBySeaInfoId = GetSectionCtrlBySeaInfoId(p2);
 		if (!(sectionCtrlBySeaInfoId != null))
 		{
 			return;
@@ -187,44 +187,44 @@ public class UnRealSeaSanGuoXHCMUIController : UIControllerBase
 		}
 	}
 
-	private void CloseDetailPanel(bool _1 = false)
+	private void CloseDetailPanel(bool p1 = false)
 	{
 		UnRealSeaSanGuoXHCMLevelPanelUIController sectionCtrlBySeaInfoId = GetSectionCtrlBySeaInfoId(m_curSelectSeaInfoId);
 		m_curSelectSeaInfoId = -1;
 		if (sectionCtrlBySeaInfoId != null)
 		{
-			sectionCtrlBySeaInfoId.ShowLevelDetail(_1: false, _1);
+			sectionCtrlBySeaInfoId.ShowLevelDetail(p1: false, p1);
 		}
 	}
 
-	private void OnSectionBtnClick(int _1)
+	private void OnSectionBtnClick(int p1)
 	{
-		if (m_curSelectSeaInfoId != _1)
+		if (m_curSelectSeaInfoId != p1)
 		{
 			UnRealSeaSanGuoXHCMLevelPanelUIController sectionCtrlBySeaInfoId = GetSectionCtrlBySeaInfoId(m_curSelectSeaInfoId);
 			if (sectionCtrlBySeaInfoId != null)
 			{
-				sectionCtrlBySeaInfoId.ShowLevelDetail(false, false);
+				sectionCtrlBySeaInfoId.ShowLevelDetail(p1: false);
 			}
-			m_curSelectSeaInfoId = _1;
-			UnRealSeaSanGuoXHCMLevelPanelUIController sectionCtrlBySeaInfoId2 = GetSectionCtrlBySeaInfoId(_1);
+			m_curSelectSeaInfoId = p1;
+			UnRealSeaSanGuoXHCMLevelPanelUIController sectionCtrlBySeaInfoId2 = GetSectionCtrlBySeaInfoId(p1);
 			if (sectionCtrlBySeaInfoId2 != null)
 			{
-				sectionCtrlBySeaInfoId2.ShowLevelDetail(true, false);
+				sectionCtrlBySeaInfoId2.ShowLevelDetail(p1: true);
 			}
 		}
 	}
 
-	private void OnBattleButtonClick(int _1, int _1)
+	private void OnBattleButtonClick(int p1, int p2)
 	{
-		EventOnBattleButtonClick?.Invoke(_1, _1);
+		EventOnBattleButtonClick?.Invoke(p1, p2);
 	}
 
-	private UnRealSeaSanGuoXHCMLevelPanelUIController GetSectionCtrlBySeaInfoId(int _1)
+	private UnRealSeaSanGuoXHCMLevelPanelUIController GetSectionCtrlBySeaInfoId(int p1)
 	{
 		foreach (UnRealSeaSanGuoXHCMLevelPanelUIController sectionCtrl in m_sectionCtrlList)
 		{
-			if (sectionCtrl.gameObject.activeSelf && sectionCtrl.SeaInfoCnf != null && sectionCtrl.SeaInfoCnf.ID == _1)
+			if (sectionCtrl.gameObject.activeSelf && sectionCtrl.SeaInfoCnf != null && sectionCtrl.SeaInfoCnf.ID == p1)
 			{
 				return sectionCtrl;
 			}

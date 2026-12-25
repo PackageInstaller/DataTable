@@ -29,26 +29,26 @@ public sealed class WeaponItemBtnUIController : UIControllerBase
 
 	public event Action<ItemInfo> EventOnItemClick;
 
-	public void ShowView(ItemInfo _1, int _1 = 0)
+	public void ShowView(ItemInfo p1, int p2 = 0)
 	{
-		m_zhuanshuTag.SetActiveSafely(_1: false);
-		if (_1 == null)
+		m_zhuanshuTag.SetActiveSafely(p2: false);
+		if (p1 == null)
 		{
 			m_itemInfo = null;
 			m_itemState.SetToUIStateExtra("Empty");
 			return;
 		}
-		m_itemInfo = _1;
-		gameObject.SetActiveSafely(_1: true);
+		m_itemInfo = p1;
+		gameObject.SetActiveSafely(p2: true);
 		m_itemState.SetToUIStateExtra("Normal");
-		UIUtility.SetItemIcon(m_itemImage, _1.ItemId, _1.ItemType);
-		int count = _1.Count;
-		long itemNum = BagUtilty.GetItemNum(_1.ItemId, _1.ItemType);
-		if (m_zhuanshuTag != null && _1 > 0 && SpecificMaterialUtility.CanBeReplacedByExclusiveMaterial(_1.ItemId, out var _) && SpecificMaterialUtility.HaveExclusiveDivineWeaponMaterial(_1, out var _3, out var _))
+		UIUtility.SetItemIcon(m_itemImage, p1.ItemId, p1.ItemType);
+		int count = p1.Count;
+		long itemNum = BagUtilty.GetItemNum(p1.ItemId, p1.ItemType);
+		if (m_zhuanshuTag != null && p2 > 0 && SpecificMaterialUtility.CanBeReplacedByExclusiveMaterial(p1.ItemId, out var _) && SpecificMaterialUtility.HaveExclusiveDivineWeaponMaterial(p2, out var p4, out var _))
 		{
-			bool flag = itemNum + _3 >= count;
-			m_valueText.SetTextSafely(string.Format("<color={0}>{1}</color>/{2}", flag ? "#ffd553" : "#F43028", itemNum + _3, count));
-			m_zhuanshuTag.SetActiveSafely(_1: true);
+			bool flag = itemNum + p4 >= count;
+			m_valueText.SetTextSafely(string.Format("<color={0}>{1}</color>/{2}", flag ? "#ffd553" : "#F43028", itemNum + p4, count));
+			m_zhuanshuTag.SetActiveSafely(p2: true);
 		}
 		else
 		{

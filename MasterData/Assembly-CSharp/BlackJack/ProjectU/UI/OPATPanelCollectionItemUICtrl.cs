@@ -49,17 +49,17 @@ public class OPATPanelCollectionItemUICtrl : UIControllerBase
 		m_itemBtn.AddClickListener(OnItemClick);
 	}
 
-	public void FillInfo(int _1, int _1)
+	public void FillInfo(int p1, int p2)
 	{
-		if (!Enum.IsDefined(typeof(SpecialCollectionItemType), _1))
+		if (!Enum.IsDefined(typeof(SpecialCollectionItemType), p1))
 		{
-			Debug.LogError("specialCollectionItemType not defined in SpecialCollectionItemType: " + _1);
+			Debug.LogError("specialCollectionItemType not defined in SpecialCollectionItemType: " + p1);
 			return;
 		}
-		m_specialCollectionItemType = _1;
-		m_itemId = _1;
+		m_specialCollectionItemType = p1;
+		m_itemId = p2;
 		bool flag = false;
-		string text = string.Empty;
+		string p3 = string.Empty;
 		m_headFramePath = string.Empty;
 		m_nameplatePath = string.Empty;
 		m_iconPath = string.Empty;
@@ -67,12 +67,12 @@ public class OPATPanelCollectionItemUICtrl : UIControllerBase
 		{
 			UnityEngine.Object.Destroy(m_icon.transform.GetChild(0).gameObject);
 		}
-		switch ((SpecialCollectionItemType)_1)
+		switch ((SpecialCollectionItemType)p1)
 		{
 		case SpecialCollectionItemType.SpecialCollectionItemType_HeadFrame:
 		{
-			flag = GameStaticVar.gamePlayer._0024cJD().Contains(_1);
-			ConfigDataHeadFrameInfo configDataHeadFrameInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(_1);
+			flag = GameStaticVar.gamePlayer._0024eKD().Contains(p2);
+			ConfigDataHeadFrameInfo configDataHeadFrameInfo = ConfigDataLoader.Instance.GetConfigDataHeadFrameInfo(p2);
 			GameObject asset2 = AssetUtility.GetAsset<GameObject>(configDataHeadFrameInfo.ResourcePath);
 			if (asset2 != null)
 			{
@@ -82,66 +82,66 @@ public class OPATPanelCollectionItemUICtrl : UIControllerBase
 			m_name = configDataHeadFrameInfo.Name;
 			m_desc = configDataHeadFrameInfo.Desc;
 			m_count = (flag ? 1 : 0);
-			text = StringTableId.StringTableId_SpecialCollectionHeadFrame.GetString();
+			p3 = StringTableId.StringTableId_SpecialCollectionHeadFrame.GetString();
 			m_icon.enabled = false;
 			break;
 		}
 		case SpecialCollectionItemType.SpecialCollectionItemType_Nameplate:
 		{
-			flag = GameStaticVar.gamePlayer._0024qjD().Contains(_1);
-			ConfigDataNameplateInfo configDataNameplateInfo = ConfigDataLoader.Instance.GetConfigDataNameplateInfo(_1);
+			flag = GameStaticVar.gamePlayer._0024skD().Contains(p2);
+			ConfigDataNameplateInfo configDataNameplateInfo = ConfigDataLoader.Instance.GetConfigDataNameplateInfo(p2);
 			GameObject asset = AssetUtility.GetAsset<GameObject>(configDataNameplateInfo.ResourcePath);
 			if (asset != null)
 			{
 				CommonUIStateController component = GameObjectInstanteUtil.Instantiate(asset, m_headFrameDummy).GetComponent<CommonUIStateController>();
 				bool flag2 = component.GetUIStateDescByName("Grey") != null;
-				string text2;
+				string p4;
 				if (flag)
 				{
-					text2 = "Normal";
+					p4 = "Normal";
 				}
 				else
 				{
-					text2 = (flag2 ? "Grey" : "Unavailable");
+					p4 = (flag2 ? "Grey" : "Unavailable");
 				}
-				component.SetToUIStateExtra(text2);
+				component.SetToUIStateExtra(p4);
 			}
 			m_nameplatePath = configDataNameplateInfo.ResourcePath;
 			m_name = configDataNameplateInfo.Name;
 			m_desc = configDataNameplateInfo.Desc;
 			m_count = -1;
-			text = StringTableId.StringTableId_SpecialCollectionNameplate.GetString();
+			p3 = StringTableId.StringTableId_SpecialCollectionNameplate.GetString();
 			m_icon.enabled = false;
 			break;
 		}
 		case SpecialCollectionItemType.SpecialCollectionItemType_Pet:
 		{
-			ConfigDataPetInfo configDataPetInfo = ConfigDataLoader.Instance.GetConfigDataPetInfo(_1);
+			ConfigDataPetInfo configDataPetInfo = ConfigDataLoader.Instance.GetConfigDataPetInfo(p2);
 			m_iconPath = configDataPetInfo.Icon;
 			m_icon.sprite = AssetUtility.GetSprite(configDataPetInfo.Icon);
 			m_icon.enabled = true;
-			flag = GameStaticVar.gamePlayer._0024dJD().Contains(_1);
+			flag = GameStaticVar.gamePlayer._0024fKD().Contains(p2);
 			m_name = configDataPetInfo.Name;
 			m_desc = configDataPetInfo.Desc;
 			m_count = (flag ? 1 : 0);
-			text = StringTableId.StringTableId_SpecialCollectionPet.GetString();
+			p3 = StringTableId.StringTableId_SpecialCollectionPet.GetString();
 			break;
 		}
 		case SpecialCollectionItemType.SpecialCollectionItemType_EnchantmentScroll:
 		{
-			ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(_1);
+			ConfigDataEnchantmentScrollInfo configDataEnchantmentScrollInfo = ConfigDataLoader.Instance.GetConfigDataEnchantmentScrollInfo(p2);
 			m_iconPath = configDataEnchantmentScrollInfo.Icon;
 			m_icon.sprite = AssetUtility.GetSprite(configDataEnchantmentScrollInfo.Icon);
 			m_icon.enabled = true;
 			m_name = configDataEnchantmentScrollInfo.Name;
 			m_desc = configDataEnchantmentScrollInfo.Desc;
-			m_count = GameStaticVar.gamePlayer._0024Qtd(_1, ItemType.ItemType_EnchantmentScroll);
+			m_count = GameStaticVar.gamePlayer._0024Sud(p2, ItemType.ItemType_EnchantmentScroll);
 			flag = m_count > 0;
-			text = StringTableId.StringTableId_SpecialCollectionEnchantmentScroll.GetString();
+			p3 = StringTableId.StringTableId_SpecialCollectionEnchantmentScroll.GetString();
 			break;
 		}
 		}
-		m_tag.SetTextSafely(text);
+		m_tag.SetTextSafely(p3);
 		m_itemState.SetToUIStateExtra(flag ? "Common" : "Grey");
 	}
 

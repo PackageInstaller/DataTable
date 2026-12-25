@@ -117,7 +117,7 @@ public sealed class ConfigDataTaiWuLinkageMapClientInfo : IMessage<ConfigDataTai
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTaiWuLinkageMapClientInfo()
@@ -125,16 +125,16 @@ public sealed class ConfigDataTaiWuLinkageMapClientInfo : IMessage<ConfigDataTai
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTaiWuLinkageMapClientInfo(ConfigDataTaiWuLinkageMapClientInfo _1)
+	public ConfigDataTaiWuLinkageMapClientInfo(ConfigDataTaiWuLinkageMapClientInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		MapPrefabPath_ = _1.MapPrefabPath_;
-		EffectIds_ = _1.EffectIds_.Clone();
-		GridCenterOffX_ = _1.GridCenterOffX_;
-		GridCenterOffY_ = _1.GridCenterOffY_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		MapPrefabPath_ = p1.MapPrefabPath_;
+		EffectIds_ = p1.EffectIds_.Clone();
+		GridCenterOffX_ = p1.GridCenterOffX_;
+		GridCenterOffY_ = p1.GridCenterOffY_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -144,47 +144,47 @@ public sealed class ConfigDataTaiWuLinkageMapClientInfo : IMessage<ConfigDataTai
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTaiWuLinkageMapClientInfo);
+		return Equals(p1 as ConfigDataTaiWuLinkageMapClientInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTaiWuLinkageMapClientInfo _1)
+	public bool Equals(ConfigDataTaiWuLinkageMapClientInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (MapPrefabPath != _1.MapPrefabPath)
+		if (MapPrefabPath != p1.MapPrefabPath)
 		{
 			return false;
 		}
-		if (!EffectIds_.Equals(_1.EffectIds_))
+		if (!EffectIds_.Equals(p1.EffectIds_))
 		{
 			return false;
 		}
-		if (GridCenterOffX != _1.GridCenterOffX)
+		if (GridCenterOffX != p1.GridCenterOffX)
 		{
 			return false;
 		}
-		if (GridCenterOffY != _1.GridCenterOffY)
+		if (GridCenterOffY != p1.GridCenterOffY)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -226,37 +226,37 @@ public sealed class ConfigDataTaiWuLinkageMapClientInfo : IMessage<ConfigDataTai
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (MapPrefabPath.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(MapPrefabPath);
+			p1.WriteRawTag(26);
+			p1.WriteString(MapPrefabPath);
 		}
-		EffectIds_.WriteTo(_1, _repeated_EffectIds_codec);
+		EffectIds_.WriteTo(p1, _repeated_EffectIds_codec);
 		if (GridCenterOffX != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(GridCenterOffX);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(GridCenterOffX);
 		}
 		if (GridCenterOffY != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(GridCenterOffY);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(GridCenterOffY);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -293,24 +293,24 @@ public sealed class ConfigDataTaiWuLinkageMapClientInfo : IMessage<ConfigDataTai
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTaiWuLinkageMapClientInfo _1)
+	public void MergeFrom(ConfigDataTaiWuLinkageMapClientInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.MapPrefabPath.Length != 0)
+		if (p1.MapPrefabPath.Length != 0)
 		{
-			MapPrefabPath = _1.MapPrefabPath;
+			MapPrefabPath = p1.MapPrefabPath;
 		}
 		if (EffectIds_ == CommonFields.DefaultInts)
 		{
 			EffectIds_ = CommonFields.TempInts;
-			EffectIds_.Add(_1.EffectIds_);
+			EffectIds_.Add(p1.EffectIds_);
 			if (EffectIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -322,46 +322,46 @@ public sealed class ConfigDataTaiWuLinkageMapClientInfo : IMessage<ConfigDataTai
 		}
 		else
 		{
-			EffectIds_.Add(_1.EffectIds_);
+			EffectIds_.Add(p1.EffectIds_);
 		}
-		if (_1.GridCenterOffX != 0)
+		if (p1.GridCenterOffX != 0)
 		{
-			GridCenterOffX = _1.GridCenterOffX;
+			GridCenterOffX = p1.GridCenterOffX;
 		}
-		if (_1.GridCenterOffY != 0)
+		if (p1.GridCenterOffY != 0)
 		{
-			GridCenterOffY = _1.GridCenterOffY;
+			GridCenterOffY = p1.GridCenterOffY;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				MapPrefabPath = string.Intern(_1.ReadString());
+				MapPrefabPath = string.Intern(p1.ReadString());
 				break;
 			case 32u:
 			case 34u:
 				if (EffectIds_ == CommonFields.DefaultInts)
 				{
 					EffectIds_ = CommonFields.TempInts;
-					EffectIds_.AddEntriesFrom(_1, _repeated_EffectIds_codec);
+					EffectIds_.AddEntriesFrom(p1, _repeated_EffectIds_codec);
 					if (EffectIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -373,17 +373,17 @@ public sealed class ConfigDataTaiWuLinkageMapClientInfo : IMessage<ConfigDataTai
 				}
 				else
 				{
-					EffectIds_.AddEntriesFrom(_1, _repeated_EffectIds_codec);
+					EffectIds_.AddEntriesFrom(p1, _repeated_EffectIds_codec);
 				}
 				break;
 			case 40u:
-				GridCenterOffX = _1.ReadInt32();
+				GridCenterOffX = p1.ReadInt32();
 				break;
 			case 48u:
-				GridCenterOffY = _1.ReadInt32();
+				GridCenterOffY = p1.ReadInt32();
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

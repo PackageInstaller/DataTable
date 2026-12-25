@@ -28,19 +28,19 @@ public class JiangHuEventRsltPopupUIController : UIControllerBase
 	[AutoBind("./CompleteGroup/DeBuff", AutoBindAttribute.InitState.NotInit, false)]
 	private GameObject m_achievedDeBuff;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_state, _1 ? "Complete" : "Failure", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_state, p1 ? "Complete" : "Failure", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void SwitchState(bool _1, CliqueChallengeEventType _1)
+	public void SwitchState(bool p1, CliqueChallengeEventType p2)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case CliqueChallengeEventType.CliqueChallengeEventType_Buff:
 		case CliqueChallengeEventType.CliqueChallengeEventType_Special:
-			if (_1)
+			if (p1)
 			{
 				m_completeGroup.SetToUIStateExtra("Buff");
 			}
@@ -50,7 +50,7 @@ public class JiangHuEventRsltPopupUIController : UIControllerBase
 			}
 			break;
 		case CliqueChallengeEventType.CliqueChallengeEventType_Debuff:
-			if (_1)
+			if (p1)
 			{
 				m_completeGroup.SetToUIStateExtra("Debuff");
 			}

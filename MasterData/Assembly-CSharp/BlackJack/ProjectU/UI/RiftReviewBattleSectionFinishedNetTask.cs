@@ -25,10 +25,10 @@ public sealed class RiftReviewBattleSectionFinishedNetTask : NetWorkTaskBase
 
 	public List<int> Achievements => m_achievementIds;
 
-	public RiftReviewBattleSectionFinishedNetTask(int _1, BattleRecord _1)
+	public RiftReviewBattleSectionFinishedNetTask(int p1, BattleRecord p2)
 	{
-		m_sectionId = _1;
-		m_battleReport = _1;
+		m_sectionId = p1;
+		m_battleReport = p2;
 		m_autoRetry = true;
 	}
 
@@ -50,14 +50,14 @@ public sealed class RiftReviewBattleSectionFinishedNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnRiftBattleSectionFinished(int _1, int _1, List<int> _1, List<int> _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1)
+	private void OnRiftBattleSectionFinished(int p1, int p2, List<int> p3, List<int> p4, List<BagItem> p5, List<BagItem> p6, List<BagItem> p7)
 	{
-		Result = _1;
-		m_sectionId = _1;
-		m_achievementIds = _1;
-		m_rewardBagItems = _1;
-		m_treasureRewards = _1;
-		m_achievementRewards = _1;
+		Result = p1;
+		m_sectionId = p2;
+		m_achievementIds = p3;
+		m_rewardBagItems = p5;
+		m_treasureRewards = p6;
+		m_achievementRewards = p7;
 		Stop();
 	}
 

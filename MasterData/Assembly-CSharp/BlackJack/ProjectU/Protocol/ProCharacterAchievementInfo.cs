@@ -112,15 +112,15 @@ public sealed class ProCharacterAchievementInfo : IMessage<ProCharacterAchieveme
 	}
 
 	[DebuggerNonUserCode]
-	public ProCharacterAchievementInfo(ProCharacterAchievementInfo _1)
+	public ProCharacterAchievementInfo(ProCharacterAchievementInfo p1)
 		: this()
 	{
-		AchievementId_ = _1.AchievementId_;
-		IsCompleted_ = _1.IsCompleted_;
-		IsGetReward_ = _1.IsGetReward_;
-		Progress_ = _1.Progress_;
-		ParentAchievementId_ = _1.ParentAchievementId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		AchievementId_ = p1.AchievementId_;
+		IsCompleted_ = p1.IsCompleted_;
+		IsGetReward_ = p1.IsGetReward_;
+		Progress_ = p1.Progress_;
+		ParentAchievementId_ = p1.ParentAchievementId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProCharacterAchievementInfo : IMessage<ProCharacterAchieveme
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProCharacterAchievementInfo);
+		return Equals(p1 as ProCharacterAchievementInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProCharacterAchievementInfo _1)
+	public bool Equals(ProCharacterAchievementInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (AchievementId != _1.AchievementId)
+		if (AchievementId != p1.AchievementId)
 		{
 			return false;
 		}
-		if (IsCompleted != _1.IsCompleted)
+		if (IsCompleted != p1.IsCompleted)
 		{
 			return false;
 		}
-		if (IsGetReward != _1.IsGetReward)
+		if (IsGetReward != p1.IsGetReward)
 		{
 			return false;
 		}
-		if (Progress != _1.Progress)
+		if (Progress != p1.Progress)
 		{
 			return false;
 		}
-		if (ParentAchievementId != _1.ParentAchievementId)
+		if (ParentAchievementId != p1.ParentAchievementId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProCharacterAchievementInfo : IMessage<ProCharacterAchieveme
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (AchievementId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(AchievementId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(AchievementId);
 		}
 		if (IsCompleted)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(IsCompleted);
+			p1.WriteRawTag(16);
+			p1.WriteBool(IsCompleted);
 		}
 		if (IsGetReward)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsGetReward);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsGetReward);
 		}
 		if (Progress != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Progress);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Progress);
 		}
 		if (ParentAchievementId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(ParentAchievementId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(ParentAchievementId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ProCharacterAchievementInfo : IMessage<ProCharacterAchieveme
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProCharacterAchievementInfo _1)
+	public void MergeFrom(ProCharacterAchievementInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.AchievementId != 0)
+			if (p1.AchievementId != 0)
 			{
-				AchievementId = _1.AchievementId;
+				AchievementId = p1.AchievementId;
 			}
-			if (_1.IsCompleted)
+			if (p1.IsCompleted)
 			{
-				IsCompleted = _1.IsCompleted;
+				IsCompleted = p1.IsCompleted;
 			}
-			if (_1.IsGetReward)
+			if (p1.IsGetReward)
 			{
-				IsGetReward = _1.IsGetReward;
+				IsGetReward = p1.IsGetReward;
 			}
-			if (_1.Progress != 0)
+			if (p1.Progress != 0)
 			{
-				Progress = _1.Progress;
+				Progress = p1.Progress;
 			}
-			if (_1.ParentAchievementId != 0)
+			if (p1.ParentAchievementId != 0)
 			{
-				ParentAchievementId = _1.ParentAchievementId;
+				ParentAchievementId = p1.ParentAchievementId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				AchievementId = _1.ReadInt32();
+				AchievementId = p1.ReadInt32();
 				break;
 			case 16u:
-				IsCompleted = _1.ReadBool();
+				IsCompleted = p1.ReadBool();
 				break;
 			case 24u:
-				IsGetReward = _1.ReadBool();
+				IsGetReward = p1.ReadBool();
 				break;
 			case 32u:
-				Progress = _1.ReadInt32();
+				Progress = p1.ReadInt32();
 				break;
 			case 40u:
-				ParentAchievementId = _1.ReadInt32();
+				ParentAchievementId = p1.ReadInt32();
 				break;
 			}
 		}

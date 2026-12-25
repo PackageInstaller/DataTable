@@ -139,22 +139,22 @@ public class NewBossChallengeItemUIController : UIControllerBase
 
 	public event Action<NewBossChallengeItemUIController> EventOnReset;
 
-	public void ShowItem(BossChallengeExLevelInfo _1)
+	public void ShowItem(BossChallengeExLevelInfo p1)
 	{
-		BossChallengeLevelInfo = _1;
+		BossChallengeLevelInfo = p1;
 		if (BossChallengeLevelInfo == null)
 		{
 			Debug.LogError("in NewBossChallengeItemUIController, get info error !!!");
 			return;
 		}
-		BossChallengeExConf = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(_1.Id);
+		BossChallengeExConf = ConfigDataLoader.Instance.GetConfigDataBossChallengeExLevelInfo(p1.Id);
 		ShowInternal();
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectedState.SetToUIStateExtra(_1 ? "SeceltedStay" : "Normal");
-		m_imageSelect.SetActiveSafely(_1);
+		m_selectedState.SetToUIStateExtra(p1 ? "SeceltedStay" : "Normal");
+		m_imageSelect.SetActiveSafely(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -163,7 +163,7 @@ public class NewBossChallengeItemUIController : UIControllerBase
 		m_btn.onClick.AddListener(OnSelectCb);
 		m_levelSelectButton.onClick.AddListener(OnRemarkCb);
 		m_charPool.Setup(m_heroItem, m_heroItemDummy1);
-		m_heroItem.SetActiveSafely(_1: false);
+		m_heroItem.SetActiveSafely(p2: false);
 		GameObject asset = AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath);
 		m_itemPool.Setup(asset, m_itemDummy1);
 	}
@@ -171,41 +171,41 @@ public class NewBossChallengeItemUIController : UIControllerBase
 	private void ShowInternal()
 	{
 		BossChallengeExLevelSate state = BossChallengeLevelInfo.State;
-		int  = 0;
-		CanEnter = GameStaticVar.gamePlayer._0024dkD(BossChallengeLevelInfo.Id, out );
+		int p = 0;
+		CanEnter = GameStaticVar.gamePlayer._0024flD(BossChallengeLevelInfo.Id, out p);
 		IsPass = state != BossChallengeExLevelSate.New;
-		IsLock =  == 12003;
+		IsLock = p == 12003;
 		CommonUIStateController panelState = m_panelState;
-		string text;
+		string p2;
 		if (IsPass)
 		{
-			text = "Normal";
+			p2 = "Normal";
 		}
 		else
 		{
-			text = (IsLock ? "Lock" : "Reward");
+			p2 = (IsLock ? "Lock" : "Reward");
 		}
-		panelState.SetToUIStateExtra(text);
-		SetSelect(_1: false);
+		panelState.SetToUIStateExtra(p2);
+		SetSelect(p1: false);
 		m_levelSelectButton.SetActiveSafely(state == BossChallengeExLevelSate.Cleared);
-		bool flag = false;
+		bool p3 = false;
 		if (state != BossChallengeExLevelSate.Cleared)
 		{
-			flag = GameStaticVar.gamePlayer._0024hkD(BossChallengeLevelInfo.Id).Count() > 0;
+			p3 = GameStaticVar.gamePlayer._0024jlD(BossChallengeLevelInfo.Id).Count() > 0;
 		}
-		m_teamEditTrans.SetActiveSafely(flag);
+		m_teamEditTrans.SetActiveSafely(p3);
 		if (BossChallengeExConf == null)
 		{
 			Debug.LogError("============= NewBossChallengeItemUIController, get conf error !");
 			return;
 		}
 		m_textNum.text = BossChallengeExConf.LevelDifficulty.ToString();
-		bool flag2 = BossChallengeExConf.LevelType == BossChallengeExLevelType.BossChallengeExLevelType_Easy;
-		m_imageHardIcon.SetActiveSafely(!flag2);
-		m_imageEasyIcon.SetActiveSafely(flag2);
+		bool flag = BossChallengeExConf.LevelType == BossChallengeExLevelType.BossChallengeExLevelType_Easy;
+		m_imageHardIcon.SetActiveSafely(!flag);
+		m_imageEasyIcon.SetActiveSafely(flag);
 		if (!string.IsNullOrEmpty(BossChallengeExConf.ShowMonsterPropImg))
 		{
-			if (flag2)
+			if (flag)
 			{
 				m_imageEasyIcon.sprite = AssetUtility.GetSprite(BossChallengeExConf.ShowMonsterPropImg);
 			}
@@ -237,10 +237,10 @@ public class NewBossChallengeItemUIController : UIControllerBase
 			m_newImage.SetActiveSafely(CanEnter);
 			break;
 		case BossChallengeExLevelSate.Reset:
-			m_textYichongzhi.SetActiveSafely(_1: true);
+			m_textYichongzhi.SetActiveSafely(p2: true);
 			break;
 		case BossChallengeExLevelSate.Cleared:
-			m_textYitongguan.SetActiveSafely(_1: true);
+			m_textYitongguan.SetActiveSafely(p2: true);
 			break;
 		}
 	}
@@ -248,13 +248,13 @@ public class NewBossChallengeItemUIController : UIControllerBase
 	private void ShowReward()
 	{
 		m_itemPool.Deactive();
-		CommonLogicUtil.ConvertDropIdToBagItemBase(BossChallengeExConf.FirstRewardDropId, out var );
+		CommonLogicUtil.ConvertDropIdToBagItemBase(BossChallengeExConf.FirstRewardDropId, out var p);
 		GameObject[] array = new GameObject[4] { m_itemDummy1, m_itemDummy2, m_itemDummy3, m_itemDummy4 };
-		for (int i = 0; i < array.Length && i < .Count; i++)
+		for (int i = 0; i < array.Length && i < p.Count; i++)
 		{
-			bool _2 = false;
-			CommonItemIconUIController commonItemIconUIController = m_itemPool.Allocate(out _2, array[i]);
-			commonItemIconUIController.SetItemInfo(.get_Item(i), .get_Item(i).m_count > 0);
+			bool p2 = false;
+			CommonItemIconUIController commonItemIconUIController = m_itemPool.Allocate(out p2, array[i]);
+			commonItemIconUIController.SetItemInfo(p.get_Item(i), p.get_Item(i).m_count > 0);
 			commonItemIconUIController.RegisterDefaultItemClick();
 		}
 	}
@@ -270,19 +270,19 @@ public class NewBossChallengeItemUIController : UIControllerBase
 			switch (actorSignId)
 			{
 			case ActorSign.ActorSign_Fire:
-				m_fxRed.SetActiveSafely(_1: true);
+				m_fxRed.SetActiveSafely(p2: true);
 				break;
 			case ActorSign.ActorSign_Ice:
-				m_fxBlue.SetActiveSafely(_1: true);
+				m_fxBlue.SetActiveSafely(p2: true);
 				break;
 			case ActorSign.ActorSign_Electricity:
-				m_fxGreen.SetActiveSafely(_1: true);
+				m_fxGreen.SetActiveSafely(p2: true);
 				break;
 			case ActorSign.ActorSign_Light:
-				m_fxYellow.SetActiveSafely(_1: true);
+				m_fxYellow.SetActiveSafely(p2: true);
 				break;
 			case ActorSign.ActorSign_Shadow:
-				m_fxPurple.SetActiveSafely(_1: true);
+				m_fxPurple.SetActiveSafely(p2: true);
 				break;
 			}
 			m_fxDusk.SetActiveSafely(actorSignId == ActorSign.ActorSign_Dusk);
@@ -296,10 +296,10 @@ public class NewBossChallengeItemUIController : UIControllerBase
 		List<CharSimpleInfo> usedCharSimpleInfos = BossChallengeLevelInfo.UsedCharSimpleInfos;
 		for (int i = 0; i < array.Length; i++)
 		{
-			bool  = false;
-			GameObject gameObject = array[i];
-			GameObject gameObject2 = m_charPool.Allocate(out , gameObject);
-			XianJianChallengeUtils.ShowInternalChar((i < usedCharSimpleInfos.Count) ? usedCharSimpleInfos.get_Item(i).CharId : 0, gameObject2);
+			bool p = false;
+			GameObject p2 = array[i];
+			GameObject p3 = m_charPool.Allocate(out p, p2);
+			XianJianChallengeUtils.ShowInternalChar((i < usedCharSimpleInfos.Count) ? usedCharSimpleInfos.get_Item(i).CharId : 0, p3);
 		}
 	}
 

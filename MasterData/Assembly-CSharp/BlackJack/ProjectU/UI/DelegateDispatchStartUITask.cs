@@ -43,13 +43,13 @@ public class DelegateDispatchStartUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static DelegateDispatchStartUITask StartTask(UIIntent _1, DistrictType _1, int _1, IList<int> _1)
+	public static DelegateDispatchStartUITask StartTask(UIIntent p1, DistrictType p2, int p3, IList<int> p4)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(DelegateDispatchStartUITask).Name);
-		uIIntentReturnable.SetParam("leaderId", _1);
-		uIIntentReturnable.SetParam("memberIds", _1);
-		uIIntentReturnable.SetParam("districtType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, true) is DelegateDispatchStartUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(DelegateDispatchStartUITask).Name);
+		uIIntentReturnable.SetParam("leaderId", p3);
+		uIIntentReturnable.SetParam("memberIds", p4);
+		uIIntentReturnable.SetParam("districtType", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) is DelegateDispatchStartUITask result))
 		{
 			Debug.LogError("start DelegateDispatchStartUITask error! ");
 			return null;
@@ -57,28 +57,28 @@ public class DelegateDispatchStartUITask : UITask
 		return result;
 	}
 
-	public DelegateDispatchStartUITask(string _1)
-		: base(_1)
+	public DelegateDispatchStartUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_districtType = _1.GetStructParam<DistrictType>("districtType");
-		m_leaderId = _1.GetStructParam<int>("leaderId");
-		m_memberIds = _1.GetClassParam<IList<int>>("memberIds");
+		m_districtType = p1.GetStructParam<DistrictType>("districtType");
+		m_leaderId = p1.GetStructParam<int>("leaderId");
+		m_memberIds = p1.GetClassParam<IList<int>>("memberIds");
 	}
 
 	protected override void InitAllUIControllers()

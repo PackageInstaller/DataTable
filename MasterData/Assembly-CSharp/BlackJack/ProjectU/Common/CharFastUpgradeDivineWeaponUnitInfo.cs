@@ -7,10 +7,10 @@ namespace BlackJack.ProjectU.Common;
 public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 {
 	[CompilerGenerated]
-	private Dictionary<int, int> _0024vcA;
+	private Dictionary<int, int> _0024nCA;
 
 	[CompilerGenerated]
-	private bool _0024VcA;
+	private bool _0024NCA;
 
 	public override int TargetLevel => 0;
 
@@ -19,12 +19,12 @@ public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vcA;
+			return _0024nCA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024vcA = value;
+			_0024nCA = value;
 		}
 	}
 
@@ -33,17 +33,17 @@ public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VcA;
+			return _0024NCA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VcA = value;
+			_0024NCA = value;
 		}
 	}
 
-	public CharFastUpgradeDivineWeaponUnitInfo(CharacterFastUpgradeInfo _1)
-		: base(_1)
+	public CharFastUpgradeDivineWeaponUnitInfo(CharacterFastUpgradeInfo p1)
+		: base(p1)
 	{
 		CurEnhanceUnitLevel = new Dictionary<int, int>();
 		ConfigDataDivineWeaponInfo divineWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(Owner.CharId).Weapon.DivineWeaponInfo;
@@ -60,7 +60,7 @@ public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 		}
 	}
 
-	public override int _0024qhd()
+	public override int _0024sid()
 	{
 		new Dictionary<DivineWeaponEnhanceGroupType, int>();
 		ConfigDataDivineWeaponInfo divineWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(Owner.CharId).Weapon.DivineWeaponInfo;
@@ -103,7 +103,7 @@ public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 		return num2 * 100 / num;
 	}
 
-	public override int _0024Phd()
+	public override int _0024Rid()
 	{
 		new Dictionary<DivineWeaponEnhanceGroupType, int>();
 		ConfigDataDivineWeaponInfo divineWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(Owner.CharId).Weapon.DivineWeaponInfo;
@@ -116,7 +116,7 @@ public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 		int num2 = 0;
 		foreach (KeyValuePair<DivineWeaponEnhanceGroupType, List<ConfigDataDivineWeaponEnhanceUnitInfo>> pair in divineWeaponInfo.EnhanceGroupInfoDic)
 		{
-			DivineWeaponProcessInfo divineWeaponProcessInfo = targetLevelConf.DivineWeapon.Find((DivineWeaponProcessInfo divineWeaponProcessInfo2) => divineWeaponProcessInfo2.EnhanceType == pair.Key);
+			DivineWeaponProcessInfo divineWeaponProcessInfo = targetLevelConf.DivineWeapon.Find((DivineWeaponProcessInfo p1) => p1.EnhanceType == pair.Key);
 			if (divineWeaponProcessInfo == null)
 			{
 				continue;
@@ -149,7 +149,7 @@ public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 		return num2 * 100 / num;
 	}
 
-	public override bool _0024Qhd()
+	public override bool _0024Sid()
 	{
 		if (Owner.TargetLevelConf.DivineWeaponLevel > 0)
 		{
@@ -162,7 +162,7 @@ public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 				return true;
 			}
 		}
-		foreach (KeyValuePair<int, int> item in _0024fgb())
+		foreach (KeyValuePair<int, int> item in _0024lGb())
 		{
 			if (item.Value > 0)
 			{
@@ -179,7 +179,7 @@ public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 		return false;
 	}
 
-	public Dictionary<int, int> _0024fgb()
+	public Dictionary<int, int> _0024lGb()
 	{
 		Dictionary<int, int> dictionary = new Dictionary<int, int>();
 		ConfigDataDivineWeaponInfo divineWeaponInfo = ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(Owner.CharId).Weapon.DivineWeaponInfo;
@@ -190,7 +190,7 @@ public class CharFastUpgradeDivineWeaponUnitInfo : CharFastUpgradeUnitBaseInfo
 		ConfigDataCharacterFastUpgradeInfo targetLevelConf = Owner.TargetLevelConf;
 		foreach (KeyValuePair<DivineWeaponEnhanceGroupType, List<ConfigDataDivineWeaponEnhanceUnitInfo>> pair in divineWeaponInfo.EnhanceGroupInfoDic)
 		{
-			DivineWeaponProcessInfo divineWeaponProcessInfo = targetLevelConf.DivineWeapon.Find((DivineWeaponProcessInfo divineWeaponProcessInfo2) => divineWeaponProcessInfo2.EnhanceType == pair.Key);
+			DivineWeaponProcessInfo divineWeaponProcessInfo = targetLevelConf.DivineWeapon.Find((DivineWeaponProcessInfo p1) => p1.EnhanceType == pair.Key);
 			if (divineWeaponProcessInfo == null)
 			{
 				continue;

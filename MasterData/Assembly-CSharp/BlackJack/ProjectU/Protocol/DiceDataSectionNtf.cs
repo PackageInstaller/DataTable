@@ -165,19 +165,19 @@ public sealed class DiceDataSectionNtf : IMessage<DiceDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public DiceDataSectionNtf(DiceDataSectionNtf _1)
+	public DiceDataSectionNtf(DiceDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		FreeCount_ = _1.FreeCount_;
-		CurrentSlot_ = _1.CurrentSlot_;
-		DiceRound_ = _1.DiceRound_;
-		LuckyValue_ = _1.LuckyValue_;
-		ClaimedRoundList_ = _1.ClaimedRoundList_.Clone();
-		DiceHistoryList_ = _1.DiceHistoryList_.Clone();
-		ActivityId_ = _1.ActivityId_;
-		DailyRollCount_ = _1.DailyRollCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		FreeCount_ = p1.FreeCount_;
+		CurrentSlot_ = p1.CurrentSlot_;
+		DiceRound_ = p1.DiceRound_;
+		LuckyValue_ = p1.LuckyValue_;
+		ClaimedRoundList_ = p1.ClaimedRoundList_.Clone();
+		DiceHistoryList_ = p1.DiceHistoryList_.Clone();
+		ActivityId_ = p1.ActivityId_;
+		DailyRollCount_ = p1.DailyRollCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -187,59 +187,59 @@ public sealed class DiceDataSectionNtf : IMessage<DiceDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as DiceDataSectionNtf);
+		return Equals(p1 as DiceDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(DiceDataSectionNtf _1)
+	public bool Equals(DiceDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (FreeCount != _1.FreeCount)
+		if (FreeCount != p1.FreeCount)
 		{
 			return false;
 		}
-		if (CurrentSlot != _1.CurrentSlot)
+		if (CurrentSlot != p1.CurrentSlot)
 		{
 			return false;
 		}
-		if (DiceRound != _1.DiceRound)
+		if (DiceRound != p1.DiceRound)
 		{
 			return false;
 		}
-		if (LuckyValue != _1.LuckyValue)
+		if (LuckyValue != p1.LuckyValue)
 		{
 			return false;
 		}
-		if (!ClaimedRoundList_.Equals(_1.ClaimedRoundList_))
+		if (!ClaimedRoundList_.Equals(p1.ClaimedRoundList_))
 		{
 			return false;
 		}
-		if (!DiceHistoryList_.Equals(_1.DiceHistoryList_))
+		if (!DiceHistoryList_.Equals(p1.DiceHistoryList_))
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (DailyRollCount != _1.DailyRollCount)
+		if (DailyRollCount != p1.DailyRollCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -290,48 +290,48 @@ public sealed class DiceDataSectionNtf : IMessage<DiceDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
 		if (FreeCount != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(FreeCount);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(FreeCount);
 		}
 		if (CurrentSlot != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CurrentSlot);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CurrentSlot);
 		}
 		if (DiceRound != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DiceRound);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DiceRound);
 		}
 		if (LuckyValue != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(LuckyValue);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(LuckyValue);
 		}
-		ClaimedRoundList_.WriteTo(_1, _repeated_ClaimedRoundList_codec);
-		DiceHistoryList_.WriteTo(_1, _repeated_DiceHistoryList_codec);
+		ClaimedRoundList_.WriteTo(p1, _repeated_ClaimedRoundList_codec);
+		DiceHistoryList_.WriteTo(p1, _repeated_DiceHistoryList_codec);
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(ActivityId);
 		}
 		if (DailyRollCount != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(DailyRollCount);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(DailyRollCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,82 +377,82 @@ public sealed class DiceDataSectionNtf : IMessage<DiceDataSectionNtf>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(DiceDataSectionNtf _1)
+	public void MergeFrom(DiceDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			if (_1.FreeCount != 0)
+			if (p1.FreeCount != 0)
 			{
-				FreeCount = _1.FreeCount;
+				FreeCount = p1.FreeCount;
 			}
-			if (_1.CurrentSlot != 0)
+			if (p1.CurrentSlot != 0)
 			{
-				CurrentSlot = _1.CurrentSlot;
+				CurrentSlot = p1.CurrentSlot;
 			}
-			if (_1.DiceRound != 0)
+			if (p1.DiceRound != 0)
 			{
-				DiceRound = _1.DiceRound;
+				DiceRound = p1.DiceRound;
 			}
-			if (_1.LuckyValue != 0)
+			if (p1.LuckyValue != 0)
 			{
-				LuckyValue = _1.LuckyValue;
+				LuckyValue = p1.LuckyValue;
 			}
-			ClaimedRoundList_.Add(_1.ClaimedRoundList_);
-			DiceHistoryList_.Add(_1.DiceHistoryList_);
-			if (_1.ActivityId != 0)
+			ClaimedRoundList_.Add(p1.ClaimedRoundList_);
+			DiceHistoryList_.Add(p1.DiceHistoryList_);
+			if (p1.ActivityId != 0)
 			{
-				ActivityId = _1.ActivityId;
+				ActivityId = p1.ActivityId;
 			}
-			if (_1.DailyRollCount != 0)
+			if (p1.DailyRollCount != 0)
 			{
-				DailyRollCount = _1.DailyRollCount;
+				DailyRollCount = p1.DailyRollCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 16u:
-				FreeCount = _1.ReadInt32();
+				FreeCount = p1.ReadInt32();
 				break;
 			case 24u:
-				CurrentSlot = _1.ReadInt32();
+				CurrentSlot = p1.ReadInt32();
 				break;
 			case 32u:
-				DiceRound = _1.ReadInt32();
+				DiceRound = p1.ReadInt32();
 				break;
 			case 40u:
-				LuckyValue = _1.ReadInt32();
+				LuckyValue = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
-				ClaimedRoundList_.AddEntriesFrom(_1, _repeated_ClaimedRoundList_codec);
+				ClaimedRoundList_.AddEntriesFrom(p1, _repeated_ClaimedRoundList_codec);
 				break;
 			case 58u:
-				DiceHistoryList_.AddEntriesFrom(_1, _repeated_DiceHistoryList_codec);
+				DiceHistoryList_.AddEntriesFrom(p1, _repeated_DiceHistoryList_codec);
 				break;
 			case 64u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 72u:
-				DailyRollCount = _1.ReadInt32();
+				DailyRollCount = p1.ReadInt32();
 				break;
 			}
 		}

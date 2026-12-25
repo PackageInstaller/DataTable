@@ -9,48 +9,48 @@ public class ActorBufTeleportToRandomTargetBase : ActorBufTriggerable
 
 	protected readonly List<BattleActorBase> m_targets = new List<BattleActorBase>();
 
-	protected ActorBufTeleportToRandomTargetBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufTeleportToRandomTargetBase(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024bu(), _0024Bu(), 0, _1: false, _1: false, _0024cu());
+		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024Cu(), _0024du(), 0, p5: false, p6: false, _0024Du());
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
-		if (m_owner._0024bGC(FightLogicFlag.FightLogicFlag_BanTeleportPostive) || m_owner._0024bGC(FightLogicFlag.FightLogicFlag_BanTeleportNegative))
+		if (m_owner._0024xhC(FightLogicFlag.FightLogicFlag_BanTeleportPostive) || m_owner._0024xhC(FightLogicFlag.FightLogicFlag_BanTeleportNegative))
 		{
 			return false;
 		}
-		return _0024JkC().Count > 0;
+		return _0024hlC().Count > 0;
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		List<BattleActorBase> list = _0024JkC();
+		List<BattleActorBase> list = _0024hlC();
 		if (list != null && list.Count > 0)
 		{
-			int index = ((IBattleActorCompOwner)m_owner)._0024qsC()._0024Pfd(list.Count);
+			int index = ((IBattleActorCompOwner)m_owner)._0024OtC()._0024Rgd(list.Count);
 			BattleActorBase battleActorBase = list.get_Item(index);
-			_0024Au(battleActorBase as BattleActorChar);
+			_0024cu(battleActorBase as BattleActorChar);
 		}
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
 		m_targets.Clear();
-		foreach (BattleActorBase item in m_bufEffectTargetsCollector._0024vlC())
+		foreach (BattleActorBase item in m_bufEffectTargetsCollector._0024SmC())
 		{
-			if (BattleTeamTypeRelationship._0024hyA(m_owner, item) || !m_owner._0024bGC(FightLogicFlag.FightLogicFlag_BanEnemyTeleport))
+			if (BattleTeamTypeRelationship._0024bYA(m_owner, item) || !m_owner._0024xhC(FightLogicFlag.FightLogicFlag_BanEnemyTeleport))
 			{
 				m_targets.Add(item);
 			}
@@ -58,28 +58,28 @@ public class ActorBufTeleportToRandomTargetBase : ActorBufTriggerable
 		return m_targets;
 	}
 
-	private void _0024Au(BattleActorChar _1)
+	private void _0024cu(BattleActorChar p1)
 	{
-		int num = 0;
-		ActorSkillBase currentContextSkill = _0024El()._0024Udd().CurrentContextSkill;
+		int p2 = 0;
+		ActorSkillBase currentContextSkill = _0024El()._0024Wed().CurrentContextSkill;
 		if (currentContextSkill != null)
 		{
-			num = currentContextSkill._0024qSC();
+			p2 = currentContextSkill._0024PTC();
 		}
-		BattlePassiveMoveHelper._0024ACb(_0024El(), m_owner, _1, num);
+		BattlePassiveMoveHelper._0024Fdb(_0024El(), m_owner, p1, p2);
 	}
 
-	private int _0024bu()
+	private int _0024Cu()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	private int _0024Bu()
+	private int _0024du()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	private bool _0024cu()
+	private bool _0024Du()
 	{
 		if (m_confInfo.FuncParams.Count > 2)
 		{

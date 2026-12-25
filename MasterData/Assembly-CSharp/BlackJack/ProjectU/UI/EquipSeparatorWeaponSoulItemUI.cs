@@ -25,37 +25,37 @@ public class EquipSeparatorWeaponSoulItemUI : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = Object.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_itemDummy.transform);
-		m_itemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(gameObject);
+		GameObject p = Object.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_itemDummy.transform);
+		m_itemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(p);
 		m_itemIconUIController.Init();
-		m_itemIconUIController.RegisterItemClickEvent(delegate
+		m_itemIconUIController.RegisterItemClickEvent((UIControllerBase uIControllerBase) =>
 		{
 			if (m_soulItemInfo != null)
 			{
-				SoulItemInfo obj = m_soulItemInfo._0024dhd() as SoulItemInfo;
+				SoulItemInfo obj = m_soulItemInfo._0024fid() as SoulItemInfo;
 				obj.InstanceId = 0L;
-				SoulStoneDesTask.StartTask(obj, base.gameObject, SoulStoneDesTask.ItemForgeMode.SoulTipRwdMode);
+				SoulStoneDesTask.StartTask(obj, gameObject, SoulStoneDesTask.ItemForgeMode.SoulTipRwdMode);
 			}
 		});
 	}
 
-	public void RefreshUI(SoulItemInfo _1, bool _1, string _1 = null)
+	public void RefreshUI(SoulItemInfo p1, bool p2, string p3 = null)
 	{
-		m_soulItemInfo = _1;
-		if (_1)
+		m_soulItemInfo = p1;
+		if (p2)
 		{
-			m_mainUiState.SetToUIStateExtra("Lock", true);
-			m_valueText.text = _1;
+			m_mainUiState.SetToUIStateExtra("Lock", p2: true);
+			m_valueText.text = p3;
 			return;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_mainUiState.SetToUIStateExtra("Empty", true);
+			m_mainUiState.SetToUIStateExtra("Empty", p2: true);
 			return;
 		}
-		m_mainUiState.SetToUIStateExtra("Skill", true);
-		m_itemIconUIController.SetItemInfo(_1.ItemConfig);
-		m_itemIconUIController.SetSoulLevelGroup(_1: true);
-		m_itemIconUIController.m_soulLevelText.text = _1.Level.ToString();
+		m_mainUiState.SetToUIStateExtra("Skill", p2: true);
+		m_itemIconUIController.SetItemInfo(p1.ItemConfig);
+		m_itemIconUIController.SetSoulLevelGroup(p1: true);
+		m_itemIconUIController.m_soulLevelText.text = p1.Level.ToString();
 	}
 }

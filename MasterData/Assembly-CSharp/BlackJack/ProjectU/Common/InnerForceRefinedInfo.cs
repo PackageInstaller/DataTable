@@ -7,16 +7,16 @@ namespace BlackJack.ProjectU.Common;
 public class InnerForceRefinedInfo
 {
 	[CompilerGenerated]
-	private long _0024ojA;
+	private long _0024gJA;
 
 	[CompilerGenerated]
-	private int _0024OjA;
+	private int _0024GJA;
 
 	[CompilerGenerated]
-	private int _0024pjA;
+	private int _0024hJA;
 
 	[CompilerGenerated]
-	private int _0024PjA;
+	private int _0024HJA;
 
 	public List<InnerForceRefinedUnitInfo> UnitInfos = new List<InnerForceRefinedUnitInfo>();
 
@@ -29,12 +29,12 @@ public class InnerForceRefinedInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ojA;
+			return _0024gJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ojA = value;
+			_0024gJA = value;
 		}
 	}
 
@@ -43,12 +43,12 @@ public class InnerForceRefinedInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OjA;
+			return _0024GJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OjA = value;
+			_0024GJA = value;
 		}
 	}
 
@@ -57,12 +57,12 @@ public class InnerForceRefinedInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pjA;
+			return _0024hJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pjA = value;
+			_0024hJA = value;
 		}
 	}
 
@@ -71,16 +71,16 @@ public class InnerForceRefinedInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PjA;
+			return _0024HJA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PjA = value;
+			_0024HJA = value;
 		}
 	}
 
-	public InnerForceRefinedInfo _0024Djb()
+	public InnerForceRefinedInfo _0024JJb()
 	{
 		InnerForceRefinedInfo innerForceRefinedInfo = new InnerForceRefinedInfo();
 		innerForceRefinedInfo.InstanceId = InstanceId;
@@ -89,7 +89,7 @@ public class InnerForceRefinedInfo
 		innerForceRefinedInfo.CurrCount = CurrCount;
 		foreach (InnerForceRefinedUnitInfo unitInfo in UnitInfos)
 		{
-			innerForceRefinedInfo.UnitInfos.Add(unitInfo._0024Fjb());
+			innerForceRefinedInfo.UnitInfos.Add(unitInfo._0024LJb());
 		}
 		foreach (KeyValuePair<PropertiesId, int> item in TotalPropertiesSnap)
 		{
@@ -99,7 +99,7 @@ public class InnerForceRefinedInfo
 		return innerForceRefinedInfo;
 	}
 
-	public bool _0024ejb()
+	public bool _0024kJb()
 	{
 		if (CurrCount <= 0)
 		{
@@ -113,7 +113,7 @@ public class InnerForceRefinedInfo
 		return false;
 	}
 
-	public bool _0024Ejb()
+	public bool _0024KJb()
 	{
 		if (TotalPropertiesSnap.Count == 0)
 		{

@@ -37,45 +37,45 @@ public class BattleFaBaoPropertyUIController : UIControllerBase
 	[AutoBind("./NumGroup/UpIcon", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_upIcon;
 
-	public void UpdateInfo(int _1, int _1, int _1, int _1)
+	public void UpdateInfo(int p1, int p2, int p3, int p4)
 	{
-		int num = _1 + _1 + _1;
-		if (_1 == 0)
+		int num = p1 + p2 + p3;
+		if (p4 == 0)
 		{
-			_1 = ((num == 0) ? 1 : num);
+			p4 = ((num == 0) ? 1 : num);
 		}
-		m_val1 = _1;
-		m_val2 = _1;
-		m_val3 = _1;
+		m_val1 = p1;
+		m_val2 = p2;
+		m_val3 = p3;
 		m_numText.text = num.ToString();
-		m_firstProgressBar.fillAmount = (float)_1 * 1f / (float)_1;
-		m_secondProgressBar.fillAmount = (float)(_1 + _1) * 1f / (float)_1;
-		m_thirdProgressBar.fillAmount = (float)num * 1f / (float)_1;
-		Debug.LogWarning(" vale1 is " + _1 + "  vale2 is " + _1 + " valeus3 is " + _1 + " currentValue is" + num + "  maxValue is" + _1);
-		m_highLightProgessBar1.SetActiveSafely(_1: false);
-		m_highLightProgessBar2.SetActiveSafely(_1: false);
-		m_highLightProgessBar3.SetActiveSafely(_1: false);
-		m_upIcon.SetActiveSafely(_1: false);
+		m_firstProgressBar.fillAmount = (float)p1 * 1f / (float)p4;
+		m_secondProgressBar.fillAmount = (float)(p1 + p2) * 1f / (float)p4;
+		m_thirdProgressBar.fillAmount = (float)num * 1f / (float)p4;
+		Debug.LogWarning(" vale1 is " + p1 + "  vale2 is " + p2 + " valeus3 is " + p3 + " currentValue is" + num + "  maxValue is" + p4);
+		m_highLightProgessBar1.SetActiveSafely(p2: false);
+		m_highLightProgessBar2.SetActiveSafely(p2: false);
+		m_highLightProgessBar3.SetActiveSafely(p2: false);
+		m_upIcon.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateExtra(int _1, int _1, int _1, int _1, bool _1)
+	public void UpdateExtra(int p1, int p2, int p3, int p4, bool p5)
 	{
-		int num = _1 + _1 + _1;
-		if (_1 == 0)
+		int num = p1 + p2 + p3;
+		if (p4 == 0)
 		{
-			_1 = ((num == 0) ? 1 : num);
+			p4 = ((num == 0) ? 1 : num);
 		}
 		m_numText.text = num.ToString();
-		m_highLightProgessBar1.fillAmount = (float)_1 * 1f / (float)_1;
-		m_highLightProgessBar2.fillAmount = (float)(_1 + _1) * 1f / (float)_1;
-		m_highLightProgessBar3.fillAmount = (float)num * 1f / (float)_1;
-		m_secondProgressBar.fillAmount = (float)(_1 + m_val2) * 1f / (float)_1;
-		m_thirdProgressBar.fillAmount = (float)(_1 + _1 + m_val3) * 1f / (float)_1;
-		Debug.LogWarning("new   vale1 is " + _1 + "  vale2 is " + _1 + " valeus3 is " + _1 + " currentValue is" + num + "  maxValue val" + _1);
-		m_highLightProgessBar1.SetActiveSafely(_1 > m_val1);
-		m_highLightProgessBar2.SetActiveSafely(_1 > m_val2);
-		m_highLightProgessBar3.SetActiveSafely(_1 > m_val3);
-		m_upIcon.SetActiveSafely(_1);
+		m_highLightProgessBar1.fillAmount = (float)p1 * 1f / (float)p4;
+		m_highLightProgessBar2.fillAmount = (float)(p1 + p2) * 1f / (float)p4;
+		m_highLightProgessBar3.fillAmount = (float)num * 1f / (float)p4;
+		m_secondProgressBar.fillAmount = (float)(p1 + m_val2) * 1f / (float)p4;
+		m_thirdProgressBar.fillAmount = (float)(p1 + p2 + m_val3) * 1f / (float)p4;
+		Debug.LogWarning("new   vale1 is " + p1 + "  vale2 is " + p2 + " valeus3 is " + p3 + " currentValue is" + num + "  maxValue val" + p4);
+		m_highLightProgessBar1.SetActiveSafely(p1 > m_val1);
+		m_highLightProgessBar2.SetActiveSafely(p2 > m_val2);
+		m_highLightProgessBar3.SetActiveSafely(p3 > m_val3);
+		m_upIcon.SetActiveSafely(p5);
 		m_numText.text = num.ToString();
 	}
 }

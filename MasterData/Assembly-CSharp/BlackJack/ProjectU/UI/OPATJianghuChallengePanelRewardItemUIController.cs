@@ -86,18 +86,18 @@ public class OPATJianghuChallengePanelRewardItemUIController : UIControllerBase
 		EventOnButtonClick = null;
 	}
 
-	public void UpdateItem(int _1, int _1, int _1, int _1)
+	public void UpdateItem(int p1, int p2, int p3, int p4)
 	{
-		m_challengeId = _1;
-		m_process = _1;
-		m_index = _1;
-		m_dropId = _1;
+		m_challengeId = p1;
+		m_process = p3;
+		m_index = p2;
+		m_dropId = p4;
 		m_isGot = false;
 		m_canGet = CanGetReward();
 		m_stateCtrl.SetToUIStateExtra(m_isGot ? "Got" : "Normal");
-		m_achieveCountText.SetTextSafely(_1);
+		m_achieveCountText.SetTextSafely(p3);
 		List<ItemInfo> list = new List<ItemInfo>();
-		UIUtility.AddItemInfoToListByDropGroup(_1, list);
+		UIUtility.AddItemInfoToListByDropGroup(p4, list);
 		if (list != null && list.Count > 0 && m_itemIconRoot != null)
 		{
 			m_itemIconCtrl.SetItemInfo(list.get_Item(0));
@@ -110,9 +110,9 @@ public class OPATJianghuChallengePanelRewardItemUIController : UIControllerBase
 		UpdateItem(m_challengeId, m_index, m_process, m_dropId);
 	}
 
-	public void UpdatePos(float _1)
+	public void UpdatePos(float p1)
 	{
-		float x = (m_rect.parent as RectTransform).rect.width * _1;
+		float x = (m_rect.parent as RectTransform).rect.width * p1;
 		Vector2 anchoredPosition = m_rect.anchoredPosition;
 		anchoredPosition.x = x;
 		m_rect.anchoredPosition = anchoredPosition;
@@ -120,13 +120,13 @@ public class OPATJianghuChallengePanelRewardItemUIController : UIControllerBase
 
 	protected virtual bool CanGetReward()
 	{
-		int  = 0;
-		bool result = GameStaticVar.gamePlayer._0024rOD(m_challengeId, m_index + 1, out );
-		m_isGot =  == 12240;
+		int p = 0;
+		bool result = GameStaticVar.gamePlayer._0024tPD(m_challengeId, m_index + 1, out p);
+		m_isGot = p == 12240;
 		return result;
 	}
 
-	private void OnItemIconClick(UIControllerBase _1)
+	private void OnItemIconClick(UIControllerBase p1)
 	{
 		OnButtonClick();
 	}

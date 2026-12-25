@@ -63,13 +63,13 @@ public sealed class ConfigDataExtraHpBarCharacterInfo : IMessage<ConfigDataExtra
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataExtraHpBarCharacterInfo(ConfigDataExtraHpBarCharacterInfo _1)
+	public ConfigDataExtraHpBarCharacterInfo(ConfigDataExtraHpBarCharacterInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ExtraHpBarList_ = _1.ExtraHpBarList_.Clone();
-		ExtraHpBufId_ = _1.ExtraHpBufId_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ExtraHpBarList_ = p1.ExtraHpBarList_.Clone();
+		ExtraHpBufId_ = p1.ExtraHpBufId_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ConfigDataExtraHpBarCharacterInfo : IMessage<ConfigDataExtra
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataExtraHpBarCharacterInfo);
+		return Equals(p1 as ConfigDataExtraHpBarCharacterInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataExtraHpBarCharacterInfo _1)
+	public bool Equals(ConfigDataExtraHpBarCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!ExtraHpBarList_.Equals(_1.ExtraHpBarList_))
+		if (!ExtraHpBarList_.Equals(p1.ExtraHpBarList_))
 		{
 			return false;
 		}
-		if (!ExtraHpBufId_.Equals(_1.ExtraHpBufId_))
+		if (!ExtraHpBufId_.Equals(p1.ExtraHpBufId_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ConfigDataExtraHpBarCharacterInfo : IMessage<ConfigDataExtra
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		ExtraHpBarList_.WriteTo(_1, _repeated_ExtraHpBarList_codec);
-		ExtraHpBufId_.WriteTo(_1, _repeated_ExtraHpBufId_codec);
+		ExtraHpBarList_.WriteTo(p1, _repeated_ExtraHpBarList_codec);
+		ExtraHpBufId_.WriteTo(p1, _repeated_ExtraHpBufId_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,20 +167,20 @@ public sealed class ConfigDataExtraHpBarCharacterInfo : IMessage<ConfigDataExtra
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataExtraHpBarCharacterInfo _1)
+	public void MergeFrom(ConfigDataExtraHpBarCharacterInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (ExtraHpBarList_ == CommonFields.DefaultInts)
 		{
 			ExtraHpBarList_ = CommonFields.TempInts;
-			ExtraHpBarList_.Add(_1.ExtraHpBarList_);
+			ExtraHpBarList_.Add(p1.ExtraHpBarList_);
 			if (ExtraHpBarList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -192,12 +192,12 @@ public sealed class ConfigDataExtraHpBarCharacterInfo : IMessage<ConfigDataExtra
 		}
 		else
 		{
-			ExtraHpBarList_.Add(_1.ExtraHpBarList_);
+			ExtraHpBarList_.Add(p1.ExtraHpBarList_);
 		}
 		if (ExtraHpBufId_ == CommonFields.DefaultInts)
 		{
 			ExtraHpBufId_ = CommonFields.TempInts;
-			ExtraHpBufId_.Add(_1.ExtraHpBufId_);
+			ExtraHpBufId_.Add(p1.ExtraHpBufId_);
 			if (ExtraHpBufId_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -209,31 +209,31 @@ public sealed class ConfigDataExtraHpBarCharacterInfo : IMessage<ConfigDataExtra
 		}
 		else
 		{
-			ExtraHpBufId_.Add(_1.ExtraHpBufId_);
+			ExtraHpBufId_.Add(p1.ExtraHpBufId_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (ExtraHpBarList_ == CommonFields.DefaultInts)
 				{
 					ExtraHpBarList_ = CommonFields.TempInts;
-					ExtraHpBarList_.AddEntriesFrom(_1, _repeated_ExtraHpBarList_codec);
+					ExtraHpBarList_.AddEntriesFrom(p1, _repeated_ExtraHpBarList_codec);
 					if (ExtraHpBarList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -245,7 +245,7 @@ public sealed class ConfigDataExtraHpBarCharacterInfo : IMessage<ConfigDataExtra
 				}
 				else
 				{
-					ExtraHpBarList_.AddEntriesFrom(_1, _repeated_ExtraHpBarList_codec);
+					ExtraHpBarList_.AddEntriesFrom(p1, _repeated_ExtraHpBarList_codec);
 				}
 				break;
 			case 32u:
@@ -253,7 +253,7 @@ public sealed class ConfigDataExtraHpBarCharacterInfo : IMessage<ConfigDataExtra
 				if (ExtraHpBufId_ == CommonFields.DefaultInts)
 				{
 					ExtraHpBufId_ = CommonFields.TempInts;
-					ExtraHpBufId_.AddEntriesFrom(_1, _repeated_ExtraHpBufId_codec);
+					ExtraHpBufId_.AddEntriesFrom(p1, _repeated_ExtraHpBufId_codec);
 					if (ExtraHpBufId_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -265,7 +265,7 @@ public sealed class ConfigDataExtraHpBarCharacterInfo : IMessage<ConfigDataExtra
 				}
 				else
 				{
-					ExtraHpBufId_.AddEntriesFrom(_1, _repeated_ExtraHpBufId_codec);
+					ExtraHpBufId_.AddEntriesFrom(p1, _repeated_ExtraHpBufId_codec);
 				}
 				break;
 			}

@@ -66,7 +66,7 @@ public class SouShenCardGroupEditButtonGroupController : UIControllerBase
 		}
 	}
 
-	public void Show(Vector2 _1)
+	public void Show(Vector2 p1)
 	{
 		m_stateCtrl.SetToUIStateExtra("Show");
 		LayoutRebuilder.ForceRebuildLayoutImmediate(m_detailTran);
@@ -75,23 +75,23 @@ public class SouShenCardGroupEditButtonGroupController : UIControllerBase
 		float num2 = component.rect.width / 2f - (1f - m_detailTran.pivot.x) * m_detailTran.rect.width;
 		float num3 = component.rect.height / 2f - (1f - m_detailTran.pivot.y) * m_detailTran.rect.height;
 		float num4 = (0f - component.rect.height) / 2f + m_detailTran.pivot.y * m_detailTran.rect.height;
-		if (_1.x < num)
+		if (p1.x < num)
 		{
-			_1.x = num;
+			p1.x = num;
 		}
-		if (_1.x > num2)
+		if (p1.x > num2)
 		{
-			_1.x = num2;
+			p1.x = num2;
 		}
-		if (_1.y < num4)
+		if (p1.y < num4)
 		{
-			_1.y = num4;
+			p1.y = num4;
 		}
-		if (_1.y > num3)
+		if (p1.y > num3)
 		{
-			_1.y = num3;
+			p1.y = num3;
 		}
-		m_detailTran.anchoredPosition = _1;
+		m_detailTran.anchoredPosition = p1;
 	}
 
 	public void Show()
@@ -109,14 +109,14 @@ public class SouShenCardGroupEditButtonGroupController : UIControllerBase
 		int num = ((null != m_btnParentTran) ? m_btnParentTran.childCount : 0);
 		for (int i = 0; i < num; i++)
 		{
-			m_btnParentTran.GetChild(i).SetActiveSafely(_1: true);
+			m_btnParentTran.GetChild(i).SetActiveSafely(p2: true);
 		}
 	}
 
-	public void HideButton(int _1)
+	public void HideButton(int p1)
 	{
 		int num = ((null != m_btnParentTran) ? m_btnParentTran.childCount : 0);
-		((_1 >= 0 && _1 < num) ? m_btnParentTran.GetChild(_1) : null).SetActiveSafely(_1: false);
+		((p1 >= 0 && p1 < num) ? m_btnParentTran.GetChild(p1) : null).SetActiveSafely(p2: false);
 	}
 
 	private void OnCloseBtnClick()

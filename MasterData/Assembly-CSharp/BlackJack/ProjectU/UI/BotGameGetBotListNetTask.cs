@@ -35,13 +35,13 @@ public class BotGameGetBotListNetTask : NetWorkTaskBase
 		m_playerContext.EventOnBotGameGetBotListAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, List<string> _1, Dictionary<string, int> _1, Dictionary<string, BotGameDisplayInfo> _1, Dictionary<string, UserSummary> _1)
+	private void OnNetAck(int p1, List<string> p2, Dictionary<string, int> p3, Dictionary<string, BotGameDisplayInfo> p4, Dictionary<string, UserSummary> p5)
 	{
-		Result = _1;
-		BotTopUsers = _1;
-		MyBotUsers = _1;
-		BotUserInfos = _1;
-		UsersSummarys = _1;
+		Result = p1;
+		BotTopUsers = p2;
+		MyBotUsers = p3;
+		BotUserInfos = p4;
+		UsersSummarys = p5;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

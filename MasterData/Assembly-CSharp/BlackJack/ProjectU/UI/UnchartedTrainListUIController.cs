@@ -18,9 +18,9 @@ public class UnchartedTrainListUIController : UIControllerBase
 
 		public UnchartedTrainItemUIController ctrl;
 
-		public DynamicEntryItem(ConfigDataUnchartedEntryInfo _1)
+		public DynamicEntryItem(ConfigDataUnchartedEntryInfo p1)
 		{
-			config = _1;
+			config = p1;
 		}
 	}
 
@@ -74,43 +74,43 @@ public class UnchartedTrainListUIController : UIControllerBase
 		}
 	}
 
-	private UnchartedTrainItemUIController InitItem(GameObject _1)
+	private UnchartedTrainItemUIController InitItem(GameObject p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		UnchartedTrainItemConfig component = _1.GetComponent<UnchartedTrainItemConfig>();
-		UnchartedActivityButtonConfig component2 = _1.GetComponent<UnchartedActivityButtonConfig>();
-		UnchartedOtherActivityButtonConfig component3 = _1.GetComponent<UnchartedOtherActivityButtonConfig>();
+		UnchartedTrainItemConfig component = p1.GetComponent<UnchartedTrainItemConfig>();
+		UnchartedActivityButtonConfig component2 = p1.GetComponent<UnchartedActivityButtonConfig>();
+		UnchartedOtherActivityButtonConfig component3 = p1.GetComponent<UnchartedOtherActivityButtonConfig>();
 		if (component != null)
 		{
 			if (component.copyType == SecretsCopyType.SecretsCopyType_CaveRaid)
 			{
-				return InitItem<CaveRaidTrainItemUIController>(_1);
+				return InitItem<CaveRaidTrainItemUIController>(p1);
 			}
 			if (component3 != null)
 			{
-				return InitItem<UnchartedTrainOtherActivityItemUIController>(_1);
+				return InitItem<UnchartedTrainOtherActivityItemUIController>(p1);
 			}
 			if (component2 != null)
 			{
-				return InitItem<UnchartedTrainActivityItemUIController>(_1);
+				return InitItem<UnchartedTrainActivityItemUIController>(p1);
 			}
-			if (_1.GetComponent<UnchartedSpecialActivityButtonConfig>() != null)
+			if (p1.GetComponent<UnchartedSpecialActivityButtonConfig>() != null)
 			{
-				return InitItem<UnchartedTrainSpecialActivityItemUIController>(_1);
+				return InitItem<UnchartedTrainSpecialActivityItemUIController>(p1);
 			}
-			return InitItem<UnchartedTrainItemUIController>(_1);
+			return InitItem<UnchartedTrainItemUIController>(p1);
 		}
 		return null;
 	}
 
-	private T InitItem<T>(GameObject _1) where T : UnchartedTrainItemUIController
+	private T InitItem<T>(GameObject p1) where T : UnchartedTrainItemUIController
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			T val = GameObjectUtility.AddControllerToGameObject<T>(_1);
+			T val = GameObjectUtility.AddControllerToGameObject<T>(p1);
 			val.actionOnActivityBtnClicked = OnActivityBtnClicked;
 			val.actionOnSecretsBtnClicked = OnSecretsBtnClicked;
 			val.actionOnOtherActivityBtnClicked = OnOtherActivityBtnClicked;
@@ -125,50 +125,50 @@ public class UnchartedTrainListUIController : UIControllerBase
 		return null;
 	}
 
-	private void OnPastActivityUnlock(int _1)
+	private void OnPastActivityUnlock(int p1)
 	{
 		if (actionOnPastActivityUnlock != null)
 		{
-			actionOnPastActivityUnlock(_1);
+			actionOnPastActivityUnlock(p1);
 		}
 	}
 
-	private void OnActivityBtnClicked(int _1)
+	private void OnActivityBtnClicked(int p1)
 	{
 		if (actionOnActivityBtnClicked != null)
 		{
-			actionOnActivityBtnClicked(_1);
+			actionOnActivityBtnClicked(p1);
 		}
 	}
 
-	private void OnOtherActivityBtnClicked(GameFunctionType _1)
+	private void OnOtherActivityBtnClicked(GameFunctionType p1)
 	{
 		if (actionOnOtherActivityBtnClicked != null)
 		{
-			actionOnOtherActivityBtnClicked(_1);
+			actionOnOtherActivityBtnClicked(p1);
 		}
 	}
 
-	private void OnSecretsBtnClicked(SecretsCopyType _1, List<int> _1)
+	private void OnSecretsBtnClicked(SecretsCopyType p1, List<int> p2)
 	{
 		if (actionOnSecretsBtnClicked != null)
 		{
-			actionOnSecretsBtnClicked(_1, _1);
+			actionOnSecretsBtnClicked(p1, p2);
 		}
 	}
 
-	public void UpdateView(SecretsTopType _1, bool _1)
+	public void UpdateView(SecretsTopType p1, bool p2)
 	{
-		UpdateDynamicView(_1, _1);
+		UpdateDynamicView(p1, p2);
 	}
 
-	private void UpdateDynamicView(SecretsTopType _1, bool _1)
+	private void UpdateDynamicView(SecretsTopType p1, bool p2)
 	{
 		int num = 0;
 		for (int i = 0; i < m_dynamicEntryList.Count; i++)
 		{
 			DynamicEntryItem dynamicEntryItem = m_dynamicEntryList.get_Item(i);
-			if (NeedShowEntry(dynamicEntryItem.config, _1))
+			if (NeedShowEntry(dynamicEntryItem.config, p1))
 			{
 				UnchartedTrainItemUIController orCreateDynamicItemCtrl = GetOrCreateDynamicItemCtrl(dynamicEntryItem);
 				if (!(orCreateDynamicItemCtrl == null))
@@ -176,20 +176,20 @@ public class UnchartedTrainListUIController : UIControllerBase
 					orCreateDynamicItemCtrl.transform.SetSiblingIndex(num++);
 					orCreateDynamicItemCtrl.UpdateView(GetSecretsInfo(dynamicEntryItem.config));
 					orCreateDynamicItemCtrl.UpdateRedMark();
-					orCreateDynamicItemCtrl.SetActiveSafely(_1: true);
+					orCreateDynamicItemCtrl.SetActiveSafely(p2: true);
 					m_playingCtrlList.Add(orCreateDynamicItemCtrl);
 				}
 			}
 			else if (dynamicEntryItem.ctrl != null)
 			{
-				dynamicEntryItem.ctrl.SetActiveSafely(_1: false);
+				dynamicEntryItem.ctrl.SetActiveSafely(p2: false);
 			}
 		}
 		m_playingCtrlList.Sort(SortByIndex);
 		for (int j = 0; j < m_playingCtrlList.Count; j++)
 		{
 			float num2 = m_showInterval * (float)j;
-			if (_1)
+			if (p2)
 			{
 				num2 += m_showStartDelayTime;
 			}
@@ -199,12 +199,12 @@ public class UnchartedTrainListUIController : UIControllerBase
 		m_scrollRect.horizontalNormalizedPosition = 0f;
 	}
 
-	public bool CheckActive(SecretsTopType _1)
+	public bool CheckActive(SecretsTopType p1)
 	{
 		for (int i = 0; i < m_dynamicEntryList.Count; i++)
 		{
 			ConfigDataUnchartedEntryInfo config = m_dynamicEntryList.get_Item(i).config;
-			if (CheckEntryTopType(config, _1) && CheckEntryActive(config))
+			if (CheckEntryTopType(config, p1) && CheckEntryActive(config))
 			{
 				return true;
 			}
@@ -212,12 +212,12 @@ public class UnchartedTrainListUIController : UIControllerBase
 		return false;
 	}
 
-	public bool CheckRedMark(SecretsTopType _1)
+	public bool CheckRedMark(SecretsTopType p1)
 	{
 		for (int i = 0; i < m_dynamicEntryList.Count; i++)
 		{
 			ConfigDataUnchartedEntryInfo config = m_dynamicEntryList.get_Item(i).config;
-			if (NeedShowEntry(config, _1) && CheckEntryRedMark(config))
+			if (NeedShowEntry(config, p1) && CheckEntryRedMark(config))
 			{
 				return true;
 			}
@@ -225,20 +225,20 @@ public class UnchartedTrainListUIController : UIControllerBase
 		return false;
 	}
 
-	private int SortByIndex(UnchartedTrainItemUIController _1, UnchartedTrainItemUIController _1)
+	private int SortByIndex(UnchartedTrainItemUIController p1, UnchartedTrainItemUIController p2)
 	{
-		return _1.transform.GetSiblingIndex().CompareTo(_1.transform.GetSiblingIndex());
+		return p1.transform.GetSiblingIndex().CompareTo(p2.transform.GetSiblingIndex());
 	}
 
-	private ConfigDataSecretsInfo GetSecretsInfo(ConfigDataUnchartedEntryInfo _1)
+	private ConfigDataSecretsInfo GetSecretsInfo(ConfigDataUnchartedEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		if (_1.SecretsId > 0)
+		if (p1.SecretsId > 0)
 		{
-			ConfigDataSecretsInfo configDataSecretsInfo = ConfigDataLoader.Instance.GetConfigDataSecretsInfo(_1.SecretsId);
+			ConfigDataSecretsInfo configDataSecretsInfo = ConfigDataLoader.Instance.GetConfigDataSecretsInfo(p1.SecretsId);
 			if (configDataSecretsInfo != null)
 			{
 				return configDataSecretsInfo;
@@ -246,7 +246,7 @@ public class UnchartedTrainListUIController : UIControllerBase
 		}
 		foreach (KeyValuePair<int, ConfigDataSecretsInfo> item in ConfigDataLoader.Instance.GetAllConfigDataSecretsInfo())
 		{
-			if (item.Value.CopyType == _1.CopyType)
+			if (item.Value.CopyType == p1.CopyType)
 			{
 				return item.Value;
 			}
@@ -254,123 +254,123 @@ public class UnchartedTrainListUIController : UIControllerBase
 		return null;
 	}
 
-	private bool NeedShowEntry(ConfigDataUnchartedEntryInfo _1, SecretsTopType _1)
+	private bool NeedShowEntry(ConfigDataUnchartedEntryInfo p1, SecretsTopType p2)
 	{
-		if (CheckEntryTopType(_1, _1))
+		if (CheckEntryTopType(p1, p2))
 		{
-			return CheckEntryActive(_1);
+			return CheckEntryActive(p1);
 		}
 		return false;
 	}
 
-	private bool CheckEntryTopType(ConfigDataUnchartedEntryInfo _1, SecretsTopType _1)
+	private bool CheckEntryTopType(ConfigDataUnchartedEntryInfo p1, SecretsTopType p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1.EntryType != _1)
+		if (p1.EntryType != p2)
 		{
 			return false;
 		}
-		switch (_1.EntryType)
+		switch (p1.EntryType)
 		{
 		case SecretsTopType.SecretsTopType_DailyLimit:
-			return !OperateActivityUIUtil.IsPastActivity(GetActivityId(_1.ActivityButtonId));
+			return !OperateActivityUIUtil.IsPastActivity(GetActivityId(p1.ActivityButtonId));
 		case SecretsTopType.SecretsTopType_Past:
 		case SecretsTopType.SecretsTopType_Special:
-			return _1 == _1.EntryType;
+			return p2 == p1.EntryType;
 		default:
 		{
-			ConfigDataSecretsInfo secretsInfo = GetSecretsInfo(_1);
+			ConfigDataSecretsInfo secretsInfo = GetSecretsInfo(p1);
 			if (secretsInfo != null)
 			{
-				return _1 == secretsInfo.TopType;
+				return p2 == secretsInfo.TopType;
 			}
 			return false;
 		}
 		}
 	}
 
-	private bool CheckEntryActive(ConfigDataUnchartedEntryInfo _1)
+	private bool CheckEntryActive(ConfigDataUnchartedEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		switch (_1.EntryType)
+		switch (p1.EntryType)
 		{
 		case SecretsTopType.SecretsTopType_DailyLimit:
-			if (_1.GameFuncType == GameFunctionType.GameFunctionType_OldRegionBattle)
+			if (p1.GameFuncType == GameFunctionType.GameFunctionType_OldRegionBattle)
 			{
 				if (OldWorldClassicUtil.OldWorldClassicOpen)
 				{
 					return false;
 				}
-				return GameStaticVar.gamePlayer._0024Oyd().HasValue;
+				return GameStaticVar.gamePlayer._0024Qzd().HasValue;
 			}
-			return UnchartedUIUtility.NeedShowUnchartedItemByActivity(GetActivityId(_1.ActivityButtonId));
+			return UnchartedUIUtility.NeedShowUnchartedItemByActivity(GetActivityId(p1.ActivityButtonId));
 		case SecretsTopType.SecretsTopType_Past:
-			if (_1.GameFuncType != GameFunctionType.GameFunctionType_None)
+			if (p1.GameFuncType != GameFunctionType.GameFunctionType_None)
 			{
-				return GameStaticVar.gamePlayer._0024BUD(_1.GameFuncType);
+				return GameStaticVar.gamePlayer._0024DVD(p1.GameFuncType);
 			}
-			return UnchartedUIUtility.NeedShowUnchartedItemByActivity(GetActivityId(_1.ActivityButtonId));
+			return UnchartedUIUtility.NeedShowUnchartedItemByActivity(GetActivityId(p1.ActivityButtonId));
 		case SecretsTopType.SecretsTopType_Special:
-			return GameStaticVar.gamePlayer._0024BUD(_1.GameFuncType);
+			return GameStaticVar.gamePlayer._0024DVD(p1.GameFuncType);
 		default:
-			return CheckSecretsEntryActive(_1);
+			return CheckSecretsEntryActive(p1);
 		}
 	}
 
-	private bool CheckEntryRedMark(ConfigDataUnchartedEntryInfo _1)
+	private bool CheckEntryRedMark(ConfigDataUnchartedEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		switch (_1.EntryType)
+		switch (p1.EntryType)
 		{
 		case SecretsTopType.SecretsTopType_DailyLimit:
-			if (_1.ActivityButtonId > 0)
+			if (p1.ActivityButtonId > 0)
 			{
-				return CheckActivityEntryRedMark(_1, _1: false);
+				return CheckActivityEntryRedMark(p1, p2: false);
 			}
-			if (_1.GameFuncType != GameFunctionType.GameFunctionType_None)
+			if (p1.GameFuncType != GameFunctionType.GameFunctionType_None)
 			{
-				return UnchartedUIUtility.NeedShowRedMarkByGameFunction(_1.GameFuncType);
+				return UnchartedUIUtility.NeedShowRedMarkByGameFunction(p1.GameFuncType);
 			}
 			return false;
 		case SecretsTopType.SecretsTopType_Past:
-			if (_1.ActivityButtonId > 0)
+			if (p1.ActivityButtonId > 0)
 			{
-				return CheckActivityEntryRedMark(_1, _1: true);
+				return CheckActivityEntryRedMark(p1, p2: true);
 			}
-			return CheckSpecialEntryRedMark(_1);
+			return CheckSpecialEntryRedMark(p1);
 		case SecretsTopType.SecretsTopType_Special:
-			return CheckSpecialEntryRedMark(_1);
+			return CheckSpecialEntryRedMark(p1);
 		default:
 			return false;
 		}
 	}
 
-	private bool CheckActivityEntryRedMark(ConfigDataUnchartedEntryInfo _1, bool _1)
+	private bool CheckActivityEntryRedMark(ConfigDataUnchartedEntryInfo p1, bool p2)
 	{
-		int activityId = GetActivityId(_1.ActivityButtonId);
+		int activityId = GetActivityId(p1.ActivityButtonId);
 		if (activityId <= 0)
 		{
 			return false;
 		}
-		if (!UnchartedUIUtility.NeedShowRootRedMarkByActivity(ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(activityId)?.ActivityType ?? OperationalActivityType.OperationalActivityType_None, activityId, _1))
+		if (!UnchartedUIUtility.NeedShowRootRedMarkByActivity(ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(activityId)?.ActivityType ?? OperationalActivityType.OperationalActivityType_None, activityId, p2))
 		{
 			return UnchartedUIUtility.IsNewPastActivity(activityId);
 		}
 		return true;
 	}
 
-	private bool CheckSpecialEntryRedMark(ConfigDataUnchartedEntryInfo _1)
+	private bool CheckSpecialEntryRedMark(ConfigDataUnchartedEntryInfo p1)
 	{
-		ConfigDataSecretsInfo secretsInfo = GetSecretsInfo(_1);
+		ConfigDataSecretsInfo secretsInfo = GetSecretsInfo(p1);
 		if (secretsInfo == null)
 		{
 			return false;
@@ -386,9 +386,9 @@ public class UnchartedTrainListUIController : UIControllerBase
 		return UnchartedUIUtility.NeedShowRedMarkOnSpecialTopType(secretsInfo.ID);
 	}
 
-	private bool CheckSecretsEntryActive(ConfigDataUnchartedEntryInfo _1)
+	private bool CheckSecretsEntryActive(ConfigDataUnchartedEntryInfo p1)
 	{
-		ConfigDataSecretsInfo secretsInfo = GetSecretsInfo(_1);
+		ConfigDataSecretsInfo secretsInfo = GetSecretsInfo(p1);
 		if (secretsInfo == null)
 		{
 			return false;
@@ -405,100 +405,100 @@ public class UnchartedTrainListUIController : UIControllerBase
 		default:
 			if (UnchartedUIUtility.AdaptGameFunctionType(secretsInfo.CopyType) == GameFunctionType.GameFunctionType_AbysslChallenge)
 			{
-				return SoulAbyssUITask.IsSoulAbyssLevelsOpen(-1, _1: false);
+				return SoulAbyssUITask.IsSoulAbyssLevelsOpen(-1, p2: false);
 			}
 			return true;
 		}
 	}
 
-	private bool CheckOtherActivityActive(GameFunctionType _1)
+	private bool CheckOtherActivityActive(GameFunctionType p1)
 	{
-		if (_1 == GameFunctionType.GameFunctionType_OldRegionBattle)
+		if (p1 == GameFunctionType.GameFunctionType_OldRegionBattle)
 		{
 			if (OldWorldClassicUtil.OldWorldClassicOpen)
 			{
 				return false;
 			}
-			return GameStaticVar.gamePlayer._0024Oyd().HasValue;
+			return GameStaticVar.gamePlayer._0024Qzd().HasValue;
 		}
 		return false;
 	}
 
-	private int GetActivityId(int _1)
+	private int GetActivityId(int p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataOperationalActivityButtonInfo(_1)?.ActivityId ?? 0;
+		return ConfigDataLoader.Instance.GetConfigDataOperationalActivityButtonInfo(p1)?.ActivityId ?? 0;
 	}
 
-	private UnchartedTrainItemUIController GetOrCreateDynamicItemCtrl(DynamicEntryItem _1)
+	private UnchartedTrainItemUIController GetOrCreateDynamicItemCtrl(DynamicEntryItem p1)
 	{
-		if (_1 == null || _1.config == null)
+		if (p1 == null || p1.config == null)
 		{
 			return null;
 		}
-		if (_1.ctrl != null)
+		if (p1.ctrl != null)
 		{
-			return _1.ctrl;
+			return p1.ctrl;
 		}
-		GameObject gameObject = CreateDynamicEntryObject(_1.config);
+		GameObject gameObject = CreateDynamicEntryObject(p1.config);
 		if (gameObject == null)
 		{
 			return null;
 		}
-		ApplyEntryConfig(gameObject, _1.config);
-		_1.ctrl = InitItem(gameObject);
-		return _1.ctrl;
+		ApplyEntryConfig(gameObject, p1.config);
+		p1.ctrl = InitItem(gameObject);
+		return p1.ctrl;
 	}
 
-	private GameObject CreateDynamicEntryObject(ConfigDataUnchartedEntryInfo _1)
+	private GameObject CreateDynamicEntryObject(ConfigDataUnchartedEntryInfo p1)
 	{
-		GameObject asset = AssetUtility.GetAsset<GameObject>(_1.PrefabPath);
+		GameObject asset = AssetUtility.GetAsset<GameObject>(p1.PrefabPath);
 		if (asset != null)
 		{
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, m_contentRoot.transform, _1: false);
+			GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, m_contentRoot.transform, p3: false);
 			gameObject.name = asset.name;
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 			return gameObject;
 		}
-		Debug.LogError("UnchartedTrainListUIController.CreateDynamicEntryObject failed, prefab path: " + _1.PrefabPath);
+		Debug.LogError("UnchartedTrainListUIController.CreateDynamicEntryObject failed, prefab path: " + p1.PrefabPath);
 		return null;
 	}
 
-	private void ApplyEntryConfig(GameObject _1, ConfigDataUnchartedEntryInfo _1)
+	private void ApplyEntryConfig(GameObject p1, ConfigDataUnchartedEntryInfo p2)
 	{
-		if (!(_1 == null) && _1 != null)
+		if (!(p1 == null) && p2 != null)
 		{
-			UnchartedTrainItemConfig component = _1.GetComponent<UnchartedTrainItemConfig>();
+			UnchartedTrainItemConfig component = p1.GetComponent<UnchartedTrainItemConfig>();
 			if (component != null)
 			{
-				component.copyType = _1.CopyType;
-				component.SecretsId = _1.SecretsId;
+				component.copyType = p2.CopyType;
+				component.SecretsId = p2.SecretsId;
 			}
-			UnchartedActivityButtonConfig component2 = _1.GetComponent<UnchartedActivityButtonConfig>();
-			if (component2 != null && _1.ActivityButtonId > 0)
+			UnchartedActivityButtonConfig component2 = p1.GetComponent<UnchartedActivityButtonConfig>();
+			if (component2 != null && p2.ActivityButtonId > 0)
 			{
-				component2.SetActivityButtonId(_1.ActivityButtonId);
+				component2.SetActivityButtonId(p2.ActivityButtonId);
 			}
-			UnchartedOtherActivityButtonConfig component3 = _1.GetComponent<UnchartedOtherActivityButtonConfig>();
-			if (component3 != null && _1.GameFuncType != GameFunctionType.GameFunctionType_None)
+			UnchartedOtherActivityButtonConfig component3 = p1.GetComponent<UnchartedOtherActivityButtonConfig>();
+			if (component3 != null && p2.GameFuncType != GameFunctionType.GameFunctionType_None)
 			{
-				component3.SetGameFuncType(_1.GameFuncType);
+				component3.SetGameFuncType(p2.GameFuncType);
 			}
-			UnchartedSpecialActivityButtonConfig component4 = _1.GetComponent<UnchartedSpecialActivityButtonConfig>();
-			if (component4 != null && _1.GameFuncType != GameFunctionType.GameFunctionType_None)
+			UnchartedSpecialActivityButtonConfig component4 = p1.GetComponent<UnchartedSpecialActivityButtonConfig>();
+			if (component4 != null && p2.GameFuncType != GameFunctionType.GameFunctionType_None)
 			{
-				component4.SetGameFuncType(_1.GameFuncType);
+				component4.SetGameFuncType(p2.GameFuncType);
 			}
 		}
 	}
 
-	private int SortEntryInfo(DynamicEntryItem _1, DynamicEntryItem _1)
+	private int SortEntryInfo(DynamicEntryItem p1, DynamicEntryItem p2)
 	{
-		int num = _1.config.SortOrder.CompareTo(_1.config.SortOrder);
+		int num = p1.config.SortOrder.CompareTo(p2.config.SortOrder);
 		if (num != 0)
 		{
 			return num;
 		}
-		return _1.config.ID.CompareTo(_1.config.ID);
+		return p1.config.ID.CompareTo(p2.config.ID);
 	}
 
 	public void UpdateRewardCountText()

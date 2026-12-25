@@ -73,7 +73,7 @@ public class CharacterInnerOneKeyUpgradeSuccController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObject asset = AssetUtility.GetAsset<GameObject>(ConstDefine.m_skillItemResPath);
 		m_skillPool.Setup(asset, m_statusSkillGroup);
-		m_conditionItem1.SetActiveSafely(_1: false);
+		m_conditionItem1.SetActiveSafely(p2: false);
 		m_assistCondPool.Setup(m_conditionItem1, m_heroGroup);
 		transform.Find("BackButtonImage").GetComponent<Button>().onClick.AddListener(() =>
 		{
@@ -85,11 +85,11 @@ public class CharacterInnerOneKeyUpgradeSuccController : UIControllerBase
 		});
 	}
 
-	public void UpdateView(int _1, ConfigDataInnerPowerUnitInfo _1, ConfigDataInnerPowerUnitInfo _1, Action _1)
+	public void UpdateView(int p1, ConfigDataInnerPowerUnitInfo p2, ConfigDataInnerPowerUnitInfo p3, Action p4)
 	{
-		OnTipPanelClose = _1;
-		gameObject.SetActiveSafely(_1: true);
-		if (_1 == null)
+		OnTipPanelClose = p4;
+		gameObject.SetActiveSafely(p2: true);
+		if (p3 == null)
 		{
 			return;
 		}
@@ -98,21 +98,21 @@ public class CharacterInnerOneKeyUpgradeSuccController : UIControllerBase
 		m_assitId = 0;
 		m_propExLevel = 0;
 		m_weaponLevel = 0;
-		UpdateResults(_1, _1, _1);
+		UpdateResults(p1, p2, p3);
 		CharacterUtil.ShowPropertyGroup(PropertyGroup, m_propLst);
 		PassiveInfo.SetActiveSafely(m_weaponLevel > 0 || m_propExLevel > 0);
 		m_weapenTxt.SetActiveSafely(m_weaponLevel > 0);
-		m_weapenTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_VarstrInfo_3), m_weaponLevel);
+		m_weapenTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_VarstrInfo_3), m_weaponLevel);
 		m_propexTxt.SetActiveSafely(m_propExLevel > 0);
-		string input = ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerPropertyExt);
+		string input = ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerPropertyExt);
 		string pattern = "\\d";
 		string text = Regex.Replace(input, pattern, m_propExLevel.ToString());
 		m_propexTxt.text = text;
 		m_skillPool.Deactive();
-		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(_1);
+		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(p1);
 		foreach (InnerPowerSkillInfo item in m_skillLst)
 		{
-			CreateOrGetSkillItemCtrl().ShowSkillItemInfo(item.Id, item.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill, SkillStatus.Learned, _1: true, _1: false, UISkillStatus.Unknow, staticActor);
+			CreateOrGetSkillItemCtrl().ShowSkillItemInfo(item.Id, item.IsActive ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill, SkillStatus.Learned, p4: true, p5: false, UISkillStatus.Unknow, staticActor);
 		}
 		m_statusSkillGroup.SetActiveSafely(m_skillLst.Count > 0);
 		m_assistCondPool.Deactive();
@@ -123,9 +123,9 @@ public class CharacterInnerOneKeyUpgradeSuccController : UIControllerBase
 			{
 				m_assitIcon.sprite = AssetUtility.GetSprite(configDataBattleAssistInfo.Icon);
 			}
-			m_assistName.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.SceneNameStrKey);
-			bool _2 = false;
-			m_assistCondPool.Allocate(out _2).UpdateInfo(configDataBattleAssistInfo.EyeCharacter);
+			m_assistName.text = ConfigDataUtils._0024Shb(configDataBattleAssistInfo.SceneNameStrKey);
+			bool p5 = false;
+			m_assistCondPool.Allocate(out p5).UpdateInfo(configDataBattleAssistInfo.EyeCharacter);
 			ConfigDataBattleAssistActiveCondGroupInfo configDataBattleAssistActiveCondGroupInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondGroupInfo(configDataBattleAssistInfo.AssistActiveCondGroup);
 			if (configDataBattleAssistActiveCondGroupInfo != null)
 			{
@@ -134,7 +134,7 @@ public class CharacterInnerOneKeyUpgradeSuccController : UIControllerBase
 					ConfigDataBattleAssistActiveCondInfo configDataBattleAssistActiveCondInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondInfo(activeCond);
 					if (configDataBattleAssistActiveCondInfo != null)
 					{
-						m_assistCondPool.Allocate(out _2).UpdateInfo(configDataBattleAssistActiveCondInfo);
+						m_assistCondPool.Allocate(out p5).UpdateInfo(configDataBattleAssistActiveCondInfo);
 					}
 				}
 			}
@@ -144,15 +144,15 @@ public class CharacterInnerOneKeyUpgradeSuccController : UIControllerBase
 
 	private CharacterSkillItemUIController CreateOrGetSkillItemCtrl()
 	{
-		bool  = false;
-		return m_skillPool.Allocate(out );
+		bool p = false;
+		return m_skillPool.Allocate(out p);
 	}
 
-	private void UpdateResults(int _1, ConfigDataInnerPowerUnitInfo _1, ConfigDataInnerPowerUnitInfo _1)
+	private void UpdateResults(int p1, ConfigDataInnerPowerUnitInfo p2, ConfigDataInnerPowerUnitInfo p3)
 	{
-		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(_1);
-		InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(_1, _1);
-		if (configDataInnerPowerInfo == null || _1 == null || _1 == null || !configDataInnerPowerInfo.Branch2Units.ContainsKey(innerPowerBranch))
+		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(p1);
+		InnerPowerBranch innerPowerBranch = CharacterInnerUIUtil.GetInnerPowerBranch(p1, p2);
+		if (configDataInnerPowerInfo == null || p2 == null || p3 == null || !configDataInnerPowerInfo.Branch2Units.ContainsKey(innerPowerBranch))
 		{
 			return;
 		}
@@ -161,11 +161,11 @@ public class CharacterInnerOneKeyUpgradeSuccController : UIControllerBase
 		for (int i = 0; i < list2.Count; i++)
 		{
 			ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = list2.get_Item(i);
-			if (configDataInnerPowerUnitInfo.NeedCharLevel < _1.NeedCharLevel || configDataInnerPowerUnitInfo.NeedCharLevel > _1.NeedCharLevel)
+			if (configDataInnerPowerUnitInfo.NeedCharLevel < p2.NeedCharLevel || configDataInnerPowerUnitInfo.NeedCharLevel > p3.NeedCharLevel)
 			{
 				continue;
 			}
-			InnerPowerSkillInfo innerSkill = CharacterInnerUIUtil.GetInnerSkill(_1, configDataInnerPowerUnitInfo);
+			InnerPowerSkillInfo innerSkill = CharacterInnerUIUtil.GetInnerSkill(p1, configDataInnerPowerUnitInfo);
 			MergeProperties(configDataInnerPowerUnitInfo.Properties);
 			if (configDataInnerPowerUnitInfo.UnitType == InnerPowerUnitType.InnerPowerUnitType_BattleAssist)
 			{
@@ -184,12 +184,12 @@ public class CharacterInnerOneKeyUpgradeSuccController : UIControllerBase
 				m_skillLst.Add(innerSkill);
 			}
 			list.Clear();
-			CharacterInnerUIUtil.GetInnerDSkill(_1, configDataInnerPowerUnitInfo, list);
+			CharacterInnerUIUtil.GetInnerDSkill(p1, configDataInnerPowerUnitInfo, list);
 			if (list.Count <= 0)
 			{
 				continue;
 			}
-			IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(_1);
+			IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(p1);
 			if (staticActor == null)
 			{
 				continue;
@@ -197,7 +197,7 @@ public class CharacterInnerOneKeyUpgradeSuccController : UIControllerBase
 			for (int j = 0; j < list.Count; j++)
 			{
 				InnerPowerSkillInfo innerPowerSkillInfo = list.get_Item(j);
-				if ((innerPowerSkillInfo.Main <= 0 || staticActor._0024vLd(InnerPowerBranch.InnerPowerBranch_Main) >= innerPowerSkillInfo.Main) && (innerPowerSkillInfo.S1 <= 0 || staticActor._0024vLd(InnerPowerBranch.InnerPowerBranch_Support1) >= innerPowerSkillInfo.S1) && (innerPowerSkillInfo.S2 <= 0 || staticActor._0024vLd(InnerPowerBranch.InnerPowerBranch_Support2) >= innerPowerSkillInfo.S2))
+				if ((innerPowerSkillInfo.Main <= 0 || staticActor._0024xMd(InnerPowerBranch.InnerPowerBranch_Main) >= innerPowerSkillInfo.Main) && (innerPowerSkillInfo.S1 <= 0 || staticActor._0024xMd(InnerPowerBranch.InnerPowerBranch_Support1) >= innerPowerSkillInfo.S1) && (innerPowerSkillInfo.S2 <= 0 || staticActor._0024xMd(InnerPowerBranch.InnerPowerBranch_Support2) >= innerPowerSkillInfo.S2))
 				{
 					m_skillLst.Add(innerPowerSkillInfo);
 				}
@@ -205,15 +205,15 @@ public class CharacterInnerOneKeyUpgradeSuccController : UIControllerBase
 		}
 	}
 
-	private void MergeProperties(List<CommonPropertyInfo> _1)
+	private void MergeProperties(List<CommonPropertyInfo> p1)
 	{
-		if (_1 == null || _1.Count <= 0)
+		if (p1 == null || p1.Count <= 0)
 		{
 			return;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			CommonPropertyInfo pro = _1.get_Item(i);
+			CommonPropertyInfo pro = p1.get_Item(i);
 			CommonPropertyInfo commonPropertyInfo = m_propLst.Find((CommonPropertyInfo commonPropertyInfo2) => commonPropertyInfo2.Id == pro.Id);
 			if (commonPropertyInfo != null)
 			{

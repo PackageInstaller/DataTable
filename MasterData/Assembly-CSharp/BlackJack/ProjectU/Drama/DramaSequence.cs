@@ -54,14 +54,14 @@ public class DramaSequence
 		}
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (m_curDramaIndex >= m_dramaList.Count)
 		{
 			return;
 		}
 		DramaBase dramaBase = m_dramaList.get_Item(m_curDramaIndex);
-		dramaBase.Tick(_1);
+		dramaBase.Tick(p1);
 		if (dramaBase.IsDramaEnd())
 		{
 			m_curDramaIndex++;
@@ -84,9 +84,9 @@ public class DramaSequence
 		}
 	}
 
-	public DramaBase CreateDrama(DramaBase.E_DramaType _1)
+	public DramaBase CreateDrama(DramaBase.E_DramaType p1)
 	{
-		DramaBase dramaBase = DramaBase.CreateDrama(_1);
+		DramaBase dramaBase = DramaBase.CreateDrama(p1);
 		if (dramaBase != null)
 		{
 			AppendDrama(dramaBase);
@@ -94,63 +94,63 @@ public class DramaSequence
 		return dramaBase;
 	}
 
-	public DramaBase GetOrAddDelayDrama(float _1)
+	public DramaBase GetOrAddDelayDrama(float p1)
 	{
 		DramaBase dramaBase = CreateDrama(DramaBase.E_DramaType.E_TimeDelay);
 		dramaBase.Tag = "empty";
-		dramaBase.Set("duration", _1);
+		dramaBase.Set("duration", p1);
 		dramaBase.ParseData();
 		return dramaBase;
 	}
 
-	public void AppendDrama(DramaBase _1)
+	public void AppendDrama(DramaBase p1)
 	{
-		_1.Seq = this;
-		m_dramaList.Add(_1);
+		p1.Seq = this;
+		m_dramaList.Add(p1);
 	}
 
-	public DramaBase CreateDramaFromParamContext(DramaParamContext _1)
+	public DramaBase CreateDramaFromParamContext(DramaParamContext p1)
 	{
-		DramaBase dramaBase = CreateDrama(_1.meDramaType);
+		DramaBase dramaBase = CreateDrama(p1.meDramaType);
 		if (dramaBase != null)
 		{
-			dramaBase.Tag = _1.msTag;
-			_1.SetCtx(dramaBase);
+			dramaBase.Tag = p1.msTag;
+			p1.SetCtx(dramaBase);
 			dramaBase.ParseData();
 		}
 		return dramaBase;
 	}
 
-	public DramaBase CreateDramaFromParamContext(DramaSequenceAnimationWrap.DramaParam _1, GameObject _1)
+	public DramaBase CreateDramaFromParamContext(DramaSequenceAnimationWrap.DramaParam p1, GameObject p2)
 	{
-		DramaBase dramaBase = DramaBase.CreateDrama(_1.m_dramaType);
+		DramaBase dramaBase = DramaBase.CreateDrama(p1.m_dramaType);
 		if (dramaBase != null)
 		{
 			dramaBase.Seq = this;
-			dramaBase.Tag = _1.m_tag;
-			_1.GetCtx(dramaBase);
-			if (_1 != null)
+			dramaBase.Tag = p1.m_tag;
+			p1.GetCtx(dramaBase);
+			if (p2 != null)
 			{
-				dramaBase.Set("actorRoot", _1);
+				dramaBase.Set("actorRoot", p2);
 			}
 			dramaBase.ParseData();
 		}
 		return dramaBase;
 	}
 
-	public DramaBase FindDramaBase(string _1)
+	public DramaBase FindDramaBase(string p1)
 	{
 		foreach (DramaBase drama in m_dramaList)
 		{
 			if (drama is DramaParallel)
 			{
-				return ((DramaParallel)drama).FindDramaBase(_1);
+				return ((DramaParallel)drama).FindDramaBase(p1);
 			}
 			if (drama is DramaChain)
 			{
-				return ((DramaChain)drama).FindDramaBase(_1);
+				return ((DramaChain)drama).FindDramaBase(p1);
 			}
-			if (drama.Tag != null && drama.Tag.Equals(_1))
+			if (drama.Tag != null && drama.Tag.Equals(p1))
 			{
 				return drama;
 			}
@@ -158,11 +158,11 @@ public class DramaSequence
 		return null;
 	}
 
-	public DramaParallel FindParallelContains(DramaBase _1)
+	public DramaParallel FindParallelContains(DramaBase p1)
 	{
 		foreach (DramaBase drama in m_dramaList)
 		{
-			if (drama is DramaParallel && ((DramaParallel)drama).Contains(_1))
+			if (drama is DramaParallel && ((DramaParallel)drama).Contains(p1))
 			{
 				return (DramaParallel)drama;
 			}
@@ -190,71 +190,71 @@ public class DramaSequence
 		return null;
 	}
 
-	public void FindDramas<T>(ref List<T> _1) where T : DramaBase
+	public void FindDramas<T>(ref List<T> p1) where T : DramaBase
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("dramas==null");
 			return;
 		}
-		_1.Clear();
+		p1.Clear();
 		foreach (DramaBase drama in m_dramaList)
 		{
 			if (drama is DramaParallel)
 			{
-				_1.AddRange(((DramaParallel)drama).FindDramas<T>());
+				p1.AddRange(((DramaParallel)drama).FindDramas<T>());
 			}
 			else if (drama is DramaChain)
 			{
-				_1.AddRange(((DramaChain)drama).FindDramas<T>());
+				p1.AddRange(((DramaChain)drama).FindDramas<T>());
 			}
 			else if (drama is T item)
 			{
-				_1.Add(item);
+				p1.Add(item);
 			}
 		}
 	}
 
 	public List<T> FindDramas<T>() where T : DramaBase
 	{
-		List<T>  = new List<T>();
-		FindDramas(ref );
-		return ;
+		List<T> p = new List<T>();
+		FindDramas(ref p);
+		return p;
 	}
 
-	public void GetAllDramas(ref List<DramaBase> _1)
+	public void GetAllDramas(ref List<DramaBase> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("dramaList==null");
 			return;
 		}
-		_1.Clear();
+		p1.Clear();
 		foreach (DramaBase drama in m_dramaList)
 		{
 			if (drama is DramaParallel)
 			{
-				_1.AddRange(((DramaParallel)drama).GetAllDramas());
+				p1.AddRange(((DramaParallel)drama).GetAllDramas());
 			}
 			else if (drama is DramaChain)
 			{
-				_1.AddRange(((DramaChain)drama).GetAllDramas());
+				p1.AddRange(((DramaChain)drama).GetAllDramas());
 			}
 			else if (!(drama is DramaDelayTime))
 			{
-				_1.Add(drama);
+				p1.Add(drama);
 			}
 		}
 	}
 
 	public List<DramaBase> GetAllDramas()
 	{
-		List<DramaBase>  = new List<DramaBase>();
-		GetAllDramas(ref );
-		return ;
+		List<DramaBase> p = new List<DramaBase>();
+		GetAllDramas(ref p);
+		return p;
 	}
 
-	public void Through(Action<DramaBase> _1)
+	public void Through(Action<DramaBase> p1)
 	{
 		foreach (DramaBase drama in m_dramaList)
 		{
@@ -262,15 +262,15 @@ public class DramaSequence
 			DramaChain dramaChain = drama as DramaChain;
 			if (dramaParallel != null)
 			{
-				dramaParallel.Through(_1);
+				dramaParallel.Through(p1);
 			}
 			else if (drama is DramaChain)
 			{
-				dramaChain.Through(_1);
+				dramaChain.Through(p1);
 			}
 			else
 			{
-				_1(drama);
+				p1(drama);
 			}
 		}
 	}

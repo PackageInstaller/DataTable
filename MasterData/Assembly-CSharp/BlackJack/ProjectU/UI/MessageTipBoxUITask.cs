@@ -5,7 +5,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class MessageTipBoxUITask(string _1) : UITask(typeof(MessageTipBoxUITask).Name)
+public sealed class MessageTipBoxUITask(string p1) : UITask(typeof(MessageTipBoxUITask).Name)
 {
 	private string m_title;
 
@@ -42,31 +42,31 @@ public sealed class MessageTipBoxUITask(string _1) : UITask(typeof(MessageTipBox
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static MessageTipBoxUITask StartUITask(string _1, string _1, DateTime _1, Action _1 = null)
+	public static MessageTipBoxUITask StartUITask(string p1, string p2, DateTime p3, Action p4 = null)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(MessageTipBoxUITask).Name);
-		uIIntentCustom.SetParam("Title", _1);
-		uIIntentCustom.SetParam("Content", _1);
-		uIIntentCustom.SetParam("EndTime", _1);
-		uIIntentCustom.SetParam("ActionOnClose", _1);
+		uIIntentCustom.SetParam("Title", p1);
+		uIIntentCustom.SetParam("Content", p2);
+		uIIntentCustom.SetParam("EndTime", p3);
+		uIIntentCustom.SetParam("ActionOnClose", p4);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as MessageTipBoxUITask;
 	}
 
-	private void ExtractParam(UIIntentCustom _1)
+	private void ExtractParam(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_title = _1.GetClassParam<string>("Title");
-			m_content = _1.GetClassParam<string>("Content");
-			m_endTime = _1.GetStructParam<DateTime>("EndTime");
-			m_actionOnClose = _1.GetClassParam<Action>("ActionOnClose");
+			m_title = p1.GetClassParam<string>("Title");
+			m_content = p1.GetClassParam<string>("Content");
+			m_endTime = p1.GetStructParam<DateTime>("EndTime");
+			m_actionOnClose = p1.GetClassParam<Action>("ActionOnClose");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		ExtractParam(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -79,10 +79,10 @@ public sealed class MessageTipBoxUITask(string _1) : UITask(typeof(MessageTipBox
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParam(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		ExtractParam(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()

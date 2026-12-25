@@ -66,15 +66,15 @@ public sealed class DreamSealUIController : UIControllerBase
 		m_sealLvCtrl = GameObjectUtility.AddControllerToGameObject<DreamSealLevelUIController>(m_LvCtrl);
 		m_sealLvCtrl.m_mainCtrl = this;
 		m_sealLvCtrl.SetButtonClickListener("m_btnOverview", OnBackToOverview);
-		m_fuSfx.SetActiveSafely(_1: false);
+		m_fuSfx.SetActiveSafely(p2: false);
 		m_fusfxCtrl = GameObjectUtility.AddControllerToGameObject<DreamSealSfxItemCtrl>(m_fuSfx);
-		m_goTips.SetActiveSafely(_1: false);
+		m_goTips.SetActiveSafely(p2: false);
 		m_btnTipsClose.onClick.AddListener(CloseTip);
 	}
 
-	public void ShowOverview(bool _1 = false)
+	public void ShowOverview(bool p1 = false)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_uiState.SetToUIStateExtra("Yilan");
 		}
@@ -98,12 +98,12 @@ public sealed class DreamSealUIController : UIControllerBase
 		int num2 = 0;
 		foreach (KeyValuePair<int, ConfigDataHalloweenLevel> item2 in allConfigDataHalloweenLevel)
 		{
-			if (PlayerContext.GamePlayer._0024uxd().Contains(item2.Value.ID))
+			if (PlayerContext.GamePlayer._0024wyd().Contains(item2.Value.ID))
 			{
 				num++;
 				num2++;
 			}
-			else if (PlayerContext.GamePlayer._0024Qtd(item2.Value.NeedItemId, ItemType.ItemType_Material) > 0)
+			else if (PlayerContext.GamePlayer._0024Sud(item2.Value.NeedItemId, ItemType.ItemType_Material) > 0)
 			{
 				num2++;
 			}
@@ -112,51 +112,51 @@ public sealed class DreamSealUIController : UIControllerBase
 		m_completeTxt.text = $"{num}/{num2}";
 	}
 
-	public void UpdateGroupState(int _1)
+	public void UpdateGroupState(int p1)
 	{
 		for (int i = 0; i < m_SealItemLst.m_ItemList.Count; i++)
 		{
-			if (m_SealItemLst.m_ItemList.get_Item(i).Cfg.ID == _1)
+			if (m_SealItemLst.m_ItemList.get_Item(i).Cfg.ID == p1)
 			{
 				m_SealItemLst.m_ItemList.get_Item(i).Show(m_SealItemLst.m_ItemList.get_Item(i).Cfg);
 			}
 		}
 	}
 
-	public void SelectLevel(ConfigDataHalloweenLevelGroup _1)
+	public void SelectLevel(ConfigDataHalloweenLevelGroup p1)
 	{
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataHalloweenLevel> item in ConfigDataLoader.Instance.GetAllConfigDataHalloweenLevel())
 		{
-			if (item.Value.GroupId == _1.ID)
+			if (item.Value.GroupId == p1.ID)
 			{
-				if (PlayerContext.GamePlayer._0024uxd().Contains(item.Value.ID))
+				if (PlayerContext.GamePlayer._0024wyd().Contains(item.Value.ID))
 				{
 					num++;
 				}
-				else if (PlayerContext.GamePlayer._0024Qtd(item.Value.NeedItemId, ItemType.ItemType_Material) > 0)
+				else if (PlayerContext.GamePlayer._0024Sud(item.Value.NeedItemId, ItemType.ItemType_Material) > 0)
 				{
-					PlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_HalloweenLevel, item.Value.ID);
+					PlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_HalloweenLevel, item.Value.ID);
 				}
 			}
 		}
-		if (num >= 3 && !PlayerContext.GamePlayer._0024Uxd().Contains(_1.ID))
+		if (num >= 3 && !PlayerContext.GamePlayer._0024Wyd().Contains(p1.ID))
 		{
-			PlayerContext.SendReceiveHalloweenGroupReward(_1.ID);
+			PlayerContext.SendReceiveHalloweenGroupReward(p1.ID);
 			return;
 		}
 		m_uiState.SetToUIStateExtra("Huanmeng");
-		m_sealLvCtrl.Show(_1);
+		m_sealLvCtrl.Show(p1);
 	}
 
-	public void OnBackToOverview(UIControllerBase _1)
+	public void OnBackToOverview(UIControllerBase p1)
 	{
-		ShowOverview(_1: true);
+		ShowOverview(p1: true);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -169,11 +169,11 @@ public sealed class DreamSealUIController : UIControllerBase
 		}
 		else
 		{
-			m_goTips.SetActiveSafely(_1: false);
+			m_goTips.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void ShowTip(DreamSealItemCtrl _1)
+	private void ShowTip(DreamSealItemCtrl p1)
 	{
 		CommonUIStateController component = m_goTips.GetComponent<CommonUIStateController>();
 		if (component != null)
@@ -182,9 +182,9 @@ public sealed class DreamSealUIController : UIControllerBase
 		}
 		else
 		{
-			m_goTips.SetActiveSafely(_1: true);
+			m_goTips.SetActiveSafely(p2: true);
 		}
-		m_txtTipsTitle.text = $"{_1.Cfg.Name}({_1.mCompleteCount}/3)";
-		m_txtTipsContent.text = _1.Cfg.Reward_Info;
+		m_txtTipsTitle.text = $"{p1.Cfg.Name}({p1.mCompleteCount}/3)";
+		m_txtTipsContent.text = p1.Cfg.Reward_Info;
 	}
 }

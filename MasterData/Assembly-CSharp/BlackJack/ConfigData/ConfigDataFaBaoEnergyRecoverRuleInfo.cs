@@ -122,16 +122,16 @@ public sealed class ConfigDataFaBaoEnergyRecoverRuleInfo : IMessage<ConfigDataFa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFaBaoEnergyRecoverRuleInfo(ConfigDataFaBaoEnergyRecoverRuleInfo _1)
+	public ConfigDataFaBaoEnergyRecoverRuleInfo(ConfigDataFaBaoEnergyRecoverRuleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Type_ = _1.Type_;
-		P1_ = _1.P1_;
-		P2_ = _1.P2_.Clone();
-		Point_ = _1.Point_;
-		Career_ = _1.Career_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Type_ = p1.Type_;
+		P1_ = p1.P1_;
+		P2_ = p1.P2_.Clone();
+		Point_ = p1.Point_;
+		Career_ = p1.Career_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ConfigDataFaBaoEnergyRecoverRuleInfo : IMessage<ConfigDataFa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFaBaoEnergyRecoverRuleInfo);
+		return Equals(p1 as ConfigDataFaBaoEnergyRecoverRuleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFaBaoEnergyRecoverRuleInfo _1)
+	public bool Equals(ConfigDataFaBaoEnergyRecoverRuleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Type != _1.Type)
+		if (Type != p1.Type)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (!P2_.Equals(_1.P2_))
+		if (!P2_.Equals(p1.P2_))
 		{
 			return false;
 		}
-		if (Point != _1.Point)
+		if (Point != p1.Point)
 		{
 			return false;
 		}
-		if (Career != _1.Career)
+		if (Career != p1.Career)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ConfigDataFaBaoEnergyRecoverRuleInfo : IMessage<ConfigDataFa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Type != FaBaoEnergyRecoverType.FaBaoEnergyRecoverType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)Type);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)Type);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(P1);
 		}
-		P2_.WriteTo(_1, _repeated_P2_codec);
+		P2_.WriteTo(p1, _repeated_P2_codec);
 		if (Point != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Point);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Point);
 		}
 		if (Career != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Career);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Career);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,28 +290,28 @@ public sealed class ConfigDataFaBaoEnergyRecoverRuleInfo : IMessage<ConfigDataFa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFaBaoEnergyRecoverRuleInfo _1)
+	public void MergeFrom(ConfigDataFaBaoEnergyRecoverRuleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Type != FaBaoEnergyRecoverType.FaBaoEnergyRecoverType_None)
+		if (p1.Type != FaBaoEnergyRecoverType.FaBaoEnergyRecoverType_None)
 		{
-			Type = _1.Type;
+			Type = p1.Type;
 		}
-		if (_1.P1 != 0)
+		if (p1.P1 != 0)
 		{
-			P1 = _1.P1;
+			P1 = p1.P1;
 		}
 		if (P2_ == CommonFields.DefaultInts)
 		{
 			P2_ = CommonFields.TempInts;
-			P2_.Add(_1.P2_);
+			P2_.Add(p1.P2_);
 			if (P2_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -323,45 +323,45 @@ public sealed class ConfigDataFaBaoEnergyRecoverRuleInfo : IMessage<ConfigDataFa
 		}
 		else
 		{
-			P2_.Add(_1.P2_);
+			P2_.Add(p1.P2_);
 		}
-		if (_1.Point != 0)
+		if (p1.Point != 0)
 		{
-			Point = _1.Point;
+			Point = p1.Point;
 		}
-		if (_1.Career != 0)
+		if (p1.Career != 0)
 		{
-			Career = _1.Career;
+			Career = p1.Career;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Type_ = (FaBaoEnergyRecoverType)_1.ReadEnum();
+				Type_ = (FaBaoEnergyRecoverType)p1.ReadEnum();
 				break;
 			case 32u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (P2_ == CommonFields.DefaultInts)
 				{
 					P2_ = CommonFields.TempInts;
-					P2_.AddEntriesFrom(_1, _repeated_P2_codec);
+					P2_.AddEntriesFrom(p1, _repeated_P2_codec);
 					if (P2_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -373,14 +373,14 @@ public sealed class ConfigDataFaBaoEnergyRecoverRuleInfo : IMessage<ConfigDataFa
 				}
 				else
 				{
-					P2_.AddEntriesFrom(_1, _repeated_P2_codec);
+					P2_.AddEntriesFrom(p1, _repeated_P2_codec);
 				}
 				break;
 			case 48u:
-				Point = _1.ReadInt32();
+				Point = p1.ReadInt32();
 				break;
 			case 56u:
-				Career = _1.ReadInt32();
+				Career = p1.ReadInt32();
 				break;
 			}
 		}

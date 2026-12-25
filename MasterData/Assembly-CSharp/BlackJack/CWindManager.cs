@@ -25,11 +25,11 @@ public class CWindManager
 
 		public float m_keepTime;
 
-		public void Initialize(EType _1, float _1, float _1)
+		public void Initialize(EType p1, float p2, float p3)
 		{
-			m_type = _1;
-			m_startTime = _1;
-			m_keepTime = _1;
+			m_type = p1;
+			m_startTime = p2;
+			m_keepTime = p3;
 			switch (m_type)
 			{
 			case EType.Directional:
@@ -89,7 +89,7 @@ public class CWindManager
 			}
 		}
 
-		public Vector3 GetWind(Vector3 _1)
+		public Vector3 GetWind(Vector3 p1)
 		{
 			Vector3 result = Vector3.zero;
 			switch (m_type)
@@ -97,7 +97,7 @@ public class CWindManager
 			case EType.Directional:
 			{
 				CWindShaderConstants.CDirectionalWind cDirectionalWind = (CWindShaderConstants.CDirectionalWind)m_shaderConstant;
-				float num5 = Vector3.Dot(cDirectionalWind.m_direction.normalized, _1);
+				float num5 = Vector3.Dot(cDirectionalWind.m_direction.normalized, p1);
 				if (((cDirectionalWind.m_startDistance < 10000f && num5 >= 0f) || cDirectionalWind.m_startDistance > 10000f) && (Time.time - num5 / cDirectionalWind.m_speed) % cDirectionalWind.m_interval <= cDirectionalWind.m_keep)
 				{
 					result = cDirectionalWind.m_direction * cDirectionalWind.m_intensity;
@@ -107,17 +107,17 @@ public class CWindManager
 			case EType.Point:
 			{
 				CWindShaderConstants.CPointWind cPointWind = (CWindShaderConstants.CPointWind)m_shaderConstant;
-				float num6 = Vector3.Distance(cPointWind.m_position, _1);
+				float num6 = Vector3.Distance(cPointWind.m_position, p1);
 				if ((Time.time - num6 / cPointWind.m_speed) % cPointWind.m_interval <= cPointWind.m_keep)
 				{
-					result = (cPointWind.m_position - _1).normalized * cPointWind.m_intensity;
+					result = (cPointWind.m_position - p1).normalized * cPointWind.m_intensity;
 				}
 				break;
 			}
 			case EType.GustDirectional:
 			{
 				CWindShaderConstants.CGustDirectionalWind cGustDirectionalWind = (CWindShaderConstants.CGustDirectionalWind)m_shaderConstant;
-				float num3 = Vector3.Dot(cGustDirectionalWind.m_direction.normalized, _1);
+				float num3 = Vector3.Dot(cGustDirectionalWind.m_direction.normalized, p1);
 				if (num3 > 0f)
 				{
 					float num4 = Time.time - num3 / cGustDirectionalWind.m_speed;
@@ -131,13 +131,13 @@ public class CWindManager
 			case EType.GustPoint:
 			{
 				CWindShaderConstants.CGustPointWind cGustPointWind = (CWindShaderConstants.CGustPointWind)m_shaderConstant;
-				float num = Vector3.Distance(cGustPointWind.m_position, _1);
+				float num = Vector3.Distance(cGustPointWind.m_position, p1);
 				if (num > 0f)
 				{
 					float num2 = Time.time - num / cGustPointWind.m_speed;
 					if (num2 > 0f && num2 <= cGustPointWind.m_keep)
 					{
-						result = (cGustPointWind.m_position - _1).normalized * cGustPointWind.m_intensity;
+						result = (cGustPointWind.m_position - p1).normalized * cGustPointWind.m_intensity;
 					}
 				}
 				break;
@@ -155,14 +155,14 @@ public class CWindManager
 
 	public CAreaWindReceiverManager m_areaWindReceiverManager = new CAreaWindReceiverManager(CAreaWindReceiverManager.EAlgorithm.Simple);
 
-	public CWindManager(CWindShaderConstants _1)
+	public CWindManager(CWindShaderConstants p1)
 	{
-		m_windShaderConstants = _1;
+		m_windShaderConstants = p1;
 	}
 
-	public CWindManager(int _1 = 4, int _1 = 4, int _1 = 4, int _1 = 4, int _1 = 4)
+	public CWindManager(int p1 = 4, int p2 = 4, int p3 = 4, int p4 = 4, int p5 = 4)
 	{
-		m_windShaderConstants = new CWindShaderConstants(_1, _1, _1, _1, _1);
+		m_windShaderConstants = new CWindShaderConstants(p1, p2, p3, p4, p5);
 	}
 
 	public void Update()
@@ -220,27 +220,27 @@ public class CWindManager
 		m_windShaderConstants.Update();
 	}
 
-	public CWind CreateWind(CWind.EType _1, float _1 = 0f)
+	public CWind CreateWind(CWind.EType p1, float p2 = 0f)
 	{
 		CWind cWind = ObjectPool<CWind>.Get();
-		cWind.Initialize(_1, Time.time, _1);
+		cWind.Initialize(p1, Time.time, p2);
 		m_winds.Add(cWind);
 		return cWind;
 	}
 
-	public void DestroyWind(CWind _1)
+	public void DestroyWind(CWind p1)
 	{
-		_1.Uninitialize();
-		m_winds.Remove(_1);
-		ObjectPool<CWind>.Release(_1);
+		p1.Uninitialize();
+		m_winds.Remove(p1);
+		ObjectPool<CWind>.Release(p1);
 	}
 
-	public Vector3 GetWind(Vector3 _1)
+	public Vector3 GetWind(Vector3 p1)
 	{
 		Vector3 zero = Vector3.zero;
 		foreach (CWind wind in m_winds)
 		{
-			zero += wind.GetWind(_1);
+			zero += wind.GetWind(p1);
 		}
 		return zero;
 	}

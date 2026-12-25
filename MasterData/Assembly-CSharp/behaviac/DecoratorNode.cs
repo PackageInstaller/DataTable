@@ -11,12 +11,12 @@ public abstract class DecoratorNode : BehaviorNode
 		m_bDecorateWhenChildEnds = false;
 	}
 
-	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
+	protected override void _0024gZc(int p1, string p2, List<property_t> p3)
 	{
-		base._0024lYc(_1, _1, _1);
-		for (int i = 0; i < _1.Count; i++)
+		base._0024gZc(p1, p2, p3);
+		for (int i = 0; i < p3.Count; i++)
 		{
-			property_t property_t2 = _1.get_Item(i);
+			property_t property_t2 = p3.get_Item(i);
 			if (property_t2.name == "DecorateWhenChildEnds" && property_t2.value == "true")
 			{
 				m_bDecorateWhenChildEnds = true;
@@ -24,17 +24,17 @@ public abstract class DecoratorNode : BehaviorNode
 		}
 	}
 
-	public override bool _0024oYc()
+	public override bool _0024jZc()
 	{
 		return true;
 	}
 
-	public override bool _0024NYc(Agent _1, BehaviorTask _1)
+	public override bool _0024IZc(Agent p1, BehaviorTask p2)
 	{
-		if (!(_1._0024rD() is DecoratorNode))
+		if (!(p2._0024rD() is DecoratorNode))
 		{
 			return false;
 		}
-		return base._0024NYc(_1, _1);
+		return base._0024IZc(p1, p2);
 	}
 }

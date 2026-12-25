@@ -131,14 +131,14 @@ public class SBSectHomeUIController : UIControllerBase
 		m_plaqueBtn.OnClick.AddListener(OnPlaqueButtonClick);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanelInfo(bool _1)
+	public void UpdatePanelInfo(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_controlScroll.content.anchoredPosition = new Vector2(m_initContentX, m_controlScroll.content.anchoredPosition.y);
 			OnMiddleScroll(Vector2.zero);
@@ -148,22 +148,22 @@ public class SBSectHomeUIController : UIControllerBase
 		{
 			return;
 		}
-		ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectChallengeMax);
-		m_forceTxt.text = projectUPlayerContext.GamePlayer._0024PDe().ToString();
-		m_prestigeTxt.text = projectUPlayerContext.GamePlayer._0024xDe() + "/" + projectUPlayerContext.GamePlayer._0024WDe();
-		SBSectHomeUIUtil.GetReputationInfo(out var _2, out var _, out var _);
-		ConfigDataSBSectReputationInfo configDataSBSectReputationInfo = SBSectHomeUIUtil.LevelToReputationCnf(_2);
-		m_reputationTxt.text = string.Format("{0}·{1}", (configDataSBSectReputationInfo != null) ? ConfigDataUtils._0024MGb(configDataSBSectReputationInfo.NameStrKey) : string.Empty, (configDataSBSectReputationInfo != null) ? ConfigDataUtils._0024MGb(configDataSBSectReputationInfo.LevelNameStrKey) : "n");
-		m_forceTxt.transform.parent.SetActiveSafely(!SBSectHomeUIUtil.IsOffSeason() && projectUPlayerContext.GamePlayer._0024nDe());
+		ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SBSectChallengeMax);
+		m_forceTxt.text = projectUPlayerContext.GamePlayer._0024yEe().ToString();
+		m_prestigeTxt.text = projectUPlayerContext.GamePlayer._0024Ffe() + "/" + projectUPlayerContext.GamePlayer._0024ffe();
+		SBSectHomeUIUtil.GetReputationInfo(out var p2, out var _, out var _);
+		ConfigDataSBSectReputationInfo configDataSBSectReputationInfo = SBSectHomeUIUtil.LevelToReputationCnf(p2);
+		m_reputationTxt.text = string.Format("{0}·{1}", (configDataSBSectReputationInfo != null) ? ConfigDataUtils._0024Shb(configDataSBSectReputationInfo.NameStrKey) : string.Empty, (configDataSBSectReputationInfo != null) ? ConfigDataUtils._0024Shb(configDataSBSectReputationInfo.LevelNameStrKey) : "n");
+		m_forceTxt.transform.parent.SetActiveSafely(!SBSectHomeUIUtil.IsOffSeason() && projectUPlayerContext.GamePlayer._0024VEe());
 		m_prestigeTxt.transform.parent.SetActiveSafely(!SBSectHomeUIUtil.IsOffSeason());
-		m_shenshouGuajiBtn.SetActiveSafely(HuanShouHangUpUtil.CanTakeResourcePoint(_1: true));
+		m_shenshouGuajiBtn.SetActiveSafely(HuanShouHangUpUtil.CanTakeResourcePoint(p1: true));
 		if (m_shenshouGuajiBtn.gameObject.activeSelf)
 		{
 			HuanShouHangUpUtil.SetHangUpRewardProcessState(m_shenshouGuajiBtnStateCtrl);
 		}
 		SBSectHomeUIUtil.AttachHallPrefab(m_hallDummy);
 		GameObject gameObject = SBSectHomeUIUtil.AttachPlaquePrefab(m_plaqueDummy);
-		int num = projectUPlayerContext.GamePlayer._0024iDe();
+		int num = projectUPlayerContext.GamePlayer._0024QEe();
 		if (m_lastPlaqueId != num && null != gameObject)
 		{
 			m_lastPlaqueId = num;
@@ -181,7 +181,7 @@ public class SBSectHomeUIController : UIControllerBase
 				((SBSectDefenseRedPointComponent)m_gotDefenseRewardRdComp).SetRewardItemInfo(sBSectDefenseRewardItem);
 			}
 		}
-		m_gotDefenseRewardRdComp._0024Fpb();
+		m_gotDefenseRewardRdComp._0024nPb();
 	}
 
 	private void UpdateGrayMaterial()
@@ -189,19 +189,19 @@ public class SBSectHomeUIController : UIControllerBase
 		UpdateQieCuoBtnState();
 		if (null != m_buzhenGray)
 		{
-			m_buzhenGray.SetToUIStateExtra((!SBSectHomeUIUtil.CheckFunctionOnSeason(GameFunctionType.GameFunctionType_SelfBuildSect, _1: false)) ? "Grey" : "Common");
+			m_buzhenGray.SetToUIStateExtra((!SBSectHomeUIUtil.CheckFunctionOnSeason(GameFunctionType.GameFunctionType_SelfBuildSect, p2: false)) ? "Grey" : "Common");
 		}
 		if (null != m_jiguanGray)
 		{
-			m_jiguanGray.SetToUIStateExtra((!SBSectHomeUIUtil.CheckFunctionOnSeason(GameFunctionType.GameFunctionType_SelfBuildSectOrgan, _1: false)) ? "Grey" : "Common");
+			m_jiguanGray.SetToUIStateExtra((!SBSectHomeUIUtil.CheckFunctionOnSeason(GameFunctionType.GameFunctionType_SelfBuildSectOrgan, p2: false)) ? "Grey" : "Common");
 		}
 		if (null != m_reputationGray)
 		{
-			m_reputationGray.SetToUIStateExtra(SBSectHomeUIUtil.CheckFunctionIsOff(GameFunctionType.GameFunctionType_SelfBuildSect, _1: false) ? "Grey" : "Common");
+			m_reputationGray.SetToUIStateExtra(SBSectHomeUIUtil.CheckFunctionIsOff(GameFunctionType.GameFunctionType_SelfBuildSect, p2: false) ? "Grey" : "Common");
 		}
 		if (null != m_chuangongGray)
 		{
-			m_chuangongGray.SetToUIStateExtra((!SBSectHomeUIUtil.CheckChuanGongOpen(_1: false)) ? "Grey" : "Common");
+			m_chuangongGray.SetToUIStateExtra((!SBSectHomeUIUtil.CheckChuanGongOpen(p1: false)) ? "Grey" : "Common");
 		}
 	}
 
@@ -211,7 +211,7 @@ public class SBSectHomeUIController : UIControllerBase
 		{
 			return;
 		}
-		if (!SBSectHomeUIUtil.CheckQiecuoOpen(_1: false))
+		if (!SBSectHomeUIUtil.CheckQiecuoOpen(p1: false))
 		{
 			m_qiecuoGray.SetToUIStateExtra("Grey");
 			return;
@@ -228,7 +228,7 @@ public class SBSectHomeUIController : UIControllerBase
 		}
 	}
 
-	private void OnMiddleScroll(Vector2 _1)
+	private void OnMiddleScroll(Vector2 p1)
 	{
 		float horizontalNormalizedPosition = m_controlScroll.horizontalNormalizedPosition;
 		ScrollRect topScroll = m_topScroll;
@@ -256,8 +256,8 @@ public class SBSectHomeUIController : UIControllerBase
 			{
 				format = StringTableId.StringTableId_SBSectQieCuoTimeOutTip2.GetString();
 			}
-			string text = string.Format(format, UIUtility.TimeSpanToStringHMS(timeSpan, _1: true));
-			m_qiecuoEndTimeText.SetTextSafely(text);
+			string p = string.Format(format, UIUtility.TimeSpanToStringHMS(timeSpan, p2: true));
+			m_qiecuoEndTimeText.SetTextSafely(p);
 			yield return new WaitForSeconds(1f);
 		}
 	}

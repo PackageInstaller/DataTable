@@ -32,13 +32,13 @@ public class WayPointEventBattleFinishedNetTask : BattleFinishedNetTask
 
 	public ProFriendAidRewardInfo FriendAidRewardInfo { get; private set; }
 
-	public WayPointEventBattleFinishedNetTask(int _1, int _1, BattleRecord _1, bool _1 = false)
+	public WayPointEventBattleFinishedNetTask(int p1, int p2, BattleRecord p3, bool p4 = false)
 	{
-		m_record = _1;
-		m_wayPointId = _1;
-		m_eventId = _1;
+		m_record = p3;
+		m_wayPointId = p1;
+		m_eventId = p2;
 		m_autoRetry = true;
-		m_useWorldRiftTicket = _1;
+		m_useWorldRiftTicket = p4;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -69,17 +69,17 @@ public class WayPointEventBattleFinishedNetTask : BattleFinishedNetTask
 		return false;
 	}
 
-	private void OnWayPointEventBattleFinishAck(int _1, int _1, int _1, List<int> _1, List<int> _1, List<BagItem> _1, List<BagItem> _1, List<BagItem> _1, ProFriendAidRewardInfo _1)
+	private void OnWayPointEventBattleFinishAck(int p1, int p2, int p3, List<int> p4, List<int> p5, List<BagItem> p6, List<BagItem> p7, List<BagItem> p8, ProFriendAidRewardInfo p9)
 	{
-		m_result = _1;
-		WayPointId = _1;
-		m_eventId = _1;
-		Achievements = _1;
-		TreasureBoxIds = _1;
-		Rewards = _1;
-		TreasureRewards = _1;
+		m_result = p1;
+		WayPointId = p2;
+		m_eventId = p3;
+		Achievements = p4;
+		TreasureBoxIds = p5;
+		Rewards = p6;
+		TreasureRewards = p7;
 		AchievementRewards = AchievementRewards;
-		FriendAidRewardInfo = _1;
+		FriendAidRewardInfo = p9;
 		Stop();
 	}
 }

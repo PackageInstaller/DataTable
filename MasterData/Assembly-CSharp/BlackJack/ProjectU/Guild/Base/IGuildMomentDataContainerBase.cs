@@ -5,17 +5,17 @@ namespace BlackJack.ProjectU.Guild.Base;
 
 public interface IGuildMomentDataContainerBase
 {
-	bool _0024odC(GuildMomentInfo _1);
+	bool _0024jeC(GuildMomentInfo p1);
 
-	GuildMomentInfo _0024OdC(ulong _1);
+	GuildMomentInfo _0024JeC(ulong p1);
 
-	bool _0024pdC(ulong _1);
+	bool _0024keC(ulong p1);
 
-	List<GuildMomentInfo> _0024PdC();
+	List<GuildMomentInfo> _0024KeC();
 
-	void _0024qdC();
+	void _0024leC();
 
-	void _0024QdC(ulong _1, string _1);
+	void _0024LeC(ulong p1, string p2);
 
-	void _0024rdC(ulong _1, string _1);
+	void _0024meC(ulong p1, string p2);
 }

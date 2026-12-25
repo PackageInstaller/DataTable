@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompChoose : IBattleCompBase
 {
-	bool _0024fFd(int _1, int _1, int _1);
+	bool _0024hGd(int p1, int p2, int p3);
 
-	void _0024FFd();
+	void _0024HGd();
 
-	bool _0024gFd();
+	bool _0024iGd();
 
-	bool _0024GFd(Func<int, int, bool> _1);
+	bool _0024IGd(Func<int, int, bool> p1);
 }

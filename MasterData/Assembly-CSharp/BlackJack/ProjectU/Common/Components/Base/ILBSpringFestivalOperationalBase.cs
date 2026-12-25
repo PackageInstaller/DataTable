@@ -4,21 +4,21 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ILBSpringFestivalOperationalBase : ILBOperationalActivityBase
 {
-	int _0024rje();
+	int _0024gKe();
 
-	int _0024Rje();
+	int _0024GKe();
 
-	int _0024sje();
+	int _0024hKe();
 
-	bool _0024Sje();
+	bool _0024HKe();
 
-	bool _0024tje(int _1);
+	bool _0024iKe(int p1);
 
-	List<int> _0024Tje();
+	List<int> _0024IKe();
 
-	int _0024uje();
+	int _0024jKe();
 
-	bool _0024Uje(out int _1);
+	bool _0024JKe(out int p1);
 
-	IEnumerable<int> _0024vje();
+	IEnumerable<int> _0024kKe();
 }

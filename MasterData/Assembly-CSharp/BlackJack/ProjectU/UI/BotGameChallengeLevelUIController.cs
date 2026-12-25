@@ -96,33 +96,33 @@ public class BotGameChallengeLevelUIController : UIControllerBase
 	}
 
 	[ConsoleMethod("botgamerank", "下注玩法挑战关卡排行", new string[] { "idx", "rank" })]
-	public static void RankChangeTest(int _1, int _1)
+	public static void RankChangeTest(int p1, int p2)
 	{
 		BotGameChallengeLevelUIController botGameChallengeLevelUIController = UnityEngine.Object.FindObjectsOfType<BotGameChallengeLevelUIController>(includeInactive: false).FirstOrDefault();
 		if (!(botGameChallengeLevelUIController == null))
 		{
 			BotGameChallengeRankItemUICtrl[] componentsInChildren = botGameChallengeLevelUIController.transform.GetComponentsInChildren<BotGameChallengeRankItemUICtrl>();
-			if (componentsInChildren.Length > _1)
+			if (componentsInChildren.Length > p1)
 			{
-				componentsInChildren[_1].UpdateRank(_1);
+				componentsInChildren[p1].UpdateRank(p2);
 			}
 		}
 	}
 
-	public void ShowUI(BotGameCompeteInfo _1, List<int> _1)
+	public void ShowUI(BotGameCompeteInfo p1, List<int> p2)
 	{
 		m_mainState.SetToUIStateExtra("Show");
-		FillInfo(_1, _1);
+		FillInfo(p1, p2);
 	}
 
-	public void FillInfo(BotGameCompeteInfo _1, List<int> _1)
+	public void FillInfo(BotGameCompeteInfo p1, List<int> p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		string key = GameStaticVar.gamePlayer._0024ojD();
-		_1.UserRanks.TryGetValue(key, out var value);
+		string key = GameStaticVar.gamePlayer._0024qkD();
+		p1.UserRanks.TryGetValue(key, out var value);
 		m_selfRankText.SetTextSafely(value);
 		m_rankState.SetToUIStateExtra(value switch
 		{
@@ -132,47 +132,47 @@ public class BotGameChallengeLevelUIController : UIControllerBase
 			1 => "one", 
 			_ => "NumSelf", 
 		});
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
 		m_selfScoreText.SetTextSafely(SoulAbyssUtility.FormatDamage(botGameGSEntryInfo.HisBattleScore));
-		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_BotGame_LevelChallenge, botGameGSEntryInfo.EntryId, out var _2);
+		GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_BotGame_LevelChallenge, botGameGSEntryInfo.EntryId, out var p3);
 		m_rankItemPool.Deactive();
-		for (int i = 0; i < _1.UserSummaries.Count; i++)
+		for (int i = 0; i < p1.UserSummaries.Count; i++)
 		{
 			int index = i;
-			string text = null;
-			KeyValuePair<string, UserSummary> keyValuePair = _1.UserSummaries.ElementAt(i);
-			_1.UserRanks.TryGetValue(keyValuePair.Key, out var value2);
-			_1.UserScores.TryGetValue(keyValuePair.Key, out var value3);
+			string p4 = null;
+			KeyValuePair<string, UserSummary> keyValuePair = p1.UserSummaries.ElementAt(i);
+			p1.UserRanks.TryGetValue(keyValuePair.Key, out var value2);
+			p1.UserScores.TryGetValue(keyValuePair.Key, out var value3);
 			BotGameChallengeRankItemUICtrl rankItemCtrl = m_rankItemPool.Allocate();
-			if ((_2 == null || !_2.Contains(index)) && index < m_completeTags.Count)
+			if ((p3 == null || !p3.Contains(index)) && index < m_completeTags.Count)
 			{
-				text = m_completeTags.get_Item(index);
+				p4 = m_completeTags.get_Item(index);
 			}
-			rankItemCtrl.FillInfo(value2, value3, keyValuePair.Value, text);
+			rankItemCtrl.FillInfo(value2, value3, keyValuePair.Value, p4);
 			rankItemCtrl.ActionOnItemClick = OnRankItemClick;
 			rankItemCtrl.ActionOnNameGroupClick = () =>
 			{
 				OnNameGroupClick(index, rankItemCtrl);
 			};
 		}
-		m_lowerGroupState.SetToUIStateExtra((_1.UserSummaries.Count == 0) ? "Empty" : "Normal");
-		m_nameGroupCtrl.UpdatePanel(_1);
+		m_lowerGroupState.SetToUIStateExtra((p1.UserSummaries.Count == 0) ? "Empty" : "Normal");
+		m_nameGroupCtrl.UpdatePanel(p2);
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		});
 	}
 
 	public void UpdateTime()
 	{
-		DateTime dateTime = GameStaticVar.gamePlayer._0024UkD()._0024ufb();
+		DateTime dateTime = GameStaticVar.gamePlayer._0024WlD()._0024agb();
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		if (dateTime > currServerTime)
 		{
@@ -180,26 +180,26 @@ public class BotGameChallengeLevelUIController : UIControllerBase
 		}
 		else
 		{
-			m_timeText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageEndTip));
+			m_timeText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleStageEndTip));
 		}
 	}
 
-	private void OnRankItemClick(UserSummary _1)
+	private void OnRankItemClick(UserSummary p1)
 	{
-		ActionOnRankItemClick?.Invoke(_1);
+		ActionOnRankItemClick?.Invoke(p1);
 	}
 
-	private void OnNameGroupClick(int _1, BotGameChallengeRankItemUICtrl _1)
+	private void OnNameGroupClick(int p1, BotGameChallengeRankItemUICtrl p2)
 	{
-		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
-		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_BotGame_LevelChallenge, botGameGSEntryInfo.EntryId, out var _2);
-		if (_2 == null)
+		BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
+		GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_BotGame_LevelChallenge, botGameGSEntryInfo.EntryId, out var p3);
+		if (p3 == null)
 		{
-			_2 = new List<int>();
+			p3 = new List<int>();
 		}
-		_2.AddUnique(_1);
-		GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_BotGame_LevelChallenge, botGameGSEntryInfo.EntryId, _2);
-		_1.ResetNameGroup(null, _1: true);
+		p3.AddUnique(p1);
+		GameStaticVar.gamePlayer._0024CAD(GameFunctionType.GameFunctionType_BotGame_LevelChallenge, botGameGSEntryInfo.EntryId, p3);
+		p2.ResetNameGroup(null, p2: true);
 	}
 
 	private void OnExplainBtnClick()

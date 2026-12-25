@@ -157,11 +157,11 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		SetButtonClickListener("m_pickUpBtn", OnAttackBtnClick);
 		SetButtonClickListener("m_talkBtn", OnAttackBtnClick);
 		SetButtonClickListener("m_reviewBtn", OnReviewBtnClick);
-		SetButtonLongPressingListener("leftArrow", delegate
+		SetButtonLongPressingListener("leftArrow", (UIControllerBase p1) =>
 		{
 			MovePlayerLeft();
 		});
-		SetButtonLongPressingListener("rightArrow", delegate
+		SetButtonLongPressingListener("rightArrow", (UIControllerBase p1) =>
 		{
 			MovePlayerRight();
 		});
@@ -193,12 +193,12 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		m_topCanvasGroup.blocksRaycasts = true;
 		m_BgCanvasGroup.blocksRaycasts = true;
 		m_bottomCanvasGroup.blocksRaycasts = true;
-		m_missionCompleteCtrl.SetActiveSafely(_1: false);
-		m_storyReviewCtrl.SetActiveSafely(_1: false);
-		m_rightTopStateCtrl.SetToUIStateExtra("ReviewButton", true);
+		m_missionCompleteCtrl.SetActiveSafely(p2: false);
+		m_storyReviewCtrl.SetActiveSafely(p2: false);
+		m_rightTopStateCtrl.SetToUIStateExtra("ReviewButton", p2: true);
 	}
 
-	public void RefreshView(bool _1 = true)
+	public void RefreshView(bool p1 = true)
 	{
 		UpdateMissions();
 		UpdateWaypoints();
@@ -214,38 +214,38 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		RefreshMissionUI();
 	}
 
-	public void ShowMissionComplete(ILBGamePlayerProcessingMissionBase _1, bool _1)
+	public void ShowMissionComplete(ILBGamePlayerProcessingMissionBase p1, bool p2)
 	{
 		m_topCanvasGroup.blocksRaycasts = false;
 		m_BgCanvasGroup.blocksRaycasts = false;
 		m_bottomCanvasGroup.blocksRaycasts = false;
-		m_missionCompleteCtrl.m_rootStateCtrl.SetToUIStateExtra("ShowCompleted", !_1, _1);
-		m_missionCompleteCtrl.RefreshView(_1);
+		m_missionCompleteCtrl.m_rootStateCtrl.SetToUIStateExtra("ShowCompleted", !p2, p2);
+		m_missionCompleteCtrl.RefreshView(p1);
 	}
 
-	public void CloseMissionComplete(bool _1)
+	public void CloseMissionComplete(bool p1)
 	{
 		m_topCanvasGroup.blocksRaycasts = true;
 		m_BgCanvasGroup.blocksRaycasts = true;
 		m_bottomCanvasGroup.blocksRaycasts = true;
-		m_missionCompleteCtrl.SetActiveSafely(_1: false);
+		m_missionCompleteCtrl.SetActiveSafely(p2: false);
 	}
 
-	public void ShowStoryReview(bool _1)
+	public void ShowStoryReview(bool p1)
 	{
 		m_topCanvasGroup.blocksRaycasts = false;
 		m_BgCanvasGroup.blocksRaycasts = false;
 		m_bottomCanvasGroup.blocksRaycasts = false;
-		m_storyReviewCtrl.m_rootStateCtrl.SetToUIStateExtra("Show", !_1, _1);
+		m_storyReviewCtrl.m_rootStateCtrl.SetToUIStateExtra("Show", !p1, p1);
 		m_storyReviewCtrl.RefreshView();
 	}
 
-	public void CloseStoryReview(bool _1)
+	public void CloseStoryReview(bool p1)
 	{
 		m_topCanvasGroup.blocksRaycasts = true;
 		m_BgCanvasGroup.blocksRaycasts = true;
 		m_bottomCanvasGroup.blocksRaycasts = true;
-		m_storyReviewCtrl.m_rootStateCtrl.SetToUIStateExtra("Close", !_1, _1);
+		m_storyReviewCtrl.m_rootStateCtrl.SetToUIStateExtra("Close", !p1, p1);
 	}
 
 	public void MovePlayerLeft()
@@ -263,11 +263,11 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		return m_currWaypointIndex < m_waypointDatas.Count - 1;
 	}
 
-	public TianDiZhanJiWaypointData GetWaypointData(int _1)
+	public TianDiZhanJiWaypointData GetWaypointData(int p1)
 	{
 		for (int i = 0; i < m_waypointDatas.Count; i++)
 		{
-			if (m_waypointDatas.get_Item(i).ID == _1)
+			if (m_waypointDatas.get_Item(i).ID == p1)
 			{
 				return m_waypointDatas.get_Item(i);
 			}
@@ -294,12 +294,12 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		return m_waypointDatas.get_Item(num);
 	}
 
-	public void CompleteWaypointEvent(int _1)
+	public void CompleteWaypointEvent(int p1)
 	{
-		OnCompleteWaypoint(_1);
+		OnCompleteWaypoint(p1);
 	}
 
-	public void DoTransfer(int _1)
+	public void DoTransfer(int p1)
 	{
 		UpdateWaypoints();
 		RefreshPlayBtn();
@@ -307,12 +307,12 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		RefreshGameView();
 	}
 
-	public void HandleMissionUpdate(ILBGamePlayerProcessingMissionBase _1)
+	public void HandleMissionUpdate(ILBGamePlayerProcessingMissionBase p1)
 	{
 		Debug.Log($"[TianDiZhanJi]TianDiZhanJiStoryUIController.HandleMissionUpdate  Start.");
-		if (!m_missionCompleteCtrl.m_blackBgBtn.gameObject.activeInHierarchy && _1 != null)
+		if (!m_missionCompleteCtrl.m_blackBgBtn.gameObject.activeInHierarchy && p1 != null)
 		{
-			ConfigDataMissionInfo configDataMissionInfo = _1._0024RHe();
+			ConfigDataMissionInfo configDataMissionInfo = p1._0024Gje();
 			if (configDataMissionInfo != null && configDataMissionInfo.MissionType == MissionType.MissionType_TianDiZhanJi && configDataMissionInfo.RelatedActivityId == TianDiZhanJiUtils.GetActivityId())
 			{
 				RefreshMission();
@@ -321,7 +321,7 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		}
 	}
 
-	private void OnPlayBtnClick(UIControllerBase _1)
+	private void OnPlayBtnClick(UIControllerBase p1)
 	{
 		TianDiZhanJiUtils.TryRemoveStoryRedPoint();
 		if (m_gameCtrl.isPlaying)
@@ -331,7 +331,7 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		if (m_isPlayerReady)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_TianDiZhanJiNeedCompleteEvent);
-			m_gameCtrl.FocusPlayer(_1: false, 0.2f);
+			m_gameCtrl.FocusPlayer(p1: false, 0.2f);
 			return;
 		}
 		TianDiZhanJiWaypointData nextWaypointData = GetNextWaypointData();
@@ -345,8 +345,8 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = (canInteractive ? 1 : 0);
-		m_gameCtrl.PlayPlayerMove(currWaypoint, nextWaypoint, num, () =>
+		int p2 = (canInteractive ? 1 : 0);
+		m_gameCtrl.PlayPlayerMove(currWaypoint, nextWaypoint, p2, () =>
 		{
 			m_isPlayerReady = true;
 			if (canInteractive)
@@ -366,22 +366,22 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		});
 	}
 
-	private void OnAttackBtnClick(UIControllerBase _1)
+	private void OnAttackBtnClick(UIControllerBase p1)
 	{
 		OnNpcInteractive(nextWaypoint);
 	}
 
-	private void OnNpcInteractive(int _1)
+	private void OnNpcInteractive(int p1)
 	{
-		if (_1 == nextWaypoint && m_isPlayerReady && EventOnNpcInteractive != null)
+		if (p1 == nextWaypoint && m_isPlayerReady && EventOnNpcInteractive != null)
 		{
 			EventOnNpcInteractive(nextWaypoint);
 		}
 	}
 
-	private void OnCompleteWaypoint(int _1)
+	private void OnCompleteWaypoint(int p1)
 	{
-		if (_1 != nextWaypoint)
+		if (p1 != nextWaypoint)
 		{
 			return;
 		}
@@ -395,7 +395,7 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 			{
 				m_waypointDatas.get_Item(num).state = TianDiZhanJiWaypointState.Completed;
 			}
-			if (m_endWaypoint == _1)
+			if (m_endWaypoint == p1)
 			{
 				UpdateWaypoints();
 				m_gameCtrl.LoadPlayer(m_currPlayerName, currWaypoint);
@@ -418,29 +418,29 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		RefreshAttackBtn();
 	}
 
-	private void OnReviewBtnClick(UIControllerBase _1)
+	private void OnReviewBtnClick(UIControllerBase p1)
 	{
-		ShowStoryReview(_1: true);
+		ShowStoryReview(p1: true);
 	}
 
-	private void OnReviewStory(int _1)
+	private void OnReviewStory(int p1)
 	{
-		CloseStoryReview(_1: true);
+		CloseStoryReview(p1: true);
 		if (EventOnReview != null)
 		{
-			EventOnReview(_1);
+			EventOnReview(p1);
 		}
 	}
 
-	private void OnMissionCompleteCloseBtnClick(ILBGamePlayerProcessingMissionBase _1)
+	private void OnMissionCompleteCloseBtnClick(ILBGamePlayerProcessingMissionBase p1)
 	{
-		CloseMissionComplete(_1: true);
+		CloseMissionComplete(p1: true);
 		RefreshMission();
 	}
 
-	private void OnStoryReviewCloseBtnClick(UIControllerBase _1)
+	private void OnStoryReviewCloseBtnClick(UIControllerBase p1)
 	{
-		CloseStoryReview(_1: true);
+		CloseStoryReview(p1: true);
 	}
 
 	private void RefreshPlayBtn()
@@ -464,42 +464,42 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		{
 			if (nextWaypointData.waypointType == TianDiZhanJiWaypointType.Battle)
 			{
-				m_attackBtnStateCtrl.SetToUIStateExtra("AttackButton", false, false);
-				m_btnEnergyGroup.SetActiveSafely(_1: true);
+				m_attackBtnStateCtrl.SetToUIStateExtra("AttackButton", p2: false, p3: false);
+				m_btnEnergyGroup.SetActiveSafely(p2: true);
 				m_energyTxt.text = GetEnergyCost(nextWaypointData.ID).ToString();
 			}
 			else if (nextWaypointData.waypointType == TianDiZhanJiWaypointType.Dialog)
 			{
-				m_attackBtnStateCtrl.SetToUIStateExtra("ConversationButton", false, false);
-				m_btnEnergyGroup.SetActiveSafely(_1: false);
+				m_attackBtnStateCtrl.SetToUIStateExtra("ConversationButton", p2: false, p3: false);
+				m_btnEnergyGroup.SetActiveSafely(p2: false);
 			}
 			else if (nextWaypointData.waypointType == TianDiZhanJiWaypointType.TreasureBox)
 			{
-				m_attackBtnStateCtrl.SetToUIStateExtra("PickupButton", false, false);
-				m_btnEnergyGroup.SetActiveSafely(_1: false);
+				m_attackBtnStateCtrl.SetToUIStateExtra("PickupButton", p2: false, p3: false);
+				m_btnEnergyGroup.SetActiveSafely(p2: false);
 			}
 			else if (nextWaypointData.waypointType == TianDiZhanJiWaypointType.None || nextWaypointData.waypointType == TianDiZhanJiWaypointType.Transfer)
 			{
-				m_attackBtnStateCtrl.SetActiveSafely(_1: false);
+				m_attackBtnStateCtrl.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				m_attackBtnStateCtrl.SetToUIStateExtra("ConversationButton", false, false);
-				m_btnEnergyGroup.SetActiveSafely(_1: false);
+				m_attackBtnStateCtrl.SetToUIStateExtra("ConversationButton", p2: false, p3: false);
+				m_btnEnergyGroup.SetActiveSafely(p2: false);
 			}
 		}
 		else
 		{
-			m_attackBtnStateCtrl.SetToUIStateExtra("ConversationButton", false, false);
-			m_btnEnergyGroup.SetActiveSafely(_1: false);
+			m_attackBtnStateCtrl.SetToUIStateExtra("ConversationButton", p2: false, p3: false);
+			m_btnEnergyGroup.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void RefreshMissionUI(bool _1 = true)
+	private void RefreshMissionUI(bool p1 = true)
 	{
-		m_bottomCenterStateCtrl.SetToUIStateExtra("Show", false, false);
-		m_missionTabStateCtrl.SetToUIStateExtra("Selected", true, false);
-		m_missionPrefabObj.SetActiveSafely(_1: false);
+		m_bottomCenterStateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
+		m_missionTabStateCtrl.SetToUIStateExtra("Selected", p2: true, p3: false);
+		m_missionPrefabObj.SetActiveSafely(p2: false);
 		if (m_missionItemCtrls.Count < m_missionDatas.Count)
 		{
 			int num = m_missionDatas.Count - m_missionRoot.childCount;
@@ -527,13 +527,13 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 				m_missionItemCtrls.get_Item(k).RefreshView(m_missionDatas.get_Item(k));
 			}
 		}
-		if (_1)
+		if (p1)
 		{
 			m_missionScrollView.verticalNormalizedPosition = 1f;
 		}
-		bool flag = m_missionDatas.Count < 1;
-		m_missionCompleteGroup.SetActiveSafely(flag);
-		if (m_missionDatas.Count > 0 && m_missionDatas.get_Item(0)._0024tHe() && EventOnGetMissionReward != null)
+		bool p2 = m_missionDatas.Count < 1;
+		m_missionCompleteGroup.SetActiveSafely(p2);
+		if (m_missionDatas.Count > 0 && m_missionDatas.get_Item(0)._0024ije() && EventOnGetMissionReward != null)
 		{
 			EventOnGetMissionReward(m_missionDatas.get_Item(0));
 		}
@@ -545,19 +545,19 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		m_gameCtrl.ChangeScene(GetSceneName(m_currScene));
 		m_gameCtrl.LoadPlayer(m_currPlayerName, currWaypoint);
 		m_gameCtrl.LoadAllNpc(m_waypointDatas);
-		m_gameCtrl.FocusPlayer(_1: false, 0.4f);
+		m_gameCtrl.FocusPlayer(p1: false, 0.4f);
 	}
 
 	private void UpdateMissions()
 	{
 		int activityId = TianDiZhanJiUtils.GetActivityId();
 		m_missionDatas.Clear();
-		foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024KxD())
+		foreach (ILBGamePlayerProcessingMissionBase item in playerContext.GamePlayer._0024MyD())
 		{
-			ConfigDataMissionInfo configDataMissionInfo = item._0024RHe();
-			if (configDataMissionInfo != null && configDataMissionInfo.MissionType == MissionType.MissionType_TianDiZhanJi && configDataMissionInfo.RelatedActivityId == activityId && (item._0024tHe() || !configDataMissionInfo.IsClientHide))
+			ConfigDataMissionInfo configDataMissionInfo = item._0024Gje();
+			if (configDataMissionInfo != null && configDataMissionInfo.MissionType == MissionType.MissionType_TianDiZhanJi && configDataMissionInfo.RelatedActivityId == activityId && (item._0024ije() || !configDataMissionInfo.IsClientHide))
 			{
-				if (item._0024tHe())
+				if (item._0024ije())
 				{
 					m_missionDatas.Clear();
 					m_missionDatas.Add(item);
@@ -569,9 +569,9 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		m_missionDatas.Sort(MissionCompare);
 	}
 
-	private int MissionCompare(ILBGamePlayerProcessingMissionBase _1, ILBGamePlayerProcessingMissionBase _1)
+	private int MissionCompare(ILBGamePlayerProcessingMissionBase p1, ILBGamePlayerProcessingMissionBase p2)
 	{
-		return _1._0024RHe().SortId - _1._0024RHe().SortId;
+		return p1._0024Gje().SortId - p2._0024Gje().SortId;
 	}
 
 	private void UpdateWaypoints()
@@ -596,7 +596,7 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		m_endWaypoint = configDataUnrealSeaSetting.EndID;
 		int num = -1;
 		int num2 = -1;
-		for (int i = configDataUnrealSeaSetting.StartID; i <= configDataUnrealSeaSetting.EndID && playerContext.GamePlayer._0024OzD(i); i++)
+		for (int i = configDataUnrealSeaSetting.StartID; i <= configDataUnrealSeaSetting.EndID && playerContext.GamePlayer._0024Qae(i); i++)
 		{
 			num = i;
 		}
@@ -629,7 +629,7 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 			m_waypointDatas.Clear();
 			return;
 		}
-		int  = 0;
+		int p = 0;
 		int num3 = num2;
 		int num4 = num2;
 		for (int num5 = num; num5 >= configDataUnrealSeaSetting.StartID; num5--)
@@ -650,18 +650,18 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 			}
 			num4 = j;
 		}
-		AddWaypointData(configDataTianDiZhanJiScene.EntryPointID, 0, ref );
+		AddWaypointData(configDataTianDiZhanJiScene.EntryPointID, 0, ref p);
 		for (int k = num3; k <= num4; k++)
 		{
-			AddWaypointData(k, 1, ref );
+			AddWaypointData(k, 1, ref p);
 		}
 		if (configDataTianDiZhanJiScene.EndPointID > 0 && num4 != configDataUnrealSeaSetting.EndID)
 		{
-			AddWaypointData(configDataTianDiZhanJiScene.EndPointID, 2, ref );
+			AddWaypointData(configDataTianDiZhanJiScene.EndPointID, 2, ref p);
 		}
-		if (m_waypointDatas.Count > )
+		if (m_waypointDatas.Count > p)
 		{
-			m_waypointDatas.RemoveRange(, m_waypointDatas.Count - );
+			m_waypointDatas.RemoveRange(p, m_waypointDatas.Count - p);
 		}
 		if (num == -1)
 		{
@@ -677,17 +677,17 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		}
 	}
 
-	private void AddWaypointData(int _1, int _1, ref int _1)
+	private void AddWaypointData(int p1, int p2, ref int p3)
 	{
-		if (_1 >= m_waypointDatas.Count)
+		if (p3 >= m_waypointDatas.Count)
 		{
 			m_waypointDatas.Add(new TianDiZhanJiWaypointData());
 		}
-		ConfigDataTianDiZhanJiWaypoint configDataTianDiZhanJiWaypoint = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiWaypoint(_1);
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
-		TianDiZhanJiWaypointData tianDiZhanJiWaypointData = m_waypointDatas.get_Item(_1);
-		tianDiZhanJiWaypointData.ID = _1;
-		tianDiZhanJiWaypointData.waypointType = GetWaypointType(_1, configDataTianDiZhanJiWaypoint, configDataUnrealSeaInfo);
+		ConfigDataTianDiZhanJiWaypoint configDataTianDiZhanJiWaypoint = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiWaypoint(p1);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p1);
+		TianDiZhanJiWaypointData tianDiZhanJiWaypointData = m_waypointDatas.get_Item(p3);
+		tianDiZhanJiWaypointData.ID = p1;
+		tianDiZhanJiWaypointData.waypointType = GetWaypointType(p2, configDataTianDiZhanJiWaypoint, configDataUnrealSeaInfo);
 		tianDiZhanJiWaypointData.npcName = ((configDataTianDiZhanJiWaypoint != null) ? configDataTianDiZhanJiWaypoint.Npc : string.Empty);
 		if (tianDiZhanJiWaypointData.waypointType == TianDiZhanJiWaypointType.None || tianDiZhanJiWaypointData.waypointType == TianDiZhanJiWaypointType.Transfer)
 		{
@@ -695,24 +695,24 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		}
 		else
 		{
-			tianDiZhanJiWaypointData.state = (playerContext.GamePlayer._0024OzD(tianDiZhanJiWaypointData.ID) ? TianDiZhanJiWaypointState.Completed : TianDiZhanJiWaypointState.Incomplete);
+			tianDiZhanJiWaypointData.state = (playerContext.GamePlayer._0024Qae(tianDiZhanJiWaypointData.ID) ? TianDiZhanJiWaypointState.Completed : TianDiZhanJiWaypointState.Incomplete);
 		}
-		_1++;
+		p3++;
 	}
 
-	private TianDiZhanJiWaypointType GetWaypointType(int _1, ConfigDataTianDiZhanJiWaypoint _1, ConfigDataUnrealSeaInfo _1)
+	private TianDiZhanJiWaypointType GetWaypointType(int p1, ConfigDataTianDiZhanJiWaypoint p2, ConfigDataUnrealSeaInfo p3)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			0 => TianDiZhanJiWaypointType.None, 
 			2 => TianDiZhanJiWaypointType.Transfer, 
-			_ => TianDiZhanJiUtils.GetStoryWaypointType4UI(_1), 
+			_ => TianDiZhanJiUtils.GetStoryWaypointType4UI(p3), 
 		};
 	}
 
-	private string GetSceneName(int _1)
+	private string GetSceneName(int p1)
 	{
-		ConfigDataTianDiZhanJiScene configDataTianDiZhanJiScene = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiScene(_1);
+		ConfigDataTianDiZhanJiScene configDataTianDiZhanJiScene = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiScene(p1);
 		if (configDataTianDiZhanJiScene != null)
 		{
 			return configDataTianDiZhanJiScene.Prefab;
@@ -720,9 +720,9 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		return string.Empty;
 	}
 
-	private int GetEnergyCost(int _1)
+	private int GetEnergyCost(int p1)
 	{
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p1);
 		if (configDataUnrealSeaInfo == null)
 		{
 			return 0;
@@ -737,7 +737,7 @@ public class TianDiZhanJiStoryUIController : UIControllerBase
 		{
 			return 0;
 		}
-		if (!playerContext.GamePlayer._0024ozD(configDataUnrealSeaLevelInfo.ID))
+		if (!playerContext.GamePlayer._0024qae(configDataUnrealSeaLevelInfo.ID))
 		{
 			return configDataUnrealSeaLevelInfo.FirstEnergySuccess;
 		}

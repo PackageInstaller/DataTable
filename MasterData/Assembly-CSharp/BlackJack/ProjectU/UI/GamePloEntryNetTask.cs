@@ -11,9 +11,9 @@ internal class GamePloEntryNetTask : NetWorkTaskBase<GamePloEntryNetTask>
 
 	public List<StorySummaryItemOfClientInfo> StorySummaryItemOfClientInfos { get; private set; }
 
-	public GamePloEntryNetTask(int _1)
+	public GamePloEntryNetTask(int p1)
 	{
-		EntryId = _1;
+		EntryId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -37,10 +37,10 @@ internal class GamePloEntryNetTask : NetWorkTaskBase<GamePloEntryNetTask>
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendStorySummaryItemDataReq(EntryId);
 	}
 
-	private void OnStorySummaryItemDataAck(int _1, List<StorySummaryItemOfClientInfo> _1)
+	private void OnStorySummaryItemDataAck(int p1, List<StorySummaryItemOfClientInfo> p2)
 	{
-		Result = _1;
-		StorySummaryItemOfClientInfos = _1;
+		Result = p1;
+		StorySummaryItemOfClientInfos = p2;
 		OnTransactionComplete();
 	}
 }

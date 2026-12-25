@@ -70,26 +70,26 @@ public class FlopGameMissionCard : UIControllerBase
 		}
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[FlopGameMissionCard] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[FlopGameMissionCard] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[FlopGameMissionCard] {_1}");
+			Debug.Log($"[FlopGameMissionCard] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[FlopGameMissionCard] {_1}");
+		Debug.LogWarning($"[FlopGameMissionCard] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[FlopGameMissionCard] {_1}");
+		Debug.LogError($"[FlopGameMissionCard] {p1}");
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -135,27 +135,27 @@ public class FlopGameMissionCard : UIControllerBase
 		}
 	}
 
-	public void Inflate(int _1)
+	public void Inflate(int p1)
 	{
-		MissionConfigId = _1;
+		MissionConfigId = p1;
 		InflateInternal();
 	}
 
 	private void InflateInternal()
 	{
 		ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(MissionConfigId);
-		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = PlayerContext.GamePlayer._0024mxD(MissionConfigId);
-		SetTitle(ConfigDataUtils._0024MGb(configDataMissionInfo.TitleStrKey));
-		SetDescription(ConfigDataUtils._0024MGb(configDataMissionInfo.DescStrKey));
-		int num = configDataMissionInfo._0024tjb(0);
+		ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = PlayerContext.GamePlayer._0024oyD(MissionConfigId);
+		SetTitle(ConfigDataUtils._0024Shb(configDataMissionInfo.TitleStrKey));
+		SetDescription(ConfigDataUtils._0024Shb(configDataMissionInfo.DescStrKey));
+		int num = configDataMissionInfo._0024zJb(0);
 		int num2 = 0;
 		GetRewardState getRewardButtonState;
 		if (iLBGamePlayerProcessingMissionBase != null)
 		{
-			getRewardButtonState = ((!iLBGamePlayerProcessingMissionBase._0024tHe()) ? GetRewardState.DisableGet : GetRewardState.EnableGet);
-			num2 = iLBGamePlayerProcessingMissionBase._0024THe();
+			getRewardButtonState = ((!iLBGamePlayerProcessingMissionBase._0024ije()) ? GetRewardState.DisableGet : GetRewardState.EnableGet);
+			num2 = iLBGamePlayerProcessingMissionBase._0024Ije();
 		}
-		else if (PlayerContext.GamePlayer._0024rxD(MissionConfigId))
+		else if (PlayerContext.GamePlayer._0024tyD(MissionConfigId))
 		{
 			getRewardButtonState = GetRewardState.AlreadyGot;
 			num2 = num;
@@ -167,90 +167,90 @@ public class FlopGameMissionCard : UIControllerBase
 		SetGetRewardButtonState(getRewardButtonState);
 		SetProgressBar((num > 0) ? (1f * (float)num2 / (float)num) : 1f);
 		SetProgressNumber(num2, num);
-		int num3 = PlayerContext.GamePlayer._0024SXD(MissionConfigId);
-		FillRewardItems(num3);
+		int p = PlayerContext.GamePlayer._0024UYD(MissionConfigId);
+		FillRewardItems(p);
 	}
 
-	public void SetActive(bool _1)
+	public void SetActive(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
-		if (!_1)
+		gameObject.SetActiveSafely(p1);
+		if (!p1)
 		{
 			MissionConfigId = -1;
 			SetGetRewardButtonClickListener(null);
 		}
 	}
 
-	public void SetTitle(string _1)
+	public void SetTitle(string p1)
 	{
-		m_txtTitle.SetTextSafely(_1);
+		m_txtTitle.SetTextSafely(p1);
 	}
 
-	public void SetDescription(string _1)
+	public void SetDescription(string p1)
 	{
-		m_txtDesc.SetTextSafely(_1);
+		m_txtDesc.SetTextSafely(p1);
 	}
 
-	public void SetProgressBar(float _1)
+	public void SetProgressBar(float p1)
 	{
-		m_imgProcessBar.SetFillAmountSafely(Mathf.Clamp01(_1));
+		m_imgProcessBar.SetFillAmountSafely(Mathf.Clamp01(p1));
 	}
 
-	public void SetProgressNumber(int _1, int _1)
+	public void SetProgressNumber(int p1, int p2)
 	{
 		m_txtProgressNumber.supportRichText = true;
-		SetProgressNumber($"<size=40><color=#F19149>{_1}</color></size>/{_1}");
+		SetProgressNumber($"<size=40><color=#F19149>{p1}</color></size>/{p2}");
 	}
 
-	public void SetProgressNumber(string _1)
+	public void SetProgressNumber(string p1)
 	{
-		m_txtProgressNumber.SetTextSafely(_1);
+		m_txtProgressNumber.SetTextSafely(p1);
 	}
 
-	public void SetGetRewardButtonClickListener(Action<UIControllerBase> _1)
+	public void SetGetRewardButtonClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btnGetReward", _1);
+		SetButtonClickListener("m_btnGetReward", p1);
 	}
 
-	public void SetGetRewardButtonState(GetRewardState _1)
+	public void SetGetRewardButtonState(GetRewardState p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case GetRewardState.DisableGet:
 			m_btnGetRewardStateCtrl.SetToUIStateExtra("Grey");
-			m_btnGetRewardStateCtrl.SetActiveSafely(_1: true);
-			m_alreadyGotReward.SetActiveSafely(_1: false);
+			m_btnGetRewardStateCtrl.SetActiveSafely(p2: true);
+			m_alreadyGotReward.SetActiveSafely(p2: false);
 			break;
 		case GetRewardState.EnableGet:
 			m_btnGetRewardStateCtrl.SetToUIStateExtra("Normal");
-			m_btnGetRewardStateCtrl.SetActiveSafely(_1: true);
-			m_alreadyGotReward.SetActiveSafely(_1: false);
+			m_btnGetRewardStateCtrl.SetActiveSafely(p2: true);
+			m_alreadyGotReward.SetActiveSafely(p2: false);
 			break;
 		case GetRewardState.AlreadyGot:
 			m_btnGetRewardStateCtrl.SetToUIStateExtra("Grey");
-			m_btnGetRewardStateCtrl.SetActiveSafely(_1: false);
-			m_alreadyGotReward.SetActiveSafely(_1: true);
+			m_btnGetRewardStateCtrl.SetActiveSafely(p2: false);
+			m_alreadyGotReward.SetActiveSafely(p2: true);
 			break;
 		}
 	}
 
-	public void FillRewardItems(int _1)
+	public void FillRewardItems(int p1)
 	{
-		List<BagItem> _2 = null;
-		if (_1 != 0)
+		List<BagItem> p2 = null;
+		if (p1 != 0)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(_1, out _2);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(p1, out p2);
 		}
-		int num = _2?.Count ?? 0;
+		int num = p2?.Count ?? 0;
 		for (int i = 0; i < num && i < m_rewardItemDummyPoints.Count; i++)
 		{
-			BagItem bagItem = _2.get_Item(i);
+			BagItem bagItem = p2.get_Item(i);
 			bool flag = !m_rewardItems.IsIndexValid(i);
 			RectTransform rectTransform = m_rewardItemDummyPoints.get_Item(i);
 			CommonItemIconUIController commonItemIconUIController;
 			if (flag)
 			{
-				commonItemIconUIController = CommonItemIconUIController.CreateItemIcon(rectTransform, bagItem, true, true);
+				commonItemIconUIController = CommonItemIconUIController.CreateItemIcon(rectTransform, bagItem, p3: true, p4: true);
 				m_rewardItems.Add(commonItemIconUIController);
 			}
 			else

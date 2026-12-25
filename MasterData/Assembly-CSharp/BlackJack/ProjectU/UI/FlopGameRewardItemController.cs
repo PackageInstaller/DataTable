@@ -16,9 +16,9 @@ public class FlopGameRewardItemController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_text;
 
-	public void ShowItem(BagItem _1)
+	public void ShowItem(BagItem p1)
 	{
-		m_itemCtrl.SetItemInfo(_1);
+		m_itemCtrl.SetItemInfo(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()

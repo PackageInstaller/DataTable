@@ -9,28 +9,28 @@ public class GuildMemberExpeditionTeamInfo
 
 	private Dictionary<int, int> _0024aF = new Dictionary<int, int>();
 
-	public void _0024ZG(GuildExpeditionTeamInfo _1)
+	public void _0024ZG(GuildExpeditionTeamInfo p1)
 	{
-		_0024Zf.Add(_1);
+		_0024Zf.Add(p1);
 		int value = _0024Zf.Count - 1;
-		foreach (int charId in _1.CharIds)
+		foreach (int charId in p1.CharIds)
 		{
 			_0024aF.Add(charId, value);
 		}
 	}
 
-	public GuildExpeditionTeamInfo _0024ah(int _1)
+	public GuildExpeditionTeamInfo _0024ah(int p1)
 	{
-		if (0 <= _1 && _1 < _0024Zf.Count)
+		if (0 <= p1 && p1 < _0024Zf.Count)
 		{
-			return _0024Zf.get_Item(_1);
+			return _0024Zf.get_Item(p1);
 		}
 		return null;
 	}
 
-	public GuildExpeditionTeamInfo _0024Ah(int _1)
+	public GuildExpeditionTeamInfo _0024Ah(int p1)
 	{
-		if (_0024aF.TryGetValue(_1, out var value) && 0 <= value && value < _0024Zf.Count)
+		if (_0024aF.TryGetValue(p1, out var value) && 0 <= value && value < _0024Zf.Count)
 		{
 			return _0024Zf.get_Item(value);
 		}
@@ -45,32 +45,32 @@ public class GuildMemberExpeditionTeamInfo
 		}
 	}
 
-	public void _0024Bh(int _1, List<int> _1)
+	public void _0024Bh(int p1, List<int> p2)
 	{
-		if (_1 < 0)
+		if (p1 < 0)
 		{
 			return;
 		}
-		_0024dh(_1 + 1, _1: false);
-		GuildExpeditionTeamInfo guildExpeditionTeamInfo = _0024Zf.get_Item(_1);
+		_0024dh(p1 + 1, p2: false);
+		GuildExpeditionTeamInfo guildExpeditionTeamInfo = _0024Zf.get_Item(p1);
 		foreach (int charId in guildExpeditionTeamInfo.CharIds)
 		{
 			_0024aF.Remove(charId);
 		}
 		guildExpeditionTeamInfo.CharIds.Clear();
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
 			_0024eh(item);
 			guildExpeditionTeamInfo.CharIds.Add(item);
-			_0024aF.set_Item(item, _1);
+			_0024aF.set_Item(item, p1);
 		}
 	}
 
-	public void _0024ch(int _1, bool _1)
+	public void _0024ch(int p1, bool p2)
 	{
-		if (0 <= _1 && _1 < _0024Zf.Count)
+		if (0 <= p1 && p1 < _0024Zf.Count)
 		{
-			_0024Zf.get_Item(_1).ColdState = _1;
+			_0024Zf.get_Item(p1).ColdState = p2;
 		}
 	}
 
@@ -82,12 +82,12 @@ public class GuildMemberExpeditionTeamInfo
 		}
 	}
 
-	public void _0024dh(int _1, bool _1)
+	public void _0024dh(int p1, bool p2)
 	{
-		while (_0024Zf.Count < _1)
+		while (_0024Zf.Count < p1)
 		{
 			GuildExpeditionTeamInfo guildExpeditionTeamInfo = new GuildExpeditionTeamInfo();
-			guildExpeditionTeamInfo.ColdState = _1;
+			guildExpeditionTeamInfo.ColdState = p2;
 			_0024Zf.Add(guildExpeditionTeamInfo);
 		}
 	}
@@ -98,8 +98,8 @@ public class GuildMemberExpeditionTeamInfo
 		_0024aF.Clear();
 	}
 
-	private void _0024eh(int _1)
+	private void _0024eh(int p1)
 	{
-		_0024Ah(_1)?.CharIds.Remove(_1);
+		_0024Ah(p1)?.CharIds.Remove(p1);
 	}
 }

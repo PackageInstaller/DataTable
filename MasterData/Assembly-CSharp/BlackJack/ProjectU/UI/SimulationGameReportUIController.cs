@@ -83,20 +83,20 @@ public sealed class SimulationGameReportUIController : UIControllerBase
 
 	private GameObjectPool<SimulationGameReportNewTuneTitleItemUIController> m_newTitleItemPool = new GameObjectPool<SimulationGameReportNewTuneTitleItemUIController>();
 
-	public UIProcess CreateShowPanelState(bool _1)
+	public UIProcess CreateShowPanelState(bool p1)
 	{
 		m_isDisplayLevelUp = false;
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateReportDisplay(SimulationGameOperateInfo _1, SimulationGameInfo _1, int _1)
+	public void UpdateReportDisplay(SimulationGameOperateInfo p1, SimulationGameInfo p2, int p3)
 	{
-		if (_1 != null && _1 != null)
+		if (p1 != null && p2 != null)
 		{
-			m_operateInfo = _1;
-			m_gameInfo = _1;
-			m_oldFameId = _1;
+			m_operateInfo = p1;
+			m_gameInfo = p2;
+			m_oldFameId = p3;
 			UpdateDayText();
 			UpdateFameLevelInfo();
 			UpdateIncomeInfo();
@@ -105,10 +105,10 @@ public sealed class SimulationGameReportUIController : UIControllerBase
 		}
 	}
 
-	public void ShowRelatedFx(bool _1 = false)
+	public void ShowRelatedFx(bool p1 = false)
 	{
 		UpdateSpine();
-		if (_1 && CanLevelUp())
+		if (p1 && CanLevelUp())
 		{
 			m_levelUpFx?.SetToUIStateExtra("Show");
 		}
@@ -159,12 +159,12 @@ public sealed class SimulationGameReportUIController : UIControllerBase
 
 	private void UpdateSpine()
 	{
-		m_spineWrap.Play("NormaleIdle_Show", 0.2f, _1: false, OnAnimationEnd);
+		m_spineWrap.Play("NormaleIdle_Show", 0.2f, p3: false, OnAnimationEnd);
 	}
 
 	private void OnAnimationEnd()
 	{
-		m_spineWrap.Play("NormaleIdle1", 0.2f, true);
+		m_spineWrap.Play("NormaleIdle1", 0.2f, p3: true);
 	}
 
 	private void UpdateDayText()
@@ -221,12 +221,12 @@ public sealed class SimulationGameReportUIController : UIControllerBase
 		{
 			m_beforeLevel.SetTextSafely($"{configDataSimulationGameFameInfo.Level}");
 		}
-		int num = m_oldFameId;
+		int p = m_oldFameId;
 		if (CanLevelUp())
 		{
-			num = m_operateInfo.ToFameInfo;
+			p = m_operateInfo.ToFameInfo;
 		}
-		ConfigDataSimulationGameFameInfo configDataSimulationGameFameInfo2 = ConfigDataLoader.Instance.GetConfigDataSimulationGameFameInfo(num);
+		ConfigDataSimulationGameFameInfo configDataSimulationGameFameInfo2 = ConfigDataLoader.Instance.GetConfigDataSimulationGameFameInfo(p);
 		if (configDataSimulationGameFameInfo2 != null)
 		{
 			m_afterLevel.SetTextSafely($"{configDataSimulationGameFameInfo2.Level}");
@@ -247,11 +247,11 @@ public sealed class SimulationGameReportUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_giftItemPool.Setup(m_giftItem, m_giftRoot);
-		m_giftItem.SetActiveSafely(_1: false);
+		m_giftItem.SetActiveSafely(p2: false);
 		m_newActorItemPool.Setup(m_actorItem, m_actorRoot);
-		m_actorItem.SetActiveSafely(_1: false);
+		m_actorItem.SetActiveSafely(p2: false);
 		m_newTitleItemPool.Setup(m_titleItem, m_titleRoot);
-		m_titleItem.SetActiveSafely(_1: false);
+		m_titleItem.SetActiveSafely(p2: false);
 		m_spineWrap.InitSpine(m_spineCat);
 	}
 }

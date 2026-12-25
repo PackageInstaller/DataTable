@@ -44,13 +44,13 @@ public sealed class DreamSealLevelItemCtrl : UIControllerBase
 		}
 	}
 
-	public void ShowLevel(ConfigDataHalloweenLevelGroup _1, ConfigDataHalloweenLevel _1)
+	public void ShowLevel(ConfigDataHalloweenLevelGroup p1, ConfigDataHalloweenLevel p2)
 	{
-		if (PlayerContext.GamePlayer._0024uxd().Contains(_1.ID))
+		if (PlayerContext.GamePlayer._0024wyd().Contains(p2.ID))
 		{
 			m_uiStateCtrl.SetToUIStateExtra("BurnOut");
 		}
-		else if (PlayerContext.GamePlayer._0024Qtd(_1.NeedItemId, ItemType.ItemType_Material) <= 0)
+		else if (PlayerContext.GamePlayer._0024Sud(p2.NeedItemId, ItemType.ItemType_Material) <= 0)
 		{
 			m_uiStateCtrl.SetToUIStateExtra("Gray");
 		}
@@ -58,8 +58,8 @@ public sealed class DreamSealLevelItemCtrl : UIControllerBase
 		{
 			m_uiStateCtrl.SetToUIStateExtra("Yellow");
 		}
-		m_Imageicon.sprite = AssetUtility.GetSprite(_1.Icon);
-		m_txtTitleName.text = _1.Name;
-		m_txtTagName.text = _1.LevelTag;
+		m_Imageicon.sprite = AssetUtility.GetSprite(p2.Icon);
+		m_txtTitleName.text = p1.Name;
+		m_txtTagName.text = p2.LevelTag;
 	}
 }

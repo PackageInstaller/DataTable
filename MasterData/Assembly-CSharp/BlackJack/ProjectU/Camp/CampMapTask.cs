@@ -25,7 +25,7 @@ using UnityEngine.UI;
 
 namespace BlackJack.ProjectU.Camp;
 
-public class CampMapTask(string _1) : MapSceneTaskBase(_1)
+public class CampMapTask(string p1) : MapSceneTaskBase(p1)
 {
 	private bool m_bEnterFadingFinish;
 
@@ -171,13 +171,13 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 	{
 		get
 		{
-			if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_DailyMission, _1: false))
+			if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_DailyMission, p2: false))
 			{
 				return false;
 			}
-			foreach (ILBGamePlayerProcessingMissionBase item in GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024KxD())
+			foreach (ILBGamePlayerProcessingMissionBase item in GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>().GamePlayer._0024MyD())
 			{
-				if (item != null && (item._0024SHe() == 1001 || item._0024SHe() == 1002 || item._0024SHe() == 1003) && item._0024tHe())
+				if (item != null && (item._0024Hje() == 1001 || item._0024Hje() == 1002 || item._0024Hje() == 1003) && item._0024ije())
 				{
 					return true;
 				}
@@ -232,9 +232,9 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 
 	public Camera CampCamera { get; private set; }
 
-	public static CampMapTask StartTask(int _1, Func<bool> _1 = null)
+	public static CampMapTask StartTask(int p1, Func<bool> p2 = null)
 	{
-		ConfigDataCampInfo configDataCampInfo = ConfigDataLoader.Instance.GetConfigDataCampInfo(_1);
+		ConfigDataCampInfo configDataCampInfo = ConfigDataLoader.Instance.GetConfigDataCampInfo(p1);
 		if (mInstance == null)
 		{
 			if (configDataCampInfo == null)
@@ -257,14 +257,14 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			}
 			mInstance.Resume();
 		}
-		mInstance.OnEnterEnd = _1;
-		Singleton<ProjectUGameStateMachine>.Instance._0024gOb(ProjectUGameStateMachine.E_GAMESTATE.E_CAMP);
+		mInstance.OnEnterEnd = p2;
+		Singleton<ProjectUGameStateMachine>.Instance._0024Npb(ProjectUGameStateMachine.E_GAMESTATE.E_CAMP);
 		return mInstance;
 	}
 
-	public static CampMapTask ResumeMapTask(int _1, Func<bool> _1 = null)
+	public static CampMapTask ResumeMapTask(int p1, Func<bool> p2 = null)
 	{
-		ConfigDataCampInfo configDataCampInfo = ConfigDataLoader.Instance.GetConfigDataCampInfo(_1);
+		ConfigDataCampInfo configDataCampInfo = ConfigDataLoader.Instance.GetConfigDataCampInfo(p1);
 		if (mInstance != null)
 		{
 			if (configDataCampInfo == null)
@@ -276,8 +276,8 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 				mInstance.SetScene(configDataCampInfo);
 			}
 			mInstance.Resume();
-			mInstance.OnEnterEnd = _1;
-			Singleton<ProjectUGameStateMachine>.Instance._0024gOb(ProjectUGameStateMachine.E_GAMESTATE.E_CAMP);
+			mInstance.OnEnterEnd = p2;
+			Singleton<ProjectUGameStateMachine>.Instance._0024Npb(ProjectUGameStateMachine.E_GAMESTATE.E_CAMP);
 		}
 		return mInstance;
 	}
@@ -299,20 +299,20 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	public static int FuncDialogPriority(ConfigDataCharacterRefreshInCamp _1)
+	public static int FuncDialogPriority(ConfigDataCharacterRefreshInCamp p1)
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		int num = 0;
-		for (int i = 0; i < _1.CharacterID.Count; i++)
+		for (int i = 0; i < p1.CharacterID.Count; i++)
 		{
-			ConfigDataCharacterInCamp configDataCharacterInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(_1.CharacterID.get_Item(i));
+			ConfigDataCharacterInCamp configDataCharacterInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(p1.CharacterID.get_Item(i));
 			if (configDataCharacterInCamp == null || configDataCharacterInCamp.OperationIDs.Count <= 0)
 			{
 				continue;
 			}
 			for (int j = 0; j < configDataCharacterInCamp.OperationIDs.Count; j++)
 			{
-				if (!playerContext.GamePlayer._0024WlD(configDataCharacterInCamp.ID, configDataCharacterInCamp.OperationIDs.get_Item(j), out var _))
+				if (!playerContext.GamePlayer._0024YmD(configDataCharacterInCamp.ID, configDataCharacterInCamp.OperationIDs.get_Item(j), out var _))
 				{
 					continue;
 				}
@@ -355,26 +355,26 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		return num;
 	}
 
-	public static DialogueShowTypeEnum GetTipType(ref bool _1, ref bool _1)
+	public static DialogueShowTypeEnum GetTipType(ref bool p1, ref bool p2)
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		bool hasFoodToEat = HasFoodToEat;
 		DialogueShowTypeEnum dialogueShowTypeEnum = DialogueShowTypeEnum.DialogueShowTypeEnum_LocalTimeLine;
-		_1 = false;
+		p1 = false;
 		foreach (KeyValuePair<int, ConfigDataCharacterRefreshInCamp> item in ConfigDataLoader.Instance.GetAllConfigDataCharacterRefreshInCamp())
 		{
-			if (!playerContext.GamePlayer._0024xlD(item.Key, out var _2))
+			if (!playerContext.GamePlayer._0024zmD(item.Key, out var p3))
 			{
 				continue;
 			}
 			if (item.Value.ValidCampSlotType == CampSlotType.CampSlotType_Food)
 			{
-				_1 = hasFoodToEat;
+				p1 = hasFoodToEat;
 				continue;
 			}
 			if (item.Value.ValidCampSlotType == CampSlotType.CampSlotType_Shrine)
 			{
-				_1 = CampCharacterShrine.GetCurState() == ShrineState.DailyReward;
+				p2 = CampCharacterShrine.GetCurState() == ShrineState.DailyReward;
 			}
 			for (int i = 0; i < item.Value.CharacterID.Count; i++)
 			{
@@ -385,7 +385,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 				}
 				for (int j = 0; j < configDataCharacterInCamp.OperationIDs.Count; j++)
 				{
-					if (!playerContext.GamePlayer._0024WlD(configDataCharacterInCamp.ID, configDataCharacterInCamp.OperationIDs.get_Item(j), out _2))
+					if (!playerContext.GamePlayer._0024YmD(configDataCharacterInCamp.ID, configDataCharacterInCamp.OperationIDs.get_Item(j), out p3))
 					{
 						continue;
 					}
@@ -448,7 +448,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		if (mInstance != null && mInstance.State == TaskState.Running)
 		{
 			mInstance.m_mapHudTask.Resume();
-			mInstance.StartShowHud(_1: false);
+			mInstance.StartShowHud(p1: false);
 			mInstance.mUIShowComplete = true;
 			mInstance.miReadyStep = 3;
 		}
@@ -498,39 +498,39 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		if (mGoTipUIObj != null)
 		{
-			mGoTipUIObj.SetActiveSafely(_1: false);
+			mGoTipUIObj.SetActiveSafely(p2: false);
 		}
 		InitialUIState();
-		InitializeView(_1: true);
+		InitializeView(p1: true);
 		PlayCampMusic();
 	}
 
 	public void HideUI()
 	{
 		mUIShowOrHide = false;
-		m_mapHudTask.ShowOrHideLayer(false);
-		m_mapUITask.ShowOrHideLayer(false);
+		m_mapHudTask.ShowOrHideLayer(p1: false);
+		m_mapUITask.ShowOrHideLayer(p1: false);
 		mUIShowComplete = false;
 		mUIShowDelayTime = 0f;
 	}
 
-	public void ShowUI(float _1 = 0f, Action<UIProcess, bool> _1 = null)
+	public void ShowUI(float p1 = 0f, Action<UIProcess, bool> p2 = null)
 	{
 		mUIShowOrHide = true;
-		if (_1 <= 0f)
+		if (p1 <= 0f)
 		{
-			ShowUIImm(_1);
+			ShowUIImm(p2);
 		}
 		else
 		{
-			mUIShowDelayTime = _1;
+			mUIShowDelayTime = p1;
 		}
 		ResetTipTimer();
 	}
 
-	private void ShowUIImm(Action<UIProcess, bool> _1 = null)
+	private void ShowUIImm(Action<UIProcess, bool> p1 = null)
 	{
-		m_mapHudTask.ShowOrHideLayer(true);
+		m_mapHudTask.ShowOrHideLayer(p1: true);
 		if (!mUIShowComplete)
 		{
 			if (miRefreshingViewStep == 1)
@@ -539,17 +539,17 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			}
 			else
 			{
-				StartShowHud(_1: false);
+				StartShowHud(p1: false);
 			}
 			mUIShowComplete = true;
 		}
-		m_mapUITask.ShowOrHideLayer(true);
+		m_mapUITask.ShowOrHideLayer(p1: true);
 		m_mapUITask.ShowUIState(WorldUIShowState.Camp, (UIProcess arg, bool arg2) =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
 				OnEnterEnd = null;
-				_1(arg, arg2);
+				p1(arg, arg2);
 			}
 		});
 		if (miRefreshingViewStep != 1)
@@ -564,18 +564,18 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			Singleton<GuideManager>.Instance.LogRegisteredGuideId();
 			if (WorldMapUITask.Instance != null && WorldMapUITask.Instance.State == TaskState.Running && Singleton<GuideManager>.Instance.CheckCanTriggerCampGuideOnEnter())
 			{
-				Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnEnterCompleted);
+				Singleton<EventManager>.Instance._0024bOb(EventID.WorldMap_OnEnterCompleted);
 			}
 		}
 	}
 
-	public void StartShowHud(bool _1)
+	public void StartShowHud(bool p1)
 	{
 		for (int i = 0; i < mSlotSettings.Length; i++)
 		{
 			if (mSlotSettings[i].Character.Hud != null)
 			{
-				mSlotSettings[i].Character.Hud.StartShow(_1);
+				mSlotSettings[i].Character.Hud.StartShow(p1);
 			}
 		}
 	}
@@ -593,28 +593,28 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 	protected override void HideAllView()
 	{
 		base.HideAllView();
-		Show(_1: false);
+		Show(p1: false);
 	}
 
-	protected override void PostUpdateView(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void PostUpdateView(MapSceneUpdatePipeLineCtxBase p1)
 	{
-		base.PostUpdateView(_1);
+		base.PostUpdateView(p1);
 		if (m_mainLayer.State != SceneLayerBase.LayerState.InStack)
 		{
 			SceneManager.Instance.PushLayer(m_mainLayer);
 		}
 	}
 
-	public void LockInteraction(bool _1)
+	public void LockInteraction(bool p1)
 	{
-		mbLockInteraction = _1;
+		mbLockInteraction = p1;
 	}
 
-	public bool CanInteractionWithScene(bool _1 = false)
+	public bool CanInteractionWithScene(bool p1 = false)
 	{
 		if (IsLockInteraction)
 		{
-			if (_1)
+			if (p1)
 			{
 				Debug.Log("CanInteractionWithScene:IsLockInteraction");
 			}
@@ -622,7 +622,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		if (m_netTask.IsBlocking)
 		{
-			if (_1)
+			if (p1)
 			{
 				Debug.Log("CanInteractionWithScene:IsBlocking");
 			}
@@ -630,7 +630,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		if (!Instance.IsTimelineEnd())
 		{
-			if (_1)
+			if (p1)
 			{
 				Debug.Log("CanInteractionWithScene:IsTimelineEnd");
 			}
@@ -638,7 +638,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		if (mbRefreshQuest)
 		{
-			if (_1)
+			if (p1)
 			{
 				Debug.Log("CanInteractionWithScene:mbRefreshQuest");
 			}
@@ -646,7 +646,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		if (miRefreshingViewStep < 1)
 		{
-			if (_1)
+			if (p1)
 			{
 				Debug.Log("CanInteractionWithScene:miRefreshingViewStep");
 			}
@@ -654,7 +654,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		if (miReadyStep < 3)
 		{
-			if (_1)
+			if (p1)
 			{
 				Debug.Log("CanInteractionWithScene:miReadyStep");
 			}
@@ -662,7 +662,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		if (!IsUpdatePipeLineEnd)
 		{
-			if (_1)
+			if (p1)
 			{
 				Debug.Log("CanInteractionWithScene:IsUpdatePipeLineEnd");
 			}
@@ -670,7 +670,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		if (!mUIShowComplete)
 		{
-			if (_1)
+			if (p1)
 			{
 				Debug.Log("CanInteractionWithScene:mUIShowComplete");
 			}
@@ -678,7 +678,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		if (OnEnterEnd != null)
 		{
-			if (_1)
+			if (p1)
 			{
 				Debug.Log("CanInteractionWithScene:OnEnterEnd");
 			}
@@ -686,7 +686,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		if (!IsShow)
 		{
-			if (_1)
+			if (p1)
 			{
 				Debug.Log("CanInteractionWithScene:m_show : " + m_show + " camera:" + (null != CampCamera && CampCamera.gameObject.activeInHierarchy));
 			}
@@ -695,9 +695,9 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		return true;
 	}
 
-	public void Show(bool _1)
+	public void Show(bool p1)
 	{
-		m_show = _1;
+		m_show = p1;
 	}
 
 	public void OnReturn()
@@ -713,7 +713,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 
 	public void PlayCampMusic()
 	{
-		int num = GameStaticVar.gamePlayer._0024aLD();
+		int num = GameStaticVar.gamePlayer._0024cMD();
 		if (num > 0)
 		{
 			ConfigDataCampMusicInfo configDataCampMusicInfo = ConfigDataLoader.Instance.GetConfigDataCampMusicInfo(num);
@@ -731,7 +731,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		{
 			for (int num2 = mCampConfig.WPBGMSetting.Count - 1; num2 >= 0; num2--)
 			{
-				if (PlayerContext.GamePlayer._0024dWD(mCampConfig.WPBGMSetting.get_Item(num2).WPID) && !string.IsNullOrEmpty(mCampConfig.WPBGMSetting.get_Item(num2).BGM))
+				if (PlayerContext.GamePlayer._0024fXD(mCampConfig.WPBGMSetting.get_Item(num2).WPID) && !string.IsNullOrEmpty(mCampConfig.WPBGMSetting.get_Item(num2).BGM))
 				{
 					AudioPlayUtility.PlayBackGroundMusic(mCampConfig.WPBGMSetting.get_Item(num2).BGM);
 					return;
@@ -749,16 +749,16 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		return mSceneChanged;
 	}
 
-	protected override void StartLoadStaticRes(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void StartLoadStaticRes(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		m_layerDes = new LayerDesc[1];
 		m_layerDes[0].m_isUILayer = false;
 		m_layerDes[0].m_layerName = Path.GetFileName(msScenePrefab);
 		m_layerDes[0].m_layerResPath = msScenePrefab;
-		base.StartLoadStaticRes(_1);
+		base.StartLoadStaticRes(p1);
 	}
 
-	protected override bool OnStart(object _1, Action<bool> _1)
+	protected override bool OnStart(object p1, Action<bool> p2)
 	{
 		miReadyStep = 0;
 		mbRefreshQuest = false;
@@ -769,10 +769,10 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		TriggerReRandomChr = true;
 		m_bEnterFadingFinish = false;
 		InitialUIState();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(object _1 = null, Action<bool> _1 = null)
+	protected override bool OnResume(object p1 = null, Action<bool> p2 = null)
 	{
 		m_netTask.SetOpeSendResult(OnCampsiteDialogRes);
 		m_netTask.SetStageSendResult(OnCampTimelineRes);
@@ -786,7 +786,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		m_bEnterFadingFinish = false;
 		InitialUIState();
 		StartUpdatePipeLine();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	private void InitialUIState()
@@ -819,7 +819,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			}
 			if (!Singleton<GuideManager>.Instance.isGuiding)
 			{
-				if (mGoTipUIObj != null && !mGoTipUIObj.activeSelf && mGoTipCheckTimer > 0f && CheckCanLeaveCamp(_1: false))
+				if (mGoTipUIObj != null && !mGoTipUIObj.activeSelf && mGoTipCheckTimer > 0f && CheckCanLeaveCamp(p1: false))
 				{
 					mGoTipCheckTimer -= Time.deltaTime;
 					if (mGoTipCheckTimer <= 0f)
@@ -830,7 +830,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			}
 			else if (mGoTipUIObj != null && mGoTipUIObj.activeSelf)
 			{
-				mGoTipUIObj.SetActiveSafely(_1: false);
+				mGoTipUIObj.SetActiveSafely(p2: false);
 				ResetTipTimer();
 			}
 		}
@@ -882,33 +882,33 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	protected override bool IsNeedCollectAllDynamicResForLoad(MapSceneUpdatePipeLineCtxBase _1)
+	protected override bool IsNeedCollectAllDynamicResForLoad(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		return mSlotSettings != null;
 	}
 
-	public static void CollectRefreshCampCfgChr(ConfigDataCharacterRefreshInCamp _1, Dictionary<int, bool> _1, Dictionary<int, CampSlotType> _1)
+	public static void CollectRefreshCampCfgChr(ConfigDataCharacterRefreshInCamp p1, Dictionary<int, bool> p2, Dictionary<int, CampSlotType> p3)
 	{
-		for (int i = 0; i < _1.CharacterID.Count; i++)
+		for (int i = 0; i < p1.CharacterID.Count; i++)
 		{
-			ConfigDataCharacterInCamp configDataCharacterInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(_1.CharacterID.get_Item(i));
-			if (configDataCharacterInCamp != null && !_1.ContainsKey(configDataCharacterInCamp.CharacterID))
+			ConfigDataCharacterInCamp configDataCharacterInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(p1.CharacterID.get_Item(i));
+			if (configDataCharacterInCamp != null && !p2.ContainsKey(configDataCharacterInCamp.CharacterID))
 			{
-				_1.Add(configDataCharacterInCamp.CharacterID, value: true);
-				if (ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(configDataCharacterInCamp.CharacterID) != null && !_1.ContainsKey(configDataCharacterInCamp.CharacterID))
+				p2.Add(configDataCharacterInCamp.CharacterID, value: true);
+				if (ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(configDataCharacterInCamp.CharacterID) != null && !p3.ContainsKey(configDataCharacterInCamp.CharacterID))
 				{
-					_1.Add(configDataCharacterInCamp.CharacterID, _1.ValidCampSlotType);
+					p3.Add(configDataCharacterInCamp.CharacterID, p1.ValidCampSlotType);
 				}
 			}
 		}
 	}
 
-	public static bool RefreshCampCfgHasDuplicateChr(ConfigDataCharacterRefreshInCamp _1, Dictionary<int, bool> _1)
+	public static bool RefreshCampCfgHasDuplicateChr(ConfigDataCharacterRefreshInCamp p1, Dictionary<int, bool> p2)
 	{
-		for (int i = 0; i < _1.CharacterID.Count; i++)
+		for (int i = 0; i < p1.CharacterID.Count; i++)
 		{
-			ConfigDataCharacterInCamp configDataCharacterInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(_1.CharacterID.get_Item(i));
-			if (configDataCharacterInCamp != null && _1.ContainsKey(configDataCharacterInCamp.CharacterID))
+			ConfigDataCharacterInCamp configDataCharacterInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterInCamp(p1.CharacterID.get_Item(i));
+			if (configDataCharacterInCamp != null && p2.ContainsKey(configDataCharacterInCamp.CharacterID))
 			{
 				return true;
 			}
@@ -916,16 +916,16 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		return false;
 	}
 
-	private bool TrySetSlotSetting(ConfigDataCharacterRefreshInCamp _1, int _1, int _1, List<CharacterSlotSetting> _1, List<int> _1, int _1 = 0)
+	private bool TrySetSlotSetting(ConfigDataCharacterRefreshInCamp p1, int p2, int p3, List<CharacterSlotSetting> p4, List<int> p5, int p6 = 0)
 	{
-		_1.Clear();
-		for (int i = _1; i < mSlotSettings.Length; i++)
+		p4.Clear();
+		for (int i = p2; i < mSlotSettings.Length; i++)
 		{
-			if (mSlotSettings[i].RefreshChrConf == null && CheckGroup(mSlotSettings[i].OccupyGroup) && (mSlotSettings[i].OccupyGroup <= 0 || !_1.Contains(mSlotSettings[i].OccupyGroup)) && mSlotSettings[i].TrySetRefreshCfg(_1, null, null, _1))
+			if (mSlotSettings[i].RefreshChrConf == null && CheckGroup(mSlotSettings[i].OccupyGroup) && (mSlotSettings[i].OccupyGroup <= 0 || !p5.Contains(mSlotSettings[i].OccupyGroup)) && mSlotSettings[i].TrySetRefreshCfg(p1, null, null, p6))
 			{
-				_1.Add(mSlotSettings[i]);
-				_1.Add(mSlotSettings[i].OccupyGroup);
-				if (_1.Count >= _1)
+				p4.Add(mSlotSettings[i]);
+				p5.Add(mSlotSettings[i].OccupyGroup);
+				if (p4.Count >= p3)
 				{
 					return true;
 				}
@@ -934,7 +934,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		return false;
 	}
 
-	private void RefreshAllSlot(IEnumerable<ConfigDataCharacterRefreshInCamp> _1, int _1 = 0)
+	private void RefreshAllSlot(IEnumerable<ConfigDataCharacterRefreshInCamp> p1, int p2 = 0)
 	{
 		ConfigDataCharacterRefreshInCamp configDataCharacterRefreshInCamp = null;
 		for (int i = 0; i < mSlotSettings.Length; i++)
@@ -947,9 +947,9 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			trysetSlottings.Clear();
 			tempvalidCfg.Clear();
 			List<ConfigDataCharacterRefreshInCamp> list = (TriggerReShuffle ? tempvalidCfg : null);
-			foreach (ConfigDataCharacterRefreshInCamp item in _1)
+			foreach (ConfigDataCharacterRefreshInCamp item in p1)
 			{
-				if (!mSlotSettings[i].TrySetRefreshCfg(item, configDataCharacterRefreshInCamp, list, _1))
+				if (!mSlotSettings[i].TrySetRefreshCfg(item, configDataCharacterRefreshInCamp, list, p2))
 				{
 					continue;
 				}
@@ -996,7 +996,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	protected override List<string> CollectAllDynamicResForLoad(MapSceneUpdatePipeLineCtxBase _1)
+	protected override List<string> CollectAllDynamicResForLoad(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		dynamicResPrefab.Clear();
 		usedCharacter.Clear();
@@ -1019,7 +1019,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		HasTaskStep();
 		RefreshAllSlot(mRemainRefreshCamp.Select((KeyValuePair<ConfigDataCharacterRefreshInCamp, bool> keyValuePair) => keyValuePair.Key));
 		FillUseRandomStep();
-		if (mCampConfig.StartTimeLine > 0 && !PlayerContext.GamePlayer._0024bLD(mCampConfig.StartTimeLine))
+		if (mCampConfig.StartTimeLine > 0 && !PlayerContext.GamePlayer._0024dMD(mCampConfig.StartTimeLine))
 		{
 			mStartTimeline = ConfigDataLoader.Instance.GetConfigDataCampTimeLine(mCampConfig.StartTimeLine);
 			mStartOperationChrRefreshID = 0;
@@ -1076,11 +1076,11 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		return dynamicResPrefab;
 	}
 
-	protected override void StartLoadDynamicRes(List<string> _1, MapSceneUpdatePipeLineCtxBase _1)
+	protected override void StartLoadDynamicRes(List<string> p1, MapSceneUpdatePipeLineCtxBase p2)
 	{
 		if (usedCharacter != null && usedCharacter.Count != 0)
 		{
-			_1.m_loadingDynamicResCorutineCount++;
+			p2.m_loadingDynamicResCorutineCount++;
 			foreach (KeyValuePair<int, bool> item in usedCharacter)
 			{
 				int key = item.Key;
@@ -1098,34 +1098,34 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			}
 			Singleton<LoaderManager>.Instance.StartLoad(() =>
 			{
-				_1.m_loadingDynamicResCorutineCount--;
-				if (IsLoadAllResCompleted(_1))
+				p2.m_loadingDynamicResCorutineCount--;
+				if (IsLoadAllResCompleted(p2))
 				{
-					OnLoadAllResCompleted(_1);
+					OnLoadAllResCompleted(p2);
 				}
 			});
 		}
-		base.StartLoadDynamicRes(_1, _1);
+		base.StartLoadDynamicRes(p1, p2);
 	}
 
-	private bool CheckGroup(int _1)
+	private bool CheckGroup(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return true;
 		}
-		return !usedGroup.ContainsKey(_1);
+		return !usedGroup.ContainsKey(p1);
 	}
 
-	private void OccupyGroup(int _1)
+	private void OccupyGroup(int p1)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			usedGroup.Add(_1, value: true);
+			usedGroup.Add(p1, value: true);
 		}
 	}
 
-	protected override void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void OnLoadStaticResCompleted(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		mSlotSettings = null;
 		UnitySceneLayer unitySceneLayer = m_layerArray[0] as UnitySceneLayer;
@@ -1167,34 +1167,34 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		m_newCharacterManager = new NewCharacterManager();
 		m_newCharacterManager.Init(null, CampCamera);
-		base.OnLoadStaticResCompleted(_1);
+		base.OnLoadStaticResCompleted(p1);
 	}
 
-	protected override void UpdateView(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void UpdateView(MapSceneUpdatePipeLineCtxBase p1)
 	{
-		Show(_1: true);
+		Show(p1: true);
 		Debug.LogWarning("CampMapTaskUpdat:" + miReadyStep + " " + RefreshCharacter);
 		CreateCharacters();
 		if (RefreshCharacter && miReadyStep == 3)
 		{
-			InitializeView(_1: false);
+			InitializeView(p1: false);
 		}
-		base.UpdateView(_1);
+		base.UpdateView(p1);
 	}
 
-	private void InitializeView(bool _1)
+	private void InitializeView(bool p1)
 	{
 		RefreshHud();
 		StartRefreshView();
-		StartCoroutine(StartViewCoroutine(_1));
+		StartCoroutine(StartViewCoroutine(p1));
 	}
 
-	protected void OnCampTimelineRes(int _1, int _1)
+	protected void OnCampTimelineRes(int p1, int p2)
 	{
 		mTimelinePlayer.ServerReturn = true;
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 		}
 	}
 
@@ -1206,19 +1206,19 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	protected void OnCampsiteDialogRes(int _1, int _1, int _1, int _1, int _1, List<BagItem> _1)
+	protected void OnCampsiteDialogRes(int p1, int p2, int p3, int p4, int p5, List<BagItem> p6)
 	{
-		Debug.Log($"[Guide] OnCampsiteDialogRes {_1}");
-		Debug.Log($"[FuncOpen] GotoWolrd Func CampEvent Is Complete? {PlayerContext.GamePlayer._0024ALD(10020021)}");
-		Instance.LockInteraction(_1: false);
-		if (_1 != 0)
+		Debug.Log($"[Guide] OnCampsiteDialogRes {p4}");
+		Debug.Log($"[FuncOpen] GotoWolrd Func CampEvent Is Complete? {PlayerContext.GamePlayer._0024CMD(10020021)}");
+		Instance.LockInteraction(p1: false);
+		if (p1 != 0)
 		{
 			mTimelinePlayer.ServerReturn = true;
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 			Debug.Log("[Guide] res != ErrorCode.Ok");
 			return;
 		}
-		ConfigDataOperationInCamp configDataOperationInCamp = ConfigDataLoader.Instance.GetConfigDataOperationInCamp(_1);
+		ConfigDataOperationInCamp configDataOperationInCamp = ConfigDataLoader.Instance.GetConfigDataOperationInCamp(p4);
 		if (configDataOperationInCamp == null)
 		{
 			mTimelinePlayer.ServerReturn = true;
@@ -1226,31 +1226,31 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			return;
 		}
 		bool flag = false;
-		if (configDataOperationInCamp.FuncInfos.Count > _1 && _1 > -1)
+		if (configDataOperationInCamp.FuncInfos.Count > p5 && p5 > -1)
 		{
-			CampOperationFuncInfo campOperationFuncInfo = configDataOperationInCamp.FuncInfos.get_Item(_1);
+			CampOperationFuncInfo campOperationFuncInfo = configDataOperationInCamp.FuncInfos.get_Item(p5);
 			switch (campOperationFuncInfo.Func)
 			{
 			case DialogueFuncEnum.DialogueFuncEnum_StartBattle:
 			{
-				int p2 = campOperationFuncInfo.P1;
-				int wayPointId2 = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p2).GetWayPointId();
-				WayPointInfo wayPointInfo2 = PlayerContext.GamePlayer._0024cWD(wayPointId2);
-				WayPointEventInfo wayPointEventInfo = new WayPointEventInfo(p2, wayPointInfo2);
-				Singleton<HappeningManager>.Instance.Happening.InitWayPointInfo(BattleType.BattleType_WayPointEvent, wayPointEventInfo, wayPointInfo2, null, wayPointEventInfo.m_battleSceneId);
+				int p9 = campOperationFuncInfo.P1;
+				int wayPointId2 = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p9).GetWayPointId();
+				WayPointInfo wayPointInfo = PlayerContext.GamePlayer._0024eXD(wayPointId2);
+				WayPointEventInfo wayPointEventInfo = new WayPointEventInfo(p9, wayPointInfo);
+				Singleton<HappeningManager>.Instance.Happening.InitWayPointInfo(BattleType.BattleType_WayPointEvent, wayPointEventInfo, wayPointInfo, null, wayPointEventInfo.m_battleSceneId);
 				Singleton<HappeningManager>.Instance.StartHappening(BattleType.BattleType_WayPointEvent, wayPointEventInfo.m_battleSceneId, wayPointEventInfo.m_dialogInfoBefore);
 				Debug.Log("[Guide] DialogueFuncEnum_StartBattle");
 				return;
 			}
 			case DialogueFuncEnum.DialogueFuncEnum_StartBattleChoice:
 			{
-				int p = campOperationFuncInfo.P1;
-				ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p);
+				int p7 = campOperationFuncInfo.P1;
+				ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(p7);
 				if (configDataWayPointEventInfo != null)
 				{
 					int wayPointId = configDataWayPointEventInfo.GetWayPointId();
-					WayPointInfo wayPointInfo = PlayerContext.GamePlayer._0024cWD(wayPointId);
-					Singleton<HappeningManager>.Instance.StartWaypointEvent(configDataWayPointEventInfo.ID, wayPointInfo, null);
+					WayPointInfo p8 = PlayerContext.GamePlayer._0024eXD(wayPointId);
+					Singleton<HappeningManager>.Instance.StartWaypointEvent(configDataWayPointEventInfo.ID, p8, null);
 				}
 				break;
 			}
@@ -1285,30 +1285,30 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 				ChangePlayerNameTask.StartTask(() =>
 				{
 					Debug.Log("[Guide] Broadcast Camp Event End : ReName End");
-					Singleton<EventManager>.Instance._0024VNb(EventID.Camp_EventEnd, _1);
+					Singleton<EventManager>.Instance._0024BOb(EventID.Camp_EventEnd, p4);
 				});
 				break;
 			case DialogueFuncEnum.DialogueFuncEnum_PlayAction:
-				mOperationId = _1;
-				mCharRefreshId = _1;
-				mSelectIndex = _1;
+				mOperationId = p4;
+				mCharRefreshId = p2;
+				mSelectIndex = p5;
 				break;
 			}
 		}
-		if (_1 != null && _1.Count > 0)
+		if (p6 != null && p6.Count > 0)
 		{
-			IEnumerable<BagItem> source = _1.Where((BagItem bagItem) => bagItem.m_itemId != 402011300);
+			IEnumerable<BagItem> source = p6.Where((BagItem bagItem) => bagItem.m_itemId != 402011300);
 			if (source.Count() > 0)
 			{
 				flag = true;
-				ShowRewardUITask.StartUITask(source.ToList(), _1: false, () =>
+				ShowRewardUITask.StartUITask(source.ToList(), p2: false, () =>
 				{
 					Debug.Log("[Guide] Broadcast Camp Event End");
 					Singleton<GuideManager>.Instance.LogRegisteredGuideId();
-					Singleton<EventManager>.Instance._0024VNb(EventID.Camp_EventEnd, _1);
+					Singleton<EventManager>.Instance._0024BOb(EventID.Camp_EventEnd, p4);
 				});
 			}
-			IEnumerable<BagItem> source2 = _1.Where((BagItem bagItem) => bagItem.m_itemId == 402011300);
+			IEnumerable<BagItem> source2 = p6.Where((BagItem bagItem) => bagItem.m_itemId == 402011300);
 			if (source2.Count() > 0)
 			{
 				CommonUITask.Instance.ShowCampExpGet(source2.FirstOrDefault().m_count);
@@ -1326,37 +1326,37 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 				RefreshOpe();
 			}
 		}
-		if (!flag && PlayerContext.GamePlayer._0024ALD(_1))
+		if (!flag && PlayerContext.GamePlayer._0024CMD(p4))
 		{
 			flag = true;
 			Debug.Log("[Guide] Broadcast Camp Event End");
 			Singleton<GuideManager>.Instance.LogRegisteredGuideId();
-			Singleton<EventManager>.Instance._0024VNb(EventID.Camp_EventEnd, _1);
+			Singleton<EventManager>.Instance._0024BOb(EventID.Camp_EventEnd, p4);
 		}
 		Debug.Log("[Guide] OnCampsiteDialogRes End");
 	}
 
-	public void QuestRefreshCamp(bool _1 = false)
+	public void QuestRefreshCamp(bool p1 = false)
 	{
 		if (miRefreshingViewStep >= 1)
 		{
-			RefreshCamp(_1);
+			RefreshCamp(p1);
 			return;
 		}
 		mbRefreshQuest = true;
-		TriggerReRandomChr = _1;
+		TriggerReRandomChr = p1;
 	}
 
-	public void RefreshCamp(bool _1 = false)
+	public void RefreshCamp(bool p1 = false)
 	{
 		mSceneChanged = false;
 		RefreshCharacter = false;
 		TriggerReShuffle = false;
-		TriggerReRandomChr = _1;
+		TriggerReRandomChr = p1;
 		StartUpdatePipeLine();
 	}
 
-	public void RefreshCampId(int _1, Action _1 = null)
+	public void RefreshCampId(int p1, Action p2 = null)
 	{
 		ConfigDataCampInfo configDataCampInfo = ConfigDataLoader.Instance.GetConfigDataCampInfo(CommonLogicUtil.GetCurCampId());
 		m_isChangingScene = true;
@@ -1367,7 +1367,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		m_isChangingScene = false;
 		RefreshCharacter = false;
 		TriggerReShuffle = false;
-		OnUpdateEnd = _1;
+		OnUpdateEnd = p2;
 		StartUpdatePipeLine();
 	}
 
@@ -1385,7 +1385,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			}
 		}
 		m_mapHudTask.UpdatePopMsgList();
-		StartShowHud(_1: false);
+		StartShowHud(p1: false);
 	}
 
 	protected void Clear()
@@ -1434,7 +1434,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			}
 			if (mStartTimelineSlot != null)
 			{
-				mStartTimelineSlot.Character.Show(_1: false);
+				mStartTimelineSlot.Character.Show(p1: false);
 			}
 		}
 		if (miReadyStep == 1)
@@ -1443,14 +1443,14 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	public void TestStartTimeLineCouroutine(int _1)
+	public void TestStartTimeLineCouroutine(int p1)
 	{
-		TimeLineCoroutine(null, _1, null);
+		TimeLineCoroutine(null, p1, null);
 	}
 
-	public void TestOperation(int _1)
+	public void TestOperation(int p1)
 	{
-		ConfigDataOperationInCamp configDataOperationInCamp = ConfigDataLoader.Instance.GetConfigDataOperationInCamp(_1);
+		ConfigDataOperationInCamp configDataOperationInCamp = ConfigDataLoader.Instance.GetConfigDataOperationInCamp(p1);
 		if (configDataOperationInCamp == null)
 		{
 			return;
@@ -1460,34 +1460,34 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			PlayTimeLine(null, configDataOperationInCamp.TriggerTimeLine, () =>
 			{
 				ShowUI(0.5f);
-				m_mainLayer.StartCoroutine(SimulateServerReturn(0.1f, _1));
+				m_mainLayer.StartCoroutine(SimulateServerReturn(0.1f, p1));
 			});
 		}
 		else if (configDataOperationInCamp.DialogueID > 0)
 		{
 			Instance.HideUI();
-			DialogUITask.StartDialogUITask(configDataOperationInCamp.DialogueID, DialogCallType.Normal, delegate
+			DialogUITask.StartDialogUITask(configDataOperationInCamp.DialogueID, DialogCallType.Normal, (int num) =>
 			{
 				ShowUI(0.5f);
-				m_mainLayer.StartCoroutine(SimulateServerReturn(0.1f, _1));
+				m_mainLayer.StartCoroutine(SimulateServerReturn(0.1f, p1));
 			});
 		}
 	}
 
-	public bool CheckCanLeaveCamp(bool _1 = true)
+	public bool CheckCanLeaveCamp(bool p1 = true)
 	{
 		int mainTaskCharID = Instance.MainTaskCharID;
 		if (mainTaskCharID > 0)
 		{
-			if (_1)
+			if (p1)
 			{
-				string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_CampToWorldBlock);
+				string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_CampToWorldBlock);
 				if (text != null)
 				{
 					ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(mainTaskCharID);
 					if (configDataCharacterInfo != null)
 					{
-						TipWindowUITask.ShowTipWindow(string.Format(text, ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey)));
+						TipWindowUITask.ShowTipWindow(string.Format(text, ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey)));
 					}
 					else
 					{
@@ -1511,18 +1511,18 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		miRefreshingViewStep = 1;
 	}
 
-	private IEnumerator SimulateServerReturn(float _1, int _1)
+	private IEnumerator SimulateServerReturn(float p1, int p2)
 	{
-		yield return new WaitForSeconds(_1);
-		OnCampsiteDialogRes(0, _1, 0, 0, 0, null);
+		yield return new WaitForSeconds(p1);
+		OnCampsiteDialogRes(0, p2, 0, 0, 0, null);
 	}
 
-	private bool TimeLineCoroutine(CharacterSlotSetting _1, int _1, Action _1)
+	private bool TimeLineCoroutine(CharacterSlotSetting p1, int p2, Action p3)
 	{
-		float num = 1.5f;
-		float num2 = 1.3f;
+		float p4 = 1.5f;
+		float p5 = 1.3f;
 		bool flag = false;
-		ConfigDataCampTimeLine configDataCampTimeLine = ConfigDataLoader.Instance.GetConfigDataCampTimeLine(_1);
+		ConfigDataCampTimeLine configDataCampTimeLine = ConfigDataLoader.Instance.GetConfigDataCampTimeLine(p2);
 		if (configDataCampTimeLine != null)
 		{
 			if (configDataCampTimeLine.EffectTip > 0)
@@ -1534,7 +1534,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 					{
 						if (mSlotSettings[i].IsValid(5) && mSlotSettings[i].Character.ChrObj != null)
 						{
-							mSlotSettings[i].Character.PlayEffect(configDataCharacterEffectInfo, num);
+							mSlotSettings[i].Character.PlayEffect(configDataCharacterEffectInfo, p4);
 							flag = true;
 							break;
 						}
@@ -1544,30 +1544,30 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			if (flag)
 			{
 				HideUI();
-				mCameraCtrl.ProcessLock4TouchClick(TouchLockType.CutScene, _1: true);
-				mCameraCtrl.ProcessLock4TouchMove(TouchLockType.CutScene, _1: true);
-				Singleton<TimerManager>.Instance.Start(num2, () =>
+				mCameraCtrl.ProcessLock4TouchClick(TouchLockType.CutScene, p2: true);
+				mCameraCtrl.ProcessLock4TouchMove(TouchLockType.CutScene, p2: true);
+				Singleton<TimerManager>.Instance.Start(p5, () =>
 				{
-					PlayTimeLine(_1, _1, _1);
-					mCameraCtrl.ProcessLock4TouchMove(TouchLockType.CutScene, _1: false);
-					mCameraCtrl.ProcessLock4TouchClick(TouchLockType.CutScene, _1: false);
+					PlayTimeLine(p1, p2, p3);
+					mCameraCtrl.ProcessLock4TouchMove(TouchLockType.CutScene, p2: false);
+					mCameraCtrl.ProcessLock4TouchClick(TouchLockType.CutScene, p2: false);
 				});
 			}
 			else
 			{
-				PlayTimeLine(_1, _1, _1);
+				PlayTimeLine(p1, p2, p3);
 			}
 			return true;
 		}
 		return false;
 	}
 
-	protected IEnumerator StartViewCoroutine(bool _1 = true)
+	protected IEnumerator StartViewCoroutine(bool p1 = true)
 	{
 		yield return AfterBattleStep();
-		if (_1)
+		if (p1)
 		{
-			mCameraCtrl.SetCampCameraDefaultZoomPosition(true);
+			mCameraCtrl.SetCampCameraDefaultZoomPosition(p1: true);
 		}
 		if (mStartTimeline != null)
 		{
@@ -1601,9 +1601,9 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			else if (mStartOperation.DialogueID > 0)
 			{
 				HideUI();
-				DialogUITask.StartDialogUITask(mStartOperation.DialogueID, DialogCallType.Normal, (int num) =>
+				DialogUITask.StartDialogUITask(mStartOperation.DialogueID, DialogCallType.Normal, (int p2) =>
 				{
-					StartOperationDlgEndAction(num, opeID);
+					StartOperationDlgEndAction(p2, opeID);
 				});
 			}
 			else
@@ -1619,7 +1619,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		{
 			yield return 0;
 		}
-		mbEnter = _1;
+		mbEnter = p1;
 		if (mUIShowComplete)
 		{
 			if (mUIShowOrHide)
@@ -1632,7 +1632,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 				Singleton<GuideManager>.Instance.LogRegisteredGuideId();
 				if (Singleton<GuideManager>.Instance.CheckCanTriggerCampGuideOnEnter())
 				{
-					Singleton<EventManager>.Instance._0024vNb(EventID.WorldMap_OnEnterCompleted);
+					Singleton<EventManager>.Instance._0024bOb(EventID.WorldMap_OnEnterCompleted);
 				}
 			}
 		}
@@ -1667,16 +1667,16 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		ResetTipTimer();
 	}
 
-	public void ResetTipTimer(bool _1 = true)
+	public void ResetTipTimer(bool p1 = true)
 	{
 		int value = ConfigDataLoader.Instance.GetConfigDataConfigableConst(269).Value;
-		if (!PlayerContext.GamePlayer._0024dWD(value))
+		if (!PlayerContext.GamePlayer._0024fXD(value))
 		{
 			mGoTipCheckTimer = (float)ConfigDataLoader.Instance.GetConfigDataConfigableConst(268).Value / 1000f;
 		}
-		if (_1)
+		if (p1)
 		{
-			mGoTipUIObj.SetActiveSafely(_1: false);
+			mGoTipUIObj.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -1689,7 +1689,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			{
 				componentsInChildren[i].Play();
 			}
-			mGoTipUIObj.SetActiveSafely(_1: true);
+			mGoTipUIObj.SetActiveSafely(p2: true);
 		}
 	}
 
@@ -1712,30 +1712,30 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	public bool PlayTimeLine(CharacterSlotSetting _1, int _1, Action _1)
+	public bool PlayTimeLine(CharacterSlotSetting p1, int p2, Action p3)
 	{
-		Debug.Log("CampMapTask PlayTimeline:" + _1);
-		mTriggerTimelineSlot = _1;
-		ConfigDataCampTimeLine configDataCampTimeLine = ConfigDataLoader.Instance.GetConfigDataCampTimeLine(_1);
+		Debug.Log("CampMapTask PlayTimeline:" + p2);
+		mTriggerTimelineSlot = p1;
+		ConfigDataCampTimeLine configDataCampTimeLine = ConfigDataLoader.Instance.GetConfigDataCampTimeLine(p2);
 		if (configDataCampTimeLine != null)
 		{
 			GameObject gameObject = ResourceManager.Instance.LoadAssetSync<GameObject>(configDataCampTimeLine.Prefab);
 			if (gameObject != null)
 			{
-				GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(gameObject);
+				GameObject p4 = GameObjectInstanteUtil.Instantiate(gameObject);
 				if (configDataCampTimeLine.HideCharacter)
 				{
-					ShowCharacter(_1: false);
+					ShowCharacter(p1: false);
 				}
-				mTimelinePlayer.PlayTimeLine(gameObject2, configDataCampTimeLine.CameraBlend, this, () =>
+				mTimelinePlayer.PlayTimeLine(p4, configDataCampTimeLine.CameraBlend, this, () =>
 				{
-					if (_1 != null)
+					if (p3 != null)
 					{
-						_1();
+						p3();
 					}
 				}, () =>
 				{
-					ShowCharacter(_1: true);
+					ShowCharacter(p1: true);
 					ShowUI(0.5f);
 				});
 				HideUI();
@@ -1745,10 +1745,10 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		return false;
 	}
 
-	public void SetScene(ConfigDataCampInfo _1)
+	public void SetScene(ConfigDataCampInfo p1)
 	{
-		string text = "Assets/GameProject/RuntimeAssets/Scenes/" + _1.Scene;
-		mCampConfig = _1;
+		string text = "Assets/GameProject/RuntimeAssets/Scenes/" + p1.Scene;
+		mCampConfig = p1;
 		mSceneChanged = false;
 		if (msScenePrefab != text)
 		{
@@ -1758,7 +1758,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	public CampCharacter FindCharacter(int _1)
+	public CampCharacter FindCharacter(int p1)
 	{
 		if (mSlotSettings == null)
 		{
@@ -1766,7 +1766,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		for (int i = 0; i < mSlotSettings.Length; i++)
 		{
-			if (mSlotSettings[i].Character.CharacterID == _1)
+			if (mSlotSettings[i].Character.CharacterID == p1)
 			{
 				return mSlotSettings[i].Character;
 			}
@@ -1774,7 +1774,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		return null;
 	}
 
-	public CharacterSlotSetting FindCharacterSlotSetting(int _1)
+	public CharacterSlotSetting FindCharacterSlotSetting(int p1)
 	{
 		if (mSlotSettings == null)
 		{
@@ -1782,7 +1782,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		for (int i = 0; i < mSlotSettings.Length; i++)
 		{
-			if (mSlotSettings[i].Character.CharacterID == _1)
+			if (mSlotSettings[i].Character.CharacterID == p1)
 			{
 				return mSlotSettings[i];
 			}
@@ -1790,7 +1790,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		return null;
 	}
 
-	public CharacterSlotSetting FindCharacterSlotSettingBySlotType(CampSlotType _1)
+	public CharacterSlotSetting FindCharacterSlotSettingBySlotType(CampSlotType p1)
 	{
 		if (mSlotSettings == null)
 		{
@@ -1798,7 +1798,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		for (int i = 0; i < mSlotSettings.Length; i++)
 		{
-			if (mSlotSettings[i].IsValid((int)_1))
+			if (mSlotSettings[i].IsValid((int)p1))
 			{
 				return mSlotSettings[i];
 			}
@@ -1806,7 +1806,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		return null;
 	}
 
-	public CampCharacter FindCharacterByRefreshConfig(int _1)
+	public CampCharacter FindCharacterByRefreshConfig(int p1)
 	{
 		if (mSlotSettings == null)
 		{
@@ -1814,7 +1814,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		for (int i = 0; i < mSlotSettings.Length; i++)
 		{
-			if (mSlotSettings[i].RefreshChrConf != null && mSlotSettings[i].RefreshChrConf.ID == _1)
+			if (mSlotSettings[i].RefreshChrConf != null && mSlotSettings[i].RefreshChrConf.ID == p1)
 			{
 				return mSlotSettings[i].Character;
 			}
@@ -1822,9 +1822,9 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		return null;
 	}
 
-	public void StartCoroutine(IEnumerator _1)
+	public void StartCoroutine(IEnumerator p1)
 	{
-		m_corutineHelper.StartCorutine(_1);
+		m_corutineHelper.StartCorutine(p1);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -1839,11 +1839,11 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		return !mTimelinePlayer.IsStarted;
 	}
 
-	private void OnClick(Transform _1)
+	private void OnClick(Transform p1)
 	{
 		for (int i = 0; i < mSlotSettings.Length; i++)
 		{
-			CampCharacter clickChr = mSlotSettings[i].GetClickChr(_1);
+			CampCharacter clickChr = mSlotSettings[i].GetClickChr(p1);
 			if (clickChr != null)
 			{
 				clickChr.OnInteraction();
@@ -1852,21 +1852,21 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	public void SetCameraEnable(bool _1)
+	public void SetCameraEnable(bool p1)
 	{
 		if (CampCamera != null)
 		{
-			CampCamera.enabled = _1;
+			CampCamera.enabled = p1;
 		}
-		if ((m_sceneOverlay != null) & _1)
+		if ((m_sceneOverlay != null) & p1)
 		{
 			m_sceneOverlay.UpdateSceneGlobalParam();
 		}
 	}
 
-	public void StartDlgListTask(CampCharacter _1)
+	public void StartDlgListTask(CampCharacter p1)
 	{
-		m_dlgListTask = CampDialogueListTask.Start(_1);
+		m_dlgListTask = CampDialogueListTask.Start(p1);
 	}
 
 	public void StopDlgListTask()
@@ -1878,16 +1878,16 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	public void ShowCharacter(bool _1)
+	public void ShowCharacter(bool p1)
 	{
 		CharacterSlotSetting[] array = mSlotSettings;
 		foreach (CharacterSlotSetting characterSlotSetting in array)
 		{
-			characterSlotSetting.Character.Show(_1 && characterSlotSetting != mStartTimelineSlot);
+			characterSlotSetting.Character.Show(p1 && characterSlotSetting != mStartTimelineSlot);
 		}
 	}
 
-	public Transform FindCameraBindPos(string _1)
+	public Transform FindCameraBindPos(string p1)
 	{
 		if (mCameraPosTrans == null)
 		{
@@ -1895,7 +1895,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 		for (int i = 0; i < mCameraPosTrans.Length; i++)
 		{
-			if (mCameraPosTrans[i].name == _1)
+			if (mCameraPosTrans[i].name == p1)
 			{
 				return mCameraPosTrans[i];
 			}
@@ -1903,14 +1903,14 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		return null;
 	}
 
-	public void FocusToCharacter(int _1)
+	public void FocusToCharacter(int p1)
 	{
 		CharacterSlotSetting[] array = mSlotSettings;
 		foreach (CharacterSlotSetting characterSlotSetting in array)
 		{
-			if (characterSlotSetting.Character.CharacterID == _1)
+			if (characterSlotSetting.Character.CharacterID == p1)
 			{
-				characterSlotSetting.Character.Hud.ShowFocusState(_1: true);
+				characterSlotSetting.Character.Hud.ShowFocusState(p1: true);
 				mCameraCtrl.FocusTo(characterSlotSetting.Character.ChrObj.gameObject);
 			}
 		}
@@ -1923,7 +1923,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		{
 			if (characterSlotSetting.Character.Hud != null)
 			{
-				characterSlotSetting.Character.Hud.ShowFocusState(_1: false);
+				characterSlotSetting.Character.Hud.ShowFocusState(p1: false);
 			}
 		}
 	}
@@ -1933,12 +1933,12 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		PlayerContext.EventOnCampsiteDialog += OnCampsiteDialogRes;
 		PlayerContext.EventOnPlayCampStage += OnCampTimelineRes;
 		PlayerContext.EventOnPlayerInfoInitEnd += OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024rNb<int, string>(EventID.PlayAnimation, PlayActorAnimation);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.RestoreAnimation, RestoreActorAnimation);
-		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.CampInteraction, PlayInteraction);
-		Singleton<EventManager>.Instance._0024rNb<int, int>(EventID.CampMovePath, CampMovePath);
-		Singleton<EventManager>.Instance._0024qNb(EventID.SelectCard_Close, OnSelectCardClose);
-		Singleton<EventManager>.Instance._0024QNb<Transform>(EventID.CampCameraClick, OnClick);
+		Singleton<EventManager>.Instance._0024xob<int, string>(EventID.PlayAnimation, PlayActorAnimation);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.RestoreAnimation, RestoreActorAnimation);
+		Singleton<EventManager>.Instance._0024xob<int, int>(EventID.CampInteraction, PlayInteraction);
+		Singleton<EventManager>.Instance._0024xob<int, int>(EventID.CampMovePath, CampMovePath);
+		Singleton<EventManager>.Instance._0024wob(EventID.SelectCard_Close, OnSelectCardClose);
+		Singleton<EventManager>.Instance._0024Wob<Transform>(EventID.CampCameraClick, OnClick);
 		mCameraCtrl.RegisterEvent();
 	}
 
@@ -1947,61 +1947,61 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		PlayerContext.EventOnCampsiteDialog -= OnCampsiteDialogRes;
 		PlayerContext.EventOnPlayCampStage -= OnCampTimelineRes;
 		PlayerContext.EventOnPlayerInfoInitEnd -= OnPlayerInfoInitEnd;
-		Singleton<EventManager>.Instance._0024TNb<int, string>(EventID.PlayAnimation, PlayActorAnimation);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.RestoreAnimation, RestoreActorAnimation);
-		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.CampInteraction, PlayInteraction);
-		Singleton<EventManager>.Instance._0024TNb<int, int>(EventID.CampMovePath, CampMovePath);
-		Singleton<EventManager>.Instance._0024SNb(EventID.SelectCard_Close, OnSelectCardClose);
-		Singleton<EventManager>.Instance._0024tNb<Transform>(EventID.CampCameraClick, OnClick);
+		Singleton<EventManager>.Instance._0024Zob<int, string>(EventID.PlayAnimation, PlayActorAnimation);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.RestoreAnimation, RestoreActorAnimation);
+		Singleton<EventManager>.Instance._0024Zob<int, int>(EventID.CampInteraction, PlayInteraction);
+		Singleton<EventManager>.Instance._0024Zob<int, int>(EventID.CampMovePath, CampMovePath);
+		Singleton<EventManager>.Instance._0024Yob(EventID.SelectCard_Close, OnSelectCardClose);
+		Singleton<EventManager>.Instance._0024zob<Transform>(EventID.CampCameraClick, OnClick);
 		if (mCameraCtrl != null)
 		{
 			mCameraCtrl.UnRegisterEvent();
 		}
 	}
 
-	private void PlayActorAnimation(int _1, string _1)
+	private void PlayActorAnimation(int p1, string p2)
 	{
-		FindCharacter(_1)?.PlayerTimelineAnimation(_1);
+		FindCharacter(p1)?.PlayerTimelineAnimation(p2);
 	}
 
-	private void RestoreActorAnimation(int _1)
+	private void RestoreActorAnimation(int p1)
 	{
-		FindCharacter(_1)?.RestoreTimelineAnimation();
+		FindCharacter(p1)?.RestoreTimelineAnimation();
 	}
 
-	private void PlayInteraction(int _1, int _1)
+	private void PlayInteraction(int p1, int p2)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			CampCharacter campCharacter = FindCharacter(_1);
+			CampCharacter campCharacter = FindCharacter(p1);
 			if (campCharacter != null)
 			{
-				campCharacter.Show(_1: true);
-				campCharacter.TriggerInteractAction(_1);
+				campCharacter.Show(p1: true);
+				campCharacter.TriggerInteractAction(p2);
 			}
 		}
 		else if (!(mTriggerTimelineSlot == null))
 		{
-			mTriggerTimelineSlot.Character.Show(_1: true);
-			mTriggerTimelineSlot.Character.TriggerInteractAction(_1);
+			mTriggerTimelineSlot.Character.Show(p1: true);
+			mTriggerTimelineSlot.Character.TriggerInteractAction(p2);
 		}
 	}
 
-	private void CampMovePath(int _1, int _1)
+	private void CampMovePath(int p1, int p2)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			CharacterSlotSetting characterSlotSetting = FindCharacterSlotSetting(_1);
+			CharacterSlotSetting characterSlotSetting = FindCharacterSlotSetting(p1);
 			if (!(characterSlotSetting == null))
 			{
-				characterSlotSetting.Character.Show(_1: true);
-				characterSlotSetting.StartPath(_1);
+				characterSlotSetting.Character.Show(p1: true);
+				characterSlotSetting.StartPath(p2);
 			}
 		}
 		else if (!(mTriggerTimelineSlot == null))
 		{
-			mTriggerTimelineSlot.Character.Show(_1: true);
-			mTriggerTimelineSlot.StartPath(_1);
+			mTriggerTimelineSlot.Character.Show(p1: true);
+			mTriggerTimelineSlot.StartPath(p2);
 		}
 	}
 
@@ -2009,7 +2009,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 	{
 		if (IsActive)
 		{
-			QuestRefreshCamp(_1: true);
+			QuestRefreshCamp(p1: true);
 		}
 	}
 
@@ -2017,7 +2017,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 	{
 		foreach (KeyValuePair<int, ConfigDataCharacterRefreshInCamp> item in ConfigDataLoader.Instance.GetAllConfigDataCharacterRefreshInCamp())
 		{
-			if (item.Value.CharacterID.Count == 0 || !PlayerContext.GamePlayer._0024xlD(item.Key, out var _))
+			if (item.Value.CharacterID.Count == 0 || !PlayerContext.GamePlayer._0024zmD(item.Key, out var _))
 			{
 				continue;
 			}
@@ -2072,22 +2072,22 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 
 	private void HasTaskStep()
 	{
-		IEnumerable<ConfigDataCharacterRefreshInCamp> enumerable = from keyValuePair in mRemainRefreshCamp
+		IEnumerable<ConfigDataCharacterRefreshInCamp> p = from keyValuePair in mRemainRefreshCamp
 			where keyValuePair.Key.ValidCampSlotType == CampSlotType.CampSlotType_HasTask
 			select keyValuePair.Key;
-		RefreshAllSlot(enumerable);
-		enumerable = from keyValuePair in mRemainRefreshCamp
+		RefreshAllSlot(p);
+		p = from keyValuePair in mRemainRefreshCamp
 			where keyValuePair.Key.ValidCampSlotType == CampSlotType.CampSlotType_HasTask
 			select keyValuePair.Key;
-		if (enumerable.Count() > 0)
+		if (p.Count() > 0)
 		{
-			RefreshAllSlot(enumerable, 2);
+			RefreshAllSlot(p, 2);
 		}
 	}
 
 	public static List<int> GetCustomCharIds()
 	{
-		return GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>()?.GamePlayer._0024FyD().CardInfo.DisplayCharacterDic?.Select((KeyValuePair<BusinessCardDisPlayCharacterSite, CharSimplestInfo> keyValuePair) => keyValuePair.Value.CharId).ToList();
+		return GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>()?.GamePlayer._0024HzD().CardInfo.DisplayCharacterDic?.Select((KeyValuePair<BusinessCardDisPlayCharacterSite, CharSimplestInfo> p1) => p1.Value.CharId).ToList();
 	}
 
 	public void FillUseRandomStep()
@@ -2124,13 +2124,13 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			}
 			if (mRandomCharacters.Count < 3)
 			{
-				List<IStaticActor> list = PlayerContext.GamePlayer._0024QmD().ToList();
+				List<IStaticActor> list = PlayerContext.GamePlayer._0024SnD().ToList();
 				list.Shuffle();
 				foreach (IStaticActor item in list)
 				{
-					if ((customCharIds == null || !customCharIds.Contains(item._0024MIC())) && !usedCharacter.ContainsKey(item._0024MIC()))
+					if ((customCharIds == null || !customCharIds.Contains(item._0024IJC())) && !usedCharacter.ContainsKey(item._0024IJC()))
 					{
-						mRandomCharacters.Add(item._0024MIC());
+						mRandomCharacters.Add(item._0024IJC());
 						if (mRandomCharacters.Count >= 3)
 						{
 							break;
@@ -2170,24 +2170,24 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	private void StartTimeLineEndAction(int _1)
+	private void StartTimeLineEndAction(int p1)
 	{
-		Debug.Log("StartTimeLineEndAction " + _1);
-		m_netTask.SendStage(_1);
+		Debug.Log("StartTimeLineEndAction " + p1);
+		m_netTask.SendStage(p1);
 		mStartTimeline = null;
 	}
 
-	private void StartOperationTimeLineEndAction(ConfigDataOperationInCamp _1)
+	private void StartOperationTimeLineEndAction(ConfigDataOperationInCamp p1)
 	{
 		Debug.Log("StartOperationTimeLineEndAction");
 		mStartTimelineSlot = null;
-		if (_1.ShowType != DialogueShowTypeEnum.DialogueShowTypeEnum_LocalTimeLine)
+		if (p1.ShowType != DialogueShowTypeEnum.DialogueShowTypeEnum_LocalTimeLine)
 		{
 			Debug.Log("Send Index 0");
-			Instance.LockInteraction(_1: true);
+			Instance.LockInteraction(p1: true);
 			mTimelinePlayer.ServerReturn = false;
 			ConfigDataCharacterRefreshInCamp configDataCharacterRefreshInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterRefreshInCamp(mStartOperationChrRefreshID);
-			m_netTask.SendOpe(mStartOperationChrRefreshID, configDataCharacterRefreshInCamp.CharacterID.get_Item(0), _1.ID, Math.Min(_1.FuncInfos.Count - 1, 0));
+			m_netTask.SendOpe(mStartOperationChrRefreshID, configDataCharacterRefreshInCamp.CharacterID.get_Item(0), p1.ID, Math.Min(p1.FuncInfos.Count - 1, 0));
 		}
 		else
 		{
@@ -2196,18 +2196,18 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		EndRefreshView();
 	}
 
-	private void StartOperationDlgEndAction(int _1, int _1)
+	private void StartOperationDlgEndAction(int p1, int p2)
 	{
-		Debug.Log("StartOperationDlgEndAction:" + _1);
+		Debug.Log("StartOperationDlgEndAction:" + p1);
 		ConfigDataCharacterRefreshInCamp configDataCharacterRefreshInCamp = ConfigDataLoader.Instance.GetConfigDataCharacterRefreshInCamp(mStartOperationChrRefreshID);
-		m_netTask.SendOpe(mStartOperationChrRefreshID, configDataCharacterRefreshInCamp.CharacterID.get_Item(0), _1, Math.Min(mStartOperation.FuncInfos.Count - 1, _1));
+		m_netTask.SendOpe(mStartOperationChrRefreshID, configDataCharacterRefreshInCamp.CharacterID.get_Item(0), p2, Math.Min(mStartOperation.FuncInfos.Count - 1, p1));
 		EndRefreshView();
 		ShowUI(0.5f);
 	}
 
-	public void GMShowRefreshCharacterInCamp(ConfigDataCharacterRefreshInCamp _1, bool _1 = false)
+	public void GMShowRefreshCharacterInCamp(ConfigDataCharacterRefreshInCamp p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
 			LoadingUITask.StartLoadingUITask(LoadingType.Black, () =>
 			{
@@ -2219,7 +2219,7 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 			});
 			return;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			Debug.LogError("GMShowRefreshCharacterInCamp conf is null ");
 			return;
@@ -2228,10 +2228,10 @@ public class CampMapTask(string _1) : MapSceneTaskBase(_1)
 		for (int num = 0; num < mSlotSettings.Length; num++)
 		{
 			CharacterSlotSetting characterSlotSetting = mSlotSettings[num];
-			if (characterSlotSetting.IsValid(_1))
+			if (characterSlotSetting.IsValid(p1))
 			{
 				characterSlotSetting.Clear();
-				characterSlotSetting.SetRefreshCfg(_1, 0);
+				characterSlotSetting.SetRefreshCfg(p1, 0);
 				characterSlotSetting.CreateChr(isInDoor);
 			}
 		}

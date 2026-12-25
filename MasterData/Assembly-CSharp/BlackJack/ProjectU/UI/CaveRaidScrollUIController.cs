@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using BlackJack.BJFramework.Runtime.PlayerContext;
 using BlackJack.BJFramework.Runtime.Prefab;
 using BlackJack.BJFramework.Runtime.Scene;
+using BlackJack.BJFramework.Runtime.TaskNs;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
 using BlackJack.ProjectU.Battle;
@@ -128,29 +129,29 @@ public class CaveRaidScrollUIController : UIControllerBase
 		m_sliderCtrl = GameObjectUtility.AddControllerToGameObject<CaveRaidSliderUIController>(m_progressBarObj);
 		m_itemPool.Init(OnItemInit);
 		HideBtns();
-		ShowUseItemTip(_1: false);
+		ShowUseItemTip(p1: false);
 	}
 
-	public void RefreshChapter(CaveRaidChapterInfo _1, int _1, int _1, int _1)
+	public void RefreshChapter(CaveRaidChapterInfo p1, int p2, int p3, int p4)
 	{
-		ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(_1 + 1);
-		ConfigDataNumberInfo configDataNumberInfo2 = ConfigDataLoader.Instance.GetConfigDataNumberInfo(_1);
+		ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(p2 + 1);
+		ConfigDataNumberInfo configDataNumberInfo2 = ConfigDataLoader.Instance.GetConfigDataNumberInfo(p3);
 		m_progressText.text = $"{configDataNumberInfo.Complex}/{configDataNumberInfo2.Complex}";
-		m_sliderCtrl.UpdateView(_1, _1);
+		m_sliderCtrl.UpdateView(p1, p4);
 		m_sweepBtn.SetActiveSafely(CaveRaidSweepTipUITask.CanSweepCurrent());
 		m_sweepEnergyTxt.SetTextSafely(CaveRaidSweepTipUITask.GetSweepEnergy());
 	}
 
-	public void SetSpeedToggle(bool _1)
+	public void SetSpeedToggle(bool p1)
 	{
-		m_speedToggle.SetToggle(_1, _1: false);
+		m_speedToggle.SetToggle(p1, p2: false);
 	}
 
 	public void RefreshItemList()
 	{
 		m_itemPool.ReleaseAll();
-		UIUtility.AddBagItemList((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_MountainArtifact), m_bagItemList);
-		m_bagItemList.Sort((BagItem bagItem2, BagItem bagItem3) => bagItem2.m_itemId.CompareTo(bagItem3.m_itemId));
+		UIUtility.AddBagItemList((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Tud<BagItem>(ItemType.ItemType_MountainArtifact), m_bagItemList);
+		m_bagItemList.Sort((BagItem p1, BagItem p2) => p1.m_itemId.CompareTo(p2.m_itemId));
 		for (int num = 0; num < m_bagItemList.Count; num++)
 		{
 			BagItem bagItem = m_bagItemList.get_Item(num);
@@ -180,30 +181,30 @@ public class CaveRaidScrollUIController : UIControllerBase
 		m_mainStateCtrl.SetToUIStateExtra("Hide");
 	}
 
-	public void SetSliderFillAmmount(CaveRaidNodeInfo _1, float _1)
+	public void SetSliderFillAmmount(CaveRaidNodeInfo p1, float p2)
 	{
-		m_sliderCtrl.SetFillAmmount(_1, _1);
+		m_sliderCtrl.SetFillAmmount(p1, p2);
 	}
 
-	public void SetSliderItemState(int _1, CaveRaidSliderItemUIController.EState _1)
+	public void SetSliderItemState(int p1, CaveRaidSliderItemUIController.EState p2)
 	{
-		m_sliderCtrl.SetItemState(_1, _1);
+		m_sliderCtrl.SetItemState(p1, p2);
 		m_sweepEnergyTxt.SetTextSafely(CaveRaidSweepTipUITask.GetSweepEnergy());
 	}
 
-	public void SetPos(float _1)
+	public void SetPos(float p1)
 	{
-		m_sliderCtrl.SetPos(_1);
+		m_sliderCtrl.SetPos(p1);
 	}
 
-	public void AddSliderNode(int _1, float _1, float _1, float _1, float _1)
+	public void AddSliderNode(int p1, float p2, float p3, float p4, float p5)
 	{
-		m_sliderCtrl.AddSliderNode(_1, _1, _1, _1, _1);
+		m_sliderCtrl.AddSliderNode(p1, p2, p3, p4, p5);
 	}
 
-	public void ShowLevelInfo(bool _1)
+	public void ShowLevelInfo(bool p1)
 	{
-		m_isLevelPanelOpened = _1;
+		m_isLevelPanelOpened = p1;
 		RefreshItemList();
 	}
 
@@ -213,98 +214,98 @@ public class CaveRaidScrollUIController : UIControllerBase
 		RefreshItemList();
 	}
 
-	public void ShowEventBtn(Vector3 _1)
+	public void ShowEventBtn(Vector3 p1)
 	{
 		AudioPlayUtility.PlaySoundIndependently("EFT_ExclamationMark_1");
-		m_bossBtn.SetActiveSafely(_1: false);
-		m_battleBtn.SetActiveSafely(_1: false);
-		m_eventBtn.SetActiveSafely(_1: true);
-		m_pickBtn.SetActiveSafely(_1: false);
-		SetLocalPosByWorldPos(m_btnGroups.transform as RectTransform, _1, m_sceneCamera);
+		m_bossBtn.SetActiveSafely(p2: false);
+		m_battleBtn.SetActiveSafely(p2: false);
+		m_eventBtn.SetActiveSafely(p2: true);
+		m_pickBtn.SetActiveSafely(p2: false);
+		SetLocalPosByWorldPos(m_btnGroups.transform as RectTransform, p1, m_sceneCamera);
 	}
 
-	public void ShowBattleBtn(CaveRaidBattleNodeInfo _1, Vector3 _1)
+	public void ShowBattleBtn(CaveRaidBattleNodeInfo p1, Vector3 p2)
 	{
-		ShowBattleBtn(_1);
-		SetLocalPosByWorldPos(m_btnGroups.transform as RectTransform, _1, m_charCamera);
+		ShowBattleBtn(p1);
+		SetLocalPosByWorldPos(m_btnGroups.transform as RectTransform, p2, m_charCamera);
 	}
 
-	public void ShowBattleBtn(CaveRaidBattleNodeInfo _1)
+	public void ShowBattleBtn(CaveRaidBattleNodeInfo p1)
 	{
-		bool flag = _1.config.Type == MountainBattleNodeType.MountainBattleNodeType_Boss;
+		bool flag = p1.config.Type == MountainBattleNodeType.MountainBattleNodeType_Boss;
 		m_bossBtn.SetActiveSafely(flag);
 		m_battleBtn.SetActiveSafely(!flag);
-		m_eventBtn.SetActiveSafely(_1: false);
-		m_pickBtn.SetActiveSafely(_1: false);
+		m_eventBtn.SetActiveSafely(p2: false);
+		m_pickBtn.SetActiveSafely(p2: false);
 	}
 
 	public void ShowPickBtn()
 	{
-		m_bossBtn.SetActiveSafely(_1: false);
-		m_battleBtn.SetActiveSafely(_1: false);
-		m_eventBtn.SetActiveSafely(_1: false);
-		m_pickBtn.SetActiveSafely(_1: true);
+		m_bossBtn.SetActiveSafely(p2: false);
+		m_battleBtn.SetActiveSafely(p2: false);
+		m_eventBtn.SetActiveSafely(p2: false);
+		m_pickBtn.SetActiveSafely(p2: true);
 	}
 
 	public void HideBtns()
 	{
-		m_bossBtn.SetActiveSafely(_1: false);
-		m_battleBtn.SetActiveSafely(_1: false);
-		m_eventBtn.SetActiveSafely(_1: false);
-		m_pickBtn.SetActiveSafely(_1: false);
+		m_bossBtn.SetActiveSafely(p2: false);
+		m_battleBtn.SetActiveSafely(p2: false);
+		m_eventBtn.SetActiveSafely(p2: false);
+		m_pickBtn.SetActiveSafely(p2: false);
 	}
 
-	public void SetCamera(Camera _1, Camera _1)
+	public void SetCamera(Camera p1, Camera p2)
 	{
-		m_charCamera = _1;
-		m_sceneCamera = _1;
+		m_charCamera = p2;
+		m_sceneCamera = p1;
 	}
 
-	public void ShowUseItemTip(bool _1)
+	public void ShowUseItemTip(bool p1)
 	{
-		m_useHintObj.SetActiveSafely(_1 && CheckHaveAssistItem());
+		m_useHintObj.SetActiveSafely(p1 && CheckHaveAssistItem());
 	}
 
-	private void OnItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		CaveRaidItemUIController caveRaidItemUIController = GameObjectUtility.AddControllerToGameObject<CaveRaidItemUIController>(_1.obj);
+		CaveRaidItemUIController caveRaidItemUIController = GameObjectUtility.AddControllerToGameObject<CaveRaidItemUIController>(p1.obj);
 		caveRaidItemUIController.actionOnClick = OnItemClick;
-		_1.AddComponent(caveRaidItemUIController);
+		p1.AddComponent(caveRaidItemUIController);
 	}
 
-	private void OnItemClick(CaveRaidItemUIController _1)
+	private void OnItemClick(CaveRaidItemUIController p1)
 	{
-		int itemId = _1.itemInfo.m_itemId;
-		ItemType itemType = _1.itemInfo.m_type;
+		int itemId = p1.itemInfo.m_itemId;
+		ItemType itemType = p1.itemInfo.m_type;
 		if (m_isLevelPanelOpened)
 		{
 			if (!UnchartedUIUtility.CheckItemAssist(itemId))
 			{
 				return;
 			}
-			CommonUITask.Instance.ShowItemDescView(itemType, itemId, _1.gameObject);
-			CommonUITask.Instance.SetItemDescUseBtn(_1: true, ItemDescUIController.EUseBtnState.Use, () =>
+			CommonUITask.Instance.ShowItemDescView(itemType, itemId, p1.gameObject);
+			CommonUITask.Instance.SetItemDescUseBtn(p1: true, ItemDescUIController.EUseBtnState.Use, () =>
 			{
 				if (actionOnItemClicked != null)
 				{
-					actionOnItemClicked(_1.itemInfo);
+					actionOnItemClicked(p1.itemInfo);
 				}
-				m_usedItemInfo = _1.itemInfo;
+				m_usedItemInfo = p1.itemInfo;
 				RefreshItemList();
 			});
 			return;
 		}
-		CommonUITask.Instance.ShowItemDescView(itemType, itemId, _1.gameObject);
+		CommonUITask.Instance.ShowItemDescView(itemType, itemId, p1.gameObject);
 		if (!UnchartedUIUtility.CheckItemRevive(itemId))
 		{
 			return;
 		}
 		List<int> deadActorList = new List<int>();
-		deadActorList.AddRange(GameStaticVar.gamePlayer._0024kYD());
-		CommonUITask.Instance.SetItemDescUseBtn(_1: true, ItemDescUIController.EUseBtnState.Use, () =>
+		deadActorList.AddRange(GameStaticVar.gamePlayer._0024mZD());
+		CommonUITask.Instance.SetItemDescUseBtn(p1: true, ItemDescUIController.EUseBtnState.Use, () =>
 		{
 			ItemUseNetTask task = new ItemUseNetTask(itemId, itemType, 1);
-			task.EventOnStop += delegate
+			task.EventOnStop += (Task task2) =>
 			{
 				if (task.Result != 0)
 				{
@@ -312,21 +313,21 @@ public class CaveRaidScrollUIController : UIControllerBase
 				}
 				else
 				{
-					Singleton<EventManager>.Instance._0024wNb(EventID.Bag_ItemUseSuccess, itemId, itemType);
+					Singleton<EventManager>.Instance._0024cOb(EventID.Bag_ItemUseSuccess, itemId, itemType);
 					CommonUITask.Instance.HideItemDescView();
-					int num = -1;
+					int p2 = -1;
 					foreach (int item in deadActorList)
 					{
-						if (!GameStaticVar.gamePlayer._0024kYD().Contains(item))
+						if (!GameStaticVar.gamePlayer._0024mZD().Contains(item))
 						{
-							num = item;
+							p2 = item;
 							break;
 						}
 					}
-					ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
+					ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p2);
 					if (configDataCharacterInfo != null)
 					{
-						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_CaveRaidReviveActor), ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey)));
+						TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_CaveRaidReviveActor), ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey)));
 					}
 				}
 			};
@@ -414,24 +415,24 @@ public class CaveRaidScrollUIController : UIControllerBase
 		}
 	}
 
-	private void OnSpeedToggleChanged(bool _1)
+	private void OnSpeedToggleChanged(bool p1)
 	{
-		LocalUserConfig.Instance.Data.CaveRaidSppedUp = _1;
+		LocalUserConfig.Instance.Data.CaveRaidSppedUp = p1;
 		LocalUserConfig.Instance.Save();
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScale(ETimeScaleId.CaveRaid, _1 ? 3f : 1f);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScale(ETimeScaleId.CaveRaid, p1 ? 3f : 1f);
 	}
 
-	private void SetLocalPosByWorldPos(RectTransform _1, Vector3 _1, Camera _1)
+	private void SetLocalPosByWorldPos(RectTransform p1, Vector3 p2, Camera p3)
 	{
-		Vector3 vector = _1.WorldToScreenPoint(_1);
+		Vector3 vector = p3.WorldToScreenPoint(p2);
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
-		RectTransformUtility.ScreenPointToLocalPointInRectangle(_1.parent as RectTransform, vector, uiSceneGroup1Camera, out var localPoint);
-		_1.anchoredPosition = localPoint;
+		RectTransformUtility.ScreenPointToLocalPointInRectangle(p1.parent as RectTransform, vector, uiSceneGroup1Camera, out var localPoint);
+		p1.anchoredPosition = localPoint;
 	}
 
 	private bool CheckHaveAssistItem()
 	{
-		UIUtility.AddBagItemList((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Rtd<BagItem>(ItemType.ItemType_MountainArtifact), m_bagItemList);
+		UIUtility.AddBagItemList((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024Tud<BagItem>(ItemType.ItemType_MountainArtifact), m_bagItemList);
 		bool result = false;
 		for (int i = 0; i < m_bagItemList.Count; i++)
 		{

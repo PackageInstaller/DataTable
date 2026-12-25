@@ -6,89 +6,89 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class GuildDataContainerBase : IGuildDataContainerBase
 {
-	private GuildDataSectionBase _0024Rsb;
+	private GuildDataSectionBase _0024oSb;
 
-	public virtual void _0024xaE(GuildDataSectionBase _1)
+	public virtual void _0024mBE(GuildDataSectionBase p1)
 	{
-		_0024Rsb = _1;
+		_0024oSb = p1;
 	}
 
-	public ulong _0024raE()
+	public ulong _0024gBE()
 	{
-		return _0024Rsb.m_guildInfo.GuildId;
+		return _0024oSb.m_guildInfo.GuildId;
 	}
 
-	public void _0024RaE(ulong _1)
+	public void _0024GBE(ulong p1)
 	{
-		_0024Rsb.m_guildInfo.GuildId = _1;
-		_0024Rsb._0024uGd();
+		_0024oSb.m_guildInfo.GuildId = p1;
+		_0024oSb._0024wHd();
 	}
 
-	public DateTime _0024saE()
+	public DateTime _0024hBE()
 	{
-		return _0024Rsb.m_guildInfo.CanJoinGuildTime;
+		return _0024oSb.m_guildInfo.CanJoinGuildTime;
 	}
 
-	public void _0024SaE(DateTime _1)
+	public void _0024HBE(DateTime p1)
 	{
-		_0024Rsb.m_guildInfo.CanJoinGuildTime = _1;
-		_0024Rsb._0024uGd();
+		_0024oSb.m_guildInfo.CanJoinGuildTime = p1;
+		_0024oSb._0024wHd();
 	}
 
-	public void _0024taE()
+	public void _0024iBE()
 	{
-		_0024Rsb.m_guildInfo.IsKickOut = true;
-		_0024Rsb._0024uGd();
+		_0024oSb.m_guildInfo.IsKickOut = true;
+		_0024oSb._0024wHd();
 	}
 
-	public void _0024TaE()
+	public void _0024IBE()
 	{
-		_0024Rsb.m_guildInfo.IsKickOut = false;
-		_0024Rsb._0024uGd();
+		_0024oSb.m_guildInfo.IsKickOut = false;
+		_0024oSb._0024wHd();
 	}
 
-	public bool _0024uaE()
+	public bool _0024jBE()
 	{
-		return _0024Rsb.m_guildInfo.IsKickOut;
+		return _0024oSb.m_guildInfo.IsKickOut;
 	}
 
-	public List<GuildInviteInfo> _0024UaE()
+	public List<GuildInviteInfo> _0024JBE()
 	{
-		return _0024Rsb.m_guildInfo.InviteInfos;
+		return _0024oSb.m_guildInfo.InviteInfos;
 	}
 
-	public GuildInviteInfo _0024vaE(ulong _1)
+	public GuildInviteInfo _0024kBE(ulong p1)
 	{
-		return _0024Rsb.m_guildInfo.InviteInfos.Find((GuildInviteInfo guildInviteInfo) => guildInviteInfo.GuildId == _1);
+		return _0024oSb.m_guildInfo.InviteInfos.Find((GuildInviteInfo guildInviteInfo) => guildInviteInfo.GuildId == p1);
 	}
 
-	public void _0024VaE(GuildInviteInfo _1)
+	public void _0024KBE(GuildInviteInfo p1)
 	{
-		if (_0024vaE(_1.GuildId) == null)
+		if (_0024kBE(p1.GuildId) == null)
 		{
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_GuildInviteMaxCount);
-			if (_0024Rsb.m_guildInfo.InviteInfos.Count >= configDataConfigableConstInt)
+			if (_0024oSb.m_guildInfo.InviteInfos.Count >= configDataConfigableConstInt)
 			{
-				_0024Rsb.m_guildInfo.InviteInfos.RemoveAt(0);
+				_0024oSb.m_guildInfo.InviteInfos.RemoveAt(0);
 			}
-			_0024Rsb.m_guildInfo.InviteInfos.Add(_1);
-			_0024Rsb._0024uGd();
+			_0024oSb.m_guildInfo.InviteInfos.Add(p1);
+			_0024oSb._0024wHd();
 		}
 	}
 
-	public void _0024waE(ulong _1)
+	public void _0024lBE(ulong p1)
 	{
-		GuildInviteInfo guildInviteInfo = _0024vaE(_1);
+		GuildInviteInfo guildInviteInfo = _0024kBE(p1);
 		if (guildInviteInfo != null)
 		{
-			_0024Rsb.m_guildInfo.InviteInfos.Remove(guildInviteInfo);
-			_0024Rsb._0024uGd();
+			_0024oSb.m_guildInfo.InviteInfos.Remove(guildInviteInfo);
+			_0024oSb._0024wHd();
 		}
 	}
 
-	public void _0024WaE()
+	public void _0024LBE()
 	{
-		_0024Rsb.m_guildInfo.InviteInfos.Clear();
-		_0024Rsb._0024uGd();
+		_0024oSb.m_guildInfo.InviteInfos.Clear();
+		_0024oSb._0024wHd();
 	}
 }

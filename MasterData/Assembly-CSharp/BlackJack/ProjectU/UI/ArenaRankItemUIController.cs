@@ -42,16 +42,16 @@ public class ArenaRankItemUIController : UIControllerBase
 
 	public ScrollItemBaseUIController ScrollItemCtrl { get; set; }
 
-	public void UpdateView(ArenaTopRankUserSummary _1, int _1)
+	public void UpdateView(ArenaTopRankUserSummary p1, int p2)
 	{
-		m_switchState.SetToUIStateExtra((_1 % 2 == 1) ? "White" : "Normal");
-		m_rankValue.text = _1.ToString();
-		m_selfRankUIState.SetToUIStateExtra(ArenaHelper._0024GDb(_1), true);
-		m_nameValue.text = _1.UserSummary.Name;
-		UIUtility.SetPlayerNameplate(m_nameTagDummy, _1.UserSummary.EquipTitleId);
-		m_levelValue.text = _1.UserSummary.Level.ToString();
-		UIUtility.SetPlayerHeadIcon(_1.UserSummary, m_headIcon, m_rarityImage, m_headFrameDummy);
-		m_integralValue.text = _1.ArenaPoints.ToString();
+		m_switchState.SetToUIStateExtra((p2 % 2 == 1) ? "White" : "Normal");
+		m_rankValue.text = p2.ToString();
+		m_selfRankUIState.SetToUIStateExtra(ArenaHelper._0024meb(p2), p2: true);
+		m_nameValue.text = p1.UserSummary.Name;
+		UIUtility.SetPlayerNameplate(m_nameTagDummy, p1.UserSummary.EquipTitleId);
+		m_levelValue.text = p1.UserSummary.Level.ToString();
+		UIUtility.SetPlayerHeadIcon(p1.UserSummary, m_headIcon, m_rarityImage, m_headFrameDummy);
+		m_integralValue.text = p1.ArenaPoints.ToString();
 	}
 
 	public void Init()
@@ -60,12 +60,12 @@ public class ArenaRankItemUIController : UIControllerBase
 		ScrollItemCtrl.Init(this);
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		if (ScrollItemCtrl == null)
 		{
 			ScrollItemCtrl = gameObject.GetComponent<ScrollItemBaseUIController>();
 		}
-		ScrollItemCtrl.EventOnUIItemNeedFill = _1;
+		ScrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 }

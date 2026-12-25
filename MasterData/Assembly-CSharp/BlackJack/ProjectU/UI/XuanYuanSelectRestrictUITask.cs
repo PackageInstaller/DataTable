@@ -7,7 +7,7 @@ using Google.Protobuf.Collections;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XuanYuanSelectRestrictUITask(string _1) : UITask("XuanYuanSelectRestrictUITask")
+public class XuanYuanSelectRestrictUITask(string p1) : UITask("XuanYuanSelectRestrictUITask")
 {
 	private List<int> m_originRestrictLst = new List<int>();
 
@@ -38,10 +38,10 @@ public class XuanYuanSelectRestrictUITask(string _1) : UITask("XuanYuanSelectRes
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrls;
 
-	public static void StartTask(UIIntent _1 = null, int _1 = 0)
+	public static void StartTask(UIIntent p1 = null, int p2 = 0)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "XuanYuanSelectRestrictUITask");
-		uIIntentReturnable.SetParam("selectrestrict", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "XuanYuanSelectRestrictUITask");
+		uIIntentReturnable.SetParam("selectrestrict", p2);
 		UIManager.Instance.StartUITask(uIIntentReturnable);
 	}
 
@@ -73,21 +73,21 @@ public class XuanYuanSelectRestrictUITask(string _1) : UITask("XuanYuanSelectRes
 		m_mainCtrl.UpdateView(repeatedField, structParam);
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		XuanYuanSwordTowerClimbData.Instance.SetRestrictIds(m_originRestrictLst);
 		CloseTask();
 	}
 
-	private void OnConfirmBtnClick(UIControllerBase _1)
+	private void OnConfirmBtnClick(UIControllerBase p1)
 	{
 		CloseTask();
 	}
 
 	private void CloseTask()
 	{
-		UIProcess uIProcess = m_mainCtrl.CreateUIProcess("Close");
-		PlayUIProcess(uIProcess, _1: true, (UIProcess uIProcess2, bool flag) =>
+		UIProcess p = m_mainCtrl.CreateUIProcess("Close");
+		PlayUIProcess(p, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{

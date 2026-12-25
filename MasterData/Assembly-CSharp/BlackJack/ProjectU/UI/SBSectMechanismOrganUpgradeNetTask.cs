@@ -10,9 +10,9 @@ public class SBSectMechanismOrganUpgradeNetTask : NetWorkTaskBase
 
 	private ProjectUPlayerContext PlayerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public SBSectMechanismOrganUpgradeNetTask(int _1)
+	public SBSectMechanismOrganUpgradeNetTask(int p1)
 	{
-		m_organId = _1;
+		m_organId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class SBSectMechanismOrganUpgradeNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSBSectOrganUpgradeAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, int _1)
+	private void OnNetAck(int p1, int p2)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

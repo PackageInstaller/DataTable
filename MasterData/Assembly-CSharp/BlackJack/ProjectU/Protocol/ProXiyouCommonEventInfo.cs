@@ -129,16 +129,16 @@ public sealed class ProXiyouCommonEventInfo : IMessage<ProXiyouCommonEventInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ProXiyouCommonEventInfo(ProXiyouCommonEventInfo _1)
+	public ProXiyouCommonEventInfo(ProXiyouCommonEventInfo p1)
 		: this()
 	{
-		EventType_ = _1.EventType_;
-		EventInfo_ = ((_1.EventInfo_ != null) ? _1.EventInfo_.Clone() : null);
-		ChooseEventInfo_ = ((_1.ChooseEventInfo_ != null) ? _1.ChooseEventInfo_.Clone() : null);
-		ShopEventInfo_ = ((_1.ShopEventInfo_ != null) ? _1.ShopEventInfo_.Clone() : null);
-		RewardEventInfo_ = ((_1.RewardEventInfo_ != null) ? _1.RewardEventInfo_.Clone() : null);
-		BattleEventInfo_ = ((_1.BattleEventInfo_ != null) ? _1.BattleEventInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EventType_ = p1.EventType_;
+		EventInfo_ = ((p1.EventInfo_ != null) ? p1.EventInfo_.Clone() : null);
+		ChooseEventInfo_ = ((p1.ChooseEventInfo_ != null) ? p1.ChooseEventInfo_.Clone() : null);
+		ShopEventInfo_ = ((p1.ShopEventInfo_ != null) ? p1.ShopEventInfo_.Clone() : null);
+		RewardEventInfo_ = ((p1.RewardEventInfo_ != null) ? p1.RewardEventInfo_.Clone() : null);
+		BattleEventInfo_ = ((p1.BattleEventInfo_ != null) ? p1.BattleEventInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ProXiyouCommonEventInfo : IMessage<ProXiyouCommonEventInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProXiyouCommonEventInfo);
+		return Equals(p1 as ProXiyouCommonEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProXiyouCommonEventInfo _1)
+	public bool Equals(ProXiyouCommonEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EventType != _1.EventType)
+		if (EventType != p1.EventType)
 		{
 			return false;
 		}
-		if (!object.Equals(EventInfo, _1.EventInfo))
+		if (!object.Equals(EventInfo, p1.EventInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(ChooseEventInfo, _1.ChooseEventInfo))
+		if (!object.Equals(ChooseEventInfo, p1.ChooseEventInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(ShopEventInfo, _1.ShopEventInfo))
+		if (!object.Equals(ShopEventInfo, p1.ShopEventInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(RewardEventInfo, _1.RewardEventInfo))
+		if (!object.Equals(RewardEventInfo, p1.RewardEventInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(BattleEventInfo, _1.BattleEventInfo))
+		if (!object.Equals(BattleEventInfo, p1.BattleEventInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ProXiyouCommonEventInfo : IMessage<ProXiyouCommonEventInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EventType != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EventType);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EventType);
 		}
 		if (EventInfo_ != null)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteMessage(EventInfo);
+			p1.WriteRawTag(82);
+			p1.WriteMessage(EventInfo);
 		}
 		if (ChooseEventInfo_ != null)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteMessage(ChooseEventInfo);
+			p1.WriteRawTag(90);
+			p1.WriteMessage(ChooseEventInfo);
 		}
 		if (ShopEventInfo_ != null)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteMessage(ShopEventInfo);
+			p1.WriteRawTag(98);
+			p1.WriteMessage(ShopEventInfo);
 		}
 		if (RewardEventInfo_ != null)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteMessage(RewardEventInfo);
+			p1.WriteRawTag(106);
+			p1.WriteMessage(RewardEventInfo);
 		}
 		if (BattleEventInfo_ != null)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteMessage(BattleEventInfo);
+			p1.WriteRawTag(114);
+			p1.WriteMessage(BattleEventInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,107 +307,107 @@ public sealed class ProXiyouCommonEventInfo : IMessage<ProXiyouCommonEventInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProXiyouCommonEventInfo _1)
+	public void MergeFrom(ProXiyouCommonEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.EventType != 0)
+		if (p1.EventType != 0)
 		{
-			EventType = _1.EventType;
+			EventType = p1.EventType;
 		}
-		if (_1.EventInfo_ != null)
+		if (p1.EventInfo_ != null)
 		{
 			if (EventInfo_ == null)
 			{
 				EventInfo_ = new ProXiyouEventInfo();
 			}
-			EventInfo.MergeFrom(_1.EventInfo);
+			EventInfo.MergeFrom(p1.EventInfo);
 		}
-		if (_1.ChooseEventInfo_ != null)
+		if (p1.ChooseEventInfo_ != null)
 		{
 			if (ChooseEventInfo_ == null)
 			{
 				ChooseEventInfo_ = new ProXiyouChooseEventInfo();
 			}
-			ChooseEventInfo.MergeFrom(_1.ChooseEventInfo);
+			ChooseEventInfo.MergeFrom(p1.ChooseEventInfo);
 		}
-		if (_1.ShopEventInfo_ != null)
+		if (p1.ShopEventInfo_ != null)
 		{
 			if (ShopEventInfo_ == null)
 			{
 				ShopEventInfo_ = new ProXiyouShopEventInfo();
 			}
-			ShopEventInfo.MergeFrom(_1.ShopEventInfo);
+			ShopEventInfo.MergeFrom(p1.ShopEventInfo);
 		}
-		if (_1.RewardEventInfo_ != null)
+		if (p1.RewardEventInfo_ != null)
 		{
 			if (RewardEventInfo_ == null)
 			{
 				RewardEventInfo_ = new ProXiyouRewardEventInfo();
 			}
-			RewardEventInfo.MergeFrom(_1.RewardEventInfo);
+			RewardEventInfo.MergeFrom(p1.RewardEventInfo);
 		}
-		if (_1.BattleEventInfo_ != null)
+		if (p1.BattleEventInfo_ != null)
 		{
 			if (BattleEventInfo_ == null)
 			{
 				BattleEventInfo_ = new ProXiyouBattleEventInfo();
 			}
-			BattleEventInfo.MergeFrom(_1.BattleEventInfo);
+			BattleEventInfo.MergeFrom(p1.BattleEventInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EventType = _1.ReadInt32();
+				EventType = p1.ReadInt32();
 				break;
 			case 82u:
 				if (EventInfo_ == null)
 				{
 					EventInfo_ = new ProXiyouEventInfo();
 				}
-				_1.ReadMessage(EventInfo_);
+				p1.ReadMessage(EventInfo_);
 				break;
 			case 90u:
 				if (ChooseEventInfo_ == null)
 				{
 					ChooseEventInfo_ = new ProXiyouChooseEventInfo();
 				}
-				_1.ReadMessage(ChooseEventInfo_);
+				p1.ReadMessage(ChooseEventInfo_);
 				break;
 			case 98u:
 				if (ShopEventInfo_ == null)
 				{
 					ShopEventInfo_ = new ProXiyouShopEventInfo();
 				}
-				_1.ReadMessage(ShopEventInfo_);
+				p1.ReadMessage(ShopEventInfo_);
 				break;
 			case 106u:
 				if (RewardEventInfo_ == null)
 				{
 					RewardEventInfo_ = new ProXiyouRewardEventInfo();
 				}
-				_1.ReadMessage(RewardEventInfo_);
+				p1.ReadMessage(RewardEventInfo_);
 				break;
 			case 114u:
 				if (BattleEventInfo_ == null)
 				{
 					BattleEventInfo_ = new ProXiyouBattleEventInfo();
 				}
-				_1.ReadMessage(BattleEventInfo_);
+				p1.ReadMessage(BattleEventInfo_);
 				break;
 			}
 		}

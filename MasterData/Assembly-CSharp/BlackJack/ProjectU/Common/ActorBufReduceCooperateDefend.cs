@@ -4,30 +4,30 @@ namespace BlackJack.ProjectU.Common;
 
 public sealed class ActorBufReduceCooperateDefend : ActorBufBase
 {
-	public ActorBufReduceCooperateDefend(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufReduceCooperateDefend(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	public int _0024Ar()
+	public int _0024Br()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	public static int _0024br(BattleActorChar _1)
+	public static int _0024cr(BattleActorChar p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 0;
 		}
 		long num = 0L;
-		foreach (ActorBufReduceCooperateDefend item in _1._0024sgC<ActorBufReduceCooperateDefend>(BufFuncType.BufFuncType_ReduceCooperateDefend))
+		foreach (ActorBufReduceCooperateDefend item in p1._0024ohC<ActorBufReduceCooperateDefend>(BufFuncType.BufFuncType_ReduceCooperateDefend))
 		{
-			if (!item._0024zkC())
+			if (!item._0024WlC())
 			{
 				continue;
 			}
-			int num2 = item._0024Ar();
+			int num2 = item._0024Br();
 			if (num2 > 0)
 			{
 				num += num2;

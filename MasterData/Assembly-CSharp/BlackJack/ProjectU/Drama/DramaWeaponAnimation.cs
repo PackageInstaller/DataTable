@@ -68,63 +68,63 @@ public class DramaWeaponAnimation : DramaBase
 		}
 	}
 
-	public override bool TryGet(string _1, ref bool _1)
+	public override bool TryGet(string p1, ref bool p2)
 	{
-		if (_1 != null && _1 == "autoIdle")
+		if (p1 != null && p1 == "autoIdle")
 		{
-			_1 = mbAutoIdle;
+			p2 = mbAutoIdle;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override bool TryGet(string _1, ref int _1)
+	public override bool TryGet(string p1, ref int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "animationType":
-			_1 = (int)meAnimation;
+			p2 = (int)meAnimation;
 			return true;
 		case "weaponType":
-			_1 = (int)meWeaponType;
+			p2 = (int)meWeaponType;
 			return true;
 		default:
-			return base.TryGet(_1, ref _1);
+			return base.TryGet(p1, ref p2);
 		}
 	}
 
-	public override void Set(string _1, bool _1)
+	public override void Set(string p1, bool p2)
 	{
-		if (_1 != null && _1 == "autoIdle")
+		if (p1 != null && p1 == "autoIdle")
 		{
-			mbAutoIdle = _1;
+			mbAutoIdle = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
-	public override void Set(string _1, int _1)
+	public override void Set(string p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "animationType":
-			meAnimation = (E_ANIMATION)_1;
+			meAnimation = (E_ANIMATION)p2;
 			break;
 		case "weaponType":
-			meWeaponType = (E_WEAPON_TYPE)_1;
+			meWeaponType = (E_WEAPON_TYPE)p2;
 			break;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
 	{
 		bool result = TryGet("actorRoot", ref mActor);
-		int  = 0;
-		TryGet("animationType", ref );
-		meAnimation = (E_ANIMATION);
-		int _2 = 0;
-		TryGet("weaponType", ref _2);
-		meWeaponType = (E_WEAPON_TYPE)_2;
+		int p = 0;
+		TryGet("animationType", ref p);
+		meAnimation = (E_ANIMATION)p;
+		int p2 = 0;
+		TryGet("weaponType", ref p2);
+		meWeaponType = (E_WEAPON_TYPE)p2;
 		base.ParseData();
 		return result;
 	}
@@ -163,7 +163,7 @@ public class DramaWeaponAnimation : DramaBase
 		base.OnStart();
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		if (mWeaponAnim != null)
 		{
@@ -182,9 +182,9 @@ public class DramaWeaponAnimation : DramaBase
 		}
 	}
 
-	private string AnimatorString(E_ANIMATION _1)
+	private string AnimatorString(E_ANIMATION p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			E_ANIMATION.E_ATTACK => "Attack", 
 			E_ANIMATION.E_IDLE => "Idle", 

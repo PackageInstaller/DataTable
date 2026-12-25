@@ -9,7 +9,7 @@ using BlackJack.ProjectU.PlayerContext;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XYSTreasureCardUITask(string _1) : UITask(typeof(XYSTreasureCardUITask).Name)
+public class XYSTreasureCardUITask(string p1) : UITask(typeof(XYSTreasureCardUITask).Name)
 {
 	private enum PipeLineStateMaskType
 	{
@@ -57,9 +57,9 @@ public class XYSTreasureCardUITask(string _1) : UITask(typeof(XYSTreasureCardUIT
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static XYSTreasureCardUITask StartUITask(UIIntentReturnable _1, Action _1 = null)
+	public static XYSTreasureCardUITask StartUITask(UIIntentReturnable p1, Action p2 = null)
 	{
-		if (!(UIManager.Instance.StartUITask(_1, _1: true, _1: false, _1) is XYSTreasureCardUITask result))
+		if (!(UIManager.Instance.StartUITask(p1, p2: true, p3: false, p2) is XYSTreasureCardUITask result))
 		{
 			Debug.LogError("start XYSTreasureCardUITask Error!");
 			return null;
@@ -67,17 +67,17 @@ public class XYSTreasureCardUITask(string _1) : UITask(typeof(XYSTreasureCardUIT
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_currPipeLineCtx = GetPipeLineCtx();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -139,7 +139,7 @@ public class XYSTreasureCardUITask(string _1) : UITask(typeof(XYSTreasureCardUIT
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
 		m_currentToggleType = TreasureToggleType.AllTreasure;
 		m_isSortBtnUp = false;
@@ -174,24 +174,24 @@ public class XYSTreasureCardUITask(string _1) : UITask(typeof(XYSTreasureCardUIT
 		m_mainController.SetButtonClickListener("m_backButton", OnBackButtonClick);
 		m_mainController.SetButtonClickListener("m_orderButton", OnOrderButtonClick);
 		m_mainController.SetButtonClickListener("m_explainButton", OnExplainButtonClick);
-		m_mainController.SetToggleValueChangedListener("m_allTreasureToggle", (UIControllerBase uIControllerBase, bool flag) =>
+		m_mainController.SetToggleValueChangedListener("m_allTreasureToggle", (UIControllerBase p1, bool p2) =>
 		{
-			OnToggleClick(TreasureToggleType.AllTreasure, flag);
+			OnToggleClick(TreasureToggleType.AllTreasure, p2);
 		});
-		m_mainController.SetToggleValueChangedListener("m_ownedTreasureToggle", (UIControllerBase uIControllerBase, bool flag) =>
+		m_mainController.SetToggleValueChangedListener("m_ownedTreasureToggle", (UIControllerBase p1, bool p2) =>
 		{
-			OnToggleClick(TreasureToggleType.OwnedTreasure, flag);
+			OnToggleClick(TreasureToggleType.OwnedTreasure, p2);
 		});
-		m_mainController.SetToggleValueChangedListener("m_unOwnTreasureToggle", (UIControllerBase uIControllerBase, bool flag) =>
+		m_mainController.SetToggleValueChangedListener("m_unOwnTreasureToggle", (UIControllerBase p1, bool p2) =>
 		{
-			OnToggleClick(TreasureToggleType.UnOwnTreasure, flag);
+			OnToggleClick(TreasureToggleType.UnOwnTreasure, p2);
 		});
-		Singleton<EventManager>.Instance._0024qNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024wob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void UnRegisterListener()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Reconnect_OnPlayerInfoInitEnd, OnReconnectPlayerInfoInitEnd);
 	}
 
 	private void OnReconnectPlayerInfoInitEnd()
@@ -203,7 +203,7 @@ public class XYSTreasureCardUITask(string _1) : UITask(typeof(XYSTreasureCardUIT
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
@@ -212,7 +212,7 @@ public class XYSTreasureCardUITask(string _1) : UITask(typeof(XYSTreasureCardUIT
 		});
 	}
 
-	private void OnOrderButtonClick(UIControllerBase _1)
+	private void OnOrderButtonClick(UIControllerBase p1)
 	{
 		m_isSortBtnUp = !m_isSortBtnUp;
 		m_currentTreasureItem = default;
@@ -227,30 +227,30 @@ public class XYSTreasureCardUITask(string _1) : UITask(typeof(XYSTreasureCardUIT
 		}
 	}
 
-	private void OnExplainButtonClick(UIControllerBase _1)
+	private void OnExplainButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_ClimbTowerHeadbook);
 	}
 
-	private void OnToggleClick(TreasureToggleType _1, bool _1)
+	private void OnToggleClick(TreasureToggleType p1, bool p2)
 	{
-		if (_1 && _1 != m_currentToggleType)
+		if (p2 && p1 != m_currentToggleType)
 		{
-			m_currentToggleType = _1;
+			m_currentToggleType = p1;
 			m_currentTreasureItem = default;
 			EnablePipelineStateMask(PipeLineStateMaskType.TabItemChange);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 
 	private void InitTreasureCache()
@@ -265,19 +265,19 @@ public class XYSTreasureCardUITask(string _1) : UITask(typeof(XYSTreasureCardUIT
 			{
 				if (CheckIsThisActivityTreasureCard(value.ID))
 				{
-					bool flag = m_playerContext.GamePlayer._0024eoD(value.ID);
-					m_showTreasureItemList.Add(new XYSTreasureItem(value.ID, flag));
+					bool p = m_playerContext.GamePlayer._0024gpD(value.ID);
+					m_showTreasureItemList.Add(new XYSTreasureItem(value.ID, p));
 				}
 			}
 			break;
 		}
 		case TreasureToggleType.OwnedTreasure:
 		{
-			foreach (int item in m_playerContext.GamePlayer._0024DoD())
+			foreach (int item in m_playerContext.GamePlayer._0024FpD())
 			{
 				if (CheckIsThisActivityTreasureCard(item))
 				{
-					m_showTreasureItemList.Add(new XYSTreasureItem(item, true));
+					m_showTreasureItemList.Add(new XYSTreasureItem(item, p2: true));
 				}
 			}
 			break;
@@ -286,9 +286,9 @@ public class XYSTreasureCardUITask(string _1) : UITask(typeof(XYSTreasureCardUIT
 		{
 			foreach (int key in allConfigDataClimbTowerTreasureCardInfo.Keys)
 			{
-				if (CheckIsThisActivityTreasureCard(key) && !m_playerContext.GamePlayer._0024eoD(key))
+				if (CheckIsThisActivityTreasureCard(key) && !m_playerContext.GamePlayer._0024gpD(key))
 				{
-					m_showTreasureItemList.Add(new XYSTreasureItem(key, false));
+					m_showTreasureItemList.Add(new XYSTreasureItem(key, p2: false));
 				}
 			}
 			break;
@@ -296,10 +296,10 @@ public class XYSTreasureCardUITask(string _1) : UITask(typeof(XYSTreasureCardUIT
 		}
 	}
 
-	private bool CheckIsThisActivityTreasureCard(int _1)
+	private bool CheckIsThisActivityTreasureCard(int p1)
 	{
 		int towerId = XuanYuanSwordTowerClimbData.Instance.TowerId;
-		ConfigDataClimbTowerTreasureCardInfo configDataClimbTowerTreasureCardInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardInfo(_1);
+		ConfigDataClimbTowerTreasureCardInfo configDataClimbTowerTreasureCardInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardInfo(p1);
 		if (configDataClimbTowerTreasureCardInfo == null)
 		{
 			return false;

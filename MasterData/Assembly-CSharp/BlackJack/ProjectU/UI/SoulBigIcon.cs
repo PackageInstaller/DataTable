@@ -31,25 +31,25 @@ public sealed class SoulBigIcon : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_State;
 
-	public void ShowSoul(SoulItemInfo _1, int _1 = 0)
+	public void ShowSoul(SoulItemInfo p1, int p2 = 0)
 	{
-		m_tagBgImage.SetSpriteSafely(SoulUIUtil.GetSoulTagBg(_1?.Config.ID ?? 0));
-		if (_1 == null)
+		m_tagBgImage.SetSpriteSafely(SoulUIUtil.GetSoulTagBg(p1?.Config.ID ?? 0));
+		if (p1 == null)
 		{
 			m_State.SetToUIStateExtra("None");
 			return;
 		}
-		if (_1.Config == null)
+		if (p1.Config == null)
 		{
 			m_State.SetToUIStateExtra("None");
 			return;
 		}
 		m_State.SetToUIStateExtra("Name");
-		m_nameText.text = _1.ItemConfig.ItemName;
-		m_starGroup.SetActiveSafely(_1: false);
-		m_imgCurIcon.sprite = AssetUtility.GetSprite(_1.Config.Icon);
-		m_propState.SetActiveSafely(_1: false);
-		switch (_1.Config.SoulType)
+		m_nameText.text = p1.ItemConfig.ItemName;
+		m_starGroup.SetActiveSafely(p2: false);
+		m_imgCurIcon.sprite = AssetUtility.GetSprite(p1.Config.Icon);
+		m_propState.SetActiveSafely(p2: false);
+		switch (p1.Config.SoulType)
 		{
 		case SoulStoneType.SoulStoneType_Desolate:
 			m_propState.SetToUIStateExtra("Huang");
@@ -63,7 +63,7 @@ public sealed class SoulBigIcon : UIControllerBase
 		}
 		if (m_qualityState != null)
 		{
-			switch ((int)_1.ItemConfig.Rarity)
+			switch ((int)p1.ItemConfig.Rarity)
 			{
 			case 1:
 				m_qualityState.SetToUIStateExtra("N");

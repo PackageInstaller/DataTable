@@ -1,5 +1,22 @@
 [
   {
+    "ID": 611102231,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill03",
+    "CastEffect": [
+      110200200,
+      810601280
+    ],
+    "OnHitEffect": [
+      10000002
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 611102231
+  },
+  {
     "ID": 611102241,
     "ShowFlash": true,
     "ReturnToIdle": true,
@@ -5175,21 +5192,5 @@
     ],
     "SkillSound": 611125252,
     "SkillAnnounce3CTimelineId": 11250050
-  },
-  {
-    "ID": 611125261,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill06",
-    "CastEffect": [
-      810600680
-    ],
-    "OnHitEffect": [
-      10000002
-    ],
-    "BloodDamageShow": [
-      100
-    ],
-    "SkillSound": 611125261
   }
 ]

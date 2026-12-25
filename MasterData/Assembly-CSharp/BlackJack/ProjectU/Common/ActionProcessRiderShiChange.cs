@@ -10,8 +10,8 @@ public class ActionProcessRiderShiChange : ActionProcess
 
 	public int m_riderShiTotalValue;
 
-	public ActionProcessRiderShiChange(int _1)
-		: base(_1)
+	public ActionProcessRiderShiChange(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_RiderShiChange;
 	}

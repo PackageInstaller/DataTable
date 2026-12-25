@@ -9,7 +9,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class DialogUITask(string _1) : UITask(_1)
+public class DialogUITask(string p1) : UITask(p1)
 {
 	public enum PipeLineUpdateMode
 	{
@@ -114,43 +114,43 @@ public class DialogUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static DialogUITask StartDialogUITask(int _1, DialogCallType _1 = DialogCallType.Normal, Action<int> _1 = null, bool _1 = false, List<int> _1 = null)
+	public static DialogUITask StartDialogUITask(int p1, DialogCallType p2 = DialogCallType.Normal, Action<int> p3 = null, bool p4 = false, List<int> p5 = null)
 	{
-		return StartDialogUITaskInternal(_1, _1, _1, null, _1: false, _1, _1);
+		return StartDialogUITaskInternal(p1, p2, p3, null, p5: false, p4, p5);
 	}
 
-	public static DialogUITask StartDialogUITaskForChooseItem(int _1, DialogCallType _1 = DialogCallType.Normal, Action<int> _1 = null, bool _1 = false, List<int> _1 = null)
+	public static DialogUITask StartDialogUITaskForChooseItem(int p1, DialogCallType p2 = DialogCallType.Normal, Action<int> p3 = null, bool p4 = false, List<int> p5 = null)
 	{
-		return StartDialogUITaskInternal(_1, _1, _1, null, _1: true, _1, _1);
+		return StartDialogUITaskInternal(p1, p2, p3, null, p5: true, p4, p5);
 	}
 
-	public static DialogUITask StartDialogUITaskWithEndReason(int _1, DialogCallType _1 = DialogCallType.Normal, Action<int, DialogEndReason> _1 = null, bool _1 = false, List<int> _1 = null)
+	public static DialogUITask StartDialogUITaskWithEndReason(int p1, DialogCallType p2 = DialogCallType.Normal, Action<int, DialogEndReason> p3 = null, bool p4 = false, List<int> p5 = null)
 	{
-		return StartDialogUITaskInternal(_1, _1, null, _1, _1: false, _1, _1);
+		return StartDialogUITaskInternal(p1, p2, null, p3, p5: false, p4, p5);
 	}
 
-	public static DialogUITask StartDialogUITaskForChooseItemWithEndReason(int _1, DialogCallType _1 = DialogCallType.Normal, Action<int, DialogEndReason> _1 = null, bool _1 = false, List<int> _1 = null)
+	public static DialogUITask StartDialogUITaskForChooseItemWithEndReason(int p1, DialogCallType p2 = DialogCallType.Normal, Action<int, DialogEndReason> p3 = null, bool p4 = false, List<int> p5 = null)
 	{
-		return StartDialogUITaskInternal(_1, _1, null, _1, _1: true, _1, _1);
+		return StartDialogUITaskInternal(p1, p2, null, p3, p5: true, p4, p5);
 	}
 
-	private static DialogUITask StartDialogUITaskInternal(int _1, DialogCallType _1, Action<int> _1, Action<int, DialogEndReason> _1, bool _1, bool _1, List<int> _1)
+	private static DialogUITask StartDialogUITaskInternal(int p1, DialogCallType p2, Action<int> p3, Action<int, DialogEndReason> p4, bool p5, bool p6, List<int> p7)
 	{
-		Debug.Log($"[Dialog] Start dialog id: {_1}. fireEndEventOnPanelPreClose: {_1}");
+		Debug.Log($"[Dialog] Start dialog id: {p1}. fireEndEventOnPanelPreClose: {p6}");
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(DialogUITask).Name);
-		uIIntentCustom.SetParam(m_dialogIdString, _1);
-		uIIntentCustom.SetParam(m_dialogCallTypeString, _1);
-		uIIntentCustom.SetParam(m_dialogOnEndCallBackString, _1);
-		uIIntentCustom.SetParam(m_dialogOnEndWithReasonCallBackString, _1);
-		uIIntentCustom.SetParam(m_dialogIsForChooseItemString, _1);
-		uIIntentCustom.SetParam(m_fireEndEventOnPanelPreCloseString, _1);
-		uIIntentCustom.SetParam(m_ignoreOptionIndexListString, _1);
+		uIIntentCustom.SetParam(m_dialogIdString, p1);
+		uIIntentCustom.SetParam(m_dialogCallTypeString, p2);
+		uIIntentCustom.SetParam(m_dialogOnEndCallBackString, p3);
+		uIIntentCustom.SetParam(m_dialogOnEndWithReasonCallBackString, p4);
+		uIIntentCustom.SetParam(m_dialogIsForChooseItemString, p5);
+		uIIntentCustom.SetParam(m_fireEndEventOnPanelPreCloseString, p6);
+		uIIntentCustom.SetParam(m_ignoreOptionIndexListString, p7);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as DialogUITask;
 	}
 
 	public static void PauseUITask()
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(DialogUITask).Name, _1: false) is DialogUITask dialogUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(DialogUITask).Name, p2: false) is DialogUITask dialogUITask)
 		{
 			if (!dialogUITask.m_isOpeningUI)
 			{
@@ -165,7 +165,7 @@ public class DialogUITask(string _1) : UITask(_1)
 
 	public static void DialogRecordClear()
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(DialogUITask).Name, _1: false) is DialogUITask dialogUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(DialogUITask).Name, p2: false) is DialogUITask dialogUITask)
 		{
 			dialogUITask.ClearDialogRecord();
 		}
@@ -173,31 +173,35 @@ public class DialogUITask(string _1) : UITask(_1)
 
 	public static void ActorWrapClear()
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(DialogUITask).Name, _1: false) is DialogUITask dialogUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(DialogUITask).Name, p2: false) is DialogUITask dialogUITask)
 		{
 			dialogUITask.ClearActorWrap();
 		}
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.Dialog);
 		}
-		InitDataFromUIIntent(_1);
+		InitDataFromUIIntent(p1);
+		if (m_mainController != null)
+		{
+			m_mainController.PrepareBackgroundForResume(ConfigDataLoader.Instance.GetConfigDataDialogueInfo(m_dialogInfoId));
+		}
 		InitLayerStateOnLoadAllResCompleted();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.Dialog);
 		}
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -220,9 +224,9 @@ public class DialogUITask(string _1) : UITask(_1)
 		base.OnStop();
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			HandleEndCallBack();
 			m_dialogCallType = uIIntentCustom.GetStructParam<DialogCallType>(m_dialogCallTypeString);
@@ -254,10 +258,10 @@ public class DialogUITask(string _1) : UITask(_1)
 		}
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -360,9 +364,9 @@ public class DialogUITask(string _1) : UITask(_1)
 		return list;
 	}
 
-	private bool IsNeedUpdatePipeLine(PipeLineUpdateMode _1)
+	private bool IsNeedUpdatePipeLine(PipeLineUpdateMode p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
 	protected override void UpdateView()
@@ -379,7 +383,7 @@ public class DialogUITask(string _1) : UITask(_1)
 
 	private void PlayShowPanelInfo()
 	{
-		PlayUIProcess(m_mainController.CreateShowUIProcess(), _1: true, delegate
+		PlayUIProcess(m_mainController.CreateShowUIProcess(), p2: true, (UIProcess p1, bool p2) =>
 		{
 			PlayDialogueInfo();
 		});
@@ -389,7 +393,7 @@ public class DialogUITask(string _1) : UITask(_1)
 	{
 		if (!(m_mainController == null))
 		{
-			PlayUIProcess(m_mainController.CreateSpineUIProcess(), _1: false, PlayDialogueText);
+			PlayUIProcess(m_mainController.CreateSpineUIProcess(), p2: false, PlayDialogueText);
 			if (m_currentDialogueInfo == null || m_currentDialogueInfo.FrameType != FrameType.FrameType_FullScreenBaomu)
 			{
 				m_dialogRecords.Add(m_mainController.GetDialogRecordInfo());
@@ -397,21 +401,21 @@ public class DialogUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void PlayDialogueText(UIProcess _1, bool _1)
+	private void PlayDialogueText(UIProcess p1, bool p2)
 	{
-		Debug.Log($"[Dialog] DialogUITask.PlayDialogueText, completed: {_1}, dialogId: {m_currentDialogueInfo.ID}, m_mainController == null: {m_mainController == null}");
+		Debug.Log($"[Dialog] DialogUITask.PlayDialogueText, completed: {p2}, dialogId: {m_currentDialogueInfo.ID}, m_mainController == null: {m_mainController == null}");
 		if (m_mainController == null)
 		{
 			return;
 		}
-		if (_1)
+		if (p2)
 		{
 			if (m_mainController == null)
 			{
 				return;
 			}
 			int curDialogId = m_currentDialogueInfo.ID;
-			PlayUIProcess(m_mainController.CreateDialogBoxUIProcess(), _1: false, (UIProcess uIProcess, bool flag) =>
+			PlayUIProcess(m_mainController.CreateDialogBoxUIProcess(), p2: false, (UIProcess uIProcess, bool flag) =>
 			{
 				Debug.Log($"[Dialog] DialogUITask.PlayDialogueText.CreateDialogBoxUIProcess, completed: {flag}, dialogId: {curDialogId}");
 				if (m_mainController != null)
@@ -437,9 +441,9 @@ public class DialogUITask(string _1) : UITask(_1)
 		eventOnEndWithReasonCallBack?.Invoke(num, dialogEndReason);
 	}
 
-	private void MarkDialogEndReason(DialogEndReason _1)
+	private void MarkDialogEndReason(DialogEndReason p1)
 	{
-		m_dialogEndReason = _1;
+		m_dialogEndReason = p1;
 	}
 
 	private void HandleMusicOnPreEnd()
@@ -453,21 +457,21 @@ public class DialogUITask(string _1) : UITask(_1)
 		if (m_currentDialogueInfo != null && m_currentDialogueInfo.Background != 0)
 		{
 			AudioPlayUtility.ExitBackgroundDialogAndUnmuteEnvSound();
-			AudioPlayUtility.PlayBackGroundMusic("BGM_SkipStory", false, false);
+			AudioPlayUtility.PlayBackGroundMusic("BGM_SkipStory", p2: false, p3: false);
 		}
 	}
 
-	private void FireSDKEvent(bool _1, int _1)
+	private void FireSDKEvent(bool p1, int p2)
 	{
 		foreach (KeyValuePair<int, ConfigDataDialogMonitorInfo> item in ConfigDataLoader.Instance.GetAllConfigDataDialogMonitorInfo())
 		{
-			if (item.Value.IsComplete != _1)
+			if (item.Value.IsComplete != p1)
 			{
 				continue;
 			}
 			foreach (int dialogId in item.Value.DialogIdList)
 			{
-				if (dialogId == _1)
+				if (dialogId == p2)
 				{
 					Singleton<SDKProxy>.Instance.Event(item.Value.FireEventId);
 					return;
@@ -480,7 +484,7 @@ public class DialogUITask(string _1) : UITask(_1)
 	{
 		if (m_currentDialogueInfo.NextID == 0)
 		{
-			FireSDKEvent(_1: true, m_currentDialogueInfo.ID);
+			FireSDKEvent(p1: true, m_currentDialogueInfo.ID);
 			MarkDialogEndReason(DialogEndReason.Completed);
 			ProcessLastDialogue(m_currentDialogueInfo.NextStillDialog);
 		}
@@ -490,41 +494,41 @@ public class DialogUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void EventOnContinueDialogue(int _1)
+	private void EventOnContinueDialogue(int p1)
 	{
-		ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(_1);
+		ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(p1);
 		if (configDataDialogueInfo != null && configDataDialogueInfo.FrameType == FrameType.FrameType_FullScreenAside && m_currentDialogueInfo != null && m_currentDialogueInfo.FrameType == FrameType.FrameType_FullScreenAside)
 		{
-			OnContinuePlayDialogue(_1);
+			OnContinuePlayDialogue(p1);
 			return;
 		}
 		UIProcess dialogueTextFadeOutProcess = m_mainController.GetDialogueTextFadeOutProcess();
-		PlayUIProcess(dialogueTextFadeOutProcess, _1: true, delegate
+		PlayUIProcess(dialogueTextFadeOutProcess, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
-			OnContinuePlayDialogue(_1);
+			OnContinuePlayDialogue(p1);
 		});
 	}
 
-	private void OnContinuePlayDialogue(int _1)
+	private void OnContinuePlayDialogue(int p1)
 	{
 		m_currPipeLineCtx.AddUpdateMask(0);
-		m_dialogInfoId = _1;
+		m_dialogInfoId = p1;
 		StartUpdatePipeLine();
 	}
 
 	private void EventOnSkipDialogue()
 	{
-		FireSDKEvent(_1: false, m_currentDialogueInfo.ID);
+		FireSDKEvent(p1: false, m_currentDialogueInfo.ID);
 		MarkDialogEndReason(DialogEndReason.Skipped);
 		ProcessLastDialogue(m_currentDialogueInfo.NextStillDialog);
 	}
 
-	private void EventOnChooseDialogue(int _1, int _1)
+	private void EventOnChooseDialogue(int p1, int p2)
 	{
-		m_curOptionIndex = _1;
-		m_curOptionChooseId = _1;
+		m_curOptionIndex = p2;
+		m_curOptionChooseId = p1;
 		m_ignoreOptionIndexList = null;
-		ConfigDataDialogChooseItem configDataDialogChooseItem = ConfigDataLoader.Instance.GetConfigDataDialogChooseItem(_1);
+		ConfigDataDialogChooseItem configDataDialogChooseItem = ConfigDataLoader.Instance.GetConfigDataDialogChooseItem(p1);
 		if (configDataDialogChooseItem != null && configDataDialogChooseItem.IsFireDialog)
 		{
 			EventOnContinueDialogue(configDataDialogChooseItem.DialogId);
@@ -532,7 +536,7 @@ public class DialogUITask(string _1) : UITask(_1)
 		}
 		if (IsNeedShowChoiceFrame && Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.curBattle != null && !BattleLocalManager.Instance.IsReplaying)
 		{
-			Singleton<BattleManager>.Instance.curBattle._0024fXA(0, _1);
+			Singleton<BattleManager>.Instance.curBattle._0024zXA(0, p1);
 		}
 		EventOnContinueDialogue();
 		if (!BattleLocalManager.Instance.IsReplaying)
@@ -541,10 +545,10 @@ public class DialogUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void ProcessLastDialogue(bool _1)
+	private void ProcessLastDialogue(bool p1)
 	{
 		HandleMusicOnPreEnd();
-		if (_1)
+		if (p1)
 		{
 			HandleEndCallBack();
 		}
@@ -563,9 +567,9 @@ public class DialogUITask(string _1) : UITask(_1)
 	{
 		m_isOpening = false;
 		m_currentPlayDialogueId = m_currentDialogueInfo.ID;
-		PlayUIProcess(m_mainController.GetDialogueEndProcess(), _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_mainController.GetDialogueEndProcess(), p2: true, (UIProcess p1, bool p2) =>
 		{
-			if (flag && m_currentDialogueInfo.ID == m_currentPlayDialogueId && !m_isOpening)
+			if (p2 && m_currentDialogueInfo.ID == m_currentPlayDialogueId && !m_isOpening)
 			{
 				m_isOpening = true;
 				Pause();
@@ -577,12 +581,12 @@ public class DialogUITask(string _1) : UITask(_1)
 	private void OnRecordButtonClickCallBack()
 	{
 		m_dialogRecordController.ShowAndUpdateInfo(m_dialogRecords);
-		m_dialogRecordController.SetDialogBoxUIState(true);
+		m_dialogRecordController.SetDialogBoxUIState(p1: true);
 	}
 
-	private void OnDialogRecordCloseButtonClickCallBack(UIControllerBase _1)
+	private void OnDialogRecordCloseButtonClickCallBack(UIControllerBase p1)
 	{
-		m_dialogRecordController.SetDialogBoxUIState(false);
+		m_dialogRecordController.SetDialogBoxUIState(p1: false);
 	}
 
 	public void ManualSkipCurDialog()

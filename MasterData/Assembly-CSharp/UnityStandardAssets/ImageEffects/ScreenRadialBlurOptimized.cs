@@ -27,7 +27,7 @@ public class ScreenRadialBlurOptimized : PostEffectsBase
 
 	public override bool CheckResources()
 	{
-		CheckSupport(_1: false);
+		CheckSupport(p1: false);
 		m_blurMaterial = CheckShaderAndCreateMaterial(m_blurShader, m_blurMaterial);
 		if (!m_isSupported)
 		{
@@ -45,29 +45,29 @@ public class ScreenRadialBlurOptimized : PostEffectsBase
 		}
 	}
 
-	protected void OnRenderImage(RenderTexture _1, RenderTexture _1)
+	protected void OnRenderImage(RenderTexture p1, RenderTexture p2)
 	{
 		if (!CheckResources())
 		{
-			Graphics.Blit(_1, _1);
+			Graphics.Blit(p1, p2);
 		}
 		else if ((bool)m_blurMaterial)
 		{
-			RenderTexture temporary = RenderTexture.GetTemporary(_1.width >> m_downSampleFactor, _1.height >> m_downSampleFactor, 0, _1.format);
-			RenderTexture temporary2 = RenderTexture.GetTemporary(_1.width >> m_downSampleFactor, _1.height >> m_downSampleFactor, 0, _1.format);
-			Graphics.Blit(_1, temporary);
+			RenderTexture temporary = RenderTexture.GetTemporary(p1.width >> m_downSampleFactor, p1.height >> m_downSampleFactor, 0, p1.format);
+			RenderTexture temporary2 = RenderTexture.GetTemporary(p1.width >> m_downSampleFactor, p1.height >> m_downSampleFactor, 0, p1.format);
+			Graphics.Blit(p1, temporary);
 			m_blurMaterial.SetFloat("_BlurFactor", m_blurFactor);
 			m_blurMaterial.SetVector("_BlurCenter", m_blurCenter);
 			Graphics.Blit(temporary, temporary2, m_blurMaterial, 0);
 			m_blurMaterial.SetTexture("_BlurTex", temporary2);
 			m_blurMaterial.SetFloat("_LerpFactor", m_lerpFactor);
-			Graphics.Blit(_1, _1, m_blurMaterial, 1);
+			Graphics.Blit(p1, p2, m_blurMaterial, 1);
 			RenderTexture.ReleaseTemporary(temporary);
 			RenderTexture.ReleaseTemporary(temporary2);
 		}
 		else
 		{
-			Graphics.Blit(_1, _1);
+			Graphics.Blit(p1, p2);
 		}
 	}
 }

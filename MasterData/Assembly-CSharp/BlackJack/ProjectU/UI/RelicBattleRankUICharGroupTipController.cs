@@ -22,25 +22,25 @@ public class RelicBattleRankUICharGroupTipController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_heroPool.Setup(m_charObj, gameObject);
-		m_charObj.SetActiveSafely(_1: false);
+		m_charObj.SetActiveSafely(p2: false);
 	}
 
-	public void UpdatePanel(RelicBattleLevelRecordInfo _1, int _1, int _1)
+	public void UpdatePanel(RelicBattleLevelRecordInfo p1, int p2, int p3)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_damageTxt.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(_1, _1: true));
-			int num = 0;
-			ConfigDataRelicBattleEntryInfo configDataRelicBattleEntryInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleEntryInfo(_1);
+			m_damageTxt.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(p3, p2: true));
+			int p4 = 0;
+			ConfigDataRelicBattleEntryInfo configDataRelicBattleEntryInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleEntryInfo(p2);
 			for (int i = 0; i < 5; i++)
 			{
-				RelicBattleRankHeroIconUIController relicBattleRankHeroIconUIController = m_heroPool.Refresh(num++, out var _);
-				CharSimpleInfo charSimpleInfo = ((i < _1.CharInfos.Count) ? _1.CharInfos.get_Item(i) : null);
-				bool flag = charSimpleInfo != null && configDataRelicBattleEntryInfo.AllYongCharIds.Contains(charSimpleInfo.CharId);
-				bool flag2 = charSimpleInfo != null && _1.RelicCharId == charSimpleInfo.CharId;
-				relicBattleRankHeroIconUIController.UpdateItem(charSimpleInfo, flag, flag2);
+				RelicBattleRankHeroIconUIController relicBattleRankHeroIconUIController = m_heroPool.Refresh(p4++, out var _);
+				CharSimpleInfo charSimpleInfo = ((i < p1.CharInfos.Count) ? p1.CharInfos.get_Item(i) : null);
+				bool p6 = charSimpleInfo != null && configDataRelicBattleEntryInfo.AllYongCharIds.Contains(charSimpleInfo.CharId);
+				bool p7 = charSimpleInfo != null && p1.RelicCharId == charSimpleInfo.CharId;
+				relicBattleRankHeroIconUIController.UpdateItem(charSimpleInfo, p6, p7);
 			}
-			m_heroPool.DeactiveFrom(num);
+			m_heroPool.DeactiveFrom(p4);
 		}
 	}
 }

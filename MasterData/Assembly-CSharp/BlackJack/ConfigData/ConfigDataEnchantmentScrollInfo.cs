@@ -44,13 +44,13 @@ public sealed class ConfigDataEnchantmentScrollInfo : IMessage<ConfigDataEnchant
 
 	public const int TrinketTypeFieldNumber = 9;
 
-	private static readonly FieldCodec<TrinketType> _repeated_TrinketType_codec = FieldCodec.ForEnum(74u, (TrinketType result) => (int)result, (int result) => (TrinketType)result);
+	private static readonly FieldCodec<TrinketType> _repeated_TrinketType_codec = FieldCodec.ForEnum(74u, (TrinketType p1) => (int)p1, (int p1) => (TrinketType)p1);
 
 	private RepeatedField<TrinketType> TrinketType_ = CommonFields.DefaultTrinketTypes;
 
 	public const int CareersFieldNumber = 10;
 
-	private static readonly FieldCodec<CareerType> _repeated_Careers_codec = FieldCodec.ForEnum(82u, (CareerType result) => (int)result, (int result) => (CareerType)result);
+	private static readonly FieldCodec<CareerType> _repeated_Careers_codec = FieldCodec.ForEnum(82u, (CareerType p1) => (int)p1, (int p1) => (CareerType)p1);
 
 	private RepeatedField<CareerType> Careers_ = CommonFields.DefaultCareerTypes;
 
@@ -215,7 +215,7 @@ public sealed class ConfigDataEnchantmentScrollInfo : IMessage<ConfigDataEnchant
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -230,7 +230,7 @@ public sealed class ConfigDataEnchantmentScrollInfo : IMessage<ConfigDataEnchant
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataEnchantmentScrollInfo()
@@ -238,23 +238,23 @@ public sealed class ConfigDataEnchantmentScrollInfo : IMessage<ConfigDataEnchant
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataEnchantmentScrollInfo(ConfigDataEnchantmentScrollInfo _1)
+	public ConfigDataEnchantmentScrollInfo(ConfigDataEnchantmentScrollInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		Equip_ = _1.Equip_;
-		Rarity_ = _1.Rarity_;
-		ActorBuffId_ = _1.ActorBuffId_;
-		BattlePower_ = _1.BattlePower_;
-		MoneyCost_ = _1.MoneyCost_;
-		TrinketType_ = _1.TrinketType_.Clone();
-		Careers_ = _1.Careers_.Clone();
-		Icon_ = _1.Icon_;
-		Hide_ = _1.Hide_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		Equip_ = p1.Equip_;
+		Rarity_ = p1.Rarity_;
+		ActorBuffId_ = p1.ActorBuffId_;
+		BattlePower_ = p1.BattlePower_;
+		MoneyCost_ = p1.MoneyCost_;
+		TrinketType_ = p1.TrinketType_.Clone();
+		Careers_ = p1.Careers_.Clone();
+		Icon_ = p1.Icon_;
+		Hide_ = p1.Hide_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -264,75 +264,75 @@ public sealed class ConfigDataEnchantmentScrollInfo : IMessage<ConfigDataEnchant
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataEnchantmentScrollInfo);
+		return Equals(p1 as ConfigDataEnchantmentScrollInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataEnchantmentScrollInfo _1)
+	public bool Equals(ConfigDataEnchantmentScrollInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (Equip != _1.Equip)
+		if (Equip != p1.Equip)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (ActorBuffId != _1.ActorBuffId)
+		if (ActorBuffId != p1.ActorBuffId)
 		{
 			return false;
 		}
-		if (BattlePower != _1.BattlePower)
+		if (BattlePower != p1.BattlePower)
 		{
 			return false;
 		}
-		if (MoneyCost != _1.MoneyCost)
+		if (MoneyCost != p1.MoneyCost)
 		{
 			return false;
 		}
-		if (!TrinketType_.Equals(_1.TrinketType_))
+		if (!TrinketType_.Equals(p1.TrinketType_))
 		{
 			return false;
 		}
-		if (!Careers_.Equals(_1.Careers_))
+		if (!Careers_.Equals(p1.Careers_))
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (Hide != _1.Hide)
+		if (Hide != p1.Hide)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -399,68 +399,68 @@ public sealed class ConfigDataEnchantmentScrollInfo : IMessage<ConfigDataEnchant
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (Equip != CharacterEquipType.CharacterEquipType_Cuirass)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)Equip);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)Equip);
 		}
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(40);
+			p1.WriteEnum((int)Rarity);
 		}
 		if (ActorBuffId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ActorBuffId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ActorBuffId);
 		}
 		if (BattlePower != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(BattlePower);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(BattlePower);
 		}
 		if (MoneyCost != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(MoneyCost);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(MoneyCost);
 		}
-		TrinketType_.WriteTo(_1, _repeated_TrinketType_codec);
-		Careers_.WriteTo(_1, _repeated_Careers_codec);
+		TrinketType_.WriteTo(p1, _repeated_TrinketType_codec);
+		Careers_.WriteTo(p1, _repeated_Careers_codec);
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(90);
+			p1.WriteString(Icon);
 		}
 		if (Hide != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(Hide);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(Hide);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(114);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(114);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -522,44 +522,44 @@ public sealed class ConfigDataEnchantmentScrollInfo : IMessage<ConfigDataEnchant
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataEnchantmentScrollInfo _1)
+	public void MergeFrom(ConfigDataEnchantmentScrollInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.Equip != CharacterEquipType.CharacterEquipType_Cuirass)
+		if (p1.Equip != CharacterEquipType.CharacterEquipType_Cuirass)
 		{
-			Equip = _1.Equip;
+			Equip = p1.Equip;
 		}
-		if (_1.Rarity != Rarity.Rarity_None)
+		if (p1.Rarity != Rarity.Rarity_None)
 		{
-			Rarity = _1.Rarity;
+			Rarity = p1.Rarity;
 		}
-		if (_1.ActorBuffId != 0)
+		if (p1.ActorBuffId != 0)
 		{
-			ActorBuffId = _1.ActorBuffId;
+			ActorBuffId = p1.ActorBuffId;
 		}
-		if (_1.BattlePower != 0)
+		if (p1.BattlePower != 0)
 		{
-			BattlePower = _1.BattlePower;
+			BattlePower = p1.BattlePower;
 		}
-		if (_1.MoneyCost != 0)
+		if (p1.MoneyCost != 0)
 		{
-			MoneyCost = _1.MoneyCost;
+			MoneyCost = p1.MoneyCost;
 		}
 		if (TrinketType_ == CommonFields.DefaultTrinketTypes)
 		{
 			TrinketType_ = CommonFields.TempTrinketTypes;
-			TrinketType_.Add(_1.TrinketType_);
+			TrinketType_.Add(p1.TrinketType_);
 			if (TrinketType_.Count != 0)
 			{
 				CommonFields.TempTrinketTypes = new RepeatedField<TrinketType>();
@@ -571,12 +571,12 @@ public sealed class ConfigDataEnchantmentScrollInfo : IMessage<ConfigDataEnchant
 		}
 		else
 		{
-			TrinketType_.Add(_1.TrinketType_);
+			TrinketType_.Add(p1.TrinketType_);
 		}
 		if (Careers_ == CommonFields.DefaultCareerTypes)
 		{
 			Careers_ = CommonFields.TempCareerTypes;
-			Careers_.Add(_1.Careers_);
+			Careers_.Add(p1.Careers_);
 			if (Careers_.Count != 0)
 			{
 				CommonFields.TempCareerTypes = new RepeatedField<CareerType>();
@@ -588,65 +588,65 @@ public sealed class ConfigDataEnchantmentScrollInfo : IMessage<ConfigDataEnchant
 		}
 		else
 		{
-			Careers_.Add(_1.Careers_);
+			Careers_.Add(p1.Careers_);
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.Hide != 0)
+		if (p1.Hide != 0)
 		{
-			Hide = _1.Hide;
+			Hide = p1.Hide;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				Equip_ = (CharacterEquipType)_1.ReadEnum();
+				Equip_ = (CharacterEquipType)p1.ReadEnum();
 				break;
 			case 40u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 48u:
-				ActorBuffId = _1.ReadInt32();
+				ActorBuffId = p1.ReadInt32();
 				break;
 			case 56u:
-				BattlePower = _1.ReadInt32();
+				BattlePower = p1.ReadInt32();
 				break;
 			case 64u:
-				MoneyCost = _1.ReadInt32();
+				MoneyCost = p1.ReadInt32();
 				break;
 			case 72u:
 			case 74u:
 				if (TrinketType_ == CommonFields.DefaultTrinketTypes)
 				{
 					TrinketType_ = CommonFields.TempTrinketTypes;
-					TrinketType_.AddEntriesFrom(_1, _repeated_TrinketType_codec);
+					TrinketType_.AddEntriesFrom(p1, _repeated_TrinketType_codec);
 					if (TrinketType_.Count != 0)
 					{
 						CommonFields.TempTrinketTypes = new RepeatedField<TrinketType>();
@@ -658,7 +658,7 @@ public sealed class ConfigDataEnchantmentScrollInfo : IMessage<ConfigDataEnchant
 				}
 				else
 				{
-					TrinketType_.AddEntriesFrom(_1, _repeated_TrinketType_codec);
+					TrinketType_.AddEntriesFrom(p1, _repeated_TrinketType_codec);
 				}
 				break;
 			case 80u:
@@ -666,7 +666,7 @@ public sealed class ConfigDataEnchantmentScrollInfo : IMessage<ConfigDataEnchant
 				if (Careers_ == CommonFields.DefaultCareerTypes)
 				{
 					Careers_ = CommonFields.TempCareerTypes;
-					Careers_.AddEntriesFrom(_1, _repeated_Careers_codec);
+					Careers_.AddEntriesFrom(p1, _repeated_Careers_codec);
 					if (Careers_.Count != 0)
 					{
 						CommonFields.TempCareerTypes = new RepeatedField<CareerType>();
@@ -678,20 +678,20 @@ public sealed class ConfigDataEnchantmentScrollInfo : IMessage<ConfigDataEnchant
 				}
 				else
 				{
-					Careers_.AddEntriesFrom(_1, _repeated_Careers_codec);
+					Careers_.AddEntriesFrom(p1, _repeated_Careers_codec);
 				}
 				break;
 			case 90u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 96u:
-				Hide = _1.ReadInt32();
+				Hide = p1.ReadInt32();
 				break;
 			case 106u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 114u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

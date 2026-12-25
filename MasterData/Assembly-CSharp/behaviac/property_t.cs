@@ -1,8 +1,8 @@
 namespace behaviac;
 
-public struct property_t(string _1, string _1)
+public struct property_t(string p1, string p2)
 {
-	public string name = _1;
+	public string name = p1;
 
-	public string value = _1;
+	public string value = p2;
 }

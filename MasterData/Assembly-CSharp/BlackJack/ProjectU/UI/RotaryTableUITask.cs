@@ -91,10 +91,10 @@ public class RotaryTableUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static RotaryTableUITask StartTask(UIIntent _1, Action _1 = null, Action<bool> _1 = null)
+	public static RotaryTableUITask StartTask(UIIntent p1, Action p2 = null, Action<bool> p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(RotaryTableUITask).Name);
-		RotaryTableUITask rotaryTableUITask = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1, _1) as RotaryTableUITask;
+		UIIntentReturnable p4 = new UIIntentReturnable(p1, typeof(RotaryTableUITask).Name);
+		RotaryTableUITask rotaryTableUITask = UIManager.Instance.StartUITask(p4, p2: true, p3: false, p2, p3) as RotaryTableUITask;
 		if (rotaryTableUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(RotaryTableUITask).Name);
@@ -102,33 +102,33 @@ public class RotaryTableUITask : UITask
 		return rotaryTableUITask;
 	}
 
-	public RotaryTableUITask(string _1)
-		: base(_1)
+	public RotaryTableUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
 	}
 
@@ -257,12 +257,12 @@ public class RotaryTableUITask : UITask
 		m_mainCtrl.RefreshView();
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true));
-			m_mainCtrl.SetRewardGroupShow(false, true);
+			PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true));
+			m_mainCtrl.SetRewardGroupShow(p1: false, p2: true);
 		}
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
@@ -272,33 +272,33 @@ public class RotaryTableUITask : UITask
 		});
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(RotaryTableUtils.GetActivityId()));
 	}
 
-	public void OnOpenExchangeBtnClick(UIControllerBase _1)
+	public void OnOpenExchangeBtnClick(UIControllerBase p1)
 	{
 		SceneManager.Instance.PushLayer(m_layerArray[1]);
-		PlayUIProcess(m_exchangeCtrl.GetUIProcess(_1: true));
+		PlayUIProcess(m_exchangeCtrl.GetUIProcess(p1: true));
 		m_exchangeCtrl.RefreshView();
 	}
 
-	private void OnCloseExchangeBtnClick(UIControllerBase _1)
+	private void OnCloseExchangeBtnClick(UIControllerBase p1)
 	{
 		SceneManager.Instance.PopLayer(m_layerArray[1]);
 	}
 
-	private void OnOpenRewardRecordBtnClick(UIControllerBase _1)
+	private void OnOpenRewardRecordBtnClick(UIControllerBase p1)
 	{
 		SceneManager.Instance.PushLayer(m_layerArray[2]);
-		PlayUIProcess(m_recordCtrl.GetUIProcess(_1: true));
+		PlayUIProcess(m_recordCtrl.GetUIProcess(p1: true));
 		m_recordCtrl.RefreshView();
 	}
 
-	private void OnCloseRewardRecordBtnClick(UIControllerBase _1)
+	private void OnCloseRewardRecordBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_recordCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_recordCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			SceneManager.Instance.PopLayer(m_layerArray[2]);
 		});
@@ -312,7 +312,7 @@ public class RotaryTableUITask : UITask
 
 	private void OnRewardPanelClose()
 	{
-		int num = GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count();
+		int num = GameStaticVar.gamePlayer._0024niD<SoulItemInfo>().Count();
 		if (num > m_prevBagSoulCount)
 		{
 			BagUtilty.TryShowBagSoulFullWarning(CurrentIntent);
@@ -322,7 +322,7 @@ public class RotaryTableUITask : UITask
 
 	private void UpdateData()
 	{
-		m_prevBagSoulCount = GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>().Count();
+		m_prevBagSoulCount = GameStaticVar.gamePlayer._0024niD<SoulItemInfo>().Count();
 	}
 
 	private void HandleUIAudio()

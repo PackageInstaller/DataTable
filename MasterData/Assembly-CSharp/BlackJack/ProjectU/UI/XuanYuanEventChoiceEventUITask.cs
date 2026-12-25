@@ -5,7 +5,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XuanYuanEventChoiceEventUITask(string _1) : UITask("XuanYuanEventChoiceEventUITask")
+public class XuanYuanEventChoiceEventUITask(string p1) : UITask("XuanYuanEventChoiceEventUITask")
 {
 	private XuanYuanEventChoiceEventUIController m_mainCtrl;
 
@@ -36,11 +36,11 @@ public class XuanYuanEventChoiceEventUITask(string _1) : UITask("XuanYuanEventCh
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrls;
 
-	public static void StartTask(int _1, int _1)
+	public static void StartTask(int p1, int p2)
 	{
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, "XuanYuanEventChoiceEventUITask");
-		uIIntentReturnable.SetParam("eventid", _1);
-		uIIntentReturnable.SetParam("towerid", _1);
+		uIIntentReturnable.SetParam("eventid", p2);
+		uIIntentReturnable.SetParam("towerid", p1);
 		UIManager.Instance.StartUITask(uIIntentReturnable);
 	}
 
@@ -63,7 +63,7 @@ public class XuanYuanEventChoiceEventUITask(string _1) : UITask("XuanYuanEventCh
 		m_mainCtrl.UpdateEvent(structParam2, structParam);
 	}
 
-	private void OnEventSelectBranch(int _1)
+	private void OnEventSelectBranch(int p1)
 	{
 		CloseTask();
 		UIIntentReturnable obj = m_currIntent as UIIntentReturnable;
@@ -72,25 +72,25 @@ public class XuanYuanEventChoiceEventUITask(string _1) : UITask("XuanYuanEventCh
 		int structParam2 = obj.GetStructParam<int>("eventid");
 		ClimbCompletedWayPointEventReqOnChooseEventNetTask climbCompletedWayPointEventReqOnChooseEventNetTask = new ClimbCompletedWayPointEventReqOnChooseEventNetTask(structParam, structParam2, new ClimbTowerChooseEventParam
 		{
-			OptionIndex = _1
+			OptionIndex = p1
 		});
 		climbCompletedWayPointEventReqOnChooseEventNetTask.EventOnStop += WayPointEventReqOnChooseEventAck;
 		climbCompletedWayPointEventReqOnChooseEventNetTask.Start();
 	}
 
-	private void WayPointEventReqOnChooseEventAck(Task _1)
+	private void WayPointEventReqOnChooseEventAck(Task p1)
 	{
-		ClimbCompletedWayPointEventReqOnChooseEventNetTask climbCompletedWayPointEventReqOnChooseEventNetTask = _1 as ClimbCompletedWayPointEventReqOnChooseEventNetTask;
+		ClimbCompletedWayPointEventReqOnChooseEventNetTask climbCompletedWayPointEventReqOnChooseEventNetTask = p1 as ClimbCompletedWayPointEventReqOnChooseEventNetTask;
 		XuanYuanSwordTowerEvents.WayPointEventReqAckImp(climbCompletedWayPointEventReqOnChooseEventNetTask.Result, climbCompletedWayPointEventReqOnChooseEventNetTask.m_towerId, climbCompletedWayPointEventReqOnChooseEventNetTask.m_eventId, climbCompletedWayPointEventReqOnChooseEventNetTask.m_eventResult);
 	}
 
 	private void CloseTask()
 	{
 		m_tmpProcess = m_mainCtrl.CreateUIProcess();
-		PlayUIProcess(m_tmpProcess, _1: true, (UIProcess uIProcess, bool flag) =>
+		PlayUIProcess(m_tmpProcess, p2: true, (UIProcess p1, bool p2) =>
 		{
 			m_tmpProcess = null;
-			if (flag)
+			if (p2)
 			{
 				Pause();
 			}

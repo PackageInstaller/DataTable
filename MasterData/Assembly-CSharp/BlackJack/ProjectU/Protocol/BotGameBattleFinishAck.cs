@@ -95,14 +95,14 @@ public sealed class BotGameBattleFinishAck : IMessage<BotGameBattleFinishAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public BotGameBattleFinishAck(BotGameBattleFinishAck _1)
+	public BotGameBattleFinishAck(BotGameBattleFinishAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		Score_ = _1.Score_;
-		ReportId_ = _1.ReportId_;
-		BattleDisplayInfo_ = ((_1.BattleDisplayInfo_ != null) ? _1.BattleDisplayInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		Score_ = p1.Score_;
+		ReportId_ = p1.ReportId_;
+		BattleDisplayInfo_ = ((p1.BattleDisplayInfo_ != null) ? p1.BattleDisplayInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class BotGameBattleFinishAck : IMessage<BotGameBattleFinishAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BotGameBattleFinishAck);
+		return Equals(p1 as BotGameBattleFinishAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BotGameBattleFinishAck _1)
+	public bool Equals(BotGameBattleFinishAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (ReportId != _1.ReportId)
+		if (ReportId != p1.ReportId)
 		{
 			return false;
 		}
-		if (!object.Equals(BattleDisplayInfo, _1.BattleDisplayInfo))
+		if (!object.Equals(BattleDisplayInfo, p1.BattleDisplayInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class BotGameBattleFinishAck : IMessage<BotGameBattleFinishAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Score);
 		}
 		if (ReportId != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteUInt64(ReportId);
+			p1.WriteRawTag(24);
+			p1.WriteUInt64(ReportId);
 		}
 		if (BattleDisplayInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(BattleDisplayInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(BattleDisplayInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,61 +237,61 @@ public sealed class BotGameBattleFinishAck : IMessage<BotGameBattleFinishAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BotGameBattleFinishAck _1)
+	public void MergeFrom(BotGameBattleFinishAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.Score != 0)
+		if (p1.Score != 0)
 		{
-			Score = _1.Score;
+			Score = p1.Score;
 		}
-		if (_1.ReportId != 0L)
+		if (p1.ReportId != 0L)
 		{
-			ReportId = _1.ReportId;
+			ReportId = p1.ReportId;
 		}
-		if (_1.BattleDisplayInfo_ != null)
+		if (p1.BattleDisplayInfo_ != null)
 		{
 			if (BattleDisplayInfo_ == null)
 			{
 				BattleDisplayInfo_ = new ProBotGameBattleDisplayInfo();
 			}
-			BattleDisplayInfo.MergeFrom(_1.BattleDisplayInfo);
+			BattleDisplayInfo.MergeFrom(p1.BattleDisplayInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 24u:
-				ReportId = _1.ReadUInt64();
+				ReportId = p1.ReadUInt64();
 				break;
 			case 34u:
 				if (BattleDisplayInfo_ == null)
 				{
 					BattleDisplayInfo_ = new ProBotGameBattleDisplayInfo();
 				}
-				_1.ReadMessage(BattleDisplayInfo_);
+				p1.ReadMessage(BattleDisplayInfo_);
 				break;
 			}
 		}

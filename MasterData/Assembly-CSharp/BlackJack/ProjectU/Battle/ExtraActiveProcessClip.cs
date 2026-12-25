@@ -8,8 +8,8 @@ public class ExtraActiveProcessClip : ActionProcessClip
 {
 	protected override void OnStartClip()
 	{
-		int num = m_actionProcess.m_owner._0024AFC();
-		if (m_actionProcess.m_owner._0024GFC() == TeamUtility.GetHostTeam())
+		int num = m_actionProcess.m_owner._0024wgC();
+		if (m_actionProcess.m_owner._0024cGC() == TeamUtility.GetHostTeam())
 		{
 			BattleStaticVar.extraActiveProcess = m_actionProcess as ActionProcessExtraActive;
 		}
@@ -21,12 +21,12 @@ public class ExtraActiveProcessClip : ActionProcessClip
 		}
 		if (actor != null)
 		{
-			actor._0024Ntb(actor.RawLocation);
-			actor._0024ktb(false, ActorSign.ActorSign_Unknow, false, false);
-			actor._0024Ktb(_1: false);
-			Singleton<EventManager>.Instance._0024VNb(EventID.UIAttachActorBuf, actor.ActorId);
+			actor._0024vTb(actor.RawLocation);
+			actor._0024RTb(p1: false, ActorSign.ActorSign_Unknow, p3: false, p4: false);
+			actor._0024sTb(p1: false);
+			Singleton<EventManager>.Instance._0024BOb(EventID.UIAttachActorBuf, actor.ActorId);
 		}
-		Singleton<EventManager>.Instance._0024VNb(EventID.CombatFlow_OnActorExtraActive, num);
+		Singleton<EventManager>.Instance._0024BOb(EventID.CombatFlow_OnActorExtraActive, num);
 		End();
 	}
 }

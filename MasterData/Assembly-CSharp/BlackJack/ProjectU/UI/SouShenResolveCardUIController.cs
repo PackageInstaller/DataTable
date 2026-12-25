@@ -37,43 +37,43 @@ public class SouShenResolveCardUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(SouShenCardItemUIController.GetCardGameObject(), m_cardItemRoot.transform);
-		GameObjectUtility.AddControllerToGameObject<SouShenCardItemUIController>(gameObject);
-		m_cardItemPool.Setup(gameObject, m_cardItemRoot);
-		gameObject.SetActiveSafely(_1: false);
+		GameObject p = GameObjectInstanteUtil.Instantiate(SouShenCardItemUIController.GetCardGameObject(), m_cardItemRoot.transform);
+		GameObjectUtility.AddControllerToGameObject<SouShenCardItemUIController>(p);
+		m_cardItemPool.Setup(p, m_cardItemRoot);
+		p.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(Dictionary<int, int> _1, int _1, int _1)
+	public void UpdatePanel(Dictionary<int, int> p1, int p2, int p3)
 	{
 		m_cardItemList.Clear();
 		m_cardItemPool.Deactive();
-		foreach (int key in _1.Keys)
+		foreach (int key in p1.Keys)
 		{
-			SouShenCardItemUIController souShenCardItemUIController = m_cardItemPool.Allocate(out var _2);
-			if (_2)
+			SouShenCardItemUIController souShenCardItemUIController = m_cardItemPool.Allocate(out var p4);
+			if (p4)
 			{
 				souShenCardItemUIController.Init();
 			}
-			souShenCardItemUIController.UpdateItem(0, key, true, _1.get_Item(key), false, false);
+			souShenCardItemUIController.UpdateItem(0, key, p3: true, p1.get_Item(key), p5: false, p6: false);
 			m_cardItemList.Add(souShenCardItemUIController);
 		}
-		m_tipText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SouShenCardDecompoundTip), _1);
+		m_tipText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SouShenCardDecompoundTip), p2);
 		ConfigDataSouShenConstInfo constValue = ConfigDataSouShenConstInfo.ConstValue;
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(constValue.YaoChenItemId);
 		m_itemImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		m_itemCount.text = _1.ToString();
+		m_itemCount.text = p3.ToString();
 	}
 
-	public void ShowFragmentAni(Action _1)
+	public void ShowFragmentAni(Action p1)
 	{
 		for (int i = 0; i < m_cardItemList.Count; i++)
 		{
-			m_cardItemList.get_Item(i).ShowItemFragmentAni((i == 0) ? _1 : null);
+			m_cardItemList.get_Item(i).ShowItemFragmentAni((i == 0) ? p1 : null);
 		}
 	}
 }

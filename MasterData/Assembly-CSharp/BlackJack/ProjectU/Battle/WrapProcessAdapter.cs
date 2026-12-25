@@ -33,14 +33,14 @@ public abstract class WrapProcessAdapter : ProcessAdapter
 		}
 	}
 
-	public void Init(ActionProcess _1)
+	public void Init(ActionProcess p1)
 	{
-		m_openProcess = _1;
+		m_openProcess = p1;
 	}
 
-	public void Close(ActionProcess _1)
+	public void Close(ActionProcess p1)
 	{
-		m_closeProcess = _1;
+		m_closeProcess = p1;
 		OnClose();
 	}
 
@@ -60,19 +60,19 @@ public abstract class WrapProcessAdapter : ProcessAdapter
 	{
 	}
 
-	public virtual void AddChild(ProcessAdapter _1)
+	public virtual void AddChild(ProcessAdapter p1)
 	{
-		childList.Add(_1);
-		_1.parent = this;
+		childList.Add(p1);
+		p1.parent = this;
 	}
 
-	public virtual void RemoveChild(ProcessAdapter _1)
+	public virtual void RemoveChild(ProcessAdapter p1)
 	{
-		childList.Remove(_1);
-		_1.parent = null;
+		childList.Remove(p1);
+		p1.parent = null;
 	}
 
-	public WrapProcessAdapter FindChildWrapAdapter(ProcessType _1, bool _1 = true)
+	public WrapProcessAdapter FindChildWrapAdapter(ProcessType p1, bool p2 = true)
 	{
 		WrapProcessAdapter result = null;
 		m_tempAdapterList.AddRange(childList);
@@ -82,12 +82,12 @@ public abstract class WrapProcessAdapter : ProcessAdapter
 			m_tempAdapterList.RemoveAt(0);
 			if (wrapProcessAdapter != null)
 			{
-				if (wrapProcessAdapter.openType == _1)
+				if (wrapProcessAdapter.openType == p1)
 				{
 					result = wrapProcessAdapter;
 					break;
 				}
-				if (_1)
+				if (p2)
 				{
 					m_tempAdapterList.AddRange(wrapProcessAdapter.childList);
 				}
@@ -97,9 +97,9 @@ public abstract class WrapProcessAdapter : ProcessAdapter
 		return result;
 	}
 
-	public void FindChildsWrapAdapter(ProcessType _1, bool _1, List<WrapProcessAdapter> _1)
+	public void FindChildsWrapAdapter(ProcessType p1, bool p2, List<WrapProcessAdapter> p3)
 	{
-		_1.Clear();
+		p3.Clear();
 		m_tempAdapterList.AddRange(childList);
 		while (m_tempAdapterList.Count > 0)
 		{
@@ -107,11 +107,11 @@ public abstract class WrapProcessAdapter : ProcessAdapter
 			m_tempAdapterList.RemoveAt(0);
 			if (wrapProcessAdapter != null)
 			{
-				if (wrapProcessAdapter.openType == _1)
+				if (wrapProcessAdapter.openType == p1)
 				{
-					_1.Add(wrapProcessAdapter);
+					p3.Add(wrapProcessAdapter);
 				}
-				if (_1)
+				if (p2)
 				{
 					m_tempAdapterList.AddRange(wrapProcessAdapter.childList);
 				}
@@ -120,9 +120,9 @@ public abstract class WrapProcessAdapter : ProcessAdapter
 		m_tempAdapterList.Clear();
 	}
 
-	public void FindChildsBlockAdapter<T>(bool _1, List<T> _1) where T : BlockProcessAdapter
+	public void FindChildsBlockAdapter<T>(bool p1, List<T> p2) where T : BlockProcessAdapter
 	{
-		_1.Clear();
+		p2.Clear();
 		m_tempAdapterList.AddRange(childList);
 		while (m_tempAdapterList.Count > 0)
 		{
@@ -130,20 +130,20 @@ public abstract class WrapProcessAdapter : ProcessAdapter
 			m_tempAdapterList.RemoveAt(0);
 			if (processAdapter is WrapProcessAdapter wrapProcessAdapter)
 			{
-				if (_1)
+				if (p1)
 				{
 					m_tempAdapterList.AddRange(wrapProcessAdapter.childList);
 				}
 			}
 			else if (processAdapter is T item)
 			{
-				_1.Add(item);
+				p2.Add(item);
 			}
 		}
 		m_tempAdapterList.Clear();
 	}
 
-	public BlockProcessAdapter FindChildBlockAdapter(ProcessType _1, List<ProcessType> _1 = null)
+	public BlockProcessAdapter FindChildBlockAdapter(ProcessType p1, List<ProcessType> p2 = null)
 	{
 		BlockProcessAdapter result = null;
 		m_tempAdapterList.Add(this);
@@ -154,15 +154,15 @@ public abstract class WrapProcessAdapter : ProcessAdapter
 			m_tempAdapterList.RemoveAt(0);
 			if (wrapProcessAdapter != null)
 			{
-				if (wrapProcessAdapter == this || _1 == null || !_1.ContainsForProcessType(wrapProcessAdapter.openType))
+				if (wrapProcessAdapter == this || p2 == null || !p2.ContainsForProcessType(wrapProcessAdapter.openType))
 				{
 					m_tempAdapterList.InsertRange(0, wrapProcessAdapter.childList);
 				}
 			}
-			else if (blockProcessAdapter != null && blockProcessAdapter.FindActionProcessByProcessType(_1) != null)
+			else if (blockProcessAdapter != null && blockProcessAdapter.FindActionProcessByProcessType(p1) != null)
 			{
-				ActionProcess actionProcess = blockProcessAdapter.FindActionProcessByProcessType(_1);
-				if (actionProcess != null && (_1 == null || !_1.ContainsForProcessType(actionProcess.Type)))
+				ActionProcess actionProcess = blockProcessAdapter.FindActionProcessByProcessType(p1);
+				if (actionProcess != null && (p2 == null || !p2.ContainsForProcessType(actionProcess.Type)))
 				{
 					result = blockProcessAdapter;
 					break;
@@ -173,9 +173,9 @@ public abstract class WrapProcessAdapter : ProcessAdapter
 		return result;
 	}
 
-	public T FindChildAdapterBeforeAdapter<T>(ProcessAdapter _1) where T : ProcessAdapter
+	public T FindChildAdapterBeforeAdapter<T>(ProcessAdapter p1) where T : ProcessAdapter
 	{
-		for (int num = childList.IndexOf(_1) - 1; num >= 0; num--)
+		for (int num = childList.IndexOf(p1) - 1; num >= 0; num--)
 		{
 			if (childList.get_Item(num) is T)
 			{
@@ -185,7 +185,7 @@ public abstract class WrapProcessAdapter : ProcessAdapter
 		return null;
 	}
 
-	public BlockProcessAdapter FindChildBlockAdapter<T>(List<ProcessType> _1 = null, int _1 = -1) where T : ActionProcess
+	public BlockProcessAdapter FindChildBlockAdapter<T>(List<ProcessType> p1 = null, int p2 = -1) where T : ActionProcess
 	{
 		BlockProcessAdapter result = null;
 		m_tempAdapterList.Add(this);
@@ -196,7 +196,7 @@ public abstract class WrapProcessAdapter : ProcessAdapter
 			m_tempAdapterList.RemoveAt(0);
 			if (wrapProcessAdapter != null)
 			{
-				if (wrapProcessAdapter == this || _1 == null || !_1.ContainsForProcessType(wrapProcessAdapter.openType))
+				if (wrapProcessAdapter == this || p1 == null || !p1.ContainsForProcessType(wrapProcessAdapter.openType))
 				{
 					m_tempAdapterList.InsertRange(0, wrapProcessAdapter.childList);
 				}
@@ -204,7 +204,7 @@ public abstract class WrapProcessAdapter : ProcessAdapter
 			else if (blockProcessAdapter != null)
 			{
 				T val = blockProcessAdapter.FindActionProcess<T>();
-				if (val != null && (_1 <= 0 || val.m_owner == null || _1 == val.m_owner._0024AFC()) && (_1 == null || !_1.ContainsForProcessType(val.Type)))
+				if (val != null && (p2 <= 0 || val.m_owner == null || p2 == val.m_owner._0024wgC()) && (p1 == null || !p1.ContainsForProcessType(val.Type)))
 				{
 					result = blockProcessAdapter;
 					break;
@@ -215,27 +215,27 @@ public abstract class WrapProcessAdapter : ProcessAdapter
 		return result;
 	}
 
-	public override void TransferActionProcessByProcessType(ProcessType _1, List<ActionProcess> _1, bool _1 = false, bool _1 = false)
+	public override void TransferActionProcessByProcessType(ProcessType p1, List<ActionProcess> p2, bool p3 = false, bool p4 = false)
 	{
 		foreach (ProcessAdapter child in childList)
 		{
-			child.TransferActionProcessByProcessType(_1, _1, _1, _1);
+			child.TransferActionProcessByProcessType(p1, p2, p3, p4);
 		}
 	}
 
-	public override ActionProcess FindActionProcessByProcessType(ProcessType _1)
+	public override ActionProcess FindActionProcessByProcessType(ProcessType p1)
 	{
-		if (openType == _1)
+		if (openType == p1)
 		{
 			return openProcess;
 		}
-		if (closeType == _1)
+		if (closeType == p1)
 		{
 			return closeProcess;
 		}
 		foreach (ProcessAdapter child in childList)
 		{
-			ActionProcess actionProcess = child.FindActionProcessByProcessType(_1);
+			ActionProcess actionProcess = child.FindActionProcessByProcessType(p1);
 			if (actionProcess != null)
 			{
 				return actionProcess;
@@ -244,19 +244,19 @@ public abstract class WrapProcessAdapter : ProcessAdapter
 		return null;
 	}
 
-	public override ActionProcess FindActionProcess(ProcessType _1, int _1)
+	public override ActionProcess FindActionProcess(ProcessType p1, int p2)
 	{
-		if (openType == _1 && CheckProcessOwnerId(openProcess, _1))
+		if (openType == p1 && CheckProcessOwnerId(openProcess, p2))
 		{
 			return openProcess;
 		}
-		if (closeType == _1 && CheckProcessOwnerId(closeProcess, _1))
+		if (closeType == p1 && CheckProcessOwnerId(closeProcess, p2))
 		{
 			return closeProcess;
 		}
 		foreach (ProcessAdapter child in childList)
 		{
-			ActionProcess actionProcess = child.FindActionProcess(_1, _1);
+			ActionProcess actionProcess = child.FindActionProcess(p1, p2);
 			if (actionProcess != null)
 			{
 				return actionProcess;
@@ -286,11 +286,11 @@ public abstract class WrapProcessAdapter : ProcessAdapter
 		return null;
 	}
 
-	public ProcessAdapter GetNextAdapter(ProcessAdapter _1)
+	public ProcessAdapter GetNextAdapter(ProcessAdapter p1)
 	{
 		for (int i = 0; i < childList.Count; i++)
 		{
-			if (childList.get_Item(i) == _1)
+			if (childList.get_Item(i) == p1)
 			{
 				if (i + 1 >= childList.Count)
 				{
@@ -337,21 +337,21 @@ public abstract class WrapProcessAdapter : ProcessAdapter
 		SendProcessEnd(m_closeProcess);
 	}
 
-	internal override void BindResourcePlan(BattleResourcePlan _1)
+	internal override void BindResourcePlan(BattleResourcePlan p1)
 	{
-		base.BindResourcePlan(_1);
+		base.BindResourcePlan(p1);
 		for (int i = 0; i < childList.Count; i++)
 		{
-			childList.get_Item(i).BindResourcePlan(_1);
+			childList.get_Item(i).BindResourcePlan(p1);
 		}
 	}
 
-	internal override void CollectStaticResources(BattleResourcePlan _1)
+	internal override void CollectStaticResources(BattleResourcePlan p1)
 	{
-		base.CollectStaticResources(_1);
+		base.CollectStaticResources(p1);
 		for (int i = 0; i < childList.Count; i++)
 		{
-			childList.get_Item(i).CollectStaticResources(_1);
+			childList.get_Item(i).CollectStaticResources(p1);
 		}
 	}
 

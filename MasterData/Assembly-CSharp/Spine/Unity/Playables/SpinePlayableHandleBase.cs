@@ -10,14 +10,14 @@ public abstract class SpinePlayableHandleBase : MonoBehaviour
 
 	public event SpineEventDelegate AnimationEvents;
 
-	public virtual void HandleEvents(ExposedList<Event> _1)
+	public virtual void HandleEvents(ExposedList<Event> p1)
 	{
-		if (_1 != null && AnimationEvents != null)
+		if (p1 != null && AnimationEvents != null)
 		{
 			int i = 0;
-			for (int count = _1.Count; i < count; i++)
+			for (int count = p1.Count; i < count; i++)
 			{
-				AnimationEvents(_1.Items[i]);
+				AnimationEvents(p1.Items[i]);
 			}
 		}
 	}

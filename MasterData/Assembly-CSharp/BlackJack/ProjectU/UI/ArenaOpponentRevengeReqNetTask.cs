@@ -6,10 +6,10 @@ public class ArenaOpponentRevengeReqNetTask : ArenaNetTask
 
 	public bool m_isAuto;
 
-	public ArenaOpponentRevengeReqNetTask(ulong _1, bool _1)
+	public ArenaOpponentRevengeReqNetTask(ulong p1, bool p2)
 	{
-		m_instanceId = _1;
-		m_isAuto = _1;
+		m_instanceId = p1;
+		m_isAuto = p2;
 	}
 
 	protected override bool StartNetWorking()

@@ -34,9 +34,9 @@ public class TeamBattleStartNetTask : ProjectUNetWorkTansactionTask
 		return result;
 	}
 
-	private void OnTeamBattleStartAck(int _1)
+	private void OnTeamBattleStartAck(int p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		OnTransactionComplete();
 	}
 }

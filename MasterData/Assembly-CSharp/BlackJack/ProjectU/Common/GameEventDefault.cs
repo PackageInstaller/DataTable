@@ -17,14 +17,14 @@ public class GameEventDefault : GameEvent
 
 	public int m_p6;
 
-	public GameEventDefault(GameEventIdDefine _1, int _1 = 0, int _1 = 0, int _1 = 0, int _1 = 0, int _1 = 0, int _1 = 0)
-		: base(_1)
+	public GameEventDefault(GameEventIdDefine p1, int p2 = 0, int p3 = 0, int p4 = 0, int p5 = 0, int p6 = 0, int p7 = 0)
+		: base(p1)
 	{
-		m_p1 = _1;
-		m_p2 = _1;
-		m_p3 = _1;
-		m_p4 = _1;
-		m_p5 = _1;
-		m_p6 = _1;
+		m_p1 = p2;
+		m_p2 = p3;
+		m_p3 = p4;
+		m_p4 = p5;
+		m_p5 = p6;
+		m_p6 = p7;
 	}
 }

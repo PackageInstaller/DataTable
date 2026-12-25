@@ -26,7 +26,7 @@ public sealed class ConfigDataCliqueChallengeCollectLimitOpenInfo : IMessage<Con
 
 	public const int ChallengeIdsFieldNumber = 4;
 
-	private static readonly FieldCodec<CliqueChallengeCliqueType> _repeated_ChallengeIds_codec = FieldCodec.ForEnum(34u, (CliqueChallengeCliqueType result) => (int)result, (int result) => (CliqueChallengeCliqueType)result);
+	private static readonly FieldCodec<CliqueChallengeCliqueType> _repeated_ChallengeIds_codec = FieldCodec.ForEnum(34u, (CliqueChallengeCliqueType p1) => (int)p1, (int p1) => (CliqueChallengeCliqueType)p1);
 
 	private RepeatedField<CliqueChallengeCliqueType> ChallengeIds_ = CommonFields.DefaultCliqueChallengeCliqueTypes;
 
@@ -102,19 +102,19 @@ public sealed class ConfigDataCliqueChallengeCollectLimitOpenInfo : IMessage<Con
 		}
 	}
 
-	public static ConfigDataCliqueChallengeCollectLimitOpenInfo GetOpenLimitOfPlayerLevel(int _1)
+	public static ConfigDataCliqueChallengeCollectLimitOpenInfo GetOpenLimitOfPlayerLevel(int p1)
 	{
 		ConfigDataCliqueChallengeCollectLimitOpenInfo value = null;
-		if (!s_openLevels.TryGetValue(_1, out value))
+		if (!s_openLevels.TryGetValue(p1, out value))
 		{
 			return null;
 		}
 		return value;
 	}
 
-	public static void RegistLimitOpenInfo(ConfigDataCliqueChallengeCollectLimitOpenInfo _1)
+	public static void RegistLimitOpenInfo(ConfigDataCliqueChallengeCollectLimitOpenInfo p1)
 	{
-		s_openLevels.set_Item(_1.PlayerLevel, _1);
+		s_openLevels.set_Item(p1.PlayerLevel, p1);
 	}
 
 	[DebuggerNonUserCode]
@@ -123,15 +123,15 @@ public sealed class ConfigDataCliqueChallengeCollectLimitOpenInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCliqueChallengeCollectLimitOpenInfo(ConfigDataCliqueChallengeCollectLimitOpenInfo _1)
+	public ConfigDataCliqueChallengeCollectLimitOpenInfo(ConfigDataCliqueChallengeCollectLimitOpenInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		PlayerLevel_ = _1.PlayerLevel_;
-		ChallengeIds_ = _1.ChallengeIds_.Clone();
-		OpenHours_ = _1.OpenHours_;
-		ShowCollectNum_ = _1.ShowCollectNum_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		PlayerLevel_ = p1.PlayerLevel_;
+		ChallengeIds_ = p1.ChallengeIds_.Clone();
+		OpenHours_ = p1.OpenHours_;
+		ShowCollectNum_ = p1.ShowCollectNum_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,43 +141,43 @@ public sealed class ConfigDataCliqueChallengeCollectLimitOpenInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCliqueChallengeCollectLimitOpenInfo);
+		return Equals(p1 as ConfigDataCliqueChallengeCollectLimitOpenInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCliqueChallengeCollectLimitOpenInfo _1)
+	public bool Equals(ConfigDataCliqueChallengeCollectLimitOpenInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (PlayerLevel != _1.PlayerLevel)
+		if (PlayerLevel != p1.PlayerLevel)
 		{
 			return false;
 		}
-		if (!ChallengeIds_.Equals(_1.ChallengeIds_))
+		if (!ChallengeIds_.Equals(p1.ChallengeIds_))
 		{
 			return false;
 		}
-		if (OpenHours != _1.OpenHours)
+		if (OpenHours != p1.OpenHours)
 		{
 			return false;
 		}
-		if (ShowCollectNum != _1.ShowCollectNum)
+		if (ShowCollectNum != p1.ShowCollectNum)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -215,32 +215,32 @@ public sealed class ConfigDataCliqueChallengeCollectLimitOpenInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (PlayerLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(PlayerLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(PlayerLevel);
 		}
-		ChallengeIds_.WriteTo(_1, _repeated_ChallengeIds_codec);
+		ChallengeIds_.WriteTo(p1, _repeated_ChallengeIds_codec);
 		if (OpenHours != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(OpenHours);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(OpenHours);
 		}
 		if (ShowCollectNum != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ShowCollectNum);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ShowCollectNum);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -273,24 +273,24 @@ public sealed class ConfigDataCliqueChallengeCollectLimitOpenInfo : IMessage<Con
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCliqueChallengeCollectLimitOpenInfo _1)
+	public void MergeFrom(ConfigDataCliqueChallengeCollectLimitOpenInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.PlayerLevel != 0)
+		if (p1.PlayerLevel != 0)
 		{
-			PlayerLevel = _1.PlayerLevel;
+			PlayerLevel = p1.PlayerLevel;
 		}
 		if (ChallengeIds_ == CommonFields.DefaultCliqueChallengeCliqueTypes)
 		{
 			ChallengeIds_ = CommonFields.TempCliqueChallengeCliqueTypes;
-			ChallengeIds_.Add(_1.ChallengeIds_);
+			ChallengeIds_.Add(p1.ChallengeIds_);
 			if (ChallengeIds_.Count != 0)
 			{
 				CommonFields.TempCliqueChallengeCliqueTypes = new RepeatedField<CliqueChallengeCliqueType>();
@@ -302,42 +302,42 @@ public sealed class ConfigDataCliqueChallengeCollectLimitOpenInfo : IMessage<Con
 		}
 		else
 		{
-			ChallengeIds_.Add(_1.ChallengeIds_);
+			ChallengeIds_.Add(p1.ChallengeIds_);
 		}
-		if (_1.OpenHours != 0)
+		if (p1.OpenHours != 0)
 		{
-			OpenHours = _1.OpenHours;
+			OpenHours = p1.OpenHours;
 		}
-		if (_1.ShowCollectNum != 0)
+		if (p1.ShowCollectNum != 0)
 		{
-			ShowCollectNum = _1.ShowCollectNum;
+			ShowCollectNum = p1.ShowCollectNum;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				PlayerLevel = _1.ReadInt32();
+				PlayerLevel = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (ChallengeIds_ == CommonFields.DefaultCliqueChallengeCliqueTypes)
 				{
 					ChallengeIds_ = CommonFields.TempCliqueChallengeCliqueTypes;
-					ChallengeIds_.AddEntriesFrom(_1, _repeated_ChallengeIds_codec);
+					ChallengeIds_.AddEntriesFrom(p1, _repeated_ChallengeIds_codec);
 					if (ChallengeIds_.Count != 0)
 					{
 						CommonFields.TempCliqueChallengeCliqueTypes = new RepeatedField<CliqueChallengeCliqueType>();
@@ -349,14 +349,14 @@ public sealed class ConfigDataCliqueChallengeCollectLimitOpenInfo : IMessage<Con
 				}
 				else
 				{
-					ChallengeIds_.AddEntriesFrom(_1, _repeated_ChallengeIds_codec);
+					ChallengeIds_.AddEntriesFrom(p1, _repeated_ChallengeIds_codec);
 				}
 				break;
 			case 40u:
-				OpenHours = _1.ReadInt32();
+				OpenHours = p1.ReadInt32();
 				break;
 			case 48u:
-				ShowCollectNum = _1.ReadInt32();
+				ShowCollectNum = p1.ReadInt32();
 				break;
 			}
 		}

@@ -97,19 +97,19 @@ public class FriendSmallItemUIController : UIControllerBase
 		m_delectButton.onClick.AddListener(OnUnblockButtonClick);
 	}
 
-	public void SetFriendInfo(UserSummary _1, FriendInfoType _1)
+	public void SetFriendInfo(UserSummary p1, FriendInfoType p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			m_itemCtrl.SetToUIStateExtra("Empty");
 			return;
 		}
 		m_itemCtrl.SetToUIStateExtra("Item");
-		m_agreeButton.SetActiveSafely(_1: false);
-		m_disagreeButton.SetActiveSafely(_1: false);
-		m_addButton.SetActiveSafely(_1: false);
-		m_friendServerText.SetActiveSafely(_1: true);
-		switch (_1)
+		m_agreeButton.SetActiveSafely(p2: false);
+		m_disagreeButton.SetActiveSafely(p2: false);
+		m_addButton.SetActiveSafely(p2: false);
+		m_friendServerText.SetActiveSafely(p2: true);
+		switch (p2)
 		{
 		case FriendInfoType.FriendApply:
 			m_buttonGroupUIStateController.SetToUIStateExtra("Apply");
@@ -122,28 +122,28 @@ public class FriendSmallItemUIController : UIControllerBase
 			m_buttonGroupUIStateController.SetToUIStateExtra("Add");
 			break;
 		}
-		string headSmallIconNameByHeadIcon = UIUtility.GetHeadSmallIconNameByHeadIcon(_1.HeadIcon);
+		string headSmallIconNameByHeadIcon = UIUtility.GetHeadSmallIconNameByHeadIcon(p1.HeadIcon);
 		m_friendIconImage.sprite = AssetUtility.GetSprite(headSmallIconNameByHeadIcon);
 		m_friendIconGreyImage.sprite = AssetUtility.GetSprite(headSmallIconNameByHeadIcon);
-		UIUtility.SetPlayerHead(_1, m_friendIconImage, m_charBgImage, m_friendHeadFrameTransform);
-		m_friendServerText.text = FriendUtils.GetServerNameByUserId(_1.UserId);
-		if (_1.Online)
+		UIUtility.SetPlayerHead(p1, m_friendIconImage, m_charBgImage, m_friendHeadFrameTransform);
+		m_friendServerText.text = FriendUtils.GetServerNameByUserId(p1.UserId);
+		if (p1.Online)
 		{
 			m_charStateCtrl.SetToUIStateExtra("Light");
-			m_friendOnlineLongText.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FriendOnline);
+			m_friendOnlineLongText.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_FriendOnline);
 			m_friendOnlineUIStateController.SetToUIStateExtra("Online");
 		}
 		else
 		{
 			m_charStateCtrl.SetToUIStateExtra("Grey");
 			m_friendOnlineUIStateController.SetToUIStateExtra("Offline");
-			m_friendOnlineLongText.text = UIUtility.TimeSpanToString5(m_playerContext.GetCurrServerTime() - _1.LogoutTime);
+			m_friendOnlineLongText.text = UIUtility.TimeSpanToString5(m_playerContext.GetCurrServerTime() - p1.LogoutTime);
 		}
-		m_userSummy = _1;
-		m_userID = _1.UserId;
-		m_friendLevelText.text = _1.Level.ToString();
-		m_friendNameText.text = _1.Name;
-		UIUtility.SetPlayerNameplate(m_nameTagDummy, _1.EquipTitleId);
+		m_userSummy = p1;
+		m_userID = p1.UserId;
+		m_friendLevelText.text = p1.Level.ToString();
+		m_friendNameText.text = p1.Name;
+		UIUtility.SetPlayerNameplate(m_nameTagDummy, p1.EquipTitleId);
 	}
 
 	public string GetUserID()
@@ -156,7 +156,7 @@ public class FriendSmallItemUIController : UIControllerBase
 		return m_userSummy;
 	}
 
-	public void SetUserSelect(bool _1)
+	public void SetUserSelect(bool p1)
 	{
 	}
 

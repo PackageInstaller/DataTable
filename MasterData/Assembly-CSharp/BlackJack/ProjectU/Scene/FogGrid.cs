@@ -13,36 +13,36 @@ public struct FogGrid
 
 	public float m_delayTime;
 
-	private FogGrid(int _1, int _1, float _1, float _1)
+	private FogGrid(int p1, int p2, float p3, float p4)
 	{
-		m_x = _1;
-		m_y = _1;
-		m_value = _1;
-		m_delayTime = _1;
+		m_x = p1;
+		m_y = p2;
+		m_value = p3;
+		m_delayTime = p4;
 	}
 
-	public void TickValue(float _1)
+	public void TickValue(float p1)
 	{
 		if (m_delayTime > 0f)
 		{
-			m_delayTime -= Mathf.Abs(_1);
+			m_delayTime -= Mathf.Abs(p1);
 		}
 		else
 		{
-			m_value = Mathf.Clamp(m_value + _1, 0f, 1f);
+			m_value = Mathf.Clamp(m_value + p1, 0f, 1f);
 		}
 	}
 
-	public void ReverseDelayTime(float _1)
+	public void ReverseDelayTime(float p1)
 	{
-		m_delayTime = Mathf.Abs(_1 - m_delayTime);
+		m_delayTime = Mathf.Abs(p1 - m_delayTime);
 	}
 
-	public bool Equals(FogGrid _1)
+	public bool Equals(FogGrid p1)
 	{
-		if (_1.m_x == m_x)
+		if (p1.m_x == m_x)
 		{
-			return _1.m_y == m_y;
+			return p1.m_y == m_y;
 		}
 		return false;
 	}
@@ -57,13 +57,13 @@ public struct FogGrid
 		return new Grid2D(m_x, m_y);
 	}
 
-	public static FogGrid CreateHideFogGrid(int _1, int _1, float _1)
+	public static FogGrid CreateHideFogGrid(int p1, int p2, float p3)
 	{
-		return new FogGrid(_1, _1, 1f, _1);
+		return new FogGrid(p1, p2, 1f, p3);
 	}
 
-	public static FogGrid CreateShowFogGrid(int _1, int _1, float _1)
+	public static FogGrid CreateShowFogGrid(int p1, int p2, float p3)
 	{
-		return new FogGrid(_1, _1, 0f, _1);
+		return new FogGrid(p1, p2, 0f, p3);
 	}
 }

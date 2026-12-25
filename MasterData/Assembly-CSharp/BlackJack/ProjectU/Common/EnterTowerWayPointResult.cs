@@ -5,22 +5,22 @@ namespace BlackJack.ProjectU.Common;
 public class EnterTowerWayPointResult
 {
 	[CompilerGenerated]
-	private int _0024jDA;
+	private int _0024beA;
 
 	[CompilerGenerated]
-	private ClimbTowerEventInfo _0024JDA;
+	private ClimbTowerEventInfo _0024BeA;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024jDA;
+			return _0024beA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jDA = value;
+			_0024beA = value;
 		}
 	}
 
@@ -29,12 +29,12 @@ public class EnterTowerWayPointResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024JDA;
+			return _0024BeA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JDA = value;
+			_0024BeA = value;
 		}
 	}
 }

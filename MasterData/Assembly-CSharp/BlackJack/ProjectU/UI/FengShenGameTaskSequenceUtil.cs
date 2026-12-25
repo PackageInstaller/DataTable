@@ -12,13 +12,13 @@ public static class FengShenGameTaskSequenceUtil
 {
 	private static List<Turple<ENFengShenMainUITaskTipType, int, int>> m_tipList = new List<Turple<ENFengShenMainUITaskTipType, int, int>>();
 
-	public static void StartTaskSequence(UIIntent _1, Action<bool> _1 = null)
+	public static void StartTaskSequence(UIIntent p1, Action<bool> p2 = null)
 	{
 		if (IsNewRound())
 		{
 			m_tipList.Clear();
 			FengShenGameUtil.ClearLocalData();
-			FengShenSelectInitHeroUITask.StartUITask(_1, _1, "round");
+			FengShenSelectInitHeroUITask.StartUITask(p1, p2, "round");
 			return;
 		}
 		UpdateTipLst(ENFengShenMainUITaskTipType.AssistTip, () =>
@@ -40,19 +40,19 @@ public static class FengShenGameTaskSequenceUtil
 		});
 		if (IsDayChange())
 		{
-			ChangeDay(_1, _1);
+			ChangeDay(p1, p2);
 			return;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FengShenGameMainUITask).Name);
-		UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1);
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(FengShenGameMainUITask).Name);
+		UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2);
 	}
 
-	public static void StopTask(string _1, UIIntent _1)
+	public static void StopTask(string p1, UIIntent p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case "FengShenSelectInitHeroUITask":
-			StartTaskSequence(_1, (bool flag) =>
+			StartTaskSequence(p2, (bool flag) =>
 			{
 				if (flag)
 				{
@@ -61,7 +61,7 @@ public static class FengShenGameTaskSequenceUtil
 			});
 			break;
 		case "FengShenRoundDayNoticeUITask":
-			StartTaskSequence(_1, (bool flag) =>
+			StartTaskSequence(p2, (bool flag) =>
 			{
 				if (flag)
 				{
@@ -79,11 +79,11 @@ public static class FengShenGameTaskSequenceUtil
 	{
 		if (IsSelectAssistLeave())
 		{
-			Turple<ENFengShenMainUITaskTipType, int, int> turple = NeedShowTip(ENFengShenMainUITaskTipType.AssistTip, (Turple<ENFengShenMainUITaskTipType, int, int> turple3) => turple3.Elem2 != 0);
+			Turple<ENFengShenMainUITaskTipType, int, int> turple = NeedShowTip(ENFengShenMainUITaskTipType.AssistTip, (Turple<ENFengShenMainUITaskTipType, int, int> p1) => p1.Elem2 != 0);
 			ConfigDataCharacterInfo configDataCharacterInfo = ((turple != null) ? ConfigDataLoader.Instance.GetConfigDataCharacterInfo(turple.Elem2) : null);
 			if (configDataCharacterInfo != null)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_FengShenTip6.GetString(), ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey)));
+				TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_FengShenTip6.GetString(), ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey)));
 			}
 		}
 		if (IsSelectAssist())
@@ -94,7 +94,7 @@ public static class FengShenGameTaskSequenceUtil
 		FengShenRoundInfo roundInfo = FengShenGameUtil.GetRoundInfo();
 		if (roundInfo != null)
 		{
-			Turple<ENFengShenMainUITaskTipType, int, int> turple2 = NeedShowTip(ENFengShenMainUITaskTipType.GoldTip, (Turple<ENFengShenMainUITaskTipType, int, int> turple3) => turple3.Elem2 != roundInfo.Gold);
+			Turple<ENFengShenMainUITaskTipType, int, int> turple2 = NeedShowTip(ENFengShenMainUITaskTipType.GoldTip, (Turple<ENFengShenMainUITaskTipType, int, int> p1) => p1.Elem2 != roundInfo.Gold);
 			if (turple2 != null)
 			{
 				ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(FengShenGameUtil.GetEntryInfo().CurrencyId);
@@ -106,13 +106,13 @@ public static class FengShenGameTaskSequenceUtil
 		}
 	}
 
-	public static void ChangeDay(UIIntent _1, Action<bool> _1 = null)
+	public static void ChangeDay(UIIntent p1, Action<bool> p2 = null)
 	{
 		UpdateTipLst(ENFengShenMainUITaskTipType.GoldTip, () => FengShenGameUtil.GetRoundInfo()?.Gold ?? 0);
-		FengShenRoundDayNoticeUITask.StartUITask(_1, _1, "round");
+		FengShenRoundDayNoticeUITask.StartUITask(p1, p2, "round");
 	}
 
-	private static void UpdateTipLst(ENFengShenMainUITaskTipType _1, Func<int> _1)
+	private static void UpdateTipLst(ENFengShenMainUITaskTipType p1, Func<int> p2)
 	{
 		FengShenRoundInfo roundInfo = FengShenGameUtil.GetRoundInfo();
 		if (roundInfo == null)
@@ -123,19 +123,19 @@ public static class FengShenGameTaskSequenceUtil
 		for (int i = 0; i < m_tipList.Count; i++)
 		{
 			Turple<ENFengShenMainUITaskTipType, int, int> turple = m_tipList.get_Item(i);
-			if (turple.Elem1 == _1)
+			if (turple.Elem1 == p1)
 			{
-				turple.Elem2 = _1();
+				turple.Elem2 = p2();
 				flag = true;
 			}
 		}
 		if (!flag)
 		{
-			m_tipList.Add(new Turple<ENFengShenMainUITaskTipType, int, int>(_1, _1(), 0));
+			m_tipList.Add(new Turple<ENFengShenMainUITaskTipType, int, int>(p1, p2(), 0));
 		}
 	}
 
-	private static Turple<ENFengShenMainUITaskTipType, int, int> NeedShowTip(ENFengShenMainUITaskTipType _1, Predicate<Turple<ENFengShenMainUITaskTipType, int, int>> _1)
+	private static Turple<ENFengShenMainUITaskTipType, int, int> NeedShowTip(ENFengShenMainUITaskTipType p1, Predicate<Turple<ENFengShenMainUITaskTipType, int, int>> p2)
 	{
 		FengShenRoundInfo roundInfo = FengShenGameUtil.GetRoundInfo();
 		if (roundInfo == null)
@@ -145,10 +145,10 @@ public static class FengShenGameTaskSequenceUtil
 		for (int num = m_tipList.Count - 1; num >= 0; num--)
 		{
 			Turple<ENFengShenMainUITaskTipType, int, int> turple = m_tipList.get_Item(num);
-			if (turple.Elem1 == _1)
+			if (turple.Elem1 == p1)
 			{
 				m_tipList.RemoveAt(num);
-				if (_1(turple))
+				if (p2(turple))
 				{
 					return turple;
 				}

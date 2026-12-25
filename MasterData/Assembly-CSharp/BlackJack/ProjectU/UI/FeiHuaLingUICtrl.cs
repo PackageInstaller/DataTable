@@ -71,45 +71,45 @@ public class FeiHuaLingUICtrl : UIControllerBase
 		SetTimeText(string.Empty);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void SetProgressText(string _1, string _1)
+	public void SetProgressText(string p1, string p2)
 	{
-		m_txtNum1.SetTextSafely(_1);
-		m_txtNum2.SetTextSafely(string.IsNullOrEmpty(_1) ? string.Empty : $"/{_1}");
+		m_txtNum1.SetTextSafely(p1);
+		m_txtNum2.SetTextSafely(string.IsNullOrEmpty(p2) ? string.Empty : $"/{p2}");
 	}
 
-	public void SetTitleText(string _1)
+	public void SetTitleText(string p1)
 	{
-		m_txtTitle.SetTextSafely(_1);
+		m_txtTitle.SetTextSafely(p1);
 	}
 
-	public void SetDescText(string _1)
+	public void SetDescText(string p1)
 	{
-		m_txtDesc.SetTextSafely(_1);
+		m_txtDesc.SetTextSafely(p1);
 	}
 
-	public void SetTimeText(string _1)
+	public void SetTimeText(string p1)
 	{
-		m_txtTime.SetTextSafely(_1);
-		m_txtTime.SetActiveSafely(!string.IsNullOrEmpty(_1));
-		m_txtTimeTitle.SetActiveSafely(!string.IsNullOrEmpty(_1));
+		m_txtTime.SetTextSafely(p1);
+		m_txtTime.SetActiveSafely(!string.IsNullOrEmpty(p1));
+		m_txtTimeTitle.SetActiveSafely(!string.IsNullOrEmpty(p1));
 	}
 
-	public void SetTimeText(DateTime _1, DateTime _1)
+	public void SetTimeText(DateTime p1, DateTime p2)
 	{
-		SetTimeText(string.Format("{0}-{1}", _1.ToString("yyyy.MM.dd HH:mm"), _1.ToString("yyyy.MM.dd HH:mm")));
+		SetTimeText(string.Format("{0}-{1}", p1.ToString("yyyy.MM.dd HH:mm"), p2.ToString("yyyy.MM.dd HH:mm")));
 	}
 
-	public void SetRewardView(BagItem _1)
+	public void SetRewardView(BagItem p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_itemCtrl.SetActiveSafely(_1: false);
+			m_itemCtrl.SetActiveSafely(p2: false);
 			return;
 		}
 		if (!m_itemCtrl)
@@ -118,66 +118,66 @@ public class FeiHuaLingUICtrl : UIControllerBase
 		}
 		if (!m_itemCtrl)
 		{
-			m_itemCtrl = CommonItemIconUIController.CreateItemIcon(m_itemDummyPoint, _1, true, true);
+			m_itemCtrl = CommonItemIconUIController.CreateItemIcon(m_itemDummyPoint, p1, p3: true, p4: true);
 		}
-		m_itemCtrl.SetActiveSafely(_1: true);
-		m_itemCtrl.SetItemInfo(_1);
+		m_itemCtrl.SetActiveSafely(p2: true);
+		m_itemCtrl.SetItemInfo(p1);
 	}
 
-	public void RefreshMissionInfo(ConfigDataFeiHuaLingInfo _1, bool _1)
+	public void RefreshMissionInfo(ConfigDataFeiHuaLingInfo p1, bool p2)
 	{
+		string p3 = "0";
 		string text = "0";
-		string text2 = "0";
 		string titleText = string.Empty;
 		string descText = string.Empty;
-		string text3 = "Normal";
+		string p4 = "Normal";
 		BagItem rewardView = null;
-		if (_1 != null)
+		if (p1 != null)
 		{
-			int missionId = _1.MissionId;
+			int missionId = p1.MissionId;
 			ConfigDataMissionInfo configDataMissionInfo = ConfigDataLoader.Instance.GetConfigDataMissionInfo(missionId);
 			if (configDataMissionInfo != null)
 			{
-				titleText = ConfigDataUtils._0024MGb(configDataMissionInfo.TitleStrKey);
-				descText = ConfigDataUtils._0024MGb(configDataMissionInfo.DescStrKey);
-				text2 = configDataMissionInfo._0024tjb(0).ToString();
-				CommonLogicUtil.ConvertDropIdToBagItemBase(configDataMissionInfo.DropReward, out var _2);
-				if (_2.IsIndexValid(0))
+				titleText = ConfigDataUtils._0024Shb(configDataMissionInfo.TitleStrKey);
+				descText = ConfigDataUtils._0024Shb(configDataMissionInfo.DescStrKey);
+				text = configDataMissionInfo._0024zJb(0).ToString();
+				CommonLogicUtil.ConvertDropIdToBagItemBase(configDataMissionInfo.DropReward, out var p5);
+				if (p5.IsIndexValid(0))
 				{
-					rewardView = _2.get_Item(0);
+					rewardView = p5.get_Item(0);
 				}
 			}
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024mxD(missionId);
+			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = GameStaticVar.gamePlayer._0024oyD(missionId);
 			if (iLBGamePlayerProcessingMissionBase != null)
 			{
-				text = iLBGamePlayerProcessingMissionBase._0024THe().ToString();
+				p3 = iLBGamePlayerProcessingMissionBase._0024Ije().ToString();
 			}
-			else if (GameStaticVar.gamePlayer._0024rxD(missionId))
+			else if (GameStaticVar.gamePlayer._0024tyD(missionId))
 			{
-				text = text2;
-				text3 = (_1 ? "Completed" : "UnLock");
+				p3 = text;
+				p4 = (p2 ? "Completed" : "UnLock");
 			}
 		}
-		SetProgressText(text, text2);
+		SetProgressText(p3, text);
 		SetTitleText(titleText);
 		SetDescText(descText);
 		SetRewardView(rewardView);
-		m_downGroupStateCtrl.SetToUIStateExtra(text3);
+		m_downGroupStateCtrl.SetToUIStateExtra(p4);
 	}
 
-	public void RefreshCards(List<ConfigDataFeiHuaLingInfo> _1, int _1)
+	public void RefreshCards(List<ConfigDataFeiHuaLingInfo> p1, int p2)
 	{
-		int num = _1?.Count ?? 0;
+		int num = p1?.Count ?? 0;
 		for (int i = 0; i < num; i++)
 		{
-			ConfigDataFeiHuaLingInfo configDataFeiHuaLingInfo = _1.get_Item(i);
+			ConfigDataFeiHuaLingInfo p3 = p1.get_Item(i);
 			FeiHuaLingCard feiHuaLingCard = m_cards.get_Item(i);
-			feiHuaLingCard.SetActive(_1: true);
-			feiHuaLingCard.Inflate(configDataFeiHuaLingInfo, _1);
+			feiHuaLingCard.SetActive(p1: true);
+			feiHuaLingCard.Inflate(p3, p2);
 		}
 		for (int j = num; j < m_cards.Count; j++)
 		{
-			m_cards.get_Item(j).SetActive(_1: false);
+			m_cards.get_Item(j).SetActive(p1: false);
 		}
 	}
 }

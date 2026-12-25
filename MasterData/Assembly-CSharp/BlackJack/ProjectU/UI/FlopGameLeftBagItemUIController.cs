@@ -52,25 +52,25 @@ public class FlopGameLeftBagItemUIController : UIControllerBase
 
 	public bool IsBan { get; private set; }
 
-	public void SetItemInfo(BagItem _1, E_ItemMode _1 = E_ItemMode.Normal)
+	public void SetItemInfo(BagItem p1, E_ItemMode p2 = E_ItemMode.Normal)
 	{
-		BagItem = _1;
-		ConfGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(_1.m_itemId);
-		IsBan = GameStaticVar.gamePlayer._0024VCD();
-		m_eItemMode = _1;
+		BagItem = p1;
+		ConfGateItemInfo = ConfigDataLoader.Instance.GetConfigDataTearlessGateItemInfo(p1.m_itemId);
+		IsBan = GameStaticVar.gamePlayer._0024XDD();
+		m_eItemMode = p2;
 		ShowInternal();
 	}
 
-	public void SetNoInfo(E_ItemMode _1 = E_ItemMode.Normal)
+	public void SetNoInfo(E_ItemMode p1 = E_ItemMode.Normal)
 	{
 		BagItem = null;
-		m_eItemMode = _1;
-		m_selectedImage.SetActiveSafely(_1: false);
-		m_skillImage.SetActiveSafely(_1: false);
-		m_textNum.SetActiveSafely(_1: false);
-		m_panelCtrl.SetToUIStateExtra((m_eItemMode == E_ItemMode.Normal) ? "None" : "None2.0", true);
-		m_lock.SetActiveSafely(_1: false);
-		m_imageFire.SetActiveSafely(_1: false);
+		m_eItemMode = p1;
+		m_selectedImage.SetActiveSafely(p2: false);
+		m_skillImage.SetActiveSafely(p2: false);
+		m_textNum.SetActiveSafely(p2: false);
+		m_panelCtrl.SetToUIStateExtra((m_eItemMode == E_ItemMode.Normal) ? "None" : "None2.0", p2: true);
+		m_lock.SetActiveSafely(p2: false);
+		m_imageFire.SetActiveSafely(p2: false);
 	}
 
 	public void Init()
@@ -85,58 +85,58 @@ public class FlopGameLeftBagItemUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		ShowFrame(_1: false);
-		m_panelCtrl.SetToUIStateExtra((m_eItemMode == E_ItemMode.Normal) ? "Normal" : "Normal2.0", true);
+		ShowFrame(p1: false);
+		m_panelCtrl.SetToUIStateExtra((m_eItemMode == E_ItemMode.Normal) ? "Normal" : "Normal2.0", p2: true);
 		m_skillImage.sprite = AssetUtility.GetSprite(BagItem.ItemConfig.ItemIcon);
 		m_textNum.text = BagItem.m_count.ToString();
 		m_skillCtrl.SetToUIStateExtra("Skill");
-		m_textNum.SetActiveSafely(_1: true);
+		m_textNum.SetActiveSafely(p2: true);
 		m_lock.SetActiveSafely(IsBan);
-		m_imageFire.SetActiveSafely(_1: false);
+		m_imageFire.SetActiveSafely(p2: false);
 		if (IsBan)
 		{
 			m_lock.SetToUIStateExtra("LockStay");
 		}
 	}
 
-	private void ShowCancelTag(bool _1)
+	private void ShowCancelTag(bool p1)
 	{
-		m_cancelText.SetActiveSafely(_1);
+		m_cancelText.SetActiveSafely(p1);
 	}
 
-	public void ShowFrame(bool _1)
+	public void ShowFrame(bool p1)
 	{
-		ShowCancelTag(_1);
-		m_selectedImage.SetActiveSafely(_1);
+		ShowCancelTag(p1);
+		m_selectedImage.SetActiveSafely(p1);
 	}
 
-	public void ShowSelect(bool _1)
+	public void ShowSelect(bool p1)
 	{
-		m_selectedImage.SetActiveSafely(_1);
+		m_selectedImage.SetActiveSafely(p1);
 	}
 
-	public void RegisterItemClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemClickEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemClick = _1;
+		m_scrollItemCtrl.EventOnUIItemClick = p1;
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemNeedFill = _1;
+		m_scrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
-	public void RegisterItemLongClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemLongClickEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemLongClick = _1;
+		m_scrollItemCtrl.EventOnUIItemLongClick = p1;
 	}
 
-	public void RegisterItemLongStartEvent(Action<UIControllerBase> _1)
+	public void RegisterItemLongStartEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemLongStartClick = _1;
+		m_scrollItemCtrl.EventOnUIItemLongStartClick = p1;
 	}
 
-	public void RegisterItemLongEndEvent(Action<UIControllerBase> _1)
+	public void RegisterItemLongEndEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemLongEndClick = _1;
+		m_scrollItemCtrl.EventOnUIItemLongEndClick = p1;
 	}
 }

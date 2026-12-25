@@ -10,15 +10,15 @@ public class ActorBufEffectTargetCollectorSpecificMyKiller : IActorBufEffectTarg
 
 	protected List<Grid2D> m_targetGrids = new List<Grid2D>();
 
-	public ActorBufEffectTargetCollectorSpecificMyKiller(ActorBufBase _1)
+	public ActorBufEffectTargetCollectorSpecificMyKiller(ActorBufBase p1)
 	{
-		m_buf = _1;
+		m_buf = p1;
 	}
 
-	public void _0024RkC()
+	public void _0024plC()
 	{
 		m_targets.Clear();
-		foreach (DamageInfo item in m_buf._0024al()._0024kgC().ListDeadDamageInfo)
+		foreach (DamageInfo item in m_buf._0024al()._0024ghC().ListDeadDamageInfo)
 		{
 			if (item.m_destActor != null && item.m_destActor == m_buf._0024al())
 			{
@@ -36,21 +36,21 @@ public class ActorBufEffectTargetCollectorSpecificMyKiller : IActorBufEffectTarg
 		}
 	}
 
-	public virtual void _0024UlC()
+	public virtual void _0024smC()
 	{
 	}
 
-	public List<BattleActorBase> _0024vlC()
+	public List<BattleActorBase> _0024SmC()
 	{
 		return m_targets;
 	}
 
-	public List<Grid2D> _0024ZkC()
+	public List<Grid2D> _0024xlC()
 	{
 		m_targetGrids.Clear();
 		foreach (BattleActorBase target in m_targets)
 		{
-			m_targetGrids.Add(target._0024lFC());
+			m_targetGrids.Add(target._0024GGC());
 		}
 		return m_targetGrids;
 	}

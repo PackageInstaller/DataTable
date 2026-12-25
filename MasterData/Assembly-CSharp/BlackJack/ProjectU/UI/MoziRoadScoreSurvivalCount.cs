@@ -6,22 +6,22 @@ public class MoziRoadScoreSurvivalCount : MoziRoadScoreBase
 {
 	public override MoziRoadScoreType scoreType => MoziRoadScoreType.SurvivalCount;
 
-	public override int GetScore(ConfigDataMoziBossScore _1, int[] _1)
+	public override int GetScore(ConfigDataMoziBossScore p1, int[] p2)
 	{
-		if (_1 == null || _1.SurvivalCountScore.Count <= 0)
+		if (p1 == null || p1.SurvivalCountScore.Count <= 0)
 		{
 			return 0;
 		}
-		int num = _1[0];
+		int num = p2[0];
 		if (num <= 0)
 		{
 			return 0;
 		}
-		for (int num2 = _1.SurvivalCountScore.Count - 1; num2 >= 0; num2--)
+		for (int num2 = p1.SurvivalCountScore.Count - 1; num2 >= 0; num2--)
 		{
-			if (num >= _1.SurvivalCountScore.get_Item(num2).SurvivalCount)
+			if (num >= p1.SurvivalCountScore.get_Item(num2).SurvivalCount)
 			{
-				return _1.SurvivalCountScore.get_Item(num2).Score;
+				return p1.SurvivalCountScore.get_Item(num2).Score;
 			}
 		}
 		return 0;

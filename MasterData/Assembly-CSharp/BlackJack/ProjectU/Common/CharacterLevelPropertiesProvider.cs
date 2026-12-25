@@ -4,28 +4,28 @@ namespace BlackJack.ProjectU.Common;
 
 public class CharacterLevelPropertiesProvider : CommonPropertiesProvider
 {
-	private int _0024FW;
+	private int _0024wW;
 
-	public void _0024ZAb(int _1)
+	public void _0024EBb(int p1)
 	{
-		_0024FW = _1;
-		_0024Abb();
+		_0024wW = p1;
+		_0024FBb();
 		if (EventOnPropertiesGroupDirty != null)
 		{
 			EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 		}
 	}
 
-	public void _0024abb(int _1)
+	public void _0024fBb(int p1)
 	{
-		if (_0024FW != _1)
+		if (_0024wW != p1)
 		{
-			_0024FW = _1;
+			_0024wW = p1;
 			if (EventOnPropertiesGroupDirty != null)
 			{
 				EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 			}
-			_0024Abb();
+			_0024FBb();
 			if (EventOnPropertiesGroupDirty != null)
 			{
 				EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
@@ -33,22 +33,22 @@ public class CharacterLevelPropertiesProvider : CommonPropertiesProvider
 		}
 	}
 
-	private void _0024Abb()
+	private void _0024FBb()
 	{
-		_0024rbb();
-		_0024Pbb(new CommonPropertyInfo
+		_0024wBb();
+		_0024UBb(new CommonPropertyInfo
 		{
 			Id = PropertiesId.PropertiesId_Level,
-			Value = _0024FW
+			Value = _0024wW
 		});
-		ConfigDataLoader.Instance.GetConfigDataCommonCharPropertiesTemplate(1)?.PropertiesList.ForEach((CommonPropertyInfo commonPropertyInfo) =>
+		ConfigDataLoader.Instance.GetConfigDataCommonCharPropertiesTemplate(1)?.PropertiesList.ForEach((CommonPropertyInfo p1) =>
 		{
-			_0024Pbb(new CommonPropertyInfo
+			_0024UBb(new CommonPropertyInfo
 			{
-				Id = commonPropertyInfo.Id,
-				Value = commonPropertyInfo.Value
+				Id = p1.Id,
+				Value = p1.Value
 			});
 		});
-		_0024pbb();
+		_0024uBb();
 	}
 }

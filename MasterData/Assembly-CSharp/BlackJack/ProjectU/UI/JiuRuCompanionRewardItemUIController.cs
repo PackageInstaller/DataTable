@@ -25,18 +25,18 @@ public class JiuRuCompanionRewardItemUIController : UIControllerBase
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_stateCtrl;
 
-	public void CreateItem(GameObject _1)
+	public void CreateItem(GameObject p1)
 	{
 		foreach (GameObject child in m_rewardItemRoot.GetChildren())
 		{
-			GameObjectInstanteUtil.Instantiate(_1, child.transform);
+			GameObjectInstanteUtil.Instantiate(p1, child.transform);
 		}
 	}
 
-	public void Init(int _1)
+	public void Init(int p1)
 	{
-		m_grade = _1;
-		m_rewardDifficultyInfoList = JiuRuCompanionUtils.GetGradeDifficultyInfoList(_1);
+		m_grade = p1;
+		m_rewardDifficultyInfoList = JiuRuCompanionUtils.GetGradeDifficultyInfoList(p1);
 		m_rewardItemList.Clear();
 		m_rewardItemList.AddRange(m_rewardItemRoot.GetComponentsInChildren<JiuRuCompanionRewardIconUIController>());
 		for (int i = 0; i < m_rewardDifficultyInfoList.Count && i < m_rewardItemList.Count; i++)
@@ -47,22 +47,22 @@ public class JiuRuCompanionRewardItemUIController : UIControllerBase
 		m_gradeText.SetTextSafely(configDataJiuruCompanionGradeInfo.Name);
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
-		if (m_grade == _1)
+		string p3;
+		if (m_grade == p2)
 		{
-			text = "Next";
+			p3 = "Next";
 		}
 		else
 		{
-			text = ((m_grade < _1) ? "Gray" : "Normal");
+			p3 = ((m_grade < p2) ? "Gray" : "Normal");
 		}
-		stateCtrl.SetToUIStateExtra(text);
+		stateCtrl.SetToUIStateExtra(p3);
 		foreach (JiuRuCompanionRewardIconUIController rewardItem in m_rewardItemList)
 		{
-			rewardItem.UpdateItem(_1);
+			rewardItem.UpdateItem(p1);
 		}
 	}
 }

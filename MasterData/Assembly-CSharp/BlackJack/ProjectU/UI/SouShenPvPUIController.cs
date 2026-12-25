@@ -81,26 +81,26 @@ public class SouShenPvPUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodSkillDescUIPrefab.prefab"), base.gameObject.transform);
-		m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardSkillDetailUIController>(gameObject);
-		m_skillDescCtrl.SetActiveSafely(_1: false);
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/SearchGodPrefab_ABS/SearchGodSkillDescUIPrefab.prefab"), gameObject.transform);
+		m_skillDescCtrl = GameObjectUtility.AddControllerToGameObject<SouShenCardSkillDetailUIController>(p);
+		m_skillDescCtrl.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1, SouShenPVPAlterEffectInfo _1)
+	public void UpdatePanel(int p1, SouShenPVPAlterEffectInfo p2)
 	{
-		m_alterEffectInfo = _1;
-		ConfigDataSouShenPVPConstInfo configDataSouShenPVPConstInfo = ConfigDataLoader.Instance.GetConfigDataSouShenPVPConstInfo(_1);
+		m_alterEffectInfo = p2;
+		ConfigDataSouShenPVPConstInfo configDataSouShenPVPConstInfo = ConfigDataLoader.Instance.GetConfigDataSouShenPVPConstInfo(p1);
 		DateTime dateTime = Convert.ToDateTime(configDataSouShenPVPConstInfo.PVPStartDate);
 		DateTime dateTime2 = Convert.ToDateTime(configDataSouShenPVPConstInfo.PVPEndDate);
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_PlayerCardNameTip1);
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_PlayerCardNameTip1);
 		m_timeText.text = string.Format(format, dateTime.Month, dateTime.Day, dateTime.Hour, dateTime.Minute, dateTime2.Month, dateTime2.Day, dateTime2.Hour, dateTime2.Minute);
 		m_matchTimeText.text = configDataSouShenPVPConstInfo.MatchDesc;
-		ConfigDataSouShenPVPAlterEffectInfo configDataSouShenPVPAlterEffectInfo = ConfigDataLoader.Instance.GetConfigDataSouShenPVPAlterEffectInfo(_1.EffectId);
+		ConfigDataSouShenPVPAlterEffectInfo configDataSouShenPVPAlterEffectInfo = ConfigDataLoader.Instance.GetConfigDataSouShenPVPAlterEffectInfo(p2.EffectId);
 		m_effectNameText.text = configDataSouShenPVPAlterEffectInfo.Name;
 		m_effectDescText.text = configDataSouShenPVPAlterEffectInfo.Description;
 		if (!string.IsNullOrEmpty(configDataSouShenPVPAlterEffectInfo.Icon))
@@ -108,58 +108,58 @@ public class SouShenPvPUIController : UIControllerBase
 			m_effectImage.sprite = AssetUtility.GetSprite(configDataSouShenPVPAlterEffectInfo.Icon);
 		}
 		UpdateAlterEffectTime();
-		m_cardEditButton.SetActiveSafely(_1.CardGroupSelectType == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup);
-		int weekFirstWinState = GameStaticVar.gamePlayer._0024vee().PVPInfo.WeekFirstWinState;
-		DateTime weekFirstWinDate = GameStaticVar.gamePlayer._0024vee().PVPInfo.WeekFirstWinDate;
+		m_cardEditButton.SetActiveSafely(p2.CardGroupSelectType == SouShenPVPCardGroupSelectType.SouShenPVPCardGroupSelectType_ClientSelectPVECardGroup);
+		int weekFirstWinState = GameStaticVar.gamePlayer._0024DFe().PVPInfo.WeekFirstWinState;
+		DateTime weekFirstWinDate = GameStaticVar.gamePlayer._0024DFe().PVPInfo.WeekFirstWinDate;
 		bool flag = SouShenUIUtility.IsCrossWeek(weekFirstWinDate, GameStaticVar.playerContext.GetCurrServerTime());
 		CommonUIStateController rewardButtonStateCtrl = m_rewardButtonStateCtrl;
-		string text;
+		string p3;
 		if (weekFirstWinState == 1)
 		{
-			text = "CanGet";
+			p3 = "CanGet";
 		}
 		else
 		{
-			text = ((weekFirstWinDate != DateTime.MinValue && !flag) ? "Open" : "Normal");
+			p3 = ((weekFirstWinDate != DateTime.MinValue && !flag) ? "Open" : "Normal");
 		}
-		rewardButtonStateCtrl.SetToUIStateExtra(text);
+		rewardButtonStateCtrl.SetToUIStateExtra(p3);
 	}
 
-	public void SetPanelState(bool _1, bool _1)
+	public void SetPanelState(bool p1, bool p2)
 	{
 		CommonUIStateController matchButtonStateCtrl = m_matchButtonStateCtrl;
-		string text;
-		if (_1)
+		string p3;
+		if (p1)
 		{
-			text = ((!_1) ? "Start" : "Cancel");
+			p3 = ((!p2) ? "Start" : "Cancel");
 		}
 		else
 		{
-			text = "None";
+			p3 = "None";
 		}
-		matchButtonStateCtrl.SetToUIStateExtra(text);
+		matchButtonStateCtrl.SetToUIStateExtra(p3);
 		CommonUIStateController effectGroupStateCtrl = m_effectGroupStateCtrl;
-		string text2;
-		if (_1)
+		string p4;
+		if (p1)
 		{
-			text2 = ((!_1) ? "Noraml" : "Search");
+			p4 = ((!p2) ? "Noraml" : "Search");
 		}
 		else
 		{
-			text2 = "Closure";
+			p4 = "Closure";
 		}
-		effectGroupStateCtrl.SetToUIStateExtra(text2);
-		m_bgStateCtrl.SetToUIStateExtra((!_1) ? "Normal" : "Match");
-		m_leftButtonGroup.SetActiveSafely(!_1);
-		m_backButton.SetActiveSafely(!_1);
-		m_cardEditButtonRoot.SetActiveSafely(!_1);
+		effectGroupStateCtrl.SetToUIStateExtra(p4);
+		m_bgStateCtrl.SetToUIStateExtra((!p2) ? "Normal" : "Match");
+		m_leftButtonGroup.SetActiveSafely(!p2);
+		m_backButton.SetActiveSafely(!p2);
+		m_cardEditButtonRoot.SetActiveSafely(!p2);
 	}
 
-	public void UpdateMatchingTime(int _1, DateTime _1)
+	public void UpdateMatchingTime(int p1, DateTime p2)
 	{
-		TimeSpan timeSpan = new TimeSpan(0, 0, _1);
+		TimeSpan timeSpan = new TimeSpan(0, 0, p1);
 		m_expectWaitingTimeText.text = $"{timeSpan.Minutes:D2}:{timeSpan.Seconds:D2}";
-		TimeSpan timeSpan2 = GameStaticVar.playerContext.GetCurrServerTime() - _1;
+		TimeSpan timeSpan2 = GameStaticVar.playerContext.GetCurrServerTime() - p2;
 		m_waitedTimeText.text = $"{timeSpan2.Minutes:D2}:{timeSpan2.Seconds:D2}";
 	}
 
@@ -168,18 +168,18 @@ public class SouShenPvPUIController : UIControllerBase
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
 		if (m_alterEffectInfo != null && currServerTime <= m_alterEffectInfo.EndDate)
 		{
-			TimeSpan timeSpan = m_alterEffectInfo.EndDate - currServerTime;
-			m_effectLeftTimeText.text = UIUtility.TimeSpanToString(timeSpan);
+			TimeSpan p = m_alterEffectInfo.EndDate - currServerTime;
+			m_effectLeftTimeText.text = UIUtility.TimeSpanToString(p);
 		}
 	}
 
-	public void ShowSkillDesc(int _1, SkillTypeEnum _1)
+	public void ShowSkillDesc(int p1, SkillTypeEnum p2)
 	{
-		m_skillDescCtrl.ShowSkillDesc(_1, _1);
+		m_skillDescCtrl.ShowSkillDesc(p1, p2);
 	}
 
-	public void ShowBufDesc(int _1)
+	public void ShowBufDesc(int p1)
 	{
-		m_skillDescCtrl.ShowSingleBufDesc(_1);
+		m_skillDescCtrl.ShowSingleBufDesc(p1);
 	}
 }

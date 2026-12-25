@@ -187,55 +187,55 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowUIProcess(bool _1)
+	public UIProcess GetShowUIProcess(bool p1)
 	{
-		string text = (text = (_1 ? "CoreShow" : "EquipShow"));
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, text, false, true);
+		string p2 = (p2 = (p1 ? "CoreShow" : "EquipShow"));
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p2, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess GetCloseUIProcess()
 	{
-		string text = (text = (m_isCore ? "CoreClose" : "EquipClose"));
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, text, false, true);
+		string p = (p = (m_isCore ? "CoreClose" : "EquipClose"));
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p, p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ChooseCore(int _1, int _1, List<int> _1)
+	public void ChooseCore(int p1, int p2, List<int> p3)
 	{
 		m_isCore = true;
 		m_isPlaying = false;
-		m_prevID = _1;
-		m_mainSlotIndex = _1;
+		m_prevID = p1;
+		m_mainSlotIndex = p2;
 		m_curID = m_prevID;
 		m_optionalCores.Clear();
-		m_optionalCores.AddRange(_1);
+		m_optionalCores.AddRange(p3);
 		UpdateAll();
 	}
 
-	public void ChooseSkill(int _1, int _1, int _1, List<int> _1, List<int> _1, List<int> _1)
+	public void ChooseSkill(int p1, int p2, int p3, List<int> p4, List<int> p5, List<int> p6)
 	{
 		m_isCore = false;
 		m_isPlaying = false;
-		m_prevID = _1;
-		m_mainSlotIndex = _1;
+		m_prevID = p1;
+		m_mainSlotIndex = p2;
 		m_curID = m_prevID;
 		m_selectSkills.Clear();
-		m_selectSkills.AddRange(_1);
+		m_selectSkills.AddRange(p4);
 		m_optionalSkills.Clear();
-		m_optionalSkills.AddRange(_1);
+		m_optionalSkills.AddRange(p5);
 		m_unlockedSkills.Clear();
-		m_unlockedSkills.AddRange(_1);
-		m_isCoreHighLevel = IsCoreHighLevel(_1);
+		m_unlockedSkills.AddRange(p6);
+		m_isCoreHighLevel = IsCoreHighLevel(p3);
 		UpdateAll();
 	}
 
-	private void InitSlotItem(int _1, CommonUIStateController _1, GameObject _1)
+	private void InitSlotItem(int p1, CommonUIStateController p2, GameObject p3)
 	{
-		MoziRoadSelectSkillSlotItemController moziRoadSelectSkillSlotItemController = GameObjectUtility.AddControllerToGameObject<MoziRoadSelectSkillSlotItemController>(_1);
-		moziRoadSelectSkillSlotItemController.Init(_1, _1);
+		MoziRoadSelectSkillSlotItemController moziRoadSelectSkillSlotItemController = GameObjectUtility.AddControllerToGameObject<MoziRoadSelectSkillSlotItemController>(p3);
+		moziRoadSelectSkillSlotItemController.Init(p1, p2);
 		moziRoadSelectSkillSlotItemController.EventOnSlotBtnClick = OnSlotBtnClick;
-		m_slotItems[_1] = moziRoadSelectSkillSlotItemController;
+		m_slotItems[p1] = moziRoadSelectSkillSlotItemController;
 	}
 
 	private void UpdateAll()
@@ -377,7 +377,7 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 		if (m_curID > 0)
 		{
 			m_AddObj.SetActive(value: false);
-			m_iconImage.SetActiveSafely(_1: true);
+			m_iconImage.SetActiveSafely(p2: true);
 			m_coreSelectedObj.SetActive(m_isCore && m_prevID == m_curID);
 			m_equipSelectedObj.SetActive(!m_isCore && m_prevID == m_curID);
 			if (m_isCore)
@@ -394,7 +394,7 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 		else
 		{
 			m_AddObj.SetActive(value: true);
-			m_iconImage.SetActiveSafely(_1: false);
+			m_iconImage.SetActiveSafely(p2: false);
 			m_coreSelectedObj.SetActive(value: false);
 			m_equipSelectedObj.SetActive(value: false);
 		}
@@ -408,36 +408,36 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 			if (configDataMoziCoreUnit != null)
 			{
 				m_coreDescStateCtrl.SetToUIStateExtra("Normal");
-				m_coreNameText.text = ConfigDataUtils._0024MGb(configDataMoziCoreUnit.NameStrKey);
-				m_coreTipText.text = ConfigDataUtils._0024MGb(configDataMoziCoreUnit.WarningInfoStrKey);
+				m_coreNameText.text = ConfigDataUtils._0024Shb(configDataMoziCoreUnit.NameStrKey);
+				m_coreTipText.text = ConfigDataUtils._0024Shb(configDataMoziCoreUnit.WarningInfoStrKey);
 				m_currSlotNumText.text = configDataMoziCoreUnit.BossSkillNum.ToString();
 				m_currCoreLevelText.text = configDataMoziCoreUnit.BossLevel.ToString();
 				ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ((configDataMoziCoreUnit.InherentBufID > 0) ? ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(configDataMoziCoreUnit.InherentBufID) : null);
-				m_currCoreDescText.text = ((configDataPassiveSkillInfo != null) ? ConfigDataUtils._0024MGb(configDataPassiveSkillInfo.DescStrKey) : string.Empty);
-				string text = "None";
+				m_currCoreDescText.text = ((configDataPassiveSkillInfo != null) ? ConfigDataUtils._0024Shb(configDataPassiveSkillInfo.DescStrKey) : string.Empty);
+				string p = "None";
 				switch (configDataMoziCoreUnit.CoreQuality)
 				{
 				case 1:
-					text = "N";
+					p = "N";
 					break;
 				case 2:
-					text = "R";
+					p = "R";
 					break;
 				case 3:
-					text = "SR";
+					p = "SR";
 					break;
 				case 4:
-					text = "SSR";
+					p = "SSR";
 					break;
 				case 5:
-					text = "SP";
+					p = "SP";
 					break;
 				}
-				m_coreQualityStateCtrl.SetToUIStateExtra(text);
+				m_coreQualityStateCtrl.SetToUIStateExtra(p);
 			}
 			else
 			{
-				m_coreNoneText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziNonePutCoreOrSkillDetailInfo), ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataMoziContent(MoziRoadUITask.s_moziContentId).CoreTitleStrKey));
+				m_coreNoneText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MoziNonePutCoreOrSkillDetailInfo), ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataMoziContent(MoziRoadUITask.s_moziContentId).CoreTitleStrKey));
 				m_coreDescStateCtrl.SetToUIStateExtra("None");
 				m_coreQualityStateCtrl.SetToUIStateExtra("None");
 			}
@@ -449,8 +449,8 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 		{
 			m_skillDescStateCtrl.SetToUIStateExtra("Normal");
 			SkillUIInfo skillUIInfo = new SkillUIInfo(m_isCoreHighLevel ? configDataMoziSkillUnit.SkillID2 : configDataMoziSkillUnit.SkillID, (SkillTypeEnum)configDataMoziSkillUnit.Type);
-			string text2 = ConfigDataUtils._0024MGb(configDataMoziSkillUnit.NameStrKey);
-			m_skillNameText.text = text2;
+			string text = ConfigDataUtils._0024Shb(configDataMoziSkillUnit.NameStrKey);
+			m_skillNameText.text = text;
 			m_skillIconImage.sprite = AssetUtility.GetSprite(skillUIInfo.m_icon);
 			m_skillTypeValueText.text = skillUIInfo.m_typeValue;
 			m_skillCDValueText.text = skillUIInfo.m_cdValue;
@@ -464,11 +464,11 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 			{
 				m_skillDescValueText.SetTextSafely(UnderscoreLinkText.ReplaceLink(skillUIInfo.m_desc));
 			}
-			m_skillTipText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziSkillInfo), text2);
+			m_skillTipText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MoziSkillInfo), text);
 		}
 		else
 		{
-			m_skillNoneText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziNonePutCoreOrSkillDetailInfo), ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataMoziContent(MoziRoadUITask.s_moziContentId).SkillTitleStrKey));
+			m_skillNoneText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MoziNonePutCoreOrSkillDetailInfo), ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataMoziContent(MoziRoadUITask.s_moziContentId).SkillTitleStrKey));
 			m_skillDescStateCtrl.SetToUIStateExtra("None");
 		}
 	}
@@ -492,7 +492,7 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 		}
 	}
 
-	private void OnCenterBtnClick(UIControllerBase _1)
+	private void OnCenterBtnClick(UIControllerBase p1)
 	{
 		if (IsCanOperate() && m_curID > 0)
 		{
@@ -501,42 +501,42 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 		}
 	}
 
-	private void OnSlotBtnClick(int _1, int _1)
+	private void OnSlotBtnClick(int p1, int p2)
 	{
-		if (!IsCanOperate() || _1 == m_curID)
+		if (!IsCanOperate() || p2 == m_curID)
 		{
 			return;
 		}
 		if (m_isCore)
 		{
-			if (!m_optionalCores.Contains(_1))
+			if (!m_optionalCores.Contains(p2))
 			{
-				ConfigDataMoziCoreUnit configDataMoziCoreUnit = ConfigDataLoader.Instance.GetConfigDataMoziCoreUnit(_1);
+				ConfigDataMoziCoreUnit configDataMoziCoreUnit = ConfigDataLoader.Instance.GetConfigDataMoziCoreUnit(p2);
 				if (configDataMoziCoreUnit != null)
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024MGb(configDataMoziCoreUnit.UnlockMessageStrKey));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Shb(configDataMoziCoreUnit.UnlockMessageStrKey));
 				}
 				else
 				{
-					TipWindowUITask.ShowTipWindow("Locked：" + _1);
+					TipWindowUITask.ShowTipWindow("Locked：" + p2);
 				}
 				return;
 			}
 		}
-		else if (!m_unlockedSkills.Contains(_1))
+		else if (!m_unlockedSkills.Contains(p2))
 		{
-			ConfigDataMoziSkillUnit configDataMoziSkillUnit = ConfigDataLoader.Instance.GetConfigDataMoziSkillUnit(_1);
+			ConfigDataMoziSkillUnit configDataMoziSkillUnit = ConfigDataLoader.Instance.GetConfigDataMoziSkillUnit(p2);
 			if (configDataMoziSkillUnit != null)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024MGb(configDataMoziSkillUnit.UnlockMessageStrKey));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Shb(configDataMoziSkillUnit.UnlockMessageStrKey));
 			}
 			else
 			{
-				TipWindowUITask.ShowTipWindow("Locked：" + _1);
+				TipWindowUITask.ShowTipWindow("Locked：" + p2);
 			}
 			return;
 		}
-		m_curID = _1;
+		m_curID = p2;
 		UpdateAll();
 	}
 
@@ -545,9 +545,9 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 		return !m_isPlaying;
 	}
 
-	private bool IsCoreHighLevel(int _1)
+	private bool IsCoreHighLevel(int p1)
 	{
-		ConfigDataMoziCoreUnit configDataMoziCoreUnit = ConfigDataLoader.Instance.GetConfigDataMoziCoreUnit(_1);
+		ConfigDataMoziCoreUnit configDataMoziCoreUnit = ConfigDataLoader.Instance.GetConfigDataMoziCoreUnit(p1);
 		if (configDataMoziCoreUnit != null)
 		{
 			return configDataMoziCoreUnit.SkillStage == 1;
@@ -592,7 +592,7 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 		return SaveAction.Unload;
 	}
 
-	private void OnSaveBtnClick(UIControllerBase _1)
+	private void OnSaveBtnClick(UIControllerBase p1)
 	{
 		if (!IsCanOperate())
 		{
@@ -622,7 +622,7 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 			m_selectParticleEffect.Stop();
 			m_selectParticleEffect.Play();
 			AudioPlayUtility.PlaySoundIndependently("UI_MoZhiDao_Replace_Items");
-			commonUIStateController.SetToUIStateExtra("Ani", _1: false, _1: true, delegate
+			commonUIStateController.SetToUIStateExtra("Ani", p2: false, p3: true, (bool flag) =>
 			{
 				UpdateAll();
 				m_isPlaying = false;
@@ -642,7 +642,7 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 		}
 	}
 
-	private void OnCancelBtnClick(UIControllerBase _1)
+	private void OnCancelBtnClick(UIControllerBase p1)
 	{
 		if (IsCanOperate() && EventOnCloseBtnClick != null)
 		{
@@ -650,8 +650,8 @@ public class MoziRoadSelectSkillUIController : UIControllerBase
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		UIUtility.OnContentLinkTextClick(_1, _1, m_skillDescValueText.gameObject);
+		UIUtility.OnContentLinkTextClick(p1, p2, m_skillDescValueText.gameObject);
 	}
 }

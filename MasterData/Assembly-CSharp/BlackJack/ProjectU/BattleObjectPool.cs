@@ -18,9 +18,9 @@ public class BattleObjectPool : Singleton<BattleObjectPool>
 
 		private readonly Queue<object> _items = new Queue<object>();
 
-		public Pool(Type _1)
+		public Pool(Type p1)
 		{
-			ObjectType = _1;
+			ObjectType = p1;
 		}
 
 		public object Get()
@@ -33,12 +33,12 @@ public class BattleObjectPool : Singleton<BattleObjectPool>
 			return _items.Dequeue();
 		}
 
-		public void Return(object _1)
+		public void Return(object p1)
 		{
 			NumItems++;
 			if (NumItems < 1000)
 			{
-				_items.Enqueue(_1);
+				_items.Enqueue(p1);
 			}
 			else
 			{
@@ -53,9 +53,9 @@ public class BattleObjectPool : Singleton<BattleObjectPool>
 		}
 	}
 
-	public struct BattleObjectPoolHandle(object _1) : IDisposable
+	public struct BattleObjectPoolHandle(object p1) : IDisposable
 	{
-		public object m_data = _1;
+		public object m_data = p1;
 
 		public void Dispose()
 		{
@@ -77,13 +77,13 @@ public class BattleObjectPool : Singleton<BattleObjectPool>
 		return new BattleObjectPoolHandle(Fetch(typeof(T)) as T);
 	}
 
-	public object Fetch(Type _1, bool _1 = true)
+	public object Fetch(Type p1, bool p2 = true)
 	{
-		if (!_1)
+		if (!p2)
 		{
-			return Activator.CreateInstance(_1);
+			return Activator.CreateInstance(p1);
 		}
-		object obj = GetPool(_1).Get();
+		object obj = GetPool(p1).Get();
 		if (obj is IPool pool)
 		{
 			pool.IsFromPool = true;
@@ -91,9 +91,9 @@ public class BattleObjectPool : Singleton<BattleObjectPool>
 		return obj;
 	}
 
-	public void Recycle(object _1)
+	public void Recycle(object p1)
 	{
-		if (_1 is IPool pool)
+		if (p1 is IPool pool)
 		{
 			if (!pool.IsFromPool)
 			{
@@ -101,8 +101,8 @@ public class BattleObjectPool : Singleton<BattleObjectPool>
 			}
 			pool.IsFromPool = false;
 		}
-		Type type = _1.GetType();
-		GetPool(type).Return(_1);
+		Type type = p1.GetType();
+		GetPool(type).Return(p1);
 	}
 
 	public void ReleaseUnusedAll()
@@ -113,14 +113,14 @@ public class BattleObjectPool : Singleton<BattleObjectPool>
 		}
 	}
 
-	private Pool GetPool(Type _1)
+	private Pool GetPool(Type p1)
 	{
-		if (m_objPools.TryGetValue(_1, out var value))
+		if (m_objPools.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
-		value = new Pool(_1);
-		m_objPools.Add(_1, value);
+		value = new Pool(p1);
+		m_objPools.Add(p1, value);
 		return value;
 	}
 }

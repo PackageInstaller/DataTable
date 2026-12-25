@@ -57,7 +57,7 @@ public class FaBaoLevelUpUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_newRewardPrefab.SetActiveSafely(_1: false);
+		m_newRewardPrefab.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -70,27 +70,27 @@ public class FaBaoLevelUpUIController : UIControllerBase
 		m_fabaoSpine = null;
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(int _1, int _1, int _1)
+	public void RefreshView(int p1, int p2, int p3)
 	{
-		RefreshFaBaoInfo(_1, _1);
-		RefreshLevelInfo(_1, _1, _1);
+		RefreshFaBaoInfo(p1, p3);
+		RefreshLevelInfo(p1, p2, p3);
 	}
 
-	private void RefreshFaBaoInfo(int _1, int _1)
+	private void RefreshFaBaoInfo(int p1, int p2)
 	{
-		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(_1);
+		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(p1);
 		if (configDataFaBaoInfo != null)
 		{
-			m_nameTxt.text = ConfigDataUtils._0024MGb(configDataFaBaoInfo.NameStrKey);
+			m_nameTxt.text = ConfigDataUtils._0024Shb(configDataFaBaoInfo.NameStrKey);
 			if (m_fabaoSpine != null)
 			{
-				if (m_fabaoId != _1)
+				if (m_fabaoId != p1)
 				{
 					Object.Destroy(m_fabaoSpine.gameObject);
 					m_fabaoSpine = FaBaoUtility.CreateSpine(configDataFaBaoInfo.Spine, m_spineDummy);
@@ -100,7 +100,7 @@ public class FaBaoLevelUpUIController : UIControllerBase
 			{
 				m_fabaoSpine = FaBaoUtility.CreateSpine(configDataFaBaoInfo.Spine, m_spineDummy);
 			}
-			m_fabaoId = _1;
+			m_fabaoId = p1;
 		}
 		else
 		{
@@ -113,12 +113,12 @@ public class FaBaoLevelUpUIController : UIControllerBase
 		}
 	}
 
-	private void RefreshLevelInfo(int _1, int _1, int _1)
+	private void RefreshLevelInfo(int p1, int p2, int p3)
 	{
-		m_leftLevelTxt.text = UIUtility.GetComplexChineseNumber(_1);
-		m_rightLevelTxt.text = UIUtility.GetComplexChineseNumber(_1);
-		ConfigDataFaBaoLevelInfo faBaoLevelConfig = FaBaoUtility.GetFaBaoLevelConfig(_1, _1);
-		ConfigDataFaBaoLevelInfo faBaoLevelConfig2 = FaBaoUtility.GetFaBaoLevelConfig(_1, _1);
+		m_leftLevelTxt.text = UIUtility.GetComplexChineseNumber(p2);
+		m_rightLevelTxt.text = UIUtility.GetComplexChineseNumber(p3);
+		ConfigDataFaBaoLevelInfo faBaoLevelConfig = FaBaoUtility.GetFaBaoLevelConfig(p1, p2);
+		ConfigDataFaBaoLevelInfo faBaoLevelConfig2 = FaBaoUtility.GetFaBaoLevelConfig(p1, p3);
 		if (faBaoLevelConfig2 != null)
 		{
 			m_rewardNumTxt.text = "+" + faBaoLevelConfig2.SkillPointByForge;
@@ -139,27 +139,27 @@ public class FaBaoLevelUpUIController : UIControllerBase
 			{
 				SetNewReward(GetOrCreateNewReward(i++), NewReward.FuMo);
 			}
-			if (IsUnlockNewFuMoSlot(_1, _1, _1))
+			if (IsUnlockNewFuMoSlot(p1, p2, p3))
 			{
 				SetNewReward(GetOrCreateNewReward(i++), NewReward.FuMoSlot);
 			}
 		}
 		for (; i < m_newObjs.Count; i++)
 		{
-			m_newObjs.get_Item(i).SetActiveSafely(_1: false);
+			m_newObjs.get_Item(i).SetActiveSafely(p2: false);
 		}
 	}
 
-	private bool IsUnlockNewFuMoSlot(int _1, int _1, int _1)
+	private bool IsUnlockNewFuMoSlot(int p1, int p2, int p3)
 	{
-		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(_1);
+		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(p1);
 		if (configDataFaBaoInfo == null || configDataFaBaoInfo.EnchantSlots == null || configDataFaBaoInfo.EnchantSlots.Count < 1)
 		{
 			return false;
 		}
 		foreach (KeyValuePair<int, ConfigDataFaBaoEnchantSlotInfo> item in ConfigDataLoader.Instance.GetAllConfigDataFaBaoEnchantSlotInfo())
 		{
-			if (item.Value.FaBaoLevel == _1 && configDataFaBaoInfo.EnchantSlots.Contains(item.Key))
+			if (item.Value.FaBaoLevel == p3 && configDataFaBaoInfo.EnchantSlots.Contains(item.Key))
 			{
 				return true;
 			}
@@ -167,35 +167,35 @@ public class FaBaoLevelUpUIController : UIControllerBase
 		return false;
 	}
 
-	private void SetNewReward(GameObject _1, NewReward _1)
+	private void SetNewReward(GameObject p1, NewReward p2)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
-			switch (_1)
+			switch (p2)
 			{
 			case NewReward.Skill:
-				_1.transform.Find("Text").GetComponent<Text>().text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoLevelUpGetNewSkill);
+				p1.transform.Find("Text").GetComponent<Text>().text = ConfigDataUtils._0024thb(StringTableId.StringTableId_FaBaoLevelUpGetNewSkill);
 				break;
 			case NewReward.FuMo:
-				_1.transform.Find("Text").GetComponent<Text>().text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoLevelUpGetNewFuMoBuff);
+				p1.transform.Find("Text").GetComponent<Text>().text = ConfigDataUtils._0024thb(StringTableId.StringTableId_FaBaoLevelUpGetNewFuMoBuff);
 				break;
 			case NewReward.FuMoSlot:
-				_1.transform.Find("Text").GetComponent<Text>().text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_FaBaoLevelUpGetNewFuMoSlot);
+				p1.transform.Find("Text").GetComponent<Text>().text = ConfigDataUtils._0024thb(StringTableId.StringTableId_FaBaoLevelUpGetNewFuMoSlot);
 				break;
 			}
 		}
 	}
 
-	private GameObject GetOrCreateNewReward(int _1)
+	private GameObject GetOrCreateNewReward(int p1)
 	{
-		if (_1 < m_newObjs.Count)
+		if (p1 < m_newObjs.Count)
 		{
-			m_newObjs.get_Item(_1).SetActiveSafely(_1: true);
-			return m_newObjs.get_Item(_1);
+			m_newObjs.get_Item(p1).SetActiveSafely(p2: true);
+			return m_newObjs.get_Item(p1);
 		}
 		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_newRewardPrefab, m_newRewardRoot.transform);
 		m_newObjs.Add(gameObject);
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		return gameObject;
 	}
 }

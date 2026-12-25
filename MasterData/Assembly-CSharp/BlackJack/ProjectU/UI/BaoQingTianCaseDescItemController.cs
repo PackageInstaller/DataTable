@@ -30,20 +30,20 @@ public class BaoQingTianCaseDescItemController : UIControllerBase
 
 	private event Action<int> EventOnRecallButtonClick;
 
-	public void InitItem(Action<int> _1)
+	public void InitItem(Action<int> p1)
 	{
 		m_recallButton.OnClick.RemoveListener(OnButtonClick);
 		m_recallButton.OnClick.AddListener(OnButtonClick);
 		EventOnRecallButtonClick = null;
-		EventOnRecallButtonClick += _1;
+		EventOnRecallButtonClick += p1;
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_caseDescId = _1;
+		m_caseDescId = p1;
 		ConfigDataBaoQingTianCaseDescriptInfo configDataBaoQingTianCaseDescriptInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianCaseDescriptInfo(m_caseDescId);
-		m_titleText.text = ConfigDataUtils._0024MGb(configDataBaoQingTianCaseDescriptInfo.TitleStrKey);
-		m_descText.text = ConfigDataUtils._0024MGb(configDataBaoQingTianCaseDescriptInfo.DescStrKey);
+		m_titleText.text = ConfigDataUtils._0024Shb(configDataBaoQingTianCaseDescriptInfo.TitleStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(configDataBaoQingTianCaseDescriptInfo.DescStrKey);
 		UIStateDesc uIStateDescByName = m_tabStateCtrl.GetUIStateDescByName(configDataBaoQingTianCaseDescriptInfo.TitleImageState.ToString());
 		m_tabStateCtrl.SetToUIStateExtra((uIStateDescByName != null) ? configDataBaoQingTianCaseDescriptInfo.TitleImageState.ToString() : "0");
 		m_recallButton.SetActiveSafely(configDataBaoQingTianCaseDescriptInfo.VideoId != 0 || configDataBaoQingTianCaseDescriptInfo.WayPointId != 0);

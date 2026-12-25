@@ -1,5 +1,166 @@
 [
   {
+    "ID": 310517150,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310517/Prefab/playEFx_1_Monster310517_CastSkill01_Shadow.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310525010,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310525/Prefab/PlayEFx_0_Monster310525_Combat_AttackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310525011,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310525/Prefab/PlayEFx_1_Monster310525_Combat_AttackRootMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_RightHand",
+    "IsFollow": true
+  },
+  {
+    "ID": 310525020,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310525/Prefab/PlayEFx_0_Monster310525_Combat_FightBackMotion.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310525090,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310525/Prefab/PlayEFx_0_Monster310525_hit.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310527050,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310527/Prefab/PlayEFx_0_Monster310527_Combat_AttackRootMotion_Ice.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310527060,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310527/Prefab/PlayEFx_0_Monster310527_Combat_FightBackMotion_Ice.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310527070,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310527/Prefab/PlayEFx_0_Monster310527_Combat_AttackRootMotion_Electricity.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310527080,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310527/Prefab/PlayEFx_0_Monster310527_Combat_FightBackMotion_Electricity.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310527092,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310527/Prefab/PlayEFx_0_Monster310527_hit_Ice.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310527093,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310527/Prefab/PlayEFx_0_Monster310527_hit_Electricity.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310528010,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310527/Prefab/PlayEFx_0_Monster310527_Combat_AttackRootMotion_Fire.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310528020,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310527/Prefab/PlayEFx_0_Monster310527_Combat_FightBackMotion_Fire.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310528090,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310527/Prefab/PlayEFx_0_Monster310527_hit_Fire.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310530010,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310530/Prefab/PlayEFx_0_Monster310530_Combat_AttackRootMotion_Fire.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310530020,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310530/Prefab/PlayEFx_0_Monster310530_Combat_FightBackRootMotion_Fire.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310530070,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310530/Prefab/PlayEFx_0_Monster310530_Combat_AttackRootMotion_Electricity.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310530080,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310530/Prefab/PlayEFx_0_Monster310530_Combat_FightBackRootMotion_Electricity.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310530091,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310530/Prefab/PlayEFx_0_Monster310530_Combat_Hit_Fire.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310530093,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310530/Prefab/PlayEFx_0_Monster310530_Combat_Hit_Electricity.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310530094,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310530/Prefab/PlayEFx_0_Monster310530_Combat_Hit_Light.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310530100,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310530/Prefab/PlayEFx_0_Monster310530_Combat_CastSkill01.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310530200,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310530/Prefab/PlayEFx_0_Monster310530_Combat_CastSkill02.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310530910,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310530/Prefab/PlayEFx_0_Monster310530_Combat_AttackRootMotion_Light.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310530920,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310530/Prefab/PlayEFx_0_Monster310530_Combat_FightBackRootMotion_Light.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310533100,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310534/Prefab/playEFx_Monster310533_0_CastSkill01.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310533200,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Hero1142/Prefab/playEFx_0_Hero1142_CastSkill02.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310534010,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310534/Prefab/PlayEFx_Monster310534_0_Combat_AttackRootMotion_Fire.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310534011,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310534/Prefab/PlayEFx_Monster310534_1_Combat_AttackRootMotion_Fire.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310534012,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310534/Prefab/PlayEFx_Monster310534_2_Combat_AttackRootMotion_Fire.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310534020,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310534/Prefab/PlayEFx_Monster310534_0_Combat_FightBackMotion_Fire.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
+    "ID": 310534021,
+    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310534/Prefab/PlayEFx_Monster310534_1_Combat_FightBackMotion_Fire.prefab",
+    "CharacterSocketType": "CharacterSocketType_Foot"
+  },
+  {
     "ID": 310534050,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310534/Prefab/PlayEFx_Monster310534_0_Combat_AttackRootMotion_Ice.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
@@ -337,166 +498,6 @@
   {
     "ID": 310546122,
     "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310546/Prefab/playEFx_2_Monster310546_Combat_FightBackMotion_Ice.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310546210,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310546/Prefab/PlayEFx_0_Monster310546_Combat_AttackRootMotion_Electricity.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310546211,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310546/Prefab/PlayEFx_1_Monster310546_Combat_AttackRootMotion_Electricity.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310546212,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310546/Prefab/PlayEFx_2_Monster310546_Combat_AttackRootMotion_Electricity.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310546220,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310546/Prefab/playEFx_0_Monster310546_Combat_FightBackMotion_Electricity.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310546221,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310546/Prefab/playEFx_1_Monster310546_Combat_FightBackMotion_Electricity.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310546222,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310546/Prefab/playEFx_2_Monster310546_Combat_FightBackMotion_Electricity.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310546310,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310546/Prefab/PlayEFx_0_Monster310546_Combat_AttackRootMotion_Shadow.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310546311,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310546/Prefab/PlayEFx_1_Monster310546_Combat_AttackRootMotion_Shadow.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310546312,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310546/Prefab/PlayEFx_2_Monster310546_Combat_AttackRootMotion_Shadow.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310546320,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310546/Prefab/playEFx_0_Monster310546_Combat_FightBackMotion_Shadow.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310546321,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310546/Prefab/playEFx_1_Monster310546_Combat_FightBackMotion_Shadow.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310546322,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310546/Prefab/playEFx_2_Monster310546_Combat_FightBackMotion_Shadow.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310550010,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310545/Prefab/playEFx_0_Monster310545_Combat_AttackRootMotion_Ice.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310550011,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310545/Prefab/playEFx_1_Monster310545_Combat_AttackRootMotion_Ice.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310550012,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310545/Prefab/playEFx_2_Monster310545_Combat_AttackRootMotion_Ice.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310550020,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310545/Prefab/playEFx_0_Monster310545_Combat_FightBackRootMotion_Ice.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310550021,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310545/Prefab/playEFx_1_Monster310545_Combat_FightBackRootMotion_Ice.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310550100,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310545/Prefab/PlayEFx_0_Monster310545_Combat_CastSkill01_Ice.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310550110,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster230700/Prefab/playEFx_2_Monster230701_Combat_AttackRootMotion_Hit.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310553010,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310806/Prefab/Monster310806_Ammo_Electricity.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310553020,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310806/Prefab/Monster310806_CastSkill01_Ammo_Electricity.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310553100,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310806/Prefab/PlayEFx_0_Monster310806_Combat_AttackRootMotion_Electricity.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310553101,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310806/Prefab/PlayEFx_1_Monster310806_Combat_AttackRootMotion_Electricity.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310553200,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310806/Prefab/PlayEFx_0_Monster310806_Combat_FightBackRootMotion_Electricity.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310553201,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310806/Prefab/PlayEFx_1_Monster310806_Combat_FightBackRootMotion_Electricity.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310553300,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310806/Prefab/PlayEFx_0_Monster310806_Combat_CastSkill01_Electricity.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310553301,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill7002/Prefab/CommonSkill7002.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310553310,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/CommonSkillFX_ABS/CommonSkill7001/Prefab/CommonSkill7001.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310553320,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310806/Prefab/PlayEFx_0_Monster310806_Combat_CastSkill01_Electricity.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310553321,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX_ABS/Monster310806/Prefab/PlayEFx_1_Monster310806_Combat_CastSkill01_Electricity.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310555010,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX24_ABS/Monster310555/Prefab/PlayEFx_0_Monster310555_Combat_AttackRootMotion.prefab",
-    "CharacterSocketType": "CharacterSocketType_Foot"
-  },
-  {
-    "ID": 310555011,
-    "ResPath": "Assets/GameProject/RuntimeAssets/FX/SkillFX24_ABS/Monster310555/Prefab/PlayEFx_1_Monster310555_Combat_AttackRootMotion.prefab",
     "CharacterSocketType": "CharacterSocketType_Foot"
   }
 ]

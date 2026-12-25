@@ -10,35 +10,35 @@ public class WorldStageActorSignController : PrefabControllerBase
 {
 	private Animator m_animator;
 
-	public static WorldStageActorSignController CreatEventSign(WorldMapStageActorBaseController _1, ConfigDataWayPointEventInfo _1)
+	public static WorldStageActorSignController CreatEventSign(WorldMapStageActorBaseController p1, ConfigDataWayPointEventInfo p2)
 	{
 		WorldStageActorSignController worldStageActorSignController = null;
-		if (string.IsNullOrEmpty(_1.MapIcon))
+		if (string.IsNullOrEmpty(p2.MapIcon))
 		{
 			return null;
 		}
-		GameObject resource = Singleton<LoaderManager>.Instance.GetResource<GameObject>(_1.MapIcon);
+		GameObject resource = Singleton<LoaderManager>.Instance.GetResource<GameObject>(p2.MapIcon);
 		if ((bool)resource)
 		{
 			worldStageActorSignController = GameObjectUtility.AddControllerToGameObject<WorldStageActorSignController>(GameObjectInstanteUtil.Instantiate(resource));
-			worldStageActorSignController.transform.SetParent(_1.transform, worldPositionStays: false);
+			worldStageActorSignController.transform.SetParent(p1.transform, worldPositionStays: false);
 			worldStageActorSignController.transform.localScale = Vector3.one;
 			worldStageActorSignController.transform.rotation = Quaternion.identity;
-			worldStageActorSignController.transform.localPosition = new Vector3(0f, _1.MapIconY, 0f);
-			worldStageActorSignController.InitializeEvent(_1);
+			worldStageActorSignController.transform.localPosition = new Vector3(0f, p2.MapIconY, 0f);
+			worldStageActorSignController.InitializeEvent(p2);
 		}
 		return worldStageActorSignController;
 	}
 
-	private void InitializeEvent(ConfigDataWayPointEventInfo _1)
+	private void InitializeEvent(ConfigDataWayPointEventInfo p1)
 	{
 		m_animator = GetComponentInChildren<Animator>();
-		SetEnergy(_1.EnergySuccess);
+		SetEnergy(p1.EnergySuccess);
 	}
 
-	private void SetEnergy(int _1)
+	private void SetEnergy(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return;
 		}
@@ -48,7 +48,7 @@ public class WorldStageActorSignController : PrefabControllerBase
 			TextMesh component = gameObject.GetComponent<TextMesh>();
 			if (component != null)
 			{
-				component.text = _1.ToString();
+				component.text = p1.ToString();
 			}
 		}
 	}

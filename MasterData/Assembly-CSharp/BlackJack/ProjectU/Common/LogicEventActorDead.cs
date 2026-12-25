@@ -5,29 +5,15 @@ namespace BlackJack.ProjectU.Common;
 public class LogicEventActorDead : LogicEvent
 {
 	[CompilerGenerated]
-	private BattleActorChar _0024FK;
-
-	[CompilerGenerated]
 	private BattleActorChar _0024gK;
 
 	[CompilerGenerated]
-	private DamageSourceInfo _0024GK;
+	private BattleActorChar _0024GK;
+
+	[CompilerGenerated]
+	private DamageSourceInfo _0024hK;
 
 	public BattleActorChar Actor
-	{
-		[CompilerGenerated]
-		get
-		{
-			return _0024FK;
-		}
-		[CompilerGenerated]
-		private set
-		{
-			_0024FK = value;
-		}
-	}
-
-	public BattleActorChar AttackActor
 	{
 		[CompilerGenerated]
 		get
@@ -41,7 +27,7 @@ public class LogicEventActorDead : LogicEvent
 		}
 	}
 
-	public DamageSourceInfo DamageSourceInfo
+	public BattleActorChar AttackActor
 	{
 		[CompilerGenerated]
 		get
@@ -55,12 +41,26 @@ public class LogicEventActorDead : LogicEvent
 		}
 	}
 
-	public LogicEventActorDead(BattleActorChar _1, BattleActorChar _1, DamageSourceInfo _1)
+	public DamageSourceInfo DamageSourceInfo
+	{
+		[CompilerGenerated]
+		get
+		{
+			return _0024hK;
+		}
+		[CompilerGenerated]
+		private set
+		{
+			_0024hK = value;
+		}
+	}
+
+	public LogicEventActorDead(BattleActorChar p1, BattleActorChar p2, DamageSourceInfo p3)
 	{
 		m_eventCategory = LogicEventCategory.LogicEventCategory_SkillAndBattle;
 		m_eventId = LogicEventIDDefine.LogicEventIDDefine_ActorDead;
-		Actor = _1;
-		AttackActor = _1;
-		DamageSourceInfo = _1;
+		Actor = p1;
+		AttackActor = p2;
+		DamageSourceInfo = p3;
 	}
 }

@@ -14,11 +14,11 @@ public class CelebrityStoryBattleRecordInfoReqNetTask : NetWorkTaskBase<Celebrit
 
 	public List<CelebrityStoryBattleCompletedInfo> BattleCompletedInfoList = new List<CelebrityStoryBattleCompletedInfo>();
 
-	public CelebrityStoryBattleRecordInfoReqNetTask(int _1, CelebrifyStoryOriginPropType _1, List<string> _1)
+	public CelebrityStoryBattleRecordInfoReqNetTask(int p1, CelebrifyStoryOriginPropType p2, List<string> p3)
 	{
-		EntryId = _1;
-		SubRank = _1;
-		UserIdList = _1;
+		EntryId = p1;
+		SubRank = p2;
+		UserIdList = p3;
 		BattleCompletedInfoList.Clear();
 	}
 
@@ -45,10 +45,10 @@ public class CelebrityStoryBattleRecordInfoReqNetTask : NetWorkTaskBase<Celebrit
 		m_playerContext.EventOnCelebrityStoryBattleRecordInfoAck -= OnAck;
 	}
 
-	private void OnAck(int _1, string _1, CelebrityStoryBattleCompletedInfo _1)
+	private void OnAck(int p1, string p2, CelebrityStoryBattleCompletedInfo p3)
 	{
-		Result = _1;
-		BattleCompletedInfoList.Add(_1);
+		Result = p1;
+		BattleCompletedInfoList.Add(p3);
 		if (BattleCompletedInfoList.Count == UserIdList.Count)
 		{
 			OnTransactionComplete();

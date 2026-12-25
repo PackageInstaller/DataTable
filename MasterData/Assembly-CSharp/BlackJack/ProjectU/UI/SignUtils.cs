@@ -10,14 +10,14 @@ namespace BlackJack.ProjectU.UI;
 
 public static class SignUtils
 {
-	public static List<List<ItemInfo>> GetMonthReward(int _1)
+	public static List<List<ItemInfo>> GetMonthReward(int p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext))
 		{
 			return null;
 		}
 		List<List<ItemInfo>> list = new List<List<ItemInfo>>();
-		if (ConfigDataLoader.Instance.GetSignRewardDataInfo().MonthRewards.TryGetValue(_1, out var value))
+		if (ConfigDataLoader.Instance.GetSignRewardDataInfo().MonthRewards.TryGetValue(p1, out var value))
 		{
 			DateTime currServerTime = projectUPlayerContext.GetCurrServerTime();
 			for (int i = 1; i <= DateTime.DaysInMonth(currServerTime.Year, currServerTime.Month); i++)
@@ -33,7 +33,7 @@ public static class SignUtils
 		return null;
 	}
 
-	public static List<ItemInfo> GetSignRewardMonthList(int _1)
+	public static List<ItemInfo> GetSignRewardMonthList(int p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext))
 		{
@@ -43,31 +43,31 @@ public static class SignUtils
 		DateTime currServerTime = projectUPlayerContext.GetCurrServerTime();
 		for (int i = 1; i <= DateTime.DaysInMonth(currServerTime.Year, currServerTime.Month); i++)
 		{
-			ItemInfo oneDaySignReward = GetOneDaySignReward(_1, i);
+			ItemInfo oneDaySignReward = GetOneDaySignReward(p1, i);
 			list.Add(oneDaySignReward);
 		}
 		return list;
 	}
 
-	public static ItemInfo GetOneDaySignReward(int _1, int _1)
+	public static ItemInfo GetOneDaySignReward(int p1, int p2)
 	{
-		List<List<ItemInfo>> monthReward = GetMonthReward(_1);
-		if (_1 <= monthReward.Count)
+		List<List<ItemInfo>> monthReward = GetMonthReward(p1);
+		if (p2 <= monthReward.Count)
 		{
-			int index = _1 - 1;
+			int index = p2 - 1;
 			return monthReward.get_Item(index).get_Item(0);
 		}
 		Debug.LogError("Don't have SignDayReward!");
 		return null;
 	}
 
-	public static string GetNumStr(int _1)
+	public static string GetNumStr(int p1)
 	{
 		string empty = string.Empty;
-		switch (_1)
+		switch (p1)
 		{
 		default:
-			return _1.ToString();
+			return p1.ToString();
 		case 0:
 		case 1:
 		case 2:
@@ -78,9 +78,9 @@ public static class SignUtils
 		case 7:
 		case 8:
 		case 9:
-			return UIUtility.GetSingleChineseNumber(_1);
+			return UIUtility.GetSingleChineseNumber(p1);
 		case 10:
-			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_SignTip2);
+			return ConfigDataUtils._0024thb(StringTableId.StringTableId_SignTip2);
 		case 11:
 		case 12:
 		case 13:
@@ -172,12 +172,12 @@ public static class SignUtils
 		case 99:
 		case 100:
 		{
-			int num = _1 / 10;
-			int num2 = _1 % 10;
-			empty = UIUtility.GetSingleChineseNumber(num) + "\n" + ConfigDataUtils._0024nGb(StringTableId.StringTableId_SignTip2);
-			if (num2 != 0)
+			int p2 = p1 / 10;
+			int num = p1 % 10;
+			empty = UIUtility.GetSingleChineseNumber(p2) + "\n" + ConfigDataUtils._0024thb(StringTableId.StringTableId_SignTip2);
+			if (num != 0)
 			{
-				empty = empty + "\n" + UIUtility.GetSingleChineseNumber(num2);
+				empty = empty + "\n" + UIUtility.GetSingleChineseNumber(num);
 			}
 			return empty;
 		}

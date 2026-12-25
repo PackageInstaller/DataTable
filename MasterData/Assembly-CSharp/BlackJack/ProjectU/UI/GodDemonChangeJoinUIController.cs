@@ -104,7 +104,7 @@ public class GodDemonChangeJoinUIController : UIControllerBase
 			for (int i = 0; i < m_charScroll.content.transform.childCount; i++)
 			{
 				GodDemonChangeJoinCharController component = m_charScroll.content.transform.GetChild(i).GetComponent<GodDemonChangeJoinCharController>();
-				if (null != component && component.Actor._0024MIC() == m_lastSelectCharId)
+				if (null != component && component.Actor._0024IJC() == m_lastSelectCharId)
 				{
 					return component;
 				}
@@ -162,27 +162,27 @@ public class GodDemonChangeJoinUIController : UIControllerBase
 		m_charPool.EventOnPoolObjectCreated += OnPoolObjectCreated;
 	}
 
-	private GodDemonChangeJoinSlotCharUIController InstantSlotObj(Transform _1)
+	private GodDemonChangeJoinSlotCharUIController InstantSlotObj(Transform p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<GodDemonChangeJoinSlotCharUIController>(GameObjectUtility.CloneGameObject(m_prefabSlot, _1).gameObject);
+		return GameObjectUtility.AddControllerToGameObject<GodDemonChangeJoinSlotCharUIController>(GameObjectUtility.CloneGameObject(m_prefabSlot, p1).gameObject);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close"));
 	}
 
-	public void PlaySlotAni(int _1)
+	public void PlaySlotAni(int p1)
 	{
-		if (m_actor == null || _1 <= 0)
+		if (m_actor == null || p1 <= 0)
 		{
 			return;
 		}
 		ActorSignCareerCtrl actorSignCareerCtrl = ActorSignCareerCtrl.Get(m_propertyDummy);
-		int slotCharSlotId = GodDemonUIUtil.GetSlotCharSlotId(m_actor, _1);
+		int slotCharSlotId = GodDemonUIUtil.GetSlotCharSlotId(m_actor, p1);
 		if (slotCharSlotId > 0)
 		{
-			if (GodDemonUIUtil.IsAttackSlot(m_actor._0024cFC(), slotCharSlotId))
+			if (GodDemonUIUtil.IsAttackSlot(m_actor._0024XgC(), slotCharSlotId))
 			{
 				actorSignCareerCtrl.m_shenmoUpAniState.SetToUIStateExtra("Show");
 			}
@@ -193,51 +193,51 @@ public class GodDemonChangeJoinUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(StaticActor _1, int _1, CharacterDetailDataType _1, bool _1, List<int> _1)
+	public void UpdateView(StaticActor p1, int p2, CharacterDetailDataType p3, bool p4, List<int> p5)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_actor = _1;
-			m_charType = _1;
-			bool flag = SetEditorSlot(_1) | _1;
-			if (_1)
+			m_actor = p1;
+			m_charType = p3;
+			bool p6 = SetEditorSlot(p2) | p4;
+			if (p4)
 			{
 				m_lastSelectCharId = 0;
-				m_formationList = _1;
-				UpdateSpine(_1);
-				UpdateDialog(_1._0024Old());
+				m_formationList = p5;
+				UpdateSpine(p1);
+				UpdateDialog(p1._0024Qmd());
 			}
-			ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
+			ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
 			UpdateRatioTexts();
 			UpdateSlotInfo();
-			UpdateRightPanelDown(flag);
+			UpdateRightPanelDown(p6);
 		}
 	}
 
-	private void UpdateRightPanelDown(bool _1)
+	private void UpdateRightPanelDown(bool p1)
 	{
-		UpdateCharList(_1);
+		UpdateCharList(p1);
 		UpdateFilterBtnState();
 	}
 
-	private void UpdateSpine(StaticActor _1)
+	private void UpdateSpine(StaticActor p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			int num = _1._0024NIC();
-			m_heroWrap.SetActor(num, EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
+			int p2 = p1._0024JJC();
+			m_heroWrap.SetActor(p2, EFlatActorRootType.ActorDetail, EFlatActorResourceType.CharacterShow);
 			m_heroWrap.SetNormalColor();
 			m_heroWrap.Stop(0f);
-			m_heroWrap.SetParticleActive(_1: true);
+			m_heroWrap.SetParticleActive(p1: true);
 		}
 	}
 
-	private void UpdateDialog(ConfigDataCharacterInfo _1)
+	private void UpdateDialog(ConfigDataCharacterInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			m_dialogUICtrl.StopPerformace();
-			m_dialogUICtrl.InitDialog(_1.CharacterShowId, CharacterDialogUIController.DialogShowState.OverView, m_heroWrap);
+			m_dialogUICtrl.InitDialog(p1.CharacterShowId, CharacterDialogUIController.DialogShowState.OverView, m_heroWrap);
 		}
 	}
 
@@ -254,32 +254,32 @@ public class GodDemonChangeJoinUIController : UIControllerBase
 			if (m_attackRatioValues.get_Item(i) != attackValue)
 			{
 				m_attackRatioValues.set_Item(i, attackValue);
-				string text3;
+				string p;
 				if (attackSlotAddSignRestraint == actorSign)
 				{
-					text3 = "#83FF58FF";
+					p = "#83FF58FF";
 				}
 				else
 				{
-					text3 = ((attackValue < 0) ? "#E06042FF" : "#FFFFFFFF");
+					p = ((attackValue < 0) ? "#E06042FF" : "#FFFFFFFF");
 				}
-				text.text = UIUtility.AddColorTag(GodDemonUIUtil.GetPercentValue(attackValue), text3);
+				text.text = UIUtility.AddColorTag(GodDemonUIUtil.GetPercentValue(attackValue), p);
 			}
 			ActorSign defenseSlotAddSignRestriant = GodDemonUIUtil.GetDefenseSlotAddSignRestriant(actor);
 			int attackValue2 = GodDemonUIUtil.GetAttackValue(actorSign, actor, m_formationList);
 			if (m_defenseRatioValues.get_Item(i) != attackValue2)
 			{
 				m_defenseRatioValues.set_Item(i, attackValue2);
-				string text4;
+				string p2;
 				if (defenseSlotAddSignRestriant == actorSign)
 				{
-					text4 = "#83FF58FF";
+					p2 = "#83FF58FF";
 				}
 				else
 				{
-					text4 = ((attackValue2 < 0) ? "#E06042FF" : "#FFFFFFFF");
+					p2 = ((attackValue2 < 0) ? "#E06042FF" : "#FFFFFFFF");
 				}
-				text2.text = UIUtility.AddColorTag(GodDemonUIUtil.GetPercentValue(attackValue2), text4);
+				text2.text = UIUtility.AddColorTag(GodDemonUIUtil.GetPercentValue(attackValue2), p2);
 			}
 		}
 	}
@@ -287,22 +287,20 @@ public class GodDemonChangeJoinUIController : UIControllerBase
 	private void UpdateSlotInfo()
 	{
 		StaticActor actor = m_actor;
-		List<int> list = actor._0024YiC(_1: true);
-		List<int> list2 = actor._0024YiC(_1: false);
+		List<int> list = actor._0024UjC(p1: true);
+		List<int> list2 = actor._0024UjC(p1: false);
 		for (int i = 0; i < m_attackCharList.Count && i < list.Count; i++)
 		{
 			GodDemonChangeJoinSlotCharUIController godDemonChangeJoinSlotCharUIController = m_attackCharList.get_Item(i);
-			int num = list.get_Item(i);
-			int num2 = actor?._0024wiC(_1: true, num) ?? 0;
-			godDemonChangeJoinSlotCharUIController.UpdateView(actor, num, CustomizedCharacterUIUtility.GetStaticActorPreview(m_charType, num2) as StaticActor);
+			int p = list.get_Item(i);
+			godDemonChangeJoinSlotCharUIController.UpdateView(actor, p, CustomizedCharacterUIUtility.GetStaticActorPreview(p2: actor?._0024sjC(p1: true, p) ?? 0, p1: m_charType) as StaticActor);
 			godDemonChangeJoinSlotCharUIController.Select(m_isEditAttack);
 		}
 		for (int j = 0; j < m_defendCharList.Count && j < list2.Count; j++)
 		{
 			GodDemonChangeJoinSlotCharUIController godDemonChangeJoinSlotCharUIController2 = m_defendCharList.get_Item(j);
-			int num3 = list2.get_Item(j);
-			int num4 = actor?._0024wiC(_1: false, num3) ?? 0;
-			godDemonChangeJoinSlotCharUIController2.UpdateView(actor, num3, CustomizedCharacterUIUtility.GetStaticActorPreview(m_charType, num4) as StaticActor);
+			int p2 = list2.get_Item(j);
+			godDemonChangeJoinSlotCharUIController2.UpdateView(actor, p2, CustomizedCharacterUIUtility.GetStaticActorPreview(p2: actor?._0024sjC(p1: false, p2) ?? 0, p1: m_charType) as StaticActor);
 			godDemonChangeJoinSlotCharUIController2.Select(!m_isEditAttack);
 		}
 	}
@@ -316,31 +314,31 @@ public class GodDemonChangeJoinUIController : UIControllerBase
 			flag |= i == 0;
 			bool flag2 = filterBtnSignByIndex == m_filterSign;
 			CommonUIStateController commonUIStateController = m_filterStateCtrlList.get_Item(i);
-			string text;
+			string p;
 			if (flag2)
 			{
-				text = "Normal";
+				p = "Normal";
 			}
 			else
 			{
-				text = (flag ? "Gray" : "Lock");
+				p = (flag ? "Gray" : "Lock");
 			}
-			commonUIStateController.SetToUIStateExtra(text);
+			commonUIStateController.SetToUIStateExtra(p);
 		}
 	}
 
-	private void UpdateCharList(bool _1)
+	private void UpdateCharList(bool p1)
 	{
 		UpdateCharIdList();
 		m_heroListStateCtrl.SetToUIStateExtra((m_charIdList.Count > 0) ? "Normal" : "None");
 		if (m_charIdList.Count > 0)
 		{
-			_1 |= m_charScroll.StartItemIndex > m_charIdList.Count - 1;
-			int num = ((!_1) ? m_charScroll.StartItemIndex : 0);
+			p1 |= m_charScroll.StartItemIndex > m_charIdList.Count - 1;
+			int p2 = ((!p1) ? m_charScroll.StartItemIndex : 0);
 			float verticalNormalizedPosition = m_charScroll.verticalNormalizedPosition;
 			m_charScroll.totalCount = m_charIdList.Count;
-			m_charScroll.RefillCells(num, _1);
-			if (!_1)
+			m_charScroll.RefillCells(p2, p1);
+			if (!p1)
 			{
 				m_charScroll.verticalNormalizedPosition = verticalNormalizedPosition;
 			}
@@ -353,35 +351,35 @@ public class GodDemonChangeJoinUIController : UIControllerBase
 		foreach (IStaticActor item in CustomizedCharacterUIUtility.GetStaticActorsPreview(m_charType))
 		{
 			StaticActor staticActor = item as StaticActor;
-			if ((m_filterSign == ActorSign.ActorSign_Unknow || m_filterSign == staticActor._0024cFC()) && GodDemonUIUtil.IsValidSlotSign(m_actor, staticActor._0024cFC(), m_isEditAttack) && IsSlotValid(staticActor))
+			if ((m_filterSign == ActorSign.ActorSign_Unknow || m_filterSign == staticActor._0024XgC()) && GodDemonUIUtil.IsValidSlotSign(m_actor, staticActor._0024XgC(), m_isEditAttack) && IsSlotValid(staticActor))
 			{
-				m_charIdList.Add(staticActor._0024MIC());
+				m_charIdList.Add(staticActor._0024IJC());
 			}
 		}
-		Comparison<int> comparison = (int num, int num2) =>
+		Comparison<int> comparison = (int p1, int p2) =>
 		{
-			StaticActor staticActor2 = CustomizedCharacterUIUtility.GetStaticActorPreview(m_charType, num) as StaticActor;
-			StaticActor staticActor3 = CustomizedCharacterUIUtility.GetStaticActorPreview(m_charType, num2) as StaticActor;
+			StaticActor staticActor2 = CustomizedCharacterUIUtility.GetStaticActorPreview(m_charType, p1) as StaticActor;
+			StaticActor staticActor3 = CustomizedCharacterUIUtility.GetStaticActorPreview(m_charType, p2) as StaticActor;
 			int rarityId = CharacterUtil.GetRarityId(staticActor2);
 			int rarityId2 = CharacterUtil.GetRarityId(staticActor3);
-			if (staticActor2._0024BFC() != staticActor3._0024BFC())
+			if (staticActor2._0024xgC() != staticActor3._0024xgC())
 			{
-				return staticActor3._0024BFC() - staticActor2._0024BFC();
+				return staticActor3._0024xgC() - staticActor2._0024xgC();
 			}
-			if (staticActor2._0024bFC() != staticActor3._0024bFC())
+			if (staticActor2._0024WgC() != staticActor3._0024WgC())
 			{
-				return staticActor3._0024bFC() - staticActor2._0024bFC();
+				return staticActor3._0024WgC() - staticActor2._0024WgC();
 			}
-			return (rarityId != rarityId2) ? (rarityId2 - rarityId) : (num - num2);
+			return (rarityId != rarityId2) ? (rarityId2 - rarityId) : (p1 - p2);
 		};
 		m_charIdList.Sort(comparison);
 	}
 
-	private bool IsSlotValid(StaticActor _1)
+	private bool IsSlotValid(StaticActor p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataGodDemonLinkSlotRatioInfo> item in ConfigDataLoader.Instance.GetAllConfigDataGodDemonLinkSlotRatioInfo())
 		{
-			if (item.Value.Rarity == _1._0024EFC() && item.Value.Star <= _1._0024BFC())
+			if (item.Value.Rarity == p1._0024aGC() && item.Value.Star <= p1._0024xgC())
 			{
 				return true;
 			}
@@ -389,47 +387,47 @@ public class GodDemonChangeJoinUIController : UIControllerBase
 		return false;
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		GodDemonChangeJoinCharController godDemonChangeJoinCharController = GameObjectUtility.AddControllerToGameObject<GodDemonChangeJoinCharController>(_1);
+		GodDemonChangeJoinCharController godDemonChangeJoinCharController = GameObjectUtility.AddControllerToGameObject<GodDemonChangeJoinCharController>(p2);
 		godDemonChangeJoinCharController.Init(godDemonChangeJoinCharController);
 		godDemonChangeJoinCharController.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(godDemonChangeJoinCharController.EventOnUIItemNeedFill, new Action<UIControllerBase>(OnCharUIItemNeedFill));
 		godDemonChangeJoinCharController.EventOnUIItemClick = (Action<UIControllerBase>)Delegate.Combine(godDemonChangeJoinCharController.EventOnUIItemClick, new Action<UIControllerBase>(OnCharUIItemClick));
 	}
 
-	private void OnCharUIItemClick(UIControllerBase _1)
+	private void OnCharUIItemClick(UIControllerBase p1)
 	{
-		GodDemonChangeJoinCharController godDemonChangeJoinCharController = _1 as GodDemonChangeJoinCharController;
+		GodDemonChangeJoinCharController godDemonChangeJoinCharController = p1 as GodDemonChangeJoinCharController;
 		GodDemonChangeJoinCharController lastSelectCharCtrl = LastSelectCharCtrl;
 		if (lastSelectCharCtrl != godDemonChangeJoinCharController && lastSelectCharCtrl != null)
 		{
-			lastSelectCharCtrl.Select(_1: false);
+			lastSelectCharCtrl.Select(p1: false);
 		}
-		godDemonChangeJoinCharController.Select(_1: true);
-		m_lastSelectCharId = godDemonChangeJoinCharController.Actor._0024MIC();
-		ChangeCharJoint(godDemonChangeJoinCharController.Actor._0024MIC());
+		godDemonChangeJoinCharController.Select(p1: true);
+		m_lastSelectCharId = godDemonChangeJoinCharController.Actor._0024IJC();
+		ChangeCharJoint(godDemonChangeJoinCharController.Actor._0024IJC());
 	}
 
-	private void OnCharUIItemNeedFill(UIControllerBase _1)
+	private void OnCharUIItemNeedFill(UIControllerBase p1)
 	{
-		GodDemonChangeJoinCharController godDemonChangeJoinCharController = _1 as GodDemonChangeJoinCharController;
+		GodDemonChangeJoinCharController godDemonChangeJoinCharController = p1 as GodDemonChangeJoinCharController;
 		if (godDemonChangeJoinCharController.ItemIndex < m_charIdList.Count)
 		{
-			int num = m_charIdList.get_Item(godDemonChangeJoinCharController.ItemIndex);
-			godDemonChangeJoinCharController.UpdateView(CustomizedCharacterUIUtility.GetStaticActorPreview(m_charType, num) as StaticActor, m_charType);
-			godDemonChangeJoinCharController.Select(godDemonChangeJoinCharController.Actor._0024MIC() == m_lastSelectCharId);
+			int p2 = m_charIdList.get_Item(godDemonChangeJoinCharController.ItemIndex);
+			godDemonChangeJoinCharController.UpdateView(CustomizedCharacterUIUtility.GetStaticActorPreview(m_charType, p2) as StaticActor, m_charType);
+			godDemonChangeJoinCharController.Select(godDemonChangeJoinCharController.Actor._0024IJC() == m_lastSelectCharId);
 		}
 	}
 
-	private void OnSpineClick(FlatActorWrap _1)
+	private void OnSpineClick(FlatActorWrap p1)
 	{
 		m_dialogUICtrl.PlayOneRandomPerformance();
 	}
 
-	private void ClickSlot(GodDemonChangeJoinSlotCharUIController _1)
+	private void ClickSlot(GodDemonChangeJoinSlotCharUIController p1)
 	{
 		bool isEditAttack = m_isEditAttack;
-		bool flag = SetEditorSlot(_1.SlotId);
+		bool p2 = SetEditorSlot(p1.SlotId);
 		for (int i = 0; i < m_attackCharList.Count; i++)
 		{
 			m_attackCharList.get_Item(i).Select(m_isEditAttack);
@@ -438,49 +436,49 @@ public class GodDemonChangeJoinUIController : UIControllerBase
 		{
 			m_defendCharList.get_Item(j).Select(!m_isEditAttack);
 		}
-		bool flag2 = isEditAttack != m_isEditAttack;
-		int num = m_actor._0024wiC(GodDemonUIUtil.IsAttackSlot(m_actor._0024cFC(), m_editSlotId), m_editSlotId);
-		if (!flag2 && num > 0)
+		bool flag = isEditAttack != m_isEditAttack;
+		int num = m_actor._0024sjC(GodDemonUIUtil.IsAttackSlot(m_actor._0024XgC(), m_editSlotId), m_editSlotId);
+		if (!flag && num > 0)
 		{
 			ChangeCharJoint(0);
 		}
 		else
 		{
-			UpdateRightPanelDown(flag);
+			UpdateRightPanelDown(p2);
 		}
 	}
 
-	private void OnFilterBtnClick(int _1)
+	private void OnFilterBtnClick(int p1)
 	{
-		ActorSign filterBtnSignByIndex = GetFilterBtnSignByIndex(_1);
+		ActorSign filterBtnSignByIndex = GetFilterBtnSignByIndex(p1);
 		if (GodDemonUIUtil.IsValidSlotSign(m_actor, filterBtnSignByIndex, m_isEditAttack))
 		{
 			m_filterSign = filterBtnSignByIndex;
-			UpdateRightPanelDown(_1: false);
+			UpdateRightPanelDown(p1: false);
 		}
 	}
 
-	private ActorSign GetFilterBtnSignByIndex(int _1)
+	private ActorSign GetFilterBtnSignByIndex(int p1)
 	{
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			return m_ratioList.get_Item(_1 - 1);
+			return m_ratioList.get_Item(p1 - 1);
 		}
 		return ActorSign.ActorSign_Unknow;
 	}
 
-	private void ChangeCharJoint(int _1)
+	private void ChangeCharJoint(int p1)
 	{
 		if (EventOnChangeCharJoin != null)
 		{
-			EventOnChangeCharJoin(m_editSlotId, _1);
+			EventOnChangeCharJoin(m_editSlotId, p1);
 		}
 	}
 
-	private bool SetEditorSlot(int _1)
+	private bool SetEditorSlot(int p1)
 	{
-		m_editSlotId = _1;
-		m_isEditAttack = GodDemonUIUtil.IsAttackSlot(m_actor._0024cFC(), m_editSlotId);
+		m_editSlotId = p1;
+		m_isEditAttack = GodDemonUIUtil.IsAttackSlot(m_actor._0024XgC(), m_editSlotId);
 		ActorSign filterSign = m_filterSign;
 		m_filterSign = (m_isEditAttack ? GodDemonUIUtil.GetAttackSlotAddSign(m_actor) : GodDemonUIUtil.GetDefenseSlotAddSign(m_actor));
 		return filterSign != m_filterSign;

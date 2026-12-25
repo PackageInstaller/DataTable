@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 
 public class MercenaryStaticActorPool : StaticActorPoolBase
 {
-	public MercenaryStaticActorPool(int _1, IEnumerable<int> _1)
+	public MercenaryStaticActorPool(int p1, IEnumerable<int> p2)
 	{
-		foreach (int item in _1)
+		foreach (int item in p2)
 		{
-			IStaticActor staticActor = StaticActor.Builder._0024OoB(item, _1, StaticActorSourceFromType.Mercenary);
+			IStaticActor staticActor = StaticActor.Builder._0024xOB(item, p1, StaticActorSourceFromType.Mercenary);
 			if (staticActor != null)
 			{
-				_0024eRb(staticActor);
+				_0024Lsb(staticActor);
 				continue;
 			}
-			DebugUtility._0024rdb("MercenaryStaticActorPool BuildCustomNpcInfo fail charId:{0}", item);
+			DebugUtility._0024WDb("MercenaryStaticActorPool BuildCustomNpcInfo fail charId:{0}", item);
 		}
 	}
 
-	public override bool _0024pPd(StaticActorPoolType _1)
+	public override bool _0024rQd(StaticActorPoolType p1)
 	{
-		return _1 == StaticActorPoolType.StaticActorPoolType_Mercenary;
+		return p1 == StaticActorPoolType.StaticActorPoolType_Mercenary;
 	}
 }

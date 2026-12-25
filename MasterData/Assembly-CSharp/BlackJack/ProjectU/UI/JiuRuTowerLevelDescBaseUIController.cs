@@ -65,64 +65,64 @@ public class JiuRuTowerLevelDescBaseUIController : UIControllerBase
 			m_affixTabList.Add(jiuRuTowerAffixTabUIController);
 		}
 		m_affixInfoDescCtrl = GameObjectUtility.AddControllerToGameObject<JiuRuTowerAffixInfoDescUIController>(m_affixDescPanelRoot);
-		m_affixDescPanelRoot.SetActiveSafely(_1: false);
+		m_affixDescPanelRoot.SetActiveSafely(p2: false);
 		SetButtonClickListener("m_weakenButton", OnWeakenButtonClick);
 	}
 
-	public virtual UIProcess GetShowOrCloseUIProcess(bool _1)
+	public virtual UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(int _1, string _1, int _1, JiuruTowerType _1, List<int> _1, int _1)
+	public void UpdatePanel(int p1, string p2, int p3, JiuruTowerType p4, List<int> p5, int p6)
 	{
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1);
-		m_titleText.text = ConfigDataUtils._0024MGb(_1);
-		m_victoryCondText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p3);
+		m_titleText.text = ConfigDataUtils._0024Shb(p2);
+		m_victoryCondText.text = ConfigDataUtils._0024Shb(configDataBattleSceneInfo.AttackWinDescStrKey);
 		m_miniMapImage.sprite = AssetUtility.GetSprite(configDataBattleSceneInfo.MinMap);
 		for (int i = 0; i < m_affixTabList.Count; i++)
 		{
-			if (i < _1.Count)
+			if (i < p5.Count)
 			{
-				m_affixTabList.get_Item(i).gameObject.SetActiveSafely(_1: true);
-				m_affixTabList.get_Item(i).UpdateItem(_1.get_Item(i), _1);
+				m_affixTabList.get_Item(i).gameObject.SetActiveSafely(p2: true);
+				m_affixTabList.get_Item(i).UpdateItem(p5.get_Item(i), p4);
 			}
 			else
 			{
-				m_affixTabList.get_Item(i).gameObject.SetActiveSafely(_1: false);
+				m_affixTabList.get_Item(i).gameObject.SetActiveSafely(p2: false);
 			}
 		}
-		m_energyCost.text = _1.ToString();
-		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(_1);
+		m_energyCost.text = p6.ToString();
+		ConfigDataJiuruTowerLevelInfo configDataJiuruTowerLevelInfo = ConfigDataLoader.Instance.GetConfigDataJiuruTowerLevelInfo(p1);
 		m_weakenButton.SetActiveSafely(configDataJiuruTowerLevelInfo.IsShowWeakenBuff);
-		m_energyRoot.SetActiveSafely(!JiuRuTowerUtil.IsLevelClear(_1));
+		m_energyRoot.SetActiveSafely(!JiuRuTowerUtil.IsLevelClear(p1));
 	}
 
-	public void UpdateAffixDescPanel(List<int> _1, JiuruTowerType _1)
+	public void UpdateAffixDescPanel(List<int> p1, JiuruTowerType p2)
 	{
 		if (m_affixInfoDescCtrl != null)
 		{
-			m_affixInfoDescCtrl.UpdatePanel(JiuRuTowerUtil.GetVisibleAffixIdList(_1), _1);
+			m_affixInfoDescCtrl.UpdatePanel(JiuRuTowerUtil.GetVisibleAffixIdList(p1), p2);
 		}
 	}
 
-	public void ShowOrCloseAffixDescPanel(bool _1)
+	public void ShowOrCloseAffixDescPanel(bool p1)
 	{
 		if (m_affixInfoDescCtrl != null)
 		{
-			m_affixInfoDescCtrl.ShowOrClosePanel(_1);
+			m_affixInfoDescCtrl.ShowOrClosePanel(p1);
 		}
 	}
 
-	private void OnAffixTabDescButtonClick(int _1)
+	private void OnAffixTabDescButtonClick(int p1)
 	{
 		if (EventOnAffixTabDescButtonClick != null)
 		{
-			EventOnAffixTabDescButtonClick(_1);
+			EventOnAffixTabDescButtonClick(p1);
 		}
 	}
 
-	private void OnWeakenButtonClick(UIControllerBase _1)
+	private void OnWeakenButtonClick(UIControllerBase p1)
 	{
 		if (EventOnWeakenButtonClick != null)
 		{

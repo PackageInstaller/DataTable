@@ -150,9 +150,9 @@ public class XiYouMainUIController : UIControllerBase
 
 	public event Action<Vector2> EventOnDragEndInFormation;
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close"));
 	}
 
 	public void UpdatePanel()
@@ -168,10 +168,10 @@ public class XiYouMainUIController : UIControllerBase
 		UpdateSpine();
 	}
 
-	public void SetInfo(ConfigDataUnrealSeaInfo _1, XiYouUnitShowInfo _1)
+	public void SetInfo(ConfigDataUnrealSeaInfo p1, XiYouUnitShowInfo p2)
 	{
-		m_curSeaInfo = _1;
-		m_unitShowInfo = _1;
+		m_curSeaInfo = p1;
+		m_unitShowInfo = p2;
 	}
 
 	public void CleanCache()
@@ -193,38 +193,38 @@ public class XiYouMainUIController : UIControllerBase
 		}
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 	}
 
-	public void ShowDescPanel(string _1, string _1 = null, bool _1 = true)
+	public void ShowDescPanel(string p1, string p2 = null, bool p3 = true)
 	{
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p1))
 		{
-			m_plotDescriptionPanel.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+			m_plotDescriptionPanel.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 			{
-				if (_1)
+				if (p3)
 				{
-					m_plotDescriptionPanel.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+					m_plotDescriptionPanel.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag2) =>
 					{
-						m_plotDescriptionPanel.SetActiveSafely(_1: false);
+						m_plotDescriptionPanel.SetActiveSafely(p2: false);
 					});
 				}
 			});
-			m_plotDescriptionPanel.SetActiveSafely(_1: true);
-			m_plotDescText.text = _1;
+			m_plotDescriptionPanel.SetActiveSafely(p2: true);
+			m_plotDescText.text = p1;
 		}
-		PlaySpeech(_1);
+		PlaySpeech(p2);
 	}
 
-	private void PlaySpeech(string _1)
+	private void PlaySpeech(string p1)
 	{
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p1))
 		{
-			m_handsetStateCtrl.SetToUIStateExtra(m_isPlaySpeech ? "Highlight" : "Normal", true);
+			m_handsetStateCtrl.SetToUIStateExtra(m_isPlaySpeech ? "Highlight" : "Normal", p2: true);
 			m_isPlaySpeech = true;
-			m_handsetStateCtrl.SetToUIStateExtra(m_isPlaySpeech ? "Highlight" : "Normal", true);
-			AudioPlayUtility.PlaySpeechSound(_1, () =>
+			m_handsetStateCtrl.SetToUIStateExtra(m_isPlaySpeech ? "Highlight" : "Normal", p2: true);
+			AudioPlayUtility.PlaySpeechSound(p1, () =>
 			{
 				m_isPlaySpeech = false;
 				m_handsetStateCtrl.SetToUIStateExtra(m_isPlaySpeech ? "Highlight" : "Normal");
@@ -232,13 +232,13 @@ public class XiYouMainUIController : UIControllerBase
 		}
 		else
 		{
-			m_handsetStateCtrl.SetActiveSafely(_1: false);
+			m_handsetStateCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void SetBelongTask(XiYouMainUITask _1)
+	public void SetBelongTask(XiYouMainUITask p1)
 	{
-		m_belongTask = _1;
+		m_belongTask = p1;
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -247,13 +247,13 @@ public class XiYouMainUIController : UIControllerBase
 		m_currencyCtrl = GameObjectUtility.AddControllerToGameObject<PlayerCurrencyUIController>(m_topGroup);
 		m_currencyCtrl.InitCurrencyInfo(ShowCurrencyType.Energy);
 		m_itemCtrl.Setup(m_piyingDummy, m_content);
-		m_piyingDummy.SetActiveSafely(_1: false);
+		m_piyingDummy.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<ScrollItemBaseUIController>(m_piyingDummy.gameObject);
 		if (m_dragHeroItem == null)
 		{
 			m_dragHeroItem = GameObjectUtility.AddControllerToGameObject<XiYouMainUIItemController>(m_dragPiyingDummy.gameObject);
 			m_dragHeroItem.DisableUpdate();
-			m_dragHeroItem.SetActiveSafely(_1: false);
+			m_dragHeroItem.SetActiveSafely(p2: false);
 		}
 		AddDummyTra(m_dummy1.transform, 0);
 		AddDummyTra(m_dummy2.transform, 1);
@@ -267,13 +267,13 @@ public class XiYouMainUIController : UIControllerBase
 		});
 	}
 
-	private void AddDummyTra(Transform _1, int _1)
+	private void AddDummyTra(Transform p1, int p2)
 	{
-		m_dummyTras.Add(_1.transform);
-		XiYouDummyUIItemController xiYouDummyUIItemController = GameObjectUtility.AddControllerToGameObject<XiYouDummyUIItemController>(_1.gameObject);
+		m_dummyTras.Add(p1.transform);
+		XiYouDummyUIItemController xiYouDummyUIItemController = GameObjectUtility.AddControllerToGameObject<XiYouDummyUIItemController>(p1.gameObject);
 		xiYouDummyUIItemController.InitDragEvent(OnDummyItemDragBegin, OnDummyItemDragIng, OnDummyItemDragEnd);
-		xiYouDummyUIItemController.EnableUpdate(_1: false);
-		xiYouDummyUIItemController.SetPosIndex(_1);
+		xiYouDummyUIItemController.EnableUpdate(p1: false);
+		xiYouDummyUIItemController.SetPosIndex(p2);
 		m_dummyCtrls.Add(xiYouDummyUIItemController);
 	}
 
@@ -283,9 +283,9 @@ public class XiYouMainUIController : UIControllerBase
 		foreach (int showItem in m_unitShowInfo.m_xiYouShowConf.ShowItems)
 		{
 			ConfigDataUnrealSeaXiYouItem configDataUnrealSeaXiYouItem = ConfigDataLoader.Instance.GetConfigDataUnrealSeaXiYouItem(showItem);
-			bool  = false;
-			XiYouMainUIItemController xiYouMainUIItemController = m_itemCtrl.Allocate(out );
-			if ()
+			bool p = false;
+			XiYouMainUIItemController xiYouMainUIItemController = m_itemCtrl.Allocate(out p);
+			if (p)
 			{
 				xiYouMainUIItemController.InitDragEvent(OnHeroItemDragBegin, OnHeroItemDraging, OnHeroItemDragEnd, OnHeroItemClick);
 			}
@@ -293,10 +293,10 @@ public class XiYouMainUIController : UIControllerBase
 		}
 	}
 
-	public void ShowNextSeaInfo(int _1)
+	public void ShowNextSeaInfo(int p1)
 	{
-		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(_1);
-		ConfigDataUnrealSeaLineExtInfo configDataUnrealSeaLineExtInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLineExtInfo(_1);
+		ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaInfo(p1);
+		ConfigDataUnrealSeaLineExtInfo configDataUnrealSeaLineExtInfo = ConfigDataLoader.Instance.GetConfigDataUnrealSeaLineExtInfo(p1);
 		if (configDataUnrealSeaInfo == null || configDataUnrealSeaLineExtInfo == null)
 		{
 			return;
@@ -381,18 +381,18 @@ public class XiYouMainUIController : UIControllerBase
 		}
 	}
 
-	public void SetSpineActive(bool _1)
+	public void SetSpineActive(bool p1)
 	{
 		foreach (SpineActor item in m_spineActor)
 		{
-			item.SetActiveSafely(_1);
+			item.SetActiveSafely(p1);
 		}
 		for (int i = 0; i < m_dummyCtrls.Count; i++)
 		{
 			XiYouDummyUIItemController xiYouDummyUIItemController = m_dummyCtrls.get_Item(i);
 			bool flag = !m_selIds.ContainsKey(i);
 			SectionShow sectionShow = IsIndexDummyActive(i);
-			flag = (flag && sectionShow != null) & _1;
+			flag = (flag && sectionShow != null) & p1;
 			xiYouDummyUIItemController.ShowDummy(flag, sectionShow);
 		}
 	}
@@ -421,30 +421,30 @@ public class XiYouMainUIController : UIControllerBase
 		m_timelineSpine = null;
 	}
 
-	private SectionShow IsIndexDummyActive(int _1)
+	private SectionShow IsIndexDummyActive(int p1)
 	{
 		if (m_unitShowInfo == null || m_unitShowInfo.m_xiYouShowConf == null)
 		{
 			return null;
 		}
-		return m_unitShowInfo.m_xiYouShowConf.SectionShow.Find((SectionShow sectionShow) => sectionShow.PosIndex == _1);
+		return m_unitShowInfo.m_xiYouShowConf.SectionShow.Find((SectionShow sectionShow) => sectionShow.PosIndex == p1);
 	}
 
-	public void SetWenBenText(int _1)
+	public void SetWenBenText(int p1)
 	{
-		ConfigDataUnrealSeaXiYouShowDialogue configDataUnrealSeaXiYouShowDialogue = ConfigDataLoader.Instance.GetConfigDataUnrealSeaXiYouShowDialogue(_1);
+		ConfigDataUnrealSeaXiYouShowDialogue configDataUnrealSeaXiYouShowDialogue = ConfigDataLoader.Instance.GetConfigDataUnrealSeaXiYouShowDialogue(p1);
 		if (configDataUnrealSeaXiYouShowDialogue != null)
 		{
-			m_onlyDialogue.SetActiveSafely(_1: true);
+			m_onlyDialogue.SetActiveSafely(p2: true);
 			m_dialogueTitleText.text = configDataUnrealSeaXiYouShowDialogue.Title;
-			m_wenBenText.PlaySpeed(configDataUnrealSeaXiYouShowDialogue.Content, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_DialogTextPlaySpeed));
+			m_wenBenText.PlaySpeed(configDataUnrealSeaXiYouShowDialogue.Content, ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_DialogTextPlaySpeed));
 			AudioPlayUtility.PlaySpeechSound(configDataUnrealSeaXiYouShowDialogue.SpeechAudio);
 		}
 		else
 		{
 			m_dialogueTitleText.text = "";
-			m_wenBenText.SetText("", _1: true);
-			m_onlyDialogue.SetActiveSafely(_1: false);
+			m_wenBenText.SetText("", p2: true);
+			m_onlyDialogue.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -462,13 +462,13 @@ public class XiYouMainUIController : UIControllerBase
 		m_spineActor.Clear();
 	}
 
-	public int CheckIsFormationGrid(Vector2 _1)
+	public int CheckIsFormationGrid(Vector2 p1)
 	{
 		RectTransform rectTransform = null;
 		for (int i = 0; i < m_dummyTras.Count; i++)
 		{
 			rectTransform = m_dummyTras.get_Item(i) as RectTransform;
-			GameObject gameObject = UIUtility.FindChildGameObject(rectTransform.gameObject, "CheckDummy", _1: false);
+			GameObject gameObject = UIUtility.FindChildGameObject(rectTransform.gameObject, "CheckDummy", p3: false);
 			if (gameObject != null)
 			{
 				rectTransform = gameObject.transform as RectTransform;
@@ -481,61 +481,61 @@ public class XiYouMainUIController : UIControllerBase
 		return -1;
 	}
 
-	public bool IsItemInRect(RectTransform _1, RectTransform _1)
+	public bool IsItemInRect(RectTransform p1, RectTransform p2)
 	{
-		Vector3 vector = _1.position - _1.position;
-		string[] array = new string[6] { "tra name is ", _1.name, "  deltPos is ", null, null, null };
+		Vector3 vector = p2.position - p1.position;
+		string[] array = new string[6] { "tra name is ", p1.name, "  deltPos is ", null, null, null };
 		Vector3 vector2 = vector;
 		array[3] = vector2.ToString();
 		array[4] = "      tra.sizeDelta is ";
-		array[5] = _1.sizeDelta.ToString();
+		array[5] = p1.sizeDelta.ToString();
 		Debug.LogWarning(string.Concat(array));
-		if (Mathf.Abs(vector.y) * 100f < _1.sizeDelta.y / 2f && Mathf.Abs(vector.x) * 100f < _1.sizeDelta.x / 2f)
+		if (Mathf.Abs(vector.y) * 100f < p1.sizeDelta.y / 2f && Mathf.Abs(vector.x) * 100f < p1.sizeDelta.x / 2f)
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public void UpdateDragImageInfo(int _1)
+	public void UpdateDragImageInfo(int p1)
 	{
-		ConfigDataUnrealSeaXiYouItem configDataUnrealSeaXiYouItem = ConfigDataLoader.Instance.GetConfigDataUnrealSeaXiYouItem(_1);
+		ConfigDataUnrealSeaXiYouItem configDataUnrealSeaXiYouItem = ConfigDataLoader.Instance.GetConfigDataUnrealSeaXiYouItem(p1);
 		if (configDataUnrealSeaXiYouItem != null)
 		{
 			m_dragHeroItem.ShowItem(configDataUnrealSeaXiYouItem);
-			m_dragHeroItem.SetActiveSafely(_1: true);
+			m_dragHeroItem.SetActiveSafely(p2: true);
 		}
 	}
 
-	public void SetDragImagePos(Vector2 _1)
+	public void SetDragImagePos(Vector2 p1)
 	{
-		m_dragHeroItem.SetRectPosition(_1);
+		m_dragHeroItem.SetRectPosition(p1);
 	}
 
 	public void ReleaseDragImage()
 	{
-		m_dragHeroItem.SetActiveSafely(_1: false);
+		m_dragHeroItem.SetActiveSafely(p2: false);
 	}
 
-	private void OnHeroItemDragBegin(int _1, Vector2 _1)
+	private void OnHeroItemDragBegin(int p1, Vector2 p2)
 	{
 		m_draging = true;
-		m_selectItemId = _1;
-		UpdateDragImageInfo(_1);
-		SetDragImagePos(_1);
+		m_selectItemId = p1;
+		UpdateDragImageInfo(p1);
+		SetDragImagePos(p2);
 		ShowDummySign();
 		if (EventOnDragBeginInFormation != null)
 		{
-			EventOnDragBeginInFormation(_1);
+			EventOnDragBeginInFormation(p1);
 		}
 	}
 
-	private void OnHeroItemDraging(Vector2 _1)
+	private void OnHeroItemDraging(Vector2 p1)
 	{
-		SetDragImagePos(_1);
+		SetDragImagePos(p1);
 	}
 
-	private void OnHeroItemDragEnd(Vector2 _1)
+	private void OnHeroItemDragEnd(Vector2 p1)
 	{
 		if (!m_draging)
 		{
@@ -543,7 +543,7 @@ public class XiYouMainUIController : UIControllerBase
 		}
 		m_draging = false;
 		ReleaseDragImage();
-		int num = CheckIsFormationGrid(_1);
+		int num = CheckIsFormationGrid(p1);
 		if (num >= 0 && CheckPosInvalid(m_selectItemId, num))
 		{
 			if (m_selIds.ContainsValue(m_selectItemId))
@@ -577,11 +577,11 @@ public class XiYouMainUIController : UIControllerBase
 		m_selectItemId = 0;
 	}
 
-	private bool CheckPosInvalid(int _1, int _1)
+	private bool CheckPosInvalid(int p1, int p2)
 	{
 		bool flag = false;
-		ConfigDataUnrealSeaXiYouItem configDataUnrealSeaXiYouItem = ConfigDataLoader.Instance.GetConfigDataUnrealSeaXiYouItem(_1);
-		SectionShow sectionShow = m_unitShowInfo.m_xiYouShowConf.SectionShow.Find((SectionShow sectionShow2) => sectionShow2.PosIndex == _1);
+		ConfigDataUnrealSeaXiYouItem configDataUnrealSeaXiYouItem = ConfigDataLoader.Instance.GetConfigDataUnrealSeaXiYouItem(p1);
+		SectionShow sectionShow = m_unitShowInfo.m_xiYouShowConf.SectionShow.Find((SectionShow sectionShow2) => sectionShow2.PosIndex == p2);
 		if (sectionShow != null && configDataUnrealSeaXiYouItem != null)
 		{
 			ConfigDataUnrealSeaXiYouItem configDataUnrealSeaXiYouItem2 = ConfigDataLoader.Instance.GetConfigDataUnrealSeaXiYouItem(sectionShow.ItemId);
@@ -597,7 +597,7 @@ public class XiYouMainUIController : UIControllerBase
 		return flag;
 	}
 
-	private void OnHeroItemClick(ConfigDataUnrealSeaXiYouItem _1)
+	private void OnHeroItemClick(ConfigDataUnrealSeaXiYouItem p1)
 	{
 		if (m_draging)
 		{
@@ -606,7 +606,7 @@ public class XiYouMainUIController : UIControllerBase
 		ReleaseDragImage();
 		foreach (KeyValuePair<int, int> selId in m_selIds)
 		{
-			if (selId.Value == _1.ID)
+			if (selId.Value == p1.ID)
 			{
 				m_selIds.Remove(selId.Key);
 				break;
@@ -616,30 +616,30 @@ public class XiYouMainUIController : UIControllerBase
 		ShowFormation();
 	}
 
-	private void OnDummyItemDragBegin(int _1, Vector2 _1)
+	private void OnDummyItemDragBegin(int p1, Vector2 p2)
 	{
 		if (m_belongTask.ShowState != XiYouMainUITask.XiYouShowState.Show)
 		{
 			int value = 0;
-			if (m_selIds.TryGetValue(_1, out value))
+			if (m_selIds.TryGetValue(p1, out value))
 			{
 				m_draging = true;
-				m_dragPosIndex = _1;
+				m_dragPosIndex = p1;
 				UpdateDragImageInfo(value);
-				SetDragImagePos(_1);
+				SetDragImagePos(p2);
 			}
 		}
 	}
 
-	private void OnDummyItemDragIng(Vector2 _1)
+	private void OnDummyItemDragIng(Vector2 p1)
 	{
 		if (m_draging)
 		{
-			SetDragImagePos(_1);
+			SetDragImagePos(p1);
 		}
 	}
 
-	private void OnDummyItemDragEnd(Vector2 _1)
+	private void OnDummyItemDragEnd(Vector2 p1)
 	{
 		if (!m_draging)
 		{
@@ -679,9 +679,9 @@ public class XiYouMainUIController : UIControllerBase
 		ShowFormation();
 	}
 
-	private bool IsInScrollRect(RectTransform _1, RectTransform _1)
+	private bool IsInScrollRect(RectTransform p1, RectTransform p2)
 	{
-		Vector3 vector = _1.position - _1.position;
+		Vector3 vector = p2.position - p1.position;
 		Vector3 vector2 = vector;
 		Debug.LogWarning("deltPos is " + vector2.ToString());
 		if (Mathf.Abs(vector.y) < 1f)
@@ -698,8 +698,8 @@ public class XiYouMainUIController : UIControllerBase
 		{
 			if (IsIndexDummyActive(i) != null && i != m_dragPosIndex)
 			{
-				RectTransform rectTransform = m_dummyCtrls.get_Item(i).transform as RectTransform;
-				if (IsItemInRect(rectTransform, m_dragHeroItem.transform as RectTransform))
+				RectTransform p = m_dummyCtrls.get_Item(i).transform as RectTransform;
+				if (IsItemInRect(p, m_dragHeroItem.transform as RectTransform))
 				{
 					result = i;
 					break;

@@ -14,7 +14,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class TravelUITask(string _1) : UITask(typeof(TravelUITask).Name)
+public class TravelUITask(string p1) : UITask(typeof(TravelUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -51,11 +51,11 @@ public class TravelUITask(string _1) : UITask(typeof(TravelUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool StartTask(UIIntent _1, Action _1 = null)
+	public static bool StartTask(UIIntent p1, Action p2 = null)
 	{
 		string name = typeof(TravelUITask).Name;
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is TravelUITask))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is TravelUITask))
 		{
 			Debug.LogError($"start {name} error!");
 			return false;
@@ -63,14 +63,14 @@ public class TravelUITask(string _1) : UITask(typeof(TravelUITask).Name)
 		return true;
 	}
 
-	public static bool CheckOpen(bool _1)
+	public static bool CheckOpen(bool p1)
 	{
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_Travel, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_Travel, p1))
 		{
 			Log("CheckFunctionGMTClose 'Travel' is close");
 			return false;
 		}
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_HomeTravel, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_HomeTravel, p1))
 		{
 			Log("CheckFunctionOpen 'Travel' is not open");
 			return false;
@@ -78,42 +78,42 @@ public class TravelUITask(string _1) : UITask(typeof(TravelUITask).Name)
 		return true;
 	}
 
-	public static void Log(string _1, bool _1 = false)
+	public static void Log(string p1, bool p2 = false)
 	{
-		if (_1)
+		if (p2)
 		{
-			Debug.Log($"[TravelUITask] <color=#FF3535>{_1}</color>");
+			Debug.Log($"[TravelUITask] <color=#FF3535>{p1}</color>");
 		}
 		else
 		{
-			Debug.Log($"[TravelUITask] {_1}");
+			Debug.Log($"[TravelUITask] {p1}");
 		}
 	}
 
-	public static void LogWarning(string _1)
+	public static void LogWarning(string p1)
 	{
-		Debug.LogWarning($"[TravelUITask] {_1}");
+		Debug.LogWarning($"[TravelUITask] {p1}");
 	}
 
-	public static void LogError(string _1)
+	public static void LogError(string p1)
 	{
-		Debug.LogError($"[TravelUITask] {_1}");
+		Debug.LogError($"[TravelUITask] {p1}");
 	}
 
-	public static void LogException(Exception _1, string _1 = "")
+	public static void LogException(Exception p1, string p2 = "")
 	{
-		Debug.LogError($"[TravelUITask] {_1}{_1.Message}");
+		Debug.LogError($"[TravelUITask] {p2}{p1.Message}");
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitData(_1);
-		return base.OnStart(_1, _1);
+		InitData(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -170,25 +170,25 @@ public class TravelUITask(string _1) : UITask(typeof(TravelUITask).Name)
 			m_uiCtrl.m_currencyFood.SetRootBtnClickListener(OnFoodButtonClick);
 			m_uiCtrl.m_homeWayPointView.SetRewardButtonClickListener(OnHomeRewardButtonClick);
 		}
-		m_playerContext.GamePlayer._0024wOd(OnEventHomeTravelComplete);
-		m_playerContext.GamePlayer._0024kOd(OnEventGetBagItemHomeMaterial, ItemType.ItemType_HomeMaterial, 402081001);
-		Singleton<EventManager>.Instance._0024qNb(EventID.HomeTravel_RefreshRedPoint, RefreshRedPoint);
-		Singleton<EventManager>.Instance._0024qNb(EventID.HomeTravel_RefreshCityMap, OnEventRefreshCityMap);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.HomeTravel_RefreshCityMapByCityId, OnEventRefreshCityMapByCityId);
-		Singleton<EventManager>.Instance._0024qNb(EventID.HomeTravel_AutoCompleteNext, OnEventAutoCompleteNext);
-		m_nextDailyRefreshDt = m_playerContext.GamePlayer._0024XID();
+		m_playerContext.GamePlayer._0024yPd(OnEventHomeTravelComplete);
+		m_playerContext.GamePlayer._0024mPd(OnEventGetBagItemHomeMaterial, ItemType.ItemType_HomeMaterial, 402081001);
+		Singleton<EventManager>.Instance._0024wob(EventID.HomeTravel_RefreshRedPoint, RefreshRedPoint);
+		Singleton<EventManager>.Instance._0024wob(EventID.HomeTravel_RefreshCityMap, OnEventRefreshCityMap);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.HomeTravel_RefreshCityMapByCityId, OnEventRefreshCityMapByCityId);
+		Singleton<EventManager>.Instance._0024wob(EventID.HomeTravel_AutoCompleteNext, OnEventAutoCompleteNext);
+		m_nextDailyRefreshDt = m_playerContext.GamePlayer._0024ZJD();
 		m_timerId = Singleton<TimerManager>.Instance.Start(m_timerIntervel, OnTimer);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
-		m_playerContext.GamePlayer._0024WOd(OnEventHomeTravelComplete);
-		m_playerContext.GamePlayer._0024KOd(OnEventGetBagItemHomeMaterial, ItemType.ItemType_HomeMaterial, 402081001);
-		Singleton<EventManager>.Instance._0024SNb(EventID.HomeTravel_RefreshRedPoint, RefreshRedPoint);
-		Singleton<EventManager>.Instance._0024SNb(EventID.HomeTravel_RefreshCityMap, OnEventRefreshCityMap);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.HomeTravel_RefreshCityMapByCityId, OnEventRefreshCityMapByCityId);
-		Singleton<EventManager>.Instance._0024SNb(EventID.HomeTravel_AutoCompleteNext, OnEventAutoCompleteNext);
+		m_playerContext.GamePlayer._0024YPd(OnEventHomeTravelComplete);
+		m_playerContext.GamePlayer._0024MPd(OnEventGetBagItemHomeMaterial, ItemType.ItemType_HomeMaterial, 402081001);
+		Singleton<EventManager>.Instance._0024Yob(EventID.HomeTravel_RefreshRedPoint, RefreshRedPoint);
+		Singleton<EventManager>.Instance._0024Yob(EventID.HomeTravel_RefreshCityMap, OnEventRefreshCityMap);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.HomeTravel_RefreshCityMapByCityId, OnEventRefreshCityMapByCityId);
+		Singleton<EventManager>.Instance._0024Yob(EventID.HomeTravel_AutoCompleteNext, OnEventAutoCompleteNext);
 		Singleton<TimerManager>.Instance.Stop(m_timerId);
 	}
 
@@ -196,7 +196,7 @@ public class TravelUITask(string _1) : UITask(typeof(TravelUITask).Name)
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: true));
 		}
 		RefreshViews();
 	}
@@ -205,33 +205,33 @@ public class TravelUITask(string _1) : UITask(typeof(TravelUITask).Name)
 	{
 	}
 
-	public void OnCloseButtonClick(UIControllerBase _1)
+	public void OnCloseButtonClick(UIControllerBase p1)
 	{
-		UIProcess uIProcess = m_uiCtrl.CreateUIProcess(_1: false);
+		UIProcess uIProcess = m_uiCtrl.CreateUIProcess(p1: false);
 		if (uIProcess == null)
 		{
 			Stop();
 			ReturnPrevUITask();
 			return;
 		}
-		PlayUIProcess(uIProcess, _1: true, delegate
+		PlayUIProcess(uIProcess, p2: true, (UIProcess uIProcess2, bool flag) =>
 		{
 			Stop();
 			ReturnPrevUITask();
 		});
 	}
 
-	public void OnExplainButtonClick(UIControllerBase _1)
+	public void OnExplainButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_HomeTravel);
 	}
 
-	public void OnTravelBookButtonClick(UIControllerBase _1)
+	public void OnTravelBookButtonClick(UIControllerBase p1)
 	{
 		TravelBookUITask.StartTask();
 	}
 
-	public void OnHistoryButtonClick(UIControllerBase _1)
+	public void OnHistoryButtonClick(UIControllerBase p1)
 	{
 		if (m_travelBuilding.GetTravelHistoryInfos().Count() > 0)
 		{
@@ -243,25 +243,25 @@ public class TravelUITask(string _1) : UITask(typeof(TravelUITask).Name)
 		}
 	}
 
-	public void OnFoodButtonClick(UIControllerBase _1)
+	public void OnFoodButtonClick(UIControllerBase p1)
 	{
-		int num = 402081001;
-		ItemType itemType = ItemType.ItemType_HomeMaterial;
-		CommonUITask.Instance.ShowItemDescView(itemType, num, m_uiCtrl.m_currencyFoodRoot);
+		int p2 = 402081001;
+		ItemType p3 = ItemType.ItemType_HomeMaterial;
+		CommonUITask.Instance.ShowItemDescView(p3, p2, m_uiCtrl.m_currencyFoodRoot);
 	}
 
-	public void OnHomeRewardButtonClick(UIControllerBase _1)
+	public void OnHomeRewardButtonClick(UIControllerBase p1)
 	{
-		AutoCompleteTravel(_1: true);
+		AutoCompleteTravel(p1: true);
 	}
 
-	public void OnCityWayPointClick(UIControllerBase _1)
+	public void OnCityWayPointClick(UIControllerBase p1)
 	{
-		TravelWayPointView travelWayPointView = _1 as TravelWayPointView;
+		TravelWayPointView travelWayPointView = p1 as TravelWayPointView;
 		int iD = travelWayPointView.m_cityInfo.ID;
-		if (m_playerContext.GamePlayer._0024GBe(iD, out var _))
+		if (m_playerContext.GamePlayer._0024ICe(iD, out var _))
 		{
-			CompleteTravel(iD, false, true);
+			CompleteTravel(iD, p2: false, p3: true);
 		}
 		else
 		{
@@ -275,44 +275,44 @@ public class TravelUITask(string _1) : UITask(typeof(TravelUITask).Name)
 		RefreshViews();
 	}
 
-	public void OnEventRefreshCityMapByCityId(int _1)
+	public void OnEventRefreshCityMapByCityId(int p1)
 	{
-		Log("※ OnEventRefreshCityMapByCityId " + _1);
-		RefreshViews(_1);
+		Log("※ OnEventRefreshCityMapByCityId " + p1);
+		RefreshViews(p1);
 	}
 
 	public void OnEventAutoCompleteNext()
 	{
 		Log("※ OnEventAutoCompleteNext");
-		AutoCompleteTravel(_1: false);
+		AutoCompleteTravel(p1: false);
 	}
 
-	public void OnEventHomeTravelComplete(int _1)
+	public void OnEventHomeTravelComplete(int p1)
 	{
-		Log(string.Format("※ OnEventHomeTravelComplete! cityId {0}, realtimeSinceStartup {1}, curDt {2}", _1, Time.realtimeSinceStartup, m_playerContext.GamePlayer._0024NTd().ToString("yyyy-MM-dd HH:mm:ss:ms")));
-		m_uiCtrl.StartCoroutine(WaitClientTravelComplete(_1));
+		Log(string.Format("※ OnEventHomeTravelComplete! cityId {0}, realtimeSinceStartup {1}, curDt {2}", p1, Time.realtimeSinceStartup, m_playerContext.GamePlayer._0024PUd().ToString("yyyy-MM-dd HH:mm:ss:ms")));
+		m_uiCtrl.StartCoroutine(WaitClientTravelComplete(p1));
 	}
 
-	public IEnumerator WaitClientTravelComplete(int _1)
+	public IEnumerator WaitClientTravelComplete(int p1)
 	{
-		bool flag = m_playerContext.GamePlayer._0024GBe(_1, out var _2);
+		bool flag = m_playerContext.GamePlayer._0024ICe(p1, out var p2);
 		while (!flag)
 		{
 			yield return new WaitForSecondsRealtime(0.1f);
-			flag = m_playerContext.GamePlayer._0024GBe(_1, out _2);
+			flag = m_playerContext.GamePlayer._0024ICe(p1, out p2);
 		}
-		RefreshViews(_1);
+		RefreshViews(p1);
 	}
 
-	public void OnEventGetBagItemHomeMaterial(BagItem _1)
+	public void OnEventGetBagItemHomeMaterial(BagItem p1)
 	{
 		RefreshItemMaterial();
 		RefreshWayPointViews();
 	}
 
-	public void OnCompleteTravelNetResp(Task _1, int _1, bool _1)
+	public void OnCompleteTravelNetResp(Task p1, int p2, bool p3)
 	{
-		if (_1 is HomeTravelCompleteNetTask { IsNetworkError: false, Result: var result } homeTravelCompleteNetTask)
+		if (p1 is HomeTravelCompleteNetTask { IsNetworkError: false, Result: var result } homeTravelCompleteNetTask)
 		{
 			if (result == 0)
 			{
@@ -322,12 +322,12 @@ public class TravelUITask(string _1) : UITask(typeof(TravelUITask).Name)
 					TravelEndUITask.StartTask(new TravelEndUIParam
 					{
 						HistoryInfo = respHistoryInfo,
-						AutoCompleteNext = _1
+						AutoCompleteNext = p3
 					});
-					Singleton<EventManager>.Instance._0024VNb(EventID.HomeTravel_RefreshCityMapByCityId, _1);
+					Singleton<EventManager>.Instance._0024BOb(EventID.HomeTravel_RefreshCityMapByCityId, p2);
 				}
 			}
-			else if (!_1 || result != 10846)
+			else if (!p3 || result != 10846)
 			{
 				CommonUtility.ShowErrorCodeStringInfo(result);
 			}
@@ -340,10 +340,10 @@ public class TravelUITask(string _1) : UITask(typeof(TravelUITask).Name)
 
 	public void OnTimer()
 	{
-		if (m_playerContext.GamePlayer._0024NTd() > m_nextDailyRefreshDt)
+		if (m_playerContext.GamePlayer._0024PUd() > m_nextDailyRefreshDt)
 		{
-			m_nextDailyRefreshDt = m_playerContext.GamePlayer._0024XID();
-			Singleton<EventManager>.Instance._0024vNb(EventID.HomeTravel_RefreshCityMap);
+			m_nextDailyRefreshDt = m_playerContext.GamePlayer._0024ZJD();
+			Singleton<EventManager>.Instance._0024bOb(EventID.HomeTravel_RefreshCityMap);
 		}
 		m_timerId = Singleton<TimerManager>.Instance.Start(m_timerIntervel, OnTimer);
 	}
@@ -352,139 +352,139 @@ public class TravelUITask(string _1) : UITask(typeof(TravelUITask).Name)
 	{
 		base.OnReconnectInitEnd();
 		Log("OnReconnect");
-		m_playerContext.GamePlayer._0024WOd(OnEventHomeTravelComplete);
-		m_playerContext.GamePlayer._0024wOd(OnEventHomeTravelComplete);
-		m_playerContext.GamePlayer._0024KOd(OnEventGetBagItemHomeMaterial, ItemType.ItemType_HomeMaterial, 402081001);
-		m_playerContext.GamePlayer._0024kOd(OnEventGetBagItemHomeMaterial, ItemType.ItemType_HomeMaterial, 402081001);
+		m_playerContext.GamePlayer._0024YPd(OnEventHomeTravelComplete);
+		m_playerContext.GamePlayer._0024yPd(OnEventHomeTravelComplete);
+		m_playerContext.GamePlayer._0024MPd(OnEventGetBagItemHomeMaterial, ItemType.ItemType_HomeMaterial, 402081001);
+		m_playerContext.GamePlayer._0024mPd(OnEventGetBagItemHomeMaterial, ItemType.ItemType_HomeMaterial, 402081001);
 	}
 
-	public void InitData(UIIntent _1)
+	public void InitData(UIIntent p1)
 	{
-		m_travelBuilding = m_playerContext.GamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		m_travelBuilding = m_playerContext.GamePlayer._0024bce<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 	}
 
-	public bool CheckCompleteTravelMaterialOverflow(int _1, out int _1)
+	public bool CheckCompleteTravelMaterialOverflow(int p1, out int p2)
 	{
-		_1 = -1;
-		HomeTravelInfo travelInfo = m_travelBuilding.GetTravelInfo(_1);
+		p2 = -1;
+		HomeTravelInfo travelInfo = m_travelBuilding.GetTravelInfo(p1);
 		if (travelInfo == null)
 		{
 			return false;
 		}
-		DateTime dateTime = m_playerContext.GamePlayer._0024NTd();
-		ItemInfo itemInfo = m_playerContext.GamePlayer._0024LBe(_1: true, travelInfo, dateTime).Find((ItemInfo itemInfo2) => itemInfo2.ItemType == ItemType.ItemType_HomeMaterial);
+		DateTime p3 = m_playerContext.GamePlayer._0024PUd();
+		ItemInfo itemInfo = m_playerContext.GamePlayer._0024NCe(p1: true, travelInfo, p3).Find((ItemInfo itemInfo2) => itemInfo2.ItemType == ItemType.ItemType_HomeMaterial);
 		if (itemInfo == null)
 		{
 			return false;
 		}
-		_1 = itemInfo.ItemId;
+		p2 = itemInfo.ItemId;
 		int count = itemInfo.Count;
-		bool result = m_playerContext.GamePlayer._0024gHD(itemInfo.ItemType, _1, count, out var _2, out var _3);
-		Log($"CheckMaterialOverflow: add {itemInfo.ItemType.ToString()}-{_1}-{count}, curr {_3}, limit {_2}");
+		bool result = m_playerContext.GamePlayer._0024iID(itemInfo.ItemType, p2, count, out var p4, out var p5);
+		Log($"CheckMaterialOverflow: add {itemInfo.ItemType.ToString()}-{p2}-{count}, curr {p5}, limit {p4}");
 		return result;
 	}
 
-	public void AutoCompleteTravel(bool _1)
+	public void AutoCompleteTravel(bool p1)
 	{
-		if (HasCanCompleteTravelCity(out var _2))
+		if (HasCanCompleteTravelCity(out var p2))
 		{
-			Log(string.Format("AutoCompleteTravel({0}): city {1}", _1 ? "M" : "E", _2));
-			CompleteTravel(_2, _1: true, _1);
+			Log(string.Format("AutoCompleteTravel({0}): city {1}", p1 ? "M" : "E", p2));
+			CompleteTravel(p2, p2: true, p1);
 		}
 	}
 
-	public void CompleteTravel(int _1, bool _1, bool _1)
+	public void CompleteTravel(int p1, bool p2, bool p3)
 	{
-		bool flag = CheckCompleteTravelMaterialOverflow(_1, out var _2);
+		bool flag = CheckCompleteTravelMaterialOverflow(p1, out var p4);
 		bool flag2 = MessageBox.NeedConfirm(ENMessageBoxConfirmMask.TravelMaterialOverflow);
-		Log($"CompleteTravel: city {_1}, addItemId {_2}, isNeedConfirm {flag2}");
+		Log($"CompleteTravel: city {p1}, addItemId {p4}, isNeedConfirm {flag2}");
 		if (flag & flag2)
 		{
-			Log($"CompleteTravel: city {_1}, addItemId {_2}, 对应仓库剩余空间不足! isFirstManually {_1}");
-			if (!_1)
+			Log($"CompleteTravel: city {p1}, addItemId {p4}, 对应仓库剩余空间不足! isFirstManually {p3}");
+			if (!p3)
 			{
 				return;
 			}
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTravelLoc13);
-			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerNotHint);
-			Action action = () =>
+			string p5 = ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeTravelLoc13);
+			string p6 = ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerNotHint);
+			Action p7 = () =>
 			{
-				HomeTravelCompleteNetTask homeTravelCompleteNetTask2 = new HomeTravelCompleteNetTask(_1);
-				homeTravelCompleteNetTask2.EventOnStop += (Task task) =>
+				HomeTravelCompleteNetTask homeTravelCompleteNetTask2 = new HomeTravelCompleteNetTask(p1);
+				homeTravelCompleteNetTask2.EventOnStop += (Task p9) =>
 				{
-					OnCompleteTravelNetResp(task, _1, _1);
+					OnCompleteTravelNetResp(p9, p1, p2);
 				};
 				homeTravelCompleteNetTask2.Start();
 			};
-			Action<bool> action2 = (bool flag3) =>
+			Action<bool> p8 = (bool flag3) =>
 			{
 				MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.TravelMaterialOverflow, !flag3);
 			};
-			MessageBox.Show(text, action, null, action2, text2);
+			MessageBox.Show(p5, p7, null, p8, p6);
 		}
 		else
 		{
-			HomeTravelCompleteNetTask homeTravelCompleteNetTask = new HomeTravelCompleteNetTask(_1);
-			homeTravelCompleteNetTask.EventOnStop += (Task task) =>
+			HomeTravelCompleteNetTask homeTravelCompleteNetTask = new HomeTravelCompleteNetTask(p1);
+			homeTravelCompleteNetTask.EventOnStop += (Task p9) =>
 			{
-				OnCompleteTravelNetResp(task, _1, _1);
+				OnCompleteTravelNetResp(p9, p1, p2);
 			};
 			homeTravelCompleteNetTask.Start();
 		}
 	}
 
-	public HomeTravelHistoryInfo FindNewestHistoryInfo(int _1)
+	public HomeTravelHistoryInfo FindNewestHistoryInfo(int p1)
 	{
 		List<HomeTravelHistoryInfo> list = new List<HomeTravelHistoryInfo>(m_travelBuilding.GetTravelHistoryInfos());
 		list.Sort((HomeTravelHistoryInfo homeTravelHistoryInfo, HomeTravelHistoryInfo homeTravelHistoryInfo2) => -homeTravelHistoryInfo.EndTime.CompareTo(homeTravelHistoryInfo2.EndTime));
-		return list.FirstOrDefault((HomeTravelHistoryInfo homeTravelHistoryInfo) => homeTravelHistoryInfo.CityId == _1);
+		return list.FirstOrDefault((HomeTravelHistoryInfo homeTravelHistoryInfo) => homeTravelHistoryInfo.CityId == p1);
 	}
 
 	public bool HasCanCompleteTravelCity()
 	{
-		int ;
-		return HasCanCompleteTravelCity(out );
+		int p;
+		return HasCanCompleteTravelCity(out p);
 	}
 
-	public bool HasCanCompleteTravelCity(out int _1)
+	public bool HasCanCompleteTravelCity(out int p1)
 	{
-		_1 = -1;
+		p1 = -1;
 		foreach (TravelWayPointView wayPointView in m_uiCtrl.m_wayPointViews)
 		{
 			int cityId = wayPointView.m_cityIdScript.m_cityId;
-			if (m_playerContext.GamePlayer._0024GBe(cityId, out var _))
+			if (m_playerContext.GamePlayer._0024ICe(cityId, out var _))
 			{
 				if (!CheckCompleteTravelMaterialOverflow(cityId, out var _))
 				{
-					_1 = cityId;
+					p1 = cityId;
 					return true;
 				}
-				if (_1 == -1)
+				if (p1 == -1)
 				{
-					_1 = cityId;
+					p1 = cityId;
 				}
 			}
 		}
-		return _1 != -1;
+		return p1 != -1;
 	}
 
-	public void RefreshViews(int _1 = -1)
+	public void RefreshViews(int p1 = -1)
 	{
 		RefreshWayPointViews();
-		if (_1 == -1)
+		if (p1 == -1)
 		{
 			RefreshHeroMoveableViews();
 		}
 		else
 		{
-			RefreshHeroMoveableViewsByCity(_1);
+			RefreshHeroMoveableViewsByCity(p1);
 		}
 		RefreshTravelBookProgress();
 		RefreshPeopleNum();
 		RefreshRewardTip();
 		RefreshRedPoint();
 		RefreshItemMaterial();
-		m_uiCtrl.m_tuoGuanGroup.SetActiveSafely(GameStaticVar.gamePlayer._0024lbe() != null && GameStaticVar.gamePlayer._0024lbe().IsAuto);
+		m_uiCtrl.m_tuoGuanGroup.SetActiveSafely(GameStaticVar.gamePlayer._0024nce() != null && GameStaticVar.gamePlayer._0024nce().IsAuto);
 	}
 
 	public void RefreshWayPointViews()
@@ -498,9 +498,9 @@ public class TravelUITask(string _1) : UITask(typeof(TravelUITask).Name)
 		}
 	}
 
-	public void RefreshWayPointViewsByCity(int _1)
+	public void RefreshWayPointViewsByCity(int p1)
 	{
-		TravelWayPointView travelWayPointView = m_uiCtrl.FindWayPointView(_1);
+		TravelWayPointView travelWayPointView = m_uiCtrl.FindWayPointView(p1);
 		if (travelWayPointView == null)
 		{
 			return;
@@ -527,9 +527,9 @@ public class TravelUITask(string _1) : UITask(typeof(TravelUITask).Name)
 		}
 		travelWayPointView.SetStyle(style);
 		travelWayPointView.SetClickListener(OnCityWayPointClick);
-		bool redPointActive = TravelUIUtility.HasRedPointForCity(m_travelBuilding, cityInfo, _1: false);
+		bool redPointActive = TravelUIUtility.HasRedPointForCity(m_travelBuilding, cityInfo, p3: false);
 		travelWayPointView.SetRedPointActive(redPointActive);
-		travelWayPointView.SetActive(_1: true);
+		travelWayPointView.SetActive(p1: true);
 	}
 
 	public void RefreshHeroMoveableViews()
@@ -543,63 +543,63 @@ public class TravelUITask(string _1) : UITask(typeof(TravelUITask).Name)
 		}
 	}
 
-	public void RefreshHeroMoveableViewsByCity(int _1)
+	public void RefreshHeroMoveableViewsByCity(int p1)
 	{
-		HeroWayPointView orCreateHeroMoveableView = m_uiCtrl.GetOrCreateHeroMoveableView(_1);
-		DateTime dateTime = m_playerContext.GamePlayer._0024NTd();
-		HomeTravelInfo travelInfo = m_travelBuilding.GetTravelInfo(_1);
+		HeroWayPointView orCreateHeroMoveableView = m_uiCtrl.GetOrCreateHeroMoveableView(p1);
+		DateTime dateTime = m_playerContext.GamePlayer._0024PUd();
+		HomeTravelInfo travelInfo = m_travelBuilding.GetTravelInfo(p1);
 		if (travelInfo == null || travelInfo.IsTravelComplete(dateTime))
 		{
-			Log($"HeroMoveables for city {_1} hide");
+			Log($"HeroMoveables for city {p1} hide");
 			orCreateHeroMoveableView.Hide();
 			return;
 		}
-		Log($"HeroMoveables for city {_1} display");
-		orCreateHeroMoveableView.SetClickListener(delegate
+		Log($"HeroMoveables for city {p1} display");
+		orCreateHeroMoveableView.SetClickListener((UIControllerBase uIControllerBase) =>
 		{
 			TravelLogUITask.StartTask(new TravelLogUIParam
 			{
 				From = TravelLogUIFrom.Traveling,
-				CityId = _1
+				CityId = p1
 			});
 		});
 		UIUtility.SetHeadIcon(orCreateHeroMoveableView.m_imgHeroHead, travelInfo.CharacterIds.get_Item(0));
-		HomeTravelCityInfo cityInfo = m_travelBuilding.GetCityInfo(_1);
-		string specialtyIcon = TravelUIUtility.GetSpecialtyIcon(_1, cityInfo.Level);
+		HomeTravelCityInfo cityInfo = m_travelBuilding.GetCityInfo(p1);
+		string specialtyIcon = TravelUIUtility.GetSpecialtyIcon(p1, cityInfo.Level);
 		orCreateHeroMoveableView.m_imgRes.SetSpriteSafely(AssetUtility.GetSprite(specialtyIcon));
 		Dictionary<HomeTravelEventPoolType, TravelStageVO> stages = travelInfo.GetStages();
-		orCreateHeroMoveableView.Show(_1, m_uiCtrl.GetPath(_1), stages, dateTime, travelInfo.EndTime);
+		orCreateHeroMoveableView.Show(p1, m_uiCtrl.GetPath(p1), stages, dateTime, travelInfo.EndTime);
 	}
 
 	public void RefreshTravelBookProgress()
 	{
-		int num = ConfigDataHelper.ConfigDataLoader.GetAllConfigDataHomeTravelNoteInfo().Values.ToArray().Sum((ConfigDataHomeTravelNoteInfo configDataHomeTravelNoteInfo) => m_travelBuilding.GetAchievementInfosByNoteId(configDataHomeTravelNoteInfo.ID).Count);
+		int p = ConfigDataHelper.ConfigDataLoader.GetAllConfigDataHomeTravelNoteInfo().Values.ToArray().Sum((ConfigDataHomeTravelNoteInfo configDataHomeTravelNoteInfo) => m_travelBuilding.GetAchievementInfosByNoteId(configDataHomeTravelNoteInfo.ID).Count);
 		int allTravelBookAchievementCount = TravelUIUtility.GetAllTravelBookAchievementCount();
-		TravelUIUtility.SetTravelBookProgressText(m_uiCtrl.m_txtTravelBookProgress, num, allTravelBookAchievementCount);
+		TravelUIUtility.SetTravelBookProgressText(m_uiCtrl.m_txtTravelBookProgress, p, allTravelBookAchievementCount);
 	}
 
 	public void RefreshPeopleNum()
 	{
 		int currTravelCharacterCount = m_travelBuilding.GetCurrTravelCharacterCount();
-		int num = m_playerContext.GamePlayer._0024lBe();
-		m_uiCtrl.SetPeopleNumText(currTravelCharacterCount, num);
+		int p = m_playerContext.GamePlayer._0024nCe();
+		m_uiCtrl.SetPeopleNumText(currTravelCharacterCount, p);
 	}
 
 	public void RefreshRewardTip()
 	{
-		bool flag = HasCanCompleteTravelCity();
-		m_uiCtrl.m_homeWayPointView.m_btnReward.SetActiveSafely(flag);
+		bool p = HasCanCompleteTravelCity();
+		m_uiCtrl.m_homeWayPointView.m_btnReward.SetActiveSafely(p);
 	}
 
 	public void RefreshRedPoint()
 	{
-		bool flag = TravelUIUtility.HasRedPointForAnyTravelNote(m_travelBuilding);
-		m_uiCtrl.m_btnTravelBookRedPoint.SetActiveSafely(flag);
+		bool p = TravelUIUtility.HasRedPointForAnyTravelNote(m_travelBuilding);
+		m_uiCtrl.m_btnTravelBookRedPoint.SetActiveSafely(p);
 	}
 
 	public void RefreshItemMaterial()
 	{
-		int num = m_playerContext.GamePlayer._0024rtd(ItemType.ItemType_HomeMaterial, 402081001);
+		int num = m_playerContext.GamePlayer._0024tud(ItemType.ItemType_HomeMaterial, 402081001);
 		m_uiCtrl.m_currencyFood.SetAmountText(num.ToString());
 	}
 }

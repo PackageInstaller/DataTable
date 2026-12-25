@@ -39,7 +39,7 @@ public class PeakArenaPlusBpProgressUIController : UIControllerBase
 	public void UpdateStepActiveStates()
 	{
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
-		if (currentProcess.m_banPickSteps.Sum((PeakArenaBanPickData peakArenaBanPickData2) => peakArenaBanPickData2.operateNum) != m_stepStates.Count)
+		if (currentProcess.m_banPickSteps.Sum((PeakArenaBanPickData p1) => p1.operateNum) != m_stepStates.Count)
 		{
 			m_stepStates.Clear();
 			m_stepCtrlPool.Deactive();
@@ -64,28 +64,28 @@ public class PeakArenaPlusBpProgressUIController : UIControllerBase
 		}
 	}
 
-	private void SetStepState(CommonUIStateController _1, bool _1, bool _1, bool _1)
+	private void SetStepState(CommonUIStateController p1, bool p2, bool p3, bool p4)
 	{
-		string text;
-		if (_1)
+		string p5;
+		if (p2)
 		{
-			if (_1)
+			if (p3)
 			{
-				text = (_1 ? "Activate3" : "Normal3");
+				p5 = (p4 ? "Activate3" : "Normal3");
 			}
 			else
 			{
-				text = (_1 ? "Activate2" : "Normal2");
+				p5 = (p4 ? "Activate2" : "Normal2");
 			}
 		}
-		else if (_1)
+		else if (p3)
 		{
-			text = (_1 ? "Activate4" : "Normal4");
+			p5 = (p4 ? "Activate4" : "Normal4");
 		}
 		else
 		{
-			text = (_1 ? "Activate1" : "Normal1");
+			p5 = (p4 ? "Activate1" : "Normal1");
 		}
-		_1.SetToUIStateExtra(text);
+		p1.SetToUIStateExtra(p5);
 	}
 }

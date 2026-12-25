@@ -13,7 +13,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class MusicGameUITask(string _1) : BaseMusicGameUITask(typeof(MusicGameUITask).Name)
+public class MusicGameUITask(string p1) : BaseMusicGameUITask(typeof(MusicGameUITask).Name)
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -68,11 +68,11 @@ public class MusicGameUITask(string _1) : BaseMusicGameUITask(typeof(MusicGameUI
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool StartTask(UIIntent _1, Action _1 = null)
+	public static bool StartTask(UIIntent p1, Action p2 = null)
 	{
 		string name = typeof(MusicGameUITask).Name;
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is MusicGameUITask))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is MusicGameUITask))
 		{
 			Debug.LogError($"start {name} error");
 			return false;
@@ -80,43 +80,43 @@ public class MusicGameUITask(string _1) : BaseMusicGameUITask(typeof(MusicGameUI
 		return true;
 	}
 
-	public static bool CheckOpen(bool _1)
+	public static bool CheckOpen(bool p1)
 	{
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_HomeMusicGame, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_HomeMusicGame, p1))
 		{
-			BaseMusicGameUITask.Log("CheckFunctionGMTClose 'HomeMusicGame' is close", _1: true);
+			BaseMusicGameUITask.Log("CheckFunctionGMTClose 'HomeMusicGame' is close", p2: true);
 			return false;
 		}
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_HomeMusicGame, _1))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_HomeMusicGame, p1))
 		{
-			BaseMusicGameUITask.Log("CheckFunctionOpen 'HomeMusicGame' is not open", _1: true);
+			BaseMusicGameUITask.Log("CheckFunctionOpen 'HomeMusicGame' is not open", p2: true);
 			return false;
 		}
 		return true;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.MusicGame, _1: false);
-		return base.OnStart(_1, _1);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.MusicGame, p3: false);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
 	{
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.MusicGame, _1: true);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.MusicGame, p3: true);
 		base.OnStop();
 	}
 
 	protected override void OnPause()
 	{
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.MusicGame, _1: true);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.MusicGame, p3: true);
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.MusicGame, _1: false);
-		return base.OnResume(_1, _1);
+		Singleton<TimeScaleManager>.Instance.SetStaticTimeScaleEnable(ETimeScaleId.Global, ETimeScaleEnableId.MusicGame, p3: false);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override List<string> CollectAllDynamicResForLoad()
@@ -154,9 +154,9 @@ public class MusicGameUITask(string _1) : BaseMusicGameUITask(typeof(MusicGameUI
 		base.OnDevKeyUp();
 	}
 
-	public override void OnCardSelect(SpringMusicCardController _1, bool _1)
+	public override void OnCardSelect(SpringMusicCardController p1, bool p2)
 	{
-		base.OnCardSelect(_1, _1);
+		base.OnCardSelect(p1, p2);
 	}
 
 	public override void Quit()
@@ -174,36 +174,36 @@ public class MusicGameUITask(string _1) : BaseMusicGameUITask(typeof(MusicGameUI
 		return MissionType.MissionType_HomeMusicGame;
 	}
 
-	public override bool IsSongUnlock(int _1)
+	public override bool IsSongUnlock(int p1)
 	{
-		return MusicGameHelper.IsSongUnlock(_1);
+		return MusicGameHelper.IsSongUnlock(p1);
 	}
 
 	public override string GetTitleText()
 	{
-		return ConfigDataUtils._0024nGb(StringTableId.StringTableId_MusicGameTitle2);
+		return ConfigDataUtils._0024thb(StringTableId.StringTableId_MusicGameTitle2);
 	}
 
-	public override int GetEasySongHighestScore(MusicalSongType _1, out ConfigDataMusicalSongInfo _1)
+	public override int GetEasySongHighestScore(MusicalSongType p1, out ConfigDataMusicalSongInfo p2)
 	{
-		return MusicGameHelper.GetEasySongHighestScore(_1, out _1);
+		return MusicGameHelper.GetEasySongHighestScore(p1, out p2);
 	}
 
-	public override int GetHardSongHighestScore(MusicalSongType _1, out ConfigDataMusicalSongInfo _1)
+	public override int GetHardSongHighestScore(MusicalSongType p1, out ConfigDataMusicalSongInfo p2)
 	{
-		return MusicGameHelper.GetHardSongHighestScore(_1, out _1);
+		return MusicGameHelper.GetHardSongHighestScore(p1, out p2);
 	}
 
-	protected override bool CheckOnCardClick(SpringMusicCardController _1)
+	protected override bool CheckOnCardClick(SpringMusicCardController p1)
 	{
-		if (!CheckOpen(_1: true))
+		if (!CheckOpen(p1: true))
 		{
 			return false;
 		}
-		if (!IsSongUnlock(_1.m_songInfo.ID))
+		if (!IsSongUnlock(p1.m_songInfo.ID))
 		{
 			MusicGameHelper.ShowTip1();
-			BaseMusicGameUITask.Log($"曲目ID'{_1.m_songInfo.ID}'还未解锁");
+			BaseMusicGameUITask.Log($"曲目ID'{p1.m_songInfo.ID}'还未解锁");
 			return false;
 		}
 		return true;
@@ -216,16 +216,16 @@ public class MusicGameUITask(string _1) : BaseMusicGameUITask(typeof(MusicGameUI
 
 	public override void RefreshRedPoint()
 	{
-		bool flag = MusicGameHelper.HasHomeMusicGameAchievementRedPoint();
-		m_uiCtrl.m_achievementButtonRedPoint.SetActiveSafely(flag);
+		bool p = MusicGameHelper.HasHomeMusicGameAchievementRedPoint();
+		m_uiCtrl.m_achievementButtonRedPoint.SetActiveSafely(p);
 	}
 
-	public override void MarkRedPointsAsRead(List<int> _1)
+	public override void MarkRedPointsAsRead(List<int> p1)
 	{
-		MusicGameHelper.MarkHomeMusicGameUnlockAsRead(_1);
+		MusicGameHelper.MarkHomeMusicGameUnlockAsRead(p1);
 	}
 
-	public override void HandleCompleteNetTask(MusicalEvaluateType _1)
+	public override void HandleCompleteNetTask(MusicalEvaluateType p1)
 	{
 		HomeMusicGameCompleteNetTask homeMusicGameCompleteNetTask = new HomeMusicGameCompleteNetTask(new MusicGameSongPlayResult
 		{
@@ -233,7 +233,7 @@ public class MusicGameUITask(string _1) : BaseMusicGameUITask(typeof(MusicGameUI
 			Score = m_scoreMgr.Score,
 			BatterCount = m_scoreMgr.ComboSum,
 			BlowCount = m_scoreMgr.HitSum,
-			Evaluation = (int)_1
+			Evaluation = (int)p1
 		});
 		homeMusicGameCompleteNetTask.EventOnStop += (Task task) =>
 		{
@@ -249,7 +249,7 @@ public class MusicGameUITask(string _1) : BaseMusicGameUITask(typeof(MusicGameUI
 				Debug.Log("HomeMusicGameCompleteNetTask resultCode " + result);
 				if (result == 0)
 				{
-					OpenResultUI(m_scoreMgr.Score, _1, homeMusicGameCompleteNetTask2.ResponseBagItems);
+					OpenResultUI(m_scoreMgr.Score, p1, homeMusicGameCompleteNetTask2.ResponseBagItems);
 				}
 				else
 				{
@@ -261,7 +261,7 @@ public class MusicGameUITask(string _1) : BaseMusicGameUITask(typeof(MusicGameUI
 		homeMusicGameCompleteNetTask.Start();
 	}
 
-	public override void HandleGuideScript(GuideObjectBinder _1)
+	public override void HandleGuideScript(GuideObjectBinder p1)
 	{
 	}
 }

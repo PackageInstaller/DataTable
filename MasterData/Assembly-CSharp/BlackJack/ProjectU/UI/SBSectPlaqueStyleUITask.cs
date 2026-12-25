@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SBSectPlaqueStyleUITask(string _1) : UITask(typeof(SBSectPlaqueStyleUITask).Name)
+public class SBSectPlaqueStyleUITask(string p1) : UITask(typeof(SBSectPlaqueStyleUITask).Name)
 {
 	private SBSectPlaqueStyleUIController m_mainCtrl;
 
@@ -39,28 +39,28 @@ public class SBSectPlaqueStyleUITask(string _1) : UITask(typeof(SBSectPlaqueStyl
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SBSectPlaqueStyleUITask StartUITask(UIIntent _1)
+	public static SBSectPlaqueStyleUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SBSectPlaqueStyleUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as SBSectPlaqueStyleUITask;
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(SBSectPlaqueStyleUITask).Name);
+		return UIManager.Instance.StartUITask(p2, p2: true) as SBSectPlaqueStyleUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -100,22 +100,22 @@ public class SBSectPlaqueStyleUITask(string _1) : UITask(typeof(SBSectPlaqueStyl
 		m_mainCtrl.UpdatePanelInfo(flag);
 		if (flag)
 		{
-			m_mainCtrl.PlayEffectWithoutLockUI(_1: true);
+			m_mainCtrl.PlayEffectWithoutLockUI(p1: true);
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 
 	private void RegisterNetEvent()
@@ -126,24 +126,24 @@ public class SBSectPlaqueStyleUITask(string _1) : UITask(typeof(SBSectPlaqueStyl
 	{
 	}
 
-	private void OnChangeHall(int _1)
+	private void OnChangeHall(int p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		IEnumerable<int> source = projectUPlayerContext.GamePlayer._0024HDe();
-		if (_1 == projectUPlayerContext.GamePlayer._0024hDe())
+		IEnumerable<int> source = projectUPlayerContext.GamePlayer._0024qEe();
+		if (p1 == projectUPlayerContext.GamePlayer._0024PEe())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SBSectMsg1);
 			return;
 		}
-		if (!source.Contains(_1))
+		if (!source.Contains(p1))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_NotUnlocked);
 			return;
 		}
-		SBSectHomeStyleChangeNetWork sBSectHomeStyleChangeNetWork = new SBSectHomeStyleChangeNetWork(_1);
+		SBSectHomeStyleChangeNetWork sBSectHomeStyleChangeNetWork = new SBSectHomeStyleChangeNetWork(p1);
 		sBSectHomeStyleChangeNetWork.EventOnStop += (Task task) =>
 		{
 			SBSectHomeStyleChangeNetWork sBSectHomeStyleChangeNetWork2 = task as SBSectHomeStyleChangeNetWork;
@@ -159,24 +159,24 @@ public class SBSectPlaqueStyleUITask(string _1) : UITask(typeof(SBSectPlaqueStyl
 		sBSectHomeStyleChangeNetWork.Start();
 	}
 
-	private void OnChangePlaque(int _1)
+	private void OnChangePlaque(int p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		IEnumerable<int> source = projectUPlayerContext.GamePlayer._0024IDe();
-		if (_1 == projectUPlayerContext.GamePlayer._0024iDe())
+		IEnumerable<int> source = projectUPlayerContext.GamePlayer._0024rEe();
+		if (p1 == projectUPlayerContext.GamePlayer._0024QEe())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SBSectMsg1);
 			return;
 		}
-		if (!source.Contains(_1))
+		if (!source.Contains(p1))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_NotUnlocked);
 			return;
 		}
-		SBSectPlaqueStyleChangeNetWork sBSectPlaqueStyleChangeNetWork = new SBSectPlaqueStyleChangeNetWork(_1);
+		SBSectPlaqueStyleChangeNetWork sBSectPlaqueStyleChangeNetWork = new SBSectPlaqueStyleChangeNetWork(p1);
 		sBSectPlaqueStyleChangeNetWork.EventOnStop += (Task task) =>
 		{
 			SBSectPlaqueStyleChangeNetWork sBSectPlaqueStyleChangeNetWork2 = task as SBSectPlaqueStyleChangeNetWork;

@@ -60,41 +60,41 @@ public class GuildBattleStageSubItemController : MonoBehaviour
 		transform.Find("CharImage/CharImage (1)").GetComponent<ButtonEx>().OnClick.AddListener(OnPlayerItemBtnClick);
 	}
 
-	public void UpdateView(int _1, GuildBattleStageRecordGuildInfo _1, Action<string> _1)
+	public void UpdateView(int p1, GuildBattleStageRecordGuildInfo p2, Action<string> p3)
 	{
-		m_eventOnPlayerItemClick = _1;
-		m_info = _1;
+		m_eventOnPlayerItemClick = p3;
+		m_info = p2;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 != null && _1.Chairman != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
+		if (p2 != null && p2.Chairman != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null)
 		{
-			IGuild guild = projectUPlayerContext.GamePlayer._0024mxd();
-			UIUtility.SetPlayerHeadIcon(_1.Chairman.HeadIcon, m_head, m_rarity, m_headFrame);
-			m_leveTxt.text = _1.Chairman.Level.ToString();
-			m_playerNameTxt.text = _1.GuildName;
-			int num = ((_1.Distance > _1.LastDistance) ? (_1.Distance - _1.LastDistance) : 0);
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildBattleStageReachTargetHint);
-			m_distanceTxt.text = ((_1.LastDistance >= GuildBattleMainUIUtil.GetBattleGroupMaxScore()) ? text : ("+" + num));
-			m_scoreTxt.text = _1.Score.ToString();
-			string text2 = ((_1 < 1) ? "None" : "Other");
-			switch (_1)
+			IGuild guild = projectUPlayerContext.GamePlayer._0024oyd();
+			UIUtility.SetPlayerHeadIcon(p2.Chairman.HeadIcon, m_head, m_rarity, m_headFrame);
+			m_leveTxt.text = p2.Chairman.Level.ToString();
+			m_playerNameTxt.text = p2.GuildName;
+			int num = ((p2.Distance > p2.LastDistance) ? (p2.Distance - p2.LastDistance) : 0);
+			string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildBattleStageReachTargetHint);
+			m_distanceTxt.text = ((p2.LastDistance >= GuildBattleMainUIUtil.GetBattleGroupMaxScore()) ? text : ("+" + num));
+			m_scoreTxt.text = p2.Score.ToString();
+			string p4 = ((p1 < 1) ? "None" : "Other");
+			switch (p1)
 			{
 			case 1:
-				text2 = "First";
+				p4 = "First";
 				break;
 			case 2:
-				text2 = "Second";
+				p4 = "Second";
 				break;
 			case 3:
-				text2 = "Third";
+				p4 = "Third";
 				break;
 			}
-			m_numberState.SetToUIStateExtra(text2);
+			m_numberState.SetToUIStateExtra(p4);
 			m_stateCtrl.SetToUIStateExtra((transform.GetSiblingIndex() % 2 == 1) ? "White" : "Normal");
-			if (guild != null && guild._0024wAC() == _1.GuildId)
+			if (guild != null && guild._0024rBC() == p2.GuildId)
 			{
 				m_stateCtrl.SetToUIStateExtra("Orange");
 			}
-			m_rankTxt.text = _1.ToString();
+			m_rankTxt.text = p1.ToString();
 		}
 	}
 

@@ -49,23 +49,23 @@ public class FengShenTrainAssistantListItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		m_id = _1;
-		ConfigDataFengShenEffectGroupInfo configDataFengShenEffectGroupInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectGroupInfo(_1);
+		m_id = p1;
+		ConfigDataFengShenEffectGroupInfo configDataFengShenEffectGroupInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectGroupInfo(p1);
 		m_titleText.SetTextSafely(configDataFengShenEffectGroupInfo.EffectName);
 		m_descText.SetTextSafely(configDataFengShenEffectGroupInfo.EffectDesc);
-		m_timeRoot.SetActiveSafely(_1: false);
-		m_icon.sprite = UIUtility.GetHeadIconWithSkin(_1);
+		m_timeRoot.SetActiveSafely(p2: false);
+		m_icon.sprite = UIUtility.GetHeadIconWithSkin(p2);
 		if (m_assistantQualityImage != null)
 		{
 			UIUtility.SetRareImg(m_assistantQualityImage, configDataFengShenEffectGroupInfo.Rarity);
 		}
 	}
 
-	public void SetSelect(int _1)
+	public void SetSelect(int p1)
 	{
-		m_selectObj.SetActiveSafely(m_id == _1);
+		m_selectObj.SetActiveSafely(m_id == p1);
 	}
 
 	private void OnButtonClick()

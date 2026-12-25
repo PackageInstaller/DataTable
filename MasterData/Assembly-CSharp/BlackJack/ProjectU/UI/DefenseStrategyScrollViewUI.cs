@@ -37,20 +37,20 @@ public class DefenseStrategyScrollViewUI : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_strategyItems.Setup(m_strategyItem.gameObject, m_contect);
-		m_strategyItem.SetActiveSafely(_1: false);
+		m_strategyItem.SetActiveSafely(p2: false);
 	}
 
-	public void Init(Action<DefenseStrategyItemUICtrl> _1, bool _1, int _1)
+	public void Init(Action<DefenseStrategyItemUICtrl> p1, bool p2, int p3)
 	{
-		EventOnStrategyItemSelect = _1;
-		m_isReadOnly = _1;
+		EventOnStrategyItemSelect = p1;
+		m_isReadOnly = p2;
 		m_scrollRect.ScrollToTop();
-		if (m_cityLevelInfoId == _1)
+		if (m_cityLevelInfoId == p3)
 		{
 			return;
 		}
-		m_cityLevelInfoId = _1;
-		m_cityLevelInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectCityLevelInfo(_1);
+		m_cityLevelInfoId = p3;
+		m_cityLevelInfo = ConfigDataLoader.Instance.GetConfigDataSelfBuildSectCityLevelInfo(p3);
 		if (m_cityId == m_cityLevelInfo.CityId)
 		{
 			return;
@@ -72,17 +72,17 @@ public class DefenseStrategyScrollViewUI : UIControllerBase
 		}
 	}
 
-	public void RefreshUI(int _1)
+	public void RefreshUI(int p1)
 	{
 		m_strategyItems.Deactive();
 		foreach (DefenseStrategyItemInfo strategy in m_strategyList)
 		{
-			if (_1 <= 0 && strategy.m_isUnlock)
+			if (p1 <= 0 && strategy.m_isUnlock)
 			{
-				_1 = strategy.m_strategyId;
+				p1 = strategy.m_strategyId;
 			}
-			DefenseStrategyItemUICtrl itemUI = m_strategyItems.Allocate(out var _2);
-			if (_2)
+			DefenseStrategyItemUICtrl itemUI = m_strategyItems.Allocate(out var p2);
+			if (p2)
 			{
 				itemUI.m_btn.AddClickListener(() =>
 				{
@@ -92,7 +92,7 @@ public class DefenseStrategyScrollViewUI : UIControllerBase
 					}
 				});
 			}
-			itemUI.ShowItem(m_isReadOnly, strategy, strategy.m_unlockLevel <= m_cityLevelInfo.Level, strategy.m_strategyId == _1);
+			itemUI.ShowItem(m_isReadOnly, strategy, strategy.m_unlockLevel <= m_cityLevelInfo.Level, strategy.m_strategyId == p1);
 		}
 	}
 }

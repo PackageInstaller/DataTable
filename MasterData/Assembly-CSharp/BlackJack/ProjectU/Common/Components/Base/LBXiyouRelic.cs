@@ -8,34 +8,34 @@ public class LBXiyouRelic
 
 	protected IXiyouGameEnv m_env;
 
-	public LBXiyouRelic(XiyouRelicInfo _1, IXiyouGameEnv _1)
+	public LBXiyouRelic(XiyouRelicInfo p1, IXiyouGameEnv p2)
 	{
-		m_info = _1;
-		m_env = _1;
+		m_info = p1;
+		m_env = p2;
 	}
 
-	protected void _0024irc()
+	protected void _0024csc()
 	{
-		m_env._0024Yqe(m_info);
+		m_env._0024NRe(m_info);
 	}
 
-	public ConfigDataXiyouRelicsInfo _0024Irc()
+	public ConfigDataXiyouRelicsInfo _0024Csc()
 	{
-		return m_info._0024Rnb();
+		return m_info._0024XNb();
 	}
 
-	public int _0024jrc()
+	public int _0024dsc()
 	{
 		return m_info.m_id;
 	}
 
-	public ulong _0024Jrc()
+	public ulong _0024Dsc()
 	{
 		return m_info.m_insId;
 	}
 
-	public XiyouRelicsFuncType _0024krc()
+	public XiyouRelicsFuncType _0024esc()
 	{
-		return m_info._0024snb();
+		return m_info._0024yNb();
 	}
 }

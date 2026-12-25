@@ -31,14 +31,14 @@ public class AbyssChallengeLevelPassIconInfo : UIControllerBase
 		m_passHeroIconBtn.AddClickListener(OnPassHeroIconClick);
 	}
 
-	public void SetItemInfo(int _1)
+	public void SetItemInfo(int p1)
 	{
-		m_charId = _1;
-		if (_1 >= 0)
+		m_charId = p1;
+		if (p1 >= 0)
 		{
 			m_mainState.SetToUIStateExtra("CharImage");
-			UIUtility.SetHeadIcon(m_heroImg, _1);
-			UIUtility.SetCircleRarityImg((int)UIUtility.GetItemRarity(_1, ItemType.ItemType_Character), m_rarityImg);
+			UIUtility.SetHeadIcon(m_heroImg, p1);
+			UIUtility.SetCircleRarityImg((int)UIUtility.GetItemRarity(p1, ItemType.ItemType_Character), m_rarityImg);
 		}
 		else
 		{

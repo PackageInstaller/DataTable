@@ -7,7 +7,7 @@ using BlackJack.ProjectU.PlayerContext;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XiYouRogueDifficultUITask(string _1) : UITask(typeof(XiYouRogueDifficultUITask).Name)
+public class XiYouRogueDifficultUITask(string p1) : UITask(typeof(XiYouRogueDifficultUITask).Name)
 {
 	private bool m_isInterable;
 
@@ -38,29 +38,29 @@ public class XiYouRogueDifficultUITask(string _1) : UITask(typeof(XiYouRogueDiff
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static XiYouRogueDifficultUITask StartUITask(UIIntent _1, Action<bool> _1 = null)
+	public static XiYouRogueDifficultUITask StartUITask(UIIntent p1, Action<bool> p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(XiYouRogueDifficultUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as XiYouRogueDifficultUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(XiYouRogueDifficultUITask).Name);
+		return UIManager.Instance.StartUITask(p3, p2: true, p3: false, null, p2) as XiYouRogueDifficultUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -92,34 +92,34 @@ public class XiYouRogueDifficultUITask(string _1) : UITask(typeof(XiYouRogueDiff
 		m_mainCtrl.UpdatePanelInfo(flag, m_isInterable);
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		if (m_isInterable)
 		{
 			XiYouRogueEnterUIUtil.SetRedpointMaxDifficult(XiYouRogueEnterUIUtil.MaxUnlockDifficultID);
 		}
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnHintButtonClick(UIControllerBase _1)
+	private void OnHintButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Xiyou);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 		if (GameStaticVar.gamePlayer != null)
 		{
-			XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
+			XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024nbe();
 			m_isInterable = xiyouGameInfo == null;
 		}
 	}

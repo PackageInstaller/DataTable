@@ -10,9 +10,9 @@ public class RiftBattleLevelInfo
 
 	public int m_challengeNums;
 
-	public RiftBattleLevelInfo(int _1)
+	public RiftBattleLevelInfo(int p1)
 	{
-		m_sectionId = _1;
+		m_sectionId = p1;
 		m_challengeNums = 0;
 		m_grade = RiftSectionGradeType.RiftSectionGradeType_None;
 	}

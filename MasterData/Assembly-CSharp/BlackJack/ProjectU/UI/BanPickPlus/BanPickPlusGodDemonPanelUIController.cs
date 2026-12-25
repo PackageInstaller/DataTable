@@ -54,55 +54,55 @@ public class BanPickPlusGodDemonPanelUIController : UIControllerBase
 		m_foldBtn.AddClickListener(OnFoldBtnClick);
 	}
 
-	public void FillInfo(UTuple<ActorSign, ActorSign> _1, UTuple<ActorSign, ActorSign> _1)
+	public void FillInfo(UTuple<ActorSign, ActorSign> p1, UTuple<ActorSign, ActorSign> p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			m_selfLinkState.SetToUIStateExtra("None");
 		}
 		else
 		{
-			if (_1.Item1 == ActorSign.ActorSign_Unknow)
+			if (p1.Item1 == ActorSign.ActorSign_Unknow)
 			{
 				m_selfGodPropertyState.SetToUIStateExtra("Empty");
 			}
 			else
 			{
-				m_selfGodPropertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(_1.Item1));
+				m_selfGodPropertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(p1.Item1));
 				m_selfGodPropertyState.SetToUIStateExtra("Normal");
 			}
-			if (_1.Item2 == ActorSign.ActorSign_Unknow)
+			if (p1.Item2 == ActorSign.ActorSign_Unknow)
 			{
 				m_selfDemonPropertyState.SetToUIStateExtra("Empty");
 			}
 			else
 			{
-				m_selfDemonPropertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(_1.Item2));
+				m_selfDemonPropertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(p1.Item2));
 				m_selfDemonPropertyState.SetToUIStateExtra("Normal");
 			}
 			m_selfLinkState.SetToUIStateExtra("Normal");
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			m_enemyLinkState.SetToUIStateExtra("None");
 			return;
 		}
-		if (_1.Item1 == ActorSign.ActorSign_Unknow)
+		if (p2.Item1 == ActorSign.ActorSign_Unknow)
 		{
 			m_enemyGodPropertyState.SetToUIStateExtra("Empty");
 		}
 		else
 		{
-			m_enemyGodPropertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(_1.Item1));
+			m_enemyGodPropertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(p2.Item1));
 			m_enemyGodPropertyState.SetToUIStateExtra("Normal");
 		}
-		if (_1.Item2 == ActorSign.ActorSign_Unknow)
+		if (p2.Item2 == ActorSign.ActorSign_Unknow)
 		{
 			m_enemyDemonPropertyState.SetToUIStateExtra("Empty");
 		}
 		else
 		{
-			m_enemyDemonPropertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(_1.Item2));
+			m_enemyDemonPropertyIcon.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertySignPath(p2.Item2));
 			m_enemyDemonPropertyState.SetToUIStateExtra("Normal");
 		}
 		m_enemyLinkState.SetToUIStateExtra("Normal");

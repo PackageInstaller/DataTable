@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class AppointMainUITask(string _1) : UITask(typeof(AppointMainUITask).Name)
+public class AppointMainUITask(string p1) : UITask(typeof(AppointMainUITask).Name)
 {
 	private AppointMainUIController m_mainCtrl;
 
@@ -37,22 +37,22 @@ public class AppointMainUITask(string _1) : UITask(typeof(AppointMainUITask).Nam
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static AppointMainUITask StartUITask(UIIntent _1, Action _1 = null)
+	public static AppointMainUITask StartUITask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(AppointMainUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as AppointMainUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(AppointMainUITask).Name);
+		return UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) as AppointMainUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -81,11 +81,11 @@ public class AppointMainUITask(string _1) : UITask(typeof(AppointMainUITask).Nam
 		m_playerContext.EventOnAppointCompleteNtf += PlayerContextOnEventOnAppointCompleteNtf;
 	}
 
-	private void MainCtrlOnEventOnGoToAction(ConfigDataAppointInfo _1)
+	private void MainCtrlOnEventOnGoToAction(ConfigDataAppointInfo p1)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			AppointUnitInfo appointUnitInfo = AppointUtils.GetAppointUnitInfo(_1);
+			AppointUnitInfo appointUnitInfo = AppointUtils.GetAppointUnitInfo(p1);
 			AppointInfoTask.StartUITask(m_currIntent, appointUnitInfo, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(AppointInfoTask));
@@ -94,7 +94,7 @@ public class AppointMainUITask(string _1) : UITask(typeof(AppointMainUITask).Nam
 		});
 	}
 
-	private void PlayerContextOnEventOnAppointCompleteNtf(AppointCompleteInfo _1)
+	private void PlayerContextOnEventOnAppointCompleteNtf(AppointCompleteInfo p1)
 	{
 		if (State == TaskState.Running)
 		{
@@ -115,15 +115,15 @@ public class AppointMainUITask(string _1) : UITask(typeof(AppointMainUITask).Nam
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdatePanel();
 		AppointUtils.UpdateRedPoint();
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			if (m_currIntent is UIIntentReturnable { PrevTaskIntent: not null })
@@ -133,8 +133,8 @@ public class AppointMainUITask(string _1) : UITask(typeof(AppointMainUITask).Nam
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
+		_ = p1 is UIIntentCustom;
 	}
 }

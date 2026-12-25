@@ -36,22 +36,22 @@ public class ArenaKnockoutsReplayItemUIController : UIControllerBase
 		m_replayButton.OnClick.RemoveAllListeners();
 		m_replayButton.OnClick.AddListener(() =>
 		{
-			Singleton<EventManager>.Instance._0024VNb(EventID.ArenaKnockouts_WatchBattleReplay, m_reportId);
+			Singleton<EventManager>.Instance._0024BOb(EventID.ArenaKnockouts_WatchBattleReplay, m_reportId);
 		});
 	}
 
-	public void SetInfo(int _1, int _1, string _1, ulong _1, long _1)
+	public void SetInfo(int p1, int p2, string p3, ulong p4, long p5)
 	{
-		string arg = _1 switch
+		string arg = p1 switch
 		{
 			1 => StringTableId.StringTableId_PeakArenaReplayRound1.GetString(), 
 			2 => StringTableId.StringTableId_PeakArenaReplayRound2.GetString(), 
 			_ => StringTableId.StringTableId_PeakArenaReplayRound3.GetString(), 
 		};
 		m_roundText.text = string.Format(StringTableId.StringTableId_PeakArenaReplayString.GetString(), arg);
-		m_levelText.text = _1.ToString();
-		m_nameText.text = _1;
-		m_heroHeadImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadSmallIconNameByHeadIcon(_1));
-		m_reportId = _1;
+		m_levelText.text = p2.ToString();
+		m_nameText.text = p3;
+		m_heroHeadImage.sprite = AssetUtility.GetSprite(UIUtility.GetHeadSmallIconNameByHeadIcon(p5));
+		m_reportId = p4;
 	}
 }

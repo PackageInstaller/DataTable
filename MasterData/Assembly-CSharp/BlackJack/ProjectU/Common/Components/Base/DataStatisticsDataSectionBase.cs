@@ -16,7 +16,7 @@ public class DataStatisticsDataSectionBase : DataSection
 
 	public Dictionary<int, Dictionary<CharStatisticalDataType, Dictionary<int, long>>> m_characterKeyValueData = new Dictionary<int, Dictionary<CharStatisticalDataType, Dictionary<int, long>>>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_DataStatistics;
 	}

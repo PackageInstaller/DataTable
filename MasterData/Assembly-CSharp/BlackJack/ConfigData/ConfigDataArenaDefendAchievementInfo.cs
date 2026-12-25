@@ -128,7 +128,7 @@ public sealed class ConfigDataArenaDefendAchievementInfo : IMessage<ConfigDataAr
 		}
 	}
 
-	public string Title => ConfigDataUtils._0024MGb(TitleStrKey);
+	public string Title => ConfigDataUtils._0024Shb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescriptionStrKey
@@ -143,7 +143,7 @@ public sealed class ConfigDataArenaDefendAchievementInfo : IMessage<ConfigDataAr
 		}
 	}
 
-	public string Description => ConfigDataUtils._0024MGb(DescriptionStrKey);
+	public string Description => ConfigDataUtils._0024Shb(DescriptionStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataArenaDefendAchievementInfo()
@@ -151,17 +151,17 @@ public sealed class ConfigDataArenaDefendAchievementInfo : IMessage<ConfigDataAr
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataArenaDefendAchievementInfo(ConfigDataArenaDefendAchievementInfo _1)
+	public ConfigDataArenaDefendAchievementInfo(ConfigDataArenaDefendAchievementInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BattleId_ = _1.BattleId_;
-		DefendSuccessTimes_ = _1.DefendSuccessTimes_;
-		Reward_ = _1.Reward_;
-		Next_ = _1.Next_;
-		TitleStrKey_ = _1.TitleStrKey_;
-		DescriptionStrKey_ = _1.DescriptionStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BattleId_ = p1.BattleId_;
+		DefendSuccessTimes_ = p1.DefendSuccessTimes_;
+		Reward_ = p1.Reward_;
+		Next_ = p1.Next_;
+		TitleStrKey_ = p1.TitleStrKey_;
+		DescriptionStrKey_ = p1.DescriptionStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -171,51 +171,51 @@ public sealed class ConfigDataArenaDefendAchievementInfo : IMessage<ConfigDataAr
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataArenaDefendAchievementInfo);
+		return Equals(p1 as ConfigDataArenaDefendAchievementInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataArenaDefendAchievementInfo _1)
+	public bool Equals(ConfigDataArenaDefendAchievementInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BattleId != _1.BattleId)
+		if (BattleId != p1.BattleId)
 		{
 			return false;
 		}
-		if (DefendSuccessTimes != _1.DefendSuccessTimes)
+		if (DefendSuccessTimes != p1.DefendSuccessTimes)
 		{
 			return false;
 		}
-		if (Reward != _1.Reward)
+		if (Reward != p1.Reward)
 		{
 			return false;
 		}
-		if (Next != _1.Next)
+		if (Next != p1.Next)
 		{
 			return false;
 		}
-		if (TitleStrKey != _1.TitleStrKey)
+		if (TitleStrKey != p1.TitleStrKey)
 		{
 			return false;
 		}
-		if (DescriptionStrKey != _1.DescriptionStrKey)
+		if (DescriptionStrKey != p1.DescriptionStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -264,46 +264,46 @@ public sealed class ConfigDataArenaDefendAchievementInfo : IMessage<ConfigDataAr
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BattleId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleId);
 		}
 		if (DefendSuccessTimes != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(DefendSuccessTimes);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(DefendSuccessTimes);
 		}
 		if (Reward != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Reward);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Reward);
 		}
 		if (Next != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Next);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Next);
 		}
 		if (TitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(TitleStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(TitleStrKey);
 		}
 		if (DescriptionStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(DescriptionStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(DescriptionStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -347,73 +347,73 @@ public sealed class ConfigDataArenaDefendAchievementInfo : IMessage<ConfigDataAr
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataArenaDefendAchievementInfo _1)
+	public void MergeFrom(ConfigDataArenaDefendAchievementInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.BattleId != 0)
+			if (p1.BattleId != 0)
 			{
-				BattleId = _1.BattleId;
+				BattleId = p1.BattleId;
 			}
-			if (_1.DefendSuccessTimes != 0)
+			if (p1.DefendSuccessTimes != 0)
 			{
-				DefendSuccessTimes = _1.DefendSuccessTimes;
+				DefendSuccessTimes = p1.DefendSuccessTimes;
 			}
-			if (_1.Reward != 0)
+			if (p1.Reward != 0)
 			{
-				Reward = _1.Reward;
+				Reward = p1.Reward;
 			}
-			if (_1.Next != 0)
+			if (p1.Next != 0)
 			{
-				Next = _1.Next;
+				Next = p1.Next;
 			}
-			if (_1.TitleStrKey.Length != 0)
+			if (p1.TitleStrKey.Length != 0)
 			{
-				TitleStrKey = _1.TitleStrKey;
+				TitleStrKey = p1.TitleStrKey;
 			}
-			if (_1.DescriptionStrKey.Length != 0)
+			if (p1.DescriptionStrKey.Length != 0)
 			{
-				DescriptionStrKey = _1.DescriptionStrKey;
+				DescriptionStrKey = p1.DescriptionStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BattleId = _1.ReadInt32();
+				BattleId = p1.ReadInt32();
 				break;
 			case 32u:
-				DefendSuccessTimes = _1.ReadInt32();
+				DefendSuccessTimes = p1.ReadInt32();
 				break;
 			case 40u:
-				Reward = _1.ReadInt32();
+				Reward = p1.ReadInt32();
 				break;
 			case 48u:
-				Next = _1.ReadInt32();
+				Next = p1.ReadInt32();
 				break;
 			case 58u:
-				TitleStrKey = string.Intern(_1.ReadString());
+				TitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				DescriptionStrKey = string.Intern(_1.ReadString());
+				DescriptionStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

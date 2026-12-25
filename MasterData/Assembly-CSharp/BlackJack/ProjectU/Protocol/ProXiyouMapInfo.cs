@@ -46,12 +46,12 @@ public sealed class ProXiyouMapInfo : IMessage<ProXiyouMapInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public ProXiyouMapInfo(ProXiyouMapInfo _1)
+	public ProXiyouMapInfo(ProXiyouMapInfo p1)
 		: this()
 	{
-		LinkInfoList_ = _1.LinkInfoList_.Clone();
-		WayPointGroupConfIdList_ = _1.WayPointGroupConfIdList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LinkInfoList_ = p1.LinkInfoList_.Clone();
+		WayPointGroupConfIdList_ = p1.WayPointGroupConfIdList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -61,31 +61,31 @@ public sealed class ProXiyouMapInfo : IMessage<ProXiyouMapInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProXiyouMapInfo);
+		return Equals(p1 as ProXiyouMapInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProXiyouMapInfo _1)
+	public bool Equals(ProXiyouMapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!LinkInfoList_.Equals(_1.LinkInfoList_))
+		if (!LinkInfoList_.Equals(p1.LinkInfoList_))
 		{
 			return false;
 		}
-		if (!WayPointGroupConfIdList_.Equals(_1.WayPointGroupConfIdList_))
+		if (!WayPointGroupConfIdList_.Equals(p1.WayPointGroupConfIdList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -108,13 +108,13 @@ public sealed class ProXiyouMapInfo : IMessage<ProXiyouMapInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		LinkInfoList_.WriteTo(_1, _repeated_LinkInfoList_codec);
-		WayPointGroupConfIdList_.WriteTo(_1, _repeated_WayPointGroupConfIdList_codec);
+		LinkInfoList_.WriteTo(p1, _repeated_LinkInfoList_codec);
+		WayPointGroupConfIdList_.WriteTo(p1, _repeated_WayPointGroupConfIdList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,32 +132,32 @@ public sealed class ProXiyouMapInfo : IMessage<ProXiyouMapInfo>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProXiyouMapInfo _1)
+	public void MergeFrom(ProXiyouMapInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			LinkInfoList_.Add(_1.LinkInfoList_);
-			WayPointGroupConfIdList_.Add(_1.WayPointGroupConfIdList_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			LinkInfoList_.Add(p1.LinkInfoList_);
+			WayPointGroupConfIdList_.Add(p1.WayPointGroupConfIdList_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				LinkInfoList_.AddEntriesFrom(_1, _repeated_LinkInfoList_codec);
+				LinkInfoList_.AddEntriesFrom(p1, _repeated_LinkInfoList_codec);
 				break;
 			case 18u:
-				WayPointGroupConfIdList_.AddEntriesFrom(_1, _repeated_WayPointGroupConfIdList_codec);
+				WayPointGroupConfIdList_.AddEntriesFrom(p1, _repeated_WayPointGroupConfIdList_codec);
 				break;
 			}
 		}

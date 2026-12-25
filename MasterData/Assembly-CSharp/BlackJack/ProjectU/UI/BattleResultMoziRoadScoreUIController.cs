@@ -62,9 +62,9 @@ public class BattleResultMoziRoadScoreUIController : BattleResultProcessUIContro
 		End();
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
-		ConfigDataMoziBossInfo configDataMoziBossInfo = ConfigDataLoader.Instance.GetConfigDataMoziBossInfo(_1.moziBossInfoId);
+		ConfigDataMoziBossInfo configDataMoziBossInfo = ConfigDataLoader.Instance.GetConfigDataMoziBossInfo(p1.moziBossInfoId);
 		ConfigDataMoziContent configDataMoziContent = ConfigDataLoader.Instance.GetConfigDataMoziContent(MoziRoadUITask.s_moziContentId);
 		if (configDataMoziBossInfo == null)
 		{
@@ -72,14 +72,14 @@ public class BattleResultMoziRoadScoreUIController : BattleResultProcessUIContro
 			return;
 		}
 		m_canStart = true;
-		m_collection = _1;
+		m_collection = p1;
 		m_memberCountText.text = GetFormationCount().ToString();
 		m_turnCountText.text = GetTurnCount().ToString();
 		m_stepCountText.text = GetStepCount().ToString();
 		m_aliveCountText.text = GetAliveCount().ToString();
-		m_finalScoreText.text = _1.finalScore.ToString();
-		m_coreTitleText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziScoreboardCoreName), ConfigDataUtils._0024MGb(configDataMoziContent.CoreTitleStrKey));
-		m_skillTitleText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziScoreboardPartName), ConfigDataUtils._0024MGb(configDataMoziContent.SkillTitleStrKey));
+		m_finalScoreText.text = p1.finalScore.ToString();
+		m_coreTitleText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MoziScoreboardCoreName), ConfigDataUtils._0024Shb(configDataMoziContent.CoreTitleStrKey));
+		m_skillTitleText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MoziScoreboardPartName), ConfigDataUtils._0024Shb(configDataMoziContent.SkillTitleStrKey));
 		m_coreItemCtrl.UpdateCoreView(configDataMoziBossInfo.Core);
 		m_unitItemPool.ReleaseAll();
 		int[] array = new int[3] { configDataMoziBossInfo.Unit1, configDataMoziBossInfo.Unit2, configDataMoziBossInfo.Unit3 };
@@ -96,7 +96,7 @@ public class BattleResultMoziRoadScoreUIController : BattleResultProcessUIContro
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024iDd();
 				if (battleResultStatInfo != null)
 				{
 					return battleResultStatInfo.m_battleTurnCount;
@@ -113,7 +113,7 @@ public class BattleResultMoziRoadScoreUIController : BattleResultProcessUIContro
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024iDd();
 				if (battleResultStatInfo != null)
 				{
 					return battleResultStatInfo.m_actionCount;
@@ -130,7 +130,7 @@ public class BattleResultMoziRoadScoreUIController : BattleResultProcessUIContro
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024iDd();
 				if (battleResultStatInfo != null)
 				{
 					return battleResultStatInfo.m_deadAttackerCharIds.Count;
@@ -147,10 +147,10 @@ public class BattleResultMoziRoadScoreUIController : BattleResultProcessUIContro
 			BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 			if (mainBattle != null)
 			{
-				BattleResultStatInfo battleResultStatInfo = mainBattle._0024gCd();
+				BattleResultStatInfo battleResultStatInfo = mainBattle._0024iDd();
 				if (battleResultStatInfo != null)
 				{
-					return battleResultStatInfo._0024mEb(BattleStaticVar.hostUserId);
+					return battleResultStatInfo._0024sfb(BattleStaticVar.hostUserId);
 				}
 			}
 		}
@@ -167,9 +167,9 @@ public class BattleResultMoziRoadScoreUIController : BattleResultProcessUIContro
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 	}
 
-	private void OnUnitItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnUnitItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		BattleResultMoziItemIconUIController battleResultMoziItemIconUIController = GameObjectUtility.AddControllerToGameObject<BattleResultMoziItemIconUIController>(_1.obj);
-		_1.AddComponent(battleResultMoziItemIconUIController);
+		BattleResultMoziItemIconUIController p2 = GameObjectUtility.AddControllerToGameObject<BattleResultMoziItemIconUIController>(p1.obj);
+		p1.AddComponent(p2);
 	}
 }

@@ -112,15 +112,15 @@ public sealed class ProBattleActorSnapshotStatistics : IMessage<ProBattleActorSn
 	}
 
 	[DebuggerNonUserCode]
-	public ProBattleActorSnapshotStatistics(ProBattleActorSnapshotStatistics _1)
+	public ProBattleActorSnapshotStatistics(ProBattleActorSnapshotStatistics p1)
 		: this()
 	{
-		CharId_ = _1.CharId_;
-		ActorId_ = _1.ActorId_;
-		Hp_ = _1.Hp_;
-		Shield_ = _1.Shield_;
-		Location_ = _1.Location_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharId_ = p1.CharId_;
+		ActorId_ = p1.ActorId_;
+		Hp_ = p1.Hp_;
+		Shield_ = p1.Shield_;
+		Location_ = p1.Location_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ProBattleActorSnapshotStatistics : IMessage<ProBattleActorSn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBattleActorSnapshotStatistics);
+		return Equals(p1 as ProBattleActorSnapshotStatistics);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBattleActorSnapshotStatistics _1)
+	public bool Equals(ProBattleActorSnapshotStatistics p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (ActorId != _1.ActorId)
+		if (ActorId != p1.ActorId)
 		{
 			return false;
 		}
-		if (Hp != _1.Hp)
+		if (Hp != p1.Hp)
 		{
 			return false;
 		}
-		if (Shield != _1.Shield)
+		if (Shield != p1.Shield)
 		{
 			return false;
 		}
-		if (Location != _1.Location)
+		if (Location != p1.Location)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ProBattleActorSnapshotStatistics : IMessage<ProBattleActorSn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharId);
 		}
 		if (ActorId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ActorId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ActorId);
 		}
 		if (Hp != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Hp);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Hp);
 		}
 		if (Shield != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Shield);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Shield);
 		}
 		if (Location != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Location);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Location);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ProBattleActorSnapshotStatistics : IMessage<ProBattleActorSn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBattleActorSnapshotStatistics _1)
+	public void MergeFrom(ProBattleActorSnapshotStatistics p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.ActorId != 0)
+			if (p1.ActorId != 0)
 			{
-				ActorId = _1.ActorId;
+				ActorId = p1.ActorId;
 			}
-			if (_1.Hp != 0)
+			if (p1.Hp != 0)
 			{
-				Hp = _1.Hp;
+				Hp = p1.Hp;
 			}
-			if (_1.Shield != 0)
+			if (p1.Shield != 0)
 			{
-				Shield = _1.Shield;
+				Shield = p1.Shield;
 			}
-			if (_1.Location != 0)
+			if (p1.Location != 0)
 			{
-				Location = _1.Location;
+				Location = p1.Location;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 16u:
-				ActorId = _1.ReadInt32();
+				ActorId = p1.ReadInt32();
 				break;
 			case 24u:
-				Hp = _1.ReadInt32();
+				Hp = p1.ReadInt32();
 				break;
 			case 32u:
-				Shield = _1.ReadInt32();
+				Shield = p1.ReadInt32();
 				break;
 			case 40u:
-				Location = _1.ReadInt32();
+				Location = p1.ReadInt32();
 				break;
 			}
 		}

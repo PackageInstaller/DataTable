@@ -12,16 +12,16 @@ public class CombatUIPerformProcessClip : ProcessClip
 
 	public override bool canStart => !isInstant;
 
-	public static CombatUIPerformProcessClip Create(ActionProcess _1, bool _1 = true)
+	public static CombatUIPerformProcessClip Create(ActionProcess p1, bool p2 = true)
 	{
 		CombatUIPerformProcessClip combatUIPerformProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<CombatUIPerformProcessClip>();
-		combatUIPerformProcessClip.actionProcess = _1;
-		combatUIPerformProcessClip.needWaitEnd = _1;
+		combatUIPerformProcessClip.actionProcess = p1;
+		combatUIPerformProcessClip.needWaitEnd = p2;
 		return combatUIPerformProcessClip;
 	}
 
 	protected override void OnStartClip()
 	{
-		Singleton<EventManager>.Instance._0024wNb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcess, End);
+		Singleton<EventManager>.Instance._0024cOb<ActionProcess, Action>(EventID.CombatUIShowDetail, actionProcess, End);
 	}
 }

@@ -18,16 +18,16 @@ public class OPATYiJianLuNewChapterUIController : OPATPanelBaseUIController
 		m_paneCtrl.EventOnMissionItemClick += OnMissionItemClick;
 	}
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
-		m_paneCtrl.UpdatePanel(_1);
+		base.UpdateInfo(p1);
+		m_paneCtrl.UpdatePanel(p1);
 	}
 
 	private void OnGoToBtnClick()
 	{
 		ILBOperationalActivityBase activityInfo = ActivityInfo;
-		if (activityInfo == null || !activityInfo._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (activityInfo == null || !activityInfo._0024kke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 		}
@@ -37,15 +37,15 @@ public class OPATYiJianLuNewChapterUIController : OPATPanelBaseUIController
 		}
 	}
 
-	private void OnMissionItemClick(ActivityParam _1)
+	private void OnMissionItemClick(ActivityParam p1)
 	{
 		ILBOperationalActivityBase info = ActivityInfo;
-		if (info == null || !info._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (info == null || !info._0024kke(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			return;
 		}
-		if (GameStaticVar.gamePlayer._0024RhD())
+		if (GameStaticVar.gamePlayer._0024TiD())
 		{
 			TipWindowUITask.ShowTipWindow(3001, TipWindowUITask.TipType.Normal);
 			return;
@@ -64,10 +64,10 @@ public class OPATYiJianLuNewChapterUIController : OPATPanelBaseUIController
 					ShowRewardUITask.StartUITask(operationalActivityGainRewardBatchNetTask2.RewardItems);
 				}
 			}
-			info = GameStaticVar.gamePlayer._0024VYD(info._0024pIe());
+			info = GameStaticVar.gamePlayer._0024XZD(info._0024eke());
 			if (info != null)
 			{
-				OperateActivityUITask.UpdateTask(info._0024PIe());
+				OperateActivityUITask.UpdateTask(info._0024Eke());
 				UpdateInfo(info);
 			}
 			else

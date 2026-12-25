@@ -36,9 +36,9 @@ public class CookingMiniGameEntryUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public UIProcess CreateUIProcess(string _1)
+	public UIProcess CreateUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_state, _1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_state, p1);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -46,16 +46,16 @@ public class CookingMiniGameEntryUIController : UIControllerBase
 	{
 		if (MiniGameUtility.IsAnyCookingGameAchievementReceivable())
 		{
-			m_redMark.SetActiveSafely(_1: true);
+			m_redMark.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_redMark.SetActiveSafely(_1: false);
+			m_redMark.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void UpdateWareHouseButton(bool _1)
+	public void UpdateWareHouseButton(bool p1)
 	{
-		m_storageButton.SetActiveSafely(_1);
+		m_storageButton.SetActiveSafely(p1);
 	}
 }

@@ -78,13 +78,13 @@ public sealed class ProSixXuanXuLevelRecordInfo : IMessage<ProSixXuanXuLevelReco
 	}
 
 	[DebuggerNonUserCode]
-	public ProSixXuanXuLevelRecordInfo(ProSixXuanXuLevelRecordInfo _1)
+	public ProSixXuanXuLevelRecordInfo(ProSixXuanXuLevelRecordInfo p1)
 		: this()
 	{
-		LevelId_ = _1.LevelId_;
-		Completed_ = _1.Completed_;
-		ChallengeRecord_ = ((_1.ChallengeRecord_ != null) ? _1.ChallengeRecord_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LevelId_ = p1.LevelId_;
+		Completed_ = p1.Completed_;
+		ChallengeRecord_ = ((p1.ChallengeRecord_ != null) ? p1.ChallengeRecord_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProSixXuanXuLevelRecordInfo : IMessage<ProSixXuanXuLevelReco
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSixXuanXuLevelRecordInfo);
+		return Equals(p1 as ProSixXuanXuLevelRecordInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSixXuanXuLevelRecordInfo _1)
+	public bool Equals(ProSixXuanXuLevelRecordInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (Completed != _1.Completed)
+		if (Completed != p1.Completed)
 		{
 			return false;
 		}
-		if (!object.Equals(ChallengeRecord, _1.ChallengeRecord))
+		if (!object.Equals(ChallengeRecord, p1.ChallengeRecord))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProSixXuanXuLevelRecordInfo : IMessage<ProSixXuanXuLevelReco
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(LevelId);
 		}
 		if (Completed)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteBool(Completed);
+			p1.WriteRawTag(16);
+			p1.WriteBool(Completed);
 		}
 		if (ChallengeRecord_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(ChallengeRecord);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(ChallengeRecord);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class ProSixXuanXuLevelRecordInfo : IMessage<ProSixXuanXuLevelReco
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSixXuanXuLevelRecordInfo _1)
+	public void MergeFrom(ProSixXuanXuLevelRecordInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.LevelId != 0)
+		if (p1.LevelId != 0)
 		{
-			LevelId = _1.LevelId;
+			LevelId = p1.LevelId;
 		}
-		if (_1.Completed)
+		if (p1.Completed)
 		{
-			Completed = _1.Completed;
+			Completed = p1.Completed;
 		}
-		if (_1.ChallengeRecord_ != null)
+		if (p1.ChallengeRecord_ != null)
 		{
 			if (ChallengeRecord_ == null)
 			{
 				ChallengeRecord_ = new ProSixXuanXuChallengeRecordInfo();
 			}
-			ChallengeRecord.MergeFrom(_1.ChallengeRecord);
+			ChallengeRecord.MergeFrom(p1.ChallengeRecord);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 16u:
-				Completed = _1.ReadBool();
+				Completed = p1.ReadBool();
 				break;
 			case 42u:
 				if (ChallengeRecord_ == null)
 				{
 					ChallengeRecord_ = new ProSixXuanXuChallengeRecordInfo();
 				}
-				_1.ReadMessage(ChallengeRecord_);
+				p1.ReadMessage(ChallengeRecord_);
 				break;
 			}
 		}

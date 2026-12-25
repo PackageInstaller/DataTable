@@ -9,9 +9,9 @@ public class ArenaDefendAchievementRewardReqNetTask : ArenaNetTask
 
 	public int AchievementId { get; private set; }
 
-	public ArenaDefendAchievementRewardReqNetTask(int _1)
+	public ArenaDefendAchievementRewardReqNetTask(int p1)
 	{
-		AchievementId = _1;
+		AchievementId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,9 +32,9 @@ public class ArenaDefendAchievementRewardReqNetTask : ArenaNetTask
 		m_playerContext.EventOnArenaReceiveDefendAchievementReward -= OnArenaReceiveDefendAchievementReward;
 	}
 
-	protected void OnArenaReceiveDefendAchievementReward(int _1, int _1, List<BagItem> _1)
+	protected void OnArenaReceiveDefendAchievementReward(int p1, int p2, List<BagItem> p3)
 	{
-		Rewards = _1;
-		OnMessageAck(_1);
+		Rewards = p3;
+		OnMessageAck(p1);
 	}
 }

@@ -46,27 +46,27 @@ public class XiYouMonsterRefinerGradeUpItemUIController : UIControllerBase
 
 	public ConfigDataSouShenMonsterRefinerInfo RefinerInfo { get; private set; }
 
-	public void UpdateView(ConfigDataXiyouChooseEffectInfo _1, ConfigDataSouShenMonsterRefinerInfo _1)
+	public void UpdateView(ConfigDataXiyouChooseEffectInfo p1, ConfigDataSouShenMonsterRefinerInfo p2)
 	{
-		EffectInfo = _1;
-		RefinerInfo = _1;
-		if (_1 != null && _1 != null)
+		EffectInfo = p1;
+		RefinerInfo = p2;
+		if (p1 != null && p2 != null)
 		{
-			m_titleText.SetTextSafely(_1.Name);
-			m_gradeUpText.SetTextSafely(_1.NormalDesc);
-			m_skillNameText.SetTextSafely(_1.Name);
-			bool flag = !_1.SpellEffects.IsNullOrEmpty();
+			m_titleText.SetTextSafely(p1.Name);
+			m_gradeUpText.SetTextSafely(p1.NormalDesc);
+			m_skillNameText.SetTextSafely(p2.Name);
+			bool flag = !p2.SpellEffects.IsNullOrEmpty();
 			m_costGroup.SetActiveSafely(flag);
 			m_passiveTag.SetActiveSafely(!flag);
-			m_skillImage.SetSpriteSafely(_1.SepllIcon);
-			m_skillDesc.SetTextSafely(_1.SpellEffectDesc);
-			m_costNumText.SetTextSafely(_1.MonsterRefinerSpellCost);
-			m_remindText.SetTextSafely(_1.SpellEffectDescOutOfBattle);
+			m_skillImage.SetSpriteSafely(p2.SepllIcon);
+			m_skillDesc.SetTextSafely(p2.SpellEffectDesc);
+			m_costNumText.SetTextSafely(p2.MonsterRefinerSpellCost);
+			m_remindText.SetTextSafely(p2.SpellEffectDescOutOfBattle);
 		}
 	}
 
-	public void SetSelected(bool _1, bool _1)
+	public void SetSelected(bool p1, bool p2)
 	{
-		m_selectObj.SetActiveSafely(_1);
+		m_selectObj.SetActiveSafely(p1);
 	}
 }

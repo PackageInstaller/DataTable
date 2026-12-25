@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class TipWindowUITask(string _1) : UITaskBase(_1)
+public class TipWindowUITask(string p1) : UITaskBase(p1)
 {
 	private class TipInfoData
 	{
@@ -19,10 +19,10 @@ public class TipWindowUITask(string _1) : UITaskBase(_1)
 
 		public readonly TipType m_tipType;
 
-		public TipInfoData(string _1, TipType _1)
+		public TipInfoData(string p1, TipType p2)
 		{
-			m_content = _1;
-			m_tipType = _1;
+			m_content = p1;
+			m_tipType = p2;
 		}
 	}
 
@@ -69,42 +69,42 @@ public class TipWindowUITask(string _1) : UITaskBase(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void ShowTipWindow(string _1, TipType _1 = TipType.Normal)
+	public static void ShowTipWindow(string p1, TipType p2 = TipType.Normal)
 	{
-		StartTask(new TipInfoData(_1, _1));
+		StartTask(new TipInfoData(p1, p2));
 	}
 
-	public static void ShowTipWindow(int _1, TipType _1 = TipType.Normal, params object[] _1)
+	public static void ShowTipWindow(int p1, TipType p2 = TipType.Normal, params object[] p3)
 	{
-		string text = ConfigDataUtils._0024NGb(_1);
-		if (_1 == 5009)
+		string text = ConfigDataUtils._0024Thb(p1);
+		if (p1 == 5009)
 		{
-			text = string.Format(text, _1);
+			text = string.Format(text, p3);
 		}
-		StartTask(new TipInfoData(text, _1));
+		StartTask(new TipInfoData(text, p2));
 	}
 
-	public static void ShowTipWindow(StringTableId _1, TipType _1 = TipType.Normal)
+	public static void ShowTipWindow(StringTableId p1, TipType p2 = TipType.Normal)
 	{
-		ShowTipWindow(ConfigDataUtils._0024nGb(_1), _1);
+		ShowTipWindow(ConfigDataUtils._0024thb(p1), p2);
 	}
 
-	public static void ShowTipWindow(StringTableId _1, TipType _1 = TipType.Normal, params object[] _1)
+	public static void ShowTipWindow(StringTableId p1, TipType p2 = TipType.Normal, params object[] p3)
 	{
-		ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(_1), _1), _1);
+		ShowTipWindow(string.Format(ConfigDataUtils._0024thb(p1), p3), p2);
 	}
 
-	private static void StartTask(TipInfoData _1)
+	private static void StartTask(TipInfoData p1)
 	{
-		Debug.Log($"ShowTipWindow: {_1.m_content ?? string.Empty}");
+		Debug.Log($"ShowTipWindow: {p1.m_content ?? string.Empty}");
 		if (UIManager.Instance.FindUITaskWithName(typeof(TipWindowUITask).Name) is TipWindowUITask tipWindowUITask && (tipWindowUITask.State == TaskState.Running || tipWindowUITask.State == TaskState.Init))
 		{
 			tipWindowUITask.BringTipWindowToTop();
-			tipWindowUITask.PushTipInfo(_1);
+			tipWindowUITask.PushTipInfo(p1);
 			return;
 		}
 		UIIntentCustom uIIntentCustom = new UIIntentCustom("TipWindowUITask", m_normalMode);
-		uIIntentCustom.SetParam(m_paramKeyTipInfoData, _1);
+		uIIntentCustom.SetParam(m_paramKeyTipInfoData, p1);
 		if (UIManager.Instance.StartUITask(uIIntentCustom) == null)
 		{
 			Debug.LogError("ShowTipWindow failed!");
@@ -156,7 +156,7 @@ public class TipWindowUITask(string _1) : UITaskBase(_1)
 				m_tipInfoList.RemoveFirst();
 				m_currTipInfo = tipInfoData;
 				m_currPipeLineCtx.m_blockGlobalUIInput = false;
-				StartUpdatePipeLine(m_currIntent, true);
+				StartUpdatePipeLine(m_currIntent, p2: true);
 			}
 		}
 		else if (tipInfoData.m_tipType == TipType.Normal)
@@ -166,25 +166,25 @@ public class TipWindowUITask(string _1) : UITaskBase(_1)
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1 = null)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2 = null)
 	{
 		if (MainLayer != null && MainLayer.State != SceneLayerBase.LayerState.InStack)
 		{
 			SceneManager.Instance.PushLayer(MainLayer);
 		}
-		InitDataFromUIIntent(_1);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	protected void InitDataFromUIIntent(UIIntent _1)
+	protected void InitDataFromUIIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_currTipInfo = uIIntentCustom.GetClassParam<TipInfoData>(m_paramKeyTipInfoData);
 		}
@@ -213,11 +213,11 @@ public class TipWindowUITask(string _1) : UITaskBase(_1)
 		m_currTipInfo = null;
 	}
 
-	private void UpdateTipWindowInfo(TipInfoData _1)
+	private void UpdateTipWindowInfo(TipInfoData p1)
 	{
-		if (_1 != null && m_mainCtrl != null)
+		if (p1 != null && m_mainCtrl != null)
 		{
-			m_mainCtrl.UpdateTipWindowInfo(_1.m_content, _1.m_tipType);
+			m_mainCtrl.UpdateTipWindowInfo(p1.m_content, p1.m_tipType);
 		}
 	}
 
@@ -229,15 +229,15 @@ public class TipWindowUITask(string _1) : UITaskBase(_1)
 		}
 	}
 
-	private void PushTipInfo(TipInfoData _1)
+	private void PushTipInfo(TipInfoData p1)
 	{
-		if (_1.m_tipType == TipType.Loop)
+		if (p1.m_tipType == TipType.Loop)
 		{
-			m_tipInfoList.AddLast(_1);
+			m_tipInfoList.AddLast(p1);
 		}
 		else
 		{
-			UpdateTipWindowInfo(_1);
+			UpdateTipWindowInfo(p1);
 		}
 	}
 }

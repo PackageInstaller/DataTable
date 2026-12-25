@@ -12,11 +12,11 @@ public class WordsAuspiciousFillWordNetTask : NetWorkTaskBase
 
 	private int m_wordId;
 
-	public WordsAuspiciousFillWordNetTask(CoupletsScrollType _1, int _1, int _1)
+	public WordsAuspiciousFillWordNetTask(CoupletsScrollType p1, int p2, int p3)
 	{
-		m_wordId = _1;
-		m_coupletsScroll = _1;
-		m_wordIndex = _1;
+		m_wordId = p2;
+		m_coupletsScroll = p1;
+		m_wordIndex = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,12 +34,12 @@ public class WordsAuspiciousFillWordNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnWordsAuspiciousFillWordAck(int _1, CoupletsScrollType _1, int _1, int _1)
+	protected void OnWordsAuspiciousFillWordAck(int p1, CoupletsScrollType p2, int p3, int p4)
 	{
-		Result = _1;
-		m_wordId = _1;
-		m_coupletsScroll = _1;
-		m_wordIndex = _1;
+		Result = p1;
+		m_wordId = p3;
+		m_coupletsScroll = p2;
+		m_wordIndex = p4;
 		OnTransactionComplete();
 	}
 

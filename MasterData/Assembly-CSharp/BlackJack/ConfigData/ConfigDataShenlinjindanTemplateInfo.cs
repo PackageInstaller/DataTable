@@ -148,18 +148,18 @@ public sealed class ConfigDataShenlinjindanTemplateInfo : IMessage<ConfigDataShe
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataShenlinjindanTemplateInfo(ConfigDataShenlinjindanTemplateInfo _1)
+	public ConfigDataShenlinjindanTemplateInfo(ConfigDataShenlinjindanTemplateInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NeedPlayerLevel_ = _1.NeedPlayerLevel_;
-		CharLevel_ = _1.CharLevel_;
-		InnerPowerMainLevel_ = _1.InnerPowerMainLevel_;
-		WeaponEnhanceLevel_ = _1.WeaponEnhanceLevel_;
-		EquipEnhanceLevel_ = _1.EquipEnhanceLevel_;
-		StargazingStarLevel_ = _1.StargazingStarLevel_.Clone();
-		StargazingBigStarLevel_ = _1.StargazingBigStarLevel_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NeedPlayerLevel_ = p1.NeedPlayerLevel_;
+		CharLevel_ = p1.CharLevel_;
+		InnerPowerMainLevel_ = p1.InnerPowerMainLevel_;
+		WeaponEnhanceLevel_ = p1.WeaponEnhanceLevel_;
+		EquipEnhanceLevel_ = p1.EquipEnhanceLevel_;
+		StargazingStarLevel_ = p1.StargazingStarLevel_.Clone();
+		StargazingBigStarLevel_ = p1.StargazingBigStarLevel_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -169,55 +169,55 @@ public sealed class ConfigDataShenlinjindanTemplateInfo : IMessage<ConfigDataShe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataShenlinjindanTemplateInfo);
+		return Equals(p1 as ConfigDataShenlinjindanTemplateInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataShenlinjindanTemplateInfo _1)
+	public bool Equals(ConfigDataShenlinjindanTemplateInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (NeedPlayerLevel != _1.NeedPlayerLevel)
+		if (NeedPlayerLevel != p1.NeedPlayerLevel)
 		{
 			return false;
 		}
-		if (CharLevel != _1.CharLevel)
+		if (CharLevel != p1.CharLevel)
 		{
 			return false;
 		}
-		if (InnerPowerMainLevel != _1.InnerPowerMainLevel)
+		if (InnerPowerMainLevel != p1.InnerPowerMainLevel)
 		{
 			return false;
 		}
-		if (WeaponEnhanceLevel != _1.WeaponEnhanceLevel)
+		if (WeaponEnhanceLevel != p1.WeaponEnhanceLevel)
 		{
 			return false;
 		}
-		if (EquipEnhanceLevel != _1.EquipEnhanceLevel)
+		if (EquipEnhanceLevel != p1.EquipEnhanceLevel)
 		{
 			return false;
 		}
-		if (!StargazingStarLevel_.Equals(_1.StargazingStarLevel_))
+		if (!StargazingStarLevel_.Equals(p1.StargazingStarLevel_))
 		{
 			return false;
 		}
-		if (!StargazingBigStarLevel_.Equals(_1.StargazingBigStarLevel_))
+		if (!StargazingBigStarLevel_.Equals(p1.StargazingBigStarLevel_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -264,43 +264,43 @@ public sealed class ConfigDataShenlinjindanTemplateInfo : IMessage<ConfigDataShe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (NeedPlayerLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(NeedPlayerLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(NeedPlayerLevel);
 		}
 		if (CharLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CharLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CharLevel);
 		}
 		if (InnerPowerMainLevel != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(InnerPowerMainLevel);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(InnerPowerMainLevel);
 		}
 		if (WeaponEnhanceLevel != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(WeaponEnhanceLevel);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(WeaponEnhanceLevel);
 		}
 		if (EquipEnhanceLevel != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(EquipEnhanceLevel);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(EquipEnhanceLevel);
 		}
-		StargazingStarLevel_.WriteTo(_1, _repeated_StargazingStarLevel_codec);
-		StargazingBigStarLevel_.WriteTo(_1, _repeated_StargazingBigStarLevel_codec);
+		StargazingStarLevel_.WriteTo(p1, _repeated_StargazingStarLevel_codec);
+		StargazingBigStarLevel_.WriteTo(p1, _repeated_StargazingBigStarLevel_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,40 +342,40 @@ public sealed class ConfigDataShenlinjindanTemplateInfo : IMessage<ConfigDataShe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataShenlinjindanTemplateInfo _1)
+	public void MergeFrom(ConfigDataShenlinjindanTemplateInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.NeedPlayerLevel != 0)
+		if (p1.NeedPlayerLevel != 0)
 		{
-			NeedPlayerLevel = _1.NeedPlayerLevel;
+			NeedPlayerLevel = p1.NeedPlayerLevel;
 		}
-		if (_1.CharLevel != 0)
+		if (p1.CharLevel != 0)
 		{
-			CharLevel = _1.CharLevel;
+			CharLevel = p1.CharLevel;
 		}
-		if (_1.InnerPowerMainLevel != 0)
+		if (p1.InnerPowerMainLevel != 0)
 		{
-			InnerPowerMainLevel = _1.InnerPowerMainLevel;
+			InnerPowerMainLevel = p1.InnerPowerMainLevel;
 		}
-		if (_1.WeaponEnhanceLevel != 0)
+		if (p1.WeaponEnhanceLevel != 0)
 		{
-			WeaponEnhanceLevel = _1.WeaponEnhanceLevel;
+			WeaponEnhanceLevel = p1.WeaponEnhanceLevel;
 		}
-		if (_1.EquipEnhanceLevel != 0)
+		if (p1.EquipEnhanceLevel != 0)
 		{
-			EquipEnhanceLevel = _1.EquipEnhanceLevel;
+			EquipEnhanceLevel = p1.EquipEnhanceLevel;
 		}
 		if (StargazingStarLevel_ == CommonFields.DefaultInts)
 		{
 			StargazingStarLevel_ = CommonFields.TempInts;
-			StargazingStarLevel_.Add(_1.StargazingStarLevel_);
+			StargazingStarLevel_.Add(p1.StargazingStarLevel_);
 			if (StargazingStarLevel_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -387,12 +387,12 @@ public sealed class ConfigDataShenlinjindanTemplateInfo : IMessage<ConfigDataShe
 		}
 		else
 		{
-			StargazingStarLevel_.Add(_1.StargazingStarLevel_);
+			StargazingStarLevel_.Add(p1.StargazingStarLevel_);
 		}
 		if (StargazingBigStarLevel_ == CommonFields.DefaultInts)
 		{
 			StargazingBigStarLevel_ = CommonFields.TempInts;
-			StargazingBigStarLevel_.Add(_1.StargazingBigStarLevel_);
+			StargazingBigStarLevel_.Add(p1.StargazingBigStarLevel_);
 			if (StargazingBigStarLevel_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -404,46 +404,46 @@ public sealed class ConfigDataShenlinjindanTemplateInfo : IMessage<ConfigDataShe
 		}
 		else
 		{
-			StargazingBigStarLevel_.Add(_1.StargazingBigStarLevel_);
+			StargazingBigStarLevel_.Add(p1.StargazingBigStarLevel_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				NeedPlayerLevel = _1.ReadInt32();
+				NeedPlayerLevel = p1.ReadInt32();
 				break;
 			case 32u:
-				CharLevel = _1.ReadInt32();
+				CharLevel = p1.ReadInt32();
 				break;
 			case 40u:
-				InnerPowerMainLevel = _1.ReadInt32();
+				InnerPowerMainLevel = p1.ReadInt32();
 				break;
 			case 48u:
-				WeaponEnhanceLevel = _1.ReadInt32();
+				WeaponEnhanceLevel = p1.ReadInt32();
 				break;
 			case 56u:
-				EquipEnhanceLevel = _1.ReadInt32();
+				EquipEnhanceLevel = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
 				if (StargazingStarLevel_ == CommonFields.DefaultInts)
 				{
 					StargazingStarLevel_ = CommonFields.TempInts;
-					StargazingStarLevel_.AddEntriesFrom(_1, _repeated_StargazingStarLevel_codec);
+					StargazingStarLevel_.AddEntriesFrom(p1, _repeated_StargazingStarLevel_codec);
 					if (StargazingStarLevel_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -455,7 +455,7 @@ public sealed class ConfigDataShenlinjindanTemplateInfo : IMessage<ConfigDataShe
 				}
 				else
 				{
-					StargazingStarLevel_.AddEntriesFrom(_1, _repeated_StargazingStarLevel_codec);
+					StargazingStarLevel_.AddEntriesFrom(p1, _repeated_StargazingStarLevel_codec);
 				}
 				break;
 			case 72u:
@@ -463,7 +463,7 @@ public sealed class ConfigDataShenlinjindanTemplateInfo : IMessage<ConfigDataShe
 				if (StargazingBigStarLevel_ == CommonFields.DefaultInts)
 				{
 					StargazingBigStarLevel_ = CommonFields.TempInts;
-					StargazingBigStarLevel_.AddEntriesFrom(_1, _repeated_StargazingBigStarLevel_codec);
+					StargazingBigStarLevel_.AddEntriesFrom(p1, _repeated_StargazingBigStarLevel_codec);
 					if (StargazingBigStarLevel_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -475,7 +475,7 @@ public sealed class ConfigDataShenlinjindanTemplateInfo : IMessage<ConfigDataShe
 				}
 				else
 				{
-					StargazingBigStarLevel_.AddEntriesFrom(_1, _repeated_StargazingBigStarLevel_codec);
+					StargazingBigStarLevel_.AddEntriesFrom(p1, _repeated_StargazingBigStarLevel_codec);
 				}
 				break;
 			}

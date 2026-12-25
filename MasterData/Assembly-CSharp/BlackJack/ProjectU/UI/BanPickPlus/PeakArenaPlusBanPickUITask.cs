@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI.BanPickPlus;
 
-public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
+public class PeakArenaPlusBanPickUITask(string p1) : UITask(p1)
 {
 	private PeakArenaRealTimeProcess m_processController;
 
@@ -65,10 +65,10 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static PeakArenaPlusBanPickUITask StartTask(UIIntent _1, Action _1 = null)
+	public static PeakArenaPlusBanPickUITask StartTask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(PeakArenaPlusBanPickUITask).Name);
-		PeakArenaPlusBanPickUITask peakArenaPlusBanPickUITask = UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as PeakArenaPlusBanPickUITask;
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(PeakArenaPlusBanPickUITask).Name);
+		PeakArenaPlusBanPickUITask peakArenaPlusBanPickUITask = UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) as PeakArenaPlusBanPickUITask;
 		if (peakArenaPlusBanPickUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(PeakArenaPlusBanPickUITask).Name);
@@ -82,53 +82,53 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 
 	public static void StopTask()
 	{
-		UIManager.Instance.FindUITaskWithName(typeof(PeakArenaPlusBanPickUITask).Name, _1: false)?.Stop();
+		UIManager.Instance.FindUITaskWithName(typeof(PeakArenaPlusBanPickUITask).Name, p2: false)?.Stop();
 	}
 
 	public static void PauseTask()
 	{
-		UIManager.Instance.FindUITaskWithName(typeof(PeakArenaPlusBanPickUITask).Name, _1: false)?.Pause();
+		UIManager.Instance.FindUITaskWithName(typeof(PeakArenaPlusBanPickUITask).Name, p2: false)?.Pause();
 	}
 
-	public static void PlayAnimation(bool _1, Action _1)
+	public static void PlayAnimation(bool p1, Action p2)
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(PeakArenaPlusBanPickUITask).Name, _1: false) is PeakArenaPlusBanPickUITask peakArenaPlusBanPickUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(PeakArenaPlusBanPickUITask).Name, p2: false) is PeakArenaPlusBanPickUITask peakArenaPlusBanPickUITask)
 		{
-			peakArenaPlusBanPickUITask.PlayAnim(_1, _1);
+			peakArenaPlusBanPickUITask.PlayAnim(p1, p2);
 		}
 		else
 		{
-			_1?.Invoke();
+			p2?.Invoke();
 		}
 	}
 
 	public static void PlayOpenAnim()
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(PeakArenaPlusBanPickUITask).Name, _1: false) is PeakArenaPlusBanPickUITask peakArenaPlusBanPickUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(PeakArenaPlusBanPickUITask).Name, p2: false) is PeakArenaPlusBanPickUITask peakArenaPlusBanPickUITask)
 		{
-			peakArenaPlusBanPickUITask.PlayAnim(_1: true, peakArenaPlusBanPickUITask.RefreshOnPlayOpenAnimEnd);
+			peakArenaPlusBanPickUITask.PlayAnim(p1: true, peakArenaPlusBanPickUITask.RefreshOnPlayOpenAnimEnd);
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnStart(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnResume(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
 	}
 
@@ -187,7 +187,7 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 			m_mainCtrl.ActionOnPrePick = OnPrePick;
 		}
 		m_banPickEndCtrl = m_uiCtrlArray[1] as PeakArenaBanPickEndUIController;
-		m_banPickEndCtrl.SetActiveSafely(_1: false);
+		m_banPickEndCtrl.SetActiveSafely(p2: false);
 	}
 
 	private void RemoveUIEventListener()
@@ -216,12 +216,12 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 		Singleton<PeakArenaManager>.Instance.playbackProcess.EventOnShowAdjustHeroResult = OnEventShowAdjustHeroResult;
 		Singleton<PeakArenaManager>.Instance.playbackProcess.EventOnShowBanResult = OnEventShowBanResult;
 		Singleton<PeakArenaManager>.Instance.playbackProcess.EventOnShowPickResult = OnEventShowPickResult;
-		Singleton<EventManager>.Instance._0024QNb<ControllerId>(EventID.BanPick_OnSetFirstHand, OnEventServerBanPickSetFirstHand);
-		Singleton<EventManager>.Instance._0024rNb<ControllerId, List<int>>(EventID.BanPick_OnUpdateTeam, OnEventServerBanPickUpdateTeam);
-		Singleton<EventManager>.Instance._0024sNb<ControllerId, int, int, long>(EventID.BanPick_OnSequenceStart, OnEventServerBanPickSequenceStart);
-		Singleton<EventManager>.Instance._0024RNb<ControllerId, int, List<int>>(EventID.BanPick_OnSequenceEnd, OnEventServerBanPickSequenceEnd);
-		Singleton<EventManager>.Instance._0024rNb<string, int>(EventID.OnPeakArenaExpressionChatAck, OnEventExpressionAck);
-		Singleton<EventManager>.Instance._0024RNb<ControllerId, int, List<int>>(EventID.PeakArena_PrePick, OnEventServerPrePick);
+		Singleton<EventManager>.Instance._0024Wob<ControllerId>(EventID.BanPick_OnSetFirstHand, OnEventServerBanPickSetFirstHand);
+		Singleton<EventManager>.Instance._0024xob<ControllerId, List<int>>(EventID.BanPick_OnUpdateTeam, OnEventServerBanPickUpdateTeam);
+		Singleton<EventManager>.Instance._0024yob<ControllerId, int, int, long>(EventID.BanPick_OnSequenceStart, OnEventServerBanPickSequenceStart);
+		Singleton<EventManager>.Instance._0024Xob<ControllerId, int, List<int>>(EventID.BanPick_OnSequenceEnd, OnEventServerBanPickSequenceEnd);
+		Singleton<EventManager>.Instance._0024xob<string, int>(EventID.OnPeakArenaExpressionChatAck, OnEventExpressionAck);
+		Singleton<EventManager>.Instance._0024Xob<ControllerId, int, List<int>>(EventID.PeakArena_PrePick, OnEventServerPrePick);
 		m_playerContext.EventOnPeakArenaExpressionNtf += OnEventExpressionNtf;
 	}
 
@@ -240,12 +240,12 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 		Singleton<PeakArenaManager>.Instance.playbackProcess.EventOnPreviewAdjustHeroResult = null;
 		Singleton<PeakArenaManager>.Instance.playbackProcess.EventOnShowBanResult = null;
 		Singleton<PeakArenaManager>.Instance.playbackProcess.EventOnShowPickResult = null;
-		Singleton<EventManager>.Instance._0024tNb<ControllerId>(EventID.BanPick_OnSetFirstHand, OnEventServerBanPickSetFirstHand);
-		Singleton<EventManager>.Instance._0024TNb<ControllerId, List<int>>(EventID.BanPick_OnUpdateTeam, OnEventServerBanPickUpdateTeam);
-		Singleton<EventManager>.Instance._0024UNb<ControllerId, int, int, long>(EventID.BanPick_OnSequenceStart, OnEventServerBanPickSequenceStart);
-		Singleton<EventManager>.Instance._0024uNb<ControllerId, int, List<int>>(EventID.BanPick_OnSequenceEnd, OnEventServerBanPickSequenceEnd);
-		Singleton<EventManager>.Instance._0024TNb<string, int>(EventID.OnPeakArenaExpressionChatAck, OnEventExpressionAck);
-		Singleton<EventManager>.Instance._0024uNb<ControllerId, int, List<int>>(EventID.PeakArena_PrePick, OnEventServerPrePick);
+		Singleton<EventManager>.Instance._0024zob<ControllerId>(EventID.BanPick_OnSetFirstHand, OnEventServerBanPickSetFirstHand);
+		Singleton<EventManager>.Instance._0024Zob<ControllerId, List<int>>(EventID.BanPick_OnUpdateTeam, OnEventServerBanPickUpdateTeam);
+		Singleton<EventManager>.Instance._0024AOb<ControllerId, int, int, long>(EventID.BanPick_OnSequenceStart, OnEventServerBanPickSequenceStart);
+		Singleton<EventManager>.Instance._0024aOb<ControllerId, int, List<int>>(EventID.BanPick_OnSequenceEnd, OnEventServerBanPickSequenceEnd);
+		Singleton<EventManager>.Instance._0024Zob<string, int>(EventID.OnPeakArenaExpressionChatAck, OnEventExpressionAck);
+		Singleton<EventManager>.Instance._0024aOb<ControllerId, int, List<int>>(EventID.PeakArena_PrePick, OnEventServerPrePick);
 		m_playerContext.EventOnPeakArenaExpressionNtf -= OnEventExpressionNtf;
 	}
 
@@ -268,32 +268,32 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 		m_mainCtrl.RefreshUI();
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 	}
 
-	private void OnExitBtnClick(UIControllerBase _1)
+	private void OnExitBtnClick(UIControllerBase p1)
 	{
-		Action action = () =>
+		Action p2 = () =>
 		{
 			m_messageBoxId = 0;
 		};
-		int _2;
+		int p3;
 		if (Singleton<PeakArenaManager>.Instance.isPlayback)
 		{
-			m_messageBoxId = MessageBox.Show(StringTableId.StringTableId_ArenaReportReplayExitTip, BattleRetreat, action);
+			m_messageBoxId = MessageBox.Show(StringTableId.StringTableId_ArenaReportReplayExitTip, BattleRetreat, p2);
 		}
 		else if (m_processController.myRole == PeakArenaRoleType.Audience)
 		{
-			m_messageBoxId = MessageBox.Show(StringTableId.StringTableId_StringTable_MsgBoxAudienceExitWatch, BattleRetreat, action);
+			m_messageBoxId = MessageBox.Show(StringTableId.StringTableId_StringTable_MsgBoxAudienceExitWatch, BattleRetreat, p2);
 		}
-		else if (!m_playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_QuitBattle, out _2))
+		else if (!m_playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_QuitBattle, out p3))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_QuitBattle);
 		}
 		else
 		{
-			m_messageBoxId = MessageBox.Show(StringTableId.StringTableId_EndBattle, BattleRetreat, action);
+			m_messageBoxId = MessageBox.Show(StringTableId.StringTableId_EndBattle, BattleRetreat, p2);
 		}
 	}
 
@@ -304,42 +304,42 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 		{
 			return;
 		}
-		int ;
+		int p;
 		if (Singleton<PeakArenaManager>.Instance.isPlayback)
 		{
 			Singleton<BattleManager>.Instance.HandleBattleQuit();
 		}
 		else if (m_processController.myRole == PeakArenaRoleType.Audience)
 		{
-			new PeakArenaBattleLiveRoomQuitReqNetTask(GameStaticVar.gamePlayer._0024bae()).Send(delegate
+			new PeakArenaBattleLiveRoomQuitReqNetTask(GameStaticVar.gamePlayer._0024dbe()).Send((PeakArenaBattleLiveRoomQuitReqNetTask peakArenaBattleLiveRoomQuitReqNetTask) =>
 			{
 				Singleton<BattleManager>.Instance.HandleWatchEnd();
 			});
 		}
-		else if (!m_playerContext.GiveUp(BattleStaticVar.hostTeamControllerId, out ))
+		else if (!m_playerContext.GiveUp(BattleStaticVar.hostTeamControllerId, out p))
 		{
-			CommonUtility.ShowErrorCodeStringInfo();
+			CommonUtility.ShowErrorCodeStringInfo(p);
 		}
 	}
 
-	private void OnChatBtnClick(UIControllerBase _1)
+	private void OnChatBtnClick(UIControllerBase p1)
 	{
 		EmotionUITask.StartEmotionUITaskInBattle(new Vector2(396f, 82f));
 	}
 
-	private void OnEventExpressionAck(string _1, int _1)
+	private void OnEventExpressionAck(string p1, int p2)
 	{
 		if ((bool)m_mainCtrl)
 		{
-			m_mainCtrl.ShowEmotionMsg(_1, string.Empty, _1);
+			m_mainCtrl.ShowEmotionMsg(p1, string.Empty, p2);
 		}
 	}
 
-	private void OnEventExpressionNtf(string _1, string _1, int _1)
+	private void OnEventExpressionNtf(string p1, string p2, int p3)
 	{
 		if ((bool)m_mainCtrl)
 		{
-			m_mainCtrl.ShowEmotionMsg(_1, _1, _1);
+			m_mainCtrl.ShowEmotionMsg(p1, p2, p3);
 		}
 	}
 
@@ -365,33 +365,33 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 	{
 	}
 
-	private void PlayAnim(bool _1, Action _1)
+	private void PlayAnim(bool p1, Action p2)
 	{
-		Debug.Log($"[PeakArenaPlusBanPickUITask] PlayAnim, isShow={_1}");
+		Debug.Log($"[PeakArenaPlusBanPickUITask] PlayAnim, isShow={p1}");
 		if (m_mainCtrl != null && Singleton<PeakArenaManager>.Instance.isLoadingViewClosed)
 		{
 			Debug.Log("[PeakArenaPlusBanPickUITask] Start PlayUIProcess");
-			if (_1)
+			if (p1)
 			{
-				m_mainCtrl.RefreshUI(_1);
+				m_mainCtrl.RefreshUI(p2);
 				return;
 			}
 			SceneManager.Instance.BringLayerToTop(m_layerArray[1] as UISceneLayer);
 			m_banPickEndCtrl.UpdateView();
-			PlayUIProcess(m_banPickEndCtrl.CreateUIProcess(_1: true), _1: true, delegate
+			PlayUIProcess(m_banPickEndCtrl.CreateUIProcess(p1: true), p2: true, (UIProcess uIProcess, bool flag) =>
 			{
-				PlayUIProcess(m_banPickEndCtrl.CreateUIProcess(_1: false), _1: true, delegate
+				PlayUIProcess(m_banPickEndCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess2, bool flag2) =>
 				{
-					if (_1 != null)
+					if (p2 != null)
 					{
-						_1();
+						p2();
 					}
 				});
 			});
 		}
-		else if (_1 != null)
+		else if (p2 != null)
 		{
-			_1();
+			p2();
 		}
 	}
 
@@ -404,17 +404,17 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 		PlayOperateVoicePrompt();
 	}
 
-	private void OnPrevBtnClick(UIControllerBase _1)
+	private void OnPrevBtnClick(UIControllerBase p1)
 	{
 		Singleton<PeakArenaManager>.Instance.playbackProcess.GoPrev();
 	}
 
-	private void OnNextBtnClick(UIControllerBase _1)
+	private void OnNextBtnClick(UIControllerBase p1)
 	{
 		Singleton<PeakArenaManager>.Instance.playbackProcess.GoNext();
 	}
 
-	private void OnPauseBtnClick(UIControllerBase _1)
+	private void OnPauseBtnClick(UIControllerBase p1)
 	{
 		PeakArenaPlaybackProcess playbackProcess = Singleton<PeakArenaManager>.Instance.playbackProcess;
 		if (playbackProcess.Pausing)
@@ -427,22 +427,22 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 			playbackProcess.Pause();
 			PlayUIProcess(m_mainCtrl.GetPlaybackGroupUIProcess("NormalToPause"));
 		}
-		m_mainCtrl.RefreshPauseResume(_1: true);
+		m_mainCtrl.RefreshPauseResume(p1: true);
 	}
 
-	private void OnSkipBtnClick(UIControllerBase _1)
+	private void OnSkipBtnClick(UIControllerBase p1)
 	{
 		Singleton<PeakArenaManager>.Instance.playbackProcess.GoToEnd();
 	}
 
-	private void OnPlaybackRestartBtnClick(UIControllerBase _1)
+	private void OnPlaybackRestartBtnClick(UIControllerBase p1)
 	{
 		PeakArenaPlaybackProcess playbackProcess = Singleton<PeakArenaManager>.Instance.playbackProcess;
 		playbackProcess.Start();
 		playbackProcess.ResetTimer();
 	}
 
-	private void OnTimerTick_Playback(PeakArenaStage _1)
+	private void OnTimerTick_Playback(PeakArenaStage p1)
 	{
 		if ((bool)m_mainCtrl && !m_hasPreviewResult)
 		{
@@ -455,25 +455,25 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnTimeOut_Playback(PeakArenaStage _1)
+	private void OnTimeOut_Playback(PeakArenaStage p1)
 	{
-		Debug.LogError("[PeakArenaBanPickUITask] OnTimeOut_Playback:" + _1);
+		Debug.LogError("[PeakArenaBanPickUITask] OnTimeOut_Playback:" + p1);
 	}
 
-	private void OnActionDone_Playback(PeakArenaStage _1)
+	private void OnActionDone_Playback(PeakArenaStage p1)
 	{
-		Debug.LogError("[PeakArenaBanPickUITask] OnActionDone_Playback:" + _1);
+		Debug.LogError("[PeakArenaBanPickUITask] OnActionDone_Playback:" + p1);
 	}
 
-	private void OnStageChangeTo_Playback(PeakArenaStage _1)
+	private void OnStageChangeTo_Playback(PeakArenaStage p1)
 	{
 		m_hasPreviewResult = false;
 		PeakArenaPlaybackProcess playbackProcess = Singleton<PeakArenaManager>.Instance.playbackProcess;
-		if (_1 == PeakArenaStage.AdjustHero)
+		if (p1 == PeakArenaStage.AdjustHero)
 		{
 			_ = (bool)m_mainCtrl;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case PeakArenaStage.Battling:
 			if ((bool)m_mainCtrl)
@@ -485,7 +485,7 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 		case PeakArenaStage.None:
 			return;
 		}
-		if (playbackProcess.m_currentBanPickStep > 0 && (_1 == PeakArenaStage.BluePlayerBanHero || _1 == PeakArenaStage.BluePlayerChooseHero || _1 == PeakArenaStage.RedPlayerBanHero || _1 == PeakArenaStage.RedPlayerChooseHero))
+		if (playbackProcess.m_currentBanPickStep > 0 && (p1 == PeakArenaStage.BluePlayerBanHero || p1 == PeakArenaStage.BluePlayerChooseHero || p1 == PeakArenaStage.RedPlayerBanHero || p1 == PeakArenaStage.RedPlayerChooseHero))
 		{
 			if ((bool)m_mainCtrl)
 			{
@@ -501,18 +501,18 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 	private void StartBattle()
 	{
 		Debug.Log("PeakArenaBanPickUITask StartBattle");
-		IBattleCompBanPick battleCompBanPick = Singleton<BattleManager>.Instance.mainBattle?._0024bdd();
+		IBattleCompBanPick battleCompBanPick = Singleton<BattleManager>.Instance.mainBattle?._0024ded();
 		if (battleCompBanPick != null)
 		{
 			long ticks = GameStaticVar.playerContext.GetCurrServerTime().Ticks;
 			BattleCompBanPick4Replay battleCompBanPick4Replay = battleCompBanPick as BattleCompBanPick4Replay;
 			if (battleCompBanPick is BattleCompPVPLobbyBanPick4Replay battleCompPVPLobbyBanPick4Replay)
 			{
-				battleCompPVPLobbyBanPick4Replay._0024rNA(ticks);
+				battleCompPVPLobbyBanPick4Replay._0024hoA(ticks);
 			}
 			else
 			{
-				battleCompBanPick4Replay?._0024VmA(ticks);
+				battleCompBanPick4Replay?._0024LMA(ticks);
 			}
 		}
 		else
@@ -525,7 +525,7 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 	{
 		if ((bool)m_mainCtrl)
 		{
-			m_mainCtrl.RefreshFirstHand(_1: true);
+			m_mainCtrl.RefreshFirstHand(p1: true);
 		}
 	}
 
@@ -533,27 +533,27 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 	{
 	}
 
-	private void OnEventShowBanResult(PeakArenaPlayerType _1, List<int> _1)
+	private void OnEventShowBanResult(PeakArenaPlayerType p1, List<int> p2)
 	{
 		if ((bool)m_mainCtrl)
 		{
-			List<int> list = ((_1 == PeakArenaPlayerType.Blue) ? _1 : null);
-			List<int> list2 = ((_1 == PeakArenaPlayerType.Red) ? _1 : null);
-			m_mainCtrl.RefreshBannedHeroes(list, list2);
+			List<int> p3 = ((p1 == PeakArenaPlayerType.Blue) ? p2 : null);
+			List<int> p4 = ((p1 == PeakArenaPlayerType.Red) ? p2 : null);
+			m_mainCtrl.RefreshBannedHeroes(p3, p4);
 		}
 	}
 
-	private void OnEventShowPickResult(PeakArenaPlayerType _1, List<int> _1)
+	private void OnEventShowPickResult(PeakArenaPlayerType p1, List<int> p2)
 	{
 		if ((bool)m_mainCtrl)
 		{
-			List<int> list = ((_1 == PeakArenaPlayerType.Blue) ? _1 : null);
-			List<int> list2 = ((_1 == PeakArenaPlayerType.Red) ? _1 : null);
-			m_mainCtrl.RefreshPickedHeroes(list, list2);
+			List<int> p3 = ((p1 == PeakArenaPlayerType.Blue) ? p2 : null);
+			List<int> p4 = ((p1 == PeakArenaPlayerType.Red) ? p2 : null);
+			m_mainCtrl.RefreshPickedHeroes(p3, p4);
 		}
 	}
 
-	private void OnMatchBtnClick(UIControllerBase _1)
+	private void OnMatchBtnClick(UIControllerBase p1)
 	{
 		if (!Singleton<PeakArenaManager>.Instance.isPlayback)
 		{
@@ -566,11 +566,11 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void EventOnMatchOk(int _1, string _1, int _1, string _1, int _1)
+	private void EventOnMatchOk(int p1, string p2, int p3, string p4, int p5)
 	{
 	}
 
-	private void OnCancelMatchBtnClick(UIControllerBase _1)
+	private void OnCancelMatchBtnClick(UIControllerBase p1)
 	{
 		if (m_processController.currentStage == PeakArenaStage.Matching)
 		{
@@ -584,42 +584,42 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 		UpdateView();
 	}
 
-	private void OnDecideFirstHandBtnClick(bool _1)
+	private void OnDecideFirstHandBtnClick(bool p1)
 	{
 		if (m_processController.myRole != PeakArenaRoleType.Audience && !m_processController.isActionDone && m_processController.currentStage == PeakArenaStage.DecideFirstHand)
 		{
 			if (m_processController.myRole == PeakArenaRoleType.Blue && m_processController.whoDecideFirstHand == PeakArenaPlayerType.Blue)
 			{
-				ActionOnDecideFirstHand(PeakArenaPlayerType.Blue, _1);
+				ActionOnDecideFirstHand(PeakArenaPlayerType.Blue, p1);
 				return;
 			}
 			if (m_processController.myRole == PeakArenaRoleType.Red && m_processController.whoDecideFirstHand == PeakArenaPlayerType.Red)
 			{
-				ActionOnDecideFirstHand(PeakArenaPlayerType.Red, _1);
+				ActionOnDecideFirstHand(PeakArenaPlayerType.Red, p1);
 				return;
 			}
 			Debug.LogWarningFormat("PeakArenaBanPickUITask 动作行为方不符。动作行为=DecideFirstHand, myRole={0}, whoDecideFirstHand={1}", m_processController.myRole, m_processController.whoDecideFirstHand);
 		}
 	}
 
-	private void ActionOnDecideFirstHand(PeakArenaPlayerType _1, bool _1)
+	private void ActionOnDecideFirstHand(PeakArenaPlayerType p1, bool p2)
 	{
-		if (!m_processController.isActionDone && SendDecideFirstHandMsg(_1, _1))
+		if (!m_processController.isActionDone && SendDecideFirstHandMsg(p1, p2))
 		{
 			m_processController.ActionDone(PeakArenaStage.DecideFirstHand);
 		}
 	}
 
-	private void EventOnDecideFirstHandOK(PeakArenaPlayerType _1)
+	private void EventOnDecideFirstHandOK(PeakArenaPlayerType p1)
 	{
 		if (m_processController.currentStage == PeakArenaStage.DecideFirstHand)
 		{
-			m_processController.SetFirstHand(_1);
+			m_processController.SetFirstHand(p1);
 			m_processController.NextStage();
 			if ((bool)m_mainCtrl)
 			{
 				UpdateView();
-				m_mainCtrl.RefreshFirstHand(_1: true);
+				m_mainCtrl.RefreshFirstHand(p1: true);
 			}
 		}
 		else
@@ -632,38 +632,38 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 	{
 		if (m_processController.myRole != PeakArenaRoleType.Audience && !m_processController.isActionDone && m_processController.currentStage == PeakArenaStage.AdjustHero)
 		{
-			PeakArenaPlayerType peakArenaPlayerType = ((m_processController.myRole != PeakArenaRoleType.Blue) ? PeakArenaPlayerType.Red : PeakArenaPlayerType.Blue);
-			ActionOnAdjustHero(peakArenaPlayerType, null);
+			PeakArenaPlayerType p = ((m_processController.myRole != PeakArenaRoleType.Blue) ? PeakArenaPlayerType.Red : PeakArenaPlayerType.Blue);
+			ActionOnAdjustHero(p, null);
 		}
 	}
 
-	private void ActionOnAdjustHero(PeakArenaPlayerType _1, List<long> _1)
+	private void ActionOnAdjustHero(PeakArenaPlayerType p1, List<long> p2)
 	{
 		if (m_processController.isActionDone)
 		{
 			return;
 		}
 		List<int> list = null;
-		if (_1 != null && _1.Count == PeakArenaDefine.TeamHeroNum)
+		if (p2 != null && p2.Count == PeakArenaDefine.TeamHeroNum)
 		{
 			list = m_tempIntList;
 			list.Clear();
-			for (int i = 0; i < _1.Count; i++)
+			for (int i = 0; i < p2.Count; i++)
 			{
-				list.Add(PeakArenaHeroData.GetHeroId(_1.get_Item(i)));
+				list.Add(PeakArenaHeroData.GetHeroId(p2.get_Item(i)));
 			}
 		}
-		if (SendAdjustHeroMsg(_1, list))
+		if (SendAdjustHeroMsg(p1, list))
 		{
 			m_processController.ActionDone(PeakArenaStage.AdjustHero);
 		}
 	}
 
-	private void EventOnAdjustHeroOk(PeakArenaPlayerType _1, List<int> _1)
+	private void EventOnAdjustHeroOk(PeakArenaPlayerType p1, List<int> p2)
 	{
 		if (m_processController.currentStage == PeakArenaStage.AdjustHero)
 		{
-			m_processController.SetAdjustHeros(_1, _1);
+			m_processController.SetAdjustHeros(p1, p2);
 			if (m_processController.m_bluePlayer.isChangeHerosDone && m_processController.m_redPlayer.isChangeHerosDone)
 			{
 				m_processController.NextStage();
@@ -679,64 +679,64 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void ActionOnBlueBan(bool _1, List<int> _1)
+	private void ActionOnBlueBan(bool p1, List<int> p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			ActionOnBanPick(PeakArenaPlayerType.Blue, BanpickType.BanpickType_Ban, _1);
+			ActionOnBanPick(PeakArenaPlayerType.Blue, BanpickType.BanpickType_Ban, p2);
 		}
 	}
 
-	private void ActionOnBluePick(bool _1, List<int> _1)
+	private void ActionOnBluePick(bool p1, List<int> p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			ActionOnBanPick(PeakArenaPlayerType.Blue, BanpickType.BanpickType_Pick, _1);
+			ActionOnBanPick(PeakArenaPlayerType.Blue, BanpickType.BanpickType_Pick, p2);
 			return;
 		}
 		m_mainCtrl.RefreshPickedHeroes();
 		m_mainCtrl.RefreshAssistInfo();
 	}
 
-	private void ActionOnRedBan(bool _1, List<int> _1)
+	private void ActionOnRedBan(bool p1, List<int> p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			ActionOnBanPick(PeakArenaPlayerType.Red, BanpickType.BanpickType_Ban, _1);
+			ActionOnBanPick(PeakArenaPlayerType.Red, BanpickType.BanpickType_Ban, p2);
 		}
 	}
 
-	private void ActionOnRedPick(bool _1, List<int> _1)
+	private void ActionOnRedPick(bool p1, List<int> p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			ActionOnBanPick(PeakArenaPlayerType.Red, BanpickType.BanpickType_Pick, _1);
+			ActionOnBanPick(PeakArenaPlayerType.Red, BanpickType.BanpickType_Pick, p2);
 			return;
 		}
 		m_mainCtrl.RefreshPickedHeroes();
 		m_mainCtrl.RefreshAssistInfo();
 	}
 
-	private void ActionOnBanPick(PeakArenaPlayerType _1, BanpickType _1, List<int> _1)
+	private void ActionOnBanPick(PeakArenaPlayerType p1, BanpickType p2, List<int> p3)
 	{
-		if (!m_processController.isActionDone && SendBanPickMsg(_1, _1, _1) && (m_processController.currentStage == PeakArenaStage.BluePlayerBanHero || m_processController.currentStage == PeakArenaStage.BluePlayerChooseHero || m_processController.currentStage == PeakArenaStage.RedPlayerBanHero || m_processController.currentStage == PeakArenaStage.RedPlayerChooseHero))
+		if (!m_processController.isActionDone && SendBanPickMsg(p1, p2, p3) && (m_processController.currentStage == PeakArenaStage.BluePlayerBanHero || m_processController.currentStage == PeakArenaStage.BluePlayerChooseHero || m_processController.currentStage == PeakArenaStage.RedPlayerBanHero || m_processController.currentStage == PeakArenaStage.RedPlayerChooseHero))
 		{
 			m_processController.ActionDone(m_processController.currentStage);
 		}
 	}
 
-	private void EventOnBanPickOk(PeakArenaPlayerType _1, BanpickType _1, List<int> _1)
+	private void EventOnBanPickOk(PeakArenaPlayerType p1, BanpickType p2, List<int> p3)
 	{
 		m_tempIntList.Clear();
-		if (_1 != null && _1.Count > 0)
+		if (p3 != null && p3.Count > 0)
 		{
-			m_tempIntList.AddRange(_1);
+			m_tempIntList.AddRange(p3);
 		}
-		Debug.Log($"PeakArenaBanPickUITask OnBanPickOk. actor={_1}, operation={_1},operandCount={m_tempIntList.Count}");
-		switch (_1)
+		Debug.Log($"PeakArenaBanPickUITask OnBanPickOk. actor={p1}, operation={p2},operandCount={m_tempIntList.Count}");
+		switch (p1)
 		{
 		case PeakArenaPlayerType.Blue:
-			switch (_1)
+			switch (p2)
 			{
 			case BanpickType.BanpickType_Ban:
 				if (m_processController.currentStage == PeakArenaStage.BluePlayerBanHero)
@@ -770,12 +770,12 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 				}
 				break;
 			default:
-				Debug.LogWarningFormat("PeakArenaBanPickUITask 未知BanPick行为：{0}", _1);
+				Debug.LogWarningFormat("PeakArenaBanPickUITask 未知BanPick行为：{0}", p2);
 				break;
 			}
 			break;
 		case PeakArenaPlayerType.Red:
-			switch (_1)
+			switch (p2)
 			{
 			case BanpickType.BanpickType_Ban:
 				if (m_processController.currentStage == PeakArenaStage.RedPlayerBanHero)
@@ -809,17 +809,17 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 				}
 				break;
 			default:
-				Debug.LogWarningFormat("PeakArenaBanPickUITask 未知BanPick行为：{0}", _1);
+				Debug.LogWarningFormat("PeakArenaBanPickUITask 未知BanPick行为：{0}", p2);
 				break;
 			}
 			break;
 		default:
-			Debug.LogErrorFormat("PeakArenaBanPickUITask 未知操作方:{0}", _1);
+			Debug.LogErrorFormat("PeakArenaBanPickUITask 未知操作方:{0}", p1);
 			break;
 		}
 	}
 
-	private void OnTimerTick_RealTime(PeakArenaStage _1)
+	private void OnTimerTick_RealTime(PeakArenaStage p1)
 	{
 		if ((bool)m_mainCtrl)
 		{
@@ -827,28 +827,28 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnTimeOut_RealTime(PeakArenaStage _1)
+	private void OnTimeOut_RealTime(PeakArenaStage p1)
 	{
-		Debug.Log("PeakArenaBanPickUITask 超时点：" + _1);
-		if (_1 != PeakArenaStage.DecideFirstHand && _1 != PeakArenaStage.AdjustHero && _1 != PeakArenaStage.BluePlayerBanHero && _1 != PeakArenaStage.BluePlayerChooseHero && _1 != PeakArenaStage.RedPlayerBanHero && _1 != PeakArenaStage.RedPlayerChooseHero && _1 == PeakArenaStage.BattleReady)
+		Debug.Log("PeakArenaBanPickUITask 超时点：" + p1);
+		if (p1 != PeakArenaStage.DecideFirstHand && p1 != PeakArenaStage.AdjustHero && p1 != PeakArenaStage.BluePlayerBanHero && p1 != PeakArenaStage.BluePlayerChooseHero && p1 != PeakArenaStage.RedPlayerBanHero && p1 != PeakArenaStage.RedPlayerChooseHero && p1 == PeakArenaStage.BattleReady)
 		{
 			SendBattleReadyMsg();
 			m_processController.NextStage();
 		}
 	}
 
-	private void OnActionDone_RealTime(PeakArenaStage _1)
+	private void OnActionDone_RealTime(PeakArenaStage p1)
 	{
 		if ((bool)m_mainCtrl)
 		{
-			m_mainCtrl.RefreshStageOnActionDone(_1);
+			m_mainCtrl.RefreshStageOnActionDone(p1);
 		}
 	}
 
-	private void OnStageChangeTo_RealTime(PeakArenaStage _1)
+	private void OnStageChangeTo_RealTime(PeakArenaStage p1)
 	{
-		Debug.Log("OnStageChangeTo_RealTime: " + _1);
-		if (_1 == PeakArenaStage.AdjustHero)
+		Debug.Log("OnStageChangeTo_RealTime: " + p1);
+		if (p1 == PeakArenaStage.AdjustHero)
 		{
 			_ = (bool)m_mainCtrl;
 		}
@@ -863,104 +863,104 @@ public class PeakArenaPlusBanPickUITask(string _1) : UITask(_1)
 	{
 	}
 
-	private bool SendDecideFirstHandMsg(PeakArenaPlayerType _1, bool _1)
+	private bool SendDecideFirstHandMsg(PeakArenaPlayerType p1, bool p2)
 	{
-		ControllerId controllerId = ((_1 != PeakArenaPlayerType.Blue) ? ControllerId.ControllerId_DefendPlayer0 : ControllerId.ControllerId_AttackPlayer0);
-		bool flag = m_playerContext.SetFirstAction(controllerId, _1, out var _2);
+		ControllerId p3 = ((p1 != PeakArenaPlayerType.Blue) ? ControllerId.ControllerId_DefendPlayer0 : ControllerId.ControllerId_AttackPlayer0);
+		bool flag = m_playerContext.SetFirstAction(p3, p2, out var p4);
 		if (!flag)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p4);
 		}
 		return flag;
 	}
 
-	private bool SendAdjustHeroMsg(PeakArenaPlayerType _1, List<int> _1)
+	private bool SendAdjustHeroMsg(PeakArenaPlayerType p1, List<int> p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
-			_1 = m_emptyIntList;
+			p2 = m_emptyIntList;
 		}
-		ControllerId controllerId = ((_1 != PeakArenaPlayerType.Blue) ? ControllerId.ControllerId_DefendPlayer0 : ControllerId.ControllerId_AttackPlayer0);
-		bool flag = m_playerContext.UpdatePrepareTeam(controllerId, _1, out var _2);
+		ControllerId p3 = ((p1 != PeakArenaPlayerType.Blue) ? ControllerId.ControllerId_DefendPlayer0 : ControllerId.ControllerId_AttackPlayer0);
+		bool flag = m_playerContext.UpdatePrepareTeam(p3, p2, out var p4);
 		if (!flag)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p4);
 		}
 		return flag;
 	}
 
-	private bool SendBanPickMsg(PeakArenaPlayerType _1, BanpickType _1, List<int> _1)
+	private bool SendBanPickMsg(PeakArenaPlayerType p1, BanpickType p2, List<int> p3)
 	{
-		if (_1 == null)
+		if (p3 == null)
 		{
-			_1 = m_emptyIntList;
+			p3 = m_emptyIntList;
 		}
-		ControllerId controllerId = ((_1 != PeakArenaPlayerType.Blue) ? ControllerId.ControllerId_DefendPlayer0 : ControllerId.ControllerId_AttackPlayer0);
-		bool flag = m_playerContext.ManualActionCtxBanPick(controllerId, (int)_1, _1, out var _2);
+		ControllerId p4 = ((p1 != PeakArenaPlayerType.Blue) ? ControllerId.ControllerId_DefendPlayer0 : ControllerId.ControllerId_AttackPlayer0);
+		bool flag = m_playerContext.ManualActionCtxBanPick(p4, (int)p2, p3, out var p5);
 		if (!flag)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p5);
 		}
 		return flag;
 	}
 
-	private void OnPrePick(PeakArenaPlayerType _1, BanpickType _1, List<int> _1)
+	private void OnPrePick(PeakArenaPlayerType p1, BanpickType p2, List<int> p3)
 	{
-		Debug.Log("PeakArenaPlusBanPickUITask OnPrePick: " + _1.ToString() + ", " + _1.ToString() + ", " + _1.Count);
-		SendBanPickMsg(_1, _1, _1);
+		Debug.Log("PeakArenaPlusBanPickUITask OnPrePick: " + p1.ToString() + ", " + p2.ToString() + ", " + p3.Count);
+		SendBanPickMsg(p1, p2, p3);
 	}
 
 	private void SendBattleReadyMsg()
 	{
 	}
 
-	private void OnEventServerBanPickSetFirstHand(ControllerId _1)
+	private void OnEventServerBanPickSetFirstHand(ControllerId p1)
 	{
-		Debug.Log($"PeakArenaBanPickUITask server event banpick SetFirstHand: controller={_1}");
-		PeakArenaPlayerType peakArenaPlayerType = ((_1 != ControllerId.ControllerId_AttackPlayer0) ? PeakArenaPlayerType.Red : PeakArenaPlayerType.Blue);
-		EventOnDecideFirstHandOK(peakArenaPlayerType);
+		Debug.Log($"PeakArenaBanPickUITask server event banpick SetFirstHand: controller={p1}");
+		PeakArenaPlayerType p2 = ((p1 != ControllerId.ControllerId_AttackPlayer0) ? PeakArenaPlayerType.Red : PeakArenaPlayerType.Blue);
+		EventOnDecideFirstHandOK(p2);
 	}
 
-	private void OnEventServerBanPickUpdateTeam(ControllerId _1, List<int> _1)
+	private void OnEventServerBanPickUpdateTeam(ControllerId p1, List<int> p2)
 	{
-		Debug.Log($"PeakArenaBanPickUITask server event banpick UpdateTeam: controller={_1}, num={_1?.Count ?? 0}");
-		PeakArenaPlayerType peakArenaPlayerType = ((_1 != ControllerId.ControllerId_AttackPlayer0) ? PeakArenaPlayerType.Red : PeakArenaPlayerType.Blue);
-		EventOnAdjustHeroOk(peakArenaPlayerType, _1);
+		Debug.Log($"PeakArenaBanPickUITask server event banpick UpdateTeam: controller={p1}, num={p2?.Count ?? 0}");
+		PeakArenaPlayerType p3 = ((p1 != ControllerId.ControllerId_AttackPlayer0) ? PeakArenaPlayerType.Red : PeakArenaPlayerType.Blue);
+		EventOnAdjustHeroOk(p3, p2);
 	}
 
-	private void OnEventServerBanPickSequenceStart(ControllerId _1, int _1, int _1, long _1)
+	private void OnEventServerBanPickSequenceStart(ControllerId p1, int p2, int p3, long p4)
 	{
-		Debug.Log($"PeakArenaBanPickUITask server event banpick onstart: controller={_1}, op={(BanpickType)_1}, num={_1}");
+		Debug.Log($"PeakArenaBanPickUITask server event banpick onstart: controller={p1}, op={(BanpickType)p2}, num={p3}");
 	}
 
-	private void OnEventServerBanPickSequenceEnd(ControllerId _1, int _1, List<int> _1)
+	private void OnEventServerBanPickSequenceEnd(ControllerId p1, int p2, List<int> p3)
 	{
-		Debug.Log($"PeakArenaBanPickUITask server event banpick onend: controller={_1}, op={(BanpickType)_1}, num={_1.Count}");
-		PeakArenaPlayerType peakArenaPlayerType = ((_1 != ControllerId.ControllerId_AttackPlayer0) ? PeakArenaPlayerType.Red : PeakArenaPlayerType.Blue);
-		EventOnBanPickOk(peakArenaPlayerType, (BanpickType)_1, _1);
+		Debug.Log($"PeakArenaBanPickUITask server event banpick onend: controller={p1}, op={(BanpickType)p2}, num={p3.Count}");
+		PeakArenaPlayerType p4 = ((p1 != ControllerId.ControllerId_AttackPlayer0) ? PeakArenaPlayerType.Red : PeakArenaPlayerType.Blue);
+		EventOnBanPickOk(p4, (BanpickType)p2, p3);
 	}
 
-	private void OnEventServerPrePick(ControllerId _1, int _1, List<int> _1)
+	private void OnEventServerPrePick(ControllerId p1, int p2, List<int> p3)
 	{
-		Debug.Log($"PeakArenaBanPickUITask server event prepick: controller={_1}, op={(BanpickType)_1}, num={_1.Count}");
-		if (_1 == 2 && !(m_mainCtrl == null))
+		Debug.Log($"PeakArenaBanPickUITask server event prepick: controller={p1}, op={(BanpickType)p2}, num={p3.Count}");
+		if (p2 == 2 && !(m_mainCtrl == null))
 		{
-			if (_1 == ControllerId.ControllerId_AttackPlayer0 || 1 == 0)
+			if (p1 == ControllerId.ControllerId_AttackPlayer0 || 1 == 0)
 			{
-				m_mainCtrl.RefreshPickedHeroes(_1);
+				m_mainCtrl.RefreshPickedHeroes(p3);
 			}
 			else
 			{
-				m_mainCtrl.RefreshPickedHeroes(null, _1);
+				m_mainCtrl.RefreshPickedHeroes(null, p3);
 			}
 			m_mainCtrl.RefreshAssistInfo();
 		}
 	}
 
-	private void OnEventServerBanPickCommandNtf(ControllerId _1, int _1, List<int> _1)
+	private void OnEventServerBanPickCommandNtf(ControllerId p1, int p2, List<int> p3)
 	{
-		Debug.Log($"PeakArenaBanPickUITask server banpick CommandNtf: controller={_1}, op={(BanpickType)_1}, num={_1.Count}");
-		PeakArenaPlayerType peakArenaPlayerType = ((_1 != ControllerId.ControllerId_AttackPlayer0) ? PeakArenaPlayerType.Red : PeakArenaPlayerType.Blue);
-		EventOnBanPickOk(peakArenaPlayerType, (BanpickType)_1, _1);
+		Debug.Log($"PeakArenaBanPickUITask server banpick CommandNtf: controller={p1}, op={(BanpickType)p2}, num={p3.Count}");
+		PeakArenaPlayerType p4 = ((p1 != ControllerId.ControllerId_AttackPlayer0) ? PeakArenaPlayerType.Red : PeakArenaPlayerType.Blue);
+		EventOnBanPickOk(p4, (BanpickType)p2, p3);
 	}
 }

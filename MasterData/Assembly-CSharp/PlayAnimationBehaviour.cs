@@ -4,7 +4,7 @@ using UnityEngine.Playables;
 [Serializable]
 public class PlayAnimationBehaviour : TimelineBehaviourEx
 {
-	public override void OnBehaviourPlay(Playable _1, FrameData _1)
+	public override void OnBehaviourPlay(Playable p1, FrameData p2)
 	{
 		PlayAnimationClip playAnimationClip = m_clip as PlayAnimationClip;
 		if (playAnimationClip == null)

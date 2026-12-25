@@ -28,11 +28,11 @@ public class BotGamePreviewBotNetTask : NetWorkTaskBase<BotGamePreviewBotNetTask
 		m_playerContext.EventOnBotGamePreviewBotAck -= OnAck;
 	}
 
-	private void OnAck(int _1, List<BotGamePreviewBotItemInfo> _1, Dictionary<string, UserSummary> _1)
+	private void OnAck(int p1, List<BotGamePreviewBotItemInfo> p2, Dictionary<string, UserSummary> p3)
 	{
-		Result = _1;
-		PreviewInfos = _1 ?? new List<BotGamePreviewBotItemInfo>();
-		UsersSummary = _1;
+		Result = p1;
+		PreviewInfos = p2 ?? new List<BotGamePreviewBotItemInfo>();
+		UsersSummary = p3;
 		OnTransactionComplete();
 	}
 }

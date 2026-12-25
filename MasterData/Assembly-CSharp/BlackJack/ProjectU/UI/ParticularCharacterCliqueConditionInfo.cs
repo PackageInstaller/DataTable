@@ -12,8 +12,8 @@ public class ParticularCharacterCliqueConditionInfo : CliqueSingleParamBoolCondi
 		AddParamInfo(ECliqueConditionParamType.CharacterName);
 	}
 
-	public override bool Check(IStaticActor _1)
+	public override bool Check(IStaticActor p1)
 	{
-		return _1._0024MIC() == GetParam(0);
+		return p1._0024IJC() == GetParam(0);
 	}
 }

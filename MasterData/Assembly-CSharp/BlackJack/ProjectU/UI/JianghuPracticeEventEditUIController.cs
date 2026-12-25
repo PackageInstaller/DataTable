@@ -74,36 +74,36 @@ public class JianghuPracticeEventEditUIController : UIControllerBase
 		});
 	}
 
-	private void OnSaveEditOneEvent(int _1, List<int> _1, List<int> _1)
+	private void OnSaveEditOneEvent(int p1, List<int> p2, List<int> p3)
 	{
-		ConfigDataCliqueChallengeEventInfo configDataCliqueChallengeEventInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeEventInfo(_1);
-		bool flag = m_model.CanEventComplete(_1, _1, out var _2);
-		m_model.CanEventComplete(_1, _1, out _2);
-		if (m_model.CanEventComplete(_1, _1, out _2))
+		ConfigDataCliqueChallengeEventInfo configDataCliqueChallengeEventInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeEventInfo(p1);
+		bool p4 = m_model.CanEventComplete(p1, p2, out var p5);
+		m_model.CanEventComplete(p1, p3, out p5);
+		if (m_model.CanEventComplete(p1, p3, out p5))
 		{
-			if (!m_model.CanEventComplete(_1, _1, out _2))
+			if (!m_model.CanEventComplete(p1, p2, out p5))
 			{
-				JiangHuEventRsltPopUpUITask.StartUITask(_1: false, configDataCliqueChallengeEventInfo.CliqueEventType);
+				JiangHuEventRsltPopUpUITask.StartUITask(p1: false, configDataCliqueChallengeEventInfo.CliqueEventType);
 			}
 		}
-		else if (m_model.CanEventComplete(_1, _1, out _2))
+		else if (m_model.CanEventComplete(p1, p2, out p5))
 		{
-			JiangHuEventRsltPopUpUITask.StartUITask(_1: true, configDataCliqueChallengeEventInfo.CliqueEventType);
+			JiangHuEventRsltPopUpUITask.StartUITask(p1: true, configDataCliqueChallengeEventInfo.CliqueEventType);
 		}
-		m_rightPanelCtrl.RefreshSingleEvent(_1, _1, flag);
+		m_rightPanelCtrl.RefreshSingleEvent(p1, p2, p4);
 	}
 
-	private void OnSaveAllEditing(List<JianghuEventParamInfo> _1)
+	private void OnSaveAllEditing(List<JianghuEventParamInfo> p1)
 	{
 		if (EventOnSaveEditedResult != null)
 		{
-			EventOnSaveEditedResult(_1);
+			EventOnSaveEditedResult(p1);
 		}
 	}
 
-	public UIProcess CreateUIProcess(string _1)
+	public UIProcess CreateUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainState, _1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainState, p1);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -112,13 +112,13 @@ public class JianghuPracticeEventEditUIController : UIControllerBase
 		return m_rightPanelCtrl.GetCurSelectedEventId();
 	}
 
-	public void UpdateView(JianghuPracticeDataModel _1, CliqueChallengeCliqueType _1)
+	public void UpdateView(JianghuPracticeDataModel p1, CliqueChallengeCliqueType p2)
 	{
-		m_model = _1;
-		m_leftPanelCtrl.UpdateDefaultView(_1);
-		m_rightPanelCtrl.RefreshView(_1.ProvideAllCopiedEventsByCliqueType(_1), _1, _1);
-		m_starButtonCtrl.InitView(_1, _1);
-		m_panelTitleCtrl.SetState(_1);
+		m_model = p1;
+		m_leftPanelCtrl.UpdateDefaultView(p1);
+		m_rightPanelCtrl.RefreshView(p1.ProvideAllCopiedEventsByCliqueType(p2), p2, p1);
+		m_starButtonCtrl.InitView(p1, p2);
+		m_panelTitleCtrl.SetState(p2);
 	}
 
 	public void UnRegisterEvent()

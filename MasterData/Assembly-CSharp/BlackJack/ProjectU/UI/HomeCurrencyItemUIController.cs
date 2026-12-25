@@ -26,12 +26,12 @@ public class HomeCurrencyItemUIController : UIControllerBase
 
 	public event Action<HomeCurrencyItemUIController> EventOnClick;
 
-	public void ShowItem(int _1)
+	public void ShowItem(int p1)
 	{
-		ConfItem = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfItem = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		m_coinIcon.sprite = AssetUtility.GetSprite(ConfItem.ItemIcon);
-		int num = GameStaticVar.gamePlayer._0024GHD(ConfItem.ItemType, _1);
-		int num2 = GameStaticVar.gamePlayer._0024rtd(ConfItem.ItemType, _1);
+		int num = GameStaticVar.gamePlayer._0024IID(ConfItem.ItemType, p1);
+		int num2 = GameStaticVar.gamePlayer._0024tud(ConfItem.ItemType, p1);
 		m_text1.text = num2.ToString();
 		m_text2.text = num.ToString();
 		if (num2 >= num)

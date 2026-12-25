@@ -168,7 +168,7 @@ public sealed class ConfigDataStrangeMazeInfo : IMessage<ConfigDataStrangeMazeIn
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(TitleStrKey);
+	public string Name => ConfigDataUtils._0024Shb(TitleStrKey);
 
 	[DebuggerNonUserCode]
 	public string ContentStrKey
@@ -183,7 +183,7 @@ public sealed class ConfigDataStrangeMazeInfo : IMessage<ConfigDataStrangeMazeIn
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024MGb(ContentStrKey);
+	public string Content => ConfigDataUtils._0024Shb(ContentStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataStrangeMazeInfo()
@@ -191,21 +191,21 @@ public sealed class ConfigDataStrangeMazeInfo : IMessage<ConfigDataStrangeMazeIn
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataStrangeMazeInfo(ConfigDataStrangeMazeInfo _1)
+	public ConfigDataStrangeMazeInfo(ConfigDataStrangeMazeInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityId_ = _1.ActivityId_;
-		KeyItemId_ = _1.KeyItemId_;
-		KeyEvents_ = _1.KeyEvents_.Clone();
-		BossEventGroupId_ = _1.BossEventGroupId_;
-		WorldMapId_ = _1.WorldMapId_;
-		BossNormalEventInfo_ = _1.BossNormalEventInfo_.Clone();
-		UnLockedEvents_ = _1.UnLockedEvents_.Clone();
-		ShowItems_ = _1.ShowItems_.Clone();
-		TitleStrKey_ = _1.TitleStrKey_;
-		ContentStrKey_ = _1.ContentStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityId_ = p1.ActivityId_;
+		KeyItemId_ = p1.KeyItemId_;
+		KeyEvents_ = p1.KeyEvents_.Clone();
+		BossEventGroupId_ = p1.BossEventGroupId_;
+		WorldMapId_ = p1.WorldMapId_;
+		BossNormalEventInfo_ = p1.BossNormalEventInfo_.Clone();
+		UnLockedEvents_ = p1.UnLockedEvents_.Clone();
+		ShowItems_ = p1.ShowItems_.Clone();
+		TitleStrKey_ = p1.TitleStrKey_;
+		ContentStrKey_ = p1.ContentStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -215,67 +215,67 @@ public sealed class ConfigDataStrangeMazeInfo : IMessage<ConfigDataStrangeMazeIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataStrangeMazeInfo);
+		return Equals(p1 as ConfigDataStrangeMazeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataStrangeMazeInfo _1)
+	public bool Equals(ConfigDataStrangeMazeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (KeyItemId != _1.KeyItemId)
+		if (KeyItemId != p1.KeyItemId)
 		{
 			return false;
 		}
-		if (!KeyEvents_.Equals(_1.KeyEvents_))
+		if (!KeyEvents_.Equals(p1.KeyEvents_))
 		{
 			return false;
 		}
-		if (BossEventGroupId != _1.BossEventGroupId)
+		if (BossEventGroupId != p1.BossEventGroupId)
 		{
 			return false;
 		}
-		if (WorldMapId != _1.WorldMapId)
+		if (WorldMapId != p1.WorldMapId)
 		{
 			return false;
 		}
-		if (!BossNormalEventInfo_.Equals(_1.BossNormalEventInfo_))
+		if (!BossNormalEventInfo_.Equals(p1.BossNormalEventInfo_))
 		{
 			return false;
 		}
-		if (!UnLockedEvents_.Equals(_1.UnLockedEvents_))
+		if (!UnLockedEvents_.Equals(p1.UnLockedEvents_))
 		{
 			return false;
 		}
-		if (!ShowItems_.Equals(_1.ShowItems_))
+		if (!ShowItems_.Equals(p1.ShowItems_))
 		{
 			return false;
 		}
-		if (TitleStrKey != _1.TitleStrKey)
+		if (TitleStrKey != p1.TitleStrKey)
 		{
 			return false;
 		}
-		if (ContentStrKey != _1.ContentStrKey)
+		if (ContentStrKey != p1.ContentStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -328,50 +328,50 @@ public sealed class ConfigDataStrangeMazeInfo : IMessage<ConfigDataStrangeMazeIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityId);
 		}
 		if (KeyItemId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(KeyItemId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(KeyItemId);
 		}
-		KeyEvents_.WriteTo(_1, _repeated_KeyEvents_codec);
+		KeyEvents_.WriteTo(p1, _repeated_KeyEvents_codec);
 		if (BossEventGroupId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(BossEventGroupId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(BossEventGroupId);
 		}
 		if (WorldMapId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(WorldMapId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(WorldMapId);
 		}
-		BossNormalEventInfo_.WriteTo(_1, _repeated_BossNormalEventInfo_codec);
-		UnLockedEvents_.WriteTo(_1, _repeated_UnLockedEvents_codec);
-		ShowItems_.WriteTo(_1, _repeated_ShowItems_codec);
+		BossNormalEventInfo_.WriteTo(p1, _repeated_BossNormalEventInfo_codec);
+		UnLockedEvents_.WriteTo(p1, _repeated_UnLockedEvents_codec);
+		ShowItems_.WriteTo(p1, _repeated_ShowItems_codec);
 		if (TitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(TitleStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(TitleStrKey);
 		}
 		if (ContentStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(ContentStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(ContentStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -419,28 +419,28 @@ public sealed class ConfigDataStrangeMazeInfo : IMessage<ConfigDataStrangeMazeIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataStrangeMazeInfo _1)
+	public void MergeFrom(ConfigDataStrangeMazeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
-		if (_1.KeyItemId != 0)
+		if (p1.KeyItemId != 0)
 		{
-			KeyItemId = _1.KeyItemId;
+			KeyItemId = p1.KeyItemId;
 		}
 		if (KeyEvents_ == CommonFields.DefaultIntPairs)
 		{
 			KeyEvents_ = CommonFields.TempIntPairs;
-			KeyEvents_.Add(_1.KeyEvents_);
+			KeyEvents_.Add(p1.KeyEvents_);
 			if (KeyEvents_.Count != 0)
 			{
 				CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -452,20 +452,20 @@ public sealed class ConfigDataStrangeMazeInfo : IMessage<ConfigDataStrangeMazeIn
 		}
 		else
 		{
-			KeyEvents_.Add(_1.KeyEvents_);
+			KeyEvents_.Add(p1.KeyEvents_);
 		}
-		if (_1.BossEventGroupId != 0)
+		if (p1.BossEventGroupId != 0)
 		{
-			BossEventGroupId = _1.BossEventGroupId;
+			BossEventGroupId = p1.BossEventGroupId;
 		}
-		if (_1.WorldMapId != 0)
+		if (p1.WorldMapId != 0)
 		{
-			WorldMapId = _1.WorldMapId;
+			WorldMapId = p1.WorldMapId;
 		}
 		if (BossNormalEventInfo_ == CommonFields.DefaultWayAndEventIds)
 		{
 			BossNormalEventInfo_ = CommonFields.TempWayAndEventIds;
-			BossNormalEventInfo_.Add(_1.BossNormalEventInfo_);
+			BossNormalEventInfo_.Add(p1.BossNormalEventInfo_);
 			if (BossNormalEventInfo_.Count != 0)
 			{
 				CommonFields.TempWayAndEventIds = new RepeatedField<WayAndEventId>();
@@ -477,12 +477,12 @@ public sealed class ConfigDataStrangeMazeInfo : IMessage<ConfigDataStrangeMazeIn
 		}
 		else
 		{
-			BossNormalEventInfo_.Add(_1.BossNormalEventInfo_);
+			BossNormalEventInfo_.Add(p1.BossNormalEventInfo_);
 		}
 		if (UnLockedEvents_ == CommonFields.DefaultIntPairs)
 		{
 			UnLockedEvents_ = CommonFields.TempIntPairs;
-			UnLockedEvents_.Add(_1.UnLockedEvents_);
+			UnLockedEvents_.Add(p1.UnLockedEvents_);
 			if (UnLockedEvents_.Count != 0)
 			{
 				CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -494,12 +494,12 @@ public sealed class ConfigDataStrangeMazeInfo : IMessage<ConfigDataStrangeMazeIn
 		}
 		else
 		{
-			UnLockedEvents_.Add(_1.UnLockedEvents_);
+			UnLockedEvents_.Add(p1.UnLockedEvents_);
 		}
 		if (ShowItems_ == CommonFields.DefaultInts)
 		{
 			ShowItems_ = CommonFields.TempInts;
-			ShowItems_.Add(_1.ShowItems_);
+			ShowItems_.Add(p1.ShowItems_);
 			if (ShowItems_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -511,44 +511,44 @@ public sealed class ConfigDataStrangeMazeInfo : IMessage<ConfigDataStrangeMazeIn
 		}
 		else
 		{
-			ShowItems_.Add(_1.ShowItems_);
+			ShowItems_.Add(p1.ShowItems_);
 		}
-		if (_1.TitleStrKey.Length != 0)
+		if (p1.TitleStrKey.Length != 0)
 		{
-			TitleStrKey = _1.TitleStrKey;
+			TitleStrKey = p1.TitleStrKey;
 		}
-		if (_1.ContentStrKey.Length != 0)
+		if (p1.ContentStrKey.Length != 0)
 		{
-			ContentStrKey = _1.ContentStrKey;
+			ContentStrKey = p1.ContentStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 32u:
-				KeyItemId = _1.ReadInt32();
+				KeyItemId = p1.ReadInt32();
 				break;
 			case 42u:
 				if (KeyEvents_ == CommonFields.DefaultIntPairs)
 				{
 					KeyEvents_ = CommonFields.TempIntPairs;
-					KeyEvents_.AddEntriesFrom(_1, _repeated_KeyEvents_codec);
+					KeyEvents_.AddEntriesFrom(p1, _repeated_KeyEvents_codec);
 					if (KeyEvents_.Count != 0)
 					{
 						CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -560,20 +560,20 @@ public sealed class ConfigDataStrangeMazeInfo : IMessage<ConfigDataStrangeMazeIn
 				}
 				else
 				{
-					KeyEvents_.AddEntriesFrom(_1, _repeated_KeyEvents_codec);
+					KeyEvents_.AddEntriesFrom(p1, _repeated_KeyEvents_codec);
 				}
 				break;
 			case 48u:
-				BossEventGroupId = _1.ReadInt32();
+				BossEventGroupId = p1.ReadInt32();
 				break;
 			case 56u:
-				WorldMapId = _1.ReadInt32();
+				WorldMapId = p1.ReadInt32();
 				break;
 			case 66u:
 				if (BossNormalEventInfo_ == CommonFields.DefaultWayAndEventIds)
 				{
 					BossNormalEventInfo_ = CommonFields.TempWayAndEventIds;
-					BossNormalEventInfo_.AddEntriesFrom(_1, _repeated_BossNormalEventInfo_codec);
+					BossNormalEventInfo_.AddEntriesFrom(p1, _repeated_BossNormalEventInfo_codec);
 					if (BossNormalEventInfo_.Count != 0)
 					{
 						CommonFields.TempWayAndEventIds = new RepeatedField<WayAndEventId>();
@@ -585,14 +585,14 @@ public sealed class ConfigDataStrangeMazeInfo : IMessage<ConfigDataStrangeMazeIn
 				}
 				else
 				{
-					BossNormalEventInfo_.AddEntriesFrom(_1, _repeated_BossNormalEventInfo_codec);
+					BossNormalEventInfo_.AddEntriesFrom(p1, _repeated_BossNormalEventInfo_codec);
 				}
 				break;
 			case 74u:
 				if (UnLockedEvents_ == CommonFields.DefaultIntPairs)
 				{
 					UnLockedEvents_ = CommonFields.TempIntPairs;
-					UnLockedEvents_.AddEntriesFrom(_1, _repeated_UnLockedEvents_codec);
+					UnLockedEvents_.AddEntriesFrom(p1, _repeated_UnLockedEvents_codec);
 					if (UnLockedEvents_.Count != 0)
 					{
 						CommonFields.TempIntPairs = new RepeatedField<IntPair>();
@@ -604,7 +604,7 @@ public sealed class ConfigDataStrangeMazeInfo : IMessage<ConfigDataStrangeMazeIn
 				}
 				else
 				{
-					UnLockedEvents_.AddEntriesFrom(_1, _repeated_UnLockedEvents_codec);
+					UnLockedEvents_.AddEntriesFrom(p1, _repeated_UnLockedEvents_codec);
 				}
 				break;
 			case 80u:
@@ -612,7 +612,7 @@ public sealed class ConfigDataStrangeMazeInfo : IMessage<ConfigDataStrangeMazeIn
 				if (ShowItems_ == CommonFields.DefaultInts)
 				{
 					ShowItems_ = CommonFields.TempInts;
-					ShowItems_.AddEntriesFrom(_1, _repeated_ShowItems_codec);
+					ShowItems_.AddEntriesFrom(p1, _repeated_ShowItems_codec);
 					if (ShowItems_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -624,14 +624,14 @@ public sealed class ConfigDataStrangeMazeInfo : IMessage<ConfigDataStrangeMazeIn
 				}
 				else
 				{
-					ShowItems_.AddEntriesFrom(_1, _repeated_ShowItems_codec);
+					ShowItems_.AddEntriesFrom(p1, _repeated_ShowItems_codec);
 				}
 				break;
 			case 90u:
-				TitleStrKey = string.Intern(_1.ReadString());
+				TitleStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				ContentStrKey = string.Intern(_1.ReadString());
+				ContentStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

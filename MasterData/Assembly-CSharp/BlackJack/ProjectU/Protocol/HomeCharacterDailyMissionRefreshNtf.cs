@@ -46,12 +46,12 @@ public sealed class HomeCharacterDailyMissionRefreshNtf : IMessage<HomeCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public HomeCharacterDailyMissionRefreshNtf(HomeCharacterDailyMissionRefreshNtf _1)
+	public HomeCharacterDailyMissionRefreshNtf(HomeCharacterDailyMissionRefreshNtf p1)
 		: this()
 	{
-		RefreshInfos_ = _1.RefreshInfos_.Clone();
-		ForceUpdateInfos_ = _1.ForceUpdateInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		RefreshInfos_ = p1.RefreshInfos_.Clone();
+		ForceUpdateInfos_ = p1.ForceUpdateInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -61,31 +61,31 @@ public sealed class HomeCharacterDailyMissionRefreshNtf : IMessage<HomeCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as HomeCharacterDailyMissionRefreshNtf);
+		return Equals(p1 as HomeCharacterDailyMissionRefreshNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(HomeCharacterDailyMissionRefreshNtf _1)
+	public bool Equals(HomeCharacterDailyMissionRefreshNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!RefreshInfos_.Equals(_1.RefreshInfos_))
+		if (!RefreshInfos_.Equals(p1.RefreshInfos_))
 		{
 			return false;
 		}
-		if (!ForceUpdateInfos_.Equals(_1.ForceUpdateInfos_))
+		if (!ForceUpdateInfos_.Equals(p1.ForceUpdateInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -108,13 +108,13 @@ public sealed class HomeCharacterDailyMissionRefreshNtf : IMessage<HomeCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		RefreshInfos_.WriteTo(_1, _repeated_RefreshInfos_codec);
-		ForceUpdateInfos_.WriteTo(_1, _repeated_ForceUpdateInfos_codec);
+		RefreshInfos_.WriteTo(p1, _repeated_RefreshInfos_codec);
+		ForceUpdateInfos_.WriteTo(p1, _repeated_ForceUpdateInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,32 +132,32 @@ public sealed class HomeCharacterDailyMissionRefreshNtf : IMessage<HomeCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(HomeCharacterDailyMissionRefreshNtf _1)
+	public void MergeFrom(HomeCharacterDailyMissionRefreshNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			RefreshInfos_.Add(_1.RefreshInfos_);
-			ForceUpdateInfos_.Add(_1.ForceUpdateInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			RefreshInfos_.Add(p1.RefreshInfos_);
+			ForceUpdateInfos_.Add(p1.ForceUpdateInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				RefreshInfos_.AddEntriesFrom(_1, _repeated_RefreshInfos_codec);
+				RefreshInfos_.AddEntriesFrom(p1, _repeated_RefreshInfos_codec);
 				break;
 			case 18u:
-				ForceUpdateInfos_.AddEntriesFrom(_1, _repeated_ForceUpdateInfos_codec);
+				ForceUpdateInfos_.AddEntriesFrom(p1, _repeated_ForceUpdateInfos_codec);
 				break;
 			}
 		}

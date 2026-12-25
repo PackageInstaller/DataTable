@@ -8,49 +8,49 @@ namespace BlackJack.ProjectU.Common;
 public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 {
 	[CompilerGenerated]
-	private bool _0024xX;
+	private bool _0024Ny;
 
 	[CompilerGenerated]
-	private bool _0024XX;
+	private bool _0024oy;
 
 	[CompilerGenerated]
-	private List<CharSimpleInfo> _0024yX;
+	private List<CharSimpleInfo> _0024Oy;
 
 	[CompilerGenerated]
-	private List<int> _0024YX;
+	private List<int> _0024py;
 
 	[CompilerGenerated]
-	private int _0024zX;
+	private int _0024Py;
 
 	[CompilerGenerated]
-	private List<int> _0024ZX;
+	private List<int> _0024qy;
 
 	[CompilerGenerated]
-	private AbysslChallengeNewHardCompletedInfo _0024ay;
+	private AbysslChallengeNewHardCompletedInfo _0024Qy;
 
 	[CompilerGenerated]
-	private int _0024Ay;
+	private int _0024ry;
 
 	[CompilerGenerated]
-	private int _0024by;
+	private int _0024Ry;
 
 	[CompilerGenerated]
-	private int _0024By;
+	private int _0024sy;
 
 	[CompilerGenerated]
-	private DateTime _0024cy;
+	private DateTime _0024Sy;
 
 	public bool FirstHalfPass
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024xX;
+			return _0024Ny;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024xX = value;
+			_0024Ny = value;
 		}
 	}
 
@@ -59,12 +59,12 @@ public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024XX;
+			return _0024oy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XX = value;
+			_0024oy = value;
 		}
 	}
 
@@ -73,12 +73,12 @@ public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024yX;
+			return _0024Oy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024yX = value;
+			_0024Oy = value;
 		}
 	}
 
@@ -87,12 +87,12 @@ public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024YX;
+			return _0024py;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024YX = value;
+			_0024py = value;
 		}
 	}
 
@@ -101,12 +101,12 @@ public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024zX;
+			return _0024Py;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zX = value;
+			_0024Py = value;
 		}
 	}
 
@@ -115,12 +115,12 @@ public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZX;
+			return _0024qy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZX = value;
+			_0024qy = value;
 		}
 	}
 
@@ -129,12 +129,12 @@ public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ay;
+			return _0024Qy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ay = value;
+			_0024Qy = value;
 		}
 	}
 
@@ -143,12 +143,12 @@ public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024Ay;
+			return _0024ry;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Ay = value;
+			_0024ry = value;
 		}
 	}
 
@@ -157,12 +157,12 @@ public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024by;
+			return _0024Ry;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024by = value;
+			_0024Ry = value;
 		}
 	}
 
@@ -171,12 +171,12 @@ public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024By;
+			return _0024sy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024By = value;
+			_0024sy = value;
 		}
 	}
 
@@ -185,12 +185,12 @@ public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024cy;
+			return _0024Sy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024cy = value;
+			_0024Sy = value;
 		}
 	}
 
@@ -203,12 +203,12 @@ public class AbyssChallengeRoundInfo : AbyssChallengeRoundGlobalInfo
 		NextWeeklyRefreshTime = DateTime.MinValue;
 	}
 
-	public ConfigDataAbysslChallengeHalfPartInfo _0024ADb()
+	public ConfigDataAbysslChallengeHalfPartInfo _0024geb()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataAbysslChallengeHalfPartInfo(FirstHalfConfId);
 	}
 
-	public ConfigDataAbysslChallengeHalfPartInfo _0024bDb()
+	public ConfigDataAbysslChallengeHalfPartInfo _0024Geb()
 	{
 		return ConfigDataLoader.Instance.GetConfigDataAbysslChallengeHalfPartInfo(SecondHalfConfId);
 	}

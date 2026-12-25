@@ -9,34 +9,34 @@ public class ScreenColorReverseBehaviour : TimelineBehaviourEx
 {
 	private bool m_isPlayed;
 
-	public override void OnPlayableCreate(Playable _1)
+	public override void OnPlayableCreate(Playable p1)
 	{
-		base.OnPlayableCreate(_1);
+		base.OnPlayableCreate(p1);
 		m_isPlayed = false;
 	}
 
-	public override void OnBehaviourPause(Playable _1, FrameData _1)
+	public override void OnBehaviourPause(Playable p1, FrameData p2)
 	{
-		base.OnBehaviourPause(_1, _1);
+		base.OnBehaviourPause(p1, p2);
 		if (m_isPlayed)
 		{
 			ScreenColorReverseClip screenColorReverseClip = m_clip as ScreenColorReverseClip;
 			if (screenColorReverseClip != null)
 			{
-				Singleton<EventManager>.Instance._0024wNb(EventID.Timeline_ScreenColorReverse, _1: false, screenColorReverseClip.m_isGray);
+				Singleton<EventManager>.Instance._0024cOb(EventID.Timeline_ScreenColorReverse, p2: false, screenColorReverseClip.m_isGray);
 			}
 		}
 	}
 
-	public override void PrepareFrame(Playable _1, FrameData _1)
+	public override void PrepareFrame(Playable p1, FrameData p2)
 	{
-		base.PrepareFrame(_1, _1);
+		base.PrepareFrame(p1, p2);
 		if (!m_isPlayed)
 		{
 			ScreenColorReverseClip screenColorReverseClip = m_clip as ScreenColorReverseClip;
 			if (screenColorReverseClip != null)
 			{
-				Singleton<EventManager>.Instance._0024wNb(EventID.Timeline_ScreenColorReverse, _1: true, screenColorReverseClip.m_isGray);
+				Singleton<EventManager>.Instance._0024cOb(EventID.Timeline_ScreenColorReverse, p2: true, screenColorReverseClip.m_isGray);
 			}
 			m_isPlayed = true;
 		}

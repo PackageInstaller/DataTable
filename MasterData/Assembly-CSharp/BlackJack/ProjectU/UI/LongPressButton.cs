@@ -62,15 +62,15 @@ public class LongPressButton : MonoBehaviour, IPointerDownHandler, IEventSystemH
 		}
 	}
 
-	private void OnApplicationFocus(bool _1)
+	private void OnApplicationFocus(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			OnPressEnd();
 		}
 	}
 
-	public void OnPointerDown(PointerEventData _1)
+	public void OnPointerDown(PointerEventData p1)
 	{
 		m_isPointerDown = true;
 		m_isLongPressTriggered = false;
@@ -78,7 +78,7 @@ public class LongPressButton : MonoBehaviour, IPointerDownHandler, IEventSystemH
 		m_timeFromLastPressingTrigger = 0f;
 	}
 
-	public void OnPointerUp(PointerEventData _1)
+	public void OnPointerUp(PointerEventData p1)
 	{
 		if (m_isPointerDown)
 		{
@@ -104,16 +104,16 @@ public class LongPressButton : MonoBehaviour, IPointerDownHandler, IEventSystemH
 		}
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 	}
 
-	public void OnPointerEnter(PointerEventData _1)
+	public void OnPointerEnter(PointerEventData p1)
 	{
 		m_isPointerInside = true;
 	}
 
-	public void OnPointerExit(PointerEventData _1)
+	public void OnPointerExit(PointerEventData p1)
 	{
 		m_isPointerInside = false;
 	}

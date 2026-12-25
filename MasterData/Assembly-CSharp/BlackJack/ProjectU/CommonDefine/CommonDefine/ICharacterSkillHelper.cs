@@ -13,7 +13,7 @@ public interface ICharacterSkillHelper
 
 	int GetWeaponCurGrade();
 
-	IEnumerable<int> GetInnerForceArcaneSkills(bool _1);
+	IEnumerable<int> GetInnerForceArcaneSkills(bool p1);
 
 	bool IsInnerForcePointReachMax();
 }

@@ -9,10 +9,10 @@ public class FriendGroupChangeOwnerNetTask : NetWorkTaskBase
 
 	private string m_userID;
 
-	public FriendGroupChangeOwnerNetTask(string _1, string _1)
+	public FriendGroupChangeOwnerNetTask(string p1, string p2)
 	{
-		m_chatGroupID = _1;
-		m_userID = _1;
+		m_chatGroupID = p1;
+		m_userID = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,9 +34,9 @@ public class FriendGroupChangeOwnerNetTask : NetWorkTaskBase
 		return true;
 	}
 
-	protected void OnFriendGroupChangeOwnerAck(int _1)
+	protected void OnFriendGroupChangeOwnerAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

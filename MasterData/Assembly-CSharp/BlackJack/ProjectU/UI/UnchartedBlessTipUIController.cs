@@ -39,11 +39,11 @@ public class UnchartedBlessTipUIController : UIControllerBase
 		if (m_canClick)
 		{
 			m_canClick = false;
-			m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, OnCloseEnd);
+			m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, OnCloseEnd);
 		}
 	}
 
-	private void OnCloseEnd(bool _1)
+	private void OnCloseEnd(bool p1)
 	{
 		if (actionOnCloseEnd != null)
 		{
@@ -51,12 +51,12 @@ public class UnchartedBlessTipUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateView(RectTransform _1)
+	public void UpdateView(RectTransform p1)
 	{
 		m_canClick = true;
 		m_mainStateCtrl.SetToUIStateExtra("Show");
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
-		Vector3 worldPoint = _1.parent.TransformPoint(_1.localPosition + new Vector3((0f - _1.rect.width) / 2f, _1.rect.height / 2f, 0f));
+		Vector3 worldPoint = p1.parent.TransformPoint(p1.localPosition + new Vector3((0f - p1.rect.width) / 2f, p1.rect.height / 2f, 0f));
 		Vector2 screenPoint = RectTransformUtility.WorldToScreenPoint(uiSceneGroup1Camera, worldPoint);
 		RectTransformUtility.ScreenPointToLocalPointInRectangle(m_rootRect.parent as RectTransform, screenPoint, uiSceneGroup1Camera, out var localPoint);
 		Vector3 localPosition = default;

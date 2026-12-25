@@ -30,12 +30,12 @@ public class ExchangeItemBuyCtrl : UIControllerBase
 		}
 	}
 
-	public void Show(ExchangeStoreItem _1, ItemUIInfo _1, int _1)
+	public void Show(ExchangeStoreItem p1, ItemUIInfo p2, int p3)
 	{
-		m_maxCount = _1;
+		m_maxCount = p3;
 		if (m_txtItemDes != null)
 		{
-			string desc = _1.m_desc;
+			string desc = p2.m_desc;
 			if (m_txtItemDes is UnderscoreLinkText)
 			{
 				((UnderscoreLinkText)m_txtItemDes).SetContentText(desc);
@@ -45,21 +45,21 @@ public class ExchangeItemBuyCtrl : UIControllerBase
 				m_txtItemDes.text = UnderscoreLinkText.ReplaceLink(desc);
 			}
 		}
-		if (_1._0024ohb() == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel || _1._0024ohb() == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent)
+		if (p1._0024uHb() == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel || p1._0024uHb() == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent)
 		{
-			m_btnBuy.SetActiveSafely(_1: false);
+			m_btnBuy.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_btnBuy.SetActiveSafely(_1: true);
+			m_btnBuy.SetActiveSafely(p2: true);
 		}
 		UpdatePrice();
 	}
 
-	public void Show(FixedStoreItem _1, ItemUIInfo _1, int _1)
+	public void Show(FixedStoreItem p1, ItemUIInfo p2, int p3)
 	{
-		m_maxCount = _1;
-		string desc = _1.m_desc;
+		m_maxCount = p3;
+		string desc = p2.m_desc;
 		if (m_txtItemDes is UnderscoreLinkText)
 		{
 			((UnderscoreLinkText)m_txtItemDes).SetContentText(desc);
@@ -68,7 +68,7 @@ public class ExchangeItemBuyCtrl : UIControllerBase
 		{
 			m_txtItemDes.text = UnderscoreLinkText.ReplaceLink(desc);
 		}
-		m_btnBuy.SetActiveSafely(_1: true);
+		m_btnBuy.SetActiveSafely(p2: true);
 		UpdatePrice();
 	}
 
@@ -78,8 +78,8 @@ public class ExchangeItemBuyCtrl : UIControllerBase
 		m_buyState.ShowBuyState(m_maxCount > 0);
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		UIUtility.OnContentLinkTextClick(_1, _1, m_txtItemDes.gameObject);
+		UIUtility.OnContentLinkTextClick(p1, p2, m_txtItemDes.gameObject);
 	}
 }

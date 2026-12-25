@@ -12,10 +12,10 @@ public class ClimbTowerCompletedWayPointEventReqNetTask : NetWorkTaskBase
 
 	public ClimbTowerCompletedWayPointEventResult m_eventResult { get; private set; }
 
-	public ClimbTowerCompletedWayPointEventReqNetTask(int _1, int _1)
+	public ClimbTowerCompletedWayPointEventReqNetTask(int p1, int p2)
 	{
-		m_towerId = _1;
-		m_eventId = _1;
+		m_towerId = p1;
+		m_eventId = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -46,10 +46,10 @@ public class ClimbTowerCompletedWayPointEventReqNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnClimbTowerCompletedWayPointEventAck(int _1, ClimbTowerCompletedWayPointEventResult _1)
+	private void OnClimbTowerCompletedWayPointEventAck(int p1, ClimbTowerCompletedWayPointEventResult p2)
 	{
-		Result = _1;
-		m_eventResult = _1;
+		Result = p1;
+		m_eventResult = p2;
 		OnTransactionComplete();
 	}
 }

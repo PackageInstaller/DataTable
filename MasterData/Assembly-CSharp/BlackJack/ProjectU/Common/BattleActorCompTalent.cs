@@ -5,44 +5,44 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompTalent : BattleActorCompBase, IBattleActorCompTalent, IBattleActorComp, ICommonActorComp, IBattleActorTalent, IBufProvider
 {
-	private ICommonActorCompBufContainer _0024jn;
+	private ICommonActorCompBufContainer _0024on;
 
-	private ActorPassiveSkill _0024Jn;
+	private ActorPassiveSkill _0024On;
 
-	public BattleActorCompTalent(IBattleActorCompOwner _1)
-		: base(_1)
+	public BattleActorCompTalent(IBattleActorCompOwner p1)
+		: base(p1)
 	{
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		_0024jn = m_owner._0024rGd();
+		_0024on = m_owner._0024tHd();
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
-		_0024jn._0024CNC(this);
-		_0024QQC();
+		_0024on._0024bOC(this);
+		_0024pRC();
 		return true;
 	}
 
-	public BufSrcType _0024KnC()
+	public BufSrcType _0024joC()
 	{
 		return BufSrcType.TalentPassiveSkill;
 	}
 
-	public virtual IEnumerable<int> _0024lnC()
+	public virtual IEnumerable<int> _0024JoC()
 	{
-		int num = _0024rQC();
+		int num = _0024PRC();
 		if (num == 0)
 		{
 			return EnumerableEmptyRefs.EmptyInts;
@@ -55,23 +55,23 @@ public class BattleActorCompTalent : BattleActorCompBase, IBattleActorCompTalent
 		return configDataPassiveSkillInfo.BufIds;
 	}
 
-	public ActorPassiveSkill _0024fIC()
+	public ActorPassiveSkill _0024bJC()
 	{
-		return _0024Jn;
+		return _0024On;
 	}
 
-	public virtual void _0024qQC(IEnumerable<int> _1)
+	public virtual void _0024ORC(IEnumerable<int> p1)
 	{
 	}
 
-	public void _0024QQC()
+	public void _0024pRC()
 	{
-		int num = _0024rQC();
-		_0024Jn = ((num == 0) ? null : ActorSkillFactory._0024XfA(num, m_owner._0024usC()));
+		int num = _0024PRC();
+		_0024On = ((num == 0) ? null : ActorSkillFactory._0024dFA(num, m_owner._0024StC()));
 	}
 
-	protected virtual int _0024rQC()
+	protected virtual int _0024PRC()
 	{
-		return m_owner._0024cfC()._0024JOC();
+		return m_owner._0024XFC()._0024iPC();
 	}
 }

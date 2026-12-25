@@ -23,7 +23,7 @@ public sealed class ConfigDataBufActiveCondTypeAttenationInfo : IMessage<ConfigD
 
 	public const int AttentionActiveCondTypeSetFieldNumber = 4;
 
-	private static readonly FieldCodec<ActorBufActiveCondType> _repeated_AttentionActiveCondTypeSet_codec = FieldCodec.ForEnum(34u, (ActorBufActiveCondType result) => (int)result, (int result) => (ActorBufActiveCondType)result);
+	private static readonly FieldCodec<ActorBufActiveCondType> _repeated_AttentionActiveCondTypeSet_codec = FieldCodec.ForEnum(34u, (ActorBufActiveCondType p1) => (int)p1, (int p1) => (ActorBufActiveCondType)p1);
 
 	private RepeatedField<ActorBufActiveCondType> AttentionActiveCondTypeSet_ = CommonFields.DefaultActorBufActiveCondTypes;
 
@@ -71,13 +71,13 @@ public sealed class ConfigDataBufActiveCondTypeAttenationInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBufActiveCondTypeAttenationInfo(ConfigDataBufActiveCondTypeAttenationInfo _1)
+	public ConfigDataBufActiveCondTypeAttenationInfo(ConfigDataBufActiveCondTypeAttenationInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BufFuncType_ = _1.BufFuncType_;
-		AttentionActiveCondTypeSet_ = _1.AttentionActiveCondTypeSet_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BufFuncType_ = p1.BufFuncType_;
+		AttentionActiveCondTypeSet_ = p1.AttentionActiveCondTypeSet_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ConfigDataBufActiveCondTypeAttenationInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBufActiveCondTypeAttenationInfo);
+		return Equals(p1 as ConfigDataBufActiveCondTypeAttenationInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBufActiveCondTypeAttenationInfo _1)
+	public bool Equals(ConfigDataBufActiveCondTypeAttenationInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BufFuncType != _1.BufFuncType)
+		if (BufFuncType != p1.BufFuncType)
 		{
 			return false;
 		}
-		if (!AttentionActiveCondTypeSet_.Equals(_1.AttentionActiveCondTypeSet_))
+		if (!AttentionActiveCondTypeSet_.Equals(p1.AttentionActiveCondTypeSet_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ConfigDataBufActiveCondTypeAttenationInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BufFuncType != BufFuncType.BufFuncType_Common)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)BufFuncType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)BufFuncType);
 		}
-		AttentionActiveCondTypeSet_.WriteTo(_1, _repeated_AttentionActiveCondTypeSet_codec);
+		AttentionActiveCondTypeSet_.WriteTo(p1, _repeated_AttentionActiveCondTypeSet_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,24 +185,24 @@ public sealed class ConfigDataBufActiveCondTypeAttenationInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBufActiveCondTypeAttenationInfo _1)
+	public void MergeFrom(ConfigDataBufActiveCondTypeAttenationInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.BufFuncType != BufFuncType.BufFuncType_Common)
+		if (p1.BufFuncType != BufFuncType.BufFuncType_Common)
 		{
-			BufFuncType = _1.BufFuncType;
+			BufFuncType = p1.BufFuncType;
 		}
 		if (AttentionActiveCondTypeSet_ == CommonFields.DefaultActorBufActiveCondTypes)
 		{
 			AttentionActiveCondTypeSet_ = CommonFields.TempActorBufActiveCondTypes;
-			AttentionActiveCondTypeSet_.Add(_1.AttentionActiveCondTypeSet_);
+			AttentionActiveCondTypeSet_.Add(p1.AttentionActiveCondTypeSet_);
 			if (AttentionActiveCondTypeSet_.Count != 0)
 			{
 				CommonFields.TempActorBufActiveCondTypes = new RepeatedField<ActorBufActiveCondType>();
@@ -214,34 +214,34 @@ public sealed class ConfigDataBufActiveCondTypeAttenationInfo : IMessage<ConfigD
 		}
 		else
 		{
-			AttentionActiveCondTypeSet_.Add(_1.AttentionActiveCondTypeSet_);
+			AttentionActiveCondTypeSet_.Add(p1.AttentionActiveCondTypeSet_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BufFuncType_ = (BufFuncType)_1.ReadEnum();
+				BufFuncType_ = (BufFuncType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (AttentionActiveCondTypeSet_ == CommonFields.DefaultActorBufActiveCondTypes)
 				{
 					AttentionActiveCondTypeSet_ = CommonFields.TempActorBufActiveCondTypes;
-					AttentionActiveCondTypeSet_.AddEntriesFrom(_1, _repeated_AttentionActiveCondTypeSet_codec);
+					AttentionActiveCondTypeSet_.AddEntriesFrom(p1, _repeated_AttentionActiveCondTypeSet_codec);
 					if (AttentionActiveCondTypeSet_.Count != 0)
 					{
 						CommonFields.TempActorBufActiveCondTypes = new RepeatedField<ActorBufActiveCondType>();
@@ -253,7 +253,7 @@ public sealed class ConfigDataBufActiveCondTypeAttenationInfo : IMessage<ConfigD
 				}
 				else
 				{
-					AttentionActiveCondTypeSet_.AddEntriesFrom(_1, _repeated_AttentionActiveCondTypeSet_codec);
+					AttentionActiveCondTypeSet_.AddEntriesFrom(p1, _repeated_AttentionActiveCondTypeSet_codec);
 				}
 				break;
 			}

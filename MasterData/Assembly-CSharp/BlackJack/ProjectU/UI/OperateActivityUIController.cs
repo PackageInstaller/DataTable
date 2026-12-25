@@ -61,46 +61,46 @@ public class OperateActivityUIController : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void UpdateAllInfos(List<ILBOperationalActivityBase> _1, ILBOperationalActivityBase _1)
+	public void UpdateAllInfos(List<ILBOperationalActivityBase> p1, ILBOperationalActivityBase p2)
 	{
-		m_buttonParentCtrl.UpdateAllInfos(_1, _1);
-		if (_1 == null || _1.Count <= 0)
+		m_buttonParentCtrl.UpdateAllInfos(p1, p2);
+		if (p1 == null || p1.Count <= 0)
 		{
 			CloseAllPanels();
 		}
 	}
 
-	public void SelectInfo(ILBOperationalActivityBase _1)
+	public void SelectInfo(ILBOperationalActivityBase p1)
 	{
-		m_buttonParentCtrl.UpdateInfo(_1);
-		m_buttonParentCtrl.SetSelectState(_1);
-		m_panelParentCtrl.OpenInfo(_1);
+		m_buttonParentCtrl.UpdateInfo(p1);
+		m_buttonParentCtrl.SetSelectState(p1);
+		m_panelParentCtrl.OpenInfo(p1);
 		GameObjectUtility.SetGameObjectChildrenActiveCount(m_bannerImage.gameObject, 0);
-		if (_1 != null && m_bannerPrefabs.ContainsKey(_1._0024PIe()))
+		if (p1 != null && m_bannerPrefabs.ContainsKey(p1._0024Eke()))
 		{
-			m_bannerPrefabs.get_Item(_1._0024PIe()).gameObject.SetActiveSafely(_1: true);
+			m_bannerPrefabs.get_Item(p1._0024Eke()).gameObject.SetActiveSafely(p2: true);
 		}
-		else if (_1 != null && !string.IsNullOrEmpty(_1._0024QIe().Image))
+		else if (p1 != null && !string.IsNullOrEmpty(p1._0024Fke().Image))
 		{
-			GameObject asset = AssetUtility.GetAsset<GameObject>(_1._0024QIe().Image);
+			GameObject asset = AssetUtility.GetAsset<GameObject>(p1._0024Fke().Image);
 			if (null != asset)
 			{
 				GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, m_bannerImage);
-				m_bannerPrefabs.set_Item(_1._0024PIe(), gameObject.transform);
+				m_bannerPrefabs.set_Item(p1._0024Eke(), gameObject.transform);
 			}
 		}
-		ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ((_1 != null) ? ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(_1._0024pIe()) : null);
-		bool flag = ((configDataOperationalActivityDescription != null && _1 != null && _1._0024qIe() == OperationalActivityType.OperationalActivityType_AccumulateDaysLogin) ? true : false);
+		ConfigDataOperationalActivityDescription configDataOperationalActivityDescription = ((p1 != null) ? ConfigDataLoader.Instance.GetConfigDataOperationalActivityDescription(p1._0024eke()) : null);
+		bool flag = ((configDataOperationalActivityDescription != null && p1 != null && p1._0024fke() == OperationalActivityType.OperationalActivityType_AccumulateDaysLogin) ? true : false);
 		m_explainBtn.SetActiveSafely(configDataOperationalActivityDescription != null && !flag);
 		m_explainBtn.transform.SetAsLastSibling();
 		m_sdExplainBtn.SetActiveSafely(flag);
 	}
 
-	public void UpdateInfo(ILBOperationalActivityBase _1)
+	public void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		_1?._0024PIe();
-		m_buttonParentCtrl.UpdateInfo(_1);
-		m_panelParentCtrl.UpdateInfo(_1);
+		p1?._0024Eke();
+		m_buttonParentCtrl.UpdateInfo(p1);
+		m_panelParentCtrl.UpdateInfo(p1);
 	}
 
 	public void RefreshRedPoint()
@@ -110,7 +110,7 @@ public class OperateActivityUIController : UIControllerBase
 
 	public UIProcess CreateUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -123,22 +123,22 @@ public class OperateActivityUIController : UIControllerBase
 		}
 		m_bannerPrefabs.Clear();
 		GameObjectUtility.SetGameObjectChildrenActiveCount(m_bannerImage.gameObject, 0);
-		m_explainBtn.SetActiveSafely(_1: false);
+		m_explainBtn.SetActiveSafely(p2: false);
 	}
 
-	private void EventToggleBtnClickCbInfo(ILBOperationalActivityBase _1)
+	private void EventToggleBtnClickCbInfo(ILBOperationalActivityBase p1)
 	{
 		if (EventPanelActivityBtnClickCb != null)
 		{
-			EventPanelActivityBtnClickCb(_1);
+			EventPanelActivityBtnClickCb(p1);
 		}
 	}
 
-	private void OnPanelItemClick(ILBOperationalActivityBase _1, ActivityParam _1)
+	private void OnPanelItemClick(ILBOperationalActivityBase p1, ActivityParam p2)
 	{
 		if (EventPanelItemClickCb != null)
 		{
-			EventPanelItemClickCb(_1, _1);
+			EventPanelItemClickCb(p1, p2);
 		}
 	}
 

@@ -61,12 +61,12 @@ public sealed class ProGuildBattleLevelGroupInfo : IMessage<ProGuildBattleLevelG
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattleLevelGroupInfo(ProGuildBattleLevelGroupInfo _1)
+	public ProGuildBattleLevelGroupInfo(ProGuildBattleLevelGroupInfo p1)
 		: this()
 	{
-		LevelGroupId_ = _1.LevelGroupId_;
-		PveHeroCfgId_ = _1.PveHeroCfgId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LevelGroupId_ = p1.LevelGroupId_;
+		PveHeroCfgId_ = p1.PveHeroCfgId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProGuildBattleLevelGroupInfo : IMessage<ProGuildBattleLevelG
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattleLevelGroupInfo);
+		return Equals(p1 as ProGuildBattleLevelGroupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattleLevelGroupInfo _1)
+	public bool Equals(ProGuildBattleLevelGroupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LevelGroupId != _1.LevelGroupId)
+		if (LevelGroupId != p1.LevelGroupId)
 		{
 			return false;
 		}
-		if (PveHeroCfgId != _1.PveHeroCfgId)
+		if (PveHeroCfgId != p1.PveHeroCfgId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProGuildBattleLevelGroupInfo : IMessage<ProGuildBattleLevelG
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LevelGroupId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(LevelGroupId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(LevelGroupId);
 		}
 		if (PveHeroCfgId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(PveHeroCfgId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(PveHeroCfgId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProGuildBattleLevelGroupInfo : IMessage<ProGuildBattleLevelG
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattleLevelGroupInfo _1)
+	public void MergeFrom(ProGuildBattleLevelGroupInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.LevelGroupId != 0)
+			if (p1.LevelGroupId != 0)
 			{
-				LevelGroupId = _1.LevelGroupId;
+				LevelGroupId = p1.LevelGroupId;
 			}
-			if (_1.PveHeroCfgId != 0)
+			if (p1.PveHeroCfgId != 0)
 			{
-				PveHeroCfgId = _1.PveHeroCfgId;
+				PveHeroCfgId = p1.PveHeroCfgId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LevelGroupId = _1.ReadInt32();
+				LevelGroupId = p1.ReadInt32();
 				break;
 			case 16u:
-				PveHeroCfgId = _1.ReadInt32();
+				PveHeroCfgId = p1.ReadInt32();
 				break;
 			}
 		}

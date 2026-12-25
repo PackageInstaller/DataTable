@@ -68,7 +68,7 @@ public class HotSpringGameResultUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_heroItemPool.Setup(m_heroItemGO, m_heroRootGO);
-		m_heroItemGO.SetActiveSafely(_1: false);
+		m_heroItemGO.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -81,22 +81,22 @@ public class HotSpringGameResultUIController : UIControllerBase
 		m_spineList.Clear();
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1, HotSpringGameStatisticInfo _1)
+	public void UpdateView(int p1, HotSpringGameStatisticInfo p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			Debug.LogError("HotSpringGameResultUIController.UpdateView HotSpringGameStatisticInfo is null");
 			return;
 		}
-		m_levelID = _1;
-		m_statisticInfo = _1;
-		m_roleInfosList = _1.RoleInfos;
+		m_levelID = p1;
+		m_statisticInfo = p2;
+		m_roleInfosList = p2.RoleInfos;
 		UpdatePanel();
 		UpdateHeroIcon();
 	}
@@ -105,7 +105,7 @@ public class HotSpringGameResultUIController : UIControllerBase
 	{
 		foreach (HotSpringGameResulHeroItemUIController heroItemCtrl in m_heroItemCtrlList)
 		{
-			heroItemCtrl.SetActiveSafely(_1: true);
+			heroItemCtrl.SetActiveSafely(p2: true);
 			heroItemCtrl.PlayShowAnim();
 		}
 	}
@@ -143,7 +143,7 @@ public class HotSpringGameResultUIController : UIControllerBase
 		StartCoroutine(IncreaseScoreNumber(m_wishCompleteTimesText, 0f, num));
 		m_limitWishCompleteTimesText.text = num2.ToString();
 		StartCoroutine(IncreaseScoreNumber(m_limitWishCompleteTimesText, 0f, num2));
-		List<HotSpringRoleInteractInfo> list = m_roleInfosList.FindAll((HotSpringRoleInteractInfo hotSpringRoleInteractInfo2) => hotSpringRoleInteractInfo2.Feeling == maxLikability);
+		List<HotSpringRoleInteractInfo> list = m_roleInfosList.FindAll((HotSpringRoleInteractInfo p1) => p1.Feeling == maxLikability);
 		int index = new System.Random().Next(0, list.Count);
 		HotSpringRoleInteractInfo hotSpringRoleInteractInfo = list.get_Item(index);
 		ConfigDataHotSpringRoleInfo configDataHotSpringRoleInfo = ConfigDataLoader.Instance.GetConfigDataHotSpringRoleInfo(hotSpringRoleInteractInfo.RoleId);
@@ -155,8 +155,8 @@ public class HotSpringGameResultUIController : UIControllerBase
 		m_heroItemPool.Deactive();
 		foreach (HotSpringRoleInteractInfo roleInfos in m_roleInfosList)
 		{
-			HotSpringGameResulHeroItemUIController hotSpringGameResulHeroItemUIController = m_heroItemPool.Allocate(out var );
-			if ()
+			HotSpringGameResulHeroItemUIController hotSpringGameResulHeroItemUIController = m_heroItemPool.Allocate(out var p);
+			if (p)
 			{
 				m_heroItemCtrlList.Add(hotSpringGameResulHeroItemUIController);
 			}
@@ -164,31 +164,31 @@ public class HotSpringGameResultUIController : UIControllerBase
 		}
 		foreach (HotSpringGameResulHeroItemUIController heroItemCtrl in m_heroItemCtrlList)
 		{
-			heroItemCtrl.SetActiveSafely(_1: false);
+			heroItemCtrl.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void UpdateRoleSpine(ConfigDataHotSpringRoleInfo _1)
+	private void UpdateRoleSpine(ConfigDataHotSpringRoleInfo p1)
 	{
-		string text = ConfigDataUtils._0024MGb(_1.WordStrKey);
+		string text = ConfigDataUtils._0024Shb(p1.WordStrKey);
 		if (!string.IsNullOrEmpty(text))
 		{
-			m_wordText.SetActiveSafely(_1: true);
+			m_wordText.SetActiveSafely(p2: true);
 			m_wordText.text = text;
 		}
 		else
 		{
-			m_wordText.SetActiveSafely(_1: false);
+			m_wordText.SetActiveSafely(p2: false);
 		}
-		GameObject asset = AssetUtility.GetAsset<GameObject>(ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(_1.RoleShowInfoID).Spine);
+		GameObject asset = AssetUtility.GetAsset<GameObject>(ConfigDataLoader.Instance.GetConfigDataCharacterShowInfo(p1.RoleShowInfoID).Spine);
 		if (asset != null)
 		{
 			if ((bool)m_spineGO)
 			{
-				m_spineGO.SetActiveSafely(_1: false);
+				m_spineGO.SetActiveSafely(p2: false);
 			}
 			GameObject gameObject = UnityEngine.Object.Instantiate(asset, m_spineRoot.transform);
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 			FlatActor component = gameObject.GetComponent<FlatActor>();
 			Vector3 displayPivot = component.displayPivot;
 			gameObject.GetComponent<RectTransform>().anchoredPosition = new Vector2(0f - displayPivot.x, 0f - displayPivot.y);
@@ -198,36 +198,36 @@ public class HotSpringGameResultUIController : UIControllerBase
 		}
 	}
 
-	private IEnumerator IncreaseScoreNumber(Text _1, float _1, float _1)
+	private IEnumerator IncreaseScoreNumber(Text p1, float p2, float p3)
 	{
 		float num = 1.5f;
-		float increasePerSecond = (_1 - _1) / num;
-		float currentNumber = _1;
-		while (currentNumber < _1)
+		float increasePerSecond = (p3 - p2) / num;
+		float currentNumber = p2;
+		while (currentNumber < p3)
 		{
 			float num2 = increasePerSecond * Time.deltaTime;
 			currentNumber += num2;
-			if (currentNumber >= _1)
+			if (currentNumber >= p3)
 			{
-				currentNumber = _1;
+				currentNumber = p3;
 			}
-			_1.text = ((int)currentNumber).ToString();
+			p1.text = ((int)currentNumber).ToString();
 			yield return null;
 		}
-		_1.text = ((int)_1).ToString();
+		p1.text = ((int)p3).ToString();
 	}
 
-	public void PlayVoice(string _1)
+	public void PlayVoice(string p1)
 	{
 		AudioPlayUtility.StopAudio(BlackJack.BJFramework.Runtime.AudioType.NpcSpeech);
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p1))
 		{
-			AudioPlayUtility.PlaySpeechSound(_1);
+			AudioPlayUtility.PlaySpeechSound(p1);
 		}
 	}
 
-	private void PlayAnimation(FlatActor _1, string _1)
+	private void PlayAnimation(FlatActor p1, string p2)
 	{
-		_1.Play("idle_Smile", 0.2f, false);
+		p1.Play("idle_Smile", 0.2f, p3: false);
 	}
 }

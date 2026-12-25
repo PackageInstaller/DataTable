@@ -4,12 +4,12 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompFormationSetupPVPSouShenCard4Replay : BattleCompFormationSetupPVPSouShenCard
 {
-	public BattleCompFormationSetupPVPSouShenCard4Replay(IBattleCompOwner _1, List<PlayerTeamBattleFormationInfo> _1, uint _1)
-		: base(_1, _1, _1)
+	public BattleCompFormationSetupPVPSouShenCard4Replay(IBattleCompOwner p1, List<PlayerTeamBattleFormationInfo> p2, uint p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	public override bool _0024wxC()
+	public override bool _0024WyC()
 	{
 		return true;
 	}

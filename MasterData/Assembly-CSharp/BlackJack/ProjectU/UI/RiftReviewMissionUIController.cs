@@ -38,22 +38,22 @@ public class RiftReviewMissionUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_achievementCtrlPool.Setup(m_missionItem, m_content.gameObject);
-		m_missionItem.SetActiveSafely(_1: false);
-		m_onceTakeButton.SetActiveSafely(_1: false);
+		m_missionItem.SetActiveSafely(p2: false);
+		m_onceTakeButton.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(List<ConfigDataMissionInfo> _1, MissionType _1 = MissionType.MissionType_RiftReview)
+	public void UpdateView(List<ConfigDataMissionInfo> p1, MissionType p2 = MissionType.MissionType_RiftReview)
 	{
-		MissionType = _1;
-		_1.Sort(Compare);
+		MissionType = p2;
+		p1.Sort(Compare);
 		m_achievementCtrlPool.Deactive();
-		foreach (ConfigDataMissionInfo item in _1)
+		foreach (ConfigDataMissionInfo item in p1)
 		{
 			RiftReviewMissionItemUIController riftReviewMissionItemUIController = m_achievementCtrlPool.Allocate();
 			riftReviewMissionItemUIController.UpdateView(item);
@@ -61,23 +61,23 @@ public class RiftReviewMissionUIController : UIControllerBase
 		}
 	}
 
-	public void ShowOnceTakeButton(bool _1 = true)
+	public void ShowOnceTakeButton(bool p1 = true)
 	{
-		m_onceTakeButton.SetActiveSafely(_1);
+		m_onceTakeButton.SetActiveSafely(p1);
 	}
 
-	private int Compare(ConfigDataMissionInfo _1, ConfigDataMissionInfo _1)
+	private int Compare(ConfigDataMissionInfo p1, ConfigDataMissionInfo p2)
 	{
-		if (_1.m_missionState == _1.m_missionState)
+		if (p1.m_missionState == p2.m_missionState)
 		{
-			return _1.SortId - _1.SortId;
+			return p1.SortId - p2.SortId;
 		}
-		return _1.m_missionState - _1.m_missionState;
+		return p1.m_missionState - p2.m_missionState;
 	}
 
-	private void OnRewardButtonClick(UIControllerBase _1)
+	private void OnRewardButtonClick(UIControllerBase p1)
 	{
-		RiftReviewMissionItemUIController riftReviewMissionItemUIController = _1 as RiftReviewMissionItemUIController;
+		RiftReviewMissionItemUIController riftReviewMissionItemUIController = p1 as RiftReviewMissionItemUIController;
 		if (riftReviewMissionItemUIController.GetMissionState() != MissionStateEnum.IsCompleted)
 		{
 			int missionID = riftReviewMissionItemUIController.GetMissionID();

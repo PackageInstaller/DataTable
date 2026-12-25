@@ -35,39 +35,39 @@ public class PeakArenaMapsUICtrl : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_objPool.EventOnPoolObjectCreated += OnItemCreate;
 		m_objPool.CreatePools();
-		m_itemPrefab.SetActiveSafely(_1: false);
+		m_itemPrefab.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(List<PracticeMapUIData> _1)
+	public void UpdateView(List<PracticeMapUIData> p1)
 	{
-		m_mapDatas = _1;
+		m_mapDatas = p1;
 		RefreshListView();
 	}
 
-	private void RefreshListView(bool _1 = true)
+	private void RefreshListView(bool p1 = true)
 	{
 		m_scrollRect.totalCount = ((m_mapDatas != null) ? m_mapDatas.Count : 0);
-		m_scrollRect.RefillCells((!_1) ? m_scrollRect.StartItemIndex : 0, _1);
+		m_scrollRect.RefillCells((!p1) ? m_scrollRect.StartItemIndex : 0, p1);
 	}
 
-	private void OnItemCreate(string _1, GameObject _1)
+	private void OnItemCreate(string p1, GameObject p2)
 	{
-		GameObjectUtility.AddControllerToGameObject<BattlePracticeSelectMapItemUIController>(_1).EventOnItemUpdate += OnItemUpdate;
+		GameObjectUtility.AddControllerToGameObject<BattlePracticeSelectMapItemUIController>(p2).EventOnItemUpdate += OnItemUpdate;
 	}
 
-	private void OnItemUpdate(BattlePracticeSelectMapItemUIController _1)
+	private void OnItemUpdate(BattlePracticeSelectMapItemUIController p1)
 	{
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			PracticeMapUIData valueSafely = m_mapDatas.GetValueSafely(_1.ItemIndex);
-			_1.RefreshView(valueSafely);
-			_1.SetSelect(_1: false);
+			PracticeMapUIData valueSafely = m_mapDatas.GetValueSafely(p1.ItemIndex);
+			p1.RefreshView(valueSafely);
+			p1.SetSelect(p1: false);
 		}
 	}
 }

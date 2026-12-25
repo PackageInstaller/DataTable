@@ -18,12 +18,12 @@ public class StoreBuyFixItemNetTask : NetWorkTaskBase
 
 	public Action<int, int, int, List<BagItem>> OnAck;
 
-	public StoreBuyFixItemNetTask(int _1, int _1, int _1, int _1)
+	public StoreBuyFixItemNetTask(int p1, int p2, int p3, int p4)
 	{
-		m_StoreId = _1;
-		m_ItemID = _1;
-		m_SelIdx = _1;
-		m_count = _1;
+		m_StoreId = p1;
+		m_ItemID = p2;
+		m_SelIdx = p3;
+		m_count = p4;
 		m_autoRetry = false;
 	}
 
@@ -42,13 +42,13 @@ public class StoreBuyFixItemNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnFixedStoreBuytemAck(int _1, int _1, int _1, List<BagItem> _1)
+	private void OnFixedStoreBuytemAck(int p1, int p2, int p3, List<BagItem> p4)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 		if (OnAck != null)
 		{
-			OnAck(_1, _1, _1, _1);
+			OnAck(p1, p2, p3, p4);
 		}
 	}
 

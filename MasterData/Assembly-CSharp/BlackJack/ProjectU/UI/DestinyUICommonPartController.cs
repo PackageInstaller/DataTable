@@ -56,10 +56,10 @@ public class DestinyUICommonPartController : UIControllerBase
 		m_uiHeroListBtn.onClick.AddListener(OnShowHeroList);
 	}
 
-	public void Show(StaticActor _1)
+	public void Show(StaticActor p1)
 	{
-		m_namePanelCtrl.ShowCharacter(_1);
-		m_curShowActor = _1;
+		m_namePanelCtrl.ShowCharacter(p1);
+		m_curShowActor = p1;
 		m_rootUIState.SetToUIStateExtra("ButtonGroup");
 	}
 
@@ -68,14 +68,14 @@ public class DestinyUICommonPartController : UIControllerBase
 		GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 		if (m_curShowActor != null)
 		{
-			m_txtFetterPts.text = m_curShowActor._0024LKd().ToString();
+			m_txtFetterPts.text = m_curShowActor._0024NLd().ToString();
 		}
 	}
 
 	public void OnShowHeroList()
 	{
 		m_rootUIState.SetToUIStateExtra("HeroList");
-		m_heroLstCtrl.Show(m_curShowActor._0024MIC());
+		m_heroLstCtrl.Show(m_curShowActor._0024IJC());
 	}
 
 	public void HideHeroList()
@@ -93,11 +93,11 @@ public class DestinyUICommonPartController : UIControllerBase
 		m_uiBtnGroup.SetToUIStateExtra("FootprintFront");
 	}
 
-	private void OnSelectChar(int _1)
+	private void OnSelectChar(int p1)
 	{
 		if (OnSelectCharAction != null)
 		{
-			OnSelectCharAction(_1);
+			OnSelectCharAction(p1);
 		}
 	}
 }

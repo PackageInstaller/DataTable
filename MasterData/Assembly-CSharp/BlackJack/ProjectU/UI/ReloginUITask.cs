@@ -15,7 +15,7 @@ using UnityEngine.Networking;
 
 namespace BlackJack.ProjectU.UI;
 
-public class ReloginUITask(string _1) : ReloginBySessionUITaskBase(_1)
+public class ReloginUITask(string p1) : ReloginBySessionUITaskBase(p1)
 {
 	private LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -66,15 +66,15 @@ public class ReloginUITask(string _1) : ReloginBySessionUITaskBase(_1)
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		bool result = base.OnStart(_1, _1);
+		bool result = base.OnStart(p1, p2);
 		if (!Enable)
 		{
 			Stop();
 			return result;
 		}
-		if (_1 is ReloginBySessionUIIntent reloginBySessionUIIntent)
+		if (p1 is ReloginBySessionUIIntent reloginBySessionUIIntent)
 		{
 			if (reloginBySessionUIIntent.m_onReloginSuccessCallBack != null)
 			{
@@ -153,7 +153,7 @@ public class ReloginUITask(string _1) : ReloginBySessionUITaskBase(_1)
 			else
 			{
 				m_reloginUIController.ShowWaitForReloginConfirm();
-				EnableUIInput(_1: true);
+				EnableUIInput(p1: true);
 			}
 			break;
 		case "WaitForReloginProcessing":
@@ -161,7 +161,7 @@ public class ReloginUITask(string _1) : ReloginBySessionUITaskBase(_1)
 			break;
 		case "WaitReturnToLoginConfirm":
 			m_reloginUIController.ShowWaitReturnToLoginConfirm();
-			EnableUIInput(_1: true);
+			EnableUIInput(p1: true);
 			break;
 		case "TryToReconnectAutomatically":
 			m_isAutoRelogin = false;
@@ -171,9 +171,9 @@ public class ReloginUITask(string _1) : ReloginBySessionUITaskBase(_1)
 		}
 	}
 
-	protected override void ShowErrorMsg(string _1)
+	protected override void ShowErrorMsg(string p1)
 	{
-		Debug.LogError("ReloginUITask.ShowErrorMsg " + _1);
+		Debug.LogError("ReloginUITask.ShowErrorMsg " + p1);
 	}
 
 	protected override void StartRelogin()
@@ -185,17 +185,17 @@ public class ReloginUITask(string _1) : ReloginBySessionUITaskBase(_1)
 	private void CheckServerMaitainState()
 	{
 		string serverListUrlKey = Singleton<ServerSettingManager>.Instance.ServerListUrlKey;
-		HttpRequest httpRequest = MonoSingleton<HttpManager>.Instance._0024qob(Singleton<ServerSettingManager>.Instance.GetServerSettingInfoValue(serverListUrlKey), 5, _1: true);
+		HttpRequest httpRequest = MonoSingleton<HttpManager>.Instance._0024wOb(Singleton<ServerSettingManager>.Instance.GetServerSettingInfoValue(serverListUrlKey), 5, p3: true);
 		if (httpRequest != null)
 		{
-			MonoSingleton<HttpManager>.Instance._0024rob(httpRequest, OnDownloadServerListSuccess);
+			MonoSingleton<HttpManager>.Instance._0024xOb(httpRequest, OnDownloadServerListSuccess);
 		}
 	}
 
-	private void OnDownloadServerListSuccess(UnityWebRequest _1)
+	private void OnDownloadServerListSuccess(UnityWebRequest p1)
 	{
 		m_reloginUIServerInfo = new LoginUIServerInfo();
-		m_reloginUIServerInfo.ParseServerList(_1.downloadHandler.text);
+		m_reloginUIServerInfo.ParseServerList(p1.downloadHandler.text);
 		ProjectUPlayerContext projectUPlayerContext = ((ProjectUGameManager)GameManager.Instance).PlayerContext as ProjectUPlayerContext;
 		LoginUIServerInfo.ServerInfo serverInfo = m_reloginUIServerInfo.GetServerInfo(projectUPlayerContext.AreaId, projectUPlayerContext.ServerId);
 		if (serverInfo != null && serverInfo.GetState() == LoginUIServerInfo.ServerInfo.State.Maintain)
@@ -204,16 +204,16 @@ public class ReloginUITask(string _1) : ReloginBySessionUITaskBase(_1)
 		}
 	}
 
-	protected override void OnRetryLoginButtonClicked(UIControllerBase _1)
+	protected override void OnRetryLoginButtonClicked(UIControllerBase p1)
 	{
 		if (!(m_retryDeltTime > 0f))
 		{
 			m_retryDeltTime = 3f;
-			base.OnRetryLoginButtonClicked(_1);
+			base.OnRetryLoginButtonClicked(p1);
 		}
 	}
 
-	protected override void OnReturnToLoginConfirmButtonClicked(UIControllerBase _1)
+	protected override void OnReturnToLoginConfirmButtonClicked(UIControllerBase p1)
 	{
 		s_prevReloginSuccessCallBack = null;
 		if (WorldMapTask.Instance() != null)
@@ -232,18 +232,18 @@ public class ReloginUITask(string _1) : ReloginBySessionUITaskBase(_1)
 		ActivityCampMapTask.StopTask();
 		WorldMapStrangeMapTask.StopTask();
 		CommonUITask.CleanCacheSwitchUser();
-		base.OnReturnToLoginConfirmButtonClicked(_1);
+		base.OnReturnToLoginConfirmButtonClicked(p1);
 	}
 
 	protected override void OnPlayerInfoInitEnd()
 	{
 		base.OnPlayerInfoInitEnd();
-		Singleton<EventManager>.Instance._0024vNb(EventID.Reconnect_OnPlayerInfoInitEnd);
+		Singleton<EventManager>.Instance._0024bOb(EventID.Reconnect_OnPlayerInfoInitEnd);
 	}
 
-	protected override bool OnLoginBySessionTokenAck(int _1)
+	protected override bool OnLoginBySessionTokenAck(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			HeartBeatTask heartBeatTask = TaskManager.Instance.FindTaskByName<HeartBeatTask>("HeartBeatTask");
 			if (heartBeatTask == null)
@@ -251,15 +251,15 @@ public class ReloginUITask(string _1) : ReloginBySessionUITaskBase(_1)
 				heartBeatTask = new HeartBeatTask();
 				heartBeatTask.Start();
 			}
-			heartBeatTask._0024job();
+			heartBeatTask._0024pOb();
 		}
-		return base.OnLoginBySessionTokenAck(_1);
+		return base.OnLoginBySessionTokenAck(p1);
 	}
 
 	private bool IsPVEBattle()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (Singleton<ProjectUGameStateMachine>.Instance._0024GOb() == ProjectUGameStateMachine.E_GAMESTATE.E_BATTLE)
+		if (Singleton<ProjectUGameStateMachine>.Instance._0024opb() == ProjectUGameStateMachine.E_GAMESTATE.E_BATTLE)
 		{
 			return !projectUPlayerContext.CurBattleIsOnline();
 		}

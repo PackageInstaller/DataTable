@@ -16,9 +16,9 @@ public class WorldShortStateBtn : MonoBehaviour
 
 	private WorldShortStateEnum m_shortStateEnum;
 
-	public void SetShortStateEnum(WorldShortStateEnum _1)
+	public void SetShortStateEnum(WorldShortStateEnum p1)
 	{
-		m_shortStateEnum = _1;
+		m_shortStateEnum = p1;
 	}
 
 	private void OnEnable()
@@ -31,7 +31,7 @@ public class WorldShortStateBtn : MonoBehaviour
 		CommonUIStateController component = gameObject.GetComponent<CommonUIStateController>();
 		if (!(component == null) && m_shortStateEnum != WorldShortStateEnum.None && m_shortStateEnum == WorldShortStateEnum.SpringFestival)
 		{
-			bool flag = FestivalUtility.CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestival, _1: false) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SpringFestival, _1: false);
+			bool flag = FestivalUtility.CheckActivityOpenBetweenStartAndRewardEnd(OperationalActivityType.OperationalActivityType_SpringFestival, p2: false) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SpringFestival, p2: false);
 			if (component.GetUIStateDescByName("SpringFest") != null)
 			{
 				component.SetToUIStateExtra(flag ? "SpringFest" : "Normal");

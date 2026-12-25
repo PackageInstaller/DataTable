@@ -48,24 +48,24 @@ public class AttackProgressUICtrl : UIControllerBase
 		m_baseProgressBar.wholeNumbers = true;
 	}
 
-	public void UpdateProgress(SBSectChallengeInfo _1)
+	public void UpdateProgress(SBSectChallengeInfo p1)
 	{
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_SBSectMaxBattleTimes);
-		m_remainChallengeTimes.SetTextSafely(Math.Max(0, configDataConfigableConstInt - _1.BattleTimes));
-		int[] array = ConfigDataSelfBuildSectBattleSettlementRule.FindMoraleRange(_1.MyForce);
+		m_remainChallengeTimes.SetTextSafely(Math.Max(0, configDataConfigableConstInt - p1.BattleTimes));
+		int[] array = ConfigDataSelfBuildSectBattleSettlementRule.FindMoraleRange(p1.MyForce);
 		if (array != null && array.Length == 2)
 		{
 			m_baseProgressBar.minValue = array[0];
 			m_baseProgressBar.maxValue = array[1];
 		}
-		m_baseProgressBar.value = _1.GetTotalMorale;
-		List<ConfigDataSelfBuildSectBattleSettlementRule> list = ConfigDataSelfBuildSectBattleSettlementRule.FindRules(_1.MyForce);
+		m_baseProgressBar.value = p1.GetTotalMorale;
+		List<ConfigDataSelfBuildSectBattleSettlementRule> list = ConfigDataSelfBuildSectBattleSettlementRule.FindRules(p1.MyForce);
 		if (list == null || list.Count < 2)
 		{
 			Debug.LogError("confRules == null || confRules.Count < 2");
 			return;
 		}
-		SBSectBattleSettlementRuleHelper._0024Ulb(_1.MyForce, _1.OtherForce, _1.GetTotalMorale, out var _2, out var _3);
+		SBSectBattleSettlementRuleHelper._0024Amb(p1.MyForce, p1.OtherForce, p1.GetTotalMorale, out var p2, out var p3);
 		int num = 0;
 		int num2 = 0;
 		int num3 = 1;
@@ -73,15 +73,15 @@ public class AttackProgressUICtrl : UIControllerBase
 		{
 			list.get_Item(num2);
 			ConfigDataSelfBuildSectBattleSettlementRule configDataSelfBuildSectBattleSettlementRule = list.get_Item(num3);
-			SBSectBattleSettlementRuleHelper._0024Ulb(_1.MyForce, _1.OtherForce, configDataSelfBuildSectBattleSettlementRule.MinMorale, out _2, out var _4);
+			SBSectBattleSettlementRuleHelper._0024Amb(p1.MyForce, p1.OtherForce, configDataSelfBuildSectBattleSettlementRule.MinMorale, out p2, out var p4);
 			if (num2 < m_forceStageTexts.Length)
 			{
-				m_forceStageTexts[num2].SetTextSafely($"{_4 - num:+#;-#;0}");
-				num = _4;
+				m_forceStageTexts[num2].SetTextSafely($"{p4 - num:+#;-#;0}");
+				num = p4;
 			}
 			if (num2 < m_forceStageStates.Length)
 			{
-				bool flag = _3 >= _4 || Mathf.Approximately(_3, _4);
+				bool flag = p3 >= p4 || Mathf.Approximately(p3, p4);
 				m_forceStageStates[num2].SetToUIStateExtra(flag ? "Finish" : "Target");
 			}
 			num2++;

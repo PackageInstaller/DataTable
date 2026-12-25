@@ -7,10 +7,10 @@ public class GuildTalentDataContainer : GuildTalentDataContainerBase, IGuildTale
 {
 	private GuildTalentDataSection m_ds;
 
-	public override void Init(GuildTalentDataSectionBase _1)
+	public override void Init(GuildTalentDataSectionBase p1)
 	{
-		base.Init(_1);
-		m_ds = _1 as GuildTalentDataSection;
+		base.Init(p1);
+		m_ds = p1 as GuildTalentDataSection;
 	}
 
 	public int GetTodayItemId()

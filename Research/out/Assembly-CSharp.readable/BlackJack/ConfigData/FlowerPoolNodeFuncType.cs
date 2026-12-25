@@ -1,0 +1,29 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum FlowerPoolNodeFuncType
+{
+	[OriginalName("FlowerPoolNodeFuncType_None")]
+	FlowerPoolNodeFuncType_None,
+	[OriginalName("FlowerPoolNodeFuncType_AddPlantProductionQuantity")]
+	FlowerPoolNodeFuncType_AddPlantProductionQuantity,
+	[OriginalName("FlowerPoolNodeFuncType_AddFoodConversionQuantity")]
+	FlowerPoolNodeFuncType_AddFoodConversionQuantity,
+	[OriginalName("FlowerPoolNodeFuncType_AddTravelResourcesQuantity")]
+	FlowerPoolNodeFuncType_AddTravelResourcesQuantity,
+	[OriginalName("FlowerPoolNodeFuncType_AddTravelCharacterSpecialResourcesQuantity")]
+	FlowerPoolNodeFuncType_AddTravelCharacterSpecialResourcesQuantity,
+	[OriginalName("FlowerPoolNodeFuncType_AddTravelCharacterExpQuantity")]
+	FlowerPoolNodeFuncType_AddTravelCharacterExpQuantity,
+	[OriginalName("FlowerPoolNodeFuncType_AddLimitedResourcesQuantity")]
+	FlowerPoolNodeFuncType_AddLimitedResourcesQuantity,
+	[OriginalName("FlowerPoolNodeFuncType_AddTravelCharacterQuantity")]
+	FlowerPoolNodeFuncType_AddTravelCharacterQuantity,
+	[OriginalName("FlowerPoolNodeFuncType_UnlockOneClickPlant")]
+	FlowerPoolNodeFuncType_UnlockOneClickPlant,
+	[OriginalName("FlowerPoolNodeFuncType_UnlockOneClickGainPlant")]
+	FlowerPoolNodeFuncType_UnlockOneClickGainPlant,
+	[OriginalName("FlowerPoolNodeFuncType_UnlockPlantSeed")]
+	FlowerPoolNodeFuncType_UnlockPlantSeed
+}

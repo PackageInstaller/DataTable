@@ -5,25 +5,25 @@ namespace BlackJack.ProjectU.Common;
 
 public class CharacterStarPropertiesProvider : CommonPropertiesProvider
 {
-	private int _0024HW;
+	private int _0024yW;
 
-	private int _0024iW;
+	private int _0024YW;
 
-	private int _0024IW;
+	private int _0024zW;
 
-	private ConfigDataCharPropertiesTemplate _0024jW;
+	private ConfigDataCharPropertiesTemplate _0024ZW;
 
-	private readonly List<int> _0024JW = new List<int>();
+	private readonly List<int> _0024ax = new List<int>();
 
-	public void _0024dbb(int _1, int _1, int _1)
+	public void _0024iBb(int p1, int p2, int p3)
 	{
-		_0024HW = _1;
-		_0024iW = _1;
-		_0024IW = _1;
-		_0024jW = _0024Fbb(_1, _1);
-		if (_0024jW != null)
+		_0024yW = p1;
+		_0024YW = p2;
+		_0024zW = p3;
+		_0024ZW = _0024KBb(p2, p3);
+		if (_0024ZW != null)
 		{
-			_0024fbb();
+			_0024kBb();
 			if (EventOnPropertiesGroupDirty != null)
 			{
 				EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
@@ -31,35 +31,35 @@ public class CharacterStarPropertiesProvider : CommonPropertiesProvider
 		}
 	}
 
-	public void _0024Dbb(int _1)
+	public void _0024IBb(int p1)
 	{
-		if (_0024iW != _1)
+		if (_0024YW != p1)
 		{
-			_0024iW = _1;
-			_0024Ebb();
+			_0024YW = p1;
+			_0024JBb();
 		}
 	}
 
-	public void _0024ebb(int _1)
+	public void _0024jBb(int p1)
 	{
-		if (_0024IW != _1)
+		if (_0024zW != p1)
 		{
-			_0024IW = _1;
-			_0024Ebb();
+			_0024zW = p1;
+			_0024JBb();
 		}
 	}
 
-	private void _0024Ebb()
+	private void _0024JBb()
 	{
-		ConfigDataCharPropertiesTemplate configDataCharPropertiesTemplate = _0024Fbb(_0024iW, _0024IW);
-		if (!configDataCharPropertiesTemplate.Equals(_0024jW))
+		ConfigDataCharPropertiesTemplate configDataCharPropertiesTemplate = _0024KBb(_0024YW, _0024zW);
+		if (!configDataCharPropertiesTemplate.Equals(_0024ZW))
 		{
-			_0024jW = configDataCharPropertiesTemplate;
+			_0024ZW = configDataCharPropertiesTemplate;
 			if (EventOnPropertiesGroupDirty != null)
 			{
 				EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
 			}
-			_0024fbb();
+			_0024kBb();
 			if (EventOnPropertiesGroupDirty != null)
 			{
 				EventOnPropertiesGroupDirty(m_propertiesGroupIdMin);
@@ -67,46 +67,46 @@ public class CharacterStarPropertiesProvider : CommonPropertiesProvider
 		}
 	}
 
-	private void _0024fbb()
+	private void _0024kBb()
 	{
-		_0024rbb();
-		_0024jW.PropertiesList.ForEach((CommonPropertyInfo commonPropertyInfo) =>
+		_0024wBb();
+		_0024ZW.PropertiesList.ForEach((CommonPropertyInfo p1) =>
 		{
-			_0024Pbb(new CommonPropertyInfo
+			_0024UBb(new CommonPropertyInfo
 			{
-				Id = commonPropertyInfo.Id,
-				Value = commonPropertyInfo.Value
+				Id = p1.Id,
+				Value = p1.Value
 			});
 		});
-		_0024pbb();
+		_0024uBb();
 	}
 
-	private ConfigDataCharPropertiesTemplate _0024Fbb(int _1, int _1)
+	private ConfigDataCharPropertiesTemplate _0024KBb(int p1, int p2)
 	{
-		return CharPropertiesTemplateHelper.GetPropertiesTemplate(_0024gbb(), _1);
+		return CharPropertiesTemplateHelper.GetPropertiesTemplate(_0024lBb(), p2);
 	}
 
-	private int _0024gbb()
+	private int _0024lBb()
 	{
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_0024HW);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_0024yW);
 		if (configDataCharacterInfo == null)
 		{
 			return -1;
 		}
-		if (_0024JW.Count > 0)
+		if (_0024ax.Count > 0)
 		{
-			return CharPropertiesTemplateHelper.GetPropertiesTemplateGroupId(_0024JW, _0024iW);
+			return CharPropertiesTemplateHelper.GetPropertiesTemplateGroupId(_0024ax, _0024YW);
 		}
-		return CharPropertiesTemplateHelper.GetPropertiesTemplateGroupId(configDataCharacterInfo.PropertiesTemplateGroupIds, _0024iW);
+		return CharPropertiesTemplateHelper.GetPropertiesTemplateGroupId(configDataCharacterInfo.PropertiesTemplateGroupIds, _0024YW);
 	}
 
-	public void _0024Gbb(List<int> _1)
+	public void _0024LBb(List<int> p1)
 	{
-		_0024JW.Clear();
-		if (_1 != null && _1.Count > 0)
+		_0024ax.Clear();
+		if (p1 != null && p1.Count > 0)
 		{
-			_0024JW.AddRange(_1);
+			_0024ax.AddRange(p1);
 		}
-		_0024Ebb();
+		_0024JBb();
 	}
 }

@@ -309,27 +309,27 @@ public sealed class ConfigDataHotSpringLevelMapInfo : IMessage<ConfigDataHotSpri
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataHotSpringLevelMapInfo(ConfigDataHotSpringLevelMapInfo _1)
+	public ConfigDataHotSpringLevelMapInfo(ConfigDataHotSpringLevelMapInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LevelSeconds_ = _1.LevelSeconds_;
-		WishSpawnSpeed_ = _1.WishSpawnSpeed_;
-		MaxWishesOnMap_ = _1.MaxWishesOnMap_;
-		WishSpawnWeightList_ = _1.WishSpawnWeightList_.Clone();
-		WishCompleteScore_ = _1.WishCompleteScore_;
-		WishCountOnStart_ = _1.WishCountOnStart_;
-		WishSpawnCDMillSeconds_ = _1.WishSpawnCDMillSeconds_;
-		EnableLikebilityGet_ = _1.EnableLikebilityGet_;
-		LikebilityGetValueOnWishComplete_ = _1.LikebilityGetValueOnWishComplete_;
-		LikebilityBubbleDurationMillSeconds_ = _1.LikebilityBubbleDurationMillSeconds_;
-		EnableCombo_ = _1.EnableCombo_;
-		EnableSpaTime_ = _1.EnableSpaTime_;
-		EnableTeaWish_ = _1.EnableTeaWish_;
-		LikeBubbleSpawnProbabilityPerSecondPerActor_ = _1.LikeBubbleSpawnProbabilityPerSecondPerActor_;
-		LikeBubbleGuaranteedDrawCount_ = _1.LikeBubbleGuaranteedDrawCount_;
-		MaxTeaWishCountSameTime_ = _1.MaxTeaWishCountSameTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LevelSeconds_ = p1.LevelSeconds_;
+		WishSpawnSpeed_ = p1.WishSpawnSpeed_;
+		MaxWishesOnMap_ = p1.MaxWishesOnMap_;
+		WishSpawnWeightList_ = p1.WishSpawnWeightList_.Clone();
+		WishCompleteScore_ = p1.WishCompleteScore_;
+		WishCountOnStart_ = p1.WishCountOnStart_;
+		WishSpawnCDMillSeconds_ = p1.WishSpawnCDMillSeconds_;
+		EnableLikebilityGet_ = p1.EnableLikebilityGet_;
+		LikebilityGetValueOnWishComplete_ = p1.LikebilityGetValueOnWishComplete_;
+		LikebilityBubbleDurationMillSeconds_ = p1.LikebilityBubbleDurationMillSeconds_;
+		EnableCombo_ = p1.EnableCombo_;
+		EnableSpaTime_ = p1.EnableSpaTime_;
+		EnableTeaWish_ = p1.EnableTeaWish_;
+		LikeBubbleSpawnProbabilityPerSecondPerActor_ = p1.LikeBubbleSpawnProbabilityPerSecondPerActor_;
+		LikeBubbleGuaranteedDrawCount_ = p1.LikeBubbleGuaranteedDrawCount_;
+		MaxTeaWishCountSameTime_ = p1.MaxTeaWishCountSameTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -339,91 +339,91 @@ public sealed class ConfigDataHotSpringLevelMapInfo : IMessage<ConfigDataHotSpri
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataHotSpringLevelMapInfo);
+		return Equals(p1 as ConfigDataHotSpringLevelMapInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataHotSpringLevelMapInfo _1)
+	public bool Equals(ConfigDataHotSpringLevelMapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (LevelSeconds != _1.LevelSeconds)
+		if (LevelSeconds != p1.LevelSeconds)
 		{
 			return false;
 		}
-		if (WishSpawnSpeed != _1.WishSpawnSpeed)
+		if (WishSpawnSpeed != p1.WishSpawnSpeed)
 		{
 			return false;
 		}
-		if (MaxWishesOnMap != _1.MaxWishesOnMap)
+		if (MaxWishesOnMap != p1.MaxWishesOnMap)
 		{
 			return false;
 		}
-		if (!WishSpawnWeightList_.Equals(_1.WishSpawnWeightList_))
+		if (!WishSpawnWeightList_.Equals(p1.WishSpawnWeightList_))
 		{
 			return false;
 		}
-		if (WishCompleteScore != _1.WishCompleteScore)
+		if (WishCompleteScore != p1.WishCompleteScore)
 		{
 			return false;
 		}
-		if (WishCountOnStart != _1.WishCountOnStart)
+		if (WishCountOnStart != p1.WishCountOnStart)
 		{
 			return false;
 		}
-		if (WishSpawnCDMillSeconds != _1.WishSpawnCDMillSeconds)
+		if (WishSpawnCDMillSeconds != p1.WishSpawnCDMillSeconds)
 		{
 			return false;
 		}
-		if (EnableLikebilityGet != _1.EnableLikebilityGet)
+		if (EnableLikebilityGet != p1.EnableLikebilityGet)
 		{
 			return false;
 		}
-		if (LikebilityGetValueOnWishComplete != _1.LikebilityGetValueOnWishComplete)
+		if (LikebilityGetValueOnWishComplete != p1.LikebilityGetValueOnWishComplete)
 		{
 			return false;
 		}
-		if (LikebilityBubbleDurationMillSeconds != _1.LikebilityBubbleDurationMillSeconds)
+		if (LikebilityBubbleDurationMillSeconds != p1.LikebilityBubbleDurationMillSeconds)
 		{
 			return false;
 		}
-		if (EnableCombo != _1.EnableCombo)
+		if (EnableCombo != p1.EnableCombo)
 		{
 			return false;
 		}
-		if (EnableSpaTime != _1.EnableSpaTime)
+		if (EnableSpaTime != p1.EnableSpaTime)
 		{
 			return false;
 		}
-		if (EnableTeaWish != _1.EnableTeaWish)
+		if (EnableTeaWish != p1.EnableTeaWish)
 		{
 			return false;
 		}
-		if (LikeBubbleSpawnProbabilityPerSecondPerActor != _1.LikeBubbleSpawnProbabilityPerSecondPerActor)
+		if (LikeBubbleSpawnProbabilityPerSecondPerActor != p1.LikeBubbleSpawnProbabilityPerSecondPerActor)
 		{
 			return false;
 		}
-		if (LikeBubbleGuaranteedDrawCount != _1.LikeBubbleGuaranteedDrawCount)
+		if (LikeBubbleGuaranteedDrawCount != p1.LikeBubbleGuaranteedDrawCount)
 		{
 			return false;
 		}
-		if (MaxTeaWishCountSameTime != _1.MaxTeaWishCountSameTime)
+		if (MaxTeaWishCountSameTime != p1.MaxTeaWishCountSameTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -509,92 +509,92 @@ public sealed class ConfigDataHotSpringLevelMapInfo : IMessage<ConfigDataHotSpri
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (LevelSeconds != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LevelSeconds);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LevelSeconds);
 		}
 		if (WishSpawnSpeed != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(WishSpawnSpeed);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(WishSpawnSpeed);
 		}
 		if (MaxWishesOnMap != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(MaxWishesOnMap);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(MaxWishesOnMap);
 		}
-		WishSpawnWeightList_.WriteTo(_1, _repeated_WishSpawnWeightList_codec);
+		WishSpawnWeightList_.WriteTo(p1, _repeated_WishSpawnWeightList_codec);
 		if (WishCompleteScore != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(WishCompleteScore);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(WishCompleteScore);
 		}
 		if (WishCountOnStart != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(WishCountOnStart);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(WishCountOnStart);
 		}
 		if (WishSpawnCDMillSeconds != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(WishSpawnCDMillSeconds);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(WishSpawnCDMillSeconds);
 		}
 		if (EnableLikebilityGet)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteBool(EnableLikebilityGet);
+			p1.WriteRawTag(80);
+			p1.WriteBool(EnableLikebilityGet);
 		}
 		if (LikebilityGetValueOnWishComplete != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(LikebilityGetValueOnWishComplete);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(LikebilityGetValueOnWishComplete);
 		}
 		if (LikebilityBubbleDurationMillSeconds != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(LikebilityBubbleDurationMillSeconds);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(LikebilityBubbleDurationMillSeconds);
 		}
 		if (EnableCombo)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteBool(EnableCombo);
+			p1.WriteRawTag(104);
+			p1.WriteBool(EnableCombo);
 		}
 		if (EnableSpaTime)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteBool(EnableSpaTime);
+			p1.WriteRawTag(112);
+			p1.WriteBool(EnableSpaTime);
 		}
 		if (EnableTeaWish)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteBool(EnableTeaWish);
+			p1.WriteRawTag(120);
+			p1.WriteBool(EnableTeaWish);
 		}
 		if (LikeBubbleSpawnProbabilityPerSecondPerActor != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(LikeBubbleSpawnProbabilityPerSecondPerActor);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(LikeBubbleSpawnProbabilityPerSecondPerActor);
 		}
 		if (LikeBubbleGuaranteedDrawCount != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(LikeBubbleGuaranteedDrawCount);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(LikeBubbleGuaranteedDrawCount);
 		}
 		if (MaxTeaWishCountSameTime != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(MaxTeaWishCountSameTime);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(MaxTeaWishCountSameTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -675,32 +675,32 @@ public sealed class ConfigDataHotSpringLevelMapInfo : IMessage<ConfigDataHotSpri
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataHotSpringLevelMapInfo _1)
+	public void MergeFrom(ConfigDataHotSpringLevelMapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.LevelSeconds != 0)
+		if (p1.LevelSeconds != 0)
 		{
-			LevelSeconds = _1.LevelSeconds;
+			LevelSeconds = p1.LevelSeconds;
 		}
-		if (_1.WishSpawnSpeed != 0)
+		if (p1.WishSpawnSpeed != 0)
 		{
-			WishSpawnSpeed = _1.WishSpawnSpeed;
+			WishSpawnSpeed = p1.WishSpawnSpeed;
 		}
-		if (_1.MaxWishesOnMap != 0)
+		if (p1.MaxWishesOnMap != 0)
 		{
-			MaxWishesOnMap = _1.MaxWishesOnMap;
+			MaxWishesOnMap = p1.MaxWishesOnMap;
 		}
 		if (WishSpawnWeightList_ == CommonFields.DefaultWishSpawnWeights)
 		{
 			WishSpawnWeightList_ = CommonFields.TempWishSpawnWeights;
-			WishSpawnWeightList_.Add(_1.WishSpawnWeightList_);
+			WishSpawnWeightList_.Add(p1.WishSpawnWeightList_);
 			if (WishSpawnWeightList_.Count != 0)
 			{
 				CommonFields.TempWishSpawnWeights = new RepeatedField<WishSpawnWeight>();
@@ -712,87 +712,87 @@ public sealed class ConfigDataHotSpringLevelMapInfo : IMessage<ConfigDataHotSpri
 		}
 		else
 		{
-			WishSpawnWeightList_.Add(_1.WishSpawnWeightList_);
+			WishSpawnWeightList_.Add(p1.WishSpawnWeightList_);
 		}
-		if (_1.WishCompleteScore != 0)
+		if (p1.WishCompleteScore != 0)
 		{
-			WishCompleteScore = _1.WishCompleteScore;
+			WishCompleteScore = p1.WishCompleteScore;
 		}
-		if (_1.WishCountOnStart != 0)
+		if (p1.WishCountOnStart != 0)
 		{
-			WishCountOnStart = _1.WishCountOnStart;
+			WishCountOnStart = p1.WishCountOnStart;
 		}
-		if (_1.WishSpawnCDMillSeconds != 0)
+		if (p1.WishSpawnCDMillSeconds != 0)
 		{
-			WishSpawnCDMillSeconds = _1.WishSpawnCDMillSeconds;
+			WishSpawnCDMillSeconds = p1.WishSpawnCDMillSeconds;
 		}
-		if (_1.EnableLikebilityGet)
+		if (p1.EnableLikebilityGet)
 		{
-			EnableLikebilityGet = _1.EnableLikebilityGet;
+			EnableLikebilityGet = p1.EnableLikebilityGet;
 		}
-		if (_1.LikebilityGetValueOnWishComplete != 0)
+		if (p1.LikebilityGetValueOnWishComplete != 0)
 		{
-			LikebilityGetValueOnWishComplete = _1.LikebilityGetValueOnWishComplete;
+			LikebilityGetValueOnWishComplete = p1.LikebilityGetValueOnWishComplete;
 		}
-		if (_1.LikebilityBubbleDurationMillSeconds != 0)
+		if (p1.LikebilityBubbleDurationMillSeconds != 0)
 		{
-			LikebilityBubbleDurationMillSeconds = _1.LikebilityBubbleDurationMillSeconds;
+			LikebilityBubbleDurationMillSeconds = p1.LikebilityBubbleDurationMillSeconds;
 		}
-		if (_1.EnableCombo)
+		if (p1.EnableCombo)
 		{
-			EnableCombo = _1.EnableCombo;
+			EnableCombo = p1.EnableCombo;
 		}
-		if (_1.EnableSpaTime)
+		if (p1.EnableSpaTime)
 		{
-			EnableSpaTime = _1.EnableSpaTime;
+			EnableSpaTime = p1.EnableSpaTime;
 		}
-		if (_1.EnableTeaWish)
+		if (p1.EnableTeaWish)
 		{
-			EnableTeaWish = _1.EnableTeaWish;
+			EnableTeaWish = p1.EnableTeaWish;
 		}
-		if (_1.LikeBubbleSpawnProbabilityPerSecondPerActor != 0)
+		if (p1.LikeBubbleSpawnProbabilityPerSecondPerActor != 0)
 		{
-			LikeBubbleSpawnProbabilityPerSecondPerActor = _1.LikeBubbleSpawnProbabilityPerSecondPerActor;
+			LikeBubbleSpawnProbabilityPerSecondPerActor = p1.LikeBubbleSpawnProbabilityPerSecondPerActor;
 		}
-		if (_1.LikeBubbleGuaranteedDrawCount != 0)
+		if (p1.LikeBubbleGuaranteedDrawCount != 0)
 		{
-			LikeBubbleGuaranteedDrawCount = _1.LikeBubbleGuaranteedDrawCount;
+			LikeBubbleGuaranteedDrawCount = p1.LikeBubbleGuaranteedDrawCount;
 		}
-		if (_1.MaxTeaWishCountSameTime != 0)
+		if (p1.MaxTeaWishCountSameTime != 0)
 		{
-			MaxTeaWishCountSameTime = _1.MaxTeaWishCountSameTime;
+			MaxTeaWishCountSameTime = p1.MaxTeaWishCountSameTime;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				LevelSeconds = _1.ReadInt32();
+				LevelSeconds = p1.ReadInt32();
 				break;
 			case 32u:
-				WishSpawnSpeed = _1.ReadInt32();
+				WishSpawnSpeed = p1.ReadInt32();
 				break;
 			case 40u:
-				MaxWishesOnMap = _1.ReadInt32();
+				MaxWishesOnMap = p1.ReadInt32();
 				break;
 			case 50u:
 				if (WishSpawnWeightList_ == CommonFields.DefaultWishSpawnWeights)
 				{
 					WishSpawnWeightList_ = CommonFields.TempWishSpawnWeights;
-					WishSpawnWeightList_.AddEntriesFrom(_1, _repeated_WishSpawnWeightList_codec);
+					WishSpawnWeightList_.AddEntriesFrom(p1, _repeated_WishSpawnWeightList_codec);
 					if (WishSpawnWeightList_.Count != 0)
 					{
 						CommonFields.TempWishSpawnWeights = new RepeatedField<WishSpawnWeight>();
@@ -804,44 +804,44 @@ public sealed class ConfigDataHotSpringLevelMapInfo : IMessage<ConfigDataHotSpri
 				}
 				else
 				{
-					WishSpawnWeightList_.AddEntriesFrom(_1, _repeated_WishSpawnWeightList_codec);
+					WishSpawnWeightList_.AddEntriesFrom(p1, _repeated_WishSpawnWeightList_codec);
 				}
 				break;
 			case 56u:
-				WishCompleteScore = _1.ReadInt32();
+				WishCompleteScore = p1.ReadInt32();
 				break;
 			case 64u:
-				WishCountOnStart = _1.ReadInt32();
+				WishCountOnStart = p1.ReadInt32();
 				break;
 			case 72u:
-				WishSpawnCDMillSeconds = _1.ReadInt32();
+				WishSpawnCDMillSeconds = p1.ReadInt32();
 				break;
 			case 80u:
-				EnableLikebilityGet = _1.ReadBool();
+				EnableLikebilityGet = p1.ReadBool();
 				break;
 			case 88u:
-				LikebilityGetValueOnWishComplete = _1.ReadInt32();
+				LikebilityGetValueOnWishComplete = p1.ReadInt32();
 				break;
 			case 96u:
-				LikebilityBubbleDurationMillSeconds = _1.ReadInt32();
+				LikebilityBubbleDurationMillSeconds = p1.ReadInt32();
 				break;
 			case 104u:
-				EnableCombo = _1.ReadBool();
+				EnableCombo = p1.ReadBool();
 				break;
 			case 112u:
-				EnableSpaTime = _1.ReadBool();
+				EnableSpaTime = p1.ReadBool();
 				break;
 			case 120u:
-				EnableTeaWish = _1.ReadBool();
+				EnableTeaWish = p1.ReadBool();
 				break;
 			case 128u:
-				LikeBubbleSpawnProbabilityPerSecondPerActor = _1.ReadInt32();
+				LikeBubbleSpawnProbabilityPerSecondPerActor = p1.ReadInt32();
 				break;
 			case 136u:
-				LikeBubbleGuaranteedDrawCount = _1.ReadInt32();
+				LikeBubbleGuaranteedDrawCount = p1.ReadInt32();
 				break;
 			case 144u:
-				MaxTeaWishCountSameTime = _1.ReadInt32();
+				MaxTeaWishCountSameTime = p1.ReadInt32();
 				break;
 			}
 		}

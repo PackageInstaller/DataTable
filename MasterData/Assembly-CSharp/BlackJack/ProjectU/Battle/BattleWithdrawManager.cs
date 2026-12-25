@@ -29,12 +29,12 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 			cmdList.Clear();
 		}
 
-		public void AddCmd(int _1, EWithdrawCmdType _1)
+		public void AddCmd(int p1, EWithdrawCmdType p2)
 		{
 			WithdrawCmdInfo withdrawCmdInfo = null;
 			foreach (WithdrawCmdInfo cmd in cmdList)
 			{
-				if (cmd.cmdIndex == _1)
+				if (cmd.cmdIndex == p1)
 				{
 					withdrawCmdInfo = cmd;
 					break;
@@ -43,10 +43,10 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 			if (withdrawCmdInfo == null)
 			{
 				withdrawCmdInfo = Singleton<ClassPoolManager>.Instance.Fetch<WithdrawCmdInfo>();
-				withdrawCmdInfo.cmdIndex = _1;
+				withdrawCmdInfo.cmdIndex = p1;
 				cmdList.Add(withdrawCmdInfo);
 			}
-			withdrawCmdInfo.Add(_1);
+			withdrawCmdInfo.Add(p2);
 		}
 
 		public bool IsKeyTurn()
@@ -86,14 +86,14 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 			cmdIndex = 0;
 		}
 
-		public void Add(EWithdrawCmdType _1)
+		public void Add(EWithdrawCmdType p1)
 		{
-			m_flag |= (byte)(1 << (int)_1);
+			m_flag |= (byte)(1 << (int)p1);
 		}
 
-		public bool Check(EWithdrawCmdType _1)
+		public bool Check(EWithdrawCmdType p1)
 		{
-			return (m_flag & (byte)(1 << (int)_1)) > 0;
+			return (m_flag & (byte)(1 << (int)p1)) > 0;
 		}
 
 		public bool IsKeyCmd()
@@ -182,9 +182,9 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 	{
 		get
 		{
-			if (TryGetPreTurnIndex(out var ))
+			if (TryGetPreTurnIndex(out var p))
 			{
-				return  != m_withdrawIndex;
+				return p != m_withdrawIndex;
 			}
 			return false;
 		}
@@ -194,9 +194,9 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 	{
 		get
 		{
-			if (TryGetNextTurnIndex(out var ))
+			if (TryGetNextTurnIndex(out var p))
 			{
-				return  != m_withdrawIndex;
+				return p != m_withdrawIndex;
 			}
 			return false;
 		}
@@ -206,9 +206,9 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 	{
 		get
 		{
-			if (TryGetCurWithdrawInfo(m_withdrawIndex, out var _, out var _2))
+			if (TryGetCurWithdrawInfo(m_withdrawIndex, out var _, out var p2))
 			{
-				FightCmd valueSafely = m_cmdList.GetValueSafely(_2.cmdIndex);
+				FightCmd valueSafely = m_cmdList.GetValueSafely(p2.cmdIndex);
 				if (valueSafely != null)
 				{
 					return valueSafely.m_actorId;
@@ -227,7 +227,7 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 				BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 				if (mainBattle != null)
 				{
-					foreach (FightCmd fightCmd in mainBattle._0024NwA().m_fightCmdList)
+					foreach (FightCmd fightCmd in mainBattle._0024HWA().m_fightCmdList)
 					{
 						if (TeamUtility.IsHostTeamType(fightCmd.m_extraInfo.m_battleTeamType) && !fightCmd.m_extraInfo.m_isForce && m_withDrawCmdTypes.Contains((int)fightCmd.m_cmdType))
 						{
@@ -249,7 +249,7 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 				BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
 				if (mainBattle != null)
 				{
-					BattleRecord battleRecord = mainBattle._0024NwA();
+					BattleRecord battleRecord = mainBattle._0024HWA();
 					if (battleRecord.m_fightCmdList.Count > 0 && battleRecord.m_fightCmdList.get_Item(battleRecord.m_fightCmdList.Count - 1).m_cmdType == FightCmdType.Choose)
 					{
 						return true;
@@ -267,7 +267,7 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 			List<BattleActorInfo> allActorByTeam = BattleActorInfoManager.Instance.GetAllActorByTeam(TeamUtility.GetHostTeam());
 			for (int i = 0; i < allActorByTeam.Count; i++)
 			{
-				if (allActorByTeam.get_Item(i)._0024Vtb())
+				if (allActorByTeam.get_Item(i)._0024dub())
 				{
 					return true;
 				}
@@ -299,19 +299,19 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 	{
 		if (Singleton<BattleManager>.HasInstance)
 		{
-			IBattleCompRebuild battleCompRebuild = Singleton<BattleManager>.Instance.mainBattle._0024xCd();
+			IBattleCompRebuild battleCompRebuild = Singleton<BattleManager>.Instance.mainBattle._0024zDd();
 			if (battleCompRebuild != null)
 			{
-				return battleCompRebuild._0024ZBd();
+				return battleCompRebuild._0024Add();
 			}
 		}
 		return -1;
 	}
 
-	public void StartWithdraw(bool _1 = true, EWithdrawMode _1 = EWithdrawMode.CutCmdList)
+	public void StartWithdraw(bool p1 = true, EWithdrawMode p2 = EWithdrawMode.CutCmdList)
 	{
-		m_mode = _1;
-		m_needRecordCurrent = _1;
+		m_mode = p2;
+		m_needRecordCurrent = p1;
 		BattleReplayContext replayContext = Singleton<BattleManager>.Instance.replayContext;
 		if (replayContext != null && replayContext.isReplayReport)
 		{
@@ -324,11 +324,11 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 			if (mainBattle is Battle4PVEArena)
 			{
 				Battle4PVEArena battle4PVEArena = mainBattle as Battle4PVEArena;
-				m_context.arenaBattleId = battle4PVEArena._0024VYA();
-				m_context.isAutoBattle = battle4PVEArena._0024iCd();
+				m_context.arenaBattleId = battle4PVEArena._0024aZA();
+				m_context.isAutoBattle = battle4PVEArena._0024kDd();
 			}
-			m_context.battleRecord = mainBattle._0024NwA()._0024ehd();
-			m_context.battleType = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024iJd();
+			m_context.battleRecord = mainBattle._0024HWA()._0024gid();
+			m_context.battleType = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024kKd();
 		}
 		m_context.skipPreCutScene = true;
 		m_cmdList.Clear();
@@ -365,7 +365,7 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 			m_canNextToLast = true;
 		}
 		m_isWithdrawing = true;
-		if (_1 && m_canNextToLast)
+		if (p1 && m_canNextToLast)
 		{
 			AddWithDrawInfo(m_withdrawTurnInfoList, EWithdrawCmdType.Last);
 		}
@@ -382,18 +382,18 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 		{
 			m_withdrawIndex = m_maxIndex;
 		}
-		if (!_1 || !m_canNextToLast || m_mode == EWithdrawMode.StopSkipByIndex)
+		if (!p1 || !m_canNextToLast || m_mode == EWithdrawMode.StopSkipByIndex)
 		{
 			bool flag = m_context.isReplayReport && m_mode == EWithdrawMode.StopSkipByIndex;
-			WithdrawInternal(_1: true, _1: false, !flag);
+			WithdrawInternal(p1: true, p2: false, !flag);
 		}
 	}
 
 	public int GetCurTurnIndex()
 	{
-		if (TryGetCurWithdrawInfo(m_withdrawIndex, out var , out var _))
+		if (TryGetCurWithdrawInfo(m_withdrawIndex, out var p, out var _))
 		{
-			return .turnIndex;
+			return p.turnIndex;
 		}
 		return 0;
 	}
@@ -409,23 +409,23 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 
 	public int GetCurCmdIndex()
 	{
-		if (TryGetCurWithdrawInfo(m_withdrawIndex, out var , out var _2))
+		if (TryGetCurWithdrawInfo(m_withdrawIndex, out var p, out var p2))
 		{
-			return .cmdList.IndexOf(_2) + 1;
+			return p.cmdList.IndexOf(p2) + 1;
 		}
 		return 0;
 	}
 
 	public int GetMaxCmdIndex()
 	{
-		if (TryGetCurWithdrawInfo(m_withdrawIndex, out var , out var _))
+		if (TryGetCurWithdrawInfo(m_withdrawIndex, out var p, out var _))
 		{
-			return .cmdList.Count;
+			return p.cmdList.Count;
 		}
 		return 0;
 	}
 
-	private bool TryGetCurWithdrawInfo(int _1, out WithdrawTurnInfo _1, out WithdrawCmdInfo _1)
+	private bool TryGetCurWithdrawInfo(int p1, out WithdrawTurnInfo p2, out WithdrawCmdInfo p3)
 	{
 		foreach (WithdrawTurnInfo withdrawTurnInfo in m_withdrawTurnInfoList)
 		{
@@ -433,29 +433,29 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 			{
 				if (cmd.IsKeyCmd())
 				{
-					if (_1 <= 0)
+					if (p1 <= 0)
 					{
-						_1 = withdrawTurnInfo;
-						_1 = cmd;
+						p2 = withdrawTurnInfo;
+						p3 = cmd;
 						return true;
 					}
-					_1--;
+					p1--;
 				}
 			}
 		}
-		_1 = null;
-		_1 = null;
+		p2 = null;
+		p3 = null;
 		return false;
 	}
 
-	private int GetWithdrawIndexByCmdIndex(int _1)
+	private int GetWithdrawIndexByCmdIndex(int p1)
 	{
 		int num = 0;
 		foreach (WithdrawTurnInfo withdrawTurnInfo in m_withdrawTurnInfoList)
 		{
 			foreach (WithdrawCmdInfo cmd in withdrawTurnInfo.cmdList)
 			{
-				if (cmd.cmdIndex == _1)
+				if (cmd.cmdIndex == p1)
 				{
 					return num;
 				}
@@ -484,9 +484,9 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 		return num;
 	}
 
-	public void AddWithdrawInfo(EWithdrawCmdType _1)
+	public void AddWithdrawInfo(EWithdrawCmdType p1)
 	{
-		AddWithDrawInfo(m_withdrawTurnInfoList, _1);
+		AddWithDrawInfo(m_withdrawTurnInfoList, p1);
 	}
 
 	private void ClearWithdrawInfo()
@@ -498,25 +498,25 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 		m_withdrawTurnInfoList.Clear();
 	}
 
-	private void AddWithDrawInfo(List<WithdrawTurnInfo> _1, EWithdrawCmdType _1, int _1 = 0)
+	private void AddWithDrawInfo(List<WithdrawTurnInfo> p1, EWithdrawCmdType p2, int p3 = 0)
 	{
 		BattleBase mainBattle = Singleton<BattleManager>.Instance.mainBattle;
-		int num = mainBattle._0024izC();
-		int num2 = mainBattle._0024NwA().m_fightCmdList.Count + _1;
-		AddWithDrawInfo(_1, num, num2, _1);
+		int p4 = mainBattle._0024jad();
+		int p5 = mainBattle._0024HWA().m_fightCmdList.Count + p3;
+		AddWithDrawInfo(p1, p4, p5, p2);
 	}
 
-	private void AddWithDrawInfo(List<WithdrawTurnInfo> _1, int _1, int _1, EWithdrawCmdType _1)
+	private void AddWithDrawInfo(List<WithdrawTurnInfo> p1, int p2, int p3, EWithdrawCmdType p4)
 	{
-		GetTurnWithdrawInfo(_1, _1).AddCmd(_1, _1);
+		GetTurnWithdrawInfo(p1, p2).AddCmd(p3, p4);
 	}
 
-	private WithdrawTurnInfo GetTurnWithdrawInfo(List<WithdrawTurnInfo> _1, int _1)
+	private WithdrawTurnInfo GetTurnWithdrawInfo(List<WithdrawTurnInfo> p1, int p2)
 	{
 		WithdrawTurnInfo withdrawTurnInfo = null;
-		foreach (WithdrawTurnInfo item in _1)
+		foreach (WithdrawTurnInfo item in p1)
 		{
-			if (item.turnIndex == _1)
+			if (item.turnIndex == p2)
 			{
 				withdrawTurnInfo = item;
 				break;
@@ -525,13 +525,13 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 		if (withdrawTurnInfo == null)
 		{
 			withdrawTurnInfo = Singleton<ClassPoolManager>.Instance.Fetch<WithdrawTurnInfo>();
-			withdrawTurnInfo.turnIndex = _1;
-			_1.Add(withdrawTurnInfo);
+			withdrawTurnInfo.turnIndex = p2;
+			p1.Add(withdrawTurnInfo);
 		}
 		return withdrawTurnInfo;
 	}
 
-	public bool PreStep(bool _1)
+	public bool PreStep(bool p1)
 	{
 		m_withdrawIndex--;
 		if (m_withdrawIndex < 0)
@@ -541,7 +541,7 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 		}
 		Stopwatch stopwatch = Stopwatch.StartNew();
 		m_isInWithChangeDrawTurn = true;
-		WithdrawInternal(_1);
+		WithdrawInternal(p1);
 		m_isInWithChangeDrawTurn = false;
 		ProcessAfterWithDrawTurnEnd();
 		stopwatch.Stop();
@@ -549,7 +549,7 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 		return true;
 	}
 
-	public bool NextStep(bool _1)
+	public bool NextStep(bool p1)
 	{
 		m_withdrawIndex++;
 		if (m_withdrawIndex > m_maxIndex)
@@ -559,7 +559,7 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 		}
 		Stopwatch stopwatch = Stopwatch.StartNew();
 		m_isInWithChangeDrawTurn = true;
-		WithdrawInternal(_1, false, false);
+		WithdrawInternal(p1, p2: false, p3: false);
 		m_isInWithChangeDrawTurn = false;
 		ProcessAfterWithDrawTurnEnd();
 		stopwatch.Stop();
@@ -567,13 +567,13 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 		return true;
 	}
 
-	public bool TryGetTargetTurnIndex(int _1, out int _1)
+	public bool TryGetTargetTurnIndex(int p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 		WithdrawTurnInfo withdrawTurnInfo = null;
 		foreach (WithdrawTurnInfo withdrawTurnInfo2 in m_withdrawTurnInfoList)
 		{
-			if (withdrawTurnInfo2.turnIndex == _1)
+			if (withdrawTurnInfo2.turnIndex == p1)
 			{
 				withdrawTurnInfo = withdrawTurnInfo2;
 				break;
@@ -587,29 +587,29 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 		{
 			if (cmd.IsKeyCmd())
 			{
-				_1 = GetWithdrawIndexByCmdIndex(cmd.cmdIndex);
+				p2 = GetWithdrawIndexByCmdIndex(cmd.cmdIndex);
 				return true;
 			}
 		}
 		return false;
 	}
 
-	public bool TryGetPreTurnIndex(out int _1)
+	public bool TryGetPreTurnIndex(out int p1)
 	{
-		_1 = m_withdrawIndex;
+		p1 = m_withdrawIndex;
 		WithdrawTurnInfo withdrawTurnInfo = null;
 		int num = -1;
-		if (TryGetCurWithdrawInfo(_1, out var _2, out var _))
+		if (TryGetCurWithdrawInfo(p1, out var p2, out var _))
 		{
-			num = m_withdrawTurnInfoList.IndexOf(_2);
+			num = m_withdrawTurnInfoList.IndexOf(p2);
 		}
 		if (num <= 0)
 		{
-			if (_1 <= 0)
+			if (p1 <= 0)
 			{
 				return false;
 			}
-			_1 = 0;
+			p1 = 0;
 		}
 		for (int num2 = num - 1; num2 >= 0; num2--)
 		{
@@ -625,7 +625,7 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 			{
 				if (withdrawTurnInfo.cmdList.get_Item(num3).IsKeyCmd())
 				{
-					_1 = GetWithdrawIndexByCmdIndex(withdrawTurnInfo.cmdList.get_Item(num3).cmdIndex);
+					p1 = GetWithdrawIndexByCmdIndex(withdrawTurnInfo.cmdList.get_Item(num3).cmdIndex);
 					break;
 				}
 			}
@@ -633,20 +633,20 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 		return true;
 	}
 
-	public bool TryGetNextTurnIndex(out int _1)
+	public bool TryGetNextTurnIndex(out int p1)
 	{
-		_1 = m_withdrawIndex;
-		if (TryGetCurWithdrawInfo(m_withdrawIndex, out var _2, out var _))
+		p1 = m_withdrawIndex;
+		if (TryGetCurWithdrawInfo(m_withdrawIndex, out var p2, out var _))
 		{
-			int num = m_withdrawTurnInfoList.IndexOf(_2);
+			int num = m_withdrawTurnInfoList.IndexOf(p2);
 			WithdrawTurnInfo withdrawTurnInfo = null;
 			if (num + 1 >= m_withdrawTurnInfoList.Count)
 			{
-				if (_1 == m_maxIndex)
+				if (p1 == m_maxIndex)
 				{
 					return false;
 				}
-				_1 = m_maxIndex;
+				p1 = m_maxIndex;
 			}
 			else
 			{
@@ -664,7 +664,7 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 					{
 						if (withdrawTurnInfo.cmdList.get_Item(j).IsKeyCmd())
 						{
-							_1 = GetWithdrawIndexByCmdIndex(withdrawTurnInfo.cmdList.get_Item(j).cmdIndex);
+							p1 = GetWithdrawIndexByCmdIndex(withdrawTurnInfo.cmdList.get_Item(j).cmdIndex);
 							break;
 						}
 					}
@@ -674,14 +674,14 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 		return true;
 	}
 
-	public bool PreTurn(bool _1)
+	public bool PreTurn(bool p1)
 	{
-		if (TryGetPreTurnIndex(out var _2))
+		if (TryGetPreTurnIndex(out var p2))
 		{
 			Stopwatch stopwatch = Stopwatch.StartNew();
 			m_isInWithChangeDrawTurn = true;
-			m_withdrawIndex = _2;
-			WithdrawInternal(_1);
+			m_withdrawIndex = p2;
+			WithdrawInternal(p1);
 			m_isInWithChangeDrawTurn = false;
 			ProcessAfterWithDrawTurnEnd();
 			stopwatch.Stop();
@@ -691,14 +691,14 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 		return false;
 	}
 
-	public bool NextTurn(bool _1)
+	public bool NextTurn(bool p1)
 	{
-		if (TryGetNextTurnIndex(out var _2))
+		if (TryGetNextTurnIndex(out var p2))
 		{
 			Stopwatch stopwatch = Stopwatch.StartNew();
 			m_isInWithChangeDrawTurn = true;
-			m_withdrawIndex = _2;
-			WithdrawInternal(_1, false, false);
+			m_withdrawIndex = p2;
+			WithdrawInternal(p1, p2: false, p3: false);
 			m_isInWithChangeDrawTurn = false;
 			ProcessAfterWithDrawTurnEnd();
 			stopwatch.Stop();
@@ -708,66 +708,66 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 		return false;
 	}
 
-	public void FirstStep(bool _1)
+	public void FirstStep(bool p1)
 	{
 		m_withdrawIndex = 0;
-		WithdrawInternal(_1);
+		WithdrawInternal(p1);
 	}
 
-	public void ResetStep(bool _1)
+	public void ResetStep(bool p1)
 	{
 		if (m_canNextToLast)
 		{
-			if (m_withdrawIndex != m_maxIndex || !_1)
+			if (m_withdrawIndex != m_maxIndex || !p1)
 			{
 				m_withdrawIndex = m_maxIndex;
-				WithdrawInternal(_1);
+				WithdrawInternal(p1);
 			}
 		}
 		else
 		{
-			WithdrawInternal(_1, _1: true);
+			WithdrawInternal(p1, p2: true);
 		}
 	}
 
-	public void WithdrawToTargetTurn(int _1, bool _1)
+	public void WithdrawToTargetTurn(int p1, bool p2)
 	{
-		if (_1 > GetMaxTurnIndex() || _1 < 0)
+		if (p1 > GetMaxTurnIndex() || p1 < 0)
 		{
-			Debug.LogError($"WithdrawToTargetTurn 目标回合非法 targetTurnIndex:{_1}");
+			Debug.LogError($"WithdrawToTargetTurn 目标回合非法 targetTurnIndex:{p1}");
 			return;
 		}
-		int _2 = 0;
-		if (!TryGetTargetTurnIndex(_1, out _2))
+		int p3 = 0;
+		if (!TryGetTargetTurnIndex(p1, out p3))
 		{
-			Debug.LogError($"WithdrawToTargetTurn 目标回合非法 targetTurnIndex:{_1}");
+			Debug.LogError($"WithdrawToTargetTurn 目标回合非法 targetTurnIndex:{p1}");
 			return;
 		}
 		Stopwatch stopwatch = Stopwatch.StartNew();
 		m_isInWithChangeDrawTurn = true;
-		m_withdrawIndex = _2;
-		WithdrawInternal(_1);
+		m_withdrawIndex = p3;
+		WithdrawInternal(p2);
 		m_isInWithChangeDrawTurn = false;
 		ProcessAfterWithDrawTurnEnd();
 		stopwatch.Stop();
 		Debug.Log($"本次悔棋耗时: {stopwatch.ElapsedMilliseconds}毫秒");
 	}
 
-	private void WithdrawInternal(bool _1, bool _1 = false, bool _1 = true)
+	private void WithdrawInternal(bool p1, bool p2 = false, bool p3 = true)
 	{
 		if (m_mode == EWithdrawMode.CutCmdList)
 		{
 			int num = 0;
 			m_context.battleRecord.m_fightCmdList.Clear();
-			WithdrawTurnInfo _2;
-			WithdrawCmdInfo _3;
-			if (_1)
+			WithdrawTurnInfo p4;
+			WithdrawCmdInfo p5;
+			if (p2)
 			{
 				num = m_cmdList.Count;
 			}
-			else if (TryGetCurWithdrawInfo(m_withdrawIndex, out _2, out _3))
+			else if (TryGetCurWithdrawInfo(m_withdrawIndex, out p4, out p5))
 			{
-				num = ((!_3.Check(EWithdrawCmdType.Last)) ? _3.cmdIndex : m_cmdList.Count);
+				num = ((!p5.Check(EWithdrawCmdType.Last)) ? p5.cmdIndex : m_cmdList.Count);
 			}
 			for (int i = 0; i < num; i++)
 			{
@@ -778,20 +778,20 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 		{
 			BattleStaticVar.needPauseAfterReplayEnd = true;
 		}
-		HandleWithdraw(_1, _1);
+		HandleWithdraw(p1, p3);
 	}
 
-	private void HandleWithdraw(bool _1, bool _1 = true)
+	private void HandleWithdraw(bool p1, bool p2 = true)
 	{
 		BattleLocalManager.Instance.IsReplaying = true;
-		BattleLocalManager.Instance.needSkipPerform = _1;
-		if (!_1 && Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
+		BattleLocalManager.Instance.needSkipPerform = p1;
+		if (!p2 && Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 		{
 			Singleton<BattleManager>.Instance.StartNextReplay(m_mode);
 		}
 		else
 		{
-			Singleton<BattleManager>.Instance.StartBattle(m_context, _1);
+			Singleton<BattleManager>.Instance.StartBattle(m_context, p1);
 		}
 	}
 
@@ -803,18 +803,18 @@ public class BattleWithdrawManager : Singleton<BattleWithdrawManager>
 			ProcessAfterWithDrawTurnEnd();
 			BattleSceneActorManager.Instance.ClearUnusedActorPool();
 			ClearWithdrawInfo();
-			Singleton<EventManager>.Instance._0024vNb(EventID.Update_BattleBgm);
+			Singleton<EventManager>.Instance._0024bOb(EventID.Update_BattleBgm);
 		}
 	}
 
 	private void ProcessAfterWithDrawTurnEnd()
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.WithDrawTurnEnd);
+		Singleton<EventManager>.Instance._0024bOb(EventID.WithDrawTurnEnd);
 		if (Singleton<BattleModeHandler>.HasInstance)
 		{
 			Singleton<BattleModeHandler>.Instance.UpdateDangerRange();
 		}
-		BattleSceneActorManager.Instance.ShowOrHideAllSceneBlood(_1: true);
+		BattleSceneActorManager.Instance.ShowOrHideAllSceneBlood(p1: true);
 		BattleCardGameHelper.ProcessWhenWithdrawEnd();
 	}
 }

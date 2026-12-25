@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SoulFilterPlanManageUITask(string _1) : UITask(typeof(SoulFilterPlanManageUITask).Name)
+public class SoulFilterPlanManageUITask(string p1) : UITask(typeof(SoulFilterPlanManageUITask).Name)
 {
 	private ENSoulFilterPlanManageUITaskView m_view;
 
@@ -41,32 +41,32 @@ public class SoulFilterPlanManageUITask(string _1) : UITask(typeof(SoulFilterPla
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static SoulFilterPlanManageUITask StartUITask(UIIntent _1, ENSoulFilterPlanManageUITaskView _1 = ENSoulFilterPlanManageUITaskView.plans, SoulFilterPlanUIData _1 = null, int _1 = -1, Action<bool> _1 = null)
+	public static SoulFilterPlanManageUITask StartUITask(UIIntent p1, ENSoulFilterPlanManageUITaskView p2 = ENSoulFilterPlanManageUITaskView.plans, SoulFilterPlanUIData p3 = null, int p4 = -1, Action<bool> p5 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SoulFilterPlanManageUITask).Name);
-		uIIntentReturnable.SetParam("view", _1);
-		uIIntentReturnable.SetParam("idx", _1);
-		uIIntentReturnable.SetParam("data", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, null, _1) as SoulFilterPlanManageUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SoulFilterPlanManageUITask).Name);
+		uIIntentReturnable.SetParam("view", p2);
+		uIIntentReturnable.SetParam("idx", p4);
+		uIIntentReturnable.SetParam("data", p3);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, null, p5) as SoulFilterPlanManageUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -109,7 +109,7 @@ public class SoulFilterPlanManageUITask(string _1) : UITask(typeof(SoulFilterPla
 			SoulFilterPlanUIData classParam = obj.GetClassParam<SoulFilterPlanUIData>("data");
 			int structParam = obj.GetStructParam<int>("idx");
 			m_mainCtrl.UpdatePanelInfo(m_view, classParam, structParam);
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		else
 		{
@@ -117,26 +117,26 @@ public class SoulFilterPlanManageUITask(string _1) : UITask(typeof(SoulFilterPla
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		ReturnPrevUITask();
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnHintButtonClick(UIControllerBase _1)
+	private void OnHintButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SoulArrageAutoMask);
 	}
 
-	private void OnWatchSoulGetApproach(ConfigDataSoulSuitInfo _1, List<SoulItemInfo> _1)
+	private void OnWatchSoulGetApproach(ConfigDataSoulSuitInfo p1, List<SoulItemInfo> p2)
 	{
-		TongHunGetApproachUITask.StartUITask(_1, CurrentIntent, _1);
+		TongHunGetApproachUITask.StartUITask(p1, CurrentIntent, p2);
 	}
 
-	private void OnShareButtonClick(UIControllerBase _1)
+	private void OnShareButtonClick(UIControllerBase p1)
 	{
 		SoulFilterPlanExportUITask.StartUITask(m_currIntent, (bool flag) =>
 		{
@@ -147,18 +147,18 @@ public class SoulFilterPlanManageUITask(string _1) : UITask(typeof(SoulFilterPla
 		});
 	}
 
-	private void OnNewPlan(SoulFilterPlanUIData _1, string _1)
+	private void OnNewPlan(SoulFilterPlanUIData p1, string p2)
 	{
-		if (_1 == null || !_1.IsValid4Server())
+		if (p1 == null || !p1.IsValid4Server())
 		{
 			CommonUtility.ShowErrorCodeStringInfo(9019);
 			return;
 		}
 		SoulFilterPlanAddReqNetWork soulFilterPlanAddReqNetWork = new SoulFilterPlanAddReqNetWork(new SoulFilterPlanInfo
 		{
-			FilterInfos = new Dictionary<uint, byte>(_1.DicFilterValues),
-			Name = (string.IsNullOrEmpty(_1) ? ((SoulFilterPlanInfo)null).GetNameEx() : _1),
-			NameIds = new List<int>(_1.SoulTypeIds)
+			FilterInfos = new Dictionary<uint, byte>(p1.DicFilterValues),
+			Name = (string.IsNullOrEmpty(p2) ? ((SoulFilterPlanInfo)null).GetNameEx() : p2),
+			NameIds = new List<int>(p1.SoulTypeIds)
 		});
 		soulFilterPlanAddReqNetWork.EventOnStop += (Task task) =>
 		{
@@ -177,14 +177,14 @@ public class SoulFilterPlanManageUITask(string _1) : UITask(typeof(SoulFilterPla
 		soulFilterPlanAddReqNetWork.Start();
 	}
 
-	private void OnModifyPlan(SoulFilterPlanUIData _1, int _1, string _1)
+	private void OnModifyPlan(SoulFilterPlanUIData p1, int p2, string p3)
 	{
-		if (_1 == null || !_1.IsValid4Server())
+		if (p1 == null || !p1.IsValid4Server())
 		{
 			CommonUtility.ShowErrorCodeStringInfo(9019);
 			return;
 		}
-		SoulFilterPlanUpdateReqNetWork soulFilterPlanUpdateReqNetWork = new SoulFilterPlanUpdateReqNetWork(_1, _1.SoulTypeIds, _1.DicFilterValues, _1);
+		SoulFilterPlanUpdateReqNetWork soulFilterPlanUpdateReqNetWork = new SoulFilterPlanUpdateReqNetWork(p2, p1.SoulTypeIds, p1.DicFilterValues, p3);
 		soulFilterPlanUpdateReqNetWork.EventOnStop += (Task task) =>
 		{
 			SoulFilterPlanUpdateReqNetWork soulFilterPlanUpdateReqNetWork2 = task as SoulFilterPlanUpdateReqNetWork;
@@ -196,16 +196,16 @@ public class SoulFilterPlanManageUITask(string _1) : UITask(typeof(SoulFilterPla
 			else
 			{
 				m_view = ENSoulFilterPlanManageUITaskView.plans;
-				m_mainCtrl.UpdatePanelInfo(m_view, _1);
+				m_mainCtrl.UpdatePanelInfo(m_view, p2);
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_SoulFilterPlanTip8);
 			}
 		};
 		soulFilterPlanUpdateReqNetWork.Start();
 	}
 
-	private void OnRenamePlan(string _1, int _1)
+	private void OnRenamePlan(string p1, int p2)
 	{
-		SoulFilterPlanRenameReqNetWork soulFilterPlanRenameReqNetWork = new SoulFilterPlanRenameReqNetWork(_1, _1);
+		SoulFilterPlanRenameReqNetWork soulFilterPlanRenameReqNetWork = new SoulFilterPlanRenameReqNetWork(p2, p1);
 		soulFilterPlanRenameReqNetWork.EventOnStop += (Task task) =>
 		{
 			SoulFilterPlanRenameReqNetWork soulFilterPlanRenameReqNetWork2 = task as SoulFilterPlanRenameReqNetWork;
@@ -222,9 +222,9 @@ public class SoulFilterPlanManageUITask(string _1) : UITask(typeof(SoulFilterPla
 		soulFilterPlanRenameReqNetWork.Start();
 	}
 
-	private void OnDeletePlan(int _1)
+	private void OnDeletePlan(int p1)
 	{
-		SoulFilterPlanRemoveNetWork soulFilterPlanRemoveNetWork = new SoulFilterPlanRemoveNetWork(_1);
+		SoulFilterPlanRemoveNetWork soulFilterPlanRemoveNetWork = new SoulFilterPlanRemoveNetWork(p1);
 		soulFilterPlanRemoveNetWork.EventOnStop += (Task task) =>
 		{
 			SoulFilterPlanRemoveNetWork soulFilterPlanRemoveNetWork2 = task as SoulFilterPlanRemoveNetWork;
@@ -237,9 +237,9 @@ public class SoulFilterPlanManageUITask(string _1) : UITask(typeof(SoulFilterPla
 		soulFilterPlanRemoveNetWork.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_view = uIIntentCustom.GetStructParam<ENSoulFilterPlanManageUITaskView>("view");
 		}
@@ -251,7 +251,7 @@ public class SoulFilterPlanManageUITask(string _1) : UITask(typeof(SoulFilterPla
 		{
 			projectUPlayerContext.EventOnPlayerInfoInitEnd += OnPlayerInfoInitEnd;
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void UnRegisterNetEvent()
@@ -260,7 +260,7 @@ public class SoulFilterPlanManageUITask(string _1) : UITask(typeof(SoulFilterPla
 		{
 			projectUPlayerContext.EventOnPlayerInfoInitEnd -= OnPlayerInfoInitEnd;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChangeCb);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChangeCb);
 	}
 
 	private void OnPlayerInfoInitEnd()

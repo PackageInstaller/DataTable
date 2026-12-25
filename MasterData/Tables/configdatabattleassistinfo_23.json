@@ -1,5 +1,33 @@
 [
   {
+    "ID": 73006,
+    "VersionTag": 73,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_SixXuanXu",
+    "AssistEffect": [
+      {
+        "BuffId": 763207017
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:264446",
+    "AssistDescStrKey": "ST:270739"
+  },
+  {
+    "ID": 73007,
+    "VersionTag": 73,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_SixXuanXu",
+    "AssistEffect": [
+      {
+        "BuffId": 763207018
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:264446",
+    "AssistDescStrKey": "ST:270740"
+  },
+  {
     "ID": 73008,
     "VersionTag": 73,
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
@@ -166,6 +194,788 @@
     "EffectCareer": "CareerType_All"
   },
   {
+    "ID": 75001,
+    "VersionTag": 75,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_SixXuanXu",
+    "AssistEffect": [
+      {
+        "BuffId": 763250384
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:264446",
+    "AssistDescStrKey": "ST:275532"
+  },
+  {
+    "ID": 75002,
+    "VersionTag": 75,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_SixXuanXu",
+    "AssistEffect": [
+      {
+        "BuffId": 763250385
+      },
+      {
+        "BuffId": 763250386
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:264446",
+    "AssistDescStrKey": "ST:273950"
+  },
+  {
+    "ID": 75003,
+    "VersionTag": 75,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_SixXuanXu",
+    "AssistEffect": [
+      {
+        "BuffId": 763250387
+      },
+      {
+        "BuffId": 763250414,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:264446",
+    "AssistDescStrKey": "ST:64276"
+  },
+  {
+    "ID": 75004,
+    "VersionTag": 75,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_SixXuanXu",
+    "AssistEffect": [
+      {
+        "BuffId": 763250388
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:264446",
+    "AssistDescStrKey": "ST:275645"
+  },
+  {
+    "ID": 75005,
+    "VersionTag": 75,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763250405,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:264446",
+    "AssistDescStrKey": "ST:276445"
+  },
+  {
+    "ID": 75006,
+    "VersionTag": 75,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_SixXuanXu",
+    "AssistEffect": [
+      {
+        "BuffId": 763250410,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      },
+      {
+        "BuffId": 763250411,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:265934",
+    "AssistDescStrKey": "ST:274093"
+  },
+  {
+    "ID": 75007,
+    "VersionTag": 75,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_SixXuanXu",
+    "AssistEffect": [
+      {
+        "BuffId": 763250413,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274090",
+    "AssistDescStrKey": "ST:276478"
+  },
+  {
+    "ID": 75008,
+    "VersionTag": 75,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_SixXuanXu",
+    "AssistEffect": [
+      {
+        "BuffId": 763250415,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274091",
+    "AssistDescStrKey": "ST:274095"
+  },
+  {
+    "ID": 75009,
+    "VersionTag": 75,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_SixXuanXu",
+    "AssistEffect": [
+      {
+        "BuffId": 763250470,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274092",
+    "AssistDescStrKey": "ST:274096"
+  },
+  {
+    "ID": 75010,
+    "VersionTag": 75,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_SixXuanXu",
+    "AssistEffect": [
+      {
+        "BuffId": 763250547,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274198",
+    "AssistDescStrKey": "ST:274200"
+  },
+  {
+    "ID": 75011,
+    "VersionTag": 75,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_SixXuanXu",
+    "AssistEffect": [
+      {
+        "BuffId": 763250549,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274199",
+    "AssistDescStrKey": "ST:276446"
+  },
+  {
+    "ID": 75012,
+    "VersionTag": 75,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763250558,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274209",
+    "AssistDescStrKey": "ST:276390"
+  },
+  {
+    "ID": 75013,
+    "VersionTag": 75,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_SixXuanXu",
+    "AssistEffect": [
+      {
+        "BuffId": 763250930,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      },
+      {
+        "BuffId": 763250939,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:276444",
+    "AssistDescStrKey": "ST:276447"
+  },
+  {
+    "ID": 75014,
+    "VersionTag": 75,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763250950,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All"
+  },
+  {
+    "ID": 75015,
+    "VersionTag": 75,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763250546,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All"
+  },
+  {
+    "ID": 75030,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208510
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274577",
+    "AssistDescStrKey": "ST:274585"
+  },
+  {
+    "ID": 75031,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208520
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274578",
+    "AssistDescStrKey": "ST:274586"
+  },
+  {
+    "ID": 75032,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208530
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274579",
+    "AssistDescStrKey": "ST:274587"
+  },
+  {
+    "ID": 75033,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208540
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274580",
+    "AssistDescStrKey": "ST:274588"
+  },
+  {
+    "ID": 75034,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208550
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274581",
+    "AssistDescStrKey": "ST:274588"
+  },
+  {
+    "ID": 75035,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208560
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274582",
+    "AssistDescStrKey": "ST:274589"
+  },
+  {
+    "ID": 75036,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208570
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274583",
+    "AssistDescStrKey": "ST:274590"
+  },
+  {
+    "ID": 75037,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208580,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274584",
+    "AssistDescStrKey": "ST:274591"
+  },
+  {
+    "ID": 75038,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208590,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274584",
+    "AssistDescStrKey": "ST:274592"
+  },
+  {
+    "ID": 75039,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208610,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274831",
+    "AssistDescStrKey": "ST:276620"
+  },
+  {
+    "ID": 75040,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208620,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274832",
+    "AssistDescStrKey": "ST:276621"
+  },
+  {
+    "ID": 75041,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208630,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274833",
+    "AssistDescStrKey": "ST:274836"
+  },
+  {
+    "ID": 75042,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208640,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:274834",
+    "AssistDescStrKey": "ST:276596"
+  },
+  {
+    "ID": 75043,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763250700,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:275802",
+    "AssistDescStrKey": "ST:275803"
+  },
+  {
+    "ID": 75044,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208650,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:275980",
+    "AssistDescStrKey": "ST:132992"
+  },
+  {
+    "ID": 75045,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208651,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:275980",
+    "AssistDescStrKey": "ST:152847"
+  },
+  {
+    "ID": 75046,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208652,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:275981",
+    "AssistDescStrKey": "ST:152852"
+  },
+  {
+    "ID": 75047,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208653,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:275981",
+    "AssistDescStrKey": "ST:152855"
+  },
+  {
+    "ID": 75048,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208654,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:275982",
+    "AssistDescStrKey": "ST:275983"
+  },
+  {
+    "ID": 75049,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208655,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:275982",
+    "AssistDescStrKey": "ST:275984"
+  },
+  {
+    "ID": 75050,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208656,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:276310",
+    "AssistDescStrKey": "ST:276314"
+  },
+  {
+    "ID": 75051,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208657,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:276311",
+    "AssistDescStrKey": "ST:276314"
+  },
+  {
+    "ID": 75052,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208658,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:276312",
+    "AssistDescStrKey": "ST:276314"
+  },
+  {
+    "ID": 75053,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208659,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:276313",
+    "AssistDescStrKey": "ST:276314"
+  },
+  {
+    "ID": 75054,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763250951
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:275034",
+    "AssistDescStrKey": "ST:137351"
+  },
+  {
+    "ID": 75055,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763250952
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:275035",
+    "AssistDescStrKey": "ST:276720"
+  },
+  {
+    "ID": 75056,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_TearlessGateAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 760030022
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:275035",
+    "AssistDescStrKey": "ST:170995"
+  },
+  {
+    "ID": 75057,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
+    "AssistType": "BattleAssistType_TearlessGateAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 760030022
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:275034",
+    "AssistDescStrKey": "ST:170995"
+  },
+  {
+    "ID": 75058,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208960
+      }
+    ],
+    "SceneNameStrKey": "ST:276859",
+    "AssistDescStrKey": "ST:276884"
+  },
+  {
+    "ID": 75059,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208970
+      }
+    ],
+    "EffectCareer": "CareerType_Warlock",
+    "SceneNameStrKey": "ST:276860",
+    "AssistDescStrKey": "ST:276885"
+  },
+  {
+    "ID": 75060,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208980
+      }
+    ],
+    "EffectCareer": "CareerType_Guard",
+    "SceneNameStrKey": "ST:276861",
+    "AssistDescStrKey": "ST:276886"
+  },
+  {
+    "ID": 75061,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763208990
+      }
+    ],
+    "EffectCareer": "CareerType_Assassin",
+    "SceneNameStrKey": "ST:276862",
+    "AssistDescStrKey": "ST:276887"
+  },
+  {
+    "ID": 75062,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763209000
+      }
+    ],
+    "EffectCareer": "CareerType_Rogue",
+    "SceneNameStrKey": "ST:276863",
+    "AssistDescStrKey": "ST:276888"
+  },
+  {
+    "ID": 75063,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763209010
+      }
+    ],
+    "EffectCareer": "CareerType_Melee",
+    "SceneNameStrKey": "ST:276864",
+    "AssistDescStrKey": "ST:276889"
+  },
+  {
+    "ID": 75064,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763209020
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:250651",
+    "AssistDescStrKey": "ST:250646"
+  },
+  {
+    "ID": 75065,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763209030
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:94275",
+    "AssistDescStrKey": "ST:64276"
+  },
+  {
+    "ID": 75066,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763209040
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:276865",
+    "AssistDescStrKey": "ST:276890"
+  },
+  {
+    "ID": 75067,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763209050
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:38343",
+    "AssistDescStrKey": "ST:186150"
+  },
+  {
+    "ID": 75068,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763209060
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:250653",
+    "AssistDescStrKey": "ST:276891"
+  },
+  {
+    "ID": 75069,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763209070
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:250652",
+    "AssistDescStrKey": "ST:276892"
+  },
+  {
+    "ID": 75070,
+    "VersionTag": 75,
+    "AssistType": "BattleAssistType_MountainAssist",
+    "AssistEffect": [
+      {
+        "BuffId": 763250954,
+        "BuffTarget": "BattleAssistBufTargetType_OnlyPlayer"
+      }
+    ],
+    "EffectCareer": "CareerType_All",
+    "SceneNameStrKey": "ST:276905",
+    "AssistDescStrKey": "ST:276906"
+  },
+  {
     "ID": 90001,
     "VersionTag": 59,
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon/Skill_ABS/Skill_None_1001.png@Skill_None_1001",
@@ -327,6 +1137,34 @@
     "AssistDescStrKey": "ST:263886"
   },
   {
+    "ID": 810101601,
+    "VersionTag": 74,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/EXSkill_3c_101604@EXSkill_3c_101604",
+    "AssistType": "BattleAssistType_ReinforceSkill",
+    "AssistEffect": [
+      {
+        "BuffId": 880101601
+      }
+    ],
+    "EffectCareer": "CareerType_Guard",
+    "SceneNameStrKey": "ST:273872",
+    "AssistDescStrKey": "ST:273875"
+  },
+  {
+    "ID": 810101602,
+    "VersionTag": 74,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/EXSkill_3c_101604@EXSkill_3c_101604",
+    "AssistType": "BattleAssistType_ReinforceSkill",
+    "AssistEffect": [
+      {
+        "BuffId": 880101602
+      }
+    ],
+    "EffectCareer": "CareerType_Guard",
+    "SceneNameStrKey": "ST:273872",
+    "AssistDescStrKey": "ST:273876"
+  },
+  {
     "ID": 810102001,
     "VersionTag": 71,
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1020@BackupSkill_1020",
@@ -409,619 +1247,5 @@
     "EffectCareer": "CareerType_All",
     "SceneNameStrKey": "ST:265525",
     "AssistDescStrKey": "ST:265530"
-  },
-  {
-    "ID": 810102401,
-    "VersionTag": 72,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1024.png@BackupSkill_1024",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880102401
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:268223",
-    "AssistDescStrKey": "ST:268227"
-  },
-  {
-    "ID": 810102402,
-    "VersionTag": 72,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1024.png@BackupSkill_1024",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880102402
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:268223",
-    "AssistDescStrKey": "ST:268228"
-  },
-  {
-    "ID": 810102501,
-    "VersionTag": 72,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1025.png@BackupSkill_1025",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880102501
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:268224",
-    "AssistDescStrKey": "ST:268229"
-  },
-  {
-    "ID": 810102502,
-    "VersionTag": 72,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1025.png@BackupSkill_1025",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880102502
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:268224",
-    "AssistDescStrKey": "ST:268230"
-  },
-  {
-    "ID": 810103101,
-    "VersionTag": 74,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1031@BackupSkill_1031",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880103101
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:272434",
-    "AssistDescStrKey": "ST:272438"
-  },
-  {
-    "ID": 810103102,
-    "VersionTag": 74,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1031@BackupSkill_1031",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880103102
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:272434",
-    "AssistDescStrKey": "ST:272439"
-  },
-  {
-    "ID": 810105901,
-    "VersionTag": 69,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1132@BackupSkill_1132",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880105910
-      }
-    ],
-    "EffectCareer": "CareerType_Melee",
-    "SceneNameStrKey": "ST:262749",
-    "AssistDescStrKey": "ST:262752"
-  },
-  {
-    "ID": 810105902,
-    "VersionTag": 69,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1132@BackupSkill_1132",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880105920
-      }
-    ],
-    "EffectCareer": "CareerType_Melee",
-    "SceneNameStrKey": "ST:262749",
-    "AssistDescStrKey": "ST:262753"
-  },
-  {
-    "ID": 810108001,
-    "VersionTag": 73,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1080.png@BackupSkill_1080",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880108001
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:268977",
-    "AssistDescStrKey": "ST:268981"
-  },
-  {
-    "ID": 810108002,
-    "VersionTag": 73,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1080.png@BackupSkill_1080",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880108002
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:268977",
-    "AssistDescStrKey": "ST:268982"
-  },
-  {
-    "ID": 810108101,
-    "VersionTag": 73,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1081.png@BackupSkill_1081",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880108101
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:268978",
-    "AssistDescStrKey": "ST:268983"
-  },
-  {
-    "ID": 810108102,
-    "VersionTag": 73,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1081.png@BackupSkill_1081",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880108102
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:268978",
-    "AssistDescStrKey": "ST:268984"
-  },
-  {
-    "ID": 810110001,
-    "VersionTag": 68,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1204@BackupSkill_1204",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880110010
-      }
-    ],
-    "SceneNameStrKey": "ST:260130",
-    "AssistDescStrKey": "ST:260135"
-  },
-  {
-    "ID": 810110002,
-    "VersionTag": 68,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1204@BackupSkill_1204",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880110020
-      }
-    ],
-    "SceneNameStrKey": "ST:260130",
-    "AssistDescStrKey": "ST:260136"
-  },
-  {
-    "ID": 810110101,
-    "VersionTag": 70,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1101@BackupSkill_1101",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880110101
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:263883",
-    "AssistDescStrKey": "ST:263887"
-  },
-  {
-    "ID": 810110102,
-    "VersionTag": 70,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1101@BackupSkill_1101",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880110102
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:263883",
-    "AssistDescStrKey": "ST:263888"
-  },
-  {
-    "ID": 810110501,
-    "VersionTag": 74,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1105@BackupSkill_1105",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880110501
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:272435",
-    "AssistDescStrKey": "ST:272440"
-  },
-  {
-    "ID": 810110502,
-    "VersionTag": 74,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1105@BackupSkill_1105",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880110502
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:272435",
-    "AssistDescStrKey": "ST:272441"
-  },
-  {
-    "ID": 810111301,
-    "VersionTag": 71,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1113@BackupSkill_1113",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880111301
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:265526",
-    "AssistDescStrKey": "ST:265531"
-  },
-  {
-    "ID": 810111302,
-    "VersionTag": 71,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1113@BackupSkill_1113",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880111302
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:265526",
-    "AssistDescStrKey": "ST:265532"
-  },
-  {
-    "ID": 810111601,
-    "VersionTag": 68,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1134@BackupSkill_1134",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880111610
-      }
-    ],
-    "EffectCareer": "CareerType_Guard",
-    "SceneNameStrKey": "ST:260129",
-    "AssistDescStrKey": "ST:260133"
-  },
-  {
-    "ID": 810111602,
-    "VersionTag": 68,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1134@BackupSkill_1134",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880111620
-      }
-    ],
-    "EffectCareer": "CareerType_Guard",
-    "SceneNameStrKey": "ST:260129",
-    "AssistDescStrKey": "ST:260134"
-  },
-  {
-    "ID": 810111801,
-    "VersionTag": 74,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1118@BackupSkill_1118",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880111801
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:272433",
-    "AssistDescStrKey": "ST:272436"
-  },
-  {
-    "ID": 810111802,
-    "VersionTag": 74,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1118@BackupSkill_1118",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880111802
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:272433",
-    "AssistDescStrKey": "ST:272437"
-  },
-  {
-    "ID": 810112501,
-    "VersionTag": 67,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1125@BackupSkill_1125",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880112502
-      }
-    ],
-    "EffectCareer": "CareerType_Physician",
-    "SceneNameStrKey": "ST:259006",
-    "AssistDescStrKey": "ST:259010"
-  },
-  {
-    "ID": 810112502,
-    "VersionTag": 67,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1125@BackupSkill_1125",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880112502
-      }
-    ],
-    "EffectCareer": "CareerType_Physician",
-    "SceneNameStrKey": "ST:259006",
-    "AssistDescStrKey": "ST:259010"
-  },
-  {
-    "ID": 810113201,
-    "VersionTag": 69,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1132@BackupSkill_1132",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880113210
-      }
-    ],
-    "EffectCareer": "CareerType_Guard",
-    "SceneNameStrKey": "ST:262503",
-    "AssistDescStrKey": "ST:262750"
-  },
-  {
-    "ID": 810113202,
-    "VersionTag": 69,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1132@BackupSkill_1132",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880113220
-      }
-    ],
-    "EffectCareer": "CareerType_Guard",
-    "SceneNameStrKey": "ST:262503",
-    "AssistDescStrKey": "ST:262751"
-  },
-  {
-    "ID": 810113401,
-    "VersionTag": 67,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1134@BackupSkill_1134",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880113410
-      }
-    ],
-    "EffectCareer": "CareerType_Guard",
-    "SceneNameStrKey": "ST:259007",
-    "AssistDescStrKey": "ST:259011"
-  },
-  {
-    "ID": 810113402,
-    "VersionTag": 67,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1134@BackupSkill_1134",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880113420
-      }
-    ],
-    "EffectCareer": "CareerType_Guard",
-    "SceneNameStrKey": "ST:259007",
-    "AssistDescStrKey": "ST:259012"
-  },
-  {
-    "ID": 810114301,
-    "VersionTag": 66,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1143@BackupSkill_1143",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880114310
-      }
-    ],
-    "EffectCareer": "CareerType_Warlock",
-    "SceneNameStrKey": "ST:256394",
-    "AssistDescStrKey": "ST:256477"
-  },
-  {
-    "ID": 810114302,
-    "VersionTag": 66,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1143@BackupSkill_1143",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880114320
-      }
-    ],
-    "EffectCareer": "CareerType_Warlock",
-    "SceneNameStrKey": "ST:256394",
-    "AssistDescStrKey": "ST:256478"
-  },
-  {
-    "ID": 810114401,
-    "VersionTag": 69,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1132@BackupSkill_1132",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880114403
-      }
-    ],
-    "EffectCareer": "CareerType_Assassin",
-    "SceneNameStrKey": "ST:262504",
-    "AssistDescStrKey": "ST:262754"
-  },
-  {
-    "ID": 810114402,
-    "VersionTag": 69,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1132@BackupSkill_1132",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880114412
-      }
-    ],
-    "EffectCareer": "CareerType_Assassin",
-    "SceneNameStrKey": "ST:262504",
-    "AssistDescStrKey": "ST:262754"
-  },
-  {
-    "ID": 810120001,
-    "VersionTag": 68,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1125@BackupSkill_1125",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880120010
-      }
-    ],
-    "EffectCareer": "CareerType_Warlock",
-    "SceneNameStrKey": "ST:260128",
-    "AssistDescStrKey": "ST:260131"
-  },
-  {
-    "ID": 810120002,
-    "VersionTag": 68,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1125@BackupSkill_1125",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880120020
-      }
-    ],
-    "EffectCareer": "CareerType_Warlock",
-    "SceneNameStrKey": "ST:260128",
-    "AssistDescStrKey": "ST:260132"
-  },
-  {
-    "ID": 810120401,
-    "VersionTag": 67,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1204@BackupSkill_1204",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880120410
-      }
-    ],
-    "EffectCareer": "CareerType_Assassin",
-    "SceneNameStrKey": "ST:259008",
-    "AssistDescStrKey": "ST:259013"
-  },
-  {
-    "ID": 810120402,
-    "VersionTag": 67,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1204@BackupSkill_1204",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880120420
-      }
-    ],
-    "EffectCareer": "CareerType_Assassin",
-    "SceneNameStrKey": "ST:259008",
-    "AssistDescStrKey": "ST:259014"
-  },
-  {
-    "ID": 810121201,
-    "VersionTag": 66,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1212@BackupSkill_1212",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880121210
-      }
-    ],
-    "EffectCareer": "CareerType_Rogue",
-    "SceneNameStrKey": "ST:256393",
-    "AssistDescStrKey": "ST:256481"
-  },
-  {
-    "ID": 810121202,
-    "VersionTag": 66,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1212@BackupSkill_1212",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880121220
-      }
-    ],
-    "EffectCareer": "CareerType_Rogue",
-    "SceneNameStrKey": "ST:256393",
-    "AssistDescStrKey": "ST:256482"
-  },
-  {
-    "ID": 810122301,
-    "VersionTag": 70,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1223@BackupSkill_1223",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880122301
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:263884",
-    "AssistDescStrKey": "ST:265354"
-  },
-  {
-    "ID": 810122302,
-    "VersionTag": 70,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1223@BackupSkill_1223",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880122302
-      }
-    ],
-    "EffectCareer": "CareerType_All",
-    "SceneNameStrKey": "ST:263884",
-    "AssistDescStrKey": "ST:265355"
-  },
-  {
-    "ID": 810132101,
-    "VersionTag": 66,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1321@BackupSkill_1321",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880132110
-      }
-    ],
-    "EffectCareer": "CareerType_Melee",
-    "SceneNameStrKey": "ST:259005",
-    "AssistDescStrKey": "ST:256479"
-  },
-  {
-    "ID": 810132102,
-    "VersionTag": 66,
-    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/Skill01_ABS/BackupSkill_1321@BackupSkill_1321",
-    "AssistType": "BattleAssistType_ReinforceSkill",
-    "AssistEffect": [
-      {
-        "BuffId": 880132120
-      }
-    ],
-    "EffectCareer": "CareerType_Melee",
-    "SceneNameStrKey": "ST:259005",
-    "AssistDescStrKey": "ST:256480"
   }
 ]

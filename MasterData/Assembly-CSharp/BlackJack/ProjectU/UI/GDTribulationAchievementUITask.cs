@@ -6,7 +6,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public class GDTribulationAchievementUITask(string _1) : UITask(typeof(GDTribulationAchievementUITask).Name)
+public class GDTribulationAchievementUITask(string p1) : UITask(typeof(GDTribulationAchievementUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -68,11 +68,11 @@ public class GDTribulationAchievementUITask(string _1) : UITask(typeof(GDTribula
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GDTribulationAchievementUITask StartUITask(UIIntent _1, int _1)
+	public static GDTribulationAchievementUITask StartUITask(UIIntent p1, int p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GDTribulationAchievementUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
-		GDTribulationAchievementUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as GDTribulationAchievementUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(GDTribulationAchievementUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_EntryId, p2);
+		GDTribulationAchievementUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as GDTribulationAchievementUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start GDTribulationAchievementUITask failed.");
@@ -80,22 +80,22 @@ public class GDTribulationAchievementUITask(string _1) : UITask(typeof(GDTribula
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -165,10 +165,10 @@ public class GDTribulationAchievementUITask(string _1) : UITask(typeof(GDTribula
 				m_rewardIdList.Add(value.ID);
 			}
 		}
-		m_rewardIdList.Sort((int num, int num2) =>
+		m_rewardIdList.Sort((int p1, int p2) =>
 		{
-			ConfigDataGDTribulationCreditRewardInfo configDataGDTribulationCreditRewardInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationCreditRewardInfo(num);
-			ConfigDataGDTribulationCreditRewardInfo configDataGDTribulationCreditRewardInfo2 = ConfigDataLoader.Instance.GetConfigDataGDTribulationCreditRewardInfo(num2);
+			ConfigDataGDTribulationCreditRewardInfo configDataGDTribulationCreditRewardInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationCreditRewardInfo(p1);
+			ConfigDataGDTribulationCreditRewardInfo configDataGDTribulationCreditRewardInfo2 = ConfigDataLoader.Instance.GetConfigDataGDTribulationCreditRewardInfo(p2);
 			return configDataGDTribulationCreditRewardInfo.StageIndex - configDataGDTribulationCreditRewardInfo2.StageIndex;
 		});
 	}
@@ -190,35 +190,35 @@ public class GDTribulationAchievementUITask(string _1) : UITask(typeof(GDTribula
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GDTribulationAchievementUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnRewardTabButtonClick(UIControllerBase _1)
+	private void OnRewardTabButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GDTribulationAchievementUITask.OnRewardTabButtonClick");
 		SwitchMode("PointReward");
 	}
 
-	private void OnMissionTabButtonClick(UIControllerBase _1)
+	private void OnMissionTabButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("GDTribulationAchievementUITask.OnMissionTabButtonClick");
 	}
 
-	private void OnRewardItemGetButtonClick(int _1)
+	private void OnRewardItemGetButtonClick(int p1)
 	{
 		Debug.Log("GDTribulationAchievementUITask.OnRewardItemGetButtonClick");
-		ConfigDataGDTribulationCreditRewardInfo configDataGDTribulationCreditRewardInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationCreditRewardInfo(_1);
+		ConfigDataGDTribulationCreditRewardInfo configDataGDTribulationCreditRewardInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationCreditRewardInfo(p1);
 		new GDTCreditBossBattleCreditGetNetTask(m_entryId, configDataGDTribulationCreditRewardInfo.StageIndex).Send((GDTCreditBossBattleCreditGetNetTask gDTCreditBossBattleCreditGetNetTask) =>
 		{
 			if (gDTCreditBossBattleCreditGetNetTask.Result == 0)
@@ -246,19 +246,19 @@ public class GDTribulationAchievementUITask(string _1) : UITask(typeof(GDTribula
 		m_rewardPanelCtrl.UpdatePanel(m_entryId, m_rewardIdList, m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume);
 	}
 
-	private void SwitchMode(string _1)
+	private void SwitchMode(string p1)
 	{
-		if (!(m_currMode == _1))
+		if (!(m_currMode == p1))
 		{
-			m_currMode = _1;
+			m_currMode = p1;
 			EnablePipelineStateMask(PipeLineStateMaskType.SwitchMode);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_entryId = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 		}
@@ -274,13 +274,13 @@ public class GDTribulationAchievementUITask(string _1) : UITask(typeof(GDTribula
 	{
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

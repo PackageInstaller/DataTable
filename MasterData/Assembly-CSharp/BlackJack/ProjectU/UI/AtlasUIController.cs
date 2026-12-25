@@ -43,28 +43,28 @@ public class AtlasUIController : UIControllerBase
 	{
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshAtlasType(EAtlasType _1)
+	public void RefreshAtlasType(EAtlasType p1)
 	{
-		m_scrollStateCtrl.SetToUIStateExtra((_1 == EAtlasType.Hero) ? "HeroScrollViewPanel" : "JeweryScrollViewPanel");
-		m_heroButtonStateCtrl.SetToUIStateExtra((_1 == EAtlasType.Hero) ? "Selected" : "Unselected");
-		m_enchantmentButtonStateCtrl.SetToUIStateExtra((_1 == EAtlasType.Enchantment) ? "Selected" : "Unselected");
+		m_scrollStateCtrl.SetToUIStateExtra((p1 == EAtlasType.Hero) ? "HeroScrollViewPanel" : "JeweryScrollViewPanel");
+		m_heroButtonStateCtrl.SetToUIStateExtra((p1 == EAtlasType.Hero) ? "Selected" : "Unselected");
+		m_enchantmentButtonStateCtrl.SetToUIStateExtra((p1 == EAtlasType.Enchantment) ? "Selected" : "Unselected");
 	}
 
-	public void RefreshKeepNum(int _1, int _1)
+	public void RefreshKeepNum(int p1, int p2)
 	{
-		m_haveNumText.text = _1.ToString();
-		m_sumNumText.text = _1.ToString();
+		m_haveNumText.text = p1.ToString();
+		m_sumNumText.text = p2.ToString();
 	}
 
-	public void RefreshFilterButtonState(bool _1)
+	public void RefreshFilterButtonState(bool p1)
 	{
-		m_filterSelectedButton.SetActiveSafely(_1);
-		m_filterButton.SetActiveSafely(!_1);
+		m_filterSelectedButton.SetActiveSafely(p1);
+		m_filterButton.SetActiveSafely(!p1);
 	}
 }

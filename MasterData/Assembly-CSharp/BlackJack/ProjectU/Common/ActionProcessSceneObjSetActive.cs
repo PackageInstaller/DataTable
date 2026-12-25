@@ -9,8 +9,8 @@ public class ActionProcessSceneObjSetActive : ActionProcess
 
 	public bool m_active;
 
-	public ActionProcessSceneObjSetActive(int _1)
-		: base(_1)
+	public ActionProcessSceneObjSetActive(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_SceneObjSetActive;
 	}

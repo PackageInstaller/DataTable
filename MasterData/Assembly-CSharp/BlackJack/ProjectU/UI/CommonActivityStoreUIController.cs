@@ -99,14 +99,14 @@ public class CommonActivityStoreUIController : UIControllerBase, IStore
 		m_currencySlotList.Add(GameObjectUtility.AddControllerToGameObject<StoreCurrencySlot>(m_currencySlot2));
 		if (m_scrollRect != null)
 		{
-			m_scrollRect.onValueChanged.AddListener(delegate
+			m_scrollRect.onValueChanged.AddListener((Vector2 p1) =>
 			{
-				EnableWheel(_1: true, m_scrollRect.velocity.y);
+				EnableWheel(p1: true, m_scrollRect.velocity.y);
 				m_fgrigTimeScroll = 0.2f;
 			});
 		}
-		EnableWheel(false);
-		m_uiStateDlg.SetToUIStateExtra("Close", true);
+		EnableWheel(p1: false);
+		m_uiStateDlg.SetToUIStateExtra("Close", p2: true);
 		m_NPC.m_uiStateDlg = m_uiStateDlg;
 		m_NPC.m_txtDlgContent = m_txtDlgContent;
 		m_NPC.Create(m_npcRoot.transform, StoreId.StoreId_FuTuTa);
@@ -114,10 +114,10 @@ public class CommonActivityStoreUIController : UIControllerBase, IStore
 		m_exchangeBtn.AddClickListener(OnExchangeBtnClick);
 	}
 
-	public void Init(bool _1 = false)
+	public void Init(bool p1 = false)
 	{
-		GameObject gameObject = (_1 ? m_storeItemPrefab4TwoCurrency : m_storeItemPrefab);
-		m_storeItemPool.Setup(gameObject, m_storeItemListRoot);
+		GameObject p2 = (p1 ? m_storeItemPrefab4TwoCurrency : m_storeItemPrefab);
+		m_storeItemPool.Setup(p2, m_storeItemListRoot);
 	}
 
 	public void UpdateWheel()
@@ -127,7 +127,7 @@ public class CommonActivityStoreUIController : UIControllerBase, IStore
 			m_fgrigTimeScroll -= Time.deltaTime;
 			if (m_fgrigTimeScroll < 0f)
 			{
-				EnableWheel(false);
+				EnableWheel(p1: false);
 			}
 		}
 	}
@@ -152,21 +152,21 @@ public class CommonActivityStoreUIController : UIControllerBase, IStore
 			GoldWareItemData data = item.m_data;
 			if (data.sellout && data.showrefresh)
 			{
-				TimeSpan timeSpan = data.refreshTime - PlayerContext.GetCurrServerTime();
-				if (timeSpan.Days <= 0)
+				TimeSpan p = data.refreshTime - PlayerContext.GetCurrServerTime();
+				if (p.Days <= 0)
 				{
-					string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GoodStartSale);
-					item.m_txtComingsoon.text = string.Format(format, UIUtility.TimeSpanToStringDay2(timeSpan));
+					string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_GoodStartSale);
+					item.m_txtComingsoon.text = string.Format(format, UIUtility.TimeSpanToStringDay2(p));
 				}
 			}
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
-			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelStateController, "Shop", false, true));
+			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_panelStateController, "Shop", p3: false, p4: true));
 		}
 		return null;
 	}
@@ -181,12 +181,12 @@ public class CommonActivityStoreUIController : UIControllerBase, IStore
 		m_NPC.PlaySpVoice();
 	}
 
-	public void UpdatePanel(StoreId _1, List<GoldWareItemData> _1, List<int> _1)
+	public void UpdatePanel(StoreId p1, List<GoldWareItemData> p2, List<int> p3)
 	{
-		m_storeId = _1;
+		m_storeId = p1;
 		UpdateTitle();
-		UpdateStoreItemList(_1);
-		UpdateCurrencyPanel(_1);
+		UpdateStoreItemList(p2);
+		UpdateCurrencyPanel(p3);
 	}
 
 	public void ResetItemListPos()
@@ -206,26 +206,26 @@ public class CommonActivityStoreUIController : UIControllerBase, IStore
 		switch (m_storeId)
 		{
 		case StoreId.StoreId_FuTuTa:
-			m_storeTitleUICtl.SetToUIStateExtra("Activity", false, false);
+			m_storeTitleUICtl.SetToUIStateExtra("Activity", p2: false, p3: false);
 			break;
 		case StoreId.StoreId_DustOfTime:
-			m_storeTitleUICtl.SetToUIStateExtra("ShiZhiChen", false, false);
+			m_storeTitleUICtl.SetToUIStateExtra("ShiZhiChen", p2: false, p3: false);
 			break;
 		default:
-			m_storeTitleUICtl.SetToUIStateExtra("DiTing", false, false);
+			m_storeTitleUICtl.SetToUIStateExtra("DiTing", p2: false, p3: false);
 			break;
 		}
 	}
 
-	private void UpdateStoreItemList(List<GoldWareItemData> _1)
+	private void UpdateStoreItemList(List<GoldWareItemData> p1)
 	{
 		m_storeItemPool.Deactive();
 		m_itemList.Clear();
-		foreach (GoldWareItemData item in _1)
+		foreach (GoldWareItemData item in p1)
 		{
-			CommonStoreGoldWareItem commonStoreGoldWareItem = m_storeItemPool.Allocate(out var _2);
+			CommonStoreGoldWareItem commonStoreGoldWareItem = m_storeItemPool.Allocate(out var p2);
 			commonStoreGoldWareItem.FillItem(item);
-			if (_2)
+			if (p2)
 			{
 				commonStoreGoldWareItem.BuyOperation = (Action<StoreGoldWareItem>)Delegate.Combine(commonStoreGoldWareItem.BuyOperation, new Action<StoreGoldWareItem>(OnStoreItemClick));
 				m_itemList.Add(commonStoreGoldWareItem);
@@ -233,27 +233,27 @@ public class CommonActivityStoreUIController : UIControllerBase, IStore
 		}
 	}
 
-	public void UpdateCurrencyPanel(List<int> _1)
+	public void UpdateCurrencyPanel(List<int> p1)
 	{
 		for (int i = 0; i < m_currencySlotList.Count; i++)
 		{
-			if (i >= _1.Count)
+			if (i >= p1.Count)
 			{
-				m_currencySlotList.get_Item(i).SetActiveSafely(_1: false);
+				m_currencySlotList.get_Item(i).SetActiveSafely(p2: false);
 				continue;
 			}
-			m_currencySlotList.get_Item(i).SetActiveSafely(_1: true);
-			m_currencySlotList.get_Item(i).ShowItem(_1.get_Item(i));
+			m_currencySlotList.get_Item(i).SetActiveSafely(p2: true);
+			m_currencySlotList.get_Item(i).ShowItem(p1.get_Item(i));
 		}
 	}
 
-	private void EnableWheel(bool _1, float _1 = 0f)
+	private void EnableWheel(bool p1, float p2 = 0f)
 	{
 		if (m_tweenAnimator == null)
 		{
 			return;
 		}
-		if (!_1)
+		if (!p1)
 		{
 			m_tweenAnimator.StopPlayback();
 			m_tweenAnimator.enabled = false;
@@ -264,7 +264,7 @@ public class CommonActivityStoreUIController : UIControllerBase, IStore
 		}
 		m_tweenAnimator.enabled = true;
 		m_tweenAnimator.StartPlayback();
-		float num = Mathf.Clamp(_1 / 800f, -3f, 3f);
+		float num = Mathf.Clamp(p2 / 800f, -3f, 3f);
 		m_tweenAnimator.speed = num;
 		if ((double)Mathf.Abs(num) < 0.1)
 		{
@@ -286,15 +286,15 @@ public class CommonActivityStoreUIController : UIControllerBase, IStore
 		}
 	}
 
-	private void OnStoreItemClick(StoreGoldWareItem _1)
+	private void OnStoreItemClick(StoreGoldWareItem p1)
 	{
 		if (EventOnStoreItemClick != null)
 		{
-			EventOnStoreItemClick(_1);
+			EventOnStoreItemClick(p1);
 		}
 	}
 
-	private void OnNpcClick(UIControllerBase _1)
+	private void OnNpcClick(UIControllerBase p1)
 	{
 		m_NPC.NPCClick();
 	}
@@ -304,18 +304,18 @@ public class CommonActivityStoreUIController : UIControllerBase, IStore
 		ActionOnExchangeFragmentBtnClick?.Invoke();
 	}
 
-	public bool HasValidGoods(int _1, ref string _1)
+	public bool HasValidGoods(int p1, ref string p2)
 	{
 		for (int i = 0; i < m_itemList.Count; i++)
 		{
 			CommonStoreGoldWareItem commonStoreGoldWareItem = m_itemList.get_Item(i);
-			if (commonStoreGoldWareItem.m_data.storeitemId == _1)
+			if (commonStoreGoldWareItem.m_data.storeitemId == p1)
 			{
 				if (commonStoreGoldWareItem.m_data.sellout || commonStoreGoldWareItem.m_data.lockedType != StoreItemUnlockType.StoreItemUnlockType_None)
 				{
 					return false;
 				}
-				_1 = commonStoreGoldWareItem.m_txtName.text;
+				p2 = commonStoreGoldWareItem.m_txtName.text;
 				return true;
 			}
 		}

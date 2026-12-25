@@ -526,44 +526,44 @@ public sealed class ProArenaPlayerInfo : IMessage<ProArenaPlayerInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ProArenaPlayerInfo(ProArenaPlayerInfo _1)
+	public ProArenaPlayerInfo(ProArenaPlayerInfo p1)
 		: this()
 	{
-		IsInitialized_ = _1.IsInitialized_;
-		Season_ = _1.Season_;
-		Level_ = _1.Level_;
-		RewardReceivedLevel_ = _1.RewardReceivedLevel_.Clone();
-		Exp_ = _1.Exp_;
-		OwnBattleIds_ = _1.OwnBattleIds_.Clone();
-		BetCoin_ = _1.BetCoin_;
-		ArenaLevelId_ = _1.ArenaLevelId_;
-		ArenaPoints_ = _1.ArenaPoints_;
-		VictoryPoints_ = _1.VictoryPoints_;
-		ReceivedVictoryPointsRewardIndexs_ = _1.ReceivedVictoryPointsRewardIndexs_.Clone();
-		WeekLastFlushTime_ = _1.WeekLastFlushTime_;
-		ArenaTicketCount_ = _1.ArenaTicketCount_;
-		ManualFlushOpponentTimes_ = _1.ManualFlushOpponentTimes_;
-		BoughtTicketTimes_ = _1.BoughtTicketTimes_;
-		ThisWeekTotalBattleTimes_ = _1.ThisWeekTotalBattleTimes_;
-		ThisWeekVictoryTimes_ = _1.ThisWeekVictoryTimes_;
-		ConsecutiveVictoryTimes_ = _1.ConsecutiveVictoryTimes_;
-		NextFlushOpponentTime_ = _1.NextFlushOpponentTime_;
-		DefendExp_ = _1.DefendExp_;
-		DefensiveInfos_ = _1.DefensiveInfos_.Clone();
-		Opponents_ = _1.Opponents_.Clone();
-		AttackActionInfos_ = _1.AttackActionInfos_.Clone();
-		CompletedAchievementIds_ = _1.CompletedAchievementIds_.Clone();
-		DefendAchievementId2SuccessTimes_ = _1.DefendAchievementId2SuccessTimes_.Clone();
-		DefendAchievementReceivedIds_ = _1.DefendAchievementReceivedIds_.Clone();
-		CurDefensiveBattleMapId_ = _1.CurDefensiveBattleMapId_;
-		NextLevelRewardBattleMapIds_ = _1.NextLevelRewardBattleMapIds_.Clone();
-		SharedBattleRecordTimes_ = _1.SharedBattleRecordTimes_;
-		MineRank_ = _1.MineRank_;
-		IsFirstRobotCompleted_ = _1.IsFirstRobotCompleted_;
-		IsRoundRobin_ = _1.IsRoundRobin_;
-		Round_ = _1.Round_;
-		TodaySweepCount_ = _1.TodaySweepCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		IsInitialized_ = p1.IsInitialized_;
+		Season_ = p1.Season_;
+		Level_ = p1.Level_;
+		RewardReceivedLevel_ = p1.RewardReceivedLevel_.Clone();
+		Exp_ = p1.Exp_;
+		OwnBattleIds_ = p1.OwnBattleIds_.Clone();
+		BetCoin_ = p1.BetCoin_;
+		ArenaLevelId_ = p1.ArenaLevelId_;
+		ArenaPoints_ = p1.ArenaPoints_;
+		VictoryPoints_ = p1.VictoryPoints_;
+		ReceivedVictoryPointsRewardIndexs_ = p1.ReceivedVictoryPointsRewardIndexs_.Clone();
+		WeekLastFlushTime_ = p1.WeekLastFlushTime_;
+		ArenaTicketCount_ = p1.ArenaTicketCount_;
+		ManualFlushOpponentTimes_ = p1.ManualFlushOpponentTimes_;
+		BoughtTicketTimes_ = p1.BoughtTicketTimes_;
+		ThisWeekTotalBattleTimes_ = p1.ThisWeekTotalBattleTimes_;
+		ThisWeekVictoryTimes_ = p1.ThisWeekVictoryTimes_;
+		ConsecutiveVictoryTimes_ = p1.ConsecutiveVictoryTimes_;
+		NextFlushOpponentTime_ = p1.NextFlushOpponentTime_;
+		DefendExp_ = p1.DefendExp_;
+		DefensiveInfos_ = p1.DefensiveInfos_.Clone();
+		Opponents_ = p1.Opponents_.Clone();
+		AttackActionInfos_ = p1.AttackActionInfos_.Clone();
+		CompletedAchievementIds_ = p1.CompletedAchievementIds_.Clone();
+		DefendAchievementId2SuccessTimes_ = p1.DefendAchievementId2SuccessTimes_.Clone();
+		DefendAchievementReceivedIds_ = p1.DefendAchievementReceivedIds_.Clone();
+		CurDefensiveBattleMapId_ = p1.CurDefensiveBattleMapId_;
+		NextLevelRewardBattleMapIds_ = p1.NextLevelRewardBattleMapIds_.Clone();
+		SharedBattleRecordTimes_ = p1.SharedBattleRecordTimes_;
+		MineRank_ = p1.MineRank_;
+		IsFirstRobotCompleted_ = p1.IsFirstRobotCompleted_;
+		IsRoundRobin_ = p1.IsRoundRobin_;
+		Round_ = p1.Round_;
+		TodaySweepCount_ = p1.TodaySweepCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -573,159 +573,159 @@ public sealed class ProArenaPlayerInfo : IMessage<ProArenaPlayerInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProArenaPlayerInfo);
+		return Equals(p1 as ProArenaPlayerInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProArenaPlayerInfo _1)
+	public bool Equals(ProArenaPlayerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (IsInitialized != _1.IsInitialized)
+		if (IsInitialized != p1.IsInitialized)
 		{
 			return false;
 		}
-		if (Season != _1.Season)
+		if (Season != p1.Season)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (!RewardReceivedLevel_.Equals(_1.RewardReceivedLevel_))
+		if (!RewardReceivedLevel_.Equals(p1.RewardReceivedLevel_))
 		{
 			return false;
 		}
-		if (Exp != _1.Exp)
+		if (Exp != p1.Exp)
 		{
 			return false;
 		}
-		if (!OwnBattleIds_.Equals(_1.OwnBattleIds_))
+		if (!OwnBattleIds_.Equals(p1.OwnBattleIds_))
 		{
 			return false;
 		}
-		if (BetCoin != _1.BetCoin)
+		if (BetCoin != p1.BetCoin)
 		{
 			return false;
 		}
-		if (ArenaLevelId != _1.ArenaLevelId)
+		if (ArenaLevelId != p1.ArenaLevelId)
 		{
 			return false;
 		}
-		if (ArenaPoints != _1.ArenaPoints)
+		if (ArenaPoints != p1.ArenaPoints)
 		{
 			return false;
 		}
-		if (VictoryPoints != _1.VictoryPoints)
+		if (VictoryPoints != p1.VictoryPoints)
 		{
 			return false;
 		}
-		if (!ReceivedVictoryPointsRewardIndexs_.Equals(_1.ReceivedVictoryPointsRewardIndexs_))
+		if (!ReceivedVictoryPointsRewardIndexs_.Equals(p1.ReceivedVictoryPointsRewardIndexs_))
 		{
 			return false;
 		}
-		if (WeekLastFlushTime != _1.WeekLastFlushTime)
+		if (WeekLastFlushTime != p1.WeekLastFlushTime)
 		{
 			return false;
 		}
-		if (ArenaTicketCount != _1.ArenaTicketCount)
+		if (ArenaTicketCount != p1.ArenaTicketCount)
 		{
 			return false;
 		}
-		if (ManualFlushOpponentTimes != _1.ManualFlushOpponentTimes)
+		if (ManualFlushOpponentTimes != p1.ManualFlushOpponentTimes)
 		{
 			return false;
 		}
-		if (BoughtTicketTimes != _1.BoughtTicketTimes)
+		if (BoughtTicketTimes != p1.BoughtTicketTimes)
 		{
 			return false;
 		}
-		if (ThisWeekTotalBattleTimes != _1.ThisWeekTotalBattleTimes)
+		if (ThisWeekTotalBattleTimes != p1.ThisWeekTotalBattleTimes)
 		{
 			return false;
 		}
-		if (ThisWeekVictoryTimes != _1.ThisWeekVictoryTimes)
+		if (ThisWeekVictoryTimes != p1.ThisWeekVictoryTimes)
 		{
 			return false;
 		}
-		if (ConsecutiveVictoryTimes != _1.ConsecutiveVictoryTimes)
+		if (ConsecutiveVictoryTimes != p1.ConsecutiveVictoryTimes)
 		{
 			return false;
 		}
-		if (NextFlushOpponentTime != _1.NextFlushOpponentTime)
+		if (NextFlushOpponentTime != p1.NextFlushOpponentTime)
 		{
 			return false;
 		}
-		if (DefendExp != _1.DefendExp)
+		if (DefendExp != p1.DefendExp)
 		{
 			return false;
 		}
-		if (!DefensiveInfos_.Equals(_1.DefensiveInfos_))
+		if (!DefensiveInfos_.Equals(p1.DefensiveInfos_))
 		{
 			return false;
 		}
-		if (!Opponents_.Equals(_1.Opponents_))
+		if (!Opponents_.Equals(p1.Opponents_))
 		{
 			return false;
 		}
-		if (!AttackActionInfos_.Equals(_1.AttackActionInfos_))
+		if (!AttackActionInfos_.Equals(p1.AttackActionInfos_))
 		{
 			return false;
 		}
-		if (!CompletedAchievementIds_.Equals(_1.CompletedAchievementIds_))
+		if (!CompletedAchievementIds_.Equals(p1.CompletedAchievementIds_))
 		{
 			return false;
 		}
-		if (!DefendAchievementId2SuccessTimes_.Equals(_1.DefendAchievementId2SuccessTimes_))
+		if (!DefendAchievementId2SuccessTimes_.Equals(p1.DefendAchievementId2SuccessTimes_))
 		{
 			return false;
 		}
-		if (!DefendAchievementReceivedIds_.Equals(_1.DefendAchievementReceivedIds_))
+		if (!DefendAchievementReceivedIds_.Equals(p1.DefendAchievementReceivedIds_))
 		{
 			return false;
 		}
-		if (CurDefensiveBattleMapId != _1.CurDefensiveBattleMapId)
+		if (CurDefensiveBattleMapId != p1.CurDefensiveBattleMapId)
 		{
 			return false;
 		}
-		if (!NextLevelRewardBattleMapIds_.Equals(_1.NextLevelRewardBattleMapIds_))
+		if (!NextLevelRewardBattleMapIds_.Equals(p1.NextLevelRewardBattleMapIds_))
 		{
 			return false;
 		}
-		if (SharedBattleRecordTimes != _1.SharedBattleRecordTimes)
+		if (SharedBattleRecordTimes != p1.SharedBattleRecordTimes)
 		{
 			return false;
 		}
-		if (MineRank != _1.MineRank)
+		if (MineRank != p1.MineRank)
 		{
 			return false;
 		}
-		if (IsFirstRobotCompleted != _1.IsFirstRobotCompleted)
+		if (IsFirstRobotCompleted != p1.IsFirstRobotCompleted)
 		{
 			return false;
 		}
-		if (IsRoundRobin != _1.IsRoundRobin)
+		if (IsRoundRobin != p1.IsRoundRobin)
 		{
 			return false;
 		}
-		if (Round != _1.Round)
+		if (Round != p1.Round)
 		{
 			return false;
 		}
-		if (TodaySweepCount != _1.TodaySweepCount)
+		if (TodaySweepCount != p1.TodaySweepCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -852,141 +852,141 @@ public sealed class ProArenaPlayerInfo : IMessage<ProArenaPlayerInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (IsInitialized)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteBool(IsInitialized);
+			p1.WriteRawTag(8);
+			p1.WriteBool(IsInitialized);
 		}
 		if (Season != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Season);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Season);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Level);
 		}
-		RewardReceivedLevel_.WriteTo(_1, _repeated_RewardReceivedLevel_codec);
+		RewardReceivedLevel_.WriteTo(p1, _repeated_RewardReceivedLevel_codec);
 		if (Exp != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Exp);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Exp);
 		}
-		OwnBattleIds_.WriteTo(_1, _repeated_OwnBattleIds_codec);
+		OwnBattleIds_.WriteTo(p1, _repeated_OwnBattleIds_codec);
 		if (BetCoin != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(BetCoin);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(BetCoin);
 		}
 		if (ArenaLevelId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(ArenaLevelId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(ArenaLevelId);
 		}
 		if (ArenaPoints != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(ArenaPoints);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(ArenaPoints);
 		}
 		if (VictoryPoints != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(VictoryPoints);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(VictoryPoints);
 		}
-		ReceivedVictoryPointsRewardIndexs_.WriteTo(_1, _repeated_ReceivedVictoryPointsRewardIndexs_codec);
+		ReceivedVictoryPointsRewardIndexs_.WriteTo(p1, _repeated_ReceivedVictoryPointsRewardIndexs_codec);
 		if (WeekLastFlushTime != 0L)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt64(WeekLastFlushTime);
+			p1.WriteRawTag(96);
+			p1.WriteInt64(WeekLastFlushTime);
 		}
 		if (ArenaTicketCount != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(ArenaTicketCount);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(ArenaTicketCount);
 		}
 		if (ManualFlushOpponentTimes != 0)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteInt32(ManualFlushOpponentTimes);
+			p1.WriteRawTag(112);
+			p1.WriteInt32(ManualFlushOpponentTimes);
 		}
 		if (BoughtTicketTimes != 0)
 		{
-			_1.WriteRawTag(120);
-			_1.WriteInt32(BoughtTicketTimes);
+			p1.WriteRawTag(120);
+			p1.WriteInt32(BoughtTicketTimes);
 		}
 		if (ThisWeekTotalBattleTimes != 0)
 		{
-			_1.WriteRawTag(128, 1);
-			_1.WriteInt32(ThisWeekTotalBattleTimes);
+			p1.WriteRawTag(128, 1);
+			p1.WriteInt32(ThisWeekTotalBattleTimes);
 		}
 		if (ThisWeekVictoryTimes != 0)
 		{
-			_1.WriteRawTag(136, 1);
-			_1.WriteInt32(ThisWeekVictoryTimes);
+			p1.WriteRawTag(136, 1);
+			p1.WriteInt32(ThisWeekVictoryTimes);
 		}
 		if (ConsecutiveVictoryTimes != 0)
 		{
-			_1.WriteRawTag(144, 1);
-			_1.WriteInt32(ConsecutiveVictoryTimes);
+			p1.WriteRawTag(144, 1);
+			p1.WriteInt32(ConsecutiveVictoryTimes);
 		}
 		if (NextFlushOpponentTime != 0L)
 		{
-			_1.WriteRawTag(152, 1);
-			_1.WriteInt64(NextFlushOpponentTime);
+			p1.WriteRawTag(152, 1);
+			p1.WriteInt64(NextFlushOpponentTime);
 		}
 		if (DefendExp != 0)
 		{
-			_1.WriteRawTag(160, 1);
-			_1.WriteInt32(DefendExp);
+			p1.WriteRawTag(160, 1);
+			p1.WriteInt32(DefendExp);
 		}
-		DefensiveInfos_.WriteTo(_1, _repeated_DefensiveInfos_codec);
-		Opponents_.WriteTo(_1, _repeated_Opponents_codec);
-		AttackActionInfos_.WriteTo(_1, _repeated_AttackActionInfos_codec);
-		CompletedAchievementIds_.WriteTo(_1, _repeated_CompletedAchievementIds_codec);
-		DefendAchievementId2SuccessTimes_.WriteTo(_1, _repeated_DefendAchievementId2SuccessTimes_codec);
-		DefendAchievementReceivedIds_.WriteTo(_1, _repeated_DefendAchievementReceivedIds_codec);
+		DefensiveInfos_.WriteTo(p1, _repeated_DefensiveInfos_codec);
+		Opponents_.WriteTo(p1, _repeated_Opponents_codec);
+		AttackActionInfos_.WriteTo(p1, _repeated_AttackActionInfos_codec);
+		CompletedAchievementIds_.WriteTo(p1, _repeated_CompletedAchievementIds_codec);
+		DefendAchievementId2SuccessTimes_.WriteTo(p1, _repeated_DefendAchievementId2SuccessTimes_codec);
+		DefendAchievementReceivedIds_.WriteTo(p1, _repeated_DefendAchievementReceivedIds_codec);
 		if (CurDefensiveBattleMapId != 0)
 		{
-			_1.WriteRawTag(216, 1);
-			_1.WriteInt32(CurDefensiveBattleMapId);
+			p1.WriteRawTag(216, 1);
+			p1.WriteInt32(CurDefensiveBattleMapId);
 		}
-		NextLevelRewardBattleMapIds_.WriteTo(_1, _repeated_NextLevelRewardBattleMapIds_codec);
+		NextLevelRewardBattleMapIds_.WriteTo(p1, _repeated_NextLevelRewardBattleMapIds_codec);
 		if (SharedBattleRecordTimes != 0)
 		{
-			_1.WriteRawTag(232, 1);
-			_1.WriteInt32(SharedBattleRecordTimes);
+			p1.WriteRawTag(232, 1);
+			p1.WriteInt32(SharedBattleRecordTimes);
 		}
 		if (MineRank != 0)
 		{
-			_1.WriteRawTag(240, 1);
-			_1.WriteInt32(MineRank);
+			p1.WriteRawTag(240, 1);
+			p1.WriteInt32(MineRank);
 		}
 		if (IsFirstRobotCompleted)
 		{
-			_1.WriteRawTag(248, 1);
-			_1.WriteBool(IsFirstRobotCompleted);
+			p1.WriteRawTag(248, 1);
+			p1.WriteBool(IsFirstRobotCompleted);
 		}
 		if (IsRoundRobin)
 		{
-			_1.WriteRawTag(128, 2);
-			_1.WriteBool(IsRoundRobin);
+			p1.WriteRawTag(128, 2);
+			p1.WriteBool(IsRoundRobin);
 		}
 		if (Round != 0)
 		{
-			_1.WriteRawTag(136, 2);
-			_1.WriteInt32(Round);
+			p1.WriteRawTag(136, 2);
+			p1.WriteInt32(Round);
 		}
 		if (TodaySweepCount != 0)
 		{
-			_1.WriteRawTag(144, 2);
-			_1.WriteInt32(TodaySweepCount);
+			p1.WriteRawTag(144, 2);
+			p1.WriteInt32(TodaySweepCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -1108,238 +1108,238 @@ public sealed class ProArenaPlayerInfo : IMessage<ProArenaPlayerInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProArenaPlayerInfo _1)
+	public void MergeFrom(ProArenaPlayerInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.IsInitialized)
+			if (p1.IsInitialized)
 			{
-				IsInitialized = _1.IsInitialized;
+				IsInitialized = p1.IsInitialized;
 			}
-			if (_1.Season != 0)
+			if (p1.Season != 0)
 			{
-				Season = _1.Season;
+				Season = p1.Season;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			RewardReceivedLevel_.Add(_1.RewardReceivedLevel_);
-			if (_1.Exp != 0)
+			RewardReceivedLevel_.Add(p1.RewardReceivedLevel_);
+			if (p1.Exp != 0)
 			{
-				Exp = _1.Exp;
+				Exp = p1.Exp;
 			}
-			OwnBattleIds_.Add(_1.OwnBattleIds_);
-			if (_1.BetCoin != 0)
+			OwnBattleIds_.Add(p1.OwnBattleIds_);
+			if (p1.BetCoin != 0)
 			{
-				BetCoin = _1.BetCoin;
+				BetCoin = p1.BetCoin;
 			}
-			if (_1.ArenaLevelId != 0)
+			if (p1.ArenaLevelId != 0)
 			{
-				ArenaLevelId = _1.ArenaLevelId;
+				ArenaLevelId = p1.ArenaLevelId;
 			}
-			if (_1.ArenaPoints != 0)
+			if (p1.ArenaPoints != 0)
 			{
-				ArenaPoints = _1.ArenaPoints;
+				ArenaPoints = p1.ArenaPoints;
 			}
-			if (_1.VictoryPoints != 0)
+			if (p1.VictoryPoints != 0)
 			{
-				VictoryPoints = _1.VictoryPoints;
+				VictoryPoints = p1.VictoryPoints;
 			}
-			ReceivedVictoryPointsRewardIndexs_.Add(_1.ReceivedVictoryPointsRewardIndexs_);
-			if (_1.WeekLastFlushTime != 0L)
+			ReceivedVictoryPointsRewardIndexs_.Add(p1.ReceivedVictoryPointsRewardIndexs_);
+			if (p1.WeekLastFlushTime != 0L)
 			{
-				WeekLastFlushTime = _1.WeekLastFlushTime;
+				WeekLastFlushTime = p1.WeekLastFlushTime;
 			}
-			if (_1.ArenaTicketCount != 0)
+			if (p1.ArenaTicketCount != 0)
 			{
-				ArenaTicketCount = _1.ArenaTicketCount;
+				ArenaTicketCount = p1.ArenaTicketCount;
 			}
-			if (_1.ManualFlushOpponentTimes != 0)
+			if (p1.ManualFlushOpponentTimes != 0)
 			{
-				ManualFlushOpponentTimes = _1.ManualFlushOpponentTimes;
+				ManualFlushOpponentTimes = p1.ManualFlushOpponentTimes;
 			}
-			if (_1.BoughtTicketTimes != 0)
+			if (p1.BoughtTicketTimes != 0)
 			{
-				BoughtTicketTimes = _1.BoughtTicketTimes;
+				BoughtTicketTimes = p1.BoughtTicketTimes;
 			}
-			if (_1.ThisWeekTotalBattleTimes != 0)
+			if (p1.ThisWeekTotalBattleTimes != 0)
 			{
-				ThisWeekTotalBattleTimes = _1.ThisWeekTotalBattleTimes;
+				ThisWeekTotalBattleTimes = p1.ThisWeekTotalBattleTimes;
 			}
-			if (_1.ThisWeekVictoryTimes != 0)
+			if (p1.ThisWeekVictoryTimes != 0)
 			{
-				ThisWeekVictoryTimes = _1.ThisWeekVictoryTimes;
+				ThisWeekVictoryTimes = p1.ThisWeekVictoryTimes;
 			}
-			if (_1.ConsecutiveVictoryTimes != 0)
+			if (p1.ConsecutiveVictoryTimes != 0)
 			{
-				ConsecutiveVictoryTimes = _1.ConsecutiveVictoryTimes;
+				ConsecutiveVictoryTimes = p1.ConsecutiveVictoryTimes;
 			}
-			if (_1.NextFlushOpponentTime != 0L)
+			if (p1.NextFlushOpponentTime != 0L)
 			{
-				NextFlushOpponentTime = _1.NextFlushOpponentTime;
+				NextFlushOpponentTime = p1.NextFlushOpponentTime;
 			}
-			if (_1.DefendExp != 0)
+			if (p1.DefendExp != 0)
 			{
-				DefendExp = _1.DefendExp;
+				DefendExp = p1.DefendExp;
 			}
-			DefensiveInfos_.Add(_1.DefensiveInfos_);
-			Opponents_.Add(_1.Opponents_);
-			AttackActionInfos_.Add(_1.AttackActionInfos_);
-			CompletedAchievementIds_.Add(_1.CompletedAchievementIds_);
-			DefendAchievementId2SuccessTimes_.Add(_1.DefendAchievementId2SuccessTimes_);
-			DefendAchievementReceivedIds_.Add(_1.DefendAchievementReceivedIds_);
-			if (_1.CurDefensiveBattleMapId != 0)
+			DefensiveInfos_.Add(p1.DefensiveInfos_);
+			Opponents_.Add(p1.Opponents_);
+			AttackActionInfos_.Add(p1.AttackActionInfos_);
+			CompletedAchievementIds_.Add(p1.CompletedAchievementIds_);
+			DefendAchievementId2SuccessTimes_.Add(p1.DefendAchievementId2SuccessTimes_);
+			DefendAchievementReceivedIds_.Add(p1.DefendAchievementReceivedIds_);
+			if (p1.CurDefensiveBattleMapId != 0)
 			{
-				CurDefensiveBattleMapId = _1.CurDefensiveBattleMapId;
+				CurDefensiveBattleMapId = p1.CurDefensiveBattleMapId;
 			}
-			NextLevelRewardBattleMapIds_.Add(_1.NextLevelRewardBattleMapIds_);
-			if (_1.SharedBattleRecordTimes != 0)
+			NextLevelRewardBattleMapIds_.Add(p1.NextLevelRewardBattleMapIds_);
+			if (p1.SharedBattleRecordTimes != 0)
 			{
-				SharedBattleRecordTimes = _1.SharedBattleRecordTimes;
+				SharedBattleRecordTimes = p1.SharedBattleRecordTimes;
 			}
-			if (_1.MineRank != 0)
+			if (p1.MineRank != 0)
 			{
-				MineRank = _1.MineRank;
+				MineRank = p1.MineRank;
 			}
-			if (_1.IsFirstRobotCompleted)
+			if (p1.IsFirstRobotCompleted)
 			{
-				IsFirstRobotCompleted = _1.IsFirstRobotCompleted;
+				IsFirstRobotCompleted = p1.IsFirstRobotCompleted;
 			}
-			if (_1.IsRoundRobin)
+			if (p1.IsRoundRobin)
 			{
-				IsRoundRobin = _1.IsRoundRobin;
+				IsRoundRobin = p1.IsRoundRobin;
 			}
-			if (_1.Round != 0)
+			if (p1.Round != 0)
 			{
-				Round = _1.Round;
+				Round = p1.Round;
 			}
-			if (_1.TodaySweepCount != 0)
+			if (p1.TodaySweepCount != 0)
 			{
-				TodaySweepCount = _1.TodaySweepCount;
+				TodaySweepCount = p1.TodaySweepCount;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				IsInitialized = _1.ReadBool();
+				IsInitialized = p1.ReadBool();
 				break;
 			case 16u:
-				Season = _1.ReadInt32();
+				Season = p1.ReadInt32();
 				break;
 			case 24u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				RewardReceivedLevel_.AddEntriesFrom(_1, _repeated_RewardReceivedLevel_codec);
+				RewardReceivedLevel_.AddEntriesFrom(p1, _repeated_RewardReceivedLevel_codec);
 				break;
 			case 40u:
-				Exp = _1.ReadInt32();
+				Exp = p1.ReadInt32();
 				break;
 			case 48u:
 			case 50u:
-				OwnBattleIds_.AddEntriesFrom(_1, _repeated_OwnBattleIds_codec);
+				OwnBattleIds_.AddEntriesFrom(p1, _repeated_OwnBattleIds_codec);
 				break;
 			case 56u:
-				BetCoin = _1.ReadInt32();
+				BetCoin = p1.ReadInt32();
 				break;
 			case 64u:
-				ArenaLevelId = _1.ReadInt32();
+				ArenaLevelId = p1.ReadInt32();
 				break;
 			case 72u:
-				ArenaPoints = _1.ReadInt32();
+				ArenaPoints = p1.ReadInt32();
 				break;
 			case 80u:
-				VictoryPoints = _1.ReadInt32();
+				VictoryPoints = p1.ReadInt32();
 				break;
 			case 88u:
 			case 90u:
-				ReceivedVictoryPointsRewardIndexs_.AddEntriesFrom(_1, _repeated_ReceivedVictoryPointsRewardIndexs_codec);
+				ReceivedVictoryPointsRewardIndexs_.AddEntriesFrom(p1, _repeated_ReceivedVictoryPointsRewardIndexs_codec);
 				break;
 			case 96u:
-				WeekLastFlushTime = _1.ReadInt64();
+				WeekLastFlushTime = p1.ReadInt64();
 				break;
 			case 104u:
-				ArenaTicketCount = _1.ReadInt32();
+				ArenaTicketCount = p1.ReadInt32();
 				break;
 			case 112u:
-				ManualFlushOpponentTimes = _1.ReadInt32();
+				ManualFlushOpponentTimes = p1.ReadInt32();
 				break;
 			case 120u:
-				BoughtTicketTimes = _1.ReadInt32();
+				BoughtTicketTimes = p1.ReadInt32();
 				break;
 			case 128u:
-				ThisWeekTotalBattleTimes = _1.ReadInt32();
+				ThisWeekTotalBattleTimes = p1.ReadInt32();
 				break;
 			case 136u:
-				ThisWeekVictoryTimes = _1.ReadInt32();
+				ThisWeekVictoryTimes = p1.ReadInt32();
 				break;
 			case 144u:
-				ConsecutiveVictoryTimes = _1.ReadInt32();
+				ConsecutiveVictoryTimes = p1.ReadInt32();
 				break;
 			case 152u:
-				NextFlushOpponentTime = _1.ReadInt64();
+				NextFlushOpponentTime = p1.ReadInt64();
 				break;
 			case 160u:
-				DefendExp = _1.ReadInt32();
+				DefendExp = p1.ReadInt32();
 				break;
 			case 170u:
-				DefensiveInfos_.AddEntriesFrom(_1, _repeated_DefensiveInfos_codec);
+				DefensiveInfos_.AddEntriesFrom(p1, _repeated_DefensiveInfos_codec);
 				break;
 			case 178u:
-				Opponents_.AddEntriesFrom(_1, _repeated_Opponents_codec);
+				Opponents_.AddEntriesFrom(p1, _repeated_Opponents_codec);
 				break;
 			case 186u:
-				AttackActionInfos_.AddEntriesFrom(_1, _repeated_AttackActionInfos_codec);
+				AttackActionInfos_.AddEntriesFrom(p1, _repeated_AttackActionInfos_codec);
 				break;
 			case 192u:
 			case 194u:
-				CompletedAchievementIds_.AddEntriesFrom(_1, _repeated_CompletedAchievementIds_codec);
+				CompletedAchievementIds_.AddEntriesFrom(p1, _repeated_CompletedAchievementIds_codec);
 				break;
 			case 202u:
-				DefendAchievementId2SuccessTimes_.AddEntriesFrom(_1, _repeated_DefendAchievementId2SuccessTimes_codec);
+				DefendAchievementId2SuccessTimes_.AddEntriesFrom(p1, _repeated_DefendAchievementId2SuccessTimes_codec);
 				break;
 			case 208u:
 			case 210u:
-				DefendAchievementReceivedIds_.AddEntriesFrom(_1, _repeated_DefendAchievementReceivedIds_codec);
+				DefendAchievementReceivedIds_.AddEntriesFrom(p1, _repeated_DefendAchievementReceivedIds_codec);
 				break;
 			case 216u:
-				CurDefensiveBattleMapId = _1.ReadInt32();
+				CurDefensiveBattleMapId = p1.ReadInt32();
 				break;
 			case 224u:
 			case 226u:
-				NextLevelRewardBattleMapIds_.AddEntriesFrom(_1, _repeated_NextLevelRewardBattleMapIds_codec);
+				NextLevelRewardBattleMapIds_.AddEntriesFrom(p1, _repeated_NextLevelRewardBattleMapIds_codec);
 				break;
 			case 232u:
-				SharedBattleRecordTimes = _1.ReadInt32();
+				SharedBattleRecordTimes = p1.ReadInt32();
 				break;
 			case 240u:
-				MineRank = _1.ReadInt32();
+				MineRank = p1.ReadInt32();
 				break;
 			case 248u:
-				IsFirstRobotCompleted = _1.ReadBool();
+				IsFirstRobotCompleted = p1.ReadBool();
 				break;
 			case 256u:
-				IsRoundRobin = _1.ReadBool();
+				IsRoundRobin = p1.ReadBool();
 				break;
 			case 264u:
-				Round = _1.ReadInt32();
+				Round = p1.ReadInt32();
 				break;
 			case 272u:
-				TodaySweepCount = _1.ReadInt32();
+				TodaySweepCount = p1.ReadInt32();
 				break;
 			}
 		}

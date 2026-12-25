@@ -87,17 +87,17 @@ public sealed class FlowerPoolTipUIController : UIControllerBase
 
 	public event Action<ItemType, int, int> EventWeaponShowMat;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_nodeId = _1;
-		m_poolNodeConf = ConfigDataLoader.Instance.GetConfigDataFlowerPoolNodeInfo(_1);
-		m_homeBuilding = GameStaticVar.gamePlayer._0024zAe<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
+		m_nodeId = p1;
+		m_poolNodeConf = ConfigDataLoader.Instance.GetConfigDataFlowerPoolNodeInfo(p1);
+		m_homeBuilding = GameStaticVar.gamePlayer._0024bce<FlowerPoolHomeBuilding>(HomeBuildingType.HomeBuildingType_FlowerPool);
 		if (m_poolNodeConf == null || m_homeBuilding == null)
 		{
 			Debug.LogError("in FlowerPoolTipUIController, get conf error !!!");
@@ -134,21 +134,21 @@ public sealed class FlowerPoolTipUIController : UIControllerBase
 			m_itemBtnLst.Add(weaponItemBtnUIController);
 		}
 		m_unlockPool.Setup(m_item1, m_lvGroup);
-		m_item1.SetActiveSafely(_1: false);
+		m_item1.SetActiveSafely(p2: false);
 	}
 
 	private void ShowInternal()
 	{
-		m_titleText.text = ConfigDataUtils._0024MGb(m_poolNodeConf.NameStrKey);
-		m_descText.text = ConfigDataUtils._0024MGb(m_poolNodeConf.DescStrKey);
+		m_titleText.text = ConfigDataUtils._0024Shb(m_poolNodeConf.NameStrKey);
+		m_descText.text = ConfigDataUtils._0024Shb(m_poolNodeConf.DescStrKey);
 		if (!string.IsNullOrEmpty(m_poolNodeConf.Icon))
 		{
 			m_iconImage.sprite = AssetUtility.GetSprite(m_poolNodeConf.Icon);
 		}
-		m_redMark.SetActiveSafely(_1: false);
+		m_redMark.SetActiveSafely(p2: false);
 		List<int> list = m_homeBuilding.GetAllUnlockedNodeIds().ToList();
 		int processingUnlockNode = m_homeBuilding.ProcessingUnlockNode;
-		int ;
+		int p;
 		if (list.Contains(m_nodeId))
 		{
 			m_resultGroupNew.SetToUIStateExtra("Finish");
@@ -158,13 +158,13 @@ public sealed class FlowerPoolTipUIController : UIControllerBase
 			m_resultGroupNew.SetToUIStateExtra("Blossoming");
 			ShowTick();
 		}
-		else if (GameStaticVar.gamePlayer._0024aPD(m_poolNodeConf.ConditionInfos, out ))
+		else if (GameStaticVar.gamePlayer._0024cQD(m_poolNodeConf.ConditionInfos, out p))
 		{
 			m_resultGroupNew.SetToUIStateExtra("CanBlossomy");
 			ShowMat();
-			if (GameStaticVar.gamePlayer._0024Rbe(m_poolNodeConf.ID, out ) && GameStaticVar.gamePlayer._0024ShD(m_poolNodeConf.Materials))
+			if (GameStaticVar.gamePlayer._0024Tce(m_poolNodeConf.ID, out p) && GameStaticVar.gamePlayer._0024UiD(m_poolNodeConf.Materials))
 			{
-				m_redMark.SetActiveSafely(_1: true);
+				m_redMark.SetActiveSafely(p2: true);
 			}
 		}
 		else
@@ -177,12 +177,12 @@ public sealed class FlowerPoolTipUIController : UIControllerBase
 	private void ShowUnlockTips()
 	{
 		m_unlockPool.Deactive();
-		string[] array = ConfigDataUtils._0024MGb(m_poolNodeConf.NodeUnlockCondDescStrKey).Split('|');
+		string[] array = ConfigDataUtils._0024Shb(m_poolNodeConf.NodeUnlockCondDescStrKey).Split('|');
 		List<ConditionInfo> conditionInfos = m_poolNodeConf.ConditionInfos;
 		for (int i = 0; i < array.Length && i < conditionInfos.Count; i++)
 		{
-			bool  = false;
-			m_unlockPool.Allocate(out ).ShowView(array[i], conditionInfos.get_Item(i));
+			bool p = false;
+			m_unlockPool.Allocate(out p).ShowView(array[i], conditionInfos.get_Item(i));
 		}
 	}
 
@@ -203,14 +203,14 @@ public sealed class FlowerPoolTipUIController : UIControllerBase
 		}
 		int needTime = m_poolNodeConf.NeedTime;
 		string arg = UIUtility.TimeSpanToString(new TimeSpan(0, 0, needTime));
-		m_completeTimeText.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTip5), arg);
+		m_completeTimeText.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeTip5), arg);
 	}
 
-	private void OnMatClick(ItemInfo _1)
+	private void OnMatClick(ItemInfo p1)
 	{
 		if (EventWeaponShowMat != null)
 		{
-			EventWeaponShowMat(_1.ItemType, _1.ItemId, _1.Count);
+			EventWeaponShowMat(p1.ItemType, p1.ItemId, p1.Count);
 		}
 	}
 }

@@ -200,7 +200,7 @@ public sealed class ConfigDataTaiWuXiShuaiCricketPartInfo : IMessage<ConfigDataT
 		}
 	}
 
-	public string PartName => ConfigDataUtils._0024MGb(PartNameStrKey);
+	public string PartName => ConfigDataUtils._0024Shb(PartNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string PoemTextStrKey
@@ -215,7 +215,7 @@ public sealed class ConfigDataTaiWuXiShuaiCricketPartInfo : IMessage<ConfigDataT
 		}
 	}
 
-	public string PoemText => ConfigDataUtils._0024MGb(PoemTextStrKey);
+	public string PoemText => ConfigDataUtils._0024Shb(PoemTextStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameAtSecondStrKey
@@ -230,7 +230,7 @@ public sealed class ConfigDataTaiWuXiShuaiCricketPartInfo : IMessage<ConfigDataT
 		}
 	}
 
-	public string NameAtSecond => ConfigDataUtils._0024MGb(NameAtSecondStrKey);
+	public string NameAtSecond => ConfigDataUtils._0024Shb(NameAtSecondStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTaiWuXiShuaiCricketPartInfo()
@@ -238,22 +238,22 @@ public sealed class ConfigDataTaiWuXiShuaiCricketPartInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTaiWuXiShuaiCricketPartInfo(ConfigDataTaiWuXiShuaiCricketPartInfo _1)
+	public ConfigDataTaiWuXiShuaiCricketPartInfo(ConfigDataTaiWuXiShuaiCricketPartInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupID_ = _1.GroupID_;
-		PartPos_ = _1.PartPos_;
-		Grade_ = _1.Grade_;
-		SellPriceAdd_ = _1.SellPriceAdd_;
-		CricketLuckDelta_ = _1.CricketLuckDelta_;
-		BattleProp_ = _1.BattleProp_;
-		CricketIcon_ = _1.CricketIcon_;
-		NameOrder_ = _1.NameOrder_;
-		PartNameStrKey_ = _1.PartNameStrKey_;
-		PoemTextStrKey_ = _1.PoemTextStrKey_;
-		NameAtSecondStrKey_ = _1.NameAtSecondStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupID_ = p1.GroupID_;
+		PartPos_ = p1.PartPos_;
+		Grade_ = p1.Grade_;
+		SellPriceAdd_ = p1.SellPriceAdd_;
+		CricketLuckDelta_ = p1.CricketLuckDelta_;
+		BattleProp_ = p1.BattleProp_;
+		CricketIcon_ = p1.CricketIcon_;
+		NameOrder_ = p1.NameOrder_;
+		PartNameStrKey_ = p1.PartNameStrKey_;
+		PoemTextStrKey_ = p1.PoemTextStrKey_;
+		NameAtSecondStrKey_ = p1.NameAtSecondStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -263,71 +263,71 @@ public sealed class ConfigDataTaiWuXiShuaiCricketPartInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTaiWuXiShuaiCricketPartInfo);
+		return Equals(p1 as ConfigDataTaiWuXiShuaiCricketPartInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTaiWuXiShuaiCricketPartInfo _1)
+	public bool Equals(ConfigDataTaiWuXiShuaiCricketPartInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupID != _1.GroupID)
+		if (GroupID != p1.GroupID)
 		{
 			return false;
 		}
-		if (PartPos != _1.PartPos)
+		if (PartPos != p1.PartPos)
 		{
 			return false;
 		}
-		if (Grade != _1.Grade)
+		if (Grade != p1.Grade)
 		{
 			return false;
 		}
-		if (SellPriceAdd != _1.SellPriceAdd)
+		if (SellPriceAdd != p1.SellPriceAdd)
 		{
 			return false;
 		}
-		if (CricketLuckDelta != _1.CricketLuckDelta)
+		if (CricketLuckDelta != p1.CricketLuckDelta)
 		{
 			return false;
 		}
-		if (BattleProp != _1.BattleProp)
+		if (BattleProp != p1.BattleProp)
 		{
 			return false;
 		}
-		if (CricketIcon != _1.CricketIcon)
+		if (CricketIcon != p1.CricketIcon)
 		{
 			return false;
 		}
-		if (NameOrder != _1.NameOrder)
+		if (NameOrder != p1.NameOrder)
 		{
 			return false;
 		}
-		if (PartNameStrKey != _1.PartNameStrKey)
+		if (PartNameStrKey != p1.PartNameStrKey)
 		{
 			return false;
 		}
-		if (PoemTextStrKey != _1.PoemTextStrKey)
+		if (PoemTextStrKey != p1.PoemTextStrKey)
 		{
 			return false;
 		}
-		if (NameAtSecondStrKey != _1.NameAtSecondStrKey)
+		if (NameAtSecondStrKey != p1.NameAtSecondStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -396,71 +396,71 @@ public sealed class ConfigDataTaiWuXiShuaiCricketPartInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupID);
 		}
 		if (PartPos != TaiWuXiShuaiCricketPartType.TaiWuXiShuaiCricketPartType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)PartPos);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)PartPos);
 		}
 		if (Grade != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Grade);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Grade);
 		}
 		if (SellPriceAdd != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SellPriceAdd);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SellPriceAdd);
 		}
 		if (CricketLuckDelta != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CricketLuckDelta);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CricketLuckDelta);
 		}
 		if (BattleProp != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BattleProp);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BattleProp);
 		}
 		if (CricketIcon.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(CricketIcon);
+			p1.WriteRawTag(74);
+			p1.WriteString(CricketIcon);
 		}
 		if (NameOrder != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(NameOrder);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(NameOrder);
 		}
 		if (PartNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(PartNameStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(PartNameStrKey);
 		}
 		if (PoemTextStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(PoemTextStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(PoemTextStrKey);
 		}
 		if (NameAtSecondStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NameAtSecondStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(NameAtSecondStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -524,108 +524,108 @@ public sealed class ConfigDataTaiWuXiShuaiCricketPartInfo : IMessage<ConfigDataT
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTaiWuXiShuaiCricketPartInfo _1)
+	public void MergeFrom(ConfigDataTaiWuXiShuaiCricketPartInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.GroupID != 0)
+			if (p1.GroupID != 0)
 			{
-				GroupID = _1.GroupID;
+				GroupID = p1.GroupID;
 			}
-			if (_1.PartPos != TaiWuXiShuaiCricketPartType.TaiWuXiShuaiCricketPartType_Unknow)
+			if (p1.PartPos != TaiWuXiShuaiCricketPartType.TaiWuXiShuaiCricketPartType_Unknow)
 			{
-				PartPos = _1.PartPos;
+				PartPos = p1.PartPos;
 			}
-			if (_1.Grade != 0)
+			if (p1.Grade != 0)
 			{
-				Grade = _1.Grade;
+				Grade = p1.Grade;
 			}
-			if (_1.SellPriceAdd != 0)
+			if (p1.SellPriceAdd != 0)
 			{
-				SellPriceAdd = _1.SellPriceAdd;
+				SellPriceAdd = p1.SellPriceAdd;
 			}
-			if (_1.CricketLuckDelta != 0)
+			if (p1.CricketLuckDelta != 0)
 			{
-				CricketLuckDelta = _1.CricketLuckDelta;
+				CricketLuckDelta = p1.CricketLuckDelta;
 			}
-			if (_1.BattleProp != 0)
+			if (p1.BattleProp != 0)
 			{
-				BattleProp = _1.BattleProp;
+				BattleProp = p1.BattleProp;
 			}
-			if (_1.CricketIcon.Length != 0)
+			if (p1.CricketIcon.Length != 0)
 			{
-				CricketIcon = _1.CricketIcon;
+				CricketIcon = p1.CricketIcon;
 			}
-			if (_1.NameOrder != 0)
+			if (p1.NameOrder != 0)
 			{
-				NameOrder = _1.NameOrder;
+				NameOrder = p1.NameOrder;
 			}
-			if (_1.PartNameStrKey.Length != 0)
+			if (p1.PartNameStrKey.Length != 0)
 			{
-				PartNameStrKey = _1.PartNameStrKey;
+				PartNameStrKey = p1.PartNameStrKey;
 			}
-			if (_1.PoemTextStrKey.Length != 0)
+			if (p1.PoemTextStrKey.Length != 0)
 			{
-				PoemTextStrKey = _1.PoemTextStrKey;
+				PoemTextStrKey = p1.PoemTextStrKey;
 			}
-			if (_1.NameAtSecondStrKey.Length != 0)
+			if (p1.NameAtSecondStrKey.Length != 0)
 			{
-				NameAtSecondStrKey = _1.NameAtSecondStrKey;
+				NameAtSecondStrKey = p1.NameAtSecondStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupID = _1.ReadInt32();
+				GroupID = p1.ReadInt32();
 				break;
 			case 32u:
-				PartPos_ = (TaiWuXiShuaiCricketPartType)_1.ReadEnum();
+				PartPos_ = (TaiWuXiShuaiCricketPartType)p1.ReadEnum();
 				break;
 			case 40u:
-				Grade = _1.ReadInt32();
+				Grade = p1.ReadInt32();
 				break;
 			case 48u:
-				SellPriceAdd = _1.ReadInt32();
+				SellPriceAdd = p1.ReadInt32();
 				break;
 			case 56u:
-				CricketLuckDelta = _1.ReadInt32();
+				CricketLuckDelta = p1.ReadInt32();
 				break;
 			case 64u:
-				BattleProp = _1.ReadInt32();
+				BattleProp = p1.ReadInt32();
 				break;
 			case 74u:
-				CricketIcon = string.Intern(_1.ReadString());
+				CricketIcon = string.Intern(p1.ReadString());
 				break;
 			case 80u:
-				NameOrder = _1.ReadInt32();
+				NameOrder = p1.ReadInt32();
 				break;
 			case 90u:
-				PartNameStrKey = string.Intern(_1.ReadString());
+				PartNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				PoemTextStrKey = string.Intern(_1.ReadString());
+				PoemTextStrKey = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				NameAtSecondStrKey = string.Intern(_1.ReadString());
+				NameAtSecondStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

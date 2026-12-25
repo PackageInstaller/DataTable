@@ -6,7 +6,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class RiftYongBingPanelUITask(string _1) : UITask(typeof(RiftYongBingPanelUITask).Name)
+public class RiftYongBingPanelUITask(string p1) : UITask(typeof(RiftYongBingPanelUITask).Name)
 {
 	private static string ParamKey_Pivot = "Pivot";
 
@@ -43,9 +43,9 @@ public class RiftYongBingPanelUITask(string _1) : UITask(typeof(RiftYongBingPane
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool HasYongBingPool(int _1)
+	public static bool HasYongBingPool(int p1)
 	{
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1);
 		if (configDataBattleSceneInfo == null)
 		{
 			return false;
@@ -57,13 +57,13 @@ public class RiftYongBingPanelUITask(string _1) : UITask(typeof(RiftYongBingPane
 		return false;
 	}
 
-	private static bool IsYongBingPool(int _1, int _1 = 5)
+	private static bool IsYongBingPool(int p1, int p2 = 5)
 	{
-		if (_1 < 0)
+		if (p2 < 0)
 		{
 			return false;
 		}
-		ConfigDataStaticActorPoolInfo configDataStaticActorPoolInfo = ConfigDataLoader.Instance.GetConfigDataStaticActorPoolInfo(_1);
+		ConfigDataStaticActorPoolInfo configDataStaticActorPoolInfo = ConfigDataLoader.Instance.GetConfigDataStaticActorPoolInfo(p1);
 		if (configDataStaticActorPoolInfo == null)
 		{
 			return false;
@@ -76,7 +76,7 @@ public class RiftYongBingPanelUITask(string _1) : UITask(typeof(RiftYongBingPane
 		{
 			foreach (int filterParam in configDataStaticActorPoolInfo.FilterParams)
 			{
-				if (IsYongBingPool(filterParam, _1 - 1))
+				if (IsYongBingPool(filterParam, p2 - 1))
 				{
 					return true;
 				}
@@ -86,11 +86,11 @@ public class RiftYongBingPanelUITask(string _1) : UITask(typeof(RiftYongBingPane
 		return false;
 	}
 
-	public static RiftYongBingPanelUITask StartUITask(Vector2 _1, GameObject _1)
+	public static RiftYongBingPanelUITask StartUITask(Vector2 p1, GameObject p2)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(RiftYongBingPanelUITask).Name);
-		uIIntentCustom.SetParam(ParamKey_Pivot, _1);
-		uIIntentCustom.SetParam(ParamKey_PosObj, _1);
+		uIIntentCustom.SetParam(ParamKey_Pivot, p1);
+		uIIntentCustom.SetParam(ParamKey_PosObj, p2);
 		RiftYongBingPanelUITask obj = UIManager.Instance.StartUITask(uIIntentCustom) as RiftYongBingPanelUITask;
 		if (obj == null)
 		{
@@ -99,22 +99,22 @@ public class RiftYongBingPanelUITask(string _1) : UITask(typeof(RiftYongBingPane
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -154,22 +154,22 @@ public class RiftYongBingPanelUITask(string _1) : UITask(typeof(RiftYongBingPane
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
 			m_mainCtrl.InitPanel(m_pivot, m_posObj);
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("RiftUnrealSeaUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_pivot = uIIntentCustom.GetStructParam<Vector2>(ParamKey_Pivot);
 			m_posObj = uIIntentCustom.GetClassParam<GameObject>(ParamKey_PosObj);

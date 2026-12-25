@@ -5,15 +5,15 @@ namespace BlackJack.ProjectU.Common;
 
 public interface INumericalCalcUnit
 {
-	NumericalId _0024xvC();
+	NumericalId _0024XwC();
 
-	bool _0024XvC(NumericalCalcParam _1 = null);
+	bool _0024ywC(NumericalCalcParam p1 = null);
 
-	NumericalALG _0024yvC();
+	NumericalALG _0024YwC();
 
-	Fix64 _0024YvC();
+	Fix64 _0024zwC();
 
-	NumericalCalcUnitLifetime _0024zvC();
+	NumericalCalcUnitLifetime _0024ZwC();
 
-	void _0024ZvC(NumericalCalcUnitLifetime _1);
+	void _0024aWC(NumericalCalcUnitLifetime p1);
 }

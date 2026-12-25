@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
+public sealed class TaiWuXiShuaiJarUITask(string p1) : UITask(p1)
 {
 	private const int SlotCount = 3;
 
@@ -69,10 +69,10 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static TaiWuXiShuaiJarUITask StartUITask(int _1, UIIntent _1)
+	public static TaiWuXiShuaiJarUITask StartUITask(int p1, UIIntent p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(TaiWuXiShuaiJarUITask).Name);
-		uIIntentReturnable.SetParam("EntryId", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(TaiWuXiShuaiJarUITask).Name);
+		uIIntentReturnable.SetParam("EntryId", p1);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as TaiWuXiShuaiJarUITask;
 	}
 
@@ -148,7 +148,7 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		base.ClearAllContextAndRes();
 	}
 
-	private void OnBackClick(UIControllerBase _1)
+	private void OnBackClick(UIControllerBase p1)
 	{
 		if (m_panelState == TaiWuXiShuaiJarPanelState.NormalSell)
 		{
@@ -164,18 +164,18 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		Pause();
 	}
 
-	private void OnEnterSellClick(UIControllerBase _1)
+	private void OnEnterSellClick(UIControllerBase p1)
 	{
 		m_sellCricketUids.Clear();
 		SetPanelState(TaiWuXiShuaiJarPanelState.NormalSell);
 	}
 
-	private void OnExplainButtonClick(UIControllerBase _1)
+	private void OnExplainButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_TaiWuXiShuai);
 	}
 
-	private void OnCurrencyClick(UIControllerBase _1)
+	private void OnCurrencyClick(UIControllerBase p1)
 	{
 		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(m_entryId);
 		if (configDataTaiWuXiShuaiEntryInfo != null && configDataTaiWuXiShuaiEntryInfo.CurrencyItemId > 0 && !(m_mainCtrl == null) && !(m_mainCtrl.m_currencyButton == null))
@@ -184,12 +184,12 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnCancelSellClick(UIControllerBase _1)
+	private void OnCancelSellClick(UIControllerBase p1)
 	{
 		ExitSellMode();
 	}
 
-	private void OnBattleSaveExitClick(UIControllerBase _1)
+	private void OnBattleSaveExitClick(UIControllerBase p1)
 	{
 		if (m_panelState == TaiWuXiShuaiJarPanelState.BattleSave)
 		{
@@ -197,7 +197,7 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnConfirmSellClick(UIControllerBase _1)
+	private void OnConfirmSellClick(UIControllerBase p1)
 	{
 		List<long> sellUids = GetValidSellUids();
 		if (sellUids.Count <= 0)
@@ -226,13 +226,13 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 	private bool NeedConfirmExitBattleSaveMode()
 	{
 		List<long> commonCricketUidsForSave = GetCommonCricketUidsForSave();
-		IReadOnlyList<long> readOnlyList = GameStaticVar.gamePlayer._0024Afe(m_entryId);
-		if (IsSameCommonCricketUids(commonCricketUidsForSave, readOnlyList))
+		IReadOnlyList<long> p = GameStaticVar.gamePlayer._0024jge(m_entryId);
+		if (IsSameCommonCricketUids(commonCricketUidsForSave, p))
 		{
 			return false;
 		}
-		int ;
-		return GameStaticVar.gamePlayer._0024WEe(m_entryId, commonCricketUidsForSave, out );
+		int p2;
+		return GameStaticVar.gamePlayer._0024fge(m_entryId, commonCricketUidsForSave, out p2);
 	}
 
 	private void ExitBattleSaveMode()
@@ -241,21 +241,21 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		SetPanelState(TaiWuXiShuaiJarPanelState.Normal);
 	}
 
-	private void OnSlotClick(int _1)
+	private void OnSlotClick(int p1)
 	{
-		if (_1 < 0 || _1 >= 3)
+		if (p1 < 0 || p1 >= 3)
 		{
 			return;
 		}
-		if (m_panelState == TaiWuXiShuaiJarPanelState.BattleSave && m_activeSlot == _1)
+		if (m_panelState == TaiWuXiShuaiJarPanelState.BattleSave && m_activeSlot == p1)
 		{
-			ClearCommonSlotCricket(_1);
+			ClearCommonSlotCricket(p1);
 			RefreshController();
 			return;
 		}
 		m_detailCricketUid = 0L;
 		m_mainCtrl?.HideDetail();
-		m_activeSlot = _1;
+		m_activeSlot = p1;
 		if (m_panelState != TaiWuXiShuaiJarPanelState.BattleSave)
 		{
 			SetPanelState(TaiWuXiShuaiJarPanelState.BattleSave);
@@ -266,17 +266,17 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnSaveCommonClick(UIControllerBase _1)
+	private void OnSaveCommonClick(UIControllerBase p1)
 	{
 		List<long> commonCricketUidsForSave = GetCommonCricketUidsForSave();
-		if (IsSameCommonCricketUids(commonCricketUidsForSave, GameStaticVar.gamePlayer._0024Afe(m_entryId)))
+		if (IsSameCommonCricketUids(commonCricketUidsForSave, GameStaticVar.gamePlayer._0024jge(m_entryId)))
 		{
 			SetPanelState(TaiWuXiShuaiJarPanelState.Normal);
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024WEe(m_entryId, commonCricketUidsForSave, out var _2))
+		if (!GameStaticVar.gamePlayer._0024fge(m_entryId, commonCricketUidsForSave, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		new TaiWuXiShuaiCommonCricketSetNetTask(m_entryId, commonCricketUidsForSave).Send((TaiWuXiShuaiCommonCricketSetNetTask taiWuXiShuaiCommonCricketSetNetTask) =>
@@ -295,9 +295,9 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void SendIdentifyCricket(long _1)
+	private void SendIdentifyCricket(long p1)
 	{
-		new TaiWuXiShuaiCricketIdentifyNetTask(m_entryId, _1).Send((TaiWuXiShuaiCricketIdentifyNetTask taiWuXiShuaiCricketIdentifyNetTask) =>
+		new TaiWuXiShuaiCricketIdentifyNetTask(m_entryId, p1).Send((TaiWuXiShuaiCricketIdentifyNetTask taiWuXiShuaiCricketIdentifyNetTask) =>
 		{
 			if (taiWuXiShuaiCricketIdentifyNetTask.Result != 0)
 			{
@@ -306,52 +306,52 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 			}
 			else
 			{
-				bool flag = taiWuXiShuaiCricketIdentifyNetTask.IdentifyResult != null && taiWuXiShuaiCricketIdentifyNetTask.IdentifyResult.Success;
-				PlayIdentifyDialogThenShowResult(_1, flag, taiWuXiShuaiCricketIdentifyNetTask.IdentifyResult);
+				bool p2 = taiWuXiShuaiCricketIdentifyNetTask.IdentifyResult != null && taiWuXiShuaiCricketIdentifyNetTask.IdentifyResult.Success;
+				PlayIdentifyDialogThenShowResult(p1, p2, taiWuXiShuaiCricketIdentifyNetTask.IdentifyResult);
 			}
 		});
 	}
 
-	private void PlayIdentifyDialogThenShowResult(long _1, bool _1, TaiWuXiShuaiIdentifyResult _1)
+	private void PlayIdentifyDialogThenShowResult(long p1, bool p2, TaiWuXiShuaiIdentifyResult p3)
 	{
-		int identifyDialogId = GetIdentifyDialogId(_1);
+		int identifyDialogId = GetIdentifyDialogId(p2);
 		if (identifyDialogId <= 0)
 		{
-			RefreshAfterIdentifyDialog(_1, _1, _1);
-			ShowIdentifyResult(_1, _1);
+			RefreshAfterIdentifyDialog(p1, p2, p3);
+			ShowIdentifyResult(p2, p3);
 			return;
 		}
-		UIProcess uIProcess = ProjectUUIProcessFactory.CreateDialogProcess(this, identifyDialogId);
-		PlayUIProcess(uIProcess, _1: false, (UIProcess uIProcess2, bool flag) =>
+		UIProcess p4 = ProjectUUIProcessFactory.CreateDialogProcess(this, identifyDialogId);
+		PlayUIProcess(p4, p2: false, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
-				RefreshAfterIdentifyDialog(_1, _1, _1);
-				ShowIdentifyResult(_1, _1);
+				RefreshAfterIdentifyDialog(p1, p2, p3);
+				ShowIdentifyResult(p2, p3);
 			}
 		});
 	}
 
-	private void RefreshAfterIdentifyDialog(long _1, bool _1, TaiWuXiShuaiIdentifyResult _1)
+	private void RefreshAfterIdentifyDialog(long p1, bool p2, TaiWuXiShuaiIdentifyResult p3)
 	{
-		if (m_detailCricketUid == _1)
+		if (m_detailCricketUid == p1)
 		{
-			m_detailCricketUid = ((_1 && _1 != null && _1.NewCricketInfo != null) ? _1.NewCricketInfo.CricketUid : _1);
+			m_detailCricketUid = ((p2 && p3 != null && p3.NewCricketInfo != null) ? p3.NewCricketInfo.CricketUid : p1);
 		}
 		RefreshRuntimeData();
 		RefreshController();
 		RefreshCurrentDetail();
 	}
 
-	private void ShowIdentifyResult(bool _1, TaiWuXiShuaiIdentifyResult _1)
+	private void ShowIdentifyResult(bool p1, TaiWuXiShuaiIdentifyResult p2)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_TaiWuXiShuaiIdentifyFailTip);
 		}
-		else if (_1 != null && _1.NewCricketInfo != null)
+		else if (p2 != null && p2.NewCricketInfo != null)
 		{
-			TaiWuXiShuaiIdentifyEffectUITask.StartUITask(_1.NewCricketInfo);
+			TaiWuXiShuaiIdentifyEffectUITask.StartUITask(p2.NewCricketInfo);
 		}
 		else
 		{
@@ -359,50 +359,50 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private int GetIdentifyDialogId(bool _1)
+	private int GetIdentifyDialogId(bool p1)
 	{
 		ConfigDataTaiWuXiShuaiEntryInfo configDataTaiWuXiShuaiEntryInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiEntryInfo(m_entryId);
 		if (configDataTaiWuXiShuaiEntryInfo == null)
 		{
 			return 0;
 		}
-		return GetRandomDialogId(_1 ? configDataTaiWuXiShuaiEntryInfo.IndentifySuccDialogIds : configDataTaiWuXiShuaiEntryInfo.IndentifyFailDialogIds);
+		return GetRandomDialogId(p1 ? configDataTaiWuXiShuaiEntryInfo.IndentifySuccDialogIds : configDataTaiWuXiShuaiEntryInfo.IndentifyFailDialogIds);
 	}
 
-	private static int GetRandomDialogId(IList<int> _1)
+	private static int GetRandomDialogId(IList<int> p1)
 	{
-		if (_1 == null || _1.Count <= 0)
+		if (p1 == null || p1.Count <= 0)
 		{
 			return 0;
 		}
-		return _1.get_Item(UnityEngine.Random.Range(0, _1.Count));
+		return p1.get_Item(UnityEngine.Random.Range(0, p1.Count));
 	}
 
-	private void OnCricketClick(long _1, GameObject _1)
+	private void OnCricketClick(long p1, GameObject p2)
 	{
-		TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = FindCricket(_1);
+		TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = FindCricket(p1);
 		if (taiWuXiShuaiCricketInfo == null)
 		{
 			return;
 		}
 		if (m_panelState == TaiWuXiShuaiJarPanelState.NormalSell)
 		{
-			ToggleSellCricket(_1);
+			ToggleSellCricket(p1);
 		}
 		else if (m_panelState == TaiWuXiShuaiJarPanelState.BattleSave)
 		{
-			bool flag = FindCommonSlotIndex(_1) >= 0;
-			SetCommonSlotCricket(m_activeSlot, _1);
+			bool flag = FindCommonSlotIndex(p1) >= 0;
+			SetCommonSlotCricket(m_activeSlot, p1);
 			RefreshController();
 			if (flag)
 			{
-				TaiWuXiShuaiDescUITask.StartUITask(taiWuXiShuaiCricketInfo, _1);
+				TaiWuXiShuaiDescUITask.StartUITask(taiWuXiShuaiCricketInfo, p2);
 			}
 		}
 		else
 		{
-			m_detailCricketUid = _1;
-			m_mainCtrl?.ShowDetail(taiWuXiShuaiCricketInfo, _1);
+			m_detailCricketUid = p1;
+			m_mainCtrl?.ShowDetail(taiWuXiShuaiCricketInfo, p2);
 			RefreshController();
 		}
 	}
@@ -419,7 +419,7 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnDetailSellClick(UIControllerBase _1)
+	private void OnDetailSellClick(UIControllerBase p1)
 	{
 		TaiWuXiShuaiCricketInfo detailCricket = GetDetailCricket();
 		if (detailCricket == null)
@@ -455,7 +455,7 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnDetailIdentifyClick(UIControllerBase _1)
+	private void OnDetailIdentifyClick(UIControllerBase p1)
 	{
 		TaiWuXiShuaiCricketInfo detailCricket = GetDetailCricket();
 		if (detailCricket == null)
@@ -475,20 +475,20 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_TaiWuXiShuaiIdentifyMaxGradeTip);
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024xEe(m_entryId, detailCricket.CricketUid, out var _2))
+		if (!GameStaticVar.gamePlayer._0024Fge(m_entryId, detailCricket.CricketUid, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			RefreshController();
 			return;
 		}
 		long cricketUid = detailCricket.CricketUid;
-		string text = string.Format(StringTableId.StringTableId_TaiWuXiShuaiIdentifyConfirmTip.GetString(), configDataTaiWuXiShuaiIdentifyInfo.CostItemCount, GetCricketGradeName(configDataTaiWuXiShuaiIdentifyInfo.SourceGrade), TaiWuXiShuaiUIUtility.GetCricketName(detailCricket), FormatSuccessRate(configDataTaiWuXiShuaiIdentifyInfo.SuccessRate), GetCricketGradeName(configDataTaiWuXiShuaiIdentifyInfo.TargetGrade));
+		string p3 = string.Format(StringTableId.StringTableId_TaiWuXiShuaiIdentifyConfirmTip.GetString(), configDataTaiWuXiShuaiIdentifyInfo.CostItemCount, GetCricketGradeName(configDataTaiWuXiShuaiIdentifyInfo.SourceGrade), TaiWuXiShuaiUIUtility.GetCricketName(detailCricket), FormatSuccessRate(configDataTaiWuXiShuaiIdentifyInfo.SuccessRate), GetCricketGradeName(configDataTaiWuXiShuaiIdentifyInfo.TargetGrade));
 		if (!MessageBox.NeedConfirm(ENMessageBoxConfirmMask.TaiWuXiShuaiDetailIdentifyConfirm))
 		{
 			SendIdentifyCricket(cricketUid);
 			return;
 		}
-		MessageBox.Show(text, () =>
+		MessageBox.Show(p3, () =>
 		{
 			SendIdentifyCricket(cricketUid);
 		}, null, (bool flag) =>
@@ -504,13 +504,13 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 
 	private void RefreshRuntimeData()
 	{
-		m_entryInfo = GameStaticVar.gamePlayer._0024afe(m_entryId);
+		m_entryInfo = GameStaticVar.gamePlayer._0024Ige(m_entryId);
 		m_allCrickets.Clear();
 		if (m_entryInfo?.CricketInfos != null)
 		{
-			m_allCrickets.AddRange(from taiWuXiShuaiCricketInfo in m_entryInfo.CricketInfos.Values
-				orderby taiWuXiShuaiCricketInfo.Grade descending, taiWuXiShuaiCricketInfo.CricketUid
-				select taiWuXiShuaiCricketInfo);
+			m_allCrickets.AddRange(from p1 in m_entryInfo.CricketInfos.Values
+				orderby p1.Grade descending, p1.CricketUid
+				select p1);
 		}
 		RefreshCommonCricketUids();
 		RemoveInvalidSellUids();
@@ -519,10 +519,10 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 	private void RefreshCommonCricketUids()
 	{
 		m_commonCricketUids.Clear();
-		IReadOnlyList<long> readOnlyList = GameStaticVar.gamePlayer._0024Afe(m_entryId);
+		IReadOnlyList<long> p = GameStaticVar.gamePlayer._0024jge(m_entryId);
 		for (int i = 0; i < 3; i++)
 		{
-			long slotUid = GetSlotUid(readOnlyList, i);
+			long slotUid = GetSlotUid(p, i);
 			m_commonCricketUids.Add((slotUid > 0 && FindCricket(slotUid) != null) ? slotUid : 0);
 		}
 	}
@@ -552,9 +552,9 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		m_mainCtrl?.RefreshDetail(taiWuXiShuaiCricketInfo);
 	}
 
-	private void SetPanelState(TaiWuXiShuaiJarPanelState _1)
+	private void SetPanelState(TaiWuXiShuaiJarPanelState p1)
 	{
-		m_panelState = _1;
+		m_panelState = p1;
 		RefreshController();
 	}
 
@@ -564,39 +564,39 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		SetPanelState(TaiWuXiShuaiJarPanelState.Normal);
 	}
 
-	private void SetCommonSlotCricket(int _1, long _1)
+	private void SetCommonSlotCricket(int p1, long p2)
 	{
-		if (_1 < 0 || _1 >= 3 || FindCricket(_1) == null)
+		if (p1 < 0 || p1 >= 3 || FindCricket(p2) == null)
 		{
 			return;
 		}
-		long value = m_commonCricketUids.get_Item(_1);
-		int num = FindCommonSlotIndex(_1);
-		if (num >= 0 && num != _1)
+		long value = m_commonCricketUids.get_Item(p1);
+		int num = FindCommonSlotIndex(p2);
+		if (num >= 0 && num != p1)
 		{
 			m_commonCricketUids.set_Item(num, value);
-			m_commonCricketUids.set_Item(_1, _1);
+			m_commonCricketUids.set_Item(p1, p2);
 			return;
 		}
 		for (int i = 0; i < m_commonCricketUids.Count; i++)
 		{
-			if (i != _1 && m_commonCricketUids.get_Item(i) == _1)
+			if (i != p1 && m_commonCricketUids.get_Item(i) == p2)
 			{
 				m_commonCricketUids.set_Item(i, 0L);
 			}
 		}
-		m_commonCricketUids.set_Item(_1, _1);
+		m_commonCricketUids.set_Item(p1, p2);
 	}
 
-	private int FindCommonSlotIndex(long _1)
+	private int FindCommonSlotIndex(long p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return -1;
 		}
 		for (int i = 0; i < m_commonCricketUids.Count; i++)
 		{
-			if (m_commonCricketUids.get_Item(i) == _1)
+			if (m_commonCricketUids.get_Item(i) == p1)
 			{
 				return i;
 			}
@@ -604,23 +604,23 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		return -1;
 	}
 
-	private void ClearCommonSlotCricket(int _1)
+	private void ClearCommonSlotCricket(int p1)
 	{
-		if (_1 >= 0 && _1 < 3)
+		if (p1 >= 0 && p1 < 3)
 		{
-			m_commonCricketUids.set_Item(_1, 0L);
+			m_commonCricketUids.set_Item(p1, 0L);
 		}
 	}
 
-	private void ToggleSellCricket(long _1)
+	private void ToggleSellCricket(long p1)
 	{
-		if (m_sellCricketUids.Contains(_1))
+		if (m_sellCricketUids.Contains(p1))
 		{
-			m_sellCricketUids.Remove(_1);
+			m_sellCricketUids.Remove(p1);
 		}
 		else
 		{
-			m_sellCricketUids.Add(_1);
+			m_sellCricketUids.Add(p1);
 		}
 		RefreshController();
 	}
@@ -655,20 +655,20 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		return new List<long>(m_sellUidCache);
 	}
 
-	private void SendSellCrickets(List<long> _1)
+	private void SendSellCrickets(List<long> p1)
 	{
-		if (_1 == null || _1.Count <= 0)
+		if (p1 == null || p1.Count <= 0)
 		{
 			return;
 		}
-		bool isDetailCricketSold = m_detailCricketUid > 0 && _1.Contains(m_detailCricketUid);
-		if (!GameStaticVar.gamePlayer._0024VEe(m_entryId, _1, out var _2))
+		bool isDetailCricketSold = m_detailCricketUid > 0 && p1.Contains(m_detailCricketUid);
+		if (!GameStaticVar.gamePlayer._0024ege(m_entryId, p1, out var p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			RefreshController();
 			return;
 		}
-		new TaiWuXiShuaiCricketSellNetTask(m_entryId, _1).Send((TaiWuXiShuaiCricketSellNetTask taiWuXiShuaiCricketSellNetTask) =>
+		new TaiWuXiShuaiCricketSellNetTask(m_entryId, p1).Send((TaiWuXiShuaiCricketSellNetTask taiWuXiShuaiCricketSellNetTask) =>
 		{
 			if (taiWuXiShuaiCricketSellNetTask.Result != 0)
 			{
@@ -705,11 +705,11 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		return list;
 	}
 
-	private static bool IsSameCommonCricketUids(IReadOnlyList<long> _1, IReadOnlyList<long> _1)
+	private static bool IsSameCommonCricketUids(IReadOnlyList<long> p1, IReadOnlyList<long> p2)
 	{
 		for (int i = 0; i < 3; i++)
 		{
-			if (GetSlotUid(_1, i) != GetSlotUid(_1, i))
+			if (GetSlotUid(p1, i) != GetSlotUid(p2, i))
 			{
 				return false;
 			}
@@ -717,32 +717,32 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		return true;
 	}
 
-	private static long GetSlotUid(IReadOnlyList<long> _1, int _1)
+	private static long GetSlotUid(IReadOnlyList<long> p1, int p2)
 	{
-		if (_1 == null || _1 < 0 || _1 >= _1.Count)
+		if (p1 == null || p2 < 0 || p2 >= p1.Count)
 		{
 			return 0L;
 		}
-		return _1.get_Item(_1);
+		return p1.get_Item(p2);
 	}
 
-	private int CalcSellPrice(IEnumerable<long> _1)
+	private int CalcSellPrice(IEnumerable<long> p1)
 	{
 		int num = 0;
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return num;
 		}
-		foreach (long item in _1)
+		foreach (long item in p1)
 		{
 			num += TaiWuXiShuaiViewDataUtility.GetCricketSellPrice(FindCricket(item));
 		}
 		return num;
 	}
 
-	private bool HasRareSellCricket(IEnumerable<long> _1)
+	private bool HasRareSellCricket(IEnumerable<long> p1)
 	{
-		foreach (long item in _1)
+		foreach (long item in p1)
 		{
 			TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = FindCricket(item);
 			if (taiWuXiShuaiCricketInfo != null && (taiWuXiShuaiCricketInfo.Grade == 7 || taiWuXiShuaiCricketInfo.Grade == 8))
@@ -753,15 +753,15 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		return false;
 	}
 
-	private TaiWuXiShuaiCricketInfo FindCricket(long _1)
+	private TaiWuXiShuaiCricketInfo FindCricket(long p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return null;
 		}
 		foreach (TaiWuXiShuaiCricketInfo allCricket in m_allCrickets)
 		{
-			if (allCricket.CricketUid == _1)
+			if (allCricket.CricketUid == p1)
 			{
 				return allCricket;
 			}
@@ -769,24 +769,24 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		return null;
 	}
 
-	private static string GetCricketGradeName(int _1)
+	private static string GetCricketGradeName(int p1)
 	{
-		ConfigDataTaiWuXiShuaiIGradeInfo configDataTaiWuXiShuaiIGradeInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiIGradeInfo(_1);
+		ConfigDataTaiWuXiShuaiIGradeInfo configDataTaiWuXiShuaiIGradeInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiIGradeInfo(p1);
 		if (configDataTaiWuXiShuaiIGradeInfo != null)
 		{
 			return configDataTaiWuXiShuaiIGradeInfo.GradeName;
 		}
-		return _1.ToString();
+		return p1.ToString();
 	}
 
-	private static string FormatSuccessRate(int _1)
+	private static string FormatSuccessRate(int p1)
 	{
-		if (_1 <= 0)
+		if (p1 <= 0)
 		{
 			return "0%";
 		}
-		int num = _1 / 100;
-		int num2 = _1 % 100;
+		int num = p1 / 100;
+		int num2 = p1 % 100;
 		if (num2 == 0)
 		{
 			return $"{num}%";
@@ -798,73 +798,73 @@ public sealed class TaiWuXiShuaiJarUITask(string _1) : UITask(_1)
 		return $"{num}.{num2:00}%";
 	}
 
-	internal static bool IsHandbookItemOwned(int _1, TaiWuXiShuaiHandbookDisplayItem _1)
+	internal static bool IsHandbookItemOwned(int p1, TaiWuXiShuaiHandbookDisplayItem p2)
 	{
-		TaiWuXiShuaiHandbookInfo _2;
-		return _1?.TryGetRuntimeHandbookInfo(_1, out _2) ?? false;
+		TaiWuXiShuaiHandbookInfo p3;
+		return p2?.TryGetRuntimeHandbookInfo(p1, out p3) ?? false;
 	}
 
-	internal static bool SendGmAddHandbookCricket(int _1, TaiWuXiShuaiHandbookDisplayItem _1, Action<int> _1)
+	internal static bool SendGmAddHandbookCricket(int p1, TaiWuXiShuaiHandbookDisplayItem p2, Action<int> p3)
 	{
-		if (!TryBuildGmAddCricketCmd(_1, _1, out var _2))
+		if (!TryBuildGmAddCricketCmd(p1, p2, out var p4))
 		{
 			return false;
 		}
-		CommandLineModuleNet.GMCmd.SendGMCmdReq(_2, _1);
+		CommandLineModuleNet.GMCmd.SendGMCmdReq(p4, p3);
 		return true;
 	}
 
-	private static bool TryBuildGmAddCricketCmd(int _1, TaiWuXiShuaiHandbookDisplayItem _1, out string _1)
+	private static bool TryBuildGmAddCricketCmd(int p1, TaiWuXiShuaiHandbookDisplayItem p2, out string p3)
 	{
-		_1 = string.Empty;
-		if (_1 <= 0 || _1 == null)
+		p3 = string.Empty;
+		if (p1 <= 0 || p2 == null)
 		{
 			return false;
 		}
-		int _2 = 0;
-		int _3 = 0;
-		int _4 = 0;
-		int _5 = 0;
-		if (!TryBuildGmAddCricketParams(_1.Key, ref _2, ref _3, ref _4, ref _5))
+		int p4 = 0;
+		int p5 = 0;
+		int p6 = 0;
+		int p7 = 0;
+		if (!TryBuildGmAddCricketParams(p2.Key, ref p4, ref p5, ref p6, ref p7))
 		{
 			return false;
 		}
-		_1 = $"taiwuxsadd {_1} {_2} {_3} {_4} {_5}";
+		p3 = $"taiwuxsadd {p1} {p4} {p5} {p6} {p7}";
 		return true;
 	}
 
-	private static bool TryBuildGmAddCricketParams(TaiWuXiShuaiHandbookKey _1, ref int _1, ref int _1, ref int _1, ref int _1)
+	private static bool TryBuildGmAddCricketParams(TaiWuXiShuaiHandbookKey p1, ref int p2, ref int p3, ref int p4, ref int p5)
 	{
-		if (_1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Normal)
+		if (p1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Normal)
 		{
-			ConfigDataTaiWuXiShuaiCricketNormalColorInfo configDataTaiWuXiShuaiCricketNormalColorInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketNormalColorInfo(_1.ColorId);
-			ConfigDataTaiWuXiShuaiCricketPartInfo configDataTaiWuXiShuaiCricketPartInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketPartInfo(_1.PartId);
+			ConfigDataTaiWuXiShuaiCricketNormalColorInfo configDataTaiWuXiShuaiCricketNormalColorInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketNormalColorInfo(p1.ColorId);
+			ConfigDataTaiWuXiShuaiCricketPartInfo configDataTaiWuXiShuaiCricketPartInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketPartInfo(p1.PartId);
 			if (configDataTaiWuXiShuaiCricketNormalColorInfo == null || configDataTaiWuXiShuaiCricketPartInfo == null || configDataTaiWuXiShuaiCricketNormalColorInfo.ColorType == TaiWuXiShuaiCricketColorType.TaiWuXiShuaiCricketColorType_All)
 			{
 				return false;
 			}
-			_1 = configDataTaiWuXiShuaiCricketNormalColorInfo.ID;
-			_1 = configDataTaiWuXiShuaiCricketPartInfo.ID;
+			p4 = configDataTaiWuXiShuaiCricketNormalColorInfo.ID;
+			p5 = configDataTaiWuXiShuaiCricketPartInfo.ID;
 			return true;
 		}
-		if (_1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_TrueColor)
+		if (p1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_TrueColor)
 		{
-			ConfigDataTaiWuXiShuaiTrueColorCricketInfo configDataTaiWuXiShuaiTrueColorCricketInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiTrueColorCricketInfo(_1.SpecialId);
+			ConfigDataTaiWuXiShuaiTrueColorCricketInfo configDataTaiWuXiShuaiTrueColorCricketInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiTrueColorCricketInfo(p1.SpecialId);
 			if (configDataTaiWuXiShuaiTrueColorCricketInfo == null)
 			{
 				return false;
 			}
-			_1 = configDataTaiWuXiShuaiTrueColorCricketInfo.ID;
+			p3 = configDataTaiWuXiShuaiTrueColorCricketInfo.ID;
 			return true;
 		}
-		if (_1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Rare)
+		if (p1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Rare)
 		{
-			ConfigDataTaiWuXiShuaiRareCricketInfo configDataTaiWuXiShuaiRareCricketInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiRareCricketInfo(_1.SpecialId);
+			ConfigDataTaiWuXiShuaiRareCricketInfo configDataTaiWuXiShuaiRareCricketInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiRareCricketInfo(p1.SpecialId);
 			if (configDataTaiWuXiShuaiRareCricketInfo == null)
 			{
 				return false;
 			}
-			_1 = configDataTaiWuXiShuaiRareCricketInfo.ID;
+			p2 = configDataTaiWuXiShuaiRareCricketInfo.ID;
 			return true;
 		}
 		return false;

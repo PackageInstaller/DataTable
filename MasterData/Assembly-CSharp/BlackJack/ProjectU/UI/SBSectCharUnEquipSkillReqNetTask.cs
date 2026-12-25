@@ -10,12 +10,12 @@ public class SBSectCharUnEquipSkillReqNetTask : PeakArenaNetTaskBase<SBSectCharU
 
 	public bool fromBattle { get; private set; }
 
-	public SBSectCharUnEquipSkillReqNetTask(int _1, int _1, bool _1, bool _1)
+	public SBSectCharUnEquipSkillReqNetTask(int p1, int p2, bool p3, bool p4)
 	{
-		charId = _1;
-		skillId = _1;
-		isActiveSkill = _1;
-		fromBattle = _1;
+		charId = p1;
+		skillId = p2;
+		isActiveSkill = p3;
+		fromBattle = p4;
 	}
 
 	protected override bool StartNetWorking()
@@ -35,11 +35,11 @@ public class SBSectCharUnEquipSkillReqNetTask : PeakArenaNetTaskBase<SBSectCharU
 		m_playerContext.EventOnSBSectCharUnEquipSkillAck -= OnReqSBSectCharUnEquipSkillAck;
 	}
 
-	private void OnReqSBSectCharUnEquipSkillAck(int _1, int _1, int _1, bool _1, bool _1)
+	private void OnReqSBSectCharUnEquipSkillAck(int p1, int p2, int p3, bool p4, bool p5)
 	{
-		if (_1 == charId && _1 == skillId && _1 == isActiveSkill && _1 == fromBattle)
+		if (p2 == charId && p3 == skillId && p4 == isActiveSkill && p5 == fromBattle)
 		{
-			Result = _1;
+			Result = p1;
 			OnTransactionComplete();
 		}
 	}

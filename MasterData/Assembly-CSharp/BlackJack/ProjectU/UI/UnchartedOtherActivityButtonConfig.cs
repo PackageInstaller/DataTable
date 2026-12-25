@@ -12,9 +12,9 @@ public class UnchartedOtherActivityButtonConfig : UnchartedButtonConfig
 
 	public override GameFunctionType gameFuncType => m_gameFuncType;
 
-	public void SetGameFuncType(GameFunctionType _1)
+	public void SetGameFuncType(GameFunctionType p1)
 	{
-		m_gameFuncType = _1;
+		m_gameFuncType = p1;
 	}
 
 	public bool CheckActive()
@@ -25,7 +25,7 @@ public class UnchartedOtherActivityButtonConfig : UnchartedButtonConfig
 			{
 				return false;
 			}
-			return GameStaticVar.gamePlayer._0024Oyd().HasValue;
+			return GameStaticVar.gamePlayer._0024Qzd().HasValue;
 		}
 		return false;
 	}
@@ -34,7 +34,7 @@ public class UnchartedOtherActivityButtonConfig : UnchartedButtonConfig
 	{
 		if (m_gameFuncType == GameFunctionType.GameFunctionType_OldRegionBattle)
 		{
-			int? num = GameStaticVar.gamePlayer._0024Oyd();
+			int? num = GameStaticVar.gamePlayer._0024Qzd();
 			if (num.HasValue)
 			{
 				ConfigDataOldRegionInfo configDataOldRegionInfo = ConfigDataLoader.Instance.GetConfigDataOldRegionInfo(num.Value);

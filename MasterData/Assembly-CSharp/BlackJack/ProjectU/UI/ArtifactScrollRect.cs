@@ -33,25 +33,25 @@ public class ArtifactScrollRect : ScrollRect
 
 	private Vector2 m_preBgNormation = Vector2.zero;
 
-	public void Init(ScrollRect _1, Transform _1, Transform _1)
+	public void Init(ScrollRect p1, Transform p2, Transform p3)
 	{
-		m_bgRect = _1;
-		m_bgTran = _1;
-		ScaleTrans = _1;
+		m_bgRect = p1;
+		m_bgTran = p2;
+		ScaleTrans = p3;
 		onValueChanged.AddListener(OnScrollValueChanged);
 	}
 
-	public override void OnBeginDrag(PointerEventData _1)
+	public override void OnBeginDrag(PointerEventData p1)
 	{
 		if (Input.touchCount <= 1)
 		{
 			m_preNormation = normalizedPosition;
 			m_preBgNormation = m_bgRect.normalizedPosition;
-			base.OnBeginDrag(_1);
+			base.OnBeginDrag(p1);
 		}
 	}
 
-	public override void OnDrag(PointerEventData _1)
+	public override void OnDrag(PointerEventData p1)
 	{
 		if (Input.touchCount > 1)
 		{
@@ -60,15 +60,15 @@ public class ArtifactScrollRect : ScrollRect
 		else if (Input.touchCount == 1 && m_touchNum > 1)
 		{
 			m_touchNum = Input.touchCount;
-			base.OnBeginDrag(_1);
+			base.OnBeginDrag(p1);
 		}
 		else
 		{
-			base.OnDrag(_1);
+			base.OnDrag(p1);
 		}
 	}
 
-	private void OnScrollValueChanged(Vector2 _1)
+	private void OnScrollValueChanged(Vector2 p1)
 	{
 		if (EnableBgScrollRectNormal)
 		{

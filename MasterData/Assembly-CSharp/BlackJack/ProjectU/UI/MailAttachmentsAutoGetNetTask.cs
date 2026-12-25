@@ -30,10 +30,10 @@ public sealed class MailAttachmentsAutoGetNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendMailAttachmentGetAllReq();
 	}
 
-	private void OnMailAttachmentGetAllAck(int _1, List<BagItem> _1)
+	private void OnMailAttachmentGetAllAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Reward = _1;
+		Result = p1;
+		Reward = p2;
 		OnTransactionComplete();
 	}
 }

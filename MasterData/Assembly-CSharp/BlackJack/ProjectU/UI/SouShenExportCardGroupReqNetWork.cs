@@ -9,9 +9,9 @@ internal class SouShenExportCardGroupReqNetWork : NetWorkTaskBase
 
 	public string ExportCode { get; private set; }
 
-	public SouShenExportCardGroupReqNetWork(int _1)
+	public SouShenExportCardGroupReqNetWork(int p1)
 	{
-		m_groupId = _1;
+		m_groupId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -42,10 +42,10 @@ internal class SouShenExportCardGroupReqNetWork : NetWorkTaskBase
 		}
 	}
 
-	private void OnAck(int _1, string _1)
+	private void OnAck(int p1, string p2)
 	{
-		Result = _1;
-		ExportCode = _1;
+		Result = p1;
+		ExportCode = p2;
 		OnTransactionComplete();
 	}
 }

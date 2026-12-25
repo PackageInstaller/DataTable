@@ -44,11 +44,11 @@ public sealed class SouShenMissionNPCCompleteReq : IMessage<SouShenMissionNPCCom
 	}
 
 	[DebuggerNonUserCode]
-	public SouShenMissionNPCCompleteReq(SouShenMissionNPCCompleteReq _1)
+	public SouShenMissionNPCCompleteReq(SouShenMissionNPCCompleteReq p1)
 		: this()
 	{
-		NpcId_ = _1.NpcId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		NpcId_ = p1.NpcId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class SouShenMissionNPCCompleteReq : IMessage<SouShenMissionNPCCom
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SouShenMissionNPCCompleteReq);
+		return Equals(p1 as SouShenMissionNPCCompleteReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SouShenMissionNPCCompleteReq _1)
+	public bool Equals(SouShenMissionNPCCompleteReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (NpcId != _1.NpcId)
+		if (NpcId != p1.NpcId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class SouShenMissionNPCCompleteReq : IMessage<SouShenMissionNPCCom
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (NpcId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(NpcId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(NpcId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class SouShenMissionNPCCompleteReq : IMessage<SouShenMissionNPCCom
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SouShenMissionNPCCompleteReq _1)
+	public void MergeFrom(SouShenMissionNPCCompleteReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.NpcId != 0)
+			if (p1.NpcId != 0)
 			{
-				NpcId = _1.NpcId;
+				NpcId = p1.NpcId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				NpcId = _1.ReadInt32();
+				NpcId = p1.ReadInt32();
 			}
 		}
 	}

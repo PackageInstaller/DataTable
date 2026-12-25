@@ -63,13 +63,13 @@ public sealed class ConfigDataPeakArenaSetupInfo : IMessage<ConfigDataPeakArenaS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPeakArenaSetupInfo(ConfigDataPeakArenaSetupInfo _1)
+	public ConfigDataPeakArenaSetupInfo(ConfigDataPeakArenaSetupInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BoxExclusiveCharIds_ = _1.BoxExclusiveCharIds_.Clone();
-		BoxExclusiveReinforceIds_ = _1.BoxExclusiveReinforceIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BoxExclusiveCharIds_ = p1.BoxExclusiveCharIds_.Clone();
+		BoxExclusiveReinforceIds_ = p1.BoxExclusiveReinforceIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ConfigDataPeakArenaSetupInfo : IMessage<ConfigDataPeakArenaS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPeakArenaSetupInfo);
+		return Equals(p1 as ConfigDataPeakArenaSetupInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPeakArenaSetupInfo _1)
+	public bool Equals(ConfigDataPeakArenaSetupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!BoxExclusiveCharIds_.Equals(_1.BoxExclusiveCharIds_))
+		if (!BoxExclusiveCharIds_.Equals(p1.BoxExclusiveCharIds_))
 		{
 			return false;
 		}
-		if (!BoxExclusiveReinforceIds_.Equals(_1.BoxExclusiveReinforceIds_))
+		if (!BoxExclusiveReinforceIds_.Equals(p1.BoxExclusiveReinforceIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ConfigDataPeakArenaSetupInfo : IMessage<ConfigDataPeakArenaS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		BoxExclusiveCharIds_.WriteTo(_1, _repeated_BoxExclusiveCharIds_codec);
-		BoxExclusiveReinforceIds_.WriteTo(_1, _repeated_BoxExclusiveReinforceIds_codec);
+		BoxExclusiveCharIds_.WriteTo(p1, _repeated_BoxExclusiveCharIds_codec);
+		BoxExclusiveReinforceIds_.WriteTo(p1, _repeated_BoxExclusiveReinforceIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,20 +167,20 @@ public sealed class ConfigDataPeakArenaSetupInfo : IMessage<ConfigDataPeakArenaS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPeakArenaSetupInfo _1)
+	public void MergeFrom(ConfigDataPeakArenaSetupInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (BoxExclusiveCharIds_ == CommonFields.DefaultInts)
 		{
 			BoxExclusiveCharIds_ = CommonFields.TempInts;
-			BoxExclusiveCharIds_.Add(_1.BoxExclusiveCharIds_);
+			BoxExclusiveCharIds_.Add(p1.BoxExclusiveCharIds_);
 			if (BoxExclusiveCharIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -192,12 +192,12 @@ public sealed class ConfigDataPeakArenaSetupInfo : IMessage<ConfigDataPeakArenaS
 		}
 		else
 		{
-			BoxExclusiveCharIds_.Add(_1.BoxExclusiveCharIds_);
+			BoxExclusiveCharIds_.Add(p1.BoxExclusiveCharIds_);
 		}
 		if (BoxExclusiveReinforceIds_ == CommonFields.DefaultInts)
 		{
 			BoxExclusiveReinforceIds_ = CommonFields.TempInts;
-			BoxExclusiveReinforceIds_.Add(_1.BoxExclusiveReinforceIds_);
+			BoxExclusiveReinforceIds_.Add(p1.BoxExclusiveReinforceIds_);
 			if (BoxExclusiveReinforceIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -209,31 +209,31 @@ public sealed class ConfigDataPeakArenaSetupInfo : IMessage<ConfigDataPeakArenaS
 		}
 		else
 		{
-			BoxExclusiveReinforceIds_.Add(_1.BoxExclusiveReinforceIds_);
+			BoxExclusiveReinforceIds_.Add(p1.BoxExclusiveReinforceIds_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (BoxExclusiveCharIds_ == CommonFields.DefaultInts)
 				{
 					BoxExclusiveCharIds_ = CommonFields.TempInts;
-					BoxExclusiveCharIds_.AddEntriesFrom(_1, _repeated_BoxExclusiveCharIds_codec);
+					BoxExclusiveCharIds_.AddEntriesFrom(p1, _repeated_BoxExclusiveCharIds_codec);
 					if (BoxExclusiveCharIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -245,7 +245,7 @@ public sealed class ConfigDataPeakArenaSetupInfo : IMessage<ConfigDataPeakArenaS
 				}
 				else
 				{
-					BoxExclusiveCharIds_.AddEntriesFrom(_1, _repeated_BoxExclusiveCharIds_codec);
+					BoxExclusiveCharIds_.AddEntriesFrom(p1, _repeated_BoxExclusiveCharIds_codec);
 				}
 				break;
 			case 32u:
@@ -253,7 +253,7 @@ public sealed class ConfigDataPeakArenaSetupInfo : IMessage<ConfigDataPeakArenaS
 				if (BoxExclusiveReinforceIds_ == CommonFields.DefaultInts)
 				{
 					BoxExclusiveReinforceIds_ = CommonFields.TempInts;
-					BoxExclusiveReinforceIds_.AddEntriesFrom(_1, _repeated_BoxExclusiveReinforceIds_codec);
+					BoxExclusiveReinforceIds_.AddEntriesFrom(p1, _repeated_BoxExclusiveReinforceIds_codec);
 					if (BoxExclusiveReinforceIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -265,7 +265,7 @@ public sealed class ConfigDataPeakArenaSetupInfo : IMessage<ConfigDataPeakArenaS
 				}
 				else
 				{
-					BoxExclusiveReinforceIds_.AddEntriesFrom(_1, _repeated_BoxExclusiveReinforceIds_codec);
+					BoxExclusiveReinforceIds_.AddEntriesFrom(p1, _repeated_BoxExclusiveReinforceIds_codec);
 				}
 				break;
 			}

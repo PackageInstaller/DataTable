@@ -84,18 +84,18 @@ public sealed class UnRealSeaBattleLevelItemUICtrl : UIControllerBase
 		}
 	}
 
-	public void ShowItem(ConfigDataUnrealSeaLevelInfo _1, int _1, bool _1, GameObjectPool<CommonItemIconUIController> _1, bool _1 = false)
+	public void ShowItem(ConfigDataUnrealSeaLevelInfo p1, int p2, bool p3, GameObjectPool<CommonItemIconUIController> p4, bool p5 = false)
 	{
-		m_Cfg = _1;
-		m_iActivityID = _1;
+		m_Cfg = p1;
+		m_iActivityID = p2;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		bool flag = false;
 		m_txtEnergyCount.text = "";
-		m_txtName.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.BattleSceneId);
+		m_txtName.text = ConfigDataUtils._0024Shb(p1.DescStrKey);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.BattleSceneId);
 		if (configDataBattleSceneInfo != null)
 		{
-			string arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelFormat), configDataBattleSceneInfo.DefaultNpcLevel);
+			string arg = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelFormat), configDataBattleSceneInfo.DefaultNpcLevel);
 			m_txtLevel.text = $"[{arg}]";
 		}
 		else
@@ -105,38 +105,38 @@ public sealed class UnRealSeaBattleLevelItemUICtrl : UIControllerBase
 		int num = 0;
 		int num2 = 0;
 		m_iEnergyCost = 0;
-		m_goGot.SetActiveSafely(_1: false);
-		if (_1)
+		m_goGot.SetActiveSafely(p2: false);
+		if (p3)
 		{
-			flag = projectUPlayerContext.GamePlayer._0024ozD(m_Cfg.ID);
+			flag = projectUPlayerContext.GamePlayer._0024qae(m_Cfg.ID);
 			m_iEnergyCost = (flag ? m_Cfg.EnergySuccess : m_Cfg.FirstEnergySuccess);
 			m_txtEnergyCount.text = m_iEnergyCost.ToString();
-			CommonLogicUtil.ConvertDropIdToBagItemBase(flag ? m_Cfg.DropId : m_Cfg.FirstRewardDropId, out var _2);
-			if ((_2.Count == 0) & flag)
+			CommonLogicUtil.ConvertDropIdToBagItemBase(flag ? m_Cfg.DropId : m_Cfg.FirstRewardDropId, out var p6);
+			if ((p6.Count == 0) & flag)
 			{
-				CommonLogicUtil.ConvertDropIdToBagItemBase(_1.FirstRewardDropId, out _2);
-				m_goGot.SetActiveSafely(_1: true);
+				CommonLogicUtil.ConvertDropIdToBagItemBase(p1.FirstRewardDropId, out p6);
+				m_goGot.SetActiveSafely(p2: true);
 			}
 			int i;
-			for (i = 0; i < _2.Count && i < m_goRwdRoot.transform.childCount; i++)
+			for (i = 0; i < p6.Count && i < m_goRwdRoot.transform.childCount; i++)
 			{
-				CommonItemIconUIController commonItemIconUIController = _1.Allocate();
+				CommonItemIconUIController commonItemIconUIController = p4.Allocate();
 				commonItemIconUIController.transform.SetParent(m_goRwdRoot.transform.GetChild(i), worldPositionStays: false);
-				commonItemIconUIController.SetItemInfo(_2.get_Item(i), _2.get_Item(i).m_count > 0);
+				commonItemIconUIController.SetItemInfo(p6.get_Item(i), p6.get_Item(i).m_count > 0);
 				commonItemIconUIController.RegisterDefaultItemClick();
 				if (m_goGot.activeSelf)
 				{
-					m_goGot.transform.GetChild(i).SetActiveSafely(_1: true);
+					m_goGot.transform.GetChild(i).SetActiveSafely(p2: true);
 				}
 			}
 			if (m_goGot.activeSelf)
 			{
 				for (; i < m_goGot.transform.childCount; i++)
 				{
-					m_goGot.transform.GetChild(i).SetActiveSafely(_1: false);
+					m_goGot.transform.GetChild(i).SetActiveSafely(p2: false);
 				}
 			}
-			IEnumerable<int> source = projectUPlayerContext.GamePlayer._0024rzD(m_Cfg.ID);
+			IEnumerable<int> source = projectUPlayerContext.GamePlayer._0024tae(m_Cfg.ID);
 			ConfigDataBattleSceneInfo configDataBattleSceneInfo2 = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(m_Cfg.BattleSceneId);
 			if (configDataBattleSceneInfo2 != null)
 			{
@@ -144,11 +144,11 @@ public sealed class UnRealSeaBattleLevelItemUICtrl : UIControllerBase
 			}
 			num = source.Count();
 		}
-		m_activityEnd = _1;
+		m_activityEnd = p5;
 		CommonUIStateController component = m_btnStart.GetComponent<CommonUIStateController>();
 		if (component != null)
 		{
-			if (_1)
+			if (p5)
 			{
 				component.SetToUIStateExtra("Grey");
 			}
@@ -157,21 +157,21 @@ public sealed class UnRealSeaBattleLevelItemUICtrl : UIControllerBase
 				component.SetToUIStateExtra("Normal");
 			}
 		}
-		m_goRedMark.SetActiveSafely(_1: false);
+		m_goRedMark.SetActiveSafely(p2: false);
 		if (flag)
 		{
 			if (m_uiState != null)
 			{
 				m_uiState.SetToUIStateExtra("Normal");
 			}
-			m_goPass.SetActiveSafely(_1: true);
+			m_goPass.SetActiveSafely(p2: true);
 			bool flag2 = num >= num2;
 			m_goPerfect.SetActiveSafely(flag2);
 			m_goClear.SetActiveSafely(!flag2);
 		}
 		else
 		{
-			if (_1)
+			if (p3)
 			{
 				if (m_uiState != null)
 				{
@@ -179,21 +179,21 @@ public sealed class UnRealSeaBattleLevelItemUICtrl : UIControllerBase
 				}
 				if (m_goRedMark != null)
 				{
-					m_goRedMark.SetActiveSafely(!_1 && UnRealSeaDetailUICtrl.HasNewBattle(_1.BattleSceneId));
+					m_goRedMark.SetActiveSafely(!p5 && UnRealSeaDetailUICtrl.HasNewBattle(p1.BattleSceneId));
 				}
 			}
 			else if (m_uiState != null)
 			{
 				m_uiState.SetToUIStateExtra("Grey");
 			}
-			m_goPass.SetActiveSafely(_1: false);
+			m_goPass.SetActiveSafely(p2: false);
 		}
 		SetStar(num, num2);
 	}
 
-	public void SetStar(int _1, int _1)
+	public void SetStar(int p1, int p2)
 	{
-		m_txtStarValue.SetTextSafely($"{_1}/{_1}");
+		m_txtStarValue.SetTextSafely($"{p1}/{p2}");
 	}
 
 	public void OnStart()
@@ -204,7 +204,7 @@ public sealed class UnRealSeaBattleLevelItemUICtrl : UIControllerBase
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_UnchartedActivityEnded);
 			}
-			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024ZiD(m_iEnergyCost))
+			else if (!(GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024BJD(m_iEnergyCost))
 			{
 				TipWindowUITask.ShowTipWindow(2005, TipWindowUITask.TipType.Normal);
 				BuyEnergyUITask.StartUITask();

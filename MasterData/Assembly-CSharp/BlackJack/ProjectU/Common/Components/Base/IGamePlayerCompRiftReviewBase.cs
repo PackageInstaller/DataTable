@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompRiftReviewBase : IGamePlayerComp, IGamePlayerRiftReviewBase
 {
-	void _0024ZKe(int _1);
+	void _0024Ome(int p1);
 }

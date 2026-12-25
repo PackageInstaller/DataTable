@@ -63,13 +63,13 @@ public sealed class ProMailAttachmentInfo : IMessage<ProMailAttachmentInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public ProMailAttachmentInfo(ProMailAttachmentInfo _1)
+	public ProMailAttachmentInfo(ProMailAttachmentInfo p1)
 		: this()
 	{
-		InstanceId_ = _1.InstanceId_;
-		Attachment_ = _1.Attachment_.Clone();
-		AddCurrencyRules_ = _1.AddCurrencyRules_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		InstanceId_ = p1.InstanceId_;
+		Attachment_ = p1.Attachment_.Clone();
+		AddCurrencyRules_ = p1.AddCurrencyRules_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class ProMailAttachmentInfo : IMessage<ProMailAttachmentInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProMailAttachmentInfo);
+		return Equals(p1 as ProMailAttachmentInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProMailAttachmentInfo _1)
+	public bool Equals(ProMailAttachmentInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (!Attachment_.Equals(_1.Attachment_))
+		if (!Attachment_.Equals(p1.Attachment_))
 		{
 			return false;
 		}
-		if (!AddCurrencyRules_.Equals(_1.AddCurrencyRules_))
+		if (!AddCurrencyRules_.Equals(p1.AddCurrencyRules_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class ProMailAttachmentInfo : IMessage<ProMailAttachmentInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(InstanceId);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(InstanceId);
 		}
-		Attachment_.WriteTo(_1, _repeated_Attachment_codec);
-		AddCurrencyRules_.WriteTo(_1, _repeated_AddCurrencyRules_codec);
+		Attachment_.WriteTo(p1, _repeated_Attachment_codec);
+		AddCurrencyRules_.WriteTo(p1, _repeated_AddCurrencyRules_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,39 +167,39 @@ public sealed class ProMailAttachmentInfo : IMessage<ProMailAttachmentInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProMailAttachmentInfo _1)
+	public void MergeFrom(ProMailAttachmentInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.InstanceId != 0L)
+			if (p1.InstanceId != 0L)
 			{
-				InstanceId = _1.InstanceId;
+				InstanceId = p1.InstanceId;
 			}
-			Attachment_.Add(_1.Attachment_);
-			AddCurrencyRules_.Add(_1.AddCurrencyRules_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Attachment_.Add(p1.Attachment_);
+			AddCurrencyRules_.Add(p1.AddCurrencyRules_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				InstanceId = _1.ReadUInt64();
+				InstanceId = p1.ReadUInt64();
 				break;
 			case 18u:
-				Attachment_.AddEntriesFrom(_1, _repeated_Attachment_codec);
+				Attachment_.AddEntriesFrom(p1, _repeated_Attachment_codec);
 				break;
 			case 26u:
-				AddCurrencyRules_.AddEntriesFrom(_1, _repeated_AddCurrencyRules_codec);
+				AddCurrencyRules_.AddEntriesFrom(p1, _repeated_AddCurrencyRules_codec);
 				break;
 			}
 		}

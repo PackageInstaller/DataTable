@@ -94,8 +94,8 @@ public class SouShenSelectCardUIController : UIControllerBase
 		m_currencyCtrl = GameObjectUtility.AddControllerToGameObject<CommonCurrencyItemsUIController>(m_currencyRoot);
 		m_currencyCtrl.Init(2, new List<int>
 		{
-			ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SouShenCardCurrency),
-			ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SouShenDustCurrency)
+			ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SouShenCardCurrency),
+			ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SouShenDustCurrency)
 		});
 		m_closeBtn.AddClickListener(() =>
 		{
@@ -119,54 +119,54 @@ public class SouShenSelectCardUIController : UIControllerBase
 		});
 	}
 
-	public void ShowUI(List<ConfigDataSouShenSelectCardPoolInfo> _1, bool _1)
+	public void ShowUI(List<ConfigDataSouShenSelectCardPoolInfo> p1, bool p2)
 	{
-		UpdateActivityCardPool(_1);
+		UpdateActivityCardPool(p1);
 		m_cardPackPool.Deactive();
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			ConfigDataSouShenSelectCardPoolInfo configDataSouShenSelectCardPoolInfo = _1.get_Item(i);
+			ConfigDataSouShenSelectCardPoolInfo configDataSouShenSelectCardPoolInfo = p1.get_Item(i);
 			SouShenCardPackItemUICtrl souShenCardPackItemUICtrl = m_cardPackPool.Allocate();
-			ILBOperationalActivityBase iLBOperationalActivityBase = (m_activityCardPoolMap.ContainsKey(configDataSouShenSelectCardPoolInfo.ID) ? m_activityCardPoolMap.get_Item(configDataSouShenSelectCardPoolInfo.ID) : null);
-			souShenCardPackItemUICtrl.FillInfo(configDataSouShenSelectCardPoolInfo, _1: false, iLBOperationalActivityBase);
+			ILBOperationalActivityBase p3 = (m_activityCardPoolMap.ContainsKey(configDataSouShenSelectCardPoolInfo.ID) ? m_activityCardPoolMap.get_Item(configDataSouShenSelectCardPoolInfo.ID) : null);
+			souShenCardPackItemUICtrl.FillInfo(configDataSouShenSelectCardPoolInfo, p2: false, p3);
 			souShenCardPackItemUICtrl.ActionOnCardPackClick = OnChangeCardPool;
 		}
-		ConfigDataSouShenSelectCardPoolInfo configDataSouShenSelectCardPoolInfo2 = _1.FirstOrDefault();
+		ConfigDataSouShenSelectCardPoolInfo configDataSouShenSelectCardPoolInfo2 = p1.FirstOrDefault();
 		if (configDataSouShenSelectCardPoolInfo2 != null)
 		{
 			OnChangeCardPool(configDataSouShenSelectCardPoolInfo2.ID);
 		}
 		m_currencyCtrl.Refresh();
-		if (_1)
+		if (p2)
 		{
 			m_mainState.SetToUIStateExtra("Show");
 		}
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void OnChangeCardPool(int _1)
+	private void OnChangeCardPool(int p1)
 	{
-		SelectedCardPoolId = _1;
+		SelectedCardPoolId = p1;
 		foreach (SouShenCardPackItemUICtrl item in m_cardPackPool.GetList())
 		{
-			item.Select = item.CardPoolId == _1;
+			item.Select = item.CardPoolId == p1;
 		}
-		UpdateRightGroup(_1);
+		UpdateRightGroup(p1);
 	}
 
-	public void UpdateRightGroup(int _1)
+	public void UpdateRightGroup(int p1)
 	{
-		ConfigDataSouShenSelectCardPoolInfo configDataSouShenSelectCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataSouShenSelectCardPoolInfo(_1);
+		ConfigDataSouShenSelectCardPoolInfo configDataSouShenSelectCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataSouShenSelectCardPoolInfo(p1);
 		m_cardPackName.SetTextSafely(configDataSouShenSelectCardPoolInfo.Name);
 		if (!string.IsNullOrEmpty(configDataSouShenSelectCardPoolInfo.CardPoolIcon))
 		{
@@ -177,15 +177,15 @@ public class SouShenSelectCardUIController : UIControllerBase
 		m_drawOnceTicketCount.SetTextSafely("x" + configDataSouShenSelectCardPoolInfo.TicketNum);
 		m_drawBatchTicketIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
 		m_drawBatchTicketCount.SetTextSafely("x" + configDataSouShenSelectCardPoolInfo.TicketNum * 5);
-		bool flag = m_activityCardPoolMap.ContainsKey(_1);
+		bool flag = m_activityCardPoolMap.ContainsKey(p1);
 		m_openTimeRoot.SetActiveSafely(flag);
 		if (flag)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = m_activityCardPoolMap.get_Item(_1);
-			string text = UIUtility.DateTimeToStringNoYear(iLBOperationalActivityBase._0024RIe());
-			string text2 = UIUtility.DateTimeToStringNoYear(iLBOperationalActivityBase._0024sIe());
-			string text3 = string.Format(StringTableId.StringTableId_SouShenCardPoolOpenTimeTip.GetString(), text + " - " + text2, configDataSouShenSelectCardPoolInfo.Name);
-			m_openTimeText.SetTextSafely(text3);
+			ILBOperationalActivityBase iLBOperationalActivityBase = m_activityCardPoolMap.get_Item(p1);
+			string text = UIUtility.DateTimeToStringNoYear(iLBOperationalActivityBase._0024Gke());
+			string text2 = UIUtility.DateTimeToStringNoYear(iLBOperationalActivityBase._0024hke());
+			string p2 = string.Format(StringTableId.StringTableId_SouShenCardPoolOpenTimeTip.GetString(), text + " - " + text2, configDataSouShenSelectCardPoolInfo.Name);
+			m_openTimeText.SetTextSafely(p2);
 		}
 		m_drawAniState.SetToUIStateExtra("Normal");
 		m_rightGroupState.SetToUIStateExtra("Show");
@@ -196,36 +196,36 @@ public class SouShenSelectCardUIController : UIControllerBase
 		m_currencyCtrl.Refresh();
 	}
 
-	public void ShowDrawAnim(Action _1)
+	public void ShowDrawAnim(Action p1)
 	{
-		m_drawAniState.SetToUIStateExtra("Show", _1: false, _1: true, (bool flag) =>
+		m_drawAniState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void UpdateActivityCardPool(List<ConfigDataSouShenSelectCardPoolInfo> _1)
+	private void UpdateActivityCardPool(List<ConfigDataSouShenSelectCardPoolInfo> p1)
 	{
-		HashSet<int> hashSet = new HashSet<int>(_1.Select((ConfigDataSouShenSelectCardPoolInfo configDataSouShenSelectCardPoolInfo) => configDataSouShenSelectCardPoolInfo.ID));
-		foreach (ILBOperationalActivityBase item in GameStaticVar.gamePlayer._0024TYD(OperationalActivityType.OperationalActivityType_SouShenSelectCard))
+		HashSet<int> hashSet = new HashSet<int>(p1.Select((ConfigDataSouShenSelectCardPoolInfo configDataSouShenSelectCardPoolInfo) => configDataSouShenSelectCardPoolInfo.ID));
+		foreach (ILBOperationalActivityBase item in GameStaticVar.gamePlayer._0024VZD(OperationalActivityType.OperationalActivityType_SouShenSelectCard))
 		{
-			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = item._0024QIe();
+			ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = item._0024Fke();
 			if (configDataOperationalActivityInfo != null && configDataOperationalActivityInfo.OperationalActivityParms.Count != 0 && hashSet.Contains(configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P1))
 			{
-				int p = configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P1;
-				m_activityCardPoolMap.set_Item(p, item);
+				int p2 = configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P1;
+				m_activityCardPoolMap.set_Item(p2, item);
 			}
 		}
 	}
 
-	private void OnDraw(int _1)
+	private void OnDraw(int p1)
 	{
 		if (ActionOnDrawCard != null)
 		{
-			ActionOnDrawCard(SelectedCardPoolId, _1);
+			ActionOnDrawCard(SelectedCardPoolId, p1);
 		}
 	}
 

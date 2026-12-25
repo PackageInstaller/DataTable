@@ -120,15 +120,15 @@ public sealed class QuickEnterUIController : UIControllerBase
 
 	public MultiDropViewCtrl m_riftMultiDropViewCtrl;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_signUIStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_signUIStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public UIProcess CreateMainBtnUIProcess(bool _1 = true)
+	public UIProcess CreateMainBtnUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -137,14 +137,14 @@ public sealed class QuickEnterUIController : UIControllerBase
 		m_campButton.SetActiveSafely(!CampMapTask.IsActive);
 		UpdateRedPoint();
 		UpdateAllMultiDropMarks();
-		if (SpecificMaterialUtility.HaveTimeLimitItemInBag(out var ) && !string.IsNullOrEmpty() &&  != SpecificMaterialUtility.TimeLimitStateGreen)
+		if (SpecificMaterialUtility.HaveTimeLimitItemInBag(out var p) && !string.IsNullOrEmpty(p) && p != SpecificMaterialUtility.TimeLimitStateGreen)
 		{
-			m_bagBtnState.SetActiveSafely(_1: true);
-			m_bagBtnState.SetToUIStateExtra();
+			m_bagBtnState.SetActiveSafely(p2: true);
+			m_bagBtnState.SetToUIStateExtra(p);
 		}
 		else
 		{
-			m_bagBtnState.SetActiveSafely(_1: false);
+			m_bagBtnState.SetActiveSafely(p2: false);
 		}
 		PeakArenaUtils.RefreshCountDownTagState(m_countDownTag);
 	}
@@ -163,7 +163,7 @@ public sealed class QuickEnterUIController : UIControllerBase
 			RedPointComponent[] array = componentsInChildren;
 			for (int i = 0; i < array.Length; i++)
 			{
-				array[i]._0024Fpb();
+				array[i]._0024nPb();
 			}
 		}
 		PlayerRedPointSettingComponent.RefreashSettingRedPoint();
@@ -182,16 +182,16 @@ public sealed class QuickEnterUIController : UIControllerBase
 
 	private void UpdateSouShenEntryRedPoint()
 	{
-		m_souShenButtonRedMark.SetActiveSafely(GameStaticVar.gamePlayer._0024BUD(GameFunctionType.GameFunctionType_SouShenEntry) && SouShenEntryUITask.HasRootRedPoint());
+		m_souShenButtonRedMark.SetActiveSafely(GameStaticVar.gamePlayer._0024DVD(GameFunctionType.GameFunctionType_SouShenEntry) && SouShenEntryUITask.HasRootRedPoint());
 	}
 
 	private void UpdateGuildRedPoint()
 	{
-		string text = Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_GUILDNEW);
-		m_dynamicRedPoint.SetActiveSafely(_1: true);
-		if (Singleton<RedPointSystem>.Instance._0024Ppb(text) > 0)
+		string p = Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_GUILDNEW);
+		m_dynamicRedPoint.SetActiveSafely(p2: true);
+		if (Singleton<RedPointSystem>.Instance._0024xPb(p) > 0)
 		{
-			m_dynamicRedPoint.SetActiveSafely(_1: false);
+			m_dynamicRedPoint.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -210,7 +210,7 @@ public sealed class QuickEnterUIController : UIControllerBase
 
 	private void UpdateOldWorldRedMark()
 	{
-		m_oldWorldRedMark.SetActiveSafely(Singleton<RedPointSystem>.Instance._0024qpb(RedPointSystem.E_UIList.E_MAIN_OLDWORLDCLASSIC) > 0);
+		m_oldWorldRedMark.SetActiveSafely(Singleton<RedPointSystem>.Instance._0024XPb(RedPointSystem.E_UIList.E_MAIN_OLDWORLDCLASSIC) > 0);
 	}
 
 	private void UpdateRiftMultiDropMark()

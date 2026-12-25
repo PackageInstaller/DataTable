@@ -34,23 +34,23 @@ public class BotGameRankRewardUICtrl : UIControllerBase
 		m_pool.CreatePools();
 	}
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
 	public void UpdateView()
 	{
-		BotGameGSEntryInfo entryInfo = GameStaticVar.gamePlayer._0024UkD();
+		BotGameGSEntryInfo entryInfo = GameStaticVar.gamePlayer._0024WlD();
 		if (entryInfo == null)
 		{
 			return;
 		}
-		List<KeyValuePair<int, ConfigDataBotGameRankRewardInfo>> list = (from keyValuePair in ConfigDataLoader.Instance.GetAllConfigDataBotGameRankRewardInfo()
-			where keyValuePair.Value.GroupID == entryInfo.Conf.BotDistributeGroupId
-			orderby keyValuePair.Key
-			select keyValuePair).ToList();
+		List<KeyValuePair<int, ConfigDataBotGameRankRewardInfo>> list = (from p1 in ConfigDataLoader.Instance.GetAllConfigDataBotGameRankRewardInfo()
+			where p1.Value.GroupID == entryInfo.Conf.BotDistributeGroupId
+			orderby p1.Key
+			select p1).ToList();
 		if (m_rewardInfos == null)
 		{
 			m_rewardInfos = new List<ConfigDataBotGameRankRewardInfo>(list.Count);
@@ -64,24 +64,24 @@ public class BotGameRankRewardUICtrl : UIControllerBase
 		m_scrollView.RefillCells();
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		BotGameRankRewardItemUICtrl botGameRankRewardItemUICtrl = GameObjectUtility.AddControllerToGameObject<BotGameRankRewardItemUICtrl>(_1);
+		BotGameRankRewardItemUICtrl botGameRankRewardItemUICtrl = GameObjectUtility.AddControllerToGameObject<BotGameRankRewardItemUICtrl>(p2);
 		botGameRankRewardItemUICtrl.Init();
 		botGameRankRewardItemUICtrl.RegisterItemNeedFillEvent(OnItemNeedFill);
 	}
 
-	private void OnItemNeedFill(UIControllerBase _1)
+	private void OnItemNeedFill(UIControllerBase p1)
 	{
-		BotGameRankRewardItemUICtrl botGameRankRewardItemUICtrl = _1 as BotGameRankRewardItemUICtrl;
+		BotGameRankRewardItemUICtrl botGameRankRewardItemUICtrl = p1 as BotGameRankRewardItemUICtrl;
 		if (!(botGameRankRewardItemUICtrl == null))
 		{
 			ScrollItemBaseUIController component = botGameRankRewardItemUICtrl.GetComponent<ScrollItemBaseUIController>();
 			if (!(component == null))
 			{
 				int itemIndex = component.ItemIndex;
-				ConfigDataBotGameRankRewardInfo configDataBotGameRankRewardInfo = m_rewardInfos.get_Item(itemIndex);
-				botGameRankRewardItemUICtrl.UpdateView(itemIndex, configDataBotGameRankRewardInfo);
+				ConfigDataBotGameRankRewardInfo p2 = m_rewardInfos.get_Item(itemIndex);
+				botGameRankRewardItemUICtrl.UpdateView(itemIndex, p2);
 			}
 		}
 	}

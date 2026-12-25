@@ -186,50 +186,50 @@ public class DesitnyUIMainPanelController : UIControllerBase
 	{
 		if (m_commonUIState != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", false, true);
-			UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_signFilterPanel, "Up", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", p3: false, p4: true);
+			UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_signFilterPanel, "Up", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo, uIPlayingEffectInfo2);
 		}
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: true);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
 	public UIProcess CreateHideUIProcess()
 	{
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: false);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
-	public void PlayHeroItemStatefx(GameObject _1, string _1)
+	public void PlayHeroItemStatefx(GameObject p1, string p2)
 	{
-		string heroItemStateFxPath = GetHeroItemStateFxPath(_1);
-		if (!string.IsNullOrEmpty(heroItemStateFxPath) && !AllocateFxFromPool(_1, _1))
+		string heroItemStateFxPath = GetHeroItemStateFxPath(p2);
+		if (!string.IsNullOrEmpty(heroItemStateFxPath) && !AllocateFxFromPool(p1, p2))
 		{
 			GameObject asset = AssetUtility.GetAsset<GameObject>(heroItemStateFxPath);
 			if (!(null == asset))
 			{
 				GameObject gameObject = GameObjectUtility.CloneGameObject(asset, null);
 				gameObject.name = gameObject.name.Replace("(Clone)", "");
-				m_fxPoolDic.set_Item(_1, new GameObjectPoolIns());
-				m_fxPoolDic.get_Item(_1).Setup(gameObject, base.gameObject);
-				AllocateFxFromPool(_1, _1);
+				m_fxPoolDic.set_Item(p2, new GameObjectPoolIns());
+				m_fxPoolDic.get_Item(p2).Setup(gameObject, base.gameObject);
+				AllocateFxFromPool(p1, p2);
 			}
 		}
 	}
 
-	private bool AllocateFxFromPool(GameObject _1, string _1)
+	private bool AllocateFxFromPool(GameObject p1, string p2)
 	{
-		if (m_fxPoolDic.ContainsKey(_1))
+		if (m_fxPoolDic.ContainsKey(p2))
 		{
-			GameObject gameObject = m_fxPoolDic.get_Item(_1).Allocate(out var _, _1);
+			GameObject gameObject = m_fxPoolDic.get_Item(p2).Allocate(out var _, p1);
 			gameObject.name = gameObject.name.Replace("(Clone)", "");
-			gameObject.transform.SetParent(_1.transform, worldPositionStays: false);
+			gameObject.transform.SetParent(p1.transform, worldPositionStays: false);
 			gameObject.gameObject.SetActive(value: true);
 			gameObject.gameObject.transform.localScale = Vector3.one;
 			gameObject.transform.localRotation = Quaternion.identity;
@@ -239,7 +239,7 @@ public class DesitnyUIMainPanelController : UIControllerBase
 		return false;
 	}
 
-	private string GetHeroItemStateFxPath(string _1)
+	private string GetHeroItemStateFxPath(string p1)
 	{
 		if (null == m_heroItemfxContainer)
 		{
@@ -247,7 +247,7 @@ public class DesitnyUIMainPanelController : UIControllerBase
 		}
 		foreach (PrefabResourceContainerBase.AssetCacheItem asset in m_heroItemfxContainer.AssetList)
 		{
-			if (asset.Name == _1)
+			if (asset.Name == p1)
 			{
 				return asset.AssetPath;
 			}
@@ -255,18 +255,18 @@ public class DesitnyUIMainPanelController : UIControllerBase
 		return string.Empty;
 	}
 
-	public void OnFilterClick(UIControllerBase _1)
+	public void OnFilterClick(UIControllerBase p1)
 	{
 	}
 
-	public void OnFilterCloseClick(UIControllerBase _1)
+	public void OnFilterCloseClick(UIControllerBase p1)
 	{
 	}
 
-	public void OnGetAll(UIControllerBase _1)
+	public void OnGetAll(UIControllerBase p1)
 	{
 		DestinyCharacterCollectionAllNetTask destinyCharacterCollectionAllNetTask = new DestinyCharacterCollectionAllNetTask();
-		destinyCharacterCollectionAllNetTask.EventOnGetAllCharacterCollectionRewardAck += (int num, List<BagItem> list) =>
+		destinyCharacterCollectionAllNetTask.EventOnGetAllCharacterCollectionRewardAck += (int num, List<BagItem> p2) =>
 		{
 			if (num == 0)
 			{
@@ -277,8 +277,8 @@ public class DesitnyUIMainPanelController : UIControllerBase
 						m_heroItemList.get_Item(i).TryUnLock();
 					}
 				}
-				m_btnAllGet.SetActiveSafely(_1: false);
-				ShowRewardUITask.StartUITask(list);
+				m_btnAllGet.SetActiveSafely(p2: false);
+				ShowRewardUITask.StartUITask(p2);
 			}
 			else
 			{
@@ -288,19 +288,19 @@ public class DesitnyUIMainPanelController : UIControllerBase
 		destinyCharacterCollectionAllNetTask.Start();
 	}
 
-	private void OnFilterToggleChange(UIControllerBase _1, bool _1)
+	private void OnFilterToggleChange(UIControllerBase p1, bool p2)
 	{
 	}
 
-	public void UpdateHeroList(int _1 = 0, ActorSign _1 = ActorSign.ActorSign_Unknow, bool _1 = true)
+	public void UpdateHeroList(int p1 = 0, ActorSign p2 = ActorSign.ActorSign_Unknow, bool p3 = true)
 	{
 		DesitnyUIHeroItemCtrl.bUnLocking = false;
-		if (_1 >= 0)
+		if (p1 >= 0)
 		{
-			CurrentGroup = _1;
+			CurrentGroup = p1;
 		}
-		m_chrSignFilter = _1;
-		m_chrSignFilterCtrl.ChangeStateToSign(m_chrSignFilter, _1);
+		m_chrSignFilter = p2;
+		m_chrSignFilterCtrl.ChangeStateToSign(m_chrSignFilter, p3);
 		ClearHeroList();
 		int num = 0;
 		foreach (KeyValuePair<int, ConfigDataCharacterFootprintAchievementInfo> item in ConfigDataLoader.Instance.GetAllConfigDataCharacterFootprintAchievementInfo())
@@ -311,7 +311,7 @@ public class DesitnyUIMainPanelController : UIControllerBase
 			}
 		}
 		int num2 = 0;
-		IEnumerable<BlackJack.ProjectU.Common.CharacterInfo> enumerable = PlayerContext.GamePlayer._0024SmD();
+		IEnumerable<BlackJack.ProjectU.Common.CharacterInfo> enumerable = PlayerContext.GamePlayer._0024UnD();
 		int num3 = 0;
 		int num4 = 0;
 		foreach (BlackJack.ProjectU.Common.CharacterInfo item2 in enumerable)
@@ -370,18 +370,18 @@ public class DesitnyUIMainPanelController : UIControllerBase
 				desitnyUIHeroItemCtrl.EventOnUnLock = OnUnLock;
 			}
 		}
-		int _2 = 0;
-		if (!PlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterStarGroup, out _2))
+		int p4 = 0;
+		if (!PlayerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_CharacterStarGroup, out p4))
 		{
-			m_txtValue.SetActiveSafely(_1: false);
-			m_goFetterIcon.SetActiveSafely(_1: false);
-			m_goFetterBG.SetActiveSafely(_1: false);
+			m_txtValue.SetActiveSafely(p2: false);
+			m_goFetterIcon.SetActiveSafely(p2: false);
+			m_goFetterBG.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			m_txtValue.SetActiveSafely(_1: true);
-			m_goFetterIcon.SetActiveSafely(_1: true);
-			m_goFetterBG.SetActiveSafely(_1: true);
+			m_txtValue.SetActiveSafely(p2: true);
+			m_goFetterIcon.SetActiveSafely(p2: true);
+			m_goFetterBG.SetActiveSafely(p2: true);
 			m_txtValue.text = $"{num2}/{num}";
 		}
 		m_btnAllGet.SetActiveSafely(num3 > 0);
@@ -391,12 +391,12 @@ public class DesitnyUIMainPanelController : UIControllerBase
 
 	public void OnUnLock()
 	{
-		m_btnAllGet.SetActiveSafely(_1: false);
+		m_btnAllGet.SetActiveSafely(p2: false);
 		for (int i = 0; i < m_heroItemList.Count; i++)
 		{
 			if (m_heroItemList.get_Item(i).CanOpen)
 			{
-				m_btnAllGet.SetActiveSafely(_1: true);
+				m_btnAllGet.SetActiveSafely(p2: true);
 				break;
 			}
 		}
@@ -454,7 +454,7 @@ public class DesitnyUIMainPanelController : UIControllerBase
 		}
 	}
 
-	public void ShowGroup(bool _1 = true)
+	public void ShowGroup(bool p1 = true)
 	{
 		float width = (m_contentItem.transform as RectTransform).rect.width;
 		float num = width * 0.5f;
@@ -480,7 +480,7 @@ public class DesitnyUIMainPanelController : UIControllerBase
 			}
 			m_scrollRect.ScaleTrans = m_contentItem2.transform;
 		}
-		if (_1)
+		if (p1)
 		{
 			m_scrollRect.TweenPlaying = true;
 			DOTween.To(() => m_scrollRect.horizontalNormalizedPosition, (float horizontalNormalizedPosition) =>
@@ -499,20 +499,20 @@ public class DesitnyUIMainPanelController : UIControllerBase
 		}
 	}
 
-	private void OnActorSignFilter(ActorSign _1)
+	private void OnActorSignFilter(ActorSign p1)
 	{
-		if (m_chrSignFilter != _1)
+		if (m_chrSignFilter != p1)
 		{
-			m_chrSignFilter = _1;
-			UpdateHeroList(CurrentGroup, m_chrSignFilter, _1: false);
+			m_chrSignFilter = p1;
+			UpdateHeroList(CurrentGroup, m_chrSignFilter, p3: false);
 		}
 	}
 
-	private void OnHeroItemRootClick(ButtonEx _1)
+	private void OnHeroItemRootClick(ButtonEx p1)
 	{
-		if (!(null == _1))
+		if (!(null == p1))
 		{
-			DesitnyUIHeroItemCtrl componentInChildren = _1.gameObject.GetComponentInChildren<DesitnyUIHeroItemCtrl>();
+			DesitnyUIHeroItemCtrl componentInChildren = p1.gameObject.GetComponentInChildren<DesitnyUIHeroItemCtrl>();
 			if (null != componentInChildren)
 			{
 				componentInChildren.OnClick();

@@ -17,10 +17,10 @@ public class JiuRuTowerSweepNetTask : NetWorkTaskBase
 
 	public List<BagItem> RewardList { get; set; }
 
-	public JiuRuTowerSweepNetTask(JiuruTowerType _1, int _1)
+	public JiuRuTowerSweepNetTask(JiuruTowerType p1, int p2)
 	{
-		m_towerType = _1;
-		m_materialIndex = _1;
+		m_towerType = p1;
+		m_materialIndex = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -40,13 +40,13 @@ public class JiuRuTowerSweepNetTask : NetWorkTaskBase
 		m_playerContext.EventOnJiuruTowerSweepAck -= OnJiuRuTowerSweepAck;
 	}
 
-	private void OnJiuRuTowerSweepAck(int _1, JiuruTowerSweepInterfaceInfo _1)
+	private void OnJiuRuTowerSweepAck(int p1, JiuruTowerSweepInterfaceInfo p2)
 	{
-		if (_1 != null)
+		if (p2 != null)
 		{
-			RewardList = _1.CompletedRewards;
+			RewardList = p2.CompletedRewards;
 		}
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

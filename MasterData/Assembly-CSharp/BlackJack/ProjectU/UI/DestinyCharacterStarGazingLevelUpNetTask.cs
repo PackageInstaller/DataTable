@@ -13,10 +13,10 @@ public class DestinyCharacterStarGazingLevelUpNetTask : NetWorkTaskBase
 
 	private int m_StepID;
 
-	public DestinyCharacterStarGazingLevelUpNetTask(int _1, int _1)
+	public DestinyCharacterStarGazingLevelUpNetTask(int p1, int p2)
 	{
-		m_ChrID = _1;
-		m_StepID = _1;
+		m_ChrID = p1;
+		m_StepID = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,16 +34,16 @@ public class DestinyCharacterStarGazingLevelUpNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnLevelUpAck(int _1, int _1, int _1)
+	private void OnLevelUpAck(int p1, int p2, int p3)
 	{
 		Stop();
-		if (_1 != 0)
+		if (p1 != 0)
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 		}
 		else if (EventOnGetStargazingLevelUpAck != null)
 		{
-			EventOnGetStargazingLevelUpAck(_1, _1, _1);
+			EventOnGetStargazingLevelUpAck(p1, p2, p3);
 		}
 	}
 

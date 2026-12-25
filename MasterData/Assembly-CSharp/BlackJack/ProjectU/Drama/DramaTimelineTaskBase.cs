@@ -10,13 +10,13 @@ public class DramaTimelineTaskBase
 
 	public ulong Id { get; private set; }
 
-	protected DramaTimelineTaskBase(ulong _1)
+	protected DramaTimelineTaskBase(ulong p1)
 	{
 		State = UnitState.Init;
-		Id = _1;
+		Id = p1;
 	}
 
-	public bool Start(Action _1 = null)
+	public bool Start(Action p1 = null)
 	{
 		if (State != UnitState.Init)
 		{
@@ -27,7 +27,7 @@ public class DramaTimelineTaskBase
 			return false;
 		}
 		State = UnitState.Running;
-		if (!OnStart(_1))
+		if (!OnStart(p1))
 		{
 			Stop();
 			return false;
@@ -35,7 +35,7 @@ public class DramaTimelineTaskBase
 		return true;
 	}
 
-	public bool ReStart(Action _1 = null)
+	public bool ReStart(Action p1 = null)
 	{
 		if (State != UnitState.Stopped)
 		{
@@ -47,7 +47,7 @@ public class DramaTimelineTaskBase
 			Stop();
 			return false;
 		}
-		return Start(_1);
+		return Start(p1);
 	}
 
 	public void Stop()
@@ -83,11 +83,11 @@ public class DramaTimelineTaskBase
 		return true;
 	}
 
-	public void Tick(float _1)
+	public void Tick(float p1)
 	{
 		if (State == UnitState.Running)
 		{
-			OnTick(_1 * m_timeRatio);
+			OnTick(p1 * m_timeRatio);
 		}
 	}
 
@@ -96,7 +96,7 @@ public class DramaTimelineTaskBase
 		return true;
 	}
 
-	protected virtual bool OnStart(Action _1)
+	protected virtual bool OnStart(Action p1)
 	{
 		return true;
 	}
@@ -119,7 +119,7 @@ public class DramaTimelineTaskBase
 	{
 	}
 
-	protected virtual void OnTick(float _1)
+	protected virtual void OnTick(float p1)
 	{
 	}
 }

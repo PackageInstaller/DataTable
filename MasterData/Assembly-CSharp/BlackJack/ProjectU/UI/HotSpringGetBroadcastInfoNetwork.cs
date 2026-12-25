@@ -33,9 +33,9 @@ public class HotSpringGetBroadcastInfoNetwork : NetWorkTaskBase
 		return false;
 	}
 
-	private void OnHotSpringGetBroadcastInfoAck(int _1)
+	private void OnHotSpringGetBroadcastInfoAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

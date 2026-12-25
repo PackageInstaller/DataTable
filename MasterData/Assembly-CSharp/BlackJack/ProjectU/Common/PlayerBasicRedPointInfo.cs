@@ -9,19 +9,19 @@ public class PlayerBasicRedPointInfo
 	public HashSet<int> RedPoints = new HashSet<int>();
 
 	[CompilerGenerated]
-	private bool _0024foA;
+	private bool _0024yoA;
 
 	public bool Inited
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024foA;
+			return _0024yoA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024foA = value;
+			_0024yoA = value;
 		}
 	}
 
@@ -29,28 +29,28 @@ public class PlayerBasicRedPointInfo
 	{
 	}
 
-	public PlayerBasicRedPointInfo(PlayerBasicRedPointInfo _1)
+	public PlayerBasicRedPointInfo(PlayerBasicRedPointInfo p1)
 	{
-		RedPoints = new HashSet<int>(_1.RedPoints);
-		Inited = _1.Inited;
+		RedPoints = new HashSet<int>(p1.RedPoints);
+		Inited = p1.Inited;
 	}
 
-	public bool _0024rkb()
+	public bool _0024xKb()
 	{
-		if (_0024Rkb())
+		if (_0024XKb())
 		{
 			return false;
 		}
 		return !RedPoints.Contains(1);
 	}
 
-	public bool _0024Rkb()
+	public bool _0024XKb()
 	{
 		return RedPoints.Contains(2);
 	}
 
-	public bool _0024skb(RedPointType _1)
+	public bool _0024yKb(RedPointType p1)
 	{
-		return RedPoints.Contains((int)_1);
+		return RedPoints.Contains((int)p1);
 	}
 }

@@ -4,9 +4,9 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleCompFightLingMaiGuanZhu
 {
-	int _0024oYC(BattleActorChar _1, ActorSkillBase _1, DamageInfo _1, bool _1);
+	int _0024pZC(BattleActorChar p1, ActorSkillBase p2, DamageInfo p3, bool p4);
 
-	int _0024OYC(BattleActorChar _1, ActorSkillBase _1, DamageInfo _1, bool _1, out List<int> _1);
+	int _0024PZC(BattleActorChar p1, ActorSkillBase p2, DamageInfo p3, bool p4, out List<int> p5);
 
-	int _0024mYC(BattleActorChar _1, ActorSkillBase _1, BattleGrid _1, BattleGrid _1, out List<int> _1);
+	int _0024nZC(BattleActorChar p1, ActorSkillBase p2, BattleGrid p3, BattleGrid p4, out List<int> p5);
 }

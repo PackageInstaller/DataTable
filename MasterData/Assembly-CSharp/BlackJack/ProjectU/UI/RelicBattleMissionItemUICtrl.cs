@@ -35,13 +35,13 @@ public class RelicBattleMissionItemUICtrl : UIControllerBase
 		m_clickButton.OnClick.AddListener(OnItemClick);
 	}
 
-	public void UpdateView(int _1, bool _1)
+	public void UpdateView(int p1, bool p2)
 	{
-		m_configId = _1;
-		ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(_1);
+		m_configId = p1;
+		ConfigDataBattleAchievementInfo configDataBattleAchievementInfo = ConfigDataLoader.Instance.GetConfigDataBattleAchievementInfo(p1);
 		m_nameText.SetTextSafely(configDataBattleAchievementInfo.Name);
 		m_descText.SetTextSafely(configDataBattleAchievementInfo.Desc);
-		m_completeGo.SetActiveSafely(_1);
+		m_completeGo.SetActiveSafely(p2);
 		ConfigDataRelicBattleAchieveEffectInfo configDataRelicBattleAchieveEffectInfo = ConfigDataLoader.Instance.GetConfigDataRelicBattleAchieveEffectInfo(configDataBattleAchievementInfo.ID);
 		if (configDataRelicBattleAchieveEffectInfo != null)
 		{

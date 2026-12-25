@@ -44,41 +44,41 @@ public class CrosswordRewardUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<CrosswordRewardItemUIController>(m_rewardItemObj);
 		m_rewardItemPool.Setup(m_rewardItemObj, m_rewardItemRoot);
-		m_rewardItemObj.SetActiveSafely(_1: false);
+		m_rewardItemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(ConfigDataProgressRewardInfo _1, int _1)
+	public void UpdatePanel(ConfigDataProgressRewardInfo p1, int p2)
 	{
 		m_rewardItemPool.Deactive();
-		for (int i = 0; i < _1.Progress.Count; i++)
+		for (int i = 0; i < p1.Progress.Count; i++)
 		{
-			int num = _1.Progress.get_Item(i);
-			int num2 = ((_1.Rewards.Count > i) ? _1.Rewards.get_Item(i) : 0);
-			bool _2 = false;
-			CrosswordRewardItemUIController crosswordRewardItemUIController = m_rewardItemPool.Allocate(out _2);
-			if (_2)
+			int p3 = p1.Progress.get_Item(i);
+			int p4 = ((p1.Rewards.Count > i) ? p1.Rewards.get_Item(i) : 0);
+			bool p5 = false;
+			CrosswordRewardItemUIController crosswordRewardItemUIController = m_rewardItemPool.Allocate(out p5);
+			if (p5)
 			{
 				crosswordRewardItemUIController.Init();
 				crosswordRewardItemUIController.EventOnItemClick += OnRewardItemClick;
 			}
-			crosswordRewardItemUIController.UpdateItem(i, _1.ID, num, num2);
+			crosswordRewardItemUIController.UpdateItem(i, p1.ID, p3, p4);
 		}
-		_1 = Mathf.Min(_1, _1.Progress.Count);
-		m_compLevelText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LevelTip), _1));
-		m_processSlider.value = (float)_1 * 1f / (float)_1.Progress.Count;
-		m_processText.SetTextSafely($"{_1}/{_1.Progress.Count}");
+		p2 = Mathf.Min(p2, p1.Progress.Count);
+		m_compLevelText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LevelTip), p2));
+		m_processSlider.value = (float)p2 * 1f / (float)p1.Progress.Count;
+		m_processText.SetTextSafely($"{p2}/{p1.Progress.Count}");
 	}
 
-	private void OnRewardItemClick(int _1, GameObject _1)
+	private void OnRewardItemClick(int p1, GameObject p2)
 	{
 		if (EventOnRewardItemClick != null)
 		{
-			EventOnRewardItemClick(_1, _1);
+			EventOnRewardItemClick(p1, p2);
 		}
 	}
 }

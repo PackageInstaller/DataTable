@@ -7,8 +7,8 @@ public sealed class WaitUITaskPipelineEndUIProcess : UITaskOpenUIProcessBase
 {
 	private bool m_isPipelineEnded;
 
-	public WaitUITaskPipelineEndUIProcess(Type _1, Action _1, ProcessExecMode _1)
-		: base(_1, _1, _1)
+	public WaitUITaskPipelineEndUIProcess(Type p1, Action p2, ProcessExecMode p3)
+		: base(p1, p2, p3)
 	{
 	}
 
@@ -17,56 +17,56 @@ public sealed class WaitUITaskPipelineEndUIProcess : UITaskOpenUIProcessBase
 		base.OnStart();
 		if (!IsValid())
 		{
-			CompletePipeline(_1: false);
+			CompletePipeline(p1: false);
 			return;
 		}
-		UITask  = FindTargetTask();
-		if (TryListenRunningPipeLine())
+		UITask p = FindTargetTask();
+		if (TryListenRunningPipeLine(p))
 		{
 			return;
 		}
-		if (UITaskOpenUIProcessBase.IsTargetRunning())
+		if (UITaskOpenUIProcessBase.IsTargetRunning(p))
 		{
-			CompletePipeline(_1: true);
+			CompletePipeline(p1: true);
 		}
-		else if (!TryStartTargetTask(out ) && !m_isPipelineEnded)
+		else if (!TryStartTargetTask(out p) && !m_isPipelineEnded)
 		{
-			CompletePipeline(_1: false);
+			CompletePipeline(p1: false);
 		}
 		else if (!m_isPipelineEnded)
 		{
-			if ( == null)
+			if (p == null)
 			{
-				CompletePipeline(_1: false);
+				CompletePipeline(p1: false);
 			}
-			else if (!TryListenRunningPipeLine())
+			else if (!TryListenRunningPipeLine(p))
 			{
-				CompletePipeline(_1: true);
+				CompletePipeline(p1: true);
 			}
 		}
 	}
 
-	private bool TryListenRunningPipeLine(UITask _1)
+	private bool TryListenRunningPipeLine(UITask p1)
 	{
-		if (_1 == null || !_1.IsCurrentPipeLineRunning())
+		if (p1 == null || !p1.IsCurrentPipeLineRunning())
 		{
 			return false;
 		}
-		UITaskOpenUIProcessBase.TryAppendPipeLineEndCallback(_1, OnPipelineEnd);
+		UITaskOpenUIProcessBase.TryAppendPipeLineEndCallback(p1, OnPipelineEnd);
 		return true;
 	}
 
-	private void OnPipelineEnd(bool _1)
+	private void OnPipelineEnd(bool p1)
 	{
-		CompletePipeline(_1);
+		CompletePipeline(p1);
 	}
 
-	private void CompletePipeline(bool _1)
+	private void CompletePipeline(bool p1)
 	{
 		if (!m_isPipelineEnded)
 		{
 			m_isPipelineEnded = true;
-			CompleteProcess(_1);
+			CompleteProcess(p1);
 		}
 	}
 }

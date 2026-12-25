@@ -61,12 +61,12 @@ public sealed class UnrealSeaAnniversaryNewFinishReq : IMessage<UnrealSeaAnniver
 	}
 
 	[DebuggerNonUserCode]
-	public UnrealSeaAnniversaryNewFinishReq(UnrealSeaAnniversaryNewFinishReq _1)
+	public UnrealSeaAnniversaryNewFinishReq(UnrealSeaAnniversaryNewFinishReq p1)
 		: this()
 	{
-		ActivityId_ = _1.ActivityId_;
-		NewsId_ = _1.NewsId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ActivityId_ = p1.ActivityId_;
+		NewsId_ = p1.NewsId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class UnrealSeaAnniversaryNewFinishReq : IMessage<UnrealSeaAnniver
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as UnrealSeaAnniversaryNewFinishReq);
+		return Equals(p1 as UnrealSeaAnniversaryNewFinishReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(UnrealSeaAnniversaryNewFinishReq _1)
+	public bool Equals(UnrealSeaAnniversaryNewFinishReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (NewsId != _1.NewsId)
+		if (NewsId != p1.NewsId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class UnrealSeaAnniversaryNewFinishReq : IMessage<UnrealSeaAnniver
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ActivityId);
 		}
 		if (NewsId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(NewsId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(NewsId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class UnrealSeaAnniversaryNewFinishReq : IMessage<UnrealSeaAnniver
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(UnrealSeaAnniversaryNewFinishReq _1)
+	public void MergeFrom(UnrealSeaAnniversaryNewFinishReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ActivityId != 0)
+			if (p1.ActivityId != 0)
 			{
-				ActivityId = _1.ActivityId;
+				ActivityId = p1.ActivityId;
 			}
-			if (_1.NewsId != 0)
+			if (p1.NewsId != 0)
 			{
-				NewsId = _1.NewsId;
+				NewsId = p1.NewsId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 24u:
-				NewsId = _1.ReadInt32();
+				NewsId = p1.ReadInt32();
 				break;
 			}
 		}

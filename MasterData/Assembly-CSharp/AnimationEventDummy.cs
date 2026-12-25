@@ -2,11 +2,11 @@ using UnityEngine;
 
 public class AnimationEventDummy : MonoBehaviour
 {
-	public void PlayStepSound(AnimationEvent _1)
+	public void PlayStepSound(AnimationEvent p1)
 	{
 	}
 
-	public void PlaySound(AnimationEvent _1)
+	public void PlaySound(AnimationEvent p1)
 	{
 	}
 }

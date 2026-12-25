@@ -5,11 +5,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class BattlePassDataSection : BattlePassDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		BattlePassDataSectionNtf battlePassDataSectionNtf = _1 as BattlePassDataSectionNtf;
-		_0024Kcb((ushort)battlePassDataSectionNtf.Version, (ushort)battlePassDataSectionNtf.Version);
+		BattlePassDataSectionNtf battlePassDataSectionNtf = p1 as BattlePassDataSectionNtf;
+		_0024PCb((ushort)battlePassDataSectionNtf.Version, (ushort)battlePassDataSectionNtf.Version);
 		m_currBattlePassId = battlePassDataSectionNtf.CurrBattlePassId;
 		m_battlePassLevel = battlePassDataSectionNtf.BattlePassLevel;
 		m_battlePassExp = battlePassDataSectionNtf.BattlePassExp;

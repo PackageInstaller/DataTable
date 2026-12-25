@@ -16,22 +16,22 @@ public class TeleportProcessClip : ActionProcessClip
 	protected override void OnStartClip()
 	{
 		ActionProcessTeleport actionProcessTeleport = m_actionProcess as ActionProcessTeleport;
-		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(actionProcessTeleport.m_owner._0024AFC());
+		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(actionProcessTeleport.m_owner._0024wgC());
 		if (sceneActor == null || isHandledBefore)
 		{
 			End();
 			return;
 		}
 		sceneActor.BattleActorInfo.RawLocation = actionProcessTeleport.m_destLocation;
-		sceneActor.BattleActorInfo._0024Ntb(sceneActor.BattleActorInfo.RawLocation);
+		sceneActor.BattleActorInfo._0024vTb(sceneActor.BattleActorInfo.RawLocation);
 		sceneActor.SetActorPosition(actionProcessTeleport.m_destLocation);
-		sceneActor.BattleActorInfo._0024YTb();
+		sceneActor.BattleActorInfo._0024gUb();
 		Singleton<BattleSceneEffectManager>.Instance.UpdateChainEffectById(sceneActor.ActorId);
 		sceneActor.SceneActorMaterialHandle.InFogState = (sceneActor.IsVisible ? SceneActorMaterialHandle.FogState.ImmediatelyOutFog : SceneActorMaterialHandle.FogState.ImmediatelyInFog);
 		if (sceneActor.IsVisible && actionProcessTeleport.m_cameraFocus)
 		{
-			float num = MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(actionProcessTeleport.m_destLocation, false);
-			DelayEnd(num);
+			float p = MonoSingleton<BattleSceneCameraManager>.Instance.SetCameraLookAtPos(actionProcessTeleport.m_destLocation, p2: false);
+			DelayEnd(p);
 		}
 		else
 		{

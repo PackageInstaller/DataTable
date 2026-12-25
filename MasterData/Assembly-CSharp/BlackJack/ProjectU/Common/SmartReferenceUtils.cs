@@ -7,185 +7,185 @@ public static class SmartReferenceUtils
 {
 	private class SmartRefDesc : IDisposable
 	{
-		private Type _0024myA;
+		private Type _0024JYA;
 
-		private int _0024MyA;
+		private int _0024kYA;
 
-		private List<ISmartRef> _0024nyA = new List<ISmartRef>();
+		private List<ISmartRef> _0024KYA = new List<ISmartRef>();
 
-		private List<byte> _0024NyA = new List<byte>();
+		private List<byte> _0024lYA = new List<byte>();
 
-		private Dictionary<int, int> _0024oyA = new Dictionary<int, int>();
+		private Dictionary<int, int> _0024LYA = new Dictionary<int, int>();
 
-		private int _0024OyA;
+		private int _0024mYA;
 
-		private const byte _0024pyA = 1;
+		private const byte _0024MYA = 1;
 
-		private const byte _0024PyA = 0;
+		private const byte _0024nYA = 0;
 
 		public int GrowGranularity
 		{
 			set
 			{
-				_0024MyA = value;
+				_0024kYA = value;
 			}
 		}
 
-		public SmartRefDesc(Type _1, int _1 = 64, int _1 = -1)
+		public SmartRefDesc(Type p1, int p2 = 64, int p3 = -1)
 		{
-			_0024myA = _1;
-			_0024MyA = _1;
-			if (_0024myA != null)
+			_0024JYA = p1;
+			_0024kYA = p3;
+			if (_0024JYA != null)
 			{
-				_0024cPb(_1);
+				_0024Jqb(p2);
 			}
 		}
 
-		private void _0024cPb(int _1)
+		private void _0024Jqb(int p1)
 		{
-			for (int i = 0; i < _1; i++)
+			for (int i = 0; i < p1; i++)
 			{
-				object obj = Activator.CreateInstance(_0024myA);
+				object obj = Activator.CreateInstance(_0024JYA);
 				if (obj != null && obj is ISmartRef)
 				{
-					int count = _0024nyA.Count;
-					_0024nyA.Add(obj as ISmartRef);
-					_0024NyA.Add(1);
-					_0024oyA.Add(obj.GetHashCode(), count);
+					int count = _0024KYA.Count;
+					_0024KYA.Add(obj as ISmartRef);
+					_0024lYA.Add(1);
+					_0024LYA.Add(obj.GetHashCode(), count);
 				}
 			}
 		}
 
-		public ISmartRef _0024CPb()
+		public ISmartRef _0024kqb()
 		{
 			ISmartRef smartRef = null;
 			do
 			{
-				if (_0024OyA < _0024NyA.Count)
+				if (_0024mYA < _0024lYA.Count)
 				{
-					if (_0024NyA.get_Item(_0024OyA) == 1)
+					if (_0024lYA.get_Item(_0024mYA) == 1)
 					{
-						_0024NyA.set_Item(_0024OyA, (byte)0);
-						smartRef = _0024nyA.get_Item(_0024OyA);
-						smartRef._0024hjd();
-						_0024OyA = (_0024OyA + 1) % _0024nyA.Count;
+						_0024lYA.set_Item(_0024mYA, (byte)0);
+						smartRef = _0024KYA.get_Item(_0024mYA);
+						smartRef._0024jkd();
+						_0024mYA = (_0024mYA + 1) % _0024KYA.Count;
 					}
 					else
 					{
-						for (int num = (_0024OyA + 1) % _0024nyA.Count; num != _0024OyA; num = (num + 1) % _0024nyA.Count)
+						for (int num = (_0024mYA + 1) % _0024KYA.Count; num != _0024mYA; num = (num + 1) % _0024KYA.Count)
 						{
-							if (_0024NyA.get_Item(num) == 1)
+							if (_0024lYA.get_Item(num) == 1)
 							{
-								_0024NyA.set_Item(num, (byte)0);
-								smartRef = _0024nyA.get_Item(num);
-								smartRef._0024hjd();
-								_0024OyA = (num + 1) % _0024nyA.Count;
+								_0024lYA.set_Item(num, (byte)0);
+								smartRef = _0024KYA.get_Item(num);
+								smartRef._0024jkd();
+								_0024mYA = (num + 1) % _0024KYA.Count;
 							}
 						}
 					}
 				}
-				if (smartRef == null && _0024MyA > 0)
+				if (smartRef == null && _0024kYA > 0)
 				{
-					_0024OyA = _0024nyA.Count;
-					_0024cPb(_0024MyA);
+					_0024mYA = _0024KYA.Count;
+					_0024Jqb(_0024kYA);
 				}
 			}
-			while (smartRef == null && _0024MyA > 0);
+			while (smartRef == null && _0024kYA > 0);
 			return smartRef;
 		}
 
-		public void _0024dPb(ISmartRef _1)
+		public void _0024Kqb(ISmartRef p1)
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				int hashCode = _1.GetHashCode();
-				if (_0024oyA.ContainsKey(hashCode))
+				int hashCode = p1.GetHashCode();
+				if (_0024LYA.ContainsKey(hashCode))
 				{
-					_0024NyA.set_Item(_0024oyA.get_Item(hashCode), (byte)1);
+					_0024lYA.set_Item(_0024LYA.get_Item(hashCode), (byte)1);
 				}
 			}
 		}
 
 		public void Dispose()
 		{
-			for (int i = 0; i < _0024nyA.Count; i++)
+			for (int i = 0; i < _0024KYA.Count; i++)
 			{
-				_0024nyA.get_Item(i).Dispose();
-				GC.SuppressFinalize(_0024nyA.get_Item(i));
+				_0024KYA.get_Item(i).Dispose();
+				GC.SuppressFinalize(_0024KYA.get_Item(i));
 			}
-			_0024nyA.Clear();
-			_0024NyA.Clear();
-			_0024oyA.Clear();
+			_0024KYA.Clear();
+			_0024lYA.Clear();
+			_0024LYA.Clear();
 		}
 	}
 
-	private const int _0024kyA = 64;
+	private const int _0024HYA = 64;
 
-	private static object _0024KyA = new object();
+	private static object _0024iYA = new object();
 
-	private static Dictionary<Type, SmartRefDesc> _0024lyA = new Dictionary<Type, SmartRefDesc>();
+	private static Dictionary<Type, SmartRefDesc> _0024IYA = new Dictionary<Type, SmartRefDesc>();
 
-	private static Dictionary<int, Type> _0024LyA = new Dictionary<int, Type>();
+	private static Dictionary<int, Type> _0024jYA = new Dictionary<int, Type>();
 
-	public static void _0024Wpb<T>(int _1, int _1 = 16) where T : ISmartRef
+	public static void _0024eqb<T>(int p1, int p2 = 16) where T : ISmartRef
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
 			Type typeFromHandle = typeof(T);
-			if (!_0024lyA.ContainsKey(typeFromHandle))
+			if (!_0024IYA.ContainsKey(typeFromHandle))
 			{
 				SmartRefDesc smartRefDesc = null;
-				smartRefDesc = new SmartRefDesc(typeFromHandle, _1, _1);
-				_0024lyA.Add(typeFromHandle, smartRefDesc);
+				smartRefDesc = new SmartRefDesc(typeFromHandle, p1, p2);
+				_0024IYA.Add(typeFromHandle, smartRefDesc);
 			}
 		}
 	}
 
-	public static void _0024xpb<T>(int _1, int _1 = 16) where T : ISmartRef
+	public static void _0024Eqb<T>(int p1, int p2 = 16) where T : ISmartRef
 	{
-		lock (_0024KyA)
+		lock (_0024iYA)
 		{
-			_0024Wpb<T>(_1, _1);
+			_0024eqb<T>(p1, p2);
 		}
 	}
 
-	public static void _0024Xpb<T>(int _1) where T : ISmartRef
+	public static void _0024fqb<T>(int p1) where T : ISmartRef
 	{
 		Type typeFromHandle = typeof(T);
 		SmartRefDesc value = null;
-		if (_0024lyA.TryGetValue(typeFromHandle, out value))
+		if (_0024IYA.TryGetValue(typeFromHandle, out value))
 		{
-			value.GrowGranularity = _1;
+			value.GrowGranularity = p1;
 		}
 	}
 
-	public static void _0024ypb<T>(int _1) where T : ISmartRef
+	public static void _0024Fqb<T>(int p1) where T : ISmartRef
 	{
-		lock (_0024KyA)
+		lock (_0024iYA)
 		{
-			_0024Xpb<T>(_1);
+			_0024fqb<T>(p1);
 		}
 	}
 
-	public static T _0024Ypb<T>() where T : ISmartRef
+	public static T _0024gqb<T>() where T : ISmartRef
 	{
 		Type typeFromHandle = typeof(T);
 		if (typeFromHandle != null)
 		{
 			SmartRefDesc value = null;
-			if (!_0024lyA.ContainsKey(typeFromHandle))
+			if (!_0024IYA.ContainsKey(typeFromHandle))
 			{
-				_0024Wpb<T>(64);
+				_0024eqb<T>(64);
 			}
-			if (_0024lyA.TryGetValue(typeFromHandle, out value))
+			if (_0024IYA.TryGetValue(typeFromHandle, out value))
 			{
-				ISmartRef smartRef = value._0024CPb();
+				ISmartRef smartRef = value._0024kqb();
 				if (smartRef != null)
 				{
 					int hashCode = smartRef.GetHashCode();
-					if (!_0024LyA.ContainsKey(hashCode))
+					if (!_0024jYA.ContainsKey(hashCode))
 					{
-						_0024LyA.Add(hashCode, typeFromHandle);
+						_0024jYA.Add(hashCode, typeFromHandle);
 					}
 				}
 				return (T)smartRef;
@@ -194,65 +194,65 @@ public static class SmartReferenceUtils
 		return default;
 	}
 
-	public static T _0024zpb<T>() where T : ISmartRef
+	public static T _0024Gqb<T>() where T : ISmartRef
 	{
-		lock (_0024KyA)
+		lock (_0024iYA)
 		{
-			return _0024Ypb<T>();
+			return _0024gqb<T>();
 		}
 	}
 
-	public static void _0024Zpb(ISmartRef _1)
+	public static void _0024hqb(ISmartRef p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			int hashCode = _1.GetHashCode();
+			int hashCode = p1.GetHashCode();
 			Type value = null;
-			if (_0024LyA.TryGetValue(hashCode, out value))
+			if (_0024jYA.TryGetValue(hashCode, out value))
 			{
-				_0024lyA.get_Item(value)._0024dPb(_1);
+				_0024IYA.get_Item(value)._0024Kqb(p1);
 			}
 		}
 	}
 
-	public static void _0024aPb(ISmartRef _1)
+	public static void _0024Hqb(ISmartRef p1)
 	{
-		lock (_0024KyA)
+		lock (_0024iYA)
 		{
-			_0024Zpb(_1);
+			_0024hqb(p1);
 		}
 	}
 
-	public static void _0024APb<T>() where T : ISmartRef
+	public static void _0024iqb<T>() where T : ISmartRef
 	{
 		Type typeFromHandle = typeof(T);
 		if (typeFromHandle != null)
 		{
 			SmartRefDesc value = null;
-			if (_0024lyA.TryGetValue(typeFromHandle, out value))
+			if (_0024IYA.TryGetValue(typeFromHandle, out value))
 			{
 				value.Dispose();
 				GC.SuppressFinalize(value);
-				_0024lyA.Remove(typeFromHandle);
+				_0024IYA.Remove(typeFromHandle);
 			}
 		}
 	}
 
-	public static void _0024bPb<T>() where T : ISmartRef
+	public static void _0024Iqb<T>() where T : ISmartRef
 	{
-		lock (_0024KyA)
+		lock (_0024iYA)
 		{
-			_0024APb<T>();
+			_0024iqb<T>();
 		}
 	}
 
-	public static void _0024BPb()
+	public static void _0024jqb()
 	{
-		foreach (KeyValuePair<Type, SmartRefDesc> item in _0024lyA)
+		foreach (KeyValuePair<Type, SmartRefDesc> item in _0024IYA)
 		{
 			item.Value.Dispose();
 			GC.SuppressFinalize(item.Value);
-			_0024lyA.Clear();
+			_0024IYA.Clear();
 		}
 	}
 }

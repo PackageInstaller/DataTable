@@ -20,21 +20,21 @@ public class FaBaoLingBaoReclaimItemUIController : UIControllerBase
 		m_commonIconCtrl = null;
 	}
 
-	public void Init(FaBaoSlotIconUIController _1)
+	public void Init(FaBaoSlotIconUIController p1)
 	{
-		m_commonIconCtrl = _1;
-		_1.Init();
-		_1.RegisterItemClickEvent(OnIconClick);
+		m_commonIconCtrl = p1;
+		p1.Init();
+		p1.RegisterItemClickEvent(OnIconClick);
 	}
 
-	public void Refresh(BagItem _1)
+	public void Refresh(BagItem p1)
 	{
-		m_bagItem = _1;
+		m_bagItem = p1;
 		if (m_commonIconCtrl != null)
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				m_commonIconCtrl.ShowItem(_1.m_itemId);
+				m_commonIconCtrl.ShowItem(p1.m_itemId);
 			}
 			else
 			{
@@ -43,11 +43,11 @@ public class FaBaoLingBaoReclaimItemUIController : UIControllerBase
 		}
 	}
 
-	private void OnIconClick(UIControllerBase _1)
+	private void OnIconClick(UIControllerBase p1)
 	{
 		if (m_bagItem != null)
 		{
-			FaBaoLingBaoTipUITask.StartTask(null, m_bagItem.m_itemId, _1.gameObject);
+			FaBaoLingBaoTipUITask.StartTask(null, m_bagItem.m_itemId, p1.gameObject);
 		}
 	}
 }

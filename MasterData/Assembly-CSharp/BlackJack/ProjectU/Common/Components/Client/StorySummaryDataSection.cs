@@ -15,14 +15,14 @@ public sealed class StorySummaryDataSection : StorySummaryDataSectionBase, IClie
 		m_entryInfoOfClient = new StorySummaryEntryOfClientInfo();
 	}
 
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		StorySummaryDataSectionNtf storySummaryDataSectionNtf = _1 as StorySummaryDataSectionNtf;
-		_0024Kcb((ushort)storySummaryDataSectionNtf.Version, (ushort)storySummaryDataSectionNtf.Version);
+		StorySummaryDataSectionNtf storySummaryDataSectionNtf = p1 as StorySummaryDataSectionNtf;
+		_0024PCb((ushort)storySummaryDataSectionNtf.Version, (ushort)storySummaryDataSectionNtf.Version);
 		foreach (ProStorySummaryItemOfClientInfo itemInfo in storySummaryDataSectionNtf.ItemInfos)
 		{
-			StorySummaryItemOfClientInfo storySummaryItemOfClientInfo = PBTransformer._0024IfB(itemInfo);
+			StorySummaryItemOfClientInfo storySummaryItemOfClientInfo = PBTransformer._0024qFB(itemInfo);
 			if (storySummaryItemOfClientInfo != null)
 			{
 				m_entryInfoOfClient.ItemInfos.set_Item(storySummaryItemOfClientInfo.ItemId, storySummaryItemOfClientInfo);

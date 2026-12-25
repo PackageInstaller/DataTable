@@ -43,15 +43,15 @@ public class GuildBattleMessageBoxUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GuildBattleMessageBoxUITask Show(int _1, string _1, Action _1, Action _1, Action<bool> _1)
+	public static GuildBattleMessageBoxUITask Show(int p1, string p2, Action p3, Action p4, Action<bool> p5)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(GuildBattleMessageBoxUITask).Name);
-		uIIntentCustom.SetParam("confirm", _1);
-		uIIntentCustom.SetParam("cancel", _1);
-		uIIntentCustom.SetParam("toggle", _1);
-		uIIntentCustom.SetParam("contentStr", _1);
-		uIIntentCustom.SetParam("id", _1);
-		GuildBattleMessageBoxUITask guildBattleMessageBoxUITask = UIManager.Instance.StartUITask(uIIntentCustom, true) as GuildBattleMessageBoxUITask;
+		uIIntentCustom.SetParam("confirm", p3);
+		uIIntentCustom.SetParam("cancel", p4);
+		uIIntentCustom.SetParam("toggle", p5);
+		uIIntentCustom.SetParam("contentStr", p2);
+		uIIntentCustom.SetParam("id", p1);
+		GuildBattleMessageBoxUITask guildBattleMessageBoxUITask = UIManager.Instance.StartUITask(uIIntentCustom, p2: true) as GuildBattleMessageBoxUITask;
 		if (guildBattleMessageBoxUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(GuildBattleMessageBoxUITask).Name);
@@ -59,35 +59,35 @@ public class GuildBattleMessageBoxUITask : UITask
 		return guildBattleMessageBoxUITask;
 	}
 
-	public GuildBattleMessageBoxUITask(string _1)
-		: base(_1)
+	public GuildBattleMessageBoxUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnStart(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnResume(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
 		m_okCallback = null;
 		m_cancelCallback = null;
 		m_content = string.Empty;
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_okCallback = uIIntentCustom.GetClassParam<Action>("confirm");
 			m_cancelCallback = uIIntentCustom.GetClassParam<Action>("cancel");
@@ -119,14 +119,14 @@ public class GuildBattleMessageBoxUITask : UITask
 		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true));
 		}
 		m_mainCtrl.RefreshView(m_levelId, m_content, flag);
 	}
 
-	private void OnCancelBtnClick(UIControllerBase _1)
+	private void OnCancelBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			if (m_cancelCallback != null)
@@ -136,9 +136,9 @@ public class GuildBattleMessageBoxUITask : UITask
 		});
 	}
 
-	private void OnOkBtnClick(UIControllerBase _1)
+	private void OnOkBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 			if (m_onToggleCallback != null)
@@ -152,11 +152,11 @@ public class GuildBattleMessageBoxUITask : UITask
 		});
 	}
 
-	private void OnToggleChanged(bool _1)
+	private void OnToggleChanged(bool p1)
 	{
 		if (m_onToggleCallback != null)
 		{
-			m_onToggleCallback(_1);
+			m_onToggleCallback(p1);
 		}
 	}
 }

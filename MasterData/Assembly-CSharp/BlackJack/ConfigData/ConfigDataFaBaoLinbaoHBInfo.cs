@@ -68,26 +68,26 @@ public sealed class ConfigDataFaBaoLinbaoHBInfo : IMessage<ConfigDataFaBaoLinbao
 	[DebuggerNonUserCode]
 	public RepeatedField<int> LinbaoIds => LinbaoIds_;
 
-	public ConfigDataFaBaoLinbaoInfo GetLinbaoInfoByLevel(int _1)
+	public ConfigDataFaBaoLinbaoInfo GetLinbaoInfoByLevel(int p1)
 	{
-		_1--;
-		if (_1 < 0 || _1 >= LinbaoList.Count)
+		p1--;
+		if (p1 < 0 || p1 >= LinbaoList.Count)
 		{
 			return null;
 		}
-		return LinbaoList.get_Item(_1);
+		return LinbaoList.get_Item(p1);
 	}
 
-	public bool HaveLinBaoIntheHandbook(int _1)
+	public bool HaveLinBaoIntheHandbook(int p1)
 	{
-		return GetLinbaoInfoById(_1) != null;
+		return GetLinbaoInfoById(p1) != null;
 	}
 
-	public ConfigDataFaBaoLinbaoInfo GetLinbaoInfoById(int _1)
+	public ConfigDataFaBaoLinbaoInfo GetLinbaoInfoById(int p1)
 	{
 		foreach (ConfigDataFaBaoLinbaoInfo linbao in LinbaoList)
 		{
-			if (linbao.ID == _1)
+			if (linbao.ID == p1)
 			{
 				return linbao;
 			}
@@ -106,13 +106,13 @@ public sealed class ConfigDataFaBaoLinbaoHBInfo : IMessage<ConfigDataFaBaoLinbao
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFaBaoLinbaoHBInfo(ConfigDataFaBaoLinbaoHBInfo _1)
+	public ConfigDataFaBaoLinbaoHBInfo(ConfigDataFaBaoLinbaoHBInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LinbaoType_ = _1.LinbaoType_;
-		LinbaoIds_ = _1.LinbaoIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LinbaoType_ = p1.LinbaoType_;
+		LinbaoIds_ = p1.LinbaoIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -122,35 +122,35 @@ public sealed class ConfigDataFaBaoLinbaoHBInfo : IMessage<ConfigDataFaBaoLinbao
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFaBaoLinbaoHBInfo);
+		return Equals(p1 as ConfigDataFaBaoLinbaoHBInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFaBaoLinbaoHBInfo _1)
+	public bool Equals(ConfigDataFaBaoLinbaoHBInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (LinbaoType != _1.LinbaoType)
+		if (LinbaoType != p1.LinbaoType)
 		{
 			return false;
 		}
-		if (!LinbaoIds_.Equals(_1.LinbaoIds_))
+		if (!LinbaoIds_.Equals(p1.LinbaoIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -180,22 +180,22 @@ public sealed class ConfigDataFaBaoLinbaoHBInfo : IMessage<ConfigDataFaBaoLinbao
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (LinbaoType != FaBaoLinbaoType.FaBaoLinbaoType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)LinbaoType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)LinbaoType);
 		}
-		LinbaoIds_.WriteTo(_1, _repeated_LinbaoIds_codec);
+		LinbaoIds_.WriteTo(p1, _repeated_LinbaoIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -220,24 +220,24 @@ public sealed class ConfigDataFaBaoLinbaoHBInfo : IMessage<ConfigDataFaBaoLinbao
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFaBaoLinbaoHBInfo _1)
+	public void MergeFrom(ConfigDataFaBaoLinbaoHBInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.LinbaoType != FaBaoLinbaoType.FaBaoLinbaoType_None)
+		if (p1.LinbaoType != FaBaoLinbaoType.FaBaoLinbaoType_None)
 		{
-			LinbaoType = _1.LinbaoType;
+			LinbaoType = p1.LinbaoType;
 		}
 		if (LinbaoIds_ == CommonFields.DefaultInts)
 		{
 			LinbaoIds_ = CommonFields.TempInts;
-			LinbaoIds_.Add(_1.LinbaoIds_);
+			LinbaoIds_.Add(p1.LinbaoIds_);
 			if (LinbaoIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -249,34 +249,34 @@ public sealed class ConfigDataFaBaoLinbaoHBInfo : IMessage<ConfigDataFaBaoLinbao
 		}
 		else
 		{
-			LinbaoIds_.Add(_1.LinbaoIds_);
+			LinbaoIds_.Add(p1.LinbaoIds_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				LinbaoType_ = (FaBaoLinbaoType)_1.ReadEnum();
+				LinbaoType_ = (FaBaoLinbaoType)p1.ReadEnum();
 				break;
 			case 32u:
 			case 34u:
 				if (LinbaoIds_ == CommonFields.DefaultInts)
 				{
 					LinbaoIds_ = CommonFields.TempInts;
-					LinbaoIds_.AddEntriesFrom(_1, _repeated_LinbaoIds_codec);
+					LinbaoIds_.AddEntriesFrom(p1, _repeated_LinbaoIds_codec);
 					if (LinbaoIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -288,7 +288,7 @@ public sealed class ConfigDataFaBaoLinbaoHBInfo : IMessage<ConfigDataFaBaoLinbao
 				}
 				else
 				{
-					LinbaoIds_.AddEntriesFrom(_1, _repeated_LinbaoIds_codec);
+					LinbaoIds_.AddEntriesFrom(p1, _repeated_LinbaoIds_codec);
 				}
 				break;
 			}

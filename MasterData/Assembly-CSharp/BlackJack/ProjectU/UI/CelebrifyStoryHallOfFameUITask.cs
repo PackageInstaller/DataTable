@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CelebrifyStoryHallOfFameUITask(string _1) : UITask(typeof(CelebrifyStoryHallOfFameUITask).Name)
+public class CelebrifyStoryHallOfFameUITask(string p1) : UITask(typeof(CelebrifyStoryHallOfFameUITask).Name)
 {
 	private CelebrifyStoryHallOfFameUICtrl m_mainCtrl;
 
@@ -47,10 +47,10 @@ public class CelebrifyStoryHallOfFameUITask(string _1) : UITask(typeof(Celebrify
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CelebrifyStoryHallOfFameUITask StartUITask(UIIntent _1)
+	public static CelebrifyStoryHallOfFameUITask StartUITask(UIIntent p1)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CelebrifyStoryHallOfFameUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable) is CelebrifyStoryHallOfFameUITask result))
+		UIIntentReturnable p2 = new UIIntentReturnable(p1, typeof(CelebrifyStoryHallOfFameUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p2) is CelebrifyStoryHallOfFameUITask result))
 		{
 			Debug.LogError("start CelebrifyStoryHallOfFameUITask error! ");
 			return null;
@@ -60,22 +60,22 @@ public class CelebrifyStoryHallOfFameUITask(string _1) : UITask(typeof(Celebrify
 
 	public static void StopUITask()
 	{
-		if (UIManager.Instance.FindUITaskWithName(typeof(CelebrifyStoryHallOfFameUITask).Name, _1: false) is CelebrifyStoryHallOfFameUITask celebrifyStoryHallOfFameUITask)
+		if (UIManager.Instance.FindUITaskWithName(typeof(CelebrifyStoryHallOfFameUITask).Name, p2: false) is CelebrifyStoryHallOfFameUITask celebrifyStoryHallOfFameUITask)
 		{
 			celebrifyStoryHallOfFameUITask.Stop();
 		}
 	}
 
-	private void InitDataFromUIIntent(UIIntent _1)
+	private void InitDataFromUIIntent(UIIntent p1)
 	{
-		_ = _1 is UIIntentCustom;
-		m_entryId = GameStaticVar.gamePlayer._0024KLD();
+		_ = p1 is UIIntentCustom;
+		m_entryId = GameStaticVar.gamePlayer._0024MMD();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -94,10 +94,10 @@ public class CelebrifyStoryHallOfFameUITask(string _1) : UITask(typeof(Celebrify
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitDataFromUIIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		InitDataFromUIIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnTick()
@@ -139,7 +139,7 @@ public class CelebrifyStoryHallOfFameUITask(string _1) : UITask(typeof(Celebrify
 			m_mainCtrl.EventOnBackRankClick += OnBackRankListBtnClick;
 			m_mainCtrl.EventOnRankListTypeBtnClick += OnRankListBtnClick;
 		}
-		m_entryId = GameStaticVar.gamePlayer._0024KLD();
+		m_entryId = GameStaticVar.gamePlayer._0024MMD();
 	}
 
 	protected override void UpdateView()
@@ -152,7 +152,7 @@ public class CelebrifyStoryHallOfFameUITask(string _1) : UITask(typeof(Celebrify
 		bool flag = m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine;
 		if (flag)
 		{
-			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateShowUIProcess(p1: true));
 		}
 		m_mainCtrl.UpdateView(m_playerInfo, m_rankListInfo, m_rankType, flag);
 	}
@@ -163,7 +163,7 @@ public class CelebrifyStoryHallOfFameUITask(string _1) : UITask(typeof(Celebrify
 
 	private void OnQuitBtnClick()
 	{
-		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateShowUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 		{
 			Stop();
 			ReturnPrevUITask();
@@ -176,27 +176,27 @@ public class CelebrifyStoryHallOfFameUITask(string _1) : UITask(typeof(Celebrify
 		UpdateView();
 	}
 
-	private void OnRankListBtnClick(CelebrifyStoryOriginPropType _1)
+	private void OnRankListBtnClick(CelebrifyStoryOriginPropType p1)
 	{
-		if (_1 > CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin)
+		if (p1 > CelebrifyStoryOriginPropType.CelebrifyStoryOriginPropType_SouMin)
 		{
-			m_rankType = _1;
-			int num = CelebrityStoryBattleCompletedInfo._0024kFb(m_entryId, (int)m_rankType);
-			RankingListHelper._0024Ykb(RankingListType.RankingListType_CelebrityStoryScore, num);
-			CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_CelebrityStoryScore, num, OnRankTaskReturn);
+			m_rankType = p1;
+			int p2 = CelebrityStoryBattleCompletedInfo._0024qgb(m_entryId, (int)m_rankType);
+			RankingListHelper._0024Elb(RankingListType.RankingListType_CelebrityStoryScore, p2);
+			CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_CelebrityStoryScore, p2, OnRankTaskReturn);
 		}
 	}
 
-	private void OnRankTaskReturn(bool _1)
+	private void OnRankTaskReturn(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			Debug.LogError("OnRankListBtnClick OnRankTaskReturn Error");
 			return;
 		}
-		int num = CelebrityStoryBattleCompletedInfo._0024kFb(m_entryId, (int)m_rankType);
-		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_CelebrityStoryScore, num);
-		m_playerInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+		int p2 = CelebrityStoryBattleCompletedInfo._0024qgb(m_entryId, (int)m_rankType);
+		string p3 = RankingListHelper._0024Elb(RankingListType.RankingListType_CelebrityStoryScore, p2);
+		m_playerInfo = GameStaticVar.gamePlayer._0024NaD(p3);
 		if (m_playerInfo == null || m_playerInfo.PlayerList == null || m_playerInfo.PlayerList.Count == 0)
 		{
 			Debug.LogWarning("m_playerInfo PlayerList Null");

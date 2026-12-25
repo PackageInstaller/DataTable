@@ -174,7 +174,7 @@ public sealed class ConfigDataMoziCoreUnit : IMessage<ConfigDataMoziCoreUnit>, I
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string UnlockMessageStrKey
@@ -189,7 +189,7 @@ public sealed class ConfigDataMoziCoreUnit : IMessage<ConfigDataMoziCoreUnit>, I
 		}
 	}
 
-	public string UnlockMessage => ConfigDataUtils._0024MGb(UnlockMessageStrKey);
+	public string UnlockMessage => ConfigDataUtils._0024Shb(UnlockMessageStrKey);
 
 	[DebuggerNonUserCode]
 	public string WarningInfoStrKey
@@ -204,7 +204,7 @@ public sealed class ConfigDataMoziCoreUnit : IMessage<ConfigDataMoziCoreUnit>, I
 		}
 	}
 
-	public string WarningInfo => ConfigDataUtils._0024MGb(WarningInfoStrKey);
+	public string WarningInfo => ConfigDataUtils._0024Shb(WarningInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public string CoreTipsInfoStrKey
@@ -219,7 +219,7 @@ public sealed class ConfigDataMoziCoreUnit : IMessage<ConfigDataMoziCoreUnit>, I
 		}
 	}
 
-	public string CoreTipsInfo => ConfigDataUtils._0024MGb(CoreTipsInfoStrKey);
+	public string CoreTipsInfo => ConfigDataUtils._0024Shb(CoreTipsInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public string CoreItemTipsInfoStrKey
@@ -234,7 +234,7 @@ public sealed class ConfigDataMoziCoreUnit : IMessage<ConfigDataMoziCoreUnit>, I
 		}
 	}
 
-	public string CoreItemTipsInfo => ConfigDataUtils._0024MGb(CoreItemTipsInfoStrKey);
+	public string CoreItemTipsInfo => ConfigDataUtils._0024Shb(CoreItemTipsInfoStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataMoziCoreUnit()
@@ -242,22 +242,22 @@ public sealed class ConfigDataMoziCoreUnit : IMessage<ConfigDataMoziCoreUnit>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMoziCoreUnit(ConfigDataMoziCoreUnit _1)
+	public ConfigDataMoziCoreUnit(ConfigDataMoziCoreUnit p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		InherentBufID_ = _1.InherentBufID_;
-		BossLevel_ = _1.BossLevel_;
-		BossSkillNum_ = _1.BossSkillNum_;
-		Icon_ = _1.Icon_;
-		SkillStage_ = _1.SkillStage_;
-		CoreQuality_ = _1.CoreQuality_;
-		NameStrKey_ = _1.NameStrKey_;
-		UnlockMessageStrKey_ = _1.UnlockMessageStrKey_;
-		WarningInfoStrKey_ = _1.WarningInfoStrKey_;
-		CoreTipsInfoStrKey_ = _1.CoreTipsInfoStrKey_;
-		CoreItemTipsInfoStrKey_ = _1.CoreItemTipsInfoStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		InherentBufID_ = p1.InherentBufID_;
+		BossLevel_ = p1.BossLevel_;
+		BossSkillNum_ = p1.BossSkillNum_;
+		Icon_ = p1.Icon_;
+		SkillStage_ = p1.SkillStage_;
+		CoreQuality_ = p1.CoreQuality_;
+		NameStrKey_ = p1.NameStrKey_;
+		UnlockMessageStrKey_ = p1.UnlockMessageStrKey_;
+		WarningInfoStrKey_ = p1.WarningInfoStrKey_;
+		CoreTipsInfoStrKey_ = p1.CoreTipsInfoStrKey_;
+		CoreItemTipsInfoStrKey_ = p1.CoreItemTipsInfoStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -267,71 +267,71 @@ public sealed class ConfigDataMoziCoreUnit : IMessage<ConfigDataMoziCoreUnit>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMoziCoreUnit);
+		return Equals(p1 as ConfigDataMoziCoreUnit);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMoziCoreUnit _1)
+	public bool Equals(ConfigDataMoziCoreUnit p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (InherentBufID != _1.InherentBufID)
+		if (InherentBufID != p1.InherentBufID)
 		{
 			return false;
 		}
-		if (BossLevel != _1.BossLevel)
+		if (BossLevel != p1.BossLevel)
 		{
 			return false;
 		}
-		if (BossSkillNum != _1.BossSkillNum)
+		if (BossSkillNum != p1.BossSkillNum)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (SkillStage != _1.SkillStage)
+		if (SkillStage != p1.SkillStage)
 		{
 			return false;
 		}
-		if (CoreQuality != _1.CoreQuality)
+		if (CoreQuality != p1.CoreQuality)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (UnlockMessageStrKey != _1.UnlockMessageStrKey)
+		if (UnlockMessageStrKey != p1.UnlockMessageStrKey)
 		{
 			return false;
 		}
-		if (WarningInfoStrKey != _1.WarningInfoStrKey)
+		if (WarningInfoStrKey != p1.WarningInfoStrKey)
 		{
 			return false;
 		}
-		if (CoreTipsInfoStrKey != _1.CoreTipsInfoStrKey)
+		if (CoreTipsInfoStrKey != p1.CoreTipsInfoStrKey)
 		{
 			return false;
 		}
-		if (CoreItemTipsInfoStrKey != _1.CoreItemTipsInfoStrKey)
+		if (CoreItemTipsInfoStrKey != p1.CoreItemTipsInfoStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -400,71 +400,71 @@ public sealed class ConfigDataMoziCoreUnit : IMessage<ConfigDataMoziCoreUnit>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (InherentBufID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(InherentBufID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(InherentBufID);
 		}
 		if (BossLevel != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(BossLevel);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(BossLevel);
 		}
 		if (BossSkillNum != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(BossSkillNum);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(BossSkillNum);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(50);
+			p1.WriteString(Icon);
 		}
 		if (SkillStage != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(SkillStage);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(SkillStage);
 		}
 		if (CoreQuality != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CoreQuality);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CoreQuality);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(74);
+			p1.WriteString(NameStrKey);
 		}
 		if (UnlockMessageStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(UnlockMessageStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(UnlockMessageStrKey);
 		}
 		if (WarningInfoStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(WarningInfoStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(WarningInfoStrKey);
 		}
 		if (CoreTipsInfoStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(CoreTipsInfoStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(CoreTipsInfoStrKey);
 		}
 		if (CoreItemTipsInfoStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(CoreItemTipsInfoStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(CoreItemTipsInfoStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -528,108 +528,108 @@ public sealed class ConfigDataMoziCoreUnit : IMessage<ConfigDataMoziCoreUnit>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMoziCoreUnit _1)
+	public void MergeFrom(ConfigDataMoziCoreUnit p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.InherentBufID != 0)
+			if (p1.InherentBufID != 0)
 			{
-				InherentBufID = _1.InherentBufID;
+				InherentBufID = p1.InherentBufID;
 			}
-			if (_1.BossLevel != 0)
+			if (p1.BossLevel != 0)
 			{
-				BossLevel = _1.BossLevel;
+				BossLevel = p1.BossLevel;
 			}
-			if (_1.BossSkillNum != 0)
+			if (p1.BossSkillNum != 0)
 			{
-				BossSkillNum = _1.BossSkillNum;
+				BossSkillNum = p1.BossSkillNum;
 			}
-			if (_1.Icon.Length != 0)
+			if (p1.Icon.Length != 0)
 			{
-				Icon = _1.Icon;
+				Icon = p1.Icon;
 			}
-			if (_1.SkillStage != 0)
+			if (p1.SkillStage != 0)
 			{
-				SkillStage = _1.SkillStage;
+				SkillStage = p1.SkillStage;
 			}
-			if (_1.CoreQuality != 0)
+			if (p1.CoreQuality != 0)
 			{
-				CoreQuality = _1.CoreQuality;
+				CoreQuality = p1.CoreQuality;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			if (_1.UnlockMessageStrKey.Length != 0)
+			if (p1.UnlockMessageStrKey.Length != 0)
 			{
-				UnlockMessageStrKey = _1.UnlockMessageStrKey;
+				UnlockMessageStrKey = p1.UnlockMessageStrKey;
 			}
-			if (_1.WarningInfoStrKey.Length != 0)
+			if (p1.WarningInfoStrKey.Length != 0)
 			{
-				WarningInfoStrKey = _1.WarningInfoStrKey;
+				WarningInfoStrKey = p1.WarningInfoStrKey;
 			}
-			if (_1.CoreTipsInfoStrKey.Length != 0)
+			if (p1.CoreTipsInfoStrKey.Length != 0)
 			{
-				CoreTipsInfoStrKey = _1.CoreTipsInfoStrKey;
+				CoreTipsInfoStrKey = p1.CoreTipsInfoStrKey;
 			}
-			if (_1.CoreItemTipsInfoStrKey.Length != 0)
+			if (p1.CoreItemTipsInfoStrKey.Length != 0)
 			{
-				CoreItemTipsInfoStrKey = _1.CoreItemTipsInfoStrKey;
+				CoreItemTipsInfoStrKey = p1.CoreItemTipsInfoStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				InherentBufID = _1.ReadInt32();
+				InherentBufID = p1.ReadInt32();
 				break;
 			case 32u:
-				BossLevel = _1.ReadInt32();
+				BossLevel = p1.ReadInt32();
 				break;
 			case 40u:
-				BossSkillNum = _1.ReadInt32();
+				BossSkillNum = p1.ReadInt32();
 				break;
 			case 50u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 56u:
-				SkillStage = _1.ReadInt32();
+				SkillStage = p1.ReadInt32();
 				break;
 			case 64u:
-				CoreQuality = _1.ReadInt32();
+				CoreQuality = p1.ReadInt32();
 				break;
 			case 74u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 82u:
-				UnlockMessageStrKey = string.Intern(_1.ReadString());
+				UnlockMessageStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				WarningInfoStrKey = string.Intern(_1.ReadString());
+				WarningInfoStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				CoreTipsInfoStrKey = string.Intern(_1.ReadString());
+				CoreTipsInfoStrKey = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				CoreItemTipsInfoStrKey = string.Intern(_1.ReadString());
+				CoreItemTipsInfoStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

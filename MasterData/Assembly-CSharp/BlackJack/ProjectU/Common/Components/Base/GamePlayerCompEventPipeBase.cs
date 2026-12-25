@@ -6,8 +6,8 @@ public class GamePlayerCompEventPipeBase : GamePlayerCompBase, IGamePlayerCompEv
 {
 	protected GameEventPipe m_pipe;
 
-	public GamePlayerCompEventPipeBase(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompEventPipeBase(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -22,32 +22,32 @@ public class GamePlayerCompEventPipeBase : GamePlayerCompBase, IGamePlayerCompEv
 		{
 			return false;
 		}
-		m_pipe = _0024WVd();
+		m_pipe = _0024YWd();
 		return true;
 	}
 
-	public override void _0024DUd(uint _1)
+	public override void _0024FVd(uint p1)
 	{
-		base._0024DUd(_1);
+		base._0024FVd(p1);
 	}
 
-	protected virtual GameEventPipe _0024WVd()
+	protected virtual GameEventPipe _0024YWd()
 	{
 		throw new NotImplementedException();
 	}
 
-	public void _0024PsD(IGameEventPipeListener _1)
+	public void _0024RtD(IGameEventPipeListener p1)
 	{
-		m_pipe._0024IHd(_1);
+		m_pipe._0024KId(p1);
 	}
 
-	public void _0024qsD(IGameEventPipeListener _1)
+	public void _0024stD(IGameEventPipeListener p1)
 	{
-		m_pipe._0024jHd(_1);
+		m_pipe._0024lId(p1);
 	}
 
-	public virtual void _0024QsD(GameEvent _1)
+	public virtual void _0024StD(GameEvent p1)
 	{
-		m_pipe._0024JHd(_1);
+		m_pipe._0024LId(p1);
 	}
 }

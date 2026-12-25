@@ -71,13 +71,13 @@ public sealed class ProGuildActivityDSInfo : IMessage<ProGuildActivityDSInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildActivityDSInfo(ProGuildActivityDSInfo _1)
+	public ProGuildActivityDSInfo(ProGuildActivityDSInfo p1)
 		: this()
 	{
-		ActivityInfos_ = _1.ActivityInfos_.Clone();
-		LastSuccessExpeditionLevelId_ = _1.LastSuccessExpeditionLevelId_;
-		Version_ = _1.Version_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ActivityInfos_ = p1.ActivityInfos_.Clone();
+		LastSuccessExpeditionLevelId_ = p1.LastSuccessExpeditionLevelId_;
+		Version_ = p1.Version_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -87,35 +87,35 @@ public sealed class ProGuildActivityDSInfo : IMessage<ProGuildActivityDSInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildActivityDSInfo);
+		return Equals(p1 as ProGuildActivityDSInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildActivityDSInfo _1)
+	public bool Equals(ProGuildActivityDSInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!ActivityInfos_.Equals(_1.ActivityInfos_))
+		if (!ActivityInfos_.Equals(p1.ActivityInfos_))
 		{
 			return false;
 		}
-		if (LastSuccessExpeditionLevelId != _1.LastSuccessExpeditionLevelId)
+		if (LastSuccessExpeditionLevelId != p1.LastSuccessExpeditionLevelId)
 		{
 			return false;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,22 +145,22 @@ public sealed class ProGuildActivityDSInfo : IMessage<ProGuildActivityDSInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		ActivityInfos_.WriteTo(_1, _repeated_ActivityInfos_codec);
+		ActivityInfos_.WriteTo(p1, _repeated_ActivityInfos_codec);
 		if (LastSuccessExpeditionLevelId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(LastSuccessExpeditionLevelId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(LastSuccessExpeditionLevelId);
 		}
 		if (Version != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Version);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Version);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -185,42 +185,42 @@ public sealed class ProGuildActivityDSInfo : IMessage<ProGuildActivityDSInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildActivityDSInfo _1)
+	public void MergeFrom(ProGuildActivityDSInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ActivityInfos_.Add(_1.ActivityInfos_);
-			if (_1.LastSuccessExpeditionLevelId != 0)
+			ActivityInfos_.Add(p1.ActivityInfos_);
+			if (p1.LastSuccessExpeditionLevelId != 0)
 			{
-				LastSuccessExpeditionLevelId = _1.LastSuccessExpeditionLevelId;
+				LastSuccessExpeditionLevelId = p1.LastSuccessExpeditionLevelId;
 			}
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				ActivityInfos_.AddEntriesFrom(_1, _repeated_ActivityInfos_codec);
+				ActivityInfos_.AddEntriesFrom(p1, _repeated_ActivityInfos_codec);
 				break;
 			case 16u:
-				LastSuccessExpeditionLevelId = _1.ReadInt32();
+				LastSuccessExpeditionLevelId = p1.ReadInt32();
 				break;
 			case 24u:
-				Version = _1.ReadInt32();
+				Version = p1.ReadInt32();
 				break;
 			}
 		}

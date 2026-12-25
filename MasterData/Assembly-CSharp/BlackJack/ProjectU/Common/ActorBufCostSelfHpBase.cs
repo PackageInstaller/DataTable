@@ -6,39 +6,39 @@ namespace BlackJack.ProjectU.Common;
 
 public abstract class ActorBufCostSelfHpBase : ActorBufTriggerable
 {
-	protected ActorBufCostSelfHpBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufCostSelfHpBase(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
 		if (m_confInfo.FuncParams.get_Item(0) == 0)
 		{
-			int num = (int)(long)Fix64.Floor(new Fix64(_0024aM()) * new Fix64(m_owner.GetCurrHp()) / Formula.Fix64_10000);
-			_0024Zm(num);
+			int p = (int)(long)Fix64.Floor(new Fix64(_0024aM()) * new Fix64(m_owner.GetCurrHp()) / Formula.Fix64_10000);
+			_0024Zm(p);
 		}
 		else if (m_confInfo.FuncParams.get_Item(0) == 1)
 		{
-			int num2 = (int)(long)Fix64.Floor(new Fix64(_0024aM()) * new Fix64(m_owner._0024zFC()) / Formula.Fix64_10000);
-			_0024Zm(num2);
+			int p2 = (int)(long)Fix64.Floor(new Fix64(_0024aM()) * new Fix64(m_owner._0024UGC()) / Formula.Fix64_10000);
+			_0024Zm(p2);
 		}
 	}
 
-	private void _0024Zm(int _1)
+	private void _0024Zm(int p1)
 	{
-		if (_1 > 0)
+		if (p1 > 0)
 		{
-			if (_1 >= m_owner.GetCurrHp())
+			if (p1 >= m_owner.GetCurrHp())
 			{
-				_1 = m_owner.GetCurrHp() - 1;
+				p1 = m_owner.GetCurrHp() - 1;
 			}
 			if (_0024AM())
 			{
-				m_owner._0024kgC()?.ActiveSkill?._0024HdA(_1);
+				m_owner._0024ghC()?.ActiveSkill?._0024MdA(p1);
 			}
-			((IBattleActorCompOwner)_0024al())._0024qsC()._0024Udd().ActionInitiatorBloodCost += _1;
-			ActorBufTriggerHelper._0024dU(m_owner, _1, DamageInfo.DamageType.Absolute, ActorSign.ActorSign_None, m_owner, null, m_owner, _1: true);
+			((IBattleActorCompOwner)_0024al())._0024OtC()._0024Wed().ActionInitiatorBloodCost += p1;
+			ActorBufTriggerHelper._0024EU(m_owner, p1, DamageInfo.DamageType.Absolute, ActorSign.ActorSign_None, m_owner, null, m_owner, p8: true);
 		}
 	}
 

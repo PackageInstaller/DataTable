@@ -15,7 +15,7 @@ public class GuildMembersDataSectionBase : GuildSelfDataSectionBase
 		m_applyUsers.Clear();
 	}
 
-	public override GuildDataSectionId _0024WdC()
+	public override GuildDataSectionId _0024ReC()
 	{
 		return GuildDataSectionId.MembersDS;
 	}

@@ -70,12 +70,12 @@ public class PeakArenaYunDianLuItemUIController : ScrollItemBaseUIController
 		}
 	}
 
-	public void UpdateItem(PeakArenaYunDianLuItemData _1)
+	public void UpdateItem(PeakArenaYunDianLuItemData p1)
 	{
-		m_itemData = _1;
+		m_itemData = p1;
 		if (m_itemData == null)
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
 		UpdateSeasonTitle();
@@ -92,8 +92,8 @@ public class PeakArenaYunDianLuItemUIController : ScrollItemBaseUIController
 
 	private void UpdateSeasonTitle()
 	{
-		string text = string.Format(StringTableId.StringTableId_PeakArenaSeasonNumber.GetString(), UIUtility.GetChineseNumbers(m_itemData.PlayOffSeasonNum));
-		m_titleText.SetTextSafely(text);
+		string p = string.Format(StringTableId.StringTableId_PeakArenaSeasonNumber.GetString(), UIUtility.GetChineseNumbers(m_itemData.PlayOffSeasonNum));
+		m_titleText.SetTextSafely(p);
 	}
 
 	private void UpdateChampion()
@@ -149,39 +149,39 @@ public class PeakArenaYunDianLuItemUIController : ScrollItemBaseUIController
 	{
 		if (m_itemData.SeasonSkin <= 0)
 		{
-			m_skinRoot.SetActiveSafely(_1: false);
+			m_skinRoot.SetActiveSafely(p2: false);
 			return;
 		}
 		ConfigDataCharacterSkinInfo configDataCharacterSkinInfo = ConfigDataLoader.Instance.GetConfigDataCharacterSkinInfo(m_itemData.SeasonSkin);
 		if (configDataCharacterSkinInfo == null)
 		{
-			m_skinRoot.SetActiveSafely(_1: false);
+			m_skinRoot.SetActiveSafely(p2: false);
 			return;
 		}
-		m_skinRoot.SetActiveSafely(_1: true);
-		m_skinHeadCtrl?.ShowItem(configDataCharacterSkinInfo, true, false);
+		m_skinRoot.SetActiveSafely(p2: true);
+		m_skinHeadCtrl?.ShowItem(configDataCharacterSkinInfo, p2: true, p3: false);
 	}
 
-	private void UpdateConsecutiveTag(int _1)
+	private void UpdateConsecutiveTag(int p1)
 	{
 		if (m_consecutiveTag == null)
 		{
 			return;
 		}
-		m_consecutiveTag.SetActiveSafely(_1: false);
-		if (_1 >= 2)
+		m_consecutiveTag.SetActiveSafely(p2: false);
+		if (p1 >= 2)
 		{
 			GameObjectUtility.DestroyChildren(m_consecutiveTag.gameObject);
-			GameObject asset = AssetUtility.GetAsset<GameObject>($"Assets/GameProject/RuntimeAssets/UI/UIPrefab/XiaZhuPrefab_ABS/ChampionTagPrefab/{_1}TimesChampion.prefab");
+			GameObject asset = AssetUtility.GetAsset<GameObject>($"Assets/GameProject/RuntimeAssets/UI/UIPrefab/XiaZhuPrefab_ABS/ChampionTagPrefab/{p1}TimesChampion.prefab");
 			if (!(asset == null))
 			{
-				m_consecutiveTag.SetActiveSafely(_1: true);
+				m_consecutiveTag.SetActiveSafely(p2: true);
 				GameObjectInstanteUtil.Instantiate(asset, m_consecutiveTag);
 			}
 		}
 	}
 
-	private void OnItemButtonClick(UIControllerBase _1)
+	private void OnItemButtonClick(UIControllerBase p1)
 	{
 		if (m_itemData != null && m_itemData.SeasonSkin > 0)
 		{
@@ -189,7 +189,7 @@ public class PeakArenaYunDianLuItemUIController : ScrollItemBaseUIController
 		}
 	}
 
-	private void OnChampionHeadClick(UIControllerBase _1)
+	private void OnChampionHeadClick(UIControllerBase p1)
 	{
 		PeakArenaChampionInfo validChampionInfo = GetValidChampionInfo();
 		if (validChampionInfo != null)

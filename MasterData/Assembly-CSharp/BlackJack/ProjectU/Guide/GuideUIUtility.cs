@@ -14,61 +14,61 @@ public static class GuideUIUtility
 
 	private static List<Transform> m_tempTransList2 = new List<Transform>();
 
-	public static void GetScreenMinMax(RectTransform _1, Camera _1, out Vector2 _1, out Vector2 _1)
+	public static void GetScreenMinMax(RectTransform p1, Camera p2, out Vector2 p3, out Vector2 p4)
 	{
-		_1.GetWorldCorners(m_corners);
-		_1 = new Vector2(float.MaxValue, float.MaxValue);
-		_1 = new Vector2(float.MinValue, float.MinValue);
+		p1.GetWorldCorners(m_corners);
+		p3 = new Vector2(float.MaxValue, float.MaxValue);
+		p4 = new Vector2(float.MinValue, float.MinValue);
 		for (int i = 0; i < m_corners.Length; i++)
 		{
-			Vector2 lhs = RectTransformUtility.WorldToScreenPoint(_1, m_corners[i]);
-			_1 = Vector2.Min(lhs, _1);
-			_1 = Vector2.Max(lhs, _1);
+			Vector2 lhs = RectTransformUtility.WorldToScreenPoint(p2, m_corners[i]);
+			p3 = Vector2.Min(lhs, p3);
+			p4 = Vector2.Max(lhs, p4);
 		}
 	}
 
-	public static void GetScreenMinMax(List<Vector3> _1, Camera _1, out Vector2 _1, out Vector2 _1)
+	public static void GetScreenMinMax(List<Vector3> p1, Camera p2, out Vector2 p3, out Vector2 p4)
 	{
-		_1 = new Vector2(float.MaxValue, float.MaxValue);
-		_1 = new Vector2(float.MinValue, float.MinValue);
-		for (int i = 0; i < _1.Count; i++)
+		p3 = new Vector2(float.MaxValue, float.MaxValue);
+		p4 = new Vector2(float.MinValue, float.MinValue);
+		for (int i = 0; i < p1.Count; i++)
 		{
-			Vector2 lhs = _1.WorldToScreenPointByScreenSize(_1.get_Item(i));
-			_1 = Vector2.Min(lhs, _1);
-			_1 = Vector2.Max(lhs, _1);
+			Vector2 lhs = p2.WorldToScreenPointByScreenSize(p1.get_Item(i));
+			p3 = Vector2.Min(lhs, p3);
+			p4 = Vector2.Max(lhs, p4);
 		}
 	}
 
-	public static void GetScreenMinMax(Bounds _1, Camera _1, out Vector2 _1, out Vector2 _1)
+	public static void GetScreenMinMax(Bounds p1, Camera p2, out Vector2 p3, out Vector2 p4)
 	{
 		m_vertexList.Clear();
-		AddBoundVertex(_1, true, true, true);
-		AddBoundVertex(_1, true, true, false);
-		AddBoundVertex(_1, true, false, true);
-		AddBoundVertex(_1, true, false, false);
-		AddBoundVertex(_1, false, true, true);
-		AddBoundVertex(_1, false, true, false);
-		AddBoundVertex(_1, false, false, true);
-		AddBoundVertex(_1, false, false, false);
-		GetScreenMinMax(m_vertexList, _1, out _1, out _1);
+		AddBoundVertex(p1, p2: true, p3: true, p4: true);
+		AddBoundVertex(p1, p2: true, p3: true, p4: false);
+		AddBoundVertex(p1, p2: true, p3: false, p4: true);
+		AddBoundVertex(p1, p2: true, p3: false, p4: false);
+		AddBoundVertex(p1, p2: false, p3: true, p4: true);
+		AddBoundVertex(p1, p2: false, p3: true, p4: false);
+		AddBoundVertex(p1, p2: false, p3: false, p4: true);
+		AddBoundVertex(p1, p2: false, p3: false, p4: false);
+		GetScreenMinMax(m_vertexList, p2, out p3, out p4);
 	}
 
-	public static Vector2 GetScreenRate(Vector2 _1)
+	public static Vector2 GetScreenRate(Vector2 p1)
 	{
-		return new Vector2(_1.x / (float)Screen.width, _1.y / (float)Screen.height);
+		return new Vector2(p1.x / (float)Screen.width, p1.y / (float)Screen.height);
 	}
 
-	private static void AddBoundVertex(Bounds _1, bool _1, bool _1, bool _1)
+	private static void AddBoundVertex(Bounds p1, bool p2, bool p3, bool p4)
 	{
-		float x = (_1 ? _1.min.x : _1.max.x);
-		float y = (_1 ? _1.min.y : _1.max.y);
-		float z = (_1 ? _1.min.z : _1.max.z);
+		float x = (p2 ? p1.min.x : p1.max.x);
+		float y = (p3 ? p1.min.y : p1.max.y);
+		float z = (p4 ? p1.min.z : p1.max.z);
 		m_vertexList.Add(new Vector3(x, y, z));
 	}
 
-	public static Transform GetHandlerChild(Transform _1)
+	public static Transform GetHandlerChild(Transform p1)
 	{
-		m_tempTransList.Add(_1);
+		m_tempTransList.Add(p1);
 		while (m_tempTransList.Count > 0)
 		{
 			for (int i = 0; i < m_tempTransList.Count; i++)

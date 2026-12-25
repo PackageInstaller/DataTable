@@ -11,9 +11,9 @@ public sealed class LostRewardRetrievalNetTask : NetWorkTaskBase
 
 	public List<BagItem> RewardItems { get; private set; }
 
-	public LostRewardRetrievalNetTask(bool _1)
+	public LostRewardRetrievalNetTask(bool p1)
 	{
-		m_isPay = _1;
+		m_isPay = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,10 +34,10 @@ public sealed class LostRewardRetrievalNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnCallBack(int _1, List<BagItem> _1)
+	private void OnCallBack(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		RewardItems = _1;
+		Result = p1;
+		RewardItems = p2;
 		Stop();
 	}
 

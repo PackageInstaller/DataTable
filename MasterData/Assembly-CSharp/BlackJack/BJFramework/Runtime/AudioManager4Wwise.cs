@@ -37,9 +37,9 @@ public class AudioManager4Wwise : IWwiseAudioManager, IAudioManager, ITickable
 		return Instance;
 	}
 
-	public void SetProvider(WwiseProvider _1)
+	public void SetProvider(WwiseProvider p1)
 	{
-		m_wwiseProvider = _1;
+		m_wwiseProvider = p1;
 	}
 
 	public WwiseProvider GetProvider()
@@ -63,19 +63,19 @@ public class AudioManager4Wwise : IWwiseAudioManager, IAudioManager, ITickable
 		m_wwiseProvider.UnInit();
 	}
 
-	public IEnumerator Start(Action<bool> _1, params object[] _1)
+	public IEnumerator Start(Action<bool> p1, params object[] p2)
 	{
 		yield return null;
 		m_wwiseProvider.Init();
-		_1?.Invoke(obj: true);
+		p1?.Invoke(obj: true);
 	}
 
-	public void SetVolumeToZero(bool _1, bool _1, bool _1, bool _1)
+	public void SetVolumeToZero(bool p1, bool p2, bool p3, bool p4)
 	{
-		SetMuteState(_1, _1, _1, _1);
+		SetMuteState(p1, p2, p3, p4);
 	}
 
-	public void SetMuteState(bool _1, bool _1, bool _1, bool _1)
+	public void SetMuteState(bool p1, bool p2, bool p3, bool p4)
 	{
 		if (WwiseAudioBusTypeMaps == null)
 		{
@@ -88,20 +88,20 @@ public class AudioManager4Wwise : IWwiseAudioManager, IAudioManager, ITickable
 				switch (wwiseAudioBusTypeMap.AudioType)
 				{
 				case "Sound":
-					PlaySound(string.Format(_1 ? "Mute{0}" : "Unmute{0}", wwiseAudioBusTypeMap.WwiseAudioBusName), (GameObject)null, 0, 0u, (Action)null);
+					PlaySound(string.Format(p2 ? "Mute{0}" : "Unmute{0}", wwiseAudioBusTypeMap.WwiseAudioBusName), (GameObject)null, 0, 0u, (Action)null);
 					break;
 				case "NpcSpeech":
-					PlaySound(string.Format(_1 ? "Mute{0}" : "Unmute{0}", wwiseAudioBusTypeMap.WwiseAudioBusName), (GameObject)null, 0, 0u, (Action)null);
+					PlaySound(string.Format(p4 ? "Mute{0}" : "Unmute{0}", wwiseAudioBusTypeMap.WwiseAudioBusName), (GameObject)null, 0, 0u, (Action)null);
 					break;
 				case "BGMusic":
-					PlaySound(string.Format(_1 ? "Mute{0}" : "Unmute{0}", wwiseAudioBusTypeMap.WwiseAudioBusName), (GameObject)null, 0, 0u, (Action)null);
+					PlaySound(string.Format(p1 ? "Mute{0}" : "Unmute{0}", wwiseAudioBusTypeMap.WwiseAudioBusName), (GameObject)null, 0, 0u, (Action)null);
 					break;
 				}
 			}
 		}
 	}
 
-	public void SetVolume(AudioType _1, float _1)
+	public void SetVolume(AudioType p1, float p2)
 	{
 		if (WwiseAudioBusTypeMaps == null)
 		{
@@ -109,18 +109,18 @@ public class AudioManager4Wwise : IWwiseAudioManager, IAudioManager, ITickable
 		}
 		foreach (AudioSettings.AudioBusTypeMap wwiseAudioBusTypeMap in WwiseAudioBusTypeMaps)
 		{
-			if (!string.IsNullOrEmpty(wwiseAudioBusTypeMap.WwiseAudioBusName) && ParseAudioType(wwiseAudioBusTypeMap.AudioType) == _1)
+			if (!string.IsNullOrEmpty(wwiseAudioBusTypeMap.WwiseAudioBusName) && ParseAudioType(wwiseAudioBusTypeMap.AudioType) == p1)
 			{
-				string text = $"RTPC_{wwiseAudioBusTypeMap.WwiseAudioBusName}Volume";
-				SetSoundParameter(text, _1);
+				string p3 = $"RTPC_{wwiseAudioBusTypeMap.WwiseAudioBusName}Volume";
+				SetSoundParameter(p3, p2);
 				break;
 			}
 		}
 	}
 
-	private AudioType ParseAudioType(string _1)
+	private AudioType ParseAudioType(string p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			"Sound" => AudioType.Sound, 
 			"NpcSpeech" => AudioType.NpcSpeech, 
@@ -130,28 +130,28 @@ public class AudioManager4Wwise : IWwiseAudioManager, IAudioManager, ITickable
 		};
 	}
 
-	public void PlayBackGroundMusic(string _1, bool _1 = true)
+	public void PlayBackGroundMusic(string p1, bool p2 = true)
 	{
-		m_wwiseProvider.PlayMusic(_1);
+		m_wwiseProvider.PlayMusic(p1);
 	}
 
-	public void PlaySpeech(string _1, float _1 = 1f, Action _1 = null)
+	public void PlaySpeech(string p1, float p2 = 1f, Action p3 = null)
 	{
-		m_wwiseProvider.PlayVoice(_1, null, _1);
+		m_wwiseProvider.PlayVoice(p1, null, p3);
 	}
 
-	public void PlayPlayerVoice(AudioClip _1, float _1 = 1f)
+	public void PlayPlayerVoice(AudioClip p1, float p2 = 1f)
 	{
 	}
 
-	public void PlaySound(string _1, object _1, PlaySoundOption _1, bool _1 = false, float _1 = 1f)
+	public void PlaySound(string p1, object p2, PlaySoundOption p3, bool p4 = false, float p5 = 1f)
 	{
-		m_wwiseProvider.PlaySound(_1, (GameObject)null, 0, 0u, (Action)null);
+		m_wwiseProvider.PlaySound(p1, (GameObject)null, 0, 0u, (Action)null);
 	}
 
-	public void StopAudio(AudioType _1, string _1 = "")
+	public void StopAudio(AudioType p1, string p2 = "")
 	{
-		m_wwiseProvider.StopAudio(_1, _1);
+		m_wwiseProvider.StopAudio(p1, p2);
 	}
 
 	public void StopAll()
@@ -159,87 +159,87 @@ public class AudioManager4Wwise : IWwiseAudioManager, IAudioManager, ITickable
 		m_wwiseProvider.StopAll();
 	}
 
-	public bool IsAudioPlaying(AudioType _1, string _1 = null)
+	public bool IsAudioPlaying(AudioType p1, string p2 = null)
 	{
-		return m_wwiseProvider.IsAudioPlaying(_1, _1);
+		return m_wwiseProvider.IsAudioPlaying(p1, p2);
 	}
 
-	public void SetSoundParameter(string _1, float _1, GameObject _1 = null)
+	public void SetSoundParameter(string p1, float p2, GameObject p3 = null)
 	{
-		m_wwiseProvider.SetRTPC(_1, _1, _1);
+		m_wwiseProvider.SetRTPC(p1, p2, p3);
 	}
 
 	public void ClearSpeechCache()
 	{
 	}
 
-	public void SetLocalization(string _1)
+	public void SetLocalization(string p1)
 	{
-		m_wwiseProvider.SetLocalization(_1);
+		m_wwiseProvider.SetLocalization(p1);
 	}
 
-	public void EnableAudioPlugin(bool _1)
+	public void EnableAudioPlugin(bool p1)
 	{
 	}
 
-	public uint PlaySound(string _1, GameObject _1 = null, int _1 = 0, uint _1 = 0u, Action _1 = null)
+	public uint PlaySound(string p1, GameObject p2 = null, int p3 = 0, uint p4 = 0u, Action p5 = null)
 	{
-		return m_wwiseProvider.PlaySound(_1, _1, _1, _1, _1);
+		return m_wwiseProvider.PlaySound(p1, p2, p3, p4, p5);
 	}
 
-	public uint PlaySound(string _1, GameObject _1 = null, int _1 = 0, uint _1 = 0u, AkCallbackManager.EventCallback _1 = null)
+	public uint PlaySound(string p1, GameObject p2 = null, int p3 = 0, uint p4 = 0u, AkCallbackManager.EventCallback p5 = null)
 	{
-		return m_wwiseProvider.PlaySound(_1, _1, _1, _1, _1);
+		return m_wwiseProvider.PlaySound(p1, p2, p3, p4, p5);
 	}
 
-	public bool ExecuteActionOnPlayingID(AkActionOnEventType _1, uint _1, int _1 = 0)
+	public bool ExecuteActionOnPlayingID(AkActionOnEventType p1, uint p2, int p3 = 0)
 	{
-		return m_wwiseProvider.ExecuteActionOnPlayingID(_1, _1, _1);
+		return m_wwiseProvider.ExecuteActionOnPlayingID(p1, p2, p3);
 	}
 
-	public float GetEventLength(string _1)
+	public float GetEventLength(string p1)
 	{
-		return m_wwiseProvider.GetEventLength(_1);
+		return m_wwiseProvider.GetEventLength(p1);
 	}
 
-	public void StopSound(string _1, GameObject _1 = null, int _1 = 0)
+	public void StopSound(string p1, GameObject p2 = null, int p3 = 0)
 	{
-		m_wwiseProvider.StopSound(_1, _1, _1);
+		m_wwiseProvider.StopSound(p2, p1, p3);
 	}
 
-	public void StopPlayingID(uint _1, int _1 = 0)
+	public void StopPlayingID(uint p1, int p2 = 0)
 	{
-		m_wwiseProvider.StopPlayingID(_1, _1);
+		m_wwiseProvider.StopPlayingID(p1, p2);
 	}
 
-	public uint PlayVoice(string _1, GameObject _1 = null, Action _1 = null, int _1 = 0)
+	public uint PlayVoice(string p1, GameObject p2 = null, Action p3 = null, int p4 = 0)
 	{
-		return m_wwiseProvider.PlayVoice(_1, _1, _1, _1);
+		return m_wwiseProvider.PlayVoice(p1, p2, p3, p4);
 	}
 
-	public uint PlayVoice(string _1, GameObject _1 = null, uint _1 = 0u, AkCallbackManager.EventCallback _1 = null, int _1 = 0)
+	public uint PlayVoice(string p1, GameObject p2 = null, uint p3 = 0u, AkCallbackManager.EventCallback p4 = null, int p5 = 0)
 	{
-		return m_wwiseProvider.PlayVoice(_1, _1, _1, _1, _1);
+		return m_wwiseProvider.PlayVoice(p1, p2, p3, p4, p5);
 	}
 
-	public bool SetSwitch(string _1, string _1, GameObject _1 = null)
+	public bool SetSwitch(string p1, string p2, GameObject p3 = null)
 	{
-		return m_wwiseProvider.SetSwitch(_1, _1, _1);
+		return m_wwiseProvider.SetSwitch(p1, p2, p3);
 	}
 
-	public bool SetState(string _1, string _1)
+	public bool SetState(string p1, string p2)
 	{
-		return m_wwiseProvider.SetState(_1, _1);
+		return m_wwiseProvider.SetState(p1, p2);
 	}
 
-	public uint PlayUISound(string _1, GameObject _1 = null)
+	public uint PlayUISound(string p1, GameObject p2 = null)
 	{
-		return m_wwiseProvider.PlayUISound(_1, _1);
+		return m_wwiseProvider.PlayUISound(p1, p2);
 	}
 
-	public void UpdateAudioListenerLocation(Vector3 _1, Quaternion _1)
+	public void UpdateAudioListenerLocation(Vector3 p1, Quaternion p2)
 	{
-		m_wwiseProvider.UpdateAudioListenerLocation(_1, _1);
+		m_wwiseProvider.UpdateAudioListenerLocation(p1, p2);
 	}
 
 	public void PlayBGMPlayListFromBeginning()
@@ -247,8 +247,8 @@ public class AudioManager4Wwise : IWwiseAudioManager, IAudioManager, ITickable
 		m_wwiseProvider.PlayBGMPlayListFromBeginning();
 	}
 
-	public bool SetGameObjectVolume(GameObject _1, float _1)
+	public bool SetGameObjectVolume(GameObject p1, float p2)
 	{
-		return m_wwiseProvider.SetGameObjectVolume(_1, _1);
+		return m_wwiseProvider.SetGameObjectVolume(p1, p2);
 	}
 }

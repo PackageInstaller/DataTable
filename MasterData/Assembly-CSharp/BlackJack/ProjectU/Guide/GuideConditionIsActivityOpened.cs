@@ -12,12 +12,12 @@ public class GuideConditionIsActivityOpened : GuideCondition
 	{
 		int param = GetParam<int>(0);
 		bool param2 = GetParam<bool>(1);
-		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(param);
+		ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(param);
 		if (iLBOperationalActivityBase == null)
 		{
 			return false;
 		}
 		DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-		return (currServerTime > iLBOperationalActivityBase._0024RIe() && currServerTime < iLBOperationalActivityBase._0024sIe()) == param2;
+		return (currServerTime > iLBOperationalActivityBase._0024Gke() && currServerTime < iLBOperationalActivityBase._0024hke()) == param2;
 	}
 }

@@ -11,16 +11,16 @@ public static class AudioPlayBgUtility
 		m_bgMusic.Clear();
 	}
 
-	public static void PlayBackGroundMusic(string _1)
+	public static void PlayBackGroundMusic(string p1)
 	{
-		AudioPlayUtility.PlayBackGroundMusic(_1);
-		if (!m_bgMusic.Contains(_1))
+		AudioPlayUtility.PlayBackGroundMusic(p1);
+		if (!m_bgMusic.Contains(p1))
 		{
-			m_bgMusic.Add(_1);
+			m_bgMusic.Add(p1);
 			return;
 		}
-		m_bgMusic.Remove(_1);
-		m_bgMusic.Add(_1);
+		m_bgMusic.Remove(p1);
+		m_bgMusic.Add(p1);
 	}
 
 	public static void PopBgMusic()

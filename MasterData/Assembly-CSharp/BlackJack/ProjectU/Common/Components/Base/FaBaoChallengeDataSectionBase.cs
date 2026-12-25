@@ -6,7 +6,7 @@ public abstract class FaBaoChallengeDataSectionBase : DataSection
 {
 	public List<FaBaoChallengeDifficultyInfo> DifficultyInfos = new List<FaBaoChallengeDifficultyInfo>();
 
-	public override DataSectionId _0024WpD()
+	public override DataSectionId _0024YqD()
 	{
 		return DataSectionId.DataSectionId_FaBaoChallenge;
 	}

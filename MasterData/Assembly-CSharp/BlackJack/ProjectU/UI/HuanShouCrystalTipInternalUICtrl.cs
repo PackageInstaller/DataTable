@@ -104,13 +104,13 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 
 	public event Action<SBSectHuanShouCrystalInstance> EventOnLockButtonClick;
 
-	public void UpdatePanel(SBSectHuanShouCrystalInstance _1, bool _1 = false)
+	public void UpdatePanel(SBSectHuanShouCrystalInstance p1, bool p2 = false)
 	{
-		m_crystalIns = _1;
-		ShowInternal(_1);
+		m_crystalIns = p1;
+		ShowInternal(p2);
 	}
 
-	public void SetButtonState(bool _1 = true, bool _1 = false, bool _1 = false, bool _1 = false)
+	public void SetButtonState(bool p1 = true, bool p2 = false, bool p3 = false, bool p4 = false)
 	{
 		bool flag = BattleStaticVar.mainBattle != null;
 		SetButtonFuncState(m_rongLianButton);
@@ -120,10 +120,10 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 		SetButtonFuncState(m_removeButton);
 		m_rongLianButton.SetActiveSafely(!flag);
 		m_levelUpButton.SetActiveSafely(!flag);
-		m_installButton.SetActiveSafely(_1);
-		m_coveredButton.SetActiveSafely(_1);
-		m_removeButton.SetActiveSafely(_1);
-		m_buttonGroup.SetActiveSafely(_1);
+		m_installButton.SetActiveSafely(p2);
+		m_coveredButton.SetActiveSafely(p3);
+		m_removeButton.SetActiveSafely(p4);
+		m_buttonGroup.SetActiveSafely(p1);
 	}
 
 	public void ClearEvent()
@@ -143,7 +143,7 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 		m_signItemDic.Clear();
 		foreach (GameObject child in m_signRoot.GetChildren())
 		{
-			child.SetActiveSafely(_1: false);
+			child.SetActiveSafely(p2: false);
 			if (num < m_signList.Count)
 			{
 				m_signItemDic.set_Item(m_signList.get_Item(num), child);
@@ -154,7 +154,7 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 		}
 		GameObjectUtility.AddControllerToGameObject<HuanShouCrystalipTermItemUICtrl>(m_termObj);
 		m_termPool.Setup(m_termObj, m_termRoot);
-		m_termObj.SetActiveSafely(_1: false);
+		m_termObj.SetActiveSafely(p2: false);
 		SetButtonClickListener("m_rongLianButton", OnRongLianButtonClick);
 		SetButtonClickListener("m_installButton", OnInstallButtonClick);
 		SetButtonClickListener("m_coveredButton", OnInstallButtonClick);
@@ -163,19 +163,19 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 		SetButtonClickListener("m_lockButton", OnLockButtonClick);
 	}
 
-	protected void ShowInternal(bool _1 = false)
+	protected void ShowInternal(bool p1 = false)
 	{
 		ShowBasicInfo();
 		ShowSignInfo();
-		ShowProp(_1);
+		ShowProp(p1);
 		ShowTerm();
 	}
 
 	private void ShowBasicInfo()
 	{
 		m_itemCtrl.ShowItem(m_crystalIns);
-		m_nameText.text = ConfigDataUtils._0024MGb(m_crystalIns._0024Fme().NameStrKey);
-		bool isLocked = m_crystalIns._0024lme().IsLocked;
+		m_nameText.text = ConfigDataUtils._0024Shb(m_crystalIns._0024Une().NameStrKey);
+		bool isLocked = m_crystalIns._0024aNe().IsLocked;
 		m_lockStateController.SetToUIStateExtra(isLocked ? "Lock" : "Unlock");
 	}
 
@@ -185,46 +185,46 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 		{
 			if (m_signItemDic.ContainsKey(sign))
 			{
-				int num = m_crystalIns._0024Ome(sign);
+				int num = m_crystalIns._0024DNe(sign);
 				Text componentInChildren = m_signItemDic.get_Item(sign).GetComponentInChildren<Text>();
 				if (componentInChildren != null && num > 0)
 				{
 					componentInChildren.text = num.ToString();
-					m_signItemDic.get_Item(sign).SetActiveSafely(_1: true);
+					m_signItemDic.get_Item(sign).SetActiveSafely(p2: true);
 				}
 				else
 				{
-					m_signItemDic.get_Item(sign).SetActiveSafely(_1: false);
+					m_signItemDic.get_Item(sign).SetActiveSafely(p2: false);
 				}
 			}
 		}
 	}
 
-	private void ShowProp(bool _1 = false)
+	private void ShowProp(bool p1 = false)
 	{
-		m_baseHpText.text = GetPropValue(m_crystalIns._0024Lme(), _1).ToString();
-		m_atText.text = GetPropValue(m_crystalIns._0024mme(), _1).ToString();
-		m_dfText.text = GetPropValue(m_crystalIns._0024Mme(), _1).ToString();
-		m_maText.text = GetPropValue(m_crystalIns._0024nme(), _1).ToString();
-		m_mdText.text = GetPropValue(m_crystalIns._0024Nme(), _1).ToString();
-		string propertyValueById = CharacterUtil.GetPropertyValueById(143, GetPropValue(m_crystalIns._0024ome(), _1));
+		m_baseHpText.text = GetPropValue(m_crystalIns._0024ANe(), p1).ToString();
+		m_atText.text = GetPropValue(m_crystalIns._0024bNe(), p1).ToString();
+		m_dfText.text = GetPropValue(m_crystalIns._0024BNe(), p1).ToString();
+		m_maText.text = GetPropValue(m_crystalIns._0024cNe(), p1).ToString();
+		m_mdText.text = GetPropValue(m_crystalIns._0024CNe(), p1).ToString();
+		string propertyValueById = CharacterUtil.GetPropertyValueById(143, GetPropValue(m_crystalIns._0024dNe(), p1));
 		m_crText.text = propertyValueById;
 	}
 
-	private int GetPropValue(Fix64 _1, bool _1)
+	private int GetPropValue(Fix64 p1, bool p2)
 	{
-		if (!_1)
+		if (!p2)
 		{
-			return (int)(long)_1;
+			return (int)(long)p1;
 		}
-		return (int)(long)(_1 + _1 * (Fix64)ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalMainBonus) / new Fix64(10000));
+		return (int)(long)(p1 + p1 * (Fix64)ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SBSectHuanShouCrystalMainBonus) / new Fix64(10000));
 	}
 
 	private void ShowTerm()
 	{
 		m_termPool.Deactive();
-		List<SBSectHuanShouCrystalTermInfo> list = new List<SBSectHuanShouCrystalTermInfo>(m_crystalIns._0024Jme());
-		m_crystalIns._0024Jme();
+		List<SBSectHuanShouCrystalTermInfo> list = new List<SBSectHuanShouCrystalTermInfo>(m_crystalIns._0024Yne());
+		m_crystalIns._0024Yne();
 		int num = ConfigDataLoader.Instance.GetAllConfigDataSBSectHuanShouCrystalEvolutionCommonInfo().Count + 1;
 		for (int i = list.Count; i < num; i++)
 		{
@@ -232,13 +232,13 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 		}
 		for (int j = 0; j < list.Count; j++)
 		{
-			bool  = false;
-			m_termPool.Allocate(out ).ShowItem(j, list.get_Item(j), m_crystalIns);
+			bool p = false;
+			m_termPool.Allocate(out p).ShowItem(j, list.get_Item(j), m_crystalIns);
 		}
 		m_termContent.anchoredPosition = Vector2.zero;
 	}
 
-	private void OnRongLianButtonClick(UIControllerBase _1)
+	private void OnRongLianButtonClick(UIControllerBase p1)
 	{
 		if (EventOnRongLianButtonClick != null)
 		{
@@ -246,7 +246,7 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnLevelUpButtonClick(UIControllerBase _1)
+	private void OnLevelUpButtonClick(UIControllerBase p1)
 	{
 		if (EventOnLevelUpButtonClick != null)
 		{
@@ -254,7 +254,7 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnInstallButtonClick(UIControllerBase _1)
+	private void OnInstallButtonClick(UIControllerBase p1)
 	{
 		if (EventOnInstallButtonClick != null)
 		{
@@ -262,7 +262,7 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnRemoveButtonClick(UIControllerBase _1)
+	private void OnRemoveButtonClick(UIControllerBase p1)
 	{
 		if (EventOnRemoveButtonClick != null)
 		{
@@ -270,7 +270,7 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnLockButtonClick(UIControllerBase _1)
+	private void OnLockButtonClick(UIControllerBase p1)
 	{
 		if (EventOnLockButtonClick != null)
 		{
@@ -278,9 +278,9 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 		}
 	}
 
-	private void SetButtonFuncState(ButtonEx _1)
+	private void SetButtonFuncState(ButtonEx p1)
 	{
-		CommonUIStateController component = _1.gameObject.GetComponent<CommonUIStateController>();
+		CommonUIStateController component = p1.gameObject.GetComponent<CommonUIStateController>();
 		if (component != null)
 		{
 			component.SetToUIStateExtra(SBSectHomeUIUtil.IsOnSeason() ? "Normal" : "Grey");
@@ -289,6 +289,6 @@ public class HuanShouCrystalTipInternalUICtrl : UIControllerBase
 
 	public ConfigDataSBSectHuanShouCrystalInfo GetConfig()
 	{
-		return m_crystalIns._0024Fme();
+		return m_crystalIns._0024Une();
 	}
 }

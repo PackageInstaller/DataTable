@@ -1,0 +1,8 @@
+namespace gcloud_voice;
+
+public enum GCloudVoiceDeviceState
+{
+	AUDIO_DEVICE_UNCONNECTED,
+	AUDIO_DEVICE_WIREDHEADSET_CONNECTED,
+	AUDIO_DEVICE_BULETOOTH_CONNECTED
+}

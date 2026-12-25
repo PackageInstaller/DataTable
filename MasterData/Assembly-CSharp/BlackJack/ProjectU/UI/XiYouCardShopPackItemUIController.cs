@@ -38,22 +38,22 @@ public class XiYouCardShopPackItemUIController : UIControllerBase
 
 	public int Count { get; private set; }
 
-	public void UpdateView(ConfigDataXiyouCardPackInfo _1, int _1, bool _1)
+	public void UpdateView(ConfigDataXiyouCardPackInfo p1, int p2, bool p3)
 	{
-		PackInfo = _1;
-		Count = _1;
-		m_countText.SetTextSafely(_1);
-		m_priceGroup.SetActiveSafely(_1);
-		m_priceText.SetTextSafely(_1.PackShopCoinCount);
-		m_nameText.SetTextSafely(_1.Name);
-		m_iconImage.SetSpriteSafely(_1.IconRes);
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
+		PackInfo = p1;
+		Count = p2;
+		m_countText.SetTextSafely(p2);
+		m_priceGroup.SetActiveSafely(p3);
+		m_priceText.SetTextSafely(p1.PackShopCoinCount);
+		m_nameText.SetTextSafely(p1.Name);
+		m_iconImage.SetSpriteSafely(p1.IconRes);
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024nbe();
 		bool flag = xiyouGameInfo != null && xiyouGameInfo.CardShopInfo != null && xiyouGameInfo.CardShopInfo.PackCoinCount > 0;
 		m_priceText.SetColorSafely(flag ? Color.white : Color.red);
 	}
 
-	public void SetSelected(bool _1, bool _1)
+	public void SetSelected(bool p1, bool p2)
 	{
-		m_selectStateCtrl.SetToUIStateExtra(_1 ? "Select" : "UnSelect", _1);
+		m_selectStateCtrl.SetToUIStateExtra(p1 ? "Select" : "UnSelect", p2);
 	}
 }

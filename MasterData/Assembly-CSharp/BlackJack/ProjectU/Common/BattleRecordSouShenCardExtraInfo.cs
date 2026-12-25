@@ -21,26 +21,26 @@ public class BattleRecordSouShenCardExtraInfo : BattleRecordExtraInfo
 	public class SouShenCardTurnRecord
 	{
 		[CompilerGenerated]
-		private int _0024Qz;
+		private int _0024IZ;
 
 		public List<int> GetCards = new List<int>();
 
 		public List<int> PlayCards = new List<int>();
 
 		[CompilerGenerated]
-		private int _0024rz;
+		private int _0024jZ;
 
 		public int Turn
 		{
 			[CompilerGenerated]
 			get
 			{
-				return _0024Qz;
+				return _0024IZ;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024Qz = value;
+				_0024IZ = value;
 			}
 		}
 
@@ -49,28 +49,28 @@ public class BattleRecordSouShenCardExtraInfo : BattleRecordExtraInfo
 			[CompilerGenerated]
 			get
 			{
-				return _0024rz;
+				return _0024jZ;
 			}
 			[CompilerGenerated]
 			set
 			{
-				_0024rz = value;
+				_0024jZ = value;
 			}
 		}
 	}
 
 	public List<SouShenCardRecord> m_playerCardRecords = new List<SouShenCardRecord>();
 
-	public override int _0024Ehd()
+	public override int _0024Gid()
 	{
 		return 3;
 	}
 
-	public SouShenCardRecord _0024jEb(ControllerId _1)
+	public SouShenCardRecord _0024pfb(ControllerId p1)
 	{
 		foreach (SouShenCardRecord playerCardRecord in m_playerCardRecords)
 		{
-			if (playerCardRecord != null && playerCardRecord.ControllerId == _1)
+			if (playerCardRecord != null && playerCardRecord.ControllerId == p1)
 			{
 				return playerCardRecord;
 			}

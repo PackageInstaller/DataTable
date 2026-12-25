@@ -168,22 +168,22 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXiyouGameInfo(ConfigDataXiyouGameInfo _1)
+	public ConfigDataXiyouGameInfo(ConfigDataXiyouGameInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		InitMonsterRefinerIdList_ = _1.InitMonsterRefinerIdList_.Clone();
-		AllMonsterRefinerIdList_ = _1.AllMonsterRefinerIdList_.Clone();
-		InitRelicIdList_ = _1.InitRelicIdList_.Clone();
-		AllRelicIdList_ = _1.AllRelicIdList_.Clone();
-		WayPointLevelCount_ = _1.WayPointLevelCount_;
-		CanBuyPackIdList_ = _1.CanBuyPackIdList_.Clone();
-		DifficultyEffectInfoList_ = _1.DifficultyEffectInfoList_.Clone();
-		MissionList_ = _1.MissionList_.Clone();
-		CompleteFacultyPoint_ = _1.CompleteFacultyPoint_.Clone();
-		CutInVideoID_ = _1.CutInVideoID_;
-		CanCustomizeCardCount_ = _1.CanCustomizeCardCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		InitMonsterRefinerIdList_ = p1.InitMonsterRefinerIdList_.Clone();
+		AllMonsterRefinerIdList_ = p1.AllMonsterRefinerIdList_.Clone();
+		InitRelicIdList_ = p1.InitRelicIdList_.Clone();
+		AllRelicIdList_ = p1.AllRelicIdList_.Clone();
+		WayPointLevelCount_ = p1.WayPointLevelCount_;
+		CanBuyPackIdList_ = p1.CanBuyPackIdList_.Clone();
+		DifficultyEffectInfoList_ = p1.DifficultyEffectInfoList_.Clone();
+		MissionList_ = p1.MissionList_.Clone();
+		CompleteFacultyPoint_ = p1.CompleteFacultyPoint_.Clone();
+		CutInVideoID_ = p1.CutInVideoID_;
+		CanCustomizeCardCount_ = p1.CanCustomizeCardCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -193,71 +193,71 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXiyouGameInfo);
+		return Equals(p1 as ConfigDataXiyouGameInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXiyouGameInfo _1)
+	public bool Equals(ConfigDataXiyouGameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!InitMonsterRefinerIdList_.Equals(_1.InitMonsterRefinerIdList_))
+		if (!InitMonsterRefinerIdList_.Equals(p1.InitMonsterRefinerIdList_))
 		{
 			return false;
 		}
-		if (!AllMonsterRefinerIdList_.Equals(_1.AllMonsterRefinerIdList_))
+		if (!AllMonsterRefinerIdList_.Equals(p1.AllMonsterRefinerIdList_))
 		{
 			return false;
 		}
-		if (!InitRelicIdList_.Equals(_1.InitRelicIdList_))
+		if (!InitRelicIdList_.Equals(p1.InitRelicIdList_))
 		{
 			return false;
 		}
-		if (!AllRelicIdList_.Equals(_1.AllRelicIdList_))
+		if (!AllRelicIdList_.Equals(p1.AllRelicIdList_))
 		{
 			return false;
 		}
-		if (WayPointLevelCount != _1.WayPointLevelCount)
+		if (WayPointLevelCount != p1.WayPointLevelCount)
 		{
 			return false;
 		}
-		if (!CanBuyPackIdList_.Equals(_1.CanBuyPackIdList_))
+		if (!CanBuyPackIdList_.Equals(p1.CanBuyPackIdList_))
 		{
 			return false;
 		}
-		if (!DifficultyEffectInfoList_.Equals(_1.DifficultyEffectInfoList_))
+		if (!DifficultyEffectInfoList_.Equals(p1.DifficultyEffectInfoList_))
 		{
 			return false;
 		}
-		if (!MissionList_.Equals(_1.MissionList_))
+		if (!MissionList_.Equals(p1.MissionList_))
 		{
 			return false;
 		}
-		if (!CompleteFacultyPoint_.Equals(_1.CompleteFacultyPoint_))
+		if (!CompleteFacultyPoint_.Equals(p1.CompleteFacultyPoint_))
 		{
 			return false;
 		}
-		if (CutInVideoID != _1.CutInVideoID)
+		if (CutInVideoID != p1.CutInVideoID)
 		{
 			return false;
 		}
-		if (CanCustomizeCardCount != _1.CanCustomizeCardCount)
+		if (CanCustomizeCardCount != p1.CanCustomizeCardCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -302,39 +302,39 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		InitMonsterRefinerIdList_.WriteTo(_1, _repeated_InitMonsterRefinerIdList_codec);
-		AllMonsterRefinerIdList_.WriteTo(_1, _repeated_AllMonsterRefinerIdList_codec);
-		InitRelicIdList_.WriteTo(_1, _repeated_InitRelicIdList_codec);
-		AllRelicIdList_.WriteTo(_1, _repeated_AllRelicIdList_codec);
+		InitMonsterRefinerIdList_.WriteTo(p1, _repeated_InitMonsterRefinerIdList_codec);
+		AllMonsterRefinerIdList_.WriteTo(p1, _repeated_AllMonsterRefinerIdList_codec);
+		InitRelicIdList_.WriteTo(p1, _repeated_InitRelicIdList_codec);
+		AllRelicIdList_.WriteTo(p1, _repeated_AllRelicIdList_codec);
 		if (WayPointLevelCount != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(WayPointLevelCount);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(WayPointLevelCount);
 		}
-		CanBuyPackIdList_.WriteTo(_1, _repeated_CanBuyPackIdList_codec);
-		DifficultyEffectInfoList_.WriteTo(_1, _repeated_DifficultyEffectInfoList_codec);
-		MissionList_.WriteTo(_1, _repeated_MissionList_codec);
-		CompleteFacultyPoint_.WriteTo(_1, _repeated_CompleteFacultyPoint_codec);
+		CanBuyPackIdList_.WriteTo(p1, _repeated_CanBuyPackIdList_codec);
+		DifficultyEffectInfoList_.WriteTo(p1, _repeated_DifficultyEffectInfoList_codec);
+		MissionList_.WriteTo(p1, _repeated_MissionList_codec);
+		CompleteFacultyPoint_.WriteTo(p1, _repeated_CompleteFacultyPoint_codec);
 		if (CutInVideoID != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(CutInVideoID);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(CutInVideoID);
 		}
 		if (CanCustomizeCardCount != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(CanCustomizeCardCount);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(CanCustomizeCardCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -374,20 +374,20 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXiyouGameInfo _1)
+	public void MergeFrom(ConfigDataXiyouGameInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (InitMonsterRefinerIdList_ == CommonFields.DefaultInts)
 		{
 			InitMonsterRefinerIdList_ = CommonFields.TempInts;
-			InitMonsterRefinerIdList_.Add(_1.InitMonsterRefinerIdList_);
+			InitMonsterRefinerIdList_.Add(p1.InitMonsterRefinerIdList_);
 			if (InitMonsterRefinerIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -399,12 +399,12 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 		}
 		else
 		{
-			InitMonsterRefinerIdList_.Add(_1.InitMonsterRefinerIdList_);
+			InitMonsterRefinerIdList_.Add(p1.InitMonsterRefinerIdList_);
 		}
 		if (AllMonsterRefinerIdList_ == CommonFields.DefaultInts)
 		{
 			AllMonsterRefinerIdList_ = CommonFields.TempInts;
-			AllMonsterRefinerIdList_.Add(_1.AllMonsterRefinerIdList_);
+			AllMonsterRefinerIdList_.Add(p1.AllMonsterRefinerIdList_);
 			if (AllMonsterRefinerIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -416,12 +416,12 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 		}
 		else
 		{
-			AllMonsterRefinerIdList_.Add(_1.AllMonsterRefinerIdList_);
+			AllMonsterRefinerIdList_.Add(p1.AllMonsterRefinerIdList_);
 		}
 		if (InitRelicIdList_ == CommonFields.DefaultInts)
 		{
 			InitRelicIdList_ = CommonFields.TempInts;
-			InitRelicIdList_.Add(_1.InitRelicIdList_);
+			InitRelicIdList_.Add(p1.InitRelicIdList_);
 			if (InitRelicIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -433,12 +433,12 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 		}
 		else
 		{
-			InitRelicIdList_.Add(_1.InitRelicIdList_);
+			InitRelicIdList_.Add(p1.InitRelicIdList_);
 		}
 		if (AllRelicIdList_ == CommonFields.DefaultInts)
 		{
 			AllRelicIdList_ = CommonFields.TempInts;
-			AllRelicIdList_.Add(_1.AllRelicIdList_);
+			AllRelicIdList_.Add(p1.AllRelicIdList_);
 			if (AllRelicIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -450,16 +450,16 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 		}
 		else
 		{
-			AllRelicIdList_.Add(_1.AllRelicIdList_);
+			AllRelicIdList_.Add(p1.AllRelicIdList_);
 		}
-		if (_1.WayPointLevelCount != 0)
+		if (p1.WayPointLevelCount != 0)
 		{
-			WayPointLevelCount = _1.WayPointLevelCount;
+			WayPointLevelCount = p1.WayPointLevelCount;
 		}
 		if (CanBuyPackIdList_ == CommonFields.DefaultInts)
 		{
 			CanBuyPackIdList_ = CommonFields.TempInts;
-			CanBuyPackIdList_.Add(_1.CanBuyPackIdList_);
+			CanBuyPackIdList_.Add(p1.CanBuyPackIdList_);
 			if (CanBuyPackIdList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -471,12 +471,12 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 		}
 		else
 		{
-			CanBuyPackIdList_.Add(_1.CanBuyPackIdList_);
+			CanBuyPackIdList_.Add(p1.CanBuyPackIdList_);
 		}
 		if (DifficultyEffectInfoList_ == CommonFields.DefaultInts)
 		{
 			DifficultyEffectInfoList_ = CommonFields.TempInts;
-			DifficultyEffectInfoList_.Add(_1.DifficultyEffectInfoList_);
+			DifficultyEffectInfoList_.Add(p1.DifficultyEffectInfoList_);
 			if (DifficultyEffectInfoList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -488,12 +488,12 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 		}
 		else
 		{
-			DifficultyEffectInfoList_.Add(_1.DifficultyEffectInfoList_);
+			DifficultyEffectInfoList_.Add(p1.DifficultyEffectInfoList_);
 		}
 		if (MissionList_ == CommonFields.DefaultInts)
 		{
 			MissionList_ = CommonFields.TempInts;
-			MissionList_.Add(_1.MissionList_);
+			MissionList_.Add(p1.MissionList_);
 			if (MissionList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -505,12 +505,12 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 		}
 		else
 		{
-			MissionList_.Add(_1.MissionList_);
+			MissionList_.Add(p1.MissionList_);
 		}
 		if (CompleteFacultyPoint_ == CommonFields.DefaultInts)
 		{
 			CompleteFacultyPoint_ = CommonFields.TempInts;
-			CompleteFacultyPoint_.Add(_1.CompleteFacultyPoint_);
+			CompleteFacultyPoint_.Add(p1.CompleteFacultyPoint_);
 			if (CompleteFacultyPoint_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -522,39 +522,39 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 		}
 		else
 		{
-			CompleteFacultyPoint_.Add(_1.CompleteFacultyPoint_);
+			CompleteFacultyPoint_.Add(p1.CompleteFacultyPoint_);
 		}
-		if (_1.CutInVideoID != 0)
+		if (p1.CutInVideoID != 0)
 		{
-			CutInVideoID = _1.CutInVideoID;
+			CutInVideoID = p1.CutInVideoID;
 		}
-		if (_1.CanCustomizeCardCount != 0)
+		if (p1.CanCustomizeCardCount != 0)
 		{
-			CanCustomizeCardCount = _1.CanCustomizeCardCount;
+			CanCustomizeCardCount = p1.CanCustomizeCardCount;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (InitMonsterRefinerIdList_ == CommonFields.DefaultInts)
 				{
 					InitMonsterRefinerIdList_ = CommonFields.TempInts;
-					InitMonsterRefinerIdList_.AddEntriesFrom(_1, _repeated_InitMonsterRefinerIdList_codec);
+					InitMonsterRefinerIdList_.AddEntriesFrom(p1, _repeated_InitMonsterRefinerIdList_codec);
 					if (InitMonsterRefinerIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -566,7 +566,7 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 				}
 				else
 				{
-					InitMonsterRefinerIdList_.AddEntriesFrom(_1, _repeated_InitMonsterRefinerIdList_codec);
+					InitMonsterRefinerIdList_.AddEntriesFrom(p1, _repeated_InitMonsterRefinerIdList_codec);
 				}
 				break;
 			case 32u:
@@ -574,7 +574,7 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 				if (AllMonsterRefinerIdList_ == CommonFields.DefaultInts)
 				{
 					AllMonsterRefinerIdList_ = CommonFields.TempInts;
-					AllMonsterRefinerIdList_.AddEntriesFrom(_1, _repeated_AllMonsterRefinerIdList_codec);
+					AllMonsterRefinerIdList_.AddEntriesFrom(p1, _repeated_AllMonsterRefinerIdList_codec);
 					if (AllMonsterRefinerIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -586,7 +586,7 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 				}
 				else
 				{
-					AllMonsterRefinerIdList_.AddEntriesFrom(_1, _repeated_AllMonsterRefinerIdList_codec);
+					AllMonsterRefinerIdList_.AddEntriesFrom(p1, _repeated_AllMonsterRefinerIdList_codec);
 				}
 				break;
 			case 40u:
@@ -594,7 +594,7 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 				if (InitRelicIdList_ == CommonFields.DefaultInts)
 				{
 					InitRelicIdList_ = CommonFields.TempInts;
-					InitRelicIdList_.AddEntriesFrom(_1, _repeated_InitRelicIdList_codec);
+					InitRelicIdList_.AddEntriesFrom(p1, _repeated_InitRelicIdList_codec);
 					if (InitRelicIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -606,7 +606,7 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 				}
 				else
 				{
-					InitRelicIdList_.AddEntriesFrom(_1, _repeated_InitRelicIdList_codec);
+					InitRelicIdList_.AddEntriesFrom(p1, _repeated_InitRelicIdList_codec);
 				}
 				break;
 			case 48u:
@@ -614,7 +614,7 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 				if (AllRelicIdList_ == CommonFields.DefaultInts)
 				{
 					AllRelicIdList_ = CommonFields.TempInts;
-					AllRelicIdList_.AddEntriesFrom(_1, _repeated_AllRelicIdList_codec);
+					AllRelicIdList_.AddEntriesFrom(p1, _repeated_AllRelicIdList_codec);
 					if (AllRelicIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -626,18 +626,18 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 				}
 				else
 				{
-					AllRelicIdList_.AddEntriesFrom(_1, _repeated_AllRelicIdList_codec);
+					AllRelicIdList_.AddEntriesFrom(p1, _repeated_AllRelicIdList_codec);
 				}
 				break;
 			case 56u:
-				WayPointLevelCount = _1.ReadInt32();
+				WayPointLevelCount = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
 				if (CanBuyPackIdList_ == CommonFields.DefaultInts)
 				{
 					CanBuyPackIdList_ = CommonFields.TempInts;
-					CanBuyPackIdList_.AddEntriesFrom(_1, _repeated_CanBuyPackIdList_codec);
+					CanBuyPackIdList_.AddEntriesFrom(p1, _repeated_CanBuyPackIdList_codec);
 					if (CanBuyPackIdList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -649,7 +649,7 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 				}
 				else
 				{
-					CanBuyPackIdList_.AddEntriesFrom(_1, _repeated_CanBuyPackIdList_codec);
+					CanBuyPackIdList_.AddEntriesFrom(p1, _repeated_CanBuyPackIdList_codec);
 				}
 				break;
 			case 72u:
@@ -657,7 +657,7 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 				if (DifficultyEffectInfoList_ == CommonFields.DefaultInts)
 				{
 					DifficultyEffectInfoList_ = CommonFields.TempInts;
-					DifficultyEffectInfoList_.AddEntriesFrom(_1, _repeated_DifficultyEffectInfoList_codec);
+					DifficultyEffectInfoList_.AddEntriesFrom(p1, _repeated_DifficultyEffectInfoList_codec);
 					if (DifficultyEffectInfoList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -669,7 +669,7 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 				}
 				else
 				{
-					DifficultyEffectInfoList_.AddEntriesFrom(_1, _repeated_DifficultyEffectInfoList_codec);
+					DifficultyEffectInfoList_.AddEntriesFrom(p1, _repeated_DifficultyEffectInfoList_codec);
 				}
 				break;
 			case 80u:
@@ -677,7 +677,7 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 				if (MissionList_ == CommonFields.DefaultInts)
 				{
 					MissionList_ = CommonFields.TempInts;
-					MissionList_.AddEntriesFrom(_1, _repeated_MissionList_codec);
+					MissionList_.AddEntriesFrom(p1, _repeated_MissionList_codec);
 					if (MissionList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -689,7 +689,7 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 				}
 				else
 				{
-					MissionList_.AddEntriesFrom(_1, _repeated_MissionList_codec);
+					MissionList_.AddEntriesFrom(p1, _repeated_MissionList_codec);
 				}
 				break;
 			case 88u:
@@ -697,7 +697,7 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 				if (CompleteFacultyPoint_ == CommonFields.DefaultInts)
 				{
 					CompleteFacultyPoint_ = CommonFields.TempInts;
-					CompleteFacultyPoint_.AddEntriesFrom(_1, _repeated_CompleteFacultyPoint_codec);
+					CompleteFacultyPoint_.AddEntriesFrom(p1, _repeated_CompleteFacultyPoint_codec);
 					if (CompleteFacultyPoint_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -709,14 +709,14 @@ public sealed class ConfigDataXiyouGameInfo : IMessage<ConfigDataXiyouGameInfo>,
 				}
 				else
 				{
-					CompleteFacultyPoint_.AddEntriesFrom(_1, _repeated_CompleteFacultyPoint_codec);
+					CompleteFacultyPoint_.AddEntriesFrom(p1, _repeated_CompleteFacultyPoint_codec);
 				}
 				break;
 			case 96u:
-				CutInVideoID = _1.ReadInt32();
+				CutInVideoID = p1.ReadInt32();
 				break;
 			case 104u:
-				CanCustomizeCardCount = _1.ReadInt32();
+				CanCustomizeCardCount = p1.ReadInt32();
 				break;
 			}
 		}

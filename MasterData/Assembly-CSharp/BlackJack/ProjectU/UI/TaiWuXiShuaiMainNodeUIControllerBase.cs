@@ -51,19 +51,19 @@ internal abstract class TaiWuXiShuaiMainNodeUIControllerBase : UIControllerBase
 		base.Clear();
 	}
 
-	public void Refresh(TaiWuXiShuaiMainNodeViewData _1, bool _1, TaiWuMapGridComponent _1, RectTransform _1)
+	public void Refresh(TaiWuXiShuaiMainNodeViewData p1, bool p2, TaiWuMapGridComponent p3, RectTransform p4)
 	{
-		m_viewData = _1;
-		TaiWuXiShuaiMainNodeDisplayState taiWuXiShuaiMainNodeDisplayState = _1?.GetDisplayState() ?? TaiWuXiShuaiMainNodeDisplayState.Locked;
-		bool flag = IsVisible(_1, taiWuXiShuaiMainNodeDisplayState);
+		m_viewData = p1;
+		TaiWuXiShuaiMainNodeDisplayState taiWuXiShuaiMainNodeDisplayState = p1?.GetDisplayState() ?? TaiWuXiShuaiMainNodeDisplayState.Locked;
+		bool flag = IsVisible(p1, taiWuXiShuaiMainNodeDisplayState);
 		gameObject.SetActiveSafely(flag);
 		if (!flag)
 		{
 			return;
 		}
-		if (!PlaceToGrid(_1, _1))
+		if (!PlaceToGrid(p3, p4))
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 			return;
 		}
 		if (m_button != null)
@@ -71,34 +71,34 @@ internal abstract class TaiWuXiShuaiMainNodeUIControllerBase : UIControllerBase
 			m_button.interactable = IsInteractable(taiWuXiShuaiMainNodeDisplayState);
 		}
 		SetState(GetStateName(taiWuXiShuaiMainNodeDisplayState));
-		RefreshInternal(_1, taiWuXiShuaiMainNodeDisplayState, _1);
+		RefreshInternal(p1, taiWuXiShuaiMainNodeDisplayState, p2);
 	}
 
-	protected virtual bool IsVisible(TaiWuXiShuaiMainNodeViewData _1, TaiWuXiShuaiMainNodeDisplayState _1)
+	protected virtual bool IsVisible(TaiWuXiShuaiMainNodeViewData p1, TaiWuXiShuaiMainNodeDisplayState p2)
 	{
-		return _1 != TaiWuXiShuaiMainNodeDisplayState.Locked;
+		return p2 != TaiWuXiShuaiMainNodeDisplayState.Locked;
 	}
 
-	protected virtual bool IsInteractable(TaiWuXiShuaiMainNodeDisplayState _1)
+	protected virtual bool IsInteractable(TaiWuXiShuaiMainNodeDisplayState p1)
 	{
-		return _1 != TaiWuXiShuaiMainNodeDisplayState.Locked;
+		return p1 != TaiWuXiShuaiMainNodeDisplayState.Locked;
 	}
 
-	protected virtual void RefreshInternal(TaiWuXiShuaiMainNodeViewData _1, TaiWuXiShuaiMainNodeDisplayState _1, bool _1)
+	protected virtual void RefreshInternal(TaiWuXiShuaiMainNodeViewData p1, TaiWuXiShuaiMainNodeDisplayState p2, bool p3)
 	{
 	}
 
-	protected void SetState(string _1)
+	protected void SetState(string p1)
 	{
-		if (!(m_stateController == null) && !string.IsNullOrEmpty(_1) && m_stateController.GetUIStateDescByName(_1) != null)
+		if (!(m_stateController == null) && !string.IsNullOrEmpty(p1) && m_stateController.GetUIStateDescByName(p1) != null)
 		{
-			m_stateController.SetToUIStateExtra(_1);
+			m_stateController.SetToUIStateExtra(p1);
 		}
 	}
 
-	private bool PlaceToGrid(TaiWuMapGridComponent _1, RectTransform _1)
+	private bool PlaceToGrid(TaiWuMapGridComponent p1, RectTransform p2)
 	{
-		if (m_viewData == null || _1 == null || _1 == null || m_rectTransform == null)
+		if (m_viewData == null || p1 == null || p2 == null || m_rectTransform == null)
 		{
 			return false;
 		}
@@ -107,11 +107,11 @@ internal abstract class TaiWuXiShuaiMainNodeUIControllerBase : UIControllerBase
 		{
 			return false;
 		}
-		if (!_1.TryGetGridLocalPosition(linkageMapClientId, m_viewData.GridX, m_viewData.GridY, _1, out var _2))
+		if (!p1.TryGetGridLocalPosition(linkageMapClientId, m_viewData.GridX, m_viewData.GridY, p2, out var p3))
 		{
 			return false;
 		}
-		m_rectTransform.anchoredPosition = _2;
+		m_rectTransform.anchoredPosition = p3;
 		return true;
 	}
 
@@ -123,9 +123,9 @@ internal abstract class TaiWuXiShuaiMainNodeUIControllerBase : UIControllerBase
 		}
 	}
 
-	private static string GetStateName(TaiWuXiShuaiMainNodeDisplayState _1)
+	private static string GetStateName(TaiWuXiShuaiMainNodeDisplayState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			TaiWuXiShuaiMainNodeDisplayState.LowCount => "LowCount", 
 			TaiWuXiShuaiMainNodeDisplayState.Empty => "Empty", 

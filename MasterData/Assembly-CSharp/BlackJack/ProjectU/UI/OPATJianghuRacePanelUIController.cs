@@ -119,34 +119,34 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 		}
 		GameObjectUtility.AddControllerToGameObject<OPATJianghuRankRaceRewardItemUIController>(m_clearRewardItem);
 		m_rankRaceRewardPool.Setup(m_clearRewardItem, m_clearRewardRoot);
-		m_clearRewardItem.SetActiveSafely(_1: false);
+		m_clearRewardItem.SetActiveSafely(p2: false);
 		m_topPanelCtrl = GameObjectUtility.AddControllerToGameObject<OPATJiangHuRaceTopPanelUIController>(m_topRankPanelRoot);
 		m_topPanelCtrl.EventOnStrongCharBtnClick += OnPlayerStrongCharClickCb;
 		m_topPanelCtrl.EventOnTopRankItemUpdate += OnTopRankItemUpdate;
 		m_curFastPanel = null;
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(m_faskRankPanelRoot, m_panelPrefabRoot.transform);
+		GameObject p = GameObjectInstanteUtil.Instantiate(m_faskRankPanelRoot, m_panelPrefabRoot.transform);
 		m_fastRankPanel1 = GameObjectUtility.AddControllerToGameObject<OPATJiangHuFastRankPanelUIController>(m_faskRankPanelRoot);
-		m_fastRankPanel2 = GameObjectUtility.AddControllerToGameObject<OPATJiangHuFastRankPanelUIController>(gameObject);
+		m_fastRankPanel2 = GameObjectUtility.AddControllerToGameObject<OPATJiangHuFastRankPanelUIController>(p);
 		m_fastRankPanel1.EventOnStrongCharBtnClick += OnPlayerStrongCharClickCb;
 		m_fastRankPanel2.EventOnStrongCharBtnClick += OnPlayerStrongCharClickCb;
-		m_panelPrefabRoot.SetActiveSafely(_1: false);
+		m_panelPrefabRoot.SetActiveSafely(p2: false);
 	}
 
-	public void Init(ConfigDataCliqueChallengeSMatchInfo _1, ILBOperationalActivityBase _1)
+	public void Init(ConfigDataCliqueChallengeSMatchInfo p1, ILBOperationalActivityBase p2)
 	{
-		m_matchInfo = _1;
-		m_activityInfo = _1;
-		m_topPanelCtrl.InitPanel(_1);
-		m_rankType = JianghuPracticeUtil.GetFastRankType(_1.RacingCliqueType);
+		m_matchInfo = p1;
+		m_activityInfo = p2;
+		m_topPanelCtrl.InitPanel(p1);
+		m_rankType = JianghuPracticeUtil.GetFastRankType(p1.RacingCliqueType);
 		m_rankTabList.Clear();
 		m_rankTabList.Add(0);
-		if (_1 != null)
+		if (p1 != null)
 		{
-			List<int> levelListByStoryId = JianghuPracticeUtil.GetLevelListByStoryId((int)_1.RacingCliqueType, CliqueChallengeMode.CliqueChallengeMode_Challenge);
+			List<int> levelListByStoryId = JianghuPracticeUtil.GetLevelListByStoryId((int)p1.RacingCliqueType, CliqueChallengeMode.CliqueChallengeMode_Challenge);
 			m_rankTabList.AddRange(levelListByStoryId);
 		}
-		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo((int)_1.RacingCliqueType);
-		m_missionRewardTipText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OPATJianghuRaceRankDescTip2), configDataCliqueChallengeCliqueInfo.Name));
+		ConfigDataCliqueChallengeCliqueInfo configDataCliqueChallengeCliqueInfo = ConfigDataLoader.Instance.GetConfigDataCliqueChallengeCliqueInfo((int)p1.RacingCliqueType);
+		m_missionRewardTipText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OPATJianghuRaceRankDescTip2), configDataCliqueChallengeCliqueInfo.Name));
 	}
 
 	public void UpdatePanel()
@@ -155,14 +155,14 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 		m_topPanelCtrl.transform.SetParent(m_panelShowRoot.transform);
 		m_fastRankPanel1.transform.SetParent(m_panelPrefabRoot.transform);
 		m_fastRankPanel2.transform.SetParent(m_panelPrefabRoot.transform);
-		m_leftChangeButton.SetActiveSafely(_1: false);
-		m_rightChangeButton.SetActiveSafely(_1: false);
+		m_leftChangeButton.SetActiveSafely(p2: false);
+		m_rightChangeButton.SetActiveSafely(p2: false);
 		m_curRankTabIndex = 0;
 		ResetShowContentPos();
 		UpdateClearReward();
-		CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_CliqueChallengeSMatchDaXia, (int)m_matchInfo.RacingCliqueType, (bool flag) =>
+		CommonActivityRankUITask.SendRankingListReq(RankingListType.RankingListType_CliqueChallengeSMatchDaXia, (int)m_matchInfo.RacingCliqueType, (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				RefreshClearReward();
 			}
@@ -179,12 +179,12 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 		{
 			if (i < racingTaskIds.Count)
 			{
-				m_missionRewardList.get_Item(i).SetActiveSafely(_1: true);
+				m_missionRewardList.get_Item(i).SetActiveSafely(p2: true);
 				m_missionRewardList.get_Item(i).UpdateItem(racingTaskIds.get_Item(i));
 			}
 			else
 			{
-				m_missionRewardList.get_Item(i).SetActiveSafely(_1: false);
+				m_missionRewardList.get_Item(i).SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -192,16 +192,16 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 	private void UpdateClearReward()
 	{
 		RankingListInfo rankingListInfo = null;
-		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_CliqueChallengeSMatchDaXia, (int)m_matchInfo.RacingCliqueType);
-		rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+		string p = RankingListHelper._0024Elb(RankingListType.RankingListType_CliqueChallengeSMatchDaXia, (int)m_matchInfo.RacingCliqueType);
+		rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p);
 		m_rankRaceRewardList.Clear();
 		m_rankRaceRewardPool.Deactive();
 		int num = 0;
 		foreach (RacingRewardItem racingReward in m_matchInfo.RacingRewards)
 		{
-			bool  = false;
-			OPATJianghuRankRaceRewardItemUIController oPATJianghuRankRaceRewardItemUIController = m_rankRaceRewardPool.Allocate(out );
-			if ()
+			bool p2 = false;
+			OPATJianghuRankRaceRewardItemUIController oPATJianghuRankRaceRewardItemUIController = m_rankRaceRewardPool.Allocate(out p2);
+			if (p2)
 			{
 				oPATJianghuRankRaceRewardItemUIController.Init();
 				oPATJianghuRankRaceRewardItemUIController.EventOnButtonClick += OnClearRewardItemClick;
@@ -227,18 +227,18 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 		m_timeTicker = 1f;
 		if (m_activityInfo == null || m_matchInfo == null)
 		{
-			m_timeRoot.SetActiveSafely(_1: false);
+			m_timeRoot.SetActiveSafely(p2: false);
 			return;
 		}
-		m_timeRoot.SetActiveSafely(_1: true);
-		m_timeText.SetTextSafely(UIUtility.TimeSpanToString(m_activityInfo._0024sIe() - GameStaticVar.playerContext.GetCurrServerTime()));
+		m_timeRoot.SetActiveSafely(p2: true);
+		m_timeText.SetTextSafely(UIUtility.TimeSpanToString(m_activityInfo._0024hke() - GameStaticVar.playerContext.GetCurrServerTime()));
 	}
 
-	private void RefreshClearReward(bool _1 = true)
+	private void RefreshClearReward(bool p1 = true)
 	{
 		RankingListInfo rankingListInfo = null;
-		string text = RankingListHelper._0024Ykb(RankingListType.RankingListType_CliqueChallengeSMatchDaXia, (int)m_matchInfo.RacingCliqueType);
-		rankingListInfo = GameStaticVar.gamePlayer._0024Lzd(text);
+		string p2 = RankingListHelper._0024Elb(RankingListType.RankingListType_CliqueChallengeSMatchDaXia, (int)m_matchInfo.RacingCliqueType);
+		rankingListInfo = GameStaticVar.gamePlayer._0024NaD(p2);
 		int num = -1;
 		OPATJianghuRankRaceRewardItemUIController oPATJianghuRankRaceRewardItemUIController = null;
 		foreach (OPATJianghuRankRaceRewardItemUIController rankRaceReward in m_rankRaceRewardList)
@@ -255,7 +255,7 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 		{
 			m_clearProcessImage.fillAmount = (float)(((oPATJianghuRankRaceRewardItemUIController != null) ? oPATJianghuRankRaceRewardItemUIController.Index : (-1)) + 1) * 1f / (float)m_matchInfo.RacingRewards.Count;
 		}
-		if (!_1)
+		if (!p1)
 		{
 			return;
 		}
@@ -278,31 +278,31 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 		m_clearCountText.SetTextSafely(rankingListInfo?.RankCount ?? 0);
 	}
 
-	private void OnTopRankItemUpdate(RankingListPlayerInfo _1)
+	private void OnTopRankItemUpdate(RankingListPlayerInfo p1)
 	{
-		m_leftChangeButton.SetActiveSafely(_1 != null);
-		m_rightChangeButton.SetActiveSafely(_1 != null);
+		m_leftChangeButton.SetActiveSafely(p1 != null);
+		m_rightChangeButton.SetActiveSafely(p1 != null);
 	}
 
-	private void OnLeftSwitchButtonClick(UIControllerBase _1)
+	private void OnLeftSwitchButtonClick(UIControllerBase p1)
 	{
 		if (!m_topPanelCtrl.IsRankEmpty)
 		{
-			SwitchPanel(_1: true);
+			SwitchPanel(p1: true);
 		}
 	}
 
-	private void OnRightSwitchButtonClick(UIControllerBase _1)
+	private void OnRightSwitchButtonClick(UIControllerBase p1)
 	{
 		if (!m_topPanelCtrl.IsRankEmpty)
 		{
-			SwitchPanel(_1: false);
+			SwitchPanel(p1: false);
 		}
 	}
 
-	private void OnMissionRewardItemClick(int _1)
+	private void OnMissionRewardItemClick(int p1)
 	{
-		MissionCompletedAllConfirmReqNetTask missionCompletedAllConfirmReqNetTask = new MissionCompletedAllConfirmReqNetTask(ConfigDataLoader.Instance.GetConfigDataMissionInfo(_1).MissionType);
+		MissionCompletedAllConfirmReqNetTask missionCompletedAllConfirmReqNetTask = new MissionCompletedAllConfirmReqNetTask(ConfigDataLoader.Instance.GetConfigDataMissionInfo(p1).MissionType);
 		missionCompletedAllConfirmReqNetTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is MissionCompletedAllConfirmReqNetTask missionCompletedAllConfirmReqNetTask2))
@@ -322,16 +322,16 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 		missionCompletedAllConfirmReqNetTask.Start();
 	}
 
-	private void SwitchPanel(bool _1)
+	private void SwitchPanel(bool p1)
 	{
 		if (m_panelShowRoot.GetChildren().Count() <= 1)
 		{
-			int nextTabIndex = GetNextTabIndex(!_1);
+			int nextTabIndex = GetNextTabIndex(!p1);
 			UIControllerBase panelCtrlByIndex = GetPanelCtrlByIndex(m_curRankTabIndex);
 			UIControllerBase panelCtrlByIndex2 = GetPanelCtrlByIndex(nextTabIndex);
 			panelCtrlByIndex.transform.SetParent(m_panelShowRoot.transform);
 			panelCtrlByIndex2.transform.SetParent(m_panelShowRoot.transform);
-			if (_1)
+			if (p1)
 			{
 				panelCtrlByIndex2.transform.SetAsFirstSibling();
 			}
@@ -342,16 +342,16 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 			UpdateRankPanel(panelCtrlByIndex2, m_rankTabList.get_Item(nextTabIndex));
 			RectTransform component = m_panelShowRoot.GetComponent<RectTransform>();
 			Vector2 anchoredPosition = component.anchoredPosition;
-			anchoredPosition.x = -1f * (_1 ? panelCtrlByIndex2.GetComponent<RectTransform>().rect.width : 0f);
+			anchoredPosition.x = -1f * (p1 ? panelCtrlByIndex2.GetComponent<RectTransform>().rect.width : 0f);
 			component.anchoredPosition = anchoredPosition;
 			Vector2 anchoredPosition2 = component.anchoredPosition;
-			anchoredPosition2.x = -1f * ((!_1) ? panelCtrlByIndex.GetComponent<RectTransform>().rect.width : 0f);
+			anchoredPosition2.x = -1f * ((!p1) ? panelCtrlByIndex.GetComponent<RectTransform>().rect.width : 0f);
 			StopAllCoroutines();
-			StartCoroutine(DoSwitchPanel(_1, component.anchoredPosition, anchoredPosition2));
+			StartCoroutine(DoSwitchPanel(p1, component.anchoredPosition, anchoredPosition2));
 		}
 	}
 
-	private IEnumerator DoSwitchPanel(bool _1, Vector2 _1, Vector3 _1)
+	private IEnumerator DoSwitchPanel(bool p1, Vector2 p2, Vector3 p3)
 	{
 		float totalTime = 0.8f;
 		float time = 0f;
@@ -361,13 +361,13 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 		{
 			time += Time.deltaTime;
 			float num = Mathf.Clamp01(time / totalTime);
-			int num2 = (int)Mathf.Lerp(_1.x, _1.x, num);
+			int num2 = (int)Mathf.Lerp(p2.x, p3.x, num);
 			Vector2 anchoredPosition = rootRect.anchoredPosition;
 			anchoredPosition.x = num2;
 			rootRect.anchoredPosition = anchoredPosition;
 			yield return null;
 		}
-		int nextTabIndex = GetNextTabIndex(!_1);
+		int nextTabIndex = GetNextTabIndex(!p1);
 		UIControllerBase panelCtrlByIndex = GetPanelCtrlByIndex(m_curRankTabIndex);
 		UIControllerBase panelCtrlByIndex2 = GetPanelCtrlByIndex(nextTabIndex);
 		panelCtrlByIndex.transform.SetParent(m_panelPrefabRoot.transform);
@@ -380,7 +380,7 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 			m_curFastPanel = null;
 		}
 		ResetShowContentPos();
-		m_curRankTabIndex = GetNextTabIndex(!_1);
+		m_curRankTabIndex = GetNextTabIndex(!p1);
 	}
 
 	private void ResetShowContentPos()
@@ -391,25 +391,25 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 		component.anchoredPosition = anchoredPosition;
 	}
 
-	private void UpdateRankPanel(UIControllerBase _1, int _1)
+	private void UpdateRankPanel(UIControllerBase p1, int p2)
 	{
-		if (_1 is OPATJiangHuRaceTopPanelUIController)
+		if (p1 is OPATJiangHuRaceTopPanelUIController)
 		{
-			(_1 as OPATJiangHuRaceTopPanelUIController).UpdatePanel();
+			(p1 as OPATJiangHuRaceTopPanelUIController).UpdatePanel();
 		}
-		else if (_1 is OPATJiangHuFastRankPanelUIController)
+		else if (p1 is OPATJiangHuFastRankPanelUIController)
 		{
-			(_1 as OPATJiangHuFastRankPanelUIController).UpdatePanel(m_matchInfo, m_rankType, _1);
+			(p1 as OPATJiangHuFastRankPanelUIController).UpdatePanel(m_matchInfo, m_rankType, p2);
 		}
 	}
 
-	private UIControllerBase GetPanelCtrlByIndex(int _1)
+	private UIControllerBase GetPanelCtrlByIndex(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return m_topPanelCtrl;
 		}
-		if (_1 == m_curRankTabIndex)
+		if (p1 == m_curRankTabIndex)
 		{
 			if (m_curFastPanel != null)
 			{
@@ -424,10 +424,10 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 		return m_fastRankPanel2;
 	}
 
-	private int GetNextTabIndex(bool _1)
+	private int GetNextTabIndex(bool p1)
 	{
 		int curRankTabIndex = m_curRankTabIndex;
-		curRankTabIndex = ((!_1) ? (curRankTabIndex - 1) : (curRankTabIndex + 1));
+		curRankTabIndex = ((!p1) ? (curRankTabIndex - 1) : (curRankTabIndex + 1));
 		if (curRankTabIndex < 0)
 		{
 			curRankTabIndex = m_rankTabList.Count - 1;
@@ -439,14 +439,14 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 		return curRankTabIndex;
 	}
 
-	private void OnClearRewardItemClick(UIControllerBase _1)
+	private void OnClearRewardItemClick(UIControllerBase p1)
 	{
-		OPATJianghuChallengePanelRewardItemUIController oPATJianghuChallengePanelRewardItemUIController = _1 as OPATJianghuChallengePanelRewardItemUIController;
+		OPATJianghuChallengePanelRewardItemUIController oPATJianghuChallengePanelRewardItemUIController = p1 as OPATJianghuChallengePanelRewardItemUIController;
 		if (oPATJianghuChallengePanelRewardItemUIController == null)
 		{
 			return;
 		}
-		JianghuSMatchGetRewardTask jianghuSMatchGetRewardTask = new JianghuSMatchGetRewardTask(_1: false, (int)m_matchInfo.RacingCliqueType, oPATJianghuChallengePanelRewardItemUIController.Index);
+		JianghuSMatchGetRewardTask jianghuSMatchGetRewardTask = new JianghuSMatchGetRewardTask(p1: false, (int)m_matchInfo.RacingCliqueType, oPATJianghuChallengePanelRewardItemUIController.Index);
 		jianghuSMatchGetRewardTask.EventOnStop += (Task task) =>
 		{
 			if (!(task is JianghuSMatchGetRewardTask jianghuSMatchGetRewardTask2))
@@ -456,7 +456,7 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 			else if (jianghuSMatchGetRewardTask2.Result == 0)
 			{
 				ShowRewardUITask.StartUITask(jianghuSMatchGetRewardTask2.RewardList);
-				RefreshClearReward(_1: false);
+				RefreshClearReward(p1: false);
 				if (EventOnRefreshRedPoint != null)
 				{
 					EventOnRefreshRedPoint();
@@ -466,7 +466,7 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 		jianghuSMatchGetRewardTask.Start();
 	}
 
-	private void OnGotoButtonClick(UIControllerBase _1)
+	private void OnGotoButtonClick(UIControllerBase p1)
 	{
 		if (EventOnGotoButtonClick != null)
 		{
@@ -474,11 +474,11 @@ public class OPATJianghuRacePanelUIController : UIControllerBase
 		}
 	}
 
-	private void OnPlayerStrongCharClickCb(UserSummary _1)
+	private void OnPlayerStrongCharClickCb(UserSummary p1)
 	{
 		if (EventOnStrongCharBtnClick != null)
 		{
-			EventOnStrongCharBtnClick(_1);
+			EventOnStrongCharBtnClick(p1);
 		}
 	}
 

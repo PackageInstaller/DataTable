@@ -81,7 +81,7 @@ public class GuildBattleRewardUIController : UIControllerBase
 		m_scoreRankPanelCtrl.InitItemPool(m_scoreRankItemObj);
 		m_rankRewardPanelUICtrl.InitItemPool(m_rankRewardItemObj);
 		m_gradeRewardUICtrl.InitItemPool(m_gradeRewardItemObj);
-		m_prefabRoot.SetActiveSafely(_1: false);
+		m_prefabRoot.SetActiveSafely(p2: false);
 		m_scoreRankPanelCtrl.SetButtonClickListener("m_applyButton", OnApplyButtonClick);
 		m_scoreRankPanelCtrl.EventOnShowPlayerSummaryButtonClick += OnPlayerSimpleInfoButtonClick;
 		m_gradeRewardUICtrl.EventOnRewardBoxClick += OnGradeRewardBoxButtonClick;
@@ -92,44 +92,44 @@ public class GuildBattleRewardUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1, bool _1 = false)
+	public UIProcess GetShowOrCloseUIProcess(bool p1, bool p2 = false)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, (!_1) ? "Close" : (_1 ? "ShowNormal" : "ShowLevelReward")));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, (!p1) ? "Close" : (p2 ? "ShowNormal" : "ShowLevelReward")));
 	}
 
-	public void UpdateToggle(bool _1, int _1)
+	public void UpdateToggle(bool p1, int p2)
 	{
-		m_isShowTab = _1;
-		if (_1)
+		m_isShowTab = p1;
+		if (p1)
 		{
-			m_tabStateCtrl.SetToUIStateExtra(_1.ToString(), false, false);
+			m_tabStateCtrl.SetToUIStateExtra(p2.ToString(), p2: false, p3: false);
 		}
-		m_panelStateCtrl.SetToUIStateExtra(_1.ToString(), false, false);
+		m_panelStateCtrl.SetToUIStateExtra(p2.ToString(), p2: false, p3: false);
 	}
 
-	public void UpdatePanel(GuildBattleGrade _1, bool _1, List<GuildBattleEntityGroupInfo.EntitySummary> _1)
+	public void UpdatePanel(GuildBattleGrade p1, bool p2, List<GuildBattleEntityGroupInfo.EntitySummary> p3)
 	{
-		if (_1)
+		if (p2)
 		{
-			m_scoreRankPanelCtrl.UpdatePanel(_1);
-			m_rankRewardPanelUICtrl.UpdatePanel(_1);
+			m_scoreRankPanelCtrl.UpdatePanel(p3);
+			m_rankRewardPanelUICtrl.UpdatePanel(p1);
 		}
 		m_gradeRewardUICtrl.UpdatePanel();
 	}
 
-	private void OnTabClick(int _1)
+	private void OnTabClick(int p1)
 	{
 		if (EventOnTabClick != null)
 		{
-			EventOnTabClick(_1);
+			EventOnTabClick(p1);
 		}
 		else
 		{
-			UpdateToggle(m_isShowTab, _1);
+			UpdateToggle(m_isShowTab, p1);
 		}
 	}
 
-	private void OnApplyButtonClick(UIControllerBase _1)
+	private void OnApplyButtonClick(UIControllerBase p1)
 	{
 		if (EventOnApplyButtonClick != null)
 		{
@@ -137,19 +137,19 @@ public class GuildBattleRewardUIController : UIControllerBase
 		}
 	}
 
-	private void OnGradeRewardBoxButtonClick(GuildBattleGrade _1, int _1)
+	private void OnGradeRewardBoxButtonClick(GuildBattleGrade p1, int p2)
 	{
 		if (EventOnGradeRewardBoxButtonClick != null)
 		{
-			EventOnGradeRewardBoxButtonClick(_1, _1);
+			EventOnGradeRewardBoxButtonClick(p1, p2);
 		}
 	}
 
-	private void OnPlayerSimpleInfoButtonClick(UserSummary _1)
+	private void OnPlayerSimpleInfoButtonClick(UserSummary p1)
 	{
 		if (EventOnShowPlayerSummaryButtonClick != null)
 		{
-			EventOnShowPlayerSummaryButtonClick(_1);
+			EventOnShowPlayerSummaryButtonClick(p1);
 		}
 	}
 }

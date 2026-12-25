@@ -61,12 +61,12 @@ public sealed class ProXiyouEventInfo : IMessage<ProXiyouEventInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProXiyouEventInfo(ProXiyouEventInfo _1)
+	public ProXiyouEventInfo(ProXiyouEventInfo p1)
 		: this()
 	{
-		EventId_ = _1.EventId_;
-		EventType_ = _1.EventType_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		EventId_ = p1.EventId_;
+		EventType_ = p1.EventType_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProXiyouEventInfo : IMessage<ProXiyouEventInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProXiyouEventInfo);
+		return Equals(p1 as ProXiyouEventInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProXiyouEventInfo _1)
+	public bool Equals(ProXiyouEventInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (EventId != _1.EventId)
+		if (EventId != p1.EventId)
 		{
 			return false;
 		}
-		if (EventType != _1.EventType)
+		if (EventType != p1.EventType)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProXiyouEventInfo : IMessage<ProXiyouEventInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (EventId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(EventId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(EventId);
 		}
 		if (EventType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EventType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EventType);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProXiyouEventInfo : IMessage<ProXiyouEventInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProXiyouEventInfo _1)
+	public void MergeFrom(ProXiyouEventInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.EventId != 0)
+			if (p1.EventId != 0)
 			{
-				EventId = _1.EventId;
+				EventId = p1.EventId;
 			}
-			if (_1.EventType != 0)
+			if (p1.EventType != 0)
 			{
-				EventType = _1.EventType;
+				EventType = p1.EventType;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				EventId = _1.ReadInt32();
+				EventId = p1.ReadInt32();
 				break;
 			case 16u:
-				EventType = _1.ReadInt32();
+				EventType = p1.ReadInt32();
 				break;
 			}
 		}

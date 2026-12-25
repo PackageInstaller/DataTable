@@ -59,57 +59,57 @@ public class JiuRuTowerBuffPanelController : UIControllerBase
 		{
 			item.SetButtonClickListener("m_button", OnBuffItemButtonClick);
 		}
-		m_stateController.SetToUIStateExtra("Close", true);
+		m_stateController.SetToUIStateExtra("Close", p2: true);
 		SetButtonClickListener("m_bgButton", OnBgButtonClick);
 	}
 
-	public void ShowOrHidePanel(bool _1, bool _1 = false, Action<bool> _1 = null)
+	public void ShowOrHidePanel(bool p1, bool p2 = false, Action<bool> p3 = null)
 	{
-		if (_1)
+		if (p1)
 		{
 			RefreshSelectState(m_curLevel);
 		}
-		m_stateController.SetToUIStateExtra(_1 ? "Show" : "Close", _1, _1: true, _1);
+		m_stateController.SetToUIStateExtra(p1 ? "Show" : "Close", p2, p3: true, p3);
 	}
 
-	public void UpdatePanel(JiuruTowerType _1, int _1, Dictionary<int, int> _1, int _1)
+	public void UpdatePanel(JiuruTowerType p1, int p2, Dictionary<int, int> p3, int p4)
 	{
-		m_curLevel = _1;
-		m_curBuffStateCtrl.SetToUIStateExtra((m_curBuffStateCtrl.GetUIStateDescByName(_1.ToString()) == null) ? "1" : _1.ToString());
-		m_levelText.text = _1.ToString();
+		m_curLevel = p2;
+		m_curBuffStateCtrl.SetToUIStateExtra((m_curBuffStateCtrl.GetUIStateDescByName(p2.ToString()) == null) ? "1" : p2.ToString());
+		m_levelText.text = p2.ToString();
 		m_decText.text = string.Empty;
-		List<ConfigDataCondBufInfo> formationFetterInfoListByTowerType = JiuRuTowerUtil.GetFormationFetterInfoListByTowerType(_1);
+		List<ConfigDataCondBufInfo> formationFetterInfoListByTowerType = JiuRuTowerUtil.GetFormationFetterInfoListByTowerType(p1);
 		for (int i = 0; i < formationFetterInfoListByTowerType.Count; i++)
 		{
 			if (i < m_itemList.Count)
 			{
 				ConfigDataCondBufInfo configDataCondBufInfo = formationFetterInfoListByTowerType.get_Item(i);
-				m_itemList.get_Item(i).UpdateBuffItem(_1, configDataCondBufInfo.Param3, _1.get_Item(configDataCondBufInfo.ID), configDataCondBufInfo.DescStrKey, _1);
+				m_itemList.get_Item(i).UpdateBuffItem(p2, configDataCondBufInfo.Param3, p3.get_Item(configDataCondBufInfo.ID), configDataCondBufInfo.DescStrKey, p4);
 			}
 		}
-		RefreshSelectState(_1);
+		RefreshSelectState(p4);
 	}
 
-	private void RefreshSelectState(int _1)
+	private void RefreshSelectState(int p1)
 	{
 		foreach (JiuRuTowerBuffPanelItemController item in m_itemList)
 		{
-			item.UpdateButtonState(_1 == item.Level);
-			if (_1 == item.Level)
+			item.UpdateButtonState(p1 == item.Level);
+			if (p1 == item.Level)
 			{
-				m_decText.text = ((m_curLevel >= item.Level) ? ConfigDataUtils._0024MGb(item.DescStr) : string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_JiuRuTowerCondBuffUnlockTip), item.UnlockLevel));
+				m_decText.text = ((m_curLevel >= item.Level) ? ConfigDataUtils._0024Shb(item.DescStr) : string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_JiuRuTowerCondBuffUnlockTip), item.UnlockLevel));
 			}
 		}
 	}
 
-	private void OnBgButtonClick(UIControllerBase _1)
+	private void OnBgButtonClick(UIControllerBase p1)
 	{
-		ShowOrHidePanel(false);
+		ShowOrHidePanel(p1: false);
 	}
 
-	private void OnBuffItemButtonClick(UIControllerBase _1)
+	private void OnBuffItemButtonClick(UIControllerBase p1)
 	{
-		JiuRuTowerBuffPanelItemController jiuRuTowerBuffPanelItemController = _1 as JiuRuTowerBuffPanelItemController;
+		JiuRuTowerBuffPanelItemController jiuRuTowerBuffPanelItemController = p1 as JiuRuTowerBuffPanelItemController;
 		if (!(jiuRuTowerBuffPanelItemController == null))
 		{
 			RefreshSelectState(jiuRuTowerBuffPanelItemController.Level);

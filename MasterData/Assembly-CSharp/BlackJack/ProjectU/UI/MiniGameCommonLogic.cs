@@ -19,8 +19,8 @@ public abstract class MiniGameCommonLogic : UITask
 
 	private readonly int s_timeCheatingThreshold = 2;
 
-	public MiniGameCommonLogic(string _1)
-		: base(_1)
+	public MiniGameCommonLogic(string p1)
+		: base(p1)
 	{
 	}
 
@@ -98,7 +98,7 @@ public abstract class MiniGameCommonLogic : UITask
 
 	public void ForceCloseGame()
 	{
-		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FalseData));
+		TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_FalseData));
 		CloseGameUI();
 	}
 
@@ -114,7 +114,7 @@ public abstract class MiniGameCommonLogic : UITask
 
 	public bool DetectCheating()
 	{
-		m_commonCtx.m_gameEndTimeStamp = GameStaticVar.gamePlayer._0024NTd();
+		m_commonCtx.m_gameEndTimeStamp = GameStaticVar.gamePlayer._0024PUd();
 		double totalSeconds = (m_commonCtx.m_gameEndTimeStamp - m_commonCtx.m_gameStartTimeStamp).TotalSeconds;
 		bool flag = totalSeconds >= (double)(m_commonCtx.m_gameCostUnitySeconds + (float)s_timeCheatingThreshold);
 		bool flag2 = totalSeconds <= (double)(m_commonCtx.m_gameCostUnitySeconds - (float)s_timeCheatingThreshold);
@@ -130,7 +130,7 @@ public abstract class MiniGameCommonLogic : UITask
 
 	public abstract int GetPlayerAttackValue();
 
-	public abstract void TickPerSecond(int _1, int _1);
+	public abstract void TickPerSecond(int p1, int p2);
 
 	public abstract void StartGame();
 

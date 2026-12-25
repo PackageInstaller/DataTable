@@ -31,34 +31,34 @@ public class OPATTurnTableRewardItemUIController : MonoBehaviour
 		m_itemBtn.onClick.AddListener(OnBtnClick);
 	}
 
-	public void ShowItemInfo(BagItem _1, bool _1)
+	public void ShowItemInfo(BagItem p1, bool p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ShowItemInfoWithoutGrade(_1);
-			m_stateCtrl.SetToUIStateExtra(_1 ? "Got" : "Normal");
+			ShowItemInfoWithoutGrade(p1);
+			m_stateCtrl.SetToUIStateExtra(p2 ? "Got" : "Normal");
 		}
 	}
 
-	public void ShowItemInfoWithoutGrade(BagItem _1)
+	public void ShowItemInfoWithoutGrade(BagItem p1)
 	{
-		m_bagItemInfo = _1;
-		m_skinParent.gameObject.SetActiveSafely(_1.m_type == ItemType.ItemType_CharacterSkin);
-		m_itemCount.gameObject.SetActiveSafely(_1.m_type != ItemType.ItemType_CharacterSkin);
-		m_itemImage.gameObject.SetActiveSafely(_1.m_type != ItemType.ItemType_CharacterSkin);
-		if (_1.m_type == ItemType.ItemType_CharacterSkin)
+		m_bagItemInfo = p1;
+		m_skinParent.gameObject.SetActiveSafely(p1.m_type == ItemType.ItemType_CharacterSkin);
+		m_itemCount.gameObject.SetActiveSafely(p1.m_type != ItemType.ItemType_CharacterSkin);
+		m_itemImage.gameObject.SetActiveSafely(p1.m_type != ItemType.ItemType_CharacterSkin);
+		if (p1.m_type == ItemType.ItemType_CharacterSkin)
 		{
 			GameObject gameObject = ((m_skinParent.childCount > 0) ? m_skinParent.GetChild(0).gameObject : null);
 			if (null == gameObject)
 			{
 				gameObject = GameObjectInstanteUtil.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>(ConstDefine.m_skinItemResPath), m_skinParent);
 			}
-			gameObject.transform.Find("SkinIconImage").GetComponent<Image>().sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(_1.ItemConfig.ItemIcon);
+			gameObject.transform.Find("SkinIconImage").GetComponent<Image>().sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(p1.ItemConfig.ItemIcon);
 		}
 		else
 		{
-			m_itemCount.text = _1.m_count.ToString();
-			m_itemImage.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(_1.ItemConfig.ItemIcon);
+			m_itemCount.text = p1.m_count.ToString();
+			m_itemImage.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(p1.ItemConfig.ItemIcon);
 		}
 	}
 

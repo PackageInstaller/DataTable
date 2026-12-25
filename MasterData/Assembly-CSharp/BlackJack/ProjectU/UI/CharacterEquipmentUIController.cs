@@ -59,10 +59,10 @@ public sealed class CharacterEquipmentUIController : UIControllerBase
 
 	public event Action<CharacterEquipInfo> EventOnEquiptEchantingCb;
 
-	public void UpdateView(CharacterShowInfo _1, CharacterMode _1 = CharacterMode.MyCharacter)
+	public void UpdateView(CharacterShowInfo p1, CharacterMode p2 = CharacterMode.MyCharacter)
 	{
-		m_characterShowInfo = _1;
-		m_characterMode = _1;
+		m_characterShowInfo = p1;
+		m_characterMode = p2;
 		ShowEquiptList();
 		UpdateSuitInfo();
 		UpdateMyChar();
@@ -76,7 +76,7 @@ public sealed class CharacterEquipmentUIController : UIControllerBase
 
 	private void ShowEquiptList()
 	{
-		IEnumerable<CharacterEquipInfo> enumerable = m_characterShowInfo.m_info._0024eLd();
+		IEnumerable<CharacterEquipInfo> enumerable = m_characterShowInfo.m_info._0024gMd();
 		if (enumerable == null)
 		{
 			Debug.LogError("in ShowEquiptList, equiptInfos is null ! ");
@@ -87,7 +87,7 @@ public sealed class CharacterEquipmentUIController : UIControllerBase
 		foreach (CharacterEquipInfo item in enumerable)
 		{
 			CharacterEquipmentListItemUIController characterEquipmentListItemUIController = null;
-			CharacterEquipInfo characterEquipInfo = item;
+			CharacterEquipInfo p = item;
 			if (num < m_equipList.Count)
 			{
 				characterEquipmentListItemUIController = m_equipList.get_Item(num);
@@ -100,7 +100,7 @@ public sealed class CharacterEquipmentUIController : UIControllerBase
 				characterEquipmentListItemUIController.EventeEchantingCb += EquiptEchantingCb;
 			}
 			num++;
-			characterEquipmentListItemUIController.Initialize(characterEquipInfo, m_characterMode);
+			characterEquipmentListItemUIController.Initialize(p, m_characterMode);
 		}
 		if (m_enchantingDescUICtrl != null)
 		{
@@ -110,13 +110,13 @@ public sealed class CharacterEquipmentUIController : UIControllerBase
 
 	private void UpdateSuitInfo()
 	{
-		int num = m_characterShowInfo.m_info._0024MIC();
+		int p = m_characterShowInfo.m_info._0024IJC();
 		m_suitIetmPool.Deactive();
-		foreach (int equipSuitId in ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(num).EquipSuitIds)
+		foreach (int equipSuitId in ConfigDataLoader.Instance.GetConfigDataCharacterBaseInfo(p).EquipSuitIds)
 		{
 			m_suitIetmPool.Allocate(out var _).Initialize(m_characterShowInfo.m_info, equipSuitId);
 		}
-		m_suitDescItem.SetActiveSafely(_1: false);
+		m_suitDescItem.SetActiveSafely(p2: false);
 	}
 
 	private void UpdateMyChar()
@@ -124,20 +124,20 @@ public sealed class CharacterEquipmentUIController : UIControllerBase
 		m_recommandButton.SetActiveSafely(m_characterMode == CharacterMode.MyCharacter);
 	}
 
-	private void EquiptListItemCb(CharacterEquipmentListItemUIController _1)
+	private void EquiptListItemCb(CharacterEquipmentListItemUIController p1)
 	{
-		m_curEquiptLstItemCtrl = _1;
+		m_curEquiptLstItemCtrl = p1;
 		if (EventOnItemCb != null)
 		{
-			EventOnItemCb(_1.EquipInfo, CharacterEquipForgeUITask.ForgePanelMode.Upgrade);
+			EventOnItemCb(p1.EquipInfo, CharacterEquipForgeUITask.ForgePanelMode.Upgrade);
 		}
 	}
 
-	private void EquiptEchantingCb(CharacterEquipmentListItemUIController _1)
+	private void EquiptEchantingCb(CharacterEquipmentListItemUIController p1)
 	{
 		if (EventOnEquiptEchantingCb != null)
 		{
-			EventOnEquiptEchantingCb(_1.EquipInfo);
+			EventOnEquiptEchantingCb(p1.EquipInfo);
 		}
 	}
 }

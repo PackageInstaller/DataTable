@@ -43,24 +43,24 @@ public sealed class SoulDissolveUIController : UIControllerBase
 
 	public UIProcess CreateShowUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateCloseUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public void UpdateView()
 	{
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		int  = 0;
-		obj.GamePlayer._0024Zzd(GameFunctionType.GameFunctionType_SoulDecompose, 0, out );
-		toggleR.m_bChecked = ( & 1) != 0;
-		toggleSR.m_bChecked = ( & 2) != 0;
-		toggleDiscard.m_bChecked = ( & 4) != 0;
+		int p = 0;
+		obj.GamePlayer._0024BAD(GameFunctionType.GameFunctionType_SoulDecompose, 0, out p);
+		toggleR.m_bChecked = (p & 1) != 0;
+		toggleSR.m_bChecked = (p & 2) != 0;
+		toggleDiscard.m_bChecked = (p & 4) != 0;
 		toggleSSR.m_bChecked = false;
 		toggleR.UpdateView(Rarity.Rarity_R);
 		toggleSR.UpdateView(Rarity.Rarity_SR);
@@ -75,6 +75,6 @@ public sealed class SoulDissolveUIController : UIControllerBase
 		toggleSR = GameObjectUtility.AddControllerToGameObject<SoulDissolveToggle>(m_toggleSR);
 		toggleSSR = GameObjectUtility.AddControllerToGameObject<SoulDissolveToggle>(m_toggleSSR);
 		toggleDiscard = GameObjectUtility.AddControllerToGameObject<SoulDissolveToggle>(m_toggleDiscard);
-		m_toggleSSR.SetActiveSafely(_1: false);
+		m_toggleSSR.SetActiveSafely(p2: false);
 	}
 }

@@ -123,20 +123,20 @@ public class WorldPathfinder
 		m_clientWorld = null;
 	}
 
-	private void SortedAddToOpenList(Node _1)
+	private void SortedAddToOpenList(Node p1)
 	{
 		LinkedListNode<Node> linkedListNode = m_OpenList.First;
-		while (linkedListNode != null && !(_1.f < linkedListNode.Value.f))
+		while (linkedListNode != null && !(p1.f < linkedListNode.Value.f))
 		{
 			linkedListNode = linkedListNode.Next;
 		}
 		if (linkedListNode != null)
 		{
-			m_OpenList.AddBefore(linkedListNode, _1);
+			m_OpenList.AddBefore(linkedListNode, p1);
 		}
 		else
 		{
-			m_OpenList.AddLast(_1);
+			m_OpenList.AddLast(p1);
 		}
 	}
 
@@ -172,12 +172,12 @@ public class WorldPathfinder
 		m_CancelRequest = true;
 	}
 
-	public void SetStartAndGoalStates(WorldPathNode _1, WorldPathNode _1)
+	public void SetStartAndGoalStates(WorldPathNode p1, WorldPathNode p2)
 	{
 		m_Start = AllocateNode();
 		m_Goal = AllocateNode();
-		m_Start.m_UserState = _1;
-		m_Goal.m_UserState = _1;
+		m_Start.m_UserState = p1;
+		m_Goal.m_UserState = p2;
 		m_State = SearchState.Searching;
 		m_Start.g = 0f;
 		m_Start.h = m_Start.m_UserState.GetGoalHeuristic(this);
@@ -273,10 +273,10 @@ public class WorldPathfinder
 		return m_State;
 	}
 
-	public void AddSuccessor(WorldPathNode _1)
+	public void AddSuccessor(WorldPathNode p1)
 	{
 		Node node = AllocateNode();
-		node.m_UserState = _1;
+		node.m_UserState = p1;
 		m_Successors.Add(node);
 	}
 
@@ -318,27 +318,27 @@ public class WorldPathfinder
 		return m_Goal != null;
 	}
 
-	public bool GetWaypoint(int _1, out WayPointInfo _1, out Vector3 _1)
+	public bool GetWaypoint(int p1, out WayPointInfo p2, out Vector3 p3)
 	{
-		_1 = null;
-		_1 = Vector3.zero;
+		p2 = null;
+		p3 = Vector3.zero;
 		if (m_clientWorld == null)
 		{
 			return false;
 		}
-		WorldMapWayPointBaseController wayPoint = m_clientWorld.GetWayPoint(_1);
+		WorldMapWayPointBaseController wayPoint = m_clientWorld.GetWayPoint(p1);
 		if (wayPoint != null)
 		{
-			_1 = wayPoint.WayPointInfo;
-			_1 = wayPoint.transform.position;
+			p2 = wayPoint.WayPointInfo;
+			p3 = wayPoint.transform.position;
 			return true;
 		}
 		return false;
 	}
 
-	public bool CanMoveToWaypoint(int _1)
+	public bool CanMoveToWaypoint(int p1)
 	{
-		WorldMapWayPointBaseController wayPoint = m_clientWorld.GetWayPoint(_1);
+		WorldMapWayPointBaseController wayPoint = m_clientWorld.GetWayPoint(p1);
 		if (wayPoint != null)
 		{
 			WayPointState getState = wayPoint.GetState;
@@ -359,25 +359,25 @@ public class WorldPathfinder
 		return false;
 	}
 
-	public bool FindPath(WorldMapTaskBase _1, int _1, int _1, List<int> _1, bool _1)
+	public bool FindPath(WorldMapTaskBase p1, int p2, int p3, List<int> p4, bool p5)
 	{
 		InitiatePathfind();
-		m_clientWorld = _1;
-		m_isCheckWaypointStatus = _1;
-		if (!GetWaypoint(_1, out var _2, out var _3))
+		m_clientWorld = p1;
+		m_isCheckWaypointStatus = p5;
+		if (!GetWaypoint(p2, out var p6, out var p7))
 		{
 			return false;
 		}
-		if (!GetWaypoint(_1, out var _4, out var _5))
+		if (!GetWaypoint(p3, out var p8, out var p9))
 		{
 			return false;
 		}
 		WorldPathNode worldPathNode = AllocatePathNode();
-		worldPathNode.m_wayPointInfo = _2;
-		worldPathNode.m_position = _3;
+		worldPathNode.m_wayPointInfo = p6;
+		worldPathNode.m_position = p7;
 		WorldPathNode worldPathNode2 = AllocatePathNode();
-		worldPathNode2.m_wayPointInfo = _4;
-		worldPathNode2.m_position = _5;
+		worldPathNode2.m_wayPointInfo = p8;
+		worldPathNode2.m_position = p9;
 		SetStartAndGoalStates(worldPathNode, worldPathNode2);
 		do
 		{
@@ -387,7 +387,7 @@ public class WorldPathfinder
 		if (m_State == SearchState.Succeeded)
 		{
 			WorldPathNode solutionStart = GetSolutionStart();
-			_1.Add(solutionStart.m_wayPointInfo.m_id);
+			p4.Add(solutionStart.m_wayPointInfo.m_id);
 			while (true)
 			{
 				solutionStart = GetSolutionNext();
@@ -395,7 +395,7 @@ public class WorldPathfinder
 				{
 					break;
 				}
-				_1.Add(solutionStart.m_wayPointInfo.m_id);
+				p4.Add(solutionStart.m_wayPointInfo.m_id);
 			}
 			FreeSolutionNodes();
 			return true;

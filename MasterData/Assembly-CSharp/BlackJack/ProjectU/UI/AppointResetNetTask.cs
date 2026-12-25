@@ -31,9 +31,9 @@ public class AppointResetNetTask : NetWorkTaskBase
 		return GameStaticVar.playerContext.SendAppointResetReq();
 	}
 
-	protected void OnAppointResetAck(int _1)
+	protected void OnAppointResetAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

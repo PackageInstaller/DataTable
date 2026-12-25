@@ -219,7 +219,7 @@ public sealed class ConfigDataFishInfo : IMessage<ConfigDataFishInfo>, IMessage,
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataFishInfo()
@@ -227,22 +227,22 @@ public sealed class ConfigDataFishInfo : IMessage<ConfigDataFishInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFishInfo(ConfigDataFishInfo _1)
+	public ConfigDataFishInfo(ConfigDataFishInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Icon_ = _1.Icon_;
-		MoveSpeed_ = _1.MoveSpeed_;
-		AddSpeed_ = _1.AddSpeed_;
-		ProgessSpeed_ = _1.ProgessSpeed_;
-		OriginMinus_ = _1.OriginMinus_;
-		Rarity_ = _1.Rarity_;
-		Energy_ = _1.Energy_;
-		Score_ = _1.Score_;
-		MinusSpeed_ = _1.MinusSpeed_;
-		ActionWeightList_ = _1.ActionWeightList_.Clone();
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Icon_ = p1.Icon_;
+		MoveSpeed_ = p1.MoveSpeed_;
+		AddSpeed_ = p1.AddSpeed_;
+		ProgessSpeed_ = p1.ProgessSpeed_;
+		OriginMinus_ = p1.OriginMinus_;
+		Rarity_ = p1.Rarity_;
+		Energy_ = p1.Energy_;
+		Score_ = p1.Score_;
+		MinusSpeed_ = p1.MinusSpeed_;
+		ActionWeightList_ = p1.ActionWeightList_.Clone();
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -252,71 +252,71 @@ public sealed class ConfigDataFishInfo : IMessage<ConfigDataFishInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFishInfo);
+		return Equals(p1 as ConfigDataFishInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFishInfo _1)
+	public bool Equals(ConfigDataFishInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (MoveSpeed != _1.MoveSpeed)
+		if (MoveSpeed != p1.MoveSpeed)
 		{
 			return false;
 		}
-		if (AddSpeed != _1.AddSpeed)
+		if (AddSpeed != p1.AddSpeed)
 		{
 			return false;
 		}
-		if (ProgessSpeed != _1.ProgessSpeed)
+		if (ProgessSpeed != p1.ProgessSpeed)
 		{
 			return false;
 		}
-		if (OriginMinus != _1.OriginMinus)
+		if (OriginMinus != p1.OriginMinus)
 		{
 			return false;
 		}
-		if (Rarity != _1.Rarity)
+		if (Rarity != p1.Rarity)
 		{
 			return false;
 		}
-		if (Energy != _1.Energy)
+		if (Energy != p1.Energy)
 		{
 			return false;
 		}
-		if (Score != _1.Score)
+		if (Score != p1.Score)
 		{
 			return false;
 		}
-		if (MinusSpeed != _1.MinusSpeed)
+		if (MinusSpeed != p1.MinusSpeed)
 		{
 			return false;
 		}
-		if (!ActionWeightList_.Equals(_1.ActionWeightList_))
+		if (!ActionWeightList_.Equals(p1.ActionWeightList_))
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -382,67 +382,67 @@ public sealed class ConfigDataFishInfo : IMessage<ConfigDataFishInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(26);
+			p1.WriteString(Icon);
 		}
 		if (MoveSpeed != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(MoveSpeed);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(MoveSpeed);
 		}
 		if (AddSpeed != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(AddSpeed);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(AddSpeed);
 		}
 		if (ProgessSpeed != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ProgessSpeed);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ProgessSpeed);
 		}
 		if (OriginMinus != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(OriginMinus);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(OriginMinus);
 		}
 		if (Rarity != Rarity.Rarity_None)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteEnum((int)Rarity);
+			p1.WriteRawTag(64);
+			p1.WriteEnum((int)Rarity);
 		}
 		if (Energy != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(Energy);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(Energy);
 		}
 		if (Score != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(Score);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(Score);
 		}
 		if (MinusSpeed != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(MinusSpeed);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(MinusSpeed);
 		}
-		ActionWeightList_.WriteTo(_1, _repeated_ActionWeightList_codec);
+		ActionWeightList_.WriteTo(p1, _repeated_ActionWeightList_codec);
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -503,56 +503,56 @@ public sealed class ConfigDataFishInfo : IMessage<ConfigDataFishInfo>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFishInfo _1)
+	public void MergeFrom(ConfigDataFishInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.MoveSpeed != 0)
+		if (p1.MoveSpeed != 0)
 		{
-			MoveSpeed = _1.MoveSpeed;
+			MoveSpeed = p1.MoveSpeed;
 		}
-		if (_1.AddSpeed != 0)
+		if (p1.AddSpeed != 0)
 		{
-			AddSpeed = _1.AddSpeed;
+			AddSpeed = p1.AddSpeed;
 		}
-		if (_1.ProgessSpeed != 0)
+		if (p1.ProgessSpeed != 0)
 		{
-			ProgessSpeed = _1.ProgessSpeed;
+			ProgessSpeed = p1.ProgessSpeed;
 		}
-		if (_1.OriginMinus != 0)
+		if (p1.OriginMinus != 0)
 		{
-			OriginMinus = _1.OriginMinus;
+			OriginMinus = p1.OriginMinus;
 		}
-		if (_1.Rarity != Rarity.Rarity_None)
+		if (p1.Rarity != Rarity.Rarity_None)
 		{
-			Rarity = _1.Rarity;
+			Rarity = p1.Rarity;
 		}
-		if (_1.Energy != 0)
+		if (p1.Energy != 0)
 		{
-			Energy = _1.Energy;
+			Energy = p1.Energy;
 		}
-		if (_1.Score != 0)
+		if (p1.Score != 0)
 		{
-			Score = _1.Score;
+			Score = p1.Score;
 		}
-		if (_1.MinusSpeed != 0)
+		if (p1.MinusSpeed != 0)
 		{
-			MinusSpeed = _1.MinusSpeed;
+			MinusSpeed = p1.MinusSpeed;
 		}
 		if (ActionWeightList_ == CommonFields.DefaultFishBehaviors)
 		{
 			ActionWeightList_ = CommonFields.TempFishBehaviors;
-			ActionWeightList_.Add(_1.ActionWeightList_);
+			ActionWeightList_.Add(p1.ActionWeightList_);
 			if (ActionWeightList_.Count != 0)
 			{
 				CommonFields.TempFishBehaviors = new RepeatedField<FishBehavior>();
@@ -564,61 +564,61 @@ public sealed class ConfigDataFishInfo : IMessage<ConfigDataFishInfo>, IMessage,
 		}
 		else
 		{
-			ActionWeightList_.Add(_1.ActionWeightList_);
+			ActionWeightList_.Add(p1.ActionWeightList_);
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				MoveSpeed = _1.ReadInt32();
+				MoveSpeed = p1.ReadInt32();
 				break;
 			case 40u:
-				AddSpeed = _1.ReadInt32();
+				AddSpeed = p1.ReadInt32();
 				break;
 			case 48u:
-				ProgessSpeed = _1.ReadInt32();
+				ProgessSpeed = p1.ReadInt32();
 				break;
 			case 56u:
-				OriginMinus = _1.ReadInt32();
+				OriginMinus = p1.ReadInt32();
 				break;
 			case 64u:
-				Rarity_ = (Rarity)_1.ReadEnum();
+				Rarity_ = (Rarity)p1.ReadEnum();
 				break;
 			case 72u:
-				Energy = _1.ReadInt32();
+				Energy = p1.ReadInt32();
 				break;
 			case 80u:
-				Score = _1.ReadInt32();
+				Score = p1.ReadInt32();
 				break;
 			case 88u:
-				MinusSpeed = _1.ReadInt32();
+				MinusSpeed = p1.ReadInt32();
 				break;
 			case 98u:
 				if (ActionWeightList_ == CommonFields.DefaultFishBehaviors)
 				{
 					ActionWeightList_ = CommonFields.TempFishBehaviors;
-					ActionWeightList_.AddEntriesFrom(_1, _repeated_ActionWeightList_codec);
+					ActionWeightList_.AddEntriesFrom(p1, _repeated_ActionWeightList_codec);
 					if (ActionWeightList_.Count != 0)
 					{
 						CommonFields.TempFishBehaviors = new RepeatedField<FishBehavior>();
@@ -630,11 +630,11 @@ public sealed class ConfigDataFishInfo : IMessage<ConfigDataFishInfo>, IMessage,
 				}
 				else
 				{
-					ActionWeightList_.AddEntriesFrom(_1, _repeated_ActionWeightList_codec);
+					ActionWeightList_.AddEntriesFrom(p1, _repeated_ActionWeightList_codec);
 				}
 				break;
 			case 106u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

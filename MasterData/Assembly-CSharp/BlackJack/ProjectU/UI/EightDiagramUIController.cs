@@ -71,15 +71,15 @@ public class EightDiagramUIController : UIControllerBase
 	[AutoBind("./BGGroup/SceneDummy", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_sceneDummy;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ShowView(ConfigDataEightDiagramEntryInfo _1)
+	public void ShowView(ConfigDataEightDiagramEntryInfo p1)
 	{
-		m_entryInfo = _1;
+		m_entryInfo = p1;
 		if (m_entryInfo == null)
 		{
 			Debug.LogError("in EightDiagramUIController, get conf error !!!");
@@ -144,34 +144,34 @@ public class EightDiagramUIController : UIControllerBase
 			Debug.LogError("In boss , get conf error !!!!");
 			return;
 		}
-		int  = 0;
-		bool flag = EightDiagramUtils.IsLevelPass(configDataEightDiagramLevelInfo.ID, ref );
-		string text = "1";
+		int p = 0;
+		bool flag = EightDiagramUtils.IsLevelPass(configDataEightDiagramLevelInfo.ID, ref p);
+		string p2 = "1";
 		if (configDataEightDiagramLevelInfo.ActorSign == ActorSign.ActorSign_Fire)
 		{
-			text = "1";
+			p2 = "1";
 		}
 		else if (configDataEightDiagramLevelInfo.ActorSign == ActorSign.ActorSign_Ice)
 		{
-			text = "2";
+			p2 = "2";
 		}
 		else if (configDataEightDiagramLevelInfo.ActorSign == ActorSign.ActorSign_Electricity)
 		{
-			text = "3";
+			p2 = "3";
 		}
 		else if (configDataEightDiagramLevelInfo.ActorSign == ActorSign.ActorSign_Light)
 		{
-			text = "4";
+			p2 = "4";
 		}
 		else if (configDataEightDiagramLevelInfo.ActorSign == ActorSign.ActorSign_Shadow)
 		{
-			text = "5";
+			p2 = "5";
 		}
 		else if (configDataEightDiagramLevelInfo.ActorSign == ActorSign.ActorSign_Dusk)
 		{
-			text = "6";
+			p2 = "6";
 		}
-		m_colorState.SetToUIStateExtra(text);
+		m_colorState.SetToUIStateExtra(p2);
 		if (m_spineActor == null)
 		{
 			m_spineActor = EightDiagramUtils.CreateBgSpine(configDataEightDiagramLevelInfo.ActorSign, m_sceneDummy);
@@ -180,17 +180,17 @@ public class EightDiagramUIController : UIControllerBase
 		{
 			if (m_spineActor != null)
 			{
-				m_spineActor.Play("idle3", 0f, _1: true, () =>
+				m_spineActor.Play("idle3", 0f, p3: true, () =>
 				{
 				});
 			}
 			return;
 		}
-		bool flag2 = GameStaticVar.gamePlayer._0024pQD(configDataEightDiagramLevelInfo.ID, _1: false, out var _);
+		bool flag2 = GameStaticVar.gamePlayer._0024rRD(configDataEightDiagramLevelInfo.ID, p2: false, out var _);
 		m_doorState.SetToUIStateExtra(flag2 ? "ClosedToOpen" : "Closed");
 		if (m_spineActor != null)
 		{
-			m_spineActor.Play(flag2 ? "idle2" : "idle1", 0f, _1: true, () =>
+			m_spineActor.Play(flag2 ? "idle2" : "idle1", 0f, p3: true, () =>
 			{
 			});
 		}
@@ -206,19 +206,19 @@ public class EightDiagramUIController : UIControllerBase
 		}
 	}
 
-	private void EventOnClick(EightDiagramItemUICtrl _1)
+	private void EventOnClick(EightDiagramItemUICtrl p1)
 	{
 		if (EventOnAssisClick != null)
 		{
-			EventOnAssisClick(_1);
+			EventOnAssisClick(p1);
 		}
 	}
 
-	private void OnBattleClick(EightDiagramEntryBtnUICtrl _1)
+	private void OnBattleClick(EightDiagramEntryBtnUICtrl p1)
 	{
 		if (EventOnBattleClick != null)
 		{
-			EventOnBattleClick(_1.m_levelInfo);
+			EventOnBattleClick(p1.m_levelInfo);
 		}
 	}
 }

@@ -43,14 +43,14 @@ public class ArenaLevelUpUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static ArenaLevelUpUITask StartTask(int _1, int _1, int _1, Action _1)
+	public static ArenaLevelUpUITask StartTask(int p1, int p2, int p3, Action p4)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(ArenaLevelUpUITask).Name);
-		uIIntentCustom.SetParam("seasonId", _1);
-		uIIntentCustom.SetParam("preLevel", _1);
-		uIIntentCustom.SetParam("postLevel", _1);
-		uIIntentCustom.SetParam("actionOnEnd", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is ArenaLevelUpUITask result))
+		uIIntentCustom.SetParam("seasonId", p1);
+		uIIntentCustom.SetParam("preLevel", p2);
+		uIIntentCustom.SetParam("postLevel", p3);
+		uIIntentCustom.SetParam("actionOnEnd", p4);
+		if (!(UIManager.Instance.StartUITask(uIIntentCustom, p2: true) is ArenaLevelUpUITask result))
 		{
 			Debug.LogError("start ArenaLevelUpUITask error! ");
 			return null;
@@ -58,30 +58,30 @@ public class ArenaLevelUpUITask : UITask
 		return result;
 	}
 
-	public ArenaLevelUpUITask(string _1)
-		: base(_1)
+	public ArenaLevelUpUITask(string p1)
+		: base(p1)
 	{
 		RegisterListener();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		AnalyzeIntent(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
-	private void AnalyzeIntent(UIIntentCustom _1)
+	private void AnalyzeIntent(UIIntentCustom p1)
 	{
-		m_seasonId = _1.GetStructParam<int>("seasonId");
-		m_preLevel = _1.GetStructParam<int>("preLevel");
-		m_postLevel = _1.GetStructParam<int>("postLevel");
-		m_actionOnEnd = _1.GetClassParam<Action>("actionOnEnd");
+		m_seasonId = p1.GetStructParam<int>("seasonId");
+		m_preLevel = p1.GetStructParam<int>("preLevel");
+		m_postLevel = p1.GetStructParam<int>("postLevel");
+		m_actionOnEnd = p1.GetClassParam<Action>("actionOnEnd");
 	}
 
 	protected override void InitAllUIControllers()

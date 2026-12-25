@@ -63,15 +63,15 @@ public sealed class CliqueEventItemUICtrl : UIControllerBase
 		m_GetRwdBtn.OnClick.AddListener(OnGetRwd);
 	}
 
-	public void ShowEvent(int _1, CliqueMissionInfo _1)
+	public void ShowEvent(int p1, CliqueMissionInfo p2)
 	{
-		ConfigDataCliqueMission configDataCliqueMission = ConfigDataLoader.Instance.GetConfigDataCliqueMission(_1);
-		ShowState(_1);
+		ConfigDataCliqueMission configDataCliqueMission = ConfigDataLoader.Instance.GetConfigDataCliqueMission(p1);
+		ShowState(p2);
 		if (configDataCliqueMission != null)
 		{
 			if (configDataCliqueMission.ShowType == 1)
 			{
-				if (_1 == null)
+				if (p2 == null)
 				{
 					m_uiIconState.SetToUIStateExtra("BranchLock");
 				}
@@ -82,7 +82,7 @@ public sealed class CliqueEventItemUICtrl : UIControllerBase
 			}
 			else if (configDataCliqueMission.ShowType == 2)
 			{
-				if (_1 == null)
+				if (p2 == null)
 				{
 					m_uiIconState.SetToUIStateExtra("QiLock");
 				}
@@ -91,7 +91,7 @@ public sealed class CliqueEventItemUICtrl : UIControllerBase
 					m_uiIconState.SetToUIStateExtra("Qi");
 				}
 			}
-			else if (_1 == null)
+			else if (p2 == null)
 			{
 				m_uiIconState.SetToUIStateExtra("YiLock");
 			}
@@ -99,12 +99,12 @@ public sealed class CliqueEventItemUICtrl : UIControllerBase
 			{
 				m_uiIconState.SetToUIStateExtra("Yi");
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				string text = ConfigDataUtils._0024MGb(configDataCliqueMission.NameStrKey);
+				string text = ConfigDataUtils._0024Shb(configDataCliqueMission.NameStrKey);
 				if (string.IsNullOrEmpty(text))
 				{
-					text = ConfigDataUtils._0024MGb(configDataCliqueMission.NameStrKey);
+					text = ConfigDataUtils._0024Shb(configDataCliqueMission.NameStrKey);
 				}
 				m_txtName.text = text;
 			}
@@ -116,19 +116,19 @@ public sealed class CliqueEventItemUICtrl : UIControllerBase
 		m_Cfg = configDataCliqueMission;
 	}
 
-	public void ShowState(CliqueMissionInfo _1)
+	public void ShowState(CliqueMissionInfo p1)
 	{
-		m_redMark.SetActiveSafely(_1: false);
-		if (_1 != null)
+		m_redMark.SetActiveSafely(p2: false);
+		if (p1 != null)
 		{
-			switch (_1.State)
+			switch (p1.State)
 			{
 			case CliqueMissionState.Accept:
 				m_uiState.SetToUIStateExtra("CompleteNoReceive");
 				break;
 			case CliqueMissionState.Completed:
 				m_uiState.SetToUIStateExtra("CompleteNoReceive");
-				m_redMark.SetActiveSafely(_1: true);
+				m_redMark.SetActiveSafely(p2: true);
 				break;
 			case CliqueMissionState.GainReward:
 				m_uiState.SetToUIStateExtra("CompleteReceived");
@@ -139,14 +139,14 @@ public sealed class CliqueEventItemUICtrl : UIControllerBase
 		{
 			m_uiState.SetToUIStateExtra("UnFinished");
 		}
-		m_missionInfo = _1;
+		m_missionInfo = p1;
 	}
 
 	private void OnTip()
 	{
 		if (m_Cfg != null)
 		{
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024MGb(m_Cfg.ClueStrKey));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Shb(m_Cfg.ClueStrKey));
 		}
 	}
 

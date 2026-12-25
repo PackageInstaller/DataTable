@@ -54,12 +54,12 @@ public sealed class EquipSeparatorDataSectionNtf : IMessage<EquipSeparatorDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public EquipSeparatorDataSectionNtf(EquipSeparatorDataSectionNtf _1)
+	public EquipSeparatorDataSectionNtf(EquipSeparatorDataSectionNtf p1)
 		: this()
 	{
-		Version_ = _1.Version_;
-		AllEntityInfos_ = _1.AllEntityInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Version_ = p1.Version_;
+		AllEntityInfos_ = p1.AllEntityInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class EquipSeparatorDataSectionNtf : IMessage<EquipSeparatorDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as EquipSeparatorDataSectionNtf);
+		return Equals(p1 as EquipSeparatorDataSectionNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(EquipSeparatorDataSectionNtf _1)
+	public bool Equals(EquipSeparatorDataSectionNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Version != _1.Version)
+		if (Version != p1.Version)
 		{
 			return false;
 		}
-		if (!AllEntityInfos_.Equals(_1.AllEntityInfos_))
+		if (!AllEntityInfos_.Equals(p1.AllEntityInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class EquipSeparatorDataSectionNtf : IMessage<EquipSeparatorDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Version != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt32(Version);
+			p1.WriteRawTag(8);
+			p1.WriteUInt32(Version);
 		}
-		AllEntityInfos_.WriteTo(_1, _repeated_AllEntityInfos_codec);
+		AllEntityInfos_.WriteTo(p1, _repeated_AllEntityInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class EquipSeparatorDataSectionNtf : IMessage<EquipSeparatorDataSe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(EquipSeparatorDataSectionNtf _1)
+	public void MergeFrom(EquipSeparatorDataSectionNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Version != 0)
+			if (p1.Version != 0)
 			{
-				Version = _1.Version;
+				Version = p1.Version;
 			}
-			AllEntityInfos_.Add(_1.AllEntityInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			AllEntityInfos_.Add(p1.AllEntityInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Version = _1.ReadUInt32();
+				Version = p1.ReadUInt32();
 				break;
 			case 18u:
-				AllEntityInfos_.AddEntriesFrom(_1, _repeated_AllEntityInfos_codec);
+				AllEntityInfos_.AddEntriesFrom(p1, _repeated_AllEntityInfos_codec);
 				break;
 			}
 		}

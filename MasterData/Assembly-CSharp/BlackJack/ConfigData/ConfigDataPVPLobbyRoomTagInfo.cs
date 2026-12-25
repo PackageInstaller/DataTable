@@ -26,7 +26,7 @@ public sealed class ConfigDataPVPLobbyRoomTagInfo : IMessage<ConfigDataPVPLobbyR
 
 	public const int BattleModesFieldNumber = 4;
 
-	private static readonly FieldCodec<PVPLobbyBattleModeType> _repeated_BattleModes_codec = FieldCodec.ForEnum(34u, (PVPLobbyBattleModeType result) => (int)result, (int result) => (PVPLobbyBattleModeType)result);
+	private static readonly FieldCodec<PVPLobbyBattleModeType> _repeated_BattleModes_codec = FieldCodec.ForEnum(34u, (PVPLobbyBattleModeType p1) => (int)p1, (int p1) => (PVPLobbyBattleModeType)p1);
 
 	private RepeatedField<PVPLobbyBattleModeType> BattleModes_ = CommonFields.DefaultPVPLobbyBattleModeTypes;
 
@@ -113,7 +113,7 @@ public sealed class ConfigDataPVPLobbyRoomTagInfo : IMessage<ConfigDataPVPLobbyR
 		}
 	}
 
-	public string TagName => ConfigDataUtils._0024MGb(TagNameStrKey);
+	public string TagName => ConfigDataUtils._0024Shb(TagNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string TagDescStrKey
@@ -128,7 +128,7 @@ public sealed class ConfigDataPVPLobbyRoomTagInfo : IMessage<ConfigDataPVPLobbyR
 		}
 	}
 
-	public string TagDesc => ConfigDataUtils._0024MGb(TagDescStrKey);
+	public string TagDesc => ConfigDataUtils._0024Shb(TagDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPVPLobbyRoomTagInfo()
@@ -136,17 +136,17 @@ public sealed class ConfigDataPVPLobbyRoomTagInfo : IMessage<ConfigDataPVPLobbyR
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPVPLobbyRoomTagInfo(ConfigDataPVPLobbyRoomTagInfo _1)
+	public ConfigDataPVPLobbyRoomTagInfo(ConfigDataPVPLobbyRoomTagInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		RoomTagCondition_ = _1.RoomTagCondition_.Clone();
-		BattleModes_ = _1.BattleModes_.Clone();
-		TagColorId_ = _1.TagColorId_;
-		GroupId_ = _1.GroupId_;
-		TagNameStrKey_ = _1.TagNameStrKey_;
-		TagDescStrKey_ = _1.TagDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		RoomTagCondition_ = p1.RoomTagCondition_.Clone();
+		BattleModes_ = p1.BattleModes_.Clone();
+		TagColorId_ = p1.TagColorId_;
+		GroupId_ = p1.GroupId_;
+		TagNameStrKey_ = p1.TagNameStrKey_;
+		TagDescStrKey_ = p1.TagDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -156,51 +156,51 @@ public sealed class ConfigDataPVPLobbyRoomTagInfo : IMessage<ConfigDataPVPLobbyR
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPVPLobbyRoomTagInfo);
+		return Equals(p1 as ConfigDataPVPLobbyRoomTagInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPVPLobbyRoomTagInfo _1)
+	public bool Equals(ConfigDataPVPLobbyRoomTagInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!RoomTagCondition_.Equals(_1.RoomTagCondition_))
+		if (!RoomTagCondition_.Equals(p1.RoomTagCondition_))
 		{
 			return false;
 		}
-		if (!BattleModes_.Equals(_1.BattleModes_))
+		if (!BattleModes_.Equals(p1.BattleModes_))
 		{
 			return false;
 		}
-		if (TagColorId != _1.TagColorId)
+		if (TagColorId != p1.TagColorId)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (TagNameStrKey != _1.TagNameStrKey)
+		if (TagNameStrKey != p1.TagNameStrKey)
 		{
 			return false;
 		}
-		if (TagDescStrKey != _1.TagDescStrKey)
+		if (TagDescStrKey != p1.TagDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -243,38 +243,38 @@ public sealed class ConfigDataPVPLobbyRoomTagInfo : IMessage<ConfigDataPVPLobbyR
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		RoomTagCondition_.WriteTo(_1, _repeated_RoomTagCondition_codec);
-		BattleModes_.WriteTo(_1, _repeated_BattleModes_codec);
+		RoomTagCondition_.WriteTo(p1, _repeated_RoomTagCondition_codec);
+		BattleModes_.WriteTo(p1, _repeated_BattleModes_codec);
 		if (TagColorId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(TagColorId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(TagColorId);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(GroupId);
 		}
 		if (TagNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(TagNameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(TagNameStrKey);
 		}
 		if (TagDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(TagDescStrKey);
+			p1.WriteRawTag(66);
+			p1.WriteString(TagDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -312,20 +312,20 @@ public sealed class ConfigDataPVPLobbyRoomTagInfo : IMessage<ConfigDataPVPLobbyR
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPVPLobbyRoomTagInfo _1)
+	public void MergeFrom(ConfigDataPVPLobbyRoomTagInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (RoomTagCondition_ == CommonFields.DefaultTagConditions)
 		{
 			RoomTagCondition_ = CommonFields.TempTagConditions;
-			RoomTagCondition_.Add(_1.RoomTagCondition_);
+			RoomTagCondition_.Add(p1.RoomTagCondition_);
 			if (RoomTagCondition_.Count != 0)
 			{
 				CommonFields.TempTagConditions = new RepeatedField<TagCondition>();
@@ -337,12 +337,12 @@ public sealed class ConfigDataPVPLobbyRoomTagInfo : IMessage<ConfigDataPVPLobbyR
 		}
 		else
 		{
-			RoomTagCondition_.Add(_1.RoomTagCondition_);
+			RoomTagCondition_.Add(p1.RoomTagCondition_);
 		}
 		if (BattleModes_ == CommonFields.DefaultPVPLobbyBattleModeTypes)
 		{
 			BattleModes_ = CommonFields.TempPVPLobbyBattleModeTypes;
-			BattleModes_.Add(_1.BattleModes_);
+			BattleModes_.Add(p1.BattleModes_);
 			if (BattleModes_.Count != 0)
 			{
 				CommonFields.TempPVPLobbyBattleModeTypes = new RepeatedField<PVPLobbyBattleModeType>();
@@ -354,46 +354,46 @@ public sealed class ConfigDataPVPLobbyRoomTagInfo : IMessage<ConfigDataPVPLobbyR
 		}
 		else
 		{
-			BattleModes_.Add(_1.BattleModes_);
+			BattleModes_.Add(p1.BattleModes_);
 		}
-		if (_1.TagColorId != 0)
+		if (p1.TagColorId != 0)
 		{
-			TagColorId = _1.TagColorId;
+			TagColorId = p1.TagColorId;
 		}
-		if (_1.GroupId != 0)
+		if (p1.GroupId != 0)
 		{
-			GroupId = _1.GroupId;
+			GroupId = p1.GroupId;
 		}
-		if (_1.TagNameStrKey.Length != 0)
+		if (p1.TagNameStrKey.Length != 0)
 		{
-			TagNameStrKey = _1.TagNameStrKey;
+			TagNameStrKey = p1.TagNameStrKey;
 		}
-		if (_1.TagDescStrKey.Length != 0)
+		if (p1.TagDescStrKey.Length != 0)
 		{
-			TagDescStrKey = _1.TagDescStrKey;
+			TagDescStrKey = p1.TagDescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
 				if (RoomTagCondition_ == CommonFields.DefaultTagConditions)
 				{
 					RoomTagCondition_ = CommonFields.TempTagConditions;
-					RoomTagCondition_.AddEntriesFrom(_1, _repeated_RoomTagCondition_codec);
+					RoomTagCondition_.AddEntriesFrom(p1, _repeated_RoomTagCondition_codec);
 					if (RoomTagCondition_.Count != 0)
 					{
 						CommonFields.TempTagConditions = new RepeatedField<TagCondition>();
@@ -405,7 +405,7 @@ public sealed class ConfigDataPVPLobbyRoomTagInfo : IMessage<ConfigDataPVPLobbyR
 				}
 				else
 				{
-					RoomTagCondition_.AddEntriesFrom(_1, _repeated_RoomTagCondition_codec);
+					RoomTagCondition_.AddEntriesFrom(p1, _repeated_RoomTagCondition_codec);
 				}
 				break;
 			case 32u:
@@ -413,7 +413,7 @@ public sealed class ConfigDataPVPLobbyRoomTagInfo : IMessage<ConfigDataPVPLobbyR
 				if (BattleModes_ == CommonFields.DefaultPVPLobbyBattleModeTypes)
 				{
 					BattleModes_ = CommonFields.TempPVPLobbyBattleModeTypes;
-					BattleModes_.AddEntriesFrom(_1, _repeated_BattleModes_codec);
+					BattleModes_.AddEntriesFrom(p1, _repeated_BattleModes_codec);
 					if (BattleModes_.Count != 0)
 					{
 						CommonFields.TempPVPLobbyBattleModeTypes = new RepeatedField<PVPLobbyBattleModeType>();
@@ -425,20 +425,20 @@ public sealed class ConfigDataPVPLobbyRoomTagInfo : IMessage<ConfigDataPVPLobbyR
 				}
 				else
 				{
-					BattleModes_.AddEntriesFrom(_1, _repeated_BattleModes_codec);
+					BattleModes_.AddEntriesFrom(p1, _repeated_BattleModes_codec);
 				}
 				break;
 			case 40u:
-				TagColorId = _1.ReadInt32();
+				TagColorId = p1.ReadInt32();
 				break;
 			case 48u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 58u:
-				TagNameStrKey = string.Intern(_1.ReadString());
+				TagNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 66u:
-				TagDescStrKey = string.Intern(_1.ReadString());
+				TagDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

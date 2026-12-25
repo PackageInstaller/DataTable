@@ -12,7 +12,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Name)
+public sealed class CampBookUITask(string p1) : UITask(typeof(CampBookUITask).Name)
 {
 	private static CampBookUITask m_instance;
 
@@ -70,11 +70,11 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CampBookUITask StartUITask(UIIntent _1, GameFunctionType _1 = GameFunctionType.GameFunctionType_None, Action _1 = null)
+	public static CampBookUITask StartUITask(UIIntent p1, GameFunctionType p2 = GameFunctionType.GameFunctionType_None, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CampBookUITask).Name);
-		uIIntentReturnable.SetParam("GameFunctionType", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is CampBookUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CampBookUITask).Name);
+		uIIntentReturnable.SetParam("GameFunctionType", p2);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) is CampBookUITask result))
 		{
 			Debug.LogError("start CampBookUITask error! ");
 			return null;
@@ -82,10 +82,10 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		m_instance = this;
-		InitFromIntent(_1 as UIIntentCustom);
+		InitFromIntent(p1 as UIIntentCustom);
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
 		if (CampMapTask.IsActive)
 		{
@@ -95,7 +95,7 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -110,9 +110,9 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1 as UIIntentCustom);
+		InitFromIntent(p1 as UIIntentCustom);
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
 		if (CampMapTask.IsActive)
 		{
@@ -122,12 +122,12 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1 as UIIntentCustom);
+		InitFromIntent(p1 as UIIntentCustom);
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
 		if (CampMapTask.IsActive)
 		{
@@ -137,7 +137,7 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -182,23 +182,23 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 		if (m_mainCtrl != null)
 		{
 			m_mainCtrl.SetButtonClickListener("m_backButton", OnCloseCb);
-			m_mainCtrl.SetButtonClickListener("m_book1Button", delegate
+			m_mainCtrl.SetButtonClickListener("m_book1Button", (UIControllerBase p1) =>
 			{
 				BottomBtnCb(GameFunctionType.GameFunctionType_Diary);
 			});
-			m_mainCtrl.SetButtonClickListener("m_book2Button", delegate
+			m_mainCtrl.SetButtonClickListener("m_book2Button", (UIControllerBase p1) =>
 			{
 				BottomBtnCb(GameFunctionType.GameFunctionType_BambooRoom);
 			});
-			m_mainCtrl.SetButtonClickListener("m_book3Button", delegate
+			m_mainCtrl.SetButtonClickListener("m_book3Button", (UIControllerBase p1) =>
 			{
 				BottomBtnCb(GameFunctionType.GameFunctionType_ShareBook);
 			});
-			m_mainCtrl.SetButtonClickListener("m_book4Button", delegate
+			m_mainCtrl.SetButtonClickListener("m_book4Button", (UIControllerBase p1) =>
 			{
 				BottomBtnCb(GameFunctionType.GameFunctionType_YiJianLu);
 			});
-			m_mainCtrl.SetButtonClickListener("m_book5Button", delegate
+			m_mainCtrl.SetButtonClickListener("m_book5Button", (UIControllerBase p1) =>
 			{
 				BottomBtnCb(GameFunctionType.GameFunctionType_Atlas);
 			});
@@ -207,12 +207,12 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 		if (m_bottomCtrl != null)
 		{
 			m_bottomCtrl.EventGoToFunc += OnBottomUIController_EventGoToFunc;
-			m_bottomCtrl.SetButtonClickListener("m_collectionButton", delegate
+			m_bottomCtrl.SetButtonClickListener("m_collectionButton", (UIControllerBase p1) =>
 			{
 				BottomBtnCb(GameFunctionType.GameFunctionType_ULRBox);
 			});
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.Cam_Diary_Exp_Add, OnCampDiaryExpAddCb);
+		Singleton<EventManager>.Instance._0024wob(EventID.Cam_Diary_Exp_Add, OnCampDiaryExpAddCb);
 	}
 
 	protected override void ClearAllContextAndRes()
@@ -221,7 +221,7 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 		{
 			m_bottomCtrl.EventGoToFunc -= OnBottomUIController_EventGoToFunc;
 		}
-		Singleton<EventManager>.Instance._0024SNb(EventID.Cam_Diary_Exp_Add, OnCampDiaryExpAddCb);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Cam_Diary_Exp_Add, OnCampDiaryExpAddCb);
 		base.ClearAllContextAndRes();
 	}
 
@@ -246,7 +246,7 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 		}
 		Debug.Log($"[CampBookUITask] UpdateView funcType {m_funcType}");
 		CampDiaryUtils.UpdateRedPoint();
@@ -270,10 +270,10 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 		PushCampBookBottomUILayer();
 		if (m_funcType == GameFunctionType.GameFunctionType_YiJianLu)
 		{
-			SetBottomCtrlActive(_1: false);
+			SetBottomCtrlActive(p1: false);
 			return;
 		}
-		SetBottomCtrlActive(_1: true);
+		SetBottomCtrlActive(p1: true);
 		m_bottomCtrl.UpdateView(m_funcType, m_funcType != GameFunctionType.GameFunctionType_None);
 	}
 
@@ -301,9 +301,9 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 		}
 	}
 
-	public void SetBottomCtrlActive(bool _1)
+	public void SetBottomCtrlActive(bool p1)
 	{
-		m_bottomCtrl.SetActiveSafely(_1);
+		m_bottomCtrl.SetActiveSafely(p1);
 	}
 
 	public void UpdateBottomState()
@@ -318,46 +318,46 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 	{
 	}
 
-	private void OnCloseCb(UIControllerBase _1)
+	private void OnCloseCb(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
 		});
 	}
 
-	private void BottomBtnCb(GameFunctionType _1)
+	private void BottomBtnCb(GameFunctionType p1)
 	{
-		OnBottomUIController_EventGoToFunc(_1);
+		OnBottomUIController_EventGoToFunc(p1);
 	}
 
-	private void OnBottomUIController_EventGoToFunc(GameFunctionType _1)
+	private void OnBottomUIController_EventGoToFunc(GameFunctionType p1)
 	{
-		ClientFuncEntry clientFuncEntry = ClientFuncEntry.ClientFuncEntry_Memory;
-		switch (_1)
+		ClientFuncEntry p2 = ClientFuncEntry.ClientFuncEntry_Memory;
+		switch (p1)
 		{
 		case GameFunctionType.GameFunctionType_Diary:
-			clientFuncEntry = ClientFuncEntry.ClientFuncEntry_Memory;
+			p2 = ClientFuncEntry.ClientFuncEntry_Memory;
 			break;
 		case GameFunctionType.GameFunctionType_BambooRoom:
-			clientFuncEntry = ClientFuncEntry.ClientFuncEntry_CliqueManual;
+			p2 = ClientFuncEntry.ClientFuncEntry_CliqueManual;
 			break;
 		case GameFunctionType.GameFunctionType_ShareBook:
-			clientFuncEntry = ClientFuncEntry.ClientFuncEntry_LifeRecord;
+			p2 = ClientFuncEntry.ClientFuncEntry_LifeRecord;
 			break;
 		case GameFunctionType.GameFunctionType_YiJianLu:
-			clientFuncEntry = ClientFuncEntry.ClientFuncEntry_YiJianLu;
+			p2 = ClientFuncEntry.ClientFuncEntry_YiJianLu;
 			break;
 		case GameFunctionType.GameFunctionType_Atlas:
-			clientFuncEntry = ClientFuncEntry.ClientFuncEntry_Atlas;
+			p2 = ClientFuncEntry.ClientFuncEntry_Atlas;
 			break;
 		}
-		if (!UIUtility.CheckFunctionGMTClose(clientFuncEntry) && UIUtility.CheckFunctionOpen(_1))
+		if (!UIUtility.CheckFunctionGMTClose(p2) && UIUtility.CheckFunctionOpen(p1))
 		{
-			SetFuncType(_1, "Click");
+			SetFuncType(p1, "Click");
 			UpdateView();
-			switch (_1)
+			switch (p1)
 			{
 			case GameFunctionType.GameFunctionType_Diary:
 				CloseAllTask();
@@ -429,8 +429,8 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 	private void OpenYiJianLu()
 	{
 		CloseAllTask();
-		SetBottomCtrlActive(_1: false);
-		PlayUIProcess(m_mainCtrl.GetYiJianLuOpenEffectUIProcess(), _1: true, delegate
+		SetBottomCtrlActive(p1: false);
+		PlayUIProcess(m_mainCtrl.GetYiJianLuOpenEffectUIProcess(), p2: true, (UIProcess p1, bool p2) =>
 		{
 			YiJianLuMainUITask.StartTask(m_currIntent);
 			if (m_funcTypeFrom == "Click")
@@ -440,9 +440,9 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 		});
 	}
 
-	private void InitFromIntent(UIIntent _1)
+	private void InitFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			GameFunctionType structParam = uIIntentCustom.GetStructParam<GameFunctionType>("GameFunctionType");
 			SetFuncType(structParam, "Intent");
@@ -450,9 +450,9 @@ public sealed class CampBookUITask(string _1) : UITask(typeof(CampBookUITask).Na
 		}
 	}
 
-	private void SetFuncType(GameFunctionType _1, string _1)
+	private void SetFuncType(GameFunctionType p1, string p2)
 	{
-		m_funcType = _1;
-		m_funcTypeFrom = _1;
+		m_funcType = p1;
+		m_funcTypeFrom = p2;
 	}
 }

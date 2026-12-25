@@ -7,10 +7,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class GamePlayerCompULRBox : GamePlayerCompULRBoxBase, IGamePlayerCompULRBox, IGamePlayerCompULRBoxBase, IGamePlayerComp, IGamePlayerULRBoxBase, IGamePlayerULRBox
 {
-	private IULRBoxDataContainer _0024EFb;
+	private IULRBoxDataContainer _0024cgb;
 
-	public GamePlayerCompULRBox(IGamePlayerCompOwner _1)
-		: base(_1)
+	public GamePlayerCompULRBox(IGamePlayerCompOwner p1)
+		: base(p1)
 	{
 	}
 
@@ -20,65 +20,65 @@ public sealed class GamePlayerCompULRBox : GamePlayerCompULRBoxBase, IGamePlayer
 		{
 			return false;
 		}
-		_0024EFb = _0024fQB()._0024lQd() as IULRBoxDataContainer;
+		_0024cgb = _0024NrB()._0024nRd() as IULRBoxDataContainer;
 		return true;
 	}
 
-	public override bool _0024Kvd()
+	public override bool _0024Mwd()
 	{
-		if (!base._0024Kvd())
+		if (!base._0024Mwd())
 		{
 			return false;
 		}
-		_0024mpc();
+		_0024gqc();
 		return true;
 	}
 
-	public IEnumerable<ULRBoxInfo> _0024DDD()
+	public IEnumerable<ULRBoxInfo> _0024FED()
 	{
-		return _0024EFb._0024CKE();
+		return _0024cgb._0024uLE();
 	}
 
-	public bool _0024eDD(int _1, int _1)
+	public bool _0024gED(int p1, int p2)
 	{
-		ULRBoxInfo uLRBoxInfo = _0024EFb._0024dKE(_1);
+		ULRBoxInfo uLRBoxInfo = _0024cgb._0024ULE(p1);
 		if (uLRBoxInfo == null)
 		{
 			return false;
 		}
-		if (!uLRBoxInfo.BoxConf.BoxCardId.Contains(_1))
+		if (!uLRBoxInfo.BoxConf.BoxCardId.Contains(p2))
 		{
 			return false;
 		}
-		ConfigDataULRBoxCardInfo configDataULRBoxCardInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxCardInfo(_1);
+		ConfigDataULRBoxCardInfo configDataULRBoxCardInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxCardInfo(p2);
 		if (configDataULRBoxCardInfo == null)
 		{
 			return false;
 		}
-		int _2;
+		int p3;
 		if (configDataULRBoxCardInfo.UnlockConds.Count > 0)
 		{
-			return m_compConditionBase._0024aPD(configDataULRBoxCardInfo.UnlockConds, out _2);
+			return m_compConditionBase._0024cQD(configDataULRBoxCardInfo.UnlockConds, out p3);
 		}
 		return true;
 	}
 
-	public bool _0024EDD(int _1)
+	public bool _0024GED(int p1)
 	{
-		ULRBoxInfo uLRBoxInfo = _0024EFb._0024dKE(_1);
+		ULRBoxInfo uLRBoxInfo = _0024cgb._0024ULE(p1);
 		if (uLRBoxInfo == null)
 		{
 			return false;
 		}
-		ConfigDataULRBoxOtherInfo configDataULRBoxOtherInfo = uLRBoxInfo._0024uMb();
+		ConfigDataULRBoxOtherInfo configDataULRBoxOtherInfo = uLRBoxInfo._0024aNb();
 		if (configDataULRBoxOtherInfo == null || configDataULRBoxOtherInfo.UnlockHeadFrame <= 0)
 		{
 			return false;
 		}
-		return m_compBasicCtxBase._0024cJD().Contains(configDataULRBoxOtherInfo.UnlockHeadFrame);
+		return m_compBasicCtxBase._0024eKD().Contains(configDataULRBoxOtherInfo.UnlockHeadFrame);
 	}
 
-	public int _0024fDD(int _1)
+	public int _0024hED(int p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataULRBoxInfo> item in ConfigDataLoader.Instance.GetAllConfigDataULRBoxInfo())
 		{
@@ -86,7 +86,7 @@ public sealed class GamePlayerCompULRBox : GamePlayerCompULRBoxBase, IGamePlayer
 			foreach (int item2 in value.BoxCardId)
 			{
 				ConfigDataULRBoxCardInfo configDataULRBoxCardInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxCardInfo(item2);
-				if (configDataULRBoxCardInfo != null && configDataULRBoxCardInfo.CharId == _1)
+				if (configDataULRBoxCardInfo != null && configDataULRBoxCardInfo.CharId == p1)
 				{
 					return value.ID;
 				}

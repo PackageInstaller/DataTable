@@ -6,13 +6,13 @@ namespace BlackJack.ProjectU.Common;
 public class SBSectCityDefenceSimpleInfo
 {
 	[CompilerGenerated]
-	private int _0024jqA;
+	private int _0024cQA;
 
 	[CompilerGenerated]
-	private int _0024JqA;
+	private int _0024CQA;
 
 	[CompilerGenerated]
-	private int _0024kqA;
+	private int _0024dQA;
 
 	public List<SBSectDefenceCharSimpleInfo> CharSimpleInfos = new List<SBSectDefenceCharSimpleInfo>();
 
@@ -23,12 +23,12 @@ public class SBSectCityDefenceSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024jqA;
+			return _0024cQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024jqA = value;
+			_0024cQA = value;
 		}
 	}
 
@@ -37,12 +37,12 @@ public class SBSectCityDefenceSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024JqA;
+			return _0024CQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JqA = value;
+			_0024CQA = value;
 		}
 	}
 
@@ -51,12 +51,12 @@ public class SBSectCityDefenceSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kqA;
+			return _0024dQA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kqA = value;
+			_0024dQA = value;
 		}
 	}
 }

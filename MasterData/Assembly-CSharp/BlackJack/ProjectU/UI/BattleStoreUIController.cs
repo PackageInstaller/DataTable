@@ -77,20 +77,20 @@ public class BattleStoreUIController : UIControllerBase
 		m_redTextColor = m_balanceNumberText.color;
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void RefreshGGoodsUI(List<int> _1, List<int> _1, bool _1)
+	public void RefreshGGoodsUI(List<int> p1, List<int> p2, bool p3)
 	{
 		m_goodItemPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			bool _2 = false;
-			BattleStoreGoodItemUI itemUI = m_goodItemPool.Allocate(out _2);
-			if (_2)
+			bool p4 = false;
+			BattleStoreGoodItemUI itemUI = m_goodItemPool.Allocate(out p4);
+			if (p4)
 			{
 				itemUI.m_addListButton.OnClick.AddListener(() =>
 				{
@@ -100,42 +100,42 @@ public class BattleStoreUIController : UIControllerBase
 					}
 				});
 			}
-			int num = BattleStoreHelper.LeftCanAddStoreItem(item, _1);
-			itemUI.RefreshUI(item, num);
+			int p5 = BattleStoreHelper.LeftCanAddStoreItem(item, p2);
+			itemUI.RefreshUI(item, p5);
 		}
-		if (_1)
+		if (p3)
 		{
 			m_goodsScrollView.ScrollToTop();
 		}
 	}
 
-	public void RefreshRecipeListUI(List<int> _1, bool _1)
+	public void RefreshRecipeListUI(List<int> p1, bool p2)
 	{
 		BattleStoreRecipeListUI battleStoreRecipeListUI = null;
-		int count = _1.Count;
+		int count = p1.Count;
 		if (count == 0)
 		{
-			m_rightListScrollUIState.SetToUIStateExtra("None", true);
+			m_rightListScrollUIState.SetToUIStateExtra("None", p2: true);
 			return;
 		}
 		if (count >= 3)
 		{
 			battleStoreRecipeListUI = m_recipeListUILarge;
-			m_rightListScrollUIState.SetToUIStateExtra("Large", true);
+			m_rightListScrollUIState.SetToUIStateExtra("Large", p2: true);
 		}
 		else
 		{
 			battleStoreRecipeListUI = m_recipeListUISmall;
-			m_rightListScrollUIState.SetToUIStateExtra("Small", true);
+			m_rightListScrollUIState.SetToUIStateExtra("Small", p2: true);
 		}
-		battleStoreRecipeListUI.RefreshUI(_1, _1, EventOnRemoveItemFrimRecipeList);
+		battleStoreRecipeListUI.RefreshUI(p1, p2, EventOnRemoveItemFrimRecipeList);
 	}
 
-	public void RefreshRightBottomUI(List<int> _1, List<int> _1, int _1)
+	public void RefreshRightBottomUI(List<int> p1, List<int> p2, int p3)
 	{
-		m_balanceNumberText.text = BattleStoreHelper.GetLeftStorePoint(_1).ToString();
-		m_payNumberText.text = BattleStoreHelper.GetRecipeListCost(_1).ToString();
-		RefreshBalanceNumTextColor(_1, _1);
+		m_balanceNumberText.text = BattleStoreHelper.GetLeftStorePoint(p3).ToString();
+		m_payNumberText.text = BattleStoreHelper.GetRecipeListCost(p2).ToString();
+		RefreshBalanceNumTextColor(p1, p3);
 		RefreshStoreCurrencyIcon();
 	}
 
@@ -145,13 +145,13 @@ public class BattleStoreUIController : UIControllerBase
 		m_balanceiconImage.sprite = AssetUtility.GetSprite(BattleStoreHelper.GetBattleStoreCurrencyIcon());
 	}
 
-	private void RefreshBalanceNumTextColor(List<int> _1, int _1)
+	private void RefreshBalanceNumTextColor(List<int> p1, int p2)
 	{
-		int leftStorePoint = BattleStoreHelper.GetLeftStorePoint(_1);
+		int leftStorePoint = BattleStoreHelper.GetLeftStorePoint(p2);
 		bool flag = false;
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			int num = BattleStaticVar.mainBattle._0024zed(item);
+			int num = BattleStaticVar.mainBattle._0024bFd(item);
 			ConfigDataBattleStoreItemInfo configDataBattleStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataBattleStoreItemInfo(item);
 			if (num != configDataBattleStoreItemInfo.SellNumMax && leftStorePoint >= configDataBattleStoreItemInfo.NeedBufLevel)
 			{

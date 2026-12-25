@@ -6,7 +6,7 @@ namespace BlackJack.ProjectU.Common;
 public class FengShenActorInfo
 {
 	[CompilerGenerated]
-	private int _0024WfA;
+	private int _0024OFA;
 
 	public List<int> Skills = new List<int>();
 
@@ -17,12 +17,12 @@ public class FengShenActorInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WfA;
+			return _0024OFA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WfA = value;
+			_0024OFA = value;
 		}
 	}
 }

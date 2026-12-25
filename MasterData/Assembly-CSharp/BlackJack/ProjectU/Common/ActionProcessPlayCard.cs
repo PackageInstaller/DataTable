@@ -12,8 +12,8 @@ public class ActionProcessPlayCard : ActionProcess
 
 	public ControllerId m_controllerId;
 
-	public ActionProcessPlayCard(int _1)
-		: base(_1)
+	public ActionProcessPlayCard(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_PlayCard;
 	}

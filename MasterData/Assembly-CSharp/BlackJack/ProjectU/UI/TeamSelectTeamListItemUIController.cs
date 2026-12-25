@@ -55,14 +55,14 @@ public class TeamSelectTeamListItemUIController : UIControllerBase
 		InitPlayerItem(m_hero3);
 	}
 
-	public void UpdateView(TeamSelectTeamContext _1)
+	public void UpdateView(TeamSelectTeamContext p1)
 	{
-		m_context = _1;
-		string text = $"{_1.minLevel}-{_1.maxLevel}";
+		m_context = p1;
+		string text = $"{p1.minLevel}-{p1.maxLevel}";
 		m_levelRangeText1.text = text;
 		m_levelRangeText2.text = text;
-		m_levelText.text = _1.groupItemInfo.level.ToString();
-		m_titleText.text = _1.groupItemInfo.groupInfo.name;
+		m_levelText.text = p1.groupItemInfo.level.ToString();
+		m_titleText.text = p1.groupItemInfo.groupInfo.name;
 		for (int i = 0; i < m_context.players.Length; i++)
 		{
 			if (m_context.players[i].isEmpty)
@@ -76,19 +76,19 @@ public class TeamSelectTeamListItemUIController : UIControllerBase
 		}
 	}
 
-	public void SetLargeState(bool _1)
+	public void SetLargeState(bool p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(_1 ? "Large" : "Small");
+		m_mainStateCtrl.SetToUIStateExtra(p1 ? "Large" : "Small");
 	}
 
-	public void SetFullState(bool _1)
+	public void SetFullState(bool p1)
 	{
-		m_btnStateCtrl.SetToUIStateExtra(_1 ? "Full" : "NotFull");
+		m_btnStateCtrl.SetToUIStateExtra(p1 ? "Full" : "NotFull");
 	}
 
-	private void InitPlayerItem(GameObject _1)
+	private void InitPlayerItem(GameObject p1)
 	{
-		TeamSelectTeamPlayerItemUIController item = GameObjectUtility.AddControllerToGameObject<TeamSelectTeamPlayerItemUIController>(_1);
+		TeamSelectTeamPlayerItemUIController item = GameObjectUtility.AddControllerToGameObject<TeamSelectTeamPlayerItemUIController>(p1);
 		m_playerItemList.Add(item);
 	}
 

@@ -166,20 +166,20 @@ public sealed class ProGuildBattlePVEBattleInfo : IMessage<ProGuildBattlePVEBatt
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildBattlePVEBattleInfo(ProGuildBattlePVEBattleInfo _1)
+	public ProGuildBattlePVEBattleInfo(ProGuildBattlePVEBattleInfo p1)
 		: this()
 	{
-		StartSeasonId_ = _1.StartSeasonId_;
-		StartStage_ = _1.StartStage_;
-		LibraryId_ = _1.LibraryId_;
-		LevelGroupId_ = _1.LevelGroupId_;
-		LevelId_ = _1.LevelId_;
-		HeroInfoId_ = _1.HeroInfoId_;
-		ActorDetailInfos_ = _1.ActorDetailInfos_.Clone();
-		EnvBufIds_ = _1.EnvBufIds_.Clone();
-		TalentTriggers_ = _1.TalentTriggers_.Clone();
-		TalentExtraDropIds_ = _1.TalentExtraDropIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		StartSeasonId_ = p1.StartSeasonId_;
+		StartStage_ = p1.StartStage_;
+		LibraryId_ = p1.LibraryId_;
+		LevelGroupId_ = p1.LevelGroupId_;
+		LevelId_ = p1.LevelId_;
+		HeroInfoId_ = p1.HeroInfoId_;
+		ActorDetailInfos_ = p1.ActorDetailInfos_.Clone();
+		EnvBufIds_ = p1.EnvBufIds_.Clone();
+		TalentTriggers_ = p1.TalentTriggers_.Clone();
+		TalentExtraDropIds_ = p1.TalentExtraDropIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -189,63 +189,63 @@ public sealed class ProGuildBattlePVEBattleInfo : IMessage<ProGuildBattlePVEBatt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildBattlePVEBattleInfo);
+		return Equals(p1 as ProGuildBattlePVEBattleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildBattlePVEBattleInfo _1)
+	public bool Equals(ProGuildBattlePVEBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (StartSeasonId != _1.StartSeasonId)
+		if (StartSeasonId != p1.StartSeasonId)
 		{
 			return false;
 		}
-		if (StartStage != _1.StartStage)
+		if (StartStage != p1.StartStage)
 		{
 			return false;
 		}
-		if (LibraryId != _1.LibraryId)
+		if (LibraryId != p1.LibraryId)
 		{
 			return false;
 		}
-		if (LevelGroupId != _1.LevelGroupId)
+		if (LevelGroupId != p1.LevelGroupId)
 		{
 			return false;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (HeroInfoId != _1.HeroInfoId)
+		if (HeroInfoId != p1.HeroInfoId)
 		{
 			return false;
 		}
-		if (!ActorDetailInfos_.Equals(_1.ActorDetailInfos_))
+		if (!ActorDetailInfos_.Equals(p1.ActorDetailInfos_))
 		{
 			return false;
 		}
-		if (!EnvBufIds_.Equals(_1.EnvBufIds_))
+		if (!EnvBufIds_.Equals(p1.EnvBufIds_))
 		{
 			return false;
 		}
-		if (!TalentTriggers_.Equals(_1.TalentTriggers_))
+		if (!TalentTriggers_.Equals(p1.TalentTriggers_))
 		{
 			return false;
 		}
-		if (!TalentExtraDropIds_.Equals(_1.TalentExtraDropIds_))
+		if (!TalentExtraDropIds_.Equals(p1.TalentExtraDropIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -294,45 +294,45 @@ public sealed class ProGuildBattlePVEBattleInfo : IMessage<ProGuildBattlePVEBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (StartSeasonId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(StartSeasonId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(StartSeasonId);
 		}
 		if (StartStage != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(StartStage);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(StartStage);
 		}
 		if (LibraryId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(LibraryId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(LibraryId);
 		}
 		if (LevelGroupId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(LevelGroupId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(LevelGroupId);
 		}
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(LevelId);
 		}
 		if (HeroInfoId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(HeroInfoId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(HeroInfoId);
 		}
-		ActorDetailInfos_.WriteTo(_1, _repeated_ActorDetailInfos_codec);
-		EnvBufIds_.WriteTo(_1, _repeated_EnvBufIds_codec);
-		TalentTriggers_.WriteTo(_1, _repeated_TalentTriggers_codec);
-		TalentExtraDropIds_.WriteTo(_1, _repeated_TalentExtraDropIds_codec);
+		ActorDetailInfos_.WriteTo(p1, _repeated_ActorDetailInfos_codec);
+		EnvBufIds_.WriteTo(p1, _repeated_EnvBufIds_codec);
+		TalentTriggers_.WriteTo(p1, _repeated_TalentTriggers_codec);
+		TalentExtraDropIds_.WriteTo(p1, _repeated_TalentExtraDropIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -376,85 +376,85 @@ public sealed class ProGuildBattlePVEBattleInfo : IMessage<ProGuildBattlePVEBatt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildBattlePVEBattleInfo _1)
+	public void MergeFrom(ProGuildBattlePVEBattleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.StartSeasonId != 0)
+			if (p1.StartSeasonId != 0)
 			{
-				StartSeasonId = _1.StartSeasonId;
+				StartSeasonId = p1.StartSeasonId;
 			}
-			if (_1.StartStage != 0)
+			if (p1.StartStage != 0)
 			{
-				StartStage = _1.StartStage;
+				StartStage = p1.StartStage;
 			}
-			if (_1.LibraryId != 0)
+			if (p1.LibraryId != 0)
 			{
-				LibraryId = _1.LibraryId;
+				LibraryId = p1.LibraryId;
 			}
-			if (_1.LevelGroupId != 0)
+			if (p1.LevelGroupId != 0)
 			{
-				LevelGroupId = _1.LevelGroupId;
+				LevelGroupId = p1.LevelGroupId;
 			}
-			if (_1.LevelId != 0)
+			if (p1.LevelId != 0)
 			{
-				LevelId = _1.LevelId;
+				LevelId = p1.LevelId;
 			}
-			if (_1.HeroInfoId != 0)
+			if (p1.HeroInfoId != 0)
 			{
-				HeroInfoId = _1.HeroInfoId;
+				HeroInfoId = p1.HeroInfoId;
 			}
-			ActorDetailInfos_.Add(_1.ActorDetailInfos_);
-			EnvBufIds_.Add(_1.EnvBufIds_);
-			TalentTriggers_.Add(_1.TalentTriggers_);
-			TalentExtraDropIds_.Add(_1.TalentExtraDropIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ActorDetailInfos_.Add(p1.ActorDetailInfos_);
+			EnvBufIds_.Add(p1.EnvBufIds_);
+			TalentTriggers_.Add(p1.TalentTriggers_);
+			TalentExtraDropIds_.Add(p1.TalentExtraDropIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				StartSeasonId = _1.ReadInt32();
+				StartSeasonId = p1.ReadInt32();
 				break;
 			case 16u:
-				StartStage = _1.ReadInt32();
+				StartStage = p1.ReadInt32();
 				break;
 			case 24u:
-				LibraryId = _1.ReadInt32();
+				LibraryId = p1.ReadInt32();
 				break;
 			case 32u:
-				LevelGroupId = _1.ReadInt32();
+				LevelGroupId = p1.ReadInt32();
 				break;
 			case 40u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 48u:
-				HeroInfoId = _1.ReadInt32();
+				HeroInfoId = p1.ReadInt32();
 				break;
 			case 58u:
-				ActorDetailInfos_.AddEntriesFrom(_1, _repeated_ActorDetailInfos_codec);
+				ActorDetailInfos_.AddEntriesFrom(p1, _repeated_ActorDetailInfos_codec);
 				break;
 			case 64u:
 			case 66u:
-				EnvBufIds_.AddEntriesFrom(_1, _repeated_EnvBufIds_codec);
+				EnvBufIds_.AddEntriesFrom(p1, _repeated_EnvBufIds_codec);
 				break;
 			case 72u:
 			case 74u:
-				TalentTriggers_.AddEntriesFrom(_1, _repeated_TalentTriggers_codec);
+				TalentTriggers_.AddEntriesFrom(p1, _repeated_TalentTriggers_codec);
 				break;
 			case 80u:
 			case 82u:
-				TalentExtraDropIds_.AddEntriesFrom(_1, _repeated_TalentExtraDropIds_codec);
+				TalentExtraDropIds_.AddEntriesFrom(p1, _repeated_TalentExtraDropIds_codec);
 				break;
 			}
 		}

@@ -353,7 +353,7 @@
     "IsChampion": 1,
     "NameStrKey": "ST:268403",
     "UnLockDesTextStrKey": "ST:267439",
-    "VerticalLabelStrKey": "ST:273421"
+    "VerticalLabelStrKey": "ST:273160"
   },
   {
     "ID": 21,
@@ -384,10 +384,9 @@
     "WaitTimeBeforeSceneDeadActorRemove": 700,
     "KillEffectDurationTime": 2500,
     "ShowTimeinePath": "Assets/GameProject/RuntimeAssets/Timeline/Dead_Common/Prefab/Dead_Common33_TL.prefab",
-    "IsChampion": 1,
     "NameStrKey": "ST:271028",
     "UnLockDesTextStrKey": "ST:267439",
-    "VerticalLabelStrKey": "ST:273971"
+    "VerticalLabelStrKey": "ST:276958"
   },
   {
     "ID": 23,
@@ -418,7 +417,7 @@
     "WaitTimeBeforeSceneDeadActorRemove": 700,
     "KillEffectDurationTime": 2500,
     "ShowTimeinePath": "Assets/GameProject/RuntimeAssets/Timeline/Dead_Common/Prefab/Dead_Common34_TL.prefab",
-    "NameStrKey": "ST:273415",
+    "NameStrKey": "ST:273158",
     "UnLockDesTextStrKey": "ST:75863"
   },
   {
@@ -434,9 +433,26 @@
     "WaitTimeBeforeSceneDeadActorRemove": 700,
     "KillEffectDurationTime": 2500,
     "ShowTimeinePath": "Assets/GameProject/RuntimeAssets/Timeline/Dead_Common/Prefab/Dead_Common35_TL.prefab",
-    "NameStrKey": "ST:273416",
+    "NameStrKey": "ST:273159",
     "UnLockDesTextStrKey": "ST:267439",
-    "VerticalLabelStrKey": "ST:273422"
+    "VerticalLabelStrKey": "ST:276959"
+  },
+  {
+    "ID": 26,
+    "KillEffectType": "KillEffectType_Common",
+    "UnlockItemId": 504011031,
+    "MaxSlotCount": 999,
+    "DecomposeDropId": 351508889,
+    "DecomposeMailId": 40400,
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/Icon01/HeroKillEffect01_ABS/Death_Effects_BLJX_01.png@Death_Effects_BLJX_01",
+    "EfxConfigId": 26,
+    "WaitTimeBeforeSceneDeadEffect": 500,
+    "WaitTimeBeforeSceneDeadActorRemove": 700,
+    "KillEffectDurationTime": 2500,
+    "ShowTimeinePath": "Assets/GameProject/RuntimeAssets/Timeline/Dead_Common/Prefab/Dead_Common36_TL.prefab",
+    "NameStrKey": "ST:275955",
+    "UnLockDesTextStrKey": "ST:267439",
+    "VerticalLabelStrKey": "ST:276276"
   },
   {
     "ID": 1001,

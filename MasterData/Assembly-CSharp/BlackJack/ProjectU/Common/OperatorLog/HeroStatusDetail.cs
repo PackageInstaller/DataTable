@@ -10,10 +10,10 @@ public class HeroStatusDetail
 
 		public int level;
 
-		public Soul(int? _1, int _1)
+		public Soul(int? p1, int p2)
 		{
-			id = _1;
-			level = _1;
+			id = p1;
+			level = p2;
 		}
 	}
 

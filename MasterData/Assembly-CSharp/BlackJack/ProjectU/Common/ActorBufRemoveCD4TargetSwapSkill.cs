@@ -4,25 +4,25 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufRemoveCD4TargetSwapSkill : ActorBufTriggerable, IActorBufRemoveCD
 {
-	public ActorBufRemoveCD4TargetSwapSkill(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufRemoveCD4TargetSwapSkill(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		if (this._0024EU())
+		if (this._0024gU())
 		{
-			m_owner._0024kHC(_0024Er(), _0024lkC());
+			m_owner._0024gIC(_0024Fr(), _0024IlC());
 		}
 	}
 
-	public int _0024lkC()
+	public int _0024IlC()
 	{
 		return m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected int _0024Er()
+	protected int _0024Fr()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}

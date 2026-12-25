@@ -1,0 +1,59 @@
+using Google.Protobuf.Reflection;
+
+namespace BlackJack.ConfigData;
+
+public enum SoulFilterPlanKey
+{
+	[OriginalName("SoulFilterPlanKey_None")]
+	SoulFilterPlanKey_None,
+	[OriginalName("SoulFilterPlanKey_Sort")]
+	SoulFilterPlanKey_Sort,
+	[OriginalName("SoulFilterPlanKey_Part")]
+	SoulFilterPlanKey_Part,
+	[OriginalName("SoulFilterPlanKey_Rarity")]
+	SoulFilterPlanKey_Rarity,
+	[OriginalName("SoulFilterPlanKey_Lock")]
+	SoulFilterPlanKey_Lock,
+	[OriginalName("SoulFilterPlanKey_Discard")]
+	SoulFilterPlanKey_Discard,
+	[OriginalName("SoulFilterPlanKey_MarkLabel")]
+	SoulFilterPlanKey_MarkLabel,
+	[OriginalName("SoulFilterPlanKey_Mark")]
+	SoulFilterPlanKey_Mark,
+	[OriginalName("SoulFilterPlanKey_Equip")]
+	SoulFilterPlanKey_Equip,
+	[OriginalName("SoulFilterPlanKey_PropPhyAtt")]
+	SoulFilterPlanKey_PropPhyAtt,
+	[OriginalName("SoulFilterPlanKey_PropMagAtt")]
+	SoulFilterPlanKey_PropMagAtt,
+	[OriginalName("SoulFilterPlanKey_PropPhyDmg")]
+	SoulFilterPlanKey_PropPhyDmg,
+	[OriginalName("SoulFilterPlanKey_PropMagDmg")]
+	SoulFilterPlanKey_PropMagDmg,
+	[OriginalName("SoulFilterPlanKey_PropPhyIgnore")]
+	SoulFilterPlanKey_PropPhyIgnore,
+	[OriginalName("SoulFilterPlanKey_PropMagIgnore")]
+	SoulFilterPlanKey_PropMagIgnore,
+	[OriginalName("SoulFilterPlanKey_PropPhyDmgSub")]
+	SoulFilterPlanKey_PropPhyDmgSub,
+	[OriginalName("SoulFilterPlanKey_PropMagDmgSub")]
+	SoulFilterPlanKey_PropMagDmgSub,
+	[OriginalName("SoulFilterPlanKey_PropPhyDef")]
+	SoulFilterPlanKey_PropPhyDef,
+	[OriginalName("SoulFilterPlanKey_PropMagDef")]
+	SoulFilterPlanKey_PropMagDef,
+	[OriginalName("SoulFilterPlanKey_PropHp")]
+	SoulFilterPlanKey_PropHp,
+	[OriginalName("SoulFilterPlanKey_PropCrRate")]
+	SoulFilterPlanKey_PropCrRate,
+	[OriginalName("SoulFilterPlanKey_PropCrResist")]
+	SoulFilterPlanKey_PropCrResist,
+	[OriginalName("SoulFilterPlanKey_PropFBDmg")]
+	SoulFilterPlanKey_PropFBDmg,
+	[OriginalName("SoulFilterPlanKey_PropCount")]
+	SoulFilterPlanKey_PropCount,
+	[OriginalName("SoulFilterPlanKey_AutoMark")]
+	SoulFilterPlanKey_AutoMark,
+	[OriginalName("SoulFilterPlanKey_FixSoulProp")]
+	SoulFilterPlanKey_FixSoulProp
+}

@@ -42,57 +42,57 @@ public static class YunShanBigMapUIUtil
 		}
 		int dayOfYear = GameStaticVar.playerContext.GetCurrServerTime().DayOfYear;
 		bool flag = true;
-		int  = 0;
-		if (GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_YunShan, EnterDayRedPointParam, out ))
+		int p = 0;
+		if (GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_YunShan, EnterDayRedPointParam, out p))
 		{
-			if ( == 0)
+			if (p == 0)
 			{
 				flag = false;
 			}
-			flag =  == dayOfYear;
+			flag = p == dayOfYear;
 		}
 		else
 		{
 			flag = false;
 		}
-		string text = Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_YunShan_OpenDay);
-		Singleton<RedPointSystem>.Instance._0024ppb(text, (!flag) ? 1 : 0);
+		string p2 = Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_YunShan_OpenDay);
+		Singleton<RedPointSystem>.Instance._0024WPb(p2, (!flag) ? 1 : 0);
 		bool flag2 = false;
 		int curActivityEntryId = GetCurActivityEntryId();
-		foreach (int curActivityArea in GetCurActivityAreaList(_1: true))
+		foreach (int curActivityArea in GetCurActivityAreaList(p1: true))
 		{
-			text = string.Format(Singleton<RedPointSystem>.Instance._0024Rpb(RedPointSystem.E_UIList.E_MAIN_YunShan_Area), curActivityArea.ToString());
+			p2 = string.Format(Singleton<RedPointSystem>.Instance._0024zPb(RedPointSystem.E_UIList.E_MAIN_YunShan_Area), curActivityArea.ToString());
 			if (!flag2 && IsAreaNewUnlock(curActivityEntryId, curActivityArea))
 			{
 				flag2 = true;
-				Singleton<RedPointSystem>.Instance._0024ppb(text, 1);
+				Singleton<RedPointSystem>.Instance._0024WPb(p2, 1);
 			}
 			else
 			{
-				Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
+				Singleton<RedPointSystem>.Instance._0024WPb(p2, 0);
 			}
 		}
 		bool flag3 = LianYaoHelper.RefreshRedPoint();
 		return (flag2 || !flag) | flag3;
 	}
 
-	public static bool IsYunShanOpen(bool _1 = false)
+	public static bool IsYunShanOpen(bool p1 = false)
 	{
 		bool result = true;
-		if (!PlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_YunShan, out var _))
+		if (!PlayerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_YunShan, out var _))
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_YunShan);
 			}
 			result = false;
 		}
 		ILBOperationalActivityBase activityInfo = GetActivityInfo();
-		if (activityInfo == null || !activityInfo._0024vIe(PlayerContext.GetCurrServerTime()))
+		if (activityInfo == null || !activityInfo._0024kke(PlayerContext.GetCurrServerTime()))
 		{
 			result = false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_YunShan, _1: false))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_YunShan, p2: false))
 		{
 			result = false;
 		}
@@ -101,17 +101,17 @@ public static class YunShanBigMapUIUtil
 
 	public static ILBOperationalActivityBase GetActivityInfo()
 	{
-		return PlayerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_YunShan, (ILBOperationalActivityBase iLBOperationalActivityBase) => iLBOperationalActivityBase._0024vIe(PlayerContext.GetCurrServerTime()));
+		return PlayerContext.GamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_YunShan, (ILBOperationalActivityBase p1) => p1._0024kke(PlayerContext.GetCurrServerTime()));
 	}
 
-	public static void EnterYunShanActivity(UIIntent _1, bool _1 = true)
+	public static void EnterYunShanActivity(UIIntent p1, bool p2 = true)
 	{
 		int curActivityEntryId = GetCurActivityEntryId();
 		ConfigDataYunShanEntryInfo entryConfig = ConfigDataLoader.Instance.GetConfigDataYunShanEntryInfo(GetCurActivityEntryId());
-		List<int> areaList = GetCurActivityAreaList(_1: true);
+		List<int> areaList = GetCurActivityAreaList(p1: true);
 		if (!HasAreaAnyEventPass(curActivityEntryId, areaList.get_Item(0)))
 		{
-			UIIntentReturnable rootIntent = new UIIntentReturnable(_1, typeof(YunShanBigMapUITask).Name);
+			UIIntentReturnable rootIntent = new UIIntentReturnable(p1, typeof(YunShanBigMapUITask).Name);
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
 				PlayPv(entryConfig.CutInVideoID, () =>
@@ -134,29 +134,29 @@ public static class YunShanBigMapUIUtil
 						YunShanMapUITask.StartUITask(rootIntent, areaList.get_Item(0), () =>
 						{
 							UIUtility.UITaskLoadAllResCompleted(typeof(YunShanMapUITask));
-							UIManager.Instance.FindUITaskWithName(_1.TargetTaskName)?.Pause();
+							UIManager.Instance.FindUITaskWithName(p1.TargetTaskName)?.Pause();
 						});
 					}
 				});
 			});
 		}
-		else if (YunShanBigMapUITask.StartUITask(_1, _1) != null)
+		else if (YunShanBigMapUITask.StartUITask(p1, p2) != null)
 		{
-			UIManager.Instance.FindUITaskWithName(_1.TargetTaskName)?.Pause();
+			UIManager.Instance.FindUITaskWithName(p1.TargetTaskName)?.Pause();
 		}
-		GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_YunShan, EnterDayRedPointParam);
-		GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_YunShan, EnterDayRedPointParam, GameStaticVar.playerContext.GetCurrServerTime().DayOfYear);
+		GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_YunShan, EnterDayRedPointParam);
+		GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_YunShan, EnterDayRedPointParam, GameStaticVar.playerContext.GetCurrServerTime().DayOfYear);
 	}
 
-	public static bool IsAreaAllMainEventPass(int _1)
+	public static bool IsAreaAllMainEventPass(int p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024OFe(_1))
+		if (!GameStaticVar.gamePlayer._0024zGe(p1))
 		{
 			return false;
 		}
 		foreach (ConfigDataYunShanEventInfo value in ConfigDataLoader.Instance.GetAllConfigDataYunShanEventInfo().Values)
 		{
-			if (value.Area == _1 && value.IsMaster && !GameStaticVar.gamePlayer._0024DFD(GetCurActivityEntryId(), value.ID))
+			if (value.Area == p1 && value.IsMaster && !GameStaticVar.gamePlayer._0024FGD(GetCurActivityEntryId(), value.ID))
 			{
 				return false;
 			}
@@ -164,7 +164,7 @@ public static class YunShanBigMapUIUtil
 		return true;
 	}
 
-	public static List<int> GetCurActivityAreaList(bool _1 = false)
+	public static List<int> GetCurActivityAreaList(bool p1 = false)
 	{
 		ConfigDataYunShanEntryInfo configDataYunShanEntryInfo = ConfigDataLoader.Instance.GetConfigDataYunShanEntryInfo(GetCurActivityEntryId());
 		if (configDataYunShanEntryInfo == null)
@@ -174,7 +174,7 @@ public static class YunShanBigMapUIUtil
 		List<int> list = new List<int>();
 		foreach (ConfigDataYunShanAreaInfo value in ConfigDataLoader.Instance.GetAllConfigDataYunShanAreaInfo().Values)
 		{
-			if (value.EntryId == configDataYunShanEntryInfo.ID && (!_1 || value.Type == YunShanAreaType.YunShanAreaType_Explore))
+			if (value.EntryId == configDataYunShanEntryInfo.ID && (!p1 || value.Type == YunShanAreaType.YunShanAreaType_Explore))
 			{
 				list.Add(value.ID);
 			}
@@ -182,11 +182,11 @@ public static class YunShanBigMapUIUtil
 		return list;
 	}
 
-	public static bool HasAreaAnyEventPass(int _1, int _1)
+	public static bool HasAreaAnyEventPass(int p1, int p2)
 	{
 		foreach (ConfigDataYunShanEventInfo value in ConfigDataLoader.Instance.GetAllConfigDataYunShanEventInfo().Values)
 		{
-			if (value.Area == _1 && GameStaticVar.gamePlayer._0024DFD(_1, value.ID))
+			if (value.Area == p2 && GameStaticVar.gamePlayer._0024FGD(p1, value.ID))
 			{
 				return true;
 			}
@@ -194,16 +194,16 @@ public static class YunShanBigMapUIUtil
 		return false;
 	}
 
-	public static void PlayPv(int _1, Action _1 = null)
+	public static void PlayPv(int p1, Action p2 = null)
 	{
 		Action action = () =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		};
-		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(_1);
+		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(p1);
 		if (configDataCutInVideo != null)
 		{
 			CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, action);
@@ -216,26 +216,26 @@ public static class YunShanBigMapUIUtil
 
 	public static int GetCurActivityEntryId()
 	{
-		return GetActivityInfo()?._0024QIe().OperationalActivityParms.get_Item(0).P1 ?? 0;
+		return GetActivityInfo()?._0024Fke().OperationalActivityParms.get_Item(0).P1 ?? 0;
 	}
 
-	public static List<int> GetMapListRedPoint(int _1)
+	public static List<int> GetMapListRedPoint(int p1)
 	{
-		List<int> _2 = null;
-		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_YunShan, GetCurActivityEntryId() + _1, out _2);
-		if (_2 == null)
+		List<int> p2 = null;
+		GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_YunShan, GetCurActivityEntryId() + p1, out p2);
+		if (p2 == null)
 		{
-			_2 = new List<int>();
+			p2 = new List<int>();
 		}
-		return _2;
+		return p2;
 	}
 
-	public static bool IsAreaNewUnlock(int _1, int _1)
+	public static bool IsAreaNewUnlock(int p1, int p2)
 	{
-		if (GameStaticVar.gamePlayer._0024OFe(_1) && !HasAreaAnyEventPass(GetCurActivityEntryId(), _1))
+		if (GameStaticVar.gamePlayer._0024zGe(p2) && !HasAreaAnyEventPass(GetCurActivityEntryId(), p2))
 		{
 			List<int> mapListRedPoint = GetMapListRedPoint(AreaUnlockRedPointParam);
-			if (mapListRedPoint == null || !mapListRedPoint.Contains(_1))
+			if (mapListRedPoint == null || !mapListRedPoint.Contains(p2))
 			{
 				return true;
 			}
@@ -243,9 +243,9 @@ public static class YunShanBigMapUIUtil
 		return false;
 	}
 
-	public static void SetMapListRedPoint(int _1, List<int> _1)
+	public static void SetMapListRedPoint(int p1, List<int> p2)
 	{
-		GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_YunShan, GetCurActivityEntryId() + _1);
-		GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_YunShan, GetCurActivityEntryId() + _1, _1);
+		GameStaticVar.gamePlayer._0024dAD(GameFunctionType.GameFunctionType_YunShan, GetCurActivityEntryId() + p1);
+		GameStaticVar.gamePlayer._0024CAD(GameFunctionType.GameFunctionType_YunShan, GetCurActivityEntryId() + p1, p2);
 	}
 }

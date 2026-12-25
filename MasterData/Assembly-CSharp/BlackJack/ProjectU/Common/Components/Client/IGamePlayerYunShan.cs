@@ -5,35 +5,35 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerYunShan : IGamePlayerYunShanBase
 {
-	void _0024keD(int _1, int _1, bool _1, int _1);
+	void _0024mfD(int p1, int p2, bool p3, int p4);
 
-	void _0024KeD(int _1, int _1, bool _1, int _1);
+	void _0024MfD(int p1, int p2, bool p3, int p4);
 
-	void _0024leD(int _1, List<BagItem> _1);
+	void _0024nfD(int p1, List<BagItem> p2);
 
-	YunShanActorInfo _0024LeD(int _1, int _1);
+	YunShanActorInfo _0024NfD(int p1, int p2);
 
-	IEnumerable<YunShanActorInfo> _0024meD(int _1);
+	IEnumerable<YunShanActorInfo> _0024ofD(int p1);
 
-	void _0024MeD(int _1, int _1);
+	void _0024OfD(int p1, int p2);
 
-	void _0024neD(int _1, List<BagItem> _1, YunShanEventBattleResult _1);
+	void _0024pfD(int p1, List<BagItem> p2, YunShanEventBattleResult p3);
 
-	IEnumerable<YunShanGuardInfo> _0024NeD(int _1);
+	IEnumerable<YunShanGuardInfo> _0024PfD(int p1);
 
-	YunShanGuardInfo _0024oeD(int _1, int _1);
+	YunShanGuardInfo _0024qfD(int p1, int p2);
 
-	void _0024OeD(int _1, int _1, ushort _1, int _1);
+	void _0024QfD(int p1, int p2, ushort p3, int p4);
 
-	void _0024peD(int _1, int _1, ushort _1);
+	void _0024rfD(int p1, int p2, ushort p3);
 
-	void _0024PeD(int _1, int _1);
+	void _0024RfD(int p1, int p2);
 
-	void _0024qeD(int _1, bool _1, List<BagItem> _1, BattleRecord _1);
+	void _0024sfD(int p1, bool p2, List<BagItem> p3, BattleRecord p4);
 
-	void _0024QeD(int _1, List<BagItem> _1);
+	void _0024SfD(int p1, List<BagItem> p2);
 
-	YunShanClientData _0024reD(int _1);
+	YunShanClientData _0024tfD(int p1);
 
-	void _0024ReD(int _1, YunShanRefineDemonSingleGameStatistic _1);
+	void _0024TfD(int p1, YunShanRefineDemonSingleGameStatistic p2);
 }

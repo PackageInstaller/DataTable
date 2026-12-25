@@ -29,9 +29,9 @@ public class VoucherNumQueryNetTask : NetWorkTaskBase<VoucherNumQueryNetTask>
 		m_playerContext.EventOnVoucherRechargeAck -= OnAck;
 	}
 
-	private void OnAck(int _1, string _1)
+	private void OnAck(int p1, string p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

@@ -95,14 +95,14 @@ public sealed class DivineWeaponEnhanceAck : IMessage<DivineWeaponEnhanceAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public DivineWeaponEnhanceAck(DivineWeaponEnhanceAck _1)
+	public DivineWeaponEnhanceAck(DivineWeaponEnhanceAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		CharacterId_ = _1.CharacterId_;
-		GroupType_ = _1.GroupType_;
-		Index_ = _1.Index_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		CharacterId_ = p1.CharacterId_;
+		GroupType_ = p1.GroupType_;
+		Index_ = p1.Index_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class DivineWeaponEnhanceAck : IMessage<DivineWeaponEnhanceAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as DivineWeaponEnhanceAck);
+		return Equals(p1 as DivineWeaponEnhanceAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(DivineWeaponEnhanceAck _1)
+	public bool Equals(DivineWeaponEnhanceAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (GroupType != _1.GroupType)
+		if (GroupType != p1.GroupType)
 		{
 			return false;
 		}
-		if (Index != _1.Index)
+		if (Index != p1.Index)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class DivineWeaponEnhanceAck : IMessage<DivineWeaponEnhanceAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CharacterId);
 		}
 		if (GroupType != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupType);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupType);
 		}
 		if (Index != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Index);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Index);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class DivineWeaponEnhanceAck : IMessage<DivineWeaponEnhanceAck>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(DivineWeaponEnhanceAck _1)
+	public void MergeFrom(DivineWeaponEnhanceAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.CharacterId != 0)
+			if (p1.CharacterId != 0)
 			{
-				CharacterId = _1.CharacterId;
+				CharacterId = p1.CharacterId;
 			}
-			if (_1.GroupType != 0)
+			if (p1.GroupType != 0)
 			{
-				GroupType = _1.GroupType;
+				GroupType = p1.GroupType;
 			}
-			if (_1.Index != 0)
+			if (p1.Index != 0)
 			{
-				Index = _1.Index;
+				Index = p1.Index;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupType = _1.ReadInt32();
+				GroupType = p1.ReadInt32();
 				break;
 			case 32u:
-				Index = _1.ReadInt32();
+				Index = p1.ReadInt32();
 				break;
 			}
 		}

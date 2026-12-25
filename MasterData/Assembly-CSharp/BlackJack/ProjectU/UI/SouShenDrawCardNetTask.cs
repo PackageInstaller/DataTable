@@ -9,10 +9,10 @@ public class SouShenDrawCardNetTask : NetWorkTaskBase
 
 	public List<int> Cards { get; private set; }
 
-	public SouShenDrawCardNetTask(int _1)
+	public SouShenDrawCardNetTask(int p1)
 	{
 		m_autoRetry = false;
-		m_composeCnt = _1;
+		m_composeCnt = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -32,14 +32,14 @@ public class SouShenDrawCardNetTask : NetWorkTaskBase
 		m_playerContext.EventOnSouShenCardComposeAck -= OnSouShenCardComposeAck;
 	}
 
-	private void OnSouShenCardComposeAck(int _1, List<int> _1)
+	private void OnSouShenCardComposeAck(int p1, List<int> p2)
 	{
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);
 		}
-		Cards = _1;
+		Cards = p2;
 		OnTransactionComplete();
 	}
 }

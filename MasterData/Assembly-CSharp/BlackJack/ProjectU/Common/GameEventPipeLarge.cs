@@ -8,57 +8,57 @@ public class GameEventPipeLarge : GameEventPipe
 {
 	protected Dictionary<EventCategory, List<IGameEventPipeListener>> m_listeners = new Dictionary<EventCategory, List<IGameEventPipeListener>>(EqualityComparer.m_eventCategoryComparer);
 
-	public override void _0024IHd(IGameEventPipeListener _1)
+	public override void _0024KId(IGameEventPipeListener p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		int categoryMask = (int)_1.GetCategoryMask();
-		foreach (EventCategory item in EventPipeHelper._0024Ehb()._0024Fhb(categoryMask))
+		int categoryMask = (int)p1.GetCategoryMask();
+		foreach (EventCategory item in EventPipeHelper._0024KHb()._0024LHb(categoryMask))
 		{
-			List<IGameEventPipeListener> list = _0024bhb(item);
-			if (!list.Contains(_1))
+			List<IGameEventPipeListener> list = _0024hHb(item);
+			if (!list.Contains(p1))
 			{
-				list.Add(_1);
+				list.Add(p1);
 			}
 		}
 	}
 
-	public override void _0024jHd(IGameEventPipeListener _1)
+	public override void _0024lId(IGameEventPipeListener p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		int categoryMask = (int)_1.GetCategoryMask();
-		foreach (EventCategory item in EventPipeHelper._0024Ehb()._0024Fhb(categoryMask))
+		int categoryMask = (int)p1.GetCategoryMask();
+		foreach (EventCategory item in EventPipeHelper._0024KHb()._0024LHb(categoryMask))
 		{
-			_0024bhb(item).Remove(_1);
+			_0024hHb(item).Remove(p1);
 		}
 	}
 
-	public override void _0024JHd(GameEvent _1)
+	public override void _0024LId(GameEvent p1)
 	{
-		int eventCategory = (int)_1.m_eventCategory;
-		foreach (EventCategory item in EventPipeHelper._0024Ehb()._0024Fhb(eventCategory))
+		int eventCategory = (int)p1.m_eventCategory;
+		foreach (EventCategory item in EventPipeHelper._0024KHb()._0024LHb(eventCategory))
 		{
-			List<IGameEventPipeListener> collection = _0024bhb(item);
+			List<IGameEventPipeListener> collection = _0024hHb(item);
 			List<IGameEventPipeListener> list = new List<IGameEventPipeListener>(200);
 			list.AddRange(collection);
 			foreach (IGameEventPipeListener item2 in list)
 			{
-				item2.OnEvent(_1);
+				item2.OnEvent(p1);
 			}
 		}
 	}
 
-	protected List<IGameEventPipeListener> _0024bhb(EventCategory _1)
+	protected List<IGameEventPipeListener> _0024hHb(EventCategory p1)
 	{
-		if (!m_listeners.TryGetValue(_1, out var value))
+		if (!m_listeners.TryGetValue(p1, out var value))
 		{
 			value = new List<IGameEventPipeListener>();
-			m_listeners.Add(_1, value);
+			m_listeners.Add(p1, value);
 		}
 		return value;
 	}

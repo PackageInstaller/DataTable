@@ -6,22 +6,22 @@ namespace BlackJack.ProjectU.Common;
 public class FaBaoCarryInfo
 {
 	[CompilerGenerated]
-	private int _0024WEA;
+	private int _0024OfA;
 
 	[CompilerGenerated]
-	private List<int> _0024xEA;
+	private List<int> _0024pfA;
 
 	public int CarryId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024WEA;
+			return _0024OfA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WEA = value;
+			_0024OfA = value;
 		}
 	}
 
@@ -30,12 +30,12 @@ public class FaBaoCarryInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024xEA;
+			return _0024pfA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024xEA = value;
+			_0024pfA = value;
 		}
 	}
 

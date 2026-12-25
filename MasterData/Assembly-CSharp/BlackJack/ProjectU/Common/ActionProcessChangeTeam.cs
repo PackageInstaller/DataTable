@@ -4,8 +4,8 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActionProcessChangeTeam : ActionProcess
 {
-	public ActionProcessChangeTeam(int _1)
-		: base(_1)
+	public ActionProcessChangeTeam(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ChangeTeam;
 	}

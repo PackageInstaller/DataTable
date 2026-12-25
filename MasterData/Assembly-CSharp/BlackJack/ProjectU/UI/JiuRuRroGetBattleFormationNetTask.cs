@@ -16,10 +16,10 @@ public class JiuRuRroGetBattleFormationNetTask : NetWorkTaskBase
 
 	public List<CharSimpleInfo> Formations { get; private set; }
 
-	public JiuRuRroGetBattleFormationNetTask(int _1, string _1)
+	public JiuRuRroGetBattleFormationNetTask(int p1, string p2)
 	{
-		m_entryId = _1;
-		m_userId = _1;
+		m_entryId = p1;
+		m_userId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -39,13 +39,13 @@ public class JiuRuRroGetBattleFormationNetTask : NetWorkTaskBase
 		m_playerContext.EventOnJiuRuProBattleRecordInfoAck -= OnNetAck;
 	}
 
-	private void OnNetAck(int _1, string _1, JiuRuProBattleCompletedInfo _1)
+	private void OnNetAck(int p1, string p2, JiuRuProBattleCompletedInfo p3)
 	{
-		if (_1 != null)
+		if (p3 != null)
 		{
-			Formations = _1.CharInfos;
+			Formations = p3.CharInfos;
 		}
-		Result = _1;
+		Result = p1;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

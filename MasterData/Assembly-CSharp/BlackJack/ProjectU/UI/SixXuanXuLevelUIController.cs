@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using BlackJack.BJFramework.Runtime.Prefab;
 using BlackJack.BJFramework.Runtime.UI;
 using BlackJack.ConfigData;
+using BlackJack.ProjectU.Common;
 using BlackJack.ProjectU.Utility;
 using UnityEngine;
 using UnityEngine.UI;
@@ -11,6 +12,8 @@ namespace BlackJack.ProjectU.UI;
 
 public class SixXuanXuLevelUIController : UIControllerBase
 {
+	private SixXuanXuRankTeamDamageUIController m_teamDamageCtrl;
+
 	private readonly List<ConfigDataSixXuanXuLevelInfo> m_levelConfigList = new List<ConfigDataSixXuanXuLevelInfo>();
 
 	private readonly List<SixXuanXuLevelNodeUIController> m_levelNodeCtrls = new List<SixXuanXuLevelNodeUIController>();
@@ -26,6 +29,12 @@ public class SixXuanXuLevelUIController : UIControllerBase
 	private readonly List<UIPlayingEffectInfo> m_slotUnlockEffects = new List<UIPlayingEffectInfo>();
 
 	private readonly List<int> m_preparedUnlockSlotIndices = new List<int>();
+
+	[AutoBind("./Detail/MidGroup11/MidItem_UnLock/MagnifierButton", AutoBindAttribute.InitState.NotInit, false)]
+	public ButtonEx m_magnifierButton;
+
+	[AutoBind("./Detail/TeamDamage", AutoBindAttribute.InitState.NotInit, false)]
+	public GameObject m_teamDamageRoot;
 
 	[AutoBind("./", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController StateCtrl;
@@ -129,6 +138,8 @@ public class SixXuanXuLevelUIController : UIControllerBase
 	[AutoBind("./Detail/PanelTitle/TitleText3", AutoBindAttribute.InitState.NotInit, true)]
 	public Text m_titleText3;
 
+	public event Action<CharSimpleInfo> EventOnRecordHeroItemClick;
+
 	public event Action<ConfigDataSixXuanXuLevelInfo> EventOnLevelNodeClick;
 
 	public event Action<SixXuanXuLevelTalismanSlotUIController, SixXuanXuTalismanSlotViewData> EventOnSlotClick;
@@ -138,10 +149,19 @@ public class SixXuanXuLevelUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		InitLevelNodeCtrls();
 		InitTalismanSlotCtrls();
+		m_teamDamageCtrl = GameObjectUtility.AddControllerToGameObject<SixXuanXuRankTeamDamageUIController>(m_teamDamageRoot);
+		m_teamDamageCtrl.EventOnHeroItemClick += OnRecordHeroItemClick;
+		m_teamDamageCtrl.HidePanel(p1: true);
 	}
 
 	public override void Clear()
 	{
+		if (m_teamDamageCtrl != null)
+		{
+			m_teamDamageCtrl.EventOnHeroItemClick -= OnRecordHeroItemClick;
+		}
+		m_teamDamageCtrl = null;
+		EventOnRecordHeroItemClick = null;
 		ClearLevelNodeEvents();
 		ClearTalismanSlotEvents();
 		m_levelConfigList.Clear();
@@ -152,16 +172,17 @@ public class SixXuanXuLevelUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void UpdateLayerView(int _1, int _1, int _1, IEnumerable<ConfigDataSixXuanXuLevelInfo> _1, IList<int> _1)
+	public void UpdateLayerView(int p1, int p2, int p3, IEnumerable<ConfigDataSixXuanXuLevelInfo> p4, IList<int> p5)
 	{
-		m_layerText.SetTextSafely(UIUtility.GetComplexChineseNumber(_1));
-		m_layerTotalText.SetTextSafely("/" + UIUtility.GetComplexChineseNumber(Math.Max(1, _1)));
-		m_prevLayerButton.SetActiveSafely(_1 > 1);
-		m_nextLayerButton.SetActiveSafely(_1 < _1);
-		SetTitle(_1);
-		FillLevelConfigList(_1);
+		HideChallengeRecord();
+		m_layerText.SetTextSafely(UIUtility.GetComplexChineseNumber(p2));
+		m_layerTotalText.SetTextSafely("/" + UIUtility.GetComplexChineseNumber(Math.Max(1, p3)));
+		m_prevLayerButton.SetActiveSafely(p2 > 1);
+		m_nextLayerButton.SetActiveSafely(p2 < p3);
+		SetTitle(p1);
+		FillLevelConfigList(p4);
 		bool flag = IsChallengeLayer(m_levelConfigList);
-		bool flag2 = flag && IsLayerUnlockTimeLocked(_1, m_levelConfigList);
+		bool flag2 = flag && IsLayerUnlockTimeLocked(p1, m_levelConfigList);
 		m_levelNodeRoot.SetActiveSafely(!flag);
 		m_challengeNodeRoot.SetActiveSafely(flag);
 		m_challengeTimeLockRoot.SetActiveSafely(flag & flag2);
@@ -170,20 +191,20 @@ public class SixXuanXuLevelUIController : UIControllerBase
 		{
 			if (flag2)
 			{
-				m_challengeTimeLockText.SetTextSafely(GetLayerUnlockTimeLockTip(_1, m_levelConfigList));
+				m_challengeTimeLockText.SetTextSafely(GetLayerUnlockTimeLockTip(p1, m_levelConfigList));
 			}
 			else
 			{
-				UpdateDamageRewardState(_1);
+				UpdateDamageRewardState(p1);
 			}
 		}
-		UpdateLevelNodes(_1, flag, flag2);
-		UpdateSlots(_1, _1);
+		UpdateLevelNodes(p1, flag, flag2);
+		UpdateSlots(p1, p5);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(StateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(StateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
 	public UIProcess GetLevelNodeShowUIProcess()
@@ -204,9 +225,9 @@ public class SixXuanXuLevelUIController : UIControllerBase
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, m_levelNodeShowEffects.ToArray());
 	}
 
-	public void PrepareUnlockedSlotUIProcess(int _1)
+	public void PrepareUnlockedSlotUIProcess(int p1)
 	{
-		CollectUnlockedSlotIndices(_1, m_preparedUnlockSlotIndices);
+		CollectUnlockedSlotIndices(p1, m_preparedUnlockSlotIndices);
 		for (int i = 0; i < m_preparedUnlockSlotIndices.Count; i++)
 		{
 			int num = m_preparedUnlockSlotIndices.get_Item(i);
@@ -273,10 +294,10 @@ public class SixXuanXuLevelUIController : UIControllerBase
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, m_slotUnlockEffects.ToArray());
 	}
 
-	private void CollectUnlockedSlotIndices(int _1, List<int> _1)
+	private void CollectUnlockedSlotIndices(int p1, List<int> p2)
 	{
-		_1.Clear();
-		if (_1 <= 0 || m_slotViewDataList.Count <= 0)
+		p2.Clear();
+		if (p1 <= 0 || m_slotViewDataList.Count <= 0)
 		{
 			return;
 		}
@@ -288,7 +309,7 @@ public class SixXuanXuLevelUIController : UIControllerBase
 				num++;
 			}
 		}
-		int num2 = Math.Max(0, num - _1);
+		int num2 = Math.Max(0, num - p1);
 		int num3 = Math.Min(num, m_slotCtrls.Count);
 		for (int j = num2; j < num3; j++)
 		{
@@ -297,28 +318,28 @@ public class SixXuanXuLevelUIController : UIControllerBase
 				SixXuanXuTalismanSlotViewData sixXuanXuTalismanSlotViewData = m_slotViewDataList.get_Item(j);
 				if (sixXuanXuTalismanSlotViewData != null && sixXuanXuTalismanSlotViewData.IsUnlocked && !(m_slotCtrls.get_Item(j) == null))
 				{
-					_1.Add(j);
+					p2.Add(j);
 				}
 			}
 		}
 	}
 
-	private void SetTitle(int _1)
+	private void SetTitle(int p1)
 	{
-		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(_1);
+		ConfigDataSixXuanXuEntryInfo configDataSixXuanXuEntryInfo = ConfigDataLoader.Instance.GetConfigDataSixXuanXuEntryInfo(p1);
 		if (configDataSixXuanXuEntryInfo != null)
 		{
-			string text = configDataSixXuanXuEntryInfo.Name;
-			SetTitleText(m_titleText0, text, 0);
-			SetTitleText(m_titleText1, text, 1);
-			SetTitleText(m_titleText2, text, 2);
-			SetTitleText(m_titleText3, text, 3);
+			string p2 = configDataSixXuanXuEntryInfo.Name;
+			SetTitleText(m_titleText0, p2, 0);
+			SetTitleText(m_titleText1, p2, 1);
+			SetTitleText(m_titleText2, p2, 2);
+			SetTitleText(m_titleText3, p2, 3);
 		}
 	}
 
-	private void SetTitleText(Text _1, string _1, int _1)
+	private void SetTitleText(Text p1, string p2, int p3)
 	{
-		_1.SetTextSafely((!string.IsNullOrEmpty(_1) && _1 < _1.Length) ? _1.get_Chars(_1).ToString() : string.Empty);
+		p1.SetTextSafely((!string.IsNullOrEmpty(p2) && p3 < p2.Length) ? p2.get_Chars(p3).ToString() : string.Empty);
 	}
 
 	private void InitLevelNodeCtrls()
@@ -331,14 +352,14 @@ public class SixXuanXuLevelUIController : UIControllerBase
 		AddLevelNodeCtrl(m_challengeNodeRight, m_challengeNodeCtrls);
 	}
 
-	private void AddLevelNodeCtrl(GameObject _1, List<SixXuanXuLevelNodeUIController> _1)
+	private void AddLevelNodeCtrl(GameObject p1, List<SixXuanXuLevelNodeUIController> p2)
 	{
-		SixXuanXuLevelNodeUIController sixXuanXuLevelNodeUIController = GameObjectUtility.AddControllerToGameObject<SixXuanXuLevelNodeUIController>(_1);
+		SixXuanXuLevelNodeUIController sixXuanXuLevelNodeUIController = GameObjectUtility.AddControllerToGameObject<SixXuanXuLevelNodeUIController>(p1);
 		if (!(sixXuanXuLevelNodeUIController == null))
 		{
 			sixXuanXuLevelNodeUIController.EventOnClick -= OnLevelNodeClick;
 			sixXuanXuLevelNodeUIController.EventOnClick += OnLevelNodeClick;
-			_1.Add(sixXuanXuLevelNodeUIController);
+			p2.Add(sixXuanXuLevelNodeUIController);
 		}
 	}
 
@@ -372,9 +393,9 @@ public class SixXuanXuLevelUIController : UIControllerBase
 		AddTalismanSlotCtrl(m_slotItem05);
 	}
 
-	private void AddTalismanSlotCtrl(GameObject _1)
+	private void AddTalismanSlotCtrl(GameObject p1)
 	{
-		SixXuanXuLevelTalismanSlotUIController sixXuanXuLevelTalismanSlotUIController = GameObjectUtility.AddControllerToGameObject<SixXuanXuLevelTalismanSlotUIController>(_1);
+		SixXuanXuLevelTalismanSlotUIController sixXuanXuLevelTalismanSlotUIController = GameObjectUtility.AddControllerToGameObject<SixXuanXuLevelTalismanSlotUIController>(p1);
 		if (!(sixXuanXuLevelTalismanSlotUIController == null))
 		{
 			sixXuanXuLevelTalismanSlotUIController.EventOnClick -= OnSlotClick;
@@ -395,14 +416,14 @@ public class SixXuanXuLevelUIController : UIControllerBase
 		m_slotCtrls.Clear();
 	}
 
-	private void FillLevelConfigList(IEnumerable<ConfigDataSixXuanXuLevelInfo> _1)
+	private void FillLevelConfigList(IEnumerable<ConfigDataSixXuanXuLevelInfo> p1)
 	{
 		m_levelConfigList.Clear();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		foreach (ConfigDataSixXuanXuLevelInfo item in _1)
+		foreach (ConfigDataSixXuanXuLevelInfo item in p1)
 		{
 			if (item != null)
 			{
@@ -411,29 +432,29 @@ public class SixXuanXuLevelUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateLevelNodes(int _1, bool _1, bool _1)
+	private void UpdateLevelNodes(int p1, bool p2, bool p3)
 	{
-		if (_1)
+		if (p2)
 		{
-			UpdateStaticLevelNodes(m_levelNodeCtrls, null, _1);
-			UpdateStaticLevelNodes(m_challengeNodeCtrls, _1 ? null : m_levelConfigList, _1);
+			UpdateStaticLevelNodes(m_levelNodeCtrls, null, p1);
+			UpdateStaticLevelNodes(m_challengeNodeCtrls, p3 ? null : m_levelConfigList, p1);
 		}
 		else
 		{
-			UpdateStaticLevelNodes(m_levelNodeCtrls, m_levelConfigList, _1);
-			UpdateStaticLevelNodes(m_challengeNodeCtrls, null, _1);
+			UpdateStaticLevelNodes(m_levelNodeCtrls, m_levelConfigList, p1);
+			UpdateStaticLevelNodes(m_challengeNodeCtrls, null, p1);
 		}
 	}
 
-	private void CollectLevelNodeShowEffects(IList<SixXuanXuLevelNodeUIController> _1)
+	private void CollectLevelNodeShowEffects(IList<SixXuanXuLevelNodeUIController> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		for (int i = 0; i < _1.Count; i++)
+		for (int i = 0; i < p1.Count; i++)
 		{
-			SixXuanXuLevelNodeUIController sixXuanXuLevelNodeUIController = _1.get_Item(i);
+			SixXuanXuLevelNodeUIController sixXuanXuLevelNodeUIController = p1.get_Item(i);
 			if (!(sixXuanXuLevelNodeUIController == null))
 			{
 				UIPlayingEffectInfo showUIPlayingEffectInfo = sixXuanXuLevelNodeUIController.GetShowUIPlayingEffectInfo();
@@ -445,26 +466,26 @@ public class SixXuanXuLevelUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateStaticLevelNodes(IList<SixXuanXuLevelNodeUIController> _1, IList<ConfigDataSixXuanXuLevelInfo> _1, int _1)
+	private void UpdateStaticLevelNodes(IList<SixXuanXuLevelNodeUIController> p1, IList<ConfigDataSixXuanXuLevelInfo> p2, int p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		int num = _1?.Count ?? 0;
-		for (int i = 0; i < _1.Count; i++)
+		int num = p2?.Count ?? 0;
+		for (int i = 0; i < p1.Count; i++)
 		{
-			SixXuanXuLevelNodeUIController sixXuanXuLevelNodeUIController = _1.get_Item(i);
+			SixXuanXuLevelNodeUIController sixXuanXuLevelNodeUIController = p1.get_Item(i);
 			if (!(sixXuanXuLevelNodeUIController == null))
 			{
-				sixXuanXuLevelNodeUIController.UpdateView(_1, (i < num) ? _1.get_Item(i) : null);
+				sixXuanXuLevelNodeUIController.UpdateView(p3, (i < num) ? p2.get_Item(i) : null);
 			}
 		}
 	}
 
-	private void UpdateSlots(int _1, IList<int> _1)
+	private void UpdateSlots(int p1, IList<int> p2)
 	{
-		SixXuanXuUtil.FillTalismanSlotViewDataList(_1, _1, m_slotViewDataList);
+		SixXuanXuUtil.FillTalismanSlotViewDataList(p1, p2, m_slotViewDataList);
 		for (int i = 0; i < m_slotCtrls.Count; i++)
 		{
 			SixXuanXuLevelTalismanSlotUIController sixXuanXuLevelTalismanSlotUIController = m_slotCtrls.get_Item(i);
@@ -475,11 +496,12 @@ public class SixXuanXuLevelUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateDamageRewardState(int _1)
+	private void UpdateDamageRewardState(int p1)
 	{
-		m_challengeDamageRewardButtonRedPoint.SetActiveSafely(SixXuanXuUtil.HasDamageRewardRedPoint(_1));
-		m_challengeDamageText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(SixXuanXuUtil.GetBossLevelDamage(_1), false, false));
-		SixXuanXuCompletionInfo challengeDamageRewardCompletionInfo = SixXuanXuUtil.GetChallengeDamageRewardCompletionInfo(_1);
+		m_magnifierButton.SetActiveSafely(SixXuanXuUtil.GetBossLevelDamage(p1) > 0);
+		m_challengeDamageRewardButtonRedPoint.SetActiveSafely(SixXuanXuUtil.HasDamageRewardRedPoint(p1));
+		m_challengeDamageText.SetTextSafely(RelicBattleMainUtil.GetNumWithUnit(SixXuanXuUtil.GetBossLevelDamage(p1), p2: false, p3: false));
+		SixXuanXuCompletionInfo challengeDamageRewardCompletionInfo = SixXuanXuUtil.GetChallengeDamageRewardCompletionInfo(p1);
 		bool flag = challengeDamageRewardCompletionInfo.TotalCount <= 0 || challengeDamageRewardCompletionInfo.CompletedCount >= challengeDamageRewardCompletionInfo.TotalCount;
 		string text = UIUtility.AddColorTag(challengeDamageRewardCompletionInfo.CompletedCount.ToString(), "#EC9321");
 		m_challengeDamageRewardText.SetTextSafely(text + "/" + challengeDamageRewardCompletionInfo.TotalCount);
@@ -489,13 +511,13 @@ public class SixXuanXuLevelUIController : UIControllerBase
 		}
 	}
 
-	private bool IsChallengeLayer(IList<ConfigDataSixXuanXuLevelInfo> _1)
+	private bool IsChallengeLayer(IList<ConfigDataSixXuanXuLevelInfo> p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		foreach (ConfigDataSixXuanXuLevelInfo item in _1)
+		foreach (ConfigDataSixXuanXuLevelInfo item in p1)
 		{
 			if (SixXuanXuUtil.IsChallengeLevel(item))
 			{
@@ -505,15 +527,15 @@ public class SixXuanXuLevelUIController : UIControllerBase
 		return false;
 	}
 
-	private bool IsLayerUnlockTimeLocked(int _1, IList<ConfigDataSixXuanXuLevelInfo> _1)
+	private bool IsLayerUnlockTimeLocked(int p1, IList<ConfigDataSixXuanXuLevelInfo> p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return false;
 		}
-		foreach (ConfigDataSixXuanXuLevelInfo item in _1)
+		foreach (ConfigDataSixXuanXuLevelInfo item in p2)
 		{
-			if (SixXuanXuUtil.IsLevelUnlockTimeLocked(_1, item))
+			if (SixXuanXuUtil.IsLevelUnlockTimeLocked(p1, item))
 			{
 				return true;
 			}
@@ -521,35 +543,59 @@ public class SixXuanXuLevelUIController : UIControllerBase
 		return false;
 	}
 
-	private string GetLayerUnlockTimeLockTip(int _1, IList<ConfigDataSixXuanXuLevelInfo> _1)
+	private string GetLayerUnlockTimeLockTip(int p1, IList<ConfigDataSixXuanXuLevelInfo> p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return string.Empty;
 		}
-		foreach (ConfigDataSixXuanXuLevelInfo item in _1)
+		foreach (ConfigDataSixXuanXuLevelInfo item in p2)
 		{
-			if (SixXuanXuUtil.IsLevelUnlockTimeLocked(_1, item))
+			if (SixXuanXuUtil.IsLevelUnlockTimeLocked(p1, item))
 			{
-				return SixXuanXuUtil.GetLevelUnlockTimeLockTip(_1, item);
+				return SixXuanXuUtil.GetLevelUnlockTimeLockTip(p1, item);
 			}
 		}
 		return string.Empty;
 	}
 
-	private void OnLevelNodeClick(ConfigDataSixXuanXuLevelInfo _1)
+	private void OnLevelNodeClick(ConfigDataSixXuanXuLevelInfo p1)
 	{
 		if (EventOnLevelNodeClick != null)
 		{
-			EventOnLevelNodeClick(_1);
+			EventOnLevelNodeClick(p1);
 		}
 	}
 
-	private void OnSlotClick(SixXuanXuLevelTalismanSlotUIController _1, SixXuanXuTalismanSlotViewData _1)
+	private void OnSlotClick(SixXuanXuLevelTalismanSlotUIController p1, SixXuanXuTalismanSlotViewData p2)
 	{
 		if (EventOnSlotClick != null)
 		{
-			EventOnSlotClick(_1, _1);
+			EventOnSlotClick(p1, p2);
+		}
+	}
+
+	public void ShowChallengeRecord(SixXuanXuRankDetailInfo p1, ConfigDataSixXuanXuEntryInfo p2)
+	{
+		if (m_teamDamageCtrl != null)
+		{
+			m_teamDamageCtrl.ShowPanel(p1, p2);
+		}
+	}
+
+	public void HideChallengeRecord()
+	{
+		if (m_teamDamageCtrl != null)
+		{
+			m_teamDamageCtrl.HidePanel(p1: true);
+		}
+	}
+
+	private void OnRecordHeroItemClick(CharSimpleInfo p1)
+	{
+		if (EventOnRecordHeroItemClick != null)
+		{
+			EventOnRecordHeroItemClick(p1);
 		}
 	}
 }

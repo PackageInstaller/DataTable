@@ -9,20 +9,20 @@ public abstract class ActorBufPassiveMoveBySelfWithTargets : ActorBufPassiveMove
 
 	protected List<BattleActorBase> m_targets4Interface;
 
-	protected ActorBufPassiveMoveBySelfWithTargets(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufPassiveMoveBySelfWithTargets(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024ZLC()
+	protected override void _0024xMC()
 	{
 		if (m_passiveMoveCenterActor != null)
 		{
-			m_passiveMoveCenterGrid = m_passiveMoveCenterActor._0024SFC();
+			m_passiveMoveCenterGrid = m_passiveMoveCenterActor._0024oGC();
 		}
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
 		if (m_targets4Interface == null)
 		{
@@ -31,62 +31,62 @@ public abstract class ActorBufPassiveMoveBySelfWithTargets : ActorBufPassiveMove
 		return m_targets4Interface;
 	}
 
-	protected override PassiveMoveType _0024amC()
+	protected override PassiveMoveType _0024XMC()
 	{
 		return (PassiveMoveType)m_confInfo.FuncParams.get_Item(0);
 	}
 
-	protected override int _0024AmC()
+	protected override int _0024yMC()
 	{
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	protected override int _0024bmC()
+	protected override int _0024YMC()
 	{
 		return m_confInfo.FuncParams.get_Item(2);
 	}
 
-	protected override int? _0024BmC()
+	protected override int? _0024zMC()
 	{
 		return m_confInfo.FuncParams.get_Item(3);
 	}
 
-	protected override int? _0024cmC()
+	protected override int? _0024ZMC()
 	{
 		return m_confInfo.FuncParams.get_Item(4);
 	}
 
-	protected override bool _0024CmC()
+	protected override bool _0024anC()
 	{
 		return m_confInfo.FuncParams.get_Item(5) > 0;
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
 		if (m_srcBuf is IActorBufWithSrcAndTargets actorBufWithSrcAndTargets)
 		{
-			m_srcActor4Interface = actorBufWithSrcAndTargets._0024tKC();
-			m_targets4Interface = actorBufWithSrcAndTargets._0024TKC();
+			m_srcActor4Interface = actorBufWithSrcAndTargets._0024QLC();
+			m_targets4Interface = actorBufWithSrcAndTargets._0024rLC();
 		}
 		m_passiveMoveCenterActor = m_srcActor4Interface as BattleActorChar;
-		_0024ZLC();
+		_0024xMC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
 		if (m_srcActor4Interface == null || m_targets4Interface == null || m_targets4Interface.Count == 0)
 		{
 			return false;
 		}
-		return base._0024jkC();
+		return base._0024GlC();
 	}
 
-	public int _0024dmC()
+	public int _0024AnC()
 	{
 		return m_triggerAnnounceProcessId;
 	}
 
-	public override bool _0024pKC()
+	public override bool _0024MLC()
 	{
 		return true;
 	}

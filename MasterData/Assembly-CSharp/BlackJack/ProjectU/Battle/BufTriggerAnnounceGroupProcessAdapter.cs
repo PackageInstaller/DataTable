@@ -47,28 +47,28 @@ public class BufTriggerAnnounceGroupProcessAdapter : WrapProcessAdapter
 		return sequenceProcessClip;
 	}
 
-	private SequenceProcessClip GetSequence(int _1, ParallelProcessClip _1)
+	private SequenceProcessClip GetSequence(int p1, ParallelProcessClip p2)
 	{
 		foreach (KeyValuePair<int, SequenceProcessClip> item in m_actorMap)
 		{
-			if (item.Key == _1)
+			if (item.Key == p1)
 			{
 				return item.Value;
 			}
 		}
 		SequenceProcessClip sequenceProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<SequenceProcessClip>();
-		_1.Add(sequenceProcessClip);
-		m_actorMap.Add(new KeyValuePair<int, SequenceProcessClip>(_1, sequenceProcessClip));
+		p2.Add(sequenceProcessClip);
+		m_actorMap.Add(new KeyValuePair<int, SequenceProcessClip>(p1, sequenceProcessClip));
 		return sequenceProcessClip;
 	}
 
-	private int GetActorId(ProcessAdapter _1)
+	private int GetActorId(ProcessAdapter p1)
 	{
-		if (_1 is InnerSkillProcessAdapter { openProcess: not null } innerSkillProcessAdapter && innerSkillProcessAdapter.openProcess.m_owner != null)
+		if (p1 is InnerSkillProcessAdapter { openProcess: not null } innerSkillProcessAdapter && innerSkillProcessAdapter.openProcess.m_owner != null)
 		{
-			return innerSkillProcessAdapter.openProcess.m_owner._0024AFC();
+			return innerSkillProcessAdapter.openProcess.m_owner._0024wgC();
 		}
-		if (!(_1 is BlockProcessAdapter blockProcessAdapter) || !blockProcessAdapter.IsAllSameActor())
+		if (!(p1 is BlockProcessAdapter blockProcessAdapter) || !blockProcessAdapter.IsAllSameActor())
 		{
 			return -1;
 		}
@@ -77,7 +77,7 @@ public class BufTriggerAnnounceGroupProcessAdapter : WrapProcessAdapter
 			BattleActorBase owner = blockProcessAdapter.processList.get_Item(i).m_owner;
 			if (owner != null)
 			{
-				return owner._0024AFC();
+				return owner._0024wgC();
 			}
 		}
 		return -1;

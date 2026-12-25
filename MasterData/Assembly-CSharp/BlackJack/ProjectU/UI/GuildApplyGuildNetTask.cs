@@ -8,9 +8,9 @@ public class GuildApplyGuildNetTask : NetWorkTaskBase
 {
 	private GuildSummaryInfo m_guild;
 
-	public GuildApplyGuildNetTask(GuildSummaryInfo _1)
+	public GuildApplyGuildNetTask(GuildSummaryInfo p1)
 	{
-		m_guild = _1;
+		m_guild = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -43,12 +43,12 @@ public class GuildApplyGuildNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnGuildJoinApplyAck(int _1)
+	protected void OnGuildJoinApplyAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		if (m_guild != null)
 		{
-			m_guild.HaveSendJoinReq = _1 == 0;
+			m_guild.HaveSendJoinReq = p1 == 0;
 		}
 		OnTransactionComplete();
 	}

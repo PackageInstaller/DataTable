@@ -114,10 +114,10 @@ public class InnerUpgradeUIControllerNew : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void UpdateView(int _1, InnerPowerBranch _1, bool _1)
+	public void UpdateView(int p1, InnerPowerBranch p2, bool p3)
 	{
-		m_charId = _1;
-		m_selectBranch = _1;
+		m_charId = p1;
+		m_selectBranch = p2;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 		IStaticActor staticActor = InnerFakeStaticActorHelper.GetStaticActor(m_charId);
 		if (projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
@@ -125,41 +125,41 @@ public class InnerUpgradeUIControllerNew : UIControllerBase
 			return;
 		}
 		m_charSwitchButton.SetActiveSafely(staticActor != null);
-		m_charInnerPointText.SetTextSafely((staticActor != null) ? staticActor._0024YLd().ToString() : "0");
-		m_commonInnerPointText.SetTextSafely(projectUPlayerContext.GamePlayer._0024umD().ToString());
+		m_charInnerPointText.SetTextSafely((staticActor != null) ? staticActor._0024And().ToString() : "0");
+		m_commonInnerPointText.SetTextSafely(projectUPlayerContext.GamePlayer._0024wnD().ToString());
 		m_innersCtrl.UpdateView(m_charId, m_selectBranch);
-		m_linesCtrl.UpdateView(m_charId, _1, _1);
-		if (SpecificMaterialUtility.HaveExclusiveInnerPowerMaterial(_1, out var _2, out var _3))
+		m_linesCtrl.UpdateView(m_charId, p2, p3);
+		if (SpecificMaterialUtility.HaveExclusiveInnerPowerMaterial(p1, out var p4, out var p5))
 		{
-			m_zhuanshuInnerPointBtn.SetActiveSafely(_1: true);
-			if (_3.Length != 0)
+			m_zhuanshuInnerPointBtn.SetActiveSafely(p2: true);
+			if (p5.Length != 0)
 			{
-				m_zhuanshuInnerPointImg.SetSpriteSafely(UIUtility.GetItemIcon(_3[0], ItemType.ItemType_Item));
+				m_zhuanshuInnerPointImg.SetSpriteSafely(UIUtility.GetItemIcon(p5[0], ItemType.ItemType_Item));
 			}
-			m_zhuanshuInnerPointText.SetTextSafely(_2);
+			m_zhuanshuInnerPointText.SetTextSafely(p4);
 		}
 		else
 		{
-			m_zhuanshuInnerPointBtn.SetActiveSafely(_1: false);
+			m_zhuanshuInnerPointBtn.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void ShowActiveState(ConfigDataInnerPowerUnitInfo _1, Action _1 = null)
+	public void ShowActiveState(ConfigDataInnerPowerUnitInfo p1, Action p2 = null)
 	{
 		List<InnerUpgradeItemUIController> list = null;
-		if ((bool)m_linesCtrl.m_main.ItemCtrls.Find((InnerUpgradeItemUIController innerUpgradeItemUIController) => innerUpgradeItemUIController.InnerInfo == _1))
+		if ((bool)m_linesCtrl.m_main.ItemCtrls.Find((InnerUpgradeItemUIController innerUpgradeItemUIController) => innerUpgradeItemUIController.InnerInfo == p1))
 		{
 			list = m_linesCtrl.m_main.ItemCtrls;
 		}
-		else if ((bool)m_linesCtrl.m_branch1.ItemCtrls.Find((InnerUpgradeItemUIController innerUpgradeItemUIController) => innerUpgradeItemUIController.InnerInfo == _1))
+		else if ((bool)m_linesCtrl.m_branch1.ItemCtrls.Find((InnerUpgradeItemUIController innerUpgradeItemUIController) => innerUpgradeItemUIController.InnerInfo == p1))
 		{
 			list = m_linesCtrl.m_branch1.ItemCtrls;
 		}
-		else if ((bool)m_linesCtrl.m_branch2.ItemCtrls.Find((InnerUpgradeItemUIController innerUpgradeItemUIController) => innerUpgradeItemUIController.InnerInfo == _1))
+		else if ((bool)m_linesCtrl.m_branch2.ItemCtrls.Find((InnerUpgradeItemUIController innerUpgradeItemUIController) => innerUpgradeItemUIController.InnerInfo == p1))
 		{
 			list = m_linesCtrl.m_branch2.ItemCtrls;
 		}
-		if (list == null || _1 == null)
+		if (list == null || p1 == null)
 		{
 			return;
 		}
@@ -174,16 +174,16 @@ public class InnerUpgradeUIControllerNew : UIControllerBase
 			}
 		}
 		List<UIPlayingEffectInfo> middleSkillEffects = new List<UIPlayingEffectInfo>();
-		bool _2 = true;
-		bool _3 = true;
-		CharacterInnerUIUtil.GetInnerDSkillServerInfo(m_charId, m_linesCtrl.m_branch1.ItemCenterCtrl.InnerSkillInfo, out _3, out _2);
-		if (_3)
+		bool p3 = true;
+		bool p4 = true;
+		CharacterInnerUIUtil.GetInnerDSkillServerInfo(m_charId, m_linesCtrl.m_branch1.ItemCenterCtrl.InnerSkillInfo, out p4, out p3);
+		if (p4)
 		{
 			m_linesCtrl.m_branch1.ItemCenterCtrl.GetActiveEffects(middleSkillEffects);
 			m_linesCtrl.m_branch1.ItemCenterCtrl.GetOpenEffects(middleSkillEffects);
 		}
-		CharacterInnerUIUtil.GetInnerDSkillServerInfo(m_charId, m_linesCtrl.m_branch2.ItemCenterCtrl.InnerSkillInfo, out _3, out _2);
-		if (_3)
+		CharacterInnerUIUtil.GetInnerDSkillServerInfo(m_charId, m_linesCtrl.m_branch2.ItemCenterCtrl.InnerSkillInfo, out p4, out p3);
+		if (p4)
 		{
 			m_linesCtrl.m_branch2.ItemCenterCtrl.GetActiveEffects(middleSkillEffects);
 			m_linesCtrl.m_branch2.ItemCenterCtrl.GetOpenEffects(middleSkillEffects);
@@ -195,65 +195,65 @@ public class InnerUpgradeUIControllerNew : UIControllerBase
 				PlayOpenState(openEffects);
 				if (middleSkillEffects.Count > 0 && activeEffects.Count <= 2)
 				{
-					PlayDSkillEffect(middleSkillEffects, _1);
+					PlayDSkillEffect(middleSkillEffects, p2);
 				}
-				else if (_1 != null)
+				else if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			});
 		}
-		else if (_1 != null)
+		else if (p2 != null)
 		{
-			_1();
+			p2();
 		}
 	}
 
-	private void PlayOpenState(List<UIPlayingEffectInfo> _1, Action _1 = null)
+	private void PlayOpenState(List<UIPlayingEffectInfo> p1, Action p2 = null)
 	{
-		if (_1 == null || _1.Count <= 0)
+		if (p1 == null || p1.Count <= 0)
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 			return;
 		}
-		UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, _1.ToArray()).Start(delegate
+		UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, p1.ToArray()).Start((UIProcess uIProcess, bool flag) =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	private void PlayDSkillEffect(List<UIPlayingEffectInfo> _1, Action _1 = null)
+	private void PlayDSkillEffect(List<UIPlayingEffectInfo> p1, Action p2 = null)
 	{
-		if (_1 != null && _1.Count > 0)
+		if (p1 != null && p1.Count > 0)
 		{
-			PlayActiveEffect(_1, UIProcess.ProcessExecMode.Serial, _1);
+			PlayActiveEffect(p1, UIProcess.ProcessExecMode.Serial, p2);
 		}
 		else
 		{
-			_1?.Invoke();
+			p2?.Invoke();
 		}
 	}
 
-	private void PlayActiveEffect(List<UIPlayingEffectInfo> _1, UIProcess.ProcessExecMode _1, Action _1 = null)
+	private void PlayActiveEffect(List<UIPlayingEffectInfo> p1, UIProcess.ProcessExecMode p2, Action p3 = null)
 	{
 		AudioPlayUtility.PlaySoundIndependently("Play_ui_system01_yingling_wunei_sfx_01upgraded");
-		UIProcessFactory.CreateCommonUIStateEffectProcess(_1, _1.ToArray()).Start(delegate
+		UIProcessFactory.CreateCommonUIStateEffectProcess(p2, p1.ToArray()).Start((UIProcess uIProcess, bool flag) =>
 		{
 			AudioPlayUtility.StopAudio(BlackJack.BJFramework.Runtime.AudioType.Sound, "Play_ui_system01_yingling_wunei_sfx_01upgraded");
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 		});
 	}
 
-	public void ShowActiveStateAwaken(Action _1 = null)
+	public void ShowActiveStateAwaken(Action p1 = null)
 	{
 		List<UIPlayingEffectInfo> list = new List<UIPlayingEffectInfo>();
 		List<UIPlayingEffectInfo> openEffects = new List<UIPlayingEffectInfo>();
@@ -264,38 +264,38 @@ public class InnerUpgradeUIControllerNew : UIControllerBase
 			PlayActiveEffect(list, UIProcess.ProcessExecMode.Parallel, () =>
 			{
 				PlayOpenState(openEffects);
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1();
+					p1();
 				}
 			});
 		}
-		else if (_1 != null)
+		else if (p1 != null)
 		{
-			_1();
+			p1();
 		}
 	}
 
-	public void ShowActiveStateAwakenSkill(int _1, Action _1 = null)
+	public void ShowActiveStateAwakenSkill(int p1, Action p2 = null)
 	{
 		List<UIPlayingEffectInfo> list = new List<UIPlayingEffectInfo>();
 		List<UIPlayingEffectInfo> openEffects = new List<UIPlayingEffectInfo>();
-		m_linesCtrl.m_main.ItemAwakenCtrl.GetSkillActiveEffects(list, _1);
-		m_linesCtrl.m_main.ItemAwakenCtrl.GetSkillOpenEffects(openEffects, _1);
+		m_linesCtrl.m_main.ItemAwakenCtrl.GetSkillActiveEffects(list, p1);
+		m_linesCtrl.m_main.ItemAwakenCtrl.GetSkillOpenEffects(openEffects, p1);
 		if (list.Count > 0)
 		{
 			PlayActiveEffect(list, UIProcess.ProcessExecMode.Parallel, () =>
 			{
 				PlayOpenState(openEffects);
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			});
 		}
-		else if (_1 != null)
+		else if (p2 != null)
 		{
-			_1();
+			p2();
 		}
 	}
 
@@ -313,16 +313,16 @@ public class InnerUpgradeUIControllerNew : UIControllerBase
 		CloseOneClickUpgradeBtn();
 	}
 
-	public void OpenUnitInfo(ConfigDataInnerPowerUnitInfo _1, int _1 = 0)
+	public void OpenUnitInfo(ConfigDataInnerPowerUnitInfo p1, int p2 = 0)
 	{
 		m_innersCtrl.FadeInOut(2);
-		m_linesCtrl.OpenUnitInfo(m_charId, _1, _1);
+		m_linesCtrl.OpenUnitInfo(m_charId, p1, p2);
 	}
 
-	public void OpenUnitInfo(InnerPowerSkillInfo _1)
+	public void OpenUnitInfo(InnerPowerSkillInfo p1)
 	{
 		m_innersCtrl.FadeInOut(2);
-		m_linesCtrl.OpenUnitInfo(m_charId, _1);
+		m_linesCtrl.OpenUnitInfo(m_charId, p1);
 	}
 
 	public void OpenReinforceUnitInfo()
@@ -333,18 +333,18 @@ public class InnerUpgradeUIControllerNew : UIControllerBase
 
 	public void TryShowOneClickUpgradeBtn()
 	{
-		int ;
+		int p;
 		if (InnerFakeStaticActorHelper.HaveFakeActor)
 		{
-			m_oneClickUpgradeBtn.SetActiveSafely(_1: false);
+			m_oneClickUpgradeBtn.SetActiveSafely(p2: false);
 		}
-		else if (!GameStaticVar.gamePlayer._0024HnD(m_charId, 1, out ))
+		else if (!GameStaticVar.gamePlayer._0024JoD(m_charId, 1, out p))
 		{
-			switch ()
+			switch (p)
 			{
 			case 3212:
 			case 11119:
-				m_oneClickUpgradeBtn.SetActiveSafely(_1: false);
+				m_oneClickUpgradeBtn.SetActiveSafely(p2: false);
 				break;
 			case 3002:
 				m_oneClickUpgradeBtn.GetComponent<CommonUIStateController>().SetToUIStateExtra("Normal");
@@ -362,12 +362,12 @@ public class InnerUpgradeUIControllerNew : UIControllerBase
 
 	public void CloseOneClickUpgradeBtn()
 	{
-		m_oneClickUpgradeBtn.SetActiveSafely(_1: false);
+		m_oneClickUpgradeBtn.SetActiveSafely(p2: false);
 	}
 
 	public void OpenOneClickUpgradeBtn()
 	{
-		m_oneClickUpgradeBtn.SetActiveSafely(_1: true);
+		m_oneClickUpgradeBtn.SetActiveSafely(p2: true);
 	}
 
 	private void OnOneClickUpgradeBtnClick()
@@ -378,45 +378,45 @@ public class InnerUpgradeUIControllerNew : UIControllerBase
 		}
 	}
 
-	public void MoveToInnerItem(InnerPowerBranch _1, int _1, InnerMoveType _1)
+	public void MoveToInnerItem(InnerPowerBranch p1, int p2, InnerMoveType p3)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		IStaticActor staticActor = ((projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024qmD(_1) : null);
-		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(_1);
-		if (configDataInnerPowerInfo != null && configDataInnerPowerInfo.Branch2Units.ContainsKey(_1))
+		IStaticActor staticActor = ((projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024snD(p2) : null);
+		ConfigDataInnerPowerInfo configDataInnerPowerInfo = ConfigDataLoader.Instance.GetConfigDataInnerPowerInfo(p2);
+		if (configDataInnerPowerInfo != null && configDataInnerPowerInfo.Branch2Units.ContainsKey(p1))
 		{
-			CharacterInnerUIUtil.GetCurInnerLevel(_1, _1);
-			ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = ((staticActor != null) ? staticActor._0024wLd(_1) : configDataInnerPowerInfo.Branch2Units.get_Item(_1).get_Item(configDataInnerPowerInfo.Branch2Units.get_Item(_1).Count - 1));
+			CharacterInnerUIUtil.GetCurInnerLevel(p2, p1);
+			ConfigDataInnerPowerUnitInfo configDataInnerPowerUnitInfo = ((staticActor != null) ? staticActor._0024yMd(p1) : configDataInnerPowerInfo.Branch2Units.get_Item(p1).get_Item(configDataInnerPowerInfo.Branch2Units.get_Item(p1).Count - 1));
 			if (configDataInnerPowerUnitInfo != null)
 			{
-				m_linesCtrl.MoveToInnerItem(configDataInnerPowerUnitInfo, _1, _1, ScrollRect.MovementType.Clamped);
+				m_linesCtrl.MoveToInnerItem(configDataInnerPowerUnitInfo, p2, p3, ScrollRect.MovementType.Clamped);
 			}
 		}
 	}
 
-	public void MoveToInnerItem(ConfigDataInnerPowerUnitInfo _1, int _1, InnerMoveType _1, ScrollRect.MovementType _1)
+	public void MoveToInnerItem(ConfigDataInnerPowerUnitInfo p1, int p2, InnerMoveType p3, ScrollRect.MovementType p4)
 	{
-		m_linesCtrl.MoveToInnerItem(_1, _1, _1, _1);
+		m_linesCtrl.MoveToInnerItem(p1, p2, p3, p4);
 	}
 
-	public void MoveToInnerItem(InnerPowerSkillInfo _1, int _1, InnerMoveType _1)
+	public void MoveToInnerItem(InnerPowerSkillInfo p1, int p2, InnerMoveType p3)
 	{
-		m_linesCtrl.MoveToInnerItem(_1, _1, _1, ScrollRect.MovementType.Unrestricted);
+		m_linesCtrl.MoveToInnerItem(p1, p2, p3, ScrollRect.MovementType.Unrestricted);
 	}
 
-	private void EventOnItemClickCb(ENInnerPipeLineMaskType _1, object _1)
+	private void EventOnItemClickCb(ENInnerPipeLineMaskType p1, object p2)
 	{
-		if (EventOnItemClick != null && _1 != null)
+		if (EventOnItemClick != null && p2 != null)
 		{
-			EventOnItemClick(_1, _1);
+			EventOnItemClick(p1, p2);
 		}
 	}
 
-	private void EventOnBranchBtnClickCb(InnerPowerBranch _1)
+	private void EventOnBranchBtnClickCb(InnerPowerBranch p1)
 	{
 		if (EventOnBranchClick != null)
 		{
-			EventOnBranchClick(_1);
+			EventOnBranchClick(p1);
 		}
 	}
 

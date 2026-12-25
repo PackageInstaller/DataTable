@@ -13,15 +13,15 @@ public class GetUserSummaryNetWork : NetWorkTaskBase
 
 	public List<UserSummary> UserSummaryList { get; private set; }
 
-	public GetUserSummaryNetWork(IEnumerable<string> _1)
+	public GetUserSummaryNetWork(IEnumerable<string> p1)
 	{
-		m_userList = _1;
+		m_userList = p1;
 		m_userId = string.Empty;
 	}
 
-	public GetUserSummaryNetWork(string _1)
+	public GetUserSummaryNetWork(string p1)
 	{
-		m_userId = _1;
+		m_userId = p1;
 		m_userList = null;
 	}
 
@@ -61,10 +61,10 @@ public class GetUserSummaryNetWork : NetWorkTaskBase
 		return result;
 	}
 
-	private void UserSummaryGetAck(int _1, List<UserSummary> _1)
+	private void UserSummaryGetAck(int p1, List<UserSummary> p2)
 	{
-		Result = _1;
-		UserSummaryList = _1;
+		Result = p1;
+		UserSummaryList = p2;
 		OnTransactionComplete();
 	}
 }

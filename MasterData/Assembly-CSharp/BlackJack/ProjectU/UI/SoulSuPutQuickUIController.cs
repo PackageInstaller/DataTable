@@ -76,23 +76,23 @@ public class SoulSuPutQuickUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(int _1, int _1, bool _1, List<int> _1)
+	public void UpdatePanel(int p1, int p2, bool p3, List<int> p4)
 	{
-		m_isSlim = _1;
-		m_soulTemplateId = _1;
+		m_isSlim = p3;
+		m_soulTemplateId = p1;
 		SoulUIUtil.GetSoulAllPossiblePropIds(m_soulTemplateId, ref m_propIds);
 		m_chooseIds.Clear();
-		if (_1 != null)
+		if (p4 != null)
 		{
-			m_chooseIds.AddRange(_1.Where((int item) => m_propIds.Contains(item)).Distinct());
+			m_chooseIds.AddRange(p4.Where((int item) => m_propIds.Contains(item)).Distinct());
 		}
-		m_hintObj.SetActiveSafely(_1 > 1);
-		m_easyObj.SetActiveSafely(_1);
+		m_hintObj.SetActiveSafely(p2 > 1);
+		m_easyObj.SetActiveSafely(p3);
 		ShowItemIcon();
 		ShowProp();
 		ShowLockState();
@@ -125,16 +125,16 @@ public class SoulSuPutQuickUIController : UIControllerBase
 		m_itemCtrl = CommonItemIconUIController.CreateItemIcon(m_soulIconDummy.transform, null);
 		m_toggle.onClick.AddListener(OnLockClick);
 		m_pool.Setup(m_listItem, m_content);
-		m_listItem.SetActiveSafely(_1: false);
+		m_listItem.SetActiveSafely(p2: false);
 	}
 
 	private void ShowItemIcon()
 	{
 		ConfigDataSoulStoneInfo configDataSoulStoneInfo = ConfigDataLoader.Instance.GetConfigDataSoulStoneInfo(m_soulTemplateId);
-		m_itemCtrl.SetItemInfo(ItemType.ItemType_Soul, m_soulTemplateId, string.Empty, _1: false);
+		m_itemCtrl.SetItemInfo(ItemType.ItemType_Soul, m_soulTemplateId, string.Empty, p4: false);
 		int num = 0;
 		bool flag = false;
-		foreach (SoulItemInfo item in GameStaticVar.gamePlayer._0024lhD<SoulItemInfo>())
+		foreach (SoulItemInfo item in GameStaticVar.gamePlayer._0024niD<SoulItemInfo>())
 		{
 			if (item != null && item.Config != null && item.Config.SoulType == configDataSoulStoneInfo.SoulType && item.Config.SuitGroupId == configDataSoulStoneInfo.SuitGroupId && SoulMergeUICtrl.CanAddToShowListOfSuHun(item))
 			{
@@ -142,7 +142,7 @@ public class SoulSuPutQuickUIController : UIControllerBase
 				if (!flag)
 				{
 					flag = true;
-					m_itemCtrl.SetItemInfo(item, false);
+					m_itemCtrl.SetItemInfo(item, p2: false);
 				}
 			}
 		}
@@ -155,10 +155,10 @@ public class SoulSuPutQuickUIController : UIControllerBase
 		int num = 0;
 		foreach (int propId in m_propIds)
 		{
-			bool  = false;
-			SoulSuPutQuickItemUIController soulSuPutQuickItemUIController = m_pool.Refresh(num++, out );
+			bool p = false;
+			SoulSuPutQuickItemUIController soulSuPutQuickItemUIController = m_pool.Refresh(num++, out p);
 			soulSuPutQuickItemUIController.ShowItem((PropertiesId)propId, m_chooseIds.Contains(propId));
-			if ()
+			if (p)
 			{
 				soulSuPutQuickItemUIController.EventOnClick = OnClick;
 			}
@@ -178,11 +178,11 @@ public class SoulSuPutQuickUIController : UIControllerBase
 		}
 	}
 
-	private void OnClick(PropertiesId _1)
+	private void OnClick(PropertiesId p1)
 	{
-		if (m_chooseIds.Contains((int)_1))
+		if (m_chooseIds.Contains((int)p1))
 		{
-			m_chooseIds.Remove((int)_1);
+			m_chooseIds.Remove((int)p1);
 		}
 		else
 		{
@@ -192,7 +192,7 @@ public class SoulSuPutQuickUIController : UIControllerBase
 				TipWindowUITask.ShowTipWindow(string.Format(StringTableId.StringTableId_SoulSuHunMaxPropCount.GetString(), maxLockCount));
 				return;
 			}
-			m_chooseIds.Add((int)_1);
+			m_chooseIds.Add((int)p1);
 		}
 		ShowProp();
 	}

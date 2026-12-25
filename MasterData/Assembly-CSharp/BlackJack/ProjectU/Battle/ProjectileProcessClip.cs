@@ -33,9 +33,9 @@ public class ProjectileProcessClip : ActionProcessClip
 		m_delayTime = actionProcessProjectile.m_delayTime;
 		ConfigDataFlyObjetInfo configDataFlyObjetInfo = ConfigDataLoader.Instance.GetConfigDataFlyObjetInfo(actionProcessProjectile.m_flyObjectId);
 		m_projectile = ProjectileBase.SpawnProjectile(configDataFlyObjetInfo?.TrajectoryType ?? TrajectoryType.TrajectoryType_Unknow);
-		Transform transform = ((sceneActor.BoneBinder != null) ? sceneActor.BoneBinder.Head : sceneActor.transform);
-		Transform transform2 = ((sceneActor2.BoneBinder != null) ? sceneActor2.BoneBinder.Head : sceneActor2.transform);
-		m_projectile.Init(configDataFlyObjetInfo, transform, transform2, Vector3.zero, CharacterSocketType.CharacterSocketType_None, null, _1: false);
+		Transform p = ((sceneActor.BoneBinder != null) ? sceneActor.BoneBinder.Head : sceneActor.transform);
+		Transform p2 = ((sceneActor2.BoneBinder != null) ? sceneActor2.BoneBinder.Head : sceneActor2.transform);
+		m_projectile.Init(configDataFlyObjetInfo, p, p2, Vector3.zero, CharacterSocketType.CharacterSocketType_None, null, p7: false);
 		if (!(m_delayTime > float.Epsilon))
 		{
 			ProjectileStart();
@@ -44,10 +44,10 @@ public class ProjectileProcessClip : ActionProcessClip
 
 	private void ProjectileStart()
 	{
-		m_projectile.Start(_1: true);
+		m_projectile.Start(p1: true);
 	}
 
-	protected override void OnUpdate(float _1)
+	protected override void OnUpdate(float p1)
 	{
 		if (m_projectile == null)
 		{
@@ -56,18 +56,29 @@ public class ProjectileProcessClip : ActionProcessClip
 		}
 		if (m_delayTime >= float.Epsilon)
 		{
-			m_delayTime -= _1;
+			m_delayTime -= p1;
 			if (m_delayTime < float.Epsilon)
 			{
 				ProjectileStart();
 			}
 			return;
 		}
-		m_projectile.Tick(_1);
+		m_projectile.Tick(p1);
 		if (m_projectile.IsEnd)
 		{
 			End();
 		}
-		base.OnUpdate(_1);
+		base.OnUpdate(p1);
+	}
+
+	public override void OnRelease()
+	{
+		if (m_projectile != null)
+		{
+			m_projectile.Cancel();
+			m_projectile = null;
+		}
+		m_delayTime = 0f;
+		base.OnRelease();
 	}
 }

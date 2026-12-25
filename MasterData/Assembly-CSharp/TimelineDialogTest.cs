@@ -8,7 +8,7 @@ public class TimelineDialogTest : MonoBehaviour
 
 	private void Start()
 	{
-		Singleton<EventManager>.Instance._0024qNb(EventID.Timeline_Dialog_Pause, Pause);
+		Singleton<EventManager>.Instance._0024wob(EventID.Timeline_Dialog_Pause, Pause);
 	}
 
 	private void Pause()

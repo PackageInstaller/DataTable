@@ -55,7 +55,7 @@ public class SoulAbyssNewHardCharacterSelectPanelHeroItemUIController : UIContro
 
 	public void Init()
 	{
-		m_scrollItemCtrl.Init(this, _1: false);
+		m_scrollItemCtrl.Init(this, p2: false);
 		m_button.onClick.RemoveListener(OnButtonClick);
 		m_button.onClick.AddListener(OnButtonClick);
 	}
@@ -65,16 +65,16 @@ public class SoulAbyssNewHardCharacterSelectPanelHeroItemUIController : UIContro
 		return m_scrollItemCtrl.ItemIndex;
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
 		ScrollItemBaseUIController scrollItemCtrl = m_scrollItemCtrl;
-		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, _1);
+		scrollItemCtrl.EventOnUIItemNeedFill = (Action<UIControllerBase>)Delegate.Combine(scrollItemCtrl.EventOnUIItemNeedFill, p1);
 	}
 
-	public void UpdateItem(int _1)
+	public void UpdateItem(int p1)
 	{
-		m_charId = _1;
-		IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(m_charId);
+		m_charId = p1;
+		IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(m_charId);
 		if (staticActor != null)
 		{
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_charId);
@@ -83,10 +83,10 @@ public class SoulAbyssNewHardCharacterSelectPanelHeroItemUIController : UIContro
 			m_heroCareerImage.sprite = AssetUtility.GetSprite(configDataCareerInfo.NormalIconPath);
 			m_heroSignImage.sprite = AssetUtility.GetSprite(configDataActorSignInfo.NormalIconPath);
 			m_heroImage.sprite = UIUtility.GetHeadIconWithSkin(m_charId);
-			m_levelText.SetTextSafely(staticActor._0024bFC());
-			UIUtility.SetCircleRarityImgByCharId(m_charId, staticActor._0024EFC(), m_rarityImage);
-			m_careerLLRObj.SetActiveSafely(CharacterUtil.IsURLCollectionChr(_1));
-			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(staticActor._0024wJC().GetValueSafely(0, 0));
+			m_levelText.SetTextSafely(staticActor._0024WgC());
+			UIUtility.SetCircleRarityImgByCharId(m_charId, staticActor._0024aGC(), m_rarityImage);
+			m_careerLLRObj.SetActiveSafely(CharacterUtil.IsURLCollectionChr(p1));
+			ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(staticActor._0024TKC().GetValueSafely(0, 0));
 			m_assistIcon.SetActiveSafely(configDataBattleAssistInfo != null);
 			if (configDataBattleAssistInfo != null)
 			{
@@ -95,9 +95,9 @@ public class SoulAbyssNewHardCharacterSelectPanelHeroItemUIController : UIContro
 		}
 	}
 
-	public void RefreshSelectState(bool _1)
+	public void RefreshSelectState(bool p1)
 	{
-		m_selectStateCtrl.SetToUIStateExtra(_1 ? "Select" : "Unselect");
+		m_selectStateCtrl.SetToUIStateExtra(p1 ? "Select" : "Unselect");
 	}
 
 	private void OnButtonClick()

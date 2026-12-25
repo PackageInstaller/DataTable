@@ -95,14 +95,14 @@ public sealed class DivineWeaponAchievementBattleFinishReq : IMessage<DivineWeap
 	}
 
 	[DebuggerNonUserCode]
-	public DivineWeaponAchievementBattleFinishReq(DivineWeaponAchievementBattleFinishReq _1)
+	public DivineWeaponAchievementBattleFinishReq(DivineWeaponAchievementBattleFinishReq p1)
 		: this()
 	{
-		CharacterId_ = _1.CharacterId_;
-		AchievementId_ = _1.AchievementId_;
-		BattleReport_ = ((_1.BattleReport_ != null) ? _1.BattleReport_.Clone() : null);
-		StatisticsInfo_ = ((_1.StatisticsInfo_ != null) ? _1.StatisticsInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharacterId_ = p1.CharacterId_;
+		AchievementId_ = p1.AchievementId_;
+		BattleReport_ = ((p1.BattleReport_ != null) ? p1.BattleReport_.Clone() : null);
+		StatisticsInfo_ = ((p1.StatisticsInfo_ != null) ? p1.StatisticsInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class DivineWeaponAchievementBattleFinishReq : IMessage<DivineWeap
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as DivineWeaponAchievementBattleFinishReq);
+		return Equals(p1 as DivineWeaponAchievementBattleFinishReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(DivineWeaponAchievementBattleFinishReq _1)
+	public bool Equals(DivineWeaponAchievementBattleFinishReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharacterId != _1.CharacterId)
+		if (CharacterId != p1.CharacterId)
 		{
 			return false;
 		}
-		if (AchievementId != _1.AchievementId)
+		if (AchievementId != p1.AchievementId)
 		{
 			return false;
 		}
-		if (!object.Equals(BattleReport, _1.BattleReport))
+		if (!object.Equals(BattleReport, p1.BattleReport))
 		{
 			return false;
 		}
-		if (!object.Equals(StatisticsInfo, _1.StatisticsInfo))
+		if (!object.Equals(StatisticsInfo, p1.StatisticsInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class DivineWeaponAchievementBattleFinishReq : IMessage<DivineWeap
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharacterId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharacterId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharacterId);
 		}
 		if (AchievementId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(AchievementId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(AchievementId);
 		}
 		if (BattleReport_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(BattleReport);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(BattleReport);
 		}
 		if (StatisticsInfo_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(StatisticsInfo);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(StatisticsInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,69 +237,69 @@ public sealed class DivineWeaponAchievementBattleFinishReq : IMessage<DivineWeap
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(DivineWeaponAchievementBattleFinishReq _1)
+	public void MergeFrom(DivineWeaponAchievementBattleFinishReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.CharacterId != 0)
+		if (p1.CharacterId != 0)
 		{
-			CharacterId = _1.CharacterId;
+			CharacterId = p1.CharacterId;
 		}
-		if (_1.AchievementId != 0)
+		if (p1.AchievementId != 0)
 		{
-			AchievementId = _1.AchievementId;
+			AchievementId = p1.AchievementId;
 		}
-		if (_1.BattleReport_ != null)
+		if (p1.BattleReport_ != null)
 		{
 			if (BattleReport_ == null)
 			{
 				BattleReport_ = new ProBattleRecord();
 			}
-			BattleReport.MergeFrom(_1.BattleReport);
+			BattleReport.MergeFrom(p1.BattleReport);
 		}
-		if (_1.StatisticsInfo_ != null)
+		if (p1.StatisticsInfo_ != null)
 		{
 			if (StatisticsInfo_ == null)
 			{
 				StatisticsInfo_ = new ProBattleStatisticsInfo();
 			}
-			StatisticsInfo.MergeFrom(_1.StatisticsInfo);
+			StatisticsInfo.MergeFrom(p1.StatisticsInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharacterId = _1.ReadInt32();
+				CharacterId = p1.ReadInt32();
 				break;
 			case 16u:
-				AchievementId = _1.ReadInt32();
+				AchievementId = p1.ReadInt32();
 				break;
 			case 26u:
 				if (BattleReport_ == null)
 				{
 					BattleReport_ = new ProBattleRecord();
 				}
-				_1.ReadMessage(BattleReport_);
+				p1.ReadMessage(BattleReport_);
 				break;
 			case 34u:
 				if (StatisticsInfo_ == null)
 				{
 					StatisticsInfo_ = new ProBattleStatisticsInfo();
 				}
-				_1.ReadMessage(StatisticsInfo_);
+				p1.ReadMessage(StatisticsInfo_);
 				break;
 			}
 		}

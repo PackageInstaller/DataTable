@@ -18,15 +18,15 @@ public class ULRCollectCharacterDesignCollectionUIController : UIControllerBase
 	[AutoBind("./ImgDummy", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_image;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		ConfigDataULRBoxOtherInfo configDataULRBoxOtherInfo = ULRCollectUtils.GetBoxInfoById(_1)._0024uMb();
+		ConfigDataULRBoxOtherInfo configDataULRBoxOtherInfo = ULRCollectUtils.GetBoxInfoById(p1)._0024aNb();
 		if (configDataULRBoxOtherInfo != null && !string.IsNullOrEmpty(configDataULRBoxOtherInfo.SetOfSetupImage))
 		{
 			Sprite sprite = AssetUtility.GetSprite(configDataULRBoxOtherInfo.SetOfSetupImage);

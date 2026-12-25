@@ -21,18 +21,18 @@ public abstract class UnchartedGroupInfo
 
 	public virtual bool canTeamWork => false;
 
-	public void AddItem(UnchartedGroupItemInfo _1)
+	public void AddItem(UnchartedGroupItemInfo p1)
 	{
-		_1.groupInfo = this;
-		itemInfoList.Add(_1);
+		p1.groupInfo = this;
+		itemInfoList.Add(p1);
 	}
 
-	public virtual void UpdateState(List<int> _1)
+	public virtual void UpdateState(List<int> p1)
 	{
 		isOpened = false;
 		foreach (UnchartedGroupItemInfo itemInfo in itemInfoList)
 		{
-			itemInfo.UpdateState(_1);
+			itemInfo.UpdateState(p1);
 			if (!isOpened && itemInfo.isOpened)
 			{
 				isOpened = true;
@@ -42,7 +42,7 @@ public abstract class UnchartedGroupInfo
 
 	public void UpdateState()
 	{
-		List<int> list = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024wXD(secretsType);
-		UpdateState(list);
+		List<int> p = (PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer._0024yYD(secretsType);
+		UpdateState(p);
 	}
 }

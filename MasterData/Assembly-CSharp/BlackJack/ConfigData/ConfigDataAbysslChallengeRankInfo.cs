@@ -95,14 +95,14 @@ public sealed class ConfigDataAbysslChallengeRankInfo : IMessage<ConfigDataAbyss
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAbysslChallengeRankInfo(ConfigDataAbysslChallengeRankInfo _1)
+	public ConfigDataAbysslChallengeRankInfo(ConfigDataAbysslChallengeRankInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NewRankType_ = _1.NewRankType_;
-		OldRankType_ = _1.OldRankType_;
-		RankResetTime_ = _1.RankResetTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NewRankType_ = p1.NewRankType_;
+		OldRankType_ = p1.OldRankType_;
+		RankResetTime_ = p1.RankResetTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ConfigDataAbysslChallengeRankInfo : IMessage<ConfigDataAbyss
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAbysslChallengeRankInfo);
+		return Equals(p1 as ConfigDataAbysslChallengeRankInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAbysslChallengeRankInfo _1)
+	public bool Equals(ConfigDataAbysslChallengeRankInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (NewRankType != _1.NewRankType)
+		if (NewRankType != p1.NewRankType)
 		{
 			return false;
 		}
-		if (OldRankType != _1.OldRankType)
+		if (OldRankType != p1.OldRankType)
 		{
 			return false;
 		}
-		if (RankResetTime != _1.RankResetTime)
+		if (RankResetTime != p1.RankResetTime)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ConfigDataAbysslChallengeRankInfo : IMessage<ConfigDataAbyss
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (NewRankType != RankingListType.RankingListType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)NewRankType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)NewRankType);
 		}
 		if (OldRankType != RankingListType.RankingListType_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)OldRankType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)OldRankType);
 		}
 		if (RankResetTime.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(RankResetTime);
+			p1.WriteRawTag(42);
+			p1.WriteString(RankResetTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,52 +237,52 @@ public sealed class ConfigDataAbysslChallengeRankInfo : IMessage<ConfigDataAbyss
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAbysslChallengeRankInfo _1)
+	public void MergeFrom(ConfigDataAbysslChallengeRankInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.NewRankType != RankingListType.RankingListType_None)
+			if (p1.NewRankType != RankingListType.RankingListType_None)
 			{
-				NewRankType = _1.NewRankType;
+				NewRankType = p1.NewRankType;
 			}
-			if (_1.OldRankType != RankingListType.RankingListType_None)
+			if (p1.OldRankType != RankingListType.RankingListType_None)
 			{
-				OldRankType = _1.OldRankType;
+				OldRankType = p1.OldRankType;
 			}
-			if (_1.RankResetTime.Length != 0)
+			if (p1.RankResetTime.Length != 0)
 			{
-				RankResetTime = _1.RankResetTime;
+				RankResetTime = p1.RankResetTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				NewRankType_ = (RankingListType)_1.ReadEnum();
+				NewRankType_ = (RankingListType)p1.ReadEnum();
 				break;
 			case 32u:
-				OldRankType_ = (RankingListType)_1.ReadEnum();
+				OldRankType_ = (RankingListType)p1.ReadEnum();
 				break;
 			case 42u:
-				RankResetTime = string.Intern(_1.ReadString());
+				RankResetTime = string.Intern(p1.ReadString());
 				break;
 			}
 		}

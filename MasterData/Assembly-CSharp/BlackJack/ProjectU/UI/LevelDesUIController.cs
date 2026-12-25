@@ -42,41 +42,41 @@ public sealed class LevelDesUIController : UIControllerBase
 
 	public UIProcess CreateShowUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess CreateHideWayPointUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, "Show", p3: false, p4: true);
 		CommonUIStateEffectProcess commonUIStateEffectProcess = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
-		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_panelState, "Unlock", false, true);
-		CommonUIStateEffectProcess commonUIStateEffectProcess2 = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo2);
-		commonUIStateEffectProcess.AddChild(commonUIStateEffectProcess2);
+		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_panelState, "Unlock", p3: false, p4: true);
+		CommonUIStateEffectProcess p = UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo2);
+		commonUIStateEffectProcess.AddChild(p);
 		return commonUIStateEffectProcess;
 	}
 
-	public void InitLevelInfo(ConfigDataBattleLevelInfo _1)
+	public void InitLevelInfo(ConfigDataBattleLevelInfo p1)
 	{
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.BattleSceneID);
-		m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-		m_winDescText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
-		m_levelDescText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.BattleSceneID);
+		m_nameText.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+		m_winDescText.text = ConfigDataUtils._0024Shb(configDataBattleSceneInfo.AttackWinDescStrKey);
+		m_levelDescText.text = ConfigDataUtils._0024Shb(p1.DescStrKey);
 		m_npcLevelText.text = configDataBattleSceneInfo.DefaultNpcLevel.ToString();
 	}
 
-	public void InitSerioInfo(ConfigDataWayPointEventInfo _1)
+	public void InitSerioInfo(ConfigDataWayPointEventInfo p1)
 	{
-		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(_1.FuncTypeParam);
+		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(p1.FuncTypeParam);
 		if (configDataBattleSceneInfo != null)
 		{
-			m_nameText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-			m_winDescText.text = ConfigDataUtils._0024MGb(configDataBattleSceneInfo.AttackWinDescStrKey);
-			m_levelDescText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
+			m_nameText.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+			m_winDescText.text = ConfigDataUtils._0024Shb(configDataBattleSceneInfo.AttackWinDescStrKey);
+			m_levelDescText.text = ConfigDataUtils._0024Shb(p1.DescStrKey);
 			m_npcLevelText.text = configDataBattleSceneInfo.DefaultNpcLevel.ToString();
 			if (GameManager.Instance.PlayerContext is ProjectUPlayerContext)
 			{
-				int firstEnergySuccess = _1.FirstEnergySuccess;
+				int firstEnergySuccess = p1.FirstEnergySuccess;
 				m_energyCostText.text = firstEnergySuccess.ToString();
 			}
 		}

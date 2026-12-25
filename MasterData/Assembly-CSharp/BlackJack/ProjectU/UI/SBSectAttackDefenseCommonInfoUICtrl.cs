@@ -79,71 +79,71 @@ public class SBSectAttackDefenseCommonInfoUICtrl : UIControllerBase
 		m_strategyCtrl = GameObjectUtility.AddControllerToGameObject<SBSectStrategyUIController>(m_strategyObj);
 		m_strategyCtrl.ActionOnStrategyBtnClick = OnStrategyInfoBtnClick;
 		m_heroItemCtrls.Setup(m_heroItemsProto, m_heroItemsRoot);
-		m_heroItemsProto.SetActiveSafely(_1: false);
+		m_heroItemsProto.SetActiveSafely(p2: false);
 		m_organItemCtrls.Setup(m_organItemsProto, m_organItemsRoot);
-		m_organItemsProto.SetActiveSafely(_1: false);
+		m_organItemsProto.SetActiveSafely(p2: false);
 	}
 
-	public void UpdateCommonInfo(bool _1, Dictionary<int, SBSectCityDefenceInfo> _1, int _1)
+	public void UpdateCommonInfo(bool p1, Dictionary<int, SBSectCityDefenceInfo> p2, int p3)
 	{
-		if (!_1.ContainsKey(_1))
+		if (!p2.ContainsKey(p3))
 		{
-			Debug.LogError("!cityDefenseInfos.ContainsKey(selectCityId):" + _1);
+			Debug.LogError("!cityDefenseInfos.ContainsKey(selectCityId):" + p3);
 			return;
 		}
-		m_isDefenseMode = _1;
-		SBSectCityDefenceInfo sBSectCityDefenceInfo = _1.get_Item(_1);
-		UpdateHeroOrgans(_1, sBSectCityDefenceInfo);
-		UpdateStrategyGroup(_1, sBSectCityDefenceInfo);
-		UpdateAchieveGroup(_1, sBSectCityDefenceInfo);
+		m_isDefenseMode = p1;
+		SBSectCityDefenceInfo p4 = p2.get_Item(p3);
+		UpdateHeroOrgans(p1, p4);
+		UpdateStrategyGroup(p1, p4);
+		UpdateAchieveGroup(p1, p4);
 	}
 
-	private void UpdateStrategyGroup(bool _1, SBSectCityDefenceInfo _1)
+	private void UpdateStrategyGroup(bool p1, SBSectCityDefenceInfo p2)
 	{
-		string text = StringTableId.StringTableId_SBSectStrategyTitleEmpty.GetString();
-		string text2 = string.Empty;
-		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1.Strategy);
+		string p3 = StringTableId.StringTableId_SBSectStrategyTitleEmpty.GetString();
+		string p4 = string.Empty;
+		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p2.Strategy);
 		if (configDataBattleAssistInfo != null)
 		{
-			text = configDataBattleAssistInfo.AssistName;
-			text2 = configDataBattleAssistInfo.AssistDesc;
+			p3 = configDataBattleAssistInfo.AssistName;
+			p4 = configDataBattleAssistInfo.AssistDesc;
 		}
 		else
 		{
-			Debug.LogError("battleAssistCfg == null:" + _1.Strategy);
+			Debug.LogError("battleAssistCfg == null:" + p2.Strategy);
 		}
-		m_strategyCtrl.SetStrategyInfo(text, text2, _1);
+		m_strategyCtrl.SetStrategyInfo(p3, p4, p1);
 	}
 
-	private void UpdateAchieveGroup(bool _1, SBSectCityDefenceInfo _1)
+	private void UpdateAchieveGroup(bool p1, SBSectCityDefenceInfo p2)
 	{
-		m_attackAchieveObj.SetActiveSafely(_1: false);
-		m_defenseAchieveObj.SetActiveSafely(_1: false);
-		if (_1 == null)
+		m_attackAchieveObj.SetActiveSafely(p2: false);
+		m_defenseAchieveObj.SetActiveSafely(p2: false);
+		if (p2 == null)
 		{
 			return;
 		}
-		if (_1)
+		if (p1)
 		{
-			m_defenseAchieveObj.SetActiveSafely(_1: true);
-			string sBSectCityDefenseTarget = SBSectAttackDefenseUtility.GetSBSectCityDefenseTarget(_1.Id);
+			m_defenseAchieveObj.SetActiveSafely(p2: true);
+			string sBSectCityDefenseTarget = SBSectAttackDefenseUtility.GetSBSectCityDefenseTarget(p2.Id);
 			m_defenseAchieveText.SetTextSafely(sBSectCityDefenseTarget);
 		}
 		else
 		{
-			if (_1.Id == 1)
+			if (p2.Id == 1)
 			{
 				return;
 			}
-			m_attackAchieveObj.SetActiveSafely(_1: true);
-			KeyValuePair<int, string> keyValuePair = SBSectAttackDefenseUtility.GetSBSectCityAchievement(_1.Id).FirstOrDefault();
+			m_attackAchieveObj.SetActiveSafely(p2: true);
+			KeyValuePair<int, string> keyValuePair = SBSectAttackDefenseUtility.GetSBSectCityAchievement(p2.Id).FirstOrDefault();
 			m_attackAchieveText.SetTextSafely(keyValuePair.Value);
 			m_attackAchieveText1.SetTextSafely(keyValuePair.Value);
 			if (m_attackAchieveState != null)
 			{
-				SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ZDe();
+				SBSectChallengeInfo sBSectChallengeInfo = GameStaticVar.gamePlayer._0024ife();
 				bool flag = false;
-				if (sBSectChallengeInfo != null && sBSectChallengeInfo.CityChallengeInfos.TryGetValue(_1.Id, out var value))
+				if (sBSectChallengeInfo != null && sBSectChallengeInfo.CityChallengeInfos.TryGetValue(p2.Id, out var value))
 				{
 					flag = value.GainAchievements.Contains(keyValuePair.Key);
 				}
@@ -152,17 +152,17 @@ public class SBSectAttackDefenseCommonInfoUICtrl : UIControllerBase
 		}
 	}
 
-	private void UpdateHeroOrgans(bool _1, SBSectCityDefenceInfo _1)
+	private void UpdateHeroOrgans(bool p1, SBSectCityDefenceInfo p2)
 	{
-		m_heroItemGroupState.SetToUIStateExtra((_1.CharInfos.Count > 0) ? "Hero" : "None");
+		m_heroItemGroupState.SetToUIStateExtra((p2.CharInfos.Count > 0) ? "Hero" : "None");
 		m_heroItemCtrls.Deactive();
-		foreach (SBSectDefenceCharInfo charInfo in _1.CharInfos)
+		foreach (SBSectDefenceCharInfo charInfo in p2.CharInfos)
 		{
-			m_heroItemCtrls.Allocate().SetInfo(_1, charInfo.InstanceInfo.m_charId, charInfo.InstanceInfo.m_level, charInfo.InstanceInfo.m_star);
+			m_heroItemCtrls.Allocate().SetInfo(p1, charInfo.InstanceInfo.m_charId, charInfo.InstanceInfo.m_level, charInfo.InstanceInfo.m_star);
 		}
-		m_heroScrollRect.horizontal = _1.CharInfos.Count > 0;
+		m_heroScrollRect.horizontal = p2.CharInfos.Count > 0;
 		Dictionary<int, int[]> dictionary = new Dictionary<int, int[]>();
-		foreach (SBSectDefenceOrganInfo organInfo in _1.OrganInfos)
+		foreach (SBSectDefenceOrganInfo organInfo in p2.OrganInfos)
 		{
 			if (dictionary.ContainsKey(organInfo.Id))
 			{
@@ -171,7 +171,7 @@ public class SBSectAttackDefenseCommonInfoUICtrl : UIControllerBase
 			}
 			dictionary.Add(organInfo.Id, new int[2] { 1, organInfo.Level });
 		}
-		m_totalPower.SetTextSafely(_1.TotalPower);
+		m_totalPower.SetTextSafely(p2.TotalPower);
 		m_organItemGroupState.SetToUIStateExtra((dictionary.Count > 0) ? "Organ" : "None");
 		m_organItemCtrls.Deactive();
 		foreach (KeyValuePair<int, int[]> item in dictionary)

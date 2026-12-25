@@ -23,7 +23,7 @@ public class BattleResultSBSectAttackCity : BattleResultLocal
 	protected override void OnInit()
 	{
 		base.OnInit();
-		m_cityId = GameStaticVar.gamePlayer._0024IJd(1);
+		m_cityId = GameStaticVar.gamePlayer._0024KKd(1);
 	}
 
 	protected override NetWorkTransactionTask CreateFinishNetTask()
@@ -38,9 +38,9 @@ public class BattleResultSBSectAttackCity : BattleResultLocal
 		return true;
 	}
 
-	protected void OnNetTaskEnd(SBSectAttackCityStartNetTask _1)
+	protected void OnNetTaskEnd(SBSectAttackCityStartNetTask p1)
 	{
-		HandleRestartBattleNetTask(_1.IsNetworkError, _1.Result);
+		HandleRestartBattleNetTask(p1.IsNetworkError, p1.Result);
 	}
 
 	protected override void OnStartResult()

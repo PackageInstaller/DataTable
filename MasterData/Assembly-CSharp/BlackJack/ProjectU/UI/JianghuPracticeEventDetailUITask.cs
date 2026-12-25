@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class JianghuPracticeEventDetailUITask(string _1) : UITask(_1)
+public class JianghuPracticeEventDetailUITask(string p1) : UITask(p1)
 {
 	private LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -51,28 +51,28 @@ public class JianghuPracticeEventDetailUITask(string _1) : UITask(_1)
 
 	public event Action<bool> EventOnDelegateOrSkip;
 
-	public static JianghuPracticeEventDetailUITask StartUITask(int _1)
+	public static JianghuPracticeEventDetailUITask StartUITask(int p1)
 	{
 		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(JianghuPracticeEventDetailUITask).Name);
-		uIIntentCustom.SetParam(levelIdKey, _1);
+		uIIntentCustom.SetParam(levelIdKey, p1);
 		return UIManager.Instance.StartUITask(uIIntentCustom) as JianghuPracticeEventDetailUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		OnAnalyzeParam(_1);
-		return base.OnStart(_1, _1);
+		OnAnalyzeParam(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		OnAnalyzeParam(_1);
-		return base.OnResume(_1, _1);
+		OnAnalyzeParam(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	private void OnAnalyzeParam(UIIntent _1)
+	private void OnAnalyzeParam(UIIntent p1)
 	{
-		UIIntentCustom uIIntentCustom = _1 as UIIntentCustom;
+		UIIntentCustom uIIntentCustom = p1 as UIIntentCustom;
 		m_levelId = uIIntentCustom.GetStructParam<int>(levelIdKey);
 	}
 
@@ -85,29 +85,29 @@ public class JianghuPracticeEventDetailUITask(string _1) : UITask(_1)
 		m_mainCtrl.SetButtonClickListener("m_skipButton", OnSkipEvent);
 	}
 
-	private void OnSkipEvent(UIControllerBase _1)
+	private void OnSkipEvent(UIControllerBase p1)
 	{
 		OnConfirmDelegateClicked(m_eventCfg.ID, new List<int>());
-		ClosePanel(_1: false, m_eventCfg.CliqueEventType);
+		ClosePanel(p1: false, m_eventCfg.CliqueEventType);
 		if (EventOnDelegateOrSkip != null)
 		{
 			EventOnDelegateOrSkip(obj: false);
 		}
 	}
 
-	private void OnBackToPreviousState(UIControllerBase _1)
+	private void OnBackToPreviousState(UIControllerBase p1)
 	{
 		m_state = CliqueChallengeEventState.EnterEvent;
 		StartUpdateView();
 	}
 
-	private void OnConfirmDelegate(UIControllerBase _1)
+	private void OnConfirmDelegate(UIControllerBase p1)
 	{
-		JianghuPracticeEventDetailUIController jianghuPracticeEventDetailUIController = _1 as JianghuPracticeEventDetailUIController;
+		JianghuPracticeEventDetailUIController jianghuPracticeEventDetailUIController = p1 as JianghuPracticeEventDetailUIController;
 		if (m_state == CliqueChallengeEventState.Editing)
 		{
 			List<int> curSelectedHeroGroup = jianghuPracticeEventDetailUIController.GetCurSelectedHeroGroup();
-			if (!GameStaticVar.gamePlayer._0024hOD(m_levelId, curSelectedHeroGroup, out var _))
+			if (!GameStaticVar.gamePlayer._0024jPD(m_levelId, curSelectedHeroGroup, out var _))
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_EventConditionsNotSatisfied);
 			}
@@ -123,12 +123,12 @@ public class JianghuPracticeEventDetailUITask(string _1) : UITask(_1)
 		}
 	}
 
-	private void OnConfirmDelegateClicked(int _1, List<int> _1)
+	private void OnConfirmDelegateClicked(int p1, List<int> p2)
 	{
 		JianghuPracticeConfirmOneEventNetTask jianghuPracticeConfirmOneEventNetTask = new JianghuPracticeConfirmOneEventNetTask(new JianghuEventParamInfo
 		{
-			eventId = _1,
-			charIds = _1
+			eventId = p1,
+			charIds = p2
 		});
 		jianghuPracticeConfirmOneEventNetTask.EventOnStop += (Task task) =>
 		{
@@ -138,11 +138,11 @@ public class JianghuPracticeEventDetailUITask(string _1) : UITask(_1)
 			{
 				if (jianghuPracticeConfirmOneEventNetTask2.m_eventInfo.IsComplete)
 				{
-					ClosePanel(_1: true, m_eventCfg.CliqueEventType);
+					ClosePanel(p1: true, m_eventCfg.CliqueEventType);
 				}
 				else
 				{
-					ClosePanel(_1: false, m_eventCfg.CliqueEventType);
+					ClosePanel(p1: false, m_eventCfg.CliqueEventType);
 				}
 				if (EventOnDelegateOrSkip != null)
 				{
@@ -157,13 +157,13 @@ public class JianghuPracticeEventDetailUITask(string _1) : UITask(_1)
 		jianghuPracticeConfirmOneEventNetTask.Start();
 	}
 
-	private void ClosePanel(bool _1, CliqueChallengeEventType _1)
+	private void ClosePanel(bool p1, CliqueChallengeEventType p2)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess("Close"), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess("Close"), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
-			JiangHuEventRsltPopUpUITask.StartUITask(_1, _1);
+			JiangHuEventRsltPopUpUITask.StartUITask(p1, p2);
 		});
 	}
 

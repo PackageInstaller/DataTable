@@ -54,12 +54,12 @@ public sealed class ProGuildMemberExpeditionTeamInfo : IMessage<ProGuildMemberEx
 	}
 
 	[DebuggerNonUserCode]
-	public ProGuildMemberExpeditionTeamInfo(ProGuildMemberExpeditionTeamInfo _1)
+	public ProGuildMemberExpeditionTeamInfo(ProGuildMemberExpeditionTeamInfo p1)
 		: this()
 	{
-		ColdState_ = _1.ColdState_;
-		CharIds_ = _1.CharIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ColdState_ = p1.ColdState_;
+		CharIds_ = p1.CharIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProGuildMemberExpeditionTeamInfo : IMessage<ProGuildMemberEx
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProGuildMemberExpeditionTeamInfo);
+		return Equals(p1 as ProGuildMemberExpeditionTeamInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProGuildMemberExpeditionTeamInfo _1)
+	public bool Equals(ProGuildMemberExpeditionTeamInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ColdState != _1.ColdState)
+		if (ColdState != p1.ColdState)
 		{
 			return false;
 		}
-		if (!CharIds_.Equals(_1.CharIds_))
+		if (!CharIds_.Equals(p1.CharIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProGuildMemberExpeditionTeamInfo : IMessage<ProGuildMemberEx
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ColdState)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteBool(ColdState);
+			p1.WriteRawTag(8);
+			p1.WriteBool(ColdState);
 		}
-		CharIds_.WriteTo(_1, _repeated_CharIds_codec);
+		CharIds_.WriteTo(p1, _repeated_CharIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,36 +150,36 @@ public sealed class ProGuildMemberExpeditionTeamInfo : IMessage<ProGuildMemberEx
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProGuildMemberExpeditionTeamInfo _1)
+	public void MergeFrom(ProGuildMemberExpeditionTeamInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ColdState)
+			if (p1.ColdState)
 			{
-				ColdState = _1.ColdState;
+				ColdState = p1.ColdState;
 			}
-			CharIds_.Add(_1.CharIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			CharIds_.Add(p1.CharIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				ColdState = _1.ReadBool();
+				ColdState = p1.ReadBool();
 				break;
 			case 16u:
 			case 18u:
-				CharIds_.AddEntriesFrom(_1, _repeated_CharIds_codec);
+				CharIds_.AddEntriesFrom(p1, _repeated_CharIds_codec);
 				break;
 			}
 		}

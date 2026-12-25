@@ -37,11 +37,11 @@ public sealed class HomeBuildingPlantInfoUpdateNtf : IMessage<HomeBuildingPlantI
 	}
 
 	[DebuggerNonUserCode]
-	public HomeBuildingPlantInfoUpdateNtf(HomeBuildingPlantInfoUpdateNtf _1)
+	public HomeBuildingPlantInfoUpdateNtf(HomeBuildingPlantInfoUpdateNtf p1)
 		: this()
 	{
-		PlantInfos_ = _1.PlantInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		PlantInfos_ = p1.PlantInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -51,27 +51,27 @@ public sealed class HomeBuildingPlantInfoUpdateNtf : IMessage<HomeBuildingPlantI
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as HomeBuildingPlantInfoUpdateNtf);
+		return Equals(p1 as HomeBuildingPlantInfoUpdateNtf);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(HomeBuildingPlantInfoUpdateNtf _1)
+	public bool Equals(HomeBuildingPlantInfoUpdateNtf p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!PlantInfos_.Equals(_1.PlantInfos_))
+		if (!PlantInfos_.Equals(p1.PlantInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -93,12 +93,12 @@ public sealed class HomeBuildingPlantInfoUpdateNtf : IMessage<HomeBuildingPlantI
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		PlantInfos_.WriteTo(_1, _repeated_PlantInfos_codec);
+		PlantInfos_.WriteTo(p1, _repeated_PlantInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -115,28 +115,28 @@ public sealed class HomeBuildingPlantInfoUpdateNtf : IMessage<HomeBuildingPlantI
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(HomeBuildingPlantInfoUpdateNtf _1)
+	public void MergeFrom(HomeBuildingPlantInfoUpdateNtf p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			PlantInfos_.Add(_1.PlantInfos_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			PlantInfos_.Add(p1.PlantInfos_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 10)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				PlantInfos_.AddEntriesFrom(_1, _repeated_PlantInfos_codec);
+				PlantInfos_.AddEntriesFrom(p1, _repeated_PlantInfos_codec);
 			}
 		}
 	}

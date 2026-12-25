@@ -78,13 +78,13 @@ public sealed class ComboProgressEffect : IMessage<ComboProgressEffect>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ComboProgressEffect(ComboProgressEffect _1)
+	public ComboProgressEffect(ComboProgressEffect p1)
 		: this()
 	{
-		Progress_ = _1.Progress_;
-		ScoreBonus_ = _1.ScoreBonus_;
-		WishSpeedBonus_ = _1.WishSpeedBonus_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Progress_ = p1.Progress_;
+		ScoreBonus_ = p1.ScoreBonus_;
+		WishSpeedBonus_ = p1.WishSpeedBonus_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ComboProgressEffect : IMessage<ComboProgressEffect>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ComboProgressEffect);
+		return Equals(p1 as ComboProgressEffect);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ComboProgressEffect _1)
+	public bool Equals(ComboProgressEffect p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Progress != _1.Progress)
+		if (Progress != p1.Progress)
 		{
 			return false;
 		}
-		if (ScoreBonus != _1.ScoreBonus)
+		if (ScoreBonus != p1.ScoreBonus)
 		{
 			return false;
 		}
-		if (WishSpeedBonus != _1.WishSpeedBonus)
+		if (WishSpeedBonus != p1.WishSpeedBonus)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ComboProgressEffect : IMessage<ComboProgressEffect>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Progress != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Progress);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Progress);
 		}
 		if (ScoreBonus != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ScoreBonus);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ScoreBonus);
 		}
 		if (WishSpeedBonus != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(WishSpeedBonus);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(WishSpeedBonus);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ComboProgressEffect : IMessage<ComboProgressEffect>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ComboProgressEffect _1)
+	public void MergeFrom(ComboProgressEffect p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Progress != 0)
+			if (p1.Progress != 0)
 			{
-				Progress = _1.Progress;
+				Progress = p1.Progress;
 			}
-			if (_1.ScoreBonus != 0)
+			if (p1.ScoreBonus != 0)
 			{
-				ScoreBonus = _1.ScoreBonus;
+				ScoreBonus = p1.ScoreBonus;
 			}
-			if (_1.WishSpeedBonus != 0)
+			if (p1.WishSpeedBonus != 0)
 			{
-				WishSpeedBonus = _1.WishSpeedBonus;
+				WishSpeedBonus = p1.WishSpeedBonus;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Progress = _1.ReadInt32();
+				Progress = p1.ReadInt32();
 				break;
 			case 16u:
-				ScoreBonus = _1.ReadInt32();
+				ScoreBonus = p1.ReadInt32();
 				break;
 			case 24u:
-				WishSpeedBonus = _1.ReadInt32();
+				WishSpeedBonus = p1.ReadInt32();
 				break;
 			}
 		}

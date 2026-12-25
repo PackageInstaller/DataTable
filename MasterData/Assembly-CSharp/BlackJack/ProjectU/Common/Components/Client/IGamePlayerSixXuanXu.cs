@@ -5,13 +5,13 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerSixXuanXu : IGamePlayerSixXuanXuBase
 {
-	void _0024ZAD(int _1, IEnumerable<int> _1);
+	void _0024BcD(int p1, IEnumerable<int> p2);
 
-	void _0024abD(int _1, int _1, int _1);
+	void _0024ccD(int p1, int p2, int p3);
 
-	void _0024AbD(SixXuanXuBattleFinishResult _1, BattleRecord _1, BattleResultStatInfo _1);
+	void _0024CcD(SixXuanXuBattleFinishResult p1, BattleRecord p2, BattleResultStatInfo p3);
 
-	void _0024bbD(int _1, int _1);
+	void _0024dcD(int p1, int p2);
 
-	IEnumerable<SixXuanXuEntryInfo> _0024BbD();
+	IEnumerable<SixXuanXuEntryInfo> _0024DcD();
 }

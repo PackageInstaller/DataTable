@@ -9,7 +9,7 @@ using BlackJack.ProjectU.CommonDefine.CommonDefine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class TravelBookUITask(string _1) : UITask(typeof(TravelBookUITask).Name)
+public class TravelBookUITask(string p1) : UITask(typeof(TravelBookUITask).Name)
 {
 	private List<ConfigDataHomeTravelNoteInfo> m_noteVOs = new List<ConfigDataHomeTravelNoteInfo>();
 
@@ -45,8 +45,8 @@ public class TravelBookUITask(string _1) : UITask(typeof(TravelBookUITask).Name)
 	public static bool StartTask()
 	{
 		string name = typeof(TravelBookUITask).Name;
-		UIIntent uIIntent = new UIIntent(name);
-		if (!(UIManager.Instance.StartUITask(uIIntent, true) is TravelBookUITask))
+		UIIntent p = new UIIntent(name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is TravelBookUITask))
 		{
 			Debug.LogError($"start {name} error!");
 			return false;
@@ -54,20 +54,20 @@ public class TravelBookUITask(string _1) : UITask(typeof(TravelBookUITask).Name)
 		return true;
 	}
 
-	public static void Log(string _1)
+	public static void Log(string p1)
 	{
-		Debug.Log($"[TravelBookUITask] {_1}");
+		Debug.Log($"[TravelBookUITask] {p1}");
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		InitData();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -126,20 +126,20 @@ public class TravelBookUITask(string _1) : UITask(typeof(TravelBookUITask).Name)
 		{
 			m_uiCtrl.SetButtonClickListener("m_btnClose", OnCloseButtonClick);
 		}
-		Singleton<EventManager>.Instance._0024qNb(EventID.HomeTravel_RefreshRedPoint, RefreshView);
+		Singleton<EventManager>.Instance._0024wob(EventID.HomeTravel_RefreshRedPoint, RefreshView);
 	}
 
 	protected override void ClearAllContextAndRes()
 	{
 		base.ClearAllContextAndRes();
-		Singleton<EventManager>.Instance._0024SNb(EventID.HomeTravel_RefreshRedPoint, RefreshView);
+		Singleton<EventManager>.Instance._0024Yob(EventID.HomeTravel_RefreshRedPoint, RefreshView);
 	}
 
 	protected override void UpdateView()
 	{
 		if (m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			PlayUIProcess(m_uiCtrl.CreateUIProcess(_1: true));
+			PlayUIProcess(m_uiCtrl.CreateUIProcess(p1: true));
 		}
 		RefreshView();
 	}
@@ -148,7 +148,7 @@ public class TravelBookUITask(string _1) : UITask(typeof(TravelBookUITask).Name)
 	{
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
 		Quit();
 	}
@@ -157,16 +157,16 @@ public class TravelBookUITask(string _1) : UITask(typeof(TravelBookUITask).Name)
 	{
 		m_noteVOs.Clear();
 		m_noteVOs.AddRange(ConfigDataHelper.ConfigDataLoader.GetAllConfigDataHomeTravelNoteInfo().Values);
-		m_travelBuilding = m_playerContext.GamePlayer._0024zAe<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
+		m_travelBuilding = m_playerContext.GamePlayer._0024bce<TravelHomeBuilding>(HomeBuildingType.HomeBuildingType_Travel);
 	}
 
-	public int SortNoteVOsImpl(ConfigDataHomeTravelNoteInfo _1, ConfigDataHomeTravelNoteInfo _1)
+	public int SortNoteVOsImpl(ConfigDataHomeTravelNoteInfo p1, ConfigDataHomeTravelNoteInfo p2)
 	{
-		int num = ((m_travelBuilding.GetAchievementInfosByNoteId(_1.ID).Count > 0) ? 1 : 0);
-		int num2 = ((m_travelBuilding.GetAchievementInfosByNoteId(_1.ID).Count > 0) ? 1 : 0);
+		int num = ((m_travelBuilding.GetAchievementInfosByNoteId(p1.ID).Count > 0) ? 1 : 0);
+		int num2 = ((m_travelBuilding.GetAchievementInfosByNoteId(p2.ID).Count > 0) ? 1 : 0);
 		if (num == num2)
 		{
-			return _1.ID.CompareTo(_1.ID);
+			return p1.ID.CompareTo(p2.ID);
 		}
 		return -num.CompareTo(num2);
 	}
@@ -182,7 +182,7 @@ public class TravelBookUITask(string _1) : UITask(typeof(TravelBookUITask).Name)
 		m_noteVOs.Sort(SortNoteVOsImpl);
 		m_uiCtrl.ShowCards(m_travelBuilding, m_noteVOs, m_currPipeLineCtx.m_isTaskResume || m_currPipeLineCtx.m_isInitPipeLine);
 		int allTravelBookAchievementCount = TravelUIUtility.GetAllTravelBookAchievementCount();
-		int num = m_noteVOs.Sum((ConfigDataHomeTravelNoteInfo configDataHomeTravelNoteInfo) => m_travelBuilding.GetAchievementInfosByNoteId(configDataHomeTravelNoteInfo.ID).Count);
-		TravelUIUtility.SetTravelBookProgressText(m_uiCtrl.m_txtProgress, num, allTravelBookAchievementCount);
+		int p = m_noteVOs.Sum((ConfigDataHomeTravelNoteInfo configDataHomeTravelNoteInfo) => m_travelBuilding.GetAchievementInfosByNoteId(configDataHomeTravelNoteInfo.ID).Count);
+		TravelUIUtility.SetTravelBookProgressText(m_uiCtrl.m_txtProgress, p, allTravelBookAchievementCount);
 	}
 }

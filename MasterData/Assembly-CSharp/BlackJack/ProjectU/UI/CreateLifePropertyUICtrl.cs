@@ -23,14 +23,14 @@ public class CreateLifePropertyUICtrl : UIControllerBase
 		m_clickBtn.OnClick.AddListener(OnBtnClick);
 	}
 
-	public void Init(int _1)
+	public void Init(int p1)
 	{
-		m_index = _1;
+		m_index = p1;
 	}
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		m_selectImage.SetActiveSafely(m_index == _1);
+		m_selectImage.SetActiveSafely(m_index == p1);
 	}
 
 	private void OnBtnClick()

@@ -7,9 +7,9 @@ public sealed class RecoverItemNetTask : NetWorkTaskBase
 {
 	public int m_charId;
 
-	public RecoverItemNetTask(int _1)
+	public RecoverItemNetTask(int p1)
 	{
-		m_charId = _1;
+		m_charId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -36,9 +36,9 @@ public sealed class RecoverItemNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendHomeRecoverItemReq(m_charId);
 	}
 
-	private void OnRecoverItemAck(int _1)
+	private void OnRecoverItemAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

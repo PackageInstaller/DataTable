@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IActorBufModifyDamageValueBySkillCanBeATriggerSrc
 {
-	int _0024JlC(int _1);
+	int _0024hmC(int p1);
 }

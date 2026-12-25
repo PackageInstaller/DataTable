@@ -18,9 +18,9 @@ public class AttackFinishRewardItemController : UIControllerBase
 		m_iconItemCtrl = CommonItemIconUIController.CreateItemIcon(m_rewardDummy.transform, null);
 	}
 
-	public void SetItemInfo(BagItem _1)
+	public void SetItemInfo(BagItem p1)
 	{
-		m_iconItemCtrl.SetItemInfo(_1);
+		m_iconItemCtrl.SetItemInfo(p1);
 		m_iconItemCtrl.RegisterDefaultItemClick();
 	}
 }

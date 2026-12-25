@@ -143,8 +143,8 @@ public class ComposeSelectCardUIController : UIControllerBase
 		{
 			m_selectCardCenterGroup.transform.Find(array[i]).GetComponent<CommonUIStateController>().SetToUIStateExtra("Glow");
 		}
-		m_selectCardEffect.SetActiveSafely(_1: false);
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SelectRecipeBestSelectTimes);
+		m_selectCardEffect.SetActiveSafely(p2: false);
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SelectRecipeBestSelectTimes);
 		m_selectCardHighRewardStateCtrl.SetToUIStateExtra((selectedTimes >= num) ? "Glow" : "Dark");
 		CommonUIStateController component = m_selectCardCenterButton.GetComponent<CommonUIStateController>();
 		if ((bool)component)
@@ -156,9 +156,9 @@ public class ComposeSelectCardUIController : UIControllerBase
 			}
 			else
 			{
-				bool flag = m_selectRecipeTimes == 1;
-				DateTime dateTime = m_playerContext.GamePlayer._0024NTd();
-				m_playerContext.GamePlayer._0024VWD(m_cardPoolInfo.ID, flag, dateTime, out var _, out var _);
+				bool p = m_selectRecipeTimes == 1;
+				DateTime p2 = m_playerContext.GamePlayer._0024PUd();
+				m_playerContext.GamePlayer._0024XXD(m_cardPoolInfo.ID, p, p2, out var _, out var _);
 			}
 		}
 		m_selectCardSlider.value = (float)selectedTimes / (float)num;
@@ -174,8 +174,8 @@ public class ComposeSelectCardUIController : UIControllerBase
 		{
 			m_selectCardCenterEffectStateCtrl.SetToUIStateExtra("Fire");
 		}
-		m_selectCardCountDenominatorText.text = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_SelectRecipeCostWakan) + ConfigDataUtils._0024nGb(StringTableId.StringTableId_StriangeMazeTip2);
-		m_selectCardTypeStateCtrl.SetActiveSafely(_1: false);
+		m_selectCardCountDenominatorText.text = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_SelectRecipeCostWakan) + ConfigDataUtils._0024thb(StringTableId.StringTableId_StriangeMazeTip2);
+		m_selectCardTypeStateCtrl.SetActiveSafely(p2: false);
 		if (m_preRecipeDropType == 0)
 		{
 			m_selectCardTypeStateCtrl.SetToUIStateExtra("Low");
@@ -188,22 +188,22 @@ public class ComposeSelectCardUIController : UIControllerBase
 		{
 			m_selectCardTypeStateCtrl.SetToUIStateExtra("Top");
 		}
-		m_selectSkipButton.SetActiveSafely(_1: false);
+		m_selectSkipButton.SetActiveSafely(p2: false);
 		UpdateCostBtn();
 		UpdateCurWaken();
 	}
 
-	public void ShowCardEffetUIState(bool _1, Action _1)
+	public void ShowCardEffetUIState(bool p1, Action p2)
 	{
-		if (_1)
+		if (p1)
 		{
-			m_selectCardEffect.StopStateChanging(true, true);
+			m_selectCardEffect.StopStateChanging(p1: true);
 		}
-		m_selectCardEffect.SetToUIStateExtra("Show", _1, _1: true, (bool flag) =>
+		m_selectCardEffect.SetToUIStateExtra("Show", p1, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
@@ -235,11 +235,11 @@ public class ComposeSelectCardUIController : UIControllerBase
 		m_selectSkipButton.onClick.AddListener(OnSelectSkipCb);
 		m_tipsBtn.onClick.AddListener(() =>
 		{
-			OnSelectTipCb(_1: true);
+			OnSelectTipCb(p1: true);
 		});
 		m_selecTipBtn.onClick.AddListener(() =>
 		{
-			OnSelectTipCb(_1: true);
+			OnSelectTipCb(p1: true);
 		});
 		foreach (KeyValuePair<int, ConfigDataCardPoolInfo> item in ConfigDataLoader.Instance.GetAllConfigDataCardPoolInfo())
 		{
@@ -253,41 +253,41 @@ public class ComposeSelectCardUIController : UIControllerBase
 		CommonUIStateController component2 = m_kunTuButton.GetComponent<CommonUIStateController>();
 		component.SetToUIStateExtra((m_selectRecipeType == SelectCardClientCostType.Free) ? "Selected" : "Normal");
 		component2.SetToUIStateExtra((m_selectRecipeType == SelectCardClientCostType.Free) ? "Normal" : "Selected");
-		m_poolGroup.SetToUIStateExtra((m_selectRecipeType == SelectCardClientCostType.Free) ? "NormalPool" : "PayPool", false, false);
+		m_poolGroup.SetToUIStateExtra((m_selectRecipeType == SelectCardClientCostType.Free) ? "NormalPool" : "PayPool", p2: false, p3: false);
 		if (m_selectRecipeType == SelectCardClientCostType.Money && m_cardPoolInfo != null)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_cardPoolInfo.Ticket);
 			m_payItemImg.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-			int num = m_playerContext.GamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType);
+			int num = m_playerContext.GamePlayer._0024Sud(configDataItemInfo.ID, configDataItemInfo.ItemType);
 			m_payValueText.text = num.ToString();
 			m_payDenominatorText.text = m_selectRecipeTimes.ToString();
 			RepeatedField<ItemInfo> selectCardPreview = m_cardPoolInfo.SelectCardPreview;
-			TimeSpan timeSpan = m_cardPoolInfo.EndTime - m_playerContext.GetCurrServerTime();
-			m_timeText.text = UIUtility.TimeSpanToString(timeSpan);
+			TimeSpan p = m_cardPoolInfo.EndTime - m_playerContext.GetCurrServerTime();
+			m_timeText.text = UIUtility.TimeSpanToString(p);
 			SetTemSelecIcon(m_paySoulIcon1, m_paySoulIcon1Name, (selectCardPreview.Count > 0) ? selectCardPreview.get_Item(0) : null);
 			SetTemSelecIcon(m_paySoulIcon2, m_paySoulIcon2Name, (selectCardPreview.Count > 1) ? selectCardPreview.get_Item(1) : null);
 		}
 	}
 
-	private void SetTemSelecIcon(Image _1, Text _1, ItemInfo _1)
+	private void SetTemSelecIcon(Image p1, Text p2, ItemInfo p3)
 	{
-		if (_1 != null)
+		if (p3 != null)
 		{
-			UIUtility.SetItemIcon(_1, _1.ItemId, _1.ItemType);
-			_1.SetActiveSafely(_1: true);
-			_1.text = UIUtility.GetItemName(_1.ItemId, _1.ItemType);
+			UIUtility.SetItemIcon(p1, p3.ItemId, p3.ItemType);
+			p1.SetActiveSafely(p2: true);
+			p2.text = UIUtility.GetItemName(p3.ItemId, p3.ItemType);
 		}
 		else
 		{
-			_1.SetActiveSafely(_1: false);
-			_1.text = "";
+			p1.SetActiveSafely(p2: false);
+			p2.text = "";
 		}
 	}
 
 	private void UpdateCurWaken()
 	{
 		m_wakenNum.text = m_playerContext.GamePlayer.GetWakanCount().ToString();
-		m_wakenMaxNum.text = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxWakanNum).ToString();
+		m_wakenMaxNum.text = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_MaxWakanNum).ToString();
 	}
 
 	private void OnSelectCardCb()
@@ -306,19 +306,19 @@ public class ComposeSelectCardUIController : UIControllerBase
 		}
 	}
 
-	private void OnSelectTipCb(bool _1)
+	private void OnSelectTipCb(bool p1)
 	{
 		if (EventOnOnSelectTipCb != null)
 		{
-			EventOnOnSelectTipCb(_1);
+			EventOnOnSelectTipCb(p1);
 		}
 	}
 
-	private void OnSelectCardRewardbtnCb(SelectRecipeType _1)
+	private void OnSelectCardRewardbtnCb(SelectRecipeType p1)
 	{
 		if (EventOnSelectCardReward != null)
 		{
-			EventOnSelectCardReward(_1);
+			EventOnSelectCardReward(p1);
 		}
 	}
 

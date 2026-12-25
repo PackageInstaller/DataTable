@@ -131,17 +131,17 @@ public sealed class ConfigDataBattleWinConditionInfo : IMessage<ConfigDataBattle
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBattleWinConditionInfo(ConfigDataBattleWinConditionInfo _1)
+	public ConfigDataBattleWinConditionInfo(ConfigDataBattleWinConditionInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		WinConditionType_ = _1.WinConditionType_;
-		Param1_ = _1.Param1_;
-		Param2_ = _1.Param2_;
-		Param3_ = _1.Param3_.Clone();
-		Param4_ = _1.Param4_.Clone();
-		PartialWin_ = _1.PartialWin_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		WinConditionType_ = p1.WinConditionType_;
+		Param1_ = p1.Param1_;
+		Param2_ = p1.Param2_;
+		Param3_ = p1.Param3_.Clone();
+		Param4_ = p1.Param4_.Clone();
+		PartialWin_ = p1.PartialWin_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,51 +151,51 @@ public sealed class ConfigDataBattleWinConditionInfo : IMessage<ConfigDataBattle
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBattleWinConditionInfo);
+		return Equals(p1 as ConfigDataBattleWinConditionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBattleWinConditionInfo _1)
+	public bool Equals(ConfigDataBattleWinConditionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (WinConditionType != _1.WinConditionType)
+		if (WinConditionType != p1.WinConditionType)
 		{
 			return false;
 		}
-		if (Param1 != _1.Param1)
+		if (Param1 != p1.Param1)
 		{
 			return false;
 		}
-		if (Param2 != _1.Param2)
+		if (Param2 != p1.Param2)
 		{
 			return false;
 		}
-		if (!Param3_.Equals(_1.Param3_))
+		if (!Param3_.Equals(p1.Param3_))
 		{
 			return false;
 		}
-		if (!Param4_.Equals(_1.Param4_))
+		if (!Param4_.Equals(p1.Param4_))
 		{
 			return false;
 		}
-		if (PartialWin != _1.PartialWin)
+		if (PartialWin != p1.PartialWin)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -238,38 +238,38 @@ public sealed class ConfigDataBattleWinConditionInfo : IMessage<ConfigDataBattle
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (WinConditionType != BattleWinConditionType.BattleWinConditionType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)WinConditionType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)WinConditionType);
 		}
 		if (Param1 != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Param1);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Param1);
 		}
 		if (Param2 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Param2);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Param2);
 		}
-		Param3_.WriteTo(_1, _repeated_Param3_codec);
-		Param4_.WriteTo(_1, _repeated_Param4_codec);
+		Param3_.WriteTo(p1, _repeated_Param3_codec);
+		Param4_.WriteTo(p1, _repeated_Param4_codec);
 		if (PartialWin != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(PartialWin);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(PartialWin);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,32 +307,32 @@ public sealed class ConfigDataBattleWinConditionInfo : IMessage<ConfigDataBattle
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBattleWinConditionInfo _1)
+	public void MergeFrom(ConfigDataBattleWinConditionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.WinConditionType != BattleWinConditionType.BattleWinConditionType_None)
+		if (p1.WinConditionType != BattleWinConditionType.BattleWinConditionType_None)
 		{
-			WinConditionType = _1.WinConditionType;
+			WinConditionType = p1.WinConditionType;
 		}
-		if (_1.Param1 != 0)
+		if (p1.Param1 != 0)
 		{
-			Param1 = _1.Param1;
+			Param1 = p1.Param1;
 		}
-		if (_1.Param2 != 0)
+		if (p1.Param2 != 0)
 		{
-			Param2 = _1.Param2;
+			Param2 = p1.Param2;
 		}
 		if (Param3_ == CommonFields.DefaultGridPositions)
 		{
 			Param3_ = CommonFields.TempGridPositions;
-			Param3_.Add(_1.Param3_);
+			Param3_.Add(p1.Param3_);
 			if (Param3_.Count != 0)
 			{
 				CommonFields.TempGridPositions = new RepeatedField<GridPosition>();
@@ -344,12 +344,12 @@ public sealed class ConfigDataBattleWinConditionInfo : IMessage<ConfigDataBattle
 		}
 		else
 		{
-			Param3_.Add(_1.Param3_);
+			Param3_.Add(p1.Param3_);
 		}
 		if (Param4_ == CommonFields.DefaultInts)
 		{
 			Param4_ = CommonFields.TempInts;
-			Param4_.Add(_1.Param4_);
+			Param4_.Add(p1.Param4_);
 			if (Param4_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -361,43 +361,43 @@ public sealed class ConfigDataBattleWinConditionInfo : IMessage<ConfigDataBattle
 		}
 		else
 		{
-			Param4_.Add(_1.Param4_);
+			Param4_.Add(p1.Param4_);
 		}
-		if (_1.PartialWin != 0)
+		if (p1.PartialWin != 0)
 		{
-			PartialWin = _1.PartialWin;
+			PartialWin = p1.PartialWin;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				WinConditionType_ = (BattleWinConditionType)_1.ReadEnum();
+				WinConditionType_ = (BattleWinConditionType)p1.ReadEnum();
 				break;
 			case 32u:
-				Param1 = _1.ReadInt32();
+				Param1 = p1.ReadInt32();
 				break;
 			case 40u:
-				Param2 = _1.ReadInt32();
+				Param2 = p1.ReadInt32();
 				break;
 			case 50u:
 				if (Param3_ == CommonFields.DefaultGridPositions)
 				{
 					Param3_ = CommonFields.TempGridPositions;
-					Param3_.AddEntriesFrom(_1, _repeated_Param3_codec);
+					Param3_.AddEntriesFrom(p1, _repeated_Param3_codec);
 					if (Param3_.Count != 0)
 					{
 						CommonFields.TempGridPositions = new RepeatedField<GridPosition>();
@@ -409,7 +409,7 @@ public sealed class ConfigDataBattleWinConditionInfo : IMessage<ConfigDataBattle
 				}
 				else
 				{
-					Param3_.AddEntriesFrom(_1, _repeated_Param3_codec);
+					Param3_.AddEntriesFrom(p1, _repeated_Param3_codec);
 				}
 				break;
 			case 56u:
@@ -417,7 +417,7 @@ public sealed class ConfigDataBattleWinConditionInfo : IMessage<ConfigDataBattle
 				if (Param4_ == CommonFields.DefaultInts)
 				{
 					Param4_ = CommonFields.TempInts;
-					Param4_.AddEntriesFrom(_1, _repeated_Param4_codec);
+					Param4_.AddEntriesFrom(p1, _repeated_Param4_codec);
 					if (Param4_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -429,11 +429,11 @@ public sealed class ConfigDataBattleWinConditionInfo : IMessage<ConfigDataBattle
 				}
 				else
 				{
-					Param4_.AddEntriesFrom(_1, _repeated_Param4_codec);
+					Param4_.AddEntriesFrom(p1, _repeated_Param4_codec);
 				}
 				break;
 			case 64u:
-				PartialWin = _1.ReadInt32();
+				PartialWin = p1.ReadInt32();
 				break;
 			}
 		}

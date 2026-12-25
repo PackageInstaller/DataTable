@@ -77,19 +77,19 @@ public sealed class CharacterNewUICtrl : UIControllerBase, IPointerClickHandler,
 
 	public UIProcess CreateShowUIProcess()
 	{
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
-			action(obj: true);
+			p1(obj: true);
 			UpdateShowDrawResult();
 		});
 	}
 
 	public UIProcess CreateHideUIProcess()
 	{
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: false);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
@@ -121,13 +121,13 @@ public sealed class CharacterNewUICtrl : UIControllerBase, IPointerClickHandler,
 	private void OnShareStart()
 	{
 		m_sharegroup.SetActive(value: false);
-		m_btnSkip.SetActiveSafely(_1: false);
+		m_btnSkip.SetActiveSafely(p2: false);
 	}
 
 	private void OnShareEnd()
 	{
 		m_sharegroup.SetActive(value: true);
-		m_btnSkip.SetActiveSafely(_1: true);
+		m_btnSkip.SetActiveSafely(p2: true);
 	}
 
 	private void OnBeforeShare()
@@ -135,15 +135,15 @@ public sealed class CharacterNewUICtrl : UIControllerBase, IPointerClickHandler,
 		PlayerContext.SendShareReq(15);
 	}
 
-	public void PlayNewPerformance(ConfigDataCharacterInfo _1)
+	public void PlayNewPerformance(ConfigDataCharacterInfo p1)
 	{
-		m_dlgGroup.SetActiveSafely(_1: true);
+		m_dlgGroup.SetActiveSafely(p2: true);
 		ConfigDataCharacterPerformanceInfo configDataCharacterPerformanceInfo = null;
-		if (_1.GetCharacterShowInfo() == null)
+		if (p1.GetCharacterShowInfo() == null)
 		{
 			return;
 		}
-		int gachaPerfermanceId = _1.GetCharacterShowInfo().GachaPerfermanceId;
+		int gachaPerfermanceId = p1.GetCharacterShowInfo().GachaPerfermanceId;
 		ConfigDataPerformanceInfo configDataPerformanceInfo = ConfigDataLoader.Instance.GetConfigDataPerformanceInfo(gachaPerfermanceId);
 		if (configDataPerformanceInfo != null && configDataPerformanceInfo.CharacterPerformances_ID.Count > 0)
 		{
@@ -153,41 +153,41 @@ public sealed class CharacterNewUICtrl : UIControllerBase, IPointerClickHandler,
 			{
 				m_heroWrap.Play(configDataCharacterPerformanceInfo.Animation, 0.2f);
 				AudioPlayUtility.PlaySpeechSound(configDataCharacterPerformanceInfo.Voice);
-				m_txtDlg.text = ConfigDataUtils._0024MGb(configDataCharacterPerformanceInfo.WordStrKey);
+				m_txtDlg.text = ConfigDataUtils._0024Shb(configDataCharacterPerformanceInfo.WordStrKey);
 				Debug.Log("Playperfromance");
 			}
 		}
 	}
 
-	public void ShowChr(int _1)
+	public void ShowChr(int p1)
 	{
-		m_curShowChr = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		m_curShowChr = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (m_curShowChr == null)
 		{
 			return;
 		}
-		m_dlgGroup.SetActiveSafely(_1: false);
-		string text = "1Star";
+		m_dlgGroup.SetActiveSafely(p2: false);
+		string p2 = "1Star";
 		if (m_curShowChr.Rarity == Rarity.Rarity_SSR)
 		{
-			text = "3Star";
-			if (CharacterUtil.IsURLCollectionChr(_1))
+			p2 = "3Star";
+			if (CharacterUtil.IsURLCollectionChr(p1))
 			{
-				text = "3Star_ULP";
+				p2 = "3Star_ULP";
 			}
 		}
 		else if (m_curShowChr.Rarity == Rarity.Rarity_SR)
 		{
-			text = "2Star";
+			p2 = "2Star";
 		}
 		m_spriteOp.SetSprite((int)(m_curShowChr.Rarity - 1));
-		m_commonUIState.SetToUIStateExtra(text);
-		m_txtName.text = ConfigDataUtils._0024MGb(m_curShowChr.NameStrKey);
-		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
-		UIUtility.SetRareImg(m_imgQuality, m_curShowChr.Rarity, _1);
+		m_commonUIState.SetToUIStateExtra(p2);
+		m_txtName.text = ConfigDataUtils._0024Shb(m_curShowChr.NameStrKey);
+		ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
+		UIUtility.SetRareImg(m_imgQuality, m_curShowChr.Rarity, p1);
 		m_imgQualityAdd.sprite = m_imgQuality.sprite;
-		m_newSign.SetActiveSafely(_1: true);
-		m_sharegroup.SetActiveSafely(_1: true);
+		m_newSign.SetActiveSafely(p2: true);
+		m_sharegroup.SetActiveSafely(p2: true);
 		m_heroWrap.SetActor(m_curShowChr.ID, EFlatActorRootType.None);
 		m_heroWrap.SetColor(m_imgChrColor.color);
 		m_fShowTimer = 0f;
@@ -212,7 +212,7 @@ public sealed class CharacterNewUICtrl : UIControllerBase, IPointerClickHandler,
 		}
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		if (m_fShowTimer > 0.5f || m_fShowTimer < 0f)
 		{

@@ -97,33 +97,33 @@ public sealed class SelectCardUIResultCtrl : UIControllerBase
 
 	public event Action EventOnContinueDraw;
 
-	public void ShowResult(int _1, List<BagItem> _1, List<RewardItem> _1)
+	public void ShowResult(int p1, List<BagItem> p2, List<RewardItem> p3)
 	{
 		if (m_showItemCoroutine != null)
 		{
 			StopCoroutine(m_showItemCoroutine);
 		}
 		m_rewardItems.Clear();
-		m_rewardItems.AddRange(_1);
+		m_rewardItems.AddRange(p2);
 		m_extraItems.Clear();
-		m_extraItems.AddRange(_1);
+		m_extraItems.AddRange(p3);
 		m_beginShow = false;
 		StartShowItem();
 	}
 
-	public void UpdateResultPanel(int _1)
+	public void UpdateResultPanel(int p1)
 	{
-		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024axD(_1);
+		CardPoolInfo cardPoolInfo = GameStaticVar.gamePlayer._0024cyD(p1);
 		if (cardPoolInfo.Config.PoolUpType == CardPoolUpType.CardPoolUpType_GuaranteeSP)
 		{
-			m_mustComeGroup.SetActiveSafely(_1: true);
-			CardGuaranteeTimesInfo cardGuaranteeTimesInfo = GameStaticVar.gamePlayer._0024baD(_1);
+			m_mustComeGroup.SetActiveSafely(p2: true);
+			CardGuaranteeTimesInfo cardGuaranteeTimesInfo = GameStaticVar.gamePlayer._0024dbD(p1);
 			m_mustComeContText.SetTextSafely(cardGuaranteeTimesInfo.GuaranteedTimes - cardGuaranteeTimesInfo.CurSelectedTimes);
 			int num = 0;
-			if (cardPoolInfo._0024pKb())
+			if (cardPoolInfo._0024vlb())
 			{
-				int num2 = cardPoolInfo._0024QKb().FirstOrDefault();
-				num = ConfigDataLoader.Instance.GetConfigDataCardItemsInfo(num2).CardItems.FirstOrDefault((ItemInfo itemInfo) => itemInfo.ItemType == ItemType.ItemType_Character).ItemId;
+				int p2 = cardPoolInfo._0024Wlb().FirstOrDefault();
+				num = ConfigDataLoader.Instance.GetConfigDataCardItemsInfo(p2).CardItems.FirstOrDefault((ItemInfo itemInfo) => itemInfo.ItemType == ItemType.ItemType_Character).ItemId;
 			}
 			else
 			{
@@ -139,43 +139,43 @@ public sealed class SelectCardUIResultCtrl : UIControllerBase
 		}
 		else
 		{
-			m_mustComeGroup.SetActiveSafely(_1: false);
+			m_mustComeGroup.SetActiveSafely(p2: false);
 		}
 	}
 
-	public UIProcess CreateShowUIProcess(bool _1, int _1)
+	public UIProcess CreateShowUIProcess(bool p1, int p2)
 	{
-		m_btnGroup.SetActiveSafely(_1: false);
-		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1);
+		m_btnGroup.SetActiveSafely(p2: false);
+		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(p2);
 		int num = int.MaxValue;
-		if (_1)
+		if (p1)
 		{
 			if (configDataCardPoolInfo.TenSelectTimesMax >= 0)
 			{
-				num = configDataCardPoolInfo.TenSelectTimesMax - PlayerContext.GamePlayer._0024ZZd(_1, _1: false);
+				num = configDataCardPoolInfo.TenSelectTimesMax - PlayerContext.GamePlayer._0024BbD(p2, p2: false);
 			}
-			SelectCardCostTypeResult selectCardCostTypeResult = PlayerContext.GamePlayer._0024xWD(_1, _1: false, PlayerContext.GamePlayer._0024NTd());
+			SelectCardCostTypeResult selectCardCostTypeResult = PlayerContext.GamePlayer._0024zXD(p2, p2: false, PlayerContext.GamePlayer._0024PUd());
 			if (selectCardCostTypeResult.CostType == SelectCardCostType.SpecialTicket)
 			{
-				SelectCardUIUtil.UpdateSpecialTicketCostView(SelectCardUIUtil.GetSpecialTicketId(configDataCardPoolInfo, selectCardCostTypeResult, _1: false), m_txtTenSpecialCost, m_imgTenSpecialCost, _1: false);
+				SelectCardUIUtil.UpdateSpecialTicketCostView(SelectCardUIUtil.GetSpecialTicketId(configDataCardPoolInfo, selectCardCostTypeResult, p3: false), m_txtTenSpecialCost, m_imgTenSpecialCost, p4: false);
 			}
-			m_btnDrawTenState.SetToUIStateExtra((selectCardCostTypeResult.CostType == SelectCardCostType.SpecialTicket) ? "Special" : "Normal", true);
+			m_btnDrawTenState.SetToUIStateExtra((selectCardCostTypeResult.CostType == SelectCardCostType.SpecialTicket) ? "Special" : "Normal", p2: true);
 			m_btnDrawTen.SetActiveSafely(num > 0);
-			m_btnDrawOnce.SetActiveSafely(_1: false);
-			m_ShareGroup.SetActiveSafely(_1: true);
+			m_btnDrawOnce.SetActiveSafely(p2: false);
+			m_ShareGroup.SetActiveSafely(p2: true);
 		}
 		else
 		{
 			DateTime currServerTime = PlayerContext.GetCurrServerTime();
-			SelectCardCostTypeResult selectCardCostTypeResult2 = PlayerContext.GamePlayer._0024xWD(_1, _1: true, currServerTime);
+			SelectCardCostTypeResult selectCardCostTypeResult2 = PlayerContext.GamePlayer._0024zXD(p2, p2: true, currServerTime);
 			UpdateSingleSpecialTicketCostView(configDataCardPoolInfo, selectCardCostTypeResult2);
 			if (!selectCardCostTypeResult2.CanSelect)
 			{
-				m_btnDrawOnce.SetActiveSafely(_1: false);
+				m_btnDrawOnce.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				m_btnDrawOnce.SetActiveSafely(_1: true);
+				m_btnDrawOnce.SetActiveSafely(p2: true);
 				switch (selectCardCostTypeResult2.CostType)
 				{
 				case SelectCardCostType.ActivityFreeTen:
@@ -195,12 +195,12 @@ public sealed class SelectCardUIResultCtrl : UIControllerBase
 					break;
 				}
 			}
-			m_btnDrawTen.SetActiveSafely(_1: false);
-			m_ShareGroup.SetActiveSafely(_1: false);
+			m_btnDrawTen.SetActiveSafely(p2: false);
+			m_ShareGroup.SetActiveSafely(p2: false);
 		}
 		if (m_commonUIState != null)
 		{
-			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", false, true);
+			UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", p3: false, p4: true);
 			return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 		}
 		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
@@ -212,10 +212,10 @@ public sealed class SelectCardUIResultCtrl : UIControllerBase
 
 	public UIProcess CreateHideUIProcess()
 	{
-		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> action) =>
+		return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Serial, (Action<bool> p1) =>
 		{
 			gameObject.SetActive(value: false);
-			action(obj: true);
+			p1(obj: true);
 		});
 	}
 
@@ -270,14 +270,14 @@ public sealed class SelectCardUIResultCtrl : UIControllerBase
 			ShowRewardUITask.StartUITask(list);
 		}
 		yield return null;
-		m_btnGroup.SetActiveSafely(_1: true);
+		m_btnGroup.SetActiveSafely(p2: true);
 	}
 
-	private void UpdateSingleSpecialTicketCostView(ConfigDataCardPoolInfo _1, SelectCardCostTypeResult _1)
+	private void UpdateSingleSpecialTicketCostView(ConfigDataCardPoolInfo p1, SelectCardCostTypeResult p2)
 	{
-		if (_1 != null && _1.CostType == SelectCardCostType.SpecialTicket)
+		if (p2 != null && p2.CostType == SelectCardCostType.SpecialTicket)
 		{
-			SelectCardUIUtil.UpdateSpecialTicketCostView(SelectCardUIUtil.GetSpecialTicketId(_1, _1, _1: true), m_txtOneSpecialCost, m_imgOneSpecialCost, _1: true);
+			SelectCardUIUtil.UpdateSpecialTicketCostView(SelectCardUIUtil.GetSpecialTicketId(p1, p2, p3: true), m_txtOneSpecialCost, m_imgOneSpecialCost, p4: true);
 		}
 	}
 
@@ -308,7 +308,7 @@ public sealed class SelectCardUIResultCtrl : UIControllerBase
 		{
 			m_itemPool.CreatePools();
 		}
-		m_itemProtype.SetActiveSafely(_1: false);
+		m_itemProtype.SetActiveSafely(p2: false);
 		m_btnShare.OnClick.AddListener(OnShare);
 		if (m_sharebtnState != null)
 		{
@@ -338,8 +338,8 @@ public sealed class SelectCardUIResultCtrl : UIControllerBase
 			BagItem bagItem = m_rewardItems.get_Item(i);
 			if (bagItem.m_type == ItemType.ItemType_CharacterFragment)
 			{
-				int num = CharacterUtil.FragmentToCharId(bagItem.m_itemId);
-				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
+				int p = CharacterUtil.FragmentToCharId(bagItem.m_itemId);
+				ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p);
 				chrForShareInfos.Add(configDataCharacterInfo);
 			}
 			else if (bagItem.m_type == ItemType.ItemType_Character)

@@ -71,59 +71,59 @@ public class PeakArenaBattleSearchReportUIController : UIControllerBase
 		m_report = null;
 	}
 
-	public void UpdateView(PeakArenaBattleReportPlaybackSource _1 = PeakArenaBattleReportPlaybackSource.ReportPanelSearch, ulong _1 = 0uL)
+	public void UpdateView(PeakArenaBattleReportPlaybackSource p1 = PeakArenaBattleReportPlaybackSource.ReportPanelSearch, ulong p2 = 0uL)
 	{
-		m_source = _1;
+		m_source = p1;
 		if (m_report != null)
 		{
 			UpdateView(m_report);
 		}
-		else if (_1 == 0L)
+		else if (p2 == 0L)
 		{
 			UpdateView(null);
 		}
 		else
 		{
-			QueryReport(_1, _1: false);
+			QueryReport(p2, p2: false);
 		}
 	}
 
-	private void UpdateView(PeakArenaBattleReport _1 = null)
+	private void UpdateView(PeakArenaBattleReport p1 = null)
 	{
-		m_report = _1;
-		m_noneTransform.SetActiveSafely(_1 == null);
-		m_infoTransform.SetActiveSafely(_1 != null);
-		m_text.text = ((_1 != null) ? string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_PeakArenaSearchCopyPattern), _1.ReportInfo.InstanceId) : string.Empty);
-		if (_1 == null)
+		m_report = p1;
+		m_noneTransform.SetActiveSafely(p1 == null);
+		m_infoTransform.SetActiveSafely(p1 != null);
+		m_text.text = ((p1 != null) ? string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_PeakArenaSearchCopyPattern), p1.ReportInfo.InstanceId) : string.Empty);
+		if (p1 == null)
 		{
 			return;
 		}
-		PeakArenaUtils.ModifyPlayerInfo(_1);
-		PeakArenaPlayerSimpleInfo attackerInfo = _1.ReportInfo.AttackerInfo;
-		PeakArenaPlayerSimpleInfo defenderInfo = _1.ReportInfo.DefenderInfo;
-		bool flag = _1.BattleRecord._0024bEb(attackerInfo.UserId);
+		PeakArenaUtils.ModifyPlayerInfo(p1);
+		PeakArenaPlayerSimpleInfo attackerInfo = p1.ReportInfo.AttackerInfo;
+		PeakArenaPlayerSimpleInfo defenderInfo = p1.ReportInfo.DefenderInfo;
+		bool flag = p1.BattleRecord._0024hfb(attackerInfo.UserId);
 		m_attackStateCtrl.SetToUIStateExtra(flag ? "Win" : "Lose");
 		m_defendStateCtrl.SetToUIStateExtra((!flag) ? "Win" : "Lose");
 		m_attackNameText.text = attackerInfo.Name;
 		m_defendNameText.text = defenderInfo.Name;
-		DateTime dateTime = new DateTime(_1.ReportInfo.CreateTime);
-		m_dateTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), dateTime.Month, dateTime.Day);
+		DateTime dateTime = new DateTime(p1.ReportInfo.CreateTime);
+		m_dateTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day), dateTime.Month, dateTime.Day);
 		m_timeTxt.text = $"{dateTime.Hour:D2}:{dateTime.Minute:D2}";
-		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo = null;
-		PlayerTeamBattleFormationInfo playerTeamBattleFormationInfo2 = null;
-		foreach (PlayerTeamBattleFormationInfo playerFormation in _1.BattleRecord.m_playerFormationList)
+		PlayerTeamBattleFormationInfo p2 = null;
+		PlayerTeamBattleFormationInfo p3 = null;
+		foreach (PlayerTeamBattleFormationInfo playerFormation in p1.BattleRecord.m_playerFormationList)
 		{
 			if (playerFormation.m_playerInfo.UserId == attackerInfo.UserId)
 			{
-				playerTeamBattleFormationInfo = playerFormation;
+				p2 = playerFormation;
 			}
 			else if (playerFormation.m_playerInfo.UserId == defenderInfo.UserId)
 			{
-				playerTeamBattleFormationInfo2 = playerFormation;
+				p3 = playerFormation;
 			}
 		}
-		SetBattleCharsInfo(m_attackCharacterGroup, playerTeamBattleFormationInfo);
-		SetBattleCharsInfo(m_defendCharacterGroup, playerTeamBattleFormationInfo2);
+		SetBattleCharsInfo(m_attackCharacterGroup, p2);
+		SetBattleCharsInfo(m_defendCharacterGroup, p3);
 	}
 
 	private void OnQueryBtnClick()
@@ -137,17 +137,17 @@ public class PeakArenaBattleSearchReportUIController : UIControllerBase
 		}
 		else if (m_report == null || m_report.ReportInfo.InstanceId != result)
 		{
-			QueryReport(result, _1: true);
+			QueryReport(result, p2: true);
 		}
 	}
 
-	private void QueryReport(ulong _1, bool _1)
+	private void QueryReport(ulong p1, bool p2)
 	{
-		PeakArenaUtils.QueryBattleReport(_1, (PeakArenaBattleReport peakArenaBattleReport) =>
+		PeakArenaUtils.QueryBattleReport(p1, (PeakArenaBattleReport peakArenaBattleReport) =>
 		{
 			if (peakArenaBattleReport == null)
 			{
-				if (_1)
+				if (p2)
 				{
 					TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PeakArenaSearchNone);
 				}
@@ -172,21 +172,21 @@ public class PeakArenaBattleSearchReportUIController : UIControllerBase
 		}
 	}
 
-	private void SetBattleCharsInfo(Transform _1, PlayerTeamBattleFormationInfo _1)
+	private void SetBattleCharsInfo(Transform p1, PlayerTeamBattleFormationInfo p2)
 	{
-		if (!(null == _1) && _1 != null)
+		if (!(null == p1) && p2 != null)
 		{
-			for (int i = 0; i < _1.m_members.Count && i < _1.childCount; i++)
+			for (int i = 0; i < p2.m_members.Count && i < p1.childCount; i++)
 			{
-				Image component = _1.GetChild(i).GetComponent<Image>();
-				Image component2 = _1.GetChild(i).GetChild(0).GetComponent<Image>();
-				int num = ((_1.m_members.get_Item(i).m_charIntanceInfo != null) ? _1.m_members.get_Item(i).m_charIntanceInfo.GetCharacterId() : 0);
-				UIUtility.SetSmallHeadIcon(component2, component, num, false);
+				Image component = p1.GetChild(i).GetComponent<Image>();
+				Image component2 = p1.GetChild(i).GetChild(0).GetComponent<Image>();
+				int p3 = ((p2.m_members.get_Item(i).m_charIntanceInfo != null) ? p2.m_members.get_Item(i).m_charIntanceInfo.GetCharacterId() : 0);
+				UIUtility.SetSmallHeadIcon(component2, component, p3, p4: false);
 			}
-			for (int j = _1.m_members.Count; j < _1.childCount; j++)
+			for (int j = p2.m_members.Count; j < p1.childCount; j++)
 			{
-				Image component3 = _1.GetChild(j).GetComponent<Image>();
-				Image component4 = _1.GetChild(j).GetChild(0).GetComponent<Image>();
+				Image component3 = p1.GetChild(j).GetComponent<Image>();
+				Image component4 = p1.GetChild(j).GetChild(0).GetComponent<Image>();
 				component3.sprite = null;
 				component4.sprite = AssetUtility.GetSprite("Assets/GameProject/RuntimeAssets/UI/UIImage/CommonImage_ABS/Pattern/Pattern_31.png@Pattern_31");
 			}

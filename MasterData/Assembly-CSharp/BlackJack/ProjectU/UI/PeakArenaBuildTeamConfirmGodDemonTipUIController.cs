@@ -35,40 +35,40 @@ public class PeakArenaBuildTeamConfirmGodDemonTipUIController : UIControllerBase
 		m_soulLinkItemPool.Setup(m_soulLinkProto, m_soulLinkRoot);
 		m_confirmBtn.AddClickListener(() =>
 		{
-			OnConfirmOrCancelClick(_1: true);
+			OnConfirmOrCancelClick(p1: true);
 		});
 		m_cancelBtn.AddClickListener(() =>
 		{
-			OnConfirmOrCancelClick(_1: false);
+			OnConfirmOrCancelClick(p1: false);
 		});
 	}
 
-	public void ShowUI(Dictionary<int, UTuple<List<int>, List<int>>> _1)
+	public void ShowUI(Dictionary<int, UTuple<List<int>, List<int>>> p1)
 	{
 		m_soulLinkItemPool.Deactive();
-		foreach (KeyValuePair<int, UTuple<List<int>, List<int>>> item in _1)
+		foreach (KeyValuePair<int, UTuple<List<int>, List<int>>> item in p1)
 		{
 			m_soulLinkItemPool.Allocate().FillInfos(item.Key, item.Value.Item1, item.Value.Item2);
 		}
 		m_mainState.SetToUIStateExtra("Show");
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
 
-	private void OnConfirmOrCancelClick(bool _1)
+	private void OnConfirmOrCancelClick(bool p1)
 	{
 		if (ActionConfirmOrCancelClick != null)
 		{
-			ActionConfirmOrCancelClick(_1);
+			ActionConfirmOrCancelClick(p1);
 		}
 	}
 }

@@ -1,5 +1,18 @@
 [
   {
+    "ID": 611204152,
+    "ReturnToIdle": true,
+    "Animation": "SkillAnnounce",
+    "OnHitEffect": [
+      26800004
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 600000031,
+    "StartEffect": 120400032
+  },
+  {
     "ID": 611204211,
     "ShowFlash": true,
     "ReturnToIdle": true,
@@ -3627,21 +3640,5 @@
       40
     ],
     "SkillSound": 611304010
-  },
-  {
-    "ID": 611304020,
-    "ShowFlash": true,
-    "ReturnToIdle": true,
-    "Animation": "CastSkill01",
-    "CastEffect": [
-      130400110
-    ],
-    "OnHitEffect": [
-      810600790
-    ],
-    "BloodDamageShow": [
-      100
-    ],
-    "SkillSound": 611304020
   }
 ]

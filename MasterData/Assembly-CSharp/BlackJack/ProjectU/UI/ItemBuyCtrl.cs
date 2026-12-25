@@ -35,15 +35,15 @@ public class ItemBuyCtrl : UIControllerBase
 		m_txtItemDes.OnLinkClick.AddListener(OnContentLinkTextClick);
 	}
 
-	public void Show(GoldWareItemData _1, ItemUIInfo _1)
+	public void Show(GoldWareItemData p1, ItemUIInfo p2)
 	{
 		if (m_remindGroup != null)
 		{
-			m_remindGroup.SetActiveSafely(_1: false);
+			m_remindGroup.SetActiveSafely(p2: false);
 		}
 		if (m_txtItemDes != null)
 		{
-			string desc = _1.m_desc;
+			string desc = p2.m_desc;
 			if ((object)m_txtItemDes != null)
 			{
 				m_txtItemDes.SetContentText(desc);
@@ -53,24 +53,24 @@ public class ItemBuyCtrl : UIControllerBase
 				m_txtItemDes.text = UnderscoreLinkText.ReplaceLink(desc);
 			}
 		}
-		if (_1.lockedType == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel || _1.lockedType == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent || _1.lockedType == StoreItemUnlockType.StoreItemUnlockType_BuildingLevel)
+		if (p1.lockedType == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel || p1.lockedType == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent || p1.lockedType == StoreItemUnlockType.StoreItemUnlockType_BuildingLevel)
 		{
-			m_btnBuy.SetActiveSafely(_1: false);
+			m_btnBuy.SetActiveSafely(p2: false);
 			return;
 		}
-		m_buyState.ShowBuyPrice(_1.currencyType, _1.price);
-		UpdateNextPrice(_1.itemfix);
+		m_buyState.ShowBuyPrice(p1.currencyType, p1.price);
+		UpdateNextPrice(p1.itemfix);
 	}
 
-	public void Show(GoldWareItemData _1, BagItem _1, ItemUIInfo _1)
+	public void Show(GoldWareItemData p1, BagItem p2, ItemUIInfo p3)
 	{
 		if (m_remindGroup != null)
 		{
-			m_remindGroup.SetActiveSafely(_1: false);
+			m_remindGroup.SetActiveSafely(p2: false);
 		}
 		if (m_txtItemDes != null)
 		{
-			string desc = _1.m_desc;
+			string desc = p3.m_desc;
 			if ((object)m_txtItemDes != null)
 			{
 				m_txtItemDes.SetContentText(desc);
@@ -80,32 +80,32 @@ public class ItemBuyCtrl : UIControllerBase
 				m_txtItemDes.text = UnderscoreLinkText.ReplaceLink(desc);
 			}
 		}
-		if (_1.lockedType == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel || _1.lockedType == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent || _1.lockedType == StoreItemUnlockType.StoreItemUnlockType_BuildingLevel)
+		if (p1.lockedType == StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel || p1.lockedType == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent || p1.lockedType == StoreItemUnlockType.StoreItemUnlockType_BuildingLevel)
 		{
-			m_btnBuy.SetActiveSafely(_1: false);
+			m_btnBuy.SetActiveSafely(p2: false);
 			return;
 		}
-		m_buyState.ShowBuyPrice(_1.currencyType, _1.price);
-		UpdateNextPrice(_1.itemfix);
+		m_buyState.ShowBuyPrice(p1.currencyType, p1.price);
+		UpdateNextPrice(p1.itemfix);
 	}
 
-	private void UpdateNextPrice(FixedStoreItem _1)
+	private void UpdateNextPrice(FixedStoreItem p1)
 	{
-		if (_1 != null && m_remindGroup != null && _1._0024OHb())
+		if (p1 != null && m_remindGroup != null && p1._0024Uib())
 		{
-			int num = _1._0024uHb();
-			if (num <= 0 || num - _1._0024THb() > 1)
+			int num = p1._0024aIb();
+			if (num <= 0 || num - p1._0024Zib() > 1)
 			{
-				m_remindGroup.SetActiveSafely(_1: true);
-				m_nextPrice.SetTextSafely(_1._0024pHb());
-				string text = BagItemHelper._0024kLB(ItemType.ItemType_Currency, (int)_1._0024nHb());
-				m_nextCurrency.SetSpriteSafely(AssetUtility.GetSprite(text));
+				m_remindGroup.SetActiveSafely(p2: true);
+				m_nextPrice.SetTextSafely(p1._0024vib());
+				string p2 = BagItemHelper._0024SmB(ItemType.ItemType_Currency, (int)p1._0024tib());
+				m_nextCurrency.SetSpriteSafely(AssetUtility.GetSprite(p2));
 			}
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		UIUtility.OnContentLinkTextClick(_1, _1, m_txtItemDes.gameObject);
+		UIUtility.OnContentLinkTextClick(p1, p2, m_txtItemDes.gameObject);
 	}
 }

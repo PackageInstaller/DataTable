@@ -6,7 +6,7 @@ public interface IGuildBattlePveDataContainer : IGuildBattlePveDataContainerBase
 {
 	void ClearUserInfo();
 
-	int GetLevelGroupInfo(int _1);
+	int GetLevelGroupInfo(int p1);
 
-	void UpdateLevelGroupId(int _1, int _1);
+	void UpdateLevelGroupId(int p1, int p2);
 }

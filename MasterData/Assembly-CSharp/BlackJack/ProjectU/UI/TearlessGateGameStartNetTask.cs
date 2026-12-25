@@ -15,10 +15,10 @@ public sealed class TearlessGateGameStartNetTask : NetWorkTaskBase
 
 	public List<TearlessGateResultInfo> ResultInfos => m_result;
 
-	public TearlessGateGameStartNetTask(int _1, List<int> _1)
+	public TearlessGateGameStartNetTask(int p1, List<int> p2)
 	{
-		m_confId = _1;
-		m_fabaoLst = _1;
+		m_confId = p1;
+		m_fabaoLst = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -45,11 +45,11 @@ public sealed class TearlessGateGameStartNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendTearlessGateGameStartReq(m_confId, m_fabaoLst);
 	}
 
-	private void OnTearlessGateGameStartAck(int _1, List<TearlessGateResultInfo> _1)
+	private void OnTearlessGateGameStartAck(int p1, List<TearlessGateResultInfo> p2)
 	{
-		Result = _1;
+		Result = p1;
 		m_result.Clear();
-		m_result.AddRange(_1);
+		m_result.AddRange(p2);
 		OnTransactionComplete();
 	}
 }

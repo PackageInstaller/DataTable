@@ -20,17 +20,17 @@ public class MapBaseState : EasyState
 
 	public WorldMapOrEnterBattleState state => m_state;
 
-	public void Init(MapStateMachine _1, Action _1, Action _1, Action _1)
+	public void Init(MapStateMachine p1, Action p2, Action p3, Action p4)
 	{
-		m_stateMachine = _1;
-		onEnterEvent = _1;
-		onUpdateEvent = _1;
-		onExitEvent = _1;
+		m_stateMachine = p1;
+		onEnterEvent = p2;
+		onUpdateEvent = p3;
+		onExitEvent = p4;
 	}
 
-	public void Init(MapStateMachine _1)
+	public void Init(MapStateMachine p1)
 	{
-		m_stateMachine = _1;
+		m_stateMachine = p1;
 	}
 
 	public override void OnUpdate()
@@ -50,8 +50,8 @@ public class MapBaseState : EasyState
 		base.OnExit();
 	}
 
-	public void SetParam(string _1, object _1)
+	public void SetParam(string p1, object p2)
 	{
-		m_param.SetParam(_1, _1);
+		m_param.SetParam(p1, p2);
 	}
 }

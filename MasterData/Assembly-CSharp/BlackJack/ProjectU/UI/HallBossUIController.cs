@@ -84,25 +84,25 @@ public class HallBossUIController : UIControllerBase
 		}
 		GameObjectUtility.AddControllerToGameObject<HallBossTabItemUIController>(m_tabItemObj);
 		m_tabItemPool.Setup(m_tabItemObj, m_tabItemRoot);
-		m_tabItemObj.SetActiveSafely(_1: false);
+		m_tabItemObj.SetActiveSafely(p2: false);
 		GameObjectUtility.AddControllerToGameObject<HallBossScoreItemUIController>(m_scoreItemObj);
 		m_scoreItemPool.Setup(m_scoreItemObj, m_scoreItemRoot);
-		m_scoreItemObj.SetActiveSafely(_1: false);
+		m_scoreItemObj.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void InitPanel(List<SouShenBossChallengeInfo> _1)
+	public void InitPanel(List<SouShenBossChallengeInfo> p1)
 	{
 		m_tabCtrlList.Clear();
 		m_tabItemPool.Deactive();
-		foreach (SouShenBossChallengeInfo item in _1)
+		foreach (SouShenBossChallengeInfo item in p1)
 		{
-			HallBossTabItemUIController hallBossTabItemUIController = m_tabItemPool.Allocate(out var _2);
-			if (_2)
+			HallBossTabItemUIController hallBossTabItemUIController = m_tabItemPool.Allocate(out var p2);
+			if (p2)
 			{
 				hallBossTabItemUIController.Init(OnTabItemClick);
 			}
@@ -111,9 +111,9 @@ public class HallBossUIController : UIControllerBase
 		}
 	}
 
-	public void UpdatePanel(List<SouShenBossChallengeInfo> _1, int _1)
+	public void UpdatePanel(List<SouShenBossChallengeInfo> p1, int p2)
 	{
-		SouShenBossChallengeInfo souShenBossChallengeInfo = _1.Find((SouShenBossChallengeInfo souShenBossChallengeInfo2) => souShenBossChallengeInfo2.Id == _1);
+		SouShenBossChallengeInfo souShenBossChallengeInfo = p1.Find((SouShenBossChallengeInfo souShenBossChallengeInfo2) => souShenBossChallengeInfo2.Id == p2);
 		if (souShenBossChallengeInfo == null)
 		{
 			return;
@@ -121,9 +121,9 @@ public class HallBossUIController : UIControllerBase
 		int damageMax = souShenBossChallengeInfo.DamageMax;
 		foreach (HallBossTabItemUIController tabCtrl in m_tabCtrlList)
 		{
-			tabCtrl.UpdateSelectState(_1);
+			tabCtrl.UpdateSelectState(p2);
 		}
-		ConfigDataSouShenBossChallengeInfo configDataSouShenBossChallengeInfo = ConfigDataLoader.Instance.GetConfigDataSouShenBossChallengeInfo(_1);
+		ConfigDataSouShenBossChallengeInfo configDataSouShenBossChallengeInfo = ConfigDataLoader.Instance.GetConfigDataSouShenBossChallengeInfo(p2);
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(configDataSouShenBossChallengeInfo.ShowBossId);
 		m_nameText.text = configDataCharacterInfo.Name;
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath());
@@ -137,12 +137,12 @@ public class HallBossUIController : UIControllerBase
 		{
 			if (num < configDataCharacterInfo.InitSkillIdList.Count)
 			{
-				m_skillItemList.get_Item(num).SetActiveSafely(_1: true);
+				m_skillItemList.get_Item(num).SetActiveSafely(p2: true);
 				m_skillItemList.get_Item(num).ShowSkillItemInfo(list.get_Item(num), SBSectMechanismUIUtil.GetSkillType(list.get_Item(num)));
 			}
 			else
 			{
-				m_skillItemList.get_Item(num).SetActiveSafely(_1: false);
+				m_skillItemList.get_Item(num).SetActiveSafely(p2: false);
 			}
 		}
 		ConfigDataBattleSceneInfo configDataBattleSceneInfo = ConfigDataLoader.Instance.GetConfigDataBattleSceneInfo(configDataSouShenBossChallengeInfo.BattleSceneId);
@@ -151,7 +151,7 @@ public class HallBossUIController : UIControllerBase
 			int num2 = 0;
 			foreach (int battleAchievementId in configDataBattleSceneInfo.BattleAchievementIds)
 			{
-				if (GameStaticVar.gamePlayer._0024wJd(battleAchievementId))
+				if (GameStaticVar.gamePlayer._0024yKd(battleAchievementId))
 				{
 					num2++;
 				}
@@ -161,13 +161,13 @@ public class HallBossUIController : UIControllerBase
 		}
 		else
 		{
-			m_achievementButton.SetActiveSafely(_1: false);
+			m_achievementButton.SetActiveSafely(p2: false);
 		}
 		m_scoreItemPool.Deactive();
 		foreach (BossDamageRewardInfo damageReward in configDataSouShenBossChallengeInfo.DamageRewards)
 		{
-			HallBossScoreItemUIController hallBossScoreItemUIController = m_scoreItemPool.Allocate(out var _2);
-			if (_2)
+			HallBossScoreItemUIController hallBossScoreItemUIController = m_scoreItemPool.Allocate(out var p3);
+			if (p3)
 			{
 				hallBossScoreItemUIController.Init();
 			}
@@ -175,19 +175,19 @@ public class HallBossUIController : UIControllerBase
 		}
 	}
 
-	private void OnTabItemClick(int _1)
+	private void OnTabItemClick(int p1)
 	{
 		if (EventOnTabItemClick != null)
 		{
-			EventOnTabItemClick(_1);
+			EventOnTabItemClick(p1);
 		}
 	}
 
-	private void OnSkillItemClick(CharacterSkillItemUIController _1, IStaticActor _1)
+	private void OnSkillItemClick(CharacterSkillItemUIController p1, IStaticActor p2)
 	{
 		if (EventOnSkillItemClick != null)
 		{
-			EventOnSkillItemClick(_1);
+			EventOnSkillItemClick(p1);
 		}
 	}
 }

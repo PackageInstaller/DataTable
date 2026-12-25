@@ -11,10 +11,10 @@ public class ArenaReceiveLevelRewardReqNetTask : ArenaNetTask
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public ArenaReceiveLevelRewardReqNetTask(int _1, int _1)
+	public ArenaReceiveLevelRewardReqNetTask(int p1, int p2)
 	{
-		m_level = _1;
-		m_battleMapId = _1;
+		m_level = p1;
+		m_battleMapId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -35,9 +35,9 @@ public class ArenaReceiveLevelRewardReqNetTask : ArenaNetTask
 		m_playerContext.EventOnArenaReceiveLevelReward -= OnArenaReceiveReward;
 	}
 
-	protected void OnArenaReceiveReward(int _1, int _1, List<BagItem> _1)
+	protected void OnArenaReceiveReward(int p1, int p2, List<BagItem> p3)
 	{
-		Rewards = _1;
-		OnMessageAck(_1);
+		Rewards = p3;
+		OnMessageAck(p1);
 	}
 }

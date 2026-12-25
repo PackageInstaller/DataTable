@@ -42,7 +42,7 @@ public sealed class ChangeNameUIController : UIControllerBase
 	{
 		m_panelState.SetToUIStateExtra("Open");
 		UIUtility.SetCurrencyImg(m_changeNamePriceImage, CurrencyType.CurrencyType_Crystal);
-		m_changeNamePriceText.text = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ChangeNameCostNums).ToString();
+		m_changeNamePriceText.text = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ChangeNameCostNums).ToString();
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -51,18 +51,18 @@ public sealed class ChangeNameUIController : UIControllerBase
 		m_quitButton.onClick.AddListener(OnQuitCb);
 		m_changeNameBtn.onClick.AddListener(OnSureBtnCb);
 		m_changeNameInputField.onEndEdit.AddListener(OnChangeNameInputField_OnEndEdit);
-		SetPlayerNameLimit(ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_PlayerNameMaxLength));
+		SetPlayerNameLimit(ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_PlayerNameMaxLength));
 	}
 
-	public void SetPlayerNameLimit(int _1)
+	public void SetPlayerNameLimit(int p1)
 	{
-		m_changeNameInputField.characterLimit = UIUtility.GetInputFieldCharacterLimit(_1);
-		m_playerNameLimit = _1;
+		m_changeNameInputField.characterLimit = UIUtility.GetInputFieldCharacterLimit(p1);
+		m_playerNameLimit = p1;
 	}
 
 	public void OnQuitCb()
 	{
-		m_panelState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_panelState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			m_changeNameInputField.text = string.Empty;
 			if (OnEventClose != null)
@@ -74,7 +74,7 @@ public sealed class ChangeNameUIController : UIControllerBase
 
 	private void OnSureBtnCb()
 	{
-		if (!GameStaticVar.gamePlayer._0024PjD(CurrencyType.CurrencyType_Crystal, ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_ChangeNameCostNums)))
+		if (!GameStaticVar.gamePlayer._0024RkD(CurrencyType.CurrencyType_Crystal, ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_ChangeNameCostNums)))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_CrystalNotEnough);
 			return;
@@ -82,9 +82,9 @@ public sealed class ChangeNameUIController : UIControllerBase
 		string text = m_changeNameInputField.text;
 		text = CommonUtility.FilterEmoji(text);
 		text = CommonUtility.FilterUnvalidChar(text);
-		if (!PlayerNameCheck._0024jdb("", text, out var ))
+		if (!PlayerNameCheck._0024ODb("", text, out var p))
 		{
-			CommonUtility.ShowErrorCodeStringInfo();
+			CommonUtility.ShowErrorCodeStringInfo(p);
 		}
 		else if (OnEventChangeName != null)
 		{
@@ -92,11 +92,11 @@ public sealed class ChangeNameUIController : UIControllerBase
 		}
 	}
 
-	private void OnChangeNameInputField_OnEndEdit(string _1)
+	private void OnChangeNameInputField_OnEndEdit(string p1)
 	{
-		if (m_playerNameLimit > 0 && _1.Length > m_playerNameLimit)
+		if (m_playerNameLimit > 0 && p1.Length > m_playerNameLimit)
 		{
-			m_changeNameInputField.text = _1.Substring(0, m_playerNameLimit);
+			m_changeNameInputField.text = p1.Substring(0, m_playerNameLimit);
 		}
 	}
 }

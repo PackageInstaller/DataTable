@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class CharacterGodDemonSlotInfo
 {
 	[CompilerGenerated]
-	private int _0024GdA;
+	private int _0024YdA;
 
 	[CompilerGenerated]
-	private int _0024hdA;
+	private int _0024zdA;
 
 	[CompilerGenerated]
-	private int _0024HdA;
+	private int _0024ZdA;
 
 	[CompilerGenerated]
-	private int _0024idA;
+	private int _0024aDA;
 
 	public int SlotId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024GdA;
+			return _0024YdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024GdA = value;
+			_0024YdA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class CharacterGodDemonSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024hdA;
+			return _0024zdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024hdA = value;
+			_0024zdA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class CharacterGodDemonSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024HdA;
+			return _0024ZdA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024HdA = value;
+			_0024ZdA = value;
 		}
 	}
 
@@ -63,37 +63,37 @@ public class CharacterGodDemonSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024idA;
+			return _0024aDA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024idA = value;
+			_0024aDA = value;
 		}
 	}
 
-	public static CharacterGodDemonSlotInfo _0024CGb(CharInstanceGodDemonSlotInfo _1)
+	public static CharacterGodDemonSlotInfo _0024Ihb(CharInstanceGodDemonSlotInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		return new CharacterGodDemonSlotInfo(_1.SlotId)
+		return new CharacterGodDemonSlotInfo(p1.SlotId)
 		{
-			JoinCharId = _1.JoinCharId,
-			SlotRatioId = _1.SlotRatioId,
-			DisplayOrder = _1.DisplayOrder
+			JoinCharId = p1.JoinCharId,
+			SlotRatioId = p1.SlotRatioId,
+			DisplayOrder = p1.DisplayOrder
 		};
 	}
 
-	public CharacterGodDemonSlotInfo(int _1)
+	public CharacterGodDemonSlotInfo(int p1)
 	{
-		SlotId = _1;
+		SlotId = p1;
 		JoinCharId = 0;
 		DisplayOrder = 0;
 	}
 
-	public CharacterGodDemonSlotInfo _0024dGb()
+	public CharacterGodDemonSlotInfo _0024jhb()
 	{
 		return new CharacterGodDemonSlotInfo(SlotId)
 		{

@@ -141,19 +141,19 @@ public sealed class ProHomeTravelInfo : IMessage<ProHomeTravelInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProHomeTravelInfo(ProHomeTravelInfo _1)
+	public ProHomeTravelInfo(ProHomeTravelInfo p1)
 		: this()
 	{
-		CityId_ = _1.CityId_;
-		CharacterIds_ = _1.CharacterIds_.Clone();
-		StartTime_ = _1.StartTime_;
-		EndTime_ = _1.EndTime_;
-		EventIds_ = _1.EventIds_.Clone();
-		CompleteAchievementIds_ = _1.CompleteAchievementIds_.Clone();
-		EventTextProcesses_ = _1.EventTextProcesses_.Clone();
-		CustomId_ = _1.CustomId_;
-		FoodIds_ = _1.FoodIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CityId_ = p1.CityId_;
+		CharacterIds_ = p1.CharacterIds_.Clone();
+		StartTime_ = p1.StartTime_;
+		EndTime_ = p1.EndTime_;
+		EventIds_ = p1.EventIds_.Clone();
+		CompleteAchievementIds_ = p1.CompleteAchievementIds_.Clone();
+		EventTextProcesses_ = p1.EventTextProcesses_.Clone();
+		CustomId_ = p1.CustomId_;
+		FoodIds_ = p1.FoodIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -163,59 +163,59 @@ public sealed class ProHomeTravelInfo : IMessage<ProHomeTravelInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProHomeTravelInfo);
+		return Equals(p1 as ProHomeTravelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProHomeTravelInfo _1)
+	public bool Equals(ProHomeTravelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CityId != _1.CityId)
+		if (CityId != p1.CityId)
 		{
 			return false;
 		}
-		if (!CharacterIds_.Equals(_1.CharacterIds_))
+		if (!CharacterIds_.Equals(p1.CharacterIds_))
 		{
 			return false;
 		}
-		if (StartTime != _1.StartTime)
+		if (StartTime != p1.StartTime)
 		{
 			return false;
 		}
-		if (EndTime != _1.EndTime)
+		if (EndTime != p1.EndTime)
 		{
 			return false;
 		}
-		if (!EventIds_.Equals(_1.EventIds_))
+		if (!EventIds_.Equals(p1.EventIds_))
 		{
 			return false;
 		}
-		if (!CompleteAchievementIds_.Equals(_1.CompleteAchievementIds_))
+		if (!CompleteAchievementIds_.Equals(p1.CompleteAchievementIds_))
 		{
 			return false;
 		}
-		if (!EventTextProcesses_.Equals(_1.EventTextProcesses_))
+		if (!EventTextProcesses_.Equals(p1.EventTextProcesses_))
 		{
 			return false;
 		}
-		if (CustomId != _1.CustomId)
+		if (CustomId != p1.CustomId)
 		{
 			return false;
 		}
-		if (!FoodIds_.Equals(_1.FoodIds_))
+		if (!FoodIds_.Equals(p1.FoodIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -257,36 +257,36 @@ public sealed class ProHomeTravelInfo : IMessage<ProHomeTravelInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CityId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CityId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CityId);
 		}
-		CharacterIds_.WriteTo(_1, _repeated_CharacterIds_codec);
+		CharacterIds_.WriteTo(p1, _repeated_CharacterIds_codec);
 		if (StartTime != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt64(StartTime);
+			p1.WriteRawTag(24);
+			p1.WriteInt64(StartTime);
 		}
 		if (EndTime != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(EndTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(EndTime);
 		}
-		EventIds_.WriteTo(_1, _repeated_EventIds_codec);
-		CompleteAchievementIds_.WriteTo(_1, _repeated_CompleteAchievementIds_codec);
-		EventTextProcesses_.WriteTo(_1, _repeated_EventTextProcesses_codec);
+		EventIds_.WriteTo(p1, _repeated_EventIds_codec);
+		CompleteAchievementIds_.WriteTo(p1, _repeated_CompleteAchievementIds_codec);
+		EventTextProcesses_.WriteTo(p1, _repeated_EventTextProcesses_codec);
 		if (CustomId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(CustomId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(CustomId);
 		}
-		FoodIds_.WriteTo(_1, _repeated_FoodIds_codec);
+		FoodIds_.WriteTo(p1, _repeated_FoodIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -323,75 +323,75 @@ public sealed class ProHomeTravelInfo : IMessage<ProHomeTravelInfo>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProHomeTravelInfo _1)
+	public void MergeFrom(ProHomeTravelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CityId != 0)
+			if (p1.CityId != 0)
 			{
-				CityId = _1.CityId;
+				CityId = p1.CityId;
 			}
-			CharacterIds_.Add(_1.CharacterIds_);
-			if (_1.StartTime != 0L)
+			CharacterIds_.Add(p1.CharacterIds_);
+			if (p1.StartTime != 0L)
 			{
-				StartTime = _1.StartTime;
+				StartTime = p1.StartTime;
 			}
-			if (_1.EndTime != 0L)
+			if (p1.EndTime != 0L)
 			{
-				EndTime = _1.EndTime;
+				EndTime = p1.EndTime;
 			}
-			EventIds_.Add(_1.EventIds_);
-			CompleteAchievementIds_.Add(_1.CompleteAchievementIds_);
-			EventTextProcesses_.Add(_1.EventTextProcesses_);
-			if (_1.CustomId != 0)
+			EventIds_.Add(p1.EventIds_);
+			CompleteAchievementIds_.Add(p1.CompleteAchievementIds_);
+			EventTextProcesses_.Add(p1.EventTextProcesses_);
+			if (p1.CustomId != 0)
 			{
-				CustomId = _1.CustomId;
+				CustomId = p1.CustomId;
 			}
-			FoodIds_.Add(_1.FoodIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			FoodIds_.Add(p1.FoodIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CityId = _1.ReadInt32();
+				CityId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				CharacterIds_.AddEntriesFrom(_1, _repeated_CharacterIds_codec);
+				CharacterIds_.AddEntriesFrom(p1, _repeated_CharacterIds_codec);
 				break;
 			case 24u:
-				StartTime = _1.ReadInt64();
+				StartTime = p1.ReadInt64();
 				break;
 			case 32u:
-				EndTime = _1.ReadInt64();
+				EndTime = p1.ReadInt64();
 				break;
 			case 40u:
 			case 42u:
-				EventIds_.AddEntriesFrom(_1, _repeated_EventIds_codec);
+				EventIds_.AddEntriesFrom(p1, _repeated_EventIds_codec);
 				break;
 			case 50u:
-				CompleteAchievementIds_.AddEntriesFrom(_1, _repeated_CompleteAchievementIds_codec);
+				CompleteAchievementIds_.AddEntriesFrom(p1, _repeated_CompleteAchievementIds_codec);
 				break;
 			case 58u:
-				EventTextProcesses_.AddEntriesFrom(_1, _repeated_EventTextProcesses_codec);
+				EventTextProcesses_.AddEntriesFrom(p1, _repeated_EventTextProcesses_codec);
 				break;
 			case 64u:
-				CustomId = _1.ReadInt32();
+				CustomId = p1.ReadInt32();
 				break;
 			case 72u:
 			case 74u:
-				FoodIds_.AddEntriesFrom(_1, _repeated_FoodIds_codec);
+				FoodIds_.AddEntriesFrom(p1, _repeated_FoodIds_codec);
 				break;
 			}
 		}

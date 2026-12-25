@@ -6,58 +6,58 @@ public class Sequence : BehaviorNode
 {
 	public class SequenceTask : CompositeTask
 	{
-		public override void _0024TYc(BehaviorTask _1)
+		public override void _0024OZc(BehaviorTask p1)
 		{
-			base._0024TYc(_1);
+			base._0024OZc(p1);
 		}
 
-		public override void _0024uYc(ISerializableNode _1)
+		public override void _0024pZc(ISerializableNode p1)
 		{
-			base._0024uYc(_1);
+			base._0024pZc(p1);
 		}
 
-		public override void _0024UYc(ISerializableNode _1)
+		public override void _0024PZc(ISerializableNode p1)
 		{
-			base._0024UYc(_1);
+			base._0024PZc(p1);
 		}
 
-		protected override bool _0024YYc(Agent _1)
+		protected override bool _0024TZc(Agent p1)
 		{
 			m_activeChildIndex = 0;
 			return true;
 		}
 
-		protected override void _0024zYc(Agent _1, EBTStatus _1)
+		protected override void _0024uZc(Agent p1, EBTStatus p2)
 		{
-			base._0024zYc(_1, _1);
+			base._0024uZc(p1, p2);
 		}
 
-		protected override EBTStatus _0024yYc(Agent _1, EBTStatus _1)
+		protected override EBTStatus _0024tZc(Agent p1, EBTStatus p2)
 		{
-			return (m_node as Sequence)._0024Ne(_1, _1, ref m_activeChildIndex, m_children);
+			return (m_node as Sequence)._0024Ne(p1, p2, ref m_activeChildIndex, m_children);
 		}
 	}
 
-	protected override void _0024lYc(int _1, string _1, List<property_t> _1)
+	protected override void _0024gZc(int p1, string p2, List<property_t> p3)
 	{
-		base._0024lYc(_1, _1, _1);
+		base._0024gZc(p1, p2, p3);
 	}
 
-	public override bool _0024NYc(Agent _1, BehaviorTask _1)
+	public override bool _0024IZc(Agent p1, BehaviorTask p2)
 	{
-		if (!(_1._0024rD() is Sequence))
+		if (!(p2._0024rD() is Sequence))
 		{
 			return false;
 		}
-		return base._0024NYc(_1, _1);
+		return base._0024IZc(p1, p2);
 	}
 
-	public override bool _0024LYc(Agent _1)
+	public override bool _0024GZc(Agent p1)
 	{
 		bool flag = true;
 		for (int i = 0; i < m_children.Count; i++)
 		{
-			flag = m_children.get_Item(i)._0024LYc(_1);
+			flag = m_children.get_Item(i)._0024GZc(p1);
 			if (!flag)
 			{
 				break;
@@ -66,26 +66,26 @@ public class Sequence : BehaviorNode
 		return flag;
 	}
 
-	public EBTStatus _0024Ne(Agent _1, EBTStatus _1, ref int _1, List<BehaviorTask> _1)
+	public EBTStatus _0024Ne(Agent p1, EBTStatus p2, ref int p3, List<BehaviorTask> p4)
 	{
-		EBTStatus eBTStatus = _1;
+		EBTStatus eBTStatus = p2;
 		while (true)
 		{
 			if (eBTStatus == EBTStatus.BT_RUNNING)
 			{
-				BehaviorTask behaviorTask = _1.get_Item(_1);
-				if (_0024oe(_1))
+				BehaviorTask behaviorTask = p4.get_Item(p3);
+				if (_0024oe(p1))
 				{
 					return EBTStatus.BT_FAILURE;
 				}
-				eBTStatus = behaviorTask._0024KD(_1);
+				eBTStatus = behaviorTask._0024KD(p1);
 			}
 			if (eBTStatus != EBTStatus.BT_SUCCESS)
 			{
 				return eBTStatus;
 			}
-			_1++;
-			if (_1 >= _1.Count)
+			p3++;
+			if (p3 >= p4.Count)
 			{
 				break;
 			}
@@ -94,12 +94,12 @@ public class Sequence : BehaviorNode
 		return EBTStatus.BT_SUCCESS;
 	}
 
-	public bool _0024oe(Agent _1)
+	public bool _0024oe(Agent p1)
 	{
-		return _0024eD(_1);
+		return _0024eD(p1);
 	}
 
-	protected override BehaviorTask _0024MYc()
+	protected override BehaviorTask _0024HZc()
 	{
 		return new SequenceTask();
 	}

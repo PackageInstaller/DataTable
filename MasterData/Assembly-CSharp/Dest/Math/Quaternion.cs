@@ -3,17 +3,17 @@ using System;
 namespace Dest.Math;
 
 [Serializable]
-public struct Quaternion(double _1, double _1, double _1, double _1)
+public struct Quaternion(double p1, double p2, double p3, double p4)
 {
 	public const double kEpsilon = 9.999999974752427E-07;
 
-	private double _x = _1;
+	private double _x = p1;
 
-	private double _y = _1;
+	private double _y = p2;
 
-	private double _z = _1;
+	private double _z = p3;
 
-	private double _w = _1;
+	private double _w = p4;
 
 	private Vector3D? m_eulerAngles = null;
 
@@ -73,11 +73,11 @@ public struct Quaternion(double _1, double _1, double _1, double _1)
 		}
 	}
 
-	public double this[int _1]
+	public double this[int p1]
 	{
 		get
 		{
-			return _1 switch
+			return p1 switch
 			{
 				0 => x, 
 				1 => y, 
@@ -88,7 +88,7 @@ public struct Quaternion(double _1, double _1, double _1, double _1)
 		}
 		set
 		{
-			switch (_1)
+			switch (p1)
 			{
 			case 0:
 				x = value;
@@ -129,159 +129,159 @@ public struct Quaternion(double _1, double _1, double _1, double _1)
 		m_angleAxisAxis = null;
 	}
 
-	public static Quaternion operator *(Quaternion _1, Quaternion _1)
+	public static Quaternion operator *(Quaternion p1, Quaternion p2)
 	{
-		return new Quaternion(_1.w * _1.x + _1.x * _1.w + _1.y * _1.z - _1.z * _1.y, _1.w * _1.y + _1.y * _1.w + _1.z * _1.x - _1.x * _1.z, _1.w * _1.z + _1.z * _1.w + _1.x * _1.y - _1.y * _1.x, _1.w * _1.w - _1.x * _1.x - _1.y * _1.y - _1.z * _1.z);
+		return new Quaternion(p1.w * p2.x + p1.x * p2.w + p1.y * p2.z - p1.z * p2.y, p1.w * p2.y + p1.y * p2.w + p1.z * p2.x - p1.x * p2.z, p1.w * p2.z + p1.z * p2.w + p1.x * p2.y - p1.y * p2.x, p1.w * p2.w - p1.x * p2.x - p1.y * p2.y - p1.z * p2.z);
 	}
 
-	public static Vector3D operator *(Quaternion _1, Vector3D _1)
+	public static Vector3D operator *(Quaternion p1, Vector3D p2)
 	{
-		double num = _1.x * 2.0;
-		double num2 = _1.y * 2.0;
-		double num3 = _1.z * 2.0;
-		double num4 = _1.x * num;
-		double num5 = _1.y * num2;
-		double num6 = _1.z * num3;
-		double num7 = _1.x * num2;
-		double num8 = _1.x * num3;
-		double num9 = _1.y * num3;
-		double num10 = _1.w * num;
-		double num11 = _1.w * num2;
-		double num12 = _1.w * num3;
+		double num = p1.x * 2.0;
+		double num2 = p1.y * 2.0;
+		double num3 = p1.z * 2.0;
+		double num4 = p1.x * num;
+		double num5 = p1.y * num2;
+		double num6 = p1.z * num3;
+		double num7 = p1.x * num2;
+		double num8 = p1.x * num3;
+		double num9 = p1.y * num3;
+		double num10 = p1.w * num;
+		double num11 = p1.w * num2;
+		double num12 = p1.w * num3;
 		return new Vector3D
 		{
-			x = (1.0 - (num5 + num6)) * _1.x + (num7 - num12) * _1.y + (num8 + num11) * _1.z,
-			y = (num7 + num12) * _1.x + (1.0 - (num4 + num6)) * _1.y + (num9 - num10) * _1.z,
-			z = (num8 - num11) * _1.x + (num9 + num10) * _1.y + (1.0 - (num4 + num5)) * _1.z
+			x = (1.0 - (num5 + num6)) * p2.x + (num7 - num12) * p2.y + (num8 + num11) * p2.z,
+			y = (num7 + num12) * p2.x + (1.0 - (num4 + num6)) * p2.y + (num9 - num10) * p2.z,
+			z = (num8 - num11) * p2.x + (num9 + num10) * p2.y + (1.0 - (num4 + num5)) * p2.z
 		};
 	}
 
-	public static bool operator ==(Quaternion _1, Quaternion _1)
+	public static bool operator ==(Quaternion p1, Quaternion p2)
 	{
-		return Dot(_1, _1) > 0.999998986721039;
+		return Dot(p1, p2) > 0.999998986721039;
 	}
 
-	public static bool operator !=(Quaternion _1, Quaternion _1)
+	public static bool operator !=(Quaternion p1, Quaternion p2)
 	{
-		return Dot(_1, _1) <= 0.999998986721039;
+		return Dot(p1, p2) <= 0.999998986721039;
 	}
 
-	public static Quaternion operator +(Quaternion _1, Quaternion _1)
+	public static Quaternion operator +(Quaternion p1, Quaternion p2)
 	{
-		return new Quaternion(_1.x + _1.x, _1.y + _1.y, _1.z + _1.z, _1.w + _1.w);
+		return new Quaternion(p1.x + p2.x, p1.y + p2.y, p1.z + p2.z, p1.w + p2.w);
 	}
 
-	public static Quaternion operator -(Quaternion _1, Quaternion _1)
+	public static Quaternion operator -(Quaternion p1, Quaternion p2)
 	{
-		return new Quaternion(_1.x - _1.x, _1.y - _1.y, _1.z - _1.z, _1.w - _1.w);
+		return new Quaternion(p1.x - p2.x, p1.y - p2.y, p1.z - p2.z, p1.w - p2.w);
 	}
 
-	public static Quaternion operator *(Quaternion _1, double _1)
+	public static Quaternion operator *(Quaternion p1, double p2)
 	{
-		return new Quaternion(_1.x * _1, _1.y * _1, _1.z * _1, _1.w * _1);
+		return new Quaternion(p1.x * p2, p1.y * p2, p1.z * p2, p1.w * p2);
 	}
 
-	public static Quaternion operator /(Quaternion _1, double _1)
+	public static Quaternion operator /(Quaternion p1, double p2)
 	{
-		return new Quaternion(_1.x / _1, _1.y / _1, _1.z / _1, _1.w / _1);
+		return new Quaternion(p1.x / p2, p1.y / p2, p1.z / p2, p1.w / p2);
 	}
 
-	public void Set(double _1, double _1, double _1, double _1)
+	public void Set(double p1, double p2, double p3, double p4)
 	{
-		x = _1;
-		y = _1;
-		z = _1;
-		w = _1;
+		x = p1;
+		y = p2;
+		z = p3;
+		w = p4;
 	}
 
-	public static double Dot(Quaternion _1, Quaternion _1)
+	public static double Dot(Quaternion p1, Quaternion p2)
 	{
-		return _1.x * _1.x + _1.y * _1.y + _1.z * _1.z + _1.w * _1.w;
+		return p1.x * p2.x + p1.y * p2.y + p1.z * p2.z + p1.w * p2.w;
 	}
 
-	public static Quaternion AngleAxis(double _1, Vector3D _1)
+	public static Quaternion AngleAxis(double p1, Vector3D p2)
 	{
-		return INTERNAL_CALL_AngleAxis(_1, ref _1);
+		return INTERNAL_CALL_AngleAxis(p1, ref p2);
 	}
 
-	private static Quaternion INTERNAL_CALL_AngleAxis(double _1, ref Vector3D _1)
+	private static Quaternion INTERNAL_CALL_AngleAxis(double p1, ref Vector3D p2)
 	{
-		_1.Normalize();
-		double num = _1 * 0.017453299835324287 * 0.5;
+		p2.Normalize();
+		double num = p1 * 0.017453299835324287 * 0.5;
 		double num2 = System.Math.Sin(num);
-		return new Quaternion(_1.x * num2, _1.y * num2, _1.z * num2, System.Math.Cos(num));
+		return new Quaternion(p2.x * num2, p2.y * num2, p2.z * num2, System.Math.Cos(num));
 	}
 
-	public void ToAngleAxis(out double _1, out Vector3D _1)
+	public void ToAngleAxis(out double p1, out Vector3D p2)
 	{
 		if (!m_angleAxisAxis.HasValue || !m_angleAxisAngle.HasValue)
 		{
-			Internal_ToAxisAngleRad(this, out _1, out _1);
-			_1 *= 57.295780181884766;
-			m_angleAxisAngle = _1;
-			m_angleAxisAxis = _1;
+			Internal_ToAxisAngleRad(this, out p2, out p1);
+			p1 *= 57.295780181884766;
+			m_angleAxisAngle = p1;
+			m_angleAxisAxis = p2;
 		}
 		else
 		{
-			_1 = m_angleAxisAngle.Value;
-			_1 = m_angleAxisAxis.Value;
+			p1 = m_angleAxisAngle.Value;
+			p2 = m_angleAxisAxis.Value;
 		}
 	}
 
-	public static Quaternion FromToRotation(Vector3D _1, Vector3D _1)
+	public static Quaternion FromToRotation(Vector3D p1, Vector3D p2)
 	{
-		return INTERNAL_CALL_FromToRotation(ref _1, ref _1);
+		return INTERNAL_CALL_FromToRotation(ref p1, ref p2);
 	}
 
-	public static double Length(Quaternion _1)
+	public static double Length(Quaternion p1)
 	{
-		return System.Math.Sqrt(_1.x * _1.x + _1.y * _1.y + _1.z * _1.z + _1.w * _1.w);
+		return System.Math.Sqrt(p1.x * p1.x + p1.y * p1.y + p1.z * p1.z + p1.w * p1.w);
 	}
 
-	public static Quaternion Normalize(Quaternion _1)
+	public static Quaternion Normalize(Quaternion p1)
 	{
-		double num = Length(_1);
+		double num = Length(p1);
 		if (num <= 0.0)
 		{
-			return _1;
+			return p1;
 		}
 		double num2 = 1.0 / num;
-		_1.x *= num2;
-		_1.y *= num2;
-		_1.z *= num2;
-		_1.w *= num2;
-		return _1;
+		p1.x *= num2;
+		p1.y *= num2;
+		p1.z *= num2;
+		p1.w *= num2;
+		return p1;
 	}
 
-	private static Quaternion INTERNAL_CALL_FromToRotation(ref Vector3D _1, ref Vector3D _1)
+	private static Quaternion INTERNAL_CALL_FromToRotation(ref Vector3D p1, ref Vector3D p2)
 	{
-		Vector3D vector3D = Vector3D.Cross(_1, _1);
-		double num = Vector3D.Dot(_1, _1);
-		Quaternion quaternion = new Quaternion(vector3D.x, vector3D.y, vector3D.z, num);
-		quaternion.w += Length(quaternion);
-		return Normalize(quaternion);
+		Vector3D vector3D = Vector3D.Cross(p1, p2);
+		double p3 = Vector3D.Dot(p1, p2);
+		Quaternion p4 = new Quaternion(vector3D.x, vector3D.y, vector3D.z, p3);
+		p4.w += Length(p4);
+		return Normalize(p4);
 	}
 
-	public void SetFromToRotation(Vector3D _1, Vector3D _1)
+	public void SetFromToRotation(Vector3D p1, Vector3D p2)
 	{
-		this = FromToRotation(_1, _1);
+		this = FromToRotation(p1, p2);
 	}
 
-	public static Quaternion LookRotation(Vector3D _1, Vector3D _1)
+	public static Quaternion LookRotation(Vector3D p1, Vector3D p2)
 	{
-		return INTERNAL_CALL_LookRotation(ref _1, ref _1);
+		return INTERNAL_CALL_LookRotation(ref p1, ref p2);
 	}
 
-	public static Quaternion LookRotation(Vector3D _1)
+	public static Quaternion LookRotation(Vector3D p1)
 	{
-		Vector3D _2 = Vector3D.up;
-		return INTERNAL_CALL_LookRotation(ref _1, ref _2);
+		Vector3D p2 = Vector3D.up;
+		return INTERNAL_CALL_LookRotation(ref p1, ref p2);
 	}
 
-	private static Quaternion INTERNAL_CALL_LookRotation(ref Vector3D _1, ref Vector3D _1)
+	private static Quaternion INTERNAL_CALL_LookRotation(ref Vector3D p1, ref Vector3D p2)
 	{
-		Vector3D normalized = _1.normalized;
-		Vector3D normalized2 = Vector3D.Cross(_1, normalized).normalized;
+		Vector3D normalized = p1.normalized;
+		Vector3D normalized2 = Vector3D.Cross(p2, normalized).normalized;
 		Vector3D vector3D = Vector3D.Cross(normalized, normalized2);
 		double num = normalized2.x;
 		double num2 = normalized2.y;
@@ -329,85 +329,85 @@ public struct Quaternion(double _1, double _1, double _1, double _1)
 		return result;
 	}
 
-	public void SetLookRotation(Vector3D _1)
+	public void SetLookRotation(Vector3D p1)
 	{
-		SetLookRotation(_1, Vector3D.up);
+		SetLookRotation(p1, Vector3D.up);
 	}
 
-	public void SetLookRotation(Vector3D _1, Vector3D _1)
+	public void SetLookRotation(Vector3D p1, Vector3D p2)
 	{
-		this = LookRotation(_1, _1);
+		this = LookRotation(p1, p2);
 	}
 
-	public static Quaternion Slerp(Quaternion _1, Quaternion _1, double _1)
+	public static Quaternion Slerp(Quaternion p1, Quaternion p2, double p3)
 	{
-		if (_1 < 0.0)
+		if (p3 < 0.0)
 		{
-			_1 = 0.0;
+			p3 = 0.0;
 		}
-		else if (_1 > 1.0)
+		else if (p3 > 1.0)
 		{
-			_1 = 1.0;
+			p3 = 1.0;
 		}
-		return SlerpUnclamped(_1, _1, _1);
+		return SlerpUnclamped(p1, p2, p3);
 	}
 
-	public static Quaternion Lerp(Quaternion _1, Quaternion _1, double _1)
+	public static Quaternion Lerp(Quaternion p1, Quaternion p2, double p3)
 	{
-		if (_1 < 0.0)
+		if (p3 < 0.0)
 		{
-			_1 = 0.0;
+			p3 = 0.0;
 		}
-		else if (_1 > 1.0)
+		else if (p3 > 1.0)
 		{
-			_1 = 1.0;
+			p3 = 1.0;
 		}
-		if (Dot(_1, _1) < 0.0)
+		if (Dot(p1, p2) < 0.0)
 		{
-			return Normalize(_1 - (_1 + _1) * _1);
+			return Normalize(p1 - (p2 + p1) * p3);
 		}
-		return Normalize(_1 + (_1 - _1) * _1);
+		return Normalize(p1 + (p2 - p1) * p3);
 	}
 
-	public static Quaternion RotateTowards(Quaternion _1, Quaternion _1, double _1)
+	public static Quaternion RotateTowards(Quaternion p1, Quaternion p2, double p3)
 	{
-		double num = Angle(_1, _1);
+		double num = Angle(p1, p2);
 		if (num == 0.0)
 		{
-			return _1;
+			return p2;
 		}
-		double num2 = System.Math.Min(1.0, _1 / num);
-		return SlerpUnclamped(_1, _1, num2);
+		double p4 = System.Math.Min(1.0, p3 / num);
+		return SlerpUnclamped(p1, p2, p4);
 	}
 
-	public static Quaternion SlerpUnclamped(Quaternion _1, Quaternion _1, double _1)
+	public static Quaternion SlerpUnclamped(Quaternion p1, Quaternion p2, double p3)
 	{
-		double num = Dot(_1, _1);
+		double num = Dot(p1, p2);
 		Quaternion quaternion;
 		if (num < 0.0)
 		{
 			num = 0.0 - num;
-			quaternion = new Quaternion(0.0 - _1.x, 0.0 - _1.y, 0.0 - _1.z, 0.0 - _1.w);
+			quaternion = new Quaternion(0.0 - p2.x, 0.0 - p2.y, 0.0 - p2.z, 0.0 - p2.w);
 		}
 		else
 		{
-			quaternion = _1;
+			quaternion = p2;
 		}
 		if (System.Math.Abs(num) < 0.9990000128746033)
 		{
 			double num2 = System.Math.Sqrt(1.0 - num * num);
 			double num3 = System.Math.Atan2(num2, num);
 			double num4 = 1.0 / num2;
-			double num5 = System.Math.Sin((1.0 - _1) * num3) * num4;
-			double num6 = System.Math.Sin(_1 * num3) * num4;
-			return _1 * num5 + quaternion * num6;
+			double num5 = System.Math.Sin((1.0 - p3) * num3) * num4;
+			double num6 = System.Math.Sin(p3 * num3) * num4;
+			return p1 * num5 + quaternion * num6;
 		}
-		return Normalize(_1 * (1.0 - _1) + quaternion * _1);
+		return Normalize(p1 * (1.0 - p3) + quaternion * p3);
 	}
 
-	public static Quaternion Inverse(Quaternion _1)
+	public static Quaternion Inverse(Quaternion p1)
 	{
-		return new Quaternion(0.0 - _1.x, 0.0 - _1.y, 0.0 - _1.z, _1.w);
+		return new Quaternion(0.0 - p1.x, 0.0 - p1.y, 0.0 - p1.z, p1.w);
 	}
 
 	public override string ToString()
@@ -416,82 +416,82 @@ public struct Quaternion(double _1, double _1, double _1, double _1)
 		return ToString(text);
 	}
 
-	public string ToString(string _1)
+	public string ToString(string p1)
 	{
 		object[] array = new object[4];
 		int num = 0;
-		string text = x.ToString(_1);
+		string text = x.ToString(p1);
 		array[num] = text;
 		int num2 = 1;
-		string text2 = y.ToString(_1);
+		string text2 = y.ToString(p1);
 		array[num2] = text2;
 		int num3 = 2;
-		string text3 = z.ToString(_1);
+		string text3 = z.ToString(p1);
 		array[num3] = text3;
 		int num4 = 3;
-		string text4 = w.ToString(_1);
+		string text4 = w.ToString(p1);
 		array[num4] = text4;
 		return string.Format("({0}, {1}, {2}, {3})", array);
 	}
 
-	public static double Angle(Quaternion _1, Quaternion _1)
+	public static double Angle(Quaternion p1, Quaternion p2)
 	{
-		return System.Math.Acos(System.Math.Min(System.Math.Abs(Dot(_1, _1)), 1.0)) * 2.0 * 57.2957801818848;
+		return System.Math.Acos(System.Math.Min(System.Math.Abs(Dot(p1, p2)), 1.0)) * 2.0 * 57.2957801818848;
 	}
 
-	public static Quaternion Euler(double _1, double _1, double _1)
+	public static Quaternion Euler(double p1, double p2, double p3)
 	{
-		return Internal_FromEulerRad(new Vector3D(_1, _1, _1) * (System.Math.PI / 180.0));
+		return Internal_FromEulerRad(new Vector3D(p1, p2, p3) * (System.Math.PI / 180.0));
 	}
 
-	public static Quaternion Euler(Vector3D _1)
+	public static Quaternion Euler(Vector3D p1)
 	{
-		return Internal_FromEulerRad(_1 * (System.Math.PI / 180.0));
+		return Internal_FromEulerRad(p1 * (System.Math.PI / 180.0));
 	}
 
-	private static Vector3D ThreeAxisRot(double _1, double _1, double _1, double _1, double _1)
+	private static Vector3D ThreeAxisRot(double p1, double p2, double p3, double p4, double p5)
 	{
-		_1 = System.Math.Min(1.0, _1);
-		_1 = System.Math.Max(-1.0, _1);
-		return new Vector3D(System.Math.Asin(_1), System.Math.Atan2(_1, _1), System.Math.Atan2(_1, _1));
+		p3 = System.Math.Min(1.0, p3);
+		p3 = System.Math.Max(-1.0, p3);
+		return new Vector3D(System.Math.Asin(p3), System.Math.Atan2(p1, p2), System.Math.Atan2(p4, p5));
 	}
 
-	private static Vector3D Internal_ToEulerRad(Quaternion _1)
+	private static Vector3D Internal_ToEulerRad(Quaternion p1)
 	{
-		Quaternion quaternion = Normalize(_1);
+		Quaternion quaternion = Normalize(p1);
 		return ThreeAxisRot(2.0 * (quaternion.x * quaternion.z + quaternion.w * quaternion.y), quaternion.w * quaternion.w - quaternion.x * quaternion.x - quaternion.y * quaternion.y + quaternion.z * quaternion.z, -2.0 * (quaternion.y * quaternion.z - quaternion.w * quaternion.x), 2.0 * (quaternion.x * quaternion.y + quaternion.w * quaternion.z), quaternion.w * quaternion.w - quaternion.x * quaternion.x + quaternion.y * quaternion.y - quaternion.z * quaternion.z);
 	}
 
-	private static Quaternion AngleAxis(double _1, double _1, double _1, double _1)
+	private static Quaternion AngleAxis(double p1, double p2, double p3, double p4)
 	{
-		double num = _1 * 0.5;
+		double num = p1 * 0.5;
 		double num2 = System.Math.Sin(num);
-		return new Quaternion(_1 * num2, _1 * num2, _1 * num2, System.Math.Cos(num));
+		return new Quaternion(p2 * num2, p3 * num2, p4 * num2, System.Math.Cos(num));
 	}
 
-	private static Quaternion Internal_FromEulerRad(Vector3D _1)
+	private static Quaternion Internal_FromEulerRad(Vector3D p1)
 	{
-		return AngleAxis(_1.y, 0.0, 1.0, 0.0) * AngleAxis(_1.x, 1.0, 0.0, 0.0) * AngleAxis(_1.z, 0.0, 0.0, 1.0);
+		return AngleAxis(p1.y, 0.0, 1.0, 0.0) * AngleAxis(p1.x, 1.0, 0.0, 0.0) * AngleAxis(p1.z, 0.0, 0.0, 1.0);
 	}
 
-	private static void Internal_ToAxisAngleRad(Quaternion _1, out Vector3D _1, out double _1)
+	private static void Internal_ToAxisAngleRad(Quaternion p1, out Vector3D p2, out double p3)
 	{
-		double num = System.Math.Acos(_1.w);
-		_1 = default;
+		double num = System.Math.Acos(p1.w);
+		p2 = default;
 		if (num > 0.0)
 		{
 			double num2 = System.Math.Sin(num);
-			_1 = num * 2.0;
-			_1.x /= num2;
-			_1.y /= num2;
-			_1.z /= num2;
+			p3 = num * 2.0;
+			p2.x = p1.x / num2;
+			p2.y = p1.y / num2;
+			p2.z = p1.z / num2;
 		}
 		else
 		{
-			_1 = 0.0;
-			_1.x = 1.0;
-			_1.y = 0.0;
-			_1.z = 0.0;
+			p3 = 0.0;
+			p2.x = 1.0;
+			p2.y = 0.0;
+			p2.z = 0.0;
 		}
 	}
 
@@ -500,9 +500,9 @@ public struct Quaternion(double _1, double _1, double _1, double _1)
 		return x.GetHashCode() ^ (y.GetHashCode() << 2) ^ (z.GetHashCode() >> 2) ^ (w.GetHashCode() >> 1);
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is Quaternion quaternion))
+		if (!(p1 is Quaternion quaternion))
 		{
 			return false;
 		}

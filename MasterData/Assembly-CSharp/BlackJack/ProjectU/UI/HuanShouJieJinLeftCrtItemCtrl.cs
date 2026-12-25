@@ -49,20 +49,20 @@ public class HuanShouJieJinLeftCrtItemCtrl : UIControllerBase
 
 	public event Action<HuanShouCrystalItemUIController> EventOnClick;
 
-	public void ShowItem(SBSectHuanShouCrystalInstance _1)
+	public void ShowItem(SBSectHuanShouCrystalInstance p1)
 	{
-		m_huanShouCryStalInfo = _1;
+		m_huanShouCryStalInfo = p1;
 		ShowInternal();
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectImage1.SetActiveSafely(_1);
+		m_selectImage1.SetActiveSafely(p1);
 	}
 
-	public void SetNewImage(bool _1)
+	public void SetNewImage(bool p1)
 	{
-		m_newImage.SetActiveSafely(_1);
+		m_newImage.SetActiveSafely(p1);
 	}
 
 	public void Init()
@@ -74,24 +74,24 @@ public class HuanShouJieJinLeftCrtItemCtrl : UIControllerBase
 		}
 	}
 
-	public void RegisterItemClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemClickEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemClick = _1;
+		m_scrollItemCtrl.EventOnUIItemClick = p1;
 	}
 
-	public void RegisterItemNeedFillEvent(Action<UIControllerBase> _1)
+	public void RegisterItemNeedFillEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemNeedFill = _1;
+		m_scrollItemCtrl.EventOnUIItemNeedFill = p1;
 	}
 
-	public void RegisterItemLongClickEvent(Action<UIControllerBase> _1)
+	public void RegisterItemLongClickEvent(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemLongClick = _1;
+		m_scrollItemCtrl.EventOnUIItemLongClick = p1;
 	}
 
-	public void RegisterItemLongClickStart(Action<UIControllerBase> _1)
+	public void RegisterItemLongClickStart(Action<UIControllerBase> p1)
 	{
-		m_scrollItemCtrl.EventOnUIItemLongStartClick = _1;
+		m_scrollItemCtrl.EventOnUIItemLongStartClick = p1;
 		m_scrollItemCtrl.EnableLongClick();
 	}
 
@@ -102,19 +102,19 @@ public class HuanShouJieJinLeftCrtItemCtrl : UIControllerBase
 
 	private void ShowInternal()
 	{
-		SetSelect(_1: false);
-		SetNewImage(_1: false);
+		SetSelect(p1: false);
+		SetNewImage(p1: false);
 		if (m_huanShouCryStalInfo == null)
 		{
 			m_ctrl.SetToUIStateExtra("Inactivate");
 			return;
 		}
 		m_ctrl.SetToUIStateExtra("Activate");
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_huanShouCryStalInfo._0024fme());
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(m_huanShouCryStalInfo._0024une());
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		m_levelText.text = m_huanShouCryStalInfo._0024Gme().ToString();
-		m_resetting.SetActiveSafely(m_huanShouCryStalInfo._0024jme());
-		switch (m_huanShouCryStalInfo._0024hme())
+		m_levelText.text = m_huanShouCryStalInfo._0024Vne().ToString();
+		m_resetting.SetActiveSafely(m_huanShouCryStalInfo._0024yne());
+		switch (m_huanShouCryStalInfo._0024wne())
 		{
 		case 0:
 			m_orderGroup.SetToUIStateExtra("1");

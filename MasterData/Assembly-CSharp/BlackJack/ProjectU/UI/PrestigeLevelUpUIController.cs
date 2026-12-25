@@ -34,22 +34,22 @@ public class PrestigeLevelUpUIController : UIControllerBase
 		m_btn.onClick.AddListener(OnBtnClicked);
 	}
 
-	public void UpdateView(ConfigDataDistrictInfo _1, PrestigeLevel _1, PrestigeLevel _1)
+	public void UpdateView(ConfigDataDistrictInfo p1, PrestigeLevel p2, PrestigeLevel p3)
 	{
-		m_nameText.text = _1.Name;
-		m_preNameText.text = GetPrestigeName(_1);
-		m_postNameText.text = GetPrestigeName(_1);
-		m_mainStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_nameText.text = p1.Name;
+		m_preNameText.text = GetPrestigeName(p2);
+		m_postNameText.text = GetPrestigeName(p3);
+		m_mainStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
 			m_canClick = true;
 		});
 	}
 
-	private string GetPrestigeName(PrestigeLevel _1)
+	private string GetPrestigeName(PrestigeLevel p1)
 	{
 		foreach (KeyValuePair<int, ConfigDataPrestigeLevelInfo> item in ConfigDataLoader.Instance.GetAllConfigDataPrestigeLevelInfo())
 		{
-			if (item.Value.PrestigeLevel == _1)
+			if (item.Value.PrestigeLevel == p1)
 			{
 				return item.Value.Name;
 			}
@@ -64,7 +64,7 @@ public class PrestigeLevelUpUIController : UIControllerBase
 			return;
 		}
 		m_canClick = false;
-		m_mainStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_mainStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 			if (actionOnCloseEnd != null)
 			{

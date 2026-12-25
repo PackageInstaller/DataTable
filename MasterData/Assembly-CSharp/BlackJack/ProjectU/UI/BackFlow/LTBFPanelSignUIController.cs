@@ -45,38 +45,38 @@ public class LTBFPanelSignUIController : LTBFPanelBaseUIController
 		}
 	}
 
-	private void OnItemClick(ConfigDataBackFlowActivity _1, ActivityParam _1)
+	private void OnItemClick(ConfigDataBackFlowActivity p1, ActivityParam p2)
 	{
 		if (ActionOnDailySignClick != null)
 		{
-			ActionOnDailySignClick(_1, _1);
+			ActionOnDailySignClick(p1, p2);
 		}
 	}
 
-	public static void UpdateRedPoint(ConfigDataBackFlowActivity _1, bool _1 = false)
+	public static void UpdateRedPoint(ConfigDataBackFlowActivity p1, bool p2 = false)
 	{
-		string text = Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, _1.ID);
-		Singleton<RedPointSystem>.Instance._0024ppb(text, 0);
-		foreach (ActivityParam operationalActivityParm in _1.OperationalActivityParms)
+		string p3 = Singleton<RedPointSystem>.Instance._0024ZPb(RedPointSystem.E_UIList.E_MAIN_LONGTIMEBACKFLOWACTIVITY_SUBACTIVITY, p1.ID);
+		Singleton<RedPointSystem>.Instance._0024WPb(p3, 0);
+		foreach (ActivityParam operationalActivityParm in p1.OperationalActivityParms)
 		{
-			if (OperateBackFlowUtil.CanSignGetReward(_1, operationalActivityParm))
+			if (OperateBackFlowUtil.CanSignGetReward(p1, operationalActivityParm))
 			{
-				Singleton<RedPointSystem>.Instance._0024ppb(text, 1);
+				Singleton<RedPointSystem>.Instance._0024WPb(p3, 1);
 				break;
 			}
 		}
 	}
 
-	public override void UpdatePanel(ConfigDataBackFlowActivity _1, bool _1)
+	public override void UpdatePanel(ConfigDataBackFlowActivity p1, bool p2)
 	{
-		UpdateRedPoint(_1);
-		base.UpdatePanel(_1, _1);
+		UpdateRedPoint(p1);
+		base.UpdatePanel(p1, p2);
 		m_monthCardStateCtrl.SetToUIStateExtra(OperateBackFlowUtil.IsSignMonthCardValid() ? "Got" : "Normal");
 		for (int i = 0; i < m_dayCtrls.Count; i++)
 		{
-			ActivityParam activityParam = _1.OperationalActivityParms.get_Item(i);
-			List<BagItem> rewardItems = OperateBackFlowUtil.GetRewardItems(_1, activityParam);
-			m_dayCtrls.get_Item(i).SetItemInfo(rewardItems.get_Item(0), _1, activityParam);
+			ActivityParam activityParam = p1.OperationalActivityParms.get_Item(i);
+			List<BagItem> rewardItems = OperateBackFlowUtil.GetRewardItems(p1, activityParam);
+			m_dayCtrls.get_Item(i).SetItemInfo(rewardItems.get_Item(0), p1, activityParam);
 		}
 	}
 }

@@ -2,13 +2,13 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompHomeTravelBase : IGamePlayerHomeTravelBase
 {
-	void _0024Rge(int _1, int _1);
+	void _0024cHe(int p1, int p2);
 
-	void _0024sge(int _1, int _1);
+	void _0024CHe(int p1, int p2);
 
-	void _0024Sge(int _1, int _1);
+	void _0024dHe(int p1, int p2);
 
-	void _0024tge(int _1, int _1);
+	void _0024DHe(int p1, int p2);
 
-	void _0024Tge(int _1, int _1);
+	void _0024eHe(int p1, int p2);
 }

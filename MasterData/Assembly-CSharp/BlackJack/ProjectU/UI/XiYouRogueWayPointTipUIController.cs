@@ -54,36 +54,36 @@ public class XiYouRogueWayPointTipUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_rewardItems.Clear();
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_rewardRoot.transform);
-		PrefabControllerCreater.CreateAllControllers(gameObject);
-		gameObject.SetActiveSafely(_1: false);
+		GameObject p = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_bagItemResPath), m_rewardRoot.transform);
+		PrefabControllerCreater.CreateAllControllers(p);
+		p.SetActiveSafely(p2: false);
 		foreach (GameObject child in m_rewardDummyRoot.GetChildren())
 		{
 			if (child.transform.name.Contains("Dummy"))
 			{
-				CommonItemIconUIController commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(gameObject, child.transform));
+				CommonItemIconUIController commonItemIconUIController = GameObjectUtility.AddControllerToGameObject<CommonItemIconUIController>(GameObjectInstanteUtil.Instantiate(p, child.transform));
 				commonItemIconUIController.RegisterDefaultItemClick();
-				commonItemIconUIController.SetActiveSafely(_1: false);
+				commonItemIconUIController.SetActiveSafely(p2: false);
 				m_rewardItems.Add(commonItemIconUIController);
 			}
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
-		ConfigDataXiyouWayPointGroupInfo configDataXiyouWayPointGroupInfo = ConfigDataLoader.Instance.GetConfigDataXiyouWayPointGroupInfo(_1);
+		ConfigDataXiyouWayPointGroupInfo configDataXiyouWayPointGroupInfo = ConfigDataLoader.Instance.GetConfigDataXiyouWayPointGroupInfo(p1);
 		ConfigDataXiyouWayPointTypeInfo configDataXiyouWayPointTypeInfo = ConfigDataLoader.Instance.GetConfigDataXiyouWayPointTypeInfo((int)configDataXiyouWayPointGroupInfo.Type);
 		m_image.sprite = AssetUtility.GetSprite(configDataXiyouWayPointTypeInfo.Icon);
 		m_nameText.text = configDataXiyouWayPointTypeInfo.Name;
 		m_descText.text = configDataXiyouWayPointTypeInfo.Desc;
 		m_scrollView.ScrollToTop();
-		m_rewardRoot.SetActiveSafely(_1: false);
-		m_rewardTip.SetActiveSafely(_1: false);
+		m_rewardRoot.SetActiveSafely(p2: false);
+		m_rewardTip.SetActiveSafely(p2: false);
 		List<ItemInfo> list = new List<ItemInfo>();
 		foreach (int rewardDroupGroup in configDataXiyouWayPointGroupInfo.RewardDroupGroupList)
 		{
@@ -95,25 +95,25 @@ public class XiYouRogueWayPointTipUIController : UIControllerBase
 			{
 				if (i < list.Count)
 				{
-					m_rewardItems.get_Item(i).SetItemInfo(list.get_Item(i), _1: false);
-					m_rewardItems.get_Item(i).SetActiveSafely(_1: true);
+					m_rewardItems.get_Item(i).SetItemInfo(list.get_Item(i), p2: false);
+					m_rewardItems.get_Item(i).SetActiveSafely(p2: true);
 				}
 				else
 				{
-					m_rewardItems.get_Item(i).SetActiveSafely(_1: false);
+					m_rewardItems.get_Item(i).SetActiveSafely(p2: false);
 				}
 			}
-			m_rewardRoot.SetActiveSafely(_1: true);
+			m_rewardRoot.SetActiveSafely(p2: true);
 		}
 		else if (configDataXiyouWayPointGroupInfo.Type == XiyouWayPointType.XiyouWayPointType_Chest)
 		{
-			m_rewardTip.SetActiveSafely(_1: true);
+			m_rewardTip.SetActiveSafely(p2: true);
 		}
 	}
 
-	public void UpdatePos(GameObject _1)
+	public void UpdatePos(GameObject p1)
 	{
-		Vector3 position = _1.transform.position;
+		Vector3 position = p1.transform.position;
 		m_itemRoot.gameObject.transform.position = position;
 		RectTransform rectTransform = gameObject.transform as RectTransform;
 		RectTransform rectTransform2 = m_itemRoot.gameObject.transform as RectTransform;

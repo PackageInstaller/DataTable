@@ -16,7 +16,7 @@ public class GuildBattleMainGuildInsUIController : MonoBehaviour
 			ulong num = 0uL;
 			if (isMy)
 			{
-				return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024mxd()._0024EcC().GuildId;
+				return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024oyd()._0024ZCC().GuildId;
 			}
 			return GuildBattleMainUIUtil.GetOtherGuildSummaryByIdx(otherGuildIdx)?.GuildInfo.GuildId ?? 0;
 		}
@@ -33,7 +33,7 @@ public class GuildBattleMainGuildInsUIController : MonoBehaviour
 		{
 			m_instructionCtrl = transform.GetComponent<CommonUIStateController>();
 		}
-		transform.SetActiveSafely(_1: false);
+		transform.SetActiveSafely(p2: false);
 	}
 
 	public void UpdateInstruction()

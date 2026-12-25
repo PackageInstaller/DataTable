@@ -25,11 +25,11 @@ public class FaBaoFuMoPropertyItemUIController : UIControllerBase
 	{
 	}
 
-	public void Refresh(ConfigDataActorBufInfo _1)
+	public void Refresh(ConfigDataActorBufInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_descTxt.text = ConfigDataUtils._0024MGb(_1.BuffDescStrKey);
+			m_descTxt.text = ConfigDataUtils._0024Shb(p1.BuffDescStrKey);
 		}
 		else
 		{
@@ -37,8 +37,8 @@ public class FaBaoFuMoPropertyItemUIController : UIControllerBase
 		}
 	}
 
-	public void Refresh(string _1)
+	public void Refresh(string p1)
 	{
-		m_descTxt.text = _1;
+		m_descTxt.text = p1;
 	}
 }

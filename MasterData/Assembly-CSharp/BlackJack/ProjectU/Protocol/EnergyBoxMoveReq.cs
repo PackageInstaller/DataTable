@@ -44,11 +44,11 @@ public sealed class EnergyBoxMoveReq : IMessage<EnergyBoxMoveReq>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public EnergyBoxMoveReq(EnergyBoxMoveReq _1)
+	public EnergyBoxMoveReq(EnergyBoxMoveReq p1)
 		: this()
 	{
-		Energy_ = _1.Energy_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Energy_ = p1.Energy_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class EnergyBoxMoveReq : IMessage<EnergyBoxMoveReq>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as EnergyBoxMoveReq);
+		return Equals(p1 as EnergyBoxMoveReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(EnergyBoxMoveReq _1)
+	public bool Equals(EnergyBoxMoveReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Energy != _1.Energy)
+		if (Energy != p1.Energy)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class EnergyBoxMoveReq : IMessage<EnergyBoxMoveReq>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Energy != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Energy);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Energy);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class EnergyBoxMoveReq : IMessage<EnergyBoxMoveReq>, IMessage, IEq
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(EnergyBoxMoveReq _1)
+	public void MergeFrom(EnergyBoxMoveReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Energy != 0)
+			if (p1.Energy != 0)
 			{
-				Energy = _1.Energy;
+				Energy = p1.Energy;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 16)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				Energy = _1.ReadInt32();
+				Energy = p1.ReadInt32();
 			}
 		}
 	}

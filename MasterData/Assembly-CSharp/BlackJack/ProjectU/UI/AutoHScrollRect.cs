@@ -44,10 +44,10 @@ public class AutoHScrollRect : LoopHorizontalScrollRectV1
 
 	public event Action EventOnEndDrag;
 
-	public override void OnBeginDrag(PointerEventData _1)
+	public override void OnBeginDrag(PointerEventData p1)
 	{
-		base.OnBeginDrag(_1);
-		m_startDragPos = _1.position;
+		base.OnBeginDrag(p1);
+		m_startDragPos = p1.position;
 		m_dragDir = EDragDir.None;
 		if (EventOnBeginDrag != null)
 		{
@@ -55,10 +55,10 @@ public class AutoHScrollRect : LoopHorizontalScrollRectV1
 		}
 	}
 
-	public override void OnEndDrag(PointerEventData _1)
+	public override void OnEndDrag(PointerEventData p1)
 	{
-		base.OnEndDrag(_1);
-		m_endDragPos = _1.position;
+		base.OnEndDrag(p1);
+		m_endDragPos = p1.position;
 		UpdateHDragDir();
 		if (EventOnEndDrag != null)
 		{

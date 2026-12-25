@@ -8,10 +8,10 @@ public class ActivityVoteNetTask : NetWorkTaskBase<ActivityVoteNetTask>
 
 	private Dictionary<int, int> m_itemInfos;
 
-	public ActivityVoteNetTask(int _1, Dictionary<int, int> _1)
+	public ActivityVoteNetTask(int p1, Dictionary<int, int> p2)
 	{
-		m_id = _1;
-		m_itemInfos = _1;
+		m_id = p1;
+		m_itemInfos = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,9 +31,9 @@ public class ActivityVoteNetTask : NetWorkTaskBase<ActivityVoteNetTask>
 		m_playerContext.EventOnVoteDoOnceAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

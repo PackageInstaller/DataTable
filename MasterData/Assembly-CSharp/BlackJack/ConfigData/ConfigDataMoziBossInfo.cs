@@ -234,22 +234,22 @@ public sealed class ConfigDataMoziBossInfo : IMessage<ConfigDataMoziBossInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataMoziBossInfo(ConfigDataMoziBossInfo _1)
+	public ConfigDataMoziBossInfo(ConfigDataMoziBossInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ContentId_ = _1.ContentId_;
-		Core_ = _1.Core_;
-		Unit1_ = _1.Unit1_;
-		Unit2_ = _1.Unit2_;
-		Unit3_ = _1.Unit3_;
-		BattleSceneId_ = _1.BattleSceneId_;
-		ScoreGroupID_ = _1.ScoreGroupID_;
-		EnergySuccess_ = _1.EnergySuccess_;
-		CharExp_ = _1.CharExp_;
-		PlayerExp_ = _1.PlayerExp_;
-		DropId_ = _1.DropId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ContentId_ = p1.ContentId_;
+		Core_ = p1.Core_;
+		Unit1_ = p1.Unit1_;
+		Unit2_ = p1.Unit2_;
+		Unit3_ = p1.Unit3_;
+		BattleSceneId_ = p1.BattleSceneId_;
+		ScoreGroupID_ = p1.ScoreGroupID_;
+		EnergySuccess_ = p1.EnergySuccess_;
+		CharExp_ = p1.CharExp_;
+		PlayerExp_ = p1.PlayerExp_;
+		DropId_ = p1.DropId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,71 +259,71 @@ public sealed class ConfigDataMoziBossInfo : IMessage<ConfigDataMoziBossInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataMoziBossInfo);
+		return Equals(p1 as ConfigDataMoziBossInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataMoziBossInfo _1)
+	public bool Equals(ConfigDataMoziBossInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ContentId != _1.ContentId)
+		if (ContentId != p1.ContentId)
 		{
 			return false;
 		}
-		if (Core != _1.Core)
+		if (Core != p1.Core)
 		{
 			return false;
 		}
-		if (Unit1 != _1.Unit1)
+		if (Unit1 != p1.Unit1)
 		{
 			return false;
 		}
-		if (Unit2 != _1.Unit2)
+		if (Unit2 != p1.Unit2)
 		{
 			return false;
 		}
-		if (Unit3 != _1.Unit3)
+		if (Unit3 != p1.Unit3)
 		{
 			return false;
 		}
-		if (BattleSceneId != _1.BattleSceneId)
+		if (BattleSceneId != p1.BattleSceneId)
 		{
 			return false;
 		}
-		if (ScoreGroupID != _1.ScoreGroupID)
+		if (ScoreGroupID != p1.ScoreGroupID)
 		{
 			return false;
 		}
-		if (EnergySuccess != _1.EnergySuccess)
+		if (EnergySuccess != p1.EnergySuccess)
 		{
 			return false;
 		}
-		if (CharExp != _1.CharExp)
+		if (CharExp != p1.CharExp)
 		{
 			return false;
 		}
-		if (PlayerExp != _1.PlayerExp)
+		if (PlayerExp != p1.PlayerExp)
 		{
 			return false;
 		}
-		if (DropId != _1.DropId)
+		if (DropId != p1.DropId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -392,71 +392,71 @@ public sealed class ConfigDataMoziBossInfo : IMessage<ConfigDataMoziBossInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ContentId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ContentId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ContentId);
 		}
 		if (Core != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Core);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Core);
 		}
 		if (Unit1 != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Unit1);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Unit1);
 		}
 		if (Unit2 != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Unit2);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Unit2);
 		}
 		if (Unit3 != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(Unit3);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(Unit3);
 		}
 		if (BattleSceneId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BattleSceneId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BattleSceneId);
 		}
 		if (ScoreGroupID != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(ScoreGroupID);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(ScoreGroupID);
 		}
 		if (EnergySuccess != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(EnergySuccess);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(EnergySuccess);
 		}
 		if (CharExp != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(CharExp);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(CharExp);
 		}
 		if (PlayerExp != 0)
 		{
-			_1.WriteRawTag(96);
-			_1.WriteInt32(PlayerExp);
+			p1.WriteRawTag(96);
+			p1.WriteInt32(PlayerExp);
 		}
 		if (DropId != 0)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteInt32(DropId);
+			p1.WriteRawTag(104);
+			p1.WriteInt32(DropId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -520,108 +520,108 @@ public sealed class ConfigDataMoziBossInfo : IMessage<ConfigDataMoziBossInfo>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataMoziBossInfo _1)
+	public void MergeFrom(ConfigDataMoziBossInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ContentId != 0)
+			if (p1.ContentId != 0)
 			{
-				ContentId = _1.ContentId;
+				ContentId = p1.ContentId;
 			}
-			if (_1.Core != 0)
+			if (p1.Core != 0)
 			{
-				Core = _1.Core;
+				Core = p1.Core;
 			}
-			if (_1.Unit1 != 0)
+			if (p1.Unit1 != 0)
 			{
-				Unit1 = _1.Unit1;
+				Unit1 = p1.Unit1;
 			}
-			if (_1.Unit2 != 0)
+			if (p1.Unit2 != 0)
 			{
-				Unit2 = _1.Unit2;
+				Unit2 = p1.Unit2;
 			}
-			if (_1.Unit3 != 0)
+			if (p1.Unit3 != 0)
 			{
-				Unit3 = _1.Unit3;
+				Unit3 = p1.Unit3;
 			}
-			if (_1.BattleSceneId != 0)
+			if (p1.BattleSceneId != 0)
 			{
-				BattleSceneId = _1.BattleSceneId;
+				BattleSceneId = p1.BattleSceneId;
 			}
-			if (_1.ScoreGroupID != 0)
+			if (p1.ScoreGroupID != 0)
 			{
-				ScoreGroupID = _1.ScoreGroupID;
+				ScoreGroupID = p1.ScoreGroupID;
 			}
-			if (_1.EnergySuccess != 0)
+			if (p1.EnergySuccess != 0)
 			{
-				EnergySuccess = _1.EnergySuccess;
+				EnergySuccess = p1.EnergySuccess;
 			}
-			if (_1.CharExp != 0)
+			if (p1.CharExp != 0)
 			{
-				CharExp = _1.CharExp;
+				CharExp = p1.CharExp;
 			}
-			if (_1.PlayerExp != 0)
+			if (p1.PlayerExp != 0)
 			{
-				PlayerExp = _1.PlayerExp;
+				PlayerExp = p1.PlayerExp;
 			}
-			if (_1.DropId != 0)
+			if (p1.DropId != 0)
 			{
-				DropId = _1.DropId;
+				DropId = p1.DropId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ContentId = _1.ReadInt32();
+				ContentId = p1.ReadInt32();
 				break;
 			case 32u:
-				Core = _1.ReadInt32();
+				Core = p1.ReadInt32();
 				break;
 			case 40u:
-				Unit1 = _1.ReadInt32();
+				Unit1 = p1.ReadInt32();
 				break;
 			case 48u:
-				Unit2 = _1.ReadInt32();
+				Unit2 = p1.ReadInt32();
 				break;
 			case 56u:
-				Unit3 = _1.ReadInt32();
+				Unit3 = p1.ReadInt32();
 				break;
 			case 64u:
-				BattleSceneId = _1.ReadInt32();
+				BattleSceneId = p1.ReadInt32();
 				break;
 			case 72u:
-				ScoreGroupID = _1.ReadInt32();
+				ScoreGroupID = p1.ReadInt32();
 				break;
 			case 80u:
-				EnergySuccess = _1.ReadInt32();
+				EnergySuccess = p1.ReadInt32();
 				break;
 			case 88u:
-				CharExp = _1.ReadInt32();
+				CharExp = p1.ReadInt32();
 				break;
 			case 96u:
-				PlayerExp = _1.ReadInt32();
+				PlayerExp = p1.ReadInt32();
 				break;
 			case 104u:
-				DropId = _1.ReadInt32();
+				DropId = p1.ReadInt32();
 				break;
 			}
 		}

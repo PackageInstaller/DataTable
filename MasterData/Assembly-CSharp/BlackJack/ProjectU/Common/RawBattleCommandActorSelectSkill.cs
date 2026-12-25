@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class RawBattleCommandActorSelectSkill : AbstractRawBattleCommand
 {
 	[CompilerGenerated]
-	private int _0024cGA;
+	private int _0024uGA;
 
 	[CompilerGenerated]
-	private SkillTypeEnum _0024CGA;
+	private SkillTypeEnum _0024UGA;
 
 	[CompilerGenerated]
-	private int _0024dGA;
+	private int _0024vGA;
 
 	[CompilerGenerated]
-	private bool _0024DGA;
+	private bool _0024VGA;
 
 	public int ActorId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024cGA;
+			return _0024uGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024cGA = value;
+			_0024uGA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class RawBattleCommandActorSelectSkill : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024CGA;
+			return _0024UGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024CGA = value;
+			_0024UGA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class RawBattleCommandActorSelectSkill : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024dGA;
+			return _0024vGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024dGA = value;
+			_0024vGA = value;
 		}
 	}
 
@@ -63,26 +63,26 @@ public class RawBattleCommandActorSelectSkill : AbstractRawBattleCommand
 		[CompilerGenerated]
 		get
 		{
-			return _0024DGA;
+			return _0024VGA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024DGA = value;
+			_0024VGA = value;
 		}
 	}
 
-	public RawBattleCommandActorSelectSkill(ControllerId _1, int _1, SkillTypeEnum _1, int _1, bool _1)
-		: base(_1, BattleCommandType.SelectSkill)
+	public RawBattleCommandActorSelectSkill(ControllerId p1, int p2, SkillTypeEnum p3, int p4, bool p5)
+		: base(p1, BattleCommandType.SelectSkill)
 	{
-		ActorId = _1;
-		SkillType = _1;
-		SkillId = _1;
-		IsSelect = _1;
+		ActorId = p2;
+		SkillType = p3;
+		SkillId = p4;
+		IsSelect = p5;
 	}
 
 	public override string ToString()
 	{
-		return $"CommandType:{_0024pHd()} ControllerId:{_0024OHd()} ActorId:{ActorId} SkillId:{SkillId} SkillType:{SkillType}, IsSelect:{IsSelect}";
+		return $"CommandType:{_0024rId()} ControllerId:{_0024QId()} ActorId:{ActorId} SkillId:{SkillId} SkillType:{SkillType}, IsSelect:{IsSelect}";
 	}
 }

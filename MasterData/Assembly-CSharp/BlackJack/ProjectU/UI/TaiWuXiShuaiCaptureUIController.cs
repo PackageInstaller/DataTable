@@ -126,7 +126,7 @@ public sealed class TaiWuXiShuaiCaptureUIController : UIControllerBase
 		m_countdownNormalColor = m_countdownText.color;
 		m_toolViews.Add(CreateToolView(m_tool1Button, m_tool1State, m_tool1IconImage, m_tool1CountText));
 		m_toolViews.Add(CreateToolView(m_tool2Button, m_tool2State, m_tool2IconImage, m_tool2CountText));
-		List<ConfigDataTaiWuXiShuaiToolInfo> list = ConfigDataLoader.Instance.GetAllConfigDataTaiWuXiShuaiToolInfo().Values.OrderBy((ConfigDataTaiWuXiShuaiToolInfo configDataTaiWuXiShuaiToolInfo2) => configDataTaiWuXiShuaiToolInfo2.ID).ToList();
+		List<ConfigDataTaiWuXiShuaiToolInfo> list = ConfigDataLoader.Instance.GetAllConfigDataTaiWuXiShuaiToolInfo().Values.OrderBy((ConfigDataTaiWuXiShuaiToolInfo p1) => p1.ID).ToList();
 		for (int num = 0; num < m_toolViews.Count; num++)
 		{
 			ToolView toolView = m_toolViews.get_Item(num);
@@ -139,13 +139,13 @@ public sealed class TaiWuXiShuaiCaptureUIController : UIControllerBase
 		GenerateAllPoint(m_points1);
 		GenerateAllPoint(m_points2);
 		GenerateAllPoint(m_points3);
-		m_gridTemplate.SetActiveSafely(_1: false);
-		m_notice.SetActiveSafely(_1: false);
+		m_gridTemplate.SetActiveSafely(p2: false);
+		m_notice.SetActiveSafely(p2: false);
 	}
 
-	internal UIProcess CreateUIProcess(bool _1)
+	internal UIProcess CreateUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainState, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainState, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
 	public override void Clear()
@@ -169,7 +169,7 @@ public sealed class TaiWuXiShuaiCaptureUIController : UIControllerBase
 
 	public void ShowWaiting()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		m_countdownText.text = "--";
 		m_countdownText.color = m_countdownNormalColor;
 		StopAllSingPerformance();
@@ -178,73 +178,73 @@ public sealed class TaiWuXiShuaiCaptureUIController : UIControllerBase
 		m_inputEnabled = false;
 		m_result = null;
 		HideAllGridItems();
-		m_notice.SetActiveSafely(_1: false);
+		m_notice.SetActiveSafely(p2: false);
 		RefreshTools();
 	}
 
-	internal void InitializeCapture(TaiWuXiShuaiCaptureSessionInfo _1, TaiWuXiShuaiEntryInfo _1, ConfigDataTaiWuXiShuaiCatchNodeInfo _1, TaiWuXiShuaiCaptureSingRuntime _1)
+	internal void InitializeCapture(TaiWuXiShuaiCaptureSessionInfo p1, TaiWuXiShuaiEntryInfo p2, ConfigDataTaiWuXiShuaiCatchNodeInfo p3, TaiWuXiShuaiCaptureSingRuntime p4)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			bool num = m_session == null || m_session.SessionId != _1.SessionId;
-			gameObject.SetActiveSafely(_1: true);
-			m_session = _1;
-			m_entryInfo = _1;
-			m_singRuntime = _1;
+			bool num = m_session == null || m_session.SessionId != p1.SessionId;
+			gameObject.SetActiveSafely(p2: true);
+			m_session = p1;
+			m_entryInfo = p2;
+			m_singRuntime = p4;
 			m_result = null;
 			RefreshNotice();
 			if (num)
 			{
-				int num2 = Mathf.Min(_1?.GridTotal ?? m_pointAnchors.Count, m_pointAnchors.Count);
-				InitializeGridItems(num2);
+				int p5 = Mathf.Min(p3?.GridTotal ?? m_pointAnchors.Count, m_pointAnchors.Count);
+				InitializeGridItems(p5);
 				RefreshGridItems(0f, 0f);
 			}
-			SetInputEnabled(_1: true);
+			SetInputEnabled(p1: true);
 		}
 	}
 
-	internal void RefreshCaptureSession(TaiWuXiShuaiCaptureSessionInfo _1)
+	internal void RefreshCaptureSession(TaiWuXiShuaiCaptureSessionInfo p1)
 	{
-		m_session = _1;
+		m_session = p1;
 		RefreshNotice();
 	}
 
 	private void RefreshNotice()
 	{
-		m_notice.SetActiveSafely(m_session?.GridInfos != null && m_session.GridInfos.Exists((TaiWuXiShuaiCaptureGridInfo taiWuXiShuaiCaptureGridInfo) => taiWuXiShuaiCaptureGridInfo != null && taiWuXiShuaiCaptureGridInfo.CricketInfo?.Grade == 8));
+		m_notice.SetActiveSafely(m_session?.GridInfos != null && m_session.GridInfos.Exists((TaiWuXiShuaiCaptureGridInfo p1) => p1 != null && p1.CricketInfo?.Grade == 8));
 	}
 
-	public void SetInputEnabled(bool _1)
+	public void SetInputEnabled(bool p1)
 	{
-		m_inputEnabled = _1;
+		m_inputEnabled = p1;
 		foreach (TaiWuXiShuaiCaptureGridItemUIController value in m_gridItems.Values)
 		{
-			value.SetInputEnabled(_1);
+			value.SetInputEnabled(p1);
 		}
 		RefreshTools();
 	}
 
-	public void Tick(float _1, float _1, float _1)
+	public void Tick(float p1, float p2, float p3)
 	{
 		if (m_session != null)
 		{
-			int num = Mathf.CeilToInt(Mathf.Max(0f, _1));
+			int num = Mathf.CeilToInt(Mathf.Max(0f, p1));
 			m_countdownText.text = num.ToString();
 			m_countdownText.color = ((num <= 10) ? CountdownWarningColor : m_countdownNormalColor);
-			RefreshGridItems(_1, _1);
+			RefreshGridItems(p2, p3);
 		}
 	}
 
-	public void ShowResult(TaiWuXiShuaiCaptureCommitResult _1)
+	public void ShowResult(TaiWuXiShuaiCaptureCommitResult p1)
 	{
-		m_result = _1;
+		m_result = p1;
 		m_inputEnabled = false;
 		m_countdownText.text = "0";
 		m_countdownText.color = CountdownWarningColor;
 		StopAllSingPerformance();
 	}
 
-	private void InitializeGridItems(int _1)
+	private void InitializeGridItems(int p1)
 	{
 		HideAllGridItems();
 		if (m_session == null || m_session.GridInfos == null)
@@ -254,7 +254,7 @@ public sealed class TaiWuXiShuaiCaptureUIController : UIControllerBase
 		int linkageMapClientId = TaiWuXiShuaiViewDataUtility.GetLinkageMapClientId(m_session.MapId);
 		foreach (TaiWuXiShuaiCaptureGridInfo gridInfo in m_session.GridInfos)
 		{
-			if (gridInfo == null || gridInfo.GridIndex <= 0 || gridInfo.GridIndex > _1)
+			if (gridInfo == null || gridInfo.GridIndex <= 0 || gridInfo.GridIndex > p1)
 			{
 				continue;
 			}
@@ -267,7 +267,7 @@ public sealed class TaiWuXiShuaiCaptureUIController : UIControllerBase
 				}
 				GameObject gameObject = UnityEngine.Object.Instantiate(m_gridTemplate, transform, worldPositionStays: false);
 				gameObject.name = $"CaptureGrid{gridInfo.GridIndex}";
-				gameObject.SetActiveSafely(_1: true);
+				gameObject.SetActiveSafely(p2: true);
 				value = GameObjectUtility.AddControllerToGameObject<TaiWuXiShuaiCaptureGridItemUIController>(gameObject);
 				value.ActionOnClick = OnGridItemClick;
 				m_gridItems.Add(gridInfo.GridIndex, value);
@@ -275,11 +275,11 @@ public sealed class TaiWuXiShuaiCaptureUIController : UIControllerBase
 			ConfigDataTaiWuXiShuaiCatchPointInfo configDataTaiWuXiShuaiCatchPointInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCatchPointInfo(gridInfo.CatchPointId);
 			value.SetIcon(configDataTaiWuXiShuaiCatchPointInfo?.CatchPointIcon);
 			value.SetMapState(linkageMapClientId);
-			value.gameObject.SetActiveSafely(_1: true);
+			value.gameObject.SetActiveSafely(p2: true);
 		}
 	}
 
-	private void RefreshGridItems(float _1, float _1)
+	private void RefreshGridItems(float p1, float p2)
 	{
 		if (m_session == null || m_session.GridInfos == null)
 		{
@@ -289,13 +289,13 @@ public sealed class TaiWuXiShuaiCaptureUIController : UIControllerBase
 		{
 			if (gridInfo != null && m_gridItems.TryGetValue(gridInfo.GridIndex, out var value))
 			{
-				int _2 = 0;
-				float _3 = 0f;
-				float _4 = 1f;
-				float _5 = 0f;
-				int _6 = -1;
-				bool flag = m_singRuntime != null && m_singRuntime.GetState(gridInfo, _1, _1, out _2, out _4, out _3, out _5, out _6);
-				value.SetData(gridInfo, flag, _2, _4, _3, _5, _6);
+				int p3 = 0;
+				float p4 = 0f;
+				float p5 = 1f;
+				float p6 = 0f;
+				int p7 = -1;
+				bool p8 = m_singRuntime != null && m_singRuntime.GetState(gridInfo, p1, p2, out p3, out p5, out p4, out p6, out p7);
+				value.SetData(gridInfo, p8, p3, p5, p4, p6, p7);
 			}
 		}
 	}
@@ -332,30 +332,30 @@ public sealed class TaiWuXiShuaiCaptureUIController : UIControllerBase
 		foreach (TaiWuXiShuaiCaptureGridItemUIController value in m_gridItems.Values)
 		{
 			value.StopCallingPerformance();
-			value.gameObject.SetActiveSafely(_1: false);
+			value.gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
-	private ToolView CreateToolView(Button _1, CommonUIStateController _1, Image _1, Text _1)
+	private ToolView CreateToolView(Button p1, CommonUIStateController p2, Image p3, Text p4)
 	{
 		return new ToolView
 		{
-			Button = _1,
-			State = _1,
-			IconImage = _1,
-			CountText = _1
+			Button = p1,
+			State = p2,
+			IconImage = p3,
+			CountText = p4
 		};
 	}
 
-	private void OnGridItemClick(int _1, GameObject _1)
+	private void OnGridItemClick(int p1, GameObject p2)
 	{
-		if (m_result != null && m_result.GridIndex == _1 && m_result.CricketInfo != null)
+		if (m_result != null && m_result.GridIndex == p1 && m_result.CricketInfo != null)
 		{
-			ActionOnShowDetail?.Invoke(m_result.CricketInfo, _1);
+			ActionOnShowDetail?.Invoke(m_result.CricketInfo, p2);
 		}
 		else if (m_inputEnabled)
 		{
-			ActionOnGridClick?.Invoke(_1);
+			ActionOnGridClick?.Invoke(p1);
 		}
 	}
 
@@ -380,12 +380,12 @@ public sealed class TaiWuXiShuaiCaptureUIController : UIControllerBase
 		}
 	}
 
-	private void GenerateAllPoint(Transform _1)
+	private void GenerateAllPoint(Transform p1)
 	{
-		int childCount = _1.childCount;
+		int childCount = p1.childCount;
 		for (int i = 0; i < childCount; i++)
 		{
-			m_pointAnchors.Add(_1.GetChild(i));
+			m_pointAnchors.Add(p1.GetChild(i));
 		}
 	}
 }

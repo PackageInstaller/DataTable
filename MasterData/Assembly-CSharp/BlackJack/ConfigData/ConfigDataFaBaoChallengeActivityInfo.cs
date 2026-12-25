@@ -114,16 +114,16 @@ public sealed class ConfigDataFaBaoChallengeActivityInfo : IMessage<ConfigDataFa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFaBaoChallengeActivityInfo(ConfigDataFaBaoChallengeActivityInfo _1)
+	public ConfigDataFaBaoChallengeActivityInfo(ConfigDataFaBaoChallengeActivityInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		LevelIds_ = _1.LevelIds_.Clone();
-		RuleId_ = _1.RuleId_;
-		MissionIds_ = _1.MissionIds_.Clone();
-		Monster_ = _1.Monster_;
-		MonsterSkill_ = _1.MonsterSkill_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		LevelIds_ = p1.LevelIds_.Clone();
+		RuleId_ = p1.RuleId_;
+		MissionIds_ = p1.MissionIds_.Clone();
+		Monster_ = p1.Monster_;
+		MonsterSkill_ = p1.MonsterSkill_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,47 +133,47 @@ public sealed class ConfigDataFaBaoChallengeActivityInfo : IMessage<ConfigDataFa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFaBaoChallengeActivityInfo);
+		return Equals(p1 as ConfigDataFaBaoChallengeActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFaBaoChallengeActivityInfo _1)
+	public bool Equals(ConfigDataFaBaoChallengeActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!LevelIds_.Equals(_1.LevelIds_))
+		if (!LevelIds_.Equals(p1.LevelIds_))
 		{
 			return false;
 		}
-		if (RuleId != _1.RuleId)
+		if (RuleId != p1.RuleId)
 		{
 			return false;
 		}
-		if (!MissionIds_.Equals(_1.MissionIds_))
+		if (!MissionIds_.Equals(p1.MissionIds_))
 		{
 			return false;
 		}
-		if (Monster != _1.Monster)
+		if (Monster != p1.Monster)
 		{
 			return false;
 		}
-		if (MonsterSkill != _1.MonsterSkill)
+		if (MonsterSkill != p1.MonsterSkill)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,33 +212,33 @@ public sealed class ConfigDataFaBaoChallengeActivityInfo : IMessage<ConfigDataFa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		LevelIds_.WriteTo(_1, _repeated_LevelIds_codec);
+		LevelIds_.WriteTo(p1, _repeated_LevelIds_codec);
 		if (RuleId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RuleId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RuleId);
 		}
-		MissionIds_.WriteTo(_1, _repeated_MissionIds_codec);
+		MissionIds_.WriteTo(p1, _repeated_MissionIds_codec);
 		if (Monster != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Monster);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Monster);
 		}
 		if (MonsterSkill != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(MonsterSkill);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(MonsterSkill);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,20 +272,20 @@ public sealed class ConfigDataFaBaoChallengeActivityInfo : IMessage<ConfigDataFa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFaBaoChallengeActivityInfo _1)
+	public void MergeFrom(ConfigDataFaBaoChallengeActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (LevelIds_ == CommonFields.DefaultInts)
 		{
 			LevelIds_ = CommonFields.TempInts;
-			LevelIds_.Add(_1.LevelIds_);
+			LevelIds_.Add(p1.LevelIds_);
 			if (LevelIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -297,16 +297,16 @@ public sealed class ConfigDataFaBaoChallengeActivityInfo : IMessage<ConfigDataFa
 		}
 		else
 		{
-			LevelIds_.Add(_1.LevelIds_);
+			LevelIds_.Add(p1.LevelIds_);
 		}
-		if (_1.RuleId != 0)
+		if (p1.RuleId != 0)
 		{
-			RuleId = _1.RuleId;
+			RuleId = p1.RuleId;
 		}
 		if (MissionIds_ == CommonFields.DefaultInts)
 		{
 			MissionIds_ = CommonFields.TempInts;
-			MissionIds_.Add(_1.MissionIds_);
+			MissionIds_.Add(p1.MissionIds_);
 			if (MissionIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -318,39 +318,39 @@ public sealed class ConfigDataFaBaoChallengeActivityInfo : IMessage<ConfigDataFa
 		}
 		else
 		{
-			MissionIds_.Add(_1.MissionIds_);
+			MissionIds_.Add(p1.MissionIds_);
 		}
-		if (_1.Monster != 0)
+		if (p1.Monster != 0)
 		{
-			Monster = _1.Monster;
+			Monster = p1.Monster;
 		}
-		if (_1.MonsterSkill != 0)
+		if (p1.MonsterSkill != 0)
 		{
-			MonsterSkill = _1.MonsterSkill;
+			MonsterSkill = p1.MonsterSkill;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (LevelIds_ == CommonFields.DefaultInts)
 				{
 					LevelIds_ = CommonFields.TempInts;
-					LevelIds_.AddEntriesFrom(_1, _repeated_LevelIds_codec);
+					LevelIds_.AddEntriesFrom(p1, _repeated_LevelIds_codec);
 					if (LevelIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -362,18 +362,18 @@ public sealed class ConfigDataFaBaoChallengeActivityInfo : IMessage<ConfigDataFa
 				}
 				else
 				{
-					LevelIds_.AddEntriesFrom(_1, _repeated_LevelIds_codec);
+					LevelIds_.AddEntriesFrom(p1, _repeated_LevelIds_codec);
 				}
 				break;
 			case 32u:
-				RuleId = _1.ReadInt32();
+				RuleId = p1.ReadInt32();
 				break;
 			case 40u:
 			case 42u:
 				if (MissionIds_ == CommonFields.DefaultInts)
 				{
 					MissionIds_ = CommonFields.TempInts;
-					MissionIds_.AddEntriesFrom(_1, _repeated_MissionIds_codec);
+					MissionIds_.AddEntriesFrom(p1, _repeated_MissionIds_codec);
 					if (MissionIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -385,14 +385,14 @@ public sealed class ConfigDataFaBaoChallengeActivityInfo : IMessage<ConfigDataFa
 				}
 				else
 				{
-					MissionIds_.AddEntriesFrom(_1, _repeated_MissionIds_codec);
+					MissionIds_.AddEntriesFrom(p1, _repeated_MissionIds_codec);
 				}
 				break;
 			case 48u:
-				Monster = _1.ReadInt32();
+				Monster = p1.ReadInt32();
 				break;
 			case 56u:
-				MonsterSkill = _1.ReadInt32();
+				MonsterSkill = p1.ReadInt32();
 				break;
 			}
 		}

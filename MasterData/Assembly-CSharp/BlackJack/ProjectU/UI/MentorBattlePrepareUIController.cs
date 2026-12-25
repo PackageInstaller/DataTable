@@ -92,43 +92,43 @@ public class MentorBattlePrepareUIController : UIControllerBase
 		}
 	}
 
-	public void ShowUI(int _1)
+	public void ShowUI(int p1)
 	{
-		m_hallMentorId = _1;
-		m_bubbleGroup.SetActiveSafely(_1: false);
-		m_getAllState.SetActiveSafely(_1: false);
+		m_hallMentorId = p1;
+		m_bubbleGroup.SetActiveSafely(p2: false);
+		m_getAllState.SetActiveSafely(p2: false);
 		m_cardItemPool.Deactive();
-		SouShenGuildHallInfo souShenGuildHallInfo = GameStaticVar.gamePlayer._0024vee();
+		SouShenGuildHallInfo souShenGuildHallInfo = GameStaticVar.gamePlayer._0024DFe();
 		if (souShenGuildHallInfo == null)
 		{
 			Debug.LogError("guildHall == null");
 			return;
 		}
-		SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo = souShenGuildHallInfo._0024ULb(_1);
+		SouShenGuildHallMonsterRefinerInfo souShenGuildHallMonsterRefinerInfo = souShenGuildHallInfo._0024AMb(p1);
 		if (souShenGuildHallMonsterRefinerInfo == null)
 		{
-			Debug.LogError("hallRefinerInfo == null:" + _1);
+			Debug.LogError("hallRefinerInfo == null:" + p1);
 			return;
 		}
 		m_mainState.SetToUIStateExtra("Show");
-		UpdateInfo(_1, souShenGuildHallMonsterRefinerInfo);
+		UpdateInfo(p1, souShenGuildHallMonsterRefinerInfo);
 	}
 
-	private void UpdateInfo(int _1, SouShenGuildHallMonsterRefinerInfo _1)
+	private void UpdateInfo(int p1, SouShenGuildHallMonsterRefinerInfo p2)
 	{
-		ConfigDataSouShenGuildHallMonsterRefinerInfo configDataSouShenGuildHallMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenGuildHallMonsterRefinerInfo(_1);
+		ConfigDataSouShenGuildHallMonsterRefinerInfo configDataSouShenGuildHallMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenGuildHallMonsterRefinerInfo(p1);
 		if (configDataSouShenGuildHallMonsterRefinerInfo != null)
 		{
 			for (int i = 0; i < configDataSouShenGuildHallMonsterRefinerInfo.RewardCardsInfo.Count; i++)
 			{
 				RewardCardInfo rewardCardInfo = configDataSouShenGuildHallMonsterRefinerInfo.RewardCardsInfo.get_Item(i);
-				SouShenCardItemUIController souShenCardItemUIController = m_cardItemPool.Allocate(out var _2);
-				if (_2)
+				SouShenCardItemUIController souShenCardItemUIController = m_cardItemPool.Allocate(out var p3);
+				if (p3)
 				{
 					souShenCardItemUIController.Init();
 				}
-				int num = i;
-				souShenCardItemUIController.UpdateItem(num, rewardCardInfo.CardId, true, 1, false, false);
+				int p4 = i;
+				souShenCardItemUIController.UpdateItem(p4, rewardCardInfo.CardId, p3: true, 1, p5: false, p6: false);
 				souShenCardItemUIController.EventOnDetailButtonClick = (int obj) =>
 				{
 					if (ActionOnCardDetailBtnClick != null)
@@ -136,39 +136,39 @@ public class MentorBattlePrepareUIController : UIControllerBase
 						ActionOnCardDetailBtnClick(obj);
 					}
 				};
-				souShenCardItemUIController.EventOnClick = (int num3, int obj) =>
+				souShenCardItemUIController.EventOnClick = (int num, int obj) =>
 				{
 					if (ActionOnCardDetailBtnClick != null)
 					{
 						ActionOnCardDetailBtnClick(obj);
 					}
 				};
-				bool gotState = _1.RolledCardIds.Contains(rewardCardInfo.CardId);
+				bool gotState = p2.RolledCardIds.Contains(rewardCardInfo.CardId);
 				souShenCardItemUIController.SetGotState(gotState);
 			}
-			bool flag = configDataSouShenGuildHallMonsterRefinerInfo.RewardCardsInfo.Select((RewardCardInfo rewardCardInfo2) => rewardCardInfo2.CardId).Except(_1.RolledCardIds).Any();
-			if (_1.RolledCardIds.Count > 0 && !flag)
+			bool flag = configDataSouShenGuildHallMonsterRefinerInfo.RewardCardsInfo.Select((RewardCardInfo rewardCardInfo2) => rewardCardInfo2.CardId).Except(p2.RolledCardIds).Any();
+			if (p2.RolledCardIds.Count > 0 && !flag)
 			{
-				m_bubbleGroup.SetActiveSafely(_1: true);
+				m_bubbleGroup.SetActiveSafely(p2: true);
 				m_itemCount.SetTextSafely(configDataSouShenGuildHallMonsterRefinerInfo.RewardYaoChen);
-				m_getAllState.SetActiveSafely(_1: true);
+				m_getAllState.SetActiveSafely(p2: true);
 			}
 		}
-		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(_1.MonsterRefinerId);
+		ConfigDataSouShenMonsterRefinerInfo configDataSouShenMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenMonsterRefinerInfo(p2.MonsterRefinerId);
 		if (configDataSouShenMonsterRefinerInfo == null)
 		{
-			Debug.LogError("refinerCfg == null:" + _1.MonsterRefinerId);
+			Debug.LogError("refinerCfg == null:" + p2.MonsterRefinerId);
 			return;
 		}
-		int num2 = ((configDataSouShenMonsterRefinerInfo.CharacterId > 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId);
-		m_flatActorWrap.SetActor(num2, EFlatActorRootType.None);
+		int p5 = ((configDataSouShenMonsterRefinerInfo.CharacterId > 0) ? configDataSouShenMonsterRefinerInfo.CharacterId : configDataSouShenMonsterRefinerInfo.NPCCharId);
+		m_flatActorWrap.SetActor(p5, EFlatActorRootType.None);
 		m_flatActorWrap.SetNormalColor();
-		m_flatActorWrap.SetActiveSafely(_1: true);
+		m_flatActorWrap.SetActiveSafely(p2: true);
 		m_desc.SetTextSafely(configDataSouShenMonsterRefinerInfo.Description);
 		m_dialogBox.SetActiveSafely(!string.IsNullOrEmpty(configDataSouShenMonsterRefinerInfo.Description));
 		m_mentorName.SetTextSafely(configDataSouShenMonsterRefinerInfo.Name);
-		m_heroJobIcon.SetActiveSafely(_1: false);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num2);
+		m_heroJobIcon.SetActiveSafely(p2: false);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p5);
 		if (configDataCharacterInfo != null)
 		{
 			ConfigDataActorSignInfo configDataActorSignInfo = ConfigDataLoader.Instance.GetConfigDataActorSignInfo((int)configDataCharacterInfo.ActorSign);
@@ -184,13 +184,13 @@ public class MentorBattlePrepareUIController : UIControllerBase
 		m_skillDesc.SetTextSafely(configDataSouShenMonsterRefinerInfo.SpellEffectDescOutOfBattle);
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -211,15 +211,15 @@ public class MentorBattlePrepareUIController : UIControllerBase
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
-		if (_1.Equals("skill"))
+		if (p1.Equals("skill"))
 		{
-			CommonSkillSimpleDescUIController.ShowSkillDesc(_1, transform);
+			CommonSkillSimpleDescUIController.ShowSkillDesc(p2, transform);
 		}
-		else if (_1.Equals("buff"))
+		else if (p1.Equals("buff"))
 		{
-			CommonSkillSimpleDescUIController.ShowBuffDesc(_1, transform);
+			CommonSkillSimpleDescUIController.ShowBuffDesc(p2, transform);
 		}
 	}
 }

@@ -163,18 +163,18 @@ public sealed class ConfigDataGuildBattlePveHeroPoolInfo : IMessage<ConfigDataGu
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGuildBattlePveHeroPoolInfo(ConfigDataGuildBattlePveHeroPoolInfo _1)
+	public ConfigDataGuildBattlePveHeroPoolInfo(ConfigDataGuildBattlePveHeroPoolInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		InclusiveMinRank_ = _1.InclusiveMinRank_;
-		ExclusiveMaxRank_ = _1.ExclusiveMaxRank_;
-		InclusiveMinRange_ = _1.InclusiveMinRange_;
-		ExclusiveMaxRange_ = _1.ExclusiveMaxRange_;
-		InclusiveMinPower_ = _1.InclusiveMinPower_;
-		MinSoulLevel_ = _1.MinSoulLevel_;
-		MinWeaponLevel_ = _1.MinWeaponLevel_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		InclusiveMinRank_ = p1.InclusiveMinRank_;
+		ExclusiveMaxRank_ = p1.ExclusiveMaxRank_;
+		InclusiveMinRange_ = p1.InclusiveMinRange_;
+		ExclusiveMaxRange_ = p1.ExclusiveMaxRange_;
+		InclusiveMinPower_ = p1.InclusiveMinPower_;
+		MinSoulLevel_ = p1.MinSoulLevel_;
+		MinWeaponLevel_ = p1.MinWeaponLevel_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class ConfigDataGuildBattlePveHeroPoolInfo : IMessage<ConfigDataGu
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGuildBattlePveHeroPoolInfo);
+		return Equals(p1 as ConfigDataGuildBattlePveHeroPoolInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGuildBattlePveHeroPoolInfo _1)
+	public bool Equals(ConfigDataGuildBattlePveHeroPoolInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (InclusiveMinRank != _1.InclusiveMinRank)
+		if (InclusiveMinRank != p1.InclusiveMinRank)
 		{
 			return false;
 		}
-		if (ExclusiveMaxRank != _1.ExclusiveMaxRank)
+		if (ExclusiveMaxRank != p1.ExclusiveMaxRank)
 		{
 			return false;
 		}
-		if (InclusiveMinRange != _1.InclusiveMinRange)
+		if (InclusiveMinRange != p1.InclusiveMinRange)
 		{
 			return false;
 		}
-		if (ExclusiveMaxRange != _1.ExclusiveMaxRange)
+		if (ExclusiveMaxRange != p1.ExclusiveMaxRange)
 		{
 			return false;
 		}
-		if (InclusiveMinPower != _1.InclusiveMinPower)
+		if (InclusiveMinPower != p1.InclusiveMinPower)
 		{
 			return false;
 		}
-		if (MinSoulLevel != _1.MinSoulLevel)
+		if (MinSoulLevel != p1.MinSoulLevel)
 		{
 			return false;
 		}
-		if (MinWeaponLevel != _1.MinWeaponLevel)
+		if (MinWeaponLevel != p1.MinWeaponLevel)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,51 +285,51 @@ public sealed class ConfigDataGuildBattlePveHeroPoolInfo : IMessage<ConfigDataGu
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (InclusiveMinRank != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(InclusiveMinRank);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(InclusiveMinRank);
 		}
 		if (ExclusiveMaxRank != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(ExclusiveMaxRank);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(ExclusiveMaxRank);
 		}
 		if (InclusiveMinRange != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(InclusiveMinRange);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(InclusiveMinRange);
 		}
 		if (ExclusiveMaxRange != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(ExclusiveMaxRange);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(ExclusiveMaxRange);
 		}
 		if (InclusiveMinPower != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(InclusiveMinPower);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(InclusiveMinPower);
 		}
 		if (MinSoulLevel != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(MinSoulLevel);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(MinSoulLevel);
 		}
 		if (MinWeaponLevel != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(MinWeaponLevel);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(MinWeaponLevel);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,80 +377,80 @@ public sealed class ConfigDataGuildBattlePveHeroPoolInfo : IMessage<ConfigDataGu
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGuildBattlePveHeroPoolInfo _1)
+	public void MergeFrom(ConfigDataGuildBattlePveHeroPoolInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.InclusiveMinRank != 0)
+			if (p1.InclusiveMinRank != 0)
 			{
-				InclusiveMinRank = _1.InclusiveMinRank;
+				InclusiveMinRank = p1.InclusiveMinRank;
 			}
-			if (_1.ExclusiveMaxRank != 0)
+			if (p1.ExclusiveMaxRank != 0)
 			{
-				ExclusiveMaxRank = _1.ExclusiveMaxRank;
+				ExclusiveMaxRank = p1.ExclusiveMaxRank;
 			}
-			if (_1.InclusiveMinRange != 0)
+			if (p1.InclusiveMinRange != 0)
 			{
-				InclusiveMinRange = _1.InclusiveMinRange;
+				InclusiveMinRange = p1.InclusiveMinRange;
 			}
-			if (_1.ExclusiveMaxRange != 0)
+			if (p1.ExclusiveMaxRange != 0)
 			{
-				ExclusiveMaxRange = _1.ExclusiveMaxRange;
+				ExclusiveMaxRange = p1.ExclusiveMaxRange;
 			}
-			if (_1.InclusiveMinPower != 0)
+			if (p1.InclusiveMinPower != 0)
 			{
-				InclusiveMinPower = _1.InclusiveMinPower;
+				InclusiveMinPower = p1.InclusiveMinPower;
 			}
-			if (_1.MinSoulLevel != 0)
+			if (p1.MinSoulLevel != 0)
 			{
-				MinSoulLevel = _1.MinSoulLevel;
+				MinSoulLevel = p1.MinSoulLevel;
 			}
-			if (_1.MinWeaponLevel != 0)
+			if (p1.MinWeaponLevel != 0)
 			{
-				MinWeaponLevel = _1.MinWeaponLevel;
+				MinWeaponLevel = p1.MinWeaponLevel;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				InclusiveMinRank = _1.ReadInt32();
+				InclusiveMinRank = p1.ReadInt32();
 				break;
 			case 32u:
-				ExclusiveMaxRank = _1.ReadInt32();
+				ExclusiveMaxRank = p1.ReadInt32();
 				break;
 			case 40u:
-				InclusiveMinRange = _1.ReadInt32();
+				InclusiveMinRange = p1.ReadInt32();
 				break;
 			case 48u:
-				ExclusiveMaxRange = _1.ReadInt32();
+				ExclusiveMaxRange = p1.ReadInt32();
 				break;
 			case 56u:
-				InclusiveMinPower = _1.ReadInt32();
+				InclusiveMinPower = p1.ReadInt32();
 				break;
 			case 64u:
-				MinSoulLevel = _1.ReadInt32();
+				MinSoulLevel = p1.ReadInt32();
 				break;
 			case 72u:
-				MinWeaponLevel = _1.ReadInt32();
+				MinWeaponLevel = p1.ReadInt32();
 				break;
 			}
 		}

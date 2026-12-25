@@ -6,33 +6,33 @@ namespace BlackJack.ProjectU.Common;
 
 public class SelfBuildSectStaticActorPool : StaticActorPoolBase
 {
-	private readonly IGamePlayerCompSelfBuildSectBase _0024VZA;
+	private readonly IGamePlayerCompSelfBuildSectBase _0024tab;
 
-	private readonly IGamePlayerCharacterBase _0024wZA;
+	private readonly IGamePlayerCharacterBase _0024Tab;
 
-	private bool _0024WZA;
+	private bool _0024uab;
 
-	public SelfBuildSectStaticActorPool(IGamePlayerCompSelfBuildSectBase _1, IGamePlayerCharacterBase _1)
+	public SelfBuildSectStaticActorPool(IGamePlayerCompSelfBuildSectBase p1, IGamePlayerCharacterBase p2)
 	{
-		_0024VZA = _1;
-		_0024wZA = _1;
+		_0024tab = p1;
+		_0024Tab = p2;
 	}
 
-	public override IEnumerable<IStaticActor> _0024OPd()
+	public override IEnumerable<IStaticActor> _0024QQd()
 	{
-		if (!_0024WZA)
+		if (!_0024uab)
 		{
-			foreach (IStaticActor item in _0024VZA._0024qle())
+			foreach (IStaticActor item in _0024tab._0024fMe())
 			{
 				m_staticActors.Add(item);
 			}
-			_0024WZA = true;
+			_0024uab = true;
 		}
 		return m_staticActors;
 	}
 
-	public override bool _0024pPd(StaticActorPoolType _1)
+	public override bool _0024rQd(StaticActorPoolType p1)
 	{
-		return _1 == StaticActorPoolType.StaticActorPoolType_SelfBuildSect;
+		return p1 == StaticActorPoolType.StaticActorPoolType_SelfBuildSect;
 	}
 }

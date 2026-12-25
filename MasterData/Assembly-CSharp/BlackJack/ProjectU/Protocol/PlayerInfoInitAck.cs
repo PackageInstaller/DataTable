@@ -129,16 +129,16 @@ public sealed class PlayerInfoInitAck : IMessage<PlayerInfoInitAck>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public PlayerInfoInitAck(PlayerInfoInitAck _1)
+	public PlayerInfoInitAck(PlayerInfoInitAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		ServerCurrTime_ = _1.ServerCurrTime_;
-		NeedCreateCharacter_ = _1.NeedCreateCharacter_;
-		NickName_ = _1.NickName_;
-		GameUserId_ = _1.GameUserId_;
-		IsNeedBattleReportLog_ = _1.IsNeedBattleReportLog_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		ServerCurrTime_ = p1.ServerCurrTime_;
+		NeedCreateCharacter_ = p1.NeedCreateCharacter_;
+		NickName_ = p1.NickName_;
+		GameUserId_ = p1.GameUserId_;
+		IsNeedBattleReportLog_ = p1.IsNeedBattleReportLog_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class PlayerInfoInitAck : IMessage<PlayerInfoInitAck>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as PlayerInfoInitAck);
+		return Equals(p1 as PlayerInfoInitAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(PlayerInfoInitAck _1)
+	public bool Equals(PlayerInfoInitAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (ServerCurrTime != _1.ServerCurrTime)
+		if (ServerCurrTime != p1.ServerCurrTime)
 		{
 			return false;
 		}
-		if (NeedCreateCharacter != _1.NeedCreateCharacter)
+		if (NeedCreateCharacter != p1.NeedCreateCharacter)
 		{
 			return false;
 		}
-		if (NickName != _1.NickName)
+		if (NickName != p1.NickName)
 		{
 			return false;
 		}
-		if (GameUserId != _1.GameUserId)
+		if (GameUserId != p1.GameUserId)
 		{
 			return false;
 		}
-		if (IsNeedBattleReportLog != _1.IsNeedBattleReportLog)
+		if (IsNeedBattleReportLog != p1.IsNeedBattleReportLog)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class PlayerInfoInitAck : IMessage<PlayerInfoInitAck>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (ServerCurrTime != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt64(ServerCurrTime);
+			p1.WriteRawTag(16);
+			p1.WriteInt64(ServerCurrTime);
 		}
 		if (NeedCreateCharacter)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(NeedCreateCharacter);
+			p1.WriteRawTag(24);
+			p1.WriteBool(NeedCreateCharacter);
 		}
 		if (NickName.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(NickName);
+			p1.WriteRawTag(34);
+			p1.WriteString(NickName);
 		}
 		if (GameUserId.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(GameUserId);
+			p1.WriteRawTag(42);
+			p1.WriteString(GameUserId);
 		}
 		if (IsNeedBattleReportLog)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsNeedBattleReportLog);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsNeedBattleReportLog);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class PlayerInfoInitAck : IMessage<PlayerInfoInitAck>, IMessage, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(PlayerInfoInitAck _1)
+	public void MergeFrom(PlayerInfoInitAck p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Result != 0)
+			if (p1.Result != 0)
 			{
-				Result = _1.Result;
+				Result = p1.Result;
 			}
-			if (_1.ServerCurrTime != 0L)
+			if (p1.ServerCurrTime != 0L)
 			{
-				ServerCurrTime = _1.ServerCurrTime;
+				ServerCurrTime = p1.ServerCurrTime;
 			}
-			if (_1.NeedCreateCharacter)
+			if (p1.NeedCreateCharacter)
 			{
-				NeedCreateCharacter = _1.NeedCreateCharacter;
+				NeedCreateCharacter = p1.NeedCreateCharacter;
 			}
-			if (_1.NickName.Length != 0)
+			if (p1.NickName.Length != 0)
 			{
-				NickName = _1.NickName;
+				NickName = p1.NickName;
 			}
-			if (_1.GameUserId.Length != 0)
+			if (p1.GameUserId.Length != 0)
 			{
-				GameUserId = _1.GameUserId;
+				GameUserId = p1.GameUserId;
 			}
-			if (_1.IsNeedBattleReportLog)
+			if (p1.IsNeedBattleReportLog)
 			{
-				IsNeedBattleReportLog = _1.IsNeedBattleReportLog;
+				IsNeedBattleReportLog = p1.IsNeedBattleReportLog;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				ServerCurrTime = _1.ReadInt64();
+				ServerCurrTime = p1.ReadInt64();
 				break;
 			case 24u:
-				NeedCreateCharacter = _1.ReadBool();
+				NeedCreateCharacter = p1.ReadBool();
 				break;
 			case 34u:
-				NickName = _1.ReadString();
+				NickName = p1.ReadString();
 				break;
 			case 42u:
-				GameUserId = _1.ReadString();
+				GameUserId = p1.ReadString();
 				break;
 			case 48u:
-				IsNeedBattleReportLog = _1.ReadBool();
+				IsNeedBattleReportLog = p1.ReadBool();
 				break;
 			}
 		}

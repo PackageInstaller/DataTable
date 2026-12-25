@@ -13,17 +13,17 @@ internal abstract class BaseChannel
 
 	public int PacketsInQueue => OutgoingQueue.Count;
 
-	protected BaseChannel(NetPeer _1)
+	protected BaseChannel(NetPeer p1)
 	{
-		Peer = _1;
+		Peer = p1;
 		OutgoingQueue = new Queue<NetPacket>(64);
 	}
 
-	public void AddToQueue(NetPacket _1)
+	public void AddToQueue(NetPacket p1)
 	{
 		lock (OutgoingQueue)
 		{
-			OutgoingQueue.Enqueue(_1);
+			OutgoingQueue.Enqueue(p1);
 		}
 		AddToPeerChannelSendQueue();
 	}
@@ -48,5 +48,5 @@ internal abstract class BaseChannel
 
 	protected abstract bool SendNextPackets();
 
-	public abstract bool ProcessPacket(NetPacket _1);
+	public abstract bool ProcessPacket(NetPacket p1);
 }

@@ -4,9 +4,9 @@ public class SelectDefendBattleMapReqNetTask : ArenaNetTask
 {
 	private readonly int m_sceneMapId;
 
-	public SelectDefendBattleMapReqNetTask(int _1)
+	public SelectDefendBattleMapReqNetTask(int p1)
 	{
-		m_sceneMapId = _1;
+		m_sceneMapId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -27,8 +27,8 @@ public class SelectDefendBattleMapReqNetTask : ArenaNetTask
 		m_playerContext.EventOnSelectDefendBattleMap -= OnSelectDefendBattleMap;
 	}
 
-	protected void OnSelectDefendBattleMap(int _1, int _1)
+	protected void OnSelectDefendBattleMap(int p1, int p2)
 	{
-		OnMessageAck(_1);
+		OnMessageAck(p1);
 	}
 }

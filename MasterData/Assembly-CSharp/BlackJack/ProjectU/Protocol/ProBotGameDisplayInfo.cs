@@ -39,6 +39,12 @@ public sealed class ProBotGameDisplayInfo : IMessage<ProBotGameDisplayInfo>, IMe
 
 	private int JoinModeWeight_;
 
+	public const int HiddenCharIdsFieldNumber = 6;
+
+	private static readonly FieldCodec<int> _repeated_HiddenCharIds_codec = FieldCodec.ForInt32(50u);
+
+	private readonly RepeatedField<int> HiddenCharIds_ = new RepeatedField<int>();
+
 	[DebuggerNonUserCode]
 	public static MessageParser<ProBotGameDisplayInfo> Parser => _parser;
 
@@ -84,20 +90,24 @@ public sealed class ProBotGameDisplayInfo : IMessage<ProBotGameDisplayInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
+	public RepeatedField<int> HiddenCharIds => HiddenCharIds_;
+
+	[DebuggerNonUserCode]
 	public ProBotGameDisplayInfo()
 	{
 	}
 
 	[DebuggerNonUserCode]
-	public ProBotGameDisplayInfo(ProBotGameDisplayInfo _1)
+	public ProBotGameDisplayInfo(ProBotGameDisplayInfo p1)
 		: this()
 	{
-		MissionTitles_ = _1.MissionTitles_.Clone();
-		JoinModeInfos_ = _1.JoinModeInfos_.Clone();
-		FormationPosInfos_ = _1.FormationPosInfos_.Clone();
-		UserId_ = _1.UserId_;
-		JoinModeWeight_ = _1.JoinModeWeight_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MissionTitles_ = p1.MissionTitles_.Clone();
+		JoinModeInfos_ = p1.JoinModeInfos_.Clone();
+		FormationPosInfos_ = p1.FormationPosInfos_.Clone();
+		UserId_ = p1.UserId_;
+		JoinModeWeight_ = p1.JoinModeWeight_;
+		HiddenCharIds_ = p1.HiddenCharIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -107,43 +117,47 @@ public sealed class ProBotGameDisplayInfo : IMessage<ProBotGameDisplayInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProBotGameDisplayInfo);
+		return Equals(p1 as ProBotGameDisplayInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProBotGameDisplayInfo _1)
+	public bool Equals(ProBotGameDisplayInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!MissionTitles_.Equals(_1.MissionTitles_))
+		if (!MissionTitles_.Equals(p1.MissionTitles_))
 		{
 			return false;
 		}
-		if (!JoinModeInfos.Equals(_1.JoinModeInfos))
+		if (!JoinModeInfos.Equals(p1.JoinModeInfos))
 		{
 			return false;
 		}
-		if (!FormationPosInfos_.Equals(_1.FormationPosInfos_))
+		if (!FormationPosInfos_.Equals(p1.FormationPosInfos_))
 		{
 			return false;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (JoinModeWeight != _1.JoinModeWeight)
+		if (JoinModeWeight != p1.JoinModeWeight)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		if (!HiddenCharIds_.Equals(p1.HiddenCharIds_))
+		{
+			return false;
+		}
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -161,6 +175,7 @@ public sealed class ProBotGameDisplayInfo : IMessage<ProBotGameDisplayInfo>, IMe
 		{
 			num ^= JoinModeWeight.GetHashCode();
 		}
+		num ^= HiddenCharIds_.GetHashCode();
 		if (_unknownFields != null)
 		{
 			num ^= _unknownFields.GetHashCode();
@@ -175,24 +190,25 @@ public sealed class ProBotGameDisplayInfo : IMessage<ProBotGameDisplayInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		MissionTitles_.WriteTo(_1, _repeated_MissionTitles_codec);
-		JoinModeInfos_.WriteTo(_1, _map_JoinModeInfos_codec);
-		FormationPosInfos_.WriteTo(_1, _repeated_FormationPosInfos_codec);
+		MissionTitles_.WriteTo(p1, _repeated_MissionTitles_codec);
+		JoinModeInfos_.WriteTo(p1, _map_JoinModeInfos_codec);
+		FormationPosInfos_.WriteTo(p1, _repeated_FormationPosInfos_codec);
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(34);
+			p1.WriteString(UserId);
 		}
 		if (JoinModeWeight != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(JoinModeWeight);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(JoinModeWeight);
 		}
+		HiddenCharIds_.WriteTo(p1, _repeated_HiddenCharIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -211,6 +227,7 @@ public sealed class ProBotGameDisplayInfo : IMessage<ProBotGameDisplayInfo>, IMe
 		{
 			num += 1 + CodedOutputStream.ComputeInt32Size(JoinModeWeight);
 		}
+		num += HiddenCharIds_.CalculateSize(_repeated_HiddenCharIds_codec);
 		if (_unknownFields != null)
 		{
 			num += _unknownFields.CalculateSize();
@@ -219,51 +236,56 @@ public sealed class ProBotGameDisplayInfo : IMessage<ProBotGameDisplayInfo>, IMe
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProBotGameDisplayInfo _1)
+	public void MergeFrom(ProBotGameDisplayInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			MissionTitles_.Add(_1.MissionTitles_);
-			JoinModeInfos_.Add(_1.JoinModeInfos_);
-			FormationPosInfos_.Add(_1.FormationPosInfos_);
-			if (_1.UserId.Length != 0)
+			MissionTitles_.Add(p1.MissionTitles_);
+			JoinModeInfos_.Add(p1.JoinModeInfos_);
+			FormationPosInfos_.Add(p1.FormationPosInfos_);
+			if (p1.UserId.Length != 0)
 			{
-				UserId = _1.UserId;
+				UserId = p1.UserId;
 			}
-			if (_1.JoinModeWeight != 0)
+			if (p1.JoinModeWeight != 0)
 			{
-				JoinModeWeight = _1.JoinModeWeight;
+				JoinModeWeight = p1.JoinModeWeight;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			HiddenCharIds_.Add(p1.HiddenCharIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
 			case 10u:
-				MissionTitles_.AddEntriesFrom(_1, _repeated_MissionTitles_codec);
+				MissionTitles_.AddEntriesFrom(p1, _repeated_MissionTitles_codec);
 				break;
 			case 18u:
-				JoinModeInfos_.AddEntriesFrom(_1, _map_JoinModeInfos_codec);
+				JoinModeInfos_.AddEntriesFrom(p1, _map_JoinModeInfos_codec);
 				break;
 			case 26u:
-				FormationPosInfos_.AddEntriesFrom(_1, _repeated_FormationPosInfos_codec);
+				FormationPosInfos_.AddEntriesFrom(p1, _repeated_FormationPosInfos_codec);
 				break;
 			case 34u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 40u:
-				JoinModeWeight = _1.ReadInt32();
+				JoinModeWeight = p1.ReadInt32();
+				break;
+			case 48u:
+			case 50u:
+				HiddenCharIds_.AddEntriesFrom(p1, _repeated_HiddenCharIds_codec);
 				break;
 			}
 		}

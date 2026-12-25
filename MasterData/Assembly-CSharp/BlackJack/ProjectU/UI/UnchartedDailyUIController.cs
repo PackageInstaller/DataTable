@@ -59,15 +59,15 @@ public abstract class UnchartedDailyUIController : UIControllerBase
 		}
 	}
 
-	private void OnInitItem(GameObjectPool.PoolObjHolder _1)
+	private void OnInitItem(GameObjectPool.PoolObjHolder p1)
 	{
-		UnchartedDailyTrainItemUIController unchartedDailyTrainItemUIController = InitItem(_1.obj);
-		_1.AddComponent(unchartedDailyTrainItemUIController);
+		UnchartedDailyTrainItemUIController p2 = InitItem(p1.obj);
+		p1.AddComponent(p2);
 	}
 
-	protected UnchartedDailyTrainItemUIController InitItem(GameObject _1)
+	protected UnchartedDailyTrainItemUIController InitItem(GameObject p1)
 	{
-		UnchartedDailyTrainItemUIController unchartedDailyTrainItemUIController = AddItemComponent(_1);
+		UnchartedDailyTrainItemUIController unchartedDailyTrainItemUIController = AddItemComponent(p1);
 		if (unchartedDailyTrainItemUIController != null)
 		{
 			unchartedDailyTrainItemUIController.actionOnStartBtnClicked = OnStartBtnClicked;
@@ -77,9 +77,9 @@ public abstract class UnchartedDailyUIController : UIControllerBase
 		return unchartedDailyTrainItemUIController;
 	}
 
-	protected void RefreshItemList(UnchartedGroupInfo _1, bool _1)
+	protected void RefreshItemList(UnchartedGroupInfo p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
 			if (itemPool == null)
 			{
@@ -88,22 +88,22 @@ public abstract class UnchartedDailyUIController : UIControllerBase
 			itemPool.ReleaseAll();
 			m_itemCtrlList.Clear();
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		int b = -1;
 		int a = -1;
 		int num = 0;
-		_1.UpdateState();
-		for (int i = 0; i < _1.itemInfoList.Count; i++)
+		p1.UpdateState();
+		for (int i = 0; i < p1.itemInfoList.Count; i++)
 		{
-			if (!(_1.itemInfoList.get_Item(i) is UnchartedDailyGroupItemInfo { isOpened: not false } unchartedDailyGroupItemInfo))
+			if (!(p1.itemInfoList.get_Item(i) is UnchartedDailyGroupItemInfo { isOpened: not false } unchartedDailyGroupItemInfo))
 			{
 				continue;
 			}
 			UnchartedDailyTrainItemUIController unchartedDailyTrainItemUIController;
-			if (_1)
+			if (p2)
 			{
 				unchartedDailyTrainItemUIController = itemPool.FetchComponent<UnchartedDailyTrainItemUIController>();
 				m_itemCtrlList.Add(unchartedDailyTrainItemUIController);
@@ -115,7 +115,7 @@ public abstract class UnchartedDailyUIController : UIControllerBase
 					continue;
 				}
 				unchartedDailyTrainItemUIController = m_itemCtrlList.get_Item(i);
-				unchartedDailyTrainItemUIController.SetActiveSafely(_1: true);
+				unchartedDailyTrainItemUIController.SetActiveSafely(p2: true);
 			}
 			unchartedDailyTrainItemUIController.UpdateView(unchartedDailyGroupItemInfo);
 			if (unchartedDailyGroupItemInfo.isUnlocked)
@@ -128,11 +128,11 @@ public abstract class UnchartedDailyUIController : UIControllerBase
 			}
 			num++;
 		}
-		if (!_1)
+		if (!p2)
 		{
-			for (int j = _1.itemInfoList.Count; j < m_itemCtrlList.Count; j++)
+			for (int j = p1.itemInfoList.Count; j < m_itemCtrlList.Count; j++)
 			{
-				m_itemCtrlList.get_Item(j).SetActiveSafely(_1: false);
+				m_itemCtrlList.get_Item(j).SetActiveSafely(p2: false);
 			}
 		}
 		int num2 = Mathf.Min(a, b);
@@ -150,27 +150,27 @@ public abstract class UnchartedDailyUIController : UIControllerBase
 		}
 	}
 
-	private void OnSweepBtnClicked(UnchartedDailyGroupItemInfo _1)
+	private void OnSweepBtnClicked(UnchartedDailyGroupItemInfo p1)
 	{
 		if (actionOnSweepBtnClicked != null)
 		{
-			actionOnSweepBtnClicked(_1);
+			actionOnSweepBtnClicked(p1);
 		}
 	}
 
-	private void OnStartBtnClicked(UnchartedDailyGroupItemInfo _1)
+	private void OnStartBtnClicked(UnchartedDailyGroupItemInfo p1)
 	{
 		if (actionOnStartBtnClicked != null)
 		{
-			actionOnStartBtnClicked(_1);
+			actionOnStartBtnClicked(p1);
 		}
 	}
 
-	private void OnStartOrSweepError(int _1)
+	private void OnStartOrSweepError(int p1)
 	{
 		if (actionOnStartOrSweepError != null)
 		{
-			actionOnStartOrSweepError(_1);
+			actionOnStartOrSweepError(p1);
 		}
 	}
 
@@ -206,9 +206,9 @@ public abstract class UnchartedDailyUIController : UIControllerBase
 		}
 	}
 
-	public virtual void PlayClose(Action _1)
+	public virtual void PlayClose(Action p1)
 	{
-		_1?.Invoke();
+		p1?.Invoke();
 	}
 
 	public void RefreshTipState()
@@ -227,5 +227,5 @@ public abstract class UnchartedDailyUIController : UIControllerBase
 		}
 	}
 
-	protected abstract UnchartedDailyTrainItemUIController AddItemComponent(GameObject _1);
+	protected abstract UnchartedDailyTrainItemUIController AddItemComponent(GameObject p1);
 }

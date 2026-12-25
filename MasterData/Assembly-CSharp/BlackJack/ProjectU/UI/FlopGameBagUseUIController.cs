@@ -36,29 +36,29 @@ public class FlopGameBagUseUIController : UIControllerBase
 
 	public BagItem BagItem { get; private set; }
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ShowView(BagItem _1)
+	public void ShowView(BagItem p1)
 	{
-		BagItem = _1;
+		BagItem = p1;
 		ShowInternal();
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_itemCtrl = CommonItemIconUIController.CreateItemIcon(m_itemdummy.transform, null, _1: false);
+		m_itemCtrl = CommonItemIconUIController.CreateItemIcon(m_itemdummy.transform, null, p3: false);
 	}
 
 	private void ShowInternal()
 	{
-		m_nameText.text = ConfigDataUtils._0024MGb(BagItem.ItemConfig.ItemNameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(BagItem.ItemConfig.ItemNameStrKey);
 		m_descText.text = FlopGameUtils.GetArtifactDesc(BagItem.m_itemId);
 		m_numText.text = BagItem.m_count.ToString();
-		m_itemCtrl.SetItemInfo(BagItem, _1: false, CharacterDetailDataType.Normal);
+		m_itemCtrl.SetItemInfo(BagItem, p2: false);
 	}
 }

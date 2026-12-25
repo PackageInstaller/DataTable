@@ -129,16 +129,16 @@ public sealed class ConfigDataWayPointSpecialShow : IMessage<ConfigDataWayPointS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWayPointSpecialShow(ConfigDataWayPointSpecialShow _1)
+	public ConfigDataWayPointSpecialShow(ConfigDataWayPointSpecialShow p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CityEffectId_ = _1.CityEffectId_;
-		CityEffectSmallHeight_ = _1.CityEffectSmallHeight_;
-		CityEffectBigHeight_ = _1.CityEffectBigHeight_;
-		SmallStateName_ = _1.SmallStateName_;
-		BigCityName_ = _1.BigCityName_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CityEffectId_ = p1.CityEffectId_;
+		CityEffectSmallHeight_ = p1.CityEffectSmallHeight_;
+		CityEffectBigHeight_ = p1.CityEffectBigHeight_;
+		SmallStateName_ = p1.SmallStateName_;
+		BigCityName_ = p1.BigCityName_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -148,47 +148,47 @@ public sealed class ConfigDataWayPointSpecialShow : IMessage<ConfigDataWayPointS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWayPointSpecialShow);
+		return Equals(p1 as ConfigDataWayPointSpecialShow);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWayPointSpecialShow _1)
+	public bool Equals(ConfigDataWayPointSpecialShow p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CityEffectId != _1.CityEffectId)
+		if (CityEffectId != p1.CityEffectId)
 		{
 			return false;
 		}
-		if (CityEffectSmallHeight != _1.CityEffectSmallHeight)
+		if (CityEffectSmallHeight != p1.CityEffectSmallHeight)
 		{
 			return false;
 		}
-		if (CityEffectBigHeight != _1.CityEffectBigHeight)
+		if (CityEffectBigHeight != p1.CityEffectBigHeight)
 		{
 			return false;
 		}
-		if (SmallStateName != _1.SmallStateName)
+		if (SmallStateName != p1.SmallStateName)
 		{
 			return false;
 		}
-		if (BigCityName != _1.BigCityName)
+		if (BigCityName != p1.BigCityName)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -233,41 +233,41 @@ public sealed class ConfigDataWayPointSpecialShow : IMessage<ConfigDataWayPointS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CityEffectId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CityEffectId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CityEffectId);
 		}
 		if (CityEffectSmallHeight != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CityEffectSmallHeight);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CityEffectSmallHeight);
 		}
 		if (CityEffectBigHeight != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(CityEffectBigHeight);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(CityEffectBigHeight);
 		}
 		if (SmallStateName.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(SmallStateName);
+			p1.WriteRawTag(50);
+			p1.WriteString(SmallStateName);
 		}
 		if (BigCityName.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(BigCityName);
+			p1.WriteRawTag(58);
+			p1.WriteString(BigCityName);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -307,66 +307,66 @@ public sealed class ConfigDataWayPointSpecialShow : IMessage<ConfigDataWayPointS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWayPointSpecialShow _1)
+	public void MergeFrom(ConfigDataWayPointSpecialShow p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.CityEffectId != 0)
+			if (p1.CityEffectId != 0)
 			{
-				CityEffectId = _1.CityEffectId;
+				CityEffectId = p1.CityEffectId;
 			}
-			if (_1.CityEffectSmallHeight != 0)
+			if (p1.CityEffectSmallHeight != 0)
 			{
-				CityEffectSmallHeight = _1.CityEffectSmallHeight;
+				CityEffectSmallHeight = p1.CityEffectSmallHeight;
 			}
-			if (_1.CityEffectBigHeight != 0)
+			if (p1.CityEffectBigHeight != 0)
 			{
-				CityEffectBigHeight = _1.CityEffectBigHeight;
+				CityEffectBigHeight = p1.CityEffectBigHeight;
 			}
-			if (_1.SmallStateName.Length != 0)
+			if (p1.SmallStateName.Length != 0)
 			{
-				SmallStateName = _1.SmallStateName;
+				SmallStateName = p1.SmallStateName;
 			}
-			if (_1.BigCityName.Length != 0)
+			if (p1.BigCityName.Length != 0)
 			{
-				BigCityName = _1.BigCityName;
+				BigCityName = p1.BigCityName;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CityEffectId = _1.ReadInt32();
+				CityEffectId = p1.ReadInt32();
 				break;
 			case 32u:
-				CityEffectSmallHeight = _1.ReadInt32();
+				CityEffectSmallHeight = p1.ReadInt32();
 				break;
 			case 40u:
-				CityEffectBigHeight = _1.ReadInt32();
+				CityEffectBigHeight = p1.ReadInt32();
 				break;
 			case 50u:
-				SmallStateName = string.Intern(_1.ReadString());
+				SmallStateName = string.Intern(p1.ReadString());
 				break;
 			case 58u:
-				BigCityName = string.Intern(_1.ReadString());
+				BigCityName = string.Intern(p1.ReadString());
 				break;
 			}
 		}

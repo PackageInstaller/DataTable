@@ -73,7 +73,7 @@ public sealed class ConfigDataUnrealSeaBattleSectionInfoXYEx : IMessage<ConfigDa
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataUnrealSeaBattleSectionInfoXYEx()
@@ -81,13 +81,13 @@ public sealed class ConfigDataUnrealSeaBattleSectionInfoXYEx : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataUnrealSeaBattleSectionInfoXYEx(ConfigDataUnrealSeaBattleSectionInfoXYEx _1)
+	public ConfigDataUnrealSeaBattleSectionInfoXYEx(ConfigDataUnrealSeaBattleSectionInfoXYEx p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Show_ = _1.Show_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Show_ = p1.Show_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -97,35 +97,35 @@ public sealed class ConfigDataUnrealSeaBattleSectionInfoXYEx : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataUnrealSeaBattleSectionInfoXYEx);
+		return Equals(p1 as ConfigDataUnrealSeaBattleSectionInfoXYEx);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataUnrealSeaBattleSectionInfoXYEx _1)
+	public bool Equals(ConfigDataUnrealSeaBattleSectionInfoXYEx p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Show != _1.Show)
+		if (Show != p1.Show)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -158,26 +158,26 @@ public sealed class ConfigDataUnrealSeaBattleSectionInfoXYEx : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Show != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Show);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Show);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -205,45 +205,45 @@ public sealed class ConfigDataUnrealSeaBattleSectionInfoXYEx : IMessage<ConfigDa
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataUnrealSeaBattleSectionInfoXYEx _1)
+	public void MergeFrom(ConfigDataUnrealSeaBattleSectionInfoXYEx p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Show != 0)
+			if (p1.Show != 0)
 			{
-				Show = _1.Show;
+				Show = p1.Show;
 			}
-			if (_1.DescStrKey.Length != 0)
+			if (p1.DescStrKey.Length != 0)
 			{
-				DescStrKey = _1.DescStrKey;
+				DescStrKey = p1.DescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Show = _1.ReadInt32();
+				Show = p1.ReadInt32();
 				break;
 			case 34u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

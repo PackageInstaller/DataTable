@@ -6,34 +6,34 @@ namespace BlackJack.ProjectU.Common;
 public class SkillWrap
 {
 	[CompilerGenerated]
-	private int _0024JBb;
+	private int _0024hcb;
 
 	[CompilerGenerated]
-	private ISkill _0024kBb;
+	private ISkill _0024Hcb;
 
 	[CompilerGenerated]
-	private PlayerTeamBattleFormationInfo.ReInforceItem _0024KBb;
+	private PlayerTeamBattleFormationInfo.ReInforceItem _0024icb;
 
 	[CompilerGenerated]
-	private int _0024lBb;
+	private int _0024Icb;
 
 	[CompilerGenerated]
-	private int _0024LBb;
+	private int _0024jcb;
 
 	[CompilerGenerated]
-	private List<SkillWrap> _0024mBb;
+	private List<SkillWrap> _0024Jcb;
 
 	public int SkillId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024JBb;
+			return _0024hcb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024JBb = value;
+			_0024hcb = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public class SkillWrap
 		[CompilerGenerated]
 		get
 		{
-			return _0024kBb;
+			return _0024Hcb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024kBb = value;
+			_0024Hcb = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public class SkillWrap
 		[CompilerGenerated]
 		get
 		{
-			return _0024KBb;
+			return _0024icb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024KBb = value;
+			_0024icb = value;
 		}
 	}
 
@@ -71,7 +71,7 @@ public class SkillWrap
 		{
 			if (Skill != null)
 			{
-				return Skill._0024YsC();
+				return Skill._0024xtC();
 			}
 			if (ChildSkillList.Count > 0)
 			{
@@ -86,12 +86,12 @@ public class SkillWrap
 		[CompilerGenerated]
 		get
 		{
-			return _0024lBb;
+			return _0024Icb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024lBb = value;
+			_0024Icb = value;
 		}
 	}
 
@@ -100,12 +100,12 @@ public class SkillWrap
 		[CompilerGenerated]
 		get
 		{
-			return _0024LBb;
+			return _0024jcb;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024LBb = value;
+			_0024jcb = value;
 		}
 	}
 
@@ -115,7 +115,7 @@ public class SkillWrap
 		{
 			if (Skill != null)
 			{
-				return Skill._0024wsC();
+				return Skill._0024UtC();
 			}
 			if (ChildSkillList.Count > 0)
 			{
@@ -131,31 +131,31 @@ public class SkillWrap
 		[CompilerGenerated]
 		get
 		{
-			return _0024mBb;
+			return _0024Jcb;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mBb = value;
+			_0024Jcb = value;
 		}
 	}
 
-	public SkillWrap(int _1, ISkill _1 = null, PlayerTeamBattleFormationInfo.ReInforceItem _1 = null)
+	public SkillWrap(int p1, ISkill p2 = null, PlayerTeamBattleFormationInfo.ReInforceItem p3 = null)
 	{
-		SkillId = _1;
-		Skill = _1;
-		ReinforceItem = _1;
-		if (_1 == null && ChildSkillList == null)
+		SkillId = p1;
+		Skill = p2;
+		ReinforceItem = p3;
+		if (p2 == null && ChildSkillList == null)
 		{
 			ChildSkillList = new List<SkillWrap>();
 		}
 	}
 
-	public void _0024Fub(int _1, ISkill _1)
+	public void _0024nUb(int p1, ISkill p2)
 	{
-		SkillId = _1;
-		Skill = _1;
-		if (_1 == null && ChildSkillList == null)
+		SkillId = p1;
+		Skill = p2;
+		if (p2 == null && ChildSkillList == null)
 		{
 			ChildSkillList = new List<SkillWrap>();
 		}
@@ -165,33 +165,33 @@ public class SkillWrap
 		}
 	}
 
-	public bool _0024gub(out int _1)
+	public bool _0024NUb(out int p1)
 	{
-		_1 = 0;
+		p1 = 0;
 		if (Skill != null)
 		{
-			return Skill._0024CSC(out _1);
+			return Skill._0024bTC(out p1);
 		}
 		if (ChildSkillList.Count > 0)
 		{
-			return ChildSkillList.get_Item(0)._0024gub(out _1);
+			return ChildSkillList.get_Item(0)._0024NUb(out p1);
 		}
 		return true;
 	}
 
-	public bool _0024Gub(out int _1)
+	public bool _0024oUb(out int p1)
 	{
-		_1 = 0;
+		p1 = 0;
 		if (Skill != null)
 		{
-			return Skill._0024CSC(out _1);
+			return Skill._0024bTC(out p1);
 		}
 		return true;
 	}
 
-	public ISkill _0024hub(int _1)
+	public ISkill _0024OUb(int p1)
 	{
-		if (SkillId == _1)
+		if (SkillId == p1)
 		{
 			return Skill;
 		}
@@ -199,7 +199,7 @@ public class SkillWrap
 		{
 			foreach (SkillWrap childSkill in ChildSkillList)
 			{
-				ISkill skill = childSkill._0024hub(_1);
+				ISkill skill = childSkill._0024OUb(p1);
 				if (skill != null)
 				{
 					return skill;
@@ -209,12 +209,12 @@ public class SkillWrap
 		return null;
 	}
 
-	public bool _0024Hub()
+	public bool _0024pUb()
 	{
-		if (Skill != null && Skill._0024BSC())
+		if (Skill != null && Skill._0024aTC())
 		{
-			AngerPoint = Skill._0024VGA();
-			MaxAngerPoint = Skill._0024wGA();
+			AngerPoint = Skill._0024khA();
+			MaxAngerPoint = Skill._0024KhA();
 			return true;
 		}
 		return false;

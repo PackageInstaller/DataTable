@@ -9,7 +9,7 @@ public class CommandLineDragAndDrop : MonoBehaviour, IDragHandler, IEventSystemH
 
 	private Vector3 dist;
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
 		if (cliCore.draggableWindow)
 		{
@@ -17,7 +17,7 @@ public class CommandLineDragAndDrop : MonoBehaviour, IDragHandler, IEventSystemH
 		}
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
 		if (cliCore.draggableWindow)
 		{

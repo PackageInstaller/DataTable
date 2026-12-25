@@ -1,5 +1,21 @@
 [
   {
+    "ID": 611072011,
+    "ShowFlash": true,
+    "ReturnToIdle": true,
+    "Animation": "CastSkill01_3C",
+    "CastEffect": [
+      107200021,
+      107200022,
+      107200023
+    ],
+    "BloodDamageShow": [
+      100
+    ],
+    "SkillSound": 611072011,
+    "SkillAnnounce3CTimelineId": 10720010
+  },
+  {
     "ID": 611072020,
     "ShowFlash": true,
     "ReturnToIdle": true,
@@ -1646,12 +1662,5 @@
     "Path": "Assets/GameProject/RuntimeAssets/Characters/Common_ABS/SkillAnnounceDrama_Fx.prefab",
     "SkillSound": 611086071,
     "StartEffect": 108600067
-  },
-  {
-    "ID": 611086073,
-    "ReturnToIdle": true,
-    "Path": "Assets/GameProject/RuntimeAssets/Characters/Common_ABS/SkillAnnounceDrama_Fx.prefab",
-    "SkillSound": 611086071,
-    "StartEffect": 108600066
   }
 ]
